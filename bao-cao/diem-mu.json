@@ -1,6 +1,6 @@
 {
-  "ngay": "2026-11-26",
-  "tong": 3023,
+  "ngay": "2026-12-01",
+  "tong": 3048,
   "diem": [
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
@@ -918,6 +918,15 @@
       "muc_tieu": "1058/TB-TCHQ/2018",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
+      "muc": "Vừa",
+      "tieuDe": "106/2017/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/106-2017-nd-cp.md",
+      "muc_tieu": "106/2017/NĐ-CP",
+      "viec": "Đã có toàn văn (raw/download/congbaocdn.chinhphu.vn/106-2017-nd-cp.pdf) nhưng chưa có wiki/sources/106-2017-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
+      "luong": "doc-hieu",
       "trongSo": 0
     },
     {
@@ -2970,6 +2979,15 @@
       "muc_tieu": "1234/TB-TCHQ/2019",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
+      "muc": "Vừa",
+      "tieuDe": "125/2020/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/125-2020-nd-cp.md",
+      "muc_tieu": "125/2020/NĐ-CP",
+      "viec": "Đã có toàn văn (raw/download/congbaocdn.chinhphu.vn/125-2020-nd-cp.pdf) nhưng chưa có wiki/sources/125-2020-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
+      "luong": "doc-hieu",
       "trongSo": 0
     },
     {
@@ -5328,6 +5346,24 @@
       "muc_tieu": "1823/TB-TCHQ/2018",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "KHONG_NGUON_A",
+      "muc": "Thấp",
+      "tieuDe": "1828/QĐ-CHQ: chưa có nguồn chính thống",
+      "muc_tieu": "1828/QĐ-CHQ",
+      "viec": "Tìm trang văn bản trên congbao.chinhphu.vn / vanban.chinhphu.vn / vbpl.vn, thêm vào nguon, ghi truy_cap.",
+      "luong": "truy-vet-nguon",
+      "trongSo": 0
+    },
+    {
+      "ma": "HIEU_LUC_CHUA_DOI_CHIEU",
+      "muc": "Thấp",
+      "tieuDe": "1828/QĐ-CHQ: tình trạng \"CHUA_XAC_MINH\" chưa đối chiếu nguồn A",
+      "muc_tieu": "1828/QĐ-CHQ",
+      "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
+      "luong": "hieu-luc",
       "trongSo": 0
     },
     {
@@ -9174,6 +9210,24 @@
       "trongSo": 0
     },
     {
+      "ma": "KHONG_NGUON_A",
+      "muc": "Thấp",
+      "tieuDe": "24137/CHQ-NVTHQ: chưa có nguồn chính thống",
+      "muc_tieu": "24137/CHQ-NVTHQ",
+      "viec": "Tìm trang văn bản trên congbao.chinhphu.vn / vanban.chinhphu.vn / vbpl.vn, thêm vào nguon, ghi truy_cap.",
+      "luong": "truy-vet-nguon",
+      "trongSo": 0
+    },
+    {
+      "ma": "HIEU_LUC_CHUA_DOI_CHIEU",
+      "muc": "Thấp",
+      "tieuDe": "24137/CHQ-NVTHQ: tình trạng \"CON_HIEU_LUC\" chưa đối chiếu nguồn A",
+      "muc_tieu": "24137/CHQ-NVTHQ",
+      "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
+      "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "2414/TB-TCHQ/2018: TB-TCHQ chưa có nguồn chính thống",
@@ -9189,6 +9243,24 @@
       "muc_tieu": "2414/TB-TCHQ/2018",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "KHONG_NGUON_A",
+      "muc": "Thấp",
+      "tieuDe": "24259/CHQ-GSQL: chưa có nguồn chính thống",
+      "muc_tieu": "24259/CHQ-GSQL",
+      "viec": "Tìm trang văn bản trên congbao.chinhphu.vn / vanban.chinhphu.vn / vbpl.vn, thêm vào nguon, ghi truy_cap.",
+      "luong": "truy-vet-nguon",
+      "trongSo": 0
+    },
+    {
+      "ma": "HIEU_LUC_CHUA_DOI_CHIEU",
+      "muc": "Thấp",
+      "tieuDe": "24259/CHQ-GSQL: tình trạng \"CON_HIEU_LUC\" chưa đối chiếu nguồn A",
+      "muc_tieu": "24259/CHQ-GSQL",
+      "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
+      "luong": "hieu-luc",
       "trongSo": 0
     },
     {
@@ -10533,6 +10605,15 @@
       "trongSo": 0
     },
     {
+      "ma": "KHONG_TOAN_VAN",
+      "muc": "Thấp",
+      "tieuDe": "2927/QĐ-BCT: chưa có toàn văn trong raw/",
+      "muc_tieu": "2927/QĐ-BCT",
+      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"2927/QĐ-BCT\" --ghi",
+      "luong": "nap-lam-sach",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "293/TB-TCHQ/2018: TB-TCHQ chưa có nguồn chính thống",
@@ -11304,6 +11385,33 @@
       "muc_tieu": "3078/TB-TCHQ/2019",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "KHONG_NGUON_A",
+      "muc": "Vừa",
+      "tieuDe": "31/2026/TT-BCT: chưa có nguồn chính thống (đang dựa vào nguồn thứ cấp)",
+      "muc_tieu": "31/2026/TT-BCT",
+      "viec": "Tìm trang văn bản trên congbao.chinhphu.vn / vanban.chinhphu.vn / vbpl.vn, thêm vào nguon, ghi truy_cap.",
+      "luong": "truy-vet-nguon",
+      "trongSo": 0
+    },
+    {
+      "ma": "HIEU_LUC_CHUA_DOI_CHIEU",
+      "muc": "Thấp",
+      "tieuDe": "31/2026/TT-BCT: tình trạng \"CON_HIEU_LUC\" chưa đối chiếu nguồn A",
+      "muc_tieu": "31/2026/TT-BCT",
+      "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
+      "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
+      "ma": "KHONG_TOAN_VAN",
+      "muc": "Thấp",
+      "tieuDe": "31/2026/TT-BCT: chưa có toàn văn trong raw/",
+      "muc_tieu": "31/2026/TT-BCT",
+      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"31/2026/TT-BCT\" --ghi",
+      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {
@@ -12366,6 +12474,15 @@
       "muc_tieu": "3195/TB-TCHQ/2019",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "CHUA_PHAN_LOAI",
+      "muc": "Thấp",
+      "tieuDe": "32/2015/TT-BCT: chưa xếp vào cây",
+      "muc_tieu": "32/2015/TT-BCT",
+      "viec": "Chọn nút phù hợp trong registry/cay-xnk.yaml; thiếu nút thì đề xuất nút mới.",
+      "luong": "cay-du-lieu",
       "trongSo": 0
     },
     {
@@ -15978,6 +16095,15 @@
       "trongSo": 0
     },
     {
+      "ma": "SAP_CO_HIEU_LUC",
+      "muc": "Vừa",
+      "tieuDe": "415/2026/NĐ-CP có hiệu lực ngày 2027-01-05",
+      "muc_tieu": "415/2026/NĐ-CP",
+      "viec": "Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.",
+      "luong": "doc-hieu",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "4152/TB-TCHQ/2018: TB-TCHQ chưa có nguồn chính thống",
@@ -17346,6 +17472,24 @@
       "trongSo": 0
     },
     {
+      "ma": "SAP_HET_HIEU_LUC",
+      "muc": "Cao",
+      "tieuDe": "51/2019/NĐ-CP hết hiệu lực ngày 2027-01-05",
+      "muc_tieu": "51/2019/NĐ-CP",
+      "viec": "Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 51/2019/NĐ-CP.",
+      "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
+      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
+      "muc": "Vừa",
+      "tieuDe": "51/2019/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/51-2019-nd-cp.md",
+      "muc_tieu": "51/2019/NĐ-CP",
+      "viec": "Đã có toàn văn (raw/download/congbaocdn.chinhphu.vn/51-2019-nd-cp.pdf) nhưng chưa có wiki/sources/51-2019-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
+      "luong": "doc-hieu",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "510/TB-TCHQ/2018: TB-TCHQ chưa có nguồn chính thống",
@@ -18657,6 +18801,24 @@
       "muc_tieu": "557/TB-TCHQ/2019",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "KHONG_NGUON_A",
+      "muc": "Thấp",
+      "tieuDe": "558/GSQL-GQ4: chưa có nguồn chính thống",
+      "muc_tieu": "558/GSQL-GQ4",
+      "viec": "Tìm trang văn bản trên congbao.chinhphu.vn / vanban.chinhphu.vn / vbpl.vn, thêm vào nguon, ghi truy_cap.",
+      "luong": "truy-vet-nguon",
+      "trongSo": 0
+    },
+    {
+      "ma": "HIEU_LUC_CHUA_DOI_CHIEU",
+      "muc": "Thấp",
+      "tieuDe": "558/GSQL-GQ4: tình trạng \"CHUA_XAC_MINH\" chưa đối chiếu nguồn A",
+      "muc_tieu": "558/GSQL-GQ4",
+      "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
+      "luong": "hieu-luc",
       "trongSo": 0
     },
     {
@@ -21243,6 +21405,15 @@
       "trongSo": 0
     },
     {
+      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
+      "muc": "Vừa",
+      "tieuDe": "67/2013/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/67-2013-nd-cp.md",
+      "muc_tieu": "67/2013/NĐ-CP",
+      "viec": "Đã có toàn văn (raw/download/congbaocdn.chinhphu.vn/67-2013-nd-cp.pdf) nhưng chưa có wiki/sources/67-2013-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
+      "luong": "doc-hieu",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "6705/TB-TCHQ/2018: TB-TCHQ chưa có nguồn chính thống",
@@ -22410,6 +22581,15 @@
       "muc_tieu": "709/TB-TCHQ/2019",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "SAP_CO_HIEU_LUC",
+      "muc": "Vừa",
+      "tieuDe": "71/2026/TT-BCT có hiệu lực ngày 2027-01-08",
+      "muc_tieu": "71/2026/TT-BCT",
+      "viec": "Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.",
+      "luong": "doc-hieu",
       "trongSo": 0
     },
     {
@@ -23772,6 +23952,24 @@
       "trongSo": 0
     },
     {
+      "ma": "KHONG_NGUON_A",
+      "muc": "Thấp",
+      "tieuDe": "760/QĐ-CHQ: chưa có nguồn chính thống",
+      "muc_tieu": "760/QĐ-CHQ",
+      "viec": "Tìm trang văn bản trên congbao.chinhphu.vn / vanban.chinhphu.vn / vbpl.vn, thêm vào nguon, ghi truy_cap.",
+      "luong": "truy-vet-nguon",
+      "trongSo": 0
+    },
+    {
+      "ma": "HIEU_LUC_CHUA_DOI_CHIEU",
+      "muc": "Thấp",
+      "tieuDe": "760/QĐ-CHQ: tình trạng \"CON_HIEU_LUC\" chưa đối chiếu nguồn A",
+      "muc_tieu": "760/QĐ-CHQ",
+      "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
+      "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "7628/TB-TCHQ/2018: TB-TCHQ chưa có nguồn chính thống",
@@ -23994,6 +24192,24 @@
       "muc_tieu": "799/TB-TCHQ/2019",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "CHUA_PHAN_LOAI",
+      "muc": "Thấp",
+      "tieuDe": "80/2018/NĐ-CP: chưa xếp vào cây",
+      "muc_tieu": "80/2018/NĐ-CP",
+      "viec": "Chọn nút phù hợp trong registry/cay-xnk.yaml; thiếu nút thì đề xuất nút mới.",
+      "luong": "cay-du-lieu",
+      "trongSo": 0
+    },
+    {
+      "ma": "CHUA_PHAN_LOAI",
+      "muc": "Thấp",
+      "tieuDe": "80/2022/TT-BTC: chưa xếp vào cây",
+      "muc_tieu": "80/2022/TT-BTC",
+      "viec": "Chọn nút phù hợp trong registry/cay-xnk.yaml; thiếu nút thì đề xuất nút mới.",
+      "luong": "cay-du-lieu",
       "trongSo": 0
     },
     {
@@ -24660,6 +24876,15 @@
       "muc_tieu": "898/TB-TCHQ/2019",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "CHUA_PHAN_LOAI",
+      "muc": "Thấp",
+      "tieuDe": "90/2025/NĐ-CP: chưa xếp vào cây",
+      "muc_tieu": "90/2025/NĐ-CP",
+      "viec": "Chọn nút phù hợp trong registry/cay-xnk.yaml; thiếu nút thì đề xuất nút mới.",
+      "luong": "cay-du-lieu",
       "trongSo": 0
     },
     {
