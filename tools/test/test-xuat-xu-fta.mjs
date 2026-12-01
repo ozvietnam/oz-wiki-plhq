@@ -1,18 +1,26 @@
-// Kiểm thử đơn vị & tích hợp cho Wave 35 — Sổ đăng ký Xuất xứ hàng hóa & FTA (fta-psr@1).
+// Kiểm thử đơn vị & tích hợp cho Wave 39 — Động cơ Xuất xứ hàng hóa & PSR FTA (fta-psr@2).
 import { createHash } from 'node:crypto';
-import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { ROOT, napSo, LUOC_DO_PHIEN_BAN } from '../lib/registry.mjs';
+import { tinhVanTay } from '../lib/van-tay.mjs';
 import { kiemTra } from '../kiem-tra.mjs';
 import {
   CHUAN_FTA,
+  COT_PSR,
+  TIEU_CHI_PSR,
+  PHIEN_BAN_HS_PSR,
+  MA_QUY_TAC_CO_BAT_BUOC,
   VAI_TRO_VAN_BAN_FTA,
   docXuatXuFta,
+  docBangPsr,
   kiemTraXuatXuFta,
   dungXuatXuFta,
   locXuatXuFtaTaiNgay,
+  traPsrTheoMaHs,
+  traQuyTacThamDinhCo,
 } from '../lib/xuat-xu-fta.mjs';
 
 let pass = 0;
@@ -29,78 +37,151 @@ try {
   const so = napSo(ROOT);
   const ftaDoc = docXuatXuFta(ROOT);
 
-  // 1. Đọc & kiểm chuẩn dữ liệu thật từ registry/xuat-xu-fta.yaml
-  t('docXuatXuFta: đọc registry/xuat-xu-fta.yaml hợp lệ với chuan_fta = fta-psr@1',
-    Boolean(ftaDoc) && ftaDoc.chuan_fta === CHUAN_FTA && Array.isArray(ftaDoc.hiep_dinh) && ftaDoc.hiep_dinh.length >= 15);
+  // 1. Đọc & kiểm chuẩn dữ liệu thật từ registry/xuat-xu-fta.yaml (fta-psr@2, 20 FTA)
+  t('docXuatXuFta: đọc registry/xuat-xu-fta.yaml hợp lệ với chuan_fta = fta-psr@2 và đủ 20 FTA',
+    Boolean(ftaDoc)
+    && CHUAN_FTA === 'fta-psr@2'
+    && ftaDoc.chuan_fta === 'fta-psr@2'
+    && Array.isArray(ftaDoc.hiep_dinh)
+    && ftaDoc.hiep_dinh.length === 20
+    && Array.isArray(ftaDoc.quy_tac_tham_dinh_co)
+    && ftaDoc.quy_tac_tham_dinh_co.length === 8);
 
-  const realErrs = kiemTraXuatXuFta(ftaDoc, so);
-  t('kiemTraXuatXuFta: dữ liệu thật đạt 0 lỗi, mọi so_hieu tồn tại trong so.theoKhoa',
+  const vifta = ftaDoc.hiep_dinh.find((h) => h.ma_fta === 'VIFTA');
+  const evfta = ftaDoc.hiep_dinh.find((h) => h.ma_fta === 'EVFTA');
+  const rcep = ftaDoc.hiep_dinh.find((h) => h.ma_fta === 'RCEP');
+  t('VIFTA, EVFTA & RCEP: khai báo đầy đủ văn bản bậc A (11/2024/TT-BCT, 131/2024/NĐ-CP, 11/2020/TT-BCT, 05/2022/TT-BCT, 32/2022/TT-BCT)',
+    Boolean(vifta)
+    && vifta.hieu_luc_tu === '2024-11-17'
+    && vifta.tu_chung_nhan === true
+    && vifta.mau_co.includes('Form VIFTA')
+    && vifta.van_ban_xuat_xu.some((v) => v.so_hieu === '11/2024/TT-BCT' && v.vai_tro === 'QUY_TAC_XUAT_XU')
+    && vifta.van_ban_xuat_xu.some((v) => v.so_hieu === '131/2024/NĐ-CP' && v.vai_tro === 'BIEU_THUE_UU_DAI')
+    && evfta.van_ban_xuat_xu.some((v) => v.so_hieu === '11/2020/TT-BCT')
+    && rcep.van_ban_xuat_xu.some((v) => v.so_hieu === '05/2022/TT-BCT')
+    && rcep.van_ban_xuat_xu.some((v) => v.so_hieu === '32/2022/TT-BCT'));
+
+  const realErrs = kiemTraXuatXuFta(ftaDoc, so, ROOT);
+  t('kiemTraXuatXuFta: dữ liệu thật (20 FTA + 8 nhóm quy tắc C/O + 4 bảng PSR) đạt 0 lỗi',
     realErrs.length === 0,
     JSON.stringify(realErrs));
 
-  // 2. Kiểm tra bộ lọc lỗi đơn vị
+  // 2. Kiểm tra bộ lọc lỗi đơn vị (hiep_dinh, quy_tac_tham_dinh_co & danh-muc/psr/*.csv)
   const baseSample = {
-    chuan_fta: 'fta-psr@1',
-    hiep_dinh: [
-      {
-        ma_fta: 'ATIGA',
-        ten_hiep_dinh: 'Hiệp định ATIGA',
-        doi_tac: ['Brunei'],
-        mau_co: ['Form D'],
-        tu_chung_nhan: true,
-        de_minimis_mac_dinh: null,
-        hieu_luc_tu: '2010-05-17',
-        van_ban_xuat_xu: [{ so_hieu: '126/2022/NĐ-CP', vai_tro: 'BIEU_THUE_UU_DAI' }],
-      },
-    ],
+    chuan_fta: 'fta-psr@2',
+    hiep_dinh: ftaDoc.hiep_dinh,
+    quy_tac_tham_dinh_co: ftaDoc.quy_tac_tham_dinh_co,
   };
 
   t('kiemTraXuatXuFta: phát hiện sai chuan_fta, trùng ma_fta, vai_tro lạ, ngày sai, so_hieu thiếu',
-    kiemTraXuatXuFta({ ...baseSample, chuan_fta: 'wrong@1' }, so).some((e) => e.includes('chuan_fta'))
+    kiemTraXuatXuFta({ ...baseSample, chuan_fta: 'fta-psr@1' }, so, null).some((e) => e.includes('chuan_fta'))
     && kiemTraXuatXuFta({
       ...baseSample,
-      hiep_dinh: [baseSample.hiep_dinh[0], baseSample.hiep_dinh[0]],
-    }, so).some((e) => e.includes('trùng ma_fta'))
+      hiep_dinh: [...baseSample.hiep_dinh, baseSample.hiep_dinh[0]],
+    }, so, null).some((e) => e.includes('trùng ma_fta'))
     && kiemTraXuatXuFta({
       ...baseSample,
-      hiep_dinh: [{
-        ...baseSample.hiep_dinh[0],
-        van_ban_xuat_xu: [{ so_hieu: '126/2022/NĐ-CP', vai_tro: 'INVALID_ROLE' }],
-      }],
-    }, so).some((e) => e.includes('vai_tro'))
+      hiep_dinh: [
+        {
+          ...baseSample.hiep_dinh[0],
+          van_ban_xuat_xu: [{ so_hieu: '126/2022/NĐ-CP', vai_tro: 'INVALID_ROLE' }],
+        },
+        ...baseSample.hiep_dinh.slice(1),
+      ],
+    }, so, null).some((e) => e.includes('vai_tro'))
     && kiemTraXuatXuFta({
       ...baseSample,
-      hiep_dinh: [{ ...baseSample.hiep_dinh[0], hieu_luc_tu: '2022-02-30' }],
-    }, so).some((e) => e.includes('hieu_luc_tu'))
+      hiep_dinh: [{ ...baseSample.hiep_dinh[0], hieu_luc_tu: '2022-02-30' }, ...baseSample.hiep_dinh.slice(1)],
+    }, so, null).some((e) => e.includes('hieu_luc_tu'))
     && kiemTraXuatXuFta({
       ...baseSample,
-      hiep_dinh: [{
-        ...baseSample.hiep_dinh[0],
-        van_ban_xuat_xu: [{ so_hieu: '999/2099/TT-XYZ', vai_tro: 'QUY_TAC_XUAT_XU' }],
-      }],
-    }, so).some((e) => e.includes('không tồn tại trong so.theoKhoa')));
+      hiep_dinh: [
+        {
+          ...baseSample.hiep_dinh[0],
+          van_ban_xuat_xu: [{ so_hieu: '999/2099/TT-XYZ', vai_tro: 'QUY_TAC_XUAT_XU' }],
+        },
+        ...baseSample.hiep_dinh.slice(1),
+      ],
+    }, so, null).some((e) => e.includes('không tồn tại trong so.theoKhoa')));
 
   t('kiemTraXuatXuFta: chặn dẫn HET_HIEU_LUC nếu thiếu lich_su: true, cho phép khi có lich_su: true',
     kiemTraXuatXuFta({
       ...baseSample,
-      hiep_dinh: [{
-        ...baseSample.hiep_dinh[0],
-        van_ban_xuat_xu: [{ so_hieu: '156/2017/NĐ-CP', vai_tro: 'BIEU_THUE_UU_DAI' }],
-      }],
-    }, so).some((e) => e.includes('HET_HIEU_LUC'))
+      hiep_dinh: [
+        {
+          ...baseSample.hiep_dinh[0],
+          van_ban_xuat_xu: [{ so_hieu: '156/2017/NĐ-CP', vai_tro: 'BIEU_THUE_UU_DAI' }],
+        },
+        ...baseSample.hiep_dinh.slice(1),
+      ],
+    }, so, null).some((e) => e.includes('HET_HIEU_LUC'))
     && kiemTraXuatXuFta({
       ...baseSample,
-      hiep_dinh: [{
-        ...baseSample.hiep_dinh[0],
-        van_ban_xuat_xu: [{ so_hieu: '156/2017/NĐ-CP', vai_tro: 'BIEU_THUE_UU_DAI', lich_su: true }],
-      }],
-    }, so).length === 0);
+      hiep_dinh: [
+        {
+          ...baseSample.hiep_dinh[0],
+          van_ban_xuat_xu: [{ so_hieu: '156/2017/NĐ-CP', vai_tro: 'BIEU_THUE_UU_DAI', lich_su: true }],
+        },
+        ...baseSample.hiep_dinh.slice(1),
+      ],
+    }, so, null).length === 0);
 
-  t('kiemTraXuatXuFta: chặn trường thuế suất (ranh giới 0% hs-code-api)',
+  t('kiemTraXuatXuFta: chặn thiếu nhóm quy tắc C/O bắt buộc, sai id_dieu và câu trích dẫn bịa không khớp .dieu.jsonl',
     kiemTraXuatXuFta({
       ...baseSample,
-      hiep_dinh: [{ ...baseSample.hiep_dinh[0], thue_suat: '0%' }],
-    }, so).some((e) => e.includes('ranh giới hs-code-api')));
+      quy_tac_tham_dinh_co: baseSample.quy_tac_tham_dinh_co.slice(0, 7),
+    }, so, null).some((e) => e.includes('thiếu nhóm quy tắc bắt buộc'))
+    && kiemTraXuatXuFta({
+      ...baseSample,
+      quy_tac_tham_dinh_co: [
+        {
+          ...baseSample.quy_tac_tham_dinh_co[0],
+          can_cu_dieu_khoan: [{ id_dieu: 'vb:12-2019-tt-bct:d:999', trich_dan_nguyen_van: 'Điều 999 không tồn tại' }],
+        },
+        ...baseSample.quy_tac_tham_dinh_co.slice(1),
+      ],
+    }, so, ROOT).some((e) => e.includes('không tồn tại trong data/dieu-khoan-day-du'))
+    && kiemTraXuatXuFta({
+      ...baseSample,
+      quy_tac_tham_dinh_co: [
+        {
+          ...baseSample.quy_tac_tham_dinh_co[0],
+          can_cu_dieu_khoan: [{ id_dieu: 'vb:12-2019-tt-bct:d:33', trich_dan_nguyen_van: 'Câu trích dẫn tự bịa hoàn toàn không có trong văn bản gốc' }],
+        },
+        ...baseSample.quy_tac_tham_dinh_co.slice(1),
+      ],
+    }, so, ROOT).some((e) => e.includes('không khớp nguyên văn')));
+
+  // Kiểm thử lỗi biên cho danh-muc/psr/*.csv trên thư mục tạm
+  const tmpBadPsrRoot = mkdtempSync(join(tmpdir(), 'kb-w39-bad-psr-'));
+  tmpDirs.push(tmpBadPsrRoot);
+  mkdirSync(join(tmpBadPsrRoot, 'danh-muc', 'psr'), { recursive: true });
+  writeFileSync(
+    join(tmpBadPsrRoot, 'danh-muc', 'psr', 'acfta.csv'),
+    [
+      COT_PSR.join(','),
+      '85171200,8,INVALID_TC,RVC(40),Điện thoại,HS_2017,999/2099/TT-BCT,2020-01-01,,',
+      '090111,6,CC,CC,Cà phê,HS_2017,12/2019/TT-BCT,2019-09-12,,',
+      '090111,6,CC,CC,Cà phê trùng,HS_2017,12/2019/TT-BCT,2021-01-01,,',
+    ].join('\n') + '\n',
+    'utf8',
+  );
+  writeFileSync(
+    join(tmpBadPsrRoot, 'danh-muc', 'psr', 'evfta.csv'),
+    'ma_hs,cap_ma,thue_suat\n84,2,0%\n',
+    'utf8',
+  );
+  const badPsrErrs = kiemTraXuatXuFta(baseSample, so, tmpBadPsrRoot);
+  t('kiemTraXuatXuFta: chặn PSR CSV chứa mã 8 số, tieu_chi sai, so_hieu lạ, chồng lấn ngày và cột thuế suất',
+    badPsrErrs.some((e) => e.includes('ma_hs "85171200"'))
+    && badPsrErrs.some((e) => e.includes('tieu_chi "INVALID_TC"'))
+    && badPsrErrs.some((e) => e.includes('999/2099/TT-BCT'))
+    && badPsrErrs.some((e) => e.includes('trùng hoặc chồng lấn hiệu lực PSR'))
+    && badPsrErrs.some((e) => e.includes('cột thuế suất "thue_suat"'))
+    && kiemTraXuatXuFta({
+      ...baseSample,
+      hiep_dinh: [{ ...baseSample.hiep_dinh[0], thue_suat: '0%' }, ...baseSample.hiep_dinh.slice(1)],
+    }, so, null).some((e) => e.includes('ranh giới hs-code-api')));
 
   // 3. Tích hợp kiemTra(mockSo, {}) vs kiemTra(so, { root: ROOT, kiemFta: true })
   const mockSo = {
@@ -111,9 +192,9 @@ try {
   t('kiemTra: bỏ qua mockSo khi không truyền root, chạy chuẩn khi truyền root + kiemFta',
     mockRes.loi.length === 0 && realRes.loi.length === 0);
 
-  // 4. Dựng gói dist/xuat-xu-fta.json & lọc tai_ngay
-  const built = dungXuatXuFta(so, ROOT, '2026-11-26');
-  const allValidItems = built.hiep_dinh.every((h) =>
+  // 4. Dựng gói dist/xuat-xu-fta.json (fta-psr@2) & đối chiếu vân tay SHA-256
+  const built = dungXuatXuFta(so, ROOT, '2026-12-01');
+  const allValidFtas = built.hiep_dinh.every((h) =>
     h.id === `fta:${h.ma_fta.toLowerCase()}`
     && HEX64.test(h.van)
     && Array.isArray(h.van_ban)
@@ -124,25 +205,105 @@ try {
       && v.slug
       && v.tinh_trang
       && VAI_TRO_VAN_BAN_FTA.includes(v.vai_tro)));
-  t('dungXuatXuFta: schema fta-psr@1, lop_du_lieu LUAT, id chuẩn, van SHA-256 & van_ban đầy đủ',
-    built.chuan_fta === 'fta-psr@1'
+
+  // Đối chiếu van_dieu thực tế từ tệp .dieu.jsonl cho điều khoản đầu tiên của mỗi nhóm quy tắc C/O
+  const allValidCoRules = built.quy_tac_tham_dinh_co.length === 8
+    && MA_QUY_TAC_CO_BAT_BUOC.every((m) => built.quy_tac_tham_dinh_co.some((r) => r.ma_quy_tac === m))
+    && built.quy_tac_tham_dinh_co.every((r) => {
+      const expectedId = `co-rule:${r.ma_quy_tac.toLowerCase().replace(/_/g, '-')}`;
+      if (r.id !== expectedId || !HEX64.test(r.van)) return false;
+      if (!Array.isArray(r.can_cu_dieu_khoan) || r.can_cu_dieu_khoan.length === 0) return false;
+      return r.can_cu_dieu_khoan.every((cc) => {
+        if (!HEX64.test(cc.van_dieu) || !cc.slug || !Number.isInteger(cc.dieu)) return false;
+        const lines = readFileSync(join(ROOT, 'data', 'dieu-khoan-day-du', `${cc.slug}.dieu.jsonl`), 'utf8').trim().split('\n');
+        const rec = lines.map((l) => JSON.parse(l)).find((x) => x.dieu === cc.dieu);
+        return Boolean(rec) && cc.van_dieu === tinhVanTay(rec.noi_dung);
+      });
+    });
+
+  const rawPsr = docBangPsr(ROOT);
+  const psrCountByFta = rawPsr.reduce((acc, r) => {
+    acc[r.ma_fta] = (acc[r.ma_fta] || 0) + 1;
+    return acc;
+  }, {});
+  const allValidPsr = built.tong_dong_psr === rawPsr.length
+    && built.tong_dong_psr >= 300
+    && ['ACFTA', 'ATIGA', 'RCEP', 'EVFTA'].every((f) => (psrCountByFta[f] || 0) >= 80)
+    && Object.entries(built.psr_theo_ma).every(([hs, arr]) =>
+      Array.isArray(arr)
+      && arr.length > 0
+      && arr.every((it) =>
+        it.ma_hs === hs
+        && it.id === `psr:${it.ma_fta.toLowerCase()}:${hs}`
+        && it.nut_bieu === `bieu:${hs}`
+        && [2, 4, 6].includes(it.cap_ma)
+        && TIEU_CHI_PSR.includes(it.tieu_chi)
+        && PHIEN_BAN_HS_PSR.includes(it.phien_ban_hs)
+        && HEX64.test(it.van)));
+
+  t('dungXuatXuFta: schema fta-psr@2, 20 FTA, 8 quy tắc C/O khớp van_dieu SHA-256 & >= 300 dòng PSR qua 4 FTA',
+    built.chuan_fta === 'fta-psr@2'
     && built.lop_du_lieu === 'LUAT'
     && built.luoc_do_phien_ban === LUOC_DO_PHIEN_BAN
-    && built.tong === built.hiep_dinh.length
-    && allValidItems);
+    && built.tong === 20
+    && built.tong_quy_tac_co === 8
+    && allValidFtas
+    && allValidCoRules
+    && allValidPsr);
 
+  // 5. Kiểm thử traPsrTheoMaHs: ưu tiên phân cấp 6 số > 4 số > 2 số + lọc maFta + lọc taiNgay
+  const evfta6 = traPsrTheoMaHs(built, '8443.31.11', { maFta: 'EVFTA' });
+  const evfta4 = traPsrTheoMaHs(built, '84821000', { maFta: 'EVFTA' });
+  const evfta2 = traPsrTheoMaHs(built, '84713000', { maFta: 'EVFTA' });
+  const acfta6 = traPsrTheoMaHs(built, '94031000', { maFta: 'ACFTA' });
+  const acfta4 = traPsrTheoMaHs(built, '39011000', { maFta: 'ACFTA' });
+  const acfta2 = traPsrTheoMaHs(built, '39201000', { maFta: 'ACFTA' });
+  t('traPsrTheoMaHs: khớp chính xác thứ tự ưu tiên phân cấp 6 số -> 4 số -> 2 số trên EVFTA và ACFTA',
+    evfta6.length === 1 && evfta6[0].cap_khop === 6 && evfta6[0].ma_hs === '844331' && evfta6[0].ma_hs_tra === '84433111'
+    && evfta4.length === 1 && evfta4[0].cap_khop === 4 && evfta4[0].ma_hs === '8482' && evfta4[0].cong_thuc.includes('40%')
+    && evfta2.length === 1 && evfta2[0].cap_khop === 2 && evfta2[0].ma_hs === '84' && evfta2[0].cong_thuc.includes('70%')
+    && acfta6.length === 1 && acfta6[0].cap_khop === 6 && acfta6[0].ma_hs === '940310' && acfta6[0].tieu_chi === 'RVC_HOAC_CTSH'
+    && acfta4.length === 1 && acfta4[0].cap_khop === 4 && acfta4[0].ma_hs === '3901' && acfta4[0].tieu_chi === 'RVC'
+    && acfta2.length === 1 && acfta2[0].cap_khop === 2 && acfta2[0].ma_hs === '39' && acfta2[0].tieu_chi === 'RVC_HOAC_CTH');
+
+  const multi2020 = traPsrTheoMaHs(built, '09011100', { taiNgay: '2020-01-01' });
+  const multi2025 = traPsrTheoMaHs(built, '09011100', { taiNgay: '2025-01-01' });
+  let badHsDateThrew = false;
+  try { traPsrTheoMaHs(built, '09011100', { taiNgay: '2025-02-29' }); } catch { badHsDateThrew = true; }
+  t('traPsrTheoMaHs: trả đủ 4 FTA tại 2025-01-01, loại EVFTA/RCEP tại 2020-01-01 và xử lý biên mã HS/taiNgay',
+    multi2020.map((r) => r.ma_fta).join(',') === 'ACFTA,ATIGA'
+    && multi2025.map((r) => r.ma_fta).join(',') === 'ACFTA,ATIGA,EVFTA,RCEP'
+    && traPsrTheoMaHs(built, '85').length === 0
+    && traPsrTheoMaHs(built, '85176').length === 0
+    && traPsrTheoMaHs(built, 'invalid').length === 0
+    && badHsDateThrew);
+
+  // 6. Kiểm thử traQuyTacThamDinhCo & locXuatXuFtaTaiNgay với VIFTA
+  const r3p = traQuyTacThamDinhCo(built, { maQuyTac: 'HOA_DON_BEN_THU_BA' });
+  const rRex = traQuyTacThamDinhCo(built, { maFta: 'EVFTA', tuKhoa: 'REX' });
+  const rKhongDau = traQuyTacThamDinhCo(built, { tuKhoa: 'lech ma hs' });
+  const rVifta = traQuyTacThamDinhCo(built, { maFta: 'VIFTA' });
+  t('traQuyTacThamDinhCo: lọc đúng theo maQuyTac, maFta và từ khóa Việt/Anh (có & không dấu)',
+    r3p.length === 1 && r3p[0].id === 'co-rule:hoa-don-ben-thu-ba'
+    && rRex.some((r) => r.ma_quy_tac === 'TU_CHUNG_NHAN_XUAT_XU')
+    && rKhongDau.some((r) => r.ma_quy_tac === 'SAI_KHAC_NHO_VA_LECH_MA_HS')
+    && rVifta.some((r) => r.ma_quy_tac === 'TU_CHUNG_NHAN_XUAT_XU')
+    && !rVifta.some((r) => r.ma_quy_tac === 'CO_GIAP_LUNG'));
+
+  const beforeVifta = locXuatXuFtaTaiNgay(built, '2024-11-16');
+  const onVifta = locXuatXuFtaTaiNgay(built, '2024-11-17');
   const asOf2020 = locXuatXuFtaTaiNgay(built, '2020-01-01');
-  const ma2020 = new Set(asOf2020.hiep_dinh.map((h) => h.ma_fta));
   let badDateThrew = false;
   try { locXuatXuFtaTaiNgay(built, '2026-13-40'); } catch { badDateThrew = true; }
-  t('locXuatXuFtaTaiNgay: lọc đúng FTA hiệu lực tại 2020-01-01 và chặn ngày sai',
-    ma2020.has('ATIGA') && ma2020.has('CPTPP') && !ma2020.has('EVFTA') && !ma2020.has('RCEP') && !ma2020.has('CEPA-UAE')
-    && asOf2020.tai_ngay === '2020-01-01'
-    && asOf2020.hiep_dinh.every((h) => h.van_ban.every((v) => 'tinh_trang_tai_ngay' in v && 'do_chinh_xac_ngay' in v))
+  t('locXuatXuFtaTaiNgay: lọc đúng hiệu lực VIFTA (2024-11-17), PSR tại 2020-01-01 và chặn ngày sai',
+    !beforeVifta.hiep_dinh.some((h) => h.ma_fta === 'VIFTA')
+    && onVifta.hiep_dinh.some((h) => h.ma_fta === 'VIFTA')
+    && asOf2020.tong_dong_psr < built.tong_dong_psr
+    && !Object.values(asOf2020.psr_theo_ma).flat().some((r) => r.ma_fta === 'RCEP' || r.ma_fta === 'EVFTA')
     && badDateThrew);
 
-  // 5. Tích hợp CLI: node tools/dung.mjs --out <tmp>
-  const tmpOut = mkdtempSync(join(tmpdir(), 'kb-w35-'));
+  // 7. Tích hợp CLI: node tools/dung.mjs --out <tmp>
+  const tmpOut = mkdtempSync(join(tmpdir(), 'kb-w39-'));
   tmpDirs.push(tmpOut);
   execFileSync('node', [join(ROOT, 'tools', 'dung.mjs'), '--out', tmpOut], { cwd: ROOT, encoding: 'utf8' });
   const distDir = join(tmpOut, 'dist');
@@ -151,8 +312,11 @@ try {
   const manifest = JSON.parse(readFileSync(join(distDir, 'manifest.json'), 'utf8'));
   const ftaSha = createHash('sha256').update(ftaBuf).digest('hex');
 
-  t('CLI tools/dung.mjs --out: ghi dist/xuat-xu-fta.json và manifest.json khớp SHA-256',
-    ftaJson.chuan_fta === 'fta-psr@1'
+  t('CLI tools/dung.mjs --out: ghi dist/xuat-xu-fta.json (fta-psr@2) và manifest.json khớp SHA-256',
+    ftaJson.chuan_fta === 'fta-psr@2'
+    && ftaJson.tong === 20
+    && ftaJson.tong_quy_tac_co === 8
+    && ftaJson.tong_dong_psr === rawPsr.length
     && manifest.tong_tep >= 9
     && manifest.tep['xuat-xu-fta.json']?.lop_du_lieu === 'LUAT'
     && manifest.tep['xuat-xu-fta.json']?.sha256 === ftaSha

@@ -1,0 +1,46 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 32/2022/TT-BCT
+loai: THONG_TU
+ten: Sửa đổi Thông tư số 05/2022/TT-BCT ngày 18 tháng 02 năm 2022 của Bộ trưởng Bộ Công Thương quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Đối tác Kinh tế toàn diện khu vực
+co_quan: BCT
+ngay_ban_hanh: '2022-11-18'
+hieu_luc_tu: '2023-01-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - xuat-xu-fta/quy-tac-xuat-xu
+  - xuat-xu-fta/hiep-dinh
+  - thue/bieu-thue-xnk
+quan_he:
+  sua_doi:
+    - so_hieu: 05/2022/TT-BCT
+      pham_vi: Điều 4 (thay thế Phụ lục I Quy tắc cụ thể mặt hàng sang HS 2022 và Phụ lục III Mẫu C/O RCEP)
+      tu_ngay: '2023-01-01'
+      can_cu: Điều 1
+  huong_dan:
+    - 31/2018/NĐ-CP
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=206947
+    truy_cap: '2026-12-01'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/12/32-bct.pdf
+    truy_cap: '2026-12-01'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/12/32-bct-kem-1.pdf
+    truy_cap: '2026-12-01'
+  - url: https://moit.gov.vn/tin-tuc/thong-bao/ban-hanh-thong-tu-so-32-2022-tt-bct-sua-doi-thong-tu-so-05-2022-tt-bct-quy-dinh-quy-tac-xuat-xu-hang-hoa-trong-hiep-dinh.html
+    truy_cap: '2026-12-01'
+  - url: https://moit.gov.vn/upload/2005517/fck/files/Thong_tu_32_2022_TT-BCT_quy_dinh_QTXX_trong_RCEP_58945.rar
+    truy_cap: '2026-12-01'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu vanban.chinhphu.vn (docid=206947) và gói toàn văn trên moit.gov.vn (Thứ trưởng Trần Quốc Khánh ký ngày 18-11-2022, kèm Phụ lục I PSR HS 2022 có lớp chữ đầy đủ): Điều 1 thay thế Phụ lục I (PSR HS 2022) và Phụ lục III (Mẫu C/O RCEP) của Thông tư 05/2022/TT-BCT; Điều 2 quy định có hiệu lực thi hành từ ngày 01-01-2023; đang CON_HIEU_LUC.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-01'
+  boi: antigravity@ozvietnam
+ghi_chu: Cập nhật Danh mục Quy tắc cụ thể mặt hàng (PSR) của Hiệp định RCEP theo phiên bản HS 2022 từ 01-01-2023.
+tu_khoa:
+  - rcep
+  - psr
+  - hs-2022
+toan_van:
+  - raw/download/moit.gov.vn/32-2022-tt-bct.pdf
+  - raw/download/moit.gov.vn/32-2022-tt-bct-body.txt
+  - raw/download/moit.gov.vn/32-2022-tt-bct-phu-luc-1.pdf

@@ -1,8 +1,8 @@
-# Sổ đăng ký pháp lý Xuất xứ hàng hóa & FTA của Việt Nam (chuan_fta: fta-psr@1)
-# Ranh giới tuyệt đối: CHỈ lưu sự thật pháp lý (mã FTA, đối tác, mẫu C/O, tự chứng nhận, văn bản dẫn chiếu).
+# Sổ đăng ký pháp lý Xuất xứ hàng hóa, Quy tắc thẩm định C/O & PSR FTA của Việt Nam (chuan_fta: fta-psr@2)
+# Ranh giới tuyệt đối: CHỈ lưu sự thật pháp lý (mã FTA, đối tác, mẫu C/O, tự chứng nhận, 8 nhóm quy tắc thẩm định C/O,
+# văn bản dẫn chiếu; bảng PSR theo mã HS nằm tại danh-muc/psr/*.csv).
 # KHÔNG lưu hay tính toán thuế suất ưu đãi FTA (thuộc phạm vi hs-code-api).
-chuan_fta: fta-psr@1
-
+chuan_fta: fta-psr@2
 van_ban_khung_chung:
   - so_hieu: 05/2017/QH14
     vai_tro: HIEP_DINH
@@ -22,7 +22,6 @@ van_ban_khung_chung:
     vai_tro: THU_TUC
   - so_hieu: 467/QĐ-CHQ
     vai_tro: THU_TUC
-
 hiep_dinh:
   - ma_fta: ATIGA
     ten_hiep_dinh: Hiệp định Thương mại Hàng hóa ASEAN (ATIGA)
@@ -50,10 +49,9 @@ hiep_dinh:
       - so_hieu: 126/2022/NĐ-CP
         vai_tro: BIEU_THUE_UU_DAI
     ghi_chu_phap_ly: >-
-      Chấp nhận C/O mẫu D bản giấy, e-Form D qua Cơ chế Một cửa ASEAN (ASW) và chứng từ tự chứng nhận
-      xuất xứ của nhà xuất khẩu đủ điều kiện (mã CE) theo Phụ lục I Thông tư 10/2022/TT-BCT và Điều 11
-      Thông tư 33/2023/TT-BTC. Thông tư gốc 22/2016/TT-BCT chưa có trong sổ đăng ký.
-
+      Chấp nhận C/O mẫu D bản giấy, e-Form D qua Cơ chế Một cửa ASEAN (ASW) và chứng từ tự chứng nhận xuất xứ
+      của nhà xuất khẩu đủ điều kiện (mã CE) theo Phụ lục I Thông tư 10/2022/TT-BCT và Điều 11 Thông tư
+      33/2023/TT-BTC. Thông tư gốc 22/2016/TT-BCT chưa có trong sổ đăng ký.
   - ma_fta: ACFTA
     ten_hiep_dinh: Hiệp định Thương mại hàng hóa ASEAN – Trung Quốc (ACFTA)
     doi_tac:
@@ -78,9 +76,8 @@ hiep_dinh:
       - so_hieu: 118/2022/NĐ-CP
         vai_tro: BIEU_THUE_UU_DAI
     ghi_chu_phap_ly: >-
-      Thông tư 12/2019/TT-BCT là bộ quy tắc xuất xứ C/O mẫu E đang có hiệu lực (thay thế 36/2010/TT-BCT
-      và 12/2007/QĐ-BTM).
-
+      Thông tư 12/2019/TT-BCT là bộ quy tắc xuất xứ C/O mẫu E đang có hiệu lực (thay thế 36/2010/TT-BCT và
+      12/2007/QĐ-BTM).
   - ma_fta: AKFTA
     ten_hiep_dinh: Hiệp định Thương mại Hàng hóa ASEAN – Hàn Quốc (AKFTA)
     doi_tac:
@@ -97,7 +94,9 @@ hiep_dinh:
     mau_co:
       - Form AK
     tu_chung_nhan: false
-    de_minimis_mac_dinh: 10% trị giá FOB đối với hàng hóa không thuộc Chương 50–63 (điểm a khoản 1 Điều 13 Thông tư 49/2025/TT-BCT)
+    de_minimis_mac_dinh: >-
+      10% trị giá FOB đối với hàng hóa không thuộc Chương 50–63 (điểm a khoản 1 Điều 13 Thông tư
+      49/2025/TT-BCT)
     hieu_luc_tu: '2007-06-01'
     van_ban_xuat_xu:
       - so_hieu: 49/2025/TT-BCT
@@ -107,9 +106,8 @@ hiep_dinh:
       - so_hieu: 119/2022/NĐ-CP
         vai_tro: BIEU_THUE_UU_DAI
     ghi_chu_phap_ly: >-
-      Hàng hóa sản xuất tại Khu công nghiệp Khai Thành (GIC) áp dụng Điều 6 Nghị định 119/2022/NĐ-CP
-      (C/O mẫu AK ghi 'Rule 6' tại ô số 8) và Điều 9 Thông tư 49/2025/TT-BCT (hiệu lực từ 01/05/2026).
-
+      Hàng hóa sản xuất tại Khu công nghiệp Khai Thành (GIC) áp dụng Điều 6 Nghị định 119/2022/NĐ-CP (C/O mẫu
+      AK ghi 'Rule 6' tại ô số 8) và Điều 9 Thông tư 49/2025/TT-BCT (hiệu lực từ 01/05/2026).
   - ma_fta: AJCEP
     ten_hiep_dinh: Hiệp định Đối tác kinh tế toàn diện ASEAN – Nhật Bản (AJCEP)
     doi_tac:
@@ -132,9 +130,8 @@ hiep_dinh:
       - so_hieu: 120/2022/NĐ-CP
         vai_tro: BIEU_THUE_UU_DAI
     ghi_chu_phap_ly: >-
-      Thông tư quy tắc xuất xứ chuyên biệt (37/2022/TT-BCT theo Phụ lục I Thông tư 40/2025/TT-BCT)
-      chưa có trong sổ đăng ký; điều kiện chứng nhận C/O mẫu AJ nêu tại khoản 3 Điều 4 Nghị định 120/2022/NĐ-CP.
-
+      Thông tư quy tắc xuất xứ chuyên biệt (37/2022/TT-BCT theo Phụ lục I Thông tư 40/2025/TT-BCT) chưa có
+      trong sổ đăng ký; điều kiện chứng nhận C/O mẫu AJ nêu tại khoản 3 Điều 4 Nghị định 120/2022/NĐ-CP.
   - ma_fta: VJEPA
     ten_hiep_dinh: Hiệp định Đối tác kinh tế Việt Nam – Nhật Bản (VJEPA)
     doi_tac:
@@ -149,10 +146,9 @@ hiep_dinh:
       - so_hieu: 124/2022/NĐ-CP
         vai_tro: BIEU_THUE_UU_DAI
     ghi_chu_phap_ly: >-
-      Hàng nhập khẩu từ Nhật Bản sử dụng C/O mẫu JV (khoản 3 Điều 4 Nghị định 124/2022/NĐ-CP);
-      hàng từ khu phi thuế quan Việt Nam vào nội địa và hàng xuất khẩu từ Việt Nam sử dụng C/O mẫu VJ
-      (Điều 5 Nghị định 124/2022/NĐ-CP, Phụ lục I Thông tư 40/2025/TT-BCT). Thông tư 10/2009/TT-BCT chưa có trong sổ.
-
+      Hàng nhập khẩu từ Nhật Bản sử dụng C/O mẫu JV (khoản 3 Điều 4 Nghị định 124/2022/NĐ-CP); hàng từ khu phi
+      thuế quan Việt Nam vào nội địa và hàng xuất khẩu từ Việt Nam sử dụng C/O mẫu VJ (Điều 5 Nghị định
+      124/2022/NĐ-CP, Phụ lục I Thông tư 40/2025/TT-BCT). Thông tư 10/2009/TT-BCT chưa có trong sổ.
   - ma_fta: AANZFTA
     ten_hiep_dinh: Hiệp định thành lập Khu vực Thương mại tự do ASEAN – Ôt-xtrây-lia – Niu Di-lân (AANZFTA)
     doi_tac:
@@ -176,9 +172,8 @@ hiep_dinh:
       - so_hieu: 121/2022/NĐ-CP
         vai_tro: BIEU_THUE_UU_DAI
     ghi_chu_phap_ly: >-
-      Thông tư quy tắc xuất xứ chuyên biệt (31/2015/TT-BCT theo Phụ lục I Thông tư 40/2025/TT-BCT)
-      chưa có trong sổ đăng ký; điều kiện chứng nhận C/O mẫu AANZ nêu tại khoản 3 Điều 4 Nghị định 121/2022/NĐ-CP.
-
+      Thông tư quy tắc xuất xứ chuyên biệt (31/2015/TT-BCT theo Phụ lục I Thông tư 40/2025/TT-BCT) chưa có
+      trong sổ đăng ký; điều kiện chứng nhận C/O mẫu AANZ nêu tại khoản 3 Điều 4 Nghị định 121/2022/NĐ-CP.
   - ma_fta: AIFTA
     ten_hiep_dinh: Hiệp định Thương mại hàng hóa ASEAN – Ấn Độ (AIFTA)
     doi_tac:
@@ -201,9 +196,8 @@ hiep_dinh:
       - so_hieu: 122/2022/NĐ-CP
         vai_tro: BIEU_THUE_UU_DAI
     ghi_chu_phap_ly: >-
-      Thông tư quy tắc xuất xứ chuyên biệt (15/2010/TT-BCT theo Phụ lục I Thông tư 40/2025/TT-BCT)
-      chưa có trong sổ đăng ký; điều kiện chứng nhận C/O mẫu AI nêu tại khoản 3 Điều 4 Nghị định 122/2022/NĐ-CP.
-
+      Thông tư quy tắc xuất xứ chuyên biệt (15/2010/TT-BCT theo Phụ lục I Thông tư 40/2025/TT-BCT) chưa có
+      trong sổ đăng ký; điều kiện chứng nhận C/O mẫu AI nêu tại khoản 3 Điều 4 Nghị định 122/2022/NĐ-CP.
   - ma_fta: VCFTA
     ten_hiep_dinh: Hiệp định Thương mại tự do Việt Nam – Chi-lê (VCFTA)
     doi_tac:
@@ -217,9 +211,8 @@ hiep_dinh:
       - so_hieu: 112/2022/NĐ-CP
         vai_tro: BIEU_THUE_UU_DAI
     ghi_chu_phap_ly: >-
-      Thông tư quy tắc xuất xứ chuyên biệt (31/2013/TT-BCT theo Phụ lục I Thông tư 40/2025/TT-BCT)
-      chưa có trong sổ đăng ký.
-
+      Thông tư quy tắc xuất xứ chuyên biệt (31/2013/TT-BCT theo Phụ lục I Thông tư 40/2025/TT-BCT) chưa có
+      trong sổ đăng ký.
   - ma_fta: VKFTA
     ten_hiep_dinh: Hiệp định Thương mại Tự do Việt Nam – Hàn Quốc (VKFTA)
     doi_tac:
@@ -234,11 +227,10 @@ hiep_dinh:
       - so_hieu: 125/2022/NĐ-CP
         vai_tro: BIEU_THUE_UU_DAI
     ghi_chu_phap_ly: >-
-      Hàng nhập từ Hàn Quốc dùng C/O mẫu KV (khoản 3 Điều 4 Nghị định 125/2022/NĐ-CP); hàng từ khu phi thuế quan
-      vào nội địa và hàng xuất khẩu từ Việt Nam dùng C/O mẫu VK (Điều 5 Nghị định 125/2022/NĐ-CP, Phụ lục I
-      Thông tư 40/2025/TT-BCT). Hàng GIC (KCN Khai Thành) áp dụng Điều 6 Nghị định 125/2022/NĐ-CP. Thông tư
+      Hàng nhập từ Hàn Quốc dùng C/O mẫu KV (khoản 3 Điều 4 Nghị định 125/2022/NĐ-CP); hàng từ khu phi thuế
+      quan vào nội địa và hàng xuất khẩu từ Việt Nam dùng C/O mẫu VK (Điều 5 Nghị định 125/2022/NĐ-CP, Phụ lục
+      I Thông tư 40/2025/TT-BCT). Hàng GIC (KCN Khai Thành) áp dụng Điều 6 Nghị định 125/2022/NĐ-CP. Thông tư
       40/2015/TT-BCT chưa có trong sổ.
-
   - ma_fta: VN-EAEU
     ten_hiep_dinh: Hiệp định Thương mại tự do giữa Việt Nam và Liên minh Kinh tế Á – Âu (VN-EAEU FTA)
     doi_tac:
@@ -258,9 +250,8 @@ hiep_dinh:
       - so_hieu: 113/2022/NĐ-CP
         vai_tro: BIEU_THUE_UU_DAI
     ghi_chu_phap_ly: >-
-      Thông tư gốc 21/2016/TT-BCT chưa có trong sổ; Thông tư 11/2018/TT-BCT sửa đổi Điều 3 và thay thế
-      Phụ lục II (Quy tắc cụ thể mặt hàng - PSR) của 21/2016/TT-BCT.
-
+      Thông tư gốc 21/2016/TT-BCT chưa có trong sổ; Thông tư 11/2018/TT-BCT sửa đổi Điều 3 và thay thế Phụ lục
+      II (Quy tắc cụ thể mặt hàng - PSR) của 21/2016/TT-BCT.
   - ma_fta: CPTPP
     ten_hiep_dinh: Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương (CPTPP)
     doi_tac:
@@ -296,11 +287,10 @@ hiep_dinh:
       - so_hieu: 77/2023/NĐ-CP
         vai_tro: THU_TUC
     ghi_chu_phap_ly: >-
-      Việt Nam cấp C/O mẫu CPTPP cho hàng xuất khẩu (khoản 2 Điều 4 Thông tư 03/2019/TT-BCT); hàng nhập khẩu từ
-      nước thành viên sử dụng chứng từ chứng nhận xuất xứ theo Hiệp định CPTPP (bao gồm tự chứng nhận từ đối tác).
-      Nghị định 13/2025/NĐ-CP mở rộng lộ trình cho Vương quốc Anh từ 15/12/2024; Nghị định 77/2023/NĐ-CP quản lý
-      hàng hóa tân trang theo CPTPP.
-
+      Việt Nam cấp C/O mẫu CPTPP cho hàng xuất khẩu (khoản 2 Điều 4 Thông tư 03/2019/TT-BCT); hàng nhập khẩu
+      từ nước thành viên sử dụng chứng từ chứng nhận xuất xứ theo Hiệp định CPTPP (bao gồm tự chứng nhận từ
+      đối tác). Nghị định 13/2025/NĐ-CP mở rộng lộ trình cho Vương quốc Anh từ 15/12/2024; Nghị định
+      77/2023/NĐ-CP quản lý hàng hóa tân trang theo CPTPP.
   - ma_fta: AHKFTA
     ten_hiep_dinh: Hiệp định Thương mại Tự do ASEAN – Hồng Kông, Trung Quốc (AHKFTA)
     doi_tac:
@@ -323,9 +313,8 @@ hiep_dinh:
       - so_hieu: 123/2022/NĐ-CP
         vai_tro: BIEU_THUE_UU_DAI
     ghi_chu_phap_ly: >-
-      Thông tư quy tắc xuất xứ chuyên biệt (21/2019/TT-BCT theo Phụ lục I Thông tư 40/2025/TT-BCT)
-      chưa có trong sổ đăng ký; điều kiện chứng nhận C/O mẫu AHK nêu tại khoản 3 Điều 4 Nghị định 123/2022/NĐ-CP.
-
+      Thông tư quy tắc xuất xứ chuyên biệt (21/2019/TT-BCT theo Phụ lục I Thông tư 40/2025/TT-BCT) chưa có
+      trong sổ đăng ký; điều kiện chứng nhận C/O mẫu AHK nêu tại khoản 3 Điều 4 Nghị định 123/2022/NĐ-CP.
   - ma_fta: VN-CUBA
     ten_hiep_dinh: Hiệp định Thương mại Việt Nam – Cuba
     doi_tac:
@@ -339,9 +328,8 @@ hiep_dinh:
       - so_hieu: 114/2022/NĐ-CP
         vai_tro: BIEU_THUE_UU_DAI
     ghi_chu_phap_ly: >-
-      Thông tư quy tắc xuất xứ chuyên biệt (08/2020/TT-BCT theo Phụ lục I Thông tư 40/2025/TT-BCT)
-      chưa có trong sổ đăng ký.
-
+      Thông tư quy tắc xuất xứ chuyên biệt (08/2020/TT-BCT theo Phụ lục I Thông tư 40/2025/TT-BCT) chưa có
+      trong sổ đăng ký.
   - ma_fta: EVFTA
     ten_hiep_dinh: Hiệp định Thương mại tự do Việt Nam – Liên minh châu Âu (EVFTA)
     doi_tac:
@@ -352,7 +340,9 @@ hiep_dinh:
     mau_co:
       - Form EUR.1
     tu_chung_nhan: true
-    de_minimis_mac_dinh: null
+    de_minimis_mac_dinh: >-
+      10% giá xuất xưởng của sản phẩm (Chương 2 và Chương 4–24 trừ Chương 16 áp dụng 10% giá xuất xưởng hoặc
+      10% trọng lượng sản phẩm; Chương 50–63 áp dụng Chú giải 6, 7 Phụ lục I — Điều 8 Thông tư 11/2020/TT-BCT)
     hieu_luc_tu: '2020-08-01'
     van_ban_xuat_xu:
       - so_hieu: 102/2020/QH14
@@ -361,15 +351,17 @@ hiep_dinh:
         vai_tro: DAU_MOI
       - so_hieu: 126/QĐ-TTg
         vai_tro: DAU_MOI
+      - so_hieu: 11/2020/TT-BCT
+        vai_tro: QUY_TAC_XUAT_XU
       - so_hieu: 41/2022/TT-BCT
         vai_tro: QUY_TAC_XUAT_XU
       - so_hieu: 116/2022/NĐ-CP
         vai_tro: BIEU_THUE_UU_DAI
     ghi_chu_phap_ly: >-
-      Chấp nhận C/O mẫu EUR.1 và chứng từ tự chứng nhận xuất xứ theo cơ chế mã REX (Điều 11 Thông tư
-      33/2023/TT-BTC). Thông tư gốc 11/2020/TT-BCT chưa có trong sổ; Thông tư 41/2022/TT-BCT sửa đổi Phụ lục II
-      của Thông tư 11/2020/TT-BCT.
-
+      Chấp nhận C/O mẫu EUR.1 và chứng từ tự chứng nhận xuất xứ theo cơ chế mã REX (Điều 19, Điều 24 Thông tư
+      11/2020/TT-BCT và Điều 11 Thông tư 33/2023/TT-BTC) hoặc tự chứng nhận của nhà xuất khẩu bất kỳ cho lô
+      hàng không quá 6.000 EUR. Thông tư 41/2022/TT-BCT sửa đổi Phụ lục II của Thông tư 11/2020/TT-BCT từ
+      20/02/2023.
   - ma_fta: UKVFTA
     ten_hiep_dinh: Hiệp định Thương mại tự do Việt Nam – Vương quốc Anh và Bắc Ai-len (UKVFTA)
     doi_tac:
@@ -383,10 +375,9 @@ hiep_dinh:
       - so_hieu: 117/2022/NĐ-CP
         vai_tro: BIEU_THUE_UU_DAI
     ghi_chu_phap_ly: >-
-      Chấp nhận C/O mẫu EUR.1 UK (Phụ lục I Thông tư 40/2025/TT-BCT) và chứng từ tự chứng nhận xuất xứ theo
-      mã EORI (Điều 11 Thông tư 33/2023/TT-BTC). Hiệp định áp dụng tạm thời từ 01/01/2021 và có hiệu lực chính
+      Chấp nhận C/O mẫu EUR.1 UK (Phụ lục I Thông tư 40/2025/TT-BCT) và chứng từ tự chứng nhận xuất xứ theo mã
+      EORI (Điều 11 Thông tư 33/2023/TT-BTC). Hiệp định áp dụng tạm thời từ 01/01/2021 và có hiệu lực chính
       thức từ 01/05/2021. Thông tư 02/2021/TT-BCT chưa có trong sổ đăng ký.
-
   - ma_fta: RCEP
     ten_hiep_dinh: Hiệp định Đối tác Kinh tế Toàn diện Khu vực (RCEP)
     doi_tac:
@@ -406,7 +397,9 @@ hiep_dinh:
     mau_co:
       - Form RCEP
     tu_chung_nhan: true
-    de_minimis_mac_dinh: null
+    de_minimis_mac_dinh: >-
+      10% trị giá FOB đối với Chương 01–97; riêng Chương 50–63 áp dụng 10% trị giá FOB hoặc 10% tổng trọng
+      lượng hàng hóa (khoản 1 Điều 11 Thông tư 05/2022/TT-BCT)
     hieu_luc_tu: '2022-01-01'
     van_ban_xuat_xu:
       - so_hieu: 18/NQ-CP
@@ -415,13 +408,45 @@ hiep_dinh:
         vai_tro: DAU_MOI
       - so_hieu: 328/QĐ-TTg
         vai_tro: DAU_MOI
+      - so_hieu: 05/2022/TT-BCT
+        vai_tro: QUY_TAC_XUAT_XU
+      - so_hieu: 32/2022/TT-BCT
+        vai_tro: QUY_TAC_XUAT_XU
       - so_hieu: 129/2022/NĐ-CP
         vai_tro: BIEU_THUE_UU_DAI
     ghi_chu_phap_ly: >-
-      Chấp nhận C/O mẫu RCEP và chứng từ tự chứng nhận xuất xứ của nhà xuất khẩu đủ điều kiện (mã CE theo Điều 11
-      Thông tư 33/2023/TT-BTC). Lưu ý cơ chế khác biệt thuế suất theo nước xuất xứ tại Điều 6 Nghị định
-      129/2022/NĐ-CP (áp dụng cho Indonesia từ 02/01/2023). Thông tư 05/2022/TT-BCT chưa có trong sổ.
-
+      Chấp nhận C/O mẫu RCEP và chứng từ tự chứng nhận xuất xứ của nhà xuất khẩu đủ điều kiện (mã CE theo Điều
+      19, Điều 20 Thông tư 05/2022/TT-BCT và Điều 11 Thông tư 33/2023/TT-BTC). Thông tư 32/2022/TT-BCT cập
+      nhật Phụ lục I (PSR sang phiên bản HS 2022) và Phụ lục III từ ngày 01/01/2023; lưu ý cơ chế khác biệt
+      thuế suất theo nước xuất xứ tại Điều 6 Nghị định 129/2022/NĐ-CP.
+  - ma_fta: VIFTA
+    ten_hiep_dinh: >-
+      Hiệp định Thương mại tự do giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Nhà nước
+      I-xra-en (VIFTA)
+    doi_tac:
+      - Nhà nước Israel
+    mau_co:
+      - Form VIFTA
+      - Form VI
+    tu_chung_nhan: true
+    de_minimis_mac_dinh: >-
+      10% giá xuất xưởng (hoặc 10% trọng lượng đối với Chương 15–24); riêng Chương 50–63 không quá 10% tổng
+      trọng lượng xơ hoặc sợi không có xuất xứ của thành phần quyết định phân loại (Điều 8 Thông tư
+      11/2024/TT-BCT)
+    hieu_luc_tu: '2024-11-17'
+    van_ban_xuat_xu:
+      - so_hieu: 11/2024/TT-BCT
+        vai_tro: QUY_TAC_XUAT_XU
+      - so_hieu: 131/2024/NĐ-CP
+        vai_tro: BIEU_THUE_UU_DAI
+    ghi_chu_phap_ly: >-
+      Thông tư 11/2024/TT-BCT quy định Quy tắc xuất xứ hàng hóa trong Hiệp định VIFTA có hiệu lực từ ngày
+      17/11/2024 (Điều 35; khoản 5 Điều 21 cho phép cấp sau C/O trong vòng 06 tháng kể từ ngày Hiệp định VIFTA
+      có hiệu lực); Nghị định 131/2024/NĐ-CP quy định Biểu thuế nhập khẩu ưu đãi đặc biệt giai đoạn 2024–2027
+      hiệu lực từ ngày 15/10/2024 đến hết ngày 31/12/2027. Chấp nhận C/O mẫu VIFTA (còn ghi là C/O mẫu VI tại
+      Phụ lục I Thông tư 40/2025/TT-BCT), chứng từ tự chứng nhận xuất xứ của nhà xuất khẩu đủ điều kiện đối
+      với hàng nhập khẩu từ Israel (Điều 23 Thông tư 11/2024/TT-BCT) và tự chứng nhận của nhà xuất khẩu bất kỳ
+      cho lô hàng trị giá không quá 1.000 USD (khoản 1 Điều 24 Thông tư 11/2024/TT-BCT).
   - ma_fta: VN-LAO
     ten_hiep_dinh: Hiệp định Thương mại Việt Nam – Lào
     doi_tac:
@@ -437,7 +462,6 @@ hiep_dinh:
     ghi_chu_phap_ly: >-
       Nghị định 206/2025/NĐ-CP thực hiện Hiệp định Thương mại Việt Nam – Lào giai đoạn 2025–2030 (hết hiệu lực
       sau ngày 24/02/2030 theo khoản 1 Điều 9), bãi bỏ Nghị định 127/2022/NĐ-CP; yêu cầu C/O mẫu S.
-
   - ma_fta: VN-CAMPUCHIA
     ten_hiep_dinh: Bản Thỏa thuận thúc đẩy thương mại song phương Việt Nam – Campuchia
     doi_tac:
@@ -452,10 +476,9 @@ hiep_dinh:
       - so_hieu: 56/2026/NĐ-CP
         vai_tro: BIEU_THUE_UU_DAI
     ghi_chu_phap_ly: >-
-      Bản Thỏa thuận giai đoạn 2025–2026 (hiệu lực Nghị định 56/2026/NĐ-CP đến hết ngày 31/12/2026); hàng nhập khẩu
-      từ Campuchia yêu cầu C/O mẫu S và thông quan qua đúng 23 cặp cửa khẩu tại Phụ lục III (xuất khẩu từ Việt Nam
-      sử dụng C/O mẫu X theo Phụ lục I Thông tư 40/2025/TT-BCT).
-
+      Bản Thỏa thuận giai đoạn 2025–2026 (hiệu lực Nghị định 56/2026/NĐ-CP đến hết ngày 31/12/2026); hàng nhập
+      khẩu từ Campuchia yêu cầu C/O mẫu S và thông quan qua đúng 23 cặp cửa khẩu tại Phụ lục III (xuất khẩu từ
+      Việt Nam sử dụng C/O mẫu X theo Phụ lục I Thông tư 40/2025/TT-BCT).
   - ma_fta: CEPA-UAE
     ten_hiep_dinh: Hiệp định Đối tác kinh tế toàn diện Việt Nam – Các Tiểu vương quốc Ả-rập Thống nhất (CEPA)
     doi_tac:
@@ -471,6 +494,1074 @@ hiep_dinh:
       - so_hieu: 143/2026/NĐ-CP
         vai_tro: BIEU_THUE_UU_DAI
     ghi_chu_phap_ly: >-
-      Áp dụng hồi tố từ ngày 03/02/2026 theo khoản 2 Điều 36 Thông tư 24/2026/TT-BCT và khoản 2 Điều 6 Nghị định
-      143/2026/NĐ-CP. Chấp nhận C/O mẫu UAE-VN, tự chứng nhận của nhà xuất khẩu đủ điều kiện và tự chứng nhận của
-      nhà xuất khẩu bất kỳ cho lô hàng trị giá không quá 500 USD (Điều 22, Điều 24 Thông tư 24/2026/TT-BCT).
+      Áp dụng hồi tố từ ngày 03/02/2026 theo khoản 2 Điều 36 Thông tư 24/2026/TT-BCT và khoản 2 Điều 6 Nghị
+      định 143/2026/NĐ-CP. Chấp nhận C/O mẫu UAE-VN, tự chứng nhận của nhà xuất khẩu đủ điều kiện và tự chứng
+      nhận của nhà xuất khẩu bất kỳ cho lô hàng trị giá không quá 500 USD (Điều 22, Điều 24 Thông tư
+      24/2026/TT-BCT).
+quy_tac_tham_dinh_co:
+  - ma_quy_tac: HOA_DON_BEN_THU_BA
+    ten_quy_tac: Hóa đơn thương mại do bên thứ ba phát hành (Third-party / Third-country / Non-party invoicing)
+    tu_khoa:
+      - hóa đơn bên thứ ba
+      - hóa đơn nước thứ ba
+      - third party invoice
+      - third-party invoicing
+      - third country invoicing
+      - non-party invoicing
+      - ô số 13 third party
+      - ô số 10 hóa đơn
+    ap_dung_fta:
+      - ATIGA
+      - ACFTA
+      - AKFTA
+      - AJCEP
+      - VJEPA
+      - AANZFTA
+      - AIFTA
+      - VCFTA
+      - VKFTA
+      - VN-EAEU
+      - CPTPP
+      - AHKFTA
+      - EVFTA
+      - UKVFTA
+      - RCEP
+      - VIFTA
+      - CEPA-UAE
+    dieu_kien_chap_nhan: >-
+      Hàng hóa đáp ứng đầy đủ quy tắc xuất xứ và vận chuyển trực tiếp theo FTA tương ứng; nhà xuất khẩu và
+      người nhận hàng đặt trụ sở tại các Nước thành viên; trên C/O đánh dấu đúng ô 'Third Party Invoicing' /
+      'Third Country Invoicing' / 'Non-party invoicing' (ví dụ Ô số 13 trên C/O mẫu D/E/AK), ghi rõ tên và
+      quốc gia của công ty phát hành hóa đơn bên thứ ba (tại Ô số 7) và số hóa đơn gốc hoặc hóa đơn bên thứ ba
+      theo quy định từng mẫu C/O; đối với EVFTA/RCEP, nhà bán hàng phát hành hóa đơn được phép đặt trụ sở
+      ngoài lãnh thổ Nước thành viên miễn chứng từ xuất xứ hợp lệ.
+    loi_bac_co_thuong_gap: >-
+      Quên tích ô 'Third Party Invoicing' trên C/O mẫu E/D/AK khi người phát hành hóa đơn thương mại khác nhà
+      xuất khẩu đứng tên Ô số 1; thiếu tên hoặc địa chỉ/quốc gia của công ty phát hành hóa đơn trung gian tại
+      Ô số 7; nhầm giao dịch mua bán 3 bên với trường hợp ủy quyền xuất khẩu nội địa cùng một quốc gia; hoặc
+      đối với chứng từ tự chứng nhận xuất xứ EVFTA (REX), lại ghi lời văn tự chứng nhận trên hóa đơn của
+      thương nhân nước thứ ba thay vì trên phiếu giao hàng/phiếu đóng gói của nhà xuất khẩu EU.
+    can_cu_dieu_khoan:
+      - id_dieu: vb:12-2019-tt-bct:d:33
+        so_hieu: 12/2019/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 33. Hóa đơn do bên thứ ba phát hành Cơ quan hải quan Nước thành viên nhập khẩu chấp nhận C/O
+          mẫu E trong trường hợp hóa đơn thương mại được phát hành bởi một công ty có trụ sở đặt tại một nước
+          thứ ba hoặc bởi một nhà xuất khẩu của Nước thành viên ACFTA đại diện cho công ty đó, với điều kiện
+          hàng hóa đáp ứng các quy định về quy tắc xuất xứ hàng hóa trong ACFTA. Hóa đơn do bên thứ ba phát
+          hành có thể là hóa đơn của một Nước thành viên ACFTA hoặc của một nước không phải là Nước thành viên
+          ACFTA. Số hóa đơn đầu tiên hoặc số hóa đơn của bên thứ ba được khai báo tại Ô số 10 của C/O mẫu E.
+          Nhà xuất khẩu và người nhận hàng phải có trụ sở đặt tại các Nước thành viên ACFTA và hóa đơn bên thứ
+          ba được đính kèm C/O mẫu E khi xuất trình cho cơ quan hải quan Nước thành viên nhập khẩu.
+      - id_dieu: vb:05-2022-tt-bct:d:23
+        so_hieu: 05/2022/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 23. Hóa đơn bên thứ ba Cơ quan hải quan của nước thành viên nhập khẩu không từ chối cho hưởng
+          ưu đãi thuê quan trong trường hợp hóa đơn thương mại không được phát hành bởi nhà xuât khẩu hoặc nhà
+          sản xuất với điều kiện hàng hóa đáp ứng quy täc xuất xứ hàng hóa tại Thông tư này.
+      - id_dieu: vb:49-2025-tt-bct:d:38
+        so_hieu: 49/2025/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 38. Hóa đơn do nước thứ ba phát hành 1. Cơ quan hải quan của Nước thành viên nhập khẩu chấp
+          nhận C/O mẫu AK trong trường hợp hóa đơn thương mại được phát hành bởi một công ty có trụ sở đặt tại
+          nước thứ ba hoặc bởi một nhà xuất khẩu đại diện cho công ty đó, với điều kiện hàng hóa đáp ứng các
+          quy định về quy tắc xuất xứ hàng hóa tại Thông tư này. 2. Nhà xuất khẩu hàng hóa phải thể hiện cụm
+          từ “Third Country Invoicing” và thông tin về tên và nước của công ty phát hành hóa đơn nước thứ ba
+          trên C/O mẫu AK.
+      - id_dieu: vb:24-2026-tt-bct:d:31
+        so_hieu: 24/2026/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 31. Hóa đơn của Nước không phải thành viên 1. Cơ quan hải quan của Nước thành viên nhập khẩu
+          không từ chối cho hưởng ưu đãi thuế quan vì hóa đơn được phát hành bởi một Nước không phải thành
+          viên và không bởi nhà xuất khẩu hoặc nhà sản xuất của Nước thành viên xuất khâu với điều kiện hàng
+          hóa đáp ứng quy định tại Thông tư này. 2. Nhà xuất khâu thê hiện “non-party invoicing” và các thông
+          tin như tên và nước của công ty phát hành hoá đơn thương mại phải được thé hiện trên C/O theo quy
+          định tại Phụ lục II ban hành kèm theo Thông tư này hoặc trên Chứng từ tự chứng nhận xuất xứ hàng hóa
+          của nhà xuất khẩu đủ điều kiện theo quy định tai Phụ luc III ban hành kèm theo Thông tu này. 3. Nhà
+          xuất khâu không cần phải là người bán hàng phát hành hóa đơn thương mại cho lô hàng. Người bán hàng
+          có thê ở tại lãnh thô của một Nước không phải thành viên.
+      - id_dieu: vb:11-2020-tt-bct:d:3
+        so_hieu: 11/2020/TT-BCT
+        trich_dan_nguyen_van: >-
+          5. “Nhà xuất khẩu” là cá nhân, tổ chức có trụ sở đặt tại Nước thành viên xuất khẩu, xuất khẩu hàng
+          hóa sang Nước thành viên khác, có khả năng chứng minh được xuất xứ của hàng hóa. Nhà xuất khẩu có
+          thể là nhà sản xuất hoặc người thực hiện thủ tục xuất khẩu. Nhà xuất khẩu không nhất thiết là người
+          bán hàng mà phát hành hóa đơn cho lô hàng (hóa đơn bên thứ ba). Người bán hàng được phép đặt trụ sở
+          tại lãnh thổ của nước không phải thành viên EVFTA.
+  - ma_quy_tac: VAN_CHUYEN_TRUC_TIEP_QUA_CANH
+    ten_quy_tac: Vận chuyển trực tiếp, quá cảnh/chuyển tải qua nước thứ ba & chứng từ chứng minh giữ nguyên xuất xứ
+    tu_khoa:
+      - vận chuyển trực tiếp
+      - vận tải trực tiếp
+      - quá cảnh
+      - chuyển tải
+      - non-manipulation certificate
+      - giấy xác nhận không gia công
+      - through bill of lading
+      - vận đơn chở suốt
+      - hàng không thay đổi xuất xứ
+    ap_dung_fta:
+      - ATIGA
+      - ACFTA
+      - AKFTA
+      - AJCEP
+      - VJEPA
+      - AANZFTA
+      - AIFTA
+      - VCFTA
+      - VKFTA
+      - VN-EAEU
+      - CPTPP
+      - AHKFTA
+      - VN-CUBA
+      - EVFTA
+      - UKVFTA
+      - RCEP
+      - VN-LAO
+      - VN-CAMPUCHIA
+      - CEPA-UAE
+      - VIFTA
+    dieu_kien_chap_nhan: >-
+      Hàng hóa vận chuyển thẳng từ Nước thành viên xuất khẩu đến Việt Nam; nếu quá cảnh hoặc chuyển tải qua
+      một hoặc nhiều nước không phải thành viên FTA thì việc quá cảnh phải cần thiết vì lý do địa lý hoặc yêu
+      cầu vận tải, hàng hóa không tham gia giao dịch thương mại hay tiêu thụ tại nước quá cảnh, không trải qua
+      công đoạn gia công nào ngoài bốc dỡ, lưu kho, chia tách lô hàng (nếu FTA cho phép như
+      EVFTA/CPTPP/RCEP/VIFTA) hoặc bảo quản trong tình trạng tốt dưới sự giám sát hải quan nước quá cảnh, kèm
+      chứng từ chứng minh theo khoản 3 Điều 18 Thông tư 33/2023/TT-BTC và Thông tư quy tắc xuất xứ của từng
+      FTA.
+    loi_bac_co_thuong_gap: >-
+      Hàng đi từ Trung Quốc/ASEAN/EU chuyển tải qua Hồng Kông, Singapore hoặc cảng trung gian ngoài khối nhưng
+      cắt vận đơn chặng lẻ (không có vận đơn chở suốt Through B/L từ nước xuất khẩu đến Việt Nam), thiếu Giấy
+      xác nhận không thay đổi xuất xứ (Non-manipulation Certificate) của Hải quan/cơ quan được ủy quyền tại
+      cảng quá cảnh hoặc số container/số chì niêm phong hải quan bị thay đổi mà không có chứng từ xác nhận
+      giám sát hải quan.
+    can_cu_dieu_khoan:
+      - id_dieu: vb:33-2023-tt-btc:d:18
+        so_hieu: 33/2023/TT-BTC
+        trich_dan_nguyen_van: >-
+          Điều 18. Kiếm tra điều kiện vận tải trực tiếp 1, Các trường hợp sau đây được coi là vận tải trực
+          tiếp, trừ trường hợp có quy định khác tại Điều ước quốc tế mà Việt Nam là thành viên: a) Vận chuyển
+          trực tiếp từ lãnh thổ của nước, nhóm nước hoặc vùng lãnh thé xuất khâu tới lãnh thổ của nước, nhóm
+          nước hoặc vùng lãnh thô nhập khẩu; b) Hàng hoá được vận: chuyền qua một hoặc nhiều nước, nhóm nước
+          hoặc vùng lãnh thé thuộc các trường hợp quy định tại khoản 2 Điều này phải đáp ứng đầy đủ các điều
+          kiện sau: - Quá cảnh là cần thiết vì lý do địa lí hoặc đo các yêu cầu có liên quan trực tiếp đến vận
+          tải; - Hàng hoá không tham gia vào giao dịch thương mại hoặc tiêu thụ tại nước, nhóm nước hoặc vùng
+          lãnh thổ quá cảnh đó; 19 - Hàng hoá không trải qua bất kỳ công đoạn nào khác ngoài việc đỡ hàng và
+          bốc lại hàng hoặc những công đoạn cần thiết dé giữ hàng hoá trong điều kiện tốt. 2. Các trường hợp
+          phải nộp chứng từ chứng minh vận tải trực tiếp cho Chi cục Hải quan nơi đăng ký tờ khai hải quan: a)
+          Hàng hóa nhập khẩu theo quy định tại điểm a khoản 1 Điều 10 Thông tư này được vận chuyển qua lãnh
+          thô của một nước, nhóm nước hoặc vùng lãnh thổ không phải là thành viên của Hiệp định Thương mại tự
+          do; b) Hàng hóa nhập khẩu theo quy định tại điểm b, điểm c, điểm d khoản 1 Điều 10 Thông tư này được
+          vận chuyên qua lãnh thổ của một nước, nhóm nước hoặc vùng lãnh thé trung gian, không phải là nước,
+          nhóm nước hoặc vùng lãnh thé xuất khâu và nước, nhóm nước hoặc vùng lãnh thổ nhập khẩu.
+      - id_dieu: vb:12-2019-tt-bct:d:11
+        so_hieu: 12/2019/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 11. Vận chuyển trực tiếp 1. Hàng hóa được hưởng ưu đãi thuế quan nếu đáp ứng đầy đủ những quy
+          định tại Thông tư này và phải được vận chuyển trực tiếp từ Nước thành viên xuất khẩu tới Nước thành
+          viên nhập khẩu. 2. Trường hợp sau được coi là vận chuyển trực tiếp từ Nước thành viên xuất khẩu tới
+          Nước thành viên nhập khẩu: a) Hàng hóa được vận chuyển trực tiếp từ một Nước thành viên xuất khẩu
+          tới Nước thành viên nhập khẩu; hoặc b) Hàng hóa được vận chuyển qua một hoặc nhiều Nước thành viên
+          khác hoặc qua một Nước không phải là thành viên và đáp ứng các điều kiện sau: - Quá cảnh là cần
+          thiết vì lý do địa lý hoặc do yêu cầu về vận tải; - Hàng hóa không tham gia vào giao dịch thương mại
+          hoặc tiêu thụ tại đó; - Hàng hóa không trải qua bất kỳ công đoạn gia công, chế biến nào khác ngoài
+          việc dỡ hàng và bốc lại hàng hoặc những công đoạn cần thiết để bảo quản hàng hóa trong điều kiện
+          tốt.
+      - id_dieu: vb:12-2019-tt-bct:d:31
+        so_hieu: 12/2019/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 31. Chứng từ áp dụng cho quy định vận chuyển trực tiếp Theo quy định tại Điều 11 Thông tư này,
+          hàng hóa vận chuyển qua lãnh thổ của một hoặc nhiều nước không phải là Nước thành viên của ACFTA,
+          các chứng từ sau phải được nộp cho cơ quan hải quan Nước thành viên nhập khẩu: 1. Vận tải đơn chở
+          suốt do Nước thành viên xuất khẩu cấp. 2. C/O mẫu E do cơ quan, tổ chức cấp C/O liên quan của Nước
+          thành viên xuất khẩu cấp. 3. Bản gốc hóa đơn thương mại. 4. Các chứng từ chứng minh việc vận chuyển
+          đáp ứng các quy định nêu tại điểm b khoản 2 Điều 11 Thông tư này.
+      - id_dieu: vb:05-2022-tt-bct:d:18
+        so_hieu: 05/2022/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 18. Vận chuyển trực tiếp 1. Hàng hóa được coi là giữ nguyên xuất xứ theo quy dịnh tại Điều 5
+          Thông tư này khi đáp ứng một trong các diêu kiện sau: a) Hàng hóa được vận chuyền trực tiếp từ nước
+          thành viên xuất khâu đến nước thành viên nhập khẩu. b) Ilàne hóa được vận chuyên qua một hay nhiều
+          nước thành viên mà không phải là nước thành viên xuất khẩu và nước thành viên nhập khẩu (sau dây gọi
+          là các nước thành viên trung pian), hoặc qua các nước không phải là thành viên, với diều kiện: bl)
+          Không trải qua bất kỳ công doạn sản xuất, Đĩa công tại các nước thành viên trung gian hoặc các nước
+          không phải là thành viên, ngoại trừ các hoạt dộng hậu cần như dỡ hàng, bốc hàng, lưu kho hoặc các
+          hoạt động cần thiết khác để bảo quản tốt hàng hóa hoặc dể vận chuyền hàng hóa tới nước thành viên
+          nhập khâu. b2) Dưới sự giám sát của cơ quan hải quan của các nước thành viên trung øian hoặc các
+          nước không phải là thành viên. . Trường hợp hàng hóa vận chuyên theo quy định tại diễm b khoản I
+          Diêu này phải xuất trình cho cơ quan hải quan của nước thành viên nhập khẩu chứng từ hải quan của
+          các nước thành viên trung gian hoặc các nước không, phái là thành viên hoặc bất kỳ chứng từ phù hợp
+          khác theo yêu cầu của cơ quan hải quan của nước thành viên nhập khâu.
+      - id_dieu: vb:11-2020-tt-bct:d:17
+        so_hieu: 11/2020/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 17. Hàng hóa không thay đổi xuất xứ 1. Hàng hóa khai báo nhập khẩu vào Nước thành viên được coi
+          là giữ nguyên xuất xứ ban đầu với điều kiện hàng hóa trong quá trình vận chuyển hoặc lưu kho không
+          bị thay đổi hoặc trải qua công đoạn gia công làm thay đổi hàng hóa, ngoại trừ các công đoạn sau đây:
+          a) Bảo quản hàng hóa trong điều kiện tốt. b) Thêm vào hoặc dán nhãn, nhãn hiệu, dấu niêm phong hoặc
+          tài liệu khác nhằm đảm bảo tuân thủ quy định cụ thể của Nước thành viên nhập khẩu. c) Các công đoạn
+          quy định tại điểm a và điểm b khoản này được thực hiện dưới sự giám sát của hải quan nước quá cảnh
+          hoặc chia nhỏ hàng hóa trước khi làm thủ tục nhập khẩu vào nội địa. 2. Hàng hóa được phép lưu kho
+          với điều kiện nằm trong sự giám sát của cơ quan hải quan nước quá cảnh. 3. Việc chia nhỏ lô hàng
+          được phép thực hiện bởi nhà xuất khẩu hoặc theo ủy quyền của nhà xuất khẩu với điều kiện hàng hóa
+          nằm trong sự giám sát của hải quan nước chia nhỏ lô hàng.
+      - id_dieu: vb:03-2019-tt-bct:d:21
+        so_hieu: 03/2019/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 21. Quá cảnh và chuyền tải 1. Hàng hóa được vận chuyển tới Nước thành viên nhập khâu vẫn được
+          giữ nguyên xuat xứ nêu không quá cảnh, chuyên tải qua lãnh thô của Nước không phải thành viên. 2.
+          Trường hợp hàng hóa vận chuyển qua lãnh thé của một hay nhiều Nước không phải thành viên, hàng hóa
+          đó được giữ nguyên xuât xứ nêu đáp ứng các điều kiện sau: _ 8) Không trải qua bất kỳ công đoạn sản
+          xuất, gia công nào bên ngoài lãnh thô các Nước thành viên, trừ trường hợp: ` Bốc, dỡ hàng, chia tách
+          lô hàng, lưu kho, dán nhãn hoặc đánh dấu theo yêu cau của Nước thành viên nhập khâu; hoặc _- Các
+          hoạt động cần thiết khác để bảo quản tốt hàng hóa hoặc để vận chuyên hàng hóa tới lãnh thô của Nước
+          thành viên nhập khâu. b) Dưới sự giám sát của co quan hải quan trong lãnh thé của Nước không phải
+          thành viên.
+      - id_dieu: vb:11-2024-tt-bct:d:17
+        so_hieu: 11/2024/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 17. Vận chuyển trực tiếp 1. Ưu đãi thuế quan theo Hiệp định VIFTA chỉ áp dụng đối với hàng hóa
+          đáp ứng các quy định của Thông tư này và được vận chuyển trực tiếp giữa Việt Nam và I-xra-en. 2.
+          Trường hợp chuyển tải hoặc lưu kho tạm thời trong lãnh thổ của các nước khác, hàng hóa thuộc một lô
+          hàng có thể được vận chuyển qua lãnh thổ của các nước này dưới sự giám sát của cơ quan hải quan nước
+          đó, với điều kiện: a) Hàng hóa đó không nhằm mục đích thương mại, tiêu dùng, sử dụng hoặc dùng tại
+          Nước không phải thành viên, nơi hàng hóa quá cảnh. b) Hàng hóa đó không trải qua các hoạt động khác
+          ngoài việc dỡ hàng, bốc lại hàng, chia tách lô hàng hoặc bất kỳ hoạt động nào để bảo quản hàng hóa
+          trong tình trạng tốt. 11 3. Chứng từ chứng minh việc đáp ứng quy định tại khoản 2 Điều này phải cung
+          cấp cho cơ quan hải quan của Nước thành viên nhập khẩu gồm một trong các chứng từ sau đây: a) Bất kỳ
+          chứng từ vận tải chở suốt đáp ứng các tiêu chuẩn quốc tế và chứng minh rằng hàng hóa được vận chuyển
+          trực tiếp từ Nước thành viên xuất khẩu sang Nước không phải thành viên, nơi hàng hóa quá cảnh đến
+          Nước thành viên nhập khẩu. b) Giấy chứng nhận được phát hành bởi cơ quan hải quan của Nước không
+          phải thành viên nơi hàng hóa quá cảnh, trong đó mô tả chính xác hàng hóa, ngày và địa điểm bốc hàng
+          và bốc lại hàng hóa ở Nước không phải thành viên và tình trạng của hàng hóa. c) Chứng từ khác chứng
+          minh lô hàng được vận chuyển trực tiếp trong trường hợp không có các chứng từ quy định điểm a và
+          điểm b khoản này. 4. Hàng hóa xuất khẩu từ một Nước thành viên giữ nguyên xuất xứ khi tái nhập khẩu
+          vào Nước thành viên đó.
+  - ma_quy_tac: CO_GIAP_LUNG
+    ten_quy_tac: C/O giáp lưng và chứng từ chứng nhận xuất xứ giáp lưng (Back-to-back C/O / Proof of Origin)
+    tu_khoa:
+      - c/o giáp lưng
+      - chứng từ giáp lưng
+      - back-to-back c/o
+      - back to back
+      - movement certificate
+      - tái xuất kho ngoại quan
+      - chia tách lô hàng trung gian
+    ap_dung_fta:
+      - ATIGA
+      - ACFTA
+      - AKFTA
+      - AJCEP
+      - AANZFTA
+      - AIFTA
+      - AHKFTA
+      - RCEP
+    dieu_kien_chap_nhan: >-
+      Được cấp bởi cơ quan cấp C/O (hoặc nhà xuất khẩu đủ điều kiện trong RCEP/ATIGA) của Nước thành viên
+      trung gian dựa trên bản gốc C/O hoặc chứng từ xuất xứ ban đầu còn hiệu lực; đánh dấu đúng ô
+      'Back-to-Back C/O' / 'Movement Certificate', ghi đầy đủ số tham chiếu và ngày phát hành của C/O gốc;
+      thời hạn hiệu lực không vượt quá thời hạn hiệu lực của C/O gốc; tổng số lượng tái xuất không vượt quá số
+      lượng trên C/O gốc; hàng hóa lưu giữ dưới sự kiểm soát hải quan tại nước trung gian (như kho ngoại
+      quan/khu phi thuế quan) và không qua gia công ngoài đóng gói lại, chia tách lô hàng hoặc hoạt động hậu
+      cần bảo quản.
+    loi_bac_co_thuong_gap: >-
+      Áp dụng C/O giáp lưng cho FTA song phương không có cơ chế giáp lưng (như VJEPA, VKFTA, EVFTA, VIFTA);
+      thiếu số tham chiếu hoặc ngày cấp của C/O ban đầu trên C/O giáp lưng; ngày hết hạn vượt quá 12 tháng
+      tính từ ngày cấp C/O gốc; nhà xuất khẩu xin C/O mẫu E/AK giáp lưng không đồng thời là nhà nhập khẩu tại
+      Nước thành viên trung gian; hoặc hàng đã thông quan vào nội địa nước trung gian và gia công làm thay đổi
+      bản chất hàng hóa.
+    can_cu_dieu_khoan:
+      - id_dieu: vb:31-2018-nd-cp:d:20
+        so_hieu: 31/2018/NĐ-CP
+        trich_dan_nguyen_van: >-
+          Điều 20. Cấp Giấy chứng nhận xuất xứ hàng hóa giáp lưng 1. Đối với hàng hóa từ nước ngoài đưa vào
+          kho ngoại quan, sau đó đưa từ kho ngoại quan ra nước ngoài, cơ quan, tô chức cấp Giấy chứng nhận
+          xuất xứ hàng hóa xem xét cấp Giấy chứng nhận xuất xứ hàng hóa giáp lưng theo Điều ước quốc tế mà
+          Việt Nam ký kết hoặc gia nhập. 2. Hồ sơ, thủ tục đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa giáp
+          lưng nêu tại khoản 1 Điều này bao gồm: a) Đơn đề nghị cấp Giấy chứng nhận xuất xứ hàng hóa giáp lưng
+          của thương nhân theo Mẫu số 04 quy định tại Phụ lục ban hành kèm theo Nghị định này; b) Mẫu Giấy
+          chứng nhận xuất xứ hàng hóa đã được khai hoàn chỉnh và đánh dâu “Back to Back C/O”; c) Bản gốc Giấy
+          chứng nhận xuất xứ hàng hóa do nước thành viên xuất khẩu đầu tiên cấp; d) Bản sao vận tải đơn hoặc
+          chứng từ vận tải tương đương (đóng dấu sao y bản chính của thương nhân); đ) Bản sao Tờ khai hàng hóa
+          nhập, xuất kho ngoại quan có xác nhận của cơ quan hải quan (đóng dấu sao y bản chính của thương
+          nhân). Thời gian trả kết quả cấp Giấy chứng nhận xuất xứ hàng hóa giáp lưng thực hiện theo quy định
+          tại khoản 2, khoản 3 và khoản 4 Điều 16 Nghị định này.
+      - id_dieu: vb:12-2019-tt-bct:d:22
+        so_hieu: 12/2019/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 22. C/O mẫu E giáp lưng 1. Cơ quan, tổ chức cấp C/O Nước thành viên trung gian có thể cấp C/O
+          mẫu E giáp lưng theo đề nghị của nhà xuất khẩu khi hàng hóa đang được vận chuyển qua lãnh thổ của
+          Nước thành viên đó, với điều kiện: a) Nhà nhập khẩu phải đồng thời là nhà xuất khẩu nộp đơn đề nghị
+          cấp C/O mẫu E giáp lưng tại Nước thành viên trung gian; b) Người nộp đơn đề nghị cấp C/O mẫu E giáp
+          lưng xuất trình bản gốc C/O mẫu E còn hiệu lực do cơ quan, tổ chức cấp C/O của Nước thành viên xuất
+          khẩu đầu tiên cấp; c) C/O mẫu E giáp lưng bao gồm một số thông tin như ngày cấp, số tham chiếu và
+          tên cơ quan, tổ chức cấp C/O mẫu E của Nước thành viên xuất khẩu đầu tiên. Trị giá hóa đơn là trị
+          giá hóa đơn của hàng hóa xuất khẩu từ Nước thành viên trung gian; d) Tổng số lượng hàng hóa ghi trên
+          C/O mẫu E giáp lưng không vượt quá tổng số lượng hàng hóa ghi trên C/O mẫu E do Nước thành viên xuất
+          khẩu đầu tiên cấp. 2. Ngày hết hạn hiệu lực của C/O mẫu E giáp lưng là ngày hết hạn hiệu lực của C/O
+          mẫu E do Nước thành viên xuất khẩu đầu tiên cấp. 3. Hàng hóa tái xuất được cấp C/O mẫu E giáp lưng
+          phải nằm trong khu vực kiểm soát của cơ quan hải quan Nước thành viên trung gian như khu phi thuế
+          quan. Hàng hóa không trải qua bất kỳ công đoạn gia công, chế biến nào khác tại Nước thành viên trung
+          gian, ngoại trừ việc đóng gói lại và các hoạt động hậu cần theo quy định tại Điều 11 Thông tư này.
+          4. Thủ tục kiểm tra hàng hóa được cấp C/O mẫu E giáp lưng thực hiện theo quy định tại Điều 28 Thông
+          tư này.
+      - id_dieu: vb:05-2022-tt-bct:d:22
+        so_hieu: 05/2022/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 22. Chứng từ chứng nhận xuất xứ hàng hóa giáp lưng {. Cơ quan, tổ chức cấp C/O. nhà xuất khẩu
+          đủ điều kiện của nước thành viên trung gian có thê phát hành chứng từ chứng nhận xuât xứ hàng hóa
+          piáp lưng với điều kiện: a) Chứng từ chứng nhận xuất xứ hàng hóa han dầu hoặc bản sao chứng thực
+          chứng từ chứng nhận xuất xứ hàng hóa ban dầu còn hiệu lực được xuất trình. b) Thời hạn hiệu lực của
+          chứng từ chứng nhận xuất xứ hàng hóa giáp lưng không vượt quá thời hạn hiệu lực của chứng từ chứng
+          nhận xuất xứ hàng hóa ban đâu. c) Chứng từ chứng nhận xuất xứ hàng hóa piáp lưng phải bao gồm các
+          thông tin liên quan dến chứng từ chứng nhận xuất xử hàng hóa ban đầu theo quy định tại Phụ lục II
+          ban hành kèm theo Thông tư nảy. đ) Lô hàng tái xuất sử dụng chứng từ chứng nhận xuất xứ hảng hóa
+          giáp lưng không trải qua công đoạn gia công nào tại nước thành viên trung gian, ngoại trừ déng gói
+          lại hoặc các hoạt động hậu cần như dỡ hàng, bốc hàng, lưu kho, chia tách lô hàng, hoặc chỉ đán nhãn
+          theo quy dịnh của nước thành viên nhập khẩu hoặc các hoạt động cân thiết khác dễ đảm bảo hàng hóa
+          trong điều kiện tốt hoặc vận chuyên hàng hóa đến nước thành viên nhập khẩu. d) Đối với các lô hàng
+          xuất khẩu từng phân, sỐ lượng của các lô hàng xuất khẩu từng phần phải được thê hiện thay vì thê
+          hiện tông số lượng của chứng từ chứng nhận xuât xứ hàng hóa ban đầu và tổng sô lượng của các lô hàng
+          xuất khẩu từng phần không được vượt quá tổng số lượng hàng hóa ghi trên chứng từ chứng nhận xuất xứ
+          hàng hóa ban đầu. 16 e) Thông tin trên chứng từ chứng nhận xuất xứ hàng hóa giáp lưng bao gồm ngày
+          phát hành và số tham chiếu của chứng từ chứng nhận xuất xứ hàng hóa ban dầu. 2. Việc kiểm tra, xác
+          minh chứng từ chứng nhận xuất xứ hàng hóa giáp lưng được thực hiện theo quy dịnh tại Điều 24 Thông
+          tư này.
+      - id_dieu: vb:49-2025-tt-bct:d:24
+        so_hieu: 49/2025/TT-BCT
+        trich_dan_nguyen_van: >-
+          2. Cơ quan, tổ chức cấp C/O của Nước thành viên trung gian cấp C/O mẫu AK giáp lưng theo đề nghị của
+          nhà xuất khẩu khi hàng hóa đang được vận chuyển qua lãnh thổ của Nước thành viên đó, với điều kiện:
+          a) Nhà xuất khẩu xuất trình bản gốc C/O mẫu AK còn hiệu lực. b) Nhà xuất khẩu nộp đơn đề nghị cấp
+          C/O mẫu AK giáp lưng phải đồng thời là nhà nhập khẩu tại Nước thành viên trung gian. c) Quy trình
+          xác minh xuất xứ quy định tại Điều 31 Thông tư này được áp dụng.
+  - ma_quy_tac: CAP_SAU_VA_BAN_SAO
+    ten_quy_tac: >-
+      C/O cấp sau ngày xuất khẩu (ISSUED RETROACTIVELY / RETROSPECTIVELY) & bản sao chứng thực cấp lại
+      (CERTIFIED TRUE COPY / DUPLICATE)
+    tu_khoa:
+      - c/o cấp sau
+      - issued retroactively
+      - issued retrospectively
+      - certified true copy
+      - duplicate
+      - c/o cấp lại
+      - mất c/o bản gốc
+      - quá 3 ngày giao hàng
+    ap_dung_fta:
+      - ATIGA
+      - ACFTA
+      - AKFTA
+      - AJCEP
+      - VJEPA
+      - AANZFTA
+      - AIFTA
+      - VCFTA
+      - VKFTA
+      - VN-EAEU
+      - CPTPP
+      - AHKFTA
+      - VN-CUBA
+      - EVFTA
+      - UKVFTA
+      - RCEP
+      - VN-LAO
+      - VN-CAMPUCHIA
+      - CEPA-UAE
+      - VIFTA
+    dieu_kien_chap_nhan: >-
+      1) C/O cấp sau: Khi không cấp trước/tại thời điểm xuất khẩu hoặc sau mốc quy định (thường quá 03 ngày kể
+      từ ngày giao hàng đối với ACFTA/ATIGA/AKFTA/VIFTA, hoặc sau ngày xuất khẩu đối với EVFTA) do sai sót
+      khách quan/lý do hợp lệ/lỗi kỹ thuật của C/O cũ, C/O được cấp sau trong thời hạn quy định (tối đa 12
+      tháng kể từ ngày giao hàng) và bắt buộc tích ô hoặc đóng dấu 'ISSUED RETROACTIVELY' (mẫu D/E/AK/RCEP...)
+      hoặc ghi 'ISSUED RETROSPECTIVELY' tại Ô số 7 (EUR.1, VIFTA). 2) C/O cấp lại khi mất, thất lạc, hư hỏng:
+      Phải đóng dấu 'CERTIFIED TRUE COPY' (mẫu ASEAN/ACFTA, Điều 18 Nghị định 31/2018/NĐ-CP) hoặc 'DUPLICATE'
+      (EUR.1, VIFTA), ghi rõ số tham chiếu/ngày cấp của C/O bản gốc và hiệu lực tính theo ngày cấp C/O gốc.
+    loi_bac_co_thuong_gap: >-
+      Ngày cấp C/O sau quá 03 ngày tính từ ngày xếp hàng lên tàu (On Board Date trên B/L) nhưng KHÔNG tích ô
+      hoặc đóng dấu 'ISSUED RETROACTIVELY' / 'ISSUED RETROSPECTIVELY'; nhầm công thức đếm mốc 03 ngày giữa
+      ngày lịch (calendar days, tính cả ngày tàu chạy) và ngày làm việc tùy từng FTA; bản cấp lại thiếu dòng
+      chữ 'CERTIFIED TRUE COPY' / 'DUPLICATE' hoặc tính lại thời hạn hiệu lực 12 tháng từ ngày cấp bản sao
+      thay vì ngày cấp bản gốc.
+    can_cu_dieu_khoan:
+      - id_dieu: vb:31-2018-nd-cp:d:17
+        so_hieu: 31/2018/NĐ-CP
+        trich_dan_nguyen_van: >-
+          Điều 17. Giấy chứng nhận xuất xứ hàng hóa cấp sau 1. Trong trường hợp Giấy chứng nhận xuất xứ hàng
+          hóa không được cấp vào thời điểm xuất khẩu, Giấy chứng nhận xuất xứ hàng hóa được phép cap sau và có
+          giá trị hiệu lực tinh từ thời điểm giao hàng nhưng không qua l năm kể từ ngày giao hàng và phải được
+          đóng dau “ISSUED RETROACTIVELY/ ISSUED RETROSPECTIVELY” lên Giấy chứng nhận xuất xứ hàng hóa. 2. Hồ
+          sơ đề nghị Giấy chứng nhận xuất xứ hàng hóa được phép cấp sau nêu tại khoản 1 Điều này thực hiện
+          theo quy định tại Điều 15 Nghị định này. 3. Trong trường hợp Điều ước quốc tế mà Việt Nam ký kết
+          hoặc gia nhập có quy định Giấy chứng nhận xuất xứ hàng hóa được phép cấp Sau, thương nhân đề nghị
+          cấp Giấy chứng nhận xuất xứ hàng hóa, cơ quan, tô chức cấp Giấy chứng nhận xuất xứ hàng hóa thực
+          hiện theo quy định của Bộ Công Thương hướng dẫn Điều ước quốc tế đó.
+      - id_dieu: vb:31-2018-nd-cp:d:18
+        so_hieu: 31/2018/NĐ-CP
+        trich_dan_nguyen_van: >-
+          Điều 18. Cấp lại Giấy chứng nhận xuất xứ hàng hóa 1. Cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ
+          hàng hóa cấp lại Giấy chứng nhận xuất xứ hàng hóa trong các trường hợp sau đây: a) Trong trường hợp
+          Giấy chứng nhận xuất xứ hàng hóa bị mat, thất lạc hoặc hư hỏng, thương nhân nộp đơn đề nghị cấp lại
+          Giấy chứng nhận xuất xứ hàng hóa theo Mẫu sô 04 quy định tại Phụ lục ban hành kèm theo Nghị định này
+          cho cơ quan, tổ chức Giấy chứng nhận xuất xứ hàng, nêu rõ lý do đề nghị cap lại. Giấy chứng nhận
+          xuất xứ hàng hóa cấp lại sẽ ghỉ số tham chiếu và ngày cấp của Giấy chứng nhận xuất xứ hàng hóa bị
+          mắt, thất lạc hoặc hư hỏng và phải được đóng dấu “CERTIFIED TRUE COPY”. Giấy chứng nhận xuất 13 xứ
+          hàng hóa cấp lại có giá trị hiệu lực không quá 1 năm kế từ ngày giao hàng. Cơ quan, tổ chức cấp Giây
+          chứng nhận xuất xứ hàng hóa trả két quả cap lại Giấy chứng nhận xuat xứ hàng hoa trong thời hạn 4
+          giờ làm việc kê từ khi nhận được đơn đề nghị cấp lại Giấy chứng nhận xuat xứ hàng hóa;
+      - id_dieu: vb:12-2019-tt-bct:d:21
+        so_hieu: 12/2019/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 21. Cấp C/O mẫu E 1. C/O mẫu E được cấp trước hoặc tại thời điểm giao hàng. Trường hợp C/O mẫu
+          E không được cấp tại thời điểm giao hàng hoặc không muộn hơn 3 ngày tính từ ngày giao hàng theo đề
+          nghị của nhà xuất khẩu, C/O mẫu E được cấp sau phù hợp với quy định và pháp luật của Nước thành viên
+          xuất khẩu. C/O mẫu E cấp sau trong thời hạn 12 tháng kể từ ngày giao hàng và phải đánh dấu vào Ô số
+          13 nơi có dòng chữ “ISSUED RETROACTIVELY”. 2. C/O mẫu E cấp sau có thể được nhà nhập khẩu nộp cho cơ
+          quan hải quan để đề nghị cho hưởng ưu đãi thuế quan theo quy định và pháp luật của Nước thành viên
+          nhập khẩu.
+      - id_dieu: vb:12-2019-tt-bct:d:23
+        so_hieu: 12/2019/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 23. C/O mẫu E bị mất, thất lạc hoặc hư hỏng Trường hợp C/O mẫu E bị mất, thất lạc hoặc hư hỏng,
+          nhà xuất khẩu có thể nộp đơn đề nghị cơ quan, tổ chức cấp C/O cấp bản sao chứng thực của bản gốc
+          Original và bản sao Triplicate của C/O mẫu E trên cơ sở chứng từ xuất khẩu được lưu tại cơ quan, tổ
+          chức cấp C/O. Bản sao chứng thực này phải mang dòng chữ “CERTIFIED TRUE COPY” tại Ô số 12 và ngày
+          cấp của C/O mẫu E bản gốc Original. Bản sao chứng thực này được cấp trong vòng 1 năm kể từ ngày cấp
+          C/O mẫu E bản gốc với điều kiện nhà xuất khẩu cung cấp cho cơ quan, tổ chức cấp C/O có liên quan bản
+          sao Triplicate của C/O mẫu E hoặc bất kỳ chứng từ nào thể hiện việc cấp C/O mẫu E bản gốc.
+      - id_dieu: vb:11-2020-tt-bct:d:22
+        so_hieu: 11/2020/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 22. C/O cấp sau 1. Ngoài quy định tại khoản 3 Điều 21 Thông tư này, C/O được phép cấp sau ngày
+          xuất khẩu hàng hóa trong trường hợp sau: a) C/O không được cấp vào thời điểm xuất khẩu do lỗi hoặc
+          thiếu sót khách quan và lý do hợp lệ khác. b) Nhà xuất khẩu chứng minh với cơ quan có thẩm quyền về
+          việc C/O đã được cấp nhưng bị từ chối tại thời điểm nhập khẩu do lỗi kỹ thuật. c) Cảng đến cuối cùng
+          của hàng hóa chưa xác định được tại thời điểm xuất khẩu và chỉ xác định được trong quá trình hàng
+          hóa đang vận chuyển, lưu kho hoặc sau khi chia nhỏ lô hàng theo quy định tại Điều 17 Thông tư này.
+          14 2. Để được cấp C/O sau ngày xuất khẩu hàng hóa theo quy định tại khoản 1 Điều này, nhà xuất khẩu
+          ghi ngày, nơi xuất khẩu hàng hóa và nêu rõ lý do trên đơn đề nghị cấp C/O. 3. Cơ quan, tổ chức cấp
+          C/O thực hiện việc cấp sau C/O sau khi xác minh thông tin trong đơn đề nghị cấp C/O của nhà xuất
+          khẩu phù hợp với chứng từ tương ứng. 4. C/O cấp sau thể hiện tại Ô số 7 nội dung bằng tiếng Anh:
+          “ISSUED RETROSPECTIVELY”.
+      - id_dieu: vb:11-2020-tt-bct:d:23
+        so_hieu: 11/2020/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 23. C/O cấp lại 1. Trong trường hợp C/O bị mất, thất lạc hoặc hư hỏng, nhà xuất khẩu nộp đơn đề
+          nghị cấp lại C/O dựa trên hồ sơ lưu tại cơ quan, tổ chức cấp C/O. 2. C/O cấp lại thể hiện tại Ô số 7
+          nội dung bằng tiếng Anh: “DUPLICATE”. 3. C/O cấp lại thể hiện ngày cấp của C/O bản gốc và có hiệu
+          lực tính từ ngày cấp C/O bản gốc.
+      - id_dieu: vb:11-2024-tt-bct:d:21
+        so_hieu: 11/2024/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 21. C/O cấp sau 1. C/O được phép cấp sau ngày xuất khẩu hàng hóa trong một số trường hợp ngoại
+          lệ khi C/O không được cấp tại thời điểm xuất khẩu hoặc trong vòng 03 ngày làm việc theo quy định tại
+          khoản 6 Điều 20 Thông tư này do sai sót hoặc thiếu sót khách quan hoặc các trường hợp đặc biệt hoặc
+          chứng minh được với cơ quan, tổ chức cấp C/O rằng C/O đã cấp không được chấp nhận khi nhập khẩu hàng
+          hóa vì lý do kỹ thuật. 2. Trường hợp C/O cấp sau theo quy định tại khoản 1 Điều này, nhà xuất khẩu
+          nêu rõ địa điểm, ngày xuất khẩu và lý do cấp sau tại đơn đề nghị cấp C/O. 3. Cơ quan, tổ chức cấp
+          C/O chỉ xem xét cấp C/O cấp sau sau khi xác minh thông tin trong đơn đề nghị cấp C/O của nhà xuất
+          khẩu phù hợp với chứng từ tương ứng. 4. C/O cấp sau theo quy định tại Điều này phải thể hiện nội
+          dung bằng tiếng Anh: “ISSUED RETROSPECTIVELY” theo quy định tại Phụ lục IV ban hành kèm theo Thông
+          tư này. C/O cấp sau ghi ngày cấp sau và có hiệu lực kể từ ngày này. 5. Cơ quan, tổ chức cấp C/O của
+          Nước thành viên xuất khẩu xem xét cấp C/O cấp sau cho hàng hóa xuất khẩu đáp ứng các quy định tại
+          Thông tư này, đang trong quá trình vận chuyển, lưu kho tạm thời dưới sự kiểm soát của cơ quan hải
+          quan tại Việt Nam hoặc I-xra-en trong vòng 06 tháng kể từ ngày Hiệp 14 định VIFTA có hiệu lực. C/O
+          cấp sau nộp cho cơ quan hải quan của Nước thành viên nhập khẩu kèm theo các chứng từ chứng minh hàng
+          hóa vận chuyển trực tiếp theo quy định tại Điều 17 Thông tư này.
+      - id_dieu: vb:11-2024-tt-bct:d:22
+        so_hieu: 11/2024/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 22. C/O cấp lại 1. Trường hợp C/O bản giấy bị mất cắp, thất lạc hoặc hư hỏng, nhà xuất khẩu nộp
+          đơn đề nghị cấp lại C/O dựa trên hồ sơ lưu tại cơ quan, tổ chức cấp C/O. 2. C/O cấp lại thể hiện nội
+          dung bằng tiếng Anh “DUPLICATE” theo hướng dẫn tại Phụ lục IV ban hành kèm theo Thông tư này. 3. C/O
+          cấp lại thể hiện ngày cấp của C/O gốc và có hiệu lực kể từ ngày cấp C/O gốc.
+  - ma_quy_tac: SAI_KHAC_NHO_VA_LECH_MA_HS
+    ten_quy_tac: Xử lý lỗi hình thức/khác biệt nhỏ và chênh lệch mã HS giữa C/O với tờ khai hải quan nhập khẩu
+    tu_khoa:
+      - khác biệt nhỏ
+      - lỗi hình thức
+      - sai sót nhỏ
+      - lệch mã hs
+      - khác mã hs trên c/o
+      - minor discrepancies
+      - điều 16 thông tư 33/2023/tt-btc
+      - lỗi đánh máy trên c/o
+    ap_dung_fta:
+      - ATIGA
+      - ACFTA
+      - AKFTA
+      - AJCEP
+      - VJEPA
+      - AANZFTA
+      - AIFTA
+      - VCFTA
+      - VKFTA
+      - VN-EAEU
+      - CPTPP
+      - AHKFTA
+      - VN-CUBA
+      - EVFTA
+      - UKVFTA
+      - RCEP
+      - VN-LAO
+      - VN-CAMPUCHIA
+      - CEPA-UAE
+      - VIFTA
+    dieu_kien_chap_nhan: >-
+      Lỗi đánh máy, lỗi chính tả/in ấn hoặc khác biệt nhỏ trên chứng từ xuất xứ không làm mất hiệu lực của C/O
+      nếu không gây nghi ngờ về tính xác thực và vẫn phù hợp với hàng hóa thực tế nhập khẩu; trường hợp một
+      mặt hàng trên C/O nhiều dòng hàng gặp vướng mắc thì các mặt hàng còn lại vẫn được hưởng ưu đãi bình
+      thường. Riêng khi khác biệt mã HS giữa C/O và tờ khai nhập khẩu (Điều 16 Thông tư 33/2023/TT-BTC): chấp
+      nhận ngay nếu tiêu chí trên C/O là WO, hoặc PE/RVC100% (trừ khi mã HS trên tờ khai bắt buộc WO); nếu
+      tiêu chí là CTC/RVC/SP thì phải chứng minh hàng hóa vẫn đáp ứng tiêu chí xuất xứ áp cho mã HS xác định
+      trên tờ khai nhập khẩu.
+    loi_bac_co_thuong_gap: >-
+      Mã HS khai trên C/O lệch ở cấp nhóm 4 số hoặc phân nhóm 6 số so với mã HS cơ quan hải quan ấn định trên
+      tờ khai nhập khẩu trong khi tiêu chí xuất xứ trên C/O là CTH/CTSH (ví dụ linh kiện nhập khẩu khai cùng
+      nhóm 4 số với mã HS mới ấn định làm gãy tiêu chí CTH) và người khai không nộp được bảng kê chi
+      phí/nguyên liệu đầu vào trong hạn 05–10 ngày giải trình theo Điều 19 Thông tư 33/2023/TT-BTC; hoặc tự ý
+      tẩy xóa, viết đè sửa tay trên C/O mà không gạch bỏ và đóng dấu xác nhận của tổ chức cấp C/O.
+    can_cu_dieu_khoan:
+      - id_dieu: vb:33-2023-tt-btc:d:16
+        so_hieu: 33/2023/TT-BTC
+        trich_dan_nguyen_van: >-
+          Điều 16. Xử lý khi có sự khác biệt mã số hàng hóa trên chứng từ chứng nhận xuất xứ hàng hóa nhập
+          khẩu và mã số hàng hóa trên tờ khai hải quan trong một số trường hợp đặc biệt 1. Trường hợp tiêu chí
+          xuất xứ khai báo trên chứng từ chứng nhận xuất xứ hàng hoá là xuất xứ thuần túy (WO), sự khác biệt
+          về mã số hàng hóa không ảnh đến tính hợp lệ của chứng từ chứng nhận xuất xứ hàng hóa, cơ quan hải
+          quan chấp nhận chứng từ chứng nhận xuất xứ hàng hóa trong trường hợp không có nghỉ ngờ nào khác về
+          tính chính xác của các thông tin khai báo trên chứng từ chứng nhận xuất xứ hàng hóa.
+      - id_dieu: vb:33-2023-tt-btc:d:19
+        so_hieu: 33/2023/TT-BTC
+        trich_dan_nguyen_van: >-
+          Điều 19. Xác minh xuất xứ hàng hóa nhập khẩu 1. Trường hợp nội dung thông tin trên chứng từ chứng
+          nhận xuất xứ hàng hóa không phù hợp với nội dung khai của người khai hải quan, các chứng từ thuộc hồ
+          sơ hải quan và kết quả kiểm tra thực tế (nếu có), Chi cục Hải quan nơi đăng ký tờ khai-hai quan đề
+          nghị người khai hải quan giải trình, chứng minh nội dung không phù hợp của chứng từ-chứng nhận xuất
+          xứ hàng hóa. ; Trong thời han 05 ngày làm việc kể từ ngày cơ quan hai quan yêu cầu nếu ' người khai
+          hải quan không giải trình hoặc có giải trình nhưng chưa đủ cơ sở để xác định tính hợp lệ của chứng
+          từ chứng nhận xuất xứ hàng hóa thì cơ quan hải quan tiến hành xác minh theo khoản 4 Điều này.
+      - id_dieu: vb:12-2019-tt-bct:d:27
+        so_hieu: 12/2019/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 27. Xử lý khác biệt nhỏ 1. Trường hợp không có nghi ngờ về xuất xứ của sản phẩm, những khác
+          biệt nhỏ như mã HS trên C/O mẫu E khác với mã HS trên các chứng từ nộp cho cơ quan hải quan Nước
+          thành viên nhập khẩu không làm mất hiệu lực của C/O mẫu E nếu những khác biệt này phù hợp với hàng
+          hóa nhập khẩu thực tế. 2. Trường hợp giữa Nước thành viên xuất khẩu và Nước thành viên nhập khẩu chỉ
+          có những khác biệt nhỏ nêu tại khoản 1 Điều này, hàng hóa được thông quan và không bị cản trở do các
+          thủ tục hành chính như bị áp mức thuế nhập khẩu cao hơn hoặc phải đặt cọc một số tiền tương ứng. Sau
+          khi vướng mắc về các khác biệt nhỏ được giải quyết, mức thuế nhập khẩu ưu đãi theo ACFTA được áp
+          dụng và phần thuế đóng vượt quá mức sẽ được hoàn lại theo quy định và pháp luật Nước thành viên nhập
+          khẩu. 3. Trường hợp C/O mẫu E có nhiều mặt hàng, vướng mắc đối với một mặt hàng không ảnh hưởng hoặc
+          cản trở việc áp dụng thuế suất ưu đãi và thông quan hàng hóa đối với những mặt hàng còn lại. Việc xử
+          lý đối với những mặt hàng có vướng mắc thực hiện theo điểm b khoản 1 Điều 28 Thông tư này.
+      - id_dieu: vb:05-2022-tt-bct:d:29
+        so_hieu: 05/2022/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 29. Xử lý khác biệt hoặc sai sót nhỏ Trường hợp không có nghi ngờ về xuất xứ hảng hóa, việc
+          phát hiện những khác biệt nhỏ như lỗi in ấn giữa thông tin trên chứng từ chứng nhận xuât xứ hàng hóa
+          và thông tin trên các chứng từ nộp cho cơ quan hải quan của nước thành viên nhập khâu dê làm thủ tục
+          nhập khẩu không làm mất hiệu lực của chứng từ chứng nhận xuất xứ hàng hóa néu những khác hiệt này
+          vẫn phù hợp với hàng hóa nhập khâu trên thực tế.
+      - id_dieu: vb:11-2020-tt-bct:d:32
+        so_hieu: 11/2020/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 32. Khác biệt nhỏ và lỗi hình thức 1. Khác biệt nhỏ giữa thông tin khai báo trên chứng từ chứng
+          nhận xuất xứ hàng hóa và thông tin trên chứng từ nộp cho cơ quan hải quan để làm thủ tục nhập khẩu
+          hàng hóa không làm mất đi hiệu lực của chứng từ chứng nhận xuất xứ hàng hóa, nếu những khác biệt này
+          vẫn phù hợp với hàng hóa nhập khẩu trên thực tế. 2. Lỗi hình thức như lỗi đánh máy không là lý do để
+          chứng từ chứng nhận xuất xứ hàng hóa bị từ chối nếu lỗi đó không tạo ra nghi ngờ về tính xác thực
+          của khai báo thể hiện trên chứng từ. 3. Trong trường hợp nhiều hàng hoá được kê khai trên cùng một
+          chứng từ chứng nhận xuất xứ hàng hóa, vướng mắc đối với một mặt hàng không ảnh hưởng hoặc trì hoãn
+          việc cho phép hưởng ưu đãi thuế quan EVFTA và thông quan hàng hóa đối với mặt hàng còn lại trên
+          chứng từ chứng nhận xuất xứ hàng hoá.
+      - id_dieu: vb:03-2019-tt-bct:d:23
+        so_hieu: 03/2019/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 23. Các khác biệt trên chứng từ chứng nhận xuất xứ hàng hóa 1. Cơ quan có thẩm quyền của Nước
+          thành viên nhập khẩu sẽ không từ chối chứng từ chứng nhận xuất xứ hàng hóa vì lỗi nhỏ hoặc các khác
+          biệt trên chứng từ chứng nhận xuất xứ hàng hóa đó. 2. Lỗi nhỏ hoặc các khác biệt trên chứng từ chứng
+          nhận xuất xứ hàng hóa đo cơ quan có thâm quyên của Nước thành viên nhập khâu quy định.
+      - id_dieu: vb:11-2024-tt-bct:d:31
+        so_hieu: 11/2024/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 31. Khác biệt nhỏ và lỗi hình thức 1. Khác biệt nhỏ giữa thông tin khai báo trên Chứng từ chứng
+          nhận xuất xứ hàng hóa và thông tin trên chứng từ nộp cho cơ quan hải quan để làm thủ tục nhập khẩu
+          hàng hóa không làm mất đi hiệu lực của Chứng từ chứng nhận xuất xứ hàng hóa, nếu những chứng từ này
+          được chứng minh là phù hợp với hàng hóa nhập khẩu thực tế. 18 2. Các lỗi rõ ràng về hình thức không
+          phải là lý do khiến Chứng từ chứng nhận xuất xứ hàng hóa bị từ chối nếu những lỗi này không tạo ra
+          nghi ngờ về tính xác thực của khai báo trên Chứng từ chứng nhận xuất xứ hàng hóa.
+  - ma_quy_tac: DE_MINIMIS_VA_CONG_GOP
+    ten_quy_tac: >-
+      Hạn mức linh hoạt nguyên liệu không đáp ứng chuyển đổi mã số (De Minimis / Tolerance) & Quy tắc cộng gộp
+      xuất xứ (Cumulation)
+    tu_khoa:
+      - de minimis
+      - hạn mức linh hoạt
+      - tolerance rule
+      - cộng gộp xuất xứ
+      - cumulation
+      - accumulation
+      - tỷ lệ nguyên liệu không đáp ứng ctc
+    ap_dung_fta:
+      - ATIGA
+      - ACFTA
+      - AKFTA
+      - AJCEP
+      - VJEPA
+      - AANZFTA
+      - AIFTA
+      - VCFTA
+      - VKFTA
+      - VN-EAEU
+      - CPTPP
+      - AHKFTA
+      - VN-CUBA
+      - EVFTA
+      - UKVFTA
+      - RCEP
+      - VN-LAO
+      - VN-CAMPUCHIA
+      - CEPA-UAE
+      - VIFTA
+    dieu_kien_chap_nhan: >-
+      1) De Minimis (hạn mức linh hoạt): Chỉ cứu các nguyên liệu không có xuất xứ không đạt tiêu chí chuyển
+      đổi mã số (CTC) khi tổng trị giá hoặc trọng lượng nguyên liệu không đạt CTC nằm trong trần FTA cho phép
+      (thường 10% FOB trong ATIGA/ACFTA/AKFTA/RCEP, 10% EXW trong EVFTA/VIFTA, 20% EXW trong CEPA-UAE; dệt may
+      Chương 50–63 tính thêm hoặc chỉ tính theo 10% trọng lượng), đồng thời phần nguyên liệu này VẪN phải cộng
+      vào trị giá nguyên liệu không có xuất xứ (VNM) nếu tính RVC và không được vượt trần MaxNOM trong Phụ lục
+      PSR. 2) Cộng gộp (Cumulation): Nguyên liệu có xuất xứ từ một Nước thành viên FTA đưa vào sản xuất tại
+      Nước thành viên khác được cộng gộp coi là nguyên liệu có xuất xứ của nước sản xuất sản phẩm cuối cùng
+      (có chứng từ chứng minh xuất xứ nguyên liệu đầu vào).
+    loi_bac_co_thuong_gap: >-
+      Áp dụng nhầm De Minimis cho hàng hóa có tiêu chí RVC thuần (không có CTC) hoặc hàng bắt buộc xuất xứ
+      thuần túy (WO); không cộng phần trị giá nguyên liệu hưởng De Minimis vào VNM khi tính công thức RVC dẫn
+      tới hụt ngưỡng RVC 40%; áp dụng De Minimis theo trị giá cho hàng nông sản/dệt may mà FTA chỉ cho phép
+      tính theo trọng lượng (ví dụ Chương 16 không hưởng hạn mức chung khoản 1a Điều 8 EVFTA); hoặc cộng gộp
+      nguyên liệu từ nước ngoài khối FTA (trừ ngoại lệ cộng gộp mở rộng được quy định riêng như vải Hàn Quốc
+      trong EVFTA).
+    can_cu_dieu_khoan:
+      - id_dieu: vb:31-2018-nd-cp:d:11
+        so_hieu: 31/2018/NĐ-CP
+        trich_dan_nguyen_van: >-
+          Điều 11. Tỷ lệ nguyên liệu không đáp ứng tiêu chí chuyển đỗi mã số hàng hóa (De Minimis) 1. Hàng hóa
+          không đáp ứng tiêu chí “chuyên đổi mã số hàng hóa” thuộc Danh mục Quy tắc cụ thé mặt hàng theo quy
+          định tại Điều 8 Nghị định này vẫn được coi là hàng hóa có xuất xứ nếu: a) Đối với hàng hóa có mã HS
+          không thuộc từ Chương 50 đến Chương 63, trị giá của tất cả nguyên liệu không có xuất xứ được sử dụng
+          để sản xuất ra hàng hóa không đáp ứng yêu cầu về chuyển đổi mã số hàng hóa không được vượt quá 15%
+          trị giá FOB của hàng hóa; b) Đối với hàng hóa có mã HS thuộc từ Chương 50 đến Chương 63, trọng lượng
+          của tất cả nguyên liệu không có xuất xứ được sử dụng để sản xuất ra hàng hóa không đáp ứng yêu câu
+          vê chuyển đổi mã số hàng hóa không được vượt quá 15% tổng trọng lượng hàng hóa, hoặc trị giá của tất
+          cả nguyên liệu không có xuất xứ được sử dụng để sản xuất ra hàng hóa không đáp ứng yêu cầu chuyển
+          đổi mã số hàng hóa không được vượt quá 15% trị giá FOB của hàng hóa; c) Hàng hóa nêu tại điểm a và
+          điểm b khoản 1 Điều này đáp ứng tất cả các điều kiện khác quy định tại Nghị định này và Thông tư
+          hướng dẫn liên quan. 2. Trị giá của nguyên liệu nêu tại điểm a và điểm b khoản 1 Điều này được tính
+          vào trị giá nguyên liệu không có xuất xứ khi tính tỷ lệ phần trăm giá trị của hàng hóa.
+      - id_dieu: vb:12-2019-tt-bct:d:9
+        so_hieu: 12/2019/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 9. Cộng gộp Hàng hóa có xuất xứ của một Nước thành viên sử dụng làm nguyên liệu tại một Nước
+          thành viên khác để sản xuất ra hàng hóa đủ điều kiện được hưởng ưu đãi thuế quan, được coi là có
+          xuất xứ của Nước thành viên nơi sản xuất hoặc chế biến ra hàng hóa cuối cùng.
+      - id_dieu: vb:12-2019-tt-bct:d:12
+        so_hieu: 12/2019/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 12. De Minimis Hàng hóa không đáp ứng tiêu chí CTC theo quy định tại Điều 7 Thông tư này vẫn
+          được coi là có xuất xứ nếu: 1. Đối với hàng hóa không thuộc từ Chương 50 đến Chương 63 của Hệ thống
+          hài hòa mô tả và mã hóa hàng hóa, trị giá của tất cả nguyên liệu không có xuất xứ không đáp ứng tiêu
+          chí CTC được sử dụng để sản xuất ra hàng hóa không vượt quá 10% trị giá FOB của hàng hóa. 2. Đối với
+          hàng hóa thuộc từ Chương 50 đến Chương 63 của Hệ thống hài hòa mô tả và mã hóa hàng hóa: a) Trọng
+          lượng của tất cả nguyên liệu không có xuất xứ không đáp ứng tiêu chí CTC được sử dụng để sản xuất ra
+          hàng hóa không vượt quá 10% tổng trọng lượng hàng hóa; hoặc b) Trị giá của tất cả nguyên liệu không
+          có xuất xứ không đáp ứng tiêu chí CTC được sử dụng để sản xuất ra hàng hóa không vượt quá 10% trị
+          giá FOB của hàng hóa. 3. Hàng hóa nêu tại khoản 1 và khoản 2 Điều này đáp ứng các quy định khác tại
+          Thông tư này.
+      - id_dieu: vb:05-2022-tt-bct:d:7
+        so_hieu: 05/2022/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 7. Cộng gộp Hàng hóa và nguyên liệu theo quy định tại Điều 5 Thông, tư nảy và được sử dụng làm
+          nguyên liệu tại một nước thành viên khác dễ sản xuất ra hàng hóa hoặc nguyên liệu khác được coi là
+          có xuất xứ của nước thành viên nơi sản xuất hoặc chế biến ra hàng hóa hoặc nguyên liệu cuối cùng.
+      - id_dieu: vb:05-2022-tt-bct:d:11
+        so_hieu: 05/2022/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 11. De Mininis 1. Hàng hóa không dáp ứng tiêu chí chuyển đổi mã số hàng hóa theo quy định tại
+          Phụ lục I ban hành kèm theo Thông tư này vẫn được coi là có xuất xứ nêu đáp ứng các quy định khác
+          tại Thông tư này và thuộc một trong các trường hợp sau: a) Dối với hàng hóa thuộc Chương 01 đến
+          Chương 97 của Hệ thống hài hòa mô tả và mã hóa hàng hóa, trị giá của tất cả các nguyên liệu không có
+          xuất xứ để sản xuất ra hàng hóa và không dáp ứng tiêu chí chuyên đổi mã số hàng hóa không vượt quá
+          10% trị giá FOB của hàng hóa đó. Trị giá của nguyên liệu không có xuất xứ được tính theo khoản 3
+          Điều 8 Thông tư này. b) Dối với hàng hóa thuộc Chương 50 dến Chương 63 của Hệ thống hải hòa mô tả và
+          mã hóa hàng hóa, trọng lượng của tât cả các nguyên liệu không có xuất xứ để sản xuất ra hàng hóa và
+          không dáp ứng tiêu chí chuyền đổi mã số hàng hóa không vượt quá 10% tổng trọng lượng của hàng hóa.
+          2. Trị giá nguyên liệu không có xuất xứ theo quy định tại khoản 1 Điều này dược tính lả trị giá
+          nguyên liệu không có xuât xứ khi áp dụng công thức tính hàm lượng giá trị khu vực.
+      - id_dieu: vb:11-2020-tt-bct:d:8
+        so_hieu: 11/2020/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 8. Hạn mức linh hoạt đối với nguyên liệu không đáp ứng tiêu chí xuất xứ 1. Trường hợp không đáp
+          ứng khoản 1 Điều 7 Thông tư này và theo quy định tại khoản 2, khoản 3 Điều này, nguyên liệu không có
+          xuất xứ vẫn được phép sử dụng nếu tổng trị giá hoặc trọng lượng tịnh của nguyên liệu không vượt quá:
+          a) 10% giá xuất xưởng hoặc trọng lượng sản phẩm, áp dụng đối với sản phẩm thuộc Chương 2 và thuộc từ
+          Chương 4 đến Chương 24 của Hệ thống Hài hòa, trừ thủy sản chế biến thuộc Chương 16 của Hệ thống Hài
+          hòa. b) 10% giá xuất xưởng của sản phẩm, áp dụng đối với sản phẩm khác, trừ sản phẩm thuộc Chương 50
+          đến Chương 63 của Hệ thống Hài hòa. c) Hạn mức linh hoạt đối với sản phẩm thuộc Chương 50 đến Chương
+          63 của Hệ thống Hài hòa áp dụng theo quy định tại Chú giải 6 và Chú giải 7 của Phụ lục I ban hành
+          kèm theo Thông tư này. 2. Việc áp dụng khoản 1 Điều này không cho phép hạn mức về trị giá hoặc trọng
+          lượng của nguyên liệu không có xuất xứ vượt quá tỷ lệ phần trăm tối đa quy định tại Phụ lục II ban
+          hành kèm theo Thông tư này. 3. Khoản 1 và khoản 2 Điều này không áp dụng đối với hàng hóa có xuất xứ
+          thuần túy theo quy định tại Điều 6 Thông tư này. 4. Không ảnh hưởng đến việc áp dụng Điều 10 và
+          khoản 2 Điều 11 Thông tư này, hạn mức linh hoạt quy định tại khoản 1 và khoản 2 Điều này áp dụng đối
+          với nguyên liệu sử dụng để sản xuất ra sản phẩm mà theo quy định tại Phụ lục II ban hành kèm theo
+          Thông tư này, những nguyên liệu đó phải có xuất xứ thuần túy.
+      - id_dieu: vb:11-2020-tt-bct:d:9
+        so_hieu: 11/2020/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 9. Cộng gộp 1. Hàng hóa được coi là có xuất xứ tại Nước thành viên xuất khẩu khi được sản xuất
+          từ nguyên liệu có xuất xứ tại Nước thành viên khác với điều kiện công đoạn gia công, chế biến được
+          thực hiện tại Nước thành viên xuất khẩu
+      - id_dieu: vb:03-2019-tt-bct:d:13
+        so_hieu: 03/2019/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 13. Cộng gộp 1. Hàng hóa được coi là có xuất xứ trong trường hợp hàng hóa được sản xuất tại
+          lãnh thé của một hay nhiều Nước thành viên bởi một hay nhiều nhà sản xuất, với điều kiện hàng hóa
+          đáp ứng các quy định tại Điều 5 và các quy định khác tại Thông tư này. 2. Hàng hóa hoặc nguyên liệu
+          có xuất xứ tại một hay nhiều Nước thành viên được sử dụng trong quá trình sản xuất hàng hóa khác tại
+          lãnh thổ của một Nước thành viên khác được coi là có xuất xứ tại lãnh thổ của Nước thành viên đó. 3.
+          Quá trình sản xuất nguyên liệu không có xuất xứ tại lãnh thổ của một hay nhiều Nước thành viên bởi
+          một hay nhiều nhà sản xuất được tính vào thành phần có xuất xứ của hàng hóa khi xác định xuất xứ
+          hàng hóa, không tính đến quá trình sản xuất đủ để nguyên liệu trở thành có xuất xứ.
+      - id_dieu: vb:03-2019-tt-bct:d:14
+        so_hieu: 03/2019/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 14. De Minimis 1. Trừ trường hợp quy định tại Phụ lục II ban bành kèm theo Thông tu này, hàng
+          hóa có chứa nguyên liệu không có xuất xứ không đáp ứng được quy tắc chuyên đổi mã số hàng hóa theo
+          quy định tại Phụ lục I ban hành kèm theo Thông tư này vẫn được coi là hàng hóa có xuất xứ nếu trị
+          giá của tất cả các nguyên liệu nói trên không vượt quá 10% trị giá hàng hóa, được định nghĩa tại
+          khoản 13 Điêu 3 Thông tư này và hàng hóa đáp ứng các quy định khác tại Thông tư này. 2. Khoản 1 Điều
+          này chỉ áp dụng khi sử dụng nguyên liệu không có xuất xứ trong quá trình sản xuat hàng hóa khác. 3.
+          Trường hợp hàng hóa được quy định tại khoản 1 Điều này áp dụng tiêu chí hàm lượng giá trị khu vực,
+          trị giá nguyên liệu không có xuât xứ đó được tính vào trị giá nguyên liệu không có xuât xứ khi tính
+          hàm lượng giá trị khu vực. 4. Đối với hàng dệt may, áp dụng theo quy định tại Điều 29 Thông tư này.
+      - id_dieu: vb:11-2024-tt-bct:d:8
+        so_hieu: 11/2024/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 8. De Minimis 1. Trường hợp hàng hóa không đáp ứng quy tắc chuyển đổi mã số hàng hóa theo quy
+          định tại Phụ lục I ban hành kèm theo Thông tư này được coi là có xuất xứ nếu: a) Trị giá của tất cả
+          các nguyên liệu không có xuất xứ sử dụng để sản xuất ra hàng hóa không đáp ứng quy tắc chuyển đổi mã
+          số hàng hóa, không vượt quá 10% giá xuất xưởng của hàng hóa hoặc 10% trọng lượng đối với hàng hóa từ
+          Chương 15 đến Chương 24 của Hệ thống hài hòa. b) Hàng hóa đáp ứng các quy định khác của Thông tư này
+          để đủ điều kiện là hàng hóa có xuất xứ. c) Bất kỳ tỷ lệ phần trăm trị giá tối đa của nguyên liệu
+          không có xuất xứ quy định tại Phụ lục I ban hành kèm theo Thông tư này, không được vượt quá khi áp
+          dụng quy định tại khoản này. 2. Trường hợp hàng hóa từ Chương 50 đến Chương 63 của Hệ thống hài hòa
+          không có xuất xứ, sử dụng xơ hoặc sợi nhất định trong quá trình sản xuất ra 7 thành phần quyết định
+          đến phân loại mã số hàng hóa đó, không đáp ứng quy tắc chuyển đổi mã số hàng hóa theo quy định tại
+          Phụ lục I ban hành kèm theo Thông tư này, vẫn được coi là có xuất xứ nếu tổng trọng lượng của tất cả
+          xơ hoặc sợi đó không vượt quá 10% tổng trọng lượng của thành phần đó.
+      - id_dieu: vb:11-2024-tt-bct:d:9
+        so_hieu: 11/2024/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 9. Cộng gộp Hàng hóa có xuất xứ tại một Nước thành viên được coi là hàng hóa có xuất xứ tại
+          Nước thành viên khác và không cần phải trải qua công đoạn gia công hoặc chế biến.
+  - ma_quy_tac: TU_CHUNG_NHAN_XUAT_XU
+    ten_quy_tac: >-
+      Tự chứng nhận xuất xứ hàng hóa (Mã số REX trong EVFTA, EORI trong UKVFTA, nhà xuất khẩu đủ điều kiện CE
+      trong ATIGA/RCEP/VIFTA/CEPA-UAE & CPTPP)
+    tu_khoa:
+      - tự chứng nhận xuất xứ
+      - self-certification
+      - mã số rex
+      - registered exporter
+      - mã eori
+      - mã ce
+      - nhà xuất khẩu đủ điều kiện
+      - approved exporter
+      - awsc
+      - 6000 eur
+      - 1000 usd
+    ap_dung_fta:
+      - ATIGA
+      - CPTPP
+      - EVFTA
+      - UKVFTA
+      - RCEP
+      - VIFTA
+      - CEPA-UAE
+    dieu_kien_chap_nhan: >-
+      Chứng từ tự chứng nhận xuất xứ phải do chủ thể được FTA cho phép phát hành: (i) EVFTA: nhà xuất khẩu EU
+      có mã số REX hợp lệ cho lô hàng trị giá bất kỳ, hoặc nhà xuất khẩu EU bất kỳ cho lô hàng không quá 6.000
+      EUR, thể hiện đúng mẫu lời văn Phụ lục VII trên hóa đơn/phiếu giao hàng/chứng từ thương mại khác (KHÔNG
+      ghi trên B/L, AWB hay tờ rời riêng biệt); (ii) UKVFTA: nhà xuất khẩu có mã EORI; (iii) ATIGA & RCEP: nhà
+      xuất khẩu đủ điều kiện có mã CE còn hiệu lực và mặt hàng nằm trong danh mục HS được cấp quyền tự chứng
+      nhận trên cơ sở dữ liệu; (iv) CPTPP: đủ thông tin tối thiểu tại Phụ lục VI Thông tư 33/2023/TT-BTC (hàng
+      NK từ đối tác); (v) VIFTA & CEPA-UAE: nhà xuất khẩu đủ điều kiện hoặc nhà xuất khẩu bất kỳ dưới ngưỡng
+      1.000 USD (VIFTA) / 500 USD (CEPA-UAE). Người khai hải quan phải khai đúng mã REX/EORI/CE trên tờ khai
+      hải quan theo Điều 11 Thông tư 33/2023/TT-BTC.
+    loi_bac_co_thuong_gap: >-
+      Lô hàng EVFTA trị giá trên 6.000 EUR nhưng thiếu mã số REX hoặc mã REX đã bị thu hồi/hết hiệu lực khi
+      tra cứu cổng châu Âu; ghi lời văn tự chứng nhận xuất xứ trên vận đơn (B/L, AWB) hoặc lập thành một tờ
+      giấy chứng nhận rời độc lập (vi phạm khoản 3, 4 Điều 24 Thông tư 11/2020/TT-BCT); sử dụng C/O mẫu EUR.1
+      do EU cấp sau thời điểm EU đã thông báo chỉ áp dụng cơ chế REX; hoặc mã CE trong RCEP/ATIGA tự chứng
+      nhận cho mặt hàng ngoài danh sách Chương HS đã đăng ký trên hệ thống dữ liệu.
+    can_cu_dieu_khoan:
+      - id_dieu: vb:33-2023-tt-btc:d:11
+        so_hieu: 33/2023/TT-BTC
+        trich_dan_nguyen_van: >-
+          Điều 11. Khai chứng từ chứng nhận xuất xứ hàng hóa nhập khẩu 1. Trường hợp nộp chứng từ chứng nhận
+          xuất xứ hàng hóa tại thời điểm làm thủ tục hải quan, người khai hai quan khai số tham chiếu và ngày
+          cấp của giấy chứng nhận xuất xứ hàng hóa hoặc mã nhà xuất khâu đủ điêu kiện cấp chứng từ tự chứng
+          nhận xuất xứ hàng hóa (mã REX theo Hiệp định EVFTA, mã EORI theo Hiệp định UKVFTA, mã CE theo Hiệp
+          định ATIGA hoặc RCEP) tại ô “Phần ghi chú” trên tờ khai hải quan điện tử theo mẫu số 02 Phụ lục II
+          hoặc ô “Chứng từ đi kèm” trên tờ khai hải quan giấy.theo mẫu HQ/2015/XK Phụ lục IV _ ban hành kèm
+          Thông tư số 38/2015/TT-BTC. Trường hợp Hiệp định thương mại tự do không quy định số tham chiếu
+          và/hoặc không có mã nhà xuất khẩu đủ điều kiện cap chứng từ tự chứng nhận xuất xứ hàng hóa, người
+          khai hải quan khai tên chứng từ, so chứng từ, ngày cấp và tên tổ chức hoặc tên nhà xuất khẩu cấp
+          chứng từ chứng nhận xuất xứ hàng hóa kèm tên Hiệp định thương mai tự do 4 áp dụng.
+      - id_dieu: vb:33-2023-tt-btc:d:15
+        so_hieu: 33/2023/TT-BTC
+        trich_dan_nguyen_van: >-
+          2. Đối với chứng từ tự chứng nhận xuất xứ . Trường hợp người khai hải quan nộp chứng từ tự chứng
+          nhận xuất xứ hàng hóa phù hợp với quy định tại các Hiệp định thương mại tự do mà Việt Nam là thành
+          viên, cơ quan hải quan căn cứ Thông tư hướng dẫn của Bộ Công Thương để kiểm tra, đối chiếu với khai
+          báo trên chứng từ tự chứng nhận xuất xứ, các chứng từ trong bộ hồ sơ hải quan và kết quả kiểm tra
+          thực tế hàng hóa (nếu có) để xác định tính hợp lệ của chứng tử này. Riêng chứng từ tự chứng nhận
+          xuất xứ hàng hóa trong Hiệp định CPTPP thì phải có đủ các thông tin tối thiểu quy định tại Phụ lục
+          VI ban hành kèm Thông tư này.
+      - id_dieu: vb:31-2018-nd-cp:d:25
+        so_hieu: 31/2018/NĐ-CP
+        trich_dan_nguyen_van: >-
+          Điều 25. Tự chứng nhận xuất xứ hàng hóa Thực hiện Điều ước quốc tế mà Việt Nam ký kết hoặc gia nhập,
+          căn cứ quy định của nước nhập khẩu về tự chứng nhận xuất xứ hàng hóa, Bộ Công Thương quy định tiêu
+          chí lựa chọn thương nhân; quy trình, thủ tục tự chứng nhận xuất xứ; nghĩa vụ và trách nhiệm của
+          thương nhân tự chứng nhận xuất xứ; cơ chế kiểm tra, xác minh việc tự chứng nhận xuất xứ hàng hóa
+          xuất khâu của thương nhân và chế tài xử lý vi phạm.
+      - id_dieu: vb:11-2020-tt-bct:d:19
+        so_hieu: 11/2020/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 19. Quy định chung về cơ chế chứng nhận xuất xứ hàng hóa 1. Hàng hóa có xuất xứ Liên minh châu
+          Âu nhập khẩu vào Việt Nam được hưởng ưu đãi thuế quan theo EVFTA khi nộp một trong những chứng từ
+          chứng nhận xuất xứ sau: a) C/O được phát hành theo quy định từ Điều 20 đến Điều 23 Thông tư này. b)
+          Chứng từ tự chứng nhận xuất xứ theo quy định tại Điều 24 Thông tư này do nhà xuất khẩu đủ điều kiện
+          theo quy định của Liên minh châu Âu phát hành đối với lô hàng có trị giá bất kỳ; hoặc nhà xuất khẩu
+          bất kỳ phát hành đối với lô hàng không quá 6.000 EUR (sáu ngàn ơ-rô).
+      - id_dieu: vb:11-2020-tt-bct:d:24
+        so_hieu: 11/2020/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 24. Quy định về tự chứng nhận xuất xứ đối với hàng hóa từ Liên minh châu Âu 1. Nhà xuất khẩu
+          được phép tự chứng nhận xuất xứ hàng hóa khi hàng hóa có xuất xứ từ Liên minh châu Âu và đáp ứng quy
+          định khác của EVFTA. 2. Nhà xuất khẩu tự chứng nhận xuất xứ hàng hóa trên hóa đơn, phiếu giao hàng
+          hoặc chứng từ thương mại khác có đủ thông tin về hàng hóa, bằng cách đánh máy, đóng dấu hoặc in nội
+          dung lời văn khai báo xuất xứ hàng hóa trên chứng từ. Nhà xuất khẩu sử dụng Mẫu lời văn khai báo
+          xuất xứ bằng một trong các phiên bản ngôn ngữ được quy định tại Phụ lục VII ban hành kèm theo Thông
+          tư này và phù hợp với quy định pháp luật của Liên minh châu Âu. Trường hợp nhà xuất khẩu khai báo
+          bằng cách viết tay, lời văn khai báo được viết bằng mực và chữ cái in hoa. 3. Thuật ngữ “chứng từ
+          thương mại khác” nêu tại khoản 2 Điều này có thể là phiếu gửi hàng, hóa đơn chiếu lệ hoặc phiếu đóng
+          gói. Chứng từ vận tải như vận tải đơn hoặc vận đơn hàng không không được coi là chứng từ thương mại
+          khác. 4. Nội dung tự chứng nhận xuất xứ không được thực hiện trên một mẫu riêng biệt. Nội dung tự
+          chứng nhận xuất xứ được phép thực hiện trên một trang khác của chứng từ thương mại với điều kiện
+          nhận biết được trang đó là một phần của chứng từ thương mại.
+      - id_dieu: vb:05-2022-tt-bct:d:19
+        so_hieu: 05/2022/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 19. Quy định chung về cø chế chứng nhận xuất xứ hàng hóa I. Hàng hóa có xuất xứ của Việt Nam
+          xuất khâu sang các nước thành viên được xem xét cho hưởng ưu dãi thuế quan trong khuôn khô Hiệp định
+          RCTI:P khi có C/O được cập theo quy dịnh Thông tư này. 12 2. làng hóa có xuất xứ của các nước thành
+          viên nhập khâu vào Việt Nam được xem xét cho hưởng ưu đãi thuê quan trong khuôn khô Hiệp định RCEP
+          khi nộp một trong các chứng từ chứng nhận xuất xứ hàng hóa sau: a) C/O dược cấp hởi cơ quan, tổ chức
+          cấp C/O theo quy định tại Điều 21 và Điêu 22 Thông tư này. b) Chứng từ tự chứng nhận xuất xử hàng
+          hóa do nhà xuất khẩu đủ điều kiện phát hành theo quy định tại Điều 20 và Điều 22 Thông tư này. 3.
+          Chứng từ tự chứng nhận xuất xứ hàng hóa theo quy định tại diễm h khoản 2 Điều này: a) Được phát hành
+          dưới dạng văn hản hoặc các hình thức khác bao gồm dạng điện tử. b) Bao gồm các thông tin tối thiểu
+          theo quy định tại Phụ lục II ban hành kèm theo Thông tư này. c) Có hiệu lực trong vòng 01 năm kê từ
+          ngày phát hành. d) Sử dụng ngôn ngữ tiếng Anh, có chữ ký và tên của người tự chứng nhận và thời diêm
+          phát hành.
+      - id_dieu: vb:05-2022-tt-bct:d:20
+        so_hieu: 05/2022/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 20. Nhà xuất khẩu đủ điều kiện . Cơ quan có thâm quyền của nước thành viên xuất khẩu áp dụng cơ
+          chế tự nhữn nhận xuất xứ hàng hóa cho nhà xuất khâu đủ điều kiện theo quy dịnh của nước thành viên
+          xuất khâu đó. Nhà xuất khẩu đủ điều kiện đáp ứng các diều kiện sau: a) Đăng ký theo quy định của
+          nước thành viên xuất khẩu. h) Có sự hiểu biết về quy tắc xuất xứ hàng hóa. ——©) Có kinh nghiệm xuất
+          khẩu theo quy định của nước thành viên xuất khâu. đ) Lưu trữ tài liệu xuất khâu, có hệ thống quản lý
+          rủi ro. d) Trường hợp nhà xuất khâu đủ điều kiện là nhà thương mại thì phải có thông tin khai háo
+          xuất xứ từ nhà sản xuất đề đảm bảo hàng hóa có xuất xứ và cung cấp trong trường hợp kiểm tra, xác
+          minh xuất xứ hàng hóa theo quy định. e) Có hệ thống lưu giữ số sách và có hệ thống lưu trữ thông tin
+          theo quy dịnh của nước thành viên xuất khâu. 13 2. Cơ quan có thầm quyền của nước thành viên xuất
+          khẩu cấp văn bản chấp thuận cho nhà xuất khâu đủ điều kiện bằng văn bản hoặc bằng hình thức điện tử,
+          cung cấp mã số cho nhà xuất khẩu dủ diều kiện vả thông báo các thông tin của nhà xuất khâu đủ điều
+          kiện theo quy dịnh tại khoản 4 Điều này. . Nhà xuất khẩu đủ điều kiện được tự phát hành chứng từ tự
+          chứng nhận xuất xứ hàng hóa đối với những mặt hàng được phép tự chứng nhận xuất xứ vả cung câp các
+          chứng từ liên quan đến lô hàng xuất khâu đó. 4. Cơ quan có thầm quyền của nước thành viên xuất khâu
+          thông báo các thông tin về nhà xuất khẩu dủ điều kiện vào cơ sở đữ liệu, bao gồm: a) Tên và địa chỉ
+          hợp pháp của nhà xuất khẩu đủ điều kiện. b) Mã số cúa nhà xuất khâu đủ điều kiện. c) Ngày phát hành,
+          nếu có, ngày hết hạn của mã số. l đ) Danh sách các mặt hàng được phép tự chứng nhận xuất xứ, íL nhất
+          ở cập độ Chương.
+      - id_dieu: vb:11-2024-tt-bct:d:23
+        so_hieu: 11/2024/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 23. Nhà xuất khẩu đủ điều kiện 1. Cơ quan có thẩm quyền của Nước thành viên xuất khẩu xem xét
+          chấp thuận bất kỳ nhà xuất khẩu đáp ứng các điều kiện cụ thể theo quy định pháp luật của Nước thành
+          viên xuất khẩu, sau đây gọi là “Nhà xuất khẩu đủ điều kiện”, phát hành Chứng từ tự chứng nhận xuất
+          xứ hàng hóa theo nội dung quy định tại Phụ lục V ban hành kèm theo Thông tư này, không phân biệt trị
+          giá của lô hàng. Nhà xuất khẩu đủ điều kiện phải cung cấp toàn bộ các chứng từ cần thiết cho cơ quan
+          có thẩm quyền đảm bảo việc xác minh xuất xứ hàng hóa và đáp ứng các quy định khác tại Thông tư này.
+          2. Cơ quan có thẩm quyền chấp thuận cho nhà xuất khẩu được phát hành Chứng từ tự chứng nhận xuất xứ
+          hàng hóa theo quy định của pháp luật mỗi Nước thành viên. 3. Cơ quan có thẩm quyền cấp mã số cấp cho
+          nhà xuất khẩu đủ điều kiện để thể hiện trên Chứng từ tự chứng nhận xuất xứ hàng hóa. Nội dung tự
+          chứng nhận xuất xứ hàng hóa được quy định tại Phụ lục V ban hành kèm theo Thông tư này. 4. Cơ quan
+          có thẩm quyền quản lý việc tự chứng nhận xuất xứ hàng hóa của nhà xuất khẩu đủ điều kiện. 5. Cơ quan
+          có thẩm quyền xem xét thu hồi mã số cấp cho nhà xuất khẩu đủ điều kiện tại bất kỳ thời điểm nào nếu
+          nhà xuất khẩu đủ điều kiện không đáp ứng các điều kiện nêu tại khoản 1 Điều này, không hoàn thành
+          các quy định nêu tại khoản 2 Điều này hoặc sử dụng sai mục đích mã số cấp cho nhà xuất khẩu đủ điều
+          kiện. 15 6. Điều này áp dụng đối với nhà xuất khẩu đủ điều kiện tự chứng nhận xuất xứ cho hàng hóa
+          nhập khẩu từ I-xra-en về Việt Nam.
+      - id_dieu: vb:11-2024-tt-bct:d:24
+        so_hieu: 11/2024/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 24. Phát hành Chứng từ tự chứng nhận xuất xứ hàng hóa 1. Chứng từ tự chứng nhận xuất xứ hàng
+          hóa theo quy định tại điểm b khoản 2 Điều 19 Thông tư này được phát hành bởi nhà xuất khẩu đủ điều
+          kiện theo quy định tại Điều 23 Thông tư này hoặc bởi nhà xuất khẩu bất kỳ cho lô hàng có xuất xứ có
+          trị giá không vượt quá 1.000 (một nghìn) đô-la Mỹ. 2. Nhà xuất khẩu phát hành Chứng từ tự chứng nhận
+          xuất xứ hàng hóa chuẩn bị toàn bộ các chứng từ cần thiết để chứng minh xuất xứ của hàng hóa liên
+          quan và đáp ứng quy định khác tại Thông tư này, theo yêu cầu của cơ quan có thẩm quyền của Nước
+          thành viên xuất khẩu tại bất kỳ thời điểm nào. 3. Nội dung tự chứng nhận xuất xứ hàng hóa của nhà
+          xuất khẩu được đánh máy, đóng dấu hoặc in trên hóa đơn, phiếu giao hàng hoặc chứng từ thương mại
+          khác của nhà xuất khẩu đủ điều kiện theo quy định tại Phụ lục V ban hành kèm theo Thông tư này hoặc
+          của nhà xuất khẩu bất kỳ theo quy định tại Phụ lục VI ban hành kèm theo Thông tư này. Trong trường
+          hợp viết tay, nội dung tự chứng nhận xuất xứ hàng hóa được bằng mực và chữ hoa. 4. Trong vòng 03
+          ngày làm việc kể từ ngày phát hành Chứng từ tự chứng nhận xuất xứ hàng hóa, nhà xuất khẩu khai báo,
+          đăng tải Chứng từ tự chứng nhận xuất xứ hàng hóa và chứng từ liên quan đến lô hàng xuất khẩu theo
+          quy định từ điểm c đến điểm h khoản 1 Điều 15 Nghị định số 31/2018/NĐ-CP trên Hệ thống quản lý và
+          cấp chứng nhận xuất xứ điện tử của Bộ Công Thương tại địa chỉ www.ecosys.gov.vn.
+  - ma_quy_tac: NOP_BO_SUNG_HOAN_THUE
+    ten_quy_tac: >-
+      Thời hạn & điều kiện khai chậm nộp, nộp bổ sung chứng từ xuất xứ sau thông quan để hoàn thuế ưu đãi đặc
+      biệt
+    tu_khoa:
+      - nộp bổ sung c/o
+      - nợ c/o
+      - chậm nộp c/o
+      - hoàn thuế c/o
+      - khai bổ sung sau thông quan
+      - thời hạn hiệu lực c/o
+      - 12 tháng
+      - 2 năm evfta
+      - thay đổi mục đích sử dụng
+    ap_dung_fta:
+      - ATIGA
+      - ACFTA
+      - AKFTA
+      - AJCEP
+      - VJEPA
+      - AANZFTA
+      - AIFTA
+      - VCFTA
+      - VKFTA
+      - VN-EAEU
+      - CPTPP
+      - AHKFTA
+      - VN-CUBA
+      - EVFTA
+      - UKVFTA
+      - RCEP
+      - VN-LAO
+      - VN-CAMPUCHIA
+      - CEPA-UAE
+      - VIFTA
+    dieu_kien_chap_nhan: >-
+      Trường hợp chưa có chứng từ xuất xứ tại thời điểm đăng ký tờ khai nhập khẩu, người khai hải quan BẮT
+      BUỘC phải khai rõ xuất xứ và khai chậm nộp chứng từ xuất xứ trên tờ khai hải quan ban đầu (trừ các
+      trường hợp đặc biệt tại Điều 13 Thông tư 33/2023/TT-BTC như chuyển mục đích sử dụng từ gia
+      công/SXXK/miễn thuế sang tiêu thụ nội địa, bị ấn định lại mã HS hoặc chuyển khỏi diện ưu đãi đầu tư),
+      sau đó khai bổ sung và nộp chứng từ xuất xứ còn hiệu lực trong thời hạn luật định (thông thường trong
+      vòng 01 năm kể từ ngày đăng ký tờ khai nhập khẩu, hoặc 02 năm đối với EVFTA/UKVFTA, và trong thời hạn
+      hiệu lực 12 tháng kể từ ngày phát hành C/O trừ trường hợp bất khả kháng được chấp nhận).
+    loi_bac_co_thuong_gap: >-
+      Quên khai báo xin nợ/chậm nộp chứng từ chứng nhận xuất xứ tại ô 'Phần ghi chú' trên tờ khai hải quan
+      nhập khẩu ban đầu (không thuộc 3 trường hợp đặc biệt tại Điều 13 Thông tư 33/2023/TT-BTC) dẫn tới bị từ
+      chối hoàn thuế dù sau đó có C/O hợp lệ; nộp bổ sung C/O quá thời hạn quy định (bị từ chối thẳng theo
+      khoản 1 Điều 14 Thông tư 33/2023/TT-BTC); hoặc xuất trình C/O đã hết thời hạn hiệu lực 12 tháng kể từ
+      ngày cấp mà không chứng minh được sự kiện bất khả kháng.
+    can_cu_dieu_khoan:
+      - id_dieu: vb:33-2023-tt-btc:d:10
+        so_hieu: 33/2023/TT-BTC
+        trich_dan_nguyen_van: >-
+          Điều 10. Nộp chứng từ chứng nhận xuất xứ hàng hóa nhập khẩu 1. Người khai hải quan. phải nộp cho cơ
+          quan hải quan chứng từ chứng nhận xuất xứ hàng hoá trong các trường hợp sau đây: a) Người khai hải
+          quan muốn được hưởng thuế suất ưu đãi đặc biệt đối với hàng hoá nhập khâu có xuất xứ từ nước, nhóm
+          nước hoặc vùng lãnh thổ có thỏa thuận ưu đãi thuế quan trong quan hệ thương mại với Việt Nam và hàng
+          hóa từ khu phi thuế quan nhập khẩu vào thị trường trong nước đáp ứng điều kiện xuất xứ từ nước, nhóm
+          nước hoặc vùng lãnh thổ có thỏa thuận ưu đãi thuế quan trong quan hệ thương mại với Việt Nam; b)
+          Hàng hoá theo thông báo của cơ quan có thâm quyền Việt Nam phải có chứng từ chứng nhận xuất xứ dé
+          chứng minh hàng hoá được nhập khẩn từ nước, nhóm nước hoặc vùng lãnh thổ không thuộc danh sách bị
+          cam vận theo Nghị quyết của Hội đồng Bảo an Liên hợp quốc; c) Hàng hoá quy định theo Danh mục tai
+          Phụ lục V ban hành kèm Thông tư này hoặc theo thông báo của các Bộ, , ngành phải có chứng từ chứng
+          nhận xuất xứ dé xác định hàng hóa không có xuất xứ từ các nước có nguy cơ gây hại đến an toàn xã
+          hội, sức khoẻ của cộng đồng hoặc vệ sinh môi trường cần được kiểm soát; đ) Hàng hoá thuộc Danh mục
+          theo Quyết định của Bộ trưởng Bộ Công Thương thông báo đang ở thời điểm áp dụng thuế chống bán phá
+          giá, thuế chống trợ cap, các biện pháp tự vệ, biện pháp hạn ngạch thuế quan, biện pháp lần tránh các
+          biện pháp phòng vệ thương mại, biện pháp hạn chế số lượng. 2. Trường hợp hàng hóa được miễn nộp
+          chứng từ chứng nhận xuất xứ hàng hóa theo Điều ước quốc tế mà Việt Nam là thành viên thì cơ quan hải
+          quan không yêu cầu người khai hải quan phải nộp chứng từ chứng nhận xuất xứ hàng hóa.
+      - id_dieu: vb:33-2023-tt-btc:d:13
+        so_hieu: 33/2023/TT-BTC
+        trich_dan_nguyen_van: >-
+          Điều 13. Nộp bd: sung chứng từ chứng nhận xuất xứ hàng hóa nhập khẩu trong các trường hợp đặc biệt -
+          1, Tại thời điểm đăng ký tờ khai hải quan, néu người khai hải quan chua nộp chứng từ chứng nhận xuất
+          xứ hàng hoá thì được nộp bé sung dé được xem xét áp dụng thuế suất thuế uu đãi đặc biệt trong các
+          trường hợp sau: a) Trường hợp hàng hóa thay đổi mục đích sử dụng: hàng hóa nhập khẩu thuộc đối tượng
+          không chịu thuế nhập khẩu hoặc miễn thuế, xét miễn thuế nhập khẩu hoặc áp dụng thuế suất theo hạn
+          ngạch thuế quan đã được giải phóng hoặc 12 " thông quan nhưng sau đó có thay đổi về đối tượng không
+          chịu thuế hoặc mục đích được miễn thuế, xét miễn thuế; áp dụng thuế suất theo hạn ngạch thuế quan;
+          hàng hóa là nguyên liệu, vật tư nhập khâu để gia công, sản xuất hàng hóa xuất khẩu và hàng hóa tạm
+          nhập - tái xuất đã giải phóng hoặc thông quan nhưng sau đó chuyển mục đích sử dụng, chuyển tiêu thụ
+          nội địa; b) Trường hợp hàng hóa thay đổi mã số hàng hóa: qua kiểm tra sau thông quan, thanh tra
+          chuyên ngành hoặc các công tác nghiệp vụ khác, cơ quan hải quan xác định lại mã số hàng hóa hoặc
+          người khai hải qtian tự phát hiện thay ddi mã số hàng hóa dẫn đến thay đổi thuế nhập khâu so với
+          thời điểm làm thủ tục hải quan. Trường hợp thay đổi mã số hàng hóa làm ảnh hưởng đến tiêu chí xuất
+          xứ ghi trên chứng từ chứng nhận xuất xứ hàng hoá thì xử lý theo quy định tại Điều 16 Thông tư này;
+          c) Trường hợp hàng hóa từ hàng hóa thuộc đối tượng ưu đãi đầu tư chuyển sang hàng hóa không thuộc
+          đối tượng ưu đãi đầu tư: Qua kiểm tra sau thông quan, thanh tra chuyên ngành hoặc kiêm tra hải quan,
+          cơ quan hải quan xác định hàng hóa không thuộc đối tượng ưu đãi đầu tư hoặc người khai hải quan tự
+          phát hiện hàng hóa không thuộc đối tượng ưu đãi đầu tư dẫn đến thay đổi nghĩa vụ thuế nhập khẩu.
+      - id_dieu: vb:33-2023-tt-btc:d:14
+        so_hieu: 33/2023/TT-BTC
+        trich_dan_nguyen_van: >-
+          Điều 14. Từ chối chứng từ chứng nhận xuất xứ hàng hoá nhập khẩu Cơ quan hải quan từ chối chứng từ
+          chứng nhận xuất xứ hàng hoá trong 13 các trường hợp sau: 1. Người khai hải quan nộp bd sung chứng từ
+          chứng nhận xuất xứ hàng hoá quá thời hạn theo quy định tại Điều 12 Thông tư này. 2. Hàng hóa nhập:
+          khẩu được cơ quan có thắm quyền cấp chứng từ chứng nhận xuất xứ hàng hóa của nước xuất khẩu thông
+          báo về việc “hủy chứng từ chứng nhận xuất xứ hàng hóa hoặc không đáp ứng tiêu chí xuất xứ theo quy
+          định:của nước xuất khẩu.
+      - id_dieu: vb:05-2022-tt-bct:d:25
+        so_hieu: 05/2022/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điền 26. Nộp bỗ sung chứng từ để được hưởng ưu đãi thuế quan Trường hợp chưa kê khai để hưởng ưu đãi
+          thuế quan tại thời điểm làm thủ tục hải quan nhập khẩu, để được hưởng ưu đãi thuế quan, nhà nhập
+          khẩu có trách nhiệm: 1. Khai rõ xuất xứ hàng hóa và khai chậm nộp chứng từ chứng nhận xuất xứ hàng
+          hóa trên Tờ khai hải quan nhập khẩu tại thời điểm làm thủ tục hải quan. 2. Khai bô sung và nộp chứng
+          từ chứng nhận xuất xử hàng hóa trong thời hạn quy dịnh.
+      - id_dieu: vb:11-2020-tt-bct:d:26
+        so_hieu: 11/2020/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 26. Thời hạn hiệu lực của chứng từ chứng nhận xuất xứ hàng hóa 1. Chứng từ chứng nhận xuất xứ
+          hàng hóa có hiệu lực 12 tháng kể từ ngày phát hành tại Nước thành viên xuất khẩu và phải nộp cho cơ
+          quan hải quan Nước thành viên nhập khẩu trong thời hạn hiệu lực. 2. Chứng từ chứng nhận xuất xứ hàng
+          hóa nộp cho cơ quan hải quan Nước thành viên nhập khẩu sau thời hạn hiệu lực quy định tại khoản 1
+          Điều này vẫn có thể được chấp nhận để hưởng ưu đãi thuế quan EVFTA trong trường hợp nhà nhập khẩu
+          không thể nộp các chứng từ đó trong thời hạn hiệu lực vì lý do bất khả kháng hoặc các lý do hợp lệ
+          khác nằm ngoài sự kiểm soát của nhà nhập khẩu. 3. Trong trường hợp xuất trình muộn khác, cơ quan hải
+          quan của Nước thành viên nhập khẩu có thể chấp nhận chứng từ chứng nhận xuất xứ hàng hóa của hàng
+          hóa đã được nhập khẩu trong thời hạn hiệu lực được quy định tại khoản 1 Điều này.
+      - id_dieu: vb:11-2024-tt-bct:d:25
+        so_hieu: 11/2024/TT-BCT
+        trich_dan_nguyen_van: >-
+          Điều 25. Hiệu lực của Chứng từ chứng nhận xuất xứ hàng hóa 1. Chứng từ chứng nhận xuất xứ hàng hóa
+          có hiệu lực 12 tháng kể từ ngày cấp hoặc phát hành tại Nước thành viên xuất khẩu và nộp cho cơ quan
+          hải quan của Nước thành viên nhập khẩu trong thời gian hiệu lực. 2. Chứng từ chứng nhận xuất xứ hàng
+          hóa nộp cho cơ quan hải quan của Nước thành viên nhập khẩu sau thời hạn hiệu lực theo quy định tại
+          khoản 1 Điều này, có thể xem xét được chấp nhận cho hưởng ưu đãi thuế quan trong trường hợp nhà nhập
+          khẩu không thể nộp các chứng đó trong thời hạn hiệu lực vì lý do hợp lệ khác nằm ngoài sự kiểm soát
+          của nhà nhập khẩu. 3. Trong trường hợp xuất trình muộn khác, cơ quan hải quan của Nước thành viên
+          nhập khẩu xem xét chấp nhận Chứng từ chứng nhận xuất xứ hàng 16 hóa với điều kiện hàng hóa đã được
+          nhập khẩu trước ngày cuối cùng theo quy định tại khoản 1 Điều này.
