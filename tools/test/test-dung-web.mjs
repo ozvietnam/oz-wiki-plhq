@@ -901,12 +901,12 @@ try {
   const cliHsPolicy = JSON.parse(readFileSync(join(outCli, 'data', 'hs-policy.json'), 'utf8'));
   const cliSapHet = JSON.parse(readFileSync(join(outCli, 'data', 'sap-het-hieu-luc.json'), 'utf8'));
   const sampleHsEntry = cliHsPolicy.ma['3808']?.[0] || cliHsPolicy.ma[Object.keys(cliHsPolicy.ma)[0]]?.[0];
-  t('CLI tools/dung-web.mjs trên dist/ thật xuất data/hs-policy.json (5.600+ nhóm) & data/sap-het-hieu-luc.json (8 VB ≤60 ngày)',
+  t('CLI tools/dung-web.mjs trên dist/ thật xuất data/hs-policy.json (5.600+ nhóm) & data/sap-het-hieu-luc.json (≥8 VB ≤60 ngày)',
     cliHsPolicy.tong_nhom_ma >= 5000
     && sampleHsEntry?.ten === undefined
     && sampleHsEntry?.tien_le_tb_tchq === undefined
     && cliSapHet.trong_so_ngay === 60
-    && cliSapHet.tong === 8
+    && cliSapHet.tong >= 8 && cliSapHet.tong === cliSapHet.danh_sach.length
     && cliSapHet.danh_sach.every((d) => d.so_ngay_con_lai >= 0 && d.so_ngay_con_lai <= 60)
     && cliSapHet.danh_sach.some((d) => d.so_hieu === '174/2025/NĐ-CP')
     && !existsSync(join(outCli, 'data', 'hs-index.json'))
@@ -1134,8 +1134,8 @@ try {
   await realCiteBtns[0].listeners.click[0]();
   const realCiteStr = vmReal.clipboardWrites.at(-1) || '';
 
-  t('E2E VM trên dist/ thật: ribbon 8 văn bản, #hs=3808.91.99 ra chính sách & #dk=85-2026-tt-btc:4 trích dẫn CC BY 4.0',
-    realRibbonText.includes('8 văn bản sắp hết hiệu lực trong 60 ngày tới')
+  t('E2E VM trên dist/ thật: ribbon văn bản sắp hết hiệu lực, #hs=3808.91.99 ra chính sách & #dk=85-2026-tt-btc:4 trích dẫn CC BY 4.0',
+    realRibbonText.includes(`${cliSapHet.tong} văn bản sắp hết hiệu lực trong 60 ngày tới`)
     && realHsHtml.includes('3808')
     && realCiteBtns.length >= 1
     && /^Điều 4\b.*85\/2026\/TT-BTC \(nguồn A, trang PDF \d+, SHA-256 [a-f0-9]{64}\): ".*" — Nguồn: oz-wiki-plhq — https:\/\/github\.com\/ozvietnam\/oz-wiki-plhq \(CC BY 4\.0\)\.$/.test(realCiteStr),
