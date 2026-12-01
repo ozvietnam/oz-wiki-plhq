@@ -10,7 +10,7 @@
     "nhom_ngoai_bieu_thue": 136,
     "ghi_chu": "Nhóm mã không có trong bản chụp biểu thuế — thường là mã AHTN cũ (văn bản danh mục ban hành theo AHTN 2017/2022, biểu thuế đã bỏ) hoặc trích lệch. KHÔNG dùng các khoá này làm căn cứ diện áp cho người khai; đối chiếu lại văn bản gốc (ví dụ phân tích danh-muc/kiem-tra-ma-hs-2026.md)."
   },
-  "tong_tep": 10,
+  "tong_tep": 11,
   "tep": {
     "registry.json": {
       "sha256": "2817002ac0ae8f038e91190f5145b0e4bc36b43f1d9a31575222eaa8a97208ab",
@@ -70,6 +70,11 @@
     "pvtm.json": {
       "sha256": "a56eec7bbd7d028e0f9e0a3bd386ed304edeb23a0d522dc0e036cec58ec45b08",
       "bytes": 56316,
+      "lop_du_lieu": "LUAT"
+    },
+    "thu-tuc.json": {
+      "sha256": "ff68c94601996927dcdf2ed70f17c579e1e8e2f9b0e81e595c0546f53d9daa92",
+      "bytes": 136221,
       "lop_du_lieu": "LUAT"
     }
   }
