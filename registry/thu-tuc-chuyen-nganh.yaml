@@ -1,0 +1,1441 @@
+# Sổ đăng ký Đồ thị Thủ tục Chuyên ngành, Cổng NSW, SLA & Miễn giảm (chuan_thu_tuc: thu-tuc@1, lop_du_lieu: LUAT).
+# Ranh giới tuyệt đối với hs-code-api: chỉ giữ sự thật pháp lý các thủ tục quản lý chuyên ngành
+# (mã thủ tục, bộ quản lý, cơ quan thực hiện, cổng NSW, hồ sơ bắt buộc neo điều khoản nguyên văn
+# data/dieu-khoan-day-du/<slug>.dieu.jsonl, thời hạn giải quyết, trường hợp miễn giảm, đường dẫn danh-muc/*.csv) —
+# không phân loại mã HS, không giải thích GIR, không tính thuế MFN/FTA/VAT.
+
+chuan_thu_tuc: thu-tuc@1
+thu_tuc:
+  # ==========================================================================
+  # I. BỘ Y TẾ (BYT)
+  # ==========================================================================
+  - ma_thu_tuc: BYT-CONG-BO-MY-PHAM
+    ten_thu_tuc: Tiếp nhận Phiếu công bố sản phẩm mỹ phẩm nhập khẩu
+    bo_quan_ly: BYT
+    co_quan_thuc_hien: Cục Quản lý Dược — Bộ Y tế
+    loai_nghia_vu: CONG_BO
+    thoi_diem_kiem_tra: TRUOC_THONG_QUAN
+    cong_nsw:
+      co_tren_nsw: true
+      ma_tthc: null
+      ghi_chu: "Nộp trực tuyến qua Cổng thông tin một cửa quốc gia / Cổng Dịch vụ công quốc gia theo Thông tư 06/2011/TT-BYT và Thông tư 34/2025/TT-BYT; số tiếp nhận có hiệu lực 05 năm kể từ ngày cấp."
+    hieu_luc_tu: '2011-04-01'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 06/2011/TT-BYT
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 34/2025/TT-BYT
+        vai_tro: SUA_DOI_BO_SUNG
+      - so_hieu: 2393/QĐ-BYT
+        vai_tro: SUA_DOI_BO_SUNG
+      - so_hieu: 09/2024/TT-BYT
+        vai_tro: DANH_MUC_HS
+    ho_so_bat_buoc:
+      - id_dieu: vb:06-2011-tt-byt:d:4
+        so_hieu: 06/2011/TT-BYT
+        dieu: '4'
+        tom_tat_thanh_phan: "Phiếu công bố sản phẩm mỹ phẩm kèm dữ liệu công bố, Giấy ủy quyền của nhà sản xuất hoặc chủ sở hữu sản phẩm và Giấy chứng nhận lưu hành tự do (CFS) hợp pháp hóa lãnh sự."
+      - id_dieu: vb:34-2025-tt-byt:d:1:k:1
+        so_hieu: 34/2025/TT-BYT
+        dieu: '1'
+        tom_tat_thanh_phan: "01 bản điện tử Phiếu công bố sản phẩm mỹ phẩm đối với trường hợp nộp trực tuyến (hoặc 02 bản giấy khi nộp trực tiếp/qua bưu chính)."
+      - id_dieu: vb:06-2011-tt-byt:d:35
+        so_hieu: 06/2011/TT-BYT
+        dieu: '35'
+        tom_tat_thanh_phan: "Xuất trình Phiếu công bố sản phẩm mỹ phẩm đã được Cục Quản lý Dược — Bộ Y tế cấp số tiếp nhận còn hiệu lực khi làm thủ tục nhập khẩu tại cơ quan Hải quan."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: 3
+      don_vi: NGAY_LAM_VIEC
+      mo_ta: "Cơ quan tiếp nhận giải quyết cấp số tiếp nhận Phiếu công bố sản phẩm mỹ phẩm đối với hồ sơ hợp lệ theo Điều 7 Thông tư 06/2011/TT-BYT (sửa đổi bởi Thông tư 34/2025/TT-BYT)."
+      id_dieu: vb:06-2011-tt-byt:d:7
+      so_hieu: 06/2011/TT-BYT
+      dieu: '7'
+    truong_hop_mien_giam:
+      - loai_mien: NGHIEN_CUU_KIEM_NGHIEM
+        dieu_kien: "Mỹ phẩm nhập khẩu để nghiên cứu, kiểm nghiệm không bắt buộc công bố sản phẩm mỹ phẩm (nộp Đơn hàng Phụ lục 14-MP, tối đa 10 mẫu/sản phẩm, không đưa ra lưu thông)."
+        id_dieu: vb:34-2025-tt-byt:d:1:k:4
+        so_hieu: 34/2025/TT-BYT
+        dieu: '1'
+      - loai_mien: QUA_BIEU_QUA_TANG_DINH_MUC
+        dieu_kien: "Mỹ phẩm là quà biếu, quà tặng có tổng trị giá mỗi lần nhận không vượt quá định mức hàng hóa miễn thuế nhập khẩu, làm thủ tục tại cơ quan Hải quan và không đưa ra lưu thông."
+        id_dieu: vb:06-2011-tt-byt:d:35
+        so_hieu: 06/2011/TT-BYT
+        dieu: '35'
+      - loai_mien: HOI_CHO_TRIEN_LAM_TNTX
+        dieu_kien: "Mỹ phẩm nhập khẩu để trưng bày tại hội chợ, triển lãm và các trường hợp tạm nhập tái xuất khác (thực hiện theo giấy phép tạm nhập tái xuất của Bộ Công Thương)."
+        id_dieu: vb:06-2011-tt-byt:d:35
+        so_hieu: 06/2011/TT-BYT
+        dieu: '35'
+    danh_muc_ap_dung:
+      - danh-muc/09-2024-tt-byt.csv
+    so_hieu_danh_muc:
+      - 09/2024/TT-BYT
+    ma_chuong_hs_goi_y: ['33', '34']
+
+  - ma_thu_tuc: BYT-LUU-HANH-NK-THIET-BI-Y-TE
+    ten_thu_tuc: Công bố tiêu chuẩn áp dụng, đăng ký số lưu hành và cấp giấy phép nhập khẩu trang thiết bị y tế
+    bo_quan_ly: BYT
+    co_quan_thuc_hien: Cục Cơ sở hạ tầng và Thiết bị y tế — Bộ Y tế / Sở Y tế cấp tỉnh
+    loai_nghia_vu: GIAY_PHEP
+    thoi_diem_kiem_tra: TRUOC_THONG_QUAN
+    cong_nsw:
+      co_tren_nsw: true
+      ma_tthc: null
+      ghi_chu: "Thực hiện trực tuyến trên Cổng thông tin điện tử về quản lý trang thiết bị y tế liên thông Cơ chế một cửa quốc gia theo Nghị định 98/2021/NĐ-CP và Nghị định 07/2023/NĐ-CP."
+    hieu_luc_tu: '2022-01-01'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 98/2021/NĐ-CP
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 07/2023/NĐ-CP
+        vai_tro: SUA_DOI_BO_SUNG
+      - so_hieu: 05/2022/TT-BYT
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 19/2024/TT-BYT
+        vai_tro: DANH_MUC_HS
+      - so_hieu: 24/2026/TT-BYT
+        vai_tro: DANH_MUC_HS
+    ho_so_bat_buoc:
+      - id_dieu: vb:98-2021-nd-cp:d:26
+        so_hieu: 98/2021/NĐ-CP
+        dieu: '26'
+        tom_tat_thanh_phan: "Hồ sơ công bố tiêu chuẩn áp dụng đối với TBYT loại A, B: Văn bản công bố, chứng nhận ISO 13485 còn hiệu lực, giấy ủy quyền của chủ sở hữu TBYT, giấy xác nhận đủ điều kiện bảo hành và tài liệu kỹ thuật/CFS."
+      - id_dieu: vb:98-2021-nd-cp:d:30
+        so_hieu: 98/2021/NĐ-CP
+        dieu: '30'
+        tom_tat_thanh_phan: "Hồ sơ đề nghị cấp mới số lưu hành đối với TBYT loại C, D: Văn bản đề nghị cấp số lưu hành, chứng nhận ISO 13485, giấy ủy quyền, giấy xác nhận bảo hành, CFS và hồ sơ kỹ thuật chung ASEAN (CSDT)."
+      - id_dieu: vb:98-2021-nd-cp:d:48
+        so_hieu: 98/2021/NĐ-CP
+        dieu: '48'
+        tom_tat_thanh_phan: "Hồ sơ cấp Giấy phép nhập khẩu (với TBYT chưa có số lưu hành thuộc trường hợp đặc thù): Văn bản đề nghị cấp giấy phép nhập khẩu, tài liệu mô tả tóm tắt kỹ thuật bằng tiếng Việt, giấy chứng nhận quản lý chất lượng của cơ sở sản xuất."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: null
+      don_vi: NGAY
+      mo_ta: "TBYT loại A, B đăng tải công khai số công bố khi nhận đủ hồ sơ (Điều 28); thẩm định cấp mới số lưu hành TBYT loại C, D trong thời hạn 30 ngày kể từ ngày nhận đủ hồ sơ hợp lệ (khoản 2 Điều 32 Nghị định 98/2021/NĐ-CP)."
+      id_dieu: vb:98-2021-nd-cp:d:32
+      so_hieu: 98/2021/NĐ-CP
+      dieu: '32'
+    truong_hop_mien_giam:
+      - loai_mien: DA_CO_SO_LUU_HANH_NHAP_THEO_NHU_CAU
+        dieu_kien: "Trang thiết bị y tế đã có số lưu hành còn hiệu lực tại Việt Nam được nhập khẩu theo nhu cầu, không hạn chế số lượng và không phải qua Bộ Y tế phê duyệt giấy phép nhập khẩu (chỉ cần là chủ sở hữu số lưu hành hoặc có văn bản ủy quyền gửi cơ quan cấp số lưu hành và cơ quan hải quan)."
+        id_dieu: vb:98-2021-nd-cp:d:46
+        so_hieu: 98/2021/NĐ-CP
+        dieu: '46'
+      - loai_mien: MIEN_CONG_BO_VA_MIEN_DANG_KY_LUU_HANH
+        dieu_kien: "TBYT chỉ phục vụ nghiên cứu, thử nghiệm, kiểm định, kiểm nghiệm, đào tạo sử dụng/sửa chữa, viện trợ nhân đạo, hội chợ triển lãm, quà biếu tặng cơ sở y tế hoặc chữa bệnh cá nhân được miễn công bố tiêu chuẩn áp dụng và miễn đăng ký lưu hành (thực hiện cấp giấy phép nhập khẩu theo Điều 48)."
+        id_dieu: vb:98-2021-nd-cp:d:24
+        so_hieu: 98/2021/NĐ-CP
+        dieu: '24'
+    danh_muc_ap_dung:
+      - danh-muc/19-2024-tt-byt.csv
+      - danh-muc/24-2026-tt-byt.csv
+    so_hieu_danh_muc:
+      - 19/2024/TT-BYT
+      - 24/2026/TT-BYT
+    ma_chuong_hs_goi_y: ['30', '38', '39', '40', '84', '90', '94']
+
+  - ma_thu_tuc: BYT-KIEM-TRA-ATTP-NHAP-KHAU
+    ten_thu_tuc: Kiểm tra nhà nước về an toàn thực phẩm đối với thực phẩm, phụ gia và bao gói nhập khẩu thuộc Bộ Y tế
+    bo_quan_ly: BYT
+    co_quan_thuc_hien: Cục An toàn thực phẩm — Bộ Y tế và các cơ quan kiểm tra nhà nước được Bộ Y tế chỉ định
+    loai_nghia_vu: ATTP
+    thoi_diem_kiem_tra: TRUOC_THONG_QUAN
+    cong_nsw:
+      co_tren_nsw: true
+      ma_tthc: null
+      ghi_chu: "Nộp hồ sơ đăng ký kiểm tra thực phẩm nhập khẩu qua Cổng thông tin một cửa quốc gia phân hệ Bộ Y tế theo điểm a khoản 2 Điều 19 Nghị định 15/2018/NĐ-CP."
+    hieu_luc_tu: '2018-02-02'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 15/2018/NĐ-CP
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 15/2024/TT-BYT
+        vai_tro: DANH_MUC_HS
+      - so_hieu: 27/2026/TT-BYT
+        vai_tro: DANH_MUC_HS
+    ho_so_bat_buoc:
+      - id_dieu: vb:15-2018-nd-cp:d:18
+        so_hieu: 15/2018/NĐ-CP
+        dieu: '18'
+        tom_tat_thanh_phan: "Hồ sơ đăng ký kiểm tra thực phẩm nhập khẩu (Giấy đăng ký kiểm tra Mẫu số 04 Phụ lục I, Bản tự công bố sản phẩm, danh mục hàng hóa/packing list; với kiểm tra giảm kèm 03 thông báo đạt liên tiếp hoặc chứng nhận GMP/HACCP/ISO 22000/IFS/BRC/FSSC 22000)."
+      - id_dieu: vb:15-2018-nd-cp:d:7
+        so_hieu: 15/2018/NĐ-CP
+        dieu: '7'
+        tom_tat_thanh_phan: "Hồ sơ đăng ký bản công bố sản phẩm đối với thực phẩm bảo vệ sức khỏe, thực phẩm dinh dưỡng y học, sản phẩm dinh dưỡng cho trẻ đến 36 tháng tuổi, phụ gia thực phẩm hỗn hợp có công dụng mới (gồm CFS/CA/HC hợp pháp hóa lãnh sự và phiếu kiểm nghiệm ATTP trong 12 tháng)."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: 3
+      don_vi: NGAY_LAM_VIEC
+      mo_ta: "03 ngày làm việc kể từ ngày nhận hồ sơ đối với kiểm tra giảm và kiểm tra thông thường; 07 ngày làm việc đối với phương thức kiểm tra chặt có lấy mẫu kiểm nghiệm (Điều 19 Nghị định 15/2018/NĐ-CP)."
+      id_dieu: vb:15-2018-nd-cp:d:19
+      so_hieu: 15/2018/NĐ-CP
+      dieu: '19'
+    truong_hop_mien_giam:
+      - loai_mien: DA_CO_GIAY_TIEP_NHAN_DANG_KY_CONG_BO
+        dieu_kien: "Sản phẩm đã được cấp Giấy tiếp nhận đăng ký bản công bố sản phẩm được miễn kiểm tra nhà nước về ATTP nhập khẩu (trừ trường hợp có cảnh báo về ATTP)."
+        id_dieu: vb:15-2018-nd-cp:d:13
+        so_hieu: 15/2018/NĐ-CP
+        dieu: '13'
+      - loai_mien: GIA_CONG_SXXK_SAN_XUAT_NOI_BO
+        dieu_kien: "Sản phẩm, nguyên liệu nhập khẩu chỉ dùng để sản xuất, gia công hàng xuất khẩu hoặc phục vụ sản xuất nội bộ của tổ chức, cá nhân không tiêu thụ tại thị trường trong nước được miễn tự công bố và miễn kiểm tra nhà nước về ATTP nhập khẩu."
+        id_dieu: vb:15-2018-nd-cp:d:13
+        so_hieu: 15/2018/NĐ-CP
+        dieu: '13'
+      - loai_mien: HANH_LY_QUA_BIEU_TNTX_MAU_THU
+        dieu_kien: "Miễn kiểm tra nhà nước đối với hàng mang theo người nhập cảnh, quà biếu tặng trong định mức miễn thuế, hàng ngoại giao, quá cảnh, chuyển khẩu, tạm nhập tái xuất, kho ngoại quan, mẫu thử nghiệm/nghiên cứu, hội chợ triển lãm."
+        id_dieu: vb:15-2018-nd-cp:d:13
+        so_hieu: 15/2018/NĐ-CP
+        dieu: '13'
+    danh_muc_ap_dung:
+      - danh-muc/15-2024-tt-byt.csv
+      - danh-muc/27-2026-tt-byt.csv
+    so_hieu_danh_muc:
+      - 15/2024/TT-BYT
+      - 27/2026/TT-BYT
+    ma_chuong_hs_goi_y: ['15', '17', '19', '21', '29', '38', '39', '40']
+
+  - ma_thu_tuc: BYT-NHAP-KHAU-THUOC-NGUYEN-LIEU
+    ten_thu_tuc: Cấp giấy phép nhập khẩu và nộp chứng từ chuyên ngành đối với thuốc, nguyên liệu làm thuốc
+    bo_quan_ly: BYT
+    co_quan_thuc_hien: Cục Quản lý Dược / Cục Quản lý Y, Dược cổ truyền — Bộ Y tế (và UBND cấp tỉnh theo lộ trình phân cấp)
+    loai_nghia_vu: GIAY_PHEP
+    thoi_diem_kiem_tra: TRUOC_THONG_QUAN
+    cong_nsw:
+      co_tren_nsw: true
+      ma_tthc: null
+      ghi_chu: "Thực hiện trực tuyến và liên thông dữ liệu giấy phép nhập khẩu / giấy đăng ký lưu hành thuốc qua Cổng thông tin một cửa quốc gia theo Nghị định 163/2025/NĐ-CP."
+    hieu_luc_tu: '2025-07-01'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 163/2025/NĐ-CP
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 18/2026/TT-BYT
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 32/2026/TT-BYT
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 09/2024/TT-BYT
+        vai_tro: DANH_MUC_HS
+      - so_hieu: 28/2026/TT-BYT
+        vai_tro: DANH_MUC_HS
+    ho_so_bat_buoc:
+      - id_dieu: vb:163-2025-nd-cp:d:51
+        so_hieu: 163/2025/NĐ-CP
+        dieu: '51'
+        tom_tat_thanh_phan: "Hồ sơ đề nghị cấp phép nhập khẩu thuốc chưa có giấy đăng ký lưu hành tại Việt Nam (Đơn hàng nhập khẩu, Giấy chứng nhận sản phẩm dược phẩm CPP, tiêu chuẩn chất lượng và tài liệu lâm sàng/nhãn theo quy định)."
+      - id_dieu: vb:163-2025-nd-cp:d:83
+        so_hieu: 163/2025/NĐ-CP
+        dieu: '83'
+        tom_tat_thanh_phan: "Giấy tờ chuyên ngành nộp khi thông quan nhập khẩu thuốc, nguyên liệu làm thuốc (Giấy chứng nhận đủ điều kiện kinh doanh dược, Giấy đăng ký lưu hành hoặc Giấy phép nhập khẩu, Phiếu kiểm nghiệm lô hàng COA đạt yêu cầu hạn dùng còn lại tại Điều 75, Điều 77)."
+      - id_dieu: vb:32-2026-tt-byt:d:25
+        so_hieu: 32/2026/TT-BYT
+        dieu: '25'
+        tom_tat_thanh_phan: "Cấu trúc bộ hồ sơ đăng ký lưu hành thuốc, nguyên liệu làm thuốc theo chuẩn kỹ thuật chung ASEAN (ACTD) hoặc ICH-CTD."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: null
+      don_vi: NGAY
+      mo_ta: "Trong thời hạn 15 ngày kể từ ngày ghi trên Phiếu tiếp nhận hồ sơ hợp lệ đối với cấp phép nhập khẩu nguyên liệu làm thuốc chưa có giấy đăng ký lưu hành (Điều 73 Nghị định 163/2025/NĐ-CP); trường hợp thuốc cần hội đồng tư vấn thực hiện theo Điều 62."
+      id_dieu: vb:163-2025-nd-cp:d:73
+      so_hieu: 163/2025/NĐ-CP
+      dieu: '73'
+    truong_hop_mien_giam:
+      - loai_mien: PHI_THUONG_MAI_HANH_LY_DUOI_200_USD
+        dieu_kien: "Thuốc nhập khẩu không vì mục đích thương mại được miễn giấy phép nhập khẩu khi không phải thuốc gây nghiện/hướng thần/tiền chất và có trị giá hải quan không quá 200 USD/lần (tối đa 03 lần/năm), hoặc thuốc theo đơn trong hành lý không quá 07–10 ngày sử dụng."
+        id_dieu: vb:163-2025-nd-cp:d:60
+        so_hieu: 163/2025/NĐ-CP
+        dieu: '60'
+      - loai_mien: DUA_HANG_VE_BAO_QUAN_PHONG_DICH_NHOM_A
+        dieu_kien: "Cơ sở đã nộp hồ sơ đề nghị cấp phép nhập khẩu thuốc phòng, điều trị bệnh truyền nhiễm nhóm A đã công bố dịch được đăng ký tờ khai hải quan và đưa hàng về bảo quản tại kho đạt chuẩn GSP trong thời gian chờ cấp phép."
+        id_dieu: vb:163-2025-nd-cp:d:64
+        so_hieu: 163/2025/NĐ-CP
+        dieu: '64'
+    danh_muc_ap_dung:
+      - danh-muc/09-2024-tt-byt.csv
+      - danh-muc/28-2026-tt-byt.csv
+    so_hieu_danh_muc:
+      - 09/2024/TT-BYT
+      - 28/2026/TT-BYT
+    ma_chuong_hs_goi_y: ['28', '29', '30']
+
+  - ma_thu_tuc: BYT-LUU-HANH-NK-CHE-PHAM-DIET-CON-TRUNG-KHUAN
+    ten_thu_tuc: Đăng ký số lưu hành và cấp giấy phép nhập khẩu hóa chất, chế phẩm diệt côn trùng, diệt khuẩn gia dụng và y tế
+    bo_quan_ly: BYT
+    co_quan_thuc_hien: Cục Quản lý Môi trường y tế / Cục Phòng bệnh — Bộ Y tế
+    loai_nghia_vu: GIAY_PHEP
+    thoi_diem_kiem_tra: TRUOC_THONG_QUAN
+    cong_nsw:
+      co_tren_nsw: true
+      ma_tthc: null
+      ghi_chu: "Thực hiện đăng ký lưu hành và cấp giấy phép nhập khẩu trực tuyến theo Chương VII Nghị định 91/2016/NĐ-CP (sửa đổi bởi Nghị định 155/2018/NĐ-CP và Nghị định 129/2024/NĐ-CP)."
+    hieu_luc_tu: '2016-07-01'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 91/2016/NĐ-CP
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 129/2024/NĐ-CP
+        vai_tro: SUA_DOI_BO_SUNG
+      - so_hieu: 16/2024/TT-BYT
+        vai_tro: DANH_MUC_HS
+    ho_so_bat_buoc:
+      - id_dieu: vb:91-2016-nd-cp:d:22
+        so_hieu: 91/2016/NĐ-CP
+        dieu: '22'
+        tom_tat_thanh_phan: "Hồ sơ đăng ký lưu hành mới chế phẩm (Văn bản đề nghị Mẫu số 04, giấy tờ tư cách pháp nhân, giấy ủy quyền, tài liệu kỹ thuật Phụ lục V, kết quả kiểm nghiệm hoạt chất và phiếu trả lời kết quả khảo nghiệm)."
+      - id_dieu: vb:91-2016-nd-cp:d:49
+        so_hieu: 91/2016/NĐ-CP
+        dieu: '49'
+        tom_tat_thanh_phan: "Hồ sơ cấp giấy phép nhập khẩu đối với chế phẩm phục vụ nghiên cứu, viện trợ, quà biếu tặng hoặc mục đích đặc thù (Văn bản đề nghị Mẫu số 09, tài liệu kỹ thuật, đề cương nghiên cứu hoặc quyết định phê duyệt viện trợ)."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: null
+      don_vi: NGAY
+      mo_ta: "Trong thời hạn 30 ngày kể từ ngày ghi trên Phiếu tiếp nhận hồ sơ đăng ký lưu hành mới, Bộ Y tế thông báo bằng văn bản về việc cho phép khảo nghiệm hoặc yêu cầu bổ sung hồ sơ (khoản 3 Điều 27 Nghị định 91/2016/NĐ-CP)."
+      id_dieu: vb:91-2016-nd-cp:d:27
+      so_hieu: 91/2016/NĐ-CP
+      dieu: '27'
+    truong_hop_mien_giam:
+      - loai_mien: DA_CO_SO_DANG_KY_LUU_HANH_CON_HIEU_LUC
+        dieu_kien: "Chế phẩm đã có số đăng ký lưu hành còn hiệu lực được nhập khẩu theo nhu cầu, không phải xin giấy phép nhập khẩu theo khoản 1 Điều 49 Nghị định 91/2016/NĐ-CP."
+        id_dieu: vb:91-2016-nd-cp:d:17
+        so_hieu: 91/2016/NĐ-CP
+        dieu: '17'
+    danh_muc_ap_dung:
+      - danh-muc/16-2024-tt-byt.csv
+    so_hieu_danh_muc:
+      - 16/2024/TT-BYT
+    ma_chuong_hs_goi_y: ['38']
+
+  # ==========================================================================
+  # II. BỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG (BNNMT)
+  # ==========================================================================
+  - ma_thu_tuc: BNNMT-KIEM-DICH-THUC-VAT-NK
+    ten_thu_tuc: Kiểm dịch thực vật nhập khẩu đối với vật thể thuộc diện kiểm dịch thực vật
+    bo_quan_ly: BNNMT
+    co_quan_thuc_hien: Cục Trồng trọt và Bảo vệ thực vật và các Chi cục Kiểm dịch thực vật vùng — Bộ Nông nghiệp và Môi trường
+    loai_nghia_vu: KIEM_DICH
+    thoi_diem_kiem_tra: TRUOC_THONG_QUAN
+    cong_nsw:
+      co_tren_nsw: true
+      ma_tthc: null
+      ghi_chu: "Nộp hồ sơ đăng ký kiểm dịch thực vật nhập khẩu (hoặc kết hợp kiểm tra ATTP hàng thực vật) trực tuyến qua Cơ chế một cửa Quốc gia theo Thông tư 34/2018/TT-BNNPTNT."
+    hieu_luc_tu: '2015-01-01'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 33/2014/TT-BNNPTNT
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 34/2018/TT-BNNPTNT
+        vai_tro: SUA_DOI_BO_SUNG
+      - so_hieu: 14/2024/TT-BNNPTNT
+        vai_tro: DANH_MUC_HS
+      - so_hieu: 01/2024/TT-BNNPTNT
+        vai_tro: DANH_MUC_HS
+    ho_so_bat_buoc:
+      - id_dieu: vb:33-2014-tt-bnnptnt:d:6
+        so_hieu: 33/2014/TT-BNNPTNT
+        dieu: '6'
+        tom_tat_thanh_phan: "Giấy đăng ký kiểm dịch thực vật theo Phụ lục I, Giấy chứng nhận kiểm dịch thực vật (Phytosanitary Certificate) của nước xuất khẩu và Giấy phép kiểm dịch thực vật nhập khẩu (nếu thuộc diện phải có Giấy phép)."
+      - id_dieu: vb:34-2018-tt-bnnptnt:d:1:k:2
+        so_hieu: 34/2018/TT-BNNPTNT
+        dieu: '1'
+        tom_tat_thanh_phan: "Nộp 01 bộ hồ sơ trực tuyến qua Cơ chế một cửa Quốc gia; trường hợp hàng thực vật vừa kiểm dịch thực vật vừa kiểm tra nhà nước về ATTP thì nộp hồ sơ tích hợp theo Điều 7a."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: null
+      don_vi: GIO
+      mo_ta: "Cấp Giấy chứng nhận kiểm dịch thực vật nhập khẩu, quá cảnh và vận chuyển nội địa trong vòng 24 giờ kể từ khi bắt đầu kiểm dịch đối với lô vật thể không nhiễm đối tượng kiểm dịch thực vật (khoản 4 Điều 7 Thông tư 33/2014/TT-BNNPTNT)."
+      id_dieu: vb:33-2014-tt-bnnptnt:d:7
+      so_hieu: 33/2014/TT-BNNPTNT
+      dieu: '7'
+    truong_hop_mien_giam:
+      - loai_mien: MIEN_PHAN_TICH_NGUY_CO_DICH_HAI_PRA
+        dieu_kien: "Vật liệu làm giống hoặc sinh vật có ích nhập khẩu phục vụ nghiên cứu khoa học, thử nghiệm trong phòng thí nghiệm được miễn phân tích nguy cơ dịch hại trước khi nhập khẩu (nhưng vẫn phải có Giấy phép KDTV nhập khẩu và thực hiện kiểm dịch)."
+        id_dieu: vb:14-2024-tt-bnnptnt:d:3
+        so_hieu: 14/2024/TT-BNNPTNT
+        dieu: '3'
+      - loai_mien: LOAI_TRU_THANH_PHAM_DONG_GOI_KIN
+        dieu_kien: "Thức ăn chăn nuôi nguồn gốc thực vật ở dạng thành phẩm đã đóng gói kín và ghi nhãn; nấm ở dạng muối, đông lạnh, đóng hộp, nấm men không thuộc danh mục vật thể kiểm dịch thực vật tại Điều 1."
+        id_dieu: vb:14-2024-tt-bnnptnt:d:1
+        so_hieu: 14/2024/TT-BNNPTNT
+        dieu: '1'
+    danh_muc_ap_dung:
+      - danh-muc/01-2024-tt-bnnptnt.csv
+    so_hieu_danh_muc:
+      - 01/2024/TT-BNNPTNT
+      - 14/2024/TT-BNNPTNT
+    ma_chuong_hs_goi_y: ['06', '07', '08', '09', '10', '11', '12', '44']
+
+  - ma_thu_tuc: BNNMT-KIEM-DICH-DONG-VAT-TREN-CAN-NK
+    ten_thu_tuc: Đăng ký và kiểm dịch động vật, sản phẩm động vật trên cạn nhập khẩu
+    bo_quan_ly: BNNMT
+    co_quan_thuc_hien: Cục Chăn nuôi và Thú y và Cơ quan kiểm dịch động vật cửa khẩu — Bộ Nông nghiệp và Môi trường
+    loai_nghia_vu: KIEM_DICH
+    thoi_diem_kiem_tra: TRUOC_THONG_QUAN
+    cong_nsw:
+      co_tren_nsw: true
+      ma_tthc: null
+      ghi_chu: "Đăng ký và thực hiện kiểm dịch động vật, sản phẩm động vật trên cạn nhập khẩu qua Cổng thông tin một cửa quốc gia theo Điều 11, Điều 12 Thông tư 01/2026/TT-BNNMT."
+    hieu_luc_tu: '2026-01-01'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 79/2015/QH13
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 01/2026/TT-BNNMT
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 01/2024/TT-BNNPTNT
+        vai_tro: DANH_MUC_HS
+    ho_so_bat_buoc:
+      - id_dieu: vb:01-2026-tt-bnnmt:d:10
+        so_hieu: 01/2026/TT-BNNMT
+        dieu: '10'
+        tom_tat_thanh_phan: "Đơn đăng ký kiểm dịch động vật, sản phẩm động vật nhập khẩu theo Mẫu 19 (hoặc Mẫu 20 đối với bột thịt xương) Phụ lục V, văn bản/giấy phép của cơ quan có thẩm quyền liên quan và Giấy chứng nhận kiểm dịch của nước xuất khẩu."
+      - id_dieu: vb:01-2026-tt-bnnmt:d:15
+        so_hieu: 01/2026/TT-BNNMT
+        dieu: '15'
+        tom_tat_thanh_phan: "Đối với sản phẩm động vật nhập khẩu làm nguyên liệu gia công, chế biến hàng xuất khẩu: Giấy chứng nhận kiểm dịch xuất khẩu của nước xuất khẩu phải ghi rõ tên/địa chỉ nhà máy sản xuất, công ty nhập khẩu gia công và xác nhận vùng/cơ sở an toàn dịch bệnh."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: 4
+      don_vi: NGAY_LAM_VIEC
+      mo_ta: "Trong thời hạn 04 ngày làm việc kể từ ngày nhận được hồ sơ đăng ký kiểm dịch đầy đủ, hợp lệ, Cục Chăn nuôi và Thú y có văn bản chấp thuận và hướng dẫn kiểm dịch (điểm b khoản 1 Điều 11 Thông tư 01/2026/TT-BNNMT)."
+      id_dieu: vb:01-2026-tt-bnnmt:d:11
+      so_hieu: 01/2026/TT-BNNMT
+      dieu: '11'
+    truong_hop_mien_giam:
+      - loai_mien: DANH_MUC_MIEN_KIEM_DICH_PHU_LUC_II
+        dieu_kien: "Động vật, sản phẩm động vật trên cạn thuộc Phụ lục II Danh mục diện miễn kiểm dịch ban hành kèm theo Thông tư 01/2026/TT-BNNMT."
+        id_dieu: vb:01-2026-tt-bnnmt:d:3
+        so_hieu: 01/2026/TT-BNNMT
+        dieu: '3'
+      - loai_mien: KHAI_BAO_RUT_GON_DONG_VAT_MANG_THEO_NGUOI
+        dieu_kien: "Mang theo người không quá 02 con động vật để nuôi làm cảnh, sinh hoạt gia đình hoặc du lịch, công tác (không thuộc diện cấm) chỉ khai báo kiểm dịch trực tiếp tại Cơ quan kiểm dịch động vật cửa khẩu."
+        id_dieu: vb:01-2026-tt-bnnmt:d:14
+        so_hieu: 01/2026/TT-BNNMT
+        dieu: '14'
+    danh_muc_ap_dung:
+      - danh-muc/01-2024-tt-bnnptnt.csv
+    so_hieu_danh_muc:
+      - 01/2024/TT-BNNPTNT
+    ma_chuong_hs_goi_y: ['01', '02', '04', '05', '15', '16', '41']
+
+  - ma_thu_tuc: BNNMT-KTCL-HOP-QUY-VAT-TU-NONG-NGHIEP
+    ten_thu_tuc: Kiểm tra chất lượng, chứng nhận hợp quy và cấp phép nhập khẩu vật tư nông nghiệp (thức ăn chăn nuôi, phân bón, thuốc BVTV, thuốc thú y)
+    bo_quan_ly: BNNMT
+    co_quan_thuc_hien: Cục Chăn nuôi và Thú y / Cục Trồng trọt và Bảo vệ thực vật / Cục Thủy sản và Kiểm ngư — Bộ Nông nghiệp và Môi trường
+    loai_nghia_vu: KTCL_NHOM_2
+    thoi_diem_kiem_tra: TRUOC_THONG_QUAN
+    cong_nsw:
+      co_tren_nsw: true
+      ma_tthc: null
+      ghi_chu: "Thực hiện kiểm tra nhà nước về chất lượng thức ăn chăn nuôi, phân bón, thuốc BVTV, thuốc thú y nhập khẩu qua Cổng thông tin một cửa quốc gia và Cổng dịch vụ công trực tuyến."
+    hieu_luc_tu: '2026-07-01'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 27/2026/TT-BNNMT
+        vai_tro: DANH_MUC_HS
+      - so_hieu: 44/2026/TT-BNNMT
+        vai_tro: SUA_DOI_BO_SUNG
+      - so_hieu: 07/2026/TT-BNNMT
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 20/2017/TT-BNNPTNT
+        vai_tro: QUY_DINH_CHINH
+    ho_so_bat_buoc:
+      - id_dieu: vb:27-2026-tt-bnnmt:d:4
+        so_hieu: 27/2026/TT-BNNMT
+        dieu: '4'
+        tom_tat_thanh_phan: "Hàng hóa nông nghiệp mức độ rủi ro cao (Phụ lục II) phải kiểm tra chuyên ngành trước thông quan, tự công bố tiêu chuẩn áp dụng và chứng nhận hợp quy bởi tổ chức chứng nhận được chỉ định."
+      - id_dieu: vb:07-2026-tt-bnnmt:d:3
+        so_hieu: 07/2026/TT-BNNMT
+        dieu: '3'
+        tom_tat_thanh_phan: "Hồ sơ cấp Giấy phép nhập khẩu thuốc BVTV đặc thù (Đơn Mẫu số 03 Phụ lục II, hợp đồng nhập khẩu/xuất khẩu hoặc báo cáo sử dụng methyl bromide / SDS / đề cương nghiên cứu)."
+      - id_dieu: vb:07-2026-tt-bnnmt:d:17
+        so_hieu: 07/2026/TT-BNNMT
+        dieu: '17'
+        tom_tat_thanh_phan: "Hồ sơ cấp Giấy phép nhập khẩu phân bón (Đơn đăng ký Mẫu số 33 Phụ lục II, Tờ khai kỹ thuật Mẫu số 34, văn bản của nhà sản xuất về chỉ tiêu chất lượng và hướng dẫn sử dụng)."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: 8
+      don_vi: THEO_LOAI_HO_SO
+      mo_ta: "Theo từng thủ tục chuyên ngành: thời hạn giải quyết TTHC lĩnh vực trồng trọt và BVTV được cắt giảm còn 01–08 ngày làm việc theo khoản 4 Điều 20 Thông tư 07/2026/TT-BNNMT; hàng rủi ro cao kiểm tra trước thông quan theo Điều 4 Thông tư 27/2026/TT-BNNMT."
+      id_dieu: vb:07-2026-tt-bnnmt:d:20:k:4
+      so_hieu: 07/2026/TT-BNNMT
+      dieu: '20'
+    truong_hop_mien_giam:
+      - loai_mien: NHOM_RUI_RO_TRUNG_BINH_KHONG_KIEM_TRUOC_THONG_QUAN
+        dieu_kien: "Hàng hóa thuộc Phụ lục I (mức độ rủi ro trung bình) thực hiện tự công bố tiêu chuẩn áp dụng và tự đánh giá hoặc chứng nhận hợp quy bởi tổ chức được công nhận, không thuộc diện kiểm tra trước thông quan tại Phụ lục II."
+        id_dieu: vb:27-2026-tt-bnnmt:d:3
+        so_hieu: 27/2026/TT-BNNMT
+        dieu: '3'
+      - loai_mien: KE_THUA_GIAY_HOP_QUY_CON_THOI_HAN
+        dieu_kien: "Giấy chứng nhận hợp quy, Thông báo tiếp nhận bản công bố hợp quy đã được cấp trước ngày 01/7/2026 còn thời hạn được tiếp tục sử dụng đến hết thời hạn ghi trên giấy."
+        id_dieu: vb:27-2026-tt-bnnmt:d:7
+        so_hieu: 27/2026/TT-BNNMT
+        dieu: '7'
+    danh_muc_ap_dung:
+      - danh-muc/27-2026-tt-bnnmt.csv
+      - danh-muc/44-2026-tt-bnnmt.csv
+    so_hieu_danh_muc:
+      - 27/2026/TT-BNNMT
+      - 44/2026/TT-BNNMT
+    ma_chuong_hs_goi_y: ['23', '28', '29', '30', '31', '38']
+
+  - ma_thu_tuc: BNNMT-NHAP-KHAU-PHE-LIEU-SAN-XUAT
+    ten_thu_tuc: Nhập khẩu phế liệu từ nước ngoài làm nguyên liệu sản xuất theo Giấy phép môi trường và Quy chuẩn kỹ thuật môi trường
+    bo_quan_ly: BNNMT
+    co_quan_thuc_hien: Cục Môi trường — Bộ Nông nghiệp và Môi trường
+    loai_nghia_vu: GIAY_PHEP
+    thoi_diem_kiem_tra: TRUOC_THONG_QUAN
+    cong_nsw:
+      co_tren_nsw: true
+      ma_tthc: null
+      ghi_chu: "Đối chiếu Giấy phép môi trường có nội dung nhập khẩu phế liệu làm nguyên liệu sản xuất, ký quỹ bảo vệ môi trường và chứng nhận phù hợp QCVN môi trường qua Cổng thông tin một cửa quốc gia."
+    hieu_luc_tu: '2023-06-01'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 146/2025/QH15
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 13/2023/QĐ-TTg
+        vai_tro: DANH_MUC_HS
+    ho_so_bat_buoc:
+      - id_dieu: vb:146-2025-qh15:d:1:k:21
+        so_hieu: 146/2025/QH15
+        dieu: '1'
+        tom_tat_thanh_phan: "Phế liệu nhập khẩu phải thuộc Danh mục Thủ tướng Chính phủ ban hành, phù hợp QCVN về môi trường đối với phế liệu nhập khẩu và cơ sở nhập khẩu có Giấy phép môi trường theo Điều 39, Điều 41 Luật Bảo vệ môi trường."
+      - id_dieu: vb:13-2023-qd-ttg:d:2
+        so_hieu: 13/2023/QĐ-TTg
+        dieu: '2'
+        tom_tat_thanh_phan: "Tổ chức, cá nhân trực tiếp nhập khẩu phế liệu làm nguyên liệu sản xuất chỉ được nhập khẩu cho chính cơ sở của mình theo đúng công suất thiết kế để sản xuất ra sản phẩm, hàng hóa."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: null
+      don_vi: THEO_LOAI_HO_SO
+      mo_ta: "Theo thời hạn thẩm định cấp Giấy phép môi trường của Bộ Nông nghiệp và Môi trường (Điều 41, Điều 43 Luật Bảo vệ môi trường được sửa đổi bởi Luật 146/2025/QH15) và chứng nhận hợp quy lô phế liệu nhập khẩu."
+      id_dieu: vb:146-2025-qh15:d:1:k:11
+      so_hieu: 146/2025/QH15
+      dieu: '1'
+    truong_hop_mien_giam:
+      - loai_mien: CHUYEN_TIEP_GIAY_PHEP_MOI_TRUONG_THANH_PHAN
+        dieu_kien: "Cơ sở đã được cấp Giấy phép môi trường hoặc Giấy phép môi trường thành phần trước ngày Quyết định 13/2023/QĐ-TTg có hiệu lực được tiếp tục nhập khẩu phế liệu theo mã HS tương ứng đến hết hiệu lực giấy phép."
+        id_dieu: vb:13-2023-qd-ttg:d:3
+        so_hieu: 13/2023/QĐ-TTg
+        dieu: '3'
+    danh_muc_ap_dung:
+      - danh-muc/13-2023-qd-ttg.csv
+    so_hieu_danh_muc:
+      - 13/2023/QĐ-TTg
+    ma_chuong_hs_goi_y: ['39', '47', '70', '72', '74', '75', '76', '79', '80', '81']
+
+  - ma_thu_tuc: BNNMT-GIAY-PHEP-CITES-VA-HO-SO-GO-NK
+    ten_thu_tuc: Cấp Giấy phép CITES nhập khẩu mẫu vật động, thực vật hoang dã nguy cấp và kiểm tra hồ sơ gỗ hợp pháp VNTLAS
+    bo_quan_ly: BNNMT
+    co_quan_thuc_hien: Cơ quan thẩm quyền quản lý CITES Việt Nam / Cục Lâm nghiệp và Kiểm lâm — Bộ Nông nghiệp và Môi trường
+    loai_nghia_vu: GIAY_PHEP
+    thoi_diem_kiem_tra: TRUOC_THONG_QUAN
+    cong_nsw:
+      co_tren_nsw: true
+      ma_tthc: null
+      ghi_chu: "Cấp giấy phép CITES trực tuyến qua Hệ thống thủ tục hành chính một cửa quốc gia (không phải nộp hồ sơ giấy) theo Điều 28 Nghị định 06/2019/NĐ-CP."
+    hieu_luc_tu: '2019-03-10'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 06/2019/NĐ-CP
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 102/2020/NĐ-CP
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 17/2023/TT-BNNPTNT
+        vai_tro: DANH_MUC_HS
+    ho_so_bat_buoc:
+      - id_dieu: vb:06-2019-nd-cp:d:25
+        so_hieu: 06/2019/NĐ-CP
+        dieu: '25'
+        tom_tat_thanh_phan: "Đề nghị cấp giấy phép CITES nhập khẩu theo Mẫu số 12, bản sao giấy phép CITES xuất khẩu của nước xuất khẩu/tái xuất khẩu (và xác nhận của Cơ quan khoa học CITES Việt Nam nếu nhập khẩu mẫu vật sống lần đầu)."
+      - id_dieu: vb:102-2020-nd-cp:d:7
+        so_hieu: 102/2020/NĐ-CP
+        dieu: '7'
+        tom_tat_thanh_phan: "Đối với lô hàng gỗ nhập khẩu: Bản chính bảng kê gỗ nhập khẩu Mẫu 01/02 kèm giấy phép CITES hoặc giấy phép FLEGT hoặc Bảng kê khai nguồn gốc gỗ nhập khẩu Mẫu số 03 Phụ lục I."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: 8
+      don_vi: NGAY_LAM_VIEC
+      mo_ta: "Cấp giấy phép CITES nhập khẩu và trả kết quả điện tử qua Hệ thống thủ tục hành chính một cửa quốc gia theo Điều 25, Điều 28 Nghị định 06/2019/NĐ-CP."
+      id_dieu: vb:06-2019-nd-cp:d:28
+      so_hieu: 06/2019/NĐ-CP
+      dieu: '28'
+    truong_hop_mien_giam:
+      - loai_mien: GO_VUNG_DIA_LY_TICH_CUC_KHONG_THUOC_CITES
+        dieu_kien: "Gỗ nhập khẩu không thuộc Phụ lục CITES và không thuộc diện FLEGT thì không phải nộp giấy phép CITES mà nộp Bảng kê khai nguồn gốc gỗ nhập khẩu theo điểm c khoản 2 Điều 7 Nghị định 102/2020/NĐ-CP."
+        id_dieu: vb:102-2020-nd-cp:d:7
+        so_hieu: 102/2020/NĐ-CP
+        dieu: '7'
+    danh_muc_ap_dung:
+      - danh-muc/17-2023-tt-bnnptnt.csv
+    so_hieu_danh_muc:
+      - 17/2023/TT-BNNPTNT
+    ma_chuong_hs_goi_y: ['01', '03', '05', '06', '41', '43', '44', '94']
+
+  # ==========================================================================
+  # III. BỘ KHOA HỌC VÀ CÔNG NGHỆ (BKHCN — GỒM MẢNG TTTT SÁP NHẬP)
+  # ==========================================================================
+  - ma_thu_tuc: BKHCN-KTCL-HOP-QUY-HANG-NHOM-2
+    ten_thu_tuc: Kiểm tra nhà nước về chất lượng và chứng nhận hợp quy hàng hóa rủi ro trung bình, cao (gồm CNTT & viễn thông) nhập khẩu thuộc Bộ KH&CN
+    bo_quan_ly: BKHCN
+    co_quan_thuc_hien: Ủy ban Tiêu chuẩn Đo lường Chất lượng Quốc gia / Cục Viễn thông / Chi cục Tiêu chuẩn Đo lường Chất lượng địa phương — Bộ Khoa học và Công nghệ
+    loai_nghia_vu: KTCL_NHOM_2
+    thoi_diem_kiem_tra: TRUOC_THONG_QUAN
+    cong_nsw:
+      co_tren_nsw: true
+      ma_tthc: null
+      ghi_chu: "Đăng ký kiểm tra nhà nước về chất lượng hàng hóa nhập khẩu qua Cổng thông tin một cửa quốc gia và Nền tảng số quản lý hạ tầng chất lượng quốc gia theo Nghị định 37/2026/NĐ-CP."
+    hieu_luc_tu: '2026-07-01'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 37/2026/NĐ-CP
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 154/2018/NĐ-CP
+        vai_tro: SUA_DOI_BO_SUNG
+      - so_hieu: 36/2026/TT-BKHCN
+        vai_tro: DANH_MUC_HS
+      - so_hieu: 2711/QĐ-BKHCN
+        vai_tro: DANH_MUC_HS
+    ho_so_bat_buoc:
+      - id_dieu: vb:154-2018-nd-cp:d:4
+        so_hieu: 154/2018/NĐ-CP
+        dieu: '4'
+        tom_tat_thanh_phan: "Giấy đăng ký kiểm tra nhà nước về chất lượng hàng hóa nhập khẩu Mẫu số 01 kèm bản sao hợp đồng, danh mục hàng hóa, vận đơn, hóa đơn, tờ khai hàng hóa nhập khẩu, chứng chỉ chất lượng/kết quả thử nghiệm, C/O (nếu có) và ảnh/mô tả nhãn."
+      - id_dieu: vb:36-2026-tt-bkhcn:d:3
+        so_hieu: 36/2026/TT-BKHCN
+        dieu: '3'
+        tom_tat_thanh_phan: "Đối với sản phẩm, hàng hóa có mức độ rủi ro cao (Phụ lục I): kết quả thử nghiệm làm căn cứ chứng nhận hợp quy thực hiện bởi tổ chức thử nghiệm được công nhận, chỉ định hoặc thừa nhận."
+      - id_dieu: vb:36-2026-tt-bkhcn:d:4
+        so_hieu: 36/2026/TT-BKHCN
+        dieu: '4'
+        tom_tat_thanh_phan: "Đối với sản phẩm, hàng hóa có mức độ rủi ro trung bình (Phụ lục II): kết quả thử nghiệm làm căn cứ tự đánh giá hoặc chứng nhận hợp quy theo quy chuẩn kỹ thuật quốc gia tương ứng."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: 1
+      don_vi: THEO_LOAI_HO_SO
+      mo_ta: "Theo phương thức quản lý chất lượng tương ứng với mức độ rủi ro cao (Phụ lục I) và rủi ro trung bình (Phụ lục II) quy định tại Điều 3, Điều 4, Điều 5 Thông tư 36/2026/TT-BKHCN và Nghị định 37/2026/NĐ-CP."
+      id_dieu: vb:36-2026-tt-bkhcn:d:5
+      so_hieu: 36/2026/TT-BKHCN
+      dieu: '5'
+    truong_hop_mien_giam:
+      - loai_mien: TAM_NHAP_TAI_XUAT_HOI_CHO_TRIEN_LAM
+        dieu_kien: "Miễn kiểm tra chất lượng đối với hàng hóa tạm nhập khẩu để trưng bày, giới thiệu tại hội chợ triển lãm thương mại; hàng hóa, vật tư, thiết bị, máy móc tạm nhập - tái xuất không tiêu thụ và sử dụng tại Việt Nam."
+        id_dieu: vb:154-2018-nd-cp:d:4
+        so_hieu: 154/2018/NĐ-CP
+        dieu: '4'
+      - loai_mien: MIEN_GIAM_SAU_3_LAN_NHAP_LIEN_TIEP_DAT
+        dieu_kien: "Áp dụng biện pháp miễn giảm kiểm tra chất lượng hàng hóa nhóm 2 nhập khẩu cùng tên gọi, công dụng, nhãn hiệu, kiểu loại, đặc tính kỹ thuật của cùng một cơ sở sản xuất, xuất xứ sau 03 lần nhập khẩu liên tiếp đạt yêu cầu chất lượng."
+        id_dieu: vb:154-2018-nd-cp:d:4
+        so_hieu: 154/2018/NĐ-CP
+        dieu: '4'
+      - loai_mien: CHUYEN_TIEP_GIAY_HOP_QUY_DA_CAP
+        dieu_kien: "Giấy chứng nhận hợp quy, Thông báo tiếp nhận bản công bố hợp quy cấp trước ngày 01/7/2026 còn hiệu lực được tiếp tục áp dụng đến hết thời hạn ghi trên giấy."
+        id_dieu: vb:36-2026-tt-bkhcn:d:7
+        so_hieu: 36/2026/TT-BKHCN
+        dieu: '7'
+    danh_muc_ap_dung:
+      - danh-muc/36-2026-tt-bkhcn.csv
+    so_hieu_danh_muc:
+      - 36/2026/TT-BKHCN
+      - 2711/QĐ-BKHCN
+    ma_chuong_hs_goi_y: ['27', '38', '65', '72', '73', '84', '85', '90', '94', '95']
+
+  - ma_thu_tuc: BKHCN-GIAY-PHEP-NK-AN-TOAN-THONG-TIN-MANG
+    ten_thu_tuc: Cấp Giấy phép nhập khẩu sản phẩm an toàn thông tin mạng
+    bo_quan_ly: BKHCN
+    co_quan_thuc_hien: Cơ quan quản lý chuyên ngành an toàn thông tin (kế thừa từ Cục An toàn thông tin — Bộ TTTT sáp nhập vào Bộ KH&CN)
+    loai_nghia_vu: GIAY_PHEP
+    thoi_diem_kiem_tra: TRUOC_THONG_QUAN
+    cong_nsw:
+      co_tren_nsw: true
+      ma_tthc: null
+      ghi_chu: "Nộp trực tuyến tại Cổng dịch vụ công quốc gia / Cổng thông tin một cửa quốc gia theo khoản 3 Điều 1 Thông tư 10/2022/TT-BTTTT."
+    hieu_luc_tu: '2018-12-01'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 108/2016/NĐ-CP
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 13/2018/TT-BTTTT
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 10/2022/TT-BTTTT
+        vai_tro: SUA_DOI_BO_SUNG
+    ho_so_bat_buoc:
+      - id_dieu: vb:13-2018-tt-btttt:d:7
+        so_hieu: 13/2018/TT-BTTTT
+        dieu: '7'
+        tom_tat_thanh_phan: "Đơn đề nghị cấp Giấy phép nhập khẩu theo Mẫu số 01 Phụ lục II, bản sao chứng thực Giấy chứng nhận hoặc công bố hợp chuẩn, hợp quy và tài liệu kỹ thuật mô tả chức năng sản phẩm bằng tiếng Việt hoặc tiếng Anh."
+      - id_dieu: vb:10-2022-tt-btttt:d:1:k:2
+        so_hieu: 10/2022/TT-BTTTT
+        dieu: '1'
+        tom_tat_thanh_phan: "Đã bãi bỏ yêu cầu nộp bản sao Giấy phép kinh doanh sản phẩm, dịch vụ an toàn thông tin mạng tại khoản 2 Điều 7 Thông tư 13/2018/TT-BTTTT."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: 5
+      don_vi: NGAY_LAM_VIEC
+      mo_ta: "Trong thời hạn 05 ngày làm việc kể từ ngày hồ sơ hợp lệ, cơ quan có thẩm quyền thẩm định và cấp Giấy phép nhập khẩu (khoản 5 Điều 1 Thông tư 10/2022/TT-BTTTT sửa đổi khoản 3 Điều 9 Thông tư 13/2018/TT-BTTTT)."
+      id_dieu: vb:10-2022-tt-btttt:d:1:k:5
+      so_hieu: 10/2022/TT-BTTTT
+      dieu: '1'
+    truong_hop_mien_giam:
+      - loai_mien: LINH_KIEN_PHU_KIEN_BO_PHAN_SAN_PHAM
+        dieu_kien: "Giấy phép nhập khẩu chỉ áp dụng đối với thiết bị hoàn chỉnh có thể hoạt động độc lập; không áp dụng đối với linh kiện, phụ kiện hoặc bộ phận của sản phẩm an toàn thông tin mạng."
+        id_dieu: vb:13-2018-tt-btttt:d:3
+        so_hieu: 13/2018/TT-BTTTT
+        dieu: '3'
+    danh_muc_ap_dung:
+      - danh-muc/10-2022-tt-btttt.csv
+    so_hieu_danh_muc:
+      - 10/2022/TT-BTTTT
+      - 13/2018/TT-BTTTT
+    ma_chuong_hs_goi_y: ['84', '85']
+
+  - ma_thu_tuc: BKHCN-PHE-DUYET-MAU-PHUONG-TIEN-DO
+    ten_thu_tuc: Đăng ký phê duyệt mẫu phương tiện đo nhóm 2 nhập khẩu
+    bo_quan_ly: BKHCN
+    co_quan_thuc_hien: Ủy ban Tiêu chuẩn Đo lường Chất lượng Quốc gia — Bộ Khoa học và Công nghệ
+    loai_nghia_vu: KTCL_NHOM_2
+    thoi_diem_kiem_tra: TRUOC_LUU_THONG
+    cong_nsw:
+      co_tren_nsw: false
+      ma_tthc: null
+      ghi_chu: "Nộp trực tuyến qua Cổng Dịch vụ công quốc gia hoặc trực tiếp/bưu chính đến Ủy ban Tiêu chuẩn Đo lường Chất lượng Quốc gia theo Điều 8 Thông tư 45/2026/TT-BKHCN."
+    hieu_luc_tu: '2018-08-15'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 23/2026/VBHN-TT-BKHCN
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 45/2026/TT-BKHCN
+        vai_tro: SUA_DOI_BO_SUNG
+      - so_hieu: 2284/QĐ-BKHCN
+        vai_tro: DANH_MUC_HS
+      - so_hieu: 36/2026/TT-BKHCN
+        vai_tro: DANH_MUC_HS
+    ho_so_bat_buoc:
+      - id_dieu: vb:45-2026-tt-bkhcn:d:8
+        so_hieu: 45/2026/TT-BKHCN
+        dieu: '8'
+        tom_tat_thanh_phan: "Bản đăng ký phê duyệt mẫu phương tiện đo theo Mẫu 1.ĐKPDM kèm bộ tài liệu kỹ thuật của mẫu (nguyên lý hoạt động, sơ đồ cấu trúc, hướng dẫn sử dụng, đặc tính kỹ thuật đo lường chính)."
+      - id_dieu: vb:23-2026-vbhn-tt-bkhcn:d:12
+        so_hieu: 23/2026/VBHN-TT-BKHCN
+        dieu: '12'
+        tom_tat_thanh_phan: "Hồ sơ kết quả thử nghiệm, đánh giá mẫu phương tiện đo làm căn cứ ban hành Quyết định phê duyệt mẫu."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: 7
+      don_vi: NGAY_LAM_VIEC
+      mo_ta: "05 ngày làm việc (khoản 2, 3 Điều 7) hoặc 07 ngày làm việc (khoản 1 Điều 7) kể từ ngày nhận được hồ sơ để xử lý tính hợp lệ / miễn giảm thử nghiệm mẫu theo Điều 9 Thông tư 45/2026/TT-BKHCN."
+      id_dieu: vb:45-2026-tt-bkhcn:d:9
+      so_hieu: 45/2026/TT-BKHCN
+      dieu: '9'
+    truong_hop_mien_giam:
+      - loai_mien: MIEN_THU_NGHIEM_MAU_THUA_NHAN_HOAC_DONG_BO
+        dieu_kien: "Miễn thử nghiệm mẫu đối với phương tiện đo nhập khẩu có chứng nhận phù hợp tổ chức đo lường quốc tế/nước ngoài được thừa nhận, hoặc nhập theo mẫu đã phê duyệt cho cơ sở khác có văn bản cho phép, hoặc nhập trong dây chuyền thiết bị đồng bộ theo dự án được phê duyệt."
+        id_dieu: vb:23-2026-vbhn-tt-bkhcn:d:10
+        so_hieu: 23/2026/VBHN-TT-BKHCN
+        dieu: '10'
+    danh_muc_ap_dung:
+      - danh-muc/36-2026-tt-bkhcn.csv
+    so_hieu_danh_muc:
+      - 2284/QĐ-BKHCN
+      - 36/2026/TT-BKHCN
+    ma_chuong_hs_goi_y: ['84', '85', '90']
+
+  - ma_thu_tuc: BKHCN-GIAY-PHEP-NHAP-KHAU-THIET-BI-IN
+    ten_thu_tuc: Cấp Giấy phép nhập khẩu thiết bị ngành in
+    bo_quan_ly: BKHCN
+    co_quan_thuc_hien: Cơ quan quản lý nhà nước về hoạt động in xuất bản (kế thừa mảng Thông tin và Truyền thông)
+    loai_nghia_vu: GIAY_PHEP
+    thoi_diem_kiem_tra: TRUOC_KHI_NK
+    cong_nsw:
+      co_tren_nsw: true
+      ma_tthc: null
+      ghi_chu: "Nộp hồ sơ đề nghị cấp giấy phép nhập khẩu thiết bị in qua hệ thống dịch vụ công trực tuyến / Cổng thông tin một cửa quốc gia trước khi nhập khẩu theo Nghị định 25/2018/NĐ-CP."
+    hieu_luc_tu: '2014-11-01'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 60/2014/NĐ-CP
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 25/2018/NĐ-CP
+        vai_tro: SUA_DOI_BO_SUNG
+      - so_hieu: 22/2018/TT-BTTTT
+        vai_tro: DANH_MUC_HS
+      - so_hieu: 11/2024/TT-BTTTT
+        vai_tro: SUA_DOI_BO_SUNG
+    ho_so_bat_buoc:
+      - id_dieu: vb:60-2014-nd-cp:d:28
+        so_hieu: 60/2014/NĐ-CP
+        dieu: '28'
+        tom_tat_thanh_phan: "Đơn đề nghị cấp giấy phép nhập khẩu thiết bị in theo mẫu quy định và catalogue của từng loại thiết bị in."
+      - id_dieu: vb:25-2018-nd-cp:d:1:k:16
+        so_hieu: 25/2018/NĐ-CP
+        dieu: '1'
+        tom_tat_thanh_phan: "Gửi hồ sơ đề nghị cấp giấy phép nhập khẩu thiết bị in trước khi nhập khẩu qua hệ thống dịch vụ công trực tuyến, bưu chính hoặc trực tiếp."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: 5
+      don_vi: NGAY_LAM_VIEC
+      mo_ta: "Trong thời gian 05 ngày làm việc kể từ ngày nhận đủ hồ sơ, cơ quan có thẩm quyền phải cấp giấy phép nhập khẩu thiết bị in; trường hợp không cấp phải trả lời bằng văn bản nêu rõ lý do (khoản 16 Điều 1 Nghị định 25/2018/NĐ-CP)."
+      id_dieu: vb:25-2018-nd-cp:d:1:k:16
+      so_hieu: 25/2018/NĐ-CP
+      dieu: '1'
+    truong_hop_mien_giam:
+      - loai_mien: BAI_BO_GIAY_PHEP_MAY_CHE_BAN_VA_GIA_CONG_SAU_IN
+        dieu_kien: "Đã bãi bỏ yêu cầu xin giấy phép nhập khẩu đối với máy chế bản ghi phim/kẽm và máy dao xén giấy, máy gấp sách, máy đóng sách tại điểm a, điểm c khoản 1 Điều 27 Nghị định 60/2014/NĐ-CP."
+        id_dieu: vb:25-2018-nd-cp:d:3
+        so_hieu: 25/2018/NĐ-CP
+        dieu: '3'
+    danh_muc_ap_dung:
+      - danh-muc/22-2018-tt-btttt.csv
+      - danh-muc/11-2024-tt-btttt.csv
+    so_hieu_danh_muc:
+      - 22/2018/TT-BTTTT
+      - 11/2024/TT-BTTTT
+    ma_chuong_hs_goi_y: ['49', '84']
+
+  # ==========================================================================
+  # IV. BỘ CÔNG THƯƠNG (BCT)
+  # ==========================================================================
+  - ma_thu_tuc: BCT-KHAI-BAO-HOA-CHAT-NSW
+    ten_thu_tuc: Khai báo hóa chất nhập khẩu qua Cổng thông tin một cửa quốc gia
+    bo_quan_ly: BCT
+    co_quan_thuc_hien: Cục Hóa chất — Bộ Công Thương (hệ thống tiếp nhận điện tử trên Cổng thông tin một cửa quốc gia)
+    loai_nghia_vu: KHAI_BAO
+    thoi_diem_kiem_tra: TRUOC_THONG_QUAN
+    cong_nsw:
+      co_tren_nsw: true
+      ma_tthc: null
+      ghi_chu: "Khai báo điện tử bắt buộc trước khi thông quan qua Cổng thông tin một cửa quốc gia đối với hóa chất thuộc Chương 28 và Chương 29 theo Điều 6 Nghị định 26/2026/NĐ-CP."
+    hieu_luc_tu: '2026-01-17'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 69/2025/QH15
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 26/2026/NĐ-CP
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 24/2026/NĐ-CP
+        vai_tro: DANH_MUC_HS
+      - so_hieu: 01/2026/TT-BCT
+        vai_tro: QUY_DINH_CHINH
+    ho_so_bat_buoc:
+      - id_dieu: vb:26-2026-nd-cp:d:6
+        so_hieu: 26/2026/NĐ-CP
+        dieu: '6'
+        tom_tat_thanh_phan: "Thông tin khai báo hóa chất nhập khẩu trên Cổng thông tin một cửa quốc gia, hóa đơn thương mại gốc kèm bản dịch tiếng Việt xác thực (hoặc giấy báo hàng về cảng đối với hàng phi thương mại) và Phiếu an toàn hóa chất (SDS)."
+      - id_dieu: vb:01-2026-tt-bct:d:5
+        so_hieu: 01/2026/TT-BCT
+        dieu: '5'
+        tom_tat_thanh_phan: "Phiếu an toàn hóa chất (SDS) gồm đầy đủ 16 nội dung cơ bản theo mẫu quy định tại Phụ lục I Thông tư 01/2026/TT-BCT."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: 0
+      don_vi: TUC_THI
+      mo_ta: "Cổng thông tin một cửa quốc gia tự động phản hồi chứng từ điện tử tiếp nhận khai báo hóa chất làm căn cứ thông quan theo Điều 6 Nghị định 26/2026/NĐ-CP."
+      id_dieu: vb:26-2026-nd-cp:d:6
+      so_hieu: 26/2026/NĐ-CP
+      dieu: '6'
+    truong_hop_mien_giam:
+      - loai_mien: NONG_DO_THAP_TRONG_HON_HOP
+        dieu_kien: "Đối chiếu quy tắc danh mục hóa chất tại Nghị định 24/2026/NĐ-CP và ngưỡng nồng độ miễn trừ giấy phép/chứng nhận đối với hỗn hợp chất tại Điều 21 Nghị định 26/2026/NĐ-CP."
+        id_dieu: vb:26-2026-nd-cp:d:21
+        so_hieu: 26/2026/NĐ-CP
+        dieu: '21'
+    danh_muc_ap_dung:
+      - danh-muc/24-2026-nd-cp-cas.csv
+    so_hieu_danh_muc:
+      - 24/2026/NĐ-CP
+      - 26/2026/NĐ-CP
+    ma_chuong_hs_goi_y: ['28', '29', '38']
+
+  - ma_thu_tuc: BCT-GIAY-PHEP-HOA-CHAT-DAC-BIET-TIEN-CHAT-CWC
+    ten_thu_tuc: Cấp Giấy phép xuất khẩu, nhập khẩu hóa chất cần kiểm soát đặc biệt, tiền chất công nghiệp, tiền chất thuốc nổ và hóa chất Bảng CWC
+    bo_quan_ly: BCT
+    co_quan_thuc_hien: Cục Hóa chất / Cục Kỹ thuật an toàn và Môi trường công nghiệp — Bộ Công Thương (và UBND cấp tỉnh đối với hóa chất kiểm soát đặc biệt nhóm 2)
+    loai_nghia_vu: GIAY_PHEP
+    thoi_diem_kiem_tra: TRUOC_THONG_QUAN
+    cong_nsw:
+      co_tren_nsw: true
+      ma_tthc: null
+      ghi_chu: "Thực hiện trực tuyến qua Cổng thông tin một cửa quốc gia, Cổng dịch vụ công quốc gia và Cơ sở dữ liệu chuyên ngành hóa chất theo Nghị định 26/2026/NĐ-CP, Nghị định 33/2024/NĐ-CP và Luật 42/2024/QH15."
+    hieu_luc_tu: '2026-01-17'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 69/2025/QH15
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 26/2026/NĐ-CP
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 24/2026/NĐ-CP
+        vai_tro: DANH_MUC_HS
+      - so_hieu: 33/2024/NĐ-CP
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 28/2026/NĐ-CP
+        vai_tro: DANH_MUC_HS
+      - so_hieu: 42/2024/QH15
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 01/2026/TT-BCT
+        vai_tro: QUY_DINH_CHINH
+    ho_so_bat_buoc:
+      - id_dieu: vb:26-2026-nd-cp:d:14
+        so_hieu: 26/2026/NĐ-CP
+        dieu: '14'
+        tom_tat_thanh_phan: "Hồ sơ đề nghị cấp Giấy phép xuất khẩu, nhập khẩu hóa chất cần kiểm soát đặc biệt (gồm tiền chất công nghiệp) và tài khoản công bố mục đích sử dụng trên Cơ sở dữ liệu chuyên ngành hóa chất."
+      - id_dieu: vb:33-2024-nd-cp:d:18
+        so_hieu: 33/2024/NĐ-CP
+        dieu: '18'
+        tom_tat_thanh_phan: "Hồ sơ đề nghị cấp Giấy phép XNK hóa chất Bảng CWC (Văn bản đề nghị Mẫu số 02 Phụ lục II, giấy chứng nhận ĐKDN, hợp đồng/hóa đơn/vận đơn và Phiếu an toàn hóa chất tiếng Việt)."
+      - id_dieu: vb:42-2024-qh15:d:46
+        so_hieu: 42/2024/QH15
+        dieu: '46'
+        tom_tat_thanh_phan: "Đối với tiền chất thuốc nổ: Văn bản đề nghị ghi số giấy phép kinh doanh/chủng loại/khối lượng/cửa khẩu, bản sao hợp đồng/đơn đặt hàng/hóa đơn và bản thuyết minh quy trình sản xuất hoặc đề cương nghiên cứu."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: 5
+      don_vi: NGAY_LAM_VIEC
+      mo_ta: "05 ngày làm việc kể từ ngày nhận đủ hồ sơ đối với cấp giấy phép XNK tiền chất thuốc nổ (khoản 3 Điều 46 Luật 42/2024/QH15); hóa chất cần kiểm soát đặc biệt và hóa chất Bảng giải quyết theo Điều 14 Nghị định 26/2026/NĐ-CP và Điều 18, Điều 19 Nghị định 33/2024/NĐ-CP."
+      id_dieu: vb:42-2024-qh15:d:46
+      so_hieu: 42/2024/QH15
+      dieu: '46'
+    truong_hop_mien_giam:
+      - loai_mien: MIEN_GIAY_PHEP_HON_HOP_DUOI_NGUONG_1_PHAN_TRAM_VA_5_PHAN_TRAM
+        dieu_kien: "Miễn trừ cấp Giấy phép xuất khẩu, nhập khẩu đối với hóa chất cần kiểm soát đặc biệt nhóm 1 có nồng độ dưới 1% (<1%) khối lượng của hỗn hợp chất và hóa chất cần kiểm soát đặc biệt nhóm 2 có nồng độ dưới 5% (<5%) khối lượng của hỗn hợp chất."
+        id_dieu: vb:26-2026-nd-cp:d:21
+        so_hieu: 26/2026/NĐ-CP
+        dieu: '21'
+    danh_muc_ap_dung:
+      - danh-muc/24-2026-nd-cp-cas.csv
+      - danh-muc/33-2024-nd-cp.csv
+      - danh-muc/28-2026-nd-cp.csv
+    so_hieu_danh_muc:
+      - 24/2026/NĐ-CP
+      - 33/2024/NĐ-CP
+      - 28/2026/NĐ-CP
+    ma_chuong_hs_goi_y: ['28', '29', '30', '31', '36', '38']
+
+  - ma_thu_tuc: BCT-HIEU-SUAT-DAN-NHAN-NANG-LUONG
+    ten_thu_tuc: Kiểm tra hiệu suất năng lượng tối thiểu và công bố dán nhãn năng lượng phương tiện, thiết bị nhập khẩu
+    bo_quan_ly: BCT
+    co_quan_thuc_hien: Cục Đổi mới sáng tạo, Chuyển đổi xanh và Khuyến công (kế thừa Vụ Tiết kiệm năng lượng và Phát triển bền vững) — Bộ Công Thương
+    loai_nghia_vu: HIEU_SUAT_NANG_LUONG
+    thoi_diem_kiem_tra: TRUOC_LUU_THONG
+    cong_nsw:
+      co_tren_nsw: false
+      ma_tthc: null
+      ghi_chu: "Gửi hồ sơ đăng ký/công bố dán nhãn năng lượng trực tuyến tại Trang thông tin điện tử của Bộ Công Thương theo khoản 3 Điều 5 Thông tư 36/2016/TT-BCT."
+    hieu_luc_tu: '2017-02-10'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 21/2011/NĐ-CP
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 36/2016/TT-BCT
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 04/2017/QĐ-TTg
+        vai_tro: DANH_MUC_HS
+      - so_hieu: 1725/QĐ-BCT
+        vai_tro: DANH_MUC_HS
+    ho_so_bat_buoc:
+      - id_dieu: vb:21-2011-nd-cp:d:17
+        so_hieu: 21/2011/NĐ-CP
+        dieu: '17'
+        tom_tat_thanh_phan: "Thông số kỹ thuật của phương tiện, thiết bị; kết quả thử nghiệm hiệu suất năng lượng do phòng thử nghiệm đủ điều kiện cấp và giấy đề nghị/công bố dán nhãn năng lượng."
+      - id_dieu: vb:36-2016-tt-bct:d:5
+        so_hieu: 36/2016/TT-BCT
+        dieu: '5'
+        tom_tat_thanh_phan: "Giấy công bố dán nhãn năng lượng theo mẫu Phụ lục I, Phiếu kết quả thử nghiệm hiệu suất năng lượng cho model sản phẩm, tài liệu chứng minh phòng thử nghiệm nước ngoài đạt ISO/IEC 17025 (nếu thử ở nước ngoài) và mẫu nhãn năng lượng dự kiến."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: 0
+      don_vi: TUC_THI
+      mo_ta: "Sau khi nộp hồ sơ đăng ký dán nhãn năng lượng đến Bộ Công Thương, doanh nghiệp được tự thực hiện việc dán nhãn năng lượng phù hợp với thông tin trong Giấy công bố và chịu trách nhiệm trước pháp luật (khoản 1 Điều 6 Thông tư 36/2016/TT-BCT)."
+      id_dieu: vb:36-2016-tt-bct:d:6
+      so_hieu: 36/2016/TT-BCT
+      dieu: '6'
+    truong_hop_mien_giam:
+      - loai_mien: THEO_LO_TRINH_BAT_BUOC_TUNG_NHOM_THIET_BI
+        dieu_kien: "Chỉ bắt buộc áp dụng mức hiệu suất năng lượng tối thiểu và dán nhãn năng lượng theo đúng nhóm thiết bị, công suất và lộ trình thời điểm quy định tại Quyết định 04/2017/QĐ-TTg và Quyết định 1725/QĐ-BCT."
+        id_dieu: vb:04-2017-qd-ttg:d:3
+        so_hieu: 04/2017/QĐ-TTg
+        dieu: '3'
+    danh_muc_ap_dung:
+      - danh-muc/1725-qd-bct-2024.csv
+    so_hieu_danh_muc:
+      - 1725/QĐ-BCT
+      - 04/2017/QĐ-TTg
+    ma_chuong_hs_goi_y: ['84', '85', '87', '94']
+
+  - ma_thu_tuc: BCT-KIEM-TRA-ATTP-NHAP-KHAU
+    ten_thu_tuc: Kiểm tra nhà nước về an toàn thực phẩm đối với thực phẩm nhập khẩu thuộc trách nhiệm quản lý của Bộ Công Thương
+    bo_quan_ly: BCT
+    co_quan_thuc_hien: Cơ quan kiểm tra nhà nước về an toàn thực phẩm nhập khẩu thuộc phạm vi quản lý của Bộ Công Thương
+    loai_nghia_vu: ATTP
+    thoi_diem_kiem_tra: TRUOC_THONG_QUAN
+    cong_nsw:
+      co_tren_nsw: true
+      ma_tthc: null
+      ghi_chu: "Nộp hồ sơ đăng ký kiểm tra thực phẩm nhập khẩu qua Cổng thông tin một cửa quốc gia phân hệ Bộ Công Thương theo điểm a khoản 2 Điều 19 Nghị định 15/2018/NĐ-CP."
+    hieu_luc_tu: '2026-07-17'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 15/2018/NĐ-CP
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 28/2026/TT-BCT
+        vai_tro: DANH_MUC_HS
+      - so_hieu: 1182/QĐ-BCT
+        vai_tro: DANH_MUC_HS
+      - so_hieu: 63/2026/TT-BCT
+        vai_tro: QUY_DINH_CHINH
+    ho_so_bat_buoc:
+      - id_dieu: vb:15-2018-nd-cp:d:18
+        so_hieu: 15/2018/NĐ-CP
+        dieu: '18'
+        tom_tat_thanh_phan: "Hồ sơ đăng ký kiểm tra nhà nước về ATTP thực phẩm nhập khẩu (Giấy đăng ký Mẫu 04 Phụ lục I, Bản tự công bố sản phẩm, danh mục hàng hóa; với kiểm tra giảm kèm 03 thông báo đạt liên tiếp hoặc chứng nhận GMP/HACCP/ISO 22000/IFS/BRC/FSSC 22000)."
+      - id_dieu: vb:28-2026-tt-bct:d:1
+        so_hieu: 28/2026/TT-BCT
+        dieu: '1'
+        tom_tat_thanh_phan: "Áp dụng đối với mặt hàng thực phẩm nhập khẩu kèm mã số HS tại Phụ lục Thông tư 28/2026/TT-BCT (không bao gồm dụng cụ, vật liệu bao gói, chứa đựng thực phẩm)."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: 3
+      don_vi: NGAY_LAM_VIEC
+      mo_ta: "03 ngày làm việc kể từ ngày nhận hồ sơ đối với phương thức kiểm tra giảm và kiểm tra thông thường; 07 ngày làm việc đối với phương thức kiểm tra chặt (Điều 19 Nghị định 15/2018/NĐ-CP)."
+      id_dieu: vb:15-2018-nd-cp:d:19
+      so_hieu: 15/2018/NĐ-CP
+      dieu: '19'
+    truong_hop_mien_giam:
+      - loai_mien: MIEN_KIEM_TRA_NHA_NUOC_THEO_DIEU_13_ND15
+        dieu_kien: "Miễn kiểm tra nhà nước về ATTP nhập khẩu đối với sản phẩm đã có Giấy tiếp nhận đăng ký bản công bố, nguyên liệu nhập để gia công/sản xuất xuất khẩu/sản xuất nội bộ không tiêu thụ trong nước, hàng tạm nhập tái xuất, kho ngoại quan, mẫu thử nghiệm, quà biếu trong định mức miễn thuế."
+        id_dieu: vb:15-2018-nd-cp:d:13
+        so_hieu: 15/2018/NĐ-CP
+        dieu: '13'
+      - loai_mien: LOAI_TRU_DUNG_CU_BAO_GOI_THUC_PHAM
+        dieu_kien: "Danh mục kiểm tra nhà nước về ATTP thuộc Bộ Công Thương tại Thông tư 28/2026/TT-BCT không bao gồm dụng cụ, vật liệu bao gói, chứa đựng thực phẩm."
+        id_dieu: vb:28-2026-tt-bct:d:1
+        so_hieu: 28/2026/TT-BCT
+        dieu: '1'
+    danh_muc_ap_dung:
+      - danh-muc/28-2026-tt-bct.csv
+      - danh-muc/1182-qd-bct-2021.csv
+    so_hieu_danh_muc:
+      - 28/2026/TT-BCT
+      - 1182/QĐ-BCT
+    ma_chuong_hs_goi_y: ['04', '11', '15', '17', '18', '19', '20', '21', '22']
+
+  - ma_thu_tuc: BCT-HOP-QUY-KTCL-HANG-CONG-NGHIEP-NHOM-2
+    ten_thu_tuc: Công bố hợp quy và quản lý chất lượng sản phẩm, hàng hóa công nghiệp rủi ro trung bình, cao nhập khẩu thuộc Bộ Công Thương
+    bo_quan_ly: BCT
+    co_quan_thuc_hien: Cục Đổi mới sáng tạo, Chuyển đổi xanh và Khuyến công / Cục Hóa chất / Cục Kỹ thuật an toàn và Môi trường công nghiệp — Bộ Công Thương và Sở Công Thương
+    loai_nghia_vu: HOP_QUY
+    thoi_diem_kiem_tra: TRUOC_THONG_QUAN
+    cong_nsw:
+      co_tren_nsw: true
+      ma_tthc: null
+      ghi_chu: "Đăng ký kiểm tra chất lượng / công bố hợp quy hàng công nghiệp nhóm 2 (dệt may, giấy tissue, vật liệu nổ công nghiệp, thiết bị điện - cơ khí...) liên thông Cổng thông tin một cửa quốc gia."
+    hieu_luc_tu: '2026-07-01'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 37/2026/NĐ-CP
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 33/2026/TT-BCT
+        vai_tro: DANH_MUC_HS
+      - so_hieu: 765/QĐ-BCT
+        vai_tro: DANH_MUC_HS
+    ho_so_bat_buoc:
+      - id_dieu: vb:33-2026-tt-bct:d:1
+        so_hieu: 33/2026/TT-BCT
+        dieu: '1'
+        tom_tat_thanh_phan: "Hồ sơ đánh giá sự phù hợp (chứng nhận hợp quy / công bố hợp quy) theo đúng QCVN và yêu cầu quản lý chất lượng tương ứng với từng mã số HS tại Phụ lục Thông tư 33/2026/TT-BCT."
+      - id_dieu: vb:33-2026-tt-bct:d:3
+        so_hieu: 33/2026/TT-BCT
+        dieu: '3'
+        tom_tat_thanh_phan: "Thực hiện theo quy định về quản lý chất lượng sản phẩm, hàng hóa mức độ rủi ro trung bình, rủi ro cao thuộc trách nhiệm quản lý nhà nước của Bộ Công Thương."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: null
+      don_vi: THEO_LOAI_HO_SO
+      mo_ta: "Theo phương thức chứng nhận/công bố hợp quy và kiểm tra chất lượng quy định tại từng quy chuẩn kỹ thuật quốc gia tương ứng tại Phụ lục Thông tư 33/2026/TT-BCT."
+      id_dieu: vb:33-2026-tt-bct:d:3
+      so_hieu: 33/2026/TT-BCT
+      dieu: '3'
+    truong_hop_mien_giam:
+      - loai_mien: CHUYEN_TIEP_KET_QUA_DANH_GIA_PHU_HOP_CU
+        dieu_kien: "Tổ chức, cá nhân đã thực hiện đánh giá phù hợp với quy chuẩn kỹ thuật quốc gia trước ngày Thông tư 33/2026/TT-BCT có hiệu lực được tiếp tục áp dụng theo điều khoản chuyển tiếp tại Điều 5."
+        id_dieu: vb:33-2026-tt-bct:d:5
+        so_hieu: 33/2026/TT-BCT
+        dieu: '5'
+    danh_muc_ap_dung:
+      - danh-muc/33-2026-tt-bct.csv
+    so_hieu_danh_muc:
+      - 33/2026/TT-BCT
+    ma_chuong_hs_goi_y: ['28', '31', '32', '36', '38', '48', '50', '52', '54', '60', '61', '62', '63', '73', '84', '85']
+
+  - ma_thu_tuc: BCT-HAN-NGACH-THUE-QUAN-VA-KIM-CUONG-THO-NK
+    ten_thu_tuc: Phân giao hạn ngạch thuế quan nhập khẩu (muối, trứng gia cầm, đường, thuốc lá nguyên liệu) và xác nhận nhập khẩu kim cương thô KP
+    bo_quan_ly: BCT
+    co_quan_thuc_hien: Cục Xuất nhập khẩu — Bộ Công Thương
+    loai_nghia_vu: HAN_NGACH
+    thoi_diem_kiem_tra: TRUOC_THONG_QUAN
+    cong_nsw:
+      co_tren_nsw: true
+      ma_tthc: null
+      ghi_chu: "Nộp hồ sơ đề nghị phân giao hạn ngạch thuế quan nhập khẩu và xác nhận nhập khẩu kim cương thô KP trực tuyến qua Cổng thông tin một cửa quốc gia theo Điều 11, Điều 14 Thông tư 48/2026/TT-BCT."
+    hieu_luc_tu: '2026-09-05'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 292/2026/NĐ-CP
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 48/2026/TT-BCT
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 03/2026/TT-BCT
+        vai_tro: QUY_DINH_CHINH
+    ho_so_bat_buoc:
+      - id_dieu: vb:48-2026-tt-bct:d:11
+        so_hieu: 48/2026/TT-BCT
+        dieu: '11'
+        tom_tat_thanh_phan: "Đơn đăng ký hạn ngạch thuế quan nhập khẩu theo mẫu Phụ lục V và tài liệu chứng minh thương nhân thuộc đối tượng được phân giao hạn ngạch thuế quan (năng lực sản xuất sử dụng làm nguyên liệu)."
+      - id_dieu: vb:48-2026-tt-bct:d:14
+        so_hieu: 48/2026/TT-BCT
+        dieu: '14'
+        tom_tat_thanh_phan: "Đối với kim cương thô theo Quy chế Chứng nhận Kimberley (KP): Bản kê khai trực tuyến, bản gốc Giấy chứng nhận KP nước xuất khẩu và bản điện tử tờ khai hải quan nhập khẩu nộp qua Cổng NSW trong 05 ngày làm việc kể từ ngày thông quan."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: 20
+      don_vi: NGAY_LAM_VIEC
+      mo_ta: "Kiểm tra tính đầy đủ hồ sơ trong 03 ngày làm việc; lấy ý kiến các Bộ liên quan trong 20 ngày làm việc kể từ ngày kết thúc nhận hồ sơ phân giao hạn ngạch thuế quan (khoản 2 Điều 11 Thông tư 48/2026/TT-BCT)."
+      id_dieu: vb:48-2026-tt-bct:d:11
+      so_hieu: 48/2026/TT-BCT
+      dieu: '11'
+    truong_hop_mien_giam:
+      - loai_mien: NHAP_NGOAI_HAN_NGACH_AP_THUE_NGOAI_HAN_NGACH
+        dieu_kien: "Hàng hóa quản lý theo hạn ngạch thuế quan (trừ mặt hàng bắt buộc chỉ định thương nhân/giấy phép riêng) nếu nhập khẩu ngoài lượng hạn ngạch được phân giao thì áp dụng mức thuế suất ngoài hạn ngạch theo pháp luật thuế XNK."
+        id_dieu: vb:48-2026-tt-bct:d:7
+        so_hieu: 48/2026/TT-BCT
+        dieu: '7'
+    danh_muc_ap_dung:
+      - danh-muc/48-2026-tt-bct.csv
+      - danh-muc/292-2026-nd-cp.csv
+    so_hieu_danh_muc:
+      - 48/2026/TT-BCT
+      - 292/2026/NĐ-CP
+    ma_chuong_hs_goi_y: ['04', '17', '24', '25', '71']
+
+  # ==========================================================================
+  # V. BỘ XÂY DỰNG (BXD — GỒM MẢNG GTVT SÁP NHẬP)
+  # ==========================================================================
+  - ma_thu_tuc: BXD-KTCL-HOP-QUY-VAT-LIEU-XAY-DUNG
+    ten_thu_tuc: Chứng nhận hợp quy và kiểm tra nhà nước về chất lượng hàng hóa vật liệu xây dựng nhập khẩu
+    bo_quan_ly: BXD
+    co_quan_thuc_hien: Sở Xây dựng địa phương (nơi đăng ký kinh doanh, nơi có cửa khẩu nhập hoặc nơi mở tờ khai hải quan) — Bộ Xây dựng
+    loai_nghia_vu: HOP_QUY
+    thoi_diem_kiem_tra: TRUOC_THONG_QUAN
+    cong_nsw:
+      co_tren_nsw: true
+      ma_tthc: null
+      ghi_chu: "Thực hiện kiểm tra nhà nước về chất lượng vật liệu xây dựng nhập khẩu nhóm rủi ro cao và công bố hợp quy trên Cổng thông tin một cửa quốc gia / Cơ sở dữ liệu quốc gia về tiêu chuẩn, đo lường, chất lượng."
+    hieu_luc_tu: '2026-07-01'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 41/2026/TT-BXD
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 138/2026/VBHN-TT-BXD
+        vai_tro: QUY_CHUAN_KY_THUAT
+      - so_hieu: 37/2026/NĐ-CP
+        vai_tro: QUY_DINH_CHINH
+    ho_so_bat_buoc:
+      - id_dieu: vb:41-2026-tt-bxd:d:8
+        so_hieu: 41/2026/TT-BXD
+        dieu: '8'
+        tom_tat_thanh_phan: "Hồ sơ kiểm tra nhà nước về chất lượng hàng hóa vật liệu xây dựng nhập khẩu thuộc nhóm rủi ro cao (Phụ lục II) nộp đến Sở Xây dựng nơi đăng ký kinh doanh, nơi có cửa khẩu nhập hoặc nơi làm thủ tục hải quan."
+      - id_dieu: vb:41-2026-tt-bxd:d:12
+        so_hieu: 41/2026/TT-BXD
+        dieu: '12'
+        tom_tat_thanh_phan: "Hồ sơ công bố hợp quy vật liệu xây dựng (dựa trên kết quả chứng nhận hợp quy của tổ chức được Bộ Xây dựng chỉ định đối với nhóm rủi ro cao Phụ lục II; hoặc chứng nhận/tự đánh giá đối với nhóm rủi ro trung bình Phụ lục III)."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: null
+      don_vi: THEO_LOAI_HO_SO
+      mo_ta: "Thực hiện theo trình tự, thời hạn kiểm tra nhà nước về chất lượng hàng hóa nhập khẩu dẫn chiếu tại Điều 8 và thủ tục công bố hợp quy tại Điều 12 Thông tư 41/2026/TT-BXD."
+      id_dieu: vb:41-2026-tt-bxd:d:8
+      so_hieu: 41/2026/TT-BXD
+      dieu: '8'
+    truong_hop_mien_giam:
+      - loai_mien: THUA_NHAN_KET_QUA_DANH_GIA_SU_PHU_HOP_NUOC_NGOAI
+        dieu_kien: "Được sử dụng kết quả đánh giá sự phù hợp của tổ chức chứng nhận, tổ chức thử nghiệm nước ngoài đã được thừa nhận theo pháp luật Việt Nam hoặc điều ước quốc tế mà Việt Nam là thành viên."
+        id_dieu: vb:41-2026-tt-bxd:d:12
+        so_hieu: 41/2026/TT-BXD
+        dieu: '12'
+      - loai_mien: NHOM_RUI_RO_TRUNG_BINH_TU_DANH_GIA
+        dieu_kien: "Vật liệu xây dựng nhóm rủi ro trung bình (Phụ lục III) được phép công bố hợp quy dựa trên kết quả tự đánh giá của tổ chức, cá nhân trên cơ sở kết quả thử nghiệm của phòng thử nghiệm được công nhận/chỉ định."
+        id_dieu: vb:41-2026-tt-bxd:d:12
+        so_hieu: 41/2026/TT-BXD
+        dieu: '12'
+    danh_muc_ap_dung:
+      - danh-muc/41-2026-tt-bxd.csv
+    so_hieu_danh_muc:
+      - 41/2026/TT-BXD
+    ma_chuong_hs_goi_y: ['25', '26', '32', '38', '39', '44', '68', '69', '70', '73']
+
+  - ma_thu_tuc: BXD-KTCL-ATKT-BVMT-XE-PHU-TUNG-NK
+    ten_thu_tuc: Kiểm tra, chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường xe cơ giới, xe máy chuyên dùng và phụ tùng giao thông vận tải nhập khẩu
+    bo_quan_ly: BXD
+    co_quan_thuc_hien: Cục Đăng kiểm Việt Nam — Bộ Xây dựng (kế thừa lĩnh vực Giao thông vận tải)
+    loai_nghia_vu: KTCL_NHOM_2
+    thoi_diem_kiem_tra: TRUOC_THONG_QUAN
+    cong_nsw:
+      co_tren_nsw: true
+      ma_tthc: null
+      ghi_chu: "Đăng ký kiểm tra và cấp bản điện tử Chứng chỉ chất lượng an toàn kỹ thuật và bảo vệ môi trường trực tiếp trên Cổng thông tin một cửa quốc gia theo Điều 56 Thông tư 71/2025/TT-BXD."
+    hieu_luc_tu: '2026-07-01'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 36/2024/QH15
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 49/2026/TT-BXD
+        vai_tro: DANH_MUC_HS
+      - so_hieu: 71/2025/TT-BXD
+        vai_tro: SUA_DOI_BO_SUNG
+    ho_so_bat_buoc:
+      - id_dieu: vb:49-2026-tt-bxd:d:3
+        so_hieu: 49/2026/TT-BXD
+        dieu: '3'
+        tom_tat_thanh_phan: "Hồ sơ chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường đối với xe cơ giới, xe máy chuyên dùng, thiết bị giao thông vận tải có mức độ rủi ro cao tại Phụ lục I."
+      - id_dieu: vb:49-2026-tt-bxd:d:4
+        so_hieu: 49/2026/TT-BXD
+        dieu: '4'
+        tom_tat_thanh_phan: "Hồ sơ công bố hợp quy / chứng nhận chất lượng ATKT & BVMT đối với sản phẩm, phụ tùng giao thông vận tải có mức độ rủi ro trung bình tại Phụ lục II."
+      - id_dieu: vb:71-2025-tt-bxd:d:56
+        so_hieu: 71/2025/TT-BXD
+        dieu: '56'
+        tom_tat_thanh_phan: "Hồ sơ đăng ký kiểm tra và Báo cáo thử nghiệm đạt yêu cầu để cấp Chứng chỉ chất lượng điện tử trên Cổng thông tin một cửa quốc gia (hoàn thiện hồ sơ trong vòng 45 ngày kể từ ngày tạm giải phóng hàng đưa về bảo quản)."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: 3
+      don_vi: NGAY_LAM_VIEC
+      mo_ta: "Trong vòng 03 ngày làm việc kể từ ngày hồ sơ được đánh giá đầy đủ, hợp lệ kèm Báo cáo thử nghiệm đạt yêu cầu, cơ quan chứng nhận cấp bản điện tử Chứng chỉ chất lượng trên Cổng thông tin một cửa quốc gia (Điều 56 Thông tư 71/2025/TT-BXD)."
+      id_dieu: vb:71-2025-tt-bxd:d:56
+      so_hieu: 71/2025/TT-BXD
+      dieu: '56'
+    truong_hop_mien_giam:
+      - loai_mien: CHUYEN_TIEP_BAN_DANG_KY_KIEM_TRA_DA_CAP
+        dieu_kien: "Sản phẩm, hàng hóa nhập khẩu đã được cấp bản đăng ký kiểm tra chất lượng ATKT & BVMT trước ngày 01/7/2026 tiếp tục hoàn thành thủ tục chứng nhận theo quy định tại thời điểm được cấp bản đăng ký."
+        id_dieu: vb:49-2026-tt-bxd:d:7
+        so_hieu: 49/2026/TT-BXD
+        dieu: '7'
+    danh_muc_ap_dung:
+      - danh-muc/49-2026-tt-bxd.csv
+    so_hieu_danh_muc:
+      - 49/2026/TT-BXD
+    ma_chuong_hs_goi_y: ['40', '70', '73', '84', '85', '86', '87', '94']
+
+  - ma_thu_tuc: BXD-CONG-BO-DAN-NHAN-NANG-LUONG-VLXD
+    ten_thu_tuc: Công bố dán nhãn năng lượng đối với vật liệu xây dựng nhập khẩu
+    bo_quan_ly: BXD
+    co_quan_thuc_hien: Vụ Khoa học công nghệ, môi trường và Vật liệu xây dựng — Bộ Xây dựng
+    loai_nghia_vu: HIEU_SUAT_NANG_LUONG
+    thoi_diem_kiem_tra: TRUOC_LUU_THONG
+    cong_nsw:
+      co_tren_nsw: false
+      ma_tthc: null
+      ghi_chu: "Gửi hồ sơ công bố dán nhãn năng lượng bằng phương thức điện tử lên Cổng Thông tin điện tử của Bộ Xây dựng theo Điều 7 Thông tư 81/2026/TT-BXD."
+    hieu_luc_tu: '2026-07-01'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 81/2026/TT-BXD
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 21/2011/NĐ-CP
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 41/2026/TT-BXD
+        vai_tro: DANH_MUC_HS
+    ho_so_bat_buoc:
+      - id_dieu: vb:81-2026-tt-bxd:d:6
+        so_hieu: 81/2026/TT-BXD
+        dieu: '6'
+        tom_tat_thanh_phan: "Thông số kỹ thuật xác định kiểu/loại sản phẩm và đặc tính nhiệt công bố, Kết quả thử nghiệm đặc tính nhiệt của phòng thử nghiệm được Bộ Xây dựng công bố, Giấy công bố dán nhãn năng lượng Mẫu số 01 Phụ lục II và Mẫu nhãn năng lượng dự kiến."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: 0
+      don_vi: TUC_THI
+      mo_ta: "Sau khi gửi hồ sơ công bố dán nhãn năng lượng điện tử đến Bộ Xây dựng theo Điều 7, doanh nghiệp nhập khẩu tự thực hiện dán hoặc in nhãn năng lượng trên sản phẩm/bao bì (Điều 8 Thông tư 81/2026/TT-BXD)."
+      id_dieu: vb:81-2026-tt-bxd:d:8
+      so_hieu: 81/2026/TT-BXD
+      dieu: '8'
+    truong_hop_mien_giam:
+      - loai_mien: LO_TRINH_BAT_BUOC_TU_2029_VA_2031
+        dieu_kien: "Theo khoản 2 Điều 4 Thông tư 81/2026/TT-BXD, vật liệu xây dựng Nhóm 1 bắt buộc dán nhãn năng lượng từ ngày 01/01/2029 và Nhóm 2 từ ngày 01/01/2031 (trước thời điểm bắt buộc được khuyến khích tự nguyện thực hiện)."
+        id_dieu: vb:81-2026-tt-bxd:d:4
+        so_hieu: 81/2026/TT-BXD
+        dieu: '4'
+    danh_muc_ap_dung:
+      - danh-muc/41-2026-tt-bxd.csv
+    so_hieu_danh_muc:
+      - 81/2026/TT-BXD
+    ma_chuong_hs_goi_y: ['68', '69', '70']
+
+  # ==========================================================================
+  # VI. BỘ CÔNG AN (BCA)
+  # ==========================================================================
+  - ma_thu_tuc: BCA-KTCL-HOP-QUY-PHUONG-TIEN-PCCC-AN-NINH
+    ten_thu_tuc: Kiểm tra chất lượng, chứng nhận hợp quy và cấp phép lưu thông phương tiện PCCC, CNCH và hàng hóa rủi ro trung bình, cao thuộc Bộ Công an
+    bo_quan_ly: BCA
+    co_quan_thuc_hien: Cục Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ / các đơn vị chuyên ngành thuộc Bộ Công an và Công an cấp tỉnh
+    loai_nghia_vu: KTCL_NHOM_2
+    thoi_diem_kiem_tra: TRUOC_LUU_THONG
+    cong_nsw:
+      co_tren_nsw: true
+      ma_tthc: null
+      ghi_chu: "Thực hiện thủ tục kiểm tra chất lượng, chứng nhận hợp quy / cấp phép trước khi lưu thông qua Cổng dịch vụ công Bộ Công an kết nối Cổng dịch vụ công quốc gia và Cơ chế một cửa quốc gia."
+    hieu_luc_tu: '2026-07-01'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 55/2024/QH15
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 125/2026/TT-BCA
+        vai_tro: DANH_MUC_HS
+      - so_hieu: 149/2020/TT-BCA
+        vai_tro: QUY_DINH_CHINH
+    ho_so_bat_buoc:
+      - id_dieu: vb:55-2024-qh15:d:44
+        so_hieu: 55/2024/QH15
+        dieu: '44'
+        tom_tat_thanh_phan: "Phương tiện PCCC, CNCH và vật liệu, cấu kiện ngăn cháy, chống cháy nhập khẩu phải đáp ứng tiêu chuẩn quốc tế/khu vực/nước ngoài hoặc tiêu chuẩn, QCVN của Việt Nam và thực hiện cấp phép trước khi lưu thông theo quy định của Chính phủ."
+      - id_dieu: vb:125-2026-tt-bca:d:3
+        so_hieu: 125/2026/TT-BCA
+        dieu: '3'
+        tom_tat_thanh_phan: "Hồ sơ đánh giá sự phù hợp và quản lý chất lượng đối với sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao thuộc trách nhiệm Bộ Công an tại Phụ lục Thông tư 125/2026/TT-BCA."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: null
+      don_vi: THEO_LOAI_HO_SO
+      mo_ta: "Thực hiện theo yêu cầu quản lý chất lượng, chứng nhận hợp quy và cấp phép lưu thông quy định tại Điều 44 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ 55/2024/QH15 và Phụ lục Thông tư 125/2026/TT-BCA."
+      id_dieu: vb:125-2026-tt-bca:d:4
+      so_hieu: 125/2026/TT-BCA
+      dieu: '4'
+    truong_hop_mien_giam:
+      - loai_mien: THUA_NHAN_KET_QUA_DANH_GIA_SU_PHU_HOP_QUOC_TE
+        dieu_kien: "Trường hợp giữa Việt Nam và các quốc gia, vùng lãnh thổ thừa nhận kết quả đánh giá sự phù hợp của nhau thì thực hiện thừa nhận theo điều ước quốc tế mà Việt Nam là thành viên."
+        id_dieu: vb:55-2024-qh15:d:44
+        so_hieu: 55/2024/QH15
+        dieu: '44'
+      - loai_mien: CHUYEN_TIEP_GIAY_CHUNG_NHAN_HOP_QUY_CON_HAN
+        dieu_kien: "Giấy chứng nhận hợp quy, Thông báo tiếp nhận bản công bố hợp quy đã cấp trước ngày 01/7/2026 còn giá trị sử dụng được tiếp tục sử dụng cho đến hết thời hạn ghi trên giấy."
+        id_dieu: vb:125-2026-tt-bca:d:6
+        so_hieu: 125/2026/TT-BCA
+        dieu: '6'
+    danh_muc_ap_dung:
+      - danh-muc/125-2026-tt-bca.csv
+    so_hieu_danh_muc:
+      - 125/2026/TT-BCA
+    ma_chuong_hs_goi_y: ['38', '59', '84', '85', '94']
+
+  - ma_thu_tuc: BCA-GIAY-PHEP-NHAP-KHAU-CONG-CU-HO-TRO-VU-KHI
+    ten_thu_tuc: Cấp Giấy phép xuất khẩu, nhập khẩu công cụ hỗ trợ và mang vũ khí, công cụ hỗ trợ vào, ra lãnh thổ Việt Nam
+    bo_quan_ly: BCA
+    co_quan_thuc_hien: Cục Cảnh sát quản lý hành chính về trật tự xã hội — Bộ Công an
+    loai_nghia_vu: GIAY_PHEP
+    thoi_diem_kiem_tra: TRUOC_THONG_QUAN
+    cong_nsw:
+      co_tren_nsw: true
+      ma_tthc: null
+      ghi_chu: "Nộp hồ sơ trực tuyến trên Cổng dịch vụ công quốc gia, Hệ thống thông tin giải quyết TTHC của Bộ Công an theo khoản 2 Điều 51 Luật 42/2024/QH15."
+    hieu_luc_tu: '2025-01-01'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 42/2024/QH15
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 125/2021/TT-BCA
+        vai_tro: QUY_CHUAN_KY_THUAT
+      - so_hieu: 125/2026/TT-BCA
+        vai_tro: DANH_MUC_HS
+    ho_so_bat_buoc:
+      - id_dieu: vb:42-2024-qh15:d:51
+        so_hieu: 42/2024/QH15
+        dieu: '51'
+        tom_tat_thanh_phan: "Văn bản đề nghị cấp giấy phép xuất khẩu, nhập khẩu công cụ hỗ trợ (ghi rõ tên, địa chỉ tổ chức/doanh nghiệp, lý do, số lượng, chủng loại, nhãn hiệu, nước sản xuất, năm sản xuất, hạn sử dụng, thông tin người đại diện theo pháp luật)."
+      - id_dieu: vb:42-2024-qh15:d:13
+        so_hieu: 42/2024/QH15
+        dieu: '13'
+        tom_tat_thanh_phan: "Đối với trường hợp mang vũ khí, công cụ hỗ trợ vào, ra lãnh thổ Việt Nam (bảo vệ nguyên thủ, luyện tập, thi đấu thể thao, triển lãm): Văn bản đề nghị kèm bản sao quyết định, chương trình hoặc kế hoạch của cơ quan nhà nước có thẩm quyền."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: 3
+      don_vi: NGAY_LAM_VIEC
+      mo_ta: "Trong thời hạn 03 ngày làm việc kể từ ngày nhận đủ văn bản đề nghị / hồ sơ, cơ quan Công an có thẩm quyền cấp giấy phép (khoản 3 Điều 51 và điểm c khoản 1 Điều 13 Luật 42/2024/QH15); giấy phép XNK công cụ hỗ trợ có thời hạn 90 ngày."
+      id_dieu: vb:42-2024-qh15:d:51
+      so_hieu: 42/2024/QH15
+      dieu: '51'
+    truong_hop_mien_giam:
+      - loai_mien: PHAM_VI_BO_QUOC_PHONG_QUAN_LY_RIENG
+        dieu_kien: "Tổ chức, doanh nghiệp hoặc chương trình, kế hoạch thuộc phạm vi quản lý của Bộ Quốc phòng thực hiện theo thủ tục riêng do Bộ trưởng Bộ Quốc phòng quy định (không qua đầu mối Bộ Công an)."
+        id_dieu: vb:42-2024-qh15:d:51
+        so_hieu: 42/2024/QH15
+        dieu: '51'
+    danh_muc_ap_dung:
+      - danh-muc/125-2021-tt-bca.csv
+      - danh-muc/125-2026-tt-bca.csv
+    so_hieu_danh_muc:
+      - 125/2021/TT-BCA
+      - 125/2026/TT-BCA
+    ma_chuong_hs_goi_y: ['36', '85', '93']
+
+  - ma_thu_tuc: BCA-GIAY-PHEP-NHAP-KHAU-PHAO-HOA-THUOC-PHAO
+    ten_thu_tuc: Cấp Giấy phép xuất khẩu, nhập khẩu pháo hoa, thuốc pháo hoa và thiết bị, phụ kiện bắn pháo hoa
+    bo_quan_ly: BCA
+    co_quan_thuc_hien: Cục Cảnh sát quản lý hành chính về trật tự xã hội — Bộ Công an
+    loai_nghia_vu: GIAY_PHEP
+    thoi_diem_kiem_tra: TRUOC_THONG_QUAN
+    cong_nsw:
+      co_tren_nsw: false
+      ma_tthc: null
+      ghi_chu: "Nộp hồ sơ tại Cục Cảnh sát quản lý hành chính về trật tự xã hội — Bộ Công an hoặc Cổng dịch vụ công Bộ Công an theo Điều 15 Nghị định 137/2020/NĐ-CP."
+    hieu_luc_tu: '2021-01-11'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 137/2020/NĐ-CP
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 125/2021/TT-BCA
+        vai_tro: QUY_CHUAN_KY_THUAT
+      - so_hieu: 125/2026/TT-BCA
+        vai_tro: DANH_MUC_HS
+    ho_so_bat_buoc:
+      - id_dieu: vb:137-2020-nd-cp:d:15
+        so_hieu: 137/2020/NĐ-CP
+        dieu: '15'
+        tom_tat_thanh_phan: "Văn bản đề nghị nêu cụ thể chủng loại, số lượng pháo hoa, thuốc pháo hoa và phương tiện vận chuyển; bản sao quyết định thành lập hoặc giấy chứng nhận đăng ký doanh nghiệp (thuộc Bộ Quốc phòng được giao nhiệm vụ tại Điều 14); giấy giới thiệu và giấy tờ tùy thân người liên hệ."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: 5
+      don_vi: NGAY_LAM_VIEC
+      mo_ta: "Trong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ, Cục Cảnh sát quản lý hành chính về trật tự xã hội — Bộ Công an cấp Giấy phép xuất khẩu, nhập khẩu theo mẫu Phụ lục II (khoản 2 Điều 15 Nghị định 137/2020/NĐ-CP)."
+      id_dieu: vb:137-2020-nd-cp:d:15
+      so_hieu: 137/2020/NĐ-CP
+      dieu: '15'
+    truong_hop_mien_giam:
+      - loai_mien: CHI_CHO_PHEP_DOANH_NGHIEP_BO_QUOC_PHONG_DUOC_GIAO
+        dieu_kien: "Nghiêm cấm tổ chức, cá nhân thông thường nhập khẩu pháo nổ, pháo hoa nổ; chỉ tổ chức, doanh nghiệp thuộc Bộ Quốc phòng đáp ứng điều kiện tại Điều 10, Điều 14 Nghị định 137/2020/NĐ-CP mới được phép thực hiện."
+        id_dieu: vb:137-2020-nd-cp:d:14
+        so_hieu: 137/2020/NĐ-CP
+        dieu: '14'
+    danh_muc_ap_dung:
+      - danh-muc/125-2021-tt-bca.csv
+    so_hieu_danh_muc:
+      - 137/2020/NĐ-CP
+      - 125/2021/TT-BCA
+    ma_chuong_hs_goi_y: ['36']
+
+  - ma_thu_tuc: BCA-GIAY-PHEP-NHAP-KHAU-MA-TUY-TIEN-CHAT-AN-NINH
+    ten_thu_tuc: Cấp phép nhập khẩu, xuất khẩu, tạm nhập tái xuất chất ma túy, tiền chất phục vụ quốc phòng, an ninh, giám định và nghiệp vụ chuyên ngành Bộ Công an
+    bo_quan_ly: BCA
+    co_quan_thuc_hien: Cơ quan chuyên trách phòng, chống tội phạm về ma túy — Bộ Công an
+    loai_nghia_vu: GIAY_PHEP
+    thoi_diem_kiem_tra: TRUOC_THONG_QUAN
+    cong_nsw:
+      co_tren_nsw: true
+      ma_tthc: null
+      ghi_chu: "Kiểm soát chặt chẽ giấy phép từng lần nhập khẩu, xuất khẩu và đối chiếu qua Cơ chế một cửa quốc gia theo Luật Phòng, chống ma túy 73/2021/QH14 và Nghị định 28/2026/NĐ-CP."
+    hieu_luc_tu: '2026-01-19'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 73/2021/QH14
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 28/2026/NĐ-CP
+        vai_tro: DANH_MUC_HS
+    ho_so_bat_buoc:
+      - id_dieu: vb:73-2021-qh14:d:17
+        so_hieu: 73/2021/QH14
+        dieu: '17'
+        tom_tat_thanh_phan: "Văn bản cho phép/giấy phép của cơ quan có thẩm quyền đối với hoạt động nhập khẩu, xuất khẩu, tạm nhập, tái xuất chất ma túy và tiền chất hợp pháp."
+      - id_dieu: vb:28-2026-nd-cp:d:2
+        so_hieu: 28/2026/NĐ-CP
+        dieu: '2'
+        tom_tat_thanh_phan: "Hồ sơ đề nghị nhập khẩu mẫu chất ma túy, tiền chất phục vụ mục đích quốc phòng, an ninh, giám định kỹ thuật hình sự, huấn luyện nghiệp vụ thuộc thẩm quyền quản lý của Bộ Công an."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: null
+      don_vi: THEO_LOAI_HO_SO
+      mo_ta: "Theo quy định kiểm soát hoạt động hợp pháp liên quan đến ma túy của Chính phủ và Bộ Công an dẫn chiếu tại Điều 17, Điều 18 Luật Phòng, chống ma túy 73/2021/QH14."
+      id_dieu: vb:73-2021-qh14:d:17
+      so_hieu: 73/2021/QH14
+      dieu: '17'
+    truong_hop_mien_giam:
+      - loai_mien: PHAN_DINH_THAM_QUYEN_Y_TE_CONG_NGHIEP_THU_Y
+        dieu_kien: "Tiền chất dùng trong công nghiệp thực hiện giấy phép tại Bộ Công Thương; thuốc gây nghiện, hướng thần, tiền chất dùng làm thuốc cho người tại Bộ Y tế; dùng trong thú y tại Bộ Nông nghiệp và Môi trường theo Điều 2 Nghị định 28/2026/NĐ-CP."
+        id_dieu: vb:28-2026-nd-cp:d:2
+        so_hieu: 28/2026/NĐ-CP
+        dieu: '2'
+    danh_muc_ap_dung:
+      - danh-muc/28-2026-nd-cp.csv
+    so_hieu_danh_muc:
+      - 28/2026/NĐ-CP
+    ma_chuong_hs_goi_y: ['28', '29', '30']
