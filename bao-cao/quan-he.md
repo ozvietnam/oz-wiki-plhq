@@ -784,6 +784,8 @@ flowchart LR
   n_3830_Q__BKHCN["3830/QĐ-BKHCN<br/>còn hiệu lực"]
   n_367_Q__BKHCN["367/QĐ-BKHCN<br/>hết hiệu lực một phần"]
   n_2711_Q__BKHCN["2711/QĐ-BKHCN<br/>hết hiệu lực một phần"]
+  n_41_2022_TT_BCT["41/2022/TT-BCT<br/>còn hiệu lực"]
+  n_11_2020_TT_BCT["11/2020/TT-BCT<br/>còn hiệu lực"]
   n_43_2026_NQ_CP["43/2026/NQ-CP<br/>còn hiệu lực"]
   n_19_2026_QH16["19/2026/QH16<br/>còn hiệu lực"]
   n_66_2025_QH15["66/2025/QH15<br/>còn hiệu lực"]
@@ -836,6 +838,7 @@ flowchart LR
   n_346_2025_N__CP -->|thay thế toàn bộ từ 2026-01-01| n_53_2020_N__CP
   n_3830_Q__BKHCN -->|sửa đổi Hủy bỏ sản phẩm có mã HS 9405.11.99 tại Quyết định số 367/QĐ-BKHCN ngày 12-03-2024 từ 2025-11-21| n_367_Q__BKHCN
   n_3830_Q__BKHCN -->|sửa đổi Bãi bỏ mã HS 9405.11.99 tại mục 10.4 (bóng đèn có đi-ốt phát sáng LED thông dụng cố định) trong Phụ lục Danh mục sản phẩm, hàng hóa nhóm 2 từ 2025-11-21| n_2711_Q__BKHCN
+  n_41_2022_TT_BCT -->|sửa đổi Phụ lục II tại điểm b khoản 1 Điều 4 (sửa đổi cụm từ tại cột thứ 3 của Nhóm HS 5309 đến 5311) từ 2023-02-20| n_11_2020_TT_BCT
   n_43_2026_NQ_CP -->|sửa đổi Kéo dài thời hạn áp dụng Điều 1 (thuế bảo vệ môi trường) và Điều 2 (thuế giá trị gia tăng) đối với xăng, dầu và nhiên liệu bay đến hết ngày 31/12/2026 từ 2026-10-01| n_19_2026_QH16
   n_56_2024_QH15 -->|sửa đổi từ 2025-01-01| n_38_2019_QH14
   n_66_2025_QH15 -->|thay thế Điều 8 (sửa đổi, bổ sung một số điều của Luật Thuế tiêu thụ đặc biệt) từ 2026-01-01| n_03_2022_QH15
@@ -897,6 +900,8 @@ flowchart LR
   n_12_2018_TT_BCT["12/2018/TT-BCT<br/>hết hiệu lực một phần"]
   n_11_2015_TT_BCT["11/2015/TT-BCT<br/>còn hiệu lực"]
   n_01_2026_TT_BCT["01/2026/TT-BCT<br/>còn hiệu lực"]
+  n_32_2022_TT_BCT["32/2022/TT-BCT<br/>còn hiệu lực"]
+  n_05_2022_TT_BCT["05/2022/TT-BCT<br/>còn hiệu lực"]
   n_38_2018_TT_BTC["38/2018/TT-BTC<br/>hết hiệu lực"]
   n_62_2019_TT_BTC["62/2019/TT-BTC<br/>hết hiệu lực"]
   n_48_2026_VBHN_BCT["48/2026/VBHN-BCT<br/>còn hiệu lực"]
@@ -908,6 +913,7 @@ flowchart LR
   n_26_2026_TT_BCT -->|sửa đổi từ 2026-05-29| n_12_2018_TT_BCT
   n_26_2026_TT_BCT -->|sửa đổi từ 2026-05-29| n_11_2015_TT_BCT
   n_26_2026_TT_BCT -->|sửa đổi từ 2026-05-29| n_01_2026_TT_BCT
+  n_32_2022_TT_BCT -->|sửa đổi Điều 4 (thay thế Phụ lục I Quy tắc cụ thể mặt hàng sang HS 2022 và Phụ lục III Mẫu C/O RCEP) từ 2023-01-01| n_05_2022_TT_BCT
   n_33_2023_TT_BTC -->|thay thế từ 2023-07-15| n_38_2018_TT_BTC
   n_33_2023_TT_BTC -->|thay thế từ 2023-07-15| n_62_2019_TT_BTC
   n_48_2026_VBHN_BCT -->|hợp nhất| n_40_2025_TT_BCT

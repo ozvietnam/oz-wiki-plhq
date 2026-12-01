@@ -3,7 +3,7 @@
   "luoc_do_phien_ban": "1.7.0",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
-  "tong": 3308,
+  "tong": 3313,
   "van_ban": [
     {
       "id": "vb:01-2009-tt-bkhcn",
@@ -4075,6 +4075,75 @@
             "pham_vi": "toàn bộ",
             "tu_ngay": "2021-08-15",
             "can_cu": "Điều 6 khoản 1 Thông tư 04/2021/TT-BXD"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vb:05-2022-tt-bct",
+      "so_hieu": "05/2022/TT-BCT",
+      "loai": "THONG_TU",
+      "ten": "Quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Đối tác Kinh tế toàn diện khu vực",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2022-02-18",
+      "hieu_luc_tu": "2022-04-04",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "xuat-xu-fta/quy-tac-xuat-xu",
+        "xuat-xu-fta/hiep-dinh",
+        "thue/bieu-thue-xnk"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "31/2018/NĐ-CP"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=205405",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/03/05-bct.pdf",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://moit.gov.vn/tin-tuc/thong-bao/quy-dinh-ve-quy-tac-xuat-xu-hang-hoa-trong-hiep-dinh-rcep.html",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://moit.gov.vn/upload/2005517/fck/files/Thong_tu_quy_dinh_QTXX_trong_Hiep_dinh_RCEP_f7227.rar",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu vanban.chinhphu.vn (docid=205405) và gói văn bản gốc trên moit.gov.vn (Bộ trưởng Nguyễn Hồng Diên ký ngày 18-02-2022, đã OCR 20 trang phần lời gồm 4 Chương, 32 Điều): hiệu lực từ 04-04-2022 (khoản 3 Điều 32 chấp nhận chứng từ chứng nhận xuất xứ RCEP phát hành kể từ ngày 01-01-2022). Được sửa đổi Phụ lục I (PSR sang HS 2022) và Phụ lục III (mẫu C/O RCEP) bởi Thông tư 32/2022/TT-BCT từ 01-01-2023; đang CON_HIEU_LUC.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Thông tư gốc quy định Quy tắc xuất xứ hàng hóa trong Hiệp định RCEP (4 Chương, 32 Điều); Phụ lục I (PSR) và Phụ lục III được thay thế bởi Thông tư 32/2022/TT-BCT.",
+      "tu_khoa": [
+        "rcep",
+        "xuat-xu"
+      ],
+      "toan_van": [
+        "raw/download/moit.gov.vn/05-2022-tt-bct.pdf",
+        "raw/download/moit.gov.vn/05-2022-tt-bct-body.txt"
+      ],
+      "slug": "05-2022-tt-bct",
+      "van": "96ee110dbc4cb01294c8bf207edf6a4b006471113a045036dfbb6be5e2aa220a",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "32/2022/TT-BCT",
+            "quan_he": "sua_doi",
+            "so_hieu": "05/2022/TT-BCT",
+            "pham_vi": "Điều 4 (thay thế Phụ lục I Quy tắc cụ thể mặt hàng sang HS 2022 và Phụ lục III Mẫu C/O RCEP)",
+            "tu_ngay": "2023-01-01",
+            "can_cu": "Điều 1"
           }
         ]
       }
@@ -14344,6 +14413,78 @@
       }
     },
     {
+      "id": "vb:11-2020-tt-bct",
+      "so_hieu": "11/2020/TT-BCT",
+      "loai": "THONG_TU",
+      "ten": "Quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Thương mại tự do giữa Việt Nam và Liên minh châu Âu",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2020-06-15",
+      "hieu_luc_tu": "2020-08-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "xuat-xu-fta/quy-tac-xuat-xu",
+        "xuat-xu-fta/hiep-dinh",
+        "thue/bieu-thue-xnk"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "31/2018/NĐ-CP"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=200377",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/07/11-bct.signed.pdf",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/-thong-tu-quy-dinh-quy-tac-xuat-xu-trong-hiep-dinh-evfta-co-.html",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://moit.gov.vn/upload/2005517/20210623/_VB_1592982852227_VB_Thong%20tu%2011%20BCT.rar",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu vanban.chinhphu.vn (docid=200377, Bộ trưởng Trần Tuấn Anh ký ngày 15-06-2020, hiệu lực từ 01-08-2020) và toàn văn PDF có lớp chữ từ gói văn bản gốc trên moit.gov.vn kèm Phụ lục II Quy tắc cụ thể mặt hàng (PSR): quy định Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA, C/O mẫu EUR.1 và cơ chế tự chứng nhận xuất xứ theo mã số REX. Được sửa đổi một số cụm từ tại Phụ lục II bởi Thông tư 41/2022/TT-BCT từ 20-02-2023; đang CON_HIEU_LUC.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Thông tư gốc quy định Quy tắc xuất xứ hàng hóa và Phụ lục II (PSR) trong Hiệp định EVFTA (được sửa đổi một phần Phụ lục II bởi Thông tư 41/2022/TT-BCT).",
+      "tu_khoa": [
+        "evfta",
+        "eur-1",
+        "rex",
+        "xuat-xu"
+      ],
+      "toan_van": [
+        "raw/download/moit.gov.vn/11-2020-tt-bct.pdf",
+        "raw/ocr/11-2020-tt-bct.ocr.txt",
+        "raw/download/moit.gov.vn/11-2020-tt-bct-phu-luc-2.pdf"
+      ],
+      "slug": "11-2020-tt-bct",
+      "van": "10bdf728ed630b648f0b8ebb07df95c49de89a70cdfb1b550b1c3c0ddb7e6aa2",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "41/2022/TT-BCT",
+            "quan_he": "sua_doi",
+            "so_hieu": "11/2020/TT-BCT",
+            "pham_vi": "Phụ lục II tại điểm b khoản 1 Điều 4 (sửa đổi cụm từ tại cột thứ 3 của Nhóm HS 5309 đến 5311)",
+            "tu_ngay": "2023-02-20",
+            "can_cu": "Điều 1"
+          }
+        ]
+      }
+    },
+    {
       "id": "vb:11-2021-qd-ttg",
       "so_hieu": "11/2021/QĐ-TTg",
       "loai": "QUYET_DINH",
@@ -14530,6 +14671,61 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:11-2024-tt-bct",
+      "so_hieu": "11/2024/TT-BCT",
+      "loai": "THONG_TU",
+      "ten": "Quy định Quy tắc xuất xứ hàng hóa trong Hiệp định thương mại tự do giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Nhà nước I-xra-en",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2024-08-01",
+      "hieu_luc_tu": "2024-11-17",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "xuat-xu-fta/quy-tac-xuat-xu",
+        "xuat-xu-fta/hiep-dinh"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "31/2018/NĐ-CP"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/thong-tu-ve-viec-uy-dinh-quy-tac-xuat-xu-hang-hoa-trong-hiep-dinh-thuong-mai-tu-do-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-c.html",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://moit.gov.vn/upload/2005517/20250519/Thong_tu_Quy_tac_xuat_xu_hang_hoa_trong_Hiep_dinh_Viet_Nam_-_I-xra-en_b313d.pdf",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://moit.gov.vn/upload/2005517/20250519/Phu_luc_I_-_Quy_tac_cu_the_mat_hang_0be63.pdf",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF chính thức trên cổng Bộ Công Thương moit.gov.vn (20 trang có lớp chữ và dấu đỏ trang 20, Thứ trưởng Nguyễn Sinh Nhật Tân ký ngày 01-08-2024, SHA-256 d2242c76acb88778d5f2243b84178b56a9d9300b687fcd48613b6125321b3089) kèm Phụ lục I PSR: gồm 4 Chương, 35 Điều và 6 Phụ lục (Phụ lục I PSR, Phụ lục II Mẫu C/O mẫu VIFTA, Phụ lục III Tờ khai bổ sung, Phụ lục IV Hướng dẫn kê khai, Phụ lục V Mẫu khai báo của nhà xuất khẩu đủ điều kiện, Phụ lục VI Mẫu khai báo của nhà xuất khẩu bất kỳ cho lô hàng trị giá không quá 1.000 USD). Điều 35 quy định có hiệu lực thi hành kể từ ngày 17 tháng 11 năm 2024; đang CON_HIEU_LUC.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Quy tắc xuất xứ hàng hóa trong Hiệp định VIFTA (Việt Nam – Israel), mẫu C/O VIFTA / C/O mẫu VI và cơ chế tự chứng nhận xuất xứ.",
+      "tu_khoa": [
+        "vifta",
+        "israel",
+        "xuat-xu"
+      ],
+      "toan_van": [
+        "raw/download/moit.gov.vn/11-2024-tt-bct.pdf",
+        "raw/ocr/11-2024-tt-bct.ocr.txt",
+        "raw/download/moit.gov.vn/11-2024-tt-bct-phu-luc-1.pdf"
+      ],
+      "slug": "11-2024-tt-bct",
+      "van": "0c379d9322cdade7ac6f49e918dc91c8b6307da3c4fe877c8ddd2b102b2002a7",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:11-2024-tt-btttt",
@@ -28396,6 +28592,59 @@
       ],
       "slug": "131-2022-nd-cp",
       "van": "53d0373bf2fcccc98aa3e5ca55046bae1c8d6dfc81c5c1059df6b063fb9b3553",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:131-2024-nd-cp",
+      "so_hieu": "131/2024/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Biểu thuế nhập khẩu ưu đãi đặc biệt của Việt Nam để thực hiện Hiệp định thương mại tự do giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Nhà nước I-xra-en giai đoạn 2024 - 2027",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2024-10-15",
+      "hieu_luc_tu": "2024-10-15",
+      "het_hieu_luc_tu": "2027-12-31",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "thue/bieu-thue",
+        "xuat-xu-fta/hiep-dinh"
+      ],
+      "nguon": [
+        {
+          "url": "https://chinhphu.vn/?pageid=27160&docid=211432",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-131-2024-nd-cp-42990.htm",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/10/42990/52327-1-20241197-1198131-2024-nd-cp.pdf",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/10/131-ttg.signed.pdf",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF Công báo số 1197+1198 ngày 01-11-2024 có lớp chữ (raw/download/congbaocdn.chinhphu.vn/131-2024-nd-cp.pdf, SHA-256 be32f9370c71730f6dd7b1190dfd25bba59a3f8b4176723627b15bb39ebb97c5, Phó Thủ tướng Hồ Đức Phớc ký ngày 15-10-2024) và cổng Chính phủ (docid=211432): gồm 7 Điều và Phụ lục Biểu thuế nhập khẩu ưu đãi đặc biệt VIFTA giai đoạn 2024–2027. Điều 6 quy định có hiệu lực thi hành từ ngày 15 tháng 10 năm 2024 đến hết ngày 31 tháng 12 năm 2027; đang CON_HIEU_LUC.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Biểu thuế nhập khẩu ưu đãi đặc biệt thực hiện Hiệp định VIFTA (Việt Nam – Israel) giai đoạn 2024–2027.",
+      "tu_khoa": [
+        "vifta",
+        "israel",
+        "bieu-thue-fta"
+      ],
+      "toan_van": [
+        "raw/download/congbaocdn.chinhphu.vn/131-2024-nd-cp.pdf"
+      ],
+      "slug": "131-2024-nd-cp",
+      "van": "38c003e72aeee6d8d7b6199744c5f13dfab38947d99fc821117f039ec42ec49b",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -86156,6 +86405,26 @@
       "quan_he_nguoc": {
         "duoc_huong_dan_boi": [
           {
+            "tu": "05/2022/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "31/2018/NĐ-CP"
+          },
+          {
+            "tu": "11/2020/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "31/2018/NĐ-CP"
+          },
+          {
+            "tu": "11/2024/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "31/2018/NĐ-CP"
+          },
+          {
+            "tu": "32/2022/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "31/2018/NĐ-CP"
+          },
+          {
             "tu": "467/QĐ-CHQ",
             "quan_he": "huong_dan",
             "so_hieu": "31/2018/NĐ-CP"
@@ -90005,6 +90274,78 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:32-2022-tt-bct",
+      "so_hieu": "32/2022/TT-BCT",
+      "loai": "THONG_TU",
+      "ten": "Sửa đổi Thông tư số 05/2022/TT-BCT ngày 18 tháng 02 năm 2022 của Bộ trưởng Bộ Công Thương quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Đối tác Kinh tế toàn diện khu vực",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2022-11-18",
+      "hieu_luc_tu": "2023-01-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "xuat-xu-fta/quy-tac-xuat-xu",
+        "xuat-xu-fta/hiep-dinh",
+        "thue/bieu-thue-xnk"
+      ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "05/2022/TT-BCT",
+            "pham_vi": "Điều 4 (thay thế Phụ lục I Quy tắc cụ thể mặt hàng sang HS 2022 và Phụ lục III Mẫu C/O RCEP)",
+            "tu_ngay": "2023-01-01",
+            "can_cu": "Điều 1"
+          }
+        ],
+        "huong_dan": [
+          "31/2018/NĐ-CP"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=206947",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/12/32-bct.pdf",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/12/32-bct-kem-1.pdf",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://moit.gov.vn/tin-tuc/thong-bao/ban-hanh-thong-tu-so-32-2022-tt-bct-sua-doi-thong-tu-so-05-2022-tt-bct-quy-dinh-quy-tac-xuat-xu-hang-hoa-trong-hiep-dinh.html",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://moit.gov.vn/upload/2005517/fck/files/Thong_tu_32_2022_TT-BCT_quy_dinh_QTXX_trong_RCEP_58945.rar",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu vanban.chinhphu.vn (docid=206947) và gói toàn văn trên moit.gov.vn (Thứ trưởng Trần Quốc Khánh ký ngày 18-11-2022, kèm Phụ lục I PSR HS 2022 có lớp chữ đầy đủ): Điều 1 thay thế Phụ lục I (PSR HS 2022) và Phụ lục III (Mẫu C/O RCEP) của Thông tư 05/2022/TT-BCT; Điều 2 quy định có hiệu lực thi hành từ ngày 01-01-2023; đang CON_HIEU_LUC.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Cập nhật Danh mục Quy tắc cụ thể mặt hàng (PSR) của Hiệp định RCEP theo phiên bản HS 2022 từ 01-01-2023.",
+      "tu_khoa": [
+        "rcep",
+        "psr",
+        "hs-2022"
+      ],
+      "toan_van": [
+        "raw/download/moit.gov.vn/32-2022-tt-bct.pdf",
+        "raw/download/moit.gov.vn/32-2022-tt-bct-body.txt",
+        "raw/download/moit.gov.vn/32-2022-tt-bct-phu-luc-1.pdf"
+      ],
+      "slug": "32-2022-tt-bct",
+      "van": "55121a007cef191b7a834f5fd5ddeca639dd48e98fcd71d6900469a83bee8e8b",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:32-2023-nd-cp",
@@ -111351,6 +111692,16 @@
         "xuat-xu-fta/hiep-dinh/vcfeta",
         "thue/bieu-thue-xnk"
       ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "11/2020/TT-BCT",
+            "pham_vi": "Phụ lục II tại điểm b khoản 1 Điều 4 (sửa đổi cụm từ tại cột thứ 3 của Nhóm HS 5309 đến 5311)",
+            "tu_ngay": "2023-02-20",
+            "can_cu": "Điều 1"
+          }
+        ]
+      },
       "xac_minh": {
         "muc": "NGUON_A",
         "pham_vi": "thẻ vanban.chinhphu.vn (docid=207201) và toàn văn PDF ký số (raw/download/datafiles.chinhphu.vn/41-2022-tt-bct.pdf, 2 Điều, người ký Thứ trưởng Trần Quốc Khánh): Thông tư 41/2022/TT-BCT sửa đổi, bổ sung một số điều của Thông tư 11/2020/TT-BCT quy định Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA, ban hành ngày 30-12-2022, có hiệu lực thi hành kể từ ngày 20-02-2023 theo khoản 1 Điều 2 (khoản 2 Điều 2 bãi bỏ Quyết định 1949/QĐ-BCT ngày 24-07-2020); đối chiếu đang còn hiệu lực (không có văn bản thay thế hoặc bãi bỏ trong sổ)",
@@ -111386,7 +111737,7 @@
         "raw/ocr/41-2022-tt-bct.ocr.txt"
       ],
       "slug": "41-2022-tt-bct",
-      "van": "50a10ce07ad9c6ca2a01a25cf41fe6491317d5af33d0960036c5aa001ab5cc07",
+      "van": "2380ec68b53ce17d355c291e64ef3c26d95deaefecfc1eb8fc44f201db263163",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
