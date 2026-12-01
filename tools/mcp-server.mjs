@@ -9,6 +9,7 @@ import { pathToFileURL } from 'node:url';
 import { LUOC_DO_PHIEN_BAN, napSo } from './lib/registry.mjs';
 import { chuanHoaTaiNgay } from './lib/hieu-luc-theo-ngay.mjs';
 import { dungPhongVeThuongMai, locPvtmTheoHsVaNgay } from './lib/phong-ve-thuong-mai.mjs';
+import { dungThuTucChuyenNganh, locThuTucTheoSoHieuVaNgay } from './lib/thu-tuc-chuyen-nganh.mjs';
 import {
   GHI_NGUON_CC_BY,
   MIEN_TRU_PHAP_LY,
@@ -238,7 +239,7 @@ export function TAO_DANH_SACH_CONG_CU() {
     {
       name: 'plhq_chinh_sach_theo_hs',
       description:
-        'Tra cứu văn bản quản lý chuyên ngành, kiểm tra chất lượng, giấy phép, cấm XNK và cảnh báo Phòng vệ thương mại (pvtm@1) cho mã HS 4/6/8 số ĐÃ BIẾT. Không thực hiện phân loại mã HS hay tính thuế suất (thuộc hs-code-api).',
+        'Tra cứu văn bản quản lý chuyên ngành, kiểm tra chất lượng, giấy phép, cấm XNK, đồ thị thủ tục chuyên ngành (thu-tuc@1) và cảnh báo Phòng vệ thương mại (pvtm@1) cho mã HS 4/6/8 số ĐÃ BIẾT. Không thực hiện phân loại mã HS hay tính thuế suất (thuộc hs-code-api).',
       inputSchema: {
         type: 'object',
         properties: {
@@ -633,6 +634,23 @@ function dinhDangChinhSachHs(res) {
       if (qdStr) lines.push(`  Quyết định: ${qdStr}`);
     }
   }
+  if (Array.isArray(res?.thu_tuc_chuyen_nganh) && res.thu_tuc_chuyen_nganh.length > 0) {
+    lines.push('', `### Thủ tục quản lý chuyên ngành (\`thu-tuc@1\` — ${res.thu_tuc_chuyen_nganh.length} thủ tục)`);
+    for (const tt of res.thu_tuc_chuyen_nganh) {
+      const nswStr = tt.cong_nsw?.co_tren_nsw
+        ? `Có trên NSW${tt.cong_nsw.ma_tthc ? ` (Mã TTHC: ${tt.cong_nsw.ma_tthc})` : ''}`
+        : 'Nộp tại cổng DVC Bộ / trực tiếp';
+      const sla = tt.thoi_han_giai_quyet;
+      const slaStr = sla?.mo_ta || (sla?.so_ngay_lam_viec != null ? `${sla.so_ngay_lam_viec} (${sla.don_vi || ''})` : 'Xem văn bản gốc');
+      const shKhop = Array.isArray(tt.so_hieu_khop) && tt.so_hieu_khop.length ? tt.so_hieu_khop.join(', ') : '';
+      lines.push(
+        `- **[${tt.ma_thu_tuc}]** (\`${tt.id}\` | Bộ: **${tt.bo_quan_ly}** | Nghĩa vụ: ${tt.loai_nghia_vu} | Thời điểm: ${tt.thoi_diem_kiem_tra}) — ${tt.ten_thu_tuc}`,
+      );
+      lines.push(
+        `  Cơ quan: ${tt.co_quan_thuc_hien} | Cổng NSW: ${nswStr} | SLA: ${slaStr}${shKhop ? ` | Khớp VB: ${shKhop}` : ''}`,
+      );
+    }
+  }
   if (Array.isArray(res?.dieu_khoan_lien_quan) && res.dieu_khoan_lien_quan.length > 0) {
     lines.push('### Điều khoản liên quan (NGUYEN_VAN_NGUON_A)');
     for (const dk of res.dieu_khoan_lien_quan) {
@@ -721,6 +739,7 @@ function taoThongTinLuocDo(store) {
       manifest: 'dist/manifest.json',
       nhom_chinh_sach_thuan_du_lieu: true,
       can_kiem_cas: true,
+      thu_tuc_chuyen_nganh: 'thu-tuc@1',
       giao_thuc_he_sinh_thai: 'hs-code-api (ho-so-ma@1) <-> oz-wiki-plhq (1.7.0) <-> ozplugin',
       tai_nguyen_quy_trinh: 'plhq://huong-dan/quy-trinh-agent',
     },
@@ -732,6 +751,7 @@ function taoThongTinLuocDo(store) {
 export function taoMayChuMcp({ store: initialStore, distDir, root } = {}) {
   let storePromise = initialStore ? Promise.resolve(initialStore) : null;
   let pvtmCache = undefined;
+  let thuTucCache = undefined;
   const layKho = () => {
     if (!storePromise) {
       const opts = {};
@@ -763,6 +783,29 @@ export function taoMayChuMcp({ store: initialStore, distDir, root } = {}) {
     }
     pvtmCache = { vu_viec: [] };
     return pvtmCache;
+  };
+  const layThuTuc = (store) => {
+    if (thuTucCache !== undefined) return thuTucCache;
+    if (store?.thuTuc && typeof store.thuTuc === 'object') {
+      thuTucCache = store.thuTuc;
+      return thuTucCache;
+    }
+    const dDir = store?.dist_dir || distDir || null;
+    if (dDir && existsSync(join(dDir, 'thu-tuc.json'))) {
+      try {
+        thuTucCache = JSON.parse(readFileSync(join(dDir, 'thu-tuc.json'), 'utf8'));
+        return thuTucCache;
+      } catch { /* fallback sang in-memory nếu có */ }
+    }
+    const rDir = store?.root || root || null;
+    if (rDir && existsSync(join(rDir, 'registry', 'thu-tuc-chuyen-nganh.yaml'))) {
+      try {
+        thuTucCache = dungThuTucChuyenNganh(napSo(rDir), rDir);
+        return thuTucCache;
+      } catch { /* bỏ qua nếu kho giả lập thiếu phụ thuộc */ }
+    }
+    thuTucCache = { thu_tuc: [] };
+    return thuTucCache;
   };
 
   async function goiCongCu(name, args) {
@@ -864,6 +907,24 @@ export function taoMayChuMcp({ store: initialStore, distDir, root } = {}) {
         const res = traChinhSachTheoMaHs(store, args.ma_hs.trim(), opts);
         if (res && !res.loi) {
           res.phong_ve_thuong_mai = locPvtmTheoHsVaNgay(layPvtm(store), res.ma_hs, tn.giaTri);
+          const canDuyetDayDu = typeof res.tong_truoc_gioi_han === 'number' && res.tong_truoc_gioi_han > (res.ket_qua?.length || 0);
+          const dangApDung = canDuyetDayDu
+            ? (traChinhSachTheoMaHs(store, args.ma_hs.trim(), {
+                ...(tn.giaTri ? { tai_ngay: tn.giaTri } : {}),
+                limit: 1000,
+              })?.nhom_theo_trang_thai?.dang_ap_dung || [])
+            : (Array.isArray(res.nhom_theo_trang_thai?.dang_ap_dung)
+                ? res.nhom_theo_trang_thai.dang_ap_dung
+                : (Array.isArray(res.ket_qua)
+                    ? res.ket_qua.filter(
+                        (x) => x.loai_tac_dong !== 'CAT_GIAM_KIEM_TRA'
+                          && (x.tinh_trang === 'CON_HIEU_LUC' || x.tinh_trang === 'HET_HIEU_LUC_MOT_PHAN'),
+                      )
+                    : []));
+          res.thu_tuc_chuyen_nganh = locThuTucTheoSoHieuVaNgay(layThuTuc(store), dangApDung, {
+            taiNgay: tn.giaTri,
+            maHs: res.ma_hs,
+          });
         }
         return taoPhanHoiCongCu(dinhDangChinhSachHs(res), res, Boolean(res?.loi));
       }

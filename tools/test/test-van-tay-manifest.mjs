@@ -73,6 +73,7 @@ try {
     'chinh-sach-mo-ta.json',
     'xuat-xu-fta.json',
     'pvtm.json',
+    'thu-tuc.json',
   ];
 
   let shaMatchAll = true;
@@ -86,20 +87,21 @@ try {
     }
   }
 
-  t('manifest.json: chuan_lop_du_lieu = lop-kho@1, đủ 10 tệp khớp SHA-256 + bytes thật trên đĩa',
+  t('manifest.json: chuan_lop_du_lieu = lop-kho@1, đủ 11 tệp khớp SHA-256 + bytes thật trên đĩa',
     manifest.luoc_do_phien_ban === LUOC_DO_PHIEN_BAN
     && manifest.chuan_lop_du_lieu === 'lop-kho@1'
-    && manifest.tong_tep === 10
-    && Object.keys(manifest.tep || {}).length === 10
+    && manifest.tong_tep === 11
+    && Object.keys(manifest.tep || {}).length === 11
     && shaMatchAll
     && manifest.tep['hs-index-theo-ma.json']?.truong_lan?.tien_le_tb_tchq === 'TIEN_LE'
     && manifest.tep['dieu-khoan.json']?.truong_lan?.tom_tat_nhap === 'BO_TRO'
     && manifest.tep['xuat-xu-fta.json']?.lop_du_lieu === 'LUAT'
-    && manifest.tep['pvtm.json']?.lop_du_lieu === 'LUAT');
+    && manifest.tep['pvtm.json']?.lop_du_lieu === 'LUAT'
+    && manifest.tep['thu-tuc.json']?.lop_du_lieu === 'LUAT');
 
   const fta = JSON.parse(readFileSync(join(distDir, 'xuat-xu-fta.json'), 'utf8'));
-  t('xuat-xu-fta.json: chuan_fta = fta-psr@1, lop_du_lieu = LUAT, id fta:<ma> + van SHA-256',
-    fta.chuan_fta === 'fta-psr@1'
+  t('xuat-xu-fta.json: chuan_fta = fta-psr@1|2, lop_du_lieu = LUAT, id fta:<ma> + van SHA-256',
+    ['fta-psr@1', 'fta-psr@2'].includes(fta.chuan_fta)
     && fta.lop_du_lieu === 'LUAT'
     && fta.tong > 0
     && fta.hiep_dinh.length === fta.tong
@@ -112,6 +114,14 @@ try {
     && pvtm.tong_vu_viec > 0
     && pvtm.vu_viec.length === pvtm.tong_vu_viec
     && pvtm.vu_viec.every((v) => v.id === `pvtm:${v.ma_vu_viec.toLowerCase()}` && HEX64.test(v.van)));
+
+  const thuTuc = JSON.parse(readFileSync(join(distDir, 'thu-tuc.json'), 'utf8'));
+  t('thu-tuc.json: chuan_thu_tuc = thu-tuc@1, lop_du_lieu = LUAT, id tt:<ma> + van SHA-256',
+    thuTuc.chuan_thu_tuc === 'thu-tuc@1'
+    && thuTuc.lop_du_lieu === 'LUAT'
+    && thuTuc.tong_thu_tuc > 0
+    && thuTuc.thu_tuc.length === thuTuc.tong_thu_tuc
+    && thuTuc.thu_tuc.every((tt) => tt.id === `tt:${tt.ma_thu_tuc.toLowerCase()}` && HEX64.test(tt.van)));
 
   const reg = JSON.parse(readFileSync(join(distDir, 'registry.json'), 'utf8'));
   t('registry.json: lop_du_lieu = LUAT, mỗi văn bản có id vb:<slug> + van SHA-256',

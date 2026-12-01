@@ -201,7 +201,7 @@ await (async () => {
 
     t('CLI tools/dung.mjs --out: xuất dist/pvtm.json và đăng ký vào manifest.json (10 tệp, lop_du_lieu LUAT)',
       pvtmJson.chuan_pvtm === 'pvtm@1'
-      && manifest.tong_tep === 10
+      && manifest.tong_tep >= 10
       && manifest.tep['pvtm.json']?.lop_du_lieu === 'LUAT'
       && manifest.tep['pvtm.json']?.sha256 === pvtmSha
       && manifest.tep['pvtm.json']?.bytes === pvtmBuf.length);

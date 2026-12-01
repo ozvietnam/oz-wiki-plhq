@@ -11,6 +11,7 @@ import { docChinhSachMoTa, kiemChinhSachMoTa } from './lib/chinh-sach-mo-ta.mjs'
 import { kiemTraSuaDoiDieu } from './lib/sua-doi-dieu.mjs';
 import { docXuatXuFta, kiemTraXuatXuFta } from './lib/xuat-xu-fta.mjs';
 import { docPhongVeThuongMai, kiemTraPhongVeThuongMai } from './lib/phong-ve-thuong-mai.mjs';
+import { docThuTucChuyenNganh, kiemTraThuTucChuyenNganh } from './lib/thu-tuc-chuyen-nganh.mjs';
 
 const NGAY = /^\d{4}-\d{2}-\d{2}$/;
 const TRUONG = new Set(['so_hieu', 'loai', 'ten', 'co_quan', 'ngay_ban_hanh', 'hieu_luc_tu', 'het_hieu_luc_tu',
@@ -29,6 +30,7 @@ export function kiemTra(so, opts = {}) {
   const checkSuaDoiDieu = opts.kiemSuaDoiDieu ?? (opts.root !== undefined);
   const checkFta = opts.kiemFta ?? opts.kiemXuatXuFta ?? (opts.root !== undefined);
   const checkPvtm = opts.kiemPvtm ?? opts.kiemPhongVeThuongMai ?? (opts.root !== undefined);
+  const checkThuTuc = opts.kiemThuTuc ?? opts.kiemThuTucChuyenNganh ?? (opts.root !== undefined);
   const loi = [];
   const canhBao = [];
   const L = (file, msg) => loi.push({ file, msg });
@@ -274,7 +276,7 @@ export function kiemTra(so, opts = {}) {
     if (existsSync(join(root, tepFta))) {
       try {
         const ftaDoc = docXuatXuFta(root);
-        for (const msg of kiemTraXuatXuFta(ftaDoc, so)) L(tepFta, msg);
+        for (const msg of kiemTraXuatXuFta(ftaDoc, so, root)) L(tepFta, msg);
       } catch (e) {
         L(tepFta, `không đọc được: ${e.message.split('\n')[0]}`);
       }
@@ -293,6 +295,18 @@ export function kiemTra(so, opts = {}) {
     }
   }
 
+  if (checkThuTuc) {
+    const tepThuTuc = 'registry/thu-tuc-chuyen-nganh.yaml';
+    if (existsSync(join(root, tepThuTuc))) {
+      try {
+        const thuTucDoc = docThuTucChuyenNganh(root);
+        for (const msg of kiemTraThuTucChuyenNganh(thuTucDoc, so, root)) L(tepThuTuc, msg);
+      } catch (e) {
+        L(tepThuTuc, `không đọc được: ${e.message.split('\n')[0]}`);
+      }
+    }
+  }
+
   // Chu trình thay thế (A thay B, B thay A)
   const { nguoc } = dungDoThi(so);
   for (const d of so.vanBan) {
@@ -306,7 +320,7 @@ export function kiemTra(so, opts = {}) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
-  const r = kiemTra(napSo(), { root: ROOT, kiemChinhSachMoTa: true, kiemAnhXaAhtn: true, kiemSuaDoiDieu: true, kiemFta: true, kiemPvtm: true });
+  const r = kiemTra(napSo(), { root: ROOT, kiemChinhSachMoTa: true, kiemAnhXaAhtn: true, kiemSuaDoiDieu: true, kiemFta: true, kiemPvtm: true, kiemThuTuc: true });
   if (process.argv.includes('--json')) console.log(JSON.stringify(r, null, 2));
   else {
     for (const w of r.canhBao) console.log(`CẢNH BÁO ${w.file}: ${w.msg}`);

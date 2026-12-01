@@ -12,6 +12,7 @@
 //   dist/chinh-sach-mo-ta.json — tầng 2 gợi ý chính sách theo mô tả (VUA_SUY_RA) + 25 viết tắt PLHQ
 //   dist/xuat-xu-fta.json     — sổ đăng ký pháp lý xuất xứ & FTA (fta-psr@1, LUAT)
 //   dist/pvtm.json            — sổ đăng ký lá chắn phòng vệ thương mại (pvtm@1, LUAT)
+//   dist/thu-tuc.json         — đồ thị thủ tục chuyên ngành, cổng NSW, SLA & miễn giảm (thu-tuc@1, LUAT)
 import { writeFileSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -22,6 +23,7 @@ import { dungDieuKhoan, dungCasIndex } from './lib/dieu-khoan-dist.mjs';
 import { dungChinhSachMoTa } from './lib/chinh-sach-mo-ta.mjs';
 import { dungXuatXuFta } from './lib/xuat-xu-fta.mjs';
 import { dungPhongVeThuongMai } from './lib/phong-ve-thuong-mai.mjs';
+import { dungThuTucChuyenNganh } from './lib/thu-tuc-chuyen-nganh.mjs';
 import { LOP_DU_LIEU, tinhVanTay, dungManifest } from './lib/van-tay.mjs';
 
 const BIEU_TUONG = {
@@ -194,6 +196,9 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const pvtm = dungPhongVeThuongMai(so, inRoot, today);
   writeFileSync(join(outRoot, 'dist', 'pvtm.json'), JSON.stringify(pvtm, null, 2) + '\n');
   console.log(`dist/pvtm.json (${pvtm.tong_vu_viec} vụ việc, chuẩn ${pvtm.chuan_pvtm})`);
+  const thuTuc = dungThuTucChuyenNganh(so, inRoot, today);
+  writeFileSync(join(outRoot, 'dist', 'thu-tuc.json'), JSON.stringify(thuTuc, null, 2) + '\n');
+  console.log(`dist/thu-tuc.json (${thuTuc.tong_thu_tuc} thủ tục, chuẩn ${thuTuc.chuan_thu_tuc})`);
   const manifest = dungManifest({
     distDir: join(outRoot, 'dist'),
     phienBan: today,
@@ -227,6 +232,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       { ten: 'chinh-sach-mo-ta.json', lop_du_lieu: LOP_DU_LIEU.BO_TRO },
       { ten: 'xuat-xu-fta.json', lop_du_lieu: LOP_DU_LIEU.LUAT },
       { ten: 'pvtm.json', lop_du_lieu: LOP_DU_LIEU.LUAT },
+      { ten: 'thu-tuc.json', lop_du_lieu: LOP_DU_LIEU.LUAT },
     ],
   });
   writeFileSync(join(outRoot, 'dist', 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');

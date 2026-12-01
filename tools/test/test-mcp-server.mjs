@@ -534,6 +534,28 @@ try {
       && csCanhBao.result.content[0].text.includes('28389000'),
   );
 
+  const csMyPham = await server.xuLyYeuCau({
+    jsonrpc: '2.0',
+    id: 2215,
+    method: 'tools/call',
+    params: { name: 'plhq_chinh_sach_theo_hs', arguments: { ma_hs: '33049990' } },
+  });
+  const csMyPhamSc = csMyPham?.result?.structuredContent;
+  t(
+    'tools/call plhq_chinh_sach_theo_hs ("33049990"): đính kèm thu_tuc_chuyen_nganh (thu-tuc@1) có van SHA-256 + ho_so_bat_buoc',
+    !csMyPham?.result?.isError
+      && Array.isArray(csMyPhamSc?.thu_tuc_chuyen_nganh)
+      && csMyPhamSc.thu_tuc_chuyen_nganh.length >= 1
+      && csMyPhamSc.thu_tuc_chuyen_nganh.some(
+        (tt) => tt.ma_thu_tuc === 'BYT-CONG-BO-MY-PHAM'
+          && tt.id === 'tt:byt-cong-bo-my-pham'
+          && /^[0-9a-f]{64}$/.test(tt.van)
+          && Array.isArray(tt.ho_so_bat_buoc) && tt.ho_so_bat_buoc.length >= 1,
+      )
+      && csMyPham.result.content[0].text.includes('thu-tuc@1')
+      && csMyPham.result.content[0].text.includes('BYT-CONG-BO-MY-PHAM'),
+  );
+
   const csEmpty = await server.xuLyYeuCau({
     jsonrpc: '2.0',
     id: 222,
