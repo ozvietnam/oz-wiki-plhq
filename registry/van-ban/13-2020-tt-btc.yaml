@@ -1,0 +1,39 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 13/2020/TT-BTC
+loai: THONG_TU
+ten: Sửa đổi, bổ sung một số điều của Thông tư số 13/2015/TT-BTC ngày 30 tháng 01 năm 2015 quy định về kiểm tra, giám sát, tạm dừng làm thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu có yêu cầu bảo vệ quyền sở hữu trí tuệ; kiểm soát hàng giả và hàng hóa xâm phạm quyền sở hữu trí tuệ
+co_quan: BTC
+ngay_ban_hanh: '2020-03-06'
+hieu_luc_tu: '2020-04-20'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - hai-quan/kiem-tra-giam-sat
+quan_he:
+  sua_doi:
+    - so_hieu: 13/2015/TT-BTC
+      tu_ngay: '2020-04-20'
+      can_cu: Điều 1 Thông tư 13/2020/TT-BTC
+nguon:
+  - url: https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2020-tt-btc-30929.htm
+    truy_cap: '2026-12-01'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2020/3/30929/30379-1-2020315-31613-2020-tt-btc.pdf
+    truy_cap: '2026-12-01'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=199537
+    truy_cap: '2026-12-01'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đọc toàn văn PDF Công báo số 315+316 (30379-1-2020315-31613-2020-tt-btc.pdf) và đối chiếu vanban.chinhphu.vn (docid=199537): ban hành ngày 06-03-2020; Điều 2 khoản 1 quy định có hiệu lực thi hành từ ngày 20-04-2020, sửa đổi bổ sung một số điều của Thông tư 13/2015/TT-BTC. Đang còn hiệu lực (một số điều được sửa đổi tiếp bởi Thông tư 06/2026/TT-BTC).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-01'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Sửa đổi, bổ sung một số điều của Thông tư số 13/2015/TT-BTC ngày 30 tháng 01 năm 2015 1. Sửa đổi, bổ sung một số khoản của Điều 3 a) Khoản 1 được sửa đổi, bổ sung như sau: “1.'
+      trang_pdf: 2
+      sha256_pdf: ec804a3b2489743562ddb38aa24252496f3f1a2baa729070343e3c578f54e12f
+    - dieu: 2
+      noi_dung: Điều 2. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành từ ngày 20 tháng 4 năm 2020. 2. Cơ quan hải quan có thẩm quyền thực hiện kiểm tra, giám sát, tạm dừng làm thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu có yêu cầu bảo vệ quyền sở hữu trí tuệ;
+      trang_pdf: 16
+      sha256_pdf: ec804a3b2489743562ddb38aa24252496f3f1a2baa729070343e3c578f54e12f
+ghi_chu: Đáp ứng nhu cầu tra cứu thực tế (#808). Sửa đổi, bổ sung Thông tư 13/2015/TT-BTC về kiểm tra, giám sát, tạm dừng làm thủ tục hải quan bảo vệ quyền sở hữu trí tuệ.
+toan_van: raw/download/congbaocdn.chinhphu.vn/13-2020-tt-btc.pdf

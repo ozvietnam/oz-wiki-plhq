@@ -20,6 +20,7 @@ import {
   dinhDangMarkdownTuTai,
   timUngVienTuTai,
 } from '../tu-tai-toan-van.mjs';
+import { chayTrichDieuKhoanDayDu } from '../trich-dieu-khoan-day-du.mjs';
 import { chayTestQuetHieuLucThiHanh } from './test-quet-hieu-luc-thi-hanh.mjs';
 
 let pass = 0;
@@ -718,6 +719,63 @@ try {
         && (resRegFail.that_bai[0].loi?.[0]?.msg || '').includes('xac_minh.chan')
         && !existsSync(join(tmpRegFail, 'data/dieu-khoan-day-du/53-2026-tt-btc.dieu.jsonl')),
       JSON.stringify(resRegFail.that_bai),
+    );
+
+    // 3c. Regression ubuntu-latest thiếu poppler-utils: khi truyền docPdf (kể cả coPdftotext: false hoặc undefined)
+    // vẫn trích .dieu.jsonl và kiểm chứng thành công, chỉ báo THIEU_PDFTOTEXT khi coPdftotext: false và không có docPdf.
+    const tmpMockPdf = makeTmp('tu-tai-docpdf-nopoppler-');
+    mkdirSync(join(tmpMockPdf, 'raw/download/datafiles.chinhphu.vn'), { recursive: true });
+    const mockPdfRel = 'raw/download/datafiles.chinhphu.vn/54-2026-tt-btc.pdf';
+    writeFileSync(join(tmpMockPdf, mockPdfRel), `%PDF-1.4\n${'P'.repeat(400)}`, 'utf8');
+    const mockPdfText = [
+      'BỘ TÀI CHÍNH',
+      'Số: 54/2026/TT-BTC',
+      'Điều 1. Phạm vi điều chỉnh',
+      'Thông tư này quy định chi tiết thủ tục kiểm tra hải quan đối với hàng hóa xuất khẩu, nhập khẩu qua cửa khẩu quốc tế trên toàn quốc.',
+      '',
+      'Điều 2. Hiệu lực thi hành',
+      'Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 02 năm 2027. Các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này.',
+    ].join('\n');
+    writeMinimalRegistry(tmpMockPdf, [
+      {
+        slug: '54-2026-tt-btc',
+        data: {
+          so_hieu: '54/2026/TT-BTC',
+          loai: 'THONG_TU',
+          ten: 'Thông tư kiểm thử docPdf khi máy không có pdftotext',
+          co_quan: 'BTC',
+          ngay_ban_hanh: '2026-12-01',
+          tinh_trang: 'CON_HIEU_LUC',
+          nhanh: ['chua-phan-loai'],
+          toan_van: mockPdfRel,
+          nguon: [{ url: 'https://datafiles.chinhphu.vn/54-2026.pdf' }],
+          xac_minh: { muc: 'NGUON_A' },
+        },
+      },
+    ]);
+
+    const resNoToolNoMock = chayTrichDieuKhoanDayDu({
+      root: tmpMockPdf,
+      slugs: ['54-2026-tt-btc'],
+      write: false,
+      coPdftotext: false,
+    });
+    const resMockPdf = await chayTuTaiToanVan({
+      root: tmpMockPdf,
+      limit: 5,
+      coPdftotext: false,
+      docPdf: () => mockPdfText,
+    });
+    const jsonl54 = join(tmpMockPdf, 'data/dieu-khoan-day-du/54-2026-tt-btc.dieu.jsonl');
+    t(
+      'Regression docPdf không cần pdftotext: coPdftotext=false + docPdf vẫn trích ra da_xu_ly (2 điều), còn thiếu cả hai mới báo THIEU_PDFTOTEXT',
+      resNoToolNoMock.ket_qua?.[0]?.status === 'THIEU_PDFTOTEXT'
+        && resMockPdf.da_xu_ly.length === 1
+        && resMockPdf.that_bai.length === 0
+        && resMockPdf.da_xu_ly[0].slug === '54-2026-tt-btc'
+        && resMockPdf.da_xu_ly[0].so_dieu_khoan === 2
+        && existsSync(jsonl54),
+      JSON.stringify({ noMock: resNoToolNoMock.ket_qua, withMock: resMockPdf }),
     );
   }
 

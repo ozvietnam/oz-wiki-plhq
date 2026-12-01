@@ -221,8 +221,16 @@ export function trichDieuKhoanDayDuChoVanBan(
     return { ...base, status: 'THIEU_TOAN_VAN' };
   }
 
-  const pdfToolReady = typeof coPdftotext === 'boolean' ? coPdftotext : phatHienCongCu('pdftotext', ['-v']);
-  const unzipReady = typeof coUnzip === 'boolean' ? coUnzip : phatHienCongCu('unzip', ['-v']);
+  const pdfToolReady = typeof docPdf === 'function'
+    ? true
+    : typeof coPdftotext === 'boolean'
+      ? coPdftotext
+      : phatHienCongCu('pdftotext', ['-v']);
+  const unzipReady = typeof docDocx === 'function'
+    ? true
+    : typeof coUnzip === 'boolean'
+      ? coUnzip
+      : phatHienCongCu('unzip', ['-v']);
   const readOpts = { coPdftotext: pdfToolReady, docPdf, coUnzip: unzipReady, docDocx };
   const pdfFiles = candidates.filter((f) => f.ext === '.pdf');
 
@@ -302,8 +310,16 @@ export function chayTrichDieuKhoanDayDu({
 } = {}) {
   const so = napSo(root);
   const bySlug = new Map(so.vanBan.map((d) => [d._slug, d]));
-  const pdfToolReady = typeof coPdftotext === 'boolean' ? coPdftotext : phatHienCongCu('pdftotext', ['-v']);
-  const unzipReady = typeof coUnzip === 'boolean' ? coUnzip : phatHienCongCu('unzip', ['-v']);
+  const pdfToolReady = typeof docPdf === 'function'
+    ? true
+    : typeof coPdftotext === 'boolean'
+      ? coPdftotext
+      : phatHienCongCu('pdftotext', ['-v']);
+  const unzipReady = typeof docDocx === 'function'
+    ? true
+    : typeof coUnzip === 'boolean'
+      ? coUnzip
+      : phatHienCongCu('unzip', ['-v']);
 
   let targets = [];
   const missingSlugs = [];
