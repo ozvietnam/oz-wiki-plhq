@@ -1,0 +1,29 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 62/2019/TT-BTC
+loai: THONG_TU
+ten: Sửa đổi, bổ sung một số điều của Thông tư số 38/2018/TT-BTC ngày 20/4/2018 của Bộ trưởng Bộ Tài chính quy định về xác định xuất xứ hàng hóa xuất khẩu, nhập khẩu
+co_quan: BTC
+ngay_ban_hanh: '2019-09-05'
+hieu_luc_tu: '2019-10-21'
+het_hieu_luc_tu: '2023-07-15'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - xuat-xu-fta/quy-tac-xuat-xu
+quan_he:
+  sua_doi:
+    - so_hieu: 38/2018/TT-BTC
+      tu_ngay: '2019-10-21'
+      can_cu: Điều 1, Điều 2 Thông tư 62/2019/TT-BTC
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=197976
+    truy_cap: '2026-12-01'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/09/62-btc.signed.pdf
+    truy_cap: '2026-12-01'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=197976), đọc trang 7–8 PDF ký số 62-btc.signed.pdf (8 trang) và điểm b khoản 1 Điều 23 Thông tư 33/2023/TT-BTC (registry/van-ban/33-2023-tt-btc.yaml): ban hành ngày 05-09-2019, Điều 3 khoản 1 có hiệu lực từ 21-10-2019; đã hết hiệu lực toàn bộ kể từ ngày 15-07-2023 do bị thay thế bởi Thông tư 33/2023/TT-BTC ngày 31-05-2023.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-01'
+  boi: antigravity@ozvietnam
+ghi_chu: Đáp ứng nhu cầu tra cứu thực tế (#829). Đã hết hiệu lực từ 15-07-2023, bị thay thế bởi Thông tư 33/2023/TT-BTC.
+toan_van: raw/download/datafiles.chinhphu.vn/62-2019-tt-btc.pdf

@@ -1,0 +1,24 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 168/2026/TT-BTC
+loai: THONG_TU
+ten: Quy định chi tiết về lập hồ sơ đấu thầu đối với gói thầu thuộc phạm vi điều chỉnh của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương, Hiệp định Thương mại tự do giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Liên minh Châu Âu, Hiệp định Thương mại tự do giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Liên hiệp Vương quốc Anh và Bắc Ai-len
+co_quan: BTC
+ngay_ban_hanh: '2026-11-14'
+hieu_luc_tu: '2026-11-14'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - xuat-xu-fta/hiep-dinh/cptpp
+  - xuat-xu-fta/hiep-dinh/vcfeta
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220312
+    truy_cap: '2026-12-01'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/168-btc.signed.pdf
+    truy_cap: '2026-12-01'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=220312) và toàn văn PDF ký số bậc A (168-btc.signed.pdf, 25 trang): Thông tư 168/2026/TT-BTC ban hành ngày 14-11-2026 quy định chi tiết về lập hồ sơ đấu thầu đối với gói thầu thuộc phạm vi điều chỉnh của CPTPP, EVFTA và UKVFTA; có hiệu lực thi hành từ ngày 14-11-2026 (riêng các mẫu hồ sơ đấu thầu nội khối qua mạng tại Điều 3 áp dụng từ 01-03-2027). Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-01'
+  boi: antigravity@ozvietnam
+ghi_chu: Đáp ứng nhu cầu tra cứu thực tế (#809). PDF ký số 25 trang là bản scan (chờ OCR ở luồng làm sạch).
+toan_van: raw/download/datafiles.chinhphu.vn/168-2026-tt-btc.pdf

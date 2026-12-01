@@ -1,0 +1,64 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 26/2023/QH15
+loai: LUAT
+ten: Luật Căn cước
+co_quan: QH
+ngay_ban_hanh: '2023-11-27'
+hieu_luc_tu: '2024-07-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - bo-may
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=209628
+    truy_cap: '2026-12-01'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat26.pdf
+    truy_cap: '2026-12-01'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đọc toàn văn PDF nguồn bậc A trên datafiles.chinhphu.vn (luat26.pdf, Công báo số 35+36 ngày 08-01-2024) và đối chiếu thẻ vanban.chinhphu.vn (docid=209628): Luật Căn cước số 26/2023/QH15 thông qua ngày 27-11-2023; Điều 45 quy định có hiệu lực thi hành từ ngày 01-07-2024 (riêng khoản 3 Điều 46 từ 15-01-2024) và thay thế Luật Căn cước công dân số 59/2014/QH13 (sửa đổi bởi Luật 68/2020/QH14). Đối chiếu tình trạng hiện tại trên vanban.chinhphu.vn: đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-01'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh Luật này quy định về Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu căn cước; thẻ căn cước, căn cước điện tử; giấy chứng nhận căn cước; quyền, nghĩa vụ, trách nhiệm của cơ quan, tổ chức, cá nhân có liên quan.
+      trang_pdf: 1
+      sha256_pdf: 8dc5ff166e941a70379516d69e3f4798f5ec859735e2e18b8bad86e831401a13
+    - dieu: 2
+      noi_dung: Điều 2. Đối tượng áp dụng Luật này áp dụng đối với công dân Việt Nam; người gốc Việt Nam chưa xác định được quốc tịch đang sinh sống tại Việt Nam; cơ quan, tổ chức, cá nhân có liên quan.
+      trang_pdf: 1
+      sha256_pdf: 8dc5ff166e941a70379516d69e3f4798f5ec859735e2e18b8bad86e831401a13
+    - dieu: 3
+      noi_dung: 'Điều 3. Giải thích từ ngữ Trong Luật này, các từ ngữ dưới đây được hiểu như sau: 1. Căn cước là thông tin cơ bản về nhân thân, lai lịch, nhân dạng và sinh trắc học của một người. 2. Nhân dạng là đặc điểm cá biệt và ổn định bên ngoài của một người để nhận diện, phân biệt người này với người khác. 3. Sinh trắc học là những thuộc tính vật lý, đặc điểm sinh học cá biệt và ổn định của một người để nhận diện, phân biệt người này với người khác.'
+      trang_pdf: 1
+      sha256_pdf: 8dc5ff166e941a70379516d69e3f4798f5ec859735e2e18b8bad86e831401a13
+    - dieu: 10
+      noi_dung: Điều 10. Thu thập, cập nhật, điều chỉnh, quản lý, kết nối, chia sẻ, khai thác thông tin trong Cơ sở dữ liệu quốc gia về dân cư 1. Thông tin quy định tại Điều 9 của Luật này được thu thập, cập nhật, điều chỉnh vào Cơ sở dữ liệu quốc gia về dân cư từ tàng thư do lực lượng Công an nhân dân quản lý và Cơ sở dữ liệu căn cước, Cơ sở dữ liệu về cư trú, Cơ sở dữ liệu hộ tịch và cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành khác, cơ sở dữ liệu khác
+      trang_pdf: 8
+      sha256_pdf: 8dc5ff166e941a70379516d69e3f4798f5ec859735e2e18b8bad86e831401a13
+    - dieu: 16
+      noi_dung: 'Điều 16. Thu thập, cập nhật, điều chỉnh, quản lý, kết nối, chia sẻ, khai thác thông tin trong Cơ sở dữ liệu căn cước 1. Thông tin trong Cơ sở dữ liệu căn cước được thu thập, cập nhật, điều chỉnh từ các nguồn sau đây: a) Từ việc kết nối, chia sẻ thông tin với Cơ sở dữ liệu quốc gia về dân cư, cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành khác; b) Từ tàng thư căn cước; hồ sơ cấp, quản lý thẻ căn cước;'
+      trang_pdf: 12
+      sha256_pdf: 8dc5ff166e941a70379516d69e3f4798f5ec859735e2e18b8bad86e831401a13
+    - dieu: 22
+      noi_dung: Điều 22. Tích hợp thông tin vào thẻ căn cước và sử dụng, khai thác thông tin được tích hợp 1. Tích hợp thông tin vào thẻ căn cước là việc bổ sung vào bộ phận lưu trữ của thẻ căn cước những thông tin ngoài thông tin về căn cước và được mã hóa. Thông tin được tích hợp theo đề nghị của công dân và phải được xác thực thông qua cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành.
+      trang_pdf: 16
+      sha256_pdf: 8dc5ff166e941a70379516d69e3f4798f5ec859735e2e18b8bad86e831401a13
+    - dieu: 27
+      noi_dung: Điều 27. Nơi làm thủ tục cấp, cấp đổi, cấp lại thẻ căn cước 1. Cơ quan quản lý căn cước của Công an huyện, quận, thị xã, thành phố thuộc tỉnh, thành phố thuộc thành phố trực thuộc Trung ương hoặc cơ quan quản lý căn cước của Công an tỉnh, thành phố trực thuộc Trung ương nơi công dân cư trú. 2. Cơ quan quản lý căn cước của Bộ Công an đối với những trường hợp do thủ trưởng cơ quan quản lý căn cước của Bộ Công an quyết định.
+      trang_pdf: 19
+      sha256_pdf: 8dc5ff166e941a70379516d69e3f4798f5ec859735e2e18b8bad86e831401a13
+    - dieu: 33
+      noi_dung: Điều 33. Giá trị sử dụng của căn cước điện tử 1. Căn cước điện tử có giá trị chứng minh về căn cước và thông tin khác đã được tích hợp vào căn cước điện tử của người được cấp căn cước điện tử để thực hiện thủ tục hành chính, dịch vụ công, các giao dịch và hoạt động khác theo nhu cầu của công dân.
+      trang_pdf: 23
+      sha256_pdf: 8dc5ff166e941a70379516d69e3f4798f5ec859735e2e18b8bad86e831401a13
+    - dieu: 39
+      noi_dung: 'Điều 39. Bảo vệ Cơ sở dữ liệu quốc gia về dân cư và Cơ sở dữ liệu căn cước 1. Cơ quan quản lý căn cước có trách nhiệm sau đây: a) Ứng dụng công nghệ thông tin để nhập, xử lý và kết xuất thông tin về dân cư và căn cước bảo đảm an toàn dữ liệu theo đúng các nguyên tắc, định dạng các hệ quản trị cơ sở dữ liệu; b) Bảo đảm an toàn các thiết bị thu thập, lưu trữ, truyền đưa, xử lý, trao đổi thông tin về dân cư và căn cước;'
+      trang_pdf: 26
+      sha256_pdf: 8dc5ff166e941a70379516d69e3f4798f5ec859735e2e18b8bad86e831401a13
+    - dieu: 46
+      noi_dung: Điều 46. Quy định chuyển tiếp 1. Thẻ căn cước công dân đã được cấp trước ngày Luật này có hiệu lực thi hành có giá trị sử dụng đến hết thời hạn được in trên thẻ, trừ trường hợp quy định tại khoản 3 Điều này. Công dân khi có nhu cầu thì được cấp đổi sang thẻ căn cước. 2. Chứng minh nhân dân còn hạn sử dụng đến sau ngày 31 tháng 12 năm 2024 thì có giá trị sử dụng đến hết ngày 31 tháng 12 năm 2024.
+      trang_pdf: 30
+      sha256_pdf: 8dc5ff166e941a70379516d69e3f4798f5ec859735e2e18b8bad86e831401a13
+ghi_chu: Đáp ứng nhu cầu tra cứu thực tế (#802). Quy định về Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu căn cước, thẻ căn cước và căn cước điện tử.
+toan_van: raw/download/datafiles.chinhphu.vn/26-2023-qh15.pdf

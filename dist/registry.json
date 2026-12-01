@@ -1,9 +1,9 @@
 {
-  "phien_ban": "2026-11-26",
+  "phien_ban": "2026-12-01",
   "luoc_do_phien_ban": "1.7.0",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
-  "tong": 3280,
+  "tong": 3308,
   "van_ban": [
     {
       "id": "vb:01-2009-tt-bkhcn",
@@ -4062,6 +4062,7 @@
         "boi": "tho-bo-ba-01@ozvietnam"
       },
       "ghi_chu": "Hết hiệu lực từ ngày 15/08/2021; bị thay thế bởi Thông tư 04/2021/TT-BXD ngày 30/06/2021 của Bộ trưởng Bộ Xây dựng hướng dẫn xuất khẩu khoáng sản làm vật liệu xây dựng (khoản 1 Điều 6 Thông tư 04/2021/TT-BXD thay thế Thông tư 05/2018/TT-BXD ngày 29/06/2018 và Thông tư 05/2019/TT-BXD ngày 10/10/2019; nguồn A: https://vbpl.vn/boxaydung/Pages/vbpq-toanvan.aspx?ItemID=150532). Thông tư 05/2018/TT-BXD chưa nạp vào sổ nên không khai báo trong quan_he.\n",
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/05-2019-tt-bxd.pdf",
       "slug": "05-2019-tt-bxd",
       "van": "e4eb6ed9261aff9e1c423aaa0c6f61d8dead203d379bc6cedd0ed6049eabbf93",
       "bac_nguon_cao_nhat": "A",
@@ -11940,6 +11941,83 @@
       "van": "9c2e86b380327ee208df0301fae9285df933ce6dead76da9f1df9bdce5e3430a",
       "bac_nguon_cao_nhat": "C",
       "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:106-2017-nd-cp",
+      "so_hieu": "106/2017/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 67/2013/NĐ-CP ngày 27 tháng 6 năm 2013 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật phòng, chống tác hại của thuốc lá về kinh doanh thuốc lá",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2017-09-14",
+      "hieu_luc_tu": "2017-11-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "quan-ly-ngoai-thuong/giay-phep"
+      ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "67/2013/NĐ-CP",
+            "tu_ngay": "2017-11-01",
+            "can_cu": "Điều 1, Điều 2 Nghị định 106/2017/NĐ-CP"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-106-2017-nd-cp-24749.htm",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2017/9/24749/19301-1-2017721-722106-2017-nd-cp.pdf",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=191127",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF Công báo số 721+722 (19301-1-2017721-722106-2017-nd-cp.pdf) và đối chiếu vanban.chinhphu.vn (docid=191127): ban hành ngày 14-09-2017; Điều 4 khoản 1 quy định có hiệu lực thi hành từ ngày 01-11-2017, sửa đổi bổ sung Nghị định 67/2013/NĐ-CP về kinh doanh thuốc lá. Đang còn hiệu lực (một phần đã được sửa đổi tiếp tại các Nghị định cắt giảm điều kiện kinh doanh thuộc phạm vi Bộ Công Thương).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Sửa đổi, bổ sung một số điều của Nghị định số 67/2013/NĐ-CP ngày 27 tháng 6 năm 2013 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật phòng, chống tác hại của thuốc lá về kinh doanh thuốc lá 1. Khoản 3 Điều 3 sửa đổi như sau: “3. “Sợi thuốc lá” là nguyên liệu được chế biến từ lá thuốc lá sau khi đã qua các công đoạn thái thành sợi và được dùng để sản xuất sản phẩm thuốc lá.” 2. Khoản 10 Điều 3 sửa đổi như sau: “10.",
+            "trang_pdf": 1,
+            "sha256_pdf": "ce4d3527bd1bf931ea6c73bf670e34caadbd81b2e23300429bdce6da091c3e50"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Điều khoản chuyển tiếp Giấy phép mua bán sản phẩm thuốc lá đã được cấp cho thương nhân theo Nghị định số 67/2013/NĐ-CP ngày 27 tháng 6 năm 2013 của Chính phủ vẫn tiếp tục duy trì hiệu lực cho đến khi hết thời hạn theo Giấy phép đã cấp.",
+            "trang_pdf": 5,
+            "sha256_pdf": "ce4d3527bd1bf931ea6c73bf670e34caadbd81b2e23300429bdce6da091c3e50"
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Hiệu lực thi hành và tổ chức thực hiện 1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 11 năm 2017. 2. Bộ trưởng Bộ Công Thương có trách nhiệm hướng dẫn thi hành Nghị định này. 3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+            "trang_pdf": 5,
+            "sha256_pdf": "ce4d3527bd1bf931ea6c73bf670e34caadbd81b2e23300429bdce6da091c3e50"
+          }
+        ]
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#806). Sửa đổi, bổ sung quy định về kinh doanh thuốc lá tại Nghị định 67/2013/NĐ-CP.",
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/106-2017-nd-cp.pdf",
+      "slug": "106-2017-nd-cp",
+      "van": "aafda92bdfeec66abe6d025c6c3d7a7a10aaf2d7acab44379d081fd37e069773",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "57/2018/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "106/2017/NĐ-CP"
+          }
+        ]
+      }
     },
     {
       "id": "vb:1061-tb-tchq-2022",
@@ -22388,6 +22466,15 @@
         "raw/download/pvtm.gov.vn/121-qd-bct.pdf",
         "raw/ocr/121-qd-bct-2025.ocr.txt"
       ],
+      "danh_muc_hs": {
+        "tep": "danh-muc/121-qd-bct-2025.csv",
+        "phien_ban_ahtn": "AHTN_2022",
+        "nguon": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD%20121-19_1_26%20ap%20dung%20thue%20CBPG%20chinh%20thuc%20AD21.pdf",
+        "trich_boi": "bee3-w37@ozvietnam",
+        "ngay": "2026-11-26",
+        "da_doi_chieu": true,
+        "ghi_chu": "Điều 1 (trang 2) và Mục 1.b Thông báo kèm theo (trang 3): 6 mã HS 8 số (4411.12.00, 4411.13.00, 4411.14.00, 4411.92.00, 4411.93.00, 4411.94.00)."
+      },
       "slug": "121-qd-bct-2025",
       "van": "40b4ec550d2b1bc66b700c273013bef8ad51f2e6d84ccd55f7abd429039744f0",
       "bac_nguon_cao_nhat": "A",
@@ -24540,6 +24627,113 @@
       "toan_van": "raw/download/files.customs.gov.vn/124-tb-chq-2025.pdf",
       "slug": "124-tb-chq-2025",
       "van": "d9a002793939f0e8f7afce017b98e13666d3ef5fda840ddbee95fd5c5a4cde6b",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:125-2020-nd-cp",
+      "so_hieu": "125/2020/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định xử phạt vi phạm hành chính về thuế, hóa đơn",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2020-10-19",
+      "hieu_luc_tu": "2020-12-05",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "xu-phat",
+        "thue/luat-thue"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-125-2020-nd-cp-32305.htm",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2020/10/32305/33029-1-20201015-1016125-2020-nd-cp.pdf",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2020/10/32305/33032-1-20201017-1018125-2020-nd-cp.pdf",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=201364",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn 2 phần PDF Công báo số 1015+1016 và 1017+1018 ngày 02-11-2020 (33029-1-... và 33032-1-...) cùng vanban.chinhphu.vn (docid=201364): ban hành ngày 19-10-2020; Điều 44 khoản 1 quy định có hiệu lực thi hành từ ngày 05-12-2020 (khoản 3 bãi bỏ Chương I & III NĐ 129/2013/NĐ-CP, một số điều NĐ 109/2013/NĐ-CP, NĐ 49/2016/NĐ-CP, TT 166/2013/TT-BTC, TT 10/2014/TT-BTC, TT 176/2016/TT-BTC). Đối chiếu tình trạng hiện tại: đang còn hiệu lực (được sửa đổi, bổ sung một phần bởi NĐ 102/2021/NĐ-CP).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng 1. Phạm vi điều chỉnh Nghị định này quy định về hành vi vi phạm hành chính, hình thức xử phạt, mức xử phạt, biện pháp khắc phục hậu quả, thẩm quyền xử phạt, thẩm quyền lập biên bản vi phạm hành chính và một số thủ tục xử phạt vi phạm hành chính về thuế, hóa đơn.",
+            "trang_pdf": 1,
+            "sha256_pdf": "77c1ed9f7d0d864041105226949e27da6f7aa4351c6466719aaef50310446319"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Giải thích từ ngữ Trong xử phạt vi phạm hành chính về thuế, hóa đơn các từ ngữ dưới đây được hiểu như sau: 1. Vi phạm hành chính về thuế là hành vi có lỗi do tổ chức, cá nhân thực hiện vi phạm quy định của pháp luật về quản lý thuế, pháp luật về thuế và các khoản thu khác (tiền sử dụng đất; tiền thuê đất, thuê mặt nước; tiền cấp quyền khai thác khoáng sản; tiền cấp quyền khai thác tài nguyên nước;",
+            "trang_pdf": 2,
+            "sha256_pdf": "77c1ed9f7d0d864041105226949e27da6f7aa4351c6466719aaef50310446319"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Đối tượng bị xử phạt vi phạm hành chính về thuế, hóa đơn 1. Đối tượng bị xử phạt vi phạm hành chính về thuế, hóa đơn bao gồm:",
+            "trang_pdf": 3,
+            "sha256_pdf": "77c1ed9f7d0d864041105226949e27da6f7aa4351c6466719aaef50310446319"
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Thời hiệu xử phạt vi phạm hành chính về thuế, hóa đơn; thời hạn được coi là chưa bị xử phạt; thời hạn truy thu thuế 1. Thời hiệu xử phạt vi phạm hành chính về hóa đơn a) Thời hiệu xử phạt vi phạm hành chính về hóa đơn là 01 năm.",
+            "trang_pdf": 10,
+            "sha256_pdf": "77c1ed9f7d0d864041105226949e27da6f7aa4351c6466719aaef50310446319"
+          },
+          {
+            "dieu": 13,
+            "noi_dung": "Điều 13. Xử phạt hành vi vi phạm về thời hạn nộp hồ sơ khai thuế 1. Phạt cảnh cáo đối với hành vi nộp hồ sơ khai thuế quá thời hạn từ 01 ngày đến 05 ngày và có tình tiết giảm nhẹ. 2. Phạt tiền từ 2.000.000 đồng đến 5.000.000 đồng đối với hành vi nộp hồ sơ khai thuế quá thời hạn từ 01 ngày đến 30 ngày, trừ trường hợp quy định tại khoản 1 Điều này.",
+            "trang_pdf": 18,
+            "sha256_pdf": "77c1ed9f7d0d864041105226949e27da6f7aa4351c6466719aaef50310446319"
+          },
+          {
+            "dieu": 17,
+            "noi_dung": "Điều 17. Xử phạt hành vi trốn thuế 1. Phạt tiền 1 lần số thuế trốn đối với người nộp thuế có từ một tình tiết giảm nhẹ trở lên khi thực hiện một trong các hành vi vi phạm sau đây: a) Không nộp hồ sơ đăng ký thuế;",
+            "trang_pdf": 23,
+            "sha256_pdf": "77c1ed9f7d0d864041105226949e27da6f7aa4351c6466719aaef50310446319"
+          },
+          {
+            "dieu": 21,
+            "noi_dung": "Điều 21. Xử phạt hành vi vi phạm quy định về in hóa đơn đặt in 1. Phạt cảnh cáo đối với một trong các hành vi sau đây: a) Báo cáo về việc nhận in hóa đơn quá thời hạn theo quy định từ 01 đến 05 ngày, kể từ ngày hết thời hạn theo quy định; b) Báo cáo về việc nhận in hóa đơn quá thời hạn theo quy định từ 06 ngày đến 10 ngày, kể từ ngày hết thời hạn theo quy định và có tình tiết giảm nhẹ.",
+            "trang_pdf": 27,
+            "sha256_pdf": "77c1ed9f7d0d864041105226949e27da6f7aa4351c6466719aaef50310446319"
+          },
+          {
+            "dieu": 25,
+            "noi_dung": "Điều 25. Xử phạt hành vi vi phạm quy định về khai báo mất, cháy, hỏng hóa đơn trước khi thông báo phát hành hoặc hóa đơn đã mua của cơ quan thuế nhưng chưa lập 1. Phạt cảnh cáo đối với hành vi khai báo mất, cháy, hỏng hóa đơn quá thời hạn từ 01 ngày đến 05 ngày, kể từ ngày hết thời hạn khai báo theo quy định và có tình tiết giảm nhẹ.",
+            "trang_pdf": 32,
+            "sha256_pdf": "77c1ed9f7d0d864041105226949e27da6f7aa4351c6466719aaef50310446319"
+          },
+          {
+            "dieu": 31,
+            "noi_dung": "Điều 31. Xử phạt hành vi vi phạm quy định về cung cấp dịch vụ hóa đơn Phạt tiền từ 4.000.000 đồng đến 8.000.000 đồng đối với một trong các hành vi sau đây: 1. Cung cấp phần mềm hóa đơn tự in không đảm bảo nguyên tắc hoặc khi in ra không đáp ứng đủ nội dung quy định của pháp luật về hóa đơn. 2. Cung cấp phần mềm hóa đơn điện tử không đảm bảo nguyên tắc theo quy định của pháp luật về hóa đơn.",
+            "trang_pdf": 37,
+            "sha256_pdf": "77c1ed9f7d0d864041105226949e27da6f7aa4351c6466719aaef50310446319"
+          },
+          {
+            "dieu": 36,
+            "noi_dung": "Điều 36. Lập biên bản vi phạm hành chính về thuế, hóa đơn 1. Thẩm quyền lập biên bản vi phạm hành chính về thuế, hóa đơn Người có thẩm quyền xử phạt quy định tại Điều 32, 33, 34 Nghị định này hoặc người đang thi hành công vụ thuộc cơ quan hành chính nhà nước phát hiện hành vi vi phạm hành chính về thuế, hóa đơn có thẩm quyền lập biên bản vi phạm hành chính.",
+            "trang_pdf": 42,
+            "sha256_pdf": "77c1ed9f7d0d864041105226949e27da6f7aa4351c6466719aaef50310446319"
+          }
+        ]
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#807). Văn bản khung xử phạt vi phạm hành chính về thuế và hóa đơn.",
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/125-2020-nd-cp.pdf",
+      "slug": "125-2020-nd-cp",
+      "van": "41ce195912ece297fc700f5fe09d27468cd95e90d120f402fadb86d7bc95bd9a",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -27078,6 +27272,13 @@
             "so_hieu": "13/2015/TT-BTC",
             "tu_ngay": "2026-03-01",
             "can_cu": "Điều 1 TT 06/2026/TT-BTC"
+          },
+          {
+            "tu": "13/2020/TT-BTC",
+            "quan_he": "sua_doi",
+            "so_hieu": "13/2015/TT-BTC",
+            "tu_ngay": "2020-04-20",
+            "can_cu": "Điều 1 Thông tư 13/2020/TT-BTC"
           }
         ]
       }
@@ -27281,6 +27482,69 @@
       "ghi_chu": "Bị bãi bỏ toàn bộ kể từ ngày 04-03-2022 theo khoản 2 Điều 10 Thông tư 01/2022/TT-BNNPTNT (được nhắc trong wiki/sources/01-2022-tt-bnnptnt.md).",
       "slug": "13-2020-tt-bnnptnt",
       "van": "bc3bd77bdc79c91229ca4b4afe1b093348adf92cd42c08e917c7bb6b95ab579d",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:13-2020-tt-btc",
+      "so_hieu": "13/2020/TT-BTC",
+      "loai": "THONG_TU",
+      "ten": "Sửa đổi, bổ sung một số điều của Thông tư số 13/2015/TT-BTC ngày 30 tháng 01 năm 2015 quy định về kiểm tra, giám sát, tạm dừng làm thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu có yêu cầu bảo vệ quyền sở hữu trí tuệ; kiểm soát hàng giả và hàng hóa xâm phạm quyền sở hữu trí tuệ",
+      "co_quan": "BTC",
+      "ngay_ban_hanh": "2020-03-06",
+      "hieu_luc_tu": "2020-04-20",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "hai-quan/kiem-tra-giam-sat"
+      ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "13/2015/TT-BTC",
+            "tu_ngay": "2020-04-20",
+            "can_cu": "Điều 1 Thông tư 13/2020/TT-BTC"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2020-tt-btc-30929.htm",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2020/3/30929/30379-1-2020315-31613-2020-tt-btc.pdf",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=199537",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF Công báo số 315+316 (30379-1-2020315-31613-2020-tt-btc.pdf) và đối chiếu vanban.chinhphu.vn (docid=199537): ban hành ngày 06-03-2020; Điều 2 khoản 1 quy định có hiệu lực thi hành từ ngày 20-04-2020, sửa đổi bổ sung một số điều của Thông tư 13/2015/TT-BTC. Đang còn hiệu lực (một số điều được sửa đổi tiếp bởi Thông tư 06/2026/TT-BTC).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Sửa đổi, bổ sung một số điều của Thông tư số 13/2015/TT-BTC ngày 30 tháng 01 năm 2015 1. Sửa đổi, bổ sung một số khoản của Điều 3 a) Khoản 1 được sửa đổi, bổ sung như sau: “1.",
+            "trang_pdf": 2,
+            "sha256_pdf": "ec804a3b2489743562ddb38aa24252496f3f1a2baa729070343e3c578f54e12f"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành từ ngày 20 tháng 4 năm 2020. 2. Cơ quan hải quan có thẩm quyền thực hiện kiểm tra, giám sát, tạm dừng làm thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu có yêu cầu bảo vệ quyền sở hữu trí tuệ;",
+            "trang_pdf": 16,
+            "sha256_pdf": "ec804a3b2489743562ddb38aa24252496f3f1a2baa729070343e3c578f54e12f"
+          }
+        ]
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#808). Sửa đổi, bổ sung Thông tư 13/2015/TT-BTC về kiểm tra, giám sát, tạm dừng làm thủ tục hải quan bảo vệ quyền sở hữu trí tuệ.",
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/13-2020-tt-btc.pdf",
+      "slug": "13-2020-tt-btc",
+      "van": "641518d21f67abf4fa2926f4e41155a96e966bcd763d99a3d9d9d0c30a53cdb9",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -27846,6 +28110,15 @@
         "raw/download/moit.gov.vn/1309-qd-bct.pdf",
         "raw/ocr/1309-qd-bct-2026.ocr.txt"
       ],
+      "danh_muc_hs": {
+        "tep": "danh-muc/1309-qd-bct-2026.csv",
+        "phien_ban_ahtn": "AHTN_2022",
+        "nguon": "https://moit.gov.vn/upload/2005517/fck/files/QD_ket_qua_ra_soat_ER01_AD13-AS01_d2370.pdf",
+        "trich_boi": "bee3-w37@ozvietnam",
+        "ngay": "2026-11-26",
+        "da_doi_chieu": true,
+        "ghi_chu": "Điều 1 (trang 2) và Mục 1 Thông báo kèm theo (trang 4): 6 mã HS 8 số đường mía xuất xứ Thái Lan."
+      },
       "slug": "1309-qd-bct-2026",
       "van": "3b8cb7fa13c0f645a86d877befd8d6e5fc5aa1a28250b20c0d81a9db253125b0",
       "bac_nguon_cao_nhat": "A",
@@ -28239,6 +28512,15 @@
         ]
       },
       "ghi_chu": "Ban hành cùng ngày 02-06-2026 với QĐ 1309/QĐ-BCT (vụ việc ER01.AD13-AS01). 7 QĐ hết hiệu lực tại Điều 3 (1514/2022, 2960/2022, 783/2023, 1407/2024, 662/2025, 1908/2025, 2868/2025 QĐ-BCT) hiện chưa có mục riêng trong sổ — ghi tại đây để tra cứu, khi nạp stub sẽ bổ sung cạnh bai_bo.",
+      "danh_muc_hs": {
+        "tep": "danh-muc/1310-qd-bct-2026.csv",
+        "phien_ban_ahtn": "AHTN_2022",
+        "nguon": "https://moit.gov.vn/upload/2005517/fck/files/QD_gia_han_AC02-AD13_AS01_5d8d1.pdf",
+        "trich_boi": "bee3-w37@ozvietnam",
+        "ngay": "2026-11-26",
+        "da_doi_chieu": true,
+        "ghi_chu": "Điều 1 (trang 3) và Mục 1 Thông báo kèm theo (trang 5): 6 mã HS 8 số đường mía thuộc diện chống lẩn tránh PVTM."
+      },
       "slug": "1310-qd-bct-2026",
       "van": "5f65f1fd09bb8f60b1217f8d697e63ea64d30f6ad38c2f3fa0d80d9d1d69aa21",
       "bac_nguon_cao_nhat": "A",
@@ -29759,6 +30041,11 @@
           },
           {
             "tu": "1813/BTC-TCHQ",
+            "quan_he": "huong_dan",
+            "so_hieu": "134/2016/NĐ-CP"
+          },
+          {
+            "tu": "24137/CHQ-NVTHQ",
             "quan_he": "huong_dan",
             "so_hieu": "134/2016/NĐ-CP"
           }
@@ -31967,6 +32254,15 @@
         "raw/download/pvtm.gov.vn/1400-qd-bct.pdf",
         "raw/ocr/1400-qd-bct-2025.ocr.txt"
       ],
+      "danh_muc_hs": {
+        "tep": "danh-muc/1400-qd-bct-2025.csv",
+        "phien_ban_ahtn": "AHTN_2022",
+        "nguon": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD%201400%20QD%20BCT%2012_06_2026.pdf",
+        "trich_boi": "bee3-w37@ozvietnam",
+        "ngay": "2026-11-26",
+        "da_doi_chieu": true,
+        "ghi_chu": "Điều 1 (trang 2) và Mục 1.b Thông báo kèm theo (trang 3): 2 mã HS 8 số (7005.29.20, 7005.29.90)."
+      },
       "slug": "1400-qd-bct-2025",
       "van": "0d5bca2fa5ea11ad26be9c9316d5299bac8fa09ad7a833cc43bdae427cc99e54",
       "bac_nguon_cao_nhat": "A",
@@ -32946,6 +33242,15 @@
         "raw/download/pvtm.gov.vn/143-qd-bct.pdf",
         "raw/ocr/143-qd-bct-2025.ocr.txt"
       ],
+      "danh_muc_hs": {
+        "tep": "danh-muc/143-qd-bct-2025.csv",
+        "phien_ban_ahtn": "AHTN_2022",
+        "nguon": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD%20143_ap%20thue%20chinh%20thuc%20AD17.pdf",
+        "trich_boi": "bee3-w37@ozvietnam",
+        "ngay": "2026-11-26",
+        "da_doi_chieu": true,
+        "ghi_chu": "Điều 1 (trang 2) và Mục 1.b Thông báo kèm theo (trang 3): 2 mã HS 8 số (7312.10.91, 7312.10.99)."
+      },
       "slug": "143-qd-bct-2025",
       "van": "8d9541c6a4ac3ada1b54dd15bd0b396fe5481389b2884965fe908dc481978618",
       "bac_nguon_cao_nhat": "A",
@@ -32960,6 +33265,16 @@
             "tu": "438/TCHQ-TXNK",
             "quan_he": "huong_dan",
             "so_hieu": "143/QĐ-BCT"
+          }
+        ],
+        "bi_sua_doi_boi": [
+          {
+            "tu": "2927/QĐ-BCT",
+            "quan_he": "sua_doi",
+            "so_hieu": "143/QĐ-BCT",
+            "pham_vi": "Điều chỉnh mức thuế chống bán phá giá tại STT 12 Mục 3 Thông báo kèm theo QĐ 143/QĐ-BCT đối với Nhóm công ty Boxing xuống 4,47% (mã vụ việc AR01.AD17)",
+            "tu_ngay": "2026-11-19",
+            "can_cu": "Điều 1, Điều 4 và Mục 1, Mục 2, Mục 3 Thông báo kèm theo QĐ 2927/QĐ-BCT"
           }
         ]
       }
@@ -41197,6 +41512,43 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:168-2026-tt-btc",
+      "so_hieu": "168/2026/TT-BTC",
+      "loai": "THONG_TU",
+      "ten": "Quy định chi tiết về lập hồ sơ đấu thầu đối với gói thầu thuộc phạm vi điều chỉnh của Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương, Hiệp định Thương mại tự do giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Liên minh Châu Âu, Hiệp định Thương mại tự do giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Liên hiệp Vương quốc Anh và Bắc Ai-len",
+      "co_quan": "BTC",
+      "ngay_ban_hanh": "2026-11-14",
+      "hieu_luc_tu": "2026-11-14",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "xuat-xu-fta/hiep-dinh/cptpp",
+        "xuat-xu-fta/hiep-dinh/vcfeta"
+      ],
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220312",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/168-btc.signed.pdf",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu thẻ vanban.chinhphu.vn (docid=220312) và toàn văn PDF ký số bậc A (168-btc.signed.pdf, 25 trang): Thông tư 168/2026/TT-BTC ban hành ngày 14-11-2026 quy định chi tiết về lập hồ sơ đấu thầu đối với gói thầu thuộc phạm vi điều chỉnh của CPTPP, EVFTA và UKVFTA; có hiệu lực thi hành từ ngày 14-11-2026 (riêng các mẫu hồ sơ đấu thầu nội khối qua mạng tại Điều 3 áp dụng từ 01-03-2027). Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#809). PDF ký số 25 trang là bản scan (chờ OCR ở luồng làm sạch).",
+      "toan_van": "raw/download/datafiles.chinhphu.vn/168-2026-tt-btc.pdf",
+      "slug": "168-2026-tt-btc",
+      "van": "a447b3edf0389081a9a8f97e1822f712728e3b07aa59f7638c469dcb231b3f39",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:16859-tb-chq-2026",
       "so_hieu": "16859/TB-CHQ/2026",
       "so_hieu_khac": [
@@ -48296,6 +48648,50 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:1828-qd-chq-2026",
+      "so_hieu": "1828/QĐ-CHQ",
+      "so_hieu_khac": [
+        "1828/2026/QĐ-CHQ"
+      ],
+      "loai": "QUYET_DINH",
+      "ten": "Về việc ban hành Quy trình kiểm tra xuất xứ hàng hóa xuất khẩu, nhập khẩu sau khi hàng hóa đã được thông quan",
+      "co_quan": "CHQ",
+      "ngay_ban_hanh": "2026-11-12",
+      "tinh_trang": "CHUA_XAC_MINH",
+      "nhanh": [
+        "xuat-xu-fta/quy-tac-xuat-xu",
+        "hai-quan/kiem-tra-giam-sat",
+        "hai-quan/so-tay-nghiep-vu"
+      ],
+      "nguon": [
+        {
+          "url": "https://thuvienphapluat.vn/van-ban/Xuat-nhap-khau/Quyet-dinh-1828-QD-CHQ-2026-Quy-trinh-kiem-tra-xuat-xu-hang-hoa-xuat-nhap-khau-sau-khi-da-duoc-thong-quan-734179.aspx",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://luatvietnam.vn/xuat-nhap-khau/quyet-dinh-1828-qd-chq-2026-quy-trinh-kiem-tra-xuat-xu-hang-hoa-xuat-nhap-khau-sau-thong-quan-456235-d1.html",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_B",
+        "pham_vi": "Số hiệu 1828/QĐ-CHQ ban hành ngày 12-11-2026 bởi Cục Hải quan, có hiệu lực từ ngày 15-12-2026, xác minh chéo qua nguồn bậc B (thuvienphapluat.vn, luatvietnam.vn). Tại thời điểm 2026-12-01 văn bản chưa tới ngày có hiệu lực và chưa có link PDF bậc A trực tiếp ngoài SPA customs.gov.vn.",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam",
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-01",
+          "viec_tiep": "Quyết định quy trình nội bộ Cục Hải quan ban hành 12-11-2026; chờ trạm customs.gov.vn (headless Playwright) thu thập link PDF trên files.customs.gov.vn."
+        }
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#812). Quy trình hậu kiểm xuất xứ hàng hóa XNK sau thông quan dựa trên quản lý rủi ro, áp dụng từ 15-12-2026.",
+      "slug": "1828-qd-chq-2026",
+      "van": "63200760977aec75ba2d8ea59df04d4d81d8a79f44c82e93c9d90839cb92af29",
+      "bac_nguon_cao_nhat": "B",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:183-tb-tchq-2018",
       "so_hieu": "183/TB-TCHQ/2018",
       "loai": "THONG_BAO",
@@ -52459,6 +52855,15 @@
         "raw/download/pvtm.gov.vn/1914-qd-bct.pdf",
         "raw/ocr/1914-qd-bct.ocr.txt"
       ],
+      "danh_muc_hs": {
+        "tep": "danh-muc/1914-qd-bct.csv",
+        "phien_ban_ahtn": "AHTN_2022",
+        "nguon": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD%20kem%20Thong%20bao%20ve%20ket%20qua%20ra%20soat%20cuoi%20ky%20vu%20viec%20ER01_AD09%281%29.pdf",
+        "trich_boi": "bee3-w37@ozvietnam",
+        "ngay": "2026-11-26",
+        "da_doi_chieu": true,
+        "ghi_chu": "Điều 1 (trang 2) và Mục 1 Thông báo kèm theo (trang 4): 1 mã HS 8 số (2922.42.20)."
+      },
       "slug": "1914-qd-bct",
       "van": "16f52588bb424b17aa5a762507b492d5e654bd9ee88ccb4f0e252a8eab83479e",
       "bac_nguon_cao_nhat": "A",
@@ -54151,6 +54556,15 @@
         "raw/download/pvtm.gov.vn/1959-qd-bct.pdf",
         "raw/ocr/1959-qd-bct.ocr.txt"
       ],
+      "danh_muc_hs": {
+        "tep": "danh-muc/1959-qd-bct.csv",
+        "phien_ban_ahtn": "AHTN_2022",
+        "nguon": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD%201959%20ap%20dung%20thue%20CBPG%20chinh%20thuc%20thep%20can%20nong.pdf",
+        "trich_boi": "bee3-w37@ozvietnam",
+        "ngay": "2026-11-26",
+        "da_doi_chieu": true,
+        "ghi_chu": "Điều 1 (trang 2) và Mục 1.b Thông báo kèm theo (trang 3–4): 27 mã HS 8 số thép cán nóng khổ rộng <= 1.880 mm."
+      },
       "slug": "1959-qd-bct",
       "van": "2969784366b6150f5a1b04892aa1e3c19ba6c1f75357647274517aba24199e8f",
       "bac_nguon_cao_nhat": "A",
@@ -59298,6 +59712,66 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:21-2017-tt-bct",
+      "so_hieu": "21/2017/TT-BCT",
+      "loai": "THONG_TU",
+      "ten": "Ban hành Quy chuẩn kỹ thuật quốc gia về mức giới hạn hàm lượng formaldehyt và các amin thơm chuyển hóa từ thuốc nhuộm azo trong sản phẩm dệt may",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2017-10-23",
+      "hieu_luc_tu": "2018-05-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bct"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2017-tt-bct-25104/19880.htm",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2017/10/25104/19880-1-2017875-87621-2017-tt-bct.pdf",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=192665",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF Công báo số 875+876 ngày 05-12-2017 (19880-1-2017875-87621-2017-tt-bct.pdf) và đối chiếu vanban.chinhphu.vn (docid=192665): ban hành ngày 23-10-2017 kèm QCVN 01:2017/BCT; Điều 2 bản gốc quy định hiệu lực từ 01-05-2018, sau được Thông tư 07/2018/TT-BCT ngày 26-04-2018 lùi thời điểm có hiệu lực sang 01-01-2019 và sửa đổi bổ sung một phần bởi Thông tư 20/2018/TT-BCT. Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về mức giới hạn hàm lượng formaldehyt và các amin thơm chuyển hóa từ thuốc nhuộm azo trong sản phẩm dệt may (QCVN: 01/2017/BCT)",
+            "trang_pdf": 1,
+            "sha256_pdf": "a0655b17055ea32221a9cc3fa0aadb663cdff16d1f9e5107e9697e2558268791"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 5 năm 2018.",
+            "trang_pdf": 1,
+            "sha256_pdf": "a0655b17055ea32221a9cc3fa0aadb663cdff16d1f9e5107e9697e2558268791"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./. BỘ TRƯỞNG Trần Tuấn Anh",
+            "trang_pdf": 1,
+            "sha256_pdf": "a0655b17055ea32221a9cc3fa0aadb663cdff16d1f9e5107e9697e2558268791"
+          }
+        ]
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#803). Ban hành QCVN 01:2017/BCT đối với sản phẩm dệt may trước khi đưa ra thị trường Việt Nam (kèm Phụ lục I danh mục sản phẩm dệt may theo mã HS).",
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/21-2017-tt-bct.pdf",
+      "slug": "21-2017-tt-bct",
+      "van": "d8975aeb8391235416804829574f748a497bfcc3b588b9460ef65c50d246bc06",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:21-2017-tt-bnnptnt",
       "so_hieu": "21/2017/TT-BNNPTNT",
       "loai": "THONG_TU",
@@ -62574,6 +63048,15 @@
         "raw/download/pvtm.gov.vn/2174-qd-bct.pdf",
         "raw/ocr/2174-qd-bct-2025.ocr.txt"
       ],
+      "danh_muc_hs": {
+        "tep": "danh-muc/2174-qd-bct-2025.csv",
+        "phien_ban_ahtn": "AHTN_2022",
+        "nguon": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/2026_7_09_QD%20so%202174_QD-BCT%20kem%20Thong%20bao%20ap%20thue%20CBPG%20chinh%20thuc%20(1).pdf",
+        "trich_boi": "bee3-w37@ozvietnam",
+        "ngay": "2026-11-26",
+        "da_doi_chieu": true,
+        "ghi_chu": "Điều 1 (trang 1–2) và Mục 1.b Thông báo kèm theo (trang 3): 8 mã HS 8 số nhóm 6907.21."
+      },
       "slug": "2174-qd-bct-2025",
       "van": "e421a83a92c801e931a50e64b1dbe59440b8f9752f9a52b325b43fb658e95359",
       "bac_nguon_cao_nhat": "A",
@@ -66556,6 +67039,15 @@
         "raw/download/pvtm.gov.vn/2310-qd-bct.pdf",
         "raw/ocr/2310-qd-bct-2025.ocr.txt"
       ],
+      "danh_muc_hs": {
+        "tep": "danh-muc/2310-qd-bct-2025.csv",
+        "phien_ban_ahtn": "AHTN_2022",
+        "nguon": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD%202310%20ap%20thue%20chinh%20thuc.pdf",
+        "trich_boi": "bee3-w37@ozvietnam",
+        "ngay": "2026-11-26",
+        "da_doi_chieu": true,
+        "ghi_chu": "Điều 1 (trang 2) và Mục 1.b Thông báo kèm theo (trang 3–4): 41 mã HS 8 số sản phẩm thép mạ."
+      },
       "slug": "2310-qd-bct-2025",
       "van": "f089d144ec081afcdaf5d0892ae882cbac4f9606d0957c18d6ca60a06af900ef",
       "bac_nguon_cao_nhat": "A",
@@ -68503,6 +68995,15 @@
         "raw/download/pvtm.gov.vn/235-qd-bct.pdf",
         "raw/ocr/235-qd-bct-2023.ocr.txt"
       ],
+      "danh_muc_hs": {
+        "tep": "danh-muc/235-qd-bct-2023.csv",
+        "phien_ban_ahtn": "AHTN_2022",
+        "nguon": "https://pvtm.gov.vn/file/d735a974-72cc-4f05-806a-71660f195d5b",
+        "trich_boi": "bee3-w37@ozvietnam",
+        "ngay": "2026-11-26",
+        "da_doi_chieu": true,
+        "ghi_chu": "Điều 1 (trang 2) và Mục 1 Thông báo kèm theo (trang 4–6): 10 mã HS 8 số bàn, ghế xuất xứ Trung Quốc."
+      },
       "slug": "235-qd-bct-2023",
       "van": "be4b8154b7f46c679abbabd915ef6ae3642d9dfca725c999295ce14b791364be",
       "bac_nguon_cao_nhat": "A",
@@ -70575,6 +71076,54 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:24137-chq-nvthq-2026",
+      "so_hieu": "24137/CHQ-NVTHQ",
+      "so_hieu_khac": [
+        "24137/2026/CHQ-NVTHQ"
+      ],
+      "loai": "CONG_VAN",
+      "ten": "Về chính sách thuế nhập khẩu đối với mặt hàng hạt dưa lưới dùng làm giống",
+      "co_quan": "CHQ",
+      "ngay_ban_hanh": "2026-11-11",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "thue/mien-giam-hoan",
+        "hai-quan/so-tay-nghiep-vu"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "134/2016/NĐ-CP"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://thuvienphapluat.vn/cong-van/Xuat-nhap-khau/Cong-van-24137-CHQ-NVTHQ-2026-thue-nhap-khau-hat-dua-luoi-dung-lam-giong-732828.aspx",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://luatvietnam.vn/thue/cong-van-24137-chq-nvthq-2026-cua-cuc-hai-quan-ve-thue-nhap-khau-hat-dua-luoi-giong-455843-d6.html",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_B",
+        "pham_vi": "Công văn số 24137/CHQ-NVTHQ ban hành ngày 11-11-2026 của Cục Hải quan (Ban Nghiệp vụ thuế hải quan) hướng dẫn chính sách thuế nhập khẩu đối với hạt dưa lưới dùng làm giống theo Nghị định 134/2016/NĐ-CP; xác minh chéo qua nguồn bậc B (thuvienphapluat.vn, luatvietnam.vn).",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam",
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-01",
+          "viec_tiep": "Công văn nghiệp vụ Cục Hải quan ngày 11-11-2026; chờ trạm customs.gov.vn thu thập PDF gốc trên files.customs.gov.vn."
+        }
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#814).",
+      "slug": "24137-chq-nvthq-2026",
+      "van": "d465d6b134fec311cfe15e5e4baed724957893754988d30e460cd87752f1a2c2",
+      "bac_nguon_cao_nhat": "B",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:2414-tb-tchq-2018",
       "so_hieu": "2414/TB-TCHQ/2018",
       "loai": "THONG_BAO",
@@ -70817,6 +71366,50 @@
       "slug": "242-tb-tchq-2019",
       "van": "e6f30b70e29a272130648f15b84d1a8c2bbf9b3139ba9f19227d4537be2bf4e0",
       "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:24259-chq-gsql-2026",
+      "so_hieu": "24259/CHQ-GSQL",
+      "so_hieu_khac": [
+        "24259/2026/CHQ-GSQL"
+      ],
+      "loai": "CONG_VAN",
+      "ten": "Về việc xử lý khó khăn, vướng mắc và kiến nghị của cộng đồng doanh nghiệp",
+      "co_quan": "CHQ",
+      "ngay_ban_hanh": "2026-11-13",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/nhan-hang-hoa",
+        "hai-quan/kiem-tra-giam-sat",
+        "hai-quan/so-tay-nghiep-vu"
+      ],
+      "nguon": [
+        {
+          "url": "https://thuvienphapluat.vn/cong-van/Bo-may-hanh-chinh/Cong-van-24259-CHQ-GSQL-2026-kho-khan-vuong-mac-kien-nghi-cong-dong-doanh-nghiep-734094.aspx",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://luatvietnam.vn/xuat-nhap-khau/cong-van-24259-chq-gsql-2026-cua-cuc-hai-quan-xu-ly-kho-khan-vuong-mac-va-kien-nghi-doanh-nghiep-456247-d6.html",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_B",
+        "pham_vi": "Công văn số 24259/CHQ-GSQL ban hành ngày 13-11-2026 của Cục Hải quan phản hồi kiến nghị cộng đồng doanh nghiệp (qua VCCI) về ghi nhãn phụ và nhập khẩu song song đối với hàng hóa có ký hiệu ® trên tem nhãn; xác minh chéo qua nguồn bậc B (thuvienphapluat.vn, luatvietnam.vn).",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam",
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-01",
+          "viec_tiep": "Công văn nghiệp vụ Cục Hải quan ngày 13-11-2026; chờ trạm customs.gov.vn thu thập PDF gốc trên files.customs.gov.vn."
+        }
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#815). Hướng dẫn tháo gỡ vướng mắc về ghi nhãn phụ và nhập khẩu song song đối với hàng hóa có ký hiệu ® trên nhãn.",
+      "slug": "24259-chq-gsql-2026",
+      "van": "f9d969d45aef2349aa94dfdc1b6827c6202d10ed30cb3e92d1f2188dc3bb3711",
+      "bac_nguon_cao_nhat": "B",
       "quan_he_nguoc": {}
     },
     {
@@ -73479,6 +74072,15 @@
         "raw/download/pvtm.gov.vn/2531-qd-bct.pdf",
         "raw/ocr/2531-qd-bct-2024.ocr.txt"
       ],
+      "danh_muc_hs": {
+        "tep": "danh-muc/2531-qd-bct-2024.csv",
+        "phien_ban_ahtn": "AHTN_2022",
+        "nguon": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD%202531%20ket%20qua%20ra%20soat%20ER01_AD05.pdf",
+        "trich_boi": "bee3-w37@ozvietnam",
+        "ngay": "2026-11-26",
+        "da_doi_chieu": true,
+        "ghi_chu": "Điều 1 (trang 2) và Mục 1 Thông báo kèm theo (trang 4): 5 mã HS 8 số nhóm 7604."
+      },
       "slug": "2531-qd-bct-2024",
       "van": "edd6c9343990ac97ea6a3afb1fcee8d433349fe7d8bf158290e7986eadd4b5d3",
       "bac_nguon_cao_nhat": "A",
@@ -74039,6 +74641,43 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:26-2018-tt-bct",
+      "so_hieu": "26/2018/TT-BCT",
+      "loai": "THONG_TU",
+      "ten": "Sửa đổi, bổ sung Phụ lục IV ban hành kèm theo Thông tư số 20/2014/TT-BCT ngày 25 tháng 6 năm 2014 của Bộ Công Thương quy định thực hiện Quy tắc xuất xứ trong Hiệp định Khu vực thương mại tự do ASEAN - Hàn Quốc",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2018-09-14",
+      "hieu_luc_tu": "2018-10-29",
+      "het_hieu_luc_tu": "2026-05-01",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "xuat-xu-fta/quy-tac-xuat-xu"
+      ],
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=195375",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/11/26-bct.signed.pdf",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu thẻ vanban.chinhphu.vn (docid=195375), PDF ký số 26-bct.signed.pdf (12 trang) và Điều 40 Thông tư 49/2025/TT-BCT (registry/van-ban/49-2025-tt-bct.yaml): Thông tư 26/2018/TT-BCT ban hành ngày 14-09-2018, có hiệu lực từ ngày 29-10-2018; đã hết hiệu lực toàn bộ kể từ ngày 01-05-2026 khi bị thay thế bởi Thông tư 49/2025/TT-BCT ngày 09-09-2025 quy định Quy tắc xuất xứ hàng hóa trong Hiệp định AKFTA.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#817). Đã hết hiệu lực từ 01-05-2026, bị thay thế bởi Thông tư 49/2025/TT-BCT.",
+      "toan_van": "raw/download/datafiles.chinhphu.vn/26-2018-tt-bct.pdf",
+      "slug": "26-2018-tt-bct",
+      "van": "11aaee04c17295e0cf6536fee4748aa9443254562eb6a9525a4abffaa8b60d1e",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:26-2018-tt-bldtbxh",
       "so_hieu": "26/2018/TT-BLĐTBXH",
       "loai": "THONG_TU",
@@ -74429,6 +75068,104 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:26-2023-qh15",
+      "so_hieu": "26/2023/QH15",
+      "loai": "LUAT",
+      "ten": "Luật Căn cước",
+      "co_quan": "QH",
+      "ngay_ban_hanh": "2023-11-27",
+      "hieu_luc_tu": "2024-07-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "bo-may"
+      ],
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209628",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat26.pdf",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF nguồn bậc A trên datafiles.chinhphu.vn (luat26.pdf, Công báo số 35+36 ngày 08-01-2024) và đối chiếu thẻ vanban.chinhphu.vn (docid=209628): Luật Căn cước số 26/2023/QH15 thông qua ngày 27-11-2023; Điều 45 quy định có hiệu lực thi hành từ ngày 01-07-2024 (riêng khoản 3 Điều 46 từ 15-01-2024) và thay thế Luật Căn cước công dân số 59/2014/QH13 (sửa đổi bởi Luật 68/2020/QH14). Đối chiếu tình trạng hiện tại trên vanban.chinhphu.vn: đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Luật này quy định về Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu căn cước; thẻ căn cước, căn cước điện tử; giấy chứng nhận căn cước; quyền, nghĩa vụ, trách nhiệm của cơ quan, tổ chức, cá nhân có liên quan.",
+            "trang_pdf": 1,
+            "sha256_pdf": "8dc5ff166e941a70379516d69e3f4798f5ec859735e2e18b8bad86e831401a13"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng Luật này áp dụng đối với công dân Việt Nam; người gốc Việt Nam chưa xác định được quốc tịch đang sinh sống tại Việt Nam; cơ quan, tổ chức, cá nhân có liên quan.",
+            "trang_pdf": 1,
+            "sha256_pdf": "8dc5ff166e941a70379516d69e3f4798f5ec859735e2e18b8bad86e831401a13"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Giải thích từ ngữ Trong Luật này, các từ ngữ dưới đây được hiểu như sau: 1. Căn cước là thông tin cơ bản về nhân thân, lai lịch, nhân dạng và sinh trắc học của một người. 2. Nhân dạng là đặc điểm cá biệt và ổn định bên ngoài của một người để nhận diện, phân biệt người này với người khác. 3. Sinh trắc học là những thuộc tính vật lý, đặc điểm sinh học cá biệt và ổn định của một người để nhận diện, phân biệt người này với người khác.",
+            "trang_pdf": 1,
+            "sha256_pdf": "8dc5ff166e941a70379516d69e3f4798f5ec859735e2e18b8bad86e831401a13"
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Thu thập, cập nhật, điều chỉnh, quản lý, kết nối, chia sẻ, khai thác thông tin trong Cơ sở dữ liệu quốc gia về dân cư 1. Thông tin quy định tại Điều 9 của Luật này được thu thập, cập nhật, điều chỉnh vào Cơ sở dữ liệu quốc gia về dân cư từ tàng thư do lực lượng Công an nhân dân quản lý và Cơ sở dữ liệu căn cước, Cơ sở dữ liệu về cư trú, Cơ sở dữ liệu hộ tịch và cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành khác, cơ sở dữ liệu khác",
+            "trang_pdf": 8,
+            "sha256_pdf": "8dc5ff166e941a70379516d69e3f4798f5ec859735e2e18b8bad86e831401a13"
+          },
+          {
+            "dieu": 16,
+            "noi_dung": "Điều 16. Thu thập, cập nhật, điều chỉnh, quản lý, kết nối, chia sẻ, khai thác thông tin trong Cơ sở dữ liệu căn cước 1. Thông tin trong Cơ sở dữ liệu căn cước được thu thập, cập nhật, điều chỉnh từ các nguồn sau đây: a) Từ việc kết nối, chia sẻ thông tin với Cơ sở dữ liệu quốc gia về dân cư, cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành khác; b) Từ tàng thư căn cước; hồ sơ cấp, quản lý thẻ căn cước;",
+            "trang_pdf": 12,
+            "sha256_pdf": "8dc5ff166e941a70379516d69e3f4798f5ec859735e2e18b8bad86e831401a13"
+          },
+          {
+            "dieu": 22,
+            "noi_dung": "Điều 22. Tích hợp thông tin vào thẻ căn cước và sử dụng, khai thác thông tin được tích hợp 1. Tích hợp thông tin vào thẻ căn cước là việc bổ sung vào bộ phận lưu trữ của thẻ căn cước những thông tin ngoài thông tin về căn cước và được mã hóa. Thông tin được tích hợp theo đề nghị của công dân và phải được xác thực thông qua cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành.",
+            "trang_pdf": 16,
+            "sha256_pdf": "8dc5ff166e941a70379516d69e3f4798f5ec859735e2e18b8bad86e831401a13"
+          },
+          {
+            "dieu": 27,
+            "noi_dung": "Điều 27. Nơi làm thủ tục cấp, cấp đổi, cấp lại thẻ căn cước 1. Cơ quan quản lý căn cước của Công an huyện, quận, thị xã, thành phố thuộc tỉnh, thành phố thuộc thành phố trực thuộc Trung ương hoặc cơ quan quản lý căn cước của Công an tỉnh, thành phố trực thuộc Trung ương nơi công dân cư trú. 2. Cơ quan quản lý căn cước của Bộ Công an đối với những trường hợp do thủ trưởng cơ quan quản lý căn cước của Bộ Công an quyết định.",
+            "trang_pdf": 19,
+            "sha256_pdf": "8dc5ff166e941a70379516d69e3f4798f5ec859735e2e18b8bad86e831401a13"
+          },
+          {
+            "dieu": 33,
+            "noi_dung": "Điều 33. Giá trị sử dụng của căn cước điện tử 1. Căn cước điện tử có giá trị chứng minh về căn cước và thông tin khác đã được tích hợp vào căn cước điện tử của người được cấp căn cước điện tử để thực hiện thủ tục hành chính, dịch vụ công, các giao dịch và hoạt động khác theo nhu cầu của công dân.",
+            "trang_pdf": 23,
+            "sha256_pdf": "8dc5ff166e941a70379516d69e3f4798f5ec859735e2e18b8bad86e831401a13"
+          },
+          {
+            "dieu": 39,
+            "noi_dung": "Điều 39. Bảo vệ Cơ sở dữ liệu quốc gia về dân cư và Cơ sở dữ liệu căn cước 1. Cơ quan quản lý căn cước có trách nhiệm sau đây: a) Ứng dụng công nghệ thông tin để nhập, xử lý và kết xuất thông tin về dân cư và căn cước bảo đảm an toàn dữ liệu theo đúng các nguyên tắc, định dạng các hệ quản trị cơ sở dữ liệu; b) Bảo đảm an toàn các thiết bị thu thập, lưu trữ, truyền đưa, xử lý, trao đổi thông tin về dân cư và căn cước;",
+            "trang_pdf": 26,
+            "sha256_pdf": "8dc5ff166e941a70379516d69e3f4798f5ec859735e2e18b8bad86e831401a13"
+          },
+          {
+            "dieu": 46,
+            "noi_dung": "Điều 46. Quy định chuyển tiếp 1. Thẻ căn cước công dân đã được cấp trước ngày Luật này có hiệu lực thi hành có giá trị sử dụng đến hết thời hạn được in trên thẻ, trừ trường hợp quy định tại khoản 3 Điều này. Công dân khi có nhu cầu thì được cấp đổi sang thẻ căn cước. 2. Chứng minh nhân dân còn hạn sử dụng đến sau ngày 31 tháng 12 năm 2024 thì có giá trị sử dụng đến hết ngày 31 tháng 12 năm 2024.",
+            "trang_pdf": 30,
+            "sha256_pdf": "8dc5ff166e941a70379516d69e3f4798f5ec859735e2e18b8bad86e831401a13"
+          }
+        ]
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#802). Quy định về Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu căn cước, thẻ căn cước và căn cước điện tử.",
+      "toan_van": "raw/download/datafiles.chinhphu.vn/26-2023-qh15.pdf",
+      "slug": "26-2023-qh15",
+      "van": "1ef5b6ccd49666a68de2314b41cc84cd9f497d6241f7b3c2c944ebf667e5077e",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:26-2025-nd-cp",
@@ -75453,6 +76190,15 @@
         ]
       },
       "ghi_chu": "Kết quả rà soát cuối kỳ (ER01.AD10) biện pháp chống bán phá giá đối với sợi polyester (PFY, 6 mã HS); thay thế Quyết định 3546/QĐ-BCT từ ngày 16-10-2026.",
+      "danh_muc_hs": {
+        "tep": "danh-muc/2652-qd-bct-2026.csv",
+        "phien_ban_ahtn": "AHTN_2022",
+        "nguon": "https://moit.gov.vn/upload/2005517/fck/files/QD_2652_ap_thue_vu_viec_ER01_AD10_fd85a.pdf",
+        "trich_boi": "bee3-w37@ozvietnam",
+        "ngay": "2026-11-26",
+        "da_doi_chieu": true,
+        "ghi_chu": "Điều 1 (trang 2) và Mục 1 Thông báo kèm theo (trang 4): 6 mã HS 8 số nhóm 5402."
+      },
       "slug": "2652-qd-bct-2026",
       "van": "09e189c16d584621467be35adae36133d0ab5bcbb27a02a33b5ea0f1318ed3a6",
       "bac_nguon_cao_nhat": "A",
@@ -75991,6 +76737,42 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:27-2023-tt-bct",
+      "so_hieu": "27/2023/TT-BCT",
+      "loai": "THONG_TU",
+      "ten": "Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - dây dẫn tín hiệu nổ",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2023-12-21",
+      "hieu_luc_tu": "2024-07-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bct"
+      ],
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209375",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/27-bct.pdf",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu thẻ vanban.chinhphu.vn (docid=209375) và đọc trang 1–2 bản PDF ký số 27-bct.pdf (20 trang): ban hành ngày 21-12-2023 kèm QCVN 12-15:2023/BCT; Điều 2 quy định có hiệu lực từ ngày 01-07-2024 và bãi bỏ Thông tư 15/2012/TT-BCT ngày 12-06-2012. Đối chiếu tình trạng hiện tại trên vanban.chinhphu.vn: đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#818). Ban hành QCVN 12-15:2023/BCT về dây dẫn tín hiệu nổ.",
+      "toan_van": "raw/download/datafiles.chinhphu.vn/27-2023-tt-bct.pdf",
+      "slug": "27-2023-tt-bct",
+      "van": "2b4607c438c838cfb02fb836b80169ece66642dddd0e61900df755b52ebd18d7",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:27-2024-tt-byt",
@@ -79437,6 +80219,15 @@
         "raw/download/pvtm.gov.vn/2822-qd-bct.pdf",
         "raw/ocr/2822-qd-bct-2024.ocr.txt"
       ],
+      "danh_muc_hs": {
+        "tep": "danh-muc/2822-qd-bct-2024.csv",
+        "phien_ban_ahtn": "AHTN_2022",
+        "nguon": "https://moit.gov.vn/tin-tuc/thong-bao/bo-cong-thuong-ban-hanh-quyet-dinh-ve-ket-qua-ra-soat-cuoi-ky-ap-dung-bien-phap-chong-ban-pha-gia-doi-voi-mot-so-san-pha.html",
+        "trich_boi": "bee3-w37@ozvietnam",
+        "ngay": "2026-11-26",
+        "da_doi_chieu": true,
+        "ghi_chu": "Điều 1 (trang 3) và Mục 1 Thông báo kèm theo (trang 5): 17 mã HS 8 số thép cán phẳng được sơn (tôn màu)."
+      },
       "slug": "2822-qd-bct-2024",
       "van": "ed2823a7469769ff35310508067d195250a821e698aa46e7a8572d38e5c6505b",
       "bac_nguon_cao_nhat": "A",
@@ -82183,6 +82974,52 @@
       "toan_van": "chua_co",
       "slug": "2926-tb-tchq-2022",
       "van": "309c8cbd9866d41e8b2c720f510a4313275330407bd4b9ed4a01ad61076e044e",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:2927-qd-bct-2026",
+      "so_hieu": "2927/QĐ-BCT",
+      "so_hieu_khac": [
+        "2927/QĐ-BCT-2026"
+      ],
+      "loai": "QUYET_DINH",
+      "ten": "Về kết quả rà soát lần thứ nhất việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm cáp thép dự ứng lực có xuất xứ từ Ma-lai-xi-a, Vương quốc Thái Lan và Cộng hòa nhân dân Trung Hoa",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2026-11-04",
+      "hieu_luc_tu": "2026-11-19",
+      "het_hieu_luc_tu": "2030-01-29",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "phong-ve-thuong-mai",
+        "phong-ve-thuong-mai/chong-ban-pha-gia"
+      ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "143/QĐ-BCT",
+            "pham_vi": "Điều chỉnh mức thuế chống bán phá giá tại STT 12 Mục 3 Thông báo kèm theo QĐ 143/QĐ-BCT đối với Nhóm công ty Boxing xuống 4,47% (mã vụ việc AR01.AD17)",
+            "tu_ngay": "2026-11-19",
+            "can_cu": "Điều 1, Điều 4 và Mục 1, Mục 2, Mục 3 Thông báo kèm theo QĐ 2927/QĐ-BCT"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD2927%20ngay%204_11_26%20Ket%20qua%20ra%20soat%20AR01_AD17.pdf",
+          "truy_cap": "2026-11-26"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu trực tiếp PDF bản gốc ký số Thứ trưởng Lương Hoàng Thái trên Cổng Cục Phòng vệ thương mại (pvtm.gov.vn, 4 trang ảnh quét gồm Quyết định 2 trang và Thông báo kèm theo 2 trang, SHA-256: 50a7a57c4d9df72e7b57604498a061791e660bada62ac7379c992dbde20a975c): QĐ 2927/QĐ-BCT ban hành ngày 04-11-2026 (căn cứ Luật Quản lý ngoại thương 05/2017/QH14; NĐ 351/2026/NĐ-CP; NĐ 86/2025/NĐ-CP; TT 26/2025/TT-BCT; QĐ 2230/QĐ-BCT; QĐ 143/QĐ-BCT ngày 14-01-2025; QĐ 150/QĐ-BCT ngày 21-01-2026; QĐ 1197/QĐ-BCT ngày 22-05-2026). Điều 1 điều chỉnh mức thuế CBPG đối với Nhóm công ty Boxing trên cơ sở kết quả rà soát lần thứ nhất vụ việc cáp thép dự ứng lực từ Malaysia, Thái Lan, Trung Quốc (mã vụ việc AR01.AD17): nhà sản xuất/xuất khẩu Boxing Victory Metal Materials Co., Ltd và 03 công ty thương mại liên quan (Guangdong Longtime International Trade Co., Ltd.; Shandong Shengyili Metal Material Co., Ltd.; Newmeda Materials Co., Limited — thuộc nhóm STT 12 Mục 3 Thông báo kèm theo QĐ 143/QĐ-BCT) được điều chỉnh mức thuế CBPG từ 10,48% xuống 4,47%; Điều 3 giữ nguyên hiệu lực các Quyết định miễn trừ đã ban hành trước ngày QĐ có hiệu lực; Điều 4 có hiệu lực sau 15 ngày kể từ ngày ban hành (từ 19-11-2026) và áp dụng đến hết thời hạn của QĐ 143/QĐ-BCT (29-01-2030); Mục 4 Thông báo giữ nguyên mô tả hàng hóa, mã HS (7312.10.91, 7312.10.99) và mức thuế của các nhóm công ty khác theo QĐ 143/QĐ-BCT.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-11-26",
+        "boi": "bee3-w37@ozvietnam"
+      },
+      "ghi_chu": "Kết quả rà soát lần thứ nhất vụ việc AD17 (mã vụ việc rà soát: AR01.AD17). Văn bản chỉ điều chỉnh mức thuế CBPG của Nhóm công ty Boxing (4,47%) và dẫn chiếu mô tả hàng hóa, mã HS về Quyết định 143/QĐ-BCT (danh-muc/143-qd-bct-2025.csv) nên không tạo bảng CSV mã HS riêng.",
+      "slug": "2927-qd-bct-2026",
+      "van": "3d0161f4fe613c480438c8a570836d7b610f08f4cafa3fea0bd45296a4a0844e",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -86017,6 +86854,40 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:31-2026-tt-bct",
+      "so_hieu": "31/2026/TT-BCT",
+      "loai": "THONG_TU",
+      "ten": "Quy định về truy xuất nguồn gốc sản phẩm, hàng hóa thuộc phạm vi quản lý của Bộ Công Thương",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2026-06-11",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "quan-ly-ngoai-thuong"
+      ],
+      "nguon": [
+        {
+          "url": "https://thuvienphapluat.vn/van-ban/Thuong-mai/Thong-tu-31-2026-TT-BCT-truy-xuat-nguon-goc-san-pham-hang-hoa-thuoc-Bo-Cong-thuong-710279.aspx",
+          "truy_cap": "2026-11-26"
+        },
+        {
+          "url": "https://luatvietnam.vn/thuong-mai/thong-tu-31-2026-tt-bct-quy-dinh-truy-xuat-nguon-goc-san-pham-hang-hoa-bo-cong-thuong-437323-d1.html",
+          "truy_cap": "2026-11-26"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_THU_CAP",
+        "pham_vi": "số hiệu + tên + ngày ban hành 11-06-2026, áp dụng 01-07-2026 (TVPL bản gốc + luatvietnam); hệ thống verigoods.vn, nhóm rủi ro cao BCT",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-11-26",
+        "boi": "zcode@ozvietnam"
+      },
+      "ghi_chu": "Trinh thám đêm 26/11. Truy xuất nguồn gốc nhóm rủi ro cao BCT — nền cho NĐ 372/2026 (truy xuất toàn diện, đã có). Ghi nhận: 66/TT-BKHCN + 11/TT-BKHCN đã được sửa đúng trên main sau biên bản đóng #568.",
+      "slug": "31-2026-tt-bct",
+      "van": "801ebe988cb36db12fdc2ce5ed6e504189ef66a7ea6d7dd8b4086dc1b85dfce8",
+      "bac_nguon_cao_nhat": "B",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:3104-tb-tchq-2018",
       "so_hieu": "3104/TB-TCHQ/2018",
       "loai": "THONG_BAO",
@@ -88292,6 +89163,15 @@
         "raw/download/pvtm.gov.vn/3176-qd-bct.pdf",
         "raw/ocr/3176-qd-bct-2025.ocr.txt"
       ],
+      "danh_muc_hs": {
+        "tep": "danh-muc/3176-qd-bct-2025.csv",
+        "phien_ban_ahtn": "AHTN_2022",
+        "nguon": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD3176%20dieu%20tra%20chong%20lan%20tranh%20AC03_AD20.pdf",
+        "trich_boi": "bee3-w37@ozvietnam",
+        "ngay": "2026-11-26",
+        "da_doi_chieu": true,
+        "ghi_chu": "Điều 1 (trang 1–2) và Mục 3.b Thông báo kèm theo (trang 4): 26 mã HS 8 số đối chiếu trực tiếp từ ảnh PDF ký số (sửa lỗi OCR 7211.19.19 và 7225.30.90)."
+      },
       "slug": "3176-qd-bct-2025",
       "van": "bcd3bdc49d4bf55793747e7a91f63f1b56915c1a0dcd2e07638666a031c3ea92",
       "bac_nguon_cao_nhat": "A",
@@ -88904,6 +89784,108 @@
       "toan_van": "raw/download/congbaocdn.chinhphu.vn/32-2012-nd-cp.pdf",
       "slug": "32-2012-nd-cp",
       "van": "73e4eaaf75da647613f41c065714b3d5c51b3ea6a85fc9abad81f33509abdef4",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:32-2015-tt-bct",
+      "so_hieu": "32/2015/TT-BCT",
+      "loai": "THONG_TU",
+      "ten": "Quy định về phát triển dự án và Hợp đồng mua bán điện mẫu áp dụng cho các dự án phát điện sử dụng chất thải rắn",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2015-10-08",
+      "hieu_luc_tu": "2015-12-07",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "chua-phan-loai"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2015-tt-bct-17798.htm",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2015/10/17798/12446-1-201510631064-322015tt-bctpdf",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=181922",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF Công báo số 1063+1064 (12446-1-201510631064-322015tt-bctpdf) và đối chiếu vanban.chinhphu.vn (docid=181922): ban hành ngày 08-10-2015; Điều 14 khoản 1 quy định có hiệu lực thi hành kể từ ngày 07-12-2015. Đối chiếu tình trạng hiện tại: chưa bị bãi bỏ toàn bộ (một số nội dung được sửa đổi tại các Thông tư điện lực của Bộ Công Thương).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định về phát triển dự án phát điện sử dụng chất thải rắn nối lưới và ban hành Hợp đồng mua bán điện mẫu cho các dự án phát điện sử dụng chất thải rắn nối lưới tại Việt Nam (sau đây gọi là Hợp đồng mua bán điện mẫu).",
+            "trang_pdf": 1,
+            "sha256_pdf": "e6428d967365ee24edaa678ddce98c94628ac2e71b62644af8f36b7b5a3b9451"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với các đối tượng sau: 1. Chủ đầu tư dự án phát điện sử dụng chất thải rắn nối lưới. 2. Đơn vị quản lý và vận hành các công trình phát điện sử dụng chất thải rắn nối lưới. 3. Bên mua điện. 4. Các tổ chức phát triển dự án phát điện sử dụng chất thải rắn để kinh doanh điện. 5. Các tổ chức, cá nhân khác có liên quan.",
+            "trang_pdf": 1,
+            "sha256_pdf": "e6428d967365ee24edaa678ddce98c94628ac2e71b62644af8f36b7b5a3b9451"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Bổ sung, điều chỉnh dự án phát điện sử dụng chất thải rắn vào quy hoạch phát triển nguồn điện sử dụng chất thải rắn quốc gia 1. Chủ đầu tư dự án phát điện sử dụng chất thải rắn lập hồ sơ đề xuất dự án phát điện sử dụng chất thải rắn theo quy định của pháp luật về đầu tư xây dựng công trình gửi Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương (sau đây gọi là UBND cấp tỉnh) nơi đặt dự án.",
+            "trang_pdf": 2,
+            "sha256_pdf": "e6428d967365ee24edaa678ddce98c94628ac2e71b62644af8f36b7b5a3b9451"
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Dự án đầu tư phát điện sử dụng chất thải rắn 1. Chủ đầu tư chỉ được lập dự án đầu tư phát điện sử dụng chất thải rắn thuộc Quy hoạch phát triển nguồn điện sử dụng chất thải rắn quốc gia được phê duyệt. Nội dung dự án đầu tư phát điện sử dụng chất thải rắn theo các quy định hiện hành về quản lý đầu tư xây dựng công trình và theo quy định tại khoản 3 Điều này.",
+            "trang_pdf": 3,
+            "sha256_pdf": "e6428d967365ee24edaa678ddce98c94628ac2e71b62644af8f36b7b5a3b9451"
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Tính toán mức giá mua điện Trước ngày 30 tháng 10 hàng năm, căn cứ vào chi phí và giá điện chung của hệ thống, Tổng cục Năng lượng tính toán công suất nguồn phát điện sử dụng chất thải rắn gửi Cục Điều tiết điện lực tính toán giá điện đối với dự án phát điện sử dụng chất thải rắn cho năm tiếp theo trình Bộ trưởng Bộ Công Thương báo cáo Thủ tướng Chính phủ xem xét, quyết định.",
+            "trang_pdf": 4,
+            "sha256_pdf": "e6428d967365ee24edaa678ddce98c94628ac2e71b62644af8f36b7b5a3b9451"
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Giá mua bán điện đối với dự án phát điện sử dụng chất thải rắn nối lưới 1. Bên mua điện có trách nhiệm mua toàn bộ sản lượng điện từ các dự án phát điện sử dụng chất thải rắn nối lưới với giá mua điện tại điểm giao nhận điện (chưa bao gồm thuế giá trị gia tăng) như sau: a) Đối với các dự án phát điện đốt chất thải rắn trực tiếp là 2.114 đồng/kWh (tương đương 10,05 UScents/kWh);",
+            "trang_pdf": 4,
+            "sha256_pdf": "e6428d967365ee24edaa678ddce98c94628ac2e71b62644af8f36b7b5a3b9451"
+          },
+          {
+            "dieu": 9,
+            "noi_dung": "Điều 9. Áp dụng Hợp đồng mua bán điện mẫu cho các dự án phát điện sử dụng chất thải rắn nối lưới 1. Việc sử dụng Hợp đồng mua bán điện mẫu cho các dự án phát điện sử dụng chất thải rắn nối lưới là bắt buộc trong mua bán điện giữa các dự án phát điện sử dụng chất thải rắn nối lưới và Bên mua điện. 2. Các dự án phát điện sử dụng chất thải rắn nối lưới có toàn bộ điện năng được sản xuất từ nguồn chất thải rắn.",
+            "trang_pdf": 4,
+            "sha256_pdf": "e6428d967365ee24edaa678ddce98c94628ac2e71b62644af8f36b7b5a3b9451"
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Nội dung của Hợp đồng mua bán điện mẫu cho các dự án phát điện sử dụng chất thải rắn nối lưới 1. Nội dung Hợp đồng mua bán điện mẫu cho các dự án phát điện sử dụng chất thải rắn nối lưới quy định tại Phụ lục ban hành kèm theo Thông tư này.",
+            "trang_pdf": 5,
+            "sha256_pdf": "e6428d967365ee24edaa678ddce98c94628ac2e71b62644af8f36b7b5a3b9451"
+          },
+          {
+            "dieu": 12,
+            "noi_dung": "Điều 12. Trách nhiệm của các tổ chức, cá nhân có liên quan 1. Tập đoàn Điện lực Việt Nam có trách nhiệm tính toán đầy đủ chi phí mua điện của các dự án phát điện sử dụng chất thải rắn và đưa vào thông số đầu vào trong phương án giá bán điện hàng năm của Tập đoàn Điện lực Việt Nam, trình cấp có thẩm quyền phê duyệt.",
+            "trang_pdf": 5,
+            "sha256_pdf": "e6428d967365ee24edaa678ddce98c94628ac2e71b62644af8f36b7b5a3b9451"
+          },
+          {
+            "dieu": 14,
+            "noi_dung": "Điều 14. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 07 tháng 12 năm 2015. 2. Trong quá trình thực hiện, trường hợp có khó khăn, vướng mắc, Tổng cục Năng lượng phối hợp với các cơ quan, đơn vị có liên quan báo cáo Bộ trưởng Bộ Công Thương xem xét, sửa đổi, bổ sung Thông tư này./.",
+            "trang_pdf": 6,
+            "sha256_pdf": "e6428d967365ee24edaa678ddce98c94628ac2e71b62644af8f36b7b5a3b9451"
+          }
+        ]
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#819).",
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/32-2015-tt-bct.pdf",
+      "slug": "32-2015-tt-bct",
+      "van": "64aa8279177c5c9b6a54537a49a90041267fc3b02f87463553ea70c8a474ff2b",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -91917,6 +92899,20 @@
       "nhanh": [
         "xuat-xu-fta/quy-tac-xuat-xu"
       ],
+      "quan_he": {
+        "thay_the": [
+          {
+            "so_hieu": "38/2018/TT-BTC",
+            "tu_ngay": "2023-07-15",
+            "can_cu": "Điểm a khoản 1 Điều 23 Thông tư 33/2023/TT-BTC"
+          },
+          {
+            "so_hieu": "62/2019/TT-BTC",
+            "tu_ngay": "2023-07-15",
+            "can_cu": "Điểm b khoản 1 Điều 23 Thông tư 33/2023/TT-BTC"
+          }
+        ]
+      },
       "xac_minh": {
         "muc": "NGUON_A",
         "pham_vi": "đối chiếu thẻ vanban.chinhphu.vn (docid=208028, người ký Thứ trưởng Nguyễn Đức Chi, tệp đính kèm 33-btc.signed.pdf) và cạnh ngược trong sổ: Thông tư 33/2023/TT-BTC của Bộ trưởng Bộ Tài chính quy định về xác định xuất xứ hàng hóa xuất khẩu, nhập khẩu, ban hành ngày 31-05-2023, có hiệu lực thi hành từ ngày 15-07-2023; đối chiếu đang còn hiệu lực, đã được bổ sung khoản 10 Điều 15 kể từ ngày 22-08-2026 bởi Điều 1 Thông tư 124/2026/TT-BTC",
@@ -91992,7 +92988,7 @@
         "raw/ocr/33-2023-tt-btc.ocr.txt"
       ],
       "slug": "33-2023-tt-btc",
-      "van": "3a930305e8ffe7020baf24b7cd7fa9004ac0bd443942e82117f27d51eab30b14",
+      "van": "ff95b3199d6c8de4578a293b0c8ba6d9f0db4e5e4a17a19698d0f08dd77a79c0",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "bi_sua_doi_boi": [
@@ -95771,6 +96767,15 @@
         "raw/download/pvtm.gov.vn/3453-qd-bct.pdf",
         "raw/ocr/3453-qd-bct-2024.ocr.txt"
       ],
+      "danh_muc_hs": {
+        "tep": "danh-muc/3453-qd-bct-2024.csv",
+        "phien_ban_ahtn": "AHTN_2022",
+        "nguon": "https://moit.gov.vn/upload/2005517/fck/files/2024_12_24_Quyet_dinh_so_3453_QD_BCT_ap_thue_chinh_thuc_8a80f.pdf",
+        "trich_boi": "bee3-w37@ozvietnam",
+        "ngay": "2026-11-26",
+        "da_doi_chieu": true,
+        "ghi_chu": "Điều 1 (trang 2) và Mục 1.b Thông báo kèm theo (trang 3): 4 mã HS 8 số (7308.20.11, 7308.20.19 và 8502.31.10, 8502.31.20 khi nhập kèm tổ máy điện gió)."
+      },
       "slug": "3453-qd-bct-2024",
       "van": "4b23a31b3598bed52027fbf4217ea6e3cd5c7ba16bb3f7e4e65189d757dc2e7c",
       "bac_nguon_cao_nhat": "A",
@@ -102494,6 +103499,15 @@
         "raw/download/pvtm.gov.vn/3765-qd-bct.pdf",
         "raw/ocr/3765-qd-bct-2025.ocr.txt"
       ],
+      "danh_muc_hs": {
+        "tep": "danh-muc/3765-qd-bct-2025.csv",
+        "phien_ban_ahtn": "AHTN_2022",
+        "nguon": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/12_%20QD%203765%20gia%20han%20ap%20dung%20bien%20phap%20CBPG%20thep%20can%20nguoi.pdf",
+        "trich_boi": "bee3-w37@ozvietnam",
+        "ngay": "2026-11-26",
+        "da_doi_chieu": true,
+        "ghi_chu": "Điều 1 (trang 2) và Mục 1 Thông báo kèm theo (trang 3): đúng 20 mã HS 8 số thép các-bon cán nguội thuộc diện áp thuế (không đưa 9 mã HS thép không gỉ cán nguội 7219.32.00..7220.90.90 ở chú thích chân trang 3 vốn thuộc diện loại trừ)."
+      },
       "slug": "3765-qd-bct-2025",
       "van": "961edbf44ee0f83b104c03024d62e3e65f35b63a3ed25db1e1eb664b3e04a09e",
       "bac_nguon_cao_nhat": "A",
@@ -103593,6 +104607,128 @@
       "van": "356bccd273617aab6742356b798aa56866b65b692ddad886d252777b34f1333c",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:38-2018-tt-btc",
+      "so_hieu": "38/2018/TT-BTC",
+      "loai": "THONG_TU",
+      "ten": "Quy định về xác định xuất xứ hàng hóa xuất khẩu, nhập khẩu",
+      "co_quan": "BTC",
+      "ngay_ban_hanh": "2018-04-20",
+      "hieu_luc_tu": "2018-06-05",
+      "het_hieu_luc_tu": "2023-07-15",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "xuat-xu-fta/quy-tac-xuat-xu"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2018-tt-btc-26758.htm",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2018/4/26758/22871-1-2018737-73838-2018-tt-btc.pdf",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=194026",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF Công báo số 737+738 (22871-1-2018737-73838-2018-tt-btc.pdf), đối chiếu vanban.chinhphu.vn (docid=194026) và điểm a khoản 1 Điều 23 Thông tư 33/2023/TT-BTC (registry/van-ban/33-2023-tt-btc.yaml): ban hành ngày 20-04-2018, Điều 25 khoản 1 có hiệu lực từ 05-06-2018; đã hết hiệu lực toàn bộ kể từ ngày 15-07-2023 do bị thay thế bởi Thông tư 33/2023/TT-BTC ngày 31-05-2023.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định hồ sơ xác định trước xuất xứ, nộp chứng từ chứng nhận xuất xứ hàng hóa xuất khẩu, nhập khẩu; thủ tục, nội dung kiểm tra, xác định, xác minh xuất xứ hàng hóa xuất khẩu, nhập khẩu.",
+            "trang_pdf": 1,
+            "sha256_pdf": "59ae7ad914d4098132db32516848217e7ca3fcd6039504d6bafb03fcd2f2606e"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng 1. Người khai hải quan. 2. Cơ quan hải quan, công chức hải quan. 3. Cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa; thương nhân tự chứng nhận xuất xứ hàng hóa. 4. Tổ chức, cá nhân khác có quyền và nghĩa vụ liên quan đến xác định xuất xứ hàng hóa xuất khẩu, nhập khẩu. Chương II HỒ SƠ XÁC ĐỊNH TRƯỚC XUẤT XỨ, NỘP CHỨNG TỪ CHỨNG NHẬN XUẤT XỨ HÀNG HÓA XUẤT KHẨU, NHẬP KHẨU",
+            "trang_pdf": 2,
+            "sha256_pdf": "59ae7ad914d4098132db32516848217e7ca3fcd6039504d6bafb03fcd2f2606e"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Hồ sơ đề nghị xác định trước xuất xứ hàng hóa 1. Tổ chức, cá nhân đề nghị cơ quan hải quan xác định trước xuất xứ đối với hàng hóa dự kiến xuất khẩu, nhập khẩu theo quy định tại Điều 24 Nghị định số 08/2015/NĐ-CP ngày 21/01/2015 của Chính phủ quy định chi tiết và biện pháp thi hành Luật Hải quan về thủ tục hải quan, kiểm tra, giám sát, kiểm soát hải quan (sau đây gọi là Nghị định số 08/2015/NĐ-CP), khoản 11 Điều 1 Nghị định số",
+            "trang_pdf": 2,
+            "sha256_pdf": "59ae7ad914d4098132db32516848217e7ca3fcd6039504d6bafb03fcd2f2606e"
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Thời điểm nộp chứng từ chứng nhận xuất xứ hàng hóa nhập khẩu 1. Đối với hàng hóa quy định tại điểm a khoản 1 Điều 4 Thông tư này: a) Người khai hải quan nộp chứng từ chứng nhận xuất xứ hàng hóa tại thời điểm làm thủ tục hải quan;",
+            "trang_pdf": 6,
+            "sha256_pdf": "59ae7ad914d4098132db32516848217e7ca3fcd6039504d6bafb03fcd2f2606e"
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Thủ tục kiểm tra tại cơ sở sản xuất hàng hóa xuất khẩu 1. Ban hành Quyết định kiểm tra a) Cục trưởng Cục Hải quan tỉnh, thành phố ban hành Quyết định kiểm tra cơ sở sản xuất hàng hóa xuất khẩu theo Phụ lục III ban hành kèm theo Thông tư này; b) Quyết định kiểm tra được gửi cho người sản xuất thông qua hệ thống xử lý dữ liệu điện tử hải quan.",
+            "trang_pdf": 11,
+            "sha256_pdf": "59ae7ad914d4098132db32516848217e7ca3fcd6039504d6bafb03fcd2f2606e"
+          },
+          {
+            "dieu": 13,
+            "noi_dung": "Điều 13. Căn cứ kiểm tra, xác định xuất xứ hàng hóa nhập khẩu Cơ quan hải quan kiểm tra, xác định xuất xứ hàng hóa nhập khẩu căn cứ quy định của pháp luật về xuất xứ hàng hóa; Điều ước quốc tế mà Việt Nam là thành viên; các Thông tư hướng dẫn thực hiện các Hiệp định thương mại tự do của Bộ Công Thương;",
+            "trang_pdf": 13,
+            "sha256_pdf": "59ae7ad914d4098132db32516848217e7ca3fcd6039504d6bafb03fcd2f2606e"
+          },
+          {
+            "dieu": 15,
+            "noi_dung": "Điều 15. Kiểm tra nội dung trên chứng từ chứng nhận xuất xứ hàng hóa 1. Đối với hàng hóa nhập khẩu từ nước, nhóm nước hoặc vùng lãnh thổ không có thỏa thuận ưu đãi đặc biệt về thuế nhập khẩu trong quan hệ thương mại với Việt Nam thuộc trường hợp phải nộp chứng từ chứng nhận xuất xứ hàng hóa theo quy định tại Điều 4 Thông tư này, cơ quan hải quan kiểm tra việc khai đầy đủ các tiêu chí sau trên chứng từ chứng nhận xuất xứ hàng hóa: a) Người xuất",
+            "trang_pdf": 14,
+            "sha256_pdf": "59ae7ad914d4098132db32516848217e7ca3fcd6039504d6bafb03fcd2f2606e"
+          },
+          {
+            "dieu": 18,
+            "noi_dung": "Điều 18. Kiểm tra điều kiện vận tải trực tiếp 1. Các trường hợp sau đây được coi là vận tải trực tiếp, trừ trường hợp có quy định khác tại Điều ước quốc tế mà Việt Nam là thành viên: a) Vận chuyển trực tiếp từ lãnh thổ của nước, nhóm nước hoặc vùng lãnh thổ xuất khẩu tới lãnh thổ của nước, nhóm nước hoặc vùng lãnh thổ nhập khẩu;",
+            "trang_pdf": 17,
+            "sha256_pdf": "59ae7ad914d4098132db32516848217e7ca3fcd6039504d6bafb03fcd2f2606e"
+          },
+          {
+            "dieu": 21,
+            "noi_dung": "Điều 21. Xử lý kết quả xác minh, kiểm tra xuất xứ hàng hóa 1. Cơ quan hải quan căn cứ kết quả kiểm tra, xác minh, giải trình của người khai hải quan, của cơ quan, tổ chức cấp chứng từ chứng nhận xuất xứ hàng hóa hoặc người sản xuất, người xuất khẩu hoặc kết quả kiểm tra trực tiếp tại nước, nhóm nước hoặc vùng lãnh thổ xuất khẩu để xác định tính xác thực của chứng từ chứng nhận xuất xứ hàng hóa: a) Trường hợp người khai hải quan giải trình hoặc",
+            "trang_pdf": 22,
+            "sha256_pdf": "59ae7ad914d4098132db32516848217e7ca3fcd6039504d6bafb03fcd2f2606e"
+          },
+          {
+            "dieu": 25,
+            "noi_dung": "Điều 25. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 05 tháng 6 năm 2018. 2. Trường hợp hàng hóa nhập khẩu phải nộp chứng từ chứng nhận xuất xứ do các bộ quản lý chuyên ngành đã công bố trước ngày Thông tư này có hiệu lực thì tiếp tục thực hiện theo công bố của các bộ quản lý chuyên ngành.",
+            "trang_pdf": 27,
+            "sha256_pdf": "59ae7ad914d4098132db32516848217e7ca3fcd6039504d6bafb03fcd2f2606e"
+          }
+        ]
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#821). Đã hết hiệu lực từ 15-07-2023, bị thay thế bởi Thông tư 33/2023/TT-BTC.",
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/38-2018-tt-btc.pdf",
+      "slug": "38-2018-tt-btc",
+      "van": "5330b2a48ddf3a05ed97d090dfff50170df83be77aa38e9daf74bc151f9dc9af",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_thay_the_boi": [
+          {
+            "tu": "33/2023/TT-BTC",
+            "quan_he": "thay_the",
+            "so_hieu": "38/2018/TT-BTC",
+            "tu_ngay": "2023-07-15",
+            "can_cu": "Điểm a khoản 1 Điều 23 Thông tư 33/2023/TT-BTC"
+          }
+        ],
+        "bi_sua_doi_boi": [
+          {
+            "tu": "62/2019/TT-BTC",
+            "quan_he": "sua_doi",
+            "so_hieu": "38/2018/TT-BTC",
+            "tu_ngay": "2019-10-21",
+            "can_cu": "Điều 1, Điều 2 Thông tư 62/2019/TT-BTC"
+          }
+        ]
+      }
     },
     {
       "id": "vb:38-2018-tt-nhnn",
@@ -110860,6 +111996,56 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:412-2026-nd-cp",
+      "so_hieu": "412/2026/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định về xử phạt vi phạm hành chính trong lĩnh vực bảo vệ môi trường",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2026-11-14",
+      "hieu_luc_tu": "2026-11-14",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "xu-phat",
+        "kiem-tra-chuyen-nganh/bnnmt"
+      ],
+      "quan_he": {
+        "thay_the": [
+          {
+            "so_hieu": "45/2022/NĐ-CP",
+            "tu_ngay": "2026-11-14",
+            "can_cu": "Khoản 2 Điều 86 Nghị định 412/2026/NĐ-CP"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220307",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/412_2026_ndcp_14112026-signed.signed.pdf",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu thẻ vanban.chinhphu.vn (docid=220307) và đọc trực tiếp trang 193–194 bản PDF ký số bậc A trên datafiles.chinhphu.vn (412_2026_ndcp_14112026-signed.signed.pdf, 197 trang): ban hành ngày 14-11-2026; Điều 86 khoản 1 quy định Nghị định có hiệu lực thi hành từ ngày 14-11-2026; Điều 86 khoản 2 quy định Nghị định 45/2022/NĐ-CP ngày 07-07-2022 hết hiệu lực kể từ ngày Nghị định này có hiệu lực thi hành. Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-01",
+          "viec_tiep": "Tệp PDF ký số trên datafiles.chinhphu.vn là bản scan 197 trang nặng 32,5 MB (vượt trần 25 MB của tu-tai-toan-van); chờ bản Công báo điện tử nhẹ có lớp chữ để nạp toan_van."
+        },
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#822). Thay thế Nghị định 45/2022/NĐ-CP kể từ ngày 14-11-2026.",
+      "slug": "412-2026-nd-cp",
+      "van": "bb42a4eed0b770c413373cc534feb072f55bef8a1133768738e795783d522583",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:4124-tb-tchq-2021",
       "so_hieu": "4124/TB-TCHQ/2021",
       "loai": "THONG_BAO",
@@ -111306,6 +112492,114 @@
       "slug": "4145-tb-tchq-2018",
       "van": "0596800709562be6a5027b8dff2d796c03cb70f2684dbe64ee15bbabc37e01fe",
       "bac_nguon_cao_nhat": "C",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:415-2026-nd-cp",
+      "so_hieu": "415/2026/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định xử phạt vi phạm hành chính trong lĩnh vực khoa học và công nghệ",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2026-11-19",
+      "hieu_luc_tu": "2027-01-05",
+      "tinh_trang": "CHUA_CO_HIEU_LUC",
+      "nhanh": [
+        "xu-phat",
+        "kiem-tra-chuyen-nganh/bkhcn"
+      ],
+      "quan_he": {
+        "thay_the": [
+          {
+            "so_hieu": "51/2019/NĐ-CP",
+            "tu_ngay": "2027-01-05",
+            "can_cu": "Điểm a khoản 2 Điều 59 Nghị định 415/2026/NĐ-CP"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220324",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/415_2026_ndcp_19112026_1-signed.signed.pdf",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF ký số có lớp chữ trên datafiles.chinhphu.vn (415_2026_ndcp_19112026_1-signed.signed.pdf) và đối chiếu vanban.chinhphu.vn (docid=220324): ban hành ngày 19-11-2026; Điều 59 khoản 1 quy định có hiệu lực thi hành từ ngày 05-01-2027; điểm a khoản 2 Điều 59 thay thế Nghị định 51/2019/NĐ-CP ngày 13-06-2019 (và điểm b khoản 2 bãi bỏ Điều 3 NĐ 126/2021/NĐ-CP) kể từ ngày 05-01-2027. Tại thời điểm đối chiếu (2026-12-01) văn bản chưa tới ngày có hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh 1. Nghị định này quy định về hành vi vi phạm hành chính; hành vi vi phạm hành chính đã kết thúc và hành vi vi phạm hành chính đang thực hiện; hình thức xử phạt, mức xử phạt, các biện pháp khắc phục hậu quả, thẩm quyền lập biên bản, thẩm quyền xử phạt vi phạm hành chính; thi hành các hình thức xử phạt và biện pháp khắc phục hậu quả trong lĩnh vực khoa học và công nghệ, chuyển giao công nghệ.",
+            "trang_pdf": 1,
+            "sha256_pdf": "01486acd57c0170de4b8e78e6c4f14a836e4d579d51a0dcc9fbd6b879984708e"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng bị xử phạt 1. Đối tượng bị xử phạt bao gồm tổ chức, cá nhân Việt Nam, hộ kinh doanh, hộ gia đình, cộng đồng dân cư; tổ chức, cá nhân nước ngoài thực hiện hành vi vi phạm hành chính quy định tại Nghị định này.",
+            "trang_pdf": 2,
+            "sha256_pdf": "01486acd57c0170de4b8e78e6c4f14a836e4d579d51a0dcc9fbd6b879984708e"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Hình thức xử phạt vi phạm hành chính và biện pháp khắc phục hậu quả 1. Các hình thức xử phạt chính: a) Cảnh cáo; b) Phạt tiền.",
+            "trang_pdf": 2,
+            "sha256_pdf": "01486acd57c0170de4b8e78e6c4f14a836e4d579d51a0dcc9fbd6b879984708e"
+          },
+          {
+            "dieu": 12,
+            "noi_dung": "Điều 12. Vi phạm quy định về tuyển chọn, giao thực hiện nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo 1. Phạt tiền từ 2.000.000 đồng đến 5.000.000 đồng đối với một trong các hành vi sau đây: a) Không thực hiện hoặc thực hiện không đúng quy định việc công khai thông tin về tuyển chọn, giao trực tiếp nhiệm vụ khoa học, công nghệ và đổi mới sáng tạo;",
+            "trang_pdf": 15,
+            "sha256_pdf": "01486acd57c0170de4b8e78e6c4f14a836e4d579d51a0dcc9fbd6b879984708e"
+          },
+          {
+            "dieu": 20,
+            "noi_dung": "Điều 20. Vi phạm quy định về quản lý và sử dụng Quỹ phát triển khoa học và công nghệ 1. Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với một trong các hành vi sau đây: a) Không thực hiện hoặc thực hiện không đầy đủ chế độ báo cáo về tình hình quản lý, sử dụng Quỹ phát triển khoa học và công nghệ theo quy định;",
+            "trang_pdf": 27,
+            "sha256_pdf": "01486acd57c0170de4b8e78e6c4f14a836e4d579d51a0dcc9fbd6b879984708e"
+          },
+          {
+            "dieu": 28,
+            "noi_dung": "Điều 28. Vi phạm quy định về đánh giá hoạt động khoa học, công nghệ và đổi mới sáng tạo 1. Phạt tiền từ 2.000.000 đồng đến 5.000.000 đồng đối với một trong các hành vi sau đây: a) Cung cấp hồ sơ, tài liệu, thông tin, số liệu phục vụ công tác đánh giá hoạt động khoa học, công nghệ và đổi mới sáng tạo chậm quá thời hạn theo yêu cầu của cơ quan, tổ chức có thẩm quyền thực hiện đánh giá;",
+            "trang_pdf": 38,
+            "sha256_pdf": "01486acd57c0170de4b8e78e6c4f14a836e4d579d51a0dcc9fbd6b879984708e"
+          },
+          {
+            "dieu": 35,
+            "noi_dung": "Điều 35. Vi phạm quy định về đặt, tổ chức xét tặng giải thưởng về khoa học, công nghệ và đổi mới sáng tạo 1. Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với một trong các hành vi sau đây: a) Không thực hiện hoặc thực hiện không đầy đủ quy định về trình tự, thủ tục đặt, tổ chức xét tặng giải thưởng khoa học, công nghệ và đổi mới sáng tạo; b) Không công khai hoặc công khai không đầy đủ thông tin về giải thưởng theo quy định.",
+            "trang_pdf": 48,
+            "sha256_pdf": "01486acd57c0170de4b8e78e6c4f14a836e4d579d51a0dcc9fbd6b879984708e"
+          },
+          {
+            "dieu": 43,
+            "noi_dung": "Điều 43. Vi phạm quy định về giao kết và thực hiện hợp đồng chuyển giao công nghệ 1. Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với hành vi không lưu giữ hợp đồng chuyển giao công nghệ và các tài liệu liên quan theo quy định. 2. Phạt tiền từ 40.000.000 đồng đến 50.000.000 đồng đối với hành vi không lập hợp đồng chuyển giao công nghệ bằng văn bản hoặc hình thức khác được coi là giao dịch bằng văn bản theo quy định. 3. Phạt tiền từ 50.000.",
+            "trang_pdf": 57,
+            "sha256_pdf": "01486acd57c0170de4b8e78e6c4f14a836e4d579d51a0dcc9fbd6b879984708e"
+          },
+          {
+            "dieu": 51,
+            "noi_dung": "Điều 51. Vi phạm quy định về hỗ trợ, ưu đãi trong hoạt động chuyển giao công nghệ 1. Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với một trong các hành vi sau đây: a) Không cung cấp hoặc cung cấp không đầy đủ thông tin, hồ sơ, tài liệu liên quan đến việc hưởng, sử dụng hoặc hoàn trả các khoản hỗ trợ, ưu đãi từ hoạt động chuyển giao công nghệ theo yêu cầu của cơ quan nhà nước có thẩm quyền;",
+            "trang_pdf": 66,
+            "sha256_pdf": "01486acd57c0170de4b8e78e6c4f14a836e4d579d51a0dcc9fbd6b879984708e"
+          },
+          {
+            "dieu": 60,
+            "noi_dung": "Điều 60. Điều khoản chuyển tiếp 1. Đối với hành vi vi phạm hành chính trong lĩnh vực khoa học và công nghệ, chuyển giao công nghệ xảy ra và kết thúc trước thời điểm Nghị định này có hiệu lực thi hành mà sau đó mới bị phát hiện hoặc đang được xem xét, giải quyết thì áp dụng nguyên tắc có lợi cho tổ chức, cá nhân vi phạm hành chính.",
+            "trang_pdf": 76,
+            "sha256_pdf": "01486acd57c0170de4b8e78e6c4f14a836e4d579d51a0dcc9fbd6b879984708e"
+          }
+        ]
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#823). Có hiệu lực từ 05-01-2027, thay thế Nghị định 51/2019/NĐ-CP.",
+      "toan_van": "raw/download/datafiles.chinhphu.vn/415-2026-nd-cp.pdf",
+      "slug": "415-2026-nd-cp",
+      "van": "cb65ea94f053ab16e51c482ef9553fd1ada4f60e06ee7009f09dac37fb2dd998",
+      "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
     {
@@ -116374,6 +117668,124 @@
             "pham_vi": "toàn bộ",
             "tu_ngay": "2023-07-15",
             "can_cu": "Điều 4 khoản 2 Quyết định 15/2023/QĐ-TTg"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vb:45-2022-nd-cp",
+      "so_hieu": "45/2022/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định về xử phạt vi phạm hành chính trong lĩnh vực bảo vệ môi trường",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2022-07-07",
+      "hieu_luc_tu": "2022-08-25",
+      "het_hieu_luc_tu": "2026-11-14",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "xu-phat",
+        "kiem-tra-chuyen-nganh/bnnmt"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-45-2022-nd-cp-37540.htm",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2022/7/37540/41251-1-2022605-60645-2022-nd-cp.pdf",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2022/7/37540/41257-1-2022609-61045-2022-nd-cp.pdf",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=206083",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF Công báo số 605–610 năm 2022 (41251-1-... & 41257-1-...), đối chiếu vanban.chinhphu.vn (docid=206083) và khoản 2 Điều 86 Nghị định 412/2026/NĐ-CP (registry/van-ban/412-2026-nd-cp.yaml): ban hành ngày 07-07-2022, Điều 77 khoản 1 có hiệu lực từ 25-08-2022; đã hết hiệu lực toàn bộ kể từ ngày 14-11-2026 khi bị thay thế bởi Nghị định 412/2026/NĐ-CP ngày 14-11-2026.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "1. Nghị định này quy định các hành vi vi phạm hành chính, hình thức xử phạt, mức xử phạt, biện pháp khắc phục hậu quả đối với hành vi vi phạm hành chính, thẩm quyền lập biên bản vi phạm hành chính, thẩm quyền xử phạt vi phạm hành chính trong lĩnh vực bảo vệ môi trường.",
+            "trang_pdf": 2,
+            "sha256_pdf": "dc3602caf0e583eff4f7b3d66d2ad18dbee60315e00d5668c62902c033978b6f"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng 1. Cá nhân, tổ chức trong nước và cá nhân, tổ chức nước ngoài (sau đây gọi chung là cá nhân, tổ chức) có hành vi vi phạm hành chính trong lĩnh vực bảo vệ môi trường trong phạm vi lãnh thổ, vùng tiếp giáp lãnh hải, vùng đặc quyền kinh tế và thềm lục địa của nước Cộng hòa xã hội chủ nghĩa Việt Nam;",
+            "trang_pdf": 3,
+            "sha256_pdf": "dc3602caf0e583eff4f7b3d66d2ad18dbee60315e00d5668c62902c033978b6f"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Giải thích từ ngữ Trong Nghị định này các từ ngữ dưới đây được hiểu như sau: 1. Xả nước thải vào môi trường là việc cá nhân, tổ chức xả các loại nước thải vào môi trường đất, nước dưới đất, nước mặt, nước biển bên trong và ngoài cơ sở, khu sản xuất, kinh doanh, dịch vụ tập trung. 2. Thải bụi, khí thải vào môi trường là việc cá nhân, tổ chức làm phát sinh bụi, khí thải vào môi trường không khí.",
+            "trang_pdf": 4,
+            "sha256_pdf": "dc3602caf0e583eff4f7b3d66d2ad18dbee60315e00d5668c62902c033978b6f"
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Áp dụng quy chuẩn kỹ thuật môi trường và sử dụng thông số môi trường để xác định hành vi vi phạm hành chính, mức độ vi phạm hành chính trong lĩnh vực bảo vệ môi trường;",
+            "trang_pdf": 12,
+            "sha256_pdf": "dc3602caf0e583eff4f7b3d66d2ad18dbee60315e00d5668c62902c033978b6f"
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Vi phạm các quy định về đánh giá tác động môi trường 1. Hành vi vi phạm quy định về thực hiện quyết định phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường thuộc thẩm quyền phê duyệt của Ủy ban nhân dân cấp tỉnh hoặc thực hiện quyết định phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường thuộc thẩm quyền phê duyệt của Bộ Quốc phòng, Bộ Công an đối với dự án có tiêu chí về môi trường tương đương với dự án",
+            "trang_pdf": 16,
+            "sha256_pdf": "dc3602caf0e583eff4f7b3d66d2ad18dbee60315e00d5668c62902c033978b6f"
+          },
+          {
+            "dieu": 13,
+            "noi_dung": "Điều 13. Vi phạm quy định về bảo vệ môi trường trong trường hợp không có quyết định phê duyệt kết quả thẩm định báo cáo đánh giá tác động môi trường theo quy định 1. Dự án đầu tư, cơ sở phải lập báo cáo đánh giá tác động môi trường thuộc thẩm quyền phê duyệt của Ủy ban nhân dân cấp tỉnh hoặc thuộc thẩm quyền phê duyệt của Bộ Quốc phòng, Bộ Công an mà có tiêu chí về môi trường tương đương với dự án đầu tư, cơ sở thuộc thẩm quyền phê duyệt của Ủy",
+            "trang_pdf": 28,
+            "sha256_pdf": "dc3602caf0e583eff4f7b3d66d2ad18dbee60315e00d5668c62902c033978b6f"
+          },
+          {
+            "dieu": 15,
+            "noi_dung": "Điều 15. Vi phạm các quy định về bảo vệ môi trường tại cơ sở, khu sản xuất, kinh doanh, dịch vụ tập trung, cụm công nghiệp, làng nghề 1. Cá nhân, tổ chức có hoạt động sản xuất, kinh doanh, dịch vụ trong làng nghề vi phạm hành chính về bảo vệ môi trường bị xử phạt như đối với cá nhân, tổ chức hoạt động bên ngoài các làng nghề quy định tại Nghị định này.",
+            "trang_pdf": 34,
+            "sha256_pdf": "dc3602caf0e583eff4f7b3d66d2ad18dbee60315e00d5668c62902c033978b6f"
+          },
+          {
+            "dieu": 18,
+            "noi_dung": "Điều 18. Vi phạm các quy định về xả nước thải có chứa các thông số môi trường thông thường vào môi trường 1. Phạt cảnh cáo đối với hành vi xả nước thải vượt quy chuẩn kỹ thuật về chất thải dưới 1,1 lần (tương đương mức vượt quy chuẩn kỹ thuật là 10%).",
+            "trang_pdf": 45,
+            "sha256_pdf": "dc3602caf0e583eff4f7b3d66d2ad18dbee60315e00d5668c62902c033978b6f"
+          },
+          {
+            "dieu": 21,
+            "noi_dung": "Điều 21. Vi phạm các quy định về thải bụi, khí thải có chứa các thông số môi trường nguy hại vào môi trường 1. Phạt cảnh cáo đối với hành vi làm phát tán hóa chất, hơi dung môi hữu cơ trong khu sản xuất hoặc khu dân cư gây mùi đặc trưng của hóa chất, hơi dung môi hữu cơ đó; thải bụi, khí thải vượt quy chuẩn kỹ thuật về chất thải dưới 1,1 lần (tương đương mức vượt quy chuẩn kỹ thuật là 10%).",
+            "trang_pdf": 78,
+            "sha256_pdf": "dc3602caf0e583eff4f7b3d66d2ad18dbee60315e00d5668c62902c033978b6f"
+          },
+          {
+            "dieu": 25,
+            "noi_dung": "Điều 25. Vi phạm các quy định về bảo vệ môi trường nơi công cộng, khu đô thị, khu dân cư; vận chuyển nguyên liệu, vật liệu, hàng hóa gây ô nhiễm môi trường 1. Phạt cảnh cáo đối với hành vi không niêm yết quy định về giữ gìn vệ sinh môi trường ở nơi công cộng.",
+            "trang_pdf": 92,
+            "sha256_pdf": "dc3602caf0e583eff4f7b3d66d2ad18dbee60315e00d5668c62902c033978b6f"
+          }
+        ]
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#824). Đã hết hiệu lực từ ngày 14-11-2026, bị thay thế bởi Nghị định 412/2026/NĐ-CP.",
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/45-2022-nd-cp.pdf",
+      "slug": "45-2022-nd-cp",
+      "van": "50133514384e5212616d0a526b0a2f4370c9ce541372c9da1a29fb307a126cd1",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_thay_the_boi": [
+          {
+            "tu": "412/2026/NĐ-CP",
+            "quan_he": "thay_the",
+            "so_hieu": "45/2022/NĐ-CP",
+            "tu_ngay": "2026-11-14",
+            "can_cu": "Khoản 2 Điều 86 Nghị định 412/2026/NĐ-CP"
           }
         ]
       }
@@ -123649,6 +125061,120 @@
       }
     },
     {
+      "id": "vb:51-2019-nd-cp",
+      "so_hieu": "51/2019/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển giao công nghệ",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2019-06-13",
+      "hieu_luc_tu": "2019-08-01",
+      "het_hieu_luc_tu": "2027-01-05",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "xu-phat",
+        "kiem-tra-chuyen-nganh/bkhcn"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-51-2019-nd-cp-29107/27021.htm",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2019/6/29107/27021-1-2019507-50851-2019-nd-cp.pdf",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=197197",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF Công báo số 507+508 ngày 25-06-2019 (27021-1-2019507-50851-2019-nd-cp.pdf), đối chiếu vanban.chinhphu.vn (docid=197197) và điểm a khoản 2 Điều 59 Nghị định 415/2026/NĐ-CP (registry/van-ban/415-2026-nd-cp.yaml): ban hành ngày 13-06-2019, Điều 36 khoản 1 có hiệu lực từ 01-08-2019; hiện còn hiệu lực (đã sửa đổi một phần tại Điều 3 NĐ 126/2021/NĐ-CP) và sẽ hết hiệu lực từ ngày 05-01-2027 khi Nghị định 415/2026/NĐ-CP có hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh 1. Nghị định này quy định về hành vi vi phạm, hình thức xử phạt, mức xử phạt, biện pháp khắc phục hậu quả và thẩm quyền xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển giao công nghệ.",
+            "trang_pdf": 1,
+            "sha256_pdf": "58d8da23259ade4d261835e6160115c6fada0dbe693dd48b238cce1e4d3d52d7"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng 1. Nghị định này áp dụng cho các cá nhân, tổ chức hoạt động trong lĩnh vực khoa học và công nghệ, chuyển giao công nghệ; người có thẩm quyền lập biên bản và người có thẩm quyền xử phạt vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển giao công nghệ.",
+            "trang_pdf": 2,
+            "sha256_pdf": "58d8da23259ade4d261835e6160115c6fada0dbe693dd48b238cce1e4d3d52d7"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Hình thức xử phạt, mức phạt tiền và thẩm quyền xử phạt 1. Đối với mỗi hành vi vi phạm hành chính trong hoạt động khoa học và công nghệ, chuyển giao công nghệ, cá nhân, tổ chức phải chịu một trong các hình thức xử phạt chính là cảnh cáo hoặc phạt tiền. 2. Mức phạt tiền tối đa trong hoạt động khoa học và công nghệ, chuyển giao công nghệ đối với cá nhân là 50.000.000 đồng, đối với tổ chức là 100.000.000 đồng.",
+            "trang_pdf": 2,
+            "sha256_pdf": "58d8da23259ade4d261835e6160115c6fada0dbe693dd48b238cce1e4d3d52d7"
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Vi phạm quy định về báo cáo, đăng ký, triển khai hoạt động và giải thể tổ chức khoa học và công nghệ 1. Phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng đối với hành vi không báo cáo tình hình hoạt động theo quy định của cơ quan nhà nước có thẩm quyền.",
+            "trang_pdf": 5,
+            "sha256_pdf": "58d8da23259ade4d261835e6160115c6fada0dbe693dd48b238cce1e4d3d52d7"
+          },
+          {
+            "dieu": 13,
+            "noi_dung": "Điều 13. Vi phạm quy định về đăng ký, quản lý, sử dụng Quỹ phát triển khoa học và công nghệ 1. Phạt tiền từ 4.000.000 đồng đến 8.000.000 đồng đối với một trong các hành vi sau đây: a) Không thông báo việc thành lập Quỹ phát triển khoa học và công nghệ với cơ quan nhà nước có thẩm quyền về khoa học và công nghệ theo quy định; b) Không báo cáo việc trích, sử dụng Quỹ phát triển khoa học và công nghệ theo yêu cầu của cơ quan nhà nước có thẩm quyền.",
+            "trang_pdf": 9,
+            "sha256_pdf": "58d8da23259ade4d261835e6160115c6fada0dbe693dd48b238cce1e4d3d52d7"
+          },
+          {
+            "dieu": 17,
+            "noi_dung": "Điều 17. Vi phạm trong việc đề nghị chấp thuận chuyển giao công nghệ, thực hiện đăng ký gia hạn, sửa đổi, bổ sung nội dung chuyển giao công nghệ, cấp Giấy phép chuyển giao công nghệ 1. Phạt tiền từ 2.000.000 đồng đến 4.000.000 đồng đối với hành vi kê khai sai sự thật trong hồ sơ đề nghị chấp thuận chuyển giao công nghệ.",
+            "trang_pdf": 12,
+            "sha256_pdf": "58d8da23259ade4d261835e6160115c6fada0dbe693dd48b238cce1e4d3d52d7"
+          },
+          {
+            "dieu": 22,
+            "noi_dung": "Điều 22. Vi phạm trong việc lập và thực hiện hợp đồng chuyển giao công nghệ, hợp đồng dịch vụ chuyển giao công nghệ, nội dung chuyển giao công nghệ trong điều, khoản, phụ lục của hợp đồng, hồ sơ dự án đầu tư 1. Phạt tiền từ 12.000.000 đồng đến 20.000.000 đồng đối với hành vi không lập thành hợp đồng bằng văn bản khi chuyển giao công nghệ độc lập hoặc góp vốn bằng công nghệ.",
+            "trang_pdf": 16,
+            "sha256_pdf": "58d8da23259ade4d261835e6160115c6fada0dbe693dd48b238cce1e4d3d52d7"
+          },
+          {
+            "dieu": 26,
+            "noi_dung": "Điều 26. Vi phạm trong chuyển giao công nghệ thuộc Danh mục công nghệ hạn chế chuyển giao, công nghệ thuộc Danh mục công nghệ cấm chuyển giao 1. Phạt tiền từ 30.000.000 đồng đến 40.000.000 đồng đối với hành vi chuyển giao công nghệ thuộc Danh mục công nghệ hạn chế chuyển giao nhưng không có Giấy phép chuyển giao công nghệ.",
+            "trang_pdf": 18,
+            "sha256_pdf": "58d8da23259ade4d261835e6160115c6fada0dbe693dd48b238cce1e4d3d52d7"
+          },
+          {
+            "dieu": 31,
+            "noi_dung": "Điều 31. Thẩm quyền của Hải quan 1. Công chức Hải quan đang thi hành công vụ có quyền: a) Phạt cảnh cáo; b) Phạt tiền đến 500.000 đồng. 2. Đội trưởng thuộc Chi cục Hải quan, Đội trưởng thuộc Chi cục kiểm tra sau thông quan có quyền: a) Phạt cảnh cáo; b) Phạt tiền đến 5.000.000 đồng.",
+            "trang_pdf": 23,
+            "sha256_pdf": "58d8da23259ade4d261835e6160115c6fada0dbe693dd48b238cce1e4d3d52d7"
+          },
+          {
+            "dieu": 36,
+            "noi_dung": "Điều 36. Điều khoản thi hành 1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 8 năm 2019.",
+            "trang_pdf": 28,
+            "sha256_pdf": "58d8da23259ade4d261835e6160115c6fada0dbe693dd48b238cce1e4d3d52d7"
+          }
+        ]
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#826). Còn hiệu lực đến hết ngày 04-01-2027; từ ngày 05-01-2027 bị thay thế bởi Nghị định 415/2026/NĐ-CP.",
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/51-2019-nd-cp.pdf",
+      "slug": "51-2019-nd-cp",
+      "van": "913e6d9895f32203905a125c3c9d96c9a919290c6891edd87c3d452313eed78a",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_thay_the_boi": [
+          {
+            "tu": "415/2026/NĐ-CP",
+            "quan_he": "thay_the",
+            "so_hieu": "51/2019/NĐ-CP",
+            "tu_ngay": "2027-01-05",
+            "can_cu": "Điểm a khoản 2 Điều 59 Nghị định 415/2026/NĐ-CP"
+          }
+        ]
+      }
+    },
+    {
       "id": "vb:51-tb-tchq-2024",
       "so_hieu": "51/TB-TCHQ/2024",
       "loai": "THONG_BAO",
@@ -130068,6 +131594,49 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:558-gsql-gq4-2018",
+      "so_hieu": "558/GSQL-GQ4",
+      "so_hieu_khac": [
+        "558/2018/GSQL-GQ4"
+      ],
+      "loai": "CONG_VAN",
+      "ten": "Về việc vướng mắc khai sai mã số HS trên C/O",
+      "co_quan": "TCHQ",
+      "ngay_ban_hanh": "2018-03-01",
+      "tinh_trang": "CHUA_XAC_MINH",
+      "nhanh": [
+        "xuat-xu-fta/quy-tac-xuat-xu",
+        "hai-quan/so-tay-nghiep-vu"
+      ],
+      "nguon": [
+        {
+          "url": "https://thuvienphapluat.vn/cong-van/Xuat-nhap-khau/Cong-van-558-GSQL-GQ4-2018-vuong-mac-ve-khai-sai-ma-HS-tren-C-O-376441.aspx",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://luatvietnam.vn/xuat-nhap-khau/cong-van-558-gsql-gq4-2018-khai-sai-ma-hs-tren-c-o-278711-d6.html",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_B",
+        "pham_vi": "Công văn số 558/GSQL-GQ4 ngày 01-03-2018 của Cục Giám sát quản lý về Hải quan (Tổng cục Hải quan) giải đáp vướng mắc về khác biệt mã số HS trên C/O so với tờ khai hải quan (dẫn chiếu Điều 26 Thông tư 38/2015/TT-BTC); xác minh qua nguồn bậc B (thuvienphapluat.vn, luatvietnam.vn). Để CHUA_XAC_MINH do căn cứ xuất xứ đã chuyển sang Thông tư 33/2023/TT-BTC và Thông tư 124/2026/TT-BTC.",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam",
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-01",
+          "viec_tiep": "Công văn giải đáp cá biệt năm 2018 của Cục GSQL; chưa có PDF bậc A công khai trên customs.gov.vn."
+        }
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#827). Lưu ý khi áp dụng: quy định kiểm tra khác biệt mã số HS trên C/O hiện hành thực hiện theo Thông tư 33/2023/TT-BTC (sửa đổi bởi Thông tư 124/2026/TT-BTC).",
+      "slug": "558-gsql-gq4-2018",
+      "van": "edc70315915370ba9b44baedc1cccf7b9d535d2e06b103f7badbfd89db54d2b7",
+      "bac_nguon_cao_nhat": "B",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:5586-tb-tchq-2021",
       "so_hieu": "5586/TB-TCHQ/2021",
       "loai": "THONG_BAO",
@@ -131076,6 +132645,48 @@
       "slug": "5691-tb-tchq-2022",
       "van": "d3d25d5cbfbd7344d0c58ed198db10b1a2537d8e74dbc344c6cbd114e90c725a",
       "bac_nguon_cao_nhat": "C",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:57-2018-tt-bct",
+      "so_hieu": "57/2018/TT-BCT",
+      "loai": "THONG_TU",
+      "ten": "Quy định chi tiết một số điều của các Nghị định liên quan đến kinh doanh thuốc lá",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2018-12-26",
+      "hieu_luc_tu": "2019-02-19",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "quan-ly-ngoai-thuong/giay-phep"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "67/2013/NĐ-CP",
+          "106/2017/NĐ-CP"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://moit.gov.vn/van-ban-phap-luat/van-ban-dieu-hanh/-thong-tu-quy-dinh-chi-tiet-mot-so-dieu-cua-cac-nghi-dinh-li.html",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://moit.gov.vn/upload/2005517/20210623/_VB_1550220911615_VB_1_TT_2018_57_1.pdf",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu trang công bố trên cổng Bộ Công Thương (moit.gov.vn), đọc bản PDF gốc (_VB_1550220911615_VB_1_TT_2018_57_1.pdf, 129 trang) và đối chiếu Thông tư sửa đổi 43/2023/TT-BCT (registry/van-ban/43-2023-tt-bct.yaml): ban hành ngày 26-12-2018; Điều 22 quy định có hiệu lực từ 19-02-2019 (riêng mẫu Giấy phép sản xuất sản phẩm thuốc lá từ 01-01-2020) và bãi bỏ Thông tư 21/2013/TT-BCT. Đang còn hiệu lực (được sửa đổi, bổ sung bởi TT 53/2020/TT-BCT, TT 30/2022/TT-BCT, TT 43/2023/TT-BCT và hợp nhất tại 34/VBHN-BCT năm 2026).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#828). Hướng dẫn chi tiết kinh doanh thuốc lá (bao gồm nhập khẩu nguyên liệu thuốc lá, giấy cuốn điếu thuốc lá và máy móc chuyên ngành thuốc lá).",
+      "toan_van": "raw/download/moit.gov.vn/57-2018-tt-bct.pdf",
+      "slug": "57-2018-tt-bct",
+      "van": "449a77b32a14175b1536480b9a367cf3e3008a5df8d85736a28ee7c2243e935a",
+      "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
     {
@@ -135448,6 +137059,62 @@
       "van": "0e2be22d08b81d5403662f3f5b07c0ebe12879f6e491698b0d3b45e817060dc7",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:62-2019-tt-btc",
+      "so_hieu": "62/2019/TT-BTC",
+      "loai": "THONG_TU",
+      "ten": "Sửa đổi, bổ sung một số điều của Thông tư số 38/2018/TT-BTC ngày 20/4/2018 của Bộ trưởng Bộ Tài chính quy định về xác định xuất xứ hàng hóa xuất khẩu, nhập khẩu",
+      "co_quan": "BTC",
+      "ngay_ban_hanh": "2019-09-05",
+      "hieu_luc_tu": "2019-10-21",
+      "het_hieu_luc_tu": "2023-07-15",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "xuat-xu-fta/quy-tac-xuat-xu"
+      ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "38/2018/TT-BTC",
+            "tu_ngay": "2019-10-21",
+            "can_cu": "Điều 1, Điều 2 Thông tư 62/2019/TT-BTC"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=197976",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/09/62-btc.signed.pdf",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu thẻ vanban.chinhphu.vn (docid=197976), đọc trang 7–8 PDF ký số 62-btc.signed.pdf (8 trang) và điểm b khoản 1 Điều 23 Thông tư 33/2023/TT-BTC (registry/van-ban/33-2023-tt-btc.yaml): ban hành ngày 05-09-2019, Điều 3 khoản 1 có hiệu lực từ 21-10-2019; đã hết hiệu lực toàn bộ kể từ ngày 15-07-2023 do bị thay thế bởi Thông tư 33/2023/TT-BTC ngày 31-05-2023.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#829). Đã hết hiệu lực từ 15-07-2023, bị thay thế bởi Thông tư 33/2023/TT-BTC.",
+      "toan_van": "raw/download/datafiles.chinhphu.vn/62-2019-tt-btc.pdf",
+      "slug": "62-2019-tt-btc",
+      "van": "48b01c372388a814790793fd073be3bba77b17573d606a5b918c917c582dd6f8",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_thay_the_boi": [
+          {
+            "tu": "33/2023/TT-BTC",
+            "quan_he": "thay_the",
+            "so_hieu": "62/2019/TT-BTC",
+            "tu_ngay": "2023-07-15",
+            "can_cu": "Điểm b khoản 1 Điều 23 Thông tư 33/2023/TT-BTC"
+          }
+        ]
+      }
     },
     {
       "id": "vb:62-2024-tt-bgtvt",
@@ -140449,6 +142116,125 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:67-2013-nd-cp",
+      "so_hieu": "67/2013/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định chi tiết một số điều và biện pháp thi hành Luật phòng, chống tác hại của thuốc lá về kinh doanh thuốc lá",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2013-06-27",
+      "hieu_luc_tu": "2013-08-15",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "quan-ly-ngoai-thuong/giay-phep"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-67-2013-nd-cp-1016.htm",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2013/6/1016/3205-1-2013401-402-672013nd-cppdf",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=168332",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF Công báo số 401+402 ngày 11-07-2013 (3205-1-2013401-402-672013nd-cppdf) và đối chiếu vanban.chinhphu.vn (docid=168332): ban hành ngày 27-06-2013; Điều 51 khoản 1 có hiệu lực thi hành từ ngày 15-08-2013 và khoản 2 bãi bỏ Nghị định 119/2007/NĐ-CP. Đang còn hiệu lực (được sửa đổi, bổ sung một số điều bởi Nghị định 106/2017/NĐ-CP, Nghị định 08/2018/NĐ-CP và Nghị định 17/2020/NĐ-CP).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Quy định chi tiết một số điều và biện pháp thi hành Luật Phòng, chống tác hại của thuốc lá về kinh doanh thuốc lá về: 1. Điều kiện sản xuất, mua bán thuốc lá, chế biến nguyên liệu thuốc lá, đầu tư vùng trồng và kinh doanh nguyên liệu thuốc lá, tiêu thụ sản phẩm thuốc lá; xuất khẩu, nhập khẩu máy móc, thiết bị, nguyên phụ liệu thuốc lá và sản phẩm thuốc lá; phòng, chống buôn lậu và gian lận thương mại.",
+            "trang_pdf": 1,
+            "sha256_pdf": "9387286a2301d0f43b3541b811860648cb6fd511e9d23206beb988e105d61de5"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng 1. Nghị định này áp dụng đối với các tổ chức, cá nhân tham gia hoạt động kinh doanh thuốc lá và các hoạt động khác có liên quan đến kinh doanh thuốc lá trên lãnh thổ Việt Nam.",
+            "trang_pdf": 1,
+            "sha256_pdf": "9387286a2301d0f43b3541b811860648cb6fd511e9d23206beb988e105d61de5"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Giải thích từ ngữ Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau: 1. “Lá thuốc lá” là lá của cây thuốc lá có tên khoa học là Nicotiana tabacum L và Nicotiana rustica L là nguyên liệu đầu vào của quá trình chế biến nguyên liệu thuốc lá.",
+            "trang_pdf": 2,
+            "sha256_pdf": "9387286a2301d0f43b3541b811860648cb6fd511e9d23206beb988e105d61de5"
+          },
+          {
+            "dieu": 11,
+            "noi_dung": "Điều 11. Thẩm quyền, trình tự cấp Giấy chứng nhận đủ điều kiện đầu tư trồng cây thuốc lá, Giấy phép mua bán nguyên liệu thuốc lá 1. Thẩm quyền cấp Giấy chứng nhận đủ điều kiện đầu tư trồng cây thuốc lá, Giấy phép mua bán nguyên liệu thuốc lá.",
+            "trang_pdf": 6,
+            "sha256_pdf": "9387286a2301d0f43b3541b811860648cb6fd511e9d23206beb988e105d61de5"
+          },
+          {
+            "dieu": 17,
+            "noi_dung": "Điều 17. Điều kiện cấp Giấy phép sản xuất sản phẩm thuốc lá 1. Doanh nghiệp đang sản xuất sản phẩm thuốc lá trước thời điểm ban hành Nghị quyết số 12/2000/NQ-CP ngày 14 tháng 8 năm 2000 của Chính phủ về Chính sách quốc gia phòng, chống tác hại thuốc lá trong giai đoạn 2000 - 2010 hoặc doanh nghiệp đã được Thủ tướng Chính phủ đồng ý về chủ trương đầu tư trong trường hợp sáp nhập, liên doanh để sản xuất thuốc lá.",
+            "trang_pdf": 10,
+            "sha256_pdf": "9387286a2301d0f43b3541b811860648cb6fd511e9d23206beb988e105d61de5"
+          },
+          {
+            "dieu": 24,
+            "noi_dung": "Điều 24. Điều kiện, trình tự thủ tục đầu tư đổi mới thiết bị, công nghệ; đầu tư sản xuất thuốc lá xuất khẩu, gia công thuốc lá xuất khẩu; di chuyển địa điểm theo quy hoạch; đầu tư chế biến nguyên liệu thuốc lá 1. Các dự án đầu tư đổi mới thiết bị, công nghệ;",
+            "trang_pdf": 14,
+            "sha256_pdf": "9387286a2301d0f43b3541b811860648cb6fd511e9d23206beb988e105d61de5"
+          },
+          {
+            "dieu": 30,
+            "noi_dung": "Điều 30. Xuất khẩu, nhập khẩu sản phẩm thuốc lá nhằm mục đích thương mại 1. Việc nhập khẩu sản phẩm thuốc lá nhằm mục đích thương mại phải tuân thủ các nguyên tắc sau: a) Thực hiện thương mại nhà nước trong nhập khẩu sản phẩm thuốc lá; b) Sản phẩm thuốc lá nhập khẩu phải được dán tem thuốc lá nhập khẩu do Bộ Tài chính phát hành;",
+            "trang_pdf": 23,
+            "sha256_pdf": "9387286a2301d0f43b3541b811860648cb6fd511e9d23206beb988e105d61de5"
+          },
+          {
+            "dieu": 37,
+            "noi_dung": "Điều 37. Tem sản phẩm thuốc lá 1. Sản phẩm thuốc lá sản xuất để tiêu thụ trong nước phải dán tem trên bao gói theo quy định hiện hành của Nhà nước. 2. Sản phẩm thuốc lá sản xuất để xuất khẩu, chào hàng, triển lãm ở nước ngoài không phải dán tem theo quy định của Việt Nam. 3. Tem sản phẩm thuốc lá sản xuất để tiêu thụ tại Việt Nam chỉ được cấp cho doanh nghiệp có Giấy phép sản xuất thuốc lá.",
+            "trang_pdf": 28,
+            "sha256_pdf": "9387286a2301d0f43b3541b811860648cb6fd511e9d23206beb988e105d61de5"
+          },
+          {
+            "dieu": 43,
+            "noi_dung": "Điều 43. Thu hồi Giấy chứng nhận đủ điều kiện đầu tư trồng cây thuốc lá, Giấy phép mua bán nguyên liệu thuốc lá, Giấy phép chế biến nguyên liệu thuốc lá, Giấy phép sản xuất sản phẩm thuốc lá, Giấy phép mua bán sản phẩm thuốc lá 1. Tổ chức, cá nhân sẽ bị cơ quan có thẩm quyền thu hồi Giấy chứng nhận đủ điều kiện đầu tư trồng cây thuốc lá, Giấy phép mua bán nguyên liệu thuốc lá, Giấy phép chế biến nguyên liệu thuốc lá, Giấy phép sản xuất sản phẩm",
+            "trang_pdf": 32,
+            "sha256_pdf": "9387286a2301d0f43b3541b811860648cb6fd511e9d23206beb988e105d61de5"
+          },
+          {
+            "dieu": 51,
+            "noi_dung": "Điều 51. Hiệu lực thi hành 1. Nghị định này có hiệu lực thi hành kể từ ngày 15 tháng 8 năm 2013. 2. Bãi bỏ Nghị định số 119/2007/NĐ-CP ngày 18 tháng 7 năm 2007 của Chính phủ về sản xuất và kinh doanh thuốc lá kể từ ngày Nghị định này có hiệu lực.",
+            "trang_pdf": 35,
+            "sha256_pdf": "9387286a2301d0f43b3541b811860648cb6fd511e9d23206beb988e105d61de5"
+          }
+        ]
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#830). Nghị định gốc về điều kiện đầu tư, sản xuất, mua bán và xuất nhập khẩu nguyên liệu/sản phẩm/máy móc chuyên ngành thuốc lá.",
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/67-2013-nd-cp.pdf",
+      "slug": "67-2013-nd-cp",
+      "van": "77f79b6c45d784b64a8dc618792d6c8e7475856c4f95dada9734188c5b28d1a8",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "106/2017/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "67/2013/NĐ-CP",
+            "tu_ngay": "2017-11-01",
+            "can_cu": "Điều 1, Điều 2 Nghị định 106/2017/NĐ-CP"
+          }
+        ],
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "57/2018/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "67/2013/NĐ-CP"
+          }
+        ]
+      }
+    },
+    {
       "id": "vb:67-2026-tt-bct",
       "so_hieu": "67/2026/TT-BCT",
       "loai": "THONG_TU",
@@ -144126,6 +145912,104 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:71-2026-tt-bct",
+      "so_hieu": "71/2026/TT-BCT",
+      "loai": "THONG_TU",
+      "ten": "Quy định tiêu chí phân loại, phân hạng trung tâm logistics",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2026-11-19",
+      "hieu_luc_tu": "2027-01-08",
+      "tinh_trang": "CHUA_CO_HIEU_LUC",
+      "nhanh": [
+        "quan-ly-ngoai-thuong"
+      ],
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220328",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/71-bct.signed.pdf",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF ký số có lớp chữ trên datafiles.chinhphu.vn (71-bct.signed.pdf) và đối chiếu vanban.chinhphu.vn (docid=220328): ban hành ngày 19-11-2026; Điều 14 khoản 1 quy định Thông tư có hiệu lực thi hành kể từ ngày 08-01-2027. Tại thời điểm đối chiếu (2026-12-01) văn bản chưa tới ngày có hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định tiêu chí phân loại, phân hạng trung tâm logistics; việc tự công bố, cập nhật và khai thác thông tin trên Cơ sở dữ liệu hạ tầng thương mại quốc gia tại địa chỉ TradeNode.vn.",
+            "trang_pdf": 1,
+            "sha256_pdf": "ca8cd5a4952f9310ae96ce65189343a35c5c42a5e328dd872068b677d09a6894"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng 1. Tổ chức, cá nhân đầu tư, quản lý, vận hành, khai thác trung tâm logistics trên lãnh thổ Việt Nam. 2. Cơ quan quản lý nhà nước, đơn vị có liên quan đến phát triển, quản lý trung tâm logistics.",
+            "trang_pdf": 1,
+            "sha256_pdf": "ca8cd5a4952f9310ae96ce65189343a35c5c42a5e328dd872068b677d09a6894"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "2 1. Trung tâm logistics là khu vực có ranh giới địa lý xác định, được quy hoạch hạ tầng kỹ thuật và công nghệ đồng bộ, nơi diễn ra các hoạt động lưu trữ, gom hàng, chia tách, xử lý, thông quan (nếu có), phân phối hàng hóa và các dịch vụ logistics khác do một hoặc nhiều đơn vị cung ứng.",
+            "trang_pdf": 2,
+            "sha256_pdf": "ca8cd5a4952f9310ae96ce65189343a35c5c42a5e328dd872068b677d09a6894"
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Trung tâm logistics hạng I (cấp quốc tế/quốc gia) 1. Tiêu chí về vị trí Kết nối trực tiếp với ít nhất hai phương thức vận tải trở lên (đường bộ, đường biển, đường thủy nội địa, đường sắt, hàng không); kết nối trực tiếp với mạng lưới đường bộ cao tốc hoặc tuyến đường quốc lộ lớn.",
+            "trang_pdf": 3,
+            "sha256_pdf": "ca8cd5a4952f9310ae96ce65189343a35c5c42a5e328dd872068b677d09a6894"
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Trung tâm logistics hạng III (cấp tỉnh) 1. Tiêu chí về vị trí Kết nối trực tiếp với đường giao thông, kết nối thị trường tiêu thụ với khu vực sản xuất hoặc nguồn cung ứng tập trung trên địa bàn tỉnh. 2. Tiêu chí về quy mô a) Năng lực xử lý dưới 1 triệu tấn/năm hoặc tương đương dưới 70.000 TEU/năm hoặc tương đương dưới 10 triệu đơn hàng/năm; b) Tổng diện tích từ 03 ha đến dưới 10 ha.",
+            "trang_pdf": 4,
+            "sha256_pdf": "ca8cd5a4952f9310ae96ce65189343a35c5c42a5e328dd872068b677d09a6894"
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Phân loại trung tâm logistics 1. Các loại trung tâm logistics a) Trung tâm logistics theo phương thức vận tải (cảng biển và hàng không); b) Trung tâm logistics theo ngành hàng (nông sản, thủy sản, công nghiệp, hàng hóa đặc biệt); c) Trung tâm logistics khu chế xuất, khu thương mại tự do, phi thuế quan; d) Trung tâm logistics biên giới, cửa khẩu; đ) Trung tâm logistics thương mại điện tử.",
+            "trang_pdf": 5,
+            "sha256_pdf": "ca8cd5a4952f9310ae96ce65189343a35c5c42a5e328dd872068b677d09a6894"
+          },
+          {
+            "dieu": 9,
+            "noi_dung": "Điều 9. Đánh giá, công bố hạng, loại trung tâm logistics 1. Tổ chức, cá nhân quản lý, vận hành trung tâm logistics căn cứ tiêu chí tại Thông tư này tự đánh giá, xác định hạng, loại và công bố thông tin; chịu trách nhiệm trước pháp luật về tính chính xác của thông tin công bố. 2. Nội dung tự công bố theo Phụ lục I ban hành kèm theo Thông tư này.",
+            "trang_pdf": 5,
+            "sha256_pdf": "ca8cd5a4952f9310ae96ce65189343a35c5c42a5e328dd872068b677d09a6894"
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Cập nhật thông tin, công khai dữ liệu 1. Trong giai đoạn chưa vận hành Cơ sở dữ liệu hạ tầng thương mại quốc gia, tổ chức, cá nhân tự công bố thông tin bằng hình thức đăng tải công khai trên trang điện tử chính thức của tổ chức, cá nhân.",
+            "trang_pdf": 6,
+            "sha256_pdf": "ca8cd5a4952f9310ae96ce65189343a35c5c42a5e328dd872068b677d09a6894"
+          },
+          {
+            "dieu": 12,
+            "noi_dung": "Điều 12. Trách nhiệm của Ủy ban nhân dân cấp tỉnh 1. Chỉ đạo cơ quan quản lý nhà nước phối hợp triển khai Thông tư này trong phạm vi chức năng, nhiệm vụ, quyền hạn được giao.",
+            "trang_pdf": 6,
+            "sha256_pdf": "ca8cd5a4952f9310ae96ce65189343a35c5c42a5e328dd872068b677d09a6894"
+          },
+          {
+            "dieu": 14,
+            "noi_dung": "Điều 14. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 08 tháng 01 năm 2027. 2. Trong quá trình thực hiện, trường hợp phát sinh khó khăn, vướng mắc, các cơ quan, tổ chức, cá nhân phản ánh về Bộ Công Thương để được hướng dẫn, xem xét, giải quyết theo thẩm quyền./.",
+            "trang_pdf": 7,
+            "sha256_pdf": "ca8cd5a4952f9310ae96ce65189343a35c5c42a5e328dd872068b677d09a6894"
+          }
+        ]
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#831). Quy định tiêu chí phân loại, phân hạng trung tâm logistics, có hiệu lực từ 08-01-2027.",
+      "toan_van": "raw/download/datafiles.chinhphu.vn/71-2026-tt-bct.pdf",
+      "slug": "71-2026-tt-bct",
+      "van": "a9e61a07cf571bacd3c25261fcbbb1d1a588306418198258ed8587436e6c3b27",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:71-tb-tchq-2023",
@@ -148543,6 +150427,50 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:760-qd-chq-2025",
+      "so_hieu": "760/QĐ-CHQ",
+      "so_hieu_khac": [
+        "760/2025/QĐ-CHQ"
+      ],
+      "loai": "QUYET_DINH",
+      "ten": "Về việc ban hành Hướng dẫn trình tự, thủ tục, nghiệp vụ xử phạt vi phạm hành chính trong ngành Hải quan",
+      "co_quan": "CHQ",
+      "ngay_ban_hanh": "2025-06-20",
+      "hieu_luc_tu": "2025-06-20",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "xu-phat",
+        "hai-quan/so-tay-nghiep-vu"
+      ],
+      "nguon": [
+        {
+          "url": "https://thuvienphapluat.vn/van-ban/Xuat-nhap-khau/Quyet-dinh-760-QD-CHQ-2025-huong-dan-thu-tuc-xu-phat-vi-pham-hanh-chinh-nganh-Hai-quan-662658.aspx",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://luatvietnam.vn/vi-pham-hanh-chinh/quyet-dinh-760-qd-chq-2025-huong-dan-trinh-tu-thu-tuc-xu-phat-vi-pham-hanh-chinh-nganh-hai-quan-404199-d1.html",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_B",
+        "pham_vi": "Quyết định số 760/QĐ-CHQ ngày 20-06-2025 của Cục trưởng Cục Hải quan ban hành Hướng dẫn trình tự, thủ tục, nghiệp vụ xử phạt vi phạm hành chính trong ngành Hải quan (có hiệu lực từ ngày ký 20-06-2025, thay thế Quyết định 166/QĐ-TCHQ ngày 18-01-2021); xác minh chéo qua nguồn bậc B (thuvienphapluat.vn, luatvietnam.vn).",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam",
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-01",
+          "viec_tiep": "Quyết định hướng dẫn nghiệp vụ nội bộ ngành Hải quan ngày 20-06-2025; chưa đăng PDF bậc A công khai trên customs.gov.vn."
+        }
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#832). Thay thế Quyết định 166/QĐ-TCHQ ngày 18-01-2021.",
+      "slug": "760-qd-chq-2025",
+      "van": "9d28a28d421a0cfd003d6b60b54c55bf153c813bd6377d9df1681a8d32bddf55",
+      "bac_nguon_cao_nhat": "B",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:7628-tb-tchq-2018",
       "so_hieu": "7628/TB-TCHQ/2018",
       "loai": "THONG_BAO",
@@ -150205,6 +152133,67 @@
       }
     },
     {
+      "id": "vb:80-2018-nd-cp",
+      "so_hieu": "80/2018/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 147/2003/NĐ-CP ngày 02 tháng 12 năm 2003 của Chính phủ quy định về điều kiện, thủ tục cấp giấy phép và quản lý hoạt động của cơ sở cai nghiện ma túy tự nguyện; Nghị định số 135/2004/NĐ-CP ngày 10 tháng 6 năm 2004 của Chính phủ quy định chế độ áp dụng biện pháp đưa vào cơ sở chữa bệnh, tổ chức hoạt động của cơ sở chữa bệnh theo Pháp lệnh xử lý vi phạm hành chính và chế độ áp dụng đối với người chưa thành niên, người tự nguyện vào cơ sở chữa bệnh",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2018-05-17",
+      "hieu_luc_tu": "2018-07-05",
+      "het_hieu_luc_tu": "2022-01-01",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "chua-phan-loai"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-80-2018-nd-cp-26568.htm",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2018/5/26568/22604-1-2018679-68080-2018-nd-cp.pdf",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=193764",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF Công báo số 679+680 năm 2018 (22604-1-2018679-68080-2018-nd-cp.pdf) và đối chiếu vanban.chinhphu.vn (docid=193764): ban hành ngày 17-05-2018, Điều 3 khoản 1 có hiệu lực từ 05-07-2018; đã hết hiệu lực toàn bộ kể từ ngày 01-01-2022 theo khoản 3 Điều 97 Nghị định 116/2021/NĐ-CP ngày 21-12-2021 của Chính phủ.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Sửa đổi, bổ sung một số điều của Nghị định số 147/2003/NĐ-CP 1. Điều 21 được sửa đổi, bổ sung như sau: “Điều 21. Hợp đồng cung cấp dịch vụ cai nghiện ma túy tự nguyện 1. Giao dịch giữa người có nhu cầu cai nghiện ma túy và cơ sở cung cấp dịch vụ cai nghiện ma túy là quan hệ dân sự, được thực hiện thông qua hợp đồng cung",
+            "trang_pdf": 1,
+            "sha256_pdf": "7c2d6fa9248a3daea59bbbe725b004b39e5a66128def2590c059845e7ade03ca"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Sửa đổi, bổ sung một số điều của Nghị định số 135/2004/NĐ-CP 1. Điều 28 được sửa đổi như sau: “Điều 28. Hợp đồng cung cấp dịch vụ cai nghiện ma túy tự nguyện Hợp đồng cung cấp dịch vụ cai nghiện ma túy tự nguyện được thực hiện theo quy định tại Điều 21 Nghị định số 147/2003/NĐ-CP.”",
+            "trang_pdf": 3,
+            "sha256_pdf": "7c2d6fa9248a3daea59bbbe725b004b39e5a66128def2590c059845e7ade03ca"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Điều khoản thi hành 1. Nghị định này có hiệu lực thi hành kể từ ngày 05 tháng 7 năm 2018. 2. Bãi bỏ Điều 19, Điều 20 và Điều 22 Nghị định số 147/2003/NĐ-CP. 3. Bãi bỏ Điều 26, Điều 27 và Điều 49 Nghị định số 135/2004/NĐ-CP.",
+            "trang_pdf": 5,
+            "sha256_pdf": "7c2d6fa9248a3daea59bbbe725b004b39e5a66128def2590c059845e7ade03ca"
+          }
+        ]
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#833). Đã hết hiệu lực từ ngày 01-01-2022 (bãi bỏ tại khoản 3 Điều 97 Nghị định 116/2021/NĐ-CP).",
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/80-2018-nd-cp.pdf",
+      "slug": "80-2018-nd-cp",
+      "van": "de735a6264f8cccaa728bab622f550c0d232cf271095adfd7fefdde830a13ff7",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:80-2019-tt-btc",
       "so_hieu": "80/2019/TT-BTC",
       "loai": "THONG_TU",
@@ -150330,6 +152319,78 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:80-2022-tt-btc",
+      "so_hieu": "80/2022/TT-BTC",
+      "loai": "THONG_TU",
+      "ten": "Hướng dẫn về định mức sử dụng kinh phí từ nguồn ngân sách nhà nước và quy chế quản lý tài chính đối với hoạt động xúc tiến đầu tư",
+      "co_quan": "BTC",
+      "ngay_ban_hanh": "2022-12-30",
+      "hieu_luc_tu": "2023-02-16",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "chua-phan-loai"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-80-2022-tt-btc-38494.htm",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2022/12/38494/42890-1-202335-3680-2022-tt-btc.pdf",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=207193",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF Công báo số 35+36 ngày 18-01-2023 (42890-1-202335-3680-2022-tt-btc.pdf) và đối chiếu vanban.chinhphu.vn (docid=207193): ban hành ngày 30-12-2022; Điều 5 khoản 1 quy định có hiệu lực thi hành kể từ ngày 16-02-2023. Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng 1. Thông tư này hướng dẫn về nội dung, mức chi và quy chế quản lý, sử dụng kinh phí chi thường xuyên từ nguồn ngân sách nhà nước để thực hiện các hoạt động xúc tiến đầu tư quy định tại các Điều 88, 89 Nghị định số 31/2021/NĐ-CP ngày 26 tháng 3 năm 2021 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đầu tư.",
+            "trang_pdf": 1,
+            "sha256_pdf": "95ebe85a77cf9209dab2b944c3c50b9ae33e4dcccb0ddfc1e8e1a327f1f4fede"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Nguồn kinh phí cho hoạt động xúc tiến đầu tư 1. Nguồn chi thường xuyên của ngân sách trung ương để thực hiện các hoạt động xúc tiến đầu tư quốc gia, hoạt động xúc tiến đầu tư của các Bộ, cơ quan ở trung ương. 2. Nguồn chi thường xuyên của ngân sách địa phương để thực hiện các hoạt động xúc tiến đầu tư của địa phương theo phân cấp ngân sách nhà nước.",
+            "trang_pdf": 2,
+            "sha256_pdf": "95ebe85a77cf9209dab2b944c3c50b9ae33e4dcccb0ddfc1e8e1a327f1f4fede"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Nội dung chi và mức chi 1. Chi cho công tác nghiên cứu tiềm năng, thị trường, xu hướng và đối tác đầu tư: Thực hiện theo quy định tại Thông tư số 55/2015/TTLT-BTC-BKHCN ngày 22 tháng 4 năm 2015 của liên Bộ Tài chính và Bộ Khoa học và Công nghệ hướng dẫn định mức xây dựng, phân bổ dự toán và quyết toán kinh phí đối với nhiệm vụ khoa học và công nghệ có sử dụng ngân sách nhà nước.",
+            "trang_pdf": 2,
+            "sha256_pdf": "95ebe85a77cf9209dab2b944c3c50b9ae33e4dcccb0ddfc1e8e1a327f1f4fede"
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Lập dự toán, chấp hành và quyết toán kinh phí Việc lập dự toán, chấp hành và thanh, quyết toán kinh phí chi thường xuyên từ ngân sách nhà nước thực hiện hoạt động xúc tiến đầu tư thực hiện theo quy định của Luật ngân sách nhà nước, Điều 92 và Điều 97 Nghị định số 31/2021/NĐ-CP ngày 26 tháng 3 năm 2021 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đầu tư và các văn bản hướng dẫn.",
+            "trang_pdf": 4,
+            "sha256_pdf": "95ebe85a77cf9209dab2b944c3c50b9ae33e4dcccb0ddfc1e8e1a327f1f4fede"
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 16 tháng 02 năm 2023. 2. Chi hỗ trợ kinh phí có nguồn gốc từ ngân sách nhà nước cho cán bộ, công chức, viên chức khi tham gia triển khai các đề án xúc tiến đầu tư: Được thực hiện",
+            "trang_pdf": 4,
+            "sha256_pdf": "95ebe85a77cf9209dab2b944c3c50b9ae33e4dcccb0ddfc1e8e1a327f1f4fede"
+          }
+        ]
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#804).",
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/80-2022-tt-btc.pdf",
+      "slug": "80-2022-tt-btc",
+      "van": "01434d87a4b2be862360f76f6e359c46eeafea96bf3462a5f3bc225c57035211",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:80-2023-nd-cp",
@@ -154383,6 +156444,72 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:90-2025-nd-cp",
+      "so_hieu": "90/2025/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 17/2012/NĐ-CP ngày 13 tháng 3 năm 2012 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật kiểm toán độc lập",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2025-04-14",
+      "hieu_luc_tu": "2025-04-14",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "chua-phan-loai"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-90-2025-nd-cp-44737/56067.htm",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/4/44737/56067-1-2025667-66890-2025-nd-cp.pdf",
+          "truy_cap": "2026-12-01"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213373",
+          "truy_cap": "2026-12-01"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF Công báo số 667+668 năm 2025 (56067-1-2025667-66890-2025-nd-cp.pdf) và đối chiếu vanban.chinhphu.vn (docid=213373): ban hành ngày 14-04-2025; Điều 3 quy định có hiệu lực thi hành kể từ ngày ký (14-04-2025). Đối chiếu tình trạng hiện tại trên vanban.chinhphu.vn: đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-01",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Bổ sung một số điểm, khoản của Điều 15 của Nghị định số 17/2012/NĐ-CP, như sau: 1. Bổ sung điểm đ vào sau điểm d khoản 1 như sau: “đ. Doanh nghiệp khác có quy mô lớn theo quy định tại điểm đ khoản 1 Điều 37 Luật Kiểm toán độc lập thỏa mãn ít nhất 2 trong 3 tiêu chí sau: Có số lao động tham gia bảo hiểm xã hội bình quân năm trên 200 người trở lên, có tổng doanh thu của năm trên 300 tỷ đồng trở lên, có tổng tài sản trên 100 tỷ đồng trở lên.",
+            "trang_pdf": 1,
+            "sha256_pdf": "0bb93bbe07e034b92e8b0fd9a10185eecc93a1ca12ef3134b7c87042a7346b88"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Sửa đổi, bổ sung khoản 2 Điều 16 của Nghị định số 17/2012/NĐ-CP, như sau: “2. Kiểm toán viên hành nghề không được ký báo cáo kiểm toán cho một đơn vị được kiểm toán quá 05 năm liên tục.”. Điều 3. Hiệu lực thi hành Nghị định này có hiệu lực thi hành kể từ ngày ký.",
+            "trang_pdf": 2,
+            "sha256_pdf": "0bb93bbe07e034b92e8b0fd9a10185eecc93a1ca12ef3134b7c87042a7346b88"
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Quy định chuyển tiếp 1. Kiểm toán viên hành nghề đã ký báo cáo kiểm toán cho một đơn vị được kiểm toán trước ngày 01/01/2025 thì được tiếp tục ký báo cáo kiểm toán cho đơn vị được kiểm toán đó theo quy định tại Điều 2 Nghị định này.",
+            "trang_pdf": 2,
+            "sha256_pdf": "0bb93bbe07e034b92e8b0fd9a10185eecc93a1ca12ef3134b7c87042a7346b88"
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Trách nhiệm thi hành Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+            "trang_pdf": 3,
+            "sha256_pdf": "0bb93bbe07e034b92e8b0fd9a10185eecc93a1ca12ef3134b7c87042a7346b88"
+          }
+        ]
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#834).",
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/90-2025-nd-cp.pdf",
+      "slug": "90-2025-nd-cp",
+      "van": "65b08584f53fabf3db311fa54a436d1479d39071a61242296b773399a6f4d5e6",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:90-2025-qh15",

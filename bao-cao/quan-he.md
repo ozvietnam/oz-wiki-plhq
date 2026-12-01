@@ -1,4 +1,4 @@
-# Quan hệ cũ – mới giữa các văn bản — 2026-11-26
+# Quan hệ cũ – mới giữa các văn bản — 2026-12-01
 
 Mũi tên đi từ văn bản MỚI tới văn bản bị tác động. Sinh tự động bằng `node tools/dung.mjs`.
 
@@ -58,6 +58,7 @@ flowchart LR
   n_39_2018_TT_BTC["39/2018/TT-BTC<br/>còn hiệu lực"]
   n_126_2021_N__CP["126/2021/NĐ-CP<br/>còn hiệu lực"]
   n_99_2013_N__CP["99/2013/NĐ-CP<br/>còn hiệu lực"]
+  n_13_2020_TT_BTC["13/2020/TT-BTC<br/>còn hiệu lực"]
   n_131_2013_N__CP["131/2013/NĐ-CP<br/>còn hiệu lực"]
   n_47_2009_N__CP["47/2009/NĐ-CP<br/>hết hiệu lực"]
   n_109_2011_N__CP["109/2011/NĐ-CP<br/>hết hiệu lực"]
@@ -126,6 +127,7 @@ flowchart LR
   n_121_2025_TT_BTC -->|sửa đổi từ 2026-02-01| n_38_2015_TT_BTC
   n_121_2025_TT_BTC -->|sửa đổi từ 2026-02-01| n_39_2018_TT_BTC
   n_126_2021_N__CP -->|sửa đổi từ 2022-03-01| n_99_2013_N__CP
+  n_13_2020_TT_BTC -->|sửa đổi từ 2020-04-20| n_13_2015_TT_BTC
   n_131_2013_N__CP -->|thay thế từ 2013-12-15| n_47_2009_N__CP
   n_131_2013_N__CP -->|thay thế từ 2013-12-15| n_109_2011_N__CP
   n_154_2026_TT_BTC -->|sửa đổi từ 2027-01-01| n_80_2019_TT_BTC
@@ -560,6 +562,8 @@ flowchart LR
   n_438_CHQ_NVTHQ["438/CHQ-NVTHQ<br/>hết hiệu lực"]
   n_2652_Q__BCT["2652/QĐ-BCT<br/>còn hiệu lực"]
   n_3546_Q__BCT["3546/QĐ-BCT<br/>hết hiệu lực"]
+  n_2927_Q__BCT["2927/QĐ-BCT<br/>còn hiệu lực"]
+  n_143_Q__BCT["143/QĐ-BCT<br/>còn hiệu lực"]
   n_662_Q__BCT["662/QĐ-BCT<br/>hết hiệu lực"]
   n_86_2025_N__CP["86/2025/NĐ-CP<br/>còn hiệu lực"]
   n_10_2018_N__CP["10/2018/NĐ-CP<br/>hết hiệu lực"]
@@ -576,6 +580,7 @@ flowchart LR
   n_2174_Q__BCT -->|thay thế Kết thúc giai đoạn điều tra khởi xướng tại Quyết định 2333/QĐ-BCT và chuyển sang áp dụng thuế chống bán phá giá chính thức đối với vụ việc AD23 từ 2026-09-22| n_2333_Q__BCT
   n_2177_CHQ_NVTHQ -->|sửa đổi từ 2025-04-16| n_438_CHQ_NVTHQ
   n_2652_Q__BCT -->|thay thế Kết thúc rà soát cuối kỳ vụ việc ER01.AD10 và ban hành kết quả rà soát lần thứ hai / cuối kỳ áp dụng biện pháp chống bán phá giá sợi polyester từ 2026-10-16| n_3546_Q__BCT
+  n_2927_Q__BCT -->|sửa đổi Điều chỉnh mức thuế chống bán phá giá tại STT 12 Mục 3 Thông báo kèm theo QĐ 143/QĐ-BCT đối với Nhóm công ty Boxing xuống 4,47% (mã vụ việc AR01.AD17) từ 2026-11-19| n_143_Q__BCT
   n_662_Q__BCT -->|sửa đổi từ 2025-03-27| n_1578_Q__BCT
   n_662_Q__BCT -->|sửa đổi từ 2025-03-27| n_2961_Q__BCT
   n_662_Q__BCT -->|sửa đổi từ 2025-03-27| n_1989_Q__BCT
@@ -606,6 +611,8 @@ flowchart LR
   n_41_2019_TT_BCT["41/2019/TT-BCT<br/>hết hiệu lực một phần"]
   n_10_2022_TT_BTTTT["10/2022/TT-BTTTT<br/>còn hiệu lực"]
   n_13_2018_TT_BTTTT["13/2018/TT-BTTTT<br/>hết hiệu lực một phần"]
+  n_106_2017_N__CP["106/2017/NĐ-CP<br/>còn hiệu lực"]
+  n_67_2013_N__CP["67/2013/NĐ-CP<br/>còn hiệu lực"]
   n_11_2018_TT_BTTTT["11/2018/TT-BTTTT<br/>còn hiệu lực"]
   n_31_2015_TT_BTTTT["31/2015/TT-BTTTT<br/>hết hiệu lực một phần"]
   n_11_2026_TT_BXD["11/2026/TT-BXD<br/>còn hiệu lực"]
@@ -665,6 +672,7 @@ flowchart LR
   n_08_2023_TT_BCT -->|sửa đổi Phụ lục I, Phụ lục II (và các phụ lục khác theo Điều 1) từ 2023-05-16| n_12_2018_TT_BCT
   n_08_2023_TT_BCT -->|sửa đổi từ 2023-05-16| n_41_2019_TT_BCT
   n_10_2022_TT_BTTTT -->|sửa đổi từ 2022-09-15| n_13_2018_TT_BTTTT
+  n_106_2017_N__CP -->|sửa đổi từ 2017-11-01| n_67_2013_N__CP
   n_11_2018_TT_BTTTT -->|sửa đổi Điều 3 và Phụ lục số 01 từ 2018-11-30| n_31_2015_TT_BTTTT
   n_11_2026_TT_BXD -->|thay thế từ 2026-06-01| n_04_2021_TT_BXD
   n_12_2018_TT_BCT -->|bãi bỏ từ 2018-06-15| n_04_2014_TT_BCT
@@ -853,6 +861,10 @@ flowchart LR
   n_09_1998_QH10["09/1998/QH10<br/>hết hiệu lực"]
   n_282_2025_N__CP["282/2025/NĐ-CP<br/>còn hiệu lực"]
   n_144_2021_N__CP["144/2021/NĐ-CP<br/>hết hiệu lực"]
+  n_412_2026_N__CP["412/2026/NĐ-CP<br/>còn hiệu lực"]
+  n_45_2022_N__CP["45/2022/NĐ-CP<br/>hết hiệu lực"]
+  n_415_2026_N__CP["415/2026/NĐ-CP<br/>chưa có hiệu lực"]
+  n_51_2019_N__CP["51/2019/NĐ-CP<br/>còn hiệu lực"]
   n_58_2005_QH11["58/2005/QH11<br/>hết hiệu lực"]
   n_90_2020_TT_BTC["90/2020/TT-BTC<br/>hết hiệu lực"]
   n_155_2016_TT_BTC["155/2016/TT-BTC<br/>hết hiệu lực"]
@@ -862,6 +874,8 @@ flowchart LR
   n_23_VBHN_BTC -->|hợp nhất| n_102_2021_N__CP
   n_26_2004_QH11 -->|sửa đổi từ 2004-10-01| n_09_1998_QH10
   n_282_2025_N__CP -->|thay thế toàn bộ từ 2025-12-15| n_144_2021_N__CP
+  n_412_2026_N__CP -->|thay thế từ 2026-11-14| n_45_2022_N__CP
+  n_415_2026_N__CP -->|thay thế từ 2027-01-05| n_51_2019_N__CP
   n_58_2005_QH11 -->|sửa đổi từ 2006-06-01| n_09_1998_QH10
   n_90_2020_TT_BTC -->|thay thế từ 2020-12-26| n_155_2016_TT_BTC
 ```
@@ -883,6 +897,8 @@ flowchart LR
   n_12_2018_TT_BCT["12/2018/TT-BCT<br/>hết hiệu lực một phần"]
   n_11_2015_TT_BCT["11/2015/TT-BCT<br/>còn hiệu lực"]
   n_01_2026_TT_BCT["01/2026/TT-BCT<br/>còn hiệu lực"]
+  n_38_2018_TT_BTC["38/2018/TT-BTC<br/>hết hiệu lực"]
+  n_62_2019_TT_BTC["62/2019/TT-BTC<br/>hết hiệu lực"]
   n_48_2026_VBHN_BCT["48/2026/VBHN-BCT<br/>còn hiệu lực"]
   n_124_2026_TT_BTC -->|sửa đổi bổ sung khoản 10 Điều 15 từ 2026-08-22| n_33_2023_TT_BTC
   n_126_Q__TTg -->|thay thế từ 2026-01-16| n_1175_Q__TTg
@@ -892,7 +908,10 @@ flowchart LR
   n_26_2026_TT_BCT -->|sửa đổi từ 2026-05-29| n_12_2018_TT_BCT
   n_26_2026_TT_BCT -->|sửa đổi từ 2026-05-29| n_11_2015_TT_BCT
   n_26_2026_TT_BCT -->|sửa đổi từ 2026-05-29| n_01_2026_TT_BCT
+  n_33_2023_TT_BTC -->|thay thế từ 2023-07-15| n_38_2018_TT_BTC
+  n_33_2023_TT_BTC -->|thay thế từ 2023-07-15| n_62_2019_TT_BTC
   n_48_2026_VBHN_BCT -->|hợp nhất| n_40_2025_TT_BCT
   n_48_2026_VBHN_BCT -->|hợp nhất| n_26_2026_TT_BCT
+  n_62_2019_TT_BTC -->|sửa đổi từ 2019-10-21| n_38_2018_TT_BTC
 ```
 
