@@ -511,7 +511,9 @@ export async function chayTuTaiToanVan({
   _kiemTraRegistry = null,
 } = {}) {
   const soRegistry = napSo(root);
-  const discovery = timUngVienTuTai({ root, limit, slug, so: soRegistry, coPdftotext, docPdf });
+  const pdfToolReady = typeof docPdf === 'function' ? true : coPdftotext;
+  const unzipToolReady = typeof docDocx === 'function' ? true : coUnzip;
+  const discovery = timUngVienTuTai({ root, limit, slug, so: soRegistry, coPdftotext: pdfToolReady, docPdf });
   const maxBytes = maxFileMb * 1024 * 1024;
 
   const da_xu_ly = [];
@@ -705,9 +707,9 @@ export async function chayTuTaiToanVan({
                 root,
                 slugs: [doc._slug],
                 write: true,
-                coPdftotext,
+                coPdftotext: pdfToolReady,
                 docPdf,
-                coUnzip,
+                coUnzip: unzipToolReady,
                 docDocx,
               });
           const trichItem = trichRes?.ket_qua?.[0];
@@ -737,7 +739,7 @@ export async function chayTuTaiToanVan({
               });
               continue;
             }
-            // Nhóm 1 vừa tải được toàn văn đọc được (VD Công văn không có Điều N) -> kiểm tra YAML rồi giữ toan_van
+            // Nhóm 1 vừa tải được toàn văn đọc được (VD Công văn không có cấu trúc Điều N) -> kiểm tra YAML rồi giữ toan_van
           } else if (st !== 'DA_GHI') {
             snap.restore();
             that_bai.push({
@@ -757,7 +759,7 @@ export async function chayTuTaiToanVan({
         // Bước 3: Kiểm chứng bằng kiem-tra-dieu-khoan.mjs
         const ktRes = typeof _kiemTraDieuKhoan === 'function'
           ? await _kiemTraDieuKhoan({ root, slug: doc._slug, file: doc._file, soHieu: currentDoc.so_hieu || null })
-          : kiemTraDieuKhoan(napSo(root), { root, coPdftotext, docPdf });
+          : kiemTraDieuKhoan(napSo(root), { root, coPdftotext: pdfToolReady, docPdf });
 
         const relJsonl = `data/dieu-khoan-day-du/${doc._slug}.dieu.jsonl`;
         const docErrors = (ktRes?.loi || []).filter((e) =>

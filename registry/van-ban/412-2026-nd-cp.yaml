@@ -1,0 +1,32 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 412/2026/NĐ-CP
+loai: NGHI_DINH
+ten: Quy định về xử phạt vi phạm hành chính trong lĩnh vực bảo vệ môi trường
+co_quan: CP
+ngay_ban_hanh: '2026-11-14'
+hieu_luc_tu: '2026-11-14'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - xu-phat
+  - kiem-tra-chuyen-nganh/bnnmt
+quan_he:
+  thay_the:
+    - so_hieu: 45/2022/NĐ-CP
+      tu_ngay: '2026-11-14'
+      can_cu: Khoản 2 Điều 86 Nghị định 412/2026/NĐ-CP
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220307
+    truy_cap: '2026-12-01'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/412_2026_ndcp_14112026-signed.signed.pdf
+    truy_cap: '2026-12-01'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=220307) và đọc trực tiếp trang 193–194 bản PDF ký số bậc A trên datafiles.chinhphu.vn (412_2026_ndcp_14112026-signed.signed.pdf, 197 trang): ban hành ngày 14-11-2026; Điều 86 khoản 1 quy định Nghị định có hiệu lực thi hành từ ngày 14-11-2026; Điều 86 khoản 2 quy định Nghị định 45/2022/NĐ-CP ngày 07-07-2022 hết hiệu lực kể từ ngày Nghị định này có hiệu lực thi hành. Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  chan:
+    ma: THIEU_PDF_A
+    ngay: '2026-12-01'
+    viec_tiep: Tệp PDF ký số trên datafiles.chinhphu.vn là bản scan 197 trang nặng 32,5 MB (vượt trần 25 MB của tu-tai-toan-van); chờ bản Công báo điện tử nhẹ có lớp chữ để nạp toan_van.
+  ngay: '2026-12-01'
+  boi: antigravity@ozvietnam
+ghi_chu: Đáp ứng nhu cầu tra cứu thực tế (#822). Thay thế Nghị định 45/2022/NĐ-CP kể từ ngày 14-11-2026.

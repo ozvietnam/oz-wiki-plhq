@@ -1,0 +1,29 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 1828/QĐ-CHQ
+so_hieu_khac:
+  - 1828/2026/QĐ-CHQ
+loai: QUYET_DINH
+ten: Về việc ban hành Quy trình kiểm tra xuất xứ hàng hóa xuất khẩu, nhập khẩu sau khi hàng hóa đã được thông quan
+co_quan: CHQ
+ngay_ban_hanh: '2026-11-12'
+tinh_trang: CHUA_XAC_MINH
+nhanh:
+  - xuat-xu-fta/quy-tac-xuat-xu
+  - hai-quan/kiem-tra-giam-sat
+  - hai-quan/so-tay-nghiep-vu
+nguon:
+  - url: https://thuvienphapluat.vn/van-ban/Xuat-nhap-khau/Quyet-dinh-1828-QD-CHQ-2026-Quy-trinh-kiem-tra-xuat-xu-hang-hoa-xuat-nhap-khau-sau-khi-da-duoc-thong-quan-734179.aspx
+    truy_cap: '2026-12-01'
+  - url: https://luatvietnam.vn/xuat-nhap-khau/quyet-dinh-1828-qd-chq-2026-quy-trinh-kiem-tra-xuat-xu-hang-hoa-xuat-nhap-khau-sau-thong-quan-456235-d1.html
+    truy_cap: '2026-12-01'
+xac_minh:
+  muc: NGUON_B
+  pham_vi: Số hiệu 1828/QĐ-CHQ ban hành ngày 12-11-2026 bởi Cục Hải quan, có hiệu lực từ ngày 15-12-2026, xác minh chéo qua nguồn bậc B (thuvienphapluat.vn, luatvietnam.vn). Tại thời điểm 2026-12-01 văn bản chưa tới ngày có hiệu lực và chưa có link PDF bậc A trực tiếp ngoài SPA customs.gov.vn.
+  hieu_luc_da_doi_chieu: false
+  ngay: '2026-12-01'
+  boi: antigravity@ozvietnam
+  chan:
+    ma: THIEU_PDF_A
+    ngay: '2026-12-01'
+    viec_tiep: Quyết định quy trình nội bộ Cục Hải quan ban hành 12-11-2026; chờ trạm customs.gov.vn (headless Playwright) thu thập link PDF trên files.customs.gov.vn.
+ghi_chu: Đáp ứng nhu cầu tra cứu thực tế (#812). Quy trình hậu kiểm xuất xứ hàng hóa XNK sau thông quan dựa trên quản lý rủi ro, áp dụng từ 15-12-2026.
