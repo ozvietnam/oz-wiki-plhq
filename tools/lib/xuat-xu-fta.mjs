@@ -1,13 +1,14 @@
-// Sổ đăng ký & dựng gói dist/xuat-xu-fta.json (chuan_fta: fta-psr@1, lop_du_lieu: LUAT).
-// Ranh giới tuyệt đối: chỉ giữ sự thật pháp lý (mã FTA, mẫu C/O, tự chứng nhận, văn bản gốc) — không chứa thuế suất FTA.
-import { readFileSync, existsSync } from 'node:fs';
+// Sổ đăng ký & dựng gói dist/xuat-xu-fta.json (chuan_fta: fta-psr@2, lop_du_lieu: LUAT).
+// Ranh giới tuyệt đối: chỉ giữ sự thật pháp lý (mã FTA, mẫu C/O, tự chứng nhận, quy tắc thẩm định C/O, PSR theo mã HS, văn bản gốc) — không chứa thuế suất FTA.
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import yaml from 'js-yaml';
-import { ROOT, khoa, bacNguon, homNay, LUOC_DO_PHIEN_BAN } from './registry.mjs';
-import { LOP_DU_LIEU, tinhVanTay } from './van-tay.mjs';
+import { ROOT, khoa, bacNguon, boDau, homNay, LUOC_DO_PHIEN_BAN } from './registry.mjs';
+import { LOP_DU_LIEU, tinhVanTay, idDieuKhoan, nutBieuHs } from './van-tay.mjs';
 import { chuanHoaTaiNgay, tinhTinhTrangTaiNgay } from './hieu-luc-theo-ngay.mjs';
+import { docCsv } from './danh-muc.mjs';
 
-export const CHUAN_FTA = 'fta-psr@1';
+export const CHUAN_FTA = 'fta-psr@2';
 export const GIAY_PHEP = 'CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/';
 export const MIEN_TRU = 'Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.';
 
@@ -19,9 +20,59 @@ export const VAI_TRO_VAN_BAN_FTA = Object.freeze([
   'THU_TUC',
 ]);
 
+export const COT_PSR = Object.freeze([
+  'ma_hs',
+  'cap_ma',
+  'tieu_chi',
+  'cong_thuc',
+  'mo_ta_hang',
+  'phien_ban_hs',
+  'so_hieu_nguon',
+  'hieu_luc_tu',
+  'het_hieu_luc_tu',
+  'ghi_chu',
+]);
+
+export const TIEU_CHI_PSR = Object.freeze([
+  'WO',
+  'PE',
+  'CC',
+  'CTH',
+  'CTSH',
+  'RVC',
+  'RVC_HOAC_CTH',
+  'RVC_HOAC_CTSH',
+  'RVC_HOAC_CC',
+  'SP',
+  'KET_HOP',
+]);
+
+export const PHIEN_BAN_HS_PSR = Object.freeze([
+  'HS_2017',
+  'HS_2022',
+]);
+
+export const MA_QUY_TAC_CO_BAT_BUOC = Object.freeze([
+  'HOA_DON_BEN_THU_BA',
+  'VAN_CHUYEN_TRUC_TIEP_QUA_CANH',
+  'CO_GIAP_LUNG',
+  'CAP_SAU_VA_BAN_SAO',
+  'SAI_KHAC_NHO_VA_LECH_MA_HS',
+  'DE_MINIMIS_VA_CONG_GOP',
+  'TU_CHUNG_NHAN_XUAT_XU',
+  'NOP_BO_SUNG_HOAN_THUE',
+]);
+
 const VAI_TRO_SET = new Set(VAI_TRO_VAN_BAN_FTA);
+const TIEU_CHI_SET = new Set(TIEU_CHI_PSR);
+const PHIEN_BAN_HS_SET = new Set(PHIEN_BAN_HS_PSR);
+
 const RE_NGAY = /^(\d{4})-(\d{2})-(\d{2})$/;
 const RE_MA_FTA = /^[A-Z0-9-]+$/;
+const RE_MA_QUY_TAC_CO = /^[A-Z0-9_]+$/;
+const RE_ID_DIEU = /^vb:([a-z0-9-]+):d:(\d+)(?::k:(\d+))?(?::dm:([a-z0-9]+))?$/;
+const RE_MA_HS_PSR = /^(\d{2}|\d{4}|\d{6})$/;
+const RE_MA_HS_TRA = /^(\d{4}|\d{6}|\d{8})$/;
 const TRUONG_CAM_THUE = new Set(['thue_suat', 'bieu_thue_chi_tiet', 'ma_hs_thue', 'muc_thue']);
 
 function laNgayHopLe(v) {
@@ -33,6 +84,40 @@ function laNgayHopLe(v) {
   const d = Number(m[3]);
   const dt = new Date(Date.UTC(y, mo - 1, d));
   return dt.getUTCFullYear() === y && dt.getUTCMonth() === mo - 1 && dt.getUTCDate() === d;
+}
+
+function chuanHoaKhopNguyenVan(text) {
+  return String(text ?? '')
+    .normalize('NFC')
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    .trim();
+}
+
+function docBanDoDieuJsonl(root, slug, cache) {
+  if (cache.has(slug)) return cache.get(slug);
+  const tep = join(root, 'data', 'dieu-khoan-day-du', `${slug}.dieu.jsonl`);
+  if (!existsSync(tep)) {
+    cache.set(slug, null);
+    return null;
+  }
+  const byId = new Map();
+  const raw = readFileSync(tep, 'utf8');
+  for (const line of raw.split(/\r?\n/)) {
+    const s = line.trim();
+    if (!s) continue;
+    try {
+      const rec = JSON.parse(s);
+      if (rec && typeof rec === 'object' && !Array.isArray(rec) && Number.isInteger(rec.dieu) && typeof rec.noi_dung === 'string') {
+        const id = idDieuKhoan(slug, rec.dieu, rec.khoan, rec.diem);
+        byId.set(id, rec);
+      }
+    } catch {
+      // Lỗi cú pháp JSONL đã được kiem-tra-dieu-khoan.mjs bắt riêng.
+    }
+  }
+  cache.set(slug, byId);
+  return byId;
 }
 
 function kiemDanhSachVanBan(list, prefix, so, loi) {
@@ -71,6 +156,252 @@ function kiemDanhSachVanBan(list, prefix, so, loi) {
   });
 }
 
+function kiemQuyTacThamDinhCo(list, seenMaFta, so, root, loi) {
+  if (!Array.isArray(list) || !list.length) {
+    loi.push('thiếu quy_tac_tham_dinh_co[] (phải là danh sách không rỗng theo chuẩn fta-psr@2)');
+    return;
+  }
+  const bySlug = new Map((so?.vanBan || []).filter((d) => d?._slug).map((d) => [d._slug, d]));
+  const dieuCache = new Map();
+  const seenRule = new Set();
+
+  list.forEach((rule, idx) => {
+    const rawMa = typeof rule?.ma_quy_tac === 'string' ? rule.ma_quy_tac.trim() : '';
+    const at = rawMa ? `quy_tac_tham_dinh_co[${idx}] (${rawMa})` : `quy_tac_tham_dinh_co[${idx}]`;
+    if (!rule || typeof rule !== 'object' || Array.isArray(rule)) {
+      loi.push(`${at} phải là object`);
+      return;
+    }
+    for (const k of Object.keys(rule)) {
+      if (TRUONG_CAM_THUE.has(k)) {
+        loi.push(`${at} vi phạm ranh giới hs-code-api: không được chứa trường thuế suất "${k}"`);
+      }
+    }
+    if (!rawMa) {
+      loi.push(`${at} thiếu ma_quy_tac`);
+    } else {
+      if (!RE_MA_QUY_TAC_CO.test(rawMa)) {
+        loi.push(`${at} ma_quy_tac "${rawMa}" chỉ được dùng chữ hoa A-Z, số 0-9 và gạch dưới (_)`);
+      }
+      if (seenRule.has(rawMa)) loi.push(`${at} trùng ma_quy_tac "${rawMa}"`);
+      seenRule.add(rawMa);
+    }
+
+    if (typeof rule.ten_quy_tac !== 'string' || !rule.ten_quy_tac.trim()) {
+      loi.push(`${at} thiếu ten_quy_tac`);
+    }
+    if (!Array.isArray(rule.tu_khoa) || !rule.tu_khoa.length || rule.tu_khoa.some((x) => typeof x !== 'string' || !x.trim())) {
+      loi.push(`${at} tu_khoa phải là mảng chuỗi không rỗng`);
+    }
+    if (!Array.isArray(rule.ap_dung_fta) || !rule.ap_dung_fta.length) {
+      loi.push(`${at} ap_dung_fta phải là mảng mã FTA không rỗng`);
+    } else {
+      const seenFtaInRule = new Set();
+      rule.ap_dung_fta.forEach((f, j) => {
+        const mf = typeof f === 'string' ? f.trim() : '';
+        if (!mf || !RE_MA_FTA.test(mf)) {
+          loi.push(`${at}.ap_dung_fta[${j}] mã FTA "${f}" không hợp lệ`);
+          return;
+        }
+        if (seenFtaInRule.has(mf)) loi.push(`${at}.ap_dung_fta[${j}] trùng mã FTA "${mf}"`);
+        seenFtaInRule.add(mf);
+        if (seenMaFta.size > 0 && !seenMaFta.has(mf)) {
+          loi.push(`${at}.ap_dung_fta[${j}] mã FTA "${mf}" chưa khai báo trong hiep_dinh[]`);
+        }
+      });
+    }
+
+    if (typeof rule.dieu_kien_chap_nhan !== 'string' || !rule.dieu_kien_chap_nhan.trim()) {
+      loi.push(`${at} thiếu dieu_kien_chap_nhan`);
+    }
+    if (typeof rule.loi_bac_co_thuong_gap !== 'string' || !rule.loi_bac_co_thuong_gap.trim()) {
+      loi.push(`${at} thiếu loi_bac_co_thuong_gap`);
+    }
+
+    if (!Array.isArray(rule.can_cu_dieu_khoan) || !rule.can_cu_dieu_khoan.length) {
+      loi.push(`${at} can_cu_dieu_khoan phải có ít nhất 1 điều khoản nguyên văn`);
+      return;
+    }
+
+    const seenIdDieu = new Set();
+    rule.can_cu_dieu_khoan.forEach((cc, j) => {
+      const ccAt = `${at}.can_cu_dieu_khoan[${j}]`;
+      if (!cc || typeof cc !== 'object' || Array.isArray(cc)) {
+        loi.push(`${ccAt} phải là object`);
+        return;
+      }
+      for (const k of Object.keys(cc)) {
+        if (TRUONG_CAM_THUE.has(k)) {
+          loi.push(`${ccAt} vi phạm ranh giới hs-code-api: không được chứa trường thuế suất "${k}"`);
+        }
+      }
+      const idDieu = typeof cc.id_dieu === 'string' ? cc.id_dieu.trim() : '';
+      const m = idDieu.match(RE_ID_DIEU);
+      if (!m) {
+        loi.push(`${ccAt} id_dieu "${cc.id_dieu ?? ''}" sai định dạng chuẩn vb:<slug>:d:<dieu>`);
+        return;
+      }
+      if (seenIdDieu.has(idDieu)) loi.push(`${ccAt} trùng id_dieu "${idDieu}"`);
+      seenIdDieu.add(idDieu);
+
+      const [, slug, dieuStr] = m;
+      const doc = bySlug.get(slug);
+      if (!doc) {
+        loi.push(`${ccAt} id_dieu "${idDieu}" trỏ tới slug "${slug}" không tồn tại trong sổ đăng ký`);
+        return;
+      }
+      if (cc.so_hieu != null) {
+        const sh = typeof cc.so_hieu === 'string' ? cc.so_hieu.trim() : '';
+        if (!sh || khoa(sh) !== khoa(doc.so_hieu)) {
+          loi.push(`${ccAt} so_hieu "${cc.so_hieu}" không khớp với văn bản "${doc.so_hieu}" (${slug})`);
+        }
+      }
+      if (cc.dieu != null && Number(cc.dieu) !== Number(dieuStr)) {
+        loi.push(`${ccAt} dieu=${cc.dieu} lệch với id_dieu "${idDieu}"`);
+      }
+      const trichDan = typeof cc.trich_dan_nguyen_van === 'string' ? cc.trich_dan_nguyen_van.trim() : '';
+      const normTrichDan = chuanHoaKhopNguyenVan(trichDan);
+      if (!trichDan || !normTrichDan) {
+        loi.push(`${ccAt} thiếu trich_dan_nguyen_van`);
+        return;
+      }
+
+      if (root) {
+        const dieuMap = docBanDoDieuJsonl(root, slug, dieuCache);
+        if (!dieuMap) {
+          loi.push(`${ccAt} không tìm thấy tệp data/dieu-khoan-day-du/${slug}.dieu.jsonl cho "${idDieu}"`);
+          return;
+        }
+        const rec = dieuMap.get(idDieu);
+        if (!rec) {
+          loi.push(`${ccAt} id_dieu "${idDieu}" không tồn tại trong data/dieu-khoan-day-du/${slug}.dieu.jsonl`);
+          return;
+        }
+        const normFull = chuanHoaKhopNguyenVan(rec.noi_dung);
+        if (!normFull.includes(normTrichDan)) {
+          loi.push(`${ccAt} trich_dan_nguyen_van không khớp nguyên văn với ${idDieu} trong ${slug}.dieu.jsonl`);
+        }
+        if (cc.van_dieu != null && cc.van_dieu !== tinhVanTay(rec.noi_dung)) {
+          loi.push(`${ccAt} van_dieu lệch với SHA-256 nguyên văn của ${idDieu}`);
+        }
+      }
+    });
+  });
+
+  for (const maBatBuoc of MA_QUY_TAC_CO_BAT_BUOC) {
+    if (!seenRule.has(maBatBuoc)) {
+      loi.push(`quy_tac_tham_dinh_co thiếu nhóm quy tắc bắt buộc "${maBatBuoc}"`);
+    }
+  }
+}
+
+function kiemThuMucPsr(psrDir, seenMaFta, so, loi) {
+  let files = [];
+  try {
+    files = readdirSync(psrDir).filter((f) => f.toLowerCase().endsWith('.csv')).sort();
+  } catch (e) {
+    loi.push(`danh-muc/psr/: không đọc được thư mục (${e.message})`);
+    return;
+  }
+
+  for (const name of files) {
+    const tep = `danh-muc/psr/${name}`;
+    const rawMaFta = name.replace(/\.csv$/i, '').toUpperCase();
+    if (!RE_MA_FTA.test(rawMaFta)) {
+      loi.push(`${tep}: tên tệp không tạo thành ma_fta hợp lệ ("${rawMaFta}")`);
+    } else if (seenMaFta.size > 0 && !seenMaFta.has(rawMaFta)) {
+      loi.push(`${tep}: ma_fta "${rawMaFta}" chưa khai báo trong hiep_dinh[]`);
+    }
+
+    let text;
+    try {
+      text = readFileSync(join(psrDir, name), 'utf8');
+    } catch (e) {
+      loi.push(`${tep}: không đọc được tệp (${e.message})`);
+      continue;
+    }
+    if (text.includes('\r\n')) {
+      loi.push(`${tep}: chứa ký tự xuống dòng CRLF (\\r\\n)`);
+    }
+    const rows = docCsv(text);
+    if (rows.length < 2) {
+      loi.push(`${tep}: tệp CSV phải có dòng tiêu đề và ít nhất 1 dòng dữ liệu PSR`);
+      continue;
+    }
+
+    const head = rows[0].map((h) => h.trim());
+    for (const h of head) {
+      if (TRUONG_CAM_THUE.has(h)) {
+        loi.push(`${tep}:1 vi phạm ranh giới hs-code-api: không được chứa cột thuế suất "${h}"`);
+      }
+    }
+    if (head.join(',') !== COT_PSR.join(',')) {
+      loi.push(`${tep}:1 dòng tiêu đề phải đúng 10 cột: ${COT_PSR.join(',')}`);
+      continue;
+    }
+
+    const intervalsByHs = new Map();
+    for (let i = 1; i < rows.length; i += 1) {
+      const r = rows[i];
+      const dong = i + 1;
+      const at = `${tep}:${dong}`;
+      if (r.length !== COT_PSR.length) {
+        loi.push(`${at} số cột ${r.length} khác header (${COT_PSR.length})`);
+        continue;
+      }
+      const o = Object.fromEntries(COT_PSR.map((c, j) => [c, (r[j] ?? '').trim()]));
+      if (!RE_MA_HS_PSR.test(o.ma_hs)) {
+        loi.push(`${at} ma_hs "${o.ma_hs}" phải là chuỗi chữ số 2, 4 hoặc 6 số (không dấu chấm)`);
+      }
+      if (!['2', '4', '6'].includes(o.cap_ma) || Number(o.cap_ma) !== o.ma_hs.length) {
+        loi.push(`${at} cap_ma "${o.cap_ma}" phải bằng độ dài ma_hs "${o.ma_hs}" (2, 4 hoặc 6)`);
+      }
+      if (!TIEU_CHI_SET.has(o.tieu_chi)) {
+        loi.push(`${at} tieu_chi "${o.tieu_chi}" không hợp lệ (${TIEU_CHI_PSR.join(', ')})`);
+      }
+      if (!o.cong_thuc) {
+        loi.push(`${at} thiếu cong_thuc`);
+      }
+      if (!o.mo_ta_hang) {
+        loi.push(`${at} thiếu mo_ta_hang`);
+      }
+      if (!PHIEN_BAN_HS_SET.has(o.phien_ban_hs)) {
+        loi.push(`${at} phien_ban_hs "${o.phien_ban_hs}" không hợp lệ (${PHIEN_BAN_HS_PSR.join(', ')})`);
+      }
+      if (!o.so_hieu_nguon) {
+        loi.push(`${at} thiếu so_hieu_nguon`);
+      } else {
+        const docs = so?.theoKhoa?.get(khoa(o.so_hieu_nguon));
+        if (!docs || !docs.length) {
+          loi.push(`${at} so_hieu_nguon "${o.so_hieu_nguon}" không tồn tại trong so.theoKhoa`);
+        } else if (docs[0].tinh_trang === 'HET_HIEU_LUC' && !o.het_hieu_luc_tu) {
+          loi.push(`${at} so_hieu_nguon "${o.so_hieu_nguon}" đã HET_HIEU_LUC nhưng dòng PSR không đóng het_hieu_luc_tu`);
+        }
+      }
+      if (!laNgayHopLe(o.hieu_luc_tu)) {
+        loi.push(`${at} hieu_luc_tu "${o.hieu_luc_tu}" phải đúng định dạng lịch YYYY-MM-DD`);
+      }
+      if (o.het_hieu_luc_tu !== '' && !laNgayHopLe(o.het_hieu_luc_tu)) {
+        loi.push(`${at} het_hieu_luc_tu "${o.het_hieu_luc_tu}" phải đúng định dạng lịch YYYY-MM-DD`);
+      }
+      if (o.het_hieu_luc_tu && laNgayHopLe(o.hieu_luc_tu) && laNgayHopLe(o.het_hieu_luc_tu) && o.het_hieu_luc_tu < o.hieu_luc_tu) {
+        loi.push(`${at} het_hieu_luc_tu (${o.het_hieu_luc_tu}) trước hieu_luc_tu (${o.hieu_luc_tu})`);
+      }
+
+      if (RE_MA_HS_PSR.test(o.ma_hs) && laNgayHopLe(o.hieu_luc_tu)) {
+        const start = o.hieu_luc_tu;
+        const end = o.het_hieu_luc_tu || '9999-12-31';
+        const prevList = intervalsByHs.get(o.ma_hs) || [];
+        if (prevList.some((iv) => start < iv.end && iv.start < end)) {
+          loi.push(`${at} trùng hoặc chồng lấn hiệu lực PSR cho mã HS "${o.ma_hs}" trong ${rawMaFta}`);
+        }
+        prevList.push({ start, end });
+        intervalsByHs.set(o.ma_hs, prevList);
+      }
+    }
+  }
+}
+
 /** Đọc tệp registry/xuat-xu-fta.yaml; trả null nếu không tồn tại. */
 export function docXuatXuFta(root = ROOT) {
   const tep = join(root, 'registry', 'xuat-xu-fta.yaml');
@@ -79,14 +410,41 @@ export function docXuatXuFta(root = ROOT) {
   return parsed ?? null;
 }
 
+/** Đọc toàn bộ các bảng PSR trong `danh-muc/psr/*.csv` thành mảng dòng thô kèm `ma_fta`. */
+export function docBangPsr(root = ROOT) {
+  const psrDir = join(root, 'danh-muc', 'psr');
+  if (!existsSync(psrDir)) return [];
+  const out = [];
+  const files = readdirSync(psrDir).filter((f) => f.toLowerCase().endsWith('.csv')).sort();
+  for (const name of files) {
+    const maFta = name.replace(/\.csv$/i, '').toUpperCase();
+    const rows = docCsv(readFileSync(join(psrDir, name), 'utf8'));
+    if (rows.length < 2) continue;
+    const head = rows[0].map((h) => h.trim());
+    if (head.join(',') !== COT_PSR.join(',')) continue;
+    for (let i = 1; i < rows.length; i += 1) {
+      const r = rows[i];
+      if (r.length !== COT_PSR.length) continue;
+      const o = Object.fromEntries(COT_PSR.map((c, j) => [c, (r[j] ?? '').trim()]));
+      out.push({ ma_fta: maFta, ...o });
+    }
+  }
+  return out;
+}
+
 /**
- * Kiểm chuẩn dữ liệu xuất xứ FTA đối với sổ đăng ký `so`.
+ * Kiểm chuẩn dữ liệu xuất xứ FTA (`fta-psr@2`), 8 nhóm quy tắc thẩm định C/O & các bảng `danh-muc/psr/*.csv`.
  * Trả mảng chuỗi lỗi (`[]` nếu sạch).
  */
-export function kiemTraXuatXuFta(ftaDoc, so) {
+export function kiemTraXuatXuFta(ftaDoc, so, root = ROOT) {
   const loi = [];
   if (!ftaDoc || typeof ftaDoc !== 'object' || Array.isArray(ftaDoc)) {
     return ['xuat-xu-fta.yaml phải là object hợp lệ'];
+  }
+  for (const k of Object.keys(ftaDoc)) {
+    if (TRUONG_CAM_THUE.has(k)) {
+      loi.push(`xuat-xu-fta.yaml vi phạm ranh giới hs-code-api: không được chứa trường thuế suất "${k}"`);
+    }
   }
   if (ftaDoc.chuan_fta !== CHUAN_FTA) {
     loi.push(`chuan_fta phải là "${CHUAN_FTA}" (nhận "${ftaDoc.chuan_fta}")`);
@@ -158,6 +516,15 @@ export function kiemTraXuatXuFta(ftaDoc, so) {
     kiemDanhSachVanBan(fta.van_ban_xuat_xu, `${at}.van_ban_xuat_xu`, so, loi);
   });
 
+  kiemQuyTacThamDinhCo(ftaDoc.quy_tac_tham_dinh_co, seenMa, so, root, loi);
+
+  if (root) {
+    const psrDir = join(root, 'danh-muc', 'psr');
+    if (existsSync(psrDir)) {
+      kiemThuMucPsr(psrDir, seenMa, so, loi);
+    }
+  }
+
   return loi;
 }
 
@@ -178,11 +545,122 @@ function giaiQuyetVanBan(item, so) {
   };
 }
 
-/** Dựng object JSON `dist/xuat-xu-fta.json` (`chuan_fta: fta-psr@1`, `lop_du_lieu: LUAT`). */
+function dungQuyTacThamDinhCo(rawRules, so, root) {
+  const bySlug = new Map((so?.vanBan || []).filter((d) => d?._slug).map((d) => [d._slug, d]));
+  const dieuCache = new Map();
+  return rawRules.map((r) => {
+    const maQuyTac = String(r.ma_quy_tac || '').trim().toUpperCase();
+    const id = `co-rule:${maQuyTac.toLowerCase().replace(/_/g, '-')}`;
+    const canCu = (Array.isArray(r.can_cu_dieu_khoan) ? r.can_cu_dieu_khoan : []).map((cc) => {
+      const idDieu = String(cc.id_dieu || '').trim();
+      const m = idDieu.match(RE_ID_DIEU);
+      const slug = m ? m[1] : (cc.slug || null);
+      const dieuNum = m ? Number(m[2]) : (cc.dieu ?? null);
+      const khoanNum = m && m[3] ? Number(m[3]) : null;
+      const diemStr = m && m[4] ? m[4] : null;
+      const doc = slug ? bySlug.get(slug) : null;
+      const rec = root && slug ? docBanDoDieuJsonl(root, slug, dieuCache)?.get(idDieu) : null;
+      const trichDan = String(cc.trich_dan_nguyen_van || '').trim();
+      const vanDieu = rec ? tinhVanTay(rec.noi_dung) : (cc.van_dieu || tinhVanTay(trichDan));
+      return {
+        id_dieu: idDieu,
+        so_hieu: doc?.so_hieu || cc.so_hieu || null,
+        slug,
+        dieu: dieuNum,
+        ...(khoanNum != null ? { khoan: khoanNum } : {}),
+        ...(diemStr != null ? { diem: diemStr } : {}),
+        van_dieu: vanDieu,
+        trich_dan_nguyen_van: trichDan,
+      };
+    });
+    const core = {
+      id,
+      ma_quy_tac: maQuyTac,
+      ten_quy_tac: String(r.ten_quy_tac || '').trim(),
+      tu_khoa: Array.isArray(r.tu_khoa) ? r.tu_khoa.map((x) => String(x).trim()).filter(Boolean) : [],
+      ap_dung_fta: Array.isArray(r.ap_dung_fta) ? r.ap_dung_fta.map((x) => String(x).trim().toUpperCase()).filter(Boolean) : [],
+      dieu_kien_chap_nhan: String(r.dieu_kien_chap_nhan || '').trim(),
+      loi_bac_co_thuong_gap: String(r.loi_bac_co_thuong_gap || '').trim(),
+      can_cu_dieu_khoan: canCu,
+    };
+    return {
+      ...core,
+      van: tinhVanTay(core),
+    };
+  });
+}
+
+function dungPsrTheoMa(so, root) {
+  const rawRows = root ? docBangPsr(root) : [];
+  const countByFtaHs = new Map();
+  for (const r of rawRows) {
+    const key = `${r.ma_fta}:${r.ma_hs}`;
+    countByFtaHs.set(key, (countByFtaHs.get(key) || 0) + 1);
+  }
+
+  const grouped = new Map();
+  let tongDongPsr = 0;
+
+  for (const r of rawRows) {
+    if (!RE_MA_HS_PSR.test(r.ma_hs)) continue;
+    const capMa = Number(r.cap_ma) || r.ma_hs.length;
+    const ftaLower = r.ma_fta.toLowerCase();
+    const dupCount = countByFtaHs.get(`${r.ma_fta}:${r.ma_hs}`) || 1;
+    const id = dupCount > 1 && r.hieu_luc_tu
+      ? `psr:${ftaLower}:${r.ma_hs}:${r.hieu_luc_tu}`
+      : `psr:${ftaLower}:${r.ma_hs}`;
+    const docNguon = so?.theoKhoa?.get(khoa(r.so_hieu_nguon))?.[0] || null;
+    const core = {
+      id,
+      ma_fta: r.ma_fta,
+      ma_hs: r.ma_hs,
+      cap_ma: capMa,
+      nut_bieu: nutBieuHs(r.ma_hs),
+      tieu_chi: r.tieu_chi,
+      cong_thuc: r.cong_thuc,
+      mo_ta_hang: r.mo_ta_hang,
+      phien_ban_hs: r.phien_ban_hs,
+      so_hieu_nguon: docNguon?.so_hieu || r.so_hieu_nguon,
+      hieu_luc_tu: r.hieu_luc_tu || null,
+      het_hieu_luc_tu: r.het_hieu_luc_tu || null,
+      ...(r.ghi_chu ? { ghi_chu: r.ghi_chu } : {}),
+    };
+    const item = {
+      id: core.id,
+      van: tinhVanTay(core),
+      ma_fta: core.ma_fta,
+      ma_hs: core.ma_hs,
+      cap_ma: core.cap_ma,
+      nut_bieu: core.nut_bieu,
+      tieu_chi: core.tieu_chi,
+      cong_thuc: core.cong_thuc,
+      mo_ta_hang: core.mo_ta_hang,
+      phien_ban_hs: core.phien_ban_hs,
+      so_hieu_nguon: core.so_hieu_nguon,
+      hieu_luc_tu: core.hieu_luc_tu,
+      het_hieu_luc_tu: core.het_hieu_luc_tu,
+      ...(core.ghi_chu ? { ghi_chu: core.ghi_chu } : {}),
+    };
+    if (!grouped.has(r.ma_hs)) grouped.set(r.ma_hs, []);
+    grouped.get(r.ma_hs).push(item);
+    tongDongPsr += 1;
+  }
+
+  const psrTheoMa = {};
+  for (const maHs of [...grouped.keys()].sort()) {
+    psrTheoMa[maHs] = grouped.get(maHs).sort(
+      (a, b) => a.ma_fta.localeCompare(b.ma_fta) || String(a.hieu_luc_tu || '').localeCompare(String(b.hieu_luc_tu || '')),
+    );
+  }
+  return { psrTheoMa, tongDongPsr };
+}
+
+/** Dựng object JSON `dist/xuat-xu-fta.json` (`chuan_fta: fta-psr@2`, `lop_du_lieu: LUAT`). */
 export function dungXuatXuFta(so, root = ROOT, today = homNay()) {
   const ftaDoc = docXuatXuFta(root);
   const rawKhung = Array.isArray(ftaDoc?.van_ban_khung_chung) ? ftaDoc.van_ban_khung_chung : [];
   const rawFtas = Array.isArray(ftaDoc?.hiep_dinh) ? ftaDoc.hiep_dinh : [];
+  const rawRules = Array.isArray(ftaDoc?.quy_tac_tham_dinh_co) ? ftaDoc.quy_tac_tham_dinh_co : [];
 
   const vanBanKhung = rawKhung.map((item) => giaiQuyetVanBan(item, so));
   const hiepDinh = rawFtas.map((fta) => {
@@ -207,6 +685,9 @@ export function dungXuatXuFta(so, root = ROOT, today = homNay()) {
     };
   });
 
+  const quyTacThamDinhCo = dungQuyTacThamDinhCo(rawRules, so, root);
+  const { psrTheoMa, tongDongPsr } = dungPsrTheoMa(so, root);
+
   return {
     phien_ban: today,
     luoc_do_phien_ban: LUOC_DO_PHIEN_BAN,
@@ -218,11 +699,15 @@ export function dungXuatXuFta(so, root = ROOT, today = homNay()) {
     tong: hiepDinh.length,
     ...(vanBanKhung.length ? { van_ban_khung_chung: vanBanKhung } : {}),
     hiep_dinh: hiepDinh,
+    tong_quy_tac_co: quyTacThamDinhCo.length,
+    quy_tac_tham_dinh_co: quyTacThamDinhCo,
+    tong_dong_psr: tongDongPsr,
+    psr_theo_ma: psrTheoMa,
   };
 }
 
 /**
- * Lọc danh sách FTA & tính trạng thái văn bản liên kết tại ngày `taiNgay` (`YYYY-MM-DD`).
+ * Lọc danh sách FTA, dòng PSR & tính trạng thái văn bản liên kết tại ngày `taiNgay` (`YYYY-MM-DD`).
  * @param {object} ftaDist — kết quả từ `dungXuatXuFta` hoặc `dist/xuat-xu-fta.json`
  * @param {string|null|undefined} taiNgay
  * @param {object|null} [store] — store có `byKhoa` (tuỳ chọn) để kiểm quan hệ thay thế tại ngày
@@ -252,11 +737,145 @@ export function locXuatXuFtaTaiNgay(ftaDist, taiNgay, store = null) {
       van_ban: resolveList(f.van_ban),
     }));
 
+  const activeFtaSet = new Set(hiepDinh.map((f) => f.ma_fta));
+  let psrPatch = {};
+  if (ftaDist?.psr_theo_ma && typeof ftaDist.psr_theo_ma === 'object') {
+    const filteredPsr = {};
+    let cnt = 0;
+    for (const maHs of Object.keys(ftaDist.psr_theo_ma).sort()) {
+      const rows = (ftaDist.psr_theo_ma[maHs] || []).filter(
+        (r) => activeFtaSet.has(r.ma_fta)
+          && (!r.hieu_luc_tu || r.hieu_luc_tu <= dNgay)
+          && (!r.het_hieu_luc_tu || dNgay < r.het_hieu_luc_tu),
+      );
+      if (rows.length > 0) {
+        filteredPsr[maHs] = rows;
+        cnt += rows.length;
+      }
+    }
+    psrPatch = { tong_dong_psr: cnt, psr_theo_ma: filteredPsr };
+  }
+
   return {
     ...ftaDist,
     tai_ngay: dNgay,
     tong: hiepDinh.length,
     ...(ftaDist.van_ban_khung_chung ? { van_ban_khung_chung: resolveList(ftaDist.van_ban_khung_chung) } : {}),
     hiep_dinh: hiepDinh,
+    ...psrPatch,
   };
+}
+
+/**
+ * Tra cứu Quy tắc xuất xứ cụ thể mặt hàng (PSR) theo mã HS 4/6/8 số.
+ * Áp dụng khớp phân cấp ưu tiên cụ thể nhất (`6 số → 4 số → 2 số`) riêng cho từng FTA đang hiệu lực tại `taiNgay`.
+ */
+export function traPsrTheoMaHs(xuatXuFta, maHs, { maFta, taiNgay } = {}) {
+  const chuanNgay = chuanHoaTaiNgay(taiNgay);
+  if (!chuanNgay.hopLe) throw new Error(chuanNgay.loi);
+
+  const maChuan = String(maHs ?? '').replace(/[\s.]/g, '');
+  if (!RE_MA_HS_TRA.test(maChuan)) return [];
+
+  const psrMap = xuatXuFta?.psr_theo_ma;
+  if (!psrMap || typeof psrMap !== 'object') return [];
+
+  const dNgay = chuanNgay.giaTri;
+  const ftaFilter = typeof maFta === 'string' && maFta.trim() ? maFta.trim().toUpperCase() : null;
+
+  const hiepDinhList = Array.isArray(xuatXuFta?.hiep_dinh) ? xuatXuFta.hiep_dinh : [];
+  let activeFtaSet = null;
+  if (hiepDinhList.length > 0) {
+    activeFtaSet = new Set(
+      hiepDinhList
+        .filter((f) => {
+          if (dNgay) {
+            return (!f.hieu_luc_tu || f.hieu_luc_tu <= dNgay) && (!f.het_hieu_luc_tu || dNgay < f.het_hieu_luc_tu);
+          }
+          const refDay = xuatXuFta?.phien_ban;
+          return !f.het_hieu_luc_tu || (refDay ? refDay < f.het_hieu_luc_tu : false);
+        })
+        .map((f) => f.ma_fta),
+    );
+  }
+
+  const prefixes = maChuan.length >= 6
+    ? [maChuan.slice(0, 6), maChuan.slice(0, 4), maChuan.slice(0, 2)]
+    : [maChuan.slice(0, 4), maChuan.slice(0, 2)];
+
+  const bestByFta = new Map();
+  for (const pref of prefixes) {
+    const rows = Array.isArray(psrMap[pref]) ? psrMap[pref] : [];
+    for (const r of rows) {
+      if (ftaFilter && r.ma_fta !== ftaFilter) continue;
+      if (activeFtaSet && !activeFtaSet.has(r.ma_fta)) continue;
+      if (dNgay) {
+        if ((r.hieu_luc_tu && r.hieu_luc_tu > dNgay) || (r.het_hieu_luc_tu && dNgay >= r.het_hieu_luc_tu)) {
+          continue;
+        }
+      } else if (r.het_hieu_luc_tu && (!xuatXuFta?.phien_ban || xuatXuFta.phien_ban >= r.het_hieu_luc_tu)) {
+        continue;
+      }
+
+      const cap = Number(r.cap_ma) || pref.length;
+      const cur = bestByFta.get(r.ma_fta);
+      if (!cur || cap > cur.cap) {
+        bestByFta.set(r.ma_fta, { cap, items: [r] });
+      } else if (cap === cur.cap) {
+        cur.items.push(r);
+      }
+    }
+  }
+
+  const ketQua = [];
+  for (const ftaCode of [...bestByFta.keys()].sort()) {
+    const { cap, items } = bestByFta.get(ftaCode);
+    for (const it of items) {
+      ketQua.push({
+        ...it,
+        ma_hs_tra: maChuan,
+        cap_khop: cap,
+        ...(dNgay ? { tai_ngay: dNgay } : {}),
+      });
+    }
+  }
+  return ketQua;
+}
+
+/**
+ * Lọc 8 nhóm quy tắc thẩm định & chống bác C/O theo `maQuyTac`, `maFta` hoặc `tuKhoa`.
+ */
+export function traQuyTacThamDinhCo(xuatXuFta, { maQuyTac, maFta, tuKhoa } = {}) {
+  const ds = Array.isArray(xuatXuFta)
+    ? xuatXuFta
+    : (Array.isArray(xuatXuFta?.quy_tac_tham_dinh_co) ? xuatXuFta.quy_tac_tham_dinh_co : []);
+  if (!ds.length) return [];
+
+  const qMa = typeof maQuyTac === 'string' && maQuyTac.trim() ? maQuyTac.trim().toUpperCase() : null;
+  const qFta = typeof maFta === 'string' && maFta.trim() ? maFta.trim().toUpperCase() : null;
+  const rawKw = typeof tuKhoa === 'string' ? tuKhoa.trim() : '';
+  const kwLower = rawKw ? rawKw.normalize('NFC').toLowerCase() : '';
+  const kwFold = rawKw ? boDau(rawKw).toLowerCase() : '';
+
+  return ds.filter((r) => {
+    if (qMa && r.ma_quy_tac !== qMa) return false;
+    if (qFta && !(Array.isArray(r.ap_dung_fta) && r.ap_dung_fta.includes(qFta))) return false;
+    if (kwLower) {
+      const haystack = [
+        r.ma_quy_tac,
+        r.ten_quy_tac,
+        ...(Array.isArray(r.tu_khoa) ? r.tu_khoa : []),
+        r.dieu_kien_chap_nhan,
+        r.loi_bac_co_thuong_gap,
+      ]
+        .filter(Boolean)
+        .join(' \n ')
+        .normalize('NFC')
+        .toLowerCase();
+      if (!haystack.includes(kwLower) && !(kwFold && boDau(haystack).toLowerCase().includes(kwFold))) {
+        return false;
+      }
+    }
+    return true;
+  });
 }
