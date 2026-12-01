@@ -38,9 +38,12 @@ flowchart LR
      - `id_dieu` **bắt buộc tồn tại thật** trong tệp `.dieu.jsonl`.
      - `so_hieu` và `dieu` phải khớp chính xác với văn bản của `<slug>` trong `so.theoKhoa`.
      - Trường `van_dieu` (`64-hex`) được sinh tự động bằng `tinhVanTay(c.noi_dung)` (cùng thuật toán chuẩn hoá CRLF/trim `SHA-256` với `dieu-khoan-dist.mjs`), đảm bảo bất kỳ thay đổi nào trên điều khoản gốc đều cập nhật vân tay minh bạch.
-2. **Khớp bảng danh mục mã HS (`danh-muc/*.csv` & `so_hieu_danh_muc`)**:
+2. **Khớp bảng danh mục mã HS (`danh-muc/*.csv`, `so_hieu_danh_muc` & `ma_chuong_hs_goi_y`)**:
    - `danh_muc_ap_dung[]`: mảng đường dẫn tương đối `danh-muc/<slug>.csv` — **100% đường dẫn khai báo bắt buộc tồn tại thật trên đĩa**.
-   - `so_hieu_danh_muc[]`: mảng số hiệu văn bản gắn danh mục HS của thủ tục (mỗi số hiệu phải có trong `so.theoKhoa`). Khi `ozplugin` hoặc `mcp-server` gọi `traChinhSachTheoMaHs(store, maHs, { tai_ngay })`, các cạnh chính sách đang áp dụng (`nhom_theo_trang_thai.dang_ap_dung`) trả về danh sách `so_hieu`; hàm `locThuTucTheoSoHieuVaNgay()` đối chiếu tức thì với `so_hieu_danh_muc[]` và `van_ban_chu_dao[].so_hieu` (qua khoá chuẩn hoá `khoa(so_hieu)`) để gắn đúng các thủ tục chuyên ngành còn hiệu lực tại `tai_ngay`.
+   - `so_hieu_danh_muc[]`: mảng số hiệu văn bản gắn danh mục HS của thủ tục (mỗi số hiệu phải có trong `so.theoKhoa`). Khi `ozplugin` hoặc `mcp-server` gọi `traChinhSachTheoMaHs(store, maHs, { tai_ngay })`, hàm `locThuTucTheoSoHieuVaNgay(thuTucDist, dangApDung, { taiNgay, maHs })`:
+     1. Tự động **bỏ qua các cạnh cấm nhập khẩu** (`loai_tac_dong === "CAM_NHAP_KHAU"`, ví dụ Phụ lục I hàng tiêu dùng cũ của `48/2026/TT-BCT`) và cắt giảm kiểm tra (`CAT_GIAM_KIEM_TRA`).
+     2. Khi có `maHs` (`>= 2` chữ số), bắt buộc lọc khớp chương 2 chữ số `ma_chuong_hs_goi_y.includes(maHs.slice(0, 2))` để tách dứt điểm các thông tư đa ngành dùng chung (`09/2024/TT-BYT` mỹ phẩm vs thuốc/dược liệu, `01/2024/TT-BNNPTNT` kiểm dịch động vật vs thực vật).
+     3. Đối chiếu `khoa(so_hieu)` với `so_hieu_danh_muc[]` và `van_ban_chu_dao[].so_hieu` trong khoảng hiệu lực `[hieu_luc_tu, het_hieu_luc_tu)` tại `tai_ngay`.
 
 ---
 

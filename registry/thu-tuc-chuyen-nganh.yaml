@@ -253,7 +253,7 @@ thu_tuc:
     so_hieu_danh_muc:
       - 09/2024/TT-BYT
       - 28/2026/TT-BYT
-    ma_chuong_hs_goi_y: ['28', '29', '30']
+    ma_chuong_hs_goi_y: ['05', '12', '13', '28', '29', '30']
 
   - ma_thu_tuc: BYT-LUU-HANH-NK-CHE-PHAM-DIET-CON-TRUNG-KHUAN
     ten_thu_tuc: Đăng ký số lưu hành và cấp giấy phép nhập khẩu hóa chất, chế phẩm diệt côn trùng, diệt khuẩn gia dụng và y tế
@@ -292,10 +292,10 @@ thu_tuc:
       dieu: '27'
     truong_hop_mien_giam:
       - loai_mien: DA_CO_SO_DANG_KY_LUU_HANH_CON_HIEU_LUC
-        dieu_kien: "Chế phẩm đã có số đăng ký lưu hành còn hiệu lực được nhập khẩu theo nhu cầu, không phải xin giấy phép nhập khẩu theo khoản 1 Điều 49 Nghị định 91/2016/NĐ-CP."
-        id_dieu: vb:91-2016-nd-cp:d:17
+        dieu_kien: "Chế phẩm có Giấy chứng nhận đăng ký lưu hành còn hiệu lực được phép nhập khẩu theo nhu cầu, không hạn chế số lượng, giá trị, thủ tục làm tại Hải quan, không phải qua Bộ Y tế phê duyệt theo khoản 2 Điều 48 Nghị định 91/2016/NĐ-CP."
+        id_dieu: null
         so_hieu: 91/2016/NĐ-CP
-        dieu: '17'
+        dieu: '48'
     danh_muc_ap_dung:
       - danh-muc/16-2024-tt-byt.csv
     so_hieu_danh_muc:
@@ -358,7 +358,7 @@ thu_tuc:
     so_hieu_danh_muc:
       - 01/2024/TT-BNNPTNT
       - 14/2024/TT-BNNPTNT
-    ma_chuong_hs_goi_y: ['06', '07', '08', '09', '10', '11', '12', '44']
+    ma_chuong_hs_goi_y: ['06', '07', '08', '09', '10', '11', '12', '14', '18', '20', '24', '44', '52', '53']
 
   - ma_thu_tuc: BNNMT-KIEM-DICH-DONG-VAT-TREN-CAN-NK
     ten_thu_tuc: Đăng ký và kiểm dịch động vật, sản phẩm động vật trên cạn nhập khẩu
@@ -410,7 +410,7 @@ thu_tuc:
       - danh-muc/01-2024-tt-bnnptnt.csv
     so_hieu_danh_muc:
       - 01/2024/TT-BNNPTNT
-    ma_chuong_hs_goi_y: ['01', '02', '04', '05', '15', '16', '41']
+    ma_chuong_hs_goi_y: ['01', '02', '04', '05', '15', '16', '41', '43', '51']
 
   - ma_thu_tuc: BNNMT-KTCL-HOP-QUY-VAT-TU-NONG-NGHIEP
     ten_thu_tuc: Kiểm tra chất lượng, chứng nhận hợp quy và cấp phép nhập khẩu vật tư nông nghiệp (thức ăn chăn nuôi, phân bón, thuốc BVTV, thuốc thú y)
@@ -548,10 +548,10 @@ thu_tuc:
     thoi_han_giai_quyet:
       so_ngay_lam_viec: 8
       don_vi: NGAY_LAM_VIEC
-      mo_ta: "Cấp giấy phép CITES nhập khẩu và trả kết quả điện tử qua Hệ thống thủ tục hành chính một cửa quốc gia theo Điều 25, Điều 28 Nghị định 06/2019/NĐ-CP."
-      id_dieu: vb:06-2019-nd-cp:d:28
+      mo_ta: "Trong thời hạn 08 ngày làm việc kể từ ngày nhận được hồ sơ hợp lệ (hoặc tối đa không quá 30 ngày làm việc nếu cần tham vấn), Cơ quan thẩm quyền quản lý CITES Việt Nam cấp giấy phép CITES nhập khẩu theo khoản 3 Điều 25 Nghị định 06/2019/NĐ-CP."
+      id_dieu: vb:06-2019-nd-cp:d:25
       so_hieu: 06/2019/NĐ-CP
-      dieu: '28'
+      dieu: '25'
     truong_hop_mien_giam:
       - loai_mien: GO_VUNG_DIA_LY_TICH_CUC_KHONG_THUOC_CITES
         dieu_kien: "Gỗ nhập khẩu không thuộc Phụ lục CITES và không thuộc diện FLEGT thì không phải nộp giấy phép CITES mà nộp Bảng kê khai nguồn gốc gỗ nhập khẩu theo điểm c khoản 2 Điều 7 Nghị định 102/2020/NĐ-CP."
@@ -582,21 +582,15 @@ thu_tuc:
     van_ban_chu_dao:
       - so_hieu: 37/2026/NĐ-CP
         vai_tro: QUY_DINH_CHINH
-      - so_hieu: 154/2018/NĐ-CP
-        vai_tro: SUA_DOI_BO_SUNG
       - so_hieu: 36/2026/TT-BKHCN
         vai_tro: DANH_MUC_HS
       - so_hieu: 2711/QĐ-BKHCN
         vai_tro: DANH_MUC_HS
     ho_so_bat_buoc:
-      - id_dieu: vb:154-2018-nd-cp:d:4
-        so_hieu: 154/2018/NĐ-CP
-        dieu: '4'
-        tom_tat_thanh_phan: "Giấy đăng ký kiểm tra nhà nước về chất lượng hàng hóa nhập khẩu Mẫu số 01 kèm bản sao hợp đồng, danh mục hàng hóa, vận đơn, hóa đơn, tờ khai hàng hóa nhập khẩu, chứng chỉ chất lượng/kết quả thử nghiệm, C/O (nếu có) và ảnh/mô tả nhãn."
       - id_dieu: vb:36-2026-tt-bkhcn:d:3
         so_hieu: 36/2026/TT-BKHCN
         dieu: '3'
-        tom_tat_thanh_phan: "Đối với sản phẩm, hàng hóa có mức độ rủi ro cao (Phụ lục I): kết quả thử nghiệm làm căn cứ chứng nhận hợp quy thực hiện bởi tổ chức thử nghiệm được công nhận, chỉ định hoặc thừa nhận."
+        tom_tat_thanh_phan: "Đối với sản phẩm, hàng hóa có mức độ rủi ro cao (Phụ lục I): hồ sơ đăng ký kiểm tra chất lượng theo Nghị định 37/2026/NĐ-CP và kết quả thử nghiệm làm căn cứ chứng nhận hợp quy thực hiện bởi tổ chức thử nghiệm được công nhận, chỉ định hoặc thừa nhận."
       - id_dieu: vb:36-2026-tt-bkhcn:d:4
         so_hieu: 36/2026/TT-BKHCN
         dieu: '4'
@@ -610,15 +604,15 @@ thu_tuc:
       dieu: '5'
     truong_hop_mien_giam:
       - loai_mien: TAM_NHAP_TAI_XUAT_HOI_CHO_TRIEN_LAM
-        dieu_kien: "Miễn kiểm tra chất lượng đối với hàng hóa tạm nhập khẩu để trưng bày, giới thiệu tại hội chợ triển lãm thương mại; hàng hóa, vật tư, thiết bị, máy móc tạm nhập - tái xuất không tiêu thụ và sử dụng tại Việt Nam."
-        id_dieu: vb:154-2018-nd-cp:d:4
-        so_hieu: 154/2018/NĐ-CP
-        dieu: '4'
-      - loai_mien: MIEN_GIAM_SAU_3_LAN_NHAP_LIEN_TIEP_DAT
-        dieu_kien: "Áp dụng biện pháp miễn giảm kiểm tra chất lượng hàng hóa nhóm 2 nhập khẩu cùng tên gọi, công dụng, nhãn hiệu, kiểu loại, đặc tính kỹ thuật của cùng một cơ sở sản xuất, xuất xứ sau 03 lần nhập khẩu liên tiếp đạt yêu cầu chất lượng."
-        id_dieu: vb:154-2018-nd-cp:d:4
-        so_hieu: 154/2018/NĐ-CP
-        dieu: '4'
+        dieu_kien: "Miễn kiểm tra chất lượng đối với hàng hóa tạm nhập khẩu để trưng bày, giới thiệu tại hội chợ triển lãm thương mại; hàng hóa, vật tư, thiết bị, máy móc tạm nhập - tái xuất không tiêu thụ và sử dụng tại Việt Nam theo Điều 86 Nghị định 37/2026/NĐ-CP."
+        id_dieu: null
+        so_hieu: 37/2026/NĐ-CP
+        dieu: '86'
+      - loai_mien: MIEN_GIAM_KIEM_TRA_HANG_RUI_RO_CAO_NHAP_LIEN_TIEP_DAT
+        dieu_kien: "Áp dụng cơ chế miễn, giảm kiểm tra nhà nước về chất lượng đối với hàng hóa nhập khẩu mức độ rủi ro cao đáp ứng điều kiện tuân thủ liên tiếp theo Điều 86 Nghị định 37/2026/NĐ-CP."
+        id_dieu: null
+        so_hieu: 37/2026/NĐ-CP
+        dieu: '86'
       - loai_mien: CHUYEN_TIEP_GIAY_HOP_QUY_DA_CAP
         dieu_kien: "Giấy chứng nhận hợp quy, Thông báo tiếp nhận bản công bố hợp quy cấp trước ngày 01/7/2026 còn hiệu lực được tiếp tục áp dụng đến hết thời hạn ghi trên giấy."
         id_dieu: vb:36-2026-tt-bkhcn:d:7
@@ -629,7 +623,7 @@ thu_tuc:
     so_hieu_danh_muc:
       - 36/2026/TT-BKHCN
       - 2711/QĐ-BKHCN
-    ma_chuong_hs_goi_y: ['27', '38', '65', '72', '73', '84', '85', '90', '94', '95']
+    ma_chuong_hs_goi_y: ['22', '26', '27', '28', '38', '65', '72', '73', '82', '84', '85', '88', '90', '94', '95']
 
   - ma_thu_tuc: BKHCN-GIAY-PHEP-NK-AN-TOAN-THONG-TIN-MANG
     ten_thu_tuc: Cấp Giấy phép nhập khẩu sản phẩm an toàn thông tin mạng
@@ -698,8 +692,6 @@ thu_tuc:
         vai_tro: SUA_DOI_BO_SUNG
       - so_hieu: 2284/QĐ-BKHCN
         vai_tro: DANH_MUC_HS
-      - so_hieu: 36/2026/TT-BKHCN
-        vai_tro: DANH_MUC_HS
     ho_so_bat_buoc:
       - id_dieu: vb:45-2026-tt-bkhcn:d:8
         so_hieu: 45/2026/TT-BKHCN
@@ -722,12 +714,10 @@ thu_tuc:
         id_dieu: vb:23-2026-vbhn-tt-bkhcn:d:10
         so_hieu: 23/2026/VBHN-TT-BKHCN
         dieu: '10'
-    danh_muc_ap_dung:
-      - danh-muc/36-2026-tt-bkhcn.csv
+    danh_muc_ap_dung: []
     so_hieu_danh_muc:
       - 2284/QĐ-BKHCN
-      - 36/2026/TT-BKHCN
-    ma_chuong_hs_goi_y: ['84', '85', '90']
+    ma_chuong_hs_goi_y: ['90']
 
   - ma_thu_tuc: BKHCN-GIAY-PHEP-NHAP-KHAU-THIET-BI-IN
     ten_thu_tuc: Cấp Giấy phép nhập khẩu thiết bị ngành in
@@ -963,8 +953,6 @@ thu_tuc:
         vai_tro: QUY_DINH_CHINH
       - so_hieu: 28/2026/TT-BCT
         vai_tro: DANH_MUC_HS
-      - so_hieu: 1182/QĐ-BCT
-        vai_tro: DANH_MUC_HS
       - so_hieu: 63/2026/TT-BCT
         vai_tro: QUY_DINH_CHINH
     ho_so_bat_buoc:
@@ -996,10 +984,8 @@ thu_tuc:
         dieu: '1'
     danh_muc_ap_dung:
       - danh-muc/28-2026-tt-bct.csv
-      - danh-muc/1182-qd-bct-2021.csv
     so_hieu_danh_muc:
       - 28/2026/TT-BCT
-      - 1182/QĐ-BCT
     ma_chuong_hs_goi_y: ['04', '11', '15', '17', '18', '19', '20', '21', '22']
 
   - ma_thu_tuc: BCT-HOP-QUY-KTCL-HANG-CONG-NGHIEP-NHOM-2
@@ -1050,7 +1036,7 @@ thu_tuc:
     ma_chuong_hs_goi_y: ['28', '31', '32', '36', '38', '48', '50', '52', '54', '60', '61', '62', '63', '73', '84', '85']
 
   - ma_thu_tuc: BCT-HAN-NGACH-THUE-QUAN-VA-KIM-CUONG-THO-NK
-    ten_thu_tuc: Phân giao hạn ngạch thuế quan nhập khẩu (muối, trứng gia cầm, đường, thuốc lá nguyên liệu) và xác nhận nhập khẩu kim cương thô KP
+    ten_thu_tuc: Phân giao hạn ngạch thuế quan nhập khẩu (muối, trứng gia cầm, lúa gạo, đường, thuốc lá nguyên liệu) và xác nhận nhập khẩu kim cương thô KP
     bo_quan_ly: BCT
     co_quan_thuc_hien: Cục Xuất nhập khẩu — Bộ Công Thương
     loai_nghia_vu: HAN_NGACH
@@ -1062,8 +1048,6 @@ thu_tuc:
     hieu_luc_tu: '2026-09-05'
     het_hieu_luc_tu: null
     van_ban_chu_dao:
-      - so_hieu: 292/2026/NĐ-CP
-        vai_tro: QUY_DINH_CHINH
       - so_hieu: 48/2026/TT-BCT
         vai_tro: QUY_DINH_CHINH
       - so_hieu: 03/2026/TT-BCT
@@ -1092,11 +1076,9 @@ thu_tuc:
         dieu: '7'
     danh_muc_ap_dung:
       - danh-muc/48-2026-tt-bct.csv
-      - danh-muc/292-2026-nd-cp.csv
     so_hieu_danh_muc:
       - 48/2026/TT-BCT
-      - 292/2026/NĐ-CP
-    ma_chuong_hs_goi_y: ['04', '17', '24', '25', '71']
+    ma_chuong_hs_goi_y: ['04', '10', '17', '24', '25', '71']
 
   # ==========================================================================
   # V. BỘ XÂY DỰNG (BXD — GỒM MẢNG GTVT SÁP NHẬP)
@@ -1214,15 +1196,11 @@ thu_tuc:
       co_tren_nsw: false
       ma_tthc: null
       ghi_chu: "Gửi hồ sơ công bố dán nhãn năng lượng bằng phương thức điện tử lên Cổng Thông tin điện tử của Bộ Xây dựng theo Điều 7 Thông tư 81/2026/TT-BXD."
-    hieu_luc_tu: '2026-07-01'
+    hieu_luc_tu: '2027-01-01'
     het_hieu_luc_tu: null
     van_ban_chu_dao:
       - so_hieu: 81/2026/TT-BXD
         vai_tro: QUY_DINH_CHINH
-      - so_hieu: 21/2011/NĐ-CP
-        vai_tro: QUY_DINH_CHINH
-      - so_hieu: 41/2026/TT-BXD
-        vai_tro: DANH_MUC_HS
     ho_so_bat_buoc:
       - id_dieu: vb:81-2026-tt-bxd:d:6
         so_hieu: 81/2026/TT-BXD
@@ -1241,11 +1219,10 @@ thu_tuc:
         id_dieu: vb:81-2026-tt-bxd:d:4
         so_hieu: 81/2026/TT-BXD
         dieu: '4'
-    danh_muc_ap_dung:
-      - danh-muc/41-2026-tt-bxd.csv
+    danh_muc_ap_dung: []
     so_hieu_danh_muc:
       - 81/2026/TT-BXD
-    ma_chuong_hs_goi_y: ['68', '69', '70']
+    ma_chuong_hs_goi_y: ['32', '39', '68', '69', '70', '72', '73']
 
   # ==========================================================================
   # VI. BỘ CÔNG AN (BCA)
@@ -1317,10 +1294,6 @@ thu_tuc:
     van_ban_chu_dao:
       - so_hieu: 42/2024/QH15
         vai_tro: QUY_DINH_CHINH
-      - so_hieu: 125/2021/TT-BCA
-        vai_tro: QUY_CHUAN_KY_THUAT
-      - so_hieu: 125/2026/TT-BCA
-        vai_tro: DANH_MUC_HS
     ho_so_bat_buoc:
       - id_dieu: vb:42-2024-qh15:d:51
         so_hieu: 42/2024/QH15
@@ -1343,13 +1316,10 @@ thu_tuc:
         id_dieu: vb:42-2024-qh15:d:51
         so_hieu: 42/2024/QH15
         dieu: '51'
-    danh_muc_ap_dung:
-      - danh-muc/125-2021-tt-bca.csv
-      - danh-muc/125-2026-tt-bca.csv
+    danh_muc_ap_dung: []
     so_hieu_danh_muc:
-      - 125/2021/TT-BCA
-      - 125/2026/TT-BCA
-    ma_chuong_hs_goi_y: ['36', '85', '93']
+      - 42/2024/QH15
+    ma_chuong_hs_goi_y: ['93']
 
   - ma_thu_tuc: BCA-GIAY-PHEP-NHAP-KHAU-PHAO-HOA-THUOC-PHAO
     ten_thu_tuc: Cấp Giấy phép xuất khẩu, nhập khẩu pháo hoa, thuốc pháo hoa và thiết bị, phụ kiện bắn pháo hoa
@@ -1368,8 +1338,6 @@ thu_tuc:
         vai_tro: QUY_DINH_CHINH
       - so_hieu: 125/2021/TT-BCA
         vai_tro: QUY_CHUAN_KY_THUAT
-      - so_hieu: 125/2026/TT-BCA
-        vai_tro: DANH_MUC_HS
     ho_so_bat_buoc:
       - id_dieu: vb:137-2020-nd-cp:d:15
         so_hieu: 137/2020/NĐ-CP

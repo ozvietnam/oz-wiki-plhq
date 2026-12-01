@@ -907,7 +907,8 @@ export function taoMayChuMcp({ store: initialStore, distDir, root } = {}) {
         const res = traChinhSachTheoMaHs(store, args.ma_hs.trim(), opts);
         if (res && !res.loi) {
           res.phong_ve_thuong_mai = locPvtmTheoHsVaNgay(layPvtm(store), res.ma_hs, tn.giaTri);
-          const dangApDung = (typeof res.tong_truoc_gioi_han === 'number' && res.tong_truoc_gioi_han > (res.ket_qua?.length || 0))
+          const canDuyetDayDu = typeof res.tong_truoc_gioi_han === 'number' && res.tong_truoc_gioi_han > (res.ket_qua?.length || 0);
+          const dangApDung = canDuyetDayDu
             ? (traChinhSachTheoMaHs(store, args.ma_hs.trim(), {
                 ...(tn.giaTri ? { tai_ngay: tn.giaTri } : {}),
                 limit: 1000,
@@ -920,8 +921,10 @@ export function taoMayChuMcp({ store: initialStore, distDir, root } = {}) {
                           && (x.tinh_trang === 'CON_HIEU_LUC' || x.tinh_trang === 'HET_HIEU_LUC_MOT_PHAN'),
                       )
                     : []));
-          const soHieuDangAp = dangApDung.map((x) => x?.so_hieu).filter(Boolean);
-          res.thu_tuc_chuyen_nganh = locThuTucTheoSoHieuVaNgay(layThuTuc(store), soHieuDangAp, { taiNgay: tn.giaTri });
+          res.thu_tuc_chuyen_nganh = locThuTucTheoSoHieuVaNgay(layThuTuc(store), dangApDung, {
+            taiNgay: tn.giaTri,
+            maHs: res.ma_hs,
+          });
         }
         return taoPhanHoiCongCu(dinhDangChinhSachHs(res), res, Boolean(res?.loi));
       }

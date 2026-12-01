@@ -294,18 +294,30 @@ await (async () => {
       && Boolean(built.mien_tru)
       && itemsContractOk);
 
-    // Ca 10: locThuTucTheoSoHieuVaNgay khớp cả qua so_hieu_danh_muc lẫn van_ban_chu_dao[].so_hieu (chuẩn hoá khoa)
-    const hitByDanhMuc = locThuTucTheoSoHieuVaNgay(built, ['09/2024/TT-BYT']);
-    const hitByChuDao = locThuTucTheoSoHieuVaNgay(built, [{ so_hieu: '06/2011/tt-byt' }]);
+    // Ca 10: locThuTucTheoSoHieuVaNgay khớp so_hieu + lọc chương maHs + bỏ qua cạnh CAM_NHAP_KHAU
+    const hitByDanhMuc33 = locThuTucTheoSoHieuVaNgay(built, ['09/2024/TT-BYT'], { maHs: '33049990' });
+    const hitByDanhMuc12 = locThuTucTheoSoHieuVaNgay(built, ['09/2024/TT-BYT'], { maHs: '12119099' });
+    const hitByChuDao = locThuTucTheoSoHieuVaNgay(built, [{ so_hieu: '06/2011/tt-byt', loai_tac_dong: 'KHAC' }], { maHs: '3304' });
+    const hitCamNk = locThuTucTheoSoHieuVaNgay(
+      built,
+      [{ so_hieu: '48/2026/TT-BCT', loai_tac_dong: 'CAM_NHAP_KHAU' }],
+      { maHs: '71171910' },
+    );
     const hitRong = locThuTucTheoSoHieuVaNgay(built, []);
-    t('10. locThuTucTheoSoHieuVaNgay: khớp qua so_hieu_danh_muc, qua van_ban_chu_dao (không phân biệt hoa/thường) và trả [] khi rỗng',
-      hitByDanhMuc.some((x) => x.ma_thu_tuc === 'BYT-CONG-BO-MY-PHAM' && x.so_hieu_khop.includes('09/2024/TT-BYT'))
+    t('10. locThuTucTheoSoHieuVaNgay: lọc chuẩn theo chương maHs (mỹ phẩm 33 vs dược liệu 12), bỏ qua cạnh CAM_NHAP_KHAU và trả [] khi rỗng',
+      hitByDanhMuc33.some((x) => x.ma_thu_tuc === 'BYT-CONG-BO-MY-PHAM' && x.so_hieu_khop.includes('09/2024/TT-BYT'))
+      && !hitByDanhMuc33.some((x) => x.ma_thu_tuc === 'BYT-NHAP-KHAU-THUOC-NGUYEN-LIEU')
+      && hitByDanhMuc12.some((x) => x.ma_thu_tuc === 'BYT-NHAP-KHAU-THUOC-NGUYEN-LIEU')
+      && !hitByDanhMuc12.some((x) => x.ma_thu_tuc === 'BYT-CONG-BO-MY-PHAM')
       && hitByChuDao.some((x) => x.ma_thu_tuc === 'BYT-CONG-BO-MY-PHAM')
+      && hitCamNk.length === 0
       && hitRong.length === 0);
 
-    // Ca 11: locThuTucTheoSoHieuVaNgay đối chiếu hiệu lực theo taiNgay (trước hieu_luc_tu, trong kỳ, sau het_hieu_luc_tu & ngày sai)
-    const hitTruoc2010 = locThuTucTheoSoHieuVaNgay(built, ['09/2024/TT-BYT'], { taiNgay: '2010-01-01' });
-    const hitNam2026 = locThuTucTheoSoHieuVaNgay(built, ['09/2024/TT-BYT'], { taiNgay: '2026-06-15' });
+    // Ca 11: locThuTucTheoSoHieuVaNgay đối chiếu hiệu lực theo taiNgay (gồm cả 81/2026/TT-BXD hiệu lực từ 2027-01-01)
+    const hitTruoc2010 = locThuTucTheoSoHieuVaNgay(built, ['09/2024/TT-BYT'], { taiNgay: '2010-01-01', maHs: '33049990' });
+    const hitNam2026 = locThuTucTheoSoHieuVaNgay(built, ['09/2024/TT-BYT'], { taiNgay: '2026-06-15', maHs: '33049990' });
+    const hitVlxd2026 = locThuTucTheoSoHieuVaNgay(built, ['81/2026/TT-BXD'], { taiNgay: '2026-12-15', maHs: '70052990' });
+    const hitVlxd2027 = locThuTucTheoSoHieuVaNgay(built, ['81/2026/TT-BXD'], { taiNgay: '2027-01-01', maHs: '70052990' });
     const mockHetHan = {
       phien_ban: '2026-12-01',
       thu_tuc: [
@@ -317,17 +329,19 @@ await (async () => {
         },
       ],
     };
-    const hitQuaKhuCon = locThuTucTheoSoHieuVaNgay(mockHetHan, ['09/2024/TT-BYT'], { taiNgay: '2023-05-01' });
-    const hitSauHetHan = locThuTucTheoSoHieuVaNgay(mockHetHan, ['09/2024/TT-BYT'], { taiNgay: '2025-01-01' });
+    const hitQuaKhuCon = locThuTucTheoSoHieuVaNgay(mockHetHan, ['09/2024/TT-BYT'], { taiNgay: '2023-05-01', maHs: '33049990' });
+    const hitSauHetHan = locThuTucTheoSoHieuVaNgay(mockHetHan, ['09/2024/TT-BYT'], { taiNgay: '2025-01-01', maHs: '33049990' });
     let badTaiNgayThrew = false;
     try {
       locThuTucTheoSoHieuVaNgay(built, ['09/2024/TT-BYT'], { taiNgay: '2026-02-30' });
     } catch {
       badTaiNgayThrew = true;
     }
-    t('11. locThuTucTheoSoHieuVaNgay theo taiNgay: lọc đúng khoảng [hieu_luc_tu, het_hieu_luc_tu) và ném lỗi khi ngày không hợp lệ',
+    t('11. locThuTucTheoSoHieuVaNgay theo taiNgay: lọc đúng [hieu_luc_tu, het_hieu_luc_tu), chặn TT 81/2026/TT-BXD trước 2027-01-01 & bắt lỗi ngày sai',
       hitTruoc2010.length === 0
       && hitNam2026.some((x) => x.ma_thu_tuc === 'BYT-CONG-BO-MY-PHAM' && x.tai_ngay === '2026-06-15')
+      && hitVlxd2026.length === 0
+      && hitVlxd2027.some((x) => x.ma_thu_tuc === 'BXD-CONG-BO-DAN-NHAN-NANG-LUONG-VLXD')
       && hitQuaKhuCon.length === 1 && hitQuaKhuCon[0].ma_thu_tuc === 'TEST-HET-HAN'
       && hitSauHetHan.length === 0
       && badTaiNgayThrew);
@@ -352,7 +366,7 @@ await (async () => {
       && manifest.tep['thu-tuc.json']?.sha256 === thuTucSha
       && manifest.tep['thu-tuc.json']?.bytes === thuTucBuf.length);
 
-    // Ca 13: Tích hợp MCP server (chế độ distDir) — plhq_chinh_sach_theo_hs cho mỹ phẩm (BYT) & hóa chất/BVTV (BCT/BNNMT)
+    // Ca 13: Tích hợp MCP server (distDir) — mỹ phẩm 33049990 có BYT-CONG-BO-MY-PHAM & KHÔNG lẫn BYT-NHAP-KHAU-THUOC-NGUYEN-LIEU
     const mcpDist = taoMayChuMcp({ distDir, root: ROOT });
     const resMyPham = await mcpDist.xuLyYeuCau({
       jsonrpc: '2.0',
@@ -370,17 +384,18 @@ await (async () => {
       params: { name: 'plhq_chinh_sach_theo_hs', arguments: { ma_hs: '380891', limit: 3 } },
     });
     const scBvtv = resBvtv?.result?.structuredContent;
-    t('13. MCP plhq_chinh_sach_theo_hs (distDir): đính kèm thu_tuc_chuyen_nganh chuẩn thu-tuc@1 kể cả khi limit nhỏ',
+    t('13. MCP plhq_chinh_sach_theo_hs (distDir): mỹ phẩm 33049990 khớp BYT-CONG-BO-MY-PHAM, KHÔNG dính thuốc BYT-NHAP-KHAU-THUOC-NGUYEN-LIEU',
       !resMyPham?.result?.isError
       && Array.isArray(scMyPham?.thu_tuc_chuyen_nganh)
       && scMyPham.thu_tuc_chuyen_nganh.some((x) => x.ma_thu_tuc === 'BYT-CONG-BO-MY-PHAM' && x.tai_ngay === '2026-11-26')
+      && !scMyPham.thu_tuc_chuyen_nganh.some((x) => x.ma_thu_tuc === 'BYT-NHAP-KHAU-THUOC-NGUYEN-LIEU')
       && txtMyPham.includes('Thủ tục quản lý chuyên ngành (`thu-tuc@1`')
       && txtMyPham.includes('BYT-CONG-BO-MY-PHAM')
       && !resBvtv?.result?.isError
       && Array.isArray(scBvtv?.thu_tuc_chuyen_nganh)
       && scBvtv.thu_tuc_chuyen_nganh.some((x) => x.bo_quan_ly === 'BNNMT'));
 
-    // Ca 14: Tích hợp MCP server (chế độ fallback in_memory không có distDir) + lọc lịch sử tai_ngay
+    // Ca 14: Tích hợp MCP server (fallback in_memory) — bình chữa cháy 842410 khớp PCCC & KHÔNG lẫn vũ khí / pháo hoa
     const mcpInMem = taoMayChuMcp({ distDir: join(tmpOut, 'khong-ton-tai'), root: ROOT });
     const resPccc = await mcpInMem.xuLyYeuCau({
       jsonrpc: '2.0',
@@ -389,10 +404,85 @@ await (async () => {
       params: { name: 'plhq_chinh_sach_theo_hs', arguments: { ma_hs: '842410' } },
     });
     const scPccc = resPccc?.result?.structuredContent;
-    t('14. MCP plhq_chinh_sach_theo_hs (fallback in_memory): tự dựng dungThuTucChuyenNganh khi thiếu dist/thu-tuc.json (khớp PCCC BCA)',
+    t('14. MCP plhq_chinh_sach_theo_hs (in_memory, 842410): khớp PCCC BCA, KHÔNG dính công cụ hỗ trợ/vũ khí hay pháo hoa',
       !resPccc?.result?.isError
       && Array.isArray(scPccc?.thu_tuc_chuyen_nganh)
-      && scPccc.thu_tuc_chuyen_nganh.some((x) => x.bo_quan_ly === 'BCA'));
+      && scPccc.thu_tuc_chuyen_nganh.some((x) => x.ma_thu_tuc === 'BCA-KTCL-HOP-QUY-PHUONG-TIEN-PCCC-AN-NINH')
+      && !scPccc.thu_tuc_chuyen_nganh.some((x) => x.ma_thu_tuc === 'BCA-GIAY-PHEP-NHAP-KHAU-CONG-CU-HO-TRO-VU-KHI')
+      && !scPccc.thu_tuc_chuyen_nganh.some((x) => x.ma_thu_tuc === 'BCA-GIAY-PHEP-NHAP-KHAU-PHAO-HOA-THUOC-PHAO'));
+
+    // Ca 15: Chống khớp chéo thông tư đa ngành BNNMT (bò sống 01022100 = KDĐV ≠ KDTV) & BCT hạn ngạch (gạo 10061090, kim cương thô 71021000 vs hàng tiêu dùng cũ CAM_NHAP_KHAU)
+    const resBoSong = await mcpDist.xuLyYeuCau({
+      jsonrpc: '2.0',
+      id: 104,
+      method: 'tools/call',
+      params: { name: 'plhq_chinh_sach_theo_hs', arguments: { ma_hs: '01022100' } },
+    });
+    const scBoSong = resBoSong?.result?.structuredContent;
+
+    const resLuaGao = await mcpDist.xuLyYeuCau({
+      jsonrpc: '2.0',
+      id: 105,
+      method: 'tools/call',
+      params: { name: 'plhq_chinh_sach_theo_hs', arguments: { ma_hs: '10061090' } },
+    });
+    const scLuaGao = resLuaGao?.result?.structuredContent;
+
+    const resQuatDien = await mcpDist.xuLyYeuCau({
+      jsonrpc: '2.0',
+      id: 106,
+      method: 'tools/call',
+      params: { name: 'plhq_chinh_sach_theo_hs', arguments: { ma_hs: '84145199' } },
+    });
+    const scQuatDien = resQuatDien?.result?.structuredContent;
+
+    const resQuanAo = await mcpDist.xuLyYeuCau({
+      jsonrpc: '2.0',
+      id: 107,
+      method: 'tools/call',
+      params: { name: 'plhq_chinh_sach_theo_hs', arguments: { ma_hs: '61091020' } },
+    });
+    const scQuanAo = resQuanAo?.result?.structuredContent;
+
+    const resKimCuongTho = await mcpDist.xuLyYeuCau({
+      jsonrpc: '2.0',
+      id: 108,
+      method: 'tools/call',
+      params: { name: 'plhq_chinh_sach_theo_hs', arguments: { ma_hs: '71021000' } },
+    });
+    const scKimCuongTho = resKimCuongTho?.result?.structuredContent;
+
+    t('15. MCP chống khớp chéo: bò sống 01022100 (KDĐV ≠ KDTV), gạo 10061090 & kim cương 71021000 có hạn ngạch/KP, quạt 84145199 & áo 61091020 (CAM_NHAP_KHAU) KHÔNG dính hạn ngạch hay phương tiện đo',
+      scBoSong.thu_tuc_chuyen_nganh.some((x) => x.ma_thu_tuc === 'BNNMT-KIEM-DICH-DONG-VAT-TREN-CAN-NK')
+      && !scBoSong.thu_tuc_chuyen_nganh.some((x) => x.ma_thu_tuc === 'BNNMT-KIEM-DICH-THUC-VAT-NK')
+      && scLuaGao.thu_tuc_chuyen_nganh.some((x) => x.ma_thu_tuc === 'BNNMT-KIEM-DICH-THUC-VAT-NK')
+      && scLuaGao.thu_tuc_chuyen_nganh.some((x) => x.ma_thu_tuc === 'BCT-HAN-NGACH-THUE-QUAN-VA-KIM-CUONG-THO-NK')
+      && !scLuaGao.thu_tuc_chuyen_nganh.some((x) => x.ma_thu_tuc === 'BNNMT-KIEM-DICH-DONG-VAT-TREN-CAN-NK')
+      && scKimCuongTho.thu_tuc_chuyen_nganh.some((x) => x.ma_thu_tuc === 'BCT-HAN-NGACH-THUE-QUAN-VA-KIM-CUONG-THO-NK')
+      && !scQuatDien.thu_tuc_chuyen_nganh.some((x) => x.ma_thu_tuc === 'BCT-HAN-NGACH-THUE-QUAN-VA-KIM-CUONG-THO-NK')
+      && !scQuatDien.thu_tuc_chuyen_nganh.some((x) => x.ma_thu_tuc === 'BKHCN-PHE-DUYET-MAU-PHUONG-TIEN-DO')
+      && !scQuanAo.thu_tuc_chuyen_nganh.some((x) => x.ma_thu_tuc === 'BCT-HAN-NGACH-THUE-QUAN-VA-KIM-CUONG-THO-NK'));
+
+    // Ca 16: Kiểm chứng trực tiếp sự thật pháp lý đã khóa từ kiểm toán (NĐ 37/2026 bãi bỏ Đ.4 NĐ 154, bỏ 1182/QĐ-BCT ATTP, TT 81 BXD 2027-01-01, Đ.48 NĐ 91/2016, Đ.25 NĐ 06/2019)
+    const ttBkhcn = built.thu_tuc.find((x) => x.ma_thu_tuc === 'BKHCN-KTCL-HOP-QUY-HANG-NHOM-2');
+    const ttBctAttp = built.thu_tuc.find((x) => x.ma_thu_tuc === 'BCT-KIEM-TRA-ATTP-NHAP-KHAU');
+    const ttBxdNl = built.thu_tuc.find((x) => x.ma_thu_tuc === 'BXD-CONG-BO-DAN-NHAN-NANG-LUONG-VLXD');
+    const ttBytChePham = built.thu_tuc.find((x) => x.ma_thu_tuc === 'BYT-LUU-HANH-NK-CHE-PHAM-DIET-CON-TRUNG-KHUAN');
+    const ttCites = built.thu_tuc.find((x) => x.ma_thu_tuc === 'BNNMT-GIAY-PHEP-CITES-VA-HO-SO-GO-NK');
+    t('16. Sự thật pháp lý khóa cứng: bỏ NĐ 154/2018 Đ.4 đã bãi bỏ (dẫn Đ.86 NĐ 37/2026), bỏ 1182/QĐ-BCT khỏi ATTP BCT, TT 81/2026/TT-BXD từ 2027-01-01, Đ.48 NĐ 91/2016 & Đ.25 NĐ 06/2019',
+      !ttBkhcn.van_ban_chu_dao.some((v) => v.so_hieu === '154/2018/NĐ-CP')
+      && !ttBkhcn.ho_so_bat_buoc.some((h) => h.so_hieu === '154/2018/NĐ-CP')
+      && ttBkhcn.truong_hop_mien_giam.some((m) => m.so_hieu === '37/2026/NĐ-CP' && m.dieu === '86')
+      && !ttBctAttp.van_ban_chu_dao.some((v) => v.so_hieu === '1182/QĐ-BCT')
+      && !ttBctAttp.danh_muc_ap_dung.includes('danh-muc/1182-qd-bct-2021.csv')
+      && ttBxdNl.hieu_luc_tu === '2027-01-01'
+      && ttBxdNl.danh_muc_ap_dung.length === 0
+      && ['32', '39', '68', '69', '70', '72', '73'].every((c) => ttBxdNl.ma_chuong_hs_goi_y.includes(c))
+      && ttBytChePham.truong_hop_mien_giam[0].so_hieu === '91/2016/NĐ-CP'
+      && ttBytChePham.truong_hop_mien_giam[0].dieu === '48'
+      && ttBytChePham.truong_hop_mien_giam[0].dieu_kien.includes('khoản 2 Điều 48 Nghị định 91/2016/NĐ-CP')
+      && ttCites.thoi_han_giai_quyet.id_dieu === 'vb:06-2019-nd-cp:d:25'
+      && ttCites.thoi_han_giai_quyet.dieu === '25');
   } finally {
     for (const d of tmpDirs) {
       try { rmSync(d, { recursive: true, force: true }); } catch {}

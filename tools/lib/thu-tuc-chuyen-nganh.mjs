@@ -629,8 +629,10 @@ export function dungThuTucChuyenNganh(so, root = ROOT, today = homNay()) {
 }
 
 /**
- * Lọc danh sách thủ tục chuyên ngành (`thu-tuc@1`) khớp với mảng số hiệu văn bản đang áp dụng
- * (từ `traChinhSachTheoMaHs`) qua `so_hieu_danh_muc` hoặc `van_ban_chu_dao[].so_hieu`
+ * Lọc danh sách thủ tục chuyên ngành (`thu-tuc@1`) khớp với mảng số hiệu / cạnh chính sách đang áp dụng
+ * (từ `traChinhSachTheoMaHs`) qua `so_hieu_danh_muc` hoặc `van_ban_chu_dao[].so_hieu`,
+ * bỏ qua các cạnh cấm nhập khẩu (`loai_tac_dong === 'CAM_NHAP_KHAU'`) hoặc cắt giảm (`CAT_GIAM_KIEM_TRA`),
+ * đối chiếu mã chương 2 chữ số với `ma_chuong_hs_goi_y` khi truyền `opts.maHs` (`opts.ma_hs`),
  * và đang có hiệu lực tại mốc `taiNgay` (`YYYY-MM-DD`, hoặc hiện hành nếu bỏ trống).
  */
 export function locThuTucTheoSoHieuVaNgay(thuTucDist, danhSachSoHieu, opts = {}) {
@@ -640,9 +642,20 @@ export function locThuTucTheoSoHieuVaNgay(thuTucDist, danhSachSoHieu, opts = {})
   const chuanNgay = chuanHoaTaiNgay(rawTaiNgay);
   if (!chuanNgay.hopLe) throw new Error(chuanNgay.loi);
 
+  const rawMaHs = opts && typeof opts === 'object' ? (opts.maHs ?? opts.ma_hs ?? null) : null;
+  const maHsSach = rawMaHs !== null && rawMaHs !== undefined
+    ? String(rawMaHs).replace(/[.\s-]/g, '').trim()
+    : '';
+  const chuongHs = /^\d{2,}$/.test(maHsSach) ? maHsSach.slice(0, 2) : null;
+
   if (!Array.isArray(danhSachSoHieu) || !danhSachSoHieu.length) return [];
   const inputKhoaSet = new Set();
   for (const item of danhSachSoHieu) {
+    if (item && typeof item === 'object') {
+      if (item.loai_tac_dong === 'CAM_NHAP_KHAU' || item.loai_tac_dong === 'CAT_GIAM_KIEM_TRA') {
+        continue;
+      }
+    }
     const raw = typeof item === 'string' ? item : item?.so_hieu;
     if (typeof raw === 'string' && raw.trim()) {
       const k = khoa(raw);
@@ -665,6 +678,10 @@ export function locThuTucTheoSoHieuVaNgay(thuTucDist, danhSachSoHieu, opts = {})
 
   for (const tt of ds) {
     if (!tt || typeof tt !== 'object') continue;
+    if (chuongHs && Array.isArray(tt.ma_chuong_hs_goi_y) && tt.ma_chuong_hs_goi_y.length > 0) {
+      if (!tt.ma_chuong_hs_goi_y.includes(chuongHs)) continue;
+    }
+
     const soHieuKhop = [];
     const seenKhop = new Set();
     const ungVienSoHieu = [
