@@ -50,7 +50,11 @@ try {
   const vifta = ftaDoc.hiep_dinh.find((h) => h.ma_fta === 'VIFTA');
   const evfta = ftaDoc.hiep_dinh.find((h) => h.ma_fta === 'EVFTA');
   const rcep = ftaDoc.hiep_dinh.find((h) => h.ma_fta === 'RCEP');
-  t('VIFTA, EVFTA & RCEP: khai báo đầy đủ văn bản bậc A (11/2024/TT-BCT, 131/2024/NĐ-CP, 11/2020/TT-BCT, 05/2022/TT-BCT, 32/2022/TT-BCT)',
+  const vb41 = so.vanBan.find((d) => d._slug === '41-2022-tt-bct');
+  const demDieuJsonl = (slug) => readFileSync(join(ROOT, 'data', 'dieu-khoan-day-du', `${slug}.dieu.jsonl`), 'utf8')
+    .trim().split('\n').filter(Boolean).length;
+  const nopBoSungRule = ftaDoc.quy_tac_tham_dinh_co.find((r) => r.ma_quy_tac === 'NOP_BO_SUNG_HOAN_THUE');
+  t('VIFTA, EVFTA & RCEP: khai báo đầy đủ văn bản bậc A, đủ toàn bộ điều khoản (32/42/35 điều) & cạnh sửa đổi 41/2022 -> 11/2020',
     Boolean(vifta)
     && vifta.hieu_luc_tu === '2024-11-17'
     && vifta.tu_chung_nhan === true
@@ -59,7 +63,12 @@ try {
     && vifta.van_ban_xuat_xu.some((v) => v.so_hieu === '131/2024/NĐ-CP' && v.vai_tro === 'BIEU_THUE_UU_DAI')
     && evfta.van_ban_xuat_xu.some((v) => v.so_hieu === '11/2020/TT-BCT')
     && rcep.van_ban_xuat_xu.some((v) => v.so_hieu === '05/2022/TT-BCT')
-    && rcep.van_ban_xuat_xu.some((v) => v.so_hieu === '32/2022/TT-BCT'));
+    && rcep.van_ban_xuat_xu.some((v) => v.so_hieu === '32/2022/TT-BCT')
+    && demDieuJsonl('05-2022-tt-bct') === 32
+    && demDieuJsonl('11-2020-tt-bct') === 42
+    && demDieuJsonl('11-2024-tt-bct') === 35
+    && nopBoSungRule.can_cu_dieu_khoan.some((c) => c.id_dieu === 'vb:05-2022-tt-bct:d:26')
+    && Boolean(vb41?.quan_he?.sua_doi?.some((x) => (typeof x === 'string' ? x : x?.so_hieu) === '11/2020/TT-BCT')));
 
   const realErrs = kiemTraXuatXuFta(ftaDoc, so, ROOT);
   t('kiemTraXuatXuFta: dữ liệu thật (20 FTA + 8 nhóm quy tắc C/O + 4 bảng PSR) đạt 0 lỗi',
