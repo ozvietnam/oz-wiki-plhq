@@ -1,0 +1,22 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 20/2026/VBHN-TT-BYT
+loai: VAN_BAN_HOP_NHAT
+ten: Quy định về Thực hành tốt sản xuất thuốc, nguyên liệu làm thuốc
+co_quan: BYT
+ngay_ban_hanh: '2026-11-30'
+tinh_trang: CHUA_XAC_MINH
+nhanh:
+  - kiem-tra-chuyen-nganh/byt
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/20-vbhn-byt.signed.pdf
+    bac: A
+    truy_cap: '2026-12-01'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220429
+    bac: A
+    truy_cap: '2026-12-01'
+xac_minh:
+  muc: CHUA_XAC_MINH
+  hieu_luc_da_doi_chieu: false
+  ngay: '2026-12-01'
+  boi: radar-auto-stub
+ghi_chu: 'Stub tự động từ trạm: vanban_chinhphu — chờ tu-tai-toan-van tải PDF bậc A và đối chiếu hiệu lực.'
