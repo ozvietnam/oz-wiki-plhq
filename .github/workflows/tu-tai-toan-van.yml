@@ -72,6 +72,7 @@ jobs:
           ARGS+=(--json --markdown /tmp/tu-tai.md)
           node tools/tu-tai-toan-van.mjs "${ARGS[@]}" > /tmp/tu-tai.json
           cat /tmp/tu-tai.md >> "$GITHUB_STEP_SUMMARY"
+          node tools/ngu-mo-plhq.mjs --markdown /tmp/ngu-mo.md >/dev/null && cat /tmp/ngu-mo.md >> "$GITHUB_STEP_SUMMARY"
       - name: Kiểm cổng & mở/cập nhật PR khi có thay đổi
         if: ${{ github.event.inputs.dry_run != 'true' }}
         env:

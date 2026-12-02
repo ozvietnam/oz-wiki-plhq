@@ -58,6 +58,8 @@ jobs:
             dist/xuat-xu-fta.json
             dist/pvtm.json
             dist/thu-tuc.json
+            dist/thuc-the.json
+            dist/do-thi-plhq.json
             dist/manifest.json
           )
           FILES=()

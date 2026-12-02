@@ -8,7 +8,7 @@ URL ổn định trên nhánh `main`: `https://raw.githubusercontent.com/ozvietn
 
 ## Phát hành ổn định (bản chụp gắn thẻ)
 
-Ngoài URL `main`, mỗi lần **bất kỳ** tệp nào trong gói `dist/` **đổi** so với `HEAD`, workflow `dung-lai-va-bao-hs-code-api` (`.github/workflows/bao-hs-code-api.yml`) tạo một GitHub Release gắn thẻ `dist-YYYY-MM-DD` (hậu tố `.N` nếu trùng ngày), đính kèm đủ bộ **8 tệp dữ liệu máy** (`1.7.0`, do `npm run dung` xuất đồng bộ) cùng **`dist/manifest.json`** và bản băm:
+Ngoài URL `main`, mỗi lần **bất kỳ** tệp nào trong gói `dist/` **đổi** so với `HEAD`, workflow `dung-lai-va-bao-hs-code-api` (`.github/workflows/bao-hs-code-api.yml`) tạo một GitHub Release gắn thẻ `dist-YYYY-MM-DD` (hậu tố `.N` nếu trùng ngày), đính kèm đủ bộ **13 tệp dữ liệu máy** (`1.7.0`, do `npm run dung` xuất đồng bộ) cùng **`dist/manifest.json`** và bản băm:
 
 - `registry.json`
 - `hs-index.json`
@@ -18,7 +18,12 @@ Ngoài URL `main`, mỗi lần **bất kỳ** tệp nào trong gói `dist/` **đ
 - `dieu-khoan.json`
 - `cas-index.json`
 - `chinh-sach-mo-ta.json` *(Tầng 2 theo mô tả & 25 viết tắt PLHQ, dựng bởi `dungChinhSachMoTa()` trong [`tools/lib/chinh-sach-mo-ta.mjs`](../tools/lib/chinh-sach-mo-ta.mjs); bổ sung từ `1.5.0` Wave 8)*
-- `manifest.json` *(Bản kê `1.7.0`: `chuan_lop_du_lieu: "lop-kho@1"`, `bieu_thue_doi_chieu`, `sha256`, `bytes`, `lop_du_lieu` & `truong_lan` cho 8 tệp — dùng để kiểm toàn vẹn & đồng bộ gia tăng)*
+- `xuat-xu-fta.json` *(Hiệp định FTA, 8 quy tắc thẩm định C/O & bảng PSR — `fta-psr@2`, `lop_du_lieu: "LUAT"`)*
+- `pvtm.json` *(Sổ các vụ việc phòng vệ thương mại CBPG/CTC/TV — `pvtm@1`, `lop_du_lieu: "LUAT"`)*
+- `thu-tuc.json` *(Thủ tục chuyên ngành, mã TTHC cổng NSW, SLA & miễn giảm — `thu-tuc@1`, `lop_du_lieu: "LUAT"`)*
+- `thuc-the.json` *(Thực thể pháp lý ghim tọa độ byte & 40 mã loại hình VNACCS — `thuc-the-plhq@1`, `lop_du_lieu: "RUT_TU_LUAT"`)*
+- `do-thi-plhq.json` *(Đồ thị thuộc tính lưỡng thời gian 3 bậc chứng cứ ADR-0002 — `do-thi-plhq@1`, `lop_du_lieu: "RUT_TU_LUAT"`)*
+- `manifest.json` *(Bản kê `1.7.0`: `chuan_lop_du_lieu: "lop-kho@1"`, `bieu_thue_doi_chieu`, `sha256`, `bytes`, `lop_du_lieu` & `truong_lan` cho đủ 13 tệp — dùng để kiểm toàn vẹn & đồng bộ gia tăng)*
 - `SHA256SUMS`
 
 Ba loại URL, hợp đồng như sau:
@@ -38,7 +43,7 @@ dẫn dữ liệu kho, kèm ngày `phien_ban` của bản đang dùng):
 
 ## Cấu trúc
 
-Tất cả **8 tệp** máy trong `dist/` (`registry.json`, `hs-index.json`, `hs-index-theo-ma.json`, `wiki-index.json`, `wiki-chunks.json`, `dieu-khoan.json`, `cas-index.json`, `chinh-sach-mo-ta.json` — đều do `tools/dung.mjs` ghi đồng bộ cùng `dist/manifest.json`) mang `luoc_do_phien_ban` — số semver chung của
+Tất cả **13 tệp** máy trong `dist/` (`registry.json`, `hs-index.json`, `hs-index-theo-ma.json`, `wiki-index.json`, `wiki-chunks.json`, `dieu-khoan.json`, `cas-index.json`, `chinh-sach-mo-ta.json`, `xuat-xu-fta.json`, `pvtm.json`, `thu-tuc.json`, `thuc-the.json`, `do-thi-plhq.json` — đều do `tools/dung.mjs` ghi đồng bộ cùng `dist/manifest.json`) mang `luoc_do_phien_ban` — số semver chung của
 **cấu trúc** (hiện tại `1.7.0` trong `tools/lib/registry.mjs`; riêng `phien_ban` là ngày dựng) và nhãn `lop_du_lieu` chuẩn `lop-kho@1` (`LUAT`, `BO_TRO`, `TIEN_LE`, `KY_THUAT`, `RUT_TU_LUAT`). Bên đọc
 so **major**: lệch major thì từ chối bản chụp và báo lỗi, thay vì trả sai tình trạng hiệu lực. Lịch sử
 lược đồ: [docs/luoc-do-so-dang-ky.md](luoc-do-so-dang-ky.md#lịch-sử-lược-đồ-tệp-máy) · Mẫu tích hợp chi tiết: [docs/mau-tich-hop-he-sinh-thai.md](mau-tich-hop-he-sinh-thai.md).
@@ -113,7 +118,7 @@ Từ **1.2.0** tệp này thêm ba khối đồng bộ quan điểm phân loại
 
 ### Gói dữ liệu `1.7.0` phục vụ Cổng MCP hỏi đáp PLHQ (`ozplugin`) & Hệ sinh thái
 
-Từ phiên bản lược đồ `1.5.0` → `1.6.0` → `1.7.0`, bộ dữ liệu máy `dist/` do `npm run dung` xuất gồm đủ **8 tệp JSON** kèm **`dist/manifest.json`**: 3 tệp nền (`registry.json`, `hs-index.json`, `hs-index-theo-ma.json`) và 5 tệp chuyên biệt phục vụ hỏi đáp PLHQ & Cổng MCP (`wiki-index.json`, `wiki-chunks.json`, `dieu-khoan.json`, `cas-index.json`, `chinh-sach-mo-ta.json`), tuyệt đối không xuất `chu-giai-hs.json` hay `chu-giai-chuong.json`; mọi tệp đều kèm `phien_ban`, `luoc_do_phien_ban`, `lop_du_lieu` (`lop-kho@1`), `giay_phep`, `mien_tru`:
+Từ phiên bản lược đồ `1.5.0` → `1.6.0` → `1.7.0`, bộ dữ liệu máy `dist/` do `npm run dung` xuất gồm đủ **13 tệp JSON** kèm **`dist/manifest.json`**: 3 tệp nền (`registry.json`, `hs-index.json`, `hs-index-theo-ma.json`), 5 tệp hỏi đáp PLHQ (`wiki-index.json`, `wiki-chunks.json`, `dieu-khoan.json`, `cas-index.json`, `chinh-sach-mo-ta.json`), và 5 tệp cấu trúc – đồ thị chuyên sâu (`xuat-xu-fta.json`, `pvtm.json`, `thu-tuc.json`, `thuc-the.json`, `do-thi-plhq.json`), tuyệt đối không xuất `chu-giai-hs.json` hay `chu-giai-chuong.json`; mọi tệp đều kèm `phien_ban`, `luoc_do_phien_ban`, `lop_du_lieu` (`lop-kho@1`), `giay_phep`, `mien_tru`:
 
 #### 1. `dist/wiki-index.json` & `dist/wiki-chunks.json` (chỉ mục & đoạn wiki có neo hiệu lực)
 
@@ -178,7 +183,7 @@ Dựng từ `danh-muc/chinh-sach-mo-ta.yaml` bằng `dungChinhSachMoTa(so, root,
   `data/plhq-registry.json` (xem mẫu nâng cấp lên `dist/manifest.json` & `1.7.0` tại [docs/mau-tich-hop-he-sinh-thai.md](mau-tich-hop-he-sinh-thai.md)); `/api/tax` trả `legalBasisRegistry` (hiệu lực từng văn bản mà cột chính sách
   của mã HS dẫn) và đưa văn bản hết hiệu lực/tạm ngưng vào `policyBasisReview`. `scripts/bench-plhq.mjs` đo
   độ phủ trên toàn biểu thuế và in danh sách văn bản cần kho này đối chiếu trước (theo số mã HS chịu ảnh hưởng).
-- **Cổng MCP `ozplugin` ("Cổng OZ") & MCP/CLI cục bộ** — tiêu thụ trọn gói `dist/` `1.7.0` (**8 tệp JSON** + `dist/manifest.json`) hoặc kết nối trực tiếp MCP server (`6 tools + 3 resources`, gồm `plhq://huong-dan/quy-trinh-agent`, giao thức 3 bước với `ho-so-ma@1`, hỗ trợ `tai_ngay`, `nhom_theo_trang_thai`, `can_kiem_cas`, `dieu_khoan_lien_quan`, đồ thị sửa đổi cấp Điều `trang_thai_dieu` & 2 tuyến `sap_co_hieu_luc`), phối hợp với `hs-code-api` cho phân loại HS, biểu thuế và tiền lệ (xem [docs/yeu-cau/ozplugin.md](yeu-cau/ozplugin.md), [docs/mcp-server.md](mcp-server.md) và [docs/SO-DO-HE-THONG.md](SO-DO-HE-THONG.md)). Chất lượng truy hồi sống và độ phủ được kiểm định kỳ bằng `eval:qa`, `eval:retrieval` (**60 câu**) và `eval:holdout --strict` (**48 ca holdout mù**).
+- **Cổng MCP `ozplugin` ("Cổng OZ") & MCP/CLI cục bộ** — tiêu thụ trọn gói `dist/` `1.7.0` (**13 tệp JSON** + `dist/manifest.json`) hoặc kết nối trực tiếp MCP server (`6 tools + 3 resources`, gồm `plhq://huong-dan/quy-trinh-agent`, giao thức 3 bước với `ho-so-ma@1`, hỗ trợ `tai_ngay`, `nhom_theo_trang_thai`, `can_kiem_cas`, `dieu_khoan_lien_quan`, đồ thị sửa đổi cấp Điều `trang_thai_dieu` & 2 tuyến `sap_co_hieu_luc`), phối hợp với `hs-code-api` cho phân loại HS, biểu thuế và tiền lệ (xem [docs/yeu-cau/ozplugin.md](yeu-cau/ozplugin.md), [docs/mcp-server.md](mcp-server.md) và [docs/SO-DO-HE-THONG.md](SO-DO-HE-THONG.md)). Chất lượng truy hồi sống và độ phủ được kiểm định kỳ bằng `eval:qa`, `eval:retrieval` (**60 câu**), `eval:holdout --strict` (**48 ca holdout mù**) và `eval:hard-200 --strict-safety` (**200 ca khó**).
 - **Cổng tra cứu web công khai V2 (`site/` trên GitHub Pages)** — dựng tĩnh `0` CDN bằng `npm run dung:web` (`.github/workflows/trang-web.yml`) với **5 tab**, **8 tệp** `site/data/*.json` + mảnh `data/dk/*.json`, hỗ trợ badge sửa đổi cấp Điều, nút nhảy `#dk=` và bộ lọc ngày tờ khai `tai_ngay` ở Tab 1 & Tab 3.
 
 ### Cầu nối tự động hai chiều

@@ -5,16 +5,22 @@
   "tac_dong": [
     {
       "van_ban_dich": "26/2023/NĐ-CP",
+      "slug_dich": "26-2023-nd-cp",
       "dieu_dich": 3,
+      "id_dieu_dich": "vb:26-2023-nd-cp:d:3",
       "khoan_dich": null,
       "phu_luc_dich": null,
       "loai": "SUA_DOI",
       "dieu_nguon": 1,
       "khoan_nguon": null,
+      "id_dieu_nguon": "vb:73-2025-nd-cp:d:1",
+      "van_dieu_nguon": null,
       "tu_ngay": "2025-03-31",
       "trang_pdf": null,
       "can_cu": "Điều 1 73/2025/NĐ-CP",
-      "trich_yeu": "Sửa đổi, bổ sung mức thuế suất thuế nhập khẩu ưu đãi của một số mặt hàng quy định tại Phụ lục II - Biểu thuế nhập khẩu ưu đãi theo Danh mục mặt hàng chịu thuế quy định tại Điều 3 N"
+      "trich_yeu": "Sửa đổi, bổ sung mức thuế suất thuế nhập khẩu ưu đãi của một số mặt hàng quy định tại Phụ lục II - Biểu thuế nhập khẩu ưu đãi theo Danh mục mặt hàng chịu thuế quy định tại Điều 3 N",
+      "trich_dan_thay_the": null,
+      "vi_tri_trich_dan": null
     }
   ]
 }
