@@ -274,7 +274,7 @@ cau_hoi:
 
   - id: HK-052
     nhom: thuc_the_loai_hinh_qcvn_mau
-    cau_hoi: Chén bát, bình lọ bằng thủy tinh, gốm, sứ và tráng men tiếp xúc trực tiếp với thực phẩm khi nhập khẩu kiểm tra an toàn vệ sinh theo QCVN 12-4:2015/BYT (Thông tư 35/2015/TT-BYT) và danh mục mã HS tại thông tư nào của Bộ Y tế?
+    cau_hoi: Chén bát, bình lọ bằng thủy tinh, gốm, sứ và tráng men tiếp xúc trực tiếp với thực phẩm nhập khẩu tự công bố theo QCVN 12-4:2015/BYT có thuộc Danh mục mã HS phải kiểm tra nhà nước về ATTP nhập khẩu tại Thông tư 15/2024/TT-BYT không?
     van_ban_bat_buoc_du: ['QCVN 12-4:2015/BYT', 15/2024/TT-BYT]
 
   - id: HK-053
@@ -613,7 +613,7 @@ cau_hoi:
       so_hieu: 54/2014/QH13
       dieu: 22
       trang_thai_tai_ngay: DA_SUA_DOI
-      tac_dong_tai_ngay: [35/2018/QH14, 07/2022/QH15]
+      tac_dong_tai_ngay: [35/2018/QH14]
       tac_dong_sau_ngay: [11/2026/QH16]
 
   - id: HK-105
