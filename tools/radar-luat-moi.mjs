@@ -26,13 +26,15 @@ export const TIMEOUT_MS = 15000;
 export const USER_AGENT =
   'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 oz-wiki-plhq-radar/2.0';
 
-// Từ loại bỏ nếu tiêu đề dính nhóm hành chính/ngân sách/đấu thầu/nhân sự ngoài phạm vi hàng hoá XNK.
+// Từ loại bỏ nếu tiêu đề dính nhóm hành chính/ngân sách/đấu thầu/nhân sự/nội địa/bản tin PVTM ngoài phạm vi hàng hoá XNK.
 export const TU_LOAI = [
   'giáo dục',
   'đào tạo',
   'nhân sự',
   'xếp lương',
   'chế độ làm việc',
+  'thời giờ làm việc',
+  'thời giờ nghỉ ngơi',
   'bổ nhiệm',
   'văn hóa',
   'văn hoá',
@@ -57,8 +59,88 @@ export const TU_LOAI = [
   'lựa chọn nhà thầu',
   'báo giá gói thầu',
   'quy hoạch thăm dò',
+  'quy hoạch hạ tầng',
+  'chủ trương điều chỉnh quy hoạch',
+  'kế hoạch hành động',
+  'chương trình hành động',
   'kiện toàn ban chỉ đạo',
   'điều hành giá bán xăng dầu',
+  'lương y',
+  'bài thuốc gia truyền',
+  'chữa bệnh gia truyền',
+  'hành nghề khám bệnh',
+  'công tác xã hội',
+  'cộng tác viên công tác xã hội',
+  'phân cấp thẩm quyền kiểm tra chuyên ngành',
+  'lĩnh vực nội vụ',
+  'bản câu hỏi',
+  'bản trả lời câu hỏi',
+  'trả lời câu hỏi điều tra',
+  'tiếp nhận đầy đủ, hợp lệ hồ sơ',
+  'tiếp nhận hồ sơ đầy đủ, hợp lệ',
+  'tiếp nhận hồ sơ yêu cầu',
+  'bổ sung hồ sơ yêu cầu',
+  'tham vấn công khai',
+  'phiên tham vấn',
+  'diễn đàn phòng vệ thương mại',
+  'thư ngỏ',
+];
+
+// Nhóm loại trừ cứng (nhân sự, lương, thời giờ lao động, đấu thầu, ngân sách, bản tin thủ tục/sự kiện PVTM):
+// luôn loại bỏ kể cả khi tiêu đề có nhắc "nhà nhập khẩu", "xuất khẩu" hay tên cơ quan hải quan.
+const TU_LOAI_TUYET_DOI = new Set([
+  'nhân sự',
+  'xếp lương',
+  'chế độ làm việc',
+  'thời giờ làm việc',
+  'thời giờ nghỉ ngơi',
+  'bổ nhiệm',
+  'tổ chức lại',
+  'tổ chức bộ máy',
+  'biên chế',
+  'thi đua',
+  'khen thưởng',
+  'dự toán thu, chi ngân sách',
+  'mời thầu',
+  'lựa chọn nhà thầu',
+  'báo giá gói thầu',
+  'kiện toàn ban chỉ đạo',
+  'điều hành giá bán xăng dầu',
+  'bản câu hỏi',
+  'bản trả lời câu hỏi',
+  'trả lời câu hỏi điều tra',
+  'tiếp nhận đầy đủ, hợp lệ hồ sơ',
+  'tiếp nhận hồ sơ đầy đủ, hợp lệ',
+  'tiếp nhận hồ sơ yêu cầu',
+  'bổ sung hồ sơ yêu cầu',
+  'tham vấn công khai',
+  'phiên tham vấn',
+  'diễn đàn phòng vệ thương mại',
+  'thư ngỏ',
+]);
+
+// Từ khoá XNK / hải quan / thuế XNK tường minh: ưu tiên giữ lại trước các từ loại trừ lĩnh vực nội địa mềm
+// (như "kế hoạch hành động", "quy hoạch hạ tầng", "văn hóa"...) để không cắt nhầm văn bản XNK thật.
+export const TU_KHOA_XNK_TUONG_MINH = [
+  'xuất nhập khẩu',
+  'xuất, nhập khẩu',
+  'xuất khẩu',
+  'nhập khẩu',
+  'hải quan',
+  'thuế xuất khẩu',
+  'thuế nhập khẩu',
+  'biểu thuế',
+  'thuế chống bán phá giá',
+  'trị giá hải quan',
+  'giấy phép nhập',
+  'giấy phép xuất',
+  'tạm nhập',
+  'tái xuất',
+  'quá cảnh',
+  'kho ngoại quan',
+  'khu phi thuế quan',
+  'cửa khẩu',
+  'thương mại biên giới',
 ];
 
 // Từ khoá nhận diện văn bản chạm phạm vi XNK, hải quan, thuế XNK, KTCN, xuất xứ/FTA, PVTM và hàng hoá chuyên ngành.
@@ -352,12 +434,110 @@ export function daCoTrongSo(soHieu, ngay, so) {
   return false;
 }
 
-/** Kiểm tra văn bản có thuộc phạm vi XNK / Hải quan / KTCN / PVTM / hàng hoá chuyên ngành hay không. */
-export function thuocPhamVi(soHieu, moTa) {
-  void soHieu;
-  const t = String(moTa || '').normalize('NFC').toLowerCase();
+const WB_L = '(?<![\\p{L}\\p{N}])';
+const WB_R = '(?![\\p{L}\\p{N}])';
+
+const RE_NHIEU_BAN_TIN_PVTM = new RegExp(
+  '(?:' +
+    `${WB_L}bản\\s+câu\\s+hỏi${WB_R}` +
+    `|${WB_L}(?:gia\\s+hạn\\s+thời\\s+hạn\\s+(?:nộp\\s+)?(?:bản\\s+)?trả\\s+lời|trả\\s+lời\\s+(?:bản\\s+)?câu\\s+hỏi)${WB_R}` +
+    `|${WB_L}tiếp\\s+nhận\\s+(?:đầy\\s+đủ,?\\s*hợp\\s+lệ\\s+)?hồ\\s+sơ(?:\\s+đầy\\s+đủ,?\\s*hợp\\s+lệ)?\\s+(?:yêu\\s+cầu|đề\\s+nghị|miễn\\s+trừ|rà\\s+soát|điều\\s+tra)${WB_R}` +
+    `|${WB_L}cục\\s+phòng\\s+vệ\\s+thương\\s+mại\\s+(?:thông\\s+báo\\s+(?:về\\s+việc\\s+)?)?(?:tiếp\\s+nhận|gia\\s+hạn|ban\\s+hành\\s+bản\\s+câu\\s+hỏi|tổ\\s+chức\\s+(?:phiên\\s+)?tham\\s+vấn|gửi\\s+dự\\s+thảo)${WB_R}` +
+    `|${WB_L}(?:tham\\s+vấn\\s+công\\s+khai|phiên\\s+tham\\s+vấn)${WB_R}` +
+    `|^(?:diễn\\s+đàn|hội\\s+thảo|hội\\s+nghị|tọa\\s+đàm|toạ\\s+đàm|thư\\s+ngỏ|bản\\s+tin\\s+phòng\\s+vệ\\s+thương\\s+mại)${WB_R}` +
+  ')',
+  'iu'
+);
+
+const RE_SO_HIEU_PHAP_LY_PVTM = new RegExp(
+  `(?:^|\\/)(?:VBHN-(?:TTLT|TT|ND|NQ|QD)-|VBHN-)?(?:QĐ|QD|TT|TTLT|NĐ|ND|NQ)-(?:BCT|BTC|CP|TTG)${WB_R}|(?:^|\\/)QH\\d{1,2}${WB_R}`,
+  'iu'
+);
+
+const RE_BAN_HANH_QUYET_DINH_PVTM = new RegExp(
+  '(?:' +
+    `${WB_L}bộ\\s+(?:trưởng\\s+bộ\\s+)?công\\s+thương(?!\\s+(?:ấn\\s+độ|trung\\s+quốc|thái\\s+lan|hàn\\s+quốc|nhật\\s+bản|in-đô-nê-xi-a|indonesia|malaysia|ma-lai-xi-a|hoa\\s+kỳ|úc|ô-xtrây-li-a))\\s+(?:đã\\s+)?(?:ban\\s+hành\\s+)?(?:quyết\\s+định|thông\\s+tư)${WB_R}` +
+    `|${WB_L}(?:quyết\\s+định|thông\\s+tư)\\s+(?:số\\s+[^\\s]+\\s+)?của\\s+bộ\\s+(?:trưởng\\s+bộ\\s+)?công\\s+thương${WB_R}` +
+    `|${WB_L}(?:chính\\s+phủ|thủ\\s+tướng\\s+chính\\s+phủ)\\s+(?:đã\\s+)?ban\\s+hành\\s+(?:nghị\\s+định|quyết\\s+định)${WB_R}` +
+    `|^(?:ban\\s+hành\\s+)?quyết\\s+định\\s+(?:về\\s+(?:việc\\s+|kết\\s+quả\\s+))?(?:điều\\s+tra|khởi\\s+xướng|áp\\s+dụng|kết\\s+quả\\s+rà\\s+soát|rà\\s+soát|gia\\s+hạn|chấm\\s+dứt|miễn\\s+trừ)${WB_R}` +
+  ')',
+  'iu'
+);
+
+const RE_HANH_VI_PHAP_LY_PVTM = new RegExp(
+  `${WB_L}(?:điều\\s+tra|khởi\\s+xướng|áp\\s+dụng|rà\\s+soát|gia\\s+hạn|chấm\\s+dứt|miễn\\s+trừ|chống\\s+lẩn\\s+tránh|chống\\s+bán\\s+phá\\s+giá|chống\\s+trợ\\s+cấp|tự\\s+vệ|phòng\\s+vệ\\s+thương\\s+mại)${WB_R}`,
+  'iu'
+);
+
+const RE_HANG_HOA_SAN_PHAM = new RegExp(`${WB_L}(?:hàng\\s+hóa|hàng\\s+hoá|sản\\s+phẩm)${WB_R}`, 'iu');
+
+/** Nhận diện bản tin hành chính / thủ tục / sự kiện trên cổng PVTM không phải quyết định pháp lý. */
+export function laNhieuBanTinPvtm(moTa) {
+  const t = String(moTa || '').normalize('NFC').toLowerCase().trim();
   if (!t) return false;
-  if (TU_LOAI.some((k) => t.includes(k.normalize('NFC').toLowerCase()))) return false;
+  return RE_NHIEU_BAN_TIN_PVTM.test(t);
+}
+
+/**
+ * Kiểm tra mục từ trạm `pvtm` (`pvtm.gov.vn`) có phải mốc pháp lý thật sự hay không:
+ * - Có số hiệu văn bản quy phạm / quyết định (`.../QĐ-BCT`, `TT-BCT`, `NĐ-CP`...), HOẶC
+ * - Tiêu đề nêu rõ Bộ Công Thương / Bộ trưởng Bộ Công Thương ban hành quyết định (điều tra, áp dụng,
+ *   rà soát, gia hạn, chấm dứt, miễn trừ biện pháp CBPG, CTC, tự vệ, chống lẩn tránh).
+ */
+export function laMocPhapLyPvtm(soHieu, moTa, url = '') {
+  const rawMoTa = String(moTa || '').normalize('NFC').trim();
+  if (!rawMoTa || laNhieuBanTinPvtm(rawMoTa)) return false;
+
+  const shEf = chuanHoaSoHieu(soHieu) || soHieuTuTieuDe(rawMoTa) || soHieuTuSlug(url) || '';
+  if (shEf && RE_SO_HIEU_PHAP_LY_PVTM.test(shEf)) {
+    return true;
+  }
+
+  return RE_BAN_HANH_QUYET_DINH_PVTM.test(rawMoTa) && RE_HANH_VI_PHAP_LY_PVTM.test(rawMoTa);
+}
+
+function laNguonPvtm(opts) {
+  if (!opts || typeof opts !== 'object') return false;
+  if (opts.tram === 'pvtm') return true;
+  return /(?:^|\/\/|\.)pvtm\.gov\.vn\b/i.test(String(opts.url || ''));
+}
+
+/** Kiểm tra văn bản có thuộc phạm vi XNK / Hải quan / KTCN / PVTM / hàng hoá chuyên ngành hay không. */
+export function thuocPhamVi(soHieu, moTa, opts = {}) {
+  const t = String(moTa || '').normalize('NFC').toLowerCase().trim();
+  if (!t) return false;
+
+  // 1. Chặn cứng bản tin thủ tục/sự kiện PVTM và nhóm nhân sự/lương/thời giờ lao động/đấu thầu/ngân sách
+  if (laNhieuBanTinPvtm(t)) return false;
+  for (const k of TU_LOAI_TUYET_DOI) {
+    if (t.includes(k.normalize('NFC').toLowerCase())) return false;
+  }
+
+  // 2. Trên trạm pvtm (pvtm.gov.vn): chỉ giữ lại mốc pháp lý thật sự (QĐ-BCT hoặc Bộ/Bộ trưởng BCT ban hành quyết định)
+  if (laNguonPvtm(opts) && !laMocPhapLyPvtm(soHieu, moTa, opts?.url)) {
+    return false;
+  }
+
+  // 3. Ưu tiên giữ văn bản có từ khoá XNK / hải quan / cửa khẩu / biểu thuế tường minh trước từ loại nội địa mềm
+  const coXnkTuongMinh = TU_KHOA_XNK_TUONG_MINH.some((k) =>
+    t.includes(k.normalize('NFC').toLowerCase())
+  );
+
+  if (!coXnkTuongMinh) {
+    if (TU_LOAI.some((k) => t.includes(k.normalize('NFC').toLowerCase()))) return false;
+
+    const shEf = String(soHieu || soHieuTuTieuDe(moTa) || soHieuTuSlug(opts?.url) || '')
+      .normalize('NFC')
+      .trim();
+    const laVanBanBoNoiVu =
+      /(?:^|\/|-)BNV(?:-|$|\/)/i.test(shEf) ||
+      t.includes('của bộ nội vụ') ||
+      t.includes('thuộc bộ nội vụ');
+    if (laVanBanBoNoiVu && !RE_HANG_HOA_SAN_PHAM.test(t)) {
+      return false;
+    }
+  }
+
   return TU_KHOA.some((k) => {
     const kw = k.normalize('NFC').toLowerCase();
     if (TU_KHOA_ASCII_RANH_GIOI.has(kw)) {
@@ -998,7 +1178,7 @@ export function phanTichMucRadar(items, { so = napSo(), daBao = null, boQua = nu
       bo_qua_loai_tru.push(muc);
       continue;
     }
-    if (!thuocPhamVi(soHieu, moTa)) {
+    if (!thuocPhamVi(soHieu, moTa, { tram: muc.tram, url })) {
       ngoai_pham_vi.push(muc);
       continue;
     }

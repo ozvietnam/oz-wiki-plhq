@@ -15,6 +15,8 @@ import {
   docTrangMoit,
   docTrangPvtm,
   docTrangVanBanChinhPhu,
+  laMocPhapLyPvtm,
+  laNhieuBanTinPvtm,
   laVoSpaHaiQuan,
   phanTichMucRadar,
   soHieuTuSlug,
@@ -96,6 +98,98 @@ try {
     && !thuocPhamVi('502/QĐ-BCT', 'Quyết định công bố công khai điều chỉnh dự toán thu, chi ngân sách nhà nước năm 2026')
     && !thuocPhamVi('2957/QĐ-BCT', 'Quyết định phê duyệt điều chỉnh Quy hoạch thăm dò, khai thác khoáng sản làm vật liệu xây dựng')
     && !thuocPhamVi('3060/QĐ-BCT', 'Quyết định về việc kiện toàn Ban Chỉ đạo chống buôn lậu, gian lận thương mại và hàng giả'));
+
+  // 3b. Lọc nhiễu bản tin hành chính/sự kiện PVTM (#795) nhưng giữ 100% Quyết định pháp lý thật (AD25, QĐ-BCT)
+  const TIEU_DE_AD25_QUYET_DINH =
+    'Bộ trưởng Bộ Công Thương ban hành quyết định Điều tra áp dụng biện pháp chống bán phá giá đối với một số sản phẩm thép không gỉ cán nguội có xuất xứ từ Cộng hòa nhân dân Trung Hoa, Cộng hòa In-đô-nê-xi-a và Đài Loan (Trung Quốc) (Mã vụ việc AD25)';
+  const NHIEU_PVTM_795 = [
+    // (1) Bản câu hỏi điều tra cho NSX trong nước và nhà nhập khẩu (#795)
+    'Bản câu hỏi điều tra cho nhà sản xuất trong nước và nhà nhập khẩu – Vụ việc điều tra áp dụng biện pháp chống bán phá giá đối với một số sản phẩm thép không gỉ cán nguội có xuất xứ từ Cộng hòa nhân dân Trung Hoa, Cộng hòa In-đô-nê-xi-a và Đài Loan (Mã vụ việc: AD25)',
+    // (2) Bản câu hỏi chọn mẫu dành cho NSX/xuất khẩu nước ngoài (#795)
+    'Cục Phòng vệ thương mại ban hành Bản câu hỏi chọn mẫu dành cho nhà sản xuất/xuất khẩu nước ngoài trong vụ việc điều tra chống bán phá giá đối với một số sản phẩm thép không gỉ cán nguội có xuất xứ từ Cộng hòa nhân dân Trung Hoa, Cộng hòa In-đô-nê-xi-a và Đài Loan (Trung Quốc) (mã vụ việc: AD25)',
+    // (3) Ban hành bản câu hỏi điều tra rà soát phạm vi hàng hóa (#795)
+    'Ban hành bản câu hỏi điều tra rà soát phạm vi hàng hóa việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm thép mạ có xuất xứ từ Cộng hòa nhân dân Trung Hoa và Đại Hàn Dân Quốc (Mã vụ việc: SR01.AD19)',
+    // (4) Thông báo tiếp nhận đầy đủ, hợp lệ hồ sơ / tiếp nhận hồ sơ yêu cầu rà soát & điều tra (#795)
+    'Cục Phòng vệ thương mại thông báo về việc tiếp nhận đầy đủ, hợp lệ hồ sơ yêu cầu rà soát phạm vi sản phẩm việc áp dụng biện pháp chống bán phá giá đối với sản phẩm thép mạ có xuất xứ từ Trung Quốc và Hàn Quốc',
+    'Cục Phòng vệ thương mại thông báo về việc tiếp nhận hồ sơ yêu cầu rà soát biện pháp chống bán phá giá đối với một số sản phẩm cáp thép dự ứng lực có xuất xứ từ Ma-lai-xi-a, Vương quốc Thái Lan và Cộng hòa nhân dân Trung Quốc (vụ việc AD17)',
+    'Cục Phòng vệ thương mại thông báo về việc tiếp nhận hồ sơ yêu cầu rà soát biện pháp chống bán phá giá đối với một số sản phẩm ván sợi gỗ có xuất xứ từ Vương quốc Thái Lan và Cộng hòa nhân dân Trung Hoa',
+    'Cục Phòng vệ thương mại thông báo về việc tiếp nhận hồ sơ yêu cầu rà soát biện pháp chống bán phá giá đối với một số sản phẩm tháp điện gió có xuất xứ từ Cộng hòa nhân dân Trung Hoa',
+    'Cục Phòng vệ thương mại tiếp nhận hồ sơ đầy đủ, hợp lệ yêu cầu điều tra áp dụng biện pháp chống bán phá giá đối với sản phẩm hạt nhựa PET có xuất xứ từ Cộng hòa nhân dân Trung Hoa',
+    // (5) Diễn đàn Phòng vệ thương mại (#795)
+    'Diễn đàn Phòng vệ thương mại năm 2026: Thúc đẩy năng lực sản xuất quốc gia - Kiến tạo động lực cho tăng trưởng',
+    // (6) Thư ngỏ xây dựng báo cáo nghiên cứu (#795)
+    'Thư ngỏ về việc xây dựng 01 báo cáo nghiên cứu tổng thể về năng lực phòng vệ thương mại và khả năng thích ứng với biến động kinh tế thế giới của ngành nhựa Việt Nam',
+    // Gia hạn thời hạn trả lời bản câu hỏi & tham vấn công khai
+    'Cục Phòng vệ thương mại thông báo gia hạn thời hạn trả lời bản câu hỏi điều tra dành cho nhà sản xuất/xuất khẩu nước ngoài trong vụ việc AD25',
+    'Thông báo tổ chức phiên tham vấn công khai trong vụ việc điều tra áp dụng biện pháp chống bán phá giá (Mã vụ việc AD25)',
+  ];
+
+  t('laNhieuBanTinPvtm & laMocPhapLyPvtm: chặn đủ 6+ nhóm nhiễu PVTM (#795 + gia hạn câu hỏi + tham vấn + tin nước ngoài), giữ 100% QĐ-BCT & quyết định Bộ trưởng BCT (AD25)',
+    NHIEU_PVTM_795.every((title) => laNhieuBanTinPvtm(title) && !laMocPhapLyPvtm(null, title) && !thuocPhamVi(null, title, { tram: 'pvtm' }))
+    && !laMocPhapLyPvtm(null, 'Hoa Kỳ ban hành kết luận sơ bộ vụ việc điều tra chống bán phá giá đối với tôm nhập khẩu từ Việt Nam')
+    && !thuocPhamVi(null, 'Hoa Kỳ ban hành kết luận sơ bộ vụ việc điều tra chống bán phá giá đối với tôm nhập khẩu từ Việt Nam', { tram: 'pvtm' })
+    && laMocPhapLyPvtm(null, TIEU_DE_AD25_QUYET_DINH)
+    && thuocPhamVi(null, TIEU_DE_AD25_QUYET_DINH, { tram: 'pvtm' })
+    && laMocPhapLyPvtm('2927/QĐ-BCT', 'Bộ Công Thương ban hành Quyết định số 2927/QĐ-BCT về kết quả rà soát biện pháp chống bán phá giá đối với cáp thép')
+    && thuocPhamVi(null, 'Bộ Công Thương ban hành quyết định miễn trừ áp dụng biện pháp chống bán phá giá đối với sản phẩm thép mạ', { tram: 'pvtm' })
+    && thuocPhamVi(null, 'Bộ Công Thương ban hành quyết định gia hạn áp dụng biện pháp tự vệ đối với phôi thép và thép dài nhập khẩu', { tram: 'pvtm' })
+    && thuocPhamVi(null, 'Bộ Công Thương ban hành quyết định chấm dứt áp dụng biện pháp chống bán phá giá đối với sản phẩm thép hình chữ H', { tram: 'pvtm' }));
+
+  // 3c. Lọc nhiễu 6 văn bản thuần túy nội địa (#795 & #799) nhưng KHÔNG cắt nhầm văn bản có từ khoá XNK tường minh
+  const VB_NOI_DIA_795_799 = [
+    {
+      soHieu: '54/2026/TT-BYT',
+      moTa: 'Sửa đổi, bổ sung một số điều của Thông tư số 02/2024/TT-BYT ngày 12 tháng 3 năm 2024 của Bộ trưởng Bộ Y tế quy định cấp giấy chứng nhận lương y, giấy chứng nhận người có bài thuốc gia truyền, giấy chứng nhận người có phương pháp chữa bệnh gia truyền và kết hợp y học cổ truyền với y học hiện đại tại cơ sở khám bệnh, chữa bệnh',
+      ngay: '29/11/2026',
+      url: 'https://vanban.chinhphu.vn/?pageid=27160&docid=220413',
+      tram: 'vanban_chinhphu',
+    },
+    {
+      soHieu: '51/2026/TT-BYT',
+      moTa: 'Quy định tiêu chuẩn và nhiệm vụ cộng tác viên công tác xã hội xã, phường, đặc khu thuộc tỉnh, thành phố trực thuộc Trung ương',
+      ngay: '29/11/2026',
+      url: 'https://vanban.chinhphu.vn/?pageid=27160&docid=220410',
+      tram: 'vanban_chinhphu',
+    },
+    {
+      soHieu: '33/2026/TT-BNV',
+      moTa: 'Quy định về phân cấp thẩm quyền kiểm tra chuyên ngành một số lĩnh vực thuộc phạm vi quản lý nhà nước của Bộ Nội vụ',
+      ngay: '29/11/2026',
+      url: 'https://vanban.chinhphu.vn/?pageid=27160&docid=220408',
+      tram: 'vanban_chinhphu',
+    },
+    {
+      soHieu: '76/2026/TT-BCT',
+      moTa: 'Quy định về thời giờ làm việc, thời giờ nghỉ ngơi đối với người lao động làm các công việc phải thường trực 24/24 giờ tại cửa hàng xăng dầu và kho xăng dầu',
+      ngay: '28/11/2026',
+      url: 'https://vanban.chinhphu.vn/?pageid=27160&docid=220415',
+      tram: 'vanban_chinhphu',
+    },
+    {
+      soHieu: '3135/QĐ-BCT',
+      moTa: 'Quyết định số 3135/QĐ-BCT ban hành Kế hoạch hành động của Bộ Công Thương triển khai thực hiện Quyết định số 1954/QĐ-TTg ngày 8/10/2026 của Thủ tướng Chính phủ phê duyệt Chương trình phát triển công nghiệp hóa dược đến năm 2030, tầm nhìn đến năm 2045',
+      ngay: '25/11/2026',
+      url: 'https://moit.gov.vn/van-ban-phap-luat/quyet-dinh-so-3135-qd-bct-ban-hanh-ke-hoach-hanh-dong-cua-bo-cong-thuong-trien-khai-thuc-hien-quyet-dinh-so-1954-qd-ttg-.html',
+      tram: 'moit_vbpl',
+    },
+    {
+      soHieu: '3055/QĐ-BCT',
+      moTa: 'Quyết định chấp thuận chủ trương điều chỉnh Quy hoạch hạ tầng dự trữ, cung ứng xăng dầu, khí đốt quốc gia thời kỳ 2021-2030, tầm nhìn đến năm 2050',
+      ngay: '17/11/2026',
+      url: 'https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/quyet-dinh-chap-thuan-chu-truong-dieu-chinh-quy-hoach-ha-tang-du-tru-cung-ung-xang-dau-khi-dot-quoc-gia-thoi-ky-2021-203.html',
+      tram: 'moit_vbpl',
+    },
+  ];
+
+  t('thuocPhamVi: loại chuẩn xác 6 văn bản nội địa (#795 & #799: 54/TT-BYT, 51/TT-BYT, 33/TT-BNV, 76/TT-BCT, 3135/QĐ-BCT, 3055/QĐ-BCT)',
+    VB_NOI_DIA_795_799.every((v) => !thuocPhamVi(v.soHieu, v.moTa, { tram: v.tram, url: v.url })));
+
+  t('thuocPhamVi: ưu tiên từ khoá XNK tường minh (xuất khẩu, nhập khẩu, hải quan, cửa khẩu, biểu thuế) và giữ danh mục hàng hoá KTCN của BNV (16/2026/TT-BNV)',
+    thuocPhamVi('1254/QĐ-TTg', 'Về việc phê duyệt Kế hoạch hành động thúc đẩy Cơ chế một cửa quốc gia, Cơ chế một cửa ASEAN, cải cách công tác kiểm tra chuyên ngành đối với hàng hóa xuất khẩu, nhập khẩu và tạo thuận lợi thương mại')
+    && thuocPhamVi('1500/QĐ-TTg', 'Quyết định phê duyệt Quy hoạch hạ tầng cửa khẩu biên giới đất liền thời kỳ 2021-2030')
+    && thuocPhamVi('32/2012/NĐ-CP', 'Về quản lý xuất khẩu, nhập khẩu văn hóa phẩm không nhằm mục đích kinh doanh')
+    && thuocPhamVi('80/2026/TT-BYT', 'Quy định cấp giấy phép nhập khẩu thuốc chưa có giấy đăng ký lưu hành phục vụ nhu cầu điều trị đặc biệt tại cơ sở khám bệnh, chữa bệnh')
+    && thuocPhamVi('16/2026/TT-BNV', 'Quy định Danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao thuộc trách nhiệm quản lý nhà nước của Bộ Nội vụ'));
 
   // 4. daCoTrongSo: khử trùng thông minh biến thể năm & VBHN
   const mockSoBienThe = {
@@ -314,6 +408,63 @@ try {
       loaiTru: kqPhanTich.bo_qua_loai_tru.map((x) => x.soHieu),
       daBao: kqPhanTich.bo_qua_da_bao.map((x) => x.soHieu),
       ngoai: kqPhanTich.ngoai_pham_vi.map((x) => x.soHieu),
+    }));
+
+  // 7b. Hồi quy đối kháng thực chiến từ 4 kỳ chạy #795, #798, #799, #838 qua phanTichMucRadar:
+  // - 12 bản tin nhiễu PVTM + 6 văn bản nội địa đều rơi vào `ngoai_pham_vi`
+  // - Quyết định điều tra AD25, 56/2026/TT-BYT, 74/2026/TT-BCT, 116/2026/VBHN-TT-BNNMT đều vào `moi` 100%
+  const mucThucChien = [
+    ...NHIEU_PVTM_795.map((moTa, idx) => ({
+      soHieu: null,
+      moTa,
+      ngay: '25/11/2026',
+      url: `https://pvtm.gov.vn/default.aspx?page=news-detail&do=detail&id=nhieu-pvtm-${idx + 1}`,
+      tram: 'pvtm',
+    })),
+    ...VB_NOI_DIA_795_799,
+    {
+      soHieu: null,
+      moTa: TIEU_DE_AD25_QUYET_DINH,
+      ngay: '06/11/2026',
+      url: 'https://pvtm.gov.vn/default.aspx?page=news-detail&do=detail&category_id=91b07cf1-3658-4f39-b688-73b9e8ff8a05&id=deeff8a1-89f9-4179-8100-9bcf5921ff35',
+      tram: 'pvtm',
+    },
+    {
+      soHieu: '56/2026/TT-BYT',
+      moTa: 'Ban hành danh mục thuốc có ít nhất 03 hãng trong nước sản xuất trên dây chuyền sản xuất thuốc đáp ứng nguyên tắc, tiêu chuẩn EU-GMP hoặc tương đương EU-GMP và đáp ứng tiêu chí kỹ thuật theo quy định của Bộ Y tế và về chất lượng, giá, khả năng cung cấp',
+      ngay: '30/11/2026',
+      url: 'https://vanban.chinhphu.vn/?pageid=27160&docid=220433',
+      tram: 'vanban_chinhphu',
+    },
+    {
+      soHieu: '74/2026/TT-BCT',
+      moTa: 'Sửa đổi, bổ sung một số điều của Thông tư số 09/2026/ТТ-ВСТ ngày 26 tháng 02 năm 2026 của Bộ trưởng Bộ Công Thương ban hành Quy chuẩn kỹ thuật Quốc gia đối với các sản phẩm sữa dạng lỏng và một số điều của Thông tư số 10/2026/TT-BCT ngày 26 tháng 02 năm 2026 của Bộ trưởng Bộ Công Thương ban hành Quy chuẩn kỹ thuật Quốc gia về dầu thực vật tinh chế',
+      ngay: '26/11/2026',
+      url: 'https://vanban.chinhphu.vn/?pageid=27160&docid=220396',
+      tram: 'vanban_chinhphu',
+    },
+    {
+      soHieu: '116/2026/VBHN-TT-BNNMT',
+      moTa: 'Quy định về lưu mẫu giống cây trồng; kiểm định ruộng giống, lấy mẫu vật liệu nhân giống cây trồng; kiểm tra nhà nước về chất lượng giống cây trồng nhập khẩu',
+      ngay: '23/11/2026',
+      url: 'https://vanban.chinhphu.vn/?pageid=27160&docid=220344',
+      tram: 'vanban_chinhphu',
+    },
+  ];
+  const kqThucChien = phanTichMucRadar(mucThucChien, {
+    so: { theoKhoa: new Map() },
+    daBao: null,
+    boQua: null,
+  });
+  t('phanTichMucRadar hồi quy #795/#798/#799/#838: loại sạch 18 mục nhiễu (12 PVTM + 6 nội địa) vào ngoai_pham_vi, giữ chuẩn 4 mốc thật (AD25, 56/TT-BYT, 74/TT-BCT, 116/VBHN-TT-BNNMT) vào moi',
+    kqThucChien.ngoai_pham_vi.length === NHIEU_PVTM_795.length + VB_NOI_DIA_795_799.length
+    && kqThucChien.moi.length === 4
+    && kqThucChien.moi[0].soHieu === null
+    && kqThucChien.moi[0].moTa.includes('Mã vụ việc AD25')
+    && kqThucChien.moi.slice(1).map((x) => x.soHieu).join(',') === '56/2026/TT-BYT,74/2026/TT-BCT,116/2026/VBHN-TT-BNNMT',
+    JSON.stringify({
+      moi: kqThucChien.moi.map((x) => x.soHieu || x.moTa.slice(0, 40)),
+      ngoaiCount: kqThucChien.ngoai_pham_vi.length,
     }));
 
   // 8. chayRadar 5 trạm: trạm phụ lỗi / customs trả SPA rỗng đều ghi cảnh báo mà không gãy
