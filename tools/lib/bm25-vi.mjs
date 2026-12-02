@@ -1,5 +1,5 @@
 // Bộ chỉ mục & xếp hạng Okapi BM25 thuần Node (0 dependency) cho văn bản pháp luật tiếng Việt.
-// Tách 2 lớp: unigram ASCII + bigram liền kề (kèm bigram giữ dấu phân biệt ngữ nghĩa như "gia công" vs "giá công").
+// Tách đa kênh: unigram ASCII + bigram liền kề + bigram có dấu + unigram có dấu (accUnigrams) + mã chữ-số/điều khoản (numCodes).
 import { boDau } from './registry.mjs';
 
 export const STOP_WORDS_BM25 = new Set([
@@ -14,20 +14,50 @@ export const STOP_WORDS_BM25 = new Set([
   'thong', 'nghi', 'quyet', 'quyet', 'lenh',
 ]);
 
+export const ACCENTED_STOP_WORDS_BM25 = new Set([
+  'của', 'và', 'hoặc', 'là', 'tại', 'với', 'từ', 'đến', 'về', 'được', 'có', 'không',
+  'các', 'những', 'một', 'này', 'đó', 'nếu', 'như', 'trên', 'dưới', 'giữa', 'nào',
+  'nhiêu', 'gì', 'phải', 'cần', 'sẽ', 'đã', 'đang', 'bị', 'bởi', 'để', 'mà', 'thì',
+  'vì', 'ngày', 'tháng', 'năm', 'số', 'điều', 'khoản', 'điểm', 'mục', 'chương',
+  'hiện', 'mới', 'nhất', 'trường', 'hợp', 'đối', 'việc', 'thực', 'làm', 'hỏi',
+  'biết', 'thế', 'nhé', 'tôi', 'mình', 'bằng', 'tương', 'ứng', 'nghị', 'quyết', 'lệnh',
+]);
+
+const RE_ALNUM_CODE = /^(?:[a-z]+\d+[a-z0-9]*|\d+[a-z]+[a-z0-9]*)$/;
+const CODE_ACRONYMS = new Set(['qcvn', 'tcvn']);
+
 /**
- * Tách từ & bigram 2 lớp cho 1 đoạn văn bản tiếng Việt.
+ * Tách từ, bigram & kênh có dấu / mã chữ-số cho 1 đoạn văn bản tiếng Việt.
  * @param {string} text
- * @param {{ stopWords?: Set<string>, includeBigrams?: boolean, includeAccentedBigrams?: boolean }} [opts]
+ * @param {{
+ *   stopWords?: Set<string>,
+ *   includeBigrams?: boolean,
+ *   includeAccentedBigrams?: boolean,
+ *   includeAccentedUnigrams?: boolean,
+ *   includeNumCodes?: boolean,
+ * }} [opts]
  */
 export function tachTokenBm25(text, opts = {}) {
   const {
     stopWords = STOP_WORDS_BM25,
     includeBigrams = true,
     includeAccentedBigrams = true,
+    includeAccentedUnigrams = true,
+    includeNumCodes = true,
   } = opts;
 
   const nfc = String(text || '').normalize('NFC').replace(/\u00a0/g, ' ').replace(/\s+/g, ' ').trim();
-  if (!nfc) return { unigrams: [], bigrams: [], accBigrams: [], rawWords: [], asciiWords: [] };
+  if (!nfc) {
+    return {
+      unigrams: [],
+      bigrams: [],
+      accBigrams: [],
+      accUnigrams: [],
+      numCodes: [],
+      rawWords: [],
+      asciiWords: [],
+    };
+  }
 
   const rawWords = nfc.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter((w) => w.length >= 2 || /^\d+$/.test(w));
   const asciiWords = rawWords.map((w) => boDau(w));
@@ -37,6 +67,41 @@ export function tachTokenBm25(text, opts = {}) {
   for (const w of asciiWords) {
     if (!stopWords.has(w) && !laSoNgayHoacNam(w) && (w.length >= 2 || /^\d+$/.test(w))) {
       unigrams.push(w);
+    }
+  }
+
+  const accUnigrams = [];
+  if (includeAccentedUnigrams) {
+    for (let i = 0; i < rawWords.length; i += 1) {
+      const rw = rawWords[i];
+      const aw = asciiWords[i];
+      if (rw !== aw && rw.length >= 2 && !ACCENTED_STOP_WORDS_BM25.has(rw)) {
+        accUnigrams.push(rw);
+      }
+    }
+  }
+
+  const numCodes = [];
+  if (includeNumCodes) {
+    for (let i = 0; i < asciiWords.length; i += 1) {
+      const aw = asciiWords[i];
+      const rw = rawWords[i];
+      if (CODE_ACRONYMS.has(aw) || RE_ALNUM_CODE.test(aw)) {
+        numCodes.push(aw);
+      }
+      if (
+        (rw === 'điều' || (rw === 'dieu' && aw === 'dieu'))
+        && i + 1 < asciiWords.length
+        && /^\d{1,3}[a-z]?$/.test(asciiWords[i + 1])
+      ) {
+        numCodes.push(`code:dieu_${asciiWords[i + 1]}`);
+      } else if (
+        (rw === 'khoản' || (rw === 'khoan' && aw === 'khoan'))
+        && i + 1 < asciiWords.length
+        && /^\d{1,2}[a-z]?$/.test(asciiWords[i + 1])
+      ) {
+        numCodes.push(`code:khoan_${asciiWords[i + 1]}`);
+      }
     }
   }
 
@@ -60,11 +125,12 @@ export function tachTokenBm25(text, opts = {}) {
     }
   }
 
-  return { unigrams, bigrams, accBigrams, rawWords, asciiWords };
+  return { unigrams, bigrams, accBigrams, accUnigrams, numCodes, rawWords, asciiWords };
 }
 
-function congTerm(tfMap, list, w) {
-  for (const t of list) {
+function congTerm(tfMap, list, w, prefix = '') {
+  for (const raw of list) {
+    const t = prefix && !raw.startsWith(prefix) ? `${prefix}${raw}` : raw;
     tfMap.set(t, (tfMap.get(t) || 0) + w);
   }
 }
@@ -95,14 +161,20 @@ export function taoChiMucBm25(docs, opts = {}) {
     congTerm(tfMap, tTitle.unigrams, weights.tieuDe);
     congTerm(tfMap, tTitle.bigrams, weights.tieuDe * 1.35);
     congTerm(tfMap, tTitle.accBigrams, weights.tieuDe * 0.55);
+    congTerm(tfMap, tTitle.accUnigrams, weights.tieuDe * 0.35, 'au:');
+    congTerm(tfMap, tTitle.numCodes, weights.tieuDe * 0.85, 'code:');
 
     congTerm(tfMap, tMuc.unigrams, weights.muc);
     congTerm(tfMap, tMuc.bigrams, weights.muc * 1.35);
     congTerm(tfMap, tMuc.accBigrams, weights.muc * 0.55);
+    congTerm(tfMap, tMuc.accUnigrams, weights.muc * 0.35, 'au:');
+    congTerm(tfMap, tMuc.numCodes, weights.muc * 0.85, 'code:');
 
     congTerm(tfMap, tBody.unigrams, weights.noiDung);
     congTerm(tfMap, tBody.bigrams, weights.noiDung * 1.35);
     congTerm(tfMap, tBody.accBigrams, weights.noiDung * 0.55);
+    congTerm(tfMap, tBody.accUnigrams, weights.noiDung * 0.35, 'au:');
+    congTerm(tfMap, tBody.numCodes, weights.noiDung * 0.85, 'code:');
 
     // Dùng tổng tần suất unigram thực để đo độ dài tài liệu chuẩn BM25
     const len = Math.max(1, tTitle.unigrams.length + tMuc.unigrams.length + tBody.unigrams.length);
@@ -152,6 +224,8 @@ export function chuanBiTruyVanBm25(index, queryText, extraPhrases = []) {
   for (const u of parsed.unigrams) pushTerm(u, 1.0, 'unigram');
   for (const bg of parsed.bigrams) pushTerm(bg, 1.35, 'bigram');
   for (const abg of parsed.accBigrams) pushTerm(abg, 0.55, 'accBigram');
+  for (const au of parsed.accUnigrams) pushTerm(`au:${au}`, 0.35, 'accUnigram');
+  for (const nc of parsed.numCodes) pushTerm(nc.startsWith('code:') ? nc : `code:${nc}`, 0.85, 'numCode');
 
   for (const ph of extraPhrases || []) {
     const ep = tachTokenBm25(ph);

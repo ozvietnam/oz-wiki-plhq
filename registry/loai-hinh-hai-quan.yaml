@@ -1,0 +1,755 @@
+# Sổ đăng ký Bảng mã loại hình xuất khẩu, nhập khẩu trên hệ thống VNACCS (chuan_loai_hinh: loai-hinh-hai-quan@1, lop_du_lieu: LUAT).
+# Căn cứ pháp lý gốc bậc A: Quyết định 1357/QĐ-TCHQ ngày 18/05/2021 của Tổng cục Hải quan (có hiệu lực từ 01/06/2021, thay thế CV 2765/TCHQ-GSQL),
+# đối chiếu trực tiếp PDF ký số 12 trang (raw/download/files.customs.gov.vn/1357-qd-tchq.pdf) và wiki/sources/1357-qd-tchq-2021.md,
+# kết hợp Nghị định 08/2015/NĐ-CP, Thông tư 38/2015/TT-BTC, Thông tư 39/2018/TT-BTC.
+# Ranh giới 0% chồng lấn với hs-code-api: CHỈ lưu thực thể pháp lý & chính sách loại hình tờ khai, KHÔNG phân loại mã HS, KHÔNG giải thích GIR 1-6.
+
+chuan_loai_hinh: loai-hinh-hai-quan@1
+van_ban_khung:
+  - 1357/QĐ-TCHQ
+  - 08/2015/NĐ-CP
+  - 38/2015/TT-BTC
+  - 39/2018/TT-BTC
+  - 121/2025/TT-BTC
+loai_hinh:
+  # ==========================================================================
+  # MỤC I — 16 MÃ LOẠI HÌNH XUẤT KHẨU (XUAT_KHAU)
+  # ==========================================================================
+  - ma: B11
+    ten: Xuất kinh doanh
+    chieu: XUAT_KHAU
+    khai_ket_hop: true
+    nhom_nghiep_vu: KINH_DOANH
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình B11
+      - loại hình B11
+      - xuất khẩu kinh doanh
+      - xuất kinh doanh thương mại
+    ghi_chu_chinh_sach: >-
+      Xuất khẩu hàng hóa ra nước ngoài, vào khu phi thuế quan, DNCX hoặc xuất khẩu tại chỗ theo chỉ định của thương nhân nước ngoài theo hợp đồng mua bán; doanh nghiệp FDI (kể cả DNCX) thực hiện quyền kinh doanh xuất khẩu hàng mua trong nước.
+
+  - ma: B12
+    ten: Xuất sau khi đã tạm xuất
+    chieu: XUAT_KHAU
+    khai_ket_hop: false
+    nhom_nghiep_vu: KINH_DOANH
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình B12
+      - loại hình B12
+      - xuất sau tạm xuất
+      - chuyển mục đích hàng tạm xuất
+    ghi_chu_chinh_sach: >-
+      Hàng hóa đã tạm xuất theo G61 hoặc đặt gia công ở nước ngoài, khu phi thuế quan, DNCX nhưng không tái nhập trở lại mà thay đổi mục đích sử dụng để bán, biếu, tặng, tiêu hủy ở nước ngoài hoặc trong khu phi thuế quan, DNCX.
+
+  - ma: B13
+    ten: Xuất khẩu hàng đã nhập khẩu
+    chieu: XUAT_KHAU
+    khai_ket_hop: true
+    nhom_nghiep_vu: KINH_DOANH
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+      - 121/2025/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình B13
+      - loại hình B13
+      - tái xuất trả lại hàng nhập khẩu
+      - xuất trả hàng nhập khẩu
+      - thanh lý hàng DNCX
+    ghi_chu_chinh_sach: >-
+      Xuất khẩu hàng có nguồn gốc nhập khẩu chưa qua gia công, chế biến ra nước ngoài, vào khu phi thuế quan, DNCX hoặc xuất tại chỗ; thanh lý hàng hóa và máy móc miễn thuế của DNCX bán ra nước ngoài/DNCX; xuất nguyên liệu, vật tư dư thừa của gia công, SXXK, chế xuất.
+
+  - ma: E42
+    ten: Xuất khẩu sản phẩm của DNCX
+    chieu: XUAT_KHAU
+    khai_ket_hop: true
+    nhom_nghiep_vu: CHE_XUAT_DNCX
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình E42
+      - loại hình E42
+      - xuất sản phẩm DNCX
+      - xuất khẩu sản phẩm doanh nghiệp chế xuất
+    ghi_chu_chinh_sach: >-
+      Xuất khẩu sản phẩm của doanh nghiệp chế xuất (DNCX) ra nước ngoài hoặc xuất vào nội địa; khi xuất vào nội địa phải khai mã điểm đích vận chuyển bảo thuế và chỉ tiêu số quản lý nội bộ đối với XNK tại chỗ.
+
+  - ma: E52
+    ten: Xuất sản phẩm gia công cho thương nhân nước ngoài
+    chieu: XUAT_KHAU
+    khai_ket_hop: true
+    nhom_nghiep_vu: GIA_CONG
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+      - 134/2016/NĐ-CP
+    tu_khoa_dong_nghia:
+      - mã loại hình E52
+      - loại hình E52
+      - xuất gia công
+      - xuất khẩu sản phẩm gia công
+      - gia công
+    ghi_chu_chinh_sach: >-
+      Xuất sản phẩm cho đối tác thuê gia công ở nước ngoài hoặc giao hàng theo chỉ định của bên đặt gia công (gộp cả trường hợp giao gia công chuyển tiếp/nội địa trước đây), xuất sản phẩm gia công tự cung ứng nguyên liệu, xuất trả sản phẩm gia công cho DNCX/khu phi thuế quan và suất ăn hãng bay nước ngoài.
+
+  - ma: E54
+    ten: Xuất nguyên liệu gia công từ hợp đồng này sang hợp đồng khác
+    chieu: XUAT_KHAU
+    khai_ket_hop: true
+    nhom_nghiep_vu: GIA_CONG
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình E54
+      - loại hình E54
+      - chuyển tiếp nguyên liệu gia công xuất
+      - xuất chuyển hợp đồng gia công
+    ghi_chu_chinh_sach: >-
+      Chuyển nguyên liệu, vật tư từ hợp đồng gia công này sang hợp đồng gia công khác (không bao gồm thiết bị, máy móc; thiết bị máy móc khai theo chế độ tạm và dùng G23 khi chuyển mục đích), kèm khai chỉ tiêu XNK tại chỗ.
+
+  - ma: E62
+    ten: Xuất sản phẩm sản xuất xuất khẩu
+    chieu: XUAT_KHAU
+    khai_ket_hop: true
+    nhom_nghiep_vu: SAN_XUAT_XUAT_KHAU
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+      - 134/2016/NĐ-CP
+    tu_khoa_dong_nghia:
+      - mã loại hình E62
+      - loại hình E62
+      - xuất SXXK
+      - xuất khẩu sản phẩm SXXK
+      - sản xuất xuất khẩu
+    ghi_chu_chinh_sach: >-
+      Xuất sản phẩm được sản xuất từ toàn bộ hoặc một phần nguyên liệu nhập khẩu ra nước ngoài hoặc vào khu phi thuế quan (bao gồm xuất cho thương nhân nước ngoài và chỉ định giao hàng tại Việt Nam) và xuất khẩu suất ăn cho tàu bay của hãng hàng không Việt Nam.
+
+  - ma: E82
+    ten: Xuất nguyên liệu, vật tư thuê gia công ở nước ngoài
+    chieu: XUAT_KHAU
+    khai_ket_hop: true
+    nhom_nghiep_vu: GIA_CONG
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+      - 134/2016/NĐ-CP
+    tu_khoa_dong_nghia:
+      - mã loại hình E82
+      - loại hình E82
+      - đặt gia công ở nước ngoài
+      - xuất nguyên liệu thuê gia công nước ngoài
+    ghi_chu_chinh_sach: >-
+      Doanh nghiệp Việt Nam xuất nguyên liệu, vật tư thuê nước ngoài gia công hoặc thuê DNCX gia công (trường hợp xuất máy móc, thiết bị phục vụ đặt gia công theo dõi bằng chế độ tạm mã G61).
+
+  - ma: G21
+    ten: Tái xuất hàng kinh doanh tạm nhập tái xuất
+    chieu: XUAT_KHAU
+    khai_ket_hop: true
+    nhom_nghiep_vu: TAM_NHAP_TAI_XUAT
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình G21
+      - loại hình G21
+      - tái xuất kinh doanh TNTX
+      - tái xuất TNTX
+    ghi_chu_chinh_sach: >-
+      Tái xuất hàng hóa đã tạm nhập theo loại hình kinh doanh tạm nhập tái xuất mã G11 (bao gồm hoán đổi xăng dầu tái xuất); doanh nghiệp tự khai thời hạn lưu giữ tại Việt Nam và sửa đổi, bổ sung khi gia hạn.
+
+  - ma: G22
+    ten: Tái xuất máy móc, thiết bị đã tạm nhập để phục vụ dự án có thời hạn
+    chieu: XUAT_KHAU
+    khai_ket_hop: true
+    nhom_nghiep_vu: TAM_NHAP_TAI_XUAT
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình G22
+      - loại hình G22
+      - tái xuất máy móc thuê mượn dự án
+      - tái xuất thiết bị thi công dự án
+    ghi_chu_chinh_sach: >-
+      Tái xuất máy móc, thiết bị, dụng cụ, phương tiện vận chuyển của tổ chức, cá nhân đã tạm nhập phục vụ dự án có thời hạn theo mã G12.
+
+  - ma: G23
+    ten: Tái xuất hàng tạm nhập miễn thuế
+    chieu: XUAT_KHAU
+    khai_ket_hop: true
+    nhom_nghiep_vu: TAM_NHAP_TAI_XUAT
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+      - 134/2016/NĐ-CP
+    tu_khoa_dong_nghia:
+      - mã loại hình G23
+      - loại hình G23
+      - tái xuất tạm nhập miễn thuế
+      - tái xuất hàng hội chợ bảo hành
+    ghi_chu_chinh_sach: >-
+      Tái xuất hàng hóa đã tạm nhập miễn thuế theo mã G13 hoặc tạm nhập bán tại cửa hàng miễn thuế theo mã A44, bao gồm chuyển tiếp thiết bị máy móc gia công theo chế độ tạm.
+
+  - ma: G24
+    ten: Tái xuất khác
+    chieu: XUAT_KHAU
+    khai_ket_hop: true
+    nhom_nghiep_vu: TAM_NHAP_TAI_XUAT
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình G24
+      - loại hình G24
+      - tái xuất hàng tạm nhập khác
+    ghi_chu_chinh_sach: >-
+      Tái xuất hàng hóa đã tạm nhập theo mã G14 (như ô tô, xe máy tạm nhập ưu đãi miễn trừ ngoại giao và các trường hợp tạm nhập khác).
+
+  - ma: G61
+    ten: Tạm xuất hàng hóa
+    chieu: XUAT_KHAU
+    khai_ket_hop: true
+    nhom_nghiep_vu: TAM_NHAP_TAI_XUAT
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình G61
+      - loại hình G61
+      - tạm xuất tái nhập
+      - tạm xuất sửa chữa bảo hành
+      - tạm xuất hội chợ triển lãm
+    ghi_chu_chinh_sach: >-
+      Tạm xuất hàng hóa ra nước ngoài hoặc vào khu phi thuế quan theo chế độ tạm (tham dự hội chợ triển lãm, máy móc dụng cụ nghề nghiệp hoặc phục vụ đặt gia công nước ngoài, bảo hành sửa chữa, phương tiện chứa hàng quay vòng, thiết bị thi công dự án).
+
+  - ma: C12
+    ten: Hàng hóa từ kho ngoại quan xuất đi nước ngoài
+    chieu: XUAT_KHAU
+    khai_ket_hop: true
+    nhom_nghiep_vu: KHO_NGOAI_QUAN_PHI_THUE_QUAN
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình C12
+      - loại hình C12
+      - xuất kho ngoại quan đi nước ngoài
+      - chuyển kho ngoại quan
+      - kho ngoại quan
+    ghi_chu_chinh_sach: >-
+      Đưa hàng hóa từ kho ngoại quan ra nước ngoài, đưa vào các khu phi thuế quan hoặc vận chuyển từ kho ngoại quan này sang kho ngoại quan khác.
+
+  - ma: C22
+    ten: Hàng đưa ra khu phi thuế quan
+    chieu: XUAT_KHAU
+    khai_ket_hop: true
+    nhom_nghiep_vu: KHO_NGOAI_QUAN_PHI_THUE_QUAN
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình C22
+      - loại hình C22
+      - xuất hàng từ khu phi thuế quan
+      - khu phi thuế quan
+    ghi_chu_chinh_sach: >-
+      Xuất khẩu hàng hóa từ khu phi thuế quan (trừ doanh nghiệp chế xuất và kho ngoại quan) ra nước ngoài hoặc đưa vào thị trường nội địa.
+
+  - ma: H21
+    ten: Xuất khẩu hàng khác
+    chieu: XUAT_KHAU
+    khai_ket_hop: true
+    nhom_nghiep_vu: LOAI_HINH_KHAC
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+      - 6156/TCHQ-GSQL
+    tu_khoa_dong_nghia:
+      - mã loại hình H21
+      - loại hình H21
+      - xuất phi mậu dịch
+      - xuất hàng mẫu quà biếu
+    ghi_chu_chinh_sach: >-
+      Xuất khẩu quà biếu, quà tặng, hàng cơ quan đại diện ngoại giao/tổ chức quốc tế, tài sản di chuyển, viện trợ nhân đạo/không hoàn lại, hàng mẫu, hành lý cá nhân gửi theo vận đơn hoặc vượt tiêu chuẩn miễn thuế và các hàng hóa xuất khẩu khác.
+
+  # ==========================================================================
+  # MỤC II — 24 MÃ LOẠI HÌNH NHẬP KHẨU (NHAP_KHAU)
+  # ==========================================================================
+  - ma: A11
+    ten: Nhập kinh doanh tiêu dùng
+    chieu: NHAP_KHAU
+    khai_ket_hop: false
+    nhom_nghiep_vu: KINH_DOANH
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình A11
+      - loại hình A11
+      - nhập khẩu kinh doanh tiêu dùng
+      - nhập kinh doanh thương mại
+    ghi_chu_chinh_sach: >-
+      Doanh nghiệp trong nước nhập khẩu hàng hóa để kinh doanh, tiêu dùng (từ nước ngoài, khu phi thuế quan, DNCX hoặc nhập khẩu tại chỗ). Riêng doanh nghiệp FDI hoặc doanh nghiệp thực hiện quyền nhập khẩu phải khai mã A41.
+
+  - ma: A12
+    ten: Nhập kinh doanh sản xuất
+    chieu: NHAP_KHAU
+    khai_ket_hop: false
+    nhom_nghiep_vu: KINH_DOANH
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình A12
+      - loại hình A12
+      - nhập khẩu kinh doanh sản xuất
+      - nhập tạo tài sản cố định dự án đầu tư
+    ghi_chu_chinh_sach: >-
+      Doanh nghiệp Việt Nam nhập nguyên liệu, vật tư, máy móc, thiết bị phục vụ sản xuất trong nước (bao gồm hàng nhập khẩu thực hiện dự án đầu tư và thuê mua tài chính; trừ gia công, SXXK, DNCX và khu phi thuế quan tại chỗ).
+
+  - ma: A21
+    ten: Chuyển tiêu thụ nội địa từ nguồn tạm nhập
+    chieu: NHAP_KHAU
+    khai_ket_hop: false
+    nhom_nghiep_vu: CHUYEN_MUC_DICH_SU_DUNG
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+      - 121/2025/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình A21
+      - loại hình A21
+      - chuyển tiêu thụ nội địa hàng tạm nhập
+    ghi_chu_chinh_sach: >-
+      Doanh nghiệp chuyển tiêu thụ nội địa đối với hàng hóa có nguồn gốc từ tạm nhập khẩu (trường hợp chuyển tiêu thụ nội địa từ các nguồn miễn thuế/ưu đãi khác không phải tạm nhập thì sử dụng mã A42).
+
+  - ma: A31
+    ten: Nhập khẩu hàng hóa đã xuất khẩu
+    chieu: NHAP_KHAU
+    khai_ket_hop: false
+    nhom_nghiep_vu: KINH_DOANH
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình A31
+      - loại hình A31
+      - tái nhập hàng xuất khẩu bị trả lại
+      - nhập trả lại hàng đã xuất
+    ghi_chu_chinh_sach: >-
+      Tái nhập hàng đã xuất khẩu (xuất kinh doanh, gia công, SXXK, DNCX, nguyên liệu đặt gia công nước ngoài, H21) bị trả lại để tiêu thụ nội địa hoặc tiêu hủy; nếu tái nhập để sửa chữa, tái chế rồi tái xuất thì dùng G13.
+
+  - ma: A41
+    ten: Nhập kinh doanh của doanh nghiệp thực hiện quyền nhập khẩu
+    chieu: NHAP_KHAU
+    khai_ket_hop: false
+    nhom_nghiep_vu: KINH_DOANH
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình A41
+      - loại hình A41
+      - quyền nhập khẩu FDI
+      - nhập khẩu theo quyền nhập khẩu
+    ghi_chu_chinh_sach: >-
+      Doanh nghiệp có vốn đầu tư nước ngoài (bao gồm DNCX) hoặc thương nhân nước ngoài không hiện diện tại Việt Nam thực hiện nhập khẩu hàng hóa theo quyền nhập khẩu để bán trực tiếp tại Việt Nam (không qua sản xuất).
+
+  - ma: A42
+    ten: Thay đổi mục đích sử dụng hoặc chuyển tiêu thụ nội địa từ các loại hình khác, trừ tạm nhập
+    chieu: NHAP_KHAU
+    khai_ket_hop: false
+    nhom_nghiep_vu: CHUYEN_MUC_DICH_SU_DUNG
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+      - 121/2025/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình A42
+      - loại hình A42
+      - thay đổi mục đích sử dụng
+      - chuyển tiêu thụ nội địa
+    ghi_chu_chinh_sach: >-
+      Thay đổi mục đích sử dụng hoặc chuyển tiêu thụ nội địa đối với hàng không chịu thuế, miễn thuế, ưu đãi thuế, hạn ngạch thuế quan (trừ hàng tạm nhập tái xuất dùng A21), hoặc hàng xuất khẩu tại chỗ quá 15 ngày chưa thông báo tờ khai nhập khẩu tại chỗ đối ứng.
+
+  - ma: A43
+    ten: Nhập khẩu hàng hóa thuộc Chương trình ưu đãi thuế
+    chieu: NHAP_KHAU
+    khai_ket_hop: true
+    nhom_nghiep_vu: KINH_DOANH
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 57/2020/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình A43
+      - loại hình A43
+      - chương trình ưu đãi thuế công nghiệp hỗ trợ ô tô
+      - nhập linh kiện ưu đãi thuế ô tô
+    ghi_chu_chinh_sach: >-
+      Nhập khẩu linh kiện ô tô để sản xuất, lắp ráp xe ô tô và nguyên liệu, vật tư, linh kiện công nghiệp hỗ trợ ô tô thuộc Chương trình ưu đãi thuế theo quy định của Chính phủ (NĐ 57/2020/NĐ-CP và văn bản kế thừa).
+
+  - ma: A44
+    ten: Tạm nhập hàng hóa bán tại cửa hàng miễn thuế
+    chieu: NHAP_KHAU
+    khai_ket_hop: false
+    nhom_nghiep_vu: KINH_DOANH
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình A44
+      - loại hình A44
+      - tạm nhập cửa hàng miễn thuế
+      - hàng bán cửa hàng miễn thuế
+    ghi_chu_chinh_sach: >-
+      Doanh nghiệp kinh doanh hàng miễn thuế tạm nhập hàng hóa để bán tại cửa hàng miễn thuế.
+
+  - ma: E11
+    ten: Nhập nguyên liệu của DNCX từ nước ngoài
+    chieu: NHAP_KHAU
+    khai_ket_hop: true
+    nhom_nghiep_vu: CHE_XUAT_DNCX
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình E11
+      - loại hình E11
+      - DNCX nhập nguyên liệu từ nước ngoài
+    ghi_chu_chinh_sach: >-
+      Doanh nghiệp chế xuất (DNCX) nhập khẩu nguyên liệu, vật tư từ nước ngoài để sản xuất, gia công.
+
+  - ma: E13
+    ten: Nhập hàng hóa khác vào DNCX
+    chieu: NHAP_KHAU
+    khai_ket_hop: true
+    nhom_nghiep_vu: CHE_XUAT_DNCX
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình E13
+      - loại hình E13
+      - nhập tài sản cố định vào DNCX
+      - nhập công cụ dụng cụ DNCX
+    ghi_chu_chinh_sach: >-
+      DNCX nhập khẩu từ nước ngoài, nội địa hoặc DNCX khác (kể cả thuê mua tài chính) công cụ dụng cụ, hàng tạo tài sản cố định (trừ thuê mượn theo G12) và hàng hóa không chịu thuế chỉ sử dụng trong DNCX.
+
+  - ma: E15
+    ten: Nhập nguyên liệu, vật tư của DNCX từ nội địa
+    chieu: NHAP_KHAU
+    khai_ket_hop: false
+    nhom_nghiep_vu: CHE_XUAT_DNCX
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình E15
+      - loại hình E15
+      - DNCX nhập nguyên liệu từ nội địa
+    ghi_chu_chinh_sach: >-
+      DNCX nhập khẩu nguyên liệu, vật tư để sản xuất, gia công từ nội địa hoặc từ DNCX, doanh nghiệp trong khu phi thuế quan khác.
+
+  - ma: E21
+    ten: Nhập nguyên liệu, vật tư để gia công cho thương nhân nước ngoài
+    chieu: NHAP_KHAU
+    khai_ket_hop: true
+    nhom_nghiep_vu: GIA_CONG
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+      - 134/2016/NĐ-CP
+      - 121/2025/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình E21
+      - loại hình E21
+      - nhập gia công
+      - nhập nguyên liệu gia công
+      - gia công cho thương nhân nước ngoài
+      - gia công
+    ghi_chu_chinh_sach: >-
+      Nhập khẩu nguyên liệu, vật tư để gia công cho thương nhân nước ngoài hoặc DNCX, doanh nghiệp khu phi thuế quan (nhập từ bên đặt gia công, nhập theo chỉ định, hoặc tự cung ứng từ nguồn nhập khẩu) và hàng cung ứng tàu bay hãng hàng không nước ngoài xuất cảnh.
+
+  - ma: E23
+    ten: Nhập nguyên liệu, vật tư gia công từ hợp đồng khác chuyển sang
+    chieu: NHAP_KHAU
+    khai_ket_hop: true
+    nhom_nghiep_vu: GIA_CONG
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình E23
+      - loại hình E23
+      - nhập chuyển tiếp nguyên liệu gia công
+      - nhận nguyên liệu hợp đồng gia công khác
+    ghi_chu_chinh_sach: >-
+      Nhận nguyên liệu, vật tư từ hợp đồng gia công khác chuyển sang theo thủ tục xuất nhập khẩu tại chỗ (đối ứng với tờ khai xuất E54).
+
+  - ma: E31
+    ten: Nhập nguyên liệu sản xuất xuất khẩu
+    chieu: NHAP_KHAU
+    khai_ket_hop: true
+    nhom_nghiep_vu: SAN_XUAT_XUAT_KHAU
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+      - 134/2016/NĐ-CP
+      - 121/2025/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình E31
+      - loại hình E31
+      - nhập SXXK
+      - nhập sản xuất xuất khẩu
+      - nhập nguyên liệu SXXK
+      - sản xuất xuất khẩu
+    ghi_chu_chinh_sach: >-
+      Nhập khẩu nguyên liệu, vật tư để sản xuất hàng xuất khẩu (từ nước ngoài, khu phi thuế quan/DNCX, nhập tại chỗ theo chỉ định) và hàng cung ứng tàu bay hãng bay Việt Nam xuất cảnh; chỉ áp dụng khi đáp ứng điều kiện cơ sở sản xuất tại khoản 2 Điều 12 Nghị định 134/2016/NĐ-CP (không đáp ứng thì khai A12).
+
+  - ma: E33
+    ten: Nhập nguyên liệu, vật tư vào kho bảo thuế
+    chieu: NHAP_KHAU
+    khai_ket_hop: true
+    nhom_nghiep_vu: SAN_XUAT_XUAT_KHAU
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình E33
+      - loại hình E33
+      - nhập kho bảo thuế
+      - nguyên liệu đưa vào kho bảo thuế
+    ghi_chu_chinh_sach: >-
+      Nhập nguyên liệu, vật tư đưa vào kho bảo thuế để sản xuất hàng xuất khẩu theo Điều 93 Nghị định 08/2015/NĐ-CP.
+
+  - ma: E41
+    ten: Nhập sản phẩm thuê gia công ở nước ngoài
+    chieu: NHAP_KHAU
+    khai_ket_hop: false
+    nhom_nghiep_vu: GIA_CONG
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+      - 134/2016/NĐ-CP
+    tu_khoa_dong_nghia:
+      - mã loại hình E41
+      - loại hình E41
+      - nhập lại sản phẩm đặt gia công nước ngoài
+    ghi_chu_chinh_sach: >-
+      Doanh nghiệp Việt Nam (bao gồm cả DNCX) nhập lại sản phẩm sau khi thuê gia công ở nước ngoài hoặc thuê DNCX gia công (đối ứng với nguyên liệu đã xuất theo E82).
+
+  - ma: G11
+    ten: Tạm nhập hàng kinh doanh tạm nhập tái xuất
+    chieu: NHAP_KHAU
+    khai_ket_hop: false
+    nhom_nghiep_vu: TAM_NHAP_TAI_XUAT
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình G11
+      - loại hình G11
+      - tạm nhập kinh doanh TNTX
+      - kinh doanh tạm nhập tái xuất
+    ghi_chu_chinh_sach: >-
+      Doanh nghiệp nhập khẩu hàng hóa theo phương thức kinh doanh tạm nhập tái xuất (tái xuất đối ứng bằng mã G21).
+
+  - ma: G12
+    ten: Tạm nhập máy móc, thiết bị phục vụ dự án có thời hạn
+    chieu: NHAP_KHAU
+    khai_ket_hop: false
+    nhom_nghiep_vu: TAM_NHAP_TAI_XUAT
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình G12
+      - loại hình G12
+      - tạm nhập máy móc thuê mượn thi công
+      - tạm nhập thiết bị phục vụ dự án
+    ghi_chu_chinh_sach: >-
+      Tạm nhập thiết bị, máy móc, phương tiện thi công, phương tiện vận chuyển, khuôn mẫu để sản xuất, thi công xây dựng, lắp đặt công trình, thực hiện dự án, thử nghiệm (Điều 50 Nghị định 08/2015/NĐ-CP) và tàu biển, tàu bay tạm nhập sửa chữa, bảo dưỡng.
+
+  - ma: G13
+    ten: Tạm nhập miễn thuế
+    chieu: NHAP_KHAU
+    khai_ket_hop: false
+    nhom_nghiep_vu: TAM_NHAP_TAI_XUAT
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+      - 134/2016/NĐ-CP
+    tu_khoa_dong_nghia:
+      - mã loại hình G13
+      - loại hình G13
+      - tạm nhập miễn thuế hội chợ bảo hành
+      - tạm nhập sửa chữa tái xuất
+    ghi_chu_chinh_sach: >-
+      Tạm nhập tham dự hội chợ triển lãm, nghiên cứu phát triển, máy móc dụng cụ nghề nghiệp phục vụ gia công, phụ tùng thay thế tàu biển/tàu bay nước ngoài, bảo hành sửa chữa, phương tiện chứa hàng quay vòng, tái nhập hàng xuất bị trả lại để sửa chữa rồi tái xuất và chuyển tiếp máy móc gia công (khai kèm mã miễn/không chịu thuế).
+
+  - ma: G14
+    ten: Tạm nhập khác
+    chieu: NHAP_KHAU
+    khai_ket_hop: false
+    nhom_nghiep_vu: TAM_NHAP_TAI_XUAT
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình G14
+      - loại hình G14
+      - tạm nhập ô tô xe máy ngoại giao
+    ghi_chu_chinh_sach: >-
+      Tạm nhập ô tô, xe máy của tổ chức, cá nhân hưởng ưu đãi miễn trừ ngoại giao và các trường hợp tạm nhập khác chưa chi tiết tại G11, G12, G13.
+
+  - ma: G51
+    ten: Tái nhập hàng hóa đã tạm xuất
+    chieu: NHAP_KHAU
+    khai_ket_hop: false
+    nhom_nghiep_vu: TAM_NHAP_TAI_XUAT
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình G51
+      - loại hình G51
+      - tái nhập hàng tạm xuất
+    ghi_chu_chinh_sach: >-
+      Tái nhập hàng hóa đã tạm xuất theo chế độ tạm mã G61 (hội chợ triển lãm, dụng cụ nghề nghiệp, máy móc đặt gia công nước ngoài, hàng gửi đi bảo hành sửa chữa, bao bì quay vòng, thiết bị thi công dự án).
+
+  - ma: C11
+    ten: Hàng nước ngoài gửi kho ngoại quan
+    chieu: NHAP_KHAU
+    khai_ket_hop: true
+    nhom_nghiep_vu: KHO_NGOAI_QUAN_PHI_THUE_QUAN
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình C11
+      - loại hình C11
+      - gửi kho ngoại quan
+      - nhập kho ngoại quan
+      - kho ngoại quan
+    ghi_chu_chinh_sach: >-
+      Đưa hàng hóa từ nước ngoài gửi vào kho ngoại quan hoặc nhận hàng hóa chuyển từ kho ngoại quan khác sang.
+
+  - ma: C21
+    ten: Hàng đưa vào khu phi thuế quan
+    chieu: NHAP_KHAU
+    khai_ket_hop: true
+    nhom_nghiep_vu: KHO_NGOAI_QUAN_PHI_THUE_QUAN
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+    tu_khoa_dong_nghia:
+      - mã loại hình C21
+      - loại hình C21
+      - nhập vào khu phi thuế quan
+      - khu phi thuế quan
+    ghi_chu_chinh_sach: >-
+      Hàng hóa từ nước ngoài đưa vào khu phi thuế quan (trừ hàng hóa đưa vào doanh nghiệp chế xuất, khu chế xuất và kho bảo thuế).
+
+  - ma: H11
+    ten: Hàng nhập khẩu khác
+    chieu: NHAP_KHAU
+    khai_ket_hop: false
+    nhom_nghiep_vu: LOAI_HINH_KHAC
+    van_ban_can_cu:
+      - 1357/QĐ-TCHQ
+      - 08/2015/NĐ-CP
+      - 38/2015/TT-BTC
+      - 39/2018/TT-BTC
+      - 6156/TCHQ-GSQL
+    tu_khoa_dong_nghia:
+      - mã loại hình H11
+      - loại hình H11
+      - nhập phi mậu dịch
+      - nhập quà biếu hàng mẫu viện trợ
+    ghi_chu_chinh_sach: >-
+      Nhập khẩu quà biếu, quà tặng, hàng cơ quan đại diện ngoại giao/tổ chức quốc tế (trừ ô tô, xe máy dùng G14), tài sản di chuyển, viện trợ nhân đạo/không hoàn lại, hàng mẫu, hành lý gửi theo vận đơn hoặc vượt tiêu chuẩn miễn thuế, hàng thương nhân nước ngoài kinh doanh chợ biên giới và các hàng nhập khẩu khác.
