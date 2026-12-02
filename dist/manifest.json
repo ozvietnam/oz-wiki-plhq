@@ -10,7 +10,7 @@
     "nhom_ngoai_bieu_thue": 136,
     "ghi_chu": "Nhóm mã không có trong bản chụp biểu thuế — thường là mã AHTN cũ (văn bản danh mục ban hành theo AHTN 2017/2022, biểu thuế đã bỏ) hoặc trích lệch. KHÔNG dùng các khoá này làm căn cứ diện áp cho người khai; đối chiếu lại văn bản gốc (ví dụ phân tích danh-muc/kiem-tra-ma-hs-2026.md)."
   },
-  "tong_tep": 11,
+  "tong_tep": 13,
   "tep": {
     "registry.json": {
       "sha256": "014d852f75db63310293afe3c05b663e1e6c353d46c439ade2f3f2b93f4d7922",
@@ -44,8 +44,8 @@
       "lop_du_lieu": "BO_TRO"
     },
     "dieu-khoan.json": {
-      "sha256": "afbbc9bd747163dabc260f5010d03abf5d53084ca20a934b7c147ca756458681",
-      "bytes": 23106305,
+      "sha256": "b1e9eac1c3a38154ce44567d6d447ed3407df3ef106cf2abd31b21e414380590",
+      "bytes": 24028101,
       "lop_du_lieu": "LUAT",
       "truong_lan": {
         "nguyen_van_nguon_a": "LUAT",
@@ -76,6 +76,21 @@
       "sha256": "ac507abfae77f6bcee40dcdacb311c6c179662e7f6365a0e3cb7673e1f18c51d",
       "bytes": 136221,
       "lop_du_lieu": "LUAT"
+    },
+    "thuc-the.json": {
+      "sha256": "e4c2bbbca5681b457b99f12afa1803236ee5fbea1d2d44845429b7d7d07bde27",
+      "bytes": 5329391,
+      "lop_du_lieu": "RUT_TU_LUAT"
+    },
+    "do-thi-plhq.json": {
+      "sha256": "9e180d849c5f916c4a653fbbdb2310f01e28e5fdb3b11c4634967b6d4eb189f5",
+      "bytes": 9821042,
+      "lop_du_lieu": "RUT_TU_LUAT",
+      "truong_lan": {
+        "BAC_1_CONG_BO": "LUAT",
+        "BAC_2_TAT_DINH": "RUT_TU_LUAT",
+        "BAC_3_BO_TRO": "BO_TRO"
+      }
     }
   }
 }
