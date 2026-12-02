@@ -1,0 +1,77 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 70/2026/TT-BNNMT
+loai: THONG_TU
+ten: Quy định việc cập nhật, khai thác và quản lý cơ sở dữ liệu chuyên ngành thủy sản
+co_quan: BNNMT
+ngay_ban_hanh: '2026-11-28'
+hieu_luc_tu: '2027-01-15'
+tinh_trang: CHUA_CO_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bnnmt
+quan_he:
+  thay_the:
+    - so_hieu: 24/2018/TT-BNNPTNT
+      tu_ngay: '2027-01-15'
+      can_cu: Điều 27 khoản 2
+  bai_bo:
+    - so_hieu: 01/2022/TT-BNNPTNT
+      pham_vi: Điều 6
+      tu_ngay: '2027-01-15'
+      can_cu: Điều 27 khoản 3
+  huong_dan:
+    - 18/2017/QH14
+    - 41/2026/NĐ-CP
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/70-bnnmt.signed.pdf
+    truy_cap: '2026-12-02'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220436
+    truy_cap: '2026-12-02'
+toan_van: raw/download/datafiles.chinhphu.vn/70-2026-tt-bnnmt.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu toàn văn PDF ký số 70-bnnmt.signed.pdf trên datafiles.chinhphu.vn (20 trang, 28 điều, Thứ trưởng Võ Văn Hưng ký ngày 28-11-2026) và vanban.chinhphu.vn (docid=220436): có hiệu lực thi hành từ ngày 15-01-2027 (Điều 27 khoản 1), thay thế Thông tư 24/2018/TT-BNNPTNT (Điều 27 khoản 2) và bãi bỏ Điều 6 Thông tư 01/2022/TT-BNNPTNT (Điều 27 khoản 3); bao gồm dữ liệu giống thủy sản XNK kiểm dịch, thức ăn thủy sản XNK, loài CITES nhập khẩu và truy xuất nguồn gốc thủy sản.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-02'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh Thông tư này quy định việc cập nhật, khai thác và quản lý cơ sở dữ liệu chuyên ngành thủy sản.
+      trang_pdf: 1
+      sha256_pdf: c0d2b66cadcbfdee8a1afbf5e35736e98b3bfd8b68f9316f37a0beb9744b667a
+    - dieu: 2
+      noi_dung: Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với tổ chức, cá nhân thực hiện hoặc có liên quan đến việc cập nhật, khai thác và quản lý cơ sở dữ liệu chuyên ngành thủy sản.
+      trang_pdf: 2
+      sha256_pdf: c0d2b66cadcbfdee8a1afbf5e35736e98b3bfd8b68f9316f37a0beb9744b667a
+    - dieu: 3
+      noi_dung: Điều 3. Giải thích thuật ngữ 1. Cơ sở dữ liệu chuyên ngành thủy sản là tập hợp các dữ liệu về hoạt động thủy sản, kiểm ngư được cập nhật, khai thác, kết nối, chia sẻ; được số hóa, chuẩn hóa, lưu trữ, quản lý bằng công nghệ thông tin để phục vụ quản lý nhà nước và cung cấp dịch vụ công.
+      trang_pdf: 2
+      sha256_pdf: c0d2b66cadcbfdee8a1afbf5e35736e98b3bfd8b68f9316f37a0beb9744b667a
+    - dieu: 7
+      noi_dung: 'Điều 7. Dữ liệu về bảo vệ và phát triển nguồn lợi thủy sản 1. Dữ liệu về nguồn lợi thủy sản: thành phần loài; sản lượng cho phép khai thác; mật độ, độ phong phú, phân bố; trữ lượng của các loài thủy sản; đặc điểm sinh học, yếu tố môi trường, thủy văn, hải dương học, thủy sinh vật khác có liên quan đến nguồn lợi thủy sản.'
+      trang_pdf: 8
+      sha256_pdf: c0d2b66cadcbfdee8a1afbf5e35736e98b3bfd8b68f9316f37a0beb9744b667a
+    - dieu: 10
+      noi_dung: 'Điều 10. Dữ liệu về hoạt động kiểm ngư 1. Dữ liệu về chuyến tuần tra: tên cơ quan của người ra quyết định thành lập đoàn tuần tra; họ và tên người ra quyết định thành lập đoàn; số thứ tự chuyến tuần tra; năm tuần tra; họ và tên trưởng đoàn tuần tra; tổng số thành viên đoàn tuần tra; phạm vi, thời gian, phương tiện tham gia tuần tra.'
+      trang_pdf: 11
+      sha256_pdf: c0d2b66cadcbfdee8a1afbf5e35736e98b3bfd8b68f9316f37a0beb9744b667a
+    - dieu: 13
+      noi_dung: 'Điều 13. Khai thác dữ liệu 1. Nguyên tắc thực hiện khai thác dữ liệu: a) Bảo đảm hợp pháp, tuân thủ quy định tại Thông tư này và quy định pháp luật liên quan đến cơ sở dữ liệu; b) Chỉ khai thác dữ liệu trong phạm vi được phân quyền; c) Việc khai thác dữ liệu liên quan đến thông tin cá nhân phải đúng mục đích, phạm vi, thẩm quyền, phân quyền tối thiểu, ghi nhật ký, kiểm soát;'
+      trang_pdf: 14
+      sha256_pdf: c0d2b66cadcbfdee8a1afbf5e35736e98b3bfd8b68f9316f37a0beb9744b667a
+    - dieu: 17
+      noi_dung: Điều 17. Kết nối, chia sẻ dữ liệu 1. Việc kết nối, đồng bộ, chia sẻ dữ liệu giữa cơ sở dữ liệu chuyên ngành thủy sản với cơ sở dữ liệu, hệ thống thông tin khác được thực hiện theo quy định của pháp luật về dữ liệu, giao dịch điện tử, an ninh mạng và bảo vệ dữ liệu cá nhân; phù hợp với kiến trúc dữ liệu quốc gia, kiến trúc dữ liệu của Bộ Nông nghiệp và Môi trường và yêu cầu nghiệp vụ được cấp có thẩm quyền phê duyệt.
+      trang_pdf: 16
+      sha256_pdf: c0d2b66cadcbfdee8a1afbf5e35736e98b3bfd8b68f9316f37a0beb9744b667a
+    - dieu: 20
+      noi_dung: Điều 20. Kiểm tra, giám sát việc quản lý, vận hành cơ sở dữ liệu 1. Bộ Nông nghiệp và Môi trường tổ chức kiểm tra, giám sát tổng thể việc quản lý, vận hành, khai thác, bảo đảm an ninh, an toàn, kết nối và chia sẻ cơ sở dữ liệu chuyên ngành thủy sản.
+      trang_pdf: 17
+      sha256_pdf: c0d2b66cadcbfdee8a1afbf5e35736e98b3bfd8b68f9316f37a0beb9744b667a
+    - dieu: 23
+      noi_dung: Điều 23. Cục Chuyển đổi số 1. Quản lý, vận hành, bảo đảm an ninh mạng cho hạ tầng kỹ thuật dùng chung của Bộ Nông nghiệp và Môi trường phục vụ vận hành cơ sở dữ liệu chuyên ngành thủy sản. Tổ chức sao lưu, lưu trữ dữ liệu, kịp thời phát hiện, xử lý hoặc phối hợp xử lý các sự cố kỹ thuật.
+      trang_pdf: 18
+      sha256_pdf: c0d2b66cadcbfdee8a1afbf5e35736e98b3bfd8b68f9316f37a0beb9744b667a
+    - dieu: 27
+      noi_dung: Điều 27. Điều khoản thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày … tháng … năm .... 2. Thông tư này thay thế Thông tư số 24/2018/TT-BNNPTNT ngày 15/11/2018 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định việc cập nhật, khai thác và quản lý cơ sở dữ liệu quốc gia về thủy sản.
+      trang_pdf: 19
+      sha256_pdf: c0d2b66cadcbfdee8a1afbf5e35736e98b3bfd8b68f9316f37a0beb9744b667a
+ghi_chu: 'Radar 01-12-2026 (#838 / PR #839): quy định CSDL chuyên ngành thủy sản (gồm dữ liệu giống thủy sản XNK kiểm dịch, thức ăn thủy sản XNK, loài CITES nhập khẩu, chứng nhận nguồn gốc khai thác), hiệu lực từ 15-01-2027, thay thế 24/2018/TT-BNNPTNT và bãi bỏ Điều 6 của 01/2022/TT-BNNPTNT.'

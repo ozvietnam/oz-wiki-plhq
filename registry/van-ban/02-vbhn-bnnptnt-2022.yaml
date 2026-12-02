@@ -1,0 +1,67 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 02/VBHN-BNNPTNT/2022
+so_hieu_khac:
+  - 02/2022/VBHN-BNNPTNT
+loai: VAN_BAN_HOP_NHAT
+ten: Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực thú y
+co_quan: BNNPTNT
+ngay_ban_hanh: '2022-03-28'
+het_hieu_luc_tu: '2026-08-01'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - xu-phat
+  - kiem-tra-chuyen-nganh/kiem-dich
+quan_he:
+  hop_nhat:
+    - 90/2017/NĐ-CP
+    - 04/2020/NĐ-CP
+    - 14/2021/NĐ-CP
+    - 07/2022/NĐ-CP
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/04/02bnn.signed.pdf
+    truy_cap: '2026-12-02'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=205679
+    truy_cap: '2026-12-02'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=218418
+    truy_cap: '2026-12-02'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/02-vbhn-bnnptnt-2022.pdf
+  - raw/ocr/02-vbhn-bnnptnt-2022.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu toàn văn PDF ký số 02bnn.signed.pdf trên datafiles.chinhphu.vn (66 trang, OCR 250 DPI, Thứ trưởng Phùng Đức Tiến ký xác thực ngày 28-03-2022) và vanban.chinhphu.vn (docid=205679): hợp nhất Nghị định 90/2017/NĐ-CP ngày 31-07-2017 quy định xử phạt VPHC trong lĩnh vực thú y (gồm kiểm dịch động vật, sản phẩm động vật XNK và quản lý thuốc thú y) với các Nghị định 04/2020/NĐ-CP, 14/2021/NĐ-CP và 07/2022/NĐ-CP; đã hết hiệu lực toàn bộ kể từ ngày 01-08-2026 khi Nghị định 90/2017/NĐ-CP bị thay thế bởi Nghị định 204/2026/NĐ-CP ngày 11-06-2026 (vanban.chinhphu.vn docid=218418).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-02'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 2
+      noi_dung: 'Điều 2. Đối tượng áp dụng 1. Nghị định này áp dụng đối với tô chức, cá nhân có hành vi vi phạm hành chính liên quan đến lĩnh vực thú y trên lãnh thổ Việt Nam. 2. Người có thâm quyền lập biên bản, xử phat vi phạm hành chính và các cá nhân, tô chức khác có liên quan. 3.2 Tổ chức quy định tại khoản 1 Điều này bao gồm: a) Cơ quan nhà nước có hành vi vi phạm mà hành vi đó không thuộc nhiệm vụ quản lý nhà nước được giao;'
+      trang_pdf: 3
+    - dieu: 3
+      noi_dung: 'Điều 3. Hình thức xử phạt, biện pháp khắc phục hậu quả 1. Đối với mỗi hành vi vi phạm hành chính trong lĩnh vực thú y, tổ chức, cá nhân phải chịu một trong các hình thức xử phạt chính là cảnh cáo hoặc phạt tiền. : l 2. Tùy theo tính chất, mức độ vi phạm, tô chức, cá nhân có hành vi vi phạm còn có thé bị áp dụng một hoặc nhiều hình thức xử phạt bd sung sau đây:'
+      trang_pdf: 4
+    - dieu: 10
+      noi_dung: 'Điều 10. Vi phạm quy định chung về thủ tục kiém dịch động vật, sản phẩm động vật vận chuyển ra khỏi dia bàn cấp tỉnh 1. Phạt tiền từ 500.000 đồng đến 1.000.000 đồng đối với một trong các hành vi đăng ký kiểm dịch không trung thực sau đây: a) Không đúng chủng loại động vật, sản phẩm động vật; b) Nguồn gốc xuất xứ của động vật, sản phẩm động vật, mục đích sử dụng:'
+      trang_pdf: 15
+    - dieu: 16
+      noi_dung: Điều 16. Vi phạm quy định chung về "kiếm dịch động vật, sản phẩm động vật tạm nhập tái xuất, tạm xuất tái nhập, chuyển cửa khấu, kho ngoại quan, quá cảnh lãnh thổ Việt Nam 1. Phạt tiền từ 3.000.000 đồng đến 4.000.000 đồng đối với hành vi không khai báo với cơ quan kiểm dịch động vật ở cửa khâu xuất để giám sat việc tái xuất động vat, sản phẩm động vật ra khỏi lãnh thé Việt Nam.
+      trang_pdf: 23
+    - dieu: 21
+      noi_dung: Điều 21. Vi phạm về vệ sinh thú y đối với giết mỗ động vật nhỏ lẻ; sơ chế, chế biến động vật, sản phẩm động vật nhỏ lẻ 1.57 Phat tiền từ 500.000 đồng đến 1.000.000 đồng đối với hành vi người trực tiếp tham gia giết mỗ động vật, sơ chế, chế biến sản phẩm động vật không bảo đảm tiêu chuẩn về sức khỏe theo quy định của Bộ Y tế và vệ sinh thú y trong quá trình thực hiện.
+      trang_pdf: 29
+    - dieu: 28
+      noi_dung: 'Điều 28. Vi pham vé thi tục khảo nghiệm thuốc thú y -1. Phat tiền từ 2.000.000 đồng đến 3.000.000 đồng đối với hành vi không lưu giữ tài liệu liên quan đến việc khảo nghiệm thuốc thú y theo quy định. 2. Phạt tiền từ 4.000.000 đồng đến 5.000.000 đồng đối với hành vi mua bán, tay xóa, sửa chữa Giấy phép khảo nghiệm thuốc thú y. 3. Phạt tiền từ 5.000.000 đồng đến 6.000.000 đồng đối với một trong các hành vi sau đây:'
+      trang_pdf: 33
+    - dieu: 34
+      noi_dung: 'Điều 34. Vi phạm về thủ tục trong buôn bán thuốc thú y 1. Phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng đối với một trong các hành vi sau đây: a) Không có sô sách, hoá đơn chứng từ theo dõi xuất, nhập hàng: b) Không niêm yết giá bán thuốc thú y; c)”3 Không lưu trữ hóa đơn liên quan đến việc mua bán thuốc thú y có chứa chất ma túy, tiền chất; đơn thuốc thú y có chứa chất ma túy, tiền chất - tại cơ sở sau khi bán theo quy định.'
+      trang_pdf: 39
+    - dieu: 40
+      noi_dung: Điều 40. Vi phạm về nhãn sản phẩm thuốc thú y 1. Phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng đối với hành vi ghi nhãn sản phẩm không đúng nội dung đã đăng ký, ghi đạt chứng nhận GMP khi chưa được cấp Giấy chứng nhận GMP theo quy định. 2. Biện pháp khắc phục hậu quả. Buộc thu hồi thuốc thú y, ghi nhãn sản phẩm không đúng nội dung đã đăng ký đối với hành vi vi phạm quy định tại khoản | Điều này.
+      trang_pdf: 47
+    - dieu: 46
+      noi_dung: 'Điều 46. Tham quyền của Bộ đội biên phòng 1. Chiến sĩ Bộ đội Biên phòng đang thi hành công vụ có quyên: a) Phạt cảnh cáo; b) Phạt tiền đến 500.000 đồng. 2. Trạm trưởng, Đội trưởng của người được quy định tại khoản 1 Điều _ này có quyền: a) Phạt cảnh cáo; b) Phạt tiền đến 2.500.000 đồng. 2a.!!5 Đội trưởng Đội đặc nhiệm phòng chống ma túy và tội phạm thuộc Đoàn đặc nhiệm phòng chống ma túy và tội phạm có quyền:'
+      trang_pdf: 55
+    - dieu: 53
+      noi_dung: Điều 53. Quy định chuyên tiếp 1. Các hành vi vi phạm hành chính đã được lập Biên bản vi phạm hành chính trong lĩnh vực thú y trước ngày Nghị định này có hiệu lực thì xử phạt theo Nghị định số 119/2013/NĐ-CP ngày 09/10/2013 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực thú y, giống vật nuôi, thức ăn chăn nuôi;
+      trang_pdf: 65
+ghi_chu: 'Nhu cầu #805: ghi rõ năm 2022 tại so_hieu (02/VBHN-BNNPTNT/2022) để phân biệt với bản hợp nhất 02/VBHN-BNNPTNT ngày 23-02-2023 về kiểm tra, chứng nhận ATTP thủy sản xuất khẩu (02-vbhn-bnnptnt-2023.yaml) và bản 02/VBHN-BNNPTNT/2021 ngày 30-11-2021 về quản lý thuốc thú y (02-vbhn-bnnptnt-2021.yaml). Đã hết hiệu lực từ 01-08-2026 theo Nghị định 204/2026/NĐ-CP.'

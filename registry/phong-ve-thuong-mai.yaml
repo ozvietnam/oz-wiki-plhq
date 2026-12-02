@@ -613,6 +613,42 @@ vu_viec:
     ghi_chu_phap_ly: >-
       Áp dụng thuế CBPG chính thức 05 năm từ 22/09/2026 đến 22/09/2031 đối với 8 mã HS gạch gốm, sứ ốp lát nhóm 6907.21 xuất xứ Ấn Độ theo
       QĐ 2174/QĐ-BCT.
+  - ma_vu_viec: AD25
+    loai_bien_phap: CHONG_BAN_PHA_GIA
+    ten_mat_hang: Một số sản phẩm thép không gỉ cán nguội dạng cuộn, tấm hoặc dải (độ dày không quá 3,5 mm)
+    trang_thai: DANG_DIEU_TRA
+    xuat_xu_bi_ap:
+      - CN
+      - ID
+      - TW
+    ma_hs:
+      - '72193200'
+      - '72193300'
+      - '72193400'
+      - '72193500'
+      - '72199000'
+      - '72202010'
+      - '72202090'
+      - '72209010'
+      - '72209090'
+    dai_thue_suat_phan_tram:
+      toi_thieu: null
+      toi_da: null
+      ghi_chu: >-
+        Đang trong giai đoạn điều tra theo QĐ 2948/QĐ-BCT ngày 06/11/2026 (biên độ bán phá giá cáo buộc của Bên yêu cầu tại Mục 2.3 Thông
+        báo kèm theo: Trung Quốc 76,6%, Indonesia 75,5%, Đài Loan 51% — chưa có quyết định áp thuế CBPG tạm thời hay chính thức tính đến
+        ngày 02/12/2026).
+    hieu_luc_tu: '2026-11-06'
+    het_hieu_luc_tu: null
+    mien_tru_co_ban: false
+    chuoi_quyet_dinh:
+      - so_hieu: 2948/QĐ-BCT
+        vai_tro: KHOI_XUONG
+    ghi_chu_phap_ly: >-
+      Khởi xướng điều tra áp dụng biện pháp CBPG mới từ ngày 06/11/2026 theo QĐ 2948/QĐ-BCT đối với 9 mã HS thép không gỉ cán nguội độ dày
+      <= 3,5 mm (C <= 1,2%, Cr >= 10,5%) xuất xứ Trung Quốc, Indonesia và Đài Loan; loại trừ sản phẩm dày > 3,5 mm, thép ghép lớp
+      (clad/laminated) và sản phẩm đã phủ/mạ/tráng lớp kim loại khác (Mục 2.1.a Thông báo). Lưu ý khả năng áp thuế CBPG tạm thời và hiệu lực
+      trở về trước 90 ngày nếu lượng nhập khẩu tăng đột biến (Mục 4 & Mục 5 Thông báo).
   - ma_vu_viec: ER02.AD01
     loai_bien_phap: CHONG_BAN_PHA_GIA
     ten_mat_hang: Một số sản phẩm thép không gỉ cán nguội ở dạng cuộn hoặc dạng tấm

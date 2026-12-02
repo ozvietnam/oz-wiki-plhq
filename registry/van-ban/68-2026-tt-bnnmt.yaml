@@ -1,0 +1,50 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 68/2026/TT-BNNMT
+loai: THONG_TU
+ten: Bãi bỏ một số quy định của Thông tư số 48/2012/TT-BNNPTNT ngày 26 tháng 9 năm 2012 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về chứng nhận sản phẩm thủy sản, trồng trọt, chăn nuôi được sản xuất, sơ chế phù hợp với Quy trình thực hành sản xuất nông nghiệp tốt được sửa đổi, bổ sung bởi Thông tư số 06/2018/TT-BNNPTNT
+co_quan: BNNMT
+ngay_ban_hanh: '2026-11-28'
+hieu_luc_tu: '2027-01-15'
+tinh_trang: CHUA_CO_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bnnmt
+quan_he:
+  bai_bo:
+    - so_hieu: 48/2012/TT-BNNPTNT
+      pham_vi: khoản 1 Điều 4, Phụ lục IXA và một số cụm từ về thủy sản tại căn cứ ban hành, tên Thông tư, Điều 1, khoản 2/3/5 Điều 2, điểm a khoản 1 Điều 6, khoản 1 Điều 16, điểm b khoản 4 Điều 17, Phụ lục I, II, III, VII
+      tu_ngay: '2027-01-15'
+      can_cu: Điều 1 và Điều 2
+    - so_hieu: 06/2018/TT-BNNPTNT
+      pham_vi: các nội dung sửa đổi, bổ sung Thông tư 48/2012/TT-BNNPTNT liên quan lĩnh vực thủy sản (khoản 1 Điều 16, Phụ lục IXA, Phụ lục IXB...)
+      tu_ngay: '2027-01-15'
+      can_cu: Điều 1 và Điều 2
+  huong_dan:
+    - 55/2010/QH12
+    - 68/2006/QH11
+    - 22/2026/NĐ-CP
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/68-bnnmt.signed.pdf
+    truy_cap: '2026-12-02'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220435
+    truy_cap: '2026-12-02'
+toan_van: raw/download/datafiles.chinhphu.vn/68-2026-tt-bnnmt.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu toàn văn PDF ký số 68-bnnmt.signed.pdf trên datafiles.chinhphu.vn (2 trang, 3 điều, Thứ trưởng Võ Văn Hưng ký ngày 28-11-2026) và vanban.chinhphu.vn (docid=220435): có hiệu lực thi hành từ ngày 15-01-2027 (Điều 2), bãi bỏ các quy định về chứng nhận VietGAP lĩnh vực thủy sản tại Thông tư 48/2012/TT-BNNPTNT đã được sửa đổi, bổ sung bởi Thông tư 06/2018/TT-BNNPTNT (Điều 1) và quy định chuyển tiếp Giấy chứng nhận VietGAP thủy sản đã cấp trước 15-01-2027 (Điều 3).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-02'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Bãi bỏ một số khoản, cụm từ, phụ lục của Thông tư số 48/2012/TT-BNNPTNT 1. Bãi bỏ cụm từ “thủy sản, trồng trọt,” và “, sơ chế” tại đoạn cuối của căn cứ ban hành Thông tư. 2. Bãi bỏ cụm từ “thủy sản,” tại tên Thông tư; tại Điều 1; tại các khoản 2, 3 và 5 Điều 2; tại Phụ lục II.
+      trang_pdf: 1
+      sha256_pdf: 7d0bfda74fa855a151d306c3c5865f94c103666486b744bfd5ad716e185330b7
+    - dieu: 2
+      noi_dung: Điều 2. Điều khoản thi hành Thông tư này có hiệu lực thi hành từ ngày 15 tháng 01 năm 2027.
+      trang_pdf: 2
+      sha256_pdf: 7d0bfda74fa855a151d306c3c5865f94c103666486b744bfd5ad716e185330b7
+    - dieu: 3
+      noi_dung: Điều 3. Điều khoản chuyển tiếp 1. Cơ sở nuôi trồng thủy sản đã được cấp Giấy chứng nhận VietGAP thủy sản theo quy định tại Thông tư số 48/2012/TT-BNNPTNT trước ngày Thông tư này có hiệu lực thi hành được tiếp tục sử dụng đến hết thời hạn ghi trong Giấy chứng nhận VietGAP, trừ trường hợp bị đình chỉ hoặc thu hồi theo quy định.
+      trang_pdf: 2
+      sha256_pdf: 7d0bfda74fa855a151d306c3c5865f94c103666486b744bfd5ad716e185330b7
+ghi_chu: 'Radar 01-12-2026 (#838 / PR #839): bãi bỏ một số quy định về chứng nhận VietGAP thủy sản của Thông tư 48/2012/TT-BNNPTNT (sửa đổi, bổ sung bởi 06/2018/TT-BNNPTNT), có hiệu lực từ ngày 15-01-2027.'
