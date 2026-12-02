@@ -1,0 +1,62 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 56/2026/TT-BYT
+loai: THONG_TU
+ten: Ban hành danh mục thuốc có ít nhất 03 hãng trong nước sản xuất trên dây chuyền sản xuất thuốc đáp ứng nguyên tắc, tiêu chuẩn EU-GMP hoặc tương đương EU-GMP và đáp ứng tiêu chí kỹ thuật theo quy định của Bộ Y tế và về chất lượng, giá, khả năng cung cấp
+co_quan: BYT
+ngay_ban_hanh: '2026-11-30'
+hieu_luc_tu: '2027-01-15'
+tinh_trang: CHUA_CO_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/byt
+quan_he:
+  thay_the:
+    - so_hieu: 03/2024/TT-BYT
+      tu_ngay: '2027-01-15'
+      can_cu: Điều 5 khoản 2
+  huong_dan:
+    - 105/2016/QH13
+    - 44/2024/QH15
+    - 22/2023/QH15
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/56-byt.signed.pdf
+    truy_cap: '2026-12-02'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220433
+    truy_cap: '2026-12-02'
+toan_van: raw/download/datafiles.chinhphu.vn/56-2026-tt-byt.pdf
+danh_muc_khong_ma_hs: Phụ lục Danh mục 279 thuốc chỉ quy định theo tên hoạt chất, nồng độ - hàm lượng, dạng bào chế, đơn vị tính và nhóm tiêu chí kỹ thuật, không gắn mã HS trong bản gốc bậc A.
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu toàn văn PDF ký số 56-byt.signed.pdf trên datafiles.chinhphu.vn (13 trang, 7 điều và Phụ lục 279 thuốc, Thứ trưởng Đỗ Xuân Tuyên ký ngày 30-11-2026) và vanban.chinhphu.vn (docid=220433): hiệu lực thi hành từ ngày 15-01-2027 (Điều 5 khoản 1), thay thế Thông tư 03/2024/TT-BYT kể từ ngày 15-01-2027 (Điều 5 khoản 2); chưa có văn bản sửa đổi/bãi bỏ sau ngày ban hành.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-02'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh Thông tư này quy định nguyên tắc, tiêu chí xây dựng, ban hành danh mục thuốc có ít nhất 03 hãng trong nước sản xuất trên dây chuyền sản xuất thuốc đáp ứng nguyên tắc, tiêu chuẩn EU-GMP hoặc tương đương EU-GMP và đáp ứng tiêu chí kỹ thuật theo quy định của Bộ Y tế và về chất lượng, giá, khả năng cung cấp (sau đây gọi tắt là danh mục thuốc).
+      trang_pdf: 1
+      sha256_pdf: 9c4ee629b5fa704e33717a07fc3a02416db03906ab83abaf810f431cdba56196
+    - dieu: 2
+      noi_dung: 'Điều 2. Nguyên tắc, tiêu chí xây dựng danh mục thuốc Thuốc đưa vào danh mục phải đáp ứng tất cả các nguyên tắc, tiêu chí sau đây: 1. Có ít nhất từ 03 (ba) số đăng ký lưu hành còn hiệu lực của ít nhất 03 (ba) hãng sản xuất trong nước đáp ứng nguyên tắc, tiêu chuẩn EU-GMP hoặc tương đương EU-GMP và đáp ứng tiêu chí kỹ thuật Nhóm 1 hoặc Nhóm 2 theo quy định tại Thông tư quy định về đấu thầu thuốc tại cơ sở y tế công lập do Bộ trưởng Bộ Y tế ban'
+      trang_pdf: 1
+      sha256_pdf: 9c4ee629b5fa704e33717a07fc3a02416db03906ab83abaf810f431cdba56196
+    - dieu: 3
+      noi_dung: Điều 3. Ban hành và công bố danh mục thuốc 1. Ban hành kèm theo Thông tư này danh mục 279 thuốc có ít nhất 03 hãng trong nước sản xuất trên dây chuyền sản xuất thuốc đáp ứng nguyên tắc, tiêu chuẩn EU-GMP hoặc tương đương EU-GMP và đáp ứng tiêu chí kỹ thuật theo quy định của Bộ Y tế và về chất lượng, giá, khả năng cung cấp.
+      trang_pdf: 2
+      sha256_pdf: 9c4ee629b5fa704e33717a07fc3a02416db03906ab83abaf810f431cdba56196
+    - dieu: 4
+      noi_dung: Điều 4. Cập nhật danh mục thuốc Trong thời gian tối đa 02 (hai) năm, trên cơ sở các nguyên tắc, tiêu chí xây dựng danh mục thuốc tại Điều 2 Thông tư này, Cục Quản lý Dược xây dựng và trình Bộ trưởng Bộ Y tế ban hành Thông tư cập nhật danh mục thuốc.
+      trang_pdf: 2
+      sha256_pdf: 9c4ee629b5fa704e33717a07fc3a02416db03906ab83abaf810f431cdba56196
+    - dieu: 5
+      noi_dung: Điều 5. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 15 tháng 01 năm 2027. 2. Thông tư số 03/2024/TT-BYT của Bộ trưởng Bộ Y tế ban hành danh mục thuốc có ít nhất 03 hãng trong nước sản xuất trên dây chuyền sản xuất thuốc đáp ứng nguyên tắc, tiêu chuẩn EU-GMP hoặc tương đương EU-GMP và đáp ứng tiêu chí kỹ thuật theo quy định của Bộ Y tế và về chất lượng, giá, khả năng cung cấp hết hiệu lực kể từ ngày Thông tư này có hiệu lực
+      trang_pdf: 2
+      sha256_pdf: 9c4ee629b5fa704e33717a07fc3a02416db03906ab83abaf810f431cdba56196
+    - dieu: 6
+      noi_dung: Điều 6. Điều khoản chuyển tiếp Đối với thuốc tại Phụ lục ban hành kèm theo Thông tư số 03/2024/TT-BYT thuộc gói thầu đã được phát hành hồ sơ mời thầu, hồ sơ yêu cầu trước ngày Thông tư này có hiệu lực thi hành thì được tiếp tục thực hiện theo quy định tại các văn bản quy phạm pháp luật trước ngày Thông tư này có hiệu lực thi hành.
+      trang_pdf: 2
+      sha256_pdf: 9c4ee629b5fa704e33717a07fc3a02416db03906ab83abaf810f431cdba56196
+    - dieu: 7
+      noi_dung: Điều 7. Trách nhiệm thi hành 1. Chánh Văn phòng Bộ, Cục trưởng Cục Quản lý Dược, Vụ trưởng Vụ Kế hoạch - Tài chính, Thủ trưởng các đơn vị liên quan chịu trách nhiệm thi hành Thông tư này.
+      trang_pdf: 2
+      sha256_pdf: 9c4ee629b5fa704e33717a07fc3a02416db03906ab83abaf810f431cdba56196
+ghi_chu: 'Radar 01-12-2026 (#838 / PR #839): ban hành Danh mục 279 thuốc có ít nhất 03 hãng trong nước sản xuất trên dây chuyền EU-GMP hoặc tương đương EU-GMP (ưu đãi đấu thầu so với thuốc nhập khẩu tương đương theo Điều 2 khoản 2), có hiệu lực từ 15-01-2027 và thay thế 03/2024/TT-BYT.'

@@ -1,0 +1,69 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 19/2026/VBHN-TT-BYT
+so_hieu_khac:
+  - 19/VBHN-TT-BYT
+loai: VAN_BAN_HOP_NHAT
+ten: Quy định thuốc phải thử tương đương sinh học và các yêu cầu đối với hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học trong đăng ký lưu hành thuốc tại Việt Nam
+co_quan: BYT
+ngay_ban_hanh: '2026-11-16'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/byt
+quan_he:
+  hop_nhat:
+    - 07/2022/TT-BYT
+    - 44/2026/TT-BYT
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/19-vbhn-byt.signed.pdf
+    truy_cap: '2026-12-02'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220310
+    truy_cap: '2026-12-02'
+toan_van: raw/download/datafiles.chinhphu.vn/19-2026-vbhn-tt-byt.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu toàn văn PDF ký số 19-vbhn-byt.signed.pdf trên datafiles.chinhphu.vn (38 trang, Thứ trưởng Đỗ Xuân Tuyên ký xác thực ngày 16-11-2026) và vanban.chinhphu.vn (docid=220310): hợp nhất Thông tư 07/2022/TT-BYT ngày 05-09-2022 (hiệu lực 01-11-2022) và Thông tư 44/2026/TT-BYT ngày 01-11-2026 (hiệu lực 01-11-2026), quy định danh mục dược chất/dạng bào chế thuốc generic phải báo cáo số liệu tương đương sinh học khi đăng ký lưu hành và lộ trình từ 01-11-2028 chỉ tiếp tục nhập khẩu/sản xuất khi đã công bố tương đương sinh học (trừ lô thuốc nhập khẩu đã giao hàng tại cảng đi nước xuất khẩu trước 01-11-2028 tại điểm a khoản 3 Điều 14); đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-02'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh 1. Thông tư này quy định: a) Các thuốc generic chứa dược chất hoặc có dạng bào chế phải báo cáo số liệu nghiên cứu tương đương sinh học khi đăng ký lưu hành tại Việt Nam; b) Hồ sơ về báo cáo số liệu nghiên cứu tương đương sinh học của thuốc generic. 2. Thông tư này áp dụng đối với thuốc generic có tác dụng dược lý toàn thân sau khi dược chất được hấp thu vào vòng tuần hoàn chung.'
+      trang_pdf: 2
+      sha256_pdf: 8cdb9b5f7f6761aa4c3f76306e9ada58b285e9d78a0f9a1a0b78e96e12a156a1
+    - dieu: 2
+      noi_dung: 'Điều 2. Giải thích từ ngữ Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau: 1. Thuốc thử: Là thuốc generic được sử dụng để chứng minh có cùng hiệu quả điều trị (xét cả về hiệu lực và tính an toàn của thuốc) khi sử dụng trên bệnh nhân ở cùng một mức liều theo cùng một đường dùng với các điều kiện riêng quy định trên nhãn (nếu có) so với thuốc đối chứng thông qua các dữ liệu thử tương đương sinh học (in vivo) hoặc thử tương đương độ hòa'
+      trang_pdf: 2
+      sha256_pdf: 8cdb9b5f7f6761aa4c3f76306e9ada58b285e9d78a0f9a1a0b78e96e12a156a1
+    - dieu: 3
+      noi_dung: 'Điều 3. Thuốc generic chứa dược chất phải báo cáo số liệu nghiên cứu tương đương sinh học khi đăng ký lưu hành 1. Tiêu chí lựa chọn dược chất chứa trong thuốc generic yêu cầu phải báo cáo số liệu nghiên cứu tương đương sinh học khi đăng ký lưu hành theo thứ tự ưu tiên sau đây: a) Có khoảng điều trị hẹp; b) Có sinh khả dụng thấp và/hoặc khác nhau nhiều giữa các cá thể;'
+      trang_pdf: 4
+      sha256_pdf: 8cdb9b5f7f6761aa4c3f76306e9ada58b285e9d78a0f9a1a0b78e96e12a156a1
+    - dieu: 5
+      noi_dung: 'Điều 5. Thuốc generic không thử tương đương sinh học do sẵn có đặc tính tương đương sinh học với thuốc đối chứng Thuốc generic không thử tương đương sinh học do sẵn có đặc tính tương đương sinh học với thuốc đối chứng bao gồm: 1. Thuốc generic dùng đường tiêm tĩnh mạch là dung dịch trong nước khi tiêm, có chứa cùng các dược chất ở cùng nồng độ tính theo mol khi sử dụng như thuốc đối chứng và cùng không chứa các tá dược có tương tác với dược chất'
+      trang_pdf: 5
+      sha256_pdf: 8cdb9b5f7f6761aa4c3f76306e9ada58b285e9d78a0f9a1a0b78e96e12a156a1
+    - dieu: 7
+      noi_dung: 'Điều 7. Quy định đối với nghiên cứu tương đương sinh học trong hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học 1. Nghiên cứu phải đáp ứng các yêu cầu sau: a) Phải được thiết kế và thực hiện theo quy định trong Hướng dẫn tiến hành thử tương đương sinh học ASEAN hoặc các hướng dẫn tham chiếu của các tổ chức khác quy định tại Phụ lục VI ban hành kèm theo Thông tư này;'
+      trang_pdf: 7
+      sha256_pdf: 8cdb9b5f7f6761aa4c3f76306e9ada58b285e9d78a0f9a1a0b78e96e12a156a1
+    - dieu: 8
+      noi_dung: Điều 8. Hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học trong trường hợp thuốc đang xem xét thử tương đương sinh học với thuốc đối chứng.
+      trang_pdf: 8
+      sha256_pdf: 8cdb9b5f7f6761aa4c3f76306e9ada58b285e9d78a0f9a1a0b78e96e12a156a1
+    - dieu: 10
+      noi_dung: 'Điều 10. Hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học đối với thuốc đang xem xét quy định tại điểm c khoản 5 Điều 7 Thông tư này Hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học đối với thuốc đang xem xét quy định tại điểm c khoản 5 Điều 7 Thông tư này gồm những tài liệu sau: 1. Đơn đề nghị không thực hiện thử tương đương sinh học (Biowaiver) đối với thuốc đang xem xét theo biểu mẫu 02/BE quy định tại Phụ lục VII ban hành kèm theo'
+      trang_pdf: 10
+      sha256_pdf: 8cdb9b5f7f6761aa4c3f76306e9ada58b285e9d78a0f9a1a0b78e96e12a156a1
+    - dieu: 11
+      noi_dung: 'Điều 11. Hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học đối với thuốc đang xem xét quy định tại điểm d khoản 5 Điều 7 Thông tư này Hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học đối với thuốc đang xem xét quy định tại điểm d khoản 5 Điều 7 Thông tư này gồm những tài liệu sau: 1. Đơn đề nghị không thực hiện thử tương đương sinh học (Biowaiver) đối với thuốc đang xem xét theo biểu mẫu 02/BE quy định tại Phụ lục VII ban hành kèm theo'
+      trang_pdf: 11
+      sha256_pdf: 8cdb9b5f7f6761aa4c3f76306e9ada58b285e9d78a0f9a1a0b78e96e12a156a1
+    - dieu: 13
+      noi_dung: Điều 13. Hiệu lực thi hành2 1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 11 năm 2022. 2. Thông tư số 08/2010/TT-BYT ngày 26 tháng 4 năm 2010 của Bộ trưởng Bộ Y tế Hướng dẫn báo cáo số liệu nghiên cứu sinh khả dụng/tương đương sinh học trong đăng ký thuốc hết hiệu lực kể từ ngày Thông tư này có hiệu lực.
+      trang_pdf: 15
+      sha256_pdf: 8cdb9b5f7f6761aa4c3f76306e9ada58b285e9d78a0f9a1a0b78e96e12a156a1
+    - dieu: 15
+      noi_dung: Điều 15. Điều khoản chuyển tiếp 1. Báo cáo số liệu nghiên cứu tương đương sinh học trong hồ sơ đề nghị cấp, thay đổi, bổ sung giấy đăng ký lưu hành đã nộp trước ngày Thông tư này có hiệu lực được tiếp tục thực hiện theo các quy định tại Thông tư số 08/2010/TT-BYT ngày 26 tháng 4 năm 2010 của Bộ trưởng Bộ Y tế hướng dẫn báo cáo số liệu nghiên cứu sinh khả dụng/tương đương sinh học trong đăng ký thuốc, trừ trường hợp cơ sở đăng ký tự nguyện thực
+      trang_pdf: 16
+      sha256_pdf: 8cdb9b5f7f6761aa4c3f76306e9ada58b285e9d78a0f9a1a0b78e96e12a156a1
+ghi_chu: 'Radar 26-11-2026 (#795): hợp nhất 07/2022/TT-BYT và 44/2026/TT-BYT về thử tương đương sinh học trong đăng ký lưu hành thuốc generic (lộ trình nhập khẩu/lưu hành từ 01-11-2028 theo mốc ngày giao hàng tại cảng đi nước xuất khẩu).'

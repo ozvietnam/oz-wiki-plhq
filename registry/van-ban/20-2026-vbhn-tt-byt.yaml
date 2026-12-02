@@ -1,0 +1,69 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 20/2026/VBHN-TT-BYT
+so_hieu_khac:
+  - 20/VBHN-TT-BYT
+loai: VAN_BAN_HOP_NHAT
+ten: Quy định về Thực hành tốt sản xuất thuốc, nguyên liệu làm thuốc
+co_quan: BYT
+ngay_ban_hanh: '2026-11-30'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/byt
+quan_he:
+  hop_nhat:
+    - 28/2025/TT-BYT
+    - 45/2026/TT-BYT
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/20-vbhn-byt.signed.pdf
+    truy_cap: '2026-12-02'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220429
+    truy_cap: '2026-12-02'
+toan_van: raw/download/datafiles.chinhphu.vn/20-2026-vbhn-tt-byt.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu toàn văn PDF ký số 20-vbhn-byt.signed.pdf trên datafiles.chinhphu.vn (36 trang, 23 điều, Thứ trưởng Đỗ Xuân Tuyên ký xác thực ngày 30-11-2026) và vanban.chinhphu.vn (docid=220429): hợp nhất Thông tư 28/2025/TT-BYT ngày 01-07-2025 quy định về Thực hành tốt sản xuất thuốc, nguyên liệu làm thuốc (hiệu lực từ 01-07-2025) và Thông tư 45/2026/TT-BYT ngày 01-11-2026 sửa đổi, bổ sung một số điều của Thông tư 28/2025/TT-BYT (hiệu lực từ 01-01-2027); đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-02'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh Thông tư này quy định việc công bố áp dụng, ban hành nguyên tắc, tiêu chuẩn Thực hành tốt sản xuất thuốc, nguyên liệu làm thuốc và đánh giá, đánh giá duy trì việc đáp ứng Thực hành tốt sản xuất thuốc, nguyên liệu làm thuốc.
+      trang_pdf: 1
+      sha256_pdf: 3f845ce872c5594c6be677286b164a25b6fe987bd71d1032603ebda38289b054
+    - dieu: 2
+      noi_dung: 'Điều 2. Giải thích từ ngữ Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau: 1 Thông tư số 45/2026/TT-BYT có căn cứ ban hành như sau: “Căn cứ Luật Dược số 105/2016/QH13 được sửa đổi, bổ sung bởi Luật số 44/2024/QH15; Căn cứ Nghị định số 163/2025/NĐ-CP của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Dược;'
+      trang_pdf: 1
+      sha256_pdf: 3f845ce872c5594c6be677286b164a25b6fe987bd71d1032603ebda38289b054
+    - dieu: 3
+      noi_dung: 'Điều 3. Tài liệu về nguyên tắc, tiêu chuẩn Thực hành tốt sản xuất 1. Công bố áp dụng các nguyên tắc, tiêu chuẩn thực hành tốt sản xuất sau đây: a) Nguyên tắc, tiêu chuẩn Thực hành tốt sản xuất của WHO quy định tại Phụ lục I ban hành kèm theo Thông tư này và tài liệu cập nhật được quy định tại khoản 4 Điều này;'
+      trang_pdf: 3
+      sha256_pdf: 3f845ce872c5594c6be677286b164a25b6fe987bd71d1032603ebda38289b054
+    - dieu: 6
+      noi_dung: 'Điều 6. Trình tự đánh giá việc đáp ứng Thực hành tốt sản xuất thuốc, nguyên liệu làm thuốc 1. Tiếp nhận hồ sơ: Cơ sở sản xuất nộp trực tiếp hoặc qua dịch vụ bưu chính hoặc trực tuyến 01 (một) bộ hồ sơ theo quy định tại Điều 5 của Thông tư này kèm phí thẩm định theo'
+      trang_pdf: 9
+      sha256_pdf: 3f845ce872c5594c6be677286b164a25b6fe987bd71d1032603ebda38289b054
+    - dieu: 9
+      noi_dung: Điều 9. Đánh giá định kỳ việc duy trì đáp ứng Thực hành tốt sản xuất 1. Thời gian định kỳ đánh giá việc duy trì đáp ứng GMP tại cơ sở sản xuất là 03 năm, kể từ ngày ký biên bản đánh giá lần đánh giá liền trước (không bao gồm các lần đánh giá đột xuất, thanh tra, kiểm tra của Bộ Y tế, Sở Y tế).
+      trang_pdf: 14
+      sha256_pdf: 3f845ce872c5594c6be677286b164a25b6fe987bd71d1032603ebda38289b054
+    - dieu: 11
+      noi_dung: 'Điều 11. Kiểm soát thay đổi29 1. Cơ sở sản xuất vắc xin phải có văn bản thông báo kèm theo đánh giá về nguy cơ, ảnh hưởng của các thay đổi dự kiến thực hiện đến chất lượng, an toàn của sản phẩm trước khi tiến hành thay đổi thuộc một trong các trường hợp sau: a) Mở rộng nhà máy sản xuất hoặc thay đổi lớn về cấu trúc, bố trí nhà xưởng của một hoặc một số dây chuyền sản xuất hoặc của toàn bộ nhà máy trên cơ sở cấu trúc nhà máy đã có;'
+      trang_pdf: 18
+      sha256_pdf: 3f845ce872c5594c6be677286b164a25b6fe987bd71d1032603ebda38289b054
+    - dieu: 14
+      noi_dung: 'Điều 14. Tiếp nhận, tổ chức đánh giá việc đáp ứng, duy trì đáp ứng Thực hành tốt sản xuất của cơ sở sản xuất thuốc, nguyên liệu làm thuốc tại nước ngoài 1. Tiếp nhận hồ sơ: Cơ sở sản xuất, cơ sở đăng ký thuốc, nguyên liệu làm thuốc nộp 01 (một) bộ hồ sơ đề nghị đánh giá đáp ứng, duy trì đáp ứng GMP của cơ sở sản xuất thuốc, nguyên liệu làm thuốc tại nước ngoài theo quy định tại khoản 2 Điều 97 Nghị định số 163/2025/NĐ-CP kèm phí thẩm định theo'
+      trang_pdf: 25
+      sha256_pdf: 3f845ce872c5594c6be677286b164a25b6fe987bd71d1032603ebda38289b054
+    - dieu: 16
+      noi_dung: Điều 16. Quy trình kỹ thuật đánh giá việc đáp ứng Thực hành tốt sản xuất đối với các cơ sở sản xuất thuốc, nguyên liệu làm thuốc theo hình thức đánh giá thực tế tại cơ sở sản xuất quy định tại Điều 95 của Nghị định số 163/2025/NĐ-CP 1. Trong thời hạn 15 ngày kể từ ngày nhận đủ hồ sơ đối với trường hợp quy định tại các điểm b, d và đ khoản 1 Điều 95 của Nghị định số 163/2025/NĐ-CP hoặc kể từ ngày thông báo kết quả thẩm định hồ sơ đăng ký thuốc
+      trang_pdf: 27
+      sha256_pdf: 3f845ce872c5594c6be677286b164a25b6fe987bd71d1032603ebda38289b054
+    - dieu: 19
+      noi_dung: 'Điều 19. Trách nhiệm và quyền hạn của thành viên đoàn đánh giá thực tế, chuyên gia đánh giá hồ sơ 1. Trách nhiệm của Đoàn đánh giá: a) Đánh giá toàn bộ hoạt động của cơ sở sản xuất theo nguyên tắc, tiêu chuẩn GMP tương ứng quy định tại Điều 3 của Thông tư này, phiên bản cập nhật nguyên tắc, tiêu chuẩn GMP và các văn bản quy phạm pháp luật, quy định chuyên môn có liên quan;'
+      trang_pdf: 31
+      sha256_pdf: 3f845ce872c5594c6be677286b164a25b6fe987bd71d1032603ebda38289b054
+    - dieu: 22
+      noi_dung: Điều 22. Điều khoản chuyển tiếp 1. Đối với hồ sơ đề nghị cấp Giấy chứng nhận đủ điều kiện kinh doanh dược hoặc hồ sơ đăng ký đánh giá định kỳ đáp ứng GMP đã được nộp về Cơ quan tiếp nhận trước ngày Thông tư này có hiệu lực, Cơ quan tiếp nhận tiếp tục tiến hành đánh giá cơ sở sản xuất theo quy định tại Thông tư 35/2018/TT-BYT quy định về Thực hành tốt sản xuất thuốc, nguyên liệu làm thuốc hoặc theo quy định tại Thông tư này nếu cơ sở sản xuất đề
+      trang_pdf: 33
+      sha256_pdf: 3f845ce872c5594c6be677286b164a25b6fe987bd71d1032603ebda38289b054
+ghi_chu: 'Radar 01-12-2026 (#838 / PR #839): hợp nhất Thông tư 28/2025/TT-BYT (hiệu lực 01-07-2025) và Thông tư 45/2026/TT-BYT (hiệu lực 01-01-2027) về Thực hành tốt sản xuất thuốc, nguyên liệu làm thuốc (GMP, bao gồm đánh giá đáp ứng GMP cơ sở nước ngoài khi đăng ký lưu hành thuốc/nguyên liệu làm thuốc nhập khẩu).'
