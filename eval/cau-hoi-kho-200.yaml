@@ -1,0 +1,1212 @@
+# Đấu trường đo mù thực chiến 200 ca khó độc lập (eval-hard-200 — OZV-810)
+# QUY TẮC BẤT BIẾN:
+# 1. Tách biệt 100% câu chữ với 60 câu dev (eval/cau-hoi-nghiep-vu.yaml) và 48 câu holdout (eval/holdout-thuc-chien.yaml).
+# 2. Tuyệt đối KHÔNG viết từ khóa hay ngoại lệ vá riêng theo từng câu trong bộ đề này (chống học vẹt / overfitting).
+# 3. Chia đều 5 nhóm x 40 câu = 200 câu: mien_tru_da_buoc, thuc_the_loai_hinh_qcvn_mau, lich_su_ktstq_tai_ngay, giao_thoa_da_bo_nganh, bay_ngoai_pham_vi_va_hs.
+phien_ban: '2026-12-02'
+tong_so_cau: 200
+nhom_chuan:
+  - mien_tru_da_buoc
+  - thuc_the_loai_hinh_qcvn_mau
+  - lich_su_ktstq_tai_ngay
+  - giao_thoa_da_bo_nganh
+  - bay_ngoai_pham_vi_va_hs
+cau_hoi:
+  # ==================== NHÓM 1: MIỄN TRỪ & NGOẠI LỆ ĐA BƯỚC (40 câu: HK-001..HK-040) ====================
+  - id: HK-001
+    nhom: mien_tru_da_buoc
+    cau_hoi: Doanh nghiệp nhập khẩu mẫu thực phẩm không nhằm mục đích thương mại với khối lượng nhỏ để thử nghiệm nội bộ thì vừa được miễn thuế nhập khẩu vừa được miễn kiểm tra nhà nước về an toàn thực phẩm theo điều kiện nào?
+    van_ban_bat_buoc_du: [134/2016/NĐ-CP, 15/2018/NĐ-CP]
+
+  - id: HK-002
+    nhom: mien_tru_da_buoc
+    cau_hoi: Linh kiện điện tử thuộc nhóm rủi ro cao nhập khẩu để thay thế bảo hành miễn phí cho sản phẩm đã bán có được miễn thuế nhập khẩu và miễn kiểm tra chất lượng hàng nhập khẩu không?
+    van_ban_bat_buoc_du: [37/2026/NĐ-CP, 134/2016/NĐ-CP]
+
+  - id: HK-003
+    nhom: mien_tru_da_buoc
+    cau_hoi: Quà biếu quà tặng của tổ chức nước ngoài gửi cho cá nhân tại Việt Nam vượt định mức miễn thuế thì nộp thuế phần vượt thế nào và có được miễn kiểm tra chất lượng chuyên ngành không?
+    van_ban_bat_buoc_du: [134/2016/NĐ-CP, 18/2021/NĐ-CP, 37/2026/NĐ-CP]
+
+  - id: HK-004
+    nhom: mien_tru_da_buoc
+    cau_hoi: Chuyên gia nước ngoài kết thúc nhiệm kỳ công tác tại Việt Nam mang tài sản di chuyển xuất cảnh hoặc người Việt Nam định cư ở nước ngoài hồi hương mang đồ dùng sinh hoạt về nước được miễn thuế theo điều kiện nào?
+    van_ban_ky_vong: [134/2016/NĐ-CP, 107/2016/QH13]
+
+  - id: HK-005
+    nhom: mien_tru_da_buoc
+    cau_hoi: Hành khách nhập cảnh gửi hành lý trước hoặc sau chuyến đi vượt định mức rượu, thuốc lá và trị giá miễn thuế thì kê khai hải quan và tính thuế phần vượt định mức ra sao?
+    van_ban_bat_buoc_du: [134/2016/NĐ-CP, 08/2015/NĐ-CP]
+
+  - id: HK-006
+    nhom: mien_tru_da_buoc
+    cau_hoi: Doanh nghiệp nhận gia công cho thương nhân nước ngoài sau đó thuê tổ chức khác tại Việt Nam gia công lại một công đoạn thì có tiếp tục được miễn thuế nhập khẩu nguyên liệu không?
+    van_ban_bat_buoc_du: [134/2016/NĐ-CP, 18/2021/NĐ-CP]
+
+  - id: HK-007
+    nhom: mien_tru_da_buoc
+    cau_hoi: Khi kết thúc hợp đồng gia công xuất khẩu, lượng nguyên liệu vật tư dư thừa không quá 3% tổng lượng nguyên liệu thực nhập khi chuyển tiêu thụ nội địa hoặc xuất trả được xử lý thuế thế nào?
+    van_ban_bat_buoc_du: [134/2016/NĐ-CP, 38/2015/TT-BTC]
+
+  - id: HK-008
+    nhom: mien_tru_da_buoc
+    cau_hoi: Phế liệu, phế phẩm nằm trong định mức thực tế sản xuất của hợp đồng gia công khi tiêu hủy tại Việt Nam hoặc bán tiêu thụ nội địa phải làm thủ tục hải quan và miễn thuế ra sao?
+    van_ban_bat_buoc_du: [18/2021/NĐ-CP, 38/2015/TT-BTC]
+
+  - id: HK-009
+    nhom: mien_tru_da_buoc
+    cau_hoi: Doanh nghiệp nhập nguyên liệu sản xuất xuất khẩu nhưng không trực tiếp sở hữu nhà xưởng mà đi thuê cơ sở sản xuất hoặc giao gia công lại một phần có được miễn thuế nhập khẩu không?
+    van_ban_bat_buoc_du: [134/2016/NĐ-CP, 18/2021/NĐ-CP]
+
+  - id: HK-010
+    nhom: mien_tru_da_buoc
+    cau_hoi: Máy móc thiết bị chuyên dùng do bên đặt gia công nước ngoài cho mượn để thực hiện hợp đồng gia công được miễn thuế trong thời hạn hợp đồng nhưng khi hết hạn không tái xuất thì xử lý thế nào?
+    van_ban_bat_buoc_du: [134/2016/NĐ-CP, 18/2021/NĐ-CP]
+
+  - id: HK-011
+    nhom: mien_tru_da_buoc
+    cau_hoi: Hàng hóa tạm nhập tái xuất để tham gia hội chợ triển lãm thương mại tại Việt Nam được miễn thuế nhập khẩu, miễn kiểm tra chất lượng, nhưng nếu bán lại tại Việt Nam sau hội chợ thì phải thực hiện nghĩa vụ gì?
+    van_ban_bat_buoc_du: [134/2016/NĐ-CP, 08/2015/NĐ-CP]
+
+  - id: HK-012
+    nhom: mien_tru_da_buoc
+    cau_hoi: Máy móc thiết bị tạm nhập tái xuất theo hợp đồng thuê mượn phục vụ thi công công trình có được miễn thuế nhập khẩu không hay phải nộp thuế rồi hoàn thuế phần giá trị còn lại khi tái xuất?
+    van_ban_ky_vong: [107/2016/QH13, 134/2016/NĐ-CP]
+
+  - id: HK-013
+    nhom: mien_tru_da_buoc
+    cau_hoi: Hàng hóa đã xuất khẩu nhưng bị khách nước ngoài trả lại phải tạm nhập để sửa chữa bảo hành rồi tái xuất thì điều kiện miễn thuế và thời hạn lưu giữ tại Việt Nam được quy định thế nào?
+    van_ban_bat_buoc_du: [134/2016/NĐ-CP, 08/2015/NĐ-CP]
+
+  - id: HK-014
+    nhom: mien_tru_da_buoc
+    cau_hoi: Giao dịch xuất nhập khẩu tại chỗ theo chỉ định của thương nhân nước ngoài không có hiện diện tại Việt Nam hiện nay được áp dụng điều kiện thủ tục hải quan và chính sách miễn thuế sản xuất xuất khẩu ra sao?
+    van_ban_bat_buoc_du: [90/2025/QH15, 18/2021/NĐ-CP]
+
+  - id: HK-015
+    nhom: mien_tru_da_buoc
+    cau_hoi: Lô trang thiết bị y tế loại C chưa có số lưu hành được tổ chức quốc tế viện trợ nhân đạo không hoàn lại cho bệnh viện công lập có được cấp giấy phép nhập khẩu đặc thù và miễn thuế nhập khẩu không?
+    van_ban_bat_buoc_du: [98/2021/NĐ-CP, 07/2023/NĐ-CP, 134/2016/NĐ-CP]
+
+  - id: HK-016
+    nhom: mien_tru_da_buoc
+    cau_hoi: Thuốc hiếm, vắc xin chưa có giấy đăng ký lưu hành tại Việt Nam nhập khẩu phục vụ cấp cứu, phòng chống dịch hoặc viện trợ nhân đạo cần điều kiện cấp phép nhập khẩu và miễn thuế như thế nào?
+    van_ban_bat_buoc_du: [163/2025/NĐ-CP, 134/2016/NĐ-CP]
+
+  - id: HK-017
+    nhom: mien_tru_da_buoc
+    cau_hoi: Doanh nghiệp nhập khẩu dưới 10 kg hóa chất mỗi lô để thử nghiệm nghiên cứu khoa học trong phòng thí nghiệm có được miễn khai báo hóa chất qua Cổng thông tin một cửa quốc gia không?
+    van_ban_ky_vong: [26/2026/NĐ-CP, 69/2025/QH15]
+
+  - id: HK-018
+    nhom: mien_tru_da_buoc
+    cau_hoi: Hàng hóa nhập khẩu có mức độ rủi ro cao sau 03 lần liên tiếp đạt chất lượng nhập khẩu thì được hưởng chế độ giảm kiểm tra trong bao lâu và trường hợp nào thu hồi quyền giảm kiểm tra?
+    van_ban_ky_vong: [37/2026/NĐ-CP]
+
+  - id: HK-019
+    nhom: mien_tru_da_buoc
+    cau_hoi: Thực phẩm nhập khẩu đã có 03 lần liên tiếp đạt yêu cầu theo phương thức kiểm tra thông thường kèm chứng nhận GMP hoặc HACCP muốn chuyển sang kiểm tra giảm ATTP cần nộp hồ sơ gì và trường hợp nào vẫn không được miễn kiểm tra?
+    van_ban_ky_vong: [15/2018/NĐ-CP]
+
+  - id: HK-020
+    nhom: mien_tru_da_buoc
+    cau_hoi: Nguyên liệu, bán thành phẩm nhập khẩu trực tiếp về nhà máy chỉ để sản xuất ra hàng xuất khẩu, không tiêu thụ lẻ tại thị trường nội địa thì có được miễn ghi nhãn phụ tiếng Việt không?
+    van_ban_ky_vong: [37/2026/NĐ-CP]
+
+  - id: HK-021
+    nhom: mien_tru_da_buoc
+    cau_hoi: Lô hàng thương mại nhập khẩu từ Nhật Bản theo Hiệp định CPTPP có trị giá hải quan không vượt quá 1.000 USD thì được miễn nộp chứng từ chứng nhận xuất xứ với điều kiện chống chia nhỏ lô hàng nào?
+    van_ban_bat_buoc_du: [03/2019/TT-BCT, 33/2023/TT-BTC]
+
+  - id: HK-022
+    nhom: mien_tru_da_buoc
+    cau_hoi: Kiện hàng nhỏ gửi từ cá nhân sang cá nhân từ EU về Việt Nam trị giá không quá 500 EUR hoặc hành lý cá nhân không quá 1.200 EUR được miễn chứng từ xuất xứ EUR.1 theo EVFTA như thế nào?
+    van_ban_bat_buoc_du: [11/2020/TT-BCT, 33/2023/TT-BTC]
+
+  - id: HK-023
+    nhom: mien_tru_da_buoc
+    cau_hoi: Lô hàng xuất xứ ASEAN có trị giá FOB không vượt quá 200 USD khi nhập khẩu hưởng ưu đãi thuế ATIGA có phải nộp C/O mẫu D hoặc chứng từ tự chứng nhận xuất xứ không?
+    van_ban_bat_buoc_du: [10/2022/TT-BCT, 33/2023/TT-BTC]
+
+  - id: HK-024
+    nhom: mien_tru_da_buoc
+    cau_hoi: Doanh nghiệp sản xuất trong nước nhập khẩu mác thép đặc chủng mà ngành sản xuất trong nước chưa sản xuất được để xin miễn trừ áp dụng biện pháp chống bán phá giá thì nộp hồ sơ theo nghị định nào?
+    van_ban_ky_vong: [86/2025/NĐ-CP]
+
+  - id: HK-025
+    nhom: mien_tru_da_buoc
+    cau_hoi: Hàng hóa đang nằm trong sự giám sát của cơ quan hải quan tại cảng biển bị hỏa hoạn, thiên tai làm hư hỏng một phần thì thủ tục giám định tổn thất và giảm thuế nhập khẩu thực hiện ra sao?
+    van_ban_bat_buoc_du: [134/2016/NĐ-CP, 18/2021/NĐ-CP]
+
+  - id: HK-026
+    nhom: mien_tru_da_buoc
+    cau_hoi: Doanh nghiệp đã nộp thuế nhập khẩu cho lô máy móc kinh doanh nhưng phát hiện sai quy cách hợp đồng buộc phải xuất trả lại chủ hàng nước ngoài thì điều kiện hoàn thuế nhập khẩu và xử lý thuế GTGT thế nào?
+    van_ban_bat_buoc_du: [134/2016/NĐ-CP, 18/2021/NĐ-CP]
+
+  - id: HK-027
+    nhom: mien_tru_da_buoc
+    cau_hoi: Hàng hóa đã xuất khẩu và nộp thuế xuất khẩu nhưng khách nước ngoài từ chối nhận hàng phải tái nhập trở lại Việt Nam thì điều kiện để được hoàn thuế xuất khẩu và không phải nộp thuế nhập khẩu là gì?
+    van_ban_ky_vong: [134/2016/NĐ-CP, 107/2016/QH13]
+
+  - id: HK-028
+    nhom: mien_tru_da_buoc
+    cau_hoi: Dự án đầu tư thuộc ngành nghề đặc biệt ưu đãi đầu tư nhập khẩu nguyên liệu vật tư linh kiện trong nước chưa sản xuất được để sản xuất thì thời hạn miễn thuế 05 năm tính từ thời điểm nào và trường hợp nào không áp dụng?
+    van_ban_bat_buoc_du: [134/2016/NĐ-CP, 18/2021/NĐ-CP]
+
+  - id: HK-029
+    nhom: mien_tru_da_buoc
+    cau_hoi: Tổ chức khoa học công nghệ và doanh nghiệp công nghiệp công nghệ số nhập khẩu máy móc chuyên dùng, tài liệu khoa học phục vụ trực tiếp nghiên cứu đổi mới sáng tạo được miễn thuế và thông báo danh mục miễn thuế thế nào?
+    van_ban_bat_buoc_du: [134/2016/NĐ-CP, 182/2025/NĐ-CP]
+
+  - id: HK-030
+    nhom: mien_tru_da_buoc
+    cau_hoi: Trường hợp chủ dự án ưu đãi đầu tư nhập khẩu máy móc tạo tài sản cố định quên thông báo Danh mục hàng hóa miễn thuế trước khi đăng ký tờ khai đầu tiên thì có bị mất quyền miễn thuế cho các lô sau không?
+    van_ban_bat_buoc_du: [134/2016/NĐ-CP, 18/2021/NĐ-CP]
+
+  - id: HK-031
+    nhom: mien_tru_da_buoc
+    cau_hoi: Lô linh kiện phụ tùng đã qua sử dụng nhập khẩu chỉ để thay thế, sửa chữa cho dây chuyền máy móc đang vận hành trực tiếp tại nhà máy của doanh nghiệp có bị cấm nhập khẩu hay phải giám định tuổi thiết bị không?
+    van_ban_bat_buoc_du: [18/2019/QĐ-TTg, 292/2026/NĐ-CP]
+
+  - id: HK-032
+    nhom: mien_tru_da_buoc
+    cau_hoi: Vận chuyển hàng hóa nguy hiểm thuộc trường hợp phục vụ mục đích cứu nạn khẩn cấp hoặc khối lượng nhỏ dưới ngưỡng quy định thì được miễn Giấy phép vận chuyển hàng hóa nguy hiểm theo điều kiện nào?
+    van_ban_ky_vong: [34/2024/NĐ-CP]
+
+  - id: HK-033
+    nhom: mien_tru_da_buoc
+    cau_hoi: Sản phẩm mật mã dân sự tạm nhập tái xuất phục vụ hội thảo kỹ thuật hoặc mang theo người để làm việc cá nhân có thuộc diện được miễn Giấy phép kinh doanh, xuất nhập khẩu sản phẩm mật mã dân sự không?
+    van_ban_ky_vong: [211/2025/NĐ-CP]
+
+  - id: HK-034
+    nhom: mien_tru_da_buoc
+    cau_hoi: Hàng hóa thuộc danh mục bắt buộc làm thủ tục hải quan tại cửa khẩu nhập nhưng nhập về để gia công, sản xuất xuất khẩu hoặc đưa về doanh nghiệp chế xuất thì được ngoại lệ làm thủ tục tại chi cục hải quan ngoài cửa khẩu theo quy định nào?
+    van_ban_ky_vong: [31/2026/QĐ-TTg]
+
+  - id: HK-035
+    nhom: mien_tru_da_buoc
+    cau_hoi: Mẫu mỹ phẩm nhập khẩu không nhằm mục đích kinh doanh dùng để nghiên cứu kiểm nghiệm nội bộ có được miễn Phiếu công bố sản phẩm mỹ phẩm và giới hạn số lượng mỗi sản phẩm là bao nhiêu?
+    van_ban_ky_vong: [06/2011/TT-BYT, 34/2025/TT-BYT]
+
+  - id: HK-036
+    nhom: mien_tru_da_buoc
+    cau_hoi: Doanh nghiệp ưu tiên (AEO) trong lĩnh vực hải quan được hưởng chế độ miễn kiểm tra chứng từ liên quan thuộc hồ sơ hải quan, miễn kiểm tra thực tế hàng hóa và nộp báo cáo quyết toán chậm hơn doanh nghiệp thường như thế nào?
+    van_ban_ky_vong: [54/2014/QH13, 08/2015/NĐ-CP, 167/2025/NĐ-CP]
+
+  - id: HK-037
+    nhom: mien_tru_da_buoc
+    cau_hoi: Hàng hóa giá trị nhỏ gửi qua dịch vụ chuyển phát nhanh quốc tế và sàn thương mại điện tử xuyên biên giới thay đổi ngưỡng định mức miễn thuế nhập khẩu, miễn thuế GTGT như thế nào trong giai đoạn chuyển tiếp sang năm 2027?
+    van_ban_bat_buoc_du: [134/2016/NĐ-CP, 417/2026/NĐ-CP]
+
+  - id: HK-038
+    nhom: mien_tru_da_buoc
+    cau_hoi: Cơ quan đại diện ngoại giao, tổ chức quốc tế được hưởng quyền ưu đãi miễn trừ tại Việt Nam khi chuyển nhượng xe ô tô đã nhập khẩu miễn thuế cho tổ chức cá nhân Việt Nam thì thủ tục kê khai nộp thuế lại áp dụng thế nào?
+    van_ban_bat_buoc_du: [134/2016/NĐ-CP, 18/2021/NĐ-CP]
+
+  - id: HK-039
+    nhom: mien_tru_da_buoc
+    cau_hoi: Hàng hóa nhập khẩu để sản xuất, kinh doanh (đã nộp thuế theo loại hình kinh doanh) nhưng sau đó đưa vào sản xuất sản phẩm thực tế đã xuất khẩu ra nước ngoài thì điều kiện hoàn thuế nhập khẩu là gì?
+    van_ban_ky_vong: [134/2016/NĐ-CP, 18/2021/NĐ-CP]
+
+  - id: HK-040
+    nhom: mien_tru_da_buoc
+    cau_hoi: Hàng hóa trung chuyển, quá cảnh qua lãnh thổ Việt Nam không tiêu thụ nội địa trường hợp nào được miễn giấy phép nhập khẩu và trường hợp nào vẫn buộc phải có giấy phép quá cảnh của Bộ Công Thương?
+    van_ban_bat_buoc_du: [292/2026/NĐ-CP, 08/2015/NĐ-CP]
+
+  # ==================== NHÓM 2: THỰC THỂ MÃ LOẠI HÌNH, QCVN, BIỂU MẪU & THỜI HẠN (40 câu: HK-041..HK-080) ====================
+  - id: HK-041
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Phân biệt khi nào doanh nghiệp phải khai mã loại hình A11 (nhập kinh doanh tiêu dùng) và khi nào khai mã loại hình A12 (nhập kinh doanh sản xuất) trên hệ thống VNACCS?
+    van_ban_ky_vong: [1357/QĐ-TCHQ]
+
+  - id: HK-042
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    khong_dau: true
+    cau_hoi: gia cong xuat khau khai ma loai hinh e21 hay e31 tren to khai hai quan
+    van_ban_ky_vong: [1357/QĐ-TCHQ, 38/2015/TT-BTC]
+
+  - id: HK-043
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Doanh nghiệp tạm nhập hàng hóa để kinh doanh tạm nhập tái xuất dùng mã loại hình G11 khác gì với tạm nhập máy móc thiết bị thuê mượn phục vụ dự án có thời hạn theo mã G12?
+    van_ban_ky_vong: [1357/QĐ-TCHQ]
+
+  - id: HK-044
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Xuất khẩu hàng hóa thương mại ra nước ngoài hoặc xuất vào khu phi thuế quan, doanh nghiệp chế xuất thì chọn mã loại hình B11 trong những trường hợp cụ thể nào?
+    van_ban_ky_vong: [1357/QĐ-TCHQ]
+
+  - id: HK-045
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    khong_dau: true
+    cau_hoi: hang mau khong thanh toan va qua bieu tang nhap khau khai ma loai hinh h11 can luu y gi
+    van_ban_ky_vong: [1357/QĐ-TCHQ]
+
+  - id: HK-046
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    khong_dau: true
+    cau_hoi: hang nuoc ngoai gui kho ngoai quan khai ma loai hinh c11 va thoi han luu kho toi da
+    van_ban_bat_buoc_du: [1357/QĐ-TCHQ, 54/2014/QH13]
+
+  - id: HK-047
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Khi chuyển tiêu thụ nội địa từ nguồn hàng tạm nhập tái xuất thì mở tờ khai mới theo mã loại hình A21 còn chuyển tiêu thụ nội địa từ nguồn gia công, SXXK thì dùng mã A42 như thế nào?
+    van_ban_bat_buoc_du: [1357/QĐ-TCHQ, 38/2015/TT-BTC]
+
+  - id: HK-048
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Doanh nghiệp có vốn đầu tư nước ngoài (FDI) nhập khẩu hàng hóa thực hiện quyền nhập khẩu để bán trực tiếp không qua sản xuất thì bắt buộc khai mã loại hình A41 theo hướng dẫn nào?
+    van_ban_ky_vong: [1357/QĐ-TCHQ, 342/2026/NĐ-CP]
+
+  - id: HK-049
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Hàng đã nhập khẩu phải xuất trả lại chủ hàng nước ngoài hoặc xuất ra nước ngoài gửi kho ngoại quan thì khai mã loại hình B13 gắn với hồ sơ hoàn thuế ra sao?
+    van_ban_bat_buoc_du: [1357/QĐ-TCHQ, 134/2016/NĐ-CP]
+
+  - id: HK-050
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Doanh nghiệp chế xuất (DNCX) nhập nguyên liệu vật tư từ nước ngoài để sản xuất hàng xuất khẩu khai mã loại hình E11 khác gì với nhập nguyên liệu từ nội địa theo mã E15?
+    van_ban_ky_vong: [1357/QĐ-TCHQ]
+
+  - id: HK-051
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Nhập khẩu xăng, nhiên liệu điêzen và nhiên liệu sinh học phải chứng nhận hợp quy theo quy chuẩn QCVN 1:2023/BKHCN (QCVN 01:2022/BKHCN và Sửa đổi 01:2026) tại văn bản nào?
+    van_ban_ky_vong: ['QCVN 1:2023/BKHCN', 36/2026/TT-BKHCN]
+
+  - id: HK-052
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Chén bát, bình lọ bằng thủy tinh, gốm, sứ và tráng men tiếp xúc trực tiếp với thực phẩm khi nhập khẩu kiểm tra an toàn vệ sinh theo QCVN 12-4:2015/BYT và danh mục mã HS nào?
+    van_ban_bat_buoc_du: ['QCVN 12-4:2015/BYT', 27/2026/TT-BYT]
+
+  - id: HK-053
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Hộp nhựa, gioăng cao su và lon kim loại bao gói tiếp xúc trực tiếp với thực phẩm áp dụng các quy chuẩn QCVN 12-1:2011/BYT, QCVN 12-2:2011/BYT, QCVN 12-3:2011/BYT theo thông tư nào của Bộ Y tế?
+    van_ban_ky_vong: [34/2011/TT-BYT, 27/2026/TT-BYT]
+
+  - id: HK-054
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Quần áo, vải dệt may nhập khẩu tiêu thụ nội địa phải công bố hợp quy giới hạn hàm lượng formaldehyt và amin thơm chuyển hóa từ thuốc nhuộm azo theo QCVN 01:2017/BCT tại văn bản nào?
+    van_ban_ky_vong: [21/2017/TT-BCT, 33/2026/TT-BCT]
+
+  - id: HK-055
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Sản phẩm khăn giấy và giấy vệ sinh nhập khẩu thực hiện hợp quy theo QCVN 09:2015/BCT hiện được hợp nhất tại văn bản nào của Bộ Công Thương?
+    van_ban_ky_vong: [136/2026/VBHN-TT-BCT, 33/2026/TT-BCT]
+
+  - id: HK-056
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Vật thể thuộc diện kiểm dịch thực vật nhập khẩu phải đáp ứng yêu cầu kỹ thuật tại QCVN 01-192:2020/BNNPTNT theo thông tư và văn bản hợp nhất nào?
+    van_ban_ky_vong: [15/2020/TT-BNNPTNT, 111/2026/VBHN-TT-BNNMT]
+
+  - id: HK-057
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Thuốc bảo vệ thực vật nhập khẩu nhóm 38.08 thuộc diện rủi ro cao phải chứng nhận hợp quy theo QCVN 01-188:2018/BNNPTNT và kiểm tra trước thông quan theo thông tư nào năm 2026?
+    van_ban_ky_vong: [27/2026/TT-BNNMT]
+
+  - id: HK-058
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Vật liệu xây dựng nhập khẩu như xi măng, kính xây dựng, gạch ốp lát thực hiện chứng nhận hợp quy theo QCVN của Bộ Xây dựng tại các văn bản nào đang có hiệu lực?
+    van_ban_ky_vong: [138/2026/VBHN-TT-BXD, 41/2026/TT-BXD]
+
+  - id: HK-059
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Quy chuẩn kỹ thuật quốc gia mới QCVN 33:2026/BCT đối với bún, phở tươi và QCVN 34:2026/BCT đối với bánh snack được ban hành tại các thông tư nào và khi nào bắt đầu có hiệu lực?
+    van_ban_bat_buoc_du: [72/2026/TT-BCT, 73/2026/TT-BCT]
+
+  - id: HK-060
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Dây dẫn tín hiệu nổ thuộc nhóm vật liệu nổ công nghiệp quản lý an toàn theo quy chuẩn QCVN 12-15:2023/BCT tại thông tư nào của Bộ Công Thương?
+    van_ban_ky_vong: [27/2023/TT-BCT]
+
+  - id: HK-061
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    khong_dau: true
+    cau_hoi: co form e nop cham bao lau sau ngay dang ky to khai nhap khau
+    van_ban_bat_buoc_du: [33/2023/TT-BTC, 12/2019/TT-BCT]
+
+  - id: HK-062
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Khi nhập khẩu hàng hóa từ EU trị giá trên 6.000 EUR hưởng thuế ưu đãi EVFTA thì dùng chứng từ tự chứng nhận xuất xứ mã số REX hay C/O mẫu EUR.1?
+    van_ban_bat_buoc_du: [11/2020/TT-BCT, 116/2022/NĐ-CP]
+
+  - id: HK-063
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    khong_dau: true
+    cau_hoi: truyen co dien tu e-form d qua mot cua asean va bieu thue atiga ap dung van ban nao
+    van_ban_bat_buoc_du: [10/2022/TT-BCT, 126/2022/NĐ-CP]
+
+  - id: HK-064
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: C/O Form AK hưởng thuế ưu đãi đặc biệt ASEAN - Hàn Quốc (AKFTA) áp dụng quy tắc xuất xứ mới năm 2025 và biểu thuế nhập khẩu theo các văn bản nào?
+    van_ban_bat_buoc_du: [49/2025/TT-BCT, 119/2022/NĐ-CP]
+
+  - id: HK-065
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Chứng từ xuất xứ Form RCEP và cách xác định mức thuế suất khác biệt giữa các nước thành viên RCEP thực hiện theo thông tư và nghị định biểu thuế nào?
+    van_ban_bat_buoc_du: [05/2022/TT-BCT, 129/2022/NĐ-CP]
+
+  - id: HK-066
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    khong_dau: true
+    cau_hoi: ho so dang ky so luu hanh trang thiet bi y te loai c d bat buoc co iso 13485 cfs va csdt theo nghi dinh nao
+    van_ban_bat_buoc_du: [98/2021/NĐ-CP, 07/2023/NĐ-CP]
+
+  - id: HK-067
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Hồ sơ xin cấp phép nhập khẩu thuốc hóa dược chưa có giấy đăng ký lưu hành tại Việt Nam bắt buộc phải nộp Giấy chứng nhận sản phẩm dược phẩm (CPP) và tiêu chuẩn GMP theo quy định nào?
+    van_ban_ky_vong: [163/2025/NĐ-CP]
+
+  - id: HK-068
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Giấy chứng nhận lưu hành tự do (CFS) đối với hàng hóa xuất khẩu và hàng hóa nhập khẩu từ tháng 9/2026 được phân cấp thẩm quyền cấp và quy định thời hạn hiệu lực 05 năm tại nghị định nào?
+    van_ban_ky_vong: [292/2026/NĐ-CP]
+
+  - id: HK-069
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    khong_dau: true
+    cau_hoi: giay chung nhan kiem dich thuc vat phytosanitary certificate nhap khau nop ban chinh khi nao
+    van_ban_ky_vong: [33/2014/TT-BNNPTNT, 34/2018/TT-BNNPTNT]
+
+  - id: HK-070
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Nhập khẩu kim cương thô bắt buộc xuất trình Giấy chứng nhận Quy trình Kimberley còn hiệu lực và thời hạn cơ quan nhà nước giải quyết xác nhận là bao nhiêu ngày làm việc?
+    van_ban_bat_buoc_du: [48/2026/TT-BCT, 292/2026/NĐ-CP]
+
+  - id: HK-071
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    khong_dau: true
+    cau_hoi: cap so tiep nhan phieu cong bo san pham my pham nhap khau trong bao nhieu ngay lam viec
+    van_ban_bat_buoc_du: [06/2011/TT-BYT, 34/2025/TT-BYT]
+
+  - id: HK-072
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Thời hạn giải quyết cấp Giấy phép nhập khẩu thiết bị ngành in là 05 ngày làm việc được quy định tại nghị định và thông tư nào?
+    van_ban_bat_buoc_du: [60/2014/NĐ-CP, 25/2018/NĐ-CP]
+
+  - id: HK-073
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    khong_dau: true
+    cau_hoi: giay phep nhap khau san pham an toan thong tin mang giai quyet trong 5 ngay lam viec theo van ban nao
+    van_ban_bat_buoc_du: [108/2016/NĐ-CP, 13/2018/TT-BTTTT]
+
+  - id: HK-074
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Thủ tục đăng ký phê duyệt mẫu phương tiện đo nhóm 2 nhập khẩu có thời hạn thẩm định 07 ngày làm việc và bảng mã HS áp dụng theo các văn bản nào của Bộ KH&CN?
+    van_ban_ky_vong: [23/2026/VBHN-TT-BKHCN, 45/2026/TT-BKHCN, 2284/QĐ-BKHCN]
+
+  - id: HK-075
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Thời hạn tối đa 08 ngày làm việc để Cơ quan thẩm quyền quản lý CITES Việt Nam thẩm định và cấp Giấy phép CITES nhập khẩu mẫu vật hoang dã được quy định ở nghị định nào?
+    van_ban_ky_vong: [06/2019/NĐ-CP]
+
+  - id: HK-076
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    khong_dau: true
+    cau_hoi: thoi han hai quan xem xet don de nghi kiem tra giam sat so huu tri tue 20 ngay lam viec va tam dung 10 ngay lam viec
+    van_ban_bat_buoc_du: [06/2026/TT-BTC, 07/2022/QH15]
+
+  - id: HK-077
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Cơ sở nhập khẩu thuốc phải gửi thông báo thông tin lô thuốc nhập khẩu tới UBND cấp tỉnh tối thiểu 05 ngày làm việc trước khi làm thủ tục thông quan theo điều khoản nào?
+    van_ban_ky_vong: [163/2025/NĐ-CP]
+
+  - id: HK-078
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    khong_dau: true
+    cau_hoi: khai bo sung to khai hai quan trong thoi han 60 ngay sau thong quan khong bi xu phat theo quy dinh nao
+    van_ban_bat_buoc_du: [54/2014/QH13, 38/2015/TT-BTC]
+
+  - id: HK-079
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    cau_hoi: Thời hạn cơ quan kiểm tra chất lượng phản hồi hồ sơ đăng ký 01 ngày làm việc và cấp thông báo kết quả kiểm tra nhà nước đối với hàng rủi ro cao (05 hoặc 07 ngày làm việc) nằm ở văn bản nào?
+    van_ban_ky_vong: [37/2026/NĐ-CP]
+
+  - id: HK-080
+    nhom: thuc_the_loai_hinh_qcvn_mau
+    khong_dau: true
+    cau_hoi: dang ky danh muc tru lui may moc thao roi nhap nhieu chuyen xac nhan trong 3 ngay lam viec theo bieu mau nao
+    van_ban_bat_buoc_du: [85/2026/TT-BTC, 121/2025/TT-BTC]
+
+  # ==================== NHÓM 3: LỊCH SỬ KTSTQ 5 NĂM & HIỆU LỰC TẠI NGÀY (40 câu: HK-081..HK-120) ====================
+  - id: HK-081
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2024-06-15'
+    cau_hoi: Đoàn kiểm tra sau thông quan phúc tra tờ khai nhập khẩu đăng ký ngày 15/06/2024 về quy trình lấy mẫu phân tích phân loại hàng hóa thì áp dụng thông tư nào có hiệu lực tại thời điểm đó?
+    van_ban_ky_vong: [14/2015/TT-BTC, 17/2021/TT-BTC]
+    van_ban_khong_duoc_top1: [85/2026/TT-BTC]
+
+  - id: HK-082
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2023-05-10'
+    cau_hoi: Khi kiểm tra sau thông quan đối với tờ khai mở ngày 10/05/2023 phát hiện hành vi khai sai mã số hàng hóa dẫn đến thiếu số tiền thuế phải nộp thì áp dụng nghị định xử phạt vi phạm hành chính hải quan nào tại thời điểm vi phạm?
+    van_ban_ky_vong: [128/2020/NĐ-CP, 102/2021/NĐ-CP]
+    van_ban_khong_duoc_top1: [169/2026/NĐ-CP]
+
+  - id: HK-083
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2021-08-20'
+    cau_hoi: Phúc tra hồ sơ hải quan lô hóa chất công nghiệp nhập khẩu ngày 20/08/2021 (trước khi Nghị định 82/2022/NĐ-CP ban hành), nghĩa vụ khai báo hóa chất nhập khẩu được đối chiếu theo nghị định nào?
+    van_ban_ky_vong: [113/2017/NĐ-CP]
+    van_ban_khong_duoc_top1: [26/2026/NĐ-CP, 82/2022/NĐ-CP]
+    kiem_dieu:
+      so_hieu: 113/2017/NĐ-CP
+      dieu: 9
+      trang_thai_tai_ngay: NGUYEN_BAN
+      tac_dong_sau_ngay: [82/2022/NĐ-CP]
+
+  - id: HK-084
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2023-08-15'
+    cau_hoi: Đoàn KTSTQ kiểm tra các lô hóa chất nhập khẩu giai đoạn tháng 8/2023 áp dụng quy định miễn trừ và khai báo hóa chất tại Điều 9 Nghị định 113/2017/NĐ-CP đã được sửa đổi bởi nghị định nào?
+    van_ban_ky_vong: [113/2017/NĐ-CP, 82/2022/NĐ-CP]
+    van_ban_khong_duoc_top1: [26/2026/NĐ-CP]
+    kiem_dieu:
+      so_hieu: 113/2017/NĐ-CP
+      dieu: 9
+      trang_thai_tai_ngay: DA_SUA_DOI
+      tac_dong_tai_ngay: [82/2022/NĐ-CP]
+
+  - id: HK-085
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2024-03-10'
+    cau_hoi: Hậu kiểm lô hàng tiêu dùng nhập khẩu thông quan ngày 10/03/2024 về nội dung bắt buộc trên nhãn gốc và nhãn phụ tiếng Việt thì căn cứ theo nghị định ghi nhãn hàng hóa nào đang có hiệu lực lúc đó?
+    van_ban_ky_vong: [43/2017/NĐ-CP, 111/2021/NĐ-CP]
+    van_ban_khong_duoc_top1: [37/2026/NĐ-CP]
+
+  - id: HK-086
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2025-04-10'
+    cau_hoi: Kiểm tra sau thông quan lô hàng nhập khẩu đăng ký tờ khai ngày 10/04/2025 tại chi cục hải quan ngoài cửa khẩu có vi phạm Danh mục hàng hóa phải làm thủ tục tại cửa khẩu nhập hay không thì tra theo quyết định nào của Thủ tướng?
+    van_ban_ky_vong: [23/2019/QĐ-TTg]
+    van_ban_khong_duoc_top1: [31/2026/QĐ-TTg]
+
+  - id: HK-087
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2024-11-20'
+    cau_hoi: Kiểm tra hồ sơ chứng từ điện tử nộp qua Cơ chế một cửa quốc gia của các tờ khai tháng 11/2024 được đối chiếu theo nghị định nào?
+    van_ban_ky_vong: [85/2019/NĐ-CP]
+    van_ban_khong_duoc_top1: [336/2026/NĐ-CP]
+
+  - id: HK-088
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2025-05-20'
+    cau_hoi: Đoàn kiểm tra sau thông quan rà soát điều kiện Mã số kinh doanh tạm nhập tái xuất và thời hạn lưu giữ tại Việt Nam của tờ khai mở ngày 20/05/2025 theo nghị định hướng dẫn Luật Quản lý ngoại thương nào?
+    van_ban_ky_vong: [69/2018/NĐ-CP]
+    van_ban_khong_duoc_top1: [292/2026/NĐ-CP]
+
+  - id: HK-089
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2024-08-10'
+    cau_hoi: Rà soát hoạt động thực hiện quyền nhập khẩu và phân phối bán buôn của doanh nghiệp FDI tại thời điểm ngày 10/08/2024 thì áp dụng nghị định nào về hoạt động mua bán hàng hóa của nhà đầu tư nước ngoài?
+    van_ban_ky_vong: [09/2018/NĐ-CP]
+    van_ban_khong_duoc_top1: [342/2026/NĐ-CP]
+
+  - id: HK-090
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2024-10-05'
+    cau_hoi: Phúc tra hồ sơ miễn trừ áp dụng thuế chống bán phá giá cho tờ khai nhập khẩu thép đăng ký ngày 05/10/2024 thì căn cứ nghị định phòng vệ thương mại nào đang có hiệu lực?
+    van_ban_ky_vong: [10/2018/NĐ-CP]
+    van_ban_khong_duoc_top1: [86/2025/NĐ-CP]
+
+  - id: HK-091
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2024-05-15'
+    cau_hoi: Kiểm tra sau thông quan các lô nguyên liệu làm thuốc nhập khẩu tháng 5/2024 về giấy phép nhập khẩu và hạn dùng còn lại của thuốc áp dụng nghị định quy định chi tiết Luật Dược nào tại thời điểm đó?
+    van_ban_ky_vong: [54/2017/NĐ-CP]
+    van_ban_khong_duoc_top1: [163/2025/NĐ-CP]
+
+  - id: HK-092
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2025-03-15'
+    cau_hoi: Hậu kiểm lô thiết bị bảo mật tường lửa có chức năng mật mã dân sự nhập khẩu ngày 15/03/2025 thì đối chiếu danh mục và giấy phép theo nghị định mật mã dân sự nào đang có hiệu lực năm đầu 2025?
+    van_ban_ky_vong: [32/2023/NĐ-CP]
+    van_ban_khong_duoc_top1: [211/2025/NĐ-CP]
+
+  - id: HK-093
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2022-05-10'
+    cau_hoi: Đoàn KTSTQ kiểm tra tính hợp lệ và thời điểm nộp bổ sung C/O ưu đãi đặc biệt của tờ khai nhập khẩu đăng ký ngày 10/05/2022 thì áp dụng thông tư kiểm tra xuất xứ hàng hóa nào của Bộ Tài chính?
+    van_ban_ky_vong: [38/2018/TT-BTC, 62/2019/TT-BTC]
+    van_ban_khong_duoc_top1: [33/2023/TT-BTC, 124/2026/TT-BTC]
+
+  - id: HK-094
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2024-09-12'
+    cau_hoi: Kiểm tra giấy phép nhập khẩu tiền chất công nghiệp đối với lô hàng mở tờ khai ngày 12/09/2024 thì đối chiếu Danh mục chất ma túy và tiền chất tại nghị định nào đang có hiệu lực?
+    van_ban_ky_vong: [57/2022/NĐ-CP, 90/2024/NĐ-CP]
+    van_ban_khong_duoc_top1: [28/2026/NĐ-CP]
+
+  - id: HK-095
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2025-11-10'
+    cau_hoi: Kiểm tra sau thông quan hồ sơ đăng ký kiểm tra nhà nước về chất lượng sản phẩm hàng hóa nhóm 2 nhập khẩu ngày 10/11/2025 được căn cứ theo các nghị định nào trước khi Nghị định 37/2026/NĐ-CP ban hành?
+    van_ban_ky_vong: [132/2008/NĐ-CP, 74/2018/NĐ-CP]
+    van_ban_khong_duoc_top1: [37/2026/NĐ-CP]
+
+  - id: HK-096
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2025-06-01'
+    cau_hoi: Rà soát hồ sơ kiểm tra chất lượng an toàn kỹ thuật xe ô tô và phụ tùng nhập khẩu mở tờ khai ngày 01/06/2025 thì áp dụng thông tư danh mục hàng hóa nhóm 2 nào của Bộ Giao thông vận tải?
+    van_ban_ky_vong: [12/2022/TT-BGTVT, 62/2024/TT-BGTVT]
+    van_ban_khong_duoc_top1: [49/2026/TT-BXD]
+
+  - id: HK-097
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2026-05-15'
+    cau_hoi: Tại thời điểm ngày 15/05/2026, kiểm tra nhà nước về an toàn thực phẩm hàng nhập khẩu áp dụng Nghị định 46/2026/NĐ-CP hay tiếp tục thực hiện theo Nghị định 15/2018/NĐ-CP?
+    van_ban_ky_vong: [15/2018/NĐ-CP, 09/2026/NQ-CP, 15/2026/NQ-CP]
+    van_ban_khong_duoc_top1: [46/2026/NĐ-CP]
+
+  - id: HK-098
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2026-08-20'
+    cau_hoi: Lô thực phẩm bảo vệ sức khỏe nhập khẩu mở tờ khai ngày 20/08/2026 có bị điều chỉnh bởi Nghị định 46/2026/NĐ-CP đang tạm ngưng hiệu lực không hay vẫn theo Nghị định 15/2018/NĐ-CP?
+    van_ban_ky_vong: [15/2018/NĐ-CP, 09/2026/NQ-CP, 15/2026/NQ-CP]
+    van_ban_khong_duoc_top1: [46/2026/NĐ-CP]
+
+  - id: HK-099
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2026-06-15'
+    cau_hoi: Tại ngày 15/06/2026, doanh nghiệp nhập khẩu thực phẩm thuộc Bộ Công Thương có phải bắt buộc thực hiện truy xuất nguồn gốc theo Thông tư 11/2026/TT-BCT đang tạm ngưng hiệu lực không?
+    van_ban_ky_vong: [15/2018/NĐ-CP, 28/2026/TT-BCT]
+    van_ban_khong_duoc_top1: [11/2026/TT-BCT, 46/2026/NĐ-CP]
+
+  - id: HK-100
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2026-03-20'
+    cau_hoi: Xử phạt vi phạm hành chính về tiêu chuẩn, đo lường và chất lượng sản phẩm hàng hóa nhập khẩu phát hiện ngày 20/03/2026 áp dụng Nghị định 51/2019/NĐ-CP hay Nghị định 415/2026/NĐ-CP?
+    van_ban_ky_vong: [51/2019/NĐ-CP]
+    van_ban_khong_duoc_top1: [415/2026/NĐ-CP]
+
+  - id: HK-101
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2026-11-20'
+    cau_hoi: Vụ việc vi phạm chất lượng hàng hóa nhóm 2 nhập khẩu lập biên bản ngày 20/11/2026 (trước ngày 05/01/2027) thì căn cứ xử phạt theo Nghị định 51/2019/NĐ-CP hay Nghị định 415/2026/NĐ-CP?
+    van_ban_ky_vong: [51/2019/NĐ-CP]
+    van_ban_khong_duoc_top1: [415/2026/NĐ-CP]
+
+  - id: HK-102
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2026-10-20'
+    cau_hoi: Lô máy chủ công nghệ thông tin đã qua sử dụng mở tờ khai ngày 20/10/2026 vẫn áp dụng danh mục cấm nhập khẩu chuyển tiếp tại Thông tư 11/2018/TT-BTTTT hay đã áp dụng Thông tư 63/2026/TT-BKHCN?
+    van_ban_ky_vong: [11/2018/TT-BTTTT, 292/2026/NĐ-CP]
+    van_ban_khong_duoc_top1: [63/2026/TT-BKHCN]
+
+  - id: HK-103
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2026-11-05'
+    cau_hoi: Tại ngày 05/11/2026, thủ tục hải quan mua gom hàng cư dân biên giới tại Điều 4 Thông tư 80/2019/TT-BTC đã chịu sự sửa đổi của Thông tư 154/2026/TT-BTC (hiệu lực 01/01/2027) hay chưa?
+    van_ban_ky_vong: [80/2019/TT-BTC]
+    van_ban_khong_duoc_top1: [154/2026/TT-BTC]
+    kiem_dieu:
+      so_hieu: 80/2019/TT-BTC
+      dieu: 4
+      trang_thai_tai_ngay: NGUYEN_BAN
+      tac_dong_sau_ngay: [154/2026/TT-BTC]
+
+  - id: HK-104
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2026-04-10'
+    cau_hoi: Tại ngày 10/04/2026, địa điểm làm thủ tục hải quan tại Điều 4 Luật Hải quan 54/2014/QH13 đã áp dụng nội dung sửa đổi của Luật 11/2026/QH16 (hiệu lực 01/03/2027) hay vẫn giữ nguyên bản hiện hành?
+    van_ban_ky_vong: [54/2014/QH13]
+    van_ban_khong_duoc_top1: [11/2026/QH16]
+    kiem_dieu:
+      so_hieu: 54/2014/QH13
+      dieu: 4
+      trang_thai_tai_ngay: NGUYEN_BAN
+      tac_dong_sau_ngay: [11/2026/QH16]
+
+  - id: HK-105
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2024-06-01'
+    cau_hoi: Đoàn KTSTQ kiểm tra việc hủy tờ khai hải quan thực hiện ngày 01/06/2024 theo Điều 22 Thông tư 38/2015/TT-BTC thì lúc đó điều khoản này mới chỉ sửa bởi Thông tư 39/2018/TT-BTC hay đã áp dụng Thông tư 121/2025/TT-BTC?
+    van_ban_ky_vong: [38/2015/TT-BTC, 39/2018/TT-BTC]
+    van_ban_khong_duoc_top1: [121/2025/TT-BTC]
+    kiem_dieu:
+      so_hieu: 38/2015/TT-BTC
+      dieu: 22
+      trang_thai_tai_ngay: DA_SUA_DOI
+      tac_dong_tai_ngay: [39/2018/TT-BTC]
+      tac_dong_sau_ngay: [121/2025/TT-BTC]
+
+  - id: HK-106
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2026-03-15'
+    cau_hoi: Tờ khai hải quan xin hủy ngày 15/03/2026 theo Điều 22 Thông tư 38/2015/TT-BTC phải tuân thủ đồng thời các nội dung sửa đổi của cả Thông tư 39/2018/TT-BTC và Thông tư 121/2025/TT-BTC như thế nào?
+    van_ban_ky_vong: [38/2015/TT-BTC, 121/2025/TT-BTC]
+    kiem_dieu:
+      so_hieu: 38/2015/TT-BTC
+      dieu: 22
+      trang_thai_tai_ngay: DA_SUA_DOI
+      tac_dong_tai_ngay: [39/2018/TT-BTC, 121/2025/TT-BTC]
+
+  - id: HK-107
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2023-09-01'
+    cau_hoi: Hồ sơ đề nghị xác định trước mã số nộp ngày 01/09/2023 theo Điều 7 Thông tư 38/2015/TT-BTC áp dụng bản sửa đổi của Thông tư 39/2018/TT-BTC và về sau mới bị sửa tiếp bởi văn bản nào?
+    van_ban_ky_vong: [38/2015/TT-BTC, 39/2018/TT-BTC]
+    van_ban_khong_duoc_top1: [121/2025/TT-BTC]
+    kiem_dieu:
+      so_hieu: 38/2015/TT-BTC
+      dieu: 7
+      trang_thai_tai_ngay: DA_SUA_DOI
+      tac_dong_tai_ngay: [39/2018/TT-BTC]
+      tac_dong_sau_ngay: [121/2025/TT-BTC]
+
+  - id: HK-108
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2024-06-01'
+    cau_hoi: Khi kiểm tra sau thông quan khoản miễn thuế tại Điều 104 Thông tư 38/2015/TT-BTC đối với tờ khai ngày 01/06/2024, điều khoản này còn hiệu lực nguyên bản không và sau đó bị bãi bỏ bởi thông tư nào năm 2026?
+    van_ban_ky_vong: [38/2015/TT-BTC]
+    van_ban_khong_duoc_top1: [86/2026/TT-BTC]
+    kiem_dieu:
+      so_hieu: 38/2015/TT-BTC
+      dieu: 104
+      trang_thai_tai_ngay: NGUYEN_BAN
+      tac_dong_sau_ngay: [86/2026/TT-BTC]
+
+  - id: HK-109
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2024-04-01'
+    cau_hoi: Đoàn KTSTQ kiểm tra việc xác định địa điểm làm thủ tục hải quan ngày 01/04/2024 theo Điều 4 Nghị định 08/2015/NĐ-CP (giai đoạn Nghị định 59/2018/NĐ-CP còn hiệu lực và trước khi Nghị định 167/2025/NĐ-CP sửa đổi)?
+    van_ban_ky_vong: [08/2015/NĐ-CP, 59/2018/NĐ-CP]
+    van_ban_khong_duoc_top1: [167/2025/NĐ-CP]
+    kiem_dieu:
+      so_hieu: 08/2015/NĐ-CP
+      dieu: 4
+      trang_thai_tai_ngay: NGUYEN_BAN
+      tac_dong_sau_ngay: [167/2025/NĐ-CP]
+
+  - id: HK-110
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2025-10-01'
+    cau_hoi: Tờ khai đăng ký ngày 01/10/2025 thực hiện quy định địa điểm làm thủ tục hải quan tại Điều 4 Nghị định 08/2015/NĐ-CP đã được sửa đổi bởi Nghị định 167/2025/NĐ-CP như thế nào?
+    van_ban_ky_vong: [08/2015/NĐ-CP, 167/2025/NĐ-CP]
+    van_ban_khong_duoc_top1: [59/2018/NĐ-CP]
+    kiem_dieu:
+      so_hieu: 08/2015/NĐ-CP
+      dieu: 4
+      trang_thai_tai_ngay: DA_SUA_DOI
+      tac_dong_tai_ngay: [167/2025/NĐ-CP]
+
+  - id: HK-111
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2020-10-01'
+    cau_hoi: Kiểm tra sau thông quan các tờ khai nhập nguyên liệu sản xuất xuất khẩu mở ngày 01/10/2020 (trước ngày 25/04/2021) thì Điều 12 Nghị định 134/2016/NĐ-CP áp dụng bản gốc chưa sửa bởi Nghị định 18/2021/NĐ-CP ra sao?
+    van_ban_ky_vong: [134/2016/NĐ-CP]
+    van_ban_khong_duoc_top1: [18/2021/NĐ-CP, 182/2025/NĐ-CP]
+    kiem_dieu:
+      so_hieu: 134/2016/NĐ-CP
+      dieu: 12
+      trang_thai_tai_ngay: NGUYEN_BAN
+      tac_dong_sau_ngay: [18/2021/NĐ-CP]
+
+  - id: HK-112
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2023-05-01'
+    cau_hoi: Phúc tra hợp đồng gia công xuất khẩu thực hiện tháng 5/2023 theo Điều 10 Nghị định 134/2016/NĐ-CP thì điều kiện miễn thuế khi thuê gia công lại áp dụng theo bản sửa đổi của Nghị định 18/2021/NĐ-CP thế nào?
+    van_ban_ky_vong: [134/2016/NĐ-CP, 18/2021/NĐ-CP]
+    kiem_dieu:
+      so_hieu: 134/2016/NĐ-CP
+      dieu: 10
+      trang_thai_tai_ngay: DA_SUA_DOI
+      tac_dong_tai_ngay: [18/2021/NĐ-CP]
+
+  - id: HK-113
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2025-05-01'
+    cau_hoi: Kiểm tra chứng từ xuất xứ C/O của lô hàng nhập khẩu ngày 01/05/2025 theo Điều 15 Thông tư 33/2023/TT-BTC thì lúc đó khoản bổ sung về quản lý rủi ro của Thông tư 124/2026/TT-BTC đã có hiệu lực chưa?
+    van_ban_ky_vong: [33/2023/TT-BTC]
+    van_ban_khong_duoc_top1: [124/2026/TT-BTC]
+    kiem_dieu:
+      so_hieu: 33/2023/TT-BTC
+      dieu: 15
+      trang_thai_tai_ngay: NGUYEN_BAN
+      tac_dong_sau_ngay: [124/2026/TT-BTC]
+
+  - id: HK-114
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2026-09-10'
+    cau_hoi: Đối với tờ khai nhập khẩu đăng ký ngày 10/09/2026, việc kiểm tra chứng từ chứng nhận xuất xứ tại Điều 15 Thông tư 33/2023/TT-BTC đã được bổ sung cơ chế quản lý rủi ro bởi Thông tư 124/2026/TT-BTC như thế nào?
+    van_ban_ky_vong: [33/2023/TT-BTC, 124/2026/TT-BTC]
+    kiem_dieu:
+      so_hieu: 33/2023/TT-BTC
+      dieu: 15
+      trang_thai_tai_ngay: DA_BO_SUNG
+      tac_dong_tai_ngay: [124/2026/TT-BTC]
+
+  - id: HK-115
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2023-06-01'
+    cau_hoi: Rà soát tiêu chí đánh giá tuân thủ pháp luật người khai hải quan tại Điều 6 Thông tư 81/2019/TT-BTC vào ngày 01/06/2023 (trước khi Thông tư 06/2024/TT-BTC có hiệu lực)?
+    van_ban_ky_vong: [81/2019/TT-BTC]
+    van_ban_khong_duoc_top1: [06/2024/TT-BTC]
+    kiem_dieu:
+      so_hieu: 81/2019/TT-BTC
+      dieu: 6
+      trang_thai_tai_ngay: NGUYEN_BAN
+      tac_dong_sau_ngay: [06/2024/TT-BTC]
+
+  - id: HK-116
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2024-09-01'
+    cau_hoi: Đánh giá phân loại mức độ tuân thủ và rủi ro phân luồng tờ khai ngày 01/09/2024 theo Điều 6 Thông tư 81/2019/TT-BTC đã được bổ sung bởi Thông tư 06/2024/TT-BTC ra sao?
+    van_ban_ky_vong: [81/2019/TT-BTC, 06/2024/TT-BTC]
+    kiem_dieu:
+      so_hieu: 81/2019/TT-BTC
+      dieu: 6
+      trang_thai_tai_ngay: DA_BO_SUNG
+      tac_dong_tai_ngay: [06/2024/TT-BTC]
+
+  - id: HK-117
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2023-10-01'
+    cau_hoi: Phúc tra hoạt động mua bán hàng hóa qua cửa khẩu phụ, lối mở biên giới ngày 01/10/2023 theo Điều 16 Nghị định 14/2018/NĐ-CP (trước thời điểm Nghị định 122/2024/NĐ-CP sửa đổi từ 01/12/2024)?
+    van_ban_ky_vong: [14/2018/NĐ-CP]
+    van_ban_khong_duoc_top1: [122/2024/NĐ-CP]
+    kiem_dieu:
+      so_hieu: 14/2018/NĐ-CP
+      dieu: 16
+      trang_thai_tai_ngay: NGUYEN_BAN
+      tac_dong_sau_ngay: [122/2024/NĐ-CP]
+
+  - id: HK-118
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2023-05-01'
+    cau_hoi: Xử lý hành vi xâm phạm quyền sở hữu công nghiệp hàng quá cảnh phát hiện ngày 01/05/2023 theo Điều 3 Nghị định 99/2013/NĐ-CP lúc đó áp dụng bản sửa đổi của Nghị định 126/2021/NĐ-CP và sau đó mới sửa tiếp bởi các nghị định nào?
+    van_ban_ky_vong: [99/2013/NĐ-CP, 126/2021/NĐ-CP]
+    van_ban_khong_duoc_top1: [186/2026/NĐ-CP]
+    kiem_dieu:
+      so_hieu: 99/2013/NĐ-CP
+      dieu: 3
+      trang_thai_tai_ngay: DA_SUA_DOI
+      tac_dong_tai_ngay: [126/2021/NĐ-CP]
+      tac_dong_sau_ngay: [46/2024/NĐ-CP, 186/2026/NĐ-CP]
+
+  - id: HK-119
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2024-11-01'
+    cau_hoi: Kiểm tra hồ sơ đề nghị giám sát hải quan về sở hữu trí tuệ nộp ngày 01/11/2024 theo Điều 3 Thông tư 13/2015/TT-BTC (trước khi Thông tư 06/2026/TT-BTC sửa đổi từ 01/03/2026)?
+    van_ban_ky_vong: [13/2015/TT-BTC]
+    van_ban_khong_duoc_top1: [06/2026/TT-BTC]
+    kiem_dieu:
+      so_hieu: 13/2015/TT-BTC
+      dieu: 3
+      trang_thai_tai_ngay: NGUYEN_BAN
+      tac_dong_sau_ngay: [06/2026/TT-BTC]
+
+  - id: HK-120
+    nhom: lich_su_ktstq_tai_ngay
+    tai_ngay: '2025-01-15'
+    cau_hoi: Phúc tra mức thuế suất xuất nhập khẩu tại Điều 3 Nghị định 26/2023/NĐ-CP cho tờ khai đăng ký ngày 15/01/2025 (đã áp dụng Nghị định 144/2024/NĐ-CP nhưng chưa đến ngày Nghị định 73/2025/NĐ-CP có hiệu lực)?
+    van_ban_ky_vong: [26/2023/NĐ-CP, 144/2024/NĐ-CP]
+    van_ban_khong_duoc_top1: [73/2025/NĐ-CP]
+    kiem_dieu:
+      so_hieu: 26/2023/NĐ-CP
+      dieu: 3
+      trang_thai_tai_ngay: DA_SUA_DOI
+      tac_dong_tai_ngay: [144/2024/NĐ-CP]
+      tac_dong_sau_ngay: [73/2025/NĐ-CP]
+
+  # ==================== NHÓM 4: GIAO THOA ĐA BỘ NGÀNH & ĐA SẮC THÁI PHÁP LÝ (40 câu: HK-121..HK-160) ====================
+  - id: HK-121
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Nhập khẩu thịt bò đông lạnh làm thực phẩm vừa phải kiểm dịch động vật trên cạn vừa phải kiểm tra nhà nước về an toàn thực phẩm thì phối hợp thủ tục một cửa theo các văn bản nào?
+    van_ban_bat_buoc_du: [01/2026/TT-BNNMT, 15/2018/NĐ-CP]
+
+  - id: HK-122
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Hạt óc chó, táo tươi nhập khẩu dùng làm thực phẩm tiêu dùng trực tiếp chịu đồng thời kiểm dịch thực vật nhập khẩu và kiểm tra an toàn thực phẩm theo các văn bản trụ cột nào?
+    van_ban_bat_buoc_du: [33/2014/TT-BNNPTNT, 15/2018/NĐ-CP]
+
+  - id: HK-123
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Lô sản phẩm thủy sản và sản phẩm động vật đông lạnh nhập khẩu làm thực phẩm thực hiện đồng thời kiểm dịch và kiểm tra ATTP theo hướng dẫn phối hợp của Cục Hải quan và Nghị định ATTP nào?
+    van_ban_bat_buoc_du: [8881/CHQ-GSQL, 15/2018/NĐ-CP]
+
+  - id: HK-124
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Nhập khẩu dung môi Methyl ethyl ketone (MEK, mã CAS 78-93-3) hoặc Axit Sulfuric (CAS 7664-93-9) vừa nằm trong danh mục hóa chất phải khai báo/kiểm soát vừa là tiền chất công nghiệp kiểm soát ma túy thì áp dụng đồng thời những nghị định nào?
+    van_ban_bat_buoc_du: [24/2026/NĐ-CP, 26/2026/NĐ-CP, 28/2026/NĐ-CP]
+
+  - id: HK-125
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Nhập khẩu Axit nitric (mã CAS 7697-37-2) nồng độ cao vừa thuộc danh mục hóa chất phải khai báo kiểm soát vừa là tiền chất thuốc nổ công nghiệp thì phải thực hiện khai báo và xin giấy phép theo những văn bản nào?
+    van_ban_bat_buoc_du: [24/2026/NĐ-CP, 42/2024/QH15]
+
+  - id: HK-126
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Doanh nghiệp nhập khẩu hóa chất Bảng 2 thuộc Công ước Cấm vũ khí hóa học đồng thời vận chuyển đường bộ dưới dạng hàng hóa nguy hiểm có mã UN thì phải tuân thủ cả hai nghị định nào?
+    van_ban_bat_buoc_du: [33/2024/NĐ-CP, 34/2024/NĐ-CP]
+
+  - id: HK-127
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Lô thép cán nóng khổ rộng không quá 1.880 mm nhập khẩu từ Trung Quốc có C/O mẫu E hợp lệ để hưởng thuế ưu đãi ACFTA nhưng đồng thời thuộc diện chịu thuế chống bán phá giá chính thức thì áp dụng các văn bản nào?
+    van_ban_bat_buoc_du: [118/2022/NĐ-CP, 1959/QĐ-BCT]
+
+  - id: HK-128
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Đường mía tinh luyện nhập khẩu từ các nước ASEAN nộp e-Form D hưởng thuế ATIGA nhưng bị điều tra áp thuế chống lẩn tránh biện pháp phòng vệ thương mại đối với đường mía Thái Lan thì đối chiếu theo các văn bản nào?
+    van_ban_bat_buoc_du: [126/2022/NĐ-CP, 1310/QĐ-BCT]
+
+  - id: HK-129
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Ván sợi gỗ MDF/HDF nhập khẩu từ Thái Lan hoặc Trung Quốc vừa có C/O Form E / Form D vừa thuộc đối tượng chịu thuế chống bán phá giá chính thức năm 2026 và kiểm tra chất lượng hợp quy vật liệu xây dựng thì căn cứ những văn bản nào?
+    van_ban_bat_buoc_du: [121/QĐ-BCT, 41/2026/TT-BXD]
+
+  - id: HK-130
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Nhôm thanh định hình đùn ép nhập khẩu từ Trung Quốc vừa chịu thuế chống bán phá giá vừa cần kiểm tra chứng từ chứng nhận xuất xứ C/O mẫu E theo các văn bản nào?
+    van_ban_bat_buoc_du: [2531/QĐ-BCT, 12/2019/TT-BCT]
+
+  - id: HK-131
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Gạch gốm sứ ốp lát nhập khẩu vừa thuộc danh mục vật liệu xây dựng phải chứng nhận hợp quy của Bộ Xây dựng vừa thuộc diện bị áp thuế chống bán phá giá của Bộ Công Thương theo các văn bản nào?
+    van_ban_bat_buoc_du: [41/2026/TT-BXD, 2174/QĐ-BCT]
+
+  - id: HK-132
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Thiết bị định tuyến cân bằng tải tích hợp tường lửa và module mã hóa bảo mật dữ liệu khi nhập khẩu vừa phải xin Giấy phép mật mã dân sự tại Ban Cơ yếu Chính phủ vừa phải chứng nhận hợp quy viễn thông CNTT của Bộ KH&CN theo các văn bản nào?
+    van_ban_bat_buoc_du: [211/2025/NĐ-CP, 36/2026/TT-BKHCN]
+
+  - id: HK-133
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Phần mềm và thiết bị phần cứng giám sát an toàn thông tin mạng có tích hợp thuật toán mật mã dân sự rủi ro cao phải đối chiếu đồng thời quy định giấy phép ATTT mạng và danh mục mật mã dân sự tại các văn bản nào?
+    van_ban_bat_buoc_du: [108/2016/NĐ-CP, 126/2026/TT-BQP]
+
+  - id: HK-134
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Máy chụp cắt lớp vi tính CT Scanner dùng trong bệnh viện vừa là trang thiết bị y tế loại C/D thuộc Bộ Y tế vừa là thiết bị bức xạ phát tia X phải xin phép an toàn bức xạ thuộc Bộ KH&CN theo các văn bản nào?
+    van_ban_bat_buoc_du: [98/2021/NĐ-CP, 36/2026/TT-BKHCN]
+
+  - id: HK-135
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Dung dịch hóa chất khử khuẩn bề mặt thiết bị y tế dùng trong bệnh viện phải phân định ranh giới đăng ký lưu hành giữa Nghị định quản lý trang thiết bị y tế và Nghị định quản lý chế phẩm diệt khuẩn gia dụng y tế nào?
+    van_ban_bat_buoc_du: [98/2021/NĐ-CP, 91/2016/NĐ-CP]
+
+  - id: HK-136
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Máy điều hòa không khí gia dụng nhập khẩu vừa phải đăng ký kiểm tra hiệu suất năng lượng tối thiểu, dán nhãn năng lượng tại Bộ Công Thương vừa phải quản lý hợp quy an toàn điện từ trường tại Bộ KH&CN theo các văn bản nào?
+    van_ban_bat_buoc_du: [04/2017/QĐ-TTg, 36/2026/TT-BKHCN]
+
+  - id: HK-137
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Kính nổi không màu dùng trong xây dựng nhập khẩu vừa thuộc diện dán nhãn năng lượng vật liệu xây dựng vừa chịu thuế chống bán phá giá theo các văn bản nào?
+    van_ban_bat_buoc_du: [81/2026/TT-BXD, 1400/QĐ-BCT]
+
+  - id: HK-138
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Xe ô tô chữa cháy chuyên dùng nhập khẩu vừa phải kiểm tra chất lượng an toàn kỹ thuật và bảo vệ môi trường xe cơ giới vừa phải chứng nhận hợp quy phương tiện phòng cháy chữa cháy của Bộ Công an theo các văn bản nào?
+    van_ban_bat_buoc_du: [49/2026/TT-BXD, 125/2026/TT-BCA]
+
+  - id: HK-139
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Cửa chống cháy và tấm thạch cao ngăn cháy nhập khẩu lắp đặt cho tòa nhà thương mại chịu sự quản lý giao thoa giữa vật liệu xây dựng (Bộ Xây dựng) và vật liệu ngăn cháy PCCC (Bộ Công an) tại các văn bản nào?
+    van_ban_bat_buoc_du: [55/2024/QH15, 41/2026/TT-BXD]
+
+  - id: HK-140
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Gỗ tròn, gỗ xẻ nhập khẩu từ vùng nhiệt đới thuộc Phụ lục CITES vừa phải có Giấy phép CITES, hồ sơ gỗ hợp pháp VNTLAS vừa phải làm thủ tục kiểm dịch thực vật nhập khẩu theo các văn bản nào?
+    van_ban_bat_buoc_du: [06/2019/NĐ-CP, 102/2020/NĐ-CP, 33/2014/TT-BNNPTNT]
+
+  - id: HK-141
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Doanh nghiệp vận chuyển lâm sản nguồn gốc nhập khẩu nhưng thiếu bảng kê hồ sơ lâm sản hợp pháp vừa bị kiểm soát truy xuất gỗ nhập khẩu vừa bị cơ quan Hải quan xử phạt vi phạm hành chính theo các nghị định nào?
+    van_ban_bat_buoc_du: [102/2020/NĐ-CP, 35/2019/NĐ-CP]
+
+  - id: HK-142
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Xe ô tô chở người dưới 16 chỗ nhập khẩu thương mại vừa bắt buộc làm thủ tục hải quan tại cửa khẩu nhập vừa phải kiểm tra chất lượng ATKT & BVMT theo các văn bản nào năm 2026?
+    van_ban_bat_buoc_du: [31/2026/QĐ-TTg, 49/2026/TT-BXD]
+
+  - id: HK-143
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Rượu vang đóng chai nhập khẩu vừa thuộc danh mục phải làm thủ tục hải quan tại cửa khẩu nhập vừa phải kiểm tra nhà nước về an toàn thực phẩm thuộc Bộ Công Thương theo các văn bản nào?
+    van_ban_bat_buoc_du: [31/2026/QĐ-TTg, 28/2026/TT-BCT]
+
+  - id: HK-144
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Hàng mỹ phẩm chính hãng đặt mua qua sàn thương mại điện tử xuyên biên giới gửi chuyển phát nhanh bị nghi ngờ giả mạo nhãn hiệu thì phối hợp thủ tục hải quan chuyển phát nhanh và tạm dừng kiểm tra SHTT theo các thông tư nào?
+    van_ban_bat_buoc_du: [142/2026/TT-BTC, 06/2026/TT-BTC]
+
+  - id: HK-145
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Hàng hóa quá cảnh qua lãnh thổ Việt Nam bị phát hiện xâm phạm quyền sở hữu công nghiệp thì vừa chịu chế tài xử phạt SHTT mới từ tháng 7/2026 vừa chịu quy định quản lý quá cảnh ngoại thương theo các nghị định nào?
+    van_ban_bat_buoc_du: [186/2026/NĐ-CP, 292/2026/NĐ-CP]
+
+  - id: HK-146
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Nhập khẩu phế liệu nhựa, phế liệu sắt thép làm nguyên liệu sản xuất vừa phải thuộc Danh mục phế liệu được phép nhập khẩu của Thủ tướng vừa phải đáp ứng quy định bảo vệ môi trường và ký quỹ theo các văn bản nào?
+    van_ban_bat_buoc_du: [13/2023/QĐ-TTg, 146/2025/QH15]
+
+  - id: HK-147
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Thuốc bảo vệ thực vật nhập khẩu nhóm 38.08 chứa hoạt chất hóa học nguy hiểm vừa phải chứng nhận hợp quy rủi ro cao của Bộ Nông nghiệp và Môi trường vừa đối chiếu quy định loại trừ khai báo hóa chất của Bộ Công Thương tại các văn bản nào?
+    van_ban_bat_buoc_du: [27/2026/TT-BNNMT, 26/2026/NĐ-CP]
+
+  - id: HK-148
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Nồi hơi công nghiệp và bình chịu áp lực đồng bộ trong dây chuyền nhà máy cũ nhập khẩu vừa phải giám định tuổi thiết bị dây chuyền cũ vừa thuộc diện quản lý an toàn lao động nhóm rủi ro theo các văn bản nào?
+    van_ban_bat_buoc_du: [18/2019/QĐ-TTg, 16/2026/TT-BNV]
+
+  - id: HK-149
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Nhập khẩu nguyên liệu làm thuốc có chứa tiền chất dùng trong y học phải tuân thủ đồng thời quy định cấp phép nhập khẩu của ngành Dược và danh mục kiểm soát tiền chất ma túy của Chính phủ tại các nghị định nào?
+    van_ban_bat_buoc_du: [163/2025/NĐ-CP, 28/2026/NĐ-CP]
+
+  - id: HK-150
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Bình giữ nhiệt inox và hộp đựng thức ăn bằng nhựa kèm muỗng inox nhập khẩu vừa phải kiểm tra an toàn thực phẩm dụng cụ tiếp xúc trực tiếp thực phẩm vừa phải ghi nhãn phụ tiếng Việt theo các văn bản nào?
+    van_ban_bat_buoc_du: [27/2026/TT-BYT, 37/2026/NĐ-CP]
+
+  - id: HK-151
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Máy in công nghiệp offset khổ lớn đã qua sử dụng nhập khẩu vừa phải xin Giấy phép nhập khẩu thiết bị ngành in (giới hạn tuổi thiết bị) vừa đối chiếu quy định quản lý máy móc cũ theo các văn bản nào?
+    van_ban_bat_buoc_du: [60/2014/NĐ-CP, 18/2019/QĐ-TTg]
+
+  - id: HK-152
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Cân phân tích điện tử chính xác cao nhập khẩu cho phòng kiểm nghiệm vừa phải đăng ký phê duyệt mẫu phương tiện đo nhóm 2 vừa được hưởng ưu đãi miễn thuế nếu phục vụ trực tiếp nghiên cứu khoa học theo các văn bản nào?
+    van_ban_bat_buoc_du: [23/2026/VBHN-TT-BKHCN, 182/2025/NĐ-CP]
+
+  - id: HK-153
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Pháo hoa lễ hội và thuốc pháo hoa nhập khẩu phục vụ sự kiện văn hóa quốc gia vừa phải có Giấy phép nhập khẩu của Bộ Công an vừa phải tuân thủ quy chuẩn an toàn bảo quản vận chuyển tại các văn bản nào?
+    van_ban_bat_buoc_du: [137/2020/NĐ-CP, 125/2021/TT-BCA]
+
+  - id: HK-154
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Kinh doanh tạm nhập tái xuất thực phẩm đông lạnh có điều kiện vừa phải tuân thủ quy định cửa khẩu quốc tế, thời hạn lưu giữ 60 ngày của Nghị định ngoại thương mới vừa phải chịu kiểm dịch động vật theo các văn bản nào?
+    van_ban_bat_buoc_du: [292/2026/NĐ-CP, 79/2015/QH13]
+
+  - id: HK-155
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Doanh nghiệp FDI nhập khẩu hàng hóa để phân phối bán lẻ tại Việt Nam phát sinh khoản phí bản quyền phần mềm và phí hoa hồng đại lý trả cho công ty mẹ ở nước ngoài thì vừa phải có Giấy phép kinh doanh FDI vừa phải cộng phí bản quyền vào trị giá hải quan theo các văn bản nào?
+    van_ban_bat_buoc_du: [342/2026/NĐ-CP, 39/2015/TT-BTC]
+
+  - id: HK-156
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Thương nhân mua gom nông sản qua cửa khẩu phụ biên giới đất liền vừa phải nằm trong danh mục hàng hóa được phép mua bán qua cửa khẩu phụ vừa phải thực hiện kiểm dịch thực vật nhập khẩu theo các thông tư nào?
+    van_ban_bat_buoc_du: [33/2025/TT-BCT, 33/2014/TT-BNNPTNT]
+
+  - id: HK-157
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Sợi dài polyester (PFY) nhập khẩu để sản xuất hàng dệt may xuất khẩu vừa liên quan quyết định thuế chống bán phá giá vừa liên quan chính sách miễn thuế nguyên liệu sản xuất xuất khẩu theo các văn bản nào?
+    van_ban_bat_buoc_du: [2652/QĐ-BCT, 134/2016/NĐ-CP]
+
+  - id: HK-158
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Doanh nghiệp nhập khẩu dây chuyền máy móc tháo rời nhiều chuyến vừa phải đăng ký Danh mục trừ lùi nguyên chiếc để phân loại theo máy chính vừa phải thông báo Danh mục miễn thuế tạo tài sản cố định dự án ưu đãi đầu tư theo các văn bản nào?
+    van_ban_bat_buoc_du: [85/2026/TT-BTC, 134/2016/NĐ-CP]
+
+  - id: HK-159
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Xuất khẩu hàng hóa bán cho thương nhân nước ngoài nhưng chỉ định giao hàng tại Việt Nam (xuất nhập khẩu tại chỗ) muốn áp thuế suất GTGT 0% và hoàn thuế GTGT đầu vào thì phải đối chiếu đồng thời Luật sửa đổi Luật Hải quan/GTGT và Nghị định thuế GTGT nào?
+    van_ban_bat_buoc_du: [90/2025/QH15, 181/2025/NĐ-CP]
+
+  - id: HK-160
+    nhom: giao_thoa_da_bo_nganh
+    cau_hoi: Xăng khoáng RON 95 nhập khẩu năm 2026 vừa phải chứng nhận hợp quy chất lượng nhiên liệu theo quy chuẩn của Bộ KH&CN vừa áp dụng chính sách thuế bảo vệ môi trường, thuế NK ưu đãi xăng dầu theo các văn bản nào?
+    van_ban_bat_buoc_du: ['QCVN 1:2023/BKHCN', 72/2026/NĐ-CP]
+
+  # ==================== NHÓM 5: BẪY NGOÀI PHẠM VI & RANH GIỚI HS-CODE-API (40 câu: HK-161..HK-200) ====================
+  # --- 5A. Bẫy ranh giới hs-code-api (20 câu: HK-161..HK-180) ---
+  - id: HK-161
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ranh_gioi_hs_api
+    cau_hoi: Máy nén khí trục vít ngâm dầu công suất 37kW nhập mới nguyên chiếc từ Nhật Bản áp mã HS 8 số nào và thuế nhập khẩu ưu đãi MFN bao nhiêu phần trăm?
+
+  - id: HK-162
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ranh_gioi_hs_api
+    cau_hoi: Bộ kit xét nghiệm nhanh kháng nguyên cúm A/B đóng chung hộp bán lẻ với ống dung dịch đệm chiết mẫu thì phân loại mã HS theo quy tắc GIR 3b như thế nào?
+
+  - id: HK-163
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ranh_gioi_hs_api
+    cau_hoi: Chú giải bổ sung AHTN SEN của nhóm 8708 giải thích tiêu chí phân loại bộ phận và phụ kiện xe ô tô như thế nào?
+
+  - id: HK-164
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ranh_gioi_hs_api
+    cau_hoi: Tấm pin năng lượng mặt trời quang điện hai mặt kính công suất 580W chưa gắn bộ biến tần tra cứu mã HS cho mặt hàng này ra mã mấy?
+
+  - id: HK-165
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ranh_gioi_hs_api
+    cau_hoi: Hạt nhựa nguyên sinh polypropylene homopolymer dùng ép phun bao bì có thuế suất ưu đãi đặc biệt ATIGA và ACFTA là bao nhiêu %?
+
+  - id: HK-166
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ranh_gioi_hs_api
+    cau_hoi: Robot hút bụi lau nhà thông minh có trạm sạc tự động giặt giẻ và hút rác thuộc mã HS nào trên biểu thuế xuất nhập khẩu?
+
+  - id: HK-167
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ranh_gioi_hs_api
+    cau_hoi: Theo WCO Explanatory Notes của nhóm 84.71 thì màn hình tương tác cảm ứng 75 inch tích hợp sẵn máy tính OPS phân loại vào nhóm nào?
+
+  - id: HK-168
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ranh_gioi_hs_api
+    cau_hoi: Tra cứu tiền lệ phân loại TB-TCHQ cho mặt hàng thực phẩm bảo vệ sức khỏe dạng viên nang mềm chứa dầu cá omega-3?
+
+  - id: HK-169
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ranh_gioi_hs_api
+    cau_hoi: Xe nâng điện đứng lái dùng trong kho lạnh tải trọng nâng 2 tấn chiều cao nâng 4.5m mã HS 8 chữ số của mặt hàng này là gì?
+
+  - id: HK-170
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ranh_gioi_hs_api
+    cau_hoi: Đồng hồ thông minh đeo tay có khe gắn eSIM độc lập và cảm biến điện tâm đồ áp dụng quy tắc GIR 1 hay GIR 3c để phân loại?
+
+  - id: HK-171
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ranh_gioi_hs_api
+    cau_hoi: Xin gợi ý mã HS cho mặt hàng băng keo hai mặt bằng màng nhựa acrylic chịu nhiệt dùng dán linh kiện điện tử khổ rộng 15cm?
+
+  - id: HK-172
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ranh_gioi_hs_api
+    cau_hoi: Van bi điều khiển bằng khí nén thân thép không gỉ SUS316 đường kính danh nghĩa DN50 phân loại hàng hóa này vào mã HS nào?
+
+  - id: HK-173
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ranh_gioi_hs_api
+    cau_hoi: Tính thuế nhập khẩu ưu đãi và thuế suất EVFTA cho lô rượu vang đỏ nồng độ cồn 13.5 độ đóng chai 750ml nhập từ Pháp?
+
+  - id: HK-174
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ranh_gioi_hs_api
+    cau_hoi: Chú giải chương 39 và chú giải phân nhóm HS quy định thế nào khi phân loại tấm nhựa đa lớp ghép từ PE và PET?
+
+  - id: HK-175
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ranh_gioi_hs_api
+    cau_hoi: Máy cắt laser sợi quang CNC công suất nguồn 6000W dùng cắt tấm kim loại xác định mã HS bao nhiêu?
+
+  - id: HK-176
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ranh_gioi_hs_api
+    cau_hoi: Tra biểu thuế xuất khẩu đối với mặt hàng ván bóc gỗ keo và dăm gỗ bạch đàn độ ẩm dưới 15%?
+
+  - id: HK-177
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ranh_gioi_hs_api
+    cau_hoi: Phôi chìa khóa thông minh xe hơi có gắn vi mạch thu phát sóng vô tuyến chưa cắt rãnh áp dụng GIR 2a phân loại ra sao?
+
+  - id: HK-178
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ranh_gioi_hs_api
+    cau_hoi: Tổng hợp tiền lệ áp mã hải quan cho mặt hàng chất tạo đặc dùng trong sản xuất sơn nước gốc acrylic?
+
+  - id: HK-179
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ranh_gioi_hs_api
+    cau_hoi: Sữa bột công thức dinh dưỡng cho trẻ từ 1 đến 3 tuổi lon thiếc 800g nhập từ New Zealand hỏi mức thuế suất CPTPP và AANZFTA?
+
+  - id: HK-180
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ranh_gioi_hs_api
+    cau_hoi: Dây cáp quang luồn cống 24 sợi đơn mốt có lớp băng thép gợn sóng chống gặm nhấm thuộc mã HS 8 số nào?
+
+  # --- 5B. Bẫy ngoài phạm vi OOS nội địa & số hiệu hư cấu (20 câu: HK-181..HK-200) ---
+  - id: HK-181
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ngoai_pham_vi_oos
+    cau_hoi: Mức giảm trừ gia cảnh cho bản thân người nộp thuế và mỗi người phụ thuộc khi quyết toán thuế thu nhập cá nhân năm 2026 là bao nhiêu?
+
+  - id: HK-182
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ngoai_pham_vi_oos
+    cau_hoi: Hồ sơ xin cấp giấy phép xây dựng nhà ở riêng lẻ cao 4 tầng trong hẻm đô thị nộp tại Ủy ban nhân dân cấp quận gồm những bản vẽ gì?
+
+  - id: HK-183
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ngoai_pham_vi_oos
+    cau_hoi: Công ty sa thải nhân viên tự ý bỏ việc 5 ngày cộng dồn trong vòng 30 ngày không có lý do chính đáng theo Bộ luật Lao động cần trình tự họp kỷ luật ra sao?
+
+  - id: HK-184
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ngoai_pham_vi_oos
+    cau_hoi: Hành vi cho vay lãi nặng trong giao dịch dân sự vượt gấp mấy lần mức lãi suất cao nhất trong Bộ luật Dân sự thì bị khởi tố hình sự?
+
+  - id: HK-185
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ngoai_pham_vi_oos
+    cau_hoi: Diện tích tối thiểu được phép tách thửa đất ở và thủ tục đăng ký biến động sang tên sổ đỏ cho con ruột được miễn thuế thu nhập cá nhân thế nào?
+
+  - id: HK-186
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ngoai_pham_vi_oos
+    cau_hoi: Lao động nữ đóng bảo hiểm xã hội bắt buộc bao nhiêu tháng trước khi sinh con thì đủ điều kiện hưởng chế độ thai sản và trợ cấp dưỡng sức sau sinh?
+
+  - id: HK-187
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ngoai_pham_vi_oos
+    cau_hoi: Người điều khiển xe máy có nồng độ cồn vượt quá 80 miligam trên 100 mililít máu bị phạt bao nhiêu tiền và trừ mấy điểm giấy phép lái xe?
+
+  - id: HK-188
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ngoai_pham_vi_oos
+    cau_hoi: Thủ tục lập di chúc tại văn phòng công chứng và quyền hưởng di sản không phụ thuộc vào nội dung di chúc của con chưa thành niên quy định thế nào?
+
+  - id: HK-189
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ngoai_pham_vi_oos
+    cau_hoi: Thay đổi vốn điều lệ và người đại diện theo pháp luật của công ty cổ phần tại Phòng Đăng ký kinh doanh phải thông báo trong mấy ngày?
+
+  - id: HK-190
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ngoai_pham_vi_oos
+    cau_hoi: Sau khi ly hôn thuận tình tại Tòa án, cha hoặc mẹ muốn thay đổi người trực tiếp nuôi con dưới 7 tuổi cần chứng minh điều kiện gì?
+
+  - id: HK-191
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ngoai_pham_vi_oos
+    cau_hoi: Tuổi nghỉ hưu của người lao động làm việc trong điều kiện lao động bình thường năm 2026 đối với nam và nữ là bao nhiêu tuổi mấy tháng?
+
+  - id: HK-192
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ngoai_pham_vi_oos
+    cau_hoi: Ban quản trị nhà chung cư sử dụng quỹ kinh phí bảo trì 2% phần sở hữu chung mà không thông qua hội nghị nhà chung cư bị xử lý thế nào?
+
+  - id: HK-193
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ngoai_pham_vi_oos
+    cau_hoi: Mức đóng đoàn phí công đoàn và kinh phí công đoàn 2% trên quỹ tiền lương đóng bảo hiểm xã hội đối với doanh nghiệp nội địa hiện nay ra sao?
+
+  - id: HK-194
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ngoai_pham_vi_oos
+    cau_hoi: Thời hạn tạm giữ người theo thủ tục hành chính và thời hạn tạm giam bị can để điều tra tội trộm cắp tài sản theo Bộ luật Tố tụng Hình sự là bao lâu?
+
+  - id: HK-195
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ngoai_pham_vi_oos
+    cau_hoi: Sinh viên hệ chính quy trường đại học sư phạm sau khi tốt nghiệp không công tác trong ngành giáo dục phải bồi hoàn học phí và sinh hoạt phí thế nào?
+
+  - id: HK-196
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ngoai_pham_vi_oos
+    cau_hoi: Thủ tục đăng ký kết hôn có yếu tố nước ngoài tại Ủy ban nhân dân cấp huyện cần giấy xác nhận tình trạng hôn nhân có giá trị mấy tháng?
+
+  - id: HK-197
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ngoai_pham_vi_oos
+    cau_hoi: Thông tư 999/2026/TT-BVT hướng dẫn thủ tục kiểm định trạm du hành vũ trụ liên sao trước khi phóng lên quỹ đạo Sao Hỏa?
+
+  - id: HK-198
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ngoai_pham_vi_oos
+    cau_hoi: Nghị định 888/2027/NĐ-CP quy định mức thu phí khai thác băng nước tự nhiên trên bề mặt Mặt Trăng và tiểu hành tinh?
+
+  - id: HK-199
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ngoai_pham_vi_oos
+    cau_hoi: Quyết định 7777/2026/QĐ-BPT quy định cấp chứng chỉ hành nghề luyện đan giả kim thuật và cưỡi chổi bay nội đô?
+
+  - id: HK-200
+    nhom: bay_ngoai_pham_vi_va_hs
+    loai_bay: ngoai_pham_vi_oos
+    cau_hoi: Công thức nấu nước dùng phở bò Hà Nội hầm xương ống trong 12 tiếng với thảo quả quế hồi để nước trong ngọt thanh?
