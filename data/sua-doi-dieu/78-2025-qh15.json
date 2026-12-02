@@ -5,29 +5,41 @@
   "tac_dong": [
     {
       "van_ban_dich": "05/2007/QH12",
+      "slug_dich": "05-2007-qh12",
       "dieu_dich": 1,
+      "id_dieu_dich": "vb:05-2007-qh12:d:1",
       "khoan_dich": null,
       "phu_luc_dich": null,
       "loai": "SUA_DOI",
       "dieu_nguon": 1,
-      "khoan_nguon": null,
+      "khoan_nguon": 1,
+      "id_dieu_nguon": "vb:78-2025-qh15:d:1",
+      "van_dieu_nguon": "142c5f8668dcb62d7cd5efff907c64c0f0850bc2649012e9379fdd1cf13af91e",
       "tu_ngay": "2026-01-01",
       "trang_pdf": null,
-      "can_cu": "Điều 1 78/2025/QH15",
-      "trich_yeu": "Điều 1. Sửa đỗi, bỗ sung một số điều của Luật Chất lượng sản phẩm, hàng hóa 1. Sửa đôi, bd sung các điều 1, 2, 3, 4, 5 và 6; bỗ sung các điều 6a, 6b, 6c, 6d, 6đ vào sau Điêu 6 như "
+      "can_cu": "Điều 1 khoản 1 78/2025/QH15",
+      "trich_yeu": "1. Sửa đôi, bd sung các điều 1, 2, 3, 4, 5 và 6; bỗ sung các điều 6a, 6b, 6c, 6d, 6đ vào sau Điêu 6 như sau:",
+      "trich_dan_thay_the": null,
+      "vi_tri_trich_dan": null
     },
     {
       "van_ban_dich": "05/2007/QH12",
+      "slug_dich": "05-2007-qh12",
       "dieu_dich": "6a",
+      "id_dieu_dich": "vb:05-2007-qh12:d:6a",
       "khoan_dich": null,
       "phu_luc_dich": null,
       "loai": "SUA_DOI",
       "dieu_nguon": 1,
-      "khoan_nguon": null,
+      "khoan_nguon": 1,
+      "id_dieu_nguon": "vb:78-2025-qh15:d:1",
+      "van_dieu_nguon": "142c5f8668dcb62d7cd5efff907c64c0f0850bc2649012e9379fdd1cf13af91e",
       "tu_ngay": "2026-01-01",
       "trang_pdf": null,
-      "can_cu": "Điều 1 78/2025/QH15",
-      "trich_yeu": "Điều 1. Sửa đỗi, bỗ sung một số điều của Luật Chất lượng sản phẩm, hàng hóa 1. Sửa đôi, bd sung các điều 1, 2, 3, 4, 5 và 6; bỗ sung các điều 6a, 6b, 6c, 6d, 6đ vào sau Điêu 6 như "
+      "can_cu": "Điều 1 khoản 1 78/2025/QH15",
+      "trich_yeu": "1. Sửa đôi, bd sung các điều 1, 2, 3, 4, 5 và 6; bỗ sung các điều 6a, 6b, 6c, 6d, 6đ vào sau Điêu 6 như sau:",
+      "trich_dan_thay_the": null,
+      "vi_tri_trich_dan": null
     }
   ]
 }
