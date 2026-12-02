@@ -5,29 +5,41 @@
   "tac_dong": [
     {
       "van_ban_dich": "134/2016/NĐ-CP",
+      "slug_dich": "134-2016-nd-cp",
       "dieu_dich": 24,
+      "id_dieu_dich": "vb:134-2016-nd-cp:d:24",
       "khoan_dich": null,
       "phu_luc_dich": null,
       "loai": "SUA_DOI",
       "dieu_nguon": 1,
       "khoan_nguon": 1,
+      "id_dieu_nguon": "vb:182-2025-nd-cp:d:1:k:1",
+      "van_dieu_nguon": "c7dc6fc6f484f6faa3f798ed54926d6486fa25dbb9dc924d2a5454067fea4b58",
       "tu_ngay": "2025-07-01",
       "trang_pdf": null,
       "can_cu": "Điều 1 khoản 1 182/2025/NĐ-CP",
-      "trich_yeu": "1. Sửa đổi, bd sung Điều 24 như sau:"
+      "trich_yeu": "1. Sửa đổi, bd sung Điều 24 như sau:",
+      "trich_dan_thay_the": null,
+      "vi_tri_trich_dan": null
     },
     {
       "van_ban_dich": "134/2016/NĐ-CP",
+      "slug_dich": "134-2016-nd-cp",
       "dieu_dich": 30,
+      "id_dieu_dich": "vb:134-2016-nd-cp:d:30",
       "khoan_dich": null,
       "phu_luc_dich": null,
       "loai": "SUA_DOI",
       "dieu_nguon": 1,
       "khoan_nguon": 2,
+      "id_dieu_nguon": "vb:182-2025-nd-cp:d:1:k:2",
+      "van_dieu_nguon": "79895e1aff9d0540cd317e978e3a8244de2cf2338e6ab96497c706e0b9ae8a39",
       "tu_ngay": "2025-07-01",
       "trang_pdf": null,
       "can_cu": "Điều 1 khoản 2 182/2025/NĐ-CP",
-      "trich_yeu": "2. Sửa đổi, bỗ sung, thay thế một số nội dung của Điều 30 như sau:"
+      "trich_yeu": "2. Sửa đổi, bỗ sung, thay thế một số nội dung của Điều 30 như sau:",
+      "trich_dan_thay_the": null,
+      "vi_tri_trich_dan": null
     }
   ]
 }
