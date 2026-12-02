@@ -1,5 +1,5 @@
 // Tính toán hiệu lực văn bản, trạng thái & tái tạo điều khoản tại một ngày cụ thể (Point-in-Time / KTSTQ hop-nhat-tai-ngay@1).
-import { chuanCanh, khoa, slugTuSoHieu } from './registry.mjs';
+import { chuanCanh, homNay, khoa, slugTuSoHieu } from './registry.mjs';
 import {
   rutTrichDanThayThe,
   soSanhTacDong,
@@ -98,6 +98,15 @@ export function tinhTinhTrangTaiNgay(doc, taiNgay, store = null) {
       tinh_trang_tai_ngay: 'CHUA_CO_HIEU_LUC',
       do_chinh_xac_ngay: 'DAY_DU',
       ly_do_tai_ngay: `Tại ngày ${taiNgay}, văn bản chưa đến ngày có hiệu lực (${doc.hieu_luc_tu}).`,
+      van_ban_thay_the_tai_ngay: [],
+    };
+  }
+
+  if (!doc.hieu_luc_tu && doc.ngay_ban_hanh && RE_NGAY_ISO.test(String(doc.ngay_ban_hanh)) && taiNgay < String(doc.ngay_ban_hanh)) {
+    return {
+      tinh_trang_tai_ngay: 'CHUA_CO_HIEU_LUC',
+      do_chinh_xac_ngay: 'DAY_DU',
+      ly_do_tai_ngay: `Tại ngày ${taiNgay}, văn bản chưa được ban hành (ngay_ban_hanh ${doc.ngay_ban_hanh}).`,
       van_ban_thay_the_tai_ngay: [],
     };
   }
@@ -275,9 +284,15 @@ function giaiQuyetVanBanNguon(e, timVanBanNguon, store) {
   return null;
 }
 
+function chuanNgayIso(val) {
+  if (!val) return null;
+  const s = String(val).trim();
+  return RE_NGAY_ISO.test(s) ? s : null;
+}
+
 /**
  * Cỗ Máy Thời Gian Điều Khoản phục vụ Kiểm tra sau thông quan (`KTSTQ` 5 năm — `hop-nhat-tai-ngay@1`).
- * Tái tạo minh bạch trạng thái, lời trích dẫn hợp nhất (nếu có) và lịch sử trước/sau mốc `taiNgay`,
+ * Tái tạo minh bạch trạng thái, lời trích dẫn hợp nhất (chỉ khi sửa trọn Điều) và lịch sử trước/sau mốc `taiNgay`,
  * đồng thời loại trừ các văn bản sửa đổi đang `TAM_NGUNG_HIEU_LUC` hoặc `CHUA_CO_HIEU_LUC`.
  */
 export function taiTaoDieuKhoanTaiNgay({
@@ -296,6 +311,7 @@ export function taiTaoDieuKhoanTaiNgay({
     throw new Error(chuan.loi);
   }
   const mocNgay = chuan.giaTri;
+  const ngayHienHanh = homNay();
 
   const soHieu = vbDich?.so_hieu || dieuGoc?.so_hieu || null;
   const dieu = dieuGoc?.dieu ?? null;
@@ -305,29 +321,65 @@ export function taiTaoDieuKhoanTaiNgay({
 
   const ttVbDichObj = mocNgay
     ? tinhTinhTrangTaiNgay(vbDich, mocNgay, store)
-    : { tinh_trang_tai_ngay: vbDich?.tinh_trang || null };
+    : {
+      tinh_trang_tai_ngay: (
+        vbDich?.tinh_trang === 'CHUA_CO_HIEU_LUC'
+        || (vbDich?.hieu_luc_tu && ngayHienHanh < String(vbDich.hieu_luc_tu))
+      )
+        ? 'CHUA_CO_HIEU_LUC'
+        : (vbDich?.tinh_trang || null),
+    };
   const tinhTrangVanBanTaiNgay = ttVbDichObj.tinh_trang_tai_ngay;
 
   const rawList = Array.isArray(lichSuTacDong)
     ? lichSuTacDong.filter(Boolean)
     : (Array.isArray(dieuGoc?.lich_su_tac_dong) ? dieuGoc.lich_su_tac_dong.filter(Boolean) : []);
-  const sorted = [...rawList].sort(soSanhTacDong);
+
+  // Điền dự phòng tu_ngay từ vbNguon.hieu_luc_tu trước khi sắp xếp để không bị đẩy nhầm cuối mảng khi cạnh khuyết tu_ngay
+  const preResolved = rawList.map((e) => {
+    const vbNguon = giaiQuyetVanBanNguon(e, timVanBanNguon, store);
+    const tuNgayHieuLuc = chuanNgayIso(e.tu_ngay) || chuanNgayIso(vbNguon?.hieu_luc_tu) || null;
+    return {
+      raw: e,
+      vbNguon,
+      tu_ngay: tuNgayHieuLuc,
+      van_ban_nguon: e.van_ban_nguon,
+      dieu_nguon: e.dieu_nguon,
+      khoan_nguon: e.khoan_nguon,
+      khoan_dich: e.khoan_dich,
+    };
+  });
+  preResolved.sort(soSanhTacDong);
 
   const cacTacDongHieuLuc = [];
   const tacDongSauNgayTraCuu = [];
   const tacDongBiTamNgungHoacChuaHl = [];
 
-  for (const e of sorted) {
-    const vbNguon = giaiQuyetVanBanNguon(e, timVanBanNguon, store);
+  for (const wrapped of preResolved) {
+    const e = wrapped.raw;
+    const vbNguon = wrapped.vbNguon;
+    const tuNgayHieuLuc = wrapped.tu_ngay;
+    const ngayBanHanhNguon = chuanNgayIso(vbNguon?.ngay_ban_hanh);
+
     let ttNguon;
     if (mocNgay) {
       if (vbNguon) {
         ttNguon = tinhTinhTrangTaiNgay(vbNguon, mocNgay, store).tinh_trang_tai_ngay;
       } else {
-        ttNguon = (e.tu_ngay && String(e.tu_ngay) > mocNgay) ? 'CHUA_CO_HIEU_LUC' : 'CON_HIEU_LUC';
+        ttNguon = (tuNgayHieuLuc && tuNgayHieuLuc > mocNgay) ? 'CHUA_CO_HIEU_LUC' : 'CON_HIEU_LUC';
       }
+    } else if (vbNguon?.tinh_trang === 'TAM_NGUNG_HIEU_LUC') {
+      ttNguon = 'TAM_NGUNG_HIEU_LUC';
+    } else if (
+      vbNguon?.tinh_trang === 'CHUA_CO_HIEU_LUC'
+      || (tuNgayHieuLuc && tuNgayHieuLuc > ngayHienHanh)
+      || (!tuNgayHieuLuc && ngayBanHanhNguon && ngayBanHanhNguon > ngayHienHanh)
+    ) {
+      ttNguon = 'CHUA_CO_HIEU_LUC';
+    } else if (vbNguon) {
+      ttNguon = tinhTinhTrangTaiNgay(vbNguon, ngayHienHanh, store).tinh_trang_tai_ngay;
     } else {
-      ttNguon = vbNguon?.tinh_trang || 'CON_HIEU_LUC';
+      ttNguon = 'CON_HIEU_LUC';
     }
 
     const recNguon = giaiQuyetDieuNguon(e, timDieuNguon, store);
@@ -366,6 +418,7 @@ export function taiTaoDieuKhoanTaiNgay({
 
     const enrichedItem = {
       ...e,
+      tu_ngay: tuNgayHieuLuc ?? e.tu_ngay ?? null,
       id_dieu_nguon: idDieuNguon,
       tinh_trang_van_ban_nguon: ttNguon,
       van_dieu_nguon: e.van_dieu_nguon || (recNguon?.noi_dung ? tinhVanTay(recNguon.noi_dung) : null),
@@ -384,37 +437,54 @@ export function taiTaoDieuKhoanTaiNgay({
       continue;
     }
 
-    // 2) Văn bản sửa đổi CHUA_CO_HIEU_LUC (khi không truyền taiNgay, hoặc văn bản tương lai chưa đến ngày HL, hoặc cạnh không có tu_ngay nhưng VB nguồn chưa HL tại taiNgay)
-    if (!mocNgay && ttNguon === 'CHUA_CO_HIEU_LUC') {
-      tacDongBiTamNgungHoacChuaHl.push({
-        ...enrichedItem,
-        ly_do_khong_ap_dung: 'CHUA_CO_HIEU_LUC',
-      });
-      continue;
-    }
-    if (
-      mocNgay
-      && ttNguon === 'CHUA_CO_HIEU_LUC'
-      && (vbNguon?.tinh_trang === 'CHUA_CO_HIEU_LUC' || !e.tu_ngay || String(e.tu_ngay) <= mocNgay)
-    ) {
-      tacDongBiTamNgungHoacChuaHl.push({
-        ...enrichedItem,
-        ly_do_khong_ap_dung: 'CHUA_CO_HIEU_LUC',
-      });
-      continue;
+    // 2) Khi taiNgay == null, dùng homNay() làm mốc hiện hành để lọc bỏ cả văn bản lẫn khoản sửa đổi có tu_ngay > homNay()
+    if (!mocNgay) {
+      if (
+        ttNguon === 'CHUA_CO_HIEU_LUC'
+        || (tuNgayHieuLuc && tuNgayHieuLuc > ngayHienHanh)
+        || (!tuNgayHieuLuc && ngayBanHanhNguon && ngayBanHanhNguon > ngayHienHanh)
+      ) {
+        tacDongBiTamNgungHoacChuaHl.push({
+          ...enrichedItem,
+          ly_do_khong_ap_dung: 'CHUA_CO_HIEU_LUC',
+        });
+        continue;
+      }
+    } else {
+      // 3) Khi có taiNgay cụ thể:
+      // - Nếu văn bản nguồn hiện là CHUA_CO_HIEU_LUC trên sổ và chưa hiệu lực tại taiNgay → đưa vào tac_dong_bi_tam_ngung_hoac_chua_hl
+      if (vbNguon?.tinh_trang === 'CHUA_CO_HIEU_LUC' && ttNguon === 'CHUA_CO_HIEU_LUC') {
+        tacDongBiTamNgungHoacChuaHl.push({
+          ...enrichedItem,
+          ly_do_khong_ap_dung: 'CHUA_CO_HIEU_LUC',
+        });
+        continue;
+      }
+      // - Nếu tu_ngay > mocNgay, HOẶC khuyết tu_ngay/hieu_luc_tu nhưng ngay_ban_hanh > mocNgay → phát sinh sau ngày tra cứu
+      if (
+        (tuNgayHieuLuc && tuNgayHieuLuc > mocNgay)
+        || (!tuNgayHieuLuc && ngayBanHanhNguon && ngayBanHanhNguon > mocNgay)
+      ) {
+        tacDongSauNgayTraCuu.push(enrichedItem);
+        continue;
+      }
+      // - Nếu văn bản nguồn vẫn chưa có hiệu lực tại taiNgay (vd cạnh ghi tu_ngay thiếu nhưng vbNguon.hieu_luc_tu > mocNgay)
+      if (ttNguon === 'CHUA_CO_HIEU_LUC') {
+        tacDongBiTamNgungHoacChuaHl.push({
+          ...enrichedItem,
+          ly_do_khong_ap_dung: 'CHUA_CO_HIEU_LUC',
+        });
+        continue;
+      }
     }
 
-    // 3) Tác động phát sinh sau ngày tra cứu (tu_ngay > taiNgay) → tách riêng cảnh báo KTSTQ
-    if (mocNgay && e.tu_ngay && String(e.tu_ngay) > mocNgay) {
-      tacDongSauNgayTraCuu.push(enrichedItem);
-      continue;
-    }
-
-    // 4) Tác động hợp lệ đã phát sinh hiệu lực tính đến taiNgay
+    // 4) Tác động hợp lệ đã phát sinh hiệu lực tính đến mốc tra cứu
     cacTacDongHieuLuc.push(enrichedItem);
   }
 
-  const trangThaiDieuTaiNgay = tinhTrangThaiDieu(cacTacDongHieuLuc, mocNgay ? { taiNgay: mocNgay } : {});
+  const mocTinhTrangThai = mocNgay || ngayHienHanh;
+  const trangThaiDieuTaiNgay = tinhTrangThaiDieu(cacTacDongHieuLuc, { taiNgay: mocTinhTrangThai });
+  const coMocThieuNgay = Boolean(mocNgay && cacTacDongHieuLuc.some((x) => !x.tu_ngay));
 
   let mucDoTaiTao;
   let noiDungHopNhatTrichDan = null;
@@ -428,18 +498,29 @@ export function taiTaoDieuKhoanTaiNgay({
   } else if (cacTacDongHieuLuc.length === 0) {
     mucDoTaiTao = 'NGUYEN_BAN_GOC';
   } else {
+    const laSuaTronDieu = (x) => Boolean(
+      x
+      && (x.loai === 'SUA_DOI' || x.loai === 'BO_SUNG')
+      && (x.khoan_dich === null || x.khoan_dich === undefined || String(x.khoan_dich).trim() === '')
+      && !x.phu_luc_dich
+      && Boolean(x.trich_dan_thay_the),
+    );
     let lastFullReplaceIdx = -1;
     cacTacDongHieuLuc.forEach((x, idx) => {
-      if (x.loai === 'SUA_DOI' && (x.khoan_dich === null || x.khoan_dich === undefined || String(x.khoan_dich).trim() === '')) {
-        lastFullReplaceIdx = idx;
-      }
+      if (laSuaTronDieu(x)) lastFullReplaceIdx = idx;
     });
-    const activeChain = lastFullReplaceIdx >= 0
-      ? cacTacDongHieuLuc.slice(lastFullReplaceIdx)
-      : cacTacDongHieuLuc;
-    if (activeChain.length > 0 && activeChain.every((x) => Boolean(x.trich_dan_thay_the))) {
+    const lanCuoi = cacTacDongHieuLuc[cacTacDongHieuLuc.length - 1];
+    const coSuaCapKhoanTheoSau = lastFullReplaceIdx >= 0 && cacTacDongHieuLuc.some(
+      (x, idx) => idx !== lastFullReplaceIdx
+        && (idx > lastFullReplaceIdx || (x.tu_ngay && lanCuoi?.tu_ngay && x.tu_ngay === lanCuoi.tu_ngay))
+        && !laSuaTronDieu(x),
+    );
+
+    // CHỈ gán DA_HOP_NHAT_TRICH_DAN khi tác động cuối cùng sửa/thay thế/bổ sung TRỌN ĐIỀU (khoan_dich == null)
+    // và không có bất kỳ sửa đổi cấp khoản/điểm theo sau làm khuyết các khoản còn sống của noi_dung_goc.
+    if (lastFullReplaceIdx === cacTacDongHieuLuc.length - 1 && !coSuaCapKhoanTheoSau) {
       mucDoTaiTao = 'DA_HOP_NHAT_TRICH_DAN';
-      noiDungHopNhatTrichDan = activeChain.map((x) => x.trich_dan_thay_the).join('\n');
+      noiDungHopNhatTrichDan = lanCuoi.trich_dan_thay_the;
     } else {
       mucDoTaiTao = 'DA_SUA_DOI_CAN_DOI_CHIEU_KHOAN';
     }
@@ -447,20 +528,25 @@ export function taiTaoDieuKhoanTaiNgay({
 
   const canhBaoParts = [];
   if (mucDoTaiTao === 'VAN_BAN_CHUA_CO_HIEU_LUC') {
-    canhBaoParts.push(`Tại ngày ${mocNgay || 'tra cứu'}, văn bản ${soHieu || ''} chưa phát sinh hiệu lực.`);
+    canhBaoParts.push(`Tại ngày ${mocNgay || ngayHienHanh}, văn bản ${soHieu || ''} chưa phát sinh hiệu lực.`);
   } else if (mucDoTaiTao === 'VAN_BAN_HET_HIEU_LUC') {
-    canhBaoParts.push(`Tại ngày ${mocNgay || 'tra cứu'}, văn bản ${soHieu || ''} đã hết hiệu lực.`);
+    canhBaoParts.push(`Tại ngày ${mocNgay || ngayHienHanh}, văn bản ${soHieu || ''} đã hết hiệu lực.`);
   } else if (mucDoTaiTao === 'DA_BAI_BO_TOAN_DIEU') {
     const bb = cacTacDongHieuLuc.filter((x) => x.loai === 'BAI_BO').pop();
     canhBaoParts.push(`Điều ${dieu ?? ''} đã bị bãi bỏ toàn bộ${bb ? ` bởi ${bb.can_cu || bb.van_ban_nguon} (từ ${bb.tu_ngay || 'không rõ'})` : ''}.`);
   } else if (cacTacDongHieuLuc.length > 0) {
     canhBaoParts.push(
-      `Tính đến ${mocNgay || 'hiện tại'}, Điều ${dieu ?? ''} đã có ${cacTacDongHieuLuc.length} tác động hiệu lực (${cacTacDongHieuLuc.map((x) => `${x.van_ban_nguon}${x.tu_ngay ? ` từ ${x.tu_ngay}` : ''}`).join(', ')}).`,
+      `Tính đến ${mocNgay || ngayHienHanh}, Điều ${dieu ?? ''} đã có ${cacTacDongHieuLuc.length} tác động hiệu lực (${cacTacDongHieuLuc.map((x) => `${x.van_ban_nguon}${x.tu_ngay ? ` từ ${x.tu_ngay}` : ''}`).join(', ')}).`,
+    );
+  }
+  if (coMocThieuNgay) {
+    canhBaoParts.push(
+      'Cảnh báo độ chính xác ngày (co_moc_thieu_ngay=true): có tác động sửa đổi thiếu tu_ngay và hieu_luc_tu — cần đối chiếu ngày hiệu lực trên Công báo gốc.',
     );
   }
   if (tacDongSauNgayTraCuu.length > 0) {
     canhBaoParts.push(
-      `Lưu ý KTSTQ: sau ngày ${mocNgay}, Điều này tiếp tục bị thay đổi bởi ${tacDongSauNgayTraCuu.map((x) => `${x.loai} tại ${x.van_ban_nguon} (từ ${x.tu_ngay})`).join('; ')} — KHÔNG áp hồi tố cho tờ khai mở ngày ${mocNgay}.`,
+      `Lưu ý KTSTQ: sau ngày ${mocNgay}, Điều này tiếp tục bị thay đổi bởi ${tacDongSauNgayTraCuu.map((x) => `${x.loai} tại ${x.van_ban_nguon} (từ ${x.tu_ngay || x.ngay_ban_hanh || 'sau mốc tra cứu'})`).join('; ')} — KHÔNG áp hồi tố cho tờ khai mở ngày ${mocNgay}.`,
     );
   }
   if (tacDongBiTamNgungHoacChuaHl.length > 0) {
@@ -475,6 +561,7 @@ export function taiTaoDieuKhoanTaiNgay({
     so_hieu: soHieu,
     dieu,
     tai_ngay: mocNgay,
+    co_moc_thieu_ngay: coMocThieuNgay,
     tinh_trang_van_ban_tai_ngay: tinhTrangVanBanTaiNgay,
     trang_thai_dieu_tai_ngay: trangThaiDieuTaiNgay,
     muc_do_tai_tao: mucDoTaiTao,

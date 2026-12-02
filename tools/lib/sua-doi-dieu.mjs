@@ -10,9 +10,79 @@ export const TRANG_THAI_DIEU = ['NGUYEN_BAN', 'DA_SUA_DOI', 'DA_BAI_BO', 'DA_BO_
 const RE_NGAY = /^\d{4}-\d{2}-\d{2}$/;
 const RE_SHA256 = /^[0-9a-f]{64}$/;
 const RE_ID_DIEU = /^vb:([a-z0-9-]+):d:([0-9a-z]+)(?::k:([^:\s]+))?(?::dm:([^:\s]+))?$/;
+const RE_RANH_GIOI_DIEU_GOP_OCR = /\s(?:Điều|Điêu|Dieu)\s+\d+[a-z]?\.\s+(?:Sửa\s+đổi|Sửa\s+đôi|Sửa\s+đối|Bổ\s+sung|Bỗ\s+sung|Bô\s+sung|Bãi\s+bỏ|Bãi\s+bó|Thay\s+thế|Tạm\s+ngưng|Hiệu\s+lực|Điều\s+khoản\s+thi\s+hành|Tổ\s+chức\s+thực\s+hiện)/gu;
 
-function escapeRegExp(s) {
-  return String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+/**
+ * Quét tuyến tính O(N) đánh dấu vị trí nằm bên trong ngoặc kép:
+ * hỗ trợ ngoặc cong `“`/`”`, ngoặc thẳng `"` (kể cả OCR mở bằng `“` nhưng đóng bằng `"` khi thiếu `”`), và `«`/`»`.
+ * @param {string} text
+ * @returns {Uint8Array}
+ */
+export function tinhMangTrongNgoacKep(text) {
+  const n = text.length;
+  const inQuote = new Uint8Array(n);
+  let curlyDepth = 0;
+  let angleDepth = 0;
+  let inStraight = false;
+
+  for (let i = 0; i < n; i += 1) {
+    const ch = text[i];
+    if (ch === '“') {
+      inQuote[i] = 1;
+      curlyDepth += 1;
+    } else if (ch === '”') {
+      inQuote[i] = 1;
+      if (curlyDepth > 0) {
+        curlyDepth -= 1;
+      } else if (inStraight) {
+        inStraight = false;
+      }
+    } else if (ch === '«') {
+      inQuote[i] = 1;
+      angleDepth += 1;
+    } else if (ch === '»') {
+      inQuote[i] = 1;
+      if (angleDepth > 0) angleDepth -= 1;
+    } else if (ch === '"') {
+      inQuote[i] = 1;
+      if (inStraight) {
+        inStraight = false;
+      } else if (curlyDepth > 0) {
+        // Kiểm tra OCR mở bằng `“` nhưng đóng bằng `"` (không có `”` đóng trước `“` kế tiếp hoặc cuối câu)
+        const nextCloseCurly = text.indexOf('”', i + 1);
+        const nextOpenCurly = text.indexOf('“', i + 1);
+        if (nextCloseCurly === -1 || (nextOpenCurly !== -1 && nextOpenCurly < nextCloseCurly)) {
+          curlyDepth -= 1;
+        } else {
+          inStraight = true;
+        }
+      } else {
+        inStraight = true;
+      }
+    } else {
+      inQuote[i] = (curlyDepth > 0 || angleDepth > 0 || inStraight) ? 1 : 0;
+    }
+  }
+  return inQuote;
+}
+
+/**
+ * Cắt bỏ phần Điều tiếp theo bị OCR gộp nhầm vào cuối bản ghi hiện tại (ngoài ngoặc kép).
+ * @param {string} text
+ * @param {Uint8Array} [inQuote]
+ * @returns {number}
+ */
+export function timViTriCatDieuGopOcr(text, inQuote = null) {
+  if (!text || text.length < 30) return text ? text.length : 0;
+  const mask = inQuote || tinhMangTrongNgoacKep(text);
+  RE_RANH_GIOI_DIEU_GOP_OCR.lastIndex = 0;
+  let m;
+  while ((m = RE_RANH_GIOI_DIEU_GOP_OCR.exec(text)) !== null) {
+    if (m.index > 20 && mask[m.index] === 0) {
+      return m.index;
+    }
+  }
+  return text.length;
 }
 
 /**
@@ -45,56 +115,40 @@ export function khoaDieuDich(soHieuDich, dieuDich) {
 
 /**
  * Tìm tiểu mục khoản `khoanNguon` bên trong một bản ghi cấp Điều (`rec.khoan == null`)
- * có tính đến độ sâu ngoặc kép `“...”` để không cắt nhầm các khoản nằm bên trong lời trích dẫn.
+ * có tính đến độ sâu ngoặc kép (`“...”`, `"..."`, `«...»`) để tuyệt đối không cắt nhầm các khoản nằm bên trong lời trích dẫn.
  * @param {string} noiDung
  * @param {string|number|null|undefined} khoanNguon
  * @returns {{ timThayKhoan: boolean, noi_dung_khoan: string, vi_tri: [number, number] }}
  */
 export function timTieuMucKhoanNguon(noiDung, khoanNguon) {
-  const text = String(noiDung ?? '');
-  if (!text || khoanNguon === undefined || khoanNguon === null || String(khoanNguon).trim() === '') {
+  const fullText = String(noiDung ?? '');
+  if (!fullText) {
+    return { timThayKhoan: false, noi_dung_khoan: '', vi_tri: [0, 0] };
+  }
+  const inQuote = tinhMangTrongNgoacKep(fullText);
+  const cutEnd = timViTriCatDieuGopOcr(fullText, inQuote);
+  const text = fullText.slice(0, cutEnd);
+
+  if (khoanNguon === undefined || khoanNguon === null || String(khoanNguon).trim() === '') {
     return { timThayKhoan: false, noi_dung_khoan: text, vi_tri: [0, text.length] };
   }
   const targetK = String(khoanNguon).trim().toLowerCase();
 
-  // Quét các mốc bắt đầu khoản cấp ngoài (`1. `, `2. `...) khi không nằm trong ngoặc kép `“...”`.
+  // Quét các mốc bắt đầu khoản cấp ngoài (`1. `, `2. `...) CHỈ KHI nằm ngoài mọi loại ngoặc kép.
   const markers = [];
-  let quoteDepth = 0;
-  const reMarker = /(?:^|[\s.;”"])(\d+[a-z]?)\.\s+(?=[A-ZĐÁÀẢÃẠĂẮẰẲẴẶÂẤẦẨẪẬÉÈẺẼẸÊẾỀỂỄỆÍÌỈĨỊÓÒỎÕỌÔỐỒỔỖỘƠỚỜỞỠỢÚÙỦŨỤƯỨỪỬỮỰÝỲỶỸỴ0-9“"])/gu;
-  let lastScan = 0;
+  const reMarker = /(?:^|[\s.;”"»])(\d+[a-z]?)\.\s+(?=[A-ZĐÁÀẢÃẠĂẮẰẲẴẶÂẤẦẨẪẬÉÈẺẼẸÊẾỀỂỄỆÍÌỈĨỊÓÒỎÕỌÔỐỒỔỖỘƠỚỜỞỠỢÚÙỦŨỤƯỨỪỬỮỰÝỲỶỸỴ0-9“"«])/gu;
   let m;
   while ((m = reMarker.exec(text)) !== null) {
-    for (let i = lastScan; i < m.index; i += 1) {
-      if (text[i] === '“') quoteDepth += 1;
-      else if (text[i] === '”' && quoteDepth > 0) quoteDepth -= 1;
-    }
-    lastScan = m.index;
     const prefixLen = m[0].indexOf(m[1]);
     const markerStart = m.index + prefixLen;
-    for (let i = m.index; i < markerStart; i += 1) {
-      if (text[i] === '“') quoteDepth += 1;
-      else if (text[i] === '”' && quoteDepth > 0) quoteDepth -= 1;
-    }
-    lastScan = markerStart;
-
-    const restSample = boDau(text.slice(markerStart, markerStart + 60)).toLowerCase();
-    const looksLikeAmendClause = /^\d+[a-z]?\.\s+(?:sua\s+doi|bo\s+sung|bai\s+bo|thay\s+the|tam\s+ngung|dieu\s+\d|khoan\s+\d|diem\s+[a-z0-9]|cac\s+khoan)/.test(restSample);
-    if (quoteDepth === 0 || looksLikeAmendClause) {
+    if (inQuote[markerStart] === 0) {
       markers.push({ k: m[1].toLowerCase(), idx: markerStart });
-      if (quoteDepth > 0 && looksLikeAmendClause) quoteDepth = 0;
     }
   }
 
   const pos = markers.findIndex((x) => x.k === targetK);
   if (pos === -1) {
-    // Dự phòng tìm trực tiếp nếu câu dẫn không khớp danh sách trên
-    const reDirect = new RegExp(`(?:^|\\s)(${escapeRegExp(targetK)})\\.\\s+`, 'i');
-    const dm = reDirect.exec(text);
-    if (!dm) {
-      return { timThayKhoan: false, noi_dung_khoan: text, vi_tri: [0, text.length] };
-    }
-    const sIdx = dm.index + dm[0].toLowerCase().indexOf(targetK);
-    return { timThayKhoan: true, noi_dung_khoan: text.slice(sIdx), vi_tri: [sIdx, text.length] };
+    return { timThayKhoan: false, noi_dung_khoan: text, vi_tri: [0, text.length] };
   }
 
   const start = markers[pos].idx;
@@ -109,27 +163,31 @@ export function timTieuMucKhoanNguon(noiDung, khoanNguon) {
 }
 
 /**
- * Rút nguyên văn đoạn trích thay thế/bổ sung trong ngoặc kép `“...”` hoặc `"..."` (dài >= 15 ký tự)
+ * Rút nguyên văn đoạn trích thay thế/bổ sung trong ngoặc kép `“...”`, `"..."` hoặc `«...»` (dài >= 15 ký tự)
  * ngay sau cụm `"như sau:"` / `"bổ sung...:"`, bảo đảm `noiDung.slice(start, end) === trich_dan_thay_the` 100%.
- * Tuyệt đối không đoán mò khi thiếu ngoặc đóng hoặc có nhiều khối trích dẫn rời rạc mơ hồ.
+ * Tuyệt đối không đoán mò khi thiếu ngoặc đóng, không tìm thấy khoản nguồn ngoài ngoặc, hoặc có nhiều khối trích dẫn rời rạc.
  * @param {string} noiDung
  * @param {string|number|null} [khoanNguon]
  * @returns {{ trich_dan_thay_the: string, vi_tri_trich_dan: [number, number] } | null}
  */
 export function rutTrichDanThayThe(noiDung, khoanNguon = null) {
   if (typeof noiDung !== 'string' || noiDung.length < 20) return null;
-  const { vi_tri: [spanStart, spanEnd] } = timTieuMucKhoanNguon(noiDung, khoanNguon);
+  const hasExplicitKhoan = khoanNguon !== undefined && khoanNguon !== null && String(khoanNguon).trim() !== '';
+  const tieuMuc = timTieuMucKhoanNguon(noiDung, khoanNguon);
+  if (hasExplicitKhoan && !tieuMuc.timThayKhoan) return null;
+
+  const [spanStart, spanEnd] = tieuMuc.vi_tri;
   const sub = noiDung.slice(spanStart, spanEnd);
   if (sub.length < 20) return null;
 
-  const reLead = /(?:như\s+sau|nhu\s+sau|(?:bổ|bo)\s+sung[^:“”"\n]{0,80})\s*:\s*/giu;
+  const reLead = /(?:như\s+sau|nhu\s+sau|(?:bổ|bo)\s+sung[^:“”"«»\n]{0,80})\s*:\s*/giu;
   const leadMatch = reLead.exec(sub);
   if (!leadMatch) return null;
 
   const afterLead = leadMatch.index + leadMatch[0].length;
   // Cho phép tối đa 25 ký tự nhiễu OCR ngắn (khoảng trắng, gạch dưới, số trang) nhưng không chứa tiểu mục `a) ... như sau:`
   const prefixSlice = sub.slice(afterLead, afterLead + 28);
-  const qRel = prefixSlice.search(/[“"]/);
+  const qRel = prefixSlice.search(/[“"«]/);
   if (qRel === -1) return null;
   const preBetween = prefixSlice.slice(0, qRel);
   if (/[a-zđ]\)/i.test(preBetween)) return null;
@@ -158,6 +216,19 @@ export function rutTrichDanThayThe(noiDung, khoanNguon = null) {
         closePos = lastStraight;
       }
     }
+  } else if (openCh === '«') {
+    let depth = 1;
+    for (let i = openPos + 1; i < sub.length; i += 1) {
+      const ch = sub[i];
+      if (ch === '«') depth += 1;
+      else if (ch === '»') {
+        depth -= 1;
+        if (depth === 0) {
+          closePos = i;
+          break;
+        }
+      }
+    }
   } else {
     for (let i = openPos + 1; i < sub.length; i += 1) {
       if (sub[i] === '"') {
@@ -175,7 +246,7 @@ export function rutTrichDanThayThe(noiDung, khoanNguon = null) {
 
   // Nếu phía sau ngoặc đóng vẫn còn khối trích dẫn sửa đổi/bổ sung khác trong cùng khoản (vd a) ... “...” b) ... “...”) → không đoán gộp
   const tailAfterClose = sub.slice(closePos + 1);
-  if (/[“"][^”"]{10,}[”"]/.test(tailAfterClose)) return null;
+  if (/[“"«][^”"»]{10,}[”"»]/.test(tailAfterClose)) return null;
 
   let sIdx = spanStart + openPos + 1;
   let eIdx = spanStart + closePos;
@@ -191,7 +262,9 @@ export function rutTrichDanThayThe(noiDung, khoanNguon = null) {
 }
 
 export function soSanhTacDong(a, b) {
-  return String(a.tu_ngay || '').localeCompare(String(b.tu_ngay || ''))
+  const da = a.tu_ngay ? String(a.tu_ngay) : '9999-99-99';
+  const db = b.tu_ngay ? String(b.tu_ngay) : '9999-99-99';
+  return da.localeCompare(db)
     || String(a.van_ban_nguon || '').localeCompare(String(b.van_ban_nguon || ''))
     || (Number(a.dieu_nguon) || 0) - (Number(b.dieu_nguon) || 0)
     || (a.khoan_nguon == null ? -1 : Number(a.khoan_nguon) || 0) - (b.khoan_nguon == null ? -1 : Number(b.khoan_nguon) || 0)

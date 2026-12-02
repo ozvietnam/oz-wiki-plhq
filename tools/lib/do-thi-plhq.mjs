@@ -9,7 +9,7 @@ import {
   ROOT,
 } from './registry.mjs';
 import { dungChiMuc, dungChiMucTheoMa } from './danh-muc.mjs';
-import { dungDieuKhoan } from './dieu-khoan-dist.mjs';
+import { docDieuKhoanDayDu, dungDieuKhoan } from './dieu-khoan-dist.mjs';
 import { chuanHoaTaiNgay } from './hieu-luc-theo-ngay.mjs';
 import { dungPhongVeThuongMai } from './phong-ve-thuong-mai.mjs';
 import { chuanHoaMaDieu, napSuaDoiDieu } from './sua-doi-dieu.mjs';
@@ -91,11 +91,13 @@ const RE_NGAY_ISO = /^\d{4}-\d{2}-\d{2}$/;
 const RE_SHA256 = /^[0-9a-f]{64}$/;
 const RE_ID_DIEU_PARSE = /^vb:([a-z0-9-]+):d:([0-9a-z]+)(?::k:([^:\s]+))?(?::dm:([^:\s]+))?$/;
 const RE_CO_SO_HIEU_TRONG_DOAN = /\b\d{1,4}\/(?:\d{4}\/)?[A-ZĐa-z]{2,}[A-ZĐa-z0-9-]*\b/u;
+const RE_LOAI_VB_HOAC_TU_QUY_CHIEU_GIUA = /(?<![\p{L}\p{N}])(?:Luật|Bộ\s+luật|Pháp\s+lệnh|Nghị\s+quyết|Nghị\s+định|Thông\s+tư|Quyết\s+định|Công\s+văn|Hiến\s+pháp|Hiệp\s+định|này|trên|đó)(?![\p{L}\p{N}])/iu;
 
 // Quét tất định cụm dẫn chiếu rõ "Điều X ... Nghị định/Thông tư/Luật/Quyết định/Nghị quyết [số] Y"
 const RE_DAN_CHIEU_DIEU = /(?:(?:[Đđ]iểm\s+[a-zđ0-9]+\s+)?(?:[Kk]hoản\s+\d+[a-z]?\s+)?)?(?<![\p{L}\p{N}])[Đđ]iều\s+(\d+[a-z]?)(?![\p{L}\p{N}])([^.;:“”"\n]{0,90}?)(?<![\p{L}\p{N}])(?:Luật|Bộ\s+luật|Pháp\s+lệnh|Nghị\s+quyết|Nghị\s+định|Thông\s+tư(?:\s+liên\s+tịch)?|Quyết\s+định)(?:\s+[^.;:“”"\n0-9]{1,50}?)?(?:\s+số)?\s+(\d{1,4}\/(?:\d{4}\/)?[A-ZĐa-z0-9-]+)(?![\p{L}\p{N}])/gu;
 
 const CACHE_CHI_MUC = new WeakMap();
+const CACHE_NOI_DUNG_NGUON_THEO_ROOT = new Map();
 
 function chuanNgay(val) {
   if (!val || typeof val !== 'string') return null;
@@ -118,6 +120,7 @@ function trichDanhSachDieuTrongCum(text) {
 
 /**
  * Quét tất định một điều khoản nguồn A để rút các cạnh `DAN_CHIEU_DIEU` có ghim `vi_tri_byte` và `trich_dan`.
+ * Chặn triệt để trường hợp xen giữa bởi tên loại văn bản khác hoặc từ tự quy chiếu ("Thông tư này", "Nghị định trên"...).
  */
 export function trichDanChieuDieuTuNoiDung(noiDung, kSelf, so) {
   const text = String(noiDung || '');
@@ -127,8 +130,16 @@ export function trichDanChieuDieuTuNoiDung(noiDung, kSelf, so) {
   let m;
   while ((m = RE_DAN_CHIEU_DIEU.exec(text)) !== null) {
     const middleBeforeDocType = m[2] || '';
-    // Không nhảy qua một số hiệu văn bản khác ở giữa
-    if (RE_CO_SO_HIEU_TRONG_DOAN.test(middleBeforeDocType)) continue;
+    // Không nhảy qua số hiệu văn bản khác, tên loại văn bản khác hoặc từ tự quy chiếu ("này", "trên", "đó");
+    // lùi lastIndex về ngay sau mã Điều đầu tiên để vẫn bắt đúng cụm "và Điều 8 Nghị định 08/2015/NĐ-CP" đứng sau!
+    if (
+      RE_CO_SO_HIEU_TRONG_DOAN.test(middleBeforeDocType)
+      || RE_LOAI_VB_HOAC_TU_QUY_CHIEU_GIUA.test(middleBeforeDocType)
+    ) {
+      const firstDieuRel = m[0].indexOf(m[1]);
+      RE_DAN_CHIEU_DIEU.lastIndex = m.index + (firstDieuRel >= 0 ? firstDieuRel + m[1].length : 1);
+      continue;
+    }
 
     const rawSh = m[3];
     const kTarget = khoa(rawSh);
@@ -251,6 +262,7 @@ export function dungDoThiPlhq(so, root = ROOT, today = homNay(), bundles = {}) {
       loai_van_ban: d.loai,
       ten: d.ten,
       tinh_trang: d.tinh_trang,
+      ...(chuanNgay(d.ngay_ban_hanh) ? { ngay_ban_hanh: chuanNgay(d.ngay_ban_hanh) } : {}),
       hieu_luc_tu: chuanNgay(d.hieu_luc_tu),
       het_hieu_luc_tu: chuanNgay(d.het_hieu_luc_tu),
       ...(tamNgungDates.length > 0 ? { tam_ngung_tu: tamNgungDates } : {}),
@@ -736,8 +748,15 @@ function layChiMucDoThi(doThi) {
   return idx;
 }
 
-function dinhDangTamNgungTaiNgay(dinh, dNgay) {
+function dinhKhongHieuLucTaiNgay(dinh, dNgay) {
   if (!dinh) return false;
+
+  if (dNgay) {
+    if (dinh.hieu_luc_tu && dNgay < dinh.hieu_luc_tu) return true;
+    if (!dinh.hieu_luc_tu && dinh.ngay_ban_hanh && dNgay < dinh.ngay_ban_hanh) return true;
+    if (dinh.het_hieu_luc_tu && dNgay >= dinh.het_hieu_luc_tu) return true;
+  }
+
   if (dinh.tinh_trang === 'TAM_NGUNG_HIEU_LUC') {
     const dates = Array.isArray(dinh.tam_ngung_tu) ? dinh.tam_ngung_tu.filter(Boolean) : [];
     if (dNgay && dates.length > 0 && dates.every((d) => d > dNgay)) {
@@ -752,6 +771,15 @@ function dinhDangTamNgungTaiNgay(dinh, dNgay) {
     }
     return true;
   }
+
+  // Chặn đỉnh văn bản có tinh_trang CHUA_CO_HIEU_LUC hoặc HET_HIEU_LUC khi khuyết ngày hiệu lực (hoặc ngoài khoảng hiệu lực)
+  if (dinh.tinh_trang === 'CHUA_CO_HIEU_LUC') {
+    if (!dinh.hieu_luc_tu || !dNgay || dNgay < dinh.hieu_luc_tu) return true;
+  }
+  if (dinh.tinh_trang === 'HET_HIEU_LUC') {
+    if (!dinh.het_hieu_luc_tu || !dNgay || dNgay >= dinh.het_hieu_luc_tu) return true;
+  }
+
   return false;
 }
 
@@ -762,10 +790,10 @@ function canhHieuLucTaiMoc(e, mocNgay, dinhById) {
     if (e.het_hieu_luc_tu && mocNgay >= e.het_hieu_luc_tu) return false;
   }
   const dinhNguon = dinhById.get(e.tu);
-  if (dinhDangTamNgungTaiNgay(dinhNguon, mocNgay)) return false;
+  if (dinhKhongHieuLucTaiNgay(dinhNguon, mocNgay)) return false;
   if (dinhNguon?.id_van_ban) {
     const vbCha = dinhById.get(dinhNguon.id_van_ban);
-    if (dinhDangTamNgungTaiNgay(vbCha, mocNgay)) return false;
+    if (dinhKhongHieuLucTaiNgay(vbCha, mocNgay)) return false;
   }
   return true;
 }
@@ -773,7 +801,7 @@ function canhHieuLucTaiMoc(e, mocNgay, dinhById) {
 /**
  * Lọc danh sách cạnh đang có hiệu lực tại `taiNgay` (`YYYY-MM-DD`):
  * thoả nửa mở `[hieu_luc_tu, het_hieu_luc_tu)` VÀ đỉnh nguồn (cùng văn bản cha nếu là điều khoản)
- * không ở trạng thái `TAM_NGUNG_HIEU_LUC` tại `taiNgay`.
+ * không ở trạng thái `TAM_NGUNG_HIEU_LUC` / `CHUA_CO_HIEU_LUC` / `HET_HIEU_LUC` tại `taiNgay`.
  */
 export function locCanhHieuLucTaiNgay(doThi, taiNgay) {
   const chuan = chuanHoaTaiNgay(taiNgay);
@@ -796,12 +824,14 @@ function chuanHoaChieu(chieu) {
 
 /**
  * Truy vấn láng giềng 1 bước quanh `idDinh` trên đồ thị lưỡng thời gian (O(bậc đỉnh)).
+ * Khi `taiNgay == null`, mặc định lọc theo mốc hiện hành (`homNay()`) để không trả cạnh từ văn bản đang tạm ngưng / chưa hiệu lực / hết hiệu lực.
  */
 export function timLangGiengDoThi(doThi, idDinh, opts = {}) {
   const {
     taiNgay = opts?.tai_ngay ?? null,
     chieu = 'CA_HAI',
     loaiCanh = opts?.loai_canh ?? null,
+    baoGomHetHieuLuc = opts?.bao_gom_het_hieu_luc ?? false,
   } = opts || {};
 
   const chuanNgayTra = chuanHoaTaiNgay(taiNgay);
@@ -809,6 +839,7 @@ export function timLangGiengDoThi(doThi, idDinh, opts = {}) {
     throw new Error(chuanNgayTra.loi);
   }
   const mocNgay = chuanNgayTra.giaTri;
+  const mocKiem = mocNgay || homNay();
   const chieuChuan = chuanHoaChieu(chieu);
   const loaiSet = loaiCanh == null
     ? null
@@ -836,7 +867,7 @@ export function timLangGiengDoThi(doThi, idDinh, opts = {}) {
 
   for (const { huong, idLangGieng, edge } of ungVien) {
     if (loaiSet && !loaiSet.has(edge.loai_canh)) continue;
-    if (mocNgay !== null && !canhHieuLucTaiMoc(edge, mocNgay, dinhById)) continue;
+    if (!baoGomHetHieuLuc && !canhHieuLucTaiMoc(edge, mocKiem, dinhById)) continue;
     canhKhop.push(edge);
     const nbNode = dinhById.get(idLangGieng) || null;
     if (nbNode && !dinhLangGiengMap.has(idLangGieng)) {
@@ -855,7 +886,7 @@ export function timLangGiengDoThi(doThi, idDinh, opts = {}) {
   return {
     id_dinh: targetId,
     dinh: dinhGoc,
-    tai_ngay: mocNgay,
+    tai_ngay: mocNgay ?? mocKiem,
     chieu: chieuChuan,
     tong_canh: canhKhop.length,
     tong_dinh_lang_gieng: dinhLangGiengMap.size,
@@ -865,13 +896,78 @@ export function timLangGiengDoThi(doThi, idDinh, opts = {}) {
   };
 }
 
+function napBanDoNoiDungDieuNguonTuKho(so, root = ROOT) {
+  const cacheKey = `${root}::${so?.vanBan?.length || 0}`;
+  if (CACHE_NOI_DUNG_NGUON_THEO_ROOT.has(cacheKey)) {
+    return CACHE_NOI_DUNG_NGUON_THEO_ROOT.get(cacheKey);
+  }
+  const map = new Map();
+  const ghiNeuDaiHon = (id, text) => {
+    if (!id || typeof text !== 'string') return;
+    const prev = map.get(id);
+    if (prev === undefined || text.length > prev.length) {
+      map.set(id, text);
+    }
+  };
+  try {
+    const { fullBySlug } = docDieuKhoanDayDu(root);
+    for (const [slug, items] of fullBySlug.entries()) {
+      for (const c of items) {
+        if (Number.isInteger(c?.dieu) && typeof c?.noi_dung === 'string') {
+          ghiNeuDaiHon(idDieuKhoan(slug, c.dieu, c.khoan, c.diem), c.noi_dung);
+        }
+      }
+    }
+  } catch {
+    // Cho phép chạy trên mock root không có thư mục data/dieu-khoan-day-du
+  }
+  for (const d of so?.vanBan || []) {
+    if (!d?._slug || !Array.isArray(d.xac_minh?.dieu_khoan)) continue;
+    for (const c of d.xac_minh.dieu_khoan) {
+      if (Number.isInteger(c?.dieu) && typeof c?.noi_dung === 'string') {
+        ghiNeuDaiHon(idDieuKhoan(d._slug, c.dieu, c.khoan, c.diem), c.noi_dung);
+      }
+    }
+  }
+  CACHE_NOI_DUNG_NGUON_THEO_ROOT.set(cacheKey, map);
+  return map;
+}
+
+function taoBanDoNoiDungDieuNguon(so, opts = {}) {
+  const provided = opts?.dieuKhoan ?? opts?.danhSachDieuNguon ?? null;
+  if (provided) {
+    const map = new Map();
+    const ghi = (id, val) => {
+      const txt = typeof val === 'string' ? val : val?.noi_dung;
+      if (!id || typeof txt !== 'string') return;
+      const prev = map.get(id);
+      if (prev === undefined || txt.length > prev.length) map.set(id, txt);
+    };
+    if (provided instanceof Map) {
+      for (const [k, v] of provided.entries()) ghi(k, v);
+    } else if (Array.isArray(provided)) {
+      for (const item of provided) ghi(item?.id, item);
+    } else if (Array.isArray(provided.nguyen_van_nguon_a)) {
+      for (const vb of provided.nguyen_van_nguon_a) {
+        for (const c of vb?.dieu_khoan || []) ghi(c?.id, c);
+      }
+    }
+    return map;
+  }
+  if (so?.vanBan?.length > 0) {
+    return napBanDoNoiDungDieuNguonTuKho(so, opts?.root || ROOT);
+  }
+  return new Map();
+}
+
 /**
- * Kiểm tra toàn vẹn cấu trúc, khóa ngoại, thứ bậc bằng chứng và lưỡng thời gian của `do-thi-plhq@1`.
+ * Kiểm tra toàn vẹn cấu trúc, khóa ngoại, thứ bậc bằng chứng, đối chiếu `slice` trực tiếp và lưỡng thời gian của `do-thi-plhq@1`.
  */
-export function kiemTraDoThiPlhq(arg1, arg2) {
+export function kiemTraDoThiPlhq(arg1, arg2, arg3 = {}) {
   const isFirstGraph = Boolean(arg1 && typeof arg1 === 'object' && !Array.isArray(arg1.vanBan) && arg1.chuan_do_thi);
   const so = isFirstGraph ? arg2 : arg1;
   const doThi = isFirstGraph ? arg1 : arg2;
+  const opts = (arg3 && typeof arg3 === 'object') ? arg3 : {};
 
   const loi = [];
   const canhBao = [];
@@ -936,6 +1032,9 @@ export function kiemTraDoThiPlhq(arg1, arg2) {
     }
   }
 
+  const hasDanChieu = Array.isArray(doThi.canh) && doThi.canh.some((e) => e?.loai_canh === 'DAN_CHIEU_DIEU');
+  const noiDungById = hasDanChieu ? taoBanDoNoiDungDieuNguon(so, opts) : new Map();
+
   const seenEdgeId = new Set();
   for (let i = 0; i < (doThi.canh || []).length; i += 1) {
     const e = doThi.canh[i];
@@ -982,20 +1081,32 @@ export function kiemTraDoThiPlhq(arg1, arg2) {
       if (e.bac_chung_cu !== BAC_CHUNG_CU.BAC_2_TAT_DINH) {
         loi.push(`${at} (${e.id}) DAN_CHIEU_DIEU phải thuộc BAC_2_TAT_DINH`);
       }
-      if (
-        !Array.isArray(e.vi_tri_byte)
-        || e.vi_tri_byte.length !== 2
-        || !Number.isInteger(e.vi_tri_byte[0])
-        || !Number.isInteger(e.vi_tri_byte[1])
-        || e.vi_tri_byte[0] < 0
-        || e.vi_tri_byte[0] >= e.vi_tri_byte[1]
-      ) {
+      const spanHopLe = Array.isArray(e.vi_tri_byte)
+        && e.vi_tri_byte.length === 2
+        && Number.isInteger(e.vi_tri_byte[0])
+        && Number.isInteger(e.vi_tri_byte[1])
+        && e.vi_tri_byte[0] >= 0
+        && e.vi_tri_byte[0] < e.vi_tri_byte[1];
+      if (!spanHopLe) {
         loi.push(`${at} (${e.id}) DAN_CHIEU_DIEU thiếu vi_tri_byte [start, end] hợp lệ`);
       } else if (typeof e.trich_dan !== 'string' || e.trich_dan.length !== e.vi_tri_byte[1] - e.vi_tri_byte[0]) {
         loi.push(`${at} (${e.id}) DAN_CHIEU_DIEU có độ dài trich_dan lệch với vi_tri_byte`);
       }
       if (typeof e.van_tay_nguon !== 'string' || !RE_SHA256.test(e.van_tay_nguon)) {
         loi.push(`${at} (${e.id}) DAN_CHIEU_DIEU thiếu van_tay_nguon SHA-256 hợp lệ`);
+      }
+
+      const srcText = noiDungById.get(e.tu);
+      if (typeof srcText === 'string') {
+        if (spanHopLe && typeof e.trich_dan === 'string') {
+          const [s, end] = e.vi_tri_byte;
+          if (srcText.slice(s, end) !== e.trich_dan) {
+            loi.push(`${at} (${e.id}) DAN_CHIEU_DIEU có noi_dung.slice(${s}, ${end}) không khớp với trich_dan`);
+          }
+        }
+        if (typeof e.van_tay_nguon === 'string' && RE_SHA256.test(e.van_tay_nguon) && tinhVanTay(srcText) !== e.van_tay_nguon) {
+          loi.push(`${at} (${e.id}) DAN_CHIEU_DIEU có van_tay_nguon lệch với SHA-256 nội dung điều nguồn`);
+        }
       }
     }
   }

@@ -28,13 +28,14 @@ import {
   kiemTraSuaDoiDieu,
   napSuaDoiDieu,
   rutTrichDanThayThe,
+  soSanhTacDong,
   timTieuMucKhoanNguon,
 } from '../lib/sua-doi-dieu.mjs';
 import { dungThuTucChuyenNganh } from '../lib/thu-tuc-chuyen-nganh.mjs';
 import { idDieuKhoan, LOP_DU_LIEU, tinhVanTay } from '../lib/van-tay.mjs';
 import { dungWikiDist } from '../lib/wiki-dist.mjs';
 import { dungXuatXuFta } from '../lib/xuat-xu-fta.mjs';
-import { chayTrichAnhXaSuaDoi } from '../trich-anh-xa-sua-doi.mjs';
+import { chayTrichAnhXaSuaDoi, tachPhuLucDich, trichTuQuanHeRegistry } from '../trich-anh-xa-sua-doi.mjs';
 
 let pass = 0;
 let fail = 0;
@@ -75,8 +76,8 @@ const ktSd = kiemTraSuaDoiDieu(so, ROOT);
 
 // 1
 check(
-  'napSuaDoiDieu & kiemTraSuaDoiDieu: 0 lỗi, mở rộng >= 95 tệp và >= 1.800 cạnh tác động chuẩn hóa',
-  ktSd.loi.length === 0 && napSd.tep >= 95 && ktSd.soTacDong >= 1800,
+  'napSuaDoiDieu & kiemTraSuaDoiDieu: 0 lỗi, mở rộng >= 95 tệp và >= 1.500 cạnh tác động chuẩn hóa sạch',
+  ktSd.loi.length === 0 && napSd.tep >= 95 && ktSd.soTacDong >= 1500,
   JSON.stringify({ loi: ktSd.loi.slice(0, 3), tep: napSd.tep, soTacDong: ktSd.soTacDong }),
 );
 
@@ -121,8 +122,8 @@ for (const rec of napSd.banGhi) {
   if (vanMismatch) break;
 }
 check(
-  '100% van_dieu_nguon khớp tuyệt đối SHA-256 nội dung điều nguồn trong .dieu.jsonl (> 1.500 cạnh)',
-  vanMismatch === null && checkedVanCount >= 1500,
+  '100% van_dieu_nguon khớp tuyệt đối SHA-256 nội dung điều nguồn trong .dieu.jsonl (>= 1.200 cạnh)',
+  vanMismatch === null && checkedVanCount >= 1200,
   JSON.stringify({ checkedVanCount, vanMismatch }),
 );
 
@@ -144,8 +145,8 @@ for (const rec of napSd.banGhi) {
   if (quoteMismatch) break;
 }
 check(
-  '100% trich_dan_thay_the (>= 600 đoạn) khớp từng ký tự rec.noi_dung.slice(start, end) === trich_dan_thay_the',
-  quoteMismatch === null && quoteCount >= 600,
+  '100% trich_dan_thay_the (>= 500 đoạn) khớp từng ký tự rec.noi_dung.slice(start, end) === trich_dan_thay_the',
+  quoteMismatch === null && quoteCount >= 500,
   JSON.stringify({ quoteCount, quoteMismatch }),
 );
 
@@ -366,12 +367,21 @@ check(
 );
 
 // 13: Ca thật .dieu.jsonl lưu cấp Điều (khoan == null) nhưng cạnh sửa đổi ghi khoan_nguon != null:
-// (a) Luật Hải quan 54/2014/QH13 Điều 22 tại 2020-01-01: lùi về vb:35-2018-qh14:d:24 rút khoản 1 + tách đồng thời 07/2022/QH15 (sau mốc) & 11/2026/QH16 (CHUA_CO_HIEU_LUC)
-// (b) 40/2025/TT-BCT Điều 4 tại 2026-11-25: lùi về vb:26-2026-tt-bct:d:19 rút khoản 1 và hợp nhất DA_HOP_NHAT_TRICH_DAN
+// (a) Luật Hải quan 54/2014/QH13 Điều 22 & Điều 73 tại 2020-01-01: lùi về vb:35-2018-qh14:d:24 rút khoản 1 + tách 07/2022/QH15 (trên Điều 73) & 11/2026/QH16 (CHUA_CO_HIEU_LUC)
+// (b) 40/2025/TT-BCT Điều 4 tại 2026-11-25 (khoan_dich="1, 2, 3" != null): lùi về vb:26-2026-tt-bct:d:19 rút khoản 1 và trả DA_SUA_DOI_CAN_DOI_CHIEU_KHOAN (không nuốt mất các khoản khác!)
 const vb54 = vbRichByKhoa.get(khoa('54/2014/QH13'));
 const d22_54 = dkByKhoa.get(khoa('54/2014/QH13')).dieu_khoan.find((c) => Number(c.dieu) === 22);
+const d73_54 = dkByKhoa.get(khoa('54/2014/QH13')).dieu_khoan.find((c) => Number(c.dieu) === 73);
 const tt54D22 = taiTaoDieuKhoanTaiNgay({
   dieuGoc: d22_54,
+  vbDich: vb54,
+  timVanBanNguon,
+  timDieuNguon,
+  taiNgay: '2020-01-01',
+  store: mockStore,
+});
+const tt54D73 = taiTaoDieuKhoanTaiNgay({
+  dieuGoc: d73_54,
   vbDich: vb54,
   timVanBanNguon,
   timDieuNguon,
@@ -389,13 +399,15 @@ const ttKhoanFallback = taiTaoDieuKhoanTaiNgay({
   store: mockStore,
 });
 check(
-  'taiTaoDieuKhoanTaiNgay lùi về bản ghi cấp Điều (khoan == null), rút đúng tiểu mục khoản và phân 3 rổ trên Luật Hải quan 54/2014 Điều 22 & 40/2025/TT-BCT Điều 4',
+  'taiTaoDieuKhoanTaiNgay lùi về bản ghi cấp Điều (khoan == null), rút đúng tiểu mục khoản và giữ DA_SUA_DOI_CAN_DOI_CHIEU_KHOAN khi sửa cấp khoản',
   tt54D22.cac_tac_dong_hieu_luc.some((x) => x.id_dieu_nguon === 'vb:35-2018-qh14:d:24' && x.noi_dung_dieu_nguon?.startsWith('1. ') && Boolean(x.trich_dan_thay_the))
-  && tt54D22.tac_dong_sau_ngay_tra_cuu.some((x) => x.van_ban_nguon === '07/2022/QH15')
   && tt54D22.tac_dong_bi_tam_ngung_hoac_chua_hl.some((x) => x.van_ban_nguon === '11/2026/QH16' && x.ly_do_khong_ap_dung === 'CHUA_CO_HIEU_LUC')
-  && ttKhoanFallback.muc_do_tai_tao === 'DA_HOP_NHAT_TRICH_DAN'
+  && tt54D73.tac_dong_sau_ngay_tra_cuu.some((x) => x.van_ban_nguon === '07/2022/QH15')
+  && ttKhoanFallback.muc_do_tai_tao === 'DA_SUA_DOI_CAN_DOI_CHIEU_KHOAN'
+  && ttKhoanFallback.noi_dung_hop_nhat_trich_dan === null
   && ttKhoanFallback.cac_tac_dong_hieu_luc[0]?.id_dieu_nguon === 'vb:26-2026-tt-bct:d:19'
-  && ttKhoanFallback.cac_tac_dong_hieu_luc[0]?.noi_dung_dieu_nguon?.startsWith('1. '),
+  && ttKhoanFallback.cac_tac_dong_hieu_luc[0]?.noi_dung_dieu_nguon?.startsWith('1. ')
+  && Boolean(ttKhoanFallback.cac_tac_dong_hieu_luc[0]?.trich_dan_thay_the),
   JSON.stringify({ tt54D22_muc: tt54D22.muc_do_tai_tao, tt40_muc: ttKhoanFallback.muc_do_tai_tao }),
 );
 
@@ -432,7 +444,7 @@ const ttArrayFinder = taiTaoDieuKhoanTaiNgay({
 });
 check(
   'taiTaoDieuKhoanTaiNgay tương thích khi timDieuNguon trả về danh sách điều khoản của văn bản nguồn',
-  ttArrayFinder.muc_do_tai_tao === 'DA_HOP_NHAT_TRICH_DAN'
+  ttArrayFinder.muc_do_tai_tao === 'DA_SUA_DOI_CAN_DOI_CHIEU_KHOAN'
   && ttArrayFinder.cac_tac_dong_hieu_luc[0]?.noi_dung_dieu_nguon?.startsWith('1. '),
 );
 
@@ -567,14 +579,15 @@ check(
   JSON.stringify({ c2017: nb2017.tong_canh, c2020: nb2020.tong_canh, c2026: nb2026.tong_canh }),
 );
 
-// 27: timLangGiengDoThi trên nút biểu nhóm HS 4 số (CHINH_SACH_NHOM_HS & AP_BIEN_PHAP_PVTM)
-const samplePvtmEdge = doThi.canh.find((e) => e.loai_canh === 'AP_BIEN_PHAP_PVTM' && e.den.startsWith('bieu:'));
+// 27: timLangGiengDoThi trên nút biểu nhóm HS 4 số (CHINH_SACH_NHOM_HS & AP_BIEN_PHAP_PVTM đang có hiệu lực)
+const activeEdgesToday = locCanhHieuLucTaiNgay(doThi, today);
+const samplePvtmEdge = activeEdgesToday.find((e) => e.loai_canh === 'AP_BIEN_PHAP_PVTM' && e.den.startsWith('bieu:'));
 const nbHs = timLangGiengDoThi(doThi, samplePvtmEdge.den, {
   chieu: 'DEN',
   loaiCanh: ['CHINH_SACH_NHOM_HS', 'AP_BIEN_PHAP_PVTM'],
 });
 check(
-  'timLangGiengDoThi nối nút biểu 4 số bieu:<nhom4so> với cả văn bản chính sách và vụ việc PVTM',
+  'timLangGiengDoThi nối nút biểu 4 số bieu:<nhom4so> với cả văn bản chính sách và vụ việc PVTM đang hiệu lực',
   nbHs.tong_canh >= 1 && nbHs.lang_gieng.some((x) => x.loai_canh === 'AP_BIEN_PHAP_PVTM'),
 );
 
@@ -649,6 +662,190 @@ check(
   && ktBroken.loi.some((m) => m.includes('vi_tri_byte'))
   && ktBroken.loi.some((m) => m.includes('van_tay_nguon')),
   JSON.stringify(ktBroken.loi),
+);
+
+// ============================================================================
+// NHÓM D — HỒI QUY 7 LỖI KIỂM TOÁN ĐỘC LẬP (VÒNG 1/2)
+// ============================================================================
+
+// 31 [Hồi quy LỖI 1]: Bảo toàn 100% tệp biên tập tay (48-2026-tt-bct, 01-2024-tt-bnnptnt, 96-2023-nd-cp) & trichTuQuanHeRegistry tách vế theo ';'
+const rec48 = napSd.theoNguon.get(khoa('48/2026/TT-BCT'));
+const rec0124 = napSd.theoNguon.get(khoa('01/2024/TT-BNNPTNT'));
+const rec96 = napSd.theoNguon.get(khoa('96/2023/NĐ-CP'));
+const fbMultiSeg = trichTuQuanHeRegistry(
+  { so_hieu: '99/2026/TT-BCT', hieu_luc_tu: '2026-06-01' },
+  [{ dieu: 20, khoan: 3, trang_pdf: 5, noi_dung: 'Điều 20. Hiệu lực thi hành' }],
+  [{
+    so_hieu: '38/2025/TT-BCT',
+    loai_qh: 'sua_doi',
+    tu_ngay: '2026-06-01',
+    pham_vi: 'sửa đổi khoản 2 Điều 5; bãi bỏ khoản 4 Điều 37; Điều 27',
+    can_cu: 'Điều 20 khoản 3',
+  }],
+);
+check(
+  '[Hồi quy LỖI 1] Bảo toàn 100% tệp biên tập tay (48/2026, 01/2024, 96/2023) và trichTuQuanHeRegistry tách đúng vế ; kèm khoản/điểm',
+  rec48.tac_dong.length === 8
+  && !rec48.tac_dong.some((x) => x.van_ban_dich === '08/2023/TT-BCT' && x.dieu_dich === 1 && x.khoan_dich === null)
+  && !rec48.tac_dong.some((x) => x.van_ban_dich === '38/2025/TT-BCT' && x.dieu_dich === 37 && x.khoan_dich === null)
+  && rec0124.tac_dong.length === 3
+  && !rec0124.tac_dong.some((x) => x.van_ban_dich === '01/2022/TT-BNNPTNT' && x.dieu_dich === 9 && x.loai === 'SUA_DOI')
+  && rec96.tac_dong.length === 15
+  && rec96.tac_dong.filter((x) => x.dieu_dich === 12).length === 1
+  && rec96.tac_dong.filter((x) => x.dieu_dich === '32a').every((x) => x.loai === 'BO_SUNG')
+  && fbMultiSeg.length === 3
+  && fbMultiSeg[0].loai === 'SUA_DOI' && fbMultiSeg[0].khoan_dich === '2'
+  && fbMultiSeg[1].loai === 'BAI_BO' && fbMultiSeg[1].dieu_dich === 37 && fbMultiSeg[1].khoan_dich === '4'
+  && fbMultiSeg[2].loai === 'BAI_BO' && fbMultiSeg[2].dieu_dich === 27 && fbMultiSeg[2].khoan_dich === null,
+  JSON.stringify({ len48: rec48.tac_dong.length, len0124: rec0124.tac_dong.length, len96: rec96.tac_dong.length, fbMultiSeg }),
+);
+
+// 32 [Hồi quy LỖI 2]: Chặn OCR gộp Điều 25 Luật Chứng khoán ở 35/2018, Luật Giá ở 07/2022, Luật Công nghệ cao ở 93/2025, Luật TNDN ở 143/2025 & Phụ lục ILL ở 26/2026
+const rec35 = napSd.theoNguon.get(khoa('35/2018/QH14'));
+const rec93 = napSd.theoNguon.get(khoa('93/2025/QH15'));
+const rec143 = napSd.theoNguon.get(khoa('143/2025/QH15'));
+const rec07 = napSd.theoNguon.get(khoa('07/2022/QH15'));
+const rec26 = napSd.theoNguon.get(khoa('26/2026/TT-BCT'));
+check(
+  '[Hồi quy LỖI 2] Luật sửa nhiều luật (35/2018, 93/2025, 143/2025, 07/2022, 26/2026) sạch 100%, không gán nhầm Luật Chứng khoán/Luật Giá/Phụ lục ILL',
+  rec35.tac_dong.length === 2
+  && !rec35.tac_dong.some((x) => x.dieu_dich === 7)
+  && rec93.tac_dong.every((x) => x.dieu_nguon === 71 && x.khoan_nguon === 7)
+  && rec143.tac_dong.length === 2
+  && rec143.tac_dong.some((x) => x.van_ban_dich === '105/2016/QH13' && x.dieu_dich === 8)
+  && rec143.tac_dong.some((x) => x.van_ban_dich === '95/2025/QH15' && x.dieu_dich === 24)
+  && !rec07.tac_dong.some((x) => x.van_ban_dich === '54/2014/QH13' && x.dieu_dich !== 73)
+  && !rec26.tac_dong.some((x) => String(x.phu_luc_dich || '').includes('ILL'))
+  && rec26.tac_dong.some((x) => x.phu_luc_dich === 'Phụ lục III')
+  && tachPhuLucDich('Thay thế Phụ lục Ill và dẫn của Thông tư')[0] === 'Phụ lục III'
+  && tachPhuLucDich('Thay thế Phụ lục Ill và dẫn của Thông tư').length === 1,
+  JSON.stringify({ len35: rec35.tac_dong.length, len93: rec93.tac_dong.length, len143: rec143.tac_dong.length }),
+);
+
+// 33 [Hồi quy LỖI 3]: timTieuMucKhoanNguon theo dõi ngoặc thẳng '"', ngoặc trộn '“..."', '«...»' và không bị lừa bởi "2. Sửa đổi..." hay reDirect trong ngoặc kép
+const trapQuotes = [
+  '1. Sửa đổi Điều 4 như sau: "Điều 4. 1. Khoản một. 2. Sửa đổi hồ sơ hải quan theo quy định." 2. Bãi bỏ Điều 8.',
+  '1. Sửa đổi Điều 4 như sau: “Điều 4. 1. Khoản một. 2. Sửa đổi tờ khai hải quan." 2. Bãi bỏ Điều 8.',
+  '1. Sửa đổi Điều 4 như sau: «Điều 4. 1. Khoản một. 2. Sửa đổi chứng từ; 5. Lưu trữ hồ sơ.» 2. Bãi bỏ Điều 8.',
+];
+const k2Checks = trapQuotes.every((s) => {
+  const r1 = timTieuMucKhoanNguon(s, 1);
+  const r2 = timTieuMucKhoanNguon(s, 2);
+  const r5 = timTieuMucKhoanNguon(s, 5);
+  return r1.timThayKhoan && !r1.noi_dung_khoan.includes('Bãi bỏ Điều 8')
+    && r2.timThayKhoan && r2.noi_dung_khoan === '2. Bãi bỏ Điều 8.'
+    && r5.timThayKhoan === false;
+});
+check(
+  '[Hồi quy LỖI 3] timTieuMucKhoanNguon xử lý đúng ngoặc thẳng/trộn/«» và không quét mù vào bên trong ngoặc kép',
+  k2Checks,
+);
+
+// 34 [Hồi quy LỖI 4]: Chỉ gán DA_HOP_NHAT_TRICH_DAN khi sửa TRỌN ĐIỀU (khoan_dich == null và không có sửa cấp khoản theo sau)
+const mockFullThenPartial = taiTaoDieuKhoanTaiNgay({
+  dieuGoc: { id: 'vb:38-2015-tt-btc:d:10', dieu: 10, noi_dung: 'Điều 10 gốc.' },
+  vbDich: vb38,
+  lichSuTacDong: [
+    {
+      loai: 'SUA_DOI',
+      van_ban_nguon: '39/2018/TT-BTC',
+      dieu_nguon: 1,
+      khoan_nguon: 4,
+      khoan_dich: null,
+      tu_ngay: '2018-06-05',
+      trich_dan_thay_the: 'Điều 10. Nội dung thay thế toàn bộ Điều 10 tại năm 2018.',
+      vi_tri_trich_dan: [0, 56],
+    },
+    {
+      loai: 'SUA_DOI',
+      van_ban_nguon: '121/2025/TT-BTC',
+      dieu_nguon: 1,
+      khoan_nguon: 2,
+      khoan_dich: '2',
+      tu_ngay: '2026-02-01',
+      trich_dan_thay_the: '2. Khoản 2 mới được sửa riêng năm 2026.',
+      vi_tri_trich_dan: [0, 39],
+    },
+  ],
+  timVanBanNguon,
+  taiNgay: '2026-06-01',
+  store: mockStore,
+});
+check(
+  '[Hồi quy LỖI 4] Sửa cấp khoản (khoan_dich != null) bắt buộc trả DA_SUA_DOI_CAN_DOI_CHIEU_KHOAN để bảo toàn các khoản còn sống',
+  tt38D10_2020.muc_do_tai_tao === 'DA_HOP_NHAT_TRICH_DAN'
+  && mockFullThenPartial.muc_do_tai_tao === 'DA_SUA_DOI_CAN_DOI_CHIEU_KHOAN'
+  && mockFullThenPartial.noi_dung_hop_nhat_trich_dan === null,
+  JSON.stringify({ m2020: tt38D10_2020.muc_do_tai_tao, afterPartial: mockFullThenPartial.muc_do_tai_tao }),
+);
+
+// 35 [Hồi quy LỖI 5]: 46/2026/NĐ-CP tại năm 2023 trả CHUA_CO_HIEU_LUC; tu_ngay==null lấy dự phòng/ngay_ban_hanh/co_moc_thieu_ngay; taiNgay==null lọc tương lai; soSanhTacDong xếp null sau ngày cũ
+const vb46 = vbRichByKhoa.get(khoa('46/2026/NĐ-CP'));
+const tt46At2023 = tinhTinhTrangTaiNgay(vb46, '2023-06-01', mockStore);
+const ttNullDateFutureEnact = taiTaoDieuKhoanTaiNgay({
+  dieuGoc: d10_38,
+  vbDich: vb38,
+  lichSuTacDong: [{ loai: 'SUA_DOI', van_ban_nguon: '121/2025/TT-BTC', dieu_nguon: 1, khoan_dich: '1', tu_ngay: null }],
+  timVanBanNguon: () => ({ so_hieu: '121/2025/TT-BTC', tinh_trang: 'CON_HIEU_LUC', hieu_luc_tu: null, ngay_ban_hanh: '2025-12-31' }),
+  taiNgay: '2023-01-01',
+});
+const ttNullDateUnknown = taiTaoDieuKhoanTaiNgay({
+  dieuGoc: d10_38,
+  vbDich: vb38,
+  lichSuTacDong: [{ loai: 'SUA_DOI', van_ban_nguon: '99/2016/TT-BTC', dieu_nguon: 1, khoan_dich: '1', tu_ngay: null }],
+  timVanBanNguon: () => ({ so_hieu: '99/2016/TT-BTC', tinh_trang: 'CON_HIEU_LUC', hieu_luc_tu: null, ngay_ban_hanh: null }),
+  taiNgay: '2023-01-01',
+});
+const ttNoTaiNgayFutureClause = taiTaoDieuKhoanTaiNgay({
+  dieuGoc: d10_38,
+  vbDich: vb38,
+  lichSuTacDong: [{ loai: 'BAI_BO', van_ban_nguon: '39/2018/TT-BTC', dieu_nguon: 1, khoan_dich: null, tu_ngay: '2099-01-01' }],
+  timVanBanNguon,
+  taiNgay: null,
+  store: mockStore,
+});
+const sortOrder = [{ van_ban_nguon: 'B', tu_ngay: null }, { van_ban_nguon: 'A', tu_ngay: '2018-06-05' }].sort(soSanhTacDong);
+check(
+  '[Hồi quy LỖI 5] Xử lý chặt 46/2026 tại 2023 (CHUA_CO_HIEU_LUC), tu_ngay==null, co_moc_thieu_ngay, taiNgay==null lọc tương lai & soSanhTacDong',
+  tt46At2023.tinh_trang_tai_ngay === 'CHUA_CO_HIEU_LUC'
+  && ttNullDateFutureEnact.tac_dong_sau_ngay_tra_cuu.length === 1
+  && ttNullDateUnknown.co_moc_thieu_ngay === true
+  && ttNullDateUnknown.canh_bao_ktstq.includes('co_moc_thieu_ngay=true')
+  && ttNoTaiNgayFutureClause.muc_do_tai_tao === 'NGUYEN_BAN_GOC'
+  && ttNoTaiNgayFutureClause.tac_dong_bi_tam_ngung_hoac_chua_hl.length === 1
+  && sortOrder[0].tu_ngay === '2018-06-05' && sortOrder[1].tu_ngay === null,
+  JSON.stringify({ tt46: tt46At2023.tinh_trang_tai_ngay, coMoc: ttNullDateUnknown.co_moc_thieu_ngay }),
+);
+
+// 36 [Hồi quy LỖI 6]: Chặn RE_DAN_CHIEU_DIEU gom nhầm "Điều 5 Thông tư này và Điều 8 Nghị định 08/2015/NĐ-CP"
+const mixedSelfAndTarget = 'Thực hiện theo Điều 5 Thông tư này và Điều 8 Nghị định 08/2015/NĐ-CP của Chính phủ.';
+const mixedRefs = trichDanChieuDieuTuNoiDung(mixedSelfAndTarget, 'TEST/SELF', so);
+check(
+  '[Hồi quy LỖI 6] RE_DAN_CHIEU_DIEU không gom nhầm "Điều 5 Thông tư này", đồng thời vẫn bắt chính xác "Điều 8 Nghị định 08/2015/NĐ-CP"',
+  mixedRefs.length === 1
+  && mixedRefs[0].dieuTarget === '8'
+  && mixedRefs[0].idDich === 'vb:08-2015-nd-cp:d:8'
+  && mixedSelfAndTarget.slice(mixedRefs[0].vi_tri_byte[0], mixedRefs[0].vi_tri_byte[1]) === mixedRefs[0].trich_dan,
+  JSON.stringify(mixedRefs),
+);
+
+// 37 [Hồi quy LỖI 7]: timLangGiengDoThi khi taiNgay == null tự động chặn 46/2026/NĐ-CP (TAM_NGUNG_HIEU_LUC) & kiemTraDoThiPlhq bắt lỗi giả mạo trich_dan cùng độ dài
+const nb46NoDate = timLangGiengDoThi(doThi, 'vb:46-2026-nd-cp', { chieu: 'DI' });
+const sampleDanChieu = doThi.canh.find((e) => e.loai_canh === 'DAN_CHIEU_DIEU');
+const tamperedTrichDan = `${sampleDanChieu.trich_dan.slice(0, -1)}X`;
+const tamperedGraph = {
+  ...doThi,
+  canh: [
+    { ...sampleDanChieu, trich_dan: tamperedTrichDan },
+  ],
+};
+const ktTampered = kiemTraDoThiPlhq(so, tamperedGraph, { dieuKhoan: dkClauseById });
+check(
+  '[Hồi quy LỖI 7] timLangGiengDoThi (taiNgay==null) chặn cạnh từ 46/2026/NĐ-CP và kiemTraDoThiPlhq bắt lỗi sửa 1 ký tự trich_dan cùng độ dài',
+  nb46NoDate.tong_canh === 0
+  && !ktTampered.hopLe
+  && ktTampered.loi.some((m) => m.includes('không khớp với trich_dan')),
+  JSON.stringify({ nb46: nb46NoDate.tong_canh, loiTampered: ktTampered.loi }),
 );
 
 assert.equal(fail, 0, `Có ${fail} ca kiểm thử thất bại`);
