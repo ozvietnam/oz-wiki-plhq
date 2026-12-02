@@ -1,7 +1,205 @@
 {
   "ngay": "2026-12-02",
-  "tong": 3049,
+  "tong": 3074,
   "diem": [
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 13/2016/TT-BNNPTNT",
+      "muc_tieu": "13/2016/TT-BNNPTNT",
+      "viec": "Tạo registry/van-ban/ cho 13/2016/TT-BNNPTNT (được nhắc bởi 02/VBHN-BNNPTNT/2021 (hop_nhat)). Dùng: node tools/them-van-ban.mjs \"13/2016/TT-BNNPTNT\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 18/2018/TT-BNNPTNT",
+      "muc_tieu": "18/2018/TT-BNNPTNT",
+      "viec": "Tạo registry/van-ban/ cho 18/2018/TT-BNNPTNT (được nhắc bởi 02/VBHN-BNNPTNT/2021 (hop_nhat)). Dùng: node tools/them-van-ban.mjs \"18/2018/TT-BNNPTNT\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 12/2020/TT-BNNPTNT",
+      "muc_tieu": "12/2020/TT-BNNPTNT",
+      "viec": "Tạo registry/van-ban/ cho 12/2020/TT-BNNPTNT (được nhắc bởi 02/VBHN-BNNPTNT/2021 (hop_nhat)). Dùng: node tools/them-van-ban.mjs \"12/2020/TT-BNNPTNT\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 90/2017/NĐ-CP",
+      "muc_tieu": "90/2017/NĐ-CP",
+      "viec": "Tạo registry/van-ban/ cho 90/2017/NĐ-CP (được nhắc bởi 02/VBHN-BNNPTNT/2022 (hop_nhat)). Dùng: node tools/them-van-ban.mjs \"90/2017/NĐ-CP\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 04/2020/NĐ-CP",
+      "muc_tieu": "04/2020/NĐ-CP",
+      "viec": "Tạo registry/van-ban/ cho 04/2020/NĐ-CP (được nhắc bởi 02/VBHN-BNNPTNT/2022 (hop_nhat)). Dùng: node tools/them-van-ban.mjs \"04/2020/NĐ-CP\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 14/2021/NĐ-CP",
+      "muc_tieu": "14/2021/NĐ-CP",
+      "viec": "Tạo registry/van-ban/ cho 14/2021/NĐ-CP (được nhắc bởi 02/VBHN-BNNPTNT/2022 (hop_nhat)). Dùng: node tools/them-van-ban.mjs \"14/2021/NĐ-CP\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 07/2022/NĐ-CP",
+      "muc_tieu": "07/2022/NĐ-CP",
+      "viec": "Tạo registry/van-ban/ cho 07/2022/NĐ-CP (được nhắc bởi 02/VBHN-BNNPTNT/2022 (hop_nhat)). Dùng: node tools/them-van-ban.mjs \"07/2022/NĐ-CP\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 48/2013/TT-BNNPTNT",
+      "muc_tieu": "48/2013/TT-BNNPTNT",
+      "viec": "Tạo registry/van-ban/ cho 48/2013/TT-BNNPTNT (được nhắc bởi 02/VBHN-BNNPTNT (hop_nhat)). Dùng: node tools/them-van-ban.mjs \"48/2013/TT-BNNPTNT\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 32/2022/TT-BNNPTNT",
+      "muc_tieu": "32/2022/TT-BNNPTNT",
+      "viec": "Tạo registry/van-ban/ cho 32/2022/TT-BNNPTNT (được nhắc bởi 02/VBHN-BNNPTNT (hop_nhat)). Dùng: node tools/them-van-ban.mjs \"32/2022/TT-BNNPTNT\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 26/2019/TT-BNNPTNT",
+      "muc_tieu": "26/2019/TT-BNNPTNT",
+      "viec": "Tạo registry/van-ban/ cho 26/2019/TT-BNNPTNT (được nhắc bởi 116/2026/VBHN-TT-BNNMT (hop_nhat)). Dùng: node tools/them-van-ban.mjs \"26/2019/TT-BNNPTNT\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 778/QĐ-BNN-TT",
+      "muc_tieu": "778/QĐ-BNN-TT",
+      "viec": "Tạo registry/van-ban/ cho 778/QĐ-BNN-TT (được nhắc bởi 116/2026/VBHN-TT-BNNMT (hop_nhat)). Dùng: node tools/them-van-ban.mjs \"778/QĐ-BNN-TT\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 07/2022/TT-BYT",
+      "muc_tieu": "07/2022/TT-BYT",
+      "viec": "Tạo registry/van-ban/ cho 07/2022/TT-BYT (được nhắc bởi 19/2026/VBHN-TT-BYT (hop_nhat)). Dùng: node tools/them-van-ban.mjs \"07/2022/TT-BYT\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 28/2025/TT-BYT",
+      "muc_tieu": "28/2025/TT-BYT",
+      "viec": "Tạo registry/van-ban/ cho 28/2025/TT-BYT (được nhắc bởi 20/2026/VBHN-TT-BYT (hop_nhat)). Dùng: node tools/them-van-ban.mjs \"28/2025/TT-BYT\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 03/2024/TT-BYT",
+      "muc_tieu": "03/2024/TT-BYT",
+      "viec": "Tạo registry/van-ban/ cho 03/2024/TT-BYT (được nhắc bởi 56/2026/TT-BYT (thay_the)). Dùng: node tools/them-van-ban.mjs \"03/2024/TT-BYT\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 22/2023/QH15",
+      "muc_tieu": "22/2023/QH15",
+      "viec": "Tạo registry/van-ban/ cho 22/2023/QH15 (được nhắc bởi 56/2026/TT-BYT (huong_dan)). Dùng: node tools/them-van-ban.mjs \"22/2023/QH15\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 48/2012/TT-BNNPTNT",
+      "muc_tieu": "48/2012/TT-BNNPTNT",
+      "viec": "Tạo registry/van-ban/ cho 48/2012/TT-BNNPTNT (được nhắc bởi 68/2026/TT-BNNMT (bai_bo)). Dùng: node tools/them-van-ban.mjs \"48/2012/TT-BNNPTNT\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 06/2018/TT-BNNPTNT",
+      "muc_tieu": "06/2018/TT-BNNPTNT",
+      "viec": "Tạo registry/van-ban/ cho 06/2018/TT-BNNPTNT (được nhắc bởi 68/2026/TT-BNNMT (bai_bo)). Dùng: node tools/them-van-ban.mjs \"06/2018/TT-BNNPTNT\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 24/2018/TT-BNNPTNT",
+      "muc_tieu": "24/2018/TT-BNNPTNT",
+      "viec": "Tạo registry/van-ban/ cho 24/2018/TT-BNNPTNT (được nhắc bởi 70/2026/TT-BNNMT (thay_the)). Dùng: node tools/them-van-ban.mjs \"24/2018/TT-BNNPTNT\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 18/2017/QH14",
+      "muc_tieu": "18/2017/QH14",
+      "viec": "Tạo registry/van-ban/ cho 18/2017/QH14 (được nhắc bởi 70/2026/TT-BNNMT (huong_dan)). Dùng: node tools/them-van-ban.mjs \"18/2017/QH14\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 41/2026/NĐ-CP",
+      "muc_tieu": "41/2026/NĐ-CP",
+      "viec": "Tạo registry/van-ban/ cho 41/2026/NĐ-CP (được nhắc bởi 70/2026/TT-BNNMT (huong_dan)). Dùng: node tools/them-van-ban.mjs \"41/2026/NĐ-CP\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 09/2026/TT-BCT",
+      "muc_tieu": "09/2026/TT-BCT",
+      "viec": "Tạo registry/van-ban/ cho 09/2026/TT-BCT (được nhắc bởi 74/2026/TT-BCT (sua_doi)). Dùng: node tools/them-van-ban.mjs \"09/2026/TT-BCT\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 10/2026/TT-BCT",
+      "muc_tieu": "10/2026/TT-BCT",
+      "viec": "Tạo registry/van-ban/ cho 10/2026/TT-BCT (được nhắc bởi 74/2026/TT-BCT (sua_doi)). Dùng: node tools/them-van-ban.mjs \"10/2026/TT-BCT\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
       "muc": "Thấp",
@@ -18849,6 +19047,15 @@
       "trongSo": 0
     },
     {
+      "ma": "SAP_CO_HIEU_LUC",
+      "muc": "Vừa",
+      "tieuDe": "56/2026/TT-BYT có hiệu lực ngày 2027-01-15",
+      "muc_tieu": "56/2026/TT-BYT",
+      "viec": "Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.",
+      "luong": "doc-hieu",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "5606/TB-TCHQ/2018: TB-TCHQ chưa có nguồn chính thống",
@@ -21711,6 +21918,15 @@
       "trongSo": 0
     },
     {
+      "ma": "SAP_CO_HIEU_LUC",
+      "muc": "Vừa",
+      "tieuDe": "68/2026/TT-BNNMT có hiệu lực ngày 2027-01-15",
+      "muc_tieu": "68/2026/TT-BNNMT",
+      "viec": "Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.",
+      "luong": "doc-hieu",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "680/TB-TCHQ/2019: TB-TCHQ chưa có nguồn chính thống",
@@ -22284,6 +22500,15 @@
       "muc_tieu": "6988/TB-TCHQ/2018",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "SAP_CO_HIEU_LUC",
+      "muc": "Vừa",
+      "tieuDe": "70/2026/TT-BNNMT có hiệu lực ngày 2027-01-15",
+      "muc_tieu": "70/2026/TT-BNNMT",
+      "viec": "Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.",
+      "luong": "doc-hieu",
       "trongSo": 0
     },
     {

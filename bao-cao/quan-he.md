@@ -191,6 +191,13 @@ flowchart LR
   n_01_2022_TT_BNNPTNT["01/2022/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_26_2018_TT_BNNPTNT["26/2018/TT-BNNPTNT<br/>hết hiệu lực"]
   n_11_2021_TT_BNNPTNT["11/2021/TT-BNNPTNT<br/>hết hiệu lực"]
+  n_02_VBHN_BNNPTNT_2021["02/VBHN-BNNPTNT/2021<br/>hết hiệu lực một phần"]
+  n_13_2016_TT_BNNPTNT["13/2016/TT-BNNPTNT<br/>chưa có trong sổ"]
+  n_18_2018_TT_BNNPTNT["18/2018/TT-BNNPTNT<br/>chưa có trong sổ"]
+  n_12_2020_TT_BNNPTNT["12/2020/TT-BNNPTNT<br/>chưa có trong sổ"]
+  n_02_VBHN_BNNPTNT["02/VBHN-BNNPTNT<br/>hết hiệu lực một phần"]
+  n_48_2013_TT_BNNPTNT["48/2013/TT-BNNPTNT<br/>chưa có trong sổ"]
+  n_32_2022_TT_BNNPTNT["32/2022/TT-BNNPTNT<br/>chưa có trong sổ"]
   n_03_2024_TT_BNNPTNT["03/2024/TT-BNNPTNT<br/>còn hiệu lực"]
   n_34_2018_TT_BNNPTNT["34/2018/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_04_VBHN_BNNMT["04/VBHN-BNNMT<br/>còn hiệu lực"]
@@ -245,6 +252,9 @@ flowchart LR
   n_71_2010_TT_BNNPTNT["71/2010/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_15_2023_TT_BNNPTNT["15/2023/TT-BNNPTNT<br/>còn hiệu lực"]
   n_12_2025_TT_BNNMT["12/2025/TT-BNNMT<br/>còn hiệu lực"]
+  n_116_2026_VBHN_TT_BNNMT["116/2026/VBHN-TT-BNNMT<br/>còn hiệu lực"]
+  n_26_2019_TT_BNNPTNT["26/2019/TT-BNNPTNT<br/>chưa có trong sổ"]
+  n_778_Q__BNN_TT["778/QĐ-BNN-TT<br/>chưa có trong sổ"]
   n_12_2022_TT_BGTVT["12/2022/TT-BGTVT<br/>hết hiệu lực"]
   n_41_2018_TT_BGTVT["41/2018/TT-BGTVT<br/>hết hiệu lực"]
   n_120_2024_N__CP["120/2024/NĐ-CP<br/>còn hiệu lực"]
@@ -276,7 +286,13 @@ flowchart LR
   n_1182_Q__BCT["1182/QĐ-BCT<br/>hết hiệu lực một phần"]
   n_19_2024_TT_BYT["19/2024/TT-BYT<br/>còn hiệu lực"]
   n_14_2018_TT_BYT["14/2018/TT-BYT<br/>hết hiệu lực"]
+  n_19_2026_VBHN_TT_BYT["19/2026/VBHN-TT-BYT<br/>còn hiệu lực"]
+  n_07_2022_TT_BYT["07/2022/TT-BYT<br/>chưa có trong sổ"]
+  n_44_2026_TT_BYT["44/2026/TT-BYT<br/>còn hiệu lực"]
   n_19_VBHN_BNNPTNT_2024["19/VBHN-BNNPTNT/2024<br/>hết hiệu lực một phần"]
+  n_20_2026_VBHN_TT_BYT["20/2026/VBHN-TT-BYT<br/>còn hiệu lực"]
+  n_28_2025_TT_BYT["28/2025/TT-BYT<br/>chưa có trong sổ"]
+  n_45_2026_TT_BYT["45/2026/TT-BYT<br/>chưa có hiệu lực"]
   n_16_2015_TT_BTTTT["16/2015/TT-BTTTT<br/>hết hiệu lực"]
   n_22_2026_N__CP["22/2026/NĐ-CP<br/>còn hiệu lực"]
   n_127_2007_N__CP["127/2007/NĐ-CP<br/>hết hiệu lực"]
@@ -329,14 +345,24 @@ flowchart LR
   n_71_2025_TT_BXD["71/2025/TT-BXD<br/>hết hiệu lực một phần"]
   n_499_2019_Q__BCT["499/2019/QĐ-BCT<br/>còn hiệu lực"]
   n_326_2018_Q__BCT["326/2018/QĐ-BCT<br/>còn hiệu lực"]
+  n_56_2026_TT_BYT["56/2026/TT-BYT<br/>chưa có hiệu lực"]
+  n_03_2024_TT_BYT["03/2024/TT-BYT<br/>chưa có trong sổ"]
   n_73_2018_N__CP["73/2018/NĐ-CP<br/>hết hiệu lực"]
   n_67_2026_VBHN_BNNMT["67/2026/VBHN-BNNMT<br/>còn hiệu lực"]
   n_01_2026_TT_BNNMT["01/2026/TT-BNNMT<br/>còn hiệu lực"]
   n_22_2026_TT_BNNMT["22/2026/TT-BNNMT<br/>còn hiệu lực"]
+  n_68_2026_TT_BNNMT["68/2026/TT-BNNMT<br/>chưa có hiệu lực"]
+  n_48_2012_TT_BNNPTNT["48/2012/TT-BNNPTNT<br/>chưa có trong sổ"]
+  n_06_2018_TT_BNNPTNT["06/2018/TT-BNNPTNT<br/>chưa có trong sổ"]
   n_69_2025_QH15["69/2025/QH15<br/>còn hiệu lực"]
   n_06_2007_QH12["06/2007/QH12<br/>hết hiệu lực"]
+  n_70_2026_TT_BNNMT["70/2026/TT-BNNMT<br/>chưa có hiệu lực"]
+  n_24_2018_TT_BNNPTNT["24/2018/TT-BNNPTNT<br/>chưa có trong sổ"]
   n_73_2021_QH14["73/2021/QH14<br/>còn hiệu lực"]
   n_23_2000_QH10["23/2000/QH10<br/>hết hiệu lực"]
+  n_74_2026_TT_BCT["74/2026/TT-BCT<br/>còn hiệu lực"]
+  n_09_2026_TT_BCT["09/2026/TT-BCT<br/>chưa có trong sổ"]
+  n_10_2026_TT_BCT["10/2026/TT-BCT<br/>chưa có trong sổ"]
   n_78_2025_QH15["78/2025/QH15<br/>còn hiệu lực"]
   n_05_2007_QH12["05/2007/QH12<br/>còn hiệu lực"]
   n_6266_Q__BCA["6266/QĐ-BCA<br/>chưa xác minh"]
@@ -345,6 +371,11 @@ flowchart LR
   n_01_2021_TT_BL_TBXH -->|thay thế từ 2021-07-18| n_22_2018_TT_BL_TBXH
   n_01_2022_TT_BNNPTNT -->|sửa đổi sửa đổi, bổ sung Điều 7; điểm a khoản 1 và điểm a khoản 2 Điều 10; khoản 2 và khoản 3 Điều 13; điểm đ khoản 1 Điều 15; thay thế Phụ lục II, Phụ lục IV, Phụ lục V bằng Phụ lục XX, Phụ lục XXI, Phụ lục XXII ban hành kèm theo TT 01/2022/TT-BNNPTNT từ 2022-03-04| n_26_2018_TT_BNNPTNT
   n_01_2022_TT_BNNPTNT -->|sửa đổi thay thế Phần A Mục 16 Phụ lục I bằng Phụ lục XXIII ban hành kèm theo TT 01/2022/TT-BNNPTNT từ 2022-03-04| n_11_2021_TT_BNNPTNT
+  n_02_VBHN_BNNPTNT_2021 -->|hợp nhất| n_13_2016_TT_BNNPTNT
+  n_02_VBHN_BNNPTNT_2021 -->|hợp nhất| n_18_2018_TT_BNNPTNT
+  n_02_VBHN_BNNPTNT_2021 -->|hợp nhất| n_12_2020_TT_BNNPTNT
+  n_02_VBHN_BNNPTNT -->|hợp nhất| n_48_2013_TT_BNNPTNT
+  n_02_VBHN_BNNPTNT -->|hợp nhất| n_32_2022_TT_BNNPTNT
   n_03_2024_TT_BNNPTNT -->|bãi bỏ một số quy định từ 2024-05-16| n_34_2018_TT_BNNPTNT
   n_04_VBHN_BNNMT -->|hợp nhất| n_26_2025_TT_BNNMT
   n_06_2019_N__CP -->|thay thế từ 2019-03-10| n_32_2006_N__CP
@@ -393,6 +424,9 @@ flowchart LR
   n_114_2026_VBHN_TT_BNNMT -->|hợp nhất| n_71_2010_TT_BNNPTNT
   n_114_2026_VBHN_TT_BNNMT -->|hợp nhất| n_15_2023_TT_BNNPTNT
   n_114_2026_VBHN_TT_BNNMT -->|hợp nhất| n_12_2025_TT_BNNMT
+  n_116_2026_VBHN_TT_BNNMT -->|hợp nhất| n_26_2019_TT_BNNPTNT
+  n_116_2026_VBHN_TT_BNNMT -->|hợp nhất| n_12_2025_TT_BNNMT
+  n_116_2026_VBHN_TT_BNNMT -->|hợp nhất| n_778_Q__BNN_TT
   n_12_2022_TT_BGTVT -->|thay thế toàn bộ từ 2022-08-15| n_41_2018_TT_BGTVT
   n_120_2024_N__CP -->|sửa đổi từ 2024-11-15| n_102_2020_N__CP
   n_129_2024_N__CP -->|sửa đổi từ 2024-11-30| n_91_2016_N__CP
@@ -417,6 +451,8 @@ flowchart LR
   n_17_2023_TT_BNNPTNT -->|bãi bỏ từ 2024-01-30| n_924_Q__BNN_TCLN
   n_1725_Q__BCT -->|thay thế Phụ lục II từ 2024-07-01| n_1182_Q__BCT
   n_19_2024_TT_BYT -->|thay thế từ 2024-11-16| n_14_2018_TT_BYT
+  n_19_2026_VBHN_TT_BYT -->|hợp nhất| n_07_2022_TT_BYT
+  n_19_2026_VBHN_TT_BYT -->|hợp nhất| n_44_2026_TT_BYT
   n_19_VBHN_BNNPTNT_2024 -->|thay thế từ 2024-05-27| n_06_VBHN_BNNPTNT
   n_19_VBHN_BNNPTNT_2024 -->|hợp nhất| n_33_2014_TT_BNNPTNT
   n_19_VBHN_BNNPTNT_2024 -->|hợp nhất| n_34_2018_TT_BNNPTNT
@@ -424,6 +460,8 @@ flowchart LR
   n_19_VBHN_BNNPTNT_2024 -->|hợp nhất| n_03_2024_TT_BNNPTNT
   n_19_VBHN_BNNPTNT -->|hợp nhất| n_26_2018_TT_BNNPTNT
   n_19_VBHN_BNNPTNT -->|hợp nhất| n_01_2022_TT_BNNPTNT
+  n_20_2026_VBHN_TT_BYT -->|hợp nhất| n_28_2025_TT_BYT
+  n_20_2026_VBHN_TT_BYT -->|hợp nhất| n_45_2026_TT_BYT
   n_22_2018_TT_BTTTT -->|thay thế Toàn bộ Thông tư số 16/2015/TT-BTTTT ngày 17/6/2015 quy định chi tiết thi hành Nghị định số 187/2013/NĐ-CP về xuất khẩu, nhập khẩu hàng hóa trong lĩnh vực in, phát hành xuất bản phẩm (cùng Thông tư sửa đổi, bổ sung số 41/2016/TT-BTTTT ngày 26/12/2016) từ 2019-02-12| n_16_2015_TT_BTTTT
   n_22_2026_N__CP -->|thay thế toàn bộ từ 2026-01-16| n_127_2007_N__CP
   n_2393_Q__BYT -->|sửa đổi từ 2025-08-18| n_7866_Q__BYT
@@ -474,12 +512,19 @@ flowchart LR
   n_49_2026_TT_BXD -->|bãi bỏ từ 2026-07-01| n_62_2024_TT_BGTVT
   n_49_2026_TT_BXD -->|bãi bỏ Chương X, Phụ lục II và Phụ lục III từ 2026-07-01| n_71_2025_TT_BXD
   n_499_2019_Q__BCT -->|sửa đổi Cập nhật phạm vi danh mục mặt hàng và cơ quan kiểm tra chuyên ngành thuộc Bộ Công Thương từ 2019-08-01| n_326_2018_Q__BCT
+  n_56_2026_TT_BYT -->|thay thế từ 2027-01-15| n_03_2024_TT_BYT
   n_57_2022_N__CP -->|thay thế từ 2022-08-25| n_73_2018_N__CP
   n_62_2024_TT_BGTVT -->|sửa đổi khoản 2–3 Điều 3; Điều 6–7; thay Phụ lục I–II từ 2025-02-15| n_12_2022_TT_BGTVT
   n_67_2026_VBHN_BNNMT -->|hợp nhất Thông tư gốc quy định về kiểm dịch động vật, sản phẩm động vật trên cạn (ban hành và có hiệu lực từ ngày 01-01-2026; khoản 2 Điều 30 thay thế Thông tư 25/2016/TT-BNNPTNT và các Thông tư sửa đổi 35/2018/TT-BNNPTNT, 09/2022/TT-BNNPTNT, 04/2024/TT-BNNPTNT, 28/2025/TT-BNNMT) từ 2026-06-12| n_01_2026_TT_BNNMT
   n_67_2026_VBHN_BNNMT -->|hợp nhất Thông tư sửa đổi, bổ sung một số Thông tư liên quan phân cấp, cắt giảm, đơn giản hóa thủ tục hành chính thuộc phạm vi quản lý nhà nước của Bộ Nông nghiệp và Môi trường (ban hành và có hiệu lực từ ngày 19-05-2026; Điều 15 sửa đổi, bổ sung một số điều của Thông tư 01/2026/TT-BNNMT) từ 2026-06-12| n_22_2026_TT_BNNMT
+  n_68_2026_TT_BNNMT -->|bãi bỏ khoản 1 Điều 4, Phụ lục IXA và một số cụm từ về thủy sản tại căn cứ ban hành, tên Thông tư, Điều 1, khoản 2/3/5 Điều 2, điểm a khoản 1 Điều 6, khoản 1 Điều 16, điểm b khoản 4 Điều 17, Phụ lục I, II, III, VII từ 2027-01-15| n_48_2012_TT_BNNPTNT
+  n_68_2026_TT_BNNMT -->|bãi bỏ các nội dung sửa đổi, bổ sung Thông tư 48/2012/TT-BNNPTNT liên quan lĩnh vực thủy sản (khoản 1 Điều 16, Phụ lục IXA, Phụ lục IXB...) từ 2027-01-15| n_06_2018_TT_BNNPTNT
   n_69_2025_QH15 -->|thay thế từ 2026-01-01| n_06_2007_QH12
+  n_70_2026_TT_BNNMT -->|thay thế từ 2027-01-15| n_24_2018_TT_BNNPTNT
+  n_70_2026_TT_BNNMT -->|bãi bỏ Điều 6 từ 2027-01-15| n_01_2022_TT_BNNPTNT
   n_73_2021_QH14 -->|thay thế từ 2022-01-01| n_23_2000_QH10
+  n_74_2026_TT_BCT -->|sửa đổi căn cứ ban hành, Điều 2 (lùi hiệu lực sang 01-12-2026), Điều 3 (điều khoản chuyển tiếp 12 tháng đối với sản phẩm sữa dạng lỏng sản xuất, kinh doanh, nhập khẩu) và Mục IV.2 QCVN 28:2026/BCT (Sửa đổi 01:2026 QCVN 28:2026/BCT tại Phụ lục I) từ 2026-12-01| n_09_2026_TT_BCT
+  n_74_2026_TT_BCT -->|sửa đổi căn cứ ban hành, Điều 3 (điều khoản chuyển tiếp 12 tháng đối với dầu thực vật tinh chế sản xuất, kinh doanh, nhập khẩu) và Mục IV.2, IV.3 QCVN 29:2026/BCT (Sửa đổi 01:2026 QCVN 29:2026/BCT tại Phụ lục II) từ 2026-12-01| n_10_2026_TT_BCT
   n_78_2025_QH15 -->|sửa đổi| n_05_2007_QH12
   n_82_2022_N__CP -->|sửa đổi từ 2022-12-22| n_113_2017_N__CP
   n_8378_Q__BCA -->|thay thế từ 2025-10-14| n_6266_Q__BCA
@@ -854,6 +899,11 @@ flowchart LR
 
 ```mermaid
 flowchart LR
+  n_02_VBHN_BNNPTNT_2022["02/VBHN-BNNPTNT/2022<br/>hết hiệu lực"]
+  n_90_2017_N__CP["90/2017/NĐ-CP<br/>chưa có trong sổ"]
+  n_04_2020_N__CP["04/2020/NĐ-CP<br/>chưa có trong sổ"]
+  n_14_2021_N__CP["14/2021/NĐ-CP<br/>chưa có trong sổ"]
+  n_07_2022_N__CP["07/2022/NĐ-CP<br/>chưa có trong sổ"]
   n_109_2011_N__CP["109/2011/NĐ-CP<br/>hết hiệu lực"]
   n_47_2009_N__CP["47/2009/NĐ-CP<br/>hết hiệu lực"]
   n_169_2026_N__CP["169/2026/NĐ-CP<br/>còn hiệu lực"]
@@ -871,6 +921,10 @@ flowchart LR
   n_58_2005_QH11["58/2005/QH11<br/>hết hiệu lực"]
   n_90_2020_TT_BTC["90/2020/TT-BTC<br/>hết hiệu lực"]
   n_155_2016_TT_BTC["155/2016/TT-BTC<br/>hết hiệu lực"]
+  n_02_VBHN_BNNPTNT_2022 -->|hợp nhất| n_90_2017_N__CP
+  n_02_VBHN_BNNPTNT_2022 -->|hợp nhất| n_04_2020_N__CP
+  n_02_VBHN_BNNPTNT_2022 -->|hợp nhất| n_14_2021_N__CP
+  n_02_VBHN_BNNPTNT_2022 -->|hợp nhất| n_07_2022_N__CP
   n_109_2011_N__CP -->|sửa đổi từ 2012-01-20| n_47_2009_N__CP
   n_169_2026_N__CP -->|thay thế toàn bộ| n_128_2020_N__CP
   n_23_VBHN_BTC -->|hợp nhất| n_128_2020_N__CP

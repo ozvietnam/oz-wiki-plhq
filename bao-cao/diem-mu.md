@@ -1,13 +1,14 @@
 # Báo cáo điểm mù — 2026-12-02
 
-Tổng 3049 điểm: **9 cao**, 13 vừa, 3027 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3074 điểm: **31 cao**, 16 vừa, 3027 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
 | Nhóm | Mức | Số điểm | Luồng việc |
 |---|---|---|---|
+| Được nhắc nhưng chưa có trong sổ | Cao | 22 | `he-thong-hoa` |
 | Sắp hết hiệu lực (≤60 ngày) | Cao | 9 | `hieu-luc` |
-| Sắp có hiệu lực (≤60 ngày) | Vừa | 6 | `doc-hieu` |
+| Sắp có hiệu lực (≤60 ngày) | Vừa | 9 | `doc-hieu` |
 | Văn bản nền tảng (có toàn văn) chưa có trang wiki/sources/ | Vừa | 5 | `doc-hieu` |
 | Thư viện hs-code-api ghi khác sổ | Vừa | 1 | `hieu-luc` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
@@ -21,6 +22,31 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 | HS_API đã chặn săn — chờ nguồn A / số hiệu đúng (không săn lặp) | Thấp | 4 | `hieu-luc` |
 | Chưa có toàn văn | Thấp | 2 | `nap-lam-sach` |
 
+## Được nhắc nhưng chưa có trong sổ (22)
+
+- [ ] **Chưa có trong sổ: 13/2016/TT-BNNPTNT** — Tạo registry/van-ban/ cho 13/2016/TT-BNNPTNT (được nhắc bởi 02/VBHN-BNNPTNT/2021 (hop_nhat)). Dùng: node tools/them-van-ban.mjs "13/2016/TT-BNNPTNT"
+- [ ] **Chưa có trong sổ: 18/2018/TT-BNNPTNT** — Tạo registry/van-ban/ cho 18/2018/TT-BNNPTNT (được nhắc bởi 02/VBHN-BNNPTNT/2021 (hop_nhat)). Dùng: node tools/them-van-ban.mjs "18/2018/TT-BNNPTNT"
+- [ ] **Chưa có trong sổ: 12/2020/TT-BNNPTNT** — Tạo registry/van-ban/ cho 12/2020/TT-BNNPTNT (được nhắc bởi 02/VBHN-BNNPTNT/2021 (hop_nhat)). Dùng: node tools/them-van-ban.mjs "12/2020/TT-BNNPTNT"
+- [ ] **Chưa có trong sổ: 90/2017/NĐ-CP** — Tạo registry/van-ban/ cho 90/2017/NĐ-CP (được nhắc bởi 02/VBHN-BNNPTNT/2022 (hop_nhat)). Dùng: node tools/them-van-ban.mjs "90/2017/NĐ-CP"
+- [ ] **Chưa có trong sổ: 04/2020/NĐ-CP** — Tạo registry/van-ban/ cho 04/2020/NĐ-CP (được nhắc bởi 02/VBHN-BNNPTNT/2022 (hop_nhat)). Dùng: node tools/them-van-ban.mjs "04/2020/NĐ-CP"
+- [ ] **Chưa có trong sổ: 14/2021/NĐ-CP** — Tạo registry/van-ban/ cho 14/2021/NĐ-CP (được nhắc bởi 02/VBHN-BNNPTNT/2022 (hop_nhat)). Dùng: node tools/them-van-ban.mjs "14/2021/NĐ-CP"
+- [ ] **Chưa có trong sổ: 07/2022/NĐ-CP** — Tạo registry/van-ban/ cho 07/2022/NĐ-CP (được nhắc bởi 02/VBHN-BNNPTNT/2022 (hop_nhat)). Dùng: node tools/them-van-ban.mjs "07/2022/NĐ-CP"
+- [ ] **Chưa có trong sổ: 48/2013/TT-BNNPTNT** — Tạo registry/van-ban/ cho 48/2013/TT-BNNPTNT (được nhắc bởi 02/VBHN-BNNPTNT (hop_nhat)). Dùng: node tools/them-van-ban.mjs "48/2013/TT-BNNPTNT"
+- [ ] **Chưa có trong sổ: 32/2022/TT-BNNPTNT** — Tạo registry/van-ban/ cho 32/2022/TT-BNNPTNT (được nhắc bởi 02/VBHN-BNNPTNT (hop_nhat)). Dùng: node tools/them-van-ban.mjs "32/2022/TT-BNNPTNT"
+- [ ] **Chưa có trong sổ: 26/2019/TT-BNNPTNT** — Tạo registry/van-ban/ cho 26/2019/TT-BNNPTNT (được nhắc bởi 116/2026/VBHN-TT-BNNMT (hop_nhat)). Dùng: node tools/them-van-ban.mjs "26/2019/TT-BNNPTNT"
+- [ ] **Chưa có trong sổ: 778/QĐ-BNN-TT** — Tạo registry/van-ban/ cho 778/QĐ-BNN-TT (được nhắc bởi 116/2026/VBHN-TT-BNNMT (hop_nhat)). Dùng: node tools/them-van-ban.mjs "778/QĐ-BNN-TT"
+- [ ] **Chưa có trong sổ: 07/2022/TT-BYT** — Tạo registry/van-ban/ cho 07/2022/TT-BYT (được nhắc bởi 19/2026/VBHN-TT-BYT (hop_nhat)). Dùng: node tools/them-van-ban.mjs "07/2022/TT-BYT"
+- [ ] **Chưa có trong sổ: 28/2025/TT-BYT** — Tạo registry/van-ban/ cho 28/2025/TT-BYT (được nhắc bởi 20/2026/VBHN-TT-BYT (hop_nhat)). Dùng: node tools/them-van-ban.mjs "28/2025/TT-BYT"
+- [ ] **Chưa có trong sổ: 03/2024/TT-BYT** — Tạo registry/van-ban/ cho 03/2024/TT-BYT (được nhắc bởi 56/2026/TT-BYT (thay_the)). Dùng: node tools/them-van-ban.mjs "03/2024/TT-BYT"
+- [ ] **Chưa có trong sổ: 22/2023/QH15** — Tạo registry/van-ban/ cho 22/2023/QH15 (được nhắc bởi 56/2026/TT-BYT (huong_dan)). Dùng: node tools/them-van-ban.mjs "22/2023/QH15"
+- [ ] **Chưa có trong sổ: 48/2012/TT-BNNPTNT** — Tạo registry/van-ban/ cho 48/2012/TT-BNNPTNT (được nhắc bởi 68/2026/TT-BNNMT (bai_bo)). Dùng: node tools/them-van-ban.mjs "48/2012/TT-BNNPTNT"
+- [ ] **Chưa có trong sổ: 06/2018/TT-BNNPTNT** — Tạo registry/van-ban/ cho 06/2018/TT-BNNPTNT (được nhắc bởi 68/2026/TT-BNNMT (bai_bo)). Dùng: node tools/them-van-ban.mjs "06/2018/TT-BNNPTNT"
+- [ ] **Chưa có trong sổ: 24/2018/TT-BNNPTNT** — Tạo registry/van-ban/ cho 24/2018/TT-BNNPTNT (được nhắc bởi 70/2026/TT-BNNMT (thay_the)). Dùng: node tools/them-van-ban.mjs "24/2018/TT-BNNPTNT"
+- [ ] **Chưa có trong sổ: 18/2017/QH14** — Tạo registry/van-ban/ cho 18/2017/QH14 (được nhắc bởi 70/2026/TT-BNNMT (huong_dan)). Dùng: node tools/them-van-ban.mjs "18/2017/QH14"
+- [ ] **Chưa có trong sổ: 41/2026/NĐ-CP** — Tạo registry/van-ban/ cho 41/2026/NĐ-CP (được nhắc bởi 70/2026/TT-BNNMT (huong_dan)). Dùng: node tools/them-van-ban.mjs "41/2026/NĐ-CP"
+- [ ] **Chưa có trong sổ: 09/2026/TT-BCT** — Tạo registry/van-ban/ cho 09/2026/TT-BCT (được nhắc bởi 74/2026/TT-BCT (sua_doi)). Dùng: node tools/them-van-ban.mjs "09/2026/TT-BCT"
+- [ ] **Chưa có trong sổ: 10/2026/TT-BCT** — Tạo registry/van-ban/ cho 10/2026/TT-BCT (được nhắc bởi 74/2026/TT-BCT (sua_doi)). Dùng: node tools/them-van-ban.mjs "10/2026/TT-BCT"
+
 ## Sắp hết hiệu lực (≤60 ngày) (9)
 
 - [ ] **08/2023/TT-BCT hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 08/2023/TT-BCT.
@@ -33,13 +59,16 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **51/2019/NĐ-CP hết hiệu lực ngày 2027-01-05** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 51/2019/NĐ-CP.
 - [ ] **72/2026/NĐ-CP hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 72/2026/NĐ-CP.
 
-## Sắp có hiệu lực (≤60 ngày) (6)
+## Sắp có hiệu lực (≤60 ngày) (9)
 
 - [ ] **154/2026/TT-BTC có hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **372/2026/NĐ-CP có hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **415/2026/NĐ-CP có hiệu lực ngày 2027-01-05** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **45/2026/TT-BYT có hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
+- [ ] **56/2026/TT-BYT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **63/2026/TT-BKHCN có hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
+- [ ] **68/2026/TT-BNNMT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
+- [ ] **70/2026/TT-BNNMT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **71/2026/TT-BCT có hiệu lực ngày 2027-01-08** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 
 ## Văn bản nền tảng (có toàn văn) chưa có trang wiki/sources/ (5)
