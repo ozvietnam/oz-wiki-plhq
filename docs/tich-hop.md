@@ -8,7 +8,7 @@ URL ổn định trên nhánh `main`: `https://raw.githubusercontent.com/ozvietn
 
 ## Phát hành ổn định (bản chụp gắn thẻ)
 
-Ngoài URL `main`, mỗi lần **bất kỳ** tệp nào trong gói `dist/` **đổi** so với `HEAD`, workflow `dung-lai-va-bao-hs-code-api` (`.github/workflows/bao-hs-code-api.yml`) tạo một GitHub Release gắn thẻ `dist-YYYY-MM-DD` (hậu tố `.N` nếu trùng ngày), đính kèm đủ bộ **8 tệp dữ liệu máy** (`1.7.0`, do `npm run dung` xuất đồng bộ) cùng **`dist/manifest.json`** và bản băm:
+Ngoài URL `main`, mỗi lần **bất kỳ** tệp nào trong gói `dist/` **đổi** so với `HEAD`, workflow `dung-lai-va-bao-hs-code-api` (`.github/workflows/bao-hs-code-api.yml`) tạo một GitHub Release gắn thẻ `dist-YYYY-MM-DD` (hậu tố `.N` nếu trùng ngày), đính kèm đủ bộ **13 tệp dữ liệu máy** (`1.7.0`, do `npm run dung` xuất đồng bộ) cùng **`dist/manifest.json`** và bản băm:
 
 - `registry.json`
 - `hs-index.json`
@@ -18,7 +18,12 @@ Ngoài URL `main`, mỗi lần **bất kỳ** tệp nào trong gói `dist/` **đ
 - `dieu-khoan.json`
 - `cas-index.json`
 - `chinh-sach-mo-ta.json` *(Tầng 2 theo mô tả & 25 viết tắt PLHQ, dựng bởi `dungChinhSachMoTa()` trong [`tools/lib/chinh-sach-mo-ta.mjs`](../tools/lib/chinh-sach-mo-ta.mjs); bổ sung từ `1.5.0` Wave 8)*
-- `manifest.json` *(Bản kê `1.7.0`: `chuan_lop_du_lieu: "lop-kho@1"`, `bieu_thue_doi_chieu`, `sha256`, `bytes`, `lop_du_lieu` & `truong_lan` cho 8 tệp — dùng để kiểm toàn vẹn & đồng bộ gia tăng)*
+- `xuat-xu-fta.json` *(Hiệp định FTA, 8 quy tắc thẩm định C/O & bảng PSR — `fta-psr@2`, `lop_du_lieu: "LUAT"`)*
+- `pvtm.json` *(Sổ các vụ việc phòng vệ thương mại CBPG/CTC/TV — `pvtm@1`, `lop_du_lieu: "LUAT"`)*
+- `thu-tuc.json` *(Thủ tục chuyên ngành, mã TTHC cổng NSW, SLA & miễn giảm — `thu-tuc@1`, `lop_du_lieu: "LUAT"`)*
+- `thuc-the.json` *(Thực thể pháp lý ghim tọa độ byte & 40 mã loại hình VNACCS — `thuc-the-plhq@1`, `lop_du_lieu: "RUT_TU_LUAT"`)*
+- `do-thi-plhq.json` *(Đồ thị thuộc tính lưỡng thời gian 3 bậc chứng cứ ADR-0002 — `do-thi-plhq@1`, `lop_du_lieu: "RUT_TU_LUAT"`)*
+- `manifest.json` *(Bản kê `1.7.0`: `chuan_lop_du_lieu: "lop-kho@1"`, `bieu_thue_doi_chieu`, `sha256`, `bytes`, `lop_du_lieu` & `truong_lan` cho đủ 13 tệp — dùng để kiểm toàn vẹn & đồng bộ gia tăng)*
 - `SHA256SUMS`
 
 Ba loại URL, hợp đồng như sau:

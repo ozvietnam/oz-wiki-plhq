@@ -24,6 +24,8 @@ import { dungChinhSachMoTa } from './lib/chinh-sach-mo-ta.mjs';
 import { dungXuatXuFta } from './lib/xuat-xu-fta.mjs';
 import { dungPhongVeThuongMai } from './lib/phong-ve-thuong-mai.mjs';
 import { dungThuTucChuyenNganh } from './lib/thu-tuc-chuyen-nganh.mjs';
+import { dungThucThePlhq } from './lib/thuc-the-plhq.mjs';
+import { dungDoThiPlhq } from './lib/do-thi-plhq.mjs';
 import { LOP_DU_LIEU, tinhVanTay, dungManifest } from './lib/van-tay.mjs';
 
 const BIEU_TUONG = {
@@ -199,6 +201,12 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const thuTuc = dungThuTucChuyenNganh(so, inRoot, today);
   writeFileSync(join(outRoot, 'dist', 'thu-tuc.json'), JSON.stringify(thuTuc, null, 2) + '\n');
   console.log(`dist/thu-tuc.json (${thuTuc.tong_thu_tuc} thủ tục, chuẩn ${thuTuc.chuan_thu_tuc})`);
+  const thucThe = dungThucThePlhq(so, inRoot, today, { dieuKhoan, thuTuc, pvtm, casIndex });
+  writeFileSync(join(outRoot, 'dist', 'thuc-the.json'), JSON.stringify(thucThe, null, 1) + '\n');
+  console.log(`dist/thuc-the.json (${thucThe.thong_ke.tong_thuc_the} thực thể, ${thucThe.thong_ke.tong_diem_neo_dieu_khoan} điểm neo byte, chuẩn ${thucThe.chuan_thuc_the})`);
+  const doThi = dungDoThiPlhq(so, inRoot, today, { dieuKhoan, thuTuc, xuatXuFta, pvtm, wikiIndex, cmMa });
+  writeFileSync(join(outRoot, 'dist', 'do-thi-plhq.json'), JSON.stringify(doThi, null, 1) + '\n');
+  console.log(`dist/do-thi-plhq.json (${doThi.thong_ke.tong_dinh} đỉnh, ${doThi.thong_ke.tong_canh} cạnh, chuẩn ${doThi.chuan_do_thi})`);
   const manifest = dungManifest({
     distDir: join(outRoot, 'dist'),
     phienBan: today,
@@ -233,6 +241,16 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       { ten: 'xuat-xu-fta.json', lop_du_lieu: LOP_DU_LIEU.LUAT },
       { ten: 'pvtm.json', lop_du_lieu: LOP_DU_LIEU.LUAT },
       { ten: 'thu-tuc.json', lop_du_lieu: LOP_DU_LIEU.LUAT },
+      { ten: 'thuc-the.json', lop_du_lieu: LOP_DU_LIEU.RUT_TU_LUAT },
+      {
+        ten: 'do-thi-plhq.json',
+        lop_du_lieu: LOP_DU_LIEU.RUT_TU_LUAT,
+        truong_lan: {
+          BAC_1_CONG_BO: LOP_DU_LIEU.LUAT,
+          BAC_2_TAT_DINH: LOP_DU_LIEU.RUT_TU_LUAT,
+          BAC_3_BO_TRO: LOP_DU_LIEU.BO_TRO,
+        },
+      },
     ],
   });
   writeFileSync(join(outRoot, 'dist', 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');

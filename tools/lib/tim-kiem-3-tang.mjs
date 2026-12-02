@@ -286,10 +286,20 @@ export function timThucThe3Tang(chiMuc, cauTruyVan, opts = {}) {
     // 2b. Quét cụm không dấu (CHỈ khi câu truy vấn không dấu — chống chập dấu cho câu đã gõ dấu!)
     if (!coDau) {
       const tokensAscii = tokensNfc.map((t) => chuanKhoaKhongDau(t));
-      for (let g = maxGram; g >= 2; g -= 1) {
+      for (let g = maxGram; g >= 1; g -= 1) {
         for (let i = 0; i <= tokensAscii.length - g; i += 1) {
           const phraseAscii = tokensAscii.slice(i, i + g).join(' ');
-          const aIdxs = locTheoNhom(chiMuc.asciiMap.get(phraseAscii));
+          if (g === 1) {
+            if (phraseAscii.length < 2 || TU_DON_CHUNG_KHONG_GHIM_PHU.has(phraseAscii)) continue;
+            if (laTokenTenMienHoacMaLoLa(tokensNfc[i], chiMuc)) continue;
+            const laChuThuan = RE_TOKEN_CHU_THUAN.test(phraseAscii);
+            const laMaCoSo = RE_TOKEN_CO_SO_HOAC_KY_HIEU.test(phraseAscii);
+            if (!laChuThuan && !laMaCoSo) continue;
+          }
+          let aIdxs = locTheoNhom(chiMuc.asciiMap.get(phraseAscii));
+          if (g === 1 && RE_TOKEN_CHU_THUAN.test(phraseAscii)) {
+            aIdxs = aIdxs.filter((idx) => NHOM_CHO_PHEP_GHIM_CHU_THUAN.has(chiMuc.entities[idx]?.nhom));
+          }
           if (aIdxs.length === 0) continue;
           // Trả ĐẦY ĐỦ MỌI ứng viên của khóa không dấu khớp được
           for (const idx of aIdxs) {

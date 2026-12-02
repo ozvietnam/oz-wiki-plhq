@@ -74,6 +74,8 @@ try {
     'xuat-xu-fta.json',
     'pvtm.json',
     'thu-tuc.json',
+    'thuc-the.json',
+    'do-thi-plhq.json',
   ];
 
   let shaMatchAll = true;
@@ -87,17 +89,19 @@ try {
     }
   }
 
-  t('manifest.json: chuan_lop_du_lieu = lop-kho@1, đủ 11 tệp khớp SHA-256 + bytes thật trên đĩa',
+  t('manifest.json: chuan_lop_du_lieu = lop-kho@1, đủ 13 tệp khớp SHA-256 + bytes thật trên đĩa',
     manifest.luoc_do_phien_ban === LUOC_DO_PHIEN_BAN
     && manifest.chuan_lop_du_lieu === 'lop-kho@1'
-    && manifest.tong_tep === 11
-    && Object.keys(manifest.tep || {}).length === 11
+    && manifest.tong_tep === 13
+    && Object.keys(manifest.tep || {}).length === 13
     && shaMatchAll
     && manifest.tep['hs-index-theo-ma.json']?.truong_lan?.tien_le_tb_tchq === 'TIEN_LE'
     && manifest.tep['dieu-khoan.json']?.truong_lan?.tom_tat_nhap === 'BO_TRO'
     && manifest.tep['xuat-xu-fta.json']?.lop_du_lieu === 'LUAT'
     && manifest.tep['pvtm.json']?.lop_du_lieu === 'LUAT'
-    && manifest.tep['thu-tuc.json']?.lop_du_lieu === 'LUAT');
+    && manifest.tep['thu-tuc.json']?.lop_du_lieu === 'LUAT'
+    && manifest.tep['thuc-the.json']?.lop_du_lieu === 'RUT_TU_LUAT'
+    && manifest.tep['do-thi-plhq.json']?.lop_du_lieu === 'RUT_TU_LUAT');
 
   const fta = JSON.parse(readFileSync(join(distDir, 'xuat-xu-fta.json'), 'utf8'));
   t('xuat-xu-fta.json: chuan_fta = fta-psr@1|2, lop_du_lieu = LUAT, id fta:<ma> + van SHA-256',
