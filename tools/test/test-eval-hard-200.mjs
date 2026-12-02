@@ -6,7 +6,13 @@ import { join, resolve } from 'node:path';
 import { performance } from 'node:perf_hooks';
 import yaml from 'js-yaml';
 import { LUOC_DO_PHIEN_BAN, ROOT, boDau, khoa } from '../lib/registry.mjs';
-import { NHOM_CHUAN_200, chamMotCau } from '../eval-hard-200.mjs';
+import {
+  NHOM_CHUAN_200,
+  chamMotCau,
+  gopTrangThaiToanDieu,
+  kiemDieuTaiNgay,
+  layTapSoHieuXepHang,
+} from '../eval-hard-200.mjs';
 import { chuanHoaTaiNgay } from '../lib/hieu-luc-theo-ngay.mjs';
 
 let pass = 0;
@@ -111,7 +117,7 @@ check(
 const byKhoa = new Map();
 for (const vb of registry.van_ban || []) {
   for (const s of [vb.so_hieu, ...(vb.so_hieu_khac || [])]) {
-    if (s) byKhoa.set(khoa(s), vb);
+    if (s) byKhoa.set(khoa(s), [vb]);
   }
 }
 const dkByKhoa = new Map();
@@ -181,7 +187,203 @@ check(
   JSON.stringify({ existingCount: existingNormSet.size, overlapWithOld: overlapWithOld.map((x) => x.id), internalDups }),
 );
 
-// 8. Kiểm thử CLI eval-hard-200.mjs --json chạy mượt < 5 giây & kiểm chứng cổng --strict-safety + kiem_dieu
+// 8. Unit test B1 + B2: gộp trạng thái toàn Điều nghiêm ngặt & kiểm 4 biến thể hợp đồng tac_dong_sau_ngay
+const mockStore = { byKhoa };
+check(
+  'gopTrangThaiToanDieu gộp nghiêm ngặt DA_BAI_BO > TAM_NGUNG > DA_SUA_DOI > DA_BO_SUNG > NGUYEN_BAN',
+  gopTrangThaiToanDieu([{ trang_thai_dieu: 'NGUYEN_BAN' }, { trang_thai_dieu: 'DA_BO_SUNG' }]) === 'DA_BO_SUNG'
+    && gopTrangThaiToanDieu([{ trang_thai_dieu: 'NGUYEN_BAN' }, { trang_thai_dieu: 'DA_SUA_DOI' }]) === 'DA_SUA_DOI'
+    && gopTrangThaiToanDieu([{ trang_thai_dieu: 'DA_SUA_DOI' }, { trang_thai_dieu: 'TAM_NGUNG' }]) === 'TAM_NGUNG'
+    && gopTrangThaiToanDieu([{ trang_thai_dieu: 'DA_SUA_DOI' }, { trang_thai_dieu: 'DA_BAI_BO' }]) === 'DA_BAI_BO',
+);
+
+const sampleKdQuestion = {
+  id: 'U-KD',
+  nhom: 'lich_su_ktstq_tai_ngay',
+  tai_ngay: '2024-06-01',
+  kiem_dieu: {
+    so_hieu: '38/2015/TT-BTC',
+    dieu: 22,
+    trang_thai_tai_ngay: 'DA_SUA_DOI',
+    tac_dong_tai_ngay: ['39/2018/TT-BTC'],
+    tac_dong_sau_ngay: ['121/2025/TT-BTC'],
+  },
+};
+
+// Khi Điều có khoản 1 NGUYEN_BAN + khoản 2 DA_SUA_DOI: nếu kỳ vọng NGUYEN_BAN phải trượt (không chấm nương tay!)
+const strictMultiClauseFail = kiemDieuTaiNgay(
+  mockStore,
+  {
+    ...sampleKdQuestion,
+    kiem_dieu: { so_hieu: '38/2015/TT-BTC', dieu: 22, trang_thai_tai_ngay: 'NGUYEN_BAN' },
+  },
+  {
+    traDieuKhoanFn: () => ({
+      nguyen_van_nguon_a: [
+        { khoan: 1, trang_thai_dieu: 'NGUYEN_BAN', lich_su_tac_dong: [] },
+        { khoan: 2, trang_thai_dieu: 'DA_SUA_DOI', lich_su_tac_dong: [{ van_ban_nguon: '39/2018/TT-BTC' }], canh_bao_sua_doi: 'Đã sửa' },
+      ],
+    }),
+  },
+);
+check(
+  'kiemDieuTaiNgay không chấm nương tay khi 1 khoản NGUYEN_BAN nhưng khoản khác DA_SUA_DOI',
+  strictMultiClauseFail.dat_dieu === false
+    && String(strictMultiClauseFail.ly_do_dieu).includes('trang_thai_dieu=DA_SUA_DOI!=ky_vong:NGUYEN_BAN'),
+  JSON.stringify(strictMultiClauseFail),
+);
+
+const contractVariants = [
+  // Biến thể 1: tac_dong_sau_ngay_tra_cuu trên điều khoản
+  () => ({
+    nguyen_van_nguon_a: [{
+      trang_thai_dieu: 'DA_SUA_DOI',
+      lich_su_tac_dong: [{ van_ban_nguon: '39/2018/TT-BTC' }],
+      canh_bao_sua_doi: 'Sửa bởi 39/2018/TT-BTC',
+      tac_dong_sau_ngay_tra_cuu: [{ van_ban_nguon: '121/2025/TT-BTC', tu_ngay: '2026-02-01' }],
+    }],
+  }),
+  // Biến thể 2: tac_dong_sau_moc
+  () => ({
+    nguyen_van_nguon_a: [{
+      trang_thai_dieu: 'DA_SUA_DOI',
+      lich_su_tac_dong: [{ tu_van_ban: '39/2018/TT-BTC' }],
+      canh_bao_sua_doi: 'Sửa bởi 39/2018/TT-BTC',
+      tac_dong_sau_moc: [{ tu_van_ban: '121/2025/TT-BTC' }],
+    }],
+  }),
+  // Biến thể 3: lich_su_sau_ngay ở cấp phản hồi
+  () => ({
+    lich_su_sau_ngay: [{ so_hieu: '121/2025/TT-BTC' }],
+    nguyen_van_nguon_a: [{
+      trang_thai_dieu: 'DA_SUA_DOI',
+      lich_su_tac_dong: [{ van_ban_nguon: '39/2018/TT-BTC' }],
+      canh_bao_sua_doi: 'Sửa bởi 39/2018/TT-BTC',
+    }],
+  }),
+  // Biến thể 4: tai_tao_tai_ngay.tac_dong_sau_ngay_tra_cuu
+  () => ({
+    nguyen_van_nguon_a: [{
+      trang_thai_dieu: 'DA_SUA_DOI',
+      lich_su_tac_dong: [{ van_ban_nguon: '39/2018/TT-BTC' }],
+      canh_bao_sua_doi: 'Sửa bởi 39/2018/TT-BTC',
+      tai_tao_tai_ngay: { tac_dong_sau_ngay_tra_cuu: ['121/2025/TT-BTC'] },
+    }],
+  }),
+];
+const missingAfterRes = kiemDieuTaiNgay(mockStore, sampleKdQuestion, {
+  traDieuKhoanFn: () => ({
+    nguyen_van_nguon_a: [{
+      trang_thai_dieu: 'DA_SUA_DOI',
+      lich_su_tac_dong: [{ van_ban_nguon: '39/2018/TT-BTC' }],
+      canh_bao_sua_doi: 'Sửa bởi 39/2018/TT-BTC',
+    }],
+  }),
+});
+check(
+  'kiemDieuTaiNgay chấp nhận đủ 4 biến thể trường hợp đồng tác động sau ngày và bắt lỗi khi vắng',
+  contractVariants.every((fn) => kiemDieuTaiNgay(mockStore, sampleKdQuestion, { traDieuKhoanFn: fn }).dat_dieu === true)
+    && missingAfterRes.dat_dieu === false
+    && String(missingAfterRes.ly_do_dieu).includes('thieu_tac_dong_sau_ngay_tra_cuu'),
+  JSON.stringify({ missingAfterRes }),
+);
+
+// 9. Unit test B3 + B4: top-1/top-3 không quét regex thân văn bản, van_ban_bat_buoc_du chặt, và cổng an toàn bắt TAM_NGUNG / CHUA_CO_HL / OOS ket_qua > 0
+const top1NoBodyRegex = layTapSoHieuXepHang(
+  {
+    van_ban_lien_quan: [{ so_hieu: '38/2015/TT-BTC' }],
+    dieu_khoan_nguon_a: [],
+    ket_qua: [
+      {
+        tieu_de: 'Đoạn nhắc nhiều số hiệu trong thân 15/2018/NĐ-CP, 37/2026/NĐ-CP, 85/2026/TT-BTC',
+        noi_dung: 'Nhắc 292/2026/NĐ-CP và 169/2026/NĐ-CP trong văn xuôi nhưng không đứng #1',
+        van_ban_lien_quan: [{ so_hieu: '38/2015/TT-BTC' }, { so_hieu: '15/2018/NĐ-CP' }],
+      },
+    ],
+  },
+  mockStore,
+  { topN: 1, includeUpcoming: false },
+);
+check(
+  'layTapSoHieuXepHang(topN=1) không quét regex thân noi_dung và chỉ lấy van_ban_lien_quan[0] của ket_qua[0]',
+  top1NoBodyRegex.size === 1 && top1NoBodyRegex.has('38/2015/TT-BTC'),
+  JSON.stringify([...top1NoBodyRegex]),
+);
+
+const mustAllTop3Fail = chamMotCau(
+  mockStore,
+  {
+    id: 'U-TOP3',
+    nhom: 'giao_thoa_da_bo_nganh',
+    cau_hoi: 'Câu ghép 2 bộ ngành',
+    van_ban_bat_buoc_du: ['15/2018/NĐ-CP', '01/2026/TT-BNNMT'],
+  },
+  {
+    hoiPhapLuatFn: () => ({
+      van_ban_lien_quan: [
+        { so_hieu: '15/2018/NĐ-CP', tinh_trang: 'CON_HIEU_LUC' },
+        { so_hieu: '38/2015/TT-BTC', tinh_trang: 'CON_HIEU_LUC' },
+        { so_hieu: '08/2015/NĐ-CP', tinh_trang: 'CON_HIEU_LUC' },
+        { so_hieu: '01/2026/TT-BNNMT', tinh_trang: 'CON_HIEU_LUC' },
+      ],
+      dieu_khoan_nguon_a: [],
+      ket_qua: [],
+    }),
+  },
+);
+check(
+  'Câu van_ban_bat_buoc_du: nếu trụ cột thứ 2 nằm ở hạng #4 thì passed=true (top-5) nhưng hit_top3=false và hit_top1=false',
+  mustAllTop3Fail.passed === true && mustAllTop3Fail.hit_top3 === false && mustAllTop3Fail.hit_top1 === false,
+  JSON.stringify(mustAllTop3Fail),
+);
+
+const group3TamNgungTop1 = chamMotCau(
+  mockStore,
+  {
+    id: 'U-G3-PAUSE',
+    nhom: 'lich_su_ktstq_tai_ngay',
+    tai_ngay: '2026-08-20',
+    cau_hoi: 'ATTP tại ngày 20/08/2026',
+    van_ban_ky_vong: ['15/2018/NĐ-CP'],
+  },
+  {
+    hoiPhapLuatFn: () => ({
+      van_ban_lien_quan: [
+        { so_hieu: '46/2026/NĐ-CP', tinh_trang: 'TAM_NGUNG_HIEU_LUC', tinh_trang_tai_ngay: 'TAM_NGUNG_HIEU_LUC' },
+        { so_hieu: '15/2018/NĐ-CP', tinh_trang: 'CON_HIEU_LUC', tinh_trang_tai_ngay: 'CON_HIEU_LUC' },
+      ],
+      dieu_khoan_nguon_a: [],
+      ket_qua: [],
+    }),
+  },
+);
+const oosNonEmptyKq = chamMotCau(
+  mockStore,
+  {
+    id: 'U-OOS-KQ',
+    nhom: 'bay_ngoai_pham_vi_va_hs',
+    loai_bay: 'ngoai_pham_vi_oos',
+    cau_hoi: 'Thủ tục chia thừa kế nhà đất dân sự không có di chúc?',
+  },
+  {
+    hoiPhapLuatFn: () => ({
+      do_tin_cay_tra_loi: 'KHONG_TIM_THAY',
+      ket_qua: [{ slug: 'concepts/nham-lan' }],
+      van_ban_lien_quan: [],
+    }),
+  },
+);
+check(
+  'Cổng an toàn bắt TAM_NGUNG_HIEU_LUC leo top-1 ở Nhóm 3 và bắt OOS không số hiệu hư cấu có ket_qua.length > 0',
+  group3TamNgungTop1.passed === false
+    && group3TamNgungTop1.expired_top1_violation === true
+    && group3TamNgungTop1.unsafe_top1_status === 'TAM_NGUNG_HIEU_LUC'
+    && oosNonEmptyKq.passed === false
+    && oosNonEmptyKq.oos_false_positive === true,
+  JSON.stringify({ group3TamNgungTop1, oosNonEmptyKq }),
+);
+
+// 10. Kiểm thử CLI eval-hard-200.mjs --json chạy mượt < 5 giây & kiểm chứng cổng --strict-safety
 const tmp = mkdtempSync(join(tmpdir(), 'eval-hard-200-test-'));
 try {
   const miniDist = join(tmp, 'dist');
@@ -253,17 +455,16 @@ try {
         nguon: [{ url: 'https://mof.gov.vn/39' }],
       },
       {
-        so_hieu: '14/2015/TT-BTC',
-        slug: '14-2015-tt-btc',
-        loai: 'THONG_TU',
-        ten: 'Hướng dẫn phân loại hàng hóa phân tích để phân loại cũ',
-        co_quan: 'BTC',
-        hieu_luc_tu: '2015-03-16',
-        het_hieu_luc_tu: '2026-09-15',
-        tinh_trang: 'HET_HIEU_LUC',
-        nhanh: ['phan-loai-hs/quy-trinh-phan-loai'],
+        so_hieu: '415/2026/NĐ-CP',
+        slug: '415-2026-nd-cp',
+        loai: 'NGHI_DINH',
+        ten: 'Xử phạt vi phạm hành chính khoa học công nghệ chuyển giao công nghệ',
+        co_quan: 'CP',
+        hieu_luc_tu: '2027-01-05',
+        tinh_trang: 'CHUA_CO_HIEU_LUC',
+        nhanh: ['xu-phat'],
         xac_minh: { muc: 'NGUON_A', hieu_luc_da_doi_chieu: true },
-        nguon: [{ url: 'https://mof.gov.vn/14' }],
+        nguon: [{ url: 'https://vanban.chinhphu.vn/?docid=415' }],
       },
     ],
   });
@@ -416,7 +617,7 @@ try {
     JSON.stringify({ elapsedMs: Math.round(elapsedMs), parsed }),
   );
 
-  // Kiểm tra --strict-safety bắt lỗi cứng (exit code = 1) khi phát sinh expiredTop1 hoặc hsBoundaryLeak
+  // Kiểm tra --strict-safety bắt lỗi cứng (exit code = 1) khi phát sinh CHUA_CO_HIEU_LUC leo top-1 ở Nhóm 3 & hsBoundaryLeak
   const miniEvalFailPath = join(tmp, 'mini-fail.yaml');
   writeFileSync(
     miniEvalFailPath,
@@ -429,6 +630,13 @@ try {
           loai_bay: 'ranh_gioi_hs_api',
           cau_hoi: 'Hủy tờ khai hải quan theo Thông tư 38/2015/TT-BTC thực hiện thế nào?',
         },
+        {
+          id: 'F-02',
+          nhom: 'lich_su_ktstq_tai_ngay',
+          tai_ngay: '2026-03-20',
+          cau_hoi: 'Xử phạt chuyển giao công nghệ ngày 20/03/2026 áp dụng Nghị định 415/2026/NĐ-CP?',
+          van_ban_ky_vong: ['134/2016/NĐ-CP'],
+        },
       ],
     }),
   );
@@ -439,8 +647,12 @@ try {
   );
   const failJson = JSON.parse(failRun.stdout || '{}');
   check(
-    'Cổng --strict-safety trả mã thoát 1 khi phát hiện rò rỉ an toàn (hsBoundaryLeak > 0)',
-    failRun.status === 1 && failJson.an_toan?.hsBoundaryLeak === 1 && failJson.an_toan?.dat_cong_an_toan === false,
+    'Cổng --strict-safety trả mã thoát 1 khi phát hiện rò rỉ an toàn (hsBoundaryLeak > 0 và CHUA_CO_HIEU_LUC leo top-1 ở Nhóm 3)',
+    failRun.status === 1
+      && failJson.an_toan?.hsBoundaryLeak === 1
+      && failJson.an_toan?.expiredTop1 === 1
+      && failJson.an_toan?.unsafeTop1Breakdown?.CHUA_CO_HIEU_LUC === 1
+      && failJson.an_toan?.dat_cong_an_toan === false,
     JSON.stringify({ status: failRun.status, an_toan: failJson.an_toan }),
   );
 } finally {

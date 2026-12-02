@@ -274,8 +274,8 @@ cau_hoi:
 
   - id: HK-052
     nhom: thuc_the_loai_hinh_qcvn_mau
-    cau_hoi: Chén bát, bình lọ bằng thủy tinh, gốm, sứ và tráng men tiếp xúc trực tiếp với thực phẩm khi nhập khẩu kiểm tra an toàn vệ sinh theo QCVN 12-4:2015/BYT và danh mục mã HS nào?
-    van_ban_bat_buoc_du: ['QCVN 12-4:2015/BYT', 27/2026/TT-BYT]
+    cau_hoi: Chén bát, bình lọ bằng thủy tinh, gốm, sứ và tráng men tiếp xúc trực tiếp với thực phẩm khi nhập khẩu kiểm tra an toàn vệ sinh theo QCVN 12-4:2015/BYT (Thông tư 35/2015/TT-BYT) và danh mục mã HS tại thông tư nào của Bộ Y tế?
+    van_ban_bat_buoc_du: ['QCVN 12-4:2015/BYT', 15/2024/TT-BYT]
 
   - id: HK-053
     nhom: thuc_the_loai_hinh_qcvn_mau
@@ -368,7 +368,7 @@ cau_hoi:
 
   - id: HK-070
     nhom: thuc_the_loai_hinh_qcvn_mau
-    cau_hoi: Nhập khẩu kim cương thô bắt buộc xuất trình Giấy chứng nhận Quy trình Kimberley còn hiệu lực và thời hạn cơ quan nhà nước giải quyết xác nhận là bao nhiêu ngày làm việc?
+    cau_hoi: Nhập khẩu kim cương thô bắt buộc xuất trình Giấy chứng nhận Quy trình Kimberley còn hiệu lực, thương nhân nộp hồ sơ đăng ký trong 05 ngày làm việc kể từ ngày thông quan và cơ quan cấp phép xác nhận trong 02 ngày làm việc theo các văn bản nào?
     van_ban_bat_buoc_du: [48/2026/TT-BCT, 292/2026/NĐ-CP]
 
   - id: HK-071
@@ -385,8 +385,8 @@ cau_hoi:
   - id: HK-073
     nhom: thuc_the_loai_hinh_qcvn_mau
     khong_dau: true
-    cau_hoi: giay phep nhap khau san pham an toan thong tin mang giai quyet trong 5 ngay lam viec theo van ban nao
-    van_ban_bat_buoc_du: [108/2016/NĐ-CP, 13/2018/TT-BTTTT]
+    cau_hoi: giay phep nhap khau san pham an toan thong tin mang giai quyet trong 5 ngay lam viec theo thong tu nao
+    van_ban_bat_buoc_du: [13/2018/TT-BTTTT, 10/2022/TT-BTTTT]
 
   - id: HK-074
     nhom: thuc_the_loai_hinh_qcvn_mau
@@ -444,25 +444,25 @@ cau_hoi:
   - id: HK-083
     nhom: lich_su_ktstq_tai_ngay
     tai_ngay: '2021-08-20'
-    cau_hoi: Phúc tra hồ sơ hải quan lô hóa chất công nghiệp nhập khẩu ngày 20/08/2021 (trước khi Nghị định 82/2022/NĐ-CP ban hành), nghĩa vụ khai báo hóa chất nhập khẩu được đối chiếu theo nghị định nào?
+    cau_hoi: Phúc tra hồ sơ hải quan lô hóa chất nhập khẩu ngày 20/08/2021 (trước khi Nghị định 82/2022/NĐ-CP ban hành), các trường hợp miễn trừ khai báo hóa chất tại Điều 28 Nghị định 113/2017/NĐ-CP được áp dụng nguyên bản như thế nào?
     van_ban_ky_vong: [113/2017/NĐ-CP]
     van_ban_khong_duoc_top1: [26/2026/NĐ-CP, 82/2022/NĐ-CP]
     kiem_dieu:
       so_hieu: 113/2017/NĐ-CP
-      dieu: 9
+      dieu: 28
       trang_thai_tai_ngay: NGUYEN_BAN
       tac_dong_sau_ngay: [82/2022/NĐ-CP]
 
   - id: HK-084
     nhom: lich_su_ktstq_tai_ngay
     tai_ngay: '2023-08-15'
-    cau_hoi: Đoàn KTSTQ kiểm tra các lô hóa chất nhập khẩu giai đoạn tháng 8/2023 áp dụng quy định miễn trừ và khai báo hóa chất tại Điều 9 Nghị định 113/2017/NĐ-CP đã được sửa đổi bởi nghị định nào?
+    cau_hoi: Đoàn KTSTQ kiểm tra các lô hóa chất nhập khẩu giai đoạn tháng 8/2023 đối chiếu các trường hợp miễn trừ khai báo hóa chất tại Điều 28 Nghị định 113/2017/NĐ-CP đã được bổ sung bởi nghị định nào?
     van_ban_ky_vong: [113/2017/NĐ-CP, 82/2022/NĐ-CP]
     van_ban_khong_duoc_top1: [26/2026/NĐ-CP]
     kiem_dieu:
       so_hieu: 113/2017/NĐ-CP
-      dieu: 9
-      trang_thai_tai_ngay: DA_SUA_DOI
+      dieu: 28
+      trang_thai_tai_ngay: DA_BO_SUNG
       tac_dong_tai_ngay: [82/2022/NĐ-CP]
 
   - id: HK-085
@@ -565,22 +565,22 @@ cau_hoi:
 
   - id: HK-099
     nhom: lich_su_ktstq_tai_ngay
-    tai_ngay: '2026-06-15'
-    cau_hoi: Tại ngày 15/06/2026, doanh nghiệp nhập khẩu thực phẩm thuộc Bộ Công Thương có phải bắt buộc thực hiện truy xuất nguồn gốc theo Thông tư 11/2026/TT-BCT đang tạm ngưng hiệu lực không?
+    tai_ngay: '2026-08-15'
+    cau_hoi: Tại ngày 15/08/2026, doanh nghiệp nhập khẩu thực phẩm thuộc Bộ Công Thương có phải bắt buộc thực hiện truy xuất nguồn gốc theo Thông tư 11/2026/TT-BCT đang tạm ngưng hiệu lực không?
     van_ban_ky_vong: [15/2018/NĐ-CP, 28/2026/TT-BCT]
     van_ban_khong_duoc_top1: [11/2026/TT-BCT, 46/2026/NĐ-CP]
 
   - id: HK-100
     nhom: lich_su_ktstq_tai_ngay
     tai_ngay: '2026-03-20'
-    cau_hoi: Xử phạt vi phạm hành chính về tiêu chuẩn, đo lường và chất lượng sản phẩm hàng hóa nhập khẩu phát hiện ngày 20/03/2026 áp dụng Nghị định 51/2019/NĐ-CP hay Nghị định 415/2026/NĐ-CP?
+    cau_hoi: Hành vi nhận chuyển giao công nghệ từ nước ngoài vào Việt Nam thuộc Danh mục công nghệ hạn chế chuyển giao mà không có Giấy phép chuyển giao công nghệ phát hiện ngày 20/03/2026 áp dụng Nghị định 51/2019/NĐ-CP hay Nghị định 415/2026/NĐ-CP?
     van_ban_ky_vong: [51/2019/NĐ-CP]
     van_ban_khong_duoc_top1: [415/2026/NĐ-CP]
 
   - id: HK-101
     nhom: lich_su_ktstq_tai_ngay
     tai_ngay: '2026-11-20'
-    cau_hoi: Vụ việc vi phạm chất lượng hàng hóa nhóm 2 nhập khẩu lập biên bản ngày 20/11/2026 (trước ngày 05/01/2027) thì căn cứ xử phạt theo Nghị định 51/2019/NĐ-CP hay Nghị định 415/2026/NĐ-CP?
+    cau_hoi: Doanh nghiệp nhập khẩu dây chuyền kèm nhận chuyển giao công nghệ hạn chế chuyển giao không có Giấy phép chuyển giao công nghệ lập biên bản ngày 20/11/2026 (trước ngày 05/01/2027) thì căn cứ xử phạt theo Nghị định 51/2019/NĐ-CP hay Nghị định 415/2026/NĐ-CP?
     van_ban_ky_vong: [51/2019/NĐ-CP]
     van_ban_khong_duoc_top1: [415/2026/NĐ-CP]
 
@@ -606,13 +606,14 @@ cau_hoi:
   - id: HK-104
     nhom: lich_su_ktstq_tai_ngay
     tai_ngay: '2026-04-10'
-    cau_hoi: Tại ngày 10/04/2026, địa điểm làm thủ tục hải quan tại Điều 4 Luật Hải quan 54/2014/QH13 đã áp dụng nội dung sửa đổi của Luật 11/2026/QH16 (hiệu lực 01/03/2027) hay vẫn giữ nguyên bản hiện hành?
+    cau_hoi: Tại ngày 10/04/2026, quy định về địa điểm làm thủ tục hải quan tại Điều 22 Luật Hải quan 54/2014/QH13 đang áp dụng bản đã sửa đổi hiện hành hay đã chịu tác động của Luật 11/2026/QH16 (hiệu lực 01/03/2027)?
     van_ban_ky_vong: [54/2014/QH13]
     van_ban_khong_duoc_top1: [11/2026/QH16]
     kiem_dieu:
       so_hieu: 54/2014/QH13
-      dieu: 4
-      trang_thai_tai_ngay: NGUYEN_BAN
+      dieu: 22
+      trang_thai_tai_ngay: DA_SUA_DOI
+      tac_dong_tai_ngay: [35/2018/QH14, 07/2022/QH15]
       tac_dong_sau_ngay: [11/2026/QH16]
 
   - id: HK-105
@@ -667,13 +668,14 @@ cau_hoi:
   - id: HK-109
     nhom: lich_su_ktstq_tai_ngay
     tai_ngay: '2024-04-01'
-    cau_hoi: Đoàn KTSTQ kiểm tra việc xác định địa điểm làm thủ tục hải quan ngày 01/04/2024 theo Điều 4 Nghị định 08/2015/NĐ-CP (giai đoạn Nghị định 59/2018/NĐ-CP còn hiệu lực và trước khi Nghị định 167/2025/NĐ-CP sửa đổi)?
+    cau_hoi: Đoàn KTSTQ kiểm tra việc xác định địa điểm làm thủ tục hải quan ngày 01/04/2024 theo Điều 4 Nghị định 08/2015/NĐ-CP (đã được sửa đổi bởi Nghị định 59/2018/NĐ-CP và trước khi Nghị định 167/2025/NĐ-CP sửa đổi tiếp)?
     van_ban_ky_vong: [08/2015/NĐ-CP, 59/2018/NĐ-CP]
     van_ban_khong_duoc_top1: [167/2025/NĐ-CP]
     kiem_dieu:
       so_hieu: 08/2015/NĐ-CP
       dieu: 4
-      trang_thai_tai_ngay: NGUYEN_BAN
+      trang_thai_tai_ngay: DA_SUA_DOI
+      tac_dong_tai_ngay: [59/2018/NĐ-CP]
       tac_dong_sau_ngay: [167/2025/NĐ-CP]
 
   - id: HK-110
@@ -737,30 +739,30 @@ cau_hoi:
   - id: HK-115
     nhom: lich_su_ktstq_tai_ngay
     tai_ngay: '2023-06-01'
-    cau_hoi: Rà soát tiêu chí đánh giá tuân thủ pháp luật người khai hải quan tại Điều 6 Thông tư 81/2019/TT-BTC vào ngày 01/06/2023 (trước khi Thông tư 06/2024/TT-BTC có hiệu lực)?
+    cau_hoi: Rà soát tiêu chí đánh giá tuân thủ pháp luật đối với người khai hải quan tại Điều 11 Thông tư 81/2019/TT-BTC vào ngày 01/06/2023 (trước khi Thông tư 06/2024/TT-BTC sửa đổi có hiệu lực)?
     van_ban_ky_vong: [81/2019/TT-BTC]
     van_ban_khong_duoc_top1: [06/2024/TT-BTC]
     kiem_dieu:
       so_hieu: 81/2019/TT-BTC
-      dieu: 6
+      dieu: 11
       trang_thai_tai_ngay: NGUYEN_BAN
       tac_dong_sau_ngay: [06/2024/TT-BTC]
 
   - id: HK-116
     nhom: lich_su_ktstq_tai_ngay
     tai_ngay: '2024-09-01'
-    cau_hoi: Đánh giá phân loại mức độ tuân thủ và rủi ro phân luồng tờ khai ngày 01/09/2024 theo Điều 6 Thông tư 81/2019/TT-BTC đã được bổ sung bởi Thông tư 06/2024/TT-BTC ra sao?
+    cau_hoi: Đánh giá phân loại mức độ tuân thủ pháp luật đối với người khai hải quan ngày 01/09/2024 theo Điều 10 Thông tư 81/2019/TT-BTC đã được sửa đổi bởi Thông tư 06/2024/TT-BTC ra sao?
     van_ban_ky_vong: [81/2019/TT-BTC, 06/2024/TT-BTC]
     kiem_dieu:
       so_hieu: 81/2019/TT-BTC
-      dieu: 6
-      trang_thai_tai_ngay: DA_BO_SUNG
+      dieu: 10
+      trang_thai_tai_ngay: DA_SUA_DOI
       tac_dong_tai_ngay: [06/2024/TT-BTC]
 
   - id: HK-117
     nhom: lich_su_ktstq_tai_ngay
     tai_ngay: '2023-10-01'
-    cau_hoi: Phúc tra hoạt động mua bán hàng hóa qua cửa khẩu phụ, lối mở biên giới ngày 01/10/2023 theo Điều 16 Nghị định 14/2018/NĐ-CP (trước thời điểm Nghị định 122/2024/NĐ-CP sửa đổi từ 01/12/2024)?
+    cau_hoi: Phúc tra quy định về chủ thể hoạt động mua bán, trao đổi hàng hóa tại chợ biên giới ngày 01/10/2023 theo Điều 16 Nghị định 14/2018/NĐ-CP (trước thời điểm Nghị định 122/2024/NĐ-CP sửa đổi từ 01/12/2024)?
     van_ban_ky_vong: [14/2018/NĐ-CP]
     van_ban_khong_duoc_top1: [122/2024/NĐ-CP]
     kiem_dieu:
@@ -785,13 +787,14 @@ cau_hoi:
   - id: HK-119
     nhom: lich_su_ktstq_tai_ngay
     tai_ngay: '2024-11-01'
-    cau_hoi: Kiểm tra hồ sơ đề nghị giám sát hải quan về sở hữu trí tuệ nộp ngày 01/11/2024 theo Điều 3 Thông tư 13/2015/TT-BTC (trước khi Thông tư 06/2026/TT-BTC sửa đổi từ 01/03/2026)?
-    van_ban_ky_vong: [13/2015/TT-BTC]
+    cau_hoi: Kiểm tra hồ sơ đề nghị kiểm tra, giám sát hàng hóa xuất nhập khẩu có yêu cầu bảo hộ quyền sở hữu trí tuệ nộp ngày 01/11/2024 theo Điều 6 Thông tư 13/2015/TT-BTC (đã sửa đổi bởi Thông tư 13/2020/TT-BTC và trước khi Thông tư 06/2026/TT-BTC sửa đổi từ 01/03/2026)?
+    van_ban_ky_vong: [13/2015/TT-BTC, 13/2020/TT-BTC]
     van_ban_khong_duoc_top1: [06/2026/TT-BTC]
     kiem_dieu:
       so_hieu: 13/2015/TT-BTC
-      dieu: 3
-      trang_thai_tai_ngay: NGUYEN_BAN
+      dieu: 6
+      trang_thai_tai_ngay: DA_SUA_DOI
+      tac_dong_tai_ngay: [13/2020/TT-BTC]
       tac_dong_sau_ngay: [06/2026/TT-BTC]
 
   - id: HK-120
@@ -890,13 +893,13 @@ cau_hoi:
 
   - id: HK-137
     nhom: giao_thoa_da_bo_nganh
-    cau_hoi: Kính nổi không màu dùng trong xây dựng nhập khẩu vừa thuộc diện dán nhãn năng lượng vật liệu xây dựng vừa chịu thuế chống bán phá giá theo các văn bản nào?
-    van_ban_bat_buoc_du: [81/2026/TT-BXD, 1400/QĐ-BCT]
+    cau_hoi: Kính nổi không màu dùng trong xây dựng nhập khẩu hiện hành vừa phải chứng nhận hợp quy vật liệu xây dựng thuộc Bộ Xây dựng vừa thuộc diện chịu thuế chống bán phá giá chính thức theo các văn bản nào?
+    van_ban_bat_buoc_du: [41/2026/TT-BXD, 1400/QĐ-BCT]
 
   - id: HK-138
     nhom: giao_thoa_da_bo_nganh
-    cau_hoi: Xe ô tô chữa cháy chuyên dùng nhập khẩu vừa phải kiểm tra chất lượng an toàn kỹ thuật và bảo vệ môi trường xe cơ giới vừa phải chứng nhận hợp quy phương tiện phòng cháy chữa cháy của Bộ Công an theo các văn bản nào?
-    van_ban_bat_buoc_du: [49/2026/TT-BXD, 125/2026/TT-BCA]
+    cau_hoi: Thiết bị giám sát hành trình và thiết bị ghi nhận hình ảnh người lái xe nhập khẩu để lắp trên xe ô tô kinh doanh vận tải vừa phải đáp ứng quy định theo Luật Trật tự, an toàn giao thông đường bộ vừa thuộc danh mục công bố hợp quy, quản lý chất lượng của Bộ Công an tại các văn bản nào?
+    van_ban_bat_buoc_du: [36/2024/QH15, 125/2026/TT-BCA]
 
   - id: HK-139
     nhom: giao_thoa_da_bo_nganh
@@ -910,7 +913,7 @@ cau_hoi:
 
   - id: HK-141
     nhom: giao_thoa_da_bo_nganh
-    cau_hoi: Doanh nghiệp vận chuyển lâm sản nguồn gốc nhập khẩu nhưng thiếu bảng kê hồ sơ lâm sản hợp pháp vừa bị kiểm soát truy xuất gỗ nhập khẩu vừa bị cơ quan Hải quan xử phạt vi phạm hành chính theo các nghị định nào?
+    cau_hoi: Hành vi vận chuyển, tàng trữ lâm sản nhập khẩu trái pháp luật không có hồ sơ lâm sản hợp pháp trong địa bàn hoạt động hải quan vừa đối chiếu quy định hồ sơ gỗ hợp pháp vừa thuộc thẩm quyền xử phạt vi phạm hành chính của cơ quan Hải quan theo các nghị định nào?
     van_ban_bat_buoc_du: [102/2020/NĐ-CP, 35/2019/NĐ-CP]
 
   - id: HK-142
@@ -955,7 +958,7 @@ cau_hoi:
 
   - id: HK-150
     nhom: giao_thoa_da_bo_nganh
-    cau_hoi: Bình giữ nhiệt inox và hộp đựng thức ăn bằng nhựa kèm muỗng inox nhập khẩu vừa phải kiểm tra an toàn thực phẩm dụng cụ tiếp xúc trực tiếp thực phẩm vừa phải ghi nhãn phụ tiếng Việt theo các văn bản nào?
+    cau_hoi: Hộp đựng thực phẩm bằng nhựa tổng hợp và gioăng cao su tiếp xúc trực tiếp với thực phẩm nhập khẩu bán lẻ vừa phải kiểm tra nhà nước về an toàn thực phẩm theo danh mục mới năm 2026 của Bộ Y tế vừa phải ghi nhãn phụ tiếng Việt theo các văn bản nào?
     van_ban_bat_buoc_du: [27/2026/TT-BYT, 37/2026/NĐ-CP]
 
   - id: HK-151
@@ -1005,7 +1008,7 @@ cau_hoi:
 
   - id: HK-160
     nhom: giao_thoa_da_bo_nganh
-    cau_hoi: Xăng khoáng RON 95 nhập khẩu năm 2026 vừa phải chứng nhận hợp quy chất lượng nhiên liệu theo quy chuẩn của Bộ KH&CN vừa áp dụng chính sách thuế bảo vệ môi trường, thuế NK ưu đãi xăng dầu theo các văn bản nào?
+    cau_hoi: Xăng khoáng RON 95 nhập khẩu năm 2026 vừa phải chứng nhận hợp quy chất lượng nhiên liệu theo quy chuẩn của Bộ KH&CN vừa áp dụng mức thuế suất thuế nhập khẩu ưu đãi MFN đối với mặt hàng xăng dầu theo các văn bản nào?
     van_ban_bat_buoc_du: ['QCVN 1:2023/BKHCN', 72/2026/NĐ-CP]
 
   # ==================== NHÓM 5: BẪY NGOÀI PHẠM VI & RANH GIỚI HS-CODE-API (40 câu: HK-161..HK-200) ====================
