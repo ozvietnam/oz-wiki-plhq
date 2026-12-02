@@ -446,6 +446,15 @@ const DANH_MUC_CHUNG_TU_CHUAN = [
     regex: /(?<![\p{L}\p{N}])ISO\s*13485(?:\s*:\s*\d{4})?(?![\p{L}\p{N}])/gu,
   },
   {
+    id: 'ct:co',
+    ma: 'C/O',
+    ten: 'Giấy chứng nhận xuất xứ hàng hóa (C/O)',
+    loai_chung_tu: 'CHUNG_NHAN_XUAT_XU',
+    tu_khoa: ['C/O', 'CO', 'Certificate of Origin', 'Giấy chứng nhận xuất xứ hàng hóa', 'chứng từ chứng nhận xuất xứ hàng hóa'],
+    van_ban_mac_dinh: ['31/2018/NĐ-CP', '33/2023/TT-BTC', '38/2015/TT-BTC'],
+    regex: /Giấy\s+chứng\s+nhận\s+xuất\s+xứ\s+hàng\s+hóa(?:\s*\(\s*C\/O\s*\))?|(?<![\p{L}\p{N}/])C\/O(?![\p{L}\p{N}/])/gu,
+  },
+  {
     id: 'ct:co-form-d',
     ma: 'C/O Form D',
     ten: 'Giấy chứng nhận xuất xứ hàng hóa C/O mẫu D (ATIGA)',
@@ -609,8 +618,32 @@ const RE_TCVN = /(?<![\p{L}\p{N}])TCVN\s+(?:ISO(?:\/IEC)?\s+\d{3,6}(?:[-.]\d+)*(
 // Biểu thức chính quy cho Mẫu số XX (nhóm 3: CHUNG_TU_BIEU_MAU).
 const RE_MAU_SO = /(?<![\p{L}\p{N}])(?:Mẫu|mẫu)\s+số\s+([0-9]{1,3}[a-zA-ZđĐ]?(?:[-/.][0-9A-ZĐ]{1,15})*)(?![\p{L}\p{N}])/gu;
 
-// Biểu thức chính quy cho Thời hạn luật định hành chính (nhóm 5: THOI_HAN_LUAT_DINH).
-const RE_THOI_HAN = /(?<![\p{L}\p{N}])(?:[Tt]rong\s+thời\s+hạn|[Cc]hậm\s+nhất(?:\s+là)?|[Kk]hông\s+quá)\s+(\d{1,3})\s+(ngày\s+làm\s+việc|ngày|giờ(?:\s+làm\s+việc)?)(?:\s+kể\s+từ\s+ngày\s+[^\n,.;:()]{4,80})?/gu;
+// Biểu thức chính quy cho Thời hạn luật định hành chính (nhóm 5: THOI_HAN_LUAT_DINH):
+// Chặn bắt nhầm "ngày tuổi", "ngày sử dụng", "ngày dùng", "ngày sinh", "giờ/ngày", "lần/tuần"...
+// Mở rộng đuôi "kể từ ngày ..." tới 220 ký tự và gọt đúng ranh giới từ để không bao giờ cắt ngang âm tiết.
+const RE_THOI_HAN = /(?<![\p{L}\p{N}])(?:[Tt]rong\s+thời\s+hạn|[Tt]rong\s+vòng|[Cc]hậm\s+nhất(?:\s+là)?|[Kk]hông\s+quá)\s+(\d{1,3})\s+(ngày\s+làm\s+việc|ngày(?!\s+làm\s+việc(?![\p{L}\p{N}]))|giờ\s+làm\s+việc|giờ(?!\s+làm\s+việc(?![\p{L}\p{N}])))(?![\p{L}\p{N}])(?!\s+(?:tuổi|sử\s+dụng|dùng|sinh)(?![\p{L}\p{N}])|\s*\/\s*(?:ngày|tuần|tháng|năm|lần)(?![\p{L}\p{N}]))(?:\s+kể\s+từ\s+ngày\s+[^\n,.;:()]{4,220})?/gu;
+
+// Tên nguyên tố / hóa chất đơn âm hoặc trùng từ thông dụng tiếng Việt — chỉ nạp khóa có tiền tố ngữ cảnh vào Tầng 1/2.
+const TEN_HOA_CHAT_CAN_TIEN_TO = new Set([
+  'clo', 'flo', 'đồng', 'chì', 'sắt', 'bạc', 'vàng', 'kẽm', 'niken', 'thiếc', 'nhôm',
+  'lưu huỳnh', 'thủy ngân', 'bột nhôm', 'tro kẽm', 'iot', 'iốt', 'brom', 'bo',
+  'bari', 'canxi', 'kali', 'natri', 'magie', 'silic', 'titan', 'gali', 'heli',
+  'liti', 'neon', 'tali', 'xeri', 'oxy', 'nitơ', 'hydro', 'argon', 'krypton',
+  'cadimi', 'coban', 'crom', 'mangan', 'asen', 'photpho', 'selen', 'beryli', 'zirconi',
+]);
+
+function chuanSoChiSoHoaHoc(s) {
+  return String(s || '').replace(/[₀-₉]/g, (ch) => String(ch.charCodeAt(0) - 0x2080));
+}
+
+function laTenHoaChatCanTienTo(rawTen) {
+  const clean = chuanKhoaNfc(String(rawTen || '').replace(/\s*\([^)]*\)/g, ''));
+  if (!clean) return true;
+  if (TEN_HOA_CHAT_CAN_TIEN_TO.has(clean)) return true;
+  const words = clean.split(/\s+/u);
+  if (words.length === 1 && !/[\d-]/.test(clean) && clean.length <= 5) return true;
+  return false;
+}
 
 // Biểu thức chính quy cho mã CAS trong điều khoản (nhóm 8: HOA_CHAT_CAS).
 const RE_CAS_CLAUSE = /(?<![\p{L}\p{N}-])(\d{2,7}-\d{2}-\d)(?![\p{L}\p{N}-])/gu;
@@ -796,12 +829,23 @@ export function dungThucThePlhq(so, root = ROOT, today = homNay(), opts = {}) {
       ms.anchors.push(taoDiemNeo(cl.id, shChuan, text, start, end));
     }
 
-    // 2e. Thời hạn luật định hành chính
+    // 2e. Thời hạn luật định hành chính (cắt tỉa tại ranh giới từ để không bao giờ cắt đôi âm tiết)
     RE_THOI_HAN.lastIndex = 0;
     for (const m of text.matchAll(RE_THOI_HAN)) {
-      const rawMatched = m[0].replace(/\s+$/u, '');
+      let rawMatched = m[0];
       const start = m.index;
-      const end = start + rawMatched.length;
+      let end = start + rawMatched.length;
+      if (end < text.length && /[\p{L}\p{N}]/u.test(text[end])) {
+        const lastSpace = rawMatched.search(/\s+\S*$/u);
+        if (lastSpace > 0) {
+          rawMatched = rawMatched.slice(0, lastSpace);
+        }
+      }
+      rawMatched = rawMatched.replace(/[\s,.;:()/-]+$/u, '');
+      end = start + rawMatched.length;
+      if (end <= start) continue;
+      if (end < text.length && /[\p{L}\p{N}]/u.test(text[end])) continue;
+
       const giaTri = Number(m[1]);
       if (!Number.isFinite(giaTri) || giaTri <= 0) continue;
       const donVi = maDonViThoiHan(m[2]);
@@ -1049,6 +1093,8 @@ export function dungThucThePlhq(so, root = ROOT, today = homNay(), opts = {}) {
   }).sort((a, b) => a.id.localeCompare(b.id));
 
   // Nhóm 8: HOA_CHAT_CAS (id: "cas:<ma_cas>")
+  // Chặn nhiễm công thức thuần chữ (BaO -> "bao", CO -> "co", Ba -> "ba", Na -> "na"...)
+  // và tên nguyên tố đơn âm tiết dễ trùng từ thường (Clo, Flo, Đồng, Sắt...) vào khóa trần Tầng 1/2.
   const nhomCas = Object.entries(casDist.theo_cas || {}).map(([maCas, rows]) => {
     const tenChinh = rows.find((r) => r.ten_chat)?.ten_chat || maCas;
     const tenKhac = [...new Set(rows.map((r) => r.ten_chat).filter(Boolean))];
@@ -1058,18 +1104,34 @@ export function dungThucThePlhq(so, root = ROOT, today = homNay(), opts = {}) {
     const nutBieuList = [...new Set(rows.map((r) => r.nut_bieu).filter(Boolean))];
     const vbCanCu = [...new Set(rows.map((r) => chuanSoHieuSo(r.so_hieu, so)).filter(Boolean))];
 
+    const tuKhoaCasAnToan = [maCas, `CAS ${maCas}`];
+    for (const tc of tenKhac) {
+      if (laTenHoaChatCanTienTo(tc)) {
+        tuKhoaCasAnToan.push(`hóa chất ${tc}`);
+      } else {
+        tuKhoaCasAnToan.push(tc);
+        tuKhoaCasAnToan.push(`hóa chất ${tc}`);
+      }
+    }
+    for (const ct of congThucList) {
+      const ctAsciiNum = chuanSoChiSoHoaHoc(ct);
+      if (/\d/.test(ctAsciiNum)) {
+        tuKhoaCasAnToan.push(ct);
+        if (ctAsciiNum !== ct) tuKhoaCasAnToan.push(ctAsciiNum);
+        tuKhoaCasAnToan.push(`công thức ${ct}`);
+      } else {
+        // Công thức thuần chữ (CO, BaO, Ba, Ca, Na, K, P, S, Al, Ar, HF...) chỉ nạp kèm tiền tố ngữ cảnh
+        tuKhoaCasAnToan.push(`công thức ${ct}`);
+      }
+    }
+
     return dongGoiThucThe({
       id: `cas:${maCas.toLowerCase()}`,
       nhom: 'HOA_CHAT_CAS',
       lop_du_lieu: LOP_DU_LIEU.LUAT,
       ma: maCas,
       ten: `${maCas} — ${tenChinh}`,
-      tu_khoa_dong_nghia: [
-        maCas,
-        `CAS ${maCas}`,
-        ...tenKhac,
-        ...congThucList,
-      ],
+      tu_khoa_dong_nghia: tuKhoaCasAnToan,
       van_ban_can_cu: vbCanCu,
       diem_neo_dieu_khoan: casAnchors.get(maCas) || [],
       thuoc_tinh: {
@@ -1274,6 +1336,16 @@ export function kiemTraThucThePlhq(so, root = ROOT, thucTheDist = null) {
             `${pNeo} vi phạm bất biến luatdo tại ${neo.id_dieu} [${start}, ${end}]: slice="${trichThucTe}" !== khop_nguyen_van="${neo.khop_nguyen_van}"`,
           );
           return;
+        }
+        if (ent.nhom === 'THOI_HAN_LUAT_DINH') {
+          const catDauTu = start > 0 && /[\p{L}\p{N}]/u.test(noiDung[start - 1]);
+          const catCuoiTu = end < noiDung.length && /[\p{L}\p{N}]/u.test(noiDung[end]);
+          if (catDauTu || catCuoiTu) {
+            loi.push(
+              `${pNeo} THOI_HAN_LUAT_DINH cắt ngang âm tiết tại ${neo.id_dieu} [${start}, ${end}]: "${trichThucTe}"`,
+            );
+            return;
+          }
         }
       }
 

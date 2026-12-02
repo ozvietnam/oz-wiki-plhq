@@ -507,5 +507,160 @@ check(
   JSON.stringify({ avgMs, p95Ms, maxMs }),
 );
 
+// ============================================================================
+// PHẦN 5: HỒI QUY VÒNG KIỂM TOÁN (CHỐNG NHIỄM CAS NGẮN, BIÊN TỪ THỜI HẠN, DẤU CÂU CUỐI)
+// ============================================================================
+
+// Ca 31: Chặn nhiễm công thức hóa học / nguyên tố ngắn thuần chữ (BaO -> "bao", CO -> "co", Clo, Ba, Ca, Na)
+const qBaoLau = timThucThe3Tang(chiMuc3Tang, 'Thời hạn nộp tờ khai hải quan là bao lâu?');
+const qBaoBi = timThucThe3Tang(chiMuc3Tang, 'Nhập khẩu bao bì nhựa để đóng gói hàng xuất khẩu');
+const qCo = timThucThe3Tang(chiMuc3Tang, 'CO');
+const qCloTran = timThucThe3Tang(chiMuc3Tang, 'clo');
+const qHoaChatClo = timThucThe3Tang(chiMuc3Tang, 'hóa chất clo');
+const qCongThucBaO = timThucThe3Tang(chiMuc3Tang, 'công thức BaO');
+const qH2so4 = timThucThe3Tang(chiMuc3Tang, 'H2SO4');
+check(
+  '(31) Chặn nhiễm CAS ngắn: "bao lâu"/"bao bì" không dính BaO (cas:1304-28-5); "CO" ra ct:co (không ra Cacbon monoxit); "hóa chất clo", "công thức BaO", "H2SO4" vẫn khớp chuẩn',
+  !qBaoLau.ung_vien.some((u) => u.id === 'cas:1304-28-5' || u.nhom === 'HOA_CHAT_CAS')
+  && !qBaoBi.ung_vien.some((u) => u.id === 'cas:1304-28-5' || u.nhom === 'HOA_CHAT_CAS')
+  && qCo.tang_khop === TANG_TIM_KIEM.KHOP_CHINH_XAC_NFC
+  && qCo.ung_vien[0]?.id === 'ct:co'
+  && !qCo.ung_vien.some((u) => u.id === 'cas:630-08-0')
+  && !qCloTran.ung_vien.some((u) => u.id === 'cas:7782-50-5')
+  && qHoaChatClo.tang_khop === TANG_TIM_KIEM.KHOP_CHINH_XAC_NFC
+  && qHoaChatClo.ung_vien[0]?.id === 'cas:7782-50-5'
+  && qCongThucBaO.tang_khop === TANG_TIM_KIEM.KHOP_CHINH_XAC_NFC
+  && qCongThucBaO.ung_vien[0]?.id === 'cas:1304-28-5'
+  && qH2so4.tang_khop === TANG_TIM_KIEM.KHOP_CHINH_XAC_NFC
+  && qH2so4.ung_vien.some((u) => u.id === 'cas:7664-93-9'),
+  JSON.stringify({
+    baoLau: qBaoLau.ung_vien.map((x) => x.id),
+    co: qCo.ung_vien.map((x) => x.id),
+    cloTran: qCloTran.ung_vien.map((x) => x.id),
+  }),
+);
+
+// Ca 32: Không cắt xuyên qua dấu nối tên miền / mã lô ("cfs.gov.vn", "LOT-E31-99") và không ghim g===1 chữ thuần vào HOA_CHAT_CAS
+const qDomainCfs = timThucThe3Tang(chiMuc3Tang, 'Tra cứu hồ sơ tại cổng cfs.gov.vn.');
+const qLotE31 = timThucThe3Tang(chiMuc3Tang, 'Kiểm tra lô hàng ký hiệu LOT-E31-99 tại kho.');
+const fakeCasWordIdx = taoChiMucThucThe3Tang([
+  {
+    id: 'cas:9999-99-9',
+    nhom: 'HOA_CHAT_CAS',
+    lop_du_lieu: LOP_DU_LIEU.LUAT,
+    ma: '9999-99-9',
+    ten: '9999-99-9 — Chất thử nghiệm',
+    khoa_chinh_xac_nfc: ['argon'],
+    khoa_khong_dau: ['argon'],
+    tu_khoa_dong_nghia: [],
+    van_ban_can_cu: [],
+    diem_neo_dieu_khoan: [],
+    thuoc_tinh: {},
+  },
+]);
+const qNoCasPin = timThucThe3Tang(fakeCasWordIdx, 'Bình khí argon công nghiệp nhập khẩu');
+check(
+  '(32) Không khớp xuyên qua tên miền "cfs.gov.vn" sang ct:cfs, mã lô "LOT-E31-99" sang lh:e31, và không ghim g===1 chữ thuần vào HOA_CHAT_CAS',
+  !qDomainCfs.ung_vien.some((u) => u.id === 'ct:cfs')
+  && !qLotE31.ung_vien.some((u) => u.id === 'lh:e31')
+  && qNoCasPin.tang_khop !== TANG_TIM_KIEM.KHOP_CHINH_XAC_NFC,
+  JSON.stringify({
+    domain: qDomainCfs.ung_vien.map((x) => x.id),
+    lot: qLotE31.ung_vien.map((x) => x.id),
+    noCasPin: qNoCasPin.tang_khop,
+  }),
+);
+
+// Ca 33: Kiểm chứng 100% THOI_HAN_LUAT_DINH không cắt đôi âm tiết (gồm Điều 20 khoản 1b 38/2015/TT-BTC)
+let midWordCut = null;
+for (const ent of thucTheDist.thuc_the) {
+  if (ent.nhom !== 'THOI_HAN_LUAT_DINH') continue;
+  for (const neo of ent.diem_neo_dieu_khoan) {
+    const texts = clauseTextsById.get(neo.id_dieu) || [];
+    const [s, e] = neo.vi_tri;
+    for (const txt of texts) {
+      if ((s > 0 && /[\p{L}\p{N}]/u.test(txt[s - 1])) || (e < txt.length && /[\p{L}\p{N}]/u.test(txt[e]))) {
+        midWordCut = { id: ent.id, neo };
+        break;
+      }
+    }
+    if (midWordCut) break;
+  }
+  if (midWordCut) break;
+}
+const thD20 = thucTheDist.thuc_the.find(
+  (e) => e.nhom === 'THOI_HAN_LUAT_DINH' && e.thuoc_tinh?.id_dieu === 'vb:38-2015-tt-btc:d:20:k:1:dm:b',
+);
+check(
+  '(33) 100% điểm neo THOI_HAN_LUAT_DINH trên kho thật cắt đúng ranh giới từ; Điều 20 khoản 1b 38/2015/TT-BTC giữ trọn chữ "kiểm tra sau thông quan"',
+  midWordCut === null
+  && Boolean(thD20)
+  && thD20.diem_neo_dieu_khoan[0]?.khop_nguyen_van.endsWith('kiểm tra sau thông quan'),
+  JSON.stringify({ midWordCut, d20: thD20?.diem_neo_dieu_khoan?.[0]?.khop_nguyen_van }),
+);
+
+// Ca 34: Chặn bắt nhầm "ngày tuổi", "ngày sử dụng", "giờ/ngày" và bắt lỗi cắt ngang từ trong kiemTraThucThePlhq
+const fakeDkTrap = {
+  nguyen_van_nguon_a: [
+    {
+      so_hieu: '38/2015/TT-BTC',
+      slug: '38-2015-tt-btc',
+      dieu_khoan: [
+        {
+          id: 'vb:38-2015-tt-btc:d:999',
+          dieu: 999,
+          noi_dung: 'Gà giống nhập khẩu không quá 03 ngày tuổi, sử dụng trong vòng 07 ngày sử dụng và vận hành không quá 08 giờ/ngày.',
+        },
+      ],
+    },
+  ],
+};
+const trapDist = dungThucThePlhq(so, ROOT, undefined, { dieuKhoanDist: fakeDkTrap });
+const trapThCount = trapDist.thuc_the.filter((e) => e.nhom === 'THOI_HAN_LUAT_DINH').length;
+const neoThThat = thD20.diem_neo_dieu_khoan[0];
+const txtD20 = clauseTextsById.get(neoThThat.id_dieu)[0];
+const cutEnd = neoThThat.vi_tri[1] - 2; // cắt cụt chữ "quan" -> "qu"
+const cutSlice = txtD20.slice(neoThThat.vi_tri[0], cutEnd);
+const cutThDist = {
+  ...thucTheDist,
+  thuc_the: [
+    {
+      ...thD20,
+      diem_neo_dieu_khoan: [
+        {
+          ...neoThThat,
+          vi_tri: [neoThThat.vi_tri[0], cutEnd],
+          khop_nguyen_van: cutSlice,
+          van_tay: tinhVanTay(cutSlice),
+        },
+      ],
+    },
+    ...thucTheDist.thuc_the.filter((e) => e.id !== thD20.id),
+  ],
+};
+const cutThErrs = kiemTraThucThePlhq(so, ROOT, cutThDist);
+check(
+  '(34) RE_THOI_HAN không bắt nhầm "ngày tuổi"/"ngày sử dụng"/"giờ/ngày" (0 hit giả) và kiemTraThucThePlhq báo lỗi khi cắt đôi âm tiết',
+  trapThCount === 0 && cutThErrs.some((msg) => msg.includes('cắt ngang âm tiết')),
+  JSON.stringify({ trapThCount, cutThErrs }),
+);
+
+// Ca 35: Dấu chấm / hai chấm cuối câu tự nhiên vẫn bắt chuẩn Tầng 1 mà không hỏng EUR.1 hay QCVN 16:2023/BXD
+const qCauE31Cham = timThucThe3Tang(chiMuc3Tang, 'Mở tờ khai E31.');
+const qCauCfsCham = timThucThe3Tang(chiMuc3Tang, 'Phải nộp CFS.');
+const qCauEur1Cham = timThucThe3Tang(chiMuc3Tang, 'Nộp chứng từ EUR.1.');
+const qCauQcvnHaiCham = timThucThe3Tang(chiMuc3Tang, 'Áp dụng QCVN 16:2023/BXD:');
+check(
+  '(35) Gọt dấu chấm / hai chấm rìa câu tự nhiên: "Mở tờ khai E31.", "Phải nộp CFS.", "EUR.1.", "QCVN 16:2023/BXD:" đều khớp chuẩn Tầng 1',
+  qCauE31Cham.tang_khop === TANG_TIM_KIEM.KHOP_CHINH_XAC_NFC
+  && qCauE31Cham.ung_vien.some((u) => u.id === 'lh:e31')
+  && qCauCfsCham.tang_khop === TANG_TIM_KIEM.KHOP_CHINH_XAC_NFC
+  && qCauCfsCham.ung_vien.some((u) => u.id === 'ct:cfs')
+  && qCauEur1Cham.tang_khop === TANG_TIM_KIEM.KHOP_CHINH_XAC_NFC
+  && qCauEur1Cham.ung_vien.some((u) => u.id === 'ct:eur-1')
+  && qCauQcvnHaiCham.tang_khop === TANG_TIM_KIEM.KHOP_CHINH_XAC_NFC
+  && qCauQcvnHaiCham.ung_vien.some((u) => u.id === 'qc:qcvn-16-2023-bxd'),
+);
+
 assert.equal(fail, 0, `Có ${fail} ca kiểm thử thất bại`);
 console.log(`\nHoàn tất test-thuc-the-3-tang: ${pass} đạt, ${fail} lỗi (tổng thực thể=${thucTheDist.thong_ke.tong_thuc_the}, điểm neo=${checkedAnchors}, avg=${avgMs.toFixed(3)}ms, max=${maxMs.toFixed(3)}ms).`);

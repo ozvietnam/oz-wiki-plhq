@@ -12,10 +12,25 @@ export const TANG_TIM_KIEM = Object.freeze({
   KHONG_TIM_THAY: 'KHONG_TIM_THAY',
 });
 
-const RE_TOKEN_MA_SO = /^(?:[a-z]+\d+[a-z0-9./:-]*|\d+[a-z0-9./:-]*|[a-z]{3,6})$/u;
+const RE_DAU_CAU_RIA = /^[()[\]{}"'“”‘’,;!?.:]+|[()[\]{}"'“”‘’,;!?.:]+$/gu;
+const RE_TOKEN_CHU_THUAN = /^[a-z]{3,6}$/u;
+const RE_TOKEN_CO_SO_HOAC_KY_HIEU = /^(?:[a-z]+(?:[./:-]*\d)[a-z0-9./:-]*|\d+[a-z0-9./:-]*|c\/o)$/u;
+const RE_TEN_MIEN_URL = /^(?:https?:\/\/)?[a-z0-9-]+(?:\.[a-z0-9-]+)*\.[a-z]{2,}(?:\/\S*)?$/iu;
+const RE_MA_LO_NOI_GACH = /^[a-z0-9]+(?:-[a-z0-9]+)+$/iu;
+
+const NHOM_CHO_PHEP_GHIM_CHU_THUAN = new Set([
+  'LOAI_HINH_HAI_QUAN',
+  'CHUNG_TU_BIEU_MAU',
+  'THU_TUC_CHUYEN_NGANH',
+  'CO_QUAN_THAM_QUYEN',
+  'QUY_CHUAN_TIEU_CHUAN',
+  'BIEN_PHAP_PVTM',
+]);
+
 const TU_DON_CHUNG_KHONG_GHIM_PHU = new Set([
   'cấp', 'nhập', 'xuất', 'thuế', 'hàng', 'mẫu', 'giấy', 'phép', 'kho', 'khu',
   'cap', 'nhap', 'xuat', 'thue', 'hang', 'mau', 'giay', 'phep',
+  'bao', 'cao', 'nam', 'ngay', 'theo', 'cho', 'khi', 'sau', 'don', 'ban', 'loai',
 ]);
 
 function rutKhoaTuThucThe(ent) {
@@ -131,11 +146,17 @@ export function taoChiMucThucThe3Tang(thucTheDist) {
 }
 
 function tachCumTuTruyVan(qNfc) {
-  // Giữ nguyên ký hiệu nối trong mã văn bản/quy chuẩn (/, :, ., -) khi tách khoảng trắng
+  // Gọt dấu câu sát rìa đầu/cuối token (kể cả '.' và ':'), nhưng giữ nguyên ký hiệu nối bên trong (EUR.1, QCVN 16:2023/BXD, cfs.gov.vn, LOT-E31-99)
   return qNfc
     .split(/\s+/u)
-    .map((t) => t.replace(/^[()[\]{}"'“”‘’,;!?]+|[()[\]{}"'“”‘’,;!?]+$/gu, ''))
+    .map((t) => t.replace(RE_DAU_CAU_RIA, ''))
     .filter(Boolean);
+}
+
+function laTokenTenMienHoacMaLoLa(tok, chiMuc) {
+  if (!tok) return false;
+  if (chiMuc.nfcMap.has(tok) || chiMuc.asciiMap.has(chuanKhoaKhongDau(tok))) return false;
+  return RE_TEN_MIEN_URL.test(tok) || RE_MA_LO_NOI_GACH.test(tok);
 }
 
 /**
@@ -151,7 +172,7 @@ export function timThucThe3Tang(chiMuc, cauTruyVan, opts = {}) {
     ? new Set(Array.isArray(opts.nhom) ? opts.nhom : [opts.nhom])
     : null;
 
-  const qNfc = chuanKhoaNfc(cauTruyVan);
+  const qNfc = chuanKhoaNfc(cauTruyVan).replace(RE_DAU_CAU_RIA, '').trim();
   const qAscii = chuanKhoaKhongDau(qNfc);
   const coDau = qNfc !== qAscii;
 
@@ -238,9 +259,16 @@ export function timThucThe3Tang(chiMuc, cauTruyVan, opts = {}) {
         const phraseNfc = tokensNfc.slice(i, i + g).join(' ');
         if (g === 1) {
           if (phraseNfc.length < 2 || TU_DON_CHUNG_KHONG_GHIM_PHU.has(phraseNfc)) continue;
-          if (!RE_TOKEN_MA_SO.test(phraseNfc)) continue;
+          if (laTokenTenMienHoacMaLoLa(phraseNfc, chiMuc)) continue;
+          const laChuThuan = RE_TOKEN_CHU_THUAN.test(phraseNfc);
+          const laMaCoSo = RE_TOKEN_CO_SO_HOAC_KY_HIEU.test(phraseNfc);
+          if (!laChuThuan && !laMaCoSo) continue;
         }
-        const nIdxs = locTheoNhom(chiMuc.nfcMap.get(phraseNfc));
+        let nIdxs = locTheoNhom(chiMuc.nfcMap.get(phraseNfc));
+        if (g === 1 && RE_TOKEN_CHU_THUAN.test(phraseNfc)) {
+          // Token chữ thuần 3..6 ký tự (vd CFS, CPP, GMP, REX, TCHQ) tuyệt đối không ghim vào HOA_CHAT_CAS hay THOI_HAN_LUAT_DINH
+          nIdxs = nIdxs.filter((idx) => NHOM_CHO_PHEP_GHIM_CHU_THUAN.has(chiMuc.entities[idx]?.nhom));
+        }
         if (nIdxs.length === 0) continue;
         const phraseAscii = chuanKhoaKhongDau(phraseNfc);
         const aIdxs = !coDau ? locTheoNhom(chiMuc.asciiMap.get(phraseAscii)) : [];
@@ -279,11 +307,14 @@ export function timThucThe3Tang(chiMuc, cauTruyVan, opts = {}) {
   // 3. Tầng 3: BM25 hai kênh (ASCII + có dấu/mã số) kèm rào chắn chống chập dấu
   // ==========================================================================
   const tang3List = [];
-  const qSpec = chuanBiTruyVanBm25(chiMuc.bm25, qNfc);
-  const bm25Scores = truyVanBm25(chiMuc.bm25, qSpec);
+  // Loại bỏ token tên miền (cfs.gov.vn) hoặc mã lô nối gạch lạ (LOT-E31-99) trước khi tách từ BM25 để không rò mảnh con "cfs", "e31"
+  const tokensChoBm25 = tokensNfc.filter((t) => !laTokenTenMienHoacMaLoLa(t, chiMuc));
+  const qNfcChoBm25 = tokensChoBm25.join(' ');
+  const qSpec = qNfcChoBm25 ? chuanBiTruyVanBm25(chiMuc.bm25, qNfcChoBm25) : { terms: [] };
+  const bm25Scores = qNfcChoBm25 ? truyVanBm25(chiMuc.bm25, qSpec) : new Map();
 
   if (bm25Scores.size > 0) {
-    const qTok = tachTokenBm25(qNfc);
+    const qTok = tachTokenBm25(qNfcChoBm25);
     const contentPairs = [];
     for (let i = 0; i < qTok.rawWords.length; i += 1) {
       const rw = qTok.rawWords[i];
