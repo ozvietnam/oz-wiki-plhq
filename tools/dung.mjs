@@ -201,7 +201,12 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const thuTuc = dungThuTucChuyenNganh(so, inRoot, today);
   writeFileSync(join(outRoot, 'dist', 'thu-tuc.json'), JSON.stringify(thuTuc, null, 2) + '\n');
   console.log(`dist/thu-tuc.json (${thuTuc.tong_thu_tuc} thủ tục, chuẩn ${thuTuc.chuan_thu_tuc})`);
-  const thucThe = dungThucThePlhq(so, inRoot, today, { dieuKhoan, thuTuc, pvtm, casIndex });
+  const thucThe = dungThucThePlhq(so, inRoot, today, {
+    dieuKhoanDist: dieuKhoan,
+    thuTucDist: thuTuc,
+    pvtmDist: pvtm,
+    casDist: casIndex,
+  });
   writeFileSync(join(outRoot, 'dist', 'thuc-the.json'), JSON.stringify(thucThe, null, 1) + '\n');
   console.log(`dist/thuc-the.json (${thucThe.thong_ke.tong_thuc_the} thực thể, ${thucThe.thong_ke.tong_diem_neo_dieu_khoan} điểm neo byte, chuẩn ${thucThe.chuan_thuc_the})`);
   const doThi = dungDoThiPlhq(so, inRoot, today, { dieuKhoan, thuTuc, xuatXuFta, pvtm, wikiIndex, cmMa });

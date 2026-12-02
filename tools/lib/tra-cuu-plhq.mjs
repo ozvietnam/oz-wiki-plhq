@@ -500,7 +500,7 @@ function docDuLieuInMemory(baseRoot, today) {
   let doThi = null;
   if (existsSync(join(baseRoot, 'registry', 'loai-hinh-hai-quan.yaml'))) {
     try {
-      thucThe = dungThucThePlhq(so, baseRoot, today, { dieuKhoan, casIndex });
+      thucThe = dungThucThePlhq(so, baseRoot, today, { dieuKhoanDist: dieuKhoan, casDist: casIndex });
       doThi = dungDoThiPlhq(so, baseRoot, today, { dieuKhoan, wikiIndex, cmMa: hsIndexTheoMa });
     } catch {
       thucThe = null;
@@ -624,6 +624,8 @@ function dinhKemChiMucKho(store) {
   return store;
 }
 
+const _fallbackDoThiThucTheCache = new Map();
+
 /**
  * Khởi tạo kho tra cứu từ `distDir` (đủ 6 tệp JSON lược đồ 1.5.0) hoặc fallback in-memory từ `napSo(root)`.
  * @param {{ distDir?: string, root?: string }} [options]
@@ -656,6 +658,42 @@ export async function taoKhoTraCuu({ distDir, root = ROOT } = {}) {
       try {
         doThi = docJsonAnToan(join(inDist, 'do-thi-plhq.json'));
       } catch { doThi = null; }
+    }
+    // Trên nhánh PR/CI (khi `dist/` chưa dựng lại 2 tệp mới và người gọi không ép `--dist` tối giản),
+    // tự động dựng bổ sung `dieuKhoan` (nếu có bản sửa đổi điều mới), `thucThe` & `doThi` trong RAM từ `baseRoot` (có cache theo tiến trình).
+    if ((!thucThe || !doThi) && !distDir && existsSync(join(baseRoot, 'registry', 'loai-hinh-hai-quan.yaml'))) {
+      let cached = _fallbackDoThiThucTheCache.get(baseRoot);
+      if (!cached) {
+        try {
+          const so = napSo(baseRoot);
+          const today = loaded['registry.json']?.phien_ban || homNay();
+          const freshDk = dungDieuKhoan(so, baseRoot, today);
+          const thuTucOpt = existsSync(join(inDist, 'thu-tuc.json')) ? docJsonAnToan(join(inDist, 'thu-tuc.json')) : undefined;
+          const pvtmOpt = existsSync(join(inDist, 'pvtm.json')) ? docJsonAnToan(join(inDist, 'pvtm.json')) : undefined;
+          const ftaOpt = existsSync(join(inDist, 'xuat-xu-fta.json')) ? docJsonAnToan(join(inDist, 'xuat-xu-fta.json')) : undefined;
+          const builtThucThe = dungThucThePlhq(so, baseRoot, today, {
+            dieuKhoanDist: freshDk,
+            casDist: loaded['cas-index.json'],
+            thuTucDist: thuTucOpt,
+            pvtmDist: pvtmOpt,
+          });
+          const builtDoThi = dungDoThiPlhq(so, baseRoot, today, {
+            dieuKhoan: freshDk,
+            wikiIndex: loaded['wiki-index.json'],
+            cmMa: loaded['hs-index-theo-ma.json'],
+            thuTuc: thuTucOpt,
+            pvtm: pvtmOpt,
+            xuatXuFta: ftaOpt,
+          });
+          cached = { dieuKhoan: freshDk, thucThe: builtThucThe, doThi: builtDoThi };
+          _fallbackDoThiThucTheCache.set(baseRoot, cached);
+        } catch {
+          cached = { dieuKhoan: null, thucThe: null, doThi: null };
+        }
+      }
+      if (cached.dieuKhoan) loaded['dieu-khoan.json'] = cached.dieuKhoan;
+      if (!thucThe) thucThe = cached.thucThe;
+      if (!doThi) doThi = cached.doThi;
     }
     data = {
       registry: loaded['registry.json'],
@@ -1449,7 +1487,20 @@ function layChiMucBm25Kho(store) {
   }
 
   const bm25 = taoChiMucBm25(docs);
-  store._bm25Cache = { bm25, chunkIndexMap, dkaIndexMap };
+  // Thống kê tần suất tài liệu có dấu NFC (`accDf`) để không chập từ đồng hình không dấu (vd "hôn" ≠ "hơn") ở cổng OOS
+  const accDf = new Map();
+  for (let di = 0; di < docs.length; di += 1) {
+    const d = docs[di];
+    const words = new Set(
+      `${d.tieuDe} ${d.muc} ${d.noiDung}`
+        .normalize('NFC')
+        .toLowerCase()
+        .split(/[^\p{L}\p{N}]+/u)
+        .filter((w) => w.length >= 2),
+    );
+    for (const w of words) accDf.set(w, (accDf.get(w) || 0) + 1);
+  }
+  store._bm25Cache = { bm25, chunkIndexMap, dkaIndexMap, accDf };
   return store._bm25Cache;
 }
 
@@ -2913,7 +2964,7 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay } = {}) 
 
   // Kiểm tra cổng ngoài phạm vi thống kê (OOS Gate) bằng BM25 + độ phủ IDF + bigram đồng xuất hiện + biên miền PLHQ
   const laChuDeDanSuNoiDia =
-    /\b(?:ly\s+hon|ket\s+hon|dang\s+ky\s+ket\s+hon|chia\s+tai\s+san|thua\s+ke|di\s+chuc|so\s+do|quyen\s+su\s+dung\s+dat|sang\s+ten|vuot\s+den\s+do|bang\s+lai\s+xe|giay\s+phep\s+lai\s+xe|nong\s+do\s+con|thanh\s+lap\s+cong\s+ty|von\s+dieu\s+le|cong\s+ty\s+co\s+phan|cong\s+ty\s+tnhh|co\s+dong|giam\s+tru\s+gia\s+canh|thu\s+nhap\s+ca\s+nhan|tncn|nghi\s+huu|bao\s+hiem\s+xa\s+hoi|bhxh|hop\s+dong\s+lao\s+dong|nguoi\s+lao\s+dong|bo\s+luat\s+lao\s+dong|tro\s+cap\s+thoi\s+viec|tro\s+cap\s+that\s+nghiep|tranh\s+chap\s+lao\s+dong|hoc\s+phi|sinh\s+vien\s+dai\s+hoc|thue\s+can\s+ho|chung\s+cu|tam\s+giam|to\s+tung\s+hinh\s+su|cong\s+thuc\s+nau|bong\s+da|viet\s+vi)\b/.test(qInfo.norm);
+    /\b(?:ly\s+hon|chia\s+tai\s+san|thua\s+ke|di\s+chuc|so\s+do|quyen\s+su\s+dung\s+dat|sang\s+ten|vuot\s+den\s+do|bang\s+lai\s+xe|giay\s+phep\s+lai\s+xe|nong\s+do\s+con|thanh\s+lap\s+cong\s+ty|giam\s+tru\s+gia\s+canh|thu\s+nhap\s+ca\s+nhan|tncn|nghi\s+huu|bao\s+hiem\s+xa\s+hoi|bhxh|hop\s+dong\s+lao\s+dong|nguoi\s+lao\s+dong|bo\s+luat\s+lao\s+dong|tro\s+cap\s+thoi\s+viec|tro\s+cap\s+that\s+nghiep|tranh\s+chap\s+lao\s+dong|hoc\s+phi|sinh\s+vien\s+dai\s+hoc|thue\s+can\s+ho|chung\s+cu|tam\s+giam|to\s+tung\s+hinh\s+su|cong\s+thuc\s+nau|bong\s+da|viet\s+vi)\b/.test(qInfo.norm);
   const coNeoMienXnk =
     /\b(?:hai\s+quan|xuat\s+khau|nhap\s+khau|xnk|thong\s+quan|to\s+khai|ma\s+hs|hs\s+code|xuat\s+xu|c\/o|tri\s+gia|chong\s+ban\s+pha\s+gia|tu\s+ve|chong\s+tro\s+cap|thue\s+tro\s+cap|dncx|kcx|che\s+xuat|gia\s+cong|sxxk|tntx|tam\s+nhap|tai\s+xuat|qua\s+canh|ngoai\s+quan|cua\s+khau|cang\s+bien|van\s+don|ktcn|kiem\s+tra\s+chuyen\s+nganh|kiem\s+dich|hop\s+quy|qcvn|tcvn|nhan\s+phu|hoa\s+chat|tien\s+chat|cas|buon\s+lau|bien\s+gioi|ngoai\s+thuong|bieu\s+thue|ptpl|xac\s+dinh\s+truoc|sau\s+thong\s+quan|ktstq)\b/.test(qInfo.norm);
 
@@ -2940,6 +2991,13 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay } = {}) 
     let bestBm25Raw = 0;
     let bestAccCov = qInfo.hasDiacritics ? 0 : 1;
     const rawCoreQueryWords = (qInfo.accentedCoreTokens || []).filter((w) => w.length >= 2 && w !== boDau(w));
+    const accDfMap = store._bm25Cache?.accDf;
+    const ultraRareCeil = Math.max(2, Math.floor(bm25.N * 0.00035));
+    const TU_NGHI_VAN_CHUNG = new Set(['gì', 'nào', 'sao', 'đâu', 'mấy', 'ai']);
+    const queryUltraRareWords = (qInfo.hasDiacritics && accDfMap)
+      ? rawCoreQueryWords.filter((w) => w.length >= 3 && !TU_NGHI_VAN_CHUNG.has(w) && (accDfMap.get(w) || 0) <= ultraRareCeil)
+      : [];
+    let anyCoherentUltraRareDoc = queryUltraRareWords.length === 0;
     for (const c of topEvalCandidates) {
       const st = c?._bm25Stat;
       if (st) {
@@ -2949,20 +3007,37 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay } = {}) 
       }
       if (qInfo.hasDiacritics && rawCoreQueryWords.length > 0) {
         const hayRaw = `${c.tieu_de || ''} ${c.ten_van_ban || ''} ${c.muc || ''} ${c.noi_dung || ''}`.normalize('NFC').toLowerCase();
-        const hitAcc = rawCoreQueryWords.filter((w) => hayRaw.includes(w)).length;
-        const cov = hitAcc / rawCoreQueryWords.length;
+        const hayWordSet = new Set(hayRaw.split(/[^\p{L}\p{N}]+/u).filter(Boolean));
+        const hitAccWords = rawCoreQueryWords.filter((w) => hayWordSet.has(w));
+        const cov = hitAccWords.length / rawCoreQueryWords.length;
         if (cov > bestAccCov) bestAccCov = cov;
+        if (!anyCoherentUltraRareDoc && cov >= 0.5 && queryUltraRareWords.every((uw) => hayWordSet.has(uw))) {
+          anyCoherentUltraRareDoc = true;
+        }
       }
     }
     const oovHighIdfCount = qSpec.unigramTerms.filter((t) => !t.inCorpus && t.term.length >= 2).length;
+    const missedAccOov = queryUltraRareWords.length > 0 && !anyCoherentUltraRareDoc;
+    const top1Cand = wikiKetQua[0] || dkSelected[0] || null;
+    const top1Doc = top1Cand
+      ? (top1Cand.slug ? store.bySlug.get(top1Cand.slug) : chonBanGhi(store.byKhoa.get(khoa(top1Cand.so_hieu)), khoa(top1Cand.so_hieu)))
+      : null;
+    const isPureBoMayDoc = Boolean(
+      top1Doc && Array.isArray(top1Doc.nhanh) && top1Doc.nhanh.length > 0
+      && top1Doc.nhanh.every((n) => n === 'bo-may' || String(n).startsWith('bo-may/')),
+    );
+    const asksStateAgencyStructure = /\b(?:bo\s+tai\s+chinh|bo\s+cong\s+thuong|bo\s+y\s+te|bo\s+xay\s+dung|bo\s+nong\s+nghiep|tong\s+cuc|chi\s+cuc|cuc\s+hai\s+quan|chinh\s+phu|co\s+cau\s+to\s+chuc)\b/.test(qInfo.norm);
+    const onlyInternalBoMayMatch = !coNeoMienXnk && isPureBoMayDoc && !asksStateAgencyStructure;
     const isOosStat =
       qInfo.expandedGroups.length === 0
-      && thucTheChacChan.length === 0
+      && !hasStrongEntityAnchor
       && (topEvalCandidates.length === 0
         || (bestBm25Raw < 48 && bestIdfCov < 0.72)
         || (bestBigramCov < 0.18 && bestAccCov < 0.7)
         || (bestIdfCov < 0.44 && bestBigramCov < 0.25)
-        || (oovHighIdfCount >= 1 && bestIdfCov < 0.64));
+        || (oovHighIdfCount >= 1 && bestIdfCov < 0.64)
+        || (!coNeoMienXnk && missedAccOov && bestBigramCov < 0.45)
+        || onlyInternalBoMayMatch);
 
     if (isOosStat || isOosScope) {
       return {

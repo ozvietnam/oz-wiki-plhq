@@ -340,7 +340,7 @@ export function kiemTra(so, opts = {}) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
-  const r = kiemTra(napSo(), { root: ROOT, kiemChinhSachMoTa: true, kiemAnhXaAhtn: true, kiemSuaDoiDieu: true, kiemFta: true, kiemPvtm: true, kiemThuTuc: true });
+  const r = kiemTra(napSo(), { root: ROOT, kiemChinhSachMoTa: true, kiemAnhXaAhtn: true, kiemSuaDoiDieu: true, kiemFta: true, kiemPvtm: true, kiemThuTuc: true, kiemLoaiHinh: true, kiemDream: true });
   if (process.argv.includes('--json')) console.log(JSON.stringify(r, null, 2));
   else {
     for (const w of r.canhBao) console.log(`CẢNH BÁO ${w.file}: ${w.msg}`);

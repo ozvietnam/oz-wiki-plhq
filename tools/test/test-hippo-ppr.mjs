@@ -98,17 +98,22 @@ const rAfter2018 = chayHippoPprHaiHuong(bo, {
 check('6. Tại 2019-01-01 cạnh SUA_DOI_DIEU từ 39/2018/TT-BTC đã kích hoạt lan truyền ngược',
   rAfter2018.ket_qua_dinh.some((x) => x.id === 'vb:39-2018-tt-btc:d:1'));
 
-// 5. Trần chứng cứ: TRANG_WIKI (BAC_3_BO_TRO) không bao giờ vượt đỉnh LUAT (BAC_1_CONG_BO)
+// 5. Trần chứng cứ: TRANG_WIKI (BAC_3_BO_TRO) không bao giờ vượt bất kỳ đỉnh LUAT nào (kể cả #2/#3) & bảo toàn BAC_2_TAT_DINH
 const rWikiCap = chayHippoPprHaiHuong(bo, {
   taiNgay: '2026-12-02',
-  hatGiongHuongA: [{ id: 'wiki:attp-tong-quan', trong_so: 10.0 }, { id: 'vb:15-2018-nd-cp', trong_so: 0.5 }],
+  hatGiongHuongA: [
+    { id: 'wiki:attp-tong-quan', trong_so: 10.0 },
+    { id: 'vb:15-2018-nd-cp', trong_so: 0.5 },
+    { id: 'vb:38-2015-tt-btc:d:16', trong_so: 0.05 },
+  ],
 });
 const top1Cap = rWikiCap.ket_qua_dinh[0];
-const wikiNodeHit = rWikiCap.ket_qua_dinh.find((x) => x.id === 'wiki:attp-tong-quan');
-check('7. Trần chứng cứ ADR-0002: TRANG_WIKI (BAC_3_BO_TRO) luôn đứng dưới đỉnh pháp lý gốc dù trọng số mồi cao gấp 20 lần',
-  top1Cap && top1Cap.loai_dinh !== 'TRANG_WIKI' && (!wikiNodeHit || wikiNodeHit.diem < top1Cap.diem));
+const wikiIdxPos = rWikiCap.ket_qua_dinh.findIndex((x) => x.id === 'wiki:attp-tong-quan');
+const lastStatPos = rWikiCap.ket_qua_dinh.reduce((acc, x, idx) => (x.loai_dinh !== 'TRANG_WIKI' ? idx : acc), -1);
+check('7. Trần chứng cứ ADR-0002: TRANG_WIKI (BAC_3_BO_TRO) luôn xếp sau toàn bộ đỉnh pháp lý (#1, #2, #3...) dù trọng số mồi cao gấp 200 lần',
+  top1Cap && top1Cap.loai_dinh !== 'TRANG_WIKI' && (wikiIdxPos === -1 || wikiIdxPos > lastStatPos));
 
-// 6. Ràng buộc ngân sách byte `<= 8192` byte và tốc độ `< 15ms` trên đồ thị 20.000 đỉnh
+// 6. Ràng buộc ngân sách byte `<= 8192` byte và tốc độ `< 25ms` trên đồ thị 20.000 đỉnh
 const bigTextMap = new Map();
 for (const d of sampleGraph.dinh) bigTextMap.set(d.id, 'Điều khoản nguyên văn '.repeat(100));
 const rBudget = chayHippoPprHaiHuong(bo, {
@@ -123,7 +128,7 @@ check('8. Gói bằng chứng nguyên văn tôn trọng chặt ngân sách byte 
 const N_BIG = 20000;
 const bigDinh = Array.from({ length: N_BIG }, (_, i) => ({
   id: `vb:doc-${i}`,
-  loai_dinh: 'VAN_BAN',
+  loai_dinh: i % 2 === 0 ? 'VAN_BAN' : 'DIEU_KHOAN',
   so_hieu: `${i + 1}/2025/TT-BTC`,
   tinh_trang: 'CON_HIEU_LUC',
   hieu_luc_tu: '2025-01-01',
@@ -136,13 +141,19 @@ const bigCanh = Array.from({ length: 30000 }, (_, i) => ({
   hieu_luc_tu: '2025-01-01',
 }));
 const boBig = taoBoTruyHoiHippoPpr({ phien_ban: '2026-12-02', dinh: bigDinh, canh: bigCanh });
+// Làm nóng V8 JIT 1 lần với ngày khác để đo đúng tốc độ thuật toán (kể cả tạo mặt nạ lạnh cho ngày mới)
+chayHippoPprHaiHuong(boBig, {
+  taiNgay: '2026-11-01',
+  hatGiongHuongA: ['vb:doc-0'],
+});
 const rBig = chayHippoPprHaiHuong(boBig, {
   taiNgay: '2026-12-02',
   hatGiongHuongA: ['vb:doc-0', 'vb:doc-1'],
   hatGiongHuongB: ['vb:doc-3'],
 });
-check(`9. Hiệu năng CSR Float64Array trên 20.000 đỉnh / 60.000 cung < 25ms (thực đo: ${rBig.thong_ke_chay.thoi_gian_ms}ms)`,
-  rBig.thong_ke_chay.thoi_gian_ms < 25 && rBig.ket_qua_dinh.length > 0);
+const hasBac2Node = rBig.ket_qua_dinh.some((x) => x.bac_chung_cu_cao_nhat === 'BAC_2_TAT_DINH');
+check(`9. Hiệu năng CSR Float64Array trên 20.000 đỉnh / 60.000 cung < 25ms (thực đo: ${rBig.thong_ke_chay.thoi_gian_ms}ms) & bảo toàn BAC_2_TAT_DINH`,
+  rBig.thong_ke_chay.thoi_gian_ms < 25 && rBig.ket_qua_dinh.length > 0 && hasBac2Node);
 
 // 7. Báo lỗi rõ ràng khi `taiNgay` sai định dạng
 let caughtBadDate = false;

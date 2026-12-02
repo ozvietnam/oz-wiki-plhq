@@ -249,6 +249,20 @@ export function chayNguMoTatDinh(so, root = ROOT, today = homNay(), bundles = {}
   };
 }
 
+export function chuanHoaHoMoHinh(raw) {
+  const s = String(raw || '').trim().toLowerCase();
+  if (!s) return '';
+  if (/(?:^|[\s/_.:-])(?:gemini|gemma|palm)/.test(s)) return 'google-gemini';
+  if (/(?:^|[\s/_.:-])(?:claude|anthropic|sonnet|opus|haiku)/.test(s)) return 'anthropic-claude';
+  if (/(?:^|[\s/_.:-])(?:gpt|openai|chatgpt|o1|o3|o4)/.test(s)) return 'openai-gpt';
+  if (/(?:^|[\s/_.:-])(?:qwen|tongyi|alibaba)/.test(s)) return 'alibaba-qwen';
+  if (/(?:^|[\s/_.:-])(?:deepseek)/.test(s)) return 'deepseek';
+  if (/(?:^|[\s/_.:-])(?:llama|meta)/.test(s)) return 'meta-llama';
+  if (/(?:^|[\s/_.:-])(?:mistral|mixtral|codestral)/.test(s)) return 'mistral';
+  if (/(?:^|[\s/_.:-])(?:grok|xai)/.test(s)) return 'xai-grok';
+  return s.split(/[-_/:.\s]+/)[0] || s;
+}
+
 /**
  * Cổng Kép kiểm định một Đề xuất Ngủ mơ cách ly (`data/dream-de-xuat/*.dream.json`):
  *   - Cổng 1 (Bắt buộc mọi trạng thái): Khớp 100% `noi_dung.slice(start, end) === trich_nguyen_van`, khớp `SHA-256`,
@@ -301,8 +315,12 @@ export function kiemTraDeXuatDream(so, root = ROOT, proposal, {
     if (needCrossReview) {
       if (typeof prov.dong_mo_hinh_soat_cheo !== 'string' || !prov.dong_mo_hinh_soat_cheo.trim()) {
         loi.push('Cổng phản biện chéo: thiếu prov.dong_mo_hinh_soat_cheo.');
-      } else if (prov.dong_mo_hinh_soat_cheo.trim().toLowerCase() === String(prov.dong_mo_hinh_viet || '').trim().toLowerCase()) {
-        loi.push(`Vi phạm Người viết ≠ Người chấm khác họ mô hình: "${prov.dong_mo_hinh_soat_cheo}" trùng "${prov.dong_mo_hinh_viet}".`);
+      } else {
+        const hoViet = chuanHoaHoMoHinh(prov.dong_mo_hinh_viet);
+        const hoSoat = chuanHoaHoMoHinh(prov.dong_mo_hinh_soat_cheo);
+        if (!hoViet || !hoSoat || hoSoat === hoViet) {
+          loi.push(`Vi phạm Người viết ≠ Người chấm khác họ mô hình: "${prov.dong_mo_hinh_soat_cheo}" (${hoSoat}) trùng họ với "${prov.dong_mo_hinh_viet}" (${hoViet}).`);
+        }
       }
       if (proposal.trang_thai === 'DA_DUYET' && prov.ket_qua_soat_cheo !== 'DAT') {
         loi.push('Đề xuất ở trạng thái DA_DUYET bắt buộc có prov.ket_qua_soat_cheo === "DAT".');
@@ -330,13 +348,25 @@ export function kiemTraDeXuatDream(so, root = ROOT, proposal, {
         loi.push(`${pfx}: văn bản "${bc.so_hieu}" không tồn tại trong registry/.`);
         return;
       }
-      if ((doc.tinh_trang === 'HET_HIEU_LUC' || doc.tinh_trang === 'TAM_NGUNG_HIEU_LUC') && bc.cho_phep_lich_su !== true) {
+      if (
+        (doc.tinh_trang === 'HET_HIEU_LUC' || doc.tinh_trang === 'TAM_NGUNG_HIEU_LUC' || doc.tinh_trang === 'CHUA_CO_HIEU_LUC')
+        && bc.cho_phep_lich_su !== true
+      ) {
         loi.push(`${pfx}: văn bản "${bc.so_hieu}" đang ${doc.tinh_trang} mà không gắn cờ cho_phep_lich_su: true.`);
       }
       const clause = byId.get(bc.id_dieu) || (byCapDieu.get(bc.id_dieu)?.[0] ?? null);
       if (!clause) {
         loi.push(`${pfx}: không tìm thấy điều khoản nguồn A "${bc.id_dieu}".`);
         return;
+      }
+      const idDieuStr = String(bc.id_dieu || '').trim();
+      const expectedPrefix = `vb:${doc._slug}:d:`;
+      if (clause.slug !== doc._slug || !idDieuStr.startsWith(expectedPrefix)) {
+        loi.push(`${pfx}: id_dieu "${bc.id_dieu}" (slug "${clause.slug}") không thuộc văn bản "${bc.so_hieu}" (slug "${doc._slug}").`);
+        return;
+      }
+      if ((clause.trang_thai_dieu === 'DA_BAI_BO' || clause.trang_thai_dieu === 'TAM_NGUNG') && bc.cho_phep_lich_su !== true) {
+        loi.push(`${pfx}: điều khoản "${bc.id_dieu}" đang ở trạng thái ${clause.trang_thai_dieu} mà không gắn cờ cho_phep_lich_su: true.`);
       }
       const [start, end] = Array.isArray(bc.vi_tri) ? bc.vi_tri : [-1, -1];
       if (!Number.isInteger(start) || !Number.isInteger(end) || start < 0 || end <= start) {

@@ -41,6 +41,20 @@ const HE_SO_LOAI_CANH = Object.freeze({
 
 const HE_SO_NGUOC = 0.82;
 
+function maHoaNgayYmd(str) {
+  if (typeof str !== 'string' || str.length !== 10 || str[4] !== '-' || str[7] !== '-') return 0;
+  const y = Number(str.slice(0, 4));
+  const m = Number(str.slice(5, 7));
+  const d = Number(str.slice(8, 10));
+  if (!Number.isInteger(y) || !Number.isInteger(m) || !Number.isInteger(d)) return 0;
+  return y * 10000 + m * 100 + d;
+}
+
+function soSanhId(a, b) {
+  if (a === b) return 0;
+  return a < b ? -1 : 1;
+}
+
 function catCapDieuId(id) {
   const s = String(id || '').trim();
   const m = s.match(/^(vb:[a-z0-9-]+:d:[0-9a-z]+)(?::k:[^:]+)?(?::dm:[^:]+)?$/i);
@@ -56,33 +70,38 @@ function rutIdVanBanCha(dinh) {
   return m ? m[1] : null;
 }
 
-export function kiemDinhSongTaiMoc(dinh, mocNgay, dinhById) {
+export function kiemDinhSongTaiMoc(dinh, mocNgay, dinhById, { taiNgayTuongMinh = Boolean(mocNgay) } = {}) {
   if (!dinh) return { hieuLuc: false, lyDo: 'KHONG_TON_TAI' };
+  const moc = mocNgay || homNay();
   const checkOne = (node) => {
     if (!node) return { hieuLuc: true, lyDo: null };
     const tt = node.tinh_trang || null;
-    if (mocNgay) {
-      if (node.hieu_luc_tu && mocNgay < node.hieu_luc_tu) {
-        return { hieuLuc: false, lyDo: 'CHUA_CO_HIEU_LUC' };
-      }
-      if (!node.hieu_luc_tu && node.ngay_ban_hanh && mocNgay < node.ngay_ban_hanh) {
-        return { hieuLuc: false, lyDo: 'CHUA_CO_HIEU_LUC' };
-      }
-      if (node.het_hieu_luc_tu && mocNgay >= node.het_hieu_luc_tu) {
-        return { hieuLuc: false, lyDo: 'HET_HIEU_LUC' };
+    if (node.hieu_luc_tu && moc < node.hieu_luc_tu) {
+      return { hieuLuc: false, lyDo: 'CHUA_CO_HIEU_LUC' };
+    }
+    if (!node.hieu_luc_tu && node.ngay_ban_hanh && moc < node.ngay_ban_hanh) {
+      return { hieuLuc: false, lyDo: 'CHUA_CO_HIEU_LUC' };
+    }
+    if (node.het_hieu_luc_tu && moc >= node.het_hieu_luc_tu) {
+      return { hieuLuc: false, lyDo: 'HET_HIEU_LUC' };
+    }
+    if (node.trang_thai_dieu === 'DA_BAI_BO') {
+      const baiBoTu = node.bai_bo_tu || null;
+      if (!baiBoTu || moc >= baiBoTu || !taiNgayTuongMinh) {
+        return { hieuLuc: false, lyDo: 'DA_BAI_BO' };
       }
     }
     if (tt === 'TAM_NGUNG_HIEU_LUC' || node.trang_thai_dieu === 'TAM_NGUNG') {
       const dates = Array.isArray(node.tam_ngung_tu) ? node.tam_ngung_tu.filter(Boolean) : [];
-      if (mocNgay && dates.length > 0 && dates.every((d) => d > mocNgay)) {
+      if (taiNgayTuongMinh && dates.length > 0 && dates.every((d) => d > moc)) {
         return { hieuLuc: true, lyDo: null };
       }
       return { hieuLuc: false, lyDo: 'TAM_NGUNG_HIEU_LUC' };
     }
-    if (tt === 'CHUA_CO_HIEU_LUC' && !node.hieu_luc_tu) {
+    if (tt === 'CHUA_CO_HIEU_LUC' && (!node.hieu_luc_tu || !taiNgayTuongMinh)) {
       return { hieuLuc: false, lyDo: 'CHUA_CO_HIEU_LUC' };
     }
-    if (tt === 'HET_HIEU_LUC' && !node.het_hieu_luc_tu) {
+    if (tt === 'HET_HIEU_LUC' && (!node.het_hieu_luc_tu || !taiNgayTuongMinh)) {
       return { hieuLuc: false, lyDo: 'HET_HIEU_LUC' };
     }
     return { hieuLuc: true, lyDo: null };
@@ -111,7 +130,7 @@ export function taoBoTruyHoiHippoPpr(doThi, thucTheDist = null) {
   const dinhById = new Map();
   const soHieuToVbIdx = new Map();
   const vbIdxToDieuIdxs = new Map();
-  const maxTierByNode = new Uint8Array(N); // 3 = BAC_1, 2 = BAC_2, 1 = BAC_3, 0 = none
+  const maxTierByNode = new Uint8Array(N); // 3 = BAC_1_CONG_BO, 2 = BAC_2_TAT_DINH, 1 = BAC_3_BO_TRO
 
   for (let i = 0; i < N; i += 1) {
     const v = dinh[i];
@@ -119,28 +138,56 @@ export function taoBoTruyHoiHippoPpr(doThi, thucTheDist = null) {
     idToIdx.set(v.id, i);
     dinhById.set(v.id, v);
     const loai = v.loai_dinh || v.loai;
-    if (loai !== 'TRANG_WIKI') maxTierByNode[i] = 3;
-    else maxTierByNode[i] = 1;
+    if (loai === 'TRANG_WIKI') maxTierByNode[i] = 1;
+    else if (loai === 'VAN_BAN' || loai === 'THU_TUC' || loai === 'BIEN_PHAP_PVTM' || loai === 'FTA') maxTierByNode[i] = 3;
+    else maxTierByNode[i] = 2;
     const sh = v.so_hieu || v.nhan;
     if (loai === 'VAN_BAN' && sh) {
       soHieuToVbIdx.set(String(sh).toUpperCase().replace(/\s+/g, '').replace(/Đ/g, 'D'), i);
     }
   }
 
+  const parentVbIdx = new Int32Array(N).fill(-1);
+  const parentVbIdByIdx = new Array(N).fill(null);
+  const nodeIsWiki = new Uint8Array(N);
+  const nodeFastMode = new Uint8Array(N);
+  const nodeHieuLucYmd = new Int32Array(N);
+  const nodeBanHanhYmd = new Int32Array(N);
+  const nodeHetYmd = new Int32Array(N);
+  const nodeStatusCode = new Uint8Array(N); // 0: ok, 1: TAM_NGUNG, 2: CHUA_HL_NO_DATE, 3: HET_NO_DATE
+
   for (let i = 0; i < N; i += 1) {
     const v = dinh[i];
-    const loai = v?.loai_dinh || v?.loai;
-    if (loai === 'DIEU_KHOAN') {
-      const idCha = rutIdVanBanCha(v);
-      const vbIdx = idCha ? idToIdx.get(idCha) : undefined;
-      if (vbIdx !== undefined) {
-        let arr = vbIdxToDieuIdxs.get(vbIdx);
-        if (!arr) {
-          arr = [];
-          vbIdxToDieuIdxs.set(vbIdx, arr);
-        }
-        arr.push(i);
+    if (!v) continue;
+    const loai = v.loai_dinh || v.loai;
+    if (loai === 'TRANG_WIKI') nodeIsWiki[i] = 1;
+    const idCha = rutIdVanBanCha(v);
+    parentVbIdByIdx[i] = idCha;
+    const vbIdx = idCha ? idToIdx.get(idCha) : undefined;
+    if (vbIdx !== undefined) parentVbIdx[i] = vbIdx;
+    if (loai === 'DIEU_KHOAN' && vbIdx !== undefined) {
+      let arr = vbIdxToDieuIdxs.get(vbIdx);
+      if (!arr) {
+        arr = [];
+        vbIdxToDieuIdxs.set(vbIdx, arr);
       }
+      arr.push(i);
+    }
+
+    const hasTamNgungDates = Array.isArray(v.tam_ngung_tu) && v.tam_ngung_tu.length > 0;
+    const isRepealedClause = v.trang_thai_dieu === 'DA_BAI_BO';
+    const hlOk = !v.hieu_luc_tu || maHoaNgayYmd(v.hieu_luc_tu) > 0;
+    const bhOk = !v.ngay_ban_hanh || maHoaNgayYmd(v.ngay_ban_hanh) > 0;
+    const hetOk = !v.het_hieu_luc_tu || maHoaNgayYmd(v.het_hieu_luc_tu) > 0;
+    if (!hasTamNgungDates && !isRepealedClause && hlOk && bhOk && hetOk) {
+      nodeFastMode[i] = 1;
+      nodeHieuLucYmd[i] = v.hieu_luc_tu ? maHoaNgayYmd(v.hieu_luc_tu) : 0;
+      nodeBanHanhYmd[i] = v.ngay_ban_hanh ? maHoaNgayYmd(v.ngay_ban_hanh) : 0;
+      nodeHetYmd[i] = v.het_hieu_luc_tu ? maHoaNgayYmd(v.het_hieu_luc_tu) : 0;
+      const tt = v.tinh_trang || null;
+      if (tt === 'TAM_NGUNG_HIEU_LUC' || v.trang_thai_dieu === 'TAM_NGUNG') nodeStatusCode[i] = 1;
+      else if (tt === 'CHUA_CO_HIEU_LUC' && !v.hieu_luc_tu) nodeStatusCode[i] = 2;
+      else if (tt === 'HET_HIEU_LUC' && !v.het_hieu_luc_tu) nodeStatusCode[i] = 3;
     }
   }
 
@@ -167,8 +214,8 @@ export function taoBoTruyHoiHippoPpr(doThi, thucTheDist = null) {
     const loaiCanh = e.loai_canh || e.loai || 'HUONG_DAN';
     const wBase = (TRONG_SO_BAC_CHUNG_CU[bac] ?? 0.5) * (HE_SO_LOAI_CANH[loaiCanh] ?? 1.0);
     const tierRank = bac === 'BAC_1_CONG_BO' ? 3 : (bac === 'BAC_2_TAT_DINH' ? 2 : 1);
-    if (tierRank > maxTierByNode[u] && (dinh[u].loai_dinh || dinh[u].loai) !== 'TRANG_WIKI') maxTierByNode[u] = tierRank;
-    if (tierRank > maxTierByNode[v] && (dinh[v].loai_dinh || dinh[v].loai) !== 'TRANG_WIKI') maxTierByNode[v] = tierRank;
+    if (tierRank > maxTierByNode[u] && nodeIsWiki[u] === 0) maxTierByNode[u] = tierRank;
+    if (tierRank > maxTierByNode[v] && nodeIsWiki[v] === 0) maxTierByNode[v] = tierRank;
 
     const metaIdx = edgeMeta.length;
     edgeMeta.push({
@@ -182,6 +229,25 @@ export function taoBoTruyHoiHippoPpr(doThi, thucTheDist = null) {
 
     adjBuckets[u].push({ to: v, w: wBase, metaIdx });
     adjBuckets[v].push({ to: u, w: wBase * HE_SO_NGUOC, metaIdx });
+  }
+
+  const M = edgeMeta.length;
+  const edgeU = new Int32Array(M);
+  const edgeV = new Int32Array(M);
+  const edgeStartYmd = new Int32Array(M);
+  const edgeEndYmd = new Int32Array(M);
+  const edgeFastMode = new Uint8Array(M);
+  for (let m = 0; m < M; m += 1) {
+    const em = edgeMeta[m];
+    edgeU[m] = em.u;
+    edgeV[m] = em.v;
+    const sOk = !em.hieu_luc_tu || maHoaNgayYmd(em.hieu_luc_tu) > 0;
+    const eOk = !em.het_hieu_luc_tu || maHoaNgayYmd(em.het_hieu_luc_tu) > 0;
+    if (sOk && eOk) {
+      edgeFastMode[m] = 1;
+      edgeStartYmd[m] = em.hieu_luc_tu ? maHoaNgayYmd(em.hieu_luc_tu) : 0;
+      edgeEndYmd[m] = em.het_hieu_luc_tu ? maHoaNgayYmd(em.het_hieu_luc_tu) : 0;
+    }
   }
 
   let totalArcs = 0;
@@ -216,14 +282,29 @@ export function taoBoTruyHoiHippoPpr(doThi, thucTheDist = null) {
     idToIdx,
     soHieuToVbIdx,
     vbIdxToDieuIdxs,
+    parentVbIdx,
+    parentVbIdByIdx,
+    nodeIsWiki,
+    nodeFastMode,
+    nodeHieuLucYmd,
+    nodeBanHanhYmd,
+    nodeHetYmd,
+    nodeStatusCode,
     maxTierByNode,
     edgeMeta,
+    edgeU,
+    edgeV,
+    edgeStartYmd,
+    edgeEndYmd,
+    edgeFastMode,
     rowPtr,
     colIdx,
     arcWeight,
     arcMetaIdx,
     chiMucThucThe,
     phienBanDoThi: doThi?.phien_ban || null,
+    _maskCache: new Map(),
+    _fusedBuf: new Float64Array(N),
   };
 }
 
@@ -350,6 +431,215 @@ export function dongGoiBangChungGon(ketQuaDinh, { maxBytes = TRAN_BYTE_GOI_BANG_
   return { ...payload, kich_thuoc_byte: totalBytes };
 }
 
+function kiemNhanhMotDinh(bo, i, mocYmd) {
+  const hl = bo.nodeHieuLucYmd[i];
+  if (hl > 0 && mocYmd < hl) return 'CHUA_CO_HIEU_LUC';
+  if (hl === 0) {
+    const bh = bo.nodeBanHanhYmd[i];
+    if (bh > 0 && mocYmd < bh) return 'CHUA_CO_HIEU_LUC';
+  }
+  const het = bo.nodeHetYmd[i];
+  if (het > 0 && mocYmd >= het) return 'HET_HIEU_LUC';
+  const code = bo.nodeStatusCode[i];
+  if (code === 1) return 'TAM_NGUNG_HIEU_LUC';
+  if (code === 2) return 'CHUA_CO_HIEU_LUC';
+  if (code === 3) return 'HET_HIEU_LUC';
+  return null;
+}
+
+function layMatNaTaiMoc(bo, mocNgay, hasExplicitTaiNgay) {
+  const cacheKey = `${mocNgay}|${hasExplicitTaiNgay ? 1 : 0}`;
+  const cached = bo._maskCache.get(cacheKey);
+  if (cached) return cached;
+
+  const { N, dinh, dinhById, edgeMeta, edgeU, edgeV, edgeStartYmd, edgeEndYmd, edgeFastMode, rowPtr, colIdx, arcWeight, arcMetaIdx } = bo;
+  const mocYmd = maHoaNgayYmd(mocNgay);
+  const activeNodeMask = new Uint8Array(N);
+  const lyDoLoaiByIdx = new Map();
+
+  for (let i = 0; i < N; i += 1) {
+    if (mocYmd > 0 && hasExplicitTaiNgay && bo.nodeFastMode[i] === 1) {
+      const pIdx = bo.parentVbIdx[i];
+      if (pIdx < 0 || pIdx === i || bo.nodeFastMode[pIdx] === 1) {
+        let err = kiemNhanhMotDinh(bo, i, mocYmd);
+        if (!err && pIdx >= 0 && pIdx !== i) err = kiemNhanhMotDinh(bo, pIdx, mocYmd);
+        if (!err) activeNodeMask[i] = 1;
+        else lyDoLoaiByIdx.set(i, err);
+        continue;
+      }
+    }
+    const st = kiemDinhSongTaiMoc(dinh[i], mocNgay, dinhById, { taiNgayTuongMinh: hasExplicitTaiNgay });
+    if (st.hieuLuc) activeNodeMask[i] = 1;
+    else lyDoLoaiByIdx.set(i, st.lyDo);
+  }
+
+  const M = edgeMeta.length;
+  const activeEdgeMask = new Uint8Array(M);
+  for (let m = 0; m < M; m += 1) {
+    const u = edgeU[m];
+    const v = edgeV[m];
+    if (activeNodeMask[u] === 0 || activeNodeMask[v] === 0) continue;
+    if (mocYmd > 0 && edgeFastMode[m] === 1) {
+      const s = edgeStartYmd[m];
+      if (s > 0 && mocYmd < s) continue;
+      const e = edgeEndYmd[m];
+      if (e > 0 && mocYmd >= e) continue;
+      activeEdgeMask[m] = 1;
+    } else {
+      const em = edgeMeta[m];
+      if (em.hieu_luc_tu && mocNgay < em.hieu_luc_tu) continue;
+      if (em.het_hieu_luc_tu && mocNgay >= em.het_hieu_luc_tu) continue;
+      activeEdgeMask[m] = 1;
+    }
+  }
+
+  // Nén sẵn danh sách cung đang sống và chuẩn hóa trọng số ra 1 lần duy nhất cho `mocNgay`
+  let activeArcCount = 0;
+  for (let u = 0; u < N; u += 1) {
+    if (activeNodeMask[u] === 0) continue;
+    for (let k = rowPtr[u], end = rowPtr[u + 1]; k < end; k += 1) {
+      if (activeNodeMask[colIdx[k]] === 1 && activeEdgeMask[arcMetaIdx[k]] === 1) {
+        activeArcCount += 1;
+      }
+    }
+  }
+
+  const compRowPtr = new Int32Array(N + 1);
+  const compColIdx = new Int32Array(activeArcCount);
+  const compNormWeight = new Float64Array(activeArcCount);
+  const hasOutArc = new Uint8Array(N);
+
+  let cursor = 0;
+  for (let u = 0; u < N; u += 1) {
+    compRowPtr[u] = cursor;
+    if (activeNodeMask[u] === 0) continue;
+    let sum = 0;
+    for (let k = rowPtr[u], end = rowPtr[u + 1]; k < end; k += 1) {
+      const v = colIdx[k];
+      if (activeNodeMask[v] === 1 && activeEdgeMask[arcMetaIdx[k]] === 1) {
+        compColIdx[cursor] = v;
+        const w = arcWeight[k];
+        compNormWeight[cursor] = w;
+        sum += w;
+        cursor += 1;
+      }
+    }
+    if (sum > 0) {
+      hasOutArc[u] = 1;
+      const inv = 1 / sum;
+      for (let c = compRowPtr[u]; c < cursor; c += 1) {
+        compNormWeight[c] *= inv;
+      }
+    }
+  }
+  compRowPtr[N] = cursor;
+
+  const entry = {
+    activeNodeMask,
+    lyDoLoaiByIdx,
+    activeEdgeMask,
+    compRowPtr,
+    compColIdx,
+    compNormWeight,
+    hasOutArc,
+  };
+  if (bo._maskCache.size >= 8) {
+    const oldestKey = bo._maskCache.keys().next().value;
+    bo._maskCache.delete(oldestKey);
+  }
+  bo._maskCache.set(cacheKey, entry);
+  return entry;
+}
+
+function chayPprTrenCungNen(N, compRowPtr, compColIdx, compNormWeight, activeNodeMask, hasOutArc, seedWeightsMap, {
+  alpha = 0.85,
+  maxIter = 20,
+  tol = 1e-6,
+} = {}) {
+  const p = new Float64Array(N);
+  if (N === 0 || seedWeightsMap.size === 0) return { scores: p, iterations: 0 };
+
+  const p0 = new Float64Array(N);
+  let seedSum = 0;
+  for (const [idx, w] of seedWeightsMap.entries()) {
+    if (idx >= 0 && idx < N && w > 0 && activeNodeMask[idx] === 1) {
+      p0[idx] += w;
+      seedSum += w;
+    }
+  }
+  if (seedSum <= 0) return { scores: p, iterations: 0 };
+  const invSeed = 1 / seedSum;
+  for (const idx of seedWeightsMap.keys()) {
+    if (idx >= 0 && idx < N && p0[idx] > 0) {
+      p0[idx] *= invSeed;
+      p[idx] = p0[idx];
+    }
+  }
+
+  const next = new Float64Array(N);
+  let iter = 0;
+  for (iter = 1; iter <= maxIter; iter += 1) {
+    next.fill(0);
+    let danglingMass = 0;
+    for (let u = 0; u < N; u += 1) {
+      const pu = p[u];
+      if (pu === 0) continue;
+      if (hasOutArc[u] === 0) {
+        danglingMass += pu;
+        continue;
+      }
+      const au = alpha * pu;
+      for (let c = compRowPtr[u], end = compRowPtr[u + 1]; c < end; c += 1) {
+        next[compColIdx[c]] += au * compNormWeight[c];
+      }
+    }
+
+    const teleportScale = (1 - alpha) + alpha * danglingMass;
+    let diff = 0;
+    for (let i = 0; i < N; i += 1) {
+      if (activeNodeMask[i] === 0) continue;
+      const val = next[i] + teleportScale * p0[i];
+      const delta = val - p[i];
+      diff += delta >= 0 ? delta : -delta;
+      p[i] = val;
+    }
+    if (diff < tol) break;
+  }
+
+  return { scores: p, iterations: iter };
+}
+
+function chonTopChiSoDiem(scores, N, kMax) {
+  const topIdx = new Int32Array(kMax).fill(-1);
+  const topVal = new Float64Array(kMax);
+  let count = 0;
+  for (let i = 0; i < N; i += 1) {
+    const v = scores[i];
+    if (v <= 1e-5) continue;
+    if (count < kMax) {
+      let pos = count;
+      while (pos > 0 && v > topVal[pos - 1]) {
+        topVal[pos] = topVal[pos - 1];
+        topIdx[pos] = topIdx[pos - 1];
+        pos -= 1;
+      }
+      topVal[pos] = v;
+      topIdx[pos] = i;
+      count += 1;
+    } else if (v > topVal[kMax - 1]) {
+      let pos = kMax - 1;
+      while (pos > 0 && v > topVal[pos - 1]) {
+        topVal[pos] = topVal[pos - 1];
+        topIdx[pos] = topIdx[pos - 1];
+        pos -= 1;
+      }
+      topVal[pos] = v;
+      topIdx[pos] = i;
+    }
+  }
+  return { topIdx, count };
+}
+
 /**
  * Truy hồi Hải mã Hai Hướng (Dual-Path Cross-Check + Personalized PageRank) tại `taiNgay`.
  */
@@ -369,29 +659,15 @@ export function chayHippoPprHaiHuong(bo, {
   if (!tnCheck.hopLe) {
     throw new Error(tnCheck.loi);
   }
+  const hasExplicitTaiNgay = Boolean(tnCheck.giaTri);
   const mocNgay = tnCheck.giaTri || bo.phienBanDoThi || homNay();
-  const { N, dinh, dinhById, edgeMeta } = bo;
+  const { N, dinh, parentVbIdByIdx, nodeIsWiki, maxTierByNode } = bo;
 
-  // 1. Mặt nạ hiệu lực tại `mocNgay`
-  const activeNodeMask = new Uint8Array(N);
-  const lyDoLoaiByIdx = new Map();
-  for (let i = 0; i < N; i += 1) {
-    const st = kiemDinhSongTaiMoc(dinh[i], mocNgay, dinhById);
-    if (st.hieuLuc) activeNodeMask[i] = 1;
-    else lyDoLoaiByIdx.set(i, st.lyDo);
-  }
+  // 1. Mặt nạ hiệu lực & cung nén chuẩn hóa tại `mocNgay`
+  const maskBundle = layMatNaTaiMoc(bo, mocNgay, hasExplicitTaiNgay);
+  const { activeNodeMask, lyDoLoaiByIdx, compRowPtr, compColIdx, compNormWeight, hasOutArc } = maskBundle;
 
-  const M = edgeMeta.length;
-  const activeEdgeMask = new Uint8Array(M);
-  for (let m = 0; m < M; m += 1) {
-    const em = edgeMeta[m];
-    if (activeNodeMask[em.u] === 0 || activeNodeMask[em.v] === 0) continue;
-    if (em.hieu_luc_tu && mocNgay < em.hieu_luc_tu) continue;
-    if (em.het_hieu_luc_tu && mocNgay >= em.het_hieu_luc_tu) continue;
-    activeEdgeMask[m] = 1;
-  }
-
-  // 2. Thu thập Hạt giống Hướng A (Dưới lên: Thực thể 3 tầng + hạt giống điều khoản/văn bản từ câu hỏi)
+  // 2. Thu thập Hạt giống Hướng A (Dưới lên) & Hướng B (Trên xuống)
   const seedsA = new Map();
   const seedsB = new Map();
   const canhBaoBiChan = [];
@@ -426,7 +702,6 @@ export function chayHippoPprHaiHuong(bo, {
         : (ent.tang_khop === 'KHOP_KHONG_DAU_DA_UNG_VIEN'
           ? 0.9 / Math.max(1, Math.min(4, listEnt.length))
           : 0.45);
-      // Hạt giống trực tiếp nếu thực thể là đỉnh đồ thị (tt:*, pvtm:*)
       napSeed(seedsA, ent.id, baseW);
       if (ent.nhom === 'THU_TUC_CHUYEN_NGANH' || ent.nhom === 'BIEN_PHAP_PVTM') {
         napSeed(seedsB, ent.id, baseW);
@@ -450,30 +725,27 @@ export function chayHippoPprHaiHuong(bo, {
     else if (s && typeof s === 'object') napSeed(seedsB, s.id || s.so_hieu, Number(s.trong_so ?? s.weight ?? 1.0));
   }
 
-  // 3. Chạy PPR độc lập trên Hướng A và Hướng B
-  const pprA = chayPprMangPhang(bo, seedsA, activeNodeMask, activeEdgeMask, { alpha, maxIter });
-  const pprB = chayPprMangPhang(bo, seedsB, activeNodeMask, activeEdgeMask, { alpha, maxIter });
+  // 3. Chạy PPR độc lập trên Hướng A và Hướng B trên cung nén
+  const pprA = chayPprTrenCungNen(N, compRowPtr, compColIdx, compNormWeight, activeNodeMask, hasOutArc, seedsA, { alpha, maxIter });
+  const pprB = chayPprTrenCungNen(N, compRowPtr, compColIdx, compNormWeight, activeNodeMask, hasOutArc, seedsB, { alpha, maxIter });
 
   const hasA = seedsA.size > 0;
   const hasB = seedsB.size > 0;
 
-  // Tìm đỉnh văn bản hội tụ giữa Hướng A và Hướng B
+  // Tìm đỉnh văn bản hội tụ giữa Hướng A và Hướng B (top-15 không cấp phát mảng lớn)
   const topVbA = new Set();
   const topVbB = new Set();
   if (hasA && hasB) {
-    const collectTopVb = (arr, outSet) => {
-      const pairs = [];
-      for (let i = 0; i < N; i += 1) {
-        if (arr[i] > 1e-5) pairs.push([i, arr[i]]);
-      }
-      pairs.sort((x, y) => y[1] - x[1]);
-      for (const [idx] of pairs.slice(0, 15)) {
-        const idVb = rutIdVanBanCha(dinh[idx]);
-        if (idVb) outSet.add(idVb);
-      }
-    };
-    collectTopVb(pprA.scores, topVbA);
-    collectTopVb(pprB.scores, topVbB);
+    const tA = chonTopChiSoDiem(pprA.scores, N, 15);
+    for (let j = 0; j < tA.count; j += 1) {
+      const idVb = parentVbIdByIdx[tA.topIdx[j]];
+      if (idVb) topVbA.add(idVb);
+    }
+    const tB = chonTopChiSoDiem(pprB.scores, N, 15);
+    for (let j = 0; j < tB.count; j += 1) {
+      const idVb = parentVbIdByIdx[tB.topIdx[j]];
+      if (idVb) topVbB.add(idVb);
+    }
   }
 
   const tapVbHoiTu = new Set([...topVbA].filter((x) => topVbB.has(x)));
@@ -481,30 +753,96 @@ export function chayHippoPprHaiHuong(bo, {
     ? (tapVbHoiTu.size >= 1 ? 'CAO' : 'PHAN_KY')
     : ((hasA || hasB) ? 'MOT_HUONG' : 'KHONG_CO_HAT_GIONG');
 
-  // 4. Hợp nhất điểm & Áp trần chứng cứ (BAC_3_BO_TRO không bao giờ đè BAC_1/BAC_2)
-  const candidates = [];
-  let maxStatutoryRaw = 0;
+  // 4. Hợp nhất điểm & Chọn top-K theo chuẩn ADR-0002:
+  //    Đỉnh luật (`BAC_1_CONG_BO` / `BAC_2_TAT_DINH`) luôn xếp trên `TRANG_WIKI` (`BAC_3_BO_TRO`),
+  //    và điểm `TRANG_WIKI` bị ghìm thấp hơn mọi đỉnh luật trong top K.
+  const kOut = Math.max(1, limit);
+  const topStatIdx = new Int32Array(kOut).fill(-1);
+  const topStatVal = new Float64Array(kOut);
+  let statCount = 0;
+
+  const topWikiIdx = new Int32Array(kOut).fill(-1);
+  const topWikiVal = new Float64Array(kOut);
+  let wikiCount = 0;
+
+  const betterCandidate = (idxA, valA, idxB, valB) => {
+    if (valA !== valB) return valA > valB;
+    const tA = maxTierByNode[idxA];
+    const tB = maxTierByNode[idxB];
+    if (tA !== tB) return tA > tB;
+    return soSanhId(dinh[idxA].id, dinh[idxB].id) < 0;
+  };
+
+  const insertTop = (arrIdx, arrVal, curCount, idx, val) => {
+    if (curCount < kOut) {
+      let pos = curCount;
+      while (pos > 0 && betterCandidate(idx, val, arrIdx[pos - 1], arrVal[pos - 1])) {
+        arrVal[pos] = arrVal[pos - 1];
+        arrIdx[pos] = arrIdx[pos - 1];
+        pos -= 1;
+      }
+      arrVal[pos] = val;
+      arrIdx[pos] = idx;
+      return curCount + 1;
+    }
+    if (!betterCandidate(idx, val, arrIdx[kOut - 1], arrVal[kOut - 1])) return curCount;
+    let pos = kOut - 1;
+    while (pos > 0 && betterCandidate(idx, val, arrIdx[pos - 1], arrVal[pos - 1])) {
+      arrVal[pos] = arrVal[pos - 1];
+      arrIdx[pos] = arrIdx[pos - 1];
+      pos -= 1;
+    }
+    arrVal[pos] = val;
+    arrIdx[pos] = idx;
+    return curCount;
+  };
+
+  const scoresA = pprA.scores;
+  const scoresB = pprB.scores;
+  const hasTapHoiTu = tapVbHoiTu.size > 0;
+
   for (let i = 0; i < N; i += 1) {
     if (activeNodeMask[i] === 0) continue;
-    const sa = pprA.scores[i];
-    const sb = pprB.scores[i];
+    const sa = scoresA[i];
+    const sb = scoresB[i];
     if (sa <= 1e-7 && sb <= 1e-7) continue;
 
-    const node = dinh[i];
-    const loaiDinh = node.loai_dinh || node.loai;
-    const idVb = rutIdVanBanCha(node);
-    const hoiTu = Boolean(hasA && hasB && ((sa > 1e-4 && sb > 1e-4) || (idVb && tapVbHoiTu.has(idVb))));
+    let hoiTu = false;
+    if (hasA && hasB) {
+      if (sa > 1e-4 && sb > 1e-4) hoiTu = true;
+      else if (hasTapHoiTu) {
+        const idVb = parentVbIdByIdx[i];
+        if (idVb && tapVbHoiTu.has(idVb)) hoiTu = true;
+      }
+    }
 
-    let fused = hasA && hasB
+    const fused = hasA && hasB
       ? (0.58 * sa + 0.42 * sb) * (hoiTu ? 1.28 : 1.0)
       : (hasA ? sa : sb);
 
-    const tierCode = bo.maxTierByNode[i];
-    if (loaiDinh !== 'TRANG_WIKI' && tierCode >= 2 && fused > maxStatutoryRaw) {
-      maxStatutoryRaw = fused;
+    if (nodeIsWiki[i] === 0 && maxTierByNode[i] >= 2) {
+      statCount = insertTop(topStatIdx, topStatVal, statCount, i, fused);
+    } else {
+      wikiCount = insertTop(topWikiIdx, topWikiVal, wikiCount, i, fused);
     }
+  }
 
-    candidates.push({
+  const maxStatutoryRaw = statCount > 0 ? topStatVal[0] : 0;
+  const minTopStatutoryRaw = statCount > 0 ? topStatVal[statCount - 1] : 0;
+  const wikiCap = statCount > 0
+    ? Math.min(maxStatutoryRaw * 0.49, minTopStatutoryRaw * 0.95)
+    : Infinity;
+
+  const taoMucKetQua = (i, fused, cap) => {
+    const node = dinh[i];
+    const loaiDinh = node.loai_dinh || node.loai;
+    const sa = scoresA[i];
+    const sb = scoresB[i];
+    const idVb = parentVbIdByIdx[i];
+    const hoiTu = Boolean(hasA && hasB && ((sa > 1e-4 && sb > 1e-4) || (idVb && tapVbHoiTu.has(idVb))));
+    const tierCode = maxTierByNode[i];
+    const diem = tierCode <= 1 ? Math.min(fused, cap) : fused;
+    return {
       idx: i,
       id: node.id,
       loai_dinh: loaiDinh,
@@ -513,20 +851,21 @@ export function chayHippoPprHaiHuong(bo, {
       diem_a: sa,
       diem_b: sb,
       diem_tho: fused,
+      diem,
       hoi_tu_hai_huong: hoiTu,
       tierCode,
       bac_chung_cu_cao_nhat: tierCode === 3 ? 'BAC_1_CONG_BO' : (tierCode === 2 ? 'BAC_2_TAT_DINH' : 'BAC_3_BO_TRO'),
-    });
+    };
+  };
+
+  const topDinh = [];
+  for (let j = 0; j < statCount && topDinh.length < kOut; j += 1) {
+    topDinh.push(taoMucKetQua(topStatIdx[j], topStatVal[j], wikiCap));
+  }
+  for (let j = 0; j < wikiCount && topDinh.length < kOut; j += 1) {
+    topDinh.push(taoMucKetQua(topWikiIdx[j], topWikiVal[j], wikiCap));
   }
 
-  // Trần cứng: mọi đỉnh chỉ có chứng cứ BAC_3_BO_TRO (TRANG_WIKI) bị ghìm dưới đỉnh luật mạnh nhất
-  const wikiCap = maxStatutoryRaw > 0 ? maxStatutoryRaw * 0.49 : Infinity;
-  for (const c of candidates) {
-    c.diem = c.tierCode <= 1 ? Math.min(c.diem_tho, wikiCap) : c.diem_tho;
-  }
-
-  candidates.sort((a, b) => (b.diem - a.diem) || (b.tierCode - a.tierCode) || a.id.localeCompare(b.id));
-  const topDinh = candidates.slice(0, Math.max(1, limit));
   const goiBangChung = dongGoiBangChungGon(topDinh, { maxBytes, dieuNoiDungMap });
 
   return {

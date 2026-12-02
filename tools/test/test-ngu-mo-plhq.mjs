@@ -123,6 +123,43 @@ const resCrossFam = kiemTraDeXuatDream(so, ROOT, crossFamilyApproved, { dieuKhoa
 check('7. Cổng 2 duyệt đề xuất đã qua phản biện chéo khác họ mô hình + khớp 100% byte',
   resCrossFam.hopLe === true, JSON.stringify(resCrossFam.loi));
 
+// 5b. Chặn đánh tráo so_hieu (CON_HIEU_LUC) nhưng id_dieu trỏ sang văn bản khác & chặn biến thể cùng họ mô hình (gemini-2.5-pro vs gemini-2.5-flash)
+const spoofedDocVb = dk.nguyen_van_nguon_a.find((v) => v.slug !== validProposal.bang_chung[0].id_dieu.split(':')[1] && v.dieu_khoan?.length > 0);
+if (spoofedDocVb) {
+  const otherClause = spoofedDocVb.dieu_khoan[0];
+  const otherText = String(otherClause.noi_dung || '');
+  const sub = otherText.slice(0, Math.min(40, otherText.length));
+  const spoofProposal = {
+    ...validProposal,
+    bang_chung: [
+      {
+        so_hieu: validProposal.bang_chung[0].so_hieu, // văn bản A đang sống
+        id_dieu: otherClause.id, // nhưng id_dieu của văn bản B!
+        vi_tri: [0, sub.length],
+        trich_nguyen_van: sub,
+        van_tay: tinhVanTay(sub),
+      },
+    ],
+  };
+  const resSpoof = kiemTraDeXuatDream(so, ROOT, spoofProposal, { dieuKhoanDist: dk });
+  check('7b. Cổng 1 chặn đứng đánh tráo so_hieu sống gắn với id_dieu của văn bản khác',
+    resSpoof.hopLe === false && resSpoof.loi.some((m) => m.includes('không thuộc văn bản')));
+}
+
+const variantSameFamily = {
+  ...validProposal,
+  trang_thai: 'DA_SOAT_CHEO',
+  prov: {
+    ...validProposal.prov,
+    dong_mo_hinh_viet: 'gemini-2.5-pro',
+    dong_mo_hinh_soat_cheo: 'gemini-2.5-flash',
+    ket_qua_soat_cheo: 'DAT',
+  },
+};
+const resVarSame = kiemTraDeXuatDream(so, ROOT, variantSameFamily, { dieuKhoanDist: dk });
+check('7c. Cổng 2 nhận diện và chặn biến thể cùng họ mô hình (gemini-2.5-pro vs gemini-2.5-flash)',
+  resVarSame.hopLe === false && resVarSame.loi.some((m) => m.includes('trùng họ')));
+
 // 6. Ghi & kiểm khu cách ly trên thư mục tạm (không làm bẩn kho thật)
 const tmpRoot = mkdtempSync(join(tmpdir(), 'dream-plhq-'));
 try {
