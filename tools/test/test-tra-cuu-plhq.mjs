@@ -1047,5 +1047,529 @@ function docMau(overrides) {
   );
 }
 
+// --- Test 13: Cơ chế tổng quát rerank đa khía cạnh (tách họ omnibus, lọc bo-may/CONG_VAN, gom điều khoản phân tách, FTA/BTC, cặp sửa đổi thuế) ---
+{
+  const taoFiller = (count, prefix) => {
+    const vanBan = [];
+    const wikiSources = [];
+    for (let i = 1; i <= count; i += 1) {
+      const sh = `${800 + i}/2025/QĐ-CHQ`;
+      const slug = `${prefix}-filler-${i}`;
+      vanBan.push(docMau({
+        so_hieu: sh,
+        slug,
+        loai: 'QUYET_DINH',
+        co_quan: 'CHQ',
+        nhanh: ['hai-quan/phan-loai-hs'],
+        ten: `Quyết định hướng dẫn nghiệp vụ phân loại phụ lục số ${i}`,
+      }));
+      wikiSources.push({
+        so_hieu: sh,
+        slug,
+        tieu_de: `${sh} nghiệp vụ phụ lục ${i}`,
+        confidence: 'high',
+        van_ban_lien_quan: [{ so_hieu: sh, tinh_trang: 'CON_HIEU_LUC' }],
+        body: `## Quy định phụ lục ${i}\n\nNội dung quản trị kho lưu trữ biểu mẫu nội bộ hải quan mã hiệu phụ trợ ${i}.`,
+      });
+    }
+    return { vanBan, wikiSources };
+  };
+
+  // (13a) Omnibus sua_doi không ghép nhầm 2 văn bản gốc khác mảng thành cùng họ -> giữ đủ cặp gốc + sửa đổi
+  {
+    const fillers = taoFiller(28, 'omni');
+    const root = soGia({
+      vanBan: [
+        ...fillers.vanBan,
+        docMau({
+          so_hieu: '901/2026/TT-BNNMT',
+          slug: '901-2026-tt-bnnmt',
+          loai: 'THONG_TU',
+          co_quan: 'BNNMT',
+          nhanh: ['kiem-tra-chuyen-nganh/kiem-dich'],
+          ten: 'Thông tư sửa đổi nhiều thông tư kiểm dịch động vật và kiểm dịch thực vật nhập khẩu',
+          quan_he: {
+            sua_doi: [
+              { so_hieu: '902/2026/TT-BNNMT', muc_do: 'SUA_DOI' },
+              { so_hieu: '903/2026/TT-BNNMT', muc_do: 'SUA_DOI' },
+            ],
+          },
+        }),
+        docMau({
+          so_hieu: '902/2026/TT-BNNMT',
+          slug: '902-2026-tt-bnnmt',
+          loai: 'THONG_TU',
+          co_quan: 'BNNPTNT',
+          nhanh: ['kiem-tra-chuyen-nganh/kiem-dich'],
+          ten: 'Thông tư quy định kiểm dịch động vật sản phẩm động vật trên cạn nhập khẩu',
+        }),
+        docMau({
+          so_hieu: '903/2026/TT-BNNMT',
+          slug: '903-2026-tt-bnnmt',
+          loai: 'THONG_TU',
+          co_quan: 'BNNPTNT',
+          nhanh: ['kiem-tra-chuyen-nganh/kiem-dich'],
+          ten: 'Thông tư quy định thủ tục kiểm dịch thực vật giấy chứng nhận kiểm dịch thực vật nhập khẩu',
+        }),
+        docMau({
+          so_hieu: '904/2026/TT-BNNMT',
+          slug: '904-2026-tt-bnnmt',
+          loai: 'THONG_TU',
+          co_quan: 'BNNPTNT',
+          nhanh: ['kiem-tra-chuyen-nganh/kiem-dich'],
+          ten: 'Thông tư sửa đổi quy định hồ sơ miễn giấy chứng nhận kiểm dịch thực vật',
+          quan_he: {
+            sua_doi: [{ so_hieu: '903/2026/TT-BNNMT', muc_do: 'SUA_DOI' }],
+          },
+        }),
+      ],
+      wikiSources: [
+        ...fillers.wikiSources,
+        {
+          so_hieu: '901/2026/TT-BNNMT',
+          slug: '901-2026-tt-bnnmt',
+          tieu_de: '901/2026/TT-BNNMT sửa đổi quy định kiểm dịch động thực vật',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '901/2026/TT-BNNMT', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Quy định chung kiểm dịch thực vật động vật\n\nThủ tục đăng ký giấy chứng nhận kiểm dịch thực vật và kiểm dịch động vật đối với lô hàng nhập khẩu.',
+        },
+        {
+          so_hieu: '902/2026/TT-BNNMT',
+          slug: '902-2026-tt-bnnmt',
+          tieu_de: '902/2026/TT-BNNMT kiểm dịch động vật',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '902/2026/TT-BNNMT', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Kiểm dịch động vật nhập khẩu\n\nHồ sơ đăng ký kiểm dịch động vật và giấy chứng nhận kiểm dịch tại cửa khẩu nhập.',
+        },
+        {
+          so_hieu: '903/2026/TT-BNNMT',
+          slug: '903-2026-tt-bnnmt',
+          tieu_de: '903/2026/TT-BNNMT kiểm dịch thực vật nhập khẩu',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '903/2026/TT-BNNMT', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Giấy chứng nhận kiểm dịch thực vật\n\nLô hàng thực vật nhập khẩu phải có giấy chứng nhận kiểm dịch thực vật và thực hiện thủ tục kiểm dịch thực vật trước thông quan.',
+        },
+        {
+          so_hieu: '904/2026/TT-BNNMT',
+          slug: '904-2026-tt-bnnmt',
+          tieu_de: '904/2026/TT-BNNMT sửa đổi kiểm dịch thực vật',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '904/2026/TT-BNNMT', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Sửa đổi hồ sơ kiểm dịch thực vật\n\nSửa đổi quy định nộp bản sao giấy chứng nhận kiểm dịch thực vật trong thủ tục kiểm dịch thực vật nhập khẩu.',
+        },
+      ],
+    });
+    try {
+      const st = await taoKhoTraCuu({ root });
+      const res = hoiPhapLuat(st, 'Thủ tục kiểm dịch thực vật và giấy chứng nhận kiểm dịch thực vật nhập khẩu?', { limit: 5 });
+      const top5 = res.van_ban_lien_quan.slice(0, 5).map((x) => x.so_hieu);
+      t(
+        '(13a) Omnibus sua_doi không ghép nhầm 2 văn bản khác nhánh thành cùng họ: cả gốc 903 và sửa đổi 904 giữ Top 5',
+        top5.includes('903/2026/TT-BNNMT') && top5.includes('904/2026/TT-BNNMT'),
+        JSON.stringify(top5),
+      );
+    } finally {
+      rmSync(root, { recursive: true, force: true });
+    }
+  }
+
+  // (13b) Loại bỏ nhiễu bo-may thuần & CONG_VAN khi câu hỏi không hỏi cơ cấu tổ chức / công văn
+  {
+    const fillers = taoFiller(28, 'bomay');
+    const root = soGia({
+      vanBan: [
+        ...fillers.vanBan,
+        docMau({
+          so_hieu: '941/2026/NĐ-CP',
+          slug: '941-2026-nd-cp',
+          loai: 'NGHI_DINH',
+          co_quan: 'Chính phủ',
+          nhanh: ['thue/mien-giam-hoan'],
+          ten: 'Nghị định quy định miễn thuế nhập khẩu nguyên liệu sản xuất xuất khẩu hàng mẫu',
+        }),
+        docMau({
+          so_hieu: '942/2026/NĐ-CP',
+          slug: '942-2026-nd-cp',
+          loai: 'NGHI_DINH',
+          co_quan: 'Chính phủ',
+          nhanh: ['hai-quan/to-khai', 'thue/mien-giam-hoan'],
+          ten: 'Nghị định hướng dẫn thủ tục hải quan đối với hàng mẫu miễn thuế nhập khẩu',
+          quan_he: { sua_doi: [{ so_hieu: '941/2026/NĐ-CP', muc_do: 'SUA_DOI' }] },
+        }),
+        docMau({
+          so_hieu: '943/2026/NĐ-CP',
+          slug: '943-2026-nd-cp',
+          loai: 'NGHI_DINH',
+          co_quan: 'Chính phủ',
+          nhanh: ['bo-may'],
+          ten: 'Nghị định quy định chức năng nhiệm vụ quyền hạn cơ quan thuế',
+        }),
+        docMau({
+          so_hieu: '944/2026/CHQ-GSQL',
+          slug: '944-2026-chq-gsql',
+          loai: 'CONG_VAN',
+          co_quan: 'CHQ',
+          nhanh: ['hai-quan/to-khai'],
+          ten: 'Công văn trả lời vướng mắc hàng mẫu miễn thuế nhập khẩu nguyên liệu sản xuất',
+        }),
+      ],
+      wikiSources: [
+        ...fillers.wikiSources,
+        {
+          so_hieu: '941/2026/NĐ-CP',
+          slug: '941-2026-nd-cp',
+          tieu_de: '941/2026/NĐ-CP miễn thuế nhập khẩu',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '941/2026/NĐ-CP', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Miễn thuế nguyên liệu sản xuất xuất khẩu hàng mẫu\n\nNguyên liệu vật tư nhập khẩu để sản xuất hàng hóa xuất khẩu và hàng mẫu không trị giá thương mại được miễn thuế nhập khẩu.',
+        },
+        {
+          so_hieu: '942/2026/NĐ-CP',
+          slug: '942-2026-nd-cp',
+          tieu_de: '942/2026/NĐ-CP thủ tục miễn thuế hàng mẫu',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '942/2026/NĐ-CP', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Hồ sơ miễn thuế nhập khẩu\n\nHồ sơ thanh khoản miễn thuế nhập khẩu nguyên liệu sản xuất xuất khẩu và thủ tục khai hàng mẫu.',
+        },
+        {
+          so_hieu: '943/2026/NĐ-CP',
+          slug: '943-2026-nd-cp',
+          tieu_de: '943/2026/NĐ-CP bộ máy tổ chức',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '943/2026/NĐ-CP', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Nhiệm vụ thẩm tra miễn thuế nhập khẩu\n\nĐơn vị trực thuộc tiếp nhận hồ sơ miễn thuế nhập khẩu nguyên liệu sản xuất xuất khẩu hàng mẫu theo phân cấp bộ máy.',
+        },
+        {
+          so_hieu: '944/2026/CHQ-GSQL',
+          slug: '944-2026-chq-gsql',
+          tieu_de: '944/2026/CHQ-GSQL công văn vướng mắc miễn thuế',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '944/2026/CHQ-GSQL', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Giải đáp vướng mắc\n\nHướng dẫn xử lý hàng mẫu miễn thuế nhập khẩu nguyên liệu sản xuất xuất khẩu tại chi cục hải quan.',
+        },
+      ],
+    });
+    try {
+      const st = await taoKhoTraCuu({ root });
+      const res = hoiPhapLuat(st, 'Điều kiện miễn thuế nhập khẩu nguyên liệu sản xuất xuất khẩu và hàng mẫu?', { limit: 5 });
+      const top5 = res.van_ban_lien_quan.slice(0, 5).map((x) => x.so_hieu);
+      const i941 = top5.indexOf('941/2026/NĐ-CP');
+      const i942 = top5.indexOf('942/2026/NĐ-CP');
+      const i943 = top5.indexOf('943/2026/NĐ-CP');
+      t(
+        '(13b) Loại bo-may thuần khỏi diversity bonus & hãm CONG_VAN: Nghị định nghiệp vụ xếp trên VB bo-may',
+        i941 !== -1 && i942 !== -1 && (i943 === -1 || (i941 < i943 && i942 < i943)),
+        JSON.stringify(top5),
+      );
+    } finally {
+      rmSync(root, { recursive: true, force: true });
+    }
+  }
+
+  // (13c) Gom BM25 nhiều điều/mục tách rời (docClauseAgg) & nhận diện Nghị định có từ xen trước "nào"
+  {
+    const fillers = taoFiller(28, 'agg');
+    const root = soGia({
+      vanBan: [
+        ...fillers.vanBan,
+        docMau({
+          so_hieu: '951/2026/NĐ-CP',
+          slug: '951-2026-nd-cp',
+          loai: 'NGHI_DINH',
+          co_quan: 'Chính phủ',
+          nhanh: ['kiem-tra-chuyen-nganh/khung-chat-luong'],
+          ten: 'Nghị định quy định ghi nhãn hàng hóa lưu thông và nhập khẩu',
+        }),
+        docMau({
+          so_hieu: '952/2026/TT-BYT',
+          slug: '952-2026-tt-byt',
+          loai: 'THONG_TU',
+          co_quan: 'BYT',
+          nhanh: ['kiem-tra-chuyen-nganh/an-toan-thuc-pham'],
+          ten: 'Thông tư ATTP hướng dẫn kiểm tra thiết bị thực phẩm nhập khẩu và ghi nhãn tiếng Việt',
+        }),
+        docMau({
+          so_hieu: '953/2026/CHQ-GSQL',
+          slug: '953-2026-chq-gsql',
+          loai: 'CONG_VAN',
+          co_quan: 'CHQ',
+          nhanh: ['kiem-tra-chuyen-nganh/an-toan-thuc-pham'],
+          ten: 'Công văn giải đáp nhãn phụ tiếng Việt đối với thiết bị thực phẩm',
+        }),
+        docMau({
+          so_hieu: '954/2026/TT-BYT',
+          slug: '954-2026-tt-byt',
+          loai: 'THONG_TU',
+          co_quan: 'BYT',
+          nhanh: ['kiem-tra-chuyen-nganh/an-toan-thuc-pham'],
+          ten: 'Thông tư hướng dẫn danh mục thiết bị thực phẩm phải kiểm tra an toàn thực phẩm',
+        }),
+      ],
+      wikiSources: [
+        ...fillers.wikiSources,
+        {
+          so_hieu: '951/2026/NĐ-CP',
+          slug: '951-2026-nd-cp',
+          tieu_de: '951/2026/NĐ-CP ghi nhãn hàng hóa',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '951/2026/NĐ-CP', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Điều 1 Ngôn ngữ thể hiện nhãn\n\nHàng hóa nhập khẩu lưu thông tại Việt Nam phải thể hiện nội dung bắt buộc trên nhãn bằng tiếng Việt đối với thiết bị thực phẩm.\n\n## Điều 2 Nhãn phụ hàng hóa\n\nTrường hợp nhãn gốc chưa đủ nội dung thì tổ chức nhập khẩu phải gắn nhãn phụ trước khi đưa hàng hóa ra lưu thông trên thị trường.',
+        },
+        {
+          so_hieu: '952/2026/TT-BYT',
+          slug: '952-2026-tt-byt',
+          tieu_de: '952/2026/TT-BYT ATTP thiết bị thực phẩm nhập khẩu ghi nhãn tiếng Việt',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '952/2026/TT-BYT', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Quy định ATTP thiết bị thực phẩm nhập khẩu\n\nTổ chức nhập khẩu thiết bị thực phẩm thực hiện hồ sơ ATTP, ghi nhãn phụ bằng tiếng Việt theo quy định an toàn thực phẩm tại cửa khẩu.',
+        },
+        {
+          so_hieu: '953/2026/CHQ-GSQL',
+          slug: '953-2026-chq-gsql',
+          tieu_de: '953/2026/CHQ-GSQL công văn nhãn phụ thiết bị thực phẩm',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '953/2026/CHQ-GSQL', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Vướng mắc kiểm tra nhãn\n\nKhi làm thủ tục nhập khẩu thiết bị thực phẩm có bắt buộc dán nhãn phụ bằng tiếng Việt trước khi thông quan.',
+        },
+        {
+          so_hieu: '954/2026/TT-BYT',
+          slug: '954-2026-tt-byt',
+          tieu_de: '954/2026/TT-BYT danh mục thiết bị thực phẩm',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '954/2026/TT-BYT', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Danh mục hàng hóa ATTP\n\nChi tiết nhóm thiết bị thực phẩm nhập khẩu thuộc diện kiểm tra chuyên ngành an toàn thực phẩm.',
+        },
+      ],
+    });
+    try {
+      const st = await taoKhoTraCuu({ root });
+      const res = hoiPhapLuat(st, 'Nghị định ATTP nào quy định việc ghi nhãn phụ bằng tiếng Việt đối với thiết bị thực phẩm nhập khẩu?', { limit: 5 });
+      const top5 = res.van_ban_lien_quan.slice(0, 5).map((x) => x.so_hieu);
+      t(
+        '(13c) Gom clause tách nhiều điều (docClauseAgg) & nhận diện Nghị định <từ đệm> nào: kéo Nghị định 951 vào Top 5 trên CONG_VAN',
+        top5.includes('951/2026/NĐ-CP')
+          && (top5.indexOf('953/2026/CHQ-GSQL') === -1 || top5.indexOf('951/2026/NĐ-CP') < top5.indexOf('953/2026/CHQ-GSQL')),
+        JSON.stringify(top5),
+      );
+    } finally {
+      rmSync(root, { recursive: true, force: true });
+    }
+  }
+
+  // (13d) Nhận diện RCEP qua "toan dien khu vuc", chặn thông tư lệch FTA (isOffFta), kéo thông tư kiểm tra C/O của BTC
+  {
+    const fillers = taoFiller(28, 'fta');
+    const root = soGia({
+      vanBan: [
+        ...fillers.vanBan,
+        docMau({
+          so_hieu: '961/2026/TT-BCT',
+          slug: '961-2026-tt-bct',
+          loai: 'THONG_TU',
+          co_quan: 'BCT',
+          nhanh: ['xuat-xu-fta/quy-tac-co'],
+          ten: 'Thông tư quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Đối tác Kinh tế Toàn diện Khu vực',
+        }),
+        docMau({
+          so_hieu: '962/2026/TT-BCT',
+          slug: '962-2026-tt-bct',
+          loai: 'THONG_TU',
+          co_quan: 'BCT',
+          nhanh: ['xuat-xu-fta/quy-tac-co'],
+          ten: 'Thông tư quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Thương mại tự do giữa Việt Nam và Liên minh châu Âu (EVFTA)',
+        }),
+        docMau({
+          so_hieu: '963/2026/TT-BTC',
+          slug: '963-2026-tt-btc',
+          loai: 'THONG_TU',
+          co_quan: 'BTC',
+          nhanh: ['xuat-xu-fta/xac-nhan-xuat-xu'],
+          ten: 'Thông tư của Bộ Tài chính quy định về xác định xuất xứ hàng hóa xuất khẩu nhập khẩu khi kiểm tra C/O',
+        }),
+        docMau({
+          so_hieu: '964/2026/TT-BCT',
+          slug: '964-2026-tt-bct',
+          loai: 'THONG_TU',
+          co_quan: 'BCT',
+          nhanh: ['xuat-xu-fta/xac-nhan-xuat-xu'],
+          ten: 'Thông tư hướng dẫn cấp chứng nhận xuất xứ theo Hiệp định Toàn diện Khu vực',
+        }),
+      ],
+      wikiSources: [
+        ...fillers.wikiSources,
+        {
+          so_hieu: '961/2026/TT-BCT',
+          slug: '961-2026-tt-bct',
+          tieu_de: '961/2026/TT-BCT xuất xứ Hiệp định Toàn diện Khu vực',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '961/2026/TT-BCT', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Quy tắc xuất xứ RCEP\n\nHàng hóa áp dụng chứng từ chứng nhận xuất xứ C/O hưởng thuế nhập khẩu ưu đãi đặc biệt trong Hiệp định Đối tác Kinh tế Toàn diện Khu vực.',
+        },
+        {
+          so_hieu: '962/2026/TT-BCT',
+          slug: '962-2026-tt-bct',
+          tieu_de: '962/2026/TT-BCT xuất xứ EVFTA',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '962/2026/TT-BCT', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Tự chứng nhận xuất xứ EVFTA\n\nKiểm tra chứng từ chứng nhận xuất xứ C/O để hưởng thuế nhập khẩu ưu đãi đặc biệt với liên minh châu Âu.',
+        },
+        {
+          so_hieu: '963/2026/TT-BTC',
+          slug: '963-2026-tt-btc',
+          tieu_de: '963/2026/TT-BTC kiểm tra xuất xứ hải quan',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '963/2026/TT-BTC', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Kiểm tra C/O tại cơ quan hải quan\n\nCơ quan hải quan kiểm tra tính hợp lệ chứng từ chứng nhận xuất xứ C/O nộp khi làm thủ tục hưởng thuế ưu đãi đặc biệt.',
+        },
+        {
+          so_hieu: '964/2026/TT-BCT',
+          slug: '964-2026-tt-bct',
+          tieu_de: '964/2026/TT-BCT cấp C/O',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '964/2026/TT-BCT', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Quy trình cấp chứng từ xuất xứ\n\nTổ chức cấp C/O kiểm tra hồ sơ thương nhân theo quy định Hiệp định Toàn diện Khu vực.',
+        },
+      ],
+    });
+    try {
+      const st = await taoKhoTraCuu({ root });
+      const res = hoiPhapLuat(st, 'Kiểm tra chứng từ chứng nhận xuất xứ C/O theo Hiệp định RCEP để hưởng thuế nhập khẩu ưu đãi đặc biệt?', { limit: 5 });
+      const top5 = res.van_ban_lien_quan.slice(0, 5).map((x) => x.so_hieu);
+      const iRcep = top5.indexOf('961/2026/TT-BCT');
+      const iEvfta = top5.indexOf('962/2026/TT-BCT');
+      t(
+        '(13d) FTA RCEP khớp "toan dien khu vuc" + đa cơ quan kéo TT-BTC kiểm tra C/O và đẩy lệch FTA xuống dưới',
+        iRcep !== -1 && top5.includes('963/2026/TT-BTC') && (iEvfta === -1 || iRcep < iEvfta),
+        JSON.stringify(top5),
+      );
+    } finally {
+      rmSync(root, { recursive: true, force: true });
+    }
+  }
+
+  // (13e) Miễn thuế nhập khẩu không bị Quyết định cùng phân nhánh chặn coveredTaxExemptionDecree & giữ cặp Nghị định sửa đổi thuế
+  {
+    const fillers = taoFiller(28, 'tax');
+    const root = soGia({
+      vanBan: [
+        ...fillers.vanBan,
+        docMau({
+          so_hieu: '971/2026/TT-BTC',
+          slug: '971-2026-tt-btc',
+          loai: 'THONG_TU',
+          co_quan: 'BTC',
+          nhanh: ['hai-quan/to-khai', 'thue/khai-nop'],
+          ten: 'Thông tư hướng dẫn thủ tục hải quan kiểm tra thanh khoản hợp đồng gia công xuất khẩu',
+        }),
+        docMau({
+          so_hieu: '972/2026/TT-BTC',
+          slug: '972-2026-tt-btc',
+          loai: 'THONG_TU',
+          co_quan: 'BTC',
+          nhanh: ['hai-quan/to-khai', 'thue/khai-nop'],
+          ten: 'Thông tư sửa đổi quy định báo cáo quyết toán gia công xuất khẩu',
+          quan_he: { sua_doi: [{ so_hieu: '971/2026/TT-BTC', muc_do: 'SUA_DOI' }] },
+        }),
+        docMau({
+          so_hieu: '973/2026/QĐ-TTg',
+          slug: '973-2026-qd-ttg',
+          loai: 'QUYET_DINH',
+          co_quan: 'TTg',
+          nhanh: ['thue/mien-giam-hoan'],
+          ten: 'Quyết định chấm dứt miễn thuế định mức trị giá thấp hàng gửi chuyển phát nhanh',
+        }),
+        docMau({
+          so_hieu: '974/2026/NĐ-CP',
+          slug: '974-2026-nd-cp',
+          loai: 'NGHI_DINH',
+          co_quan: 'Chính phủ',
+          nhanh: ['thue/mien-giam-hoan'],
+          ten: 'Nghị định quy định miễn thuế nhập khẩu hàng hóa gia công xuất khẩu',
+        }),
+        docMau({
+          so_hieu: '975/2026/NĐ-CP',
+          slug: '975-2026-nd-cp',
+          loai: 'NGHI_DINH',
+          co_quan: 'Chính phủ',
+          nhanh: ['thue/mien-giam-hoan'],
+          ten: 'Nghị định sửa đổi bổ sung điều kiện miễn thuế nhập khẩu hàng gia công giao một phần cho bên nhận gia công lại',
+          quan_he: { sua_doi: [{ so_hieu: '974/2026/NĐ-CP', muc_do: 'SUA_DOI' }] },
+        }),
+        docMau({
+          so_hieu: '976/2026/CHQ-GSQL',
+          slug: '976-2026-chq-gsql',
+          loai: 'CONG_VAN',
+          co_quan: 'CHQ',
+          nhanh: ['thue/mien-giam-hoan'],
+          ten: 'Công văn giải đáp miễn thuế nhập khẩu gia công xuất khẩu',
+        }),
+      ],
+      wikiSources: [
+        ...fillers.wikiSources,
+        {
+          so_hieu: '971/2026/TT-BTC',
+          slug: '971-2026-tt-btc',
+          tieu_de: '971/2026/TT-BTC thủ tục gia công xuất khẩu',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '971/2026/TT-BTC', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Thanh khoản hợp đồng gia công\n\nThủ tục khai hải quan và thanh khoản hợp đồng gia công xuất khẩu đối với hàng hóa gia công nhập khẩu miễn thuế.',
+        },
+        {
+          so_hieu: '972/2026/TT-BTC',
+          slug: '972-2026-tt-btc',
+          tieu_de: '972/2026/TT-BTC báo cáo quyết toán gia công',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '972/2026/TT-BTC', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Sửa đổi báo cáo quyết toán gia công\n\nCập nhật mẫu biểu thanh khoản hợp đồng gia công xuất khẩu miễn thuế nhập khẩu.',
+        },
+        {
+          so_hieu: '973/2026/QĐ-TTg',
+          slug: '973-2026-qd-ttg',
+          tieu_de: '973/2026/QĐ-TTg miễn thuế',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '973/2026/QĐ-TTg', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Thu hồi miễn thuế trị giá thấp\n\nÁp dụng thu thuế đối với hàng hóa gia công chuyển phát nhanh khi không đáp ứng điều kiện miễn thuế nhập khẩu.',
+        },
+        {
+          so_hieu: '974/2026/NĐ-CP',
+          slug: '974-2026-nd-cp',
+          tieu_de: '974/2026/NĐ-CP miễn thuế nhập khẩu gia công',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '974/2026/NĐ-CP', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Miễn thuế hàng hóa gia công\n\nNguyên liệu vật tư nhập khẩu để gia công sản phẩm xuất khẩu được miễn thuế nhập khẩu và miễn thuế khi giao gia công lại.',
+        },
+        {
+          so_hieu: '975/2026/NĐ-CP',
+          slug: '975-2026-nd-cp',
+          tieu_de: '975/2026/NĐ-CP sửa đổi miễn thuế gia công',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '975/2026/NĐ-CP', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Điều kiện miễn thuế giao gia công lại\n\nNgười nộp thuế có cơ sở sản xuất trên lãnh thổ Việt Nam khi thuê gia công lại vẫn được miễn thuế nhập khẩu hàng gia công xuất khẩu.',
+        },
+        {
+          so_hieu: '976/2026/CHQ-GSQL',
+          slug: '976-2026-chq-gsql',
+          tieu_de: '976/2026/CHQ-GSQL công văn gia công miễn thuế',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '976/2026/CHQ-GSQL', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Xử lý vướng mắc gia công\n\nTrả lời vướng mắc về miễn thuế nhập khẩu hàng hóa gia công xuất khẩu và thanh khoản hợp đồng.',
+        },
+      ],
+    });
+    try {
+      const st = await taoKhoTraCuu({ root });
+      const res = hoiPhapLuat(st, 'Hàng hóa gia công xuất khẩu thuê gia công lại được miễn thuế nhập khẩu và thanh khoản hợp đồng theo quy định nào?', { limit: 5 });
+      const top5 = res.van_ban_lien_quan.slice(0, 5).map((x) => x.so_hieu);
+      t(
+        '(13e) coveredTaxExemptionDecree không bị QĐ-TTg chặn & giữ cặp Nghị định thuế gốc-sửa đổi bất chấp bão hòa nhánh thue',
+        top5.includes('974/2026/NĐ-CP') && top5.includes('975/2026/NĐ-CP'),
+        JSON.stringify(top5),
+      );
+    } finally {
+      rmSync(root, { recursive: true, force: true });
+    }
+  }
+}
+
 console.log(`\nKết quả test-tra-cuu-plhq: ${pass} passed, ${fail} failed`);
 process.exit(fail > 0 ? 1 : 0);

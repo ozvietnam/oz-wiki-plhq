@@ -452,24 +452,26 @@ export function taiTaoDieuKhoanTaiNgay({
       }
     } else {
       // 3) Khi có taiNgay cụ thể:
-      // - Nếu văn bản nguồn hiện là CHUA_CO_HIEU_LUC trên sổ và chưa hiệu lực tại taiNgay → đưa vào tac_dong_bi_tam_ngung_hoac_chua_hl
-      if (vbNguon?.tinh_trang === 'CHUA_CO_HIEU_LUC' && ttNguon === 'CHUA_CO_HIEU_LUC') {
-        tacDongBiTamNgungHoacChuaHl.push({
-          ...enrichedItem,
-          ly_do_khong_ap_dung: 'CHUA_CO_HIEU_LUC',
-        });
-        continue;
-      }
-      // - Nếu tu_ngay > mocNgay, HOẶC khuyết tu_ngay/hieu_luc_tu nhưng ngay_ban_hanh > mocNgay → phát sinh sau ngày tra cứu
-      if (
+      const laChuaHieuLucHienHanh =
+        vbNguon?.tinh_trang === 'CHUA_CO_HIEU_LUC' && ttNguon === 'CHUA_CO_HIEU_LUC';
+      const laPhatSinhSauMocNgay =
         (tuNgayHieuLuc && tuNgayHieuLuc > mocNgay)
-        || (!tuNgayHieuLuc && ngayBanHanhNguon && ngayBanHanhNguon > mocNgay)
-      ) {
+        || (!tuNgayHieuLuc && ngayBanHanhNguon && ngayBanHanhNguon > mocNgay);
+      // - Nếu phát sinh sau mốc tra cứu (tu_ngay > mocNgay hoặc thiếu tu_ngay nhưng ngay_ban_hanh > mocNgay):
+      //   luôn ghi nhận vào tac_dong_sau_ngay_tra_cuu; nếu văn bản nguồn cũng đang CHUA_CO_HIEU_LUC trên sổ
+      //   thì đồng thời ghi nhận lý do chưa hiệu lực vào tac_dong_bi_tam_ngung_hoac_chua_hl.
+      if (laPhatSinhSauMocNgay) {
         tacDongSauNgayTraCuu.push(enrichedItem);
+        if (laChuaHieuLucHienHanh) {
+          tacDongBiTamNgungHoacChuaHl.push({
+            ...enrichedItem,
+            ly_do_khong_ap_dung: 'CHUA_CO_HIEU_LUC',
+          });
+        }
         continue;
       }
-      // - Nếu văn bản nguồn vẫn chưa có hiệu lực tại taiNgay (vd cạnh ghi tu_ngay thiếu nhưng vbNguon.hieu_luc_tu > mocNgay)
-      if (ttNguon === 'CHUA_CO_HIEU_LUC') {
+      // - Nếu văn bản nguồn đang CHUA_CO_HIEU_LUC trên sổ hoặc tại taiNgay nhưng không phát sinh sau mốc ngày (vd thiếu tu_ngay):
+      if (laChuaHieuLucHienHanh || ttNguon === 'CHUA_CO_HIEU_LUC') {
         tacDongBiTamNgungHoacChuaHl.push({
           ...enrichedItem,
           ly_do_khong_ap_dung: 'CHUA_CO_HIEU_LUC',
