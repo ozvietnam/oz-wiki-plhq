@@ -45219,7 +45219,10 @@
         "boi": "antigravity@ozvietnam"
       },
       "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#809). PDF ký số 25 trang là bản scan (chờ OCR ở luồng làm sạch).",
-      "toan_van": "raw/download/datafiles.chinhphu.vn/168-2026-tt-btc.pdf",
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/168-2026-tt-btc.pdf",
+        "raw/ocr/168-2026-tt-btc.ocr.txt"
+      ],
       "slug": "168-2026-tt-btc",
       "van": "a447b3edf0389081a9a8f97e1822f712728e3b07aa59f7638c469dcb231b3f39",
       "bac_nguon_cao_nhat": "A",
@@ -49993,19 +49996,19 @@
         "dieu_khoan": [
           {
             "dieu": 1,
-            "noi_dung": "Điều 1. Phạm vi điều chỉnh Luật này quy định về hoạt động thủy sản; quyền và nghĩa vụ của tổ chức, cá nhân hoạt động thủy sản hoặc có liên quan dén hoạt động thủy sản; quản lý nhà nước về thủy sản.",
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Luật này quy định về hoạt động thủy sản; quyền và nghĩa vụ của tổ chức, cá nhân hoạt động thủy sản hoặc có liên quan đến hoạt động thủy sản; quản lý nhà nước về thủy sản.",
             "trang_pdf": 1
           },
           {
             "dieu": 27,
             "khoan": 1,
-            "noi_dung": "1. Giống thủy sản nhập khâu phải được kiểm tra chất lượng theo quy định của pháp luật.",
+            "noi_dung": "1. Giống thủy sản nhập khẩu phải được kiểm tra chất lượng theo quy định của pháp luật.",
             "trang_pdf": 19
           },
           {
             "dieu": 36,
             "khoan": 1,
-            "noi_dung": "1. Thức ăn thủy sản, sản phẩm xử lý môi trường nuôi trồng thủy sản khi nhập khau phải được kiểm tra chất lượng.",
+            "noi_dung": "1. Thức ăn thủy sản, sản phẩm xử lý môi trường nuôi trồng thủy sản khi nhập khẩu phải được kiểm tra chất lượng.",
             "trang_pdf": 25
           },
           {
@@ -50017,24 +50020,24 @@
           {
             "dieu": 98,
             "khoan": 1,
-            "noi_dung": "1. Tổ chức, cá nhân nhập khâu thủy sản, sản phẩm thủy sản phải có hồ sơ nguồn gốc, xuất xứ rõ ràng, đáp ứng chất lượng, an toàn thực phẩm, an toàn dịch bệnh theo quy định của pháp luật.",
+            "noi_dung": "1. Tổ chức, cá nhân nhập khẩu thủy sản, sản phẩm thủy sản phải có hồ sơ nguồn gốc, xuất xứ rõ ràng, đáp ứng chất lượng, an toàn thực phẩm, an toàn dịch bệnh theo quy định của pháp luật.",
             "trang_pdf": 64
           },
           {
             "dieu": 99,
             "khoan": 1,
-            "noi_dung": "1. Hoạt động chế biến, xuất khẩu, nhập khẩu, tái xuất khẩu, nhập nội từ biển, quá cảnh loài thủy sản hoang dã nguy cap, quý, hiêm thuộc Phụ lục của Công ước quốc tế về buôn bán các loài động vật, thực vật hoang da nguy cấp: loài thủy sản nguy cấp, quý, hiếm phải tuân thủ quy định của Công ước quốc tế về buôn bán các loài động vật, thực vật hoang dã nguy cấp và quy định của pháp luật Việt Nam.",
+            "noi_dung": "1. Hoạt động chế biến, xuất khẩu, nhập khẩu, tái xuất khẩu, nhập nội từ biển, quá cảnh loài thủy sản hoang dã nguy cấp, quý, hiếm thuộc Phụ lục của Công ước quốc tế về buôn bán các loài động vật, thực vật hoang dã nguy cấp; loài thủy sản nguy cấp, quý, hiếm phải tuân thủ quy định của Công ước quốc tế về buôn bán các loài động vật, thực vật hoang dã nguy cấp và quy định của pháp luật Việt Nam.",
             "trang_pdf": 65
           },
           {
             "dieu": 104,
-            "noi_dung": "Điều 104. Hiệu lực thi hành 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2019. 2. Luật Thủy sản số 17/2003/QH11 hết hiệu lực ké từ ngày Luật này có hiệu lực thi hành.",
+            "noi_dung": "Điều 104. Hiệu lực thi hành 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2019. 2. Luật Thủy sản số 17/2003/QH11 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành.",
             "trang_pdf": 69
           },
           {
             "dieu": 105,
             "khoan": 1,
-            "noi_dung": "1. Sửa đổi mức xử phạt vi phạm hành chính tối đa trong lĩnh vực bảo vệ nguôn lợi thủy sản, hải sản quy định tại điểm đ khoản 1 Điều 24 của Luật Xử lý vi phạm hành chính số 15/2012/QH13 như sau: mức phạt tiền tối đa trong lĩnh vực quản lý nhà nước về thủy sản đối với cá nhân là 1.000.000.000 dong.",
+            "noi_dung": "1. Sửa đổi mức xử phạt vi phạm hành chính tối đa trong lĩnh vực bảo vệ nguồn lợi thủy sản, hải sản quy định tại điểm đ khoản 1 Điều 24 của Luật Xử lý vi phạm hành chính số 15/2012/QH13 như sau: mức phạt tiền tối đa trong lĩnh vực quản lý nhà nước về thủy sản đối với cá nhân là 1.000.000.000 đồng.",
             "trang_pdf": 69
           }
         ]
@@ -55589,12 +55592,16 @@
           },
           {
             "dieu": 4,
-            "noi_dung": "Điều khoản thi hành: Hiệu lực từ ngày 16/04/2026 đến hết ngày 30/06/2026; khoản 2 giao Chính phủ ban hành Nghị quyết kéo dài thời gian có hiệu lực (Nghị quyết 43/2026/NQ-CP kéo dài Điều 1 và Điều 2 đến hết ngày 31/12/2026)."
+            "noi_dung": "Điều 4. Điều khoản thi hành 1. Nghị quyết này có hiệu lực thi hành từ ngày 16 tháng 4 năm 2026 đến hết ngày 30 tháng 6 năm 2026, trừ trường hợp quy định tại khoản 2 Điều này.",
+            "trang_pdf": 1
           }
         ]
       },
       "ghi_chu": "Điều 1 (thuế BVMT 0 đồng/lít) và Điều 2 (không kê khai, tính nộp thuế GTGT — mã VK240 trên VNACCS/VCIS theo CV 15289/CHQ-NVTHQ) được Nghị quyết 43/2026/NQ-CP kéo dài thời hạn áp dụng đến hết ngày 31-12-2026; Điều 3 (thuế TTĐB xăng 0%) được Nghị quyết 45/2026/NQ-CP kéo dài đến hết ngày 31-03-2027.",
-      "toan_van": "raw/download/files.customs.gov.vn/19-2026-qh16.pdf",
+      "toan_van": [
+        "raw/download/files.customs.gov.vn/19-2026-qh16.pdf",
+        "raw/ocr/19-2026-qh16.ocr.txt"
+      ],
       "slug": "19-2026-qh16",
       "van": "8b829413bc2c3b666652ce2b775a10968c048d1154c29a62702b54f05cbbe3a8",
       "bac_nguon_cao_nhat": "A",
@@ -62891,6 +62898,7 @@
       ],
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/206-2025-nd-cp.pdf",
+        "raw/ocr/206-2025-nd-cp.ocr.txt",
         "wiki/sources/206-2025-nd-cp.md"
       ],
       "slug": "206-2025-nd-cp",
@@ -65435,7 +65443,10 @@
         ]
       },
       "ghi_chu": "Công bố TTHC về tem điện tử rượu và thuốc lá nhập khẩu/sản xuất trong nước theo TT 31/2025/TT-BTC (bản gốc ký ngày 24-06-2025, mục tin Cổng Hải quan ghi 25-06-2025).",
-      "toan_van": "raw/download/files.customs.gov.vn/2122-qd-btc-2025.pdf",
+      "toan_van": [
+        "raw/download/files.customs.gov.vn/2122-qd-btc-2025.pdf",
+        "raw/ocr/2122-qd-btc-2025.ocr.txt"
+      ],
       "slug": "2122-qd-btc-2025",
       "van": "f579ad2e3c0ab80045e93979a4d006f30680f76b59f3dc2104e3010e20ced321",
       "bac_nguon_cao_nhat": "A",
@@ -68240,7 +68251,7 @@
         "dieu_khoan": [
           {
             "dieu": 1,
-            "noi_dung": "Điều 1. Phạm vi điều chỉnh Luật này quy định về quản lý nhà nước đối với hoạt động đấu thầu; thâm quyền và trách nhiệm của các cơ quan, tổ chức, cá nhân trong hoạt động đấu thầu; hoạt động lựa chọn nhà thầu thực hiện gói thầu, hoạt động lựa chọn nhà đầu tư thực hiện dự án đầu tư kinh doanh.",
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Luật này quy định về quản lý nhà nước đối với hoạt động đấu thầu; thẩm quyền và trách nhiệm của các cơ quan, tổ chức, cá nhân trong hoạt động đấu thầu; hoạt động lựa chọn nhà thầu thực hiện gói thầu, hoạt động lựa chọn nhà đầu tư thực hiện dự án đầu tư kinh doanh.",
             "trang_pdf": 1
           },
           {
@@ -68252,7 +68263,7 @@
           {
             "dieu": 56,
             "khoan": 1,
-            "noi_dung": "1. Việc ưu đãi trong mua thuốc thực hiện theo quy định tại Điều 10 của Luật nảy và quy định sau đây: a) Đối với thuốc có ít nhất 03 hãng trong nước sản xuất đáp ứng về tiêu chí kỹ thuật theo quy định của Bộ Y tế và về chất lượng, giá thì chủ đầu tư quyết định việc yêu cầu nhà thầu chào thuốc xuất xứ trong nước đối với mặt hàng này; b) Đối với thuốc được Bộ Y tế công bố có ít nhất 03 hãng trong nước sản xuất trên dây chuyền sản xuất thuốc đáp ứng nguyên tắc, tiêu chuẩn EU-GMP hoặc tương đương EU-GMP và đáp ứng tiêu chí kỹ thuật theo quy định của Bộ Y tế và về chất lượng, giá, khả năng cung cấp thì trong hồ sơ mời thầu, hồ sơ yêu cầu phải quy định nhà thầu chỉ chào thầu thuốc xuất xứ trong nước.",
+            "noi_dung": "1. Việc ưu đãi trong mua thuốc thực hiện theo quy định tại Điều 10 của Luật này và quy định sau đây: a) Đối với thuốc có ít nhất 03 hãng trong nước sản xuất đáp ứng về tiêu chí kỹ thuật theo quy định của Bộ Y tế và về chất lượng, giá thì chủ đầu tư quyết định việc yêu cầu nhà thầu chào thuốc xuất xứ trong nước đối với mặt hàng này; b) Đối với thuốc được Bộ Y tế công bố có ít nhất 03 hãng trong nước sản xuất trên dây chuyền sản xuất thuốc đáp ứng nguyên tắc, tiêu chuẩn EU-GMP hoặc tương đương EU-GMP và đáp ứng tiêu chí kỹ thuật theo quy định của Bộ Y tế và về chất lượng, giá, khả năng cung cấp thì trong hồ sơ mời thầu, hồ sơ yêu cầu phải quy định nhà thầu chỉ chào thầu thuốc xuất xứ trong nước.",
             "trang_pdf": 52
           },
           {
@@ -68270,7 +68281,7 @@
           {
             "dieu": 95,
             "khoan": 2,
-            "noi_dung": "2. Luật Đấu thầu số 43/2013/QH13 đã được sửa đổi, bé sung một số điều theo Luật số 03/2016/QH14, Luật số 04/2017/QH14, Luật số 40/2019/QH14, Luật số 64/2020/QH14 và Luật số 03/2022/QH15 (sau đây gọi là Luật Đấu thầu số 43/2013/QH13) hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành, trừ quy định tại Điều 96 của Luật này.",
+            "noi_dung": "2. Luật Đấu thầu số 43/2013/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 03/2016/QH14, Luật số 04/2017/QH14, Luật số 40/2019/QH14, Luật số 64/2020/QH14 và Luật số 03/2022/QH15 (sau đây gọi là Luật Đấu thầu số 43/2013/QH13) hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành, trừ quy định tại Điều 96 của Luật này.",
             "trang_pdf": 83
           }
         ]
@@ -128896,7 +128907,10 @@
         "boi": "antigravity@ozvietnam"
       },
       "ghi_chu": "Đầu mối từ săn hiệu lực HS_API cho 6266/QĐ-BCA.",
-      "toan_van": "raw/download/bocongan.gov.vn/4814-qd-bca.pdf",
+      "toan_van": [
+        "raw/download/bocongan.gov.vn/4814-qd-bca.pdf",
+        "raw/ocr/4814-qd-bca-2026.ocr.txt"
+      ],
       "slug": "4814-qd-bca-2026",
       "van": "656b830b88aebe4b9b6984d79f32bfffed772683f4afb9c2c7665730ab4b921a",
       "bac_nguon_cao_nhat": "A",
