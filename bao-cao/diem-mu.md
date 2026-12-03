@@ -1,6 +1,6 @@
 # Báo cáo điểm mù — 2026-12-03
 
-Tổng 3062 điểm: **11 cao**, 30 vừa, 3021 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3063 điểm: **11 cao**, 31 vừa, 3021 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
@@ -9,6 +9,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 | Sắp hết hiệu lực (≤60 ngày) | Cao | 11 | `hieu-luc` |
 | Wiki nhắc văn bản chưa đăng ký | Vừa | 18 | `lien-ket-cheo` |
 | Sắp có hiệu lực (≤60 ngày) | Vừa | 11 | `doc-hieu` |
+| THIEU_VBHN | Vừa | 1 | `nap-lam-sach` |
 | Thư viện hs-code-api ghi khác sổ | Vừa | 1 | `hieu-luc` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
 | TB-TCHQ cá biệt chưa đối chiếu nguồn A | Thấp | 1367 | `tb-tchq` |
@@ -67,6 +68,10 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **68/2026/TT-BNNMT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **70/2026/TT-BNNMT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **71/2026/TT-BCT có hiệu lực ngày 2027-01-08** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
+
+## THIEU_VBHN (1)
+
+- [ ] **31/2015/TT-BCT đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 31/2015/TT-BCT trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 31/2015/TT-BCT.
 
 ## Thư viện hs-code-api ghi khác sổ (1)
 

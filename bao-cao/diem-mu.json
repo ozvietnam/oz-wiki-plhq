@@ -1,6 +1,6 @@
 {
   "ngay": "2026-12-03",
-  "tong": 3062,
+  "tong": 3063,
   "diem": [
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
@@ -11403,6 +11403,15 @@
       "muc_tieu": "3078/TB-TCHQ/2019",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VBHN",
+      "muc": "Vừa",
+      "tieuDe": "31/2015/TT-BCT đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất",
+      "muc_tieu": "31/2015/TT-BCT",
+      "viec": "Tìm văn bản hợp nhất (VBHN) của 31/2015/TT-BCT trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 31/2015/TT-BCT.",
+      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {
