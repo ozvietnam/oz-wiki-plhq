@@ -21,8 +21,8 @@ const MIN_KHOI_KY_TU = 40;
 const NGUONG_KY_TU_LOP_CHU = 50;
 const MAX_BUFFER = 64 * 1024 * 1024;
 
-const RE_CONG_BAO_HEADER_DAU = /^\s*CÔNG BÁO\/Số[^\r\n]*(?:\r?\n+\s*\d{1,4}\s*(?=\r?\n|$))?/i;
-const RE_CONG_BAO_HEADER_LINE = /^\s*CÔNG BÁO\/Số[^\r\n]*(?:\r?\n+\s*\d{1,4}\s*(?=\r?\n|$))?/gim;
+const RE_CONG_BAO_HEADER_DAU = /^(?:[ \t]*\r?\n)*(?:[ \t]*\d{1,4}[ \t]*(?:\r?\n)+)?[ \t]*CÔNG BÁO\/Số[^\r\n]*(?:(?:\r?\n)+[ \t]*\d{1,4}[ \t]*(?=\r?\n|$))?/i;
+const RE_CONG_BAO_HEADER_LINE = /^(?:[ \t]*\d{1,4}[ \t]*(?:\r?\n)+)?[ \t]*CÔNG BÁO\/Số[^\r\n]*(?:(?:\r?\n)+[ \t]*\d{1,4}[ \t]*(?=\r?\n|$))?/gim;
 const RE_DIEU_LINE = /^\s*Điều\s+(\d+)([a-zđ])?\s*[.:–-](?=\s|$|\p{L})/iu;
 const RE_MUC_LUC_DOTS = /(?:\.{3,}|…+|(?:\.\s+){3,})\s*\d+\s*$/;
 const RE_CUOI_VAN_BAN = /^\s*(?:N[oơ]i nhận\s*:|TM\.\s*(?:CH[IÍ]NH PH[UỦ]|ỦY BAN|QUỐC HỘI)(?![\p{L}\p{N}_])|KT\.\s*(?:THỦ TƯỚNG|BỘ TRƯỞNG|CHỦ TỊCH)(?![\p{L}\p{N}_])|TL\.\s*BỘ TRƯỞNG(?![\p{L}\p{N}_])|PHỤ LỤC(?:\s+[IVXLCD\d]+)?\s*$)/iu;

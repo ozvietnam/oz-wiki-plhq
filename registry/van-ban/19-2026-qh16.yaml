@@ -27,6 +27,9 @@ xac_minh:
     - dieu: 3
       noi_dung: 'Về thuế tiêu thụ đặc biệt: Thuế suất thuế tiêu thụ đặc biệt đối với xăng các loại là 0%.'
     - dieu: 4
-      noi_dung: 'Điều khoản thi hành: Hiệu lực từ ngày 16/04/2026 đến hết ngày 30/06/2026; khoản 2 giao Chính phủ ban hành Nghị quyết kéo dài thời gian có hiệu lực (Nghị quyết 43/2026/NQ-CP kéo dài Điều 1 và Điều 2 đến hết ngày 31/12/2026).'
+      noi_dung: 'Điều 4. Điều khoản thi hành 1. Nghị quyết này có hiệu lực thi hành từ ngày 16 tháng 4 năm 2026 đến hết ngày 30 tháng 6 năm 2026, trừ trường hợp quy định tại khoản 2 Điều này.'
+      trang_pdf: 1
 ghi_chu: 'Điều 1 (thuế BVMT 0 đồng/lít) và Điều 2 (không kê khai, tính nộp thuế GTGT — mã VK240 trên VNACCS/VCIS theo CV 15289/CHQ-NVTHQ) được Nghị quyết 43/2026/NQ-CP kéo dài thời hạn áp dụng đến hết ngày 31-12-2026; Điều 3 (thuế TTĐB xăng 0%) được Nghị quyết 45/2026/NQ-CP kéo dài đến hết ngày 31-03-2027.'
-toan_van: raw/download/files.customs.gov.vn/19-2026-qh16.pdf
+toan_van:
+  - raw/download/files.customs.gov.vn/19-2026-qh16.pdf
+  - raw/ocr/19-2026-qh16.ocr.txt
