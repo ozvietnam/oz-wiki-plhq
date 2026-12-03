@@ -1,0 +1,70 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 08/2020/TT-BCT
+loai: THONG_TU
+ten: Quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Thương mại Việt Nam - Cuba
+co_quan: BCT
+ngay_ban_hanh: '2020-04-08'
+hieu_luc_tu: '2020-05-25'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - xuat-xu-fta/quy-tac-xuat-xu
+nguon:
+  - url: https://congbao.chinhphu.vn/van-ban/thong-tu-so-08-2020-tt-bct-31263.htm
+    truy_cap: '2026-12-03'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=199814
+    truy_cap: '2026-12-03'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2020/4/31263/31055-1-2020565-56608-2020-tt-bct.pdf
+    truy_cap: '2026-12-03'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu thẻ vanban.chinhphu.vn (docid=199814) và toàn văn PDF Công báo số 565+566 ngày 28-04-2020 có lớp chữ (raw/download/congbaocdn.chinhphu.vn/08-2020-tt-bct.pdf, 70 trang, trọn 36 Điều, SHA-256 1876fbbcfc45b528b42859f82eb8387bf86eac7d4c883606fe40c276fbd5caaf): ban hành 08-04-2020, hiệu lực từ 25-05-2020 (khoản 2 Điều 36). Đang còn hiệu lực cho Hiệp định Thương mại Việt Nam – Cuba (C/O mẫu VN-CU).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-03'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh Thông tư này quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Thương mại Việt Nam - Cuba (sau đây gọi là Hiệp định).
+      trang_pdf: 1
+      sha256_pdf: 1876fbbcfc45b528b42859f82eb8387bf86eac7d4c883606fe40c276fbd5caaf
+    - dieu: 2
+      noi_dung: 'Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với: 1. Cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa (C/O). 2. Thương nhân.'
+      trang_pdf: 1
+      sha256_pdf: 1876fbbcfc45b528b42859f82eb8387bf86eac7d4c883606fe40c276fbd5caaf
+    - dieu: 3
+      noi_dung: 'Điều 3. Giải thích từ ngữ Theo quy định tại Thông tư này, các thuật ngữ dưới đây được hiểu như sau: 1. Chuyển đổi nhóm là việc nguyên vật liệu không có xuất xứ được sử dụng trong quá trình sản xuất phải chuyển đổi mã HS ở cấp độ 4 số.'
+      trang_pdf: 2
+      sha256_pdf: 1876fbbcfc45b528b42859f82eb8387bf86eac7d4c883606fe40c276fbd5caaf
+    - dieu: 8
+      noi_dung: Điều 8. De Minimis Hàng hóa được coi là có xuất xứ nếu trị giá CIF của tất cả các nguyên liệu không có xuất xứ sử dụng trong quá trình sản xuất không đáp ứng được quy tắc chuyển đổi mã số hàng hóa không vượt quá 10% trị giá FOB của hàng hóa.
+      trang_pdf: 6
+      sha256_pdf: 1876fbbcfc45b528b42859f82eb8387bf86eac7d4c883606fe40c276fbd5caaf
+    - dieu: 13
+      noi_dung: Điều 13. Vật liệu đóng gói và bao bì đóng gói để bán lẻ 1. Trường hợp hàng hóa được xác định có xuất xứ theo tiêu chí RVC, trị giá của vật liệu đóng gói và bao bì đóng gói để bán lẻ được tính đến khi xác định xuất xứ, bởi vật liệu đóng gói và bao bì đóng gói để bán lẻ được coi là thành phần cấu thành nên toàn bộ hàng hóa.
+      trang_pdf: 7
+      sha256_pdf: 1876fbbcfc45b528b42859f82eb8387bf86eac7d4c883606fe40c276fbd5caaf
+    - dieu: 17
+      noi_dung: 'Điều 17. Vận chuyển trực tiếp 1. Hàng hóa có xuất xứ được coi là vận chuyển trực tiếp từ Nước xuất khẩu sang Nước nhập khẩu theo một trong các trường hợp: a) Hàng hóa được vận chuyển không đi qua lãnh thổ của một Nước không phải là thành viên.'
+      trang_pdf: 8
+      sha256_pdf: 1876fbbcfc45b528b42859f82eb8387bf86eac7d4c883606fe40c276fbd5caaf
+    - dieu: 22
+      noi_dung: Điều 22. Lưu trữ hồ sơ Cơ quan, tổ chức cấp C/O mẫu VN-CU và thương nhân phải lưu trữ hồ sơ, chứng từ chứng minh xuất xứ hàng hóa, Giấy chứng nhận xuất xứ hàng hóa trong thời hạn ít nhất 5 năm kể từ ngày cấp bằng văn bản hoặc điện tử theo quy định pháp luật của Việt Nam.
+      trang_pdf: 10
+      sha256_pdf: 1876fbbcfc45b528b42859f82eb8387bf86eac7d4c883606fe40c276fbd5caaf
+    - dieu: 26
+      noi_dung: Điều 26. Từ chối cho hưởng ưu đãi Nước nhập khẩu có thể từ chối cho hưởng ưu đãi trong trường hợp hàng hóa không đáp quy định và thời hạn tại Thông tư này.
+      trang_pdf: 10
+      sha256_pdf: 1876fbbcfc45b528b42859f82eb8387bf86eac7d4c883606fe40c276fbd5caaf
+    - dieu: 31
+      noi_dung: 'Điều 31. Trách nhiệm của nhà nhập khẩu Cơ quan hải quan của mỗi Bên sẽ yêu cầu nhà nhập khẩu khi đề nghị hưởng ưu đãi thuế quan cho hàng hóa phải: 1. Khai báo bằng văn bản trong hồ sơ nhập khẩu theo quy định của pháp luật dựa trên Giấy chứng nhận xuất xứ hàng hóa rằng hàng hóa có xuất xứ. 2. Nộp Giấy chứng nhận xuất xứ hàng hóa tại thời điểm khai báo theo quy định tại khoản 1 Điều này trong trường hợp pháp luật Nước nhập khẩu quy định.'
+      trang_pdf: 14
+      sha256_pdf: 1876fbbcfc45b528b42859f82eb8387bf86eac7d4c883606fe40c276fbd5caaf
+    - dieu: 36
+      noi_dung: Điều 36. Tổ chức thực hiện và hiệu lực thi hành 1. Các nội dung hướng dẫn, thống nhất cách hiểu liên quan đến việc thực thi Quy tắc xuất xứ hàng hóa được hai Nước thành viên thống nhất luân phiên tại báo cáo các phiên họp của Ủy ban Quy tắc xuất xứ và Ủy ban hỗn hợp trong khuôn khổ thực thi Hiệp định Thương mại Việt Nam - Cuba là căn cứ để các cơ quan, tổ chức cấp C/O và cơ quan hải quan thực hiện.
+      trang_pdf: 15
+      sha256_pdf: 1876fbbcfc45b528b42859f82eb8387bf86eac7d4c883606fe40c276fbd5caaf
+ghi_chu: Thông tư hiện hành quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Thương mại Việt Nam – Cuba (C/O mẫu VN-CU).
+tu_khoa:
+  - vn-cuba
+  - form-vn-cu
+  - xuat-xu
+toan_van: raw/download/congbaocdn.chinhphu.vn/08-2020-tt-bct.pdf
