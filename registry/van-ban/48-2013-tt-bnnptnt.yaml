@@ -39,7 +39,7 @@ xac_minh:
     - dieu: 1
       khoan: 2
       noi_dung: |-
-        2. Hồ sơ, thủ tục và thâm quyền kiểm tra, cấp giấy chứng nhận an toàn thực
+        2. Hồ sơ, thủ tục và thẩm quyền kiểm tra, cấp giấy chứng nhận an toàn thực
         phẩm đối với thực phẩm thủy sản xuất khẩu (sau đây gọi là Chứng thư) vào các thị
         trường mà Cơ quan thẩm quyền nước nhập khẩu yêu cầu lô hàng xuất khẩu được
         kiểm tra, cấp Chứng thư của Cục Quản lý Chất lượng Nông lâm sản và Thủy sản.
@@ -50,7 +50,7 @@ xac_minh:
 
         1. Đối tượng áp dụng bao gồm:
 
-        a) Cơ sở sản xuất, kinh doanh thực phẩm thủy sản có xuất khâu;
+        a) Cơ sở sản xuất, kinh doanh thực phẩm thủy sản có xuất khẩu;
 
         b) Thực phẩm thủy sản xuất khẩu vào các thị trường mà Cơ quan thẩm quyền
 
@@ -59,15 +59,15 @@ xac_minh:
 
         2. Đối với các thực phẩm thủy sản xuất khẩu có yêu cầu chứng nhận kiểm dịch
         theo quy định hiện hành, Cơ quan kiểm tra, chứng nhận nêu tại Điều 5 Thông tư
-        này thực hiện đồng thời việc kiểm tra, chứng nhận an toàn thực phẩm (ATTP) va
+        này thực hiện đồng thời việc kiểm tra, chứng nhận an toàn thực phẩm (ATTP) và
         kiểm dịch.
 
         3. Các trường hợp sau đây không thuộc đối tượng áp dụng của Thông tư này:
         a) Cơ sở sản xuất, kinh doanh thực phẩm thủy sản chỉ tiêu thụ nội địa.
         b) Thủy sản xuất khẩu không dùng làm thực phẩm.
 
-        c) Thực phẩm thủy sản xuất khẩu vào các thị trường mà Cơ quan thâm quyền
-        nước nhập khâu không yêu cầu lô hàng xuất khẩu được kiểm tra, cấp Chứng thư
+        c) Thực phẩm thủy sản xuất khẩu vào các thị trường mà Cơ quan thẩm quyền
+        nước nhập khẩu không yêu cầu lô hàng xuất khẩu được kiểm tra, cấp Chứng thư
         của Cục Quản lý Chất lượng Nông lâm sản và Thủy sản.
       trang_pdf: 2
     - dieu: 23
@@ -75,16 +75,16 @@ xac_minh:
       noi_dung: |-
         Điều 23. Hình thức chứng nhận đối với lô hàng xuất khẩu
 
-        1. Đối với lô hàng xuất khâu được sản xuất tại Cơ sở trong Danh sách ưu tiên:
+        1. Đối với lô hàng xuất khẩu được sản xuất tại Cơ sở trong Danh sách ưu tiên:
 
         a) Cơ quan kiểm tra, chứng nhận cấp Chứng thư dựa trên kết quả lấy mẫu thẩm
-        tra hiệu quả kiểm soát mối nguy ATTP theo thủ tục nêu tại Mục 2 Chương nay.
+        tra hiệu quả kiểm soát mối nguy ATTP theo thủ tục nêu tại Mục 2 Chương này.
       trang_pdf: 11
     - dieu: 24
       noi_dung: |-
         Điều 24. Yêu cầu đối với sản phẩm xuất khẩu
 
-        1. Được sản xuất tại Cơ sở có tên trong danh sách các Cơ sở tham gia chương.
+        1. Được sản xuất tại Cơ sở có tên trong danh sách các Cơ sở tham gia chương
 
         trình chứng nhận xuất khẩu theo từng thị trường.
 
@@ -103,7 +103,7 @@ xac_minh:
 
         c) Các Cơ sở tham gia sơ chế, chế biến lô hàng có văn bản cam kết cùng chịu
         trách nhiệm thực hiện các biện pháp xử lý của Cơ quan kiểm tra, chứng nhận trong
-        trường hợp lô hang bị Cơ quan thâm quyền nước nhập khẩu cảnh báo hoặc Cơ
+        trường hợp lô hàng bị Cơ quan thẩm quyền nước nhập khẩu cảnh báo hoặc Cơ
         quan kiểm tra, chứng nhận phát hiện có vi phạm về ATTP;
       trang_pdf: 12
     - dieu: 25
@@ -142,7 +142,7 @@ xac_minh:
         1. Hồ sơ đăng ký kiểm tra cho 01 (một) lô hàng xuất khẩu bao gồm:
         a) Giấy đăng ký kiểm tra theo mẫu tại Phụ lục XIII ban hành kèm theo Thông
         tư này;
-        b) Bảng kê chỉ tiết lô hàng theo mẫu tại Phụ lục XIV ban hành kèm theo
+        b) Bảng kê chi tiết lô hàng theo mẫu tại Phụ lục XIV ban hành kèm theo
         Thông tư này.
         2. Thời hạn gửi hồ sơ đăng ký:
 
@@ -158,9 +158,9 @@ xac_minh:
         2. Trường hợp kết quả kiểm nghiệm lô hàng không đáp ứng quy định ATTP:
 
         a) Cơ quan kiểm tra, chứng nhận gửi kết quả kiểm nghiệm cho Chủ hàng trong
-        thời hạn 01 (một) ngày làm việc kể từ ngày có đủ kết quả kiêm nghiệm;
+        thời hạn 01 (một) ngày làm việc kể từ ngày có đủ kết quả kiểm nghiệm;
 
-        b) Trong, thời hạn 03 (ba) ngày ké từ ngày kết quả kiểm nghiệm được gửi cho
+        b) Trong thời hạn 03 (ba) ngày kể từ ngày kết quả kiểm nghiệm được gửi cho
         Chủ hàng, nếu Chủ hàng có ý kiến bằng văn bản về kết quả kiểm nghiệm, Cơ quan
         kiểm tra, chứng nhận thực hiện theo quy định tại điểm 2 mục 8 Phụ lục XV ban
         hành kèm theo Thông tư này.
@@ -168,19 +168,19 @@ xac_minh:
     - dieu: 38
       khoan: 1
       noi_dung: |-
-        Điều 38. Chú hàng hoặc cơ sở sản xuất lô hàng xuất khẩu
+        Điều 38. Chủ hàng hoặc cơ sở sản xuất lô hàng xuất khẩu
 
         1. Trách nhiệm:
 
         a) Đăng ký với Cơ quan kiểm tra, chứng nhận theo quy định tại Thông tư này
-        dé được kiểm tra, cấp Chứng thư cho lô hàng;
+        để được kiểm tra, cấp Chứng thư cho lô hàng;
 
-        b) Tuân thủ các quy định về kiểm tra, lấy mẫu thâm tra hiệu quả kiểm soát mối
+        b) Tuân thủ các quy định về kiểm tra, lấy mẫu thẩm tra hiệu quả kiểm soát mối
         nguy ATTP, mẫu kiểm nghiệm lô hàng xuất khẩu theo quy định tại Thông tư này
         và cung cấp đầy đủ hồ sơ, tài liệu có liên quan theo yêu cầu của kiểm tra viên;
 
         c) Không làm thay đổi đặc tính của sản phẩm, thành phần lô hàng, thông tin
-        ghi nhãn so với nội dung đã đăng ký và được kiểm tra, cấp Chứng thu cho lô hang;
+        ghi nhãn so với nội dung đã đăng ký và được kiểm tra, cấp Chứng thư cho lô hàng;
       trang_pdf: 19
     - dieu: 43
       khoan: 1

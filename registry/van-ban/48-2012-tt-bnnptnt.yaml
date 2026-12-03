@@ -21,7 +21,7 @@ toan_van:
   - raw/ocr/48-2012-tt-bnnptnt.ocr.txt
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đối chiếu thẻ vanban.chinhphu.vn (docid=167920), toàn văn PDF scan bậc A (tt-48.pdf, 86 trang, SHA-256 2c0e31125bb484961939b286b494ef0f0442660963376cffc17002d9f049473f, OCR tại raw/ocr/48-2012-tt-bnnptnt.ocr.txt), Thông tư 06/2018/TT-BNNPTNT (21-06-2018) và Thông tư 68/2026/TT-BNNMT (28-11-2026): Thứ trưởng Bùi Bá Bổng ký ngày 26-09-2012, có hiệu lực thi hành kể từ ngày 10-11-2012 (Điều 26 khoản 1; thay thế QĐ 26/2008/QĐ-BNN, QĐ 84/2008/QĐ-BNN, QĐ 121/2008/QĐ-BNN, TT 08/2010/TT-BNNPTNT, Điều 3 TT 24/2011/TT-BNNPTNT, Điều 1 TT 17/2011/TT-BNNPTNT, Điều 8 TT 19/2011/TT-BNNPTNT — chưa nạp trong sổ). Từ 06-08-2018 đã bị Thông tư 06/2018/TT-BNNPTNT sửa đổi tên/Điều 1 và bãi bỏ các quy định về lĩnh vực trồng trọt, sơ chế, khoản 2 Điều 4, Phụ lục IXB, mục III Phụ lục XI (nên tình trạng hiện là HET_HIEU_LUC_MOT_PHAN). Từ 15-01-2027 sẽ tiếp tục bị Thông tư 68/2026/TT-BNNMT bãi bỏ các quy định về chứng nhận VietGAP thủy sản (chỉ còn lại lĩnh vực chăn nuôi).'
+  pham_vi: 'Đối chiếu thẻ vanban.chinhphu.vn (docid=167920), toàn văn PDF scan bậc A (tt-48.pdf, 86 trang, SHA-256 2c0e31125bb484961939b286b494ef0f0442660963376cffc17002d9f049473f, OCR tại raw/ocr/48-2012-tt-bnnptnt.ocr.txt), Thông tư 06/2018/TT-BNNPTNT (21-06-2018) và Thông tư 68/2026/TT-BNNMT (28-11-2026): Thứ trưởng Bùi Bá Bổng ký ngày 26-09-2012, có hiệu lực thi hành kể từ ngày 10-11-2012 (Điều 26 khoản 1; thay thế QĐ 56/2008/QĐ-BNN, QĐ 84/2008/QĐ-BNN, QĐ 121/2008/QĐ-BNN, TT 08/2010/TT-BNNPTNT, Điều 3 TT 24/2011/TT-BNNPTNT, Điều 1 TT 17/2011/TT-BNNPTNT, Điều 8 TT 19/2011/TT-BNNPTNT — chưa nạp trong sổ). Từ 06-08-2018 đã bị Thông tư 06/2018/TT-BNNPTNT sửa đổi tên/Điều 1 và bãi bỏ các quy định về lĩnh vực trồng trọt, sơ chế, khoản 2 Điều 4, Phụ lục IXB, mục III Phụ lục XI (nên tình trạng hiện là HET_HIEU_LUC_MOT_PHAN). Từ 15-01-2027 sẽ tiếp tục bị Thông tư 68/2026/TT-BNNMT bãi bỏ các quy định về chứng nhận VietGAP thủy sản (chỉ còn lại lĩnh vực chăn nuôi).'
   hieu_luc_da_doi_chieu: true
   ngay: '2026-12-03'
   boi: antigravity@ozvietnam
@@ -39,6 +39,6 @@ xac_minh:
       trang_pdf: 8
     - dieu: 18
       khoan: 1
-      noi_dung: '1. Cơ quan quản lý nhà nước có thâm quyền thực hiện việc kiểm tra, thanh tra co quan chỉ định, cơ sở sản. xuất, tổ chức chứng nhận VietGAP theo quy định của pháp luật về kiểm tra, thanh tra.'
+      noi_dung: '1. Cơ quan quản lý nhà nước có thẩm quyền thực hiện việc kiểm tra, thanh tra cơ quan chỉ định, cơ sở sản xuất, tổ chức chứng nhận VietGAP theo quy định của pháp luật về kiểm tra, thanh tra.'
       trang_pdf: 9
 ghi_chu: 'Quy định chứng nhận VietGAP (thủy sản, trồng trọt, chăn nuôi); đã bị bãi bỏ một phần lĩnh vực trồng trọt và sơ chế bởi Thông tư 06/2018/TT-BNNPTNT từ 06-08-2018 và tiếp tục bị bãi bỏ phần thủy sản từ 15-01-2027 bởi Thông tư 68/2026/TT-BNNMT.'

@@ -24,4 +24,6 @@ xac_minh:
   ngay: '2026-12-01'
   boi: antigravity@ozvietnam
 ghi_chu: Đáp ứng nhu cầu tra cứu thực tế (#828). Hướng dẫn chi tiết kinh doanh thuốc lá (bao gồm nhập khẩu nguyên liệu thuốc lá, giấy cuốn điếu thuốc lá và máy móc chuyên ngành thuốc lá).
-toan_van: raw/download/moit.gov.vn/57-2018-tt-bct.pdf
+toan_van:
+  - raw/download/moit.gov.vn/57-2018-tt-bct.pdf
+  - raw/ocr/57-2018-tt-bct.ocr.txt
