@@ -41,4 +41,6 @@ xac_minh:
       noi_dung: 'Thông tư có hiệu lực từ ngày 01-01-2025 đến hết ngày 31-12-2029.'
       sha256_pdf: 4111149d79c3c0cf8fd28f347a599841529c22b339f63898e3d88db595c5d896
 ghi_chu: 'Danh mục phế liệu tạm ngừng kinh doanh tạm nhập, tái xuất, chuyển khẩu giai đoạn 2025–2029 (riêng các mã 3919, 3920, 3921, 3923.21, 3923.29 chỉ áp dụng đối với hàng hóa đã qua sử dụng).'
-toan_van: raw/download/files.customs.gov.vn/18-2024-tt-bct.pdf
+toan_van:
+  - raw/download/files.customs.gov.vn/18-2024-tt-bct.pdf
+  - raw/ocr/18-2024-tt-bct.ocr.txt

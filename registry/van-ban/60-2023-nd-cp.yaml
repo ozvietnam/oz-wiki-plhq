@@ -30,4 +30,6 @@ xac_minh:
       noi_dung: 'Có hiệu lực thi hành từ ngày 01-10-2023; áp dụng đối với linh kiện từ ngày 01-10-2023 và đối với ô tô từ ngày 01-08-2025.'
       sha256_pdf: b80811ee27ff611bbe79562809973b469abb97dd4a1c8946104517750b300e42
 ghi_chu: 'Gồm 4 Chương, 12 Điều và 12 Phụ lục hướng dẫn kiểm tra, chứng nhận chất lượng ATKT & BVMT ô tô M1 và linh kiện nhập khẩu theo Hiệp định EVFTA và UKVFTA.'
-toan_van: raw/download/files.customs.gov.vn/60-2023-nd-cp.pdf
+toan_van:
+  - raw/download/files.customs.gov.vn/60-2023-nd-cp.pdf
+  - raw/ocr/60-2023-nd-cp.ocr.txt
