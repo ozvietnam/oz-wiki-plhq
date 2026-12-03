@@ -6,24 +6,51 @@ loai: QUYET_DINH
 ten: Về việc ban hành Quy trình kiểm tra xuất xứ hàng hóa xuất khẩu, nhập khẩu sau khi hàng hóa đã được thông quan
 co_quan: CHQ
 ngay_ban_hanh: '2026-11-12'
-tinh_trang: CHUA_XAC_MINH
+hieu_luc_tu: '2026-12-15'
+tinh_trang: CHUA_CO_HIEU_LUC
 nhanh:
   - xuat-xu-fta/quy-tac-xuat-xu
   - hai-quan/kiem-tra-giam-sat
   - hai-quan/so-tay-nghiep-vu
+quan_he:
+  huong_dan:
+    - 54/2014/QH13
+    - 05/2017/QH14
+    - 08/2015/NĐ-CP
+    - 167/2025/NĐ-CP
+    - 31/2018/NĐ-CP
+    - 38/2015/TT-BTC
+    - 39/2018/TT-BTC
+    - 121/2025/TT-BTC
+    - 33/2023/TT-BTC
+    - 124/2026/TT-BTC
+    - 467/QĐ-CHQ
 nguon:
+  - url: https://www.customs.gov.vn/index.jsp?pageId=3&id=106868&cid=1294
+    truy_cap: '2026-12-03'
+  - url: https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2026/11/16/VB_1828.pdf.pdf
+    truy_cap: '2026-12-03'
   - url: https://thuvienphapluat.vn/van-ban/Xuat-nhap-khau/Quyet-dinh-1828-QD-CHQ-2026-Quy-trinh-kiem-tra-xuat-xu-hang-hoa-xuat-nhap-khau-sau-khi-da-duoc-thong-quan-734179.aspx
     truy_cap: '2026-12-01'
   - url: https://luatvietnam.vn/xuat-nhap-khau/quyet-dinh-1828-qd-chq-2026-quy-trinh-kiem-tra-xuat-xu-hang-hoa-xuat-nhap-khau-sau-thong-quan-456235-d1.html
     truy_cap: '2026-12-01'
 xac_minh:
-  muc: NGUON_B
-  pham_vi: Số hiệu 1828/QĐ-CHQ ban hành ngày 12-11-2026 bởi Cục Hải quan, có hiệu lực từ ngày 15-12-2026, xác minh chéo qua nguồn bậc B (thuvienphapluat.vn, luatvietnam.vn). Tại thời điểm 2026-12-01 văn bản chưa tới ngày có hiệu lực và chưa có link PDF bậc A trực tiếp ngoài SPA customs.gov.vn.
-  hieu_luc_da_doi_chieu: false
-  ngay: '2026-12-01'
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu toàn văn PDF gốc bậc A trên Cổng Hải quan (customs.gov.vn id=106868, files.customs.gov.vn/CustomsCMS/TONG_CUC/2026/11/16/VB_1828.pdf.pdf, 10 trang, SHA-256 d5509a9e3655dc9c8e0ce8c9f83bd8b3a064c3f7a24bb74b25dacb25a9adb3de, bản OCR tại raw/ocr/1828-qd-chq-2026.ocr.txt): Phó Cục trưởng Nguyễn Thành Hưng ký KT. Cục trưởng ngày 12-11-2026; Điều 1 ban hành Quy trình kiểm tra xuất xứ hàng hóa XNK sau khi thông quan kèm 03 Biểu mẫu; Điều 2 quy định hiệu lực thi hành kể từ ngày 15-12-2026 (nội dung Điều 5 và Điều 6 Quy trình dẫn chiếu áp dụng cùng Quyết định 467/QĐ-CHQ); đối chiếu tại ngày 03-12-2026 văn bản chưa đến ngày có hiệu lực (CHUA_CO_HIEU_LUC) và chưa có văn bản sửa đổi, bãi bỏ trên Cổng Hải quan.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-03'
   boi: antigravity@ozvietnam
-  chan:
-    ma: THIEU_PDF_A
-    ngay: '2026-12-01'
-    viec_tiep: Quyết định quy trình nội bộ Cục Hải quan ban hành 12-11-2026; chờ trạm customs.gov.vn (headless Playwright) thu thập link PDF trên files.customs.gov.vn.
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Ban hành kèm theo Quyết định này: 1. Quy trình kiêm tra xuất xứ hàng hóa xuất khẩu, nhập khâu sau khi hàng hóa đã được thông quan. 2. Phụ lục kèm theo Quy trình gồm các biêu mẫu: ; Mẫu số 01: Số theo dõi kết quả kiểm tra xuất xứ hang hóa xuất khâu, nhập khâu sau khi hàng hóa đã được thông quan. Mẫu số 02: Phiéu chuyền kết quả kiêm tra/thông tin nội bộ. Mẫu so 03: Phiếu chuyền thông tin.'
+      trang_pdf: 2
+    - dieu: 2
+      noi_dung: Điều 2. Quyết định này có hiệu lực thi hành ké từ ngày 15/12/2026. Trong quá trình thực hiện, nếu các văn bản được dẫn chiều dé áp dụng tại Quy trình ban hành kèm theo Quyét định này được sửa đôi, bổ sung hoặc thay thé bằng các văn bản mới thì các nội dung được dẫn chiếu áp dụng theo quy định tại các văn bản mới.
+      trang_pdf: 2
+    - dieu: 3
+      noi_dung: Điều 3. Thủ trưởng các đơn vị thuộc Cục Hải quan chịu trách nhiệm tô chức thi hành Quyết định này. Trong quá trình thực hiện, nêu phát sinh vướng mắc, các đơn vị tông hợp báo cáo và đề xuất về Cục Hải quan. Yt
+      trang_pdf: 2
 ghi_chu: Đáp ứng nhu cầu tra cứu thực tế (#812). Quy trình hậu kiểm xuất xứ hàng hóa XNK sau thông quan dựa trên quản lý rủi ro, áp dụng từ 15-12-2026.
+toan_van:
+  - raw/download/files.customs.gov.vn/1828-qd-chq.pdf
+  - raw/ocr/1828-qd-chq-2026.ocr.txt

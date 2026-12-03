@@ -13,20 +13,26 @@ nhanh:
   - hai-quan/so-tay-nghiep-vu
 quan_he:
   huong_dan:
+    - 54/2014/QH13
+    - 08/2015/NĐ-CP
+    - 59/2018/NĐ-CP
     - 31/2022/TT-BTC
 nguon:
+  - url: https://www.customs.gov.vn/index.jsp?pageId=3&id=84034&cid=1294
+    truy_cap: '2026-12-03'
+  - url: https://files.customs.gov.vn/CustomsCMS/DONG_NAI/2023/3/27/1310_TCHQ_TXNK_24_03_2023.PDF
+    truy_cap: '2026-12-03'
   - url: https://thuvienphapluat.vn/cong-van/Xuat-nhap-khau/Cong-van-1310-TCHQ-TXNK-2023-xac-dinh-ma-HS-xe-sat-xi-chay-trong-pham-vi-hep-560754.aspx
     truy_cap: '2026-12-03'
   - url: https://vbpl.ts24.com.vn/support/solutions/articles/16000153938-c%C3%B4ng-v%C4%83n-1310-tchq-txnk-ng%C3%A0y-24-03-2023-x%C3%A1c-%C4%91%E1%BB%8Bnh-m%C3%A3-hs-v%C3%A0-thu%E1%BA%BF-su%E1%BA%A5t-%C4%91%E1%BB%91i-v%E1%BB%9Bi-m%E1%BA%B7t-h%C3%A0ng-xe-s%C3%A1t-xi-ch%E1%BA%A1y-t
     truy_cap: '2026-12-03'
 xac_minh:
-  muc: NGUON_B
-  pham_vi: Công văn số 1310/TCHQ-TXNK ban hành ngày 24-03-2023 của Tổng cục Hải quan hướng dẫn xác định mã số HS và thuế suất đối với mặt hàng xe sát xi có buồng lái gắn động cơ chạy trong phạm vi hẹp (khu vực mỏ, không tham gia giao thông đường quốc lộ, xem xét phân loại nhóm 87.04 căn cứ Giấy chứng nhận của Cục Đăng kiểm Việt Nam); xác minh chéo qua nguồn bậc B (thuvienphapluat.vn, vbpl.ts24.com.vn).
-  hieu_luc_da_doi_chieu: false
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu toàn văn PDF gốc bậc A trên Cổng Hải quan (customs.gov.vn id=84034, files.customs.gov.vn/CustomsCMS/DONG_NAI/2023/3/27/1310_TCHQ_TXNK_24_03_2023.PDF, 2 trang, SHA-256 786c88078ac9aedfd079aa9404548848fbae66ff67dab9b06bc9cb2c1ff48bf0, bản OCR tại raw/ocr/1310-tchq-txnk-2023.ocr.txt): Phó Cục trưởng Cục Thuế XNK ký TL. Tổng cục trưởng ngày 24-03-2023 trả lời Công ty TNHH Thiết bị công nghiệp nặng MICO về xe sát xi đã gắn động cơ có buồng lái chạy trong phạm vi hẹp (chưa đủ cơ sở định danh tại thời điểm hồ sơ do thiếu ti nâng ben và thùng xe; nếu được Cục Đăng kiểm Việt Nam cấp Giấy chứng nhận ô tô tải tự đổ không sử dụng trên đường quốc lộ thì xem xét phân loại mã HS 8704.10); kiểm tra tại ngày 03-12-2026 Danh mục 31/2022/TT-BTC còn hiệu lực (lưu ý Thông tư 14/2015/TT-BTC viện dẫn kèm đã hết hiệu lực từ 15-09-2026), công văn chưa có văn bản bãi bỏ trên Cổng Hải quan.'
+  hieu_luc_da_doi_chieu: true
   ngay: '2026-12-03'
   boi: antigravity@ozvietnam
-  chan:
-    ma: THIEU_PDF_A
-    ngay: '2026-12-03'
-    viec_tiep: Công văn hướng dẫn phân loại của Tổng cục Hải quan ngày 24-03-2023; chờ thu thập tệp PDF gốc trên files.customs.gov.vn.
-ghi_chu: 'Đáp ứng nhu cầu tra cứu thực tế (#844). Công văn mới nhất mang ký hiệu 1310/TCHQ-TXNK (ngày 24-03-2023 về xe sát xi chạy trong phạm vi hẹp); công văn cùng ký hiệu ban hành năm 2018 về máy công trình được tách riêng tại 1310-tchq-txnk-2018.yaml (1310/TCHQ-TXNK/2018).'
+ghi_chu: Đáp ứng nhu cầu tra cứu thực tế (#844). Công văn mới nhất mang ký hiệu 1310/TCHQ-TXNK (ngày 24-03-2023 về xe sát xi chạy trong phạm vi hẹp); công văn cùng ký hiệu ban hành năm 2018 về máy công trình được tách riêng tại 1310-tchq-txnk-2018.yaml (1310/TCHQ-TXNK/2018).
+toan_van:
+  - raw/download/files.customs.gov.vn/1310-tchq-txnk.pdf
+  - raw/ocr/1310-tchq-txnk-2023.ocr.txt
