@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-03).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 6180,
+ "tong": 6187,
  "chunks": [
   {
    "chunk_id": "dong-bo-quan-diem-phan-loai#1",
@@ -2442,7 +2442,7 @@
    "loai_trang": "summary",
    "tieu_de": "Luật Dược 2016 và ảnh hưởng đến phân loại HS hàng nhập khẩu",
    "muc": "Điểm mù cần bổ sung",
-   "noi_dung": "- [ ] Trích `danh-muc/105-2016-qh13.yaml` các điều khoản NK thuốc (luồng `danh-muc-hs`)\n- [ ] Wiki hóa 20/2017/TT-BYT (hướng dẫn thuốc kiểm soát đặc biệt)\n- [ ] Wiki hóa 31/2025/TT-BYT (hướng dẫn 163/2025)\n- [ ] Rà 8.480 mã cụ thể trong `tax.json` (ch.30) xem cái nào thiếu KTCL (issue #171)",
+   "noi_dung": "- [ ] Trích `danh-muc/105-2016-qh13.yaml` các điều khoản NK thuốc (luồng `danh-muc-hs`)\n- [x] Wiki hóa [[sources/20-2017-tt-byt]] (hướng dẫn thuốc kiểm soát đặc biệt — đã `HET_HIEU_LUC` từ `16/07/2026`, thay thế bởi [[sources/18-2026-tt-byt]])\n- [ ] Wiki hóa 31/2025/TT-BYT (hướng dẫn 163/2025)\n- [ ] Rà 8.480 mã cụ thể trong `tax.json` (ch.30) xem cái nào thiếu KTCL (issue #171)",
    "tags": [
     "tong-hop",
     "phan-loai-hs",
@@ -2451,16 +2451,6 @@
    ],
    "confidence": "high",
    "van_ban_lien_quan": [
-    {
-     "so_hieu": "20/2017/TT-BYT",
-     "tinh_trang": "CON_HIEU_LUC",
-     "hieu_luc_tu": "2017-07-01",
-     "het_hieu_luc_tu": null,
-     "hieu_luc_da_doi_chieu": true,
-     "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
-     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2017-tt-byt-24490.htm"
-    },
     {
      "so_hieu": "31/2025/TT-BYT",
      "tinh_trang": "CON_HIEU_LUC",
@@ -44994,7 +44984,7 @@
    "loai_trang": "sources",
    "tieu_de": "NQ 102/2020/QH14 — Phê chuẩn Hiệp định Thương mại tự do Việt Nam – Liên minh Châu Âu (EVFTA)",
    "muc": "Related sources",
-   "noi_dung": "- [[sources/126-qd-ttg-2026]] (Quyết định chỉ định cơ quan đầu mối triển khai EVFTA năm 2026 — thay thế [[sources/1175-qd-ttg-2020]])\n- [[sources/1175-qd-ttg-2020]] (Quyết định chỉ định cơ quan đầu mối thực hiện EVFTA năm 2020 — đã hết hiệu lực)\n- [[sources/116-2022-nd-cp]] (Nghị định ban hành Biểu thuế xuất khẩu ưu đãi, Biểu thuế nhập khẩu ưu đãi đặc biệt của Việt Nam thực hiện EVFTA)\n- [[sources/50-2005-qh11]], [[sources/42-2019-qh14]] & [[sources/07-2022-qh15]] (Luật Sở hữu trí tuệ và các đợt sửa đổi nội luật hóa cam kết SHTT của EVFTA và CPTPP)\n- `72/2018/QH14` (Nghị quyết Quốc hội phê chuẩn Hiệp định CPTPP — đối sánh cặp với EVFTA)\n- `11-2020-tt-bct` (Thông tư Bộ Công Thương quy định Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA)",
+   "noi_dung": "- [[sources/126-qd-ttg-2026]] (Quyết định chỉ định cơ quan đầu mối triển khai EVFTA năm 2026 — thay thế [[sources/1175-qd-ttg-2020]])\n- [[sources/1175-qd-ttg-2020]] (Quyết định chỉ định cơ quan đầu mối thực hiện EVFTA năm 2020 — đã hết hiệu lực)\n- [[sources/116-2022-nd-cp]] (Nghị định ban hành Biểu thuế xuất khẩu ưu đãi, Biểu thuế nhập khẩu ưu đãi đặc biệt của Việt Nam thực hiện EVFTA)\n- [[sources/50-2005-qh11]], [[sources/42-2019-qh14]] & [[sources/07-2022-qh15]] (Luật Sở hữu trí tuệ và các đợt sửa đổi nội luật hóa cam kết SHTT của EVFTA và CPTPP)\n- `72/2018/QH14` (Nghị quyết Quốc hội phê chuẩn Hiệp định CPTPP — đối sánh cặp với EVFTA)\n- [[sources/14-2026-tt-bct]] (Thông tư Bộ Công Thương quy định Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA hiệu lực từ `10/05/2026` — thay thế [[sources/11-2020-tt-bct]] hết hiệu lực từ `10/05/2026`)",
    "tags": [
     "nghi-quyet",
     "qh",
@@ -45027,7 +45017,7 @@
    "loai_trang": "sources",
    "tieu_de": "NQ 102/2020/QH14 — Phê chuẩn Hiệp định Thương mại tự do Việt Nam – Liên minh Châu Âu (EVFTA)",
    "muc": "Open questions",
-   "noi_dung": "- Hiện toàn văn Nghị quyết phê chuẩn đã đối chiếu đủ 04 điều và 04 phụ lục; đối với từng mã HS cắt giảm thuế quan hoặc quy tắc xuất xứ mặt hàng cụ thể trong EVFTA, cần tra kèm [[sources/116-2022-nd-cp]] (Biểu thuế NK ưu đãi đặc biệt EVFTA) và văn bản quy tắc xuất xứ EVFTA (`11-2020-tt-bct`).",
+   "noi_dung": "- Hiện toàn văn Nghị quyết phê chuẩn đã đối chiếu đủ 04 điều và 04 phụ lục; đối với từng mã HS cắt giảm thuế quan hoặc quy tắc xuất xứ mặt hàng cụ thể trong EVFTA, cần tra kèm [[sources/116-2022-nd-cp]] (Biểu thuế NK ưu đãi đặc biệt EVFTA) và Thông tư quy tắc xuất xứ EVFTA hiện hành [[sources/14-2026-tt-bct]] (thay thế [[sources/11-2020-tt-bct]] đã hết hiệu lực từ `10/05/2026`).",
    "tags": [
     "nghi-quyet",
     "qh",
@@ -45049,7 +45039,7 @@
    "loai_trang": "sources",
    "tieu_de": "NQ 102/2020/QH14 — Phê chuẩn Hiệp định Thương mại tự do Việt Nam – Liên minh Châu Âu (EVFTA)",
    "muc": "Notes",
-   "noi_dung": "- Đã đọc và đối chiếu toàn văn bản PDF Công báo số `665 + 666` ngày 08/07/2020 (`raw/download/congbaocdn.chinhphu.vn/102-2020-qh14.pdf`, 18 trang, SHA-256 `6915a2b7bcb0e97debf38db1a3a66f83a7f2bee436c8d7781950c559af13c823`) và 04 mục `xac_minh.dieu_khoan` trong `registry/van-ban/102-2020-qh14.yaml`.\n- Các văn bản chưa đăng ký mục riêng trong `registry/van-ban/` (`108-2016-qh13`, `24-2000-qh10`, `61-2010-qh12`, `11-2020-tt-bct`) được ghi theo dạng slug để tránh cảnh báo `WIKI_NHAC_CHUA_DANG_KY`.",
+   "noi_dung": "- Đã đọc và đối chiếu toàn văn bản PDF Công báo số `665 + 666` ngày 08/07/2020 (`raw/download/congbaocdn.chinhphu.vn/102-2020-qh14.pdf`, 18 trang, SHA-256 `6915a2b7bcb0e97debf38db1a3a66f83a7f2bee436c8d7781950c559af13c823`) và 04 mục `xac_minh.dieu_khoan` trong `registry/van-ban/102-2020-qh14.yaml`.\n- Các văn bản chưa đăng ký mục riêng trong `registry/van-ban/` (`108-2016-qh13`, `24-2000-qh10`, `61-2010-qh12`) được ghi theo dạng slug để tránh cảnh báo `WIKI_NHAC_CHUA_DANG_KY`.",
    "tags": [
     "nghi-quyet",
     "qh",
@@ -51171,9 +51161,9 @@
    "van_ban_lien_quan": [
     {
      "so_hieu": "11/2020/TT-BCT",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC",
      "hieu_luc_tu": "2020-08-01",
-     "het_hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2026-05-10",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [
@@ -51191,7 +51181,7 @@
    "loai_trang": "sources",
    "tieu_de": "Thông tư 11/2020/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA",
    "muc": "Thông tin pháp lý",
-   "noi_dung": "| Thuộc tính | Giá trị xác minh từ nguồn gốc |\n|---|---|\n| **Số hiệu** | `11/2020/TT-BCT` |\n| **Cơ quan ban hành** | Bộ Công Thương (Bộ trưởng Trần Tuấn Anh ký) |\n| **Ngày ban hành** | `15/06/2020` |\n| **Ngày có hiệu lực** | `01/08/2020` |\n| **Tình trạng hiệu lực** | `CON_HIEU_LUC` (Phụ lục II được sửa đổi, bổ sung một phần từ `20/02/2023` bởi `[[sources/41-2022-tt-bct]]`) |\n| **Văn bản hướng dẫn** | Hướng dẫn thực hiện trên nền `[[sources/31-2018-nd-cp]]` |\n| **Cấu trúc văn bản** | **5 Chương, 42 Điều** và **8 Phụ lục** (`Phụ lục I` đến `Phụ lục VIII`) |\n| **Nguồn điều khoản đầy đủ** | `data/dieu-khoan-day-du/11-2020-tt-bct.dieu.jsonl` (đối chiếu 42 Điều nguyên văn) |",
+   "noi_dung": "| Thuộc tính | Giá trị xác minh từ nguồn gốc |\n|---|---|\n| **Số hiệu** | `11/2020/TT-BCT` |\n| **Cơ quan ban hành** | Bộ Công Thương (Bộ trưởng Trần Tuấn Anh ký) |\n| **Ngày ban hành** | `15/06/2020` |\n| **Ngày có hiệu lực** | `01/08/2020` |\n| **Tình trạng hiệu lực** | **`HET_HIEU_LUC` từ ngày `10/05/2026`** — bị bãi bỏ toàn bộ theo `khoản 2 Điều 42` `[[sources/14-2026-tt-bct]]` (hiệu lực lịch sử `01/08/2020` – `09/05/2026`; Phụ lục II từng được sửa đổi một phần từ `20/02/2023` bởi `[[sources/41-2022-tt-bct]]`) |\n| **Văn bản hướng dẫn** | Hướng dẫn thực hiện trên nền `[[sources/31-2018-nd-cp]]` |\n| **Cấu trúc văn bản** | **5 Chương, 42 Điều** và **8 Phụ lục** (`Phụ lục I` đến `Phụ lục VIII`) |\n| **Nguồn điều khoản đầy đủ** | `data/dieu-khoan-day-du/11-2020-tt-bct.dieu.jsonl` (đối chiếu 42 Điều nguyên văn) |",
    "tags": [
     "xuat-xu",
     "evfta",
@@ -51203,9 +51193,9 @@
    "van_ban_lien_quan": [
     {
      "so_hieu": "11/2020/TT-BCT",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC",
      "hieu_luc_tu": "2020-08-01",
-     "het_hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2026-05-10",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [
@@ -51261,7 +51251,7 @@
    "loai_trang": "sources",
    "tieu_de": "Thông tư 11/2020/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA",
    "muc": "Tình trạng hiệu lực & Liên kết văn bản",
-   "noi_dung": "- **Tình trạng hiện hành:** `CON_HIEU_LUC`.\n- **Văn bản sửa đổi, bổ sung liên quan:** `[[sources/41-2022-tt-bct]]` (sửa đổi Phụ lục II đối với các mã HS `5309–5311`, `5907`, `6213–6214`, `9608`, có hiệu lực từ `20/02/2023`).\n- **Khung pháp lý & nghiệp vụ liên quan:** `[[sources/31-2018-nd-cp]]` (quy định chung về xuất xứ hàng hóa), `[[sources/116-2022-nd-cp]]` (biểu thuế ưu đãi đặc biệt liên quan), `[[sources/33-2023-tt-btc]]` (xác định xuất xứ hàng hóa XNK), `[[sources/467-qd-chq-2025]]` và `[[sources/1828-qd-chq-2026]]`.",
+   "noi_dung": "- **Tình trạng hiện hành:** **`HET_HIEU_LUC` từ ngày `10/05/2026`** — bị bãi bỏ toàn bộ theo `khoản 2 Điều 42` `[[sources/14-2026-tt-bct]]` (chỉ áp dụng tra cứu lịch sử cho giai đoạn `01/08/2020` – `09/05/2026`).\n- **Văn bản thay thế hiện hành:** `[[sources/14-2026-tt-bct]]` (hợp nhất Quy tắc xuất xứ EVFTA và chuyển đổi Danh mục PSR sang `HS 2022`, có hiệu lực từ `10/05/2026`).\n- **Văn bản sửa đổi lịch sử liên quan:** `[[sources/41-2022-tt-bct]]` (đã sửa đổi Phụ lục II đối với các mã HS `5309–5311`, `5907`, `6213–6214`, `9608`, hiệu lực từ `20/02/2023` và cũng đã hết hiệu lực cùng lúc từ `10/05/2026` theo `[[sources/14-2026-tt-bct]]`).\n- **Khung pháp lý & nghiệp vụ liên quan:** `[[sources/31-2018-nd-cp]]` (quy định chung về xuất xứ hàng hóa), `[[sources/116-2022-nd-cp]]` (biểu thuế ưu đãi đặc biệt liên quan), `[[sources/33-2023-tt-btc]]` (xác định xuất xứ hàng hóa XNK), `[[sources/467-qd-chq-2025]]` và `[[sources/1828-qd-chq-2026]]`.",
    "tags": [
     "xuat-xu",
     "evfta",
@@ -51299,7 +51289,7 @@
    "loai_trang": "sources",
    "tieu_de": "Thông tư 11/2020/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA",
    "muc": "Related concepts & sources",
-   "noi_dung": "- [[concepts/evfta]]\n- [[concepts/xuat-xu-fta]]\n- [[concepts/quy-tac-xuat-xu]]\n- [[concepts/co-quan-dau-moi-fta]]\n- [[sources/41-2022-tt-bct]]\n- [[sources/31-2018-nd-cp]]\n- [[sources/116-2022-nd-cp]]\n- [[sources/33-2023-tt-btc]]\n- [[sources/1828-qd-chq-2026]]",
+   "noi_dung": "- [[concepts/evfta]]\n- [[concepts/xuat-xu-fta]]\n- [[concepts/quy-tac-xuat-xu]]\n- [[concepts/co-quan-dau-moi-fta]]\n- [[sources/14-2026-tt-bct]]\n- [[sources/41-2022-tt-bct]]\n- [[sources/31-2018-nd-cp]]\n- [[sources/116-2022-nd-cp]]\n- [[sources/33-2023-tt-btc]]\n- [[sources/1828-qd-chq-2026]]",
    "tags": [
     "xuat-xu",
     "evfta",
@@ -80181,6 +80171,161 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "14-2026-tt-bct#1",
+   "slug": "14-2026-tt-bct",
+   "duong_dan": "wiki/sources/14-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 14/2026/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA (hợp nhất & chuyển HS 2022)",
+   "muc": "",
+   "noi_dung": "# Thông tư 14/2026/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA (hợp nhất & chuyển HS 2022)\n\n> **Loại văn bản:** Thông tư (NGUON_A — Bộ Công Thương ban hành, Công báo số 263 ngày 06/05/2026)\n> **Tóm tắt 1 dòng:** Quy định hợp nhất Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA, chuyển đổi toàn bộ Danh mục Quy tắc cụ thể mặt hàng (PSR) sang phiên bản **HS 2022**, cập nhật cơ quan cấp C/O theo phân cấp (`Cục XNK` và `UBND cấp tỉnh`), đồng thời bãi bỏ toàn bộ `[[sources/11-2020-tt-bct]]` và `[[sources/41-2022-tt-bct]]` từ ngày **10/05/2026**.",
+   "tags": [
+    "xuat-xu",
+    "evfta",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "14/2026/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-10",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2026-tt-bct-469412/64517.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "14-2026-tt-bct#2",
+   "slug": "14-2026-tt-bct",
+   "duong_dan": "wiki/sources/14-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 14/2026/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA (hợp nhất & chuyển HS 2022)",
+   "muc": "Thông tin pháp lý",
+   "noi_dung": "| Thuộc tính | Chi tiết |\n|---|---|\n| **Số hiệu** | `14/2026/TT-BCT` |\n| **Cơ quan ban hành** | Bộ Công Thương (`KT. Bộ trưởng — Thứ trưởng Nguyễn Sinh Nhật Tân` ký) |\n| **Ngày ban hành** | `25/03/2026` (đăng Công báo số `263` ngày `06/05/2026`) |\n| **Ngày có hiệu lực** | `10/05/2026` (`khoản 1 Điều 42`) |\n| **Tình trạng hiệu lực** | `CON_HIEU_LUC` |\n| **Văn bản bị bãi bỏ** | Bãi bỏ toàn bộ `[[sources/11-2020-tt-bct]]` và `[[sources/41-2022-tt-bct]]` từ `10/05/2026` (`khoản 2 Điều 42`) |\n| **Căn cứ chính** | `[[sources/102-2020-qh14]]` (EVFTA & Nghị định thư số 1), Quyết định số `02/2024` ngày `16/01/2024` của Ủy ban Thương mại EVFTA, `[[sources/31-2018-nd-cp]]`, `[[sources/40-2025-nd-cp]]` |\n| **Cấu trúc văn bản** | **5 Chương, 42 Điều** và **7 Phụ lục** (`Phụ lục I, II, IIIa, IIIb, IV, V, VI`) |\n| **Nguồn điều khoản đầy đủ** | `data/dieu-khoan-day-du/14-2026-tt-bct.dieu.jsonl` (`42` Điều nguyên văn) |",
+   "tags": [
+    "xuat-xu",
+    "evfta",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "14/2026/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-10",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-14-2026-tt-bct-469412/64517.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "14-2026-tt-bct#3",
+   "slug": "14-2026-tt-bct",
+   "duong_dan": "wiki/sources/14-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 14/2026/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA (hợp nhất & chuyển HS 2022)",
+   "muc": "Điểm mới trọng tâm & Nội dung chính (5 Chương, 42 Điều, 7 Phụ lục) > 1. Hợp nhất khung pháp lý EVFTA & Chuyển đổi PSR sang `HS 2022`",
+   "noi_dung": "- **Thực thi Quyết định `02/2024` của Ủy ban Thương mại EVFTA:** Chuyển đổi toàn bộ Danh mục Quy tắc cụ thể mặt hàng (PSR) tại **Phụ lục II** từ `HS 2017` sang **`HS 2022`** (bổ sung/cập nhật các mã mới như `0309`, `2404.12`, `ex 2404.19`, `2404.91`, `2404.92–2404.99`, `ex 3822`, `8549`, `ex 8804`...) và hợp nhất các nội dung từng sửa đổi tại `[[sources/41-2022-tt-bct]]` (nhóm `5309–5311`, `5907`, `6213–6214`, `9608`).\n- **Tái cấu trúc Phụ lục & Cập nhật cơ quan cấp C/O (`Điều 4`):**\n  - **Khoản 2 Điều 4** quy định cơ quan, tổ chức cấp C/O mẫu `EUR.1` của Việt Nam là **Cục Xuất nhập khẩu (Bộ Công Thương) và Ủy ban nhân dân cấp tỉnh**, cập nhật danh mục và mẫu dấu/chữ ký qua Hệ thống `eCoSys` (`www.ecosys.gov.vn`) thay cho `Phụ lục VIII` cũ ở `[[sources/11-2020-tt-bct]]`.\n  - **Khoản 1 Điều 4** ban hành **7 Phụ lục**:\n    1. **Phụ lục I:** Chú giải cho Quy tắc cụ thể mặt hàng tại Phụ lục II (`Chú giải 1` đến `Chú giải 8`, gồm hạn mức linh hoạt dệt may `Chú giải 6–7` và công đoạn lọc dầu Chương 27 `Chú giải 8`).\n    2. **Phụ lục II:** Quy tắc cụ thể mặt hàng (`HS 2022`, gồm Mục `I. Chú thích Chương` STT 1–7 và Mục `II. Quy tắc cụ thể` xuyên suốt `96` Chương từ `Chương 01` đến `Chương 97`).\n    3. **Phụ lục IIIa & Phụ lục IIIb:** Nguyên liệu thủy sản (`030741`, `030751`) và sản phẩm thủy sản (`160554`, `160555`) áp dụng cộng gộp.\n    4. **Phụ lục IV:** Sản phẩm dệt may áp dụng cộng gộp vải Hàn Quốc (`Chương 61` và `Chương 62`) *(tương ứng Phụ lục V trước đây)*.\n    5. **Phụ lục V:** Mẫu `C/O mẫu EUR.1` của Việt Nam *(tương ứng Phụ lục VI trước đây)*.\n    6. **Phụ lục VI:** Mẫu lời văn khai báo xuất xứ của nhà xuất khẩu (23 phiên bản ngôn ngữ EU và tiếng Việt, tổng 24 mẫu lời văn tại Phụ lục VI, dùng kèm mã số tự chứng nhận xuất xứ `REX` hoặc lô hàng `<= 6.000 EUR`) *(tương ứng Phụ lục VII trước đây)*.",
+   "tags": [
+    "xuat-xu",
+    "evfta",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "14-2026-tt-bct#4",
+   "slug": "14-2026-tt-bct",
+   "duong_dan": "wiki/sources/14-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 14/2026/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA (hợp nhất & chuyển HS 2022)",
+   "muc": "Điểm mới trọng tâm & Nội dung chính (5 Chương, 42 Điều, 7 Phụ lục) > 2. Tổng hợp 5 Chương, 42 Điều khoản",
+   "noi_dung": "| Chương | Phạm vi Điều | Nội dung trọng tâm |\n|---|---|---|\n| **Chương I — Quy định chung** | `Điều 1` – `Điều 4` | Phạm vi điều chỉnh EVFTA; đối tượng áp dụng; giải thích thuật ngữ (`Nhà xuất khẩu` cho phép hóa đơn bên thứ ba — khoản 5 Điều 3); hệ thống 7 Phụ lục và thẩm quyền cấp `C/O EUR.1` qua `eCoSys` (`Cục XNK`, `UBND cấp tỉnh`). |\n| **Chương II — Cách xác định xuất xứ hàng hóa** | `Điều 5` – `Điều 18` | Tiêu chí thuần túy (`Điều 6`), không thuần túy (`Điều 7`), hạn mức linh hoạt `De Minimis` `10%` hoặc Chú giải 6–7 (`Điều 8`), cộng gộp song phương/ASEAN/Hàn Quốc (`Điều 9`), công đoạn gia công đơn giản (`Điều 10`), đơn vị xét xuất xứ (`Điều 11`), phụ kiện/bộ hàng hóa/yếu tố trung gian (`Điều 12–14`), phân tách kế toán (`Điều 15`), nguyên tắc lãnh thổ (`Điều 16`), hàng hóa không thay đổi xuất xứ & chia nhỏ lô hàng dưới giám sát hải quan (`Điều 17`), hàng triển lãm hội chợ (`Điều 18`). |\n| **Chương III — Chứng nhận và kiểm tra xuất xứ hàng hóa** | `Điều 19` – `Điều 34` | Cơ chế chứng nhận (`Điều 19`): hàng EU vào VN dùng `C/O EUR.1`, tự chứng nhận bởi nhà xuất khẩu đăng ký mã `REX` (mọi trị giá) hoặc nhà xuất khẩu bất kỳ `<= 6.000 EUR`; `C/O EUR.1`, cấp sau `\"ISSUED RETROSPECTIVELY\"`, cấp lại `\"DUPLICATE\"` (`Điều 20–23`); tự chứng nhận của EU và VN (`Điều 24–25` — chứng từ thương mại, **không** lập trên vận đơn hay mẫu rời); hiệu lực **12 tháng** (`Điều 26`); nhập khẩu từng phần (`Điều 28`); miễn chứng từ kiện nhỏ/hành lý cá nhân `500 EUR / 1.200 EUR` vào EU và `200 USD` vào VN (`Điều 29`); lưu trữ hồ sơ ít nhất 3 năm (`Điều 31`); khác biệt nhỏ & lỗi hình thức (`Điều 32`); chuyển đổi tiền tệ (`Điều 33`) và xác minh xuất xứ (`Điều 34`). |\n| **Chương IV — Điều khoản đặc biệt** | `Điều 35` – `Điều 38` | Áp dụng cho vùng lãnh thổ `Ceuta` và `Melilla` (`Điều 35–36`, ký hiệu `\"CM\"` khi tự chứng nhận), Công quốc `Andorra` (Chương 25–97, `Điều 37`) và Cộng hòa `San Marino` (`Điều 38`). |\n| **Chương V — Điều khoản thi hành** | `Điều 39` – `Điều 42` | Chuyển tiếp hàng hóa đang vận chuyển/lưu kho ngoại quan (`Điều 39`), bảo mật thông tin (`Điều 40`), hướng dẫn thực thi của Ủy ban Hải quan EVFTA (`Điều 41`), hiệu lực từ **`10/05/2026`** và bãi bỏ toàn bộ `[[sources/11-2020-tt-bct]]`, `[[sources/41-2022-tt-bct]]` (`Điều 42`). |",
+   "tags": [
+    "xuat-xu",
+    "evfta",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "14-2026-tt-bct#5",
+   "slug": "14-2026-tt-bct",
+   "duong_dan": "wiki/sources/14-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 14/2026/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA (hợp nhất & chuyển HS 2022)",
+   "muc": "Tình trạng hiệu lực & Liên kết văn bản",
+   "noi_dung": "- **Tình trạng hiện hành:** `CON_HIEU_LUC` từ ngày `10/05/2026`.\n- **Văn bản bị bãi bỏ (khoản 2 Điều 42):** `[[sources/11-2020-tt-bct]]` và `[[sources/41-2022-tt-bct]]` hết hiệu lực toàn bộ từ `10/05/2026` (chỉ tra cứu hồi tố cho tờ khai giai đoạn `01/08/2020` – `09/05/2026`).\n- **Khung pháp lý & nghiệp vụ liên quan:** `[[sources/102-2020-qh14]]`, `[[sources/31-2018-nd-cp]]`, `[[sources/116-2022-nd-cp]]` (Biểu thuế NK ưu đãi đặc biệt EVFTA), `[[sources/33-2023-tt-btc]]` (Điều 11 khai mã `REX` và kiểm tra C/O), `[[sources/467-qd-chq-2025]]` và `[[sources/1828-qd-chq-2026]]`.",
+   "tags": [
+    "xuat-xu",
+    "evfta",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "14-2026-tt-bct#6",
+   "slug": "14-2026-tt-bct",
+   "duong_dan": "wiki/sources/14-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 14/2026/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA (hợp nhất & chuyển HS 2022)",
+   "muc": "Nguồn gốc & Kiểm chứng tệp gốc",
+   "noi_dung": "- **Tệp PDF Công báo:** `raw/download/congbaocdn.chinhphu.vn/14-2026-tt-bct.pdf` (`1.617.845` bytes, `112` trang, Công báo số `263` ngày `06/05/2026`, SHA-256 `a75c19b6f3149ebc23f4cc7a74c851d853fbb123edd2fcde229193cabaf59464`).\n- **Dữ liệu điều khoản:** `data/dieu-khoan-day-du/14-2026-tt-bct.dieu.jsonl` (`42` Điều đầy đủ).\n- **Bảng PSR trong hệ thống:** `danh-muc/psr/evfta.csv` (`331` dòng `HS_2022` hiệu lực từ `2026-05-10`, song hành với `85` dòng lịch sử `HS_2017` đã đóng ngày `2026-05-10`).",
+   "tags": [
+    "xuat-xu",
+    "evfta",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "14-2026-tt-bct#7",
+   "slug": "14-2026-tt-bct",
+   "duong_dan": "wiki/sources/14-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 14/2026/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA (hợp nhất & chuyển HS 2022)",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/evfta]]\n- [[concepts/xuat-xu-fta]]\n- [[concepts/quy-tac-xuat-xu]]\n- [[concepts/co-quan-dau-moi-fta]]\n- [[sources/11-2020-tt-bct]]\n- [[sources/41-2022-tt-bct]]\n- [[sources/102-2020-qh14]]\n- [[sources/31-2018-nd-cp]]\n- [[sources/116-2022-nd-cp]]\n- [[sources/33-2023-tt-btc]]",
+   "tags": [
+    "xuat-xu",
+    "evfta",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "1400-qd-bct-2025#1",
    "slug": "1400-qd-bct-2025",
    "duong_dan": "wiki/sources/1400-qd-bct-2025.md",
@@ -93439,7 +93584,7 @@
    "loai_trang": "sources",
    "tieu_de": "Thông tư 18/2024/TT-BCT — Ban hành Danh mục phế liệu tạm ngừng kinh doanh tạm nhập, tái xuất, kinh doanh chuyển khẩu",
    "muc": "Phân bổ Danh mục phế liệu tạm ngừng TNTX, chuyển khẩu (`Phụ lục` — `35` dòng mã HS thuộc `18` Chương)",
-   "noi_dung": "Kiểm đếm trực tiếp từ `danh-muc/18-2024-tt-bct.csv` (đối chiếu 100% với trang 3–6 bản PDF gốc) cho thấy Danh mục gồm **`35` dòng mã HS cụ thể thuộc `18` Chương** (bên cạnh `11` dòng tiêu đề nhóm/phân nhóm không gạch đầu dòng in trên bảng PDF là `3923`, `3923 21`, `3923 29`, `8101`, `8102`, `8104`, `8108`, `8109`, `8110`, `8111`, `8112`):\n\n| Chương | Số dòng HS | Mã HS / Phạm vi chính trong Phụ lục |\n| --- | --- | --- |\n| **25** | `1` | `2520` (Thạch cao; thạch cao khan; thạch cao plaster, đã hoặc chưa nung...) |\n| **26** | `3` | `2618`, `2619`, `2620` (Xỉ hạt, xỉ khác từ luyện sắt thép, xỉ tro chứa kim loại/asen) |\n| **38** | `1` | `3818 00 00` (Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử) |\n| **39** | `7` | `3919`, `3920`, `3921`, `3923 21 11`, `3923 21 19`, `3923 29 10`, `3923 29 90` *(chỉ áp dụng với hàng đã qua sử dụng theo Mục 4 nguyên tắc sử dụng Phụ lục)* |\n| **47** | `1` | `4707` (Giấy loại hoặc bìa loại thu hồi — phế liệu và vụn thừa) |\n| **50** | `1` | `5003` (Phế liệu tơ tằm) |\n| **51** | `2` | `5103`, `5104` (Phế liệu lông cừu, lông động vật mịn hoặc thô...) |\n| **52** | `1` | `5202` (Phế liệu bông) |\n| **55** | `1` | `5505` (Phế liệu xơ nhân tạo) |\n| **63** | `1` | `6310` (Vải vụn, dây xe, chão, thừng, cáp cũ hoặc phế liệu...) |\n| **70** | `1` | `7001` (Thủy tinh vụn và phế liệu thủy tinh khác; thủy tinh dạng khối) |\n| **72** | `1` | `7204` (Phế liệu và mảnh vụn sắt; thỏi sắt hoặc thép phế liệu nấu lại) |\n| **74** | `1` | `7404` (Phế liệu và mảnh vụn đồng) |\n| **75** | `1` | `7503` (Phế liệu và mảnh vụn niken) |\n| **76** | `1` | `7602` (Phế liệu và mảnh vụn nhôm) |\n| **79** | `1` | `7902` (Phế liệu và mảnh vụn kẽm) |\n| **80** | `1` | `8002` (Phế liệu và mảnh vụn thiếc) |\n| **81** | `9` | `8101 97 00`, `8102 97 00`, `8104 20 00`, `8108 30 00`, `8109 31 00`, `8109 39 00`, `8110 20 00`, `8111 00 10`, `8112 22 00` |\n| **Tổng cộng** | **`35`** | **Phủ `18` Chương (`25` → `81`)** |\n\n> **Lưu ý kiểm chứng dữ liệu gốc:**\n> - Bản ghi `registry/van-ban/18-2024-tt-bct.yaml` hiện ghi chú *\"17 chương\"* (do sót nhóm chương khi ghi tóm tắt), nhưng kiểm đếm trực tiếp từ `danh-muc/18-2024-tt-bct.csv` và hình ảnh trang `3`–`6` PDF gốc xác nhận đúng là **`18` Chương** (`25, 26, 38, 39, 47, 50, 51, 52, 55, 63, 70, 72, 74, 75, 76, 79, 80, 81`).\n> - Tệp `raw/ocr/18-2024-tt-bct.ocr.txt` bị dừng phần bảng Phụ lục ở nửa trang 4 PDF, trong khi bản PDF gốc gồm đủ `6` trang (trang `1`–`2` lời văn, trang `3`–`6` trọn Phụ lục kết thúc tại mã `8112 22 00` ở trang `6`).",
+   "noi_dung": "Kiểm đếm trực tiếp từ `danh-muc/18-2024-tt-bct.csv` (đối chiếu 100% với trang 3–6 bản PDF gốc) cho thấy Danh mục gồm **`35` dòng mã HS cụ thể thuộc `18` Chương** (bên cạnh `11` dòng tiêu đề nhóm/phân nhóm không gạch đầu dòng in trên bảng PDF là `3923`, `3923 21`, `3923 29`, `8101`, `8102`, `8104`, `8108`, `8109`, `8110`, `8111`, `8112`):\n\n| Chương | Số dòng HS | Mã HS / Phạm vi chính trong Phụ lục |\n| --- | --- | --- |\n| **25** | `1` | `2520` (Thạch cao; thạch cao khan; thạch cao plaster, đã hoặc chưa nung...) |\n| **26** | `3` | `2618`, `2619`, `2620` (Xỉ hạt, xỉ khác từ luyện sắt thép, xỉ tro chứa kim loại/asen) |\n| **38** | `1` | `3818 00 00` (Các nguyên tố hóa học đã được kích tạp dùng trong điện tử, ở dạng đĩa, tấm mỏng hoặc các dạng tương tự; các hợp chất hóa học đã được kích tạp dùng trong điện tử) |\n| **39** | `7` | `3919`, `3920`, `3921`, `3923 21 11`, `3923 21 19`, `3923 29 10`, `3923 29 90` *(chỉ áp dụng với hàng đã qua sử dụng theo Mục 4 nguyên tắc sử dụng Phụ lục)* |\n| **47** | `1` | `4707` (Giấy loại hoặc bìa loại thu hồi — phế liệu và vụn thừa) |\n| **50** | `1` | `5003` (Phế liệu tơ tằm) |\n| **51** | `2` | `5103`, `5104` (Phế liệu lông cừu, lông động vật mịn hoặc thô...) |\n| **52** | `1` | `5202` (Phế liệu bông) |\n| **55** | `1` | `5505` (Phế liệu xơ nhân tạo) |\n| **63** | `1` | `6310` (Vải vụn, dây xe, chão, thừng, cáp cũ hoặc phế liệu...) |\n| **70** | `1` | `7001` (Thủy tinh vụn và phế liệu thủy tinh khác; thủy tinh dạng khối) |\n| **72** | `1` | `7204` (Phế liệu và mảnh vụn sắt; thỏi sắt hoặc thép phế liệu nấu lại) |\n| **74** | `1` | `7404` (Phế liệu và mảnh vụn đồng) |\n| **75** | `1` | `7503` (Phế liệu và mảnh vụn niken) |\n| **76** | `1` | `7602` (Phế liệu và mảnh vụn nhôm) |\n| **79** | `1` | `7902` (Phế liệu và mảnh vụn kẽm) |\n| **80** | `1` | `8002` (Phế liệu và mảnh vụn thiếc) |\n| **81** | `9` | `8101 97 00`, `8102 97 00`, `8104 20 00`, `8108 30 00`, `8109 31 00`, `8109 39 00`, `8110 20 00`, `8111 00 10`, `8112 22 00` |\n| **Tổng cộng** | **`35`** | **Phủ `18` Chương (`25` → `81`)** |\n\n> **Lưu ý kiểm chứng dữ liệu gốc:**\n> - Kiểm đếm trực tiếp từ `danh-muc/18-2024-tt-bct.csv` và hình ảnh trang `3`–`6` PDF gốc xác nhận đúng là **`18` Chương** (`25, 26, 38, 39, 47, 50, 51, 52, 55, 63, 70, 72, 74, 75, 76, 79, 80, 81`), đã đồng bộ chuẩn `18 chương` trong `registry/van-ban/18-2024-tt-bct.yaml`.\n> - Tệp `raw/ocr/18-2024-tt-bct.ocr.txt` bị dừng phần bảng Phụ lục ở nửa trang 4 PDF, trong khi bản PDF gốc gồm đủ `6` trang (trang `1`–`2` lời văn, trang `3`–`6` trọn Phụ lục kết thúc tại mã `8112 22 00` ở trang `6`).",
    "tags": [
     "xnk",
     "phe-lieu",
@@ -93702,22 +93847,26 @@
    "van_ban_lien_quan": [
     {
      "so_hieu": "20/2017/TT-BYT",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC",
      "hieu_luc_tu": "2017-07-01",
-     "het_hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2026-07-16",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "18/2026/TT-BYT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2017-tt-byt-24490.htm"
     },
     {
      "so_hieu": "27/2024/TT-BYT",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC",
      "hieu_luc_tu": "2025-01-30",
-     "het_hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2026-07-16",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "18/2026/TT-BYT"
+     ],
      "nguon_a": "https://chinhphu.vn/?pageid=27160&docid=211680"
     },
     {
@@ -94910,7 +95059,7 @@
    "loai_trang": "sources",
    "tieu_de": "Quyết định 1828/QĐ-CHQ — Quy trình kiểm tra xuất xứ hàng hóa XNK sau khi đã được thông quan",
    "muc": "Điều khoản trọng yếu & Cơ chế kiểm tra sau thông quan từ 15/12/2026",
-   "noi_dung": "| Điều khoản tại Quy trình | Nội dung chính & mốc thời hạn bắt buộc | Mối liên hệ nghiệp vụ |\n|---|---|---|\n| **Điều 1–3 (Quy trình)** | • Áp dụng cho **Đội Phúc tập và Kiểm tra sau thông quan** kiểm tra xuất xứ hàng hóa XNK sau khi đã được thông quan dựa trên nguyên tắc **quản lý rủi ro** (`[[sources/33-2023-tt-btc]]` & Khoản 10 Điều 15 `[[sources/33-2023-tt-btc]]` được bổ sung bởi `[[sources/124-2026-tt-btc]]`)<br>• **Thời hạn hoàn thành kiểm tra:** tối đa **`15 ngày`** kể từ ngày nhận được danh sách tờ khai trên hệ thống (Khoản 3 Điều 3)<br>• **Cập nhật kết quả kiểm tra lên hệ thống:** thực hiện **trong ngày** hoặc **chậm nhất vào ngày làm việc tiếp theo** kể từ khi có kết quả (Khoản 4 Điều 3) | Chuẩn hóa thời hạn xử lý tối đa 15 ngày cho khâu phúc tập/hậu kiểm tờ khai theo tiêu chí rủi ro xuất xứ |\n| **Điều 4 (Quy trình)** | Kiểm tra xuất xứ đối với **hàng hóa xuất khẩu** sau khi đã được thông quan | Đối chiếu hồ sơ chứng từ xuất xứ và dấu hiệu gian lận xuất xứ hàng xuất khẩu |\n| **Điều 5 (Quy trình)** | Kiểm tra xuất xứ đối với **hàng hóa nhập khẩu thuộc diện miễn nộp chứng từ chứng nhận xuất xứ**:<br>• Đối chiếu điều kiện miễn nộp theo **Khoản 1 Điều 12** `[[sources/467-qd-chq-2025]]`<br>• Trường hợp phát hiện dấu hiệu **chia nhỏ lô hàng** nhằm hưởng ngưỡng miễn nộp chứng từ thì **đề xuất kiểm tra sau thông quan (KTSTQ)** | Ngăn chặn hành vi tách nhỏ lô hàng để lách ngưỡng miễn chứng từ tại các Thông tư FTA như `[[sources/05-2022-tt-bct]]`, `[[sources/11-2020-tt-bct]]`, `[[sources/11-2024-tt-bct]]`, `[[sources/24-2026-tt-bct]]` |\n| **Điều 6 (Quy trình)** | Kiểm tra xuất xứ đối với **hàng hóa nhập khẩu phải nộp chứng từ chứng nhận xuất xứ**: đối chiếu quy trình tiếp nhận, kiểm tra chứng từ tại **Khoản 1, Khoản 2 và Khoản 4 Điều 13** `[[sources/467-qd-chq-2025]]` | Tạo vòng kiểm soát liên thông giữa khâu thông quan (`467/QĐ-CHQ`) và khâu sau thông quan (`1828/QĐ-CHQ`) |\n| **Điều 7 (Quy trình)** | Phân công trách nhiệm tổ chức thực hiện đối với **Chi cục Hải quan khu vực**, **Ban Giám sát quản lý về hải quan (Ban GSQL)**, **Ban Quản lý rủi ro (Ban QLRR)**, **Ban Công nghệ thông tin và Thống kê hải quan (Ban CNTT&TKHQ)** và **Chi cục Kiểm tra sau thông quan (Chi cục KTSTQ)** | Gắn trách nhiệm đồng bộ dữ liệu rủi ro và kết quả phúc tập giữa cấp Chi cục khu vực và các Ban chuyên môn thuộc Cục Hải quan |",
+   "noi_dung": "| Điều khoản tại Quy trình | Nội dung chính & mốc thời hạn bắt buộc | Mối liên hệ nghiệp vụ |\n|---|---|---|\n| **Điều 1–3 (Quy trình)** | • Áp dụng cho **Đội Phúc tập và Kiểm tra sau thông quan** kiểm tra xuất xứ hàng hóa XNK sau khi đã được thông quan dựa trên nguyên tắc **quản lý rủi ro** (`[[sources/33-2023-tt-btc]]` & Khoản 10 Điều 15 `[[sources/33-2023-tt-btc]]` được bổ sung bởi `[[sources/124-2026-tt-btc]]`)<br>• **Thời hạn hoàn thành kiểm tra:** tối đa **`15 ngày`** kể từ ngày nhận được danh sách tờ khai trên hệ thống (Khoản 3 Điều 3)<br>• **Cập nhật kết quả kiểm tra lên hệ thống:** thực hiện **trong ngày** hoặc **chậm nhất vào ngày làm việc tiếp theo** kể từ khi có kết quả (Khoản 4 Điều 3) | Chuẩn hóa thời hạn xử lý tối đa 15 ngày cho khâu phúc tập/hậu kiểm tờ khai theo tiêu chí rủi ro xuất xứ |\n| **Điều 4 (Quy trình)** | Kiểm tra xuất xứ đối với **hàng hóa xuất khẩu** sau khi đã được thông quan | Đối chiếu hồ sơ chứng từ xuất xứ và dấu hiệu gian lận xuất xứ hàng xuất khẩu |\n| **Điều 5 (Quy trình)** | Kiểm tra xuất xứ đối với **hàng hóa nhập khẩu thuộc diện miễn nộp chứng từ chứng nhận xuất xứ**:<br>• Đối chiếu điều kiện miễn nộp theo **Khoản 1 Điều 12** `[[sources/467-qd-chq-2025]]`<br>• Trường hợp phát hiện dấu hiệu **chia nhỏ lô hàng** nhằm hưởng ngưỡng miễn nộp chứng từ thì **đề xuất kiểm tra sau thông quan (KTSTQ)** | Ngăn chặn hành vi tách nhỏ lô hàng để lách ngưỡng miễn chứng từ tại các Thông tư FTA như `[[sources/05-2022-tt-bct]]`, `[[sources/14-2026-tt-bct]]` (thay thế `[[sources/11-2020-tt-bct]]` đã hết hiệu lực từ `10/05/2026`), `[[sources/11-2024-tt-bct]]`, `[[sources/24-2026-tt-bct]]` |\n| **Điều 6 (Quy trình)** | Kiểm tra xuất xứ đối với **hàng hóa nhập khẩu phải nộp chứng từ chứng nhận xuất xứ**: đối chiếu quy trình tiếp nhận, kiểm tra chứng từ tại **Khoản 1, Khoản 2 và Khoản 4 Điều 13** `[[sources/467-qd-chq-2025]]` | Tạo vòng kiểm soát liên thông giữa khâu thông quan (`467/QĐ-CHQ`) và khâu sau thông quan (`1828/QĐ-CHQ`) |\n| **Điều 7 (Quy trình)** | Phân công trách nhiệm tổ chức thực hiện đối với **Chi cục Hải quan khu vực**, **Ban Giám sát quản lý về hải quan (Ban GSQL)**, **Ban Quản lý rủi ro (Ban QLRR)**, **Ban Công nghệ thông tin và Thống kê hải quan (Ban CNTT&TKHQ)** và **Chi cục Kiểm tra sau thông quan (Chi cục KTSTQ)** | Gắn trách nhiệm đồng bộ dữ liệu rủi ro và kết quả phúc tập giữa cấp Chi cục khu vực và các Ban chuyên môn thuộc Cục Hải quan |",
    "tags": [
     "xuat-xu",
     "kiem-tra-sau-thong-quan",
@@ -94950,7 +95099,7 @@
    "loai_trang": "sources",
    "tieu_de": "Quyết định 1828/QĐ-CHQ — Quy trình kiểm tra xuất xứ hàng hóa XNK sau khi đã được thông quan",
    "muc": "Tình trạng hiệu lực & Liên kết văn bản",
-   "noi_dung": "- **Mốc hiệu lực:** Bắt đầu có hiệu lực thi hành từ **`15/12/2026`** (Điều 2).\n- **Khung pháp lý & quy trình liên kết:** `[[sources/33-2023-tt-btc]]` (bao gồm Khoản 10 Điều 15 được bổ sung bởi `[[sources/124-2026-tt-btc]]`), `[[sources/467-qd-chq-2025]]` (quy trình kiểm tra xuất xứ trong thông quan), và các Thông tư quy tắc xuất xứ FTA như `[[sources/05-2022-tt-bct]]`, `[[sources/11-2020-tt-bct]]`, `[[sources/11-2024-tt-bct]]`, `[[sources/24-2026-tt-bct]]`.",
+   "noi_dung": "- **Mốc hiệu lực:** Bắt đầu có hiệu lực thi hành từ **`15/12/2026`** (Điều 2).\n- **Khung pháp lý & quy trình liên kết:** `[[sources/33-2023-tt-btc]]` (bao gồm Khoản 10 Điều 15 được bổ sung bởi `[[sources/124-2026-tt-btc]]`), `[[sources/467-qd-chq-2025]]` (quy trình kiểm tra xuất xứ trong thông quan), và các Thông tư quy tắc xuất xứ FTA như `[[sources/05-2022-tt-bct]]`, `[[sources/14-2026-tt-bct]]` (thay thế `[[sources/11-2020-tt-bct]]` hết hiệu lực từ `10/05/2026`), `[[sources/11-2024-tt-bct]]`, `[[sources/24-2026-tt-bct]]`.",
    "tags": [
     "xuat-xu",
     "kiem-tra-sau-thong-quan",
@@ -99446,12 +99595,14 @@
    "van_ban_lien_quan": [
     {
      "so_hieu": "20/2017/TT-BYT",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC",
      "hieu_luc_tu": "2017-07-01",
-     "het_hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2026-07-16",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "18/2026/TT-BYT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2017-tt-byt-24490.htm"
     }
    ],
@@ -99464,7 +99615,7 @@
    "loai_trang": "sources",
    "tieu_de": "20/2017/TT-BYT — Quy định chi tiết một số điều của Luật Dược và Nghị định hướng dẫn về thuốc và nguyên liệu làm thuốc phải kiểm soát đặc biệt",
    "muc": "Tình trạng hiệu lực",
-   "noi_dung": "- **Tình trạng hiện hành:** Còn hiệu lực (`CON_HIEU_LUC`) trong hồ sơ sổ đăng ký kể từ ngày **01/07/2017** theo khoản 1 Điều 19.\n- **Lưu ý rà soát pháp lý nền:** Nghị định `54/2017/NĐ-CP` (được dẫn trong tiêu đề Thông tư) đã hết hiệu lực và được thay thế bởi Nghị định [[sources/163-2025-nd-cp]] thi hành Luật Dược sửa đổi; đồng thời một số danh mục dược chất kiểm soát đặc biệt và quy định quản lý dược đã được Bộ Y tế cập nhật qua các thông tư chuyên ngành về sau (như `27-2018-tt-byt`, `01-2026-tt-byt`). Khi tra cứu danh mục hợp chất mới bổ sung cần đối chiếu thêm văn bản hiện hành của Bộ Y tế.\n- **Văn bản bị thay thế (khoản 2 Điều 19):** Thông tư `19-2014-tt-byt` ngày 02/06/2014 hết hiệu lực từ ngày 01/07/2017.",
+   "noi_dung": "- **Tình trạng hiện hành:** Hết hiệu lực (`HET_HIEU_LUC`) toàn bộ từ ngày **16/07/2026** theo `điểm a khoản 4 Điều 16` Thông tư [[sources/18-2026-tt-byt]] (hiệu lực 01/07/2017 – 15/07/2026; một số nội dung quản lý Etomidate, Carisoprodol giai đoạn 01/06/2026–15/07/2026 thực hiện chuyển tiếp theo khoản 1 Điều 17 `[[sources/18-2026-tt-byt]]`).\n- **Lưu ý rà soát pháp lý nền:** Nghị định `54/2017/NĐ-CP` (được dẫn trong tiêu đề Thông tư) đã hết hiệu lực và được thay thế bởi Nghị định [[sources/163-2025-nd-cp]] thi hành Luật Dược sửa đổi; đồng thời `20/2017/TT-BYT` và thông tư sửa đổi [[sources/27-2024-tt-byt]] đã được thay thế hoàn toàn bởi Thông tư [[sources/18-2026-tt-byt]] kể từ ngày `16/07/2026`.\n- **Văn bản bị thay thế (khoản 2 Điều 19):** Thông tư `19-2014-tt-byt` ngày 02/06/2014 hết hiệu lực từ ngày 01/07/2017.",
    "tags": [],
    "confidence": "high",
    "van_ban_lien_quan": [
@@ -99479,6 +99630,18 @@
      ],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=189761"
+    },
+    {
+     "so_hieu": "20/2017/TT-BYT",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2017-07-01",
+     "het_hieu_luc_tu": "2026-07-16",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "18/2026/TT-BYT"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2017-tt-byt-24490.htm"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -99516,7 +99679,7 @@
    "loai_trang": "sources",
    "tieu_de": "20/2017/TT-BYT — Quy định chi tiết một số điều của Luật Dược và Nghị định hướng dẫn về thuốc và nguyên liệu làm thuốc phải kiểm soát đặc biệt",
    "muc": "Quan hệ với văn bản khác",
-   "noi_dung": "- **Văn bản luật và nghị định nền:** Luật Dược [[sources/105-2016-qh13]], Nghị định `54/2017/NĐ-CP` (nay thay thế bởi Nghị định [[sources/163-2025-nd-cp]]).\n- **Văn bản tiền nhiệm:** Thay thế Thông tư `19-2014-tt-byt`.\n- **Liên kết khái niệm:** [[concepts/thuoc-theo-luat-duoc-2016]], [[concepts/hoa-chat-tien-chat-cas-xnk]], [[concepts/kiem-tra-chuyen-nganh]], [[concepts/thu-tuc-hai-quan-xnk]].",
+   "noi_dung": "- **Văn bản luật và nghị định nền:** Luật Dược [[sources/105-2016-qh13]], Nghị định `54/2017/NĐ-CP` (nay thay thế bởi Nghị định [[sources/163-2025-nd-cp]]).\n- **Văn bản tiền nhiệm:** Thay thế Thông tư `19-2014-tt-byt`.\n- **Văn bản sửa đổi & thay thế:** Được sửa đổi bởi [[sources/27-2024-tt-byt]] (`30/01/2025`); bị bãi bỏ toàn bộ từ `16/07/2026` theo `điểm a khoản 4 Điều 16` Thông tư [[sources/18-2026-tt-byt]].\n- **Liên kết khái niệm:** [[concepts/thuoc-theo-luat-duoc-2016]], [[concepts/hoa-chat-tien-chat-cas-xnk]], [[concepts/kiem-tra-chuyen-nganh]], [[concepts/thu-tuc-hai-quan-xnk]].",
    "tags": [],
    "confidence": "high",
    "van_ban_lien_quan": [
@@ -99542,10 +99705,21 @@
    "loai_trang": "sources",
    "tieu_de": "20/2017/TT-BYT — Quy định chi tiết một số điều của Luật Dược và Nghị định hướng dẫn về thuốc và nguyên liệu làm thuốc phải kiểm soát đặc biệt",
    "muc": "Câu hỏi mở / Điểm lưu ý tra cứu",
-   "noi_dung": "- Cần đối chiếu thêm danh mục cập nhật của Bộ Y tế (theo các thông tư sửa đổi danh mục chất kiểm soát đặc biệt và quy định hướng dẫn Nghị định [[sources/163-2025-nd-cp]]) để không bỏ sót dược chất hoặc tiền chất dùng làm thuốc mới phát sinh sau năm 2017.",
+   "noi_dung": "- Đã hết hiệu lực toàn bộ từ `16/07/2026`; khi tra cứu quy định kiểm soát đặc biệt đối với thuốc và nguyên liệu làm thuốc hiện hành cần đối chiếu trực tiếp [[sources/18-2026-tt-byt]] (kèm [[sources/3235-qd-byt-2024]] đang tiếp tục hiệu lực chuyển tiếp theo khoản 2 Điều 17 `18/2026/TT-BYT`).",
    "tags": [],
    "confidence": "high",
-   "van_ban_lien_quan": [],
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "18/2026/TT-BYT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-16",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2026-tt-byt-469674.htm"
+    }
+   ],
    "canh_bao_hieu_luc": false
   },
   {
@@ -107918,6 +108092,7 @@
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [
+      "01/2026/TT-BCT",
       "26/2026/TT-BCT",
       "48/2026/TT-BCT"
      ],
@@ -108024,6 +108199,7 @@
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [
+      "01/2026/TT-BCT",
       "26/2026/TT-BCT",
       "48/2026/TT-BCT"
      ],
@@ -115034,6 +115210,7 @@
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [
+      "01/2026/TT-BCT",
       "26/2026/TT-BCT",
       "48/2026/TT-BCT"
      ],
@@ -116270,22 +116447,26 @@
    "van_ban_lien_quan": [
     {
      "so_hieu": "27/2024/TT-BYT",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC",
      "hieu_luc_tu": "2025-01-30",
-     "het_hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2026-07-16",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "18/2026/TT-BYT"
+     ],
      "nguon_a": "https://chinhphu.vn/?pageid=27160&docid=211680"
     },
     {
      "so_hieu": "20/2017/TT-BYT",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC",
      "hieu_luc_tu": "2017-07-01",
-     "het_hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2026-07-16",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "18/2026/TT-BYT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2017-tt-byt-24490.htm"
     },
     {
@@ -116320,7 +116501,7 @@
    "loai_trang": "sources",
    "tieu_de": "Thông tư 27/2024/TT-BYT — Sửa đổi, bổ sung một số điều của Thông tư số 20/2017/TT-BYT quy định chi tiết một số điều của Luật Dược và Nghị định số 54/2017/NĐ-CP về thuốc và nguyên liệu làm thuốc phải kiểm soát đặc biệt",
    "muc": "Thông tin pháp lý",
-   "noi_dung": "| Thuộc tính | Giá trị |\n| --- | --- |\n| **Số hiệu** | `27/2024/TT-BYT` |\n| **Cơ quan ban hành** | Bộ Y tế (Thứ trưởng Đỗ Xuân Tuyên ký thay Bộ trưởng) |\n| **Ngày ban hành** | `01/11/2024` |\n| **Ngày có hiệu lực** | `30/01/2025` (`Điều 3`) |\n| **Tình trạng trong sổ & thực tế** | Sổ đăng ký (`đối chiếu 25/11/2026`) hiện ghi `CON_HIEU_LUC`; **tuy nhiên tại `điểm b khoản 4 Điều 16` Thông tư `[[sources/18-2026-tt-byt]]` (có hiệu lực từ `16/07/2026`) quy định `27/2024/TT-BYT` cùng `[[sources/20-2017-tt-byt]]` hết hiệu lực thi hành kể từ ngày `16/07/2026`** *(riêng `[[sources/3235-qd-byt-2024]]` tiếp tục có hiệu lực thi hành theo `khoản 2 Điều 17` `18/2026/TT-BYT`)* |\n| **Phạm vi kết cấu** | **5 Điều + 1 Phụ lục** gồm `4` mẫu sửa đổi *(tệp `.dieu.jsonl` có **`13` mục** do bóc tách riêng từng khoản của `Điều 1` từ khoản 1–9 cộng `Điều 2–5`)* |",
+   "noi_dung": "| Thuộc tính | Giá trị |\n| --- | --- |\n| **Số hiệu** | `27/2024/TT-BYT` |\n| **Cơ quan ban hành** | Bộ Y tế (Thứ trưởng Đỗ Xuân Tuyên ký thay Bộ trưởng) |\n| **Ngày ban hành** | `01/11/2024` |\n| **Ngày có hiệu lực** | `30/01/2025` (`Điều 3`) |\n| **Tình trạng trong sổ & thực tế** | Đã cập nhật đồng bộ `HET_HIEU_LUC` kể từ ngày **`16/07/2026`** theo `điểm b khoản 4 Điều 16` Thông tư `[[sources/18-2026-tt-byt]]` (cùng `[[sources/20-2017-tt-byt]]`; riêng `[[sources/3235-qd-byt-2024]]` tiếp tục có hiệu lực thi hành theo `khoản 2 Điều 17` `18/2026/TT-BYT`) |\n| **Phạm vi kết cấu** | **5 Điều + 1 Phụ lục** gồm `4` mẫu sửa đổi *(tệp `.dieu.jsonl` có **`13` mục** do bóc tách riêng từng khoản của `Điều 1` từ khoản 1–9 cộng `Điều 2–5`)* |",
    "tags": [
     "xnk",
     "duoc-pham",
@@ -116333,12 +116514,14 @@
    "van_ban_lien_quan": [
     {
      "so_hieu": "27/2024/TT-BYT",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC",
      "hieu_luc_tu": "2025-01-30",
-     "het_hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2026-07-16",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "18/2026/TT-BYT"
+     ],
      "nguon_a": "https://chinhphu.vn/?pageid=27160&docid=211680"
     },
     {
@@ -116381,7 +116564,7 @@
    "loai_trang": "sources",
    "tieu_de": "Thông tư 27/2024/TT-BYT — Sửa đổi, bổ sung một số điều của Thông tư số 20/2017/TT-BYT quy định chi tiết một số điều của Luật Dược và Nghị định số 54/2017/NĐ-CP về thuốc và nguyên liệu làm thuốc phải kiểm soát đặc biệt",
    "muc": "Tình trạng hiệu lực & Liên kết văn bản",
-   "noi_dung": "- **Chuỗi thay thế quy định dược phẩm kiểm soát đặc biệt:**\n  1. `[[sources/20-2017-tt-byt]]` (Thông tư gốc, đã hết hiệu lực thi hành kể từ `16/07/2026` theo `điểm a khoản 4 Điều 16` `18/2026/TT-BYT`).\n  2. `27/2024/TT-BYT` (sửa đổi `20/2017/TT-BYT`, hiệu lực `30/01/2025`) + `[[sources/3235-qd-byt-2024]]` (tách riêng Danh mục chất cấm).\n  3. **`[[sources/18-2026-tt-byt]]`** (hiệu lực từ **`16/07/2026`**): `khoản 4 Điều 16` quy định các văn bản hết hiệu lực thi hành kể từ ngày `16/07/2026` gồm `[[sources/20-2017-tt-byt]]` (`điểm a`) và `27/2024/TT-BYT` (`điểm b`); đồng thời `khoản 2 Điều 17` chuyển tiếp `[[sources/3235-qd-byt-2024]]` tiếp tục có hiệu lực thi hành cho tới khi có Quyết định ban hành danh mục thay thế.\n- **Ghi chú mở cho sổ đăng ký (`Open question`):** Tệp `registry/van-ban/27-2024-tt-byt.yaml` (đối chiếu `25/11/2026`) vẫn đang để `tinh_trang: CON_HIEU_LUC`; cần rà soát cập nhật sang `HET_HIEU_LUC` theo `điểm b khoản 4 Điều 16` của `[[sources/18-2026-tt-byt]]` ở đợt bảo trì sổ sau.",
+   "noi_dung": "- **Chuỗi thay thế quy định dược phẩm kiểm soát đặc biệt:**\n  1. `[[sources/20-2017-tt-byt]]` (Thông tư gốc, đã hết hiệu lực thi hành kể từ `16/07/2026` theo `điểm a khoản 4 Điều 16` `18/2026/TT-BYT`).\n  2. `27/2024/TT-BYT` (sửa đổi `20/2017/TT-BYT`, hiệu lực `30/01/2025`) + `[[sources/3235-qd-byt-2024]]` (tách riêng Danh mục chất cấm).\n  3. **`[[sources/18-2026-tt-byt]]`** (hiệu lực từ **`16/07/2026`**): `khoản 4 Điều 16` quy định các văn bản hết hiệu lực thi hành kể từ ngày `16/07/2026` gồm `[[sources/20-2017-tt-byt]]` (`điểm a`) và `27/2024/TT-BYT` (`điểm b`); đồng thời `khoản 2 Điều 17` chuyển tiếp `[[sources/3235-qd-byt-2024]]` tiếp tục có hiệu lực thi hành cho tới khi có Quyết định ban hành danh mục thay thế.\n- **Trạng thái sổ đăng ký:** Tệp `registry/van-ban/27-2024-tt-byt.yaml` (cùng `20-2017-tt-byt.yaml` và cạnh `bai_bo` trên `18-2026-tt-byt.yaml`) đã đồng bộ `HET_HIEU_LUC` (`het_hieu_luc_tu: 2026-07-16`).",
    "tags": [
     "xnk",
     "duoc-pham",
@@ -116404,22 +116587,26 @@
     },
     {
      "so_hieu": "27/2024/TT-BYT",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC",
      "hieu_luc_tu": "2025-01-30",
-     "het_hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2026-07-16",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "18/2026/TT-BYT"
+     ],
      "nguon_a": "https://chinhphu.vn/?pageid=27160&docid=211680"
     },
     {
      "so_hieu": "20/2017/TT-BYT",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC",
      "hieu_luc_tu": "2017-07-01",
-     "het_hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2026-07-16",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "18/2026/TT-BYT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2017-tt-byt-24490.htm"
     }
    ],
@@ -117708,7 +117895,7 @@
    "loai_trang": "sources",
    "tieu_de": "NĐ 273/2026/NĐ-CP — Quy định về quản lý hải quan, thủ tục hải quan, kiểm tra, giám sát hải quan đối với hoạt động kinh doanh hàng miễn thuế",
    "muc": "Summary",
-   "noi_dung": "**Nghị định 273/2026/NĐ-CP** do Phó Thủ tướng Chính phủ Nguyễn Văn Thắng ký ban hành ngày **07/07/2026**, có hiệu lực thi hành kể từ ngày **21/08/2026**, quy định về quản lý hải quan, thủ tục hải quan, kiểm tra, giám sát hải quan đối với hoạt động **kinh doanh hàng miễn thuế** tại Việt Nam.\n\nVăn bản gồm **3 chương, 22 điều và 3 Phụ lục** (66 trang PDF ký số `273_2026_ND_CP_07_07_2026.pdf`), thay thế toàn bộ **Nghị định 100-2020-NĐ-CP** ngày 28/08/2020 về kinh doanh hàng miễn thuế và thay thế biểu mẫu tại Phụ lục III **Nghị định 181/2025/NĐ-CP** ([[sources/181-2025-nd-cp]]) bằng Mẫu số `09/BKHH` Phụ lục III Nghị định này: **(1)** Quy định nguyên tắc quản lý hàng hóa tạm nhập khẩu từ nước ngoài, khu phi thuế quan, kho ngoại quan và hàng hóa từ nội địa đưa vào bán tại cửa hàng miễn thuế, bắt buộc dán tem **\"VIET NAM DUTY NOT PAID\"** do Bộ Tài chính phát hành đối với thuốc lá, xì gà, rượu, bia và cho phép khai thác thông tin người mua từ **Cơ sở dữ liệu quốc gia về dân cư** thay cho việc xuất trình bản giấy (Điều 3–6); **(2)** Điện tử hóa toàn diện thủ tục đưa hàng vào/ra, luân chuyển giữa các kho chứa hàng miễn thuế – cửa hàng miễn thuế – tàu bay quốc tế, bán hàng miễn thuế trực tuyến, bán cho khách xuất cảnh nhận hàng ở nước ngoài, chuyển tiêu thụ nội địa/tái xuất (riêng thuốc lá cấm chuyển tiêu thụ nội địa) với thời hạn phản hồi trên hệ thống xử lý dữ liệu điện tử hải quan trong **02 giờ làm việc** (Điều 7–18); và **(3)** Chuẩn hóa chế độ **báo cáo quyết toán** định kỳ hằng năm theo nguyên tắc **nhập – xuất – tồn kho** chậm nhất vào **ngày thứ 90 kể từ ngày kết thúc năm tài chính** (Điều 19). **Hiện đang còn hiệu lực** (`CON_HIEU_LUC`).",
+   "noi_dung": "**Nghị định 273/2026/NĐ-CP** do Phó Thủ tướng Chính phủ Nguyễn Văn Thắng ký ban hành ngày **07/07/2026**, có hiệu lực thi hành kể từ ngày **21/08/2026**, quy định về quản lý hải quan, thủ tục hải quan, kiểm tra, giám sát hải quan đối với hoạt động **kinh doanh hàng miễn thuế** tại Việt Nam.\n\nVăn bản gồm **3 chương, 23 điều và 3 Phụ lục** (66 trang PDF ký số `273_2026_ND_CP_07_07_2026.pdf`), thay thế toàn bộ **Nghị định 100-2020-NĐ-CP** ngày 28/08/2020 về kinh doanh hàng miễn thuế và thay thế biểu mẫu tại Phụ lục III **Nghị định 181/2025/NĐ-CP** ([[sources/181-2025-nd-cp]]) bằng Mẫu số `09/BKHH` Phụ lục III Nghị định này: **(1)** Quy định nguyên tắc quản lý hàng hóa tạm nhập khẩu từ nước ngoài, khu phi thuế quan, kho ngoại quan và hàng hóa từ nội địa đưa vào bán tại cửa hàng miễn thuế, bắt buộc dán tem **\"VIET NAM DUTY NOT PAID\"** do Bộ Tài chính phát hành đối với thuốc lá, xì gà, rượu, bia và cho phép khai thác thông tin người mua từ **Cơ sở dữ liệu quốc gia về dân cư** thay cho việc xuất trình bản giấy (Điều 3–6); **(2)** Điện tử hóa toàn diện thủ tục đưa hàng vào/ra, luân chuyển giữa các kho chứa hàng miễn thuế – cửa hàng miễn thuế – tàu bay quốc tế, bán hàng miễn thuế trực tuyến, bán cho khách xuất cảnh nhận hàng ở nước ngoài, chuyển tiêu thụ nội địa/tái xuất (riêng thuốc lá cấm chuyển tiêu thụ nội địa) với thời hạn phản hồi trên hệ thống xử lý dữ liệu điện tử hải quan trong **02 giờ làm việc** (Điều 7–18); và **(3)** Chuẩn hóa chế độ **báo cáo quyết toán** định kỳ hằng năm theo nguyên tắc **nhập – xuất – tồn kho** chậm nhất vào **ngày thứ 90 kể từ ngày kết thúc năm tài chính** (Điều 19). **Hiện đang còn hiệu lực** (`CON_HIEU_LUC`).",
    "tags": [
     "nghi-dinh",
     "btc",
@@ -117789,8 +117976,8 @@
    "duong_dan": "wiki/sources/273-2026-nd-cp.md",
    "loai_trang": "sources",
    "tieu_de": "NĐ 273/2026/NĐ-CP — Quy định về quản lý hải quan, thủ tục hải quan, kiểm tra, giám sát hải quan đối với hoạt động kinh doanh hàng miễn thuế",
-   "muc": "Cấu trúc (3 chương, 22 điều và 3 Phụ lục)",
-   "noi_dung": "| Chương / Phần | Nội dung | Điều | Trang PDF |\n|---|---|---|---|\n| **Chương I** | **Quy định chung** (Phạm vi điều chỉnh, 10 nhóm đối tượng áp dụng, nguyên tắc quản lý hàng miễn thuế và dán tem *\"VIET NAM DUTY NOT PAID\"*, 4 nhóm đồng tiền giao dịch, đối tượng và điều kiện mua hàng miễn thuế, định lượng mua hàng miễn thuế) | Điều 1 – 6 | Trang 1 – 6 |\n| **Chương II** | **Thủ tục hải quan, kiểm tra, giám sát hải quan đối với hoạt động kinh doanh hàng miễn thuế** (Đưa hàng vào cửa hàng/kho miễn thuế; luân chuyển giữa kho – cửa hàng – tàu bay; bán hàng cho khách xuất/quá/nhập cảnh, đối tượng ưu đãi miễn trừ, thuyền viên tàu biển quốc tế; bán trực tuyến; giao hàng ở nước ngoài; chuyển tiêu thụ nội địa/tái xuất; tiêu hủy, hàng mẫu/thử, túi bao bì; quản lý tiền mặt ra/vào khu cách ly; báo cáo quyết toán nhập – xuất – tồn trong 90 ngày; trách nhiệm người mua và phối hợp cảng/cửa khẩu) | Điều 7 – 21 | Trang 6 – 27 |\n| **Chương III** | **Điều khoản thi hành** (Hiệu lực thi hành từ ngày 21/08/2026, bãi bỏ NĐ `100-2020-NĐ-CP`, thay thế biểu mẫu Phụ lục III NĐ 181/2025/NĐ-CP) | Điều 22 | Trang 27 – 28 |\n| **Phụ lục I – III** | **Phụ lục I:** Vị trí dán tem *\"VIET NAM DUTY NOT PAID\"*; **Phụ lục II:** Các chỉ tiêu thông tin điện tử gửi hệ thống xử lý dữ liệu điện tử hải quan (Mẫu số 01 – Mẫu số 15); **Phụ lục III:** Các biểu mẫu bản giấy dùng khi hệ thống gặp sự cố và biên bản kiểm tra (từ Mẫu số `01/PTBHVĐM` đến Mẫu số `11/BBKT`) | 3 Phụ lục | Trang 29 – 66 |",
+   "muc": "Cấu trúc (3 chương, 23 điều và 3 Phụ lục)",
+   "noi_dung": "| Chương / Phần | Nội dung | Điều | Trang PDF |\n|---|---|---|---|\n| **Chương I** | **Quy định chung** (Phạm vi điều chỉnh, 10 nhóm đối tượng áp dụng, nguyên tắc quản lý hàng miễn thuế và dán tem *\"VIET NAM DUTY NOT PAID\"*, 4 nhóm đồng tiền giao dịch, đối tượng và điều kiện mua hàng miễn thuế, định lượng mua hàng miễn thuế) | Điều 1 – 6 | Trang 1 – 6 |\n| **Chương II** | **Thủ tục hải quan, kiểm tra, giám sát hải quan đối với hoạt động kinh doanh hàng miễn thuế** (Đưa hàng vào cửa hàng/kho miễn thuế; luân chuyển giữa kho – cửa hàng – tàu bay; bán hàng cho khách xuất/quá/nhập cảnh, đối tượng ưu đãi miễn trừ, thuyền viên tàu biển quốc tế; bán trực tuyến; giao hàng ở nước ngoài; chuyển tiêu thụ nội địa/tái xuất; tiêu hủy, hàng mẫu/thử, túi bao bì; quản lý tiền mặt ra/vào khu cách ly; báo cáo quyết toán nhập – xuất – tồn trong 90 ngày; trách nhiệm người mua và phối hợp cảng/cửa khẩu) | Điều 7 – 21 | Trang 6 – 27 |\n| **Chương III** | **Điều khoản thi hành** (Hiệu lực thi hành từ ngày 21/08/2026, bãi bỏ NĐ `100-2020-NĐ-CP`, thay thế biểu mẫu Phụ lục III NĐ 181/2025/NĐ-CP; trách nhiệm thi hành của Bộ Tài chính, doanh nghiệp và các bộ, ngành, địa phương) | Điều 22 – 23 | Trang 27 – 28 |\n| **Phụ lục I – III** | **Phụ lục I:** Vị trí dán tem *\"VIET NAM DUTY NOT PAID\"*; **Phụ lục II:** Các chỉ tiêu thông tin điện tử gửi hệ thống xử lý dữ liệu điện tử hải quan (Mẫu số 01 – Mẫu số 15); **Phụ lục III:** Các biểu mẫu bản giấy dùng khi hệ thống gặp sự cố và biên bản kiểm tra (từ Mẫu số `01/PTBHVĐM` đến Mẫu số `11/BBKT`) | 3 Phụ lục | Trang 29 – 66 |",
    "tags": [
     "nghi-dinh",
     "btc",
@@ -118150,7 +118337,7 @@
    "loai_trang": "sources",
    "tieu_de": "NĐ 273/2026/NĐ-CP — Quy định về quản lý hải quan, thủ tục hải quan, kiểm tra, giám sát hải quan đối với hoạt động kinh doanh hàng miễn thuế",
    "muc": "Notes",
-   "noi_dung": "- Đã đọc và trích xuất nguyên văn từ tệp PDF ký số bậc A trên Cổng thông tin điện tử Hải quan (`raw/download/files.customs.gov.vn/273-2026-nd-cp.pdf`, 66 trang, 3 chương, 22 điều và 3 Phụ lục, Phó Thủ tướng Nguyễn Văn Thắng ký ngày 07/07/2026, ký số Văn phòng Chính phủ ngày 08/07/2026 16:55:00 +07:00, SHA-256 `9c72fcf8b95f57f889439ded604be6a732793b05d9c8ce016539970498dbe825`) bằng OCR `pdftoppm` + `tesseract -l vie`.\n- Đã cập nhật đầy đủ `xac_minh.dieu_khoan` và `toan_van` trong `registry/van-ban/273-2026-nd-cp.yaml`.",
+   "noi_dung": "- Đã đọc và trích xuất nguyên văn từ tệp PDF ký số bậc A trên Cổng thông tin điện tử Hải quan (`raw/download/files.customs.gov.vn/273-2026-nd-cp.pdf`, 66 trang, 3 chương, 23 điều và 3 Phụ lục, Phó Thủ tướng Nguyễn Văn Thắng ký ngày 07/07/2026, ký số Văn phòng Chính phủ ngày 08/07/2026 16:55:00 +07:00, SHA-256 `9c72fcf8b95f57f889439ded604be6a732793b05d9c8ce016539970498dbe825`) bằng OCR `pdftoppm` + `tesseract -l vie`.\n- Đã cập nhật đầy đủ `xac_minh.dieu_khoan` và `toan_van` trong `registry/van-ban/273-2026-nd-cp.yaml`.",
    "tags": [
     "nghi-dinh",
     "btc",
@@ -122635,7 +122822,7 @@
    "loai_trang": "sources",
    "tieu_de": "TT 29/2020/TT-BYT — Sửa đổi, bổ sung và bãi bỏ một số văn bản QPPL của Bộ Y tế (mỹ phẩm, dược, ATTP)",
    "muc": "Cấu trúc văn bản (05 Điều, 06 Phụ lục)",
-   "noi_dung": "| Điều / Khoản / Phụ lục | Nội dung chính |\n|---|---|\n| **Điều 1 (11 khoản)** | Sửa đổi, bổ sung nhiều thông tư trong các lĩnh vực mỹ phẩm (`06/2011/TT-BYT`), kiểm soát thuốc đặc biệt (`20/2017/TT-BYT`), thực hành tốt nhà thuốc/phân phối/sản xuất/bảo quản (`02-2018-tt-byt`, `03-2018-tt-byt`, `35-2018-tt-byt`, `36-2018-tt-byt`), đăng ký thuốc (`32-2018-tt-byt`), đấu thầu thuốc (`15-2019-tt-byt`), Methadone (`14-2015-tt-byt`), GMP thực phẩm bảo vệ sức khỏe (`18-2019-tt-byt`), và hàm lượng Tar/Nicotin thuốc lá điếu (`23-2015-tt-byt`) |\n| **Điều 2 (kèm Phụ lục 6)** | Bãi bỏ toàn bộ **28 văn bản QPPL** (trên 8 lĩnh vực: ATTP, dược – mỹ phẩm, kế hoạch tài chính, KH&CN, tổ chức cán bộ, trang thiết bị y tế, môi trường y tế, bà mẹ trẻ em) và bãi bỏ một phần **02 văn bản QPPL** |\n| **Điều 3 – Điều 5** | Hiệu lực thi hành (`15/02/2021` và `01/01/2021`), điều khoản chuyển tiếp giải quyết hồ sơ cũ và nộp trực tuyến, trách nhiệm thi hành |\n| **Phụ lục 1 – Phụ lục 5** | `PL 1`: Mẫu Phiếu công bố sản phẩm mỹ phẩm `01-MP`; `PL 2`: `Mẫu 13/TT` công bố tiêu chuẩn GMP/tá dược; `PL 3`: `Phụ lục IIa` tiêu chuẩn WHO-GMP cho tá dược; `PL 4–5`: Phụ lục đấu thầu thuốc bổ sung cho `15-2019-tt-byt` |\n| **Phụ lục 6** | Danh mục 28 văn bản bị bãi bỏ toàn bộ (trong đó đáng chú ý có `32-2019-tt-byt`, `44-2014-tt-byt`, `13-2015-tt-byt`, `11-2013-tt-byt`, `13-2014-ttlt-byt-bnnptnt-bct`) và 02 văn bản bãi bỏ một phần (phần lớn `52-2015-tt-byt` — chỉ giữ lại quy định về Giấy chứng nhận Y tế đối với thực phẩm xuất/nhập khẩu; và mục `6.9` phần `6` Quyết định số 46 năm `2007` về giới hạn `B. cereus`) |",
+   "noi_dung": "| Điều / Khoản / Phụ lục | Nội dung chính |\n|---|---|\n| **Điều 1 (11 khoản)** | Sửa đổi, bổ sung nhiều thông tư trong các lĩnh vực mỹ phẩm (`06/2011/TT-BYT`), kiểm soát thuốc đặc biệt (`20/2017/TT-BYT`, đã `HET_HIEU_LUC` từ `16/07/2026` theo [[sources/18-2026-tt-byt]]), thực hành tốt nhà thuốc/phân phối/sản xuất/bảo quản (`02-2018-tt-byt`, `03-2018-tt-byt`, `35-2018-tt-byt`, `36-2018-tt-byt`), đăng ký thuốc (`32-2018-tt-byt`), đấu thầu thuốc (`15-2019-tt-byt`), Methadone (`14-2015-tt-byt`), GMP thực phẩm bảo vệ sức khỏe (`18-2019-tt-byt`), và hàm lượng Tar/Nicotin thuốc lá điếu (`23-2015-tt-byt`) |\n| **Điều 2 (kèm Phụ lục 6)** | Bãi bỏ toàn bộ **28 văn bản QPPL** (trên 8 lĩnh vực: ATTP, dược – mỹ phẩm, kế hoạch tài chính, KH&CN, tổ chức cán bộ, trang thiết bị y tế, môi trường y tế, bà mẹ trẻ em) và bãi bỏ một phần **02 văn bản QPPL** |\n| **Điều 3 – Điều 5** | Hiệu lực thi hành (`15/02/2021` và `01/01/2021`), điều khoản chuyển tiếp giải quyết hồ sơ cũ và nộp trực tuyến, trách nhiệm thi hành |\n| **Phụ lục 1 – Phụ lục 5** | `PL 1`: Mẫu Phiếu công bố sản phẩm mỹ phẩm `01-MP`; `PL 2`: `Mẫu 13/TT` công bố tiêu chuẩn GMP/tá dược; `PL 3`: `Phụ lục IIa` tiêu chuẩn WHO-GMP cho tá dược; `PL 4–5`: Phụ lục đấu thầu thuốc bổ sung cho `15-2019-tt-byt` |\n| **Phụ lục 6** | Danh mục 28 văn bản bị bãi bỏ toàn bộ (trong đó đáng chú ý có `32-2019-tt-byt`, `44-2014-tt-byt`, `13-2015-tt-byt`, `11-2013-tt-byt`, `13-2014-ttlt-byt-bnnptnt-bct`) và 02 văn bản bãi bỏ một phần (phần lớn `52-2015-tt-byt` — chỉ giữ lại quy định về Giấy chứng nhận Y tế đối với thực phẩm xuất/nhập khẩu; và mục `6.9` phần `6` Quyết định số 46 năm `2007` về giới hạn `B. cereus`) |",
    "tags": [
     "thong-tu",
     "byt",
@@ -122659,12 +122846,14 @@
     },
     {
      "so_hieu": "20/2017/TT-BYT",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC",
      "hieu_luc_tu": "2017-07-01",
-     "het_hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2026-07-16",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "18/2026/TT-BYT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2017-tt-byt-24490.htm"
     }
    ],
@@ -122765,7 +122954,7 @@
    "loai_trang": "sources",
    "tieu_de": "TT 29/2020/TT-BYT — Sửa đổi, bổ sung và bãi bỏ một số văn bản QPPL của Bộ Y tế (mỹ phẩm, dược, ATTP)",
    "muc": "Căn cứ pháp lý & văn bản liên quan",
-   "noi_dung": "- Văn bản được sửa đổi trực tiếp trong sổ đăng ký: [[sources/06-2011-tt-byt]] (`06/2011/TT-BYT`), `20/2017/TT-BYT`.\n- Văn bản hợp nhất quy định quản lý mỹ phẩm hiện hành: [[sources/09-vbhn-byt-2025]] (`09/VBHN-BYT`) và thông tư sửa đổi tiếp sau [[sources/34-2025-tt-byt]] (`34/2025/TT-BYT`).\n- Luật Dược [[sources/105-2016-qh13]], Luật Quản lý ngoại thương [[sources/05-2017-qh14]], Nghị định `54/2017/NĐ-CP` (`HET_HIEU_LUC`), Nghị định `69/2018/NĐ-CP` (`HET_HIEU_LUC`), Nghị định [[sources/15-2018-nd-cp]] (`15/2018/NĐ-CP`).",
+   "noi_dung": "- Văn bản được sửa đổi trực tiếp trong sổ đăng ký: [[sources/06-2011-tt-byt]] (`06/2011/TT-BYT`), [[sources/20-2017-tt-byt]] (`20/2017/TT-BYT`, đã `HET_HIEU_LUC` từ `16/07/2026` — thay thế bởi [[sources/18-2026-tt-byt]]).\n- Văn bản hợp nhất quy định quản lý mỹ phẩm hiện hành: [[sources/09-vbhn-byt-2025]] (`09/VBHN-BYT`) và thông tư sửa đổi tiếp sau [[sources/34-2025-tt-byt]] (`34/2025/TT-BYT`).\n- Luật Dược [[sources/105-2016-qh13]], Luật Quản lý ngoại thương [[sources/05-2017-qh14]], Nghị định `54/2017/NĐ-CP` (`HET_HIEU_LUC`), Nghị định `69/2018/NĐ-CP` (`HET_HIEU_LUC`), Nghị định [[sources/15-2018-nd-cp]] (`15/2018/NĐ-CP`).",
    "tags": [
     "thong-tu",
     "byt",
@@ -122789,12 +122978,14 @@
     },
     {
      "so_hieu": "20/2017/TT-BYT",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC",
      "hieu_luc_tu": "2017-07-01",
-     "het_hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2026-07-16",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "18/2026/TT-BYT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-20-2017-tt-byt-24490.htm"
     },
     {
@@ -144673,6 +144864,7 @@
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [
+      "01/2026/TT-BCT",
       "26/2026/TT-BCT",
       "48/2026/TT-BCT"
      ],
@@ -144688,7 +144880,7 @@
    "loai_trang": "sources",
    "tieu_de": "Thông tư 38/2025/TT-BCT — Sửa đổi, bổ sung một số quy định về phân cấp thực hiện thủ tục hành chính trong các lĩnh vực thuộc phạm vi quản lý của Bộ Công Thương",
    "muc": "Thông tin pháp lý",
-   "noi_dung": "| Thuộc tính | Giá trị |\n| --- | --- |\n| **Số hiệu** | `38/2025/TT-BCT` |\n| **Cơ quan ban hành** | Bộ Công Thương (Thứ trưởng Phan Thị Thắng ký thay Bộ trưởng) |\n| **Ngày ban hành** | `19/06/2025` |\n| **Ngày có hiệu lực** | `01/07/2025` (`khoản 1 Điều 37`) |\n| **Tình trạng trong sổ & thực tế** | Sổ đăng ký hiện ghi `CON_HIEU_LUC`; **trên thực tế đã bị sửa đổi/bãi bỏ một phần nhiều điều khoản trong năm 2026** bởi `01/2026/TT-BCT`, `15/2026/TT-BCT`, `26/2026/TT-BCT` và `48/2026/TT-BCT` |\n| **Phạm vi kết cấu** | **17 Chương, 37 Điều** *(kèm `Phụ lục I` và `Phụ lục II` dẫn tại `khoản 2 Điều 37` là tệp đính kèm riêng, không in trong bản PDF 32 trang trên `datafiles.chinhphu.vn`)* |",
+   "noi_dung": "| Thuộc tính | Giá trị |\n| --- | --- |\n| **Số hiệu** | `38/2025/TT-BCT` |\n| **Cơ quan ban hành** | Bộ Công Thương (Thứ trưởng Phan Thị Thắng ký thay Bộ trưởng) |\n| **Ngày ban hành** | `19/06/2025` |\n| **Ngày có hiệu lực** | `01/07/2025` (`khoản 1 Điều 37`) |\n| **Tình trạng trong sổ & thực tế** | Sổ đăng ký giữ `CON_HIEU_LUC` đối với các điều khoản còn hiệu lực; **các phần bị sửa đổi/bãi bỏ một phần trong năm 2026** đã đồng bộ cạnh trên sổ với `[[sources/01-2026-tt-bct]]` (`17/01/2026`), `[[sources/26-2026-tt-bct]]` (`29/05/2026`) và `[[sources/48-2026-tt-bct]]` (`05/09/2026`) *(còn `15/2026/TT-BCT` đối chiếu ngoại tuyến qua lời văn `26/2026/TT-BCT` vì chưa nạp sổ)* |\n| **Phạm vi kết cấu** | **17 Chương, 37 Điều** *(kèm `Phụ lục I` và `Phụ lục II` dẫn tại `khoản 2 Điều 37` là tệp đính kèm riêng, không in trong bản PDF 32 trang trên `datafiles.chinhphu.vn`)* |",
    "tags": [
     "xnk",
     "phan-cap-tthc",
@@ -144706,22 +144898,11 @@
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [
+      "01/2026/TT-BCT",
       "26/2026/TT-BCT",
       "48/2026/TT-BCT"
      ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214097&classid=1"
-    },
-    {
-     "so_hieu": "01/2026/TT-BCT",
-     "tinh_trang": "CON_HIEU_LUC",
-     "hieu_luc_tu": "2026-01-17",
-     "het_hieu_luc_tu": null,
-     "hieu_luc_da_doi_chieu": true,
-     "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [
-      "26/2026/TT-BCT"
-     ],
-     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=216719"
     },
     {
      "so_hieu": "26/2026/TT-BCT",
@@ -144734,16 +144915,6 @@
       "48/2026/TT-BCT"
      ],
      "nguon_a": "https://chinhphu.vn/?pageid=27160&docid=218236"
-    },
-    {
-     "so_hieu": "48/2026/TT-BCT",
-     "tinh_trang": "CON_HIEU_LUC",
-     "hieu_luc_tu": "2026-09-05",
-     "het_hieu_luc_tu": null,
-     "hieu_luc_da_doi_chieu": true,
-     "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
-     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2026-tt-bct-470460.htm"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -144805,6 +144976,7 @@
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [
+      "01/2026/TT-BCT",
       "26/2026/TT-BCT",
       "48/2026/TT-BCT"
      ],
@@ -144832,7 +145004,7 @@
    "loai_trang": "sources",
    "tieu_de": "Thông tư 38/2025/TT-BCT — Sửa đổi, bổ sung một số quy định về phân cấp thực hiện thủ tục hành chính trong các lĩnh vực thuộc phạm vi quản lý của Bộ Công Thương",
    "muc": "Căn cứ ban hành & Liên kết văn bản",
-   "noi_dung": "- **Căn cứ ban hành:** Nghị định `146/2025/NĐ-CP`, Nghị định `139/2025/NĐ-CP`, Nghị định `[[sources/40-2025-nd-cp]]`, Nghị quyết `190/2025/QH15` (các văn bản ngoài `40/2025/NĐ-CP` hiện chưa lập trang nguồn wiki riêng).\n- **Văn bản liên quan khác trên wiki:** `[[sources/23-2024-tt-bct]]`, `[[sources/43-2023-tt-bct]]`, `[[sources/26-2026-tt-bct]]`, `[[sources/01-2026-tt-bct]]`, `[[sources/48-2026-tt-bct]]`, `[[sources/12-2018-tt-bct]]` *(hết hiệu lực một phần, còn chuyển tiếp Phụ lục I đến hết `31/12/2026`)*.\n- **Ghi chú mở (Open question cho sổ đăng ký):** Đề xuất xem xét cập nhật trường `tinh_trang` của `registry/van-ban/38-2025-tt-bct.yaml` từ `CON_HIEU_LUC` sang `HET_HIEU_LUC_MOT_PHAN` ở đợt bảo trì sổ tiếp theo.",
+   "noi_dung": "- **Căn cứ ban hành:** Nghị định `146/2025/NĐ-CP`, Nghị định `139/2025/NĐ-CP`, Nghị định `[[sources/40-2025-nd-cp]]`, Nghị quyết `190/2025/QH15` (các văn bản ngoài `40/2025/NĐ-CP` hiện chưa lập trang nguồn wiki riêng).\n- **Văn bản liên quan khác trên wiki:** `[[sources/23-2024-tt-bct]]`, `[[sources/43-2023-tt-bct]]`, `[[sources/26-2026-tt-bct]]`, `[[sources/01-2026-tt-bct]]`, `[[sources/48-2026-tt-bct]]`, `[[sources/12-2018-tt-bct]]` *(hết hiệu lực một phần, còn chuyển tiếp Phụ lục I đến hết `31/12/2026`)*.\n- **Ghi chú đồng bộ sổ đăng ký:** Các cạnh `sua_doi` và `bai_bo` từng phần từ [[sources/01-2026-tt-bct]] (`Điều 7`), [[sources/26-2026-tt-bct]] và [[sources/48-2026-tt-bct]] đã ghi đủ trong `registry/van-ban/`; các chương/điều chưa bị bãi bỏ của `38/2025/TT-BCT` giữ `CON_HIEU_LUC` (riêng `15/2026/TT-BCT` chưa nạp sổ nên chỉ ghi nhận đối chiếu ngoại tuyến).",
    "tags": [
     "xnk",
     "phan-cap-tthc",
@@ -144851,6 +145023,20 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=212924"
+    },
+    {
+     "so_hieu": "38/2025/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "01/2026/TT-BCT",
+      "26/2026/TT-BCT",
+      "48/2026/TT-BCT"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214097&classid=1"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -147606,9 +147792,9 @@
    "van_ban_lien_quan": [
     {
      "so_hieu": "41/2022/TT-BCT",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC",
      "hieu_luc_tu": "2023-02-20",
-     "het_hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2026-05-10",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [
@@ -147638,9 +147824,9 @@
    "van_ban_lien_quan": [
     {
      "so_hieu": "41/2022/TT-BCT",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC",
      "hieu_luc_tu": "2023-02-20",
-     "het_hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2026-05-10",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [
@@ -147658,7 +147844,7 @@
    "loai_trang": "sources",
    "tieu_de": "Thông tư 41/2022/TT-BCT - Sửa đổi Thông tư 11-2020-TT-BCT về Quy tắc xuất xứ EVFTA",
    "muc": "Tình trạng hiệu lực",
-   "noi_dung": "- **Số hiệu**: `41/2022/TT-BCT`\n- **Loại văn bản**: Thông tư (`THONG_TU`)\n- **Cơ quan ban hành**: Bộ Công Thương (Thứ trưởng Trần Quốc Khánh ký thay Bộ trưởng)\n- **Ngày ban hành**: 30/12/2022\n- **Hiệu lực từ**: 20/02/2023 (`CON_HIEU_LUC`)\n- **Bãi bỏ văn bản liên quan**: Bãi bỏ toàn bộ Quyết định số `1949-QĐ-BCT` ngày 24/07/2020 của Bộ trưởng Bộ Công Thương về việc đính chính Thông tư số `11-2020-TT-BCT` (`khoản 2 Điều 2`).",
+   "noi_dung": "- **Số hiệu**: `41/2022/TT-BCT`\n- **Loại văn bản**: Thông tư (`THONG_TU`)\n- **Cơ quan ban hành**: Bộ Công Thương (Thứ trưởng Trần Quốc Khánh ký thay Bộ trưởng)\n- **Ngày ban hành**: 30/12/2022\n- **Hiệu lực:** Từ `20/02/2023` đến hết `09/05/2026`; **đã `HET_HIEU_LUC` toàn bộ từ `10/05/2026`** theo `khoản 2 Điều 42` `[[sources/14-2026-tt-bct]]` (bãi bỏ cùng `[[sources/11-2020-tt-bct]]`).\n- **Bãi bỏ văn bản liên quan**: Bãi bỏ toàn bộ Quyết định số `1949-QĐ-BCT` ngày 24/07/2020 của Bộ trưởng Bộ Công Thương về việc đính chính Thông tư số `11-2020-TT-BCT` (`khoản 2 Điều 2`).",
    "tags": [
     "source",
     "xuat-xu",
@@ -147670,9 +147856,9 @@
    "van_ban_lien_quan": [
     {
      "so_hieu": "41/2022/TT-BCT",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC",
      "hieu_luc_tu": "2023-02-20",
-     "het_hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2026-05-10",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [
@@ -147777,7 +147963,7 @@
    "loai_trang": "sources",
    "tieu_de": "Thông tư 41/2022/TT-BCT - Sửa đổi Thông tư 11-2020-TT-BCT về Quy tắc xuất xứ EVFTA",
    "muc": "Related sources",
-   "noi_dung": "- [[sources/31-2018-nd-cp]]\n- [[sources/05-2017-qh14]]",
+   "noi_dung": "- [[sources/14-2026-tt-bct]]\n- [[sources/11-2020-tt-bct]]\n- [[sources/31-2018-nd-cp]]\n- [[sources/05-2017-qh14]]",
    "tags": [
     "source",
     "xuat-xu",
@@ -147796,7 +147982,7 @@
    "loai_trang": "sources",
    "tieu_de": "Thông tư 41/2022/TT-BCT - Sửa đổi Thông tư 11-2020-TT-BCT về Quy tắc xuất xứ EVFTA",
    "muc": "Open questions",
-   "noi_dung": "- Không phát sinh câu hỏi mở lớn; khi áp dụng PSR EVFTA cho hàng dệt may (`5309`–`5311`, `5907`, `6213`–`6214`) và bút viết (`9608`), cần tra cứu hợp nhất với Thông tư gốc `11-2020-TT-BCT`.",
+   "noi_dung": "- Đã hết hiệu lực toàn bộ từ `10/05/2026` theo `[[sources/14-2026-tt-bct]]` (nội dung sửa đổi `5309–5311`, `5907`, `6213–6214`, `9608` đã được hợp nhất trực tiếp vào Phụ lục II của `[[sources/14-2026-tt-bct]]`); khi tra cứu lịch sử giai đoạn `20/02/2023`–`09/05/2026` đối chiếu hợp nhất với `[[sources/11-2020-tt-bct]]`.",
    "tags": [
     "source",
     "xuat-xu",
@@ -152070,6 +152256,7 @@
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [
+      "01/2026/TT-BCT",
       "26/2026/TT-BCT",
       "48/2026/TT-BCT"
      ],

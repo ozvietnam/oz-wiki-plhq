@@ -191,6 +191,8 @@ flowchart LR
   n_01_2022_TT_BNNPTNT["01/2022/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_26_2018_TT_BNNPTNT["26/2018/TT-BNNPTNT<br/>hết hiệu lực"]
   n_11_2021_TT_BNNPTNT["11/2021/TT-BNNPTNT<br/>hết hiệu lực"]
+  n_01_2026_TT_BCT["01/2026/TT-BCT<br/>còn hiệu lực"]
+  n_38_2025_TT_BCT["38/2025/TT-BCT<br/>còn hiệu lực"]
   n_02_VBHN_BNNPTNT_2021["02/VBHN-BNNPTNT/2021<br/>hết hiệu lực một phần"]
   n_13_2016_TT_BNNPTNT["13/2016/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_18_2018_TT_BNNPTNT["18/2018/TT-BNNPTNT<br/>hết hiệu lực một phần"]
@@ -293,6 +295,9 @@ flowchart LR
   n_1182_Q__BCT["1182/QĐ-BCT<br/>hết hiệu lực một phần"]
   n_18_2017_QH14["18/2017/QH14<br/>còn hiệu lực"]
   n_15_2012_QH13["15/2012/QH13<br/>còn hiệu lực"]
+  n_18_2026_TT_BYT["18/2026/TT-BYT<br/>còn hiệu lực"]
+  n_20_2017_TT_BYT["20/2017/TT-BYT<br/>hết hiệu lực"]
+  n_27_2024_TT_BYT["27/2024/TT-BYT<br/>hết hiệu lực"]
   n_19_2024_TT_BYT["19/2024/TT-BYT<br/>còn hiệu lực"]
   n_14_2018_TT_BYT["14/2018/TT-BYT<br/>hết hiệu lực"]
   n_19_2026_VBHN_TT_BYT["19/2026/VBHN-TT-BYT<br/>còn hiệu lực"]
@@ -314,8 +319,6 @@ flowchart LR
   n_29_2019_TT_BNN["29/2019/TT-BNN<br/>hết hiệu lực"]
   n_26_2026_N__CP["26/2026/NĐ-CP<br/>còn hiệu lực"]
   n_82_2022_N__CP["82/2022/NĐ-CP<br/>hết hiệu lực"]
-  n_27_2024_TT_BYT["27/2024/TT-BYT<br/>còn hiệu lực"]
-  n_20_2017_TT_BYT["20/2017/TT-BYT<br/>còn hiệu lực"]
   n_28_2018_QH14["28/2018/QH14<br/>hết hiệu lực"]
   n_05_2018_TT_BYT["05/2018/TT-BYT<br/>hết hiệu lực"]
   n_28_2026_N__CP["28/2026/NĐ-CP<br/>còn hiệu lực"]
@@ -375,6 +378,7 @@ flowchart LR
   n_01_2021_TT_BL_TBXH -->|thay thế từ 2021-07-18| n_22_2018_TT_BL_TBXH
   n_01_2022_TT_BNNPTNT -->|sửa đổi sửa đổi, bổ sung Điều 7; điểm a khoản 1 và điểm a khoản 2 Điều 10; khoản 2 và khoản 3 Điều 13; điểm đ khoản 1 Điều 15; thay thế Phụ lục II, Phụ lục IV, Phụ lục V bằng Phụ lục XX, Phụ lục XXI, Phụ lục XXII ban hành kèm theo TT 01/2022/TT-BNNPTNT từ 2022-03-04| n_26_2018_TT_BNNPTNT
   n_01_2022_TT_BNNPTNT -->|sửa đổi thay thế Phần A Mục 16 Phụ lục I bằng Phụ lục XXIII ban hành kèm theo TT 01/2022/TT-BNNPTNT từ 2022-03-04| n_11_2021_TT_BNNPTNT
+  n_01_2026_TT_BCT -->|bãi bỏ Điều 7 từ 2026-01-17| n_38_2025_TT_BCT
   n_02_VBHN_BNNPTNT_2021 -->|hợp nhất| n_13_2016_TT_BNNPTNT
   n_02_VBHN_BNNPTNT_2021 -->|hợp nhất| n_18_2018_TT_BNNPTNT
   n_02_VBHN_BNNPTNT_2021 -->|hợp nhất| n_12_2020_TT_BNNPTNT
@@ -464,6 +468,8 @@ flowchart LR
   n_18_2017_QH14 -->|sửa đổi điểm đ khoản 1 Điều 24 (mức phạt tiền tối đa trong lĩnh vực quản lý nhà nước về thủy sản đối với cá nhân là 1.000.000.000 đồng) từ 2019-01-01| n_15_2012_QH13
   n_18_2018_TT_BNNPTNT -->|sửa đổi| n_13_2016_TT_BNNPTNT
   n_18_2018_TT_BNNPTNT -->|bãi bỏ Điều 35 và các Phụ lục XXXVII, XXXVIII, XXXIX từ 2019-02-14| n_13_2016_TT_BNNPTNT
+  n_18_2026_TT_BYT -->|bãi bỏ toàn bộ từ 2026-07-16| n_20_2017_TT_BYT
+  n_18_2026_TT_BYT -->|bãi bỏ toàn bộ từ 2026-07-16| n_27_2024_TT_BYT
   n_19_2024_TT_BYT -->|thay thế từ 2024-11-16| n_14_2018_TT_BYT
   n_19_2026_VBHN_TT_BYT -->|hợp nhất| n_07_2022_TT_BYT
   n_19_2026_VBHN_TT_BYT -->|hợp nhất| n_44_2026_TT_BYT
@@ -846,8 +852,8 @@ flowchart LR
   n_3830_Q__BKHCN["3830/QĐ-BKHCN<br/>còn hiệu lực"]
   n_367_Q__BKHCN["367/QĐ-BKHCN<br/>hết hiệu lực một phần"]
   n_2711_Q__BKHCN["2711/QĐ-BKHCN<br/>hết hiệu lực một phần"]
-  n_41_2022_TT_BCT["41/2022/TT-BCT<br/>còn hiệu lực"]
-  n_11_2020_TT_BCT["11/2020/TT-BCT<br/>còn hiệu lực"]
+  n_41_2022_TT_BCT["41/2022/TT-BCT<br/>hết hiệu lực"]
+  n_11_2020_TT_BCT["11/2020/TT-BCT<br/>hết hiệu lực"]
   n_421_2026_N__CP["421/2026/NĐ-CP<br/>còn hiệu lực"]
   n_181_2025_N__CP["181/2025/NĐ-CP<br/>còn hiệu lực"]
   n_43_2026_NQ_CP["43/2026/NQ-CP<br/>còn hiệu lực"]
@@ -998,8 +1004,8 @@ flowchart LR
   n_136_Q__TCHQ["136/QĐ-TCHQ<br/>hết hiệu lực"]
   n_4286_Q__TCHQ["4286/QĐ-TCHQ<br/>hết hiệu lực"]
   n_14_2026_TT_BCT["14/2026/TT-BCT<br/>còn hiệu lực"]
-  n_11_2020_TT_BCT["11/2020/TT-BCT<br/>còn hiệu lực"]
-  n_41_2022_TT_BCT["41/2022/TT-BCT<br/>còn hiệu lực"]
+  n_11_2020_TT_BCT["11/2020/TT-BCT<br/>hết hiệu lực"]
+  n_41_2022_TT_BCT["41/2022/TT-BCT<br/>hết hiệu lực"]
   n_26_2026_TT_BCT["26/2026/TT-BCT<br/>còn hiệu lực"]
   n_23_2024_TT_BCT["23/2024/TT-BCT<br/>hết hiệu lực một phần"]
   n_38_2025_TT_BCT["38/2025/TT-BCT<br/>còn hiệu lực"]
