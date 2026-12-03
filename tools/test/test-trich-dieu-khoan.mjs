@@ -118,6 +118,18 @@ test('tachTrang và boHeaderCongBao loại tiêu đề Công báo chuẩn xác',
   assert.equal(pages.length, 2);
   const cleaned = boHeaderCongBao(pages[1]).trim();
   assert.equal(cleaned, 'Trang 2 nội dung');
+
+  // Số trang chẵn đặt ngay trước dòng CÔNG BÁO/Số (VD: 101/2023/QH15 trang 30, 32, 34...)
+  const evenPage = '30\n\nCÔNG BÁO/Số 839 + 840/Ngày 21-7-2023\n\nQuốc hội về chính sách tài khóa.';
+  assert.equal(boHeaderCongBao(evenPage).trim(), 'Quốc hội về chính sách tài khóa.');
+
+  // Số trang kèm khoảng trắng đầu trang + CRLF không làm sót số trang trước CÔNG BÁO
+  const crlfPage = '\r\n\r\n  32 \r\n\r\nCÔNG BÁO/Số 839 + 840/Ngày 21-7-2023\r\n\r\ntrong triển khai dự án.';
+  assert.equal(boHeaderCongBao(crlfPage).trim(), 'trong triển khai dự án.');
+
+  // Số đứng riêng không liền kề trước/sau CÔNG BÁO/Số phải được bảo toàn nguyên vẹn
+  const standaloneNum = 'Khoản đóng góp năm\n2023\nvào ngân sách nhà nước.';
+  assert.equal(boHeaderCongBao(standaloneNum), standaloneNum);
 });
 
 test('catDoanNguyenVan cắt cuối câu trong 100–450 ký tự, không cắt giữa Điều X.', () => {
