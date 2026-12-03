@@ -1,0 +1,48 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 03/2024/TT-BYT
+loai: THONG_TU
+ten: Ban hành danh mục thuốc có ít nhất 03 hãng trong nước sản xuất trên dây chuyền sản xuất thuốc đáp ứng nguyên tắc, tiêu chuẩn EU-GMP hoặc tương đương EU-GMP và đáp ứng tiêu chí kỹ thuật theo quy định của Bộ Y tế và về chất lượng, giá, khả năng cung cấp
+co_quan: BYT
+ngay_ban_hanh: '2024-04-16'
+hieu_luc_tu: '2024-04-16'
+het_hieu_luc_tu: '2027-01-15'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/byt
+quan_he:
+  huong_dan:
+    - 105/2016/QH13
+    - 22/2023/QH15
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=210132
+    truy_cap: '2026-12-03'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/4/03-byt.pdf
+    truy_cap: '2026-12-03'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/03-2024-tt-byt.pdf
+  - raw/ocr/03-2024-tt-byt.ocr.txt
+danh_muc_khong_ma_hs: Phụ lục Danh mục 93 thuốc chỉ quy định theo tên hoạt chất, nồng độ - hàm lượng, dạng bào chế, đơn vị tính và nhóm tiêu chí kỹ thuật, không gắn mã HS trong bản gốc bậc A.
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu thẻ vanban.chinhphu.vn (docid=210132), toàn văn PDF scan bậc A (03-byt.pdf, 7 trang, SHA-256 baf11bba2dc8addd9037aed4695bbb6e807e275f6996ad4e753ac653d625871c, OCR tại raw/ocr/03-2024-tt-byt.ocr.txt) và Thông tư 56/2026/TT-BYT (30-11-2026): Thứ trưởng Đỗ Xuân Tuyên ký ngày 16-04-2024, có hiệu lực thi hành kể từ ngày ký 16-04-2024 (Điều 5 khoản 1). Điều 5 khoản 2 làm hết hiệu lực Thông tư 03/2019/TT-BYT, Điều 1 Thông tư 15/2022/TT-BYT và Thông tư 15/2020/TT-BYT (chưa nạp trong sổ nên ghi tại phạm vi để tránh sinh điểm mù mới). Tại ngày đối chiếu 03-12-2026 đang còn hiệu lực và sẽ hết hiệu lực từ ngày 15-01-2027 khi Thông tư 56/2026/TT-BYT có hiệu lực thay thế (khoản 2 Điều 5 TT 56/2026/TT-BYT).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-03'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh Thông tư này quy định nguyên tắc, tiêu chí xây dựng, ban hành và công bố danh mục thuốc có ít nhất 03 hãng trong nước sản xuất trên dây chuyền sản xuất thuốc đáp ứng nguyên tắc, tiêu chuẩn EU-GMP hoặc tương đương EU-GMP và đáp ứng tiêu chí kỹ thuật theo quy định của Bộ Y tế và về chất lượng, giá, khả năng cung cấp (sau đây gọi tắt là danh mục thuốc).'
+      trang_pdf: 1
+    - dieu: 3
+      noi_dung: 'Điều 3. Ban hành và công bố danh mục thuốc 1. Ban hành kèm theo Thông tư này danh mục 93 thuốc có ít nhất 03 hãng trong nước sản xuất trên dây chuyền sản xuất thuốc đáp ứng nguyên tắc, tiêu chuân EU-GMP hoặc tương đương EU-GMP và đáp ứng tiêu chí kỹ thuật theo quy định của Bộ Y tế và về chất lượng, giá, khả năng cung cấp. 2. Công bố danh mục 93 thuốc tại Phụ lục ban hành kèm theo Thông tư này trên Công thông tin điện tử của Bộ Y tế và Trang thông tin điện tử của Cục Quản lý Dược.'
+      trang_pdf: 2
+    - dieu: 4
+      noi_dung: 'Điều 4. Cập nhật danh mục thuốc Trong thời gian tối đa 02 (hai) năm, trên cơ sở các nguyên tắc, tiêu chí xây dựng danh mục thuốc tại Điều 2 Thông tư này và căn cứ thông tin giá thuốc trúng thầu trung bình của năm liền kề trước đó, Cục Quản lý Dược xây dựng và trình Bộ trưởng Bộ Y tế ban hành Thông tư cập nhật danh mục thuốc.'
+      trang_pdf: 2
+    - dieu: 5
+      khoan: 1
+      noi_dung: '1. Thông tư này có hiệu lực thi hành ké từ ngày ký ban hành.'
+      trang_pdf: 2
+    - dieu: 6
+      noi_dung: 'Điều 6. Điều khoản chuyền tiếp Đối với những gói thầu đã được phê duyệt kế hoạch lựa chọn nhà thầu và đã phát hành hồ sơ mời thầu, hồ sơ yêu cầu trước ngày Thông tư này có hiệu lực thi hành thì được tiếp tục thực hiện theo các quy định trước ngày Thông tư này có hiệu lực thi hành; trừ trường hợp các đơn vị, cơ sở y tế tự nguyện thực hiện theo quy định tại Thông tư này kể từ ngày Thông tư này có hiệu lực thi hành.'
+      trang_pdf: 2
+ghi_chu: 'Ban hành danh mục 93 thuốc EU-GMP sản xuất trong nước theo điểm b khoản 1 Điều 56 Luật Đấu thầu 22/2023/QH15; còn hiệu lực đến hết 14-01-2027, bị thay thế bởi Thông tư 56/2026/TT-BYT kể từ 15-01-2027.'

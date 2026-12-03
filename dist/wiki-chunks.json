@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-03).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 5767,
+ "tong": 5845,
  "chunks": [
   {
    "chunk_id": "dong-bo-quan-diem-phan-loai#1",
@@ -40605,6 +40605,358 @@
     "khai-bao-hai-quan"
    ],
    "confidence": "medium",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "100-2015-qh13#1",
+   "slug": "100-2015-qh13",
+   "duong_dan": "wiki/sources/100-2015-qh13.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật 100/2015/QH13 — Bộ luật Hình sự (trọng tâm tội danh XNK, buôn lậu, hàng cấm, hàng giả, trốn thuế và TNHS pháp nhân thương mại)",
+   "muc": "Summary",
+   "noi_dung": "**Bộ luật Hình sự số `100/2015/QH13`** được Quốc hội nước CHXHCN Việt Nam khóa XIII thông qua ngày **27/11/2015**, chính thức có hiệu lực thi hành từ ngày **01/01/2018** (theo Nghị quyết `41-2017-qh14`, sau khi lùi hiệu lực ban đầu tại Điều 426 theo Nghị quyết `144-2016-qh13`). Văn bản đặt nền tảng truy cứu trách nhiệm hình sự (TNHS) đối với **cả cá nhân lẫn pháp nhân thương mại** trong các hành vi vi phạm nghiêm trọng về xuất nhập khẩu, hải quan, thuế và thương mại.\n\nTrong nghiệp vụ xuất nhập khẩu và phân tách ranh giới với xử phạt vi phạm hành chính ([[sources/54-2014-qh13|Luật Hải quan 54/2014/QH13]], Nghị định `128/2020/NĐ-CP`), các điều khoản trọng tâm nằm ở **Chương XI** (Quy định đối với pháp nhân thương mại phạm tội: Điều 74–89) và **Chương XVIII** (Các tội xâm phạm trật tự quản lý kinh tế: **Điều 188** buôn lậu, **Điều 189** vận chuyển trái phép qua biên giới, **Điều 190–191** hàng cấm, **Điều 192–195** hàng giả, **Điều 200** trốn thuế, **Điều 226** xâm phạm quyền sở hữu công nghiệp), cùng **Điều 234** (động vật hoang dã CITES) và **Điều 239** (đưa chất thải vào lãnh thổ Việt Nam).",
+   "tags": [
+    "luat",
+    "bo-luat-hinh-su",
+    "xu-phat",
+    "buon-lau",
+    "tron-thue",
+    "hang-gia",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "100/2015/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=183216"
+    },
+    {
+     "so_hieu": "54/2014/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=175358&pageid=27160"
+    },
+    {
+     "so_hieu": "128/2020/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-12-10",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "169/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=201401&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "100-2015-qh13#2",
+   "slug": "100-2015-qh13",
+   "duong_dan": "wiki/sources/100-2015-qh13.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật 100/2015/QH13 — Bộ luật Hình sự (trọng tâm tội danh XNK, buôn lậu, hàng cấm, hàng giả, trốn thuế và TNHS pháp nhân thương mại)",
+   "muc": "Metadata",
+   "noi_dung": "| Thuộc tính | Giá trị theo sổ đăng ký & nguồn bậc A (`100.signed_01.pdf`) |\n|---|---|\n| **Số hiệu** | `100/2015/QH13` |\n| **Loại văn bản** | Luật (`LUAT`) — Bộ luật |\n| **Cơ quan ban hành** | Quốc hội (`QH`) |\n| **Ngày ban hành** | `2015-11-27` (`27/11/2015`) |\n| **Hiệu lực từ** | `2018-01-01` (`01/01/2018` theo Nghị quyết `41-2017-qh14`) |\n| **Tình trạng tại 03/12/2026** | `CON_HIEU_LUC` (đã qua nhiều lần sửa đổi, hợp nhất tại `135-vbhn-vpqh`) |\n| **Nhánh cây XNK** | `xu-phat` |\n| **Văn bản sửa đổi / hợp nhất đã ghi nhận** | `12-2017-qh14` (hiệu lực cùng ngày `01/01/2018`), `59-2024-qh15` (hiệu lực `01/01/2026`), `86-2025-qh15` (hiệu lực `01/07/2025`); Văn bản hợp nhất `135-vbhn-vpqh` |\n| **Tệp gốc cục bộ** | `raw/download/datafiles.chinhphu.vn/100-2015-qh13.pdf` (`5.549.432` bytes, PDF scan Tập I — 150 trang, `SHA-256: ae9befeacaf0cb2130e9f7c3b28bb1bd6547eb8ed30b83700f67e1999a83c196`) |",
+   "tags": [
+    "luat",
+    "bo-luat-hinh-su",
+    "xu-phat",
+    "buon-lau",
+    "tron-thue",
+    "hang-gia",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "100/2015/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=183216"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "100-2015-qh13#3",
+   "slug": "100-2015-qh13",
+   "duong_dan": "wiki/sources/100-2015-qh13.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật 100/2015/QH13 — Bộ luật Hình sự (trọng tâm tội danh XNK, buôn lậu, hàng cấm, hàng giả, trốn thuế và TNHS pháp nhân thương mại)",
+   "muc": "Tình trạng hiệu lực",
+   "noi_dung": "| Mốc | Sự kiện |\n|---|---|\n| `27/11/2015` | Quốc hội khóa XIII thông qua **Bộ luật Hình sự `100/2015/QH13`** |\n| `2016 – 2017` | Quốc hội ban hành Nghị quyết `144-2016-qh13` lùi hiệu lực thi hành; sau đó ban hành Luật sửa đổi, bổ sung `12-2017-qh14` và Nghị quyết `41-2017-qh14` ấn định hiệu lực thống nhất |\n| `01/01/2018` | **Chính thức có hiệu lực thi hành** đồng thời với bản sửa đổi `12-2017-qh14` |\n| `01/07/2025` & `01/01/2026` | Được sửa đổi, bổ sung một số điều bởi `86-2025-qh15` (từ `01/07/2025`) và `59-2024-qh15` (từ `01/01/2026`); hợp nhất trong `135-vbhn-vpqh` |",
+   "tags": [
+    "luat",
+    "bo-luat-hinh-su",
+    "xu-phat",
+    "buon-lau",
+    "tron-thue",
+    "hang-gia",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "100/2015/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=183216"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "100-2015-qh13#4",
+   "slug": "100-2015-qh13",
+   "duong_dan": "wiki/sources/100-2015-qh13.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật 100/2015/QH13 — Bộ luật Hình sự (trọng tâm tội danh XNK, buôn lậu, hàng cấm, hàng giả, trốn thuế và TNHS pháp nhân thương mại)",
+   "muc": "Cấu trúc & Phạm vi tệp gốc đang lưu",
+   "noi_dung": "- Tệp `raw/download/datafiles.chinhphu.vn/100-2015-qh13.pdf` là bản PDF scan Tập I (`100.signed_01.pdf`, **150 trang**), bao quát từ **Điều 1 đến hết Điều 242** (toàn bộ Phần chung, Chương XI về pháp nhân thương mại và các tội phạm trọng yếu về kinh tế, thuế, sở hữu công nghiệp và môi trường liên quan đến hoạt động XNK).\n- Phần còn lại của Bộ luật (từ **Điều 243 đến Điều 426** trong `100_.pdf`) và các luật sửa đổi (`12-2017-qh14`, `59-2024-qh15`, `86-2025-qh15`) được liệt kê URL nguồn bậc A trong trường `nguon` của sổ đăng ký nhưng chưa tải thành tệp riêng trong thư mục `raw/`.",
+   "tags": [
+    "luat",
+    "bo-luat-hinh-su",
+    "xu-phat",
+    "buon-lau",
+    "tron-thue",
+    "hang-gia",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "100-2015-qh13#5",
+   "slug": "100-2015-qh13",
+   "duong_dan": "wiki/sources/100-2015-qh13.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật 100/2015/QH13 — Bộ luật Hình sự (trọng tâm tội danh XNK, buôn lậu, hàng cấm, hàng giả, trốn thuế và TNHS pháp nhân thương mại)",
+   "muc": "Nội dung trọng tâm cho nghiệp vụ XNK & Hải quan > 1. Trách nhiệm hình sự của pháp nhân thương mại (Điều 2 khoản 2 & Chương XI: Điều 74–89)",
+   "noi_dung": "- **Điều kiện chịu TNHS (Điều 75):** Pháp nhân thương mại chỉ phải chịu TNHS khi hội đủ điều kiện: (i) hành vi phạm tội nhân danh pháp nhân; (ii) vì lợi ích của pháp nhân; (iii) có sự chỉ đạo, điều hành hoặc chấp thuận của pháp nhân; và (iv) còn thời hiệu truy cứu. Việc pháp nhân chịu TNHS **không loại trừ trách nhiệm hình sự của cá nhân**.\n- **Phạm vi tội danh pháp nhân có thể bị truy cứu liên quan XNK (Điều 76 bản gốc `100/2015/QH13`):** Bao gồm **Điều 188** (buôn lậu), **Điều 189** (vận chuyển trái phép qua biên giới), **Điều 190–191** (hàng cấm), **Điều 192–196** (hàng giả, đầu cơ), **Điều 200** (trốn thuế), **Điều 225–226** (quyền tác giả, sở hữu công nghiệp), **Điều 234** (động vật hoang dã) và **Điều 235, 239** (môi trường, chất thải).\n- **Hình phạt áp dụng cho pháp nhân (Điều 77–81):** Phạt tiền (tối thiểu không dưới **`50.000.000 đồng`**), đình chỉ hoạt động có thời hạn từ **`06` tháng đến `03` năm**, đình chỉ hoạt động vĩnh viễn; kèm hình phạt bổ sung như cấm kinh doanh/hoạt động trong một số lĩnh vực nhất định (`01–03` năm) hoặc cấm huy động vốn (`01–03` năm).",
+   "tags": [
+    "luat",
+    "bo-luat-hinh-su",
+    "xu-phat",
+    "buon-lau",
+    "tron-thue",
+    "hang-gia",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "100/2015/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=183216"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "100-2015-qh13#6",
+   "slug": "100-2015-qh13",
+   "duong_dan": "wiki/sources/100-2015-qh13.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật 100/2015/QH13 — Bộ luật Hình sự (trọng tâm tội danh XNK, buôn lậu, hàng cấm, hàng giả, trốn thuế và TNHS pháp nhân thương mại)",
+   "muc": "Nội dung trọng tâm cho nghiệp vụ XNK & Hải quan > 2. Các tội danh trực tiếp tại cửa khẩu, khu phi thuế quan và khai báo thuế XNK",
+   "noi_dung": "*(Lưu ý đối chiếu: các ngưỡng định lượng và khung hình phạt dưới đây tóm tắt đúng theo nguyên văn **Điều 188–239 của bản `100/2015/QH13` trong tệp `100.signed_01.pdf`**; khi tra cứu áp dụng hiện hành phải đối chiếu thêm phần sửa đổi tại `12-2017-qh14` và văn bản hợp nhất `135-vbhn-vpqh`).*\n\n| Điều | Tội danh | Hành vi / Yếu tố gắn với XNK & Khu phi thuế quan | Ngưỡng khởi điểm truy cứu (bản `100/2015/QH13`) | Trần hình phạt trong bản `100/2015/QH13` |\n|---|---|---|---|---|\n| **Điều 188** | **Tội buôn lậu** | Buôn bán qua biên giới hoặc **từ khu phi thuế quan vào nội địa hoặc ngược lại** trái quy định pháp luật | **Cá nhân:** hàng hóa, tiền Việt Nam, ngoại tệ, kim khí quý, đá quý trị giá từ **`100 triệu` đến dưới `300 triệu` đồng** (hoặc dưới `100 triệu` nếu đã bị xử phạt VPHC / có án tích về một trong các Điều 188–196, 200 chưa xóa), hoặc di vật/cổ vật. **Pháp nhân (khoản 6 điểm a):** từ **`200 triệu` đến dưới `300 triệu` đồng** | Cá nhân: **`12–20` năm tù** (hàng từ `1 tỷ đồng` trở lên); Pháp nhân: phạt **`7–15 tỷ đồng`** hoặc **đình chỉ hoạt động vĩnh viễn** |\n| **Điều 189** | **Tội vận chuyển trái phép hàng hóa, tiền tệ qua biên giới** | Vận chuyển qua biên giới hoặc **từ khu phi thuế quan vào nội địa hoặc ngược lại** trái pháp luật | **Cá nhân:** trị giá từ **`100 triệu` đồng** trở lên (hoặc dưới `100 triệu` có tiền sự/tiền án cùng nhóm, hoặc di vật/cổ vật). **Pháp nhân (khoản 5):** từ **`200 triệu` đồng** trở lên | Cá nhân: **`05–10` năm tù**; Pháp nhân: phạt **`2–5 tỷ đồng`** |\n| **Điều 190** | **Tội sản xuất, buôn bán hàng cấm** | Sản xuất, buôn bán hàng hóa Nhà nước cấm kinh doanh, **cấm lưu hành, cấm sử dụng** (đặc biệt hóa chất, kháng sinh, thuốc thú y, thuốc BVTV cấm; hàng cấm khác) | Hóa chất, kháng sinh, thuốc thú y, thuốc BVTV cấm: **không đòi hỏi ngưỡng tiền tối thiểu** tại điểm a khoản 1; hàng cấm khác từ **`100 triệu` đồng** (hoặc chỉ cần từ **`50 triệu` đồng** nếu **qua biên giới hoặc từ khu phi thuế quan vào nội địa hoặc ngược lại** theo điểm đ khoản 1) | Pháp nhân (khoản 5): phạt **`1–9 tỷ đồng`** hoặc đình chỉ hoạt động có thời hạn/vĩnh viễn |\n| **Điều 191** | **Tội tàng trữ, vận chuyển hàng cấm** | Tàng trữ, vận chuyển hàng cấm, trong đó có hành vi đưa qua biên giới hoặc qua khu phi thuế quan | Hóa chất, kháng sinh, thuốc thú y, thuốc BVTV cấm không yêu cầu ngưỡng giá trị tại điểm a khoản 1; hàng cấm khác từ **`100 triệu` đồng**, hoặc từ **`50 triệu` đồng** nếu **qua biên giới / khu phi thuế quan** (điểm đ khoản 1) | Pháp nhân (khoản 5): phạt **`300 triệu – 5 tỷ đồng`** hoặc đình chỉ hoạt động |\n| **Điều 192** | **Tội sản xuất, buôn bán hàng giả** | Sản xuất, buôn bán hàng giả; **buôn bán hàng giả qua biên giới hoặc qua khu phi thuế quan** | Hàng giả trị giá từ **`20 triệu` đồng** trở lên theo giá bán/niêm yết/hóa đơn hoặc tương đương hàng thật từ **`30 triệu` đồng**; nếu phạm tội **qua biên giới hoặc từ khu phi thuế quan vào nội địa hoặc ngược lại** thì nâng lên **khoản 2 điểm m** (`05–10` năm tù) | Pháp nhân (khoản 5): phạt **`1–9 tỷ đồng`** hoặc đình chỉ hoạt động |\n| **Điều 193** | **Tội sản xuất, buôn bán hàng giả là lương thực, thực phẩm, phụ gia thực phẩm** | Sản xuất, buôn bán hàng giả thuộc nhóm thực phẩm / phụ gia thực phẩm (không cần định lượng tối thiểu ở cấu thành cơ bản) | Truy cứu **không phụ thuộc ngưỡng tiền tối thiểu** (`02–05` năm tù ở khoản 1); **qua biên giới / khu phi thuế quan** nâng khung lên **khoản 2 điểm e** (`05–10` năm tù) | Cá nhân: đến **tù chung thân**; Pháp nhân: **`1–18 tỷ đồng`** hoặc đình chỉ vĩnh viễn |\n| **Điều 194** | **Tội sản xuất, buôn bán hàng giả là thuốc chữa bệnh, thuốc phòng bệnh** | Sản xuất, buôn bán thuốc giả; đặc biệt nhạy cảm với lô nhập khẩu dược phẩm | Truy cứu **không phụ thuộc ngưỡng tiền tối thiểu** (`02–07` năm tù ở khoản 1); **qua biên giới / khu phi thuế quan** thuộc **khoản 2 điểm e** (`05–12` năm tù) | Cá nhân: `20` năm, chung thân hoặc tử hình; Pháp nhân: **`1–20 tỷ đồng`** hoặc đình chỉ vĩnh viễn |\n| **Điều 195** | **Tội sản xuất, buôn bán hàng giả là thức ăn dùng để chăn nuôi, phân bón, thuốc thú y, thuốc BVTV, giống cây trồng, vật nuôi** | Các nhóm vật tư nông nghiệp kiểm tra chuyên ngành Bộ NN&MT | Trị giá từ **`20 triệu`** (giá bán/hóa đơn) hoặc **`30 triệu` đồng** (hàng thật tương đương); **qua biên giới / khu phi thuế quan** thuộc **khoản 2 điểm e** (`05–10` năm tù) | Pháp nhân: **`1–15 tỷ đồng`** hoặc đình chỉ vĩnh viễn |\n| **Điều 200** | **Tội trốn thuế** *(có hành vi hải quan)* | Điểm **e** (khai sai hàng hóa XNK mà không khai bổ sung sau khi hàng được thông quan), điểm **g** (cố ý không kê khai hoặc khai sai về thuế đối với hàng hóa XNK), điểm **h** (câu kết với người gửi hàng để nhập khẩu hàng hóa nhằm trốn thuế), điểm **i** (sử dụng hàng miễn thuế/không chịu thuế sai mục đích mà không khai báo chuyển đổi mục đích) | Số tiền trốn thuế từ **`100 triệu` đồng** trở lên (hoặc dưới `100 triệu` nếu đã bị xử phạt hành chính về hành vi trốn thuế / đã bị kết án về tội này hoặc một trong các Điều 188–196 chưa được xóa án tích) | Cá nhân: **`02–07` năm tù** (từ `1 tỷ đồng` trở lên); Pháp nhân (khoản 5): **`300 triệu – 10 tỷ đồng`** hoặc đình chỉ hoạt động |\n| **Điều 226** | **Tội xâm phạm quyền sở hữu công nghiệp** | Cố ý xâm phạm quyền đối với nhãn hiệu hoặc chỉ dẫn địa lý đang được bảo hộ tại Việt Nam (gồm hàng giả mạo nhãn hiệu tại khâu XNK) | Thu lợi bất chính từ **`100 triệu` đồng**, hoặc gây thiệt hại cho chủ sở hữu từ **`200 triệu` đồng**, hoặc hàng hóa vi phạm trị giá từ **`200 triệu` đồng** trở lên | Pháp nhân (khoản 4): phạt **`500 triệu – 5 tỷ đồng`** hoặc đình chỉ hoạt động có thời hạn |\n| **Điều 234 & 239** | **Tội vi phạm quy định về bảo vệ động vật hoang dã** & **Tội đưa chất thải vào lãnh thổ Việt Nam** | Nhập khẩu, buôn bán, vận chuyển động vật hoang dã thuộc Phụ lục CITES (Điều 234); đưa trái phép chất thải nguy hại / chất hữu cơ khó phân hủy POP theo Phụ lục A Công ước Stockholm (**từ `1.000` kilôgam đến `3.000` kilôgam**) hoặc chất thải khác (**từ `70.000` kilôgam đến dưới `170.000` kilôgam**) vào lãnh thổ Việt Nam (Điều 239) | Xem định lượng cá thể, ngà voi/sừng tê giác tại Điều 234 và khối lượng chất thải tại Điều 239 | Có chế tài TNHS cho cả cá nhân và pháp nhân thương mại |",
+   "tags": [
+    "luat",
+    "bo-luat-hinh-su",
+    "xu-phat",
+    "buon-lau",
+    "tron-thue",
+    "hang-gia",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "100/2015/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=183216"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "100-2015-qh13#7",
+   "slug": "100-2015-qh13",
+   "duong_dan": "wiki/sources/100-2015-qh13.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật 100/2015/QH13 — Bộ luật Hình sự (trọng tâm tội danh XNK, buôn lậu, hàng cấm, hàng giả, trốn thuế và TNHS pháp nhân thương mại)",
+   "muc": "Căn cứ & Quan hệ pháp lý",
+   "noi_dung": "- **Luật sửa đổi, bổ sung một số điều của Bộ luật Hình sự** số `12-2017-qh14` (có hiệu lực cùng ngày `01/01/2018`) và **Nghị quyết `41-2017-qh14`** về việc thi hành Bộ luật Hình sự.\n- Được sửa đổi bổ sung thêm tại `86-2025-qh15` (hiệu lực `01/07/2025`), `59-2024-qh15` (hiệu lực `01/01/2026`) và hợp nhất tại Văn bản hợp nhất `135-vbhn-vpqh`.\n- Liên thông ranh giới xử phạt hành chính với **Luật Hải quan `54/2014/QH13`**, **Luật Xử lý vi phạm hành chính `15/2012/QH13`** và **Nghị định `128/2020/NĐ-CP`** (chuyển hồ sơ sang cơ quan điều tra khi vụ việc có dấu hiệu tội phạm).",
+   "tags": [
+    "luat",
+    "bo-luat-hinh-su",
+    "xu-phat",
+    "buon-lau",
+    "tron-thue",
+    "hang-gia",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "54/2014/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=175358&pageid=27160"
+    },
+    {
+     "so_hieu": "15/2012/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": null,
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/luat-so-15-2012-qh13-915.htm"
+    },
+    {
+     "so_hieu": "128/2020/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-12-10",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "169/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=201401&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "100-2015-qh13#8",
+   "slug": "100-2015-qh13",
+   "duong_dan": "wiki/sources/100-2015-qh13.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật 100/2015/QH13 — Bộ luật Hình sự (trọng tâm tội danh XNK, buôn lậu, hàng cấm, hàng giả, trốn thuế và TNHS pháp nhân thương mại)",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/thu-tuc-hai-quan-xnk]] — Thủ tục khai báo hải quan, khai bổ sung và kiểm tra sau thông quan (ranh giới với Điều 188, Điều 200)\n- [[concepts/cites-vn]] — Kiểm soát động thực vật hoang dã nguy cấp thuộc Phụ lục CITES (liên hệ Điều 234)\n- [[concepts/doc-tinh-trang-hieu-luc]] — Quy tắc kiểm chứng hiệu lực và đối chiếu văn bản sửa đổi, hợp nhất",
+   "tags": [
+    "luat",
+    "bo-luat-hinh-su",
+    "xu-phat",
+    "buon-lau",
+    "tron-thue",
+    "hang-gia",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "100-2015-qh13#9",
+   "slug": "100-2015-qh13",
+   "duong_dan": "wiki/sources/100-2015-qh13.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật 100/2015/QH13 — Bộ luật Hình sự (trọng tâm tội danh XNK, buôn lậu, hàng cấm, hàng giả, trốn thuế và TNHS pháp nhân thương mại)",
+   "muc": "Related sources",
+   "noi_dung": "- `12-2017-qh14` — Luật sửa đổi, bổ sung một số điều của Bộ luật Hình sự `100/2015/QH13` (hiệu lực `01/01/2018`; chưa mở mục riêng trong `registry/van-ban/`)\n- `135-vbhn-vpqh` — Văn bản hợp nhất Bộ luật Hình sự (cập nhật các lần sửa đổi đến `59-2024-qh15` và `86-2025-qh15`; chưa tải toàn văn cục bộ)\n- `54-2014-qh13` — Luật Hải quan (quy định thủ tục khai bổ sung, khu phi thuế quan và thẩm quyền xử lý vi phạm hành chính về hải quan)\n- `128-2020-nd-cp` — Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực hải quan (ranh giới chuyển truy cứu hình sự)",
+   "tags": [
+    "luat",
+    "bo-luat-hinh-su",
+    "xu-phat",
+    "buon-lau",
+    "tron-thue",
+    "hang-gia",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "100/2015/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=183216"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "100-2015-qh13#10",
+   "slug": "100-2015-qh13",
+   "duong_dan": "wiki/sources/100-2015-qh13.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật 100/2015/QH13 — Bộ luật Hình sự (trọng tâm tội danh XNK, buôn lậu, hàng cấm, hàng giả, trốn thuế và TNHS pháp nhân thương mại)",
+   "muc": "Open questions",
+   "noi_dung": "- Toàn văn của `12-2017-qh14` và Tập II (`100_.pdf`, Điều 243–426) cùng Văn bản hợp nhất `135-vbhn-vpqh` hiện chưa được tải xuống trong `raw/` để đối chiếu từng khoản sửa đổi của Điều 76, Điều 188–200 và Điều 234; khi tư vấn ca truy cứu thực tế hiện hành, cần đối chiếu đồng thời `135-vbhn-vpqh`.",
+   "tags": [
+    "luat",
+    "bo-luat-hinh-su",
+    "xu-phat",
+    "buon-lau",
+    "tron-thue",
+    "hang-gia",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "100-2015-qh13#11",
+   "slug": "100-2015-qh13",
+   "duong_dan": "wiki/sources/100-2015-qh13.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật 100/2015/QH13 — Bộ luật Hình sự (trọng tâm tội danh XNK, buôn lậu, hàng cấm, hàng giả, trốn thuế và TNHS pháp nhân thương mại)",
+   "muc": "Notes",
+   "noi_dung": "- Tóm tắt trên được đối chiếu trực tiếp từ tệp PDF scan Tập I `raw/download/datafiles.chinhphu.vn/100-2015-qh13.pdf` (150 trang, Điều 1–Điều 242, `SHA-256: ae9befeacaf0cb2130e9f7c3b28bb1bd6547eb8ed30b83700f67e1999a83c196`) và bản OCR cục bộ phục vụ kiểm tra chéo. Các điều từ Điều 243 đến Điều 426 không có trong Tập I nên không tóm tắt ngoài phạm vi tệp đã đọc.",
+   "tags": [
+    "luat",
+    "bo-luat-hinh-su",
+    "xu-phat",
+    "buon-lau",
+    "tron-thue",
+    "hang-gia",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
    "van_ban_lien_quan": [],
    "canh_bao_hieu_luc": false
   },
@@ -139800,6 +140152,464 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "415-2026-nd-cp#1",
+   "slug": "415-2026-nd-cp",
+   "duong_dan": "wiki/sources/415-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 415/2026/NĐ-CP — Xử phạt vi phạm hành chính trong lĩnh vực khoa học và công nghệ (thay thế 51/2019/NĐ-CP từ 05/01/2027)",
+   "muc": "Summary",
+   "noi_dung": "**Nghị định `415/2026/NĐ-CP`** do Chính phủ ban hành ngày **19/11/2026**, quy định xử phạt vi phạm hành chính trong lĩnh vực **khoa học và công nghệ** (gồm hoạt động khoa học, công nghệ, đổi mới sáng tạo và **chuyển giao công nghệ**). Văn bản có hiệu lực thi hành từ ngày **`05/01/2027` (`2027-01-05`)**, đồng thời **thay thế toàn bộ Nghị định `51/2019/NĐ-CP`** và **bãi bỏ Điều 3 Nghị định `126/2021/NĐ-CP`** (điểm a, b khoản 2 Điều 59).\n\nVới nghiệp vụ XNK và Hải quan, Nghị định `415/2026/NĐ-CP` có 3 điểm thay đổi trọng yếu: (1) chuyển khối **chuyển giao công nghệ** sang **Chương III (Điều 42–51)** với cơ chế xử phạt cập nhật; (2) phân cấp lại **thẩm quyền xử phạt của cơ quan Hải quan tại Điều 56** và giới hạn thẩm quyền Hải quan xử lý đối với **Điều 43, Điều 45 và Điều 46** trong quá trình làm thủ tục, kiểm tra, giám sát hải quan đối với hàng hóa XNK, quá cảnh tại **khoản 8 Điều 58**; và (3) đặt quy tắc chuyển tiếp chức danh Hải quan thực hiện nhiệm vụ đến hết ngày **`28/02/2027`** tại **khoản 4 Điều 60**.",
+   "tags": [
+    "nghi-dinh",
+    "bkhcn",
+    "xu-phat",
+    "chuyen-giao-cong-nghe",
+    "kiem-tra-chuyen-nganh",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "415/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220324"
+    },
+    {
+     "so_hieu": "51/2019/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-08-01",
+     "het_hieu_luc_tu": "2027-01-05",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "415/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-51-2019-nd-cp-29107/27021.htm"
+    },
+    {
+     "so_hieu": "126/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-03-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-126-2021-nd-cp-36427.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "415-2026-nd-cp#2",
+   "slug": "415-2026-nd-cp",
+   "duong_dan": "wiki/sources/415-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 415/2026/NĐ-CP — Xử phạt vi phạm hành chính trong lĩnh vực khoa học và công nghệ (thay thế 51/2019/NĐ-CP từ 05/01/2027)",
+   "muc": "Metadata",
+   "noi_dung": "| Thuộc tính | Giá trị theo sổ đăng ký & tệp gốc (`415_2026_ndcp_19112026_1-signed.signed.pdf`) |\n|---|---|\n| **Số hiệu** | `415/2026/NĐ-CP` |\n| **Loại văn bản** | Nghị định (`NGHI_DINH`) |\n| **Cơ quan ban hành** | Chính phủ (`CP`, Phó Thủ tướng Hồ Quốc Dũng ký) |\n| **Ngày ban hành** | `2026-11-19` (`19/11/2026`) |\n| **Hiệu lực từ** | **`2027-01-05`** (`05/01/2027` — Điều 59 khoản 1) |\n| **Tình trạng tại 03/12/2026** | `CHUA_CO_HIEU_LUC` |\n| **Nhánh cây XNK** | `xu-phat`, `kiem-tra-chuyen-nganh/bkhcn` |\n| **Văn bản bị thay thế / bãi bỏ** | Thay thế toàn bộ **`51/2019/NĐ-CP`** và bãi bỏ **Điều 3 `126/2021/NĐ-CP`** kể từ `05/01/2027` (Điều 59 khoản 2) |\n| **Tệp gốc cục bộ** | `raw/download/datafiles.chinhphu.vn/415-2026-nd-cp.pdf` (`554.138` bytes, 77 trang PDF ký số, `SHA-256: 01486acd57c0170de4b8e78e6c4f14a836e4d579d51a0dcc9fbd6b879984708e`) |",
+   "tags": [
+    "nghi-dinh",
+    "bkhcn",
+    "xu-phat",
+    "chuyen-giao-cong-nghe",
+    "kiem-tra-chuyen-nganh",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "415/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220324"
+    },
+    {
+     "so_hieu": "51/2019/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-08-01",
+     "het_hieu_luc_tu": "2027-01-05",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "415/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-51-2019-nd-cp-29107/27021.htm"
+    },
+    {
+     "so_hieu": "126/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-03-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-126-2021-nd-cp-36427.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "415-2026-nd-cp#3",
+   "slug": "415-2026-nd-cp",
+   "duong_dan": "wiki/sources/415-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 415/2026/NĐ-CP — Xử phạt vi phạm hành chính trong lĩnh vực khoa học và công nghệ (thay thế 51/2019/NĐ-CP từ 05/01/2027)",
+   "muc": "Tình trạng hiệu lực",
+   "noi_dung": "| Mốc | Sự kiện |\n|---|---|\n| `19/11/2026` | Chính phủ ban hành **Nghị định `415/2026/NĐ-CP`** |\n| `Trước 05/01/2027` | Chưa có hiệu lực; vẫn áp dụng **`51/2019/NĐ-CP`** (đã sửa đổi bởi `126/2021/NĐ-CP`) |\n| **`05/01/2027`** | **Chính thức có hiệu lực**; thay thế `51/2019/NĐ-CP` và bãi bỏ Điều 3 `126/2021/NĐ-CP` (Điều 59) |\n| **`28/02/2027`** | Mốc kết thúc quy định chuyển tiếp đối với một số chức danh Hải quan tiếp tục thực hiện thẩm quyền xử phạt theo **khoản 4 Điều 60** |",
+   "tags": [
+    "nghi-dinh",
+    "bkhcn",
+    "xu-phat",
+    "chuyen-giao-cong-nghe",
+    "kiem-tra-chuyen-nganh",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "415/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220324"
+    },
+    {
+     "so_hieu": "51/2019/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-08-01",
+     "het_hieu_luc_tu": "2027-01-05",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "415/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-51-2019-nd-cp-29107/27021.htm"
+    },
+    {
+     "so_hieu": "126/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-03-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-126-2021-nd-cp-36427.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "415-2026-nd-cp#4",
+   "slug": "415-2026-nd-cp",
+   "duong_dan": "wiki/sources/415-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 415/2026/NĐ-CP — Xử phạt vi phạm hành chính trong lĩnh vực khoa học và công nghệ (thay thế 51/2019/NĐ-CP từ 05/01/2027)",
+   "muc": "Cấu trúc (05 chương, 61 điều — 77 trang PDF ký số)",
+   "noi_dung": "- **Chương I (Điều 1–7):** Những quy định chung — phạm vi điều chỉnh, đối tượng áp dụng, thời hiệu xử phạt, nguyên tắc mức phạt tiền tối đa (`50.000.000 đồng` cá nhân / `100.000.000 đồng` tổ chức tại Điều 5), hình thức xử phạt bổ sung, biện pháp khắc phục hậu quả và áp dụng dữ liệu, chứng cứ điện tử (Điều 7).\n- **Chương II (Điều 8–41):** Hành vi vi phạm hành chính trong hoạt động khoa học, công nghệ và đổi mới sáng tạo.\n- **Chương III (Điều 42–51):** Hành vi vi phạm hành chính trong hoạt động **chuyển giao công nghệ**.\n- **Chương IV (Điều 52–58):** Thẩm quyền lập biên bản và xử phạt vi phạm hành chính (trong đó **Điều 56** quy định thẩm quyền Hải quan, **Điều 57** quy định thẩm quyền Quản lý thị trường, **Điều 58** phân định thẩm quyền giữa các lực lượng).\n- **Chương V (Điều 59–61):** Điều khoản thi hành (Điều 59 hiệu lực và thay thế/bãi bỏ; Điều 60 chuyển tiếp; Điều 61 trách nhiệm thi hành).",
+   "tags": [
+    "nghi-dinh",
+    "bkhcn",
+    "xu-phat",
+    "chuyen-giao-cong-nghe",
+    "kiem-tra-chuyen-nganh",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "415-2026-nd-cp#5",
+   "slug": "415-2026-nd-cp",
+   "duong_dan": "wiki/sources/415-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 415/2026/NĐ-CP — Xử phạt vi phạm hành chính trong lĩnh vực khoa học và công nghệ (thay thế 51/2019/NĐ-CP từ 05/01/2027)",
+   "muc": "Nội dung trọng tâm về XNK, Chuyển giao công nghệ & Hải quan > 1. Trần phạt tiền và xử lý trên môi trường số (Điều 5 & Điều 7)",
+   "noi_dung": "- **Điều 5:** Duy trì mức phạt tiền tối đa trong lĩnh vực khoa học và công nghệ, chuyển giao công nghệ là **`50.000.000 đồng` đối với cá nhân** và **`100.000.000 đồng` đối với tổ chức**. Mức phạt tiền quy định tại Chương II, Chương III và **thẩm quyền phạt tiền tại Chương IV là mức áp dụng đối với tổ chức; đối với cá nhân, mức phạt tiền và thẩm quyền phạt tiền bằng `1/2` mức đối với tổ chức** (khoản 2, 3 Điều 5).\n- **Điều 7:** Quy định rõ việc phát hiện, lập biên bản và xử phạt vi phạm hành chính bằng phương tiện, thiết bị kỹ thuật nghiệp vụ, dữ liệu điện tử và môi trường số.",
+   "tags": [
+    "nghi-dinh",
+    "bkhcn",
+    "xu-phat",
+    "chuyen-giao-cong-nghe",
+    "kiem-tra-chuyen-nganh",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "415-2026-nd-cp#6",
+   "slug": "415-2026-nd-cp",
+   "duong_dan": "wiki/sources/415-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 415/2026/NĐ-CP — Xử phạt vi phạm hành chính trong lĩnh vực khoa học và công nghệ (thay thế 51/2019/NĐ-CP từ 05/01/2027)",
+   "muc": "Nội dung trọng tâm về XNK, Chuyển giao công nghệ & Hải quan > 2. Hành vi vi phạm về chuyển giao công nghệ tại Chương III (Điều 42–51)",
+   "noi_dung": "| Điều | Nhóm hành vi trọng tâm | Ghi chú liên quan XNK / FDI |\n|---|---|---|\n| **Điều 42** | Chế độ báo cáo thực hiện hợp đồng chuyển giao công nghệ | Nghĩa vụ báo cáo định kỳ |\n| **Điều 43** | Giao kết, thực hiện hợp đồng chuyển giao công nghệ (lập văn bản, nội dung, thực hiện hợp đồng) | **Thuộc phạm vi Hải quan kiểm tra, xử phạt theo Điều 58 khoản 8** |\n| **Điều 44** | Đăng ký chuyển giao công nghệ | Chuyển giao công nghệ từ nước ngoài vào VN / từ VN ra nước ngoài phải đăng ký theo luật định |\n| **Điều 45** | Chuyển giao công nghệ thuộc **Danh mục công nghệ hạn chế chuyển giao** | **Thuộc phạm vi Hải quan xử phạt theo Điều 58 khoản 8** |\n| **Điều 46** | Chuyển giao công nghệ thuộc **Danh mục công nghệ cấm chuyển giao** | **Thuộc phạm vi Hải quan xử phạt theo Điều 58 khoản 8** |\n| **Điều 47–48** | Thẩm định công nghệ dự án đầu tư, ý kiến công nghệ đối với dự án có nguy cơ tác động xấu đến môi trường / dùng công nghệ hạn chế | Liên quan nhập khẩu dây chuyền, thiết bị dự án đầu tư |\n| **Điều 49–51** | Kinh doanh dịch vụ đánh giá, giám định công nghệ (Điều 49); môi giới, xúc tiến chuyển giao công nghệ (Điều 50); ưu đãi hỗ trợ chuyển giao công nghệ (Điều 51) | Điều 49 liên quan đơn vị giám định thiết bị, dây chuyền nhập khẩu |",
+   "tags": [
+    "nghi-dinh",
+    "bkhcn",
+    "xu-phat",
+    "chuyen-giao-cong-nghe",
+    "kiem-tra-chuyen-nganh",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "415-2026-nd-cp#7",
+   "slug": "415-2026-nd-cp",
+   "duong_dan": "wiki/sources/415-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 415/2026/NĐ-CP — Xử phạt vi phạm hành chính trong lĩnh vực khoa học và công nghệ (thay thế 51/2019/NĐ-CP từ 05/01/2027)",
+   "muc": "Nội dung trọng tâm về XNK, Chuyển giao công nghệ & Hải quan > 3. Thẩm quyền xử phạt của Cơ quan Hải quan & Quản lý thị trường (Điều 56, 57, 58, 60)",
+   "noi_dung": "- **Phân cấp mức phạt tiền của Hải quan tại Điều 56** *(mức ghi tại Điều 56 là mức áp dụng đối với **tổ chức**; đối với **cá nhân** bằng **`1/2`** theo khoản 3 Điều 5)*:\n  1. **Công chức Hải quan đang thi hành công vụ** *(khoản 1)*: Phạt tiền đến **`5.000.000 đồng`** (cá nhân: **`2.500.000 đồng`**).\n  2. **Trưởng Hải quan cửa khẩu, Trưởng Hải quan ngoài cửa khẩu, Đội trưởng Đội Phúc tập và Kiểm tra sau thông quan, Đội trưởng Đội Thông quan, Đội trưởng Đội Kiểm soát hải quan** thuộc Hải quan khu vực; **Đội trưởng Đội Kiểm soát chống buôn lậu** thuộc Chi cục Điều tra chống buôn lậu; **Đội trưởng Đội Kiểm tra sau thông quan khu vực** thuộc Chi cục Kiểm tra sau thông quan *(khoản 2)*: Phạt tiền đến **`30.000.000 đồng`** (cá nhân: **`15.000.000 đồng`**).\n  3. **Chi cục trưởng Chi cục Điều tra chống buôn lậu, Chi cục trưởng Chi cục Kiểm tra sau thông quan, Trưởng Hải quan khu vực** *(khoản 3)*: Phạt tiền đến **`50.000.000 đồng`** (cá nhân: **`25.000.000 đồng`**).\n  4. **Cục trưởng Cục Hải quan** *(khoản 4)*: Phạt tiền đến **`100.000.000 đồng`** (cá nhân: **`50.000.000 đồng`**).\n- **Giới hạn phạm vi vụ việc Hải quan được xử phạt (khoản 8 Điều 58):** Cơ quan Hải quan có thẩm quyền xử phạt các hành vi quy định tại **Điều 43, Điều 45 và Điều 46** khi phát hiện trong quá trình làm thủ tục hải quan, kiểm tra, giám sát, kiểm soát hải quan đối với **hàng hóa xuất khẩu, nhập khẩu, quá cảnh** có liên quan đến chuyển giao công nghệ.\n- **Quản lý thị trường (Điều 57 & khoản 9 Điều 58):** Thẩm quyền xử phạt đối với **điểm c khoản 1 Điều 46** và **điểm a, b khoản 3 Điều 49** trong hoạt động kinh doanh hàng hóa, dịch vụ, thương mại (trần phạt tiền tại Điều 57 đối với tổ chức: `10` triệu / `30` triệu / `50` triệu / `100` triệu; cá nhân bằng `1/2`).\n- **Chuyển tiếp chức danh Hải quan (khoản 4 Điều 60):** Giữ cơ chế chuyển tiếp đến hết ngày **`28/02/2027`** cho Đội trưởng Hải quan cửa khẩu/ngoài cửa khẩu, Đội trưởng các Đội thuộc Chi cục Hải quan khu vực và Chi cục trưởng Chi cục Hải quan khu vực thực hiện thẩm quyền tương ứng tại khoản 2 và khoản 3 Điều 56; hành vi vi phạm xảy ra và kết thúc trước **`05/01/2027`** được xử lý theo nguyên tắc áp dụng quy định có lợi cho tổ chức, cá nhân vi phạm (khoản 1 Điều 60).",
+   "tags": [
+    "nghi-dinh",
+    "bkhcn",
+    "xu-phat",
+    "chuyen-giao-cong-nghe",
+    "kiem-tra-chuyen-nganh",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "415-2026-nd-cp#8",
+   "slug": "415-2026-nd-cp",
+   "duong_dan": "wiki/sources/415-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 415/2026/NĐ-CP — Xử phạt vi phạm hành chính trong lĩnh vực khoa học và công nghệ (thay thế 51/2019/NĐ-CP từ 05/01/2027)",
+   "muc": "Căn cứ pháp lý",
+   "noi_dung": "- **Luật Tổ chức Chính phủ số `63-2025-qh15`** *(chưa mở mục riêng trong `registry/van-ban/`)*.\n- **Luật Xử lý vi phạm hành chính `15/2012/QH13`** (đã sửa đổi, bổ sung bởi `54/2014/QH13`, `18-2017-qh14`, `67-2020-qh14`, `09-2022-qh15`, `56/2024/QH15`, `88-2025-qh15`, `116/2025/QH15` và `120-2025-qh15`; trong đó `18-2017-qh14`, `67-2020-qh14`, `09-2022-qh15`, `88-2025-qh15`, `120-2025-qh15` chưa mở mục riêng trong `registry/van-ban/`).\n- **Luật Khoa học, công nghệ và đổi mới sáng tạo `93/2025/QH15`**; **Luật Chuyển giao công nghệ `07-2017-qh14`** (sửa đổi bởi `16/2023/QH15`, `93/2025/QH15`, `115-2025-qh15` và `20-2026-qh16`); và **Luật Công nghệ cao `133/2025/QH15`**.",
+   "tags": [
+    "nghi-dinh",
+    "bkhcn",
+    "xu-phat",
+    "chuyen-giao-cong-nghe",
+    "kiem-tra-chuyen-nganh",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "15/2012/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": null,
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/luat-so-15-2012-qh13-915.htm"
+    },
+    {
+     "so_hieu": "54/2014/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=175358&pageid=27160"
+    },
+    {
+     "so_hieu": "56/2024/QH15",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2025-01-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "108/2025/QH15"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=212484"
+    },
+    {
+     "so_hieu": "116/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=216499"
+    },
+    {
+     "so_hieu": "93/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-10-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214603"
+    },
+    {
+     "so_hieu": "16/2023/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=208367&classid=1&orggroupid=1"
+    },
+    {
+     "so_hieu": "133/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=216530"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "415-2026-nd-cp#9",
+   "slug": "415-2026-nd-cp",
+   "duong_dan": "wiki/sources/415-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 415/2026/NĐ-CP — Xử phạt vi phạm hành chính trong lĩnh vực khoa học và công nghệ (thay thế 51/2019/NĐ-CP từ 05/01/2027)",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/kiem-tra-chuyen-nganh]] — Khung kiểm tra chuyên ngành trong thủ tục xuất nhập khẩu\n- [[concepts/ktcl-bkhcn-2026]] — Phạm vi quản lý chuyên ngành của Bộ Khoa học và Công nghệ\n- [[concepts/thu-tuc-hai-quan-xnk]] — Thủ tục hải quan, kiểm tra, giám sát hàng hóa XNK và quá cảnh\n- [[concepts/doc-tinh-trang-hieu-luc]] — Quy tắc tra cứu hiệu lực và chuyển tiếp trước/sau `05/01/2027`\n- [[summary/van-ban-sap-het-hieu-luc-2026-2027]] — Nhóm văn bản chuyển giao hiệu lực giai đoạn cuối 2026 – đầu 2027",
+   "tags": [
+    "nghi-dinh",
+    "bkhcn",
+    "xu-phat",
+    "chuyen-giao-cong-nghe",
+    "kiem-tra-chuyen-nganh",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "415-2026-nd-cp#10",
+   "slug": "415-2026-nd-cp",
+   "duong_dan": "wiki/sources/415-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 415/2026/NĐ-CP — Xử phạt vi phạm hành chính trong lĩnh vực khoa học và công nghệ (thay thế 51/2019/NĐ-CP từ 05/01/2027)",
+   "muc": "Related sources",
+   "noi_dung": "- `51-2019-nd-cp` — Nghị định xử phạt VPHC KH&CN và chuyển giao công nghệ hiện hành, bị `415/2026/NĐ-CP` thay thế từ `05/01/2027`\n- `126-2021-nd-cp` — Nghị định sửa đổi, bổ sung; Điều 3 (phần sửa `51/2019/NĐ-CP`) bị bãi bỏ từ `05/01/2027`\n- `15-2012-qh13` — Luật Xử lý vi phạm hành chính\n- `93-2025-qh15` — Luật Khoa học, công nghệ và đổi mới sáng tạo\n- `18-2019-qd-ttg` — Quy định nhập khẩu máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng (liên hệ bối cảnh giám định công nghệ)",
+   "tags": [
+    "nghi-dinh",
+    "bkhcn",
+    "xu-phat",
+    "chuyen-giao-cong-nghe",
+    "kiem-tra-chuyen-nganh",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "415/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220324"
+    },
+    {
+     "so_hieu": "51/2019/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-08-01",
+     "het_hieu_luc_tu": "2027-01-05",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "415/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-51-2019-nd-cp-29107/27021.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "415-2026-nd-cp#11",
+   "slug": "415-2026-nd-cp",
+   "duong_dan": "wiki/sources/415-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 415/2026/NĐ-CP — Xử phạt vi phạm hành chính trong lĩnh vực khoa học và công nghệ (thay thế 51/2019/NĐ-CP từ 05/01/2027)",
+   "muc": "Open questions",
+   "noi_dung": "- Đến ngày **`05/01/2027`**, cập nhật `tinh_trang` của `415/2026/NĐ-CP` sang `CON_HIEU_LUC` và `51/2019/NĐ-CP` sang `HET_HIEU_LUC`; kiểm tra lại cấu trúc chi tiết từng khung phạt tiền tại Điều 43–49 trong bản `415-2026-nd-cp.dieu.jsonl` khi cập nhật bảng tra cứu xử phạt 2027.",
+   "tags": [
+    "nghi-dinh",
+    "bkhcn",
+    "xu-phat",
+    "chuyen-giao-cong-nghe",
+    "kiem-tra-chuyen-nganh",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "415/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220324"
+    },
+    {
+     "so_hieu": "51/2019/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-08-01",
+     "het_hieu_luc_tu": "2027-01-05",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "415/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-51-2019-nd-cp-29107/27021.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "415-2026-nd-cp#12",
+   "slug": "415-2026-nd-cp",
+   "duong_dan": "wiki/sources/415-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 415/2026/NĐ-CP — Xử phạt vi phạm hành chính trong lĩnh vực khoa học và công nghệ (thay thế 51/2019/NĐ-CP từ 05/01/2027)",
+   "muc": "Notes",
+   "noi_dung": "- Tóm tắt dựa trên bản toàn văn PDF ký số bậc A `raw/download/datafiles.chinhphu.vn/415-2026-nd-cp.pdf` (`77` trang, `SHA-256: 01486acd57c0170de4b8e78e6c4f14a836e4d579d51a0dcc9fbd6b879984708e`) và bản trích điều khoản `data/dieu-khoan-day-du/415-2026-nd-cp.dieu.jsonl` (`61` điều).",
+   "tags": [
+    "nghi-dinh",
+    "bkhcn",
+    "xu-phat",
+    "chuyen-giao-cong-nghe",
+    "kiem-tra-chuyen-nganh",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "417-2026-nd-cp#1",
    "slug": "417-2026-nd-cp",
    "duong_dan": "wiki/sources/417-2026-nd-cp.md",
@@ -141443,6 +142253,362 @@
     "kiem-soat-thuong-mai-chien-luoc",
     "bct",
     "ma-hs"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "421-2026-nd-cp#1",
+   "slug": "421-2026-nd-cp",
+   "duong_dan": "wiki/sources/421-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 421/2026/NĐ-CP — Thay thế Phụ lục II của Nghị định 181/2025/NĐ-CP về danh mục tài nguyên, khoáng sản xuất khẩu không chịu thuế GTGT",
+   "muc": "Summary",
+   "noi_dung": "**Nghị định `421/2026/NĐ-CP`** do Phó Thủ tướng Chính phủ Nguyễn Văn Thắng ký thay mặt Chính phủ ban hành ngày **26/11/2026**, có hiệu lực ngay kể từ ngày ký (**`26/11/2026`** theo Điều 2), nhằm **thay thế toàn bộ Phụ lục II** ban hành kèm theo **Nghị định `181/2025/NĐ-CP`** (quy định chi tiết thi hành một số điều của Luật Thuế giá trị gia tăng, đã được sửa đổi, bổ sung bởi các Nghị định `359-2025-nd-cp` và `144-2026-nd-cp`).\n\nĐây là văn bản lõi để xác định **sản phẩm xuất khẩu là tài nguyên, khoáng sản khai thác đã chế biến thành sản phẩm khác thuộc đối tượng không chịu thuế GTGT** (không được hưởng thuế suất `0%` và không được khấu trừ/hoàn thuế GTGT đầu vào tương ứng). Đáng chú ý nhất ở khâu xuất khẩu kim loại: **Điều 3** xác nhận các nhóm hàng **`76.01–76.06`** (nhôm), **`74.03–74.07, 74.11`** (đồng tinh luyện, dây/thanh/ống đồng), **`79.01–79.05`** (kẽm) và **`80.01–80.03`** (thiếc) **không còn nằm trong Phụ lục II mới**, đồng thời cho phép áp dụng Nghị định `421/2026/NĐ-CP` nếu đã thông quan trước `26/11/2026` nhưng thời điểm xác định thuế GTGT phát sinh từ ngày `26/11/2026` trở đi.",
+   "tags": [
+    "nghi-dinh",
+    "thue-gtgt",
+    "tai-nguyen-khoang-san",
+    "bieu-thue",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "421/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-11-26",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220382"
+    },
+    {
+     "so_hieu": "181/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-181-2025-nd-cp-45379.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "421-2026-nd-cp#2",
+   "slug": "421-2026-nd-cp",
+   "duong_dan": "wiki/sources/421-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 421/2026/NĐ-CP — Thay thế Phụ lục II của Nghị định 181/2025/NĐ-CP về danh mục tài nguyên, khoáng sản xuất khẩu không chịu thuế GTGT",
+   "muc": "Metadata",
+   "noi_dung": "| Thuộc tính | Giá trị theo sổ đăng ký & nguồn bậc A (`421_2026_ndcp_26112026-signed.signed.pdf`) |\n|---|---|\n| **Số hiệu** | `421/2026/NĐ-CP` |\n| **Loại văn bản** | Nghị định (`NGHI_DINH`) |\n| **Cơ quan ban hành** | Chính phủ (`CP`, Phó Thủ tướng Nguyễn Văn Thắng ký) |\n| **Ngày ban hành** | `2026-11-26` (`26/11/2026`) |\n| **Hiệu lực từ** | `2026-11-26` (`26/11/2026` — Điều 2) |\n| **Tình trạng tại 03/12/2026** | `CON_HIEU_LUC` |\n| **Nhánh cây XNK** | `thue/thue-noi-dia-khau-nk`, `thue/bieu-thue` |\n| **Quan hệ pháp lý** | Sửa đổi, thay thế Phụ lục II của **Nghị định `181/2025/NĐ-CP`** (trước đó đã sửa đổi bởi `359-2025-nd-cp` và `144-2026-nd-cp`) |\n| **Tệp gốc cục bộ** | `raw/download/datafiles.chinhphu.vn/421-2026-nd-cp.pdf` (`4.137.345` bytes, 9 trang PDF ký số, `SHA-256: bfd956244beaf5a321a7dbb99a6256b8ee1ff77f09b7eb3827ab504791afa07d`) |",
+   "tags": [
+    "nghi-dinh",
+    "thue-gtgt",
+    "tai-nguyen-khoang-san",
+    "bieu-thue",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "421/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-11-26",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220382"
+    },
+    {
+     "so_hieu": "181/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-181-2025-nd-cp-45379.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "421-2026-nd-cp#3",
+   "slug": "421-2026-nd-cp",
+   "duong_dan": "wiki/sources/421-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 421/2026/NĐ-CP — Thay thế Phụ lục II của Nghị định 181/2025/NĐ-CP về danh mục tài nguyên, khoáng sản xuất khẩu không chịu thuế GTGT",
+   "muc": "Tình trạng hiệu lực",
+   "noi_dung": "| Mốc | Sự kiện |\n|---|---|\n| `01/07/2025` | Chính phủ ban hành Nghị định `181/2025/NĐ-CP` quy định chi tiết Luật Thuế GTGT (có Phụ lục II về sản phẩm xuất khẩu từ tài nguyên, khoáng sản) |\n| `2025 – 2026` | Phụ lục II được sửa đổi, bổ sung qua các Nghị định `359-2025-nd-cp` và `144-2026-nd-cp` |\n| **`26/11/2026`** | Chính phủ ban hành và cho **có hiệu lực ngay** **Nghị định `421/2026/NĐ-CP`**, thay thế toàn bộ Phụ lục II hiện hành của `181/2025/NĐ-CP` (Điều 1, Điều 2) |",
+   "tags": [
+    "nghi-dinh",
+    "thue-gtgt",
+    "tai-nguyen-khoang-san",
+    "bieu-thue",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "181/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-181-2025-nd-cp-45379.htm"
+    },
+    {
+     "so_hieu": "421/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-11-26",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220382"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "421-2026-nd-cp#4",
+   "slug": "421-2026-nd-cp",
+   "duong_dan": "wiki/sources/421-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 421/2026/NĐ-CP — Thay thế Phụ lục II của Nghị định 181/2025/NĐ-CP về danh mục tài nguyên, khoáng sản xuất khẩu không chịu thuế GTGT",
+   "muc": "Cấu trúc (04 điều + 01 Phụ lục — 09 trang PDF ký số)",
+   "noi_dung": "- **Điều 1 (trang 1):** Thay thế Phụ lục II ban hành kèm theo Nghị định `181/2025/NĐ-CP` (đã được sửa đổi, bổ sung bởi `359-2025-nd-cp` và `144-2026-nd-cp`) bằng Phụ lục II mới kèm theo Nghị định `421/2026/NĐ-CP`.\n- **Điều 2 (trang 1):** Quy định hiệu lực thi hành kể từ ngày ký (`26/11/2026`).\n- **Điều 3 (trang 1):** Quy định chuyển tiếp đối với các nhóm hàng hóa thuộc **`76.01` đến `76.06`**, **`74.03` đến `74.07`**, **`74.11`**, **`79.01` đến `79.05`**, **`80.01` đến `80.03`** thuộc Phụ lục II cũ.\n- **Điều 4 (trang 2):** Trách nhiệm thi hành của các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, cơ quan thuộc Chính phủ, Chủ tịch UBND tỉnh/thành phố và tổ chức, cá nhân có liên quan.\n- **Phụ lục II mới (trang 3–9):** Bảng danh mục chi tiết theo mã HS (`Nhóm`, `Phân nhóm`, `Mã hàng`, `Mô tả mặt hàng`) kèm phần **Ghi chú** ở trang 9.",
+   "tags": [
+    "nghi-dinh",
+    "thue-gtgt",
+    "tai-nguyen-khoang-san",
+    "bieu-thue",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "181/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-181-2025-nd-cp-45379.htm"
+    },
+    {
+     "so_hieu": "421/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-11-26",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220382"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "421-2026-nd-cp#5",
+   "slug": "421-2026-nd-cp",
+   "duong_dan": "wiki/sources/421-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 421/2026/NĐ-CP — Thay thế Phụ lục II của Nghị định 181/2025/NĐ-CP về danh mục tài nguyên, khoáng sản xuất khẩu không chịu thuế GTGT",
+   "muc": "Nội dung trọng tâm > 1. Quy định chuyển tiếp đặc biệt đối với nhóm hàng nhôm, đồng, kẽm, thiếc (Điều 3)",
+   "noi_dung": "- Các lô hàng xuất khẩu thuộc các nhóm **`76.01–76.06`** (nhôm), **`74.03–74.07`**, **`74.11`** (đồng), **`79.01–79.05`** (kẽm) và **`80.01–80.03`** (thiếc) trước đây thuộc Phụ lục II của `181/2025/NĐ-CP` (đã sửa đổi bởi `359-2025-nd-cp` và `144-2026-nd-cp`):\n  - Nếu **đã thông quan trước ngày `26/11/2026`**, nhưng **thời điểm xác định thuế giá trị gia tăng** theo quy định tại **khoản 1 Điều 15 Nghị định `181/2025/NĐ-CP`** phát sinh **từ ngày `26/11/2026` trở đi**, thì **được thực hiện theo Nghị định `421/2026/NĐ-CP`**.\n- Đối chiếu với Phụ lục II mới (trang 3–9): trong các chương kim loại cơ bản liên quan, Phụ lục II mới **chỉ giữ lại** nhóm `74.01`, `74.02` ở Chương 74 và mã `8007.00.30.10` ở Chương 80, **không còn** các nhóm `74.03–74.07`, `74.11`, `76.01–76.06`, `79.01–79.05`, `80.01–80.03`.",
+   "tags": [
+    "nghi-dinh",
+    "thue-gtgt",
+    "tai-nguyen-khoang-san",
+    "bieu-thue",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "181/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-181-2025-nd-cp-45379.htm"
+    },
+    {
+     "so_hieu": "421/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-11-26",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220382"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "421-2026-nd-cp#6",
+   "slug": "421-2026-nd-cp",
+   "duong_dan": "wiki/sources/421-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 421/2026/NĐ-CP — Thay thế Phụ lục II của Nghị định 181/2025/NĐ-CP về danh mục tài nguyên, khoáng sản xuất khẩu không chịu thuế GTGT",
+   "muc": "Nội dung trọng tâm > 2. Tổng quan Phụ lục II mới (trang 3–9 PDF)",
+   "noi_dung": "| Chương HS | Các nhóm / mã hàng chính ghi nhận trong Phụ lục II mới | Trọng tâm mặt hàng |\n|---|---|---|\n| **Chương 28** | `2804.70.00.10`, `2811.22.10`, `2817.00.10` (mã chi tiết 10 số kiểm tra nguyên ảnh trang 3 PDF), `2823.00.00.10`–`.40`, `2836.50.90`, `2849.20.00` | Phốt pho vàng, silic dioxit, kẽm oxit, titan oxit (các loại), cacbonat canxi, silic cacbua |\n| **Chương 71** | `71.02–71.06`, `71.08`, `7113.19`, `7114.19`, `7115.90.10` | Kim cương, đá quý/bán quý, bạc, vàng, đồ trang sức/vàng mỹ nghệ và một số sản phẩm từ kim loại quý |\n| **Chương 72** | `7202.99.00`, `72.04` | Hợp kim fero khác và phế liệu, mảnh vụn sắt thép |\n| **Chương 74** | `74.01`, `74.02` | Đồng thô (matte đồng, đồng xi măng, đồng chưa tinh luyện, cực dương đồng để tinh luyện điện phân) |\n| **Chương 75** | `75.01–75.05` | Matte niken, thiêu kết oxit niken, niken chưa gia công, phế liệu, bột/vảy, thanh/que/dạng hình/dây niken |\n| **Chương 78** | `78.01`, `78.02`, `78.04`, `7806.00.20.10` | Chì chưa gia công, phế liệu chì, tấm/lá/bột/vảy chì và một số sản phẩm khác từ chì |\n| **Chương 80** | `8007.00.30.10` | Bột và vảy thiếc (chỉ giữ riêng dòng này ở Chương 80) |\n| **Chương 81** | `81.01–81.06`, `81.08–81.13` *(mục `81.10` kiểm tra nguyên ảnh trang 8 PDF để tránh lỗi nhận diện chữ ở mã con)* | Kim loại cơ bản khác (vonfram, molypden, tantali, magie, coban, bismut, titan, zirconi, antimon, mangan, berili, crom, germani, vanadi, gốm kim loại...) và phế liệu, sản phẩm sơ chế |\n\n- **Ghi chú cuối Phụ lục II (trang 9):** Dẫn chiếu áp dụng mô tả và mã số hàng hóa đồng bộ theo Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam và Biểu thuế tại thời điểm mở tờ khai hải quan.",
+   "tags": [
+    "nghi-dinh",
+    "thue-gtgt",
+    "tai-nguyen-khoang-san",
+    "bieu-thue",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "421-2026-nd-cp#7",
+   "slug": "421-2026-nd-cp",
+   "duong_dan": "wiki/sources/421-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 421/2026/NĐ-CP — Thay thế Phụ lục II của Nghị định 181/2025/NĐ-CP về danh mục tài nguyên, khoáng sản xuất khẩu không chịu thuế GTGT",
+   "muc": "Căn cứ pháp lý",
+   "noi_dung": "- **Luật Tổ chức Chính phủ `63-2025-qh15`** *(chưa mở mục riêng trong `registry/van-ban/`)*.\n- **Luật Thuế giá trị gia tăng `48-2024-qh15`** và các luật sửa đổi, bổ sung (**`90/2025/QH15`**, `149-2025-qh15`, `09-2026-qh16` — riêng `48-2024-qh15`, `149-2025-qh15`, `09-2026-qh16` chưa mở mục riêng trong `registry/van-ban/`).\n- **Nghị định `181/2025/NĐ-CP`** ngày `01/07/2025` của Chính phủ quy định chi tiết thi hành một số điều của Luật Thuế GTGT.",
+   "tags": [
+    "nghi-dinh",
+    "thue-gtgt",
+    "tai-nguyen-khoang-san",
+    "bieu-thue",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "90/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214558"
+    },
+    {
+     "so_hieu": "181/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-181-2025-nd-cp-45379.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "421-2026-nd-cp#8",
+   "slug": "421-2026-nd-cp",
+   "duong_dan": "wiki/sources/421-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 421/2026/NĐ-CP — Thay thế Phụ lục II của Nghị định 181/2025/NĐ-CP về danh mục tài nguyên, khoáng sản xuất khẩu không chịu thuế GTGT",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/thue-gtgt-hang-nhap-khau]] — Khung chính sách thuế GTGT trong giao dịch XNK và ranh giới đối tượng không chịu thuế\n- [[concepts/phan-loai-ma-hs]] — Nguyên tắc xác định mã HS 8–10 số làm căn cứ áp dụng Phụ lục II\n- [[concepts/doc-tinh-trang-hieu-luc]] — Quy tắc áp dụng quy định chuyển tiếp và thời điểm xác định thuế GTGT",
+   "tags": [
+    "nghi-dinh",
+    "thue-gtgt",
+    "tai-nguyen-khoang-san",
+    "bieu-thue",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "421-2026-nd-cp#9",
+   "slug": "421-2026-nd-cp",
+   "duong_dan": "wiki/sources/421-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 421/2026/NĐ-CP — Thay thế Phụ lục II của Nghị định 181/2025/NĐ-CP về danh mục tài nguyên, khoáng sản xuất khẩu không chịu thuế GTGT",
+   "muc": "Related sources",
+   "noi_dung": "- `181-2025-nd-cp` — Nghị định gốc quy định chi tiết Luật Thuế GTGT (nơi chứa Phụ lục II được `421/2026/NĐ-CP` thay thế)\n- `359-2025-nd-cp` — Nghị định trước đó sửa đổi, bổ sung Phụ lục II của `181/2025/NĐ-CP` (chưa mở mục riêng trong `registry/van-ban/`)\n- `144-2026-nd-cp` — Nghị định trước đó sửa đổi, bổ sung Phụ lục II của `181/2025/NĐ-CP` (chưa mở mục riêng trong `registry/van-ban/`)\n- `48-2024-qh15` — Luật Thuế giá trị gia tăng nền tảng (chưa mở mục riêng trong `registry/van-ban/`)",
+   "tags": [
+    "nghi-dinh",
+    "thue-gtgt",
+    "tai-nguyen-khoang-san",
+    "bieu-thue",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "421/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-11-26",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220382"
+    },
+    {
+     "so_hieu": "181/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-181-2025-nd-cp-45379.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "421-2026-nd-cp#10",
+   "slug": "421-2026-nd-cp",
+   "duong_dan": "wiki/sources/421-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 421/2026/NĐ-CP — Thay thế Phụ lục II của Nghị định 181/2025/NĐ-CP về danh mục tài nguyên, khoáng sản xuất khẩu không chịu thuế GTGT",
+   "muc": "Open questions",
+   "noi_dung": "- Trong tệp `421_2026_ndcp_26112026-signed.signed.pdf`, bảng Phụ lục II ở trang 3–9 chứa nhiều trang ảnh scan khiến kết quả OCR có 2 điểm cần soi trực tiếp ảnh gốc trước khi trích dẫn mã chi tiết 10 số: mã con thuộc phân nhóm `2817.00.10` ở trang 3 và mã con thuộc nhóm `81.10` ở trang 8.",
+   "tags": [
+    "nghi-dinh",
+    "thue-gtgt",
+    "tai-nguyen-khoang-san",
+    "bieu-thue",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "421-2026-nd-cp#11",
+   "slug": "421-2026-nd-cp",
+   "duong_dan": "wiki/sources/421-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 421/2026/NĐ-CP — Thay thế Phụ lục II của Nghị định 181/2025/NĐ-CP về danh mục tài nguyên, khoáng sản xuất khẩu không chịu thuế GTGT",
+   "muc": "Notes",
+   "noi_dung": "- Đã đọc và đối chiếu toàn bộ 9 trang PDF ký số `raw/download/datafiles.chinhphu.vn/421-2026-nd-cp.pdf` (`SHA-256: bfd956244beaf5a321a7dbb99a6256b8ee1ff77f09b7eb3827ab504791afa07d`) cùng sổ đăng ký `registry/van-ban/421-2026-nd-cp.yaml`.",
+   "tags": [
+    "nghi-dinh",
+    "thue-gtgt",
+    "tai-nguyen-khoang-san",
+    "bieu-thue",
+    "con-hieu-luc"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
@@ -153934,6 +155100,302 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "56-2026-tt-byt#1",
+   "slug": "56-2026-tt-byt",
+   "duong_dan": "wiki/sources/56-2026-tt-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 56/2026/TT-BYT — Danh mục 279 thuốc có ít nhất 03 hãng trong nước sản xuất đạt EU-GMP hoặc tương đương (hiệu lực từ 15/01/2027)",
+   "muc": "Summary",
+   "noi_dung": "**Thông tư `56/2026/TT-BYT`** do Bộ Y tế ban hành ngày **30/11/2026**, có hiệu lực thi hành từ ngày **`15/01/2027` (`2027-01-15`)**, ban hành **Danh mục gồm `279` thuốc** có ít nhất `03` hãng trong nước sản xuất trên dây chuyền đạt nguyên tắc, tiêu chuẩn **EU-GMP** hoặc tương đương EU-GMP và đáp ứng tiêu chí kỹ thuật về chất lượng, giá, khả năng cung cấp. Từ ngày `15/01/2027`, Thông tư này **thay thế Thông tư `03-2024-tt-byt`** (khoản 2 Điều 5).\n\nĐối với doanh nghiệp nhập khẩu dược phẩm, Thông tư này **không phải là lệnh cấm nhập khẩu và không gắn mã HS**, nhưng tác động trực tiếp đến khả năng tham gia **đấu thầu thuốc vào cơ sở y tế công lập**: những mặt hàng thuộc Danh mục 279 thuốc đáp ứng điều kiện giá bình quân trong nước không vượt quá thuốc nhập khẩu (Điều 2) sẽ áp dụng cơ chế ưu tiên thuốc sản xuất trong nước theo quy định đấu thầu thuốc.",
+   "tags": [
+    "thong-tu",
+    "byt",
+    "duoc-pham",
+    "kiem-tra-chuyen-nganh",
+    "dau-thau-thuoc",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "56/2026/TT-BYT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/56-byt.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "56-2026-tt-byt#2",
+   "slug": "56-2026-tt-byt",
+   "duong_dan": "wiki/sources/56-2026-tt-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 56/2026/TT-BYT — Danh mục 279 thuốc có ít nhất 03 hãng trong nước sản xuất đạt EU-GMP hoặc tương đương (hiệu lực từ 15/01/2027)",
+   "muc": "Metadata",
+   "noi_dung": "| Thuộc tính | Giá trị theo sổ đăng ký & tệp gốc (`56-byt.signed.pdf`) |\n|---|---|\n| **Số hiệu** | `56/2026/TT-BYT` |\n| **Loại văn bản** | Thông tư (`THONG_TU`) |\n| **Cơ quan ban hành** | Bộ Y tế (`BYT`, Thứ trưởng Đỗ Xuân Tuyên ký) |\n| **Ngày ban hành** | `2026-11-30` (`30/11/2026`) |\n| **Hiệu lực từ** | **`2027-01-15`** (`15/01/2027` — Điều 5 khoản 1) |\n| **Tình trạng tại 03/12/2026** | `CHUA_CO_HIEU_LUC` |\n| **Nhánh cây XNK** | `kiem-tra-chuyen-nganh/byt` |\n| **Văn bản bị thay thế** | Thay thế **`03-2024-tt-byt`** kể từ `15/01/2027` (Điều 5 khoản 2) |\n| **Tệp gốc cục bộ** | `raw/download/datafiles.chinhphu.vn/56-2026-tt-byt.pdf` (`1.626.183` bytes, 13 trang PDF ký số, `SHA-256: 9c4ee629b5fa704e33717a07fc3a02416db03906ab83abaf810f431cdba56196`) |",
+   "tags": [
+    "thong-tu",
+    "byt",
+    "duoc-pham",
+    "kiem-tra-chuyen-nganh",
+    "dau-thau-thuoc",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "56/2026/TT-BYT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/56-byt.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "56-2026-tt-byt#3",
+   "slug": "56-2026-tt-byt",
+   "duong_dan": "wiki/sources/56-2026-tt-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 56/2026/TT-BYT — Danh mục 279 thuốc có ít nhất 03 hãng trong nước sản xuất đạt EU-GMP hoặc tương đương (hiệu lực từ 15/01/2027)",
+   "muc": "Tình trạng hiệu lực",
+   "noi_dung": "| Mốc | Sự kiện |\n|---|---|\n| `30/11/2026` | Bộ Y tế ban hành **Thông tư `56/2026/TT-BYT`** |\n| `Trước 15/01/2027` | Chưa có hiệu lực; gói thầu phát hành hồ sơ mời thầu trước `15/01/2027` thực hiện theo văn bản hiện hành |\n| **`15/01/2027`** | **Có hiệu lực thi hành**, thay thế `03-2024-tt-byt` (Điều 5); áp dụng cho các gói thầu chưa phát hành hồ sơ mời thầu từ mốc này (Điều 6) |",
+   "tags": [
+    "thong-tu",
+    "byt",
+    "duoc-pham",
+    "kiem-tra-chuyen-nganh",
+    "dau-thau-thuoc",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "56/2026/TT-BYT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/56-byt.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "56-2026-tt-byt#4",
+   "slug": "56-2026-tt-byt",
+   "duong_dan": "wiki/sources/56-2026-tt-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 56/2026/TT-BYT — Danh mục 279 thuốc có ít nhất 03 hãng trong nước sản xuất đạt EU-GMP hoặc tương đương (hiệu lực từ 15/01/2027)",
+   "muc": "Cấu trúc (07 điều + 01 Phụ lục — 13 trang PDF ký số)",
+   "noi_dung": "- **Điều 1:** Phạm vi điều chỉnh, đối tượng áp dụng.\n- **Điều 2:** Tiêu chí đưa thuốc vào Danh mục (tối thiểu `03` số đăng ký lưu hành còn hiệu lực của ít nhất `03` hãng trong nước sản xuất trên dây chuyền đạt EU-GMP hoặc tương đương EU-GMP, đáp ứng Nhóm 1 hoặc Nhóm 2, khả năng cung cấp và **giá thuốc trung bình của năm liền kề trước đó của thuốc sản xuất trong nước do các cơ sở y tế mua không cao hơn thuốc nhập khẩu có tiêu chí kỹ thuật tương đương**).\n- **Điều 3:** Nguyên tắc áp dụng Danh mục thuốc ban hành kèm theo Thông tư.\n- **Điều 4:** Trách nhiệm rà soát, cập nhật Danh mục (định kỳ **tối đa `02` năm một lần** hoặc theo biến động thực tế).\n- **Điều 5:** Hiệu lực thi hành từ **`15/01/2027`** và thay thế `03-2024-tt-byt`.\n- **Điều 6:** Quy định chuyển tiếp đối với hồ sơ mời thầu, hồ sơ yêu cầu đã phát hành trước ngày `15/01/2027`.\n- **Điều 7:** Trách nhiệm thi hành.\n- **Phụ lục (trang 4–13 PDF):** Bảng Danh mục **`279` thuốc** kèm phần **Ghi chú kỹ thuật ở cuối trang 9–10**.",
+   "tags": [
+    "thong-tu",
+    "byt",
+    "duoc-pham",
+    "kiem-tra-chuyen-nganh",
+    "dau-thau-thuoc",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "56-2026-tt-byt#5",
+   "slug": "56-2026-tt-byt",
+   "duong_dan": "wiki/sources/56-2026-tt-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 56/2026/TT-BYT — Danh mục 279 thuốc có ít nhất 03 hãng trong nước sản xuất đạt EU-GMP hoặc tương đương (hiệu lực từ 15/01/2027)",
+   "muc": "Nội dung trọng tâm cho nhập khẩu & đấu thầu dược phẩm",
+   "noi_dung": "1. **Danh mục không kèm mã HS (`danh_muc_khong_ma_hs`):** Phụ lục phân loại theo tên hoạt chất / thành phần, đường dùng, dạng bào chế và nhóm tiêu chuẩn kỹ thuật, không dùng mã HS 8 số. Khi đối chiếu hàng nhập khẩu, phải tra theo **hoạt chất – dạng bào chế – đường dùng**, không tra theo mã HS nhóm `30.04`.\n2. **Quy tắc giải thích dạng muối và dạng bào chế (Ghi chú trang 9–10 Phụ lục):**\n   - Tên hoạt chất có tên đồng nghĩa theo dược điển được hiểu là cùng một hoạt chất; **dạng muối quy đổi tương đương sang dạng base** hoặc dạng muối liệt kê theo quy chuẩn trong Phụ lục.\n   - Phân tách giữa **dạng bào chế quy ước (`Viên`, `Thuốc tiêm`)** với **các dạng bào chế giải phóng biến đổi / kỹ thuật cao / dạng đặc biệt** (như viên bao tan trong ruột, giải phóng kéo dài/kiểm soát, thuốc tiêm đông khô, liposome, nhũ tương, vi cầu/nano...): những dạng đặc biệt không thuộc phạm vi đồng nhất của dạng quy ước trong Danh mục vẫn có dư địa dự thầu cho thuốc nhập khẩu nếu không bị phủ bởi dòng riêng trong Danh mục.\n3. **Mốc chuyển tiếp hợp đồng & gói thầu (Điều 6):** Lô hàng phục vụ gói thầu đã phát hành hồ sơ mời thầu trước **`15/01/2027`** tiếp tục thực hiện theo quy định cũ tại thời điểm phát hành; các gói thầu mở mới từ `15/01/2027` bắt buộc đối chiếu Phụ lục `279` thuốc của `56/2026/TT-BYT`.",
+   "tags": [
+    "thong-tu",
+    "byt",
+    "duoc-pham",
+    "kiem-tra-chuyen-nganh",
+    "dau-thau-thuoc",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "56/2026/TT-BYT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/56-byt.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "56-2026-tt-byt#6",
+   "slug": "56-2026-tt-byt",
+   "duong_dan": "wiki/sources/56-2026-tt-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 56/2026/TT-BYT — Danh mục 279 thuốc có ít nhất 03 hãng trong nước sản xuất đạt EU-GMP hoặc tương đương (hiệu lực từ 15/01/2027)",
+   "muc": "Căn cứ pháp lý",
+   "noi_dung": "- **Luật Dược số `105/2016/QH13`**, được sửa đổi, bổ sung bởi Luật số `44/2024/QH15`.\n- **Luật Đấu thầu số `22-2023-qh15`** *(chưa mở mục riêng trong `registry/van-ban/`)*, được sửa đổi, bổ sung bởi Luật số `57-2024-qh15` *(chưa mở mục riêng trong `registry/van-ban/`)* và Luật số `90/2025/QH15`.\n- **Nghị định số `313/2026/NĐ-CP`** của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Y tế.",
+   "tags": [
+    "thong-tu",
+    "byt",
+    "duoc-pham",
+    "kiem-tra-chuyen-nganh",
+    "dau-thau-thuoc",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "105/2016/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2017-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/76-vbhn-vpqh.pdf"
+    },
+    {
+     "so_hieu": "44/2024/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/luat-so-44-2024-qh15-43548.htm"
+    },
+    {
+     "so_hieu": "90/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214558"
+    },
+    {
+     "so_hieu": "313/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-08-18",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=219136&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "56-2026-tt-byt#7",
+   "slug": "56-2026-tt-byt",
+   "duong_dan": "wiki/sources/56-2026-tt-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 56/2026/TT-BYT — Danh mục 279 thuốc có ít nhất 03 hãng trong nước sản xuất đạt EU-GMP hoặc tương đương (hiệu lực từ 15/01/2027)",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/thuoc-theo-luat-duoc-2016]] — Định nghĩa và phân loại thuốc theo Luật Dược phục vụ XNK và đấu thầu\n- [[concepts/kiem-tra-chuyen-nganh]] — Bối cảnh quản lý chuyên ngành y tế đối với dược phẩm nhập khẩu\n- [[concepts/doc-tinh-trang-hieu-luc]] — Theo dõi mốc chuyển tiếp từ `03-2024-tt-byt` sang `56/2026/TT-BYT` ngày `15/01/2027`\n- [[summary/luat-duoc-va-phan-loai-hs]] — Bức tranh tổng hợp pháp lý dược và phân loại HS",
+   "tags": [
+    "thong-tu",
+    "byt",
+    "duoc-pham",
+    "kiem-tra-chuyen-nganh",
+    "dau-thau-thuoc",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "56/2026/TT-BYT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/56-byt.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "56-2026-tt-byt#8",
+   "slug": "56-2026-tt-byt",
+   "duong_dan": "wiki/sources/56-2026-tt-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 56/2026/TT-BYT — Danh mục 279 thuốc có ít nhất 03 hãng trong nước sản xuất đạt EU-GMP hoặc tương đương (hiệu lực từ 15/01/2027)",
+   "muc": "Related sources",
+   "noi_dung": "- `03-2024-tt-byt` — Thông tư cũ của Bộ Y tế về danh mục thuốc có ít nhất 03 hãng trong nước sản xuất đạt EU-GMP, bị thay thế từ `15/01/2027` (chưa mở mục riêng trong `registry/van-ban/`)\n- `105-2016-qh13` — Luật Dược\n- `44-2024-qh15` — Luật sửa đổi, bổ sung một số điều của Luật Dược\n- `90-2025-qh15` — Luật sửa đổi một số luật về đấu thầu và lĩnh vực tài chính",
+   "tags": [
+    "thong-tu",
+    "byt",
+    "duoc-pham",
+    "kiem-tra-chuyen-nganh",
+    "dau-thau-thuoc",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "56-2026-tt-byt#9",
+   "slug": "56-2026-tt-byt",
+   "duong_dan": "wiki/sources/56-2026-tt-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 56/2026/TT-BYT — Danh mục 279 thuốc có ít nhất 03 hãng trong nước sản xuất đạt EU-GMP hoặc tương đương (hiệu lực từ 15/01/2027)",
+   "muc": "Open questions",
+   "noi_dung": "- Kiểm tra định kỳ tối đa `02` năm/lần (Điều 4) hoặc văn bản cập nhật bổ sung của Bộ Y tế khi phát sinh thêm hoạt chất có đủ `03` nhà sản xuất trong nước đạt EU-GMP.",
+   "tags": [
+    "thong-tu",
+    "byt",
+    "duoc-pham",
+    "kiem-tra-chuyen-nganh",
+    "dau-thau-thuoc",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "56-2026-tt-byt#10",
+   "slug": "56-2026-tt-byt",
+   "duong_dan": "wiki/sources/56-2026-tt-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 56/2026/TT-BYT — Danh mục 279 thuốc có ít nhất 03 hãng trong nước sản xuất đạt EU-GMP hoặc tương đương (hiệu lực từ 15/01/2027)",
+   "muc": "Notes",
+   "noi_dung": "- Tóm tắt đối chiếu trực tiếp từ tệp PDF ký số bậc A `raw/download/datafiles.chinhphu.vn/56-2026-tt-byt.pdf` (`13` trang, `SHA-256: 9c4ee629b5fa704e33717a07fc3a02416db03906ab83abaf810f431cdba56196`) và `data/dieu-khoan-day-du/56-2026-tt-byt.dieu.jsonl`.",
+   "tags": [
+    "thong-tu",
+    "byt",
+    "duoc-pham",
+    "kiem-tra-chuyen-nganh",
+    "dau-thau-thuoc",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "58-2015-ttlt-bct-bkhcn#1",
    "slug": "58-2015-ttlt-bct-bkhcn",
    "duong_dan": "wiki/sources/58-2015-ttlt-bct-bkhcn.md",
@@ -159609,6 +161071,322 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "68-2026-tt-bnnmt#1",
+   "slug": "68-2026-tt-bnnmt",
+   "duong_dan": "wiki/sources/68-2026-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 68/2026/TT-BNNMT — Bãi bỏ các quy định chứng nhận VietGAP thủy sản trong TT 48-2012-tt-bnnptnt (hiệu lực từ 15/01/2027)",
+   "muc": "Summary",
+   "noi_dung": "**Thông tư `68/2026/TT-BNNMT`** do Thứ trưởng Bộ Nông nghiệp và Môi trường (BNNMT) Võ Văn Hưng ký ban hành ngày **28/11/2026**, có hiệu lực thi hành từ ngày **`15/01/2027` (`2027-01-15`)**, nhằm **bãi bỏ toàn bộ nội dung chứng nhận VietGAP đối với sản phẩm thủy sản** tại Thông tư `48-2012-tt-bnnptnt` (đã sửa đổi, bổ sung bởi `06-2018-tt-bnnptnt`), chỉ giữ lại phạm vi VietGAP cho **trồng trọt và chăn nuôi**.\n\nThông tư gồm **03 điều** (2 trang PDF), không cấm sản xuất hay XNK thủy sản mà **bãi bỏ một thủ tục chứng nhận VietGAP nội địa cũ cho thủy sản**, đồng thời tại **Điều 3** cho phép các Giấy chứng nhận VietGAP thủy sản đã cấp trước ngày `15/01/2027` tiếp tục có giá trị đến hết thời hạn ghi trên giấy chứng nhận (nhưng tổ chức chứng nhận **không được cấp mới, mở rộng phạm vi hoặc cấp lại** từ mốc hiệu lực mới).",
+   "tags": [
+    "thong-tu",
+    "bnnmt",
+    "thuy-san",
+    "vietgap",
+    "kiem-tra-chuyen-nganh",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "68/2026/TT-BNNMT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/68-bnnmt.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "68-2026-tt-bnnmt#2",
+   "slug": "68-2026-tt-bnnmt",
+   "duong_dan": "wiki/sources/68-2026-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 68/2026/TT-BNNMT — Bãi bỏ các quy định chứng nhận VietGAP thủy sản trong TT 48-2012-tt-bnnptnt (hiệu lực từ 15/01/2027)",
+   "muc": "Metadata",
+   "noi_dung": "| Thuộc tính | Giá trị theo sổ đăng ký & tệp gốc (`68-bnnmt.signed.pdf`) |\n|---|---|\n| **Số hiệu** | `68/2026/TT-BNNMT` |\n| **Loại văn bản** | Thông tư (`THONG_TU`) |\n| **Cơ quan ban hành** | Bộ Nông nghiệp và Môi trường (`BNNMT`, Thứ trưởng Võ Văn Hưng ký) |\n| **Ngày ban hành** | `2026-11-28` (`28/11/2026`) |\n| **Hiệu lực từ** | **`2027-01-15`** (`15/01/2027` — Điều 2) |\n| **Tình trạng tại 03/12/2026** | `CHUA_CO_HIEU_LUC` |\n| **Nhánh cây XNK** | `kiem-tra-chuyen-nganh/bnnmt` |\n| **Quan hệ pháp lý** | Bãi bỏ một phần `48-2012-tt-bnnptnt` và phần nội dung thủy sản đã sửa đổi tại `06-2018-tt-bnnptnt` |\n| **Tệp gốc cục bộ** | `raw/download/datafiles.chinhphu.vn/68-2026-tt-bnnmt.pdf` (`1.956.710` bytes, 2 trang PDF ký số, `SHA-256: 7d0bfda74fa855a151d306c3c5865f94c103666486b744bfd5ad716e185330b7`) |",
+   "tags": [
+    "thong-tu",
+    "bnnmt",
+    "thuy-san",
+    "vietgap",
+    "kiem-tra-chuyen-nganh",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "68/2026/TT-BNNMT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/68-bnnmt.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "68-2026-tt-bnnmt#3",
+   "slug": "68-2026-tt-bnnmt",
+   "duong_dan": "wiki/sources/68-2026-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 68/2026/TT-BNNMT — Bãi bỏ các quy định chứng nhận VietGAP thủy sản trong TT 48-2012-tt-bnnptnt (hiệu lực từ 15/01/2027)",
+   "muc": "Tình trạng hiệu lực",
+   "noi_dung": "| Mốc | Sự kiện |\n|---|---|\n| `28/11/2026` | Bộ Nông nghiệp và Môi trường ban hành **Thông tư `68/2026/TT-BNNMT`** |\n| `Trước 15/01/2027` | Chưa có hiệu lực |\n| **`15/01/2027`** | **Chính thức có hiệu lực**: bãi bỏ phần VietGAP thủy sản trong `48-2012-tt-bnnptnt` và `06-2018-tt-bnnptnt`; ngưng cấp mới/cấp lại/mở rộng Giấy chứng nhận VietGAP thủy sản |",
+   "tags": [
+    "thong-tu",
+    "bnnmt",
+    "thuy-san",
+    "vietgap",
+    "kiem-tra-chuyen-nganh",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "68/2026/TT-BNNMT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/68-bnnmt.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "68-2026-tt-bnnmt#4",
+   "slug": "68-2026-tt-bnnmt",
+   "duong_dan": "wiki/sources/68-2026-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 68/2026/TT-BNNMT — Bãi bỏ các quy định chứng nhận VietGAP thủy sản trong TT 48-2012-tt-bnnptnt (hiệu lực từ 15/01/2027)",
+   "muc": "Cấu trúc (03 điều — 02 trang PDF ký số)",
+   "noi_dung": "1. **Điều 1 (`Bãi bỏ một số khoản, cụm từ, phụ lục của Thông tư số 48-2012-tt-bnnptnt`):** Gồm `11` khoản (`1` đến `11`), bãi bỏ khoản 1 Điều 4, Phụ lục IXA và toàn bộ các cụm từ liên quan đến lĩnh vực **thủy sản** tại căn cứ ban hành, tên Thông tư, Điều 1, khoản 2/3/5 Điều 2, điểm a khoản 1 Điều 6, khoản 1 Điều 16 (`các sản phẩm thuộc lĩnh vực thủy sản;`, `Phụ lục IXA, Phụ lục IXB và`), điểm b khoản 4 Điều 17, Phụ lục I, II, III, VII (các nội dung đã sửa đổi, bổ sung tại `06-2018-tt-bnnptnt`), để thu hẹp phạm vi Thông tư `48-2012-tt-bnnptnt` về trồng trọt và chăn nuôi.\n2. **Điều 2 (`Điều khoản thi hành`):** Quy định Thông tư có hiệu lực thi hành từ ngày **`15/01/2027`**.\n3. **Điều 3 (`Điều khoản chuyển tiếp`):** Gồm `02` khoản chuyển tiếp đối với cơ sở nuôi trồng thủy sản đã được cấp Giấy chứng nhận VietGAP thủy sản (tiếp tục sử dụng đến hết thời hạn ghi trên giấy, trừ trường hợp bị đình chỉ hoặc thu hồi) và tổ chức chứng nhận đã được chỉ định (chỉ tiếp tục đánh giá giám sát, quản lý giấy chứng nhận còn hạn; không cấp mới, cấp mở rộng hoặc cấp lại/cấp đổi).",
+   "tags": [
+    "thong-tu",
+    "bnnmt",
+    "thuy-san",
+    "vietgap",
+    "kiem-tra-chuyen-nganh",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "68-2026-tt-bnnmt#5",
+   "slug": "68-2026-tt-bnnmt",
+   "duong_dan": "wiki/sources/68-2026-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 68/2026/TT-BNNMT — Bãi bỏ các quy định chứng nhận VietGAP thủy sản trong TT 48-2012-tt-bnnptnt (hiệu lực từ 15/01/2027)",
+   "muc": "Nội dung trọng tâm & Tác động chuyển tiếp (Điều 1–3)",
+   "noi_dung": "- **Thu hẹp phạm vi `48-2012-tt-bnnptnt`:** Kể từ `15/01/2027`, cơ chế VietGAP theo Thông tư `48-2012-tt-bnnptnt` không còn áp dụng cho lĩnh vực thủy sản. Doanh nghiệp chế biến, xuất khẩu thủy sản cần tách biệt rõ tiêu chuẩn VietGAP nội địa đã bãi bỏ với các quy chuẩn xuất khẩu bắt buộc như kiểm dịch, an toàn thực phẩm, mã số vùng nuôi/cơ sở đóng gói và cơ sở dữ liệu chuyên ngành thủy sản theo **Thông tư `70/2026/TT-BNNMT`** (cùng hiệu lực `15/01/2027`).\n- **Quy định chuyển tiếp tại Điều 3:**\n  - Giấy chứng nhận VietGAP thủy sản đã được cấp hợp lệ trước ngày `15/01/2027` **tiếp tục có giá trị đến hết thời hạn ghi trên giấy**, trừ trường hợp bị đình chỉ hoặc thu hồi.\n  - Tổ chức chứng nhận đã được chỉ định chỉ tiếp tục thực hiện chức năng **giám sát, quản lý** các giấy chứng nhận đang còn hiệu lực; **không thực hiện cấp mới, cấp lại hoặc mở rộng phạm vi chứng nhận VietGAP thủy sản**.",
+   "tags": [
+    "thong-tu",
+    "bnnmt",
+    "thuy-san",
+    "vietgap",
+    "kiem-tra-chuyen-nganh",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "70/2026/TT-BNNMT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/70-bnnmt.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "68-2026-tt-bnnmt#6",
+   "slug": "68-2026-tt-bnnmt",
+   "duong_dan": "wiki/sources/68-2026-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 68/2026/TT-BNNMT — Bãi bỏ các quy định chứng nhận VietGAP thủy sản trong TT 48-2012-tt-bnnptnt (hiệu lực từ 15/01/2027)",
+   "muc": "Căn cứ pháp lý",
+   "noi_dung": "- **Luật An toàn thực phẩm số `55/2010/QH12`**, được sửa đổi, bổ sung bởi Luật số `28/2018/QH14`; **Luật Thanh tra số `84-2025-qh15`** *(chưa mở mục riêng trong `registry/van-ban/`)*.\n- **Luật Tiêu chuẩn và quy chuẩn kỹ thuật số `68/2006/QH11`**, được sửa đổi, bổ sung bởi Luật số `35/2018/QH14` và Luật số `70/2025/QH15`.\n- **Nghị định số `22/2026/NĐ-CP`** quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Tiêu chuẩn và quy chuẩn kỹ thuật; **Nghị định số `355-2026-nd-cp`** *(chưa mở mục riêng trong `registry/van-ban/`)* quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nông nghiệp và Môi trường.",
+   "tags": [
+    "thong-tu",
+    "bnnmt",
+    "thuy-san",
+    "vietgap",
+    "kiem-tra-chuyen-nganh",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "55/2010/QH12",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2011-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=96032&pageid=27160"
+    },
+    {
+     "so_hieu": "28/2018/QH14",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2019-01-01",
+     "het_hieu_luc_tu": "2026-03-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/luat-so-28-2018-qh14-26903.htm"
+    },
+    {
+     "so_hieu": "68/2006/QH11",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2007-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=30035"
+    },
+    {
+     "so_hieu": "35/2018/QH14",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206103"
+    },
+    {
+     "so_hieu": "70/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214672"
+    },
+    {
+     "so_hieu": "22/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-16",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=216688"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "68-2026-tt-bnnmt#7",
+   "slug": "68-2026-tt-bnnmt",
+   "duong_dan": "wiki/sources/68-2026-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 68/2026/TT-BNNMT — Bãi bỏ các quy định chứng nhận VietGAP thủy sản trong TT 48-2012-tt-bnnptnt (hiệu lực từ 15/01/2027)",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/kiem-tra-chuyen-nganh]] — Khung kiểm tra chuyên ngành và tách bạch chứng nhận tự nguyện với điều kiện xuất nhập khẩu bắt buộc\n- [[concepts/ktcl-bnnmt-2026]] — Kiểm tra chuyên ngành thuộc thẩm quyền Bộ Nông nghiệp và Môi trường năm 2026\n- [[concepts/co-quan-tiep-nhan-sau-sap-nhap]] — Chuyển đổi thẩm quyền ban hành từ Bộ NN&PTNT sang Bộ Nông nghiệp và Môi trường (`BNNMT`)\n- [[concepts/doc-tinh-trang-hieu-luc]] — Nguyên tắc bãi bỏ một phần và điều khoản chuyển tiếp chứng nhận còn hạn",
+   "tags": [
+    "thong-tu",
+    "bnnmt",
+    "thuy-san",
+    "vietgap",
+    "kiem-tra-chuyen-nganh",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "68-2026-tt-bnnmt#8",
+   "slug": "68-2026-tt-bnnmt",
+   "duong_dan": "wiki/sources/68-2026-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 68/2026/TT-BNNMT — Bãi bỏ các quy định chứng nhận VietGAP thủy sản trong TT 48-2012-tt-bnnptnt (hiệu lực từ 15/01/2027)",
+   "muc": "Related sources",
+   "noi_dung": "- `48-2012-tt-bnnptnt` — Thông tư gốc về chứng nhận VietGAP thủy sản, trồng trọt, chăn nuôi (bị bãi bỏ phần thủy sản từ `15/01/2027`; chưa mở mục riêng trong `registry/van-ban/`)\n- `06-2018-tt-bnnptnt` — Thông tư sửa đổi `48-2012-tt-bnnptnt` (bị bãi bỏ phần thủy sản tương ứng từ `15/01/2027`; chưa mở mục riêng trong `registry/van-ban/`)\n- `70-2026-tt-bnnmt` — Thông tư quy định cập nhật, khai thác và quản lý cơ sở dữ liệu chuyên ngành thủy sản (cùng hiệu lực `15/01/2027`)\n- `55-2010-qh12` — Luật An toàn thực phẩm",
+   "tags": [
+    "thong-tu",
+    "bnnmt",
+    "thuy-san",
+    "vietgap",
+    "kiem-tra-chuyen-nganh",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "68-2026-tt-bnnmt#9",
+   "slug": "68-2026-tt-bnnmt",
+   "duong_dan": "wiki/sources/68-2026-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 68/2026/TT-BNNMT — Bãi bỏ các quy định chứng nhận VietGAP thủy sản trong TT 48-2012-tt-bnnptnt (hiệu lực từ 15/01/2027)",
+   "muc": "Open questions",
+   "noi_dung": "- Đến ngày **`15/01/2027`**, chuyển `tinh_trang` của `68/2026/TT-BNNMT` sang `CON_HIEU_LUC` và lưu ý không áp dụng chứng nhận VietGAP thủy sản theo `48-2012-tt-bnnptnt` cho hồ sơ xin cấp mới sau mốc này.",
+   "tags": [
+    "thong-tu",
+    "bnnmt",
+    "thuy-san",
+    "vietgap",
+    "kiem-tra-chuyen-nganh",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "68/2026/TT-BNNMT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/68-bnnmt.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "68-2026-tt-bnnmt#10",
+   "slug": "68-2026-tt-bnnmt",
+   "duong_dan": "wiki/sources/68-2026-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 68/2026/TT-BNNMT — Bãi bỏ các quy định chứng nhận VietGAP thủy sản trong TT 48-2012-tt-bnnptnt (hiệu lực từ 15/01/2027)",
+   "muc": "Notes",
+   "noi_dung": "- Tóm tắt đối chiếu trực tiếp từ tệp PDF ký số bậc A `raw/download/datafiles.chinhphu.vn/68-2026-tt-bnnmt.pdf` (`2` trang, `SHA-256: 7d0bfda74fa855a151d306c3c5865f94c103666486b744bfd5ad716e185330b7`) và `data/dieu-khoan-day-du/68-2026-tt-bnnmt.dieu.jsonl`.",
+   "tags": [
+    "thong-tu",
+    "bnnmt",
+    "thuy-san",
+    "vietgap",
+    "kiem-tra-chuyen-nganh",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "69-2025-qh15#1",
    "slug": "69-2025-qh15",
    "duong_dan": "wiki/sources/69-2025-qh15.md",
@@ -160411,6 +162189,400 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "70-2026-tt-bnnmt#1",
+   "slug": "70-2026-tt-bnnmt",
+   "duong_dan": "wiki/sources/70-2026-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 70/2026/TT-BNNMT — Cập nhật, khai thác và quản lý cơ sở dữ liệu chuyên ngành thủy sản (hiệu lực từ 15/01/2027)",
+   "muc": "Summary",
+   "noi_dung": "**Thông tư `70/2026/TT-BNNMT`** do Bộ Nông nghiệp và Môi trường (BNNMT) ban hành ngày **28/11/2026**, có hiệu lực thi hành từ ngày **`15/01/2027` (`2027-01-15`)**, quy định việc cập nhật, khai thác và quản lý **cơ sở dữ liệu chuyên ngành thủy sản** (thay thế Thông tư `24-2018-tt-bnnptnt` và bãi bỏ Điều 6 Thông tư `01/2022/TT-BNNPTNT` theo khoản 2, 3 Điều 27).\n\nĐối với doanh nghiệp XNK thủy sản, giống/thức ăn thủy sản và nguyên liệu thủy sản khai thác nhập khẩu, Thông tư này thiết lập **hệ thống dữ liệu bắt buộc** liên thông tới Cổng thông tin truy xuất nguồn gốc sản phẩm hàng hóa quốc gia (Điều 17), bao quát: **kiểm dịch giống thủy sản XNK**, **danh mục loài thủy sản xuất khẩu có điều kiện hoặc cấm xuất khẩu**, **CITES thủy sản** (Điều 4), **dữ liệu nhập khẩu nguyên liệu thủy sản khai thác theo Hiệp định PSMA và theo dõi container** gồm mã số thuế doanh nghiệp nhập khẩu, số IMO tàu, giấy phép khai thác, chuyển tải, vận đơn, số container/số niêm phong (Điều 6), cùng **mã số cơ sở đóng gói/chế biến xuất khẩu, truy xuất nguồn gốc theo `37/2026/NĐ-CP` và chứng nhận xuất khẩu sang Hoa Kỳ** (Điều 8).",
+   "tags": [
+    "thong-tu",
+    "bnnmt",
+    "thuy-san",
+    "truy-xuat-nguon-goc",
+    "kiem-tra-chuyen-nganh",
+    "cites",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "70/2026/TT-BNNMT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/70-bnnmt.signed.pdf"
+    },
+    {
+     "so_hieu": "01/2022/TT-BNNPTNT",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-03-04",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "70/2026/TT-BNNMT"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?docid=205232&pageid=27160"
+    },
+    {
+     "so_hieu": "37/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-23",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=216764&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "70-2026-tt-bnnmt#2",
+   "slug": "70-2026-tt-bnnmt",
+   "duong_dan": "wiki/sources/70-2026-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 70/2026/TT-BNNMT — Cập nhật, khai thác và quản lý cơ sở dữ liệu chuyên ngành thủy sản (hiệu lực từ 15/01/2027)",
+   "muc": "Metadata",
+   "noi_dung": "| Thuộc tính | Giá trị theo sổ đăng ký & tệp gốc (`70-bnnmt.signed.pdf`) |\n|---|---|\n| **Số hiệu** | `70/2026/TT-BNNMT` |\n| **Loại văn bản** | Thông tư (`THONG_TU`) |\n| **Cơ quan ban hành** | Bộ Nông nghiệp và Môi trường (`BNNMT`) |\n| **Ngày ban hành** | `2026-11-28` (`28/11/2026`) |\n| **Hiệu lực từ** | **`2027-01-15`** (`15/01/2027` — xác nhận từ `vanban.chinhphu.vn` `docid=220436` và dấu ngày trên bản ký số) |\n| **Tình trạng tại 03/12/2026** | `CHUA_CO_HIEU_LUC` |\n| **Nhánh cây XNK** | `kiem-tra-chuyen-nganh/bnnmt` |\n| **Văn bản bị thay thế / bãi bỏ** | Thay thế toàn bộ **`24-2018-tt-bnnptnt`** (Điều 27 khoản 2); bãi bỏ **Điều 6 `01/2022/TT-BNNPTNT`** (Điều 27 khoản 3) |\n| **Tệp gốc cục bộ** | `raw/download/datafiles.chinhphu.vn/70-2026-tt-bnnmt.pdf` (`1.709.050` bytes, 20 trang PDF ký số, `SHA-256: c0d2b66cadcbfdee8a1afbf5e35736e98b3bfd8b68f9316f37a0beb9744b667a`) |",
+   "tags": [
+    "thong-tu",
+    "bnnmt",
+    "thuy-san",
+    "truy-xuat-nguon-goc",
+    "kiem-tra-chuyen-nganh",
+    "cites",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "70/2026/TT-BNNMT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/70-bnnmt.signed.pdf"
+    },
+    {
+     "so_hieu": "01/2022/TT-BNNPTNT",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-03-04",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "70/2026/TT-BNNMT"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?docid=205232&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "70-2026-tt-bnnmt#3",
+   "slug": "70-2026-tt-bnnmt",
+   "duong_dan": "wiki/sources/70-2026-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 70/2026/TT-BNNMT — Cập nhật, khai thác và quản lý cơ sở dữ liệu chuyên ngành thủy sản (hiệu lực từ 15/01/2027)",
+   "muc": "Tình trạng hiệu lực",
+   "noi_dung": "| Mốc | Sự kiện |\n|---|---|\n| `28/11/2026` | Bộ Nông nghiệp và Môi trường ban hành **Thông tư `70/2026/TT-BNNMT`** |\n| `Trước 15/01/2027` | Chưa có hiệu lực |\n| **`15/01/2027`** | **Chính thức có hiệu lực**; thay thế `24-2018-tt-bnnptnt` và bãi bỏ Điều 6 `01/2022/TT-BNNPTNT` (Điều 27) |",
+   "tags": [
+    "thong-tu",
+    "bnnmt",
+    "thuy-san",
+    "truy-xuat-nguon-goc",
+    "kiem-tra-chuyen-nganh",
+    "cites",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "70/2026/TT-BNNMT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/70-bnnmt.signed.pdf"
+    },
+    {
+     "so_hieu": "01/2022/TT-BNNPTNT",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-03-04",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "70/2026/TT-BNNMT"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?docid=205232&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "70-2026-tt-bnnmt#4",
+   "slug": "70-2026-tt-bnnmt",
+   "duong_dan": "wiki/sources/70-2026-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 70/2026/TT-BNNMT — Cập nhật, khai thác và quản lý cơ sở dữ liệu chuyên ngành thủy sản (hiệu lực từ 15/01/2027)",
+   "muc": "Cấu trúc (06 chương, 28 điều — 20 trang PDF ký số)",
+   "noi_dung": "- **Chương I (Điều 1–3):** Quy định chung — phạm vi điều chỉnh, đối tượng áp dụng, giải thích từ ngữ.\n- **Chương II (Điều 4–12):** Hệ thống dữ liệu thành phần trong cơ sở dữ liệu chuyên ngành thủy sản (nuôi trồng thủy sản tại **Điều 4**; bảo vệ nguồn lợi & tàu cá/cảng cá/IUU/nhập khẩu thủy sản khai thác tại **Điều 6**; chế biến, thương mại và thị trường XNK thủy sản tại **Điều 8**; cùng dữ liệu kiểm ngư, phòng chống dịch bệnh/môi trường...).\n- **Chương III (Điều 13–17):** Xây dựng, cập nhật, kết nối, chia sẻ dữ liệu (đặc biệt **Điều 17** kết nối, liên thông với Cổng thông tin truy xuất nguồn gốc quốc gia).\n- **Chương IV (Điều 18–21):** Khai thác, sử dụng và bảo mật dữ liệu.\n- **Chương V (Điều 22–25):** Trách nhiệm của cơ quan chuyên môn, địa phương và tổ chức, cá nhân.\n- **Chương VI (Điều 26–28):** Điều khoản thi hành (Điều 27 hiệu lực và thay thế/bãi bỏ văn bản cũ).",
+   "tags": [
+    "thong-tu",
+    "bnnmt",
+    "thuy-san",
+    "truy-xuat-nguon-goc",
+    "kiem-tra-chuyen-nganh",
+    "cites",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "70-2026-tt-bnnmt#5",
+   "slug": "70-2026-tt-bnnmt",
+   "duong_dan": "wiki/sources/70-2026-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 70/2026/TT-BNNMT — Cập nhật, khai thác và quản lý cơ sở dữ liệu chuyên ngành thủy sản (hiệu lực từ 15/01/2027)",
+   "muc": "Nội dung trọng tâm về XNK thủy sản, PSMA, CITES & Truy xuất nguồn gốc > 1. Dữ liệu giống, thức ăn, hóa chất thủy sản & CITES (Điều 4)",
+   "noi_dung": "- **Khoản 1 điểm b–d (Giống thủy sản):** Dữ liệu sản lượng sản xuất và **xuất khẩu, nhập khẩu giống thủy sản**; kết quả **kiểm dịch giống thủy sản XNK**; danh mục **loài thủy sản xuất khẩu có điều kiện** và **loài thủy sản cấm xuất khẩu**.\n- **Khoản 2 điểm b–c (Thức ăn & sản phẩm xử lý môi trường nuôi trồng):** Dữ liệu sản lượng nhập khẩu, xuất khẩu; danh mục hóa chất, chế phẩm sinh học được phép lưu hành hoặc bị cấm sử dụng.\n- **Khoản 3 điểm d (Loài nguy cấp & Phụ lục CITES):** Dữ liệu xác nhận nguồn gốc loài thủy sản thuộc Phụ lục **CITES** và loài thủy sản nguy cấp, quý, hiếm có nguồn gốc từ nuôi trồng, khai thác tự nhiên hoặc **nhập khẩu**.",
+   "tags": [
+    "thong-tu",
+    "bnnmt",
+    "thuy-san",
+    "truy-xuat-nguon-goc",
+    "kiem-tra-chuyen-nganh",
+    "cites",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "70-2026-tt-bnnmt#6",
+   "slug": "70-2026-tt-bnnmt",
+   "duong_dan": "wiki/sources/70-2026-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 70/2026/TT-BNNMT — Cập nhật, khai thác và quản lý cơ sở dữ liệu chuyên ngành thủy sản (hiệu lực từ 15/01/2027)",
+   "muc": "Nội dung trọng tâm về XNK thủy sản, PSMA, CITES & Truy xuất nguồn gốc > 2. Truy xuất nguồn gốc nguyên liệu thủy sản nhập khẩu theo PSMA & container (Điều 6)",
+   "noi_dung": "- **Khoản 6 Điều 6:** Quản lý dữ liệu cam kết, giấy xác nhận nguồn gốc đối với **sản phẩm thủy sản xuất khẩu có nguồn gốc từ nguyên liệu thủy sản khai thác nhập khẩu** (chứng minh không vi phạm khai thác IUU).\n- **Khoản 9 Điều 6:** Dữ liệu quản lý nhập khẩu nguyên liệu thủy sản khai thác **theo Hiệp định PSMA và qua container**, ghi nhận tối thiểu:\n  - Mã số thuế của doanh nghiệp nhập khẩu;\n  - Thông tin tàu khai thác (số IMO, giấy phép khai thác, hoạt động chuyển tải nếu có);\n  - Vận đơn (`B/L`), số container, số niêm phong (`seal`);\n  - Quốc gia xuất khẩu, cảng xuất khẩu và kho/cơ sở tiếp nhận đích.",
+   "tags": [
+    "thong-tu",
+    "bnnmt",
+    "thuy-san",
+    "truy-xuat-nguon-goc",
+    "kiem-tra-chuyen-nganh",
+    "cites",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "70-2026-tt-bnnmt#7",
+   "slug": "70-2026-tt-bnnmt",
+   "duong_dan": "wiki/sources/70-2026-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 70/2026/TT-BNNMT — Cập nhật, khai thác và quản lý cơ sở dữ liệu chuyên ngành thủy sản (hiệu lực từ 15/01/2027)",
+   "muc": "Nội dung trọng tâm về XNK thủy sản, PSMA, CITES & Truy xuất nguồn gốc > 3. Thị trường XNK, mã đóng gói/chế biến & chứng nhận xuất khẩu sang Hoa Kỳ (Điều 8 & Điều 17)",
+   "noi_dung": "- **Khoản 1–4 Điều 8:** Theo dõi mã số cơ sở chế biến, cơ sở đóng gói xuất khẩu; dữ liệu thị trường xuất nhập khẩu thủy sản gắn với **mã HS / HTS**, yêu cầu kiểm dịch/SPS, rào cản thương mại; dữ liệu truy xuất nguồn gốc thực hiện đồng bộ theo **Điều 22 và Điều 23 Nghị định `37/2026/NĐ-CP`**; và dữ liệu **cấp giấy chứng nhận đủ điều kiện xuất khẩu thủy sản sang thị trường Hoa Kỳ**.\n- **Điều 17:** Quy định cơ chế kết nối, chia sẻ dữ liệu từ cơ sở dữ liệu chuyên ngành thủy sản lên Cổng thông tin truy xuất nguồn gốc sản phẩm, hàng hóa quốc gia.",
+   "tags": [
+    "thong-tu",
+    "bnnmt",
+    "thuy-san",
+    "truy-xuat-nguon-goc",
+    "kiem-tra-chuyen-nganh",
+    "cites",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "37/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-23",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=216764&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "70-2026-tt-bnnmt#8",
+   "slug": "70-2026-tt-bnnmt",
+   "duong_dan": "wiki/sources/70-2026-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 70/2026/TT-BNNMT — Cập nhật, khai thác và quản lý cơ sở dữ liệu chuyên ngành thủy sản (hiệu lực từ 15/01/2027)",
+   "muc": "Căn cứ pháp lý",
+   "noi_dung": "- **Luật Thủy sản `18-2017-qh14`** và các luật sửa đổi, liên quan (`146/2025/QH15`, `21-2026-qh16`, `43/2024/QH15`, `31-2024-qh15`, `60-2024-qh15`, `116/2025/QH15`, `91-2025-qh15`, `20-2023-qh15`, `148-2025-qh15`).\n- **Nghị định `37/2026/NĐ-CP`** quy định chi tiết Luật Chất lượng sản phẩm, hàng hóa (Điều 22–23 về truy xuất nguồn gốc) cùng các nghị định về thủy sản và phân định thẩm quyền (`41-2026-nd-cp`, `165-2025-nd-cp`, `194-2025-nd-cp`, `278-2025-nd-cp`, `246-2026-nd-cp` — chưa mở mục riêng trong `registry/van-ban/`).",
+   "tags": [
+    "thong-tu",
+    "bnnmt",
+    "thuy-san",
+    "truy-xuat-nguon-goc",
+    "kiem-tra-chuyen-nganh",
+    "cites",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "146/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=216543"
+    },
+    {
+     "so_hieu": "43/2024/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-08-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=211201&classid=1&orggroupid=1"
+    },
+    {
+     "so_hieu": "116/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=216499"
+    },
+    {
+     "so_hieu": "37/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-23",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=216764&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "70-2026-tt-bnnmt#9",
+   "slug": "70-2026-tt-bnnmt",
+   "duong_dan": "wiki/sources/70-2026-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 70/2026/TT-BNNMT — Cập nhật, khai thác và quản lý cơ sở dữ liệu chuyên ngành thủy sản (hiệu lực từ 15/01/2027)",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/cites-vn]] — Kiểm soát loài thuộc Phụ lục CITES (gắn khoản 3 điểm d Điều 4)\n- [[concepts/dong-vat-hoang-da-nguy-cap]] — Xác nhận nguồn gốc động vật thủy sinh nguy cấp, quý, hiếm\n- [[concepts/kiem-dich-dong-thuc-vat]] — Kiểm dịch giống và sản phẩm thủy sản XNK\n- [[concepts/ktcl-bnnmt-2026]] — Khung quản lý chuyên ngành của Bộ Nông nghiệp và Môi trường",
+   "tags": [
+    "thong-tu",
+    "bnnmt",
+    "thuy-san",
+    "truy-xuat-nguon-goc",
+    "kiem-tra-chuyen-nganh",
+    "cites",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "70-2026-tt-bnnmt#10",
+   "slug": "70-2026-tt-bnnmt",
+   "duong_dan": "wiki/sources/70-2026-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 70/2026/TT-BNNMT — Cập nhật, khai thác và quản lý cơ sở dữ liệu chuyên ngành thủy sản (hiệu lực từ 15/01/2027)",
+   "muc": "Related sources",
+   "noi_dung": "- `24-2018-tt-bnnptnt` — Thông tư cũ quy định cập nhật, khai thác và quản lý cơ sở dữ liệu quốc gia về thủy sản, bị thay thế từ `15/01/2027` (chưa mở mục riêng trong `registry/van-ban/`)\n- `01-2022-tt-bnnptnt` — Thông tư bị bãi bỏ Điều 6 kể từ ngày `15/01/2027`\n- `37-2026-nd-cp` — Nghị định hướng dẫn truy xuất nguồn gốc (Điều 22–23 được dẫn chiếu tại Điều 8 `70/2026/TT-BNNMT`)\n- `68-2026-tt-bnnmt` — Thông tư cùng hiệu lực `15/01/2027` bãi bỏ chứng nhận VietGAP thủy sản",
+   "tags": [
+    "thong-tu",
+    "bnnmt",
+    "thuy-san",
+    "truy-xuat-nguon-goc",
+    "kiem-tra-chuyen-nganh",
+    "cites",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "70/2026/TT-BNNMT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/70-bnnmt.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "70-2026-tt-bnnmt#11",
+   "slug": "70-2026-tt-bnnmt",
+   "duong_dan": "wiki/sources/70-2026-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 70/2026/TT-BNNMT — Cập nhật, khai thác và quản lý cơ sở dữ liệu chuyên ngành thủy sản (hiệu lực từ 15/01/2027)",
+   "muc": "Open questions",
+   "noi_dung": "- Trên trang 19 bản PDF ký số `70-bnnmt.signed.pdf`, dòng ngày có hiệu lực tại Điều 27 đang in phôi `ngày ... tháng ... năm ....` với dấu đóng tay `15 / 01 / 2027`; mốc `2027-01-15` đã được đối chiếu xác nhận trên `vanban.chinhphu.vn` (`docid=220436`). Tới ngày `15/01/2027`, chuyển `tinh_trang` sang `CON_HIEU_LUC`.",
+   "tags": [
+    "thong-tu",
+    "bnnmt",
+    "thuy-san",
+    "truy-xuat-nguon-goc",
+    "kiem-tra-chuyen-nganh",
+    "cites",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "70-2026-tt-bnnmt#12",
+   "slug": "70-2026-tt-bnnmt",
+   "duong_dan": "wiki/sources/70-2026-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 70/2026/TT-BNNMT — Cập nhật, khai thác và quản lý cơ sở dữ liệu chuyên ngành thủy sản (hiệu lực từ 15/01/2027)",
+   "muc": "Notes",
+   "noi_dung": "- Tóm tắt đối chiếu trực tiếp từ tệp PDF ký số bậc A `raw/download/datafiles.chinhphu.vn/70-2026-tt-bnnmt.pdf` (`20` trang, `SHA-256: c0d2b66cadcbfdee8a1afbf5e35736e98b3bfd8b68f9316f37a0beb9744b667a`), `data/dieu-khoan-day-du/70-2026-tt-bnnmt.dieu.jsonl` (`28` điều) và thẻ công bố trên `vanban.chinhphu.vn` (`docid=220436`).",
+   "tags": [
+    "thong-tu",
+    "bnnmt",
+    "thuy-san",
+    "truy-xuat-nguon-goc",
+    "kiem-tra-chuyen-nganh",
+    "cites",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "71-2010-tt-bnnptnt#1",
    "slug": "71-2010-tt-bnnptnt",
    "duong_dan": "wiki/sources/71-2010-tt-bnnptnt.md",
@@ -161175,6 +163347,329 @@
    "muc": "Liên kết nội bộ",
    "noi_dung": "- [[concepts/kiem-tra-chat-luong-bxd]] — Tổng hợp KTCN Bộ Xây dựng\n- [[sources/49-2026-tt-bxd]] ([[sources/49-pl1-2026-tt-bxd]], [[sources/49-pl2-2026-tt-bxd]]) — Văn bản thay thế danh mục KTCN phương tiện GTVT từ `01/07/2026`\n- [[sources/12-2022-tt-bgtvt]], [[sources/62-2024-tt-bgtvt]] — Các thông tư danh mục cũ liên quan",
    "tags": [],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "71-2026-tt-bct#1",
+   "slug": "71-2026-tt-bct",
+   "duong_dan": "wiki/sources/71-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 71/2026/TT-BCT — Tiêu chí phân loại, phân hạng trung tâm logistics và tự công bố trên TradeNode.vn (hiệu lực từ 08/01/2027)",
+   "muc": "Summary",
+   "noi_dung": "**Thông tư `71/2026/TT-BCT`** do Bộ Công Thương ban hành ngày **19/11/2026**, có hiệu lực thi hành từ ngày **`08/01/2027` (`2027-01-08`)** (khoản 1 Điều 14), quy định tiêu chí phân loại, phân hạng trung tâm logistics và cơ chế **tự đánh giá, tự công bố** thông tin trên **Cơ sở dữ liệu hạ tầng thương mại quốc gia tại địa chỉ `TradeNode.vn`**.\n\nĐiểm mấu chốt cần lưu ý trong thực hành giao nhận và thủ tục XNK tại **khoản 5 Điều 4**: việc phân loại, phân hạng và tự công bố theo Thông tư `71/2026/TT-BCT` **không thay thế các điều kiện, giấy phép, chứng nhận chuyên ngành** khi vận hành kho bãi chuyên dụng (như kho ngoại quan, điểm thu gom hàng lẻ `CFS`, địa điểm kiểm tra/lưu giữ hàng XNK, khu phi thuế quan hoặc điều kiện an toàn, phòng cháy).",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "trung-tam-logistics",
+    "ha-tang-thuong-mai",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "71/2026/TT-BCT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-08",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220328"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "71-2026-tt-bct#2",
+   "slug": "71-2026-tt-bct",
+   "duong_dan": "wiki/sources/71-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 71/2026/TT-BCT — Tiêu chí phân loại, phân hạng trung tâm logistics và tự công bố trên TradeNode.vn (hiệu lực từ 08/01/2027)",
+   "muc": "Metadata",
+   "noi_dung": "| Thuộc tính | Giá trị theo sổ đăng ký & tệp gốc (`71-bct.signed.pdf`) |\n|---|---|\n| **Số hiệu** | `71/2026/TT-BCT` |\n| **Loại văn bản** | Thông tư (`THONG_TU`) |\n| **Cơ quan ban hành** | Bộ Công Thương (`BCT`) |\n| **Ngày ban hành** | `2026-11-19` (`19/11/2026`) |\n| **Hiệu lực từ** | **`2027-01-08`** (`08/01/2027` — Điều 14 khoản 1) |\n| **Tình trạng tại 03/12/2026** | `CHUA_CO_HIEU_LUC` |\n| **Nhánh cây XNK** | `quan-ly-ngoai-thuong` |\n| **Tệp gốc cục bộ** | `raw/download/datafiles.chinhphu.vn/71-2026-tt-bct.pdf` (`1.425.902` bytes, 10 trang PDF ký số, `SHA-256: ca8cd5a4952f9310ae96ce65189343a35c5c42a5e328dd872068b677d09a6894`) |",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "trung-tam-logistics",
+    "ha-tang-thuong-mai",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "71/2026/TT-BCT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-08",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220328"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "71-2026-tt-bct#3",
+   "slug": "71-2026-tt-bct",
+   "duong_dan": "wiki/sources/71-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 71/2026/TT-BCT — Tiêu chí phân loại, phân hạng trung tâm logistics và tự công bố trên TradeNode.vn (hiệu lực từ 08/01/2027)",
+   "muc": "Tình trạng hiệu lực",
+   "noi_dung": "| Mốc | Sự kiện |\n|---|---|\n| `19/11/2026` | Bộ Công Thương ban hành **Thông tư `71/2026/TT-BCT`** |\n| `Trước 08/01/2027` | Chưa có hiệu lực |\n| **`08/01/2027`** | **Chính thức có hiệu lực thi hành** (Điều 14 khoản 1) |",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "trung-tam-logistics",
+    "ha-tang-thuong-mai",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "71/2026/TT-BCT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-08",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220328"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "71-2026-tt-bct#4",
+   "slug": "71-2026-tt-bct",
+   "duong_dan": "wiki/sources/71-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 71/2026/TT-BCT — Tiêu chí phân loại, phân hạng trung tâm logistics và tự công bố trên TradeNode.vn (hiệu lực từ 08/01/2027)",
+   "muc": "Cấu trúc (04 chương, 14 điều + 02 Phụ lục — 10 trang PDF ký số)",
+   "noi_dung": "- **Chương I (Điều 1–4):** Quy định chung — phạm vi, đối tượng, giải thích từ ngữ và nguyên tắc áp dụng (**khoản 5 Điều 4** tách bạch với giấy phép/điều kiện chuyên ngành).\n- **Chương II (Điều 5–8):** Tiêu chí phân hạng (**Hạng I** tại Điều 5, **Hạng II** tại Điều 6, **Hạng III** tại Điều 7) và phân loại theo chức năng/phương thức (**Điều 8**).\n- **Chương III (Điều 9–10):** Đánh giá, tự công bố hạng, loại trung tâm logistics và cập nhật thông tin trên `TradeNode.vn` (kèm cơ chế tạm công bố khi hệ thống chưa vận hành).\n- **Chương IV (Điều 11–14):** Trách nhiệm quản lý của Bộ Công Thương, UBND cấp tỉnh, tổ chức/cá nhân và hiệu lực thi hành (`08/01/2027`).\n- **Phụ lục I & Phụ lục II (trang 8–10):** Mẫu tự công bố thông tin trung tâm logistics (Phụ lục I) và danh mục chữ viết tắt công nghệ, vận hành như `TEU`, `WMS`, `TMS`, `OMS`, `ERP`, `EDI`, `API`, `IoT`, `RFID`, `AI`, `24/7` (Phụ lục II).",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "trung-tam-logistics",
+    "ha-tang-thuong-mai",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "71-2026-tt-bct#5",
+   "slug": "71-2026-tt-bct",
+   "duong_dan": "wiki/sources/71-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 71/2026/TT-BCT — Tiêu chí phân loại, phân hạng trung tâm logistics và tự công bố trên TradeNode.vn (hiệu lực từ 08/01/2027)",
+   "muc": "Nội dung trọng tâm về Phân hạng, Phân loại & Tự công bố > 1. Bộ tiêu chí 03 hạng trung tâm logistics (Điều 5–7)",
+   "noi_dung": "| Hạng | Cấp độ | Diện tích & Năng lực xử lý | Kết nối hạ tầng & Tự động hóa (`WMS`) |\n|---|---|---|---|\n| **Hạng I** *(Điều 5)* | Cấp quốc tế / quốc gia | Từ **`20 ha`** trở lên; **`≥ 3 triệu tấn/năm`** hoặc **`≥ 200.000 TEU/năm`** hoặc **`≥ 35 triệu đơn hàng/năm`** | Kết nối trực tiếp **`≥ 02` phương thức vận tải** và kết nối trực tiếp đường cao tốc hoặc quốc lộ lớn; **`≥ 200` vị trí đỗ container**; **`WMS` mức 1** |\n| **Hạng II** *(Điều 6)* | Cấp vùng / liên tỉnh | Từ **`10` đến dưới `20 ha`**; **`1` đến dưới `3 triệu tấn/năm`** hoặc **`70.000` đến dưới `200.000 TEU/năm`** | Hệ thống **`WMS` mức 2**, tỷ lệ tự động hóa **`≥ 30%`** |\n| **Hạng III** *(Điều 7)* | Cấp tỉnh | Từ **`03` đến dưới `10 ha`**; **dưới `1 triệu tấn/năm`** hoặc **dưới `70.000 TEU/năm`** hoặc **dưới `10 triệu đơn hàng/năm`** | Kết nối trực tiếp đường giao thông gắn vùng sản xuất và tiêu thụ cấp tỉnh; **`WMS` mức 3**, tỷ lệ tự động hóa **`≥ 10%`** |",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "trung-tam-logistics",
+    "ha-tang-thuong-mai",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "71-2026-tt-bct#6",
+   "slug": "71-2026-tt-bct",
+   "duong_dan": "wiki/sources/71-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 71/2026/TT-BCT — Tiêu chí phân loại, phân hạng trung tâm logistics và tự công bố trên TradeNode.vn (hiệu lực từ 08/01/2027)",
+   "muc": "Nội dung trọng tâm về Phân hạng, Phân loại & Tự công bố > 2. Năm loại trung tâm logistics (Điều 8)",
+   "noi_dung": "1. Trung tâm logistics theo phương thức vận tải (**cảng biển và hàng không**).\n2. Trung tâm logistics theo ngành hàng (**nông sản, thủy sản, công nghiệp, hàng hóa đặc biệt**).\n3. Trung tâm logistics **khu chế xuất, khu thương mại tự do, khu phi thuế quan**.\n4. Trung tâm logistics **biên giới, cửa khẩu**.\n5. Trung tâm logistics **thương mại điện tử**.",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "trung-tam-logistics",
+    "ha-tang-thuong-mai",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "71-2026-tt-bct#7",
+   "slug": "71-2026-tt-bct",
+   "duong_dan": "wiki/sources/71-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 71/2026/TT-BCT — Tiêu chí phân loại, phân hạng trung tâm logistics và tự công bố trên TradeNode.vn (hiệu lực từ 08/01/2027)",
+   "muc": "Nội dung trọng tâm về Phân hạng, Phân loại & Tự công bố > 3. Cơ chế tự đánh giá, tự công bố & Ranh giới giấy phép chuyên ngành (Điều 4, 9, 10)",
+   "noi_dung": "- **Tự công bố & chịu trách nhiệm (Điều 9–10):** Tổ chức, cá nhân quản lý, vận hành trung tâm logistics căn cứ Điều 5–8 tự đánh giá và công bố theo Phụ lục I lên **`TradeNode.vn`**. Trong giai đoạn Cơ sở dữ liệu hạ tầng thương mại quốc gia chưa vận hành, tổ chức/cá nhân đăng tải công khai trên **trang điện tử chính thức của mình** và thông báo cho cơ quan quản lý địa phương trong thời hạn **`05` ngày làm việc** (Điều 10).\n- **Không thay thế giấy phép hải quan/kho bãi (khoản 5 Điều 4):** Việc công bố hạng hoặc loại (kể cả loại trung tâm logistics cửa khẩu hay khu phi thuế quan) chỉ phục vụ phân hạng hạ tầng thương mại; nếu bên trong trung tâm có hoạt động kho ngoại quan, kho `CFS`, địa điểm tập kết/kiểm tra hàng XNK hay lưu giữ hàng kiểm dịch/hóa chất thì **vẫn phải đáp ứng đầy đủ điều kiện công nhận và giấy phép theo pháp luật chuyên ngành tương ứng**.",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "trung-tam-logistics",
+    "ha-tang-thuong-mai",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "71-2026-tt-bct#8",
+   "slug": "71-2026-tt-bct",
+   "duong_dan": "wiki/sources/71-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 71/2026/TT-BCT — Tiêu chí phân loại, phân hạng trung tâm logistics và tự công bố trên TradeNode.vn (hiệu lực từ 08/01/2027)",
+   "muc": "Căn cứ pháp lý",
+   "noi_dung": "- **Luật Thương mại** ngày `14/06/2005` (`36/2005/QH11`), **Luật Quản lý ngoại thương** ngày `12/06/2017` (`05/2017/QH14`), **Luật Hải quan** ngày `23/06/2014` (`54/2014/QH13`) được sửa đổi, bổ sung bởi **Luật số `90/2025/QH15`** ngày `25/06/2025`, và **Luật Thương mại điện tử** ngày `10/12/2025`.\n- **Nghị định số `351/2026/NĐ-CP`** ngày `11/09/2026` (chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương) và **Nghị định số `163-2017-nd-cp`** ngày `30/12/2017` (quy định về kinh doanh dịch vụ logistics; chưa mở mục riêng trong `registry/van-ban/`).",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "trung-tam-logistics",
+    "ha-tang-thuong-mai",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "36/2005/QH11",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2006-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=14765"
+    },
+    {
+     "so_hieu": "05/2017/QH14",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=190308&pageid=27160"
+    },
+    {
+     "so_hieu": "54/2014/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=175358&pageid=27160"
+    },
+    {
+     "so_hieu": "90/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214558"
+    },
+    {
+     "so_hieu": "351/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-09-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=219447&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "71-2026-tt-bct#9",
+   "slug": "71-2026-tt-bct",
+   "duong_dan": "wiki/sources/71-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 71/2026/TT-BCT — Tiêu chí phân loại, phân hạng trung tâm logistics và tự công bố trên TradeNode.vn (hiệu lực từ 08/01/2027)",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/thu-tuc-hai-quan-xnk]] — Thủ tục hải quan tại kho ngoại quan, CFS, địa điểm thông quan (ranh giới với khoản 5 Điều 4)\n- [[concepts/thu-tuc-tai-cua-khau-nhap]] — Bối cảnh vận hành trung tâm logistics biên giới, cửa khẩu, cảng biển/hàng không\n- [[concepts/kiem-tra-chuyen-nganh]] — Điều kiện kho bãi kiểm tra chuyên ngành không bị thay thế bởi tự công bố theo Thông tư 71",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "trung-tam-logistics",
+    "ha-tang-thuong-mai",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "71-2026-tt-bct#10",
+   "slug": "71-2026-tt-bct",
+   "duong_dan": "wiki/sources/71-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 71/2026/TT-BCT — Tiêu chí phân loại, phân hạng trung tâm logistics và tự công bố trên TradeNode.vn (hiệu lực từ 08/01/2027)",
+   "muc": "Related sources",
+   "noi_dung": "- `05-2017-qh14` — Luật Quản lý ngoại thương\n- `351-2026-nd-cp` — Nghị định hướng dẫn liên quan quản lý hạ tầng thương mại / dịch vụ logistics\n- `163-2017-nd-cp` — Nghị định quy định về kinh doanh dịch vụ logistics (chưa mở mục riêng trong `registry/van-ban/`)",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "trung-tam-logistics",
+    "ha-tang-thuong-mai",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "71-2026-tt-bct#11",
+   "slug": "71-2026-tt-bct",
+   "duong_dan": "wiki/sources/71-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 71/2026/TT-BCT — Tiêu chí phân loại, phân hạng trung tâm logistics và tự công bố trên TradeNode.vn (hiệu lực từ 08/01/2027)",
+   "muc": "Open questions",
+   "noi_dung": "- Đến ngày **`08/01/2027`**, chuyển `tinh_trang` của `71/2026/TT-BCT` sang `CON_HIEU_LUC` và theo dõi tiến độ vận hành chính thức cổng `TradeNode.vn`.",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "trung-tam-logistics",
+    "ha-tang-thuong-mai",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "71/2026/TT-BCT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-08",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220328"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "71-2026-tt-bct#12",
+   "slug": "71-2026-tt-bct",
+   "duong_dan": "wiki/sources/71-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 71/2026/TT-BCT — Tiêu chí phân loại, phân hạng trung tâm logistics và tự công bố trên TradeNode.vn (hiệu lực từ 08/01/2027)",
+   "muc": "Notes",
+   "noi_dung": "- Tóm tắt đối chiếu trực tiếp từ tệp PDF ký số bậc A `raw/download/datafiles.chinhphu.vn/71-2026-tt-bct.pdf` (`10` trang, `SHA-256: ca8cd5a4952f9310ae96ce65189343a35c5c42a5e328dd872068b677d09a6894`) và `data/dieu-khoan-day-du/71-2026-tt-bct.dieu.jsonl` (`14` điều).",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "trung-tam-logistics",
+    "ha-tang-thuong-mai",
+    "chua-co-hieu-luc"
+   ],
    "confidence": "high",
    "van_ban_lien_quan": [],
    "canh_bao_hieu_luc": false

@@ -1,0 +1,530 @@
+Người ký: Bộ Công
+Thương
+Té chức: Bộ Công thương
+
+BỘ CÔNG THƯƠNG CỘNG HÒA XÃ _... ___ Ngày ký 11/06/2026 -
+ps Độc lập - Tw do - Hanh phúc
+
+Số: 3 1/2026/TT-BCT Hà Nội, ngày JA tháng £ năm 2026
+
+THÔNG TƯ
+Quy định về truy xuất nguồn gốc sản phẩm, hàng hóa
+thuộc phạm vi quản lý của Bộ Công Thương
+
+Căn cứ Luật Chat lượng san phẩm, hang hóa số 05/2007/QH12, được sửa
+đổi, bổ sung bởi Luật số 78/2025/QH15;
+
+Căn cứ Luật Bảo vệ quyén lợi người tiêu dùng số 1 9/2023/0H15, được sửa
+đổi, bổ sung bởi Luật số 11 6/2025/0H15;
+
+Căn cứ Luật Giao dịch điện tử số 20/2023/QH15;
+
+Căn cứ Nghị định số 55/2024/ND- CP của Chính phủ quy định chi tiết một
+số điều của Luật Bảo vệ quyên lợi người tiêu dùng;
+
+Căn cứ Nghị định số 40/2025/ND- CP cua Chính phủ quy định chức năng,
+nhiệm vụ, quyên hạn và cơ cấu tổ chức của Bộ Công Thương, được sửa đổi, bồ
+sung bởi Nghị định số 109/2025/NĐ-CP và Nghị định số 193/2025/NĐ-CP;
+
+Căn cứ Nghị định số 37/2026/NĐ-CP của Chính phủ quy dinh chi tiét mét
+số diéu và biện pháp dé tổ chức, hướng dân thi hành Luật Chat lượng san phẩm,
+hàng hóa và Luật sửa đổi, bồ sung một số điều của Luật Chất lượng sản phẩm,
+hàng hóa;
+
+Theo dé nghị của Cục trưởng Cục Quản lý và Phát triển thị truong trong nước,
+
+Bộ trưởng Bộ Công Thương ban hành Thông tư quy định về truy xuất nguon
+sốc đối với sản phẩm, hàng hóa thuộc phạm vi quan lý của Bộ Công Thương.
+
+Chương I
+QUY ĐỊNH CHUNG
+Điều 1. Phạm vi điều chỉnh
+1. Thông tư này quy định về truy xuất nguồn gốc đối với sản phẩm, hàng
+hóa có mức độ rủi ro cao thuộc phạm vi quản lý của Bộ Công Thương.
+2. Sản phẩm, hàng hóa lưu thông trên thị trường không thuộc phạm vi điều
+
+chỉnh của khoản 1 Điều này do thương nhân tự nguyện thực hiện truy xuất nguồn
+gốc theo quy định của Thông tư này.
+
+w⁄
+
+Điều 2. Đối tượng áp dụng
+
+1. Thương nhân sản xuất, kinh doanh, nhập khẩu sản phẩm, hàng hóa thuộc
+phạm vi điều chỉnh của Thông tư này.
+
+2. Người tiêu dùng.
+
+3. Cơ quan quản lý nhà nước và tô chức, cá nhân liên quan.
+Điều 3. Giải thích từ ngữ
+
+Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau:
+
+1. Hàng hóa lưu thông trên thị trường là sản pham, hàng hóa được đưa ra
+thị trường để thực hiện các hoạt động trưng bày, khuyến mại, vận chuyên, bảo
+quản, lưu giữ và mua bán, bao gồm cả việc mua bán trên nền tảng số phục vụ giao
+dịch điện tử; không bao gồm hàng hóa đang trong quá trình vận chuyển từ cửa
+khẩu về kho lưu giữ đầu tiên và lưu giữ tại kho này đối với hàng nhập khẩu, cũng
+như hàng hóa xuất khẩu quay trở lại từ cửa khẩu về kho lưu giữ.
+
+2. Mã định danh sản phẩm là mã sé hoặc mã ký hiệu duy nhất được tạo lập
+trên cơ sở thông tin do thương nhân cung cấp, gắn với một hoặc một nhóm sản
+phẩm cụ thể, nhằm nhận diện và xác thực thông tin về sản phẩm, phục vụ quản trị
+và vận hành Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương.
+
+3. Giao diện kết nói dữ liệu ung dung (Application Programming Interface
+— API) là tập hợp các quy tắc và chuẩn kỹ thuật cho phép các hệ thống phần mềm
+khác nhau trao đổi dữ liệu tự động, bảo đảm tính chính xác, toàn vẹn và an toàn
+của dữ liệu trong quá trình kết nối.
+
+4. Hệ thống truy xuất nguôn sóc hàng hóa của Bộ Công Thương là hệ thống
+bao gồm hoạt động định danh kiểu loại, lô hoặc một đơn vị sản phẩm, hàng hóa,
+thu thập, lưu trữ và chia sẻ thông tin về sản phẩm, hàng hóa theo thời gian, địa
+điểm nhằm quản lý thông tin về chất lượng và an toàn của sản phẩm, hàng hóa,
+do Bộ Công Thương xây dựng và vận hành.
+
+Điều 4. Nguyên tắc áp dụng
+
+1. Việc truy xuất nguồn gốc sản phẩm, hàng hóa được thực hiện theo các
+nguyên tac sau:
+
+a) Bắt buộc áp dụng đối với sản pham, hàng hóa có mức độ rủi ro cao thuộc
+phạm vi quản lý của Bộ Công Thương theo quy định tại khoản 1 Điều 1 Thông tư
+này.
+
+b) Khuyến khích áp dụng đối với các sản phẩm, hàng hóa khác do thương
+nhân tự nguyện thực hiện truy xuất nguồn gốc.
+
+2. Thương nhân sản xuất, kinh doanh, nhập khẩu sản phẩm, hàng hóa theo
+quy định tại Điều 1 lựa chọn khai báo trên Hệ thống truy xuất nguồn gốc hàng
+
+w
+
+3
+
+hóa của Bộ Công Thương hoặc xây dựng hệ thống truy. xuất nguồn gốc nội bộ
+theo quy định tại Điều 9 Thông tư này. Hệ thông truy xuất nguồn gốc nội bộ của
+thương nhân phải kết nối với Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công
+Thương.
+
+3. Bảo đảm các quy định về bảo mật thông tin, an ninh mạng trong quá trình
+thực hiện truy xuât nguồn gốc sản phâm, hàng hóa và kết nôi, chia sẻ giữa các bên.
+
+Chương II
+TRUY XUAT NGUÒN GOC SAN PHAM, HÀNG HOA
+Điều 5. Yêu cầu đối với việc định danh san phẩm
+
+1. Thương nhân khi thực hiện khai báo định danh sản phẩm có trách nhiệm
+khai báo tối thiểu các thông tin sau đây:
+
+a) Tên doanh nghiệp;
+
+b) Giấy chứng nhận đăng ký doanh nghiệp hoặc giấy tờ pháp lý tương
+đương;
+
+c) Tên và hình ảnh sản phẩm, hàng hóa do doanh nghiệp sở hữu;
+
+d) Văn bằng bảo hộ quyền sở hữu công nghiệp của hàng hóa hoặc hồ sơ, tài
+liệu chứng minh quyền sở hữu hợp pháp đối với hàng hóa theo quy định của pháp
+luật về sở hữu trí tuệ (nếu có);
+
+đ) Chữ ký số của doanh nghiệp.
+
+2. Việc định danh sản phẩm được thực hiện theo quy định khoản 1 Điều 18
+Thông tư này.
+
+od A À Ae rie aA £Ẩ A L$ 2 Ả ` lệ
+Điều 6. Yêu cau đôi với việc truy xuât nguôn goc sản phẩm, hàng hóa
+
+1. Thương nhân khi thực hiện khai báo truy xuất nguồn gốc sản phẩm, hàng
+hóa lưu thông trong nước có trách nhiệm khai báo tôi thiêu các thông tin sau đây:
+
+a) Tên sản pham, hàng hóa;
+
+b) Xuất xứ sản phẩm, hàng hóa;
+
+c) Hình ảnh sản phẩm, hàng hóa;
+
+d) Tên đơn vị sản xuất, kinh doanh;
+
+đ) Địa chỉ đơn vị sản xuất, kinh doanh;
+e) Mã truy xuất nguồn gốc (nếu có);
+
+g) Các sự kiện theo dõi trọng yếu và thời gian diễn ra sự kiện trong chuỗi
+cung ứng theo tiêu chuẩn quốc gia TCVN 12850 hoặc tiêu chuẩn về truy xuất
+nguồn gốc toàn cầu của GS1 (GS1 Global Traceability Standard);
+
+4/
+
+4
+h) Thương hiệu, nhãn hiệu, sô lô/mẻ hoặc sô sé-ri sản phâm, hàng hóa (nêu
+có);
+1) Hạn sử dụng của sản phâm, hàng hóa (nêu có);
+
+k) Các tiêu chuẩn quốc gia, quy chuan kỹ thuật quốc gia, tiêu chuẩn quốc
+tế, tiêu chuẩn khu vực, tiêu chuẩn cơ sở được áp dụng.
+
+2. Đối với hàng hóa nhập khẩu, ngoài các thông tin quy định tại khoản 1
+Điều này, thương nhân phải khai báo thêm các thông tin sau đây:
+
+a) Tên, địa chỉ, mã số thuế của đơn vị nhập khẩu;
+b) Thông tin về nhà phân phối chính thức tại Việt Nam (nếu có).
+
+3. Sản phẩm, hàng hóa được khai báo truy xuất trên Hệ thống truy xuất nội
+bộ của thương nhân và/hoặc cập nhật thông tin trên Hệ thông truy xuât nguôn gôc
+hàng hóa của Bộ Công Thương trước khi đưa vào lưu thông trên thị trường.
+
+4. Việc truy xuất nguồn gốc sản phẩm, hàng hóa được thực hiện theo quy
+định tại khoản 2 Điêu 18 Thông tu này.
+
+Điều 7. Quyền tiếp cận thông tin của người tiêu dùng
+
+1. Người tiêu dùng được tra cứu, tiếp cận miễn phí các ‘thong tin co ban vé
+
+sản phẩm, hang hóa thông qua Hệ thống truy xuất nguồn gốc hàng hóa của Bộ
+Công Thương, bao gôm:
+
+a) Tên sản phâm, hàng hóa;
+
+b) Xuất xứ sản phẩm, hàng hóa;
+
+c) Hình ảnh sản phẩm, hàng hóa;
+
+d) Tên đơn vị sản xuất, kinh doanh;
+
+đ) Địa chỉ đơn vị sản xuất, kinh doanh;
+
+e) Thương hiệu, nhãn hiệu, số lô/mẻ hoặc số sê-ri của sản phẩm, hàng hóa
+(nêu có);
+
+ø) Hạn sử dụng của sản phẩm, hàng hóa (nếu có).
+
+2. Người tiêu dùng có quyền phản ánh về tính xác thực của thông tin hiển
+thị trên hệ thông đến Bộ Công Thương hoặc cơ quan có thâm quyền theo quy định
+của pháp luật vê bảo vệ quyên lợi người tiêu dùng.
+
+Điều 8. Quy định lưu trữ hồ sơ, dữ liệu truy xuất nguồn gốc
+
+1. Dữ liệu truy xuất phải được lưu giữ trong thời hạn tối thiêu 12 tháng đối
+với hàng hóa có hạn sử dụng, tính từ thời diém hang hóa hét hạn sử dụng; và 60
+tháng đối với hàng hóa không có hạn sử dụng.
+
+=
+
+2. Dữ liệu lưu giữ trong hệ thống truy xuất nguồn gốc nội bộ của thương
+nhân phải được kết nối, chia sẻ với Hệ thống truy xuất nguồn gốc hàng hóa của
+Bộ Công Thương, bảo đảm tính toàn vẹn, có cơ chế kiểm soát thay đôi và ghi
+nhận lịch sử cập nhật, sẵn sàng cung cấp cho cơ quan có thâm quyền khi được yêu
+cau.
+
+3. Hồ so, dữ liệu truy xuất nguồn góc phải được lưu trữ bang phương tiện
+điện tử, đảm bảo an toàn, bảo mật, toàn vẹn dữ liệu và phải dễ dàng truy cập, trích
+xuất khi có yêu cầu của cơ quan nhà nước có thẩm quyền hoặc khi cần thực hiện
+truy xuất.
+
+Điều 9. Yêu cầu đối với hệ thống truy xuất nguồn gốc nội bộ của thương
+nhân
+
+1. Hệ thống truy xuất nguồn góc nội bộ của thương nhân phải đảm bảo quy
+định tại Điều 23 Nghị định số 37/2026/NĐ-CP ngày 23 tháng 01 năm 2026 của
+Chính phủ.
+
+2. Hệ thống truy xuất nguồn gốc nội bộ của thương nhân phải có khả năng
+kết nối, chia sẻ dữ liệu với Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công
+Thương qua Giao diện kêt nôi dữ liệu ứng dụng API.
+
+3. Yêu cầu bảo mật và toàn vẹn dữ liệu: Hệ thông truy xuất nguồn gốc nội
+bộ phải lưu giữ và truyén dữ liệu theo cách thức bảo đảm an toàn, không bị thay
+đôi, sai lệch; có cơ chê ghi nhận nhật ky đê phục vụ kiêm tra, truy vét.
+
+4. Khả năng truy xuất và cung cấp dữ liệu: Thương nhân phải bảo đảm hệ
+thống có thể truy xuất và cung cấp dữ liệu trong thời gian 24 tiếng ké từ khi có
+yêu cầu của Bộ Công Thương hoặc cơ quan quản lý nhà nước có thâm quyền.
+Hình thức cung cấp dữ liệu được quy định tại văn bản yêu cầu của Bộ Công
+Thương hoặc cơ quan quản lý nhà nước có thâm quyên.
+
+Chương III
+HỆ THÓNG TRUY XUÁT NGUÒN GÓC HÀNG HÓA
+CUA BO CÔNG THƯƠNG
+Điều 10. Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương
+
+1. Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương được vận
+hành tập trung tại địa chỉ https://verigoods.vn. Hệ thống thực hiện việc tiếp nhận,
+ghi nhận, lưu trữ và quản lý dữ liệu truy xuất nguồn gốc sản phẩm, hàng hóa do
+thương nhân cập nhật; đồng thời tạo lập mã phục vụ hiền thị, tra cứu và liên kết
+dữ liệu.
+
+6
+
+2. Thương nhân thực hiện việc tạo lập tài khoản và cập nhật thông tin trên
+Hệ thống theo các tính năng, trường dữ liệu và hướng dẫn kỹ thuật do Hệ thống
+cung cấp.
+
+3. Bộ Công Thương quan lý, vận hành Hệ thống: thực hiện kiểm tra trong
+quá trình vận hành Hệ thống đối với tính đầy đủ và sự phù hợp về mặt kỹ thuật
+của dữ liệu được ghi nhận; tạm dừng hiệu lực mã truy xuất trên Hệ thống theo quy
+định tại Điều 11 của Thông tư này.
+
+4. Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương bảo đảm
+khả năng kết nôi và chia sẻ dữ liệu với Công thông tin truy xuât nguôn gôc sản
+phâm, hàng hóa quốc gia.
+
+Điều 11. Quản lý và sử dụng mã định danh, mã truy xuất nguồn gốc
+
+1. Thương nhân chịu trách nhiệm quản lý, sử dụng mã đúng mục đích và
+gan mã trên vật mang dữ liệu theo quy định tại Điều 12 của Thông tư này.
+
+2. Khi phát hiện dâu hiệu vi phạm, rủi ro mât an toàn hoặc có yêu câu băng
+văn bản của cơ quan nhà nước có thâm quyên, Bộ Công Thương thực hiện việc rà
+soát thông tin trên Hệ thông.
+
+Trường hợp dấu hiệu vi phạm phát sinh từ phản ánh của tổ chức, cá nhân,
+Bộ Công Thương thông báo dé thương nhân có ý kiến giải trình, làm rõ trong thời
+hạn 24 tiếng, trừ trường hợp cần áp dụng ngay biện pháp tạm dừng hiển thị thông
+tin truy xuất nguồn gốc dé phòng ngừa rủi ro, bảo vệ quyền lợi người tiêu dùng
+hoặc theo yêu cầu của cơ quan có thẩm quyên.
+
+Việc tạm dừng hiển thị thông tin truy xuất nguồn gốc được thực hiện trên
+Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương và được khôi phục
+sau khi có kết luận của cơ quan có thẩm quyền.
+
+3. Bộ Công Thương thực hiện hủy xác nhận hiển thị thông tin truy xuất
+nguồn gốc trên Hệ thông trong các trường hợp sau đây:
+
+a) Thương nhân cung cấp thông tin truy xuất nguồn gốc không chính xác,
+không trung thực hoặc có hành vi làm sai lệch bản chất thông tin về sản phẩm,
+hàng hóa;
+
+b) Không duy trì, cập nhật day đủ, liên tục đữ liệu truy xuất nguồn gốc theo
+quy định của Thông tư này;
+
+c) Có kết luận của cơ quan nhà nước có thâm quyền về hành vi vi pham phap
+luật liên quan đến sản phẩm, hàng hóa gắn với thông tin truy xuất nguồn gốc;
+
+d) Không thực hiện hoặc thực hiện không đầy đủ yêu cầu khắc phục vi
+phạm trong thời hạn do Bộ Công Thương thông báo.
+
+;
+
+Điều 12. Quy định về vật mang dữ liệu
+
+1. Mã định danh sản phẩm, mã truy xuất nguồn gốc được in hoặc gắn lên
+vật mang dữ liệu truy xuất nguồn góc và thể hiện trực tiếp trên hàng hóa hoặc bao
+bì hàng hóa thông qua việc dan, in, đính, đúc, chạm, khắc hoặc các hình thức phù
+hợp khác.
+
+2. Việc sử dụng vật mang dữ liệu phải bảo đảm phù hợp tiêu chuẩn quốc
+gia TCVN 13275:2020 Truy xuất nguồn gốc - Định dạng vật mang dữ liệu.
+
+3. Thương nhân được lựa chọn hình thức thể hiện vật mang dữ liệu phù hợp
+
+với đặc tính hàng hóa, nhưng phải bảo đảm khả năng nhận diện và tra cứu thông
+tin truy xuất nguồn gốc.
+
+Chương IV
+TỎ CHỨC THỰC HIỆN
+
+Điều i Trach nhiệm của thương nhân thuộc đối tượng thực hiện truy
+xuất nguồn gốc sản phẩm, hàng hóa
+
+1. Thương nhân được lựa chọn một trong các phương thức sau dé thực hiện
+truy xuất nguồn gốc sản phẩm, hàng hóa:
+
+a) Xây dựng và vận hành Hệ thống truy xuất nguồn gốc nội bộ, bảo đảm
+đáp ú ứng các yêu cầu theo quy định, thực hiện kết nối, chia sẻ dữ liệu với Hệ thống
+truy xuất nguồn gốc hàng hóa của Bộ Công Thuong;
+
+b) Cập nhật, khai báo thông tin truy xuất nguồn gốc sản phẩm, hàng hóa
+trên Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương theo hướng
+dẫn kỹ thuật do Hệ thống cung cấp.
+
+2. Thiết lập, duy trì và vận hành Hệ thông truy xuất nguồn gốc nội bộ đối
+với các sản phẩm, hàng hóa do mình sản xuất, kinh doanh, nhập khẩu bảo đảm
+yêu cầu theo quy định tại Điều 9 Thông tư này.
+
+3. Thực hiện khai báo, cập nhật thông tin lên Hệ thống truy xuất nguồn gốc
+hàng hóa của Bộ Công Thương; đảm bảo việc kết nói, chia sẻ dữ liệu hai chiều
+với Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương.
+
+4. Chịu trách nhiệm trước pháp luật về các thông tin truy xuất nguồn gốc
+sản phẩm, hàng hóa được quy định tại Thông tư này.
+
+5. Chịu sự kiểm tra, giám sát của cơ quan quản lý nhà nước có thâm quyền
+về truy xuất nguồn gốc sản phẩm, hàng hóa theo quy định của pháp luật.
+
+6. Trách nhiệm thực hiện truy xuất theo từng nhóm đối tượng
+
+a) Đối với thương nhân thuộc đối tượng bắt buộc theo quy định tại điểm a
+Khoản 1 Điều 4 Thông tư này: Thương nhân thực hiện truy xuất nguồn gốc trước
+khi đưa sản phẩm, hàng hóa vào lưu thông trên thị trường.
+
+yY
+
+§
+
+b) Đối với thương nhân thực hiện truy xuất nguồn góc trên co sở tự nguyện:
+khuyến khích thương nhân thực hiện day đủ việc truy xuât nguôn gốc theo các
+quy định tại Thông tư này.
+
+7. Thực hiện việc In hoặc gắn mã truy xuất nguồn gốc lên vật mang dữ liệu và
+thể hiện trên sản phẩm, bao bì sản phẩm theo quy định tại Điều 12 của Thông tư này.
+
+8. Bảo đảm tính chính xác, đầy đủ và toàn vẹn của dữ liệu truy xuất; chịu
+trách nhiệm trước pháp luật về toàn bộ thông tin đã khai báo và việc sử dụng mã
+truy xuất nguồn gốc.
+
+9. Có trách nhiệm yêu cầu và bảo đảm tuân thủ quy định của pháp luật về
+bảo mật, an toàn thông tin khi sử dụng dịch vụ cung cấp giải pháp công nghệ của
+bên thứ ba; bảo đảm việc thu thập, lưu trữ, truyền nhận dữ liệu truy xuất nguồn
+gốc theo đúng thỏa thuận và yêu cầu kỹ thuật của Hệ thống.
+
+10. Phối hợp với cơ quan quan lý nhà nước trong việc kiểm tra, xác minh
+thông tin sản phẩm, hàng hóa và thông tin liên quan khi có yêu câu.
+
+11. Thương nhân thực hiện các trách nhiệm khác về truy xuất nguồn gốc
+sản phẩm, hàng hóa theo quy định tại Nghị định số 37/2026/NĐ-CP và quy định
+pháp luật có liên quan.
+
+Điều 14. Chính sách khuyến khích áp dụng truy xuất nguồn gốc sản
+phẩm, hàng hóa
+
+1. Thương nhân thực hiện truy xuất nguồn gốc sản phẩm, hàng hóa trên cơ
+sở tự nguyện theo quy định của Thông tư này được hưởng các chính sách khuyến
+khích sau đây:
+
+a) Được gắn tích xanh hiền thị việc tự nguyện áp dụng truy xuất nguồn gốc,
+được su dụng tích xanh trên san phẩm, bao bì, tài liệu giới thiệu sản phẩm và trên
+các nền tảng thương mại điện tử, trong thời hạn tích xanh còn hiệu lực.
+
+Tích xanh được hiền thị gắn với thông tin truy xuất nguồn gốc; không thay
+thế các chứng nhận chất lượng, chứng nhận hợp chuẩn, hợp quy hoặc xác nhận
+sản phâm, hàng hóa theo quy định của pháp luật; tích xanh không được hiền thi
+khi thông tin truy xuất nguồn gốc không đáp ứng các yêu cầu theo quy định.
+
+b) Được ưu tiên hỗ trợ kỹ thuật, hướng dẫn liên quan đến việc kết nối với
+Hệ thong truy xuất nguồn gốc hàng hóa của Bộ Công Thương.
+
+c) Được tuyên truyền, quảng bá về việc áp dụng truy xuất nguồn gốc trên
+các phương tiện thông tin đại chúng hoặc trong hoạt động giới thiệu, quảng bá sản
+phẩm, hàng hóa do Bộ Công Thương tô chức.
+
+2. Bộ Công Thương xây dựng và triển khai Chương trình hỗ trợ thương
+nhân trong việc thực hiện truy xuất nguồn gốc sản phẩm, hàng hóa.
+
+⁄
+
+9
+Điều 15. Trách nhiệm của các đơn vị thuộc Bộ Công Thương
+1. Cục Quản lý và Phát triển thị trường trong nước
+a) Tổ chức hướng dẫn, triển khai, kiểm tra việc thực hiện Thông tư này;
+
+b) Chủ trì xây dựng, quản lý, vận hành và phát triển Hệ thống truy xuất
+nguôn gôc hàng hóa của Bộ Công Thương đảm bảo liên thông, đông bộ dữ liệu
+với Công thông tin truy xuât nguôn gôc sản pham, hang hóa Quoc gia;
+
+c) Tổ chức hướng dẫn, hỗ trợ thương nhân và các đơn vị liên quan trong
+việc sử dụng Hệ thông truy xuât nguôn gôc hàng hóa của Bộ Công Thương;
+
+d) Tổ chức tuyên truyền, phổ biến pháp luật, nâng cao nhận thức của tổ
+chức, cá nhân sản xuât, kinh doanh và người tiêu dùng về truy xuât nguôn gôc sản
+phâm, hàng hóa;
+
+đ) Tổng hợp, đánh giá tình hình thực hiện công tác truy xuất nguồn gốc sản
+phâm, hàng hóa thuộc phạm vi điêu chỉnh của Thông tư;
+
+e) Chủ trì, phối hợp với các đơn vị có liên quan trong việc thực hiện kiểm
+tra, giám sát và xử lý vi phạm liên quan đên truy xuât nguôn gôc sản phâm, hàng
+hóa theo quy định của pháp luật;
+
+g) Chủ trì, tổ chức nghiên cứu, đề xuất xây dựng và triển khai các chương
+trình, đê án, nhiệm vụ liên quan đên truy xuât nguôn gôc sản phâm, hàng hóa phục
+vụ công tác quản lý nhà nước trong phạm vi ngành Công Thương.
+
+2. Các đơn vị thuộc Bộ
+
+a) Phối hợp với Cục Quản lý và Phát triển thị trường trong nước hướng dẫn
+và tô chức thực hiện các quy định về truy xuât nguôn gôc hàng hóa đôi với các
+sản phâm, hàng hóa thuộc phạm vi quản lý của Bộ Công Thương;
+
+b) Phối hợp với Cục Quản lý và Phát triển thị trường trong nước tô chức
+kiêm tra, giám sát việc tuân thủ quy định vê truy xuât nguôn gôc, phát hiện và xử
+lý hoặc kiên nghị xử lý theo quy định của pháp luật.
+
+Điều 16. Trách nhiệm của Ủy ban nhân dân các tỉnh, thành phố trực
+thuộc Trung ương
+
+1. Tổ chức triển khai thực hiện Thông tư này và các văn bản hướng dẫn liên
+quan tại địa phương.
+
+2. Hướng dẫn, tuyên truyền, phô biến pháp luật cho các tô chức, cá nhân
+sản xuất, kinh doanh trên địa bàn về truy xuất nguồn gốc hàng hóa. Hỗ trợ cung
+cấp thông tin, hướng dẫn doanh nghiệp trong quá trình thực hiện truy xuất nguôn
+gôc sản phâm, hàng hóa (nêu có).
+
+3. Chỉ đạo các lực lượng chức năng trên địa bàn kiểm tra, giám sát và xử lý
+vi phạm liên quan đên truy xuât nguôn gôc hàng hóa theo quy định của pháp luật.
+
+uv
+
+10
+Chương V
+ĐIÊU KHOẢN THỊ HÀNH
+
+Điều 17. Điều khoản chuyên tiếp
+
+Thương nhân đã xây dựng và vận hành hệ thống truy xuất nguồn gốc trước
+ngày Thông tư này có hiệu lực được tiếp tục áp dụng. Trước ngày 01 tháng 01
+nam 2027, cac thuong nhan thuc hién ra soat, cap nhật và bồ sung các yêu cầu về
+định danh, cấu trúc dữ liệu và khả năng kết nối dé bảo đảm hệ thống tương thích
+với Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương.
+
+Điều 18. Lộ trình áp dụng
+
+1. Giai đoạn 1: Định danh sản pham
+
+Từ ngày Thông tu có hiệu lực, thương nhân thực hiện đăng ký tài khoản,
+nhận mã định danh sản phẩm và xác thực thông tin đối với sản phẩm.
+
+2. Giai đoạn 2: Truy xuất nguồn gốc sản phẩm, hàng hóa
+
+Từ ngày 01 tháng 01 năm 2027, thương nhân thực hiện đầy đủ việc truy
+xuất nguồn gốc trước khi đưa sản phẩm, hàng hóa vào lưu thông trên thị trường.
+
+3. Thương nhân thành lập mới hoặc bắt đầu sản xuất, kinh doanh sau ngày
+01 tháng 01 năm 2027 phải thực hiện đầy đủ quy định về truy xuất nguồn gốc theo
+Thông tư này ngay khi bắt đầu hoạt động.
+
+Điều 19. Hiệu lực thi hành
+
+1. Thông tư này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026.
+
+2. Trong quá trình thực hiện, nếu các văn bản quy phạm pháp luật được
+viện dẫn trong Thông tư này được sửa đôi, bô sung hoặc thay thé thì áp dụng theo
+các van bản mới đó./.
+
+Nơi nhận:
+- Thủ tướng Chính phủ, các Phó Thủ tướng Chính phủ; KT. BO TRUONG
+- Các Bộ, cơ quan ngang Bộ, cơ quan thuộc CP; THỨ TRƯỞNG
+
+- UBND tỉnh, thành phô trực thuộc TW;
+
+- Văn phòng Tổng Bí thư;
+
+- Văn phòng Chủ tịch nước;
+
+- Văn phòng Quốc hội;
+
+- Tòa án nhân dân tối cao;
+
+- Viện Kiểm sát nhân dân tối cao;
+
+- Bộ trưởng;
+
+- Sở Công Thương các tỉnh, TP trực thuộc TW;
+
+- Cục Kiém tra văn bản và Tổ chức thi hành
+pháp luật, Bộ Tư pháp;
+
+- Công báo VPCP; x ae AL mA
+- Cổng thông tin điện tử Bộ Công Thương; Nguyên Sinh Nhật Tân
+- Lưu: VT, TTTN.
