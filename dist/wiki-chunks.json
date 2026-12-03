@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-03).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 6100,
+ "tong": 6180,
  "chunks": [
   {
    "chunk_id": "dong-bo-quan-diem-phan-loai#1",
@@ -21937,6 +21937,170 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "01-2025-qd-ttg#1",
+   "slug": "01-2025-qd-ttg",
+   "duong_dan": "wiki/sources/01-2025-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 01/2025/QĐ-TTg — Bãi bỏ toàn bộ Quyết định số 78 (78-2010-qd-ttg) ngày 30/11/2010 của Thủ tướng Chính phủ về mức giá trị hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh được miễn thuế",
+   "muc": "",
+   "noi_dung": "# Quyết định 01/2025/QĐ-TTg — Bãi bỏ toàn bộ Quyết định số 78 (78-2010-qd-ttg) ngày 30/11/2010 của Thủ tướng Chính phủ về mức giá trị hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh được miễn thuế\n\n> **Quyết định 01/2025/QĐ-TTg** ban hành ngày `03/01/2025` (`KT. THỦ TƯỚNG`, Phó Thủ tướng Hồ Đức Phớc ký), **có hiệu lực thi hành từ ngày `18/02/2025`** (`khoản 1 Điều 2`). Văn bản gồm **2 Điều** (`2` trang PDF gốc), **bãi bỏ toàn bộ** Quyết định số `78-2010-qd-ttg` ngày `30/11/2010` của Thủ tướng Chính phủ về mức giá trị hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh được miễn thuế. Hiện **đang còn hiệu lực (`CON_HIEU_LUC`)**. Kể từ `18/02/2025`, hàng hóa nhập khẩu trị giá nhỏ gửi qua dịch vụ chuyển phát nhanh vốn được miễn thuế GTGT theo `78-2010-qd-ttg` (văn bản quy định ngưỡng trị giá cũ chưa nạp toàn văn trong kho) không còn được miễn thuế theo cơ chế cũ mà chịu thuế giá trị gia tăng (`GTGT`) theo quy định hướng dẫn của Bộ Tài chính / Tổng cục Hải quan.",
+   "tags": [
+    "xnk",
+    "chuyen-phat-nhanh",
+    "mien-thue",
+    "thue-gtgt",
+    "thu-tuong-chinh-phu",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "01/2025/QĐ-TTg",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-02-18",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=98391&cid=1294"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "01-2025-qd-ttg#2",
+   "slug": "01-2025-qd-ttg",
+   "duong_dan": "wiki/sources/01-2025-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 01/2025/QĐ-TTg — Bãi bỏ toàn bộ Quyết định số 78 (78-2010-qd-ttg) ngày 30/11/2010 của Thủ tướng Chính phủ về mức giá trị hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh được miễn thuế",
+   "muc": "Thông tin pháp lý & Tình trạng hiệu lực",
+   "noi_dung": "| Thuộc tính | Giá trị |\n| --- | --- |\n| **Số hiệu văn bản** | `01/2025/QĐ-TTg` |\n| **Cơ quan ban hành** | Thủ tướng Chính phủ (`KT. THỦ TƯỚNG`, Phó Thủ tướng Hồ Đức Phớc ký) |\n| **Ngày ban hành** | `03/01/2025` |\n| **Ngày có hiệu lực** | **`18/02/2025`** (`khoản 1 Điều 2`) |\n| **Tình trạng hiện hành** | Còn hiệu lực (`CON_HIEU_LUC`) |\n| **Văn bản bị bãi bỏ** | **Bãi bỏ toàn bộ** Quyết định số `78-2010-qd-ttg` ngày `30/11/2010` của Thủ tướng Chính phủ (`Điều 1`) |\n| **Phạm vi kết cấu** | **2 Điều** *(`2` trang PDF gốc; tệp `.dieu.jsonl` có `2` mục `Điều 1`–`Điều 2`)* |",
+   "tags": [
+    "xnk",
+    "chuyen-phat-nhanh",
+    "mien-thue",
+    "thue-gtgt",
+    "thu-tuong-chinh-phu",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "01/2025/QĐ-TTg",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-02-18",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=98391&cid=1294"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "01-2025-qd-ttg#3",
+   "slug": "01-2025-qd-ttg",
+   "duong_dan": "wiki/sources/01-2025-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 01/2025/QĐ-TTg — Bãi bỏ toàn bộ Quyết định số 78 (78-2010-qd-ttg) ngày 30/11/2010 của Thủ tướng Chính phủ về mức giá trị hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh được miễn thuế",
+   "muc": "Nội dung điều khoản (`Điều 1` – `Điều 2`)",
+   "noi_dung": "| Điều | Nội dung (đối chiếu PDF gốc trang 1–2) |\n| --- | --- |\n| **Điều 1** | **Bãi bỏ toàn bộ** Quyết định số `78-2010-qd-ttg` ngày `30/11/2010` của Thủ tướng Chính phủ về mức giá trị hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh được miễn thuế. |\n| **Điều 2** | **Khoản 1:** Quyết định này có hiệu lực thi hành kể từ ngày **`18/02/2025`**. **Khoản 2:** Trách nhiệm thi hành của các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các tổ chức, cá nhân có liên quan. |",
+   "tags": [
+    "xnk",
+    "chuyen-phat-nhanh",
+    "mien-thue",
+    "thue-gtgt",
+    "thu-tuong-chinh-phu",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "01-2025-qd-ttg#4",
+   "slug": "01-2025-qd-ttg",
+   "duong_dan": "wiki/sources/01-2025-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 01/2025/QĐ-TTg — Bãi bỏ toàn bộ Quyết định số 78 (78-2010-qd-ttg) ngày 30/11/2010 của Thủ tướng Chính phủ về mức giá trị hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh được miễn thuế",
+   "muc": "Căn cứ ban hành & Liên kết văn bản",
+   "noi_dung": "- **Căn cứ luật & nghị định đã có wiki:**\n  - `[[sources/107-2016-qh13]]` — Luật Thuế xuất khẩu, thuế nhập khẩu.\n  - `[[sources/134-2016-nd-cp]]` và `[[sources/18-2021-nd-cp]]` — Quy định chi tiết và biện pháp thi hành Luật Thuế xuất khẩu, thuế nhập khẩu (miễn thuế theo trị giá hải quan trong giới hạn định mức tại Nghị định).\n- **Công văn hướng dẫn triển khai thu thuế GTGT hàng chuyển phát nhanh trị giá thấp (đã có wiki):**\n  - `[[sources/1813-btc-tchq-2025]]` và `[[sources/787-tchq-txnk-2025]]` — Hướng dẫn nghiệp vụ khai báo, tính và nộp thuế GTGT khi Quyết định `01/2025/QĐ-TTg` có hiệu lực từ `18/02/2025`.\n- **Văn bản liên quan chưa lập trang wiki riêng:** Luật Tổ chức Chính phủ năm `2015` (sửa đổi, bổ sung năm `2019`), Nghị quyết `174-2024-qh15` ngày `30/11/2024` của Quốc hội, Quyết định `78-2010-qd-ttg` ngày `30/11/2010` (đã bị bãi bỏ toàn bộ từ `18/02/2025`).",
+   "tags": [
+    "xnk",
+    "chuyen-phat-nhanh",
+    "mien-thue",
+    "thue-gtgt",
+    "thu-tuong-chinh-phu",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "01/2025/QĐ-TTg",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-02-18",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=98391&cid=1294"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "01-2025-qd-ttg#5",
+   "slug": "01-2025-qd-ttg",
+   "duong_dan": "wiki/sources/01-2025-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 01/2025/QĐ-TTg — Bãi bỏ toàn bộ Quyết định số 78 (78-2010-qd-ttg) ngày 30/11/2010 của Thủ tướng Chính phủ về mức giá trị hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh được miễn thuế",
+   "muc": "Nguồn gốc & Kiểm chứng tệp gốc",
+   "noi_dung": "- **PDF gốc:** `raw/download/files.customs.gov.vn/01-2025-qd-ttg.pdf` — **`685,164` bytes**, **`2` trang**, SHA-256: `2be5a3c09be848df2c4240179f89539faa7e9d828703d9dc28b58197c35f1ecb` (bản scan có dấu đỏ và chữ ký số).\n- **Văn bản OCR:** `raw/ocr/01-2025-qd-ttg.ocr.txt` — **`3,532` bytes**, SHA-256: `d6821f4e71009815d8825a622cfe4b13e64b019ab0ec3c3c61e316f3c517d97d`.\n- **Tệp điều khoản bóc tách:** `data/dieu-khoan-day-du/01-2025-qd-ttg.dieu.jsonl` — **`894` bytes**, **`2` mục** (`Điều 1`–`Điều 2`), SHA-256: `7dde98ce3bf8a909437dadb4ca87a700dafcc82701849bd9748bb3618ddadabc`.\n- **Hiệu đính OCR đối chiếu hình ảnh `2` trang PDF gốc:** Tệp OCR mắc một số lỗi dấu/ký tự như `QUYÉT ĐỊNH`, `sé`, `nhập khâu`, `chuyên phát nhanh`, `chỉ tiết`; đối chiếu ảnh PDF gốc xác nhận chính xác số hiệu `01/2025/QĐ-TTg`, ngày `03/01/2025`, văn bản bị bãi bỏ `78-2010-qd-ttg` và hiệu lực `18/02/2025`.",
+   "tags": [
+    "xnk",
+    "chuyen-phat-nhanh",
+    "mien-thue",
+    "thue-gtgt",
+    "thu-tuong-chinh-phu",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "01/2025/QĐ-TTg",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-02-18",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=98391&cid=1294"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "01-2025-qd-ttg#6",
+   "slug": "01-2025-qd-ttg",
+   "duong_dan": "wiki/sources/01-2025-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 01/2025/QĐ-TTg — Bãi bỏ toàn bộ Quyết định số 78 (78-2010-qd-ttg) ngày 30/11/2010 của Thủ tướng Chính phủ về mức giá trị hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh được miễn thuế",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/thue-gtgt-hang-nhap-khau]]\n- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[concepts/doc-tinh-trang-hieu-luc]]\n- [[sources/107-2016-qh13]]\n- [[sources/134-2016-nd-cp]]\n- [[sources/18-2021-nd-cp]]\n- [[sources/1813-btc-tchq-2025]]\n- [[sources/787-tchq-txnk-2025]]",
+   "tags": [
+    "xnk",
+    "chuyen-phat-nhanh",
+    "mien-thue",
+    "thue-gtgt",
+    "thu-tuong-chinh-phu",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "01-2026-tt-bct#1",
    "slug": "01-2026-tt-bct",
    "duong_dan": "wiki/sources/01-2026-tt-bct.md",
@@ -34661,6 +34825,210 @@
      "nguon_a": "https://vanban.chinhphu.vn/?docid=175358&pageid=27160"
     }
    ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "07-2022-tt-byt#1",
+   "slug": "07-2022-tt-byt",
+   "duong_dan": "wiki/sources/07-2022-tt-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 07/2022/TT-BYT — Quy định thuốc phải thử tương đương sinh học và các yêu cầu đối với hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học trong đăng ký lưu hành thuốc tại Việt Nam",
+   "muc": "",
+   "noi_dung": "# Thông tư 07/2022/TT-BYT — Quy định thuốc phải thử tương đương sinh học và các yêu cầu đối với hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học trong đăng ký lưu hành thuốc tại Việt Nam\n\n> **Thông tư 07/2022/TT-BYT** ban hành ngày `05/09/2022` (Thứ trưởng Đỗ Xuân Tuyên ký thay Bộ trưởng Bộ Y tế), có hiệu lực thi hành kể từ ngày `01/11/2022` (`khoản 1 Điều 13`) và làm **hết hiệu lực** Thông tư `08-2010-tt-byt` (`khoản 2 Điều 13`). Văn bản gồm **5 Chương, 17 Điều và 7 Phụ lục** (`Phụ lục I` – `Phụ lục VII`), quy định danh mục `26` dược chất và các dạng bào chế thuốc generic có tác dụng dược lý toàn thân phải báo cáo số liệu nghiên cứu tương đương sinh học (`BE`) khi đăng ký lưu hành tại Việt Nam. Hiện **đang còn hiệu lực** (`CON_HIEU_LUC`), đã được sửa đổi, bổ sung `khoản 3 Điều 14` và `Điều 17` bởi `[[sources/44-2026-tt-byt]]` (hiệu lực `01/11/2026`) và hợp nhất tại `19/2026/VBHN-TT-BYT` (`16/11/2026`).",
+   "tags": [
+    "xnk",
+    "duoc-pham",
+    "tuong-duong-sinh-hoc",
+    "bo-y-te",
+    "kiem-tra-chuyen-nganh",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "07/2022/TT-BYT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-11-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206531"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "07-2022-tt-byt#2",
+   "slug": "07-2022-tt-byt",
+   "duong_dan": "wiki/sources/07-2022-tt-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 07/2022/TT-BYT — Quy định thuốc phải thử tương đương sinh học và các yêu cầu đối với hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học trong đăng ký lưu hành thuốc tại Việt Nam",
+   "muc": "Thông tin pháp lý & Tình trạng hiệu lực",
+   "noi_dung": "| Mốc / Thuộc tính | Giá trị / Sự kiện |\n| --- | --- |\n| **Số hiệu** | `07/2022/TT-BYT` |\n| **Cơ quan ban hành** | Bộ Y tế (Thứ trưởng Đỗ Xuân Tuyên ký thay Bộ trưởng) |\n| **Ngày ban hành** | `05/09/2022` |\n| **Có hiệu lực thi hành** | **`01/11/2022`** (`khoản 1 Điều 13`); đồng thời Thông tư `08-2010-tt-byt` ngày `26/04/2010` **hết hiệu lực** kể từ ngày này (`khoản 2 Điều 13`) |\n| **Sửa đổi, bổ sung & Hợp nhất** | `01/11/2026`: `[[sources/44-2026-tt-byt]]` sửa đổi `khoản 3 Điều 14` (ấn định lộ trình tiếp tục sản xuất, nhập khẩu, lưu hành từ **`01/11/2028`**) và bổ sung `điểm d khoản 1`, `khoản 1a Điều 17` (công khai danh mục từ `01/07/2027`).<br>`16/11/2026`: Hợp nhất tại `19/2026/VBHN-TT-BYT` (chưa lập trang nguồn wiki riêng). |\n| **Tình trạng hiện hành** | Còn hiệu lực (`CON_HIEU_LUC`) |\n| **Phạm vi kết cấu** | **5 Chương, 17 Điều + 7 Phụ lục (`Phụ lục I` – `Phụ lục VII`)** *(tệp `.dieu.jsonl` có `17` mục tương ứng `Điều 1`–`Điều 17`)* |",
+   "tags": [
+    "xnk",
+    "duoc-pham",
+    "tuong-duong-sinh-hoc",
+    "bo-y-te",
+    "kiem-tra-chuyen-nganh",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "07/2022/TT-BYT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-11-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206531"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "07-2022-tt-byt#3",
+   "slug": "07-2022-tt-byt",
+   "duong_dan": "wiki/sources/07-2022-tt-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 07/2022/TT-BYT — Quy định thuốc phải thử tương đương sinh học và các yêu cầu đối với hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học trong đăng ký lưu hành thuốc tại Việt Nam",
+   "muc": "Cấu trúc văn bản (5 Chương, 17 Điều & 7 Phụ lục)",
+   "noi_dung": "| Chương / Phụ lục | Phạm vi điều khoản | Nội dung chính |\n| --- | --- | --- |\n| **Chương I — Những quy định chung** | `Điều 1` – `Điều 2` | Phạm vi điều chỉnh đối với thuốc generic có tác dụng dược lý toàn thân sau khi hấp thu vào vòng tuần hoàn chung; `24` giải thích từ ngữ (`thuốc thử`, `thuốc đối chứng`, `thuốc phát minh`, `tương đương bào chế`, `thể phẩm bào chế`, `Biowaiver`, `BCS`, `ASEAN`, `ICH`...). |\n| **Chương II — Thuốc generic chứa dược chất, dạng bào chế phải có báo cáo số liệu nghiên cứu BE** | `Điều 3` – `Điều 5` | Tiêu chí ưu tiên chọn dược chất (`Điều 3 khoản 1`) và dẫn chiếu `Phụ lục I` (`Điều 3 khoản 2`); các dạng bào chế phải thử BE (`Điều 4`); các trường hợp không thử BE do sẵn có đặc tính tương đương sinh học với thuốc đối chứng (`Điều 5`). |\n| **Chương III — Quy định về thuốc đối chứng và yêu cầu đối với thử BE** | `Điều 6` – `Điều 7` | Thứ tự ưu tiên chọn thuốc đối chứng & công bố trên `https://dav.gov.vn/` (`Điều 6`); yêu cầu nghiên cứu tình trạng đói/no, đơn/đa liều, GCP (`29-2018-tt-byt`) & GLP (`04-2018-tt-byt`), và 04 trường hợp `Biowaiver` tại `khoản 5 Điều 7`. |\n| **Chương IV — Hồ sơ báo cáo số liệu nghiên cứu BE** | `Điều 8` – `Điều 12` | Thành phần hồ sơ thử *in vivo* (`Điều 8`); hồ sơ `Biowaiver` theo tỷ lệ/phân cực (`Điều 9`), theo `BCS` (`Điều 10`), do thay đổi địa điểm sản xuất (`Điều 11`, gồm `14` khoản); hồ sơ pháp lý cơ sở nghiên cứu (`Điều 12`). |\n| **Chương V — Điều khoản thi hành** | `Điều 13` – `Điều 17` | Hiệu lực `01/11/2022` & hết hiệu lực `08-2010-tt-byt` (`Điều 13`); lộ trình áp dụng `0`/`36`/`48` tháng (`Điều 14`); điều khoản chuyển tiếp (`Điều 15`); tham chiếu (`Điều 16`); trách nhiệm thi hành (`Điều 17`). |\n| **Phụ lục I – VII** | Trang 20–40 PDF | `Phụ lục I`: Danh mục **`26` dược chất**; `Phụ lục II`: `4` điều kiện `Biowaiver`; `Phụ lục III`: yêu cầu báo cáo theo dạng giải phóng & đường dùng; `Phụ lục IV`: thử độ hòa tan (`pH 1,2; 4,5; 6,8`); `Phụ lục V`: cỡ lô pilot; `Phụ lục VI`: `17` hướng dẫn tham chiếu; `Phụ lục VII`: `03` biểu mẫu (`01/BE`, `02/BE`, `03/BE`). |",
+   "tags": [
+    "xnk",
+    "duoc-pham",
+    "tuong-duong-sinh-hoc",
+    "bo-y-te",
+    "kiem-tra-chuyen-nganh",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "07-2022-tt-byt#4",
+   "slug": "07-2022-tt-byt",
+   "duong_dan": "wiki/sources/07-2022-tt-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 07/2022/TT-BYT — Quy định thuốc phải thử tương đương sinh học và các yêu cầu đối với hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học trong đăng ký lưu hành thuốc tại Việt Nam",
+   "muc": "Điều khoản trọng yếu & Nghĩa vụ lưu hành, nhập khẩu",
+   "noi_dung": "- **Phạm vi áp dụng (`Điều 1`):** Quy định thuốc generic chứa dược chất hoặc có dạng bào chế phải báo cáo số liệu nghiên cứu BE và yêu cầu hồ sơ khi đăng ký lưu hành tại Việt Nam; áp dụng cho thuốc generic có tác dụng dược lý toàn thân sau khi hấp thu vào vòng tuần hoàn chung.\n  > *\"1. Thông tư này quy định: a) Các thuốc generic chứa dược chất hoặc có dạng bào chế phải báo cáo số liệu nghiên cứu tương đương sinh học khi đăng ký lưu hành tại Việt Nam; b) Hồ sơ về báo cáo số liệu nghiên cứu tương đương sinh học của thuốc generic. 2. Thông tư này áp dụng đối với thuốc generic có tác dụng dược lý toàn thân sau khi dược chất được hấp thu vào vòng tuần hoàn chung.\"* (`Điều 1`, trang 1 PDF)\n- **Dạng bào chế phải báo cáo BE (`Điều 4`) & Trường hợp miễn sẵn có (`Điều 5`):**\n  - Phải báo cáo BE: **(1)** Thuốc giải phóng dược chất ngay, có tác dụng toàn thân, chứa dược chất tại `Phụ lục I` và không thuộc `Điều 5`; **(2)** Thuốc giải phóng dược chất biến đổi, có tác dụng toàn thân và không thuộc `Điều 5`.\n  - Không thử BE theo `Điều 5`: thuốc tiêm tĩnh mạch là dung dịch trong nước cùng nồng độ mol và tá dược tương đương; thuốc tiêm ngoài tĩnh mạch dạng dung dịch trong nước/trong dầu; dung dịch dùng đường uống (kể cả dạng rắn pha dung dịch trước khi dùng); thuốc ở dạng khí.\n- **Thuốc đối chứng (`Điều 6`) & 04 trường hợp `Biowaiver` (`khoản 5 Điều 7`, `Phụ lục II`):**\n  - Thứ tự ưu tiên thuốc đối chứng (`khoản 1 Điều 6`): (a) Thuốc biệt dược gốc hoặc thuốc đã được Bộ Y tế cấp GĐKLH đủ dữ liệu chất lượng, an toàn, hiệu quả lâm sàng; (b) Thuốc phát minh chưa cấp GĐKLH tại VN nhưng đã được cơ quan quản lý dược chặt chẽ (`SRA` tại `khoản 10 Điều 2` Thông tư `32-2018-tt-byt`) phê duyệt và lưu hành; (c) Thuốc được `SRA` phê duyệt hoặc được `WHO` tiền thẩm định (`prequalified`), ưu tiên thuốc đã có GĐKLH còn hiệu lực tại VN.\n  - 04 trường hợp không yêu cầu thử BE *in vivo* (`Biowaiver`, `khoản 5 Điều 7`): **(a)** công thức bào chế theo tỷ lệ với thuốc thử (`Mục I Phụ lục II`); **(b)** khác hàm lượng nhưng cùng dạng bào chế/công thức/quy trình theo cách tiếp cận phân cực (`Mục II Phụ lục II`); **(c)** dạng rắn giải phóng ngay dùng đường uống có dược chất thuộc `BCS` nhóm I (hòa tan rất nhanh > 85% trong 15 phút hoặc nhanh > 85% trong 30 phút tại pH 1–6,8) (`Mục III Phụ lục II`); **(d)** thay đổi địa điểm sản xuất đáp ứng điều kiện tương đồng và hồ sơ theo `Điều 11` (`Mục IV Phụ lục II`).\n- **Yêu cầu hồ sơ & Cơ sở nghiên cứu (`Điều 8` – `Điều 12`):**\n  - Hồ sơ `Điều 8` yêu cầu báo cáo theo mẫu ASEAN hoặc ICH kèm `Biểu mẫu 01/BE`, hồ sơ cơ sở nghiên cứu (`Điều 12`), hóa đơn mua thuốc đối chứng, bản sao nhãn xác nhận và bản cam kết giám đốc về nguồn gốc/bảo quản thuốc đối chứng.\n  - Hồ sơ cơ sở nghiên cứu nước ngoài (`Điều 12`): chứng nhận `GCP`/`GLP` hoặc `ISO/IEC 17025` (nếu không ghi thời hạn hiệu lực thì tính là `03` năm kể từ ngày cấp; chấp nhận báo cáo thanh tra gần nhất trong `03` năm nếu giấy chứng nhận không đáp ứng thời hạn).\n- **Lộ trình áp dụng (`Điều 14`) & Lưu ý sửa đổi từ `[[sources/44-2026-tt-byt]]`:**\n  - `Khoản 1`: Áp dụng ngay từ `01/11/2022` cho thuốc giải phóng ngay và bao tan trong ruột chứa dược chất tại `Phụ lục I`, cùng các thuốc giải phóng biến đổi không phải bao tan trong ruột.\n  - `Khoản 2`: Sau `36` tháng kể từ ngày Thông tư có hiệu lực (`01/11/2022`) đối với tất cả thuốc generic bao tan trong ruột ngoài `khoản 1`.\n  - `Khoản 3` *(bản gốc `07/2022/TT-BYT` quy định sau `48` tháng kể từ ngày có hiệu lực phải được công bố có tài liệu chứng minh BE)*: **Đã được `Điều 1` `[[sources/44-2026-tt-byt]]` sửa đổi** — từ **`01/11/2028`**, thuốc generic phải thử BE đã cấp GĐKLH chỉ được tiếp tục sản xuất, nhập khẩu, lưu hành khi đã công bố có tài liệu chứng minh BE (trừ lô thuốc sản xuất trong nước và **lô thuốc nhập khẩu đã giao hàng tại cảng đi của nước xuất khẩu trước ngày `01/11/2028`** được lưu hành đến hết hạn dùng); thủ tục công bố thực hiện theo `Điều 47` và `Điều 55` `[[sources/32-2026-tt-byt]]`.\n- **Chuyển tiếp (`Điều 15`):** Hồ sơ đã nộp trước `01/11/2022` tiếp tục thực hiện theo `08-2010-tt-byt` (trừ trường hợp tự nguyện theo Thông tư mới); nghiên cứu trước ngày có hiệu lực dùng `Biểu mẫu 03/BE` cam kết nguồn gốc thuốc đối chứng nếu thiếu hóa đơn/nhãn theo `Điều 8`.",
+   "tags": [
+    "xnk",
+    "duoc-pham",
+    "tuong-duong-sinh-hoc",
+    "bo-y-te",
+    "kiem-tra-chuyen-nganh",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "07/2022/TT-BYT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-11-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206531"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "07-2022-tt-byt#5",
+   "slug": "07-2022-tt-byt",
+   "duong_dan": "wiki/sources/07-2022-tt-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 07/2022/TT-BYT — Quy định thuốc phải thử tương đương sinh học và các yêu cầu đối với hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học trong đăng ký lưu hành thuốc tại Việt Nam",
+   "muc": "Phụ lục I — Danh mục 26 dược chất chứa trong thuốc generic phải báo cáo số liệu nghiên cứu BE (trang 20 PDF)",
+   "noi_dung": "Đối chiếu trực tiếp hình ảnh trang `20` bản PDF gốc (`Phụ lục I` chỉ gồm 01 trang với đúng `26` mục):\n\n| STT | Tên dược chất | STT | Tên dược chất |\n| --- | --- | --- | --- |\n| `1` | Amlodipin | `14` | Carvedilol |\n| `2` | Azithromycin | `15` | Cefpodoxim |\n| `3` | Carbamazepin | `16` | Ezetimibe |\n| `4` | Cefixim | `17` | Irbesartan |\n| `5` | Cefuroxim Axetil | `18` | Itraconazol |\n| `6` | Clarithromycin | `19` | Risperidon |\n| `7` | Glibenclamid | `20` | Rosuvastatin |\n| `8` | Gliclazid | `21` | Simvastatin |\n| `9` | Metformin | `22` | Sulpirid |\n| `10` | Metoprolol | `23` | Sultamicillin |\n| `11` | Nifedipin | `24` | Telmisartan |\n| `12` | Rifampicin | `25` | Valproat natri |\n| `13` | Amoxicilin + acid clavulanic | `26` | Fenofibrat |",
+   "tags": [
+    "xnk",
+    "duoc-pham",
+    "tuong-duong-sinh-hoc",
+    "bo-y-te",
+    "kiem-tra-chuyen-nganh",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "07-2022-tt-byt#6",
+   "slug": "07-2022-tt-byt",
+   "duong_dan": "wiki/sources/07-2022-tt-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 07/2022/TT-BYT — Quy định thuốc phải thử tương đương sinh học và các yêu cầu đối với hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học trong đăng ký lưu hành thuốc tại Việt Nam",
+   "muc": "Căn cứ ban hành & Liên kết văn bản",
+   "noi_dung": "- **Căn cứ ban hành gốc:** Luật Dược `[[sources/105-2016-qh13]]` (`06/04/2016`), Nghị định `[[sources/54-2017-nd-cp]]` *(đã hết hiệu lực từ `01/07/2025`, được thay thế bởi `[[sources/163-2025-nd-cp]]`)* và Nghị định `75-2017-nd-cp` *(chưa lập trang nguồn wiki riêng; quy định cơ cấu Bộ Y tế giai đoạn trước)*.\n- **Văn bản sửa đổi, hợp nhất & hướng dẫn thủ tục liên quan:** `[[sources/44-2026-tt-byt]]` (sửa đổi `khoản 3 Điều 14` và `Điều 17`, hiệu lực `01/11/2026`), `19/2026/VBHN-TT-BYT` (Văn bản hợp nhất ngày `16/11/2026`, chưa lập trang nguồn wiki riêng), `[[sources/32-2026-tt-byt]]` (thủ tục đăng ký lưu hành & công bố BE thay thế `32-2018-tt-byt`), `08-2010-tt-byt` *(hết hiệu lực từ `01/11/2022` theo `khoản 2 Điều 13`)*.\n- **Văn bản kỹ thuật khác viện dẫn trong Thông tư (chưa lập trang nguồn wiki riêng):** `29-2018-tt-byt` (GCP), `04-2018-tt-byt` (GLP).",
+   "tags": [
+    "xnk",
+    "duoc-pham",
+    "tuong-duong-sinh-hoc",
+    "bo-y-te",
+    "kiem-tra-chuyen-nganh",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "07-2022-tt-byt#7",
+   "slug": "07-2022-tt-byt",
+   "duong_dan": "wiki/sources/07-2022-tt-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 07/2022/TT-BYT — Quy định thuốc phải thử tương đương sinh học và các yêu cầu đối với hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học trong đăng ký lưu hành thuốc tại Việt Nam",
+   "muc": "Nguồn gốc & Kiểm chứng tệp gốc",
+   "noi_dung": "- **PDF gốc:** `raw/download/datafiles.chinhphu.vn/07-2022-tt-byt.pdf` — **`28,711,614` bytes**, **`40` trang**, SHA-256: `7cdb40afedfc08feaa592ce7482f4659bf2b1fdfa396e9b98a0cbc21f1f4597f`. *(Lớp chữ `pdftotext` dùng bảng mã lỗi phông chữ nên đã đối chiếu song song bản OCR và hình ảnh PDF gốc).*\n- **Văn bản OCR:** `raw/ocr/07-2022-tt-byt.ocr.txt` — **`110,717` bytes**, SHA-256: `285be5e378a8ca0fd37dba9cada085b6ea9e1f7a14ecffbd9d4a652b018ed4ac`.\n- **Tệp điều khoản bóc tách:** `data/dieu-khoan-day-du/07-2022-tt-byt.dieu.jsonl` — **`30,996` bytes**, **`17` mục** (`Điều 1` – `Điều 17`), SHA-256: `3be2783f6df68be5e750610c5ed729136bad6e0505284056dad32a6020cf57a2`.\n- **Hiệu đính dữ liệu nguồn:**\n  - Trong `07-2022-tt-byt.dieu.jsonl`, trường `sha256_pdf` ghi giá trị `285be5e3...` (là mã băm của `07-2022-tt-byt.ocr.txt`) và nội dung các mục `Điều 2, 5, 6, 7, 10, 11, 12` bị cắt ngắn trước các khoản cuối — toàn văn các khoản còn lại và `7` Phụ lục đã được đối chiếu đầy đủ từ `07-2022-tt-byt.ocr.txt` và hình ảnh PDF gốc (trang `1, 16–21`).\n  - Bản OCR đọc nhầm hai chữ số đầu số hiệu Thông tư năm `2022` ở phần đầu một số Phụ lục (`Phụ lục III, IV, V, VII`) từ `07` thành `91` hoặc `01` (`91-2022-tt-byt` / `01-2022-tt-byt`) và mục `22.` tại `Phụ lục I` thành `oe`; hình ảnh trang `20` PDF xác nhận đúng số hiệu `07/2022/TT-BYT` và STT `22` là `Sulpirid`.",
+   "tags": [
+    "xnk",
+    "duoc-pham",
+    "tuong-duong-sinh-hoc",
+    "bo-y-te",
+    "kiem-tra-chuyen-nganh",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "07/2022/TT-BYT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-11-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206531"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "07-2022-tt-byt#8",
+   "slug": "07-2022-tt-byt",
+   "duong_dan": "wiki/sources/07-2022-tt-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 07/2022/TT-BYT — Quy định thuốc phải thử tương đương sinh học và các yêu cầu đối với hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học trong đăng ký lưu hành thuốc tại Việt Nam",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/thuoc-theo-luat-duoc-2016]]\n- [[concepts/kiem-tra-chuyen-nganh]]\n- [[concepts/doc-tinh-trang-hieu-luc]]\n- [[sources/44-2026-tt-byt]]\n- [[sources/32-2026-tt-byt]]\n- [[sources/105-2016-qh13]]\n- [[sources/163-2025-nd-cp]]",
+   "tags": [
+    "xnk",
+    "duoc-pham",
+    "tuong-duong-sinh-hoc",
+    "bo-y-te",
+    "kiem-tra-chuyen-nganh",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
    "canh_bao_hieu_luc": false
   },
   {
@@ -112085,6 +112453,282 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "25-2026-nq-cp#1",
+   "slug": "25-2026-nq-cp",
+   "duong_dan": "wiki/sources/25-2026-nq-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị quyết 25/2026/NQ-CP — Kéo dài thời hạn áp dụng của Nghị định 72/2026/NĐ-CP và bổ sung mức thuế suất thuế nhập khẩu ưu đãi 0% đối với một số nguyên liệu sản xuất xăng, dầu",
+   "muc": "",
+   "noi_dung": "# Nghị quyết 25/2026/NQ-CP — Kéo dài thời hạn áp dụng của Nghị định 72/2026/NĐ-CP (hết hiệu lực từ 01/01/2027) và bổ sung mức thuế suất thuế nhập khẩu ưu đãi 0% đối với một số nguyên liệu sản xuất xăng, dầu\n\n> **Nghị quyết 25/2026/NQ-CP** ban hành ngày `30/04/2026` (`TM. CHÍNH PHỦ / KT. THỦ TƯỚNG`, Phó Thủ tướng Nguyễn Văn Thắng ký), gồm **3 Điều** (`2` trang PDF gốc). Ban đầu Nghị quyết có hiệu lực từ ngày **`01/05/2026` đến hết ngày `30/06/2026`** (`khoản 1 Điều 3`) để kéo dài thời hạn áp dụng `[[sources/72-2026-nd-cp]]` (vốn hết hiệu lực từ `01/01/2027` sau các đợt gia hạn) và đặt mức thuế nhập khẩu ưu đãi (`MFN`) **`0%`** cho `03` mã nguyên liệu sản xuất xăng, dầu. Sau đó, `Điều 1` `[[sources/43-2026-nq-cp]]` (ban hành `30/09/2026`, có hiệu lực đến hết `31/12/2026` và hết hiệu lực từ `01/01/2027`) tiếp tục kéo dài thời hạn áp dụng của `[[sources/72-2026-nd-cp]]` (đến hết `31/12/2026`) và `25/2026/NQ-CP` **đến hết ngày `31/12/2026`**; từ ngày `01/01/2027`, nếu không có gia hạn mới, các mức thuế MFN này hết hạn và quay về thực hiện theo `[[sources/26-2023-nd-cp]]`.",
+   "tags": [
+    "xnk",
+    "thue-nhap-khau",
+    "bieu-thue-mfn",
+    "xang-dau",
+    "nghi-quyet",
+    "chinh-phu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "25/2026/NQ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=103502&cid=1294"
+    },
+    {
+     "so_hieu": "72/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-03-09",
+     "het_hieu_luc_tu": "2027-01-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-72-2026-nd-cp-469066.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "25-2026-nq-cp#2",
+   "slug": "25-2026-nq-cp",
+   "duong_dan": "wiki/sources/25-2026-nq-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị quyết 25/2026/NQ-CP — Kéo dài thời hạn áp dụng của Nghị định 72/2026/NĐ-CP và bổ sung mức thuế suất thuế nhập khẩu ưu đãi 0% đối với một số nguyên liệu sản xuất xăng, dầu",
+   "muc": "Thông tin pháp lý & Chuỗi hiệu lực thời hạn",
+   "noi_dung": "| Thuộc tính | Giá trị |\n| --- | --- |\n| **Số hiệu văn bản** | `25/2026/NQ-CP` |\n| **Cơ quan ban hành** | Chính phủ (`TM. CHÍNH PHỦ / KT. THỦ TƯỚNG`, Phó Thủ tướng Nguyễn Văn Thắng ký) |\n| **Ngày ban hành** | `30/04/2026` |\n| **Thời hạn hiệu lực ban đầu** | Từ `01/05/2026` đến hết `30/06/2026` (`khoản 1 Điều 3`); sau `30/06/2026` dự kiến quay về `[[sources/26-2023-nd-cp]]` |\n| **Gia hạn tiếp theo** | Được `Điều 1` `[[sources/43-2026-nq-cp]]` (có hiệu lực đến hết `31/12/2026`, hết hiệu lực từ `01/01/2027`) kéo dài thời hạn áp dụng đến hết `31/12/2026` |\n| **Tình trạng hiện hành & Mốc `2027-01-01`** | Còn hiệu lực (`CON_HIEU_LUC`) trong năm `2026` theo thời hạn kéo dài đến hết `31/12/2026`; hết hiệu lực từ `01/01/2027` nếu không gia hạn thêm (lưu ý `registry/van-ban/25-2026-nq-cp.yaml` chưa cập nhật trường `het_hieu_luc_tu`) |\n| **Phạm vi kết cấu** | **3 Điều** *(tổng `2` trang PDF gốc; tệp `.dieu.jsonl` có `3` mục `Điều 1`–`Điều 3`)* |",
+   "tags": [
+    "xnk",
+    "thue-nhap-khau",
+    "bieu-thue-mfn",
+    "xang-dau",
+    "nghi-quyet",
+    "chinh-phu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "25/2026/NQ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=103502&cid=1294"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "25-2026-nq-cp#3",
+   "slug": "25-2026-nq-cp",
+   "duong_dan": "wiki/sources/25-2026-nq-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị quyết 25/2026/NQ-CP — Kéo dài thời hạn áp dụng của Nghị định 72/2026/NĐ-CP và bổ sung mức thuế suất thuế nhập khẩu ưu đãi 0% đối với một số nguyên liệu sản xuất xăng, dầu",
+   "muc": "Tóm tắt điều khoản (`Điều 1` – `Điều 3`) > 1. Kéo dài thời hạn áp dụng `[[sources/72-2026-nd-cp]]` (`Điều 1`)",
+   "noi_dung": "- Kéo dài thời hạn áp dụng của `[[sources/72-2026-nd-cp]]` (ban hành mức thuế MFN tạm thời cho xăng, dầu và nguyên liệu sản xuất xăng, dầu; có hiệu lực đến hết `31/12/2026` sau khi được gia hạn tiếp và hết hiệu lực từ `01/01/2027`) **đến hết ngày `30/06/2026`**.",
+   "tags": [
+    "xnk",
+    "thue-nhap-khau",
+    "bieu-thue-mfn",
+    "xang-dau",
+    "nghi-quyet",
+    "chinh-phu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "25-2026-nq-cp#4",
+   "slug": "25-2026-nq-cp",
+   "duong_dan": "wiki/sources/25-2026-nq-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị quyết 25/2026/NQ-CP — Kéo dài thời hạn áp dụng của Nghị định 72/2026/NĐ-CP và bổ sung mức thuế suất thuế nhập khẩu ưu đãi 0% đối với một số nguyên liệu sản xuất xăng, dầu",
+   "muc": "Tóm tắt điều khoản (`Điều 1` – `Điều 3`) > 2. Mức thuế suất MFN `0%` bổ sung cho `03` mã nguyên liệu sản xuất xăng, dầu (`Điều 2`)",
+   "noi_dung": "| STT | Mã hàng (`HS`) | Mô tả hàng hóa theo Nghị quyết | Thuế suất MFN theo `25/2026/NQ-CP` | So sánh với `72/2026/NĐ-CP` (hết hiệu lực từ `01/01/2027`) |\n| --- | --- | --- | --- | --- |\n| `1` | **`2710.19.20`** | *Dầu thô đã tách phần nhẹ* | **`0%`** | Trước đó `[[sources/72-2026-nd-cp]]` (áp dụng trước khi hết hạn ngày `31/12/2026`) quy định mức `5%` |\n| `2` | **`2710.19.89`** | *Dầu trung khác và các chế phẩm* | **`0%`** | Trước đó `[[sources/72-2026-nd-cp]]` (áp dụng trước khi hết hạn ngày `31/12/2026`) quy định mức `5%` |\n| `3` | **`2711.19.00`** | *Loại khác* | **`0%`** | Không nằm trong danh mục của `[[sources/72-2026-nd-cp]]` (áp dụng đến hết `31/12/2026`, hết hiệu lực từ `01/01/2027`) |",
+   "tags": [
+    "xnk",
+    "thue-nhap-khau",
+    "bieu-thue-mfn",
+    "xang-dau",
+    "nghi-quyet",
+    "chinh-phu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "25/2026/NQ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=103502&cid=1294"
+    },
+    {
+     "so_hieu": "72/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-03-09",
+     "het_hieu_luc_tu": "2027-01-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-72-2026-nd-cp-469066.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "25-2026-nq-cp#5",
+   "slug": "25-2026-nq-cp",
+   "duong_dan": "wiki/sources/25-2026-nq-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị quyết 25/2026/NQ-CP — Kéo dài thời hạn áp dụng của Nghị định 72/2026/NĐ-CP và bổ sung mức thuế suất thuế nhập khẩu ưu đãi 0% đối với một số nguyên liệu sản xuất xăng, dầu",
+   "muc": "Tóm tắt điều khoản (`Điều 1` – `Điều 3`) > 3. Hiệu lực thi hành & Thứ tự ưu tiên áp dụng (`Điều 3`)",
+   "noi_dung": "- **`Khoản 1 Điều 3`:** Hiệu lực thi hành từ **`01/05/2026` đến hết ngày `30/06/2026`** (sau đó tiếp tục được `Điều 1` `[[sources/43-2026-nq-cp]]` kéo dài đến hết `31/12/2026` trước khi hết hiệu lực từ `01/01/2027`). Kể từ thời điểm hết hạn (theo văn bản gốc là sau `30/06/2026`; sau khi có `43/2026/NQ-CP` hết hiệu lực từ `01/01/2027` là từ `01/01/2027`), việc áp dụng thuế suất thuế nhập khẩu ưu đãi tiếp tục thực hiện theo `[[sources/26-2023-nd-cp]]` và các Nghị định sửa đổi, bổ sung.\n- **`Khoản 2 Điều 3`:** Trường hợp mức thuế suất thuế nhập khẩu ưu đãi quy định tại Nghị quyết này khác với mức quy định tại `[[sources/26-2023-nd-cp]]` và các Nghị định sửa đổi, bổ sung thì **ưu tiên áp dụng theo Nghị quyết này** trong thời gian còn hiệu lực.\n- **`Khoản 3 Điều 3`:** Trách nhiệm thi hành của các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch UBND tỉnh, thành phố trực thuộc trung ương và tổ chức, cá nhân liên quan.",
+   "tags": [
+    "xnk",
+    "thue-nhap-khau",
+    "bieu-thue-mfn",
+    "xang-dau",
+    "nghi-quyet",
+    "chinh-phu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "43/2026/NQ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-10-01",
+     "het_hieu_luc_tu": "2026-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=219739"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "25-2026-nq-cp#6",
+   "slug": "25-2026-nq-cp",
+   "duong_dan": "wiki/sources/25-2026-nq-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị quyết 25/2026/NQ-CP — Kéo dài thời hạn áp dụng của Nghị định 72/2026/NĐ-CP và bổ sung mức thuế suất thuế nhập khẩu ưu đãi 0% đối với một số nguyên liệu sản xuất xăng, dầu",
+   "muc": "Căn cứ ban hành & Liên kết văn bản",
+   "noi_dung": "- **Văn bản liên quan đã có wiki:**\n  - `[[sources/72-2026-nd-cp]]` — Nghị định điều chỉnh mức thuế MFN tạm thời đối với xăng, dầu và nguyên liệu (được kéo dài hiệu lực đến hết `31/12/2026` và hết hiệu lực từ `01/01/2027`).\n  - `[[sources/43-2026-nq-cp]]` — Nghị quyết tiếp tục kéo dài thời hạn áp dụng `72/2026/NĐ-CP` và `25/2026/NQ-CP` đến hết `31/12/2026` (hết hiệu lực từ `01/01/2027`).\n  - `[[sources/26-2023-nd-cp]]` — Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi (áp dụng lại khi các nghị định/nghị quyết giảm thuế tạm thời hết hạn).\n  - `[[sources/107-2016-qh13]]` — Luật Thuế xuất khẩu, thuế nhập khẩu.\n- **Căn cứ ban hành chưa lập trang wiki riêng:** Luật Tổ chức Chính phủ `63-2025-qh15`, Luật Ban hành văn bản quy phạm pháp luật `64-2025-qh15` (sửa đổi, bổ sung bởi `87-2025-qh15`), Nghị quyết `71-2006-qh11` (phê chuẩn Nghị định thư gia nhập WTO).",
+   "tags": [
+    "xnk",
+    "thue-nhap-khau",
+    "bieu-thue-mfn",
+    "xang-dau",
+    "nghi-quyet",
+    "chinh-phu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "72/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-03-09",
+     "het_hieu_luc_tu": "2027-01-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-72-2026-nd-cp-469066.htm"
+    },
+    {
+     "so_hieu": "25/2026/NQ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=103502&cid=1294"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "25-2026-nq-cp#7",
+   "slug": "25-2026-nq-cp",
+   "duong_dan": "wiki/sources/25-2026-nq-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị quyết 25/2026/NQ-CP — Kéo dài thời hạn áp dụng của Nghị định 72/2026/NĐ-CP và bổ sung mức thuế suất thuế nhập khẩu ưu đãi 0% đối với một số nguyên liệu sản xuất xăng, dầu",
+   "muc": "Nguồn gốc & Kiểm chứng tệp gốc",
+   "noi_dung": "- **PDF gốc:** `raw/download/files.customs.gov.vn/25-2026-nq-cp.pdf` — **`197,065` bytes**, **`2` trang**, SHA-256: `1d6f94f091f6f8bcbc56c5a256123101f5fb57dfc822bdb7557df2629524dbab` (PDF gốc có sẵn lớp chữ số `pdftotext` dung lượng `5,971` bytes; không có tệp trung gian `.ocr.txt` trong `raw/ocr/`).\n- **Tệp điều khoản bóc tách:** `data/dieu-khoan-day-du/25-2026-nq-cp.dieu.jsonl` — **`3,072` bytes**, **`3` mục** (`Điều 1`–`Điều 3`), SHA-256: `de11f7bb9b700f2fc1c76c0ce94c5384119f566d185c9b48becea319de6307e8`.\n- **Đối chiếu ảnh PDF gốc (`2` trang) & lớp chữ `pdftotext`:** Nội dung `03` mã HS (`2710.19.20`, `2710.19.89`, `2711.19.00`), mức thuế **`0%`**, ngày ký `30/04/2026` và thời hạn gốc `01/05/2026`–`30/06/2026` khớp 100% giữa tệp PDF gốc và `.dieu.jsonl`.",
+   "tags": [
+    "xnk",
+    "thue-nhap-khau",
+    "bieu-thue-mfn",
+    "xang-dau",
+    "nghi-quyet",
+    "chinh-phu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "25-2026-nq-cp#8",
+   "slug": "25-2026-nq-cp",
+   "duong_dan": "wiki/sources/25-2026-nq-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị quyết 25/2026/NQ-CP — Kéo dài thời hạn áp dụng của Nghị định 72/2026/NĐ-CP và bổ sung mức thuế suất thuế nhập khẩu ưu đãi 0% đối với một số nguyên liệu sản xuất xăng, dầu",
+   "muc": "Câu hỏi mở / Điểm cần lưu ý khi tra cứu",
+   "noi_dung": "- Tại thời điểm lập trang (`03/12/2026`), `registry/van-ban/25-2026-nq-cp.yaml` chưa gắn trường `het_hieu_luc_tu: '2026-12-31'` dù `[[sources/43-2026-nq-cp]]` (hết hiệu lực từ `01/01/2027`) chỉ kéo dài thời hạn áp dụng của `25/2026/NQ-CP` đến hết `31/12/2026`; cần kiểm tra cập nhật gia hạn mới (nếu có) trước khi áp thuế cho tờ khai đăng ký từ ngày `01/01/2027`.",
+   "tags": [
+    "xnk",
+    "thue-nhap-khau",
+    "bieu-thue-mfn",
+    "xang-dau",
+    "nghi-quyet",
+    "chinh-phu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "25/2026/NQ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=103502&cid=1294"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "25-2026-nq-cp#9",
+   "slug": "25-2026-nq-cp",
+   "duong_dan": "wiki/sources/25-2026-nq-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị quyết 25/2026/NQ-CP — Kéo dài thời hạn áp dụng của Nghị định 72/2026/NĐ-CP và bổ sung mức thuế suất thuế nhập khẩu ưu đãi 0% đối với một số nguyên liệu sản xuất xăng, dầu",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/phan-loai-ma-hs]]\n- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[concepts/doc-tinh-trang-hieu-luc]]\n- [[sources/72-2026-nd-cp]] — Nghị định quy định mức thuế MFN xăng, dầu (hết hiệu lực từ `01/01/2027` sau thời hạn kéo dài đến hết `31/12/2026`)\n- [[sources/43-2026-nq-cp]] — Nghị quyết gia hạn thời hạn áp dụng đến hết `31/12/2026` (hết hiệu lực từ `01/01/2027`)\n- [[sources/26-2023-nd-cp]]\n- [[sources/107-2016-qh13]]",
+   "tags": [
+    "xnk",
+    "thue-nhap-khau",
+    "bieu-thue-mfn",
+    "xang-dau",
+    "nghi-quyet",
+    "chinh-phu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "25-vbhn-bkhcn-2026#1",
    "slug": "25-vbhn-bkhcn-2026",
    "duong_dan": "wiki/sources/25-vbhn-bkhcn-2026.md",
@@ -115375,6 +116019,232 @@
     "soi-polyester",
     "ma-hs",
     "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "27-2023-tt-bct#1",
+   "slug": "27-2023-tt-bct",
+   "duong_dan": "wiki/sources/27-2023-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 27/2023/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - dây dẫn tín hiệu nổ (QCVN 12-15:2023/BCT)",
+   "muc": "",
+   "noi_dung": "# Thông tư 27/2023/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - dây dẫn tín hiệu nổ (QCVN 12-15:2023/BCT)\n\n> **Thông tư 27/2023/TT-BCT** ban hành ngày `21/12/2023` (Thứ trưởng Nguyễn Sinh Nhật Tân ký thay Bộ trưởng Bộ Công Thương), **có hiệu lực thi hành từ ngày `01/07/2024`** (`khoản 1, 2 Điều 2`). Văn bản gồm **3 Điều** và ban hành kèm theo **`QCVN 12-15:2023/BCT`** (`20` trang PDF gốc) quy định chỉ tiêu kỹ thuật, phương pháp thử và quản lý hợp quy đối với **dây dẫn tín hiệu nổ** (`Shock tube`, **mã HS `3603.50.00`** tại `Mục I.1` QCVN trang 8 PDF). Quy chuẩn này **thay thế** `QCVN 06:2012/BCT` (`Lời nói đầu` QCVN) và `khoản 3 Điều 2` Thông tư **bãi bỏ** Thông tư `15-2012-tt-bct` ngày `12/06/2012`. Hiện **đang còn hiệu lực (`CON_HIEU_LUC`)**.",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "27/2023/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=209375"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "27-2023-tt-bct#2",
+   "slug": "27-2023-tt-bct",
+   "duong_dan": "wiki/sources/27-2023-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 27/2023/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - dây dẫn tín hiệu nổ (QCVN 12-15:2023/BCT)",
+   "muc": "Thông tin pháp lý & Tình trạng hiệu lực",
+   "noi_dung": "| Thuộc tính | Giá trị |\n| --- | --- |\n| **Số hiệu / Ký hiệu QCVN** | `27/2023/TT-BCT` / **`QCVN 12-15:2023/BCT`** |\n| **Cơ quan ban hành** | Bộ Công Thương (Thứ trưởng Nguyễn Sinh Nhật Tân ký thay Bộ trưởng) |\n| **Ngày ban hành** | `21/12/2023` |\n| **Ngày có hiệu lực** | **`01/07/2024`** (`khoản 1, 2 Điều 2`) |\n| **Tình trạng hiện hành** | Còn hiệu lực (`CON_HIEU_LUC`) |\n| **Bãi bỏ / Thay thế** | `Khoản 3 Điều 2` **bãi bỏ** Thông tư `15-2012-tt-bct` ngày `12/06/2012`; `Lời nói đầu` QCVN nêu **`QCVN 12-15:2023/BCT` thay thế `QCVN 06:2012/BCT`** |\n| **Chuyển tiếp** | Sản phẩm đã công bố hợp quy theo `QCVN 06:2012/BCT` trước ngày `01/07/2024` được tiếp tục sử dụng theo thời hạn sử dụng được công bố (`khoản 4 Điều 2` Thông tư & `Mục 12` QCVN) |\n| **Phạm vi kết cấu** | **3 Điều Thông tư + `QCVN 12-15:2023/BCT`** *(`20` trang PDF gốc; tệp `.dieu.jsonl` có `3` mục `Điều 1`–`Điều 3`)* |",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "27/2023/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=209375"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "27-2023-tt-bct#3",
+   "slug": "27-2023-tt-bct",
+   "duong_dan": "wiki/sources/27-2023-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 27/2023/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - dây dẫn tín hiệu nổ (QCVN 12-15:2023/BCT)",
+   "muc": "Phạm vi điều chỉnh, Mã HS & Chỉ tiêu kỹ thuật (`QCVN 12-15:2023/BCT`)",
+   "noi_dung": "- **Phạm vi & Mã HS (`Mục I.1`, trang 8 PDF gốc):** Áp dụng đối với tổ chức, cá nhân sản xuất, nhập khẩu, kinh doanh, sử dụng dây dẫn tín hiệu nổ (`Shock tube`) trên lãnh thổ Việt Nam (trừ mục đích quốc phòng, an ninh). Mã HS nêu trực tiếp trong Quy chuẩn: **`3603.50.00`**.\n- **Chỉ tiêu kỹ thuật bắt buộc (`Bảng 1`, `Mục 5`, trang 8 & 10 PDF gốc):**\n\n| STT | Tên chỉ tiêu | Yêu cầu kỹ thuật theo `Bảng 1` (`QCVN 12-15:2023/BCT`) |\n| --- | --- | --- |\n| `1` | Đường kính ngoài | **`3,0 ± 0,2 mm`** |\n| `2` | Tốc độ truyền tín hiệu | **Không nhỏ hơn `1 600 m/s`** |\n| `3` | Độ bền kéo danh định | **Không nhỏ hơn `180 N`** |\n| `4` | Độ nhạy gợi nổ | Các dây dẫn cắm trong bạc thử nổ phải truyền nổ hết khi gây nổ bằng kíp nổ cường độ số 8 (theo `QCVN 02:2015/BCT`) |\n| `5` | Khả năng chịu chấn động | Không phát nổ và không hư hỏng kết cấu khi thử trên máy thử chấn động chuyên dụng (`150 ± 2 mm`, `60 ± 1 lần/min`, `05 min`) |",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "27-2023-tt-bct#4",
+   "slug": "27-2023-tt-bct",
+   "duong_dan": "wiki/sources/27-2023-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 27/2023/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - dây dẫn tín hiệu nổ (QCVN 12-15:2023/BCT)",
+   "muc": "Quy định quản lý hợp quy (`Phần III` QCVN) & Chuyển tiếp văn bản viện dẫn",
+   "noi_dung": "- **Đánh giá & công bố hợp quy:** Dây dẫn tín hiệu nổ phải được **chứng nhận hợp quy** theo phương thức `5` hoặc phương thức `7` (viện dẫn Thông tư `28-2012-tt-bkhcn`, `36-2019-tt-bct`, `27-2007-tt-bkhcn`), **công bố hợp quy**, **gắn dấu hợp quy (`CR`)**, **kiểm tra nhà nước về chất lượng** và đăng ký tại Sở Công Thương.\n- **Lưu ý rà soát nghị định cũ viện dẫn trong văn bản (`Mục 13.3` QCVN):** Khi văn bản sửa đổi, bổ sung hoặc thay thế được ban hành thì áp dụng theo văn bản mới (`Mục 13.3`, bản in gốc đánh nhầm thành `13.2.`). Trong văn bản gốc có viện dẫn các nghị định trước đây **nay đã hết hiệu lực**, gồm:\n  - `96/2022/NĐ-CP` (đã hết hiệu lực, thay thế bởi `[[sources/351-2026-nd-cp]]` về cơ cấu tổ chức Bộ Công Thương).\n  - `127/2007/NĐ-CP` và `78-2018-nd-cp` (đều đã hết hiệu lực, thay thế bởi hệ thống quy định mới tại `[[sources/22-2026-nd-cp]]`).\n  - `[[sources/132-2008-nd-cp]]` và `[[sources/74-2018-nd-cp]]` (đều đã hết hiệu lực, thay thế bởi `[[sources/37-2026-nd-cp]]` về chất lượng sản phẩm, hàng hóa).\n  - `[[sources/43-2017-nd-cp]]` và `[[sources/111-2021-nd-cp]]` (đều đã hết hiệu lực về nhãn hàng hóa).\n  - `[[sources/154-2018-nd-cp]]` (hiện đang ở trạng thái **hết hiệu lực một phần**).",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "96/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2022-12-01",
+     "het_hieu_luc_tu": "2025-03-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206919"
+    },
+    {
+     "so_hieu": "127/2007/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2026-01-16",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "22/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=34842"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "27-2023-tt-bct#5",
+   "slug": "27-2023-tt-bct",
+   "duong_dan": "wiki/sources/27-2023-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 27/2023/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - dây dẫn tín hiệu nổ (QCVN 12-15:2023/BCT)",
+   "muc": "Căn cứ ban hành & Liên kết văn bản",
+   "noi_dung": "- **Căn cứ luật còn hiệu lực đã có wiki:** Luật Tiêu chuẩn và Quy chuẩn kỹ thuật `[[sources/68-2006-qh11]]`, Luật Chất lượng sản phẩm, hàng hóa `[[sources/05-2007-qh12]]`, Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ `[[sources/42-2024-qh15]]` (cùng các nghị định mới thay thế các nghị định đã hết hiệu lực trước đây: `[[sources/351-2026-nd-cp]]`, `[[sources/22-2026-nd-cp]]`, `[[sources/37-2026-nd-cp]]`).\n- **Thông tư cùng lĩnh vực vật liệu nổ công nghiệp đã có wiki:** `[[sources/33-2023-tt-bct]]` (`QCVN 12-21:2023/BCT` — kíp nổ vi sai phi điện trên mặt, HS `3603.40.00`), `[[sources/78-2026-tt-bct]]` (`QCVN 12-32:2026/BCT` — thuốc nổ hỗn hợp của các loại thuốc nổ mạnh đơn chất, hiệu lực từ `01/07/2027`).\n- **Văn bản liên quan chưa lập trang wiki riêng:** Thông tư `15-2012-tt-bct` (đã bị bãi bỏ bởi `khoản 3 Điều 2`), `QCVN 06:2012/BCT` (bị thay thế), `QCVN 02:2015/BCT`, Thông tư `28-2012-tt-bkhcn`, `36-2019-tt-bct`, `27-2007-tt-bkhcn`, cùng các nghị định đã hết hiệu lực `96/2022/NĐ-CP`, `127/2007/NĐ-CP`, `78-2018-nd-cp`.",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "96/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2022-12-01",
+     "het_hieu_luc_tu": "2025-03-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206919"
+    },
+    {
+     "so_hieu": "127/2007/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2026-01-16",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "22/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=34842"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "27-2023-tt-bct#6",
+   "slug": "27-2023-tt-bct",
+   "duong_dan": "wiki/sources/27-2023-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 27/2023/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - dây dẫn tín hiệu nổ (QCVN 12-15:2023/BCT)",
+   "muc": "Nguồn gốc & Kiểm chứng tệp gốc",
+   "noi_dung": "- **PDF gốc:** `raw/download/datafiles.chinhphu.vn/27-2023-tt-bct.pdf` — **`5,021,916` bytes**, **`20` trang**, SHA-256: `1fdf06658e0d28017684f876805cf6a0acabcf6ed955d4b20abcf40543cdf3ee`.\n- **Văn bản OCR:** `raw/ocr/27-2023-tt-bct.ocr.txt` — **`24,720` bytes**, SHA-256: `98e6920b7d717ab7eb5f027090194b66a5e31297de170196c2898810c648f0fe`.\n- **Tệp điều khoản bóc tách:** `data/dieu-khoan-day-du/27-2023-tt-bct.dieu.jsonl` — **`1,784` bytes**, **`3` mục** (`Điều 1`–`Điều 3`), SHA-256: `554e8e05dcb36a6ab333956e51ea808a995426d78fb257a9a19e73ca51cf1f98`.\n- **Hiệu đính OCR & bản in đối chiếu hình ảnh PDF gốc:**\n  1. Trang 1: Tệp OCR đọc nhầm số hiệu & ngày thành `2F (năm 2023 TT-BCT) ngày 24`; ảnh PDF gốc xác nhận đúng là `27/2023/TT-BCT` ngày `21/12/2023`.\n  2. `Mục 7.2.3`: OCR đọc `10⁻⁶ s` thành `103 s`.\n  3. `Mục 12`: OCR đọc đánh số mục thành `42.`.\n  4. **Lỗi đánh số tại bản in gốc trang nội dung cuối (trang 19/20, trước mặt sau trắng):** Bản gốc lặp số `13.2.` ở vị trí đáng lẽ là `13.3.`.",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "27/2023/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=209375"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "27-2023-tt-bct#7",
+   "slug": "27-2023-tt-bct",
+   "duong_dan": "wiki/sources/27-2023-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 27/2023/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - dây dẫn tín hiệu nổ (QCVN 12-15:2023/BCT)",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/kiem-tra-chuyen-nganh]]\n- [[concepts/ktcl-bct-2026]]\n- [[concepts/phan-loai-ma-hs]]\n- [[concepts/hoa-chat-nguy-hiem-trong-hang-hoa]]\n- [[concepts/doc-tinh-trang-hieu-luc]]\n- [[sources/33-2023-tt-bct]]\n- [[sources/78-2026-tt-bct]]\n- [[sources/68-2006-qh11]]\n- [[sources/05-2007-qh12]]\n- [[sources/42-2024-qh15]]\n- [[sources/351-2026-nd-cp]]\n- [[sources/22-2026-nd-cp]]\n- [[sources/37-2026-nd-cp]]",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
@@ -123494,6 +124364,218 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "2927-qd-bct-2026#1",
+   "slug": "2927-qd-bct-2026",
+   "duong_dan": "wiki/sources/2927-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 2927/QĐ-BCT (2026) — Kết quả rà soát lần thứ nhất việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm cáp thép dự ứng lực từ Ma-lai-xi-a, Thái Lan và Trung Quốc (AR01.AD17)",
+   "muc": "",
+   "noi_dung": "# Quyết định 2927/QĐ-BCT (2026) — Kết quả rà soát lần thứ nhất việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm cáp thép dự ứng lực từ Ma-lai-xi-a, Thái Lan và Trung Quốc (AR01.AD17)\n\n> **Quyết định 2927/QĐ-BCT** (mã vụ việc rà soát **`AR01.AD17`**) ban hành ngày `04/11/2026` (Thứ trưởng Lương Hoàng Thái ký thay Bộ trưởng Bộ Công Thương), **có hiệu lực thi hành sau `15` ngày kể từ ngày ban hành (`19/11/2026`)** theo `Điều 4`, và áp dụng đến hết thời hạn áp dụng thuế chống bán phá giá (`CBPG`) của `[[sources/143-qd-bct-2025]]` (`het_hieu_luc_tu: 2030-01-29`). Văn bản gồm **5 Điều và Thông báo kèm theo (`4` Mục)**, điều chỉnh giảm mức thuế CBPG đối với **Nhóm công ty Boxing** (STT `12` Mục `3` Thông báo kèm theo `143/QĐ-BCT`) từ **`10,48%`** xuống **`4,47%`** và cập nhật `03` công ty thương mại liên quan; các nội dung khác về mã HS (`7312.10.91`, `7312.10.99`), mô tả hàng hóa và mức thuế các nhóm công ty khác giữ nguyên theo `[[sources/143-qd-bct-2025]]`. Hiện **đang còn hiệu lực (`CON_HIEU_LUC`)**.",
+   "tags": [
+    "xnk",
+    "phong-ve-thuong-mai",
+    "chong-ban-pha-gia",
+    "thep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "2927/QĐ-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-11-19",
+     "het_hieu_luc_tu": "2030-01-29",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD2927%20ngay%204_11_26%20Ket%20qua%20ra%20soat%20AR01_AD17.pdf"
+    },
+    {
+     "so_hieu": "143/QĐ-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-01-29",
+     "het_hieu_luc_tu": "2030-01-29",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD%20143_ap%20thue%20chinh%20thuc%20AD17.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "2927-qd-bct-2026#2",
+   "slug": "2927-qd-bct-2026",
+   "duong_dan": "wiki/sources/2927-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 2927/QĐ-BCT (2026) — Kết quả rà soát lần thứ nhất việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm cáp thép dự ứng lực từ Ma-lai-xi-a, Thái Lan và Trung Quốc (AR01.AD17)",
+   "muc": "Thông tin pháp lý & Tình trạng hiệu lực",
+   "noi_dung": "| Thuộc tính | Giá trị |\n| --- | --- |\n| **Số hiệu / Mã vụ việc** | `2927/QĐ-BCT` / **`AR01.AD17`** (rà soát lần thứ nhất vụ việc `AD17`) |\n| **Cơ quan ban hành** | Bộ Công Thương (Thứ trưởng Lương Hoàng Thái ký thay Bộ trưởng) |\n| **Ngày ban hành** | `04/11/2026` |\n| **Ngày có hiệu lực** | **`19/11/2026`** (sau `15` ngày kể từ ngày ban hành theo `Điều 4`) |\n| **Thời hạn áp dụng** | Từ `19/11/2026` đến hết thời hạn áp dụng thuế CBPG theo `[[sources/143-qd-bct-2025]]` (đến hết `28/01/2030`, `het_hieu_luc_tu: 2030-01-29`, trừ trường hợp được thay đổi, gia hạn theo QĐ khác) |\n| **Tình trạng hiện hành** | Còn hiệu lực (`CON_HIEU_LUC`) |\n| **Phạm vi kết cấu** | **5 Điều + Thông báo kèm theo (`4` Mục)** *(4 trang PDF gốc; tệp `.dieu.jsonl` có `5` mục `Điều 1`–`Điều 5`)* |",
+   "tags": [
+    "xnk",
+    "phong-ve-thuong-mai",
+    "chong-ban-pha-gia",
+    "thep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "2927/QĐ-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-11-19",
+     "het_hieu_luc_tu": "2030-01-29",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD2927%20ngay%204_11_26%20Ket%20qua%20ra%20soat%20AR01_AD17.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "2927-qd-bct-2026#3",
+   "slug": "2927-qd-bct-2026",
+   "duong_dan": "wiki/sources/2927-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 2927/QĐ-BCT (2026) — Kết quả rà soát lần thứ nhất việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm cáp thép dự ứng lực từ Ma-lai-xi-a, Thái Lan và Trung Quốc (AR01.AD17)",
+   "muc": "Điều khoản Quyết định (`Điều 1` – `Điều 5`)",
+   "noi_dung": "| Điều | Nội dung trọng yếu (đối chiếu trang 2 PDF gốc) |\n| --- | --- |\n| **Điều 1** | Điều chỉnh mức thuế CBPG đối với **Nhóm công ty Boxing** trên cơ sở kết quả rà soát lần thứ nhất việc áp dụng biện pháp CBPG sản phẩm cáp thép dự ứng lực có xuất xứ từ Ma-lai-xi-a, Vương quốc Thái Lan và Cộng hòa nhân dân Trung Hoa (mã vụ việc `AR01.AD17`) theo chi tiết tại Thông báo kèm theo. |\n| **Điều 2** | Trình tự thủ tục áp dụng biện pháp CBPG thực hiện theo pháp luật về chống bán phá giá hàng hóa nhập khẩu vào Việt Nam, pháp luật về thuế xuất nhập khẩu và quy định liên quan. |\n| **Điều 3** | **Bảo lưu miễn trừ:** Các Quyết định miễn trừ việc áp dụng biện pháp CBPG đã được Bộ trưởng Bộ Công Thương ban hành trước ngày Quyết định này có hiệu lực được tiếp tục có giá trị thực hiện đến hết thời hạn hiệu lực của Quyết định miễn trừ đó. |\n| **Điều 4** | Quyết định có hiệu lực thi hành **sau `15` ngày kể từ ngày ban hành** (`19/11/2026`). |\n| **Điều 5** | Trách nhiệm thi hành của Chánh Văn phòng Bộ, Cục trưởng Cục Phòng vệ thương mại và các bên liên quan. |",
+   "tags": [
+    "xnk",
+    "phong-ve-thuong-mai",
+    "chong-ban-pha-gia",
+    "thep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "2927-qd-bct-2026#4",
+   "slug": "2927-qd-bct-2026",
+   "duong_dan": "wiki/sources/2927-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 2927/QĐ-BCT (2026) — Kết quả rà soát lần thứ nhất việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm cáp thép dự ứng lực từ Ma-lai-xi-a, Thái Lan và Trung Quốc (AR01.AD17)",
+   "muc": "Nội dung Thông báo điều chỉnh mức thuế CBPG (`Mục 1` – `Mục 4`, trang 3–4 PDF gốc)",
+   "noi_dung": "### 1. Nhóm công ty & Mức thuế CBPG điều chỉnh (`Mục 1` & `Mục 2` Thông báo)\n\nĐiều chỉnh mức thuế CBPG tại **STT `12` Mục `3`** Thông báo ban hành kèm theo `[[sources/143-qd-bct-2025]]` (`143/QĐ-BCT` ngày `14/01/2025`):\n\n| STT | Cột 1 — Tên cá nhân, tổ chức sản xuất, xuất khẩu | Cột 2 — Tên công ty thương mại liên quan | Cột 3 — Mức thuế CBPG mới | So sánh trước rà soát (`143/QĐ-BCT`) |\n| --- | --- | --- | --- | --- |\n| `1` | **Boxing Victory Metal Materials Co., Ltd** *(Trung Quốc)* | 1. **Guangdong Longtime International Trade Co., Ltd.**<br>2. **Shandong Shengyili Metal Material Co., Ltd.**<br>3. **Newmeda Materials Co., Limited** | **`4,47%`** | Giảm từ **`10,48%`** xuống **`4,47%`**; bổ sung thêm `02` công ty thương mại liên quan mới (`Shandong Shengyili Metal Material Co., Ltd.` và `Newmeda Materials Co., Limited`) bên cạnh `Guangdong Longtime International Trade Co., Ltd.` |\n\n### 2. Thời hạn & Các nội dung giữ nguyên (`Mục 3` & `Mục 4` Thông báo)\n\n- **Thời hạn (`Mục 3`):** Áp dụng từ ngày Quyết định có hiệu lực (`19/11/2026`) đến hết thời hạn áp dụng thuế CBPG theo `[[sources/143-qd-bct-2025]]` (hết ngày `28/01/2030`, tức `het_hieu_luc_tu: 2030-01-29`, trừ trường hợp được thay đổi, gia hạn theo Quyết định khác của Bộ Công Thương).\n- **Nội dung giữ nguyên (`Mục 4`):** Mô tả hàng hóa bị áp dụng biện pháp CBPG (`02` mã HS **`7312.10.91`** và **`7312.10.99`** — cáp thép dự ứng lực gồm 01 sợi tâm + 06 sợi ngoài, đường kính định danh `9,0–16,0 mm`, không bọc nhựa, hàm lượng carbon `≥ 0,70%`), mức thuế CBPG của các nhóm công ty khác từ Ma-lai-xi-a (`9,79%–12,06%`), Thái Lan (`11%`), Trung Quốc (`18,74%` và `28%`), cùng thủ tục/hồ sơ kiểm tra 03 bước tiếp tục thực hiện theo `[[sources/143-qd-bct-2025]]`.",
+   "tags": [
+    "xnk",
+    "phong-ve-thuong-mai",
+    "chong-ban-pha-gia",
+    "thep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "143/QĐ-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-01-29",
+     "het_hieu_luc_tu": "2030-01-29",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD%20143_ap%20thue%20chinh%20thuc%20AD17.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "2927-qd-bct-2026#5",
+   "slug": "2927-qd-bct-2026",
+   "duong_dan": "wiki/sources/2927-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 2927/QĐ-BCT (2026) — Kết quả rà soát lần thứ nhất việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm cáp thép dự ứng lực từ Ma-lai-xi-a, Thái Lan và Trung Quốc (AR01.AD17)",
+   "muc": "Căn cứ ban hành & Liên kết văn bản",
+   "noi_dung": "- **Quyết định gốc được sửa đổi mức thuế:** `[[sources/143-qd-bct-2025]]` (`143/QĐ-BCT` ngày `14/01/2025` — áp thuế CBPG chính thức vụ `AD17`).\n- **Căn cứ luật & nghị định đã có wiki:** Luật Quản lý ngoại thương `[[sources/05-2017-qh14]]`, Nghị định `[[sources/86-2025-nd-cp]]` (quy định chi tiết PVTM), Nghị định `[[sources/351-2026-nd-cp]]` (cơ cấu tổ chức Bộ Công Thương).\n- **Căn cứ & quyết định tố tụng liên quan chưa lập trang wiki riêng:** Thông tư `26-2025-tt-bct` (`15/05/2025`), Quyết định `2230-qd-bct-2026` (`11/09/2026`), Quyết định `150-qd-bct-2026` (`21/01/2026` — khởi xướng rà soát lần 1 `AD17`), Quyết định `1197-qd-bct-2026` (`22/05/2026` — gia hạn thời hạn rà soát).",
+   "tags": [
+    "xnk",
+    "phong-ve-thuong-mai",
+    "chong-ban-pha-gia",
+    "thep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "143/QĐ-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-01-29",
+     "het_hieu_luc_tu": "2030-01-29",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD%20143_ap%20thue%20chinh%20thuc%20AD17.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "2927-qd-bct-2026#6",
+   "slug": "2927-qd-bct-2026",
+   "duong_dan": "wiki/sources/2927-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 2927/QĐ-BCT (2026) — Kết quả rà soát lần thứ nhất việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm cáp thép dự ứng lực từ Ma-lai-xi-a, Thái Lan và Trung Quốc (AR01.AD17)",
+   "muc": "Nguồn gốc & Kiểm chứng tệp gốc",
+   "noi_dung": "- **PDF gốc:** `raw/download/pvtm.gov.vn/2927-qd-bct.pdf` — **`992,615` bytes**, **`4` trang** (`2` trang Quyết định + `2` trang Thông báo), SHA-256: `50a7a57c4d9df72e7b57604498a061791e660bada62ac7379c992dbde20a975c` (bản scan ảnh không có lớp chữ).\n- **Văn bản OCR:** `raw/ocr/2927-qd-bct-2026.ocr.txt` — **`7,563` bytes**, SHA-256: `6db0800808df172f338b93ee3f694499e0d8ce55e7f92f463d7562640ac662d7`.\n- **Tệp điều khoản bóc tách:** `data/dieu-khoan-day-du/2927-qd-bct-2026.dieu.jsonl` — **`1,892` bytes**, **`5` mục** (`Điều 1`–`Điều 5`), SHA-256: `9afc1f9806bf4f2ab04eb01a0c8a5d5beb2caaef1ea5996b40bdf4e419ae9ca0`.\n- **Hiệu đính OCR đối chiếu hình ảnh 4 trang PDF gốc:** Tệp OCR đọc sai số hiệu & ngày viết tay thành `29 2 QĐ-BCT` / `ngày ÔÍ tháng Ad` (trang 1) và `? 9 24ĐĐ-BCT` / `ngày () 1 tháng {A` (trang 3), đọc nhầm `150-qd-bct-2026` thành `1500QĐ-BCT`, mã vụ việc `AR01.AD17` thành `ARO1.AD17`, và `STT 1` thành `SIT` / `2,` tại dòng `Shandong Shengyili Metal Material Co., Ltd.`. Hình ảnh PDF gốc xác nhận chính xác số hiệu `2927/QĐ-BCT`, ngày `04/11/2026`, `AR01.AD17` và mức thuế **`4,47%`**.",
+   "tags": [
+    "xnk",
+    "phong-ve-thuong-mai",
+    "chong-ban-pha-gia",
+    "thep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "2927/QĐ-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-11-19",
+     "het_hieu_luc_tu": "2030-01-29",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD2927%20ngay%204_11_26%20Ket%20qua%20ra%20soat%20AR01_AD17.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "2927-qd-bct-2026#7",
+   "slug": "2927-qd-bct-2026",
+   "duong_dan": "wiki/sources/2927-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 2927/QĐ-BCT (2026) — Kết quả rà soát lần thứ nhất việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm cáp thép dự ứng lực từ Ma-lai-xi-a, Thái Lan và Trung Quốc (AR01.AD17)",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/thue-chong-ban-pha-gia-thep]]\n- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[concepts/xuat-xu-fta]]\n- [[concepts/doc-tinh-trang-hieu-luc]]\n- [[sources/143-qd-bct-2025]]\n- [[sources/86-2025-nd-cp]]\n- [[sources/05-2017-qh14]]",
+   "tags": [
+    "xnk",
+    "phong-ve-thuong-mai",
+    "chong-ban-pha-gia",
+    "thep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "293-2026-nd-cp#1",
    "slug": "293-2026-nd-cp",
    "duong_dan": "wiki/sources/293-2026-nd-cp.md",
@@ -123730,6 +124812,238 @@
     "hop-phap-hoa-lanh-su",
     "thu-tuc-hai-quan",
     "giay-to-cong"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "2948-qd-bct-2026#1",
+   "slug": "2948-qd-bct-2026",
+   "duong_dan": "wiki/sources/2948-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 2948/QĐ-BCT (2026) — Điều tra áp dụng biện pháp chống bán phá giá đối với một số sản phẩm thép không gỉ cán nguội từ Trung Quốc, In-đô-nê-xi-a và Đài Loan (Trung Quốc) (AD25)",
+   "muc": "",
+   "noi_dung": "# Quyết định 2948/QĐ-BCT (2026) — Điều tra áp dụng biện pháp chống bán phá giá đối với một số sản phẩm thép không gỉ cán nguội từ Trung Quốc, In-đô-nê-xi-a và Đài Loan (Trung Quốc) (AD25)\n\n> **Quyết định 2948/QĐ-BCT** (mã vụ việc **`AD25`**) ban hành và **có hiệu lực thi hành kể từ ngày `06/11/2026`** (`Điều 3`, Thứ trưởng Lương Hoàng Thái ký thay Bộ trưởng Bộ Công Thương). Văn bản gồm **4 Điều và Thông báo kèm theo (`6` Mục, `7` trang thông báo trên tổng `9` trang PDF gốc)**, khởi xướng điều tra áp dụng biện pháp chống bán phá giá (`CBPG`) đối với một số sản phẩm **thép không gỉ cán nguội** thuộc **09 mã HS** có xuất xứ từ **Cộng hòa nhân dân Trung Hoa**, **Cộng hòa In-đô-nê-xi-a** và **Đài Loan (Trung Quốc)**. Hiện **đang còn hiệu lực (`CON_HIEU_LUC`)**. Lưu ý phân biệt giữa **mức biên độ phá giá cáo buộc của Bên yêu cầu** (`76,6%`, `75,5%`, `51%` — chưa phải kết luận điều tra) với việc áp thuế CBPG chính thức hay tạm thời trong quá trình tố tụng.",
+   "tags": [
+    "xnk",
+    "phong-ve-thuong-mai",
+    "chong-ban-pha-gia",
+    "thep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "2948/QĐ-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-11-06",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD%202948%20ngay%206_11_26%20QD%20dieu%20tra%20thep%20khong%20gi%20can%20nguoi.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "2948-qd-bct-2026#2",
+   "slug": "2948-qd-bct-2026",
+   "duong_dan": "wiki/sources/2948-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 2948/QĐ-BCT (2026) — Điều tra áp dụng biện pháp chống bán phá giá đối với một số sản phẩm thép không gỉ cán nguội từ Trung Quốc, In-đô-nê-xi-a và Đài Loan (Trung Quốc) (AD25)",
+   "muc": "Thông tin pháp lý & Tình trạng hiệu lực",
+   "noi_dung": "| Thuộc tính | Giá trị |\n| --- | --- |\n| **Số hiệu / Mã vụ việc** | `2948/QĐ-BCT` / **`AD25`** |\n| **Cơ quan ban hành** | Bộ Công Thương (Thứ trưởng Lương Hoàng Thái ký thay Bộ trưởng) |\n| **Ngày ban hành & Hiệu lực** | **`06/11/2026`** (`Điều 3` quy định có hiệu lực kể từ ngày ban hành) |\n| **Tình trạng hiện hành** | Còn hiệu lực (`CON_HIEU_LUC`) |\n| **Nước / Vùng lãnh thổ bị điều tra** | Cộng hòa nhân dân Trung Hoa, Cộng hòa In-đô-nê-xi-a, Đài Loan (Trung Quốc) |\n| **Phạm vi kết cấu** | **4 Điều + Thông báo kèm theo (`6` Mục, `7` trang)** *(tổng `9` trang PDF gốc; tệp `.dieu.jsonl` có `4` mục `Điều 1`–`Điều 4`)* |",
+   "tags": [
+    "xnk",
+    "phong-ve-thuong-mai",
+    "chong-ban-pha-gia",
+    "thep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "2948/QĐ-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-11-06",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD%202948%20ngay%206_11_26%20QD%20dieu%20tra%20thep%20khong%20gi%20can%20nguoi.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "2948-qd-bct-2026#3",
+   "slug": "2948-qd-bct-2026",
+   "duong_dan": "wiki/sources/2948-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 2948/QĐ-BCT (2026) — Điều tra áp dụng biện pháp chống bán phá giá đối với một số sản phẩm thép không gỉ cán nguội từ Trung Quốc, In-đô-nê-xi-a và Đài Loan (Trung Quốc) (AD25)",
+   "muc": "Điều khoản Quyết định (`Điều 1` – `Điều 4`)",
+   "noi_dung": "| Điều | Nội dung trọng yếu (đối chiếu PDF gốc trang 1–2) |\n| --- | --- |\n| **Điều 1** | Tiến hành điều tra áp dụng biện pháp CBPG đối với một số sản phẩm thép không gỉ cán nguội có xuất xứ từ Cộng hòa nhân dân Trung Hoa, Cộng hòa In-đô-nê-xi-a và Đài Loan (Trung Quốc) (mã vụ việc **`AD25`**) theo Thông báo kèm theo Quyết định. |\n| **Điều 2** | Trình tự, thủ tục điều tra thực hiện theo quy định của pháp luật về chống bán phá giá hàng hóa nhập khẩu vào Việt Nam. |\n| **Điều 3** | Quyết định có hiệu lực thi hành **kể từ ngày ban hành (`06/11/2026`)**. |\n| **Điều 4** | Trách nhiệm thi hành của các đơn vị thuộc Bộ Công Thương và các tổ chức, cá nhân có liên quan. |",
+   "tags": [
+    "xnk",
+    "phong-ve-thuong-mai",
+    "chong-ban-pha-gia",
+    "thep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "2948-qd-bct-2026#4",
+   "slug": "2948-qd-bct-2026",
+   "duong_dan": "wiki/sources/2948-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 2948/QĐ-BCT (2026) — Điều tra áp dụng biện pháp chống bán phá giá đối với một số sản phẩm thép không gỉ cán nguội từ Trung Quốc, In-đô-nê-xi-a và Đài Loan (Trung Quốc) (AD25)",
+   "muc": "Nội dung Thông báo điều tra vụ việc `AD25` (`Mục 1` – `Mục 6`, trang 3–9 PDF gốc) > 1. Thông tin cơ bản & Bên yêu cầu (`Mục 1`)",
+   "noi_dung": "- **Bên yêu cầu:** `Công ty TNHH Posco VST` và `Công ty TNHH Khoa Học Kỹ Thuật Kim Loại Tân Việt`.\n- **Thông báo hồ sơ đầy đủ, hợp lệ:** Thông báo số `145/TB-PVTM` ngày `29/09/2026`.\n- **Ghi nhận mốc ngày trong bản gốc:** Bản in PDF gốc (trang 3 / trang 1 Thông báo) ghi ngày nhận hồ sơ yêu cầu là `04 tháng 8 năm 2026` trước đoạn ghi nhận hồ sơ hoàn thiện ngày `21 tháng 5 năm 2026`; nội dung trang wiki giữ nguyên theo bản gốc mà không tự sửa đổi mốc ngày.",
+   "tags": [
+    "xnk",
+    "phong-ve-thuong-mai",
+    "chong-ban-pha-gia",
+    "thep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "2948-qd-bct-2026#5",
+   "slug": "2948-qd-bct-2026",
+   "duong_dan": "wiki/sources/2948-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 2948/QĐ-BCT (2026) — Điều tra áp dụng biện pháp chống bán phá giá đối với một số sản phẩm thép không gỉ cán nguội từ Trung Quốc, In-đô-nê-xi-a và Đài Loan (Trung Quốc) (AD25)",
+   "muc": "Nội dung Thông báo điều tra vụ việc `AD25` (`Mục 1` – `Mục 6`, trang 3–9 PDF gốc) > 2. Hàng hóa bị điều tra & Loại trừ (`Mục 2.1a`, trang 4–5 PDF gốc)",
+   "noi_dung": "- **09 mã HS thuộc phạm vi điều tra:** `7219.32.00`, `7219.33.00`, `7219.34.00`, `7219.35.00`, `7219.90.00`, `7220.20.10`, `7220.20.90`, `7220.90.10`, `7220.90.90`.\n- **Đặc tính kỹ thuật hàng hóa bị điều tra:**\n  - Thép không gỉ cán nguội dạng **cuộn, tấm hoặc dải**, độ dày **không quá `3,5 mm`**.\n  - Đã hoặc chưa ủ; đã hoặc chưa xử lý nhiệt; đã hoặc chưa ngâm hoặc tẩy gỉ.\n  - Hàm lượng **cacbon không quá `1,2%`** tính theo trọng lượng và **crom từ `10,5%` trở lên** tính theo trọng lượng.\n  - Bề mặt hoàn thiện như `No.2D`, `No.2B`, `No.3`, `No.4`, `HL`, `BA`, `DULL`, v.v.\n- **03 nhóm hàng hóa được loại trừ khỏi phạm vi điều tra:**\n  1. Sản phẩm thép không gỉ cán nguội có **độ dày trên `3,5 mm`**.\n  2. Sản phẩm dạng **nhiều lớp / ghép lớp** (`clad/laminated`) có lớp thép không gỉ và lớp kim loại hoặc vật liệu khác.\n  3. Sản phẩm **đã phủ, mạ hoặc tráng lớp kim loại khác** (kẽm, thiếc, nhôm, crôm, đồng, niken hoặc hợp kim của chúng).",
+   "tags": [
+    "xnk",
+    "phong-ve-thuong-mai",
+    "chong-ban-pha-gia",
+    "thep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "2948-qd-bct-2026#6",
+   "slug": "2948-qd-bct-2026",
+   "duong_dan": "wiki/sources/2948-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 2948/QĐ-BCT (2026) — Điều tra áp dụng biện pháp chống bán phá giá đối với một số sản phẩm thép không gỉ cán nguội từ Trung Quốc, In-đô-nê-xi-a và Đài Loan (Trung Quốc) (AD25)",
+   "muc": "Nội dung Thông báo điều tra vụ việc `AD25` (`Mục 1` – `Mục 6`, trang 3–9 PDF gốc) > 3. Thời kỳ điều tra & Biên độ phá giá cáo buộc (`Mục 2.2` & `Mục 2.3`)",
+   "noi_dung": "| Hạng mục | Chi tiết theo Thông báo gốc |\n| --- | --- |\n| **Thời kỳ điều tra hành vi bán phá giá (`POI`)** | Từ `01/10/2025` đến `30/09/2026` |\n| **Thời kỳ điều tra thiệt hại (`POI`)** | Từ `01/10/2022` đến `30/09/2026` |\n| **Biên độ cáo buộc — Trung Quốc** | **`76,6%`** *(theo cáo buộc của Bên yêu cầu — chú thích 2 nêu rõ đây không phải kết luận của Cơ quan điều tra)* |\n| **Biên độ cáo buộc — In-đô-nê-xi-a** | **`75,5%`** *(cáo buộc của Bên yêu cầu — không phải kết luận của Cơ quan điều tra)* |\n| **Biên độ cáo buộc — Đài Loan (Trung Quốc)** | **`51%`** *(cáo buộc của Bên yêu cầu — không phải kết luận của Cơ quan điều tra)* |",
+   "tags": [
+    "xnk",
+    "phong-ve-thuong-mai",
+    "chong-ban-pha-gia",
+    "thep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "2948-qd-bct-2026#7",
+   "slug": "2948-qd-bct-2026",
+   "duong_dan": "wiki/sources/2948-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 2948/QĐ-BCT (2026) — Điều tra áp dụng biện pháp chống bán phá giá đối với một số sản phẩm thép không gỉ cán nguội từ Trung Quốc, In-đô-nê-xi-a và Đài Loan (Trung Quốc) (AD25)",
+   "muc": "Nội dung Thông báo điều tra vụ việc `AD25` (`Mục 1` – `Mục 6`, trang 3–9 PDF gốc) > 4. Trình tự, thủ tục tham gia & Khả năng áp thuế tạm thời / hồi tố (`Mục 3` – `Mục 6`)",
+   "noi_dung": "- **Đăng ký bên liên quan (`Mục 3`):** Trong thời hạn **`60` ngày làm việc** kể từ ngày Quyết định điều tra có hiệu lực (`06/11/2026`), tổ chức, cá nhân có liên quan đăng ký qua hệ thống **`TRAV ONLINE`** (`http://online.trav.gov.vn`), bưu điện hoặc thư điện tử theo mẫu tại `Phụ lục I` ban hành kèm theo Thông tư `26-2025-tt-bct`.\n- **Chọn mẫu & Bản câu hỏi:** Trong thời hạn **`07` ngày** kể từ ngày có quyết định điều tra, **Cơ quan điều tra gửi bản câu hỏi chọn mẫu** cho các bên liên quan (`Mục 3.2`, `khoản 1 Điều 39` `[[sources/86-2025-nd-cp]]`); thời hạn để các bên liên quan **nộp bản trả lời** bản câu hỏi chọn mẫu là **`10` ngày** kể từ ngày nhận được (được coi là nhận được sau `07` ngày kể từ ngày Cơ quan điều tra gửi đi theo `khoản 2 Điều 39` `[[sources/86-2025-nd-cp]]`).\n- **Tham vấn công khai:** Cơ quan điều tra thông báo thời gian, địa điểm tổ chức phiên tham vấn công khai chậm nhất **`30` ngày** trước ngày tổ chức.\n- **Biện pháp tạm thời & Thuế hồi tố:** Bộ Công Thương có thể áp dụng thuế CBPG tạm thời theo `khoản 1 Điều 81` `[[sources/05-2017-qh14]]`; có thể áp dụng thuế CBPG có hiệu lực trở về trước (**hồi tố**) tối đa **`90` ngày** trước ngày áp dụng thuế tạm thời nếu đáp ứng đầy đủ điều kiện theo quy định pháp luật.",
+   "tags": [
+    "xnk",
+    "phong-ve-thuong-mai",
+    "chong-ban-pha-gia",
+    "thep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "2948-qd-bct-2026#8",
+   "slug": "2948-qd-bct-2026",
+   "duong_dan": "wiki/sources/2948-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 2948/QĐ-BCT (2026) — Điều tra áp dụng biện pháp chống bán phá giá đối với một số sản phẩm thép không gỉ cán nguội từ Trung Quốc, In-đô-nê-xi-a và Đài Loan (Trung Quốc) (AD25)",
+   "muc": "Căn cứ ban hành & Liên kết văn bản",
+   "noi_dung": "- **Căn cứ luật & nghị định đã có wiki:** Luật Quản lý ngoại thương `[[sources/05-2017-qh14]]`, Nghị định `[[sources/86-2025-nd-cp]]` (quy định chi tiết một số điều của Luật Quản lý ngoại thương về các biện pháp phòng vệ thương mại), Nghị định `[[sources/351-2026-nd-cp]]` (chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương).\n- **Văn bản & thông báo liên quan chưa lập trang wiki riêng:** Thông tư `26-2025-tt-bct`, Quyết định `2230-qd-bct-2026`, Thông báo `145/TB-PVTM` ngày `29/09/2026`.",
+   "tags": [
+    "xnk",
+    "phong-ve-thuong-mai",
+    "chong-ban-pha-gia",
+    "thep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "2948-qd-bct-2026#9",
+   "slug": "2948-qd-bct-2026",
+   "duong_dan": "wiki/sources/2948-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 2948/QĐ-BCT (2026) — Điều tra áp dụng biện pháp chống bán phá giá đối với một số sản phẩm thép không gỉ cán nguội từ Trung Quốc, In-đô-nê-xi-a và Đài Loan (Trung Quốc) (AD25)",
+   "muc": "Nguồn gốc & Kiểm chứng tệp gốc",
+   "noi_dung": "- **PDF gốc:** `raw/download/pvtm.gov.vn/2948-qd-bct.pdf` — **`2,138,652` bytes**, **`9` trang** (`2` trang Quyết định + `7` trang Thông báo), SHA-256: `44de08ca33a6d15e50b0a6867e5b5eebad11edc56294d96e5561262883347d2e`.\n- **Văn bản OCR:** `raw/ocr/2948-qd-bct-2026.ocr.txt` — **`17,830` bytes**, SHA-256: `3c1b3ee2da7a185868fe38e76b8d35841ddfaee036c39874bf61751d24e0d96b`.\n- **Tệp điều khoản bóc tách:** `data/dieu-khoan-day-du/2948-qd-bct-2026.dieu.jsonl` — **`1,373` bytes**, **`4` mục** (`Điều 1`–`Điều 4`), SHA-256: `e438ed945d70ee4b3f8a62c38d3253e336ea3fb75a138822c90d13f3a7b2b808`.\n- **Hiệu đính OCR đối chiếu hình ảnh 9 trang PDF gốc:** Tại `Mục 2.1a` (trang 4 PDF gốc), bản OCR đọc lỗi ngưỡng hàm lượng cacbon thành `| ,2%`; đối chiếu trực tiếp ảnh PDF xác nhận đúng là **`1,2%`** (`không quá 1,2% tính theo trọng lượng`). Ngoài ra ghi nhận bản in PDF gốc trang 3 viết `04 tháng 8 năm 2026` trước đoạn `21 tháng 5 năm 2026`.",
+   "tags": [
+    "xnk",
+    "phong-ve-thuong-mai",
+    "chong-ban-pha-gia",
+    "thep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "2948-qd-bct-2026#10",
+   "slug": "2948-qd-bct-2026",
+   "duong_dan": "wiki/sources/2948-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 2948/QĐ-BCT (2026) — Điều tra áp dụng biện pháp chống bán phá giá đối với một số sản phẩm thép không gỉ cán nguội từ Trung Quốc, In-đô-nê-xi-a và Đài Loan (Trung Quốc) (AD25)",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/thue-chong-ban-pha-gia-thep]]\n- [[concepts/phan-loai-ma-hs]]\n- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[concepts/xuat-xu-fta]]\n- [[concepts/doc-tinh-trang-hieu-luc]]\n- [[sources/05-2017-qh14]]\n- [[sources/86-2025-nd-cp]]\n- [[sources/351-2026-nd-cp]]",
+   "tags": [
+    "xnk",
+    "phong-ve-thuong-mai",
+    "chong-ban-pha-gia",
+    "thep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "quyet-dinh"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
@@ -129924,6 +131238,232 @@
     "khai-bao-hai-quan"
    ],
    "confidence": "medium",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "33-2023-tt-bct#1",
+   "slug": "33-2023-tt-bct",
+   "duong_dan": "wiki/sources/33-2023-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 33/2023/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - kíp nổ vi sai phi điện trên mặt (QCVN 12-21:2023/BCT)",
+   "muc": "",
+   "noi_dung": "# Thông tư 33/2023/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - kíp nổ vi sai phi điện trên mặt (QCVN 12-21:2023/BCT)\n\n> **Thông tư 33/2023/TT-BCT** ban hành ngày `21/12/2023` (Thứ trưởng Nguyễn Sinh Nhật Tân ký thay Bộ trưởng Bộ Công Thương), **có hiệu lực thi hành từ ngày `01/07/2024`** (`khoản 1, 2 Điều 2`). Văn bản gồm **3 Điều** và ban hành kèm theo **`QCVN 12-21:2023/BCT`** (`24` trang PDF gốc) quy định chỉ tiêu kỹ thuật, phương pháp thử và quản lý hợp quy đối với **kíp nổ vi sai phi điện trên mặt** dùng cho lộ thiên, mỏ hầm lò, công trình ngầm không có khí bụi nổ (**mã HS `3603.40.00`** tại `Mục I.1` QCVN trang 8 PDF). Văn bản **không có điều khoản bãi bỏ** văn bản cũ và quy định điều khoản chuyển tiếp (`khoản 3 Điều 2` & `Mục 12` QCVN) cho sản phẩm đã công bố hợp quy theo `QCVN 07:2012/BCT` trước `01/07/2024`. Hiện **đang còn hiệu lực (`CON_HIEU_LUC`)**. *(Lưu ý không nhầm với `[[sources/33-2023-tt-btc]]` của Bộ Tài chính về xác định xuất xứ hàng hóa XNK).*",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "33/2023/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=209384"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "33-2023-tt-bct#2",
+   "slug": "33-2023-tt-bct",
+   "duong_dan": "wiki/sources/33-2023-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 33/2023/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - kíp nổ vi sai phi điện trên mặt (QCVN 12-21:2023/BCT)",
+   "muc": "Thông tin pháp lý & Tình trạng hiệu lực",
+   "noi_dung": "| Thuộc tính | Giá trị |\n| --- | --- |\n| **Số hiệu / Ký hiệu QCVN** | `33/2023/TT-BCT` / **`QCVN 12-21:2023/BCT`** |\n| **Cơ quan ban hành** | Bộ Công Thương (Thứ trưởng Nguyễn Sinh Nhật Tân ký thay Bộ trưởng) |\n| **Ngày ban hành** | `21/12/2023` |\n| **Ngày có hiệu lực** | **`01/07/2024`** (`khoản 1, 2 Điều 2`) |\n| **Tình trạng hiện hành** | Còn hiệu lực (`CON_HIEU_LUC`) |\n| **Bãi bỏ / Chuyển tiếp** | **Không có điều khoản bãi bỏ** văn bản cũ; sản phẩm đã công bố hợp quy theo `QCVN 07:2012/BCT` trước `01/07/2024` được tiếp tục sử dụng theo thời hạn sử dụng được công bố (`khoản 3 Điều 2` Thông tư & `Mục 12` QCVN) |\n| **Phạm vi kết cấu** | **3 Điều Thông tư + `QCVN 12-21:2023/BCT`** *(`24` trang PDF gốc; tệp `.dieu.jsonl` có `3` mục `Điều 1`–`Điều 3`)* |",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "33/2023/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=209384"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "33-2023-tt-bct#3",
+   "slug": "33-2023-tt-bct",
+   "duong_dan": "wiki/sources/33-2023-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 33/2023/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - kíp nổ vi sai phi điện trên mặt (QCVN 12-21:2023/BCT)",
+   "muc": "Phạm vi điều chỉnh, Mã HS & Chỉ tiêu kỹ thuật (`QCVN 12-21:2023/BCT`)",
+   "noi_dung": "- **Phạm vi & Mã HS (`Mục I.1`, trang 8 PDF gốc):** Áp dụng đối với kíp nổ vi sai phi điện trên mặt dùng cho lộ thiên, mỏ hầm lò, công trình ngầm không có khí bụi nổ (trừ mục đích quốc phòng, an ninh). Mã HS nêu trực tiếp trong Quy chuẩn: **`3603.40.00`**.\n\n### 1. Chỉ tiêu kỹ thuật bắt buộc (`Bảng 1`, `Mục 5`, trang 9 PDF gốc)\n\n| STT | Tên chỉ tiêu | Mức quy định theo `Bảng 1` (`QCVN 12-21:2023/BCT`) |\n| --- | --- | --- |\n| `1` | Cường độ nổ | Xuyên thủng tấm chì dày **`2 mm`**, đường kính lỗ xuyên chì **`≥`** đường kính ngoài của kíp; trường hợp đặc biệt theo đặt hàng: xuyên thủng tấm chì dày **`4 mm`**, đường kính lỗ xuyên chì **`≥`** đường kính ngoài của kíp |\n| `2` | Đường kính ngoài của kíp | **Từ `7,0` đến `7,5 mm`** |\n| `3` | Đường kính dây dẫn tín hiệu nổ | **`3,0 ± 0,2 mm`** |\n| `4` | Tốc độ dẫn nổ | **Không nhỏ hơn `1 600 m/s`** |\n| `5` | Độ bền mối ghép miệng | **`2,0 kg`** (kéo tĩnh `01 min`, không xê dịch bằng mắt thường hoặc tụt khỏi nút cao su) |\n| `6` | Khả năng chịu nước (ở độ sâu `20,0 m`, áp suất `2,0 atm`) | **`8 h`** |\n| `7` | Thời gian giữ chậm | **`17`, `25`, `42`, `100 ms`** hoặc theo đặt hàng |\n| `8` | Khả năng chịu chấn động | Không phát nổ, không hư hỏng kết cấu (`150 ± 2 mm`, `60 ± 1 lần/min`, `05 min`) |\n\n### 2. Dung sai thời gian giữ chậm (`Bảng 2`, `Mục 7.6.5`, trang 17 PDF gốc)\n\n| Thời gian giữ chậm danh nghĩa (`ms`) | Dải thời gian giữ chậm cho phép (`ms`) |\n| --- | --- |\n| **`17`** | Từ `13` đến `20` |\n| **`25`** | Từ `20` đến `30` |\n| **`42`** | Từ `32` đến `52` |\n| **`100`** | Từ `85` đến `115` |",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "33-2023-tt-bct#4",
+   "slug": "33-2023-tt-bct",
+   "duong_dan": "wiki/sources/33-2023-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 33/2023/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - kíp nổ vi sai phi điện trên mặt (QCVN 12-21:2023/BCT)",
+   "muc": "Quy định quản lý & Lưu ý văn bản cũ đã hết hiệu lực được viện dẫn",
+   "noi_dung": "- Sản phẩm phải được chứng nhận hợp quy, công bố hợp quy, gắn dấu hợp quy (`CR`) và chịu kiểm tra nhà nước về chất lượng theo pháp luật chuyên ngành vật liệu nổ công nghiệp và tiêu chuẩn, quy chuẩn kỹ thuật.\n- Tương tự `[[sources/27-2023-tt-bct]]`, các nghị định trước đây được viện dẫn trong văn bản gốc gồm `96/2022/NĐ-CP`, `127/2007/NĐ-CP`, `78-2018-nd-cp`, `[[sources/132-2008-nd-cp]]`, `[[sources/74-2018-nd-cp]]`, `[[sources/43-2017-nd-cp]]` và `[[sources/111-2021-nd-cp]]` **đều đã hết hiệu lực**, được thay thế tương ứng bởi `[[sources/351-2026-nd-cp]]`, `[[sources/22-2026-nd-cp]]` và `[[sources/37-2026-nd-cp]]`; riêng `[[sources/154-2018-nd-cp]]` hiện **hết hiệu lực một phần**.",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "96/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2022-12-01",
+     "het_hieu_luc_tu": "2025-03-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206919"
+    },
+    {
+     "so_hieu": "127/2007/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2026-01-16",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "22/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=34842"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "33-2023-tt-bct#5",
+   "slug": "33-2023-tt-bct",
+   "duong_dan": "wiki/sources/33-2023-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 33/2023/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - kíp nổ vi sai phi điện trên mặt (QCVN 12-21:2023/BCT)",
+   "muc": "Căn cứ ban hành & Liên kết văn bản",
+   "noi_dung": "- **Căn cứ luật còn hiệu lực đã có wiki:** `[[sources/68-2006-qh11]]`, `[[sources/05-2007-qh12]]`, `[[sources/42-2024-qh15]]`, cùng các nghị định hiện hành thay thế nghị định đã hết hiệu lực trước đây (`[[sources/351-2026-nd-cp]]`, `[[sources/22-2026-nd-cp]]`, `[[sources/37-2026-nd-cp]]`).\n- **Thông tư cùng nhóm vật liệu nổ công nghiệp & phân biệt số hiệu đã có wiki:**\n  - `[[sources/27-2023-tt-bct]]` (`QCVN 12-15:2023/BCT` — dây dẫn tín hiệu nổ, HS `3603.50.00`).\n  - `[[sources/78-2026-tt-bct]]` (`QCVN 12-32:2026/BCT` — thuốc nổ hỗn hợp của các loại thuốc nổ mạnh đơn chất, hiệu lực từ `01/07/2027`).\n  - `[[sources/33-2023-tt-btc]]` — Thông tư của Bộ Tài chính quy định về xác định xuất xứ hàng hóa xuất khẩu, nhập khẩu *(tránh nhầm lẫn khi tra cứu số hiệu `33/2023`)*.\n- **Văn bản liên quan chưa lập trang wiki riêng:** `QCVN 07:2012/BCT`, cùng các nghị định đã hết hiệu lực `96/2022/NĐ-CP`, `127/2007/NĐ-CP`, `78-2018-nd-cp`.",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "96/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2022-12-01",
+     "het_hieu_luc_tu": "2025-03-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206919"
+    },
+    {
+     "so_hieu": "127/2007/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2026-01-16",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "22/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=34842"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "33-2023-tt-bct#6",
+   "slug": "33-2023-tt-bct",
+   "duong_dan": "wiki/sources/33-2023-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 33/2023/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - kíp nổ vi sai phi điện trên mặt (QCVN 12-21:2023/BCT)",
+   "muc": "Nguồn gốc & Kiểm chứng tệp gốc",
+   "noi_dung": "- **PDF gốc:** `raw/download/datafiles.chinhphu.vn/33-2023-tt-bct.pdf` — **`6,527,581` bytes**, **`24` trang**, SHA-256: `9bd0ed8f464b46dfc35783659d966c51b7a4a7d39e1feaa4e42d5a46015b247d`.\n- **Văn bản OCR:** `raw/ocr/33-2023-tt-bct.ocr.txt` — **`33,660` bytes**, SHA-256: `fbfe6ab1911ce92d0149163c492a4f68b0dc033ce7d343786bf494457eb5ec34`.\n- **Tệp điều khoản bóc tách:** `data/dieu-khoan-day-du/33-2023-tt-bct.dieu.jsonl` — **`1,882` bytes**, **`3` mục** (`Điều 1`–`Điều 3`), SHA-256: `8b41a726bd465bbf7099904c50639710831b449502ec048bfc6ebcdab043fd49`.\n- **Hiệu đính OCR đối chiếu hình ảnh PDF gốc:**\n  1. Trang 1: OCR đọc nhầm số hiệu & ngày thành `3:2 (năm 2023 TT-BCT) ngày 24`; ảnh PDF gốc xác nhận đúng là `33/2023/TT-BCT` ngày `21/12/2023`.\n  2. `Bảng 1` (trang 9 PDF gốc): OCR đọc nhầm dấu `≥` thành `>`.\n  3. `Bảng 2` (trang 17 PDF gốc): OCR đọc nhầm mốc thời gian giữ chậm danh nghĩa `17` ms thành `Tý` và `25` ms thành `26`.\n  4. Độ phân giải đo `10⁻⁶ s` bị OCR đọc nhầm thành `10° s` / `10Ê s`; `Mục 12` bị OCR đọc thành `42.`.",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "33/2023/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=209384"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "33-2023-tt-bct#7",
+   "slug": "33-2023-tt-bct",
+   "duong_dan": "wiki/sources/33-2023-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 33/2023/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - kíp nổ vi sai phi điện trên mặt (QCVN 12-21:2023/BCT)",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/kiem-tra-chuyen-nganh]]\n- [[concepts/ktcl-bct-2026]]\n- [[concepts/phan-loai-ma-hs]]\n- [[concepts/hoa-chat-nguy-hiem-trong-hang-hoa]]\n- [[concepts/doc-tinh-trang-hieu-luc]]\n- [[sources/27-2023-tt-bct]]\n- [[sources/78-2026-tt-bct]]\n- [[sources/33-2023-tt-btc]]\n- [[sources/68-2006-qh11]]\n- [[sources/05-2007-qh12]]\n- [[sources/42-2024-qh15]]\n- [[sources/351-2026-nd-cp]]\n- [[sources/22-2026-nd-cp]]\n- [[sources/37-2026-nd-cp]]",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
    "van_ban_lien_quan": [],
    "canh_bao_hieu_luc": false
   },
@@ -172365,6 +173905,188 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "72-2026-tt-bct#1",
+   "slug": "72-2026-tt-bct",
+   "duong_dan": "wiki/sources/72-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 72/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bún, phở tươi (QCVN 33:2026/BCT)",
+   "muc": "",
+   "noi_dung": "# Thông tư 72/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bún, phở tươi (QCVN 33:2026/BCT)\n\n> **Thông tư 72/2026/TT-BCT** ban hành ngày `19/11/2026` (Thứ trưởng Trương Thanh Hoài ký thay Bộ trưởng Bộ Công Thương), **có hiệu lực thi hành kể từ ngày `15/05/2027`** (`Điều 2`). Văn bản gồm **5 Điều** và ban hành kèm theo **`QCVN 33:2026/BCT`** (`6` Phần: `I` – `VI`) quy định mức giới hạn an toàn thực phẩm và yêu cầu quản lý đối với bún tươi, phở tươi và các sản phẩm tương tự từ gạo hoặc bột gạo có độ ẩm cao (nhập khẩu, sản xuất, gia công, xuất khẩu, phân phối, kinh doanh tại Việt Nam). Hiện **chưa có hiệu lực (`CHUA_CO_HIEU_LUC`)** tại thời điểm `03/12/2026` và qua các mốc `01/01/2027`, `05/01/2027`, `15/01/2027`; văn bản gốc **không ghi mã HS**.",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "an-toan-thuc-pham",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "72/2026/TT-BCT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-05-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/72-bct.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2026-tt-bct#2",
+   "slug": "72-2026-tt-bct",
+   "duong_dan": "wiki/sources/72-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 72/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bún, phở tươi (QCVN 33:2026/BCT)",
+   "muc": "Thông tin pháp lý & Tình trạng hiệu lực",
+   "noi_dung": "| Thuộc tính | Giá trị |\n| --- | --- |\n| **Số hiệu / Ký hiệu QCVN** | `72/2026/TT-BCT` / **`QCVN 33:2026/BCT`** |\n| **Cơ quan ban hành** | Bộ Công Thương (Thứ trưởng Trương Thanh Hoài ký thay Bộ trưởng) |\n| **Ngày ban hành** | `19/11/2026` |\n| **Ngày có hiệu lực** | **`15/05/2027`** (`Điều 2`) |\n| **Điều khoản chuyển tiếp (`Điều 3`)** | Sản phẩm đã tự công bố sản phẩm trước thời điểm Thông tư này ban hành được tiếp tục sử dụng bản tự công bố sản phẩm **trong thời hạn `12` tháng kể từ ngày Thông tư này có hiệu lực thi hành** (`15/05/2027`), trừ trường hợp có cảnh báo về an toàn thực phẩm |\n| **Tình trạng hiện hành** | Chưa có hiệu lực (`CHUA_CO_HIEU_LUC`) — có hiệu lực từ `15/05/2027` |\n| **Phạm vi kết cấu** | **5 Điều Thông tư + `QCVN 33:2026/BCT` (`6` Phần: `I` – `VI`)** *(tệp `.dieu.jsonl` có `5` mục `Điều 1`–`Điều 5`)* |",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "an-toan-thuc-pham",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "72/2026/TT-BCT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-05-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/72-bct.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2026-tt-bct#3",
+   "slug": "72-2026-tt-bct",
+   "duong_dan": "wiki/sources/72-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 72/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bún, phở tươi (QCVN 33:2026/BCT)",
+   "muc": "Điều khoản Thông tư (`Điều 1` – `Điều 5`) & Phạm vi `QCVN 33:2026/BCT`",
+   "noi_dung": "- **Nội dung `5` Điều Thông tư:**\n  - `Điều 1`: Ban hành kèm theo Thông tư `QCVN 33:2026/BCT` — *Quy chuẩn kỹ thuật quốc gia đối với bún, phở tươi*.\n  - `Điều 2`: Hiệu lực thi hành kể từ ngày **`15/05/2027`**.\n  - `Điều 3`: Quy định chuyển tiếp đối với bản tự công bố sản phẩm đã thực hiện trước ngày ban hành (`19/11/2026`).\n    > *\"Đối với sản phẩm đã tự công bố sản phẩm trước thời điểm Thông tư này ban hành, tổ chức, cá nhân được tiếp tục sử dụng bản tự công bố sản phẩm trong thời hạn 12 tháng kể từ ngày Thông tư này có hiệu lực thi hành, trừ trường hợp có cảnh báo về an toàn thực phẩm.\"* (`Điều 3`, trang 1 PDF)\n  - `Điều 4`: Điều khoản tham chiếu (văn bản viện dẫn sửa đổi hoặc thay thế thì áp dụng theo văn bản mới).\n  - `Điều 5`: Cục trưởng Cục Công nghiệp chủ trì tổ chức, hướng dẫn triển khai; trách nhiệm thi hành của các cơ quan, tổ chức, cá nhân.\n- **Phạm vi sản phẩm (`Phần I`, trang 9 PDF):** Quy định mức giới hạn an toàn thực phẩm và yêu cầu quản lý đối với **bún tươi**, **phở tươi** và **các sản phẩm tương tự** được sản xuất từ gạo hoặc bột gạo, có hoặc không qua quá trình lên men, đã hồ hóa tinh bột hoặc làm chín trong quá trình sản xuất, và **không qua công đoạn làm khô (sản phẩm có độ ẩm cao)** — bao gồm sợi bánh canh, bánh cuốn không nhân (bánh ướt), sợi hủ tiếu tươi, sợi mì Quảng, vắt sợi bánh hỏi và các sản phẩm tương tự khác (`Mục I.3.3`).",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "an-toan-thuc-pham",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2026-tt-bct#4",
+   "slug": "72-2026-tt-bct",
+   "duong_dan": "wiki/sources/72-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 72/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bún, phở tươi (QCVN 33:2026/BCT)",
+   "muc": "Giới hạn an toàn thực phẩm (`Phần II`, `Bảng 1–3` — đối chiếu trang 11 PDF)",
+   "noi_dung": "### 1. Giới hạn ô nhiễm độc tố vi nấm (`Bảng 1`) & Kim loại nặng (`Bảng 2`)\n\n| Nhóm chỉ tiêu | TT | Chỉ tiêu | Đơn vị | Giới hạn tối đa |\n| --- | --- | --- | --- | --- |\n| **Độc tố vi nấm (`Bảng 1`)** | `1` | Aflatoxin B1 | `μg/kg` | **`2,0`** |\n| **Độc tố vi nấm (`Bảng 1`)** | `2` | Aflatoxin tổng số (`B1+B2+G1+G2`) | `μg/kg` | **`4,0`** |\n| **Độc tố vi nấm (`Bảng 1`)** | `3` | Ochratoxin A | `μg/kg` | **`3,0`** |\n| **Kim loại nặng (`Bảng 2`)** | `1` | Chì (`Pb`) | `mg/kg` | **`0,2`** |\n| **Kim loại nặng (`Bảng 2`)** | `2` | Cadmi (`Cd`) | `mg/kg` | **`0,2`** |\n\n### 2. Giới hạn ô nhiễm vi sinh vật (`Bảng 3`)\n\n| TT | Chỉ tiêu | Đơn vị | Giới hạn tối đa | Ghi chú đối chiếu PDF gốc (trang 11) |\n| --- | --- | --- | --- | --- |\n| `1` | *Salmonella* spp. | `/25 g` | **`KPH`** (Không phát hiện) | OCR đọc nhầm đơn vị thành `/259g` |\n| `2` | *Staphylococcus aureus* | `CFU/g` | **`10²`** | OCR đọc sai số mũ thành `10?` |\n| `3` | *Bacillus cereus* giả định | `CFU/g` | **`10²`** | OCR đọc mất dấu mũ thành `102` |\n| `4` | *Clostridium perfringens* | `CFU/g` | **`10²`** | OCR đọc thiếu số mũ thành `10` (ảnh PNG trang 11 xác nhận đúng là `10²`) |\n| `5` | *Escherichia coli* | `/g` | **`KPH`** (Không phát hiện) | OCR đọc nhầm `/g` thành `Ig` |",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "an-toan-thuc-pham",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2026-tt-bct#5",
+   "slug": "72-2026-tt-bct",
+   "duong_dan": "wiki/sources/72-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 72/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bún, phở tươi (QCVN 33:2026/BCT)",
+   "muc": "Phụ gia thực phẩm, Lấy mẫu & Yêu cầu quản lý XNK (`Phần II.5`, `III`, `IV`)",
+   "noi_dung": "- **Phụ gia thực phẩm (`Mục II.5`):** Tuân thủ các quy định của Bộ Y tế tại Thông tư `24-2019-tt-byt` (`30/08/2019`), Thông tư `17-2023-tt-byt` (`25/09/2023`) và Thông tư `08-2024-tt-byt` (`24/05/2024`) *(các thông tư này chưa lập trang nguồn wiki riêng)*.\n- **Lấy mẫu (`Mục III.1`):** Theo hướng dẫn tại Thông tư `14-2026-tt-bkhcn` ngày `09/04/2026` *(chưa lập trang nguồn wiki riêng)* hoặc quy định kiểm tra Nhà nước hiện hành.\n- **Yêu cầu quản lý (`Phần IV`, trang 16–18 PDF):**\n  - **Bao gói (`Mục IV.1`):** Bao bì, dụng cụ tiếp xúc trực tiếp với sản phẩm phải bảo đảm an toàn thực phẩm và tuân thủ quy định kỹ thuật hiện hành của Bộ Y tế.\n  - **Ghi nhãn (`Mục IV.2`):** Theo quy định tại Nghị định `[[sources/37-2026-nd-cp]]` ngày `23/01/2026` và pháp luật liên quan.\n  - **Công bố sản phẩm (`Mục IV.3`):** Trước khi lưu thông trên thị trường, bún, phở tươi **nhập khẩu**, sản xuất, kinh doanh trong nước phải thực hiện **công bố sản phẩm phù hợp với quy định của `QCVN 33:2026/BCT`** theo hồ sơ, trình tự hiện hành.\n  - **Truy xuất nguồn gốc (`Mục IV.4`):** Thực hiện theo quy định hiện hành (xem thêm `[[sources/31-2026-tt-bct]]`).",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "an-toan-thuc-pham",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2026-tt-bct#6",
+   "slug": "72-2026-tt-bct",
+   "duong_dan": "wiki/sources/72-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 72/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bún, phở tươi (QCVN 33:2026/BCT)",
+   "muc": "Căn cứ ban hành & Liên kết văn bản",
+   "noi_dung": "- **Căn cứ ban hành đã có wiki:** Luật An toàn thực phẩm `[[sources/55-2010-qh12]]`, Luật Tiêu chuẩn và Quy chuẩn kỹ thuật `[[sources/68-2006-qh11]]` (sửa bởi `[[sources/35-2018-qh14]]`, `[[sources/70-2025-qh15]]`), Luật Chất lượng sản phẩm, hàng hóa `[[sources/05-2007-qh12]]` (sửa bởi `[[sources/35-2018-qh14]]`, `[[sources/78-2025-qh15]]`), Nghị định `[[sources/22-2026-nd-cp]]`, Nghị định `[[sources/37-2026-nd-cp]]`, Nghị định `[[sources/351-2026-nd-cp]]`.\n- **Căn cứ ban hành chưa lập trang wiki riêng:** Luật Ban hành VBQPPL `64-2025-qh15` (sửa bởi `87-2025-qh15`).\n- **Thông tư ban hành cùng ngày (`19/11/2026`, cùng hiệu lực `15/05/2027`):** `[[sources/73-2026-tt-bct]]` (`QCVN 34:2026/BCT` đối với bánh snack).",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "an-toan-thuc-pham",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2026-tt-bct#7",
+   "slug": "72-2026-tt-bct",
+   "duong_dan": "wiki/sources/72-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 72/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bún, phở tươi (QCVN 33:2026/BCT)",
+   "muc": "Nguồn gốc & Kiểm chứng tệp gốc",
+   "noi_dung": "- **PDF gốc:** `raw/download/datafiles.chinhphu.vn/72-2026-tt-bct.pdf` — **`3,059,488` bytes**, **`19` trang**, SHA-256: `4e79a77a72a205e7b21aaeaee19ee82ba14e0a6790b0d40e3136558dcfb955f3` (bản scan không có lớp chữ hoàn chỉnh).\n- **Văn bản OCR:** `raw/ocr/72-2026-tt-bct.ocr.txt` — **`20,848` bytes**, SHA-256: `20c7019caf3f5168dd7f6c9d712cabb1fb6a830faea56ecb5447406d51522921`.\n- **Tệp điều khoản bóc tách:** `data/dieu-khoan-day-du/72-2026-tt-bct.dieu.jsonl` — **`2,147` bytes**, **`5` mục** (`Điều 1`–`Điều 5`), SHA-256: `11b58eccf24981cce44c9e98ddd704cf78929e3f5ccdbf106e9cafd05cd589b5`.\n- **Hiệu đính OCR đối chiếu hình ảnh PDF gốc:** Tệp OCR nhận sai tiêu đề `QCVN 33:2026/BCT` ở bìa & trang 7/8 thành `QCVN 22:2026/BCT` hoặc `QCVN 39:2026/BCT`, nhận sai số hiệu ở Lời nói đầu thành `4.2.. (năm 2026 TT-BCT)`, mất ký hiệu `μg/kg` ở `Bảng 1` thành `g/kg`/`ug/kg`, và sai số liệu vi sinh vật tại `Bảng 3` (đặc biệt `Clostridium perfringens` thành `10` thay vì **`10²`**). Toàn bộ bảng số liệu đã đối chiếu trực quan qua ảnh trang `1, 3, 9, 11, 12, 16, 18` của PDF gốc.",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "an-toan-thuc-pham",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2026-tt-bct#8",
+   "slug": "72-2026-tt-bct",
+   "duong_dan": "wiki/sources/72-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 72/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bún, phở tươi (QCVN 33:2026/BCT)",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/kiem-tra-nha-nuoc-an-toan-thuc-pham]]\n- [[concepts/ktcl-bct-2026]]\n- [[concepts/nhan-hang-hoa-nhap-khau]]\n- [[concepts/vat-lieu-bao-bi-tiep-xuc-thuc-pham]]\n- [[concepts/phu-gia-thuc-pham-ins]]\n- [[sources/73-2026-tt-bct]]\n- [[sources/28-2026-tt-bct]]\n- [[sources/31-2026-tt-bct]]\n- [[sources/37-2026-nd-cp]]\n- [[sources/55-2010-qh12]]",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "an-toan-thuc-pham",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "73-2018-nd-cp#1",
    "slug": "73-2018-nd-cp",
    "duong_dan": "wiki/sources/73-2018-nd-cp.md",
@@ -173482,6 +175204,228 @@
      "nguon_a": "https://vanban.chinhphu.vn/default.aspx?docid=208020&pageid=27160"
     }
    ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "73-2026-tt-bct#1",
+   "slug": "73-2026-tt-bct",
+   "duong_dan": "wiki/sources/73-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 73/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bánh snack (QCVN 34:2026/BCT)",
+   "muc": "",
+   "noi_dung": "# Thông tư 73/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bánh snack (QCVN 34:2026/BCT)\n\n> **Thông tư 73/2026/TT-BCT** ban hành ngày `19/11/2026` (Thứ trưởng Trương Thanh Hoài ký thay Bộ trưởng Bộ Công Thương), **có hiệu lực thi hành kể từ ngày `15/05/2027`** (`Điều 2`). Văn bản gồm **5 Điều** và ban hành kèm theo **`QCVN 34:2026/BCT`** (`6` Phần: `I` – `VI`) quy định chỉ tiêu chất lượng lý-hóa, giới hạn an toàn thực phẩm và yêu cầu quản lý đối với bánh snack được sản xuất từ bột và tinh bột thực phẩm (không áp dụng cho bánh quy `biscuit`/`cookies`, bánh `cracker`, bánh xốp `wafer`). Hiện **chưa có hiệu lực (`CHUA_CO_HIEU_LUC`)** tại `03/12/2026` và qua các mốc `01/01/2027`, `05/01/2027`, `15/01/2027`; văn bản gốc **không ghi mã HS**.",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "an-toan-thuc-pham",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "73/2026/TT-BCT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-05-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/73-bct.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "73-2026-tt-bct#2",
+   "slug": "73-2026-tt-bct",
+   "duong_dan": "wiki/sources/73-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 73/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bánh snack (QCVN 34:2026/BCT)",
+   "muc": "Thông tin pháp lý & Tình trạng hiệu lực",
+   "noi_dung": "| Thuộc tính | Giá trị |\n| --- | --- |\n| **Số hiệu / Ký hiệu QCVN** | `73/2026/TT-BCT` / **`QCVN 34:2026/BCT`** |\n| **Cơ quan ban hành** | Bộ Công Thương (Thứ trưởng Trương Thanh Hoài ký thay Bộ trưởng) |\n| **Ngày ban hành** | `19/11/2026` |\n| **Ngày có hiệu lực** | **`15/05/2027`** (`Điều 2`) |\n| **Điều khoản chuyển tiếp (`Điều 3`)** | Sản phẩm đã tự công bố sản phẩm trước thời điểm Thông tư này ban hành được tiếp tục sử dụng bản tự công bố sản phẩm **trong thời hạn `12` tháng kể từ ngày Thông tư này có hiệu lực thi hành** (`15/05/2027`), trừ trường hợp có cảnh báo về an toàn thực phẩm |\n| **Tình trạng hiện hành** | Chưa có hiệu lực (`CHUA_CO_HIEU_LUC`) — có hiệu lực từ `15/05/2027` |\n| **Phạm vi kết cấu** | **5 Điều Thông tư + `QCVN 34:2026/BCT` (`6` Phần: `I` – `VI`)** *(tệp `.dieu.jsonl` có `5` mục `Điều 1`–`Điều 5`)* |",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "an-toan-thuc-pham",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "73/2026/TT-BCT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-05-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/73-bct.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "73-2026-tt-bct#3",
+   "slug": "73-2026-tt-bct",
+   "duong_dan": "wiki/sources/73-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 73/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bánh snack (QCVN 34:2026/BCT)",
+   "muc": "Điều khoản Thông tư (`Điều 1` – `Điều 5`) & Phạm vi `QCVN 34:2026/BCT`",
+   "noi_dung": "- **Nội dung `5` Điều Thông tư:**\n  - `Điều 1`: Ban hành kèm theo Thông tư `QCVN 34:2026/BCT` — *Quy chuẩn kỹ thuật quốc gia đối với bánh snack*.\n  - `Điều 2`: Hiệu lực thi hành kể từ ngày **`15/05/2027`**.\n  - `Điều 3`: Chuyển tiếp `12` tháng kể từ ngày Thông tư có hiệu lực thi hành đối với sản phẩm đã tự công bố trước ngày ban hành (`19/11/2026`), trừ trường hợp có cảnh báo về an toàn thực phẩm.\n  - `Điều 4`: Điều khoản tham chiếu theo văn bản mới khi văn bản viện dẫn được sửa đổi hoặc thay thế.\n  - `Điều 5`: Cục trưởng Cục Công nghiệp chủ trì tổ chức triển khai; trách nhiệm thi hành của các cơ quan, tổ chức, cá nhân.\n- **Phạm vi điều chỉnh & Loại trừ (`Mục I.1` QCVN):**\n  - Áp dụng cho **bánh snack được sản xuất từ bột và tinh bột thực phẩm** (ăn liền, giòn/xốp/phồng nở, chế biến bằng đùn ép, chiên, nướng hoặc gia nhiệt), chia `2` loại: **loại không bổ sung dầu/chất béo** (`Mục I.3.2.1`) và **loại có bổ sung dầu/chất béo** (`Mục I.3.2.2`).\n  - **Không áp dụng** đối với các sản phẩm **bánh quy (`biscuit`, `cookies`)**, **bánh `cracker`**, **bánh xốp (`wafer`)**.",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "an-toan-thuc-pham",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "73-2026-tt-bct#4",
+   "slug": "73-2026-tt-bct",
+   "duong_dan": "wiki/sources/73-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 73/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bánh snack (QCVN 34:2026/BCT)",
+   "muc": "Chỉ tiêu kỹ thuật & An toàn thực phẩm (`Phần II`, `Bảng 1–4` — đối chiếu trang 10, 12, 14 PDF) > 1. Yêu cầu lý-hóa (`Bảng 1`, trang 10 PDF)",
+   "noi_dung": "| TT | Chỉ tiêu | Đơn vị | Loại có bổ sung dầu/chất béo | Loại không bổ sung dầu/chất béo |\n| --- | --- | --- | --- | --- |\n| `1` | **Độ ẩm** | `g/100 g` | **`≤ 7,0`** | **`≤ 7,0`** |\n| `2` | **Chỉ số axit** (tính theo chất béo) | `mg KOH/g` | **`≤ 5,0`** | Không quy định |\n| `3` | **Chỉ số peroxit** (tính theo chất béo) | `meq O₂/kg` | **`≤ 20,0`** | Không quy định |\n\n> *(Hiệu đính OCR: tệp OCR đọc nhầm ký hiệu `≤` thành `<` tại cả 3 dòng của Bảng 1).*",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "an-toan-thuc-pham",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "73-2026-tt-bct#5",
+   "slug": "73-2026-tt-bct",
+   "duong_dan": "wiki/sources/73-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 73/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bánh snack (QCVN 34:2026/BCT)",
+   "muc": "Chỉ tiêu kỹ thuật & An toàn thực phẩm (`Phần II`, `Bảng 1–4` — đối chiếu trang 10, 12, 14 PDF) > 2. Giới hạn ô nhiễm độc tố vi nấm (`Bảng 2`, trang 12 PDF) & Kim loại nặng (`Bảng 3`)",
+   "noi_dung": "| Nhóm chỉ tiêu | TT | Chỉ tiêu | Đơn vị | Mức giới hạn tối đa | Ghi chú áp dụng |\n| --- | --- | --- | --- | --- | --- |\n| **Độc tố vi nấm (`Bảng 2`)** | `1` | Aflatoxin B1 | `μg/kg` | **`2,0`** *(không từ bột ngô/tinh bột ngô)*<br>**`20,0`** *(từ bột ngô hoặc/và tinh bột ngô)* | Phân biệt theo nguyên liệu ngô |\n| **Độc tố vi nấm (`Bảng 2`)** | `2` | Aflatoxin tổng số (`B1+B2+G1+G2`) | `μg/kg` | **`4,0`** *(không từ bột ngô/tinh bột ngô)*<br>**`20,0`** *(từ bột ngô hoặc/và tinh bột ngô)* | Phân biệt theo nguyên liệu ngô |\n| **Độc tố vi nấm (`Bảng 2`)** | `3` | Ochratoxin A | `μg/kg` | **`3,0`** | Chung cho bánh snack |\n| **Độc tố vi nấm (`Bảng 2`)** | `4` | Deoxynivalenol¹ | `μg/kg` | **`500,0`** | *Ghi chú 1:* Không áp dụng đối với bánh snack chế biến từ bột gạo hoặc/và tinh bột gạo |\n| **Độc tố vi nấm (`Bảng 2`)** | `5` | Zearalenone² | `μg/kg` | **`50,0`** *(không từ bột ngô/tinh bột ngô)*<br>**`100,0`** *(từ bột ngô hoặc/và tinh bột ngô)* | *Ghi chú 2:* Không áp dụng đối với bánh snack chế biến từ bột gạo hoặc/và tinh bột gạo |\n| **Độc tố vi nấm (`Bảng 2`)** | `6` | Fumonisin tổng số (`B1` và `B2`) | `μg/kg` | **`800,0`** | Chỉ áp dụng cho bánh snack từ bột ngô hoặc/và tinh bột ngô |\n| **Kim loại nặng (`Bảng 3`)** | `1` | Chì (`Pb`) | `mg/kg` | **`0,2`** | Chung cho bánh snack |\n| **Kim loại nặng (`Bảng 3`)** | `2` | Cadmi (`Cd`) | `mg/kg` | **`0,2`** | Chung cho bánh snack |",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "an-toan-thuc-pham",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "73-2026-tt-bct#6",
+   "slug": "73-2026-tt-bct",
+   "duong_dan": "wiki/sources/73-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 73/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bánh snack (QCVN 34:2026/BCT)",
+   "muc": "Chỉ tiêu kỹ thuật & An toàn thực phẩm (`Phần II`, `Bảng 1–4` — đối chiếu trang 10, 12, 14 PDF) > 3. Giới hạn ô nhiễm vi sinh vật (`Bảng 4`, trang 14 PDF — đối chiếu trực tiếp PNG)",
+   "noi_dung": "| TT | Chỉ tiêu | Đơn vị | Kế hoạch lấy mẫu (`n`, `c`) | Giới hạn cho phép (`m` – `M`) | Hiệu đính OCR |\n| --- | --- | --- | --- | --- | --- |\n| `1` | **Tổng số vi sinh vật hiếu khí** (`TSVSVHK`) | `CFU/g` | `n = 5`, `c = 2` | `m = 10⁴`, `M = 10⁵` | OCR đọc sai thành `m = 10`, `M = 10°` |\n| `2` | **Coliforms** | `CFU/g` | `n = 5`, `c = 2` | `m = 10`, `M = 10²` | OCR đọc sai `10²` thành `10?` |\n| `3` | ***Salmonella* spp.** | `/25 g` | `n = 5`, `c = 0` | `KPH` (Không phát hiện) | OCR đọc nhầm `/25 g` thành `/259g` |\n| `4` | ***Staphylococcus aureus*** | `CFU/g` | `n = 5`, `c = 1` | `m = 10²`, `M = 10³` | OCR đọc sai thành `10?`, `10°` |\n| `5` | ***Bacillus cereus* giả định** | `CFU/g` | `n = 5`, `c = 1` | `m = 10²`, `M = 10³` | OCR đọc sai thành `10?`, `10°` |",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "an-toan-thuc-pham",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "73-2026-tt-bct#7",
+   "slug": "73-2026-tt-bct",
+   "duong_dan": "wiki/sources/73-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 73/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bánh snack (QCVN 34:2026/BCT)",
+   "muc": "Phụ gia thực phẩm, Lấy mẫu & Yêu cầu quản lý XNK (`Phần II.6`, `III`, `IV`)",
+   "noi_dung": "- **Phụ gia thực phẩm (`Mục II.6`):** Tuân thủ các quy định của Bộ Y tế tại Thông tư `24-2019-tt-byt`, `17-2023-tt-byt` và `08-2024-tt-byt` *(chưa lập trang nguồn wiki riêng)*.\n- **Lấy mẫu (`Mục III.1`):** Theo hướng dẫn tại Thông tư `14-2026-tt-bkhcn` ngày `09/04/2026` *(chưa lập trang nguồn wiki riêng)* hoặc quy định kiểm tra Nhà nước hiện hành.\n- **Yêu cầu quản lý (`Phần IV`, trang 20–22 PDF):** Bao bì tiếp xúc trực tiếp tuân thủ quy chuẩn Bộ Y tế (`Mục IV.1`); ghi nhãn theo `[[sources/37-2026-nd-cp]]` ngày `23/01/2026` (`Mục IV.2`); **bánh snack nhập khẩu, sản xuất, kinh doanh trong nước phải công bố sản phẩm phù hợp `QCVN 34:2026/BCT` trước khi lưu thông** (`Mục IV.3`); truy xuất nguồn gốc theo quy định hiện hành (`Mục IV.4`).",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "an-toan-thuc-pham",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "73-2026-tt-bct#8",
+   "slug": "73-2026-tt-bct",
+   "duong_dan": "wiki/sources/73-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 73/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bánh snack (QCVN 34:2026/BCT)",
+   "muc": "Căn cứ ban hành & Liên kết văn bản",
+   "noi_dung": "- **Căn cứ ban hành đã có wiki:** Luật An toàn thực phẩm `[[sources/55-2010-qh12]]`, Luật Tiêu chuẩn và Quy chuẩn kỹ thuật `[[sources/68-2006-qh11]]` (sửa bởi `[[sources/35-2018-qh14]]`, `[[sources/70-2025-qh15]]`), Luật Chất lượng sản phẩm, hàng hóa `[[sources/05-2007-qh12]]` (sửa bởi `[[sources/35-2018-qh14]]`, `[[sources/78-2025-qh15]]`), Nghị định `[[sources/22-2026-nd-cp]]`, Nghị định `[[sources/37-2026-nd-cp]]`, Nghị định `[[sources/351-2026-nd-cp]]`.\n- **Căn cứ ban hành chưa lập trang wiki riêng:** Luật Ban hành VBQPPL `64-2025-qh15` (sửa bởi `87-2025-qh15`).\n- **Thông tư ban hành cùng ngày (`19/11/2026`, cùng hiệu lực `15/05/2027`):** `[[sources/72-2026-tt-bct]]` (`QCVN 33:2026/BCT` đối với bún, phở tươi).",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "an-toan-thuc-pham",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "73-2026-tt-bct#9",
+   "slug": "73-2026-tt-bct",
+   "duong_dan": "wiki/sources/73-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 73/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bánh snack (QCVN 34:2026/BCT)",
+   "muc": "Nguồn gốc & Kiểm chứng tệp gốc",
+   "noi_dung": "- **PDF gốc:** `raw/download/datafiles.chinhphu.vn/73-2026-tt-bct.pdf` — **`3,958,965` bytes**, **`23` trang**, SHA-256: `0e50995755be9c3b99cfac03d206fb92ed99bdf06d024203588988510c4e85c7` (bản scan không có lớp chữ hoàn chỉnh).\n- **Văn bản OCR:** `raw/ocr/73-2026-tt-bct.ocr.txt` — **`27,545` bytes**, SHA-256: `1df46511fdb1a1f719752999c2d754bdd906e077461d3fd99f81b512f5ef7008`.\n- **Tệp điều khoản bóc tách:** `data/dieu-khoan-day-du/73-2026-tt-bct.dieu.jsonl` — **`2,142` bytes**, **`5` mục** (`Điều 1`–`Điều 5`), SHA-256: `023bf41db462cc097a9ac911ad130fe53e61e168c6a4ed1f8158a0abc43f4391`.\n- **Hiệu đính OCR đối chiếu hình ảnh PDF gốc:** Tệp OCR nhận sai tiêu đề bìa thành `QCVN 32:2026/BCT`, Lời nói đầu thành `Thông tư số 4.3.. (năm 2026 TT-BCT)`, dấu `≤` ở `Bảng 1` thành `<`, và các số mũ `10²`–`10⁵` ở `Bảng 4` thành `10`/`10?`/`10°`. Toàn bộ bảng chỉ tiêu lý-hóa, độc tố vi nấm, kim loại nặng và vi sinh vật đã được kiểm chứng trực tiếp qua ảnh trang `1, 10, 12, 14, 22` của PDF gốc.",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "an-toan-thuc-pham",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "73-2026-tt-bct#10",
+   "slug": "73-2026-tt-bct",
+   "duong_dan": "wiki/sources/73-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 73/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bánh snack (QCVN 34:2026/BCT)",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/kiem-tra-nha-nuoc-an-toan-thuc-pham]]\n- [[concepts/ktcl-bct-2026]]\n- [[concepts/nhan-hang-hoa-nhap-khau]]\n- [[concepts/vat-lieu-bao-bi-tiep-xuc-thuc-pham]]\n- [[concepts/phu-gia-thuc-pham-ins]]\n- [[sources/72-2026-tt-bct]]\n- [[sources/28-2026-tt-bct]]\n- [[sources/31-2026-tt-bct]]\n- [[sources/37-2026-nd-cp]]\n- [[sources/55-2010-qh12]]",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "an-toan-thuc-pham",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
    "canh_bao_hieu_luc": false
   },
   {
@@ -176887,6 +178831,188 @@
     "2025"
    ],
    "confidence": "medium",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "78-2026-tt-bct#1",
+   "slug": "78-2026-tt-bct",
+   "duong_dan": "wiki/sources/78-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 78/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - thuốc nổ hỗn hợp của các loại thuốc nổ mạnh đơn chất (QCVN 12-32:2026/BCT)",
+   "muc": "",
+   "noi_dung": "# Thông tư 78/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - thuốc nổ hỗn hợp của các loại thuốc nổ mạnh đơn chất (QCVN 12-32:2026/BCT)\n\n> **Thông tư 78/2026/TT-BCT** ban hành ngày `30/11/2026` (Thứ trưởng Trương Thanh Hoài ký thay Bộ trưởng Bộ Công Thương), **có hiệu lực thi hành từ ngày `01/07/2027`** (`Điều 2` Thông tư và `Mục 13.1` Quy chuẩn). Văn bản gồm **3 Điều** và ban hành kèm theo **`QCVN 12-32:2026/BCT`** (`5` Phần, `13` Mục và `2` Phụ lục `A`, `B`) quy định chỉ tiêu kỹ thuật, phương pháp thử và quản lý hợp quy đối với thuốc nổ hỗn hợp của các loại thuốc nổ mạnh đơn chất (sản xuất, nhập khẩu, kinh doanh, sử dụng tại Việt Nam, trừ mục đích quốc phòng, an ninh). Hiện **chưa có hiệu lực (`CHUA_CO_HIEU_LUC`)** tại thời điểm đối chiếu `03/12/2026` và qua các mốc `01/01/2027`, `05/01/2027`, `15/01/2027`; không có điều khoản bãi bỏ/thay thế thông tư cũ và không ghi mã HS trong văn bản gốc.",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "78/2026/TT-BCT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220476"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "78-2026-tt-bct#2",
+   "slug": "78-2026-tt-bct",
+   "duong_dan": "wiki/sources/78-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 78/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - thuốc nổ hỗn hợp của các loại thuốc nổ mạnh đơn chất (QCVN 12-32:2026/BCT)",
+   "muc": "Thông tin pháp lý & Tình trạng hiệu lực",
+   "noi_dung": "| Thuộc tính | Giá trị |\n| --- | --- |\n| **Số hiệu / Ký hiệu QCVN** | `78/2026/TT-BCT` / **`QCVN 12-32:2026/BCT`** |\n| **Cơ quan ban hành** | Bộ Công Thương (Thứ trưởng Trương Thanh Hoài ký thay Bộ trưởng) |\n| **Ngày ban hành** | `30/11/2026` |\n| **Ngày có hiệu lực** | **`01/07/2027`** (`Điều 2` Thông tư & `Mục 13.1` QCVN) |\n| **Tình trạng hiện hành** | Chưa có hiệu lực (`CHUA_CO_HIEU_LUC`) — có hiệu lực từ `01/07/2027` |\n| **Bãi bỏ / Thay thế** | Không có điều khoản bãi bỏ hoặc thay thế thông tư cũ trong văn bản |\n| **Phạm vi kết cấu** | **3 Điều Thông tư + `QCVN 12-32:2026/BCT` (`5` Phần, `13` Mục, `Phụ lục A`, `Phụ lục B`)** *(tệp `.dieu.jsonl` có `3` mục `Điều 1`–`Điều 3`)* |",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "78/2026/TT-BCT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220476"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "78-2026-tt-bct#3",
+   "slug": "78-2026-tt-bct",
+   "duong_dan": "wiki/sources/78-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 78/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - thuốc nổ hỗn hợp của các loại thuốc nổ mạnh đơn chất (QCVN 12-32:2026/BCT)",
+   "muc": "Nội dung Thông tư (`Điều 1` – `Điều 3`) & Tổng quan `QCVN 12-32:2026/BCT`",
+   "noi_dung": "1. **Thông tư ban hành (`Điều 1`–`Điều 3`):**\n   - `Điều 1`: Ban hành kèm theo Thông tư `QCVN 12-32:2026/BCT` — *Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - thuốc nổ hỗn hợp của các loại thuốc nổ mạnh đơn chất*.\n   - `Điều 2`: Hiệu lực thi hành từ ngày **`01/07/2027`**.\n   - `Điều 3`: Trách nhiệm thi hành của Chánh Văn phòng Bộ, Cục trưởng Cục Kỹ thuật an toàn và Môi trường công nghiệp và các cơ quan, tổ chức, cá nhân liên quan.\n2. **Phạm vi điều chỉnh & Định nghĩa (`Phần I`, `Mục 1–4` QCVN, trang 8 PDF):**\n   - Quy định chỉ tiêu kỹ thuật, phương pháp thử và quy định quản lý đối với thuốc nổ hỗn hợp của các loại thuốc nổ mạnh đơn chất; **không áp dụng** cho sản phẩm phục vụ mục đích quốc phòng, an ninh (`Mục 1.2`).\n   - Định nghĩa (`Mục 3`): Hỗn hợp cơ học (không liên kết hóa học) ở dạng thỏi, bánh, rời của hai hoặc nhiều loại thuốc nổ mạnh đơn chất và các chất phụ gia khác (để tăng độ an toàn khi va đập), có khả năng phát nổ khi bị kích thích bằng sóng xung kích tạo ra từ phụ kiện nổ (kíp nổ, dây nổ), dùng để sản xuất mồi nổ công nghiệp, mồi nổ tăng cường.\n   - Tài liệu viện dẫn (`Mục 4`): `QCVN 01:2019/BCT`, `QCVN 12-25:2024/BCT` (kíp nổ điện số 8), `TCVN 6421:1998`, `TCVN 6424:1998`, `TCVN 4066:1985`.",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "78-2026-tt-bct#4",
+   "slug": "78-2026-tt-bct",
+   "duong_dan": "wiki/sources/78-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 78/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - thuốc nổ hỗn hợp của các loại thuốc nổ mạnh đơn chất (QCVN 12-32:2026/BCT)",
+   "muc": "Chỉ tiêu kỹ thuật bắt buộc (`Bảng 1`, `Mục 5` QCVN — đối chiếu trang 10 PDF)",
+   "noi_dung": "| STT | Tên chỉ tiêu | Đơn vị tính | Mức chỉ tiêu quy định | Phương pháp thử (`Mục 7`) |\n| --- | --- | --- | --- | --- |\n| `1` | **Hàm lượng ẩm và các chất dễ bay hơi** | `%` | **Không lớn hơn `0,2`** | Sấy mở nắp ở `60 °C`–`65 °C` đến khối lượng không đổi (`Mục 7.1`, thử `3` lần) |\n| `2` | **Khả năng sinh công bằng con lắc xạ thuật** (so sánh với TNT tiêu chuẩn) | `%` | **Không nhỏ hơn `115`** | Theo `TCVN 6424:1998` (`Mục 7.2`) |\n| `3` | **Tốc độ nổ:**<br>• Ở mật độ `1,2 g/cm³`<br>• Hoặc ở mật độ `1,5 g/cm³` | `m/s` | <br>• **Không nhỏ hơn `5 400`**<br>• **Không nhỏ hơn `6 700`** | Đo thời gian truyền sóng nổ qua ống nhựa Ø `27 mm` (`1,2 g/cm³`, `Mục 7.3`) hoặc Ø `34 mm` (`1,5 g/cm³`, `Mục 7.4`), kích bằng kíp nổ điện số 8 theo `QCVN 12-25:2024/BCT`; tối thiểu `03` lần đo, sai số `≤ ± 200 m/s` |\n| `4` | **Độ nén trụ chì** | `mm` | **Không nhỏ hơn `15,5`** | Theo `TCVN 6421:1998` (`Mục 7.5`) |\n| `5` | **Độ nhạy va đập bằng phương pháp Cast** | `%` | **Không lớn hơn `44`** | Quả búa `10,0 ± 0,01 kg`, chiều cao `250 mm`, mẫu `0,05 ± 0,002 g` trong bộ áo cối/cối/chày (`Phụ lục A`); thử song song `02` nhóm × `25` phát đối chiếu `Phụ lục B` (độ tin cậy `95%`, `Mục 7.6`) |",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "78-2026-tt-bct#5",
+   "slug": "78-2026-tt-bct",
+   "duong_dan": "wiki/sources/78-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 78/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - thuốc nổ hỗn hợp của các loại thuốc nổ mạnh đơn chất (QCVN 12-32:2026/BCT)",
+   "muc": "Quy định đóng gói, bảo quản, công bố hợp quy & kiểm tra nhập khẩu",
+   "noi_dung": "- **Đóng gói, bảo quản (`Mục 6`):**\n  - Dạng thỏi hoặc bánh: bảo quản trong túi Poly Etylen (`PE`) buộc kín đóng vào hộp giấy carton, **hoặc** trong túi bảo quản `03` lớp (lớp trong cùng túi giấy kraft, lớp thứ hai túi `PE`, lớp ngoài cùng túi Poly Propylen `PP`).\n  - Dạng rời: bảo quản trong `03` lớp vật liệu (`kraft` / `PE` / `PP`).\n- **Công bố hợp quy, dấu CR & ghi nhãn (`Phần III` `Mục 8–10` & `Phần IV` `Mục 12.1.2`):**\n  - Công bố hợp quy (`Mục 9.1`): sản phẩm sản xuất trong nước thực hiện theo `điểm a khoản 2 Điều 66` `[[sources/37-2026-nd-cp]]`; sản phẩm **nhập khẩu** thực hiện theo `khoản 2 Điều 34` Luật Chất lượng sản phẩm, hàng hóa `[[sources/05-2007-qh12]]` (được sửa đổi, bổ sung tại `khoản 19 Điều 1` Luật `[[sources/78-2025-qh15]]`). Về thủ tục đăng ký (`Mục 12.1.2`, ảnh trang 19 PDF): **tổ chức sản xuất, nhập khẩu** phải đăng ký bản công bố hợp quy theo `khoản 2 Điều 37` `[[sources/22-2026-nd-cp]]` và `Điều 11–14` Thông tư `14-2026-tt-bkhcn`.\n  - Bắt buộc gắn dấu hợp quy (`dấu CR`) theo `khoản 2 Điều 4` Thông tư `14-2026-tt-bkhcn` và ghi nhãn hàng hóa theo `[[sources/37-2026-nd-cp]]` ngày `23/01/2026`; kiểm tra chất lượng lưu thông trên thị trường theo `khoản 3 Điều 69` `[[sources/37-2026-nd-cp]]`.\n  - **Chứng nhận hợp quy (`Mục 9.2` & `Mục 11`):** Áp dụng **phương thức 5** (thử nghiệm mẫu đại diện + đánh giá quá trình sản xuất/hệ thống quản lý; giám sát không quá `12` tháng/1 lần lần đầu và không quá `24` tháng/1 lần lần tiếp theo) hoặc **phương thức 7** (thử nghiệm, đánh giá lô sản phẩm, hàng hóa) theo `khoản 1 Điều 5` Thông tư `14-2026-tt-bkhcn`.\n- **Phụ lục kèm theo QCVN (`Phụ lục A` & `Phụ lục B`, trang 22–24 PDF):**\n  - `Phụ lục A`: Bản vẽ kỹ thuật và vật liệu chế tạo bộ dụng cụ áo cối, cối (thép dụng cụ theo `ГОСТ 1435-74` hoặc tương đương, độ cứng `61–63 HRC`) và chày (thép vòng bi theo `ГОСТ 801-78` hoặc tương đương, độ cứng `63–65 HRC`).\n  - `Phụ lục B`: Bảng kê khoảng tin cậy xác suất nổ `95%` (`P₁`, `Pₙ`) ứng với `n = 25` và `n = 50` phát thử nghiệm.",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "78-2026-tt-bct#6",
+   "slug": "78-2026-tt-bct",
+   "duong_dan": "wiki/sources/78-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 78/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - thuốc nổ hỗn hợp của các loại thuốc nổ mạnh đơn chất (QCVN 12-32:2026/BCT)",
+   "muc": "Căn cứ ban hành & Liên kết văn bản",
+   "noi_dung": "- **Căn cứ ban hành:** Luật Tiêu chuẩn và Quy chuẩn kỹ thuật `[[sources/68-2006-qh11]]` (sửa bởi `[[sources/35-2018-qh14]]`, `[[sources/70-2025-qh15]]`), Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ `[[sources/42-2024-qh15]]` (sửa bởi `[[sources/118-2025-qh15]]`), Luật Chất lượng sản phẩm, hàng hóa `[[sources/05-2007-qh12]]` (sửa bởi `[[sources/78-2025-qh15]]`), Nghị định `[[sources/351-2026-nd-cp]]`, Nghị định `[[sources/22-2026-nd-cp]]`, Nghị định `[[sources/37-2026-nd-cp]]`.\n- **Văn bản chuyên ngành liên quan:** `[[sources/23-2024-tt-bct]]` (danh mục VLNCN, thẩm quyền cấp phép XNK đã sửa đổi tại `[[sources/26-2026-tt-bct]]`), `[[sources/27-2023-tt-bct]]` (`QCVN 12-15:2023/BCT`), `[[sources/33-2023-tt-bct]]` (`QCVN 12-21:2023/BCT`).\n- **Văn bản viện dẫn chưa lập trang nguồn wiki riêng:** Thông tư `14-2026-tt-bkhcn` ngày `09/04/2026`.",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "78-2026-tt-bct#7",
+   "slug": "78-2026-tt-bct",
+   "duong_dan": "wiki/sources/78-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 78/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - thuốc nổ hỗn hợp của các loại thuốc nổ mạnh đơn chất (QCVN 12-32:2026/BCT)",
+   "muc": "Nguồn gốc & Kiểm chứng tệp gốc",
+   "noi_dung": "- **PDF gốc:** `raw/download/moit.gov.vn/78-2026-tt-bct.pdf` — **`4,436,011` bytes**, **`24` trang**, SHA-256: `8c301909d6dba64dae1ce23424bc4998090295b7b515712b27f02ba78e702433` (bản scan không có lớp chữ).\n- **Văn bản OCR:** `raw/ocr/78-2026-tt-bct.ocr.txt` — **`34,612` bytes**, SHA-256: `9d08c891d75e5a2f51c29d3b20041d91eddc415afa55053fbfe7a5e9a174f4b3`.\n- **Tệp điều khoản bóc tách:** `data/dieu-khoan-day-du/78-2026-tt-bct.dieu.jsonl` — **`986` bytes**, **`3` mục** (`Điều 1`–`Điều 3`), SHA-256: `f2c034e0bddbd8d86ad2e117c086282e1cddc62d417302dc37aa2b8d13e1b814`.\n- **Hiệu đính OCR đối chiếu hình ảnh PDF gốc:** Tệp OCR đọc nhầm một số số mục (`1.`, `1.2` thành `4.`, `4.2`; `10.`–`13.` thành `40.`–`43.`), đọc nhầm ký hiệu tiêu chuẩn `ГОСТ 1435-74` / `ГОСТ 801-78` thành `'OCT` / `FOCT` / `OCT`, và đọc nhầm tiêu đề cột `P₁, Pₙ` tại `Phụ lục B` (trang 24 PDF) thành `P41 Pn P1 Pn` / `P1, Pa`.",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "78-2026-tt-bct#8",
+   "slug": "78-2026-tt-bct",
+   "duong_dan": "wiki/sources/78-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 78/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - thuốc nổ hỗn hợp của các loại thuốc nổ mạnh đơn chất (QCVN 12-32:2026/BCT)",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/ktcl-bct-2026]]\n- [[concepts/kiem-tra-chuyen-nganh]]\n- [[concepts/muc-do-rui-ro-hang-hoa]]\n- [[concepts/nhan-hang-hoa-nhap-khau]]\n- [[concepts/hoa-chat-nguy-hiem-trong-hang-hoa]]\n- [[sources/23-2024-tt-bct]]\n- [[sources/27-2023-tt-bct]]\n- [[sources/33-2023-tt-bct]]\n- [[sources/37-2026-nd-cp]]\n- [[sources/22-2026-nd-cp]]",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
    "van_ban_lien_quan": [],
    "canh_bao_hieu_luc": false
   },
