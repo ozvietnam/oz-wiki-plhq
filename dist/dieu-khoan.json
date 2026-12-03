@@ -16,9 +16,9 @@
   "so_dieu_khoan_tom_tat_nhap": 3684,
   "so_tep_doc_hieu": 91,
   "so_tep_dieu_khoan_day_du": 610,
-  "so_tep_sua_doi_dieu": 138,
-  "so_tac_dong_dieu": 1973,
-  "so_dieu_co_lich_su_sua_doi": 955,
+  "so_tep_sua_doi_dieu": 139,
+  "so_tac_dong_dieu": 1992,
+  "so_dieu_co_lich_su_sua_doi": 971,
   "so_dong_loi": 0,
   "so_dong_rac_da_loc": 0
  },
@@ -141932,6 +141932,28 @@
        "trich_yeu": "1. Sửa đổi Điều 1 như sau:",
        "trich_dan_thay_the": null,
        "vi_tri_trich_dan": null
+      },
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "17/2025/TT-BNNMT",
+       "slug_nguon": "17-2025-tt-bnnmt",
+       "slug_dich": "48-2013-tt-bnnptnt",
+       "id_dieu_nguon": "vb:17-2025-tt-bnnmt:d:12",
+       "id_dieu_dich": "vb:48-2013-tt-bnnptnt:d:1",
+       "van_dieu_nguon": "d69034e0e860207cd80388c004f76b81d52a7ebcddfba9346495f6b499364a00",
+       "dieu_nguon": 12,
+       "khoan_nguon": 1,
+       "khoan_dich": "1",
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 12,
+       "can_cu": "Điều 12 khoản 1 17/2025/TT-BNNMT",
+       "trich_yeu": "1. Sửa đổi, bổ sung khoản 1 Điều 1 Thông tư số 48/2013/TT-BNNPTNT được sửa đổi bởi khoản 2 Điều 2 Thông tư số 17/2024/TT-BNNPTNT như sau:",
+       "trich_dan_thay_the": "1. Hồ sơ, thủ tục, thẩm quyền cấp chứng nhận an toàn thực phẩm, chứng nhận kiểm dịch hoặc giấy chứng nhận khác có liên quan đối với lô hàng thực phẩm thuỷ sản, thực phẩm phối chế, hỗn hợp nhiều thành phần đăng ký xuất khẩu vào các quốc gia, vùng lãnh thổ có yêu cầu Cơ quan thẩm quyền Việt Nam lập, đăng ký, bổ sung danh sách cơ sở được phép xuất khẩu (sau đây gọi tắt là Danh sách xuất khẩu).",
+       "vi_tri_trich_dan": [
+        416,
+        809
+       ]
       }
      ]
     },
@@ -141941,8 +141963,28 @@
      "noi_dung": "Điều 2. Đối tượng áp dụng\n\n1. Đối tượng áp dụng bao gồm:\n\na) Cơ sở sản xuất, kinh doanh thực phẩm thủy sản có xuất khẩu;\n\nb) Thực phẩm thủy sản xuất khẩu vào các thị trường mà Cơ quan thẩm quyền\n\nnước nhập khẩu có yêu cầu lô hàng xuất khẩu được kiểm tra, cấp Chứng thư của\nCục Quản lý Chất lượng Nông lâm sản và Thủy sản.\n\n2. Đối với các thực phẩm thủy sản xuất khẩu có yêu cầu chứng nhận kiểm dịch\ntheo quy định hiện hành, Cơ quan kiểm tra, chứng nhận nêu tại Điều 5 Thông tư\nnày thực hiện đồng thời việc kiểm tra, chứng nhận an toàn thực phẩm (ATTP) và\nkiểm dịch.\n\n3. Các trường hợp sau đây không thuộc đối tượng áp dụng của Thông tư này:\na) Cơ sở sản xuất, kinh doanh thực phẩm thủy sản chỉ tiêu thụ nội địa.\nb) Thủy sản xuất khẩu không dùng làm thực phẩm.\n\nc) Thực phẩm thủy sản xuất khẩu vào các thị trường mà Cơ quan thẩm quyền\nnước nhập khẩu không yêu cầu lô hàng xuất khẩu được kiểm tra, cấp Chứng thư\ncủa Cục Quản lý Chất lượng Nông lâm sản và Thủy sản.",
      "trang_pdf": 2,
      "van": "d0df9ca00fbaf412c6abf9ea8d8c3ed44e1fad5f7a155620e76fb7694b055946",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "17/2025/TT-BNNMT",
+       "slug_nguon": "17-2025-tt-bnnmt",
+       "slug_dich": "48-2013-tt-bnnptnt",
+       "id_dieu_nguon": "vb:17-2025-tt-bnnmt:d:12",
+       "id_dieu_dich": "vb:48-2013-tt-bnnptnt:d:2",
+       "van_dieu_nguon": "d69034e0e860207cd80388c004f76b81d52a7ebcddfba9346495f6b499364a00",
+       "dieu_nguon": 12,
+       "khoan_nguon": 2,
+       "khoan_dich": "1",
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 12,
+       "can_cu": "Điều 12 khoản 2 17/2025/TT-BNNMT",
+       "trich_yeu": "2. Sửa đổi, bổ sung khoản 1 Điều 2 Thông tư số 48/2013/TT-BNNPTNT được sửa đổi bởi khoản 3 Điều 2 Thông tư số 17/2024/TT-BNNPTNT như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:48-2013-tt-bnnptnt:d:3",
@@ -141961,8 +142003,28 @@
      "trang_pdf": 3,
      "sha256_pdf": "1c7b07fde68da3ff81dec5d914c543c35c2a2ef856c511e053e00a9c67ce7c44",
      "van": "781687adf220487bcbd96659c9760e7e3145bb49376e0294b33b9552ebde5d04",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "17/2025/TT-BNNMT",
+       "slug_nguon": "17-2025-tt-bnnmt",
+       "slug_dich": "48-2013-tt-bnnptnt",
+       "id_dieu_nguon": "vb:17-2025-tt-bnnmt:d:12",
+       "id_dieu_dich": "vb:48-2013-tt-bnnptnt:d:4",
+       "van_dieu_nguon": "d69034e0e860207cd80388c004f76b81d52a7ebcddfba9346495f6b499364a00",
+       "dieu_nguon": 12,
+       "khoan_nguon": 4,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 13,
+       "can_cu": "Điều 12 khoản 4 điểm c 17/2025/TT-BNNMT",
+       "trich_yeu": "c) Bãi bỏ cụm từ “cấp Giấy chứng nhận ATTP” tại các khoản, điều sau: Điều 4, điểm a khoản 1 Điều 37, điểm đ khoản 1 Điều 41 Thông tư số 48/2013/TT-BNNPTNT được sửa đổi bởi khoản 5, khoản 17, khoản 36, khoản 42 Điều 2 Thông tư số 17/2024/TT-BNNPTNT;",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:48-2013-tt-bnnptnt:d:5",
@@ -141971,8 +142033,28 @@
      "trang_pdf": 3,
      "sha256_pdf": "1c7b07fde68da3ff81dec5d914c543c35c2a2ef856c511e053e00a9c67ce7c44",
      "van": "0f1cdb04a699f33ac20397649494e0c3a2b14c2e8ed93883ebd840be2d1a1cd1",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "17/2025/TT-BNNMT",
+       "slug_nguon": "17-2025-tt-bnnmt",
+       "slug_dich": "48-2013-tt-bnnptnt",
+       "id_dieu_nguon": "vb:17-2025-tt-bnnmt:d:12",
+       "id_dieu_dich": "vb:48-2013-tt-bnnptnt:d:5",
+       "van_dieu_nguon": "d69034e0e860207cd80388c004f76b81d52a7ebcddfba9346495f6b499364a00",
+       "dieu_nguon": 12,
+       "khoan_nguon": 3,
+       "khoan_dich": "1",
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 13,
+       "can_cu": "Điều 12 khoản 3 17/2025/TT-BNNMT",
+       "trich_yeu": "3. Sửa đổi, bổ sung khoản 1 Điều 5 Thông tư số 48/2013/TT-BNNPTNT được sửa đổi bởi khoản 6 Điều 2 Thông tư số 17/2024/TT-BNNPTNT như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:48-2013-tt-bnnptnt:d:6",
@@ -142011,8 +142093,28 @@
      "trang_pdf": 4,
      "sha256_pdf": "1c7b07fde68da3ff81dec5d914c543c35c2a2ef856c511e053e00a9c67ce7c44",
      "van": "d3a7eaef8c3977987d59bb2f85b6cfa17a86eb33523f8ddf2bd7863b11a5d64d",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "17/2025/TT-BNNMT",
+       "slug_nguon": "17-2025-tt-bnnmt",
+       "slug_dich": "48-2013-tt-bnnptnt",
+       "id_dieu_nguon": "vb:17-2025-tt-bnnmt:d:12",
+       "id_dieu_dich": "vb:48-2013-tt-bnnptnt:d:9",
+       "van_dieu_nguon": "d69034e0e860207cd80388c004f76b81d52a7ebcddfba9346495f6b499364a00",
+       "dieu_nguon": 12,
+       "khoan_nguon": 4,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 13,
+       "can_cu": "Điều 12 khoản 4 điểm d 17/2025/TT-BNNMT",
+       "trich_yeu": "d) Bãi bỏ cụm từ “phí, lệ phí thẩm định cấp Giấy chứng nhận ATTP” tại các khoản, điều sau: Điều 9 Thông tư số 48/2013/TT-BNNPTNT được sửa đổi bởi khoản 8 Điều 2 Thông tư số 17/2024/TT-BNNPTNT;",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:48-2013-tt-bnnptnt:d:10",
@@ -142021,8 +142123,28 @@
      "trang_pdf": 4,
      "sha256_pdf": "1c7b07fde68da3ff81dec5d914c543c35c2a2ef856c511e053e00a9c67ce7c44",
      "van": "86cb0a0566c934318f6815fde5f9c69e3c1edeeae0b6c9ef268857025d44c9e5",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_BAI_BO",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "17/2025/TT-BNNMT",
+       "slug_nguon": "17-2025-tt-bnnmt",
+       "slug_dich": "48-2013-tt-bnnptnt",
+       "id_dieu_nguon": "vb:17-2025-tt-bnnmt:d:12",
+       "id_dieu_dich": "vb:48-2013-tt-bnnptnt:d:10",
+       "van_dieu_nguon": "d69034e0e860207cd80388c004f76b81d52a7ebcddfba9346495f6b499364a00",
+       "dieu_nguon": 12,
+       "khoan_nguon": 4,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 13,
+       "can_cu": "Điều 12 khoản 4 điểm a 17/2025/TT-BNNMT",
+       "trich_yeu": "a) Bãi bỏ Chương II (Điều 10 đến Điều 19) Thông tư số 48/2013/TT-BNNPTNT được sửa đổi bởi khoản 10, khoản 11, khoản 12, khoản 13, khoản 14, khoản 15, khoản 16, khoản 17, khoản 18, khoản 19, điểm a khoản 37, điểm c khoản 45 Điều 2 Thông tư số 17/2024/TT-BNNPTNT;",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:48-2013-tt-bnnptnt:d:11",
@@ -142031,8 +142153,28 @@
      "trang_pdf": 5,
      "sha256_pdf": "1c7b07fde68da3ff81dec5d914c543c35c2a2ef856c511e053e00a9c67ce7c44",
      "van": "238e47dd710f59756744dbd00580e20896a563f9a8d244edc715e82182b59af1",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_BAI_BO",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "17/2025/TT-BNNMT",
+       "slug_nguon": "17-2025-tt-bnnmt",
+       "slug_dich": "48-2013-tt-bnnptnt",
+       "id_dieu_nguon": "vb:17-2025-tt-bnnmt:d:12",
+       "id_dieu_dich": "vb:48-2013-tt-bnnptnt:d:11",
+       "van_dieu_nguon": "d69034e0e860207cd80388c004f76b81d52a7ebcddfba9346495f6b499364a00",
+       "dieu_nguon": 12,
+       "khoan_nguon": 4,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 13,
+       "can_cu": "Điều 12 khoản 4 điểm a 17/2025/TT-BNNMT",
+       "trich_yeu": "a) Bãi bỏ Chương II (Điều 10 đến Điều 19) Thông tư số 48/2013/TT-BNNPTNT được sửa đổi bởi khoản 10, khoản 11, khoản 12, khoản 13, khoản 14, khoản 15, khoản 16, khoản 17, khoản 18, khoản 19, điểm a khoản 37, điểm c khoản 45 Điều 2 Thông tư số 17/2024/TT-BNNPTNT;",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:48-2013-tt-bnnptnt:d:12",
@@ -142041,8 +142183,28 @@
      "trang_pdf": 5,
      "sha256_pdf": "1c7b07fde68da3ff81dec5d914c543c35c2a2ef856c511e053e00a9c67ce7c44",
      "van": "cc0f0597316f914315a2367178e2748618ce741ab8ac3ac8eb61bf8469705645",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_BAI_BO",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "17/2025/TT-BNNMT",
+       "slug_nguon": "17-2025-tt-bnnmt",
+       "slug_dich": "48-2013-tt-bnnptnt",
+       "id_dieu_nguon": "vb:17-2025-tt-bnnmt:d:12",
+       "id_dieu_dich": "vb:48-2013-tt-bnnptnt:d:12",
+       "van_dieu_nguon": "d69034e0e860207cd80388c004f76b81d52a7ebcddfba9346495f6b499364a00",
+       "dieu_nguon": 12,
+       "khoan_nguon": 4,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 13,
+       "can_cu": "Điều 12 khoản 4 điểm a 17/2025/TT-BNNMT",
+       "trich_yeu": "a) Bãi bỏ Chương II (Điều 10 đến Điều 19) Thông tư số 48/2013/TT-BNNPTNT được sửa đổi bởi khoản 10, khoản 11, khoản 12, khoản 13, khoản 14, khoản 15, khoản 16, khoản 17, khoản 18, khoản 19, điểm a khoản 37, điểm c khoản 45 Điều 2 Thông tư số 17/2024/TT-BNNPTNT;",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:48-2013-tt-bnnptnt:d:13",
@@ -142051,8 +142213,28 @@
      "trang_pdf": 6,
      "sha256_pdf": "1c7b07fde68da3ff81dec5d914c543c35c2a2ef856c511e053e00a9c67ce7c44",
      "van": "01771f5cc530a18dc7b3e426b89b442df6c8a0a4dee9ebb85fb121c090cb3f81",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_BAI_BO",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "17/2025/TT-BNNMT",
+       "slug_nguon": "17-2025-tt-bnnmt",
+       "slug_dich": "48-2013-tt-bnnptnt",
+       "id_dieu_nguon": "vb:17-2025-tt-bnnmt:d:12",
+       "id_dieu_dich": "vb:48-2013-tt-bnnptnt:d:13",
+       "van_dieu_nguon": "d69034e0e860207cd80388c004f76b81d52a7ebcddfba9346495f6b499364a00",
+       "dieu_nguon": 12,
+       "khoan_nguon": 4,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 13,
+       "can_cu": "Điều 12 khoản 4 điểm a 17/2025/TT-BNNMT",
+       "trich_yeu": "a) Bãi bỏ Chương II (Điều 10 đến Điều 19) Thông tư số 48/2013/TT-BNNPTNT được sửa đổi bởi khoản 10, khoản 11, khoản 12, khoản 13, khoản 14, khoản 15, khoản 16, khoản 17, khoản 18, khoản 19, điểm a khoản 37, điểm c khoản 45 Điều 2 Thông tư số 17/2024/TT-BNNPTNT;",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:48-2013-tt-bnnptnt:d:14",
@@ -142061,8 +142243,28 @@
      "trang_pdf": 6,
      "sha256_pdf": "1c7b07fde68da3ff81dec5d914c543c35c2a2ef856c511e053e00a9c67ce7c44",
      "van": "34ec85dd5a07642d79ad75790349b9026e8f8970d86963ab1f86396825aacc08",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_BAI_BO",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "17/2025/TT-BNNMT",
+       "slug_nguon": "17-2025-tt-bnnmt",
+       "slug_dich": "48-2013-tt-bnnptnt",
+       "id_dieu_nguon": "vb:17-2025-tt-bnnmt:d:12",
+       "id_dieu_dich": "vb:48-2013-tt-bnnptnt:d:14",
+       "van_dieu_nguon": "d69034e0e860207cd80388c004f76b81d52a7ebcddfba9346495f6b499364a00",
+       "dieu_nguon": 12,
+       "khoan_nguon": 4,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 13,
+       "can_cu": "Điều 12 khoản 4 điểm a 17/2025/TT-BNNMT",
+       "trich_yeu": "a) Bãi bỏ Chương II (Điều 10 đến Điều 19) Thông tư số 48/2013/TT-BNNPTNT được sửa đổi bởi khoản 10, khoản 11, khoản 12, khoản 13, khoản 14, khoản 15, khoản 16, khoản 17, khoản 18, khoản 19, điểm a khoản 37, điểm c khoản 45 Điều 2 Thông tư số 17/2024/TT-BNNPTNT;",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:48-2013-tt-bnnptnt:d:15",
@@ -142071,8 +142273,28 @@
      "trang_pdf": 7,
      "sha256_pdf": "1c7b07fde68da3ff81dec5d914c543c35c2a2ef856c511e053e00a9c67ce7c44",
      "van": "04e8811bfd3cb07448485084674b1826e24ffb4217791ce47c95577fc0ce4a5a",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_BAI_BO",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "17/2025/TT-BNNMT",
+       "slug_nguon": "17-2025-tt-bnnmt",
+       "slug_dich": "48-2013-tt-bnnptnt",
+       "id_dieu_nguon": "vb:17-2025-tt-bnnmt:d:12",
+       "id_dieu_dich": "vb:48-2013-tt-bnnptnt:d:15",
+       "van_dieu_nguon": "d69034e0e860207cd80388c004f76b81d52a7ebcddfba9346495f6b499364a00",
+       "dieu_nguon": 12,
+       "khoan_nguon": 4,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 13,
+       "can_cu": "Điều 12 khoản 4 điểm a 17/2025/TT-BNNMT",
+       "trich_yeu": "a) Bãi bỏ Chương II (Điều 10 đến Điều 19) Thông tư số 48/2013/TT-BNNPTNT được sửa đổi bởi khoản 10, khoản 11, khoản 12, khoản 13, khoản 14, khoản 15, khoản 16, khoản 17, khoản 18, khoản 19, điểm a khoản 37, điểm c khoản 45 Điều 2 Thông tư số 17/2024/TT-BNNPTNT;",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:48-2013-tt-bnnptnt:d:16",
@@ -142081,8 +142303,28 @@
      "trang_pdf": 7,
      "sha256_pdf": "1c7b07fde68da3ff81dec5d914c543c35c2a2ef856c511e053e00a9c67ce7c44",
      "van": "6524a00fa4f12fe4029ccd60fe82259f9085481c12d699e54c6fcf9d2304eb15",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_BAI_BO",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "17/2025/TT-BNNMT",
+       "slug_nguon": "17-2025-tt-bnnmt",
+       "slug_dich": "48-2013-tt-bnnptnt",
+       "id_dieu_nguon": "vb:17-2025-tt-bnnmt:d:12",
+       "id_dieu_dich": "vb:48-2013-tt-bnnptnt:d:16",
+       "van_dieu_nguon": "d69034e0e860207cd80388c004f76b81d52a7ebcddfba9346495f6b499364a00",
+       "dieu_nguon": 12,
+       "khoan_nguon": 4,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 13,
+       "can_cu": "Điều 12 khoản 4 điểm a 17/2025/TT-BNNMT",
+       "trich_yeu": "a) Bãi bỏ Chương II (Điều 10 đến Điều 19) Thông tư số 48/2013/TT-BNNPTNT được sửa đổi bởi khoản 10, khoản 11, khoản 12, khoản 13, khoản 14, khoản 15, khoản 16, khoản 17, khoản 18, khoản 19, điểm a khoản 37, điểm c khoản 45 Điều 2 Thông tư số 17/2024/TT-BNNPTNT;",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:48-2013-tt-bnnptnt:d:17",
@@ -142090,8 +142332,28 @@
      "noi_dung": "Điều 17. Xử lý kết quả kiểm tra, thẩm định và cấp Giấy chứng nhận ATTP ... Trong thời han 07 (bảy) ngày làm việc kể từ ngày kết thúc kiểm tra, thẩm định, Cơ quan kiểm tra, chứng nhận thẩm tra Biên bản kiểm tra, thẩm định và thông báo kết quả tới Cơ sở, cụ thể như sau: . 1. Thẩm định cơ sở để cấp Giấy chứng nhận ATTP: a) Cơ sở có kết quả đạt yêu cầu (hạng 1, hạng 2 và hạng 3): Cơ quan kiểm tra, chứng nhận báo cáo kết quả thẩm định về Cục Quản lý Chất lượng Nông lâm sản và Thủy sản để xem xét, cấp Giấy chứng nhận ATTP theo mẫu tại Phụ lục VI ban hành kèm theo Thông tư này và 01 (một) mã số duy nhất cho Cơ sở (trường hợp Cơ sở đáp ứng yêu cầu về Cơ sở sản xuất thực phẩm thủy sản độc lập quy định tại khoản 1 Điều 3 Thông tư này và chưa có mã số) theo hệ thống mã số quy định tại Phụ lục VII ban hành kèm theo Thông tư này. Đồng thời, Cơ quan kiểm tra, chứng : nhận có văn bản thông báo kết quả thẩm định gửi các cơ quan, đơn vị liên quan để phối hợp quản lý. b) Cơ sở có kết quả không đạt (hạng 4): Thông báo kết quả thẩm định và yêu cầu 1 Cơ sở thực hiện và báo cáo kết quả khắc phục các sai lỗi. Tùy theo mức độ sai lỗi của Cơ sở, Cơ quan kiểm tra, chứng nhận quyết. định thời hạn khắc phục nhưng không quá 03 (ba) tháng kể từ ngày kiểm tra và tổ chức thẩm định lại: Trường hợp kết quả thẩm định lại không đạt (hạng 4), Cơ quan kiểm tra, chứng nhận thông báo kết quả thẩm định và dy kiến thời gian lần thẩm định tiếp theo. Trong thời hạn 07 (bảy) ngày làm việc kể từ ngày có thông báo về kết quả thẩm định lại, Cơ quan kiểm tra, chứng nhận thông báo công khai trên phương tiện thông tin đại chúng tên, địa chỉ Cơ sở, tên sản phẩm không đủ điều kiện bảo đảm ATTP. Trường hợp kết quả thấm định tiếp theo không đạt (hạng 4), Cơ quan kiểm tra, chứng nhận kiến nghị các Cơ quan có thẩm quyền xử lý theo quy định hiện hành. 2. Kiểm tra định kỳ, đột xuất: a) Co sở có kết quả đạt yêu cầu (hạng 1, hạng 2 và hạng 3): Thông báo cho Cơ sở về kết quả kiểm tra và tần suất kiểm tra định ky áp dung trong thời gian tới. b) Cơ sở có kết quả không đạt (hạng 4): Thực hiện như quy định néu tại điểm b khoản 1 Điều này. 3. Trường hợp có lấy mẫu kiểm nghiệm để đánh giá hiệu quả kiểm soát điều kiện vệ sinh trong quá trình sản xuất: a) Trong thời hạn 01 (một) ngày làm việc kể từ ngày có kết quả kiểm nghiệm không đáp ứng quy định, Cơ quan kiểm tra, chứng nhận gửi thông báo yêu cầu Cơ sở thực hiện khắc phục. Tùy theo mức độ sai lỗi của Cơ sở, Cơ quan kiểm tra, chứng nhận quyết định thời hạn khắc phục và tổ chức lấy mẫu kiểm nghiệm đánh giá lại. b) Trường hợp kết quả kiểm nghiệm mẫu đánh giá lại không đáp ứng quy định, Cơ quan kiểm tra, . chứng nhận quyết định kiểm tra đột xuất điều kiện bảo đảm ATTP của Cơ sở.",
      "sha256_pdf": "1c7b07fde68da3ff81dec5d914c543c35c2a2ef856c511e053e00a9c67ce7c44",
      "van": "eaea90e0f1b3f0fdb358f70d44a6cccb533993873067ddda3bf2b536e543410c",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_BAI_BO",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "17/2025/TT-BNNMT",
+       "slug_nguon": "17-2025-tt-bnnmt",
+       "slug_dich": "48-2013-tt-bnnptnt",
+       "id_dieu_nguon": "vb:17-2025-tt-bnnmt:d:12",
+       "id_dieu_dich": "vb:48-2013-tt-bnnptnt:d:17",
+       "van_dieu_nguon": "d69034e0e860207cd80388c004f76b81d52a7ebcddfba9346495f6b499364a00",
+       "dieu_nguon": 12,
+       "khoan_nguon": 4,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 13,
+       "can_cu": "Điều 12 khoản 4 điểm a 17/2025/TT-BNNMT",
+       "trich_yeu": "a) Bãi bỏ Chương II (Điều 10 đến Điều 19) Thông tư số 48/2013/TT-BNNPTNT được sửa đổi bởi khoản 10, khoản 11, khoản 12, khoản 13, khoản 14, khoản 15, khoản 16, khoản 17, khoản 18, khoản 19, điểm a khoản 37, điểm c khoản 45 Điều 2 Thông tư số 17/2024/TT-BNNPTNT;",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:48-2013-tt-bnnptnt:d:18",
@@ -142100,8 +142362,28 @@
      "trang_pdf": 9,
      "sha256_pdf": "1c7b07fde68da3ff81dec5d914c543c35c2a2ef856c511e053e00a9c67ce7c44",
      "van": "07f72ee6b145332355daa310734c1375d1ae5d945d1ac7e9817c85e363c54d6a",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_BAI_BO",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "17/2025/TT-BNNMT",
+       "slug_nguon": "17-2025-tt-bnnmt",
+       "slug_dich": "48-2013-tt-bnnptnt",
+       "id_dieu_nguon": "vb:17-2025-tt-bnnmt:d:12",
+       "id_dieu_dich": "vb:48-2013-tt-bnnptnt:d:18",
+       "van_dieu_nguon": "d69034e0e860207cd80388c004f76b81d52a7ebcddfba9346495f6b499364a00",
+       "dieu_nguon": 12,
+       "khoan_nguon": 4,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 13,
+       "can_cu": "Điều 12 khoản 4 điểm a 17/2025/TT-BNNMT",
+       "trich_yeu": "a) Bãi bỏ Chương II (Điều 10 đến Điều 19) Thông tư số 48/2013/TT-BNNPTNT được sửa đổi bởi khoản 10, khoản 11, khoản 12, khoản 13, khoản 14, khoản 15, khoản 16, khoản 17, khoản 18, khoản 19, điểm a khoản 37, điểm c khoản 45 Điều 2 Thông tư số 17/2024/TT-BNNPTNT;",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:48-2013-tt-bnnptnt:d:19",
@@ -142110,8 +142392,28 @@
      "trang_pdf": 9,
      "sha256_pdf": "1c7b07fde68da3ff81dec5d914c543c35c2a2ef856c511e053e00a9c67ce7c44",
      "van": "bf1ccfb4dcc35ef6832d5cf1efc71320af5503fcacb64c007aa2ceac755b0328",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_BAI_BO",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "17/2025/TT-BNNMT",
+       "slug_nguon": "17-2025-tt-bnnmt",
+       "slug_dich": "48-2013-tt-bnnptnt",
+       "id_dieu_nguon": "vb:17-2025-tt-bnnmt:d:12",
+       "id_dieu_dich": "vb:48-2013-tt-bnnptnt:d:19",
+       "van_dieu_nguon": "d69034e0e860207cd80388c004f76b81d52a7ebcddfba9346495f6b499364a00",
+       "dieu_nguon": 12,
+       "khoan_nguon": 4,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 13,
+       "can_cu": "Điều 12 khoản 4 điểm a 17/2025/TT-BNNMT",
+       "trich_yeu": "a) Bãi bỏ Chương II (Điều 10 đến Điều 19) Thông tư số 48/2013/TT-BNNPTNT được sửa đổi bởi khoản 10, khoản 11, khoản 12, khoản 13, khoản 14, khoản 15, khoản 16, khoản 17, khoản 18, khoản 19, điểm a khoản 37, điểm c khoản 45 Điều 2 Thông tư số 17/2024/TT-BNNPTNT;",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:48-2013-tt-bnnptnt:d:20",
@@ -142300,8 +142602,28 @@
      "trang_pdf": 18,
      "sha256_pdf": "1c7b07fde68da3ff81dec5d914c543c35c2a2ef856c511e053e00a9c67ce7c44",
      "van": "ad85ecc6b90da304411b778d62bdb6037edb5c1de84f5f480ec968acb02e2577",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "17/2025/TT-BNNMT",
+       "slug_nguon": "17-2025-tt-bnnmt",
+       "slug_dich": "48-2013-tt-bnnptnt",
+       "id_dieu_nguon": "vb:17-2025-tt-bnnmt:d:12",
+       "id_dieu_dich": "vb:48-2013-tt-bnnptnt:d:37",
+       "van_dieu_nguon": "d69034e0e860207cd80388c004f76b81d52a7ebcddfba9346495f6b499364a00",
+       "dieu_nguon": 12,
+       "khoan_nguon": 4,
+       "khoan_dich": "1",
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 13,
+       "can_cu": "Điều 12 khoản 4 điểm c 17/2025/TT-BNNMT",
+       "trich_yeu": "c) Bãi bỏ cụm từ “cấp Giấy chứng nhận ATTP” tại các khoản, điều sau: Điều 4, điểm a khoản 1 Điều 37, điểm đ khoản 1 Điều 41 Thông tư số 48/2013/TT-BNNPTNT được sửa đổi bởi khoản 5, khoản 17, khoản 36, khoản 42 Điều 2 Thông tư số 17/2024/TT-BNNPTNT;",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:48-2013-tt-bnnptnt:d:38:k:1",
@@ -142339,8 +142661,47 @@
      "noi_dung": "Điều 41. Cục Quản lý Chất lượng Nông lâm sản và Thủy sản 1. Trách nhiệm: a) Tổ chức thẩm xét hồ sơ, thẩm định Cơ sở, cấp Giấy chứng nhận ATTP và kiểm tra sau khi cấp Giấy chứng nhận ATTP; kiểm tra, cấp Chứng thư cho lô hàng thủy sản xuất khẩu trên phạm vi cả nước; b) Tổ chức đào tạo, tập huấn, hướng dẫn chuyên môn, nghiệp vụ cho lực lượng kiểm tra viên về thẩm xét hồ sơ, thẩm định Cơ sở, cấp Giấy chứng nhận ATTP và kiểm tra sau khi cấp Giấy chứng nhận ATTP; kiểm tra, cấp Chứng thư cho lô hàng thủy sản xuất khẩu; c) Lưu trữ đầy đủ hồ sơ có liên quan đến kết quả thẩm xét hồ sơ, thẩm định Cơ sở, cấp Giấy chứng nhận ATTP và kiểm tra sau khi cấp Giấy chứng nhận ATTP; kiểm tra, cấp Chứng thư cho lô hàng thủy sản xuất khẩu của các Cơ sở - đúng quy định; cung cấp hồ sơ, báo cáo đầy đủ và chính xác về các vấn đề liên quan đến hoạt động kiểm tra, chứng nhận ATTP thủy sản xuất khẩu khi Bộ Nông nghiệp và Phát triển nông thôn yêu cầu; d) Chịu trách nhiệm về kết quả kiểm tra, chứng nhận ATTP thủy sản xuất khâu; đ) Giải quyết các khiếu nại, tố cáo của Chủ hàng đối với việc kiểm tra, chứng nhận ATTP thủy sản xuất khẩu theo quy định; e) Bảo mật thông tin liên quan đến bí mật sản xuất, kinh doanh của các Cơ sở được kiểm tra, chứng nhận ATTP thủy sản xuất khẩu; g) Công bố và cập nhật Danh sách các Cơ sở tham gia Chương trình chứng nhận thủy sản xuất khẩu theo từng thị trường, Danh sách ưu tiên theo quy định tại Thông tư này; h) Báo cáo Bộ Nông nghiệp ' và Phát triển nông thôn cập nhật Danh mục các thị trường mà Cơ quan thẩm quyền nước nhập khẩu có yêu cầu Cục Quản lý Chất lượng Nông lâm sản và Thủy sản kiểm tra, cấp Chứng thư cho lô hàng xuất khẩu theo quy định tại Thông tư này; i) Cập nhật các quy định, quy chuẩn kỹ thuật của Việt Nam và nước nhập khẩu về điều kiện bảo đảm ATTP thủy sản thông báo đến các Cơ sở, Chủ hàng; các cơ quan, tổ chức có liên quan để thống nhất áp dụng. 2. Quyền hạn: a) Thẩm định, cấp và thu hồi Giấy chứng nhận ATTP cho các Co sở được kiểm tra; xử lý đối với các trường hợp Cơ sở vi phạm quy định tại Thông tư này theo đúng thẩm quyền và quy định của pháp luật; b) Kiểm tra, cấp Chứng thư cho lô hàng xuất khẩu theo quy định tại Thông tư này; từ chối việc kiểm tra, cấp Chứng thư trong trường hợp Chủ hàng không thực hiện đầy đủ trách nhiệm theo quy định nêu tại khoản 1 Điều 38 Thông tư này; c) Yêu cầu các Cơ sở được kiểm tra, thẩm định thực hiện khắc phục các sai lỗi về điều kiện bảo đảm ATTP đã nêu trong biên bản kiểm tra; điều tra nguyên nhân, thiết lập biện pháp khắc phục và báo cáo kết quả thực hiện các biện pháp khắc phục đối với các Cơ sở có lô hàng bị Cơ quan kiểm tra và Cơ quan thẩm quyền của nước nhập khẩu cảnh báo vi phạm về ATTP theo quy định tại Thông tư này; d) Thông báo đưa ra khỏi Danh sách các Cơ sở tham gia Chương trình chứng nhận thủy sản xuất khẩu theo từng thị trường xuất khẩu hoặc tạm dừng cấp Chứng thư đối với Cơ sở không đủ điều kiện bảo đảm ATTP qui định tại khoản 2 Điều 21, khoản 1 Điều 26 Thông tư này; đ) Đề nghị Cơ quan có thẩm quyền xử lý các tổ chức, cá nhân vi phạm quy định của Thông tư này theo quy định của pháp luật.",
      "sha256_pdf": "1c7b07fde68da3ff81dec5d914c543c35c2a2ef856c511e053e00a9c67ce7c44",
      "van": "a22fd30ecacea160d721c0e22d2ba372ede6bab961b0409d9a8ab6360e2a52a9",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "17/2025/TT-BNNMT",
+       "slug_nguon": "17-2025-tt-bnnmt",
+       "slug_dich": "48-2013-tt-bnnptnt",
+       "id_dieu_nguon": "vb:17-2025-tt-bnnmt:d:12",
+       "id_dieu_dich": "vb:48-2013-tt-bnnptnt:d:41",
+       "van_dieu_nguon": "d69034e0e860207cd80388c004f76b81d52a7ebcddfba9346495f6b499364a00",
+       "dieu_nguon": 12,
+       "khoan_nguon": 4,
+       "khoan_dich": "1",
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 13,
+       "can_cu": "Điều 12 khoản 4 điểm c, đ 17/2025/TT-BNNMT",
+       "trich_yeu": "c) Bãi bỏ cụm từ “cấp Giấy chứng nhận ATTP” tại điểm đ khoản 1 Điều 41; đ) Bãi bỏ cụm từ “cấp, thu hồi Giấy chứng nhận ATTP” tại điểm a và điểm c khoản 1 Điều 41 Thông tư số 48/2013/TT-BNNPTNT được sửa đổi bởi khoản 42 Điều 2 Thông tư số 17/2024/TT-BNNPTNT.",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      },
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "17/2025/TT-BNNMT",
+       "slug_nguon": "17-2025-tt-bnnmt",
+       "slug_dich": "48-2013-tt-bnnptnt",
+       "id_dieu_nguon": "vb:17-2025-tt-bnnmt:d:12",
+       "id_dieu_dich": "vb:48-2013-tt-bnnptnt:d:41",
+       "van_dieu_nguon": "d69034e0e860207cd80388c004f76b81d52a7ebcddfba9346495f6b499364a00",
+       "dieu_nguon": 12,
+       "khoan_nguon": 4,
+       "khoan_dich": "2",
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 13,
+       "can_cu": "Điều 12 khoản 4 điểm đ 17/2025/TT-BNNMT",
+       "trich_yeu": "đ) Bãi bỏ cụm từ “cấp, thu hồi Giấy chứng nhận ATTP” tại các khoản, điều sau: điểm a và điểm c khoản 1 Điều 41, điểm a khoản 2 Điều 41 Thông tư số 48/2013/TT-BNNPTNT được sửa đổi bởi khoản 42 Điều 2 Thông tư số 17/2024/TT-BNNPTNT.",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:48-2013-tt-bnnptnt:d:42",

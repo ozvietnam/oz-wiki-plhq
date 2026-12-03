@@ -45897,6 +45897,24 @@
       "nhanh": [
         "kiem-tra-chuyen-nganh/bnnmt"
       ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "48/2013/TT-BNNPTNT",
+            "pham_vi": "Sửa đổi, bổ sung khoản 1 Điều 1, khoản 1 Điều 2 và khoản 1 Điều 5 Thông tư số 48/2013/TT-BNNPTNT được sửa đổi, bổ sung tại Thông tư số 17/2024/TT-BNNPTNT (phạm vi hồ sơ, thủ tục, thẩm quyền cấp chứng nhận ATTP, kiểm dịch hoặc giấy chứng nhận liên quan đối với lô hàng thực phẩm thủy sản, thực phẩm phối chế, hỗn hợp nhiều thành phần; thẩm quyền Cục Chất lượng, Chế biến và Phát triển thị trường cùng các Chi cục khu vực Trung Bộ, Nam Bộ lập, đăng ký, bổ sung Danh sách xuất khẩu)",
+            "tu_ngay": "2025-07-01",
+            "can_cu": "Điều 12 khoản 1, khoản 2, khoản 3 và Điều 13 Thông tư số 17/2025/TT-BNNMT"
+          }
+        ],
+        "bai_bo": [
+          {
+            "so_hieu": "48/2013/TT-BNNPTNT",
+            "pham_vi": "Bãi bỏ Chương II, Mẫu Giấy chứng nhận cơ sở đủ điều kiện an toàn thực phẩm tại Phụ lục VI, và các cụm từ \"cấp Giấy chứng nhận ATTP\", \"phí, lệ phí thẩm định cấp Giấy chứng nhận ATTP\", \"cấp, thu hồi Giấy chứng nhận ATTP\" tại Điều 4, Điều 9, điểm a khoản 1 Điều 37, điểm a, c, đ khoản 1 và điểm a khoản 2 Điều 41 Thông tư số 48/2013/TT-BNNPTNT được sửa đổi, bổ sung tại Thông tư số 17/2024/TT-BNNPTNT",
+            "tu_ngay": "2025-07-01",
+            "can_cu": "Điều 12 khoản 4 điểm a, b, c, d, đ và Điều 13 Thông tư số 17/2025/TT-BNNMT"
+          }
+        ]
+      },
       "nguon": [
         {
           "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214091",
@@ -45971,7 +45989,7 @@
       "toan_van": "raw/download/datafiles.chinhphu.vn/17-2025-tt-bnnmt.pdf",
       "ghi_chu": "Quy định về phân cấp quản lý nhà nước trong lĩnh vực quản lý chất lượng nông lâm sản và thủy sản.",
       "slug": "17-2025-tt-bnnmt",
-      "van": "355f1d2bfefdc2c85aae51a17e2b8e211662ece5928616ef9749c09a6a7aa34b",
+      "van": "394de367ed9a6dfcdae35a5d4b064780c10ca169b77e4a3606e35070476ea866",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -128432,9 +128450,27 @@
         ],
         "bi_sua_doi_boi": [
           {
+            "tu": "17/2025/TT-BNNMT",
+            "quan_he": "sua_doi",
+            "so_hieu": "48/2013/TT-BNNPTNT",
+            "pham_vi": "Sửa đổi, bổ sung khoản 1 Điều 1, khoản 1 Điều 2 và khoản 1 Điều 5 Thông tư số 48/2013/TT-BNNPTNT được sửa đổi, bổ sung tại Thông tư số 17/2024/TT-BNNPTNT (phạm vi hồ sơ, thủ tục, thẩm quyền cấp chứng nhận ATTP, kiểm dịch hoặc giấy chứng nhận liên quan đối với lô hàng thực phẩm thủy sản, thực phẩm phối chế, hỗn hợp nhiều thành phần; thẩm quyền Cục Chất lượng, Chế biến và Phát triển thị trường cùng các Chi cục khu vực Trung Bộ, Nam Bộ lập, đăng ký, bổ sung Danh sách xuất khẩu)",
+            "tu_ngay": "2025-07-01",
+            "can_cu": "Điều 12 khoản 1, khoản 2, khoản 3 và Điều 13 Thông tư số 17/2025/TT-BNNMT"
+          },
+          {
             "tu": "32/2022/TT-BNNPTNT",
             "quan_he": "sua_doi",
             "so_hieu": "48/2013/TT-BNNPTNT"
+          }
+        ],
+        "bi_bai_bo_boi": [
+          {
+            "tu": "17/2025/TT-BNNMT",
+            "quan_he": "bai_bo",
+            "so_hieu": "48/2013/TT-BNNPTNT",
+            "pham_vi": "Bãi bỏ Chương II, Mẫu Giấy chứng nhận cơ sở đủ điều kiện an toàn thực phẩm tại Phụ lục VI, và các cụm từ \"cấp Giấy chứng nhận ATTP\", \"phí, lệ phí thẩm định cấp Giấy chứng nhận ATTP\", \"cấp, thu hồi Giấy chứng nhận ATTP\" tại Điều 4, Điều 9, điểm a khoản 1 Điều 37, điểm a, c, đ khoản 1 và điểm a khoản 2 Điều 41 Thông tư số 48/2013/TT-BNNPTNT được sửa đổi, bổ sung tại Thông tư số 17/2024/TT-BNNPTNT",
+            "tu_ngay": "2025-07-01",
+            "can_cu": "Điều 12 khoản 4 điểm a, b, c, d, đ và Điều 13 Thông tư số 17/2025/TT-BNNMT"
           }
         ]
       }
