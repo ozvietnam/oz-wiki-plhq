@@ -65,7 +65,7 @@ Danh mục được chia làm 2 nhóm sinh vật gây hại (liệt kê theo tê
 
 1. **Phân biệt với danh mục vật thể thuộc diện kiểm dịch theo mã HS:** `04/2023/TT-BNNPTNT` chỉ ban hành **Danh mục 117 đối tượng sinh vật gây hại** (căn cứ giám định mẫu vật trong quá trình kiểm dịch thực vật tại `[[concepts/kiem-dich-dong-thuc-vat]]`). Danh mục vật thể phải kiểm dịch thực vật gắn mã HS và thủ tục kiểm dịch được quy định ở các văn bản liên quan như `[[sources/33-2014-tt-bnnptnt]]` và hệ thống văn bản hợp nhất/quản lý chuyên ngành `[[concepts/ktcl-bnnmt-2026]]`.
 2. **Cập nhật tên cơ quan chuyên môn từ `01/07/2025` (`[[sources/12-2025-tt-bnnmt]]`):** Cơ quan chủ quản chuyển sang **Bộ Nông nghiệp và Môi trường**, cơ quan chuyên ngành là **Cục Trồng trọt và Bảo vệ thực vật** (xem thêm `[[concepts/co-quan-tiep-nhan-sau-sap-nhap]]`).
-3. **Văn bản hợp nhất (`[[sources/100-2026-vbhn-tt-bnnmt]]`):** Nội dung `04/2023/TT-BNNPTNT` đã được hợp nhất cùng sửa đổi của `[[sources/12-2025-tt-bnnmt]]` trong Văn bản hợp nhất `100/VBHN-BNNMT` ngày `20/10/2026`.
+3. **Văn bản hợp nhất (`[[sources/100-2026-vbhn-tt-bnnmt]]`):** Nội dung `04/2023/TT-BNNPTNT` đã được hợp nhất cùng sửa đổi của `[[sources/12-2025-tt-bnnmt]]` trong Văn bản hợp nhất `100/2026/VBHN-TT-BNNMT` ngày `20/10/2026`.
 
 ## Nguồn gốc & Kiểm chứng tệp gốc
 
