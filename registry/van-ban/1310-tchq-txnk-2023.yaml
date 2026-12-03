@@ -1,0 +1,32 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 1310/TCHQ-TXNK
+so_hieu_khac:
+  - 1310/2023/TCHQ-TXNK
+  - 1310/TCHQ-TXNK/2023
+loai: CONG_VAN
+ten: Về việc xác định mã HS và thuế suất đối với mặt hàng xe sát xi chạy trong phạm vi hẹp
+co_quan: TCHQ
+ngay_ban_hanh: '2023-03-24'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - phan-loai-hs/thong-bao-phan-loai
+  - hai-quan/so-tay-nghiep-vu
+quan_he:
+  huong_dan:
+    - 31/2022/TT-BTC
+nguon:
+  - url: https://thuvienphapluat.vn/cong-van/Xuat-nhap-khau/Cong-van-1310-TCHQ-TXNK-2023-xac-dinh-ma-HS-xe-sat-xi-chay-trong-pham-vi-hep-560754.aspx
+    truy_cap: '2026-12-03'
+  - url: https://vbpl.ts24.com.vn/support/solutions/articles/16000153938-c%C3%B4ng-v%C4%83n-1310-tchq-txnk-ng%C3%A0y-24-03-2023-x%C3%A1c-%C4%91%E1%BB%8Bnh-m%C3%A3-hs-v%C3%A0-thu%E1%BA%BF-su%E1%BA%A5t-%C4%91%E1%BB%91i-v%E1%BB%9Bi-m%E1%BA%B7t-h%C3%A0ng-xe-s%C3%A1t-xi-ch%E1%BA%A1y-t
+    truy_cap: '2026-12-03'
+xac_minh:
+  muc: NGUON_B
+  pham_vi: Công văn số 1310/TCHQ-TXNK ban hành ngày 24-03-2023 của Tổng cục Hải quan hướng dẫn xác định mã số HS và thuế suất đối với mặt hàng xe sát xi có buồng lái gắn động cơ chạy trong phạm vi hẹp (khu vực mỏ, không tham gia giao thông đường quốc lộ, xem xét phân loại nhóm 87.04 căn cứ Giấy chứng nhận của Cục Đăng kiểm Việt Nam); xác minh chéo qua nguồn bậc B (thuvienphapluat.vn, vbpl.ts24.com.vn).
+  hieu_luc_da_doi_chieu: false
+  ngay: '2026-12-03'
+  boi: antigravity@ozvietnam
+  chan:
+    ma: THIEU_PDF_A
+    ngay: '2026-12-03'
+    viec_tiep: Công văn hướng dẫn phân loại của Tổng cục Hải quan ngày 24-03-2023; chờ thu thập tệp PDF gốc trên files.customs.gov.vn.
+ghi_chu: 'Đáp ứng nhu cầu tra cứu thực tế (#844). Công văn mới nhất mang ký hiệu 1310/TCHQ-TXNK (ngày 24-03-2023 về xe sát xi chạy trong phạm vi hẹp); công văn cùng ký hiệu ban hành năm 2018 về máy công trình được tách riêng tại 1310-tchq-txnk-2018.yaml (1310/TCHQ-TXNK/2018).'

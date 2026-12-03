@@ -1,0 +1,29 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 33/2023/TT-BCT
+so_hieu_khac:
+  - QCVN 12-21:2023/BCT
+loai: THONG_TU
+ten: Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - kíp nổ vi sai phi điện trên mặt dùng cho lộ thiên, mỏ hầm lò, công trình ngầm không có khí bụi nổ
+co_quan: BCT
+ngay_ban_hanh: '2023-12-21'
+hieu_luc_tu: '2024-07-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bct
+quan_he:
+  huong_dan:
+    - 68/2006/QH11
+    - 05/2007/QH12
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=209384
+    truy_cap: '2026-12-03'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/33-bct.pdf
+    truy_cap: '2026-12-03'
+toan_van: raw/download/datafiles.chinhphu.vn/33-2023-tt-bct.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=209384) và đọc trực tiếp trang 1–3 bản PDF ký số 33-bct.pdf (24 trang, SHA-256 9bd0ed8f464b46dfc35783659d966c51b7a4a7d39e1feaa4e42d5a46015b247d, Thứ trưởng Nguyễn Sinh Nhật Tân ký ngày 21-12-2023): Điều 1 ban hành QCVN 12-21:2023/BCT; Điều 2 khoản 1 và khoản 2 quy định Thông tư và QCVN 12-21:2023/BCT có hiệu lực từ ngày 01-07-2024; khoản 3 Điều 2 quy định chuyển tiếp đối với sản phẩm kíp nổ vi sai phi điện trên mặt đã công bố hợp quy theo QCVN 07:2012/BCT trước ngày 01-07-2024. Đối chiếu tình trạng hiện tại trên vanban.chinhphu.vn: đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-03'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Đáp ứng nhu cầu tra cứu thực tế (#847). Ban hành QCVN 12-21:2023/BCT về an toàn sản phẩm vật liệu nổ công nghiệp - kíp nổ vi sai phi điện trên mặt (mã HS 3603.40.00); lưu ý Thông tư về kiểm tra, xác định xuất xứ hàng hóa XNK của Bộ Tài chính là 33/2023/TT-BTC (33-2023-tt-btc.yaml).'

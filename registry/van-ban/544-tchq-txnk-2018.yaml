@@ -1,0 +1,29 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 544/TCHQ-TXNK
+so_hieu_khac:
+  - 544/2018/TCHQ-TXNK
+  - 544/TCHQ-TXNK/2018
+loai: CONG_VAN
+ten: V/v phân loại Loa kéo di động
+co_quan: TCHQ
+ngay_ban_hanh: '2018-01-26'
+hieu_luc_tu: '2018-01-26'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - phan-loai-hs/thong-bao-phan-loai
+  - hai-quan/so-tay-nghiep-vu
+nguon:
+  - url: https://www.customs.gov.vn/index.jsp?pageId=3&id=52886&cid=1294
+    truy_cap: '2026-12-03'
+  - url: https://files.customs.gov.vn/CustomsCMS/TP_HO_CHI_MINH/2020/Web/Data/DocumentAttachments/544-TCHQ-TXNK.pdf
+    truy_cap: '2026-12-03'
+  - url: https://thuvienphapluat.vn/cong-van/Xuat-nhap-khau/Cong-van-544-TCHQ-TXNK-2018-phan-loai-mat-hang-Loa-keo-di-dong-374101.aspx
+    truy_cap: '2026-12-03'
+toan_van: raw/download/files.customs.gov.vn/544-tchq-txnk.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn bản PDF ký gốc có dấu đỏ trên Cổng Hải quan (files.customs.gov.vn/CustomsCMS/TP_HO_CHI_MINH/2020/Web/Data/DocumentAttachments/544-TCHQ-TXNK.pdf, id=52886, 1 trang, SHA-256 59f703966dbe34b41d3cfecd25af2dc4196f3304ce99c4bd7dedf6b82d36a4a2, Phó Cục trưởng Cục Thuế XNK Trịnh Mạc Linh ký ngày 26-01-2018): phúc đáp Công văn 3978/HQHCM-TXNK ngày 27-12-2017 của Cục Hải quan TP. Hồ Chí Minh, hướng dẫn phân loại mặt hàng Loa kéo di động (bộ tăng âm điện tích hợp chức năng xử lý âm thanh, Bluetooth, thu Radio FM, micro không dây, bình ắc quy 12VDC, công suất dưới 240W) vào nhóm 85.18, phân nhóm 8518.50 (- Bộ tăng âm điện), mã số 8518.50.90 (- - Loại khác). Đối chiếu trên customs.gov.vn và thuvienphapluat.vn: chưa có văn bản bãi bỏ hoặc thay thế, tiếp tục được dẫn chiếu thống nhất tại các công văn hướng dẫn sau (2746/TCHQ-TXNK, 2437/TCHQ-TXNK).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-03'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Đáp ứng nhu cầu tra cứu thực tế (#849). Hướng dẫn phân loại mặt hàng Loa kéo di động (bộ tăng âm điện tích hợp Bluetooth, Radio FM, micro không dây, ắc quy 12VDC) vào mã HS 8518.50.90.'

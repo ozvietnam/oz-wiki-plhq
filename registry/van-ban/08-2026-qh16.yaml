@@ -1,0 +1,45 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 08/2026/QH16
+so_hieu_khac:
+  - 8/2026/QH16
+loai: LUAT
+ten: Luật sửa đổi, bổ sung một số điều của Luật Cơ quan đại diện nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài
+co_quan: QH
+ngay_ban_hanh: '2026-04-23'
+hieu_luc_tu: '2026-07-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - bo-may
+nguon:
+  - url: https://congbao.chinhphu.vn/van-ban/luat-so-08-2026-qh16-469535.htm
+    truy_cap: '2026-12-03'
+  - url: https://congbaocdn.chinhphu.vn/180507251028987904/2026/5/27/469535-1779329456_v1_1779843271_signed.pdf
+    truy_cap: '2026-12-03'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=218101
+    truy_cap: '2026-12-03'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/08-qh.signed.pdf
+    truy_cap: '2026-12-03'
+toan_van: raw/download/congbaocdn.chinhphu.vn/08-2026-qh16.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đọc toàn văn PDF Công báo số 286 ngày 27-05-2026 (469535-1779329456_v1_1779843271_signed.pdf, 8 trang lớp chữ, SHA-256 9a3f9657c3184a9297645f455ec014df6103ea3e83371ddeaab198881b0034ca) và đối chiếu vanban.chinhphu.vn (docid=218101): Quốc hội khóa XVI thông qua ngày 23-04-2026 (Chủ tịch Quốc hội Trần Thanh Mẫn ký); Điều 1 sửa đổi, bổ sung một số điều của Luật Cơ quan đại diện nước CHXHCN Việt Nam ở nước ngoài số 33/2009/QH12 (đã sửa bởi Luật 19/2017/QH14), gồm chức năng hỗ trợ xác minh tư cách pháp nhân doanh nghiệp nước ngoài, xúc tiến thương mại, bộ phận phụ trách kinh tế - thương mại và nhiệm vụ lãnh sự; Điều 2 khoản 1 quy định có hiệu lực thi hành từ ngày 01-07-2026 (khoản 2 sửa đổi khoản 11 Điều 8 Luật 49/2019/QH14). Đối chiếu tình trạng hiện tại trên Công báo và vanban.chinhphu.vn: đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-03'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      khoan: 1
+      noi_dung: 2. Cung cấp thông tin, giới thiệu tình hình, khả năng và nhu cầu hợp tác giữa doanh nghiệp Việt Nam và doanh nghiệp của quốc gia tiếp nhận; hỗ trợ xác minh thông tin liên quan đến hoạt động kinh tế và tư cách pháp nhân của doanh nghiệp tại quốc gia tiếp nhận khi có yêu cầu; hỗ trợ doanh nghiệp Việt Nam phát triển và hoạt động tại quốc gia tiếp nhận; chủ động dự báo về chính sách kinh tế, thương mại và biện pháp mà phía nước ngoài có thể áp dụng đối với Nhà nước, doanh nghiệp Việt Nam.
+      trang_pdf: 1
+      sha256_pdf: 9a3f9657c3184a9297645f455ec014df6103ea3e83371ddeaab198881b0034ca
+    - dieu: 1
+      khoan: 2
+      noi_dung: 1. Bảo hộ lãnh sự đối với lợi ích của Nhà nước, quyền và lợi ích hợp pháp của công dân, pháp nhân, doanh nghiệp Việt Nam và thực hiện các nhiệm vụ lãnh sự được quy định tại Điều này trên cơ sở tuân thủ pháp luật Việt Nam, pháp luật của quốc gia tiếp nhận và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam và quốc gia tiếp nhận là thành viên, phù hợp với pháp luật, thông lệ quốc tế.
+      trang_pdf: 2
+      sha256_pdf: 9a3f9657c3184a9297645f455ec014df6103ea3e83371ddeaab198881b0034ca
+    - dieu: 2
+      khoan: 1
+      noi_dung: 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026.
+      trang_pdf: 8
+      sha256_pdf: 9a3f9657c3184a9297645f455ec014df6103ea3e83371ddeaab198881b0034ca
+ghi_chu: 'Đáp ứng nhu cầu tra cứu thực tế (#857, biến thể 8/2026/QH16). Quy định chức năng cơ quan đại diện Việt Nam ở nước ngoài về hỗ trợ xác minh tư cách pháp nhân doanh nghiệp nước ngoài, xúc tiến thương mại và công tác lãnh sự.'
