@@ -10,6 +10,10 @@ nhanh:
   - xu-phat
   - kiem-tra-chuyen-nganh/kiem-dich
 quan_he:
+  huong_dan:
+    - 15/2012/QH13
+    - 41/2013/QH13
+    - 79/2015/QH13
   sua_doi:
     - 90/2017/NĐ-CP
   bai_bo:
@@ -28,10 +32,11 @@ xac_minh:
   pham_vi: >-
     Đối chiếu Công báo Chính phủ (bản PDF có lớp chữ), VBHN 02/VBHN-BNNPTNT (2022) và các
     Nghị định thay thế năm 2023-2026. Điều 2 (sửa đổi 90/2017/NĐ-CP) bị bãi bỏ từ 01/08/2026
-    theo Điều 50 khoản 3 điểm a Nghị định 204/2026/NĐ-CP; Điều 1 (sửa đổi 31/2016/NĐ-CP,
-    trước đó sửa bởi 31/2023/NĐ-CP) hết hiệu lực từ 05/08/2026 theo Điều 52 khoản 2 Nghị định
-    214/2026/NĐ-CP -> toàn bộ Nghị định 04/2020/NĐ-CP đã hết hiệu lực. Các văn bản 31/2016/NĐ-CP,
-    31/2023/NĐ-CP, 204/2026/NĐ-CP, 214/2026/NĐ-CP chưa có trong sổ nên không đưa vào quan_he.
+    theo Điều 50 khoản 3 điểm a Nghị định 204/2026/NĐ-CP (ngày 11/06/2026); Điều 1 (sửa đổi
+    31/2016/NĐ-CP, trước đó sửa bởi 31/2023/NĐ-CP) hết hiệu lực từ 05/08/2026 theo Điều 52
+    khoản 2 Nghị định 214/2026/NĐ-CP (ngày 18/06/2026) -> toàn bộ Nghị định 04/2020/NĐ-CP đã
+    hết hiệu lực. Các văn bản 18/2017/QH14, 31/2016/NĐ-CP, 31/2023/NĐ-CP, 204/2026/NĐ-CP,
+    214/2026/NĐ-CP chưa có trong sổ nên không đưa vào quan_he.
   hieu_luc_da_doi_chieu: true
   ngay: '2026-12-03'
   boi: antigravity@ozvietnam

@@ -37,6 +37,7 @@ xac_minh:
   boi: antigravity@ozvietnam
   dieu_khoan:
     - dieu: 1
+      khoan: 2
       noi_dung: |-
         2. Hồ sơ, thủ tục và thâm quyền kiểm tra, cấp giấy chứng nhận an toàn thực
         phẩm đối với thực phẩm thủy sản xuất khẩu (sau đây gọi là Chứng thư) vào các thị
@@ -70,6 +71,7 @@ xac_minh:
         của Cục Quản lý Chất lượng Nông lâm sản và Thủy sản.
       trang_pdf: 2
     - dieu: 23
+      khoan: 1
       noi_dung: |-
         Điều 23. Hình thức chứng nhận đối với lô hàng xuất khẩu
 
@@ -105,16 +107,21 @@ xac_minh:
         quan kiểm tra, chứng nhận phát hiện có vi phạm về ATTP;
       trang_pdf: 12
     - dieu: 25
+      khoan: 2
       noi_dung: |-
         2. Chứng thư chỉ có giá trị đối với lô hàng được vận chuyển, bảo quản trong
 
         điều kiện không làm thay đổi nội dung đã được chứng nhận về ATTP.
-
+      trang_pdf: 12
+    - dieu: 25
+      khoan: 3
+      noi_dung: |-
         3. Chứng thư có nội dung, hình thức phù hợp với yêu cầu của thị trường nhập
         khẩu tương ứng và được đánh số theo quy định tại Phụ lục XI ban hành kèm theo
         Thông tư này.
       trang_pdf: 12
     - dieu: 28
+      khoan: 1
       noi_dung: |-
         Điều 28. Đăng ký, cấp Chứng thư
         1. Đăng ký cấp Chứng thư:
@@ -146,6 +153,7 @@ xac_minh:
         trước thời điểm dự kiến xuất khẩu.
       trang_pdf: 15
     - dieu: 31
+      khoan: 2
       noi_dung: |-
         2. Trường hợp kết quả kiểm nghiệm lô hàng không đáp ứng quy định ATTP:
 
@@ -158,6 +166,7 @@ xac_minh:
         hành kèm theo Thông tư này.
       trang_pdf: 16
     - dieu: 38
+      khoan: 1
       noi_dung: |-
         Điều 38. Chú hàng hoặc cơ sở sản xuất lô hàng xuất khẩu
 
@@ -174,6 +183,7 @@ xac_minh:
         ghi nhãn so với nội dung đã đăng ký và được kiểm tra, cấp Chứng thu cho lô hang;
       trang_pdf: 19
     - dieu: 43
+      khoan: 1
       noi_dung: |-
         Điều 43. Phòng kiểm nghiệm
         1. Trách nhiệm:

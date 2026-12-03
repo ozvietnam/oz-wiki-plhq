@@ -23,7 +23,7 @@ xac_minh:
   muc: NGUON_A
   pham_vi: >-
     Đối chiếu Công báo Chính phủ (bản PDF có lớp chữ), VBHN 02/VBHN-BNNPTNT (2022) và
-    Nghị định 204/2026/NĐ-CP (ngày 20/07/2026, hiệu lực 01/08/2026). Theo Điều 50 khoản 2
+    Nghị định 204/2026/NĐ-CP (ngày 11/06/2026, hiệu lực 01/08/2026). Theo Điều 50 khoản 2
     Nghị định 204/2026/NĐ-CP, Nghị định 90/2017/NĐ-CP (đã được sửa đổi bởi 04/2020/NĐ-CP,
     14/2021/NĐ-CP, 07/2022/NĐ-CP) hết hiệu lực toàn bộ kể từ ngày 01/08/2026. Nghị định có
     bãi bỏ một phần 119/2013/NĐ-CP và 41/2017/NĐ-CP (chưa có trong sổ nên không đưa vào
@@ -167,6 +167,7 @@ xac_minh:
       trang_pdf: 42
       sha256_pdf: 3dcdf8618320d37d40a7341948d4ed95565313e3d4c188f3015d5e076ea0c34c
     - dieu: 52
+      khoan: 1
       noi_dung: |-
         Điều 52. Hiệu lực thi hành
         1. Nghị định này có hiệu lực thi hành kể từ ngày 15 tháng 9 năm 2017.

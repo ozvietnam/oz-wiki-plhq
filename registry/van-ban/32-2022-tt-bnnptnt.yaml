@@ -10,6 +10,14 @@ nhanh:
   - kiem-tra-chuyen-nganh/bnnmt
   - kiem-tra-chuyen-nganh/an-toan-thuc-pham
 quan_he:
+  huong_dan:
+    - 55/2010/QH12
+    - 05/2007/QH12
+    - 132/2008/NĐ-CP
+    - 15/2018/NĐ-CP
+    - 74/2018/NĐ-CP
+    - 13/2022/NĐ-CP
+    - 105/2022/NĐ-CP
   sua_doi:
     - 48/2013/TT-BNNPTNT
 nguon:
@@ -22,10 +30,12 @@ xac_minh:
   muc: NGUON_A
   pham_vi: >-
     Đối chiếu Công báo Chính phủ (bản PDF có lớp chữ), VBHN 02/VBHN-BNNPTNT (2023) và Thông tư
-    17/2024/TT-BNNPTNT (ngày 28/11/2024, hiệu lực 15/01/2025). Theo Điều 3 khoản 2 Thông tư
-    17/2024/TT-BNNPTNT, Thông tư 32/2022/TT-BNNPTNT hết hiệu lực toàn bộ kể từ ngày 15/01/2025.
-    Thông tư này cũng sửa đổi 38/2018/TT-BNNPTNT và bãi bỏ hiệu lực 02/2017/TT-BNNPTNT,
-    16/2018/TT-BNNPTNT (đều chưa có trong sổ cùng 17/2024/TT-BNNPTNT nên không đưa vào quan_he).
+    17/2024/TT-BNNPTNT (hiệu lực 15/01/2025). Theo Điều 3 khoản 2 Thông tư 17/2024/TT-BNNPTNT,
+    Thông tư 17/2024/TT-BNNPTNT "thay thế Thông tư số 32/2022/TT-BNNPTNT ngày 30/12/2022...
+    hết hiệu lực kể từ ngày Thông tư này có hiệu lực thi hành" từ ngày 15/01/2025.
+    Thông tư này cũng sửa đổi 38/2018/TT-BNNPTNT, dẫn chiếu 86/2012/NĐ-CP và ghi nhận hết
+    hiệu lực 02/2017/TT-BNNPTNT, 16/2018/TT-BNNPTNT (đều chưa có trong sổ cùng 17/2024/TT-BNNPTNT
+    nên không đưa vào quan_he).
   hieu_luc_da_doi_chieu: true
   ngay: '2026-12-03'
   boi: antigravity@ozvietnam

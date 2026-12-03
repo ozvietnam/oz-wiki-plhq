@@ -12,6 +12,7 @@ quan_he:
     - 79/2015/QH13
     - 05/2007/QH12
     - 132/2008/NĐ-CP
+    - 199/2013/NĐ-CP
 nguon:
   - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/08/13-bnnptnt.signed.pdf
     trang_chu: https://vanban.chinhphu.vn
@@ -38,6 +39,7 @@ xac_minh:
   boi: antigravity@ozvietnam
   dieu_khoan:
     - dieu: 1
+      khoan: 1
       noi_dung: |-
         Điều 1. Phạm vi điều chính và đối tượng áp dụng
         1. Phạm vi điều chỉnh
@@ -76,6 +78,8 @@ xac_minh:
         quá cảnh lãnh thổ Việt Nam;
       trang_pdf: 28
     - dieu: 35
+      khoan: 2
+      diem: b
       noi_dung: |-
         b) Trong thời hạn 01 ngày làm việc, cơ quan kiểm tra xác nhận đơn đăng
         ký kiểm tra để làm thủ tục hải quan hoặc có văn bản trả lời nếu hồ so đăng ký
@@ -118,6 +122,7 @@ xac_minh:
         quyền ra quyết định thu hồi.
       trang_pdf: 33
     - dieu: 50
+      khoan: 2
       noi_dung: |-
         2. Thông tư này bãi bỏ các quy định sau:
 

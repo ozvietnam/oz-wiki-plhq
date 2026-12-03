@@ -8,6 +8,13 @@ tinh_trang: HET_HIEU_LUC_MOT_PHAN
 nhanh:
   - kiem-tra-chuyen-nganh/bnnmt
 quan_he:
+  huong_dan:
+    - 79/2015/QH13
+    - 132/2008/NĐ-CP
+    - 15/2017/NĐ-CP
+    - 43/2017/NĐ-CP
+    - 74/2018/NĐ-CP
+    - 154/2018/NĐ-CP
   sua_doi:
     - 13/2016/TT-BNNPTNT
   bai_bo:
@@ -28,12 +35,13 @@ xac_minh:
     (12/2020/TT-BNNPTNT, 13/2022/TT-BNNPTNT, 09/2024/TT-BNNPTNT, 09/2025/TT-BNNMT,
     15/2026/TT-BNNMT, 22/2026/TT-BNNMT); hợp nhất lần đầu cùng 13/2016 và 12/2020 tại
     02/VBHN-BNNPTNT (2021). Dẫn chiếu trong văn bản tới 35/2016/NĐ-CP, 123/2018/NĐ-CP,
-    154/2018/NĐ-CP, 28/2012/TT-BKHCN chưa có trong sổ nên không đưa vào quan_he.
+    28/2012/TT-BKHCN chưa có trong sổ nên không đưa vào quan_he.
   hieu_luc_da_doi_chieu: true
   ngay: '2026-12-03'
   boi: antigravity@ozvietnam
   dieu_khoan:
     - dieu: 1
+      khoan: 11
       noi_dung: |-
         11. Điều 34 được sửa đổi, bổ sung như sau:
         “Điều 34. Kiểm tra nhà nước về chất lượng thuốc thú y nhập khẩu

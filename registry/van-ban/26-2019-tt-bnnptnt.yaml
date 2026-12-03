@@ -8,6 +8,9 @@ tinh_trang: HET_HIEU_LUC_MOT_PHAN
 nhanh:
   - kiem-tra-chuyen-nganh/bnnmt
   - kiem-tra-chuyen-nganh/khung-chat-luong
+quan_he:
+  huong_dan:
+    - 15/2017/NĐ-CP
 nguon:
   - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2019/12/30422/29416-1-202053-5426-2019-tt-bnnptnt.pdf
     trang_chu: https://congbao.chinhphu.vn
@@ -78,6 +81,7 @@ xac_minh:
       trang_pdf: 4
       sha256_pdf: 658f57514fc97fbc1659d606d0359c9b48fb4e21dcbb04ee5cbd529f5701a69c
     - dieu: 12
+      khoan: 3
       noi_dung: |-
         3. Tổ chức, cá nhân nhập khẩu giống cây trồng có trách nhiệm:
         a) Cung cấp tờ khai hải quan, giấy chứng nhận xuất xứ nguồn gốc của lô giống
@@ -97,6 +101,7 @@ xac_minh:
       trang_pdf: 6
       sha256_pdf: 658f57514fc97fbc1659d606d0359c9b48fb4e21dcbb04ee5cbd529f5701a69c
     - dieu: 14
+      khoan: 1
       noi_dung: |-
         Điều 14. Hiệu lực thi hành
         1. Thông tư này có hiệu lực thi hành kể từ ngày 10 tháng 02 năm 2020.

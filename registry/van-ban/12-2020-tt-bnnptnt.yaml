@@ -12,6 +12,7 @@ quan_he:
     - 18/2018/TT-BNNPTNT
   huong_dan:
     - 79/2015/QH13
+    - 15/2017/NĐ-CP
     - 73/2018/NĐ-CP
 nguon:
   - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2020/11/32466/33327-1-20201101-110212-2020-tt-bnnptnt.pdf
@@ -33,6 +34,7 @@ xac_minh:
   boi: antigravity@ozvietnam
   dieu_khoan:
     - dieu: 1
+      khoan: 1
       noi_dung: |-
         Điều 1. Phạm vi điều chỉnh
         Thông tư này quy định về:
@@ -42,10 +44,16 @@ xac_minh:
       trang_pdf: 2
       sha256_pdf: ac1214fe459da81e95af8ddeee13e11bfeff45a2ffaf1d76c8e0cf46416314e4
     - dieu: 4
+      khoan: 6
       noi_dung: |-
         6. Giấy phép nhập khẩu thuốc thú y có chứa chất ma túy, tiền chất, nguyên liệu
         thuốc thú y có chứa chất ma túy được cấp cho từng lần nhập khẩu và có giá trị 12 tháng
         kể từ ngày cấp.
+      trang_pdf: 6
+      sha256_pdf: ac1214fe459da81e95af8ddeee13e11bfeff45a2ffaf1d76c8e0cf46416314e4
+    - dieu: 4
+      khoan: 7
+      noi_dung: |-
         7. Cơ sở nhập khẩu phải lưu trữ hồ sơ nhập khẩu thuốc thú y có chứa chất ma
         túy, tiền chất, nguyên liệu thuốc thú y có chứa chất ma túy dưới dạng văn bản giấy
         hoặc điện tử bao gồm:

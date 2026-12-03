@@ -10,6 +10,10 @@ nhanh:
   - xu-phat
   - kiem-tra-chuyen-nganh/kiem-dich
 quan_he:
+  huong_dan:
+    - 15/2012/QH13
+    - 41/2013/QH13
+    - 79/2015/QH13
   sua_doi:
     - 35/2019/NĐ-CP
     - 90/2017/NĐ-CP
@@ -20,7 +24,7 @@ quan_he:
       tu_ngay: '2022-01-10'
       can_cu: Điều 1 khoản 9 điểm d
     - so_hieu: 90/2017/NĐ-CP
-      pham_vi: khoản 6 Điều 28; điểm b khoản 3 Điều 31; khoản 6 Điều 35; điểm b khoản 2 Điều 36; khoản 4 Điều 38
+      pham_vi: khoản 6 Điều 32; điểm b khoản 3 Điều 33; khoản 6 Điều 35; điểm b khoản 2 Điều 36; khoản 4 Điều 38
       tu_ngay: '2022-01-10'
       can_cu: Điều 3 khoản 18 điểm a, khoản 19 điểm b, khoản 21 điểm b, khoản 22 điểm a, khoản 24 điểm b
     - so_hieu: 14/2021/NĐ-CP
@@ -39,14 +43,15 @@ xac_minh:
     Đối chiếu Công báo Chính phủ (bản PDF có lớp chữ) và bốn Nghị định mới thay thế năm 2026:
     Điều 1 (sửa 35/2019/NĐ-CP) hết hiệu lực từ 25/06/2026 theo Điều 40 khoản 2 Nghị định
     146/2026/NĐ-CP; Điều 3 (sửa 90/2017/NĐ-CP) bị bãi bỏ từ 01/08/2026 theo Điều 50 khoản 3
-    điểm b Nghị định 204/2026/NĐ-CP; Điều 2 (sửa 31/2016/NĐ-CP) hết hiệu lực từ 05/08/2026
-    theo Điều 52 khoản 2 Nghị định 214/2026/NĐ-CP; Điều 4 (sửa 14/2021/NĐ-CP) bị bãi bỏ từ
-    05/08/2026 theo Điều 42 khoản 2 Nghị định 211/2026/NĐ-CP. Toàn bộ 4 điều nội dung đã hết
-    hiệu lực từ 05/08/2026. Lưu ý trong quan_he: Điều 3 khoản 18 điểm a PDF in là bãi bỏ
-    khoản 6 Điều 32 (và khoản 19 điểm b bãi bỏ điểm b khoản 3 Điều 33; khoản 21 điểm b bãi bỏ
-    khoản 6 Điều 35; khoản 22 điểm a bãi bỏ điểm b khoản 2 Điều 36; khoản 24 điểm b bãi bỏ khoản 4
-    Điều 38); các nghị định 31/2016, 146/2026, 204/2026, 211/2026, 214/2026 chưa có trong sổ
-    nên không đưa vào quan_he.
+    điểm b Nghị định 204/2026/NĐ-CP (ngày 11/06/2026); Điều 2 (sửa 31/2016/NĐ-CP) hết hiệu lực
+    từ 05/08/2026 theo Điều 52 khoản 2 Nghị định 214/2026/NĐ-CP (ngày 18/06/2026); Điều 4 (sửa
+    14/2021/NĐ-CP) bị bãi bỏ từ 05/08/2026 theo Điều 42 khoản 2 Nghị định 211/2026/NĐ-CP (ngày
+    16/06/2026). Toàn bộ 4 điều nội dung đã hết hiệu lực từ 05/08/2026. Lưu ý trong quan_he:
+    Điều 3 khoản 18 điểm a PDF in là bãi bỏ khoản 6 Điều 32 (và khoản 19 điểm b bãi bỏ điểm b
+    khoản 3 Điều 33; khoản 21 điểm b bãi bỏ khoản 6 Điều 35; khoản 22 điểm a bãi bỏ điểm b khoản 2
+    Điều 36; khoản 24 điểm b bãi bỏ khoản 4 Điều 38); các luật/nghị định chưa có trong sổ (Luật
+    Lâm nghiệp, Luật Chăn nuôi, 31/2016, 146/2026, 204/2026, 211/2026, 214/2026/NĐ-CP) không
+    đưa vào quan_he.
   hieu_luc_da_doi_chieu: true
   ngay: '2026-12-03'
   boi: antigravity@ozvietnam
