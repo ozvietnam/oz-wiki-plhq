@@ -12,12 +12,18 @@ nhanh:
 quan_he:
   sua_doi:
     - so_hieu: 57/2022/NĐ-CP
+      pham_vi: Bổ sung 14 chất vào Danh mục II và 01 chất vào Danh mục III tại Phụ lục ban hành kèm theo Nghị định 57/2022/NĐ-CP
       tu_ngay: '2024-07-17'
+      can_cu: Điều 1 khoản 1 và khoản 2 Nghị định 90/2024/NĐ-CP
 nguon:
   - url: https://vanban.chinhphu.vn/?pageid=27160&docid=210694
     truy_cap: '2026-10-20'
   - url: https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-90-2024-nd-cp-42369.htm
     truy_cap: '2026-10-20'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/7/90nd.signed.pdf
+    truy_cap: '2026-12-03'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/7/42369/51055-1-2024885-88690-2024-nd-cp.pdf
+    truy_cap: '2026-12-03'
 xac_minh:
   muc: NGUON_A
   pham_vi: 'thẻ vanban.chinhphu.vn (docid=210694): ban hành 17-07-2024; hết hiệu lực từ 2026-01-19 do bị thay thế bởi 28/2026/NĐ-CP (nguyên văn Điều 3 khoản 2 NĐ 28/2026/NĐ-CP, OCR PDF ký số)'
@@ -25,4 +31,9 @@ xac_minh:
   ngay: '2026-11-14'
   boi: tho-bo-ba-01@ozvietnam
 ghi_chu: Sửa danh mục ban hành kèm NĐ 57/2022/NĐ-CP (bổ sung 15 chất). Bị bãi bỏ cùng NĐ 57/2022 từ 19-01-2026 theo Điều 3 khoản 2 NĐ 28/2026/NĐ-CP.
-tu_khoa: [ma-tuy, tien-chat]
+tu_khoa:
+  - ma-tuy
+  - tien-chat
+toan_van:
+  - raw/download/congbaocdn.chinhphu.vn/90-2024-nd-cp.pdf
+  - raw/download/datafiles.chinhphu.vn/90-2024-nd-cp.pdf

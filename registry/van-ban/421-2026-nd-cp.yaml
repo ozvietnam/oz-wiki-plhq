@@ -20,11 +20,13 @@ nguon:
     truy_cap: '2026-12-03'
   - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/421_2026_ndcp_26112026-signed.signed.pdf
     truy_cap: '2026-12-03'
-toan_van: raw/download/datafiles.chinhphu.vn/421-2026-nd-cp.pdf
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/421-2026-nd-cp.pdf
+  - raw/ocr/421-2026-nd-cp.ocr.txt
 xac_minh:
   muc: NGUON_A
   pham_vi: 'Đã đọc toàn văn PDF ký số bậc A trên datafiles.chinhphu.vn (421_2026_ndcp_26112026-signed.signed.pdf, 9 trang, SHA-256 bfd956244beaf5a321a7dbb99a6256b8ee1ff77f09b7eb3827ab504791afa07d, Phó Thủ tướng Nguyễn Văn Thắng ký ngày 26-11-2026) và đối chiếu thẻ vanban.chinhphu.vn (docid=220382): Điều 1 thay thế Phụ lục II kèm theo Nghị định 181/2025/NĐ-CP (đã sửa đổi, bổ sung bởi Nghị định 359/2025/NĐ-CP và Nghị định 144/2026/NĐ-CP); Điều 2 quy định có hiệu lực thi hành kể từ ngày 26-11-2026; Điều 3 quy định chuyển tiếp đối với hàng hóa xuất khẩu thuộc các nhóm hàng 76.01–76.06, 74.03–74.07, 74.11, 79.01–79.05, 80.01–80.03 đã thông quan trước ngày 26-11-2026 mà thời điểm xác định thuế GTGT theo khoản 1 Điều 15 NĐ 181/2025/NĐ-CP từ ngày 26-11-2026. Đối chiếu tình trạng hiện tại trên vanban.chinhphu.vn: đang còn hiệu lực.'
   hieu_luc_da_doi_chieu: true
   ngay: '2026-12-03'
   boi: antigravity@ozvietnam
-ghi_chu: 'Đáp ứng nhu cầu tra cứu thực tế (#855). Thay thế Phụ lục II Nghị định 181/2025/NĐ-CP về danh mục sản phẩm xuất khẩu là tài nguyên, khoáng sản khai thác đã chế biến thành sản phẩm khác (đưa một số nhóm nhôm, đồng, kẽm, thiếc ra khỏi Phụ lục II), có hiệu lực từ ngày 26-11-2026.'
+ghi_chu: Đáp ứng nhu cầu tra cứu thực tế (#855). Thay thế Phụ lục II Nghị định 181/2025/NĐ-CP về danh mục sản phẩm xuất khẩu là tài nguyên, khoáng sản khai thác đã chế biến thành sản phẩm khác (đưa một số nhóm nhôm, đồng, kẽm, thiếc ra khỏi Phụ lục II), có hiệu lực từ ngày 26-11-2026.

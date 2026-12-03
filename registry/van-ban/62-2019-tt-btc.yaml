@@ -26,4 +26,6 @@ xac_minh:
   ngay: '2026-12-01'
   boi: antigravity@ozvietnam
 ghi_chu: Đáp ứng nhu cầu tra cứu thực tế (#829). Đã hết hiệu lực từ 15-07-2023, bị thay thế bởi Thông tư 33/2023/TT-BTC.
-toan_van: raw/download/datafiles.chinhphu.vn/62-2019-tt-btc.pdf
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/62-2019-tt-btc.pdf
+  - raw/ocr/62-2019-tt-btc.ocr.txt

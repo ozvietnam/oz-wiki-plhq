@@ -23,6 +23,8 @@ nguon:
     truy_cap: '2026-11-22'
   - url: https://vbpl.vn/van-ban/chi-tiet/nghi-dinh-so-20-2019-nd-cp--134367
     truy_cap: '2026-11-22'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2019/2/28530/25997-1-2019267-26820-2019-nd-cp.pdf
+    truy_cap: '2026-12-03'
 xac_minh:
   muc: NGUON_A
   pham_vi: 'Đối chiếu Cổng TTĐT Chính phủ (docid=196292, 20.signed_01.pdf), Công báo Chính phủ (id=28530) và CSDLQG về VBPL (vbpl.vn ItemID=134367): Nghị định 20/2019/NĐ-CP ngày 21-02-2019 sửa đổi NĐ 140/2016/NĐ-CP, có hiệu lực từ 10-04-2019 và hết hiệu lực toàn bộ từ 01-03-2022 cùng NĐ 140/2016/NĐ-CP khi Nghị định 10/2022/NĐ-CP có hiệu lực.'
@@ -30,3 +32,6 @@ xac_minh:
   ngay: '2026-11-22'
   boi: ong-w15-nap-gap@ozvietnam
 ghi_chu: Đã hết hiệu lực toàn bộ từ 01-03-2022 (thay thế bởi Nghị định 10/2022/NĐ-CP); được nhắc cùng Thông tư 19/2019/TT-BTC và Thông tư 304/2016/TT-BTC về lệ phí trước bạ ô tô nhập khẩu.
+toan_van:
+  - raw/download/congbaocdn.chinhphu.vn/20-2019-nd-cp.pdf
+  - raw/download/datafiles.chinhphu.vn/20-2019-nd-cp.pdf
