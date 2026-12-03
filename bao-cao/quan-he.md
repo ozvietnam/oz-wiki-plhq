@@ -423,7 +423,7 @@ flowchart LR
   n_11_2024_TT_BTTTT -->|bãi bỏ Điều 2 và Điều 6 từ 2024-11-07| n_03_2015_TT_BTTTT
   n_11_2024_TT_BTTTT -->|bãi bỏ Điều 3; các điểm h, i, k và m khoản 1 Điều 6; cụm từ "góc dưới bên phải" tại điểm a khoản 1 Điều 7; điểm c khoản 1 Điều 7 từ 2024-11-07| n_05_2016_TT_BTTTT
   n_11_2024_TT_BTTTT -->|bãi bỏ Một số sản phẩm thuộc nhóm 2.1.2 (số thứ tự 01, 02, 03, 04, 05, 12, 13) tại Phụ lục số 02 (đã được sửa đổi, bổ sung bởi TT 20/2021/TT-BTTTT) từ 2024-11-07| n_09_2013_TT_BTTTT
-  n_111_2021_N__CP -->|sửa đổi| n_43_2017_N__CP
+  n_111_2021_N__CP -->|sửa đổi từ 2022-02-15| n_43_2017_N__CP
   n_111_2026_VBHN_TT_BNNMT -->|hợp nhất| n_15_2020_TT_BNNPTNT
   n_113_2017_N__CP -->|thay thế từ 2017-11-25| n_108_2008_N__CP
   n_113_2017_N__CP -->|thay thế từ 2017-11-25| n_26_2011_N__CP
@@ -545,7 +545,7 @@ flowchart LR
   n_78_2025_QH15 -->|sửa đổi| n_05_2007_QH12
   n_82_2022_N__CP -->|sửa đổi từ 2022-12-22| n_113_2017_N__CP
   n_8378_Q__BCA -->|thay thế từ 2025-10-14| n_6266_Q__BCA
-  n_90_2024_N__CP -->|sửa đổi từ 2024-07-17| n_57_2022_N__CP
+  n_90_2024_N__CP -->|sửa đổi Bổ sung 14 chất vào Danh mục II và 01 chất vào Danh mục III tại Phụ lục ban hành kèm theo Nghị định 57/2022/NĐ-CP từ 2024-07-17| n_57_2022_N__CP
   n_96_2023_N__CP -->|sửa đổi sửa đổi tên Chương IV; sửa đổi, bổ sung các Điều 12, 13, 14, 15, 16, 17, 18, 19, 20, 30 và bổ sung Điều 32a (riêng khoản 19 Điều 147 sửa đổi, bổ sung Điều 30 áp dụng từ 01/01/2026) từ 2024-01-01| n_98_2021_N__CP
   n_96_2023_N__CP -->|bãi bỏ Điều 11 từ 2024-01-01| n_155_2018_N__CP
   n_99_2026_VBHN_TT_BNNMT -->|hợp nhất| n_20_2021_TT_BNNPTNT
@@ -897,7 +897,7 @@ flowchart LR
   n_21_2025_N__CP -->|sửa đổi tên Điều 9 và khoản 1 Điều 9 (kéo dài Chương trình ưu đãi thuế công nghiệp hỗ trợ ô tô đến ngày 31/12/2027) từ 2025-02-10| n_26_2023_N__CP
   n_25_2026_NQ_CP -->|sửa đổi Kéo dài thời hạn áp dụng Nghị định số 72/2026/NĐ-CP từ ngày 01/05/2026 đến hết ngày 30/06/2026 (sau đó được Điều 1 Nghị quyết 43/2026/NQ-CP tiếp tục kéo dài đến hết ngày 31/12/2026) từ 2026-05-01| n_72_2026_N__CP
   n_25_2026_NQ_CP -->|sửa đổi Quy định mức thuế suất thuế nhập khẩu ưu đãi 0% đối với 3 mã hàng nguyên liệu sản xuất xăng, dầu: 2710.19.20 (Dầu thô đã tách phần nhẹ), 2710.19.89 (Dầu trung khác và các chế phẩm) và 2711.19.00 (Loại khác) từ 2026-05-01| n_26_2023_N__CP
-  n_26_2015_TT_BTC -->|sửa đổi| n_219_2013_TT_BTC
+  n_26_2015_TT_BTC -->|sửa đổi từ 2015-01-01| n_219_2013_TT_BTC
   n_26_2023_N__CP -->|bãi bỏ toàn bộ từ 2023-07-15| n_57_2020_N__CP
   n_346_2025_N__CP -->|thay thế toàn bộ từ 2026-01-01| n_53_2020_N__CP
   n_3830_Q__BKHCN -->|sửa đổi Hủy bỏ sản phẩm có mã HS 9405.11.99 tại Quyết định số 367/QĐ-BKHCN ngày 12-03-2024 từ 2025-11-21| n_367_Q__BKHCN

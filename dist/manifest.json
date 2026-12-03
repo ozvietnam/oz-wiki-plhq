@@ -13,8 +13,8 @@
   "tong_tep": 13,
   "tep": {
     "registry.json": {
-      "sha256": "ad585a3df39083aa93433c69295c708eb08f8680d437f113d5fd9f4cb2c39ecf",
-      "bytes": 9384060,
+      "sha256": "b21faf63033c42c69d7f1e5c9a1062477262bec979121c47259c312114a0d546",
+      "bytes": 9452242,
       "lop_du_lieu": "LUAT"
     },
     "hs-index.json": {
@@ -34,18 +34,18 @@
       }
     },
     "wiki-index.json": {
-      "sha256": "2f02cedd2bca6c57f494d8ded68c28b0f2e61b26326ed03cb7d688afc5342162",
-      "bytes": 1375739,
+      "sha256": "9b14c2e50afede7e71ae8f945abce9d84649b869240439acc69d0a827cacb267",
+      "bytes": 1375803,
       "lop_du_lieu": "BO_TRO"
     },
     "wiki-chunks.json": {
-      "sha256": "d478baf1299f24793cb705e3f15408abf3c7b4cafe5c72b472ce5b4d46e1568c",
-      "bytes": 10772828,
+      "sha256": "1f75dd0c6282a6a9b4d388e51c28bc9583b8fcbf4ad01cbad43f4b6964090150",
+      "bytes": 10772924,
       "lop_du_lieu": "BO_TRO"
     },
     "dieu-khoan.json": {
-      "sha256": "f509621fa66709038d68387cf8e436c58e0a8448b09de31280a702ea6cd6540c",
-      "bytes": 24724382,
+      "sha256": "6cf5db8cfb705a5923753d52c1a04bb757d3eb0994da944f856cd243e6f035d8",
+      "bytes": 25019823,
       "lop_du_lieu": "LUAT",
       "truong_lan": {
         "nguyen_van_nguon_a": "LUAT",
@@ -58,8 +58,8 @@
       "lop_du_lieu": "LUAT"
     },
     "chinh-sach-mo-ta.json": {
-      "sha256": "b6eb2062433935c6eb3dd0978e52bb87e955a5ae78b0aeb1707446b309de9a61",
-      "bytes": 49510,
+      "sha256": "a4e9ce8bc92f9d9815eb1d73056209a9f2889a69463eb1518673c6ba7f904a3e",
+      "bytes": 49518,
       "lop_du_lieu": "BO_TRO"
     },
     "xuat-xu-fta.json": {
@@ -78,13 +78,13 @@
       "lop_du_lieu": "LUAT"
     },
     "thuc-the.json": {
-      "sha256": "099fca713c123a352400a1d54ada9233d5744c631aab61aae3b4780d5c1f5bc1",
-      "bytes": 5395082,
+      "sha256": "280e436acdf253f49488507f140f72eaa8ca1d34f0df4a355ede59771d859882",
+      "bytes": 5498574,
       "lop_du_lieu": "RUT_TU_LUAT"
     },
     "do-thi-plhq.json": {
-      "sha256": "2c6e012c8c85d6dac34da61a132f8d6d362b5bd03ef175028901d26ae0d6e751",
-      "bytes": 10126688,
+      "sha256": "b4f39c9a4804582cbbddccfa0f28580b0722c74529339eff7257ae49aeae119d",
+      "bytes": 10335678,
       "lop_du_lieu": "RUT_TU_LUAT",
       "truong_lan": {
         "BAC_1_CONG_BO": "LUAT",
