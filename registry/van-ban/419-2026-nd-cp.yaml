@@ -15,14 +15,56 @@ nguon:
     truy_cap: '2026-12-03'
   - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/419_2026_ndcp_23112026-signed.signed.pdf
     truy_cap: '2026-12-03'
+  - url: https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-419-2026-nd-cp-471985/71388.htm
+    truy_cap: '2026-12-03'
+  - url: https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/2/471985-1795770344_v1_1796173236_signed.pdf
+    truy_cap: '2026-12-03'
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=220359) và đọc trực tiếp trang 1, trang 60–62 bản PDF ký số bậc A trên datafiles.chinhphu.vn (419_2026_ndcp_23112026-signed.signed.pdf, 62 trang, Phó Thủ tướng Phạm Gia Túc ký ngày 23-11-2026 theo đề nghị của Bộ trưởng Bộ Công Thương): gồm 4 Chương, 74 Điều; khoản 1 Điều 73 quy định Nghị định có hiệu lực thi hành từ ngày 15-01-2027; khoản 2 Điều 73 bãi bỏ các nội dung liên quan tới lĩnh vực khoáng sản tại Chương I, bãi bỏ Chương III, Chương IV của Nghị định 36/2020/NĐ-CP ngày 24-03-2020 (đã sửa đổi, bổ sung tại Nghị định 04/2022/NĐ-CP ngày 06-01-2022). Tại thời điểm đối chiếu (2026-12-03) văn bản chưa tới ngày có hiệu lực.'
+  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=220359), PDF ký số datafiles.chinhphu.vn và toàn văn PDF Công báo số 593 ngày 02-12-2026 có lớp chữ (raw/download/congbaocdn.chinhphu.vn/419-2026-nd-cp.pdf, 62 trang, SHA-256 79df259490a152a34e1528bbb5ca24d4dc95b28699ab8d70752fe41712775f25): ban hành ngày 23-11-2026, Phó Thủ tướng Phạm Gia Túc ký; gồm 4 Chương, 74 Điều; khoản 1 Điều 73 quy định hiệu lực thi hành từ ngày 15-01-2027; khoản 2 Điều 73 bãi bỏ các nội dung về khoáng sản tại Chương I và bãi bỏ Chương III, Chương IV Nghị định 36/2020/NĐ-CP (đã sửa đổi tại NĐ 04/2022/NĐ-CP). Tại thời điểm đối chiếu (2026-12-03) văn bản chưa tới ngày có hiệu lực.'
   hieu_luc_da_doi_chieu: true
-  chan:
-    ma: THIEU_PDF_A
-    ngay: '2026-12-03'
-    viec_tiep: Tệp PDF ký số trên datafiles.chinhphu.vn là bản scan 62 trang nặng 24,8 MB; chờ bản Công báo điện tử nhẹ có lớp chữ để nạp toan_van.
   ngay: '2026-12-03'
   boi: antigravity@ozvietnam
-ghi_chu: 'Đáp ứng nhu cầu tra cứu thực tế (#854). Quy định xử phạt vi phạm hành chính trong lĩnh vực khoáng sản (hướng dẫn Luật Địa chất và khoáng sản 54/2024/QH15), có hiệu lực từ ngày 15-01-2027.'
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh 1. Nghị định này quy định các hành vi vi phạm hành chính, hình thức xử phạt, mức xử phạt, biện pháp khắc phục hậu quả đối với hành vi vi phạm hành chính, thẩm quyền xử phạt và thẩm quyền lập biên bản vi phạm hành chính trong lĩnh vực khoáng sản.
+      trang_pdf: 1
+      sha256_pdf: 79df259490a152a34e1528bbb5ca24d4dc95b28699ab8d70752fe41712775f25
+    - dieu: 2
+      noi_dung: 'Điều 2. Đối tượng áp dụng 1. Nghị định này áp dụng đối với: a) Các tổ chức, cá nhân trong nước và tổ chức, cá nhân nước ngoài có hành vi vi phạm hành chính trong lĩnh vực khoáng sản trong phạm vi lãnh thổ, vùng tiếp giáp lãnh hải, vùng đặc quyền kinh tế và thềm lục địa của nước Cộng hòa xã hội chủ nghĩa Việt Nam;'
+      trang_pdf: 2
+      sha256_pdf: 79df259490a152a34e1528bbb5ca24d4dc95b28699ab8d70752fe41712775f25
+    - dieu: 3
+      noi_dung: '1. Khai thác khoáng sản vượt ra ngoài ranh giới khu vực được phép khai thác là hành vi của tổ chức, cá nhân khai thác khoáng sản vượt ra ngoài phạm vi khu vực khai thác đã được xác định trong giấy phép khai thác khoáng sản, giấy phép khai thác tận thu khoáng sản, giấy xác nhận đăng ký thu hồi khoáng sản hoặc văn bản chấp thuận của cơ quan nhà nước, người có thẩm quyền, bao gồm một trong các trường hợp sau đây: a) Khai thác vượt ra ngoài ranh'
+      trang_pdf: 3
+      sha256_pdf: 79df259490a152a34e1528bbb5ca24d4dc95b28699ab8d70752fe41712775f25
+    - dieu: 14
+      noi_dung: Điều 14. Vi phạm quy định về khảo sát thực địa, lấy mẫu để lập đề án thăm dò khoáng sản Phạt tiền từ 10.000.000 đồng đến 20.000.000 đồng đối với hành vi tiến hành khảo sát thực địa, lấy mẫu để lập đề án thăm dò khoáng sản khi chưa gửi thông báo đến Ủy ban nhân dân cấp tỉnh nơi có khu vực dự kiến thăm dò khoáng sản theo quy định.
+      trang_pdf: 15
+      sha256_pdf: 79df259490a152a34e1528bbb5ca24d4dc95b28699ab8d70752fe41712775f25
+    - dieu: 23
+      noi_dung: Điều 23. Vi phạm quy định về giao nộp báo cáo kết quả thăm dò 1. Phạt tiền từ 40.000.000 đồng đến 60.000.000 đồng đối với hành vi quá thời hạn quy định mà tổ chức, cá nhân thăm dò khoáng sản thuộc thẩm quyền cấp giấy phép của Ủy ban nhân dân hoặc Chủ tịch Ủy ban nhân dân cấp tỉnh mà không nộp báo cáo kết quả thăm dò khoáng sản kèm theo hồ sơ công nhận kết quả thăm dò khoáng sản cho Ủy ban nhân dân cấp tỉnh.
+      trang_pdf: 21
+      sha256_pdf: 79df259490a152a34e1528bbb5ca24d4dc95b28699ab8d70752fe41712775f25
+    - dieu: 33
+      noi_dung: 'Điều 33. Vi phạm quy định về nghĩa vụ của tổ chức, cá nhân khai thác khoáng sản 1. Phạt tiền từ 50.000.000 đồng đến 100.000.000 đồng đối với một trong các hành vi sau đây: a) Không lắp đặt bảng thông báo công khai thông tin của bến, bãi tập kết cát, sỏi, bảng thông báo công khai thông tin về giấy phép khai thác, dự án khai thác;'
+      trang_pdf: 27
+      sha256_pdf: 79df259490a152a34e1528bbb5ca24d4dc95b28699ab8d70752fe41712775f25
+    - dieu: 43
+      noi_dung: 'Điều 43. Vi phạm các quy định về lập hồ sơ quản lý kỹ thuật an toàn, thi công hộ chiếu khai thác mỏ 1. Phạt tiền đối với hành vi vi phạm lập không đúng, không đầy đủ hoặc không lập các tài liệu kỹ thuật an toàn trong khai thác mỏ theo quy định, cụ thể như sau: a) Từ 10.000.000 đồng đến 20.000.000 đồng đối với trường hợp lập không đúng, không đầy đủ các tài liệu kỹ thuật an toàn trong khai thác mỏ;'
+      trang_pdf: 36
+      sha256_pdf: 79df259490a152a34e1528bbb5ca24d4dc95b28699ab8d70752fe41712775f25
+    - dieu: 53
+      noi_dung: Điều 53. Vi phạm quy định về thu hồi khoáng sản 1. Phạt tiền từ 50.000.000 đồng đến 70.000.000 đồng đối với hành vi không báo cáo kết quả hoạt động thu hồi khoáng sản cho cơ quan quản lý nhà nước có thẩm quyền theo quy định. 2. Phạt tiền từ 70.000.000 đồng đến 100.000.000 đồng đối với hành vi báo cáo không trung thực về kết quả hoạt động thu hồi khoáng sản cho cơ quan quản lý nhà nước có thẩm quyền.
+      trang_pdf: 43
+      sha256_pdf: 79df259490a152a34e1528bbb5ca24d4dc95b28699ab8d70752fe41712775f25
+    - dieu: 62
+      noi_dung: Điều 62. Vi phạm quy định về thời điểm nộp hồ sơ đề nghị cấp giấy phép khai thác khoáng sản Phạt tiền từ 120.000.000 đồng đến 150.000.000 đồng đối với hành vi trúng đấu giá quyền khai thác khoáng sản ở khu vực đã có kết quả thăm dò khoáng sản hoặc trúng đấu giá ở khu vực tận thu khoáng sản, khu vực khoáng sản nhóm IV, trong thời hạn 36 tháng đối với khoáng sản nhóm I, nhóm II và 18 tháng đối với khoáng sản nhóm III, nhóm IV kể từ ngày kết thúc
+      trang_pdf: 49
+      sha256_pdf: 79df259490a152a34e1528bbb5ca24d4dc95b28699ab8d70752fe41712775f25
+    - dieu: 73
+      noi_dung: Điều 73. Hiệu lực thi hành 1. Nghị định này có hiệu lực thi hành từ ngày 15 tháng 01 năm 2027. 2. Nghị định này bãi bỏ các nội dung liên quan tới lĩnh vực khoáng sản tại chương I, bãi bỏ chương III, chương IV của Nghị định số 36/2020/NĐ-CP ngày 24 tháng 3 năm 2020 (sửa đổi, bổ sung tại Nghị định số 04/2022/NĐ-CP ngày 06 tháng 01 năm 2022) của Chính phủ về xử phạt vi phạm hành chính trong lĩnh vực tài nguyên nước và khoáng sản.
+      trang_pdf: 61
+      sha256_pdf: 79df259490a152a34e1528bbb5ca24d4dc95b28699ab8d70752fe41712775f25
+ghi_chu: Đáp ứng nhu cầu tra cứu thực tế (#854). Quy định xử phạt vi phạm hành chính trong lĩnh vực khoáng sản (hướng dẫn Luật Địa chất và khoáng sản 54/2024/QH15), có hiệu lực từ ngày 15-01-2027.
+toan_van: raw/download/congbaocdn.chinhphu.vn/419-2026-nd-cp.pdf
