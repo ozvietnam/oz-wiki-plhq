@@ -16,9 +16,9 @@
   "so_dieu_khoan_tom_tat_nhap": 3684,
   "so_tep_doc_hieu": 91,
   "so_tep_dieu_khoan_day_du": 554,
-  "so_tep_sua_doi_dieu": 127,
-  "so_tac_dong_dieu": 1845,
-  "so_dieu_co_lich_su_sua_doi": 900,
+  "so_tep_sua_doi_dieu": 128,
+  "so_tac_dong_dieu": 1941,
+  "so_dieu_co_lich_su_sua_doi": 920,
   "so_dong_loi": 0,
   "so_dong_rac_da_loc": 0
  },
@@ -1900,8 +1900,31 @@
      "noi_dung": "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng 1. Phạm vi điều chỉnh Thông tư này quy định chỉ tiết và hướng dẫn thi hành về: a) Phân cấp thủ tục cấp, cấp lại, cấp điều chỉnh Giấy phép sản xuất, Giấy phép kinh doanh, Giấy phép sản xuất và kinh doanh hóa chat cân kiểm soát đặc biệt nhóm | và nhóm 2; cập, cấp lại, cấp điều chỉnh, gia hạn giấy phép x xuất khâu, nhập khẩu hóa chất cần kiểm soát đặc biệt nhóm 1 và nhóm 2; b) Nội dung, biểu mẫu phiếu an toàn hóa chất; c) Lập số theo đối sản xuất, nhập khẩu, sử dụng, tồn trữ hóa chất cắm thuộc lĩnh vực quản lý nhà nước của Bộ Công Thương; d) Biểu mẫu, thời hạn, phương thức và lộ trình thực hiện lập phiếu kiểm soát mua, bán hóa chất cần kiểm soát đặc biệt trên Cơ sở dữ liệu chuyên ngành hóa chất; đ) Danh mục hóa chất nguy hiểm trong sản phẩm, hàng hóa cần công bố thông tin trong lĩnh vực quản lý của Bộ Céng Thuong; 2",
      "sha256_pdf": "ccff19fbbcbdf603a3bc19ef55b9b71fbaa30f0caa7514122b007794cbd43e6f",
      "van": "5f9bd649e787e6e04a63a982e30805892ab3c86910d72fdc0f16716a7efeead8",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "01-2026-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:24:k:1",
+       "id_dieu_dich": "vb:01-2026-tt-bct:d:1",
+       "van_dieu_nguon": "63992d21fe22f8250854987a06900fca56c91dd22113ba5f1d9993d679dd3b2c",
+       "dieu_nguon": 24,
+       "khoan_nguon": 1,
+       "khoan_dich": "1",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 24 khoản 1 26/2026/TT-BCT",
+       "trich_yeu": "1. Sửa đổi, bổ sung điểm a khoản 1 Điều 1 Thông tư số 01/2026/TT-BCT.",
+       "trich_dan_thay_the": "a) Phân cấp thủ tục cấp, cấp lại, cấp điều chỉnh Giấy phép sản xuất, Giấy phép kinh doanh, Giấy phép sản xuất và kinh doanh hóa chất cân kiểm soát đặc biệt nhóm 1 và nhóm 2; cap, cap lại, cấp điều chỉnh, gia hạn giấy phép xuất khẩu, nhập khẩu hóa chất cần kiểm soát đặc biệt nhóm | và nhóm 2; tiếp nhận hồ sơ, thâm định, đánh giá điều kiện thực tế và cấp, cấp lại, cấp điều chỉnh Giấy phép nhập khẩu hóa chất cấm; tiếp nhận hồ sơ, tô chức thâm định, cấp, cấp lại, điều chỉnh Giấy chứng nhận đủ điều kiện hoạt động dịch vụ tồn trữ hóa chất đối với cơ sở tôn trữ thuộc đối tượng phải xây dựng Kế hoạch phòng ngừa ứng phó sự cố hóa chất do Bộ Công Thương thẩm dinh;",
+       "vi_tri_trich_dan": [
+        52,
+        714
+       ]
+      }
+     ]
     },
     {
      "id": "vb:01-2026-tt-bct:d:2",
@@ -1909,8 +1932,31 @@
      "noi_dung": "Điều 2. Giải thích từ ngữ 1. Hóa chất cần kiểm soát đặc biệt nhóm 1 gồm các hóa chất nhóm 1 được quy định tại Phụ lục II Nghị định sô 24/2026/NĐ-CP. 2. Hóa chất cần kiểm soát đặc biệt nhóm 2 gồm các hóa chất nhóm 2 được được quy định tại Phụ luc III Nghị định sô 24/2026/NĐ-CP.",
      "trang_pdf": 2,
      "van": "61ffb619f6fc911592d0ee659c6eef7ff5c77cccd033e71d89fe5e65d4e55f7a",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_BO_SUNG",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BO_SUNG",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "01-2026-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:24:k:1",
+       "id_dieu_dich": "vb:01-2026-tt-bct:d:2",
+       "van_dieu_nguon": "63992d21fe22f8250854987a06900fca56c91dd22113ba5f1d9993d679dd3b2c",
+       "dieu_nguon": 24,
+       "khoan_nguon": 2,
+       "khoan_dich": "3",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 24 khoản 2 26/2026/TT-BCT",
+       "trich_yeu": "2. Bổ sung khoản 3 Điều 2 Thông tư số 01/2026/TT-BCT.",
+       "trich_dan_thay_the": "3. Tên thương mại được quy định trong biểu mẫu các thủ tục hành chính tại Thông tư này có cùng cấu trúc tên thương mại, cùng thành phần hỗn hợp và không id đổi các thông tin về đặc tính lý, hóa được xác định là cùng một loại hóa chất.",
+       "vi_tri_trich_dan": [
+        752,
+        986
+       ]
+      }
+     ]
     },
     {
      "id": "vb:01-2026-tt-bct:d:3",
@@ -1938,6 +1984,50 @@
        "trich_yeu": "3. Sửa đối điểm b khoản 1 Điều 3 như sau:",
        "trich_dan_thay_the": null,
        "vi_tri_trich_dan": null
+      },
+      {
+       "loai": "BO_SUNG",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "01-2026-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:24:k:3",
+       "id_dieu_dich": "vb:01-2026-tt-bct:d:3",
+       "van_dieu_nguon": "893811f0ae4bf73c600e2f73900f0276acebc646412df0b6a1d2adca27f97004",
+       "dieu_nguon": 24,
+       "khoan_nguon": 4,
+       "khoan_dich": "1",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 24 khoản 4 26/2026/TT-BCT",
+       "trich_yeu": "4. Bổ sung điểm c khoản 1 Điều 3 Thông tư số 01/2026/TT-BCT.",
+       "trich_dan_thay_the": "c) Tiếp nhận hồ sơ, thẩm định, đánh giá điều kiện thực tế và cấp, cấp lại, cấp điều chỉnh Giấy phép nhập khâu hóa chất cấm thuộc lĩnh vực quản lý nhà nước của Bộ Công Thương.",
+       "vi_tri_trich_dan": [
+        305,
+        479
+       ]
+      },
+      {
+       "loai": "BO_SUNG",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "01-2026-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:24:k:3",
+       "id_dieu_dich": "vb:01-2026-tt-bct:d:3",
+       "van_dieu_nguon": "893811f0ae4bf73c600e2f73900f0276acebc646412df0b6a1d2adca27f97004",
+       "dieu_nguon": 24,
+       "khoan_nguon": 5,
+       "khoan_dich": "1a",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 24 khoản 5 26/2026/TT-BCT",
+       "trich_yeu": "5. Bổ sung khoản 1a vào sau khoản 1 Điều 3 Thông tư số 01/2026/TT-BCT.",
+       "trich_dan_thay_the": "1a. Ủy ban nhân dân cấp tỉnh nơi tổ chức đặt trụ sở chính hoặc Ủy ban nhân dân câp tỉnh nơi tô chức đặt kho tồn trữ hóa chất có thầm quyền tiêp nhận hồ sơ, tổ chức thầm định, cap, cap lai, cap diéu chinh Giấy chứng nhận đủ điều kiện hoạt động dịch vụ tồn trữ hóa chất đối với cơ SỞ, tồn trữ thuộc đối tượng phải xây dựng Kế hoạch phòng ngừa ứng phó sự cố hóa chất do Bộ Công Thương thâm định.",
+       "vi_tri_trich_dan": [
+        535,
+        927
+       ]
       },
       {
        "loai": "SUA_DOI",
@@ -1982,6 +2072,25 @@
         43,
         437
        ]
+      },
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "01-2026-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:24:k:7",
+       "id_dieu_dich": "vb:01-2026-tt-bct:d:3",
+       "van_dieu_nguon": "d688288a29feec549cb3d398d68a737adb8327178b5980e332acb3d6df92653f",
+       "dieu_nguon": 24,
+       "khoan_nguon": 8,
+       "khoan_dich": "2",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 24 khoản 8 26/2026/TT-BCT",
+       "trich_yeu": "8. Bãi bỏ các điểm c, điểm d khoản 2 Điều 3 Thông tư số 01/2026/TT-BCT.",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
       }
      ]
     },
@@ -74409,8 +74518,28 @@
      "khoan": 1,
      "sha256_pdf": "91fea928bdad74fb6f2cf13a8fadeb18861c6c1302537d0f112ef4eea2b4d8f0",
      "van": "c924534d3e402f912cc30a6e17c04867db7cd536ca5485203785c9c519a41545",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "18-2025-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:11",
+       "id_dieu_dich": "vb:18-2025-tt-bct:d:2",
+       "van_dieu_nguon": "b638a2337aa0f691bec7a253cbcef874e9e079d97fcdf95b56fc94d1cf98d359",
+       "dieu_nguon": 11,
+       "khoan_nguon": null,
+       "khoan_dich": "2",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 11 26/2026/TT-BCT",
+       "trich_yeu": "Điều 11. Bãi bỏ khoản 2 Điều 2 Thông tư số 18/2025/TT-BCT.",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:18-2025-tt-bct:d:2:k:2",
@@ -74419,8 +74548,28 @@
      "khoan": 2,
      "sha256_pdf": "91fea928bdad74fb6f2cf13a8fadeb18861c6c1302537d0f112ef4eea2b4d8f0",
      "van": "f0d06ab638238692ba4b4c31f92e8a4a80f5cf26a46ef100febd5b3b261ae3f2",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "18-2025-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:11",
+       "id_dieu_dich": "vb:18-2025-tt-bct:d:2",
+       "van_dieu_nguon": "b638a2337aa0f691bec7a253cbcef874e9e079d97fcdf95b56fc94d1cf98d359",
+       "dieu_nguon": 11,
+       "khoan_nguon": null,
+       "khoan_dich": "2",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 11 26/2026/TT-BCT",
+       "trich_yeu": "Điều 11. Bãi bỏ khoản 2 Điều 2 Thông tư số 18/2025/TT-BCT.",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:18-2025-tt-bct:d:2:k:3",
@@ -74429,8 +74578,28 @@
      "khoan": 3,
      "sha256_pdf": "91fea928bdad74fb6f2cf13a8fadeb18861c6c1302537d0f112ef4eea2b4d8f0",
      "van": "245f796cb830e302b6a115494290b357fb9be75960e6e5c56cf0647310cbe0c8",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "18-2025-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:11",
+       "id_dieu_dich": "vb:18-2025-tt-bct:d:2",
+       "van_dieu_nguon": "b638a2337aa0f691bec7a253cbcef874e9e079d97fcdf95b56fc94d1cf98d359",
+       "dieu_nguon": 11,
+       "khoan_nguon": null,
+       "khoan_dich": "2",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 11 26/2026/TT-BCT",
+       "trich_yeu": "Điều 11. Bãi bỏ khoản 2 Điều 2 Thông tư số 18/2025/TT-BCT.",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:18-2025-tt-bct:d:2:k:4",
@@ -74439,8 +74608,28 @@
      "khoan": 4,
      "sha256_pdf": "91fea928bdad74fb6f2cf13a8fadeb18861c6c1302537d0f112ef4eea2b4d8f0",
      "van": "13372063418f71475988c38e23e9837b29dd1aea15d7d2e43a035187c858e45b",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "18-2025-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:11",
+       "id_dieu_dich": "vb:18-2025-tt-bct:d:2",
+       "van_dieu_nguon": "b638a2337aa0f691bec7a253cbcef874e9e079d97fcdf95b56fc94d1cf98d359",
+       "dieu_nguon": 11,
+       "khoan_nguon": null,
+       "khoan_dich": "2",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 11 26/2026/TT-BCT",
+       "trich_yeu": "Điều 11. Bãi bỏ khoản 2 Điều 2 Thông tư số 18/2025/TT-BCT.",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:18-2025-tt-bct:d:2:k:5",
@@ -74449,8 +74638,28 @@
      "khoan": 5,
      "sha256_pdf": "91fea928bdad74fb6f2cf13a8fadeb18861c6c1302537d0f112ef4eea2b4d8f0",
      "van": "c85fbcb0cbaf51b28212b729694149bc6132b8b93d7924f39612598dff69f5ca",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "18-2025-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:11",
+       "id_dieu_dich": "vb:18-2025-tt-bct:d:2",
+       "van_dieu_nguon": "b638a2337aa0f691bec7a253cbcef874e9e079d97fcdf95b56fc94d1cf98d359",
+       "dieu_nguon": 11,
+       "khoan_nguon": null,
+       "khoan_dich": "2",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 11 26/2026/TT-BCT",
+       "trich_yeu": "Điều 11. Bãi bỏ khoản 2 Điều 2 Thông tư số 18/2025/TT-BCT.",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:18-2025-tt-bct:d:2:k:6",
@@ -74459,8 +74668,28 @@
      "khoan": 6,
      "sha256_pdf": "91fea928bdad74fb6f2cf13a8fadeb18861c6c1302537d0f112ef4eea2b4d8f0",
      "van": "2daa4c831de0ecf0adf8f2711b43a9e9a9cf900600693b453c84788b35bd1a50",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "18-2025-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:11",
+       "id_dieu_dich": "vb:18-2025-tt-bct:d:2",
+       "van_dieu_nguon": "b638a2337aa0f691bec7a253cbcef874e9e079d97fcdf95b56fc94d1cf98d359",
+       "dieu_nguon": 11,
+       "khoan_nguon": null,
+       "khoan_dich": "2",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 11 26/2026/TT-BCT",
+       "trich_yeu": "Điều 11. Bãi bỏ khoản 2 Điều 2 Thông tư số 18/2025/TT-BCT.",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:18-2025-tt-bct:d:3",
@@ -81251,8 +81480,47 @@
      "noi_dung": "Điều 4. Tham quyền cấp, cấp lại, cấp điều chỉnh giấy phép, giấy chứng nhận về quản lý, sử dụng vật liệu nỗ công nghiệp, tiền chất thuốc nỗ và ban hành văn bản đề nghị cấp giấy phép dịch vụ nỗ mìn 1. Bộ Công Thương cấp, cấp lại, cấp điều chỉnh giấy phép dịch vụ nỗ mìn trên thém lục địa hoặc dich vụ nỗ min có phạm vi hoạt động trên toàn lãnh thô nước Cộng hòa xã hội chủ nghĩa Việt Nam. 2. Thâm quyền của Cục Kỹ thuật an toàn và Môi trường công nghiệp a) Cấp, cấp lại, cấp điều chỉnh giấy chứng nhận đủ điều kiện sản xuất vật liệu nô công nghiệp; b) Cấp, cấp lại giấy phép kinh doanh vật liệu nỗ công nghiệp; c) Cấp, cấp lại, cấp điều chỉnh giấy phép sử dụng vật liệu nỗ công nghiệp cho tô chức, doanh nghiệp nghiên cứu, thử nghiệm vật liệu nỗ công nghiệp hoặc 3 có giấy phép hoạt động khoáng sản do Bộ Tài nguyên và Môi trường cấp, trừ tổ chức, doanh nghiệp, thuộc phạm vi quản lý của Bộ Quốc phòng và tô chức, doanh nghiệp có giấy phép hoạt động khoáng sản do Bộ Tài nguyên và Môi trường cấp đề khai thác đá ốp lát, bột đá carbonat canxi; d) Cấp, cấp lại, cấp điều chỉnh giấy phép dịch vụ nỗ mìn tại địa phương có phạm vi hoạt động giới hạn trong địa bàn đất liền của 01 (một) tỉnh hoặc thành phố trực thuộc Trung ương; đ) Ban hành văn bản đề nghị cấp giấy phép dịch vụ nỗ min trên thềm lục địa hoặc có phạm vi hoạt động trên toàn lãnh thé nước Cộng hòa xã hội chủ nghĩa Việt Nam. 3. Thâm quyền của Cục Hóa chất a) Cấp, cấp lại, cấp điều chỉnh giấy phép kinh doanh tiền chất thuốc nỗ; b) Cấp giấy phép xuất khẩu, nhập khâu vật liệu nỗ công nghiệp; c) Cấp giấy phép xuất khẩu, nhập khẩu tiền chất thuốc nỗ. 4. Tham quyền của Sở Công Thương tỉnh, thành phố trực thuộc Trung ương (sau đây viết tắt là Sở Công Thương)",
      "sha256_pdf": "81b6b0989b7ae33d72f22f74217bfce649caeabf80e4469260986b36d560f804",
      "van": "bd757bc5a4743fa097db71b2792545a1e831dd2e27c8d47a4daf367c90890c14",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "23-2024-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:1:k:1",
+       "id_dieu_dich": "vb:23-2024-tt-bct:d:4",
+       "van_dieu_nguon": "42f6a8c8b4e707382dfb2d211a9a351d0cdf897e3c69ae745ead57455911a1cd",
+       "dieu_nguon": 1,
+       "khoan_nguon": 1,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 1 khoản 1 26/2026/TT-BCT",
+       "trich_yeu": "1. Sửa đổi, bổ sung Điều 4 Thông tư số 23/2024/TT-BCT (riêng thẩm quyền UBND cấp tỉnh cấp GP XK, NK vật liệu nổ công nghiệp có hiệu lực từ 01/07/2026 theo khoản 2 Điều 27).",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      },
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "23-2024-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:1:k:1",
+       "id_dieu_dich": "vb:23-2024-tt-bct:d:4",
+       "van_dieu_nguon": "42f6a8c8b4e707382dfb2d211a9a351d0cdf897e3c69ae745ead57455911a1cd",
+       "dieu_nguon": 1,
+       "khoan_nguon": 1,
+       "khoan_dich": "3",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-07-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 1 khoản 1, Điều 27 khoản 2 26/2026/TT-BCT",
+       "trich_yeu": "Khoản 2 Điều 27: Quy định UBND cấp tỉnh có thẩm quyền cấp giấy phép xuất khẩu, nhập khẩu vật liệu nổ công nghiệp tại điểm d khoản 3 Điều 4 có hiệu lực từ ngày 01/07/2026.",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:23-2024-tt-bct:d:5",
@@ -81269,8 +81537,28 @@
      "noi_dung": "Điều 6. Hồ sơ, thủ tục đăng ký mới, đăng ký bo sung để nghiên cứu, phát triển, thử nghiệm sản phẩm vật liệu nỗ - 1. Hồ sơ, thủ tục đăng ký mới, đăng ký bé sung dé nghiên cứu, phát triển, thử nghiệm sản phẩm vật liệu nô sử dụng ngân sách nhà nước thực hiện theo pO oy Á quy định của pháp luật về khoa học và công nghệ. 2. Hồ sơ, thủ tục đăng ký mới, đăng ký bổ sung để nghiên cứu, phát triển, thử nghiệm sản phẩm vật liệu nô công nghiệp cấp Bộ không sử dụng ngân sách nhà nước thực hiện theo quy định tại khoản 3, khoản 4 Điều này. 3. Hồ sơ, thủ tục đăng ký mới a) Hồ sơ bao gồm: Văn bản đăng ký nhiệm vụ theo Mau số 01 Phụ lục Vv ban hành kèm theo Thông tư này; van ban đề nghị của cơ quan chủ quản về đăng ký nhiệm vụ khoa học và công nghệ (đối với trường hợp tô chức chủ trì nhiệm vụ là đơn vi CÓ co quan chu quan); thuyét minh nhiém vu theo Mẫu số 02 hoặc Mẫu số 03 hoặc Mẫu số 04 Phụ lục V ban hành kèm theo Thông tư này; hồ sơ minh chứng việc đáp ứng quy định tại điểm a khoản 1 Điều 34 Luật Quản lý, sử dụng vũ khí, vật liệu nỗ và công cụ hỗ trợ; b) Trong thời hạn 05 ngày làm việc kể từ ngày nhận được hồ sơ đăng ký, trường hợp hồ sơ chưa day đủ, hợp lệ, Bộ Công Thương thông báo bằng văn bản -_ yêu câu té chức, doanh nghiệp bé sung, hoàn thiện hồ sơ;",
      "sha256_pdf": "81b6b0989b7ae33d72f22f74217bfce649caeabf80e4469260986b36d560f804",
      "van": "bce48491010cc288fa9e6fb1a91db9596abe9147e2405bce9bb8467d6cdc1a0d",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "23-2024-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:1:k:2",
+       "id_dieu_dich": "vb:23-2024-tt-bct:d:6",
+       "van_dieu_nguon": "d592c9e6e46d5f1cf7f5c81d8b39588ff7f7bdd644e71931d6354ebe98c2ff6c",
+       "dieu_nguon": 1,
+       "khoan_nguon": 2,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 1 khoản 2 26/2026/TT-BCT",
+       "trich_yeu": "2. Sửa đổi, bổ sung Điều 6 Thông tư số 23/2024/TT-BCT về hồ sơ, thủ tục đăng ký mới, đăng ký bổ sung để nghiên cứu, phát triển, thử nghiệm sản phẩm vật liệu nổ.",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:23-2024-tt-bct:d:7",
@@ -82237,8 +82525,31 @@
      "noi_dung": "Điều 4. Quy định về chứng nhận và kiểm tra xuất xứ hàng hóa tại Việt Nam 1. Ban hành kèm theo Thông tu này các Phụ lục: a) Phụ lục I: Quy tắc cụ thể mặt hàng. b) Phụ lục II: Mẫu C/O UAE-VN. c) Phụ luc III: Mẫu khai báo của nhà xuất khẩu đủ điều kiện. d) Phụ lục IV: Mẫu khai báo của nhà xuất khẩu bat kỳ. 2. Cơ quan, tô chức cấp C/O mẫu UAE-VN của Việt Nam là Cục Xuất nhập khẩu (Bộ Công Thương) và Ủy ban nhân dân cấp tỉnh. Việc các cơ quan, tô chức cấp C/O mẫu UAE-VN đăng ký mẫu chữ ký, mau con dấu và cập nhật các mẫu này thực hiện theo hướng dẫn của Cục Xuất nhập khẩu (Bộ Công Thương). Danh mục cơ quan, tô chức : cập C/O mẫu UAE-VN của Việt Nam được cập nhật qua Hệ thống quản lý và cấp chứng nhận xuất xứ điện tử của Bộ Công Thương (Hệ thống eCoSys) tại địa chỉ www.ecosys.gov.vn. 3. Quy trình chứng nhận và kiểm tra xuất xứ hàng hóa, thủ tục hành chính liên quan đến cấp C/O mẫu UAE-VN thực hiện theo quy định tại Nghị định số 31/2018/NĐ-CP ngày 08 tháng 3 năm 2018 của Chính phủ quy định chi tiết Luật Quản lý ngoại thương về xuất xứ hàng hóa, các quy định của pháp luật về xuất xứ hàng hóa và quy định tại Thông tư này. 4- 5 eee: Beery Xã CHƯƠNG II CÁCH XÁC ĐỊNH XUÁT XỨ HÀNG HÓA",
      "sha256_pdf": "3101441aecaa7ce2ac589d61e5c5ef5c6cf99e2bc84451ae4cbea64be8da7446",
      "van": "6b8632e3697469f85444469fdf8096afb19e7c5e21308e0f044a88f928fb8aff",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "24-2026-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:20",
+       "id_dieu_dich": "vb:24-2026-tt-bct:d:4",
+       "van_dieu_nguon": "14923fa8cffa008997032213b435e4506c4d158cd222bdbed3eb14181abef731",
+       "dieu_nguon": 20,
+       "khoan_nguon": null,
+       "khoan_dich": "2",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 20 26/2026/TT-BCT",
+       "trich_yeu": "Điều 20. Sửa đổi, bổ sung khoản 2 Điều 4 Thông tư số 24/2026/TT-BCT.",
+       "trich_dan_thay_the": "2. Cơ quan, tổ chức cấp C/O mẫu UAE-VN của Việt Nam là Ủy ban nhân dân cấp tinh. Việc các cơ quan, tô chức _cấp C/O mẫu UAE-VN đăng ký mẫu chữ ký, mẫu con dấu và cập nhật các mẫu này thực hiện theo hướng dẫn của Cục Xuất nhập khẩu (Bộ Công Thương). Danh mục cơ quan, tô chức cấp C/O mẫu UAE-VN của Việt Nam được cập nhật qua Hệ thống quản lý và cấp chứng nhận xuất xứ điện tử của Bộ Công Thương (Hệ thống eCoSys) tại địa chỉ WWW.€COSYyS.øOv.vn.",
+       "vi_tri_trich_dan": [
+        280,
+        724
+       ]
+      }
+     ]
     },
     {
      "id": "vb:24-2026-tt-bct:d:5",
@@ -85658,8 +85969,31 @@
      "trang_pdf": 6,
      "sha256_pdf": "658f57514fc97fbc1659d606d0359c9b48fb4e21dcbb04ee5cbd529f5701a69c",
      "van": "f5a086e4ac75ac66f83eb58f21bf462d27400aa5465af7228c086bcbdc9f8f75",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "778/QĐ-BNN-TT",
+       "slug_nguon": "778-qd-bnn-tt-2020",
+       "slug_dich": "26-2019-tt-bnnptnt",
+       "id_dieu_nguon": "vb:778-qd-bnn-tt-2020:d:1",
+       "id_dieu_dich": "vb:26-2019-tt-bnnptnt:d:14",
+       "van_dieu_nguon": "ec4af72f9f27024065a6b0784ed8775862ae2f77e6feea1433d49bd236c37676",
+       "dieu_nguon": 1,
+       "khoan_nguon": null,
+       "khoan_dich": "1",
+       "phu_luc_dich": null,
+       "tu_ngay": "2020-03-12",
+       "trang_pdf": 1,
+       "can_cu": "Điều 1 778/QĐ-BNN-TT",
+       "trich_yeu": "Điều 1. Đính chính lỗi kỹ thuật về thời gian có hiệu lực thi hành tại khoản 1 Điều 14 Thông tư số 26/2019/TT-BNNPTNT ngày 27 tháng 12 năm 2019: “ngày 10 tháng 02 năm 2020”.",
+       "trich_dan_thay_the": "ngày 10 tháng 02 năm 2020",
+       "vi_tri_trich_dan": [
+        432,
+        457
+       ]
+      }
+     ]
     }
    ]
   },
@@ -110668,8 +111002,28 @@
      "trang_pdf": 3,
      "sha256_pdf": "2fae0d2a6092f7fcc3fc84b89b938ce25d503d238602b9dea28d8288caa00d85",
      "van": "38843c9915e1c0e56ac5cd783bca32e848c309f46cc25e66a3bce3d3db162bbc",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "38-2014-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:10",
+       "id_dieu_dich": "vb:38-2014-tt-bct:d:6",
+       "van_dieu_nguon": "75b43115691bbbd90e5b9d76681bcd86966d4c1996c50d2a300a6fc979e1d2f0",
+       "dieu_nguon": 10,
+       "khoan_nguon": null,
+       "khoan_dich": "2",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 10 26/2026/TT-BCT",
+       "trich_yeu": "Điều 10. Bãi bỏ điểm c khoản 2 Điều 6 Thông tư số 38/2014/TT-BCT.",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:38-2014-tt-bct:d:7",
@@ -116714,8 +117068,28 @@
      "noi_dung": "Điều 1. Sửa đổi, bd sung một số điều của Thông tư số 23/2024/TT-BCT ngày 07 tháng 11 năm 2024 của Bộ trưởng Bộ Công Thương quy định về quản lý, sử dụng vật liệu nỗ công nghiệp, tiền chất thuốc nỗ thuộc thâm quyền quản lý của Bộ Công Thương ý bởi: Bộ Công Thương quan: Bộ Công thương Phời gian ký: 23.06.2025 10 fe 2 1. Sửa đồi, bỗ sung khoản 1 Điều 4 như sau: “1. Cục Kỹ thuật an toàn và Môi trường công nghiệp cấp, cấp lại, cấp điều chỉnh giấy phép dịch vụ nổ min trên thềm lục địa hoặc dịch vụ nô min có phạm vi hoạt động trên toàn lãnh thé nước Cộng hòa xã hội chủ nghĩa Việt Nam.” 2. Sửa đổi, bổ sung điểm c khoản 2 Điều 4 như sau: “c) Cấp, cấp lại, cấp điều chỉnh giấy phép sử dụng vật liệu no công nghiệp cho tô chức, doanh nghiệp nghiên cứu, thử nghiệm vật liệu nô công nghiệp hoặc có giấy phép hoạt động khoáng sản do Bộ Nông nghiệp và Môi trường câp, trừ tổ chức, doanh nghiệp thuộc phạm vi quản lý của Bộ Quốc phòng”. 3. Sửa đổi, bé sung khoản 4 Điều 4 như sau: “4, Thâm quyền của Uy ban nhân dân cấp tỉnh a) Cấp, cấp lại, cấp điều chỉnh giấy phép sử dụng vật liệu nổ công nghiệp cho các tổ chức, doanh nghiệp sử dụng vật liệu nô trên địa bàn quản lý, trừ các tổ chức quy định tại điểm c khoản 2 Điều này và các tổ chức thuộc phạm vi quản lý của Bộ Quốc phòng; -b) Cấp, cấp điều chỉnh giấy chứng nhận đủ điều kiện sản xuất tiền chất thuôc nô.” 4. Sửa đổi, bổ sung điểm a khoản 4 Điều 17 như sau: “a) Báo cáo Công an xã va Uy ban nhân dân cấp tỉnh nơi tiễn hành hoạt động vật liệu nỗ công nghiệp, tiền chất thuốc nỗ trong thời hạn 24 giờ ké từ khi phát hiện: Xảy ra xâm nhập trái phép khu vực tồn trữ vật liệu nổ công nghiệp, tiền chất thuốc nô, mat cap, that thoat HOẶG xảy ra tai nạn, sự có trong hoạt động vật liệu nỗ công nghiệp, tiền chất thuốc nỗ”",
      "sha256_pdf": "6858983812e30731e1bfbf41e33466e243fc262f37f32df47490c5c6d4589e80",
      "van": "ca5435a189b69985c9bde8b0867585775b55c784ab69ea407eba7f00c8ba0194",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "38-2025-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:2",
+       "id_dieu_dich": "vb:38-2025-tt-bct:d:1",
+       "van_dieu_nguon": "e181cfb6368ce2511c799ff1706a49ce4a6cfc1c0a72cc34ff89feb4ec703e68",
+       "dieu_nguon": 2,
+       "khoan_nguon": null,
+       "khoan_dich": "1, 2, 3",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 2 26/2026/TT-BCT",
+       "trich_yeu": "Điều 2. Bãi bỏ khoản 1, khoản 2 và khoản 3 Điều 1 Thông tư số 38/2025/TT-BCT.",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:38-2025-tt-bct:d:2",
@@ -116777,8 +117151,31 @@
      "noi_dung": "Điều 8. Phân cấp thực hiện thủ tục hành chính về vận chuyển hàng hóa nguy hiểm 1. Cục Hóa chất có trách nhiệm tiếp nhận hồ sơ, thâm định, cấp, cấp lại, thu hồi giấy phép vận chuyên hàng hóa nguy hiểm loại 5 và loại 8 quy định tại khoản 1 Điều 4 Nghị định số 161/2024/NĐ-CP quy định về Danh mục hàng hóa nguy hiểm, vận chuyên hàng hóa nguy hiểm và trình tự, thủ tục cấp giấy phép, cap giay chứng nhận hoàn thành chương trình tập huấn cho người lái xe hoặc người áp tải vận chuyển hàng hóa nguy hiểm trên đường bộ; điểm b, e, g khoản 4, khoản 6 Điều 44 Nghị định số 105/2025/NĐ-CP ngày 15 tháng 5 năm 2025 | 7 của Chính phủ quy định chỉ tiết một số điều và biện pháp thi hành Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ. 2. Cục Kỹ thuật an toàn và Môi trường công nghiệp có trách nhiệm tiếp nhận hồ sơ, thâm định, cấp, cấp lại, thu hồi giấy phép vận chuyền hàng hóa nguy hiểm đối với loại 1 (trừ vật liệu nỗ công nghiệp), loại 2, loại 3, loại 4, loại 9 theo quy định tại khoản 1 Điều 4 Nghị định số 161/2024/NĐ-CP quy định về Danh mục hàng hóa nguy h hiểm, vận chuyển hàng hóa nguy hiểm và trình tự, thủ tục cấp giấy phép, cap giây chứng nhận hoàn thành chương trình tap huấn cho người lái xe hoặc người áp tải vận chuyển hàng hóa nguy hiém trên đường bộ; điểm b, điểm e khoản 4, khoản 6 Điều 44 Nghị định số 105/2025/NĐ-CP ngày 15 tháng 5 năm 2025 của Chính phủ quy định chỉ tiết một số điều và biện pháp thi hành Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ. Chương VII LĨNH VỰC CHAT LƯỢNG SAN PHAM, HÀNG HOÁ",
      "sha256_pdf": "6858983812e30731e1bfbf41e33466e243fc262f37f32df47490c5c6d4589e80",
      "van": "0dd2cd3e939d1f92ac2c9108ccd75fc580edd2b8c319ddea64084aedce17759c",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "38-2025-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:25",
+       "id_dieu_dich": "vb:38-2025-tt-bct:d:8",
+       "van_dieu_nguon": "0b9717971fcdb007d36496f0b02567a2aa18d41d86378016d815cbe3407dccdb",
+       "dieu_nguon": 25,
+       "khoan_nguon": null,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 25 26/2026/TT-BCT",
+       "trich_yeu": "Điều 25. Sửa đổi, bổ sung Điều 8 Thông tư số 38/2025/TT-BCT.",
+       "trich_dan_thay_the": "Điều 8. Tham quyền giải quyết thủ tục hành chính về vận chuyển hàng hóa nguy hiêm 1. Ủy ban nhân dân cấp tỉnh có trách nhiệm tiếp nhận hồ sơ, thâm định, cấp, cấp điều chỉnh, cấp lại, thu hồi giấy phép vận chuyền hàng hóa nguy hiểm loại 5 và loại 8 quy định tại khoản 1 Điều 4 Nghị định số 161/2024/NĐ-CP quy định về Danh mục hàng hóa nguy hiểm, vận chuyển hàng hóa nguy hiểm và trình tự, thủ tục cấp giấy phép, cấp giấy chứng nhận hoàn thành chương trình tập huấn cho người lái xe hoặc người áp tải vận chuyền hàng hóa nguy hiểm trên đường bộ; điểm b, e, ø khoản 4 Điều 44 Nghị định sô 105/2025/NĐ-CP của Chính phủ quy định chỉ tiết một số điều và biện pháp thi hành Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ.",
+       "vi_tri_trich_dan": [
+        61,
+        774
+       ]
+      }
+     ]
     },
     {
      "id": "vb:38-2025-tt-bct:d:9",
@@ -116876,8 +117273,28 @@
      "noi_dung": "Điều 19. Sửa đối, bỗ sung, thay thế một số nội dung của Thông tư số 22/2009/TT-BCT ngày 04 tháng 8 năm 2009 của Bộ trưởng Bộ Công Thương quy định về qua cảnh hang hóa của nước Cộng hòa dân chủ nhân dân Lào qua lãnh thé nước Cộng hòa xã hội chủ nghĩa Việt Nam 1. Sửa đôi, bổ sung điểm b khoản 1 Điều 1 như sau: “b. Văn bản đề nghị cho phép quá cảnh hàng hóa của Bộ trưởng Bộ Công Thương nước Cộng hòa dân chủ nhân dân Lào (bản chính). Căn cứ hồ sơ đề nghị cho phép quá cảnh của chủ hàng, Bộ Công Thương lấy ý kiến Bộ Quốc phòng, Bộ Công an. Trên cơ sở ý kiến của Bộ Quốc phòng và Bộ Công an, Bộ Công Thương trả lời bằng văn ban dé chủ hàng biết và thực hiện”. 2. Sửa đổi, bé. sung khoản 4 Điều 1 như sau: “4. Hình thức nộp hồ sơ quy định tại khoản 1, khoản 2 Điều 1 Thông tư này bao gồm trực tiếp, qua dịch vụ bưu chính hoặc trực tuyến tại Cổng dịch vụ công của Bộ Công Thương” 3. Sửa đổi, bd sung khoản | Điều 3 như sau: “1, Bộ trưởng Bộ Công Thương phân cấp cho Cục Xuất nhập khẩu tiếp nhận, thâm định hồ sơ và thực hiện cấp, gia hạn giấy phép quá cảnh hàng hóa quy định tại khoản 2 Điều 1, Điều 2 Thông tư này.” 4. Sửa đối, bố sung Điều 4 như sau: “Các loại hàng hóa khác không thuộc trường hợp quy định tại Điều 1 Thông tư này, khi quá cảnh qua các cặp cửa khẩu được quy định tại Điều 6 của Hiệp định, chủ hàng hoặc người chuyên chở chỉ cần làm thủ tục cho hàng hóa quá cảnh tại cơ quan hải quan, không phải có giấy phép quá cảnh”. 5. Thay thế cụm từ “Phòng Quản lý Xuất nhập khẩu khu vực ...” bằng cụm từ “[Cơ quan cấp phép]” tại Phụ lục 2, Phụ lục 3, Phụ lục 5, Phụ lục 6A, Phụ lục 6B.",
      "sha256_pdf": "6858983812e30731e1bfbf41e33466e243fc262f37f32df47490c5c6d4589e80",
      "van": "1ca10817c6743c5be2b9a82e7a3a5e8980758db52ee67e62eb1e01d256453f81",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "38-2025-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:21",
+       "id_dieu_dich": "vb:38-2025-tt-bct:d:19",
+       "van_dieu_nguon": "2e1b95a46d3142e26150655e95ef61f93c106acaa406a47bb1fd645d699d8b5f",
+       "dieu_nguon": 21,
+       "khoan_nguon": null,
+       "khoan_dich": "2, 3, 4, 5",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 21 26/2026/TT-BCT",
+       "trich_yeu": "Điều 21. Bãi bỏ khoản 2, khoản 3, khoản 4, khoản 5 Điều 19 Thông tư số 38/2025/TT-BCT.",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:38-2025-tt-bct:d:20",
@@ -116885,8 +117302,28 @@
      "noi_dung": "Điều 20. Sứa đổi, bố sung, thay thế một số nội dung cia Thông tư số 27/2014/TT-BCT ngày 04 tháng 9 năm 2014 của Bộ trưởng Bộ Công 4 16 Thương quy định về quá cảnh hang hóa của Vương quốc Campuchia qua lãnh thé nước Cộng hòa xã hội chủ nghĩa Việt Nam 1. Sửa đổi, bổ sung khoản | Điều 3 như sau: “1, Đối với hàng hóa là vũ khí, đạn dược, vật liệu nỗ và trang thiết bị quân sự phục vụ vào mục đích an ninh, quốc phòng quy định tại khoản 3 Điều 4 Hiệp định, chủ hàng gửi Đơn đề nghị cho phép quá cảnh hàng hóa (theo mẫu quy định tại Phụ lục I ban hành kèm theo Thông tư sô 24/2024/TT-BCT ngày 08 tháng 11 năm 2024 của Bộ trưởng Bộ Công Thương sửa đổi, bổ sung một số điều của Thông tư số 27/2014/TT-BCT ngày 04 tháng 9 năm 2014 của Bộ trưởng Bộ Công Thương quy định về quá cảnh hàng hóa của Vương quốc Campuchia qua lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam) đến Bộ Công Thương. Trường hợp hồ sơ chưa đầy đủ, đúng quy định, trong thời hạn 03 ngày làm việc, kể từ ngày tiếp nhận hồ sơ, Bộ Công Thương có văn bản yêu cầu chủ hàng hoàn thiện hồ sơ. Trong thời hạn 05 ngày làm việc, kể từ ngày nhận được hồ. sơ đầy đủ, đúng quy định của chủ hàng, Bộ Công Thương có văn bản lây ý kiên Bộ Quôc phòng, Bộ Công an. Trong thời hạn 05 ngày làm việc, ké từ ngày nhận được văn bản lấy ý kiến của Bộ Công Thương, Bộ Quốc phòng và Bộ Công an có văn bản trả lời. _ Trong thời hạn 05 ngày làm việc, kể từ ngày nhận được ý kiến của Bộ Quôc phòng và Bộ Công an, Bộ Công Thương có văn bản trả lời chủ hàng, trường hợp không châp thuận phải nêu rõ lý do.” 2. Thay thế cụm từ “Phòng Quản lý Xuất nhập khâu khu vực thành phó Hồ Chí Minh (Cục Xuất nhập khẩu - Bộ Công Thương)” bằng cụm từ “Cục Xuất nhập khẩu - Bộ Công Thương” tại khoản 2 Điều 3 và Điều 5.",
      "sha256_pdf": "6858983812e30731e1bfbf41e33466e243fc262f37f32df47490c5c6d4589e80",
      "van": "1903a2b465986a150b8389cec5998fe3ff5efa41e3330ea1b4b8f8700c827d9e",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "38-2025-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:21",
+       "id_dieu_dich": "vb:38-2025-tt-bct:d:20",
+       "van_dieu_nguon": "2e1b95a46d3142e26150655e95ef61f93c106acaa406a47bb1fd645d699d8b5f",
+       "dieu_nguon": 21,
+       "khoan_nguon": null,
+       "khoan_dich": "2",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 21 26/2026/TT-BCT",
+       "trich_yeu": "Điều 21. Bãi bỏ khoản 2 Điều 20 Thông tư số 38/2025/TT-BCT.",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:38-2025-tt-bct:d:21",
@@ -116894,8 +117331,28 @@
      "noi_dung": "Điều 21. Sửa đối, bo sung, thay thế một số nội dung của Thông tư số 24/2024/TT-BCT ngày 08 tháng 11 năm 2024 của Bộ trướng Bộ Công Thương sửa đổi, bd sung một số điều của Thông tư số 27/2014/TT- BCT ngày 04 tháng 9 năm 2014 của Bộ trưởng Bộ Công Thương quy định về quá cảnh hàng hóa của Vương quốc Campuchia qua lãnh tho nước Cộng hòa xã hội chủ nghĩa Việt Nam 1. Sửa đổi khoản 4 Điều | như sau: “4, Sửa đôi Điều 15 như sau: “Điều 15. Tổ chức thực hiện 1. Cục Xuất nhập khẩu tiếp nhận, thâm định hồ sơ quy định tại khoản 1, khoản 3, khoản 4 Điêu 3; khoản 4 Điều 12 Thông tư này và trình Lãnh đạo Bộ Công Thương xem xét, quyết định. 2. Bộ trưởng Bộ Công Thương phân cấp cho Cục Xuất nhập khẩu tiếp nhận, thâm định hỗ sơ và thực hiện cấp giấy phép quá cảnh hàng hóa quy định Ls 17 tại khoản 2 Điều 3 Thông tư này.” 2. Sửa đổi khoản 4 Điều 2 như sau: “Bãi bỏ cụm từ “Địa chỉ: 12 Võ Văn Kiệt, quận 1, thành phó Hồ Chí Minh, Việt Nam” tại khoản 2 Điêu 3.” _ 3. Thay the cụm từ “Phong Quản lý Xuất nhập khẩu khu vực thành phố Hô Chi Minh” bang cụm từ “[Cơ quan cấp phép]” tại Phụ lục II, Phụ lục IV.",
      "sha256_pdf": "6858983812e30731e1bfbf41e33466e243fc262f37f32df47490c5c6d4589e80",
      "van": "42f1e5d3971d2666332d0528db201d613a3a8085c6566517959a6a611283ddcb",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_BAI_BO",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "38-2025-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:21",
+       "id_dieu_dich": "vb:38-2025-tt-bct:d:21",
+       "van_dieu_nguon": "2e1b95a46d3142e26150655e95ef61f93c106acaa406a47bb1fd645d699d8b5f",
+       "dieu_nguon": 21,
+       "khoan_nguon": null,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 21 26/2026/TT-BCT",
+       "trich_yeu": "Điều 21. Bãi bỏ Điều 21 Thông tư số 38/2025/TT-BCT.",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:38-2025-tt-bct:d:22",
@@ -116903,8 +117360,28 @@
      "noi_dung": "Điều 22. Sửa déi, bo sung, thay thế một số nội dung của Thông tư số 11/2015/TT-BCT ngày 04 tháng 6 năm 2015 của Bộ trưởng Bộ Công Thương quy định về quá cảnh hàng hóa của nước cộng hòa nhân dân Trung Hoa qua lãnh thé nước Cộng hòa xã hội chủ nghĩa Việt Nam 1. Sửa đổi, bổ sung Điều 5 như sau: “Điều 5. Tham quyền giải quyết hồ sơ và hình thức nộp hồ sơ 1. Bộ trưởng Bộ Công Thương phân cấp cho Cục Xuất nhập khâu tiếp nhận, thẩm định hô sơ và thực hiện cập giây phép quá cảnh hàng hóa đối VỚI hàng hóa quy định tại khoản 2 Điều 3 Thông tư này (trừ vật liệu nỗ công nghiệp). 2. Cục Xuất nhập khẩu tiếp nhận, thẩm định hồ sơ đề nghị quá cảnh hàng hóa là vật liệu nô công nghiệp và trình Lãnh đạo Bộ Công Thương xem xét, quyết định. 3. Hình thức nộp hồ sơ quy định tại khoản 2 Điều 3, Điều 13, Điều 14, Điều 15 Thông tư này bao gồm trực tiếp, qua dịch vụ bưu chính hoặc trực tuyến tại Cổng dịch vụ công của Bộ Công Thương.” 2. Sửa đổi, bổ sung khoản 2 Điều 6 như sau: “2, Đối với thủ tục cấp giấy phép quá cảnh vật liệu nổ công nghiệp, trình tự, thời hạn giải quyết hồ sơ như sau: a) Trường hợp hỗ sơ chưa đầy đủ, đúng quy định, trong thời hạn 03 ngày làm việc, ké từ ngày tiếp nhận hồ sơ, Bộ Công Thương có văn bản yêu cầu chủ hàng hoàn thiện hồ sơ. b) Trong thời hạn 05 ngày làm việc, kể từ ngày nhận được hồ sơ đầy đủ, đúng quy định của chủ hàng, Bộ Công Thương có văn bản lấy ý kiến Bộ Quốc phòng, Bộ Công an. Trong thời hạn 05 ngày làm việc, ké từ ngày nhận được van bản lấy ý kiến của Bộ Công Thương, Bộ Quốc phòng và Bộ Công an có văn bản trả lời. c) Trong thời hạn 05 ngày làm việc, ké từ ngày nhận được ý kiến của Bộ Quốc phòng và Bộ Công an, Bộ Công Thương có văn ban trả lời chủ hàng, trường hợp không chấp thuận phải nêu rõ lý do.”. 3. Sửa đổi, bổ sung khoản I Điều 18 như sau: 4, 18",
      "sha256_pdf": "6858983812e30731e1bfbf41e33466e243fc262f37f32df47490c5c6d4589e80",
      "van": "5675c2eeecb6d918e0cdd104de68d7779db1cb34639fdbc6158641d102a71b89",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "38-2025-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:21",
+       "id_dieu_dich": "vb:38-2025-tt-bct:d:22",
+       "van_dieu_nguon": "2e1b95a46d3142e26150655e95ef61f93c106acaa406a47bb1fd645d699d8b5f",
+       "dieu_nguon": 21,
+       "khoan_nguon": null,
+       "khoan_dich": "1, 3, 4",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 21 26/2026/TT-BCT",
+       "trich_yeu": "Điều 21. Bãi bỏ khoản 1, khoản 3, khoản 4 Điều 22 Thông tư số 38/2025/TT-BCT.",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:38-2025-tt-bct:d:23",
@@ -116995,8 +117472,28 @@
      "noi_dung": "Điều 30. Sửa đổi, bo sung một số điều Thông tư số 57/2018/TT-BCT ngày 26 tháng 12 năm 2018 cúa Bộ trưởng Bộ Công Thương quy định chi tiết một số điều của các Nghị định liên quan đến kinh doanh thuốc lá 1. Sửa đổi khoản 1 Điều 21 như sau: “1, Cục Công nghiệp theo chức năng nhiệm vụ của mình, chủ trì và phối hợp với các đơn vị thuộc Bộ thực hiện các nhiệm vụ sau: a) Tô chức tiếp nhận hồ sơ, kiểm tra, giám sat, tham định, trình Lãnh dao Bộ phê duyệt về chủ trương đầu tư sản xuất sản phẩm thuốc lá, Giấy phép san xuất sản phâm thuốc lá. b) Xây dựng kế hoạch kiểm tra và tổ chức hướng dẫn, kiểm tra các tô chức, cá nhân thực hiện quy định tại Nghị định số 67/2013/NĐ-CP và các Nghị định sửa đổi, bỗ sung, Thông tư này. c) Tổ chức tiếp nhận hồ sơ, kiểm tra, giám sát, thâm định, trình Lãnh đạo Bộ phê duyệt về chủ trương đối với các hoạt động khác liên quan đến kinh doanh thuốc lá theo quy định”. a 25 2. Sửa đổi tiêu đề khoản 5, điểm a khoản 5 Điều 21 như sau: “5. Uy ban nhân dân cấp xã có trách nhiệm: a) Tổ chức tiếp nhận hồ sơ, kiểm tra, thẩm định, cấp, cấp lại, sửa đổi, bd sung, thu hồi Giấy phép bán lẻ sản phẩm thuốc lá thuộc thẩm quyền theo quy định tại Thông tư này:” 3. Sửa đổi khoản 3 Điều 21 như sau: “3. Cục Quản lý và Phát triển thị trường trong nước theo chức năng, nhiệm vụ chủ trì, phối hợp các đơn vị thực hiện tổ chức kiểm tra các tô chức, cá nhân có liên quan về việc tuân thủ theo quy định tại Nghị định số 67/2013/NĐ- CP và các Nghị định sửa đổi, bổ sung, Thông tư này và những quy định của pháp luật liên quan.” 4. Sửa đổi khoản 6 Điều 21 như sau:",
      "sha256_pdf": "6858983812e30731e1bfbf41e33466e243fc262f37f32df47490c5c6d4589e80",
      "van": "d88873adf26b7b4a7e6d6777b23cf0c25ed275d0d9628c4da9df854c3f9f5c12",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "38-2025-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:8",
+       "id_dieu_dich": "vb:38-2025-tt-bct:d:30",
+       "van_dieu_nguon": "27dc945334bf4aa63c0203354520df60556e228b1353fe43947032bd29e7d98f",
+       "dieu_nguon": 8,
+       "khoan_nguon": 3,
+       "khoan_dich": "1, 2, 3, 4",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 8 khoản 3 26/2026/TT-BCT",
+       "trich_yeu": "3. Bãi bỏ khoản 1, khoản 2, khoản 3, khoản 4 Điều 30 Thông tư số 38/2025/TT-BCT.",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:38-2025-tt-bct:d:31",
@@ -117004,8 +117501,28 @@
      "noi_dung": "Điều 31. Sửa đối, bố sung, thay thế một số nội dung tại Thông tư số 43/2023/TT-BCT của Bộ trưởng Bộ Công Thương sửa đổi, bỗ sung một số điều của Thông tư số 57/2018/T T- BCT ngày 26 tháng 12 năm 2018 của Bộ Công Thương quy định chỉ tiết một số điều của các Nghị định liên quan đến kinh doanh thuốc lá 1. Sửa đổi, b6 sung khoản 2 Điều 1 như sau: “2. Khoản 9 Điều 13 được sửa đổi như sau: 9. Định kỳ 06 (sáu) tháng Nhà cung, cấp sản phẩm thuốc lá phải gửi báo cáo thống kê sản lượng, loại sản phẩm thuốc lá kinh doanh (theo hệ thống phân iS 26 phối, bán buôn, bán lẻ) của đơn vị mình về Cục Quản lý và Phát triển thị trường trong nước - Bộ Công Thương và Sở Công Thương nơi doanh nghiệp đặt trụ sở chính (trước ngày 10 tháng 01 hàng năm đối với báo cáo cả năm và trước ngày 10 tháng 7 hàng năm doi với báo cáo 6 tháng đầu năm) theo mau Phụ lục 8 và 9 kèm theo Thông tư này.” 2. Thay thế các cụm từ “Cục Công nghiệp, Bộ Công Thương”, “Cục Công nghiệp - Bộ Công Thương”, “Bộ Công Thương” tại Điều 3 và tại cáo Phụ lục 1, 2, 3, 4, 5, 6 bang cụm từ “Cơ quan quản ly nhà nước có thâm quyền”. 3. Thay thế Phụ lục 8, 9, 10 Thông tư số 43/2023/TT-BCT bằng các phụ lục long ứng tại Mẫu số 19, 20, 01 phan II Phụ lục I ban hành kèm theo Thông tư này.",
      "sha256_pdf": "6858983812e30731e1bfbf41e33466e243fc262f37f32df47490c5c6d4589e80",
      "van": "0edcad0d2a7e0235e400aa98ceab2319593def391e873bd9f42ea3bb614e6b7d",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "38-2025-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:8",
+       "id_dieu_dich": "vb:38-2025-tt-bct:d:31",
+       "van_dieu_nguon": "27dc945334bf4aa63c0203354520df60556e228b1353fe43947032bd29e7d98f",
+       "dieu_nguon": 8,
+       "khoan_nguon": 3,
+       "khoan_dich": "1",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 8 khoản 3 26/2026/TT-BCT",
+       "trich_yeu": "3. Bãi bỏ khoản 1 Điều 31 Thông tư số 38/2025/TT-BCT.",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:38-2025-tt-bct:d:32",
@@ -117013,8 +117530,31 @@
      "noi_dung": "Điều 32. Bo sung các biểu mẫu thực hiện một số thủ tục hành chính trong lĩnh vực thuốc lá theo quy định tại Nghị định số 146/2025/NĐ- CP ngày 12 tháng 6 năm 2025 của Chính phủ quy định về phân quyền, phân cap trong lĩnh vực công nghiệp và thương mai Văn bản đề nghị cho phép sản xuất sản phẩm thuốc lá mang nhãn hiệu nước ngoài tiêu thụ tại Việt Nam, văn bản đề nghị chấp thuận đầu tư nước ngoài theo hình thức liên doanh sản xuất san phẩm thuốc lá, văn bản đề nghị chấp thuận hợp đồng nhượng quyền sở hữu công nghiệp sản xuất thuốc lá, văn bản đề nghị nhượng bán, xuất khâu, tái xuất, thanh lý máy móc thiết bị chuyên ngành thuốc lá của các doanh nghiệp sản xuất thuốc lá, chế biến nguyên liệu thuốc lá, văn bản đề nghị thuê, mượn, chuyển. nhượng máy móc thiết bị chuyên ngành thuốc lá của các doanh nghiệp sản xuất còn dư năng lực hoặc điều chuyên năng lực sản xuất sản phẩm thuốc lá của doanh nghiệp quy định tại điểm 1 Phan I, điểm 1 Phần II, điểm 1 Phần II, tiết a điểm 1 Phần X, Phần XIV Mục B Phụ lục V ban hành kèm theo Nghị định số 146/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của Chính phủ theo Mẫu số 01 tại Phụ lục II ban hành kèm theo Thông tư này. Chương XIV LĨNH VUC THƯƠNG MẠI QUOC TE",
      "sha256_pdf": "6858983812e30731e1bfbf41e33466e243fc262f37f32df47490c5c6d4589e80",
      "van": "84f9aeacbc6b06b354a85351a4af1211557ad8bffffd259ea6a74504d2b3dc07",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "38-2025-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:8",
+       "id_dieu_dich": "vb:38-2025-tt-bct:d:32",
+       "van_dieu_nguon": "27dc945334bf4aa63c0203354520df60556e228b1353fe43947032bd29e7d98f",
+       "dieu_nguon": 8,
+       "khoan_nguon": 1,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 8 khoản 1 26/2026/TT-BCT",
+       "trich_yeu": "1. Sửa đổi, bổ sung Điều 32 Thông tư số 38/2025/TT-BCT.",
+       "trich_dan_thay_the": "Điều 32. Bo sung các biểu mẫu thực hiện một số thủ tục hành chính trong lĩnh vực thuốc lá theo quy định tại Nghị định số 146/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của Chính phủ quy định về phân quyền, phân cấp trong lĩnh vực công nghiệp và thương mại Văn bản đề nghị chấp thuận đầu tư nước ngoài theo hình thức liên doanh sản xuất sản phẩm thuốc lá, văn bản đề nghị chấp thuận hợp đồng nhượng quyền sở hữu công nghiệp sản xuất thuốc lá, văn bản đề nghị thuê, mượn, chuyền nhượng máy móc thiết bị chuyên ngành thuốc lá của các doanh nghiệp sản xuât còn dư năng lực hoặc điều chuyên năng lực sản xuất sản phâm thuốc lá của doanh nghiệp quy định tại điểm 1 Phần I, diém 1 Phan III, Phan XIV Muc B Phu luc V ban hanh kém theo Nghị định số 146/2025/NĐ-CP ngày 12 tháng 6 năm 2025 sie Chính phủ theo Mẫu số 01 tại Phu luc II ban hành kèm theo Thông tư này.",
+       "vi_tri_trich_dan": [
+        118,
+        966
+       ]
+      }
+     ]
     },
     {
      "id": "vb:38-2025-tt-bct:d:33",
@@ -126181,8 +126721,28 @@
      "noi_dung": "Điều 1. Sửa đổi khoản 1, khoản 9 Điều 13 của Thông tư số 57/2018/TT- BCT ngày 26 tháng 12 nam 2018 của Bộ trưởng Bộ Công Thương quy định chỉ tiết một số điều của các nghị định liên quan đến kinh doanh thuốc lá 1. Khoản 1 Điều 13 được sửa đổi như sau: | “1, Định kỳ 06 (sáu) tháng, doanh nghiệp sản xuất sản phẩm thuốc lá, nhập khẩu thuốc lá phải gửi báo cáo về Bộ Công Thương về hoạt động sản xuất sản phẩm thuốc lá và nhập khẩu sản phẩm thuốc lá (trước ngày 10 tháng 01 hàng năm đối với báo cáo cả năm và trước ngày 10 tháng 7 hàng năm doi với báo cáo 6 tháng đầu năm) theo mẫu Phụ lục 7 kèm theo Thông tư nay.” 2. Khoản 9 Điều 13 được sửa đổi như sau: “9, Định kỳ 06 (sáu) tháng Nhà cung cấp sản phẩm thuốc lá phải gửi báo cáo thống kê sản lượng, loại sản phẩm thuốc lá kinh doanh (theo hệ thống phân phối, bán buôn, bán lẻ) của đơn vị mình về Vụ Thị trường trong nước - Bộ Công Thương và Sở Công Thương nơi doanh nghiệp đặt trụ sở chính (trước ngày 10 tháng 01 hàn năm đối với báo cáo cả năm và trước ngày 10 tháng 7 hàng nam đối với báo cáo 6 tháng đầu năm) theo mẫu Phụ lục 8 và 9 kèm theo Thông tư nay.” ¿",
      "sha256_pdf": "25328b27048ec204c2b513d71125af0426fa6d7a11eff998ab21a6f234858ea2",
      "van": "523511a570cd883f8901cfb6681824cc16e15195492107b5dff6a8bff6119033",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "43-2023-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:7:k:3",
+       "id_dieu_dich": "vb:43-2023-tt-bct:d:1",
+       "van_dieu_nguon": "8653d6f9bdfefca18b7c52f777d356368b2d14c08a26ce69544fa402e6053aab",
+       "dieu_nguon": 7,
+       "khoan_nguon": 3,
+       "khoan_dich": "2",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 7 khoản 3 26/2026/TT-BCT",
+       "trich_yeu": "3. Bãi bỏ khoản 2 Điều 1 Thông tư số 43/2023/TT-BCT.",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:43-2023-tt-bct:d:2",
@@ -126199,8 +126759,28 @@
      "noi_dung": "Điều 3. Mẫu đơn đề nghị nhập khẩu thuốc lá nhằm mục đích phi thương mại; đầu tư đổi mới thiết bị, công nghệ, đầu tư sản xuất thuốc lá xuất khẩu, gìa công thuốc lá xuất khẩu, di chuyển địa điểm theo quy hoạch; đầu tư chế biến nguyên liệu thuốc lá; nhập khẩu máy moc, thiết bị chuyên ngành thuốc lá; nhập khẩu nguyên liệu thuốc lá để chế biến nguyên liệu thuốc lá xuất khẩu hoặc gia công chế biến nguyên liệu thuốc lá xuất khẩu; nhập khẩu ¡nguyên liệu thuốc lá, giấy cuốn điều thuốc lá để sản xuất sản phẩm thuốc lá xuất khau hoặc gia cong xuất khẩu sản phẩm thuốc lá; nhập khẩu nguyên liệu thuốc lá, giấy cuốn điều thuốc lá để sản xuất sản phẩm thuốc lá tiêu thụ trong nước 1. Doanh nghiệp nhập khẩu thuốc lá nhằm mục đích phi thương mại gửi đơn đăng ký theo mẫu Phụ lục 1 kèm theo Thông tư này về Cục Công nghiệp, Bộ Công Thương. 2. Doanh nghiệp đầu tư đổi mới thiết bị, công nghệ, đầu tư sản xuất thuốc lá xuất khẩu, gia công thuốc lá xuất khẩu, đi chuyển địa điểm theo quy hoạch; đầu tu chế biến nguyên liệu thuốc lá gửi đơn đăng ký theo mẫu Phụ lục 2 kèm theo Thông tư này về Cục Công nghiệp, Bộ Công Thương. 3. Doanh nghiệp nhập khâu máy móc, thiết bị chuyên ngành thuốc lá gửi đơn đăng ky theo mẫu Phụ lục 3 kèm theo Thông tu này về Cục Công nghiệp, Bộ Công Thương. 4. Doanh nghiệp nhập khẩu nguyên liệu thuốc lá để chế biến nguyên liệu thuốc lá xuất khẩu hoặc gia công chế biến nguyên liệu thuốc lá xuất khẩu gửi đơn đăng ký theo mẫu Phụ lục 4 kèm theo Thông tư này về Cục Công nghiệp, Bộ Công Thương. 5. Doanh nghiệp nhập khẩu nguyên liệu thuốc lá, giấy cuốn điếu thuốc lá để sản xuất sản pham thuốc lá xuất khâu hoặc gia công xuất khẩu sản phẩm thuốc lá gửi đơn đăng ký theo mẫu Phụ lục 5 kèm theo Thông tư này về Cục Công nghiệp, Bộ Công Thương.",
      "sha256_pdf": "25328b27048ec204c2b513d71125af0426fa6d7a11eff998ab21a6f234858ea2",
      "van": "1038b7de44d297a9f127129022b3d5ea9e5b24a41516a6e959c024e522da7608",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "43-2023-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:7:k:1",
+       "id_dieu_dich": "vb:43-2023-tt-bct:d:3",
+       "van_dieu_nguon": "e57ce63840d381baf3a389be7744b8b0d01f780d1c45e90eb7440783b34095b8",
+       "dieu_nguon": 7,
+       "khoan_nguon": 1,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 7 khoản 1 26/2026/TT-BCT",
+       "trich_yeu": "1. Sửa đổi, bổ sung Điều 3 Thông tư số 43/2023/TT-BCT (do OCR chèn ký tự rác giữa tiêu đề nên giữ null cho trich_dan_thay_the).",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:43-2023-tt-bct:d:4",
@@ -126208,8 +126788,31 @@
      "noi_dung": "Điều 4. Mẫu văn bản trả loi nhập khẩu thuốc lá nhằm mục đích phì thương - mại đầu tư đổi mới thiết bị, công nghệ, đầu tư sản xuất thuốc lá xuất khẩu, gia công thuốc lá xuất khẩu, di chuyển địa điểm theo quy hoạch; đầu tư chế biến nguyên liệu thuốc lá; nhập khẩu máy móc, thiết bị chuyên ngành thuốc lá; nhập aa ft 4 khẩu nguyên liệu thuốc lá để chế biến nguyên liệu thuốc lá xuất khẩu hoặc gia công chế biến nguyên liệu thuốc lá xuất khẩu; nhập khẩu nguyên liệu thuốc lá, giấy cuốn diéu thuốc lá dé sản xuất sản phẩm thuốc lá xuất khẩu hoặc gia công xuất khẩu sản phẩm thuốc lá; nhập khẩu nguyên liệu thuốc lá, giấy cuốn điều thuốc lá dé sản xuất sản phẩm thuốc lá tiêu thụ trong nước Mẫu văn ban trả lời về nhập khâu thuốc lá nhằm mục đích phi thương mại; đầu tư đổi mới thiết bị, công nghệ, đầu tư sản xuất thuốc lá xuất khẩu, gia côn thuốc lá xuất khẩu, di chuyên địa điểm theo quy hoạch; đầu tư chế biến nguyên liệu thuốc lá; nhập khâu máy móc, thiết bị chuyên ngành thuốc lá; nhập khẩu nguyên liệu thuốc lá để chế biến nguyên liệu thuốc lá xuất khẩu hoặc gia công chế biến nguyên liệu thuốc lá xuất khâu; nhập khẩu nguyên liệu thuốc lá, giấy cuỗn điếu thuốc lá để sản xuất sản phẩm thuốc lá xuất khẩu hoặc gia công xuất khâu sản phẩm thuốc lá; nhập khẩu nguyên liệu thuốc lá, giấy cuốn điếu thuốc lá để sản xuất sản phẩm thuốc lá tiêu thụ trong nước theo mẫu Phụ lục 10, 11, 12, 13, 14, 15 kèm theo Thông tư này.",
      "sha256_pdf": "25328b27048ec204c2b513d71125af0426fa6d7a11eff998ab21a6f234858ea2",
      "van": "38b3ac3ed1dcaf3056b10df9f95a8412392cb357a6ebb464ecbef84fbb4c0cff",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "26/2026/TT-BCT",
+       "slug_nguon": "26-2026-tt-bct",
+       "slug_dich": "43-2023-tt-bct",
+       "id_dieu_nguon": "vb:26-2026-tt-bct:d:7:k:2",
+       "id_dieu_dich": "vb:43-2023-tt-bct:d:4",
+       "van_dieu_nguon": "eca141524e5e80e1b3ad1e024573253a3b5e9943a34be16692cc72be2f3d72c4",
+       "dieu_nguon": 7,
+       "khoan_nguon": 2,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-05-29",
+       "trang_pdf": null,
+       "can_cu": "Điều 7 khoản 2 26/2026/TT-BCT",
+       "trich_yeu": "2. Sửa đổi, bổ sung Điều 4 Thông tư số 43/2023/TT-BCT.",
+       "trich_dan_thay_the": "Điều 4. Mẫu văn bản trả lời nhập khẩu thuốc lá nhằm mục đích phi thương mại; nhập khẩu nguyên liệu thuốc lá để chế biến nguyên liệu thuốc lá xuất khẩu hoặc gia công chế biến nguyên liệu thuốc lá xuất khẩu; nhập khẩu nguyên liệu thuốc lá, giấy cuon diéu thuốc lá dé sản xuất san phẩm thuốc lá xuất khẩu hoặc gia công xuất khẩu sản phẩm t thuốc lá; „nhập khẩu nguyên liệu thuốc lá, giấy cuốn điếu thuốc lá để sản xuất sản phẩm thuốc lá tiêu thụ trong nước Mau văn bản trả lời về nhập khẩu thuốc lá nhằm mục dich phi thương mại; nhập khẩu nguyên liệu thuốc lá để chế biến nguyên liệu thuốc lá xuất khẩu hoặc gia công chế biến nguyên liệu thuốc lá xuất khâu; nhập khẩu nguyên liệu thuốc lá, giây cuốn diéu thuốc lá để sản xuất sản phẩm thuốc lá xuất khẩu hoặc gia công xuất khẩu sản phẩm thuốc lá; nhập khẩu nguyên liệu thuốc lá, giấy cuôn điều thuốc lá để sản xuất sản phẩm thuốc lá tiêu thụ trong nước theo mâu Phụ lục 10, 13, 14, 15 kèm theo Thông tư này.",
+       "vi_tri_trich_dan": [
+        37,
+        991
+       ]
+      }
+     ]
     },
     {
      "id": "vb:43-2023-tt-bct:d:5",
