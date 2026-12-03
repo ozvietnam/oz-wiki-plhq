@@ -27363,6 +27363,24 @@
       "trongSo": 0
     },
     {
+      "ma": "HANG_THAT_CHUA_DOI_CHIEU_KTCN",
+      "muc": "Vừa",
+      "tieuDe": "Hàng thật mã 85364990 chưa đối chiếu danh mục KTCN 2026",
+      "muc_tieu": "85364990",
+      "viec": "Món hàng thật (OZ, gặp gần nhất 2026-11-30) mang mã 85364990 nhưng chưa bảng danh mục KTCN 2026 nào trong danh-muc/ phủ mã này. Biểu thuế đang dẫn: 1182/QĐ-BCT, 34/2025/TT-BCT, 42/2019/TT-BCT, 1182/QĐ-BCT-PL1. Bảng KTCN 2026 có dòng cùng nhóm 8536: 33/2026/TT-BCT, 36/2026/TT-BKHCN — mở bản gốc đối chiếu xem mã 85364990 có bị trích sót không. Kết luận: thuộc diện → bổ sung dòng vào bảng (docs/luoc-do-danh-muc-hs.md); không thuộc diện → ghi 1 dòng vào doi-chieu/hang-that.csv (ma_hs,ket_luan,can_cu,ngay,ghi_chu) để việc tự đóng.",
+      "luong": "danh-muc-hs",
+      "trongSo": 2500
+    },
+    {
+      "ma": "HANG_THAT_CHUA_DOI_CHIEU_KTCN",
+      "muc": "Thấp",
+      "tieuDe": "Hàng thật mã 85423900 chưa đối chiếu danh mục KTCN 2026",
+      "muc_tieu": "85423900",
+      "viec": "Món hàng thật (OZ, gặp gần nhất 2026-11-23) mang mã 85423900 nhưng chưa bảng danh mục KTCN 2026 nào trong danh-muc/ phủ mã này. Biểu thuế đang dẫn: 11/2018/TT-BTTTT. Bảng KTCN 2026 có dòng cùng nhóm 8542: 126/2026/TT-BQP — mở bản gốc đối chiếu xem mã 85423900 có bị trích sót không. Kết luận: thuộc diện → bổ sung dòng vào bảng (docs/luoc-do-danh-muc-hs.md); không thuộc diện → ghi 1 dòng vào doi-chieu/hang-that.csv (ma_hs,ket_luan,can_cu,ngay,ghi_chu) để việc tự đóng.",
+      "luong": "danh-muc-hs",
+      "trongSo": 1500
+    },
+    {
       "ma": "HS_API_CHO_MO_CHAN",
       "muc": "Thấp",
       "tieuDe": "Chờ mở chặn 6266/QĐ-BCA (THIEU_BAI_TUONG_MINH) — 19 mã HS",
@@ -27388,24 +27406,6 @@
       "viec": "Đã ghi xac_minh.chan: THIEU_PDF_A (2026-11-26). Việc tiếp: Đã rà soát lại ngày 26-11-2026 trên vanban.bocongan.gov.vn (API law-document/directive-document), vbpl.vn, congbao.chinhphu.vn và vanban.chinhphu.vn: đều không công bố QĐ 9981/QĐ-BCA; link customs cũ đã 404. Giữ nguyên tình trạng CHUA_XAC_MINH chờ bản gốc bậc A (không tự chốt từ nguồn thứ cấp hoặc TT 125/2026/TT-BCA).. Không săn lại cùng URL chết — chạy node tools/san-hieu-luc.mjs để xem hàng đợi còn làm được.",
       "luong": "hieu-luc",
       "trongSo": 12
-    },
-    {
-      "ma": "HS_API_CHO_MO_CHAN",
-      "muc": "Thấp",
-      "tieuDe": "Chờ mở chặn 45/2024/TT-BCT (SO_HIEU_LECH) — 1 mã HS",
-      "muc_tieu": "45/2024/TT-BCT",
-      "viec": "Đã ghi xac_minh.chan: SO_HIEU_LECH (2026-10-04). Việc tiếp: Theo dõi sửa data/tax.json (mã 26140010) và data/legal-docs.json bên hs-code-api từ 45/2024/TT-BCT → 45/2023/TT-BCT tại https://github.com/ozvietnam/hs-code-api/issues/1987 (Công báo không có 45/2024/TT-BCT; văn bản đúng ngày 2023-12-29 là 45/2023/TT-BCT).. Không săn lại cùng URL chết — chạy node tools/san-hieu-luc.mjs để xem hàng đợi còn làm được.",
-      "luong": "hieu-luc",
-      "trongSo": 1
-    },
-    {
-      "ma": "HS_API_LECH_THU_VIEN",
-      "muc": "Vừa",
-      "tieuDe": "3546/QĐ-BCT: hs-code-api ghi ACTIVE, sổ ghi HET_HIEU_LUC",
-      "muc_tieu": "3546/QĐ-BCT",
-      "viec": "Thư viện /api/legal-docs của hs-code-api (3546/QD-BCT-2025) ghi khác sổ. Đối chiếu nguồn A: sổ sai thì sửa sổ; sổ đúng thì ghi hieu_luc_da_doi_chieu: true và mở issue bên hs-code-api.",
-      "luong": "hieu-luc",
-      "trongSo": 0
     },
     {
       "ma": "BIEU_THUE_HIEN_HANH_DA_HET",

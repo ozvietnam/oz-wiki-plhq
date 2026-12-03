@@ -1,9 +1,9 @@
 {
  "_comment": "Chụp từ hs-code-api (scripts/bench-plhq.mjs) bằng node tools/nhu-cau.mjs — KHÔNG sửa tay. tools/diem-mu.mjs đọc tệp này.",
  "nguon": "https://raw.githubusercontent.com/ozvietnam/hs-code-api/main/data/plhq-bench-latest.json",
- "ngayDo": "2026-11-21",
- "registryVersionKhiDo": "2026-11-21",
- "maHsCoChinhSach": 7673,
+ "ngayDo": "2026-12-03",
+ "registryVersionKhiDo": "2026-12-03",
+ "maHsCoChinhSach": 7661,
  "vanBanDuocDan": [
   {
    "soHieu": "42/2019/TT-BCT",
@@ -196,19 +196,14 @@
    "soMaHs": 17
   },
   {
-   "soHieu": "2822/QĐ-BCT",
+   "soHieu": "45/2023/TT-BCT",
    "found": true,
    "soMaHs": 16
   },
   {
-   "soHieu": "45/2023/TT-BCT",
+   "soHieu": "2822/QĐ-BCT",
    "found": true,
-   "soMaHs": 15
-  },
-  {
-   "soHieu": "691/QĐ-BCT",
-   "found": true,
-   "soMaHs": 14
+   "soMaHs": 16
   },
   {
    "soHieu": "9981/QĐ-BCA",
@@ -221,12 +216,7 @@
    "soMaHs": 10
   },
   {
-   "soHieu": "715/QĐ-BCT",
-   "found": true,
-   "soMaHs": 8
-  },
-  {
-   "soHieu": "2333/QĐ-BCT",
+   "soHieu": "2174/QĐ-BCT",
    "found": true,
    "soMaHs": 8
   },
@@ -246,7 +236,7 @@
    "soMaHs": 6
   },
   {
-   "soHieu": "3546/QĐ-BCT",
+   "soHieu": "2652/QĐ-BCT",
    "found": true,
    "soMaHs": 6
   },
@@ -254,11 +244,6 @@
    "soHieu": "366/QĐ-BKHCN",
    "found": true,
    "soMaHs": 6
-  },
-  {
-   "soHieu": "1978/QĐ-BCT",
-   "found": true,
-   "soMaHs": 5
   },
   {
    "soHieu": "2531/QĐ-BCT",
@@ -286,7 +271,7 @@
    "soMaHs": 2
   },
   {
-   "soHieu": "228/QĐ-BCT",
+   "soHieu": "1400/QĐ-BCT",
    "found": true,
    "soMaHs": 2
   },
@@ -301,11 +286,6 @@
    "soMaHs": 2
   },
   {
-   "soHieu": "45/2024/TT-BCT",
-   "found": true,
-   "soMaHs": 1
-  },
-  {
    "soHieu": "1914/QĐ-BCT",
    "found": true,
    "soMaHs": 1
@@ -316,12 +296,5 @@
    "soMaHs": 1
   }
  ],
- "thuVienLech": [
-  {
-   "code": "3546/QD-BCT-2025",
-   "thuVien": "ACTIVE",
-   "so": "HET_HIEU_LUC",
-   "soHieu": "3546/QĐ-BCT"
-  }
- ]
+ "thuVienLech": []
 }
