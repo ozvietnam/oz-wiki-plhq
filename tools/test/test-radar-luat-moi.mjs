@@ -191,6 +191,41 @@ try {
     && thuocPhamVi('80/2026/TT-BYT', 'Quy định cấp giấy phép nhập khẩu thuốc chưa có giấy đăng ký lưu hành phục vụ nhu cầu điều trị đặc biệt tại cơ sở khám bệnh, chữa bệnh')
     && thuocPhamVi('16/2026/TT-BNV', 'Quy định Danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao thuộc trách nhiệm quản lý nhà nước của Bộ Nội vụ'));
 
+  // 3d. Hồi quy #858: chặn triệt để văn bản xét tặng/phong tặng danh hiệu vinh dự nhà nước ("Thầy thuốc nhân dân", "Thầy thuốc ưu tú", ...)
+  // và chữ "thuốc" bên trong "thầy thuốc", đồng thời giữ 100% văn bản nhập khẩu thuốc/nguyên liệu làm thuốc/dược liệu thật
+  const VB_2353_THAY_THUOC = {
+    soHieu: '2353/QĐ-TTg',
+    moTa: 'Về việc thành lập Hội đồng cấp Nhà nước xét tặng danh hiệu “Thầy thuốc nhân dân”, “Thầy thuốc ưu tú” lần thứ 15 - năm 2027',
+    ngay: '01/12/2026',
+    url: 'https://vanban.chinhphu.vn/?pageid=27160&docid=220444',
+    tram: 'vanban_chinhphu',
+  };
+  const VB_NHAP_KHAU_THUOC_DUOC_LIEU = {
+    soHieu: '85/2026/TT-BYT',
+    moTa: 'Thông tư quy định việc xuất khẩu, nhập khẩu thuốc, nguyên liệu làm thuốc và dược liệu chưa có giấy đăng ký lưu hành tại Việt Nam',
+    ngay: '01/12/2026',
+    url: 'https://vanban.chinhphu.vn/?pageid=27160&docid=220499',
+    tram: 'vanban_chinhphu',
+  };
+  const VB_78_THUOC_NO_858 = {
+    soHieu: '78/2026/TT-BCT',
+    moTa: 'Thông tư Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - thuốc nổ hỗn hợp của các loại thuốc nổ mạnh đơn chất',
+    ngay: '30/11/2026',
+    url: 'https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/thong-tu-quy-chuan-ky-thuat-quoc-gia-ve-an-toan-san-pham-vat-lieu-no-cong-nghiep-thuoc-no-hon-hop-cua-cac-loai-thuoc-no-.html',
+    tram: 'moit_vbpl',
+  };
+
+  t('thuocPhamVi hồi quy #858: chặn cứng 2353/QĐ-TTg ("Thầy thuốc nhân dân", "Thầy thuốc ưu tú", danh hiệu vinh dự, "thầy thuốc"), giữ 100% Thông tư nhập khẩu thuốc/dược liệu & 78/2026/TT-BCT',
+    !thuocPhamVi(VB_2353_THAY_THUOC.soHieu, VB_2353_THAY_THUOC.moTa, { tram: VB_2353_THAY_THUOC.tram, url: VB_2353_THAY_THUOC.url })
+    && !thuocPhamVi('2401/QĐ-CTN', 'Về việc phong tặng danh hiệu “Thầy thuốc ưu tú” và “Nhà giáo nhân dân” năm 2027')
+    && !thuocPhamVi('2402/QĐ-TTg', 'Thành lập Hội đồng xét tặng danh hiệu “Nghệ sĩ nhân dân”, “Nghệ sĩ ưu tú” và “Anh hùng Lao động”')
+    && !thuocPhamVi('2403/BGDĐT-TĐKT', 'Hướng dẫn hồ sơ xét tặng danh hiệu Nhà giáo ưu tú lần thứ 18')
+    && !thuocPhamVi('2404/BYT-TCCB', 'Kế hoạch tổ chức kỷ niệm Ngày Thầy thuốc Việt Nam 27/02 tại các bệnh viện')
+    && thuocPhamVi(VB_NHAP_KHAU_THUOC_DUOC_LIEU.soHieu, VB_NHAP_KHAU_THUOC_DUOC_LIEU.moTa, { tram: VB_NHAP_KHAU_THUOC_DUOC_LIEU.tram, url: VB_NHAP_KHAU_THUOC_DUOC_LIEU.url })
+    && thuocPhamVi('86/2026/TT-BYT', 'Thông tư quy định quản lý chất lượng dược liệu, vị thuốc cổ truyền nhập khẩu và lưu hành trên thị trường')
+    && thuocPhamVi('87/2026/TT-BYT', 'Thông tư quy định việc kê đơn của thầy thuốc đối với thuốc hiếm nhập khẩu chưa có giấy đăng ký lưu hành')
+    && thuocPhamVi(VB_78_THUOC_NO_858.soHieu, VB_78_THUOC_NO_858.moTa, { tram: VB_78_THUOC_NO_858.tram, url: VB_78_THUOC_NO_858.url }));
+
   // 4. daCoTrongSo: khử trùng thông minh biến thể năm & VBHN
   const mockSoBienThe = {
     theoKhoa: new Map([
@@ -466,6 +501,26 @@ try {
       moi: kqThucChien.moi.map((x) => x.soHieu || x.moTa.slice(0, 40)),
       ngoaiCount: kqThucChien.ngoai_pham_vi.length,
     }));
+
+  // 7c. Hồi quy #858 qua phanTichMucRadar (cả khi bật sổ data/radar-bo-qua.json lẫn khi không bật sổ):
+  // - 2353/QĐ-TTg bị chặn ở cả 2 lớp (bo_qua_loai_tru khi có sổ, ngoai_pham_vi khi boQua=null)
+  // - Thông tư nhập khẩu thuốc/dược liệu (85/2026/TT-BYT) và 78/2026/TT-BCT đều vào `moi`
+  const kq858CoSoBoQua = phanTichMucRadar(
+    [VB_2353_THAY_THUOC, VB_NHAP_KHAU_THUOC_DUOC_LIEU, VB_78_THUOC_NO_858],
+    { so: { theoKhoa: new Map() }, daBao: null, boQua: boQuaLedger },
+  );
+  const kq858KhongSoBoQua = phanTichMucRadar(
+    [VB_2353_THAY_THUOC, VB_NHAP_KHAU_THUOC_DUOC_LIEU, VB_78_THUOC_NO_858],
+    { so: { theoKhoa: new Map() }, daBao: null, boQua: null },
+  );
+  t('phanTichMucRadar hồi quy #858: 2353/QĐ-TTg bị chặn ở cả data/radar-bo-qua.json lẫn bộ lọc thuocPhamVi; giữ nguyên Thông tư nhập khẩu thuốc/dược liệu',
+    kq858CoSoBoQua.bo_qua_loai_tru.length === 1
+    && kq858CoSoBoQua.bo_qua_loai_tru[0].soHieu === '2353/QĐ-TTg'
+    && kq858CoSoBoQua.moi.map((x) => x.soHieu).join(',') === '85/2026/TT-BYT,78/2026/TT-BCT'
+    && kq858KhongSoBoQua.ngoai_pham_vi.length === 1
+    && kq858KhongSoBoQua.ngoai_pham_vi[0].soHieu === '2353/QĐ-TTg'
+    && kq858KhongSoBoQua.moi.map((x) => x.soHieu).join(',') === '85/2026/TT-BYT,78/2026/TT-BCT',
+    JSON.stringify({ coSo: kq858CoSoBoQua, khongSo: kq858KhongSoBoQua }));
 
   // 8. chayRadar 5 trạm: trạm phụ lỗi / customs trả SPA rỗng đều ghi cảnh báo mà không gãy
   const kqBestEffort = await chayRadar({

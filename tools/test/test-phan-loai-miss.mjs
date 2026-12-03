@@ -4,7 +4,7 @@ import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { napSo, ROOT } from '../lib/registry.mjs';
-import { NHOM_MISS, phanLoaiMiss, veBaoCaoMissMarkdown } from '../phan-loai-miss.mjs';
+import { NHOM_MISS, laTheLuongCoDinh, phanLoaiMiss, veBaoCaoMissMarkdown } from '../phan-loai-miss.mjs';
 
 let pass = 0;
 let fail = 0;
@@ -277,6 +277,148 @@ try {
     && kqSoThat.chi_tiet[1].van_ban_khop?.so_hieu === '67/2026/VBHN-BNNMT'
     && kqSoThat.chi_tiet[1].xac_minh_muc === 'NGUON_A',
     JSON.stringify(kqSoThat.chi_tiet));
+
+  // 7. Hồi quy OZV-810: lọc sạch thẻ điều phối/luồng cố định (`luong:*`) và thẻ meta `#1` (`Lộ trình & cách nhận việc`)
+  // khi chạy `--all` (`chiLocMiss: false`) hoặc `all_fallback`, nhưng giữ nguyên thẻ `[miss]` / `nhu-cau` kể cả khi mang nhãn `luong:*`
+  const issuesCoTheLuong = [
+    {
+      number: 1,
+      title: 'Lộ trình & cách nhận việc (đọc trước)',
+      body: 'Ví dụ sổ đã có 80/2023/NĐ-CP và phối hợp cùng hs-code-api.',
+      labels: [],
+    },
+    {
+      number: 2,
+      title: 'Do thám: quét văn bản mới hằng ngày + lấp 5 nhánh cây đang trống',
+      body: 'Theo dõi 80/2023/NĐ-CP và cập nhật sổ.',
+      labels: [{ name: 'luong:do-tham' }, { name: 'agent-ok' }],
+    },
+    {
+      number: 7,
+      title: 'Điểm mù: thêm luật phát hiện mới',
+      body: 'Rà soát 174/2025/NĐ-CP.',
+      labels: [{ name: 'luong:diem-mu' }, { name: 'agent-ok' }],
+    },
+    {
+      number: 8,
+      title: 'Liên kết chéo: nối sổ với hs-code-api + trang wiki cho văn bản lõi',
+      body: 'Chuyển sang bên hs-code-api khi áp mã HS 8 số.',
+      labels: [{ name: 'luong:lien-ket-cheo' }],
+    },
+    {
+      number: 9,
+      title: 'Cây dữ liệu XNK: rà cây với người làm nghề',
+      body: 'Biểu thuế XNK và chú giải chương.',
+      labels: [{ name: 'luong:cay-du-lieu' }, { name: 'can-nguoi-nghe' }],
+    },
+    {
+      number: 53,
+      title: 'Theo dõi: lớp mã HS ↔ văn bản (luồng 10 danh-muc-hs)',
+      body: 'Đối chiếu mã HS 8 số trong phụ lục 69/2018/NĐ-CP.',
+      labels: [{ name: 'luong:danh-muc-hs' }],
+    },
+    {
+      number: 69,
+      title: 'Báo cáo điểm mù (tự động)',
+      body: 'Tổng hợp điểm mù 53/2020/NĐ-CP.',
+      labels: [{ name: 'luong:diem-mu' }],
+    },
+    {
+      number: 232,
+      title: 'Job đêm: nạp tầng nội dung TB-TCHQ toàn bộ (~2.178 TB) — pipeline demand-first, 4-5 đêm',
+      body: 'Tiền lệ áp mã TB-TCHQ gửi sang hs-code-api.',
+      labels: [{ name: 'luong:tb-tchq' }],
+    },
+    {
+      number: 796,
+      title: 'Canh hiệu lực hằng ngày (tự động)',
+      body: 'Kiểm tra hiệu lực 80/2023/NĐ-CP.',
+      labels: [{ name: 'luong:hieu-luc' }],
+    },
+    // Các thẻ phải được GIỮ LẠI khi chạy --all (bao gồm [radar] mang luong:do-tham, mẫu issue cộng đồng và thẻ khách tra mang luong:* không có nhu-cau):
+    {
+      number: 858,
+      title: '[radar] VB mới 2026-12-02: 2 văn bản thuộc phạm vi',
+      body: '- [ ] **78/2026/TT-BCT**',
+      labels: [{ name: 'luong:do-tham' }, { name: 'radar' }],
+    },
+    {
+      number: 860,
+      title: '[miss] 23808/2026/CHQ-NVTHQ — sổ chưa có (chờ nguồn chính thống bậc A)',
+      body: 'Công văn **23808/2026/CHQ-NVTHQ** hướng dẫn giảm thuế GTGT.',
+      labels: [{ name: 'luong:truy-vet-nguon' }],
+    },
+    {
+      number: 861,
+      title: 'Khách cần tra công văn 9191/2026/TCHQ-GSQL chưa có trong sổ',
+      body: 'Đề nghị bổ sung công văn 9191/2026/TCHQ-GSQL.',
+      labels: [{ name: 'luong:truy-vet-nguon' }],
+    },
+    {
+      number: 862,
+      title: 'Khách hỏi thủ tục kiểm tra chuyên ngành thiết bị y tế nhập khẩu',
+      body: 'Nhờ bổ sung hướng dẫn thủ tục nhập khẩu.',
+      labels: [{ name: 'luong:doc-hieu' }],
+    },
+    {
+      number: 863,
+      title: '[Văn bản mới] 28/2026/TT-BCT',
+      body: 'Đề nghị bổ sung **28/2026/TT-BCT** mới ban hành.',
+      labels: [{ name: 'luong:do-tham' }],
+    },
+    {
+      number: 864,
+      title: '[Điểm mù] Chưa có hướng dẫn thủ tục kiểm tra chuyên ngành pin lưu trữ',
+      body: 'Kho chưa có trang tổng hợp kiểm tra chuyên ngành cho pin.',
+      labels: [{ name: 'luong:diem-mu' }],
+    },
+  ];
+
+  const kqAllLuong = phanLoaiMiss(issuesCoTheLuong, soGia, {
+    today: '2026-12-03',
+    nguon: 'gh:ozvietnam/oz-wiki-plhq',
+    chiLocMiss: false,
+  });
+  const mdAllLuong = veBaoCaoMissMarkdown(kqAllLuong);
+  const kqChiTheLuong = phanLoaiMiss(issuesCoTheLuong.slice(0, 9), soGia, {
+    today: '2026-12-03',
+  });
+
+  const luongFilePath = join(tmpDir, 'issues-luong.json');
+  writeFileSync(luongFilePath, JSON.stringify(issuesCoTheLuong, null, 2));
+  const cliAllLuong = spawnSync(
+    process.execPath,
+    [join(ROOT, 'tools', 'phan-loai-miss.mjs'), '--file', luongFilePath, '--all', '--json'],
+    { cwd: ROOT, encoding: 'utf8' },
+  );
+  const parsedCliAllLuong = JSON.parse(cliAllLuong.stdout || '{}');
+
+  t('(13) hồi quy OZV-810: --all và fallback loại đúng 9 thẻ điều phối/luồng cố định (#1, #2, #7, #8, #9, #53, #69, #232, #796), giữ đủ thẻ [radar], mẫu cộng đồng & khách tra mang luong:*',
+    issuesCoTheLuong.slice(0, 9).every((it) => laTheLuongCoDinh(it) === true)
+    && issuesCoTheLuong.slice(9).every((it) => laTheLuongCoDinh(it) === false)
+    && laTheLuongCoDinh({ number: 865, title: '[Hiệu lực] Sai ngày hết hiệu lực', labels: ['luong:hieu-luc'] }) === false
+    && laTheLuongCoDinh({ number: 866, title: '[Nguồn] Thiếu link Công báo', labels: ['luong:truy-vet-nguon'] }) === false
+    && laTheLuongCoDinh({ number: 867, title: '[Góp ý] Bổ sung ngoại lệ', labels: ['luong:doc-hieu'] }) === false
+    && kqAllLuong.tong_issue_mo === 15
+    && kqAllLuong.tong_bo_qua_the_luong === 9
+    && kqAllLuong.bo_qua_the_luong.map((x) => x.number).join(',') === '1,2,7,8,9,53,69,232,796'
+    && kqAllLuong.tong_da_phan_loai === 6
+    && kqAllLuong.chi_tiet.map((x) => x.number).join(',') === '858,860,861,862,863,864'
+    && kqAllLuong.thong_ke.DA_CO_TRONG_SO === 0
+    && kqAllLuong.thong_ke.THUOC_HS_CODE_API === 0
+    && kqAllLuong.thong_ke.THIEU_VAN_BAN_MOI === 4
+    && kqAllLuong.thong_ke.THIEU_WIKI_HOAC_DIEU_KHOAN === 2
+    && mdAllLuong.includes('Bỏ qua thẻ điều phối/luồng cố định (`luong:*` / meta)**: 9')
+    && kqChiTheLuong.tong_bo_qua_the_luong === 9
+    && kqChiTheLuong.tong_da_phan_loai === 0
+    && cliAllLuong.status === 0
+    && parsedCliAllLuong.tong_bo_qua_the_luong === 9
+    && parsedCliAllLuong.tong_da_phan_loai === 6,
+    JSON.stringify({
+      boQua: kqAllLuong.bo_qua_the_luong.map((x) => x.number),
+      chiTiet: kqAllLuong.chi_tiet.map((x) => ({ n: x.number, nhom: x.nhom })),
+      tk: kqAllLuong.thong_ke,
+    }));
 } finally {
   for (const d of tmpDirs) rmSync(d, { recursive: true, force: true });
 }
