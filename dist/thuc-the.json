@@ -7,15 +7,15 @@
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-03).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "thong_ke": {
-  "tong_thuc_the": 3478,
-  "tong_diem_neo_dieu_khoan": 4040,
-  "so_dieu_khoan_nguon_a_da_quet": 13161,
+  "tong_thuc_the": 3479,
+  "tong_diem_neo_dieu_khoan": 4045,
+  "so_dieu_khoan_nguon_a_da_quet": 13235,
   "theo_nhom": {
    "LOAI_HINH_HAI_QUAN": 40,
    "QUY_CHUAN_TIEU_CHUAN": 50,
    "CHUNG_TU_BIEU_MAU": 736,
    "THU_TUC_CHUYEN_NGANH": 27,
-   "THOI_HAN_LUAT_DINH": 1316,
+   "THOI_HAN_LUAT_DINH": 1317,
    "CO_QUAN_THAM_QUYEN": 27,
    "BIEN_PHAP_PVTM": 24,
    "HOA_CHAT_CAS": 1258
@@ -16215,6 +16215,7 @@
     "02/vbhn-bnnptnt/2022",
     "03/2024/tt-byt",
     "06/2011/tt-byt",
+    "07/2022/nđ-cp",
     "09/2015/tt-byt",
     "09/vbhn-byt",
     "105/2016/qh13",
@@ -16254,6 +16255,7 @@
     "02/vbhn-bnnptnt/2022",
     "03/2024/tt-byt",
     "06/2011/tt-byt",
+    "07/2022/nd-cp",
     "09/2015/tt-byt",
     "09/vbhn-byt",
     "105/2016/qh13",
@@ -16293,6 +16295,7 @@
     "02/VBHN-BNNPTNT/2022",
     "03/2024/TT-BYT",
     "06/2011/TT-BYT",
+    "07/2022/NĐ-CP",
     "09/2015/TT-BYT",
     "09/VBHN-BYT",
     "105/2016/QH13",
@@ -16629,6 +16632,16 @@
      ],
      "khop_nguyen_van": "thực hành tốt sản xuất mỹ phẩm",
      "van_tay": "f79983490314b417c19b291fda2d080e30db34f9348553307f5b30e696937c69"
+    },
+    {
+     "id_dieu": "vb:07-2022-nd-cp:d:3",
+     "so_hieu": "07/2022/NĐ-CP",
+     "vi_tri": [
+      540,
+      543
+     ],
+     "khop_nguyen_van": "GMP",
+     "van_tay": "1b2f856aa5c8ec20d1d4048c9d6e5a4947385857e60ecf6a7d6023ccd25a1682"
     },
     {
      "id_dieu": "vb:09-2015-tt-byt:d:24",
@@ -19394,7 +19407,7 @@
    "thuoc_tinh": {
     "loai_chung_tu": "HE_THONG_CHAT_LUONG"
    },
-   "van": "b3af0bd52f44041cc36a68f89f51c3e42ac0f320a8d3ffa87ff5b40987d39f42"
+   "van": "022efdac46a944983a91e1e75fef5f87b8225e61e924b359188e5a0d0445f591"
   },
   {
    "id": "ct:health-certificate",
@@ -19637,10 +19650,12 @@
     "01/2026/tt-bnnmt",
     "02/vbhn-bnnptnt/2022",
     "06/2019/nđ-cp",
+    "07/2022/nđ-cp",
     "22/2026/tt-bnnmt",
     "25/2016/tt-bnnptnt",
     "67/2026/vbhn-bnnmt",
     "79/2015/qh13",
+    "90/2017/nđ-cp",
     "ct:kiem-dich-dong-vat",
     "giấy chứng nhận kiểm dịch động vật",
     "giấy chứng nhận kiểm dịch động vật, sản phẩm động vật",
@@ -19654,10 +19669,12 @@
     "01/2026/tt-bnnmt",
     "02/vbhn-bnnptnt/2022",
     "06/2019/nd-cp",
+    "07/2022/nd-cp",
     "22/2026/tt-bnnmt",
     "25/2016/tt-bnnptnt",
     "67/2026/vbhn-bnnmt",
     "79/2015/qh13",
+    "90/2017/nd-cp",
     "ct:kiem-dich-dong-vat",
     "giay chung nhan kiem dich dong vat",
     "giay chung nhan kiem dich dong vat, san pham dong vat",
@@ -19671,10 +19688,12 @@
     "01/2026/TT-BNNMT",
     "02/VBHN-BNNPTNT/2022",
     "06/2019/NĐ-CP",
+    "07/2022/NĐ-CP",
     "22/2026/TT-BNNMT",
     "25/2016/TT-BNNPTNT",
     "67/2026/VBHN-BNNMT",
-    "79/2015/QH13"
+    "79/2015/QH13",
+    "90/2017/NĐ-CP"
    ],
    "diem_neo_dieu_khoan": [
     {
@@ -19978,6 +19997,16 @@
      "van_tay": "0e5ad39080b71273e4e99a123ce260df5c99ada53181a72614536caf8a1933ac"
     },
     {
+     "id_dieu": "vb:07-2022-nd-cp:d:3",
+     "so_hieu": "07/2022/NĐ-CP",
+     "vi_tri": [
+      403,
+      437
+     ],
+     "khop_nguyen_van": "Giấy chứng nhận kiểm dịch động vật",
+     "van_tay": "926be91e80319b5d9653870ddebb1a63b41c9196376f0ceeecfe6c6b8220045c"
+    },
+    {
      "id_dieu": "vb:22-2026-tt-bnnmt:d:15",
      "so_hieu": "22/2026/TT-BNNMT",
      "vi_tri": [
@@ -20186,12 +20215,22 @@
      ],
      "khop_nguyen_van": "Giấy chứng nhận kiểm dịch động vật",
      "van_tay": "926be91e80319b5d9653870ddebb1a63b41c9196376f0ceeecfe6c6b8220045c"
+    },
+    {
+     "id_dieu": "vb:90-2017-nd-cp:d:15",
+     "so_hieu": "90/2017/NĐ-CP",
+     "vi_tri": [
+      255,
+      289
+     ],
+     "khop_nguyen_van": "Giấy chứng nhận kiểm dịch động vật",
+     "van_tay": "926be91e80319b5d9653870ddebb1a63b41c9196376f0ceeecfe6c6b8220045c"
     }
    ],
    "thuoc_tinh": {
     "loai_chung_tu": "CHUNG_NHAN_KIEM_DICH"
    },
-   "van": "b71e2acd06b6dccc9e04205d7fa2cba0aacdbf08b8b40a68c62b2a75e99d2d91"
+   "van": "5bde2be94aa9f4e4c5d40133fef81b3236cf6a84af8605200064869f0674887a"
   },
   {
    "id": "ct:kiem-dich-thuc-vat",
@@ -20207,6 +20246,7 @@
     "kiểm dịch"
    ],
    "khoa_chinh_xac_nfc": [
+    "07/2022/nđ-cp",
     "108/2026/vbhn-tt-bnnmt",
     "14/2024/tt-bnnptnt",
     "15/2021/tt-bnnptnt",
@@ -20227,6 +20267,7 @@
     "phytosanitary certificate"
    ],
    "khoa_khong_dau": [
+    "07/2022/nd-cp",
     "108/2026/vbhn-tt-bnnmt",
     "14/2024/tt-bnnptnt",
     "15/2021/tt-bnnptnt",
@@ -20247,6 +20288,7 @@
     "phytosanitary certificate"
    ],
    "van_ban_can_cu": [
+    "07/2022/NĐ-CP",
     "108/2026/VBHN-TT-BNNMT",
     "14/2024/TT-BNNPTNT",
     "15/2021/TT-BNNPTNT",
@@ -20259,6 +20301,16 @@
     "99/2026/VBHN-TT-BNNMT"
    ],
    "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:07-2022-nd-cp:d:2",
+     "so_hieu": "07/2022/NĐ-CP",
+     "vi_tri": [
+      512,
+      546
+     ],
+     "khop_nguyen_van": "Giấy chứng nhận kiểm dịch thực vật",
+     "van_tay": "45d188956611a5d821d38dd7b6d92d25d2b057a02e0cf61be6e4eb014a7aed21"
+    },
     {
      "id_dieu": "vb:108-2026-vbhn-tt-bnnmt:d:4",
      "so_hieu": "108/2026/VBHN-TT-BNNMT",
@@ -20843,7 +20895,7 @@
    "thuoc_tinh": {
     "loai_chung_tu": "CHUNG_NHAN_KIEM_DICH"
    },
-   "van": "aba36c516937afa344f120c3e27a8ce64b3c655f850c2f10f9e749707d08019c"
+   "van": "74394f27de8bc8e446e1b337d81d6dc19453d56d4f2421a4e5992332c2c94a98"
   },
   {
    "id": "ct:mau-so:01-2022-tt-bnnptnt:01",
@@ -77431,6 +77483,57 @@
     "dieu": "10"
    },
    "van": "6057224ed5ef647b5193d9ecf7825782d95e7d0316b25b448ccb7bbc13300219"
+  },
+  {
+   "id": "th:vb:13-2016-tt-bnnptnt:d:35:k:2:dm:b:3",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "01_NGAY_LAM_VIEC",
+   "ten": "Trong thời hạn 01 ngày làm việc (13/2016/TT-BNNPTNT, Điều 35 khoản 2 điểm b)",
+   "tu_khoa_dong_nghia": [
+    "Trong thời hạn 01 ngày làm việc",
+    "1 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "01_ngay_lam_viec",
+    "1 ngày làm việc",
+    "13/2016/tt-bnnptnt",
+    "th:vb:13-2016-tt-bnnptnt:d:35:k:2:dm:b:3",
+    "trong thời hạn 01 ngày làm việc",
+    "trong thời hạn 01 ngày làm việc (13/2016/tt-bnnptnt, điều 35 khoản 2 điểm b)",
+    "vb:13-2016-tt-bnnptnt:d:35:k:2:dm:b:3"
+   ],
+   "khoa_khong_dau": [
+    "01_ngay_lam_viec",
+    "1 ngay lam viec",
+    "13/2016/tt-bnnptnt",
+    "th:vb:13-2016-tt-bnnptnt:d:35:k:2:dm:b:3",
+    "trong thoi han 01 ngay lam viec",
+    "trong thoi han 01 ngay lam viec (13/2016/tt-bnnptnt, dieu 35 khoan 2 diem b)",
+    "vb:13-2016-tt-bnnptnt:d:35:k:2:dm:b:3"
+   ],
+   "van_ban_can_cu": [
+    "13/2016/TT-BNNPTNT"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:13-2016-tt-bnnptnt:d:35:k:2:dm:b",
+     "so_hieu": "13/2016/TT-BNNPTNT",
+     "vi_tri": [
+      3,
+      34
+     ],
+     "khop_nguyen_van": "Trong thời hạn 01 ngày làm việc",
+     "van_tay": "bb7e001a51457bdd42bfb71472c8288b549fde72757beeb1213e87758d13f06f"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 1,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:13-2016-tt-bnnptnt:d:35:k:2:dm:b",
+    "dieu": "35"
+   },
+   "van": "e35e510ec489ac46fdc5efcfbbefdc526e05eb47c5f6e764314e585268603340"
   },
   {
    "id": "th:vb:13-2020-tt-btc:d:1:k:11:529",

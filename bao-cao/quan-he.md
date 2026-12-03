@@ -192,12 +192,12 @@ flowchart LR
   n_26_2018_TT_BNNPTNT["26/2018/TT-BNNPTNT<br/>hết hiệu lực"]
   n_11_2021_TT_BNNPTNT["11/2021/TT-BNNPTNT<br/>hết hiệu lực"]
   n_02_VBHN_BNNPTNT_2021["02/VBHN-BNNPTNT/2021<br/>hết hiệu lực một phần"]
-  n_13_2016_TT_BNNPTNT["13/2016/TT-BNNPTNT<br/>chưa có trong sổ"]
-  n_18_2018_TT_BNNPTNT["18/2018/TT-BNNPTNT<br/>chưa có trong sổ"]
-  n_12_2020_TT_BNNPTNT["12/2020/TT-BNNPTNT<br/>chưa có trong sổ"]
+  n_13_2016_TT_BNNPTNT["13/2016/TT-BNNPTNT<br/>hết hiệu lực một phần"]
+  n_18_2018_TT_BNNPTNT["18/2018/TT-BNNPTNT<br/>hết hiệu lực một phần"]
+  n_12_2020_TT_BNNPTNT["12/2020/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_02_VBHN_BNNPTNT["02/VBHN-BNNPTNT<br/>hết hiệu lực một phần"]
-  n_48_2013_TT_BNNPTNT["48/2013/TT-BNNPTNT<br/>chưa có trong sổ"]
-  n_32_2022_TT_BNNPTNT["32/2022/TT-BNNPTNT<br/>chưa có trong sổ"]
+  n_48_2013_TT_BNNPTNT["48/2013/TT-BNNPTNT<br/>hết hiệu lực một phần"]
+  n_32_2022_TT_BNNPTNT["32/2022/TT-BNNPTNT<br/>hết hiệu lực"]
   n_03_2024_TT_BNNPTNT["03/2024/TT-BNNPTNT<br/>còn hiệu lực"]
   n_34_2018_TT_BNNPTNT["34/2018/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_04_VBHN_BNNMT["04/VBHN-BNNMT<br/>còn hiệu lực"]
@@ -255,8 +255,8 @@ flowchart LR
   n_15_2023_TT_BNNPTNT["15/2023/TT-BNNPTNT<br/>còn hiệu lực"]
   n_12_2025_TT_BNNMT["12/2025/TT-BNNMT<br/>còn hiệu lực"]
   n_116_2026_VBHN_TT_BNNMT["116/2026/VBHN-TT-BNNMT<br/>còn hiệu lực"]
-  n_26_2019_TT_BNNPTNT["26/2019/TT-BNNPTNT<br/>chưa có trong sổ"]
-  n_778_Q__BNN_TT["778/QĐ-BNN-TT<br/>chưa có trong sổ"]
+  n_26_2019_TT_BNNPTNT["26/2019/TT-BNNPTNT<br/>hết hiệu lực một phần"]
+  n_778_Q__BNN_TT["778/QĐ-BNN-TT<br/>còn hiệu lực"]
   n_12_2022_TT_BGTVT["12/2022/TT-BGTVT<br/>hết hiệu lực"]
   n_41_2018_TT_BGTVT["41/2018/TT-BGTVT<br/>hết hiệu lực"]
   n_120_2024_N__CP["120/2024/NĐ-CP<br/>còn hiệu lực"]
@@ -433,6 +433,7 @@ flowchart LR
   n_116_2026_VBHN_TT_BNNMT -->|hợp nhất| n_26_2019_TT_BNNPTNT
   n_116_2026_VBHN_TT_BNNMT -->|hợp nhất| n_12_2025_TT_BNNMT
   n_116_2026_VBHN_TT_BNNMT -->|hợp nhất| n_778_Q__BNN_TT
+  n_12_2020_TT_BNNPTNT -->|sửa đổi| n_18_2018_TT_BNNPTNT
   n_12_2022_TT_BGTVT -->|thay thế toàn bộ từ 2022-08-15| n_41_2018_TT_BGTVT
   n_120_2024_N__CP -->|sửa đổi từ 2024-11-15| n_102_2020_N__CP
   n_129_2024_N__CP -->|sửa đổi từ 2024-11-30| n_91_2016_N__CP
@@ -461,6 +462,8 @@ flowchart LR
   n_17_2023_TT_BNNPTNT -->|bãi bỏ từ 2024-01-30| n_924_Q__BNN_TCLN
   n_1725_Q__BCT -->|thay thế Phụ lục II từ 2024-07-01| n_1182_Q__BCT
   n_18_2017_QH14 -->|sửa đổi điểm đ khoản 1 Điều 24 (mức phạt tiền tối đa trong lĩnh vực quản lý nhà nước về thủy sản đối với cá nhân là 1.000.000.000 đồng) từ 2019-01-01| n_15_2012_QH13
+  n_18_2018_TT_BNNPTNT -->|sửa đổi| n_13_2016_TT_BNNPTNT
+  n_18_2018_TT_BNNPTNT -->|bãi bỏ Điều 35 và các Phụ lục XXXVII, XXXVIII, XXXIX từ 2019-02-14| n_13_2016_TT_BNNPTNT
   n_19_2024_TT_BYT -->|thay thế từ 2024-11-16| n_14_2018_TT_BYT
   n_19_2026_VBHN_TT_BYT -->|hợp nhất| n_07_2022_TT_BYT
   n_19_2026_VBHN_TT_BYT -->|hợp nhất| n_44_2026_TT_BYT
@@ -492,6 +495,7 @@ flowchart LR
   n_28_2026_TT_BCT -->|bãi bỏ Khoản 1 Điều 2 và Phụ lục 2 (danh mục ATTP) từ 2026-07-17| n_1182_Q__BCT
   n_29_2020_TT_BYT -->|sửa đổi Sửa đổi, bổ sung khoản 4 Điều 4 (miễn CFS cho nước thành viên CPTPP và ASEAN, hợp pháp hóa lãnh sự/tra cứu điện tử CFS đối với mỹ phẩm nhập khẩu), Phụ lục số 01-MP và Điều 33 (hồ sơ, thủ tục cấp CFS đối với mỹ phẩm sản xuất trong nước để xuất khẩu theo Điều 11 Nghị định 69/2018/NĐ-CP) từ 2021-02-15| n_06_2011_TT_BYT
   n_29_2025_TT_BKHCN -->|thay thế từ 2025-12-31| n_02_2024_TT_BTTTT
+  n_32_2022_TT_BNNPTNT -->|sửa đổi| n_48_2013_TT_BNNPTNT
   n_32_2026_TT_BYT -->|thay thế toàn bộ Thông tư 12/2025/TT-BYT quy định việc đăng ký lưu hành thuốc, nguyên liệu làm thuốc từ 2026-10-01| n_12_2025_TT_BYT
   n_33_2024_N__CP -->|sửa đổi bổ sung trường hợp ngoại trừ đối với một số hóa chất thuộc Danh mục hóa chất hạn chế sản xuất, kinh doanh trong lĩnh vực công nghiệp tại Phụ lục II (STT 55 Asen và hợp chất của asen: ngoại trừ Arsenic trichloride mã HS 2812.10, CAS 7784-34-1; STT 79 Xyanua và hợp chất xyanua: ngoại trừ Cyanogen chloride mã HS 2853.10, CAS 506-77-4 và Hydrogen cyanide mã HS 2811.12, CAS 74-90-8) từ 2024-05-19| n_82_2022_N__CP
   n_33_2024_N__CP -->|bãi bỏ bãi bỏ một số hóa chất thuộc Danh mục hóa chất sản xuất, kinh doanh có điều kiện tại Phụ lục I (STT 263, 333, 489, 618, 720) và Danh mục hóa chất phải khai báo tại Phụ lục V (STT 137, 198, 242, 291, 374, 527, 677, 795, 922, 974, 987, 989, 990) được sửa đổi, bổ sung bởi NĐ 82/2022/NĐ-CP từ 2024-05-19| n_113_2017_N__CP
@@ -537,6 +541,7 @@ flowchart LR
   n_73_2021_QH14 -->|thay thế từ 2022-01-01| n_23_2000_QH10
   n_74_2026_TT_BCT -->|sửa đổi căn cứ ban hành, Điều 2 (lùi hiệu lực sang 01-12-2026), Điều 3 (điều khoản chuyển tiếp 12 tháng đối với sản phẩm sữa dạng lỏng sản xuất, kinh doanh, nhập khẩu) và Mục IV.2 QCVN 28:2026/BCT (Sửa đổi 01:2026 QCVN 28:2026/BCT tại Phụ lục I) từ 2026-12-01| n_09_2026_TT_BCT
   n_74_2026_TT_BCT -->|sửa đổi căn cứ ban hành, Điều 3 (điều khoản chuyển tiếp 12 tháng đối với dầu thực vật tinh chế sản xuất, kinh doanh, nhập khẩu) và Mục IV.2, IV.3 QCVN 29:2026/BCT (Sửa đổi 01:2026 QCVN 29:2026/BCT tại Phụ lục II) từ 2026-12-01| n_10_2026_TT_BCT
+  n_778_Q__BNN_TT -->|sửa đổi| n_26_2019_TT_BNNPTNT
   n_78_2025_QH15 -->|sửa đổi| n_05_2007_QH12
   n_82_2022_N__CP -->|sửa đổi từ 2022-12-22| n_113_2017_N__CP
   n_8378_Q__BCA -->|thay thế từ 2025-10-14| n_6266_Q__BCA
@@ -915,10 +920,11 @@ flowchart LR
 ```mermaid
 flowchart LR
   n_02_VBHN_BNNPTNT_2022["02/VBHN-BNNPTNT/2022<br/>hết hiệu lực"]
-  n_90_2017_N__CP["90/2017/NĐ-CP<br/>chưa có trong sổ"]
-  n_04_2020_N__CP["04/2020/NĐ-CP<br/>chưa có trong sổ"]
-  n_14_2021_N__CP["14/2021/NĐ-CP<br/>chưa có trong sổ"]
-  n_07_2022_N__CP["07/2022/NĐ-CP<br/>chưa có trong sổ"]
+  n_90_2017_N__CP["90/2017/NĐ-CP<br/>hết hiệu lực"]
+  n_04_2020_N__CP["04/2020/NĐ-CP<br/>hết hiệu lực"]
+  n_14_2021_N__CP["14/2021/NĐ-CP<br/>hết hiệu lực"]
+  n_07_2022_N__CP["07/2022/NĐ-CP<br/>hết hiệu lực"]
+  n_35_2019_N__CP["35/2019/NĐ-CP<br/>còn hiệu lực"]
   n_109_2011_N__CP["109/2011/NĐ-CP<br/>hết hiệu lực"]
   n_47_2009_N__CP["47/2009/NĐ-CP<br/>hết hiệu lực"]
   n_169_2026_N__CP["169/2026/NĐ-CP<br/>còn hiệu lực"]
@@ -940,7 +946,16 @@ flowchart LR
   n_02_VBHN_BNNPTNT_2022 -->|hợp nhất| n_04_2020_N__CP
   n_02_VBHN_BNNPTNT_2022 -->|hợp nhất| n_14_2021_N__CP
   n_02_VBHN_BNNPTNT_2022 -->|hợp nhất| n_07_2022_N__CP
+  n_04_2020_N__CP -->|sửa đổi| n_90_2017_N__CP
+  n_04_2020_N__CP -->|bãi bỏ điểm d khoản 13 Điều 20 từ 2020-02-18| n_90_2017_N__CP
+  n_07_2022_N__CP -->|sửa đổi| n_35_2019_N__CP
+  n_07_2022_N__CP -->|sửa đổi| n_90_2017_N__CP
+  n_07_2022_N__CP -->|sửa đổi| n_14_2021_N__CP
+  n_07_2022_N__CP -->|bãi bỏ điểm g khoản 5 Điều 16 từ 2022-01-10| n_35_2019_N__CP
+  n_07_2022_N__CP -->|bãi bỏ khoản 6 Điều 32; điểm b khoản 3 Điều 33; khoản 6 Điều 35; điểm b khoản 2 Điều 36; khoản 4 Điều 38 từ 2022-01-10| n_90_2017_N__CP
+  n_07_2022_N__CP -->|bãi bỏ khoản 7 Điều 26 từ 2022-01-10| n_14_2021_N__CP
   n_109_2011_N__CP -->|sửa đổi từ 2012-01-20| n_47_2009_N__CP
+  n_14_2021_N__CP -->|bãi bỏ điểm b khoản 7 Điều 20 từ 2021-04-20| n_90_2017_N__CP
   n_169_2026_N__CP -->|thay thế toàn bộ| n_128_2020_N__CP
   n_23_VBHN_BTC -->|hợp nhất| n_128_2020_N__CP
   n_23_VBHN_BTC -->|hợp nhất| n_102_2021_N__CP

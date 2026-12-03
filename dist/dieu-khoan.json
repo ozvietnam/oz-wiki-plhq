@@ -10,15 +10,15 @@
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "canh_bao_tang_nhap": "Tầng TOM_TAT_NHAP được trích tự động bởi LLM (da_soat: false) — CHỈ dùng để định vị điều khoản, KHÔNG trích dẫn nguyên văn hay làm căn cứ pháp lý; chỉ dùng NGUYEN_VAN_NGUON_A để trích dẫn căn cứ.",
  "thong_ke": {
-  "so_van_ban_nguon_a": 569,
-  "so_dieu_khoan_nguon_a": 13161,
+  "so_van_ban_nguon_a": 580,
+  "so_dieu_khoan_nguon_a": 13235,
   "so_van_ban_tom_tat_nhap": 88,
   "so_dieu_khoan_tom_tat_nhap": 3684,
   "so_tep_doc_hieu": 91,
   "so_tep_dieu_khoan_day_du": 509,
-  "so_tep_sua_doi_dieu": 106,
-  "so_tac_dong_dieu": 1645,
-  "so_dieu_co_lich_su_sua_doi": 887,
+  "so_tep_sua_doi_dieu": 112,
+  "so_tac_dong_dieu": 1653,
+  "so_dieu_co_lich_su_sua_doi": 892,
   "so_dong_loi": 0,
   "so_dong_rac_da_loc": 0
  },
@@ -5554,6 +5554,80 @@
      "trang_pdf": 7,
      "sha256_pdf": "d1e2e37a1d1d6f0e8579c70f5c75b30f387fcefbe65260f14822657b6ab1d45b",
      "van": "f2958315f8e217c943fd7b4037c4c15df03e1febd9f77e757c217e863a614399",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "04/2020/NĐ-CP",
+   "slug": "04-2020-nd-cp",
+   "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 31/2016/NĐ-CP ngày 06 tháng 5 năm 2016 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực giống cây trồng, bảo vệ và kiểm dịch thực vật; Nghị định số 90/2017/NĐ-CP ngày 31 tháng 7 năm 2017 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực thú y",
+   "tinh_trang": "HET_HIEU_LUC",
+   "hieu_luc_tu": "2020-02-18",
+   "het_hieu_luc_tu": "2026-08-05",
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2020/1/30381/29339-1-202035-3604-2020-nd-cp.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:04-2020-nd-cp:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Sửa đổi, bổ sung một số điều của Nghị định số 31/2016/NĐ-CP\nngày 06 tháng 5 năm 2016 quy định xử phạt vi phạm hành chính trong lĩnh\nvực giống cây trồng, bảo vệ và kiểm dịch thực vật:\n1. Điều 2 được sửa đổi, bổ sung như sau:\n“Điều 2. Đối tượng bị xử phạt vi phạm hành chính",
+     "trang_pdf": 1,
+     "sha256_pdf": "95cfa85ed53e7c4062b864562e4a7059249038b20be36499c3dca1595865f779",
+     "van": "0f29b9b82ed50a916772fbdf2c3f4f19158a57a530da9e0b316e78cc21c094b6",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:04-2020-nd-cp:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Sửa đổi, bổ sung một số điều của Nghị định số 90/2017/NĐ-CP\nngày 31 tháng 7 năm 2017 quy định xử phạt vi phạm hành chính trong lĩnh\nvực thú y:\n1. Bổ sung khoản 3, khoản 4 Điều 2 như sau:\n“3. Tổ chức quy định tại khoản 1 Điều này bao gồm:\na) Cơ quan nhà nước có hành vi vi phạm mà hành vi đó không thuộc nhiệm vụ\nquản lý nhà nước được giao;",
+     "trang_pdf": 11,
+     "sha256_pdf": "95cfa85ed53e7c4062b864562e4a7059249038b20be36499c3dca1595865f779",
+     "van": "0fef459ddd9eb17df1a78fefba52b7738d47415abd42a54812356252246b13dd",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:04-2020-nd-cp:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3.\n1. Bãi bỏ điểm b khoản 2 Điều 19, điểm b khoản 2 Điều 20 Nghị định số\n31/2016/NĐ-CP ngày 06 tháng 5 năm 2016 của Chính phủ quy định xử phạt vi\nphạm hành chính trong lĩnh vực giống cây trồng, bảo vệ và kiểm dịch thực vật.\n2. Bãi bỏ điểm d khoản 13 Điều 20 Nghị định số 90/2017/NĐ-CP ngày 31\ntháng 7 năm 2017 của Chính phủ quy định xử phạt vi phạm hành chính trong\nlĩnh vực thú y.\n3. Thay đổi từ “thức ăn chăn nuôi” thành từ “thức ăn chăn nuôi, thức ăn\nthủy sản” tại khoản 6 Điều 15; từ “chăn nuôi” thành từ “chăn nuôi, nuôi trồng\nthủy sản” tại điểm a khoản 9, khoản 11 Điều 20 Nghị định số 90/2017/NĐ-CP\nngày 31 tháng 7 năm 2017 của Chính phủ quy định xử phạt vi phạm hành\nchính trong lĩnh vực thú y.",
+     "trang_pdf": 21,
+     "sha256_pdf": "95cfa85ed53e7c4062b864562e4a7059249038b20be36499c3dca1595865f779",
+     "van": "d1086ddd94f5dcddc194ce186ece45bd14b057a99005a911afec2865ec897a97",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:04-2020-nd-cp:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Hiệu lực thi hành\nNghị định này có hiệu lực thi hành từ ngày 18 tháng 02 năm 2020.",
+     "trang_pdf": 21,
+     "sha256_pdf": "95cfa85ed53e7c4062b864562e4a7059249038b20be36499c3dca1595865f779",
+     "van": "889a8ca1a87ddc53ee6bb010defcbb9234cecf51879ad9be8da4906043bb244a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:04-2020-nd-cp:d:5",
+     "dieu": 5,
+     "noi_dung": "Điều 5. Quy định chuyển tiếp\nĐối với hành vi vi phạm hành chính xảy ra trước ngày Nghị định này có hiệu\nlực mà sau đó mới bị phát hiện hoặc đang xem xét, giải quyết thì áp dụng các quy\nđịnh có lợi cho cá nhân, tổ chức vi phạm.",
+     "trang_pdf": 22,
+     "sha256_pdf": "95cfa85ed53e7c4062b864562e4a7059249038b20be36499c3dca1595865f779",
+     "van": "f9b0afc69695d712ef872d668490ea96857d357a40f23a0ad642d7e77d7c283c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:04-2020-nd-cp:d:6",
+     "dieu": 6,
+     "noi_dung": "Điều 6. Trách nhiệm thi hành\nCác Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc\nChính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu\ntrách nhiệm hướng dẫn và thi hành Nghị định này./.",
+     "trang_pdf": 22,
+     "sha256_pdf": "95cfa85ed53e7c4062b864562e4a7059249038b20be36499c3dca1595865f779",
+     "van": "eac7b4b96260f1832f8b6347bb2860a3a6c1dc5ab7825b5f45cde80bbc31397f",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -11398,6 +11472,90 @@
      "noi_dung": "Điều 3. Hiệu lực thi hành 1. Thông tư nay có hiệu lực thi hành kể từ ngày 2.Ÿ./.0//.2013 2. Quá trình thực hiện, nếu các văn bản liên quan dé cập tại Thông tư này được sửa đổi, bổ sung hoặc thay thế thì thực hiện theo văn bản mới được sửa đổi, bổ sung hoặc thay thế./: Mle",
      "trang_pdf": 5,
      "van": "703099ad53fd486a2b5bc337bdd530f7fd22b2bbcb25351a30a3d4227f765138",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "07/2022/NĐ-CP",
+   "slug": "07-2022-nd-cp",
+   "ten": "Sửa đổi, bổ sung một số điều của các Nghị định về xử phạt vi phạm hành chính trong lĩnh vực lâm nghiệp; bảo vệ và kiểm dịch thực vật; thú y; chăn nuôi",
+   "tinh_trang": "HET_HIEU_LUC",
+   "hieu_luc_tu": "2022-01-10",
+   "het_hieu_luc_tu": "2026-08-05",
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2022/1/36624/39507-1-2022145-14607-2022-nd-cp.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:07-2022-nd-cp:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Sửa đổi, bổ sung một số điều của Nghị định số 35/2019/NĐ-CP\nngày 25 tháng 4 năm 2019 quy định xử phạt vi phạm hành chính trong lĩnh\nvực Lâm nghiệp:\n1. Sửa đổi, bổ sung một số khoản của Điều 3 như sau:\na) Sửa đổi, bổ sung khoản 3 như sau:\n“3. Sản phẩm của động vật rừng; động vật nguy cấp, quý, hiếm được ưu tiên\nbảo vệ; động vật thuộc Danh mục thực vật rừng, động vật rừng nguy cấp, quý,\nhiếm Nhóm IB, IIB; động vật thuộc các Phụ lục của Công ước về buôn bán quốc tế\ncác loài động vật, thực vật hoang dã nguy cấp; động vật hoang dã trên cạn khác là\ncác loại sản phẩm có nguồn gốc từ các loại động vật đó ở dạng thô hoặc đã qua sơ\nchế, chế biến.”",
+     "trang_pdf": 2,
+     "sha256_pdf": "5489651f5d41a5b3f4a10a3f0e88899ff651870d6694aba3d01ef5f56d1583e3",
+     "van": "abbb2fc7f991a66a1866a2bc7fd58482ba94f89fac6be0c5819f8679a5ea3e44",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2022-nd-cp:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Sửa đổi, bổ sung một số điều của Nghị định số 31/2016/NĐ-CP\nngày 06 tháng 5 năm 2016 quy định xử phạt vi phạm hành chính trong lĩnh\nvực giống cây trồng, bảo vệ và kiểm dịch thực vật (đã được sửa đổi, bổ sung\ntại Nghị định số 04/2020/NĐ-CP ngày 03/01/2020 của Chính phủ)\n1. Bổ sung điểm n khoản 3 Điều 4 như sau:\n“n) Buộc nộp lại Giấy phép nhập khẩu thuốc bảo vệ thực vật; Giấy phép khảo\nnghiệm thuốc bảo vệ thực vật; Giấy chứng nhận đăng ký thuốc bảo vệ thực vật;\nGiấy phép kiểm dịch thực vật nhập khẩu, Giấy chứng nhận kiểm dịch thực vật xuất\nkhẩu, nhập khẩu, quá cảnh và vận chuyển nội địa; Giấy chứng nhận đủ điều kiện\nsản xuất thuốc bảo vệ thực vật; Giấy chứng nhận đủ điều kiện buôn bán thuốc bảo\nvệ thực vật; Giấy chứng nhận hành nghề xử lý vật thể thuộc diện kiểm dịch thực\nvật; Thẻ hành nghề xử lý vật thể thuộc diện kiểm dịch thực vật; Thông báo kết quả\nkiểm tra nhà nước chất lượng thuốc bảo vệ thực vật nhập khẩu; Văn bản của Ủy\nban nhân dân cấp xã xác nhận về hoạt động dịch vụ bảo vệ thực vật (sau đây gọi\nchung là giấy phép) bị tẩy xóa, sửa chữa làm sai lệch nội dung.”",
+     "trang_pdf": 32,
+     "sha256_pdf": "5489651f5d41a5b3f4a10a3f0e88899ff651870d6694aba3d01ef5f56d1583e3",
+     "van": "46285ed60c98ed9b2fa35afab31f5274ed5ccc5b6d48f4f43655348783719790",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2022-nd-cp:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Sửa đổi, bổ sung một số điều của Nghị định số 90/2017/NĐ-CP\nngày 31 tháng 7 năm 2017 quy định xử phạt vi phạm hành chính trong lĩnh\nvực thú y (đã được sửa đổi, bổ sung tại Nghị định số 04/2020/NĐ-CP ngày 03\ntháng 01 năm 2020 của Chính phủ):\n1. Bổ sung điểm m vào khoản 3 Điều 3 như sau:\n“m) Buộc nộp lại Giấy chứng nhận cơ sở an toàn dịch bệnh động vật; Giấy\nchứng nhận tiêm phòng cho động vật; Giấy chứng nhận kiểm dịch động vật, sản\nphẩm động vật; Giấy chứng nhận vệ sinh thú y; Giấy phép khảo nghiệm thuốc thú y;\nGiấy chứng nhận GMP; Giấy chứng nhận đủ điều kiện buôn bán thuốc thú y; Giấy\nchứng nhận đủ điều kiện nhập khẩu thuốc thú y; Chứng chỉ hành nghề thú y\n(sau đây gọi chung là giấy phép) bị tẩy xóa, sữa chữa làm sai lệch nội dung.”",
+     "trang_pdf": 40,
+     "sha256_pdf": "5489651f5d41a5b3f4a10a3f0e88899ff651870d6694aba3d01ef5f56d1583e3",
+     "van": "d0fc87592d616ee0a3d8746c0209457d8545fe7c2dd7439af7e3c3f9e72b83e6",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2022-nd-cp:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Sửa đổi, bổ sung một số điều của Nghị định số 14/2021/NĐ-CP\nngày 01 tháng 3 năm 2021 quy định xử phạt vi phạm hành chính về chăn nuôi:\n1. Sửa đổi, bổ sung một số khoản của Điều 4 như sau:\na) Sửa đổi điểm b khoản 2 như sau:\n“b) Tịch thu tang vật vi phạm hành chính.”\nb) Bổ sung điểm s khoản 3 như sau:\n“s) Buộc nộp lại Chứng chỉ đào tạo về thụ tinh nhân tạo, kỹ thuật cấy truyền\nphôi giống vật nuôi; Giấy phép xuất khẩu, nhập khẩu giống vật nuôi; Giấy chứng\nnhận đủ điều kiện sản xuất thức ăn chăn nuôi; Giấy chứng nhận đủ điều kiện chăn\nnuôi trang trại quy mô lớn bị tẩy xóa, sửa chữa làm sai lệch nội dung trong giấy\ncho cơ quan có thẩm quyền đã cấp.”",
+     "trang_pdf": 56,
+     "sha256_pdf": "5489651f5d41a5b3f4a10a3f0e88899ff651870d6694aba3d01ef5f56d1583e3",
+     "van": "f8b5c956c515ad6514e70c0683454e6c8e32c525e25db264973cfb770ef50f9c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2022-nd-cp:d:5",
+     "dieu": 5,
+     "noi_dung": "Điều 5. Hiệu lực thi hành\nNghị định này có hiệu lực từ ngày 10 tháng 01 năm 2022.",
+     "trang_pdf": 69,
+     "sha256_pdf": "5489651f5d41a5b3f4a10a3f0e88899ff651870d6694aba3d01ef5f56d1583e3",
+     "van": "a0cbc5fe63389e9a966121cd9794ece66f81abd0d7b973ccbd703df309f72179",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2022-nd-cp:d:6",
+     "dieu": 6,
+     "noi_dung": "Điều 6. Quy định chuyển tiếp\nĐối với hành vi vi phạm hành chính xảy ra trước ngày Nghị định này có hiệu\nlực mà sau đó mới bị phát hiện hoặc đang xem xét, giải quyết để xử phạt vi phạm\nhành chính thì áp dụng các quy định về xử phạt quy định tại Nghị định này nếu\nNghị định này không quy định trách nhiệm pháp lý hoặc quy định trách nhiệm\npháp lý nhẹ hơn cho cá nhân, tổ chức vi phạm.",
+     "trang_pdf": 69,
+     "sha256_pdf": "5489651f5d41a5b3f4a10a3f0e88899ff651870d6694aba3d01ef5f56d1583e3",
+     "van": "cc749e85f6a253d8a01a3ba6c0a1685c88e892d7707a5ff87cc081ff7987b413",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2022-nd-cp:d:7",
+     "dieu": 7,
+     "noi_dung": "Điều 7. Trách nhiệm thi hành\nCác Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc\nChính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu\ntrách nhiệm hướng dẫn và thi hành Nghị định này./.",
+     "trang_pdf": 69,
+     "sha256_pdf": "5489651f5d41a5b3f4a10a3f0e88899ff651870d6694aba3d01ef5f56d1583e3",
+     "van": "22da15d040910d826aa876450c66a5b07d3812059d03e742e233ccf57b2fd3f5",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -34232,6 +34390,103 @@
    ]
   },
   {
+   "so_hieu": "12/2020/TT-BNNPTNT",
+   "slug": "12-2020-tt-bnnptnt",
+   "ten": "Quy định về quản lý thuốc thú y có chứa chất ma túy, tiền chất; kê đơn, đơn thuốc thú y; sửa đổi, bổ sung một số điều của Thông tư số 18/2018/TT-BNNPTNT",
+   "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+   "hieu_luc_tu": "2020-12-25",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2020/11/32466/33327-1-20201101-110212-2020-tt-bnnptnt.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:12-2020-tt-bnnptnt:d:1:k:1",
+     "dieu": 1,
+     "khoan": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh\nThông tư này quy định về:\n1. Nhập khẩu, xuất khẩu, vận chuyển quá cảnh lãnh thổ Việt Nam, sản xuất,\nbuôn bán, sử dụng, giao nhận, vận chuyển, bảo quản thuốc thú y có chứa chất\nma túy, tiền chất; kê đơn, đơn thuốc thú y trên lãnh thổ Việt Nam.",
+     "trang_pdf": 2,
+     "sha256_pdf": "ac1214fe459da81e95af8ddeee13e11bfeff45a2ffaf1d76c8e0cf46416314e4",
+     "van": "8ef7152dcfaad778c46f39b7b8bfb7824227ef4b981bc431aa4fa26fe8c6e7a0",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:12-2020-tt-bnnptnt:d:4:k:6",
+     "dieu": 4,
+     "khoan": 6,
+     "noi_dung": "6. Giấy phép nhập khẩu thuốc thú y có chứa chất ma túy, tiền chất, nguyên liệu\nthuốc thú y có chứa chất ma túy được cấp cho từng lần nhập khẩu và có giá trị 12 tháng\nkể từ ngày cấp.",
+     "trang_pdf": 6,
+     "sha256_pdf": "ac1214fe459da81e95af8ddeee13e11bfeff45a2ffaf1d76c8e0cf46416314e4",
+     "van": "ddd2736e58deaa55ac9ba04c642c4bb141ce74f40b01027828a2d6a3cecaa7db",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:12-2020-tt-bnnptnt:d:4:k:7",
+     "dieu": 4,
+     "khoan": 7,
+     "noi_dung": "7. Cơ sở nhập khẩu phải lưu trữ hồ sơ nhập khẩu thuốc thú y có chứa chất ma\ntúy, tiền chất, nguyên liệu thuốc thú y có chứa chất ma túy dưới dạng văn bản giấy\nhoặc điện tử bao gồm:\na) Sổ theo dõi xuất, nhập, tồn kho thuốc thú y có chứa chất ma túy, tiền chất,\nnguyên liệu thuốc thú y có chứa chất ma túy theo mẫu tại Phụ lục III ban hành kèm\ntheo Thông tư này;\nb) Phiếu xuất kho thuốc thú y có chứa chất ma túy, tiền chất, nguyên liệu\nthuốc thú y có chứa chất ma túy theo mẫu tại Phụ lục IV ban hành kèm theo\nThông tư này;",
+     "trang_pdf": 6,
+     "sha256_pdf": "ac1214fe459da81e95af8ddeee13e11bfeff45a2ffaf1d76c8e0cf46416314e4",
+     "van": "16375ccf0752e74ba0c92ac0f28670884d969ef6bc3384062a9caf3bc279e304",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:12-2020-tt-bnnptnt:d:5",
+     "dieu": 5,
+     "noi_dung": "Điều 5. Xuất khẩu thuốc thú y có chứa chất ma túy, tiền chất\n1. Thuốc thú y có chứa chất ma túy, tiền chất để xuất khẩu phải có Giấy chứng\nnhận lưu hành tại Việt Nam.\n2. Hồ sơ, trình tự, thủ tục xuất khẩu thuốc thú y có chứa chất ma túy, tiền chất\nđược quy định như sau:\na) Hồ sơ gồm: Đơn đăng ký xuất khẩu thuốc thú y có chứa chất ma túy, tiền\nchất theo mẫu quy định tại Phụ lục I ban hành kèm theo Thông tư này và thành\nphần hồ sơ quy định tại điểm a khoản 1 Điều 6 Nghị định số 58/2003/NĐ-CP.\nCác tài liệu trên nếu bằng tiếng nước ngoài phải được dịch ra tiếng Việt và có xác\nnhận về tính hợp pháp của bản dịch. Tổ chức, cá nhân nộp 01 hồ sơ trực tiếp hoặc\nqua dịch vụ bưu chính hoặc qua môi trường mạng (cơ chế một cửa quốc gia, dịch\nvụ công trực tuyến);\nb) Trình tự, thủ tục xuất khẩu thuốc thú y có chất ma túy, tiền chất thực hiện\ntheo quy định tại khoản 3 Điều 6 Nghị định số 58/2003/NĐ-CP.",
+     "trang_pdf": 6,
+     "sha256_pdf": "ac1214fe459da81e95af8ddeee13e11bfeff45a2ffaf1d76c8e0cf46416314e4",
+     "van": "8b8b2120fca89da3b79f577f1d4987362ca2efd1d8744fbf6b906b23542d9e19",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:12-2020-tt-bnnptnt:d:6",
+     "dieu": 6,
+     "noi_dung": "Điều 6. Vận chuyển quá cảnh lãnh thổ Việt Nam thuốc thú y, nguyên liệu\nthuốc thú y có chứa chất ma túy, tiền chất\nHồ sơ, trình tự, thủ tục cấp phép vận chuyển quá cảnh lãnh thổ Việt Nam thuốc\nthú y, nguyên liệu thuốc thú y có chứa chất ma túy, tiền chất thực hiện theo quy\nđịnh tại Điều 12 và Điều 13 Nghị định số 58/2003/NĐ-CP.",
+     "trang_pdf": 7,
+     "sha256_pdf": "ac1214fe459da81e95af8ddeee13e11bfeff45a2ffaf1d76c8e0cf46416314e4",
+     "van": "416aa7a8384b5fda1262a46b0982a40df9ec11734edebf39d49cd9351bae9488",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:12-2020-tt-bnnptnt:d:26",
+     "dieu": 26,
+     "noi_dung": "Điều 26. Sửa đổi, bổ sung một số điều của Thông tư số 18/2018/TT-BNNPTNT\nSửa đổi, bổ sung khoản 21 Điều 1 Thông tư số 18/2018/TT-BNNPTNT, như sau:\n“5. Việc công bố hợp quy các sản phẩm thuốc thú y được thực hiện theo quy\nđịnh của pháp luật từ ngày 14 tháng 02 năm 2024”.",
+     "trang_pdf": 19,
+     "sha256_pdf": "ac1214fe459da81e95af8ddeee13e11bfeff45a2ffaf1d76c8e0cf46416314e4",
+     "van": "f2933547c47b62e2bc6a626ddf3dde2d1cf273fa451458a576e356d68075b8e6",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:12-2020-tt-bnnptnt:d:27",
+     "dieu": 27,
+     "noi_dung": "Điều 27. Điều khoản chuyển tiếp\nThức ăn chăn chăn nuôi có chứa thuốc thú y phải kê đơn được sản xuất, nhập\nkhẩu trước ngày Thông tư này có hiệu lực thì tiếp tục được lưu hành, sử dụng đến\nhết hạn sử dụng của sản phẩm ghi trên bao bì.",
+     "trang_pdf": 20,
+     "sha256_pdf": "ac1214fe459da81e95af8ddeee13e11bfeff45a2ffaf1d76c8e0cf46416314e4",
+     "van": "6b52c1ee56d90078bfbe2b5b4462f3712d4aba5f0a3eb54b77754b49bce9efed",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:12-2020-tt-bnnptnt:d:28",
+     "dieu": 28,
+     "noi_dung": "Điều 28. Điều khoản thi hành\n1. Thông tư này có hiệu lực thi hành kể từ ngày 25 tháng 12 năm 2020.\n2. Cục Thú y, Cục Chăn nuôi, Tổng cục Thủy sản, Sở Nông nghiệp và\nPhát triển nông thôn các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá\nnhân có liên quan chịu trách nhiệm thi hành Thông tư này.\n3. Trong quá trình thực hiện, nếu có vướng mắc hoặc cần sửa đổi, bổ sung, đề\nnghị các cơ quan, tổ chức, cá nhân phản ánh kịp thời về Bộ Nông nghiệp và\nPhát triển nông thôn (qua Cục Thú y) để xem xét, giải quyết./.",
+     "trang_pdf": 20,
+     "sha256_pdf": "ac1214fe459da81e95af8ddeee13e11bfeff45a2ffaf1d76c8e0cf46416314e4",
+     "van": "4740d4b987bfba31e0f96ca9ac04417de59d91b42e0559d926df6abe160d827a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "12/2025/TT-BNNMT",
    "slug": "12-2025-tt-bnnmt",
    "ten": "Quy định phân cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực trồng trọt và bảo vệ thực vật",
@@ -44219,6 +44474,116 @@
    ]
   },
   {
+   "so_hieu": "13/2016/TT-BNNPTNT",
+   "slug": "13-2016-tt-bnnptnt",
+   "ten": "Quy định về quản lý thuốc thú y",
+   "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+   "hieu_luc_tu": "2016-07-19",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/08/13-bnnptnt.signed.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:13-2016-tt-bnnptnt:d:1:k:1",
+     "dieu": 1,
+     "khoan": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chính và đối tượng áp dụng\n1. Phạm vi điều chỉnh\n\nThông tư này quy định về đăng ký lưu hành, khảo nghiệm, sản xuất, buôn\nbán, xuất khẩu, nhập khẩu, kiểm nghiệm, kiểm tra chất lượng, thu hồi, tiêu hủy,\nquảng cáo thuốc thú y.",
+     "trang_pdf": 1,
+     "van": "9b23d7776ba3c3be9828eb05da87d06715d9868407e37bf5ba18ab122c34d8e0",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:13-2016-tt-bnnptnt:d:33",
+     "dieu": 33,
+     "noi_dung": "Điều 33. Kiểm tra nhà nước về chất lượng thuốc thú y trong sản xuất\n\n1. Cơ quan kiểm tra: Cục Thú y\n\n2. Căn cứ dé tiến hành kiểm tra\n\na) Thông tin, cảnh báo về thuốc thú y xuất khẩu không phù hợp với các\nđiều kiện quy định tại Điều 32 Luật Chất lượng sản phẩm, hàng hóa;\n\nb) Sản phẩm lưu thông trên thị trường không phù hợp với tiêu chuẩn công\nbố áp dụng, quy chuẩn kỹ thuật tương ứng thông qua việc kiêm tra, giám sát\nchất lượng sản phẩm hoặc khi có kiến nghị của cơ quan thâm quyên về chat\nlượng sản phẩm.",
+     "trang_pdf": 28,
+     "van": "5a35be6288bcf3feddcf2d18880e29dac82c546b4085decbb4057b05845def1a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:13-2016-tt-bnnptnt:d:34",
+     "dieu": 34,
+     "noi_dung": "Điều 34. Kiểm tra nhà nước về chất lượng thuốc thú y nhập khẩu\n1. Cơ quan kiểm tra: Cục Thú y.\n2. Đối tượng kiểm tra\n\na) Thuốc thú y khi nhập khẩu vào Việt Nam phải kiểm tra chất lượng trừ\ntrường hợp không phải kiểm tra theo quy định tại điểm b khoản này;\nb) Các trường hợp thuốc thú y nhập khẩu không phải kiểm tra chất lượng:\nmẫu kiểm nghiệm, khảo nghiệm, đăng ký lưu hành, tham gia trưng bày triển lãm,\nhội chợ, nghiên cứu khoa học; chữa bệnh đối với động vật tạm nhập tái xuất,\nquá cảnh lãnh thổ Việt Nam;",
+     "trang_pdf": 28,
+     "van": "0ce95fd5563ac444e276fce1fd9fa6fc501d9030c43ee2f3061641c3ebfba439",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "18/2018/TT-BNNPTNT",
+       "slug_nguon": "18-2018-tt-bnnptnt",
+       "slug_dich": "13-2016-tt-bnnptnt",
+       "id_dieu_nguon": "vb:18-2018-tt-bnnptnt:d:1:k:11",
+       "id_dieu_dich": "vb:13-2016-tt-bnnptnt:d:34",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 1,
+       "khoan_nguon": 11,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2019-02-14",
+       "trang_pdf": 4,
+       "can_cu": "Điều 1 khoản 11 18/2018/TT-BNNPTNT",
+       "trich_yeu": "11. Điều 34 được sửa đổi, bổ sung như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
+     "id": "vb:13-2016-tt-bnnptnt:d:35:k:2:dm:b",
+     "dieu": 35,
+     "khoan": 2,
+     "diem": "b",
+     "noi_dung": "b) Trong thời hạn 01 ngày làm việc, cơ quan kiểm tra xác nhận đơn đăng\nký kiểm tra để làm thủ tục hải quan hoặc có văn bản trả lời nếu hồ so đăng ký\nchưa đầy đủ, hợp lệ. Trường hợp không yêu cầu lay mẫu kiểm tra chat lượng, cơ\nsở nhập khẩu thuốc thú y làm thủ tục thông quan tại hải quan cửa khẩu.",
+     "trang_pdf": 31,
+     "van": "ca104a8a973870b7eaed87de04770d28b013593fba3cccc4060ef3dfd8657973",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:13-2016-tt-bnnptnt:d:37",
+     "dieu": 37,
+     "noi_dung": "Điều 37. Kiểm tra cơ sở sản xuất thuốc thú y tại nước xuất khẩu\n\n1. Căn cứ theo điều ước quốc tế hoặc thỏa thuận, hợp tác về thuốc thú y với\ncơ quan quản lý thú y của các nước, Cục Thú y quyết định việc thành lập đoàn,\nkế hoạch và nội dung kiểm tra thực tế cơ sở sản xuất thuốc thú y tại nước xuất\nkhẩu vào Việt Nam.\n\n2. Kinh phí thực hiện kiểm tra: do ngân sách nhà nước bố trí hàng năm theo\nquy định hiện hành và nguồn kinh phí khác theo quy định của pháp luật.",
+     "trang_pdf": 32,
+     "van": "564ff52154eaefa5c4b42b5258ba988bda911ecdf8b2fb600a2893b13c84e9a0",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:13-2016-tt-bnnptnt:d:38",
+     "dieu": 38,
+     "noi_dung": "Điều 38. Kiểm tra nhà nước về chất lượng thuốc thú y xuất khẩu\n\n1. Cơ quan kiểm tra: Cục Thú y.\n\n2. Đối tượng kiểm tra và nội dung kiểm tra\n\na) Thuốc thú y trước khi xuất khẩu do cơ sở xuất khẩu đăng ký: theo yêu\ncầu của cơ sở đăng ký;\n\nb) Thuốc thú y xuất khẩu không đảm bảo chất lượng bị trả về: theo quy\nđịnh tại khoản 4, 5, 6 Điều 33 Thông tư này.",
+     "trang_pdf": 32,
+     "van": "ca95e6e37c7483f56c125519912967541973d00ff4372395befc8deba9b8b5af",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:13-2016-tt-bnnptnt:d:39",
+     "dieu": 39,
+     "noi_dung": "Điều 39. Trình tự thu hồi thuốc thú y\n\n1. Cơ quan nhà nước có thẩm quyền khi phát hiện thuốc thú y thuộc diện\nphải thu hồi theo quy định tại khoản 1 Điều 105 và khoản 1 Điều 106 của Luật\nthú y thì phải tiến hành niêm phong ngay và kiến nghị cơ quan thú y có thâm\nquyền ra quyết định thu hồi.",
+     "trang_pdf": 33,
+     "van": "08470c0a7a0de7da758e0a4f70bf1aa0b3c38f077dc56ab2ea9cf823186d6f20",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:13-2016-tt-bnnptnt:d:50:k:2",
+     "dieu": 50,
+     "khoan": 2,
+     "noi_dung": "2. Thông tư này bãi bỏ các quy định sau:\n\na) Các nội dung về thử nghiệm, khảo nghiệm thuốc thú y quy định tại\nQuyết định số 18/2002/QĐ-BTS ngày 03/6/2002 ban hành Quy chế khảo\nnghiệm giống thuỷ sản, thức ăn, thuốc, hoá chất và chế phẩm sinh học dùng\ntrong nuôi trồng thuỷ sản;",
+     "trang_pdf": 39,
+     "van": "ce4b67e342c4a19eb40557fd8299581fc6693f70c73dc164d036f9fe0e483015",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "13/2018/TT-BTTTT",
    "slug": "13-2018-tt-btttt",
    "ten": "Quy định Danh mục sản phẩm an toàn thông tin mạng nhập khẩu theo giấy phép và trình tự, thủ tục, hồ sơ cấp Giấy phép nhập khẩu sản phẩm an toàn thông tin mạng",
@@ -49031,6 +49396,100 @@
      "trang_pdf": 12,
      "sha256_pdf": "e6e8d6c4ca9085c3c5a8a5b2342ecba8996dab5647906bada62a98fe9c4a0d0c",
      "van": "1c85fc11445684a224a6bb983a769b81fa4da2c6884075a88142eff807f6e1fc",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "14/2021/NĐ-CP",
+   "slug": "14-2021-nd-cp",
+   "ten": "Quy định xử phạt vi phạm hành chính về chăn nuôi",
+   "tinh_trang": "HET_HIEU_LUC",
+   "hieu_luc_tu": "2021-04-20",
+   "het_hieu_luc_tu": "2026-08-05",
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2021/3/33377/35103-1-2021445-44614-2021-nd-cp.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:14-2021-nd-cp:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh\n1. Nghị định này quy định về hành vi vi phạm hành chính, hình thức xử phạt,\nmức xử phạt, biện pháp khắc phục hậu quả, thẩm quyền lập biên bản và thẩm\nquyền xử phạt đối với hành vi vi phạm hành chính về chăn nuôi.\n2. Các hành vi vi phạm hành chính khác về chăn nuôi không được quy định\ntại Nghị định này thì áp dụng quy định tại các nghị định khác của Chính phủ",
+     "trang_pdf": 1,
+     "sha256_pdf": "c0dfd165d0573d4900030ac2b3b64c2610543595a8dc3ef0fd483c32ae9bda8d",
+     "van": "6bf1c7541ec95cd5e93000b54b7689459786d8f75b99a50b0621c2072305144d",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:14-2021-nd-cp:d:7",
+     "dieu": 7,
+     "noi_dung": "1. Phạt tiền từ 15.000.000 đồng đến 20.000.000 đồng đối với hành vi trao đổi\nnguồn gen giống vật nuôi quý, hiếm không đúng với nội dung cho phép của Bộ\ntrưởng Bộ Nông nghiệp và Phát triển nông thôn.\n2. Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với hành vi xuất\nkhẩu, trao đổi quốc tế giống vật nuôi và sản phẩm giống vật nuôi trong Danh mục\ngiống vật nuôi cấm xuất khẩu phục vụ nghiên cứu khoa học, triển lãm, quảng cáo\nkhông đúng với nội dung cho phép của cơ quan nhà nước có thẩm quyền.\n3. Phạt tiền từ 40.000.000 đồng đến 50.000.000 đồng đối với một trong hành\nvi vi phạm sau đây:\na) Trao đổi nguồn gen giống vật nuôi quý, hiếm mà không được phép của Bộ\ntrưởng Bộ Nông nghiệp và Phát triển nông thôn;\nb) Xuất khẩu, trao đổi quốc tế giống vật nuôi và sản phẩm giống vật nuôi trong\nDanh mục giống vật nuôi cấm xuất khẩu phục vụ nghiên cứu khoa học, triển lãm,\nquảng cáo mà không được cơ quan nhà nước có thẩm quyền cho phép.\n4. Hình thức xử phạt bổ sung\nTịch thu tang vật đối với hành vi vi phạm quy định tại khoản 1, 2 và 3 Điều này.",
+     "trang_pdf": 6,
+     "sha256_pdf": "c0dfd165d0573d4900030ac2b3b64c2610543595a8dc3ef0fd483c32ae9bda8d",
+     "van": "9ab024f2fcac1bcaa9f18fa5f087665d4d90794e99e3769d32d4956b9a508d58",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:14-2021-nd-cp:d:8",
+     "dieu": 8,
+     "noi_dung": "Điều 8. Vi phạm quy định về nhập khẩu giống vật nuôi, sản phẩm giống\nvật nuôi\n1. Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với hành vi nhập khẩu\ngiống vật nuôi, sản phẩm giống vật nuôi không được cơ quan có thẩm quyền hoặc\ntổ chức được cơ quan có thẩm quyền nước xuất khẩu xác nhận về chất lượng\ngiống, mục đích sử dụng để nhân giống, tạo giống.\n2. Phạt tiền từ 10.000.000 đồng đến 15.000.000 đồng đối với một trong các\nhành vi vi phạm sau đây:\na) Nhập khẩu tinh, phôi từ lần thứ hai của cùng cá thể giống mà không thông báo\nbằng văn bản cho Bộ Nông nghiệp và Phát triển nông thôn trước khi nhập khẩu;",
+     "trang_pdf": 6,
+     "sha256_pdf": "c0dfd165d0573d4900030ac2b3b64c2610543595a8dc3ef0fd483c32ae9bda8d",
+     "van": "f825d3dda9b48c28e132c8077b274cd416c4f083d369b4eb6bcf6867de50552d",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:14-2021-nd-cp:d:17",
+     "dieu": 17,
+     "noi_dung": "Điều 17. Vi phạm quy định về điều kiện cơ sở mua bán, nhập khẩu thức\năn chăn nuôi\n1. Phạt tiền từ 2.000.000 đồng đến 3.000.000 đồng đối với một trong các hành\nvi vi phạm quy định về điều kiện cơ sở mua bán thức ăn chăn nuôi sau đây:\na) Không có thiết bị, dụng cụ để bảo quản thức ăn chăn nuôi theo hướng dẫn\ncủa tổ chức, cá nhân sản xuất, cung cấp;\nb) Không có biện pháp phòng, chống động vật gây hại.\n2. Phạt tiền từ 3.000.000 đồng đến 5.000.000 đồng đối với hành vi nơi bày\nbán, kho chứa thức ăn chăn nuôi không tách biệt hoặc bị ô nhiễm bởi thuốc bảo vệ\nthực vật, phân bón, hóa chất độc hại khác.\n3. Phạt tiền từ 5.000.000 đồng đến 7.000.000 đồng đối với cơ sở nhập khẩu\nthức ăn chăn nuôi vi phạm một trong các hành vi vi phạm sau đây:\na) Cố ý sửa chữa hoặc tẩy xóa làm sai lệch nội dung các loại giấy tờ hoặc khai\nbáo không đúng sự thật trong hồ sơ đăng ký kiểm tra xác nhận chất lượng mỗi sản\nphẩm thức ăn chăn nuôi trên Cổng thông tin một cửa quốc gia;\nb) Cố ý sửa chữa hoặc tẩy xóa làm sai lệch nội dung các loại giấy tờ hoặc\nkhai báo không đúng sự thật trong hồ sơ đề nghị công bố thông tin mỗi sản\nphẩm thức ăn chăn nuôi trên Cổng thông tin điện tử của Bộ Nông nghiệp và\nPhát triển nông thôn;",
+     "trang_pdf": 16,
+     "sha256_pdf": "c0dfd165d0573d4900030ac2b3b64c2610543595a8dc3ef0fd483c32ae9bda8d",
+     "van": "55ed67bd2e2bef7d66f18003818a8599f85b0c087fe4ab8700d0157b881f613b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:14-2021-nd-cp:d:19",
+     "dieu": 19,
+     "noi_dung": "Điều 19. Vi phạm quy định về chất lượng trong nhập khẩu thức ăn chăn nuôi\n1. Phạt tiền từ 3.000.000 đồng đến 5.000.000 đồng đối với hành vi nhập khẩu\nmỗi sản phẩm thức ăn chăn nuôi có hàm lượng định lượng mỗi chỉ tiêu chất lượng\nthấp hơn mức tối thiểu hoặc cao hơn mức tối đa từ 2% đến dưới 5% so với tiêu\nchuẩn đã công bố áp dụng hoặc ghi trên nhãn hàng hóa hoặc mỗi chỉ tiêu an toàn\nvượt quá từ 2% đến dưới 5% so với quy định trong quy chuẩn kỹ thuật hoặc trong\ntiêu chuẩn đã công bố áp dụng.\n2. Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với hành vi nhập khẩu\nmỗi sản phẩm thức ăn chăn nuôi có hàm lượng định lượng mỗi chỉ tiêu chất lượng\nkhông phải là chất chính thấp hơn mức tối thiểu hoặc cao hơn mức tối đa từ 5%\nđến dưới 15% so với tiêu chuẩn đã công bố áp dụng hoặc ghi trên nhãn hàng hóa.\n3. Phạt tiền từ 10.000.000 đồng đến 15.000.000 đồng đối với một trong các\nhành vi vi phạm quy định về nhập khẩu mỗi sản phẩm thức ăn chăn nuôi sau đây:\na) Có hàm lượng định lượng mỗi chỉ tiêu chất lượng không phải là chất chính\nthấp hơn mức tối thiểu hoặc cao hơn mức tối đa từ 15% đến dưới 30% so với tiêu\nchuẩn đã công bố áp dụng hoặc ghi trên nhãn hàng hóa;\nb) Có hàm lượng định lượng mỗi chỉ tiêu chất chính thấp hơn mức tối thiểu\nhoặc cao hơn mức tối đa từ 5% đến dưới 15% so với tiêu chuẩn đã công bố áp\ndụng hoặc ghi trên nhãn hàng hóa.",
+     "trang_pdf": 20,
+     "sha256_pdf": "c0dfd165d0573d4900030ac2b3b64c2610543595a8dc3ef0fd483c32ae9bda8d",
+     "van": "98a0cb4f36380313beef845ae72e3b70c425609ef9d3f21ff75d2d045c74ca5e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:14-2021-nd-cp:d:35",
+     "dieu": 35,
+     "noi_dung": "Điều 35. Vi phạm quy định về nhập khẩu sản phẩm chăn nuôi, vật nuôi\nsống làm thực phẩm\n1. Phạt tiền từ 30.000.000 đồng đến 40.000.000 đồng đối với một trong các\nhành vi vi phạm sau đây:\na) Nhập khẩu vật nuôi sống làm thực phẩm nhưng để lại nuôi làm giống với\nmục đích thương mại;\nb) Nhập khẩu mỗi sản phẩm chăn nuôi có chứa chất cấm trong chăn nuôi mà\nchưa đến mức truy cứu trách nhiệm hình sự.\n2. Phạt tiền từ 40.000.000 đồng đến 50.000.000 đồng đối với hành vi nhập\nkhẩu mỗi loại vật nuôi sống có sử dụng chất cấm trong chăn nuôi làm thực phẩm\nmà chưa đến mức truy cứu trách nhiệm hình sự.\n3. Biện pháp khắc phục hậu quả\na) Buộc sử dụng vật nuôi đúng mục đích nhập khẩu đối với hành vi vi phạm\nquy định tại điểm a khoản 1 Điều này;\nb) Buộc tái xuất vật nuôi, sản phẩm chăn nuôi đối với hành vi vi phạm quy\nđịnh tại điểm b khoản 1 và khoản 2 Điều này; trường hợp không thể tái xuất thì\nbuộc tiêu hủy.",
+     "trang_pdf": 38,
+     "sha256_pdf": "c0dfd165d0573d4900030ac2b3b64c2610543595a8dc3ef0fd483c32ae9bda8d",
+     "van": "0fab165205238b883d3c0e69b14f1b14f46fe3a74dfa0866942809a02fbf1600",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:14-2021-nd-cp:d:42",
+     "dieu": 42,
+     "noi_dung": "Điều 42. Thẩm quyền xử phạt vi phạm hành chính của Hải quan\n1. Công chức Hải quan đang thi hành công vụ có quyền phạt tiền đến\n500.000 đồng đối với lĩnh vực giống vật nuôi, thức ăn chăn nuôi và điều kiện\nchăn nuôi.",
+     "trang_pdf": 47,
+     "sha256_pdf": "c0dfd165d0573d4900030ac2b3b64c2610543595a8dc3ef0fd483c32ae9bda8d",
+     "van": "484b23fd2301b130d524af2cb2717f986c6ae6bb7ba301d5b7cd72476885dba4",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:14-2021-nd-cp:d:46",
+     "dieu": 46,
+     "noi_dung": "Điều 46. Hiệu lực thi hành\n1. Nghị định này có hiệu lực từ ngày 20 tháng 4 năm 2021.\n2. Nghị định này bãi bỏ các quy định về thức ăn chăn nuôi, giống vật nuôi\ntrong Nghị định số 64/2018/NĐ-CP ngày 07 tháng 5 năm 2018 của Chính phủ quy\nđịnh xử phạt vi phạm hành chính trong lĩnh vực giống vật nuôi, thức ăn chăn nuôi,\nthủy sản; điểm b khoản 7 Điều 20 Nghị định số 90/2017/NĐ-CP ngày 31 tháng 7\nnăm 2017 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực\nthú y.",
+     "trang_pdf": 56,
+     "sha256_pdf": "c0dfd165d0573d4900030ac2b3b64c2610543595a8dc3ef0fd483c32ae9bda8d",
+     "van": "9c68123c4efe6757d3d62b53c13b028a0cca7808bc3cd0eaad67609deddc206a",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -71517,6 +71976,71 @@
    ]
   },
   {
+   "so_hieu": "18/2018/TT-BNNPTNT",
+   "slug": "18-2018-tt-bnnptnt",
+   "ten": "Sửa đổi, bổ sung, bãi bỏ một số điều của Thông tư số 13/2016/TT-BNNPTNT ngày 02/6/2016 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về quản lý thuốc thú y",
+   "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+   "hieu_luc_tu": "2019-02-14",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2018/11/28431/25810-1-2019219-22018-2018-tt-bnnptnt.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:18-2018-tt-bnnptnt:d:1:k:11",
+     "dieu": 1,
+     "khoan": 11,
+     "noi_dung": "11. Điều 34 được sửa đổi, bổ sung như sau:\n“Điều 34. Kiểm tra nhà nước về chất lượng thuốc thú y nhập khẩu\n1. Cơ quan kiểm tra: Cục Thú y.\n2. Đối tượng kiểm tra: Thuốc thú y khi nhập khẩu vào Việt Nam phải kiểm tra\nchất lượng trừ trường hợp quy định tại khoản 3 Điều này.\n3. Các trường hợp thuốc thú y nhập khẩu được miễn kiểm tra chất lượng:\na) Thuốc thú y nhập khẩu làm mẫu kiểm nghiệm, khảo nghiệm, đăng ký lưu hành;\nb) Thuốc thú y nhập khẩu để chữa bệnh đối với động vật tạm nhập tái xuất,\nquá cảnh lãnh thổ Việt Nam;\nc) Thuốc thú y nhập khẩu làm nguyên liệu dùng trong chẩn đoán, xét nghiệm,\nkiểm nghiệm về thú y;\nd) Nguyên liệu làm thuốc thú y;\nđ) Các trường hợp được miễn kiểm tra chất lượng khi nhập khẩu quy định tại\nkhoản 3 Điều 1 Nghị định số 74/2018/NĐ-CP ngày 15/5/2018 của Chính phủ sửa\nđổi, bổ sung Nghị định số 132/2008/NĐ-CP ngày 31/12/2008 của Chính phủ quy\nđịnh chi tiết thi hành một số điều của Luật chất lượng sản phẩm, hàng hóa (sau đây\nviết tắt là Nghị định số 74/2018/NĐ-CP);\ne) Các trường hợp quy định tại khoản 2 Điều 4 Nghị định số 154/2018/NĐ-CP\nngày 09/11/2018 của Chính phủ sửa đổi, bổ sung, bãi bỏ một số quy định về điều\nkiện đầu tư, kinh doanh trong lĩnh vực quản lý nhà nước của Bộ trưởng Bộ Khoa\nhọc và Công nghệ và một số quy định về kiểm tra chuyên ngành (sau đây viết tắt là\nNghị định số 154/2018/NĐ-CP).",
+     "trang_pdf": 4,
+     "sha256_pdf": "010824e73508442d6d7129c85d47e99306c3c81ccfc76988e297b40329484f94",
+     "van": "ed2982558255f5e3b9a98ba4da8d021f60cb6c468114d7bac101dff6b111271d",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "12/2020/TT-BNNPTNT",
+       "slug_nguon": "12-2020-tt-bnnptnt",
+       "slug_dich": "18-2018-tt-bnnptnt",
+       "id_dieu_nguon": "vb:12-2020-tt-bnnptnt:d:26",
+       "id_dieu_dich": "vb:18-2018-tt-bnnptnt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 26,
+       "khoan_nguon": null,
+       "khoan_dich": "21",
+       "phu_luc_dich": null,
+       "tu_ngay": "2020-12-25",
+       "trang_pdf": 19,
+       "can_cu": "Điều 26 12/2020/TT-BNNPTNT",
+       "trich_yeu": "Điều 26. Sửa đổi, bổ sung một số điều của Thông tư số 18/2018/TT-BNNPTNT Sửa đổi, bổ sung khoản 21 Điều 1 Thông tư số 18/2018/TT-BNNPTNT, như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
+     "id": "vb:18-2018-tt-bnnptnt:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Hiệu lực thi hành\nThông tư này có hiệu lực thi hành kể từ ngày 14 tháng 02 năm 2019.",
+     "trang_pdf": 7,
+     "sha256_pdf": "010824e73508442d6d7129c85d47e99306c3c81ccfc76988e297b40329484f94",
+     "van": "b1155fe3d2d38a9fd1cf128c69575d1494147d92a3cdd09d008cedda9726636d",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:18-2018-tt-bnnptnt:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Trách nhiệm thi hành\n1. Chánh Văn phòng Bộ, Cục trưởng Cục Thú y, Thủ trưởng các đơn vị, tổ\nchức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này.\n2. Trong quá trình thực hiện, nếu có vướng mắc hoặc cần sửa đổi, bổ sung, đề\nnghị các cơ quan, tổ chức, cá nhân phản ánh kịp thời về Bộ Nông nghiệp và Phát\ntriển nông thôn (Cục Thú y) để xem xét, giải quyết./.",
+     "trang_pdf": 7,
+     "sha256_pdf": "010824e73508442d6d7129c85d47e99306c3c81ccfc76988e297b40329484f94",
+     "van": "abf2e3dd47d7a160d5e2aaa44340daba042034b816d532f484b6127d696a370f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "18/2019/QĐ-TTg",
    "slug": "18-2019-qd-ttg",
    "ten": "Quy định việc nhập khẩu máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng",
@@ -82080,6 +82604,102 @@
      "trang_pdf": 14,
      "sha256_pdf": "be454e1fd50e2d32ca9ab3a58c15809494c01aacd441da8a1c400950774fee37",
      "van": "0bd9d9960870d399e5a0fde45d894436e0f1545780e685f7c91bdb8a62f763a9",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "26/2019/TT-BNNPTNT",
+   "slug": "26-2019-tt-bnnptnt",
+   "ten": "Quy định về lưu mẫu giống cây trồng; kiểm định ruộng giống, lấy mẫu vật liệu nhân giống cây trồng; kiểm tra nhà nước về chất lượng giống cây trồng nhập khẩu",
+   "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+   "hieu_luc_tu": "2020-02-10",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2019/12/30422/29416-1-202053-5426-2019-tt-bnnptnt.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:26-2019-tt-bnnptnt:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh\nThông tư này quy định việc lưu mẫu giống cây trồng khi đăng ký cấp Quyết định\ncông nhận lưu hành, đăng ký cấp Quyết định công nhận lưu hành đặc cách giống\ncây trồng; kiểm định ruộng giống, lấy mẫu vật liệu nhân giống cây trồng; kiểm tra\nnhà nước về chất lượng vật liệu nhân giống cây trồng nhập khẩu.",
+     "trang_pdf": 1,
+     "sha256_pdf": "658f57514fc97fbc1659d606d0359c9b48fb4e21dcbb04ee5cbd529f5701a69c",
+     "van": "98144418f0d91ae3bc172970490c6911768718dc12feb240b623de5f4911f62a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:26-2019-tt-bnnptnt:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Đối tượng áp dụng\n\nThông tư này áp dụng đối với tổ chức, cá nhân trong nước, tổ chức, cá nhân\nnước ngoài có hoạt động liên quan đến nội dung quy định tại Điều 1 Thông tư này.",
+     "trang_pdf": 2,
+     "sha256_pdf": "658f57514fc97fbc1659d606d0359c9b48fb4e21dcbb04ee5cbd529f5701a69c",
+     "van": "584dbfd6603239ec34f9563e0c8552f64c8d1e7643b23ed5a22b98e399525f56",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:26-2019-tt-bnnptnt:d:7",
+     "dieu": 7,
+     "noi_dung": "Điều 7. Đối tượng kiểm tra\nGiống cây trồng nhập khẩu thuộc loài cây trồng chính thuộc Danh mục sản\nphẩm hàng hóa nhóm 2 do Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban\nhành phục vụ sản xuất, mua bán, trừ trường hợp quy định tại các điểm a, b, c, d\nkhoản 3 Điều 29 Luật Trồng trọt.",
+     "trang_pdf": 4,
+     "sha256_pdf": "658f57514fc97fbc1659d606d0359c9b48fb4e21dcbb04ee5cbd529f5701a69c",
+     "van": "45a1e87d87eef325065cff7750c08696e582212c790203b4f0df1d369a08761b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:26-2019-tt-bnnptnt:d:8",
+     "dieu": 8,
+     "noi_dung": "Điều 8. Quy định kiểm tra nhà nước về chất lượng giống cây trồng\nnhập khẩu\n1. Kiểm tra nhà nước về chất lượng giống cây trồng nhập khẩu được thực hiện\nthông qua đánh giá chứng nhận hợp quy lô giống nhập khẩu do tổ chức chứng nhận\nhợp quy được Cục Trồng trọt chỉ định thực hiện.\n2. Tổ chức, cá nhân nhập khẩu giống cây trồng đăng ký chứng nhận hợp quy với\ntổ chức chứng nhận hợp quy chất lượng giống cây trồng được Cục Trồng trọt chỉ\nđịnh; nộp Giấy chứng nhận hợp quy lô giống nhập khẩu cho cơ quan hải quan để\nđược phép thông quan hàng hóa.",
+     "trang_pdf": 4,
+     "sha256_pdf": "658f57514fc97fbc1659d606d0359c9b48fb4e21dcbb04ee5cbd529f5701a69c",
+     "van": "1b7022ea71b5f2a3f66c802c23cee7c83499530cbcd98a1b6603606273dfe7b7",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:26-2019-tt-bnnptnt:d:9",
+     "dieu": 9,
+     "noi_dung": "Điều 9. Xử lý lô giống nhập khẩu không đạt chất lượng\nTrường hợp lô giống cây trồng nhập khẩu có chất lượng không phù hợp\nQuy chuẩn kỹ thuật Quốc gia, tổ chức chứng nhận hợp quy báo cáo và đề xuất biện\npháp xử lý với Cục Trồng trọt. Tùy theo tính chất, mức độ vi phạm, Cục Trồng trọt\nquyết định buộc tái xuất, tiêu hủy hoặc tái chế lô giống cây trồng nhập khẩu,\nđồng thời thông báo cho cơ quan hải quan để phối hợp xử lý và người nhập khẩu\nbiết để thực hiện.",
+     "trang_pdf": 4,
+     "sha256_pdf": "658f57514fc97fbc1659d606d0359c9b48fb4e21dcbb04ee5cbd529f5701a69c",
+     "van": "ca263ccb26e15bf796d5b3e3b4d7104fce588f92685ff8c74054d885570ed8e3",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:26-2019-tt-bnnptnt:d:12:k:3",
+     "dieu": 12,
+     "khoan": 3,
+     "noi_dung": "3. Tổ chức, cá nhân nhập khẩu giống cây trồng có trách nhiệm:\na) Cung cấp tờ khai hải quan, giấy chứng nhận xuất xứ nguồn gốc của lô giống\ncho tổ chức chứng nhận hợp quy chất lượng giống cây trồng; phối hợp với tổ chức\nđánh giá sự phù hợp thực hiện lấy mẫu, chứng nhận hợp quy lô giống nhập khẩu;\nb) Thực hiện quyết định xử lý của Cục Trồng trọt đối với lô giống nhập khẩu\nkhông đạt chất lượng.",
+     "trang_pdf": 6,
+     "sha256_pdf": "658f57514fc97fbc1659d606d0359c9b48fb4e21dcbb04ee5cbd529f5701a69c",
+     "van": "42e41c6c8fb4a0c5378f6a3fd452bfc14b637352d171b484e0a1d6430180067c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:26-2019-tt-bnnptnt:d:13",
+     "dieu": 13,
+     "noi_dung": "Điều 13. Quy định chuyển tiếp\nChứng chỉ đào tạo về kiểm định ruộng giống, lấy mẫu giống cây trồng đã được\ncấp trước ngày Thông tư này có hiệu lực thi hành có giá trị tương đương với Giấy\nchứng nhận tập huấn nghiệp vụ về kiểm định ruộng giống, lấy mẫu vật liệu nhân\ngiống cây trồng theo quy định của Thông tư này.",
+     "trang_pdf": 6,
+     "sha256_pdf": "658f57514fc97fbc1659d606d0359c9b48fb4e21dcbb04ee5cbd529f5701a69c",
+     "van": "4b7c1b3b06d2dcdea67fde3be65c9c65a93936dafc15bf09bc66b740638f4f6d",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:26-2019-tt-bnnptnt:d:14:k:1",
+     "dieu": 14,
+     "khoan": 1,
+     "noi_dung": "Điều 14. Hiệu lực thi hành\n1. Thông tư này có hiệu lực thi hành kể từ ngày 10 tháng 02 năm 2020.",
+     "trang_pdf": 6,
+     "sha256_pdf": "658f57514fc97fbc1659d606d0359c9b48fb4e21dcbb04ee5cbd529f5701a69c",
+     "van": "f5a086e4ac75ac66f83eb58f21bf462d27400aa5465af7228c086bcbdc9f8f75",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -92876,6 +93496,50 @@
    ]
   },
   {
+   "so_hieu": "32/2022/TT-BNNPTNT",
+   "slug": "32-2022-tt-bnnptnt",
+   "ten": "Sửa đổi, bổ sung một số Thông tư quy định thẩm định, chứng nhận cơ sở sản xuất, kinh doanh thực phẩm nông, lâm, thủy sản đủ điều kiện bảo đảm an toàn thực phẩm thuộc phạm vi quản lý của Bộ Nông nghiệp và Phát triển nông thôn",
+   "tinh_trang": "HET_HIEU_LUC",
+   "hieu_luc_tu": "2023-02-15",
+   "het_hieu_luc_tu": "2025-01-15",
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2022/12/38501/42902-1-202339-4032-2022-tt-bnnptnt.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:32-2022-tt-bnnptnt:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Sửa đổi, bổ sung một số điều của Thông tư số 38/2018/TT-BNNPTNT\nngày 25/12/2018 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định\nviệc thẩm định, chứng nhận cơ sở sản xuất, kinh doanh thực phẩm nông, lâm, thủy\nsản đủ điều kiện an toàn thực phẩm thuộc phạm vi quản lý của Bộ Nông nghiệp và\nPhát triển nông thôn (sau đây gọi là Thông tư số 38/2018/TT-BNNPTNT) như sau:\n1. Sửa đổi điểm b khoản 2 Điều 10 như sau:\n“b. Đã tham gia khóa đào tạo, tập huấn về chuyên môn nghiệp vụ phù hợp với\nlĩnh vực thẩm định hoặc khóa đào tạo thẩm định”.",
+     "trang_pdf": 2,
+     "sha256_pdf": "e2f93250172c5236af5573cc725f2c037393ffd418749f89a3ad3aa9c623cd1e",
+     "van": "10707ce2fa138e120468c56fb6761a91230b15ee78dc1d6ec20aad43e997ee74",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:32-2022-tt-bnnptnt:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Sửa đổi, bổ sung một số điều của Thông tư số 48/2013/TT-BNNPTNT\nngày 12/11/2013 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn\nquy định về kiểm tra, chứng nhận an toàn thực phẩm thủy sản xuất khẩu\n(sau đây gọi là Thông tư số 48/2013/TT-BNNPTNT) như sau:\n1. Sửa đổi Điều 1 như sau:\n“Điều 1. Phạm vi điều chỉnh\n1. Hồ sơ, thủ tục thẩm định điều kiện ATTP để đưa cơ sở sản xuất kinh doanh\nthực phẩm thủy sản (sau đây gọi là Cơ sở) vào Danh sách xuất khẩu sang quốc gia,\nvùng lãnh thổ có yêu cầu lô hàng được cấp giấy chứng nhận thực phẩm thủy sản\nxuất khẩu bởi Cục Quản lý chất lượng nông lâm sản và thủy sản (sau đây gọi là\nDanh sách xuất khẩu); cấp, thu hồi Giấy chứng nhận cơ sở đủ điều kiện an toàn\nthực phẩm (sau đây gọi là Giấy chứng nhận ATTP) theo quy định tại Luật An toàn\nthực phẩm.",
+     "trang_pdf": 3,
+     "sha256_pdf": "e2f93250172c5236af5573cc725f2c037393ffd418749f89a3ad3aa9c623cd1e",
+     "van": "208617ddc0fdc9634d41be599d18e1e0db9ad89c46725f3819c003dcfc84b10d",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:32-2022-tt-bnnptnt:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Hiệu lực thi hành\n1. Thông tư này có hiệu lực kể từ ngày 15 tháng 02 năm 2023.\n2. Thông tư số 02/2017/TT-BNNPTNT ngày 13/02/2017 của Bộ trưởng Bộ Nông\nnghiệp và Phát triển nông thôn sửa đổi, bổ sung một số điều tại Thông tư số 48/2013/TTBNNPTNT ngày 12/11/2013 quy định về kiểm tra, chứng nhận ATTP thủy sản xuất\nkhẩu; Thông tư số 16/2018/TT-BNNPTNT ngày 29/10/2018 sửa đổi, bổ sung một số\nđiều của Thông tư số 48/2013/TT-BNNPTNT ngày 12/11/2013 của Bộ trưởng Bộ\nNông nghiệp và Phát triển nông thôn về kiểm tra, chứng nhận an toàn thực phẩm thủy\nsản xuất khẩu, Thông tư số 02/2017/TT-BNNPTNT ngày 13/02/2017 của Bộ trưởng\nBộ Nông nghiệp và Phát triển nông thôn sửa đổi, bổ sung một số điều tại Thông tư\nsố 48/2013/TT-BNNPTNT hết hiệu lực kể từ ngày Thông tư này có hiệu lực thi hành.\n3. Hồ sơ đăng ký thẩm định, chứng nhận ATTP; thẩm định, chứng nhận lô\nhàng thủy sản gửi trước ngày Thông tư này có hiệu lực thì thực hiện theo quy định\ncủa pháp luật có hiệu lực tại thời điểm nộp hồ sơ.\n4. Trường hợp văn bản quy phạm pháp luật được dẫn chiếu, áp dụng trong\nThông tư này được sửa đổi, bổ sung hoặc thay thế bằng các văn bản mới tương\nứng thì áp dụng theo các văn bản mới đó.\n5. Trong quá trình thực hiện Thông tư này, nếu có khó khăn, vướng mắc đề nghị cơ\nquan, tổ chức, cá nhân phản ánh kịp thời về Bộ Nông nghiệp và Phát triển nông thôn\n(qua Cục Quản lý chất lượng nông lâm sản và thủy sản) để xem xét, quyết định./.",
+     "trang_pdf": 15,
+     "sha256_pdf": "e2f93250172c5236af5573cc725f2c037393ffd418749f89a3ad3aa9c623cd1e",
+     "van": "9d8b2a19bd395ba96e8b570bf25e851d8f6474069cbbfda273b167ef4ec9498d",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "32/2025/TT-BYT",
    "slug": "32-2025-tt-byt",
    "ten": "Quy định quản lý về chất lượng thuốc cổ truyền, vị thuốc cổ truyền, dược liệu",
@@ -99308,8 +99972,28 @@
      "trang_pdf": 2,
      "sha256_pdf": "7f42a0bac6edc738e59e70a790e6604228553cca846d8ce8b8ec40f8a6588610",
      "van": "f55493643a4a871f8ec9424d904e86c221b18d332b82fe1a0806bb02b12a6e93",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "07/2022/NĐ-CP",
+       "slug_nguon": "07-2022-nd-cp",
+       "slug_dich": "35-2019-nd-cp",
+       "id_dieu_nguon": "vb:07-2022-nd-cp:d:1:k:1",
+       "id_dieu_dich": "vb:35-2019-nd-cp:d:3",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 1,
+       "khoan_nguon": 1,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2022-01-10",
+       "trang_pdf": 2,
+       "can_cu": "Điều 1 khoản 1 07/2022/NĐ-CP",
+       "trich_yeu": "1. Sửa đổi, bổ sung một số khoản của Điều 3 như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:35-2019-nd-cp:d:4:k:1",
@@ -124289,6 +124973,147 @@
    ]
   },
   {
+   "so_hieu": "48/2013/TT-BNNPTNT",
+   "slug": "48-2013-tt-bnnptnt",
+   "ten": "Quy định về kiểm tra, chứng nhận an toàn thực phẩm thủy sản xuất khẩu",
+   "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+   "hieu_luc_tu": "2013-12-26",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2013/11/tt-48.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:48-2013-tt-bnnptnt:d:1:k:2",
+     "dieu": 1,
+     "khoan": 2,
+     "noi_dung": "2. Hồ sơ, thủ tục và thâm quyền kiểm tra, cấp giấy chứng nhận an toàn thực\nphẩm đối với thực phẩm thủy sản xuất khẩu (sau đây gọi là Chứng thư) vào các thị\ntrường mà Cơ quan thẩm quyền nước nhập khẩu yêu cầu lô hàng xuất khẩu được\nkiểm tra, cấp Chứng thư của Cục Quản lý Chất lượng Nông lâm sản và Thủy sản.",
+     "trang_pdf": 2,
+     "van": "8a9753fe00ffd49c4e3f125efd15cd23adb8bb97dd08e94f49607a5ea04f64da",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "32/2022/TT-BNNPTNT",
+       "slug_nguon": "32-2022-tt-bnnptnt",
+       "slug_dich": "48-2013-tt-bnnptnt",
+       "id_dieu_nguon": "vb:32-2022-tt-bnnptnt:d:2:k:1",
+       "id_dieu_dich": "vb:48-2013-tt-bnnptnt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 2,
+       "khoan_nguon": 1,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2023-02-15",
+       "trang_pdf": 3,
+       "can_cu": "Điều 2 khoản 1 32/2022/TT-BNNPTNT",
+       "trich_yeu": "1. Sửa đổi Điều 1 như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
+     "id": "vb:48-2013-tt-bnnptnt:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Đối tượng áp dụng\n\n1. Đối tượng áp dụng bao gồm:\n\na) Cơ sở sản xuất, kinh doanh thực phẩm thủy sản có xuất khâu;\n\nb) Thực phẩm thủy sản xuất khẩu vào các thị trường mà Cơ quan thẩm quyền\n\nnước nhập khẩu có yêu cầu lô hàng xuất khẩu được kiểm tra, cấp Chứng thư của\nCục Quản lý Chất lượng Nông lâm sản và Thủy sản.\n\n2. Đối với các thực phẩm thủy sản xuất khẩu có yêu cầu chứng nhận kiểm dịch\ntheo quy định hiện hành, Cơ quan kiểm tra, chứng nhận nêu tại Điều 5 Thông tư\nnày thực hiện đồng thời việc kiểm tra, chứng nhận an toàn thực phẩm (ATTP) va\nkiểm dịch.\n\n3. Các trường hợp sau đây không thuộc đối tượng áp dụng của Thông tư này:\na) Cơ sở sản xuất, kinh doanh thực phẩm thủy sản chỉ tiêu thụ nội địa.\nb) Thủy sản xuất khẩu không dùng làm thực phẩm.\n\nc) Thực phẩm thủy sản xuất khẩu vào các thị trường mà Cơ quan thâm quyền\nnước nhập khâu không yêu cầu lô hàng xuất khẩu được kiểm tra, cấp Chứng thư\ncủa Cục Quản lý Chất lượng Nông lâm sản và Thủy sản.",
+     "trang_pdf": 2,
+     "van": "673070a17b8565ebd5f927c8eca286ddcf9096eeddb7ac21a546450520390ce7",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2013-tt-bnnptnt:d:23:k:1",
+     "dieu": 23,
+     "khoan": 1,
+     "noi_dung": "Điều 23. Hình thức chứng nhận đối với lô hàng xuất khẩu\n\n1. Đối với lô hàng xuất khâu được sản xuất tại Cơ sở trong Danh sách ưu tiên:\n\na) Cơ quan kiểm tra, chứng nhận cấp Chứng thư dựa trên kết quả lấy mẫu thẩm\ntra hiệu quả kiểm soát mối nguy ATTP theo thủ tục nêu tại Mục 2 Chương nay.",
+     "trang_pdf": 11,
+     "van": "579f6ae2bd46d653d079b2e24031bc69d574129b4a113d3c56b3f2e2b72aed60",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2013-tt-bnnptnt:d:24",
+     "dieu": 24,
+     "noi_dung": "Điều 24. Yêu cầu đối với sản phẩm xuất khẩu\n\n1. Được sản xuất tại Cơ sở có tên trong danh sách các Cơ sở tham gia chương.\n\ntrình chứng nhận xuất khẩu theo từng thị trường.\n\n2. Đáp ứng các quy định về ghi nhãn các thông tin bắt buộc theo quy định của\nthị trường nhập khẩu, không làm sai lệch bản chất của hàng hoá và không vi phạm\npháp luật Việt Nam.\n\n3. Đối với sản phẩm được sơ chế, chế biến từ các Cơ sở khác nhau:\n\na) Cơ sở thực hiện công đoạn sản xuất cuối cùng (bao gói, ghi nhãn sản phẩm)\nphải có tên trong danh sách các Cơ sở tham gia chương trình chứng nhận xuất\nkhẩu theo từng thị trường; -\n\nb) Cơ sở thực hiện các công đoạn sản xuất trước đó phải đáp ứng các quy định\nvề điều kiện bảo đảm ATTP của Việt Nam và thị trường nhập khẩu tương ứng;\n\nc) Các Cơ sở tham gia sơ chế, chế biến lô hàng có văn bản cam kết cùng chịu\ntrách nhiệm thực hiện các biện pháp xử lý của Cơ quan kiểm tra, chứng nhận trong\ntrường hợp lô hang bị Cơ quan thâm quyền nước nhập khẩu cảnh báo hoặc Cơ\nquan kiểm tra, chứng nhận phát hiện có vi phạm về ATTP;",
+     "trang_pdf": 12,
+     "van": "63bfa06ea4d37b93e6fe0024ae151d381ba098b0d9f2872610574c8564a362cd",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2013-tt-bnnptnt:d:25:k:2",
+     "dieu": 25,
+     "khoan": 2,
+     "noi_dung": "2. Chứng thư chỉ có giá trị đối với lô hàng được vận chuyển, bảo quản trong\n\nđiều kiện không làm thay đổi nội dung đã được chứng nhận về ATTP.",
+     "trang_pdf": 12,
+     "van": "5c70384e51eacecbcfa234b5107351621ab629b03abc2f8702729ba53d0471cd",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2013-tt-bnnptnt:d:25:k:3",
+     "dieu": 25,
+     "khoan": 3,
+     "noi_dung": "3. Chứng thư có nội dung, hình thức phù hợp với yêu cầu của thị trường nhập\nkhẩu tương ứng và được đánh số theo quy định tại Phụ lục XI ban hành kèm theo\nThông tư này.",
+     "trang_pdf": 12,
+     "van": "a5f5548561a8d6d4fd1b7b4484f4c0f3d5e8769a8b04b759dad68b3a2dc6563b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2013-tt-bnnptnt:d:28:k:1",
+     "dieu": 28,
+     "khoan": 1,
+     "noi_dung": "Điều 28. Đăng ký, cấp Chứng thư\n1. Đăng ký cấp Chứng thư:\n\na) Không muộn quá 02 (hai) ngày làm việc kể từ khi lô hàng được xuất khẩu,\n\nChủ hàng phải đăng ký cấp Chứng thư theo mẫu tại Phụ lục XI ban hành kèm .\n\ntheo Thông tư này.\n\nb) Chủ hàng gửi 01 (một) bộ hồ sơ đăng ký đến Cơ quan kiểm tra, chứng nhận\nbằng một trong các hình thức như: Gửi trực tiếp; gửi theo đường bưu điện; Fax,\nthư điện tử (sau đó gửi bản chính) hoặc đăng ký trực tuyến.",
+     "trang_pdf": 14,
+     "van": "7b72efc87f8d1b1338b7dbaf226597d791bd7b867fc9df96a6f92d8573884124",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2013-tt-bnnptnt:d:29",
+     "dieu": 29,
+     "noi_dung": "Điều 29. Đăng ký kiểm tra\n1. Hồ sơ đăng ký kiểm tra cho 01 (một) lô hàng xuất khẩu bao gồm:\na) Giấy đăng ký kiểm tra theo mẫu tại Phụ lục XIII ban hành kèm theo Thông\ntư này;\nb) Bảng kê chỉ tiết lô hàng theo mẫu tại Phụ lục XIV ban hành kèm theo\nThông tư này.\n2. Thời hạn gửi hồ sơ đăng ký:\n\na) Đối với thủy sản tươi sống, ướp đá: Trong thời hạn ít nhất 03 (ba) ngày làm\nviệc trước thời điểm dự kiến xuất khẩu.\n\nb) Đối với các trường hợp khác: Trong thời hạn ít nhất 09 (chín) ngày làm việc\ntrước thời điểm dự kiến xuất khẩu.",
+     "trang_pdf": 15,
+     "van": "9338af1c03f8b22c203a7937d7c748604cb3d5595174c20dcb4bf74ab359bf6f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2013-tt-bnnptnt:d:31:k:2",
+     "dieu": 31,
+     "khoan": 2,
+     "noi_dung": "2. Trường hợp kết quả kiểm nghiệm lô hàng không đáp ứng quy định ATTP:\n\na) Cơ quan kiểm tra, chứng nhận gửi kết quả kiểm nghiệm cho Chủ hàng trong\nthời hạn 01 (một) ngày làm việc kể từ ngày có đủ kết quả kiêm nghiệm;\n\nb) Trong, thời hạn 03 (ba) ngày ké từ ngày kết quả kiểm nghiệm được gửi cho\nChủ hàng, nếu Chủ hàng có ý kiến bằng văn bản về kết quả kiểm nghiệm, Cơ quan\nkiểm tra, chứng nhận thực hiện theo quy định tại điểm 2 mục 8 Phụ lục XV ban\nhành kèm theo Thông tư này.",
+     "trang_pdf": 16,
+     "van": "c51aa6ff37dafc2a126b622cd73744b6b83a99061c724a50ee588b53f2e1fac3",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2013-tt-bnnptnt:d:38:k:1",
+     "dieu": 38,
+     "khoan": 1,
+     "noi_dung": "Điều 38. Chú hàng hoặc cơ sở sản xuất lô hàng xuất khẩu\n\n1. Trách nhiệm:\n\na) Đăng ký với Cơ quan kiểm tra, chứng nhận theo quy định tại Thông tư này\ndé được kiểm tra, cấp Chứng thư cho lô hàng;\n\nb) Tuân thủ các quy định về kiểm tra, lấy mẫu thâm tra hiệu quả kiểm soát mối\nnguy ATTP, mẫu kiểm nghiệm lô hàng xuất khẩu theo quy định tại Thông tư này\nvà cung cấp đầy đủ hồ sơ, tài liệu có liên quan theo yêu cầu của kiểm tra viên;\n\nc) Không làm thay đổi đặc tính của sản phẩm, thành phần lô hàng, thông tin\nghi nhãn so với nội dung đã đăng ký và được kiểm tra, cấp Chứng thu cho lô hang;",
+     "trang_pdf": 19,
+     "van": "187a42aade1f290aa159ba0509e5cf2fcf1966b54cc51c028fe2361b930b519e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2013-tt-bnnptnt:d:43:k:1",
+     "dieu": 43,
+     "khoan": 1,
+     "noi_dung": "Điều 43. Phòng kiểm nghiệm\n1. Trách nhiệm:\na) Tuân thủ đúng quy trình kiểm nghiệm, đảm bảo năng lực thiết bị kiểm\n\nnghiệm, bảo mật thông tin của Chủ hàng và kết quả kiểm nghiệm theo quy định\ncủa pháp luật;\n\nb) Đảm bảo kết quả kiểm nghiệm chính xác, khách quan, trung thực;",
+     "trang_pdf": 23,
+     "van": "63d5f4225a2c21f7d7689201102cd989967002f4e91b08dd565ee5ea564358f8",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "48/2026/TT-BCT",
    "slug": "48-2026-tt-bct",
    "ten": "Quy định chi tiết một số điều của Luật Quản lý ngoại thương và Nghị định số 292/2026/NĐ-CP ngày 22 tháng 7 năm 2026 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý ngoại thương",
@@ -145976,6 +146801,50 @@
    ]
   },
   {
+   "so_hieu": "778/QĐ-BNN-TT",
+   "slug": "778-qd-bnn-tt-2020",
+   "ten": "Về việc đính chính thời gian có hiệu lực thi hành của Thông tư số 26/2019/TT-BNNPTNT ngày 27 tháng 12 năm 2019 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về lưu mẫu giống cây trồng; kiểm định ruộng giống, lấy mẫu vật liệu nhân giống cây trồng; kiểm tra nhà nước về chất lượng giống cây trồng nhập khẩu",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2020-03-12",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/03/778-bnnptnt.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:778-qd-bnn-tt-2020:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Đính chính lỗi kỹ thuật về thời gian có hiệu lực thi hành tại khoản\n1 Điều 14 Thông tư số 26/2019/TT-BNNPTNT ngày 27 tháng 12 năm 2019 của\nBộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về lưu mẫu giống\ncây trồng; kiểm định ruộng giống, lấy mẫu vật liệu nhân giống cây trồng; kiểm\ntra nhà nước về chất lượng giống cây trồng nhập khẩu như sau:\nThời gian có hiệu lực thi hành của Thông tư được đính chính như sau:\n“ngày 10 tháng 02 năm 2020”.",
+     "trang_pdf": 1,
+     "sha256_pdf": "816ec18f2b504bce8caf1bf47b5aeb88d6b62528648398ac0b7db5588246bc61",
+     "van": "9f43838e170c56e1da4f24d696436eafce64ef1b253b78cd43e41ac68a300232",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:778-qd-bnn-tt-2020:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Quyết định này có hiệu lực kể từ ngày ký.",
+     "trang_pdf": 1,
+     "sha256_pdf": "816ec18f2b504bce8caf1bf47b5aeb88d6b62528648398ac0b7db5588246bc61",
+     "van": "f12a79eb780f798ff93603cae73fd7fbbe4d5655fc9f1737828ea8d0f9b7c65c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:778-qd-bnn-tt-2020:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Chánh Văn phòng Bộ, Cục trưởng Cục Trồng trọt, Thủ trưởng\ncác cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết\nđịnh này./.",
+     "trang_pdf": 1,
+     "sha256_pdf": "816ec18f2b504bce8caf1bf47b5aeb88d6b62528648398ac0b7db5588246bc61",
+     "van": "30af94fc8ed16acd5aca2a8ab48cdcafdf08ec3e8f25d66ba4a945cd66acfff8",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "78/2019/QH14",
    "slug": "78-2019-qh14",
    "ten": "Về Chương trình xây dựng luật, pháp lệnh năm 2020, điều chỉnh Chương trình xây dựng luật, pháp lệnh năm 2019",
@@ -156442,6 +157311,131 @@
      "noi_dung": "Điều 49. Trách nhiệm thi hành Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương có cửa khẩu chịu trách nhiệm thi hành Nghị định này./.",
      "sha256_pdf": "8fdca7e0ba1cf3b8a596114b330643d0845a8b4e9c90fec0287f55260ddd08dc",
      "van": "87a6a152e189e445d39fb0c2314728710cac85e89ee5d40ca4647cdf67d3e1a4",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "90/2017/NĐ-CP",
+   "slug": "90-2017-nd-cp",
+   "ten": "Quy định xử phạt vi phạm hành chính trong lĩnh vực thú y",
+   "tinh_trang": "HET_HIEU_LUC",
+   "hieu_luc_tu": "2017-09-15",
+   "het_hieu_luc_tu": "2026-08-01",
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2017/7/24392/18717-1-2017579-58090-2017-nd-cp.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:90-2017-nd-cp:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh\n1. Nghị định này quy định về hành vi vi phạm hành chính, hình thức xử phạt,\nmức xử phạt, biện pháp khắc phục hậu quả đối với hành vi vi phạm hành chính, thẩm\nquyền xử phạt và thẩm quyền lập biên bản vi phạm hành chính trong lĩnh vực thú y.\n2. Các hành vi vi phạm hành chính trong lĩnh vực thú y quy định tại Nghị định\nnày bao gồm:\na) Vi phạm quy định về phòng bệnh, chống dịch bệnh cho động vật;\nb) Vi phạm quy định về kiểm dịch động vật, sản phẩm động vật;\nc) Vi phạm quy định về kiểm soát giết mổ động vật trên cạn; sơ chế, chế biến\nđộng vật, sản phẩm động vật; kiểm tra vệ sinh thú y;\nd) Vi phạm quy định về quản lý thuốc thú y;\nđ) Vi phạm quy định về hành nghề thú y.",
+     "trang_pdf": 1,
+     "sha256_pdf": "3dcdf8618320d37d40a7341948d4ed95565313e3d4c188f3015d5e076ea0c34c",
+     "van": "77b0811fe534a3da0018df7f0cff90c1ed34ae4d5b2e84904f5808e0dfc21cc5",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:90-2017-nd-cp:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Đối tượng áp dụng\n1. Nghị định này áp dụng đối với tổ chức, cá nhân có hành vi vi phạm hành\nchính liên quan đến lĩnh vực thú y trên lãnh thổ Việt Nam.\n2. Người có thẩm quyền lập biên bản, xử phạt vi phạm hành chính và các cá\nnhân, tổ chức khác có liên quan.",
+     "trang_pdf": 2,
+     "sha256_pdf": "3dcdf8618320d37d40a7341948d4ed95565313e3d4c188f3015d5e076ea0c34c",
+     "van": "3de7279cc38e0348440dcd006d78c958b3e4668f746cdbfe4441b72005882304",
+     "trang_thai_dieu": "DA_BO_SUNG",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BO_SUNG",
+       "van_ban_nguon": "04/2020/NĐ-CP",
+       "slug_nguon": "04-2020-nd-cp",
+       "slug_dich": "90-2017-nd-cp",
+       "id_dieu_nguon": "vb:04-2020-nd-cp:d:2:k:1",
+       "id_dieu_dich": "vb:90-2017-nd-cp:d:2",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 2,
+       "khoan_nguon": 1,
+       "khoan_dich": "3, 4",
+       "phu_luc_dich": null,
+       "tu_ngay": "2020-02-18",
+       "trang_pdf": 11,
+       "can_cu": "Điều 2 khoản 1 04/2020/NĐ-CP",
+       "trich_yeu": "1. Bổ sung khoản 3, khoản 4 Điều 2 như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
+     "id": "vb:90-2017-nd-cp:d:13",
+     "dieu": 13,
+     "noi_dung": "Điều 13. Vi phạm quy định chung về thủ tục kiểm dịch động vật, sản\nphẩm động vật\n1. Phạt tiền từ 3.000.000 đồng đến 5.000.000 đồng đối với một trong các hành\nvi đăng ký kiểm dịch không trung thực sau đây:\na) Số lượng, khối lượng, chủng loại động vật, sản phẩm động vật;\nb) Nguồn gốc xuất xứ của động vật, sản phẩm động vật, mục đích sử dụng,\nphương tiện vận chuyển, địa chỉ nơi đến.\n2. Phạt tiền từ 5.000.000 đồng đến 7.000.000 đồng đối với một trong các hành\nvi sau đây:\na) Không đăng ký, khai báo kiểm dịch khi nhập khẩu, tạm nhập tái xuất, tạm\nxuất tái nhập, chuyển cửa khẩu, kho ngoại quan, quá cảnh lãnh thổ Việt Nam động\nvật, sản phẩm động vật thuộc diện phải kiểm dịch;\nb) Không đăng ký, khai báo kiểm dịch khi xuất khẩu động vật, sản phẩm động\nvật, trừ trường hợp chủ hàng và nước nhập khẩu không yêu cầu kiểm dịch.",
+     "trang_pdf": 12,
+     "sha256_pdf": "3dcdf8618320d37d40a7341948d4ed95565313e3d4c188f3015d5e076ea0c34c",
+     "van": "302a8bcf7c534a9a0e4ce13ed7ceedab29894ceb4dbd0f68a388314403a9b943",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:90-2017-nd-cp:d:14",
+     "dieu": 14,
+     "noi_dung": "Điều 14. Vi phạm quy định chung về kiểm dịch động vật, sản phẩm động\nvật xuất khẩu\n1. Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với một trong các\nhành vi sau đây:\na) Tự ý tháo dỡ niêm phong, kẹp chì phương tiện chứa đựng, vận chuyển, bốc\ndỡ động vật, sản phẩm động vật;\nb) Tự ý thay đổi phương tiện vận chuyển.",
+     "trang_pdf": 12,
+     "sha256_pdf": "3dcdf8618320d37d40a7341948d4ed95565313e3d4c188f3015d5e076ea0c34c",
+     "van": "a354fb630ad6e60217a29ad8e84deae54aa6ae26dcec9a72ee4b97f8c4ef9fd0",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:90-2017-nd-cp:d:15",
+     "dieu": 15,
+     "noi_dung": "Điều 15. Vi phạm quy định chung về kiểm dịch động vật, sản phẩm động\nvật nhập khẩu\n1. Phạt tiền từ 5.000.000 đồng đến 6.000.000 đồng đối với một trong các hành\nvi sau đây:\na) Nhập khẩu động vật, sản phẩm động vật không đúng số lượng, khối lượng\nghi trong Giấy chứng nhận kiểm dịch động vật của nước xuất khẩu;\nb) Nhập khẩu sản phẩm động vật trên cạn mang theo người ở dạng tươi sống,\nsơ chế; sản phẩm động vật thủy sản ở dạng tươi sống.\n2. Phạt tiền từ 6.000.000 đồng đến 7.000.000 đồng đối với hành vi đưa hàng\nnhập khẩu là động vật, sản phẩm động vật để gia công, chế biến hàng xuất khẩu tại\ncác cơ sở sản xuất không đúng nơi đăng ký.",
+     "trang_pdf": 13,
+     "sha256_pdf": "3dcdf8618320d37d40a7341948d4ed95565313e3d4c188f3015d5e076ea0c34c",
+     "van": "ce9d04934b5bc0a2e185e2799544a7ab3dd0130c8fa529567ff1f098770ee303",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:90-2017-nd-cp:d:37",
+     "dieu": 37,
+     "noi_dung": "Điều 37. Vi phạm về thủ tục trong nhập khẩu thuốc thú y, nguyên liệu làm\nthuốc thú y\n1. Phạt tiền từ 2.000.000 đồng đến 4.000.000 đồng đối với một trong các hành\nvi sau đây:\na) Không có sổ sách, hóa đơn chứng từ, hồ sơ kiểm soát chất lượng và theo dõi\nxuất, nhập khẩu đối với từng loại thuốc;\nb) Không lưu giữ tài liệu có liên quan đến từng lô thuốc thú y theo quy định.\n2. Phạt tiền từ 6.000.000 đồng đến 8.000.000 đồng đối với một trong các hành\nvi sau đây:\na) Nhập khẩu mỗi loại thuốc thú y không có Giấy chứng nhận lưu hành tại Việt\nNam hoặc không có trong Danh mục thuốc thú y được phép lưu hành tại Việt Nam\nhoặc không có văn bản chấp thuận của cơ quan nhà nước có thẩm quyền;\nb) Nhập khẩu mỗi loại nguyên liệu làm thuốc thú y không có giấy phép của\nCục Thú y;\nc) Nhập khẩu nguyên liệu làm thuốc thú y không đúng chủng loại đã được cơ\nquan có thẩm quyền phê duyệt.\n3. Biện pháp khắc phục hậu quả:\nBuộc tái xuất hoặc tiêu hủy thuốc thú y, nguyên liệu làm thuốc thú y đối với\nhành vi vi phạm quy định tại khoản 2 Điều này; trong trường hợp không tái xuất\nđược buộc thu hồi, tiêu hủy thuốc thú y, nguyên liệu làm thuốc thú y.",
+     "trang_pdf": 31,
+     "sha256_pdf": "3dcdf8618320d37d40a7341948d4ed95565313e3d4c188f3015d5e076ea0c34c",
+     "van": "55c8a86e8cba2beaa1ecb0fcd8045cfb1fe7ac6476e5f149898dc4a95407533e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:90-2017-nd-cp:d:39",
+     "dieu": 39,
+     "noi_dung": "Điều 39. Vi phạm về chất lượng trong nhập khẩu thuốc thú y, nguyên liệu\nlàm thuốc thú y\n1. Phạt tiền từ 60% đến 70% giá trị lô sản phẩm nhưng không vượt quá\n50.000.000 đồng đối với hành vi nhập khẩu thuốc, nguyên liệu làm thuốc thú y\nkhông đạt tiêu chuẩn chất lượng của nhà sản xuất công bố.\n2. Phạt tiền từ 20.000.000 đồng đến 25.000.000 đồng đối với hành vi bán mỗi\nloại nguyên liệu làm thuốc thú y nhập khẩu cho cơ sở chưa được cấp Giấy chứng\nnhận đủ điều kiện nhập khẩu thuốc thú y hoặc cơ sở chưa được cấp Giấy chứng\nnhận đủ điều kiện sản xuất thuốc thú y hoặc cơ sở chăn nuôi, nuôi trồng thủy sản.\n3. Hình thức xử phạt bổ sung:\nĐình chỉ việc nhập khẩu thuốc thú y từ 06 tháng đến 09 tháng đối với hành vi\nvi phạm quy định tại khoản 2 Điều này.",
+     "trang_pdf": 32,
+     "sha256_pdf": "3dcdf8618320d37d40a7341948d4ed95565313e3d4c188f3015d5e076ea0c34c",
+     "van": "ccf35e3ee14a5b17b5bb1f781ceee4ec830826c75a1366f9def520487ee4f2b5",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:90-2017-nd-cp:d:48",
+     "dieu": 48,
+     "noi_dung": "Điều 48. Thẩm quyền của Hải quan\n1. Công chức Hải quan đang thi hành công vụ có quyền:\na) Phạt cảnh cáo;\nb) Phạt tiền đến 500.000 đồng.\n2. Đội trưởng thuộc Chi cục Hải quan, Đội trưởng thuộc Chi cục kiểm tra sau\nthông quan có quyền:\na) Phạt cảnh cáo;\nb) Phạt tiền đến 5.000.000 đồng.\n3. Chi cục trưởng Chi cục Hải quan, Chi cục trưởng Chi cục kiểm tra sau thông\nquan, Đội trưởng Đội kiểm soát thuộc Cục Hải quan tỉnh, liên tỉnh, thành phố trực\nthuộc Trung ương, Đội trưởng Đội kiểm soát chống buôn lậu, Đội trưởng Đội thủ\ntục Hải quan, Hải đội trưởng Hải đội kiểm soát trên biển và Đội trưởng Đội kiểm\nsoát bảo vệ quyền sở hữu trí tuệ thuộc Cục Điều tra chống buôn lậu Tổng cục Hải\nquan có quyền:\na) Phạt cảnh cáo;\nb) Phạt tiền đến 25.000.000 đồng;\nc) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá\nmức tiền phạt được quy định tại điểm b khoản này;\nd) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm d, đ, g và i\nkhoản 1 Điều 28 của Luật xử lý vi phạm hành chính và các biện pháp khắc phục\nhậu quả khác quy định tại khoản 3 Điều 3 của Nghị định này.",
+     "trang_pdf": 42,
+     "sha256_pdf": "3dcdf8618320d37d40a7341948d4ed95565313e3d4c188f3015d5e076ea0c34c",
+     "van": "270008dc71f28ff575deeba8d994a454bd354fbc2aae13e703985adbe10ecad2",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:90-2017-nd-cp:d:52:k:1",
+     "dieu": 52,
+     "khoan": 1,
+     "noi_dung": "Điều 52. Hiệu lực thi hành\n1. Nghị định này có hiệu lực thi hành kể từ ngày 15 tháng 9 năm 2017.",
+     "trang_pdf": 46,
+     "sha256_pdf": "3dcdf8618320d37d40a7341948d4ed95565313e3d4c188f3015d5e076ea0c34c",
+     "van": "77f6d64a0cb5e024ad53e554f99f2bd22c02532854c082c2936003a8f6ce94b5",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
