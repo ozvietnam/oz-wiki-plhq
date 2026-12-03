@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-03).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 5942,
+ "tong": 6017,
  "chunks": [
   {
    "chunk_id": "dong-bo-quan-diem-phan-loai#1",
@@ -28317,6 +28317,153 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "04-2023-tt-bnnptnt#1",
+   "slug": "04-2023-tt-bnnptnt",
+   "duong_dan": "wiki/sources/04-2023-tt-bnnptnt.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 04/2023/TT-BNNPTNT — Danh mục đối tượng kiểm dịch thực vật của nước CHXHCN Việt Nam",
+   "muc": "",
+   "noi_dung": "# Thông tư 04/2023/TT-BNNPTNT — Danh mục đối tượng kiểm dịch thực vật của nước CHXHCN Việt Nam\n\n> **Loại văn bản:** Thông tư (NGUON_A — Bộ NN&PTNT ban hành)\n> **Tóm tắt 1 dòng:** Ban hành Danh mục gồm 117 đối tượng kiểm dịch thực vật (Nhóm I: 112 loài chưa có trên lãnh thổ Việt Nam; Nhóm II: 05 loài phân bố hẹp trên lãnh thổ Việt Nam) làm căn cứ chuyên môn khi kiểm dịch thực vật hàng hóa XNK.",
+   "tags": [
+    "kiem-dich-thuc-vat",
+    "danh-muc-khong-ma-hs",
+    "ktcl",
+    "bnnptnt",
+    "bnnmt"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "04/2023/TT-BNNPTNT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-09-29",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=87424&cid=1294"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "04-2023-tt-bnnptnt#2",
+   "slug": "04-2023-tt-bnnptnt",
+   "duong_dan": "wiki/sources/04-2023-tt-bnnptnt.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 04/2023/TT-BNNPTNT — Danh mục đối tượng kiểm dịch thực vật của nước CHXHCN Việt Nam",
+   "muc": "Thông tin pháp lý",
+   "noi_dung": "| Thuộc tính | Giá trị xác minh từ nguồn gốc |\n|---|---|\n| **Số hiệu** | `04/2023/TT-BNNPTNT` |\n| **Cơ quan ban hành** | Bộ Nông nghiệp và Phát triển nông thôn (Thứ trưởng Hoàng Trung ký) |\n| **Ngày ban hành** | `15/08/2023` |\n| **Ngày có hiệu lực** | `29/09/2023` |\n| **Tình trạng hiệu lực** | `CON_HIEU_LUC` (đã được cập nhật tên cơ quan chuyên môn bởi `[[sources/12-2025-tt-bnnmt]]` từ `01/07/2025` và hợp nhất tại `[[sources/100-2026-vbhn-tt-bnnmt]]`) |\n| **Văn bản hướng dẫn & liên quan** | Hướng dẫn thực hiện Luật Bảo vệ và Kiểm dịch thực vật `[[sources/41-2013-qh13]]` (`HET_HIEU_LUC_MOT_PHAN`); thay thế Thông tư `35-2014-tt-bnnptnt` |\n| **Đặc trưng danh mục** | `danh_muc_khong_ma_hs` — Danh mục **117 sinh vật gây hại** (không gắn mã HS trong Thông tư) |\n| **Cấu trúc văn bản** | **3 Điều** và **Danh mục đối tượng kiểm dịch thực vật** (`117` loài, gồm Nhóm I và Nhóm II) |\n| **Nguồn điều khoản đầy đủ** | `data/dieu-khoan-day-du/04-2023-tt-bnnptnt.dieu.jsonl` (đối chiếu 3 Điều nguyên văn) |",
+   "tags": [
+    "kiem-dich-thuc-vat",
+    "danh-muc-khong-ma-hs",
+    "ktcl",
+    "bnnptnt",
+    "bnnmt"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "04/2023/TT-BNNPTNT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-09-29",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=87424&cid=1294"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "04-2023-tt-bnnptnt#3",
+   "slug": "04-2023-tt-bnnptnt",
+   "duong_dan": "wiki/sources/04-2023-tt-bnnptnt.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 04/2023/TT-BNNPTNT — Danh mục đối tượng kiểm dịch thực vật của nước CHXHCN Việt Nam",
+   "muc": "Cấu trúc 3 Điều & Danh mục 117 đối tượng kiểm dịch thực vật",
+   "noi_dung": "### Phần lời Thông tư (3 Điều)\n\n- **Điều 1:** Ban hành kèm theo Thông tư này Danh mục đối tượng kiểm dịch thực vật của nước Cộng hòa xã hội chủ nghĩa Việt Nam.\n- **Điều 2:** Quy định hiệu lực thi hành từ ngày **`29/09/2023`**, đồng thời thay thế Thông tư `35-2014-tt-bnnptnt`.\n- **Điều 3:** Quy định trách nhiệm tổ chức thực hiện của cơ quan chuyên ngành bảo vệ và kiểm dịch thực vật cùng các tổ chức, cá nhân có liên quan.\n\n### Cơ cấu Danh mục 117 đối tượng kiểm dịch thực vật (`danh_muc_khong_ma_hs`)\n\nDanh mục được chia làm 2 nhóm sinh vật gây hại (liệt kê theo tên khoa học và tên thông thường, không gắn mã HS trực tiếp):\n\n| Nhóm | Phân loại chi tiết trong Danh mục | Số lượng loài | Thứ tự trong Danh mục |\n|---|---|---|---|\n| **Nhóm I — Sinh vật gây hại chưa có trên lãnh thổ Việt Nam** | • **A. Côn trùng:** `1–62` (`62` loài)<br>• **B. Nhện:** `63–65` (`3` loài)<br>• **C. Nấm:** `66–83` (`18` loài)<br>• **D. Vi khuẩn:** `84–87` (`4` loài)<br>• **E. Virus và Viroid:** `88–92` (`5` loài)<br>• **G. Tuyến trùng:** `93–106` (`14` loài)<br>• **H. Cỏ dại:** `107–112` (`6` loài) | **`112` loài** | Mục `1` đến `112` |\n| **Nhóm II — Sinh vật gây hại phân bố hẹp trên lãnh thổ Việt Nam** | • **A. Côn trùng:** `113` (`1` loài)<br>• **B. Tuyến trùng:** `114` (`1` loài)<br>• **D. Cỏ dại:** `115–117` (`3` loài) | **`05` loài** | Mục `113` đến `117` |\n| **Tổng cộng** | **Toàn bộ Danh mục** | **`117` loài** | `1–117` |",
+   "tags": [
+    "kiem-dich-thuc-vat",
+    "danh-muc-khong-ma-hs",
+    "ktcl",
+    "bnnptnt",
+    "bnnmt"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "04-2023-tt-bnnptnt#4",
+   "slug": "04-2023-tt-bnnptnt",
+   "duong_dan": "wiki/sources/04-2023-tt-bnnptnt.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 04/2023/TT-BNNPTNT — Danh mục đối tượng kiểm dịch thực vật của nước CHXHCN Việt Nam",
+   "muc": "Lưu ý tra cứu XNK & Chuyển đổi cơ quan quản lý sau sắp xếp bộ máy",
+   "noi_dung": "1. **Phân biệt với danh mục vật thể thuộc diện kiểm dịch theo mã HS:** `04/2023/TT-BNNPTNT` chỉ ban hành **Danh mục 117 đối tượng sinh vật gây hại** (căn cứ giám định mẫu vật trong quá trình kiểm dịch thực vật tại `[[concepts/kiem-dich-dong-thuc-vat]]`). Danh mục vật thể phải kiểm dịch thực vật gắn mã HS và thủ tục kiểm dịch được quy định ở các văn bản liên quan như `[[sources/33-2014-tt-bnnptnt]]` và hệ thống văn bản hợp nhất/quản lý chuyên ngành `[[concepts/ktcl-bnnmt-2026]]`.\n2. **Cập nhật tên cơ quan chuyên môn từ `01/07/2025` (`[[sources/12-2025-tt-bnnmt]]`):** Cơ quan chủ quản chuyển sang **Bộ Nông nghiệp và Môi trường**, cơ quan chuyên ngành là **Cục Trồng trọt và Bảo vệ thực vật** (xem thêm `[[concepts/co-quan-tiep-nhan-sau-sap-nhap]]`).\n3. **Văn bản hợp nhất (`[[sources/100-2026-vbhn-tt-bnnmt]]`):** Nội dung `04/2023/TT-BNNPTNT` đã được hợp nhất cùng sửa đổi của `[[sources/12-2025-tt-bnnmt]]` trong Văn bản hợp nhất `100/2026/VBHN-TT-BNNMT` ngày `20/10/2026`.",
+   "tags": [
+    "kiem-dich-thuc-vat",
+    "danh-muc-khong-ma-hs",
+    "ktcl",
+    "bnnptnt",
+    "bnnmt"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "04/2023/TT-BNNPTNT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-09-29",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=87424&cid=1294"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "04-2023-tt-bnnptnt#5",
+   "slug": "04-2023-tt-bnnptnt",
+   "duong_dan": "wiki/sources/04-2023-tt-bnnptnt.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 04/2023/TT-BNNPTNT — Danh mục đối tượng kiểm dịch thực vật của nước CHXHCN Việt Nam",
+   "muc": "Nguồn gốc & Kiểm chứng tệp gốc",
+   "noi_dung": "- **Tệp PDF gốc:** `raw/download/files.customs.gov.vn/04-2023-tt-bnnptnt.pdf` (`1.575.855` bytes, `7` trang, SHA-256 `87679115dbb7db2bf6c2bd98f424db695f9654d5441420c40b3febf7bc0dc4c4`).\n- **Dữ liệu điều khoản:** `data/dieu-khoan-day-du/04-2023-tt-bnnptnt.dieu.jsonl` (`3` Điều đầy đủ).",
+   "tags": [
+    "kiem-dich-thuc-vat",
+    "danh-muc-khong-ma-hs",
+    "ktcl",
+    "bnnptnt",
+    "bnnmt"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "04-2023-tt-bnnptnt#6",
+   "slug": "04-2023-tt-bnnptnt",
+   "duong_dan": "wiki/sources/04-2023-tt-bnnptnt.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 04/2023/TT-BNNPTNT — Danh mục đối tượng kiểm dịch thực vật của nước CHXHCN Việt Nam",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/kiem-dich-dong-thuc-vat]]\n- [[concepts/ktcl-bnnmt-2026]]\n- [[concepts/co-quan-tiep-nhan-sau-sap-nhap]]\n- [[sources/41-2013-qh13]]\n- [[sources/33-2014-tt-bnnptnt]]\n- [[sources/12-2025-tt-bnnmt]]\n- [[sources/100-2026-vbhn-tt-bnnmt]]",
+   "tags": [
+    "kiem-dich-thuc-vat",
+    "danh-muc-khong-ma-hs",
+    "ktcl",
+    "bnnptnt",
+    "bnnmt"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "04-2026-tt-bkhcn#1",
    "slug": "04-2026-tt-bkhcn",
    "duong_dan": "wiki/sources/04-2026-tt-bkhcn.md",
@@ -30444,6 +30591,183 @@
     "co-mau-b",
     "cnm",
     "bo-cong-thuong"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "05-2022-tt-bct#1",
+   "slug": "05-2022-tt-bct",
+   "duong_dan": "wiki/sources/05-2022-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 05/2022/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định RCEP",
+   "muc": "",
+   "noi_dung": "# Thông tư 05/2022/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định RCEP\n\n> **Loại văn bản:** Thông tư (NGUON_A — BCT ban hành)\n> **Tóm tắt 1 dòng:** Quy định chi tiết quy tắc xuất xứ hàng hóa, công thức RVC, khác biệt thuế có điều kiện (DVC >= 20%), chứng nhận và kiểm tra xác minh xuất xứ hàng hóa trong Hiệp định Đối tác Kinh tế Toàn diện Khu vực (RCEP).",
+   "tags": [
+    "xuat-xu",
+    "rcep",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "05/2022/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-04-04",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205405"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "05-2022-tt-bct#2",
+   "slug": "05-2022-tt-bct",
+   "duong_dan": "wiki/sources/05-2022-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 05/2022/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định RCEP",
+   "muc": "Thông tin pháp lý",
+   "noi_dung": "| Thuộc tính | Giá trị xác minh từ nguồn gốc |\n|---|---|\n| **Số hiệu** | `05/2022/TT-BCT` |\n| **Cơ quan ban hành** | Bộ Công Thương (Bộ trưởng Nguyễn Hồng Diên ký) |\n| **Ngày ban hành** | `18/02/2022` |\n| **Ngày có hiệu lực** | `04/04/2022` (chấp nhận chứng từ chứng nhận xuất xứ RCEP cấp từ `01/01/2022` theo Khoản 3 Điều 32) |\n| **Tình trạng hiệu lực** | `CON_HIEU_LUC` (Phụ lục I và Phụ lục III đã được thay thế từ `01/01/2023` bởi `[[sources/32-2022-tt-bct]]`) |\n| **Văn bản hướng dẫn** | Hướng dẫn thực hiện Chương xuất xứ RCEP trên nền `[[sources/31-2018-nd-cp]]` |\n| **Cấu trúc văn bản** | **4 Chương, 32 Điều** và **4 Phụ lục** (`Phụ lục I` đến `Phụ lục IV`) |\n| **Nguồn điều khoản đầy đủ** | `data/dieu-khoan-day-du/05-2022-tt-bct.dieu.jsonl` (đối chiếu 32 Điều nguyên văn) |",
+   "tags": [
+    "xuat-xu",
+    "rcep",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "05/2022/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-04-04",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205405"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "05-2022-tt-bct#3",
+   "slug": "05-2022-tt-bct",
+   "duong_dan": "wiki/sources/05-2022-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 05/2022/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định RCEP",
+   "muc": "Cấu trúc 4 Chương, 32 Điều & 4 Phụ lục",
+   "noi_dung": "- **Chương I — Quy định chung:** Phạm vi điều chỉnh, đối tượng áp dụng, giải thích từ ngữ và **Điều 4** ban hành hệ thống 4 Phụ lục kèm theo (Điều 4 đã được sửa đổi, bổ sung bởi Điều 1 `[[sources/32-2022-tt-bct]]`).\n- **Chương II — Quy tắc xác định xuất xứ hàng hóa (Điều 5–18):** Hàng hóa có xuất xứ thuần túy (`WO` tại Điều 5–6), cộng gộp (`Điều 7`), công thức tính hàm lượng giá trị khu vực `RVC` (`Điều 8`), xác định nước xuất xứ và điều kiện khác biệt thuế (`Điều 9`), công đoạn gia công chế biến đơn giản (`Điều 10`), tỷ lệ không đáng kể `De Minimis` (`Điều 11`), vận chuyển trực tiếp (`Điều 18`) và các quy tắc phụ trợ.\n- **Chương III — Chứng nhận và kiểm tra xuất xứ hàng hóa (Điều 19–30):** Các loại chứng từ chứng nhận xuất xứ, cấp C/O mẫu RCEP, tự chứng nhận xuất xứ bởi Nhà xuất khẩu đủ điều kiện, C/O cấp sau, bản sao chứng thực, C/O giáp lưng, hóa đơn bên thứ ba, kiểm tra/xác minh xuất xứ, ngưỡng miễn nộp chứng từ, chuyển tiếp và lưu giữ hồ sơ.\n- **Chương IV — Điều khoản thi hành (Điều 31–32):** Tổ chức thực hiện và hiệu lực thi hành từ `04/04/2022`, kèm quy định chấp nhận chứng từ chứng nhận xuất xứ RCEP được cấp từ `01/01/2022` (Khoản 3 Điều 32).\n\n### Hệ thống 4 Phụ lục & Cập nhật hiệu lực sang HS 2022\n\n1. **Phụ lục I — Quy tắc cụ thể mặt hàng (PSR):** Đã được **thay thế toàn bộ** bởi Phụ lục I của `[[sources/32-2022-tt-bct]]` (`32/2022/TT-BCT`) để chuyển đổi danh mục sang **Phiên bản HS 2022**, áp dụng từ `01/01/2023`.\n2. **Phụ lục II — Thông tin tối thiểu trong chứng từ chứng nhận xuất xứ hàng hóa:** Còn hiệu lực theo Thông tư gốc.\n3. **Phụ lục III — Mẫu C/O mẫu RCEP và Tờ khai bổ sung C/O mẫu RCEP:** Đã được **thay thế toàn bộ** bởi Phụ lục II của `[[sources/32-2022-tt-bct]]` (`32/2022/TT-BCT`), áp dụng từ `01/01/2023`.\n4. **Phụ lục IV — Danh mục hàng hóa áp dụng khác biệt thuế có điều kiện:** Gắn trực tiếp với cơ chế xác định nước xuất xứ và điều kiện hàm lượng giá trị nội địa `DVC >= 20%` tại Khoản 3–5 Điều 9.",
+   "tags": [
+    "xuat-xu",
+    "rcep",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "32/2022/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206947"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "05-2022-tt-bct#4",
+   "slug": "05-2022-tt-bct",
+   "duong_dan": "wiki/sources/05-2022-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 05/2022/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định RCEP",
+   "muc": "Điều khoản trọng yếu cho nghiệp vụ XNK",
+   "noi_dung": "| Điều khoản | Nội dung chính & ngưỡng số bắt buộc | Ghi chú áp dụng |\n|---|---|---|\n| **Điều 5–6** | Hàng hóa có xuất xứ thuần túy hoặc được sản xuất toàn bộ (`WO`) | Khai báo tiêu chí `WO` cho hàng hóa có nguồn gốc hoàn toàn tại Nước thành viên |\n| **Điều 7** | Quy tắc cộng gộp xuất xứ giữa các Nước thành viên RCEP | Cho phép cộng gộp nguyên liệu có xuất xứ từ các Nước thành viên tham gia Hiệp định |\n| **Điều 8** | Công thức tính hàm lượng giá trị khu vực (`RVC`):<br>• Phương pháp gián tiếp: `RVC = (FOB - VNM) / FOB × 100%`<br>• Phương pháp trực tiếp: `RVC = (VOM + chi phí nhân công trực tiếp + chi phí phân bổ trực tiếp + lợi nhuận + chi phí khác) / FOB × 100%` | Doanh nghiệp chọn một trong hai phương pháp tính theo tỷ lệ phần trăm trên trị giá `FOB` |\n| **Điều 9 (Khoản 3–5)** | Xác định nước xuất xứ RCEP & hàng hóa thuộc **Phụ lục IV** (khác biệt thuế có điều kiện): yêu cầu **hàm lượng giá trị nội địa `DVC >= 20%`** tại Nước thành viên xuất khẩu | Nếu không đáp ứng điều kiện `DVC >= 20%` (hoặc quy định liên quan tại Điều 9), nước xuất xứ được xác định là Nước thành viên xuất khẩu đóng góp giá trị nguyên vật liệu có xuất xứ (`VOM`) cao nhất |\n| **Điều 10** | Công đoạn gia công, chế biến đơn giản | Không mang lại xuất xứ ngay cả khi đáp ứng chuyển đổi mã HS hoặc ngưỡng khác |\n| **Điều 11** | Tỷ lệ không đáng kể (`De Minimis`):<br>• `10%` trị giá `FOB` đối với hàng hóa Chương `01–97`<br>• `10%` trọng lượng đối với hàng hóa dệt may Chương `50–63` | Áp dụng khi nguyên vật liệu không có xuất xứ không đạt tiêu chí chuyển đổi mã số hàng hóa |\n| **Điều 18** | Quy định về vận chuyển trực tiếp | Đảm bảo nguyên trạng xuất xứ khi quá cảnh/trung chuyển qua nước ngoài RCEP |\n| **Điều 19–20** | Chứng từ chứng nhận xuất xứ gồm **C/O mẫu RCEP** và **Tự chứng nhận xuất xứ bởi Nhà xuất khẩu đủ điều kiện** (Approved Exporter có mã `CE`); ngôn ngữ **tiếng Anh**; hiệu lực **`1 năm`** | Kê khai chứng từ xuất xứ trên hệ thống hải quan và đối chiếu đầu mối theo `[[concepts/co-quan-dau-moi-fta]]` |\n| **Điều 21** | **C/O cấp sau** ghi chú `ISSUED RETROACTIVELY` trong thời hạn **`<= 1 năm`** sau ngày giao hàng (Khoản 6); **Bản sao chứng thực** (`Certified True Copy`) cấp trong thời hạn **`<= 1 năm`** sau ngày cấp C/O gốc (Khoản 7) | Lưu ý phân biệt mốc tính 01 năm: C/O cấp sau tính từ **ngày giao hàng**, còn bản sao chứng thực tính từ **ngày cấp C/O gốc** (không phải từ ngày giao hàng) |\n| **Điều 22** | C/O giáp lưng (`Back-to-back C/O`) hoặc tự chứng nhận xuất xứ giáp lưng | Phục vụ hàng trung chuyển/tái xuất qua Nước thành viên trung gian RCEP |\n| **Điều 23** | Hóa đơn bên thứ ba (`Third-party invoicing`) | Chấp nhận chứng từ chứng nhận xuất xứ RCEP khi hóa đơn thương mại do bên thứ ba phát hành |\n| **Điều 24** | Thời hạn kiểm tra, xác minh xuất xứ:<br>• `30–90 ngày` phản hồi yêu cầu xác minh<br>• `30 ngày` đối với yêu cầu kiểm tra cơ sở sản xuất<br>• `90–180 ngày` để cơ quan hải quan Nước thành viên nhập khẩu ra quyết định | Doanh nghiệp và cơ quan cấp/xuất khẩu phải phối hợp đúng mốc thời gian |\n| **Điều 25** | Ngưỡng miễn nộp chứng từ chứng nhận xuất xứ: lô hàng có trị giá hải quan không vượt quá **`200 USD`** | Đối chiếu thêm quy trình kiểm tra ngưỡng miễn nộp sau thông quan tại `[[sources/1828-qd-chq-2026]]` |\n| **Điều 28 & Điều 30** | Điều khoản chuyển tiếp **`180 ngày`** (Điều 28); nghĩa vụ lưu giữ hồ sơ chứng từ xuất xứ tối thiểu **`3 năm`** (Điều 30) | Áp dụng cho cả cơ quan cấp, nhà xuất khẩu và nhà nhập khẩu |\n| **Điều 32 (Khoản 3)** | Hiệu lực từ `04/04/2022`; chấp nhận chứng từ chứng nhận xuất xứ RCEP cấp từ **`01/01/2022`** | Gắn với thời điểm Hiệp định RCEP có hiệu lực đối với Việt Nam |",
+   "tags": [
+    "xuat-xu",
+    "rcep",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "05-2022-tt-bct#5",
+   "slug": "05-2022-tt-bct",
+   "duong_dan": "wiki/sources/05-2022-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 05/2022/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định RCEP",
+   "muc": "Tình trạng hiệu lực & Liên kết văn bản",
+   "noi_dung": "- **Tình trạng hiện hành:** `CON_HIEU_LUC`.\n- **Văn bản sửa đổi, bổ sung trực tiếp:** `[[sources/32-2022-tt-bct]]` (`32/2022/TT-BCT`, có hiệu lực từ `01/01/2023`) sửa đổi Điều 4 để thay thế **Phụ lục I** (PSR theo HS 2022) và **Phụ lục III** (mẫu C/O và Tờ khai bổ sung mới tại Phụ lục II của `32/2022/TT-BCT`).\n- **Khung pháp lý & nghiệp vụ liên quan:** `[[sources/31-2018-nd-cp]]` (quy định chung về xuất xứ hàng hóa), `[[sources/129-2022-nd-cp]]` (biểu thuế nhập khẩu ưu đãi đặc biệt RCEP), `[[sources/33-2023-tt-btc]]` (xác định xuất xứ hàng hóa XNK), `[[sources/467-qd-chq-2025]]` và `[[sources/1828-qd-chq-2026]]` (kiểm tra xuất xứ trong và sau thông quan).",
+   "tags": [
+    "xuat-xu",
+    "rcep",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "32/2022/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206947"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "05-2022-tt-bct#6",
+   "slug": "05-2022-tt-bct",
+   "duong_dan": "wiki/sources/05-2022-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 05/2022/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định RCEP",
+   "muc": "Nguồn gốc & Kiểm chứng tệp gốc",
+   "noi_dung": "- **Tệp PDF gốc:** `raw/download/moit.gov.vn/05-2022-tt-bct.pdf` (`3.599.810` bytes, `20` trang, SHA-256 `5c0850fa4603f1678d9b81515fa9f8829330514b5d1bb79df3f2b8a053c73aad`).\n- **Tệp văn bản trích xuất:** `raw/download/moit.gov.vn/05-2022-tt-bct-body.txt`.\n- **Dữ liệu điều khoản:** `data/dieu-khoan-day-du/05-2022-tt-bct.dieu.jsonl` (`32` Điều đầy đủ).",
+   "tags": [
+    "xuat-xu",
+    "rcep",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "05-2022-tt-bct#7",
+   "slug": "05-2022-tt-bct",
+   "duong_dan": "wiki/sources/05-2022-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 05/2022/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định RCEP",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/rcep]]\n- [[concepts/xuat-xu-fta]]\n- [[concepts/quy-tac-xuat-xu]]\n- [[concepts/co-quan-dau-moi-fta]]\n- [[sources/32-2022-tt-bct]]\n- [[sources/31-2018-nd-cp]]\n- [[sources/129-2022-nd-cp]]\n- [[sources/33-2023-tt-btc]]\n- [[sources/1828-qd-chq-2026]]",
+   "tags": [
+    "xuat-xu",
+    "rcep",
+    "fta",
+    "thong-tu",
+    "bct"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
@@ -50060,6 +50384,161 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "11-2020-tt-bct#1",
+   "slug": "11-2020-tt-bct",
+   "duong_dan": "wiki/sources/11-2020-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 11/2020/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA",
+   "muc": "",
+   "noi_dung": "# Thông tư 11/2020/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA\n\n> **Loại văn bản:** Thông tư (NGUON_A — BCT ban hành)\n> **Tóm tắt 1 dòng:** Quy định quy tắc xuất xứ hàng hóa trong Hiệp định Thương mại tự do giữa Việt Nam và Liên minh châu Âu (EVFTA), bao gồm C/O mẫu EUR.1, cơ chế tự chứng nhận xuất xứ (REX / ngưỡng 6.000 EUR), cộng gộp thủy sản ASEAN và cộng gộp vải Hàn Quốc.",
+   "tags": [
+    "xuat-xu",
+    "evfta",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "11/2020/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2020-08-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=200377"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "11-2020-tt-bct#2",
+   "slug": "11-2020-tt-bct",
+   "duong_dan": "wiki/sources/11-2020-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 11/2020/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA",
+   "muc": "Thông tin pháp lý",
+   "noi_dung": "| Thuộc tính | Giá trị xác minh từ nguồn gốc |\n|---|---|\n| **Số hiệu** | `11/2020/TT-BCT` |\n| **Cơ quan ban hành** | Bộ Công Thương (Bộ trưởng Trần Tuấn Anh ký) |\n| **Ngày ban hành** | `15/06/2020` |\n| **Ngày có hiệu lực** | `01/08/2020` |\n| **Tình trạng hiệu lực** | `CON_HIEU_LUC` (Phụ lục II được sửa đổi, bổ sung một phần từ `20/02/2023` bởi `[[sources/41-2022-tt-bct]]`) |\n| **Văn bản hướng dẫn** | Hướng dẫn thực hiện trên nền `[[sources/31-2018-nd-cp]]` |\n| **Cấu trúc văn bản** | **5 Chương, 42 Điều** và **8 Phụ lục** (`Phụ lục I` đến `Phụ lục VIII`) |\n| **Nguồn điều khoản đầy đủ** | `data/dieu-khoan-day-du/11-2020-tt-bct.dieu.jsonl` (đối chiếu 42 Điều nguyên văn) |",
+   "tags": [
+    "xuat-xu",
+    "evfta",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "11/2020/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2020-08-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=200377"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "11-2020-tt-bct#3",
+   "slug": "11-2020-tt-bct",
+   "duong_dan": "wiki/sources/11-2020-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 11/2020/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA",
+   "muc": "Cấu trúc 5 Chương, 42 Điều & 8 Phụ lục",
+   "noi_dung": "- **Chương I:** Quy định chung.\n- **Chương II:** Quy tắc xác định xuất xứ hàng hóa (xuất xứ thuần túy, chế biến đầy đủ, hạn mức linh hoạt, cộng gộp, bộ hàng hóa, không thay đổi xuất xứ).\n- **Chương III:** Chứng nhận và kiểm tra xác minh xuất xứ hàng hóa (C/O mẫu EUR.1, tự chứng nhận xuất xứ, nộp sau, nhập khẩu từng phần, miễn chứng từ, lưu giữ hồ sơ, xác minh xuất xứ).\n- **Chương IV:** Quy định đối với Ceuta và Melilla, Cộng hòa Andorra, Cộng hòa San Marino (`Điều 35–38`).\n- **Chương V:** Điều khoản thi hành.\n\n### Hệ thống 8 Phụ lục & Phần đã sửa đổi bởi `[[sources/41-2022-tt-bct]]`\n\n1. **Phụ lục I:** Chú giải quy tắc cụ thể mặt hàng (PSR).\n2. **Phụ lục II:** Danh mục Quy tắc cụ thể mặt hàng (PSR) — đã được `[[sources/41-2022-tt-bct]]` sửa đổi, bổ sung một phần từ ngày **`20/02/2023`** đối với các nhóm mã HS `5309–5311`, `5907`, `6213–6214`, `9608`.\n3. **Phụ lục III–IV:** Quy định cộng gộp mở rộng đối với sản phẩm thủy sản từ các nước ASEAN.\n4. **Phụ lục V:** Quy định cộng gộp vải có xuất xứ Hàn Quốc cho sản phẩm dệt may.\n5. **Phụ lục VI:** Mẫu C/O mẫu `EUR.1`.\n6. **Phụ lục VII:** Mẫu lời văn khai báo xuất xứ (áp dụng cho cơ chế tự chứng nhận xuất xứ).\n7. **Phụ lục VIII:** Danh mục cơ quan, tổ chức cấp C/O mẫu `EUR.1`.",
+   "tags": [
+    "xuat-xu",
+    "evfta",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "11-2020-tt-bct#4",
+   "slug": "11-2020-tt-bct",
+   "duong_dan": "wiki/sources/11-2020-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 11/2020/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA",
+   "muc": "Điều khoản trọng yếu cho nghiệp vụ XNK",
+   "noi_dung": "| Điều khoản | Nội dung chính & ngưỡng số bắt buộc | Ghi chú áp dụng |\n|---|---|---|\n| **Điều 8** | **Hạn mức linh hoạt (`De Minimis`):**<br>• `10%` giá xuất xưởng hoặc trọng lượng đối với hàng hóa Chương `2` và Chương `4–24` (trừ Chương `16`)<br>• `10%` giá xuất xưởng đối với các sản phẩm khác<br>• Chương `50–63` áp dụng theo Chú giải `6` và Chú giải `7` Phụ lục I | Áp dụng cho nguyên liệu không có xuất xứ không đạt quy tắc chuyển đổi mã HS hoặc công đoạn chế biến cụ thể |\n| **Điều 9** | **Cộng gộp xuất xứ EVFTA:** cộng gộp song phương Việt Nam – EU; cộng gộp thủy sản ASEAN (`Phụ lục III–IV`); cộng gộp vải có xuất xứ Hàn Quốc (`Phụ lục V`) | Cộng gộp vải Hàn Quốc và thủy sản ASEAN là điểm đặc thù nổi bật của EVFTA |\n| **Điều 13** | **Bộ hàng hóa:** trị giá các sản phẩm không có xuất xứ không vượt quá **`15%`** giá xuất xưởng của bộ hàng hóa | Áp dụng khi bộ hàng hóa bao gồm các thành phần vừa có xuất xứ vừa không có xuất xứ |\n| **Điều 17** | **Nguyên tắc không thay đổi xuất xứ:** giữ nguyên trạng hàng hóa; cho phép chia nhỏ lô hàng tại nước thứ ba dưới sự giám sát của cơ quan hải quan | Yêu cầu chứng từ hải quan chứng minh sự giám sát khi chia tách lô hàng |\n| **Điều 19–25** | **Chứng nhận xuất xứ hàng hóa:**<br>• **C/O mẫu `EUR.1`:** cấp trong thời hạn **`<= 3 ngày làm việc`** kể từ ngày xuất khẩu<br>• **Tự chứng nhận xuất xứ:** áp dụng cho nhà xuất khẩu đăng ký mã **`REX`** hoặc bất kỳ nhà xuất khẩu nào với lô hàng có trị giá **`<= 6.000 EUR`**; đối với tự chứng nhận xuất xứ từ Việt Nam, nhà xuất khẩu khai báo và đăng tải chứng từ lên `www.ecosys.gov.vn` trong **`03 ngày làm việc`** kể từ ngày phát hành (Khoản 7 Điều 25)<br>• **Nộp sau chứng từ chứng nhận xuất xứ:** tối đa **`2 năm`** kể từ ngày xuất khẩu | Lưu ý phân biệt cơ chế REX/6.000 EUR cho hàng nhập khẩu từ EU và hàng xuất khẩu Việt Nam theo hướng dẫn tại Điều 19, 24 và 25 |\n| **Điều 26** | **Thời hạn hiệu lực** của chứng từ chứng nhận xuất xứ: **`12 tháng`** | Tính từ ngày phát hành chứng từ tại Bên xuất khẩu |\n| **Điều 28** | **Nhập khẩu từng phần** theo Quy tắc tổng quát `2a` (hàng hóa chưa lắp ráp hoặc tháo rời) áp dụng đối với Phần `XVI`, Phần `XVII`, nhóm `7308` và nhóm `9406` | Cho phép nộp một chứng từ chứng nhận xuất xứ khi nhập khẩu chia nhiều chuyến |\n| **Điều 29** | **Miễn chứng từ chứng nhận xuất xứ:**<br>• Phía EU: **`500 EUR`** (kiện nhỏ gửi cá nhân) / **`1.200 EUR`** (hành lý cá nhân)<br>• Phía Việt Nam: **`200 USD`** | Đối chiếu quy trình kiểm tra ngưỡng miễn nộp sau thông quan tại `[[sources/1828-qd-chq-2026]]` |\n| **Điều 31** | **Lưu giữ hồ sơ, chứng từ xuất xứ:** tối thiểu **`3 năm`** | Áp dụng đối với doanh nghiệp xuất khẩu, nhập khẩu và cơ quan cấp |\n| **Điều 34** | **Kiểm tra, xác minh xuất xứ:** thời hạn trả lời/xác minh tối đa **`10 tháng`** | Kể từ ngày nhận được yêu cầu xác minh từ cơ quan hải quan Bên nhập khẩu |\n| **Điều 35–38** | Áp dụng quy tắc xuất xứ đối với **Ceuta và Melilla**, **Cộng hòa Andorra** (Chương `25–97`), và **Cộng hòa San Marino** | Mở rộng phạm vi lãnh thổ hải quan được hưởng ưu đãi gắn với EVFTA |",
+   "tags": [
+    "xuat-xu",
+    "evfta",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "11-2020-tt-bct#5",
+   "slug": "11-2020-tt-bct",
+   "duong_dan": "wiki/sources/11-2020-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 11/2020/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA",
+   "muc": "Tình trạng hiệu lực & Liên kết văn bản",
+   "noi_dung": "- **Tình trạng hiện hành:** `CON_HIEU_LUC`.\n- **Văn bản sửa đổi, bổ sung liên quan:** `[[sources/41-2022-tt-bct]]` (sửa đổi Phụ lục II đối với các mã HS `5309–5311`, `5907`, `6213–6214`, `9608`, có hiệu lực từ `20/02/2023`).\n- **Khung pháp lý & nghiệp vụ liên quan:** `[[sources/31-2018-nd-cp]]` (quy định chung về xuất xứ hàng hóa), `[[sources/116-2022-nd-cp]]` (biểu thuế ưu đãi đặc biệt liên quan), `[[sources/33-2023-tt-btc]]` (xác định xuất xứ hàng hóa XNK), `[[sources/467-qd-chq-2025]]` và `[[sources/1828-qd-chq-2026]]`.",
+   "tags": [
+    "xuat-xu",
+    "evfta",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "11-2020-tt-bct#6",
+   "slug": "11-2020-tt-bct",
+   "duong_dan": "wiki/sources/11-2020-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 11/2020/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA",
+   "muc": "Nguồn gốc & Kiểm chứng tệp gốc",
+   "noi_dung": "- **Tệp PDF phần lời Thông tư:** `raw/download/moit.gov.vn/11-2020-tt-bct.pdf` (`403.135` bytes, `23` trang, SHA-256 `87df5eab54db240db47eebcc4fe1831b4fb572bd73b67c17765682b69b9b67ac`).\n- **Tệp OCR phần lời:** `raw/ocr/11-2020-tt-bct.ocr.txt`.\n- **Tệp PDF Phụ lục II (PSR):** `raw/download/moit.gov.vn/11-2020-tt-bct-phu-luc-2.pdf` (`453.476` bytes, `31` trang, SHA-256 `ec3bd96306e21265c5ffc921329423114ed04c5b354ca00b7f88ea50c0e2afbb`).\n- **Dữ liệu điều khoản:** `data/dieu-khoan-day-du/11-2020-tt-bct.dieu.jsonl` (`42` Điều đầy đủ).",
+   "tags": [
+    "xuat-xu",
+    "evfta",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "11-2020-tt-bct#7",
+   "slug": "11-2020-tt-bct",
+   "duong_dan": "wiki/sources/11-2020-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 11/2020/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/evfta]]\n- [[concepts/xuat-xu-fta]]\n- [[concepts/quy-tac-xuat-xu]]\n- [[concepts/co-quan-dau-moi-fta]]\n- [[sources/41-2022-tt-bct]]\n- [[sources/31-2018-nd-cp]]\n- [[sources/116-2022-nd-cp]]\n- [[sources/33-2023-tt-btc]]\n- [[sources/1828-qd-chq-2026]]",
+   "tags": [
+    "xuat-xu",
+    "evfta",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "11-2021-qd-ttg#1",
    "slug": "11-2021-qd-ttg",
    "duong_dan": "wiki/sources/11-2021-qd-ttg.md",
@@ -50655,6 +51134,168 @@
     "khai-bao-hai-quan"
    ],
    "confidence": "medium",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "11-2024-tt-bct#1",
+   "slug": "11-2024-tt-bct",
+   "duong_dan": "wiki/sources/11-2024-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 11/2024/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định VIFTA (Việt Nam – I-xra-en)",
+   "muc": "",
+   "noi_dung": "# Thông tư 11/2024/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định VIFTA (Việt Nam – I-xra-en)\n\n> **Loại văn bản:** Thông tư (NGUON_A — BCT ban hành)\n> **Tóm tắt 1 dòng:** Quy định quy tắc xuất xứ hàng hóa trong Hiệp định Thương mại tự do Việt Nam – I-xra-en (VIFTA), bao gồm C/O mẫu VIFTA, cơ chế tự chứng nhận xuất xứ (Approved Exporter hoặc lô hàng <= 1.000 USD) và thời hạn lưu giữ hồ sơ 05 năm.",
+   "tags": [
+    "xuat-xu",
+    "vifta",
+    "israel",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "11/2024/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-11-17",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/thong-tu-ve-viec-uy-dinh-quy-tac-xuat-xu-hang-hoa-trong-hiep-dinh-thuong-mai-tu-do-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-c.html"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "11-2024-tt-bct#2",
+   "slug": "11-2024-tt-bct",
+   "duong_dan": "wiki/sources/11-2024-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 11/2024/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định VIFTA (Việt Nam – I-xra-en)",
+   "muc": "Thông tin pháp lý",
+   "noi_dung": "| Thuộc tính | Giá trị xác minh từ nguồn gốc |\n|---|---|\n| **Số hiệu** | `11/2024/TT-BCT` |\n| **Cơ quan ban hành** | Bộ Công Thương (Thứ trưởng Nguyễn Sinh Nhật Tân ký) |\n| **Ngày ban hành** | `01/08/2024` |\n| **Ngày có hiệu lực** | `17/11/2024` |\n| **Tình trạng hiệu lực** | `CON_HIEU_LUC` |\n| **Văn bản hướng dẫn & biểu thuế** | Hướng dẫn thực hiện trên nền `[[sources/31-2018-nd-cp]]`; đi kèm biểu thuế ưu đãi đặc biệt VIFTA tại `[[sources/131-2024-nd-cp]]` (hiệu lực `15/10/2024–31/12/2027`) |\n| **Cấu trúc văn bản** | **4 Chương, 35 Điều** và **6 Phụ lục** (`Phụ lục I` đến `Phụ lục VI`) |\n| **Nguồn điều khoản đầy đủ** | `data/dieu-khoan-day-du/11-2024-tt-bct.dieu.jsonl` (đối chiếu 35 Điều nguyên văn) |",
+   "tags": [
+    "xuat-xu",
+    "vifta",
+    "israel",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "11/2024/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-11-17",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/thong-tu-ve-viec-uy-dinh-quy-tac-xuat-xu-hang-hoa-trong-hiep-dinh-thuong-mai-tu-do-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-c.html"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "11-2024-tt-bct#3",
+   "slug": "11-2024-tt-bct",
+   "duong_dan": "wiki/sources/11-2024-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 11/2024/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định VIFTA (Việt Nam – I-xra-en)",
+   "muc": "Cấu trúc 4 Chương, 35 Điều & 6 Phụ lục",
+   "noi_dung": "- **Chương I:** Quy định chung.\n- **Chương II:** Quy tắc xác định xuất xứ hàng hóa (trong đó có quy định đặc thù về cài đặt phần mềm quan trọng do Việt Nam hoặc I-xra-en phát triển tại `Điều 7`, `De Minimis` tại `Điều 8`, cộng gộp song phương tại `Điều 9`, bộ hàng hóa tại `Điều 13`, vận chuyển trực tiếp tại `Điều 17`).\n- **Chương III:** Chứng nhận và kiểm tra xác minh xuất xứ hàng hóa (C/O mẫu `VIFTA`, tự chứng nhận xuất xứ, thời hạn hiệu lực, miễn chứng từ, lưu giữ hồ sơ, xác minh xuất xứ).\n- **Chương IV:** Điều khoản thi hành.\n\n### Hệ thống 6 Phụ lục\n\n1. **Phụ lục I:** Quy tắc cụ thể mặt hàng (PSR).\n2. **Phụ lục II:** Mẫu C/O `VIFTA` của Việt Nam.\n3. **Phụ lục III:** Mẫu Tờ khai bổ sung mẫu C/O `VIFTA` của Việt Nam.\n4. **Phụ lục IV:** Hướng dẫn kê khai mẫu C/O `VIFTA` và Mẫu Tờ khai bổ sung.\n5. **Phụ lục V:** Mẫu khai báo của Nhà xuất khẩu đủ điều kiện (Approved Exporter).\n6. **Phụ lục VI:** Mẫu khai báo của Nhà xuất khẩu bất kỳ (đối với lô hàng trị giá `<= 1.000 USD`).",
+   "tags": [
+    "xuat-xu",
+    "vifta",
+    "israel",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "11-2024-tt-bct#4",
+   "slug": "11-2024-tt-bct",
+   "duong_dan": "wiki/sources/11-2024-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 11/2024/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định VIFTA (Việt Nam – I-xra-en)",
+   "muc": "Điều khoản trọng yếu cho nghiệp vụ XNK",
+   "noi_dung": "| Điều khoản | Nội dung chính & ngưỡng số bắt buộc | Ghi chú áp dụng |\n|---|---|---|\n| **Điều 7** | Quy định việc **cài đặt phần mềm quan trọng do Việt Nam hoặc I-xra-en phát triển** được coi là đã trải qua công đoạn gia công hoặc chế biến đầy đủ (Khoản 3 Điều 7) | Điểm đáng chú ý cho hàng thiết bị công nghệ thông tin, điện tử có phần mềm cài đặt |\n| **Điều 8** | **Tỷ lệ không đáng kể (`De Minimis`):**<br>• `10%` giá xuất xưởng hoặc `10%` trọng lượng đối với hàng hóa Chương `15–24`<br>• Chương `50–63`: `10%` trọng lượng xơ hoặc sợi của thành phần quyết định việc phân loại hàng hóa | Cần tách bạch căn cứ tính theo trị giá hay trọng lượng xơ/sợi đối với hàng dệt may |\n| **Điều 9** | **Cộng gộp song phương** giữa Việt Nam và I-xra-en | Cho phép tính gộp nguyên liệu có xuất xứ từ Bên kia |\n| **Điều 13** | **Bộ hàng hóa:** trị giá thành phần không có xuất xứ không vượt quá **`15%`** giá xuất xưởng của bộ hàng hóa | Thống nhất ngưỡng 15% cho bộ hàng hóa |\n| **Điều 17** | **Vận chuyển trực tiếp:** giữ nguyên xuất xứ khi vận chuyển giữa Việt Nam và I-xra-en | Do là Hiệp định song phương nên **không có quy định C/O giáp lưng** |\n| **Điều 19–24** | **Chứng nhận xuất xứ VIFTA:**<br>• **C/O mẫu `VIFTA`:** cấp trong thời hạn **`03 ngày làm việc`** sau ngày xuất khẩu<br>• **Cấp sau chuyển tiếp:** cơ chế cấp sau **`06 tháng`** trong giai đoạn chuyển tiếp theo **Khoản 5 Điều 21**<br>• **Nhà xuất khẩu đủ điều kiện (Approved Exporter):** áp dụng cho hàng hóa nhập khẩu từ I-xra-en tại **Điều 23**<br>• **Tự chứng nhận xuất xứ:** áp dụng cho Nhà xuất khẩu đủ điều kiện hoặc Nhà xuất khẩu bất kỳ đối với lô hàng trị giá **`<= 1.000 USD`** tại **Điều 24**; nhà xuất khẩu khai báo và đăng tải chứng từ lên `www.ecosys.gov.vn` trong **`03 ngày làm việc`** kể từ ngày phát hành (Khoản 4 Điều 24) | Phân biệt rõ phạm vi Approved Exporter phía I-xra-en (Điều 23), ngưỡng `<= 1.000 USD` và nghĩa vụ khai báo `eCoSys` (Điều 24) |\n| **Điều 25** | **Thời hạn hiệu lực** của chứng từ chứng nhận xuất xứ: **`12 tháng`** | Tính từ ngày phát hành |\n| **Điều 28** | **Miễn nộp chứng từ chứng nhận xuất xứ:** **`300 USD`** (kiện nhỏ) / **`1.000 USD`** (hành lý cá nhân) | Áp dụng cho hàng hóa gửi/mang theo thuộc ngưỡng miễn trừ không mang tính thương mại |\n| **Điều 30** | **Lưu giữ hồ sơ, chứng từ xuất xứ:** tối thiểu **`05 năm`** | Ngưỡng lưu giữ dài hơn mức 3 năm của RCEP/EVFTA — cần lưu ý khi hậu kiểm |\n| **Điều 32** | **Kiểm tra, xác minh xuất xứ:** thời hạn tối đa **`10 tháng`** | Phối hợp cung cấp chứng từ và trả lời xác minh đúng hạn |",
+   "tags": [
+    "xuat-xu",
+    "vifta",
+    "israel",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "11-2024-tt-bct#5",
+   "slug": "11-2024-tt-bct",
+   "duong_dan": "wiki/sources/11-2024-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 11/2024/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định VIFTA (Việt Nam – I-xra-en)",
+   "muc": "Tình trạng hiệu lực & Liên kết văn bản",
+   "noi_dung": "- **Tình trạng hiện hành:** `CON_HIEU_LUC` (hiệu lực từ `17/11/2024`).\n- **Khung pháp lý & nghiệp vụ liên quan:** `[[sources/31-2018-nd-cp]]` (quy định chung về xuất xứ), `[[sources/131-2024-nd-cp]]` (biểu thuế nhập khẩu ưu đãi đặc biệt VIFTA, hiệu lực `15/10/2024–31/12/2027`), `[[sources/33-2023-tt-btc]]`, `[[sources/467-qd-chq-2025]]` và `[[sources/1828-qd-chq-2026]]`.",
+   "tags": [
+    "xuat-xu",
+    "vifta",
+    "israel",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "11-2024-tt-bct#6",
+   "slug": "11-2024-tt-bct",
+   "duong_dan": "wiki/sources/11-2024-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 11/2024/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định VIFTA (Việt Nam – I-xra-en)",
+   "muc": "Nguồn gốc & Kiểm chứng tệp gốc",
+   "noi_dung": "- **Tệp PDF phần lời Thông tư:** `raw/download/moit.gov.vn/11-2024-tt-bct.pdf` (`596.121` bytes, `20` trang, SHA-256 `d2242c76acb88778d5f2243b84178b56a9d9300b687fcd48613b6125321b3089`).\n- **Tệp OCR phần lời:** `raw/ocr/11-2024-tt-bct.ocr.txt`.\n- **Tệp PDF Phụ lục I (PSR):** `raw/download/moit.gov.vn/11-2024-tt-bct-phu-luc-1.pdf` (`265.222` bytes, `11` trang, SHA-256 `e9304d31508d431b097b28a0d886e423b414e0d36b6756478387395c843fa843`).\n- **Dữ liệu điều khoản:** `data/dieu-khoan-day-du/11-2024-tt-bct.dieu.jsonl` (`35` Điều đầy đủ).",
+   "tags": [
+    "xuat-xu",
+    "vifta",
+    "israel",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "11-2024-tt-bct#7",
+   "slug": "11-2024-tt-bct",
+   "duong_dan": "wiki/sources/11-2024-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 11/2024/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định VIFTA (Việt Nam – I-xra-en)",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/xuat-xu-fta]]\n- [[concepts/quy-tac-xuat-xu]]\n- [[concepts/co-quan-dau-moi-fta]]\n- [[sources/31-2018-nd-cp]]\n- [[sources/131-2024-nd-cp]]\n- [[sources/33-2023-tt-btc]]\n- [[sources/1828-qd-chq-2026]]",
+   "tags": [
+    "xuat-xu",
+    "vifta",
+    "israel",
+    "fta",
+    "thong-tu",
+    "bct"
+   ],
+   "confidence": "high",
    "van_ban_lien_quan": [],
    "canh_bao_hieu_luc": false
   },
@@ -71977,6 +72618,233 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "13-2020-tt-btc#1",
+   "slug": "13-2020-tt-btc",
+   "duong_dan": "wiki/sources/13-2020-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 13/2020/TT-BTC — Sửa đổi Thông tư 13/2015/TT-BTC về kiểm tra, giám sát hàng hóa XNK có yêu cầu bảo vệ quyền SHTT",
+   "muc": "",
+   "noi_dung": "# Thông tư 13/2020/TT-BTC — Sửa đổi Thông tư 13/2015/TT-BTC về kiểm tra, giám sát hàng hóa XNK có yêu cầu bảo vệ quyền SHTT\n\n> **Loại văn bản:** Thông tư (NGUON_A — Bộ Tài chính ban hành)\n> **Tóm tắt 1 dòng:** Sửa đổi, bổ sung Thông tư 13/2015/TT-BTC về thủ tục kiểm tra, giám sát và tạm dừng làm thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu có yêu cầu bảo vệ quyền sở hữu trí tuệ; sau đó tiếp tục được sửa đổi tên cơ quan và biểu mẫu từ 01/03/2026 bởi Thông tư 06/2026/TT-BTC.",
+   "tags": [
+    "shtt",
+    "hai-quan",
+    "hang-gia",
+    "sua-doi",
+    "btc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "13/2020/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2020-04-20",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2020-tt-btc-30929.htm"
+    },
+    {
+     "so_hieu": "13/2015/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-03-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2015-tt-btc-7958.htm"
+    },
+    {
+     "so_hieu": "06/2026/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-03-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2026-tt-btc-468899.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "13-2020-tt-btc#2",
+   "slug": "13-2020-tt-btc",
+   "duong_dan": "wiki/sources/13-2020-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 13/2020/TT-BTC — Sửa đổi Thông tư 13/2015/TT-BTC về kiểm tra, giám sát hàng hóa XNK có yêu cầu bảo vệ quyền SHTT",
+   "muc": "Thông tin pháp lý",
+   "noi_dung": "| Thuộc tính | Giá trị xác minh từ nguồn gốc |\n|---|---|\n| **Số hiệu** | `13/2020/TT-BTC` (đăng Công báo số `315+316` ngày `28/03/2020`) |\n| **Cơ quan ban hành** | Bộ Tài chính (Thứ trưởng Vũ Thị Mai ký) |\n| **Ngày ban hành** | `06/03/2020` |\n| **Ngày có hiệu lực** | `20/04/2020` |\n| **Tình trạng hiệu lực** | `CON_HIEU_LUC` (đã được sửa đổi một số quy định, tên cơ quan và thay thế 6 biểu mẫu từ `01/03/2026` bởi `[[sources/06-2026-tt-btc]]`) |\n| **Văn bản được sửa đổi** | Sửa đổi, bổ sung `[[sources/13-2015-tt-btc]]` (`13/2015/TT-BTC`) |\n| **Cấu trúc văn bản** | **2 Điều** (`Điều 1` gồm `14` khoản sửa đổi các Điều `3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16` & biểu mẫu của `13/2015/TT-BTC`; `Điều 2` hiệu lực thi hành) + **Phụ lục 6 biểu mẫu** (`01-ĐĐN/SHTT/2020` đến `06-TBTD/SHTT/2020`) |\n| **Nguồn điều khoản đầy đủ** | `data/dieu-khoan-day-du/13-2020-tt-btc.dieu.jsonl` (đối chiếu Điều 1 với 14 điểm và Điều 2 nguyên văn) |",
+   "tags": [
+    "shtt",
+    "hai-quan",
+    "hang-gia",
+    "sua-doi",
+    "btc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "13/2020/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2020-04-20",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2020-tt-btc-30929.htm"
+    },
+    {
+     "so_hieu": "13/2015/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-03-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2015-tt-btc-7958.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "13-2020-tt-btc#3",
+   "slug": "13-2020-tt-btc",
+   "duong_dan": "wiki/sources/13-2020-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 13/2020/TT-BTC — Sửa đổi Thông tư 13/2015/TT-BTC về kiểm tra, giám sát hàng hóa XNK có yêu cầu bảo vệ quyền SHTT",
+   "muc": "Cấu trúc sửa đổi & Chuỗi cập nhật đến năm 2026",
+   "noi_dung": "1. **Sửa đổi `[[sources/13-2015-tt-btc]]` (có hiệu lực `20/04/2020`):**\n   - `Điều 1` gồm **14 khoản** sửa đổi, bổ sung các Điều `3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16` cùng hệ thống biểu mẫu của Thông tư `13/2015/TT-BTC`.\n   - Ban hành **Phụ lục 6 biểu mẫu**: từ `01-ĐĐN/SHTT/2020` đến `06-TBTD/SHTT/2020`.\n2. **Sửa đổi tiếp theo bởi `[[sources/06-2026-tt-btc]]` (có hiệu lực từ `01/03/2026`):**\n   - **Khoản 1–2 Điều 2** của `06/2026/TT-BTC` sửa đổi thuật ngữ tại **Khoản 7 và Khoản 9 Điều 1** của `13/2020/TT-BTC`, đồng thời chuyển cụm từ `Tổng cục Hải quan` thành **`Cục Hải quan`** tại **Khoản 6, Khoản 9, Khoản 10 Điều 1** và **Khoản 2 Điều 2** của `13/2020/TT-BTC`.\n   - **Thay thế toàn bộ 6 biểu mẫu** `01–06 SHTT/2020` ban hành kèm `13/2020/TT-BTC` bằng hệ thống biểu mẫu mới của `[[sources/06-2026-tt-btc]]`.\n3. **Quy chiếu giấy tờ cá nhân theo `[[sources/26-2023-qh15]]`:** Các dẫn chiếu CMND/CCCD trong hồ sơ ủy quyền/đề nghị bảo vệ quyền SHTT thực hiện chuyển tiếp sang thẻ căn cước theo Khoản 4 Điều 46 Luật Căn cước.",
+   "tags": [
+    "shtt",
+    "hai-quan",
+    "hang-gia",
+    "sua-doi",
+    "btc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "13/2015/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-03-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2015-tt-btc-7958.htm"
+    },
+    {
+     "so_hieu": "06/2026/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-03-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2026-tt-btc-468899.htm"
+    },
+    {
+     "so_hieu": "13/2020/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2020-04-20",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2020-tt-btc-30929.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "13-2020-tt-btc#4",
+   "slug": "13-2020-tt-btc",
+   "duong_dan": "wiki/sources/13-2020-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 13/2020/TT-BTC — Sửa đổi Thông tư 13/2015/TT-BTC về kiểm tra, giám sát hàng hóa XNK có yêu cầu bảo vệ quyền SHTT",
+   "muc": "Điều khoản trọng yếu cho nghiệp vụ kiểm soát SHTT hải quan",
+   "noi_dung": "| Nhóm điều khoản (của `13/2015/TT-BTC` được sửa đổi tại Điều 1) | Nội dung chính & mốc thời hạn bắt buộc | Ghi chú cập nhật 2026 |\n|---|---|---|\n| **Điều 6 & Điều 7** | **Điện tử hóa nộp đơn & xử lý hồ sơ:**<br>• Nộp đơn đề nghị kiểm tra, giám sát hàng hóa XNK có yêu cầu bảo vệ quyền SHTT qua phương thức điện tử<br>• Cơ quan hải quan thông báo bổ sung hồ sơ trong **`05 ngày làm việc`**<br>• Người nộp đơn nộp bổ sung trong thời hạn **`10 ngày làm việc`** | Cơ quan hải quan tiếp nhận và xử lý thẩm quyền được cập nhật sang `Cục Hải quan` theo `[[sources/06-2026-tt-btc]]` |\n| **Điều 8** | **Gia hạn & chấm dứt áp dụng:**<br>• Nộp hồ sơ gia hạn đơn chậm nhất **`20 ngày`** trước ngày hết thời hạn áp dụng<br>• Thông báo chấm dứt áp dụng kiểm tra, giám sát trong thời hạn **`05 ngày làm việc`** | Giúp chủ thể quyền SHTT duy trì liên tục cơ chế theo dõi hàng hóa XNK |\n| **Điều 9 & Điều 10** | **Tạm dừng làm thủ tục hải quan & hoàn trả tiền bảo đảm:**<br>• Thời hạn tạm dừng làm thủ tục hải quan: **`10 ngày làm việc`** (có thể gia hạn tối đa thêm **`10 ngày làm việc`**)<br>• Hoàn trả khoản tiền bảo đảm trong thời hạn **`10 ngày làm việc`**<br>• Thông báo cho chủ thể quyền SHTT trong thời hạn **`30 ngày`** (phù hợp quy định tại Khoản 12 Điều 2 `[[sources/42-2019-qh14]]`) | Tuân thủ đúng thời hạn tạm dừng và gia hạn để tránh phát sinh trách nhiệm bồi thường nếu xác định hàng hóa không xâm phạm quyền |\n| **Điều 12–14** | **Kiểm tra thực tế, tạm giữ hàng hóa giả mạo / xâm phạm quyền SHTT:**<br>• Thủ tục kiểm tra thực tế và tạm giữ hàng hóa nghi ngờ hàng giả/xâm phạm quyền SHTT<br>• Thông báo cho chủ thể quyền SHTT trong thời hạn **`03 ngày làm việc`** theo **Mẫu `06-TBTD/SHTT/2020`** | Biểu mẫu thông báo đã được thay thế theo `[[sources/06-2026-tt-btc]]` từ `01/03/2026` |",
+   "tags": [
+    "shtt",
+    "hai-quan",
+    "hang-gia",
+    "sua-doi",
+    "btc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "13/2015/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-03-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2015-tt-btc-7958.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "13-2020-tt-btc#5",
+   "slug": "13-2020-tt-btc",
+   "duong_dan": "wiki/sources/13-2020-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 13/2020/TT-BTC — Sửa đổi Thông tư 13/2015/TT-BTC về kiểm tra, giám sát hàng hóa XNK có yêu cầu bảo vệ quyền SHTT",
+   "muc": "Tình trạng hiệu lực & Liên kết văn bản",
+   "noi_dung": "- **Tình trạng hiện hành:** `CON_HIEU_LUC` (đọc kết hợp với văn bản gốc `[[sources/13-2015-tt-btc]]` và bản sửa đổi `[[sources/06-2026-tt-btc]]`).\n- **Khung pháp lý liên quan:** Luật Hải quan `[[sources/54-2014-qh13]]`, Nghị định `[[sources/08-2015-nd-cp]]` & `[[sources/167-2025-nd-cp]]`, Luật Sở hữu trí tuệ `[[sources/50-2005-qh11]]` (được sửa đổi bởi `[[sources/36-2009-qh12]]`, `[[sources/42-2019-qh14]]`, `[[sources/07-2022-qh15]]`), xử phạt vi phạm SHTT tại `[[sources/99-2013-nd-cp]]`, cùng `[[sources/38-2015-tt-btc]]`, `[[sources/39-2018-tt-btc]]`, `[[sources/121-2025-tt-btc]]`.",
+   "tags": [
+    "shtt",
+    "hai-quan",
+    "hang-gia",
+    "sua-doi",
+    "btc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "13-2020-tt-btc#6",
+   "slug": "13-2020-tt-btc",
+   "duong_dan": "wiki/sources/13-2020-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 13/2020/TT-BTC — Sửa đổi Thông tư 13/2015/TT-BTC về kiểm tra, giám sát hàng hóa XNK có yêu cầu bảo vệ quyền SHTT",
+   "muc": "Nguồn gốc & Kiểm chứng tệp gốc",
+   "noi_dung": "- **Tệp PDF gốc (Công báo 315+316):** `raw/download/congbaocdn.chinhphu.vn/13-2020-tt-btc.pdf` (`551.021` bytes, `26` trang, SHA-256 `ec804a3b2489743562ddb38aa24252496f3f1a2baa729070343e3c578f54e12f`).\n- **Dữ liệu điều khoản:** `data/dieu-khoan-day-du/13-2020-tt-btc.dieu.jsonl` (`14` điểm Điều 1 & Điều 2 đầy đủ).",
+   "tags": [
+    "shtt",
+    "hai-quan",
+    "hang-gia",
+    "sua-doi",
+    "btc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "13-2020-tt-btc#7",
+   "slug": "13-2020-tt-btc",
+   "duong_dan": "wiki/sources/13-2020-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 13/2020/TT-BTC — Sửa đổi Thông tư 13/2015/TT-BTC về kiểm tra, giám sát hàng hóa XNK có yêu cầu bảo vệ quyền SHTT",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[concepts/co-quan-tiep-nhan-sau-sap-nhap]]\n- [[sources/13-2015-tt-btc]]\n- [[sources/06-2026-tt-btc]]\n- [[sources/42-2019-qh14]]\n- [[sources/07-2022-qh15]]\n- [[sources/54-2014-qh13]]\n- [[sources/26-2023-qh15]]",
+   "tags": [
+    "shtt",
+    "hai-quan",
+    "hang-gia",
+    "sua-doi",
+    "btc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "13-2022-nd-cp#1",
    "slug": "13-2022-nd-cp",
    "duong_dan": "wiki/sources/13-2022-nd-cp.md",
@@ -92975,6 +93843,182 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "1828-qd-chq-2026#1",
+   "slug": "1828-qd-chq-2026",
+   "duong_dan": "wiki/sources/1828-qd-chq-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 1828/QĐ-CHQ — Quy trình kiểm tra xuất xứ hàng hóa XNK sau khi đã được thông quan",
+   "muc": "",
+   "noi_dung": "# Quyết định 1828/QĐ-CHQ — Quy trình kiểm tra xuất xứ hàng hóa XNK sau khi đã được thông quan\n\n> **Loại văn bản:** Quyết định hành chính nội bộ ngành Hải quan (NGUON_A — Cục Hải quan ban hành)\n> **Tóm tắt 1 dòng:** Ban hành Quy trình kiểm tra xuất xứ hàng hóa xuất khẩu, nhập khẩu sau khi đã được thông quan (áp dụng cho Đội Phúc tập và Kiểm tra sau thông quan), có hiệu lực thi hành từ 15/12/2026.",
+   "tags": [
+    "xuat-xu",
+    "kiem-tra-sau-thong-quan",
+    "quan-ly-rui-ro",
+    "quy-trinh-hai-quan",
+    "chq"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "1828/QĐ-CHQ",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=106868&cid=1294"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "1828-qd-chq-2026#2",
+   "slug": "1828-qd-chq-2026",
+   "duong_dan": "wiki/sources/1828-qd-chq-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 1828/QĐ-CHQ — Quy trình kiểm tra xuất xứ hàng hóa XNK sau khi đã được thông quan",
+   "muc": "Thông tin pháp lý",
+   "noi_dung": "| Thuộc tính | Giá trị xác minh từ nguồn gốc |\n|---|---|\n| **Số hiệu** | `1828/QĐ-CHQ` (số hiệu trích dẫn khác: `1828/2026/QĐ-CHQ`) |\n| **Cơ quan ban hành** | Cục Hải quan (Phó Cục trưởng Nguyễn Thành Hưng ký KT. Cục trưởng) |\n| **Ngày ban hành** | `12/11/2026` |\n| **Ngày có hiệu lực** | **`15/12/2026`** (theo Điều 2 của Quyết định) |\n| **Tình trạng hiệu lực** | Có hiệu lực thi hành từ **`15/12/2026`** (tính đến 03/12/2026 đang trong giai đoạn chờ tới ngày có hiệu lực `15/12/2026`) |\n| **Văn bản quy phạm làm căn cứ** | `[[sources/33-2023-tt-btc]]` và Khoản 10 Điều 15 `[[sources/33-2023-tt-btc]]` (được bổ sung bởi `[[sources/124-2026-tt-btc]]`); đồng bộ kiểm tra với quy trình trong thông quan tại `[[sources/467-qd-chq-2025]]` |\n| **Cấu trúc văn bản** | **3 Điều Quyết định** + **Quy trình gồm 3 Chương, 7 Điều** + **Phụ lục 3 Biểu mẫu** (`Mẫu 01` đến `Mẫu 03`) |\n| **Nguồn điều khoản đầy đủ** | `data/dieu-khoan-day-du/1828-qd-chq-2026.dieu.jsonl` (`3` Điều của Quyết định); nội dung `7` Điều Quy trình (`3` Chương) và `3` Biểu mẫu được trích đọc từ `raw/ocr/1828-qd-chq-2026.ocr.txt` và `raw/download/files.customs.gov.vn/1828-qd-chq.pdf` |",
+   "tags": [
+    "xuat-xu",
+    "kiem-tra-sau-thong-quan",
+    "quan-ly-rui-ro",
+    "quy-trinh-hai-quan",
+    "chq"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "1828/QĐ-CHQ",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=106868&cid=1294"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "1828-qd-chq-2026#3",
+   "slug": "1828-qd-chq-2026",
+   "duong_dan": "wiki/sources/1828-qd-chq-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 1828/QĐ-CHQ — Quy trình kiểm tra xuất xứ hàng hóa XNK sau khi đã được thông quan",
+   "muc": "Cấu trúc 3 Điều Quyết định, 3 Chương / 7 Điều Quy trình & 3 Biểu mẫu",
+   "noi_dung": "- **Phần Quyết định (`3 Điều`):**\n  - **Điều 1:** Ban hành kèm theo Quyết định Quy trình kiểm tra xuất xứ hàng hóa xuất khẩu, nhập khẩu sau khi đã được thông quan.\n  - **Điều 2:** Quyết định này có hiệu lực thi hành kể từ ngày **`15/12/2026`**.\n  - **Điều 3:** Trách nhiệm thi hành của các đơn vị thuộc Cục Hải quan và Chi cục Hải quan khu vực.\n- **Phần Quy trình ban hành kèm theo (`3 Chương, 7 Điều`):**\n  - **Chương I — Quy định chung (Điều 1–3):** Phạm vi, đối tượng áp dụng, nguyên tắc kiểm tra dựa trên **quản lý rủi ro**, thời hạn hoàn thành và cập nhật kết quả lên hệ thống.\n  - **Chương II — Nội dung kiểm tra (Điều 4–6):** Quy định chi tiết kiểm tra sau khi thông quan đối với hàng hóa xuất khẩu (`Điều 4`), hàng hóa nhập khẩu thuộc diện miễn nộp chứng từ chứng nhận xuất xứ (`Điều 5`), và hàng hóa nhập khẩu phải nộp chứng từ chứng nhận xuất xứ (`Điều 6`).\n  - **Chương III — Tổ chức thực hiện (Điều 7):** Phân công trách nhiệm giữa các đơn vị nghiệp vụ hải quan.\n- **Phụ lục 3 Biểu mẫu:**\n  - **Mẫu 01:** Sổ theo dõi kiểm tra xuất xứ hàng hóa sau khi thông quan.\n  - **Mẫu 02:** Phiếu chuyển kết quả / thông tin nội bộ.\n  - **Mẫu 03:** Phiếu chuyển thông tin.",
+   "tags": [
+    "xuat-xu",
+    "kiem-tra-sau-thong-quan",
+    "quan-ly-rui-ro",
+    "quy-trinh-hai-quan",
+    "chq"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "1828-qd-chq-2026#4",
+   "slug": "1828-qd-chq-2026",
+   "duong_dan": "wiki/sources/1828-qd-chq-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 1828/QĐ-CHQ — Quy trình kiểm tra xuất xứ hàng hóa XNK sau khi đã được thông quan",
+   "muc": "Điều khoản trọng yếu & Cơ chế kiểm tra sau thông quan từ 15/12/2026",
+   "noi_dung": "| Điều khoản tại Quy trình | Nội dung chính & mốc thời hạn bắt buộc | Mối liên hệ nghiệp vụ |\n|---|---|---|\n| **Điều 1–3 (Quy trình)** | • Áp dụng cho **Đội Phúc tập và Kiểm tra sau thông quan** kiểm tra xuất xứ hàng hóa XNK sau khi đã được thông quan dựa trên nguyên tắc **quản lý rủi ro** (`[[sources/33-2023-tt-btc]]` & Khoản 10 Điều 15 `[[sources/33-2023-tt-btc]]` được bổ sung bởi `[[sources/124-2026-tt-btc]]`)<br>• **Thời hạn hoàn thành kiểm tra:** tối đa **`15 ngày`** kể từ ngày nhận được danh sách tờ khai trên hệ thống (Khoản 3 Điều 3)<br>• **Cập nhật kết quả kiểm tra lên hệ thống:** thực hiện **trong ngày** hoặc **chậm nhất vào ngày làm việc tiếp theo** kể từ khi có kết quả (Khoản 4 Điều 3) | Chuẩn hóa thời hạn xử lý tối đa 15 ngày cho khâu phúc tập/hậu kiểm tờ khai theo tiêu chí rủi ro xuất xứ |\n| **Điều 4 (Quy trình)** | Kiểm tra xuất xứ đối với **hàng hóa xuất khẩu** sau khi đã được thông quan | Đối chiếu hồ sơ chứng từ xuất xứ và dấu hiệu gian lận xuất xứ hàng xuất khẩu |\n| **Điều 5 (Quy trình)** | Kiểm tra xuất xứ đối với **hàng hóa nhập khẩu thuộc diện miễn nộp chứng từ chứng nhận xuất xứ**:<br>• Đối chiếu điều kiện miễn nộp theo **Khoản 1 Điều 12** `[[sources/467-qd-chq-2025]]`<br>• Trường hợp phát hiện dấu hiệu **chia nhỏ lô hàng** nhằm hưởng ngưỡng miễn nộp chứng từ thì **đề xuất kiểm tra sau thông quan (KTSTQ)** | Ngăn chặn hành vi tách nhỏ lô hàng để lách ngưỡng miễn chứng từ tại các Thông tư FTA như `[[sources/05-2022-tt-bct]]`, `[[sources/11-2020-tt-bct]]`, `[[sources/11-2024-tt-bct]]`, `[[sources/24-2026-tt-bct]]` |\n| **Điều 6 (Quy trình)** | Kiểm tra xuất xứ đối với **hàng hóa nhập khẩu phải nộp chứng từ chứng nhận xuất xứ**: đối chiếu quy trình tiếp nhận, kiểm tra chứng từ tại **Khoản 1, Khoản 2 và Khoản 4 Điều 13** `[[sources/467-qd-chq-2025]]` | Tạo vòng kiểm soát liên thông giữa khâu thông quan (`467/QĐ-CHQ`) và khâu sau thông quan (`1828/QĐ-CHQ`) |\n| **Điều 7 (Quy trình)** | Phân công trách nhiệm tổ chức thực hiện đối với **Chi cục Hải quan khu vực**, **Ban Giám sát quản lý về hải quan (Ban GSQL)**, **Ban Quản lý rủi ro (Ban QLRR)**, **Ban Công nghệ thông tin và Thống kê hải quan (Ban CNTT&TKHQ)** và **Chi cục Kiểm tra sau thông quan (Chi cục KTSTQ)** | Gắn trách nhiệm đồng bộ dữ liệu rủi ro và kết quả phúc tập giữa cấp Chi cục khu vực và các Ban chuyên môn thuộc Cục Hải quan |",
+   "tags": [
+    "xuat-xu",
+    "kiem-tra-sau-thong-quan",
+    "quan-ly-rui-ro",
+    "quy-trinh-hai-quan",
+    "chq"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "467/QĐ-CHQ",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-04-29",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=99988&cid=1294"
+    },
+    {
+     "so_hieu": "1828/QĐ-CHQ",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=106868&cid=1294"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "1828-qd-chq-2026#5",
+   "slug": "1828-qd-chq-2026",
+   "duong_dan": "wiki/sources/1828-qd-chq-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 1828/QĐ-CHQ — Quy trình kiểm tra xuất xứ hàng hóa XNK sau khi đã được thông quan",
+   "muc": "Tình trạng hiệu lực & Liên kết văn bản",
+   "noi_dung": "- **Mốc hiệu lực:** Bắt đầu có hiệu lực thi hành từ **`15/12/2026`** (Điều 2).\n- **Khung pháp lý & quy trình liên kết:** `[[sources/33-2023-tt-btc]]` (bao gồm Khoản 10 Điều 15 được bổ sung bởi `[[sources/124-2026-tt-btc]]`), `[[sources/467-qd-chq-2025]]` (quy trình kiểm tra xuất xứ trong thông quan), và các Thông tư quy tắc xuất xứ FTA như `[[sources/05-2022-tt-bct]]`, `[[sources/11-2020-tt-bct]]`, `[[sources/11-2024-tt-bct]]`, `[[sources/24-2026-tt-bct]]`.",
+   "tags": [
+    "xuat-xu",
+    "kiem-tra-sau-thong-quan",
+    "quan-ly-rui-ro",
+    "quy-trinh-hai-quan",
+    "chq"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "1828-qd-chq-2026#6",
+   "slug": "1828-qd-chq-2026",
+   "duong_dan": "wiki/sources/1828-qd-chq-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 1828/QĐ-CHQ — Quy trình kiểm tra xuất xứ hàng hóa XNK sau khi đã được thông quan",
+   "muc": "Nguồn gốc & Kiểm chứng tệp gốc",
+   "noi_dung": "- **Tệp PDF gốc:** `raw/download/files.customs.gov.vn/1828-qd-chq.pdf` (`1.407.051` bytes, `10` trang, SHA-256 `d5509a9e3655dc9c8e0ce8c9f83bd8b3a064c3f7a24bb74b25dacb25a9adb3de`).\n- **Tệp OCR gốc:** `raw/ocr/1828-qd-chq-2026.ocr.txt`.\n- **Dữ liệu điều khoản:** `data/dieu-khoan-day-du/1828-qd-chq-2026.dieu.jsonl` (`3` Điều của Quyết định); nội dung `7` Điều Quy trình (`3` Chương) và `3` Biểu mẫu được trích đọc từ `raw/ocr/1828-qd-chq-2026.ocr.txt` và `raw/download/files.customs.gov.vn/1828-qd-chq.pdf`.",
+   "tags": [
+    "xuat-xu",
+    "kiem-tra-sau-thong-quan",
+    "quan-ly-rui-ro",
+    "quy-trinh-hai-quan",
+    "chq"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "1828-qd-chq-2026#7",
+   "slug": "1828-qd-chq-2026",
+   "duong_dan": "wiki/sources/1828-qd-chq-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 1828/QĐ-CHQ — Quy trình kiểm tra xuất xứ hàng hóa XNK sau khi đã được thông quan",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/quy-tac-xuat-xu]]\n- [[concepts/xuat-xu-fta]]\n- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[concepts/muc-do-rui-ro-hang-hoa]]\n- [[sources/467-qd-chq-2025]]\n- [[sources/33-2023-tt-btc]]\n- [[sources/124-2026-tt-btc]]\n- [[sources/05-2022-tt-bct]]\n- [[sources/11-2020-tt-bct]]\n- [[sources/11-2024-tt-bct]]\n- [[sources/24-2026-tt-bct]]",
+   "tags": [
+    "xuat-xu",
+    "kiem-tra-sau-thong-quan",
+    "quan-ly-rui-ro",
+    "quy-trinh-hai-quan",
+    "chq"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "186-2026-nd-cp#1",
    "slug": "186-2026-nd-cp",
    "duong_dan": "wiki/sources/186-2026-nd-cp.md",
@@ -99984,6 +101028,161 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "21-2017-tt-bct#1",
+   "slug": "21-2017-tt-bct",
+   "duong_dan": "wiki/sources/21-2017-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 21/2017/TT-BCT — QCVN 01:2017/BCT về mức giới hạn formaldehyt và amin thơm trong sản phẩm dệt may",
+   "muc": "",
+   "noi_dung": "# Thông tư 21/2017/TT-BCT — QCVN 01:2017/BCT về mức giới hạn formaldehyt và amin thơm trong sản phẩm dệt may\n\n> **Loại văn bản:** Thông tư (NGUON_A — Bộ Công Thương ban hành)\n> **Tóm tắt 1 dòng:** Ban hành Quy chuẩn kỹ thuật quốc gia QCVN 01:2017/BCT về mức giới hạn hàm lượng formaldehyt (30 / 75 / 300 mg/kg) và các amin thơm chuyển hóa từ thuốc nhuộm azo (30 mg/kg) trong sản phẩm dệt may tiêu thụ tại thị trường Việt Nam.",
+   "tags": [
+    "qcvn",
+    "det-may",
+    "formaldehyt",
+    "ktcl",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "21/2017/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-05-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2017-tt-bct-25104/19880.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "21-2017-tt-bct#2",
+   "slug": "21-2017-tt-bct",
+   "duong_dan": "wiki/sources/21-2017-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 21/2017/TT-BCT — QCVN 01:2017/BCT về mức giới hạn formaldehyt và amin thơm trong sản phẩm dệt may",
+   "muc": "Thông tin pháp lý",
+   "noi_dung": "| Thuộc tính | Giá trị xác minh từ nguồn gốc |\n|---|---|\n| **Số hiệu** | `21/2017/TT-BCT` (đăng Công báo số `875+876` ngày `05/12/2017`) |\n| **Cơ quan ban hành** | Bộ Công Thương (Bộ trưởng Trần Tuấn Anh ký) |\n| **Ngày ban hành** | `23/10/2017` |\n| **Ngày có hiệu lực** | `01/01/2019` (Điều 2 ban đầu quy định từ `01/05/2018`, sau được lùi hiệu lực sang `01/01/2019` bởi `07-2018-tt-bct` ban hành ngày `26/04/2018`) |\n| **Tình trạng hiệu lực** | `CON_HIEU_LUC` (được sửa đổi, bổ sung một phần bởi `20-2018-tt-bct`) |\n| **Bối cảnh lịch sử** | Trước đó Thông tư `23-2016-tt-bct` đã bãi bỏ Thông tư 37/2015 về formaldehyt trong dệt may; từ `01/01/2019` quản lý theo quy chuẩn kỹ thuật `QCVN 01:2017/BCT` |\n| **Cấu trúc văn bản** | **3 Điều** Thông tư + **QCVN 01:2017/BCT** gồm **4 Mục** và **4 Phụ lục** (`Phụ lục I` đến `Phụ lục IV`) |\n| **Nguồn điều khoản đầy đủ** | `data/dieu-khoan-day-du/21-2017-tt-bct.dieu.jsonl` (đối chiếu 3 Điều nguyên văn) |",
+   "tags": [
+    "qcvn",
+    "det-may",
+    "formaldehyt",
+    "ktcl",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "21/2017/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-05-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2017-tt-bct-25104/19880.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "21-2017-tt-bct#3",
+   "slug": "21-2017-tt-bct",
+   "duong_dan": "wiki/sources/21-2017-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 21/2017/TT-BCT — QCVN 01:2017/BCT về mức giới hạn formaldehyt và amin thơm trong sản phẩm dệt may",
+   "muc": "Cấu trúc Thông tư & QCVN 01:2017/BCT",
+   "noi_dung": "### Phần lời Thông tư (3 Điều)\n\n- **Điều 1:** Ban hành kèm theo Thông tư Quy chuẩn kỹ thuật quốc gia về mức giới hạn hàm lượng formaldehyt và các amin thơm chuyển hóa từ thuốc nhuộm azo trong sản phẩm dệt may (`QCVN 01:2017/BCT`).\n- **Điều 2:** Hiệu lực thi hành (ngày hiệu lực thực tế được điều chỉnh từ `01/05/2018` sang **`01/01/2019`** theo `07-2018-tt-bct`).\n- **Điều 3:** Trách nhiệm thi hành của các đơn vị thuộc Bộ Công Thương, Sở Công Thương các tỉnh/thành phố và tổ chức, cá nhân sản xuất, nhập khẩu, kinh doanh sản phẩm dệt may.\n\n### Cấu trúc QCVN 01:2017/BCT (4 Mục & 4 Phụ lục)\n\n- **Mục 1:** Quy định chung (phạm vi điều chỉnh, đối tượng áp dụng và các trường hợp miễn trừ tại `Mục 1.1.2`).\n- **Mục 2:** Quy định kỹ thuật về giới hạn hàm lượng formaldehyt và amin thơm chuyển hóa từ thuốc nhuộm azo.\n- **Mục 3:** Phương pháp thử, lấy mẫu và đánh giá hợp quy (công bố hợp quy gắn dấu `CR`).\n- **Mục 4:** Quy định về quản lý và tổ chức thực hiện.\n- **4 Phụ lục:**\n  1. **Phụ lục I:** Danh mục **92 dòng mã hàng** (gồm mã 4 số, 6 số và 8 số thuộc Chương `50–65`, nhóm `9404` và `9619`, từ `5007` đến `9619`) thuộc phạm vi điều chỉnh.\n  2. **Phụ lục II:** Danh mục **22 amin thơm** chuyển hóa từ thuốc nhuộm azo kèm số đăng ký `CAS`.\n  3. **Phụ lục III:** Danh mục **12 nhãn sinh thái** được miễn lấy mẫu thử nghiệm.\n  4. **Phụ lục IV:** **3 biểu mẫu** phục vụ công bố hợp quy và báo cáo.",
+   "tags": [
+    "qcvn",
+    "det-may",
+    "formaldehyt",
+    "ktcl",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "21-2017-tt-bct#4",
+   "slug": "21-2017-tt-bct",
+   "duong_dan": "wiki/sources/21-2017-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 21/2017/TT-BCT — QCVN 01:2017/BCT về mức giới hạn formaldehyt và amin thơm trong sản phẩm dệt may",
+   "muc": "Ngưỡng kỹ thuật, Miễn trừ & Nghĩa vụ hợp quy cho hàng XNK",
+   "noi_dung": "| Nội dung tại QCVN 01:2017/BCT | Ngưỡng / Quy định bắt buộc | Ghi chú áp dụng |\n|---|---|---|\n| **Giới hạn hàm lượng formaldehyt — Nhóm 1** | Tối đa **`30 mg/kg`** | Áp dụng cho sản phẩm dệt may dành cho trẻ em dưới **`36 tháng` tuổi** hoặc chiều cao bộ liền thân **`<= 100 cm`** |\n| **Giới hạn hàm lượng formaldehyt — Nhóm 2** | Tối đa **`75 mg/kg`** | Áp dụng cho sản phẩm dệt may có bề mặt tiếp xúc trực tiếp với da khi sử dụng |\n| **Giới hạn hàm lượng formaldehyt — Nhóm 3** | Tối đa **`300 mg/kg`** | Áp dụng cho sản phẩm dệt may không tiếp xúc trực tiếp với da khi sử dụng |\n| **Giới hạn hàm lượng amin thơm chuyển hóa từ thuốc nhuộm azo** | Mỗi amin thơm thuộc danh mục `22` chất tại Phụ lục II tối đa **`30 mg/kg`** | Kiểm tra đồng thời với hàm lượng formaldehyt theo phương pháp thử chuẩn quy định tại Mục 3 |\n| **Các trường hợp miễn trừ (`Mục 1.1.2`)** | Không thuộc phạm vi điều chỉnh của QCVN đối với:<br>• Hành lý cá nhân, hàng hóa ngoại giao<br>• Hàng mẫu không có giá trị sử dụng hoặc phục vụ nghiên cứu<br>• Hàng tạm nhập tái xuất, dự hội chợ triển lãm, quá cảnh, gửi kho ngoại quan không đưa vào tiêu thụ nội địa<br>• Quà biếu, tặng và hàng hóa trao đổi của cư dân biên giới<br>• **Vải và sản phẩm dệt may chưa tẩy trắng hoặc chưa nhuộm màu** | Hàng nguyên liệu chưa tẩy trắng / chưa nhuộm màu (hàng mộc) là trường hợp miễn trừ cần lưu ý khi khai báo/giám định |\n| **Công bố hợp quy & kiểm tra chuyên ngành** | Công bố hợp quy trước khi đưa sản phẩm ra thị trường tiêu thụ tại Việt Nam, gắn dấu hợp quy **`CR`**, thực hiện đánh giá hợp quy theo **phương thức `5` hoặc phương thức `7`**, nộp hồ sơ tại **Sở Công Thương** | Đối chiếu quy định kiểm tra chất lượng hàng dệt may hiện hành thuộc nhóm mức độ rủi ro trung bình tại `[[sources/33-2026-tt-bct]]` và `[[sources/37-2026-nd-cp]]` |",
+   "tags": [
+    "qcvn",
+    "det-may",
+    "formaldehyt",
+    "ktcl",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "21-2017-tt-bct#5",
+   "slug": "21-2017-tt-bct",
+   "duong_dan": "wiki/sources/21-2017-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 21/2017/TT-BCT — QCVN 01:2017/BCT về mức giới hạn formaldehyt và amin thơm trong sản phẩm dệt may",
+   "muc": "Tình trạng hiệu lực & Liên kết văn bản",
+   "noi_dung": "- **Tình trạng hiện hành:** `CON_HIEU_LUC` (đọc kết hợp với mốc lùi hiệu lực `01/01/2019` theo `07-2018-tt-bct` và phần sửa đổi tại `20-2018-tt-bct`).\n- **Khung pháp lý & kiểm tra chuyên ngành liên quan:** `[[concepts/kiem-tra-chuyen-nganh]]`, `[[concepts/ktcl-bct-2026]]`, `[[concepts/muc-do-rui-ro-hang-hoa]]`, `[[sources/33-2026-tt-bct]]`, `[[sources/37-2026-nd-cp]]`, `[[sources/131-2013-nd-cp]]` (xử phạt hành chính lĩnh vực công thương/tiêu chuẩn).",
+   "tags": [
+    "qcvn",
+    "det-may",
+    "formaldehyt",
+    "ktcl",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "21-2017-tt-bct#6",
+   "slug": "21-2017-tt-bct",
+   "duong_dan": "wiki/sources/21-2017-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 21/2017/TT-BCT — QCVN 01:2017/BCT về mức giới hạn formaldehyt và amin thơm trong sản phẩm dệt may",
+   "muc": "Nguồn gốc & Kiểm chứng tệp gốc",
+   "noi_dung": "- **Tệp PDF gốc (Công báo 875+876):** `raw/download/congbaocdn.chinhphu.vn/21-2017-tt-bct.pdf` (`610.623` bytes, `25` trang, SHA-256 `a0655b17055ea32221a9cc3fa0aadb663cdff16d1f9e5107e9697e2558268791`).\n- **Dữ liệu điều khoản:** `data/dieu-khoan-day-du/21-2017-tt-bct.dieu.jsonl` (`3` Điều đầy đủ).",
+   "tags": [
+    "qcvn",
+    "det-may",
+    "formaldehyt",
+    "ktcl",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "21-2017-tt-bct#7",
+   "slug": "21-2017-tt-bct",
+   "duong_dan": "wiki/sources/21-2017-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 21/2017/TT-BCT — QCVN 01:2017/BCT về mức giới hạn formaldehyt và amin thơm trong sản phẩm dệt may",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/kiem-tra-chuyen-nganh]]\n- [[concepts/ktcl-bct-2026]]\n- [[concepts/muc-do-rui-ro-hang-hoa]]\n- [[sources/33-2026-tt-bct]]\n- [[sources/37-2026-nd-cp]]\n- [[sources/131-2013-nd-cp]]",
+   "tags": [
+    "qcvn",
+    "det-may",
+    "formaldehyt",
+    "ktcl",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "21-2025-nd-cp#1",
    "slug": "21-2025-nd-cp",
    "duong_dan": "wiki/sources/21-2025-nd-cp.md",
@@ -105516,6 +106715,161 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "23-2021-tt-btc#1",
+   "slug": "23-2021-tt-btc",
+   "duong_dan": "wiki/sources/23-2021-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 23/2021/TT-BTC — Hướng dẫn in, phát hành, quản lý và sử dụng tem điện tử rượu và tem điện tử thuốc lá",
+   "muc": "",
+   "noi_dung": "# Thông tư 23/2021/TT-BTC — Hướng dẫn in, phát hành, quản lý và sử dụng tem điện tử rượu và tem điện tử thuốc lá\n\n> **Loại văn bản:** Thông tư (NGUON_A — Bộ Tài chính ban hành)\n> **Tóm tắt 1 dòng:** Quy định toàn diện về mẫu tem điện tử, nguyên tắc dán tem, đăng ký kế hoạch, cấp phát, gửi dữ liệu điện tử (mẫu 12/TEM trong 05 ngày), báo cáo mất/hỏng và tiêu hủy tem điện tử đối với sản phẩm rượu và thuốc lá sản xuất trong nước hoặc nhập khẩu.",
+   "tags": [
+    "tem-dien-tu",
+    "ruou",
+    "thuoc-la",
+    "thue-ttdb",
+    "btc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "23/2021/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2021-05-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2021-tt-btc-33593/35527.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "23-2021-tt-btc#2",
+   "slug": "23-2021-tt-btc",
+   "duong_dan": "wiki/sources/23-2021-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 23/2021/TT-BTC — Hướng dẫn in, phát hành, quản lý và sử dụng tem điện tử rượu và tem điện tử thuốc lá",
+   "muc": "Thông tin pháp lý",
+   "noi_dung": "| Thuộc tính | Giá trị xác minh từ nguồn gốc |\n|---|---|\n| **Số hiệu** | `23/2021/TT-BTC` (đăng Công báo số `543+544` ngày `15/04/2021`) |\n| **Cơ quan ban hành** | Bộ Tài chính (Thứ trưởng Trần Xuân Hà ký) |\n| **Ngày ban hành** | `30/03/2021` |\n| **Ngày có hiệu lực** | `15/05/2021` (bắt buộc áp dụng tem điện tử từ `01/07/2022` theo Khoản 4 Điều 9) |\n| **Tình trạng hiệu lực** | `CON_HIEU_LUC` (được hướng dẫn thực hiện thêm bởi `[[sources/3982-tchq-gsql]]` ngày `26/09/2022`) |\n| **Văn bản thay thế / bãi bỏ** | Bãi bỏ các quy định cũ (`15-2020-tt-btc`, `124-2007-tt-btc`, `211-qd-btc`...) kể từ ngày `01/07/2022` (Khoản 5 Điều 9); tem giấy cũ còn tồn phải tiêu hủy trước `01/08/2022` (Khoản 3 Điều 9) |\n| **Cấu trúc văn bản** | **3 Chương, 9 Điều** và **6 Phụ lục** (`Phụ lục 1` đến `Phụ lục 6`) |\n| **Nguồn điều khoản đầy đủ** | `data/dieu-khoan-day-du/23-2021-tt-btc.dieu.jsonl` (đối chiếu 9 Điều nguyên văn) |",
+   "tags": [
+    "tem-dien-tu",
+    "ruou",
+    "thuoc-la",
+    "thue-ttdb",
+    "btc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "23/2021/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2021-05-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2021-tt-btc-33593/35527.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "23-2021-tt-btc#3",
+   "slug": "23-2021-tt-btc",
+   "duong_dan": "wiki/sources/23-2021-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 23/2021/TT-BTC — Hướng dẫn in, phát hành, quản lý và sử dụng tem điện tử rượu và tem điện tử thuốc lá",
+   "muc": "Cấu trúc 3 Chương, 9 Điều & Hệ thống 6 Phụ lục",
+   "noi_dung": "- **Chương I — Quy định chung (`Điều 1–2`):** Phạm vi điều chỉnh (`Điều 1`) và đối tượng áp dụng (`Điều 2`).\n- **Chương II — Quy định cụ thể (`Điều 3–6`):** Mẫu tem và quy định về dán tem điện tử (`Điều 3`), nguyên tắc quản lý và sử dụng tem điện tử (`Điều 4`), quản lý/mua bán tem điện tử thuốc lá nhập khẩu và rượu nhập khẩu (`Điều 5`), quy trình quản lý tem điện tử thuốc lá và rượu sản xuất để tiêu thụ trong nước (`Điều 6`).\n- **Chương III — Tổ chức thực hiện (`Điều 7–9`):** Kinh phí in tem (`Điều 7`), xử lý vi phạm (`Điều 8`), hiệu lực thi hành (`Điều 9`: hiệu lực từ `15/05/2021`, bắt buộc tem điện tử từ `01/07/2022`, hủy tem giấy cũ trước `01/08/2022`).\n\n### Hệ thống 6 Phụ lục (Mẫu tem & Biểu mẫu)\n\n1. **Phụ lục 1–2:** Mẫu tem điện tử thuốc lá và mẫu tem điện tử rượu sản xuất tiêu thụ trong nước.\n2. **Phụ lục 3:** Hệ thống biểu mẫu quản lý tem điện tử nội địa (`01/TEM` đến `07/TEM` và `01/TB/TEM`, `02/TB/TEM`).\n3. **Phụ lục 4:** Mẫu tem điện tử **rượu nhập khẩu**: phân loại thành rượu có độ cồn **`< 30 độ`** và **`>= 30 độ`**, kích thước chuẩn **`13 mm × 120 mm`**.\n4. **Phụ lục 5:** Mẫu tem điện tử **thuốc lá điếu nhập khẩu** (nền vàng chanh) và **xì gà nhập khẩu** (nền xanh cô-ban), kích thước chuẩn **`22 mm × 45 mm`**.\n5. **Phụ lục 6:** Hệ thống biểu mẫu quản lý tem điện tử **nhập khẩu** (`08/TEM` đến `12/TEM`).",
+   "tags": [
+    "tem-dien-tu",
+    "ruou",
+    "thuoc-la",
+    "thue-ttdb",
+    "btc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "23-2021-tt-btc#4",
+   "slug": "23-2021-tt-btc",
+   "duong_dan": "wiki/sources/23-2021-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 23/2021/TT-BTC — Hướng dẫn in, phát hành, quản lý và sử dụng tem điện tử rượu và tem điện tử thuốc lá",
+   "muc": "Điều khoản trọng yếu cho nghiệp vụ Hải quan & Nhập khẩu rượu, thuốc lá",
+   "noi_dung": "| Điều khoản | Nội dung chính & mốc thời hạn bắt buộc | Ghi chú thực thi |\n|---|---|---|\n| **Điều 3 (Khoản 4)** | **Vị trí & thời điểm dán tem hàng nhập khẩu:**<br>• **Thuốc lá nhập khẩu:** doanh nghiệp nhập khẩu bảo đảm dán tem điện tử tại **cơ sở sản xuất ở nước ngoài** trước khi nhập khẩu vào Việt Nam<br>• **Rượu nhập khẩu:** sản phẩm rượu đóng chai nhập khẩu (hoặc rượu nhập khẩu về đóng chai/chiết ra chai) phải được dán tem điện tử **trước khi đưa ra thị trường tiêu thụ** (có thể dán tại nước ngoài hoặc tại Việt Nam trước khi lưu thông theo quy định) | Lưu ý sự khác biệt bắt buộc: thuốc lá NK phải dán sẵn từ cơ sở SX nước ngoài trước khi NK; rượu NK phải dán xong trước khi đưa ra lưu thông thị trường |\n| **Điều 5** | **Quy trình quản lý tem điện tử hàng nhập khẩu (Hải quan):**<br>• **Đăng ký kế hoạch nhu cầu sử dụng tem:** trước ngày **`30/04`** hằng năm<br>• **Đăng ký điều chỉnh kế hoạch:** trước ngày **`31/08`** hằng năm<br>• **Thời hạn cơ quan hải quan thông báo kết quả:** **`30 ngày`**<br>• **Gửi dữ liệu tem đã dán (`Mẫu 12/TEM`):** trong thời hạn **`05 ngày`** sau khi dán tem xong và **trước khi đưa sản phẩm ra lưu thông tiêu thụ**<br>• **Báo cáo mất, cháy, hỏng tem điện tử:** chậm nhất **`30 ngày làm việc`**<br>• **Thông báo kết quả tiêu hủy tem (`Mẫu 10/TEM`):** trong thời hạn **`15 ngày làm việc`** | Thiếu truyền dữ liệu `Mẫu 12/TEM` trước khi đưa hàng ra thị trường khiến người tiêu dùng/cơ quan quản lý quét mã QR không truy xuất được thông tin hợp lệ |\n| **Điều 8** | Xử phạt vi phạm hành chính về quản lý, sử dụng tem điện tử theo `109-2013-nd-cp` và `[[sources/125-2020-nd-cp]]` | Vi phạm dán tem giả, không dán tem hoặc không gửi dữ liệu theo hạn định có thể bị xử phạt vi phạm hành chính về thuế/hóa đơn/tem |\n| **Điều 9** | Hiệu lực từ `15/05/2021`; bắt buộc áp dụng tem điện tử từ **`01/07/2022`** (Khoản 4); tiêu hủy tem giấy cũ trước **`01/08/2022`** (Khoản 3); bãi bỏ `15-2020-tt-btc`, `124-2007-tt-btc`, `211-qd-btc` từ `01/07/2022` (Khoản 5) | Các giấy tờ cá nhân (CMND/CCCD) trong hồ sơ mua/nhận tem thực hiện quy chiếu sang thẻ căn cước theo Khoản 4 Điều 46 `[[sources/26-2023-qh15]]` |",
+   "tags": [
+    "tem-dien-tu",
+    "ruou",
+    "thuoc-la",
+    "thue-ttdb",
+    "btc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "23-2021-tt-btc#5",
+   "slug": "23-2021-tt-btc",
+   "duong_dan": "wiki/sources/23-2021-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 23/2021/TT-BTC — Hướng dẫn in, phát hành, quản lý và sử dụng tem điện tử rượu và tem điện tử thuốc lá",
+   "muc": "Tình trạng hiệu lực & Liên kết văn bản",
+   "noi_dung": "- **Tình trạng hiện hành:** `CON_HIEU_LUC`.\n- **Văn bản hướng dẫn thực hiện của Hải quan:** `[[sources/3982-tchq-gsql]]` (`26/09/2022` hướng dẫn vướng mắc dán tem điện tử đối với thuốc lá, rượu nhập khẩu).\n- **Khung pháp lý liên quan:** `[[concepts/nhap-khau-thuoc-la]]`, `[[concepts/xi-ga]]`, `[[concepts/thu-tuc-hai-quan-xnk]]`, `[[sources/67-2013-nd-cp]]`, `[[sources/106-2017-nd-cp]]`, `[[sources/123-2020-nd-cp]]`, `[[sources/125-2020-nd-cp]]`, `[[sources/35-2025-nd-cp]]`, `[[sources/26-2023-qh15]]`, `[[sources/15-2012-qh13]]`, `[[sources/71-2014-qh13]]`, `[[sources/35-2018-qh14]]`.",
+   "tags": [
+    "tem-dien-tu",
+    "ruou",
+    "thuoc-la",
+    "thue-ttdb",
+    "btc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "23-2021-tt-btc#6",
+   "slug": "23-2021-tt-btc",
+   "duong_dan": "wiki/sources/23-2021-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 23/2021/TT-BTC — Hướng dẫn in, phát hành, quản lý và sử dụng tem điện tử rượu và tem điện tử thuốc lá",
+   "muc": "Nguồn gốc & Kiểm chứng tệp gốc",
+   "noi_dung": "- **Tệp PDF gốc (Công báo 543+544):** `raw/download/congbaocdn.chinhphu.vn/23-2021-tt-btc.pdf` (`1.003.105` bytes, `44` trang, SHA-256 `967fd653b972b3f30e5679d2efe0aff53418ad2960bfc66fd13525b3ea66ab1d`).\n- **Dữ liệu điều khoản:** `data/dieu-khoan-day-du/23-2021-tt-btc.dieu.jsonl` (`9` Điều đầy đủ).",
+   "tags": [
+    "tem-dien-tu",
+    "ruou",
+    "thuoc-la",
+    "thue-ttdb",
+    "btc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "23-2021-tt-btc#7",
+   "slug": "23-2021-tt-btc",
+   "duong_dan": "wiki/sources/23-2021-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 23/2021/TT-BTC — Hướng dẫn in, phát hành, quản lý và sử dụng tem điện tử rượu và tem điện tử thuốc lá",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/nhap-khau-thuoc-la]]\n- [[concepts/xi-ga]]\n- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[sources/3982-tchq-gsql]]\n- [[sources/125-2020-nd-cp]]\n- [[sources/123-2020-nd-cp]]\n- [[sources/67-2013-nd-cp]]\n- [[sources/26-2023-qh15]]",
+   "tags": [
+    "tem-dien-tu",
+    "ruou",
+    "thuoc-la",
+    "thue-ttdb",
+    "btc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "23-2026-vbhn-tt-bkhcn#1",
    "slug": "23-2026-vbhn-tt-bkhcn",
    "duong_dan": "wiki/sources/23-2026-vbhn-tt-bkhcn.md",
@@ -107807,6 +109161,203 @@
     "giay-phep",
     "an-toan-hoa-chat",
     "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "24-2026-tt-bct#1",
+   "slug": "24-2026-tt-bct",
+   "duong_dan": "wiki/sources/24-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 24/2026/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định CEPA (Việt Nam – UAE)",
+   "muc": "",
+   "noi_dung": "# Thông tư 24/2026/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định CEPA (Việt Nam – UAE)\n\n> **Loại văn bản:** Thông tư (NGUON_A — BCT ban hành)\n> **Tóm tắt 1 dòng:** Quy định quy tắc xuất xứ hàng hóa trong Hiệp định Đối tác Kinh tế Toàn diện Việt Nam – Các Tiểu vương quốc Ả Rập Thống nhất (CEPA-UAE) trên nền HS 2022, áp dụng hồi tố từ 03/02/2026 và đã được sửa đổi đầu mối cấp C/O tại Khoản 2 Điều 4 bởi Thông tư 26/2026/TT-BCT.",
+   "tags": [
+    "xuat-xu",
+    "cepa-uae",
+    "uae",
+    "hs-2022",
+    "fta",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "24/2026/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://chinhphu.vn/?pageid=27160&docid=218035"
+    },
+    {
+     "so_hieu": "26/2026/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-29",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "48/2026/TT-BCT"
+     ],
+     "nguon_a": "https://chinhphu.vn/?pageid=27160&docid=218236"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "24-2026-tt-bct#2",
+   "slug": "24-2026-tt-bct",
+   "duong_dan": "wiki/sources/24-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 24/2026/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định CEPA (Việt Nam – UAE)",
+   "muc": "Thông tin pháp lý",
+   "noi_dung": "| Thuộc tính | Giá trị xác minh từ nguồn gốc |\n|---|---|\n| **Số hiệu** | `24/2026/TT-BCT` |\n| **Cơ quan ban hành** | Bộ Công Thương (Thứ trưởng Nguyễn Sinh Nhật Tân ký) |\n| **Ngày ban hành** | `05/05/2026` |\n| **Ngày có hiệu lực** | `05/05/2026` (**áp dụng hồi tố từ `03/02/2026`** theo Khoản 2–3 Điều 36) |\n| **Tình trạng hiệu lực** | `CON_HIEU_LUC` (**Khoản 2 Điều 4** đã được sửa đổi từ `29/05/2026` bởi Điều 20 `[[sources/26-2026-tt-bct]]`) |\n| **Biểu thuế ưu đãi đi kèm** | `[[sources/143-2026-nd-cp]]` |\n| **Cấu trúc văn bản** | **4 Chương, 36 Điều** và **4 Phụ lục** (`Phụ lục I` đến `Phụ lục IV`, PSR xây dựng theo **HS 2022**) |\n| **Nguồn điều khoản đầy đủ** | `data/dieu-khoan-day-du/24-2026-tt-bct.dieu.jsonl` (đối chiếu 36 Điều nguyên văn) |",
+   "tags": [
+    "xuat-xu",
+    "cepa-uae",
+    "uae",
+    "hs-2022",
+    "fta",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "24/2026/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://chinhphu.vn/?pageid=27160&docid=218035"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "24-2026-tt-bct#3",
+   "slug": "24-2026-tt-bct",
+   "duong_dan": "wiki/sources/24-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 24/2026/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định CEPA (Việt Nam – UAE)",
+   "muc": "Cập nhật sửa đổi thẩm quyền cấp C/O & Hệ thống 4 Phụ lục",
+   "noi_dung": "- **Sửa đổi tại Khoản 2 Điều 4 (`[[sources/26-2026-tt-bct]]`, hiệu lực `29/05/2026`):** Điều 20 Thông tư `26/2026/TT-BCT` đã sửa đổi Khoản 2 Điều 4 Thông tư `24/2026/TT-BCT`, xác định cơ quan, tổ chức cấp C/O mẫu `UAE-VN` tại Việt Nam là **Ủy ban nhân dân cấp tỉnh** (thu hẹp so với quy định ban đầu gồm Cục Xuất nhập khẩu và UBND cấp tỉnh; đối chiếu thêm tại `[[concepts/co-quan-dau-moi-fta]]`).\n- **4 Phụ lục ban hành kèm Thông tư:**\n  1. **Phụ lục I:** Quy tắc cụ thể mặt hàng (PSR) xây dựng theo phiên bản **HS 2022**.\n  2. **Phụ lục II:** Mẫu Giấy chứng nhận xuất xứ hàng hóa (**C/O mẫu `UAE-VN`**).\n  3. **Phụ lục III:** Mẫu lời khai báo xuất xứ của Nhà xuất khẩu đủ điều kiện (Approved Exporter).\n  4. **Phụ lục IV:** Mẫu lời khai báo xuất xứ đối với lô hàng trị giá **`<= 500 USD`**.",
+   "tags": [
+    "xuat-xu",
+    "cepa-uae",
+    "uae",
+    "hs-2022",
+    "fta",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "26/2026/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-29",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "48/2026/TT-BCT"
+     ],
+     "nguon_a": "https://chinhphu.vn/?pageid=27160&docid=218236"
+    },
+    {
+     "so_hieu": "24/2026/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://chinhphu.vn/?pageid=27160&docid=218035"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "24-2026-tt-bct#4",
+   "slug": "24-2026-tt-bct",
+   "duong_dan": "wiki/sources/24-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 24/2026/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định CEPA (Việt Nam – UAE)",
+   "muc": "Điều khoản trọng yếu cho nghiệp vụ XNK",
+   "noi_dung": "| Điều khoản | Nội dung chính & ngưỡng số bắt buộc | Ghi chú áp dụng |\n|---|---|---|\n| **Điều 4 (Khoản 2)** | Cơ quan cấp C/O mẫu `UAE-VN` tại Việt Nam | Đã sửa đổi bởi Điều 20 `[[sources/26-2026-tt-bct]]` (hiệu lực `29/05/2026`): giao **Ủy ban nhân dân cấp tỉnh** |\n| **Điều 7** | Tiêu chí xuất xứ chung: chuyển đổi nhóm (`CTH`) hoặc **Hàm lượng giá trị định lượng (`QVC >= 35%`)** theo giá xuất xưởng:<br>`QVC = (Ex-Works - V.N.M) / Ex-Works × 100%` | Ngưỡng hàm lượng giá trị `>= 35%` tính theo giá xuất xưởng (`Ex-Works`), thấp hơn ngưỡng 40% phổ biến ở nhiều FTA khác |\n| **Điều 10** | **Tỷ lệ không đáng kể (`De Minimis`):** **`20%`** giá xuất xưởng | Cao hơn mức 10% truyền thống — thuận lợi đáng kể cho hàng hóa có tỷ lệ nguyên liệu không xuất xứ nhỏ |\n| **Điều 18** | **Bộ hàng hóa:** trị giá thành phần không có xuất xứ không vượt quá **`20%`** giá xuất xưởng | Thống nhất ngưỡng `20%` với quy tắc `De Minimis` của CEPA-UAE |\n| **Điều 22–29** | **Chứng từ chứng nhận xuất xứ & quy trình cấp:**<br>• **C/O mẫu `UAE-VN`**<br>• **Nhà xuất khẩu bất kỳ:** tự khai báo cho lô hàng trị giá **`<= 500 USD`** áp dụng **cả hai chiều** (Điều 22)<br>• **Nhà xuất khẩu đủ điều kiện (Approved Exporter):** áp dụng đối với hàng hóa từ UAE nhập khẩu vào Việt Nam (Điều 24)<br>• **Cấp sau (`ISSUED RETROSPECTIVELY`):** trong thời hạn **`<= 01 năm`**, kèm cơ chế chuyển tiếp **`06 tháng`** kể từ ngày Hiệp định có hiệu lực (Điều 26)<br>• **Bản sao chứng thực (`Certified True Copy`):** Điều 27<br>• **C/O thay thế:** Điều 29 | Kiểm tra đúng nhóm chứng từ hợp lệ khi làm thủ tục nhập khẩu từ UAE và xuất khẩu từ Việt Nam |\n| **Điều 31** | **Hóa đơn của bên thứ ba (`non-party invoicing`)** | Chấp nhận hóa đơn do bên không phải Nước thành viên CEPA phát hành |\n| **Điều 33** | **Kiểm tra, xác minh xuất xứ:** thời hạn tối đa **`06 tháng`** | Rút ngắn hơn mốc 10 tháng của EVFTA/VIFTA |\n| **Điều 34** | **Lưu giữ hồ sơ, chứng từ xuất xứ:** tối thiểu **`05 năm`** | Bảo đảm truy xuất hồ sơ hậu kiểm 5 năm |\n| **Điều 36 (Khoản 2–3)** | **Hiệu lực hồi tố từ `03/02/2026`:**<br>• Cấp sau C/O mẫu `UAE-VN` cho hàng hóa xuất khẩu kể từ ngày **`03/02/2026`**<br>• Cơ quan hải quan chấp nhận chứng từ để hưởng thuế ưu đãi CEPA đối với tờ khai nhập khẩu đăng ký từ ngày **`03/02/2026`** | Dù Thông tư ký và có hiệu lực từ `05/05/2026`, mốc hưởng ưu đãi thực tế tính từ `03/02/2026` |",
+   "tags": [
+    "xuat-xu",
+    "cepa-uae",
+    "uae",
+    "hs-2022",
+    "fta",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "24-2026-tt-bct#5",
+   "slug": "24-2026-tt-bct",
+   "duong_dan": "wiki/sources/24-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 24/2026/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định CEPA (Việt Nam – UAE)",
+   "muc": "Tình trạng hiệu lực & Liên kết văn bản",
+   "noi_dung": "- **Tình trạng hiện hành:** `CON_HIEU_LUC`.\n- **Văn bản sửa đổi trực tiếp:** `[[sources/26-2026-tt-bct]]` (Điều 20 sửa đổi Khoản 2 Điều 4 về cơ quan cấp C/O, hiệu lực `29/05/2026`).\n- **Khung pháp lý & nghiệp vụ liên quan:** `[[sources/143-2026-nd-cp]]` (biểu thuế nhập khẩu ưu đãi đặc biệt Việt Nam – UAE), `[[sources/31-2018-nd-cp]]`, `[[sources/33-2023-tt-btc]]`, `[[sources/467-qd-chq-2025]]` và `[[sources/1828-qd-chq-2026]]`.",
+   "tags": [
+    "xuat-xu",
+    "cepa-uae",
+    "uae",
+    "hs-2022",
+    "fta",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "24-2026-tt-bct#6",
+   "slug": "24-2026-tt-bct",
+   "duong_dan": "wiki/sources/24-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 24/2026/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định CEPA (Việt Nam – UAE)",
+   "muc": "Nguồn gốc & Kiểm chứng tệp gốc",
+   "noi_dung": "- **Tệp PDF gốc:** `raw/download/datafiles.chinhphu.vn/24-2026-tt-bct.pdf` (`8.942.402` bytes, `31` trang, SHA-256 `380e8116f94078ebc35f890722ec915752596dd82fa0e1570b918a97a6b74bfc`).\n- **Tệp OCR gốc:** `raw/ocr/24-2026-tt-bct.ocr.txt`.\n- **Dữ liệu điều khoản:** `data/dieu-khoan-day-du/24-2026-tt-bct.dieu.jsonl` (`36` Điều đầy đủ).",
+   "tags": [
+    "xuat-xu",
+    "cepa-uae",
+    "uae",
+    "hs-2022",
+    "fta",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "24-2026-tt-bct#7",
+   "slug": "24-2026-tt-bct",
+   "duong_dan": "wiki/sources/24-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 24/2026/TT-BCT — Quy tắc xuất xứ hàng hóa trong Hiệp định CEPA (Việt Nam – UAE)",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/xuat-xu-fta]]\n- [[concepts/quy-tac-xuat-xu]]\n- [[concepts/co-quan-dau-moi-fta]]\n- [[sources/26-2026-tt-bct]]\n- [[sources/143-2026-nd-cp]]\n- [[sources/31-2018-nd-cp]]\n- [[sources/33-2023-tt-btc]]\n- [[sources/1828-qd-chq-2026]]",
+   "tags": [
+    "xuat-xu",
+    "cepa-uae",
+    "uae",
+    "hs-2022",
+    "fta",
+    "bct"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
@@ -110929,6 +112480,161 @@
     "thue-xk-nk",
     "chuong-98",
     "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "26-2023-qh15#1",
+   "slug": "26-2023-qh15",
+   "duong_dan": "wiki/sources/26-2023-qh15.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật Căn cước 26/2023/QH15",
+   "muc": "",
+   "noi_dung": "# Luật Căn cước 26/2023/QH15\n\n> **Loại văn bản:** Luật (NGUON_A — Quốc hội ban hành)\n> **Tóm tắt 1 dòng:** Quy định về Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu căn cước, thẻ căn cước, căn cước điện tử, số định danh cá nhân 12 chữ số và quy định chuyển tiếp thay thế Chứng minh nhân dân từ sau ngày 31/12/2024.",
+   "tags": [
+    "can-cuoc",
+    "dinh-danh-ca-nhan",
+    "dien-tu",
+    "luat",
+    "qh15"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "26/2023/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=209628"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "26-2023-qh15#2",
+   "slug": "26-2023-qh15",
+   "duong_dan": "wiki/sources/26-2023-qh15.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật Căn cước 26/2023/QH15",
+   "muc": "Thông tin pháp lý",
+   "noi_dung": "| Thuộc tính | Giá trị xác minh từ nguồn gốc |\n|---|---|\n| **Số hiệu** | `26/2023/QH15` |\n| **Cơ quan ban hành** | Quốc hội nước CHXHCN Việt Nam (Chủ tịch Quốc hội Vương Đình Huệ ký chứng thực) |\n| **Ngày thông qua** | `27/11/2023` |\n| **Ngày có hiệu lực** | `01/07/2024` (riêng Khoản 3 Điều 46 có hiệu lực từ `15/01/2024`) |\n| **Tình trạng hiệu lực** | `CON_HIEU_LUC` |\n| **Văn bản được thay thế** | Thay thế Luật Căn cước công dân `59-2014-qh13` (đã hết hiệu lực từ `01/07/2024`, trước đó được sửa đổi bởi `68-2020-qh14`) |\n| **Cấu trúc văn bản** | **7 Chương, 46 Điều** (`Điều 1` đến `Điều 46`) |\n| **Nguồn điều khoản đầy đủ** | `data/dieu-khoan-day-du/26-2023-qh15.dieu.jsonl` (đối chiếu 46 Điều nguyên văn) |",
+   "tags": [
+    "can-cuoc",
+    "dinh-danh-ca-nhan",
+    "dien-tu",
+    "luat",
+    "qh15"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "26/2023/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=209628"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "26-2023-qh15#3",
+   "slug": "26-2023-qh15",
+   "duong_dan": "wiki/sources/26-2023-qh15.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật Căn cước 26/2023/QH15",
+   "muc": "Cấu trúc 7 Chương, 46 Điều",
+   "noi_dung": "- **Chương I — Quy định chung (Điều 1–7):** Phạm vi điều chỉnh, đối tượng áp dụng, giải thích từ ngữ và nguyên tắc quản lý căn cước.\n- **Chương II — Cơ sở dữ liệu quốc gia về dân cư, Cơ sở dữ liệu căn cước (Điều 8–17):** Xây dựng, thu thập, cập nhật, kết nối, chia sẻ dữ liệu và quy định **số định danh cá nhân** (`Điều 12`).\n- **Chương III — Thẻ căn cước, Giấy chứng nhận căn cước (Điều 18–30):** Nội dung thể hiện trên thẻ căn cước, giá trị sử dụng, người được cấp, độ tuổi cấp đổi, trình tự thủ tục và thời hạn cấp.\n- **Chương IV — Căn cước điện tử (Điều 31–34):** Khởi tạo, giá trị sử dụng, khóa và mở khóa căn cước điện tử.\n- **Chương V — Bảo đảm điều kiện cho hoạt động quản lý căn cước, Cơ sở dữ liệu quốc gia về dân cư và Cơ sở dữ liệu căn cước (Điều 35–39).**\n- **Chương VI — Quản lý nhà nước về căn cước, Cơ sở dữ liệu quốc gia về dân cư và Cơ sở dữ liệu căn cước (Điều 40–43).**\n- **Chương VII — Điều khoản thi hành (Điều 44–46):** Sửa đổi ngành, nghề đầu tư kinh doanh có điều kiện và quy định chuyển tiếp.",
+   "tags": [
+    "can-cuoc",
+    "dinh-danh-ca-nhan",
+    "dien-tu",
+    "luat",
+    "qh15"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "26-2023-qh15#4",
+   "slug": "26-2023-qh15",
+   "duong_dan": "wiki/sources/26-2023-qh15.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật Căn cước 26/2023/QH15",
+   "muc": "Điều khoản trọng yếu & Tác động đến hồ sơ XNK / Thủ tục hành chính",
+   "noi_dung": "| Điều khoản | Nội dung chính & ngưỡng số bắt buộc | Ghi chú áp dụng |\n|---|---|---|\n| **Điều 12** | **Số định danh cá nhân** là dãy số tự nhiên gồm **`12` chữ số** do Cơ sở dữ liệu quốc gia về dân cư xác lập cho mỗi công dân Việt Nam | Là mã định danh xuyên suốt trong các hệ thống thủ tục hành chính và định danh cá nhân |\n| **Điều 18–26** | **Thẻ căn cước mới:**<br>• Độ tuổi thực hiện thủ tục cấp đổi thẻ căn cước: đủ **`14`**, **`25`**, **`40`** và **`60` tuổi**<br>• Thời hạn cấp, cấp đổi, cấp lại thẻ căn cước: trong **`07 ngày làm việc`** kể từ ngày nhận đủ hồ sơ | Thay đổi tên gọi từ \"Căn cước công dân\" sang \"Thẻ căn cước\" theo mẫu mới |\n| **Điều 20 (Khoản 3)** | Cơ quan, tổ chức, cá nhân **không được yêu cầu người dân xuất trình giấy tờ, thông tin đã được tích hợp** vào thẻ căn cước hoặc căn cước điện tử | Giảm thành phần giấy tờ bản sao khi thông tin đã đồng bộ trên hệ thống định danh |\n| **Điều 22 & Điều 31–33** | Quy định **tích hợp thông tin** vào thẻ căn cước (`Điều 22`) và giá trị pháp lý của **căn cước điện tử** (`Điều 31–33`) | Căn cước điện tử có giá trị chứng minh về căn cước và thông tin tích hợp khi thực hiện thủ tục hành chính |\n| **Điều 44** | Sửa đổi điểm `131` Phụ lục IV của Luật Đầu tư `61-2020-qh14` thành ngành, nghề: **\"kinh doanh dịch vụ xác thực điện tử\"** | Cập nhật danh mục ngành, nghề đầu tư kinh doanh có điều kiện tương thích với dịch vụ định danh điện tử |\n| **Điều 46** | **Quy định chuyển tiếp:**<br>• Thẻ Căn cước công dân đã cấp trước ngày `01/07/2024` có giá trị sử dụng đến hết thời hạn in trên thẻ<br>• Chứng minh nhân dân (CMND) còn hạn sử dụng sau ngày `31/12/2024` chỉ có giá trị sử dụng đến hết ngày **`31/12/2024`**<br>• Thẻ CCCD, CMND hết hạn từ `15/01/2024` đến trước `30/06/2024` tiếp tục có giá trị đến hết ngày **`30/06/2024`** (Khoản 3 có hiệu lực từ `15/01/2024`)<br>• **Khoản 4:** các văn bản đã ban hành trước đó sử dụng thông tin từ CMND, CCCD tiếp tục có giá trị sử dụng theo quy chiếu sang thẻ căn cước | Áp dụng trực tiếp khi đối chiếu hồ sơ cá nhân/người đại diện trong các văn bản XNK cũ như hồ sơ bảo vệ quyền SHTT (`[[sources/13-2020-tt-btc]]`) hoặc hồ sơ đăng ký tem điện tử (`[[sources/23-2021-tt-btc]]`) |",
+   "tags": [
+    "can-cuoc",
+    "dinh-danh-ca-nhan",
+    "dien-tu",
+    "luat",
+    "qh15"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "26-2023-qh15#5",
+   "slug": "26-2023-qh15",
+   "duong_dan": "wiki/sources/26-2023-qh15.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật Căn cước 26/2023/QH15",
+   "muc": "Tình trạng hiệu lực & Liên kết văn bản",
+   "noi_dung": "- **Tình trạng hiện hành:** `CON_HIEU_LUC` (hiệu lực chung từ `01/07/2024`; Khoản 3 Điều 46 từ `15/01/2024`).\n- **Liên kết nghiệp vụ trong kho wiki:** Gắn với việc quy chiếu giấy tờ cá nhân theo Khoản 4 Điều 46 tại các thủ tục hải quan (`[[concepts/thu-tuc-hai-quan-xnk]]`), đăng ký tem điện tử (`[[sources/23-2021-tt-btc]]`), nộp đơn bảo vệ quyền SHTT (`[[sources/13-2020-tt-btc]]`) và kiểm tra hiệu lực quy chiếu văn bản (`[[concepts/doc-tinh-trang-hieu-luc]]`).",
+   "tags": [
+    "can-cuoc",
+    "dinh-danh-ca-nhan",
+    "dien-tu",
+    "luat",
+    "qh15"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "26-2023-qh15#6",
+   "slug": "26-2023-qh15",
+   "duong_dan": "wiki/sources/26-2023-qh15.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật Căn cước 26/2023/QH15",
+   "muc": "Nguồn gốc & Kiểm chứng tệp gốc",
+   "noi_dung": "- **Tệp PDF gốc:** `raw/download/datafiles.chinhphu.vn/26-2023-qh15.pdf` (`561.074` bytes, `30` trang, SHA-256 `8dc5ff166e941a70379516d69e3f4798f5ec859735e2e18b8bad86e831401a13`).\n- **Dữ liệu điều khoản:** `data/dieu-khoan-day-du/26-2023-qh15.dieu.jsonl` (`46` Điều đầy đủ).",
+   "tags": [
+    "can-cuoc",
+    "dinh-danh-ca-nhan",
+    "dien-tu",
+    "luat",
+    "qh15"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "26-2023-qh15#7",
+   "slug": "26-2023-qh15",
+   "duong_dan": "wiki/sources/26-2023-qh15.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật Căn cước 26/2023/QH15",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[concepts/doc-tinh-trang-hieu-luc]]\n- [[sources/13-2020-tt-btc]]\n- [[sources/23-2021-tt-btc]]",
+   "tags": [
+    "can-cuoc",
+    "dinh-danh-ca-nhan",
+    "dien-tu",
+    "luat",
+    "qh15"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
@@ -125261,6 +126967,200 @@
     "duoc",
     "co-truyen",
     "bao-che"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "32-2022-tt-bct#1",
+   "slug": "32-2022-tt-bct",
+   "duong_dan": "wiki/sources/32-2022-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 32/2022/TT-BCT — Sửa đổi Thông tư 05/2022/TT-BCT về RCEP sang HS 2022",
+   "muc": "",
+   "noi_dung": "# Thông tư 32/2022/TT-BCT — Sửa đổi Thông tư 05/2022/TT-BCT về RCEP sang HS 2022\n\n> **Loại văn bản:** Thông tư (NGUON_A — BCT ban hành)\n> **Tóm tắt 1 dòng:** Sửa đổi, bổ sung Điều 4 Thông tư 05/2022/TT-BCT để cập nhật Quy tắc cụ thể mặt hàng (PSR) RCEP sang Phiên bản HS 2022 và thay thế mẫu C/O mẫu RCEP cùng Tờ khai bổ sung từ 01/01/2023.",
+   "tags": [
+    "xuat-xu",
+    "rcep",
+    "hs-2022",
+    "sua-doi",
+    "fta",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "32/2022/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206947"
+    },
+    {
+     "so_hieu": "05/2022/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-04-04",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205405"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "32-2022-tt-bct#2",
+   "slug": "32-2022-tt-bct",
+   "duong_dan": "wiki/sources/32-2022-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 32/2022/TT-BCT — Sửa đổi Thông tư 05/2022/TT-BCT về RCEP sang HS 2022",
+   "muc": "Thông tin pháp lý",
+   "noi_dung": "| Thuộc tính | Giá trị xác minh từ nguồn gốc |\n|---|---|\n| **Số hiệu** | `32/2022/TT-BCT` |\n| **Cơ quan ban hành** | Bộ Công Thương (Thứ trưởng Trần Quốc Khánh ký) |\n| **Ngày ban hành** | `18/11/2022` |\n| **Ngày có hiệu lực** | `01/01/2023` |\n| **Tình trạng hiệu lực** | `CON_HIEU_LUC` |\n| **Văn bản được sửa đổi** | Sửa đổi, bổ sung Điều 4 `[[sources/05-2022-tt-bct]]` (`05/2022/TT-BCT`) |\n| **Văn bản căn cứ hướng dẫn** | `[[sources/31-2018-nd-cp]]` |\n| **Cấu trúc văn bản** | **2 Điều** và **2 Phụ lục** (`Phụ lục I` gồm 230 trang PSR theo HS 2022; `Phụ lục II` Mẫu C/O và Tờ khai bổ sung) |\n| **Nguồn điều khoản đầy đủ** | `data/dieu-khoan-day-du/32-2022-tt-bct.dieu.jsonl` (đối chiếu 2 Điều nguyên văn) |",
+   "tags": [
+    "xuat-xu",
+    "rcep",
+    "hs-2022",
+    "sua-doi",
+    "fta",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "32/2022/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206947"
+    },
+    {
+     "so_hieu": "05/2022/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-04-04",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205405"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "32-2022-tt-bct#3",
+   "slug": "32-2022-tt-bct",
+   "duong_dan": "wiki/sources/32-2022-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 32/2022/TT-BCT — Sửa đổi Thông tư 05/2022/TT-BCT về RCEP sang HS 2022",
+   "muc": "Nội dung sửa đổi, bổ sung trọng yếu",
+   "noi_dung": "### Điều 1 — Sửa đổi, bổ sung Điều 4 Thông tư 05/2022/TT-BCT\n\n1. **Khoản 1 Điều 1 (Thay thế Phụ lục I — Quy tắc cụ thể mặt hàng RCEP):**\n   - Sửa đổi, bổ sung điểm a Khoản 1 Điều 4 `[[sources/05-2022-tt-bct]]`, thay thế Phụ lục I cũ bằng **Phụ lục I mới** xây dựng trên cơ sở **Phiên bản HS 2022**.\n   - Các ký hiệu tiêu chí xuất xứ sử dụng trong Phụ lục I (230 trang PDF gốc): `RVC40`, `CC`, `CTH`, `CTSH`, `WO`, `CR` (phản ứng hóa học).\n2. **Khoản 2 Điều 1 (Thay thế Phụ lục III — Mẫu C/O và Tờ khai bổ sung):**\n   - Sửa đổi, bổ sung điểm c Khoản 1 Điều 4 `[[sources/05-2022-tt-bct]]`, thay thế Phụ lục III của Thông tư `05/2022/TT-BCT` bằng **Phụ lục II** ban hành kèm theo Thông tư `32/2022/TT-BCT` (gồm Mẫu C/O mẫu RCEP và Mẫu Tờ khai bổ sung C/O mẫu RCEP cập nhật).\n\n### Điều 2 — Điều khoản thi hành\n\n- Có hiệu lực thi hành kể từ ngày **`01/01/2023`**.\n- Quy định nguyên tắc áp dụng chuyển dẫn: trường hợp các văn bản dẫn chiếu trong Thông tư được sửa đổi, bổ sung hoặc thay thế thì thực hiện theo văn bản mới được sửa đổi, bổ sung hoặc thay thế đó.",
+   "tags": [
+    "xuat-xu",
+    "rcep",
+    "hs-2022",
+    "sua-doi",
+    "fta",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "05/2022/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-04-04",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205405"
+    },
+    {
+     "so_hieu": "32/2022/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206947"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "32-2022-tt-bct#4",
+   "slug": "32-2022-tt-bct",
+   "duong_dan": "wiki/sources/32-2022-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 32/2022/TT-BCT — Sửa đổi Thông tư 05/2022/TT-BCT về RCEP sang HS 2022",
+   "muc": "Tác động thực tế đối với khai báo xuất xứ RCEP",
+   "noi_dung": "- Mọi lô hàng xuất nhập khẩu áp dụng ưu đãi RCEP phát sinh từ `01/01/2023` phải tra cứu tiêu chí PSR (ví dụ `WO`, `CC`, `CTH`, `CTSH`, `RVC40`, `CR`) theo **Phụ lục I bản HS 2022** của `32/2022/TT-BCT` thay cho Phụ lục I ban hành kèm `[[sources/05-2022-tt-bct]]`, đồng thời bảo đảm sử dụng mẫu C/O/tờ khai bổ sung đúng cập nhật tại Phụ lục II.\n- Các quy tắc chung về `RVC` (Điều 8), `DVC >= 20%` với Phụ lục IV (Điều 9), `De Minimis` (Điều 11), `ISSUED RETROACTIVELY` (Điều 21), ngưỡng miễn `200 USD` (Điều 25) và lưu hồ sơ `3 năm` (Điều 30) vẫn áp dụng nguyên văn theo `[[sources/05-2022-tt-bct]]`.",
+   "tags": [
+    "xuat-xu",
+    "rcep",
+    "hs-2022",
+    "sua-doi",
+    "fta",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "32/2022/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206947"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "32-2022-tt-bct#5",
+   "slug": "32-2022-tt-bct",
+   "duong_dan": "wiki/sources/32-2022-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 32/2022/TT-BCT — Sửa đổi Thông tư 05/2022/TT-BCT về RCEP sang HS 2022",
+   "muc": "Nguồn gốc & Kiểm chứng tệp gốc",
+   "noi_dung": "- **Tệp PDF phần lời Thông tư:** `raw/download/moit.gov.vn/32-2022-tt-bct.pdf` (`31.889` bytes, `2` trang, SHA-256 `7374dcc6a069bb54196a811f936d0a9dcc3c969a496381f20aece3382683538f`).\n- **Tệp văn bản trích xuất:** `raw/download/moit.gov.vn/32-2022-tt-bct-body.txt`.\n- **Tệp PDF Phụ lục I (PSR HS 2022):** `raw/download/moit.gov.vn/32-2022-tt-bct-phu-luc-1.pdf` (`3.021.874` bytes, `230` trang, SHA-256 `d363e8a442c76dd6083bc296f7ef3725ae7309f34067bb83cdf87c85e917ad04`).\n- **Dữ liệu điều khoản:** `data/dieu-khoan-day-du/32-2022-tt-bct.dieu.jsonl` (`2` Điều đầy đủ).",
+   "tags": [
+    "xuat-xu",
+    "rcep",
+    "hs-2022",
+    "sua-doi",
+    "fta",
+    "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "32-2022-tt-bct#6",
+   "slug": "32-2022-tt-bct",
+   "duong_dan": "wiki/sources/32-2022-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 32/2022/TT-BCT — Sửa đổi Thông tư 05/2022/TT-BCT về RCEP sang HS 2022",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/rcep]]\n- [[concepts/xuat-xu-fta]]\n- [[concepts/quy-tac-xuat-xu]]\n- [[sources/05-2022-tt-bct]]\n- [[sources/31-2018-nd-cp]]\n- [[sources/129-2022-nd-cp]]",
+   "tags": [
+    "xuat-xu",
+    "rcep",
+    "hs-2022",
+    "sua-doi",
+    "fta",
+    "bct"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
