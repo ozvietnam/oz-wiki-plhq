@@ -10,7 +10,9 @@ import { pathToFileURL } from 'node:url';
 import { napSo, ROOT } from './lib/registry.mjs';
 
 const RE_SHA256 = /^[0-9a-f]{64}$/i;
-const RE_CONG_BAO_HEADER = /^\s*CÔNG BÁO\/Số[^\r\n]*(?:\r?\n+\s*\d{1,4}\s*(?=\r?\n|$))?/gim;
+const RE_CONG_BAO_HEADER = /^(?:[ \t]*\d{1,4}[ \t]*(?:\r?\n)+)?[ \t]*CÔNG BÁO\/Số[^\r\n]*(?:(?:\r?\n)+[ \t]*\d{1,4}[ \t]*(?=\r?\n|$))?/gim;
+// Giữ tương thích lùi cho các tệp Công báo đã trích trên main trước khi gộp xóa số trang đứng trước CÔNG BÁO/Số.
+const RE_CONG_BAO_HEADER_CHI_DONG = /^\s*CÔNG BÁO\/Số[^\r\n]*(?:\r?\n+\s*\d{1,4}\s*(?=\r?\n|$))?/gim;
 const MAX_PDFTOTEXT_BUFFER = 64 * 1024 * 1024;
 const NGUONG_KY_TU_LOP_CHU = 50;
 
@@ -44,6 +46,10 @@ function tachTrang(rawText) {
 
 function boHeaderCongBaoDauTrang(pageText) {
   return String(pageText ?? '').replace(RE_CONG_BAO_HEADER, '');
+}
+
+function boHeaderCongBaoChiDong(pageText) {
+  return String(pageText ?? '').replace(RE_CONG_BAO_HEADER_CHI_DONG, '');
 }
 
 function layDanhSachToanVan(d, root) {
@@ -133,11 +139,13 @@ function taoMucLoi(d, it, msg) {
   };
 }
 
+function khopTrongLat(pageNorms, start, end, normNoiDung) {
+  return pageNorms.slice(start, end).filter(Boolean).join(' ').includes(normNoiDung);
+}
+
 function khopTrongCuaSo(normPages, cleanNormPages, start, end, normNoiDung) {
-  const normSlice = normPages.slice(start, end).filter(Boolean).join(' ');
-  if (normSlice.includes(normNoiDung)) return true;
-  const cleanNormSlice = cleanNormPages.slice(start, end).filter(Boolean).join(' ');
-  return cleanNormSlice.includes(normNoiDung);
+  return khopTrongLat(normPages, start, end, normNoiDung)
+    || khopTrongLat(cleanNormPages, start, end, normNoiDung);
 }
 
 function layNormPagesRaw(docRes) {
@@ -149,10 +157,27 @@ function layNormPagesRaw(docRes) {
       return null;
     }
     const rawPages = tachTrang(rawOut);
+    docRes._rawPages = rawPages;
     docRes._normPagesRaw = rawPages.map((p) => chuanHoaKhopNguyenVan(p));
     docRes._cleanNormPagesRaw = rawPages.map((p) => chuanHoaKhopNguyenVan(boHeaderCongBaoDauTrang(p)));
   }
-  return docRes._normPagesRaw === false ? null : { norm: docRes._normPagesRaw, clean: docRes._cleanNormPagesRaw };
+  return docRes._normPagesRaw === false
+    ? null
+    : { norm: docRes._normPagesRaw, clean: docRes._cleanNormPagesRaw, pages: docRes._rawPages };
+}
+
+function layLegacyNormPages(docRes) {
+  if (!docRes._legacyNormPages) {
+    docRes._legacyNormPages = docRes.pages.map((p) => chuanHoaKhopNguyenVan(boHeaderCongBaoChiDong(p)));
+  }
+  return docRes._legacyNormPages;
+}
+
+function layLegacyNormPagesRaw(docRes, raw) {
+  if (!docRes._legacyNormPagesRaw) {
+    docRes._legacyNormPagesRaw = raw.pages.map((p) => chuanHoaKhopNguyenVan(boHeaderCongBaoChiDong(p)));
+  }
+  return docRes._legacyNormPagesRaw;
 }
 
 function kiemTraKhopTrenTaiLieu(docRes, it, normNoiDung) {
@@ -175,6 +200,10 @@ function kiemTraKhopTrenTaiLieu(docRes, it, normNoiDung) {
     if (khopTrongCuaSo(docRes._normPages, docRes._cleanNormPages, start, end, normNoiDung)) return { ok: true };
     const raw = layNormPagesRaw(docRes);
     if (raw && khopTrongCuaSo(raw.norm, raw.clean, start, end, normNoiDung)) return { ok: true, cheDo: 'raw' };
+    if (pages.length > 1 && khopTrongLat(layLegacyNormPages(docRes), start, end, normNoiDung)) return { ok: true };
+    if (raw && raw.pages.length > 1 && khopTrongLat(layLegacyNormPagesRaw(docRes, raw), start, end, normNoiDung)) {
+      return { ok: true, cheDo: 'raw' };
+    }
     return {
       ok: false,
       reason: `không khớp nguyên văn tại trang_pdf=${p} (đã kiểm trang ${start + 1}..${end}, layout và -raw)`,
@@ -193,6 +222,14 @@ function kiemTraKhopTrenTaiLieu(docRes, it, normNoiDung) {
     const normRawOut = raw.norm.filter(Boolean).join(' ');
     if (normRawOut.includes(normNoiDung)) return { ok: true, cheDo: 'raw' };
     if (pages.length > 1 && raw.clean.filter(Boolean).join(' ').includes(normNoiDung)) return { ok: true, cheDo: 'raw' };
+  }
+  if (pages.length > 1) {
+    const legacyOut = layLegacyNormPages(docRes).filter(Boolean).join(' ');
+    if (legacyOut.includes(normNoiDung)) return { ok: true };
+    if (raw && raw.pages.length > 1) {
+      const legacyRawOut = layLegacyNormPagesRaw(docRes, raw).filter(Boolean).join(' ');
+      if (legacyRawOut.includes(normNoiDung)) return { ok: true, cheDo: 'raw' };
+    }
   }
   return { ok: false, reason: 'không khớp nguyên văn trong toàn bộ văn bản (layout và -raw)' };
 }

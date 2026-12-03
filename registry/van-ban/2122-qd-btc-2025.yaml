@@ -30,4 +30,6 @@ xac_minh:
       noi_dung: 'Có hiệu lực từ ngày ký ban hành (24-06-2025); sửa đổi Quyết định 1463/QĐ-BTC ngày 22-07-2022.'
       sha256_pdf: 758c0f15771f43e233ee9bcfc7aef1e451a46a99a3b4e2da259f6c360f61eda0
 ghi_chu: 'Công bố TTHC về tem điện tử rượu và thuốc lá nhập khẩu/sản xuất trong nước theo TT 31/2025/TT-BTC (bản gốc ký ngày 24-06-2025, mục tin Cổng Hải quan ghi 25-06-2025).'
-toan_van: raw/download/files.customs.gov.vn/2122-qd-btc-2025.pdf
+toan_van:
+  - raw/download/files.customs.gov.vn/2122-qd-btc-2025.pdf
+  - raw/ocr/2122-qd-btc-2025.ocr.txt

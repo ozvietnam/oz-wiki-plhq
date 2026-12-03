@@ -72,7 +72,7 @@ try {
   mkdirSync(join(r1, 'raw'), { recursive: true });
   const textPage1 = 'ĐIỀU 1. PHẠM VI\n“Hàng hóa\r\nxuất-khẩu”, nhập khẩu theo quy định tại\nLuật Hải quan số';
   const textPage2 = 'CÔNG BÁO/Số 409/Ngày 18-07-2026\n\n33\n\n54/2014/QH13 và Nghị định hướng dẫn.';
-  const textPage3 = 'Điều 2. Hiệu lực thi hành từ ngày 01 tháng 01 năm 2026.';
+  const textPage3 = '34\n\nCÔNG BÁO/Số 409/Ngày 18-07-2026\n\nĐiều 2. Hiệu lực thi hành từ ngày 01 tháng 01 năm 2026 tại điểm\n35\nnêu trên.';
   const fullTxt = `${textPage1}\f${textPage2}\f${textPage3}`;
   writeFileSync(join(r1, 'raw', 'phu-luc.md'), '# Không liên quan\n', 'utf8');
   writeFileSync(join(r1, 'raw', 'van-ban.txt'), fullTxt, 'utf8');
@@ -92,7 +92,7 @@ try {
           },
           {
             dieu: 2,
-            noi_dung: 'Hiệu lực thi hành từ ngày 01 tháng 01 năm 2026.',
+            noi_dung: 'Hiệu lực thi hành từ ngày 01 tháng 01 năm 2026 tại điểm 35 nêu trên.',
             trang_pdf: 3,
             sha256_pdf: shaTxt,
           },
@@ -100,9 +100,32 @@ try {
       },
     })],
   }, { root: r1, coPdftotext: false });
-  t('(1) khớp nguyên văn qua ngắt dòng, ngoặc cong/thẳng, hoa/thường, nối trang ±1 & toan_van mảng',
-    k1.loi.length === 0 && k1.thongKe.soDieuKhoanKhop === 2,
-    JSON.stringify(k1));
+  // Kiểm thêm ca số trang chẵn Công báo nằm giữa 2 trang liên tiếp (văn bản tách sạch số 34 trước CÔNG BÁO vẫn khớp)
+  const textEvenA = 'Điều 3. Giao Chính phủ triển khai thực hiện nghị quyết';
+  const textEvenB = '34\n\nCÔNG BÁO/Số 839 + 840/Ngày 21-7-2023\n\nvề chính sách tài khóa năm 2023.';
+  writeFileSync(join(r1, 'raw', 'cong-bao-chan.txt'), `${textEvenA}\f${textEvenB}`, 'utf8');
+  const shaEven = sha256Buf(`${textEvenA}\f${textEvenB}`);
+  const k1Even = kiemTraDieuKhoan({
+    vanBan: [taoDoc({
+      _file: 'registry/van-ban/cong-bao-chan.yaml',
+      so_hieu: '101/2023/QH15',
+      toan_van: 'raw/cong-bao-chan.txt',
+      xac_minh: {
+        muc: 'NGUON_A',
+        dieu_khoan: [
+          {
+            dieu: 3,
+            noi_dung: 'Giao Chính phủ triển khai thực hiện nghị quyết về chính sách tài khóa năm 2023.',
+            trang_pdf: 1,
+            sha256_pdf: shaEven,
+          },
+        ],
+      },
+    })],
+  }, { root: r1, coPdftotext: false });
+  t('(1) khớp nguyên văn qua ngắt dòng, ngoặc cong/thẳng, hoa/thường, nối trang ±1, bỏ số trang Công báo trước/sau header & toan_van mảng',
+    k1.loi.length === 0 && k1.thongKe.soDieuKhoanKhop === 2 && k1Even.loi.length === 0 && k1Even.thongKe.soDieuKhoanKhop === 1,
+    JSON.stringify({ k1, k1Even }));
 
   // 2. Sửa chữ / bịa nội dung → LỖI kèm so_hieu, dieu, trang_pdf
   const k2 = kiemTraDieuKhoan({
