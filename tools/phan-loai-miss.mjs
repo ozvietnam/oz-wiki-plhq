@@ -107,6 +107,32 @@ export function laIssueMiss(issue) {
   return layDanhSachNhan(issue).some((n) => /^miss$/i.test(n) || /\bmiss\b/i.test(n));
 }
 
+/**
+ * Nhận diện thẻ điều phối/luồng cố định của kho (`luong:*`) hoặc thẻ meta `#1` (`Lộ trình & cách nhận việc`)
+ * mà KHÔNG phải issue `[miss]` / `nhu-cau`, để không gom nhầm khi chạy `--all` hoặc `all_fallback`.
+ */
+export function laTheLuongCoDinh(issue) {
+  if (!issue || typeof issue !== 'object') return false;
+  if (laIssueMiss(issue)) return false;
+
+  const labels = layDanhSachNhan(issue);
+  if (labels.some((n) => /^nhu-cau$/i.test(n))) return false;
+
+  const title = String(issue?.title || '').normalize('NFC').trim();
+  if (/\[bổ sung sổ\]/i.test(title)) return false;
+
+  if (labels.some((n) => /^luong:/i.test(n))) return true;
+
+  if (
+    /^lộ trình\s*&\s*cách nhận việc\b/i.test(title) ||
+    (Number(issue?.number) === 1 && /lộ trình\s*&\s*cách nhận việc/i.test(title))
+  ) {
+    return true;
+  }
+
+  return false;
+}
+
 /** Trích mục tiêu chính sau thẻ `[miss]` trong tiêu đề nếu có dạng `[miss] <muc_tieu> — ...`. */
 function trichMucTieuTieuDeMiss(title, theoKhoa) {
   const raw = String(title || '').normalize('NFC').trim();
@@ -398,21 +424,36 @@ export function phanLoaiMiss(issues = [], so = napSo(), options = {}) {
   const vanBan = Array.isArray(so?.vanBan) ? so.vanBan : [];
   const chiMuc = taoChiMucKhoa(so);
 
-  const issueMiss = danhSach.filter(laIssueMiss);
-  let tapCanPhanLoai = danhSach;
+  const boQuaTheLuong = [];
+  const danhSachUngVien = [];
+  for (const issue of danhSach) {
+    if (laTheLuongCoDinh(issue)) {
+      boQuaTheLuong.push({
+        number: issue?.number ?? null,
+        title: String(issue?.title ?? ''),
+        labels: layDanhSachNhan(issue),
+        url: issue?.url ?? null,
+      });
+    } else {
+      danhSachUngVien.push(issue);
+    }
+  }
+
+  const issueMiss = danhSachUngVien.filter(laIssueMiss);
+  let tapCanPhanLoai = danhSachUngVien;
   let cheDoLoc = 'all';
 
   if (options.chiLocMiss === true) {
     tapCanPhanLoai = issueMiss;
     cheDoLoc = 'miss_only';
   } else if (options.chiLocMiss === false) {
-    tapCanPhanLoai = danhSach;
+    tapCanPhanLoai = danhSachUngVien;
     cheDoLoc = 'all';
   } else if (issueMiss.length > 0) {
     tapCanPhanLoai = issueMiss;
     cheDoLoc = 'miss_only';
   } else {
-    tapCanPhanLoai = danhSach;
+    tapCanPhanLoai = danhSachUngVien;
     cheDoLoc = danhSach.length === 0 ? 'empty' : 'all_fallback';
   }
 
@@ -442,10 +483,12 @@ export function phanLoaiMiss(issues = [], so = napSo(), options = {}) {
     che_do_loc: cheDoLoc,
     tong_issue_mo: danhSach.length,
     tong_issue_miss: issueMiss.length,
+    tong_bo_qua_the_luong: boQuaTheLuong.length,
     tong_da_phan_loai: chiTiet.length,
     tong_van_ban_trong_so: vanBan.length,
     thong_ke: thongKe,
     theo_nhom: theoNhom,
+    bo_qua_the_luong: boQuaTheLuong,
     chi_tiet: chiTiet,
   };
 }
@@ -468,6 +511,7 @@ export function veBaoCaoMissMarkdown(ketQua) {
   const ngay = ketQua?.ngay || homNay();
   const tongMo = Number(ketQua?.tong_issue_mo ?? 0);
   const tongMiss = Number(ketQua?.tong_issue_miss ?? 0);
+  const tongBoQuaLuong = Number(ketQua?.tong_bo_qua_the_luong ?? (ketQua?.bo_qua_the_luong?.length || 0));
   const tongPhanLoai = Number(ketQua?.tong_da_phan_loai ?? 0);
   const tongVanBan = Number(ketQua?.tong_van_ban_trong_so ?? 0);
   const thongKe = ketQua?.thong_ke || {};
@@ -479,6 +523,9 @@ export function veBaoCaoMissMarkdown(ketQua) {
     `- **Chế độ**: \`read-only\` (chỉ đọc, không sửa/đóng/bình luận issue trên GitHub)`,
     ...(ketQua?.nguon ? [`- **Nguồn dữ liệu**: \`${ketQua.nguon}\``] : []),
     `- **Tổng issue mở**: ${tongMo} · **Issue \`[miss]\`**: ${tongMiss} · **Đã phân loại**: ${tongPhanLoai}`,
+    ...(tongBoQuaLuong > 0
+      ? [`- **Bỏ qua thẻ điều phối/luồng cố định (\`luong:*\` / meta)**: ${tongBoQuaLuong}`]
+      : []),
     `- **Quy mô sổ văn bản**: ${tongVanBan} văn bản`,
     '',
     '| Nhóm | Mã nhóm | Số lượng | Tỉ lệ | Hành động gợi ý |',

@@ -51,6 +51,20 @@ export const TU_LOAI = [
   'biên chế',
   'thi đua',
   'khen thưởng',
+  'thầy thuốc nhân dân',
+  'thầy thuốc ưu tú',
+  'nhà giáo nhân dân',
+  'nhà giáo ưu tú',
+  'nghệ sĩ nhân dân',
+  'nghệ sĩ ưu tú',
+  'nghệ nhân nhân dân',
+  'nghệ nhân ưu tú',
+  'anh hùng lao động',
+  'anh hùng lực lượng vũ trang',
+  'xét tặng danh hiệu',
+  'phong tặng danh hiệu',
+  'truy tặng danh hiệu',
+  'danh hiệu vinh dự nhà nước',
   'quy trình vận hành liên hồ chứa',
   'trợ giúp pháp lý',
   'dữ liệu mở',
@@ -86,9 +100,9 @@ export const TU_LOAI = [
   'thư ngỏ',
 ];
 
-// Nhóm loại trừ cứng (nhân sự, lương, thời giờ lao động, đấu thầu, ngân sách, bản tin thủ tục/sự kiện PVTM):
+// Nhóm loại trừ cứng (nhân sự, lương, thời giờ lao động, danh hiệu vinh dự nhà nước, đấu thầu, ngân sách, bản tin thủ tục/sự kiện PVTM):
 // luôn loại bỏ kể cả khi tiêu đề có nhắc "nhà nhập khẩu", "xuất khẩu" hay tên cơ quan hải quan.
-const TU_LOAI_TUYET_DOI = new Set([
+export const TU_LOAI_TUYET_DOI = new Set([
   'nhân sự',
   'xếp lương',
   'chế độ làm việc',
@@ -100,6 +114,20 @@ const TU_LOAI_TUYET_DOI = new Set([
   'biên chế',
   'thi đua',
   'khen thưởng',
+  'thầy thuốc nhân dân',
+  'thầy thuốc ưu tú',
+  'nhà giáo nhân dân',
+  'nhà giáo ưu tú',
+  'nghệ sĩ nhân dân',
+  'nghệ sĩ ưu tú',
+  'nghệ nhân nhân dân',
+  'nghệ nhân ưu tú',
+  'anh hùng lao động',
+  'anh hùng lực lượng vũ trang',
+  'xét tặng danh hiệu',
+  'phong tặng danh hiệu',
+  'truy tặng danh hiệu',
+  'danh hiệu vinh dự nhà nước',
   'dự toán thu, chi ngân sách',
   'mời thầu',
   'lựa chọn nhà thầu',
@@ -538,11 +566,18 @@ export function thuocPhamVi(soHieu, moTa, opts = {}) {
     }
   }
 
+  // Chặn chữ "thuốc" bên trong cụm chức danh "thầy thuốc" đánh lừa bộ lọc dược phẩm,
+  // nhưng vẫn giữ nguyên mọi trường hợp "thuốc" độc lập khác (thuốc nhập khẩu, nguyên liệu làm thuốc, thuốc lá, thuốc nổ...).
+  const tKhongThayThuoc = t.replace(/(?<![\p{L}\p{N}])thầy\s+thuốc(?![\p{L}\p{N}])/gu, ' ');
+
   return TU_KHOA.some((k) => {
     const kw = k.normalize('NFC').toLowerCase();
     if (TU_KHOA_ASCII_RANH_GIOI.has(kw)) {
       const escaped = kw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
       return new RegExp(`(?<![\\p{L}\\p{N}])${escaped}(?![\\p{L}\\p{N}])`, 'u').test(t);
+    }
+    if (kw === 'thuốc') {
+      return tKhongThayThuoc.includes(kw);
     }
     return t.includes(kw);
   });
