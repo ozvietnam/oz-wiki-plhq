@@ -11072,7 +11072,10 @@
           "truy_cap": "2026-12-03"
         }
       ],
-      "toan_van": "raw/download/datafiles.chinhphu.vn/100-2015-qh13.pdf",
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/100-2015-qh13.pdf",
+        "raw/ocr/100-2015-qh13.ocr.txt"
+      ],
       "xac_minh": {
         "muc": "NGUON_A",
         "pham_vi": "Đã đối chiếu thẻ vanban.chinhphu.vn (docid=183216), Công báo điện tử Chính phủ (số 1263–1270 ngày 31-12-2015), toàn văn PDF ký số 100.signed_01.pdf (SHA-256 ae9befeacaf0cb2130e9f7c3b28bb1bd6547eb8ed30b83700f67e1999a83c196), 100_.pdf và Văn bản hợp nhất 135/VBHN-VPQH trên datafiles.chinhphu.vn: Quốc hội khóa XIII thông qua ngày 27-11-2015, chính thức có hiệu lực thi hành từ ngày 01-01-2018 theo Điều 1 Nghị quyết 41/2017/QH14 (sau khi lùi hiệu lực ban đầu tại Điều 426 theo Nghị quyết 144/2016/QH13), được sửa đổi, bổ sung một số điều bởi Luật 12/2017/QH14 (hiệu lực 01-01-2018), Luật 59/2024/QH15 (hiệu lực 01-01-2026) và Luật 86/2025/QH15 (hiệu lực 01-07-2025). Quy định các tội danh hình sự trọng yếu trong lĩnh vực xuất nhập khẩu, hải quan, thuế và thương mại gồm: Điều 188 (Tội buôn lậu), Điều 189 (Tội vận chuyển trái phép hàng hóa, tiền tệ qua biên giới), Điều 190 (Tội sản xuất, buôn bán hàng cấm), Điều 191 (Tội tàng trữ, vận chuyển hàng cấm), Điều 192–194 (hàng giả), Điều 200 (Tội trốn thuế), Điều 226 (Tội xâm phạm quyền sở hữu công nghiệp). Tại thời điểm đối chiếu (2026-12-03) Bộ luật đang còn hiệu lực (Quốc hội khóa XVI đã biểu quyết thông qua Bộ luật Hình sự sửa đổi ngày 20-11-2026 dự kiến có hiệu lực từ 01-03-2027, chờ công bố toàn văn trên Công báo).",
@@ -30101,12 +30104,12 @@
           {
             "dieu": 1,
             "khoan": 1,
-            "noi_dung": "Điều 1. Phạm vi điều chính và đối tượng áp dụng\n1. Phạm vi điều chỉnh\n\nThông tư này quy định về đăng ký lưu hành, khảo nghiệm, sản xuất, buôn\nbán, xuất khẩu, nhập khẩu, kiểm nghiệm, kiểm tra chất lượng, thu hồi, tiêu hủy,\nquảng cáo thuốc thú y.",
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng\n1. Phạm vi điều chỉnh\n\nThông tư này quy định về đăng ký lưu hành, khảo nghiệm, sản xuất, buôn\nbán, xuất khẩu, nhập khẩu, kiểm nghiệm, kiểm tra chất lượng, thu hồi, tiêu hủy,\nquảng cáo thuốc thú y.",
             "trang_pdf": 1
           },
           {
             "dieu": 33,
-            "noi_dung": "Điều 33. Kiểm tra nhà nước về chất lượng thuốc thú y trong sản xuất\n\n1. Cơ quan kiểm tra: Cục Thú y\n\n2. Căn cứ dé tiến hành kiểm tra\n\na) Thông tin, cảnh báo về thuốc thú y xuất khẩu không phù hợp với các\nđiều kiện quy định tại Điều 32 Luật Chất lượng sản phẩm, hàng hóa;\n\nb) Sản phẩm lưu thông trên thị trường không phù hợp với tiêu chuẩn công\nbố áp dụng, quy chuẩn kỹ thuật tương ứng thông qua việc kiêm tra, giám sát\nchất lượng sản phẩm hoặc khi có kiến nghị của cơ quan thâm quyên về chat\nlượng sản phẩm.",
+            "noi_dung": "Điều 33. Kiểm tra nhà nước về chất lượng thuốc thú y trong sản xuất\n\n1. Cơ quan kiểm tra: Cục Thú y\n\n2. Căn cứ để tiến hành kiểm tra\n\na) Thông tin, cảnh báo về thuốc thú y xuất khẩu không phù hợp với các\nđiều kiện quy định tại Điều 32 Luật Chất lượng sản phẩm, hàng hóa;\n\nb) Sản phẩm lưu thông trên thị trường không phù hợp với tiêu chuẩn công\nbố áp dụng, quy chuẩn kỹ thuật tương ứng thông qua việc kiểm tra, giám sát\nchất lượng sản phẩm hoặc khi có kiến nghị của cơ quan thẩm quyền về chất\nlượng sản phẩm.",
             "trang_pdf": 28
           },
           {
@@ -30118,7 +30121,7 @@
             "dieu": 35,
             "khoan": 2,
             "diem": "b",
-            "noi_dung": "b) Trong thời hạn 01 ngày làm việc, cơ quan kiểm tra xác nhận đơn đăng\nký kiểm tra để làm thủ tục hải quan hoặc có văn bản trả lời nếu hồ so đăng ký\nchưa đầy đủ, hợp lệ. Trường hợp không yêu cầu lay mẫu kiểm tra chat lượng, cơ\nsở nhập khẩu thuốc thú y làm thủ tục thông quan tại hải quan cửa khẩu.",
+            "noi_dung": "b) Trong thời hạn 01 ngày làm việc, cơ quan kiểm tra xác nhận đơn đăng\nký kiểm tra để làm thủ tục hải quan hoặc có văn bản trả lời nếu hồ sơ đăng ký\nchưa đầy đủ, hợp lệ. Trường hợp không yêu cầu lấy mẫu kiểm tra chất lượng, cơ\nsở nhập khẩu thuốc thú y làm thủ tục thông quan tại hải quan cửa khẩu.",
             "trang_pdf": 31
           },
           {
@@ -30133,7 +30136,7 @@
           },
           {
             "dieu": 39,
-            "noi_dung": "Điều 39. Trình tự thu hồi thuốc thú y\n\n1. Cơ quan nhà nước có thẩm quyền khi phát hiện thuốc thú y thuộc diện\nphải thu hồi theo quy định tại khoản 1 Điều 105 và khoản 1 Điều 106 của Luật\nthú y thì phải tiến hành niêm phong ngay và kiến nghị cơ quan thú y có thâm\nquyền ra quyết định thu hồi.",
+            "noi_dung": "Điều 39. Trình tự thu hồi thuốc thú y\n\n1. Cơ quan nhà nước có thẩm quyền khi phát hiện thuốc thú y thuộc diện\nphải thu hồi theo quy định tại khoản 1 Điều 105 và khoản 1 Điều 106 của Luật\nthú y thì phải tiến hành niêm phong ngay và kiến nghị cơ quan thú y có thẩm\nquyền ra quyết định thu hồi.",
             "trang_pdf": 33
           },
           {
@@ -68426,6 +68429,7 @@
       },
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/22-2026-nd-cp.pdf",
+        "raw/ocr/22-2026-nd-cp.ocr.txt",
         "wiki/sources/22-2026-nd-cp.md"
       ],
       "ghi_chu": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Tiêu chuẩn và quy chuẩn kỹ thuật.",
@@ -84946,6 +84950,7 @@
       ],
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/282-2025-nd-cp.pdf",
+        "raw/ocr/282-2025-nd-cp.ocr.txt",
         "wiki/sources/282-2025-nd-cp.md"
       ],
       "xac_minh": {
@@ -128238,7 +128243,7 @@
       ],
       "xac_minh": {
         "muc": "NGUON_A",
-        "pham_vi": "Đối chiếu thẻ vanban.chinhphu.vn (docid=167920), toàn văn PDF scan bậc A (tt-48.pdf, 86 trang, SHA-256 2c0e31125bb484961939b286b494ef0f0442660963376cffc17002d9f049473f, OCR tại raw/ocr/48-2012-tt-bnnptnt.ocr.txt), Thông tư 06/2018/TT-BNNPTNT (21-06-2018) và Thông tư 68/2026/TT-BNNMT (28-11-2026): Thứ trưởng Bùi Bá Bổng ký ngày 26-09-2012, có hiệu lực thi hành kể từ ngày 10-11-2012 (Điều 26 khoản 1; thay thế QĐ 26/2008/QĐ-BNN, QĐ 84/2008/QĐ-BNN, QĐ 121/2008/QĐ-BNN, TT 08/2010/TT-BNNPTNT, Điều 3 TT 24/2011/TT-BNNPTNT, Điều 1 TT 17/2011/TT-BNNPTNT, Điều 8 TT 19/2011/TT-BNNPTNT — chưa nạp trong sổ). Từ 06-08-2018 đã bị Thông tư 06/2018/TT-BNNPTNT sửa đổi tên/Điều 1 và bãi bỏ các quy định về lĩnh vực trồng trọt, sơ chế, khoản 2 Điều 4, Phụ lục IXB, mục III Phụ lục XI (nên tình trạng hiện là HET_HIEU_LUC_MOT_PHAN). Từ 15-01-2027 sẽ tiếp tục bị Thông tư 68/2026/TT-BNNMT bãi bỏ các quy định về chứng nhận VietGAP thủy sản (chỉ còn lại lĩnh vực chăn nuôi).",
+        "pham_vi": "Đối chiếu thẻ vanban.chinhphu.vn (docid=167920), toàn văn PDF scan bậc A (tt-48.pdf, 86 trang, SHA-256 2c0e31125bb484961939b286b494ef0f0442660963376cffc17002d9f049473f, OCR tại raw/ocr/48-2012-tt-bnnptnt.ocr.txt), Thông tư 06/2018/TT-BNNPTNT (21-06-2018) và Thông tư 68/2026/TT-BNNMT (28-11-2026): Thứ trưởng Bùi Bá Bổng ký ngày 26-09-2012, có hiệu lực thi hành kể từ ngày 10-11-2012 (Điều 26 khoản 1; thay thế QĐ 56/2008/QĐ-BNN, QĐ 84/2008/QĐ-BNN, QĐ 121/2008/QĐ-BNN, TT 08/2010/TT-BNNPTNT, Điều 3 TT 24/2011/TT-BNNPTNT, Điều 1 TT 17/2011/TT-BNNPTNT, Điều 8 TT 19/2011/TT-BNNPTNT — chưa nạp trong sổ). Từ 06-08-2018 đã bị Thông tư 06/2018/TT-BNNPTNT sửa đổi tên/Điều 1 và bãi bỏ các quy định về lĩnh vực trồng trọt, sơ chế, khoản 2 Điều 4, Phụ lục IXB, mục III Phụ lục XI (nên tình trạng hiện là HET_HIEU_LUC_MOT_PHAN). Từ 15-01-2027 sẽ tiếp tục bị Thông tư 68/2026/TT-BNNMT bãi bỏ các quy định về chứng nhận VietGAP thủy sản (chỉ còn lại lĩnh vực chăn nuôi).",
         "hieu_luc_da_doi_chieu": true,
         "ngay": "2026-12-03",
         "boi": "antigravity@ozvietnam",
@@ -128263,7 +128268,7 @@
           {
             "dieu": 18,
             "khoan": 1,
-            "noi_dung": "1. Cơ quan quản lý nhà nước có thâm quyền thực hiện việc kiểm tra, thanh tra co quan chỉ định, cơ sở sản. xuất, tổ chức chứng nhận VietGAP theo quy định của pháp luật về kiểm tra, thanh tra.",
+            "noi_dung": "1. Cơ quan quản lý nhà nước có thẩm quyền thực hiện việc kiểm tra, thanh tra cơ quan chỉ định, cơ sở sản xuất, tổ chức chứng nhận VietGAP theo quy định của pháp luật về kiểm tra, thanh tra.",
             "trang_pdf": 9
           }
         ]
@@ -128345,23 +128350,23 @@
           {
             "dieu": 1,
             "khoan": 2,
-            "noi_dung": "2. Hồ sơ, thủ tục và thâm quyền kiểm tra, cấp giấy chứng nhận an toàn thực\nphẩm đối với thực phẩm thủy sản xuất khẩu (sau đây gọi là Chứng thư) vào các thị\ntrường mà Cơ quan thẩm quyền nước nhập khẩu yêu cầu lô hàng xuất khẩu được\nkiểm tra, cấp Chứng thư của Cục Quản lý Chất lượng Nông lâm sản và Thủy sản.",
+            "noi_dung": "2. Hồ sơ, thủ tục và thẩm quyền kiểm tra, cấp giấy chứng nhận an toàn thực\nphẩm đối với thực phẩm thủy sản xuất khẩu (sau đây gọi là Chứng thư) vào các thị\ntrường mà Cơ quan thẩm quyền nước nhập khẩu yêu cầu lô hàng xuất khẩu được\nkiểm tra, cấp Chứng thư của Cục Quản lý Chất lượng Nông lâm sản và Thủy sản.",
             "trang_pdf": 2
           },
           {
             "dieu": 2,
-            "noi_dung": "Điều 2. Đối tượng áp dụng\n\n1. Đối tượng áp dụng bao gồm:\n\na) Cơ sở sản xuất, kinh doanh thực phẩm thủy sản có xuất khâu;\n\nb) Thực phẩm thủy sản xuất khẩu vào các thị trường mà Cơ quan thẩm quyền\n\nnước nhập khẩu có yêu cầu lô hàng xuất khẩu được kiểm tra, cấp Chứng thư của\nCục Quản lý Chất lượng Nông lâm sản và Thủy sản.\n\n2. Đối với các thực phẩm thủy sản xuất khẩu có yêu cầu chứng nhận kiểm dịch\ntheo quy định hiện hành, Cơ quan kiểm tra, chứng nhận nêu tại Điều 5 Thông tư\nnày thực hiện đồng thời việc kiểm tra, chứng nhận an toàn thực phẩm (ATTP) va\nkiểm dịch.\n\n3. Các trường hợp sau đây không thuộc đối tượng áp dụng của Thông tư này:\na) Cơ sở sản xuất, kinh doanh thực phẩm thủy sản chỉ tiêu thụ nội địa.\nb) Thủy sản xuất khẩu không dùng làm thực phẩm.\n\nc) Thực phẩm thủy sản xuất khẩu vào các thị trường mà Cơ quan thâm quyền\nnước nhập khâu không yêu cầu lô hàng xuất khẩu được kiểm tra, cấp Chứng thư\ncủa Cục Quản lý Chất lượng Nông lâm sản và Thủy sản.",
+            "noi_dung": "Điều 2. Đối tượng áp dụng\n\n1. Đối tượng áp dụng bao gồm:\n\na) Cơ sở sản xuất, kinh doanh thực phẩm thủy sản có xuất khẩu;\n\nb) Thực phẩm thủy sản xuất khẩu vào các thị trường mà Cơ quan thẩm quyền\n\nnước nhập khẩu có yêu cầu lô hàng xuất khẩu được kiểm tra, cấp Chứng thư của\nCục Quản lý Chất lượng Nông lâm sản và Thủy sản.\n\n2. Đối với các thực phẩm thủy sản xuất khẩu có yêu cầu chứng nhận kiểm dịch\ntheo quy định hiện hành, Cơ quan kiểm tra, chứng nhận nêu tại Điều 5 Thông tư\nnày thực hiện đồng thời việc kiểm tra, chứng nhận an toàn thực phẩm (ATTP) và\nkiểm dịch.\n\n3. Các trường hợp sau đây không thuộc đối tượng áp dụng của Thông tư này:\na) Cơ sở sản xuất, kinh doanh thực phẩm thủy sản chỉ tiêu thụ nội địa.\nb) Thủy sản xuất khẩu không dùng làm thực phẩm.\n\nc) Thực phẩm thủy sản xuất khẩu vào các thị trường mà Cơ quan thẩm quyền\nnước nhập khẩu không yêu cầu lô hàng xuất khẩu được kiểm tra, cấp Chứng thư\ncủa Cục Quản lý Chất lượng Nông lâm sản và Thủy sản.",
             "trang_pdf": 2
           },
           {
             "dieu": 23,
             "khoan": 1,
-            "noi_dung": "Điều 23. Hình thức chứng nhận đối với lô hàng xuất khẩu\n\n1. Đối với lô hàng xuất khâu được sản xuất tại Cơ sở trong Danh sách ưu tiên:\n\na) Cơ quan kiểm tra, chứng nhận cấp Chứng thư dựa trên kết quả lấy mẫu thẩm\ntra hiệu quả kiểm soát mối nguy ATTP theo thủ tục nêu tại Mục 2 Chương nay.",
+            "noi_dung": "Điều 23. Hình thức chứng nhận đối với lô hàng xuất khẩu\n\n1. Đối với lô hàng xuất khẩu được sản xuất tại Cơ sở trong Danh sách ưu tiên:\n\na) Cơ quan kiểm tra, chứng nhận cấp Chứng thư dựa trên kết quả lấy mẫu thẩm\ntra hiệu quả kiểm soát mối nguy ATTP theo thủ tục nêu tại Mục 2 Chương này.",
             "trang_pdf": 11
           },
           {
             "dieu": 24,
-            "noi_dung": "Điều 24. Yêu cầu đối với sản phẩm xuất khẩu\n\n1. Được sản xuất tại Cơ sở có tên trong danh sách các Cơ sở tham gia chương.\n\ntrình chứng nhận xuất khẩu theo từng thị trường.\n\n2. Đáp ứng các quy định về ghi nhãn các thông tin bắt buộc theo quy định của\nthị trường nhập khẩu, không làm sai lệch bản chất của hàng hoá và không vi phạm\npháp luật Việt Nam.\n\n3. Đối với sản phẩm được sơ chế, chế biến từ các Cơ sở khác nhau:\n\na) Cơ sở thực hiện công đoạn sản xuất cuối cùng (bao gói, ghi nhãn sản phẩm)\nphải có tên trong danh sách các Cơ sở tham gia chương trình chứng nhận xuất\nkhẩu theo từng thị trường; -\n\nb) Cơ sở thực hiện các công đoạn sản xuất trước đó phải đáp ứng các quy định\nvề điều kiện bảo đảm ATTP của Việt Nam và thị trường nhập khẩu tương ứng;\n\nc) Các Cơ sở tham gia sơ chế, chế biến lô hàng có văn bản cam kết cùng chịu\ntrách nhiệm thực hiện các biện pháp xử lý của Cơ quan kiểm tra, chứng nhận trong\ntrường hợp lô hang bị Cơ quan thâm quyền nước nhập khẩu cảnh báo hoặc Cơ\nquan kiểm tra, chứng nhận phát hiện có vi phạm về ATTP;",
+            "noi_dung": "Điều 24. Yêu cầu đối với sản phẩm xuất khẩu\n\n1. Được sản xuất tại Cơ sở có tên trong danh sách các Cơ sở tham gia chương\n\ntrình chứng nhận xuất khẩu theo từng thị trường.\n\n2. Đáp ứng các quy định về ghi nhãn các thông tin bắt buộc theo quy định của\nthị trường nhập khẩu, không làm sai lệch bản chất của hàng hoá và không vi phạm\npháp luật Việt Nam.\n\n3. Đối với sản phẩm được sơ chế, chế biến từ các Cơ sở khác nhau:\n\na) Cơ sở thực hiện công đoạn sản xuất cuối cùng (bao gói, ghi nhãn sản phẩm)\nphải có tên trong danh sách các Cơ sở tham gia chương trình chứng nhận xuất\nkhẩu theo từng thị trường; -\n\nb) Cơ sở thực hiện các công đoạn sản xuất trước đó phải đáp ứng các quy định\nvề điều kiện bảo đảm ATTP của Việt Nam và thị trường nhập khẩu tương ứng;\n\nc) Các Cơ sở tham gia sơ chế, chế biến lô hàng có văn bản cam kết cùng chịu\ntrách nhiệm thực hiện các biện pháp xử lý của Cơ quan kiểm tra, chứng nhận trong\ntrường hợp lô hàng bị Cơ quan thẩm quyền nước nhập khẩu cảnh báo hoặc Cơ\nquan kiểm tra, chứng nhận phát hiện có vi phạm về ATTP;",
             "trang_pdf": 12
           },
           {
@@ -128384,19 +128389,19 @@
           },
           {
             "dieu": 29,
-            "noi_dung": "Điều 29. Đăng ký kiểm tra\n1. Hồ sơ đăng ký kiểm tra cho 01 (một) lô hàng xuất khẩu bao gồm:\na) Giấy đăng ký kiểm tra theo mẫu tại Phụ lục XIII ban hành kèm theo Thông\ntư này;\nb) Bảng kê chỉ tiết lô hàng theo mẫu tại Phụ lục XIV ban hành kèm theo\nThông tư này.\n2. Thời hạn gửi hồ sơ đăng ký:\n\na) Đối với thủy sản tươi sống, ướp đá: Trong thời hạn ít nhất 03 (ba) ngày làm\nviệc trước thời điểm dự kiến xuất khẩu.\n\nb) Đối với các trường hợp khác: Trong thời hạn ít nhất 09 (chín) ngày làm việc\ntrước thời điểm dự kiến xuất khẩu.",
+            "noi_dung": "Điều 29. Đăng ký kiểm tra\n1. Hồ sơ đăng ký kiểm tra cho 01 (một) lô hàng xuất khẩu bao gồm:\na) Giấy đăng ký kiểm tra theo mẫu tại Phụ lục XIII ban hành kèm theo Thông\ntư này;\nb) Bảng kê chi tiết lô hàng theo mẫu tại Phụ lục XIV ban hành kèm theo\nThông tư này.\n2. Thời hạn gửi hồ sơ đăng ký:\n\na) Đối với thủy sản tươi sống, ướp đá: Trong thời hạn ít nhất 03 (ba) ngày làm\nviệc trước thời điểm dự kiến xuất khẩu.\n\nb) Đối với các trường hợp khác: Trong thời hạn ít nhất 09 (chín) ngày làm việc\ntrước thời điểm dự kiến xuất khẩu.",
             "trang_pdf": 15
           },
           {
             "dieu": 31,
             "khoan": 2,
-            "noi_dung": "2. Trường hợp kết quả kiểm nghiệm lô hàng không đáp ứng quy định ATTP:\n\na) Cơ quan kiểm tra, chứng nhận gửi kết quả kiểm nghiệm cho Chủ hàng trong\nthời hạn 01 (một) ngày làm việc kể từ ngày có đủ kết quả kiêm nghiệm;\n\nb) Trong, thời hạn 03 (ba) ngày ké từ ngày kết quả kiểm nghiệm được gửi cho\nChủ hàng, nếu Chủ hàng có ý kiến bằng văn bản về kết quả kiểm nghiệm, Cơ quan\nkiểm tra, chứng nhận thực hiện theo quy định tại điểm 2 mục 8 Phụ lục XV ban\nhành kèm theo Thông tư này.",
+            "noi_dung": "2. Trường hợp kết quả kiểm nghiệm lô hàng không đáp ứng quy định ATTP:\n\na) Cơ quan kiểm tra, chứng nhận gửi kết quả kiểm nghiệm cho Chủ hàng trong\nthời hạn 01 (một) ngày làm việc kể từ ngày có đủ kết quả kiểm nghiệm;\n\nb) Trong thời hạn 03 (ba) ngày kể từ ngày kết quả kiểm nghiệm được gửi cho\nChủ hàng, nếu Chủ hàng có ý kiến bằng văn bản về kết quả kiểm nghiệm, Cơ quan\nkiểm tra, chứng nhận thực hiện theo quy định tại điểm 2 mục 8 Phụ lục XV ban\nhành kèm theo Thông tư này.",
             "trang_pdf": 16
           },
           {
             "dieu": 38,
             "khoan": 1,
-            "noi_dung": "Điều 38. Chú hàng hoặc cơ sở sản xuất lô hàng xuất khẩu\n\n1. Trách nhiệm:\n\na) Đăng ký với Cơ quan kiểm tra, chứng nhận theo quy định tại Thông tư này\ndé được kiểm tra, cấp Chứng thư cho lô hàng;\n\nb) Tuân thủ các quy định về kiểm tra, lấy mẫu thâm tra hiệu quả kiểm soát mối\nnguy ATTP, mẫu kiểm nghiệm lô hàng xuất khẩu theo quy định tại Thông tư này\nvà cung cấp đầy đủ hồ sơ, tài liệu có liên quan theo yêu cầu của kiểm tra viên;\n\nc) Không làm thay đổi đặc tính của sản phẩm, thành phần lô hàng, thông tin\nghi nhãn so với nội dung đã đăng ký và được kiểm tra, cấp Chứng thu cho lô hang;",
+            "noi_dung": "Điều 38. Chủ hàng hoặc cơ sở sản xuất lô hàng xuất khẩu\n\n1. Trách nhiệm:\n\na) Đăng ký với Cơ quan kiểm tra, chứng nhận theo quy định tại Thông tư này\nđể được kiểm tra, cấp Chứng thư cho lô hàng;\n\nb) Tuân thủ các quy định về kiểm tra, lấy mẫu thẩm tra hiệu quả kiểm soát mối\nnguy ATTP, mẫu kiểm nghiệm lô hàng xuất khẩu theo quy định tại Thông tư này\nvà cung cấp đầy đủ hồ sơ, tài liệu có liên quan theo yêu cầu của kiểm tra viên;\n\nc) Không làm thay đổi đặc tính của sản phẩm, thành phần lô hàng, thông tin\nghi nhãn so với nội dung đã đăng ký và được kiểm tra, cấp Chứng thư cho lô hàng;",
             "trang_pdf": 19
           },
           {
@@ -139962,7 +139967,10 @@
         "boi": "antigravity@ozvietnam"
       },
       "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#828). Hướng dẫn chi tiết kinh doanh thuốc lá (bao gồm nhập khẩu nguyên liệu thuốc lá, giấy cuốn điếu thuốc lá và máy móc chuyên ngành thuốc lá).",
-      "toan_van": "raw/download/moit.gov.vn/57-2018-tt-bct.pdf",
+      "toan_van": [
+        "raw/download/moit.gov.vn/57-2018-tt-bct.pdf",
+        "raw/ocr/57-2018-tt-bct.ocr.txt"
+      ],
       "slug": "57-2018-tt-bct",
       "van": "449a77b32a14175b1536480b9a367cf3e3008a5df8d85736a28ee7c2243e935a",
       "bac_nguon_cao_nhat": "A",
