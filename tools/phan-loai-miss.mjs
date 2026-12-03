@@ -108,26 +108,39 @@ export function laIssueMiss(issue) {
 }
 
 /**
- * Nhận diện thẻ điều phối/luồng cố định của kho (`luong:*`) hoặc thẻ meta `#1` (`Lộ trình & cách nhận việc`)
- * mà KHÔNG phải issue `[miss]` / `nhu-cau`, để không gom nhầm khi chạy `--all` hoặc `all_fallback`.
+ * Nhận diện thẻ điều phối/luồng cố định của kho (thẻ meta `#1`, thẻ báo cáo `(tự động)` hoặc thẻ epic mở đầu theo tên luồng cố định kèm `luong:*`)
+ * mà KHÔNG phải issue `[miss]`, `[radar]`, mẫu báo cáo cộng đồng hay câu hỏi tra cứu văn bản/nghiệp vụ cụ thể,
+ * để không gom nhầm khi chạy `--all` hoặc `all_fallback`.
  */
 export function laTheLuongCoDinh(issue) {
   if (!issue || typeof issue !== 'object') return false;
   if (laIssueMiss(issue)) return false;
 
   const labels = layDanhSachNhan(issue);
-  if (labels.some((n) => /^nhu-cau$/i.test(n))) return false;
+  if (labels.some((n) => /^(?:nhu-cau|radar)$/i.test(n))) return false;
 
   const title = String(issue?.title || '').normalize('NFC').trim();
-  if (/\[bổ sung sổ\]/i.test(title)) return false;
-
-  if (labels.some((n) => /^luong:/i.test(n))) return true;
+  if (/^\[(?:radar|bổ sung sổ|văn bản mới|hiệu lực|điểm mù|nguồn|góp ý)\]/i.test(title)) {
+    return false;
+  }
+  if (trichXuatSoHieu(title).length > 0) return false;
 
   if (
     /^lộ trình\s*&\s*cách nhận việc\b/i.test(title) ||
     (Number(issue?.number) === 1 && /lộ trình\s*&\s*cách nhận việc/i.test(title))
   ) {
     return true;
+  }
+
+  if (labels.some((n) => /^luong:/i.test(n))) {
+    if (/\(tự động\)\s*$/i.test(title)) return true;
+    if (
+      /^(?:Do thám|Điểm mù|Liên kết chéo|Cây dữ liệu(?:\s+XNK)?|Theo dõi|Job đêm|Luồng\s+\d+)\s*:/i.test(
+        title,
+      )
+    ) {
+      return true;
+    }
   }
 
   return false;

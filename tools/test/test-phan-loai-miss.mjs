@@ -335,13 +335,13 @@ try {
       body: 'Kiểm tra hiệu lực 80/2023/NĐ-CP.',
       labels: [{ name: 'luong:hieu-luc' }],
     },
+    // Các thẻ phải được GIỮ LẠI khi chạy --all (bao gồm [radar] mang luong:do-tham, mẫu issue cộng đồng và thẻ khách tra mang luong:* không có nhu-cau):
     {
       number: 858,
       title: '[radar] VB mới 2026-12-02: 2 văn bản thuộc phạm vi',
       body: '- [ ] **78/2026/TT-BCT**',
       labels: [{ name: 'luong:do-tham' }, { name: 'radar' }],
     },
-    // Các thẻ phải được GIỮ LẠI khi chạy --all:
     {
       number: 860,
       title: '[miss] 23808/2026/CHQ-NVTHQ — sổ chưa có (chờ nguồn chính thống bậc A)',
@@ -352,13 +352,25 @@ try {
       number: 861,
       title: 'Khách cần tra công văn 9191/2026/TCHQ-GSQL chưa có trong sổ',
       body: 'Đề nghị bổ sung công văn 9191/2026/TCHQ-GSQL.',
-      labels: [{ name: 'luong:truy-vet-nguon' }, { name: 'nhu-cau' }],
+      labels: [{ name: 'luong:truy-vet-nguon' }],
     },
     {
       number: 862,
       title: 'Khách hỏi thủ tục kiểm tra chuyên ngành thiết bị y tế nhập khẩu',
       body: 'Nhờ bổ sung hướng dẫn thủ tục nhập khẩu.',
-      labels: [],
+      labels: [{ name: 'luong:doc-hieu' }],
+    },
+    {
+      number: 863,
+      title: '[Văn bản mới] 28/2026/TT-BCT',
+      body: 'Đề nghị bổ sung **28/2026/TT-BCT** mới ban hành.',
+      labels: [{ name: 'luong:do-tham' }],
+    },
+    {
+      number: 864,
+      title: '[Điểm mù] Chưa có hướng dẫn thủ tục kiểm tra chuyên ngành pin lưu trữ',
+      body: 'Kho chưa có trang tổng hợp kiểm tra chuyên ngành cho pin.',
+      labels: [{ name: 'luong:diem-mu' }],
     },
   ];
 
@@ -368,7 +380,7 @@ try {
     chiLocMiss: false,
   });
   const mdAllLuong = veBaoCaoMissMarkdown(kqAllLuong);
-  const kqChiTheLuong = phanLoaiMiss(issuesCoTheLuong.slice(0, 10), soGia, {
+  const kqChiTheLuong = phanLoaiMiss(issuesCoTheLuong.slice(0, 9), soGia, {
     today: '2026-12-03',
   });
 
@@ -381,24 +393,27 @@ try {
   );
   const parsedCliAllLuong = JSON.parse(cliAllLuong.stdout || '{}');
 
-  t('(13) hồi quy OZV-810: --all và fallback loại sạch 10 thẻ luong:* & meta #1 vào bo_qua_the_luong (0 nhiễu DA_CO_TRONG_SO / THUOC_HS_CODE_API), giữ đủ thẻ [miss] & nhu-cau',
-    issuesCoTheLuong.slice(0, 10).every((it) => laTheLuongCoDinh(it) === true)
-    && issuesCoTheLuong.slice(10).every((it) => laTheLuongCoDinh(it) === false)
-    && kqAllLuong.tong_issue_mo === 13
-    && kqAllLuong.tong_bo_qua_the_luong === 10
-    && kqAllLuong.bo_qua_the_luong.map((x) => x.number).join(',') === '1,2,7,8,9,53,69,232,796,858'
-    && kqAllLuong.tong_da_phan_loai === 3
-    && kqAllLuong.chi_tiet.map((x) => x.number).join(',') === '860,861,862'
+  t('(13) hồi quy OZV-810: --all và fallback loại đúng 9 thẻ điều phối/luồng cố định (#1, #2, #7, #8, #9, #53, #69, #232, #796), giữ đủ thẻ [radar], mẫu cộng đồng & khách tra mang luong:*',
+    issuesCoTheLuong.slice(0, 9).every((it) => laTheLuongCoDinh(it) === true)
+    && issuesCoTheLuong.slice(9).every((it) => laTheLuongCoDinh(it) === false)
+    && laTheLuongCoDinh({ number: 865, title: '[Hiệu lực] Sai ngày hết hiệu lực', labels: ['luong:hieu-luc'] }) === false
+    && laTheLuongCoDinh({ number: 866, title: '[Nguồn] Thiếu link Công báo', labels: ['luong:truy-vet-nguon'] }) === false
+    && laTheLuongCoDinh({ number: 867, title: '[Góp ý] Bổ sung ngoại lệ', labels: ['luong:doc-hieu'] }) === false
+    && kqAllLuong.tong_issue_mo === 15
+    && kqAllLuong.tong_bo_qua_the_luong === 9
+    && kqAllLuong.bo_qua_the_luong.map((x) => x.number).join(',') === '1,2,7,8,9,53,69,232,796'
+    && kqAllLuong.tong_da_phan_loai === 6
+    && kqAllLuong.chi_tiet.map((x) => x.number).join(',') === '858,860,861,862,863,864'
     && kqAllLuong.thong_ke.DA_CO_TRONG_SO === 0
     && kqAllLuong.thong_ke.THUOC_HS_CODE_API === 0
-    && kqAllLuong.thong_ke.THIEU_VAN_BAN_MOI === 2
-    && kqAllLuong.thong_ke.THIEU_WIKI_HOAC_DIEU_KHOAN === 1
-    && mdAllLuong.includes('Bỏ qua thẻ điều phối/luồng cố định (`luong:*` / meta)**: 10')
-    && kqChiTheLuong.tong_bo_qua_the_luong === 10
+    && kqAllLuong.thong_ke.THIEU_VAN_BAN_MOI === 4
+    && kqAllLuong.thong_ke.THIEU_WIKI_HOAC_DIEU_KHOAN === 2
+    && mdAllLuong.includes('Bỏ qua thẻ điều phối/luồng cố định (`luong:*` / meta)**: 9')
+    && kqChiTheLuong.tong_bo_qua_the_luong === 9
     && kqChiTheLuong.tong_da_phan_loai === 0
     && cliAllLuong.status === 0
-    && parsedCliAllLuong.tong_bo_qua_the_luong === 10
-    && parsedCliAllLuong.tong_da_phan_loai === 3,
+    && parsedCliAllLuong.tong_bo_qua_the_luong === 9
+    && parsedCliAllLuong.tong_da_phan_loai === 6,
     JSON.stringify({
       boQua: kqAllLuong.bo_qua_the_luong.map((x) => x.number),
       chiTiet: kqAllLuong.chi_tiet.map((x) => ({ n: x.number, nhom: x.nhom })),
