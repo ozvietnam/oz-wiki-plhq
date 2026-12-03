@@ -270470,18 +270470,6 @@
   },
   {
    "id": "e:2993",
-   "tu": "vb:26-2026-tt-byt",
-   "den": "bieu:0511",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "DANG_KY_LUU_HANH",
-   "hieu_luc_tu": "2026-07-01",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:2994",
    "tu": "vb:01-2024-tt-bnnptnt",
    "den": "bieu:0401",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -270673,18 +270661,6 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:3008",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0701",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
    "id": "e:3009",
    "tu": "vb:01-2024-tt-bnnptnt",
    "den": "bieu:0405",
@@ -270733,7 +270709,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:3012",
+   "id": "e:3013",
    "tu": "vb:01-2024-tt-bnnptnt",
    "den": "bieu:0406",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -271045,7 +271021,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:3035",
+   "id": "e:3039",
    "tu": "vb:01-2024-tt-bnnptnt",
    "den": "bieu:0506",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -271057,7 +271033,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:3037",
+   "id": "e:3040",
    "tu": "vb:01-2024-tt-bnnptnt",
    "den": "bieu:0507",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -271069,49 +271045,13 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:3038",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0707",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3039",
-   "tu": "vb:27-2026-tt-bnnmt",
-   "den": "bieu:0707",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3040",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0708",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
    "id": "e:3041",
    "tu": "vb:01-2024-tt-bnnptnt",
    "den": "bieu:0507",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
+   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
    "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
@@ -271489,325 +271429,13 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:3043",
+   "id": "e:3073",
    "tu": "vb:01-2024-tt-bnnptnt",
    "den": "bieu:0701",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
    "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3048",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0710",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3049",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0710",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3050",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0710",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3051",
-   "tu": "vb:27-2026-tt-bnnmt",
-   "den": "bieu:0710",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3052",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0711",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3053",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0711",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3054",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0711",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3055",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0712",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3056",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0712",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3057",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0712",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3058",
-   "tu": "vb:27-2026-tt-bnnmt",
-   "den": "bieu:0712",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3059",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0713",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3060",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0713",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3061",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0713",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3062",
-   "tu": "vb:27-2026-tt-bnnmt",
-   "den": "bieu:0713",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3063",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0713",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3064",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0714",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3065",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0714",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3066",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0714",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3067",
-   "tu": "vb:27-2026-tt-bnnmt",
-   "den": "bieu:0714",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3068",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0801",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3069",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0801",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3070",
-   "tu": "vb:27-2026-tt-bnnmt",
-   "den": "bieu:0801",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3071",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0802",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3072",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0802",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3073",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0802",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
    "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
@@ -272101,61 +271729,13 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:3094",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0706",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3099",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0706",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3096",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0808",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3097",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0808",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
    "id": "e:3098",
    "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0809",
+   "den": "bieu:0706",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
+   "loai_tac_dong": "KIEM_TRA_ATTP",
    "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
@@ -272163,11 +271743,11 @@
   {
    "id": "e:3099",
    "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0809",
+   "den": "bieu:0706",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
+   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
    "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
@@ -272191,7 +271771,7 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
+   "loai_tac_dong": "KHAC",
    "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
@@ -272311,7 +271891,7 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
+   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
    "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
@@ -272323,8 +271903,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2024-03-20",
+   "loai_tac_dong": "CONG_BO_HOP_QUY",
+   "hieu_luc_tu": "2026-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -272503,7 +272083,7 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
+   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
    "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
@@ -272575,32 +272155,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3132",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0903",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3133",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0904",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
-   "hieu_luc_tu": "2024-03-20",
+   "loai_tac_dong": "CONG_BO_HOP_QUY",
+   "hieu_luc_tu": "2026-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -272611,7 +272167,7 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
+   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
    "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
@@ -272623,7 +272179,7 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+   "loai_tac_dong": "KIEM_TRA_ATTP",
    "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
@@ -272635,8 +272191,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2025-07-21",
+   "loai_tac_dong": "CONG_BO_HOP_QUY",
+   "hieu_luc_tu": "2026-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -272647,7 +272203,7 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
+   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
    "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
@@ -272659,7 +272215,7 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+   "loai_tac_dong": "KIEM_TRA_ATTP",
    "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
@@ -272701,18 +272257,6 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:3141",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:0906",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
    "id": "e:3142",
    "tu": "vb:01-2024-tt-bnnptnt",
    "den": "bieu:0803",
@@ -272743,8 +272287,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
-   "hieu_luc_tu": "2024-03-20",
+   "loai_tac_dong": "CONG_BO_HOP_QUY",
+   "hieu_luc_tu": "2026-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -272755,7 +272299,7 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
    "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
@@ -272767,7 +272311,7 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
+   "loai_tac_dong": "KIEM_TRA_ATTP",
    "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
@@ -272779,7 +272323,7 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
+   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
    "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
@@ -272827,7 +272371,7 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
+   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
    "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
@@ -273212,43 +272756,7 @@
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
    "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3197",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:1008",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3198",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:1008",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3199",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:1008",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
-   "hieu_luc_tu": "2024-03-20",
+   "hieu_luc_tu": "2024-07-26",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -273259,7 +272767,7 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
+   "loai_tac_dong": "DANG_KY_LUU_HANH",
    "hieu_luc_tu": "2026-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
@@ -273283,7 +272791,7 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+   "loai_tac_dong": "KIEM_TRA_ATTP",
    "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
@@ -273331,8 +272839,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2026-07-17",
+   "loai_tac_dong": "CONG_BO_HOP_QUY",
+   "hieu_luc_tu": "2026-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -273667,7 +273175,7 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
+   "loai_tac_dong": "KIEM_TRA_ATTP",
    "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
@@ -273764,175 +273272,7 @@
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
    "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2025-07-21",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3209",
-   "tu": "vb:28-2026-tt-bct",
-   "den": "bieu:1102",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2026-07-17",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3210",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:1102",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3211",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:1103",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3212",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:1103",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3213",
-   "tu": "vb:27-2026-tt-bnnmt",
-   "den": "bieu:1103",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3214",
-   "tu": "vb:28-2026-tt-bct",
-   "den": "bieu:1103",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2026-07-17",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3215",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:1103",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3216",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:1104",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3217",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:1104",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3218",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:1104",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3219",
-   "tu": "vb:27-2026-tt-bnnmt",
-   "den": "bieu:1104",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3220",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:1105",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3221",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:1105",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3222",
-   "tu": "vb:27-2026-tt-bnnmt",
-   "den": "bieu:1105",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
+   "hieu_luc_tu": "2024-07-26",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -273997,30 +273337,6 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:3230",
-   "tu": "vb:28-2026-tt-bct",
-   "den": "bieu:1107",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2026-07-17",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3231",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:1108",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
    "id": "e:3232",
    "tu": "vb:01-2024-tt-bnnptnt",
    "den": "bieu:1002",
@@ -274063,8 +273379,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2026-07-17",
+   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+   "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -274075,8 +273391,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2025-07-21",
+   "loai_tac_dong": "CONG_BO_HOP_QUY",
+   "hieu_luc_tu": "2026-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -274183,8 +273499,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
+   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+   "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -274195,8 +273511,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
-   "hieu_luc_tu": "2024-03-20",
+   "loai_tac_dong": "CONG_BO_HOP_QUY",
+   "hieu_luc_tu": "2026-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -274375,8 +273691,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
-   "hieu_luc_tu": "2024-03-20",
+   "loai_tac_dong": "CONG_BO_HOP_QUY",
+   "hieu_luc_tu": "2026-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -274423,37 +273739,13 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
+   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+   "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
    "id": "e:3266",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:1207",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3267",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:1207",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2024-03-20",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3268",
    "tu": "vb:27-2026-tt-bnnmt",
    "den": "bieu:1008",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -274567,8 +273859,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
+   "loai_tac_dong": "KIEM_TRA_ATTP",
+   "hieu_luc_tu": "2026-07-17",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -274639,7 +273931,7 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
+   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
    "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
@@ -274675,8 +273967,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2024-07-26",
+   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+   "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -275011,7 +274303,7 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+   "loai_tac_dong": "KIEM_TRA_ATTP",
    "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
@@ -275047,8 +274339,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_DONG_VAT",
-   "hieu_luc_tu": "2024-03-20",
+   "loai_tac_dong": "KHAC",
+   "hieu_luc_tu": "2025-07-21",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -275264,7 +274556,7 @@
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
    "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2026-07-17",
+   "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -275287,8 +274579,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
+   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+   "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -275323,8 +274615,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2026-07-17",
+   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
+   "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -275335,8 +274627,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
+   "loai_tac_dong": "KIEM_TRA_ATTP",
+   "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -275444,7 +274736,7 @@
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
    "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2024-11-02",
+   "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -275455,8 +274747,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
+   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+   "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -277287,7 +276579,7 @@
   {
    "id": "e:3502",
    "tu": "vb:28-2026-tt-bct",
-   "den": "bieu:1516",
+   "den": "bieu:2009",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -277299,11 +276591,11 @@
   {
    "id": "e:3503",
    "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:1517",
+   "den": "bieu:2101",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+   "loai_tac_dong": "KIEM_TRA_ATTP",
    "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
@@ -277371,7 +276663,7 @@
   {
    "id": "e:3509",
    "tu": "vb:27-2026-tt-bnnmt",
-   "den": "bieu:1517",
+   "den": "bieu:2102",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -277383,7 +276675,7 @@
   {
    "id": "e:3510",
    "tu": "vb:15-2024-tt-byt",
-   "den": "bieu:1518",
+   "den": "bieu:2102",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -277400,31 +276692,7 @@
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
    "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2026-07-17",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3358",
-   "tu": "vb:28-2026-tt-bct",
-   "den": "bieu:1520",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2026-07-17",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3359",
-   "tu": "vb:15-2024-tt-byt",
-   "den": "bieu:1520",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2024-11-02",
+   "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -277435,8 +276703,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2024-11-02",
+   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+   "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -277448,7 +276716,7 @@
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
    "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2026-07-17",
+   "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -277731,7 +276999,7 @@
   {
    "id": "e:3537",
    "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:1521",
+   "den": "bieu:2301",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -277743,7 +277011,7 @@
   {
    "id": "e:3538",
    "tu": "vb:27-2026-tt-bnnmt",
-   "den": "bieu:1701",
+   "den": "bieu:2301",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -277759,43 +277027,7 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "GIAY_PHEP",
-   "hieu_luc_tu": "2026-09-05",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3378",
-   "tu": "vb:1309-qd-bct-2026",
-   "den": "bieu:1701",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "PHONG_VE_THUONG_MAI",
-   "hieu_luc_tu": "2026-06-16",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3379",
-   "tu": "vb:1310-qd-bct-2026",
-   "den": "bieu:1701",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "PHONG_VE_THUONG_MAI",
-   "hieu_luc_tu": "2026-06-16",
-   "het_hieu_luc_tu": "2031-06-15",
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3380",
-   "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:1702",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_DONG_VAT",
+   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
    "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
@@ -277803,7 +277035,7 @@
   {
    "id": "e:3540",
    "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:1703",
+   "den": "bieu:2302",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -277827,7 +277059,7 @@
   {
    "id": "e:3542",
    "tu": "vb:27-2026-tt-bnnmt",
-   "den": "bieu:1703",
+   "den": "bieu:2302",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -277863,7 +277095,7 @@
   {
    "id": "e:3545",
    "tu": "vb:27-2026-tt-bnnmt",
-   "den": "bieu:1704",
+   "den": "bieu:2303",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -277875,7 +277107,7 @@
   {
    "id": "e:3546",
    "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:1801",
+   "den": "bieu:2304",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -277887,7 +277119,7 @@
   {
    "id": "e:3547",
    "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:1801",
+   "den": "bieu:2304",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -277935,7 +277167,7 @@
   {
    "id": "e:3551",
    "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:1805",
+   "den": "bieu:2305",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -279303,7 +278535,7 @@
   {
    "id": "e:3665",
    "tu": "vb:01-2024-tt-bnnptnt",
-   "den": "bieu:2501",
+   "den": "bieu:2804",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -279315,7 +278547,7 @@
   {
    "id": "e:3666",
    "tu": "vb:27-2026-tt-bnnmt",
-   "den": "bieu:2501",
+   "den": "bieu:2804",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -279331,8 +278563,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "GIAY_PHEP",
-   "hieu_luc_tu": "2026-09-05",
+   "loai_tac_dong": "KIEM_TRA_ATTP",
+   "hieu_luc_tu": "2024-11-02",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279343,8 +278575,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
-   "hieu_luc_tu": "2024-03-20",
+   "loai_tac_dong": "GIAY_PHEP",
+   "hieu_luc_tu": "2026-01-19",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279355,8 +278587,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2025-07-21",
+   "loai_tac_dong": "GIAY_PHEP",
+   "hieu_luc_tu": "2026-01-19",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279367,8 +278599,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2020-01-29",
+   "loai_tac_dong": "KIEM_TRA_ATTP",
+   "hieu_luc_tu": "2024-11-02",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279380,7 +278612,7 @@
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
    "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2024-02-15",
+   "hieu_luc_tu": "2024-07-26",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279391,8 +278623,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2025-07-21",
+   "loai_tac_dong": "GIAY_PHEP",
+   "hieu_luc_tu": "2024-05-19",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279403,8 +278635,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "GIAY_PHEP",
-   "hieu_luc_tu": "2026-06-01",
+   "loai_tac_dong": "KHAC",
+   "hieu_luc_tu": "2024-07-26",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279415,8 +278647,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "GIAY_PHEP",
-   "hieu_luc_tu": "2026-06-01",
+   "loai_tac_dong": "KIEM_TRA_ATTP",
+   "hieu_luc_tu": "2024-11-02",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279427,8 +278659,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "GIAY_PHEP",
-   "hieu_luc_tu": "2026-06-01",
+   "loai_tac_dong": "CONG_BO_HOP_QUY",
+   "hieu_luc_tu": "2026-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279439,8 +278671,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2024-07-26",
+   "loai_tac_dong": "GIAY_PHEP",
+   "hieu_luc_tu": "2024-05-19",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279451,8 +278683,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
+   "loai_tac_dong": "GIAY_PHEP",
+   "hieu_luc_tu": "2026-01-19",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279463,8 +278695,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "GIAY_PHEP",
-   "hieu_luc_tu": "2026-06-01",
+   "loai_tac_dong": "KHAC",
+   "hieu_luc_tu": "2024-07-26",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279475,8 +278707,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
+   "loai_tac_dong": "KIEM_TRA_ATTP",
+   "hieu_luc_tu": "2024-11-02",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279487,8 +278719,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2020-01-29",
+   "loai_tac_dong": "CONG_BO_HOP_QUY",
+   "hieu_luc_tu": "2026-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279499,8 +278731,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2024-02-15",
+   "loai_tac_dong": "KIEM_TRA_ATTP",
+   "hieu_luc_tu": "2024-11-02",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279511,8 +278743,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2024-02-15",
+   "loai_tac_dong": "CONG_BO_HOP_QUY",
+   "hieu_luc_tu": "2026-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279523,8 +278755,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "GIAY_PHEP",
-   "hieu_luc_tu": "2026-06-01",
+   "loai_tac_dong": "KIEM_TRA_ATTP",
+   "hieu_luc_tu": "2024-11-02",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279535,8 +278767,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "GIAY_PHEP",
-   "hieu_luc_tu": "2026-06-01",
+   "loai_tac_dong": "KHAC",
+   "hieu_luc_tu": "2024-07-26",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279547,8 +278779,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "GIAY_PHEP",
-   "hieu_luc_tu": "2026-06-01",
+   "loai_tac_dong": "CONG_BO_HOP_QUY",
+   "hieu_luc_tu": "2026-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279559,15 +278791,15 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "GIAY_PHEP",
-   "hieu_luc_tu": "2026-06-01",
+   "loai_tac_dong": "KHAC",
+   "hieu_luc_tu": "2024-07-26",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
    "id": "e:3687",
    "tu": "vb:41-2019-tt-bct",
-   "den": "bieu:2517",
+   "den": "bieu:2818",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -279627,7 +278859,7 @@
   {
    "id": "e:3692",
    "tu": "vb:45-2023-tt-bct",
-   "den": "bieu:2517",
+   "den": "bieu:2823",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -279639,7 +278871,7 @@
   {
    "id": "e:3693",
    "tu": "vb:15-2024-tt-byt",
-   "den": "bieu:2519",
+   "den": "bieu:2825",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -279655,20 +278887,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2025-01-01",
-   "het_hieu_luc_tu": "2030-01-01",
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:3542",
-   "tu": "vb:09-2024-tt-byt",
-   "den": "bieu:2520",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2024-07-26",
+   "loai_tac_dong": "KIEM_TRA_ATTP",
+   "hieu_luc_tu": "2024-11-02",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279679,8 +278899,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "DANG_KY_LUU_HANH",
-   "hieu_luc_tu": "2026-07-01",
+   "loai_tac_dong": "KHAC",
+   "hieu_luc_tu": "2024-07-26",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279691,8 +278911,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "GIAY_PHEP",
-   "hieu_luc_tu": "2026-06-01",
+   "loai_tac_dong": "CONG_BO_HOP_QUY",
+   "hieu_luc_tu": "2026-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279703,8 +278923,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2024-11-02",
+   "loai_tac_dong": "CONG_BO_HOP_QUY",
+   "hieu_luc_tu": "2026-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279715,8 +278935,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
+   "loai_tac_dong": "KHAC",
+   "hieu_luc_tu": "2026-08-14",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279727,8 +278947,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2025-07-21",
+   "loai_tac_dong": "CONG_BO_HOP_QUY",
+   "hieu_luc_tu": "2026-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279775,15 +278995,15 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
-   "hieu_luc_tu": "2026-07-01",
+   "loai_tac_dong": "KIEM_TRA_ATTP",
+   "hieu_luc_tu": "2024-11-02",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
    "id": "e:3704",
    "tu": "vb:09-2024-tt-byt",
-   "den": "bieu:2526",
+   "den": "bieu:2833",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -279795,7 +279015,7 @@
   {
    "id": "e:3705",
    "tu": "vb:15-2024-tt-byt",
-   "den": "bieu:2526",
+   "den": "bieu:2834",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -279811,8 +279031,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "GIAY_PHEP",
-   "hieu_luc_tu": "2026-06-01",
+   "loai_tac_dong": "KHAC",
+   "hieu_luc_tu": "2026-08-14",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279823,15 +279043,15 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2020-01-29",
+   "loai_tac_dong": "CONG_BO_HOP_QUY",
+   "hieu_luc_tu": "2026-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
    "id": "e:3708",
    "tu": "vb:27-2026-tt-bnnmt",
-   "den": "bieu:2530",
+   "den": "bieu:2835",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -279847,15 +279067,15 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2020-01-29",
+   "loai_tac_dong": "KIEM_TRA_ATTP",
+   "hieu_luc_tu": "2024-11-02",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
    "id": "e:3710",
    "tu": "vb:09-2024-tt-byt",
-   "den": "bieu:2601",
+   "den": "bieu:2835",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -279907,8 +279127,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2020-01-29",
+   "loai_tac_dong": "KIEM_TRA_ATTP",
+   "hieu_luc_tu": "2024-11-02",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279920,7 +279140,7 @@
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
    "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2024-02-15",
+   "hieu_luc_tu": "2024-07-26",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279931,8 +279151,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
-   "hieu_luc_tu": "2026-07-01",
+   "loai_tac_dong": "KIEM_TRA_ATTP",
+   "hieu_luc_tu": "2024-11-02",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -279943,8 +279163,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2020-01-29",
+   "loai_tac_dong": "GIAY_PHEP",
+   "hieu_luc_tu": "2026-01-19",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -282367,15 +281587,15 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_TRA_ATTP",
-   "hieu_luc_tu": "2024-03-20",
+   "loai_tac_dong": "CONG_BO_HOP_QUY",
+   "hieu_luc_tu": "2026-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
    "id": "e:3920",
    "tu": "vb:09-2024-tt-byt",
-   "den": "bieu:2940",
+   "den": "bieu:3507",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -282387,7 +281607,7 @@
   {
    "id": "e:3921",
    "tu": "vb:15-2024-tt-byt",
-   "den": "bieu:2940",
+   "den": "bieu:3507",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -282399,7 +281619,7 @@
   {
    "id": "e:3922",
    "tu": "vb:09-2024-tt-byt",
-   "den": "bieu:2941",
+   "den": "bieu:3510",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -284335,8 +283555,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
+   "loai_tac_dong": "KHAC",
+   "hieu_luc_tu": "2024-03-20",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -284533,30 +283753,6 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4098",
-   "tu": "vb:08-2023-tt-bct",
-   "den": "bieu:5211",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CAM_NHAP_KHAU",
-   "hieu_luc_tu": "2023-05-16",
-   "het_hieu_luc_tu": "2026-12-31",
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:4099",
-   "tu": "vb:08-2023-tt-bct",
-   "den": "bieu:5211",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2023-05-16",
-   "het_hieu_luc_tu": "2026-12-31",
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
    "id": "e:4100",
    "tu": "vb:08-2023-tt-bct",
    "den": "bieu:4814",
@@ -284707,8 +283903,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KIEM_DICH_THUC_VAT",
-   "hieu_luc_tu": "2024-03-20",
+   "loai_tac_dong": "CAM_NHAP_KHAU",
+   "hieu_luc_tu": "2026-09-05",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -284767,9 +283963,9 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CAM_NHAP_KHAU",
-   "hieu_luc_tu": "2023-05-16",
-   "het_hieu_luc_tu": "2026-12-31",
+   "loai_tac_dong": "CAT_GIAM_KIEM_TRA",
+   "hieu_luc_tu": "2019-03-29",
+   "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
@@ -284791,8 +283987,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CAT_GIAM_KIEM_TRA",
-   "hieu_luc_tu": "2019-03-29",
+   "loai_tac_dong": "CAM_NHAP_KHAU",
+   "hieu_luc_tu": "2026-09-05",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -284935,8 +284131,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "PHONG_VE_THUONG_MAI",
-   "hieu_luc_tu": "2026-10-16",
+   "loai_tac_dong": "CAM_NHAP_KHAU",
+   "hieu_luc_tu": "2026-09-05",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -284959,8 +284155,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CAT_GIAM_KIEM_TRA",
-   "hieu_luc_tu": "2019-03-29",
+   "loai_tac_dong": "CONG_BO_HOP_QUY",
+   "hieu_luc_tu": "2026-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -285290,30 +284486,6 @@
   },
   {
    "id": "e:4161",
-   "tu": "vb:08-2023-tt-bct",
-   "den": "bieu:5515",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CAM_NHAP_KHAU",
-   "hieu_luc_tu": "2023-05-16",
-   "het_hieu_luc_tu": "2026-12-31",
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:4162",
-   "tu": "vb:08-2023-tt-bct",
-   "den": "bieu:5515",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "KHAC",
-   "hieu_luc_tu": "2023-05-16",
-   "het_hieu_luc_tu": "2026-12-31",
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:4163",
    "tu": "vb:48-2026-tt-bct",
    "den": "bieu:5210",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -285379,8 +284551,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CAT_GIAM_KIEM_TRA",
-   "hieu_luc_tu": "2019-03-29",
+   "loai_tac_dong": "CAM_NHAP_KHAU",
+   "hieu_luc_tu": "2026-09-05",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -285583,8 +284755,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
+   "loai_tac_dong": "CAM_NHAP_KHAU",
+   "hieu_luc_tu": "2026-09-05",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -285595,8 +284767,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CAM_NHAP_KHAU",
-   "hieu_luc_tu": "2026-09-05",
+   "loai_tac_dong": "CAT_GIAM_KIEM_TRA",
+   "hieu_luc_tu": "2019-03-29",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -285607,8 +284779,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CAT_GIAM_KIEM_TRA",
-   "hieu_luc_tu": "2019-03-29",
+   "loai_tac_dong": "CONG_BO_HOP_QUY",
+   "hieu_luc_tu": "2026-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -285643,8 +284815,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
+   "loai_tac_dong": "CAM_NHAP_KHAU",
+   "hieu_luc_tu": "2026-09-05",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -285655,8 +284827,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CAM_NHAP_KHAU",
-   "hieu_luc_tu": "2026-09-05",
+   "loai_tac_dong": "CAT_GIAM_KIEM_TRA",
+   "hieu_luc_tu": "2019-03-29",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -285667,8 +284839,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CAT_GIAM_KIEM_TRA",
-   "hieu_luc_tu": "2019-03-29",
+   "loai_tac_dong": "CONG_BO_HOP_QUY",
+   "hieu_luc_tu": "2026-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -285703,8 +284875,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
+   "loai_tac_dong": "CAM_NHAP_KHAU",
+   "hieu_luc_tu": "2026-09-05",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -285925,7 +285097,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4210",
+   "id": "e:4212",
    "tu": "vb:765-qd-bct-2019",
    "den": "bieu:5511",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -285949,30 +285121,6 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4212",
-   "tu": "vb:48-2026-tt-bct",
-   "den": "bieu:5807",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CAM_NHAP_KHAU",
-   "hieu_luc_tu": "2026-09-05",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:4213",
-   "tu": "vb:48-2026-tt-bct",
-   "den": "bieu:5808",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CAM_NHAP_KHAU",
-   "hieu_luc_tu": "2026-09-05",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
    "id": "e:4214",
    "tu": "vb:48-2026-tt-bct",
    "den": "bieu:5512",
@@ -285986,18 +285134,6 @@
   },
   {
    "id": "e:4215",
-   "tu": "vb:48-2026-tt-bct",
-   "den": "bieu:5810",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CAM_NHAP_KHAU",
-   "hieu_luc_tu": "2026-09-05",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:4216",
    "tu": "vb:765-qd-bct-2019",
    "den": "bieu:5512",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -286111,20 +285247,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CAT_GIAM_KIEM_TRA",
-   "hieu_luc_tu": "2019-03-29",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:4223",
-   "tu": "vb:33-2026-tt-bct",
-   "den": "bieu:5905",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
+   "loai_tac_dong": "CAM_NHAP_KHAU",
+   "hieu_luc_tu": "2026-09-05",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -286393,7 +285517,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4245",
+   "id": "e:4247",
    "tu": "vb:765-qd-bct-2019",
    "den": "bieu:5701",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -286405,7 +285529,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4246",
+   "id": "e:4248",
    "tu": "vb:33-2026-tt-bct",
    "den": "bieu:5701",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -286873,7 +285997,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4284",
+   "id": "e:4287",
    "tu": "vb:33-2026-tt-bct",
    "den": "bieu:5903",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -287017,7 +286141,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4295",
+   "id": "e:4299",
    "tu": "vb:765-qd-bct-2019",
    "den": "bieu:6003",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -287173,7 +286297,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4308",
+   "id": "e:4312",
    "tu": "vb:33-2026-tt-bct",
    "den": "bieu:6101",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -287185,86 +286309,38 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4309",
-   "tu": "vb:48-2026-tt-bct",
-   "den": "bieu:6102",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CAM_NHAP_KHAU",
-   "hieu_luc_tu": "2026-09-05",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:4314",
-   "tu": "vb:765-qd-bct-2019",
-   "den": "bieu:6102",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CAT_GIAM_KIEM_TRA",
-   "hieu_luc_tu": "2019-03-29",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:4311",
-   "tu": "vb:33-2026-tt-bct",
-   "den": "bieu:6102",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:4312",
-   "tu": "vb:48-2026-tt-bct",
-   "den": "bieu:6206",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CAM_NHAP_KHAU",
-   "hieu_luc_tu": "2026-09-05",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
    "id": "e:4313",
-   "tu": "vb:765-qd-bct-2019",
-   "den": "bieu:6206",
+   "tu": "vb:48-2026-tt-bct",
+   "den": "bieu:6102",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CAT_GIAM_KIEM_TRA",
-   "hieu_luc_tu": "2019-03-29",
+   "loai_tac_dong": "CAM_NHAP_KHAU",
+   "hieu_luc_tu": "2026-09-05",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
    "id": "e:4314",
-   "tu": "vb:33-2026-tt-bct",
-   "den": "bieu:6206",
+   "tu": "vb:765-qd-bct-2019",
+   "den": "bieu:6102",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CONG_BO_HOP_QUY",
-   "hieu_luc_tu": "2026-07-01",
+   "loai_tac_dong": "CAT_GIAM_KIEM_TRA",
+   "hieu_luc_tu": "2019-03-29",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
    "id": "e:4315",
-   "tu": "vb:48-2026-tt-bct",
-   "den": "bieu:6207",
+   "tu": "vb:33-2026-tt-bct",
+   "den": "bieu:6102",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CAM_NHAP_KHAU",
-   "hieu_luc_tu": "2026-09-05",
+   "loai_tac_dong": "CONG_BO_HOP_QUY",
+   "hieu_luc_tu": "2026-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -287389,7 +286465,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4325",
+   "id": "e:4326",
    "tu": "vb:765-qd-bct-2019",
    "den": "bieu:6106",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -287401,7 +286477,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4326",
+   "id": "e:4327",
    "tu": "vb:33-2026-tt-bct",
    "den": "bieu:6106",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -287455,8 +286531,8 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "DANG_KY_LUU_HANH",
-   "hieu_luc_tu": "2024-11-16",
+   "loai_tac_dong": "CAM_NHAP_KHAU",
+   "hieu_luc_tu": "2026-09-05",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -287557,7 +286633,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4426",
+   "id": "e:4340",
    "tu": "vb:48-2026-tt-bct",
    "den": "bieu:6111",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -287593,7 +286669,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4429",
+   "id": "e:4343",
    "tu": "vb:48-2026-tt-bct",
    "den": "bieu:6112",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -287605,7 +286681,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4430",
+   "id": "e:4344",
    "tu": "vb:765-qd-bct-2019",
    "den": "bieu:6112",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -289717,7 +288793,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4606",
+   "id": "e:4520",
    "tu": "vb:08-2023-tt-bct",
    "den": "bieu:6913",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -289729,7 +288805,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4607",
+   "id": "e:4521",
    "tu": "vb:08-2023-tt-bct",
    "den": "bieu:6913",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -289933,7 +289009,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4624",
+   "id": "e:4538",
    "tu": "vb:48-2026-tt-bct",
    "den": "bieu:7102",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -290245,7 +289321,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4650",
+   "id": "e:4564",
    "tu": "vb:36-2026-tt-bkhcn",
    "den": "bieu:7213",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -290809,7 +289885,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4697",
+   "id": "e:4611",
    "tu": "vb:36-2026-tt-bkhcn",
    "den": "bieu:7312",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -291145,7 +290221,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4725",
+   "id": "e:4639",
    "tu": "vb:292-2026-nd-cp",
    "den": "bieu:7902",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -291361,7 +290437,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4743",
+   "id": "e:4657",
    "tu": "vb:08-2023-tt-bct",
    "den": "bieu:8211",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -291373,7 +290449,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4744",
+   "id": "e:4658",
    "tu": "vb:08-2023-tt-bct",
    "den": "bieu:8211",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -291385,7 +290461,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4745",
+   "id": "e:4659",
    "tu": "vb:48-2026-tt-bct",
    "den": "bieu:8211",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -291565,7 +290641,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4760",
+   "id": "e:4674",
    "tu": "vb:08-2023-tt-bct",
    "den": "bieu:8302",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -291589,7 +290665,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4762",
+   "id": "e:4676",
    "tu": "vb:08-2023-tt-bct",
    "den": "bieu:8306",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -291601,7 +290677,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4763",
+   "id": "e:4677",
    "tu": "vb:08-2023-tt-bct",
    "den": "bieu:8306",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -291613,7 +290689,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4764",
+   "id": "e:4678",
    "tu": "vb:48-2026-tt-bct",
    "den": "bieu:8306",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -291769,7 +290845,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4777",
+   "id": "e:4691",
    "tu": "vb:36-2026-tt-bkhcn",
    "den": "bieu:8414",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -291781,7 +290857,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4778",
+   "id": "e:4692",
    "tu": "vb:36-2026-tt-bkhcn",
    "den": "bieu:8414",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -292381,7 +291457,7 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:4828",
+   "id": "e:4742",
    "tu": "vb:34-2025-tt-bct",
    "den": "bieu:8437",
    "loai_canh": "CHINH_SACH_NHOM_HS",
@@ -295579,26 +294655,14 @@
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CAM_NHAP_KHAU",
-   "hieu_luc_tu": "2023-05-16",
-   "het_hieu_luc_tu": "2026-12-31",
+   "loai_tac_dong": "CONG_BO_HOP_QUY",
+   "hieu_luc_tu": "2026-07-01",
+   "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
    "id": "e:5009",
    "tu": "vb:125-2026-tt-bca",
-   "den": "bieu:9405",
-   "loai_canh": "CHINH_SACH_NHOM_HS",
-   "bac_chung_cu": "BAC_1_CONG_BO",
-   "lop_du_lieu": "LUAT",
-   "loai_tac_dong": "CAM_NHAP_KHAU",
-   "hieu_luc_tu": "2026-09-05",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:5010",
-   "tu": "vb:08-2023-tt-bct",
    "den": "bieu:9405",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
@@ -295609,9 +294673,9 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
-   "id": "e:5011",
+   "id": "e:5010",
    "tu": "vb:08-2023-tt-bct",
-   "den": "bieu:8712",
+   "den": "bieu:9405",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -295621,9 +294685,21 @@
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
+   "id": "e:5011",
+   "tu": "vb:08-2023-tt-bct",
+   "den": "bieu:9405",
+   "loai_canh": "CHINH_SACH_NHOM_HS",
+   "bac_chung_cu": "BAC_1_CONG_BO",
+   "lop_du_lieu": "LUAT",
+   "loai_tac_dong": "KHAC",
+   "hieu_luc_tu": "2023-05-16",
+   "het_hieu_luc_tu": "2026-12-31",
+   "phien_ban_ghi_nhan": "2026-12-03"
+  },
+  {
    "id": "e:5012",
    "tu": "vb:48-2026-tt-bct",
-   "den": "bieu:8712",
+   "den": "bieu:9405",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -295683,7 +294759,7 @@
   {
    "id": "e:5017",
    "tu": "vb:08-2023-tt-bct",
-   "den": "bieu:8714",
+   "den": "bieu:9505",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -295695,7 +294771,7 @@
   {
    "id": "e:5018",
    "tu": "vb:08-2023-tt-bct",
-   "den": "bieu:8714",
+   "den": "bieu:9505",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -295707,7 +294783,7 @@
   {
    "id": "e:5019",
    "tu": "vb:48-2026-tt-bct",
-   "den": "bieu:8714",
+   "den": "bieu:9505",
    "loai_canh": "CHINH_SACH_NHOM_HS",
    "bac_chung_cu": "BAC_1_CONG_BO",
    "lop_du_lieu": "LUAT",
@@ -337407,7 +336483,7 @@
    "loai_canh": "WIKI_DAN_NGUON",
    "bac_chung_cu": "BAC_3_BO_TRO",
    "lop_du_lieu": "BO_TRO",
-   "hieu_luc_tu": "2017-01-01",
+   "hieu_luc_tu": "2026-01-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -344744,7 +343820,7 @@
    "loai_canh": "WIKI_DAN_NGUON",
    "bac_chung_cu": "BAC_3_BO_TRO",
    "lop_du_lieu": "BO_TRO",
-   "hieu_luc_tu": "2008-07-01",
+   "hieu_luc_tu": "2026-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -344755,7 +343831,7 @@
    "loai_canh": "WIKI_DAN_NGUON",
    "bac_chung_cu": "BAC_3_BO_TRO",
    "lop_du_lieu": "BO_TRO",
-   "hieu_luc_tu": "2026-01-01",
+   "hieu_luc_tu": "2026-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -344854,18 +343930,7 @@
    "loai_canh": "WIKI_DAN_NGUON",
    "bac_chung_cu": "BAC_3_BO_TRO",
    "lop_du_lieu": "BO_TRO",
-   "hieu_luc_tu": "2025-12-28",
-   "het_hieu_luc_tu": "2030-12-28",
-   "phien_ban_ghi_nhan": "2026-12-03"
-  },
-  {
-   "id": "e:8540",
-   "tu": "wiki:3765-qd-bct-2025",
-   "den": "vb:86-2025-nd-cp",
-   "loai_canh": "WIKI_DAN_NGUON",
-   "bac_chung_cu": "BAC_3_BO_TRO",
-   "lop_du_lieu": "BO_TRO",
-   "hieu_luc_tu": "2025-07-01",
+   "hieu_luc_tu": "2025-10-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -344876,7 +343941,7 @@
    "loai_canh": "WIKI_DAN_NGUON",
    "bac_chung_cu": "BAC_3_BO_TRO",
    "lop_du_lieu": "BO_TRO",
-   "hieu_luc_tu": "2018-01-01",
+   "hieu_luc_tu": "2024-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -345107,7 +344172,7 @@
    "loai_canh": "WIKI_DAN_NGUON",
    "bac_chung_cu": "BAC_3_BO_TRO",
    "lop_du_lieu": "BO_TRO",
-   "hieu_luc_tu": "2024-11-12",
+   "hieu_luc_tu": "2026-11-26",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -345118,7 +344183,7 @@
    "loai_canh": "WIKI_DAN_NGUON",
    "bac_chung_cu": "BAC_3_BO_TRO",
    "lop_du_lieu": "BO_TRO",
-   "hieu_luc_tu": "2014-11-01",
+   "hieu_luc_tu": "2025-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -345129,7 +344194,7 @@
    "loai_canh": "WIKI_DAN_NGUON",
    "bac_chung_cu": "BAC_3_BO_TRO",
    "lop_du_lieu": "BO_TRO",
-   "hieu_luc_tu": "2014-11-01",
+   "hieu_luc_tu": "2025-07-01",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -345195,8 +344260,8 @@
    "loai_canh": "WIKI_DAN_NGUON",
    "bac_chung_cu": "BAC_3_BO_TRO",
    "lop_du_lieu": "BO_TRO",
-   "hieu_luc_tu": null,
-   "het_hieu_luc_tu": "2026-01-23",
+   "hieu_luc_tu": "2014-01-01",
+   "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
@@ -345206,8 +344271,8 @@
    "loai_canh": "WIKI_DAN_NGUON",
    "bac_chung_cu": "BAC_3_BO_TRO",
    "lop_du_lieu": "BO_TRO",
-   "hieu_luc_tu": "2008-07-01",
-   "het_hieu_luc_tu": null,
+   "hieu_luc_tu": "2026-10-01",
+   "het_hieu_luc_tu": "2026-12-31",
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
@@ -345217,8 +344282,8 @@
    "loai_canh": "WIKI_DAN_NGUON",
    "bac_chung_cu": "BAC_3_BO_TRO",
    "lop_du_lieu": "BO_TRO",
-   "hieu_luc_tu": "2026-01-01",
-   "het_hieu_luc_tu": null,
+   "hieu_luc_tu": "2026-03-09",
+   "het_hieu_luc_tu": "2027-01-01",
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
@@ -345228,7 +344293,7 @@
    "loai_canh": "WIKI_DAN_NGUON",
    "bac_chung_cu": "BAC_3_BO_TRO",
    "lop_du_lieu": "BO_TRO",
-   "hieu_luc_tu": "2006-01-01",
+   "hieu_luc_tu": "2026-04-16",
    "het_hieu_luc_tu": null,
    "phien_ban_ghi_nhan": "2026-12-03"
   },
@@ -345239,8 +344304,8 @@
    "loai_canh": "WIKI_DAN_NGUON",
    "bac_chung_cu": "BAC_3_BO_TRO",
    "lop_du_lieu": "BO_TRO",
-   "hieu_luc_tu": "2018-01-01",
-   "het_hieu_luc_tu": null,
+   "hieu_luc_tu": "2025-01-29",
+   "het_hieu_luc_tu": "2030-01-29",
    "phien_ban_ghi_nhan": "2026-12-03"
   },
   {
