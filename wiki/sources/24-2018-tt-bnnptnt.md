@@ -63,7 +63,7 @@ tags:
 
 - **Trạng thái hiệu lực theo thời gian (`het_hieu_luc_tu: 2027-01-15`):**
   - Trước ngày `15/01/2027` (bao gồm các mốc `01/01/2027` và `05/01/2027`): Thông tư `24/2018/TT-BNNPTNT` (đã sửa đổi bởi `[[sources/01-2022-tt-bnnptnt]]`) **còn hiệu lực thi hành** (`CON_HIEU_LUC` đến hết `14/01/2027`).
-  - **Từ ngày `15/01/2027` trở đi:** Thông tư `24/2018/TT-BNNPTNT` **hết hiệu lực thi hành toàn bộ** (`HET_HIEU_LUC`) theo quy định bãi bỏ tại `khoản 2 Điều 27` Thông tư `[[sources/70-2026-tt-bnnmt]]` (Thông tư của Bộ trưởng Bộ Nông nghiệp và Môi trường, ban hành `28/11/2026`, **có hiệu lực từ ngày `15/01/2027`**). Khi tra cứu quy định CSDL quốc gia về thủy sản từ `15/01/2027`, chuyển sang áp dụng trực tiếp `[[sources/70-2026-tt-bnnmt]]`.
+  - **Từ ngày `15/01/2027` trở đi:** Thông tư `24/2018/TT-BNNPTNT` **hết hiệu lực thi hành toàn bộ** (`HET_HIEU_LUC`) theo quy định **thay thế** tại `khoản 2 Điều 27` Thông tư `[[sources/70-2026-tt-bnnmt]]` (Thông tư của Bộ trưởng Bộ Nông nghiệp và Môi trường, ban hành `28/11/2026`, **có hiệu lực từ ngày `15/01/2027`**). Khi tra cứu quy định CSDL quốc gia về thủy sản từ `15/01/2027`, chuyển sang áp dụng trực tiếp `[[sources/70-2026-tt-bnnmt]]`.
 - **Căn cứ ban hành liên quan:** Luật Thủy sản `[[sources/18-2017-qh14]]`, Nghị định `15/2017/NĐ-CP` (chưa lập trang nguồn wiki riêng).
 
 ## Nguồn gốc & Kiểm chứng tệp gốc
