@@ -1,6 +1,6 @@
 # Báo cáo điểm mù — 2026-12-03
 
-Tổng 3057 điểm: **11 cao**, 14 vừa, 3032 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3054 điểm: **11 cao**, 11 vừa, 3032 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
@@ -8,7 +8,6 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 |---|---|---|---|
 | Sắp hết hiệu lực (≤60 ngày) | Cao | 11 | `hieu-luc` |
 | Sắp có hiệu lực (≤60 ngày) | Vừa | 10 | `doc-hieu` |
-| Văn bản nền tảng (có toàn văn) chưa có trang wiki/sources/ | Vừa | 3 | `doc-hieu` |
 | Thư viện hs-code-api ghi khác sổ | Vừa | 1 | `hieu-luc` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
 | TB-TCHQ cá biệt chưa đối chiếu nguồn A | Thấp | 1367 | `tb-tchq` |
@@ -45,12 +44,6 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **68/2026/TT-BNNMT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **70/2026/TT-BNNMT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **71/2026/TT-BCT có hiệu lực ngày 2027-01-08** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
-
-## Văn bản nền tảng (có toàn văn) chưa có trang wiki/sources/ (3)
-
-- [ ] **18/2017/QH14: văn bản nền tảng chưa có trang wiki/sources/18-2017-qh14.md** — Đã có toàn văn (raw/download/datafiles.chinhphu.vn/18-2017-qh14.pdf,raw/ocr/18-2017-qh14.ocr.txt) nhưng chưa có wiki/sources/18-2017-qh14.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.
-- [ ] **22/2023/QH15: văn bản nền tảng chưa có trang wiki/sources/22-2023-qh15.md** — Đã có toàn văn (raw/download/datafiles.chinhphu.vn/22-2023-qh15.pdf,raw/ocr/22-2023-qh15.ocr.txt) nhưng chưa có wiki/sources/22-2023-qh15.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.
-- [ ] **41/2026/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/41-2026-nd-cp.md** — Đã có toàn văn (raw/download/congbaocdn.chinhphu.vn/41-2026-nd-cp.pdf) nhưng chưa có wiki/sources/41-2026-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.
 
 ## Thư viện hs-code-api ghi khác sổ (1)
 
