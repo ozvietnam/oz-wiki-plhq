@@ -12,6 +12,7 @@ import { extname, isAbsolute, join, relative, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import yaml from 'js-yaml';
 import { homNay, khoa, napSo, ROOT, slugTuSoHieu } from './lib/registry.mjs';
+import { ADAPTER_SCHEMA_VERSION, nhanDienTaiLieuQuaGpu, taoCauHinhLocDauDoHSV } from './lib/adapters/ocr-gpu-adapter.mjs';
 
 export const MAC_DINH_DPI = 250;
 export const MAC_DINH_LANG = 'vie+eng';
@@ -139,6 +140,9 @@ export async function ocrPdf({
   lang = MAC_DINH_LANG,
   concurrency = MAC_DINH_CONCURRENCY,
   force = false,
+  useGpu = false,
+  gpuEndpoint = process.env.OZ_GPU_OCR_URL,
+  fetchImpl = globalThis.fetch,
   today = homNay(),
   _exec = macDinhExec,
 } = {}) {
@@ -165,18 +169,70 @@ export async function ocrPdf({
     throw new Error('Từ chối ghi đè tệp PDF gốc');
   }
 
-  if (!force && existsSync(outTxt) && existsSync(outJson)) {
+  const outNodes = join(ocrDir, `${target.slug}.ocr.nodes.json`);
+  const effectiveLang = useGpu && lang === MAC_DINH_LANG ? 'vi+zh' : lang;
+  const expectedEngine = useGpu ? 'gpu-structured' : 'tesseract';
+
+  if (!force && existsSync(outTxt) && existsSync(outJson) && (!useGpu || existsSync(outNodes))) {
     try {
       const prevMeta = JSON.parse(readFileSync(outJson, 'utf8'));
-      if (prevMeta.sha256_pdf_goc === sha256PdfGoc && prevMeta.dpi === dpiNum && prevMeta.lang === lang) {
+      if (
+        prevMeta.sha256_pdf_goc === sha256PdfGoc
+        && prevMeta.dpi === dpiNum
+        && prevMeta.lang === effectiveLang
+        && (prevMeta.engine || 'tesseract') === expectedEngine
+      ) {
         return {
           skipped: true,
           meta: prevMeta,
           tep_ocr_txt: `raw/ocr/${target.slug}.ocr.txt`,
           tep_ocr_json: `raw/ocr/${target.slug}.ocr.json`,
+          ...(useGpu ? { tep_ocr_nodes: `raw/ocr/${target.slug}.ocr.nodes.json`, outNodes } : {}),
         };
       }
     } catch { /* metadata hỏng thì chạy OCR lại */ }
+  }
+
+  if (useGpu) {
+    const gpuRes = await nhanDienTaiLieuQuaGpu({
+      pdfBytes: pdfBuf,
+      docId: `vb:${target.slug}`,
+      lang: effectiveLang,
+      endpoint: gpuEndpoint,
+      hsvConfig: taoCauHinhLocDauDoHSV({ dpi: dpiNum }),
+      fetchImpl,
+    });
+    const ocrText = `${gpuRes.full_text_nfc}\n`;
+    const meta = {
+      so_hieu: target.so_hieu,
+      slug: target.slug,
+      tep_pdf_goc: target.tep_pdf_goc,
+      sha256_pdf_goc: sha256PdfGoc,
+      tep_ocr_txt: `raw/ocr/${target.slug}.ocr.txt`,
+      tep_ocr_nodes: `raw/ocr/${target.slug}.ocr.nodes.json`,
+      engine: 'gpu-structured',
+      adapter_schema: ADAPTER_SCHEMA_VERSION,
+      lang: effectiveLang,
+      dpi: dpiNum,
+      so_trang: gpuRes.so_trang,
+      so_nut_cau_truc: gpuRes.nodes.length,
+      ngay: today,
+      ky_tu: ocrText.length,
+    };
+    mkdirSync(ocrDir, { recursive: true });
+    writeFileSync(outTxt, ocrText, 'utf8');
+    writeFileSync(outJson, `${JSON.stringify(meta, null, 2)}\n`, 'utf8');
+    writeFileSync(outNodes, `${JSON.stringify(gpuRes.nodes, null, 2)}\n`, 'utf8');
+    return {
+      skipped: false,
+      meta,
+      tep_ocr_txt: meta.tep_ocr_txt,
+      tep_ocr_json: `raw/ocr/${target.slug}.ocr.json`,
+      tep_ocr_nodes: meta.tep_ocr_nodes,
+      outTxt,
+      outJson,
+      outNodes,
+    };
   }
 
   // Dùng realpathSync cho tmpdir để tránh lỗi Leptonica/Tesseract với symlink /tmp -> /private/tmp trên macOS.
@@ -254,6 +310,7 @@ export function parseArgs(argv) {
     lang: MAC_DINH_LANG,
     concurrency: MAC_DINH_CONCURRENCY,
     force: false,
+    useGpu: false,
     json: false,
   };
   for (let i = 0; i < argv.length; i++) {
@@ -264,6 +321,7 @@ export function parseArgs(argv) {
     else if (a === '--dpi' && argv[i + 1]) out.dpi = Number(argv[++i]);
     else if (a === '--lang' && argv[i + 1]) out.lang = argv[++i];
     else if (a === '--concurrency' && argv[i + 1]) out.concurrency = Number(argv[++i]);
+    else if (a === '--gpu') out.useGpu = true;
     else if (a === '--force') out.force = true;
     else if (a === '--json') out.json = true;
     else if (a === '-h' || a === '--help') out.help = true;
@@ -288,6 +346,7 @@ async function main() {
     lang: opts.lang,
     concurrency: opts.concurrency,
     force: opts.force,
+    useGpu: opts.useGpu,
   });
   if (opts.json) {
     console.log(JSON.stringify(kq.meta, null, 2));
