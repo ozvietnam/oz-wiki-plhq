@@ -86,7 +86,7 @@ Theo `khoản 3 Điều 34` mới của `[[sources/13-2016-tt-bnnptnt]]`, thuố
 
 - **PDF gốc:** `raw/download/congbaocdn.chinhphu.vn/18-2018-tt-bnnptnt.pdf` — **`362,268` bytes**, **`7` trang** (Công báo số `219 + 220` ngày `24/02/2019`, trang `3`–`9`), SHA-256: `010824e73508442d6d7129c85d47e99306c3c81ccfc76988e297b40329484f94` (bản PDF Công báo có lớp chữ `pdftotext`, không có tệp `.ocr.txt`).
 - **Tệp điều khoản bóc tách:** `data/dieu-khoan-day-du/18-2018-tt-bnnptnt.dieu.jsonl` — **`16,767` bytes**, **`19` mục**, SHA-256: `304df29cfe0795e6a8c1f21633b436cafa90f79e7236666ec837abf4aee79096`.
-- **Ghi nhận cấu trúc `.dieu.jsonl` khi tra cứu:** Trong `19` dòng JSONL (`17` mục `dieu: 1`, `1` mục `dieu: 2`, `1` mục `dieu: 3`), dòng thứ `2` (`trang_pdf: 2`) gộp liền `khoản 2, 3, 4, 5` của `Điều 1` và dòng thứ `16` (`trang_pdf: 6`) gộp chung `khoản 18` + `khoản 19`; toàn văn `21` khoản của `Điều 1` khớp 100% với lớp chữ PDF gốc.
+- **Ghi nhận cấu trúc `.dieu.jsonl` khi tra cứu:** Trong `19` dòng JSONL (`17` mục `dieu: 1`, `1` mục `dieu: 2`, `1` mục `dieu: 3`), dòng thứ `2` (`trang_pdf: 2`) gộp liền `khoản 2, 3, 4, 5` của `Điều 1` và dòng thứ `15` (`trang_pdf: 6`) gộp chung `khoản 18` + `khoản 19` *(dòng thứ `16` là `khoản 20` ở `trang_pdf: 7`)*; toàn văn `21` khoản của `Điều 1` khớp 100% với lớp chữ PDF gốc.
 
 ## Related concepts & sources
 

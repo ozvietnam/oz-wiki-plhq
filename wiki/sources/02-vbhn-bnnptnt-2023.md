@@ -28,7 +28,7 @@ tags:
 
 # 02/VBHN-BNNPTNT — Văn bản hợp nhất Thông tư quy định về kiểm tra, chứng nhận an toàn thực phẩm thủy sản xuất khẩu
 
-> **Văn bản hợp nhất 02/VBHN-BNNPTNT** (`02/2023/VBHN-BNNPTNT`, `02/VBHN-BNNPTNT/2023` theo năm ban hành để phân biệt với `[[sources/02-vbhn-bnnptnt-2021]]` về thuốc thú y) do Thứ trưởng Bộ Nông nghiệp và Phát triển nông thôn Trần Thanh Nam ký xác thực ngày **`23/02/2023`**, hợp nhất `[[sources/48-2013-tt-bnnptnt]]` và phần sửa đổi tại `Điều 2` của `32/2022/TT-BNNPTNT` (hiệu lực `15/02/2023`). Văn bản gồm **5 Chương, 46 Điều (`Điều 1`–`Điều 45` và `Điều 39a` được bổ sung) kèm 15 Phụ lục**, tổng cộng `285` trang PDF gốc.
+> **Văn bản hợp nhất 02/VBHN-BNNPTNT** (`02/2023/VBHN-BNNPTNT`, `02/VBHN-BNNPTNT/2023` theo năm ban hành để phân biệt với `[[sources/02-vbhn-bnnptnt-2021]]` về thuốc thú y) do Thứ trưởng Bộ Nông nghiệp và Phát triển nông thôn Trần Thanh Nam ký xác thực ngày **`23/02/2023`**, hợp nhất `[[sources/48-2013-tt-bnnptnt]]` và phần sửa đổi tại `Điều 2` của `32/2022/TT-BNNPTNT` (hiệu lực `15/02/2023`). Văn bản gồm **5 Chương, 46 Điều (`Điều 1`–`Điều 45` và `Điều 39a` được bổ sung) kèm `17` khối phụ lục** (`tr. 36`–`285` PDF, tương ứng `16` đầu phụ lục khác nhau từ `I`–`XV` và `XVII` — bản PDF vừa giữ `Phụ lục X` gốc `2013` ở trang `61` vừa in `Phụ lục IX⁸` thay thế ở trang `62`, đồng thời thiếu `Phụ lục XVI`), tổng cộng `285` trang PDF gốc.
 >
 > **Cảnh báo hiệu lực & lỗi quét PDF (`HET_HIEU_LUC_MOT_PHAN`):**
 > 1. Thông tư sửa đổi cấu thành là `32/2022/TT-BNNPTNT` **đã hết hiệu lực toàn bộ từ `15/01/2025`** do bị thay thế bởi `17-2024-tt-bnnptnt`; sau đó `[[sources/17-2025-tt-bnnmt]]` (`Điều 12`, hiệu lực `01/07/2025`) tiếp tục **bãi bỏ toàn bộ `Chương II` và `Phụ lục VI`** đồng thời đổi tên cơ quan sang `Cục Chất lượng, Chế biến và Phát triển thị trường`. Đã có bản hợp nhất mới hơn là `79-vbhn-bnnmt` (`17/10/2025`).
@@ -43,7 +43,7 @@ tags:
 | **Văn bản gốc được hợp nhất** | `[[sources/48-2013-tt-bnnptnt]]` (`12/11/2013`, hiệu lực `26/12/2013`) |
 | **Văn bản sửa đổi cấu thành** | `32/2022/TT-BNNPTNT` (`30/12/2022`, hiệu lực `15/02/2023`, đã thay thế hai lần sửa trước là `02-2017-tt-bnnptnt` & `16-2018-tt-bnnptnt`; **bản thân `32/2022/TT-BNNPTNT` đã hết hiệu lực từ `15/01/2025`** theo `17-2024-tt-bnnptnt`) |
 | **Tình trạng hiện hành** | Hết hiệu lực một phần (`HET_HIEU_LUC_MOT_PHAN`) — văn bản gốc đã sửa tiếp tại `17-2024-tt-bnnptnt` và `[[sources/17-2025-tt-bnnmt]]` (`Điều 12`) |
-| **Kết cấu tệp hiện có** | **5 Chương, 46 Điều (`Điều 1`–`Điều 45` + `Điều 39a`) + Phụ lục** *(`285` trang PDF gốc; `.dieu.jsonl` có `44` mục)* |
+| **Kết cấu tệp hiện có** | **5 Chương, 46 Điều (`Điều 1`–`Điều 45` + `Điều 39a`) + `17` khối phụ lục (`tr. 36`–`285`)** *(`285` trang PDF gốc; `.dieu.jsonl` có `44` mục)* |
 
 ## Những điểm hợp nhất chính so với bản gốc `[[sources/48-2013-tt-bnnptnt]]`
 
@@ -52,7 +52,7 @@ tags:
 | **Thuật ngữ & Tên điều `Điều 9`, `Điều 17`** | Chuẩn hóa cụm từ `"Cơ quan thẩm định"` thay cho `"Cơ quan kiểm tra, chứng nhận"`; sửa tên `Điều 9` (*Phí*), `Điều 17` (*Xử lý kết quả thẩm định*, rút thời hạn thẩm tra biên bản xuống **`06` ngày làm việc** thay vì `07` ngày làm việc của bản `2013`). | `Chương II` (`Đ10`–`Đ19`) đã bị **`[[sources/17-2025-tt-bnnmt]]` bãi bỏ từ `01/07/2025`**. |
 | **`Điều 28`, `Điều 32` (Đăng ký & cấp Chứng thư)** | Chuẩn hóa mốc đăng ký cấp Chứng thư và cung cấp thông tin trong thời hạn **`02` ngày kể từ khi lô hàng hoàn thành thủ tục thông quan để xuất khẩu** (hoặc theo quy định thị trường nhập khẩu), dẫn chiếu mẫu giấy đăng ký tại `Phụ lục XII`; cơ quan thẩm định cấp Chứng thư trong **`01` ngày làm việc**. | Đã tiếp tục điều chỉnh qua `17-2024-tt-bnnptnt` và `[[sources/17-2025-tt-bnnmt]]`. |
 | **`Điều 39a` (bổ sung mới)** | Quy định riêng trách nhiệm và quyền hạn của **Kiểm tra viên thẩm định, chứng nhận chất lượng, ATTP** (bảo mật thông tin, không sách nhiễu, quyền lấy mẫu, lập biên bản và từ chối thẩm định nếu chủ hàng không phối hợp theo `Đ38`). | Đang điều chỉnh theo chuỗi `17-2024-tt-bnnptnt` và `79-vbhn-bnnmt`. |
-| **`Phụ lục VIII` (`23` thị trường)** | Thay thế danh sách `17` thị trường (`Phụ lục IX` bản `2013`), cập nhật thành **`23` thị trường** yêu cầu cơ quan thẩm quyền Việt Nam kiểm tra, cấp Chứng thư (từ `EU` đến `Hoa Kỳ` mục `22` / thị trường thứ `23`). | Bản PDF scan của VBHN bị **thiếu trang in `26`–`27` (`STT 11–19`)**; cần đối chiếu với `32/2022/TT-BNNPTNT` hoặc danh mục hiện hành. |
+| **`Phụ lục VIII` (`23` thị trường)** | Thay thế danh sách `17` thị trường (`Phụ lục IX` bản `2013`), cập nhật thành **`23` thị trường** yêu cầu cơ quan thẩm quyền Việt Nam kiểm tra, cấp Chứng thư (từ `STT 1. EU` đến `STT 22. Hoa Kỳ` — *Cá da trơn bộ Siluriformes* — và **`STT 23. Arập Xê-út`** — *Thủy sản khai thác tự nhiên*). | Bản PDF scan của VBHN bị **thiếu trang in `26`–`27` (`STT 11–19`)**; cần đối chiếu với `32/2022/TT-BNNPTNT` hoặc danh mục hiện hành. |
 
 ## Căn cứ ban hành & Liên kết văn bản
 
@@ -71,7 +71,7 @@ tags:
 - **Tệp điều khoản bóc tách:** `data/dieu-khoan-day-du/02-vbhn-bnnptnt-2023.dieu.jsonl` — **`75,118` bytes**, **`44` mục**, SHA-256: `8c3624ecaf1c6ad400ea5584996b5b3a4b0b5f07d36da64d7ed578fe5832a48a`.
 - **Khuyết tật tệp nguồn đã xác minh trực tiếp bằng ảnh PDF:**
   1. **Mất `2` trang in trong `Phụ lục VIII`:** Trên `2` trang ảnh PDF `58` và `59` đã soi trực tiếp, trang `58` (đánh số trang in `25`) kết thúc ở `STT 10. Đài Loan`, liền sau đó trang `59` (đánh số trang in `28`) bắt đầu từ `STT 20. Panama`, bỏ sót hoàn toàn hai trang in `26`–`27` (`STT 11`–`19`).
-  2. **`.dieu.jsonl` bỏ sót `Điều 14` & gộp `Điều 39a`:** Trong `44` dòng JSONL không tách riêng `Điều 14` (vốn có mặt trên trang `8` PDF) và gộp `Điều 39a` chung vào phần gần `Điều 39` (đã đối chiếu `Điều 39a` trực tiếp trên tệp OCR).
+  2. **`.dieu.jsonl` bỏ sót `Điều 14`, đoạn cuối `Điều 39` và toàn bộ `Điều 39a`:** Trong `44` dòng JSONL không tách riêng `Điều 14` (vốn có mặt trên trang `8` PDF); mục `Điều 39` bị cắt cụt ngay sau chú thích chân trang `99/100/101` tại trang `28` PDF nên **làm rơi hoàn toàn phần sau của `Điều 39` lẫn toàn bộ `Điều 39a` (*Kiểm tra viên thẩm định, chứng nhận chất lượng, ATTP*, nằm ở trang `29`–`30` PDF)**. Khi tra nguyên văn `Điều 39a` phải đối chiếu từ `.ocr.txt` hoặc PDF gốc.
 
 ## Related concepts & sources
 
