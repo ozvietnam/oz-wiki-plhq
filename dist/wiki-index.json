@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-03).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 701,
+ "tong": 712,
  "trang": [
   {
    "slug": "dong-bo-quan-diem-phan-loai",
@@ -10043,6 +10043,37 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "08-2026-qh16",
+   "duong_dan": "wiki/sources/08-2026-qh16.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật 08/2026/QH16 — Sửa đổi, bổ sung một số điều của Luật Cơ quan đại diện nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "luat",
+    "quoc-hoi",
+    "co-quan-dai-dien",
+    "bo-may",
+    "xuc-tien-thuong-mai",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 9,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "08/2026/QH16",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/luat-so-08-2026-qh16-469535.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "08-2026-vbhn-byt",
    "duong_dan": "wiki/sources/08-2026-vbhn-byt.md",
    "loai_trang": "sources",
@@ -13846,6 +13877,70 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=216499"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "116-2026-vbhn-tt-bnnmt",
+   "duong_dan": "wiki/sources/116-2026-vbhn-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "116/2026/VBHN-TT-BNNMT — Văn bản hợp nhất Thông tư quy định lưu mẫu giống cây trồng; kiểm định ruộng giống, lấy mẫu và kiểm tra nhà nước chất lượng giống cây trồng nhập khẩu",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xnk",
+    "vbhn",
+    "giong-cay-trong",
+    "kiem-tra-chuyen-nganh",
+    "chung-nhan-hop-quy",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 8,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "26/2019/TT-BNNPTNT",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2020-02-10",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2019/12/30422/29416-1-202053-5426-2019-tt-bnnptnt.pdf"
+    },
+    {
+     "so_hieu": "778/QĐ-BNN-TT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2020-03-12",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/03/778-bnnptnt.pdf"
+    },
+    {
+     "so_hieu": "12/2025/TT-BNNMT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://chinhphu.vn/?pageid=27160&docid=214087"
+    },
+    {
+     "so_hieu": "15/2017/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2017-02-17",
+     "het_hieu_luc_tu": "2023-01-15",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "105/2022/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=188321"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -18375,6 +18470,47 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "1336-qd-chq-2026",
+   "duong_dan": "wiki/sources/1336-qd-chq-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 1336/QĐ-CHQ (2026) — Công bố công khai điều chỉnh dự toán chi ngân sách nhà nước năm 2026 của Cục Hải quan",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "hai-quan",
+    "cuc-hai-quan",
+    "ngan-sach-nha-nuoc",
+    "du-toan-chi",
+    "quyet-dinh",
+    "bo-may"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "1336/QĐ-CHQ",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-08-06",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=105345&cid=1294"
+    },
+    {
+     "so_hieu": "73/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-03-31",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?docid=213245&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "134-2016-nd-cp",
    "duong_dan": "wiki/sources/134-2016-nd-cp.md",
    "loai_trang": "sources",
@@ -18837,6 +18973,129 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "138-2026-vbhn-tt-bct",
+   "duong_dan": "wiki/sources/138-2026-vbhn-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "138/2026/VBHN-TT-BCT — Văn bản hợp nhất Thông tư ban hành Quy chuẩn kỹ thuật quốc gia đối với các sản phẩm sữa dạng lỏng (QCVN 28:2026/BCT)",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xnk",
+    "vbhn",
+    "qcvn",
+    "sua-dang-long",
+    "an-toan-thuc-pham",
+    "kiem-tra-chuyen-nganh",
+    "bct",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 9,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "09/2026/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217138"
+    },
+    {
+     "so_hieu": "74/2026/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/74-bct.signed.pdf"
+    },
+    {
+     "so_hieu": "55/2010/QH12",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2011-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=96032&pageid=27160"
+    },
+    {
+     "so_hieu": "68/2006/QH11",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2007-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=30035"
+    },
+    {
+     "so_hieu": "70/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214672"
+    },
+    {
+     "so_hieu": "05/2007/QH12",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2008-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=51259&pageid=27160"
+    },
+    {
+     "so_hieu": "78/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=214606&pageid=27160"
+    },
+    {
+     "so_hieu": "351/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-09-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=219447&pageid=27160"
+    },
+    {
+     "so_hieu": "22/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-16",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=216688"
+    },
+    {
+     "so_hieu": "37/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-23",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=216764&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "138-2026-vbhn-tt-bxd",
    "duong_dan": "wiki/sources/138-2026-vbhn-tt-bxd.md",
    "loai_trang": "sources",
@@ -18858,6 +19117,129 @@
      ],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=34842"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "139-2026-vbhn-tt-bct",
+   "duong_dan": "wiki/sources/139-2026-vbhn-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "139/2026/VBHN-TT-BCT — Văn bản hợp nhất Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về dầu thực vật tinh chế (QCVN 29:2026/BCT)",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xnk",
+    "vbhn",
+    "qcvn",
+    "dau-thuc-vat",
+    "an-toan-thuc-pham",
+    "kiem-tra-chuyen-nganh",
+    "bct",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 9,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "10/2026/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217095"
+    },
+    {
+     "so_hieu": "74/2026/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/74-bct.signed.pdf"
+    },
+    {
+     "so_hieu": "55/2010/QH12",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2011-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=96032&pageid=27160"
+    },
+    {
+     "so_hieu": "68/2006/QH11",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2007-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=30035"
+    },
+    {
+     "so_hieu": "70/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214672"
+    },
+    {
+     "so_hieu": "05/2007/QH12",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2008-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=51259&pageid=27160"
+    },
+    {
+     "so_hieu": "78/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=214606&pageid=27160"
+    },
+    {
+     "so_hieu": "351/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-09-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=219447&pageid=27160"
+    },
+    {
+     "so_hieu": "22/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-16",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=216688"
+    },
+    {
+     "so_hieu": "37/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-23",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=216764&pageid=27160"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -24081,6 +24463,59 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "19-2026-vbhn-tt-byt",
+   "duong_dan": "wiki/sources/19-2026-vbhn-tt-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "19/2026/VBHN-TT-BYT — Văn bản hợp nhất Thông tư quy định việc đăng ký lưu hành đối với thuốc generic phải báo cáo số liệu nghiên cứu tương đương sinh học",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xnk",
+    "vbhn",
+    "duoc-pham",
+    "thuoc-generic",
+    "tuong-duong-sinh-hoc",
+    "dang-ky-luu-hanh",
+    "byt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 9,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "07/2022/TT-BYT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-11-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206531"
+    },
+    {
+     "so_hieu": "44/2026/TT-BYT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-11-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220147"
+    },
+    {
+     "so_hieu": "105/2016/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2017-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/76-vbhn-vpqh.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "19-vbhn-bnnptnt-2024",
    "duong_dan": "wiki/sources/19-vbhn-bnnptnt-2024.md",
    "loai_trang": "sources",
@@ -24855,6 +25290,59 @@
      ],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=188321"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "20-2026-vbhn-tt-byt",
+   "duong_dan": "wiki/sources/20-2026-vbhn-tt-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "20/2026/VBHN-TT-BYT — Văn bản hợp nhất Thông tư quy định về Thực hành tốt sản xuất thuốc, nguyên liệu làm thuốc (GMP)",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xnk",
+    "vbhn",
+    "duoc-pham",
+    "gmp",
+    "nguyen-lieu-lam-thuoc",
+    "co-so-nuoc-ngoai",
+    "byt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 9,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "28/2025/TT-BYT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214352"
+    },
+    {
+     "so_hieu": "45/2026/TT-BYT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220160&classid=1"
+    },
+    {
+     "so_hieu": "105/2016/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2017-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/76-vbhn-vpqh.pdf"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -30651,6 +31139,36 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "29-2023-nd-cp",
+   "duong_dan": "wiki/sources/29-2023-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "29/2023/NĐ-CP — Nghị định quy định về tinh giản biên chế",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "bo-may",
+    "tinh-gian-bien-che",
+    "sap-xep-to-chuc",
+    "chinh-phu",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "29/2023/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-07-20",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=207999"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "29-2025-tt-bkhcn",
    "duong_dan": "wiki/sources/29-2025-tt-bkhcn.md",
    "loai_trang": "sources",
@@ -32181,6 +32699,47 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://chinhphu.vn/?pageid=27160&docid=207119&classid=1&orggroupid=2"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "32-2015-tt-bct",
+   "duong_dan": "wiki/sources/32-2015-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "32/2015/TT-BCT — Thông tư quy định về phát triển dự án và Hợp đồng mua bán điện mẫu áp dụng cho các dự án phát điện sử dụng chất thải rắn",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "nang-luong",
+    "dien-chat-thai-ran",
+    "hop-dong-mua-ban-dien",
+    "gia-dien",
+    "bct",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 8,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "32/2015/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-12-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-32-2015-tt-bct-17798.htm"
+    },
+    {
+     "so_hieu": "95/2012/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2012-12-26",
+     "het_hieu_luc_tu": "2017-08-18",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=164493"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -44379,6 +44938,60 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "778-qd-bnn-tt-2020",
+   "duong_dan": "wiki/sources/778-qd-bnn-tt-2020.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 778/QĐ-BNN-TT (2020) — Đính chính thời gian có hiệu lực thi hành của Thông tư 26/2019/TT-BNNPTNT về kiểm tra nhà nước chất lượng giống cây trồng nhập khẩu",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xnk",
+    "giong-cay-trong",
+    "kiem-tra-chuyen-nganh",
+    "bnnptnt",
+    "bnnmt",
+    "dinh-chinh",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "778/QĐ-BNN-TT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2020-03-12",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/03/778-bnnptnt.pdf"
+    },
+    {
+     "so_hieu": "26/2019/TT-BNNPTNT",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2020-02-10",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2019/12/30422/29416-1-202053-5426-2019-tt-bnnptnt.pdf"
+    },
+    {
+     "so_hieu": "15/2017/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2017-02-17",
+     "het_hieu_luc_tu": "2023-01-15",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "105/2022/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=188321"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "78-2019-qh14",
    "duong_dan": "wiki/sources/78-2019-qh14.md",
    "loai_trang": "sources",
@@ -44732,6 +45345,36 @@
      ],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?docid=193756&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "80-2022-tt-btc",
+   "duong_dan": "wiki/sources/80-2022-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "80/2022/TT-BTC — Hướng dẫn về định mức sử dụng kinh phí từ nguồn ngân sách nhà nước và quy chế quản lý tài chính đối với hoạt động xúc tiến đầu tư",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "tai-chinh-cong",
+    "xuc-tien-dau-tu",
+    "ngan-sach-nha-nuoc",
+    "btc",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 8,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "80/2022/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-02-16",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-80-2022-tt-btc-38494.htm"
     }
    ],
    "canh_bao_hieu_luc": false
