@@ -1015,7 +1015,7 @@ flowchart LR
   n_26_2026_TT_BCT -->|bãi bỏ Điểm c khoản 2 Điều 6 từ 2026-05-29| n_38_2014_TT_BCT
   n_26_2026_TT_BCT -->|bãi bỏ Khoản 2 Điều 2 từ 2026-05-29| n_18_2025_TT_BCT
   n_26_2026_TT_BCT -->|bãi bỏ Khoản 3 Điều 9 từ 2026-05-29| n_12_2018_TT_BCT
-  n_26_2026_TT_BCT -->|bãi bỏ Điểm c, d khoản 2 Điều 3 và khoản 2 Điều 3 từ 2026-05-29| n_01_2026_TT_BCT
+  n_26_2026_TT_BCT -->|bãi bỏ Điểm c, điểm d khoản 2 Điều 3 từ 2026-05-29| n_01_2026_TT_BCT
   n_32_2022_TT_BCT -->|sửa đổi Điều 4 (thay thế Phụ lục I Quy tắc cụ thể mặt hàng sang HS 2022 và Phụ lục III Mẫu C/O RCEP) từ 2023-01-01| n_05_2022_TT_BCT
   n_33_2023_TT_BTC -->|thay thế từ 2023-07-15| n_38_2018_TT_BTC
   n_33_2023_TT_BTC -->|thay thế từ 2023-07-15| n_62_2019_TT_BTC
