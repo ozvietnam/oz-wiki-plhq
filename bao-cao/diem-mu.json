@@ -1,6 +1,6 @@
 {
   "ngay": "2026-12-03",
-  "tong": 3063,
+  "tong": 3064,
   "diem": [
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
@@ -27566,6 +27566,15 @@
       "tieuDe": "Biểu thuế bieu-thue@2026.04.05 còn dẫn 2491/QĐ-BCT nhưng sổ ghi HET_HIEU_LUC",
       "muc_tieu": "2491/QĐ-BCT",
       "viec": "văn bản hiện hành của biểu/danh mục — Áp thuế chống bán phá giá đối với Một số sản phẩm ván sợi gỗ (TH, CN). Sổ ghi bị thay bởi 121/QĐ-BCT (đã đối chiếu nguồn A) — phần sổ đã xong; lệch còn lại nằm ở bản chụp biểu của Tổng cục, cầu nối hs-code-api báo khi sổ đổi.",
+      "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
+      "ma": "BIEU_THUE_HIEN_HANH_DA_HET",
+      "muc": "Thấp",
+      "tieuDe": "Biểu thuế bieu-thue@2026.04.05 còn dẫn 41/2022/TT-BCT nhưng sổ ghi HET_HIEU_LUC",
+      "muc_tieu": "41/2022/TT-BCT",
+      "viec": "văn bản hiện hành của biểu/danh mục — Quy tắc mặt hàng cụ thể EVFTA. Sổ ghi bị bãi bỏ bởi 14/2026/TT-BCT (đã đối chiếu nguồn A) — phần sổ đã xong; lệch còn lại nằm ở bản chụp biểu của Tổng cục, cầu nối hs-code-api báo khi sổ đổi.",
       "luong": "hieu-luc",
       "trongSo": 0
     }
