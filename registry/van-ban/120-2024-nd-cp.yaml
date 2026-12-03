@@ -32,4 +32,6 @@ xac_minh:
       noi_dung: 'Có hiệu lực từ ngày 15-11-2024; quy định phân loại đối với đối tượng ngoài doanh nghiệp chế biến và xuất khẩu gỗ có hiệu lực sau 18 tháng.'
       sha256_pdf: a0b99b467b12986a9cb737b32124c90a509daef17a9a63449ed370fdfb1101a6
 ghi_chu: 'Sửa đổi, bổ sung Nghị định 102/2020/NĐ-CP về Hệ thống bảo đảm gỗ hợp pháp Việt Nam (VNTLAS), thay thế các Mẫu số 01, 04, 05, 06, 08, 14 Phụ lục I và Phụ lục II, bãi bỏ Mẫu số 02, 03 Phụ lục I và Phụ lục III.'
-toan_van: raw/download/files.customs.gov.vn/120-2024-nd-cp.pdf
+toan_van:
+  - raw/download/files.customs.gov.vn/120-2024-nd-cp.pdf
+  - raw/ocr/120-2024-nd-cp.ocr.txt
