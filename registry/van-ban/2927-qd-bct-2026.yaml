@@ -27,4 +27,23 @@ xac_minh:
   hieu_luc_da_doi_chieu: true
   ngay: '2026-11-26'
   boi: bee3-w37@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Điều chỉnh mức thuế chống bán phá giá đối với Nhóm công ty Boxing trên cơ sở kết quả rà soát lần thứ nhất việc áp dụng biện pháp chông bán phá giá sản phẩm cáp thép dự ứng lực có xuất xứ từ Ma-lai-xi-a, Vương quốc Thái Lan va Cộng hòa nhân dân Trung Hoa (mã vụ việc ARO1.AD17) với nội dung chi tiết được nêu tại Thông báo kèm theo Quyết định này.
+      trang_pdf: 2
+    - dieu: 2
+      noi_dung: Điều 2. Trình tự thủ tục áp dụng biện pháp chống bán phá giá được thực hiện theo pháp luật về chống bán phá giá hàng hóa nhập khẩu vào Việt Nam, pháp luật về thuê xuât nhập khâu và các quy định pháp luật có liên quan.
+      trang_pdf: 2
+    - dieu: 3
+      noi_dung: Điều 3. Các Quyết định miễn trừ việc áp dụng biện pháp chống bán phá giá đã được Bộ trưởng Bộ Công Thương ban hành trước ngày Quyết định này có hiệu lực được tiếp tục có giá trị thực hiện đến hết thời hạn hiệu lực của Quyết định miễn trừ đó.
+      trang_pdf: 2
+    - dieu: 4
+      noi_dung: Điều 4. Quyết định này có hiệu lực thi hành sau 15 ngày ké từ ngày ban hành.
+      trang_pdf: 2
+    - dieu: 5
+      noi_dung: Điều 5. Chánh Văn phòng Bộ, Cục trưởng Cục Phòng vệ thương mại và các bên liên quan chịu trách nhiệm thi hành Quyết định này./.
+      trang_pdf: 2
 ghi_chu: 'Kết quả rà soát lần thứ nhất vụ việc AD17 (mã vụ việc rà soát: AR01.AD17). Văn bản chỉ điều chỉnh mức thuế CBPG của Nhóm công ty Boxing (4,47%) và dẫn chiếu mô tả hàng hóa, mã HS về Quyết định 143/QĐ-BCT (danh-muc/143-qd-bct-2025.csv) nên không tạo bảng CSV mã HS riêng.'
+toan_van:
+  - raw/download/pvtm.gov.vn/2927-qd-bct.pdf
+  - raw/ocr/2927-qd-bct-2026.ocr.txt
