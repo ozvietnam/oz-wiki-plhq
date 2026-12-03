@@ -20,18 +20,21 @@ quan_he:
     - 39/2018/TT-BTC
     - 31/2022/TT-BTC
 nguon:
+  - url: https://www.customs.gov.vn/index.jsp?pageId=3&id=95317&cid=1294
+    truy_cap: '2026-12-03'
+  - url: https://files.customs.gov.vn/CustomsCMS/DONG_NAI/2024/6/28/3044_TCHQ_TXNK_26_06_2024.PDF
+    truy_cap: '2026-12-03'
   - url: https://thuvienphapluat.vn/cong-van/Xuat-nhap-khau/Cong-van-3044-TCHQ-TXNK-2024-ma-so-HS-mat-hang-mang-cuon-615242.aspx
     truy_cap: '2026-12-03'
   - url: https://luatvietnam.vn/xuat-nhap-khau/cong-van-3044-tchq-txnk-cua-tong-cuc-hai-quan-ve-ma-so-hs-mat-hang-358037-d6.html
     truy_cap: '2026-12-03'
 xac_minh:
-  muc: NGUON_B
-  pham_vi: Công văn số 3044/TCHQ-TXNK ban hành ngày 26-06-2024 của Tổng cục Hải quan trả lời Công ty TNHH NML Toàn Cầu về mã số HS mặt hàng màng cuộn khai báo tên thương mại "PET/CPP Film" (yêu cầu căn cứ hàm lượng từng loại polymer, tài liệu kỹ thuật nhà sản xuất theo Thông tư 31/2022/TT-BTC hoặc thực hiện thủ tục xác định trước mã số theo Điều 18, 28 Luật Hải quan 54/2014/QH13, Điều 23, 24 NĐ 08/2015/NĐ-CP và khoản 3 Điều 1 TT 39/2018/TT-BTC); xác minh chéo qua nguồn bậc B (thuvienphapluat.vn, luatvietnam.vn).
-  hieu_luc_da_doi_chieu: false
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu toàn văn PDF gốc bậc A trên Cổng Hải quan (customs.gov.vn id=95317, files.customs.gov.vn/CustomsCMS/DONG_NAI/2024/6/28/3044_TCHQ_TXNK_26_06_2024.PDF, 1 trang, SHA-256 12100f2bd3054177821d2690d578c4b4cb16d9e022ccad80051fddb32d254df9, bản OCR tại raw/ocr/3044-tchq-txnk-2024.ocr.txt): Công văn số 3044/TCHQ-TXNK ngày 26-06-2024 của Tổng cục Hải quan trả lời Công ty TNHH NML Toàn Cầu về mặt hàng màng cuộn "PET/CPP Film" (yêu cầu cung cấp hàm lượng mỗi loại polymer và tài liệu kỹ thuật nhà sản xuất theo Thông tư 31/2022/TT-BTC hoặc làm thủ tục xác định trước mã số theo Điều 18, 28 Luật Hải quan 54/2014/QH13, Điều 23, 24 NĐ 08/2015/NĐ-CP và khoản 3 Điều 1 TT 39/2018/TT-BTC); kiểm tra tại ngày 03-12-2026 Danh mục 31/2022/TT-BTC và quy định xác định trước mã số còn hiệu lực (lưu ý Thông tư 14/2015/TT-BTC và 17/2021/TT-BTC viện dẫn kèm đã hết hiệu lực từ 15-09-2026), công văn chưa có văn bản bãi bỏ trên Cổng Hải quan.'
+  hieu_luc_da_doi_chieu: true
   ngay: '2026-12-03'
   boi: antigravity@ozvietnam
-  chan:
-    ma: THIEU_PDF_A
-    ngay: '2026-12-03'
-    viec_tiep: Công văn hướng dẫn phân loại của Tổng cục Hải quan ngày 26-06-2024; chờ thu thập tệp PDF gốc trên files.customs.gov.vn.
 ghi_chu: Đáp ứng nhu cầu tra cứu thực tế (#846). Hướng dẫn căn cứ hồ sơ kỹ thuật (hàm lượng polymer thành phần) và thủ tục xác định trước mã số đối với mặt hàng màng nhựa ghép dạng cuộn (PET/CPP Film).
+toan_van:
+  - raw/download/files.customs.gov.vn/3044-tchq-txnk.pdf
+  - raw/ocr/3044-tchq-txnk-2024.ocr.txt

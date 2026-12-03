@@ -32,12 +32,13 @@ try {
   const hetSomNov26 = kqNov26.sap_het_hieu_luc_som.map((x) => x.so_hieu);
   const coSomNov26 = kqNov26.sap_co_hieu_luc_som.map((x) => x.so_hieu);
 
-  t('2026-11-26: can_mo_pr === false và nhóm khẩn (<=30d) chưa kích hoạt cho lô cuối năm',
+  t('2026-11-26: can_mo_pr === false và nhóm khẩn (<=30d) chưa kích hoạt cho lô cuối năm (chỉ có 1828/QĐ-CHQ hiệu lực 2026-12-15)',
     kqNov26.can_mo_pr === false
     && kqNov26.cat_chuyen.chuyen_trang_thai.length === 0
     && kqNov26.cat_chuyen.can_soat_tay.length === 0
     && kqNov26.sap_het_hieu_luc_khan.length === 0
-    && kqNov26.sap_co_hieu_luc_khan.length === 0,
+    && kqNov26.sap_co_hieu_luc_khan.length === 1
+    && kqNov26.sap_co_hieu_luc_khan[0].so_hieu === '1828/QĐ-CHQ',
     JSON.stringify(kqNov26.thong_ke));
 
   t('2026-11-26: sap_het_hieu_luc_som & sap_co_hieu_luc_som bắt được lô 2026-12-31 / 2027-01-01 (35-36 ngày)',
@@ -71,10 +72,10 @@ try {
 
   // 3. Mốc 2027-01-01: ngày cắt chuyển G
   const kqJan01 = baoCaoCanhHieuLuc({ root: ROOT, ngay: '2027-01-01' });
-  t('2027-01-01: can_mo_pr === true, 10 chuyển trạng thái, 2 soát tay, >= 4 wiki cần rà',
+  t('2027-01-01: can_mo_pr === true, 11 chuyển trạng thái, 2 soát tay, >= 4 wiki cần rà',
     kqJan01.can_mo_pr === true
     && kqJan01.can_canh_bao_issue === true
-    && kqJan01.cat_chuyen.chuyen_trang_thai.length === 10
+    && kqJan01.cat_chuyen.chuyen_trang_thai.length === 11
     && kqJan01.cat_chuyen.can_soat_tay.length === 2
     && kqJan01.cat_chuyen.wiki_can_ra_soat.length >= 4,
     JSON.stringify(kqJan01.thong_ke));
@@ -144,7 +145,7 @@ try {
     cliHelp.includes('--markdown <file>')
     && cliJson.ngay === '2027-01-01'
     && cliJson.can_mo_pr === true
-    && cliJson.cat_chuyen?.chuyen_trang_thai?.length === 10
+    && cliJson.cat_chuyen?.chuyen_trang_thai?.length === 11
     && mdFileContent.includes('# Báo cáo canh hiệu lực — 2026-12-05')
     && mdFileContent.includes('174/2025/NĐ-CP')
     && cliBadDate.status !== 0

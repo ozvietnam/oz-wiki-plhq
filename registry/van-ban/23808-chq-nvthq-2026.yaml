@@ -14,19 +14,25 @@ quan_he:
     - so_hieu: 174/2025/NĐ-CP
       tu_ngay: '2026-11-03'
       pham_vi: Hướng dẫn áp dụng giảm thuế GTGT theo NĐ 174/2025/NĐ-CP ở khâu nhập khẩu
+    - so_hieu: 108/2025/QH15
+      tu_ngay: '2026-11-03'
+      pham_vi: Viện dẫn nguyên tắc tự xác định và tự kê khai nghĩa vụ thuế tại khoản 2 Điều 6 Luật Quản lý thuế 108/2025/QH15
 nguon:
+  - url: https://www.customs.gov.vn/index.jsp?pageId=3&id=106679&cid=1294
+    truy_cap: '2026-12-03'
+  - url: https://files.customs.gov.vn/CustomsCMS/DONG_NAI/2026/11/4/23808_CHQ_NVTHQ_03_11_2026.pdf
+    truy_cap: '2026-12-03'
   - url: https://thuvienphapluat.vn/cong-van/Xuat-nhap-khau/Cong-van-23808-CHQ-NVTHQ-2026-giam-thue-gia-tri-gia-tang-theo-Nghi-dinh-174-2025-ND-CP-731702.aspx
     truy_cap: '2026-11-25'
   - url: https://luatvietnam.vn/thue/cong-van-23808-chq-nvthq-2026-cua-cuc-hai-quan-ve-giam-thue-gia-tri-gia-tang-theo-nghi-dinh-174-2025-nd-cp-454374-d6.html
     truy_cap: '2026-11-25'
 xac_minh:
-  muc: NGUON_B
-  pham_vi: 'Số hiệu 23808/CHQ-NVTHQ (ký hiệu nhắc lại: 23808/2026/CHQ-NVTHQ), ban hành 03-11-2026 bởi Cục Hải quan (Ban Nghiệp vụ thuế Hải quan), đối chiếu qua nguồn bậc B (thuvienphapluat.vn, luatvietnam.vn). Đã rà soát customs.gov.vn, files.customs.gov.vn, vanban.chinhphu.vn, congbao.chinhphu.vn và datafiles.chinhphu.vn: chưa phát hành PDF gốc bậc A công khai.'
-  hieu_luc_da_doi_chieu: false
-  ngay: '2026-11-26'
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu toàn văn PDF ký số bậc A trên Cổng Hải quan (customs.gov.vn id=106679, files.customs.gov.vn/CustomsCMS/DONG_NAI/2026/11/4/23808_CHQ_NVTHQ_03_11_2026.pdf, 2 trang, ký số CỤC HẢI QUAN ngày 03-11-2026, SHA-256 568c6989920985984fef88c6135365fea01306710a89f8bc669c69dd94e6ee85, bản OCR tại raw/ocr/23808-chq-nvthq-2026.ocr.txt): Công văn số 23808/CHQ-NVTHQ ngày 03-11-2026 trả lời Công ty TNHH Xuất Nhập Khẩu và Thương Mại Eureka về mặt hàng gọng kính đeo mắt và kính đeo mắt khung gọng bằng Titan (thuộc mã ngành 3250132, 3250133 tại QĐ 32/2026/QĐ-TTg, không thuộc Phụ lục I NĐ 174/2025/NĐ-CP nên được xem xét giảm thuế GTGT); kiểm tra tại ngày 03-12-2026 trong thời hạn hiệu lực NĐ 174/2025/NĐ-CP (đến hết 31-12-2026) và chưa có văn bản bãi bỏ trên Cổng Hải quan, đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-03'
   boi: antigravity@ozvietnam
-  chan:
-    ma: THIEU_PDF_A
-    ngay: '2026-11-26'
-    viec_tiep: 'Công văn nghiệp vụ Cục Hải quan ngày 03-11-2026 hướng dẫn giảm thuế GTGT theo NĐ 174/2025/NĐ-CP; đã rà soát lại ngày 26-11-2026 trên customs.gov.vn (/customs/api/lay_van_ban), mof.gov.vn, vbpl.vn và congbao.chinhphu.vn: chưa phát hành PDF gốc bậc A.'
-ghi_chu: Đáp ứng issue [miss] #426 (23808/2026/CHQ-NVTHQ). Công văn trả lời vướng mắc giảm thuế GTGT ở khâu nhập khẩu (nhắc lại CV 23020/CHQ-NVTHQ ngày 15-10-2026 và nguyên tắc tự khai tự nộp).
+ghi_chu: Đáp ứng issue [miss]
+toan_van:
+  - raw/download/files.customs.gov.vn/23808-chq-nvthq.pdf
+  - raw/ocr/23808-chq-nvthq-2026.ocr.txt

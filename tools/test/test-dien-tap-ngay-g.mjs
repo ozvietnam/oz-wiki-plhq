@@ -182,11 +182,11 @@ export function chayTestDienTapNgayG() {
     // 2. Diễn tập trực tiếp trên kho thật tại mốc 2027-01-01
     const kqRoot = chayDienTapNgayG({ root: ROOT, ngay: '2027-01-01' });
     t(
-      'kho thật tại mốc 2027-01-01: 10 chuyển tự động (6 HET_HIEU_LUC + 4 CON_HIEU_LUC), 2 soát tay, 0 lỗi sổ, 0 trang wiki lỗi thời',
+      'kho thật tại mốc 2027-01-01: 11 chuyển tự động (6 HET_HIEU_LUC + 5 CON_HIEU_LUC), 2 soát tay, 0 lỗi sổ, 0 trang wiki lỗi thời',
       kqRoot.dat === true
-        && kqRoot.thong_ke.chuyen_tu_dong === 10
+        && kqRoot.thong_ke.chuyen_tu_dong === 11
         && kqRoot.thong_ke.chuyen_het_hieu_luc === 6
-        && kqRoot.thong_ke.chuyen_co_hieu_luc === 4
+        && kqRoot.thong_ke.chuyen_co_hieu_luc === 5
         && kqRoot.thong_ke.can_soat_tay === 2
         && kqRoot.kiem_tra_so.so_loi === 0
         && kqRoot.wiki_loi_thoi.length === 0,
