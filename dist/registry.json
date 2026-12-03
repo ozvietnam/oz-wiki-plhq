@@ -4348,6 +4348,11 @@
             "so_hieu": "05/2017/QH14"
           },
           {
+            "tu": "1828/QĐ-CHQ",
+            "quan_he": "huong_dan",
+            "so_hieu": "05/2017/QH14"
+          },
+          {
             "tu": "23489/CHQ-NVTHQ",
             "quan_he": "huong_dan",
             "so_hieu": "05/2017/QH14"
@@ -7483,6 +7488,11 @@
             "so_hieu": "08/2015/NĐ-CP"
           },
           {
+            "tu": "1310/TCHQ-TXNK",
+            "quan_he": "huong_dan",
+            "so_hieu": "08/2015/NĐ-CP"
+          },
+          {
             "tu": "1391/CHQ-NVTHQ",
             "quan_he": "huong_dan",
             "so_hieu": "08/2015/NĐ-CP"
@@ -7494,6 +7504,11 @@
           },
           {
             "tu": "16107/CHQ-NVTHQ",
+            "quan_he": "huong_dan",
+            "so_hieu": "08/2015/NĐ-CP"
+          },
+          {
+            "tu": "1828/QĐ-CHQ",
             "quan_he": "huong_dan",
             "so_hieu": "08/2015/NĐ-CP"
           },
@@ -13970,6 +13985,13 @@
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "duoc_huong_dan_boi": [
+          {
+            "tu": "23808/CHQ-NVTHQ",
+            "quan_he": "huong_dan",
+            "so_hieu": "108/2025/QH15",
+            "tu_ngay": "2026-11-03",
+            "pham_vi": "Viện dẫn nguyên tắc tự xác định và tự kê khai nghĩa vụ thuế tại khoản 2 Điều 6 Luật Quản lý thuế 108/2025/QH15"
+          },
           {
             "tu": "252/2026/NĐ-CP",
             "quan_he": "huong_dan",
@@ -20687,10 +20709,10 @@
         "hieu_luc_da_doi_chieu": false,
         "chan": {
           "ma": "THIEU_PDF_A",
-          "ngay": "2026-11-26",
-          "viec_tiep": "Đã có PDF bản ký số gốc 28 trang (nguồn thứ cấp); đã truy cập trực tiếp customs.gov.vn (/customs/api/lay_van_ban), vbpl.vn và congbao.chinhphu.vn ngày 26-11-2026 nhưng quy trình nội bộ này chưa được đăng công khai trên Cổng Hải quan hoặc nguồn bậc A khác."
+          "ngay": "2026-12-03",
+          "viec_tiep": "Đã có PDF bản ký số gốc 28 trang (nguồn thứ cấp); đã rà soát lại ngày 03-12-2026 toàn bộ 37 chuyên trang customs.gov.vn (lay_van_ban), tim-kiem-toan-van (chỉ có tin bài tóm tắt aid=215364, 215101 không đính kèm PDF), mof.gov.vn, vbpl.vn, vanban.chinhphu.vn và congbao.chinhphu.vn: quy trình nội bộ này chưa công bố toàn văn trên nguồn bậc A."
         },
-        "ngay": "2026-11-26",
+        "ngay": "2026-12-03",
         "boi": "antigravity@ozvietnam",
         "dieu_khoan": [
           {
@@ -24040,6 +24062,11 @@
             "so_hieu": "121/2025/TT-BTC"
           },
           {
+            "tu": "1828/QĐ-CHQ",
+            "quan_he": "huong_dan",
+            "so_hieu": "121/2025/TT-BTC"
+          },
+          {
             "tu": "581/CHQ-NVTHQ",
             "quan_he": "huong_dan",
             "so_hieu": "121/2025/TT-BTC"
@@ -26252,7 +26279,15 @@
       "slug": "124-2026-tt-btc",
       "van": "c534fd7f0f1aa19fc206b2fc7845339a7a15a0d46d780a0d625db2e8deb19841",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "1828/QĐ-CHQ",
+            "quan_he": "huong_dan",
+            "so_hieu": "124/2026/TT-BTC"
+          }
+        ]
+      }
     },
     {
       "id": "vb:124-tb-chq-2025",
@@ -30437,7 +30472,7 @@
         "chan": {
           "ma": "THIEU_PDF_A",
           "ngay": "2026-12-03",
-          "viec_tiep": "Công văn hướng dẫn phân loại của Tổng cục Hải quan ngày 13-03-2018; chờ thu thập tệp PDF gốc trên files.customs.gov.vn."
+          "viec_tiep": "Công văn hướng dẫn phân loại của Tổng cục Hải quan ngày 13-03-2018; đã rà soát ngày 03-12-2026 toàn bộ 37 chuyên trang customs.gov.vn (lay_van_ban, lưu ý phân biệt với CV 1310/TCHQ-TXNK năm 2023 và CV cùng số ở các cục địa phương), tim-kiem-toan-van, mof.gov.vn, vbpl.vn, vanban.chinhphu.vn và congbao.chinhphu.vn: chưa công bố bản gốc bậc A."
         }
       },
       "ghi_chu": "Nhu cầu #844: ghi rõ năm 2018 tại so_hieu (1310/TCHQ-TXNK/2018) để phân biệt với Công văn 1310/TCHQ-TXNK ngày 24-03-2023 về xác định mã HS xe sát xi chạy trong phạm vi hẹp (1310-tchq-txnk-2023.yaml).",
@@ -30464,10 +30499,21 @@
       ],
       "quan_he": {
         "huong_dan": [
+          "54/2014/QH13",
+          "08/2015/NĐ-CP",
+          "59/2018/NĐ-CP",
           "31/2022/TT-BTC"
         ]
       },
       "nguon": [
+        {
+          "url": "https://www.customs.gov.vn/index.jsp?pageId=3&id=84034&cid=1294",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://files.customs.gov.vn/CustomsCMS/DONG_NAI/2023/3/27/1310_TCHQ_TXNK_24_03_2023.PDF",
+          "truy_cap": "2026-12-03"
+        },
         {
           "url": "https://thuvienphapluat.vn/cong-van/Xuat-nhap-khau/Cong-van-1310-TCHQ-TXNK-2023-xac-dinh-ma-HS-xe-sat-xi-chay-trong-pham-vi-hep-560754.aspx",
           "truy_cap": "2026-12-03"
@@ -30478,21 +30524,20 @@
         }
       ],
       "xac_minh": {
-        "muc": "NGUON_B",
-        "pham_vi": "Công văn số 1310/TCHQ-TXNK ban hành ngày 24-03-2023 của Tổng cục Hải quan hướng dẫn xác định mã số HS và thuế suất đối với mặt hàng xe sát xi có buồng lái gắn động cơ chạy trong phạm vi hẹp (khu vực mỏ, không tham gia giao thông đường quốc lộ, xem xét phân loại nhóm 87.04 căn cứ Giấy chứng nhận của Cục Đăng kiểm Việt Nam); xác minh chéo qua nguồn bậc B (thuvienphapluat.vn, vbpl.ts24.com.vn).",
-        "hieu_luc_da_doi_chieu": false,
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF gốc bậc A trên Cổng Hải quan (customs.gov.vn id=84034, files.customs.gov.vn/CustomsCMS/DONG_NAI/2023/3/27/1310_TCHQ_TXNK_24_03_2023.PDF, 2 trang, SHA-256 786c88078ac9aedfd079aa9404548848fbae66ff67dab9b06bc9cb2c1ff48bf0, bản OCR tại raw/ocr/1310-tchq-txnk-2023.ocr.txt): Phó Cục trưởng Cục Thuế XNK ký TL. Tổng cục trưởng ngày 24-03-2023 trả lời Công ty TNHH Thiết bị công nghiệp nặng MICO về xe sát xi đã gắn động cơ có buồng lái chạy trong phạm vi hẹp (chưa đủ cơ sở định danh tại thời điểm hồ sơ do thiếu ti nâng ben và thùng xe; nếu được Cục Đăng kiểm Việt Nam cấp Giấy chứng nhận ô tô tải tự đổ không sử dụng trên đường quốc lộ thì xem xét phân loại mã HS 8704.10); kiểm tra tại ngày 03-12-2026 Danh mục 31/2022/TT-BTC còn hiệu lực (lưu ý Thông tư 14/2015/TT-BTC viện dẫn kèm đã hết hiệu lực từ 15-09-2026), công văn chưa có văn bản bãi bỏ trên Cổng Hải quan.",
+        "hieu_luc_da_doi_chieu": true,
         "ngay": "2026-12-03",
-        "boi": "antigravity@ozvietnam",
-        "chan": {
-          "ma": "THIEU_PDF_A",
-          "ngay": "2026-12-03",
-          "viec_tiep": "Công văn hướng dẫn phân loại của Tổng cục Hải quan ngày 24-03-2023; chờ thu thập tệp PDF gốc trên files.customs.gov.vn."
-        }
+        "boi": "antigravity@ozvietnam"
       },
       "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#844). Công văn mới nhất mang ký hiệu 1310/TCHQ-TXNK (ngày 24-03-2023 về xe sát xi chạy trong phạm vi hẹp); công văn cùng ký hiệu ban hành năm 2018 về máy công trình được tách riêng tại 1310-tchq-txnk-2018.yaml (1310/TCHQ-TXNK/2018).",
+      "toan_van": [
+        "raw/download/files.customs.gov.vn/1310-tchq-txnk.pdf",
+        "raw/ocr/1310-tchq-txnk-2023.ocr.txt"
+      ],
       "slug": "1310-tchq-txnk-2023",
-      "van": "91e5b64b64b1010c4a9c76b4d4f62f459decf99ec7b6494cdbecd9d4d18b8ae4",
-      "bac_nguon_cao_nhat": "B",
+      "van": "6b767f4618c996d657bd58b4ed0b5340d3b68f950a4d6e1704a531cfa50aaef3",
+      "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
     {
@@ -42928,12 +42973,12 @@
         "muc": "NGUON_THU_CAP",
         "pham_vi": "Quyết định nghiệp vụ nội bộ ngành Hải quan ngày 26-06-2020 về Sổ tay nghiệp vụ kế toán thuế và thu khác trên hệ thống KTTTT (được dẫn chiếu tại Công văn 787/TCHQ-TXNK ngày 18-02-2025); chờ bản gốc công bố trên customs.gov.vn.",
         "hieu_luc_da_doi_chieu": false,
-        "ngay": "2026-11-26",
+        "ngay": "2026-12-03",
         "boi": "antigravity@ozvietnam",
         "chan": {
           "ma": "THIEU_PDF_A",
-          "ngay": "2026-11-26",
-          "viec_tiep": "Quyết định sổ tay nghiệp vụ nội bộ ngành Hải quan; đã rà soát ngày 26-11-2026 trên customs.gov.vn (/customs/api/lay_van_ban), mof.gov.vn, vbpl.vn và congbao.chinhphu.vn đều chưa công bố bản gốc bậc A."
+          "ngay": "2026-12-03",
+          "viec_tiep": "Quyết định sổ tay nghiệp vụ nội bộ ngành Hải quan; đã rà soát lại ngày 03-12-2026 toàn bộ 37 chuyên trang customs.gov.vn (lay_van_ban, lưu ý phân biệt với các QĐ cùng số 1647 khác năm), tim-kiem-toan-van (chỉ có tin nhắc aid=141534 không đính kèm PDF), mof.gov.vn, vbpl.vn, vanban.chinhphu.vn và congbao.chinhphu.vn: đều chưa công bố bản gốc bậc A."
         }
       },
       "ghi_chu": "Đóng điểm mù WIKI_NHAC_CHUA_DANG_KY từ wiki/sources/787-tchq-txnk-2025.md.",
@@ -43453,6 +43498,11 @@
           },
           {
             "tu": "16107/CHQ-NVTHQ",
+            "quan_he": "huong_dan",
+            "so_hieu": "167/2025/NĐ-CP"
+          },
+          {
+            "tu": "1828/QĐ-CHQ",
             "quan_he": "huong_dan",
             "so_hieu": "167/2025/NĐ-CP"
           }
@@ -51203,13 +51253,37 @@
       "ten": "Về việc ban hành Quy trình kiểm tra xuất xứ hàng hóa xuất khẩu, nhập khẩu sau khi hàng hóa đã được thông quan",
       "co_quan": "CHQ",
       "ngay_ban_hanh": "2026-11-12",
-      "tinh_trang": "CHUA_XAC_MINH",
+      "hieu_luc_tu": "2026-12-15",
+      "tinh_trang": "CHUA_CO_HIEU_LUC",
       "nhanh": [
         "xuat-xu-fta/quy-tac-xuat-xu",
         "hai-quan/kiem-tra-giam-sat",
         "hai-quan/so-tay-nghiep-vu"
       ],
+      "quan_he": {
+        "huong_dan": [
+          "54/2014/QH13",
+          "05/2017/QH14",
+          "08/2015/NĐ-CP",
+          "167/2025/NĐ-CP",
+          "31/2018/NĐ-CP",
+          "38/2015/TT-BTC",
+          "39/2018/TT-BTC",
+          "121/2025/TT-BTC",
+          "33/2023/TT-BTC",
+          "124/2026/TT-BTC",
+          "467/QĐ-CHQ"
+        ]
+      },
       "nguon": [
+        {
+          "url": "https://www.customs.gov.vn/index.jsp?pageId=3&id=106868&cid=1294",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2026/11/16/VB_1828.pdf.pdf",
+          "truy_cap": "2026-12-03"
+        },
         {
           "url": "https://thuvienphapluat.vn/van-ban/Xuat-nhap-khau/Quyet-dinh-1828-QD-CHQ-2026-Quy-trinh-kiem-tra-xuat-xu-hang-hoa-xuat-nhap-khau-sau-khi-da-duoc-thong-quan-734179.aspx",
           "truy_cap": "2026-12-01"
@@ -51220,21 +51294,37 @@
         }
       ],
       "xac_minh": {
-        "muc": "NGUON_B",
-        "pham_vi": "Số hiệu 1828/QĐ-CHQ ban hành ngày 12-11-2026 bởi Cục Hải quan, có hiệu lực từ ngày 15-12-2026, xác minh chéo qua nguồn bậc B (thuvienphapluat.vn, luatvietnam.vn). Tại thời điểm 2026-12-01 văn bản chưa tới ngày có hiệu lực và chưa có link PDF bậc A trực tiếp ngoài SPA customs.gov.vn.",
-        "hieu_luc_da_doi_chieu": false,
-        "ngay": "2026-12-01",
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF gốc bậc A trên Cổng Hải quan (customs.gov.vn id=106868, files.customs.gov.vn/CustomsCMS/TONG_CUC/2026/11/16/VB_1828.pdf.pdf, 10 trang, SHA-256 d5509a9e3655dc9c8e0ce8c9f83bd8b3a064c3f7a24bb74b25dacb25a9adb3de, bản OCR tại raw/ocr/1828-qd-chq-2026.ocr.txt): Phó Cục trưởng Nguyễn Thành Hưng ký KT. Cục trưởng ngày 12-11-2026; Điều 1 ban hành Quy trình kiểm tra xuất xứ hàng hóa XNK sau khi thông quan kèm 03 Biểu mẫu; Điều 2 quy định hiệu lực thi hành kể từ ngày 15-12-2026 (nội dung Điều 5 và Điều 6 Quy trình dẫn chiếu áp dụng cùng Quyết định 467/QĐ-CHQ); đối chiếu tại ngày 03-12-2026 văn bản chưa đến ngày có hiệu lực (CHUA_CO_HIEU_LUC) và chưa có văn bản sửa đổi, bãi bỏ trên Cổng Hải quan.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-03",
         "boi": "antigravity@ozvietnam",
-        "chan": {
-          "ma": "THIEU_PDF_A",
-          "ngay": "2026-12-01",
-          "viec_tiep": "Quyết định quy trình nội bộ Cục Hải quan ban hành 12-11-2026; chờ trạm customs.gov.vn (headless Playwright) thu thập link PDF trên files.customs.gov.vn."
-        }
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Ban hành kèm theo Quyết định này: 1. Quy trình kiêm tra xuất xứ hàng hóa xuất khẩu, nhập khâu sau khi hàng hóa đã được thông quan. 2. Phụ lục kèm theo Quy trình gồm các biêu mẫu: ; Mẫu số 01: Số theo dõi kết quả kiểm tra xuất xứ hang hóa xuất khâu, nhập khâu sau khi hàng hóa đã được thông quan. Mẫu số 02: Phiéu chuyền kết quả kiêm tra/thông tin nội bộ. Mẫu so 03: Phiếu chuyền thông tin.",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Quyết định này có hiệu lực thi hành ké từ ngày 15/12/2026. Trong quá trình thực hiện, nếu các văn bản được dẫn chiều dé áp dụng tại Quy trình ban hành kèm theo Quyét định này được sửa đôi, bổ sung hoặc thay thé bằng các văn bản mới thì các nội dung được dẫn chiếu áp dụng theo quy định tại các văn bản mới.",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Thủ trưởng các đơn vị thuộc Cục Hải quan chịu trách nhiệm tô chức thi hành Quyết định này. Trong quá trình thực hiện, nêu phát sinh vướng mắc, các đơn vị tông hợp báo cáo và đề xuất về Cục Hải quan. Yt",
+            "trang_pdf": 2
+          }
+        ]
       },
       "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#812). Quy trình hậu kiểm xuất xứ hàng hóa XNK sau thông quan dựa trên quản lý rủi ro, áp dụng từ 15-12-2026.",
+      "toan_van": [
+        "raw/download/files.customs.gov.vn/1828-qd-chq.pdf",
+        "raw/ocr/1828-qd-chq-2026.ocr.txt"
+      ],
       "slug": "1828-qd-chq-2026",
-      "van": "63200760977aec75ba2d8ea59df04d4d81d8a79f44c82e93c9d90839cb92af29",
-      "bac_nguon_cao_nhat": "B",
+      "van": "4e54d30dde87144214f27ac2ac944cde2655b9afe816cf778ce36c07a887993b",
+      "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
     {
@@ -55724,12 +55814,12 @@
         "muc": "NGUON_B",
         "pham_vi": "Số hiệu 1920/QĐ-TCHQ, tiêu đề, ngày ban hành 28-06-2018 (đối chiếu qua nguồn bậc B thuvienphapluat.vn); đã rà soát ngày 21-11-2026 trên Cổng Hải quan (customs.gov.vn / all-1990-2026.csv), Hệ thống văn bản Chính phủ (vanban.chinhphu.vn), Công báo (congbao.chinhphu.vn) và Cổng Bộ Tài chính (mof.gov.vn) đều chưa công bố bản gốc PDF bậc A nên hiệu lực và quan hệ với QĐ 2538/QĐ-TCHQ chưa đối chiếu trực tiếp từ nguồn bậc A.",
         "hieu_luc_da_doi_chieu": false,
-        "ngay": "2026-11-26",
+        "ngay": "2026-12-03",
         "boi": "antigravity@ozvietnam",
         "chan": {
           "ma": "THIEU_PDF_A",
-          "ngay": "2026-11-26",
-          "viec_tiep": "Quyết định ban hành Sổ tay nghiệp vụ nội bộ ngành hải quan; đã rà soát lại ngày 26-11-2026 trên customs.gov.vn (/customs/api/lay_van_ban), mof.gov.vn, vbpl.vn và congbao.chinhphu.vn đều chưa công bố bản gốc PDF bậc A."
+          "ngay": "2026-12-03",
+          "viec_tiep": "Quyết định ban hành Sổ tay nghiệp vụ nội bộ ngành Hải quan; đã rà soát lại ngày 03-12-2026 toàn bộ 37 chuyên trang customs.gov.vn (lay_van_ban), tim-kiem-toan-van (chỉ có tin bài tổng hợp aid=63054 không đính kèm PDF), mof.gov.vn, vbpl.vn, vanban.chinhphu.vn và congbao.chinhphu.vn: đều chưa công bố bản gốc PDF bậc A."
         }
       },
       "ghi_chu": "Gia đình sổ tay hải quan. Cùng ngày 28-06-2018 TCHQ ban hành loạt sổ tay nghiệp vụ (1920 thông quan, 1921 phân loại, 1925 quản lý thuế).",
@@ -55970,12 +56060,12 @@
         "muc": "NGUON_B",
         "pham_vi": "Số hiệu 1925/QĐ-TCHQ, tiêu đề, ngày ban hành 28-06-2018 (đối chiếu qua nguồn bậc B thuvienphapluat.vn); đã rà soát ngày 21-11-2026 trên Cổng Hải quan (customs.gov.vn / all-1990-2026.csv), Hệ thống văn bản Chính phủ (vanban.chinhphu.vn), Công báo (congbao.chinhphu.vn) và Cổng Bộ Tài chính (mof.gov.vn) đều chưa công bố bản gốc PDF bậc A nên hiệu lực chưa đối chiếu trực tiếp từ nguồn bậc A.",
         "hieu_luc_da_doi_chieu": false,
-        "ngay": "2026-11-26",
+        "ngay": "2026-12-03",
         "boi": "antigravity@ozvietnam",
         "chan": {
           "ma": "THIEU_PDF_A",
-          "ngay": "2026-11-26",
-          "viec_tiep": "Quyết định ban hành Sổ tay nghiệp vụ quản lý thuế XNK nội bộ ngành hải quan; đã rà soát lại ngày 26-11-2026 trên customs.gov.vn (/customs/api/lay_van_ban), mof.gov.vn, vbpl.vn và congbao.chinhphu.vn đều chưa công bố bản gốc PDF bậc A."
+          "ngay": "2026-12-03",
+          "viec_tiep": "Quyết định ban hành Sổ tay nghiệp vụ quản lý thuế XNK nội bộ ngành Hải quan; đã rà soát lại ngày 03-12-2026 toàn bộ 37 chuyên trang customs.gov.vn (lay_van_ban), tim-kiem-toan-van (chỉ có tin bài tổng hợp aid=63054 không đính kèm PDF), mof.gov.vn, vbpl.vn, vanban.chinhphu.vn và congbao.chinhphu.vn: đều chưa công bố bản gốc PDF bậc A."
         }
       },
       "ghi_chu": "Gia đình sổ tay hải quan — mảng quản lý thuế cấp Chi cục (thuế XK/NK, miễn giảm hoàn).",
@@ -64041,10 +64131,10 @@
         "hieu_luc_da_doi_chieu": false,
         "chan": {
           "ma": "THIEU_PDF_A",
-          "ngay": "2026-11-26",
-          "viec_tiep": "Đã có PDF bản ký gốc dấu đỏ từ quangtri.gov.vn (nguồn C); đã truy cập trực tiếp customs.gov.vn (/customs/api/lay_van_ban), vbpl.vn và congbao.chinhphu.vn ngày 26-11-2026 nhưng quy trình nội bộ này chưa được đăng tải trên Cổng Hải quan hoặc cổng bậc A."
+          "ngay": "2026-12-03",
+          "viec_tiep": "Đã có PDF bản ký gốc dấu đỏ từ quangtri.gov.vn (cổng tỉnh); đã rà soát lại ngày 03-12-2026 toàn bộ 37 chuyên trang customs.gov.vn (lay_van_ban), tim-kiem-toan-van (chỉ có tin bài tóm tắt aid=215272, 219060 không đính kèm PDF), mof.gov.vn, vbpl.vn, vanban.chinhphu.vn và congbao.chinhphu.vn: quy trình nội bộ này chưa đăng tải toàn văn trên nguồn bậc A."
         },
-        "ngay": "2026-11-26",
+        "ngay": "2026-12-03",
         "boi": "antigravity@ozvietnam",
         "dieu_khoan": [
           {
@@ -65336,10 +65426,10 @@
         "hieu_luc_da_doi_chieu": false,
         "chan": {
           "ma": "THIEU_PDF_A",
-          "ngay": "2026-11-26",
-          "viec_tiep": "Đã truy cập trực tiếp customs.gov.vn (/customs/api/lay_van_ban), vbpl.vn và congbao.chinhphu.vn ngày 26-11-2026 nhưng QĐ 2169/QĐ-CHQ chưa được công bố công khai trên cổng bậc A (hiện chỉ có bản Google Drive do ISEC Hải quan chia sẻ)."
+          "ngay": "2026-12-03",
+          "viec_tiep": "Đã rà soát lại ngày 03-12-2026 toàn bộ 37 chuyên trang customs.gov.vn (lay_van_ban), tim-kiem-toan-van, mof.gov.vn, vbpl.vn, vanban.chinhphu.vn và congbao.chinhphu.vn: QĐ 2169/QĐ-CHQ chưa được công bố công khai trên cổng bậc A (hiện chỉ có bản PDF ký số Google Drive chia sẻ ngoài cổng)."
         },
-        "ngay": "2026-11-26",
+        "ngay": "2026-12-03",
         "boi": "antigravity@ozvietnam",
         "nguon_da_mo": [
           "drive.google.com/.../1aYmalFpHrMnQ2gn5mZ8JIk-v6krhXJds/view (Cục Hải quan chia sẻ qua ISEC Hải quan)"
@@ -72487,10 +72577,23 @@
             "so_hieu": "174/2025/NĐ-CP",
             "tu_ngay": "2026-11-03",
             "pham_vi": "Hướng dẫn áp dụng giảm thuế GTGT theo NĐ 174/2025/NĐ-CP ở khâu nhập khẩu"
+          },
+          {
+            "so_hieu": "108/2025/QH15",
+            "tu_ngay": "2026-11-03",
+            "pham_vi": "Viện dẫn nguyên tắc tự xác định và tự kê khai nghĩa vụ thuế tại khoản 2 Điều 6 Luật Quản lý thuế 108/2025/QH15"
           }
         ]
       },
       "nguon": [
+        {
+          "url": "https://www.customs.gov.vn/index.jsp?pageId=3&id=106679&cid=1294",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://files.customs.gov.vn/CustomsCMS/DONG_NAI/2026/11/4/23808_CHQ_NVTHQ_03_11_2026.pdf",
+          "truy_cap": "2026-12-03"
+        },
         {
           "url": "https://thuvienphapluat.vn/cong-van/Xuat-nhap-khau/Cong-van-23808-CHQ-NVTHQ-2026-giam-thue-gia-tri-gia-tang-theo-Nghi-dinh-174-2025-ND-CP-731702.aspx",
           "truy_cap": "2026-11-25"
@@ -72501,21 +72604,20 @@
         }
       ],
       "xac_minh": {
-        "muc": "NGUON_B",
-        "pham_vi": "Số hiệu 23808/CHQ-NVTHQ (ký hiệu nhắc lại: 23808/2026/CHQ-NVTHQ), ban hành 03-11-2026 bởi Cục Hải quan (Ban Nghiệp vụ thuế Hải quan), đối chiếu qua nguồn bậc B (thuvienphapluat.vn, luatvietnam.vn). Đã rà soát customs.gov.vn, files.customs.gov.vn, vanban.chinhphu.vn, congbao.chinhphu.vn và datafiles.chinhphu.vn: chưa phát hành PDF gốc bậc A công khai.",
-        "hieu_luc_da_doi_chieu": false,
-        "ngay": "2026-11-26",
-        "boi": "antigravity@ozvietnam",
-        "chan": {
-          "ma": "THIEU_PDF_A",
-          "ngay": "2026-11-26",
-          "viec_tiep": "Công văn nghiệp vụ Cục Hải quan ngày 03-11-2026 hướng dẫn giảm thuế GTGT theo NĐ 174/2025/NĐ-CP; đã rà soát lại ngày 26-11-2026 trên customs.gov.vn (/customs/api/lay_van_ban), mof.gov.vn, vbpl.vn và congbao.chinhphu.vn: chưa phát hành PDF gốc bậc A."
-        }
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF ký số bậc A trên Cổng Hải quan (customs.gov.vn id=106679, files.customs.gov.vn/CustomsCMS/DONG_NAI/2026/11/4/23808_CHQ_NVTHQ_03_11_2026.pdf, 2 trang, ký số CỤC HẢI QUAN ngày 03-11-2026, SHA-256 568c6989920985984fef88c6135365fea01306710a89f8bc669c69dd94e6ee85, bản OCR tại raw/ocr/23808-chq-nvthq-2026.ocr.txt): Công văn số 23808/CHQ-NVTHQ ngày 03-11-2026 trả lời Công ty TNHH Xuất Nhập Khẩu và Thương Mại Eureka về mặt hàng gọng kính đeo mắt và kính đeo mắt khung gọng bằng Titan (thuộc mã ngành 3250132, 3250133 tại QĐ 32/2026/QĐ-TTg, không thuộc Phụ lục I NĐ 174/2025/NĐ-CP nên được xem xét giảm thuế GTGT); kiểm tra tại ngày 03-12-2026 trong thời hạn hiệu lực NĐ 174/2025/NĐ-CP (đến hết 31-12-2026) và chưa có văn bản bãi bỏ trên Cổng Hải quan, đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-03",
+        "boi": "antigravity@ozvietnam"
       },
       "ghi_chu": "Đáp ứng issue [miss]",
+      "toan_van": [
+        "raw/download/files.customs.gov.vn/23808-chq-nvthq.pdf",
+        "raw/ocr/23808-chq-nvthq-2026.ocr.txt"
+      ],
       "slug": "23808-chq-nvthq-2026",
-      "van": "c3a0b110912be9a864d94d80c54d49ccc71a7773468bd0281b47eea49b7bcac6",
-      "bac_nguon_cao_nhat": "B",
+      "van": "ff853e99efff7da62efab62b112191bb30f1c210b1954b590aa1090ea9f5911f",
+      "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
     {
@@ -74101,12 +74203,12 @@
         "muc": "NGUON_B",
         "pham_vi": "Công văn số 24137/CHQ-NVTHQ ban hành ngày 11-11-2026 của Cục Hải quan (Ban Nghiệp vụ thuế hải quan) hướng dẫn chính sách thuế nhập khẩu đối với hạt dưa lưới dùng làm giống theo Nghị định 134/2016/NĐ-CP; xác minh chéo qua nguồn bậc B (thuvienphapluat.vn, luatvietnam.vn).",
         "hieu_luc_da_doi_chieu": false,
-        "ngay": "2026-12-01",
+        "ngay": "2026-12-03",
         "boi": "antigravity@ozvietnam",
         "chan": {
           "ma": "THIEU_PDF_A",
-          "ngay": "2026-12-01",
-          "viec_tiep": "Công văn nghiệp vụ Cục Hải quan ngày 11-11-2026; chờ trạm customs.gov.vn thu thập PDF gốc trên files.customs.gov.vn."
+          "ngay": "2026-12-03",
+          "viec_tiep": "Công văn nghiệp vụ Cục Hải quan ngày 11-11-2026; đã rà soát ngày 03-12-2026 toàn bộ 37 chuyên trang customs.gov.vn (lay_van_ban), tim-kiem-toan-van, mof.gov.vn, vbpl.vn, vanban.chinhphu.vn và congbao.chinhphu.vn: chưa công bố PDF gốc bậc A."
         }
       },
       "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#814).",
@@ -74390,12 +74492,12 @@
         "muc": "NGUON_B",
         "pham_vi": "Công văn số 24259/CHQ-GSQL ban hành ngày 13-11-2026 của Cục Hải quan phản hồi kiến nghị cộng đồng doanh nghiệp (qua VCCI) về ghi nhãn phụ và nhập khẩu song song đối với hàng hóa có ký hiệu ® trên tem nhãn; xác minh chéo qua nguồn bậc B (thuvienphapluat.vn, luatvietnam.vn).",
         "hieu_luc_da_doi_chieu": false,
-        "ngay": "2026-12-01",
+        "ngay": "2026-12-03",
         "boi": "antigravity@ozvietnam",
         "chan": {
           "ma": "THIEU_PDF_A",
-          "ngay": "2026-12-01",
-          "viec_tiep": "Công văn nghiệp vụ Cục Hải quan ngày 13-11-2026; chờ trạm customs.gov.vn thu thập PDF gốc trên files.customs.gov.vn."
+          "ngay": "2026-12-03",
+          "viec_tiep": "Công văn nghiệp vụ Cục Hải quan ngày 13-11-2026; đã rà soát ngày 03-12-2026 toàn bộ 37 chuyên trang customs.gov.vn (lay_van_ban), tim-kiem-toan-van (chỉ có tin bài tóm tắt aid=219976 không đính kèm PDF), mof.gov.vn, vbpl.vn, vanban.chinhphu.vn và congbao.chinhphu.vn: chưa công bố PDF gốc bậc A."
         }
       },
       "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#815). Hướng dẫn tháo gỡ vướng mắc về ghi nhãn phụ và nhập khẩu song song đối với hàng hóa có ký hiệu ® trên nhãn.",
@@ -77123,12 +77225,12 @@
         "muc": "NGUON_B",
         "pham_vi": "Số hiệu 2538/QĐ-TCHQ, ngày ban hành 01-11-2024, cơ quan ban hành Tổng cục Hải quan, đối chiếu qua nguồn bậc B (thuvienphapluat.vn) và bản PDF đăng lại trên cổng VASEP (QD 2538 TCHQ.pdf, 3.420.594 byte): quy định quy trình thủ tục hải quan đối với hàng hóa XNK, hàng vận chuyển chịu sự giám sát hải quan và hàng gửi qua dịch vụ chuyển phát nhanh khi hệ thống điện tử của hải quan gặp sự cố (liên kết quy trình tại Quyết định 1966/QĐ-TCHQ ngày 10-07-2015). Đã rà soát ngày 18-11-2026 trên Cổng Hải quan (customs.gov.vn — OZV-1421), Hệ thống văn bản Chính phủ (vanban.chinhphu.vn — classid=1,2), Công báo (congbao.chinhphu.vn) và Cổng Bộ Tài chính (mof.gov.vn): đều không đăng tải bản gốc bậc A của quyết định quy trình nội bộ này. Giữ NGUON_B.",
         "hieu_luc_da_doi_chieu": false,
-        "ngay": "2026-11-26",
+        "ngay": "2026-12-03",
         "boi": "antigravity@ozvietnam",
         "chan": {
           "ma": "THIEU_PDF_A",
-          "ngay": "2026-11-26",
-          "viec_tiep": "Quyết định quy trình nghiệp vụ nội bộ ngành hải quan (áp dụng khi hệ thống điện tử gặp sự cố, không đăng Công báo); đã rà soát lại ngày 26-11-2026 trên customs.gov.vn (/customs/api/lay_van_ban), mof.gov.vn, vbpl.vn và congbao.chinhphu.vn đều không có bản gốc bậc A."
+          "ngay": "2026-12-03",
+          "viec_tiep": "Quyết định quy trình nghiệp vụ nội bộ ngành Hải quan (không đăng Công báo); đã rà soát lại ngày 03-12-2026 toàn bộ 37 chuyên trang customs.gov.vn (lay_van_ban), tim-kiem-toan-van (chỉ có bài tin aid=207882 không đính kèm PDF), mof.gov.vn, vbpl.vn, vanban.chinhphu.vn và congbao.chinhphu.vn: đều không có bản gốc bậc A."
         }
       },
       "ghi_chu": "HIỆN HÀNH của sổ tay quy trình thủ tục hải quan TCHQ (gia đình sổ tay hải quan — rà 30/10).",
@@ -88319,6 +88421,14 @@
       },
       "nguon": [
         {
+          "url": "https://www.customs.gov.vn/index.jsp?pageId=3&id=95317&cid=1294",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://files.customs.gov.vn/CustomsCMS/DONG_NAI/2024/6/28/3044_TCHQ_TXNK_26_06_2024.PDF",
+          "truy_cap": "2026-12-03"
+        },
+        {
           "url": "https://thuvienphapluat.vn/cong-van/Xuat-nhap-khau/Cong-van-3044-TCHQ-TXNK-2024-ma-so-HS-mat-hang-mang-cuon-615242.aspx",
           "truy_cap": "2026-12-03"
         },
@@ -88328,21 +88438,20 @@
         }
       ],
       "xac_minh": {
-        "muc": "NGUON_B",
-        "pham_vi": "Công văn số 3044/TCHQ-TXNK ban hành ngày 26-06-2024 của Tổng cục Hải quan trả lời Công ty TNHH NML Toàn Cầu về mã số HS mặt hàng màng cuộn khai báo tên thương mại \"PET/CPP Film\" (yêu cầu căn cứ hàm lượng từng loại polymer, tài liệu kỹ thuật nhà sản xuất theo Thông tư 31/2022/TT-BTC hoặc thực hiện thủ tục xác định trước mã số theo Điều 18, 28 Luật Hải quan 54/2014/QH13, Điều 23, 24 NĐ 08/2015/NĐ-CP và khoản 3 Điều 1 TT 39/2018/TT-BTC); xác minh chéo qua nguồn bậc B (thuvienphapluat.vn, luatvietnam.vn).",
-        "hieu_luc_da_doi_chieu": false,
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF gốc bậc A trên Cổng Hải quan (customs.gov.vn id=95317, files.customs.gov.vn/CustomsCMS/DONG_NAI/2024/6/28/3044_TCHQ_TXNK_26_06_2024.PDF, 1 trang, SHA-256 12100f2bd3054177821d2690d578c4b4cb16d9e022ccad80051fddb32d254df9, bản OCR tại raw/ocr/3044-tchq-txnk-2024.ocr.txt): Công văn số 3044/TCHQ-TXNK ngày 26-06-2024 của Tổng cục Hải quan trả lời Công ty TNHH NML Toàn Cầu về mặt hàng màng cuộn \"PET/CPP Film\" (yêu cầu cung cấp hàm lượng mỗi loại polymer và tài liệu kỹ thuật nhà sản xuất theo Thông tư 31/2022/TT-BTC hoặc làm thủ tục xác định trước mã số theo Điều 18, 28 Luật Hải quan 54/2014/QH13, Điều 23, 24 NĐ 08/2015/NĐ-CP và khoản 3 Điều 1 TT 39/2018/TT-BTC); kiểm tra tại ngày 03-12-2026 Danh mục 31/2022/TT-BTC và quy định xác định trước mã số còn hiệu lực (lưu ý Thông tư 14/2015/TT-BTC và 17/2021/TT-BTC viện dẫn kèm đã hết hiệu lực từ 15-09-2026), công văn chưa có văn bản bãi bỏ trên Cổng Hải quan.",
+        "hieu_luc_da_doi_chieu": true,
         "ngay": "2026-12-03",
-        "boi": "antigravity@ozvietnam",
-        "chan": {
-          "ma": "THIEU_PDF_A",
-          "ngay": "2026-12-03",
-          "viec_tiep": "Công văn hướng dẫn phân loại của Tổng cục Hải quan ngày 26-06-2024; chờ thu thập tệp PDF gốc trên files.customs.gov.vn."
-        }
+        "boi": "antigravity@ozvietnam"
       },
       "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#846). Hướng dẫn căn cứ hồ sơ kỹ thuật (hàm lượng polymer thành phần) và thủ tục xác định trước mã số đối với mặt hàng màng nhựa ghép dạng cuộn (PET/CPP Film).",
+      "toan_van": [
+        "raw/download/files.customs.gov.vn/3044-tchq-txnk.pdf",
+        "raw/ocr/3044-tchq-txnk-2024.ocr.txt"
+      ],
       "slug": "3044-tchq-txnk-2024",
       "van": "c01020d51456daa9122a7e5693ce0ac3208b74595b11154b69b74863a02bfb45",
-      "bac_nguon_cao_nhat": "B",
+      "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
     {
@@ -89626,6 +89735,11 @@
           },
           {
             "tu": "11/2024/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "31/2018/NĐ-CP"
+          },
+          {
+            "tu": "1828/QĐ-CHQ",
             "quan_he": "huong_dan",
             "so_hieu": "31/2018/NĐ-CP"
           },
@@ -94836,12 +94950,12 @@
         "muc": "NGUON_B",
         "pham_vi": "Đối chiếu qua Thư viện Pháp luật (629723) và bản PDF đăng lại trên cổng doanh nghiệp dược: Quyết định 3235/QĐ-BYT ngày 01-11-2024 (hiệu lực từ 30-01-2025); đang chờ bản PDF gốc ký số trên cổng moh.gov.vn / dav.gov.vn.",
         "hieu_luc_da_doi_chieu": false,
-        "ngay": "2026-11-26",
+        "ngay": "2026-12-03",
         "boi": "antigravity@ozvietnam",
         "chan": {
           "ma": "THIEU_PDF_A",
-          "ngay": "2026-11-26",
-          "viec_tiep": "Đã rà soát ngày 26-11-2026 trên moh.gov.vn (/portal/api/lay_van_ban), vbpl.vn, congbao.chinhphu.vn, vanban.chinhphu.vn và dav.gov.vn: đều chưa đăng tải bản gốc bậc A của 3235/QĐ-BYT; chờ cổng BYT công bố."
+          "ngay": "2026-12-03",
+          "viec_tiep": "Đã rà soát lại ngày 03-12-2026 trên moh.gov.vn (2.529 văn bản CHUYEN_TRANG=156 và tim-kiem-toan-van), dav.gov.vn, vbpl.vn (chỉ có 3235/2004/QĐ-BYT), congbao.chinhphu.vn và vanban.chinhphu.vn: chưa công bố bản gốc bậc A; ghi nhận có bản PDF ký số đăng lại trên cổng bệnh viện tỉnh (bvdkbaclieu.gov.vn/.../464_Quyet_dinh-3235-QD-BYT_c804bb8baa.pdf, 5 trang) nhưng không thuộc danh sách nguồn bậc A."
         }
       },
       "ghi_chu": "Đóng điểm mù WIKI_NHAC_CHUA_DANG_KY từ wiki/sources/18-2026-tt-byt.md.",
@@ -96774,6 +96888,11 @@
         ],
         "duoc_huong_dan_boi": [
           {
+            "tu": "1828/QĐ-CHQ",
+            "quan_he": "huong_dan",
+            "so_hieu": "33/2023/TT-BTC"
+          },
+          {
             "tu": "467/QĐ-CHQ",
             "quan_he": "huong_dan",
             "so_hieu": "33/2023/TT-BTC"
@@ -98674,12 +98793,12 @@
         "muc": "NGUON_B",
         "pham_vi": "Số hiệu 3366/CHQ-GSQL, ngày ban hành 25-04-2025, cơ quan ban hành Cục Hải quan (Ban Giám sát quản lý về hải quan), trích yếu về chính sách quản lý đối với hàng hóa xuất khẩu, nhập khẩu chứa tiền chất công nghiệp — đã đối chiếu qua nguồn bậc B (thuvienphapluat.vn, mã văn bản 655019) và bản đăng lại trên hethongphapluat.com. Đã rà soát ngày 18-11-2026 trên Cổng Hải quan (customs.gov.vn — OZV-1421), Hệ thống văn bản Chính phủ (vanban.chinhphu.vn — classid=1,2), Công báo (congbao.chinhphu.vn) và Cổng Bộ Tài chính (mof.gov.vn): đều không đăng tải bản gốc bậc A của công văn hướng dẫn nghiệp vụ này. Nâng từ NGUON_THU_CAP lên NGUON_B.",
         "hieu_luc_da_doi_chieu": false,
-        "ngay": "2026-11-26",
+        "ngay": "2026-12-03",
         "boi": "antigravity@ozvietnam",
         "chan": {
           "ma": "THIEU_PDF_A",
-          "ngay": "2026-11-26",
-          "viec_tiep": "Công văn hướng dẫn nghiệp vụ của Cục Hải quan (không đăng Công báo); đã rà soát lại ngày 26-11-2026 trên customs.gov.vn (/customs/api/lay_van_ban), mof.gov.vn, vbpl.vn và congbao.chinhphu.vn đều chưa công bố bản gốc bậc A."
+          "ngay": "2026-12-03",
+          "viec_tiep": "Công văn hướng dẫn nghiệp vụ của Cục Hải quan (không đăng Công báo); đã rà soát lại ngày 03-12-2026 toàn bộ 37 chuyên trang customs.gov.vn (lay_van_ban), tim-kiem-toan-van, mof.gov.vn, vbpl.vn, vanban.chinhphu.vn và congbao.chinhphu.vn: đều chưa công bố bản gốc bậc A."
         }
       },
       "ghi_chu": "Công văn Cục Hải quan (GSQL) — tham khảo. Cùng chuỗi có CV 1546/CHQ-GSQL (10-04-2025) và CV 22574/CHQ-GSQL (05-09-2025, bổ sung hướng dẫn) — chưa nạp. Nâng nguồn khi tìm bản gốc customs.gov.vn.",
@@ -101169,6 +101288,14 @@
       },
       "nguon": [
         {
+          "url": "https://vbpl.vn/van-ban/chi-tiet/thong-tu-35-2026-tt-btc-quy-dinh-che-do-tiep-khach-nuoc-ngoai-vao-lam-viec-tai-viet-nam-che-do-chi-to-chuc-hoi-nghi-hoi-thao-quoc-te-tai-viet-nam-va-che-do-tiep-khach-trong-nuoc--035c1540-6007-11f1-ad9a-9502dcef9cad",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://phapluat.gov.vn/legal-documents/035c1540-6007-11f1-ad9a-9502dcef9cad",
+          "truy_cap": "2026-12-03"
+        },
+        {
           "url": "https://thuvienphapluat.vn/van-ban/Tai-chinh-nha-nuoc/Thong-tu-35-2026-TT-BT%D0%A1-che-do-tiep-khach-nuoc-ngoai-vao-lam-viec-tai-Viet-Nam-700176.aspx",
           "truy_cap": "2026-11-25"
         },
@@ -101178,21 +101305,72 @@
         }
       ],
       "xac_minh": {
-        "muc": "NGUON_B",
-        "pham_vi": "Đối chiếu qua Thư viện Pháp luật (700176) và cổng Sở Tài chính Quảng Ngãi: ban hành 31-03-2026, hiệu lực từ 18-05-2026, thay thế Thông tư 71/2018/TT-BTC; chờ link/PDF gốc trên vanban.chinhphu.vn / congbao.chinhphu.vn.",
-        "hieu_luc_da_doi_chieu": false,
-        "ngay": "2026-11-26",
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn trên Cơ sở dữ liệu quốc gia về pháp luật vbpl.vn và Cổng Pháp luật quốc gia phapluat.gov.vn (Bộ Tư pháp, cùng mã hồ sơ 035c1540-6007-11f1-ad9a-9502dcef9cad, SHA-256 HTML daa495cd13faf0dfda1446a66b3147e7d3bb6493fd3024b460b81513a65ce3ca, tệp chữ raw/download/phapluat.gov.vn/35-2026-tt-btc.txt): ban hành ngày 31-03-2026, gồm trọn 35 Điều (lưu ý dữ liệu nguồn cổng gõ \"18.\" tại đầu Điều 8 và phần chú cuối Phụ lục bị cắt ở cụm từ \"Hiệp định song\"); khoản 1 và khoản 2 Điều 35 quy định có hiệu lực từ ngày 18-05-2026 và thay thế Thông tư 71/2018/TT-BTC từ cùng ngày; đối chiếu trạng thái trên vbpl.vn và phapluat.gov.vn tại ngày 03-12-2026 là Còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-03",
         "boi": "antigravity@ozvietnam",
-        "chan": {
-          "ma": "CHO_CONG_BO_A",
-          "ngay": "2026-11-26",
-          "viec_tiep": "Đã rà soát ngày 26-11-2026 trên congbao.chinhphu.vn, vanban.chinhphu.vn, vbpl.vn và mof.gov.vn: chưa công bố toàn văn bậc A của 35/2026/TT-BTC; chờ nguồn A phát hành chính thức."
-        }
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định chế độ tiếp khách nước ngoài vào làm việc tại Việt Nam, chế độ chi tổ chức hội nghị, hội thảo quốc tế tại Việt Nam và chế độ tiếp khách trong nước của các cơ quan nhà nước, đơn vị sự nghiệp công lập, tổ chức chính trị, Mặt trận Tổ quốc Việt Nam, các tổ chức chính trị - xã hội, các tổ chức sử dụng kinh phí do ngân sách nhà nước hỗ trợ (sau đây gọi tắt là cơ quan, đơn vị).",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng 1. Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan nhà nước khác ở trung ương (sau đây gọi tắt là cơ quan Trung ương). 2. Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương (sau đây gọi tắt là địa phương). 3. Tổ chức chính trị, Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội. 4. Cơ quan nhà nước, đơn vị sự nghiệp công lập. tô chức sử dụng kinh phí do ngân sách nhà nước hỗ trợ.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Nguồn kinh phí thực hiện chế độ tiếp khách nước ngoài làm việc tại Việt Nam, chế độ tổ chức hội nghị, hội thảo quốc tế tại Việt Nam và chế độ tiếp khách trong nước 1. Ngân sách nhà nước. 2. Nguồn thu từ hoạt động sự nghiệp của đơn vị sự nghiệp công lập. 3. Các khoản đóng góp, ủng hộ, tài trợ của các tổ chức, doanh nghiệp, cá nhân trong và ngoài nước.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 9,
+            "noi_dung": "Điều 9. Tổ chức chiêu đãi 1. Khách hạng đặc biệt: Thủ trưởng cơ quan, đơn vị được giao nhiệm vụ đón tiếp phê duyệt trong chương trình, đề án đón đoàn. 2. Đối với khách hạng A, hạng B, hạng C: Mỗi đoàn khách được tổ chức chiêu đãi một lần. Mức chi tiêu tối đa không vượt quá mức tiền ăn một ngày của khách theo quy định tại Điều 8 của Thông tư này.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 13,
+            "noi_dung": "Điều 13. Chế độ, tiêu chuẩn chi khi đưa đoàn khách nước ngoài đi công tác địa phương và cơ sở 1. Trường hợp cần thiết phải đưa khách đi thăm, làm việc tại các địa phương hoặc cơ sở theo chương trình, kế hoạch đã được cấp có thẩm quyền quyết định thì tiêu chuẩn đón tiếp như sau:",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 17,
+            "noi_dung": "Điều 17. Chế độ tiếp các đại sứ, trưởng đại diện các tổ chức quốc tế khi kết thúc nhiệm kỳ công tác tại Việt Nam",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 22,
+            "noi_dung": "Điều 22. Chỉ tổ chức các hoạt động bên lề hội nghị cấp thượng đỉnh 1. Đối với các đại biểu tham dự a) Các đại biểu tham dự các hoạt động bên lề hội nghị cấp thượng đỉnh tự chi trả tiền vé máy bay, tiền ăn, ở, đi lại, lệ phí và các chi phí khác.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 26,
+            "noi_dung": "Điều 26. Hội nghị quốc tế tổ chức tại Việt Nam do phía Việt Nam đài thọ toàn bộ chi phí 1. Đối với khách mời là đại biểu quốc tế do phía Việt Nam đài thọ được áp dụng nội dung và mức chi quy định tại Chương II Thông tư này. 2. Chi giải khát giữa giờ (áp dụng cho cả đại biểu và phiên dịch phía Việt Nam): Thực hiện theo quy định tại Điều 10 Thông tư này.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 30,
+            "noi_dung": "Điều 30. Chi giải khát Chi giải khát, mức chi: 60.000 đồng/buổi (nửa ngày)/người.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 35,
+            "noi_dung": "Điều 35. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành từ ngày 18 tháng 5 năm 2026. 2. Thông tư số 71/2018/TT-BTC ngày 10 tháng 8 năm 2018 của Bộ trưởng Bộ Tài chính quy định chế độ tiếp khách nước ngoài vào làm việc tại Việt Nam, chế độ chi tổ chức hội nghị, hội thảo quốc tế tại Việt Nam và chế độ tiếp khách trong nước hết hiệu lực thi hành từ ngày Thông tư này có hiệu lực thi hành.",
+            "trang_pdf": 1
+          }
+        ]
       },
       "ghi_chu": "Đóng điểm mù WIKI_NHAC_CHUA_DANG_KY từ wiki/sources/71-2018-tt-btc.md. Văn bản định mức chi ngân sách tiếp khách/hội nghị, không phải quy định XNK trực tiếp.",
+      "toan_van": [
+        "raw/download/phapluat.gov.vn/35-2026-tt-btc.html",
+        "raw/download/phapluat.gov.vn/35-2026-tt-btc.txt"
+      ],
       "slug": "35-2026-tt-btc",
       "van": "db6b446c0ef296e648736ffb53962eb2076e87adcba74e202aeaa237c21761fd",
-      "bac_nguon_cao_nhat": "B",
+      "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
     {
@@ -108289,6 +108467,11 @@
             "so_hieu": "38/2015/TT-BTC"
           },
           {
+            "tu": "1828/QĐ-CHQ",
+            "quan_he": "huong_dan",
+            "so_hieu": "38/2015/TT-BTC"
+          },
+          {
             "tu": "1966/QĐ-TCHQ",
             "quan_he": "huong_dan",
             "so_hieu": "38/2015/TT-BTC"
@@ -110926,6 +111109,11 @@
           },
           {
             "tu": "16107/CHQ-NVTHQ",
+            "quan_he": "huong_dan",
+            "so_hieu": "39/2018/TT-BTC"
+          },
+          {
+            "tu": "1828/QĐ-CHQ",
             "quan_he": "huong_dan",
             "so_hieu": "39/2018/TT-BTC"
           },
@@ -124260,7 +124448,15 @@
       "slug": "467-qd-chq-2025",
       "van": "db8862a1bb2d407ec8e16d87c9151013c347126cd1b9cbcc6924802d0dd0f365",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "1828/QĐ-CHQ",
+            "quan_he": "huong_dan",
+            "so_hieu": "467/QĐ-CHQ"
+          }
+        ]
+      }
     },
     {
       "id": "vb:467-tb-tchq-2019",
@@ -130552,12 +130748,12 @@
         "muc": "NGUON_B",
         "pham_vi": "Số hiệu 5133/BCT-HC, ngày ban hành 10-07-2025, cơ quan ban hành Bộ Công Thương (Cục Hóa chất), trích yếu đối chiếu qua nguồn bậc B (luatvietnam.vn). Đã rà soát ngày 18-11-2026 trên Cổng TTĐT Bộ Công Thương (moit.gov.vn — mục Văn bản điều hành và tìm kiếm toàn cổng), Hệ thống văn bản Chính phủ (vanban.chinhphu.vn — cả QPPL classid=1 và chỉ đạo điều hành classid=2), Công báo (congbao.chinhphu.vn), Cổng Hải quan (customs.gov.vn): đều không đăng tải bản gốc công văn trao đổi nghiệp vụ liên bộ này; Cục Hóa chất (vinachemia.gov.vn) không phản hồi kết nối; vbpl.vn trả HTTP 403 Forbidden từ máy chạy. Giữ NGUON_B.",
         "hieu_luc_da_doi_chieu": false,
-        "ngay": "2026-11-26",
+        "ngay": "2026-12-03",
         "boi": "antigravity@ozvietnam",
         "chan": {
           "ma": "THIEU_PDF_A",
-          "ngay": "2026-11-26",
-          "viec_tiep": "Công văn hành chính trao đổi nghiệp vụ (không đăng Công báo); đã rà soát lại ngày 26-11-2026 trên moit.gov.vn, vbpl.vn, congbao.chinhphu.vn, vanban.chinhphu.vn và customs.gov.vn đều không đăng tải bản gốc bậc A. Chờ Bộ Công Thương hoặc Cục Hải quan công bố công khai."
+          "ngay": "2026-12-03",
+          "viec_tiep": "Công văn hành chính trao đổi nghiệp vụ (không đăng Công báo); đã rà soát lại ngày 03-12-2026 trên moit.gov.vn (api/Content/Article/selectAll, van-ban-dieu-hanh, tìm kiếm), cuchoachat.gov.vn (PostSearchNews, van-ban-dieu-hanh), vbpl.vn, congbao.chinhphu.vn, vanban.chinhphu.vn và customs.gov.vn: đều chưa công bố bản gốc bậc A."
         }
       },
       "ghi_chu": "Công văn hướng dẫn (không phải quy phạm pháp luật) — giá trị tham khảo khi trả lời khách về XNK sản phẩm chứa tiền chất công nghiệp. Chưa có bản gốc Bộ Công Thương; nâng NGUON_A khi tìm được.",
@@ -133854,6 +134050,11 @@
             "so_hieu": "54/2014/QH13"
           },
           {
+            "tu": "1310/TCHQ-TXNK",
+            "quan_he": "huong_dan",
+            "so_hieu": "54/2014/QH13"
+          },
+          {
             "tu": "1391/CHQ-NVTHQ",
             "quan_he": "huong_dan",
             "so_hieu": "54/2014/QH13"
@@ -133870,6 +134071,11 @@
           },
           {
             "tu": "16107/CHQ-NVTHQ",
+            "quan_he": "huong_dan",
+            "so_hieu": "54/2014/QH13"
+          },
+          {
+            "tu": "1828/QĐ-CHQ",
             "quan_he": "huong_dan",
             "so_hieu": "54/2014/QH13"
           },
@@ -136211,12 +136417,12 @@
         "muc": "NGUON_B",
         "pham_vi": "Công văn số 558/GSQL-GQ4 ngày 01-03-2018 của Cục Giám sát quản lý về Hải quan (Tổng cục Hải quan) giải đáp vướng mắc về khác biệt mã số HS trên C/O so với tờ khai hải quan (dẫn chiếu Điều 26 Thông tư 38/2015/TT-BTC); xác minh qua nguồn bậc B (thuvienphapluat.vn, luatvietnam.vn). Để CHUA_XAC_MINH do căn cứ xuất xứ đã chuyển sang Thông tư 33/2023/TT-BTC và Thông tư 124/2026/TT-BTC.",
         "hieu_luc_da_doi_chieu": false,
-        "ngay": "2026-12-01",
+        "ngay": "2026-12-03",
         "boi": "antigravity@ozvietnam",
         "chan": {
           "ma": "THIEU_PDF_A",
-          "ngay": "2026-12-01",
-          "viec_tiep": "Công văn giải đáp cá biệt năm 2018 của Cục GSQL; chưa có PDF bậc A công khai trên customs.gov.vn."
+          "ngay": "2026-12-03",
+          "viec_tiep": "Công văn giải đáp cá biệt năm 2018 của Cục GSQL; đã rà soát ngày 03-12-2026 toàn bộ 37 chuyên trang customs.gov.vn (lay_van_ban), tim-kiem-toan-van, mof.gov.vn, vbpl.vn, vanban.chinhphu.vn và congbao.chinhphu.vn: chưa có PDF bậc A công khai."
         }
       },
       "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#827). Lưu ý khi áp dụng: quy định kiểm tra khác biệt mã số HS trên C/O hiện hành thực hiện theo Thông tư 33/2023/TT-BTC (sửa đổi bởi Thông tư 124/2026/TT-BTC).",
@@ -139330,6 +139536,11 @@
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "duoc_huong_dan_boi": [
+          {
+            "tu": "1310/TCHQ-TXNK",
+            "quan_he": "huong_dan",
+            "so_hieu": "59/2018/NĐ-CP"
+          },
           {
             "tu": "1391/CHQ-NVTHQ",
             "quan_he": "huong_dan",
@@ -155785,12 +155996,12 @@
         "muc": "NGUON_B",
         "pham_vi": "Quyết định số 760/QĐ-CHQ ngày 20-06-2025 của Cục trưởng Cục Hải quan ban hành Hướng dẫn trình tự, thủ tục, nghiệp vụ xử phạt vi phạm hành chính trong ngành Hải quan (có hiệu lực từ ngày ký 20-06-2025, thay thế Quyết định 166/QĐ-TCHQ ngày 18-01-2021); xác minh chéo qua nguồn bậc B (thuvienphapluat.vn, luatvietnam.vn).",
         "hieu_luc_da_doi_chieu": false,
-        "ngay": "2026-12-01",
+        "ngay": "2026-12-03",
         "boi": "antigravity@ozvietnam",
         "chan": {
           "ma": "THIEU_PDF_A",
-          "ngay": "2026-12-01",
-          "viec_tiep": "Quyết định hướng dẫn nghiệp vụ nội bộ ngành Hải quan ngày 20-06-2025; chưa đăng PDF bậc A công khai trên customs.gov.vn."
+          "ngay": "2026-12-03",
+          "viec_tiep": "Quyết định hướng dẫn nghiệp vụ nội bộ ngành Hải quan ngày 20-06-2025; đã rà soát ngày 03-12-2026 toàn bộ 37 chuyên trang customs.gov.vn (lay_van_ban), tim-kiem-toan-van, mof.gov.vn, vbpl.vn, vanban.chinhphu.vn và congbao.chinhphu.vn: chưa đăng tải PDF bậc A công khai."
         }
       },
       "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#832). Thay thế Quyết định 166/QĐ-TCHQ ngày 18-01-2021.",
@@ -162876,23 +163087,27 @@
       ],
       "nguon": [
         {
+          "url": "https://spsvietnam.gov.vn/thong-tin-quy-dinh-moi-cua-trung-quoc-doi-voi-dang-ky-doanh-nghiep-xuat-khau-nhap-khau-thuc-pham",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://spsvietnam.gov.vn/Data/File/Article/7D69BE03AA324490A5C52A5BCDD9A2D6.pdf",
+          "truy_cap": "2026-12-03"
+        },
+        {
           "url": "https://moit.gov.vn/tin-tuc/thong-bao/cuc-xuat-nhap-khau-thong-tin-quy-dinh-moi-cua-trung-quoc-doi-voi-dang-ky-doanh-nghiep-xuat-khau-nhap-khau-thuc-pham-xong.html",
           "truy_cap": "2026-11-19"
         }
       ],
       "xac_minh": {
-        "muc": "NGUON_THU_CAP",
-        "pham_vi": "Bài trên moit.gov.vn (tiếp nhận ngày 02-11-2026) là thông báo của Cục Xuất nhập khẩu — Bộ Công Thương dẫn lại 3 mục chính của công văn 910/SPS-BNNMT ngày 30-10-2026 của Văn phòng SPS Việt Nam (Bộ Nông nghiệp và Môi trường), không phải toàn văn bản gốc: chưa có bản gốc PDF của Văn phòng SPS Việt Nam trên cổng chính thống nên chưa đối chiếu được; hiệu lực ghi nhận theo bài dẫn lại, chưa được xác minh trực tiếp từ nguồn bậc A",
-        "hieu_luc_da_doi_chieu": false,
-        "ngay": "2026-11-26",
-        "boi": "antigravity@ozvietnam",
-        "chan": {
-          "ma": "THIEU_PDF_A",
-          "ngay": "2026-11-26",
-          "viec_tiep": "Công văn thông tin của Văn phòng SPS Việt Nam (Bộ NN&MT); đã rà soát lại ngày 26-11-2026 trên moit.gov.vn (chỉ có tin tóm tắt 3 mục), congbao.chinhphu.vn, vbpl.vn, spsvietnam.gov.vn (reset kết nối), mae.gov.vn (timeout): chưa công bố bản gốc PDF bậc A."
-        }
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF gốc bậc A trên Cổng Văn phòng SPS Việt Nam (spsvietnam.gov.vn/Data/File/Article/7D69BE03AA324490A5C52A5BCDD9A2D6.pdf, 13 trang có lớp chữ đầy đủ, 5.465.332 byte, SHA-256 ea9f423392869db30c1bf99b1b05c1ebfb130639ff6f91e8a42d692e765d32a5) và bài công bố cùng nguồn: Công văn số 910/SPS-BNNMT ngày 30-10-2026 do Phó Giám đốc Ngô Xuân Nam ký KT. Giám đốc Văn phòng SPS Việt Nam (Bộ NN&MT), thông tin 3 nội dung chính và đính kèm bản dịch tiếng Việt + bản gốc tiếng Trung Thông báo số 150 năm 2026 ngày 23-10-2026 của Tổng cục Hải quan Trung Quốc (GACC); kiểm tra tại ngày 03-12-2026 chưa có văn bản thay thế hoặc bãi bỏ trên spsvietnam.gov.vn và moit.gov.vn, đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-03",
+        "boi": "antigravity@ozvietnam"
       },
       "ghi_chu": "Công văn số 910/SPS-BNNMT ngày 30-10-2026 của Văn phòng SPS Việt Nam (Bộ Nông nghiệp và Môi trường) thông tin quy định mới của Tổng cục Hải quan Trung Quốc (GACC, Thông báo số 150) đối với đăng ký doanh nghiệp xuất khẩu, nhập khẩu thực phẩm.",
+      "toan_van": "raw/download/spsvietnam.gov.vn/910-2026-sps-bnnmt.pdf",
       "slug": "910-2026-sps-bnnmt",
       "van": "a6c35a9b4abdeb74c2b1a8c2a0eddf9e1b68c4dd8f30cf97027b87cca5bdf08c",
       "bac_nguon_cao_nhat": "A",

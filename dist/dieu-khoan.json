@@ -10,12 +10,12 @@
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "canh_bao_tang_nhap": "Tầng TOM_TAT_NHAP được trích tự động bởi LLM (da_soat: false) — CHỈ dùng để định vị điều khoản, KHÔNG trích dẫn nguyên văn hay làm căn cứ pháp lý; chỉ dùng NGUYEN_VAN_NGUON_A để trích dẫn căn cứ.",
  "thong_ke": {
-  "so_van_ban_nguon_a": 595,
-  "so_dieu_khoan_nguon_a": 13431,
+  "so_van_ban_nguon_a": 597,
+  "so_dieu_khoan_nguon_a": 13468,
   "so_van_ban_tom_tat_nhap": 88,
   "so_dieu_khoan_tom_tat_nhap": 3684,
   "so_tep_doc_hieu": 91,
-  "so_tep_dieu_khoan_day_du": 523,
+  "so_tep_dieu_khoan_day_du": 525,
   "so_tep_sua_doi_dieu": 127,
   "so_tac_dong_dieu": 1845,
   "so_dieu_co_lich_su_sua_doi": 900,
@@ -74203,6 +74203,47 @@
    ]
   },
   {
+   "so_hieu": "1828/QĐ-CHQ",
+   "slug": "1828-qd-chq-2026",
+   "ten": "Về việc ban hành Quy trình kiểm tra xuất xứ hàng hóa xuất khẩu, nhập khẩu sau khi hàng hóa đã được thông quan",
+   "tinh_trang": "CHUA_CO_HIEU_LUC",
+   "hieu_luc_tu": "2026-12-15",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=106868&cid=1294",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:1828-qd-chq-2026:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Ban hành kèm theo Quyết định này: 1. Quy trình kiêm tra xuất xứ hàng hóa xuất khẩu, nhập khâu sau khi hàng hóa đã được thông quan. 2. Phụ lục kèm theo Quy trình gồm các biêu mẫu: ; Mẫu số 01: Số theo dõi kết quả kiểm tra xuất xứ hang hóa xuất khâu, nhập khâu sau khi hàng hóa đã được thông quan. Mẫu số 02: Phiéu chuyền kết quả kiêm tra/thông tin nội bộ. Mẫu so 03: Phiếu chuyền thông tin.",
+     "trang_pdf": 2,
+     "van": "4e14ba5b18d99c2252865f6106703da2c0748718bbcf306f977dab3c675fc18e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:1828-qd-chq-2026:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Quyết định này có hiệu lực thi hành ké từ ngày 15/12/2026. Trong quá trình thực hiện, nếu các văn bản được dẫn chiều dé áp dụng tại Quy trình ban hành kèm theo Quyét định này được sửa đôi, bổ sung hoặc thay thé bằng các văn bản mới thì các nội dung được dẫn chiếu áp dụng theo quy định tại các văn bản mới.",
+     "trang_pdf": 2,
+     "van": "81de3abfea5b9cbd31bac2e8ad1477516a93aea8b8da3e4c3f1974e79c600f14",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:1828-qd-chq-2026:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Thủ trưởng các đơn vị thuộc Cục Hải quan chịu trách nhiệm tô chức thi hành Quyết định này. Trong quá trình thực hiện, nêu phát sinh vướng mắc, các đơn vị tông hợp báo cáo và đề xuất về Cục Hải quan. Yt",
+     "trang_pdf": 2,
+     "van": "93f46d9abdfd27f55018abc4dfc99db8082e7f83e82ea8431d839168978399af",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "186/2026/NĐ-CP",
    "slug": "186-2026-nd-cp",
    "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 99/2013/NĐ-CP ngày 29 tháng 8 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp đã được sửa đổi, bổ sung một số điều theo Nghị định số 126/2021/NĐ-CP ngày 30 tháng 12 năm 2021 và Nghị định số 46/2024/NĐ-CP ngày 04 tháng 5 năm 2024 của Chính phủ",
@@ -74983,7 +75024,7 @@
    "hieu_luc_tu": null,
    "het_hieu_luc_tu": null,
    "hieu_luc_da_doi_chieu": true,
-   "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=210131",
+   "nguon_a": "http://www.spsvietnam.gov.vn/19vbhn-bnnptnt",
    "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
    "lop_du_lieu": "LUAT",
    "dieu_khoan": [
@@ -102970,6 +103011,326 @@
      "dieu": 5,
      "noi_dung": "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này.",
      "van": "71f0c2877ae24fab2737114371e24b171fee3fbc4e6f976cb912942a998bfa15",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "35/2026/TT-BTC",
+   "slug": "35-2026-tt-btc",
+   "ten": "Quy định chế độ tiếp khách nước ngoài vào làm việc tại Việt Nam, chế độ chi tổ chức hội nghị, hội thảo quốc tế tại Việt Nam và chế độ tiếp khách trong nước",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2026-05-18",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://vbpl.vn/van-ban/chi-tiet/thong-tu-35-2026-tt-btc-quy-dinh-che-do-tiep-khach-nuoc-ngoai-vao-lam-viec-tai-viet-nam-che-do-chi-to-chuc-hoi-nghi-hoi-thao-quoc-te-tai-viet-nam-va-che-do-tiep-khach-trong-nuoc--035c1540-6007-11f1-ad9a-9502dcef9cad",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:35-2026-tt-btc:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định chế độ tiếp khách nước ngoài vào làm việc tại Việt Nam, chế độ chi tổ chức hội nghị, hội thảo quốc tế tại Việt Nam và chế độ tiếp khách trong nước của các cơ quan nhà nước, đơn vị sự nghiệp công lập, tổ chức chính trị, Mặt trận Tổ quốc Việt Nam, các tổ chức chính trị - xã hội, các tổ chức sử dụng kinh phí do ngân sách nhà nước hỗ trợ (sau đây gọi tắt là cơ quan, đơn vị).",
+     "trang_pdf": 1,
+     "van": "18d04eb5d4042a39b8a4c7eb4c867cc4618b10306f6995efccfc1a711d746757",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Đối tượng áp dụng 1. Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan nhà nước khác ở trung ương (sau đây gọi tắt là cơ quan Trung ương). 2. Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương (sau đây gọi tắt là địa phương). 3. Tổ chức chính trị, Mặt trận Tổ quốc Việt Nam và các tổ chức chính trị - xã hội. 4. Cơ quan nhà nước, đơn vị sự nghiệp công lập. tô chức sử dụng kinh phí do ngân sách nhà nước hỗ trợ.",
+     "trang_pdf": 1,
+     "van": "3de9735b8e0a0a1fe6891cc3cff77dfccdbc1da909a60560d34df49548a0ee43",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Nguồn kinh phí thực hiện chế độ tiếp khách nước ngoài làm việc tại Việt Nam, chế độ tổ chức hội nghị, hội thảo quốc tế tại Việt Nam và chế độ tiếp khách trong nước 1. Ngân sách nhà nước. 2. Nguồn thu từ hoạt động sự nghiệp của đơn vị sự nghiệp công lập. 3. Các khoản đóng góp, ủng hộ, tài trợ của các tổ chức, doanh nghiệp, cá nhân trong và ngoài nước. 4. Nguồn thu phí được để lại theo quy định của pháp luật phí, lệ phí (trong trường hợp có văn bản của cấp có thẩm quyền cho phép sử dụng nguồn thu phí được để lại để chi tiếp khách nước ngoài, chi hội nghị, hội thảo quốc tế tại Việt Nam và chi tiếp khách trong nước).",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "595ac71478be4b2faf8a9521a625b31c4e8b16b21a63ea4b15a451799ff3982f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Quy định chung về chế độ tiếp khách nước ngoài, chế độ hộ nghị, hội thảo quốc tế tại Việt Nam và chế độ tiếp khách trong nước 1. Quy định chung về chế độ tiếp khách nước ngoài, chế độ hội nghị, hội thảo quốc tế tại Việt Nam a) Các Bộ, cơ quan trung ương và địa phương khi mời các đoàn khách nước ngoài, các tổ chức quốc tế đến thăm và làm việc tại Việt Nam; tổ chức các hội nghị, hội thảo quốc tế tại Việt Nam (sau đây gọi là hội nghị quốc tế) thực hiện theo quy định tại Nghị định số 18/2022/NĐ-CP ngày 18 tháng 02 năm 2022 của Chính phủ về nghi lễ đối ngoại (sau đây gọi là Nghị định số 18/2022/NĐ-CP của Chính phủ); Quyết định số 06/2020/QĐ-TTg ngày 21 tháng 02 năm 2020 của Thủ tướng Chính phủ về tổ chức và quản lý hội nghị, hội thảo quốc tế tại Việt Nam (sau đây gọi là Quyết định số 06/2020/QĐ-TTg của Thủ tướng Chính phủ); b) Việc đàm thọ cho các đoàn khách nước ngoài thăm và làm việc tại Việt Nam được thực hiện theo quy định tại Thông tư này và phù hợp với thông lệ quốc tế trên cơ sở nguyên tắc đối đẳng do cơ quan chủ trì tổ chức đón, tiếp đoàn kiến nghị, quy định trong kế hoạch, đề án đón đoàn; c) Cơ quan, đơn vị đón tiếp các đoàn khách nước ngoài, tổ chức hội nghị quốc tế, tổ chức hội nghị giao ban biên giới thường kỳ cần sử dụng hội trường, phòng họp, phương tiện đi lại, cơ sở vật chất và nhân lực sẵn có để phục vụ khách; trường hợp thiếu hoặc không đáp ứng được yêu cầu được thuê dịch vụ bên ngoài theo phê duyệt của thủ trưởng cơ quan, đơn vị; d) Mức chi đón tiếp khách quốc tế căn cứ theo quy định về nghi lễ đối ngoại tại Nghị định số 18/2022/NĐ-CP của Chính phủ, quy định tại Thông tư này và các quy định của pháp luật có liên quan.",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "0e1aee3ab15d30c2d4df4370a25be9a82ce6b39721326f99387cbdf8466e82f1",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:5",
+     "dieu": 5,
+     "noi_dung": "Điều 5. Chi đón, tiễn khách tại sân bay 1. Chi tặng hoa a) Đối với Trưởng đoàn và Phu nhân (Phu quân) của đoàn khách hạng đặc biệt: Thực hiện theo chương trình, đề án đón tiếp do cấp có thẩm quyền phê duyệt theo quy định về nghi lễ đối ngoại; thanh toán theo hóa đơn hợp pháp, hợp lệ theo quy định của pháp luật; b) Đối với Trưởng đoàn khách hạng A, hạng B: mức chi tặng hoa tối đa 1.000.000 đồng/người. 2. Chi thuê phòng chờ tại sân bay áp dụng đối với khách hạng đặc biệt, khách hạng A, khách hạng B. Giá thuê phòng chờ thanh toán căn cứ theo hoá đơn hợp pháp, hợp lệ theo quy định của pháp luật.",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "e88bdf9f08cdfc7c751e4f8ac44ccffd6d8f9984fe9f09b678a75e02a68288fc",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:6",
+     "dieu": 6,
+     "noi_dung": "Điều 6. Tiêu chuẩn xe ô tô đua, đón khách 1. Khách hạng đặc biệt: Sử dụng xe lễ tân Nhà nước theo quy chế của Bộ Ngoại giao và các quy định hiện hành có liên quan. 2. Đoàn là khách hạng A: Trưởng đoàn bố trí một xe riêng. Phó đoàn và đoàn viên 3 người/một xe. Riêng trường hợp phó đoàn và đoàn viên là cấp Bộ trưởng bố trí 01 người/xe, phó đoàn và đoàn viên là cấp Thứ trưởng và tương đương 2 người/xe. Đoàn tuỳ từng đi xe nhiều chỗ ngồi. 3. Đoàn là khách hạng B, hạng C: Trưởng đoàn bố trí một xe riêng. Riêng trường hợp phó đoàn là cấp thứ trưởng và cấp tương đương bố trí 02 người/xe. Các đoàn viên trong đoàn đi xe nhiều chỗ ngồi. 4. Đối với đoàn khách quốc tế không thuộc các hạng quy định tại khoản 1, khoản 2 và khoản 3 Điều này, Thủ trưởng cơ quan, đơn vị chủ trì đón khách căn cứ tính chất hoạt động đối ngoại, thành phần đoàn, yêu cầu công tác và khả năng kinh phí được giao để xem xét, quyết định việc bố trí xe phục vụ đoàn, bảo đảm chu đáo, tiết kiệm, hiệu quả. 5. Tiêu chuẩn xe hộ tống, xe cảnh sát dẫn đường: Thực hiện theo quy định tại Nghị định số 18/2022/NĐ-CP của Chính phủ. 6. Giá thuê xe được thanh toán căn cứ vào hợp đồng thuê xe và hoá đơn hợp pháp, hợp lệ theo quy định của pháp luật.",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "cdd1f93651a2ba8d6e3d9083f53af459745db33df0dcfbfe33746942afcbc35b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:7",
+     "dieu": 7,
+     "noi_dung": "Điều 7. Tiêu chuẩn về thuê chỗ ở 1. Khách hạng đặc biệt: Tiêu chuẩn thuê chỗ ở do thủ trưởng cơ quan, đơn vị được giao nhiệm vụ đón tiếp phê duyệt. 2. Đoàn là khách hạng A a) Trường đoàn: 9.400.000 đồng/người/ngày; b) Phó đoàn: 7.700.000 đồng/người/ngày; c) Đoàn viên: 6.000.000 đồng/người/ngày. 3. Đoàn là khách hạng B a) Trưởng đoàn, Phó đoàn: 7.700.000 đồng/người/ngày; b) Đoàn viên: 4.800.000 đồng/người/ngày. 4. Đoàn là khách hạng C a) Trường đoàn: 4.300.000 đồng/người/ngày; b) Đoàn viên: 3.000.000 đồng/người/ngày. 5. Khách mời quốc tế khác: 1.600.000 đồng/người/ngày 6. Giá thuê chỗ ở quy định tại khoản 1, khoản 2, khoản 3, khoản 4 và khoản 5 Điều này đã bao gồm cả bữa ăn sáng. Trường hợp thuê chỗ ở không bao gồm tiền ăn sáng trong giá thuê thì cơ quan, đơn vị tiếp khách chi tiền ăn sáng tối đa bằng 10% mức ăn của một người trong 01 ngày đối với từng hạng khách. Tổng mức tiền thuê chỗ ở trong trường hợp không bao gồm tiền ăn sáng và mức chi tiền ăn sáng cho khách không vượt quá mức chi thuê chỗ ở quy định nêu trên. 7. Chứng từ thanh toán căn cứ vào hợp đồng và hoá đơn, chứng từ hợp pháp, hợp lệ theo quy định của pháp luật. 18. Tiêu chuẩn ăn hàng ngày (bao gồm 2 bữa trưa, tối) 1. Mức chi ăn hàng ngày quy định tại Điều này đã bao gồm tiền đồ uống (khuyến khích sử dụng đồ uống sản xuất tại Việt Nam); cụ thể: a) Khách hạng đặc biệt: Thủ trưởng cơ quan, đơn vị được giao nhiệm vụ đón tiếp phê duyệt trong chương trình, đề án đón đoàn; b) Đoàn là khách hạng A: 3.000.000 đồng/người/ngày; c) Đoàn là khách hạng B: 2.000.000 đồng/người/ngày; d) Đoàn là khách hạng C: 1.600.000 đồng/người/ngày; đ) Khách mời quốc tế khác: 1.200.000 đồng/người/ngày.",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "450be14bbdac0028236cdd0bdc09749ce1a11b18ba6a860558d49e76c52b706b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:9",
+     "dieu": 9,
+     "noi_dung": "Điều 9. Tổ chức chiêu đãi 1. Khách hạng đặc biệt: Thủ trưởng cơ quan, đơn vị được giao nhiệm vụ đón tiếp phê duyệt trong chương trình, đề án đón đoàn. 2. Đối với khách hạng A, hạng B, hạng C: Mỗi đoàn khách được tổ chức chiêu đãi một lần. Mức chi tiêu tối đa không vượt quá mức tiền ăn một ngày của khách theo quy định tại Điều 8 của Thông tư này. Đối với khách quốc tế khác, căn cứ tính chất của quan hệ ngoại giao và yêu cầu công tác, thủ trưởng cơ quan, đơn vị được giao nhiệm vụ đón tiếp khách xem xét, quyết định việc tổ chức chiêu đãi trong chương trình, đề án đón tiếp đoàn. Mức chi chiêu đãi khách tối đa không vượt quá mức tiền ăn hàng ngày quy định tại Điều 8 Thông tư này áp dụng đối với khách mời quốc tế khác. 3. Mức chi chiêu đãi quy định tại khoản 2 Điều này đã bao gồm tiền đồ uống (khuyến khích sử dụng đồ uống sản xuất tại Việt Nam). 4. Đại biểu và phiên dịch phía Việt Nam tham gia tiếp khách được áp dụng mức chi chiêu đãi như thành viên của đoàn. Danh sách đại biểu phía Việt Nam căn cứ theo chương trình, đề án đón đoàn được cấp có thẩm quyền phê duyệt. Trường hợp cần thiết, tại buổi chiêu đãi khách quốc tế, bố trí ăn tập trung cho lực lượng phục vụ đoàn, gồm bảo vệ, lái xe (trừ lái xe đi thuê), lễ tân, cảnh vệ, cảnh sát giao thông tham gia dẫn đoàn đối với đoàn khách hạng đặc biệt và đoàn khách hạng A theo kế hoạch, chương trình, đề án đón đoàn được cấp có thẩm quyền phê duyệt, thực hiện mức chi tiền ăn tối đa 500.000 đồng/người/ngày (đã bao gồm đồ uống); không phát tiền nếu không ăn tập trung. 5. Chứng từ thanh toán căn cứ vào hợp đồng, hoá đơn, chứng từ hợp pháp, hợp lệ theo quy định của pháp luật.",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "48e69600b8ec71785ecb2b3a38c322405428b8480735ed63ee4b1c91f4c62c40",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:10",
+     "dieu": 10,
+     "noi_dung": "Điều 10. Tiêu chuẩn tiếp xã giao và các buổi làm việc 1. Khách hạng đặc biệt: Thủ trưởng cơ quan được giao nhiệm vụ đón tiếp phê duyệt trong chương trình, đề án đón đoàn. 2. Đối với các đoàn khách khác, mức chi tiếp xã giao và các buổi làm việc (đồ uống, hoa quả, bánh ngọt) thực hiện như sau: a) Đoàn là khách hạng A: 300.000 đồng/người/01 buổi làm việc (nửa ngày); b) Đoàn là khách hạng B: 160.000 đồng/người/01 buổi làm việc (nửa ngày); c) Đoàn là khách hạng C, khách quốc tế khác: 120.000 đồng/người/01 buổi làm việc (nửa ngày). 3. Đại biểu và phiên dịch phía Việt Nam tham gia tiếp khách được áp dụng tiêu chuẩn tiếp xã giao như thành viên của đoàn theo quy định tại khoản 2 Điều này. Danh sách đại biểu phía Việt Nam do đơn vị được giao chủ trì đón tiếp phê duyệt. 4. Chứng từ thanh toán chi tiếp xã giao và các buổi làm việc căn cứ vào hóa đơn, chứng từ hợp pháp, hợp lệ theo quy định của pháp luật.",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "33f57ccbc07192959b422eb4f28f3c13cc80ee3a46edd2316e606c17c72b116a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:11",
+     "dieu": 11,
+     "noi_dung": "Điều 11. Chi dịch thuật 1. Chi biên dịch a) Biên dịch một trong 6 ngôn ngữ chính thức của Liên hợp quốc sang Tiếng Việt (gồm: tiếng Ả Rập, tiếng Trung, tiếng Anh, tiếng Pháp, tiếng Nga và tiếng Tây Ban Nha): 300.000 đồng/trang (350 từ); b) Biên dịch Tiếng Việt sang một trong 6 ngôn ngữ chính thức của Liên hợp quốc: 360.000 đồng/trang (350 từ); c) Đối với các ngôn ngữ ngoài ngôn ngữ chính thức của Liên hợp quốc, tùy theo mức độ phổ biến của ngôn ngữ đó trên địa bàn cơ quan, đơn vị, thủ trưởng cơ quan, đơn vị quyết định mức chi biên dịch được tăng tối đa 30% so với mức chi biên dịch tại điểm a và điểm b khoản 1 Điều này. 2. Chi dịch nói a) Dịch nối tiếp: 750.000 đồng/giờ/người; b) Dịch song song (dịch cabin): 1.500.000 đồng/giờ/người; c) Trường hợp dịch lẻ giờ (chưa đủ 1 giờ) thì thực hiện thanh toán, quyết toán theo mức chi của 1 giờ quy định tại điểm a và điểm b khoản 2 Điều này. Trường hợp đặc biệt tổ chức các hội nghị quốc tế có quy mô lớn hoặc các hội nghị song phương, đàm phán ký kết hiệp định, công ước, hội nghị chuyên ngành, đón tiếp đoàn khách hạng đặc biệt hoặc đoàn khách hạng A cần phải thuê phiên dịch có trình độ dịch song song (dịch cabin) cao hơn quy định tại điểm b khoản 2 Điều này để bảo đảm chất lượng của hội nghị, thủ trưởng cơ quan, đơn vị chủ trì hội nghị quyết định mức chi dịch nói cho phù hợp và tự sắp xếp trong phạm vi dự toán ngân sách được cấp có thẩm quyền giao để thực hiện; d) Trường hợp phải thuê phiên dịch tham gia đón tiếp đoàn khách tham dự hội nghị quốc tế, căn cứ trường hợp cụ thể, cơ quan, đơn vị chủ trì tổ chức hội nghị quyết định việc thanh toán các khoản chi phí đi lại (nếu có), phòng nghỉ, tiêu chuẩn ăn hàng ngày của người phiên dịch tối đa bằng chế độ đón tiếp đối với đoàn viên của đoàn khách nước ngoài.",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "376c6c63f66414fd84c432148b03a95892da4473a885b7638cbf2edfa23f6d7f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:12",
+     "dieu": 12,
+     "noi_dung": "Điều 12. Chỉ văn hoá, văn nghệ và tặng phâm Căn cứ tính chất công việc, yêu cầu đối ngoại của từng đoàn khách nước ngoài vào làm việc tại Việt Nam, thủ trưởng cơ quan, đơn vị chịu trách nhiệm đón đoàn quyết định chi văn hoá, văn nghệ và tặng phẩm trên tinh thần tiết kiệm, không phô trương hình thức; cụ thể như sau: 1. Chi văn hoá, văn nghệ a) Đối với đoàn khách hạng đặc biệt: Thủ trưởng cơ quan, đơn vị được giao nhiệm vụ đón tiếp phê duyệt trong chương trình, đề án đón đoàn; b) Đối với đoàn khách hạng A, B và C: Căn cứ từng trường hợp cụ thể, thủ trưởng cơ quan, đơn vị được giao nhiệm vụ đón tiếp phê duyệt trong kế hoạch đón đoàn, tối đa mỗi đoàn chỉ được mời xem biểu diễn nghệ thuật một lần theo giá vé tại rạp hoặc theo hợp đồng biểu diễn. 2. Chi tặng phẩm Tặng phẩm là sản phẩm do Việt Nam sản xuất và thể hiện bản sắc văn hoá dân tộc, mức mua quà tặng cụ thể như sau: a) Đối với đoàn khách hạng đặc biệt: Thủ trưởng cơ quan được giao nhiệm vụ đón tiếp phê duyệt trong chương trình, đề án đón đoàn; b) Đối với đoàn khách hạng A Trưởng đoàn khách: 2.600.000 đồng/người. Trường hợp có Phu nhân (Phu quân) của Trưởng đoàn đi cùng đoàn, mức chi tặng phẩm đối với Phu nhân (Phu quân): 2.600.000 đồng/người. Trường hợp đặc biệt theo yêu cầu đối ngoại hoặc theo thông lệ ngoại giao giữa hai nước, thủ trưởng cơ quan đón tiếp đoàn xem xét, quyết định việc tặng phẩm tặng thành viên chính thức và quan chức tùy tùng trong kế hoạch, đề án đón đoàn, mức chi: 1.000.000 đồng/người; c) Đối với đoàn khách hạng B Trưởng đoàn khách: 1.800.000 đồng/người. Trường hợp có Phu nhân (Phu quân) của Trưởng đoàn đi cùng đoàn, mức chi tặng phẩm đối với Phu nhân (Phu quân): 1.800.000 đồng/người.",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "dc7984aa1b380350f2410436cb0281c6b8b4ffb7541ae2149f19d9593fc4a510",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:13",
+     "dieu": 13,
+     "noi_dung": "Điều 13. Chế độ, tiêu chuẩn chi khi đưa đoàn khách nước ngoài đi công tác địa phương và cơ sở 1. Trường hợp cần thiết phải đưa khách đi thăm, làm việc tại các địa phương hoặc cơ sở theo chương trình, kế hoạch đã được cấp có thẩm quyền quyết định thì tiêu chuẩn đón tiếp như sau: a) Cơ quan, đơn vị chủ trì đón tiếp khách chịu trách nhiệm chi toàn bộ chi phí đưa đón khách từ nơi ở chính tới địa phương, cơ sở và chi phí ăn, nghỉ cho khách trong những ngày khách làm việc tại địa phương, cơ sở theo các mức chi quy định tại Điều 6, Điều 7 và Điều 8 Thông tư này; chi dịch nói theo quy định tại Điều 11 Thông tư này (nếu có); b) Cơ quan, đơn vị ở địa phương hoặc cơ sở nơi khách đến thăm và làm việc chi tiếp khách xã giao và các buổi làm việc theo quy định tại Điều 10 Thông tư này. Chi dịch nói theo quy định tại Điều 11 Thông tư này (nếu có). 2. Chế độ đối với cán bộ phía Việt Nam được cử tham gia đoàn tháp tùng khách đi thăm và làm việc ở địa phương: Cán bộ phía Việt Nam được thực hiện chế độ công tác phí theo quy định tại Thông tư số 40/2017/TT-BTC ngày 28 tháng 4 năm 2017 của Bộ trưởng Bộ Tài chính quy định chế độ công tác phí, chế độ chi hội nghị được sửa đổi, bổ sung bởi Thông tư số 12/2025/TT-BTC của Bộ trưởng Bộ Tài chính (sau đây gọi chung là Thông tư số 40/2017/TT-BTC) và quy chế chi tiêu nội bộ của cơ quan, đơn vị chủ trì tổ chức.",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "a66afc0236da6342a7cbd49ba183e2ea0edb5f9711bac9d31b1fd139379b38a9",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:14",
+     "dieu": 14,
+     "noi_dung": "Điều 14. Chi đưa khách đi tham quan 1. Căn cứ tính chất công việc, yêu cầu đối ngoại của từng đoàn khách, thủ trưởng cơ quan, đơn vị chịu trách nhiệm đón đoàn quyết định trong kế hoạch đón đoàn được cấp có thẩm quyền phê duyệt, việc đưa khách đi tham quan trên tinh thần tiết kiệm, không phô trương hình thức. 2. Mức chi đưa đón khách từ nơi ở chính đến điểm tham quan, chi ăn, nghỉ cho khách trong những ngày đi tham quan theo các mức chi quy định tại khoản 2 Điều 5, Điều 6, Điều 7 và Điều 8 Thông tư này và được áp dụng cho cả cán bộ phía Việt Nam tham gia đưa đoàn đi tham quan. Số lượng cán bộ Việt Nam tham gia đoàn do thủ trưởng cơ quan, đơn vị chủ trì đón đoàn phê duyệt.",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "26049593bb29f3d346bca9adda8ea0c7e19dea8f0f63a18f5f00d3ad223651bb",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:15",
+     "dieu": 15,
+     "noi_dung": "Điều 15. Trách nhiệm chi tiếp khách trong trường hợp đoàn vào làm việc với nhiều cơ quan, đơn vị 1. Trường hợp đoàn vào làm việc với nhiều cơ quan, đơn vị theo chương trình, kế hoạch đã được cấp có thẩm quyền phê duyệt, thì cơ quan, đơn vị chủ trì trong việc đón đoàn chịu trách nhiệm về chi phí đón, tiễn, tiền ăn, tiền thuê chỗ ở, đi lại của đoàn theo mức chi quy định tại Điều 5, Điều 6, Điều 7, Điều 8 và Điều 9 Thông tư này. 2. Các cơ quan, đơn vị có kế hoạch, chương trình làm việc với đoàn sẽ chịu trách nhiệm chi phí tiếp đoàn trong thời gian đoàn làm việc với cơ quan, đơn vị mình theo kế hoạch được cấp có thẩm quyền phê duyệt. Mức chi tiếp khách áp dụng theo quy định tại Điều 10 và Điều 11 Thông tư này. Chương III CHẾ ĐỘ TIẾP KHÁCH NƯỚC NGOÀI LÀM VIỆC TẠI VIỆT NAM DO VIỆT NAM CHI MỘT PHẦN CHI PHÍ TRONG NƯỚC",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "4771734a464461fa59706fa4bc91f254b135c3438ce97295771c5a0ccf824ebb",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:16",
+     "dieu": 16,
+     "noi_dung": "Điều 16. Đối với các đoàn khách nước ngoài vào làm việc tại Việt Nam do khách tự túc ăn, ở; Việt Nam chỉ các khoản đón tiếp đối ngoại khác 1. Đối với khách đặc biệt: Thủ trưởng cơ quan được giao nhiệm vụ đón tiếp phê duyệt trong chương trình, đề án đón đoàn. 2. Đối với khách hạng A, hạng B, hạng C quan, đơn vị chủ trì đón tiếp đoàn được chi đón tiếp đoàn Chi đón tiếp tại sân bay, chi phương tiện đi lại trong thời gian đoàn làm việc tại Việt Nam, chi tiếp xã giao các buổi làm việc; chi dịch thuật, chi văn hoá, văn nghệ và tặng phẩm. Trong trường hợp vì quan hệ đối ngoại xét thấy cần thiết thì thủ trưởng cơ quan, đơn vị được giao nhiệm vụ đón tiếp quyết định chi chiêu đãi hoặc chi mời cơm thân mật và phải được duyệt trong đề án, kế hoạch đón đoàn. b) Tiêu chuẩn chi đón tiếp và mức chi theo từng hạng khách thực hiện theo quy định tại Điều 5, Điều 6, Điều 9, Điều 10, Điều 11 và Điều 12 Thông tư này. 3. Trường hợp cần thiết phải đưa khách đi thăm, làm việc tại các địa phương hoặc cơ sở theo chương trình, kế hoạch đã được cấp có thẩm quyền quyết định thì thực hiện chi đón tiếp theo quy định tại Điều 13 Thông tư này (trừ các khoản khách tự túc ăn, ở). 4. Trường hợp đoàn làm việc với nhiều cơ quan, đơn vị theo chương trình, kế hoạch đã được cấp có thẩm quyền phê duyệt thì thực hiện chi đón tiếp theo quy định tại Điều 15 Thông tư này.",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "9f76f758f8461e5d47f402b51996097fc9c37e2bf926264b7fd5c3c7999c8d15",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:17",
+     "dieu": 17,
+     "noi_dung": "Điều 17. Chế độ tiếp các đại sứ, trưởng đại diện các tổ chức quốc tế khi kết thúc nhiệm kỳ công tác tại Việt Nam Cơ quan, đơn vị được tổ chức mời cơm thân mật khi chia tay đại sứ, trưởng đại diện các tổ chức quốc tế khi kết thúc nhiệm kỳ công tác tại Việt Nam. Mức chi: 2.000.000 đồng/người bao gồm cả đại diện phía Việt Nam, mức chi này bao gồm cả tiền đồ uống (khuyến khích sử dụng đồ uống sản xuất tại Việt Nam). Mức chi tặng phẩm cho đại sứ, trưởng đại diện các tổ chức quốc tế: 1.800.000 đồng/người/suất tặng phẩm.",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "45463fc50eec4a445797ee6b609c2293c40f3073d25e8c15ca330d305524cd23",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:18",
+     "dieu": 18,
+     "noi_dung": "Điều 18. Đối với các đoàn khách nước ngoài vào làm việc tại Việt Nam do khách tự túc mọi chi phí Cơ quan, đơn vị có đoàn đến làm việc chỉ được chi để tiếp xã giao các buổi đoàn đến làm việc theo quy định tại Điều 10 Thông tư này. Chương IV CHẾ ĐỘ HỘI NGHỊ QUỐC TẾ TỔ CHỨC LUÂN PHIÊN GIỮA CÁC NƯỚC MÀ VIỆT NAM ĐĂNG CAI TỔ CHỨC TẠI VIỆT NAM VÀ DO LÃNH ĐẠO ĐẢNG, NHÀ NƯỚC CHỦ TRÌ",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "7675d6eb9cc8b6eded2b5ee6f7b0539a051917e2d417abf8fa5b96081566ece3",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:19",
+     "dieu": 19,
+     "noi_dung": "Điều 19. Quy định chung về chế độ hội nghị quốc tế luân phiên giữa các nước mà Việt Nam đăng cai tổ chức tại Việt Nam và do Lãnh đạo Đảng, Nhà nước chủ trì 1. Hội nghị quốc tế được tổ chức theo hình thức luân phiên giữa các nước và Việt Nam đăng cai tổ chức tại Việt Nam được quy định tại Chương này bao gồm: Hội nghị các quốc gia Đông Nam Á (viết tắt là ASEAN); b) Diễn đàn Hợp tác Kinh tế châu Á - Thái Bình Dương (viết tắt là APEC); c) Đại hội đồng Liên minh Nghị viện Thế giới (IPU), Hội đồng Liên minh nghị viện Hiệp hội các nước Đông Nam Á (viết tắt là AIPA); d) Hội nghị cấp cao Hợp tác chiến lược kinh tế Ayeyawady-Chao Phraya- Mê Công (viết tắt là ACMECS) và Hội nghị cấp cao Hợp tác bốn nước Campuchia Lào - Myanmar - Việt Nam (viết tắt là CLMV) và Hội nghị Diễn đàn Kinh tế thế giới về Mê Công (viết tắt là WEF - Mê Công) tại Việt Nam; đ) Các hội nghị tương tự khác được tổ chức theo hình thức luân phiên giữa các nước mà Việt Nam đăng cai tổ chức tại Việt Nam và do Lãnh đạo Đảng, Nhà nước chủ trì hội nghị. 2. Chế độ, tiêu chuẩn của các hội nghị, hội thảo, phiên họp nhóm, các diễn đàn, các sự kiện bên lề trong danh mục các sự kiện được phê duyệt trong khuôn khổ tổ chức các hội nghị luân phiên quy định tại khoản 1 Điều này thực hiện theo quy định tại Điều 20, Điều 21, Điều 22, Điều 23, Điều 24 và Điều 25 Thông tư này.",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "37950de612939c7a4724302eb90bb6c1f666f9dbd9bcb2bcc22d80f63807522c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:20",
+     "dieu": 20,
+     "noi_dung": "Điều 20. Chi tổ chức hội nghị cấp thượng đỉnh 1. Đối với đại biểu và các đoàn khách dự hội nghị cấp thượng đỉnh a) Đối tượng được Việt Nam đài thọ: Căn cứ nhiệm vụ được giao về chủ trì tổ chức hội nghị quốc tế tổ chức luân phiên tại Việt Nam, Bộ trưởng, thủ trưởng cơ quan ngang bộ, người đứng đầu cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh, thành phố xem xét quyết định số lượng, thành phần, nội dung, mức chi đối với khách mời được Việt Nam đài thọ, bảo đảm chu đáo, tiết kiệm, hiệu quả và phù hợp với khả năng cân đối nguồn kinh phí; b) Các đoàn khách nước ngoài thuộc đối tượng không được Việt Nam đài thọ thì khách tự túc chi tiền ăn, ở, đi lại (ngân sách nhà nước không chi). 2. Đối với cán bộ, công chức, viên chức và nhân viên phục vụ hội nghị cấp thượng đỉnh a) Tiên bồi dưỡng phục vụ hội nghị: Cán bộ, chiến sỹ thuộc lực lượng vũ trang tham gia bảo đảm an toàn, an ninh trật tự, công chức, viên chức, nhân viên (bao gồm cả lực lượng bảo vệ, lái xe (trừ lái xe của xe đi thuê), lễ tân, tình nguyện viên, sỹ quan liên lạc và các nhân viên khác) trực tiếp tham gia phục vụ hội nghị (bao gồm cả ngày lễ và ngày nghỉ theo quy định) được hưởng tiền bồi dưỡng làm nhiệm vụ theo danh sách phê duyệt của người có thẩm quyền, mức chi từ 300.000 đồng/ngày/người đến 600.000 đồng/ngày/người. Số lượng và mức chi cụ thể cho mỗi cán bộ, chiến sỹ thuộc lực lượng vũ trang tham gia bảo đảm an toàn, an ninh trật tự, công chức, viên chức và nhân viên phục vụ hội nghị được quy định trong kế hoạch, đề án tổ chức hội nghị. Trường hợp một người làm nhiều nhiệm vụ khác nhau trong một ngày thì chỉ được hưởng một mức bồi dưỡng cao nhất.",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "407d5e76d8593755cca46bc31d85889bbe709523e93722eb6489be6f67d5c175",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:21",
+     "dieu": 21,
+     "noi_dung": "Điều 21. Chi tổ chức hội nghị cấp Bộ trưởng 1. Đối với đại biểu và các đoàn khách dự các hội nghị cấp Bộ trưởng a) Đối tượng được Việt Nam đài thọ: Căn cứ nhiệm vụ được giao về chủ trì tổ chức hội nghị quốc tế tổ chức luân phiên tại Việt Nam, Bộ trưởng, thủ trưởng cơ quan ngang bộ, người đứng đầu cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh, thành phố xem xét quyết định số lượng, thành phần, nội dung, mức chi đối với khách mời được Việt Nam đài thọ, bảo đảm chu đáo, tiết kiệm, hiệu quả và phù hợp với khả năng cân đối nguồn kinh phí; b) Các đoàn khách nước ngoài thuộc đối tượng không được Việt Nam đài thọ thì tự túc chi tiền ăn, ở, đi lại (ngân sách nhà nước không chi). 2. Đối với cán bộ, công chức, viên chức và nhân viên phục vụ hội nghị cấp Bộ trưởng a) Tiền bồi dưỡng phục vụ hội nghị: Cán bộ, chiến sỹ thuộc lực lượng vũ trang tham gia bảo đảm an toàn, an ninh trật tự, công chức, viên chức, nhân viên (bao gồm cả lực lượng bảo vệ, lái xe (trừ lái xe của xe đi thuê), lễ tân, tình nguyện viên, sỹ quan liên lạc và các nhân viên khác) trực tiếp tham gia phục vụ hội nghị (bao gồm cả ngày lễ và ngày nghỉ theo quy định) được hưởng tiền bồi dưỡng làm nhiệm vụ theo danh sách phê duyệt của người có thẩm quyền, mức chi từ 300.000 đồng/ngày/người đến 600.000 đồng/ngày/người. Số lượng và mức chi cụ thể cho mỗi cán bộ, chiến sỹ thuộc lực lượng vũ trang tham gia bảo đảm an toàn, an ninh trật tự, công chức, viên chức và nhân viên phục vụ hội nghị được quy định trong kế hoạch, đề án tổ chức hội nghị. Trường hợp một người làm nhiều nhiệm vụ khác nhau trong một ngày thì chỉ được hưởng một mức bồi dưỡng cao nhất.",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "491dfadb38489ed3c38783775e4905d51a8b34ab17839fac47db36407965345f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:22",
+     "dieu": 22,
+     "noi_dung": "Điều 22. Chỉ tổ chức các hoạt động bên lề hội nghị cấp thượng đỉnh 1. Đối với các đại biểu tham dự a) Các đại biểu tham dự các hoạt động bên lề hội nghị cấp thượng đỉnh tự chi trả tiền vé máy bay, tiền ăn, ở, đi lại, lệ phí và các chi phí khác. Trường hợp đặc biệt, căn cứ nhiệm vụ được giao về chủ trì tổ chức hội nghị, Bộ trưởng, thủ trưởng cơ quan ngang bộ, người đứng đầu cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh, thành phố xem xét, quyết định nội dung, mức chi đối với khách mời bảo đảm chu đáo, tiết kiệm, hiệu quả và phù hợp với khả năng cân đối nguồn kinh phí; b) Chi tiền đồ uống, hoa quả, bánh ngọt: 200.000 đồng/người/buổi; c) Chi chiêu đãi: Mỗi hoạt động bên lề chỉ tổ chức một bữa tiệc chiêu đãi (bao gồm cả đồ uống). Mức chi: 2.500.000 đồng/người; 2. Đối với cán bộ, công chức, viên chức và nhân viên phục vụ các hoạt động bên lề hội nghị cấp thượng đỉnh a) Tiền bồi dưỡng phục vụ hội nghị: Cán bộ, chiến sỹ thuộc lực lượng vũ trang tham gia bảo đảm an toàn, an ninh trật tự, công chức, viên chức, nhân viên (bao gồm cả lực lượng bảo vệ, lái xe (trừ lái xe của xe đi thuê), lễ tân, tình nguyện viên, sỹ quan liên lạc và các nhân viên khác) trực tiếp tham gia phục vụ hội nghị (bao gồm cả ngày lễ và ngày nghỉ theo quy định) được hưởng tiền bồi dưỡng làm nhiệm vụ theo danh sách phê duyệt của người có thẩm quyền, mức chi từ 300.000 đồng/ngày/người đến 600.000 đồng/ngày/người. Số lượng và mức chi cụ thể cho mỗi cán bộ, chiến sỹ thuộc lực lượng vũ trang tham gia bảo đảm an toàn, an ninh trật tự, công chức, viên chức và nhân viên phục vụ hội nghị được quy định trong kế hoạch, đề án tổ chức hội nghị. Trường hợp một người làm nhiều nhiệm vụ khác nhau trong một ngày thì chỉ được hưởng một mức bồi dưỡng cao nhất.",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "03d3da7f55339f8d309a3c6d281f8bffa919f98d17ce3d7ec00840b646eb929e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:23",
+     "dieu": 23,
+     "noi_dung": "Điều 23. Chỉ tổ chức các hội nghị cấp dưới cấp Bộ trưởng (như: Hội nghị SOM, SEOM và các hội nghị tương tự khác) 1. Đối với đại biểu và các đoàn khách dự các hội nghị a) Đối tượng được Việt Nam đòi thọ: Căn cứ nhiệm vụ được giao về chủ trì tổ chức hội nghị quốc tế tổ chức luân phiên tại Việt Nam, Bộ trưởng, thủ trưởng cơ quan ngang bộ, người đứng đầu cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân cấp tỉnh, thành phố xem xét quyết định số lượng, thành phần, nội dung, mức chi đối với khách mời được Việt Nam đài thọ, bảo đảm chu đáo, tiết kiệm, hiệu quả và phù hợp với khả năng cân đối nguồn kinh phí; b) Các đoàn khách nước ngoài thuộc đối tượng không được Việt Nam đài thọ thì tự chi tiền ăn, ở, đi lại (ngân sách nhà nước không chi). 2. Đối với cán bộ, công chức, viên chức và nhân viên phục vụ hội nghị a) Tiền bồi dưỡng phục vụ hội nghị: Cán bộ, chiến sỹ thuộc lực lượng vũ trang tham gia bảo đảm an toàn, an ninh trật tự, công chức, viên chức, nhân viên (bao gồm cả lực lượng bảo vệ, lái xe (trừ lái xe của xe đi thuê), lễ tân, tình nguyện viên, sỹ quan liên lạc và các nhân viên khác) trực tiếp tham gia phục vụ hội nghị (bao gồm cả ngày lễ và ngày nghỉ theo quy định) được hưởng tiền bồi dưỡng làm nhiệm vụ theo danh sách phê duyệt của người có thẩm quyền, mức chi từ 300.000 đồng/ngày/người đến 600.000 đồng/ngày/người. Số lượng và mức chi cụ thể cho mỗi cán bộ, chiến sỹ thuộc lực lượng vũ trang tham gia bảo đảm an toàn, an ninh trật tự, công chức, viên chức và nhân viên phục vụ hội nghị được quy định trong kế hoạch, đề án tổ chức hội nghị. Trường hợp một người làm nhiều nhiệm vụ khác nhau trong một ngày thì chỉ được hưởng một mức bồi dưỡng cao nhất.",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "d7b05709018469b9231df81d7bf2897c54d016bc95a4dc64b591abd4423dbd1f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:24",
+     "dieu": 24,
+     "noi_dung": "Điều 24. Các khoản chi khác liên quan đến công tác tổ chức hội nghị 1. Chi xây dựng website phục vụ hội nghị (nếu có): Thực hiện theo quy định của pháp luật về quản lý đầu tư ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước và quy định của pháp luật có liên quan; các định mức kinh tế - kỹ thuật trong lĩnh vực công nghệ thông tin và chuyển đổi số theo hướng dẫn của Bộ Khoa học và Công nghệ. 2. Chi công tác đào tạo, tập huấn, huấn luyện, bồi dưỡng, diễn tập để triển khai các hoạt động phục vụ hội nghị Chi tổ chức các lớp đào tạo, tập huấn, huấn luyện, bồi dưỡng, diễn tập để triển khai các hoạt động phục vụ hội nghị và các hoạt động đào tạo khác cho cán bộ, lái xe, nhân viên phục vụ, liên lạc viên, tình nguyện viên tham gia phục vụ các hoạt động hội nghị: Thực hiện theo quy định tại Thông tư số 100/2025/TT-BTC ngày 28 tháng 10 năm 2025 của Bộ trưởng Bộ Tài chính hướng dẫn lập dự toán, quản lý, sử dụng và quyết toán kinh phí dành cho công tác đào tạo, bồi dưỡng công chức, viên chức; quy định trong kế hoạch, đề án tổ chức hội nghị và trong dự toán được cấp có thẩm quyền phê duyệt. 3. Chi dịch thuật theo quy định tại Điều 11 Thông tư này. 4. Chi thù lao cho các diễn giả, học giả báo cáo trực tiếp tại hội nghị; thuê chuyên gia, cố vấn (trong và ngoài nước), người lao động phục vụ công tác chuẩn bị và tổ chức hội nghị a) Diễn giả, học giả, chuyên gia, cố vấn là người nước ngoài:",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "4272d33d441f25a48413661022513aadbd1c646d8bf43b9f845babdae27b6d59",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:25",
+     "dieu": 25,
+     "noi_dung": "Điều 25. Nội dung và mức chi đặc thù của các hội nghị quốc tế tổ chức theo hình thức luân phiên 1. Nội dung chi Ngoài những nội dung chi quy định tại Thông tư này, trường hợp phát sinh các nội dung chi khác theo thông lệ của các hội nghị quốc tế tổ chức theo hình thức luân phiên, thì thực hiện theo thông lệ của các hội nghị quốc tế này. 2. Mức chi Các hội nghị quốc tế tổ chức theo hình thức luân phiên tại Việt Nam phải tuân thủ quy định về mức chi tại Điều 20, Điều 21, Điều 22, Điều 23 và Điều 24 Thông tư này. Trường hợp cần thiết có mức chi đặc thù thì thực hiện theo quyết định của cấp có thẩm quyền cho phép tổ chức hội nghị theo quy định. Chương V",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "0336ab1f644ec9176bd25a78db7f1288e19773348df983eb44dbd30b9e2bae25",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:26",
+     "dieu": 26,
+     "noi_dung": "Điều 26. Hội nghị quốc tế tổ chức tại Việt Nam do phía Việt Nam đài thọ toàn bộ chi phí 1. Đối với khách mời là đại biểu quốc tế do phía Việt Nam đài thọ được áp dụng nội dung và mức chi quy định tại Chương II Thông tư này. 2. Chi giải khát giữa giờ (áp dụng cho cả đại biểu và phiên dịch phía Việt Nam): Thực hiện theo quy định tại Điều 10 Thông tư này. 3. Chế độ đối với cán bộ phía Việt Nam tham gia đón, tiếp khách quốc tế, phục vụ các hội nghị quốc tế a) Chi thuê phòng nghỉ: Thực hiện theo quy định tại Thông tư số 40/2017/TT- BTC của Bộ trưởng Bộ Tài chính và quy chế chi tiêu nội bộ của cơ quan, đơn vị chủ trị tổ chức hội nghị; Trường hợp yêu cầu đối ngoại cần bố trí cán bộ phía Việt Nam lưu trú tại khách sạn nơi tổ chức đón tiếp khách quốc tế và tổ chức hội nghị quốc tế và được cấp có thẩm quyền phê duyệt, cán bộ Việt Nam được thuê phòng nghỉ theo tiêu chuẩn 2 người/phòng theo giá thực tế của loại phòng tiêu chuẩn (Standard) hoặc theo giá thực tế của loại phòng thấp nhất còn trống tại khách sạn nơi tổ chức đón tiếp khách quốc tế và tổ chức hội nghị quốc tế (trong trường hợp loại phòng tiêu chuẩn (Standard) đã hết phòng). Trường hợp đoàn có lẻ người khác giới thì người lẻ được thuê 1 người/phòng theo giá thực tế của loại phòng tiêu chuẩn (Standard) hoặc theo giá thực tế của loại phòng thấp nhất còn trống tại khách sạn nơi nơi tổ chức đón tiếp khách quốc tế và tổ chức hội nghị quốc tế (trong trường hợp loại phòng tiêu chuẩn (Standard) đã hết phòng); b) Chi phí đi lại, phụ cấp lưu trú: Thực hiện theo quy định tại Thông tư số 40/2017/TT-BTC của Bộ trưởng Bộ Tài chính và quy chế chi tiêu nội bộ của cơ quan, đơn vị chủ trì tổ chức hội nghị;",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "a3783d0cd83b74164f1b72cd72092db849d084d5024cdfb27fbff86c3736c31d",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:27",
+     "dieu": 27,
+     "noi_dung": "Điều 27. Hội nghị quốc tế tổ chức tại Việt Nam do phía Việt Nam và phía nước ngoài phối hợp tổ chức 1. Đối với các hội nghị này, khi xây dựng dự toán cần làm rõ những nội dung thuộc trách nhiệm của phía nước ngoài chi, những nội dung thuộc trách nhiệm của phía Việt Nam chi để tránh chi trùng. 2. Đối với những nội dung chi thuộc trách nhiệm của phía Việt Nam thì căn cứ vào chế độ chi tiêu hiện hành và các mức chi được quy định tại Điều 26 Thông tư này để thực hiện.",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "c67061eebcb36f7b15f265e24f9f5cd56a3d9ebf88ee239f5f0bda7ea24378f5",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:28",
+     "dieu": 28,
+     "noi_dung": "Điều 28. Đối với hội nghị quốc tế tổ chức tại Việt Nam do phía nước ngoài đài thọ toàn bộ chi phí Cơ quan, đơn vị nơi phối hợp với các tổ chức quốc tế để tổ chức hội nghị; không được sử dụng kinh phí theo quy định tại Điều 3 Thông tư này để thanh toán chi phí của các hội nghị quốc tế này.",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "8470f52759da545ad32c32e067e65d97e594563b2acb73457162dd91240fc3a3",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:29",
+     "dieu": 29,
+     "noi_dung": "Điều 29. Chế độ đối với cán bộ, công chức, viên chức Việt Nam tham gia đoàn đàm phán về công tác biên giới lãnh thổ; đàm phán gia nhập các Tổ chức Quốc tế; đàm phán ký kết các điều ước quốc tế, thỏa thuận quốc tế 1. Đối với đoàn đàm phán tổ chức ở trong nước a) Tiêu chuẩn phòng nghỉ: Thực hiện theo quy định tại Thông tư số 40/2017/TT-BTC của Bộ trưởng Bộ Tài chính và quy chế chi tiêu nội bộ của cơ quan, đơn vị chủ trì tổ chức đàm phán. Trường hợp cần thiết phải ở khách sạn nơi tổ chức đàm phán và được cấp có thẩm quyền phê duyệt, các thành viên tham gia đoàn đàm phán được thuê phòng nghỉ theo tiêu chuẩn 2 người/phòng theo giá thực tế của loại phòng tiêu chuẩn (Standard) hoặc theo giá thực tế của loại phòng thấp nhất còn trống tại khách sạn nơi tổ chức đàm phán (trong trường hợp loại phòng tiêu chuẩn (Standard) đã hết phòng). Trường hợp đoàn có lẻ người khác giới thì người lẻ được thuê 01 người/phòng theo giá thực tế của loại phòng tiêu chuẩn (Standard) hoặc theo giá thực tế của loại phòng thấp nhất còn trống tại khách sạn nơi tổ chức tổ chức đàm phán (trong trường hợp loại phòng tiêu chuẩn (Standard) đã hết phòng). b) Chi tiền bồi dưỡng: Tùy theo tính chất công việc của mỗi đoàn đàm phán, thủ trưởng cơ quan, đơn vị chủ trì đàm phán quyết định chi bồi dưỡng 400.000 đồng/người/buổi cho các thành viên và các cán bộ trực tiếp phục vụ đoàn đàm phán trong thời gian tham gia phiên họp chuẩn bị và các phiên đàm phán chính thức và tự sắp xếp trong phạm vi dự toán đã được cấp có thẩm quyền giao; c) Chế độ phụ cấp lưu trú, chế độ đi lại và các chi phí khác phục vụ đoàn đàm phán: Thực hiện theo quy định tại Thông tư số 40/2017/TT-BTC của Bộ trưởng Bộ Tài chính và quy chế chi tiêu nội bộ của cơ quan, đơn vị chủ trì tổ chức đàm phán. 2. Đối với đoàn đàm phán tổ chức ở nước ngoài",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "da6daf6203b88595f8b9c53579d31453bcb3fb12ce34af9322d1e5daa5c6a59b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:30",
+     "dieu": 30,
+     "noi_dung": "Điều 30. Chi giải khát Chi giải khát, mức chi: 60.000 đồng/buổi (nửa ngày)/người.",
+     "trang_pdf": 1,
+     "van": "f6cf67106d646ca498b77a325f2945fd210f6ab2cb40a224b1a312dc90daea79",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:31",
+     "dieu": 31,
+     "noi_dung": "Điều 31. Chi mời cơm 1. Mức chi mời cơm: 600.000 đồng/suất (đã bao gồm đồ uống). 2. Thẩm quyền quy định đối tượng được mời cơm a) Bộ trưởng, thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, cơ quan khác ở trung ương quy định cụ thể đối tượng khách được mời cơm cho phù hợp với đặc điểm hoạt động của các cơ quan trực thuộc Bộ, ngành bảo đảm tiết kiệm, hiệu quả; b) Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương căn cứ tình hình thực tế và khả năng ngân sách địa phương quy định cụ thể đối tượng khách được mời cơm đối với từng loại hình cơ quan thuộc tỉnh, trình Hội đồng nhân dân tỉnh trước khi ban hành, bảo đảm tiết kiệm, hiệu quả; c) Trường hợp các Bộ, ngành, địa phương chưa ban hành văn bản quy định cụ thể đối tượng được mời cơm, thủ trưởng cơ quan, đơn vị căn cứ mức chi quy định tại Thông tư này quy định cụ thể đối tượng khách được mời cơm, mức chi mời cơm cho phù hợp với chế độ tự chủ, tự chịu trách nhiệm về tài chính của từng loại hình đơn vị. Các cơ quan, đơn vị sử dụng từ nguồn kinh phí được giao và các nguồn kinh phí hợp pháp khác theo quy định của pháp luật để chi mời cơm khách và phải được quy định trong quy chế chi tiêu nội bộ của cơ quan, đơn vị bảo đảm tiết kiệm, hiệu quả phù hợp với đặc điểm hoạt động của cơ quan, đơn vị; d) Đối với các đơn vị sự nghiệp công lập: Đối tượng khách được mời cơm do thủ trưởng đơn vị xem xét quyết định và phải được quy định trong quy chế chi tiêu nội bộ của đơn vị bảo đảm tiết kiệm, hiệu quả phù hợp với đặc điểm hoạt động của đơn vị.",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "550e0844a898326b76c697ceb95afe35cb375497b7636cb066e9f8f43c1d413a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:32",
+     "dieu": 32,
+     "noi_dung": "Điều 32. Chi phiên dịch tiếng dân tộc trong trường hợp tiếp khách dân tộc thiểu số Trong trường hợp phải đi thuê phiên dịch (dịch nói) từ tiếng Việt sang tiếng dân tộc thiểu số và ngược lại, mức thuê phiên dịch áp dụng bằng mức thuê người dẫn đường kiêm phiên dịch tiếng dân tộc quy định tại Thông tư số 109/2016/TT-BTC ngày 30 tháng 6 năm 2016 của Bộ trưởng Bộ Tài chính quy định lập dự toán, quản lý, sử dụng và quyết toán kinh phí thực hiện các cuộc điều tra thống kê, Tổng điều tra thống kê quốc gia được sửa đổi, bổ sung bởi Thông tư số 37/2022/TT-BTC của Bộ trưởng Bộ Tài chính. Chương VII TỔ CHỨC THỰC HIỆN",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "e1245d97619dafac475c4f0eafac833bc0913b9c7676738a978c762903a60a5c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:33",
+     "dieu": 33,
+     "noi_dung": "Điều 33. Thẩm quyền quy định mức chi cụ thể tiếp khách nước ngoài, tổ chức hội nghị quốc tế tại Việt Nam, chi tiếp khách trong nước của các Bộ, địa phương, các cơ quan, đơn vị ới chi tiếp khách nước ngoài, chi tổ chức hội nghị quốc tế Căn cứ vào khả năng nguồn kinh phí và giá cả thực tế, Bộ trưởng, thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, các cơ quan khác ở trung ương, Hội đồng nhân dân tỉnh, thành phố trực thuộc Trung ương quy định các mức chi cụ thể tiếp khách nước ngoài, tổ chức các hội nghị quốc tế tại Việt Nam đối với các cơ quan, đơn vị thuộc phạm vi quản lý để thực hiện cho phù hợp nhưng không vượt mức chi quy định tại Thông tư này. 2. Đối với chi tiếp khách trong nước Căn cứ vào khả năng nguồn kinh phí và giá cả thực tế, Bộ trưởng, thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, các cơ quan nhà nước khác ở trung ương, Hội đồng nhân dân tỉnh, thành phố trực thuộc Trung ương quy định các mức chi cụ thể tiếp khách trong nước đối với các cơ quan, đơn vị thuộc phạm vi quản lý để thực hiện cho phù hợp, đảm bảo tiết kiệm, chống lãng phí. 3. Cơ quan nhà nước thực hiện chế độ tự chủ và tự chịu trách nhiệm về sử dụng kinh phí quản lý hành chính và đơn vị sự nghiệp công lập thực hiện cơ chế tự chủ tài chính căn cứ mức chi cụ thể do Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Hội đồng nhân dân các tỉnh, thành phố trực thuộc Trung ương quy định tại khoản 1 và khoản 2 Điều này để quyết định mức chi tiếp khách nước ngoài, tổ chức các hội nghị quốc tế tại Việt Nam, chi tiếp khách trong nước, đảm bảo phù hợp với quy định của Chính phủ về chế độ tự chủ, tự chịu trách nhiệm về sử dụng biên chế và kinh phí quản lý hành chính đối với các cơ quan nhà nước và cơ chế tự chủ tài chính đối với đơn vị sự nghiệp công lập trong từng lĩnh vực.",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "0c1cb8a0243e3c02f324c5596dc84dfc713ca9f0fbbfa335afffe3fabbd2b0ba",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:34",
+     "dieu": 34,
+     "noi_dung": "Điều 34. Lập, phân bổ dự toán, quản lý sử dụng và quyết toán kinh phí Việc lập, phân bổ dự toán, quản lý sử dụng và quyết toán kinh phí chi đón tiếp khách nước ngoài vào làm việc tại Việt Nam; chi tổ chức các hội nghị quốc tế tại Việt Nam; chi tiếp khách trong nước đến làm việc tại các cơ quan, đơn vị thực hiện theo quy định của Luật Ngân sách nhà nước và các văn bản hướng dẫn. Ngoài ra Thông tư này hướng dẫn thêm như sau: Lập dự toán kinh phí tổ chức các hội nghị quốc tế tổ chức a) Hàng năm, vào thời điểm xây dựng dự toán theo quy định của Luật Ngân sách nhà nước, các Bộ, cơ quan, đơn vị được giao nhiệm vụ chủ trì các hội nghị quốc tế xây dựng kế hoạch, đề án tổ chức các hội nghị, sự kiện trình cấp có thẩm quyền phê duyệt; b) Căn cứ kế hoạch, đề án được phê duyệt; căn cứ nội dung chi, mức chi quy định tại Thông tư này; các Bộ, cơ quan trung ương lập dự toán kinh phí đảm bảo cho việc tổ chức các hội nghị quốc tế tại Việt Nam và tổng hợp chung vào dự toán ngân sách nhà nước của Bộ, cơ quan gửi Bộ Tài chính để tổng hợp trình cấp có thẩm quyền quyết định theo quy định của Luật Ngân sách nhà nước; c) Bộ Quốc phòng, Bộ Công an chủ động lập dự toán kinh phí bảo đảm công tác an ninh theo nhiệm vụ được giao đón các đoàn khách quốc tế vào thăm và làm việc tại Việt Nam trong dự toán ngân sách hàng năm của Bộ Quốc phòng và Bộ Công an (xây dựng phương án bảo vệ; phương tiện, trang thiết bị bảo vệ; xăng xe hộ tống, dẫn đường). 2. Các cơ quan, đơn vị được giao dự toán kinh phí đón tiếp khách nước ngoài vào làm việc tại Việt Nam; kinh phí tổ chức các hội nghị quốc tế tại Việt Nam có trách nhiệm quản lý, sử dụng kinh phí được giao theo quy định của pháp luật về ngân sách nhà nước, pháp luật có liên quan, nội dung và mức chi quy định tại Thông tư này.",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "de50ef2d83e3f1c4c8e9bb66ee1cb71bc781ee16886a8ce5398733500e6abcde",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:35-2026-tt-btc:d:35",
+     "dieu": 35,
+     "noi_dung": "Điều 35. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành từ ngày 18 tháng 5 năm 2026. 2. Thông tư số 71/2018/TT-BTC ngày 10 tháng 8 năm 2018 của Bộ trưởng Bộ Tài chính quy định chế độ tiếp khách nước ngoài vào làm việc tại Việt Nam, chế độ chi tổ chức hội nghị, hội thảo quốc tế tại Việt Nam và chế độ tiếp khách trong nước hết hiệu lực thi hành từ ngày Thông tư này có hiệu lực thi hành. 3. Trường hợp các văn bản quy phạm pháp luật được dẫn chiếu tại Thông tư này được sửa đổi, bổ sung hoặc thay thế bằng văn bản quy phạm pháp luật khác thì thực hiện theo quy định tại văn bản sửa đổi, bổ sung hoặc thay thế đó. 4. Điều khoản chuyển tiếp a) Đối với các chương trình, kế hoạch đón tiếp khách nước ngoài vào làm việc tại Việt Nam; chương trình, kế hoạch tổ chức hội nghị, hội thảo quốc tế tại Việt Nam và chương trình, kế hoạch tiếp khách trong nước của các cơ quan, đơn vị đã được cấp có thẩm quyền phê duyệt và triển khai trước ngày Thông tư này có hiệu lực thi hành thì tiếp tục thanh toán, quyết toán theo nội dung và mức chi tại thời điểm phê duyệt chương trình, kế hoạch;",
+     "sha256_pdf": "7c3e31ac5c2b4bf13cf61b068540f0939c8e0b517fcb47241d1d8d244ba3853a",
+     "van": "52340e3c5383025e1b1bfec7b479973ecda5ee1f868208cbacbd8408b700245b",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
