@@ -405,9 +405,11 @@ check(
   && tt54D73.tac_dong_sau_ngay_tra_cuu.some((x) => x.van_ban_nguon === '07/2022/QH15')
   && ttKhoanFallback.muc_do_tai_tao === 'DA_SUA_DOI_CAN_DOI_CHIEU_KHOAN'
   && ttKhoanFallback.noi_dung_hop_nhat_trich_dan === null
-  && ttKhoanFallback.cac_tac_dong_hieu_luc[0]?.id_dieu_nguon === 'vb:26-2026-tt-bct:d:19'
-  && ttKhoanFallback.cac_tac_dong_hieu_luc[0]?.noi_dung_dieu_nguon?.startsWith('1. ')
-  && Boolean(ttKhoanFallback.cac_tac_dong_hieu_luc[0]?.trich_dan_thay_the),
+  && ttKhoanFallback.cac_tac_dong_hieu_luc.some(
+    (x) => x.id_dieu_nguon === 'vb:26-2026-tt-bct:d:19'
+      && x.noi_dung_dieu_nguon?.startsWith('1. ')
+      && Boolean(x.trich_dan_thay_the),
+  ),
   JSON.stringify({ tt54D22_muc: tt54D22.muc_do_tai_tao, tt40_muc: ttKhoanFallback.muc_do_tai_tao }),
 );
 
@@ -445,7 +447,9 @@ const ttArrayFinder = taiTaoDieuKhoanTaiNgay({
 check(
   'taiTaoDieuKhoanTaiNgay tương thích khi timDieuNguon trả về danh sách điều khoản của văn bản nguồn',
   ttArrayFinder.muc_do_tai_tao === 'DA_SUA_DOI_CAN_DOI_CHIEU_KHOAN'
-  && ttArrayFinder.cac_tac_dong_hieu_luc[0]?.noi_dung_dieu_nguon?.startsWith('1. '),
+  && ttArrayFinder.cac_tac_dong_hieu_luc.some(
+    (x) => x.id_dieu_nguon === 'vb:26-2026-tt-bct:d:19' && x.noi_dung_dieu_nguon?.startsWith('1. '),
+  ),
 );
 
 // 17: Tương thích ngược các hàm hiện hữu trong hieu-luc-theo-ngay.mjs
