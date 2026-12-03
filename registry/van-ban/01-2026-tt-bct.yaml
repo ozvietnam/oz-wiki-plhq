@@ -12,6 +12,11 @@ quan_he:
   huong_dan:
     - 69/2025/QH15
     - 26/2026/NĐ-CP
+  bai_bo:
+    - so_hieu: 38/2025/TT-BCT
+      pham_vi: Điều 7
+      tu_ngay: '2026-01-17'
+      can_cu: khoản 3 Điều 12 Thông tư 01/2026/TT-BCT
 nguon:
   - url: https://vanban.chinhphu.vn/?pageid=27160&docid=216719
     truy_cap: '2026-11-12'
@@ -59,7 +64,7 @@ xac_minh:
     - dieu: 12
       noi_dung: Điều 12. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày {† tháng O{ năm 2026. 2. Thông tư số 32/2017/TT-BCT ngày 28 tháng 12 nam 2017 của Bộ trưởng Bộ Công Thương quy định cụ thể và hướng dẫn thi hành một số điều của Luật Hóa chất và Nghị định số 113/2017/NĐ-CP ngày 09 tháng 10 năm 2017 của Chính phủ quy định chỉ tiết và hướng dẫn thi hành một số điều của Luật Hóa chất và Thông tư số 17/2022/TT-BCT ngày 27 tháng 10 năm 2022
       trang_pdf: 9
-ghi_chu: Trinh sát đêm 11/11, bổ sung nguồn bậc A và nạp toàn văn ngày 12/11. Hóa chất nguy hiểm trong sản phẩm hàng hóa — cổng khai báo hóa chất nhập. Đủ gói với NĐ 26/2026/NĐ-CP và Luật 69/2025/QH15 đã có. Điều 12 khoản 2 (thay thế TT 32/2017/TT-BCT, TT 17/2022/TT-BCT) và khoản 3 (bãi bỏ Điều 7 TT 38/2025/TT-BCT) chưa ghi vào quan_he vì các văn bản đó chưa có trong sổ.
+ghi_chu: Trinh sát đêm 11/11, bổ sung nguồn bậc A và nạp toàn văn ngày 12/11. Hóa chất nguy hiểm trong sản phẩm hàng hóa — cổng khai báo hóa chất nhập. Đủ gói với NĐ 26/2026/NĐ-CP và Luật 69/2025/QH15 đã có. Khoản 3 Điều 12 bãi bỏ Điều 7 TT 38/2025/TT-BCT từ 17-01-2026 (đã ghi vào quan_he.bai_bo). Riêng khoản 2 Điều 12 thay thế TT 32/2017/TT-BCT và TT 17/2022/TT-BCT chưa ghi vào quan_he vì hai văn bản cũ đó chưa nạp vào sổ.
 toan_van:
   - raw/download/datafiles.chinhphu.vn/01-2026-tt-bct.pdf
   - raw/ocr/01-2026-tt-bct.ocr.txt

@@ -971,6 +971,24 @@ flowchart LR
 
 ```mermaid
 flowchart LR
+  n_02_2024_TT_BCT["02/2024/TT-BCT<br/>hết hiệu lực một phần"]
+  n_31_2015_TT_BCT["31/2015/TT-BCT<br/>hết hiệu lực một phần"]
+  n_42_2018_TT_BCT["42/2018/TT-BCT<br/>hết hiệu lực"]
+  n_05_2015_TT_BCT["05/2015/TT-BCT<br/>còn hiệu lực"]
+  n_31_2013_TT_BCT["31/2013/TT-BCT<br/>hết hiệu lực một phần"]
+  n_06_2020_TT_BCT["06/2020/TT-BCT<br/>còn hiệu lực"]
+  n_03_2019_TT_BCT["03/2019/TT-BCT<br/>còn hiệu lực"]
+  n_07_2020_TT_BCT["07/2020/TT-BCT<br/>hết hiệu lực một phần"]
+  n_08_2024_TT_BCT["08/2024/TT-BCT<br/>còn hiệu lực"]
+  n_10_2009_TT_BCT["10/2009/TT-BCT<br/>hết hiệu lực một phần"]
+  n_04_2010_TT_BCT["04/2010/TT-BCT<br/>hết hiệu lực một phần"]
+  n_15_2010_TT_BCT["15/2010/TT-BCT<br/>hết hiệu lực một phần"]
+  n_09_2022_TT_BCT["09/2022/TT-BCT<br/>còn hiệu lực"]
+  n_40_2015_TT_BCT["40/2015/TT-BCT<br/>hết hiệu lực một phần"]
+  n_12_2026_TT_BCT["12/2026/TT-BCT<br/>còn hiệu lực"]
+  n_40_2025_TT_BCT["40/2025/TT-BCT<br/>còn hiệu lực"]
+  n_44_2025_TT_BCT["44/2025/TT-BCT<br/>hết hiệu lực một phần"]
+  n_49_2025_TT_BCT["49/2025/TT-BCT<br/>còn hiệu lực"]
   n_124_2026_TT_BTC["124/2026/TT-BTC<br/>còn hiệu lực"]
   n_33_2023_TT_BTC["33/2023/TT-BTC<br/>còn hiệu lực"]
   n_126_Q__TTg["126/QĐ-TTg<br/>còn hiệu lực"]
@@ -979,12 +997,14 @@ flowchart LR
   n_734_Q__TTg["734/QĐ-TTg<br/>hết hiệu lực"]
   n_136_Q__TCHQ["136/QĐ-TCHQ<br/>hết hiệu lực"]
   n_4286_Q__TCHQ["4286/QĐ-TCHQ<br/>hết hiệu lực"]
+  n_14_2026_TT_BCT["14/2026/TT-BCT<br/>còn hiệu lực"]
+  n_11_2020_TT_BCT["11/2020/TT-BCT<br/>còn hiệu lực"]
+  n_41_2022_TT_BCT["41/2022/TT-BCT<br/>còn hiệu lực"]
   n_26_2026_TT_BCT["26/2026/TT-BCT<br/>còn hiệu lực"]
   n_23_2024_TT_BCT["23/2024/TT-BCT<br/>hết hiệu lực một phần"]
   n_38_2025_TT_BCT["38/2025/TT-BCT<br/>còn hiệu lực"]
   n_57_2018_TT_BCT["57/2018/TT-BCT<br/>còn hiệu lực"]
   n_43_2023_TT_BCT["43/2023/TT-BCT<br/>còn hiệu lực"]
-  n_40_2025_TT_BCT["40/2025/TT-BCT<br/>còn hiệu lực"]
   n_24_2026_TT_BCT["24/2026/TT-BCT<br/>còn hiệu lực"]
   n_12_2018_TT_BCT["12/2018/TT-BCT<br/>hết hiệu lực một phần"]
   n_11_2015_TT_BCT["11/2015/TT-BCT<br/>còn hiệu lực"]
@@ -995,11 +1015,26 @@ flowchart LR
   n_05_2022_TT_BCT["05/2022/TT-BCT<br/>còn hiệu lực"]
   n_38_2018_TT_BTC["38/2018/TT-BTC<br/>hết hiệu lực"]
   n_62_2019_TT_BTC["62/2019/TT-BTC<br/>hết hiệu lực"]
+  n_48_2015_TT_BCT["48/2015/TT-BCT<br/>còn hiệu lực"]
   n_48_2026_VBHN_BCT["48/2026/VBHN-BCT<br/>còn hiệu lực"]
+  n_02_2024_TT_BCT -->|sửa đổi sửa đổi Điều 2 và thay thế Phụ lục II (PSR theo HS 2022) từ 2024-03-01| n_31_2015_TT_BCT
+  n_02_2024_TT_BCT -->|bãi bỏ toàn bộ từ 2024-03-01| n_42_2018_TT_BCT
+  n_05_2015_TT_BCT -->|sửa đổi thay thế Phụ lục IV-A và Phụ lục IV-B (mẫu C/O VC) từ 2015-05-11| n_31_2013_TT_BCT
+  n_06_2020_TT_BCT -->|sửa đổi bổ sung khoản 4, 5 Điều 29; sửa đổi, bổ sung Điều 33; bãi bỏ và thay thế các Phụ lục III, IV, V, VI bằng Phụ lục I, II, III, IV từ 2020-05-08| n_03_2019_TT_BCT
+  n_07_2020_TT_BCT -->|sửa đổi sửa đổi, bổ sung một số điều của Thông tư 31/2015/TT-BCT từ 2020-03-30| n_31_2015_TT_BCT
+  n_08_2024_TT_BCT -->|sửa đổi thay thế cụm từ tên cơ quan tại khoản 5 Điều 4 và Điều 11 từ 2024-06-07| n_10_2009_TT_BCT
+  n_08_2024_TT_BCT -->|sửa đổi thay thế cụm từ tên cơ quan tại khoản 5 Điều 4, Điều 11 và khoản 1 Điều 24 Phụ lục 4 từ 2024-06-07| n_04_2010_TT_BCT
+  n_08_2024_TT_BCT -->|sửa đổi thay thế cụm từ tên cơ quan tại khoản 5 Điều 4 và Điều 11 từ 2024-06-07| n_15_2010_TT_BCT
+  n_09_2022_TT_BCT -->|sửa đổi sửa đổi khoản 2 Điều 1, Điều 2 và thay thế Phụ lục II (Quy tắc cụ thể mặt hàng VKFTA) từ 2022-08-01| n_40_2015_TT_BCT
+  n_12_2026_TT_BCT -->|sửa đổi bãi bỏ/sửa đổi cụm từ tại khoản 2 & khoản 3 Điều 4, khoản 1 & khoản 4 Điều 6, tên Điều 7, tên Phụ lục II và Phụ lục IV từ 2026-05-01| n_40_2025_TT_BCT
+  n_12_2026_TT_BCT -->|sửa đổi bãi bỏ cụm từ tại khoản 2 Điều 4 từ 2026-05-01| n_44_2025_TT_BCT
+  n_12_2026_TT_BCT -->|sửa đổi bãi bỏ cụm từ tại khoản 2 Điều 4 từ 2026-05-01| n_49_2025_TT_BCT
   n_124_2026_TT_BTC -->|sửa đổi bổ sung khoản 10 Điều 15 từ 2026-08-22| n_33_2023_TT_BTC
   n_126_Q__TTg -->|thay thế từ 2026-01-16| n_1175_Q__TTg
   n_127_Q__TTg -->|thay thế từ 2026-01-16| n_734_Q__TTg
   n_136_Q__TCHQ -->|sửa đổi từ 2016-01-25| n_4286_Q__TCHQ
+  n_14_2026_TT_BCT -->|bãi bỏ toàn bộ từ 2026-05-10| n_11_2020_TT_BCT
+  n_14_2026_TT_BCT -->|bãi bỏ toàn bộ từ 2026-05-10| n_41_2022_TT_BCT
   n_26_2026_TT_BCT -->|sửa đổi từ 2026-05-29| n_23_2024_TT_BCT
   n_26_2026_TT_BCT -->|sửa đổi từ 2026-05-29| n_38_2025_TT_BCT
   n_26_2026_TT_BCT -->|sửa đổi từ 2026-05-29| n_57_2018_TT_BCT
@@ -1019,6 +1054,11 @@ flowchart LR
   n_32_2022_TT_BCT -->|sửa đổi Điều 4 (thay thế Phụ lục I Quy tắc cụ thể mặt hàng sang HS 2022 và Phụ lục III Mẫu C/O RCEP) từ 2023-01-01| n_05_2022_TT_BCT
   n_33_2023_TT_BTC -->|thay thế từ 2023-07-15| n_38_2018_TT_BTC
   n_33_2023_TT_BTC -->|thay thế từ 2023-07-15| n_62_2019_TT_BTC
+  n_42_2018_TT_BCT -->|sửa đổi sửa đổi, bổ sung một số điều và thay thế Phụ lục II (PSR) từ 2019-01-01| n_31_2015_TT_BCT
+  n_44_2025_TT_BCT -->|thay thế một phần (chấm dứt hiệu lực trừ trường hợp áp dụng chuyển tiếp theo khoản 3 Điều 36) từ 2025-08-22| n_31_2015_TT_BCT
+  n_44_2025_TT_BCT -->|thay thế một phần (chấm dứt hiệu lực trừ trường hợp áp dụng chuyển tiếp theo khoản 3 Điều 36) từ 2025-08-22| n_07_2020_TT_BCT
+  n_44_2025_TT_BCT -->|thay thế một phần (chấm dứt hiệu lực trừ trường hợp áp dụng chuyển tiếp theo khoản 3 Điều 36) từ 2025-08-22| n_02_2024_TT_BCT
+  n_48_2015_TT_BCT -->|sửa đổi sửa đổi Điều 3 về hiệu lực thi hành sang 20-12-2015 từ 2015-12-14| n_40_2015_TT_BCT
   n_48_2026_VBHN_BCT -->|hợp nhất| n_40_2025_TT_BCT
   n_48_2026_VBHN_BCT -->|hợp nhất| n_26_2026_TT_BCT
   n_62_2019_TT_BTC -->|sửa đổi từ 2019-10-21| n_38_2018_TT_BTC

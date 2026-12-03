@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-03).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 690,
+ "tong": 700,
  "trang": [
   {
    "slug": "dong-bo-quan-diem-phan-loai",
@@ -6962,6 +6962,37 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "01-2025-qd-ttg",
+   "duong_dan": "wiki/sources/01-2025-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 01/2025/QĐ-TTg — Bãi bỏ toàn bộ Quyết định số 78 (78-2010-qd-ttg) ngày 30/11/2010 của Thủ tướng Chính phủ về mức giá trị hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh được miễn thuế",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xnk",
+    "chuyen-phat-nhanh",
+    "mien-thue",
+    "thue-gtgt",
+    "thu-tuong-chinh-phu",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "01/2025/QĐ-TTg",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-02-18",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=98391&cid=1294"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "01-2026-tt-bct",
    "duong_dan": "wiki/sources/01-2026-tt-bct.md",
    "loai_trang": "sources",
@@ -9379,6 +9410,37 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2015-tt-btc-7958.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "07-2022-tt-byt",
+   "duong_dan": "wiki/sources/07-2022-tt-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 07/2022/TT-BYT — Quy định thuốc phải thử tương đương sinh học và các yêu cầu đối với hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học trong đăng ký lưu hành thuốc tại Việt Nam",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xnk",
+    "duoc-pham",
+    "tuong-duong-sinh-hoc",
+    "bo-y-te",
+    "kiem-tra-chuyen-nganh",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "so_chunks": 8,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "07/2022/TT-BYT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-11-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206531"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -12488,7 +12550,9 @@
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "14/2026/TT-BCT"
+     ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=200377"
     }
    ],
@@ -27874,6 +27938,57 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "25-2026-nq-cp",
+   "duong_dan": "wiki/sources/25-2026-nq-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị quyết 25/2026/NQ-CP — Kéo dài thời hạn áp dụng của Nghị định 72/2026/NĐ-CP và bổ sung mức thuế suất thuế nhập khẩu ưu đãi 0% đối với một số nguyên liệu sản xuất xăng, dầu",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xnk",
+    "thue-nhap-khau",
+    "bieu-thue-mfn",
+    "xang-dau",
+    "nghi-quyet",
+    "chinh-phu"
+   ],
+   "confidence": "high",
+   "so_chunks": 9,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "25/2026/NQ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=103502&cid=1294"
+    },
+    {
+     "so_hieu": "72/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-03-09",
+     "het_hieu_luc_tu": "2027-01-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-72-2026-nd-cp-469066.htm"
+    },
+    {
+     "so_hieu": "43/2026/NQ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-10-01",
+     "het_hieu_luc_tu": "2026-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=219739"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "25-vbhn-bkhcn-2026",
    "duong_dan": "wiki/sources/25-vbhn-bkhcn-2026.md",
    "loai_trang": "sources",
@@ -28836,6 +28951,60 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?docid=219447&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "27-2023-tt-bct",
+   "duong_dan": "wiki/sources/27-2023-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 27/2023/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - dây dẫn tín hiệu nổ (QCVN 12-15:2023/BCT)",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "27/2023/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=209375"
+    },
+    {
+     "so_hieu": "96/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2022-12-01",
+     "het_hieu_luc_tu": "2025-03-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206919"
+    },
+    {
+     "so_hieu": "127/2007/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2026-01-16",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "22/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=34842"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -30745,6 +30914,48 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "2927-qd-bct-2026",
+   "duong_dan": "wiki/sources/2927-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 2927/QĐ-BCT (2026) — Kết quả rà soát lần thứ nhất việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm cáp thép dự ứng lực từ Ma-lai-xi-a, Thái Lan và Trung Quốc (AR01.AD17)",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xnk",
+    "phong-ve-thuong-mai",
+    "chong-ban-pha-gia",
+    "thep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "2927/QĐ-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-11-19",
+     "het_hieu_luc_tu": "2030-01-29",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD2927%20ngay%204_11_26%20Ket%20qua%20ra%20soat%20AR01_AD17.pdf"
+    },
+    {
+     "so_hieu": "143/QĐ-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-01-29",
+     "het_hieu_luc_tu": "2030-01-29",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD%20143_ap%20thue%20chinh%20thuc%20AD17.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "293-2026-nd-cp",
    "duong_dan": "wiki/sources/293-2026-nd-cp.md",
    "loai_trang": "sources",
@@ -30779,6 +30990,38 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?docid=204442&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "2948-qd-bct-2026",
+   "duong_dan": "wiki/sources/2948-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 2948/QĐ-BCT (2026) — Điều tra áp dụng biện pháp chống bán phá giá đối với một số sản phẩm thép không gỉ cán nguội từ Trung Quốc, In-đô-nê-xi-a và Đài Loan (Trung Quốc) (AD25)",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xnk",
+    "phong-ve-thuong-mai",
+    "chong-ban-pha-gia",
+    "thep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "quyet-dinh"
+   ],
+   "confidence": "high",
+   "so_chunks": 10,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "2948/QĐ-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-11-06",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD%202948%20ngay%206_11_26%20QD%20dieu%20tra%20thep%20khong%20gi%20can%20nguoi.pdf"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -32372,6 +32615,60 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=164493"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "33-2023-tt-bct",
+   "duong_dan": "wiki/sources/33-2023-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 33/2023/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - kíp nổ vi sai phi điện trên mặt (QCVN 12-21:2023/BCT)",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "ma-hs",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "33/2023/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=209384"
+    },
+    {
+     "so_hieu": "96/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2022-12-01",
+     "het_hieu_luc_tu": "2025-03-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206919"
+    },
+    {
+     "so_hieu": "127/2007/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2026-01-16",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "22/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=34842"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -36630,7 +36927,9 @@
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "14/2026/TT-BCT"
+     ],
      "nguon_a": "https://vanban.chinhphu.vn/default.aspx?docid=207201&pageid=27160"
     },
     {
@@ -42910,6 +43209,37 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "72-2026-tt-bct",
+   "duong_dan": "wiki/sources/72-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 72/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bún, phở tươi (QCVN 33:2026/BCT)",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "an-toan-thuc-pham",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "so_chunks": 8,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "72/2026/TT-BCT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-05-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/72-bct.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "73-2018-nd-cp",
    "duong_dan": "wiki/sources/73-2018-nd-cp.md",
    "loai_trang": "sources",
@@ -43092,6 +43422,37 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/default.aspx?docid=208020&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "73-2026-tt-bct",
+   "duong_dan": "wiki/sources/73-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 73/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bánh snack (QCVN 34:2026/BCT)",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "an-toan-thuc-pham",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "so_chunks": 10,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "73/2026/TT-BCT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-05-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/73-bct.signed.pdf"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -44076,6 +44437,37 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?docid=51259&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "78-2026-tt-bct",
+   "duong_dan": "wiki/sources/78-2026-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 78/2026/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - thuốc nổ hỗn hợp của các loại thuốc nổ mạnh đơn chất (QCVN 12-32:2026/BCT)",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xnk",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "bo-cong-thuong",
+    "ktcl-bct-2026",
+    "thong-tu"
+   ],
+   "confidence": "high",
+   "so_chunks": 8,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "78/2026/TT-BCT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220476"
     }
    ],
    "canh_bao_hieu_luc": false
