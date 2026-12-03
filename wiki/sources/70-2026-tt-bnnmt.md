@@ -69,7 +69,7 @@ raw_paths:
 
 - **Khoản 1 điểm b–d (Giống thủy sản):** Dữ liệu sản lượng sản xuất và **xuất khẩu, nhập khẩu giống thủy sản**; kết quả **kiểm dịch giống thủy sản XNK**; danh mục **loài thủy sản xuất khẩu có điều kiện** và **loài thủy sản cấm xuất khẩu**.
 - **Khoản 2 điểm b–c (Thức ăn & sản phẩm xử lý môi trường nuôi trồng):** Dữ liệu sản lượng nhập khẩu, xuất khẩu; danh mục hóa chất, chế phẩm sinh học được phép lưu hành hoặc bị cấm sử dụng.
-- **Khoản 4 điểm d (Loài nguy cấp & Phụ lục CITES):** Dữ liệu xác nhận nguồn gốc loài thủy sản thuộc Phụ lục **CITES** và loài thủy sản nguy cấp, quý, hiếm có nguồn gốc từ nuôi trồng, khai thác tự nhiên hoặc **nhập khẩu**.
+- **Khoản 3 điểm d (Loài nguy cấp & Phụ lục CITES):** Dữ liệu xác nhận nguồn gốc loài thủy sản thuộc Phụ lục **CITES** và loài thủy sản nguy cấp, quý, hiếm có nguồn gốc từ nuôi trồng, khai thác tự nhiên hoặc **nhập khẩu**.
 
 ### 2. Truy xuất nguồn gốc nguyên liệu thủy sản nhập khẩu theo PSMA & container (Điều 6)
 
@@ -92,7 +92,7 @@ raw_paths:
 
 ## Related concepts
 
-- [[concepts/cites-vn]] — Kiểm soát loài thuộc Phụ lục CITES (gắn khoản 4 điểm d Điều 4)
+- [[concepts/cites-vn]] — Kiểm soát loài thuộc Phụ lục CITES (gắn khoản 3 điểm d Điều 4)
 - [[concepts/dong-vat-hoang-da-nguy-cap]] — Xác nhận nguồn gốc động vật thủy sinh nguy cấp, quý, hiếm
 - [[concepts/kiem-dich-dong-thuc-vat]] — Kiểm dịch giống và sản phẩm thủy sản XNK
 - [[concepts/ktcl-bnnmt-2026]] — Khung quản lý chuyên ngành của Bộ Nông nghiệp và Môi trường

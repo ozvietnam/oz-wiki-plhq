@@ -39,7 +39,7 @@ Thông tư gồm **03 điều** (2 trang PDF), không cấm sản xuất hay XNK
 | **Loại văn bản** | Thông tư (`THONG_TU`) |
 | **Cơ quan ban hành** | Bộ Nông nghiệp và Môi trường (`BNNMT`, Thứ trưởng Võ Văn Hưng ký) |
 | **Ngày ban hành** | `2026-11-28` (`28/11/2026`) |
-| **Hiệu lực từ** | **`2027-01-15`** (`15/01/2027` — Điều 3 khoản 1) |
+| **Hiệu lực từ** | **`2027-01-15`** (`15/01/2027` — Điều 2) |
 | **Tình trạng tại 03/12/2026** | `CHUA_CO_HIEU_LUC` |
 | **Nhánh cây XNK** | `kiem-tra-chuyen-nganh/bnnmt` |
 | **Quan hệ pháp lý** | Bãi bỏ một phần `48-2012-tt-bnnptnt` và phần nội dung thủy sản đã sửa đổi tại `06-2018-tt-bnnptnt` |
@@ -55,9 +55,9 @@ Thông tư gồm **03 điều** (2 trang PDF), không cấm sản xuất hay XNK
 
 ## Cấu trúc (03 điều — 02 trang PDF ký số)
 
-1. **Điều 1:** Bãi bỏ toàn bộ các quy định, cụm từ và phụ lục về **thủy sản** tại Thông tư `48-2012-tt-bnnptnt` (gồm khoản 1 Điều 4, Phụ lục IXA và các cụm từ liên quan thủy sản tại căn cứ ban hành, tên Thông tư, Điều 1, khoản 2/3/5 Điều 2, điểm a khoản 1 Điều 6, khoản 1 Điều 16, điểm b khoản 4 Điều 17, Phụ lục I, II, III, VII) cùng các nội dung tương ứng được sửa đổi tại `06-2018-tt-bnnptnt`.
-2. **Điều 2:** Sửa đổi, bỏ dẫn chiếu thủy sản tại các mẫu/phụ lục liên quan của `48-2012-tt-bnnptnt` và `06-2018-tt-bnnptnt` để thống nhất phạm vi còn lại là trồng trọt và chăn nuôi.
-3. **Điều 3:** Hiệu lực thi hành (`15/01/2027`) và quy định chuyển tiếp đối với Giấy chứng nhận VietGAP thủy sản còn hạn.
+1. **Điều 1 (`Bãi bỏ một số khoản, cụm từ, phụ lục của Thông tư số 48-2012-tt-bnnptnt`):** Gồm `11` khoản (`1` đến `11`), bãi bỏ khoản 1 Điều 4, Phụ lục IXA và toàn bộ các cụm từ liên quan đến lĩnh vực **thủy sản** tại căn cứ ban hành, tên Thông tư, Điều 1, khoản 2/3/5 Điều 2, điểm a khoản 1 Điều 6, khoản 1 Điều 16 (`các sản phẩm thuộc lĩnh vực thủy sản;`, `Phụ lục IXA, Phụ lục IXB và`), điểm b khoản 4 Điều 17, Phụ lục I, II, III, VII (các nội dung đã sửa đổi, bổ sung tại `06-2018-tt-bnnptnt`), để thu hẹp phạm vi Thông tư `48-2012-tt-bnnptnt` về trồng trọt và chăn nuôi.
+2. **Điều 2 (`Điều khoản thi hành`):** Quy định Thông tư có hiệu lực thi hành từ ngày **`15/01/2027`**.
+3. **Điều 3 (`Điều khoản chuyển tiếp`):** Gồm `02` khoản chuyển tiếp đối với cơ sở nuôi trồng thủy sản đã được cấp Giấy chứng nhận VietGAP thủy sản (tiếp tục sử dụng đến hết thời hạn ghi trên giấy, trừ trường hợp bị đình chỉ hoặc thu hồi) và tổ chức chứng nhận đã được chỉ định (chỉ tiếp tục đánh giá giám sát, quản lý giấy chứng nhận còn hạn; không cấp mới, cấp mở rộng hoặc cấp lại/cấp đổi).
 
 ## Nội dung trọng tâm & Tác động chuyển tiếp (Điều 1–3)
 
@@ -68,8 +68,9 @@ Thông tư gồm **03 điều** (2 trang PDF), không cấm sản xuất hay XNK
 
 ## Căn cứ pháp lý
 
-- **Luật An toàn thực phẩm `55/2010/QH12`**, **Luật Tiêu chuẩn và Quy chuẩn kỹ thuật `68/2006/QH11`** (cùng luật sửa đổi `70/2025/QH15`), **Luật Chất lượng sản phẩm, hàng hóa** (theo căn cứ hợp nhất `35/2018/QH14`, `28/2018/QH14` và các luật sửa đổi liên quan).
-- **Nghị định `22/2026/NĐ-CP`** và **Nghị định `313/2026/NĐ-CP`** hướng dẫn thi hành quy định về an toàn thực phẩm, tiêu chuẩn và cơ cấu quản lý sau sắp xếp bộ ngành (`BNNMT`).
+- **Luật An toàn thực phẩm số `55/2010/QH12`**, được sửa đổi, bổ sung bởi Luật số `28/2018/QH14`; **Luật Thanh tra số `84-2025-qh15`** *(chưa mở mục riêng trong `registry/van-ban/`)*.
+- **Luật Tiêu chuẩn và quy chuẩn kỹ thuật số `68/2006/QH11`**, được sửa đổi, bổ sung bởi Luật số `35/2018/QH14` và Luật số `70/2025/QH15`.
+- **Nghị định số `22/2026/NĐ-CP`** quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Tiêu chuẩn và quy chuẩn kỹ thuật; **Nghị định số `355-2026-nd-cp`** *(chưa mở mục riêng trong `registry/van-ban/`)* quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nông nghiệp và Môi trường.
 
 ## Related concepts
 
