@@ -4,7 +4,7 @@ import { dirname, join, resolve } from 'node:path';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
-import { VIET_TAT_PLHQ, gomNhomSuaDoiMotMot, hoiPhapLuat, laYeuCauMienGiamHoanThueXnk, taoKhoTraCuu, traChinhSachTheoMaHs } from '../lib/tra-cuu-plhq.mjs';
+import { VIET_TAT_PLHQ, gomNhomSuaDoiMotMot, hoiPhapLuat, laYeuCauMienGiamHoanThueXnk, phanLoaiChuDeDanSuNoiDia, taoKhoTraCuu, traChinhSachTheoMaHs } from '../lib/tra-cuu-plhq.mjs';
 import { khoa } from '../lib/registry.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -1901,6 +1901,55 @@ function docMau(overrides) {
       '(14h) Câu dân sự thật (sổ đỏ đất ở, căn hộ chung cư, visa du lịch, vượt đèn đỏ) vẫn bị chặn KHONG_TIM_THAY',
       civilOos.every((x) => x.oos && x.trust === 'KHONG_TIM_THAY'),
       JSON.stringify(civilOos),
+    );
+
+    // (14i) Vòng 2 phản biện: làm/cấp sơ đồ không dấu, dự án chung cư nhập khẩu có dấu, 10 ca OOS thật & chống ReDoS O(N^2)
+    const rLamSoDoKho = hoiPhapLuat(root, 'huong dan lam so do kho ngoai quan hai quan', { limit: 8 });
+    const lamSoDoKhoDocs = rLamSoDoKho.van_ban_lien_quan.map((v) => v.so_hieu);
+    const xnkRound2 = [
+      ['lam_so_do_kho', rLamSoDoKho, lamSoDoKhoDocs.includes('08/2015/NĐ-CP') && lamSoDoKhoDocs.includes('38/2015/TT-BTC')],
+      ['cap_so_do_kho', hoiPhapLuat(root, 'cap so do mat bang kho ngoai quan hai quan', { limit: 5 }), true],
+      ['lam_so_do_ham_hang', hoiPhapLuat(root, 'huong dan lam so do ham hang tau bien hai quan', { limit: 5 }), true],
+      ['nk_thang_may_chung_cu', hoiPhapLuat(root, 'Nhập khẩu thang máy cho dự án chung cư áp dụng thủ tục hải quan và miễn thuế thế nào?', { limit: 5 }), true],
+    ].map(([id, r, extraOk]) => ({
+      id,
+      trust: r.do_tin_cay_tra_loi,
+      oos: Boolean(r.ngoai_pham_vi),
+      extraOk,
+    }));
+
+    const oosRound2 = [
+      'thủ tục sang tên sổ đỏ đất ở',
+      'phí quản lý chung cư',
+      'mua bán căn hộ chung cư',
+      'lam so do dat o',
+      'mua ban can ho chung cu',
+      'phi quan ly chung cu',
+      'sang ten so do dat o',
+      'xin thi thuc du lich Thai Lan',
+      'vuot den do phat bao nhieu',
+      'xe o to vuot den do tren quoc lo bi phat bao nhieu',
+    ].map((q) => {
+      const r = hoiPhapLuat(root, q, { limit: 5 });
+      return { q, trust: r.do_tin_cay_tra_loi, oos: Boolean(r.ngoai_pham_vi) };
+    });
+
+    const spamGiaoThong = `${'giao thong '.repeat(40000)}vuot den do`;
+    const tRedos0 = performance.now();
+    const redosOut = phanLoaiChuDeDanSuNoiDia({
+      norm: spamGiaoThong,
+      nfcLower: spamGiaoThong,
+      hasDiacritics: false,
+    });
+    const redosMs = performance.now() - tRedos0;
+
+    t(
+      '(14i) Không dấu làm/cấp sơ đồ kho/hầm hàng & NK thang máy dự án chung cư đạt CAO; 10 ca OOS đạt 10/10; ReDoS 40.000x "giao thong" < 50ms',
+      xnkRound2.every((x) => !x.oos && x.trust === 'CAO' && x.extraOk)
+        && oosRound2.every((x) => x.oos && x.trust === 'KHONG_TIM_THAY')
+        && redosOut.laChuDeThuanDanSuNoiDia === true
+        && redosMs < 50,
+      JSON.stringify({ xnkRound2, oosFails: oosRound2.filter((x) => !x.oos), redosMs: Number(redosMs.toFixed(2)) }),
     );
   }
 }

@@ -1994,29 +1994,54 @@ export function phanLoaiChuDeDanSuNoiDia(qInfo) {
   const boundary = (pat) => new RegExp(`(?<![\\p{L}\\p{N}])(?:${pat})(?![\\p{L}\\p{N}])`, 'u');
 
   const laNguCanhBienPhongXnk = hasD
-    ? boundary('thuyền\\s+viên|tàu\\s+biển|thương\\s+nhân\\s+biên\\s+giới|cư\\s+dân\\s+biên\\s+giới|phương\\s+tiện\\s+vận\\s+tải|hàng\\s+hóa|hành\\s+lý|hải\\s+quan|tờ\\s+khai|xuất\\s+nhập\\s+khẩu|xnk').test(src)
-    : boundary('thuyen\\s+vien|tau\\s+bien|thuong\\s+nhan\\s+bien\\s+gioi|cu\\s+dan\\s+bien\\s+gioi|phuong\\s+tien\\s+van\\s+tai|hang\\s+hoa|hanh\\s+ly|hai\\s+quan|to\\s+khai|xuat\\s+nhap\\s+khau|xnk').test(src);
+    ? boundary(
+        'thuyền\\s+viên|tàu\\s+biển|thương\\s+nhân\\s+biên\\s+giới|cư\\s+dân\\s+biên\\s+giới'
+        + '|phương\\s+tiện\\s+vận\\s+tải|hàng\\s+hóa|hành\\s+lý|hải\\s+quan|thủ\\s+tục\\s+hải\\s+quan'
+        + '|kho\\s+ngoại\\s+quan|tờ\\s+khai|xuất\\s+nhập\\s+khẩu|nhập\\s+khẩu|xuất\\s+khẩu|miễn\\s+thuế|mã\\s+hs|xnk',
+      ).test(src)
+    : boundary(
+        'thuyen\\s+vien|tau\\s+bien|thuong\\s+nhan\\s+bien\\s+gioi|cu\\s+dan\\s+bien\\s+gioi'
+        + '|phuong\\s+tien\\s+van\\s+tai|hang\\s+hoa|hanh\\s+ly|hai\\s+quan|thu\\s+tuc\\s+hai\\s+quan'
+        + '|kho\\s+ngoai\\s+quan|to\\s+khai|xuat\\s+nhap\\s+khau|nhap\\s+khau|xuat\\s+khau|mien\\s+thue|ma\\s+hs|xnk',
+      ).test(src);
 
-  const laThuanDanSuCore = hasD
+  const laChungCuOos = hasD
+    ? boundary('chung\\s+cư').test(src) && (
+        !laNguCanhBienPhongXnk
+        || boundary('căn\\s+hộ|phí\\s+quản\\s+lý|mua\\s+bán|cho\\s+thuê|chuyển\\s+nhượng|sang\\s+tên|đặt\\s+cọc|sổ\\s+hồng|sổ\\s+đỏ|nội\\s+địa').test(src)
+      )
+    : boundary('chung\\s+cu').test(src) && (
+        !laNguCanhBienPhongXnk
+        || boundary('can\\s+ho|phi\\s+quan\\s+ly|mua\\s+ban|cho\\s+thue|chuyen\\s+nhuong|sang\\s+ten|dat\\s+coc|so\\s+hong|so\\s+do|noi\\s+dia').test(src)
+      );
+
+  const laVuotDenDoOos = hasD
+    ? boundary('vượt\\s+đèn\\s+đỏ').test(src)
+    : boundary('vuot\\s+den\\s+do').test(src) && (
+        boundary('xe(?:\\s+may|\\s+tai)?|o\\s+to|giao\\s+thong|den\\s+tin\\s+hieu|quoc\\s+lo|nga\\s+tu|tru\\s+diem|bang\\s+lai|giay\\s+phep\\s+lai\\s+xe').test(src)
+        || !laNguCanhBienPhongXnk
+      );
+
+  const laThuanDanSuCore = (hasD
     ? boundary(
         'ly\\s+hôn|chia\\s+tài\\s+sản|thừa\\s+kế|di\\s+chúc|sổ\\s+đỏ|quyền\\s+sử\\s+dụng\\s+đất'
         + '|sang\\s+tên\\s+(?:sổ\\s+đỏ|nhà\\s+đất|quyền\\s+sử\\s+dụng|căn\\s+hộ|xe(?:\\s+(?:máy|ô\\s+tô|cá\\s+nhân))?)'
-        + '|vượt\\s+đèn\\s+đỏ|bằng\\s+lái\\s+xe|giấy\\s+phép\\s+lái\\s+xe|nồng\\s+độ\\s+cồn'
+        + '|bằng\\s+lái\\s+xe|giấy\\s+phép\\s+lái\\s+xe|nồng\\s+độ\\s+cồn'
         + '|giảm\\s+trừ\\s+gia\\s+cảnh|thu\\s+nhập\\s+cá\\s+nhân|tncn|nghỉ\\s+hưu|bảo\\s+hiểm\\s+xã\\s+hội|bhxh'
         + '|trợ\\s+cấp\\s+thôi\\s+việc|trợ\\s+cấp\\s+thất\\s+nghiệp|học\\s+phí|sinh\\s+viên\\s+đại\\s+học'
-        + '|thuê\\s+căn\\s+hộ|chung\\s+cư|tạm\\s+giam|tố\\s+tụng\\s+hình\\s+sự|công\\s+thức\\s+nấu|bóng\\s+đá|việt\\s+vị',
+        + '|thuê\\s+căn\\s+hộ|tạm\\s+giam|tố\\s+tụng\\s+hình\\s+sự|công\\s+thức\\s+nấu|bóng\\s+đá|việt\\s+vị',
       ).test(src)
     : boundary(
         'ly\\s+hon|chia\\s+tai\\s+san|quyen\\s+su\\s+dung\\s+dat|bang\\s+lai\\s+xe|giay\\s+phep\\s+lai\\s+xe|nong\\s+do\\s+con'
         + '|giam\\s+tru\\s+gia\\s+canh|thu\\s+nhap\\s+ca\\s+nhan|tncn|nghi\\s+huu|bao\\s+hiem\\s+xa\\s+hoi|bhxh'
         + '|tro\\s+cap\\s+thoi\\s+viec|tro\\s+cap\\s+that\\s+nghiep|sinh\\s+vien\\s+dai\\s+hoc|to\\s+tung\\s+hinh\\s+su|cong\\s+thuc\\s+nau|bong\\s+da'
-        + '|(?:lam|cap|sang\\s+ten|the\\s+chap)\\s+so\\s+do|so\\s+do\\s+(?:dat|nha|quyen\\s+su\\s+dung)'
-        + '|(?:can\\s+ho|mua\\s+ban|thue|ban\\s+giao|phi\\s+quan\\s+ly)\\s+chung\\s+cu|chung\\s+cu\\s+(?:mini|thuong\\s+mai|cu\\s+dan)|thue\\s+can\\s+ho'
-        + '|thua\\s+ke\\s+(?:tai\\s+san|dat|theo\\s+phap\\s+luat|di\\s+san)|khai\\s+nhan\\s+thua\\s+ke'
+        + '|so\\s+do\\s+(?:dat(?:\\s+o)?|nha\\s+(?:dat|o)|quyen\\s+su\\s+dung)'
+        + '|thue\\s+can\\s+ho|thua\\s+ke\\s+(?:tai\\s+san|dat|theo\\s+phap\\s+luat|di\\s+san)|khai\\s+nhan\\s+thua\\s+ke'
         + '|(?:lap|nguoi\\s+mat|de\\s+lai)\\s+di\\s+chuc|di\\s+chuc\\s+(?:hop\\s+phap|thua\\s+ke)'
-        + '|(?:lenh|thoi\\s+han|gia\\s+han)\\s+tam\\s+giam|dong\\s+hoc\\s+phi|mien\\s+giam\\s+hoc\\s+phi'
-        + '|(?:xe\\s+(?:may|o\\s+to|tai)|giao\\s+thong|den\\s+tin\\s+hieu)\\s+[^.]*vuot\\s+den\\s+do|vuot\\s+den\\s+do\\s+(?:bi\\s+phat|tru\\s+diem|o\\s+to|xe)',
-      ).test(src);
+        + '|(?:lenh|thoi\\s+han|gia\\s+han)\\s+tam\\s+giam|dong\\s+hoc\\s+phi|mien\\s+giam\\s+hoc\\s+phi',
+      ).test(src))
+    || laChungCuOos
+    || laVuotDenDoOos;
 
   const laThiThucDuLichOos = !laNguCanhBienPhongXnk && (hasD
     ? boundary('thị\\s+thực\\s+du\\s+lịch|xin\\s+thị\\s+thực|cấp\\s+thị\\s+thực|visa\\s+du\\s+lịch|e-?visa').test(src)
