@@ -1,6 +1,6 @@
 {
   "ngay": "2026-12-03",
-  "tong": 3071,
+  "tong": 3067,
   "diem": [
     {
       "ma": "THIEU_VAN_BAN",
@@ -102,105 +102,6 @@
       "trongSo": 0
     },
     {
-      "ma": "THIEU_VAN_BAN",
-      "muc": "Cao",
-      "tieuDe": "Chưa có trong sổ: 09/2026/TT-BCT",
-      "muc_tieu": "09/2026/TT-BCT",
-      "viec": "Tạo registry/van-ban/ cho 09/2026/TT-BCT (được nhắc bởi 138/2026/VBHN-TT-BCT (hop_nhat), 74/2026/TT-BCT (sua_doi)). Dùng: node tools/them-van-ban.mjs \"09/2026/TT-BCT\"",
-      "luong": "he-thong-hoa",
-      "trongSo": 0
-    },
-    {
-      "ma": "THIEU_VAN_BAN",
-      "muc": "Cao",
-      "tieuDe": "Chưa có trong sổ: 10/2026/TT-BCT",
-      "muc_tieu": "10/2026/TT-BCT",
-      "viec": "Tạo registry/van-ban/ cho 10/2026/TT-BCT (được nhắc bởi 139/2026/VBHN-TT-BCT (hop_nhat), 74/2026/TT-BCT (sua_doi)). Dùng: node tools/them-van-ban.mjs \"10/2026/TT-BCT\"",
-      "luong": "he-thong-hoa",
-      "trongSo": 0
-    },
-    {
-      "ma": "THIEU_VAN_BAN",
-      "muc": "Cao",
-      "tieuDe": "Chưa có trong sổ: 07/2022/TT-BYT",
-      "muc_tieu": "07/2022/TT-BYT",
-      "viec": "Tạo registry/van-ban/ cho 07/2022/TT-BYT (được nhắc bởi 19/2026/VBHN-TT-BYT (hop_nhat)). Dùng: node tools/them-van-ban.mjs \"07/2022/TT-BYT\"",
-      "luong": "he-thong-hoa",
-      "trongSo": 0
-    },
-    {
-      "ma": "THIEU_VAN_BAN",
-      "muc": "Cao",
-      "tieuDe": "Chưa có trong sổ: 28/2025/TT-BYT",
-      "muc_tieu": "28/2025/TT-BYT",
-      "viec": "Tạo registry/van-ban/ cho 28/2025/TT-BYT (được nhắc bởi 20/2026/VBHN-TT-BYT (hop_nhat)). Dùng: node tools/them-van-ban.mjs \"28/2025/TT-BYT\"",
-      "luong": "he-thong-hoa",
-      "trongSo": 0
-    },
-    {
-      "ma": "THIEU_VAN_BAN",
-      "muc": "Cao",
-      "tieuDe": "Chưa có trong sổ: 03/2024/TT-BYT",
-      "muc_tieu": "03/2024/TT-BYT",
-      "viec": "Tạo registry/van-ban/ cho 03/2024/TT-BYT (được nhắc bởi 56/2026/TT-BYT (thay_the)). Dùng: node tools/them-van-ban.mjs \"03/2024/TT-BYT\"",
-      "luong": "he-thong-hoa",
-      "trongSo": 0
-    },
-    {
-      "ma": "THIEU_VAN_BAN",
-      "muc": "Cao",
-      "tieuDe": "Chưa có trong sổ: 22/2023/QH15",
-      "muc_tieu": "22/2023/QH15",
-      "viec": "Tạo registry/van-ban/ cho 22/2023/QH15 (được nhắc bởi 56/2026/TT-BYT (huong_dan)). Dùng: node tools/them-van-ban.mjs \"22/2023/QH15\"",
-      "luong": "he-thong-hoa",
-      "trongSo": 0
-    },
-    {
-      "ma": "THIEU_VAN_BAN",
-      "muc": "Cao",
-      "tieuDe": "Chưa có trong sổ: 48/2012/TT-BNNPTNT",
-      "muc_tieu": "48/2012/TT-BNNPTNT",
-      "viec": "Tạo registry/van-ban/ cho 48/2012/TT-BNNPTNT (được nhắc bởi 68/2026/TT-BNNMT (bai_bo)). Dùng: node tools/them-van-ban.mjs \"48/2012/TT-BNNPTNT\"",
-      "luong": "he-thong-hoa",
-      "trongSo": 0
-    },
-    {
-      "ma": "THIEU_VAN_BAN",
-      "muc": "Cao",
-      "tieuDe": "Chưa có trong sổ: 06/2018/TT-BNNPTNT",
-      "muc_tieu": "06/2018/TT-BNNPTNT",
-      "viec": "Tạo registry/van-ban/ cho 06/2018/TT-BNNPTNT (được nhắc bởi 68/2026/TT-BNNMT (bai_bo)). Dùng: node tools/them-van-ban.mjs \"06/2018/TT-BNNPTNT\"",
-      "luong": "he-thong-hoa",
-      "trongSo": 0
-    },
-    {
-      "ma": "THIEU_VAN_BAN",
-      "muc": "Cao",
-      "tieuDe": "Chưa có trong sổ: 24/2018/TT-BNNPTNT",
-      "muc_tieu": "24/2018/TT-BNNPTNT",
-      "viec": "Tạo registry/van-ban/ cho 24/2018/TT-BNNPTNT (được nhắc bởi 70/2026/TT-BNNMT (thay_the)). Dùng: node tools/them-van-ban.mjs \"24/2018/TT-BNNPTNT\"",
-      "luong": "he-thong-hoa",
-      "trongSo": 0
-    },
-    {
-      "ma": "THIEU_VAN_BAN",
-      "muc": "Cao",
-      "tieuDe": "Chưa có trong sổ: 18/2017/QH14",
-      "muc_tieu": "18/2017/QH14",
-      "viec": "Tạo registry/van-ban/ cho 18/2017/QH14 (được nhắc bởi 70/2026/TT-BNNMT (huong_dan)). Dùng: node tools/them-van-ban.mjs \"18/2017/QH14\"",
-      "luong": "he-thong-hoa",
-      "trongSo": 0
-    },
-    {
-      "ma": "THIEU_VAN_BAN",
-      "muc": "Cao",
-      "tieuDe": "Chưa có trong sổ: 41/2026/NĐ-CP",
-      "muc_tieu": "41/2026/NĐ-CP",
-      "viec": "Tạo registry/van-ban/ cho 41/2026/NĐ-CP (được nhắc bởi 70/2026/TT-BNNMT (huong_dan)). Dùng: node tools/them-van-ban.mjs \"41/2026/NĐ-CP\"",
-      "luong": "he-thong-hoa",
-      "trongSo": 0
-    },
-    {
       "ma": "CO_QUAN_DA_SAP_NHAP",
       "muc": "Thấp",
       "tieuDe": "01/2024/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT",
@@ -219,10 +120,28 @@
       "trongSo": 0
     },
     {
+      "ma": "SAP_HET_HIEU_LUC",
+      "muc": "Cao",
+      "tieuDe": "03/2024/TT-BYT hết hiệu lực ngày 2027-01-15",
+      "muc_tieu": "03/2024/TT-BYT",
+      "viec": "Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 03/2024/TT-BYT.",
+      "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
       "ma": "CO_QUAN_DA_SAP_NHAP",
       "muc": "Thấp",
       "tieuDe": "04/2023/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT",
       "muc_tieu": "04/2023/TT-BNNPTNT",
+      "viec": "Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.",
+      "luong": "do-tham",
+      "trongSo": 0
+    },
+    {
+      "ma": "CO_QUAN_DA_SAP_NHAP",
+      "muc": "Thấp",
+      "tieuDe": "06/2018/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT",
+      "muc_tieu": "06/2018/TT-BNNPTNT",
       "viec": "Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.",
       "luong": "do-tham",
       "trongSo": 0
@@ -5340,6 +5259,15 @@
       "trongSo": 0
     },
     {
+      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
+      "muc": "Vừa",
+      "tieuDe": "18/2017/QH14: văn bản nền tảng chưa có trang wiki/sources/18-2017-qh14.md",
+      "muc_tieu": "18/2017/QH14",
+      "viec": "Đã có toàn văn (raw/download/datafiles.chinhphu.vn/18-2017-qh14.pdf,raw/ocr/18-2017-qh14.ocr.txt) nhưng chưa có wiki/sources/18-2017-qh14.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
+      "luong": "doc-hieu",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "18/TB-TCHQ/2019: TB-TCHQ chưa có nguồn chính thống",
@@ -8688,6 +8616,15 @@
       "trongSo": 0
     },
     {
+      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
+      "muc": "Vừa",
+      "tieuDe": "22/2023/QH15: văn bản nền tảng chưa có trang wiki/sources/22-2023-qh15.md",
+      "muc_tieu": "22/2023/QH15",
+      "viec": "Đã có toàn văn (raw/download/datafiles.chinhphu.vn/22-2023-qh15.pdf,raw/ocr/22-2023-qh15.ocr.txt) nhưng chưa có wiki/sources/22-2023-qh15.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
+      "luong": "doc-hieu",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "22016/TB-TCHQ/2023: TB-TCHQ chưa có nguồn chính thống",
@@ -9396,6 +9333,24 @@
       "muc_tieu": "2396/TB-TCHQ/2018",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "SAP_HET_HIEU_LUC",
+      "muc": "Cao",
+      "tieuDe": "24/2018/TT-BNNPTNT hết hiệu lực ngày 2027-01-15",
+      "muc_tieu": "24/2018/TT-BNNPTNT",
+      "viec": "Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 24/2018/TT-BNNPTNT.",
+      "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
+      "ma": "CO_QUAN_DA_SAP_NHAP",
+      "muc": "Thấp",
+      "tieuDe": "24/2018/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT",
+      "muc_tieu": "24/2018/TT-BNNPTNT",
+      "viec": "Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.",
+      "luong": "do-tham",
       "trongSo": 0
     },
     {
@@ -16191,6 +16146,15 @@
       "muc_tieu": "4082/TB-TCHQ/2019",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
+      "muc": "Vừa",
+      "tieuDe": "41/2026/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/41-2026-nd-cp.md",
+      "muc_tieu": "41/2026/NĐ-CP",
+      "viec": "Đã có toàn văn (raw/download/congbaocdn.chinhphu.vn/41-2026-nd-cp.pdf) nhưng chưa có wiki/sources/41-2026-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
+      "luong": "doc-hieu",
       "trongSo": 0
     },
     {

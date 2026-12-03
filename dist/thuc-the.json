@@ -8,8 +8,8 @@
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "thong_ke": {
   "tong_thuc_the": 3437,
-  "tong_diem_neo_dieu_khoan": 3980,
-  "so_dieu_khoan_nguon_a_da_quet": 12987,
+  "tong_diem_neo_dieu_khoan": 3998,
+  "so_dieu_khoan_nguon_a_da_quet": 13053,
   "theo_nhom": {
    "LOAI_HINH_HAI_QUAN": 40,
    "QUY_CHUAN_TIEU_CHUAN": 50,
@@ -4575,6 +4575,7 @@
     "QCVN 28:2026/BCT"
    ],
    "khoa_chinh_xac_nfc": [
+    "09/2026/tt-bct",
     "138/2026/vbhn-tt-bct",
     "74/2026/tt-bct",
     "qc:qcvn-28-2026-bct",
@@ -4583,6 +4584,7 @@
     "quy chuẩn kỹ thuật quốc gia qcvn 28:2026/bct"
    ],
    "khoa_khong_dau": [
+    "09/2026/tt-bct",
     "138/2026/vbhn-tt-bct",
     "74/2026/tt-bct",
     "qc:qcvn-28-2026-bct",
@@ -4591,10 +4593,21 @@
     "quy chuan ky thuat quoc gia qcvn 28:2026/bct"
    ],
    "van_ban_can_cu": [
+    "09/2026/TT-BCT",
     "138/2026/VBHN-TT-BCT",
     "74/2026/TT-BCT"
    ],
    "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:09-2026-tt-bct:d:1",
+     "so_hieu": "09/2026/TT-BCT",
+     "vi_tri": [
+      112,
+      128
+     ],
+     "khop_nguyen_van": "QCVN 28:2026/BCT",
+     "van_tay": "249711ecd2b5eccbfc14814bcb42c3d5ae3bee230d8bf5dcb685e4a3df2cc21d"
+    },
     {
      "id_dieu": "vb:138-2026-vbhn-tt-bct:d:1",
      "so_hieu": "138/2026/VBHN-TT-BCT",
@@ -4628,9 +4641,9 @@
    ],
    "thuoc_tinh": {
     "phan_loai": "QCVN",
-    "so_lan_xuat_hien_dieu_khoan": 3
+    "so_lan_xuat_hien_dieu_khoan": 4
    },
-   "van": "8de37da7a0aaba33f617e7baba0641f4e4247d6f1d6960efb91b3abafe53ddfd"
+   "van": "fa9bc30b96d8d66632664e19ba7df3782807765450fd8693f08016ccc5bbc6c8"
   },
   {
    "id": "qc:qcvn-29-2026-bct",
@@ -4642,6 +4655,7 @@
     "QCVN 29:2026/BCT"
    ],
    "khoa_chinh_xac_nfc": [
+    "10/2026/tt-bct",
     "139/2026/vbhn-tt-bct",
     "74/2026/tt-bct",
     "qc:qcvn-29-2026-bct",
@@ -4650,6 +4664,7 @@
     "quy chuẩn kỹ thuật quốc gia qcvn 29:2026/bct"
    ],
    "khoa_khong_dau": [
+    "10/2026/tt-bct",
     "139/2026/vbhn-tt-bct",
     "74/2026/tt-bct",
     "qc:qcvn-29-2026-bct",
@@ -4658,10 +4673,21 @@
     "quy chuan ky thuat quoc gia qcvn 29:2026/bct"
    ],
    "van_ban_can_cu": [
+    "10/2026/TT-BCT",
     "139/2026/VBHN-TT-BCT",
     "74/2026/TT-BCT"
    ],
    "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:10-2026-tt-bct:d:1",
+     "so_hieu": "10/2026/TT-BCT",
+     "vi_tri": [
+      102,
+      118
+     ],
+     "khop_nguyen_van": "QCVN 29:2026/BCT",
+     "van_tay": "0a09ab38f102ed3900b6071d5da6ddd453ca637a868f79fbcb53f9860ef30742"
+    },
     {
      "id_dieu": "vb:139-2026-vbhn-tt-bct:d:1",
      "so_hieu": "139/2026/VBHN-TT-BCT",
@@ -4695,9 +4721,9 @@
    ],
    "thuoc_tinh": {
     "phan_loai": "QCVN",
-    "so_lan_xuat_hien_dieu_khoan": 3
+    "so_lan_xuat_hien_dieu_khoan": 4
    },
-   "van": "64770904d680c131721e0f72a7128d822beb87329b16257590d92537068e1b76"
+   "van": "1007d63f9fd937a662d9cf94ced74fad07f4e5f92defbfba459241a900465697"
   },
   {
    "id": "qc:qcvn-33-2026-bct",
@@ -16187,6 +16213,7 @@
    "khoa_chinh_xac_nfc": [
     "02/vbhn-bnnptnt/2021",
     "02/vbhn-bnnptnt/2022",
+    "03/2024/tt-byt",
     "06/2011/tt-byt",
     "09/2015/tt-byt",
     "09/vbhn-byt",
@@ -16199,6 +16226,8 @@
     "18/2026/tt-byt",
     "18/2026/vbhn-qđ-byt",
     "20/2026/vbhn-tt-byt",
+    "22/2023/qh15",
+    "28/2025/tt-byt",
     "29/2020/tt-byt",
     "32/2020/tt-byt",
     "34/2005/qh11",
@@ -16223,6 +16252,7 @@
    "khoa_khong_dau": [
     "02/vbhn-bnnptnt/2021",
     "02/vbhn-bnnptnt/2022",
+    "03/2024/tt-byt",
     "06/2011/tt-byt",
     "09/2015/tt-byt",
     "09/vbhn-byt",
@@ -16235,6 +16265,8 @@
     "18/2026/tt-byt",
     "18/2026/vbhn-qd-byt",
     "20/2026/vbhn-tt-byt",
+    "22/2023/qh15",
+    "28/2025/tt-byt",
     "29/2020/tt-byt",
     "32/2020/tt-byt",
     "34/2005/qh11",
@@ -16259,6 +16291,7 @@
    "van_ban_can_cu": [
     "02/VBHN-BNNPTNT/2021",
     "02/VBHN-BNNPTNT/2022",
+    "03/2024/TT-BYT",
     "06/2011/TT-BYT",
     "09/2015/TT-BYT",
     "09/VBHN-BYT",
@@ -16271,6 +16304,8 @@
     "18/2026/TT-BYT",
     "18/2026/VBHN-QĐ-BYT",
     "20/2026/VBHN-TT-BYT",
+    "22/2023/QH15",
+    "28/2025/TT-BYT",
     "29/2020/TT-BYT",
     "32/2020/TT-BYT",
     "34/2005/QH11",
@@ -16461,6 +16496,46 @@
      "vi_tri": [
       219,
       222
+     ],
+     "khop_nguyen_van": "GMP",
+     "van_tay": "1b2f856aa5c8ec20d1d4048c9d6e5a4947385857e60ecf6a7d6023ccd25a1682"
+    },
+    {
+     "id_dieu": "vb:03-2024-tt-byt:d:1",
+     "so_hieu": "03/2024/TT-BYT",
+     "vi_tri": [
+      219,
+      222
+     ],
+     "khop_nguyen_van": "GMP",
+     "van_tay": "1b2f856aa5c8ec20d1d4048c9d6e5a4947385857e60ecf6a7d6023ccd25a1682"
+    },
+    {
+     "id_dieu": "vb:03-2024-tt-byt:d:1",
+     "so_hieu": "03/2024/TT-BYT",
+     "vi_tri": [
+      243,
+      246
+     ],
+     "khop_nguyen_van": "GMP",
+     "van_tay": "1b2f856aa5c8ec20d1d4048c9d6e5a4947385857e60ecf6a7d6023ccd25a1682"
+    },
+    {
+     "id_dieu": "vb:03-2024-tt-byt:d:3",
+     "so_hieu": "03/2024/TT-BYT",
+     "vi_tri": [
+      199,
+      202
+     ],
+     "khop_nguyen_van": "GMP",
+     "van_tay": "1b2f856aa5c8ec20d1d4048c9d6e5a4947385857e60ecf6a7d6023ccd25a1682"
+    },
+    {
+     "id_dieu": "vb:03-2024-tt-byt:d:3",
+     "so_hieu": "03/2024/TT-BYT",
+     "vi_tri": [
+      223,
+      226
      ],
      "khop_nguyen_van": "GMP",
      "van_tay": "1b2f856aa5c8ec20d1d4048c9d6e5a4947385857e60ecf6a7d6023ccd25a1682"
@@ -18356,6 +18431,126 @@
      "van_tay": "1b2f856aa5c8ec20d1d4048c9d6e5a4947385857e60ecf6a7d6023ccd25a1682"
     },
     {
+     "id_dieu": "vb:22-2023-qh15:d:56:k:1",
+     "so_hieu": "22/2023/QH15",
+     "vi_tri": [
+      476,
+      479
+     ],
+     "khop_nguyen_van": "GMP",
+     "van_tay": "1b2f856aa5c8ec20d1d4048c9d6e5a4947385857e60ecf6a7d6023ccd25a1682"
+    },
+    {
+     "id_dieu": "vb:22-2023-qh15:d:56:k:1",
+     "so_hieu": "22/2023/QH15",
+     "vi_tri": [
+      500,
+      503
+     ],
+     "khop_nguyen_van": "GMP",
+     "van_tay": "1b2f856aa5c8ec20d1d4048c9d6e5a4947385857e60ecf6a7d6023ccd25a1682"
+    },
+    {
+     "id_dieu": "vb:28-2025-tt-byt:d:1",
+     "so_hieu": "28/2025/TT-BYT",
+     "vi_tri": [
+      103,
+      131
+     ],
+     "khop_nguyen_van": "Thực hành tốt sản xuất thuốc",
+     "van_tay": "045d01d4b9f74a0806c368280d211dbd7f1c12c81c5c7c3d0e485c5b50238256"
+    },
+    {
+     "id_dieu": "vb:28-2025-tt-byt:d:1",
+     "so_hieu": "28/2025/TT-BYT",
+     "vi_tri": [
+      198,
+      226
+     ],
+     "khop_nguyen_van": "Thực hành tốt sản xuất thuốc",
+     "van_tay": "045d01d4b9f74a0806c368280d211dbd7f1c12c81c5c7c3d0e485c5b50238256"
+    },
+    {
+     "id_dieu": "vb:28-2025-tt-byt:d:3:k:3:dm:a",
+     "so_hieu": "28/2025/TT-BYT",
+     "vi_tri": [
+      27,
+      30
+     ],
+     "khop_nguyen_van": "GMP",
+     "van_tay": "1b2f856aa5c8ec20d1d4048c9d6e5a4947385857e60ecf6a7d6023ccd25a1682"
+    },
+    {
+     "id_dieu": "vb:28-2025-tt-byt:d:3:k:3:dm:a",
+     "so_hieu": "28/2025/TT-BYT",
+     "vi_tri": [
+      111,
+      114
+     ],
+     "khop_nguyen_van": "GMP",
+     "van_tay": "1b2f856aa5c8ec20d1d4048c9d6e5a4947385857e60ecf6a7d6023ccd25a1682"
+    },
+    {
+     "id_dieu": "vb:28-2025-tt-byt:d:3:k:3:dm:a",
+     "so_hieu": "28/2025/TT-BYT",
+     "vi_tri": [
+      440,
+      443
+     ],
+     "khop_nguyen_van": "GMP",
+     "van_tay": "1b2f856aa5c8ec20d1d4048c9d6e5a4947385857e60ecf6a7d6023ccd25a1682"
+    },
+    {
+     "id_dieu": "vb:28-2025-tt-byt:d:14:k:1",
+     "so_hieu": "28/2025/TT-BYT",
+     "vi_tri": [
+      123,
+      126
+     ],
+     "khop_nguyen_van": "GMP",
+     "van_tay": "1b2f856aa5c8ec20d1d4048c9d6e5a4947385857e60ecf6a7d6023ccd25a1682"
+    },
+    {
+     "id_dieu": "vb:28-2025-tt-byt:d:17:k:1",
+     "so_hieu": "28/2025/TT-BYT",
+     "vi_tri": [
+      91,
+      94
+     ],
+     "khop_nguyen_van": "GMP",
+     "van_tay": "1b2f856aa5c8ec20d1d4048c9d6e5a4947385857e60ecf6a7d6023ccd25a1682"
+    },
+    {
+     "id_dieu": "vb:28-2025-tt-byt:d:17:k:1",
+     "so_hieu": "28/2025/TT-BYT",
+     "vi_tri": [
+      157,
+      160
+     ],
+     "khop_nguyen_van": "GMP",
+     "van_tay": "1b2f856aa5c8ec20d1d4048c9d6e5a4947385857e60ecf6a7d6023ccd25a1682"
+    },
+    {
+     "id_dieu": "vb:28-2025-tt-byt:d:20:k:2",
+     "so_hieu": "28/2025/TT-BYT",
+     "vi_tri": [
+      173,
+      201
+     ],
+     "khop_nguyen_van": "Thực hành tốt sản xuất thuốc",
+     "van_tay": "045d01d4b9f74a0806c368280d211dbd7f1c12c81c5c7c3d0e485c5b50238256"
+    },
+    {
+     "id_dieu": "vb:28-2025-tt-byt:d:20:k:2",
+     "so_hieu": "28/2025/TT-BYT",
+     "vi_tri": [
+      414,
+      442
+     ],
+     "khop_nguyen_van": "Thực hành tốt sản xuất thuốc",
+     "van_tay": "045d01d4b9f74a0806c368280d211dbd7f1c12c81c5c7c3d0e485c5b50238256"
+    },
+    {
      "id_dieu": "vb:29-2020-tt-byt:d:1:k:6",
      "so_hieu": "29/2020/TT-BYT",
      "vi_tri": [
@@ -19199,7 +19394,7 @@
    "thuoc_tinh": {
     "loai_chung_tu": "HE_THONG_CHAT_LUONG"
    },
-   "van": "c7a5072f0854e2e984d4e7bf242ebf84e14072366337252585d056f715edcf09"
+   "van": "b3af0bd52f44041cc36a68f89f51c3e42ac0f320a8d3ffa87ff5b40987d39f42"
   },
   {
    "id": "ct:health-certificate",

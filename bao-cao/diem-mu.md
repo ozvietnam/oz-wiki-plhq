@@ -1,25 +1,26 @@
 # Báo cáo điểm mù — 2026-12-03
 
-Tổng 3071 điểm: **31 cao**, 11 vừa, 3029 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3067 điểm: **22 cao**, 14 vừa, 3031 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
 | Nhóm | Mức | Số điểm | Luồng việc |
 |---|---|---|---|
-| Được nhắc nhưng chưa có trong sổ | Cao | 22 | `he-thong-hoa` |
-| Sắp hết hiệu lực (≤60 ngày) | Cao | 9 | `hieu-luc` |
+| Được nhắc nhưng chưa có trong sổ | Cao | 11 | `he-thong-hoa` |
+| Sắp hết hiệu lực (≤60 ngày) | Cao | 11 | `hieu-luc` |
 | Sắp có hiệu lực (≤60 ngày) | Vừa | 10 | `doc-hieu` |
+| Văn bản nền tảng (có toàn văn) chưa có trang wiki/sources/ | Vừa | 3 | `doc-hieu` |
 | Thư viện hs-code-api ghi khác sổ | Vừa | 1 | `hieu-luc` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
 | TB-TCHQ cá biệt chưa đối chiếu nguồn A | Thấp | 1367 | `tb-tchq` |
 | Mã HS AHTN cũ đã ánh xạ sang biểu thuế EN2022 | Thấp | 201 | `danh-muc-hs` |
-| Văn bản của cơ quan đã sáp nhập | Thấp | 26 | `do-tham` |
+| Văn bản của cơ quan đã sáp nhập | Thấp | 28 | `do-tham` |
 | Hiệu lực chưa đối chiếu nguồn A | Thấp | 25 | `hieu-luc` |
 | Chưa có nguồn chính thống | Thấp | 21 | `truy-vet-nguon` |
 | Biểu thuế Tổng cục còn coi là hiện hành nhưng sổ ghi hết/tạm ngưng — cần văn bản thay | Thấp | 18 | `hieu-luc` |
 | HS_API đã chặn săn — chờ nguồn A / số hiệu đúng (không săn lặp) | Thấp | 4 | `hieu-luc` |
 
-## Được nhắc nhưng chưa có trong sổ (22)
+## Được nhắc nhưng chưa có trong sổ (11)
 
 - [ ] **Chưa có trong sổ: 13/2016/TT-BNNPTNT** — Tạo registry/van-ban/ cho 13/2016/TT-BNNPTNT (được nhắc bởi 02/VBHN-BNNPTNT/2021 (hop_nhat)). Dùng: node tools/them-van-ban.mjs "13/2016/TT-BNNPTNT"
 - [ ] **Chưa có trong sổ: 18/2018/TT-BNNPTNT** — Tạo registry/van-ban/ cho 18/2018/TT-BNNPTNT (được nhắc bởi 02/VBHN-BNNPTNT/2021 (hop_nhat)). Dùng: node tools/them-van-ban.mjs "18/2018/TT-BNNPTNT"
@@ -32,26 +33,17 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **Chưa có trong sổ: 32/2022/TT-BNNPTNT** — Tạo registry/van-ban/ cho 32/2022/TT-BNNPTNT (được nhắc bởi 02/VBHN-BNNPTNT (hop_nhat)). Dùng: node tools/them-van-ban.mjs "32/2022/TT-BNNPTNT"
 - [ ] **Chưa có trong sổ: 26/2019/TT-BNNPTNT** — Tạo registry/van-ban/ cho 26/2019/TT-BNNPTNT (được nhắc bởi 116/2026/VBHN-TT-BNNMT (hop_nhat)). Dùng: node tools/them-van-ban.mjs "26/2019/TT-BNNPTNT"
 - [ ] **Chưa có trong sổ: 778/QĐ-BNN-TT** — Tạo registry/van-ban/ cho 778/QĐ-BNN-TT (được nhắc bởi 116/2026/VBHN-TT-BNNMT (hop_nhat)). Dùng: node tools/them-van-ban.mjs "778/QĐ-BNN-TT"
-- [ ] **Chưa có trong sổ: 09/2026/TT-BCT** — Tạo registry/van-ban/ cho 09/2026/TT-BCT (được nhắc bởi 138/2026/VBHN-TT-BCT (hop_nhat), 74/2026/TT-BCT (sua_doi)). Dùng: node tools/them-van-ban.mjs "09/2026/TT-BCT"
-- [ ] **Chưa có trong sổ: 10/2026/TT-BCT** — Tạo registry/van-ban/ cho 10/2026/TT-BCT (được nhắc bởi 139/2026/VBHN-TT-BCT (hop_nhat), 74/2026/TT-BCT (sua_doi)). Dùng: node tools/them-van-ban.mjs "10/2026/TT-BCT"
-- [ ] **Chưa có trong sổ: 07/2022/TT-BYT** — Tạo registry/van-ban/ cho 07/2022/TT-BYT (được nhắc bởi 19/2026/VBHN-TT-BYT (hop_nhat)). Dùng: node tools/them-van-ban.mjs "07/2022/TT-BYT"
-- [ ] **Chưa có trong sổ: 28/2025/TT-BYT** — Tạo registry/van-ban/ cho 28/2025/TT-BYT (được nhắc bởi 20/2026/VBHN-TT-BYT (hop_nhat)). Dùng: node tools/them-van-ban.mjs "28/2025/TT-BYT"
-- [ ] **Chưa có trong sổ: 03/2024/TT-BYT** — Tạo registry/van-ban/ cho 03/2024/TT-BYT (được nhắc bởi 56/2026/TT-BYT (thay_the)). Dùng: node tools/them-van-ban.mjs "03/2024/TT-BYT"
-- [ ] **Chưa có trong sổ: 22/2023/QH15** — Tạo registry/van-ban/ cho 22/2023/QH15 (được nhắc bởi 56/2026/TT-BYT (huong_dan)). Dùng: node tools/them-van-ban.mjs "22/2023/QH15"
-- [ ] **Chưa có trong sổ: 48/2012/TT-BNNPTNT** — Tạo registry/van-ban/ cho 48/2012/TT-BNNPTNT (được nhắc bởi 68/2026/TT-BNNMT (bai_bo)). Dùng: node tools/them-van-ban.mjs "48/2012/TT-BNNPTNT"
-- [ ] **Chưa có trong sổ: 06/2018/TT-BNNPTNT** — Tạo registry/van-ban/ cho 06/2018/TT-BNNPTNT (được nhắc bởi 68/2026/TT-BNNMT (bai_bo)). Dùng: node tools/them-van-ban.mjs "06/2018/TT-BNNPTNT"
-- [ ] **Chưa có trong sổ: 24/2018/TT-BNNPTNT** — Tạo registry/van-ban/ cho 24/2018/TT-BNNPTNT (được nhắc bởi 70/2026/TT-BNNMT (thay_the)). Dùng: node tools/them-van-ban.mjs "24/2018/TT-BNNPTNT"
-- [ ] **Chưa có trong sổ: 18/2017/QH14** — Tạo registry/van-ban/ cho 18/2017/QH14 (được nhắc bởi 70/2026/TT-BNNMT (huong_dan)). Dùng: node tools/them-van-ban.mjs "18/2017/QH14"
-- [ ] **Chưa có trong sổ: 41/2026/NĐ-CP** — Tạo registry/van-ban/ cho 41/2026/NĐ-CP (được nhắc bởi 70/2026/TT-BNNMT (huong_dan)). Dùng: node tools/them-van-ban.mjs "41/2026/NĐ-CP"
 
-## Sắp hết hiệu lực (≤60 ngày) (9)
+## Sắp hết hiệu lực (≤60 ngày) (11)
 
+- [ ] **03/2024/TT-BYT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 03/2024/TT-BYT.
 - [ ] **08/2023/TT-BCT hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 08/2023/TT-BCT.
 - [ ] **11/2018/TT-BTTTT hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 11/2018/TT-BTTTT.
 - [ ] **12/2018/TT-BCT hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 12/2018/TT-BCT.
 - [ ] **173/2018/TT-BQP hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 173/2018/TT-BQP.
 - [ ] **174/2025/NĐ-CP hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 174/2025/NĐ-CP.
 - [ ] **204/2025/QH15 hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 204/2025/QH15.
+- [ ] **24/2018/TT-BNNPTNT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 24/2018/TT-BNNPTNT.
 - [ ] **43/2026/NQ-CP hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 43/2026/NQ-CP.
 - [ ] **51/2019/NĐ-CP hết hiệu lực ngày 2027-01-05** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 51/2019/NĐ-CP.
 - [ ] **72/2026/NĐ-CP hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 72/2026/NĐ-CP.
@@ -68,6 +60,12 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **68/2026/TT-BNNMT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **70/2026/TT-BNNMT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **71/2026/TT-BCT có hiệu lực ngày 2027-01-08** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
+
+## Văn bản nền tảng (có toàn văn) chưa có trang wiki/sources/ (3)
+
+- [ ] **18/2017/QH14: văn bản nền tảng chưa có trang wiki/sources/18-2017-qh14.md** — Đã có toàn văn (raw/download/datafiles.chinhphu.vn/18-2017-qh14.pdf,raw/ocr/18-2017-qh14.ocr.txt) nhưng chưa có wiki/sources/18-2017-qh14.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.
+- [ ] **22/2023/QH15: văn bản nền tảng chưa có trang wiki/sources/22-2023-qh15.md** — Đã có toàn văn (raw/download/datafiles.chinhphu.vn/22-2023-qh15.pdf,raw/ocr/22-2023-qh15.ocr.txt) nhưng chưa có wiki/sources/22-2023-qh15.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.
+- [ ] **41/2026/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/41-2026-nd-cp.md** — Đã có toàn văn (raw/download/congbaocdn.chinhphu.vn/41-2026-nd-cp.pdf) nhưng chưa có wiki/sources/41-2026-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.
 
 ## Thư viện hs-code-api ghi khác sổ (1)
 
@@ -205,11 +203,12 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **09/2024/TT-BYT: mã 33045099 (AHTN cũ) → đã ánh xạ sang 33049990 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 1390 ("Calcipotriol"). Đã ánh xạ sang hs_moi: 33049990 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
 - … và 161 điểm khác (xem bao-cao/diem-mu.json)
 
-## Văn bản của cơ quan đã sáp nhập (26)
+## Văn bản của cơ quan đã sáp nhập (28)
 
 - [ ] **01/2024/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
 - [ ] **03/2024/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
 - [ ] **04/2023/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
+- [ ] **06/2018/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
 - [ ] **07/VBHN-BTTTT (Bộ Thông tin và Truyền thông) còn ghi hiệu lực — cơ quan đã sáp nhập vào BKHCN** — Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.
 - [ ] **08/VBHN-BTTTT (Bộ Thông tin và Truyền thông) còn ghi hiệu lực — cơ quan đã sáp nhập vào BKHCN** — Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.
 - [ ] **09/VBHN-BTTTT (Bộ Thông tin và Truyền thông) còn ghi hiệu lực — cơ quan đã sáp nhập vào BKHCN** — Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.
@@ -225,6 +224,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **17/2023/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
 - [ ] **1798/TCHQ-GSQL (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
 - [ ] **2079/QĐ-TCHQ (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
+- [ ] **24/2018/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
 - [ ] **2538/QĐ-TCHQ (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
 - [ ] **3044/TCHQ-TXNK (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
 - [ ] **3894/TCHQ-GSQL (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.

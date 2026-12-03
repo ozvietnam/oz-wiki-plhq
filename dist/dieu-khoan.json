@@ -10,15 +10,15 @@
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "canh_bao_tang_nhap": "Tầng TOM_TAT_NHAP được trích tự động bởi LLM (da_soat: false) — CHỈ dùng để định vị điều khoản, KHÔNG trích dẫn nguyên văn hay làm căn cứ pháp lý; chỉ dùng NGUYEN_VAN_NGUON_A để trích dẫn căn cứ.",
  "thong_ke": {
-  "so_van_ban_nguon_a": 557,
-  "so_dieu_khoan_nguon_a": 12987,
+  "so_van_ban_nguon_a": 568,
+  "so_dieu_khoan_nguon_a": 13053,
   "so_van_ban_tom_tat_nhap": 88,
   "so_dieu_khoan_tom_tat_nhap": 3684,
   "so_tep_doc_hieu": 91,
-  "so_tep_dieu_khoan_day_du": 507,
-  "so_tep_sua_doi_dieu": 97,
-  "so_tac_dong_dieu": 1545,
-  "so_dieu_co_lich_su_sua_doi": 844,
+  "so_tep_dieu_khoan_day_du": 508,
+  "so_tep_sua_doi_dieu": 102,
+  "so_tac_dong_dieu": 1559,
+  "so_dieu_co_lich_su_sua_doi": 851,
   "so_dong_loi": 0,
   "so_dong_rac_da_loc": 0
  },
@@ -4835,6 +4835,66 @@
      "trang_pdf": 2,
      "sha256_pdf": "ee22c5f772710456a573518fbeb4bc90fee20430dd9bd65d042828364091c036",
      "van": "9e3d898ab7ee686ad1da9b7eaadabc4cb7b679397481a29968ed7f74ec849876",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "03/2024/TT-BYT",
+   "slug": "03-2024-tt-byt",
+   "ten": "Ban hành danh mục thuốc có ít nhất 03 hãng trong nước sản xuất trên dây chuyền sản xuất thuốc đáp ứng nguyên tắc, tiêu chuẩn EU-GMP hoặc tương đương EU-GMP và đáp ứng tiêu chí kỹ thuật theo quy định của Bộ Y tế và về chất lượng, giá, khả năng cung cấp",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2024-04-16",
+   "het_hieu_luc_tu": "2027-01-15",
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=210132",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:03-2024-tt-byt:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định nguyên tắc, tiêu chí xây dựng, ban hành và công bố danh mục thuốc có ít nhất 03 hãng trong nước sản xuất trên dây chuyền sản xuất thuốc đáp ứng nguyên tắc, tiêu chuẩn EU-GMP hoặc tương đương EU-GMP và đáp ứng tiêu chí kỹ thuật theo quy định của Bộ Y tế và về chất lượng, giá, khả năng cung cấp (sau đây gọi tắt là danh mục thuốc).",
+     "trang_pdf": 1,
+     "van": "e6d84b2e2acfa7d47d2cdc0e9c631591d799697b1ffbf33d94ceec31eee475b4",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:03-2024-tt-byt:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Ban hành và công bố danh mục thuốc 1. Ban hành kèm theo Thông tư này danh mục 93 thuốc có ít nhất 03 hãng trong nước sản xuất trên dây chuyền sản xuất thuốc đáp ứng nguyên tắc, tiêu chuân EU-GMP hoặc tương đương EU-GMP và đáp ứng tiêu chí kỹ thuật theo quy định của Bộ Y tế và về chất lượng, giá, khả năng cung cấp. 2. Công bố danh mục 93 thuốc tại Phụ lục ban hành kèm theo Thông tư này trên Công thông tin điện tử của Bộ Y tế và Trang thông tin điện tử của Cục Quản lý Dược.",
+     "trang_pdf": 2,
+     "van": "b771a0602a1b1a40bdb169b361f1e245106534112fa7fe6e4ed864d9e1d30036",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:03-2024-tt-byt:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Cập nhật danh mục thuốc Trong thời gian tối đa 02 (hai) năm, trên cơ sở các nguyên tắc, tiêu chí xây dựng danh mục thuốc tại Điều 2 Thông tư này và căn cứ thông tin giá thuốc trúng thầu trung bình của năm liền kề trước đó, Cục Quản lý Dược xây dựng và trình Bộ trưởng Bộ Y tế ban hành Thông tư cập nhật danh mục thuốc.",
+     "trang_pdf": 2,
+     "van": "618d7002812cf5cc3a5530b86e5ce7b606f8c2383e5726a00f2b57086a2809e7",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:03-2024-tt-byt:d:5:k:1",
+     "dieu": 5,
+     "khoan": 1,
+     "noi_dung": "1. Thông tư này có hiệu lực thi hành ké từ ngày ký ban hành.",
+     "trang_pdf": 2,
+     "van": "b99afce64ae95556d68ca1e12ecb048094e80aae28d232905f567488dcb61105",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:03-2024-tt-byt:d:6",
+     "dieu": 6,
+     "noi_dung": "Điều 6. Điều khoản chuyền tiếp Đối với những gói thầu đã được phê duyệt kế hoạch lựa chọn nhà thầu và đã phát hành hồ sơ mời thầu, hồ sơ yêu cầu trước ngày Thông tư này có hiệu lực thi hành thì được tiếp tục thực hiện theo các quy định trước ngày Thông tư này có hiệu lực thi hành; trừ trường hợp các đơn vị, cơ sở y tế tự nguyện thực hiện theo quy định tại Thông tư này kể từ ngày Thông tư này có hiệu lực thi hành.",
+     "trang_pdf": 2,
+     "van": "d3832961f9b28506218f3deef448f0dac9c0fa6c1d5644dc431fc8e25781780d",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -9815,6 +9875,70 @@
    ]
   },
   {
+   "so_hieu": "06/2018/TT-BNNPTNT",
+   "slug": "06-2018-tt-bnnptnt",
+   "ten": "Sửa đổi Thông tư số 48/2012/TT-BNNPTNT ngày 26/9/2012 của Bộ Nông nghiệp và Phát triển nông thôn quy định về chứng nhận sản phẩm thủy sản, trồng trọt, chăn nuôi được sản xuất, sơ chế phù hợp với Quy trình thực hành sản xuất nông nghiệp tốt",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2018-08-06",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=194563",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:06-2018-tt-bnnptnt:d:1:k:1",
+     "dieu": 1,
+     "khoan": 1,
+     "noi_dung": "1. Tên Thông tư số 48/2012/TT-BNNPTNT được sửa thành “Thông tư quy định về chứng nhận sản phẩm thủy sản, chăn nuôi được sản xuất phù hợp với Quy trình thực hành sản xuất nông nghiệp tốt”.",
+     "trang_pdf": 1,
+     "van": "d2b92ad25e034dbd2459543e68f8567dbb932ad5a6981292de8c1b2933d56f52",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:06-2018-tt-bnnptnt:d:1:k:2",
+     "dieu": 1,
+     "khoan": 2,
+     "noi_dung": "2. Sửa đổi Điều 1 Thông tư số 48/2012/TT-BNNPTNT như sau: “Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng Thông tư này quy định trình tự, thủ tục chỉ định và quản lý hoạt động của tổ chức chứng nhận; đánh giá, chứng nhận; trách nhiệm của các cơ quan, tổ chức, cá nhân trong việc chứng nhận sản phẩm thủy sản, chăn nuôi được sản xuất phù hợp với Quy trình thực hành sản xuất nông nghiệp tốt. Thông tư này áp dụng đối với tổ chức, cá nhân có hoạt động liên quan đến chứng nhận sản phẩm thủy sản, chăn nuôi được sản xuất phù hợp với Quy trình thực hành sản xuất nông nghiệp tốt.”",
+     "trang_pdf": 1,
+     "van": "5d5054ff6437c51373dbd941480d9515f8150039687c20674afa78ccb79d6653",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:06-2018-tt-bnnptnt:d:2:k:1",
+     "dieu": 2,
+     "khoan": 1,
+     "noi_dung": "Điều 2. Bãi bỏ một số nội dung của Thông tư số 48/2012/TT-BNNPTNT 1. Bãi bỏ cụm từ: “trồng trọt”, “sơ chế”, “và/hoặc sơ chế (sản xuất/sơ chế)”, “/sơ chế” tại các khoản 2, khoản 3, khoản 4, khoản 5, khoản 6, khoản 8 Điều 2.",
+     "trang_pdf": 2,
+     "van": "0e73311c1a2df049263d13dd03bd01937bc088abb23326b02347d470ecb6a784",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:06-2018-tt-bnnptnt:d:3:k:1",
+     "dieu": 3,
+     "khoan": 1,
+     "noi_dung": "1. Thông tư này có hiệu lực thi hành từ ngày 06 tháng 8 năm 2018.",
+     "trang_pdf": 2,
+     "van": "165546b4b3bb2df3333c98564c12ed341ab6872d8d9c063328e6f45c5aa9bdd4",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:06-2018-tt-bnnptnt:d:4:k:1",
+     "dieu": 4,
+     "khoan": 1,
+     "noi_dung": "1. Cơ sở đã được cấp Giấy chứng nhận VietGAP trồng trọt theo quy định của Thông tư số 48/2012/TT-BNNPTNT trước khi Thông tư này có hiệu lực được sử dụng Giấy chứng nhận VietGAP đến hết thời hạn ghi trong Giấy chứng nhận VietGAP và được giám sát theo quy định của tổ chức chứng nhận.",
+     "trang_pdf": 3,
+     "van": "9bb15708fd664e16977f99adba3891e2721ae32d8616703892ee19049d0621e0",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "06/2019/NĐ-CP",
    "slug": "06-2019-nd-cp",
    "ten": "Về quản lý thực vật rừng, động vật rừng nguy cấp, quý, hiếm và thực thi Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp",
@@ -12045,6 +12169,88 @@
      "trang_pdf": 70,
      "sha256_pdf": "26ee7ef2a9680660d886a96b5ea5c4d30809a5bbffdde73050fcc34f8dfea72e",
      "van": "5ae24fdf1e5c13088e513597c808755a28228eb83163bc29302ff975200b8243",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "07/2022/TT-BYT",
+   "slug": "07-2022-tt-byt",
+   "ten": "Quy định thuốc phải thử tương đương sinh học và các yêu cầu đối với hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học trong đăng ký lưu hành thuốc tại Việt Nam",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2022-11-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206531",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:07-2022-tt-byt:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh 1. Thông tư này quy định: a) Các thuốc generic chứa dược chất hoặc có dạng bào chế phải báo cáo số liệu nghiên cứu tương đương sinh học khi đăng ký lưu hành tại Việt Nam; b) Hồ sơ vé báo cáo sô liệu nghiên cứu tương đương sinh học của thuôc generic. 2. Thông tu này áp dung đối với thuốc generic có tac dụng dược lý toàn thân sau khi dược chât được hâp thu vào vòng tuân hoàn chung.",
+     "trang_pdf": 1,
+     "van": "c611c55eac926a84c4cc05f78c88dd818b0ee72f453e7ae231b2edbf287faf79",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2022-tt-byt:d:3:k:2",
+     "dieu": 3,
+     "khoan": 2,
+     "noi_dung": "2. Danh mục dược chất chứa trong thuốc generic phải báo cáo số liệu nghiên cứu tương đương sinh học khi đăng ký lưu hành thuốc được quy định tại Phụ lục I ban hành kèm theo Thông tư này.",
+     "trang_pdf": 5,
+     "van": "427cbba656274392e7bfbc66c96a221b8e557b771a2d440f564d2c2041df7eb0",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2022-tt-byt:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Thuốc generic theo dạng bào chế phải có báo cáo số liệu nghiên cứu tương đương sinh học khi đăng ký lưu hành Thuốc generic theo dạng bao chế phải có báo cáo số liệu nghiên cứu tương đương sinh học khi đăng ký lưu hành bao gôm: 1. Thuốc có dang bào chế giải phóng dược chất ngay, có tác dụng toàn thân, có chứa được chất quy định tại khoản 2 Điều 3 Thông tư này và không thuộc các trường hợp quy định tại Điều 5 Thông tư này. 2. Thuốc có dạng bào chế giải phóng dược chất biến đổi, có tác dụng toàn thân và không thuộc các trường hợp quy định tại Điều 5 Thông tư này.",
+     "trang_pdf": 5,
+     "van": "d66289c565c2770b5f362392cb9d7b774dd4116c9e37ef61c22d5b0e8314708f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2022-tt-byt:d:13:k:1",
+     "dieu": 13,
+     "khoan": 1,
+     "noi_dung": "1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 11 năm 2022.",
+     "trang_pdf": 16,
+     "van": "d69af54b11d64f71fe042813e270cc48f5b573702270ba387e9273e8cbd6176e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2022-tt-byt:d:13:k:2",
+     "dieu": 13,
+     "khoan": 2,
+     "noi_dung": "2. Thông tư số 08/2010/TT-BYT ngày 26 tháng 4 năm 2010 của Bộ trưởng Bộ Y tế Hướng dẫn báo cáo số liệu nghiên cứu sinh khả dụng/tương đương sinh học trong đăng ký thuốc hết hiệu lực kể từ ngày Thông tư này có hiệu lực.",
+     "trang_pdf": 16,
+     "van": "c510867b139d8cc932209fb39962655ff8238f06d0668882646ce7d969dd6944",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2022-tt-byt:d:14:k:3",
+     "dieu": 14,
+     "khoan": 3,
+     "noi_dung": "3. Sau 48 tháng ké từ ngày Thông tư này có hiệu lực thi hành, cơ sở đăng ký thuốc đã được cấp giấy đăng ký lưu hành đối với thuốc có chứa dược chất hoặc dạng bảo chế phải thử tương đương sinh học theo quy định tại Thông tư này phải được công bố thuốc có tài liệu chứng minh tương đương sinh học. Trình tự, thủ tục công bố thuốc có tài liệu chứng minh tương đương sinh học được quy định tại Thông tư quy định việc đăng ký lưu hành thuốc, nguyên liệu làm thuốc.",
+     "trang_pdf": 17,
+     "van": "a559802e1c20fce04f4866947dd21b9a8cd4a75fccdc6ffc7a83bbcb4b01ed22",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2022-tt-byt:d:15:k:1",
+     "dieu": 15,
+     "khoan": 1,
+     "noi_dung": "1. Báo cáo số liệu nghiên cứu tương đương sinh học trong hồ sơ đề nghị cấp, thay đổi, bổ sung giấy đăng ký lưu hành đã nộp trước ngày Thông tư này có hiệu lực được tiếp tục thực hiện theo các quy định tại Thông tư số 08/2010/TT-BYT ngày 26 tháng 4 năm 2010 của Bộ trưởng Bộ Y tế hướng dẫn báo cáo số liệu nghiên cứu sinh khả dụng/tương đương sinh học trong đăng ký thuốc, trừ trường hợp cơ sở đăng ký tự nguyện thực hiện theo quy định tại Thông tư này.",
+     "trang_pdf": 17,
+     "van": "a890f2bee0f19f51f7dcddf45b87ad1eebf2ced3005040bed15e3a9c67ff754f",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -17344,6 +17550,122 @@
    ]
   },
   {
+   "so_hieu": "09/2026/TT-BCT",
+   "slug": "09-2026-tt-bct",
+   "ten": "Ban hành Quy chuẩn kỹ thuật Quốc gia đối với các sản phẩm sữa dạng lỏng",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2026-12-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217138",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:09-2026-tt-bct:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia đối với các sản phẩm sữa dạng lỏng. Ký hiệu: QCVN 28:2026/BCT:",
+     "trang_pdf": 2,
+     "van": "11745fd91fb722e69a02778836445a5967ce9034dab2814cb6979324fc21b97d",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:09-2026-tt-bct:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Hiệu lực thi hành Thông tư này có hiệu lực thi hành ké từ ngày 01 tháng 9 năm 2026.",
+     "trang_pdf": 2,
+     "van": "81b673306e238a157c0d02a1ea8b894db4ebc68aacf2f8d154d9a5608ccfdd86",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "74/2026/TT-BCT",
+       "slug_nguon": "74-2026-tt-bct",
+       "slug_dich": "09-2026-tt-bct",
+       "id_dieu_nguon": "vb:74-2026-tt-bct:d:1:k:2",
+       "id_dieu_dich": "vb:09-2026-tt-bct:d:2",
+       "van_dieu_nguon": "f1bc0a850dbd1dfda1e2336e97a24391780a0f5a5cb084658d443ef74b780e07",
+       "dieu_nguon": 1,
+       "khoan_nguon": 2,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-12-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 1 khoản 2 74/2026/TT-BCT",
+       "trich_yeu": "2. Sửa đổi Điều 2 của Thông tư số 09/2026/TT-BCT như sau:",
+       "trich_dan_thay_the": "Thông tư này có hiệu lực thi hành ké từ ngày 01 tháng 12 năm 2026.",
+       "vi_tri_trich_dan": [
+        59,
+        125
+       ]
+      }
+     ]
+    },
+    {
+     "id": "vb:09-2026-tt-bct:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Điều khoản chuyên tiếp Đối với các sản phẩm sữa dang lỏng đã tự công bố trước thời điểm Thông tư này có hiệu lực thi hành, tổ chức, cá nhân được tiếp tục sản xuất, kinh doanh, nhập khẩu sản phẩm cho đến khi hoàn thành việc đăng ký bản công bé hợp quy.",
+     "trang_pdf": 2,
+     "van": "c8cb75af05121addca6f19821b57d8491346312fca1e84e1c5d3918ebb615e48",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "74/2026/TT-BCT",
+       "slug_nguon": "74-2026-tt-bct",
+       "slug_dich": "09-2026-tt-bct",
+       "id_dieu_nguon": "vb:74-2026-tt-bct:d:1:k:3",
+       "id_dieu_dich": "vb:09-2026-tt-bct:d:3",
+       "van_dieu_nguon": "53de9e630fba57228afb96bd3166394da4e31280c59782fbeb4583485eafca43",
+       "dieu_nguon": 1,
+       "khoan_nguon": 3,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-12-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 1 khoản 3 74/2026/TT-BCT",
+       "trich_yeu": "3. Sửa đổi Điều 3 của Thông tư số 09/2026/TT-BCT như sau:",
+       "trich_dan_thay_the": "Đối với các sản phâm sữa dạng lỏng đã tự công bố sản phẩm trước thời điểm Thông tư này có hiệu lực thi hành, tô chức, cá nhân được tiếp tục sản xuất, kinh doanh, nhập khẩu sản pham cho đến khi hoàn thành công bố sản phâm phù hợp với các quy định tại Quy chuẩn kỹ thuật này. Tổ chức, cá nhân có trách nhiệm hoàn thành công bố sản phẩm theo quy định tại Quy chuân kỹ thuật này trong thời hạn 12 tháng kể từ ngày Thông tư này có hiệu lực.",
+       "vi_tri_trich_dan": [
+        59,
+        494
+       ]
+      }
+     ]
+    },
+    {
+     "id": "vb:09-2026-tt-bct:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Trường hợp quy định của pháp luật viện dẫn trong Thông tư này được sửa đổi hoặc thay thé thì áp dụng theo văn bản mới.",
+     "trang_pdf": 2,
+     "van": "49b9f6bb5acaaa6653d62e8603c84b72e400965b481975b99f0de8b510b3cfa7",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:09-2026-tt-bct:d:5:k:1",
+     "dieu": 5,
+     "khoan": 1,
+     "noi_dung": "1. Cục trưởng Cục Công nghiệp có trách nhiệm tổ chức, hướng dẫn, phổ biến, tuyên truyền, triển khai thực hiện Thông tư này.",
+     "trang_pdf": 2,
+     "van": "de4f195ca5fb01ee9c05c10937095f492cdbea5e91ab9ffe4e8847465d43ab4e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:09-2026-tt-bct:d:5:k:2",
+     "dieu": 5,
+     "khoan": 2,
+     "noi_dung": "2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân các tỉnh, thành pho; Thủ trưởng các co quan, đơn vị thuộc và trực thuộc Bộ Công Thương và các tô chức, cá nhân liên quan đến hoạt động sản xuất, nhập khẩu, kinh doanh, lưu thông và xuất khẩu các sản phẩm sữa dang lỏng chịu trách nhiệm thi hành Thông tư này.",
+     "trang_pdf": 2,
+     "van": "09a9f8d094737d4360f6a3debc76630990dffc4aaa4ac79fe87d37de18161687",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "09/VBHN-BTTTT",
    "slug": "09-vbhn-btttt-2024",
    "ten": "Thông tư ban hành danh mục hàng hóa nhập khẩu, xuất khẩu trong lĩnh vực in, phát hành xuất bản phẩm",
@@ -18286,6 +18608,85 @@
      "trang_pdf": 3,
      "sha256_pdf": "af24270b5b54ba9c912efb7640424dd5893dd10def8a4f31081a732a7d7bb8e9",
      "van": "faad61d47609a7c1c4b4ed993d3deb286e3a3fb9a5f5723f01e9af2e06911663",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "10/2026/TT-BCT",
+   "slug": "10-2026-tt-bct",
+   "ten": "Ban hành Quy chuẩn kỹ thuật quốc gia về dầu thực vật tinh chế",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2026-12-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217095",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:10-2026-tt-bct:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về dâu thực vật tinh chê. Ký hiệu: QCVN 29:2026/BCT.",
+     "trang_pdf": 1,
+     "van": "d9336a75d3438cc2f3941f261f82aa78e6b7fdfbf302b0beadddc12dc0fa1148",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:10-2026-tt-bct:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Hiệu lực thi hành Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 12 năm 2026.",
+     "trang_pdf": 1,
+     "van": "8ceae5b637eec212e9eae7a0be12c9ba5d9a685627edb594cab3ea000822aa0a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:10-2026-tt-bct:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Điều khoản chuyền tiếp 1. Đối với các sản phẩm dầu thực vật tinh chế đã tự công bố trước thời điểm Thông tư này có hiệu lực thi hành, tổ chức, cá nhân được tiếp tục sản xuất, nhập khâu, kinh doanh sản phẩm cho đến khi hoàn thành việc đăng ký bản công bố hợp quy. 2. Tổ chức, cá nhân có trách nhiệm hoàn thành việc đăng ký bản công bố hợp quy đôi với các sản phâm dâu thực vật tinh chê trong thời hạn theo quy định hiện hành.",
+     "trang_pdf": 2,
+     "van": "4e274e2330c9c433e7c705e648439e766acf006c6ee32780e29163b46b7fa764",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "74/2026/TT-BCT",
+       "slug_nguon": "74-2026-tt-bct",
+       "slug_dich": "10-2026-tt-bct",
+       "id_dieu_nguon": "vb:74-2026-tt-bct:d:3:k:2",
+       "id_dieu_dich": "vb:10-2026-tt-bct:d:3",
+       "van_dieu_nguon": "cedfb7dd97cb865ff30ce1bf8b036ae54905b630c1232f7f210a68dd99dad092",
+       "dieu_nguon": 3,
+       "khoan_nguon": 2,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-12-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 3 khoản 2 74/2026/TT-BCT",
+       "trich_yeu": "2. Sửa đổi Điều 3 của Thông tư số 10/2026/TT-BCT như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
+     "id": "vb:10-2026-tt-bct:d:4",
+     "dieu": 4,
+     "noi_dung": "Dieu 4. Trường hợp quy định của pháp luật viện dẫn trong Thông tư này được sửa đôi hoặc thay thê thì áp dụng theo văn bản mới.",
+     "trang_pdf": 2,
+     "van": "11f05c395c2aa51d3d20273516591f403bce5a05ac14e432cdabd110e5054522",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:10-2026-tt-bct:d:5",
+     "dieu": 5,
+     "noi_dung": "Điều 5. Tổ chức thực hiện 1. Cục trưởng Cục Công nghiệp có trách nhiệm tổ chức, hướng dẫn, phổ biến, tuyên truyên, triên khai thực hiện Thông tư này. 2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố; Thủ trưởng các cơ quan, đơn vị thuộc và trực thuộc Bộ Công Thương; và các tổ chức, cá nhân liên quan đên hoạt động kinh doanh, lưu thông dầu thực vật tỉnh chế chịu trách nhiệm thi hành Thông tư này.",
+     "trang_pdf": 2,
+     "van": "25ee6ebed9000b33f2581d6f76e86059ed6576b32311aa8f3dbffd4a6d4cb934",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -51122,8 +51523,28 @@
      "trang_pdf": 14,
      "sha256_pdf": "f7976dbe499aa641266c631553b1b300d2c6059f09903a943037a112c8cf2fba",
      "van": "771b864d53336dfd87a4a405b0499b5e2cf2fe3097a173cc2572769c9540ac2a",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "18/2017/QH14",
+       "slug_nguon": "18-2017-qh14",
+       "slug_dich": "15-2012-qh13",
+       "id_dieu_nguon": "vb:18-2017-qh14:d:105:k:1",
+       "id_dieu_dich": "vb:15-2012-qh13:d:24",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 105,
+       "khoan_nguon": 1,
+       "khoan_dich": "1",
+       "phu_luc_dich": null,
+       "tu_ngay": "2019-01-01",
+       "trang_pdf": 69,
+       "can_cu": "Điều 105 khoản 1 18/2017/QH14",
+       "trich_yeu": "1. Sửa đổi mức xử phạt vi phạm hành chính tối đa trong lĩnh vực bảo vệ nguôn lợi thủy sản, hải sản quy định tại điểm đ khoản 1 Điều 24 của Luật Xử lý vi phạm hành chính số 15/2012/",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:15-2012-qh13:d:25",
@@ -69092,6 +69513,98 @@
    ]
   },
   {
+   "so_hieu": "18/2017/QH14",
+   "slug": "18-2017-qh14",
+   "ten": "Luật Thủy sản",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2019-01-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=192336",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:18-2017-qh14:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh Luật này quy định về hoạt động thủy sản; quyền và nghĩa vụ của tổ chức, cá nhân hoạt động thủy sản hoặc có liên quan dén hoạt động thủy sản; quản lý nhà nước về thủy sản.",
+     "trang_pdf": 1,
+     "van": "9255c9b26e20902b3e6e20ea6ff56ed35898605b0952858ec4c611dbb69f6d31",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:18-2017-qh14:d:27:k:1",
+     "dieu": 27,
+     "khoan": 1,
+     "noi_dung": "1. Giống thủy sản nhập khâu phải được kiểm tra chất lượng theo quy định của pháp luật.",
+     "trang_pdf": 19,
+     "van": "88383bff22d20a22ce3fc05469ca15fdb24946d5ca288a29fe4db7548b4b3c93",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:18-2017-qh14:d:36:k:1",
+     "dieu": 36,
+     "khoan": 1,
+     "noi_dung": "1. Thức ăn thủy sản, sản phẩm xử lý môi trường nuôi trồng thủy sản khi nhập khau phải được kiểm tra chất lượng.",
+     "trang_pdf": 25,
+     "van": "72dc526bb933111f39f4c42f2bcbc0d4d5509cbb23915d685f49f8e810f9615c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:18-2017-qh14:d:66:k:1",
+     "dieu": 66,
+     "khoan": 1,
+     "noi_dung": "1. Việc xuất khẩu tàu cá thực hiện theo yêu cầu của nước nhập khẩu.",
+     "trang_pdf": 47,
+     "van": "162fa09f53cd4a4fbf5734b7249dc3e1ed40114363d8480d4a8e84d47de905a4",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:18-2017-qh14:d:98:k:1",
+     "dieu": 98,
+     "khoan": 1,
+     "noi_dung": "1. Tổ chức, cá nhân nhập khâu thủy sản, sản phẩm thủy sản phải có hồ sơ nguồn gốc, xuất xứ rõ ràng, đáp ứng chất lượng, an toàn thực phẩm, an toàn dịch bệnh theo quy định của pháp luật.",
+     "trang_pdf": 64,
+     "van": "da1edc471f712b93bca77409e9bb0b637ad37d9c212f77e603ba5e4c6b6559a3",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:18-2017-qh14:d:99:k:1",
+     "dieu": 99,
+     "khoan": 1,
+     "noi_dung": "1. Hoạt động chế biến, xuất khẩu, nhập khẩu, tái xuất khẩu, nhập nội từ biển, quá cảnh loài thủy sản hoang dã nguy cap, quý, hiêm thuộc Phụ lục của Công ước quốc tế về buôn bán các loài động vật, thực vật hoang da nguy cấp: loài thủy sản nguy cấp, quý, hiếm phải tuân thủ quy định của Công ước quốc tế về buôn bán các loài động vật, thực vật hoang dã nguy cấp và quy định của pháp luật Việt Nam.",
+     "trang_pdf": 65,
+     "van": "1e0af981fc128043ab53d8c9c3e433ddca8e3b3853bc768c426d8916d310989c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:18-2017-qh14:d:104",
+     "dieu": 104,
+     "noi_dung": "Điều 104. Hiệu lực thi hành 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2019. 2. Luật Thủy sản số 17/2003/QH11 hết hiệu lực ké từ ngày Luật này có hiệu lực thi hành.",
+     "trang_pdf": 69,
+     "van": "e0a4fd67032e2347a73afa28346422aaa3f923f1d822a72e0ab9508830317b9f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:18-2017-qh14:d:105:k:1",
+     "dieu": 105,
+     "khoan": 1,
+     "noi_dung": "1. Sửa đổi mức xử phạt vi phạm hành chính tối đa trong lĩnh vực bảo vệ nguôn lợi thủy sản, hải sản quy định tại điểm đ khoản 1 Điều 24 của Luật Xử lý vi phạm hành chính số 15/2012/QH13 như sau: mức phạt tiền tối đa trong lĩnh vực quản lý nhà nước về thủy sản đối với cá nhân là 1.000.000.000 dong.",
+     "trang_pdf": 69,
+     "van": "4a73f89f897445fde966ccdeed3f1e043535555e83135d822f94729fed1d2dee",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "18/2017/TT-BCT",
    "slug": "18-2017-tt-bct",
    "ten": "Bãi bỏ một số điều của Thông tư liên tịch số 58/2015/TTLT-BCT-BKHCN ngày 31 tháng 12 năm 2015 của Bộ trưởng Bộ Công Thương và Bộ trưởng Bộ Khoa học và Công nghệ quy định quản lý chất lượng thép sản xuất trong nước và thép nhập khẩu",
@@ -75106,6 +75619,79 @@
    ]
   },
   {
+   "so_hieu": "22/2023/QH15",
+   "slug": "22-2023-qh15",
+   "ten": "Luật Đấu thầu",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2024-01-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=208419",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:22-2023-qh15:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh Luật này quy định về quản lý nhà nước đối với hoạt động đấu thầu; thâm quyền và trách nhiệm của các cơ quan, tổ chức, cá nhân trong hoạt động đấu thầu; hoạt động lựa chọn nhà thầu thực hiện gói thầu, hoạt động lựa chọn nhà đầu tư thực hiện dự án đầu tư kinh doanh.",
+     "trang_pdf": 1,
+     "van": "0f2859e27d181110efec47595d0bcb1f1c49f2d39f365a0b400e0b843508e731",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:22-2023-qh15:d:10:k:1",
+     "dieu": 10,
+     "khoan": 1,
+     "noi_dung": "1. Đối tượng được hưởng ưu đãi trong lựa chọn nhà thầu bao gồm: a) Hàng hóa có xuất xứ Việt Nam; b) Sản phẩm, dịch vụ thân thiện môi trường theo quy định của pháp luật về bảo vệ môi trường; c) Nhà thầu trong nước sản xuất hàng hóa có xuất xứ Việt Nam phù hợp với hồ sơ mời thầu; d) Nhà thầu nước ngoài liên danh với nhà thầu trong nước mà nhà thầu trong nước đảm nhận từ 25% trở lên giá trị công việc của gói thầu;",
+     "trang_pdf": 12,
+     "van": "e94e231c3d6d3136a07eb8d4a6ebd5613bda266eacc77f37556e746353f7a400",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:22-2023-qh15:d:56:k:1",
+     "dieu": 56,
+     "khoan": 1,
+     "noi_dung": "1. Việc ưu đãi trong mua thuốc thực hiện theo quy định tại Điều 10 của Luật nảy và quy định sau đây: a) Đối với thuốc có ít nhất 03 hãng trong nước sản xuất đáp ứng về tiêu chí kỹ thuật theo quy định của Bộ Y tế và về chất lượng, giá thì chủ đầu tư quyết định việc yêu cầu nhà thầu chào thuốc xuất xứ trong nước đối với mặt hàng này; b) Đối với thuốc được Bộ Y tế công bố có ít nhất 03 hãng trong nước sản xuất trên dây chuyền sản xuất thuốc đáp ứng nguyên tắc, tiêu chuẩn EU-GMP hoặc tương đương EU-GMP và đáp ứng tiêu chí kỹ thuật theo quy định của Bộ Y tế và về chất lượng, giá, khả năng cung cấp thì trong hồ sơ mời thầu, hồ sơ yêu cầu phải quy định nhà thầu chỉ chào thầu thuốc xuất xứ trong nước.",
+     "trang_pdf": 52,
+     "van": "955cad6e1400067c9e8fd1d38b7d36641114197cc80e2dc4d0607763f221210c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:22-2023-qh15:d:56:k:2",
+     "dieu": 56,
+     "khoan": 2,
+     "noi_dung": "2. Bộ Y tế có trách nhiệm công bố danh mục thuốc quy định tại điểm b khoản 1 Điều này.",
+     "trang_pdf": 53,
+     "van": "2343628799921b552c10ab338ded66089ed60bfcea44deba7e298a6c68353b03",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:22-2023-qh15:d:95:k:1",
+     "dieu": 95,
+     "khoan": 1,
+     "noi_dung": "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2024.",
+     "trang_pdf": 83,
+     "van": "8578d9e628de727c391814dbb224a0a6246a05aaf998e64a850b7dca77c1f54c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:22-2023-qh15:d:95:k:2",
+     "dieu": 95,
+     "khoan": 2,
+     "noi_dung": "2. Luật Đấu thầu số 43/2013/QH13 đã được sửa đổi, bé sung một số điều theo Luật số 03/2016/QH14, Luật số 04/2017/QH14, Luật số 40/2019/QH14, Luật số 64/2020/QH14 và Luật số 03/2022/QH15 (sau đây gọi là Luật Đấu thầu số 43/2013/QH13) hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành, trừ quy định tại Điều 96 của Luật này.",
+     "trang_pdf": 83,
+     "van": "6370f64af537f01a7b3b8097c49f95a2fe831351e3e1308baa53d01e8912a606",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "22/2026/NĐ-CP",
    "slug": "22-2026-nd-cp",
    "ten": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
@@ -76566,6 +77152,68 @@
      "trang_pdf": 4,
      "sha256_pdf": "e14754745890681854b1d05995bdf348eb9c7b15ffdf71b7d947c4396a44720d",
      "van": "338cff8db16a75504763385eeacde4a5ab978e26098154b97c207efd666cdc43",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "24/2018/TT-BNNPTNT",
+   "slug": "24-2018-tt-bnnptnt",
+   "ten": "Quy định việc cập nhật, khai thác và quản lý cơ sở dữ liệu quốc gia về thủy sản",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2019-01-01",
+   "het_hieu_luc_tu": "2027-01-15",
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=195978",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:24-2018-tt-bnnptnt:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Pham vi điều chỉnh Thông tư này quy định việc cập nhật, khai thác và quản lý cơ sở dữ liệu quốc gia về thủy sản.",
+     "trang_pdf": 1,
+     "van": "ad1899b5325ac1124c887478f3ce343fd4cfb9edb385036acf1f2e4463fb5946",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:24-2018-tt-bnnptnt:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với tổ chức, cá nhân có liên quan đến cập nhật, khai thác và quản lý cơ sở đữ liệu quốc gia về thủy sản.",
+     "trang_pdf": 1,
+     "van": "91fcaa9e3225c1b67ec6cb51add4a2b97771e376581d28ce99b351d60beb6eb7",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:24-2018-tt-bnnptnt:d:5:k:1:dm:c",
+     "dieu": 5,
+     "khoan": 1,
+     "diem": "c",
+     "noi_dung": "c) Giống thuỷ sản nhập khẩu: Tên, địa chỉ cơ sở nhập khẩu; đối tượng, số lượng; tên, địa chỉ cơ sở xuất khẩu;",
+     "trang_pdf": 2,
+     "van": "0bf19d6e95b580a5f8fd3d00985613ec2879b8328a96a7ff35ce8f7135bfead1",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:24-2018-tt-bnnptnt:d:6:k:8",
+     "dieu": 6,
+     "khoan": 8,
+     "noi_dung": "8. Dữ liệu về xác nhận cam kết hoặc chứng nhận sản phẩm thuỷ sản xuất khẩu có nguồn gốc từ thuý sản khai thác nhập khẩu.",
+     "trang_pdf": 5,
+     "van": "a79c48f988616159b2722b1d2686ca765ec7a7005d5f4266a8d19771022c26d6",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:24-2018-tt-bnnptnt:d:20",
+     "dieu": 20,
+     "noi_dung": "Điều 20. Điều khoản thi hành 1. Thông tư này có hiệu lực thi hành ké từ ngày 01 tháng 01 năm 2019. 2. Trong trường hợp các văn bản được viện dẫn tại Thông tư này được thay thế, sửa đổi, bỗ sung thì áp dụng theo văn bản mới được ban hành.",
+     "trang_pdf": 12,
+     "van": "1dc1e9776f757fb7335c36341d81322188bba8f6caa27695d2d4d49c1e2ffe52",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -83340,6 +83988,98 @@
    ]
   },
   {
+   "so_hieu": "28/2025/TT-BYT",
+   "slug": "28-2025-tt-byt",
+   "ten": "Quy định về Thực hành tốt sản xuất thuốc, nguyên liệu làm thuốc",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2025-07-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214352",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:28-2025-tt-byt:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định việc công bố áp dụng, ban hành nguyên tắc, tiêu chuẩn Thực hành tốt sản xuất thuốc, nguyên liệu làm thuốc và đánh giá, đánh giá duy trì việc đáp ứng Thực hành tốt sản xuất thuốc, nguyên liệu làm thuốc.",
+     "trang_pdf": 1,
+     "sha256_pdf": "7b9bd5542e5a69b9622bef4cfe594b4e65f5df971475a4dfc3b937345e431c47",
+     "van": "0df90d342819dda83ad9d6d2f2731fdc8568b1da3401e8dda2483413db00c383",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2025-tt-byt:d:3:k:3:dm:a",
+     "dieu": 3,
+     "khoan": 3,
+     "diem": "a",
+     "noi_dung": "Các nguyên tắc, tiêu chuẩn GMP đã được Bộ Y tế đánh giá và công nhận sự phù hợp với các nguyên tắc, tiêu chuẩn GMP đã được Bộ trưởng Bộ Y tế ban hành hoặc công bố áp dụng theo quy định tại điểm c khoản 1 Điều 97 của Nghị định số 163/2025/NĐ-CP ngày 29 tháng 06 năm 2025 quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Dược (Sau đây viết tắt là Nghị định số 163/2025/NĐ-CP) được sử dụng trong đánh giá đáp ứng GMP của cơ sở sản xuất thuốc, nguyên liệu làm thuốc nước ngoài khi đăng ký lưu hành thuốc, nguyên liệu làm thuốc tại Việt Nam.",
+     "trang_pdf": 3,
+     "sha256_pdf": "7b9bd5542e5a69b9622bef4cfe594b4e65f5df971475a4dfc3b937345e431c47",
+     "van": "2d7605f8ea7eda1cda70a421fb7453f4b64cecab456f55d8135af80898270fd8",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2025-tt-byt:d:14:k:1",
+     "dieu": 14,
+     "khoan": 1,
+     "noi_dung": "Cơ sở sản xuất, cơ sở đăng ký thuốc, nguyên liệu làm thuốc nộp 01 (một) bộ hồ sơ đề nghị đánh giá đáp ứng, duy trì đáp ứng GMP của cơ sở sản xuất thuốc, nguyên liệu làm thuốc tại nước ngoài theo quy định tại khoản 2 Điều 97 Nghị định số 163/2025/NĐ-CP kèm phí thẩm định theo quy định của Bộ trưởng Bộ Tài chính về phí thẩm định tiêu chuẩn và điều kiện sản xuất đến Cơ quan tiếp nhận của Bộ Y tế như sau:",
+     "trang_pdf": 21,
+     "sha256_pdf": "7b9bd5542e5a69b9622bef4cfe594b4e65f5df971475a4dfc3b937345e431c47",
+     "van": "f7897abfadae03cd4c7b40653c90f3129ec634d2f3bec8828149383d7766322e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2025-tt-byt:d:17:k:1",
+     "dieu": 17,
+     "khoan": 1,
+     "noi_dung": "1. Trong thời gian 03 ngày làm việc, kể từ ngày có kết quả đánh giá cơ sở sản xuất đáp ứng GMP, Cơ quan tiếp nhận công bố, cập nhật kết quả đánh giá đáp ứng GMP của cơ sở sản xuất thuốc, nguyên liệu làm thuốc tại nước ngoài trên Cổng thông tin điện tử của Bộ Y tế, Trang thông tin điện tử của Cơ quan tiếp nhận.",
+     "trang_pdf": 24,
+     "sha256_pdf": "7b9bd5542e5a69b9622bef4cfe594b4e65f5df971475a4dfc3b937345e431c47",
+     "van": "e5ef4b01b8f1114e9458418bd5dd7e575def51d97908e69e732ae25ff4a00577",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2025-tt-byt:d:20:k:1",
+     "dieu": 20,
+     "khoan": 1,
+     "noi_dung": "1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2025.",
+     "trang_pdf": 28,
+     "sha256_pdf": "7b9bd5542e5a69b9622bef4cfe594b4e65f5df971475a4dfc3b937345e431c47",
+     "van": "a7f9fadf930dbb0f5d12eb23e3db7d52daae18cc4cf1ab9957a0777a8e933364",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2025-tt-byt:d:20:k:2",
+     "dieu": 20,
+     "khoan": 2,
+     "noi_dung": "2. Các văn bản, quy định sau đây hết hiệu lực kể từ ngày Thông tư này có hiệu lực: a) Thông tư số 35/2018/TT-BYT ngày 22 tháng 11 năm 2018 của Bộ trưởng Bộ Y tế quy định về Thực hành tốt sản xuất thuốc, nguyên liệu làm thuốc; b) Thông tư số 12/2022/TT-BYT ngày 21 tháng 11 năm 2022 của Bộ Y tế sửa đổi, bổ sung một số điều của Thông tư số 35/2018/TT-BYT ngày 22 tháng 11 năm 2018 của Bộ trưởng Bộ Y tế quy định về Thực hành tốt sản xuất thuốc, nguyên liệu làm thuốc;",
+     "trang_pdf": 28,
+     "sha256_pdf": "7b9bd5542e5a69b9622bef4cfe594b4e65f5df971475a4dfc3b937345e431c47",
+     "van": "c456fd601d67e32355984d0b787a86fa72d0cc01d348d2929320db9e88d9acb3",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2025-tt-byt:d:20:k:2:dm:c",
+     "dieu": 20,
+     "khoan": 2,
+     "diem": "c",
+     "noi_dung": "c) Khoản 6 Điều 1 của Thông tư số 29/2020/TT-BYT ngày 31 tháng 12 năm 2020 sửa đổi, bổ sung và bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Y tế ban hành, liên tịch ban hành.",
+     "trang_pdf": 29,
+     "sha256_pdf": "7b9bd5542e5a69b9622bef4cfe594b4e65f5df971475a4dfc3b937345e431c47",
+     "van": "115873d39ebea018ee2c74d2259632634d152490692944271839bd6306a2d478",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "28/2026/NĐ-CP",
    "slug": "28-2026-nd-cp",
    "ten": "Quy định các danh mục chất ma túy và tiền chất",
@@ -84346,8 +85086,28 @@
      "trang_pdf": 1,
      "sha256_pdf": "58d6b12572b64fd070eabfbbd1c0b1191b33b1959113304ba20a04e19609f4fe",
      "van": "0f1717779ddbba6ce556200bd84d35935030da11aa837b7428d36ce9a7d7ebe5",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "28/2025/TT-BYT",
+       "slug_nguon": "28-2025-tt-byt",
+       "slug_dich": "29-2020-tt-byt",
+       "id_dieu_nguon": "vb:28-2025-tt-byt:d:20:k:2",
+       "id_dieu_dich": "vb:29-2020-tt-byt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 20,
+       "khoan_nguon": 2,
+       "khoan_dich": "6",
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 29,
+       "can_cu": "Điều 20 khoản 2 điểm c 28/2025/TT-BYT",
+       "trich_yeu": "c) Khoản 6 Điều 1 của Thông tư số 29/2020/TT-BYT ngày 31 tháng 12 năm 2020 sửa đổi, bổ sung và bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Y tế ban hành, liên tịch ban",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:29-2020-tt-byt:d:1:k:1",
@@ -84357,8 +85117,28 @@
      "trang_pdf": 1,
      "sha256_pdf": "58d6b12572b64fd070eabfbbd1c0b1191b33b1959113304ba20a04e19609f4fe",
      "van": "85ee9114d132590cbb9e5c06e16629e3e84e155c68dbd182e0a00de018af7dce",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "28/2025/TT-BYT",
+       "slug_nguon": "28-2025-tt-byt",
+       "slug_dich": "29-2020-tt-byt",
+       "id_dieu_nguon": "vb:28-2025-tt-byt:d:20:k:2",
+       "id_dieu_dich": "vb:29-2020-tt-byt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 20,
+       "khoan_nguon": 2,
+       "khoan_dich": "6",
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 29,
+       "can_cu": "Điều 20 khoản 2 điểm c 28/2025/TT-BYT",
+       "trich_yeu": "c) Khoản 6 Điều 1 của Thông tư số 29/2020/TT-BYT ngày 31 tháng 12 năm 2020 sửa đổi, bổ sung và bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Y tế ban hành, liên tịch ban",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:29-2020-tt-byt:d:1:k:2",
@@ -84368,8 +85148,28 @@
      "trang_pdf": 4,
      "sha256_pdf": "58d6b12572b64fd070eabfbbd1c0b1191b33b1959113304ba20a04e19609f4fe",
      "van": "52e7a17854bd7dc454d45c5b81e815714cee9f32dbd4bffebec6de8c14fbef38",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "28/2025/TT-BYT",
+       "slug_nguon": "28-2025-tt-byt",
+       "slug_dich": "29-2020-tt-byt",
+       "id_dieu_nguon": "vb:28-2025-tt-byt:d:20:k:2",
+       "id_dieu_dich": "vb:29-2020-tt-byt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 20,
+       "khoan_nguon": 2,
+       "khoan_dich": "6",
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 29,
+       "can_cu": "Điều 20 khoản 2 điểm c 28/2025/TT-BYT",
+       "trich_yeu": "c) Khoản 6 Điều 1 của Thông tư số 29/2020/TT-BYT ngày 31 tháng 12 năm 2020 sửa đổi, bổ sung và bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Y tế ban hành, liên tịch ban",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:29-2020-tt-byt:d:1:k:3",
@@ -84379,8 +85179,28 @@
      "trang_pdf": 4,
      "sha256_pdf": "58d6b12572b64fd070eabfbbd1c0b1191b33b1959113304ba20a04e19609f4fe",
      "van": "516d49948c456d18edcb31745316f2c078ac74f4b2254f5f13b1abf2625a1a5c",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "28/2025/TT-BYT",
+       "slug_nguon": "28-2025-tt-byt",
+       "slug_dich": "29-2020-tt-byt",
+       "id_dieu_nguon": "vb:28-2025-tt-byt:d:20:k:2",
+       "id_dieu_dich": "vb:29-2020-tt-byt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 20,
+       "khoan_nguon": 2,
+       "khoan_dich": "6",
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 29,
+       "can_cu": "Điều 20 khoản 2 điểm c 28/2025/TT-BYT",
+       "trich_yeu": "c) Khoản 6 Điều 1 của Thông tư số 29/2020/TT-BYT ngày 31 tháng 12 năm 2020 sửa đổi, bổ sung và bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Y tế ban hành, liên tịch ban",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:29-2020-tt-byt:d:1:k:4",
@@ -84390,8 +85210,28 @@
      "trang_pdf": 4,
      "sha256_pdf": "58d6b12572b64fd070eabfbbd1c0b1191b33b1959113304ba20a04e19609f4fe",
      "van": "1ee49e0cde0c765b81b4cc2d733ffd9960d10ca619f3594a83f9ffe743df6d29",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "28/2025/TT-BYT",
+       "slug_nguon": "28-2025-tt-byt",
+       "slug_dich": "29-2020-tt-byt",
+       "id_dieu_nguon": "vb:28-2025-tt-byt:d:20:k:2",
+       "id_dieu_dich": "vb:29-2020-tt-byt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 20,
+       "khoan_nguon": 2,
+       "khoan_dich": "6",
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 29,
+       "can_cu": "Điều 20 khoản 2 điểm c 28/2025/TT-BYT",
+       "trich_yeu": "c) Khoản 6 Điều 1 của Thông tư số 29/2020/TT-BYT ngày 31 tháng 12 năm 2020 sửa đổi, bổ sung và bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Y tế ban hành, liên tịch ban",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:29-2020-tt-byt:d:1:k:5",
@@ -84401,8 +85241,28 @@
      "trang_pdf": 4,
      "sha256_pdf": "58d6b12572b64fd070eabfbbd1c0b1191b33b1959113304ba20a04e19609f4fe",
      "van": "66964d6fd415e2c243871b50091da2642419e3e3f7c6197aaa957c2fbb9ab6ed",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "28/2025/TT-BYT",
+       "slug_nguon": "28-2025-tt-byt",
+       "slug_dich": "29-2020-tt-byt",
+       "id_dieu_nguon": "vb:28-2025-tt-byt:d:20:k:2",
+       "id_dieu_dich": "vb:29-2020-tt-byt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 20,
+       "khoan_nguon": 2,
+       "khoan_dich": "6",
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 29,
+       "can_cu": "Điều 20 khoản 2 điểm c 28/2025/TT-BYT",
+       "trich_yeu": "c) Khoản 6 Điều 1 của Thông tư số 29/2020/TT-BYT ngày 31 tháng 12 năm 2020 sửa đổi, bổ sung và bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Y tế ban hành, liên tịch ban",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:29-2020-tt-byt:d:1:k:6",
@@ -84412,8 +85272,28 @@
      "trang_pdf": 7,
      "sha256_pdf": "58d6b12572b64fd070eabfbbd1c0b1191b33b1959113304ba20a04e19609f4fe",
      "van": "b792a7944b0548d7fead914dc44ef0f3048a0c26caaf09f6496036f58e8b6758",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "28/2025/TT-BYT",
+       "slug_nguon": "28-2025-tt-byt",
+       "slug_dich": "29-2020-tt-byt",
+       "id_dieu_nguon": "vb:28-2025-tt-byt:d:20:k:2",
+       "id_dieu_dich": "vb:29-2020-tt-byt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 20,
+       "khoan_nguon": 2,
+       "khoan_dich": "6",
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 29,
+       "can_cu": "Điều 20 khoản 2 điểm c 28/2025/TT-BYT",
+       "trich_yeu": "c) Khoản 6 Điều 1 của Thông tư số 29/2020/TT-BYT ngày 31 tháng 12 năm 2020 sửa đổi, bổ sung và bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Y tế ban hành, liên tịch ban",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:29-2020-tt-byt:d:1:k:7",
@@ -84423,8 +85303,28 @@
      "trang_pdf": 9,
      "sha256_pdf": "58d6b12572b64fd070eabfbbd1c0b1191b33b1959113304ba20a04e19609f4fe",
      "van": "a5bbdea3e15d4749444db3394adda31659dc66348e242f40742d293fe5a00759",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "28/2025/TT-BYT",
+       "slug_nguon": "28-2025-tt-byt",
+       "slug_dich": "29-2020-tt-byt",
+       "id_dieu_nguon": "vb:28-2025-tt-byt:d:20:k:2",
+       "id_dieu_dich": "vb:29-2020-tt-byt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 20,
+       "khoan_nguon": 2,
+       "khoan_dich": "6",
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 29,
+       "can_cu": "Điều 20 khoản 2 điểm c 28/2025/TT-BYT",
+       "trich_yeu": "c) Khoản 6 Điều 1 của Thông tư số 29/2020/TT-BYT ngày 31 tháng 12 năm 2020 sửa đổi, bổ sung và bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Y tế ban hành, liên tịch ban",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:29-2020-tt-byt:d:1:k:8",
@@ -84434,8 +85334,28 @@
      "trang_pdf": 9,
      "sha256_pdf": "58d6b12572b64fd070eabfbbd1c0b1191b33b1959113304ba20a04e19609f4fe",
      "van": "3288187fa24370ab11e8d1637e28346702e2b0d474a4bb2aed35afc379856170",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "28/2025/TT-BYT",
+       "slug_nguon": "28-2025-tt-byt",
+       "slug_dich": "29-2020-tt-byt",
+       "id_dieu_nguon": "vb:28-2025-tt-byt:d:20:k:2",
+       "id_dieu_dich": "vb:29-2020-tt-byt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 20,
+       "khoan_nguon": 2,
+       "khoan_dich": "6",
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 29,
+       "can_cu": "Điều 20 khoản 2 điểm c 28/2025/TT-BYT",
+       "trich_yeu": "c) Khoản 6 Điều 1 của Thông tư số 29/2020/TT-BYT ngày 31 tháng 12 năm 2020 sửa đổi, bổ sung và bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Y tế ban hành, liên tịch ban",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:29-2020-tt-byt:d:1:k:9",
@@ -84445,8 +85365,28 @@
      "trang_pdf": 10,
      "sha256_pdf": "58d6b12572b64fd070eabfbbd1c0b1191b33b1959113304ba20a04e19609f4fe",
      "van": "802ca0605998f8911e6abbdeb2cb162356d10c540b845753645ce429c9318eca",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "28/2025/TT-BYT",
+       "slug_nguon": "28-2025-tt-byt",
+       "slug_dich": "29-2020-tt-byt",
+       "id_dieu_nguon": "vb:28-2025-tt-byt:d:20:k:2",
+       "id_dieu_dich": "vb:29-2020-tt-byt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 20,
+       "khoan_nguon": 2,
+       "khoan_dich": "6",
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 29,
+       "can_cu": "Điều 20 khoản 2 điểm c 28/2025/TT-BYT",
+       "trich_yeu": "c) Khoản 6 Điều 1 của Thông tư số 29/2020/TT-BYT ngày 31 tháng 12 năm 2020 sửa đổi, bổ sung và bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Y tế ban hành, liên tịch ban",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:29-2020-tt-byt:d:1:k:10",
@@ -84456,8 +85396,28 @@
      "trang_pdf": 10,
      "sha256_pdf": "58d6b12572b64fd070eabfbbd1c0b1191b33b1959113304ba20a04e19609f4fe",
      "van": "b013e9abae78e045f4744e641d27a9952d461cd72559eb3fbb5d1d9608e86fda",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "28/2025/TT-BYT",
+       "slug_nguon": "28-2025-tt-byt",
+       "slug_dich": "29-2020-tt-byt",
+       "id_dieu_nguon": "vb:28-2025-tt-byt:d:20:k:2",
+       "id_dieu_dich": "vb:29-2020-tt-byt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 20,
+       "khoan_nguon": 2,
+       "khoan_dich": "6",
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 29,
+       "can_cu": "Điều 20 khoản 2 điểm c 28/2025/TT-BYT",
+       "trich_yeu": "c) Khoản 6 Điều 1 của Thông tư số 29/2020/TT-BYT ngày 31 tháng 12 năm 2020 sửa đổi, bổ sung và bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Y tế ban hành, liên tịch ban",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:29-2020-tt-byt:d:1:k:11",
@@ -84467,8 +85427,28 @@
      "trang_pdf": 12,
      "sha256_pdf": "58d6b12572b64fd070eabfbbd1c0b1191b33b1959113304ba20a04e19609f4fe",
      "van": "2bb26ce8798f23ff77c2818fbc6ad283e1a05d8f17cf7dd50b1b3563f4189d77",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "28/2025/TT-BYT",
+       "slug_nguon": "28-2025-tt-byt",
+       "slug_dich": "29-2020-tt-byt",
+       "id_dieu_nguon": "vb:28-2025-tt-byt:d:20:k:2",
+       "id_dieu_dich": "vb:29-2020-tt-byt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 20,
+       "khoan_nguon": 2,
+       "khoan_dich": "6",
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 29,
+       "can_cu": "Điều 20 khoản 2 điểm c 28/2025/TT-BYT",
+       "trich_yeu": "c) Khoản 6 Điều 1 của Thông tư số 29/2020/TT-BYT ngày 31 tháng 12 năm 2020 sửa đổi, bổ sung và bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Y tế ban hành, liên tịch ban",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:29-2020-tt-byt:d:2",
@@ -114117,6 +115097,109 @@
    ]
   },
   {
+   "so_hieu": "41/2026/NĐ-CP",
+   "slug": "41-2026-nd-cp",
+   "ten": "Quy định chi tiết một số điều và biện pháp thi hành Luật Thủy sản",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2026-01-25",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-41-2026-nd-cp-468858.htm",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:41-2026-nd-cp:d:1:k:1",
+     "dieu": 1,
+     "khoan": 1,
+     "noi_dung": "1. Chi tiết nội dung thuộc thẩm quyền của Chính phủ được quy định tại khoản 5 Điều 21; Điều 24; khoản 5 Điều 25; khoản 2 và khoản 4 Điều 28; Điều 32; khoản 5 Điều 34; khoản 2, khoản 3 và khoản 6 Điều 35; khoản 5 Điều 38; khoản 1 và khoản 3 Điều 44; khoản 1 Điều 48; khoản 2 Điều 50; khoản 3 Điều 51; khoản 2 Điều 53; khoản 7 Điều 56; Điều 63; khoản 4 Điều 64; khoản 1 Điều 66; Điều 68; khoản 4 Điều 69; Điều 72; khoản 2 Điều 89 Luật Thủy sản số 18/2017/QH14 ngày 21 tháng 11 năm 2017 đã được sửa đổi, bổ sung bởi Luật số 31/2024/QH15, Luật số 43/2024/QH15, Luật số 146/2025/QH15 (sau đây gọi là Luật Thủy sản).",
+     "trang_pdf": 1,
+     "sha256_pdf": "0d467f580bcc5ec0e402320b0dc9d5272338ea9bf8771cf60e2cb7b4787a83c3",
+     "van": "9a883d9568bdf36363539f79074e2842126ebce0f0c8ab9823f1f70005a4e1f5",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:41-2026-nd-cp:d:15:k:1",
+     "dieu": 15,
+     "khoan": 1,
+     "noi_dung": "1. Cơ quan kiểm tra chất lượng thức ăn thủy sản, sản phẩm xử lý môi trường nuôi trồng thủy sản nhập khẩu: Bộ Nông nghiệp và Môi trường.",
+     "trang_pdf": 19,
+     "sha256_pdf": "0d467f580bcc5ec0e402320b0dc9d5272338ea9bf8771cf60e2cb7b4787a83c3",
+     "van": "dbe521f0a12da3ca1bc1d2d9755993373e4bdbc50b29cff8198568bb4ca26240",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:41-2026-nd-cp:d:44:k:1",
+     "dieu": 44,
+     "khoan": 1,
+     "noi_dung": "1. Tàu cá được xuất khẩu khi được cơ quan quản lý nhà nước về thủy sản cấp tỉnh nơi tàu cá đăng ký cấp Giấy chứng nhận ghi rõ lý do xóa đăng ký tàu cá để xuất khẩu.",
+     "trang_pdf": 50,
+     "sha256_pdf": "0d467f580bcc5ec0e402320b0dc9d5272338ea9bf8771cf60e2cb7b4787a83c3",
+     "van": "97500ea3d80b6e7191e2dc611226a034c10e35a09bc0aae6a70e30494e8f9e1c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:41-2026-nd-cp:d:49:k:1",
+     "dieu": 49,
+     "khoan": 1,
+     "noi_dung": "1. Bộ trưởng Bộ Nông nghiệp và Môi trường có thẩm quyền cấp phép xuất khẩu loài thủy sản có tên trong Danh mục loài thủy sản cấm xuất khẩu hoặc Danh mục loài thủy sản xuất khẩu có điều kiện nhưng không đáp ứng điều kiện vì mục đích nghiên cứu khoa học, hợp tác quốc tế.",
+     "trang_pdf": 53,
+     "sha256_pdf": "0d467f580bcc5ec0e402320b0dc9d5272338ea9bf8771cf60e2cb7b4787a83c3",
+     "van": "e457b7a1457aa870a75e669b5bb44e887c1d6e12c6b7a86962d376df75b6e7c3",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:41-2026-nd-cp:d:51:k:1",
+     "dieu": 51,
+     "khoan": 1,
+     "noi_dung": "1. Trước ít nhất 48 giờ khi lô hàng (trừ lô hàng mẫu có khối lượng dưới 50 kg, không dùng cho mục đích thương mại, không lưu thông trên thị trường) được vận chuyển cập cảng, tổ chức, cá nhân nhập khẩu thủy sản, sản phẩm thủy sản có nguồn gốc từ khai thác vào Việt Nam bằng tàu công ten nơ thực hiện khai báo và gửi hồ sơ cho cơ quan quản lý nhà nước về thủy sản thuộc Bộ Nông nghiệp và Môi trường để thẩm định xác nhận nguồn gốc nguyên liệu thủy sản nhập khẩu không vi phạm quy định về khai thác bất hợp pháp và phục vụ công tác thanh tra, kiểm tra, hồ sơ khai báo bằng tiếng Việt hoặc tiếng Anh (trường hợp tài liệu gốc không phải bằng tiếng Anh phải có bản dịch sang tiếng Việt hoặc tiếng Anh được chứng thực theo quy định) bao gồm:",
+     "trang_pdf": 58,
+     "sha256_pdf": "0d467f580bcc5ec0e402320b0dc9d5272338ea9bf8771cf60e2cb7b4787a83c3",
+     "van": "f1ffe633c9c2ed41d0adc156040e40a04701f1cf82a1523c1290c3c68b6e499e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:41-2026-nd-cp:d:53:k:3:dm:b",
+     "dieu": 53,
+     "khoan": 3,
+     "diem": "b",
+     "noi_dung": "b) Chỉ đạo Cục Hải quan không thông quan đối với lô hàng thủy sản, sản phẩm thủy sản khai thác bất hợp pháp trên cơ sở ý kiến của cơ quan có thẩm quyền thuộc Bộ Nông nghiệp và Môi trường; phối hợp với cơ quan có thẩm quyền kiểm soát nguồn gốc thủy sản từ khai thác nhập khẩu vào Việt Nam thuộc Bộ Nông nghiệp và Môi trường có giải pháp kiểm soát nguồn gốc thủy sản từ khai thác nhập khẩu vào Việt Nam bằng tàu công ten nơ;",
+     "trang_pdf": 64,
+     "sha256_pdf": "0d467f580bcc5ec0e402320b0dc9d5272338ea9bf8771cf60e2cb7b4787a83c3",
+     "van": "54a80d37450659ae31a1ca7d7aa6da0f602cd3deca360b56c060d81f3cbb4cfa",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:41-2026-nd-cp:d:56:k:1",
+     "dieu": 56,
+     "khoan": 1,
+     "noi_dung": "1. Nghị định này có hiệu lực thi hành từ ngày ký ban hành, trừ trường hợp quy định tại khoản 2 Điều này.",
+     "trang_pdf": 67,
+     "sha256_pdf": "0d467f580bcc5ec0e402320b0dc9d5272338ea9bf8771cf60e2cb7b4787a83c3",
+     "van": "15a3448b298600dfdbed2c21b17980f62d710a5f8adafe686b29142843205b4a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:41-2026-nd-cp:d:56:k:3",
+     "dieu": 56,
+     "khoan": 3,
+     "noi_dung": "3. Các Nghị định sau hết hiệu lực kể từ ngày Nghị định này có hiệu lực thi hành: a) Nghị định số 26/2019/NĐ-CP ngày 08 tháng 3 năm 2019 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thủy sản; b) Nghị định số 12/2020/NĐ-CP ngày 20 tháng 01 năm 2020 của Chính phủ về ngưng hiệu lực thi hành Điều 63, điểm c khoản 1 Điều 64, điểm b khoản 2 và khoản 3 Điều 65 Nghị định số 26/2019/NĐ-CP ngày 08 tháng 3 năm 2019 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Thủy sản; c) Nghị định số 37/2024/NĐ-CP ngày 04 tháng 4 năm 2024 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 26/2019/NĐ-CP ngày 08 tháng 3 năm 2019 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thủy sản; d) Nghị định số 309/2025/NĐ-CP ngày 29 tháng 11 năm 2025 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 26/2019/NĐ-CP ngày 08 tháng 3 năm 2019 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thủy sản.",
+     "trang_pdf": 67,
+     "sha256_pdf": "0d467f580bcc5ec0e402320b0dc9d5272338ea9bf8771cf60e2cb7b4787a83c3",
+     "van": "60d34d76f38732daaf4f8ace47887c8fcf2722d293d1d5e3121f1a71c8708491",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "41/2026/TT-BXD",
    "slug": "41-2026-tt-bxd",
    "ten": "Quản lý chất lượng sản phẩm, hàng hoá vật liệu xây dựng",
@@ -120968,6 +122051,121 @@
      "trang_pdf": 5,
      "sha256_pdf": "032d48b23b5154814be596cfcb5f9e657907f925e91da587925d9aa801b03cfb",
      "van": "1ac4d01c2ed542987468c99d8919e5b179ca3b79308b9f7badd6ed577e28d444",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "48/2012/TT-BNNPTNT",
+   "slug": "48-2012-tt-bnnptnt",
+   "ten": "Quy định về chứng nhận sản phẩm thủy sản, trồng trọt, chăn nuôi được sản xuất, sơ chế phù hợp với Quy trình thực hành sản xuất nông nghiệp tốt",
+   "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+   "hieu_luc_tu": "2012-11-10",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=167920",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:48-2012-tt-bnnptnt:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng 1. Thông tư này quy định trình tự, thủ tục chỉ định và quản lý hoạt động của tổ chức chứng nhận; đánh giá, chứng nhận; trách nhiệm của các cơ quan, tổ chức, cá nhân trong việc chứng nhận sản phẩm thủy sản, trồng trọt, chăn nuôi được sản xuất, sơ chế phù hợp với Quy trình thực hành sản xuất nông nghiệp tốt.",
+     "trang_pdf": 1,
+     "van": "4a581a2f4a48d7d45386a56771ed7bf004a25dc2ecead9413cf88d5a2e67d077",
+     "trang_thai_dieu": "DA_BAI_BO",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "06/2018/TT-BNNPTNT",
+       "slug_nguon": "06-2018-tt-bnnptnt",
+       "slug_dich": "48-2012-tt-bnnptnt",
+       "id_dieu_nguon": "vb:06-2018-tt-bnnptnt:d:1",
+       "id_dieu_dich": "vb:48-2012-tt-bnnptnt:d:1",
+       "van_dieu_nguon": "1e77f3e7f2823324d8eea4fbbab5e44872068dfbcc460a179d43eaf364435d9a",
+       "dieu_nguon": 1,
+       "khoan_nguon": null,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2018-08-06",
+       "trang_pdf": null,
+       "can_cu": "Điều 1 06/2018/TT-BNNPTNT",
+       "trich_yeu": "Điều 1. Sửa đổi Thông tư số 48/2012/TT-BNNPTNT ngày 26/9/2012 của Bộ Nông nghiệp và Phát triển nông thôn quy định về chứng nhận sản phẩm thủy sản, trồng trọt, chăn nuôi được san xu",
+       "trich_dan_thay_the": "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng Thông tư này quy định trình tự, thủ tục chỉ định và quản lý hoạt động của tổ chức chứng nhận; đánh giá, chứng nhận; trách nhiệm của các cơ quan, tổ chức, cá nhân trong việc chứng nhận sản phẩm thủy sản, chăn nuôi được sản xuất phù hợp với Quy trình thực hành sản xuất nông nghiệp tốt. Thông tư này áp dụng đối với tổ chức, cá nhân có hoạt động liên quan đến chứng nhận sản phẩm thủy sản, chăn nuôi được sản xuất phù hợp với Quy trình thực hành sản xuất nông nghiệp tốt.",
+       "vi_tri_trich_dan": [
+        545,
+        1062
+       ]
+      },
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "68/2026/TT-BNNMT",
+       "slug_nguon": "68-2026-tt-bnnmt",
+       "slug_dich": "48-2012-tt-bnnptnt",
+       "id_dieu_nguon": "vb:68-2026-tt-bnnmt:d:1",
+       "id_dieu_dich": "vb:48-2012-tt-bnnptnt:d:1",
+       "van_dieu_nguon": "697d3b0d8a6f05e1dd2d92e2afa538cc635da6daf4e69bd99ef904d4f087176a",
+       "dieu_nguon": 1,
+       "khoan_nguon": null,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-01-15",
+       "trang_pdf": 1,
+       "can_cu": "Điều 1 68/2026/TT-BNNMT",
+       "trich_yeu": "Điều 1. Bãi bỏ một số khoản, cụm từ, phụ lục của Thông tư số 48/2012/TT-BNNPTNT 1. Bãi bỏ cụm từ “thủy sản, trồng trọt,” và “, sơ chế” tại đoạn cuối của căn cứ ban hành Thông tư. 2",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
+     "id": "vb:48-2012-tt-bnnptnt:d:15",
+     "dieu": 15,
+     "noi_dung": "Điều 15. Phương thức đánh giá Phương thức đánh giá sản phẩm được sản xuất/sơ chế phù hợp VietGAP:",
+     "trang_pdf": 8,
+     "van": "6f2a843cc6f230f80678c550824ad95e1e4bf9f526e4e8fd49a32b2595cd9cd6",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2012-tt-bnnptnt:d:17:k:1:dm:a",
+     "dieu": 17,
+     "khoan": 1,
+     "diem": "a",
+     "noi_dung": "a) Giấy chứng nhận VietGAP có hiệu lực tối đa 02 (hai) năm kể từ ngày cấp;",
+     "trang_pdf": 8,
+     "van": "fca13f7b5b202ac5f8cdccf15c5fac3cde4ba66cbd0345b5de4323beb7301a21",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "68/2026/TT-BNNMT",
+       "slug_nguon": "68-2026-tt-bnnmt",
+       "slug_dich": "48-2012-tt-bnnptnt",
+       "id_dieu_nguon": "vb:68-2026-tt-bnnmt:d:1",
+       "id_dieu_dich": "vb:48-2012-tt-bnnptnt:d:17",
+       "van_dieu_nguon": "697d3b0d8a6f05e1dd2d92e2afa538cc635da6daf4e69bd99ef904d4f087176a",
+       "dieu_nguon": 1,
+       "khoan_nguon": null,
+       "khoan_dich": "4",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-01-15",
+       "trang_pdf": 1,
+       "can_cu": "Điều 1 68/2026/TT-BNNMT",
+       "trich_yeu": "Điều 1. Bãi bỏ một số khoản, cụm từ, phụ lục của Thông tư số 48/2012/TT-BNNPTNT 1. Bãi bỏ cụm từ “thủy sản, trồng trọt,” và “, sơ chế” tại đoạn cuối của căn cứ ban hành Thông tư. 2",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
+     "id": "vb:48-2012-tt-bnnptnt:d:18:k:1",
+     "dieu": 18,
+     "khoan": 1,
+     "noi_dung": "1. Cơ quan quản lý nhà nước có thâm quyền thực hiện việc kiểm tra, thanh tra co quan chỉ định, cơ sở sản. xuất, tổ chức chứng nhận VietGAP theo quy định của pháp luật về kiểm tra, thanh tra.",
+     "trang_pdf": 9,
+     "van": "e138520af5d78d5ad4fd15745aac1317be4de04d9f227303c2f22776754ad504",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
