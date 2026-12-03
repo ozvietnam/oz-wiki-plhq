@@ -5,7 +5,8 @@ ten: Quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Thương 
 co_quan: BCT
 ngay_ban_hanh: '2020-06-15'
 hieu_luc_tu: '2020-08-01'
-tinh_trang: CON_HIEU_LUC
+het_hieu_luc_tu: '2026-05-10'
+tinh_trang: HET_HIEU_LUC
 nhanh:
   - xuat-xu-fta/quy-tac-xuat-xu
   - xuat-xu-fta/hiep-dinh
@@ -24,11 +25,11 @@ nguon:
     truy_cap: '2026-12-01'
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đối chiếu vanban.chinhphu.vn (docid=200377, Bộ trưởng Trần Tuấn Anh ký ngày 15-06-2020, hiệu lực từ 01-08-2020) và toàn văn PDF có lớp chữ từ gói văn bản gốc trên moit.gov.vn kèm Phụ lục II Quy tắc cụ thể mặt hàng (PSR): quy định Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA, C/O mẫu EUR.1 và cơ chế tự chứng nhận xuất xứ theo mã số REX. Được sửa đổi một số cụm từ tại Phụ lục II bởi Thông tư 41/2022/TT-BCT từ 20-02-2023; đang CON_HIEU_LUC.'
+  pham_vi: 'Đối chiếu vanban.chinhphu.vn (docid=200377, Bộ trưởng Trần Tuấn Anh ký ngày 15-06-2020, hiệu lực từ 01-08-2020) và toàn văn PDF có lớp chữ từ gói văn bản gốc trên moit.gov.vn kèm Phụ lục II Quy tắc cụ thể mặt hàng (PSR): quy định Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA, C/O mẫu EUR.1 và cơ chế tự chứng nhận xuất xứ theo mã số REX. Được sửa đổi một số cụm từ tại Phụ lục II bởi Thông tư 41/2022/TT-BCT từ 20-02-2023; đã HET_HIEU_LUC toàn bộ từ 10-05-2026 do bị bãi bỏ theo khoản 2 Điều 42 Thông tư 14/2026/TT-BCT.'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-12-01'
+  ngay: '2026-12-03'
   boi: antigravity@ozvietnam
-ghi_chu: Thông tư gốc quy định Quy tắc xuất xứ hàng hóa và Phụ lục II (PSR) trong Hiệp định EVFTA (được sửa đổi một phần Phụ lục II bởi Thông tư 41/2022/TT-BCT).
+ghi_chu: Thông tư gốc quy định Quy tắc xuất xứ hàng hóa và Phụ lục II (PSR) trong Hiệp định EVFTA (được sửa đổi một phần Phụ lục II bởi Thông tư 41/2022/TT-BCT; đã bị bãi bỏ toàn bộ từ 10-05-2026 theo khoản 2 Điều 42 Thông tư 14/2026/TT-BCT).
 tu_khoa:
   - evfta
   - eur-1
