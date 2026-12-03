@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-03).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 5706,
+ "tong": 5767,
  "chunks": [
   {
    "chunk_id": "dong-bo-quan-diem-phan-loai#1",
@@ -42978,6 +42978,425 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "106-2017-nd-cp#1",
+   "slug": "106-2017-nd-cp",
+   "duong_dan": "wiki/sources/106-2017-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 106/2017/NĐ-CP — Sửa đổi, bổ sung Nghị định 67/2013/NĐ-CP về kinh doanh và nhập khẩu mẫu thuốc lá",
+   "muc": "Summary",
+   "noi_dung": "**Nghị định 106/2017/NĐ-CP** do Thủ tướng Chính phủ Nguyễn Xuân Phúc ký ban hành ngày **14/09/2017**, có hiệu lực thi hành từ ngày **01/11/2017** (khoản 1 Điều 4), sửa đổi, bổ sung một số điều của **Nghị định `67/2013/NĐ-CP`** ([[sources/67-2013-nd-cp]]) quy định chi tiết một số điều và biện pháp thi hành Luật Phòng, chống tác hại của thuốc lá về kinh doanh thuốc lá.\n\nVăn bản gồm **04 điều** (05 trang PDF Công báo số `721 + 722` ngày `30/09/2017`), tập trung chuẩn hóa khái niệm ngành nghề kinh doanh có điều kiện, cắt giảm điều kiện phân phối – bán buôn – bán lẻ thuốc lá, **bổ sung quy trình 07 ngày làm việc cấp phép nhập khẩu thuốc lá để nghiên cứu sản xuất thử** (khoản 4 Điều 31), siết quy định **tịch thu để tiêu hủy đối với thuốc lá giả và thuốc lá nhập lậu** (khoản 1 Điều 32) và giao Bộ Công Thương nghiên cứu cơ chế quản lý **thuốc lá điện tử** (khoản 13 Điều 45). Nghị định hiện đang **còn hiệu lực (`CON_HIEU_LUC`)**, được hướng dẫn bởi Thông tư `57/2018/TT-BCT` (một phần điều kiện kinh doanh tiếp tục được cắt giảm tại `08-2018-nd-cp` và `17-2020-nd-cp`).",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "sua-doi",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "106/2017/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2017-11-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-106-2017-nd-cp-24749.htm"
+    },
+    {
+     "so_hieu": "67/2013/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2013-08-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-67-2013-nd-cp-1016.htm"
+    },
+    {
+     "so_hieu": "57/2018/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-02-19",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-dieu-hanh/-thong-tu-quy-dinh-chi-tiet-mot-so-dieu-cua-cac-nghi-dinh-li.html"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "106-2017-nd-cp#2",
+   "slug": "106-2017-nd-cp",
+   "duong_dan": "wiki/sources/106-2017-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 106/2017/NĐ-CP — Sửa đổi, bổ sung Nghị định 67/2013/NĐ-CP về kinh doanh và nhập khẩu mẫu thuốc lá",
+   "muc": "Metadata",
+   "noi_dung": "| Thuộc tính | Giá trị theo sổ đăng ký & nguồn bậc A (`106-2017-nd-cp.pdf`) |\n|---|---|\n| **Số hiệu** | `106/2017/NĐ-CP` |\n| **Loại văn bản** | Nghị định (`NGHI_DINH`) |\n| **Cơ quan ban hành** | Chính phủ (`CP`, Thủ tướng Nguyễn Xuân Phúc ký ngày `14/09/2017`) |\n| **Ngày ban hành** | `2017-09-14` (`14/09/2017`) |\n| **Hiệu lực từ** | `2017-11-01` (`01/11/2017`, khoản 1 Điều 4) |\n| **Tình trạng hiện hành** | `CON_HIEU_LUC` |\n| **Văn bản được sửa đổi** | [[sources/67-2013-nd-cp|Nghị định 67/2013/NĐ-CP]] ngày `27/06/2013` (Điều 1, Điều 2) |\n| **Mức xác minh** | `NGUON_A` (`hieu_luc_da_doi_chieu: true`) — PDF Công báo số `721 + 722` (`SHA-256: ce4d3527bd1bf931ea6c73bf670e34caadbd81b2e23300429bdce6da091c3e50`) & `vanban.chinhphu.vn` (`docid=191127`) |",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "sua-doi",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "106/2017/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2017-11-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-106-2017-nd-cp-24749.htm"
+    },
+    {
+     "so_hieu": "67/2013/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2013-08-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-67-2013-nd-cp-1016.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "106-2017-nd-cp#3",
+   "slug": "106-2017-nd-cp",
+   "duong_dan": "wiki/sources/106-2017-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 106/2017/NĐ-CP — Sửa đổi, bổ sung Nghị định 67/2013/NĐ-CP về kinh doanh và nhập khẩu mẫu thuốc lá",
+   "muc": "Tình trạng hiệu lực",
+   "noi_dung": "| Mốc | Sự kiện |\n|---|---|\n| `27/06/2013` | Chính phủ ban hành nghị định gốc [[sources/67-2013-nd-cp|Nghị định 67/2013/NĐ-CP]] (hiệu lực `15/08/2013`) |\n| `14/09/2017` | Chính phủ ban hành **Nghị định `106/2017/NĐ-CP`** |\n| `01/11/2017` | **Có hiệu lực thi hành** (khoản 1 Điều 4); các Giấy phép mua bán sản phẩm thuốc lá cấp trước ngày này theo `67/2013/NĐ-CP` tiếp tục có hiệu lực đến hết thời hạn ghi trên giấy phép (Điều 3) |\n| `19/02/2019` | Thông tư `57/2018/TT-BCT` có hiệu lực hướng dẫn chi tiết thi hành `67/2013/NĐ-CP` và `106/2017/NĐ-CP` |\n| `2018 – 2020` | Một số điều kiện đầu tư kinh doanh trong lĩnh vực thuốc lá tiếp tục được đơn giản hóa bởi Nghị định `08-2018-nd-cp` và `17-2020-nd-cp` |",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "sua-doi",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "67/2013/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2013-08-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-67-2013-nd-cp-1016.htm"
+    },
+    {
+     "so_hieu": "106/2017/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2017-11-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-106-2017-nd-cp-24749.htm"
+    },
+    {
+     "so_hieu": "57/2018/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-02-19",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-dieu-hanh/-thong-tu-quy-dinh-chi-tiet-mot-so-dieu-cua-cac-nghi-dinh-li.html"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "106-2017-nd-cp#4",
+   "slug": "106-2017-nd-cp",
+   "duong_dan": "wiki/sources/106-2017-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 106/2017/NĐ-CP — Sửa đổi, bổ sung Nghị định 67/2013/NĐ-CP về kinh doanh và nhập khẩu mẫu thuốc lá",
+   "muc": "Cấu trúc (04 điều — 05 trang PDF Công báo)",
+   "noi_dung": "| Điều | Nội dung chính | Trang PDF |\n|---|---|---|\n| **Điều 1** | Sửa đổi, bổ sung **20 khoản** thuộc các Điều 3, 4, 8, 10, 26, 27, 28, 29, 31, 32, 45 và 49 của Nghị định `67/2013/NĐ-CP` | Trang 1–4 |\n| **Điều 2** | Bãi bỏ **07 điểm, khoản** của Nghị định `67/2013/NĐ-CP`: điểm a khoản 3 Điều 9; điểm e khoản 1, điểm e khoản 2, điểm c khoản 3 Điều 26; điểm g khoản 1, điểm g khoản 2 Điều 27; khoản 3 Điều 46 | Trang 4 |\n| **Điều 3** | Điều khoản chuyển tiếp đối với Giấy phép mua bán sản phẩm thuốc lá đã cấp theo `67/2013/NĐ-CP` | Trang 5 |\n| **Điều 4** | Hiệu lực thi hành từ `01/11/2017` và trách nhiệm hướng dẫn của Bộ trưởng Bộ Công Thương | Trang 5 |",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "sua-doi",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "67/2013/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2013-08-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-67-2013-nd-cp-1016.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "106-2017-nd-cp#5",
+   "slug": "106-2017-nd-cp",
+   "duong_dan": "wiki/sources/106-2017-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 106/2017/NĐ-CP — Sửa đổi, bổ sung Nghị định 67/2013/NĐ-CP về kinh doanh và nhập khẩu mẫu thuốc lá",
+   "muc": "Nội dung chi tiết các điểm sửa đổi, bổ sung và bãi bỏ > 1. Sửa đổi về nhập khẩu mẫu thuốc lá, xử lý thuốc lá nhập lậu & thuốc lá điện tử (khoản 17, 18, 19 Điều 1)",
+   "noi_dung": "- **Bổ sung thủ tục nhập khẩu thuốc lá để nghiên cứu sản xuất thử (khoản 17 Điều 1 bổ sung khoản 4 Điều 31 `67/2013/NĐ-CP`):**\n  > *\"4. Doanh nghiệp có Giấy phép sản xuất sản phẩm thuốc lá nhập khẩu thuốc lá vào Việt Nam để nghiên cứu sản xuất thử nộp 01 bộ hồ sơ trực tiếp, qua bưu chính hoặc qua mạng internet đến Bộ Công Thương bao gồm: Văn bản đề nghị xin nhập khẩu; Giấy tờ chứng minh nguồn gốc của số hàng mẫu nhập khẩu. Trong thời hạn 07 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ, Bộ Công Thương xem xét và có văn bản trả lời doanh nghiệp, trường hợp từ chối phải có văn bản nêu rõ lý do.\"*\n  - Quy định này cụ thể hóa trình tự, hồ sơ và thời hạn **07 ngày làm việc** cho định mức nhập mẫu phi thương mại tại khoản 3 Điều 31 `67/2013/NĐ-CP` (tối đa `500` bao thuốc lá điếu loại 20 điếu/bao hoặc `50` điếu xì gà mỗi lần).\n- **Tịch thu để tiêu hủy thuốc lá giả, thuốc lá nhập lậu (khoản 18 Điều 1 sửa khoản 1 Điều 32 `67/2013/NĐ-CP`):**\n  > *\"1. Thuốc lá giả, thuốc lá nhập lậu đều bị tịch thu để tiêu hủy, trường hợp đặc biệt do Thủ tướng Chính phủ quyết định.\"*\n  - Thay cơ chế cũ (vốn tách thuốc lá lậu xử lý theo quy định riêng) bằng nguyên tắc chung là **tịch thu để tiêu hủy** đối với cả thuốc lá giả và thuốc lá nhập lậu, trừ trường hợp đặc biệt do Thủ tướng Chính phủ quyết định.\n- **Đặt nền tảng nghiên cứu quản lý thuốc lá điện tử (khoản 19 Điều 1 bổ sung khoản 13 Điều 45 `67/2013/NĐ-CP`):**\n  - Giao Bộ Công Thương chủ trì, phối hợp với các bộ, cơ quan ngang bộ, tổ chức liên quan nghiên cứu xây dựng quy định phù hợp để quản lý các sản phẩm thuốc lá điện tử, trình Thủ tướng Chính phủ.",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "sua-doi",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "67/2013/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2013-08-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-67-2013-nd-cp-1016.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "106-2017-nd-cp#6",
+   "slug": "106-2017-nd-cp",
+   "duong_dan": "wiki/sources/106-2017-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 106/2017/NĐ-CP — Sửa đổi, bổ sung Nghị định 67/2013/NĐ-CP về kinh doanh và nhập khẩu mẫu thuốc lá",
+   "muc": "Nội dung chi tiết các điểm sửa đổi, bổ sung và bãi bỏ > 2. Chuẩn hóa khái niệm ngành nghề kinh doanh có điều kiện & chuỗi phân phối (khoản 1–5 Điều 1)",
+   "noi_dung": "- **Định nghĩa lại \"Sợi thuốc lá\" (khoản 1 Điều 1 sửa khoản 3 Điều 3):** Là *nguyên liệu* được chế biến từ lá thuốc lá sau khi đã qua các công đoạn thái thành sợi và được dùng để sản xuất sản phẩm thuốc lá (làm rõ bản chất là nguyên liệu sản xuất thay vì gọi chung là \"sản phẩm\" như bản 2013).\n- **Mở rộng luồng mua bán giữa phân phối – bán buôn – bán lẻ (khoản 2, 3, 4, 15, 16 Điều 1 sửa Điều 3 & Điều 29):**\n  - *Thương nhân phân phối* được mua sản phẩm thuốc lá trực tiếp từ Nhà cung cấp hoặc từ *thương nhân phân phối khác* để bán cho thương nhân bán buôn, thương nhân bán lẻ và bán tại điểm bán lẻ của mình trên địa bàn được cấp phép.\n  - *Thương nhân bán lẻ* được mua sản phẩm thuốc lá từ *cả thương nhân phân phối lẫn thương nhân bán buôn* (bản 2013 chỉ cho mua từ thương nhân bán buôn).\n  - Bổ sung khoản 15 Điều 3 định nghĩa chung *\"Thương nhân mua bán sản phẩm thuốc lá\"* gồm cả 03 cấp: phân phối, bán buôn, bán lẻ.\n- **Ngành, nghề đầu tư kinh doanh có điều kiện (khoản 5 Điều 1 sửa khoản 2 Điều 4):** Chuẩn hóa thuật ngữ theo Luật Đầu tư: *\"Kinh doanh thuốc lá là ngành, nghề đầu tư kinh doanh có điều kiện. Tổ chức, cá nhân sản xuất, mua bán sản phẩm thuốc lá; chế biến nguyên liệu thuốc lá, mua bán nguyên liệu thuốc lá và đầu tư trồng cây thuốc lá phải có giấy phép theo quy định.\"*",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "sua-doi",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "106-2017-nd-cp#7",
+   "slug": "106-2017-nd-cp",
+   "duong_dan": "wiki/sources/106-2017-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 106/2017/NĐ-CP — Sửa đổi, bổ sung Nghị định 67/2013/NĐ-CP về kinh doanh và nhập khẩu mẫu thuốc lá",
+   "muc": "Nội dung chi tiết các điểm sửa đổi, bổ sung và bãi bỏ > 3. Cắt giảm điều kiện, hồ sơ kinh doanh nguyên liệu và mua bán sản phẩm thuốc lá (khoản 6–14, 20 Điều 1 & Điều 2)",
+   "noi_dung": "| Điều khoản `67/2013/NĐ-CP` | Nội dung sửa đổi, bổ sung hoặc bãi bỏ tại `106/2017/NĐ-CP` | Căn cứ |\n|---|---|---|\n| **Điều 8, Điều 9, Điều 10** (vùng trồng & mua bán nguyên liệu) | Bổ sung bảng kê danh sách người trồng, địa điểm, diện tích có xác nhận của UBND cấp xã vào hồ sơ đầu tư trồng cây thuốc lá (khoản 7 Điều 8); **bãi bỏ yêu cầu phương tiện vận tải** đối với Giấy phép mua bán nguyên liệu thuốc lá (bãi bỏ điểm a khoản 3 Điều 9 và bỏ cụm \"phương tiện vận tải\" tại khoản 3 Điều 10) | Khoản 6, 7 Điều 1; khoản 1 Điều 2 |\n| **Điều 26, Điều 27** (điều kiện & hồ sơ phân phối, bán buôn, bán lẻ) | Giảm yêu cầu hệ thống phân phối của thương nhân phân phối từ tối thiểu 02 thương nhân bán buôn xuống **tối thiểu 01 thương nhân bán buôn** tại mỗi tỉnh trên địa bàn từ 02 tỉnh trở lên; chỉ yêu cầu *văn bản giới thiệu* ghi rõ địa bàn dự kiến kinh doanh (bỏ yêu cầu nộp kèm hợp đồng mua bán ngay ở bước xin phép); **bãi bỏ điều kiện về phương tiện vận tải** (tối thiểu 02 xe / 01 xe tải trọng từ 500kg trở lên tại điểm e khoản 1, 2 Điều 26 và điểm g khoản 1, 2 Điều 27); **bãi bỏ điều kiện diện tích điểm bán lẻ tối thiểu `03 m2`** (điểm c khoản 3 Điều 26) | Khoản 8–13 Điều 1; khoản 2–6 Điều 2 |\n| **Điều 28** (thẩm quyền, trình tự cấp phép) | Trong **15 ngày làm việc** kể từ khi nhận đủ hồ sơ hợp lệ, cơ quan có thẩm quyền xem xét, kiểm tra, thẩm định và cấp Giấy phép phân phối, bán buôn, bán lẻ sản phẩm thuốc lá | Khoản 14 Điều 1 |\n| **Điều 46, Điều 49** (trách nhiệm Bộ Tài chính & UBND cấp tỉnh) | Bãi bỏ khoản 3 Điều 46 (về ban hành quy định thu phí, lệ phí riêng để thực hiện thống nhất theo pháp luật về phí, lệ phí); bổ sung trách nhiệm UBND cấp tỉnh kiểm tra, giám sát cả việc *đầu tư trồng cây thuốc lá* trên địa bàn (khoản 3 Điều 49) | Khoản 20 Điều 1; khoản 7 Điều 2 |",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "sua-doi",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "67/2013/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2013-08-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-67-2013-nd-cp-1016.htm"
+    },
+    {
+     "so_hieu": "106/2017/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2017-11-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-106-2017-nd-cp-24749.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "106-2017-nd-cp#8",
+   "slug": "106-2017-nd-cp",
+   "duong_dan": "wiki/sources/106-2017-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 106/2017/NĐ-CP — Sửa đổi, bổ sung Nghị định 67/2013/NĐ-CP về kinh doanh và nhập khẩu mẫu thuốc lá",
+   "muc": "Nội dung chi tiết các điểm sửa đổi, bổ sung và bãi bỏ > 4. Điều khoản chuyển tiếp (Điều 3)",
+   "noi_dung": "- Giấy phép mua bán sản phẩm thuốc lá đã được cấp cho thương nhân theo [[sources/67-2013-nd-cp|Nghị định 67/2013/NĐ-CP]] trước ngày `01/11/2017` **vẫn tiếp tục duy trì hiệu lực cho đến khi hết thời hạn theo Giấy phép đã cấp**.",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "sua-doi",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "67/2013/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2013-08-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-67-2013-nd-cp-1016.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "106-2017-nd-cp#9",
+   "slug": "106-2017-nd-cp",
+   "duong_dan": "wiki/sources/106-2017-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 106/2017/NĐ-CP — Sửa đổi, bổ sung Nghị định 67/2013/NĐ-CP về kinh doanh và nhập khẩu mẫu thuốc lá",
+   "muc": "Căn cứ pháp lý",
+   "noi_dung": "- Luật Tổ chức Chính phủ ngày `19/06/2015` (văn bản căn cứ tại thời điểm ban hành năm 2017).\n- **Luật Phòng, chống tác hại của thuốc lá** ngày `18/06/2012` (chưa mở mục riêng trong `registry/van-ban/`).",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "sua-doi",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "106-2017-nd-cp#10",
+   "slug": "106-2017-nd-cp",
+   "duong_dan": "wiki/sources/106-2017-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 106/2017/NĐ-CP — Sửa đổi, bổ sung Nghị định 67/2013/NĐ-CP về kinh doanh và nhập khẩu mẫu thuốc lá",
+   "muc": "Liên kết",
+   "noi_dung": "### Summary & Concepts liên quan\n\n- [[concepts/nhap-khau-thuoc-la]] — Thủ tục nhập khẩu thuốc lá điếu, xì gà và cơ chế thương mại nhà nước\n- [[concepts/xi-ga]] — Quản lý chuyên ngành mặt hàng xì gà nhập khẩu\n- [[concepts/kiem-tra-chuyen-nganh]] — Quản lý chuyên ngành và giấy phép Bộ Công Thương\n- [[concepts/doc-tinh-trang-hieu-luc]] — Cách tra cứu hiệu lực văn bản sửa đổi, bổ sung và điều khoản chuyển tiếp\n\n### Related sources\n\n- [[sources/67-2013-nd-cp]] — Nghị định gốc `67/2013/NĐ-CP` được sửa đổi, bổ sung bởi Nghị định `106/2017/NĐ-CP`\n- `57/2018/TT-BCT` — Thông tư của Bộ Công Thương quy định chi tiết thi hành `67/2013/NĐ-CP` và `106/2017/NĐ-CP` (đã có trong `registry/van-ban/57-2018-tt-bct.yaml`)\n- [[sources/37-2013-tt-bct]] & [[sources/07-2026-tt-bct]] — Thông tư hướng dẫn nhập khẩu thuốc lá điếu, xì gà theo cơ chế thương mại nhà nước",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "sua-doi",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "67/2013/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2013-08-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-67-2013-nd-cp-1016.htm"
+    },
+    {
+     "so_hieu": "106/2017/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2017-11-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-106-2017-nd-cp-24749.htm"
+    },
+    {
+     "so_hieu": "57/2018/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-02-19",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-dieu-hanh/-thong-tu-quy-dinh-chi-tiet-mot-so-dieu-cua-cac-nghi-dinh-li.html"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "106-2017-nd-cp#11",
+   "slug": "106-2017-nd-cp",
+   "duong_dan": "wiki/sources/106-2017-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 106/2017/NĐ-CP — Sửa đổi, bổ sung Nghị định 67/2013/NĐ-CP về kinh doanh và nhập khẩu mẫu thuốc lá",
+   "muc": "Open questions",
+   "noi_dung": "- Đối chiếu chi tiết phạm vi các điểm của `106/2017/NĐ-CP` tiếp tục được sửa đổi/bãi bỏ bởi Nghị định `08-2018-nd-cp` và `17-2020-nd-cp` khi nạp hai nghị định cắt giảm điều kiện kinh doanh này vào `registry/van-ban/`.",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "sua-doi",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "106/2017/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2017-11-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-106-2017-nd-cp-24749.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "106-2017-nd-cp#12",
+   "slug": "106-2017-nd-cp",
+   "duong_dan": "wiki/sources/106-2017-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 106/2017/NĐ-CP — Sửa đổi, bổ sung Nghị định 67/2013/NĐ-CP về kinh doanh và nhập khẩu mẫu thuốc lá",
+   "muc": "Notes",
+   "noi_dung": "- Đã đọc và đối chiếu nguyên văn toàn bộ 04 điều trên 05 trang PDF Công báo số `721 + 722` ngày `30/09/2017` (`raw/download/congbaocdn.chinhphu.vn/106-2017-nd-cp.pdf`, `SHA-256: ce4d3527bd1bf931ea6c73bf670e34caadbd81b2e23300429bdce6da091c3e50`, ký số Văn phòng Chính phủ ngày `02/10/2017`) và `data/dieu-khoan-day-du/106-2017-nd-cp.dieu.jsonl` (22 dòng điều/khoản).",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "sua-doi",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "107-2016-qh13#1",
    "slug": "107-2016-qh13",
    "duong_dan": "wiki/sources/107-2016-qh13.md",
@@ -63966,6 +64385,568 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "125-2020-nd-cp#1",
+   "slug": "125-2020-nd-cp",
+   "duong_dan": "wiki/sources/125-2020-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 125/2020/NĐ-CP — Xử phạt vi phạm hành chính về thuế, hóa đơn (đã sửa đổi bởi 102/2021/NĐ-CP và 310-2025-nd-cp)",
+   "muc": "Summary",
+   "noi_dung": "**Nghị định 125/2020/NĐ-CP** do Chính phủ ban hành ngày **19/10/2020**, có hiệu lực thi hành từ ngày **05/12/2020** (khoản 1 Điều 44), quy định toàn diện về hành vi vi phạm hành chính, hình thức xử phạt, mức xử phạt, biện pháp khắc phục hậu quả, thẩm quyền lập biên bản, thẩm quyền xử phạt và một số thủ tục xử phạt vi phạm hành chính về **thuế và hóa đơn**.\n\nVăn bản gồm **05 chương, 44 điều** (kèm Phụ lục biểu mẫu), hiện đang **còn hiệu lực (`CON_HIEU_LUC`)** sau hai lần sửa đổi, bổ sung lớn: **(1)** **Nghị định `102/2021/NĐ-CP`** ([[sources/102-2021-nd-cp]], hiệu lực từ `01/01/2022` — nâng thời hiệu xử phạt hóa đơn lên `02` năm và bổ sung hành vi lập hóa đơn thiếu nội dung bắt buộc); và **(2)** **Nghị định `310-2025-nd-cp`** ban hành ngày `02/12/2025`, hiệu lực từ ngày **`16/01/2026`** (`vanban.chinhphu.vn` `docid=216102`, `310-cp.signed.pdf` — chuyển Điều 24 sang **biểu phạt lũy tiến theo số lượng hóa đơn vi phạm** lên tới `50 – 70 triệu đồng` cho lập sai thời điểm và `60 – 80 triệu đồng` cho không lập hóa đơn, bãi bỏ các điều khoản hóa đơn đặt in cũ và cập nhật thẩm quyền xử phạt theo mô hình cơ quan Thuế mới). Về ranh giới nghiệp vụ hải quan – thuế, khoản 1 Điều 1 xác định rõ Nghị định này **không áp dụng đối với vi phạm hành chính về thuế đối với hàng hóa xuất khẩu, nhập khẩu do cơ quan hải quan quản lý thu** (nhóm vi phạm đó xử phạt theo [[sources/169-2026-nd-cp|Nghị định 169/2026/NĐ-CP]], thay thế [[sources/128-2020-nd-cp|Nghị định 128/2020/NĐ-CP]] đã hết hiệu lực từ `01/07/2026`); tuy nhiên, doanh nghiệp XNK chịu sự điều chỉnh trực tiếp của `125/2020/NĐ-CP` đối với nghĩa vụ **hóa đơn điện tử** (`123/2020/NĐ-CP`), **khai/quyết toán thuế nội địa, hoàn thuế GTGT hàng xuất khẩu, thuế tối thiểu toàn cầu và hồ sơ giao dịch liên kết** do cơ quan Thuế quản lý.",
+   "tags": [
+    "nghi-dinh",
+    "btc",
+    "xu-phat",
+    "thue-xk-nk",
+    "hoa-don",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "125/2020/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2020-12-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-125-2020-nd-cp-32305.htm"
+    },
+    {
+     "so_hieu": "102/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2021-nd-cp-34839.htm"
+    },
+    {
+     "so_hieu": "169/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3244&aid=217408&cid=5277"
+    },
+    {
+     "so_hieu": "128/2020/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-12-10",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "169/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=201401&pageid=27160"
+    },
+    {
+     "so_hieu": "123/2020/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=201365"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "125-2020-nd-cp#2",
+   "slug": "125-2020-nd-cp",
+   "duong_dan": "wiki/sources/125-2020-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 125/2020/NĐ-CP — Xử phạt vi phạm hành chính về thuế, hóa đơn (đã sửa đổi bởi 102/2021/NĐ-CP và 310-2025-nd-cp)",
+   "muc": "Metadata",
+   "noi_dung": "| Thuộc tính | Giá trị theo sổ đăng ký & nguồn bậc A (`125-2020-nd-cp.pdf`, `102/2021/NĐ-CP`, `310-cp.signed.pdf`) |\n|---|---|\n| **Số hiệu** | `125/2020/NĐ-CP` |\n| **Loại văn bản** | Nghị định (`NGHI_DINH`) |\n| **Cơ quan ban hành** | Chính phủ (`CP`, theo đề nghị của Bộ trưởng Bộ Tài chính) |\n| **Ngày ban hành** | `2020-10-19` (`19/10/2020`) |\n| **Hiệu lực từ** | `2020-12-05` (`05/12/2020`, khoản 1 Điều 44) |\n| **Tình trạng hiện hành** | `CON_HIEU_LUC` — đã sửa đổi, bổ sung bởi [[sources/102-2021-nd-cp|Nghị định 102/2021/NĐ-CP]] (từ `01/01/2022`) và Nghị định `310-2025-nd-cp` ngày `02/12/2025` (từ `16/01/2026`, chưa mở mục riêng trong `registry/van-ban/`) |\n| **Văn bản bị bãi bỏ** | Chương I & III Nghị định `129-2013-nd-cp`; một số điều của `109-2013-nd-cp`, `49-2016-nd-cp`, `166-2013-tt-btc`, `10-2014-tt-btc`, `176-2016-tt-btc` (khoản 3 Điều 44) |\n| **Mức xác minh** | `NGUON_A` (`hieu_luc_da_doi_chieu: true`) — PDF Công báo số `1015 + 1016` & `1017 + 1018` (`SHA-256: 77c1ed9f7d0d864041105226949e27da6f7aa4351c6466719aaef50310446319`), `vanban.chinhphu.vn` (`docid=201364`), đối chiếu `102/2021/NĐ-CP` và `310-cp.signed.pdf` (`docid=216102`) |",
+   "tags": [
+    "nghi-dinh",
+    "btc",
+    "xu-phat",
+    "thue-xk-nk",
+    "hoa-don",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "102/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2021-nd-cp-34839.htm"
+    },
+    {
+     "so_hieu": "125/2020/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2020-12-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-125-2020-nd-cp-32305.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "125-2020-nd-cp#3",
+   "slug": "125-2020-nd-cp",
+   "duong_dan": "wiki/sources/125-2020-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 125/2020/NĐ-CP — Xử phạt vi phạm hành chính về thuế, hóa đơn (đã sửa đổi bởi 102/2021/NĐ-CP và 310-2025-nd-cp)",
+   "muc": "Tình trạng hiệu lực",
+   "noi_dung": "| Mốc | Sự kiện |\n|---|---|\n| `19/10/2020` | Chính phủ ban hành **Nghị định `125/2020/NĐ-CP`** (cùng ngày với `123/2020/NĐ-CP` về hóa đơn, chứng từ và `128/2020/NĐ-CP` về xử phạt hải quan) |\n| `05/12/2020` | **Có hiệu lực thi hành** (khoản 1 Điều 44) |\n| `01/01/2022` | **Nghị định `102/2021/NĐ-CP`** ([[sources/102-2021-nd-cp]], ban hành `16/11/2021`) có hiệu lực: sửa điểm a khoản 1 Điều 8 (nâng thời hiệu xử phạt hóa đơn từ `01` năm lên **`02` năm**), bãi bỏ khoản 3 Điều 8, sửa khoản 2 Điều 22, bổ sung điểm h khoản 4 Điều 24, sửa khoản 3–4 Điều 26, điểm b khoản 2 Điều 42 và Điều 43 (miễn, giảm tiền phạt) |\n| **`16/01/2026`** | **Nghị định `310-2025-nd-cp`** (ban hành `02/12/2025`, Phó Thủ tướng Hồ Đức Phớc ký, `docid=216102`) có hiệu lực: sửa đổi, bổ sung **23 khoản** tại các Điều 2, 3, 5, 6, 7, 8, 9, 10, 11, 13, 16, 19, 22, **24**, 25, 26, 27, 31, 32, 33, 36, 37, 41; đồng thời **bãi bỏ** khoản 2 Điều 7, điểm b khoản 1 Điều 16, các Điều 20, 21, 23 (và khoản 1, điểm a khoản 3 Điều 22 về hóa đơn đặt in), khoản 1, điểm a khoản 4, khoản 5 Điều 24, khoản 2 Điều 28, khoản 2 Điều 32, điểm d khoản 2 Điều 33, Điều 34, khoản 2 Điều 35 và các biểu mẫu Phụ lục (trừ Mẫu `01A/BB`) |\n| `01/07/2026` | Luật Quản lý thuế số `108/2025/QH15` ([[sources/108-2025-qh15]]) có hiệu lực thay thế Luật Quản lý thuế `38/2019/QH14` ([[sources/38-2019-qh14]] — đã hết hiệu lực); Nghị định `125/2020/NĐ-CP` (đã sửa bởi `102/2021/NĐ-CP` và `310-2025-nd-cp`) tiếp tục còn hiệu lực thi hành |",
+   "tags": [
+    "nghi-dinh",
+    "btc",
+    "xu-phat",
+    "thue-xk-nk",
+    "hoa-don",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "125/2020/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2020-12-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-125-2020-nd-cp-32305.htm"
+    },
+    {
+     "so_hieu": "123/2020/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=201365"
+    },
+    {
+     "so_hieu": "128/2020/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-12-10",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "169/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=201401&pageid=27160"
+    },
+    {
+     "so_hieu": "102/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2021-nd-cp-34839.htm"
+    },
+    {
+     "so_hieu": "108/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=216541"
+    },
+    {
+     "so_hieu": "38/2019/QH14",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "108/2025/QH15"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=197312&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "125-2020-nd-cp#4",
+   "slug": "125-2020-nd-cp",
+   "duong_dan": "wiki/sources/125-2020-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 125/2020/NĐ-CP — Xử phạt vi phạm hành chính về thuế, hóa đơn (đã sửa đổi bởi 102/2021/NĐ-CP và 310-2025-nd-cp)",
+   "muc": "Cấu trúc (05 chương, 44 điều — cập nhật sau `102/2021/NĐ-CP` & `310-2025-nd-cp`)",
+   "noi_dung": "| Chương | Nội dung chính | Phạm vi điều |\n|---|---|---|\n| **Chương I** | Quy định chung: phạm vi điều chỉnh & loại trừ thuế hàng XNK do Hải quan thu (Điều 1); giải thích từ ngữ & sự kiện bất khả kháng (Điều 2); đối tượng bị xử phạt gồm cả đơn vị hợp thành thuế tối thiểu toàn cầu (Điều 3); hóa đơn không hợp pháp / sử dụng không hợp pháp hóa đơn (Điều 4); nguyên tắc xử phạt & gộp hành vi theo ngày / theo số lượng hóa đơn (Điều 5); quy mô lớn (Điều 6); hình thức xử phạt & quy tắc tính tiền phạt `±10%` / `>= 02` tình tiết (Điều 7); thời hiệu `02` năm / `05` năm & truy thu `10` năm (Điều 8); `05` nhóm không xử phạt (Điều 9) | Điều 1 – Điều 9 |\n| **Chương II** | Hành vi vi phạm hành chính về **thuế**, hình thức xử phạt và biện pháp khắc phục hậu quả — Mục 1 đối với người nộp thuế (Điều 10–17, gồm bổ sung nghĩa vụ theo Nghị quyết `107-2023-qh15` tại Điều 10) và Mục 2 đối với ngân hàng thương mại, người bảo lãnh, tổ chức/cá nhân liên quan (Điều 18–19, tách 03 bậc phạt tại Điều 19) | Điều 10 – Điều 19 |\n| **Chương III** | Hành vi vi phạm hành chính về **hóa đơn** (các Điều 20, 21, 23 về hóa đơn đặt in/phát hành cũ đã được **bãi bỏ** từ `16/01/2026`; còn hiệu lực các quy định về cho/bán hóa đơn Điều 22, **biểu phạt lũy tiến lập hóa đơn sai thời điểm & không lập hóa đơn Điều 24**, mất/cháy/hỏng Điều 25–26, tiêu hủy Điều 27, sử dụng hóa đơn không hợp pháp Điều 28, thông báo/báo cáo Điều 29, chuyển dữ liệu HĐĐT Điều 30, cung cấp giải pháp HĐĐT Điều 31) | Điều 20 – Điều 31 *(bãi bỏ Điều 20, 21, 23)* |\n| **Chương IV** | Thẩm quyền xử phạt theo cơ cấu mới (Công chức Thuế, Trưởng Thuế cơ sở, Chi cục trưởng Chi cục Thuế / Trưởng Thuế tỉnh, thành phố, Cục trưởng Cục Thuế tại Điều 32; Chủ tịch UBND cấp xã, cấp tỉnh tại Điều 33; **bãi bỏ Điều 34** thẩm quyền Thanh tra) và thủ tục lập biên bản điện tử `03` ngày làm việc (Điều 36), giải trình (Điều 37), miễn giảm tiền phạt (Điều 43) | Điều 32 – Điều 43 *(bãi bỏ Điều 34)* |\n| **Chương V** | Điều khoản thi hành (Điều 44) và Phụ lục biểu mẫu (từ `16/01/2026` chỉ giữ Mẫu biên bản `01A/BB`, các mẫu khác áp dụng theo Nghị định hướng dẫn Luật Xử lý VPHC kèm ghi mã số thuế và biện pháp khắc phục hậu quả) | Điều 44 & Phụ lục |",
+   "tags": [
+    "nghi-dinh",
+    "btc",
+    "xu-phat",
+    "thue-xk-nk",
+    "hoa-don",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "102/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2021-nd-cp-34839.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "125-2020-nd-cp#5",
+   "slug": "125-2020-nd-cp",
+   "duong_dan": "wiki/sources/125-2020-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 125/2020/NĐ-CP — Xử phạt vi phạm hành chính về thuế, hóa đơn (đã sửa đổi bởi 102/2021/NĐ-CP và 310-2025-nd-cp)",
+   "muc": "Nội dung trọng tâm hiện hành đối với Doanh nghiệp Xuất nhập khẩu, Kế toán Thuế & Hóa đơn > 1. Ranh giới áp dụng giữa Cơ quan Thuế và Cơ quan Hải quan (khoản 1 Điều 1)",
+   "noi_dung": "- **Không áp dụng đối với:**\n  1. Vi phạm hành chính về phí, lệ phí;\n  2. **Vi phạm hành chính về thuế đối với hàng hóa xuất khẩu, nhập khẩu do cơ quan hải quan quản lý thu** — mảng khai sai mã HS, trị giá hải quan, xuất xứ, thuế suất khâu xuất nhập khẩu thuộc phạm vi [[sources/169-2026-nd-cp|Nghị định 169/2026/NĐ-CP]] (thay thế [[sources/128-2020-nd-cp|Nghị định 128/2020/NĐ-CP]] đã hết hiệu lực từ `01/07/2026`);\n  3. Vi phạm thủ tục đăng ký thuế, thông báo tạm ngừng/tiếp tục kinh doanh trước thời hạn thực hiện liên thông cùng đăng ký doanh nghiệp, hợp tác xã, đăng ký kinh doanh.\n- **Áp dụng trực tiếp đối với doanh nghiệp XNK ở khâu nội địa & hậu kiểm thuế:** Lập và chuyển dữ liệu **hóa đơn điện tử** (`123/2020/NĐ-CP`) cho hàng xuất khẩu / bán nội địa / hàng mẫu / khuyến mại; hạch toán hóa đơn đầu vào phục vụ **hoàn thuế GTGT hàng xuất khẩu**; nộp hồ sơ khai thuế, quyết toán thuế TNDN, **phụ lục giao dịch liên kết** và kê khai thuế TNDN bổ sung theo quy định chống xói mòn cơ sở thuế toàn cầu (`107-2023-qh15`).",
+   "tags": [
+    "nghi-dinh",
+    "btc",
+    "xu-phat",
+    "thue-xk-nk",
+    "hoa-don",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "169/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3244&aid=217408&cid=5277"
+    },
+    {
+     "so_hieu": "128/2020/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-12-10",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "169/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=201401&pageid=27160"
+    },
+    {
+     "so_hieu": "123/2020/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=201365"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "125-2020-nd-cp#6",
+   "slug": "125-2020-nd-cp",
+   "duong_dan": "wiki/sources/125-2020-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 125/2020/NĐ-CP — Xử phạt vi phạm hành chính về thuế, hóa đơn (đã sửa đổi bởi 102/2021/NĐ-CP và 310-2025-nd-cp)",
+   "muc": "Nội dung trọng tâm hiện hành đối với Doanh nghiệp Xuất nhập khẩu, Kế toán Thuế & Hóa đơn > 2. Khái niệm mới, Nguyên tắc gộp hành vi, Quy tắc tính phạt & Thời hiệu Chương I (Điều 2 – Điều 9, cập nhật `310-2025-nd-cp`)",
+   "noi_dung": "- **Làm rõ VPHC về thuế, sự kiện bất khả kháng & đối tượng thuế tối thiểu toàn cầu (Điều 2, Điều 3 — sửa bởi khoản 1, 2 Điều 1 `310-2025-nd-cp`):**\n  - Khoản 1 Điều 2 làm rõ phạm vi các khoản thu khác thuộc NSNN do cơ quan quản lý thuế quản lý thu (gồm cả các khoản thu theo pháp luật về quản lý và đầu tư vốn nhà nước tại doanh nghiệp).\n  - **Khoản 10 Điều 2 (mới):** Định nghĩa *các trường hợp bất khả kháng* gồm thiên tai, thảm họa, dịch bệnh, hỏa hoạn, tai nạn bất ngờ, chiến tranh, bạo loạn, đình công hoặc sự kiện khách quan không thể lường trước và người nộp thuế không thể khắc phục được dù đã áp dụng mọi biện pháp cần thiết và khả năng cho phép.\n  - **Điểm a khoản 1 Điều 3 (sửa đổi):** Bổ sung đối tượng bị xử phạt là *đơn vị hợp thành chịu trách nhiệm kê khai* và *đơn vị hợp thành được Tập đoàn giao trách nhiệm gửi thông báo/danh sách* thuộc đối tượng áp dụng Nghị quyết `107-2023-qh15` về thuế tối thiểu toàn cầu.\n- **Phân biệt sử dụng hóa đơn không hợp pháp vs sử dụng không hợp pháp hóa đơn (Điều 4):** Hóa đơn giả, hết giá trị, chưa có mã cơ quan thuế, hoặc mua của bên bán đã bỏ địa chỉ kinh doanh thuộc *hóa đơn không hợp pháp* (khoản 1); hóa đơn khống, sai lệch giá trị thực tế, quay vòng khi vận chuyển hoặc mượn hóa đơn đơn vị khác thuộc *sử dụng không hợp pháp hóa đơn* (khoản 2).\n- **Nguyên tắc gộp hành vi mới từ `16/01/2026` — giảm gánh nặng phạt chồng (khoản 3 Điều 5 — sửa bởi khoản 3 Điều 1 `310-2025-nd-cp`):**\n  - **Gộp theo \"cùng một ngày\" và bỏ tình tiết tăng nặng vi phạm nhiều lần (điểm a, b, c khoản 3 Điều 5):** Cùng **một ngày** người nộp thuế khai sai một/nhiều chỉ tiêu thủ tục thuế trên các hồ sơ thuế, chậm nộp nhiều hồ sơ khai thuế của cùng một sắc thuế (trừ hồ sơ trốn thuế tách riêng), hoặc chậm nộp nhiều thông báo/báo cáo hóa đơn cùng loại thì **chỉ bị xử phạt về 01 hành vi có khung phạt tiền cao nhất** (không còn cộng thêm tình tiết tăng nặng vi phạm nhiều lần như bản trước `16/01/2026`).\n  - **Gộp nhiều hóa đơn sai thời điểm / không lập hóa đơn trong một vụ việc (điểm đ, e khoản 3 Điều 5 — mới):** Thực hiện nhiều hành vi **lập hóa đơn không đúng thời điểm** (hoặc nhiều hành vi **không lập hóa đơn**), còn thời hiệu và bị xử phạt trong **một vụ việc VPHC** thì **chỉ bị xử phạt về 01 hành vi** với khung tiền phạt tương ứng **tổng số lượng hóa đơn vi phạm** tại khoản 2 (hoặc khoản 3) Điều 24.\n  - **Gộp nhiều chỉ tiêu khai sai trên cùng một hồ sơ thuế (điểm g khoản 3 Điều 5 — mới):** Khai sai nhiều chỉ tiêu trên một hồ sơ thuế thuộc thủ tục thuế chỉ phạt 01 hành vi khung cao nhất; nếu vừa có chỉ tiêu thuộc thủ tục thuế vừa thuộc Điều 16 (khai sai 20%) hoặc Điều 17 (trốn thuế) thì **chỉ xử phạt 01 hành vi theo Điều 16 hoặc Điều 17**. Hành vi hóa đơn không hợp pháp đã xử phạt theo Điều 16, 17 thì không phạt trùng theo Điều 28 (điểm d khoản 3 Điều 5).\n- **Thu hẹp phạm vi tình tiết tăng nặng \"vi phạm có quy mô lớn\" (khoản 2 Điều 6 — sửa bởi khoản 4 Điều 1 `310-2025-nd-cp`):** Chỉ xác định là quy mô lớn trong 02 trường hợp: **(a)** thực hiện 01 hành vi về hóa đơn từ **`10` số hóa đơn trở lên** đối với các hành vi tại **khoản 2 Điều 22, Điều 26 và Điều 27**; hoặc **(b)** thực hiện 01 hành vi trốn thuế (Điều 17) từ **`100.000.000 đồng` trở lên** đối với trường hợp cơ quan tố tụng chuyển hồ sơ để xử phạt VPHC theo Điều 63 Luật Xử lý VPHC.\n- **Nguyên tắc tính tiền phạt theo tình tiết giảm nhẹ / tăng nặng (khoản 4 Điều 7 — sửa bởi khoản 5 Điều 1 `310-2025-nd-cp`):**\n  - Khung tiền phạt thủ tục thuế và hóa đơn là mức áp dụng đối với **tổ chức**; cá nhân, hộ gia đình, hộ kinh doanh bằng **`1/2`** mức của tổ chức (trừ Điều 16, 17, 18). Bãi bỏ hình phạt bổ sung đình chỉ hoạt động in hóa đơn (bãi bỏ khoản 2 Điều 7).\n  - Mức phạt cụ thể bằng **mức trung bình khung**; có `01` tình tiết giảm nhẹ giảm **`10%`**, có `01` tình tiết tăng nặng tăng **`10%`** mức trung bình khung; **nếu có từ `02` tình tiết giảm nhẹ trở lên thì áp dụng ngay mức tối thiểu của khung tiền phạt; nếu có từ `02` tình tiết tăng nặng trở lên thì áp dụng ngay mức tối đa của khung tiền phạt** (điểm d khoản 4 Điều 7 mới).\n- **Thời hiệu xử phạt & thời hạn truy thu (Điều 8, cập nhật `102/2021/NĐ-CP` & `310-2025-nd-cp`):**\n  - VPHC về **hóa đơn**: **`02 năm`** (nâng từ `01` năm lên `02` năm bởi `102/2021/NĐ-CP`; khoản 6 Điều 1 `310-2025-nd-cp` cập nhật danh mục hành vi *đang thực hiện* tính thời hiệu từ ngày phát hiện gồm: khoản 3 Điều 24; điểm b khoản 3 Điều 25; điểm b khoản 2 và điểm b khoản 3 Điều 27; điểm b khoản 5 Điều 29; điểm b khoản 3 Điều 30).\n  - VPHC về **thủ tục thuế**: **`02 năm`** (làm rõ hành vi không thông báo / không nộp hồ sơ tại điểm c, d khoản 2, điểm b khoản 4 Điều 10; điểm b khoản 5 Điều 11; điểm c, d khoản 4 Điều 13 là *hành vi đang thực hiện*, tính từ ngày phát hiện).\n  - Hành vi **khai sai thiếu thuế / tăng miễn, giảm, hoàn** hoặc **trốn thuế**: **`05 năm`** (không nộp hồ sơ đăng ký thuế / không nộp hồ sơ khai thuế tại điểm a khoản 1 Điều 17 là *hành vi đang thực hiện*, tính từ ngày phát hiện).\n  - **Thời hạn truy thu thuế:** **`10 năm` trở về trước** kể từ ngày phát hiện (không đăng ký thuế thì truy thu toàn bộ thời gian trở về trước — khoản 6 Điều 8).\n- **Năm trường hợp không xử phạt (Điều 9, cập nhật khoản 7 Điều 1 `310-2025-nd-cp`):** Gồm sự cố kỹ thuật Cổng TTĐT; thực hiện theo văn bản hướng dẫn của cơ quan thuế; **tự giác khai bổ sung và nộp đủ tiền thuế trước thời điểm cơ quan thuế công bố quyết định kiểm tra thuế, cơ quan có thẩm quyền khác công bố quyết định thanh tra, kiểm tra tại trụ sở hoặc trước khi bị phát hiện** (khoản 3 Điều 9 sửa đổi); quyết toán TNCN chậm có hoàn thuế / hộ kinh doanh ấn định thuế; trong thời gian được gia hạn nộp hồ sơ khai thuế.",
+   "tags": [
+    "nghi-dinh",
+    "btc",
+    "xu-phat",
+    "thue-xk-nk",
+    "hoa-don",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "102/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2021-nd-cp-34839.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "125-2020-nd-cp#7",
+   "slug": "125-2020-nd-cp",
+   "duong_dan": "wiki/sources/125-2020-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 125/2020/NĐ-CP — Xử phạt vi phạm hành chính về thuế, hóa đơn (đã sửa đổi bởi 102/2021/NĐ-CP và 310-2025-nd-cp)",
+   "muc": "Nội dung trọng tâm hiện hành đối với Doanh nghiệp Xuất nhập khẩu, Kế toán Thuế & Hóa đơn > 3. Bảng tra nhanh mức phạt đối với Tổ chức về Thuế (Chương II, Điều 10 – Điều 19, cập nhật `310-2025-nd-cp`)",
+   "noi_dung": "| Điều | Nhóm hành vi vi phạm chính | Mức phạt tiền (đối với Tổ chức) & Khắc phục hậu quả |\n|---|---|---|\n| **Điều 10 – 11** | Quá hạn đăng ký thuế, tạm ngừng/tiếp tục kinh doanh; **quá hạn/không nộp thông báo đơn vị hợp thành chịu trách nhiệm kê khai và danh sách đơn vị hợp thành theo `107-2023-qh15`** (Điều 10 sửa đổi); chậm/không thông báo thay đổi thông tin đăng ký thuế (Điều 11) | Cảnh cáo → **`500.000 – 10.000.000 đồng`** (không thông báo đơn vị hợp thành `107-2023-qh15` phạt `1 – 2 triệu` và buộc nộp thông báo; miễn phạt Điều 11 khi thay đổi theo **thẻ căn cước, căn cước điện tử** hoặc không thông báo/chậm thông báo địa chỉ do thay đổi địa giới hành chính) |\n| **Điều 12** | Khai sai, khai không đầy đủ nội dung hồ sơ thuế **không dẫn đến thiếu thuế / không tăng miễn, giảm, hoàn** | **`500.000 – 2.500.000 đồng`** (không liên quan xác định nghĩa vụ thuế); **`5.000.000 – 8.000.000 đồng`** (liên quan nghĩa vụ thuế, hoặc thuộc khoản 3 Điều 16 / khoản 7 Điều 17) |\n| **Điều 13** | Chậm nộp hồ sơ khai thuế | Cảnh cáo (`1–5` ngày có giảm nhẹ); `1–30` ngày: **`2 – 5 triệu`**; `31–60` ngày: **`5 – 8 triệu`**; `61–90` ngày, `>= 91` ngày / không nộp không phát sinh thuế, hoặc **không nộp phụ lục giao dịch liên kết**: **`8 – 15 triệu`**; trên `90` ngày có phát sinh thuế nhưng đã nộp đủ thuế & tiền chậm nộp trước khi công bố quyết định kiểm tra/thanh tra hoặc lập biên bản: **`15 – 25 triệu`** (trần không vượt số thuế phát sinh trên hồ sơ hoặc tổng số thuế phát sinh các hồ sơ gộp theo điểm b khoản 3 Điều 5, nhưng không thấp hơn `11,5 triệu`) |\n| **Điều 14 – 15** | Vi phạm cung cấp thông tin xác định nghĩa vụ thuế; không chấp hành quyết định kiểm tra, thanh tra, cưỡng chế, niêm phong | **`2.000.000 – 10.000.000 đồng`** + buộc cung cấp thông tin, tài liệu, sổ kế toán |\n| **Điều 16** | **Khai sai dẫn đến thiếu thuế phải nộp hoặc tăng thuế được miễn, giảm, hoàn** *(từ `16/01/2026` đã bãi bỏ điểm b khoản 1; sửa điểm c khoản 1 khi lập biên bản VPHC trốn thuế lần đầu nhưng đã khai bổ sung và nộp đủ trước khi ra quyết định xử phạt)* | Phạt **`20%`** số tiền thuế khai thiếu hoặc số tiền thuế được miễn, giảm, hoàn cao hơn quy định + buộc nộp đủ thuế thiếu, tiền chậm nộp và điều chỉnh số lỗ/GTGT khấu trừ |\n| **Điều 17** | **Trốn thuế** | Phạt **`1 lần`** (`>= 01` giảm nhẹ); **`1,5 lần`** (không tăng/giảm nhẹ); **`2 lần`** (`01` tăng nặng); **`2,5 lần`** (`02` tăng nặng); **`3 lần`** (`>= 03` tăng nặng) số tiền thuế trốn + buộc nộp đủ thuế trốn |\n| **Điều 18 – 19** | Ngân hàng thương mại không trích chuyển tiền cưỡng chế (Điều 18); **tổ chức, cá nhân liên quan** (Điều 19 — sửa toàn bộ thành **03 bậc** bởi khoản 12 Điều 1 `310-2025-nd-cp`) | Ngân hàng: phạt tương ứng số tiền không trích chuyển. Tổ chức liên quan (Điều 19): **(1) `2 – 6 triệu`** (cung cấp thông tin quá hạn `>= 05` ngày); **(2) `6 – 10 triệu`** (**cung cấp không chính xác** thông tin tài sản, nghĩa vụ thuế, tài khoản tại TCTD/KBNN/chi nhánh NH nước ngoài, tiền lương/thu nhập); **(3) `10 – 16 triệu`** (**không cung cấp** thông tin trên, hoặc thông đồng, bao che trốn thuế) |",
+   "tags": [
+    "nghi-dinh",
+    "btc",
+    "xu-phat",
+    "thue-xk-nk",
+    "hoa-don",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "125-2020-nd-cp#8",
+   "slug": "125-2020-nd-cp",
+   "duong_dan": "wiki/sources/125-2020-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 125/2020/NĐ-CP — Xử phạt vi phạm hành chính về thuế, hóa đơn (đã sửa đổi bởi 102/2021/NĐ-CP và 310-2025-nd-cp)",
+   "muc": "Nội dung trọng tâm hiện hành đối với Doanh nghiệp Xuất nhập khẩu, Kế toán Thuế & Hóa đơn > 4. Biểu phạt hiện hành về Hóa đơn (Chương III, Điều 22 – Điều 31, cập nhật `310-2025-nd-cp` từ `16/01/2026`)",
+   "noi_dung": "> **Thay đổi cốt lõi từ `16/01/2026` (khoản 14 Điều 1 & khoản 2 Điều 2 `310-2025-nd-cp`):** Bãi bỏ hoàn toàn các quy định cũ về hóa đơn đặt in (Điều 20, 21, 23; khoản 1 Điều 22) và bãi bỏ mức phạt cố định cũ tại khoản 1, điểm a khoản 4, khoản 5 Điều 24; chuyển hành vi **lập hóa đơn không đúng thời điểm (khoản 2 Điều 24)** và **không lập hóa đơn (khoản 3 Điều 24)** sang **biểu phạt lũy tiến theo số lượng hóa đơn vi phạm**, tách riêng **Nhóm KM/Mẫu/Biếu tặng** *(hàng khuyến mại, quảng cáo, hàng mẫu; cho, biếu, tặng, trao đổi, trả thay lương và tiêu dùng nội bộ trừ luân chuyển nội bộ tiếp tục sản xuất; xuất hàng cho vay, cho mượn hoặc hoàn trả hàng hóa)* và **Nhóm Bán hàng/Dịch vụ** *(khi bán hàng hóa, cung cấp dịch vụ)*:\n\n#### Bảng 4A — Biểu phạt lũy tiến Điều 24 đối với Tổ chức (áp dụng từ `16/01/2026`)\n\n| Số lượng hóa đơn vi phạm | Lập hóa đơn **không đúng thời điểm** — Nhóm KM / Hàng mẫu / Biếu tặng / Vay mượn (khoản 2 Điều 24) | Lập hóa đơn **không đúng thời điểm** — Khi **bán hàng hóa, cung cấp dịch vụ** (khoản 2 Điều 24) | **Không lập hóa đơn** — Nhóm KM / Hàng mẫu / Biếu tặng / Vay mượn (khoản 3 Điều 24) | **Không lập hóa đơn** — Khi **bán hàng hóa, cung cấp dịch vụ** (khoản 3 Điều 24) |\n|---|---|---|---|---|\n| **`01` số hóa đơn** | Phạt cảnh cáo *(điểm a)* | **`500.000 – 1.500.000 đ`** *(điểm b)* | Phạt cảnh cáo *(điểm a)* | **`1.000.000 – 2.000.000 đ`** *(điểm b)* |\n| **Từ `02` đến dưới `10` số** | `500.000 – 1.500.000 đ` *(điểm b)* | **`2.000.000 – 5.000.000 đ`** *(điểm c)* | `1.000.000 – 2.000.000 đ` *(điểm b)* | **`2.000.000 – 10.000.000 đ`** *(điểm c)* |\n| **Từ `10` đến dưới `20` số** | `2.000.000 – 5.000.000 đ` *(từ 10 đến < 50 số — điểm c)* | **`5.000.000 – 15.000.000 đ`** *(điểm d)* | `2.000.000 – 10.000.000 đ` *(từ 10 đến < 50 số — điểm c)* | **`10.000.000 – 30.000.000 đ`** *(điểm d)* |\n| **Từ `20` đến dưới `50` số** | *(như trên: `2 – 5 triệu đ`)* | **`15.000.000 – 30.000.000 đ`** *(điểm đ)* | *(như trên: `2 – 10 triệu đ`)* | **`30.000.000 – 50.000.000 đ`** *(điểm đ)* |\n| **Từ `50` đến dưới `100` số** | `5.000.000 – 15.000.000 đ` *(điểm d)* | **`30.000.000 – 50.000.000 đ`** *(điểm e)* | `10.000.000 – 30.000.000 đ` *(điểm d)* | **`60.000.000 – 80.000.000 đ`** *(từ `50` số trở lên — điểm e)* |\n| **Từ `100` số trở lên** | `15.000.000 – 30.000.000 đ` *(điểm đ)* | **`50.000.000 – 70.000.000 đ`** *(điểm g)* | `30.000.000 – 50.000.000 đ` *(điểm đ)* | **`60.000.000 – 80.000.000 đ`** *(điểm e)* |\n\n- **Các hành vi khác tại khoản 4 & biện pháp khắc phục khoản 6 Điều 24:** Phạt **`4.000.000 – 8.000.000 đồng`** đối với lập hóa đơn không theo thứ tự, ghi ngày trước ngày mua hóa đơn, lập sai loại hóa đơn đã giao/kê khai, lập HĐĐT khi chưa có thông báo chấp thuận của cơ quan thuế, lập hóa đơn trong thời gian tạm ngừng kinh doanh, lập HĐĐT từ máy tính tiền không kết nối chuyển dữ liệu, hoặc **lập hóa đơn không ghi đầy đủ các nội dung bắt buộc** (điểm h khoản 4 bổ sung bởi `102/2021/NĐ-CP`). **Buộc lập hóa đơn theo quy định** đối với mọi hành vi tại khoản 3 và điểm d khoản 4 Điều 24 (khoản 6 Điều 24 mới bỏ điều kiện *\"khi người mua có yêu cầu\"*).\n\n#### Bảng 4B — Các hành vi vi phạm khác về Hóa đơn (Điều 22, Điều 25 – Điều 31, đối với Tổ chức)\n\n| Điều | Hành vi vi phạm về Hóa đơn | Mức phạt tiền hiện hành (đối với Tổ chức) |\n|---|---|---|\n| **Điều 22** | Cho, bán hóa đơn *(đã bãi bỏ khoản 1 và điểm a khoản 3 bởi `310-2025-nd-cp`)* | **`20.000.000 – 50.000.000 đồng`** + buộc nộp lại số lợi bất hợp pháp |\n| **Điều 25 – 26** | Khai báo mất, cháy, hỏng hóa đơn mua của cơ quan thuế nhưng chưa lập (Điều 25); làm mất, cháy, hỏng hóa đơn mua chưa lập hoặc hóa đơn đã lập (Điều 26, sửa bởi `102/2021/NĐ-CP` & `310-2025-nd-cp`) | Khai báo chậm/không khai báo: cảnh cáo → **`1 – 8 triệu`**. Làm mất, cháy, hỏng: cảnh cáo → **`3 – 5 triệu`** (liên giao khách hàng đã khai nộp thuế, có giảm nhẹ) → **`4 – 8 triệu`** (hóa đơn mua chưa lập; liên giao khách hàng đã khai nộp thuế; hoặc đã lập nhưng chưa khai thuế) → **`5 – 10 triệu`** (đã lập, đã khai thuế trong quá trình sử dụng/lưu trữ) |\n| **Điều 27** | Vi phạm quy định về **tiêu hủy hóa đơn** *(sửa toàn bộ bởi khoản 17 Điều 1 `310-2025-nd-cp`)* | Cảnh cáo (`1–5` ngày làm việc có giảm nhẹ) → **`2.000.000 – 4.000.000 đồng`** (tiêu hủy sai quy định / không tiêu hủy hóa đơn đặt in mua của cơ quan thuế hết giá trị sử dụng; quá hạn `1–10` ngày làm việc) → **`4.000.000 – 8.000.000 đồng`** (quá hạn `>= 11` ngày làm việc; không tiêu hủy; tiêu hủy sai trình tự/trường hợp) + buộc tiêu hủy |\n| **Điều 28** | **Sử dụng hóa đơn không hợp pháp; sử dụng không hợp pháp hóa đơn** (trừ điểm đ khoản 1 Điều 16 và điểm d khoản 1 Điều 17) | **`20.000.000 – 50.000.000 đồng`** *(từ `16/01/2026` đã bãi bỏ khoản 2 Điều 28 về buộc hủy hóa đơn đã sử dụng)* |\n| **Điều 29 – 30** | Vi phạm lập, gửi thông báo/báo cáo hóa đơn (`1 – 15 triệu`, Điều 29); **vi phạm chuyển dữ liệu hóa đơn điện tử** (Điều 30) | **Điều 30:** Chuyển dữ liệu HĐĐT quá hạn `1–5` ngày làm việc: **`2 – 5 triệu`**; quá hạn `6–10` ngày làm việc hoặc bảng tổng hợp thiếu số lượng: **`5 – 8 triệu`**; quá hạn `>= 11` ngày làm việc hoặc **không chuyển dữ liệu HĐĐT**: **`10 – 20 triệu`** + buộc chuyển dữ liệu (hành vi không chuyển dữ liệu điểm b khoản 3 Điều 30 là hành vi *đang thực hiện*) |\n| **Điều 31** | Vi phạm quy định về **cung cấp dịch vụ hóa đơn** *(sửa toàn văn bởi khoản 18 Điều 1 `310-2025-nd-cp`)* | **`4.000.000 – 8.000.000 đồng`** đối với hành vi cung cấp giải pháp trong việc khởi tạo, kết nối nhận, truyền, nhận, lưu trữ, xử lý dữ liệu của hóa đơn điện tử không đảm bảo nguyên tắc theo quy định pháp luật về hóa đơn |",
+   "tags": [
+    "nghi-dinh",
+    "btc",
+    "xu-phat",
+    "thue-xk-nk",
+    "hoa-don",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "102/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2021-nd-cp-34839.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "125-2020-nd-cp#9",
+   "slug": "125-2020-nd-cp",
+   "duong_dan": "wiki/sources/125-2020-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 125/2020/NĐ-CP — Xử phạt vi phạm hành chính về thuế, hóa đơn (đã sửa đổi bởi 102/2021/NĐ-CP và 310-2025-nd-cp)",
+   "muc": "Nội dung trọng tâm hiện hành đối với Doanh nghiệp Xuất nhập khẩu, Kế toán Thuế & Hóa đơn > 5. Thẩm quyền xử phạt theo mô hình mới, Biên bản điện tử & Chuyển tiếp Chương IV (Điều 32 – Điều 43, cập nhật `310-2025-nd-cp`)",
+   "noi_dung": "- **Phân cấp thẩm quyền xử phạt đối với Tổ chức của Cơ quan Thuế từ `16/01/2026` (Điều 32 — sửa bởi khoản 19 Điều 1 & bãi bỏ khoản 2 Điều 32, Điều 34 bởi `310-2025-nd-cp`; cá nhân bằng `1/2`):**\n  1. **Công chức Thuế đang thi hành công vụ (khoản 1 Điều 32):** Phạt cảnh cáo; phạt tiền đến **`20.000.000 đồng`** đối với thủ tục thuế (Điều 10, 11, 12, khoản 1–4 Điều 13, Điều 14, 15, 19) và đến **`10.000.000 đồng`** đối với các hành vi hóa đơn thông thường (điểm b, c khoản 2, điểm b, c khoản 3, khoản 4 Điều 24; Điều 25, 26, 27; khoản 2–4 Điều 29; khoản 1, 2 Điều 30; Điều 31).\n  2. **Trưởng Thuế cơ sở (khoản 3 Điều 32):** Phạt cảnh cáo; phạt đến **`100.000.000 đồng`** (thủ tục thuế), đến **`50.000.000 đồng`** (hóa đơn) và phạt tiền đối với các **Điều 16, 17, 18** + áp dụng biện pháp khắc phục hậu quả.\n  3. **Chi cục trưởng Chi cục Thuế và Trưởng Thuế tỉnh, thành phố (khoản 4 Điều 32):** Phạt cảnh cáo; phạt đến **`160.000.000 đồng`** (thủ tục thuế), đến **`80.000.000 đồng`** (Chương III hóa đơn) và phạt tiền đối với **Điều 16, 17, 18** + áp dụng biện pháp khắc phục hậu quả.\n  4. **Cục trưởng Cục Thuế (khoản 5 Điều 32):** Phạt cảnh cáo; phạt đến **`200.000.000 đồng`** (thủ tục thuế), đến **`100.000.000 đồng`** (Chương III hóa đơn) và phạt tiền đối với **Điều 16, 17, 18** + áp dụng biện pháp khắc phục hậu quả.\n- **Thẩm quyền của Chủ tịch UBND chính quyền địa phương 2 cấp (Điều 33 — sửa bởi khoản 20 Điều 1 `310-2025-nd-cp`):** Chủ tịch UBND **cấp xã** phạt đến `100 triệu` (thủ tục thuế) / `50 triệu` (hóa đơn); Chủ tịch UBND **cấp tỉnh** phạt đến `200 triệu` (thủ tục thuế) / `100 triệu` (hóa đơn). Bãi bỏ Điều 34 về thẩm quyền xử phạt riêng của Thanh tra.\n- **Lập biên bản VPHC điện tử trong `03` ngày làm việc & quyền giải trình (Điều 36, Điều 37 — sửa bởi khoản 21, 22 Điều 1 `310-2025-nd-cp`):** Mở rộng thêm hành vi *chậm nộp thông báo, báo cáo về hóa đơn bằng phương thức điện tử*; nâng thời hạn cơ quan thuế lập và gửi biên bản VPHC điện tử qua Cổng TTĐT từ `01` lên **`03 ngày làm việc`** kể từ ngày gửi thông báo tiếp nhận/chấp nhận hồ sơ; mọi trường hợp **lập biên bản VPHC điện tử** (cùng hành vi có khung tối đa `>= 15 triệu` cá nhân / `>= 30 triệu` tổ chức hoặc Điều 16, 17, 18) đều thuộc diện được giải trình (khoản 1 Điều 37).\n- **Miễn, giảm tiền phạt (Điều 43 — sửa bởi `102/2021/NĐ-CP`) & Chuyển tiếp `16/01/2026` (Điều 3 `310-2025-nd-cp`):** Hành vi đã kết thúc trước ngày `16/01/2026` áp dụng văn bản có hiệu lực tại thời điểm thực hiện; hành vi *đang được thực hiện* trước `16/01/2026` và bị phát hiện sau ngày `16/01/2026` thì áp dụng quy định tại `310-2025-nd-cp`.",
+   "tags": [
+    "nghi-dinh",
+    "btc",
+    "xu-phat",
+    "thue-xk-nk",
+    "hoa-don",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "102/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2021-nd-cp-34839.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "125-2020-nd-cp#10",
+   "slug": "125-2020-nd-cp",
+   "duong_dan": "wiki/sources/125-2020-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 125/2020/NĐ-CP — Xử phạt vi phạm hành chính về thuế, hóa đơn (đã sửa đổi bởi 102/2021/NĐ-CP và 310-2025-nd-cp)",
+   "muc": "Căn cứ pháp lý",
+   "noi_dung": "- **Luật Xử lý vi phạm hành chính** số `15/2012/QH13` ngày `20/06/2012` (`registry/van-ban/15-2012-qh13.yaml`, cùng các luật sửa đổi, bổ sung).\n- **Luật Quản lý thuế** số `38/2019/QH14` ([[sources/38-2019-qh14]] — căn cứ tại thời điểm ban hành; đã hết hiệu lực từ `01/07/2026` và được thay thế bởi Luật Quản lý thuế số `108/2025/QH15` [[sources/108-2025-qh15]]).",
+   "tags": [
+    "nghi-dinh",
+    "btc",
+    "xu-phat",
+    "thue-xk-nk",
+    "hoa-don",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "15/2012/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": null,
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/luat-so-15-2012-qh13-915.htm"
+    },
+    {
+     "so_hieu": "38/2019/QH14",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "108/2025/QH15"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=197312&pageid=27160"
+    },
+    {
+     "so_hieu": "108/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=216541"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "125-2020-nd-cp#11",
+   "slug": "125-2020-nd-cp",
+   "duong_dan": "wiki/sources/125-2020-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 125/2020/NĐ-CP — Xử phạt vi phạm hành chính về thuế, hóa đơn (đã sửa đổi bởi 102/2021/NĐ-CP và 310-2025-nd-cp)",
+   "muc": "Liên kết",
+   "noi_dung": "### Summary & Concepts liên quan\n\n- [[concepts/thue-gtgt-hang-nhap-khau]] — Chính sách thuế GTGT khâu nhập khẩu và khấu trừ/hoàn thuế GTGT đầu vào\n- [[concepts/thu-tuc-hai-quan-xnk]] — Phân biệt hồ sơ hải quan (khâu thông quan) với hồ sơ thuế nội địa & hóa đơn điện tử\n- [[concepts/doc-tinh-trang-hieu-luc]] — Quy tắc tra cứu nghị định gốc kèm chuỗi nghị định sửa đổi `102/2021/NĐ-CP` và `310-2025-nd-cp`\n- [[summary/khung-thu-tuc-hai-quan]] — Tổng quan khung thủ tục hải quan, quản lý thuế và chế tài xử phạt\n\n### Related sources\n\n- [[sources/102-2021-nd-cp]] — Nghị định `102/2021/NĐ-CP` sửa đổi, bổ sung lần thứ nhất đối với `125/2020/NĐ-CP` (hiệu lực từ `01/01/2022`)\n- `310-2025-nd-cp` — Nghị định ngày `02/12/2025` của Chính phủ sửa đổi, bổ sung một số điều của `125/2020/NĐ-CP` có hiệu lực từ ngày **`16/01/2026`** (`vanban.chinhphu.vn/?pageid=27160&docid=216102`, `datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/310-cp.signed.pdf` — cần mở mục riêng trong `registry/van-ban/`)\n- `123/2020/NĐ-CP` — Nghị định quy định về hóa đơn, chứng từ (cơ sở quy phạm xác định hành vi vi phạm hóa đơn điện tử tại Chương III)\n- [[sources/169-2026-nd-cp]] — Nghị định xử phạt VPHC trong lĩnh vực hải quan hiện hành từ `01/07/2026` (áp dụng cho vi phạm thuế hàng hóa XNK do cơ quan hải quan quản lý thu — thay thế [[sources/128-2020-nd-cp]] đã hết hiệu lực)\n- [[sources/108-2025-qh15]] & [[sources/38-2019-qh14]] — Luật Quản lý thuế 2025 (hiện hành từ `01/07/2026`) và Luật Quản lý thuế 2019 (lịch sử)",
+   "tags": [
+    "nghi-dinh",
+    "btc",
+    "xu-phat",
+    "thue-xk-nk",
+    "hoa-don",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "102/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2021-nd-cp-34839.htm"
+    },
+    {
+     "so_hieu": "125/2020/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2020-12-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-125-2020-nd-cp-32305.htm"
+    },
+    {
+     "so_hieu": "123/2020/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=201365"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "125-2020-nd-cp#12",
+   "slug": "125-2020-nd-cp",
+   "duong_dan": "wiki/sources/125-2020-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 125/2020/NĐ-CP — Xử phạt vi phạm hành chính về thuế, hóa đơn (đã sửa đổi bởi 102/2021/NĐ-CP và 310-2025-nd-cp)",
+   "muc": "Open questions",
+   "noi_dung": "- **Cần nạp tiếp `registry/van-ban/310-2025-nd-cp.yaml`** (kèm PDF ký số bậc A `310-cp.signed.pdf` từ `vanban.chinhphu.vn` `docid=216102` và cạnh `quan_he.sua_doi` trỏ về `125/2020/NĐ-CP`, cộng tệp `data/sua-doi-dieu/310-2025-nd-cp.json`) và `107-2023-qh15` vào sổ đăng ký trong luồng cập nhật `registry/` riêng để khép kín đồ thị sửa đổi cấp điều khoản; sau khi nạp xong có thể chuyển mã slug `310-2025-nd-cp` trên trang này sang số hiệu chuẩn có dấu gạch chéo.\n- Tệp cục bộ `raw/download/congbaocdn.chinhphu.vn/125-2020-nd-cp.pdf` (44 trang, Công báo số `1015 + 1016`) chứa nguyên văn từ Điều 1 đến Điều 36 của bản gốc 2020; phần Điều 37–44 nằm tại Công báo số `1017 + 1018` đã gắn trong `urls` và đã được đối chiếu đầy đủ các điều khoản sửa đổi tại `102-2021-nd-cp.pdf` và `310-cp.signed.pdf`.",
+   "tags": [
+    "nghi-dinh",
+    "btc",
+    "xu-phat",
+    "thue-xk-nk",
+    "hoa-don",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "125/2020/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2020-12-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-125-2020-nd-cp-32305.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "125-2020-nd-cp#13",
+   "slug": "125-2020-nd-cp",
+   "duong_dan": "wiki/sources/125-2020-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 125/2020/NĐ-CP — Xử phạt vi phạm hành chính về thuế, hóa đơn (đã sửa đổi bởi 102/2021/NĐ-CP và 310-2025-nd-cp)",
+   "muc": "Notes",
+   "noi_dung": "- Đã đọc và đối chiếu nguyên văn PDF bậc A `raw/download/congbaocdn.chinhphu.vn/125-2020-nd-cp.pdf` (`SHA-256: 77c1ed9f7d0d864041105226949e27da6f7aa4351c6466719aaef50310446319`), `data/dieu-khoan-day-du/125-2020-nd-cp.dieu.jsonl`, nguyên văn Điều 1 & khoản 1 Điều 6 `102/2021/NĐ-CP` và trọn vẹn 16 trang PDF ký số `310-cp.signed.pdf` (`vanban.chinhphu.vn/?pageid=27160&docid=216102`, ký số Văn phòng Chính phủ ngày `04/12/2025 15:50:24 +07:00`).",
+   "tags": [
+    "nghi-dinh",
+    "btc",
+    "xu-phat",
+    "thue-xk-nk",
+    "hoa-don",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "102/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2021-nd-cp-34839.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "125-2021-tt-bca#1",
    "slug": "125-2021-tt-bca",
    "duong_dan": "wiki/sources/125-2021-tt-bca.md",
@@ -71185,6 +72166,386 @@
    "muc": "Nguồn & đối chiếu",
    "noi_dung": "- Đã xác minh mức `NGUON_A` qua PDF ký số Chính phủ 16 trang và bản OCR.\n- Tham chiếu liên quan: [[concepts/doc-tinh-trang-hieu-luc]].",
    "tags": [],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "131-2024-nd-cp#1",
+   "slug": "131-2024-nd-cp",
+   "duong_dan": "wiki/sources/131-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 131/2024/NĐ-CP — Biểu thuế nhập khẩu ưu đãi đặc biệt thực hiện Hiệp định VIFTA Việt Nam – Israel giai đoạn 2024–2027",
+   "muc": "Summary",
+   "noi_dung": "**Nghị định 131/2024/NĐ-CP** do Phó Thủ tướng Chính phủ Hồ Đức Phớc ký ban hành ngày **15/10/2024**, có hiệu lực thi hành từ ngày **15/10/2024** đến hết ngày **31/12/2027** (Điều 6), ban hành **Biểu thuế nhập khẩu ưu đãi đặc biệt của Việt Nam** để thực hiện Hiệp định thương mại tự do giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Nhà nước I-xra-en (**Hiệp định VIFTA**) giai đoạn `2024 – 2027` cùng các điều kiện pháp lý để hàng hóa nhập khẩu được hưởng mức thuế suất ưu đãi đặc biệt theo Hiệp định này.\n\nVăn bản gồm **07 điều** phần lời quy phạm và Phụ lục Biểu thuế nhập khẩu ưu đãi đặc biệt VIFTA giai đoạn `2024 – 2027`, hiện đang **còn hiệu lực (`CON_HIEU_LUC`)**. Theo phân định ranh giới dữ liệu giữa hai kho (`0%` chồng lấn với `hs-code-api`), trang nguồn này chỉ ghi nhận trọn vẹn các quy định pháp lý về điều kiện áp dụng, lộ trình giai đoạn, ký hiệu biểu thuế, hạn ngạch thuế quan, hàng từ khu phi thuế quan và kết nối quy tắc xuất xứ `C/O` VIFTA; việc tra cứu thuế suất phần trăm theo từng mã HS `8` số hoặc `10` số thực hiện trên `hs-code-api`.",
+   "tags": [
+    "nghi-dinh",
+    "btc",
+    "vifta",
+    "xuat-xu-fta",
+    "thue-xk-nk",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "131/2024/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-10-15",
+     "het_hieu_luc_tu": "2027-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://chinhphu.vn/?pageid=27160&docid=211432"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "131-2024-nd-cp#2",
+   "slug": "131-2024-nd-cp",
+   "duong_dan": "wiki/sources/131-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 131/2024/NĐ-CP — Biểu thuế nhập khẩu ưu đãi đặc biệt thực hiện Hiệp định VIFTA Việt Nam – Israel giai đoạn 2024–2027",
+   "muc": "Metadata",
+   "noi_dung": "| Thuộc tính | Giá trị theo sổ đăng ký & nguồn bậc A (`131-2024-nd-cp.pdf`) |\n|---|---|\n| **Số hiệu** | `131/2024/NĐ-CP` |\n| **Loại văn bản** | Nghị định (`NGHI_DINH`) |\n| **Cơ quan ban hành** | Chính phủ (`CP`, Phó Thủ tướng Hồ Đức Phớc ký ngày `15/10/2024` theo đề nghị của Bộ trưởng Bộ Tài chính) |\n| **Ngày ban hành** | `2024-10-15` (`15/10/2024`) |\n| **Hiệu lực từ** | `2024-10-15` (`15/10/2024`, Điều 6) |\n| **Hết hiệu lực từ** | `2027-12-31` (có hiệu lực đến hết ngày `31/12/2027` theo Điều 6) |\n| **Tình trạng hiện hành** | `CON_HIEU_LUC` |\n| **Hiệp định thực thi** | Hiệp định Thương mại tự do Việt Nam – Israel (`VIFTA`, có hiệu lực từ `15/10/2024`) |\n| **Mức xác minh** | `NGUON_A` (`hieu_luc_da_doi_chieu: true`) — PDF Công báo số `1197 + 1198` ngày `01/11/2024` (`SHA-256: be32f9370c71730f6dd7b1190dfd25bba59a3f8b4176723627b15bb39ebb97c5`) & `chinhphu.vn` (`docid=211432`) |",
+   "tags": [
+    "nghi-dinh",
+    "btc",
+    "vifta",
+    "xuat-xu-fta",
+    "thue-xk-nk",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "131/2024/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-10-15",
+     "het_hieu_luc_tu": "2027-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://chinhphu.vn/?pageid=27160&docid=211432"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "131-2024-nd-cp#3",
+   "slug": "131-2024-nd-cp",
+   "duong_dan": "wiki/sources/131-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 131/2024/NĐ-CP — Biểu thuế nhập khẩu ưu đãi đặc biệt thực hiện Hiệp định VIFTA Việt Nam – Israel giai đoạn 2024–2027",
+   "muc": "Tình trạng hiệu lực",
+   "noi_dung": "| Mốc | Sự kiện |\n|---|---|\n| `01/08/2024` | Bộ Công Thương ban hành Thông tư `11/2024/TT-BCT` quy định Quy tắc xuất xứ hàng hóa trong Hiệp định VIFTA |\n| `15/10/2024` | Hiệp định VIFTA chính thức có hiệu lực; Chính phủ ban hành và đưa vào hiệu lực ngay **Nghị định `131/2024/NĐ-CP`** (áp dụng cột thuế suất `\"2024\"` từ `15/10/2024` đến hết `31/12/2024`) |\n| `17/11/2024` | Thông tư `11/2024/TT-BCT` có hiệu lực thi hành (khoản 5 Điều 21 cho phép cấp sau `C/O` cho lô hàng xuất cảnh trong vòng `06` tháng kể từ ngày Hiệp định VIFTA có hiệu lực) |\n| `01/01/2025 – 31/12/2027` | Áp dụng lần lượt cột thuế suất `\"2025\"`, `\"2026\"` và `\"2027\"` theo từng năm dương lịch |\n| `31/12/2027` | Kết thúc giai đoạn hiệu lực `2024 – 2027` của Nghị định `131/2024/NĐ-CP` (Điều 6; chờ nghị định biểu thuế VIFTA giai đoạn tiếp theo từ `01/01/2028`) |",
+   "tags": [
+    "nghi-dinh",
+    "btc",
+    "vifta",
+    "xuat-xu-fta",
+    "thue-xk-nk",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "11/2024/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-11-17",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/thong-tu-ve-viec-uy-dinh-quy-tac-xuat-xu-hang-hoa-trong-hiep-dinh-thuong-mai-tu-do-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-c.html"
+    },
+    {
+     "so_hieu": "131/2024/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-10-15",
+     "het_hieu_luc_tu": "2027-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://chinhphu.vn/?pageid=27160&docid=211432"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "131-2024-nd-cp#4",
+   "slug": "131-2024-nd-cp",
+   "duong_dan": "wiki/sources/131-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 131/2024/NĐ-CP — Biểu thuế nhập khẩu ưu đãi đặc biệt thực hiện Hiệp định VIFTA Việt Nam – Israel giai đoạn 2024–2027",
+   "muc": "Cấu trúc (07 điều quy phạm & Phụ lục Biểu thuế)",
+   "noi_dung": "| Điều / Phần | Nội dung chính | Trang PDF Công báo |\n|---|---|---|\n| **Điều 1** | Phạm vi điều chỉnh: ban hành Biểu thuế nhập khẩu ưu đãi đặc biệt thực hiện Hiệp định VIFTA giai đoạn `2024 – 2027` và điều kiện được hưởng thuế suất ưu đãi đặc biệt | Trang 1–2 |\n| **Điều 2** | Đối tượng áp dụng: người nộp thuế theo Luật Thuế XK, thuế NK; cơ quan hải quan, công chức hải quan; tổ chức, cá nhân có quyền và nghĩa vụ liên quan đến hàng hóa XNK | Trang 2 |\n| **Điều 3** | Cấu trúc Biểu thuế VIFTA giai đoạn `2024 – 2027`, nguyên tắc áp mã khi Danh mục hàng hóa XNK Việt Nam sửa đổi, `04` cột lộ trình năm (`2024`–`2027`), ký hiệu `\"*\"` và `04` nhóm hàng áp dụng hạn ngạch thuế quan | Trang 2–3 |\n| **Điều 4** | Ba điều kiện bắt buộc để hàng hóa nhập khẩu được áp dụng thuế suất ưu đãi đặc biệt VIFTA | Trang 3 |\n| **Điều 5** | Điều kiện áp dụng thuế suất ưu đãi đặc biệt VIFTA đối với hàng hóa từ khu phi thuế quan của Việt Nam nhập khẩu vào thị trường trong nước | Trang 3 |\n| **Điều 6** | Hiệu lực thi hành: từ ngày `15/10/2024` đến hết ngày `31/12/2027` | Trang 3 |\n| **Điều 7** | Trách nhiệm thi hành của các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, UBND cấp tỉnh và tổ chức, cá nhân liên quan | Trang 3 |\n| **Phụ lục** | Biểu thuế nhập khẩu ưu đãi đặc biệt của Việt Nam để thực hiện Hiệp định VIFTA giai đoạn `2024 – 2027` *(tra cứu dòng thuế mã HS 8/10 số trên `hs-code-api`, không sao chép vào kho PLHQ)* | Từ trang 4 |",
+   "tags": [
+    "nghi-dinh",
+    "btc",
+    "vifta",
+    "xuat-xu-fta",
+    "thue-xk-nk",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "131-2024-nd-cp#5",
+   "slug": "131-2024-nd-cp",
+   "duong_dan": "wiki/sources/131-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 131/2024/NĐ-CP — Biểu thuế nhập khẩu ưu đãi đặc biệt thực hiện Hiệp định VIFTA Việt Nam – Israel giai đoạn 2024–2027",
+   "muc": "Nội dung pháp lý trọng tâm phục vụ khai báo hải quan & kiểm tra C/O VIFTA > 1. Điều kiện áp dụng thuế suất nhập khẩu ưu đãi đặc biệt VIFTA (Điều 4 & Điều 5)",
+   "noi_dung": "Theo **Điều 4 Nghị định `131/2024/NĐ-CP`**, hàng hóa nhập khẩu được áp dụng mức thuế suất thuế nhập khẩu ưu đãi đặc biệt VIFTA khi đáp ứng **đủ 03 điều kiện**:\n\n1. **Thuộc Biểu thuế nhập khẩu ưu đãi đặc biệt** ban hành kèm theo Nghị định `131/2024/NĐ-CP` (và không mang ký hiệu `\"*\"` tại cột thuế suất tương ứng).\n2. **Được nhập khẩu vào Việt Nam từ Nhà nước I-xra-en (Israel)**.\n3. **Đáp ứng các quy định về xuất xứ hàng hóa và có chứng từ chứng nhận xuất xứ hàng hóa** theo quy định của Hiệp định VIFTA và các quy định hiện hành (cụ thể tại Thông tư `11/2024/TT-BCT`).\n\n**Trường hợp hàng hóa từ khu phi thuế quan của Việt Nam nhập khẩu vào thị trường trong nước (Điều 5):**\n- Được áp dụng thuế suất thuế nhập khẩu ưu đãi đặc biệt theo Hiệp định VIFTA nếu đáp ứng **đủ 02 điều kiện** tại **khoản 1 và khoản 3 Điều 4** (tức thuộc Biểu thuế ưu đãi đặc biệt VIFTA và đáp ứng quy định về xuất xứ hàng hóa, có chứng từ chứng nhận xuất xứ hợp lệ theo Hiệp định VIFTA).",
+   "tags": [
+    "nghi-dinh",
+    "btc",
+    "vifta",
+    "xuat-xu-fta",
+    "thue-xk-nk",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "131/2024/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-10-15",
+     "het_hieu_luc_tu": "2027-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://chinhphu.vn/?pageid=27160&docid=211432"
+    },
+    {
+     "so_hieu": "11/2024/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-11-17",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/thong-tu-ve-viec-uy-dinh-quy-tac-xuat-xu-hang-hoa-trong-hiep-dinh-thuong-mai-tu-do-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-c.html"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "131-2024-nd-cp#6",
+   "slug": "131-2024-nd-cp",
+   "duong_dan": "wiki/sources/131-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 131/2024/NĐ-CP — Biểu thuế nhập khẩu ưu đãi đặc biệt thực hiện Hiệp định VIFTA Việt Nam – Israel giai đoạn 2024–2027",
+   "muc": "Nội dung pháp lý trọng tâm phục vụ khai báo hải quan & kiểm tra C/O VIFTA > 2. Lộ trình 04 giai đoạn thuế suất, nguyên tắc áp mã & nhóm hàng hạn ngạch thuế quan (Điều 3)",
+   "noi_dung": "- **Nguyên tắc phân loại và cập nhật mã hàng (khoản 2 Điều 3):**\n  - Cột *\"Mã hàng\"* và *\"Mô tả hàng hóa\"* được xây dựng trên cơ sở Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam (chi tiết cấp mã `8` số hoặc `10` số).\n  - Trường hợp Danh mục hàng hóa XNK Việt Nam được sửa đổi, bổ sung, người khai hải quan kê khai mô tả và mã hàng hóa theo Danh mục sửa đổi, bổ sung và áp dụng mức thuế suất của mã hàng hóa được sửa đổi, bổ sung quy định tại Biểu thuế kèm theo Nghị định `131/2024/NĐ-CP`. Phân loại hàng hóa thực hiện theo quy định pháp luật Việt Nam ([[concepts/phan-loai-ma-hs]]).\n- **Bốn cột giai đoạn áp dụng tại cột `\"Thuế suất VIFTA (%)\"` (khoản 3 Điều 3):**\n\n| Cột biểu thuế | Thời gian áp dụng |\n|---|---|\n| **Cột `\"2024\"`** | Từ ngày `15/10/2024` đến hết ngày `31/12/2024` |\n| **Cột `\"2025\"`** | Từ ngày `01/01/2025` đến hết ngày `31/12/2025` |\n| **Cột `\"2026\"`** | Từ ngày `01/01/2026` đến hết ngày `31/12/2026` |\n| **Cột `\"2027\"`** | Từ ngày `01/01/2027` đến hết ngày `31/12/2027` |\n\n- **Ký hiệu `\"*\"` (khoản 4 Điều 3):** Mặt hàng nhập khẩu **không được hưởng** thuế suất thuế nhập khẩu ưu đãi đặc biệt VIFTA; việc quản lý nhập khẩu và áp dụng thuế suất thuế nhập khẩu thực hiện theo quy định pháp luật chung (MFN / thông thường).\n- **Bốn nhóm hàng áp dụng hạn ngạch thuế quan (khoản 5 Điều 3):**\n  - Đối với một số mặt hàng thuộc các nhóm **`04.07`** (trứng chim và trứng gia cầm), **`17.01`** (đường mía hoặc đường củ cải), **`24.01`** (lá thuốc lá chưa chế biến; phế liệu lá thuốc lá) và **`25.01`** (muối), mức thuế suất ưu đãi đặc biệt VIFTA **chỉ áp dụng trong hạn ngạch thuế quan**.\n  - Danh mục và lượng hạn ngạch thuế quan nhập khẩu hằng năm thực hiện theo quy định của **Bộ Công Thương** ([[concepts/han-ngach-thue-quan]], [[sources/48-2026-tt-bct]]); mức thuế suất ngoài hạn ngạch áp dụng theo Nghị định Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi của Chính phủ tại thời điểm nhập khẩu ([[sources/26-2023-nd-cp]]).",
+   "tags": [
+    "nghi-dinh",
+    "btc",
+    "vifta",
+    "xuat-xu-fta",
+    "thue-xk-nk",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "131/2024/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-10-15",
+     "het_hieu_luc_tu": "2027-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://chinhphu.vn/?pageid=27160&docid=211432"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "131-2024-nd-cp#7",
+   "slug": "131-2024-nd-cp",
+   "duong_dan": "wiki/sources/131-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 131/2024/NĐ-CP — Biểu thuế nhập khẩu ưu đãi đặc biệt thực hiện Hiệp định VIFTA Việt Nam – Israel giai đoạn 2024–2027",
+   "muc": "Nội dung pháp lý trọng tâm phục vụ khai báo hải quan & kiểm tra C/O VIFTA > 3. Kết nối quy định chứng từ chứng nhận xuất xứ VIFTA (`11/2024/TT-BCT`)",
+   "noi_dung": "Khi kiểm tra điều kiện tại khoản 3 Điều 4 Nghị định `131/2024/NĐ-CP`, đối chiếu đồng bộ với Thông tư `11/2024/TT-BCT` và sổ `registry/xuat-xu-fta.yaml`:\n- **Các hình thức chứng từ chứng nhận xuất xứ được chấp nhận đối với hàng nhập khẩu từ Israel:**\n  1. **Giấy chứng nhận xuất xứ hàng hóa mẫu VIFTA** (`C/O mẫu VIFTA`, còn gọi là `C/O mẫu VI`);\n  2. **Chứng từ tự chứng nhận xuất xứ** phát hành bởi **nhà xuất khẩu đủ điều kiện** (*Approved Exporter* — Điều 23 Thông tư `11/2024/TT-BCT`);\n  3. **Chứng từ tự chứng nhận xuất xứ** phát hành bởi **nhà xuất khẩu bất kỳ** đối với lô hàng có trị giá **không quá `1.000 USD`** (khoản 1 Điều 24 Thông tư `11/2024/TT-BCT`).\n- **Vận chuyển trực tiếp & không áp dụng C/O giáp lưng:** Hàng hóa phải vận chuyển trực tiếp từ Israel về Việt Nam (hoặc quá cảnh qua nước thứ ba không qua gia công ngoài bốc dỡ/bảo quản dưới giám sát hải quan — Điều 17 `11/2024/TT-BCT`); Hiệp định song phương VIFTA không có cơ chế `C/O` giáp lưng.",
+   "tags": [
+    "nghi-dinh",
+    "btc",
+    "vifta",
+    "xuat-xu-fta",
+    "thue-xk-nk",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "11/2024/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-11-17",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/thong-tu-ve-viec-uy-dinh-quy-tac-xuat-xu-hang-hoa-trong-hiep-dinh-thuong-mai-tu-do-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-c.html"
+    },
+    {
+     "so_hieu": "131/2024/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-10-15",
+     "het_hieu_luc_tu": "2027-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://chinhphu.vn/?pageid=27160&docid=211432"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "131-2024-nd-cp#8",
+   "slug": "131-2024-nd-cp",
+   "duong_dan": "wiki/sources/131-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 131/2024/NĐ-CP — Biểu thuế nhập khẩu ưu đãi đặc biệt thực hiện Hiệp định VIFTA Việt Nam – Israel giai đoạn 2024–2027",
+   "muc": "Căn cứ pháp lý",
+   "noi_dung": "Các văn bản viện dẫn trong phần căn cứ ban hành Nghị định `131/2024/NĐ-CP` (trang 1 PDF Công báo):\n\n- **Luật Thuế xuất khẩu, thuế nhập khẩu** số `107/2016/QH13` ([[sources/107-2016-qh13]]).\n- **Luật Hải quan** số `54/2014/QH13` ([[sources/54-2014-qh13]]).\n- **Luật Quản lý thuế** số `38/2019/QH14` ([[sources/38-2019-qh14]] — căn cứ tại thời điểm ban hành năm 2024; đã hết hiệu lực từ `01/07/2026` và được thay thế bởi Luật Quản lý thuế số `108/2025/QH15` [[sources/108-2025-qh15]]).\n- Luật Điều ước quốc tế ngày `09/04/2016`, Luật Tổ chức Chính phủ ngày `19/06/2015` (sửa đổi ngày `22/11/2019`) và Hiệp định thương mại tự do Việt Nam – Israel (`VIFTA`) có hiệu lực từ `15/10/2024`.",
+   "tags": [
+    "nghi-dinh",
+    "btc",
+    "vifta",
+    "xuat-xu-fta",
+    "thue-xk-nk",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "131/2024/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-10-15",
+     "het_hieu_luc_tu": "2027-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://chinhphu.vn/?pageid=27160&docid=211432"
+    },
+    {
+     "so_hieu": "107/2016/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2016-09-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=184599&pageid=27160"
+    },
+    {
+     "so_hieu": "54/2014/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=175358&pageid=27160"
+    },
+    {
+     "so_hieu": "38/2019/QH14",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "108/2025/QH15"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=197312&pageid=27160"
+    },
+    {
+     "so_hieu": "108/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=216541"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "131-2024-nd-cp#9",
+   "slug": "131-2024-nd-cp",
+   "duong_dan": "wiki/sources/131-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 131/2024/NĐ-CP — Biểu thuế nhập khẩu ưu đãi đặc biệt thực hiện Hiệp định VIFTA Việt Nam – Israel giai đoạn 2024–2027",
+   "muc": "Liên kết",
+   "noi_dung": "### Summary & Concepts liên quan\n\n- [[concepts/xuat-xu-fta]] — Tổng quan các Hiệp định thương mại tự do (FTA) và điều kiện hưởng thuế ưu đãi đặc biệt\n- [[concepts/quy-tac-xuat-xu]] — Quy tắc xuất xứ hàng hóa ưu đãi và kiểm tra chứng từ xuất xứ\n- [[concepts/han-ngach-thue-quan]] — Cơ chế hạn ngạch thuế quan đối với 04 nhóm hàng `04.07`, `17.01`, `24.01`, `25.01`\n- [[concepts/phan-loai-ma-hs]] — Nguyên tắc phân loại hàng hóa theo Danh mục hàng hóa XNK Việt Nam\n- [[summary/khung-thu-tuc-hai-quan]] — Khung thủ tục hải quan, khai báo mã biểu thuế và chứng từ xuất xứ\n\n### Related sources\n\n- `11/2024/TT-BCT` — Thông tư của Bộ Công Thương quy định Quy tắc xuất xứ hàng hóa trong Hiệp định VIFTA (đã có trong `registry/van-ban/11-2024-tt-bct.yaml` và `registry/xuat-xu-fta.yaml`)\n- [[sources/26-2023-nd-cp]] — Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế ngoài hạn ngạch thuế quan\n- [[sources/31-2018-nd-cp]] — Nghị định quy định chi tiết Luật Quản lý ngoại thương về xuất xứ hàng hóa xuất khẩu, nhập khẩu\n- [[sources/384-2026-nd-cp]] — Nghị định quy định xác định xuất xứ Việt Nam đối với hàng hóa sản xuất và lưu thông trong nước (đối chứng ranh giới phạm vi với xuất xứ hàng hóa XNK)\n- [[sources/107-2016-qh13]] & [[sources/54-2014-qh13]] — Luật Thuế xuất khẩu, thuế nhập khẩu và Luật Hải quan",
+   "tags": [
+    "nghi-dinh",
+    "btc",
+    "vifta",
+    "xuat-xu-fta",
+    "thue-xk-nk",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "11/2024/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-11-17",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/thong-tu-ve-viec-uy-dinh-quy-tac-xuat-xu-hang-hoa-trong-hiep-dinh-thuong-mai-tu-do-giua-chinh-phu-nuoc-cong-hoa-xa-hoi-c.html"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "131-2024-nd-cp#10",
+   "slug": "131-2024-nd-cp",
+   "duong_dan": "wiki/sources/131-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 131/2024/NĐ-CP — Biểu thuế nhập khẩu ưu đãi đặc biệt thực hiện Hiệp định VIFTA Việt Nam – Israel giai đoạn 2024–2027",
+   "muc": "Open questions",
+   "noi_dung": "- Theo dõi việc Chính phủ ban hành Nghị định Biểu thuế nhập khẩu ưu đãi đặc biệt VIFTA cho giai đoạn tiếp theo từ ngày `01/01/2028` (tương thích phiên bản Danh mục AHTN 2028) trước mốc hết hiệu lực `31/12/2027` tại Điều 6.\n- Tệp PDF cục bộ `raw/download/congbaocdn.chinhphu.vn/131-2024-nd-cp.pdf` (Công báo số `1197 + 1198`, 93 trang) chứa đầy đủ phần lời quy phạm (Điều 1–7) và phần đầu Phụ lục Biểu thuế; phần tiếp theo của bảng Phụ lục nằm trên các số Công báo kế tiếp và bản ký số `131-ttg.signed.pdf` (dữ liệu dòng thuế chi tiết do `hs-code-api` phụ trách).",
+   "tags": [
+    "nghi-dinh",
+    "btc",
+    "vifta",
+    "xuat-xu-fta",
+    "thue-xk-nk",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "131-2024-nd-cp#11",
+   "slug": "131-2024-nd-cp",
+   "duong_dan": "wiki/sources/131-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 131/2024/NĐ-CP — Biểu thuế nhập khẩu ưu đãi đặc biệt thực hiện Hiệp định VIFTA Việt Nam – Israel giai đoạn 2024–2027",
+   "muc": "Notes",
+   "noi_dung": "- Đã đọc và đối chiếu nguyên văn 07 điều quy phạm trên PDF Công báo số `1197 + 1198` ngày `01/11/2024` (`raw/download/congbaocdn.chinhphu.vn/131-2024-nd-cp.pdf`, `SHA-256: be32f9370c71730f6dd7b1190dfd25bba59a3f8b4176723627b15bb39ebb97c5`, ký số Văn phòng Chính phủ ngày `07/11/2024`) và `data/dieu-khoan-day-du/131-2024-nd-cp.dieu.jsonl`.\n- Tuân thủ tuyệt đối ranh giới `0%` chồng lấn với `hs-code-api`: không sao chép bảng thuế suất từng mã HS `8` số / `10` số vào trang wiki.",
+   "tags": [
+    "nghi-dinh",
+    "btc",
+    "vifta",
+    "xuat-xu-fta",
+    "thue-xk-nk",
+    "con-hieu-luc"
+   ],
    "confidence": "high",
    "van_ban_lien_quan": [],
    "canh_bao_hieu_luc": false
@@ -149553,6 +150914,489 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "51-2019-nd-cp#1",
+   "slug": "51-2019-nd-cp",
+   "duong_dan": "wiki/sources/51-2019-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 51/2019/NĐ-CP — Xử phạt VPHC trong hoạt động KH&CN, chuyển giao công nghệ (bị thay thế bởi 415/2026/NĐ-CP từ 05/01/2027)",
+   "muc": "Summary",
+   "noi_dung": "**Nghị định 51/2019/NĐ-CP** do Thủ tướng Chính phủ Nguyễn Xuân Phúc ký ban hành ngày **13/06/2019**, có hiệu lực thi hành từ ngày **01/08/2019** (khoản 1 Điều 36), quy định về hành vi vi phạm hành chính, hình thức xử phạt, mức xử phạt, biện pháp khắc phục hậu quả và thẩm quyền lập biên bản, xử phạt vi phạm hành chính trong **hoạt động khoa học và công nghệ, chuyển giao công nghệ** (gồm cả chuyển giao công nghệ từ nước ngoài vào Việt Nam, từ Việt Nam ra nước ngoài và thẩm quyền xử phạt, buộc tái xuất của cơ quan Hải quan).\n\nVăn bản gồm **04 chương, 37 điều** (29 trang PDF Công báo số `507 + 508` ngày `25/06/2019`), đã được sửa đổi, bổ sung một phần tại Điều 3 **Nghị định `126/2021/NĐ-CP`** ([[sources/126-2021-nd-cp]]). Tại thời điểm `03/12/2026`, Nghị định đang **còn hiệu lực (`CON_HIEU_LUC`, thuộc nhóm `SAP_HET_HIEU_LUC`)** đến hết ngày **`04/01/2027`**; kể từ ngày **`2027-01-05` (`05/01/2027`)**, Nghị định `51/2019/NĐ-CP` **hết hiệu lực và bị thay thế toàn bộ bởi Nghị định `415/2026/NĐ-CP`** ngày `19/11/2026` (theo điểm a khoản 2 Điều 59 Nghị định `415/2026/NĐ-CP`).",
+   "tags": [
+    "nghi-dinh",
+    "bkhcn",
+    "xu-phat",
+    "kiem-tra-chuyen-nganh",
+    "chuyen-giao-cong-nghe",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "51/2019/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-08-01",
+     "het_hieu_luc_tu": "2027-01-05",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "415/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-51-2019-nd-cp-29107/27021.htm"
+    },
+    {
+     "so_hieu": "126/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-03-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-126-2021-nd-cp-36427.htm"
+    },
+    {
+     "so_hieu": "415/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220324"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "51-2019-nd-cp#2",
+   "slug": "51-2019-nd-cp",
+   "duong_dan": "wiki/sources/51-2019-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 51/2019/NĐ-CP — Xử phạt VPHC trong hoạt động KH&CN, chuyển giao công nghệ (bị thay thế bởi 415/2026/NĐ-CP từ 05/01/2027)",
+   "muc": "Metadata",
+   "noi_dung": "| Thuộc tính | Giá trị theo sổ đăng ký & nguồn bậc A (`51-2019-nd-cp.pdf`) |\n|---|---|\n| **Số hiệu** | `51/2019/NĐ-CP` |\n| **Loại văn bản** | Nghị định (`NGHI_DINH`) |\n| **Cơ quan ban hành** | Chính phủ (`CP`, Thủ tướng Nguyễn Xuân Phúc ký ngày `13/06/2019` theo đề nghị của Bộ trưởng Bộ KH&CN) |\n| **Ngày ban hành** | `2019-06-13` (`13/06/2019`) |\n| **Hiệu lực từ** | `2019-08-01` (`01/08/2019`, khoản 1 Điều 36) |\n| **Hết hiệu lực từ** | `2027-01-05` (`05/01/2027` — bị thay thế bởi Nghị định `415/2026/NĐ-CP` theo điểm a khoản 2 Điều 59 `415/2026/NĐ-CP`) |\n| **Tình trạng tại 03/12/2026** | `CON_HIEU_LUC` (`SAP_HET_HIEU_LUC` vào ngày `05/01/2027`) |\n| **Văn bản sửa đổi / thay thế** | Sửa đổi một phần bởi Điều 3 [[sources/126-2021-nd-cp|Nghị định 126/2021/NĐ-CP]]; thay thế `64-2013-nd-cp` và `93-2014-nd-cp` từ `01/08/2019`; sắp bị thay thế bởi `415/2026/NĐ-CP` từ `05/01/2027` |\n| **Mức xác minh** | `NGUON_A` (`hieu_luc_da_doi_chieu: true`) — PDF Công báo số `507 + 508` (`SHA-256: 58d8da23259ade4d261835e6160115c6fada0dbe693dd48b238cce1e4d3d52d7`), `vanban.chinhphu.vn` (`docid=197197`) & đối chiếu `415/2026/NĐ-CP` |",
+   "tags": [
+    "nghi-dinh",
+    "bkhcn",
+    "xu-phat",
+    "kiem-tra-chuyen-nganh",
+    "chuyen-giao-cong-nghe",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "51/2019/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-08-01",
+     "het_hieu_luc_tu": "2027-01-05",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "415/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-51-2019-nd-cp-29107/27021.htm"
+    },
+    {
+     "so_hieu": "415/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220324"
+    },
+    {
+     "so_hieu": "126/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-03-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-126-2021-nd-cp-36427.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "51-2019-nd-cp#3",
+   "slug": "51-2019-nd-cp",
+   "duong_dan": "wiki/sources/51-2019-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 51/2019/NĐ-CP — Xử phạt VPHC trong hoạt động KH&CN, chuyển giao công nghệ (bị thay thế bởi 415/2026/NĐ-CP từ 05/01/2027)",
+   "muc": "Tình trạng hiệu lực",
+   "noi_dung": "| Mốc | Sự kiện |\n|---|---|\n| `13/06/2019` | Chính phủ ban hành **Nghị định `51/2019/NĐ-CP`** |\n| `01/08/2019` | **Có hiệu lực thi hành**, thay thế Nghị định `64-2013-nd-cp` ngày `26/07/2013` và Nghị định `93-2014-nd-cp` ngày `17/10/2014` (khoản 1, 2 Điều 36) |\n| `01/01/2022` | Điều 3 [[sources/126-2021-nd-cp|Nghị định 126/2021/NĐ-CP]] (ban hành `30/12/2021`, hiệu lực từ `01/01/2022` theo khoản 1 Điều 7) sửa đổi, bổ sung Điều 4, bổ sung Điều 4a, sửa đổi các Điều 6, 8, 20, 27, 28, 29, 30, 31, 32, 33, 34 của `51/2019/NĐ-CP` |\n| `19/11/2026` | Chính phủ ban hành **Nghị định `415/2026/NĐ-CP`** quy định xử phạt VPHC trong lĩnh vực khoa học và công nghệ (`registry/van-ban/415-2026-nd-cp.yaml`) |\n| **`05/01/2027`** | **Hết hiệu lực thi hành**: điểm a và điểm b khoản 2 Điều 59 Nghị định `415/2026/NĐ-CP` thay thế toàn bộ `51/2019/NĐ-CP` và bãi bỏ Điều 3 `126/2021/NĐ-CP` kể từ ngày `2027-01-05` (hành vi xảy ra và kết thúc trước `05/01/2027` mà sau đó mới phát hiện/xem xét thì áp dụng nguyên tắc có lợi theo khoản 1 Điều 60 `415/2026/NĐ-CP`) |",
+   "tags": [
+    "nghi-dinh",
+    "bkhcn",
+    "xu-phat",
+    "kiem-tra-chuyen-nganh",
+    "chuyen-giao-cong-nghe",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "51/2019/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-08-01",
+     "het_hieu_luc_tu": "2027-01-05",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "415/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-51-2019-nd-cp-29107/27021.htm"
+    },
+    {
+     "so_hieu": "126/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-03-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-126-2021-nd-cp-36427.htm"
+    },
+    {
+     "so_hieu": "415/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220324"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "51-2019-nd-cp#4",
+   "slug": "51-2019-nd-cp",
+   "duong_dan": "wiki/sources/51-2019-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 51/2019/NĐ-CP — Xử phạt VPHC trong hoạt động KH&CN, chuyển giao công nghệ (bị thay thế bởi 415/2026/NĐ-CP từ 05/01/2027)",
+   "muc": "Cấu trúc (04 chương, 37 điều — 29 trang PDF Công báo)",
+   "noi_dung": "| Chương / Mục | Nội dung chính | Phạm vi điều / Trang PDF |\n|---|---|---|\n| **Chương I** | Những quy định chung (phạm vi điều chỉnh, đối tượng áp dụng, hình thức xử phạt, trần phạt tiền `50 triệu` cá nhân / `100 triệu` tổ chức, nguyên tắc nhân đôi mức phạt đối với tổ chức, các biện pháp khắc phục hậu quả gồm buộc tái xuất hàng hóa/trang thiết bị) | Điều 1 – Điều 4 (và Điều 4a bổ sung bởi `126/2021/NĐ-CP`) — trang 1–3 PDF |\n| **Chương II — Mục 1** | Hành vi vi phạm hành chính về **hoạt động khoa học và công nghệ**, hình thức, mức xử phạt và biện pháp khắc phục hậu quả (hội đồng KH&CN, đăng ký nhiệm vụ, tổ chức KH&CN trong/ngoài nước, sở hữu/ứng dụng/chuyển nhượng kết quả KH&CN, Quỹ phát triển KH&CN, giải thưởng, kinh phí NSNN) | Điều 5 – Điều 15 — trang 3–10 PDF |\n| **Chương II — Mục 2** | Hành vi vi phạm hành chính về **hoạt động chuyển giao công nghệ**, hình thức, mức xử phạt và biện pháp khắc phục hậu quả (báo cáo, chấp thuận/cấp Giấy phép CGCN, dịch vụ đánh giá/giám định công nghệ, hợp đồng CGCN & kiểm toán giá giao dịch liên kết, thẩm định công nghệ dự án đầu tư, **đăng ký CGCN xuyên biên giới**, **công nghệ hạn chế chuyển giao & công nghệ cấm chuyển giao**) | Điều 16 – Điều 26 — trang 10–18 PDF |\n| **Chương III** | Thẩm quyền lập biên bản, xử phạt VPHC và áp dụng biện pháp khắc phục hậu quả (Thanh tra KH&CN, Chủ tịch UBND, Công an nhân dân, **Hải quan**, Quản lý thị trường, Cơ quan Thuế, Thanh tra chuyên ngành khác và nguyên tắc phân định thẩm quyền) | Điều 27 – Điều 35 — trang 19–28 PDF |\n| **Chương IV** | Điều khoản thi hành (hiệu lực `01/08/2019`, thay thế văn bản cũ, quy định chuyển tiếp và trách nhiệm thi hành) | Điều 36 – Điều 37 — trang 28–29 PDF |",
+   "tags": [
+    "nghi-dinh",
+    "bkhcn",
+    "xu-phat",
+    "kiem-tra-chuyen-nganh",
+    "chuyen-giao-cong-nghe",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "126/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-03-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-126-2021-nd-cp-36427.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "51-2019-nd-cp#5",
+   "slug": "51-2019-nd-cp",
+   "duong_dan": "wiki/sources/51-2019-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 51/2019/NĐ-CP — Xử phạt VPHC trong hoạt động KH&CN, chuyển giao công nghệ (bị thay thế bởi 415/2026/NĐ-CP từ 05/01/2027)",
+   "muc": "Nội dung trọng tâm về Chuyển giao công nghệ xuyên biên giới, Giám định công nghệ & Hải quan > 1. Nguyên tắc mức phạt tiền và biện pháp khắc phục hậu quả (Điều 2, Điều 3, Điều 4)",
+   "noi_dung": "- **Nguyên tắc nhân đôi đối với tổ chức (khoản 2, 3 Điều 3 & khoản 3 Điều 2):**\n  - Mức phạt tiền tối đa: **`50.000.000 đồng`** đối với **cá nhân**, **`100.000.000 đồng`** đối với **tổ chức**.\n  - **Lưu ý quan trọng khi đọc khung tiền phạt:** Toàn bộ mức phạt tiền nêu tại Chương II (Điều 5–26) là mức phạt áp dụng đối với **cá nhân** (hộ kinh doanh, tổ hợp tác phạt như cá nhân); **tổ chức có cùng hành vi vi phạm thì mức phạt tiền gấp `02 lần` mức phạt đối với cá nhân** (ngược với `125/2020/NĐ-CP` vốn ghi khung cho tổ chức).\n- **Hình thức xử phạt bổ sung (khoản 4 Điều 3):** Tước quyền sử dụng có thời hạn từ `01` đến `03` tháng đối với Giấy phép chuyển giao công nghệ, Giấy chứng nhận đăng ký chuyển giao công nghệ, Giấy chứng nhận đủ điều kiện hoạt động dịch vụ đánh giá, giám định công nghệ...; tịch thu tang vật, phương tiện vi phạm.\n- **Biện pháp khắc phục hậu quả tại khâu cửa khẩu (khoản 8 Điều 4):**\n  > *\"8. Buộc đưa ra khỏi lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam hoặc buộc tái xuất hàng hóa, vật phẩm, trang thiết bị, phương tiện.\"*",
+   "tags": [
+    "nghi-dinh",
+    "bkhcn",
+    "xu-phat",
+    "kiem-tra-chuyen-nganh",
+    "chuyen-giao-cong-nghe",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "125/2020/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2020-12-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-125-2020-nd-cp-32305.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "51-2019-nd-cp#6",
+   "slug": "51-2019-nd-cp",
+   "duong_dan": "wiki/sources/51-2019-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 51/2019/NĐ-CP — Xử phạt VPHC trong hoạt động KH&CN, chuyển giao công nghệ (bị thay thế bởi 415/2026/NĐ-CP từ 05/01/2027)",
+   "muc": "Nội dung trọng tâm về Chuyển giao công nghệ xuyên biên giới, Giám định công nghệ & Hải quan > 2. Các hành vi vi phạm trọng yếu trong chuyển giao công nghệ & nhập khẩu dây chuyền, thiết bị (Điều 16 – Điều 26)",
+   "noi_dung": "*(Bảng dưới đây quy đổi song song cả mức phạt **Cá nhân** theo nguyên văn Chương II và mức phạt **Tổ chức = x2** theo khoản 3 Điều 3 để tra cứu nghiệp vụ không nhầm lẫn)*:\n\n| Điều | Hành vi vi phạm chính liên quan đến doanh nghiệp FDI / XNK công nghệ, máy móc | Mức phạt Cá nhân | Mức phạt Tổ chức (`x2`) | Hình phạt bổ sung / Khắc phục hậu quả |\n|---|---|---|---|---|\n| **Điều 16 – 17** | Không gửi báo cáo thực hiện hợp đồng CGCN hàng năm (hợp đồng có Giấy phép CGCN); kê khai sai hồ sơ đề nghị chấp thuận CGCN; không đăng ký gia hạn/sửa đổi nội dung CGCN; **không làm thủ tục cấp Giấy phép mới khi thay đổi nội dung công nghệ hạn chế chuyển giao** | `1 – 12 triệu đồng` | `2 – 24 triệu đồng` | Buộc hủy bỏ hồ sơ, tài liệu có số liệu, nội dung sai sự thật (khoản 1 Điều 17) |\n| **Điều 21** | Vi phạm kinh doanh dịch vụ **đánh giá, giám định công nghệ** (không duy trì điều kiện theo `76-2018-nd-cp`, không sửa đổi GCN khi đổi lĩnh vực/chuyên gia, hoặc **kinh doanh giám định công nghệ không có GCN đủ điều kiện** — liên quan trực tiếp chứng thư giám định máy móc cũ nhập khẩu theo [[sources/18-2019-qd-ttg]]) | `6 – 30 triệu đồng` | `12 – 60 triệu đồng` | Tước GCN đủ điều kiện hoạt động dịch vụ đánh giá, giám định công nghệ `01–03` tháng (khoản 2 Điều 21) |\n| **Điều 22** | Không lập hợp đồng CGCN bằng văn bản; gian lận hồ sơ xin GCN đăng ký / Giấy phép CGCN; thực hiện không đúng Giấy phép/GCN; **không thẩm định giá / kiểm toán giá công nghệ chuyển giao giữa bên có vốn nhà nước, công ty mẹ – con hoặc bên có quan hệ liên kết khi cơ quan quản lý thuế yêu cầu** (khoản 3) | `12 – 40 triệu đồng` (riêng kiểm toán giá liên kết khoản 3: `30 – 40 triệu`) | `24 – 80 triệu đồng` (riêng kiểm toán giá liên kết khoản 3: `60 – 80 triệu`) | Tước GCN đăng ký / Giấy phép CGCN `01–03` tháng; buộc hủy hồ sơ sai sự thật, nộp lại số lợi bất hợp pháp |\n| **Điều 23 – 24** | Quyết định đầu tư dự án xây dựng có nguy cơ tác động xấu đến môi trường hoặc dùng công nghệ hạn chế chuyển giao mà không có thẩm định/ý kiến công nghệ (Điều 23); sử dụng công nghệ không đúng phê duyệt, cấp phép (Điều 24) | `10 – 30 triệu đồng` | `20 – 60 triệu đồng` | — |\n| **Điều 25** | **Chuyển giao công nghệ từ nước ngoài vào Việt Nam** hoặc **từ Việt Nam ra nước ngoài** (hoặc trong nước có vốn/NSNN) nhưng **không có Giấy chứng nhận đăng ký chuyển giao công nghệ** | **`30 – 40 triệu đồng`** | **`60 – 80 triệu đồng`** | **Tịch thu tang vật, phương tiện** vi phạm hành chính (khoản 2 Điều 25) |\n| **Điều 26 khoản 1, 3** | Chuyển giao công nghệ thuộc **Danh mục công nghệ hạn chế chuyển giao** nhưng **không có Giấy phép chuyển giao công nghệ** | **`30 – 40 triệu đồng`** | **`60 – 80 triệu đồng`** | **Tịch thu tang vật, phương tiện** vi phạm hành chính (khoản 3 Điều 26) |\n| **Điều 26 khoản 2, 4** | Chuyển giao công nghệ từ Việt Nam ra nước ngoài hoặc **từ nước ngoài vào Việt Nam** thuộc **Danh mục công nghệ cấm chuyển giao** | **`40 – 50 triệu đồng`** | **`80 – 100 triệu đồng`** *(kịch trần)* | **Buộc đưa ra khỏi lãnh thổ Việt Nam hoặc buộc tái xuất hàng hóa, vật phẩm, trang thiết bị, phương tiện** đối với công nghệ chuyển giao từ nước ngoài vào Việt Nam (khoản 4 Điều 26) |",
+   "tags": [
+    "nghi-dinh",
+    "bkhcn",
+    "xu-phat",
+    "kiem-tra-chuyen-nganh",
+    "chuyen-giao-cong-nghe",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "51-2019-nd-cp#7",
+   "slug": "51-2019-nd-cp",
+   "duong_dan": "wiki/sources/51-2019-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 51/2019/NĐ-CP — Xử phạt VPHC trong hoạt động KH&CN, chuyển giao công nghệ (bị thay thế bởi 415/2026/NĐ-CP từ 05/01/2027)",
+   "muc": "Nội dung trọng tâm về Chuyển giao công nghệ xuyên biên giới, Giám định công nghệ & Hải quan > 3. Thẩm quyền xử phạt của Cơ quan Hải quan và Cơ quan Thuế (Điều 31, Điều 33 & Điều 35 — đã cập nhật `126/2021/NĐ-CP`)",
+   "noi_dung": "- **Phạm vi hành vi thuộc thẩm quyền Hải quan (khoản 4 Điều 35):** Cơ quan Hải quan có thẩm quyền lập biên bản, xử phạt vi phạm hành chính và áp dụng biện pháp khắc phục hậu quả đối với các hành vi tại **Điều 25** (không có GCN đăng ký chuyển giao công nghệ xuyên biên giới) và **Điều 26** (chuyển giao công nghệ hạn chế chuyển giao không phép / công nghệ cấm chuyển giao).\n- **Phân cấp mức phạt của các chức danh Hải quan (Điều 31, đã cập nhật khoản 10 Điều 3 [[sources/126-2021-nd-cp|Nghị định 126/2021/NĐ-CP]], nhân đôi khi xử phạt tổ chức theo khoản 5 Điều 3):**\n  1. **Công chức Hải quan đang thi hành công vụ:** Phạt cảnh cáo; phạt tiền đến `500.000 đồng` cá nhân (`1.000.000 đồng` tổ chức).\n  2. **Đội trưởng, Tổ trưởng thuộc Chi cục Hải quan; Tổ trưởng thuộc Đội Kiểm soát; Đội trưởng thuộc Chi cục Kiểm tra sau thông quan:** Phạt cảnh cáo; phạt tiền đến `5.000.000 đồng` cá nhân (`10.000.000 đồng` tổ chức).\n  3. **Chi cục trưởng Chi cục Hải quan, Chi cục trưởng Chi cục Kiểm tra sau thông quan, Đội trưởng Đội kiểm soát (Cục HQ tỉnh/thành phố), Đội trưởng Đội Điều tra hình sự / Đội kiểm soát chống buôn lậu / Hải đội trưởng / Đội kiểm soát SHTT thuộc Cục Điều tra chống buôn lậu:** Phạt cảnh cáo; phạt tiền đến `25.000.000 đồng` cá nhân (**`50.000.000 đồng`** tổ chức); tịch thu tang vật, phương tiện có giá trị đến `50.000.000 đồng` cá nhân (`100.000.000 đồng` tổ chức — nâng từ mức 25 triệu của bản 2019 theo `126/2021/NĐ-CP`); áp dụng biện pháp **buộc đưa ra khỏi lãnh thổ VN / buộc tái xuất** (khoản 8 Điều 4).\n  4. **Cục trưởng Cục Điều tra chống buôn lậu, Cục trưởng Cục Kiểm tra sau thông quan, Cục trưởng Cục Hải quan tỉnh/liên tỉnh/thành phố và Tổng cục trưởng Tổng cục Hải quan:** Phạt cảnh cáo; phạt tiền đến `50.000.000 đồng` cá nhân (**`100.000.000 đồng`** tổ chức — tối đa khung); tịch thu tang vật, phương tiện vi phạm không giới hạn giá trị (điểm c khoản 4 đã sửa bởi `126/2021/NĐ-CP`); áp dụng biện pháp **buộc đưa ra khỏi lãnh thổ VN / buộc tái xuất** (khoản 8 Điều 4).\n- **Thẩm quyền của Cơ quan Thuế (Điều 33 & khoản 6 Điều 35, đã cập nhật khoản 12 Điều 3 `126/2021/NĐ-CP`):** Xử phạt đối với hành vi không thực hiện kiểm toán giá công nghệ chuyển giao giữa công ty mẹ – con hoặc giao dịch liên kết tại điểm b, c khoản 3 Điều 22 (Cục trưởng Cục Thuế phạt đến `35 triệu` cá nhân / `70 triệu` tổ chức, tịch thu tang vật/phương tiện không giới hạn giá trị theo `126/2021/NĐ-CP`; Tổng cục trưởng Tổng cục Thuế phạt đến `50 triệu` cá nhân / `100 triệu` tổ chức).",
+   "tags": [
+    "nghi-dinh",
+    "bkhcn",
+    "xu-phat",
+    "kiem-tra-chuyen-nganh",
+    "chuyen-giao-cong-nghe",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "126/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-03-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-126-2021-nd-cp-36427.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "51-2019-nd-cp#8",
+   "slug": "51-2019-nd-cp",
+   "duong_dan": "wiki/sources/51-2019-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 51/2019/NĐ-CP — Xử phạt VPHC trong hoạt động KH&CN, chuyển giao công nghệ (bị thay thế bởi 415/2026/NĐ-CP từ 05/01/2027)",
+   "muc": "Nội dung trọng tâm về Chuyển giao công nghệ xuyên biên giới, Giám định công nghệ & Hải quan > 4. Mốc chuyển giao sang Nghị định `415/2026/NĐ-CP` từ ngày `05/01/2027`",
+   "noi_dung": "- Theo `registry/van-ban/415-2026-nd-cp.yaml`, Chính phủ đã ban hành **Nghị định `415/2026/NĐ-CP`** ngày `19/11/2026` (gồm `60` điều), có hiệu lực từ ngày **`05/01/2027`**, thay thế toàn bộ Nghị định `51/2019/NĐ-CP` và bãi bỏ Điều 3 Nghị định `126/2021/NĐ-CP` (điểm a, b khoản 2 Điều 59 `415/2026/NĐ-CP`).\n- Đáng lưu ý, Nghị định mới nâng mạnh mức phạt trong hoạt động chuyển giao công nghệ (ví dụ không lập hợp đồng chuyển giao công nghệ bằng văn bản tại khoản 2 Điều 43 `415/2026/NĐ-CP` tăng lên `40 – 50 triệu đồng` đối với cá nhân so với mức `12 – 20 triệu đồng` tại khoản 1 Điều 22 `51/2019/NĐ-CP`). Khi tra cứu xử phạt cho hành vi phát sinh **từ ngày `05/01/2027` trở đi**, bắt buộc áp dụng **`415/2026/NĐ-CP`**.",
+   "tags": [
+    "nghi-dinh",
+    "bkhcn",
+    "xu-phat",
+    "kiem-tra-chuyen-nganh",
+    "chuyen-giao-cong-nghe",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "415/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220324"
+    },
+    {
+     "so_hieu": "51/2019/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-08-01",
+     "het_hieu_luc_tu": "2027-01-05",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "415/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-51-2019-nd-cp-29107/27021.htm"
+    },
+    {
+     "so_hieu": "126/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-03-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-126-2021-nd-cp-36427.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "51-2019-nd-cp#9",
+   "slug": "51-2019-nd-cp",
+   "duong_dan": "wiki/sources/51-2019-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 51/2019/NĐ-CP — Xử phạt VPHC trong hoạt động KH&CN, chuyển giao công nghệ (bị thay thế bởi 415/2026/NĐ-CP từ 05/01/2027)",
+   "muc": "Căn cứ pháp lý",
+   "noi_dung": "- **Luật Xử lý vi phạm hành chính** số `15/2012/QH13` ngày `20/06/2012` (`registry/van-ban/15-2012-qh13.yaml`).\n- **Luật Khoa học và công nghệ** ngày `18/06/2013` và **Luật Chuyển giao công nghệ** ngày `19/06/2017` (căn cứ chuyên ngành tại thời điểm ban hành năm 2019; chưa mở mục riêng trong `registry/van-ban/`).",
+   "tags": [
+    "nghi-dinh",
+    "bkhcn",
+    "xu-phat",
+    "kiem-tra-chuyen-nganh",
+    "chuyen-giao-cong-nghe",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "15/2012/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": null,
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/luat-so-15-2012-qh13-915.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "51-2019-nd-cp#10",
+   "slug": "51-2019-nd-cp",
+   "duong_dan": "wiki/sources/51-2019-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 51/2019/NĐ-CP — Xử phạt VPHC trong hoạt động KH&CN, chuyển giao công nghệ (bị thay thế bởi 415/2026/NĐ-CP từ 05/01/2027)",
+   "muc": "Liên kết",
+   "noi_dung": "### Summary & Concepts liên quan\n\n- [[concepts/ktcl-bkhcn-2026]] — Quản lý nhà nước và kiểm tra chuyên ngành thuộc phạm vi Bộ Khoa học và Công nghệ\n- [[concepts/hang-cu-cam-nhap-khau]] — Kiểm soát nhập khẩu máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng và công nghệ lạc hậu/cấm chuyển giao\n- [[concepts/kiem-tra-chuyen-nganh]] — Khung kiểm tra chuyên ngành đối với hàng hóa, thiết bị nhập khẩu\n- [[concepts/doc-tinh-trang-hieu-luc]] — Nguyên tắc chuyển tiếp hiệu lực và áp dụng quy định có lợi trong xử phạt VPHC\n- [[summary/van-ban-sap-het-hieu-luc-2026-2027]] — Nhóm văn bản chuyển giao hiệu lực giai đoạn cuối 2026 – đầu 2027\n\n### Related sources\n\n- [[sources/126-2021-nd-cp]] — Nghị định `126/2021/NĐ-CP` sửa đổi, bổ sung một số điều của `51/2019/NĐ-CP` tại Điều 3 (cùng hiệu lực đến hết `04/01/2027`)\n- `415/2026/NĐ-CP` — Nghị định mới ban hành ngày `19/11/2026` quy định xử phạt VPHC trong lĩnh vực khoa học và công nghệ, **thay thế `51/2019/NĐ-CP` kể từ ngày `05/01/2027`** (đã có toàn văn trong `registry/van-ban/415-2026-nd-cp.yaml`, đang ở trạng thái `CHUA_CO_HIEU_LUC`)\n- [[sources/18-2019-qd-ttg]] — Quyết định của Thủ tướng Chính phủ quy định việc nhập khẩu máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng, được sửa đổi, bổ sung bởi Quyết định `28-2022-qd-ttg` (chưa mở mục riêng trong `registry/van-ban/`) — liên quan trực tiếp hoạt động giám định công nghệ tại Điều 21\n- `76-2018-nd-cp` — Nghị định hướng dẫn thi hành Luật Chuyển giao công nghệ (dẫn chiếu tại Điều 21; chưa mở mục riêng trong `registry/van-ban/`)",
+   "tags": [
+    "nghi-dinh",
+    "bkhcn",
+    "xu-phat",
+    "kiem-tra-chuyen-nganh",
+    "chuyen-giao-cong-nghe",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "126/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-03-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-126-2021-nd-cp-36427.htm"
+    },
+    {
+     "so_hieu": "51/2019/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-08-01",
+     "het_hieu_luc_tu": "2027-01-05",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "415/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-51-2019-nd-cp-29107/27021.htm"
+    },
+    {
+     "so_hieu": "415/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220324"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "51-2019-nd-cp#11",
+   "slug": "51-2019-nd-cp",
+   "duong_dan": "wiki/sources/51-2019-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 51/2019/NĐ-CP — Xử phạt VPHC trong hoạt động KH&CN, chuyển giao công nghệ (bị thay thế bởi 415/2026/NĐ-CP từ 05/01/2027)",
+   "muc": "Open questions",
+   "noi_dung": "- Tới ngày **`05/01/2027`**, chuyển `tinh_trang` của `51/2019/NĐ-CP` sang `HET_HIEU_LUC`, chuyển `415/2026/NĐ-CP` sang `CON_HIEU_LUC` và dựng trang `wiki/sources/415-2026-nd-cp.md` từ tệp PDF ký số bậc A `raw/download/datafiles.chinhphu.vn/415-2026-nd-cp.pdf` đã nạp sẵn.",
+   "tags": [
+    "nghi-dinh",
+    "bkhcn",
+    "xu-phat",
+    "kiem-tra-chuyen-nganh",
+    "chuyen-giao-cong-nghe",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "51/2019/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-08-01",
+     "het_hieu_luc_tu": "2027-01-05",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "415/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-51-2019-nd-cp-29107/27021.htm"
+    },
+    {
+     "so_hieu": "415/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220324"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "51-2019-nd-cp#12",
+   "slug": "51-2019-nd-cp",
+   "duong_dan": "wiki/sources/51-2019-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 51/2019/NĐ-CP — Xử phạt VPHC trong hoạt động KH&CN, chuyển giao công nghệ (bị thay thế bởi 415/2026/NĐ-CP từ 05/01/2027)",
+   "muc": "Notes",
+   "noi_dung": "- Đã đọc và đối chiếu nguyên văn toàn bộ 37 điều trên 29 trang PDF Công báo số `507 + 508` ngày `25/06/2019` (`raw/download/congbaocdn.chinhphu.vn/51-2019-nd-cp.pdf`, `SHA-256: 58d8da23259ade4d261835e6160115c6fada0dbe693dd48b238cce1e4d3d52d7`), tệp điều khoản `data/dieu-khoan-day-du/51-2019-nd-cp.dieu.jsonl`, toàn văn Điều 3 `126/2021/NĐ-CP` và sổ đăng ký `registry/van-ban/415-2026-nd-cp.yaml`.",
+   "tags": [
+    "nghi-dinh",
+    "bkhcn",
+    "xu-phat",
+    "kiem-tra-chuyen-nganh",
+    "chuyen-giao-cong-nghe",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "126/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-03-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-126-2021-nd-cp-36427.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "51-vbhn-bct-2026#1",
    "slug": "51-vbhn-bct-2026",
    "duong_dan": "wiki/sources/51-vbhn-bct-2026.md",
@@ -156284,6 +158128,454 @@
     "bkhcn",
     "so-huu-tri-tue",
     "ten-mien"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "67-2013-nd-cp#1",
+   "slug": "67-2013-nd-cp",
+   "duong_dan": "wiki/sources/67-2013-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 67/2013/NĐ-CP — Quy định chi tiết Luật Phòng, chống tác hại của thuốc lá về kinh doanh và xuất nhập khẩu thuốc lá",
+   "muc": "Summary",
+   "noi_dung": "**Nghị định 67/2013/NĐ-CP** do Chính phủ ban hành ngày **27/06/2013**, có hiệu lực thi hành từ ngày **15/08/2013** (khoản 1 Điều 51), quy định chi tiết một số điều và biện pháp thi hành Luật Phòng, chống tác hại của thuốc lá về **kinh doanh thuốc lá** — bao gồm điều kiện đầu tư vùng trồng, mua bán và chế biến nguyên liệu thuốc lá; sản xuất và mua bán sản phẩm thuốc lá; kiểm soát sản lượng tiêu thụ nội địa; **xuất khẩu, nhập khẩu sản phẩm thuốc lá, nguyên phụ liệu thuốc lá, giấy cuốn điếu thuốc lá, máy móc thiết bị chuyên ngành thuốc lá** và quản lý tem sản phẩm thuốc lá.\n\nVăn bản gồm **11 chương, 52 điều** (35 trang PDF Công báo số `401 + 402` ngày `11/07/2013`), hiện đang **còn hiệu lực (`CON_HIEU_LUC`)** và đã được sửa đổi, bổ sung một số điều bởi **Nghị định `106/2017/NĐ-CP`** ([[sources/106-2017-nd-cp]], hiệu lực từ `01/11/2017`) cùng các nghị định cắt giảm, đơn giản hóa điều kiện kinh doanh thuộc phạm vi Bộ Công Thương (`08-2018-nd-cp` ngày `15/01/2018`, `17-2020-nd-cp` ngày `05/02/2020`); được hướng dẫn chi tiết bởi **Thông tư `57/2018/TT-BCT`** và [[sources/37-2013-tt-bct|Thông tư 37/2013/TT-BCT]] (sửa đổi bởi [[sources/07-2026-tt-bct|Thông tư 07/2026/TT-BCT]]).",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "quan-ly-ngoai-thuong",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "67/2013/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2013-08-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-67-2013-nd-cp-1016.htm"
+    },
+    {
+     "so_hieu": "106/2017/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2017-11-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-106-2017-nd-cp-24749.htm"
+    },
+    {
+     "so_hieu": "57/2018/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-02-19",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-dieu-hanh/-thong-tu-quy-dinh-chi-tiet-mot-so-dieu-cua-cac-nghi-dinh-li.html"
+    },
+    {
+     "so_hieu": "37/2013/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2014-02-20",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-37-2013-tt-bct-4347.htm"
+    },
+    {
+     "so_hieu": "07/2026/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-04-10",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2026-tt-bct-469019.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "67-2013-nd-cp#2",
+   "slug": "67-2013-nd-cp",
+   "duong_dan": "wiki/sources/67-2013-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 67/2013/NĐ-CP — Quy định chi tiết Luật Phòng, chống tác hại của thuốc lá về kinh doanh và xuất nhập khẩu thuốc lá",
+   "muc": "Metadata",
+   "noi_dung": "| Thuộc tính | Giá trị theo sổ đăng ký & nguồn bậc A (`67-2013-nd-cp.pdf`) |\n|---|---|\n| **Số hiệu** | `67/2013/NĐ-CP` |\n| **Loại văn bản** | Nghị định (`NGHI_DINH`) |\n| **Cơ quan ban hành** | Chính phủ (`CP`) |\n| **Ngày ban hành** | `2013-06-27` (`27/06/2013`) |\n| **Hiệu lực từ** | `2013-08-15` (`15/08/2013`, khoản 1 Điều 51) |\n| **Tình trạng hiện hành** | `CON_HIEU_LUC` (đã sửa đổi, bổ sung một số điều bởi `106/2017/NĐ-CP`, `08-2018-nd-cp`, `17-2020-nd-cp`) |\n| **Văn bản bị bãi bỏ** | Nghị định `119-2007-nd-cp` ngày `18/07/2007` về sản xuất và kinh doanh thuốc lá (khoản 2 Điều 51) |\n| **Mức xác minh** | `NGUON_A` (`hieu_luc_da_doi_chieu: true`) — PDF Công báo số `401 + 402` (`SHA-256: 9387286a2301d0f43b3541b811860648cb6fd511e9d23206beb988e105d61de5`) & `vanban.chinhphu.vn` (`docid=168332`) |",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "quan-ly-ngoai-thuong",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "67/2013/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2013-08-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-67-2013-nd-cp-1016.htm"
+    },
+    {
+     "so_hieu": "106/2017/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2017-11-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-106-2017-nd-cp-24749.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "67-2013-nd-cp#3",
+   "slug": "67-2013-nd-cp",
+   "duong_dan": "wiki/sources/67-2013-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 67/2013/NĐ-CP — Quy định chi tiết Luật Phòng, chống tác hại của thuốc lá về kinh doanh và xuất nhập khẩu thuốc lá",
+   "muc": "Tình trạng hiệu lực",
+   "noi_dung": "| Mốc | Sự kiện |\n|---|---|\n| `27/06/2013` | Chính phủ ban hành **Nghị định `67/2013/NĐ-CP`** |\n| `15/08/2013` | **Có hiệu lực thi hành**; bãi bỏ Nghị định `119-2007-nd-cp` ngày `18/07/2007` (Điều 51) |\n| `01/11/2017` | Được sửa đổi, bổ sung 20 khoản và bãi bỏ 07 điểm/khoản bởi [[sources/106-2017-nd-cp|Nghị định 106/2017/NĐ-CP]] (ban hành `14/09/2017`) |\n| `15/01/2018` | Tiếp tục được cắt giảm, đơn giản hóa một số điều kiện đầu tư kinh doanh bởi Nghị định `08-2018-nd-cp` (chưa mở mục riêng trong `registry/van-ban/`) |\n| `19/02/2019` | Thông tư `57/2018/TT-BCT` (ban hành `26/12/2018`) có hiệu lực hướng dẫn chi tiết `67/2013/NĐ-CP` và `106/2017/NĐ-CP` |\n| `22/03/2020` | Được sửa đổi, bổ sung tiếp một số điều kiện kinh doanh bởi Nghị định `17-2020-nd-cp` ban hành ngày `05/02/2020` (chưa mở mục riêng trong `registry/van-ban/`) |",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "quan-ly-ngoai-thuong",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "67/2013/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2013-08-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-67-2013-nd-cp-1016.htm"
+    },
+    {
+     "so_hieu": "106/2017/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2017-11-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-106-2017-nd-cp-24749.htm"
+    },
+    {
+     "so_hieu": "57/2018/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-02-19",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-dieu-hanh/-thong-tu-quy-dinh-chi-tiet-mot-so-dieu-cua-cac-nghi-dinh-li.html"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "67-2013-nd-cp#4",
+   "slug": "67-2013-nd-cp",
+   "duong_dan": "wiki/sources/67-2013-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 67/2013/NĐ-CP — Quy định chi tiết Luật Phòng, chống tác hại của thuốc lá về kinh doanh và xuất nhập khẩu thuốc lá",
+   "muc": "Cấu trúc (11 chương, 52 điều — 35 trang PDF Công báo)",
+   "noi_dung": "| Chương | Nội dung chính | Phạm vi điều / Trang PDF |\n|---|---|---|\n| **Chương I** | Những quy định chung (phạm vi điều chỉnh, loại trừ cửa hàng miễn thuế Duty Free Shop; giải thích từ ngữ; nguyên tắc quản lý chuyên ngành Bộ Công Thương) | Điều 1 – Điều 4 (trang 1–3 PDF) |\n| **Chương II** | Đầu tư, mua bán và chế biến nguyên liệu thuốc lá (điều kiện, hồ sơ, thẩm quyền cấp GCN đầu tư trồng cây thuốc lá, Giấy phép mua bán nguyên liệu và Giấy phép chế biến nguyên liệu thuốc lá) | Điều 5 – Điều 16 (trang 3–10 PDF) |\n| **Chương III** | Sản xuất sản phẩm thuốc lá (điều kiện, hồ sơ, thẩm quyền cấp Giấy phép sản xuất thuốc lá; trần sản lượng sản xuất và nhập khẩu; điều chuyển năng lực sản xuất; nhãn hiệu sản phẩm thuốc lá) | Điều 17 – Điều 23 (trang 10–14 PDF) |\n| **Chương IV** | Đầu tư sản xuất thuốc lá (đổi mới thiết bị, công nghệ; sản xuất, gia công thuốc lá xuất khẩu; đầu tư nước ngoài liên doanh, chuyển nhượng sở hữu công nghiệp) | Điều 24 – Điều 25 (trang 14–16 PDF) |\n| **Chương V** | Mua bán sản phẩm thuốc lá, xuất nhập khẩu sản phẩm thuốc lá thương mại & phi thương mại, phòng chống buôn lậu | Điều 26 – Điều 32 (trang 16–24 PDF) |\n| **Chương VI** | Quản lý máy móc thiết bị chuyên ngành thuốc lá, nguyên liệu thuốc lá, giấy cuốn điếu thuốc lá và tem sản phẩm thuốc lá | Điều 33 – Điều 37 (trang 24–28 PDF) |\n| **Chương VII** | Cấp sửa đổi, bổ sung, cấp lại Giấy chứng nhận đủ điều kiện và các loại Giấy phép kinh doanh thuốc lá | Điều 38 – Điều 39 (trang 28–30 PDF) |\n| **Chương VIII** | Phí, lệ phí cấp giấy phép và chế độ báo cáo định kỳ | Điều 40 – Điều 41 (trang 30–31 PDF) |\n| **Chương IX** | Các hành vi vi phạm, thu hồi giấy chứng nhận/giấy phép và xử lý vi phạm | Điều 42 – Điều 44 (trang 31–32 PDF) |\n| **Chương X** | Trách nhiệm quản lý nhà nước (Bộ Công Thương, Bộ Tài chính, Bộ Y tế, các Bộ ngành, UBND cấp tỉnh) | Điều 45 – Điều 49 (trang 32–34 PDF) |\n| **Chương XI** | Điều khoản thi hành (chuyển tiếp giấy phép cũ, hiệu lực từ `15/08/2013`, bãi bỏ `119-2007-nd-cp`) | Điều 50 – Điều 52 (trang 34–35 PDF) |",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "quan-ly-ngoai-thuong",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "67-2013-nd-cp#5",
+   "slug": "67-2013-nd-cp",
+   "duong_dan": "wiki/sources/67-2013-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 67/2013/NĐ-CP — Quy định chi tiết Luật Phòng, chống tác hại của thuốc lá về kinh doanh và xuất nhập khẩu thuốc lá",
+   "muc": "Nội dung trọng tâm về Xuất nhập khẩu & Quản lý chuyên ngành Bộ Công Thương > 1. Phạm vi áp dụng, hàng hóa quản lý chuyên ngành & đối tượng loại trừ (Điều 1 – Điều 4)",
+   "noi_dung": "- **Loại trừ cửa hàng miễn thuế và khu phi thuế quan (khoản 3 Điều 2):** *\"Nghị định này không áp dụng đối với việc nhập khẩu sản phẩm thuốc lá, kinh doanh sản phẩm thuốc lá tại cửa hàng miễn thuế (Duty Free Shop). Hoạt động kinh doanh thuốc lá tại khu phi thuế quan thực hiện theo quy định riêng của Thủ tướng Chính phủ.\"*\n- **Nhóm hàng thuộc quản lý chuyên ngành của Bộ Công Thương (khoản 6 Điều 4):** **Máy móc, thiết bị chuyên ngành thuốc lá, nguyên liệu thuốc lá, giấy cuốn điếu thuốc lá và sản phẩm thuốc lá** đều là hàng hóa thuộc diện quản lý chuyên ngành của Bộ Công Thương.\n- **Giải thích thuật ngữ cốt lõi (Điều 3, sửa đổi bởi Điều 1 `106/2017/NĐ-CP`):**\n  - *Lá thuốc lá*: lá của cây thuốc lá có tên khoa học *Nicotiana tabacum L* và *Nicotiana rustica L*, là nguyên liệu đầu vào của quá trình chế biến nguyên liệu thuốc lá (khoản 1).\n  - *Sản phẩm thuốc lá*: sản phẩm sản xuất từ toàn bộ hay một phần nguyên liệu thuốc lá dưới dạng thuốc điếu, xì gà, thuốc lá sợi dùng để hút tẩu và các dạng khác dùng để hút, nhai, ngửi (khoản 2).\n  - *Sợi thuốc lá*: nguyên liệu được chế biến từ lá thuốc lá sau khi qua các công đoạn thái thành sợi và dùng để sản xuất sản phẩm thuốc lá (khoản 3 đã sửa bởi `106/2017/NĐ-CP`).\n  - *Thương mại nhà nước trong nhập khẩu sản phẩm thuốc lá*: cơ chế nhập khẩu trên cơ sở Nhà nước chỉ định doanh nghiệp đầu mối nhập khẩu sản phẩm thuốc lá (khoản 6).",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "quan-ly-ngoai-thuong",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "106/2017/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2017-11-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-106-2017-nd-cp-24749.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "67-2013-nd-cp#6",
+   "slug": "67-2013-nd-cp",
+   "duong_dan": "wiki/sources/67-2013-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 67/2013/NĐ-CP — Quy định chi tiết Luật Phòng, chống tác hại của thuốc lá về kinh doanh và xuất nhập khẩu thuốc lá",
+   "muc": "Nội dung trọng tâm về Xuất nhập khẩu & Quản lý chuyên ngành Bộ Công Thương > 2. Xuất khẩu, nhập khẩu sản phẩm thuốc lá thương mại và phi thương mại (Điều 30 – Điều 32)",
+   "noi_dung": "- **Nhập khẩu sản phẩm thuốc lá nhằm mục đích thương mại (khoản 1, 2, 5 Điều 30):**\n  - Bắt buộc thực hiện theo cơ chế **thương mại nhà nước** do Bộ Công Thương chỉ định doanh nghiệp đầu mối nhập khẩu (hướng dẫn cụ thể đối với thuốc lá điếu, xì gà tại [[sources/37-2013-tt-bct]] và [[sources/07-2026-tt-bct]], xem thêm [[concepts/nhap-khau-thuoc-la]] và [[concepts/xi-ga]]).\n  - Sản phẩm thuốc lá nhập khẩu tiêu thụ tại Việt Nam bắt buộc phải **dán tem thuốc lá nhập khẩu** do Bộ Tài chính phát hành (điểm b khoản 1 Điều 30 & khoản 4 Điều 37) và đáp ứng đầy đủ quy chuẩn kỹ thuật quốc gia, ghi nhãn cảnh báo sức khỏe như sản phẩm sản xuất trong nước.\n  - Tổng sản lượng sản xuất và nhập khẩu tiêu thụ nội địa của từng doanh nghiệp không được vượt quá sản lượng ghi trong Giấy phép sản xuất sản phẩm thuốc lá (khoản 2 Điều 20).\n- **Xuất khẩu & ủy thác xuất khẩu sản phẩm thuốc lá (khoản 3 Điều 30):**\n  - Thương nhân có **Giấy phép sản xuất sản phẩm thuốc lá**, **Giấy phép phân phối sản phẩm thuốc lá** hoặc **Giấy phép bán buôn sản phẩm thuốc lá** được xuất khẩu sản phẩm thuốc lá có nguồn gốc hợp pháp.\n  - Trường hợp nhận **ủy thác xuất khẩu**, bên nhận ủy thác cũng bắt buộc phải có một trong ba loại giấy phép nêu trên.\n  - Sản lượng thuốc lá xuất khẩu của doanh nghiệp sản xuất **không bị trừ vào hạn mức sản xuất để tiêu thụ trong nước** (điểm b khoản 3 Điều 30) và **không phải dán tem Việt Nam** (khoản 2 Điều 37).\n- **Tạm nhập tái xuất, tạm xuất tái nhập (khoản 4 Điều 30):** Thực hiện theo quy định pháp luật về quản lý ngoại thương và hướng dẫn của Bộ Công Thương.\n- **Nhập khẩu phi thương mại & nhập mẫu nghiên cứu sản xuất thử (Điều 31, bổ sung khoản 4 bởi `106/2017/NĐ-CP`):**\n  - Hành lý người nhập cảnh: không vượt định mức miễn thuế/tiêu chuẩn hành lý do Chính phủ quy định (khoản 1).\n  - Cơ quan đại diện ngoại giao, cơ quan lãnh sự, tổ chức quốc tế tại Việt Nam nhập khẩu để sử dụng thực hiện theo quy định pháp luật Việt Nam (khoản 2).\n  - Doanh nghiệp có **Giấy phép sản xuất sản phẩm thuốc lá** nhập khẩu mẫu để nghiên cứu sản xuất thử phải được Bộ Công Thương cho phép; định lượng mỗi lần **không quá 500 bao** (quy về 20 điếu/bao) đối với thuốc lá điếu và **không quá 50 điếu** đối với xì gà (khoản 3 Điều 31; thủ tục giải quyết trong **07 ngày làm việc** theo khoản 17 Điều 1 `106/2017/NĐ-CP`).\n- **Xử lý thuốc lá giả, thuốc lá nhập lậu (Điều 32, sửa đổi bởi khoản 18 Điều 1 `106/2017/NĐ-CP`):** Đều bị tịch thu để tiêu hủy, trường hợp đặc biệt do Thủ tướng Chính phủ quyết định.",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "quan-ly-ngoai-thuong",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "106/2017/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2017-11-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-106-2017-nd-cp-24749.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "67-2013-nd-cp#7",
+   "slug": "67-2013-nd-cp",
+   "duong_dan": "wiki/sources/67-2013-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 67/2013/NĐ-CP — Quy định chi tiết Luật Phòng, chống tác hại của thuốc lá về kinh doanh và xuất nhập khẩu thuốc lá",
+   "muc": "Nội dung trọng tâm về Xuất nhập khẩu & Quản lý chuyên ngành Bộ Công Thương > 3. Quản lý nhập khẩu máy móc, thiết bị chuyên ngành thuốc lá (Điều 33 – Điều 35)",
+   "noi_dung": "- **Điều kiện & thủ tục nhập khẩu máy móc chuyên ngành (Điều 34):**\n  - Chỉ doanh nghiệp có **Giấy phép sản xuất sản phẩm thuốc lá** hoặc **Giấy phép chế biến nguyên liệu thuốc lá** mới được nhập khẩu và sử dụng máy móc, thiết bị chuyên ngành thuốc lá (khoản 1 Điều 33 & điểm a khoản 1 Điều 34).\n  - Máy móc nhập khẩu phải phù hợp với năng lực sản xuất đã được Bộ Công Thương công bố và có chấp thuận chủ trương đầu tư của Bộ Công Thương (nếu thuộc diện đầu tư).\n  - Doanh nghiệp nộp `01` bộ hồ sơ về Bộ Công Thương; thời hạn Bộ Công Thương trả lời bằng văn bản là **10 ngày làm việc** kể từ ngày nhận đủ hồ sơ (khoản 2 Điều 34). Danh mục máy móc, thiết bị chuyên ngành thuốc lá do Bộ Công Thương ban hành (Thông tư `57/2018/TT-BCT`).\n- **Nhượng bán, xuất khẩu, tái xuất và thanh lý tiêu hủy máy móc (Điều 33 & Điều 35):**\n  - Chỉ được nhượng bán máy móc còn giá trị sử dụng cho doanh nghiệp trong nước có Giấy phép sản xuất/chế biến thuốc lá phù hợp hoặc **xuất khẩu, tái xuất ra nước ngoài**; máy móc hết giá trị sử dụng hoặc thanh lý phải **tiêu hủy dưới sự giám sát của Tổ giám sát tiêu hủy do Bộ Công Thương thành lập** (thời hạn phản hồi của Bộ Công Thương: **15 ngày** — khoản 2, 3 Điều 33).\n  - Máy móc không có giấy tờ nhập khẩu hợp lệ và văn bản đồng ý của Bộ Công Thương (sau thời điểm Chỉ thị `13-1999-ct-ttg`) bị coi là bất hợp pháp, bị tịch thu và chỉ được bán lại cho doanh nghiệp có giấy phép hợp lệ hoặc buộc tiêu hủy (Điều 35).",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "quan-ly-ngoai-thuong",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "57/2018/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-02-19",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-dieu-hanh/-thong-tu-quy-dinh-chi-tiet-mot-so-dieu-cua-cac-nghi-dinh-li.html"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "67-2013-nd-cp#8",
+   "slug": "67-2013-nd-cp",
+   "duong_dan": "wiki/sources/67-2013-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 67/2013/NĐ-CP — Quy định chi tiết Luật Phòng, chống tác hại của thuốc lá về kinh doanh và xuất nhập khẩu thuốc lá",
+   "muc": "Nội dung trọng tâm về Xuất nhập khẩu & Quản lý chuyên ngành Bộ Công Thương > 4. Quản lý nhập khẩu nguyên liệu thuốc lá và giấy cuốn điếu thuốc lá (Điều 36, khoản 2 Điều 15)",
+   "noi_dung": "| Mục đích nhập khẩu | Chủ thể được phép nhập khẩu | Thủ tục & Thời hạn tại Bộ Công Thương |\n|---|---|---|\n| **Sản xuất tiêu thụ trong nước** (khoản 2, 3 Điều 36) | Doanh nghiệp có **Giấy phép sản xuất sản phẩm thuốc lá** hoặc **Giấy phép chế biến nguyên liệu thuốc lá** (hoặc ủy thác qua DN có **Giấy phép mua bán nguyên liệu thuốc lá** theo khoản 2 Điều 15) | Trước **`15/11`** hằng năm gửi báo cáo đăng ký nhu cầu năm sau; căn cứ tổng [[concepts/han-ngach-thue-quan|hạn ngạch thuế quan]] nguyên liệu thuốc lá (xem [[sources/48-2026-tt-bct]]), Bộ Công Thương thông báo chỉ tiêu nhập khẩu trước **`15/12`** hằng năm. Nguyên liệu, giấy cuốn điếu nhập khẩu chỉ được dùng đúng mục đích sản xuất đã đăng ký, **cấm bán ra thị trường** |\n| **Sản xuất xuất khẩu hoặc gia công xuất khẩu sản phẩm thuốc lá** (khoản 4 Điều 36) | Chỉ doanh nghiệp có **Giấy phép sản xuất sản phẩm thuốc lá** | Nộp hợp đồng sản xuất xuất khẩu / gia công xuất khẩu và văn bản đề nghị đến Bộ Công Thương; thời hạn thông báo kế hoạch nhập khẩu: **07 ngày** kể từ ngày nhận đủ hồ sơ |\n| **Chế biến hoặc gia công chế biến nguyên liệu thuốc lá xuất khẩu** (khoản 5 Điều 36) | Chỉ doanh nghiệp có **Giấy phép chế biến nguyên liệu thuốc lá** | Nộp hợp đồng chế biến / gia công xuất khẩu và văn bản đề nghị đến Bộ Công Thương; thời hạn văn bản chấp thuận: **07 ngày** kể từ ngày nhận đủ hồ sơ |",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "quan-ly-ngoai-thuong",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "67-2013-nd-cp#9",
+   "slug": "67-2013-nd-cp",
+   "duong_dan": "wiki/sources/67-2013-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 67/2013/NĐ-CP — Quy định chi tiết Luật Phòng, chống tác hại của thuốc lá về kinh doanh và xuất nhập khẩu thuốc lá",
+   "muc": "Nội dung trọng tâm về Xuất nhập khẩu & Quản lý chuyên ngành Bộ Công Thương > 5. Hệ thống Giấy phép kinh doanh thuốc lá (Chương II, III, V, VII, IX)",
+   "noi_dung": "| Loại Giấy chứng nhận / Giấy phép | Cơ quan cấp | Thời hạn giải quyết | Thời hạn hiệu lực |\n|---|---|---|---|\n| **GCN đủ điều kiện đầu tư trồng cây thuốc lá** (Điều 7–11) | Sở Công Thương | `10` ngày làm việc | `05` năm |\n| **Giấy phép mua bán nguyên liệu thuốc lá** (Điều 9–11) | Sở Công Thương | `10` ngày làm việc | `05` năm |\n| **Giấy phép chế biến nguyên liệu thuốc lá** (Điều 12–14) | Bộ Công Thương | `20` ngày làm việc | `05` năm |\n| **Giấy phép sản xuất sản phẩm thuốc lá** (Điều 17–19) | Bộ Công Thương | `20` ngày làm việc | `05` năm |\n| **Giấy phép phân phối / bán buôn / bán lẻ sản phẩm thuốc lá** (Điều 26–28) | Bộ Công Thương (phân phối) / Sở Công Thương (bán buôn) / Phòng Công Thương (bán lẻ) | `15` ngày làm việc | `05` năm |\n\n- **Cấp sửa đổi, bổ sung và cấp lại (Điều 38–39):** Thời hạn giải quyết `15` ngày làm việc; hồ sơ xin cấp lại do sắp hết hạn nộp trước ít nhất **30 ngày** trước khi giấy phép hết hiệu lực.\n- **Thu hồi giấy phép (Điều 43):** Bị thu hồi khi vi phạm điều kiện đầu tư, kinh doanh hoặc **sau 01 năm kể từ ngày được cấp phép mà không đi vào hoạt động** (khoản 2 Điều 43).",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "quan-ly-ngoai-thuong",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "67-2013-nd-cp#10",
+   "slug": "67-2013-nd-cp",
+   "duong_dan": "wiki/sources/67-2013-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 67/2013/NĐ-CP — Quy định chi tiết Luật Phòng, chống tác hại của thuốc lá về kinh doanh và xuất nhập khẩu thuốc lá",
+   "muc": "Căn cứ pháp lý",
+   "noi_dung": "- **Luật Phòng, chống tác hại của thuốc lá** ngày `18/06/2012` (chưa mở mục riêng trong `registry/van-ban/`).\n- Luật Tổ chức Chính phủ ngày `25/12/2001` (văn bản căn cứ tại thời điểm ban hành năm 2013).",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "quan-ly-ngoai-thuong",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "67-2013-nd-cp#11",
+   "slug": "67-2013-nd-cp",
+   "duong_dan": "wiki/sources/67-2013-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 67/2013/NĐ-CP — Quy định chi tiết Luật Phòng, chống tác hại của thuốc lá về kinh doanh và xuất nhập khẩu thuốc lá",
+   "muc": "Liên kết",
+   "noi_dung": "### Summary & Concepts liên quan\n\n- [[concepts/nhap-khau-thuoc-la]] — Cơ chế thương mại nhà nước và thủ tục nhập khẩu thuốc lá điếu, xì gà\n- [[concepts/xi-ga]] — Quản lý chuyên ngành và điều kiện nhập khẩu xì gà\n- [[concepts/han-ngach-thue-quan]] — Hạn ngạch thuế quan nhập khẩu nguyên liệu thuốc lá (nhóm `24.01`)\n- [[concepts/kiem-tra-chuyen-nganh]] — Quản lý chuyên ngành đối với hàng hóa xuất nhập khẩu\n- [[concepts/doc-tinh-trang-hieu-luc]] — Nguyên tắc tra cứu văn bản gốc kèm chuỗi nghị định sửa đổi, bổ sung\n\n### Related sources\n\n- [[sources/106-2017-nd-cp]] — Nghị định `106/2017/NĐ-CP` sửa đổi, bổ sung một số điều của Nghị định `67/2013/NĐ-CP` từ ngày `01/11/2017`\n- `57/2018/TT-BCT` — Thông tư của Bộ Công Thương quy định chi tiết một số điều của các Nghị định liên quan đến kinh doanh thuốc lá (đã có trong `registry/van-ban/57-2018-tt-bct.yaml`, chưa mở trang wiki riêng)\n- [[sources/37-2013-tt-bct]] & [[sources/07-2026-tt-bct]] — Thông tư quy định nhập khẩu thuốc lá điếu, xì gà và văn bản sửa đổi năm 2026\n- [[sources/48-2026-tt-bct]] — Thông tư hướng dẫn Luật Quản lý ngoại thương (danh mục hạn ngạch thuế quan nguyên liệu thuốc lá)\n- `08-2018-nd-cp` & `17-2020-nd-cp` — Các Nghị định của Chính phủ sửa đổi, cắt giảm điều kiện đầu tư kinh doanh thuộc phạm vi quản lý của Bộ Công Thương (chưa mở mục riêng trong `registry/van-ban/`)",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "quan-ly-ngoai-thuong",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "106/2017/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2017-11-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-106-2017-nd-cp-24749.htm"
+    },
+    {
+     "so_hieu": "67/2013/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2013-08-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-67-2013-nd-cp-1016.htm"
+    },
+    {
+     "so_hieu": "57/2018/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-02-19",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-dieu-hanh/-thong-tu-quy-dinh-chi-tiet-mot-so-dieu-cua-cac-nghi-dinh-li.html"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "67-2013-nd-cp#12",
+   "slug": "67-2013-nd-cp",
+   "duong_dan": "wiki/sources/67-2013-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 67/2013/NĐ-CP — Quy định chi tiết Luật Phòng, chống tác hại của thuốc lá về kinh doanh và xuất nhập khẩu thuốc lá",
+   "muc": "Open questions",
+   "noi_dung": "- Hai nghị định sửa đổi cắt giảm điều kiện kinh doanh chung của Bộ Công Thương (`08-2018-nd-cp` và `17-2020-nd-cp`) và văn bản hợp nhất của Bộ Công Thương đối với `67/2013/NĐ-CP` chưa được mở mục riêng trong `registry/van-ban/` để khép kín đồ thị `sua-doi-dieu` cấp khoản/điểm cho nhóm điều kiện phân phối nội địa (Điều 7–12, Điều 26–27).\n- Thông tư hướng dẫn `57/2018/TT-BCT` (kèm danh mục mã HS máy móc thiết bị chuyên ngành thuốc lá, nguyên liệu thuốc lá và giấy cuốn điếu thuốc lá) hiện đã có toàn văn PDF trong `raw/download/moit.gov.vn/57-2018-tt-bct.pdf`, có thể dựng tiếp trang nguồn chi tiết khi mở rộng nhánh giấy phép BCT.",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "quan-ly-ngoai-thuong",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "67/2013/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2013-08-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-67-2013-nd-cp-1016.htm"
+    },
+    {
+     "so_hieu": "57/2018/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-02-19",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-dieu-hanh/-thong-tu-quy-dinh-chi-tiet-mot-so-dieu-cua-cac-nghi-dinh-li.html"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "67-2013-nd-cp#13",
+   "slug": "67-2013-nd-cp",
+   "duong_dan": "wiki/sources/67-2013-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 67/2013/NĐ-CP — Quy định chi tiết Luật Phòng, chống tác hại của thuốc lá về kinh doanh và xuất nhập khẩu thuốc lá",
+   "muc": "Notes",
+   "noi_dung": "- Đã đọc và đối chiếu toàn văn 35 trang PDF Công báo số `401 + 402` ngày `11/07/2013` (`raw/download/congbaocdn.chinhphu.vn/67-2013-nd-cp.pdf`, `SHA-256: 9387286a2301d0f43b3541b811860648cb6fd511e9d23206beb988e105d61de5`) cùng tệp điều khoản `data/dieu-khoan-day-du/67-2013-nd-cp.dieu.jsonl` (52 điều).",
+   "tags": [
+    "nghi-dinh",
+    "bct",
+    "thuoc-la",
+    "giay-phep",
+    "quan-ly-ngoai-thuong",
+    "con-hieu-luc"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],

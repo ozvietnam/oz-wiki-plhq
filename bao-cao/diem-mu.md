@@ -1,6 +1,6 @@
 # Báo cáo điểm mù — 2026-12-03
 
-Tổng 3079 điểm: **31 cao**, 16 vừa, 3032 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3074 điểm: **31 cao**, 11 vừa, 3032 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
@@ -9,7 +9,6 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 | Được nhắc nhưng chưa có trong sổ | Cao | 22 | `he-thong-hoa` |
 | Sắp hết hiệu lực (≤60 ngày) | Cao | 9 | `hieu-luc` |
 | Sắp có hiệu lực (≤60 ngày) | Vừa | 9 | `doc-hieu` |
-| Văn bản nền tảng (có toàn văn) chưa có trang wiki/sources/ | Vừa | 5 | `doc-hieu` |
 | Thư viện hs-code-api ghi khác sổ | Vừa | 1 | `hieu-luc` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
 | TB-TCHQ cá biệt chưa đối chiếu nguồn A | Thấp | 1367 | `tb-tchq` |
@@ -70,14 +69,6 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **68/2026/TT-BNNMT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **70/2026/TT-BNNMT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **71/2026/TT-BCT có hiệu lực ngày 2027-01-08** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
-
-## Văn bản nền tảng (có toàn văn) chưa có trang wiki/sources/ (5)
-
-- [ ] **106/2017/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/106-2017-nd-cp.md** — Đã có toàn văn (raw/download/congbaocdn.chinhphu.vn/106-2017-nd-cp.pdf) nhưng chưa có wiki/sources/106-2017-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.
-- [ ] **125/2020/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/125-2020-nd-cp.md** — Đã có toàn văn (raw/download/congbaocdn.chinhphu.vn/125-2020-nd-cp.pdf) nhưng chưa có wiki/sources/125-2020-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.
-- [ ] **131/2024/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/131-2024-nd-cp.md** — Đã có toàn văn (raw/download/congbaocdn.chinhphu.vn/131-2024-nd-cp.pdf) nhưng chưa có wiki/sources/131-2024-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.
-- [ ] **51/2019/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/51-2019-nd-cp.md** — Đã có toàn văn (raw/download/congbaocdn.chinhphu.vn/51-2019-nd-cp.pdf) nhưng chưa có wiki/sources/51-2019-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.
-- [ ] **67/2013/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/67-2013-nd-cp.md** — Đã có toàn văn (raw/download/congbaocdn.chinhphu.vn/67-2013-nd-cp.pdf) nhưng chưa có wiki/sources/67-2013-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.
 
 ## Thư viện hs-code-api ghi khác sổ (1)
 
