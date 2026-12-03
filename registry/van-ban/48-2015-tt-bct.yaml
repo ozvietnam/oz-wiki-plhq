@@ -8,6 +8,12 @@ hieu_luc_tu: '2015-12-14'
 tinh_trang: CON_HIEU_LUC
 nhanh:
   - xuat-xu-fta/quy-tac-xuat-xu
+quan_he:
+  sua_doi:
+    - so_hieu: 40/2015/TT-BCT
+      pham_vi: sửa đổi Điều 3 về hiệu lực thi hành sang 20-12-2015
+      tu_ngay: '2015-12-14'
+      can_cu: Điều 1, Điều 2 Thông tư 48/2015/TT-BCT
 nguon:
   - url: https://congbao.chinhphu.vn/van-ban/thong-tu-so-48-2015-tt-bct-18350.htm
     truy_cap: '2026-12-03'
@@ -21,7 +27,11 @@ xac_minh:
   boi: antigravity@ozvietnam
   dieu_khoan:
     - dieu: 1
-      noi_dung: 'Điều 1. Sửa đổi Điều 3 Thông tư số 40/2015/TT-BCT Sửa đổi Điều 3 Thông tư số 40/2015/TT-BCT như sau: “Điều 3. Điều khoản thi hành Thông tư này có hiệu lực thi hành kể từ ngày 20 tháng 12 năm 2015./.” Điều 2. Điều khoản thi hành Thông tư này có hiệu lực thi hành kể từ ngày 14 tháng 12 năm 2015./. BỘ TRƯỞNG Vũ Huy Hoàng'
+      noi_dung: 'Điều 1. Sửa đổi Điều 3 Thông tư số 40/2015/TT-BCT Sửa đổi Điều 3 Thông tư số 40/2015/TT-BCT như sau: “Điều 3. Điều khoản thi hành Thông tư này có hiệu lực thi hành kể từ ngày 20 tháng 12 năm 2015./.”'
+      trang_pdf: 1
+      sha256_pdf: c86274417f2ce433466eb01f53e1e0228727eb3f1996733736d03237202448f6
+    - dieu: 2
+      noi_dung: Điều 2. Điều khoản thi hành Thông tư này có hiệu lực thi hành kể từ ngày 14 tháng 12 năm 2015./.
       trang_pdf: 1
       sha256_pdf: c86274417f2ce433466eb01f53e1e0228727eb3f1996733736d03237202448f6
 ghi_chu: Sửa đổi hiệu lực thi hành Thông tư 40/2015/TT-BCT (VKFTA) từ 01-01-2016 lên 20-12-2015.

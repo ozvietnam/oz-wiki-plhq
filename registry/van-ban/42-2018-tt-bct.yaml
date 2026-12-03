@@ -9,6 +9,12 @@ het_hieu_luc_tu: '2024-03-01'
 tinh_trang: HET_HIEU_LUC
 nhanh:
   - xuat-xu-fta/quy-tac-xuat-xu
+quan_he:
+  sua_doi:
+    - so_hieu: 31/2015/TT-BCT
+      pham_vi: sửa đổi, bổ sung một số điều và thay thế Phụ lục II (PSR)
+      tu_ngay: '2019-01-01'
+      can_cu: Điều 1 Thông tư 42/2018/TT-BCT
 nguon:
   - url: https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2018-tt-bct-27707.htm
     truy_cap: '2026-12-03'
@@ -23,6 +29,10 @@ xac_minh:
   dieu_khoan:
     - dieu: 1
       noi_dung: 'Điều 1. Sửa đổi, bổ sung một số điều của Thông tư số 31/2015/TT-BCT 1. Điều 2 được sửa đổi, bổ sung như sau: “Thủ tục cấp và kiểm tra C/O mẫu AANZ của Việt Nam thực hiện theo quy định tại: 1. Phụ lục III ban hành kèm theo Thông tư này.'
+      trang_pdf: 2
+      sha256_pdf: 3ccc54d8ddd9c0db5d347b89aef126ed478c18c345e765c75e6ae168f10cebfa
+    - dieu: 2
+      noi_dung: Điều 2. Hiệu lực thi hành Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2019/.
       trang_pdf: 2
       sha256_pdf: 3ccc54d8ddd9c0db5d347b89aef126ed478c18c345e765c75e6ae168f10cebfa
 ghi_chu: Lịch sử sửa đổi PSR AANZFTA giai đoạn 2019–2024; đã hết hiệu lực toàn bộ từ 01-03-2024 (bị bãi bỏ bởi Thông tư 02/2024/TT-BCT).

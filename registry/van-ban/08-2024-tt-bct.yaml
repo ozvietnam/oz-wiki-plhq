@@ -15,7 +15,7 @@ nguon:
     truy_cap: '2026-12-03'
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đối chiếu toàn văn PDF Công báo số 601+602 ngày 07-05-2024 có lớp chữ (raw/download/congbaocdn.chinhphu.vn/08-2024-tt-bct.pdf, 3 trang, 5 Điều, SHA-256 09207e23e4dc97a38fb9f13a3209b531b028beb548d45d382826bc3d385fc774): ban hành 22-04-2024, hiệu lực từ 07-06-2024 (Điều 5); sửa đổi, thay thế cụm từ tại Thông tư 10/2009/TT-BCT (VJEPA), 04/2010/TT-BCT (Việt – Lào), 15/2010/TT-BCT (AIFTA) và 28/2012/TT-BCT (đối chiếu không sửa đổi Thông tư 21/2019/TT-BCT của AHKFTA). Đang còn hiệu lực.'
+  pham_vi: 'Đối chiếu toàn văn PDF Công báo số 601+602 ngày 07-05-2024 có lớp chữ (raw/download/congbaocdn.chinhphu.vn/08-2024-tt-bct.pdf, 2 trang, 5 Điều, SHA-256 09207e23e4dc97a38fb9f13a3209b531b028beb548d45d382826bc3d385fc774): ban hành 22-04-2024, hiệu lực từ 07-06-2024 (Điều 5); sửa đổi, thay thế cụm từ tại Thông tư 10/2009/TT-BCT (VJEPA), 04/2010/TT-BCT (Việt – Lào), 15/2010/TT-BCT (AIFTA) và 28/2012/TT-BCT (đối chiếu không sửa đổi Thông tư 21/2019/TT-BCT của AHKFTA). Đang còn hiệu lực.'
   hieu_luc_da_doi_chieu: true
   ngay: '2026-12-03'
   boi: antigravity@ozvietnam
@@ -47,3 +47,17 @@ tu_khoa:
   - vn-lao
   - xuat-xu
 toan_van: raw/download/congbaocdn.chinhphu.vn/08-2024-tt-bct.pdf
+quan_he:
+  sua_doi:
+    - so_hieu: 10/2009/TT-BCT
+      pham_vi: thay thế cụm từ tên cơ quan tại khoản 2 Điều 11 và các phụ lục
+      tu_ngay: '2024-06-07'
+      can_cu: Điều 1 Thông tư 08/2024/TT-BCT
+    - so_hieu: 04/2010/TT-BCT
+      pham_vi: thay thế cụm từ tên cơ quan tại khoản 2 Điều 11 và các phụ lục
+      tu_ngay: '2024-06-07'
+      can_cu: Điều 2 Thông tư 08/2024/TT-BCT
+    - so_hieu: 15/2010/TT-BCT
+      pham_vi: thay thế cụm từ tên cơ quan tại khoản 2 Điều 11 và các phụ lục
+      tu_ngay: '2024-06-07'
+      can_cu: Điều 3 Thông tư 08/2024/TT-BCT

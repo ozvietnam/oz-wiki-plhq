@@ -15,7 +15,7 @@ nguon:
     truy_cap: '2026-12-03'
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đối chiếu toàn văn PDF Công báo số 161 ngày 27-03-2026 có lớp chữ (raw/download/congbaocdn.chinhphu.vn/12-2026-tt-bct.pdf, 7 trang, 3 Điều, SHA-256 00eca03b1424211824f455fb720b1e46744073406d24390769cb1fbfc2848579): ban hành 09-03-2026, hiệu lực từ 01-05-2026 (Điều 3); Điều 1 bãi bỏ toàn bộ 25 văn bản BCT cũ (chủ yếu lĩnh vực điện lực, quy chuẩn kỹ thuật, bình ổn giá không thuộc sổ hiện tại); Điều 2 khoản 2–4 bãi bỏ cụm từ "tổ chức được / giao nhiệm vụ" tại khoản 2 Điều 4 Thông tư 40/2025/TT-BCT, 44/2025/TT-BCT (AANZFTA) và 49/2025/TT-BCT (AKFTA). Đang còn hiệu lực.'
+  pham_vi: 'Đối chiếu toàn văn PDF Công báo số 161 ngày 27-03-2026 có lớp chữ (raw/download/congbaocdn.chinhphu.vn/12-2026-tt-bct.pdf, 4 trang Công báo tr. 3–6, 3 Điều, SHA-256 00eca03b1424211824f455fb720b1e46744073406d24390769cb1fbfc2848579): ban hành 09-03-2026, hiệu lực từ 01-05-2026 (khoản 1 Điều 3); Điều 1 bãi bỏ toàn bộ 22 văn bản QPPL BCT cũ (mục 1–22, không thuộc sổ hiện tại); Điều 2 khoản 3–5 bãi bỏ cụm từ "tổ chức được / giao nhiệm vụ theo thẩm quyền" và "tổ chức được / giao nhiệm vụ" tại khoản 2 Điều 4 Thông tư 40/2025/TT-BCT (khoản 3), 44/2025/TT-BCT (khoản 4, AANZFTA) và 49/2025/TT-BCT (khoản 5, AKFTA). Đang còn hiệu lực.'
   hieu_luc_da_doi_chieu: true
   ngay: '2026-12-03'
   boi: antigravity@ozvietnam
@@ -39,3 +39,17 @@ tu_khoa:
   - co
   - xuat-xu
 toan_van: raw/download/congbaocdn.chinhphu.vn/12-2026-tt-bct.pdf
+quan_he:
+  sua_doi:
+    - so_hieu: 40/2025/TT-BCT
+      pham_vi: bãi bỏ cụm từ tại khoản 2 Điều 4
+      tu_ngay: '2026-05-01'
+      can_cu: khoản 3 Điều 2 Thông tư 12/2026/TT-BCT
+    - so_hieu: 44/2025/TT-BCT
+      pham_vi: bãi bỏ cụm từ tại khoản 2 Điều 4
+      tu_ngay: '2026-05-01'
+      can_cu: khoản 4 Điều 2 Thông tư 12/2026/TT-BCT
+    - so_hieu: 49/2025/TT-BCT
+      pham_vi: bãi bỏ cụm từ tại khoản 2 Điều 4
+      tu_ngay: '2026-05-01'
+      can_cu: khoản 5 Điều 2 Thông tư 12/2026/TT-BCT
