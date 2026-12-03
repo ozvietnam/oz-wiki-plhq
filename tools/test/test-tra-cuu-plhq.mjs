@@ -1864,6 +1864,44 @@ function docMau(overrides) {
       cepaTop5.includes('24/2026/TT-BCT'),
       JSON.stringify(cepaTop5),
     );
+
+    // (14g) Không chặn oan OOS do đồng âm bỏ dấu ("sơ đồ" vs "sổ đỏ", "chứng cứ" vs "chung cư", "thị thực" thuyền viên/thương nhân biên giới)
+    const counterQueries = [
+      ['so_do_ham_hang', 'Không cung cấp sơ đồ hầm hàng khi cơ quan hải quan khám xét phương tiện vận tải bị xử phạt hành chính thế nào?'],
+      ['so_do_kho_ngoai_quan', 'Sơ đồ thiết kế khu vực kho bãi kho ngoại quan và vị trí lắp đặt camera giám sát hải quan quy định ở văn bản nào?'],
+      ['chung_cu_shtt', 'Thủ tục thu thập chứng cứ, cung cấp thông tin để đề nghị tạm dừng làm thủ tục hải quan bảo vệ quyền sở hữu trí tuệ?'],
+      ['chung_cu_dien_tu', 'Chứng cứ điện tử, dữ liệu điện tử trong xử phạt vi phạm hành chính lĩnh vực hải quan được sử dụng thế nào?'],
+      ['chung_cu_ktstq', 'Quy định về thu thập chứng cứ, kiểm tra hồ sơ trong kiểm tra sau thông quan tại trụ sở doanh nghiệp?'],
+      ['thi_thuc_thuyen_vien', 'Thủ tục cấp thị thực cho thuyền viên tàu biển nước ngoài và thương nhân biên giới nhập cảnh qua cửa khẩu cảng biển thế nào?'],
+      ['unaccented_so_do', 'Thu tuc kiem tra so do ham hang va kho ngoai quan hai quan?'],
+      ['unaccented_chung_cu', 'Thu thap chung cu dien tu xu phat hanh chinh hai quan?'],
+    ];
+    const counterRes = counterQueries.map(([id, q]) => {
+      const r = hoiPhapLuat(root, q, { limit: 5 });
+      return { id, trust: r.do_tin_cay_tra_loi, oos: Boolean(r.ngoai_pham_vi), n: r.van_ban_lien_quan.length };
+    });
+    t(
+      '(14g) Hồi quy phản biện: sơ đồ hầm hàng/kho ngoại quan, chứng cứ SHTT/điện tử/KTSTQ và thị thực thuyền viên không bị OOS chặn oan (cả có dấu lẫn không dấu)',
+      counterRes.every((x) => !x.oos && x.trust !== 'KHONG_TIM_THAY' && x.n > 0),
+      JSON.stringify(counterRes),
+    );
+
+    // (14h) Câu dân sự thật (sổ đỏ đất ở, căn hộ chung cư, xin visa du lịch, vượt đèn đỏ không dấu) vẫn bị cổng OOS chặn
+    const civilOos = [
+      ['so_do_dat_o', 'Thủ tục sang tên sổ đỏ quyền sử dụng đất ở tại văn phòng đăng ký đất đai mất bao lâu?'],
+      ['can_ho_chung_cu', 'Mua căn hộ chung cư thương mại nội địa ký hợp đồng đặt cọc thế nào?'],
+      ['visa_du_lich', 'Thủ tục xin thị thực du lịch cho khách nước ngoài qua cửa khẩu sân bay quốc tế Tân Sơn Nhất?'],
+      ['unaccented_can_ho_chung_cu', 'Mua can ho chung cu noi dia ky hop dong dat coc the nao?'],
+      ['unaccented_vuot_den_do', 'Dieu khien xe o to vuot den do bi phat bao nhieu tien?'],
+    ].map(([id, q]) => {
+      const r = hoiPhapLuat(root, q, { limit: 5 });
+      return { id, trust: r.do_tin_cay_tra_loi, oos: Boolean(r.ngoai_pham_vi) };
+    });
+    t(
+      '(14h) Câu dân sự thật (sổ đỏ đất ở, căn hộ chung cư, visa du lịch, vượt đèn đỏ) vẫn bị chặn KHONG_TIM_THAY',
+      civilOos.every((x) => x.oos && x.trust === 'KHONG_TIM_THAY'),
+      JSON.stringify(civilOos),
+    );
   }
 }
 

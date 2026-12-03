@@ -1982,6 +1982,58 @@ function layChaHuongDanTuTen(doc, store) {
 }
 
 /**
+ * Phân loại câu hỏi dân sự / nội địa thuần túy theo đúng NFC có dấu (khi có dấu) hoặc cụm có ngữ cảnh (khi không dấu),
+ * tránh đồng âm bỏ dấu ("sơ đồ" vs "sổ đỏ", "chứng cứ" vs "chung cư", "tạm giảm" vs "tạm giam", "vượt đến đó" vs "vượt đèn đỏ").
+ */
+export function phanLoaiChuDeDanSuNoiDia(qInfo) {
+  if (!qInfo || !qInfo.norm) {
+    return { laChuDeThuanDanSuNoiDia: false, laChuDeDanSuNoiDia: false };
+  }
+  const hasD = Boolean(qInfo.hasDiacritics);
+  const src = hasD ? qInfo.nfcLower : qInfo.norm;
+  const boundary = (pat) => new RegExp(`(?<![\\p{L}\\p{N}])(?:${pat})(?![\\p{L}\\p{N}])`, 'u');
+
+  const laNguCanhBienPhongXnk = hasD
+    ? boundary('thuyền\\s+viên|tàu\\s+biển|thương\\s+nhân\\s+biên\\s+giới|cư\\s+dân\\s+biên\\s+giới|phương\\s+tiện\\s+vận\\s+tải|hàng\\s+hóa|hành\\s+lý|hải\\s+quan|tờ\\s+khai|xuất\\s+nhập\\s+khẩu|xnk').test(src)
+    : boundary('thuyen\\s+vien|tau\\s+bien|thuong\\s+nhan\\s+bien\\s+gioi|cu\\s+dan\\s+bien\\s+gioi|phuong\\s+tien\\s+van\\s+tai|hang\\s+hoa|hanh\\s+ly|hai\\s+quan|to\\s+khai|xuat\\s+nhap\\s+khau|xnk').test(src);
+
+  const laThuanDanSuCore = hasD
+    ? boundary(
+        'ly\\s+hôn|chia\\s+tài\\s+sản|thừa\\s+kế|di\\s+chúc|sổ\\s+đỏ|quyền\\s+sử\\s+dụng\\s+đất'
+        + '|sang\\s+tên\\s+(?:sổ\\s+đỏ|nhà\\s+đất|quyền\\s+sử\\s+dụng|căn\\s+hộ|xe(?:\\s+(?:máy|ô\\s+tô|cá\\s+nhân))?)'
+        + '|vượt\\s+đèn\\s+đỏ|bằng\\s+lái\\s+xe|giấy\\s+phép\\s+lái\\s+xe|nồng\\s+độ\\s+cồn'
+        + '|giảm\\s+trừ\\s+gia\\s+cảnh|thu\\s+nhập\\s+cá\\s+nhân|tncn|nghỉ\\s+hưu|bảo\\s+hiểm\\s+xã\\s+hội|bhxh'
+        + '|trợ\\s+cấp\\s+thôi\\s+việc|trợ\\s+cấp\\s+thất\\s+nghiệp|học\\s+phí|sinh\\s+viên\\s+đại\\s+học'
+        + '|thuê\\s+căn\\s+hộ|chung\\s+cư|tạm\\s+giam|tố\\s+tụng\\s+hình\\s+sự|công\\s+thức\\s+nấu|bóng\\s+đá|việt\\s+vị',
+      ).test(src)
+    : boundary(
+        'ly\\s+hon|chia\\s+tai\\s+san|quyen\\s+su\\s+dung\\s+dat|bang\\s+lai\\s+xe|giay\\s+phep\\s+lai\\s+xe|nong\\s+do\\s+con'
+        + '|giam\\s+tru\\s+gia\\s+canh|thu\\s+nhap\\s+ca\\s+nhan|tncn|nghi\\s+huu|bao\\s+hiem\\s+xa\\s+hoi|bhxh'
+        + '|tro\\s+cap\\s+thoi\\s+viec|tro\\s+cap\\s+that\\s+nghiep|sinh\\s+vien\\s+dai\\s+hoc|to\\s+tung\\s+hinh\\s+su|cong\\s+thuc\\s+nau|bong\\s+da'
+        + '|(?:lam|cap|sang\\s+ten|the\\s+chap)\\s+so\\s+do|so\\s+do\\s+(?:dat|nha|quyen\\s+su\\s+dung)'
+        + '|(?:can\\s+ho|mua\\s+ban|thue|ban\\s+giao|phi\\s+quan\\s+ly)\\s+chung\\s+cu|chung\\s+cu\\s+(?:mini|thuong\\s+mai|cu\\s+dan)|thue\\s+can\\s+ho'
+        + '|thua\\s+ke\\s+(?:tai\\s+san|dat|theo\\s+phap\\s+luat|di\\s+san)|khai\\s+nhan\\s+thua\\s+ke'
+        + '|(?:lap|nguoi\\s+mat|de\\s+lai)\\s+di\\s+chuc|di\\s+chuc\\s+(?:hop\\s+phap|thua\\s+ke)'
+        + '|(?:lenh|thoi\\s+han|gia\\s+han)\\s+tam\\s+giam|dong\\s+hoc\\s+phi|mien\\s+giam\\s+hoc\\s+phi'
+        + '|(?:xe\\s+(?:may|o\\s+to|tai)|giao\\s+thong|den\\s+tin\\s+hieu)\\s+[^.]*vuot\\s+den\\s+do|vuot\\s+den\\s+do\\s+(?:bi\\s+phat|tru\\s+diem|o\\s+to|xe)',
+      ).test(src);
+
+  const laThiThucDuLichOos = !laNguCanhBienPhongXnk && (hasD
+    ? boundary('thị\\s+thực\\s+du\\s+lịch|xin\\s+thị\\s+thực|cấp\\s+thị\\s+thực|visa\\s+du\\s+lịch|e-?visa').test(src)
+    : boundary('thi\\s+thuc\\s+du\\s+lich|xin\\s+thi\\s+thuc|cap\\s+thi\\s+thuc|visa\\s+du\\s+lich|e-?visa').test(src));
+
+  const laChuDeThuanDanSuNoiDia = laThuanDanSuCore || laThiThucDuLichOos;
+  const laDanSuMoRong = hasD
+    ? boundary('thành\\s+lập\\s+công\\s+ty|hợp\\s+đồng\\s+lao\\s+động|người\\s+lao\\s+động|bộ\\s+luật\\s+lao\\s+động|tranh\\s+chấp\\s+lao\\s+động').test(src)
+    : boundary('thanh\\s+lap\\s+cong\\s+ty|hop\\s+dong\\s+lao\\s+dong|nguoi\\s+lao\\s+dong|bo\\s+luat\\s+lao\\s+dong|tranh\\s+chap\\s+lao\\s+dong').test(src);
+
+  return {
+    laChuDeThuanDanSuNoiDia,
+    laChuDeDanSuNoiDia: laChuDeThuanDanSuNoiDia || laDanSuMoRong,
+  };
+}
+
+/**
  * Nhận diện câu hỏi yêu cầu chính sách miễn/giảm/hoàn thuế XNK (giữ câu hỗn hợp XNK+GTGT, loại câu thuần GTGT/VAT).
  */
 export function laYeuCauMienGiamHoanThueXnk(normText, requireExplicitMien = false) {
@@ -4427,10 +4479,7 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay } = {}) 
   );
 
   // Kiểm tra cổng ngoài phạm vi thống kê (OOS Gate) bằng BM25 + độ phủ IDF + bigram đồng xuất hiện + biên miền PLHQ
-  const laChuDeThuanDanSuNoiDia =
-    /\b(?:ly\s+hon|chia\s+tai\s+san|thua\s+ke|di\s+chuc|so\s+do|quyen\s+su\s+dung\s+dat|sang\s+ten|vuot\s+den\s+do|bang\s+lai\s+xe|giay\s+phep\s+lai\s+xe|nong\s+do\s+con|giam\s+tru\s+gia\s+canh|thu\s+nhap\s+ca\s+nhan|tncn|nghi\s+huu|bao\s+hiem\s+xa\s+hoi|bhxh|tro\s+cap\s+thoi\s+viec|tro\s+cap\s+that\s+nghiep|hoc\s+phi|sinh\s+vien\s+dai\s+hoc|thue\s+can\s+ho|chung\s+cu|tam\s+giam|to\s+tung\s+hinh\s+su|cong\s+thuc\s+nau|bong\s+da|viet\s+vi|thi\s+thuc\s+du\s+lich|xin\s+thi\s+thuc|cap\s+thi\s+thuc|e-?visa)\b/.test(qInfo.norm);
-  const laChuDeDanSuNoiDia = laChuDeThuanDanSuNoiDia
-    || /\b(?:thanh\s+lap\s+cong\s+ty|hop\s+dong\s+lao\s+dong|nguoi\s+lao\s+dong|bo\s+luat\s+lao\s+dong|tranh\s+chap\s+lao\s+dong)\b/.test(qInfo.norm);
+  const { laChuDeThuanDanSuNoiDia, laChuDeDanSuNoiDia } = phanLoaiChuDeDanSuNoiDia(qInfo);
   const coNeoMienXnk =
     /\b(?:hai\s+quan|xuat\s+khau|nhap\s+khau|xnk|thong\s+quan|to\s+khai|ma\s+hs|hs\s+code|xuat\s+xu|c\/o|tri\s+gia|chong\s+ban\s+pha\s+gia|tu\s+ve|chong\s+tro\s+cap|thue\s+tro\s+cap|dncx|kcx|che\s+xuat|gia\s+cong|sxxk|tntx|tam\s+nhap|tai\s+xuat|qua\s+canh|ngoai\s+quan|cua\s+khau|cang\s+bien|van\s+don|ktcn|kiem\s+tra\s+chuyen\s+nganh|kiem\s+dich|hop\s+quy|qcvn|tcvn|nhan\s+phu|hoa\s+chat|tien\s+chat|cas|buon\s+lau|bien\s+gioi|ngoai\s+thuong|bieu\s+thue|ptpl|xac\s+dinh\s+truoc|sau\s+thong\s+quan|ktstq|thiet\s+bi\s+y\s+te|an\s+toan\s+buc\s+xa|mat\s+ma\s+dan\s+su)\b/.test(qInfo.norm);
 
