@@ -10,12 +10,12 @@
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "canh_bao_tang_nhap": "Tầng TOM_TAT_NHAP được trích tự động bởi LLM (da_soat: false) — CHỈ dùng để định vị điều khoản, KHÔNG trích dẫn nguyên văn hay làm căn cứ pháp lý; chỉ dùng NGUYEN_VAN_NGUON_A để trích dẫn căn cứ.",
  "thong_ke": {
-  "so_van_ban_nguon_a": 597,
-  "so_dieu_khoan_nguon_a": 13531,
+  "so_van_ban_nguon_a": 600,
+  "so_dieu_khoan_nguon_a": 13608,
   "so_van_ban_tom_tat_nhap": 88,
   "so_dieu_khoan_tom_tat_nhap": 3684,
   "so_tep_doc_hieu": 91,
-  "so_tep_dieu_khoan_day_du": 535,
+  "so_tep_dieu_khoan_day_du": 546,
   "so_tep_sua_doi_dieu": 127,
   "so_tac_dong_dieu": 1845,
   "so_dieu_co_lich_su_sua_doi": 900,
@@ -4862,6 +4862,15 @@
      "lich_su_tac_dong": []
     },
     {
+     "id": "vb:03-2024-tt-byt:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Nguyên tắc, tiêu chí xây dựng danh mục thuốc Thuốc đưa vào danh mục phải đáp ứng tất cả các nguyên tắc, tiêu chí sau đây: 1. Có ít nhất từ 03 (ba) giấy đăng ký lưu hành của ít nhất 03 (ba) hãng sản xuất trong nước đáp ứng nguyên tắc, tiêu chuẩn EU-GMP hoặc tương đương EU-GMP và đáp ứng tiêu chí kỹ thuật Nhóm 1, Nhóm 2 theo quy định tại Thông tư quy định về đấu thầu thuốc tại cơ sở y tế công lập do Bộ trưởng Bộ Y tế ban hành. 2. Giá thuốc sản xuất trong nước (giá thuốc trúng thầu trung bình theo phương pháp tính trung bình cộng) không cao hơn so với giá thuôc nhập khâu on oF tiêu chí kỹ thuật tương đương (phù hợp với các quy định ưu đãi cho thuốc sản xuất trong nước tại Luật Đấu thâu). 3. Có khả năng cung cấp thuốc cho các cơ sở y tế.",
+     "sha256_pdf": "194c29ec2bef960fc245b0537c2dabd2f34197774f4971a400b9a8548624a408",
+     "van": "7c5db34ee00f9d4a256fc629fabfbfe0158bf116dc374b19da5bac622955c079",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
      "id": "vb:03-2024-tt-byt:d:3",
      "dieu": 3,
      "noi_dung": "Điều 3. Ban hành và công bố danh mục thuốc 1. Ban hành kèm theo Thông tư này danh mục 93 thuốc có ít nhất 03 hãng trong nước sản xuất trên dây chuyền sản xuất thuốc đáp ứng nguyên tắc, tiêu chuân EU-GMP hoặc tương đương EU-GMP và đáp ứng tiêu chí kỹ thuật theo quy định của Bộ Y tế và về chất lượng, giá, khả năng cung cấp. 2. Công bố danh mục 93 thuốc tại Phụ lục ban hành kèm theo Thông tư này trên Công thông tin điện tử của Bộ Y tế và Trang thông tin điện tử của Cục Quản lý Dược.",
@@ -4895,6 +4904,15 @@
      "noi_dung": "Điều 6. Điều khoản chuyền tiếp Đối với những gói thầu đã được phê duyệt kế hoạch lựa chọn nhà thầu và đã phát hành hồ sơ mời thầu, hồ sơ yêu cầu trước ngày Thông tư này có hiệu lực thi hành thì được tiếp tục thực hiện theo các quy định trước ngày Thông tư này có hiệu lực thi hành; trừ trường hợp các đơn vị, cơ sở y tế tự nguyện thực hiện theo quy định tại Thông tư này kể từ ngày Thông tư này có hiệu lực thi hành.",
      "trang_pdf": 2,
      "van": "d3832961f9b28506218f3deef448f0dac9c0fa6c1d5644dc431fc8e25781780d",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:03-2024-tt-byt:d:7",
+     "dieu": 7,
+     "noi_dung": "Điều 7. Trách nhiệm thi hành 1. Chánh Văn phòng Bộ, Cục trưởng Cục Quản lý Dược, Vụ trưởng Vụ Kế hoạch - Tài chính, Thủ trưởng các đơn vị liên quan chịu trách nhiệm thi hành Thông tư này. wy + 2. Trong quá trình thực hiện, nếu có khó khăn vướng mắc, đề nghị các cơ quan, tô chức, cá nhân kịp thời phản ánh vê Bộ Y tê (Cục Quản lý Dược) đê xem xét, giải quyết./. Re",
+     "sha256_pdf": "194c29ec2bef960fc245b0537c2dabd2f34197774f4971a400b9a8548624a408",
+     "van": "3efc25494b88a16144d8a3329ed8bfd0c94415c3c3d7ad1e77b5cc7a34de87c2",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -19300,9 +19318,9 @@
     {
      "id": "vb:09-2026-tt-bct:d:3",
      "dieu": 3,
-     "noi_dung": "Điều 3. Điều khoản chuyên tiếp Đối với các sản phẩm sữa dang lỏng đã tự công bố trước thời điểm Thông tư này có hiệu lực thi hành, tổ chức, cá nhân được tiếp tục sản xuất, kinh doanh, nhập khẩu sản phẩm cho đến khi hoàn thành việc đăng ký bản công bé hợp quy.",
-     "trang_pdf": 2,
-     "van": "c8cb75af05121addca6f19821b57d8491346312fca1e84e1c5d3918ebb615e48",
+     "noi_dung": "Điều 3. Điều khoản chuyên tiếp Đối với các sản phẩm sữa dang lỏng đã tự công bố trước thời điểm Thông tư này có hiệu lực thi hành, tổ chức, cá nhân được tiếp tục sản xuất, kinh doanh, nhập khẩu sản phẩm cho đến khi hoàn thành việc đăng ký bản công bé hợp quy. Tổ chức, cá nhân có trách nhiệm hoàn thành việc đăng ký bản công bố hợp . quy đối với các sản phẩm sữa dạng lỏng trong thời hạn theo quy định hiện hành.",
+     "sha256_pdf": "e00bb060c7da4724d3125b7dd8c83cb6ee9fe817aef3d9aefa6708a63dab77ac",
+     "van": "6baf5f15d9054eaa6a6cac5a9719119d329ab41958ca488695318a8e7e2d6ee1",
      "trang_thai_dieu": "DA_SUA_DOI",
      "lich_su_tac_dong": [
       {
@@ -20379,9 +20397,9 @@
     {
      "id": "vb:10-2026-tt-bct:d:5",
      "dieu": 5,
-     "noi_dung": "Điều 5. Tổ chức thực hiện 1. Cục trưởng Cục Công nghiệp có trách nhiệm tổ chức, hướng dẫn, phổ biến, tuyên truyên, triên khai thực hiện Thông tư này. 2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố; Thủ trưởng các cơ quan, đơn vị thuộc và trực thuộc Bộ Công Thương; và các tổ chức, cá nhân liên quan đên hoạt động kinh doanh, lưu thông dầu thực vật tỉnh chế chịu trách nhiệm thi hành Thông tư này.",
-     "trang_pdf": 2,
-     "van": "25ee6ebed9000b33f2581d6f76e86059ed6576b32311aa8f3dbffd4a6d4cb934",
+     "noi_dung": "Điều 5. Tổ chức thực hiện 1. Cục trưởng Cục Công nghiệp có trách nhiệm tổ chức, hướng dẫn, phổ biến, tuyên truyên, triên khai thực hiện Thông tư này. 2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố; Thủ trưởng các cơ quan, đơn vị thuộc và trực thuộc Bộ Công Thương; và các tổ chức, cá nhân liên quan đên hoạt động kinh doanh, lưu thông dầu thực vật tỉnh chế chịu trách nhiệm thi hành Thông tư này. 3. Trong quá trình thực hiện, nếu có khó khăn vướng mắc, cơ quan, tô chức, cá nhân kịp thời phản ánh bằng văn bản về Bộ Công Thương (Cục Công nghiệp) để được hướng dẫn hoặc nghiên cứu sửa đổi, bỗ sung cho phù hợp./.",
+     "sha256_pdf": "f1ca29549af9bade4b893e793c3eb0a6f2e09373b0838a85458c6d397bb3334a",
+     "van": "7d7fb2325dc507a0de5dba2a09eaa76419ee6910ee59ef21a252545f35646e14",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -73233,13 +73251,509 @@
    "lop_du_lieu": "LUAT",
    "dieu_khoan": [
     {
+     "id": "vb:18-2018-tt-bnnptnt:d:1:k:1",
+     "dieu": 1,
+     "noi_dung": "1. Bổ sung cụm từ “và phương thức đánh giá sự phù hợp sản phẩm thuốc thú y” tại tên Điều 20; bổ sung khoản 5 Điều 20 như sau: “5. Việc đánh giá sự phù hợp của sản phẩm thuốc thú y sản xuất trong nước được thực hiện theo phương thức 2 hoặc phương thức 5 quy định tại Thông tư số 28/2012/TT-BKHCN ngày 12/12/2012 của Bộ trưởng Bộ Khoa học và Công nghệ quy định về công bố hợp chuẩn, công bố hợp quy và phương thức đánh giá sự phù hợp với tiêu chuẩn, quy chuẩn kỹ thuật (sau đây viết tắt là Thông tư số 28/2012/TT-BKHCN). Trường hợp cơ sở sản xuất thuốc thú y đã có giấy chứng nhận thực hành tốt sản xuất thuốc (GMP) do Cục Thú y cấp còn hiệu lực hoặc có giấy chứng nhận đủ điều kiện sản xuất thuốc thú y do Cục Thú y cấp còn hiệu lực, không cần phải đánh giá quá trình sản xuất.”",
+     "khoan": 1,
+     "trang_pdf": 2,
+     "sha256_pdf": "010824e73508442d6d7129c85d47e99306c3c81ccfc76988e297b40329484f94",
+     "van": "b127d0330bc8c9c4e69f688a3cf115129dbaf476b504ca169392cc3c32ae4d8d",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "12/2020/TT-BNNPTNT",
+       "slug_nguon": "12-2020-tt-bnnptnt",
+       "slug_dich": "18-2018-tt-bnnptnt",
+       "id_dieu_nguon": "vb:12-2020-tt-bnnptnt:d:26",
+       "id_dieu_dich": "vb:18-2018-tt-bnnptnt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 26,
+       "khoan_nguon": null,
+       "khoan_dich": "21",
+       "phu_luc_dich": null,
+       "tu_ngay": "2020-12-25",
+       "trang_pdf": 19,
+       "can_cu": "Điều 26 12/2020/TT-BNNPTNT",
+       "trich_yeu": "Điều 26. Sửa đổi, bổ sung một số điều của Thông tư số 18/2018/TT-BNNPTNT Sửa đổi, bổ sung khoản 21 Điều 1 Thông tư số 18/2018/TT-BNNPTNT, như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
+     "id": "vb:18-2018-tt-bnnptnt:d:1:k:2",
+     "dieu": 1,
+     "noi_dung": "2. Bổ sung khoản 4 Điều 21 như sau: “4. Khi nhập khẩu thuốc, nguyên liệu làm thuốc thú y để sản xuất, kinh doanh, cơ sở sản xuất thuốc thú y đã có giấy chứng nhận thực hành tốt sản xuất thuốc (GMP) hoặc có giấy chứng nhận đủ điều kiện sản xuất thuốc thú y do Cục Thú y cấp còn hiệu lực không phải làm thủ tục cấp giấy chứng nhận đủ điều kiện nhập khẩu thuốc thú y đối với thuốc thú y cùng loại đang được phép sản xuất.” 3. Tên khoản 3 Điều 22 được sửa đổi, bổ sung như sau: “3. Hồ sơ nhập khẩu thuốc thú y để tham gia trưng bày triển lãm, hội chợ, nghiên cứu khoa học, phòng, trị bệnh cho động vật quý hiếm, gồm:” 4. Thay đổi cụm từ “Tóm tắt đặc tính sản phẩm” thành “Tóm tắt đặc tính của sản phẩm theo mẫu quy định tại Phụ lục VIII ban hành kèm theo Thông tư này” tại điểm e khoản 2, điểm đ khoản 3, điểm d khoản 5 Điều 22. 5. Tên khoản 7 Điều 22 được sửa đổi, bổ sung như sau: “7. Hồ sơ nhập khẩu nguyên liệu làm thuốc thú y (trừ hồ sơ nhập khẩu nguyên liệu làm thuốc thú y là dung môi, tá dược gồm tài liệu quy định tại điểm a, điểm d, điểm đ khoản này), gồm:”.",
+     "khoan": 2,
+     "trang_pdf": 2,
+     "sha256_pdf": "010824e73508442d6d7129c85d47e99306c3c81ccfc76988e297b40329484f94",
+     "van": "632c6683e3030fe7ebb2444e2f65747e9586461d37d3cdcb6dcfe409cfa610ff",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "12/2020/TT-BNNPTNT",
+       "slug_nguon": "12-2020-tt-bnnptnt",
+       "slug_dich": "18-2018-tt-bnnptnt",
+       "id_dieu_nguon": "vb:12-2020-tt-bnnptnt:d:26",
+       "id_dieu_dich": "vb:18-2018-tt-bnnptnt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 26,
+       "khoan_nguon": null,
+       "khoan_dich": "21",
+       "phu_luc_dich": null,
+       "tu_ngay": "2020-12-25",
+       "trang_pdf": 19,
+       "can_cu": "Điều 26 12/2020/TT-BNNPTNT",
+       "trich_yeu": "Điều 26. Sửa đổi, bổ sung một số điều của Thông tư số 18/2018/TT-BNNPTNT Sửa đổi, bổ sung khoản 21 Điều 1 Thông tư số 18/2018/TT-BNNPTNT, như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
+     "id": "vb:18-2018-tt-bnnptnt:d:1:k:6",
+     "dieu": 1,
+     "noi_dung": "6. Thay đổi cụm từ “Điều 10 Nghị định số 89/2006/NĐ-CP ngày 30/8/2006 của Chính phủ quy định về nhãn hàng hóa (sau đây gọi là Nghị định số 89/2006/NĐ-CP)” thành cụm từ “Điều 9 Nghị định số 43/2017/NĐ-CP ngày 14/4/2017 của Chính phủ quy định về nhãn hàng hóa (sau đây gọi là Nghị định số 43/2017/NĐ-CP)” tại khoản 4 Điều 24; cụm từ “khoản 1 Điều 6 của Nghị định số 89/2006/NĐ-CP” thành cụm từ “Điều 4 Nghị định số 43/2017/NĐ-CP” tại khoản 1 Điều 25; cụm từ “Điều 8 của Nghị định số 89/2006/NĐ-CP” thành cụm từ “Điều 6 Nghị định số 43/2017/NĐ-CP” tại khoản 3 Điều 25; cụm từ “khoản 1 Điều 18 Nghị định số 89/2006/NĐ-CP” thành cụm từ “khoản 1 Điều 16 Nghị định số 43/2017/NĐ-CP” tại điểm a khoản 2 Điều 28; cụm từ “Điều 16 Nghị định 89/2006/NĐ-CP” thành cụm từ “Điều 14 Nghị định số 43/2017/NĐ-CP” tại điểm d khoản 5 Điều 28.",
+     "khoan": 6,
+     "trang_pdf": 3,
+     "sha256_pdf": "010824e73508442d6d7129c85d47e99306c3c81ccfc76988e297b40329484f94",
+     "van": "a545f10366f0b8ee3c8b4d44036ab0f7d620869d880df08dd4038ae14e726c96",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "12/2020/TT-BNNPTNT",
+       "slug_nguon": "12-2020-tt-bnnptnt",
+       "slug_dich": "18-2018-tt-bnnptnt",
+       "id_dieu_nguon": "vb:12-2020-tt-bnnptnt:d:26",
+       "id_dieu_dich": "vb:18-2018-tt-bnnptnt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 26,
+       "khoan_nguon": null,
+       "khoan_dich": "21",
+       "phu_luc_dich": null,
+       "tu_ngay": "2020-12-25",
+       "trang_pdf": 19,
+       "can_cu": "Điều 26 12/2020/TT-BNNPTNT",
+       "trich_yeu": "Điều 26. Sửa đổi, bổ sung một số điều của Thông tư số 18/2018/TT-BNNPTNT Sửa đổi, bổ sung khoản 21 Điều 1 Thông tư số 18/2018/TT-BNNPTNT, như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
+     "id": "vb:18-2018-tt-bnnptnt:d:1:k:7",
+     "dieu": 1,
+     "noi_dung": "7. Điểm a khoản 1 Điều 30 được sửa đổi, bổ sung như sau: “a) Kiểm nghiệm, đánh giá chất lượng thuốc sản xuất, xuất khẩu, nhập khẩu, lưu hành trên phạm vi toàn quốc;”",
+     "khoan": 7,
+     "trang_pdf": 3,
+     "sha256_pdf": "010824e73508442d6d7129c85d47e99306c3c81ccfc76988e297b40329484f94",
+     "van": "f7add86e8e8855eb48144571812ca6870345cd2646000ea795997c14a5d6d2ad",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "12/2020/TT-BNNPTNT",
+       "slug_nguon": "12-2020-tt-bnnptnt",
+       "slug_dich": "18-2018-tt-bnnptnt",
+       "id_dieu_nguon": "vb:12-2020-tt-bnnptnt:d:26",
+       "id_dieu_dich": "vb:18-2018-tt-bnnptnt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 26,
+       "khoan_nguon": null,
+       "khoan_dich": "21",
+       "phu_luc_dich": null,
+       "tu_ngay": "2020-12-25",
+       "trang_pdf": 19,
+       "can_cu": "Điều 26 12/2020/TT-BNNPTNT",
+       "trich_yeu": "Điều 26. Sửa đổi, bổ sung một số điều của Thông tư số 18/2018/TT-BNNPTNT Sửa đổi, bổ sung khoản 21 Điều 1 Thông tư số 18/2018/TT-BNNPTNT, như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
+     "id": "vb:18-2018-tt-bnnptnt:d:1:k:8",
+     "dieu": 1,
+     "noi_dung": "8. Bổ sung khoản 4 Điều 30 như sau: “4. Cơ sở kiểm nghiệm thuốc thú y có trách nhiệm sau: a) Trả kết quả kiểm nghiệm chất lượng thuốc thú y hoặc kết quả đánh giá sự phù hợp, trong thời hạn 05 ngày làm việc đối với nguyên liệu thuốc thú y, dược phẩm, hóa chất, chế phẩm sinh học kiểm tra chỉ tiêu cảm quan, vật lý, hóa học; 14 ngày đối với nguyên liệu thuốc thú y, dược phẩm, hóa chất, chế phẩm sinh học kiểm tra chỉ tiêu độ nhiễm khuẩn, vô khuẩn; 21 ngày đối với vắc xin, kháng thể kiểm tra chỉ tiêu vô trùng hoặc thuần khiết, an toàn; 60 ngày đối với vắc xin, kháng thể kiểm tra chỉ tiêu hiệu lực kể từ ngày tiếp nhận mẫu thuốc; b) Lưu giữ mẫu thuốc thú y của lô thuốc thú y kiểm nghiệm chất lượng theo điều kiện bảo quản trên nhãn đến khi thuốc thú y hết hạn sử dụng.”",
+     "khoan": 8,
+     "trang_pdf": 3,
+     "sha256_pdf": "010824e73508442d6d7129c85d47e99306c3c81ccfc76988e297b40329484f94",
+     "van": "f0579513503589ca9e5b644230e82f671b5a87c378280934c930c730c57454f4",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "12/2020/TT-BNNPTNT",
+       "slug_nguon": "12-2020-tt-bnnptnt",
+       "slug_dich": "18-2018-tt-bnnptnt",
+       "id_dieu_nguon": "vb:12-2020-tt-bnnptnt:d:26",
+       "id_dieu_dich": "vb:18-2018-tt-bnnptnt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 26,
+       "khoan_nguon": null,
+       "khoan_dich": "21",
+       "phu_luc_dich": null,
+       "tu_ngay": "2020-12-25",
+       "trang_pdf": 19,
+       "can_cu": "Điều 26 12/2020/TT-BNNPTNT",
+       "trich_yeu": "Điều 26. Sửa đổi, bổ sung một số điều của Thông tư số 18/2018/TT-BNNPTNT Sửa đổi, bổ sung khoản 21 Điều 1 Thông tư số 18/2018/TT-BNNPTNT, như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
+     "id": "vb:18-2018-tt-bnnptnt:d:1:k:9",
+     "dieu": 1,
+     "noi_dung": "9. Điều 31 được sửa đổi, bổ sung như sau: “Điều 31. Quy định về áp dụng phương pháp kiểm nghiệm thuốc thú y 1. Việc kiểm nghiệm thuốc thú y phải tiến hành theo phương pháp kiểm nghiệm đã đăng ký hoặc chỉ định theo quy định của pháp luật. 2. Đối với thuốc thú y chưa có phương pháp kiểm nghiệm được đăng ký, chỉ định hoặc chỉ định tạm thời, việc đánh giá chất lượng dựa vào thừa nhận kết quả kiểm nghiệm chất lượng của cơ quan thẩm quyền nước xuất khẩu cấp hoặc của phòng thử nghiệm được công nhận bởi tổ chức đánh giá có tham gia ký kết thỏa 6 thuận thừa nhận lẫn nhau (MRA) trong khuôn khổ Tổ chức Công nhận phòng thí nghiệm Châu Á - Thái Bình Dương (APLAC); Tổ chức Công nhận phòng thí nghiệm quốc tế (ILAC) hoặc của phòng thử nghiệm tham chiếu của Tổ chức Thú y thế giới (OIE).”",
+     "khoan": 9,
+     "trang_pdf": 3,
+     "sha256_pdf": "010824e73508442d6d7129c85d47e99306c3c81ccfc76988e297b40329484f94",
+     "van": "5a73b3ec1b20743c7aeb5441a7b426959bced24a9ef93de6661d9dc5a2bf9d5c",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "12/2020/TT-BNNPTNT",
+       "slug_nguon": "12-2020-tt-bnnptnt",
+       "slug_dich": "18-2018-tt-bnnptnt",
+       "id_dieu_nguon": "vb:12-2020-tt-bnnptnt:d:26",
+       "id_dieu_dich": "vb:18-2018-tt-bnnptnt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 26,
+       "khoan_nguon": null,
+       "khoan_dich": "21",
+       "phu_luc_dich": null,
+       "tu_ngay": "2020-12-25",
+       "trang_pdf": 19,
+       "can_cu": "Điều 26 12/2020/TT-BNNPTNT",
+       "trich_yeu": "Điều 26. Sửa đổi, bổ sung một số điều của Thông tư số 18/2018/TT-BNNPTNT Sửa đổi, bổ sung khoản 21 Điều 1 Thông tư số 18/2018/TT-BNNPTNT, như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
+     "id": "vb:18-2018-tt-bnnptnt:d:1:k:10",
+     "dieu": 1,
+     "noi_dung": "10. Bổ sung điểm d khoản 1 Điều 32 như sau: “d) Tiêu chuẩn ASEAN về vắc xin thú y; hướng dẫn chẩn đoán và kiểm nghiệm vắc xin thú y của Tổ chức Thú y thế giới (OIE) và các tiêu chuẩn quốc tế về thuốc thú y mà Việt Nam là thành viên.”",
+     "khoan": 10,
+     "trang_pdf": 4,
+     "sha256_pdf": "010824e73508442d6d7129c85d47e99306c3c81ccfc76988e297b40329484f94",
+     "van": "a2df5a99472df5f5d3a6068c8db4a9d5a3736fef1974d9f409919452d4ca623d",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "12/2020/TT-BNNPTNT",
+       "slug_nguon": "12-2020-tt-bnnptnt",
+       "slug_dich": "18-2018-tt-bnnptnt",
+       "id_dieu_nguon": "vb:12-2020-tt-bnnptnt:d:26",
+       "id_dieu_dich": "vb:18-2018-tt-bnnptnt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 26,
+       "khoan_nguon": null,
+       "khoan_dich": "21",
+       "phu_luc_dich": null,
+       "tu_ngay": "2020-12-25",
+       "trang_pdf": 19,
+       "can_cu": "Điều 26 12/2020/TT-BNNPTNT",
+       "trich_yeu": "Điều 26. Sửa đổi, bổ sung một số điều của Thông tư số 18/2018/TT-BNNPTNT Sửa đổi, bổ sung khoản 21 Điều 1 Thông tư số 18/2018/TT-BNNPTNT, như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
      "id": "vb:18-2018-tt-bnnptnt:d:1:k:11",
      "dieu": 1,
      "khoan": 11,
-     "noi_dung": "11. Điều 34 được sửa đổi, bổ sung như sau:\n“Điều 34. Kiểm tra nhà nước về chất lượng thuốc thú y nhập khẩu\n1. Cơ quan kiểm tra: Cục Thú y.\n2. Đối tượng kiểm tra: Thuốc thú y khi nhập khẩu vào Việt Nam phải kiểm tra\nchất lượng trừ trường hợp quy định tại khoản 3 Điều này.\n3. Các trường hợp thuốc thú y nhập khẩu được miễn kiểm tra chất lượng:\na) Thuốc thú y nhập khẩu làm mẫu kiểm nghiệm, khảo nghiệm, đăng ký lưu hành;\nb) Thuốc thú y nhập khẩu để chữa bệnh đối với động vật tạm nhập tái xuất,\nquá cảnh lãnh thổ Việt Nam;\nc) Thuốc thú y nhập khẩu làm nguyên liệu dùng trong chẩn đoán, xét nghiệm,\nkiểm nghiệm về thú y;\nd) Nguyên liệu làm thuốc thú y;\nđ) Các trường hợp được miễn kiểm tra chất lượng khi nhập khẩu quy định tại\nkhoản 3 Điều 1 Nghị định số 74/2018/NĐ-CP ngày 15/5/2018 của Chính phủ sửa\nđổi, bổ sung Nghị định số 132/2008/NĐ-CP ngày 31/12/2008 của Chính phủ quy\nđịnh chi tiết thi hành một số điều của Luật chất lượng sản phẩm, hàng hóa (sau đây\nviết tắt là Nghị định số 74/2018/NĐ-CP);\ne) Các trường hợp quy định tại khoản 2 Điều 4 Nghị định số 154/2018/NĐ-CP\nngày 09/11/2018 của Chính phủ sửa đổi, bổ sung, bãi bỏ một số quy định về điều\nkiện đầu tư, kinh doanh trong lĩnh vực quản lý nhà nước của Bộ trưởng Bộ Khoa\nhọc và Công nghệ và một số quy định về kiểm tra chuyên ngành (sau đây viết tắt là\nNghị định số 154/2018/NĐ-CP).",
+     "noi_dung": "11. Điều 34 được sửa đổi, bổ sung như sau: “Điều 34. Kiểm tra nhà nước về chất lượng thuốc thú y nhập khẩu 1. Cơ quan kiểm tra: Cục Thú y. 2. Đối tượng kiểm tra: Thuốc thú y khi nhập khẩu vào Việt Nam phải kiểm tra chất lượng trừ trường hợp quy định tại khoản 3 Điều này. 3. Các trường hợp thuốc thú y nhập khẩu được miễn kiểm tra chất lượng: a) Thuốc thú y nhập khẩu làm mẫu kiểm nghiệm, khảo nghiệm, đăng ký lưu hành; b) Thuốc thú y nhập khẩu để chữa bệnh đối với động vật tạm nhập tái xuất, quá cảnh lãnh thổ Việt Nam; c) Thuốc thú y nhập khẩu làm nguyên liệu dùng trong chẩn đoán, xét nghiệm, kiểm nghiệm về thú y; d) Nguyên liệu làm thuốc thú y; đ) Các trường hợp được miễn kiểm tra chất lượng khi nhập khẩu quy định tại khoản 3 Điều 1 Nghị định số 74/2018/NĐ-CP ngày 15/5/2018 của Chính phủ sửa đổi, bổ sung Nghị định số 132/2008/NĐ-CP ngày 31/12/2008 của Chính phủ quy định chi tiết thi hành một số điều của Luật chất lượng sản phẩm, hàng hóa (sau đây viết tắt là Nghị định số 74/2018/NĐ-CP); e) Các trường hợp quy định tại khoản 2 Điều 4 Nghị định số 154/2018/NĐ-CP ngày 09/11/2018 của Chính phủ sửa đổi, bổ sung, bãi bỏ một số quy định về điều kiện đầu tư, kinh doanh trong lĩnh vực quản lý nhà nước của Bộ trưởng Bộ Khoa học và Công nghệ và một số quy định về kiểm tra chuyên ngành (sau đây viết tắt là Nghị định số 154/2018/NĐ-CP). 4. Hồ sơ, trình tự, nội dung kiểm tra nhà nước về chất lượng thuốc thú y nhập khẩu: a) Thực hiện theo quy định tại khoản 3 Điều 1 Nghị định số 74/2018/NĐ-CP; khoản 1, khoản 3 Điều 4 Nghị định số 154/2018/NĐ-CP;",
      "trang_pdf": 4,
      "sha256_pdf": "010824e73508442d6d7129c85d47e99306c3c81ccfc76988e297b40329484f94",
-     "van": "ed2982558255f5e3b9a98ba4da8d021f60cb6c468114d7bac101dff6b111271d",
+     "van": "2f03552c3a45d73a3393646b94e671f66ac8253a04d138c8b3eed021568993ef",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "12/2020/TT-BNNPTNT",
+       "slug_nguon": "12-2020-tt-bnnptnt",
+       "slug_dich": "18-2018-tt-bnnptnt",
+       "id_dieu_nguon": "vb:12-2020-tt-bnnptnt:d:26",
+       "id_dieu_dich": "vb:18-2018-tt-bnnptnt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 26,
+       "khoan_nguon": null,
+       "khoan_dich": "21",
+       "phu_luc_dich": null,
+       "tu_ngay": "2020-12-25",
+       "trang_pdf": 19,
+       "can_cu": "Điều 26 12/2020/TT-BNNPTNT",
+       "trich_yeu": "Điều 26. Sửa đổi, bổ sung một số điều của Thông tư số 18/2018/TT-BNNPTNT Sửa đổi, bổ sung khoản 21 Điều 1 Thông tư số 18/2018/TT-BNNPTNT, như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
+     "id": "vb:18-2018-tt-bnnptnt:d:1:k:12",
+     "dieu": 1,
+     "noi_dung": "12. Bãi bỏ Điều 35.",
+     "khoan": 12,
+     "trang_pdf": 5,
+     "sha256_pdf": "010824e73508442d6d7129c85d47e99306c3c81ccfc76988e297b40329484f94",
+     "van": "71c64dd257e93d1de98cbc34c3ea0cc979581178065dcccf01466618c202c1f2",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "12/2020/TT-BNNPTNT",
+       "slug_nguon": "12-2020-tt-bnnptnt",
+       "slug_dich": "18-2018-tt-bnnptnt",
+       "id_dieu_nguon": "vb:12-2020-tt-bnnptnt:d:26",
+       "id_dieu_dich": "vb:18-2018-tt-bnnptnt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 26,
+       "khoan_nguon": null,
+       "khoan_dich": "21",
+       "phu_luc_dich": null,
+       "tu_ngay": "2020-12-25",
+       "trang_pdf": 19,
+       "can_cu": "Điều 26 12/2020/TT-BNNPTNT",
+       "trich_yeu": "Điều 26. Sửa đổi, bổ sung một số điều của Thông tư số 18/2018/TT-BNNPTNT Sửa đổi, bổ sung khoản 21 Điều 1 Thông tư số 18/2018/TT-BNNPTNT, như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
+     "id": "vb:18-2018-tt-bnnptnt:d:1:k:13",
+     "dieu": 1,
+     "noi_dung": "13. Khoản 2 Điều 36 được sửa đổi, bổ sung như sau: “2. Nội dung, trình tự thủ tục tiến hành kiểm tra chất lượng thuốc thú y lưu thông trên thị trường thực hiện theo quy định tại Thông tư số 26/2012/TT-BKHCN ngày 12/12/2012 của Bộ trưởng Bộ Khoa học và Công nghệ quy định việc kiểm tra về chất lượng hàng hóa lưu thông trên thị trường và Thông tư số 12/2017/TT-BKHCN ngày 28/9/2017 của Bộ trưởng Bộ Khoa học và Công nghệ sửa đổi, bổ sung một số điều của Thông tư số 26/2012/TT-BKHCN ngày 12/12/2012 của Bộ trưởng Bộ Khoa học và Công nghệ quy định việc kiểm tra Nhà nước về chất lượng hàng hóa lưu thông trên thị trường”.",
+     "khoan": 13,
+     "trang_pdf": 5,
+     "sha256_pdf": "010824e73508442d6d7129c85d47e99306c3c81ccfc76988e297b40329484f94",
+     "van": "b94377d7ca7b8bb8eaaac098d5c5145e9c7cd05381f5a309fdd6ea86ba33c64b",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "12/2020/TT-BNNPTNT",
+       "slug_nguon": "12-2020-tt-bnnptnt",
+       "slug_dich": "18-2018-tt-bnnptnt",
+       "id_dieu_nguon": "vb:12-2020-tt-bnnptnt:d:26",
+       "id_dieu_dich": "vb:18-2018-tt-bnnptnt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 26,
+       "khoan_nguon": null,
+       "khoan_dich": "21",
+       "phu_luc_dich": null,
+       "tu_ngay": "2020-12-25",
+       "trang_pdf": 19,
+       "can_cu": "Điều 26 12/2020/TT-BNNPTNT",
+       "trich_yeu": "Điều 26. Sửa đổi, bổ sung một số điều của Thông tư số 18/2018/TT-BNNPTNT Sửa đổi, bổ sung khoản 21 Điều 1 Thông tư số 18/2018/TT-BNNPTNT, như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
+     "id": "vb:18-2018-tt-bnnptnt:d:1:k:14",
+     "dieu": 1,
+     "noi_dung": "14. Khoản 2 Điều 45 được sửa đổi, bổ sung như sau: “2. Đánh giá điều kiện cơ sở khảo nghiệm thuốc thú y theo quy định tại Điều 88 Luật thú y, Điều 20 Nghị định số 35/2016/NĐ-CP ngày 15/5/2016 theo yêu cầu của 8 Cục Thú y và khoản 5 Điều 2 Nghị định số 123/2018/NĐ-CP ngày 17/9/2018 của Chính phủ sửa đổi, bổ sung một số Nghị định quy định về điều kiện đầu tư, kinh doanh trong lĩnh vực nông nghiệp (sau đây viết tắt là Nghị định số 123/2018/NĐ-CP)”.",
+     "khoan": 14,
+     "trang_pdf": 5,
+     "sha256_pdf": "010824e73508442d6d7129c85d47e99306c3c81ccfc76988e297b40329484f94",
+     "van": "baf336b2e6d4cf1cc5c3b79a56f7e487ef829f9d5fd6f49152e27de7f1f3dbf1",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "12/2020/TT-BNNPTNT",
+       "slug_nguon": "12-2020-tt-bnnptnt",
+       "slug_dich": "18-2018-tt-bnnptnt",
+       "id_dieu_nguon": "vb:12-2020-tt-bnnptnt:d:26",
+       "id_dieu_dich": "vb:18-2018-tt-bnnptnt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 26,
+       "khoan_nguon": null,
+       "khoan_dich": "21",
+       "phu_luc_dich": null,
+       "tu_ngay": "2020-12-25",
+       "trang_pdf": 19,
+       "can_cu": "Điều 26 12/2020/TT-BNNPTNT",
+       "trich_yeu": "Điều 26. Sửa đổi, bổ sung một số điều của Thông tư số 18/2018/TT-BNNPTNT Sửa đổi, bổ sung khoản 21 Điều 1 Thông tư số 18/2018/TT-BNNPTNT, như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
+     "id": "vb:18-2018-tt-bnnptnt:d:1:k:15",
+     "dieu": 1,
+     "noi_dung": "15. Điều 49 được sửa đổi, bổ sung như sau: “Điều 49. Cơ sở sản xuất, buôn bán, nhập khẩu thuốc thú y 1. Cơ sở sản xuất phải đảm bảo các điều kiện quy định tại Điều 90, khoản 2 Điều 91 của Luật thú y, Điều 12, Điều 13 Nghị định số 35/2016/NĐ-CP ngày 15/5/2016 và khoản 1 Điều 2 Nghị định số 123/2018/NĐ-CP. 2. Cơ sở buôn bán phải đảm bảo các Điều kiện quy định tại Điều 92, khoản 2 Điều 93 của Luật thú y, Điều 17 Nghị định số 35/2016/NĐ-CP ngày 15/5/2016 và khoản 2 Điều 2 Nghị định số 123/2018/NĐ-CP. 3. Cơ sở nhập khẩu a) Đảm bảo các điều kiện quy định tại Điều 94, khoản 2 Điều 95 của Luật thú y, Điều 18 Nghị định số 35/2016/NĐ-CP ngày 15/5/2016 và khoản 3 Điều 2 Nghị định số 123/2018/NĐ-CP; b) Chỉ được bán nguyên liệu thuốc thú y cho các cơ sở đủ điều kiện kinh doanh nguyên liệu thuốc thú y, cơ sở đủ điều kiện sản xuất thuốc thú y, không được bán nguyên liệu thuốc thú y cho các đại lý, cửa hàng buôn bán thuốc thú y, người dân hoặc các cơ sở chăn nuôi, nuôi trồng thủy sản để sử dụng.”",
+     "khoan": 15,
+     "trang_pdf": 6,
+     "sha256_pdf": "010824e73508442d6d7129c85d47e99306c3c81ccfc76988e297b40329484f94",
+     "van": "5da434b43c9fa09d3898d455301a8bb8f4c80fd102d2f574024130afe41b2fc3",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "12/2020/TT-BNNPTNT",
+       "slug_nguon": "12-2020-tt-bnnptnt",
+       "slug_dich": "18-2018-tt-bnnptnt",
+       "id_dieu_nguon": "vb:12-2020-tt-bnnptnt:d:26",
+       "id_dieu_dich": "vb:18-2018-tt-bnnptnt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 26,
+       "khoan_nguon": null,
+       "khoan_dich": "21",
+       "phu_luc_dich": null,
+       "tu_ngay": "2020-12-25",
+       "trang_pdf": 19,
+       "can_cu": "Điều 26 12/2020/TT-BNNPTNT",
+       "trich_yeu": "Điều 26. Sửa đổi, bổ sung một số điều của Thông tư số 18/2018/TT-BNNPTNT Sửa đổi, bổ sung khoản 21 Điều 1 Thông tư số 18/2018/TT-BNNPTNT, như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
+     "id": "vb:18-2018-tt-bnnptnt:d:1:k:16",
+     "dieu": 1,
+     "noi_dung": "16. Bổ sung nội dung “Số lượng thuốc nhập khẩu để khảo nghiệm (nếu có)” vào sau nội dung “Các chỉ tiêu khảo nghiệm:” tại Phụ lục XVI mẫu giấy phép khảo nghiệm thuốc thú y.",
+     "khoan": 16,
+     "trang_pdf": 6,
+     "sha256_pdf": "010824e73508442d6d7129c85d47e99306c3c81ccfc76988e297b40329484f94",
+     "van": "82d5dc96ba08c5b08d39405c5a967c3724eb1d3ecd3b0c053cd6c856cbea217a",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "12/2020/TT-BNNPTNT",
+       "slug_nguon": "12-2020-tt-bnnptnt",
+       "slug_dich": "18-2018-tt-bnnptnt",
+       "id_dieu_nguon": "vb:12-2020-tt-bnnptnt:d:26",
+       "id_dieu_dich": "vb:18-2018-tt-bnnptnt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 26,
+       "khoan_nguon": null,
+       "khoan_dich": "21",
+       "phu_luc_dich": null,
+       "tu_ngay": "2020-12-25",
+       "trang_pdf": 19,
+       "can_cu": "Điều 26 12/2020/TT-BNNPTNT",
+       "trich_yeu": "Điều 26. Sửa đổi, bổ sung một số điều của Thông tư số 18/2018/TT-BNNPTNT Sửa đổi, bổ sung khoản 21 Điều 1 Thông tư số 18/2018/TT-BNNPTNT, như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
+     "id": "vb:18-2018-tt-bnnptnt:d:1:k:17",
+     "dieu": 1,
+     "noi_dung": "17. Bổ sung cụm từ “Căn cứ Thông tư số 18/2018/TT-BNNPTNT ngày 15/11/2018 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn sửa đổi, bổ sung, bãi bỏ một số điều của Thông tư số 13/2016/TT-BNNPTNT ngày 02/6/2016 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về quản lý thuốc thú y” tại phần căn cứ của các Phụ lục: I, II, III, IV, V, VII, X, XI, XII, XVII, XIX, XX, XXVIII, XXXI.",
+     "khoan": 17,
+     "trang_pdf": 6,
+     "sha256_pdf": "010824e73508442d6d7129c85d47e99306c3c81ccfc76988e297b40329484f94",
+     "van": "4ad6da15cc4ecb66d92d8ca460f737be70ecb14b59888373ddd91a96dc10541e",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "12/2020/TT-BNNPTNT",
+       "slug_nguon": "12-2020-tt-bnnptnt",
+       "slug_dich": "18-2018-tt-bnnptnt",
+       "id_dieu_nguon": "vb:12-2020-tt-bnnptnt:d:26",
+       "id_dieu_dich": "vb:18-2018-tt-bnnptnt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 26,
+       "khoan_nguon": null,
+       "khoan_dich": "21",
+       "phu_luc_dich": null,
+       "tu_ngay": "2020-12-25",
+       "trang_pdf": 19,
+       "can_cu": "Điều 26 12/2020/TT-BNNPTNT",
+       "trich_yeu": "Điều 26. Sửa đổi, bổ sung một số điều của Thông tư số 18/2018/TT-BNNPTNT Sửa đổi, bổ sung khoản 21 Điều 1 Thông tư số 18/2018/TT-BNNPTNT, như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
+     "id": "vb:18-2018-tt-bnnptnt:d:1:k:18",
+     "dieu": 1,
+     "noi_dung": "18. Bãi bỏ các Phụ lục: XXXVII, XXXVIII, XXXIX. 19. Phần II. Nhóm chỉ tiêu đánh giá của “Biên bản kiểm tra điều kiện sản xuất thuốc thú y” Phụ lục XXIII được sửa đổi, bổ sung như sau: a) Gộp mục 1.1 và 1.2 thành “Phải có khoảng cách an toàn với khu dân cư, công trình công cộng, bệnh viện, bệnh xá thú y, cơ sở chẩn đoán bệnh động vật, các nguồn gây ô nhiễm;” b) Sửa mục 16.3 thành “Thiết bị thông gió, hút bụi phù hợp.”",
+     "khoan": 18,
+     "trang_pdf": 6,
+     "sha256_pdf": "010824e73508442d6d7129c85d47e99306c3c81ccfc76988e297b40329484f94",
+     "van": "cb06ecb71677aaac345e0228b01b3326237dc1dfa5da95d2053da8ab56506765",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "12/2020/TT-BNNPTNT",
+       "slug_nguon": "12-2020-tt-bnnptnt",
+       "slug_dich": "18-2018-tt-bnnptnt",
+       "id_dieu_nguon": "vb:12-2020-tt-bnnptnt:d:26",
+       "id_dieu_dich": "vb:18-2018-tt-bnnptnt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 26,
+       "khoan_nguon": null,
+       "khoan_dich": "21",
+       "phu_luc_dich": null,
+       "tu_ngay": "2020-12-25",
+       "trang_pdf": 19,
+       "can_cu": "Điều 26 12/2020/TT-BNNPTNT",
+       "trich_yeu": "Điều 26. Sửa đổi, bổ sung một số điều của Thông tư số 18/2018/TT-BNNPTNT Sửa đổi, bổ sung khoản 21 Điều 1 Thông tư số 18/2018/TT-BNNPTNT, như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
+     "id": "vb:18-2018-tt-bnnptnt:d:1:k:20",
+     "dieu": 1,
+     "noi_dung": "20. Bãi bỏ cụm từ “phòng cháy chữa cháy” tại mục 1.16.2 của phần “Hướng dẫn kiểm tra điều kiện cơ sở sản xuất thuốc thú y” Phụ lục XXIII.",
+     "khoan": 20,
+     "trang_pdf": 7,
+     "sha256_pdf": "010824e73508442d6d7129c85d47e99306c3c81ccfc76988e297b40329484f94",
+     "van": "832fe193a48f9136e715b6791ca6db653c59e97c5c187f153afea76d59c3caf5",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "12/2020/TT-BNNPTNT",
+       "slug_nguon": "12-2020-tt-bnnptnt",
+       "slug_dich": "18-2018-tt-bnnptnt",
+       "id_dieu_nguon": "vb:12-2020-tt-bnnptnt:d:26",
+       "id_dieu_dich": "vb:18-2018-tt-bnnptnt:d:1",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 26,
+       "khoan_nguon": null,
+       "khoan_dich": "21",
+       "phu_luc_dich": null,
+       "tu_ngay": "2020-12-25",
+       "trang_pdf": 19,
+       "can_cu": "Điều 26 12/2020/TT-BNNPTNT",
+       "trich_yeu": "Điều 26. Sửa đổi, bổ sung một số điều của Thông tư số 18/2018/TT-BNNPTNT Sửa đổi, bổ sung khoản 21 Điều 1 Thông tư số 18/2018/TT-BNNPTNT, như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
+     "id": "vb:18-2018-tt-bnnptnt:d:1:k:21",
+     "dieu": 1,
+     "noi_dung": "21. Bổ sung khoản 5, khoản 6, khoản 7 Điều 51 như sau: “5. Các sản phẩm thuốc thú y đã được Cục Thú y cấp giấy chứng nhận lưu hành trước ngày Thông tư này có hiệu lực, chưa công bố hợp quy được tiếp tục lưu hành và phải thực hiện rà soát, hoàn thành thủ tục công bố hợp quy theo quy định của pháp luật trong thời hạn 02 năm, kể từ ngày Thông tư này có hiệu lực; 6. Các hồ sơ đăng ký lưu hành thuốc thú y đã nộp đến Cục Thú y trước ngày Thông tư này có hiệu lực, tiếp tục được Cục Thú y thẩm định cấp giấy chứng nhận lưu hành và phải thực hiện rà soát, hoàn thành thủ tục công bố hợp quy theo khoản 5 Điều này; 7. Đối với thuốc thú y nhập khẩu đã nộp hồ sơ đăng ký kiểm tra chất lượng đến cơ quan kiểm tra trước ngày Thông tư này có hiệu lực, việc kiểm tra chất lượng tiếp tục được thực hiện theo quy định tại Thông tư số 13/2016/TTBNNPTNT ngày 02/6/2016 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về quản lý thuốc thú y.”",
+     "khoan": 21,
+     "trang_pdf": 7,
+     "sha256_pdf": "010824e73508442d6d7129c85d47e99306c3c81ccfc76988e297b40329484f94",
+     "van": "8d1af56df3d9aaa7d22b53bc516419426331fa7ae0d74f5f954080f123ba6b2c",
      "trang_thai_dieu": "DA_SUA_DOI",
      "lich_su_tac_dong": [
       {
@@ -73742,6 +74256,128 @@
      "noi_dung": "Điều 5. Điều khoản thi hành Thông tư này có hiệu lực thi hành ké từ ngày 01 tháng 01 năm 2025 đến hết ngày 31 tháng 12 năm 2029./,",
      "sha256_pdf": "38699bf975471815356555ed76ce5ab5015787284d430cb3ba233a7db5a5760d",
      "van": "6d663f5614485df8a9b4962e5554cbdcdb901331f8b0da9069bbb3a68a3f6a90",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "18/2025/TT-BCT",
+   "slug": "18-2025-tt-bct",
+   "ten": "Sửa đổi, bổ sung, bãi bỏ một số quy định tại các Thông tư quy định về kinh doanh xăng dầu",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2025-05-02",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=213239&classid=1&orggroupid=4",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:18-2025-tt-bct:d:1:k:1",
+     "dieu": 1,
+     "noi_dung": "1. Sửa đổi, bổ sung khoản 3 Điều 1 như sau: “Điều 6. Kiểm tra và cấp Giấy xác nhận, Giấy chứng nhận 1. Thương nhân có nhu cầu cấp mới, cấp bô sung, sửa đổi hoặc cấp lại Giấy xác nhận đủ điều kiện làm thương nhân đầu mỗi kinh doanh xăng dầu, Giấy xác nhận đủ điều kiện làm thương nhân phân phối xăng dầu; Giấy xác nhận đủ điều kiện làm đại lý bán lẻ xăng dầu; Giây chứng nhận cửa hàng đủ điều kiện bán lẻ xăng dầu; cấp bổ sung, sửa đổi hoặc cấp lại Giấy xác nhận đủ điều kiện làm tông đại lý kinh doanh xăng dầu còn hiệu lực theo quy định tại điểm a khoản 2 Điều 2 Nghị định 80/2023/NĐ-CP, thương nhân gửi một (01) bộ hd sơ về Bộ Công 2 Thương, Sở Công Thương qua đường công văn hoặc qua thư điện tử theo địa chỉ do Bộ Công Thương, Sở Công Thương thông báo trên trang thông tin điện tử. 2. Bộ Công Thương có trách nhiệm thực hiện: a) Cấp mới, cấp bỗ sung, sửa đổi hoặc cấp lại Giấy xác nhận đủ điều kiện làm thương nhân đầu mối kinh doanh xăng dầu theo quy định tại khoản 3 Điều 8 Nghị định số 83/2014/NĐ-CP. | b) Cấp mới, cấp bổ sung, sửa đổi hoặc cấp lại Giấy xác nhận đủ điều kiện làm thương nhân phân phối xăng, dầu theo quy định tại khoản 3 Điều 14 Nghị định số 83/2014/NĐ-CP. c) Cấp bổ sung, sửa đỗi hoặc cấp lại Giấy xác nhận đủ điều kiện làm tổng đại lý kinh doanh xăng dầu còn hiệu lực (có hệ thống phân phối xăng dầu trên địa bàn hai (02) tỉnh, thành phố trực thuộc Trung ương trở lên) thực hiện theo quy định tại khoản 4 Điều 17 Nghị định số 83/2014/NĐ-CP. Thời hạn của Giấy xác nhận đủ. điều kiện làm tổng đại lý kinh doanh xăng dầu bổ sung, sửa đổi hoặc cấp lại thực hiện theo hiệu lực của Giấy xác nhận đã được cấp. d) Bộ Công Thương cấp Giấy xác nhận theo Mẫu sỐ 2 tại Phu lục ban hành, kèm theo Nghị định sô 95/2021/NĐ-CP, Mẫu số 6, Mẫu số 8 tại Phụ lục ban hành| kèm theo Nghị định số 83/2014/NĐ-CP trên cơ sở kết quả thâm định hồ sơ và kết quả kiểm tra thực tế điều kiện của thương nhân (đối với trường hợp cấp mới).” 3. Sở Công Thương có trách nhiệm thực hiện: a) Cấp bé sung, stra đôi, cấp lại Giấy xác nhận đủ điều kiện làm tổng đại lý kinh doanh xăng dầu còn hiệu lực (có hệ thống phân phối xăng dầu trên địa bàn một (01) tỉnh, thành phố trực thuộc Trung ương) thực hiện theo trình tự quy định tại khoản 4 Điều 17 Nghị định số 83/2014/NĐ-CP. Thời han của Giấy xác nhận đủ điều kiện làm tổng đại lý kinh doanh xăng dầu bổ sung, sửa đổi hoặc cấp lại ' thực hiện theo hiệu lực của Giấy xác nhận đã được cấp. _ Db) Cấp Giấy xác nhận đủ điều kiện làm đại lý bán lẻ xăng dầu thực hiện theo quy định tại khoản 5 Điều 20 Nghị định số 83/2014/NĐ-CP. c) Cấp Giấy chứng nhận cửa hàng đủ điều kiện bán lẻ xăng dầu thực hiện : theo quy định tại khoản 3 Điều 25 Nghị định số 83/2014/NĐ-CP. d) Sở Công Thương cấp Giấy xác nhận theo Mẫu số 4, Mẫu số 8, Mẫu số 10 tại Phụ lục ban hành kèm theo Nghị định số 83/2014/NĐ-CP trên cơ sở kết quả thẩm định hồ sơ và kết quả kiểm tra thực tế điều kiện của thương nhân (đối với trường hợp cấp mới). đ) Gửi văn bản cung cấp thông tin năng lực thực tế, tình hình hoạt động của thương nhân, cơ sở kinh doanh xăng dau trên địa bàn theo đề nghị của Bộ Công Thương để làm cơ sở xem xét, cấp Giấy xác nhận đủ điều kiện làm thương nhân đầu mối kinh doanh xăng dầu và Giấy › xác nhận đủ điều kiện làm thương nhân phân phối xăng dau.”",
+     "khoan": 1,
+     "sha256_pdf": "91fea928bdad74fb6f2cf13a8fadeb18861c6c1302537d0f112ef4eea2b4d8f0",
+     "van": "0bd20866b51acd0f5df799313a53fd0bce5f94a094f5ad72fe751142767e21b0",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:18-2025-tt-bct:d:1:k:2",
+     "dieu": 1,
+     "noi_dung": "2. Sửa đổi, bỗ sung khoản 4 Điều 1 như sau: . “Điều 6a. Điều hành giá xăng dầu 1. Các mặt hàng xăng dầu nhà nước công bố giá cơ sở là những mặt hàng xăng, dầu được tiêu dùng phổ biến trên thị trường gồm xăng sinh học, xăng _ khoáng, dầu điêzen, dầu hỏa, dau madút. Bộ Công Thương xác định từng mặt hàng xăng, dầu tiêu ding nhiều nhất thuộc các nhóm mặt hàng xăng sinh học, xăng khoảng, dầu điêzen, dầu hỏa, dầu madút để thực hiện công bố giá cơ sở. 2. Báo cáo. lượng xăng dầu sản xuất trong nước: Định kỳ, trước ngày 29 của tháng cuối quý, thương nhân đầu mối sản xuất xăng dầu báo cáo sản lượng bán xăng dầu trong nước theo từng chủng loại theo Mẫu số 7a tại Phụ lục kèm theo Thông tư so 17/2021/TT-BCT trong ky từ ngày 21 tháng trước liền kề tháng đầu tiên của quý đến ngày 20 tháng cudi quý về Bộ Công Thương để tổng hợp tính toán, xác định tỷ trọng, (%) sản lượng xăng dầu từ nguôn trong nước và nhập khẩu trong công thức gia co SỞ. 3. Trên cơ sở: số liệu về các yếu tố cấu thành giá cơ sở xăng dau theo quy định và ý kiến tham gia điều hành giá xăng dầu của Bộ Tài chính bằng v văn bản, Bộ Công Thương, cộng bố giá cơ sở và giá bán xăng dâu. k",
+     "khoan": 2,
+     "sha256_pdf": "91fea928bdad74fb6f2cf13a8fadeb18861c6c1302537d0f112ef4eea2b4d8f0",
+     "van": "e2e2d9342afb9978877737cecb462ffb00a450c2eb3ce00abde18b08c4a3307e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:18-2025-tt-bct:d:1:k:3",
+     "dieu": 1,
+     "noi_dung": "3. Sửa đổi, bộ sung khoản 7 Điều 1 như sau: “Điều 12. Đăng ký tổng nguồn xăng dầu tối thiểu hàng năm 1. Trước ngày 30 tháng 11 hàng năm, thương nhân đầu mối kinh doanh xăng, dầu gửi một (01) bộ hỗ sơ đăng ký tổng nguồn xăng dầu tối thiêu của năm kế tiếp theo quy định tạ khoản 25 Điều 1 Nghị định số 95/2021/NĐ-CP về Bộ Công Thương. 2. Trước ngày 3 ï thing 12 hang nam, Bộ Công Thương phân giao tổng nguồn xăng dầu tôi thiệu cho thương nhân đầu mối kinh doanh xăng dầu để thực hiện cho năm sau theo quy. định tại khoản 24 Điều 1 Nghị định 95/2021/NĐ-CP. Trường hợp không phân giao tổng nguồn xăng dầu tôi thiểu, Bộ Công Thương trả lời bằng văn bản và. hệu TÕ lý do.. : 3. Trường hợp có nhủ cầu điều chỉnh tổng nguồn xăng dầu tối thiểu, thương _ - nhân đầu mối kinh doanh 3 Xăng ‹ dầu gửi công, văn vệ Bộ Cong Thuong trước ngày 30 tháng. 10 hàng năm. fe . . 4. Trong trường. hợp tổng nguồn cung dự Kiến cả năm của các thương nhân ˆ ˆ đầu mối sản xuất va thương nhân đầu mối kinh doanh xăng dầu đã đảm bảo nhu xi _ cầu của thị trường, Bộ Công Thương điều chỉnh tổng nguồn xăng. dầu tối thiểu đã giao cho các thương nhân đầu mối kinh doanh xăng, dau trước ngày - 30 tháng H1 của năm. Trường hợp không điều chỉnh tổng nguồn xăng dầu tối thiểu, Bộ Công Thương trả lời băng văn bản và nêu rõ lý do. 5. Trong trường hợp cần thiết, nhằm bảo đảm nguồn cung xăng dầu cho thị trường trong nước, Bộ Công Thương quy định cụ thể tiền độ nhập khẩu, mua xăng dầu trong nước hoặc điều chỉnh tăng tông nguồn xăng dầu tối thiểu để các thương 4 nhân thực hiện. Thương nhân đầu mỗi kinh doanh xăng dầu phải đảm bảo tiến độ thực hiện tổng nguôn xăng dầu tối thiểu được Bộ Công Thương phân giao theo quy định.”",
+     "khoan": 3,
+     "sha256_pdf": "91fea928bdad74fb6f2cf13a8fadeb18861c6c1302537d0f112ef4eea2b4d8f0",
+     "van": "59f52e1d0a077cd8cb5e0ad00bfffcb862e0f99cc51211954487d72c69955a6b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:18-2025-tt-bct:d:2:k:1",
+     "dieu": 2,
+     "noi_dung": "1. Bỗ sung khoản 9a sau khoản 9 Điều 7 như sau: “9a. Báo cáo định kỳ hàng quý tình hình sử dụng và cho thuê kho xăng dầu thuộc sở hữu theo Mẫu số 11 Phụ lục ban hành kèm theo Thông tư này; Báo cáo định ky hàng quý tình hình sử dụng kho xăng dầu đi thuê theo Mẫu số 12 Phụ lục ban hành kèm theo Thông tư này về Bộ Công Thương và Sở Công Thương tại địa ban nơi thương nhân thuê kho xăng dầu trước ngày 10 của tháng đầu tiên của kỳ kế tiếp.”",
+     "khoan": 1,
+     "sha256_pdf": "91fea928bdad74fb6f2cf13a8fadeb18861c6c1302537d0f112ef4eea2b4d8f0",
+     "van": "c924534d3e402f912cc30a6e17c04867db7cd536ca5485203785c9c519a41545",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:18-2025-tt-bct:d:2:k:2",
+     "dieu": 2,
+     "noi_dung": "2. Bồ sung khoản 7 Điều 8 như sau: “7. Bao cáo định ky hàng quý tình hình sử dụng và cho thuê kho xăng dầu thuộc sở hữu theo Mẫu số 11 Phụ lục ban hành kèm theo Thông tư này; Báo cáo định kỳ hàng quý tình hình sử dụng kho xăng dầu đi thuê theo Mẫu số 12 Phụ lục ban hành kèm theo Thông tư này về Bộ Công Thương và Sở Công Thương tại địa bàn nơi thương nhận thuê.kho xăng dầu trước ngày 10 của tháng đầu tiên của kỳ kế tiếp.” .",
+     "khoan": 2,
+     "sha256_pdf": "91fea928bdad74fb6f2cf13a8fadeb18861c6c1302537d0f112ef4eea2b4d8f0",
+     "van": "f0d06ab638238692ba4b4c31f92e8a4a80f5cf26a46ef100febd5b3b261ae3f2",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:18-2025-tt-bct:d:2:k:3",
+     "dieu": 2,
+     "noi_dung": "3. Sửa đối, bỗ sung khoản 1, khoản 2 Điều 10 như sau: “1. Đăng ký định kỳ hệ thống phân phối xăng dầu của đại lý bán lẻ xăng dầu với Sở Công Thương địa phương nơi thương nhân có hệ thống phân phối trước ngày 10 tháng 01 hàng năm tại biểu số 2 của Mẫu số 1 Phụ lục ban hành kèm theo Thông tư số 38/2014/TT-BCT. Khi có sự thay đổi trong hệ thống phân - phối xăng dầu của đại lý bán lẻ xăng dau, trong thời gian mười (1 0) ngày làm việc.. từ khi có sự thay đổi, thương nhân phải gửi đăng ký điều chỉnh về Sở Công Thuong địa phương nơi thương nhân có hệ thống -phân phối tại biểu số 2 của Mau- SỐ 1 Phụ lục ban hành kèm theo Thông tư số 38/2014/TT-BCT.” “2. Ký hợp đồng làm đại lý bán lẻ xăng dầu theo quy định tại Điều 21 Nghị: định số 83/2014/NĐ-CP và khoản 7 Điều 1 Nghị định sô 80/2023/NĐ-CP. a) Đối với trường hợp thương nhân ký hợp đồng đại lý với hai (02) hoặc ba (03) thương nhân là thương nhân dau mỗi kinh doanh xăng dầu hoặc thương nhân phân phối xăng dau, thương nhân lập hồ so báo cáo thay đôi, bổ sung hợp đồng đại lý gửi về cơ quan có thẩm quyền đề nghị cấp bỗ Sung, sửa đổi Giấy xác nhận, Giấy chứng nhận theo quy định tại điểm b khoản 4 Điều 20, điểm b khoản 2 Điều 25 Nghị định số 83/2014/NĐ-CP dé sửa đổi, bd sung thông tin về thương nhân củng cap xăng dầu trong Giấy xác nhận đủ. điều kiện làm đại lý bán lẻ xăng dầu và Giấy chứng nhận cửa hàng đủ điều kiện bán lẻ xăng dầu. : _b) Đối với trường hợp thương nhân chỉ có một (01) cửa hàng bán lẻ xăng dầu ký hợp đồng đại lý xăng dầu với hai (02) hoặc ba (03) thương nhân là thương nhân đ đầu mối kinh doanh xăng dầu hoặc thương. nhân phân phối: xăng, dầu, thương 5 nhân phải lập hồ SƠ đề nghị cấp bổ sung, sửa đổi Giấy xác nhận theo quy định tại điểm b khoản 2 Điều 25 Nghị định sô 83/2014/NĐ- CP. dé sửa đổi, bổ sung thông tin về thương nhân cùng cap xăng dầu trong Giấy chứng nhận cửa hàng, đủ điều kiện bán lẻ xăng dầu. . c) Tuân thủ quy định về ghi biển hiệu cửa hàng bán lẻ xăng dầu thuộc thương nhân tại khoản 7 Điều 21, khoản 4 Điều 26 Nghị định số 83/2014/NĐ-CP. ; d) Tuâfthủ' quy định kiểm soát chất lượng xăng dầu tại khoản 4, khoản 10 Điều 21 Nghị. định số 83/2014/ND- CP, chịu trách nhiệm giám sát, quản lý về đo lường, chất lượng và xây dụng, áp dụng và duy trì có hiệu lực hệ thống quản lý chất lượng.”",
+     "khoan": 3,
+     "sha256_pdf": "91fea928bdad74fb6f2cf13a8fadeb18861c6c1302537d0f112ef4eea2b4d8f0",
+     "van": "245f796cb830e302b6a115494290b357fb9be75960e6e5c56cf0647310cbe0c8",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:18-2025-tt-bct:d:2:k:4",
+     "dieu": 2,
+     "noi_dung": "4. Sửa đỗi khoản 1 Điều 11 như sau: “1, Đăng. ký, dint’ kỳ hệ thống phân phối xăng dầu của thương nhân nhận quyền bán lẻ xăng dầu với Sở Công Thương địa phương nơi thương nhân có hệ thông phân phối trước ngày 10 tháng 01 của hàng năm, tại biểu số 2 của Mẫu sỐ I Phụ lục ban hành kèm theo Thông tu số 38/2014/TT-BCT. Khi có sự thay đổi trong hệ thống phân phối xăng dầu của thương nhân nhận qu én bán lẻ xăng dau, trong thời gian mười.(10) ngày làm việc từ khi có sự thay doi, thương nhân phải gửi đăng ký điều chỉnh về Sở Công ' Thương địa phương nơi thương nhân có hệ thống phân phối tại biểu số 2 của Mẫu số 1 Phụ lục ban hành kèm theo Thông tư số 38/2014/TT-BCT.”",
+     "khoan": 4,
+     "sha256_pdf": "91fea928bdad74fb6f2cf13a8fadeb18861c6c1302537d0f112ef4eea2b4d8f0",
+     "van": "13372063418f71475988c38e23e9837b29dd1aea15d7d2e43a035187c858e45b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:18-2025-tt-bct:d:2:k:5",
+     "dieu": 2,
+     "noi_dung": "5. Bo sung khoản 5a sau khoản 5 Điều 19 như sau: “Sa. Sở Công Thương các tỉnh, thành phó trực thuộc Trung ương kiểm tra, giám sát tình hình thực hiện hợp đồng thuê kho, sản lượng xăng dau nhập, xuất qua kho của thương nhân kinh doanh xăng dầu đi thuê kho xăng dầu trên địa bàn. Trường hợp phát hiện thương nhân có dấu hiệu không sử dụng kho đi thuê theo hợp đồng đã ký, Sở Công Thương kịp thời báo cáo về Bộ Công Thương dé phối hợp quản lý.”",
+     "khoan": 5,
+     "sha256_pdf": "91fea928bdad74fb6f2cf13a8fadeb18861c6c1302537d0f112ef4eea2b4d8f0",
+     "van": "c85fbcb0cbaf51b28212b729694149bc6132b8b93d7924f39612598dff69f5ca",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:18-2025-tt-bct:d:2:k:6",
+     "dieu": 2,
+     "noi_dung": "6. Bỏ sung Mẫu số 11, Mẫu số 12 tại Phụ lục của Thông tư này vào sau Mẫu số 10 Phụ lục của Thông tư số 38/20 14/TT-BCT.",
+     "khoan": 6,
+     "sha256_pdf": "91fea928bdad74fb6f2cf13a8fadeb18861c6c1302537d0f112ef4eea2b4d8f0",
+     "van": "2daa4c831de0ecf0adf8f2711b43a9e9a9cf900600693b453c84788b35bd1a50",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:18-2025-tt-bct:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3.. Bai bé một số điều của Thông tư liên tịch số 39/2014/TTLT- BCT-BTC ngày, 29 tháng 10 năm 2014 Bãi bỏ. Điều 10, Điều 11, Điều 12, Điều 13 Thông tư liên tịch số 39/2014/TTLT- BCT-BTC ngày 29 thang 10 năm 2014 của Bộ trưởng Bộ Công Thương, Bộ trưởng Bé Tài chính quy định về phương pháp tính giá cơ sở; cơ chế hình thành, quản lý, Sử dụng Quỹ Binh én giá và điều hành giá xăng dau theo quy định tại Nghị định số 83/2014/NĐ-CP ngày 03 tháng 9 năm 2014 của Chính phủ về kinh đoanh xăng đầu. .",
+     "sha256_pdf": "91fea928bdad74fb6f2cf13a8fadeb18861c6c1302537d0f112ef4eea2b4d8f0",
+     "van": "76c8e97d9064bc8a00f55feb46a70a2bc1e7fe5dc6e2407b8c5886bc94b2b729",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:18-2025-tt-bct:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Trách nhiệm thi hành 1. Thông tư này có hiệu lực từ ngày Ô „tháng 4.. năm 2025. 6 2. Trong quá t trình thực hiện nếu có vấn đề phát sinh hoặc vướng mắc, các tổ chức, cá nhân gửi về Bộ Công Thương bằng văn bản hoặc qua thư điện tử theo địa chỉ: xangdau@moit.gov.vn dé tiếp nhận, xem xét và giải quyết./.",
+     "sha256_pdf": "91fea928bdad74fb6f2cf13a8fadeb18861c6c1302537d0f112ef4eea2b4d8f0",
+     "van": "69cb15784660a2da6e130e9f409cdd2323fb11d12fb1fbd9f6dafa133619e23f",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -81223,6 +81859,24 @@
      "lich_su_tac_dong": []
     },
     {
+     "id": "vb:24-2018-tt-bnnptnt:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Giải thích thuật ngữ 1. Cơ sở dữ liệu quốc gia về thuỷ sản là tập hợp thông tin cơ bản trong - : ˆ_ hoạt động thuỷ sản được xây dựng thống nhất từ trung ương đến địa phương; được chuẩn hóa dé cập nhật, khai thác và quản lý bằng công nghệ thông tin. 2, Dữ liệu thành phan là bộ phận cấu thành của cơ sở dữ liệu quốc gia về thủy sản, bao gồm các thông tin có cấu trúc phản ánh về tiềm lực, kết quả và hoạt động về thủy sản.",
+     "sha256_pdf": "ef509607f961064e9cbd3eff8769c2693382f2663b15af44bd9ed9911bc45693",
+     "van": "bf51dd73c3a8de8f82178a35d3f5a4ffb7b4cf27c8f5b61a3a0dce5094fc57eb",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:24-2018-tt-bnnptnt:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Quản lý tài khoản truy cập cơ sở dữ liệu quốc gia về thủy sản 1. Tổng cục Thuỷ sản căn cứ vào yêu cầu công tác quản lý nhà nước dé tô . chức việc cấp, khóa tài khoản truy cập cho cá nhân (cán bộ, công chức, viên chức) và tổ chức (cơ quan hành chính nhà nước). 2. Quản lý tài khoán truy cập: a) Tổ chức được cấp tài khoản phân công cho cá nhân thuộc tô chức mình thực hiện việc quản trị, cập nhật, khai thác và quản lý cơ sở dữ liệu quốc gia về thủy sản; b) Cá nhân đã được cấp tài khoản thực hiện bảo mật, quản trị, cập nhật, khai thác, quản lý và sử dụng tài khoản được cấp đúng mục đích. 3. Tài khoản truy cập vào cơ sở dữ liệu quốc gia về thủy sản đã được cấp bị khóa khi thuộc một trong các trường hợp sau: a) Tổ chức bị giải thể, bị cham dứt hoạt động, chuyển nhượng; b) Cá nhân đã được cấp tài khoản thay đổi công tác, nghỉ việc, nghỉ hưu. Chương II CƠ SỞ DU LIEU THÀNH PHAN CUA | CO SO DU LIEU QUOC GIA VE THUY SAN",
+     "sha256_pdf": "ef509607f961064e9cbd3eff8769c2693382f2663b15af44bd9ed9911bc45693",
+     "van": "2e4ce3a11ed4e2c31b8ac8a4904d754f26ec4b9d151f2c9c96e57e3073ef04c5",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
      "id": "vb:24-2018-tt-bnnptnt:d:5:k:1:dm:c",
      "dieu": 5,
      "khoan": 1,
@@ -81244,11 +81898,137 @@
      "lich_su_tac_dong": []
     },
     {
+     "id": "vb:24-2018-tt-bnnptnt:d:7",
+     "dieu": 7,
+     "noi_dung": "Điều 7. Cơ sở dữ liệu về bảo vệ và phát triển nguồn lợi thủy sản Cơ sở đữ liệu về bảo vệ và phát triển nguồn lợi thủy sản gồm các thông tin chủ yêu sau: 1. Dữ liệu về nguồn lợi thủy sản: Thành phần loài (tên thông thường và tên khoa học), mật độ, độ phong phú, phân bố, trữ lượng, sản lượng khai thác cho phép, đặc điểm sinh học, yêu tố môi trường, thuỷ văn, hải dương học, thuỷ sinh vật có liên quan đến nguồn lợi thuỷ sản, mức độ nguy cấp, quý, hiếm. 2. Dữ liệu về khu bảo tồn biển; khu rừng đặc dụng, rừng phòng hộ, bảo tôn dat ngập nước có nguôn lợi thủy sản: Tên khu, loại hình bảo vệ, cap quản lý, tọa độ địa lý, tên người đại diện, quyêt định thành lập, tông diện tích, diện tích từng phân khu chức năng, vùng đệm và đôi tượng chính được bảo vệ. 3. Dữ liệu khu bảo vệ nguồn lợi thủy sản: Tên khu, đối tượng chính được bảo vệ, tọa độ địa lý, diện tích và tổ chức được giao quan ly. 4. Dữ liệu về đồng quản lý trong bảo vệ nguồn. lợi thủy sản: Địa chỉ, toạ độ địa lý, đối tượng quản lý, tên tổ chức cộng đồng, số quyết định công nhận và giao quyên, số lượng thành viên, số lượng thành viên chia theo nghé, thông tin người đại diện tô chức cộng đông. 5. Dữ liệu về khu vực cấm khai thác thủy sản có thời hạn: Tên khu vực, phạm vi, toa độ địa lý, đôi tượng chính cân bảo vệ, thời gian câm khai thác thủy sản. 6. Dữ liệu về đường di cư tự nhiên của loài thủy sản: Tên loài, hướng và thời gian di cư. 7. Dữ liệu về tái tạo nguồn lợi thủy sản: Tên loài được thả tái tạo, thời gian và địa điểm tha, sô lượng được thả, giai đoạn phat triên (giông, thương phâm, bô mẹ), tên tô chức, cá nhân thả. 8. Dữ liệu về danh mục nghề, ngư cụ cẩm sử dụng khai thác thủy sản. 9. Dữ liệu về thu mẫu nghề cá thương phẩm:",
+     "sha256_pdf": "ef509607f961064e9cbd3eff8769c2693382f2663b15af44bd9ed9911bc45693",
+     "van": "89e4f423cbf5ab82f694e04a2293f90e63ec71c176e87428a0205f9608262149",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:24-2018-tt-bnnptnt:d:8",
+     "dieu": 8,
+     "noi_dung": "Điều 8. Cơ sở dữ liệu về chế biến và thị trường thuỷ sản Cơ sở đữ liệu về chế biến và thị trường thuỷ sản gồm các thông tin chủ yếu sau: 1. Dữ liệu về cơ sở mua, ban, so ché, ché bién thuy san, san pham thuy sản: Tên, địa chỉ cơ sở, mã sô doanh nghiệp, nhà may (CODE), điều kiện an toàn thực phâm, công suat, mặt hang, chủng loại chế biển, sản lượng thu mua, sản lượng nguyên liệu nhập khẩu, sản lượng chế biến, giá thành sản phẩm, giá trị xuất khâu (USD/năm) và thị trường tiêu thụ (nội địa, xuất khẩu). 2. Dữ liệu về các thị trường xuất, nhập khẩu sản phẩm thuỷ sản: Nước. xuât, nhập khâu, sô lượng, chủng loại sản phẩm, quy cách, giá mua, bán, giá trị xuât, nhập khẩu, hiệp định về việc áp dụng các biện pháp kiêm dịch động thực vật (SPS) và các rào cản thương mại (thuế quan, phi thuế quan).",
+     "sha256_pdf": "ef509607f961064e9cbd3eff8769c2693382f2663b15af44bd9ed9911bc45693",
+     "van": "434473c3ece7929071368929a50bda0fd8be8924c0d2617f1258182c37f60a58",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:24-2018-tt-bnnptnt:d:9",
+     "dieu": 9,
+     "noi_dung": "Điều 9. Cơ sở dữ liệu về xử lý vi phạm trong lĩnh vực thủy sản Cơ sở dữ liệu về xử lý vi phạm trong lĩnh vực thủy sản gồm các thông tin. chủ yêu sau: 1. Dữ liệu về vi phạm hành chính: Tên, địa chỉ tô chức, cá nhân, lĩnh vực bị xử ly vi phạm, hành vi vi phạm, mức phạt, hình phạt b6 sung (nêu có), biện pháp khắc phục hậu quả (nếu có); tên đơn vị xử lý vi phạm. 2. Dữ liệu về thu hồi, đình chỉ giấy chứng nhận cơ sở đủ điều kiện: Tên cơ sở, địa chỉ; lĩnh vực hoạt động, lý do bị thu hôi, đình chỉ; tên cơ quan thu hôi, đình chỉ. Chương III CẬP NHẬT, KHAI THÁC CƠ SỞ DU LIEU QUOC GIA VE THUY SAN",
+     "sha256_pdf": "ef509607f961064e9cbd3eff8769c2693382f2663b15af44bd9ed9911bc45693",
+     "van": "9933adbcba1f61fc96b52f5210555e3a3bd3a96268ae366ad39cfe6501aa3ead",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:24-2018-tt-bnnptnt:d:10",
+     "dieu": 10,
+     "noi_dung": "Điều 10. Cập nhật cơ sở dir liệu quốc gia về thủy sản 1. Tổng cục Thủy sản tổ chức thực hiện cập nhật dữ liệu theo quy định tại điểm a, d khoản 1, điểm a, b, c khoản 2, điểm c khoản 3, điểm a, b, c khoản 4 và khoản 5 Điều 5; điểm a, ¢ khoản 2, khoản 4, 9, 10, 14, 15, 16 và khoản 17 Điều 6; khoản 1, 2, 3, 5, 6, 7 và khoản 8 Điều 7; Điều 9 Thông tu này. 2. Cục Thú y tô chức thực hiện cập nhật dữ liệu quy định tại điểm c khoản 1, điểm d khoản 4 Điều 5 Thông tư này. 3. Cục Chế biến và Phát triển thị trường nông sản tổ chức thực hiện việc cập nhật dữ liệu quy định tại khoản 2 Điêu 8 Thông tư này. 4. Cục Quản lý chất lượng Nông Lâm sản và Thủy sản tổ chức thực hiện việc cập nhật dữ liệu quy định tại khoản 8 Điêu 6 và khoản 1 Điêu 8 Thông tư này. 5. Sở Nông nghiệp và Phát triển nông thôn các tỉnh, thành phố trực thuộc Trung ương tổ chức thực hiện việc cập nhật dữ liệu quy định tại điểm b khoản 1, điểm a khoản 2, khoản 3 và điểm b khoản 4 Điều 5; khoản 1, điểm b khoản 2, khoản 3, 4, 5, 6, 7, 11, 12, 13, 18 và khoản 19 Điều 6; khoản 2, 3, 4, 7 và khoản 9 Điều 7; Điều 9 Thông tư này. 6. Tân suat cập nhật cơ sở dữ liệu quôc gia về thủy sản _ a) Cập nhật theo tuần (thứ 6 hàng tuần): Điểm e khoản 3; điểm b, c khoản 4 Điêu 5; khoản 1, 3, 5, 6, 7 và khoản 16 Điêu 6 Thông tư này. b) Cập nhật theo tháng (trước ngày 20 hàng tháng): Điểm a, b, c khoản 1, điểm a khoản 2; điểm a, b, d, đ khoản 3, điểm a, d khoản 4 và khoản 5 Điều 5; khoản 8, 9, 10, 11, 12, 13, 14, 15, 17, 18 và khoản 19 Điều 6; khoản 7 và khoản 9 Điều 7; Điều 8 và Điều 9 Thông tư này. c) Cập nhật theo năm (trước ngày 20 tháng 12 hàng nam): Diém d khoan =1, điểm b, c khoản 2 Điều 5; khoản 2 và khoản 4 Điều 6, khoản 1, 2, 3, 4, 5, 6 và khoản 8 Điều 7 Thông tư này.",
+     "sha256_pdf": "ef509607f961064e9cbd3eff8769c2693382f2663b15af44bd9ed9911bc45693",
+     "van": "5967b7d9b5099632e109ec42a3a20a38802c51257a39be8e783c2860283ea98c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:24-2018-tt-bnnptnt:d:11",
+     "dieu": 11,
+     "noi_dung": "Điều 11. Khai thác cơ sở dữ liệu quốc gia về thủy sản 1. Tổ chức thực hiện chức năng đầu mối xây dựng, cập nhật dữ liệu quốc gia về thủy sản cấp Trung ương và cap tỉnh được quyên khai thác dữ liệu quéc gia về thủy sản theo phân cấp. 2. Tô chức, cá nhân có quyên tiép cận trên cơ sở dữ liệu quốc gia vê thuỷ sản những thông tin sau: a) Danh sách cơ sở sản xuất giống thuỷ sản; số lượng và tên giống thuy sản được công bố tiêu chuẩn chất lượng và công bố hợp quy; danh mục loài thủy sản được phép kinh doanh tại Việt Nam; danh mục loài thuỷ sản xuất khâu có điều kiện; danh mục loài thuỷ sản cam xuất khẩu; b) Danh sách cơ sở sản xuất thức ăn thủy sản, sản phẩm xử lý môi trường nuôi trồng thủy sản, địa chỉ; số lượng và tên sản phẩm được công bồ tiêu chuẩn chất lượng và công bố hợp quy; danh mục hóa chất, chế phẩm sinh học, vi sinh vật cam sử dụng trong thức ăn thủy sản, sản phẩm xử lý môi trường nuôi trồng thủy sản; danh mục hóa chất, chế phẩm sinh học, vi sinh vật và nguyên liệu sản . xuat thức ăn được phép sử dụng trong nuôi trông thủy san; c) Diện tích, sản lượng nuôi trồng thủy sản; Cơ sở nuôi trồng thuỷ san; d) Giá thuỷ sản nguyên liệu; - đ) Kết quả quan trắc, cảnh báo môi trường định kỳ vùng nuôi trồng thủy sản; bản tin dự báo, cảnh báo chất lượng môi trường vùng nuôi trồng thủy sản tập trung; vùng, cơ sở an toàn dịch bệnh động vật thủy sản; e) Danh sách loài thuỷ sản sống đã được đánh giá rủi ro; thời điểm đánh giá rủi ro;",
+     "sha256_pdf": "ef509607f961064e9cbd3eff8769c2693382f2663b15af44bd9ed9911bc45693",
+     "van": "9768f39a10b01a86f27f11891d0da8a87c4eedc060a321afea0b54debcb00360",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:24-2018-tt-bnnptnt:d:12",
+     "dieu": 12,
+     "noi_dung": "Điều 12. Nội dung quản lý co sở dữ liệu quốc gia về thủy sản 1. Xây dựng va vận hành cơ sở hạ tang kỹ thuật, phần mềm cơ sở dữ liệu quốc gia dùng chung và cơ sở dữ liệu thành phần, bảo đảm kết nối và chia sẻ dữ liệu thống nhất trên toàn bộ hệ thông. 2. Thu thập, xử lý và cập nhật thông tin vào các cơ sở dữ liệu thành phan của cơ sở dữ liệu quoc gia về thủy san. 3. Tổng hợp và tích hợp thông tin từ các cơ sở dữ liệu thành phan của cơ sở dit liệu quốc gia về thủy sản. 4. Quản lý quyền truy cập và quyền cập nhật thông tin trong cơ sở dit liệu. 5. Theo dõi, giám sát tình hình sử dụng cơ sở dữ liệu. 6. Bảo đảm an toàn, an ninh. 7. Đào tạo nhân lực và hỗ trợ vận hành, khai thác cơ sở dt liệu.",
+     "sha256_pdf": "ef509607f961064e9cbd3eff8769c2693382f2663b15af44bd9ed9911bc45693",
+     "van": "fdf3ca937f2b5cba075f63526014e6029c9d02ea0ad9b7b9a1a6ee8451fa43ed",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:24-2018-tt-bnnptnt:d:13",
+     "dieu": 13,
+     "noi_dung": "Điều 13. Bảo đảm an toàn cơ sở dữ liệu quốc gia về thủy sản 1. Sử dụng phần mềm bảo mật có bản quyền và áp dụng các công nghệ phát hiện và ngăn chặn xâm nhập mạng. 2. Sử dụng kênh mã hóa và xác thực người dùng các hoạt động sau: Đăng nhập quản trị hệ thông; đăng nhập vào các ứng dụng; gửi nhận dữ liệu tự động giữa các máy chủ; nhập và biên tập dữ liệu.: 3. Mã hóa đường truyền cơ sở dữ liệu quốc gia về thủy sản. 4. Áp dụng biện pháp bảo đảm tính xác thực và bảo vệ sự toàn vẹn của dữ ' liệu trong cơ sở dữ liệu quốc gia về thủy sản. 5, Thực hiện lưu vết việc truy cập, tạo, thay đôi, xóa thông tin dữ liệu để phục vụ việc quản lý, giám sát hệ thông. 6. Thiết lập và duy trì hệ thống dự phòng nhằm bảo đảm hệ thống hoạt động liên tục. 7. Thiết lập biện pháp sao lưu dữ liệu định kỳ và bảo vệ các bản sao lưu phục hồi bằng giải pháp che dấu và mã hóa đữ liệu. _ 8. Thực hiện biện pháp cần thiết khác để bảo đảm an toàn cơ sở dữ liệu quôc gia về thủy sản. Chương V TRÁCH NHIỆM CỦA CƠ QUAN, TỎ CHỨC, CÁ NHÂN LIÊN QUAN",
+     "sha256_pdf": "ef509607f961064e9cbd3eff8769c2693382f2663b15af44bd9ed9911bc45693",
+     "van": "57a062642aaef99c21214087767c0865c39042a88e9751a752329f6ef7276116",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:24-2018-tt-bnnptnt:d:14",
+     "dieu": 14,
+     "noi_dung": "Điều 14. Trách nhiệm của Tổng cục Thủy sản 1. Chủ trì, hướng dẫn tô chức, cá nhân có liên quan báo cáo số liệu để cập nhật, khai thác, quản lý cơ sở dữ liệu quôc gia về thủy sản và tông hợp thông tin trong phạm vi cả nước. 2. Chủ tri tổ chức việc vận hành, bảo trì, giám sát, nâng cấp hạ tang kỹ thuật, phần mềm và các biện pháp bảo đảm an toàn cơ sở dữ liệu quốc gia về thủy sản. 3. Quản lý tài khoản quản trị, phân quyền cập nhật, khai thác cơ sở đữ liệu quốc gia về thủy sản. 4. Chỉ đạo, hướng dẫn, kiểm tra định kỳ hoặc đột xuất việc cập nhật, khai thác và quản lý cơ sở dữ liệu thủy sản ở các địa phương. Tổ chức dao tạo, tap huấn công tác cập nhật, khai thác và quan lý co sở dữ liệu quốc gia về thủy sản. 5. Đánh giá, xếp hạng năng lực thực hiện việc cập nhật, khai thác và quản lý cơ sở dữ liệu thủy sản của các tổ chức và công bố công khai hàng năm. 6. Phối hợp với đơn vị có liên quan để xử lý những vấn đề phát sinh trong quá trình thực hiện cập nhật, khai thác và quản lý cơ sở đữ liệu quốc gia về thủy sản. 7. Đầu tư, xây dựng cơ sở hạ tầng phục vụ cập nhật, khai thác và quản lý cơ sở dữ liệu quốc gia về thủy sản. 8. Chủ trì tổng hợp, cập nhật số liệu liên quan đến xử lý vi phạm hành chính trong hoạt động thủy sản do các cơ quan trung ương thực hiện.",
+     "sha256_pdf": "ef509607f961064e9cbd3eff8769c2693382f2663b15af44bd9ed9911bc45693",
+     "van": "76417b07eedadbe9be9b141c542a3227c57cb687fd903aca5884f4c37ff41d91",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:24-2018-tt-bnnptnt:d:15",
+     "dieu": 15,
+     "noi_dung": "Điều 15. Trách nhiệm của Cục Thú y 1. Chỉ đạo, hướng dẫn tổ chức, cá nhân có liên quan báo cáo số liệu để cập nhật, khai thác và quản lý cơ sở dữ liệu quốc gia về giống thuỷ sản nhập khẩu; vùng, cơ sở an toàn dịch bệnh động v vật thủy sản và nội dung khác theo thẩm quyền. 10 2. Phối hợp với Tổng cục Thủy sản cập nhật, khai thác và quản lý cơ sở đữ liệu quôc gia về thủy sản theo chức năng, nhiệm vụ được giao. 3. Kiểm tra, giám sát việc thực hiện các quy ‹ định tại Thông tư này về cập nhật, khai thác và quản lý cơ sở dữ liệu quốc gia về giông thuỷ sản nhập khâu; vùng, cơ sở an toàn dịch bệnh động vật thủy sản và nội dung khác theo thẩm quyền. 4. Chịu trách nhiệm về tính kịp thời, đầy đủ, an ninh, an toàn thông tin, tính chính xác của thông tin được cập nhật vào co sở dữ liệu quốc gia về giống thuỷ sản nhập khẩu; vùng, cơ sở an toàn dịch bệnh động vật thủy sản và nội dung khác theo thâm quyền.",
+     "sha256_pdf": "ef509607f961064e9cbd3eff8769c2693382f2663b15af44bd9ed9911bc45693",
+     "van": "f623c4cf2bc53dfe03dacba29cf645185077c3ff9cd345fb4027d967c904e466",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:24-2018-tt-bnnptnt:d:16",
+     "dieu": 16,
+     "noi_dung": "Điều 16. Trách nhiệm của Cục Chế biến và Phát triển thị trường nông sản 1. Chỉ dao, huong dẫn tô chức, cá nhân có liên quan báo cáo số liệu để cập nhật, khai thác và quản lý cơ sở dữ liệu quốc gia về các thị trường xuất, nhập khẩu sản phẩm thuỷ sản và nội dung khác theo thâm quyên. 2. Phối hop. với Tổng cục Thủy sản cập nhật, khai thác và quản lýc CƠ SỞ dữ liệu quốc gia về thủy sản theo chức năng, nhiệm vụ được giao. 3. Kiểm tra, giám sát việc thực hiện Các quy định tại Thông tư này về cập nhật, khai thác và quản lý cơ sở dit liệu quốc gia về các thị trường xuất, nhập khẩu sản phẩm thuỷ sản và nội dung khác theo thắm quyền. 4. Chịu trách nhiệm về tính kịp thời, đầy đủ, an ninh, an toàn thông tin, tính chính xác của thông tin được cập nhật vào cơ sở dữ liệu quôc gia vê các thị trường xuât, nhập khâu sản phâm thuỷ sản và nội dung khác theo thâm quyên.",
+     "sha256_pdf": "ef509607f961064e9cbd3eff8769c2693382f2663b15af44bd9ed9911bc45693",
+     "van": "665530d80f0e423f01e2ad6d16a92ec2f4f938c929f847444145e605d473e23a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:24-2018-tt-bnnptnt:d:17",
+     "dieu": 17,
+     "noi_dung": "Điều 17. Trách nhiệm của Cục Quản lý chất lượng Nông Lâm sản và Thuy sản 1. Chỉ đạo, hướng dẫn tô chức, cá nhân có liên quan báo cáo số liệu để cập nhật, khai thác và quản lý cơ sở dữ liệu quốc gia về xác nhận cam kết hoặc chứng nhận sản phẩm thuỷ sản xuất khẩu có nguồn goc từ thuỷ sản khai thác nhập khẩu; cơ sở mua, bán, sơ chế, chế biến thuỷ sản, sản phẩm thuỷ sản và nội dung khác theo thẩm quyền. 2. Phối hợp với Tổng cục Thủy sản cập nhật, khai thác và quản lý cơ sở dữ liệu quốc gia về thủy sản theo chức năng, nhiệm vụ được giao. 3. Kiểm tra, giám sát việc thực hiện các quy định tại Thông tư này về cập nhật, khai thác và quản lý cơ sở dữ liệu quốc gia về xác nhận cam kết hoặc chứng nhận sản phẩm thuy sản xuất khâu có nguồn gốc từ thuỷ sản khai thác nhập khẩu; cơ sở mua, bán, sơ chế, chế biến thuy san, sản phẩm thuy sản và nội dung khác theo thâm quyền. 4. Chịu trách nhiệm về tính kịp thời, đầy đủ, an ninh, an toàn thông tin, tính chính xác của thông tin được cập nhật vào cơ sở dữ liệu quốc gia VỀ xác nhận cam kết hoặc chứng nhận sản phẩm thuỷ sản xuất khâu có nguồn gốc từ thuỷ sản khai thác nhập khẩu; cơ sở mua, bán, sơ chế, chế biến thuỷ sản, sản phẩm thuỷ sản và nội dung khác theo thầm quyền. 11",
+     "sha256_pdf": "ef509607f961064e9cbd3eff8769c2693382f2663b15af44bd9ed9911bc45693",
+     "van": "d4e1b15a232c08cad4d42d45c311b1562b2b57bf3f47dd30cd6a9ed9f4bdf85b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:24-2018-tt-bnnptnt:d:18",
+     "dieu": 18,
+     "noi_dung": "Điều 18. Trách nhiệm của Sở Nông nghiệp và Phát triển nông thôn các tỉnh, thành phố trực thuộc Trung ương 1. Chi đạo, hướng dẫn tổ chức, cá nhân có liên quan báo cáo số liệu để cập nhật, khai thác và quản lý cơ sở dữ liệu quốc gia về thủy sản cấp tỉnh. 2. Phối hợp với Tổng cục Thủy sản cập nhật, khai thác và quản lý cơ sở dữ liệu quốc gia về thủy sản theo phân cap và chức năng, nhiệm vụ được giao. 3. Kiểm tra, giám sát việc thực hiện các quy, định tại Thông tư này về cập nhật, khai thác và quản ly cơ sở dữ liệu quốc gia về thủy sản của các tổ chức, cá nhân có liên quan trên địa bàn tỉnh. 4. Chịu trách nhiệm về tính kịp thời, đầy đủ, an ninh, an toàn thông tin, tính chính xác của thông tin được cập nhật vào cơ sở dữ liệu quốc gia về thủy sản ở cấp tỉnh. 5. Đầu tư, Xây dựng cơ sở hạ tầng phục vụ cập nhật, khai thác và quản lý cơ sở dữ liệu quốc gia về thủy sản tại địa phương. 6. Chủ trì tổng hợp, cập nhật số liệu liên quan đến xử lý vi phạm hành chính trong hoạt động thủy sản do các Sở, ban, ngành tại địa phương thực hiện.",
+     "sha256_pdf": "ef509607f961064e9cbd3eff8769c2693382f2663b15af44bd9ed9911bc45693",
+     "van": "5a5b29f0c2197e644b53bcaf8919321a931e8a2b4f9ab20e96439b6782cbabbc",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:24-2018-tt-bnnptnt:d:19",
+     "dieu": 19,
+     "noi_dung": "Điều 19. Trách nhiệm của các tổ chức, cá nhân có liên quan Thực hiện đúng các quy định của Thông tư này và các quy định khác của pháp luật có liên quan trong việc khai thác và sử dụng thông tin trên cơ sở dữ liệu quốc gia về thủy sản. Chương VỊ TỎ CHỨC THỰC HIỆN",
+     "sha256_pdf": "ef509607f961064e9cbd3eff8769c2693382f2663b15af44bd9ed9911bc45693",
+     "van": "83ee5102acf6b213cf967d05ea1a0571c0e87c6969dea270288f5a5359f0258a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
      "id": "vb:24-2018-tt-bnnptnt:d:20",
      "dieu": 20,
      "noi_dung": "Điều 20. Điều khoản thi hành 1. Thông tư này có hiệu lực thi hành ké từ ngày 01 tháng 01 năm 2019. 2. Trong trường hợp các văn bản được viện dẫn tại Thông tư này được thay thế, sửa đổi, bỗ sung thì áp dụng theo văn bản mới được ban hành.",
      "trang_pdf": 12,
      "van": "1dc1e9776f757fb7335c36341d81322188bba8f6caa27695d2d4d49c1e2ffe52",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:24-2018-tt-bnnptnt:d:21",
+     "dieu": 21,
+     "noi_dung": "Điều 2i. Trách nhiệm thi hành Trong quá trình thực hiện nếu có khó khăn vướng mắc hoặc phát hiện những van đề mới phát sinh, kịp thời báo cáo về Tổng cục Thủy sản dé tong hop, báo cáo Bộ Nông nghiệp và Phát triển nông thôn dé xem xét, sửa đổi bổ sung cho phù hợp./.",
+     "sha256_pdf": "ef509607f961064e9cbd3eff8769c2693382f2663b15af44bd9ed9911bc45693",
+     "van": "7308277732a659e5cc4d30fb598aee25057fda54d38dcef1ee029c30b9ca9cea",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -84643,20 +85423,60 @@
     {
      "id": "vb:26-2019-tt-bnnptnt:d:1",
      "dieu": 1,
-     "noi_dung": "Điều 1. Phạm vi điều chỉnh\nThông tư này quy định việc lưu mẫu giống cây trồng khi đăng ký cấp Quyết định\ncông nhận lưu hành, đăng ký cấp Quyết định công nhận lưu hành đặc cách giống\ncây trồng; kiểm định ruộng giống, lấy mẫu vật liệu nhân giống cây trồng; kiểm tra\nnhà nước về chất lượng vật liệu nhân giống cây trồng nhập khẩu.",
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định việc lưu mẫu giống cây trồng khi đăng ký cấp Quyết định công nhận lưu hành, đăng ký cấp Quyết định công nhận lưu hành đặc cách giống cây trồng; kiểm định ruộng giống, lấy mẫu vật liệu nhân giống cây trồng; kiểm tra nhà nước về chất lượng vật liệu nhân giống cây trồng nhập khẩu. 4",
      "trang_pdf": 1,
      "sha256_pdf": "658f57514fc97fbc1659d606d0359c9b48fb4e21dcbb04ee5cbd529f5701a69c",
-     "van": "98144418f0d91ae3bc172970490c6911768718dc12feb240b623de5f4911f62a",
+     "van": "ef4b11121d0d9466e0fa8f5798ffcc0ed38c4c2a3c48c57b94fdd0d6f0278f4f",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
     {
      "id": "vb:26-2019-tt-bnnptnt:d:2",
      "dieu": 2,
-     "noi_dung": "Điều 2. Đối tượng áp dụng\n\nThông tư này áp dụng đối với tổ chức, cá nhân trong nước, tổ chức, cá nhân\nnước ngoài có hoạt động liên quan đến nội dung quy định tại Điều 1 Thông tư này.",
+     "noi_dung": "Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với tổ chức, cá nhân trong nước, tổ chức, cá nhân nước ngoài có hoạt động liên quan đến nội dung quy định tại Điều 1 Thông tư này. Chương II LƯU MẪU GIỐNG CÂY TRỒNG",
      "trang_pdf": 2,
      "sha256_pdf": "658f57514fc97fbc1659d606d0359c9b48fb4e21dcbb04ee5cbd529f5701a69c",
-     "van": "584dbfd6603239ec34f9563e0c8552f64c8d1e7643b23ed5a22b98e399525f56",
+     "van": "6cf7ee63054a96e63cebe117fcf6069b3fbae53a068006eef6dbc42cd6bdaa19",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:26-2019-tt-bnnptnt:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Lưu mẫu giống cây trồng nhân giống bằng phương pháp hữu tính 1. Trước khi khảo nghiệm để đăng ký công nhận lưu hành hoặc đăng ký công nhận lưu hành đặc cách giống cây trồng, tổ chức, cá nhân nộp mẫu lưu, Tờ khai kỹ thuật mẫu giống cây trồng quy định tại Phụ lục I, khối lượng mẫu lưu theo quy định tại Phụ lục II ban hành kèm theo Thông tư này cho tổ chức khảo nghiệm tính khác biệt, tính đồng nhất, tính ổn định được công nhận (sau đây gọi là tổ chức lưu mẫu). 2. Khi tiếp nhận mẫu lưu, tổ chức lưu mẫu lập Biên bản giao nộp mẫu lưu theo mẫu quy định tại Phụ lục III ban hành kèm theo Thông tư này; kiểm tra chất lượng theo Quy chuẩn kỹ thuật Quốc gia về chất lượng hạt giống trong thời hạn 20 ngày làm việc kể từ ngày nhận được mẫu giống; gửi thông tin về tên giống, tổ chức, cá nhân có mẫu lưu, tổ chức lưu mẫu tới Cục Trồng trọt để đăng tải trên Cổng thông tin điện tử của Cục khi giống đạt chất lượng. Trường hợp chất lượng mẫu giống không đạt, đề nghị tổ chức, cá nhân có giống nộp lại mẫu giống. 3. Hằng năm, tổ chức lưu mẫu kiểm tra chất lượng mẫu lưu. Tổ chức lưu mẫu đề nghị tổ chức, cá nhân có giống nộp bổ sung mẫu hạt giống trong trường hợp chất lượng không đảm bảo theo Quy chuẩn kỹ thuật Quốc gia về chất lượng hạt giống hoặc khối lượng mẫu lưu còn lại dưới 50% theo quy định tại phụ lục II ban hành kèm theo Thông tư này. Mẫu hạt giống nộp bổ sung phải đảm bảo chất lượng theo Quy chuẩn kỹ thuật Quốc gia về chất lượng hạt giống và tính đúng giống.",
+     "trang_pdf": 2,
+     "sha256_pdf": "658f57514fc97fbc1659d606d0359c9b48fb4e21dcbb04ee5cbd529f5701a69c",
+     "van": "2b9cddbaca354462f7bbb6a44ce3199b04badca158b3594cb752e42966f38d84",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:26-2019-tt-bnnptnt:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Lưu mẫu giống cây trồng nhân giống bằng phương pháp vô tính 1. Giống cây trồng nhân giống bằng phương pháp vô tính được lưu mẫu tại tổ chức, cá nhân có giống đăng ký công nhận lưu hành, đăng ký công nhận lưu hành đặc cách. 2. Số lượng tối thiểu cây giống của mẫu lưu theo quy định tại Tiêu chuẩn Quốc gia (TCVN) về khảo nghiệm tính khác biệt, tính đồng nhất, tính ổn định giống cây trồng.",
+     "trang_pdf": 2,
+     "sha256_pdf": "658f57514fc97fbc1659d606d0359c9b48fb4e21dcbb04ee5cbd529f5701a69c",
+     "van": "0caffb6c3c7afdb561851c4e30b1bf03b6f05e99a1487b56345709bbb805b5bf",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:26-2019-tt-bnnptnt:d:5",
+     "dieu": 5,
+     "noi_dung": "Điều 5. Chấm dứt lưu mẫu giống cây trồng 1. Chấm dứt lưu mẫu giống cây trồng trong các trường hợp sau: a) Không được cấp Quyết định công nhận lưu hành giống cây trồng; Quyết định công nhận lưu hành giống cây trồng hoặc Quyết định công nhận lưu hành đặc cách giống cây trồng bị hủy bỏ; b) Tổ chức, cá nhân có giống không nộp bổ sung mẫu lưu trong thời gian tối đa 06 tháng kể từ ngày tổ chức lưu mẫu đề nghị. 2. Cục Trồng trọt thông báo chấm dứt việc lưu mẫu trên Cổng thông tin điện tử của Cục. Chương III KIỂM ĐỊNH RUỘNG GIỐNG; LẤY MẪU VẬT LIỆU NHÂN GIỐNG CÂY TRỒNG",
+     "trang_pdf": 3,
+     "sha256_pdf": "658f57514fc97fbc1659d606d0359c9b48fb4e21dcbb04ee5cbd529f5701a69c",
+     "van": "e39fec9340dac83a72c29b25b698042ee114efa4795ab5b72a42b6342b9a9e30",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:26-2019-tt-bnnptnt:d:6",
+     "dieu": 6,
+     "noi_dung": "Điều 6. Tập huấn nghiệp vụ kiểm định ruộng giống, lấy mẫu vật liệu nhân giống cây trồng 1. Người kiểm định ruộng giống, người lấy mẫu vật liệu nhân giống cây trồng phải được tập huấn và được cấp Giấy chứng nhận tập huấn nghiệp vụ kiểm định ruộng giống, lấy mẫu vật liệu nhân giống cây trồng (sau đây gọi là Giấy chứng nhận). 2. Nội dung tập huấn về kiểm định ruộng giống, lấy mẫu vật liệu nhân giống cây trồng gồm: quy định của pháp luật về quản lý chất lượng giống cây trồng; phương pháp kiểm định ruộng giống, phương pháp lấy mẫu vật liệu nhân giống cây trồng theo TCVN; thực hành kiểm định trên đồng ruộng, lấy mẫu vật liệu nhân giống cây trồng. 3. Cục Trồng trọt xây dựng, ban hành tài liệu khung về tập huấn nghiệp vụ kiểm định ruộng giống, lấy mẫu vật liệu nhân giống cây trồng; phối hợp với tổ chức có chức năng đào tạo về kiểm định ruộng giống, lấy mẫu vật liệu nhân giống cây trồng tổ chức tập huấn. 6 4. Tổ chức có chức năng đào tạo về kiểm định ruộng giống, lấy mẫu vật liệu nhân giống cây trồng căn cứ vào tài liệu khung do Cục Trồng trọt ban hành, xây dựng tài liệu chi tiết và tổ chức tập huấn nghiệp vụ kiểm định ruộng giống, lấy mẫu vật liệu nhân giống cây trồng, cấp Giấy chứng nhận theo mẫu quy định tại Phụ lục IV ban hành kèm theo Thông tư này, báo cáo Cục Trồng trọt danh sách người được cấp Giấy chứng nhận sau 03 ngày làm việc kể từ ngày cấp Giấy chứng nhận. Chương IV KIỂM TRA NHÀ NƯỚC VỀ CHẤT LƯỢNG GIỐNG CÂY TRỒNG NHẬP KHẨU",
+     "trang_pdf": 3,
+     "sha256_pdf": "658f57514fc97fbc1659d606d0359c9b48fb4e21dcbb04ee5cbd529f5701a69c",
+     "van": "445841cff7f644045978da54fcaea6e9c9d378c94b0f5a4d55bbd1f611d8ab36",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
@@ -84683,10 +85503,30 @@
     {
      "id": "vb:26-2019-tt-bnnptnt:d:9",
      "dieu": 9,
-     "noi_dung": "Điều 9. Xử lý lô giống nhập khẩu không đạt chất lượng\nTrường hợp lô giống cây trồng nhập khẩu có chất lượng không phù hợp\nQuy chuẩn kỹ thuật Quốc gia, tổ chức chứng nhận hợp quy báo cáo và đề xuất biện\npháp xử lý với Cục Trồng trọt. Tùy theo tính chất, mức độ vi phạm, Cục Trồng trọt\nquyết định buộc tái xuất, tiêu hủy hoặc tái chế lô giống cây trồng nhập khẩu,\nđồng thời thông báo cho cơ quan hải quan để phối hợp xử lý và người nhập khẩu\nbiết để thực hiện.",
+     "noi_dung": "Điều 9. Xử lý lô giống nhập khẩu không đạt chất lượng Trường hợp lô giống cây trồng nhập khẩu có chất lượng không phù hợp Quy chuẩn kỹ thuật Quốc gia, tổ chức chứng nhận hợp quy báo cáo và đề xuất biện pháp xử lý với Cục Trồng trọt. Tùy theo tính chất, mức độ vi phạm, Cục Trồng trọt quyết định buộc tái xuất, tiêu hủy hoặc tái chế lô giống cây trồng nhập khẩu, đồng thời thông báo cho cơ quan hải quan để phối hợp xử lý và người nhập khẩu biết để thực hiện. Chương V TỔ CHỨC THỰC HIỆN",
      "trang_pdf": 4,
      "sha256_pdf": "658f57514fc97fbc1659d606d0359c9b48fb4e21dcbb04ee5cbd529f5701a69c",
-     "van": "ca263ccb26e15bf796d5b3e3b4d7104fce588f92685ff8c74054d885570ed8e3",
+     "van": "7ac7aefd0307d2c231e25165ca25ccc4d20ab743758e5fb3abcfef801101c34f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:26-2019-tt-bnnptnt:d:10",
+     "dieu": 10,
+     "noi_dung": "Điều 10. Trách nhiệm của Cục Trồng trọt 1. Tổ chức thực hiện Thông tư này trong phạm vi cả nước. Quản lý hoạt động về lưu mẫu giống cây trồng; kiểm định ruộng giống, lấy mẫu vật liệu nhân giống cây trồng; kiểm tra nhà nước chất lượng giống cây trồng nhập khẩu. 2. Đăng tải trên cổng thông tin điện tử của Cục Trồng trọt thông tin mẫu lưu giống quy định tại khoản 2 Điều 3, khoản 2 Điều 5; danh sách người được cấp Giấy chứng nhận theo quy định tại khoản 4 Điều 6 Thông tư này. 3. Ban hành tài liệu khung về tập huấn nghiệp vụ kiểm định ruộng giống, lấy mẫu vật liệu nhân giống cây trồng. 4. Tổ chức thanh tra, kiểm tra, giải quyết khiếu nại, tố cáo liên quan đến lưu mẫu giống cây trồng, lấy mẫu vật liệu nhân giống cây trồng, kiểm định ruộng giống, kiểm tra nhà nước về chất lượng giống cây trồng nhập khẩu theo quy định của pháp luật.",
+     "trang_pdf": 5,
+     "sha256_pdf": "658f57514fc97fbc1659d606d0359c9b48fb4e21dcbb04ee5cbd529f5701a69c",
+     "van": "24324c22df0c84028cefee4a43d1579043faadf0a945864b93b864565ea65a4b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:26-2019-tt-bnnptnt:d:11",
+     "dieu": 11,
+     "noi_dung": "Điều 11. Trách nhiệm Sở Nông nghiệp và Phát triển nông thôn 1. Tổ chức thực hiện Thông tư này trên địa bàn. Thực hiện thanh tra, kiểm tra, giám sát việc tự lưu mẫu của tổ chức, cá nhân; phối hợp xử lý giống cây trồng nhập khẩu không đáp ứng yêu cầu chất lượng trên địa bàn. 2. Chủ trì, phối hợp với tổ chức lưu mẫu hoàn thiện bản mô tả giống theo TCVN về khảo nghiệm tính khác biệt, tính đồng nhất, tính ổn định đối với giống cây trồng công nhận lưu hành đặc cách.",
+     "trang_pdf": 5,
+     "sha256_pdf": "658f57514fc97fbc1659d606d0359c9b48fb4e21dcbb04ee5cbd529f5701a69c",
+     "van": "e036f647c9f8949c9cc1fe0255f400f6976cebfe443394f73d949f41e57bde32",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
@@ -87137,6 +87977,47 @@
      "noi_dung": "Điều 5. Chánh Văn phòng Bộ, fare trưởng Cục Phòng vệ. th nng ø mại, ‘Tha trưởng các don VỊ và các bên a quan chịu trách nhiệm thi hành Quyết định này. /. x - = .. KT.BO TRUGNG Wel nhỆm) . THU TRƯỜNG - Như Điều 5; ˆ : AI - Văn phòng Chính phủ; - Các Bộ: TC, NG, KHCN; - Bộ trưởng; -~ Các Thứ trưởng; - Các website: Chính phủ, Bộ Công Thương; - Cục Hải quan; - Các Cực: CN; XNK, KHCN; - Các Vụ: NNDB, PC; 'x Văn phòng BCDLNHNQT về kinh tế; - Lưu: VT, PVTM (8). BỘ CÔNG THƯƠNG CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM c nhường Độc lập - Tự do - Hạnh phúc THONG BAO Kết qua rà soát cuối kỳ việc áp dụng biện pháp chống bán phá giá đối với sản phẩm sợi dài làm từ polyester có xuất xứ từ Cộng hòa An Độ, Cộng hòa In-đô-nê-xi-a, Ma-lai-xi-a và Cộng hòa nhân dân Trung Hoa (Kèm theo Quyết dink sé § 5 2/OD-BCT ngày|Ö tháng AO nam 2026 của Bộ trưởng Bộ Công Thương) 1. Hàng hóa bị áp dụng thuế chống bán phá giá a. Tên gọi và đặc tính cơ bản - Tên thông thường: các sản phẩm sợi dài làm từ polyester, bao gồm các nhóm sợi chính sau: sợi polyester định hướng một phần (polyester partially oriented yarn - POY), sợi dún polyester (polyester drawn textured yarn - DTY) va sợi polyester được định hướng toàn phan (polyester fully drawn yarn - FDY). b. Phân loại theo mã số hang hóa (Mã HS) và nước xuẮt xứ Tại thời điểm hiện tại, hàng hóa bị áp dụng thuế chống bán phá giá (CBPG) có tên gọi và đặc tính cơ bản nêu trên được phân loại theo các mã HS: 5402.33.10, 5402.33.90, 5402.46.10, 5402.46.90, 5402.47.10 và 5402.47.90. Hàng hóa bị áp dụng thuế chống bán phá giá có xuất xứ từ Cộng hòa Ấn Độ (Án Độ), Cộng hòa In-đô-nê-xi-a (In-đô-nê-xi-a), Ma-lai-xi-a và Cộng hòa nhân dân Trung Hoa (Trung Quốc). 2. Kết luận rà soát cuối kỳ",
      "sha256_pdf": "611832642c729c0dacab4870bdd8aab1322409d18cb67df62f4367744736a2a2",
      "van": "fc4a887fcd0b82fc65b4ce24329d2921b0fe227cf1e03d725ac9c1401f02627a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "27/2023/TT-BCT",
+   "slug": "27-2023-tt-bct",
+   "ten": "Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - dây dẫn tín hiệu nổ",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2024-07-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=209375",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:27-2023-tt-bct:d:1",
+     "dieu": 1,
+     "noi_dung": "Diéu 1. Ban hanh Quy chuẩn kỹ thuật quốc gia Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - dây dẫn tín hiệu nổ. Ký hiệu: QCVN 12 - 15:2023/BCT.",
+     "sha256_pdf": "98e6920b7d717ab7eb5f027090194b66a5e31297de170196c2898810c648f0fe",
+     "van": "736adb448134583e569b3b57e641c47654aa0571245e36fc896ca21c6ad96298",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:27-2023-tt-bct:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Hiệu lực thi hành 1. Thông tư này có hiệu lực từ ngày 01 tháng 7 năm 2024. 2. Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - dây dẫn tín hiệu nỗ số QCVN 12-15:2023/BCT có hiệu lực từ ngày 01 tháng 7 năm 2024. 3. Bãi bỏ Thông tư số 15/2012/TT-BCT ngày 12 tháng 6 năm 2012 của Bộ trưởng Bộ Công Thương ban hành Quy chuẩn kỹ thuật quốc gia về dây dẫn tín hiệu nỗ. 4. Sản phẩm dây dẫn tín hiệu nỗ được công bố hợp quy theo Quy chuẩn kỹ thuật quốc gia về dây dẫn tín hiệu nỗ số QCVN 06:2012/BCT trước ngày 01 tháng 7 năm 2024 được tiếp tục sử dụng theo thời hạn sử dụng được công bố.",
+     "sha256_pdf": "98e6920b7d717ab7eb5f027090194b66a5e31297de170196c2898810c648f0fe",
+     "van": "b8c7c997266e9a91afe8bb0eb3322c443347642c7b2d278d3fbe18cac683b152",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:27-2023-tt-bct:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Tổ chức thực hiện Chánh Văn phòng Bộ, Cục trưởng các Cục: Kỹ thuật an toàn và Môi trường công nghiệp, Hóa chất; Vụ trưởng Vụ Khoa học và Công nghệ; Giám đốc Sở Công Thương các tỉnh, thành phố trực thuộc Trung ương; Thủ trưởng các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./. y. ey",
+     "sha256_pdf": "98e6920b7d717ab7eb5f027090194b66a5e31297de170196c2898810c648f0fe",
+     "van": "842fab47bb98fc053f2626e9074fdbe25b4dcfba3ad6bc888dfa42b45a29ff6b",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -96879,6 +97760,47 @@
      "noi_dung": "Điều 2. Hiệu lực thi hành Thông tư này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2017./. này.",
      "trang_pdf": 5,
      "van": "bd4d48193c6c4dcbd0a0ee89b16256a7c62d8974fff0d69cd4c3bad99762ce2f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "33/2023/TT-BCT",
+   "slug": "33-2023-tt-bct",
+   "ten": "Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - kíp nổ vi sai phi điện trên mặt dùng cho lộ thiên, mỏ hầm lò, công trình ngầm không có khí bụi nổ",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2024-07-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=209384",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:33-2023-tt-bct:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Ban hành Quy chuẩn kỹ thuật quốc gia Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - kíp nỗ vi sai phi điện trên mặt dùng cho lộ thiên, mỏ ham lò, công trình ngầm không có khí bụi nổ. Ký hiệu: QCVN 12-21:2023/BCT.",
+     "sha256_pdf": "fbfe6ab1911ce92d0149163c492a4f68b0dc033ce7d343786bf494457eb5ec34",
+     "van": "5a96ea13f6114f0fc3a68b455ea8f845d0048ee3175556f718c0d2392ee3ba85",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:33-2023-tt-bct:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Hiệu lực thi hành 1. Thông tư này có hiệu lực từ ngày 01 tháng 7 năm 2024. 2. Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - kip nỗ vi sai phi điện trên mặt dùng cho lộ thiên, mỏ ham lò, công trình ngầm không có khí bụi nổ số QCVN 12-21:2023/BCT có hiệu lực từ ngày 01 tháng 7 năm 2024. 3. Sản phẩm kíp nỗ vi sai phi điện trên mặt dùng cho lộ thiên, mỏ ham lò, công trình ngầm không, có khí bụi nỗ được công. bố hợp quy theo Quy chuẩn kỹ thuật quốc gia về kíp nổ vi sai phi điện số QCVN 07:2012/BCT trước ngày 01 tháng 7 năm 2024 được tiếp tục sử dụng theo thời hạn sử dụng được công bố.",
+     "sha256_pdf": "fbfe6ab1911ce92d0149163c492a4f68b0dc033ce7d343786bf494457eb5ec34",
+     "van": "d70a7c33e1fdc4c2a32fc0b09d97ee5eacec60e168e538fc64abc8e71a8d53cf",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:33-2023-tt-bct:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Tổ chức thực hiện Chánh Văn phòng Bộ, Cục trưởng các Cục: Kỹ thuật an toàn và Môi trường công nghiệp, Hóa chất; Vụ trưởng Vụ Khoa học và Công nghệ; Giám đốc Sở Công Thương các tỉnh, thành phố trực thuộc Trung ương; Thủ trưởng các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./. ey",
+     "sha256_pdf": "fbfe6ab1911ce92d0149163c492a4f68b0dc033ce7d343786bf494457eb5ec34",
+     "van": "5ade934200243c07c52ad0cb1ab8239dafe9624b8c07f2c3ae39bd5b21e6383f",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -147248,6 +148170,96 @@
      "lich_su_tac_dong": []
     },
     {
+     "id": "vb:71-2014-qh13:d:1:k:1",
+     "dieu": 1,
+     "noi_dung": "1. Khoản 2 Điều 3 được sửa đổi, bd sung như sau: “2. Thu nhập khác bao gồm: thu nhập từ chuyển nhượng vốn, chuyên nhượng quyền gop vốn; thu nhập từ chuyên nhượng bất động sản, chuyên nhượng dự án đầu tư, chuyển nhượng quyên tham gia dự án đầu tư, chuyển nhượng quyền thăm dò, khai thác, chế biến khoáng sản; thu nhập từ quyền sử dụng tài san, quyền sở hữu tài sản, kể cả thu nhập từ quyền sở hữu trí tuệ theo quy định của pháp luật; thu nhập từ chuyên nhượng, cho thuê, thanh lý tài sản, trong đó có các loại giấy tờ có giá; thu nhập từ lãi tiền gửi, cho vay vốn, bán ngoại tệ; khoản thu từ nợ khó đòi đã xoá nay đòi được; khoản thu từ nợ phải trả không xác định được chủ; khoản thu nhập từ kinh doanh của những năm trước bị bỏ sót và các khoản thu nhập khác. Doanh nghiệp Việt Nam đầu tư ở nước ngoài chuyển phần thu nhập sau khi đã nộp thuế thu nhập doanh nghiệp ở nước ngoài của doanh nghiệp về Việt Nam thì đối với các nước mà Việt Nam đã ký Hiệp định tránh đánh thuế hai lần thì thực hiện theo quy định của Hiệp định; đối với các nước mà Việt Nam chưa ký Hiệp định tránh đánh thuế hai lần thì trường hợp thuế thu nhập doanh nghiệp ở các nước mà doanh nghiệp chuyển về có mức thuế suất thuế thu nhập doanh nghiệp thấp hơn thì thu phân chênh lệch so với sô thuê thu nhập doanh nghiệp tính theo Luật thuê thu nhập doanh nghiệp của Việt Nam.”",
+     "khoan": 1,
+     "sha256_pdf": "e7433e286c55a6f2e3ce00c1b1ea7226c01b40bc457f71f49ad986063d541b47",
+     "van": "28178e79ef8339ea86a51d68cc9f21195f417b0fae2c93b1e27a3012fd3117d7",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:71-2014-qh13:d:1:k:2",
+     "dieu": 1,
+     "noi_dung": "2. Khoản 1 Điều 4 được sửa đổi, b6 sung như sau: “1. Thu nhập từ trồng trọt, chăn nuôi, nuôi trồng, chế biến nông sản, thủy sản, sản xuất muối của hợp tác xã; thu nhập của hợp tác xã hoạt động trong lĩnh vực nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp ở địa bàn có điều kiện kinh tế - xã hội khó khăn hoặc ở địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn; thu nhập của doanh nghiệp từ trồng trọt, chăn nuôi, nuôi trồng, chế biến nông sản, thủy sản ở địa ban có điều kiện kinh tế - xã hội đặc biệt khó khăn; thu nhập từ hoạt động đánh bắt hải sản.”",
+     "khoan": 2,
+     "sha256_pdf": "e7433e286c55a6f2e3ce00c1b1ea7226c01b40bc457f71f49ad986063d541b47",
+     "van": "6e2d5b36fe0a3d74df016333b991e43c3f2a4cc8d30d53afb19f84855e7b2a8c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:71-2014-qh13:d:1:k:3",
+     "dieu": 1,
+     "noi_dung": "3. Điêm a khoản 1 Điều 9 được sửa đôi, bô sung như sau: “a) Khoản chi thực tế phát sinh liên quan đến hoạt động sản xuất, kinh doanh của doanh nghiệp; khoản chi cho hoạt động giáo duc nghề nghiệp; khoản chỉ thực hiện nhiệm vụ quốc phòng, an ninh của doanh nghiệp theo quy định của pháp luật;”",
+     "khoan": 3,
+     "sha256_pdf": "e7433e286c55a6f2e3ce00c1b1ea7226c01b40bc457f71f49ad986063d541b47",
+     "van": "0054d3a705a845f7c3dba019de7bdf586bb7c2920bb711d93af0306159e82a4d",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:71-2014-qh13:d:1:k:4",
+     "dieu": 1,
+     "noi_dung": "4, Bãi bỏ diém m khoản 2 Điều 9.",
+     "khoan": 4,
+     "sha256_pdf": "e7433e286c55a6f2e3ce00c1b1ea7226c01b40bc457f71f49ad986063d541b47",
+     "van": "cbaa1f65a130a3c28348ad28fe0a6db23988b879ff9c46bb4a52453648c15bb2",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:71-2014-qh13:d:1:k:5",
+     "dieu": 1,
+     "noi_dung": "5. Bồ sung diém đ và điểm e vào khoản 1 Điều 13 như sau: “đ) Thu nhập của doanh nghiệp từ thực hiện dự án đâu tư mới sản xuất sản phẩm thuộc Danh mục sản phẩm công nghiệp hỗ trợ ưu tiên phát trién đáp ứng một trong các tiêu chí sau: - Sản phẩm công nghiệp hỗ trợ cho công nghệ cao theo quy định của Luật công nghệ cao; - Sản phẩm công nghiệp hé trợ cho sản xuất sản phẩm các ngành: dét - may; đa - giầy: điện tử - tin học; sản xuất lắp rap 6 tô; cơ khí chế tạo mà các sản phẩm này tính đến ngày 01 tháng 01 năm 2015 trong nước chưa sản xuất được hoặc sản xuất được nhưng phải đáp ứng được tiêu chuẩn kỹ thuật của Liên minh Châu Âu (EU) hoặc tương đương. Chính phủ quy định Danh mục sản phẩm công nghiệp hỗ trợ ưu tiên phát triên quy định tại điêm nay; e) Thu nhập của doanh nghiệp từ thực biện dự án đầu tư trong lĩnh vực sản xuất, trừ đự án sản xuất mặt hàng chịu thuế tiêu thụ đặc biệt và dự án khai thác khoáng sản, có quy mô vốn đầu tư tối thiểu mười hai nghìn tỷ đồng, sử dụng công nghệ phải được thâm định theo quy | dinh cua Luật công nghệ cao, Luật khoa học và công nghệ, thực hiện giải ngân tổng vốn đầu tư đăng ky khéng qua nam năm kế từ ngày được phép đầu tu theo quy định của pháp luật về đầu tư.”",
+     "khoan": 5,
+     "sha256_pdf": "e7433e286c55a6f2e3ce00c1b1ea7226c01b40bc457f71f49ad986063d541b47",
+     "van": "f6bc4b3ef3deb8722672093a4fdf2b0ae6775107d4abf1813a987967d5a21173",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:71-2014-qh13:d:1:k:6",
+     "dieu": 1,
+     "noi_dung": "6. Điểm d khoản 2 Điều 13 được sửa đổi, bổ sung như sau: “d) Thu nhập của doanh nghiệp từ: trồng, chăm sóc, bảo vệ rừng; nuôi trồng, chế biến nông sản, thủy sản ở địa bàn có điều kiện kinh tế - xã hội khó khăn; nuôi trồng lâm sản ở địa bản có điều kiện kinh tế - xã hội khó khăn; sản xuất, nhân và lai tạo giống cây trồng, vật nuôi; sản xuất, khai thác và tinh chế muối, trừ sản xuất mudi quy định tại khoản 1 Điều 4 của Luật này; đầu tư bảo quản nông sản sau thu hoạch, bảo quản nông sản, thủy sản và thực phẩm;”",
+     "khoan": 6,
+     "sha256_pdf": "e7433e286c55a6f2e3ce00c1b1ea7226c01b40bc457f71f49ad986063d541b47",
+     "van": "29a3b49fe301813ce9a4e7022588895c9006ff1869806ea6e557a96e502fab66",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:71-2014-qh13:d:1:k:7",
+     "dieu": 1,
+     "noi_dung": "7. Bồ sung khoản 3a vào sau khoản 3 Điều 13 như sau: “3a, Áp dụng thuế suất 15% đối với thu nhập của doanh nghiệp trồng trọt, chăn nuôi, chế biến trong lĩnh vực nông nghiệp và thủy sắn không thuộc địa bàn có điều kiện kinh tế - xã hội khó khăn hoặc địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn.”",
+     "khoan": 7,
+     "sha256_pdf": "e7433e286c55a6f2e3ce00c1b1ea7226c01b40bc457f71f49ad986063d541b47",
+     "van": "3bc4a1d40101ac3a32850ab234a3ba023eef494beaf274df6f8490ea6a6838df",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:71-2014-qh13:d:1:k:8",
+     "dieu": 1,
+     "noi_dung": "8. Khoản 5 Điều 13 được sửa đổi, bé sung như sau: “5 Việc kéo dài thời gian áp dụng thuế suất ưu đãi được quy định như sau: a) Đối với dự án cần đặc biệt thu hút đầu tư có quy mô lớn và công nghệ cao thì thời gian áp dụng thuê suât ưu đãi có thê kéo dài thêm nhưng thời gian kéo dài thêm không quá mười lãm năm; b) Đối với dự án quy định tại điểm e khoản | Điều này đáp ứng một trong các tiêu chí sau: - Sản xuất sản phẩm hang hóa có khả năng cạnh tranh toàn cầu, doanh thu đạt trên hai mươi nghìn tỷ đông/năm chậm nhât sau năm năm kê từ khi có doanh thu từ dự án đâu tư; - Sử dụng thường xuyên trên sáu nghìn lao động; - Dự án đầu tư thuộc lĩnh vực hạ tầng kinh tế kỹ thuật, bao gồm: đầu tư phát triển nha máy nước, nha máy điện, hệ thông cấp thoát nước, câu, đường bộ, đường sắt, cảng hàng không, cảng biển, cáng sông, sân bay, nhà ga, năng lượng mới, năng lượng sạch, công nghiệp tiết kiệm năng lượng, dự án lọc hóa dầu. Thủ tướng Chính phủ quyết định kéo dài thêm thời gian áp dụng thuế suất ưu đãi quy định tại diém này nhưng thời gian kéo dài thêm không quá mười lắm nam.”",
+     "khoan": 8,
+     "sha256_pdf": "e7433e286c55a6f2e3ce00c1b1ea7226c01b40bc457f71f49ad986063d541b47",
+     "van": "45aa0685ee35c651058845583cd63eba6f3a93db7943c6c081be80e4999e3be5",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:71-2014-qh13:d:1:k:9",
+     "dieu": 1,
+     "noi_dung": "9, Khoản 3 Điều 2 Luật số 32/2013/QH13 được sửa đổi, b6 sung như sau: “3. Doanh nghiệp có dự án đầu tư được hưởng ưu đãi thuế thu nhập doanh nghiệp theo quy định của pháp luật thuế thu nhập đoanh nghiệp tại thời điểm cấp phép hoặc cấp giấy chứng nhận đầu tư theo quy định của pháp luật về đầu tư. Trường hợp pháp luật thuế thu nhập doanh nghiệp có thay đổi mà doanh nghiệp đáp ứng điều kiện ưu đãi thuế theo quy định của pháp luật mới được sửa doi, bô sung thì doanh nghiệp được quyên lựa chọn hưởng ưu đãi về thuế suất và vẻ thời gian miễn thuế, giảm thuế theo quy định của pháp luật tại thời điểm cấp phép hoặc theo quy định của pháp luật mới được sửa đồi, bé sung cho thời gian còn lại. Tính đến hết kỳ tính thuế năm 2015, trường hợp doanh nghiệp có dự án đầu tư đang được áp dụng thuế suất ưu đãi 20% quy định tại khoản 3 Điêu 13 Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 được sửa đôi, bô sung theo Luật số 32/2013/QH13 thì ké từ ngày 01 tháng 01 năm 2016 được chuyên sang áp dụng mức thuế suất 17% cho thời gian còn lại.”",
+     "khoan": 9,
+     "sha256_pdf": "e7433e286c55a6f2e3ce00c1b1ea7226c01b40bc457f71f49ad986063d541b47",
+     "van": "4c65180d9a3ded82ba389d8098786a403990f747449d2fd2e69a5caeef796942",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
      "id": "vb:71-2014-qh13:d:2",
      "dieu": 2,
      "noi_dung": "Điều 2 Sửa đổi, bổ sung một số điều của Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa dối, bổ sung một số điều theo Luật sô 26/2012/QH13.",
@@ -147257,20 +148269,90 @@
      "lich_su_tac_dong": []
     },
     {
+     "id": "vb:71-2014-qh13:d:2:k:1",
+     "dieu": 2,
+     "noi_dung": "1. Khoản 1 Điều 3 được sửa đổi, bỗ sung như sau: “1, Thu nhập từ kinh doanh, bao gồm: a) Thu nhập từ hoạt động sản xuất, kinh doanh hàng hoá, dịch vụ; b) Thu nhập từ hoạt động hành nghề độc lập của cá nhân có giấy phép hoặc chứng chỉ hành nghề theo quy định của pháp luật. Thu nhập từ kinh doanh quy định tại khoản này không bao gồm thu nhập của cá nhân kinh doanh có doanh thu từ 100 triệu đồng/năm trở xuống.”",
+     "khoan": 1,
+     "sha256_pdf": "e7433e286c55a6f2e3ce00c1b1ea7226c01b40bc457f71f49ad986063d541b47",
+     "van": "6eb360132f8695ee2f464ffe481a455cc5500b5261a702ff62c6f3ff813ca648",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:71-2014-qh13:d:2:k:2",
+     "dieu": 2,
+     "noi_dung": "2. Điểm c khoản 6 Điều 3 được sửa đổi, bé sung như sau: “c) Tring thưởng trong các hình thức cá cược;”",
+     "khoan": 2,
+     "sha256_pdf": "e7433e286c55a6f2e3ce00c1b1ea7226c01b40bc457f71f49ad986063d541b47",
+     "van": "6e75e9a7337406225d3144cb943ec47af2f608b13c80cd0b417bd98af143faf0",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:71-2014-qh13:d:2:k:3",
+     "dieu": 2,
+     "noi_dung": "3. Bỗ sung khoản 15 và khoản 16 vào Điều 4 như sau: “15. Thu nhập từ tiền lương, tiền công của thuyền viên là người Việt Nam làm việc cho các hãng tàu nước ngoài hoặc các hãng tàu Việt Nam vận tải quốc tế. 16. Thu nhập của cá nhân là chủ tàu, cá nhân có quyền sử dụng tàu và cá nhân làm việc trên tau từ hoạt động cung, cấp hàng hóa, dịch vụ trực tiếp phục vụ hoạt động khai thác, đánh bắt thủy sản xa bờ.”",
+     "khoan": 3,
+     "sha256_pdf": "e7433e286c55a6f2e3ce00c1b1ea7226c01b40bc457f71f49ad986063d541b47",
+     "van": "1c3466e8b71bf5fbc8fa4f5173cfaf6dde45bbfb1fa6016706894634ad34c7d9",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:71-2014-qh13:d:2:k:4",
+     "dieu": 2,
+     "noi_dung": "4. Điều 10 được sửa đổi, bé sung như sau: “Điều 10. Thuế đối với cá nhân kinh doanh 1. Cá nhân kinh doanh nộp thuế thu nhập cá nhân theo tỷ lệ trên doanh thu đối với từng lĩnh vực, ngành nghề sản xuất, kinh doanh. 2. Doanh thu là toàn bộ tiền bán hang, tiền gia công, tiền hoa hồng, tiền cung ứng dịch vụ phát sinh trong kỳ tính thuê từ các hoạt động sản xuât, kinh doanh hàng hoá, dịch vụ. Trường hợp cá nhân kinh doanh không xác định được doanh thu thì cơ quan thuế có thâm quyền ấn định doanh thu theo quy định của pháp luật về quản lý thuế. 3. Thuế suất: a) Phân phối, cung cấp hàng hoá: 0,5%; b) Dịch vụ, xây dựng không bao thầu nguyên vật liệu: 2% . Riêng hoạt động cho thuê tài sản, đại lý bảo hiểm, đại lý xổ số, đại lý bán hàng da cấp: 5%; c) Sản xuất, vận tải, dich vụ có gắn với hàng hoá, xây dựng có bao thầu nguyên vật liệu: 1,5%; đ) Hoạt động kinh doanh khác: 1%.”",
+     "khoan": 4,
+     "sha256_pdf": "e7433e286c55a6f2e3ce00c1b1ea7226c01b40bc457f71f49ad986063d541b47",
+     "van": "b258fc0e8286c9df7c3806ca492ab010ce57f4a7f16af1981ccc817a26bbbf0a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:71-2014-qh13:d:2:k:5",
+     "dieu": 2,
+     "noi_dung": "5. Sửa đổi Điều 13 như sau: “Điều 13. Thu nhập chịu thuế từ chuyển nhượng vốn 1. Thu nhập chịu thuế từ chuyển nhượng vốn được xác định bằng giá bán trừ giá mua và các khoản chi phí hợp lý liên quan đên việc tạo ra thu nhập từ chuyên nhượng vôn. Đối với hoạt động chuyển nhượng chứng khoán, thu nhập chịu thuế được xác định là giá chuyền nhượng từng lần. 2. Thời điểm xác định thu nhập chịu thuế từ chuyển nhượng vốn là thời điểm giao dịch chuyển nhượng vốn hoàn thành theo quy định của pháp luật. Chính phủ quy định chỉ tiết và hướng dẫn thi hành Điều này.”",
+     "khoan": 5,
+     "sha256_pdf": "e7433e286c55a6f2e3ce00c1b1ea7226c01b40bc457f71f49ad986063d541b47",
+     "van": "63aa23b81070447c5ca2737adc4c815895206c052c9d327f27cb02c469f8378f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:71-2014-qh13:d:2:k:6",
+     "dieu": 2,
+     "noi_dung": "6. Điều 14 được sửa đổi, bỗ sung như sau: “Điều 14. Thu nhập chịu thuế từ chuyển nhượng bất động sản 1. Thu nhập chịu thuế từ chuyên nhượng bất động sản được xác định là giá chuyên nhượng từng lần. 2. Chính phú quy định nguyên tắc, phương pháp xác định giá chuyển nhượng bat động sản. 3. Thời điểm xác định thu nhập chịu thuế từ chuyên nhượng bất động sản là thời điểm hợp đồng chuyển nhượng có hiệu lực theo quy định của pháp luật.”",
+     "khoan": 6,
+     "sha256_pdf": "e7433e286c55a6f2e3ce00c1b1ea7226c01b40bc457f71f49ad986063d541b47",
+     "van": "8407dd8277e99cae43f554c33d340c704c7466cd749e0cca905ad1689aa39a3a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:71-2014-qh13:d:2:k:7",
+     "dieu": 2,
+     "noi_dung": "7. Khoản 2 Điều 23 được sửa đổi, bổ sung như sau: “2. Biểu thuế toàn phan được quy định như sau: Thu nhập tính thuế : Thué suất — (9 a) Thu nhập từ đầu tư vốn | 5 b) Thu nhập từ bản quyền, nhượng quyền thương mai | 5 c) Thu nhập từ trúng thưởng 10 d) Thu nhập từ thừa kế, quà tặng 10 đ) Thu nhập từ chuyển nhượng vốn quy định tại | 20 khoản I Điều 13 claLugtnay ...... Thu nhập từ chuyển nhượng chứng khoản quy ‘dink tai 01 khoản 1 Điều 13 của Luật này e) Thu nhập từ chuyển nhượng bất động sản 2",
+     "khoan": 7,
+     "sha256_pdf": "e7433e286c55a6f2e3ce00c1b1ea7226c01b40bc457f71f49ad986063d541b47",
+     "van": "900cb7fc22e0ee91e84a972985f1a0687e89ffbb1c5635982619bfc0b21f47a7",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
      "id": "vb:71-2014-qh13:d:3",
      "dieu": 3,
-     "noi_dung": "Điều 3 Sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đôi bỗ sung một sô điêu theo Luật sd 31/2013/QH13. 1. Bô sung khoản 3a vào sau khoản 3 Điêu 5 như sau: “3a. Phân bón; máy moc, thiết bị chuyên dùng phục vụ cho sản xuất nông nghiệp; tàu đánh bắt xa bờ; thức ăn gia súc, gia cầm và thức ăn cho vật nuôi khác;”",
-     "trang_pdf": 6,
-     "van": "76f5bf44743997ffa53b0473a6a3e73d7d6ab9120c1067b56d69ea64cc37caee",
+     "noi_dung": "Điều 3 Sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đôi bỗ sung một sô điêu theo Luật sd 31/2013/QH13. 1. Bô sung khoản 3a vào sau khoản 3 Điêu 5 như sau: “3a. Phân bón; máy moc, thiết bị chuyên dùng phục vụ cho sản xuất nông nghiệp; tàu đánh bắt xa bờ; thức ăn gia súc, gia cầm và thức ăn cho vật nuôi khác;” 2. Diém b khoản 2 Điêu 8 được sửa đôi như sau: “b) Quặng đề sản xuất phân bón; thuốc phòng trừ sâu bệnh và chất kích thích tăng trưởng vật nuôi, cây trông;” 3. Bãi bỏ điểm c và điểm k khoản 2 Điều 8.",
+     "sha256_pdf": "e7433e286c55a6f2e3ce00c1b1ea7226c01b40bc457f71f49ad986063d541b47",
+     "van": "b7ddb16ee4b928d4860fa8bae137f8c6060fe62de91f4389f61dc6e7bab3e0fd",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
     {
      "id": "vb:71-2014-qh13:d:4",
      "dieu": 4,
-     "noi_dung": "Điều 4 Sửa đối, b6 sung một sô điều của Luật thuế tài nguyên số 45/2009/QH12. 1. Khoản 7 Điều 2 được sửa đôi, bổ sung như sau: “7, Nước thiên nhiên, bao gồm nước mặt và nước dưới đất, trừ nước thiên nhiên dùng cho nông nghiệp, lâm nghiệp, ngư nghiệp, diém nghiệp.”",
-     "trang_pdf": 6,
-     "van": "81bb079820b42002f0870e32407cff0f24bf4acdb69ad2feb765e2928432bf5e",
+     "noi_dung": "Điều 4 Sửa đối, b6 sung một sô điều của Luật thuế tài nguyên số 45/2009/QH12. 1. Khoản 7 Điều 2 được sửa đôi, bổ sung như sau: “7, Nước thiên nhiên, bao gồm nước mặt và nước dưới đất, trừ nước thiên nhiên dùng cho nông nghiệp, lâm nghiệp, ngư nghiệp, diém nghiệp.” 2. Khoản 5 Điều 9 được sửa đổi, bé sung như sau: “5, Miễn thuế đối với nước thiên nhiên do hộ gia đình, cá nhân khai thác phục vụ sinh hoạt.”",
+     "sha256_pdf": "e7433e286c55a6f2e3ce00c1b1ea7226c01b40bc457f71f49ad986063d541b47",
+     "van": "f90791bf17d221d29d15aced3e8e79b4ebd3f8de721a39b354855047f92d30fb",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
@@ -147284,11 +148366,51 @@
      "lich_su_tac_dong": []
     },
     {
+     "id": "vb:71-2014-qh13:d:5:k:1",
+     "dieu": 5,
+     "noi_dung": "1. Các khoản I, la và 6 Điều 31 được sửa đổi, bổ sung như sau: “1, Hồ sơ khai thuế đổi với loại thuế khai và nộp theo tháng là Tờ khai thuê tháng; 1a. Hồ sơ khai thuế đối với loại thuê khai và nộp theo quý là Tờ khai thuê quý;” “6, Chính phủ quy định loại thuế khai theo tháng, khai theo quý, khai theo năm, khai tạm tính theo quý, khai theo từng lần phát sinh nghĩa vụ thuế, khai quyết toán thuế; tiêu chí xác định người nộp thuế dé khai thuế theo quý và hồ sơ khai thuế đối với từng trường hợp cụ thể.”",
+     "khoan": 1,
+     "sha256_pdf": "e7433e286c55a6f2e3ce00c1b1ea7226c01b40bc457f71f49ad986063d541b47",
+     "van": "f540c3a29372d788d722f673294140e707ba4950dc30957cc1a6b11a4bb2275d",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:71-2014-qh13:d:5:k:2",
+     "dieu": 5,
+     "noi_dung": "2. Điêu 43 được sửa đôi, bô sung như sau: “Điều 43. Đồng tiền xác định doanh thu, chỉ phí, giá tính thuế và các khoản thuê nộp ngần sách nhà nước Người nộp thuế xác định doanh thu, chi phí, giá tính thuế và các khoản thuế nộp ngân sách nhà nước bằng đồng Việt Nam, trừ trường hợp nộp thuế bang ngoại tệ theo quy định của Chính phủ. Trường, hợp phat sinh doanh thu, chi phí, giá tính thuế bằng ngoại tệ hoặc người nộp thuế có nghĩa vụ phải nộp bằng ngoại tệ nhưng được cơ quan nhà nước có thâm quyền cho phép nộp thuế bằng đồng Việt Nam thi phải quy đôi ngoại tệ ra đông Việt Nam theo tỷ giá giao dịch thực tê tại thời điêm phát sinh. Chính phủ quy định chi tiết và hướng dẫn thi hành Điều nay.”",
+     "khoan": 2,
+     "sha256_pdf": "e7433e286c55a6f2e3ce00c1b1ea7226c01b40bc457f71f49ad986063d541b47",
+     "van": "3fc5b8720bf41293ef5dedf1869cf944ee170c1c004a7acf7bb540eca116a147",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:71-2014-qh13:d:5:k:3",
+     "dieu": 5,
+     "noi_dung": "3. B6 sung khoản 11 vào Điều 7 như sau: “11. Căn cứ tình hình thực tế và điều kiện trang bị công nghệ thông tin, Chính phủ quy định cụ thê việc người nộp thuê không phải nộp các chứng từ trong hô sơ khai, nộp thuê, hô sơ hoàn thuê và các hồ sơ thuê khác mà cơ quan quan ly nhà nước đã có.”",
+     "khoan": 3,
+     "sha256_pdf": "e7433e286c55a6f2e3ce00c1b1ea7226c01b40bc457f71f49ad986063d541b47",
+     "van": "94aa93c923ee853fb9e9f67cb01e496ffa3555a70f5e6bbe4b8ccd96a9cb45e3",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:71-2014-qh13:d:5:k:4",
+     "dieu": 5,
+     "noi_dung": "4. Khoản 1 Điều 106 được sửa đổi, bổ sung như sau: “1. Người nộp thuế chậm nộp tiền thuế so với thời hạn quy định, thời hạn gia hạn nộp thuế, thời hạn ghi trong thông báo của cơ quan quản lý thuế, thời hạn trong quyết định xử lý của cơ quan quản lý: thuế thì phải nộp đủ tiền thuế và tiền chậm nộp theo mức 0,05%/ngay tính trên số tiền thuế chậm nộp. Trường hợp người nộp thuế cung ứng hàng hoá, dịch vụ được thanh toán bằng nguồn vốn ngân sách nhà nước nhưng chưa được thanh toán nên không nộp kịp thời các khoản thuế dẫn đến nợ thuế thì không phải nộp tiền chậm nộp tính trên số tiền thuế còn nợ nhưng không vượt quá số tiền ngân sách nhà nước chưa thanh toán phát sinh trong thời gian ngân sách nhà nước chưa thanh toán.”",
+     "khoan": 4,
+     "sha256_pdf": "e7433e286c55a6f2e3ce00c1b1ea7226c01b40bc457f71f49ad986063d541b47",
+     "van": "f8af105f18c2f5018bb79da77671307fba68c646f7d3051eacdbead4a6dc7a32",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
      "id": "vb:71-2014-qh13:d:6",
      "dieu": 6,
-     "noi_dung": "Điều 6 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2015. 2. Bãi bỏ các nội dung quy định về ty giá khi xác định doanh thu, chi phi, giá tính thuê, thu nhập tính thuế, thu nhập chịu thuê và thuê nộp ngân sách nhà nước tat:",
-     "trang_pdf": 7,
-     "van": "6c6e53da6d0c0bc920310fabd31253a94b2319c95271a41aaf0868406971e9d0",
+     "noi_dung": "Điều 6 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2015. 2. Bãi bỏ các nội dung quy định về ty giá khi xác định doanh thu, chi phi, giá tính thuê, thu nhập tính thuế, thu nhập chịu thuê và thuê nộp ngân sách nhà nước tat: a) Điều § và khoản 3 Điều 9 của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bd sung một số điều theo Luật số 32/2013/QH13: b) Khoản 1 Điều 6 của Luật thuê thu nhập ca nhân số 04/2007/QH12 đã được sửa đôi, bô sung một số điều theo Luật số 26/2012/QH13; c) Khoản 3 Điều 7 của Luật thuế giá tri gia tang số 13/2008/QH12 đã được sửa đổi, bố sung một số điều theo Luật sô 31/2013/QH13; d) Điều 6 của Luật thuế tiêu thụ đặc biệt số 27/2008/QH12; đ) Khoản 3 Điều 9 và Điều 14 của Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11; e) Khoản 4 Điều 86 của Luật hải quan số 54/2014/QH13. 3. Bãi bỏ điểm c khoản 1 Điều 49 của Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bô sung một số điêu theo Luật số 21/2012/QH13. 4. Bãi bỏ các quy định liên quan đến việc xác định thuế đối với cá nhân kinh doanh tại khoản 1 Điều 19, khoản 1 Điều 20 và khoản 1 Điều 21 của Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật sô 26/2012/QH13. 5. Chính phủ, cơ quan có thâm quyền quy định chí tiết các điều, khoản được giao trong Luật.",
+     "sha256_pdf": "e7433e286c55a6f2e3ce00c1b1ea7226c01b40bc457f71f49ad986063d541b47",
+     "van": "056538bb9474eec7054aa4f7fbf2036ce7d8cef730d5a2ac805cbe57ff51c49a",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -150332,9 +151454,9 @@
     {
      "id": "vb:78-2026-tt-bct:d:3",
      "dieu": 3,
-     "noi_dung": "Điều 3. Tổ chức thực hiện Chánh Văn phòng Bộ, Cục trưởng Cục Kỹ thuật an toàn và Môi trường công nghiệp, Thủ trưởng các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./.",
-     "sha256_pdf": "8c301909d6dba64dae1ce23424bc4998090295b7b515712b27f02ba78e702433",
-     "van": "dc173de2330eae313b1d23e844edc7d7cb3b9a542f6e241ed9da7843f7217fd7",
+     "noi_dung": "Điều 3. Tổ chức thực hiện 2 Chánh Van phòng Bộ, Cục trưởng Cục Kỹ thuật an toàn và Môi trường công nghiệp, Thủ trưởng các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư nay./.",
+     "sha256_pdf": "9d08c891d75e5a2f51c29d3b20041d91eddc415afa55053fbfe7a5e9a174f4b3",
+     "van": "3d09f58d33c7875d7acb87c948a0adca0aedc8dc523525ca9265c5c06597f7a3",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
