@@ -26,7 +26,9 @@ nguon:
     truy_cap: '2026-12-03'
   - url: https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/thong-tu-quy-chuan-ky-thuat-quoc-gia-ve-an-toan-san-pham-vat-lieu-no-cong-nghiep-thuoc-no-hon-hop-cua-cac-loai-thuoc-no-.html
     truy_cap: '2026-12-03'
-toan_van: raw/download/moit.gov.vn/78-2026-tt-bct.pdf
+toan_van:
+  - raw/download/moit.gov.vn/78-2026-tt-bct.pdf
+  - raw/ocr/78-2026-tt-bct.ocr.txt
 xac_minh:
   muc: NGUON_A
   pham_vi: 'Đã đối chiếu toàn văn bản PDF gốc trên Cổng Bộ Công Thương (1_TT_2026_78_9f7e4.pdf, 24 trang, SHA-256 8c301909d6dba64dae1ce23424bc4998090295b7b515712b27f02ba78e702433) cùng thẻ vanban.chinhphu.vn (docid=220476) và tệp ký số 78-bct.signed.pdf: Thứ trưởng Trương Thanh Hoài ký ban hành ngày 30-11-2026; Điều 1 ban hành QCVN 12-32:2026/BCT về an toàn sản phẩm vật liệu nổ công nghiệp - thuốc nổ hỗn hợp của các loại thuốc nổ mạnh đơn chất; Điều 2 quy định có hiệu lực thi hành từ ngày 01-07-2027 (không có điều khoản bãi bỏ/thay thế thông tư cũ). Tại thời điểm đối chiếu (2026-12-03) văn bản chưa tới ngày có hiệu lực.'
