@@ -12,7 +12,7 @@ import { extname, isAbsolute, join, relative, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import yaml from 'js-yaml';
 import { homNay, khoa, napSo, ROOT, slugTuSoHieu } from './lib/registry.mjs';
-import { ADAPTER_SCHEMA_VERSION, nhanDienTaiLieuQuaGpu } from './lib/adapters/ocr-gpu-adapter.mjs';
+import { ADAPTER_SCHEMA_VERSION, nhanDienTaiLieuQuaGpu, taoCauHinhLocDauDoHSV } from './lib/adapters/ocr-gpu-adapter.mjs';
 
 export const MAC_DINH_DPI = 250;
 export const MAC_DINH_LANG = 'vie+eng';
@@ -169,16 +169,25 @@ export async function ocrPdf({
     throw new Error('Từ chối ghi đè tệp PDF gốc');
   }
 
-  if (!force && existsSync(outTxt) && existsSync(outJson)) {
+  const outNodes = join(ocrDir, `${target.slug}.ocr.nodes.json`);
+  const effectiveLang = useGpu && lang === MAC_DINH_LANG ? 'vi+zh' : lang;
+  const expectedEngine = useGpu ? 'gpu-structured' : 'tesseract';
+
+  if (!force && existsSync(outTxt) && existsSync(outJson) && (!useGpu || existsSync(outNodes))) {
     try {
       const prevMeta = JSON.parse(readFileSync(outJson, 'utf8'));
-      const expectedEngine = useGpu ? 'gpu-structured' : 'tesseract';
-      if (prevMeta.sha256_pdf_goc === sha256PdfGoc && prevMeta.dpi === dpiNum && prevMeta.lang === lang && (prevMeta.engine || 'tesseract') === expectedEngine) {
+      if (
+        prevMeta.sha256_pdf_goc === sha256PdfGoc
+        && prevMeta.dpi === dpiNum
+        && prevMeta.lang === effectiveLang
+        && (prevMeta.engine || 'tesseract') === expectedEngine
+      ) {
         return {
           skipped: true,
           meta: prevMeta,
           tep_ocr_txt: `raw/ocr/${target.slug}.ocr.txt`,
           tep_ocr_json: `raw/ocr/${target.slug}.ocr.json`,
+          ...(useGpu ? { tep_ocr_nodes: `raw/ocr/${target.slug}.ocr.nodes.json`, outNodes } : {}),
         };
       }
     } catch { /* metadata hỏng thì chạy OCR lại */ }
@@ -188,12 +197,12 @@ export async function ocrPdf({
     const gpuRes = await nhanDienTaiLieuQuaGpu({
       pdfBytes: pdfBuf,
       docId: `vb:${target.slug}`,
-      lang: lang === MAC_DINH_LANG ? 'vi+zh' : lang,
+      lang: effectiveLang,
       endpoint: gpuEndpoint,
+      hsvConfig: taoCauHinhLocDauDoHSV({ dpi: dpiNum }),
       fetchImpl,
     });
     const ocrText = `${gpuRes.full_text_nfc}\n`;
-    const outNodes = join(ocrDir, `${target.slug}.ocr.nodes.json`);
     const meta = {
       so_hieu: target.so_hieu,
       slug: target.slug,
@@ -203,7 +212,7 @@ export async function ocrPdf({
       tep_ocr_nodes: `raw/ocr/${target.slug}.ocr.nodes.json`,
       engine: 'gpu-structured',
       adapter_schema: ADAPTER_SCHEMA_VERSION,
-      lang: lang === MAC_DINH_LANG ? 'vi+zh' : lang,
+      lang: effectiveLang,
       dpi: dpiNum,
       so_trang: gpuRes.so_trang,
       so_nut_cau_truc: gpuRes.nodes.length,

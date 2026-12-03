@@ -3,10 +3,10 @@
 import { createHash } from 'node:crypto';
 
 export const ADAPTER_SCHEMA_VERSION = 'ocr-cau-truc@1.0.0';
-const RE_CHUONG = /^CHƯƠNG\s+([IVXLCDM\d]+)\b[:.\s–-]*(.*)$/iu;
-const RE_MUC = /^MỤC\s+(\d+[A-ZĐ]?)\b[:.\s–-]*(.*)$/iu;
-const RE_DIEU = /^Điều\s+(\d+[a-zđ]?)\s*[.:–-]\s*(.*)$/iu;
-const RE_KHOAN = /^(\d+)\.\s+(.*)$/u;
+const RE_CHUONG = /^CHƯƠNG\s+([IVXLCDM\d]+)\b[:.\s–-]*(.*)$/ius;
+const RE_MUC = /^MỤC\s+(\d+[A-ZĐ]?)\b[:.\s–-]*(.*)$/ius;
+const RE_DIEU = /^Điều\s+(\d+[a-zđ]?)\s*[.:–-]\s*(.*)$/ius;
+const RE_KHOAN = /^(\d+)\.\s+(.*)$/us;
 
 export const sha256Hex = (bufOrStr) => createHash('sha256').update(bufOrStr).digest('hex');
 
@@ -68,7 +68,7 @@ export function chuanHoaVaKiemChungKetQuaOcr(raw, sha256_pdf, docId) {
   // BẤT BIẾN SỐNG CÒN: Chuẩn hóa NFC toàn văn TRƯỚC KHI tính slice(start, end)
   const pagesNfc = (raw?.pages || []).map((p, i) => {
     const blocks = Array.isArray(p?.blocks) ? p.blocks : [];
-    const blockSpans = blocks.map((b) => String(b?.text || '').normalize('NFC').trim()).filter(Boolean);
+    const blockSpans = blocks.map((b) => String(b?.text || '').normalize('NFC').replace(/\r\n?/g, '\n').trim()).filter(Boolean);
     const rawPageText = typeof p?.text === 'string' && p.text.trim()
       ? p.text.normalize('NFC').replace(/\r\n?/g, '\n').trim()
       : blockSpans.join('\n');

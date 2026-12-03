@@ -1,10 +1,6 @@
 // Đầu nối Rút-Cắm Nhúng Nhị Phân `bit(768)` (`96 byte/đoạn`) & Quét Hamming `SWAR popcnt32` (< 0.5 ms)
 // Thuần Node.js 22+ (0 thư viện C++ ngoài), chỉ đặt SAU 3 cổng chặn cứng (HS boundary, OOS, tai_ngay).
-export const BIT768_SCHEMA_VERSION = 'bit768-plhq@1.0.0';
-export const SO_BIT = 768;
-export const SO_TU_U64 = 12;
-export const SO_TU_U32 = 24; // khung nhìn 32-bit không sao chép tránh bẫy cấp phát BigInt của V8
-export const SO_BYTE_MOI_DOAN = 96;
+export const BIT768_SCHEMA_VERSION = 'bit768-plhq@1.0.0', SO_BIT = 768, SO_TU_U64 = 12, SO_TU_U32 = 24, SO_BYTE_MOI_DOAN = 96;
 
 export function popcnt32(v) {
   let x = v >>> 0;
@@ -74,8 +70,9 @@ export function taoChiMucBit768(bufOrDb64, ids = []) {
 
 export function truyVanHammingBit768(index, queryU32OrVec, { topK = 50, allowedIdxMask = null, meanVec = null } = {}) {
   const { N, u32, ids } = index;
-  if (N === 0) return [];
-  const kMax = Math.max(1, Math.min(topK, N));
+  if (N === 0 || topK <= 0) return [];
+  if (allowedIdxMask && allowedIdxMask.length !== N) throw new Error(`allowedIdxMask (${allowedIdxMask.length}) lệch N (${N})`);
+  const kMax = Math.min(topK, N);
   const qU32 = queryU32OrVec instanceof Uint32Array && queryU32OrVec.length === SO_TU_U32
     ? queryU32OrVec
     : dongGoiMotVectorBit768(queryU32OrVec, meanVec);
@@ -83,7 +80,7 @@ export function truyVanHammingBit768(index, queryU32OrVec, { topK = 50, allowedI
   const topDist = new Int32Array(kMax).fill(SO_BIT + 1);
   let count = 0;
   for (let i = 0; i < N; i += 1) {
-    if (allowedIdxMask && allowedIdxMask[i] === 0) continue;
+    if (allowedIdxMask && !allowedIdxMask[i]) continue;
     const base = i * SO_TU_U32;
     let dist = 0;
     for (let w = 0; w < SO_TU_U32; w += 4) {
@@ -105,8 +102,17 @@ export function truyVanHammingBit768(index, queryU32OrVec, { topK = 50, allowedI
 
 export function hopNhatRrfSauCongAnToan(baseIds, bitHits, { kRrf = 60, weightBit = 0.25, allowedIdSet = null } = {}) {
   const scores = new Map();
-  baseIds.forEach((id, r) => { if (!allowedIdSet || allowedIdSet.has(id)) scores.set(id, (scores.get(id) || 0) + 1 / (kRrf + r + 1)); });
-  bitHits.forEach((h, r) => { if (!allowedIdSet || allowedIdSet.has(h.id)) scores.set(h.id, (scores.get(h.id) || 0) + weightBit / (kRrf + r + 1)); });
+  let rA = 0, rB = 0;
+  const seenA = new Set(), seenB = new Set();
+  for (const id of baseIds) {
+    if ((allowedIdSet && !allowedIdSet.has(id)) || seenA.has(id)) continue;
+    seenA.add(id); rA += 1; scores.set(id, (scores.get(id) || 0) + 1 / (kRrf + rA));
+  }
+  for (const h of bitHits) {
+    const id = h?.id;
+    if (!id || (allowedIdSet && !allowedIdSet.has(id)) || seenB.has(id)) continue;
+    seenB.add(id); rB += 1; scores.set(id, (scores.get(id) || 0) + weightBit / (kRrf + rB));
+  }
   return [...scores.entries()].sort((a, b) => b[1] - a[1] || String(a[0]).localeCompare(String(b[0]))).map(([id, s]) => ({ id, rrfScore: Number(s.toFixed(8)) }));
 }
 
@@ -117,5 +123,5 @@ export async function nhungNgoaiTuyenQuaGpu({ texts, model = 'BAAI/bge-m3', endp
     method: 'POST', headers: { 'content-type': 'application/json' }, signal: AbortSignal.timeout(timeoutMs), body: JSON.stringify({ model, input: texts }),
   });
   if (!res.ok) throw new Error(`Trạm GPU Embed trả mã lỗi HTTP ${res.status}`);
-  return ((await res.json())?.data || []).map((item) => item.embedding);
+  return [...((await res.json())?.data || [])].sort((a, b) => (a.index ?? 0) - (b.index ?? 0)).map((item) => item.embedding);
 }
