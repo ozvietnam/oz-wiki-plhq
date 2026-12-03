@@ -21,4 +21,6 @@ xac_minh:
   ngay: '2026-12-01'
   boi: antigravity@ozvietnam
 ghi_chu: Đáp ứng nhu cầu tra cứu thực tế (#809). PDF ký số 25 trang là bản scan (chờ OCR ở luồng làm sạch).
-toan_van: raw/download/datafiles.chinhphu.vn/168-2026-tt-btc.pdf
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/168-2026-tt-btc.pdf
+  - raw/ocr/168-2026-tt-btc.ocr.txt

@@ -25,4 +25,6 @@ xac_minh:
   ngay: '2026-11-26'
   boi: antigravity@ozvietnam
 ghi_chu: Đầu mối từ săn hiệu lực HS_API cho 6266/QĐ-BCA.
-toan_van: raw/download/bocongan.gov.vn/4814-qd-bca.pdf
+toan_van:
+  - raw/download/bocongan.gov.vn/4814-qd-bca.pdf
+  - raw/ocr/4814-qd-bca-2026.ocr.txt
