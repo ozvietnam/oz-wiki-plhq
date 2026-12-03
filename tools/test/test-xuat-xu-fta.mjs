@@ -71,7 +71,7 @@ try {
     && Boolean(vb41?.quan_he?.sua_doi?.some((x) => (typeof x === 'string' ? x : x?.so_hieu) === '11/2020/TT-BCT')));
 
   const realErrs = kiemTraXuatXuFta(ftaDoc, so, ROOT);
-  t('kiemTraXuatXuFta: dữ liệu thật (20 FTA + 8 nhóm quy tắc C/O + 8 bảng PSR) đạt 0 lỗi',
+  t('kiemTraXuatXuFta: dữ liệu thật (20 FTA + 8 nhóm quy tắc C/O + 15 bảng PSR) đạt 0 lỗi',
     realErrs.length === 0,
     JSON.stringify(realErrs));
 
@@ -236,11 +236,21 @@ try {
     return acc;
   }, {});
   const allValidPsr = built.tong_dong_psr === rawPsr.length
-    && built.tong_dong_psr >= 6000
-    && ['ACFTA', 'AKFTA', 'ATIGA', 'CEPA-UAE', 'EVFTA', 'RCEP', 'VIFTA', 'VN-EAEU'].every((f) => (psrCountByFta[f] || 0) >= 80)
+    && built.tong_dong_psr >= 20000
+    && [
+      'AANZFTA', 'ACFTA', 'AHKFTA', 'AJCEP', 'AKFTA', 'ATIGA', 'CEPA-UAE',
+      'CPTPP', 'EVFTA', 'RCEP', 'UKVFTA', 'VCFTA', 'VIFTA', 'VKFTA', 'VN-EAEU',
+    ].every((f) => (psrCountByFta[f] || 0) >= 80)
     && (psrCountByFta.AKFTA || 0) >= 600
     && (psrCountByFta['CEPA-UAE'] || 0) === 99
     && (psrCountByFta['VN-EAEU'] || 0) >= 5000
+    && (psrCountByFta.AANZFTA || 0) >= 5000
+    && (psrCountByFta.VKFTA || 0) >= 5000
+    && (psrCountByFta.CPTPP || 0) >= 2500
+    && (psrCountByFta.AJCEP || 0) >= 600
+    && (psrCountByFta.VCFTA || 0) >= 500
+    && (psrCountByFta.AHKFTA || 0) >= 300
+    && (psrCountByFta.UKVFTA || 0) >= 300
     && Object.entries(built.psr_theo_ma).every(([hs, arr]) =>
       Array.isArray(arr)
       && arr.length > 0
@@ -253,7 +263,7 @@ try {
         && PHIEN_BAN_HS_PSR.includes(it.phien_ban_hs)
         && HEX64.test(it.van)));
 
-  t('dungXuatXuFta: schema fta-psr@2, 20 FTA, 8 quy tắc C/O khớp van_dieu SHA-256 & >= 6000 dòng PSR qua 8 FTA',
+  t('dungXuatXuFta: schema fta-psr@2, 20 FTA, 8 quy tắc C/O khớp van_dieu SHA-256 & >= 20000 dòng PSR qua 15 FTA',
     built.chuan_fta === 'fta-psr@2'
     && built.lop_du_lieu === 'LUAT'
     && built.luoc_do_phien_ban === LUOC_DO_PHIEN_BAN
@@ -283,14 +293,48 @@ try {
   const multi2026 = traPsrTheoMaHs(built, '09011100', { taiNgay: '2026-12-01' });
   let badHsDateThrew = false;
   try { traPsrTheoMaHs(built, '09011100', { taiNgay: '2025-02-29' }); } catch { badHsDateThrew = true; }
-  t('traPsrTheoMaHs: trả đủ 8 FTA tại 2026-12-01, 6 FTA tại 2025-01-01, 3 FTA tại 2020-01-01 và xử lý biên mã HS/taiNgay',
-    multi2020.map((r) => r.ma_fta).join(',') === 'ACFTA,ATIGA,VN-EAEU'
-    && multi2025.map((r) => r.ma_fta).join(',') === 'ACFTA,ATIGA,EVFTA,RCEP,VIFTA,VN-EAEU'
-    && multi2026.map((r) => r.ma_fta).join(',') === 'ACFTA,AKFTA,ATIGA,CEPA-UAE,EVFTA,RCEP,VIFTA,VN-EAEU'
+  t('traPsrTheoMaHs: trả đủ 15 FTA tại 2026-12-01, 12 FTA tại 2025-01-01, 6 FTA tại 2020-01-01 và xử lý biên mã HS/taiNgay',
+    multi2020.map((r) => r.ma_fta).join(',') === 'ACFTA,AHKFTA,ATIGA,CPTPP,VCFTA,VN-EAEU'
+    && multi2025.map((r) => r.ma_fta).join(',') === 'ACFTA,AHKFTA,AJCEP,ATIGA,CPTPP,EVFTA,RCEP,UKVFTA,VCFTA,VIFTA,VKFTA,VN-EAEU'
+    && multi2026.map((r) => r.ma_fta).join(',') === 'AANZFTA,ACFTA,AHKFTA,AJCEP,AKFTA,ATIGA,CEPA-UAE,CPTPP,EVFTA,RCEP,UKVFTA,VCFTA,VIFTA,VKFTA,VN-EAEU'
     && traPsrTheoMaHs(built, '85').length === 0
     && traPsrTheoMaHs(built, '85176').length === 0
     && traPsrTheoMaHs(built, 'invalid').length === 0
     && badHsDateThrew);
+
+  // 5b. Kiểm thử 7 FTA mới mở khóa (Wave 39 Batch 3: AANZFTA, AHKFTA, AJCEP, CPTPP, UKVFTA, VCFTA, VKFTA)
+  const batch3Codes = ['03046200', '39201000', '61091000', '62034200', '64039900', '72083900', '73089000', '85176200', '87032100'];
+  const batch3Ftas = ['AANZFTA', 'AHKFTA', 'AJCEP', 'CPTPP', 'UKVFTA', 'VCFTA', 'VKFTA'];
+  const allBatch3Match = batch3Codes.every((hs) => {
+    const matched = traPsrTheoMaHs(built, hs, { taiNgay: '2026-12-01' });
+    return batch3Ftas.every((f) => matched.some((r) => r.ma_fta === f));
+  });
+  const ukv4101 = traPsrTheoMaHs(built, '41012000', { maFta: 'UKVFTA' });
+  const ukv4104 = traPsrTheoMaHs(built, '41044100', { maFta: 'UKVFTA' });
+  const ukv6202 = traPsrTheoMaHs(built, '62024000', { maFta: 'UKVFTA' });
+  const vk870840 = traPsrTheoMaHs(built, '87084000', { maFta: 'VKFTA' });
+  const vk940330 = traPsrTheoMaHs(built, '94033000', { maFta: 'VKFTA' });
+  const aanz8517 = traPsrTheoMaHs(built, '85176200', { maFta: 'AANZFTA' });
+  const cptpp6403 = traPsrTheoMaHs(built, '64039900', { maFta: 'CPTPP' });
+  const cptpp6109 = traPsrTheoMaHs(built, '61091000', { maFta: 'CPTPP' });
+  const ajcep7308 = traPsrTheoMaHs(built, '73089000', { maFta: 'AJCEP' });
+  const ajcep3920 = traPsrTheoMaHs(built, '39201000', { maFta: 'AJCEP' });
+  const vcfta7308 = traPsrTheoMaHs(built, '73089000', { maFta: 'VCFTA' });
+  const ahk3920 = traPsrTheoMaHs(built, '39201000', { maFta: 'AHKFTA' });
+  t('Wave 39 Batch 3 (7 FTA mới): tra trúng cả 7 FTA qua nhóm ngành tiêu biểu, giữ nguyên quy tắc chung & không để ex che mất mã thường',
+    allBatch3Match
+    && ukv4101.length === 1 && ukv4101[0].cap_khop === 2 && ukv4101[0].tieu_chi === 'CTH'
+    && ukv4104.length === 1 && ukv4104[0].cap_khop === 4 && ukv4104[0].tieu_chi === 'KET_HOP'
+    && ukv6202.length === 1 && ukv6202[0].tieu_chi === 'KET_HOP' && ukv6202[0].cong_thuc.includes('các mặt hàng khác thuộc 6202')
+    && vk870840.length === 1 && vk870840[0].cap_khop === 6 && vk870840[0].tieu_chi === 'KET_HOP' && vk870840[0].cong_thuc.includes('RVC(45)')
+    && vk940330.length === 1 && vk940330[0].cong_thuc.includes('RVC(60)')
+    && aanz8517.length === 1 && aanz8517[0].phien_ban_hs === 'HS_2022' && aanz8517[0].so_hieu_nguon === '44/2025/TT-BCT'
+    && cptpp6403.length === 1 && cptpp6403[0].cap_khop === 4 && cptpp6403[0].cong_thuc.includes('6406.10')
+    && cptpp6109.length === 1 && cptpp6109[0].ghi_chu.includes('Phụ lục VII')
+    && ajcep7308.length === 1 && ajcep7308[0].cap_khop === 6 && ajcep7308[0].so_hieu_nguon === '37/2022/TT-BCT'
+    && ajcep3920.length === 1 && ajcep3920[0].cap_khop === 2 && ajcep3920[0].tieu_chi === 'RVC_HOAC_CTH'
+    && vcfta7308.length === 1 && vcfta7308[0].tieu_chi === 'RVC' && vcfta7308[0].cong_thuc.includes('40%')
+    && ahk3920.length === 1 && ahk3920[0].cap_khop === 2 && ahk3920[0].tieu_chi === 'RVC');
 
   const akfta39 = traPsrTheoMaHs(built, '3901', { maFta: 'AKFTA' });
   const akfta44 = traPsrTheoMaHs(built, '4401', { maFta: 'AKFTA' });
