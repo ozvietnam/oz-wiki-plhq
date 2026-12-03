@@ -50,24 +50,32 @@ try {
   const vifta = ftaDoc.hiep_dinh.find((h) => h.ma_fta === 'VIFTA');
   const evfta = ftaDoc.hiep_dinh.find((h) => h.ma_fta === 'EVFTA');
   const rcep = ftaDoc.hiep_dinh.find((h) => h.ma_fta === 'RCEP');
+  const vb14 = so.vanBan.find((d) => d._slug === '14-2026-tt-bct');
   const vb41 = so.vanBan.find((d) => d._slug === '41-2022-tt-bct');
   const demDieuJsonl = (slug) => readFileSync(join(ROOT, 'data', 'dieu-khoan-day-du', `${slug}.dieu.jsonl`), 'utf8')
     .trim().split('\n').filter(Boolean).length;
   const nopBoSungRule = ftaDoc.quy_tac_tham_dinh_co.find((r) => r.ma_quy_tac === 'NOP_BO_SUNG_HOAN_THUE');
-  t('VIFTA, EVFTA & RCEP: khai báo đầy đủ văn bản bậc A, đủ toàn bộ điều khoản (32/42/35 điều) & cạnh sửa đổi 41/2022 -> 11/2020',
+  t('VIFTA, EVFTA (14/2026 hiện hành + 11/2020 & 41/2022 lịch sử) & RCEP: khai báo đầy đủ văn bản bậc A, đủ điều khoản (32/42/35 điều) & cạnh bãi bỏ 14/2026',
     Boolean(vifta)
     && vifta.hieu_luc_tu === '2024-11-17'
     && vifta.tu_chung_nhan === true
     && vifta.mau_co.includes('Form VIFTA')
     && vifta.van_ban_xuat_xu.some((v) => v.so_hieu === '11/2024/TT-BCT' && v.vai_tro === 'QUY_TAC_XUAT_XU')
     && vifta.van_ban_xuat_xu.some((v) => v.so_hieu === '131/2024/NĐ-CP' && v.vai_tro === 'BIEU_THUE_UU_DAI')
-    && evfta.van_ban_xuat_xu.some((v) => v.so_hieu === '11/2020/TT-BCT')
+    && evfta.van_ban_xuat_xu.some((v) => v.so_hieu === '14/2026/TT-BCT' && v.vai_tro === 'QUY_TAC_XUAT_XU' && v.lich_su !== true)
+    && evfta.van_ban_xuat_xu.some((v) => v.so_hieu === '11/2020/TT-BCT' && v.lich_su === true)
+    && evfta.van_ban_xuat_xu.some((v) => v.so_hieu === '41/2022/TT-BCT' && v.lich_su === true)
+    && vb14?.tinh_trang === 'CON_HIEU_LUC'
+    && ['11/2020/TT-BCT', '41/2022/TT-BCT'].every((sh) =>
+      vb14?.quan_he?.bai_bo?.some((x) => (typeof x === 'string' ? x : x?.so_hieu) === sh))
     && rcep.van_ban_xuat_xu.some((v) => v.so_hieu === '05/2022/TT-BCT')
     && rcep.van_ban_xuat_xu.some((v) => v.so_hieu === '32/2022/TT-BCT')
     && demDieuJsonl('05-2022-tt-bct') === 32
+    && demDieuJsonl('14-2026-tt-bct') === 42
     && demDieuJsonl('11-2020-tt-bct') === 42
     && demDieuJsonl('11-2024-tt-bct') === 35
     && nopBoSungRule.can_cu_dieu_khoan.some((c) => c.id_dieu === 'vb:05-2022-tt-bct:d:26')
+    && nopBoSungRule.can_cu_dieu_khoan.some((c) => c.id_dieu === 'vb:14-2026-tt-bct:d:26')
     && Boolean(vb41?.quan_he?.sua_doi?.some((x) => (typeof x === 'string' ? x : x?.so_hieu) === '11/2020/TT-BCT')));
 
   const realErrs = kiemTraXuatXuFta(ftaDoc, so, ROOT);
@@ -239,6 +247,7 @@ try {
     && built.tong_dong_psr >= 6000
     && ['ACFTA', 'AKFTA', 'ATIGA', 'CEPA-UAE', 'EVFTA', 'RCEP', 'VIFTA', 'VN-EAEU'].every((f) => (psrCountByFta[f] || 0) >= 80)
     && (psrCountByFta.AKFTA || 0) >= 600
+    && (psrCountByFta.EVFTA || 0) >= 400
     && (psrCountByFta['CEPA-UAE'] || 0) === 99
     && (psrCountByFta['VN-EAEU'] || 0) >= 5000
     && Object.entries(built.psr_theo_ma).every(([hs, arr]) =>
@@ -246,7 +255,8 @@ try {
       && arr.length > 0
       && arr.every((it) =>
         it.ma_hs === hs
-        && it.id === `psr:${it.ma_fta.toLowerCase()}:${hs}`
+        && (it.id === `psr:${it.ma_fta.toLowerCase()}:${hs}`
+          || (it.hieu_luc_tu && it.id === `psr:${it.ma_fta.toLowerCase()}:${hs}:${it.hieu_luc_tu}`))
         && it.nut_bieu === `bieu:${hs}`
         && [2, 4, 6].includes(it.cap_ma)
         && TIEU_CHI_PSR.includes(it.tieu_chi)
@@ -291,6 +301,18 @@ try {
     && traPsrTheoMaHs(built, '85176').length === 0
     && traPsrTheoMaHs(built, 'invalid').length === 0
     && badHsDateThrew);
+
+  const evftaHist = traPsrTheoMaHs(built, '84433111', { maFta: 'EVFTA', taiNgay: '2025-12-01' });
+  const evftaHist5309 = traPsrTheoMaHs(built, '53091100', { maFta: 'EVFTA', taiNgay: '2025-12-01' });
+  const evftaCurr = traPsrTheoMaHs(built, '84433111', { maFta: 'EVFTA', taiNgay: '2026-06-01' });
+  const evftaCurr2404 = traPsrTheoMaHs(built, '24041200', { maFta: 'EVFTA', taiNgay: '2026-06-01' });
+  const evftaCurr8549 = traPsrTheoMaHs(built, '85491100', { maFta: 'EVFTA', taiNgay: '2026-06-01' });
+  t('EVFTA chuyển tiếp thời gian: 2025-12-01 dùng 11/2020 + 41/2022 (HS_2017) & 2026-06-01 dùng 14/2026 (HS_2022)',
+    evftaHist.length === 1 && evftaHist[0].so_hieu_nguon === '11/2020/TT-BCT' && evftaHist[0].phien_ban_hs === 'HS_2017'
+    && evftaHist5309.length === 1 && evftaHist5309[0].so_hieu_nguon === '41/2022/TT-BCT' && evftaHist5309[0].phien_ban_hs === 'HS_2017'
+    && evftaCurr.length === 1 && evftaCurr[0].so_hieu_nguon === '14/2026/TT-BCT' && evftaCurr[0].phien_ban_hs === 'HS_2022'
+    && evftaCurr2404.length === 1 && evftaCurr2404[0].ma_hs === '240412' && evftaCurr2404[0].so_hieu_nguon === '14/2026/TT-BCT' && evftaCurr2404[0].phien_ban_hs === 'HS_2022'
+    && evftaCurr8549.length === 1 && evftaCurr8549[0].ma_hs === '8549' && evftaCurr8549[0].so_hieu_nguon === '14/2026/TT-BCT' && evftaCurr8549[0].phien_ban_hs === 'HS_2022');
 
   const akfta39 = traPsrTheoMaHs(built, '3901', { maFta: 'AKFTA' });
   const akfta44 = traPsrTheoMaHs(built, '4401', { maFta: 'AKFTA' });
