@@ -236,8 +236,11 @@ try {
     return acc;
   }, {});
   const allValidPsr = built.tong_dong_psr === rawPsr.length
-    && built.tong_dong_psr >= 800
+    && built.tong_dong_psr >= 6000
     && ['ACFTA', 'AKFTA', 'ATIGA', 'CEPA-UAE', 'EVFTA', 'RCEP', 'VIFTA', 'VN-EAEU'].every((f) => (psrCountByFta[f] || 0) >= 80)
+    && (psrCountByFta.AKFTA || 0) >= 600
+    && (psrCountByFta['CEPA-UAE'] || 0) === 99
+    && (psrCountByFta['VN-EAEU'] || 0) >= 5000
     && Object.entries(built.psr_theo_ma).every(([hs, arr]) =>
       Array.isArray(arr)
       && arr.length > 0
@@ -250,7 +253,7 @@ try {
         && PHIEN_BAN_HS_PSR.includes(it.phien_ban_hs)
         && HEX64.test(it.van)));
 
-  t('dungXuatXuFta: schema fta-psr@2, 20 FTA, 8 quy tắc C/O khớp van_dieu SHA-256 & >= 800 dòng PSR qua 8 FTA',
+  t('dungXuatXuFta: schema fta-psr@2, 20 FTA, 8 quy tắc C/O khớp van_dieu SHA-256 & >= 6000 dòng PSR qua 8 FTA',
     built.chuan_fta === 'fta-psr@2'
     && built.lop_du_lieu === 'LUAT'
     && built.luoc_do_phien_ban === LUOC_DO_PHIEN_BAN
@@ -288,6 +291,26 @@ try {
     && traPsrTheoMaHs(built, '85176').length === 0
     && traPsrTheoMaHs(built, 'invalid').length === 0
     && badHsDateThrew);
+
+  const akfta39 = traPsrTheoMaHs(built, '3901', { maFta: 'AKFTA' });
+  const akfta44 = traPsrTheoMaHs(built, '4401', { maFta: 'AKFTA' });
+  const akftaWoak = traPsrTheoMaHs(built, '03083000', { maFta: 'AKFTA' });
+  const cepa0802 = traPsrTheoMaHs(built, '0802', { maFta: 'CEPA-UAE' });
+  const cepa7102 = traPsrTheoMaHs(built, '7102', { maFta: 'CEPA-UAE' });
+  const cepa7106 = traPsrTheoMaHs(built, '71061000', { maFta: 'CEPA-UAE' });
+  const vifta84 = traPsrTheoMaHs(built, '84713000', { maFta: 'VIFTA' });
+  const eaeu8703 = traPsrTheoMaHs(built, '87032100', { maFta: 'VN-EAEU' });
+  const eaeu8408 = traPsrTheoMaHs(built, '84082000', { maFta: 'VN-EAEU' });
+  t('AKFTA (fallback Khoản 1 Điều 7 + WO-AK), CEPA-UAE (không để ex đè Chương), VIFTA (MaxNOM EXW) & VN-EAEU (đủ 96 chương)',
+    akfta39.length === 1 && akfta39[0].cap_khop === 2 && akfta39[0].tieu_chi === 'RVC_HOAC_CTH' && akfta39[0].cong_thuc.includes('Khoản 1 Điều 7')
+    && akfta44.length === 1 && akfta44[0].cap_khop === 2 && akfta44[0].tieu_chi === 'RVC_HOAC_CTH'
+    && akftaWoak.length === 1 && akftaWoak[0].cap_khop === 6 && akftaWoak[0].tieu_chi === 'WO' && akftaWoak[0].cong_thuc === 'WO-AK'
+    && cepa0802.length === 1 && cepa0802[0].cap_khop === 2 && cepa0802[0].ma_hs === '08' && cepa0802[0].cong_thuc.includes('Ngoại lệ ex 0801, ex 0802')
+    && cepa7102.length === 1 && cepa7102[0].cap_khop === 2 && cepa7102[0].ma_hs === '71' && cepa7102[0].cong_thuc.includes('Ngoại lệ ex 7102')
+    && cepa7106.length === 1 && cepa7106[0].cap_khop === 4 && cepa7106[0].ma_hs === '7106' && cepa7106[0].tieu_chi === 'KET_HOP'
+    && vifta84.length === 1 && vifta84[0].ghi_chu.includes('trị giá tối đa nguyên liệu không có xuất xứ')
+    && eaeu8703.length === 1 && eaeu8703[0].cap_khop === 4 && eaeu8703[0].ma_hs === '8703' && eaeu8703[0].tieu_chi === 'KET_HOP'
+    && eaeu8408.length === 1 && eaeu8408[0].cap_khop === 6 && eaeu8408[0].ma_hs === '840820');
 
   // 6. Kiểm thử traQuyTacThamDinhCo & locXuatXuFtaTaiNgay với VIFTA
   const r3p = traQuyTacThamDinhCo(built, { maQuyTac: 'HOA_DON_BEN_THU_BA' });
