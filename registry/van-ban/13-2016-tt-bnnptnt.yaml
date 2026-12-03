@@ -1,0 +1,140 @@
+so_hieu: 13/2016/TT-BNNPTNT
+loai: THONG_TU
+ten: Quy định về quản lý thuốc thú y
+co_quan: BNNPTNT
+ngay_ban_hanh: '2016-06-02'
+hieu_luc_tu: '2016-07-19'
+tinh_trang: HET_HIEU_LUC_MOT_PHAN
+nhanh:
+  - kiem-tra-chuyen-nganh/bnnmt
+quan_he:
+  huong_dan:
+    - 79/2015/QH13
+    - 05/2007/QH12
+    - 132/2008/NĐ-CP
+    - 199/2013/NĐ-CP
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/08/13-bnnptnt.signed.pdf
+    trang_chu: https://vanban.chinhphu.vn
+    truy_cap: '2026-12-03'
+    ghi_chu: Bản PDF scan ký số trên Cổng Thông tin điện tử Chính phủ (đã chạy OCR 112 trang)
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/13-2016-tt-bnnptnt.pdf
+  - raw/ocr/13-2016-tt-bnnptnt.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: >-
+    Đối chiếu bản scan ký số datafiles.chinhphu.vn (OCR Tesseract 112 trang, 182.953 ký tự)
+    cùng các thông tư sửa đổi/hợp nhất (02/VBHN-BNNPTNT 2021, 22/2026/TT-BNNMT). Thông tư
+    đã bị sửa đổi, bổ sung, bãi bỏ một phần bởi 26/2018/TT-BNNPTNT, 18/2018/TT-BNNPTNT,
+    13/2022/TT-BNNPTNT, 09/2024/TT-BNNPTNT, 09/2025/TT-BNNMT, 15/2026/TT-BNNMT và
+    22/2026/TT-BNNMT. Lưu ý trong OCR trang 1 đọc nhầm số hiệu/ngày ký ở khung đóng dấu,
+    số hiệu/ngày ban hành/hiệu lực (02/06/2016 - 19/07/2016) đối chiếu khớp văn bản gốc và
+    02/VBHN-BNNPTNT 2021. Thông tư còn căn cứ 35/2016/NĐ-CP, 89/2006/NĐ-CP, 181/2013/NĐ-CP
+    và thay thế/bãi bỏ các văn bản 2002-2016 (18/2002/QĐ-BTS, 47/2010, 20/2011, 04/2015,
+    10/2016/TT-BNNPTNT, 02/2009, 03/2009, 51/2009, 07/2012, 08/2012, 33/2011...) chưa có
+    trong sổ nên không đưa vào quan_he.
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-03'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      khoan: 1
+      noi_dung: |-
+        Điều 1. Phạm vi điều chính và đối tượng áp dụng
+        1. Phạm vi điều chỉnh
+
+        Thông tư này quy định về đăng ký lưu hành, khảo nghiệm, sản xuất, buôn
+        bán, xuất khẩu, nhập khẩu, kiểm nghiệm, kiểm tra chất lượng, thu hồi, tiêu hủy,
+        quảng cáo thuốc thú y.
+      trang_pdf: 1
+    - dieu: 33
+      noi_dung: |-
+        Điều 33. Kiểm tra nhà nước về chất lượng thuốc thú y trong sản xuất
+
+        1. Cơ quan kiểm tra: Cục Thú y
+
+        2. Căn cứ dé tiến hành kiểm tra
+
+        a) Thông tin, cảnh báo về thuốc thú y xuất khẩu không phù hợp với các
+        điều kiện quy định tại Điều 32 Luật Chất lượng sản phẩm, hàng hóa;
+
+        b) Sản phẩm lưu thông trên thị trường không phù hợp với tiêu chuẩn công
+        bố áp dụng, quy chuẩn kỹ thuật tương ứng thông qua việc kiêm tra, giám sát
+        chất lượng sản phẩm hoặc khi có kiến nghị của cơ quan thâm quyên về chat
+        lượng sản phẩm.
+      trang_pdf: 28
+    - dieu: 34
+      noi_dung: |-
+        Điều 34. Kiểm tra nhà nước về chất lượng thuốc thú y nhập khẩu
+        1. Cơ quan kiểm tra: Cục Thú y.
+        2. Đối tượng kiểm tra
+
+        a) Thuốc thú y khi nhập khẩu vào Việt Nam phải kiểm tra chất lượng trừ
+        trường hợp không phải kiểm tra theo quy định tại điểm b khoản này;
+        b) Các trường hợp thuốc thú y nhập khẩu không phải kiểm tra chất lượng:
+        mẫu kiểm nghiệm, khảo nghiệm, đăng ký lưu hành, tham gia trưng bày triển lãm,
+        hội chợ, nghiên cứu khoa học; chữa bệnh đối với động vật tạm nhập tái xuất,
+        quá cảnh lãnh thổ Việt Nam;
+      trang_pdf: 28
+    - dieu: 35
+      khoan: 2
+      diem: b
+      noi_dung: |-
+        b) Trong thời hạn 01 ngày làm việc, cơ quan kiểm tra xác nhận đơn đăng
+        ký kiểm tra để làm thủ tục hải quan hoặc có văn bản trả lời nếu hồ so đăng ký
+        chưa đầy đủ, hợp lệ. Trường hợp không yêu cầu lay mẫu kiểm tra chat lượng, cơ
+        sở nhập khẩu thuốc thú y làm thủ tục thông quan tại hải quan cửa khẩu.
+      trang_pdf: 31
+    - dieu: 37
+      noi_dung: |-
+        Điều 37. Kiểm tra cơ sở sản xuất thuốc thú y tại nước xuất khẩu
+
+        1. Căn cứ theo điều ước quốc tế hoặc thỏa thuận, hợp tác về thuốc thú y với
+        cơ quan quản lý thú y của các nước, Cục Thú y quyết định việc thành lập đoàn,
+        kế hoạch và nội dung kiểm tra thực tế cơ sở sản xuất thuốc thú y tại nước xuất
+        khẩu vào Việt Nam.
+
+        2. Kinh phí thực hiện kiểm tra: do ngân sách nhà nước bố trí hàng năm theo
+        quy định hiện hành và nguồn kinh phí khác theo quy định của pháp luật.
+      trang_pdf: 32
+    - dieu: 38
+      noi_dung: |-
+        Điều 38. Kiểm tra nhà nước về chất lượng thuốc thú y xuất khẩu
+
+        1. Cơ quan kiểm tra: Cục Thú y.
+
+        2. Đối tượng kiểm tra và nội dung kiểm tra
+
+        a) Thuốc thú y trước khi xuất khẩu do cơ sở xuất khẩu đăng ký: theo yêu
+        cầu của cơ sở đăng ký;
+
+        b) Thuốc thú y xuất khẩu không đảm bảo chất lượng bị trả về: theo quy
+        định tại khoản 4, 5, 6 Điều 33 Thông tư này.
+      trang_pdf: 32
+    - dieu: 39
+      noi_dung: |-
+        Điều 39. Trình tự thu hồi thuốc thú y
+
+        1. Cơ quan nhà nước có thẩm quyền khi phát hiện thuốc thú y thuộc diện
+        phải thu hồi theo quy định tại khoản 1 Điều 105 và khoản 1 Điều 106 của Luật
+        thú y thì phải tiến hành niêm phong ngay và kiến nghị cơ quan thú y có thâm
+        quyền ra quyết định thu hồi.
+      trang_pdf: 33
+    - dieu: 50
+      khoan: 2
+      noi_dung: |-
+        2. Thông tư này bãi bỏ các quy định sau:
+
+        a) Các nội dung về thử nghiệm, khảo nghiệm thuốc thú y quy định tại
+        Quyết định số 18/2002/QĐ-BTS ngày 03/6/2002 ban hành Quy chế khảo
+        nghiệm giống thuỷ sản, thức ăn, thuốc, hoá chất và chế phẩm sinh học dùng
+        trong nuôi trồng thuỷ sản;
+      trang_pdf: 39
+ghi_chu: >-
+  Thông tư gốc về quản lý thuốc thú y (đăng ký lưu hành, xuất nhập khẩu, kiểm tra chất lượng thuốc thú y); được sửa đổi bởi 18/2018/TT-BNNPTNT, hợp nhất tại 02/VBHN-BNNPTNT (2021).
+tu_khoa:
+  - thuốc thú y
+  - kiểm tra chất lượng thuốc thú y nhập khẩu
+  - đăng ký lưu hành thuốc thú y
+  - thông quan
