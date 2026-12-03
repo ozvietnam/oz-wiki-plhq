@@ -1,0 +1,107 @@
+so_hieu: 04/2020/NĐ-CP
+loai: NGHI_DINH
+ten: Sửa đổi, bổ sung một số điều của Nghị định số 31/2016/NĐ-CP ngày 06 tháng 5 năm 2016 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực giống cây trồng, bảo vệ và kiểm dịch thực vật; Nghị định số 90/2017/NĐ-CP ngày 31 tháng 7 năm 2017 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực thú y
+co_quan: CP
+ngay_ban_hanh: '2020-01-03'
+hieu_luc_tu: '2020-02-18'
+het_hieu_luc_tu: '2026-08-05'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - xu-phat
+  - kiem-tra-chuyen-nganh/kiem-dich
+quan_he:
+  huong_dan:
+    - 15/2012/QH13
+    - 41/2013/QH13
+    - 79/2015/QH13
+  sua_doi:
+    - 90/2017/NĐ-CP
+  bai_bo:
+    - so_hieu: 90/2017/NĐ-CP
+      pham_vi: điểm d khoản 13 Điều 20
+      tu_ngay: '2020-02-18'
+      can_cu: Điều 3 khoản 2
+nguon:
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2020/1/30381/29339-1-202035-3604-2020-nd-cp.pdf
+    trang_chu: https://congbao.chinhphu.vn
+    truy_cap: '2026-12-03'
+    ghi_chu: Công báo Chính phủ số 35+36 ngày 14-01-2020 (bản PDF có lớp chữ)
+toan_van: raw/download/congbaocdn.chinhphu.vn/04-2020-nd-cp.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: >-
+    Đối chiếu Công báo Chính phủ (bản PDF có lớp chữ), VBHN 02/VBHN-BNNPTNT (2022) và các
+    Nghị định thay thế năm 2023-2026. Điều 2 (sửa đổi 90/2017/NĐ-CP) bị bãi bỏ từ 01/08/2026
+    theo Điều 50 khoản 3 điểm a Nghị định 204/2026/NĐ-CP (ngày 11/06/2026); Điều 1 (sửa đổi
+    31/2016/NĐ-CP, trước đó sửa bởi 31/2023/NĐ-CP) hết hiệu lực từ 05/08/2026 theo Điều 52
+    khoản 2 Nghị định 214/2026/NĐ-CP (ngày 18/06/2026) -> toàn bộ Nghị định 04/2020/NĐ-CP đã
+    hết hiệu lực. Các văn bản 18/2017/QH14, 31/2016/NĐ-CP, 31/2023/NĐ-CP, 204/2026/NĐ-CP,
+    214/2026/NĐ-CP chưa có trong sổ nên không đưa vào quan_he.
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-03'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: |-
+        Điều 1. Sửa đổi, bổ sung một số điều của Nghị định số 31/2016/NĐ-CP
+        ngày 06 tháng 5 năm 2016 quy định xử phạt vi phạm hành chính trong lĩnh
+        vực giống cây trồng, bảo vệ và kiểm dịch thực vật:
+        1. Điều 2 được sửa đổi, bổ sung như sau:
+        “Điều 2. Đối tượng bị xử phạt vi phạm hành chính
+      trang_pdf: 1
+      sha256_pdf: 95cfa85ed53e7c4062b864562e4a7059249038b20be36499c3dca1595865f779
+    - dieu: 2
+      noi_dung: |-
+        Điều 2. Sửa đổi, bổ sung một số điều của Nghị định số 90/2017/NĐ-CP
+        ngày 31 tháng 7 năm 2017 quy định xử phạt vi phạm hành chính trong lĩnh
+        vực thú y:
+        1. Bổ sung khoản 3, khoản 4 Điều 2 như sau:
+        “3. Tổ chức quy định tại khoản 1 Điều này bao gồm:
+        a) Cơ quan nhà nước có hành vi vi phạm mà hành vi đó không thuộc nhiệm vụ
+        quản lý nhà nước được giao;
+      trang_pdf: 11
+      sha256_pdf: 95cfa85ed53e7c4062b864562e4a7059249038b20be36499c3dca1595865f779
+    - dieu: 3
+      noi_dung: |-
+        Điều 3.
+        1. Bãi bỏ điểm b khoản 2 Điều 19, điểm b khoản 2 Điều 20 Nghị định số
+        31/2016/NĐ-CP ngày 06 tháng 5 năm 2016 của Chính phủ quy định xử phạt vi
+        phạm hành chính trong lĩnh vực giống cây trồng, bảo vệ và kiểm dịch thực vật.
+        2. Bãi bỏ điểm d khoản 13 Điều 20 Nghị định số 90/2017/NĐ-CP ngày 31
+        tháng 7 năm 2017 của Chính phủ quy định xử phạt vi phạm hành chính trong
+        lĩnh vực thú y.
+        3. Thay đổi từ “thức ăn chăn nuôi” thành từ “thức ăn chăn nuôi, thức ăn
+        thủy sản” tại khoản 6 Điều 15; từ “chăn nuôi” thành từ “chăn nuôi, nuôi trồng
+        thủy sản” tại điểm a khoản 9, khoản 11 Điều 20 Nghị định số 90/2017/NĐ-CP
+        ngày 31 tháng 7 năm 2017 của Chính phủ quy định xử phạt vi phạm hành
+        chính trong lĩnh vực thú y.
+      trang_pdf: 21
+      sha256_pdf: 95cfa85ed53e7c4062b864562e4a7059249038b20be36499c3dca1595865f779
+    - dieu: 4
+      noi_dung: |-
+        Điều 4. Hiệu lực thi hành
+        Nghị định này có hiệu lực thi hành từ ngày 18 tháng 02 năm 2020.
+      trang_pdf: 21
+      sha256_pdf: 95cfa85ed53e7c4062b864562e4a7059249038b20be36499c3dca1595865f779
+    - dieu: 5
+      noi_dung: |-
+        Điều 5. Quy định chuyển tiếp
+        Đối với hành vi vi phạm hành chính xảy ra trước ngày Nghị định này có hiệu
+        lực mà sau đó mới bị phát hiện hoặc đang xem xét, giải quyết thì áp dụng các quy
+        định có lợi cho cá nhân, tổ chức vi phạm.
+      trang_pdf: 22
+      sha256_pdf: 95cfa85ed53e7c4062b864562e4a7059249038b20be36499c3dca1595865f779
+    - dieu: 6
+      noi_dung: |-
+        Điều 6. Trách nhiệm thi hành
+        Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc
+        Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu
+        trách nhiệm hướng dẫn và thi hành Nghị định này./.
+      trang_pdf: 22
+      sha256_pdf: 95cfa85ed53e7c4062b864562e4a7059249038b20be36499c3dca1595865f779
+ghi_chu: >-
+  Sửa đổi Nghị định 31/2016/NĐ-CP và Nghị định 90/2017/NĐ-CP; hết hiệu lực toàn bộ vào tháng 08/2026 theo 204/2026/NĐ-CP (thú y) và 214/2026/NĐ-CP (trồng trọt, BVTV).
+tu_khoa:
+  - xử phạt thú y
+  - xử phạt kiểm dịch thực vật
+  - sửa đổi 90/2017/NĐ-CP
