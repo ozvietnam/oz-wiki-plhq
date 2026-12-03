@@ -5,7 +5,8 @@ ten: Sửa đổi, bổ sung một số điều của Thông tư số 11/2020/TT
 co_quan: BCT
 ngay_ban_hanh: '2022-12-30'
 hieu_luc_tu: '2023-02-20'
-tinh_trang: CON_HIEU_LUC
+het_hieu_luc_tu: '2026-05-10'
+tinh_trang: HET_HIEU_LUC
 nhanh:
   - thue/bieu-thue
   - xuat-xu-fta/hiep-dinh/vcfeta
@@ -18,10 +19,10 @@ quan_he:
       can_cu: Điều 1
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'thẻ vanban.chinhphu.vn (docid=207201) và toàn văn PDF ký số (raw/download/datafiles.chinhphu.vn/41-2022-tt-bct.pdf, 2 Điều, người ký Thứ trưởng Trần Quốc Khánh): Thông tư 41/2022/TT-BCT sửa đổi, bổ sung một số điều của Thông tư 11/2020/TT-BCT quy định Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA, ban hành ngày 30-12-2022, có hiệu lực thi hành kể từ ngày 20-02-2023 theo khoản 1 Điều 2 (khoản 2 Điều 2 bãi bỏ Quyết định 1949/QĐ-BCT ngày 24-07-2020); đối chiếu đang còn hiệu lực (không có văn bản thay thế hoặc bãi bỏ trong sổ)'
+  pham_vi: 'thẻ vanban.chinhphu.vn (docid=207201) và toàn văn PDF ký số (raw/download/datafiles.chinhphu.vn/41-2022-tt-bct.pdf, 2 Điều, người ký Thứ trưởng Trần Quốc Khánh): Thông tư 41/2022/TT-BCT sửa đổi, bổ sung một số điều của Thông tư 11/2020/TT-BCT quy định Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA, ban hành ngày 30-12-2022, có hiệu lực thi hành kể từ ngày 20-02-2023 theo khoản 1 Điều 2 (khoản 2 Điều 2 bãi bỏ Quyết định 1949/QĐ-BCT ngày 24-07-2020); đã HET_HIEU_LUC toàn bộ kể từ ngày 10-05-2026 do bị bãi bỏ theo khoản 2 Điều 42 Thông tư 14/2026/TT-BCT.'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-11-14'
-  boi: tho-bo-ba-01@ozvietnam
+  ngay: '2026-12-03'
+  boi: antigravity@ozvietnam
   dieu_khoan:
     - dieu: 1
       noi_dung: Điều 1. Bổ sung, thay thế, bai bỏ một số từ, cụm từ của Phụ lục II tại điểm b khoản 1 Điều 4 Thông tư số 11/2020/TT-BCT 1. Thay thé cụm từ “hoặc kéo từ sợi filament nhân tao” bằng cụm từ “hoặc đàn thành sợi filament nhân tạo” tại cột thứ 3 - Công đoạn gia công hoặc chế biến của Nhóm HS 5309 đến 5311.
@@ -29,7 +30,7 @@ xac_minh:
     - dieu: 2
       noi_dung: Điều 2. Điều khoản thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày do tháng 02 nam 2023. 2. Bãi bỏ Quyết định số 1949/QD-BCT ngày 24 tháng 7 năm 2020 của Bộ trưởng Bộ Công Thương đính chính Thông tư số 11/2020/TT-BCT./. p L
       trang_pdf: 2
-ghi_chu: Crawl từ vanban.chinhphu.vn docid=207201
+ghi_chu: Crawl từ vanban.chinhphu.vn docid=207201; đã hết hiệu lực toàn bộ từ 10-05-2026 theo khoản 2 Điều 42 Thông tư 14/2026/TT-BCT (bãi bỏ cùng 11/2020/TT-BCT).
 nguon:
   - url: https://vanban.chinhphu.vn/default.aspx?docid=207201&pageid=27160
     truy_cap: '2026-10-10'

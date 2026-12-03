@@ -88,7 +88,7 @@ Không có số đăng ký lưu hành → **không được NK** dù có giấy 
 ## Điểm mù cần bổ sung
 
 - [ ] Trích `danh-muc/105-2016-qh13.yaml` các điều khoản NK thuốc (luồng `danh-muc-hs`)
-- [ ] Wiki hóa 20/2017/TT-BYT (hướng dẫn thuốc kiểm soát đặc biệt)
+- [x] Wiki hóa [[sources/20-2017-tt-byt]] (hướng dẫn thuốc kiểm soát đặc biệt — đã `HET_HIEU_LUC` từ `16/07/2026`, thay thế bởi [[sources/18-2026-tt-byt]])
 - [ ] Wiki hóa 31/2025/TT-BYT (hướng dẫn 163/2025)
 - [ ] Rà 8.480 mã cụ thể trong `tax.json` (ch.30) xem cái nào thiếu KTCL (issue #171)
 

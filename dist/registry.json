@@ -967,6 +967,14 @@
         "huong_dan": [
           "69/2025/QH15",
           "26/2026/NĐ-CP"
+        ],
+        "bai_bo": [
+          {
+            "so_hieu": "38/2025/TT-BCT",
+            "pham_vi": "Điều 7",
+            "tu_ngay": "2026-01-17",
+            "can_cu": "khoản 3 Điều 12 Thông tư 01/2026/TT-BCT"
+          }
         ]
       },
       "nguon": [
@@ -1047,13 +1055,13 @@
           }
         ]
       },
-      "ghi_chu": "Trinh sát đêm 11/11, bổ sung nguồn bậc A và nạp toàn văn ngày 12/11. Hóa chất nguy hiểm trong sản phẩm hàng hóa — cổng khai báo hóa chất nhập. Đủ gói với NĐ 26/2026/NĐ-CP và Luật 69/2025/QH15 đã có. Điều 12 khoản 2 (thay thế TT 32/2017/TT-BCT, TT 17/2022/TT-BCT) và khoản 3 (bãi bỏ Điều 7 TT 38/2025/TT-BCT) chưa ghi vào quan_he vì các văn bản đó chưa có trong sổ.",
+      "ghi_chu": "Trinh sát đêm 11/11, bổ sung nguồn bậc A và nạp toàn văn ngày 12/11. Hóa chất nguy hiểm trong sản phẩm hàng hóa — cổng khai báo hóa chất nhập. Đủ gói với NĐ 26/2026/NĐ-CP và Luật 69/2025/QH15 đã có. Khoản 3 Điều 12 bãi bỏ Điều 7 TT 38/2025/TT-BCT từ 17-01-2026 (đã ghi vào quan_he.bai_bo). Riêng khoản 2 Điều 12 thay thế TT 32/2017/TT-BCT và TT 17/2022/TT-BCT chưa ghi vào quan_he vì hai văn bản cũ đó chưa nạp vào sổ.",
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/01-2026-tt-bct.pdf",
         "raw/ocr/01-2026-tt-bct.ocr.txt"
       ],
       "slug": "01-2026-tt-bct",
-      "van": "ef12c5037c28bc9e90f0554db3caa842e5180d28ed7f86e49234c115976c2355",
+      "van": "922a6cb0cf099f4728f9712df727714335c8da9ff4bd3a7a629b5cab4e7ac446",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "bi_sua_doi_boi": [
@@ -16607,7 +16615,8 @@
       "co_quan": "BCT",
       "ngay_ban_hanh": "2020-06-15",
       "hieu_luc_tu": "2020-08-01",
-      "tinh_trang": "CON_HIEU_LUC",
+      "het_hieu_luc_tu": "2026-05-10",
+      "tinh_trang": "HET_HIEU_LUC",
       "nhanh": [
         "xuat-xu-fta/quy-tac-xuat-xu",
         "xuat-xu-fta/hiep-dinh",
@@ -16638,12 +16647,12 @@
       ],
       "xac_minh": {
         "muc": "NGUON_A",
-        "pham_vi": "Đối chiếu vanban.chinhphu.vn (docid=200377, Bộ trưởng Trần Tuấn Anh ký ngày 15-06-2020, hiệu lực từ 01-08-2020) và toàn văn PDF có lớp chữ từ gói văn bản gốc trên moit.gov.vn kèm Phụ lục II Quy tắc cụ thể mặt hàng (PSR): quy định Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA, C/O mẫu EUR.1 và cơ chế tự chứng nhận xuất xứ theo mã số REX. Được sửa đổi một số cụm từ tại Phụ lục II bởi Thông tư 41/2022/TT-BCT từ 20-02-2023; đang CON_HIEU_LUC.",
+        "pham_vi": "Đối chiếu vanban.chinhphu.vn (docid=200377, Bộ trưởng Trần Tuấn Anh ký ngày 15-06-2020, hiệu lực từ 01-08-2020) và toàn văn PDF có lớp chữ từ gói văn bản gốc trên moit.gov.vn kèm Phụ lục II Quy tắc cụ thể mặt hàng (PSR): quy định Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA, C/O mẫu EUR.1 và cơ chế tự chứng nhận xuất xứ theo mã số REX. Được sửa đổi một số cụm từ tại Phụ lục II bởi Thông tư 41/2022/TT-BCT từ 20-02-2023; đã HET_HIEU_LUC toàn bộ từ 10-05-2026 do bị bãi bỏ theo khoản 2 Điều 42 Thông tư 14/2026/TT-BCT.",
         "hieu_luc_da_doi_chieu": true,
-        "ngay": "2026-12-01",
+        "ngay": "2026-12-03",
         "boi": "antigravity@ozvietnam"
       },
-      "ghi_chu": "Thông tư gốc quy định Quy tắc xuất xứ hàng hóa và Phụ lục II (PSR) trong Hiệp định EVFTA (được sửa đổi một phần Phụ lục II bởi Thông tư 41/2022/TT-BCT).",
+      "ghi_chu": "Thông tư gốc quy định Quy tắc xuất xứ hàng hóa và Phụ lục II (PSR) trong Hiệp định EVFTA (được sửa đổi một phần Phụ lục II bởi Thông tư 41/2022/TT-BCT; đã bị bãi bỏ toàn bộ từ 10-05-2026 theo khoản 2 Điều 42 Thông tư 14/2026/TT-BCT).",
       "tu_khoa": [
         "evfta",
         "eur-1",
@@ -16656,7 +16665,7 @@
         "raw/download/moit.gov.vn/11-2020-tt-bct-phu-luc-2.pdf"
       ],
       "slug": "11-2020-tt-bct",
-      "van": "10bdf728ed630b648f0b8ebb07df95c49de89a70cdfb1b550b1c3c0ddb7e6aa2",
+      "van": "f8e5f70b3b2d4ae304c8e64078bc20fd87141f504e094d757a7fc9c68d6563a3",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "bi_bai_bo_boi": [
@@ -18549,6 +18558,7 @@
       ],
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/112-2022-nd-cp.pdf",
+        "raw/ocr/112-2022-nd-cp.ocr.txt",
         "wiki/sources/112-2022-nd-cp.md"
       ],
       "slug": "112-2022-nd-cp",
@@ -19200,6 +19210,7 @@
       ],
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/113-2022-nd-cp.pdf",
+        "raw/ocr/113-2022-nd-cp.ocr.txt",
         "wiki/sources/113-2022-nd-cp.md"
       ],
       "slug": "113-2022-nd-cp",
@@ -19526,6 +19537,7 @@
       ],
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/114-2022-nd-cp.pdf",
+        "raw/ocr/114-2022-nd-cp.ocr.txt",
         "wiki/sources/114-2022-nd-cp.md"
       ],
       "slug": "114-2022-nd-cp",
@@ -20873,6 +20885,7 @@
       ],
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/116-2022-nd-cp.pdf",
+        "raw/ocr/116-2022-nd-cp.ocr.txt",
         "wiki/sources/116-2022-nd-cp.md"
       ],
       "slug": "116-2022-nd-cp",
@@ -21542,6 +21555,7 @@
       ],
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/117-2022-nd-cp.pdf",
+        "raw/ocr/117-2022-nd-cp.ocr.txt",
         "wiki/sources/117-2022-nd-cp.md"
       ],
       "slug": "117-2022-nd-cp",
@@ -22132,6 +22146,7 @@
       ],
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/118-2022-nd-cp.pdf",
+        "raw/ocr/118-2022-nd-cp.ocr.txt",
         "wiki/sources/118-2022-nd-cp.md"
       ],
       "slug": "118-2022-nd-cp",
@@ -23073,6 +23088,7 @@
       ],
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/119-2022-nd-cp.pdf",
+        "raw/ocr/119-2022-nd-cp.ocr.txt",
         "wiki/sources/119-2022-nd-cp.md"
       ],
       "slug": "119-2022-nd-cp",
@@ -24492,6 +24508,7 @@
       ],
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/120-2022-nd-cp.pdf",
+        "raw/ocr/120-2022-nd-cp.ocr.txt",
         "wiki/sources/120-2022-nd-cp.md"
       ],
       "slug": "120-2022-nd-cp",
@@ -24972,6 +24989,7 @@
       ],
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/121-2022-nd-cp.pdf",
+        "raw/ocr/121-2022-nd-cp.ocr.txt",
         "wiki/sources/121-2022-nd-cp.md"
       ],
       "slug": "121-2022-nd-cp",
@@ -25944,6 +25962,7 @@
       ],
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/122-2022-nd-cp.pdf",
+        "raw/ocr/122-2022-nd-cp.ocr.txt",
         "wiki/sources/122-2022-nd-cp.md"
       ],
       "slug": "122-2022-nd-cp",
@@ -26836,6 +26855,7 @@
       ],
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/123-2022-nd-cp.pdf",
+        "raw/ocr/123-2022-nd-cp.ocr.txt",
         "wiki/sources/123-2022-nd-cp.md"
       ],
       "slug": "123-2022-nd-cp",
@@ -27257,6 +27277,7 @@
       ],
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/124-2022-nd-cp.pdf",
+        "raw/ocr/124-2022-nd-cp.ocr.txt",
         "wiki/sources/124-2022-nd-cp.md"
       ],
       "slug": "124-2022-nd-cp",
@@ -27666,6 +27687,7 @@
       ],
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/125-2022-nd-cp.pdf",
+        "raw/ocr/125-2022-nd-cp.ocr.txt",
         "wiki/sources/125-2022-nd-cp.md"
       ],
       "slug": "125-2022-nd-cp",
@@ -28485,6 +28507,7 @@
       ],
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/126-2022-nd-cp.pdf",
+        "raw/ocr/126-2022-nd-cp.ocr.txt",
         "wiki/sources/126-2022-nd-cp.md"
       ],
       "slug": "126-2022-nd-cp",
@@ -29660,6 +29683,7 @@
       ],
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/129-2022-nd-cp.pdf",
+        "raw/ocr/129-2022-nd-cp.ocr.txt",
         "wiki/sources/129-2022-nd-cp.md"
       ],
       "slug": "129-2022-nd-cp",
@@ -35490,7 +35514,7 @@
           },
           {
             "dieu": 9,
-            "noi_dung": "Điều 9. Cộng gộp 1. Hàng hóa được coi là có xuất xứ tại Nước thành viên xuất khẩu khi được sản xuất từ nguyên liệu có xuất xứ tại Nước thành viên khác với điều kiện",
+            "noi_dung": "Điều 9. Cộng gộp 1. Hàng hóa được coi là có xuất xứ tại Nước thành viên xuất khẩu khi được sản xuất từ nguyên liệu có xuất xứ tại Nước thành viên khác với điều kiện công đoạn gia công, chế biến được thực hiện tại Nước thành viên xuất khẩu vượt quá công đoạn gia công, chế biến đơn giản quy định tại Điều 10 Thông tư này.",
             "trang_pdf": 6,
             "sha256_pdf": "a75c19b6f3149ebc23f4cc7a74c851d853fbb123edd2fcde229193cabaf59464"
           },
@@ -35526,7 +35550,7 @@
           },
           {
             "dieu": 42,
-            "noi_dung": "Điều 42. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 10 tháng 5 năm 2026. 2. Thông tư này bãi bỏ Thông tư số 11/2020/TT-BCT ngày 15 tháng 6 năm 2020 của Bộ trưởng Bộ Công Thương quy định quy tắc xuất xứ hàng hóa trong Hiệp định thương mại tự do giữa Việt Nam và Liên minh châu Âu và Thông tư số 41/2022/TT-BCT ngày 30 tháng 12 năm 2022 sửa đổi, bổ sung một số điều của Thông tư số 11/2020/TT-BCT ngày 15 tháng 6 năm 2020 của Bộ",
+            "noi_dung": "Điều 42. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 10 tháng 5 năm 2026. 2. Thông tư này bãi bỏ Thông tư số 11/2020/TT-BCT ngày 15 tháng 6 năm 2020 của Bộ trưởng Bộ Công Thương quy định quy tắc xuất xứ hàng hóa trong Hiệp định thương mại tự do giữa Việt Nam và Liên minh châu Âu và Thông tư số 41/2022/TT-BCT ngày 30 tháng 12 năm 2022 sửa đổi, bổ sung một số điều của Thông tư số 11/2020/TT-BCT ngày 15 tháng 6 năm 2020 của Bộ trưởng Bộ Công Thương quy định quy tắc xuất xứ hàng hóa trong Hiệp định thương mại tự do giữa Việt Nam và Liên minh châu Âu./.",
             "trang_pdf": 23,
             "sha256_pdf": "a75c19b6f3149ebc23f4cc7a74c851d853fbb123edd2fcde229193cabaf59464"
           }
@@ -50504,13 +50528,13 @@
         "trich_boi": "gd-bo-ba@ozvietnam",
         "ngay": "2026-11-24",
         "da_doi_chieu": true,
-        "ghi_chu": "Phụ lục Danh mục phế liệu tạm ngừng kinh doanh tạm nhập, tái xuất, chuyển khẩu (35 dòng mã HS thuộc 17 chương, trang 3–6 PDF)."
+        "ghi_chu": "Phụ lục Danh mục phế liệu tạm ngừng kinh doanh tạm nhập, tái xuất, chuyển khẩu (35 dòng mã HS thuộc 18 chương, trang 3–6 PDF)."
       },
       "xac_minh": {
         "muc": "NGUON_A",
-        "pham_vi": "đối chiếu PDF trên Cổng Hải quan (id=97342, 6 trang, Thứ trưởng Nguyễn Sinh Nhật Tân ký ngày 08-10-2024, SHA-256 4111149d79c3c0cf8fd28f347a599841529c22b339f63898e3d88db595c5d896): ban hành Danh mục phế liệu tạm ngừng kinh doanh tạm nhập, tái xuất, chuyển khẩu (Phụ lục gồm 17 chương thuộc Danh mục hàng hóa XNK VN theo TT 31/2022/TT-BTC; không áp dụng với chuyển khẩu vận chuyển thẳng không qua cửa khẩu VN); hiệu lực từ 01-01-2025 đến hết 31-12-2029 (Điều 5)",
+        "pham_vi": "đối chiếu PDF trên Cổng Hải quan (id=97342, 6 trang, Thứ trưởng Nguyễn Sinh Nhật Tân ký ngày 08-10-2024, SHA-256 4111149d79c3c0cf8fd28f347a599841529c22b339f63898e3d88db595c5d896): ban hành Danh mục phế liệu tạm ngừng kinh doanh tạm nhập, tái xuất, chuyển khẩu (Phụ lục gồm 18 chương thuộc Danh mục hàng hóa XNK VN theo TT 31/2022/TT-BTC; không áp dụng với chuyển khẩu vận chuyển thẳng không qua cửa khẩu VN); hiệu lực từ 01-01-2025 đến hết 31-12-2029 (Điều 5)",
         "hieu_luc_da_doi_chieu": true,
-        "ngay": "2026-11-24",
+        "ngay": "2026-12-03",
         "boi": "gd-bo-ba@ozvietnam",
         "dieu_khoan": [
           {
@@ -50603,6 +50627,20 @@
           "44/2024/QH15",
           "163/2025/NĐ-CP",
           "28/2026/NĐ-CP"
+        ],
+        "bai_bo": [
+          {
+            "so_hieu": "20/2017/TT-BYT",
+            "pham_vi": "toàn bộ",
+            "tu_ngay": "2026-07-16",
+            "can_cu": "điểm a khoản 4 Điều 16 Thông tư 18/2026/TT-BYT"
+          },
+          {
+            "so_hieu": "27/2024/TT-BYT",
+            "pham_vi": "toàn bộ",
+            "tu_ngay": "2026-07-16",
+            "can_cu": "điểm b khoản 4 Điều 16 Thông tư 18/2026/TT-BYT"
+          }
         ]
       },
       "nguon": [
@@ -50687,7 +50725,7 @@
       "ghi_chu": "Trinh thám đêm 24/11. Thuốc kiểm soát đặc biệt = nhập khẩu theo giấy phép HQ riêng (phụ lục ma túy/tiền chất) — đụng trực tiếp lô thuốc đặc biệt của khách.",
       "toan_van": "raw/download/congbaocdn.chinhphu.vn/18-2026-tt-byt.pdf",
       "slug": "18-2026-tt-byt",
-      "van": "eee2de9409fd9647a3ca1db5f9ff00bc960205ba27caa547753e795dde792f97",
+      "van": "d0a025ddb039420c5092c667ef07579b127c787f48a6e1e22ee0d4cbe0bf1aed",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -60489,15 +60527,16 @@
       "co_quan": "BYT",
       "ngay_ban_hanh": "2017-05-10",
       "hieu_luc_tu": "2017-07-01",
-      "tinh_trang": "CON_HIEU_LUC",
+      "het_hieu_luc_tu": "2026-07-16",
+      "tinh_trang": "HET_HIEU_LUC",
       "nhanh": [
         "kiem-tra-chuyen-nganh/byt"
       ],
       "xac_minh": {
         "muc": "NGUON_A",
-        "pham_vi": "số hiệu, trích yếu, ngày ban hành 10-05-2017, hiệu lực 01-07-2017 trên Công báo số 645+646/2017 (congbao.chinhphu.vn); còn hiệu lực",
+        "pham_vi": "số hiệu, trích yếu, ngày ban hành 10-05-2017, hiệu lực 01-07-2017 trên Công báo số 645+646/2017 (congbao.chinhphu.vn); hết hiệu lực toàn bộ từ 16-07-2026 theo điểm a khoản 4 Điều 16 Thông tư 18/2026/TT-BYT",
         "hieu_luc_da_doi_chieu": true,
-        "ngay": "2026-11-15",
+        "ngay": "2026-12-03",
         "boi": "tho-bo-ba-01@ozvietnam",
         "dieu_khoan": [
           {
@@ -60562,7 +60601,7 @@
           }
         ]
       },
-      "ghi_chu": "Quy định chi tiết về thuốc và nguyên liệu làm thuốc phải kiểm soát đặc biệt.",
+      "ghi_chu": "Quy định chi tiết về thuốc và nguyên liệu làm thuốc phải kiểm soát đặc biệt (đã hết hiệu lực từ 16-07-2026 theo điểm a khoản 4 Điều 16 Thông tư 18/2026/TT-BYT).",
       "toan_van": "raw/download/congbaocdn.chinhphu.vn/20-2017-tt-byt.pdf",
       "nguon": [
         {
@@ -60575,9 +60614,19 @@
         }
       ],
       "slug": "20-2017-tt-byt",
-      "van": "528a9cbd834d004c39fac429ee5fe02ca7c6df3766f055f7afb425359f8f1f3a",
+      "van": "ccd667887ad27c201395069146b9d1b67a2d6ce29d4271d5ddd5f018ce127b52",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
+        "bi_bai_bo_boi": [
+          {
+            "tu": "18/2026/TT-BYT",
+            "quan_he": "bai_bo",
+            "so_hieu": "20/2017/TT-BYT",
+            "pham_vi": "toàn bộ",
+            "tu_ngay": "2026-07-16",
+            "can_cu": "điểm a khoản 4 Điều 16 Thông tư 18/2026/TT-BYT"
+          }
+        ],
         "bi_sua_doi_boi": [
           {
             "tu": "27/2024/TT-BYT",
@@ -81584,7 +81633,8 @@
       "co_quan": "BYT",
       "ngay_ban_hanh": "2024-11-01",
       "hieu_luc_tu": "2025-01-30",
-      "tinh_trang": "CON_HIEU_LUC",
+      "het_hieu_luc_tu": "2026-07-16",
+      "tinh_trang": "HET_HIEU_LUC",
       "quan_he": {
         "sua_doi": [
           {
@@ -81610,9 +81660,9 @@
       ],
       "xac_minh": {
         "muc": "NGUON_A",
-        "pham_vi": "Đối chiếu PDF ký số Chính phủ 9 trang đã OCR (SHA-256 78e9717f1e89b6480b7a5d82474b9ab562e6a380f177af77ea2cfde7981ef485): ban hành 01-11-2024, hiệu lực từ 30-01-2025 (Điều 3), sửa đổi TT 20/2017/TT-BYT về thuốc và nguyên liệu làm thuốc phải kiểm soát đặc biệt.",
+        "pham_vi": "Đối chiếu PDF ký số Chính phủ 9 trang đã OCR (SHA-256 78e9717f1e89b6480b7a5d82474b9ab562e6a380f177af77ea2cfde7981ef485): ban hành 01-11-2024, hiệu lực từ 30-01-2025 (Điều 3), sửa đổi TT 20/2017/TT-BYT về thuốc và nguyên liệu làm thuốc phải kiểm soát đặc biệt; hết hiệu lực toàn bộ từ 16-07-2026 theo điểm b khoản 4 Điều 16 Thông tư 18/2026/TT-BYT (riêng QĐ 3235/QĐ-BYT tiếp tục có hiệu lực theo khoản 2 Điều 17 TT 18/2026/TT-BYT).",
         "hieu_luc_da_doi_chieu": true,
-        "ngay": "2026-11-25",
+        "ngay": "2026-12-03",
         "boi": "antigravity@ozvietnam",
         "dieu_khoan": [
           {
@@ -81642,15 +81692,26 @@
           }
         ]
       },
-      "ghi_chu": "Sửa đổi, bổ sung TT 20/2017/TT-BYT về kiểm soát thuốc gây nghiện, hướng thần, tiền chất.",
+      "ghi_chu": "Sửa đổi, bổ sung TT 20/2017/TT-BYT về kiểm soát thuốc gây nghiện, hướng thần, tiền chất (đã hết hiệu lực từ 16-07-2026 theo điểm b khoản 4 Điều 16 Thông tư 18/2026/TT-BYT).",
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/27-2024-tt-byt.pdf",
         "raw/ocr/27-2024-tt-byt.ocr.txt"
       ],
       "slug": "27-2024-tt-byt",
-      "van": "def79ef8b02bf623c11a714560815379f10b7a355babcd38772fc9ed9ebf69c9",
+      "van": "d4a528ec1a51d5b929c515f464a6f581ccfa53e5a75718cedaa738e385b85b75",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "bi_bai_bo_boi": [
+          {
+            "tu": "18/2026/TT-BYT",
+            "quan_he": "bai_bo",
+            "so_hieu": "27/2024/TT-BYT",
+            "pham_vi": "toàn bộ",
+            "tu_ngay": "2026-07-16",
+            "can_cu": "điểm b khoản 4 Điều 16 Thông tư 18/2026/TT-BYT"
+          }
+        ]
+      }
     },
     {
       "id": "vb:27-2026-tt-bnnmt",
@@ -83046,9 +83107,9 @@
       ],
       "xac_minh": {
         "muc": "NGUON_A",
-        "pham_vi": "Đối chiếu toàn văn PDF ký số 66 trang của Chính phủ trên Cổng thông tin điện tử Hải quan (raw/download/files.customs.gov.vn/273-2026-nd-cp.pdf, Phó Thủ tướng Nguyễn Văn Thắng ký ngày 07-07-2026, SHA-256 9c72fcf8b95f57f889439ded604be6a732793b05d9c8ce016539970498dbe825) và trang wiki/sources/273-2026-nd-cp.md: gồm 3 chương, 22 điều và 3 Phụ lục quy định về quản lý hải quan, thủ tục hải quan, kiểm tra, giám sát hải quan đối với hoạt động kinh doanh hàng miễn thuế; khoản 1 và khoản 2 Điều 22 quy định có hiệu lực thi hành từ ngày 21-08-2026 và thay thế Nghị định số 100/2020/NĐ-CP ngày 28-08-2020 (khoản 3 Điều 22 thay thế biểu mẫu tại Phụ lục III Nghị định 181/2025/NĐ-CP); đang còn hiệu lực.",
+        "pham_vi": "Đối chiếu toàn văn PDF ký số 66 trang của Chính phủ trên Cổng thông tin điện tử Hải quan (raw/download/files.customs.gov.vn/273-2026-nd-cp.pdf, Phó Thủ tướng Nguyễn Văn Thắng ký ngày 07-07-2026, SHA-256 9c72fcf8b95f57f889439ded604be6a732793b05d9c8ce016539970498dbe825) và trang wiki/sources/273-2026-nd-cp.md: gồm 3 chương, 23 điều và 3 Phụ lục quy định về quản lý hải quan, thủ tục hải quan, kiểm tra, giám sát hải quan đối với hoạt động kinh doanh hàng miễn thuế; khoản 1 và khoản 2 Điều 22 quy định có hiệu lực thi hành từ ngày 21-08-2026 và thay thế Nghị định số 100/2020/NĐ-CP ngày 28-08-2020 (khoản 3 Điều 22 thay thế biểu mẫu tại Phụ lục III Nghị định 181/2025/NĐ-CP); đang còn hiệu lực.",
         "hieu_luc_da_doi_chieu": true,
-        "ngay": "2026-11-22",
+        "ngay": "2026-12-03",
         "boi": "tho-bo-ba-01@ozvietnam",
         "dieu_khoan": [
           {
@@ -110797,9 +110858,9 @@
       ],
       "xac_minh": {
         "muc": "NGUON_A",
-        "pham_vi": "Đối chiếu PDF Chính phủ 32 trang đã OCR (SHA-256 2df8831647388e24c94679a79c1ade50023d3aa4a643eb8e89f9d3dc8a03a9cd): ban hành 19-06-2025, hiệu lực từ 01-07-2025 (Điều 37); sửa đổi, bổ sung và phân cấp thủ tục hành chính trong nhiều thông tư thuộc Bộ Công Thương (bao gồm lĩnh vực xuất xứ hàng hóa, hóa chất, vật liệu nổ, kinh doanh xăng dầu, cửa khẩu phụ...).",
+        "pham_vi": "Đối chiếu PDF Chính phủ 32 trang đã OCR (SHA-256 2df8831647388e24c94679a79c1ade50023d3aa4a643eb8e89f9d3dc8a03a9cd): ban hành 19-06-2025, hiệu lực từ 01-07-2025 (Điều 37); sửa đổi, bổ sung và phân cấp thủ tục hành chính trong nhiều thông tư thuộc Bộ Công Thương. Trong năm 2026 đã bị sửa đổi/bãi bỏ một phần bởi các văn bản đã đăng ký trong sổ: Thông tư 01/2026/TT-BCT (bãi bỏ Điều 7 từ 17-01-2026), Thông tư 26/2026/TT-BCT (sửa đổi Điều 8, bãi bỏ khoản 1-3 Điều 1, khoản 2-5 Điều 19, khoản 2 Điều 20, Điều 21, khoản 1,3,4 Điều 22, khoản 1-4 Điều 30, khoản 1 Điều 31, Mẫu 05-18 Phần II PL I từ 29-05-2026) và Thông tư 48/2026/TT-BCT (bãi bỏ Điều 27 và điểm n, p khoản 4 Điều 37 từ 05-09-2026); còn hiệu lực đối với các chương/điều chưa bị sửa đổi, bãi bỏ.",
         "hieu_luc_da_doi_chieu": true,
-        "ngay": "2026-11-25",
+        "ngay": "2026-12-03",
         "boi": "antigravity@ozvietnam",
         "dieu_khoan": [
           {
@@ -110854,7 +110915,7 @@
           }
         ]
       },
-      "ghi_chu": "Thông tư phân cấp thực hiện thủ tục hành chính của Bộ Công Thương từ 01-07-2025 (được dẫn trong wiki TT 26/2026/TT-BCT).",
+      "ghi_chu": "Thông tư phân cấp thực hiện thủ tục hành chính của Bộ Công Thương từ 01-07-2025; các phần còn lại giữ CON_HIEU_LUC sau khi đã bị sửa đổi/bãi bỏ một phần bởi 01/2026/TT-BCT (bãi bỏ Điều 7 từ 17-01-2026), 26/2026/TT-BCT (từ 29-05-2026) và 48/2026/TT-BCT (từ 05-09-2026) đã ghi cạnh trên sổ (riêng 15/2026/TT-BCT đối chiếu ngoại tuyến qua 26/2026/TT-BCT do chưa nạp sổ).",
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/38-2025-tt-bct.pdf",
         "raw/ocr/38-2025-tt-bct.ocr.txt"
@@ -110863,16 +110924,15 @@
       "van": "11c672d1680d13af73c26d417c7ed131a493f83b0230296a8e4743d45e1d6d95",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
-        "bi_sua_doi_boi": [
-          {
-            "tu": "26/2026/TT-BCT",
-            "quan_he": "sua_doi",
-            "so_hieu": "38/2025/TT-BCT",
-            "tu_ngay": "2026-05-29",
-            "can_cu": "Điều 8, Điều 25 26/2026/TT-BCT"
-          }
-        ],
         "bi_bai_bo_boi": [
+          {
+            "tu": "01/2026/TT-BCT",
+            "quan_he": "bai_bo",
+            "so_hieu": "38/2025/TT-BCT",
+            "pham_vi": "Điều 7",
+            "tu_ngay": "2026-01-17",
+            "can_cu": "khoản 3 Điều 12 Thông tư 01/2026/TT-BCT"
+          },
           {
             "tu": "26/2026/TT-BCT",
             "quan_he": "bai_bo",
@@ -110888,6 +110948,15 @@
             "pham_vi": "Điều 27 và điểm n, p khoản 4 Điều 37",
             "tu_ngay": "2026-09-05",
             "can_cu": "Điều 20 khoản 3 điểm d TT 48/2026/TT-BCT"
+          }
+        ],
+        "bi_sua_doi_boi": [
+          {
+            "tu": "26/2026/TT-BCT",
+            "quan_he": "sua_doi",
+            "so_hieu": "38/2025/TT-BCT",
+            "tu_ngay": "2026-05-29",
+            "can_cu": "Điều 8, Điều 25 26/2026/TT-BCT"
           }
         ]
       }
@@ -117297,7 +117366,8 @@
       "co_quan": "BCT",
       "ngay_ban_hanh": "2022-12-30",
       "hieu_luc_tu": "2023-02-20",
-      "tinh_trang": "CON_HIEU_LUC",
+      "het_hieu_luc_tu": "2026-05-10",
+      "tinh_trang": "HET_HIEU_LUC",
       "nhanh": [
         "thue/bieu-thue",
         "xuat-xu-fta/hiep-dinh/vcfeta",
@@ -117315,10 +117385,10 @@
       },
       "xac_minh": {
         "muc": "NGUON_A",
-        "pham_vi": "thẻ vanban.chinhphu.vn (docid=207201) và toàn văn PDF ký số (raw/download/datafiles.chinhphu.vn/41-2022-tt-bct.pdf, 2 Điều, người ký Thứ trưởng Trần Quốc Khánh): Thông tư 41/2022/TT-BCT sửa đổi, bổ sung một số điều của Thông tư 11/2020/TT-BCT quy định Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA, ban hành ngày 30-12-2022, có hiệu lực thi hành kể từ ngày 20-02-2023 theo khoản 1 Điều 2 (khoản 2 Điều 2 bãi bỏ Quyết định 1949/QĐ-BCT ngày 24-07-2020); đối chiếu đang còn hiệu lực (không có văn bản thay thế hoặc bãi bỏ trong sổ)",
+        "pham_vi": "thẻ vanban.chinhphu.vn (docid=207201) và toàn văn PDF ký số (raw/download/datafiles.chinhphu.vn/41-2022-tt-bct.pdf, 2 Điều, người ký Thứ trưởng Trần Quốc Khánh): Thông tư 41/2022/TT-BCT sửa đổi, bổ sung một số điều của Thông tư 11/2020/TT-BCT quy định Quy tắc xuất xứ hàng hóa trong Hiệp định EVFTA, ban hành ngày 30-12-2022, có hiệu lực thi hành kể từ ngày 20-02-2023 theo khoản 1 Điều 2 (khoản 2 Điều 2 bãi bỏ Quyết định 1949/QĐ-BCT ngày 24-07-2020); đã HET_HIEU_LUC toàn bộ kể từ ngày 10-05-2026 do bị bãi bỏ theo khoản 2 Điều 42 Thông tư 14/2026/TT-BCT.",
         "hieu_luc_da_doi_chieu": true,
-        "ngay": "2026-11-14",
-        "boi": "tho-bo-ba-01@ozvietnam",
+        "ngay": "2026-12-03",
+        "boi": "antigravity@ozvietnam",
         "dieu_khoan": [
           {
             "dieu": 1,
@@ -117332,7 +117402,7 @@
           }
         ]
       },
-      "ghi_chu": "Crawl từ vanban.chinhphu.vn docid=207201",
+      "ghi_chu": "Crawl từ vanban.chinhphu.vn docid=207201; đã hết hiệu lực toàn bộ từ 10-05-2026 theo khoản 2 Điều 42 Thông tư 14/2026/TT-BCT (bãi bỏ cùng 11/2020/TT-BCT).",
       "nguon": [
         {
           "url": "https://vanban.chinhphu.vn/default.aspx?docid=207201&pageid=27160",
@@ -117348,7 +117418,7 @@
         "raw/ocr/41-2022-tt-bct.ocr.txt"
       ],
       "slug": "41-2022-tt-bct",
-      "van": "2380ec68b53ce17d355c291e64ef3c26d95deaefecfc1eb8fc44f201db263163",
+      "van": "d8eb62d63c02c9052a38e71aa113bf0e5d30ce751dd875fd13694d3ec3c87efe",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "bi_bai_bo_boi": [
