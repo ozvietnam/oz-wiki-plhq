@@ -980,10 +980,17 @@ flowchart LR
   n_136_Q__TCHQ["136/QĐ-TCHQ<br/>hết hiệu lực"]
   n_4286_Q__TCHQ["4286/QĐ-TCHQ<br/>hết hiệu lực"]
   n_26_2026_TT_BCT["26/2026/TT-BCT<br/>còn hiệu lực"]
+  n_23_2024_TT_BCT["23/2024/TT-BCT<br/>hết hiệu lực một phần"]
+  n_38_2025_TT_BCT["38/2025/TT-BCT<br/>còn hiệu lực"]
+  n_57_2018_TT_BCT["57/2018/TT-BCT<br/>còn hiệu lực"]
+  n_43_2023_TT_BCT["43/2023/TT-BCT<br/>còn hiệu lực"]
   n_40_2025_TT_BCT["40/2025/TT-BCT<br/>còn hiệu lực"]
+  n_24_2026_TT_BCT["24/2026/TT-BCT<br/>còn hiệu lực"]
   n_12_2018_TT_BCT["12/2018/TT-BCT<br/>hết hiệu lực một phần"]
   n_11_2015_TT_BCT["11/2015/TT-BCT<br/>còn hiệu lực"]
   n_01_2026_TT_BCT["01/2026/TT-BCT<br/>còn hiệu lực"]
+  n_38_2014_TT_BCT["38/2014/TT-BCT<br/>còn hiệu lực"]
+  n_18_2025_TT_BCT["18/2025/TT-BCT<br/>còn hiệu lực"]
   n_32_2022_TT_BCT["32/2022/TT-BCT<br/>còn hiệu lực"]
   n_05_2022_TT_BCT["05/2022/TT-BCT<br/>còn hiệu lực"]
   n_38_2018_TT_BTC["38/2018/TT-BTC<br/>hết hiệu lực"]
@@ -993,10 +1000,22 @@ flowchart LR
   n_126_Q__TTg -->|thay thế từ 2026-01-16| n_1175_Q__TTg
   n_127_Q__TTg -->|thay thế từ 2026-01-16| n_734_Q__TTg
   n_136_Q__TCHQ -->|sửa đổi từ 2016-01-25| n_4286_Q__TCHQ
+  n_26_2026_TT_BCT -->|sửa đổi từ 2026-05-29| n_23_2024_TT_BCT
+  n_26_2026_TT_BCT -->|sửa đổi từ 2026-05-29| n_38_2025_TT_BCT
+  n_26_2026_TT_BCT -->|sửa đổi từ 2026-05-29| n_57_2018_TT_BCT
+  n_26_2026_TT_BCT -->|sửa đổi từ 2026-05-29| n_43_2023_TT_BCT
   n_26_2026_TT_BCT -->|sửa đổi từ 2026-05-29| n_40_2025_TT_BCT
+  n_26_2026_TT_BCT -->|sửa đổi từ 2026-05-29| n_24_2026_TT_BCT
   n_26_2026_TT_BCT -->|sửa đổi từ 2026-05-29| n_12_2018_TT_BCT
   n_26_2026_TT_BCT -->|sửa đổi từ 2026-05-29| n_11_2015_TT_BCT
   n_26_2026_TT_BCT -->|sửa đổi từ 2026-05-29| n_01_2026_TT_BCT
+  n_26_2026_TT_BCT -->|bãi bỏ Khoản 1-3 Điều 1 (Đ2); khoản 1-4 Điều 30, khoản 1 Điều 31, Mẫu số 05-18 Phần II Phụ lục I (Đ8); khoản 2-5 Điều 19, khoản 2 Điều 20, Điều 21, khoản 1, 3, 4 Điều 22 (Đ21) từ 2026-05-29| n_38_2025_TT_BCT
+  n_26_2026_TT_BCT -->|bãi bỏ Điều 4, 5, 8; khoản 1, 2, 5 Điều 9; khoản 5, 10 Điều 13; khoản 2, 4, 5 Điều 21 và các Phụ lục 4-9, 19-29, 34-37, 42-54, 56, 57, 69-71 từ 2026-05-29| n_57_2018_TT_BCT
+  n_26_2026_TT_BCT -->|bãi bỏ Khoản 2 Điều 1 và Phụ lục 2, 3, 11, 12 từ 2026-05-29| n_43_2023_TT_BCT
+  n_26_2026_TT_BCT -->|bãi bỏ Điểm c khoản 2 Điều 6 từ 2026-05-29| n_38_2014_TT_BCT
+  n_26_2026_TT_BCT -->|bãi bỏ Khoản 2 Điều 2 từ 2026-05-29| n_18_2025_TT_BCT
+  n_26_2026_TT_BCT -->|bãi bỏ Khoản 3 Điều 9 từ 2026-05-29| n_12_2018_TT_BCT
+  n_26_2026_TT_BCT -->|bãi bỏ Điểm c, điểm d khoản 2 Điều 3 từ 2026-05-29| n_01_2026_TT_BCT
   n_32_2022_TT_BCT -->|sửa đổi Điều 4 (thay thế Phụ lục I Quy tắc cụ thể mặt hàng sang HS 2022 và Phụ lục III Mẫu C/O RCEP) từ 2023-01-01| n_05_2022_TT_BCT
   n_33_2023_TT_BTC -->|thay thế từ 2023-07-15| n_38_2018_TT_BTC
   n_33_2023_TT_BTC -->|thay thế từ 2023-07-15| n_62_2019_TT_BTC
