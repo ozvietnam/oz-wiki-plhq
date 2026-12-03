@@ -71,7 +71,7 @@ try {
     && Boolean(vb41?.quan_he?.sua_doi?.some((x) => (typeof x === 'string' ? x : x?.so_hieu) === '11/2020/TT-BCT')));
 
   const realErrs = kiemTraXuatXuFta(ftaDoc, so, ROOT);
-  t('kiemTraXuatXuFta: dữ liệu thật (20 FTA + 8 nhóm quy tắc C/O + 4 bảng PSR) đạt 0 lỗi',
+  t('kiemTraXuatXuFta: dữ liệu thật (20 FTA + 8 nhóm quy tắc C/O + 8 bảng PSR) đạt 0 lỗi',
     realErrs.length === 0,
     JSON.stringify(realErrs));
 
@@ -236,8 +236,8 @@ try {
     return acc;
   }, {});
   const allValidPsr = built.tong_dong_psr === rawPsr.length
-    && built.tong_dong_psr >= 300
-    && ['ACFTA', 'ATIGA', 'RCEP', 'EVFTA'].every((f) => (psrCountByFta[f] || 0) >= 80)
+    && built.tong_dong_psr >= 800
+    && ['ACFTA', 'AKFTA', 'ATIGA', 'CEPA-UAE', 'EVFTA', 'RCEP', 'VIFTA', 'VN-EAEU'].every((f) => (psrCountByFta[f] || 0) >= 80)
     && Object.entries(built.psr_theo_ma).every(([hs, arr]) =>
       Array.isArray(arr)
       && arr.length > 0
@@ -250,7 +250,7 @@ try {
         && PHIEN_BAN_HS_PSR.includes(it.phien_ban_hs)
         && HEX64.test(it.van)));
 
-  t('dungXuatXuFta: schema fta-psr@2, 20 FTA, 8 quy tắc C/O khớp van_dieu SHA-256 & >= 300 dòng PSR qua 4 FTA',
+  t('dungXuatXuFta: schema fta-psr@2, 20 FTA, 8 quy tắc C/O khớp van_dieu SHA-256 & >= 800 dòng PSR qua 8 FTA',
     built.chuan_fta === 'fta-psr@2'
     && built.lop_du_lieu === 'LUAT'
     && built.luoc_do_phien_ban === LUOC_DO_PHIEN_BAN
@@ -277,11 +277,13 @@ try {
 
   const multi2020 = traPsrTheoMaHs(built, '09011100', { taiNgay: '2020-01-01' });
   const multi2025 = traPsrTheoMaHs(built, '09011100', { taiNgay: '2025-01-01' });
+  const multi2026 = traPsrTheoMaHs(built, '09011100', { taiNgay: '2026-12-01' });
   let badHsDateThrew = false;
   try { traPsrTheoMaHs(built, '09011100', { taiNgay: '2025-02-29' }); } catch { badHsDateThrew = true; }
-  t('traPsrTheoMaHs: trả đủ 4 FTA tại 2025-01-01, loại EVFTA/RCEP tại 2020-01-01 và xử lý biên mã HS/taiNgay',
-    multi2020.map((r) => r.ma_fta).join(',') === 'ACFTA,ATIGA'
-    && multi2025.map((r) => r.ma_fta).join(',') === 'ACFTA,ATIGA,EVFTA,RCEP'
+  t('traPsrTheoMaHs: trả đủ 8 FTA tại 2026-12-01, 6 FTA tại 2025-01-01, 3 FTA tại 2020-01-01 và xử lý biên mã HS/taiNgay',
+    multi2020.map((r) => r.ma_fta).join(',') === 'ACFTA,ATIGA,VN-EAEU'
+    && multi2025.map((r) => r.ma_fta).join(',') === 'ACFTA,ATIGA,EVFTA,RCEP,VIFTA,VN-EAEU'
+    && multi2026.map((r) => r.ma_fta).join(',') === 'ACFTA,AKFTA,ATIGA,CEPA-UAE,EVFTA,RCEP,VIFTA,VN-EAEU'
     && traPsrTheoMaHs(built, '85').length === 0
     && traPsrTheoMaHs(built, '85176').length === 0
     && traPsrTheoMaHs(built, 'invalid').length === 0
@@ -308,7 +310,7 @@ try {
     !beforeVifta.hiep_dinh.some((h) => h.ma_fta === 'VIFTA')
     && onVifta.hiep_dinh.some((h) => h.ma_fta === 'VIFTA')
     && asOf2020.tong_dong_psr < built.tong_dong_psr
-    && !Object.values(asOf2020.psr_theo_ma).flat().some((r) => r.ma_fta === 'RCEP' || r.ma_fta === 'EVFTA')
+    && !Object.values(asOf2020.psr_theo_ma).flat().some((r) => ['AKFTA', 'CEPA-UAE', 'EVFTA', 'RCEP', 'VIFTA'].includes(r.ma_fta))
     && badDateThrew);
 
   // 7. Tích hợp CLI: node tools/dung.mjs --out <tmp>
