@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-03).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 722,
+ "tong": 734,
  "trang": [
   {
    "slug": "dong-bo-quan-diem-phan-loai",
@@ -7345,6 +7345,62 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "02-2024-tt-bct",
+   "duong_dan": "wiki/sources/02-2024-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 02/2024/TT-BCT — Sửa đổi, bổ sung Thông tư 31/2015/TT-BCT về Quy tắc xuất xứ AANZFTA (cập nhật HS 2022)",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xuat-xu",
+    "aanzfta",
+    "psr",
+    "hs-2022",
+    "bct"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "02/2024/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2024-03-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "44/2025/TT-BCT"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2024-tt-bct-41147.htm"
+    },
+    {
+     "so_hieu": "31/2015/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2015-10-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "44/2025/TT-BCT"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2015-tt-bct-17531.htm"
+    },
+    {
+     "so_hieu": "42/2018/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2019-01-01",
+     "het_hieu_luc_tu": "2024-03-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "02/2024/TT-BCT"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2018-tt-bct-27707.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "02-2024-tt-btttt",
    "duong_dan": "wiki/sources/02-2024-tt-btttt.md",
    "loai_trang": "sources",
@@ -7875,6 +7931,46 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=200841"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "04-2010-tt-bct",
+   "duong_dan": "wiki/sources/04-2010-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 04/2010/TT-BCT — Thực hiện Quy tắc xuất xứ Việt Nam - Lào (C/O Mẫu S)",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xuat-xu",
+    "vn-lao",
+    "form-s",
+    "co",
+    "bct"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "04/2010/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2010-03-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=93098"
+    },
+    {
+     "so_hieu": "19/2006/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2006-03-16",
+     "het_hieu_luc_tu": "2018-03-08",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vbpl.vn/van-ban/chi-tiet/nghi-dinh-so-19-2006-nd-cp-quy-dinh-chi-tiet-luat-thuong-mai-ve-xuat-xu-hang-hoa--16669"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -9519,6 +9615,50 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "07-2020-tt-bct",
+   "duong_dan": "wiki/sources/07-2020-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 07/2020/TT-BCT — Sửa đổi, bổ sung Thông tư 31/2015/TT-BCT về Quy tắc xuất xứ AANZFTA",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xuat-xu",
+    "aanzfta",
+    "sua-doi",
+    "hoi-to",
+    "bct"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "07/2020/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2020-03-30",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "44/2025/TT-BCT"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-07-2020-tt-bct-31258.htm"
+    },
+    {
+     "so_hieu": "31/2015/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2015-10-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "44/2025/TT-BCT"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2015-tt-bct-17531.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "07-2022-qh15",
    "duong_dan": "wiki/sources/07-2022-qh15.md",
    "loai_trang": "sources",
@@ -11111,6 +11251,46 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=99376"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "10-2009-tt-bct",
+   "duong_dan": "wiki/sources/10-2009-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 10/2009/TT-BCT — Thực hiện Quy tắc xuất xứ VJEPA (Việt Nam - Nhật Bản, C/O Mẫu VJ)",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xuat-xu",
+    "vjepa",
+    "form-vj",
+    "co",
+    "bct"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "10/2009/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2009-07-02",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=87244"
+    },
+    {
+     "so_hieu": "19/2006/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2006-03-16",
+     "het_hieu_luc_tu": "2018-03-08",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vbpl.vn/van-ban/chi-tiet/nghi-dinh-so-19-2006-nd-cp-quy-dinh-chi-tiet-luat-thuong-mai-ve-xuat-xu-hang-hoa--16669"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -20677,6 +20857,46 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "15-2010-tt-bct",
+   "duong_dan": "wiki/sources/15-2010-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 15/2010/TT-BCT — Thực hiện Quy tắc xuất xứ AIFTA (ASEAN - Ấn Độ, C/O Mẫu AI)",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xuat-xu",
+    "aifta",
+    "form-ai",
+    "co",
+    "bct"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "15/2010/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2010-06-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=94246"
+    },
+    {
+     "so_hieu": "19/2006/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2006-03-16",
+     "het_hieu_luc_tu": "2018-03-08",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vbpl.vn/van-ban/chi-tiet/nghi-dinh-so-19-2006-nd-cp-quy-dinh-chi-tiet-luat-thuong-mai-ve-xuat-xu-hang-hoa--16669"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "15-2012-qh13",
    "duong_dan": "wiki/sources/15-2012-qh13.md",
    "loai_trang": "sources",
@@ -22740,6 +22960,36 @@
       "167/2025/NĐ-CP"
      ],
      "nguon_a": "https://vanban.chinhphu.vn/?docid=193550&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "168-2026-tt-btc",
+   "duong_dan": "wiki/sources/168-2026-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 168/2026/TT-BTC — Lập hồ sơ đấu thầu đối với gói thầu thuộc phạm vi CPTPP, EVFTA, UKVFTA",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "dau-thau",
+    "cptpp",
+    "evfta",
+    "ukvfta",
+    "btc"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "168/2026/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-11-14",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220312"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -26544,6 +26794,47 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "2122-qd-btc-2025",
+   "duong_dan": "wiki/sources/2122-qd-btc-2025.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 2122/QĐ-BTC — Công bố TTHC sửa đổi, bổ sung, bãi bỏ về tem điện tử rượu, thuốc lá trong lĩnh vực thuế, hải quan",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "thu-tuc-hanh-chinh",
+    "tem-dien-tu",
+    "ruou",
+    "thuoc-la",
+    "hai-quan",
+    "btc"
+   ],
+   "confidence": "high",
+   "so_chunks": 8,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "2122/QĐ-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-06-24",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=101873&cid=1294"
+    },
+    {
+     "so_hieu": "23/2021/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2021-05-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2021-tt-btc-33593/35527.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "2123-qd-chq-2025",
    "duong_dan": "wiki/sources/2123-qd-chq-2025.md",
    "loai_trang": "sources",
@@ -28260,6 +28551,36 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206919"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "2371-qd-btc-2025",
+   "duong_dan": "wiki/sources/2371-qd-btc-2025.md",
+   "loai_trang": "sources",
+   "tieu_de": "Quyết định 2371/QĐ-BTC — Công bố TTHC sửa đổi, bổ sung về hoàn thuế GTGT cho người nước ngoài xuất cảnh (mã 1.007902)",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "thu-tuc-hanh-chinh",
+    "hoan-thue-gtgt",
+    "xuat-canh",
+    "hai-quan",
+    "btc"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "2371/QĐ-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-04",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=100663&cid=1294"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -32393,6 +32714,120 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/12_%20QD%203765%20gia%20han%20ap%20dung%20bien%20phap%20CBPG%20thep%20can%20nguoi.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "31-2013-tt-bct",
+   "duong_dan": "wiki/sources/31-2013-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 31/2013/TT-BCT — Thực hiện Quy tắc xuất xứ VCFTA (Việt Nam - Chi Lê, C/O Mẫu VC)",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xuat-xu",
+    "vcfta",
+    "form-vc",
+    "co",
+    "bct"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "31/2013/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2014-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2013-tt-bct-9940.htm"
+    },
+    {
+     "so_hieu": "95/2012/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2012-12-26",
+     "het_hieu_luc_tu": "2017-08-18",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=164493"
+    },
+    {
+     "so_hieu": "19/2006/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2006-03-16",
+     "het_hieu_luc_tu": "2018-03-08",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vbpl.vn/van-ban/chi-tiet/nghi-dinh-so-19-2006-nd-cp-quy-dinh-chi-tiet-luat-thuong-mai-ve-xuat-xu-hang-hoa--16669"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "31-2015-tt-bct",
+   "duong_dan": "wiki/sources/31-2015-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 31/2015/TT-BCT — Thực hiện Quy tắc xuất xứ AANZFTA (cơ bản 2015, C/O mẫu AANZ)",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xuat-xu",
+    "aanzfta",
+    "form-aanz",
+    "co",
+    "bct"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "31/2015/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2015-10-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "44/2025/TT-BCT"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2015-tt-bct-17531.htm"
+    },
+    {
+     "so_hieu": "42/2018/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2019-01-01",
+     "het_hieu_luc_tu": "2024-03-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "02/2024/TT-BCT"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2018-tt-bct-27707.htm"
+    },
+    {
+     "so_hieu": "95/2012/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2012-12-26",
+     "het_hieu_luc_tu": "2017-08-18",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=164493"
+    },
+    {
+     "so_hieu": "19/2006/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2006-03-16",
+     "het_hieu_luc_tu": "2018-03-08",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vbpl.vn/van-ban/chi-tiet/nghi-dinh-so-19-2006-nd-cp-quy-dinh-chi-tiet-luat-thuong-mai-ve-xuat-xu-hang-hoa--16669"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -37736,6 +38171,56 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "40-2015-tt-bct",
+   "duong_dan": "wiki/sources/40-2015-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 40/2015/TT-BCT — Thực hiện Quy tắc xuất xứ VKFTA (Việt Nam - Hàn Quốc, C/O Mẫu KV)",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xuat-xu",
+    "vkfta",
+    "form-kv",
+    "co",
+    "bct"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "40/2015/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2015-12-20",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-40-2015-tt-bct-18236.htm"
+    },
+    {
+     "so_hieu": "95/2012/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2012-12-26",
+     "het_hieu_luc_tu": "2017-08-18",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=164493"
+    },
+    {
+     "so_hieu": "19/2006/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2006-03-16",
+     "het_hieu_luc_tu": "2018-03-08",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vbpl.vn/van-ban/chi-tiet/nghi-dinh-so-19-2006-nd-cp-quy-dinh-chi-tiet-luat-thuong-mai-ve-xuat-xu-hang-hoa--16669"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "40-2017-tt-bqp",
    "duong_dan": "wiki/sources/40-2017-tt-bqp.md",
    "loai_trang": "sources",
@@ -39223,6 +39708,36 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vbpl.vn/TW/Pages/ivbpq-toanvan.aspx?ItemID=169844"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "44-2025-tt-bct",
+   "duong_dan": "wiki/sources/44-2025-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 44/2025/TT-BCT — Quy tắc xuất xứ AANZFTA mới (Nghị định thư thứ hai, HS 2022)",
+   "created": "2026-12-03",
+   "updated": "2026-12-03",
+   "tags": [
+    "xuat-xu",
+    "aanzfta",
+    "tu-chung-nhan",
+    "hs-2022",
+    "bct"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "44/2025/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2025-08-22",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2025-tt-bct-45699.htm"
     }
    ],
    "canh_bao_hieu_luc": false
