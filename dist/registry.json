@@ -3593,6 +3593,11 @@
       "quan_he_nguoc": {
         "duoc_huong_dan_boi": [
           {
+            "tu": "31/2026/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "05/2007/QH12"
+          },
+          {
             "tu": "33/2023/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "05/2007/QH12"
@@ -84326,9 +84331,40 @@
         "pham_vi": "Đối chiếu trực tiếp PDF bản gốc ký số Thứ trưởng Lương Hoàng Thái trên Cổng Cục Phòng vệ thương mại (pvtm.gov.vn, 4 trang ảnh quét gồm Quyết định 2 trang và Thông báo kèm theo 2 trang, SHA-256: 50a7a57c4d9df72e7b57604498a061791e660bada62ac7379c992dbde20a975c): QĐ 2927/QĐ-BCT ban hành ngày 04-11-2026 (căn cứ Luật Quản lý ngoại thương 05/2017/QH14; NĐ 351/2026/NĐ-CP; NĐ 86/2025/NĐ-CP; TT 26/2025/TT-BCT; QĐ 2230/QĐ-BCT; QĐ 143/QĐ-BCT ngày 14-01-2025; QĐ 150/QĐ-BCT ngày 21-01-2026; QĐ 1197/QĐ-BCT ngày 22-05-2026). Điều 1 điều chỉnh mức thuế CBPG đối với Nhóm công ty Boxing trên cơ sở kết quả rà soát lần thứ nhất vụ việc cáp thép dự ứng lực từ Malaysia, Thái Lan, Trung Quốc (mã vụ việc AR01.AD17): nhà sản xuất/xuất khẩu Boxing Victory Metal Materials Co., Ltd và 03 công ty thương mại liên quan (Guangdong Longtime International Trade Co., Ltd.; Shandong Shengyili Metal Material Co., Ltd.; Newmeda Materials Co., Limited — thuộc nhóm STT 12 Mục 3 Thông báo kèm theo QĐ 143/QĐ-BCT) được điều chỉnh mức thuế CBPG từ 10,48% xuống 4,47%; Điều 3 giữ nguyên hiệu lực các Quyết định miễn trừ đã ban hành trước ngày QĐ có hiệu lực; Điều 4 có hiệu lực sau 15 ngày kể từ ngày ban hành (từ 19-11-2026) và áp dụng đến hết thời hạn của QĐ 143/QĐ-BCT (29-01-2030); Mục 4 Thông báo giữ nguyên mô tả hàng hóa, mã HS (7312.10.91, 7312.10.99) và mức thuế của các nhóm công ty khác theo QĐ 143/QĐ-BCT.",
         "hieu_luc_da_doi_chieu": true,
         "ngay": "2026-11-26",
-        "boi": "bee3-w37@ozvietnam"
+        "boi": "bee3-w37@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Điều chỉnh mức thuế chống bán phá giá đối với Nhóm công ty Boxing trên cơ sở kết quả rà soát lần thứ nhất việc áp dụng biện pháp chông bán phá giá sản phẩm cáp thép dự ứng lực có xuất xứ từ Ma-lai-xi-a, Vương quốc Thái Lan va Cộng hòa nhân dân Trung Hoa (mã vụ việc ARO1.AD17) với nội dung chi tiết được nêu tại Thông báo kèm theo Quyết định này.",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Trình tự thủ tục áp dụng biện pháp chống bán phá giá được thực hiện theo pháp luật về chống bán phá giá hàng hóa nhập khẩu vào Việt Nam, pháp luật về thuê xuât nhập khâu và các quy định pháp luật có liên quan.",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Các Quyết định miễn trừ việc áp dụng biện pháp chống bán phá giá đã được Bộ trưởng Bộ Công Thương ban hành trước ngày Quyết định này có hiệu lực được tiếp tục có giá trị thực hiện đến hết thời hạn hiệu lực của Quyết định miễn trừ đó.",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Quyết định này có hiệu lực thi hành sau 15 ngày ké từ ngày ban hành.",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Chánh Văn phòng Bộ, Cục trưởng Cục Phòng vệ thương mại và các bên liên quan chịu trách nhiệm thi hành Quyết định này./.",
+            "trang_pdf": 2
+          }
+        ]
       },
       "ghi_chu": "Kết quả rà soát lần thứ nhất vụ việc AD17 (mã vụ việc rà soát: AR01.AD17). Văn bản chỉ điều chỉnh mức thuế CBPG của Nhóm công ty Boxing (4,47%) và dẫn chiếu mô tả hàng hóa, mã HS về Quyết định 143/QĐ-BCT (danh-muc/143-qd-bct-2025.csv) nên không tạo bảng CSV mã HS riêng.",
+      "toan_van": [
+        "raw/download/pvtm.gov.vn/2927-qd-bct.pdf",
+        "raw/ocr/2927-qd-bct-2026.ocr.txt"
+      ],
       "slug": "2927-qd-bct-2026",
       "van": "3d0161f4fe613c480438c8a570836d7b610f08f4cafa3fea0bd45296a4a0844e",
       "bac_nguon_cao_nhat": "A",
@@ -88322,11 +88358,31 @@
       "ten": "Quy định về truy xuất nguồn gốc sản phẩm, hàng hóa thuộc phạm vi quản lý của Bộ Công Thương",
       "co_quan": "BCT",
       "ngay_ban_hanh": "2026-06-11",
+      "hieu_luc_tu": "2026-07-01",
       "tinh_trang": "CON_HIEU_LUC",
       "nhanh": [
         "quan-ly-ngoai-thuong"
       ],
+      "quan_he": {
+        "huong_dan": [
+          "05/2007/QH12",
+          "78/2025/QH15",
+          "37/2026/NĐ-CP"
+        ]
+      },
       "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218415",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/31-bct.pdf",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://moit.gov.vn/van-ban-phap-luat/thong-tu-so-31-2026-tt-bct-quy-dinh-ve-truy-xuat-nguon-goc-san-pham-hang-hoa-thuoc-pham-vi-quan-ly-cua-bo-cong-thuong.html",
+          "truy_cap": "2026-12-03"
+        },
         {
           "url": "https://thuvienphapluat.vn/van-ban/Thuong-mai/Thong-tu-31-2026-TT-BCT-truy-xuat-nguon-goc-san-pham-hang-hoa-thuoc-Bo-Cong-thuong-710279.aspx",
           "truy_cap": "2026-11-26"
@@ -88337,16 +88393,77 @@
         }
       ],
       "xac_minh": {
-        "muc": "NGUON_THU_CAP",
-        "pham_vi": "số hiệu + tên + ngày ban hành 11-06-2026, áp dụng 01-07-2026 (TVPL bản gốc + luatvietnam); hệ thống verigoods.vn, nhóm rủi ro cao BCT",
-        "hieu_luc_da_doi_chieu": false,
-        "ngay": "2026-11-26",
-        "boi": "zcode@ozvietnam"
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu Cổng TTĐT Chính phủ (vanban.chinhphu.vn docid=218415), Cổng Bộ Công Thương (moit.gov.vn) và toàn văn PDF ký số ngày 11-06-2026 trên datafiles.chinhphu.vn (31-bct.pdf, 10 trang bản quét đã OCR thành raw/ocr/31-2026-tt-bct.ocr.txt, SHA-256 4f3f5c8ade86f167a18fdf51c17bea7e50f3c617c77cc8baaf8e0802e4b3982f, Thứ trưởng Nguyễn Sinh Nhật Tân ký): gồm 5 Chương, 19 Điều quy định về truy xuất nguồn gốc sản phẩm, hàng hóa có mức độ rủi ro cao thuộc phạm vi quản lý của Bộ Công Thương tại https://verigoods.vn; Điều 19 khoản 1 quy định có hiệu lực thi hành từ ngày 01-07-2026 (lộ trình Điều 18: giai đoạn 1 định danh sản phẩm từ 01-07-2026, giai đoạn 2 truy xuất nguồn gốc đầy đủ trước khi lưu thông từ 01-01-2027); kiểm tra tình trạng hiện hành chưa có văn bản sửa đổi, bãi bỏ.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-03",
+        "boi": "bee1@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh 1. Thông tư này quy định về truy xuất nguồn gốc đối với sản phẩm, hàng hóa có mức độ rủi ro cao thuộc phạm vi quản lý của Bộ Công Thương. 2. Sản phẩm, hàng hóa lưu thông trên thị trường không thuộc phạm vi điều chỉnh của khoản 1 Điều này do thương nhân tự nguyện thực hiện truy xuất nguồn gốc theo quy định của Thông tư này.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng 1. Thương nhân sản xuất, kinh doanh, nhập khẩu sản phẩm, hàng hóa thuộc phạm vi điều chỉnh của Thông tư này. 2. Người tiêu dùng. 3. Cơ quan quản lý nhà nước và tô chức, cá nhân liên quan.",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Giải thích từ ngữ Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau: 1. Hàng hóa lưu thông trên thị trường là sản pham, hàng hóa được đưa ra thị trường để thực hiện các hoạt động trưng bày, khuyến mại, vận chuyên, bảo quản, lưu giữ và mua bán, bao gồm cả việc mua bán trên nền tảng số phục vụ giao dịch điện tử;",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Nguyên tắc áp dụng 1. Việc truy xuất nguồn gốc sản phẩm, hàng hóa được thực hiện theo các nguyên tac sau: a) Bắt buộc áp dụng đối với sản pham, hàng hóa có mức độ rủi ro cao thuộc phạm vi quản lý của Bộ Công Thương theo quy định tại khoản 1 Điều 1 Thông tư này. b) Khuyến khích áp dụng đối với các sản phẩm, hàng hóa khác do thương nhân tự nguyện thực hiện truy xuất nguồn gốc.",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Yêu cau đôi với việc truy xuât nguôn goc sản phẩm, hàng hóa 1. Thương nhân khi thực hiện khai báo truy xuất nguồn gốc sản phẩm, hàng hóa lưu thông trong nước có trách nhiệm khai báo tôi thiêu các thông tin sau đây: a) Tên sản pham, hàng hóa; b) Xuất xứ sản phẩm, hàng hóa; c) Hình ảnh sản phẩm, hàng hóa; d) Tên đơn vị sản xuất, kinh doanh; đ) Địa chỉ đơn vị sản xuất, kinh doanh; e) Mã truy xuất nguồn gốc (nếu có);",
+            "trang_pdf": 3
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Quy định lưu trữ hồ sơ, dữ liệu truy xuất nguồn gốc 1. Dữ liệu truy xuất phải được lưu giữ trong thời hạn tối thiêu 12 tháng đối với hàng hóa có hạn sử dụng, tính từ thời diém hang hóa hét hạn sử dụng; và 60 tháng đối với hàng hóa không có hạn sử dụng.",
+            "trang_pdf": 4
+          },
+          {
+            "dieu": 9,
+            "noi_dung": "Điều 9. Yêu cầu đối với hệ thống truy xuất nguồn gốc nội bộ của thương nhân 1. Hệ thống truy xuất nguồn góc nội bộ của thương nhân phải đảm bảo quy định tại Điều 23 Nghị định số 37/2026/NĐ-CP ngày 23 tháng 01 năm 2026 của Chính phủ. 2. Hệ thống truy xuất nguồn gốc nội bộ của thương nhân phải có khả năng kết nối, chia sẻ dữ liệu với Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương qua Giao diện kêt nôi dữ liệu ứng dụng API.",
+            "trang_pdf": 5
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương 1. Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương được vận hành tập trung tại địa chỉ https://verigoods.vn. Hệ thống thực hiện việc tiếp nhận, ghi nhận, lưu trữ và quản lý dữ liệu truy xuất nguồn gốc sản phẩm, hàng hóa do thương nhân cập nhật; đồng thời tạo lập mã phục vụ hiền thị, tra cứu và liên kết dữ liệu.",
+            "trang_pdf": 5
+          },
+          {
+            "dieu": 17,
+            "noi_dung": "Điều 17. Điều khoản chuyên tiếp Thương nhân đã xây dựng và vận hành hệ thống truy xuất nguồn gốc trước ngày Thông tư này có hiệu lực được tiếp tục áp dụng. Trước ngày 01 tháng 01 nam 2027, cac thuong nhan thuc hién ra soat, cap nhật và bồ sung các yêu cầu về định danh, cấu trúc dữ liệu và khả năng kết nối dé bảo đảm hệ thống tương thích với Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương.",
+            "trang_pdf": 10
+          },
+          {
+            "dieu": 18,
+            "noi_dung": "Điều 18. Lộ trình áp dụng 1. Giai đoạn 1: Định danh sản pham Từ ngày Thông tu có hiệu lực, thương nhân thực hiện đăng ký tài khoản, nhận mã định danh sản phẩm và xác thực thông tin đối với sản phẩm. 2. Giai đoạn 2: Truy xuất nguồn gốc sản phẩm, hàng hóa Từ ngày 01 tháng 01 năm 2027, thương nhân thực hiện đầy đủ việc truy xuất nguồn gốc trước khi đưa sản phẩm, hàng hóa vào lưu thông trên thị trường.",
+            "trang_pdf": 10
+          },
+          {
+            "dieu": 19,
+            "noi_dung": "Điều 19. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026. 2. Trong quá trình thực hiện, nếu các văn bản quy phạm pháp luật được viện dẫn trong Thông tư này được sửa đôi, bô sung hoặc thay thé thì áp dụng theo các van bản mới đó./.",
+            "trang_pdf": 10
+          }
+        ]
       },
-      "ghi_chu": "Trinh thám đêm 26/11. Truy xuất nguồn gốc nhóm rủi ro cao BCT — nền cho NĐ 372/2026 (truy xuất toàn diện, đã có). Ghi nhận: 66/TT-BKHCN + 11/TT-BKHCN đã được sửa đúng trên main sau biên bản đóng #568.",
+      "ghi_chu": "Truy xuất nguồn gốc nhóm rủi ro cao BCT (hệ thống verigoods.vn) — nền cho NĐ 372/2026/NĐ-CP.",
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/31-2026-tt-bct.pdf",
+        "raw/ocr/31-2026-tt-bct.ocr.txt"
+      ],
       "slug": "31-2026-tt-bct",
-      "van": "801ebe988cb36db12fdc2ce5ed6e504189ef66a7ea6d7dd8b4086dc1b85dfce8",
-      "bac_nguon_cao_nhat": "B",
+      "van": "11671541b21ea2d1151818337830567e34394bfcb3373ae5775bc34045e4fe4c",
+      "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
     {
@@ -91259,7 +91376,7 @@
       "hieu_luc_tu": "2015-12-07",
       "tinh_trang": "CON_HIEU_LUC",
       "nhanh": [
-        "chua-phan-loai"
+        "bo-may"
       ],
       "nguon": [
         {
@@ -104188,6 +104305,11 @@
           },
           {
             "tu": "27/2026/TT-BNNMT",
+            "quan_he": "huong_dan",
+            "so_hieu": "37/2026/NĐ-CP"
+          },
+          {
+            "tu": "31/2026/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "37/2026/NĐ-CP"
           },
@@ -153654,7 +153776,15 @@
       "slug": "78-2025-qh15",
       "van": "03347222b01b080bc54c282d6790bf8713f325d364d844e8f8332753905e5946",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "31/2026/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "78/2025/QH15"
+          }
+        ]
+      }
     },
     {
       "id": "vb:78-2026-tt-bct",
@@ -154603,7 +154733,7 @@
       "het_hieu_luc_tu": "2022-01-01",
       "tinh_trang": "HET_HIEU_LUC",
       "nhanh": [
-        "chua-phan-loai"
+        "xu-phat"
       ],
       "nguon": [
         {
@@ -154790,7 +154920,7 @@
       "hieu_luc_tu": "2023-02-16",
       "tinh_trang": "CON_HIEU_LUC",
       "nhanh": [
-        "chua-phan-loai"
+        "bo-may"
       ],
       "nguon": [
         {
@@ -158923,7 +159053,7 @@
       "hieu_luc_tu": "2025-04-14",
       "tinh_trang": "CON_HIEU_LUC",
       "nhanh": [
-        "chua-phan-loai"
+        "bo-may"
       ],
       "nguon": [
         {

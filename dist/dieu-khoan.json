@@ -10,8 +10,8 @@
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "canh_bao_tang_nhap": "Tầng TOM_TAT_NHAP được trích tự động bởi LLM (da_soat: false) — CHỈ dùng để định vị điều khoản, KHÔNG trích dẫn nguyên văn hay làm căn cứ pháp lý; chỉ dùng NGUYEN_VAN_NGUON_A để trích dẫn căn cứ.",
  "thong_ke": {
-  "so_van_ban_nguon_a": 555,
-  "so_dieu_khoan_nguon_a": 12971,
+  "so_van_ban_nguon_a": 557,
+  "so_dieu_khoan_nguon_a": 12987,
   "so_van_ban_tom_tat_nhap": 88,
   "so_dieu_khoan_tom_tat_nhap": 3684,
   "so_tep_doc_hieu": 91,
@@ -86022,6 +86022,65 @@
    ]
   },
   {
+   "so_hieu": "2927/QĐ-BCT",
+   "slug": "2927-qd-bct-2026",
+   "ten": "Về kết quả rà soát lần thứ nhất việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm cáp thép dự ứng lực có xuất xứ từ Ma-lai-xi-a, Vương quốc Thái Lan và Cộng hòa nhân dân Trung Hoa",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2026-11-19",
+   "het_hieu_luc_tu": "2030-01-29",
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD2927%20ngay%204_11_26%20Ket%20qua%20ra%20soat%20AR01_AD17.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:2927-qd-bct-2026:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Điều chỉnh mức thuế chống bán phá giá đối với Nhóm công ty Boxing trên cơ sở kết quả rà soát lần thứ nhất việc áp dụng biện pháp chông bán phá giá sản phẩm cáp thép dự ứng lực có xuất xứ từ Ma-lai-xi-a, Vương quốc Thái Lan va Cộng hòa nhân dân Trung Hoa (mã vụ việc ARO1.AD17) với nội dung chi tiết được nêu tại Thông báo kèm theo Quyết định này.",
+     "trang_pdf": 2,
+     "van": "6566d731fb094713b6b0bc72c3b1d0f8432b806c028389857f0ec2e794bceb29",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:2927-qd-bct-2026:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Trình tự thủ tục áp dụng biện pháp chống bán phá giá được thực hiện theo pháp luật về chống bán phá giá hàng hóa nhập khẩu vào Việt Nam, pháp luật về thuê xuât nhập khâu và các quy định pháp luật có liên quan.",
+     "trang_pdf": 2,
+     "van": "99283666145b6fe938bc839920afa3da88447bd438d40ae9bfab44476247b513",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:2927-qd-bct-2026:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Các Quyết định miễn trừ việc áp dụng biện pháp chống bán phá giá đã được Bộ trưởng Bộ Công Thương ban hành trước ngày Quyết định này có hiệu lực được tiếp tục có giá trị thực hiện đến hết thời hạn hiệu lực của Quyết định miễn trừ đó.",
+     "trang_pdf": 2,
+     "van": "3eccf1eae48f716281fc0a756656fc2a5c41351dacefd95b79b087d8f1abedc8",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:2927-qd-bct-2026:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Quyết định này có hiệu lực thi hành sau 15 ngày ké từ ngày ban hành.",
+     "trang_pdf": 2,
+     "van": "e79a2bffb7424f83cdcad874b31a930d609ab05fb6df9ccae59a3bef7885bb7d",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:2927-qd-bct-2026:d:5",
+     "dieu": 5,
+     "noi_dung": "Điều 5. Chánh Văn phòng Bộ, Cục trưởng Cục Phòng vệ thương mại và các bên liên quan chịu trách nhiệm thi hành Quyết định này./.",
+     "trang_pdf": 2,
+     "van": "79fdd9d124cde5deab17ef304b16f2e2f875bc2d3fdcc21a6817c05ee359f03f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "293/2026/NĐ-CP",
    "slug": "293-2026-nd-cp",
    "ten": "Hướng dẫn thực thi Công ước La Hay ngày 05 tháng 10 năm 1961 về miễn hợp pháp hóa đối với giấy tờ công của nước ngoài (Công ước Apostille)",
@@ -89003,6 +89062,119 @@
      "trang_pdf": 4,
      "sha256_pdf": "ae61749253880c67294cf8253528a18b2c5e5fd8a8f694825535565847e7a0b5",
      "van": "8b7513b52eec6595c11825ca5ec33864a779bcd5d89a0d981dc0af737f8b147b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "31/2026/TT-BCT",
+   "slug": "31-2026-tt-bct",
+   "ten": "Quy định về truy xuất nguồn gốc sản phẩm, hàng hóa thuộc phạm vi quản lý của Bộ Công Thương",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2026-07-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=218415",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:31-2026-tt-bct:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh 1. Thông tư này quy định về truy xuất nguồn gốc đối với sản phẩm, hàng hóa có mức độ rủi ro cao thuộc phạm vi quản lý của Bộ Công Thương. 2. Sản phẩm, hàng hóa lưu thông trên thị trường không thuộc phạm vi điều chỉnh của khoản 1 Điều này do thương nhân tự nguyện thực hiện truy xuất nguồn gốc theo quy định của Thông tư này.",
+     "trang_pdf": 1,
+     "van": "24a6a0febb5e805909e7f1b1e13dca525b925de6eda918aff5ea3f5448331ad6",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:31-2026-tt-bct:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Đối tượng áp dụng 1. Thương nhân sản xuất, kinh doanh, nhập khẩu sản phẩm, hàng hóa thuộc phạm vi điều chỉnh của Thông tư này. 2. Người tiêu dùng. 3. Cơ quan quản lý nhà nước và tô chức, cá nhân liên quan.",
+     "trang_pdf": 2,
+     "van": "d724cba7b1355b89673c284ccf7c039235fc12e18b23f97c29f0d84f9a1686f9",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:31-2026-tt-bct:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Giải thích từ ngữ Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau: 1. Hàng hóa lưu thông trên thị trường là sản pham, hàng hóa được đưa ra thị trường để thực hiện các hoạt động trưng bày, khuyến mại, vận chuyên, bảo quản, lưu giữ và mua bán, bao gồm cả việc mua bán trên nền tảng số phục vụ giao dịch điện tử;",
+     "trang_pdf": 2,
+     "van": "235a6fdc86ca32e74efc522e691458488ec8e50802bf35efddfa46165c222f37",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:31-2026-tt-bct:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Nguyên tắc áp dụng 1. Việc truy xuất nguồn gốc sản phẩm, hàng hóa được thực hiện theo các nguyên tac sau: a) Bắt buộc áp dụng đối với sản pham, hàng hóa có mức độ rủi ro cao thuộc phạm vi quản lý của Bộ Công Thương theo quy định tại khoản 1 Điều 1 Thông tư này. b) Khuyến khích áp dụng đối với các sản phẩm, hàng hóa khác do thương nhân tự nguyện thực hiện truy xuất nguồn gốc.",
+     "trang_pdf": 2,
+     "van": "e818638aad21fada95c28b88ca70597c5692c393a7b99fa4609ed430dd9d12f0",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:31-2026-tt-bct:d:6",
+     "dieu": 6,
+     "noi_dung": "Điều 6. Yêu cau đôi với việc truy xuât nguôn goc sản phẩm, hàng hóa 1. Thương nhân khi thực hiện khai báo truy xuất nguồn gốc sản phẩm, hàng hóa lưu thông trong nước có trách nhiệm khai báo tôi thiêu các thông tin sau đây: a) Tên sản pham, hàng hóa; b) Xuất xứ sản phẩm, hàng hóa; c) Hình ảnh sản phẩm, hàng hóa; d) Tên đơn vị sản xuất, kinh doanh; đ) Địa chỉ đơn vị sản xuất, kinh doanh; e) Mã truy xuất nguồn gốc (nếu có);",
+     "trang_pdf": 3,
+     "van": "45471ae420f2625f91a8576451cf0ac219e7c20ae7bb5d8878660004f0687c96",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:31-2026-tt-bct:d:8",
+     "dieu": 8,
+     "noi_dung": "Điều 8. Quy định lưu trữ hồ sơ, dữ liệu truy xuất nguồn gốc 1. Dữ liệu truy xuất phải được lưu giữ trong thời hạn tối thiêu 12 tháng đối với hàng hóa có hạn sử dụng, tính từ thời diém hang hóa hét hạn sử dụng; và 60 tháng đối với hàng hóa không có hạn sử dụng.",
+     "trang_pdf": 4,
+     "van": "56fb780c1973ce94c92bab645895ca8df403399eda6988243ed8d0798dcf3ddd",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:31-2026-tt-bct:d:9",
+     "dieu": 9,
+     "noi_dung": "Điều 9. Yêu cầu đối với hệ thống truy xuất nguồn gốc nội bộ của thương nhân 1. Hệ thống truy xuất nguồn góc nội bộ của thương nhân phải đảm bảo quy định tại Điều 23 Nghị định số 37/2026/NĐ-CP ngày 23 tháng 01 năm 2026 của Chính phủ. 2. Hệ thống truy xuất nguồn gốc nội bộ của thương nhân phải có khả năng kết nối, chia sẻ dữ liệu với Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương qua Giao diện kêt nôi dữ liệu ứng dụng API.",
+     "trang_pdf": 5,
+     "van": "c535fb3f44360aaa9433899ea4720849eea42ef92f0c2e6cd0440a68c214ffd2",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:31-2026-tt-bct:d:10",
+     "dieu": 10,
+     "noi_dung": "Điều 10. Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương 1. Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương được vận hành tập trung tại địa chỉ https://verigoods.vn. Hệ thống thực hiện việc tiếp nhận, ghi nhận, lưu trữ và quản lý dữ liệu truy xuất nguồn gốc sản phẩm, hàng hóa do thương nhân cập nhật; đồng thời tạo lập mã phục vụ hiền thị, tra cứu và liên kết dữ liệu.",
+     "trang_pdf": 5,
+     "van": "a930fb6fc6bf2752e31d9a74be0de5d38b48a69b8eb29fc0fb5c62cc2b1ac08c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:31-2026-tt-bct:d:17",
+     "dieu": 17,
+     "noi_dung": "Điều 17. Điều khoản chuyên tiếp Thương nhân đã xây dựng và vận hành hệ thống truy xuất nguồn gốc trước ngày Thông tư này có hiệu lực được tiếp tục áp dụng. Trước ngày 01 tháng 01 nam 2027, cac thuong nhan thuc hién ra soat, cap nhật và bồ sung các yêu cầu về định danh, cấu trúc dữ liệu và khả năng kết nối dé bảo đảm hệ thống tương thích với Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương.",
+     "trang_pdf": 10,
+     "van": "19f15637fba204f9d441877e8e99ee64ff2bb99080509d21f4cae0ebf7aff80c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:31-2026-tt-bct:d:18",
+     "dieu": 18,
+     "noi_dung": "Điều 18. Lộ trình áp dụng 1. Giai đoạn 1: Định danh sản pham Từ ngày Thông tu có hiệu lực, thương nhân thực hiện đăng ký tài khoản, nhận mã định danh sản phẩm và xác thực thông tin đối với sản phẩm. 2. Giai đoạn 2: Truy xuất nguồn gốc sản phẩm, hàng hóa Từ ngày 01 tháng 01 năm 2027, thương nhân thực hiện đầy đủ việc truy xuất nguồn gốc trước khi đưa sản phẩm, hàng hóa vào lưu thông trên thị trường.",
+     "trang_pdf": 10,
+     "van": "a1e0cf67c60076c99213e6723c580ee47fffbf6ab685e4553dda4ff6d92d4de8",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:31-2026-tt-bct:d:19",
+     "dieu": 19,
+     "noi_dung": "Điều 19. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026. 2. Trong quá trình thực hiện, nếu các văn bản quy phạm pháp luật được viện dẫn trong Thông tư này được sửa đôi, bô sung hoặc thay thé thì áp dụng theo các van bản mới đó./.",
+     "trang_pdf": 10,
+     "van": "b19eb28d32f43b0dad81ecc566b4e056bd888abe7a4beee0f289901d28b9d3cb",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
