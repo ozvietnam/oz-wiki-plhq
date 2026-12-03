@@ -11,11 +11,11 @@
  "canh_bao_tang_nhap": "Tầng TOM_TAT_NHAP được trích tự động bởi LLM (da_soat: false) — CHỈ dùng để định vị điều khoản, KHÔNG trích dẫn nguyên văn hay làm căn cứ pháp lý; chỉ dùng NGUYEN_VAN_NGUON_A để trích dẫn căn cứ.",
  "thong_ke": {
   "so_van_ban_nguon_a": 597,
-  "so_dieu_khoan_nguon_a": 13468,
+  "so_dieu_khoan_nguon_a": 13531,
   "so_van_ban_tom_tat_nhap": 88,
   "so_dieu_khoan_tom_tat_nhap": 3684,
   "so_tep_doc_hieu": 91,
-  "so_tep_dieu_khoan_day_du": 525,
+  "so_tep_dieu_khoan_day_du": 535,
   "so_tep_sua_doi_dieu": 127,
   "so_tac_dong_dieu": 1845,
   "so_dieu_co_lich_su_sua_doi": 900,
@@ -12650,8 +12650,79 @@
      "id": "vb:07-2023-nd-cp:d:1:k:1",
      "dieu": 1,
      "khoan": 1,
-     "noi_dung": "2. Chủ sở hữu số lưu hành là tổ chức công bố tiêu chuẩn áp dụng đối với trang thiết bị y tế hoặc tổ chức được cấp giấy chứng nhận đăng ký lưu hành đối với trang thiết bị y tế theo quy định của Nghị định này.",
-     "van": "f397c01b7c5632ae1256cd8560f161eeb8d6eb804a7a9bcb5b7d7715810b9fc2",
+     "noi_dung": "1. Sửa đỗi, bỗ sung khoản 2 Điều 21 như sau: “2 Chủ sở hữu số lưu hành là tổ chức công bố tiêu chuẩn áp dụng đối với trang thiết bị y tế hoặc tổ chức được cấp giấy chứng nhận đăng ký lưu hành đối với trang thiết bị y té theo quy định của Nghị định này. ”.",
+     "sha256_pdf": "f7b9a93f30ca830e69e179a04dbddb51da860bc3ddd2c0ffc1723748403effd7",
+     "van": "817c47f14f08e085a8c36ff92596bebf6681791c486e8ce1d47daef745396771",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2023-nd-cp:d:1:k:2",
+     "dieu": 1,
+     "noi_dung": "2. Sửa đỗi, bỗ sung Điều 22 như sau: “Điều 22. Điều kiện lưu hành đối với trang thiết bị y tế 1. Trang thiết bị y tế khi lưu hành trên thị trường phải đáp ứng các điều kiện sau: a) Đã có số lưu hành, số đăng ký lưu hành, giấy chứng nhận đăng ký lưu hành, giấy phép nhập khẩu theo các quy định về quản lý trang thiết bị y tế hoặc trường hợp quy định tại điểm d khoản 2 Điều 76 Nghị định này, trừ các trường hợp sau đây: - Bị thanh lý theo quy định pháp luật; - Hết hạn sử dụng của sản phẩm; - Không thể khắc phục được yếu tố lỗi gây ảnh hưởng xấu đến sức khỏe người sử dụng theo quy định tại khoản 4 Điêu 34 Nghị định này; - Khi cơ quan nhà nước có thẩm quyền không cho phép sử dụng. % 2 b) Có nhãn với đầy đủ các thông tin theo quy định hiện hành của pháp luật về nhãn hàng hóa; c) Có hướng dẫn sử dụng của trang thiết bị y tế bằng tiếng Việt; đ) Có thông tin về cơ sở bảo hành, điều kiện và thời gian bảo .hành;. trừ trường hợp trang thiết bị y tế sử dụng một lần theo quy định của chủ sở hữu trang thiết bị y tế hoặc có tài liệu chứng minh không có chế độ bảo hành: - Pa 2 2 | 2. Trường hợp có giấy phép nhập khâu theo quy định tai các diém a, b, c, d và đ khoản 1 Điều 48 Nghị định này không phải đáp ứng điều kiện quy định Bì điểm d khoản 1 Điều này. 3. Trường hợp thông tin theo quy định tại các điểm c và d khoản 1 Điều này không kèm theo trang thiết bị y tế thì phải cung cấp dưới hình thức thông tin điện tử và phải thé hiện rõ hướng dẫn tra cứu thông tin trên nhãn trang thiết bị y té.”.",
+     "khoan": 2,
+     "sha256_pdf": "f7b9a93f30ca830e69e179a04dbddb51da860bc3ddd2c0ffc1723748403effd7",
+     "van": "dcb1b09f1faaaf095ef6100ee687761bbcb98a653474be2f59f77a8d94e57df6",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2023-nd-cp:d:1:k:3",
+     "dieu": 1,
+     "noi_dung": "3. Sửa déi, bỗ sung điểm c khoản 3 Điều 32 như sau: “e) Khi nhận được yêu cầu sửa đổi, bổ sung hồ sơ đề nghị cấp số lưu hành thì tổ chức đề nghị cấp số lưu hành phải sửa đổi, bỗ sung theo đúng những nội dung đã thông báo và gửi về Bộ Y tế. Trường hợp tổ chức đề nghị cấp số lưu hành đã sửa đổi, bd sung hồ SƠ nhưng không đúng với yêu.cầu thì Bộ Y tế sẽ thông báo cho tổ chức đề nghị cấp số lưu hành để tiếp tục hoàn chỉnh hồ sơ theo quy định tại điểm b khoản 3 Điều này. ` Sau 90 ngày, kế từ ngày Bộ Y tế có thông báo yêu cầu mà tổ chức đề nghị cấp số lưu bành không sửa đối, bé sung hd sơ hoặc nếu sau 03 lần sửa đổi, bd sung hồ sơ kế từ ngày Bộ Y tế có yêu cầu sửa đối, bổ sung lần đầu mà hồ sơ vẫn không đáp ứng yêu cầu thì phải thực hiện lại từ đầu thủ tục đề nghị cấp số lưu hà",
+     "khoan": 3,
+     "sha256_pdf": "f7b9a93f30ca830e69e179a04dbddb51da860bc3ddd2c0ffc1723748403effd7",
+     "van": "084c4e9188c5b90015bb198d37151d65686090b9772ae8afa4161be983933360",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2023-nd-cp:d:1:k:4",
+     "dieu": 1,
+     "noi_dung": "4. Sửa đôi, bỗ sung khoản 6 Điều 37 như sau: “6. Trường hợp Bộ Y tế đã có văn bản không cho phép tiếp tục lưu hành trang thiết bị y tế theo quy định tại khoản 5 Điều này, chủ sở hữu số lưu hành hoặc cơ sở phân phối có trách nhiệm tiến hành việc thu hồi các trang thiết bị y tế đang lưu hành trên thị trường, trừ trường hợp các trang thiết bị y tế đã bán cho cơ sở y tế hoặc người sử dung.”. | 5. Siva tên Mục 5 Chương V như sau: “Mục 5. THU HOI SO LƯU HANH TRANG THIET BỊ Y TE VA XU LÝ TRANG THIET BỊ Y TE CÓ SO LƯU HANH BI THU HOI” 3",
+     "khoan": 4,
+     "sha256_pdf": "f7b9a93f30ca830e69e179a04dbddb51da860bc3ddd2c0ffc1723748403effd7",
+     "van": "63de449ac3b5a02472b07ca577c03882a7494058f2660478795dd36fcf69bab7",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2023-nd-cp:d:1:k:6",
+     "dieu": 1,
+     "noi_dung": "6. Bỗ sung khoản 14 Điều 38 như sau: “14, Thanh phan tài liệu của hồ sơ đăng ký lưu hành trang thiết bị y tế được cơ quan có thẩm quyền kết luận là không đúng quy định của pháp luật.” 7. Bồ sung khoản 6 Điều 39 như sau: “6. Khi nhận được kết luận của cơ quan có thâm quyền thuộc trường hợp quy định tại khoản 14 Điều 38 Nghị định này, trong thời hạn 05 ngày làm việc kể từ ngày nhận được văn bản của cơ quan có thâm quyền, cơ quan cấp số lưu hành xem xét, ban hành văn bản thu hồi số lưu hành thuộc thẩm quyền quản lý. Sau khi có văn bản thu hồi số lưu hành, các cơ quan có thẩm quyền thực hiện các thủ tục theo quy định tại khoản 3, khoản 4 Điều này.”.",
+     "khoan": 6,
+     "sha256_pdf": "f7b9a93f30ca830e69e179a04dbddb51da860bc3ddd2c0ffc1723748403effd7",
+     "van": "977d390f25fb37e0d062f26f72e2fdc4f4d4081611a85eeeec850f64d5afade6",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2023-nd-cp:d:1:k:8",
+     "dieu": 1,
+     "noi_dung": "8. Bỗ sung Điều 39a như sau: “Điều 39a. Xử ly trang thiết bị y té sau khi thu hồi số lưu hành 1. Các trang, thiết bị y tế đã bán cho các cơ sở y tế hoặc người sử dung. được tiếp tục sử dụng đến khi bị thanh lý theo quy định pháp luật hoặc đến khi hết hạn sử dụng của sản phẩm, trừ các trang thiết bị y tế không thể khắc phục được yếu tố lỗi gây ảnh hưởng xấu đến sức khỏe người sử dụng theo quy định tại khoản 4 Điều 34 Nghị định này. 2. Trường hợp trang thiết bị y tế có số lưu hành bị thu hồi nhưng chưa bán đến người sử dụng hoặc cơ sở y tế, chủ sở hữu số lưu hành có trách nhiệm dừng lưu hành trang thiết bị y tế và thực hiện các biện pháp thu hồi các trang thiết bị y tế.”",
+     "khoan": 8,
+     "sha256_pdf": "f7b9a93f30ca830e69e179a04dbddb51da860bc3ddd2c0ffc1723748403effd7",
+     "van": "5f908bfa82595ad074a3dee33930e81f68166a79ce39c5c5ff369cc0815ea931",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2023-nd-cp:d:1:k:9",
+     "dieu": 1,
+     "noi_dung": "9. Sửa đỗi Điều 44 như sau: “Điều 44. Niêm yết giá trang thiết bị y tế 1. Tổ chức, cá nhân sản xuất, kinh doanh trang thiết bị y té thuc hién niém yết giá trang thiết bị y tế tại các địa điểm theo quy định tại Điều 17 Nghị định số 177/2013/NĐ-CP ngày 14 tháng 11 năm 2013 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Giá hoặc trên Cổng thông tin điện tử của Bộ Y tế. 2. Trường hợp niêm yết giá trang thiết bị y tế trên Công thông tin điện tử của Bộ Y tế phải có đầy đủ các thông tin tối thiểu sau: a) Tên, chủng loại trang thiết bị y tế; b) Hãng, nước sản xuất; hãng, nước chủ sở hữu; c) Đơn vị tính; d) Cấu hình, tính năng kỹ thuật của trang thiết bị y tế; đ) Giá niêm yết của trang thiết bị y té.”.",
+     "khoan": 9,
+     "sha256_pdf": "f7b9a93f30ca830e69e179a04dbddb51da860bc3ddd2c0ffc1723748403effd7",
+     "van": "73f9daef657fbf6c5d55b1bb01ac1f2810bdc495f3a5e441a6ca8833179de64b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2023-nd-cp:d:1:k:10",
+     "dieu": 1,
+     "noi_dung": "10. Sửa đỗi Điều 45 như sau: ! “Điều 45. Kê khai giá trang thiết bị y tế : 1. Tế chức, cá nhân sản xuất, kinh doanh phải kê khai giá; nội dung kê khai, trình tự thủ tục kê khai giá trang thiết bị y tế thực hiện theo quy định của pháp luật về giá. 2. Căn cứ tình hình thực tế và khi có biến động bất thường về giá ảnh hưởng đến nguồn cung cấp trang thiết bị y tế, khả năng chỉ trả của người mua, khả năng thanh toán của Quỹ bảo hiểm y tế, Bộ trưởng Bộ Y tế ban hành, cập nhật, sửa đỗi, bổ sung danh mục và hướng dẫn thông tin trang thiết bị y tế phải kê khai giá. 3. Tổ chức, cá nhân sản xuất, kinh doanh trang thiết bị y tế thực hiện kệ khai giá trang thiết bị y tế với các hình thức theo quy định của pháp luật về giá hoặc trên Cổng thông tin điện tử của Bộ Y tế.” | |",
+     "khoan": 10,
+     "sha256_pdf": "f7b9a93f30ca830e69e179a04dbddb51da860bc3ddd2c0ffc1723748403effd7",
+     "van": "a9746ebfe90133ef41c6dcd6942aa0d634fcccc2de061299bb12078e5ac6e20b",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
@@ -12659,8 +12730,9 @@
      "id": "vb:07-2023-nd-cp:d:1:k:11",
      "dieu": 1,
      "khoan": 11,
-     "noi_dung": "Điều 46. Nguyên tắc quản lý xuất khẩu, nhập khẩu trang thiết bị y tế 1. Tổ chức, cá nhân thực hiện việc xuất khẩu, nhập khẩu trang thiết bị y tế phải đáp ứng các điều kiện theo quy định của pháp luật về xuất khẩu, nhập khẩu và phải chịu trách nhiệm bảo đảm chất lượng, số lượng, chủng loại, mục đích sử dụng của trang thiết bị y tế mà mình xuất khẩu, nhập khẩu. 2. Trang thiết bị y tế đã có số lưu hành tại Việt Nam được xuất khẩu, nhập khẩu theo nhu cầu, không hạn chế số lượng và không phải qua Bộ Y tế phê duyệt. 3. Trang thiết bị y tế thuộc trường hợp quy định tại khoản 1 Điều 48 Nghị định này khi nhập khẩu để sử dụng tại Việt Nam phải có giấy phép nhập khẩu. 4. Trang thiết bị y tế không thuộc trường hợp quy định tại khoản 2 và khoản 3 Điều này khi đưa vào Việt Nam theo các hình thức khác thực hiện theo quy định của pháp luật về quản lý ngoại thương. 5. Việc cấp giấy chứng nhận lưu hành tự do áp dụng đối với trang thiết bị y tế theo quy định của pháp luật về quản lý ngoại thương. 6. Việc nhập khẩu trang thiết bị y tế đã qua sử dụng thực hiện theo quy định của pháp luật về quản lý ngoại thương.",
-     "van": "91cbc4b7b37b5fe7a65ba243ccbbee1f00683a2d8a9ef12927702fcf459a1932",
+     "noi_dung": "11. Sửa đổi, bỗ sung Điều 46 như sau: “Điều 46. Nguyên tắc quản lý xuất khẩu, nhập khẩu trang thiết bị y tế 1. Tổ chức, cá nhân thực hiện việc xuất khẩu, nhập. khẩu trang thiết bị y tế phải đáp ứng các điều kiện theo quy định của pháp luật về xuất khẩu, nhập khẩu và phải chịu trách nhiệm bảo đảm chất lượng, số lượng, chủng loại, mục đích sử dụng của trang thiết bị y tế mà mình xuất khẩu, nhập khẩu. 2. Trang thiết bị y tế đã có số lưu hành tại Việt Nam được xuất khẩu, nhập khẩu theo nhu cầu, không hạn chế số lượng và không phải qua Bộ Y tế phê duyệt. 3. Trang thiết bị y tế thuộc trường hợp quy định tại khoản 1 Điều 48 Nghị định này khi nhập khẩu để sử dụng tại Việt Nam phải có giấy phép nhập khẩu. | 4. Trang thiết bị y tế không thuộc trường hợp quy định tại khoản 2 và khoản 3 Điều này khi đưa vào Việt Nam theo các hình thức khác thực hiện theo quy định của pháp luật về quản lý ngoại thương. 5. Việc cấp giấy chứng nhận lưu hành tự do áp dụng đối với trang thiết bị y tế theo quy định của pháp luật về quản lý ngoại thương. i 6. Viéc nhap khẩu trang thiết bi y tế đã qua sử dụng thực hiện theo quy định của pháp luật về quản lý ngoại thương.”.",
+     "sha256_pdf": "f7b9a93f30ca830e69e179a04dbddb51da860bc3ddd2c0ffc1723748403effd7",
+     "van": "0c7a1b99578d5759568fe4a33d38e4e94cfd2264252cf470ea9477501ccb3389",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
@@ -12668,8 +12740,49 @@
      "id": "vb:07-2023-nd-cp:d:1:k:12",
      "dieu": 1,
      "khoan": 12,
-     "noi_dung": "Trang thiết bị y tế chưa có số lưu hành nhập khẩu để sử dụng tại cơ sở y tế được mua sắm từ nguồn vốn hỗ trợ phát triển chính thức (ODA) và vốn vay ưu đãi, viện trợ không hoàn lại không thuộc hỗ trợ phát triển chính thức.",
-     "van": "5ef9ed0f730f1180d7145e51d5670518e3ce15f0300ed859a823b4b2de7248f7",
+     "noi_dung": "12. Sửa doi, bỗ sung Điều 48 như sau: a) Sửa đổi điểm e khoản I Điều 48 như sau: “e) Trang | thiết bị y tế chưa có số lưu hành nhập khẩu dé sử dụng tại cơ sở y tế được mua sắm từ nguồn vốn hỗ trợ phát triển chính thức (ODA) và vốn vay ưu đãi, viện trợ không hoàn lại không thuộc hỗ trợ phát triển chính thức.” 5 b) Bồ sung điểm o khoản 2 Điều 48 như sau: “o) Đối với trường hợp nhập khẩu theo quy định tại điểm e khoản 1 Điều này, hd sơ đề nghị cấp giấy phép nhập khẩu phải có thêm các tài liệu sau đây: - Bản gốc hoặc bản sao có chứng thực Quyết định phê duyệt chủ trương đầu tư và Quyết định đầu tư đối với dự án đầu tư hoặc Quyết định phê duyệt văn kiện dự án đối với dự án hỗ trợ kỹ thuật, chỉ phí dự án hoặc khoản viện trợ không hoàn lại không thuộc hỗ trợ phát triển chính thức, trong đó nêu rõ về nội dung nhập khẩu trang thiết bị y tế; - Bản gốc hoặc bản sao có chứng thực hợp đồng cung cấp trang thiết bị y tế cho dự án; - Giấy ủy quyền của chủ sở hữu trang thiết bị y tế cho tổ chức đề nghị cấp phép nhập khẩu còn hiệu lực tại thời điểm nộp hồ sơ. Nộp bản đã được hợp pháp hóa lãnh sự hoặc bản sao có chứng thực của bản đã được hợp pháp hóa lãnh sự; - Giấy xác nhận đủ điều kiện bảo hành do chủ sở hữu trang thiết bị y tế cấp, trừ trường hợp trang thiết bị y tế sử dụng một lần theo quy định của chủ sở hữu trang thiết bị y tế hoặc có tài liệu chứng minh không có chế độ bảo hành. Nộp bản đã được hợp pháp hóa lãnh sự hoặc bản sao có chứng thực của bản đã được hợp pháp hóa lãnh sự; - Giấy lưu hành còn hiệu lực tại thời điểm nộp hỗ sơ đối với trang thiết bị y tế nhập khẩu. Nộp bản đã được hợp pháp hóa lãnh sự hoặc bản sao có chứng thực của bản đã được hợp pháp hóa lãnh sự. Trường hợp giấy lưu hành không",
+     "sha256_pdf": "f7b9a93f30ca830e69e179a04dbddb51da860bc3ddd2c0ffc1723748403effd7",
+     "van": "534c8dc0cbb112977f3d3bfe0551100566c11366f26d2a8d7d4cffb3aec54a37",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2023-nd-cp:d:1:k:13",
+     "dieu": 1,
+     "noi_dung": "13. Sửa đỗi khoản 3 Điều 52 như sau: “3. Thực hiện niêm yết giá, kê khai giá trang thiết bị y tế theo quy định của Nghị định này và quy định của pháp luật về giá.”. 14. Bồ sung khoản 12 Điều 66 như sau: “12, Trường hợp trong các thủ tục quy định tại Nghị định này có thành phần hỗ sơ ở chế độ mật theo quy định của pháp luật thì tài liệu, nội dung mật liên quan đến thủ tục cấp phép của thành phan hồ sơ đó nộp theo hình thức trực tiếp và bảo quản theo chế độ mật.”.",
+     "khoan": 13,
+     "sha256_pdf": "f7b9a93f30ca830e69e179a04dbddb51da860bc3ddd2c0ffc1723748403effd7",
+     "van": "3298e00dc4a74f6f3074f646ab7430f44c97e9313c9658dbc3fae440ff95a5bb",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2023-nd-cp:d:1:k:15",
+     "dieu": 1,
+     "noi_dung": "15. Sửa đổi, bỗ sung Điều 70 như sau: a) Sửa đổi, bồ sung khoản 5 Điều 70 như sau: “5, Đăng tải công khai trên Cổng thông tin điện tử của Bộ Y tế các thông tin về: 6 1 a) Giá trúng thầu mua sắm trang thiết bị y tế của các cơ sở y tế Nhà nước trên phạm vi toàn quốc; b) Danh sách các trang thiết bị y tế đã bị thu hồi số lưu hành; c) Danh sách các tô chức, cá nhân giả mạo hồ sơ, vi phạm các quy định về quan lý trang thiết bị y tế theo quy định tại Nghị định nay.”. b) Sửa đổi, bổ sung khoản 7 Điều 70 như sau: “7, Chủ trì, phối hợp với các cơ quan quản lý nhà nước tô chức thanh tra, kiểm tra, giải quyết khiếu nại, tố cáo và xử lý hành vi vi phạm pháp luật trong lĩnh vực trang thiết bị y tế theo quy định của Nghị định này và theo quy định của pháp luật.”. c) Bồ sung khoản 13 và khoản 14 Điều 70 như sau: “13, Công bố, điều chỉnh danh mục trang thiết bị y tế phải kê khai giá theo yêu cầu quản lý và tình hình thực tế. 14. Ban hành hướng dẫn thông tin của trang thiết bị y tế phải kê khai giá.”.",
+     "khoan": 15,
+     "sha256_pdf": "f7b9a93f30ca830e69e179a04dbddb51da860bc3ddd2c0ffc1723748403effd7",
+     "van": "da522e454560de169d8c6a14a56468f4e4b75ef7020e265277e770aec8c88909",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2023-nd-cp:d:1:k:16",
+     "dieu": 1,
+     "noi_dung": "16. Sửa đổi, bỗ sung khoản 5 Điều 73 như sau: “5. Chịu trách nhiệm tổ chức, triển khai các thủ tục theo quy định tại Nghị định này; tổ chức thanh tra, kiểm tra, giải quyết khiếu nại, tố cáo và xử lý hành vi vi pham phap luat trong lĩnh vực trang thiết bị y tế, lĩnh vực giá đối với trang thiết bị y tế trên địa bàn cấp tỉnh theo quy định của pháp luật.\"",
+     "khoan": 16,
+     "sha256_pdf": "f7b9a93f30ca830e69e179a04dbddb51da860bc3ddd2c0ffc1723748403effd7",
+     "van": "23746ce3434f37edefe671464553c4ce5491f0f2ed4a036db85d285989cefda1",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2023-nd-cp:d:1:k:17",
+     "dieu": 1,
+     "noi_dung": "17. Sửa dỗi, bỗ sung Điều 74 như sau: a) Sửa đổi điểm o khoản 3 Điều 74 như sau: “o) Thực hiện niêm yết giá, kê khai giá trang thiết bị y tế theo quy định của Nghị định này và quy định của pháp luật ve giá.” : b) Bồ sung khoản 5 Điều 74 như sau: “5 Trách nhiệm của tổ chức, cá nhân khi nộp hô sơ đê nghị thực hiện các | thủ tục quy định tại Nghị định nay: ¡ | a) Chiu trách nhiệm trước pháp luật về tính hợp pháp, chính xác của các giấy tờ, tài liệu đã nộp trong hồ sơ; b) Bảo đảm sự phù hợp, thống nhất về thông tin của trang thiết bị y tế giữa văn bản đề nghị và hồ sơ cấp phép lần đầu với các hồ sơ bổ sung theo yêu cầu của cơ quan có thâm quyên; 7 c) Bảo dam các giấy tờ, tài liệu của hồ sơ luôn còn hiệu lực trong suốt quá trình thực hiện; đ) Chịu trách nhiệm lưu giữ các giấy tờ, tài liệu trong hồ sơ đã nộp.”.",
+     "khoan": 17,
+     "sha256_pdf": "f7b9a93f30ca830e69e179a04dbddb51da860bc3ddd2c0ffc1723748403effd7",
+     "van": "72778045d555738266cc8018510378472709a389b60cd777bd8467b3829787f7",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
@@ -12677,24 +12790,27 @@
      "id": "vb:07-2023-nd-cp:d:1:k:18",
      "dieu": 1,
      "khoan": 18,
-     "noi_dung": "Bắt buộc áp dụng Hồ sơ kỹ thuật chung về trang thiết bị y tế theo quy định của ASEAN (**Common Submission Dossier Template - CSDT**) từ ngày **01/01/2024**.",
-     "van": "276bf67d8c232dd6314758518287dbd98619d7fbb4141faa7c35d29fd4443f01",
+     "noi_dung": "18. Sửa đỗi, bỗ sung Điều 76 như sau: “Điều 76. Điều khoản chuyén tiếp 1. Các hồ sơ đề nghị cấp số đăng ký lưu hành đã nộp theo quy định tại Nghị định số 36/2016/NĐ-CP ngày 15 tháng 5 năm 2016 của Chính phủ về quản lý trang thiết bị y tế đã được sửa đổi, bd sung bởi Nghị định số 169/2018/NĐ-CP và Nghị định số 03/2020/NĐ-CP (sau đây viết tắt là Nghị định số 36/2016/NĐ-CP) trước ngày 01 tháng 01 năm 2022 đến thời điểm Nghị định này có hiệu lực thi hành mà chưa được cấp số lưu hành được xử lý như sau: a) Đối với hồ sơ đăng ký lưu hành của trang thiết bị y tế thuộc loại B, Bộ Y tế hướng dẫn các doanh nghiệp đã nộp hồ sơ tiến hành rà soát để thực hiện việc công bố tiêu chuẩn áp dụng theo quy định tại Nghị định này mà không phải nộp lại phí thẩm định cấp phép lưu hành; b) Đối với hồ sơ đăng ký lưu hành của trang thiết bị y tế thuộc loại C, D nếu đáp ứng điều kiện quy định tại khoản 3 Điều 30 Nghị định này, Bộ Y tế tiến hành cấp số lưu hành theo thủ tục quy định tại Điều 32 Nghị định này; c) Được sử dụng kết quả phân loại trang thiết bị y tế do tổ chức đủ điều kiện phân loại trang thiết bị Ly tế công bố trước ngày Nghị định này có hiệu lực thi hành trong hồ sơ để nghị cấp số lưu hành. 2. Quy định về giá trị giấy phép nhập khẩu; quy định việc nhập khẩu trang thiết bị y tế không thuộc danh mục trang thiết bị y tế phải cấp giấy phép nhập khẩu: a) Giấy phép nhập khẩu đối với trang thiết bị y tế không phải là sinh phẩm chan đoán in vitro đã được cấp từ ngày 01 tháng 01 năm 2018 đến ngày 31 tháng 12 năm 2021 được tiếp tục sử dụng đến hết ngày 31 tháng 12 năm 2024;",
+     "sha256_pdf": "f7b9a93f30ca830e69e179a04dbddb51da860bc3ddd2c0ffc1723748403effd7",
+     "van": "34c2f3fc18180fdff999db5b42b3669a78ca8c0f76b767a5bb738eb61208a24a",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
     {
      "id": "vb:07-2023-nd-cp:d:2",
      "dieu": 2,
-     "noi_dung": "có hiệu lực thi hành kể từ ngày ký ban hành",
-     "van": "663849d1d3db5b597252738bb97dcb9101382b8cf8312c1ed9b48007afca679c",
+     "noi_dung": "Điều 2. Điều khoản thi hành Nghị định này có hiệu lực thi hành ké từ ngày ký ban hành.",
+     "sha256_pdf": "f7b9a93f30ca830e69e179a04dbddb51da860bc3ddd2c0ffc1723748403effd7",
+     "van": "c443ea647641162eb00aa2407fb43d826eb6cfc5e933300ae14580a40ceb4503",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
     {
      "id": "vb:07-2023-nd-cp:d:3",
      "dieu": 3,
-     "noi_dung": "Bộ trưởng Bộ Y tế có trách nhiệm hướng dẫn, tổ chức và kiểm tra việc thi hành; các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch UBND cấp tỉnh và các cơ quan, tổ chức, cá nhân liên quan chịu trách nhiệm thi hành.",
-     "van": "dadd88b0793ef522774bbff8c3302a951ad31753f4331df86eadebeb00d5060b",
+     "noi_dung": "Điều 3. Trách nhiệm tổ chức thực hiện 1. Bộ trưởng Bộ Y tế có trách nhiệm hướng dẫn, tổ chức và kiểm tra việc thi hành Nghị định này. 2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương Và các cơ quan, tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định nay! . Nol nhận: TM. CHÍNH PHU| - Ban Bi thư Trung ương Dang; 4 ˆ - Thủ tướng, các Phó Thủ tướng Chính phủ; KT. THU 1 UNG, - Cac bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ; - HDND, UBND các tỉnh, thành phố trực thuộc trung ương; - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bi thu; - Văn phòng Chủ tịch nước; - Hội đồng Dân tộc và các Ủy ban của Quốc hội; - Văn phòng Quốc hội; - Toà án nhân dân tối cao; - Viện kiểm sát nhân dân tối cao; - Kiểm toán nhà nước; x x ` - Ủy ban Giám sát tài chính Quốc gia; Trần Hồng Hà - Ngân hàng Chính sách xã hội; - Ngân hàng Phát triển Việt Nam; - Ủy ban trung ương Mặt trận Tổ quốc Việt Nam; - Cơ quan trung ương của các đoàn thé; - VPCP: BTCN, các PCN, Trợ lý TTg, TGD cổng TTĐT, các Vụ, Cục, đơn vị trực thuộc, Công báo; - Lưu: VT, KGVX (2). 449",
+     "sha256_pdf": "f7b9a93f30ca830e69e179a04dbddb51da860bc3ddd2c0ffc1723748403effd7",
+     "van": "12818d76a39ec95f780f155db375158a5f83538f5a291031f293646cf323099f",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -24314,8 +24430,9 @@
     {
      "id": "vb:108-2025-nd-cp:d:1",
      "dieu": 1,
-     "noi_dung": "Sửa đổi mức thuế suất thuế xuất khẩu đối với mặt hàng clanhke xi măng quy định tại Phụ lục I - Biểu thuế xuất khẩu theo Danh mục mặt hàng chịu thuế ban hành kèm theo Nghị định số 26/2023/NĐ-CP thành các mức thuế suất thuế xuất khẩu mới quy định tại Phụ lục ban hành kèm theo Nghị định này.",
-     "van": "86d2a2ae7d1d665e489811cce39e9bf479dec2fa23bacdfc58fcffa75de95907",
+     "noi_dung": "Điều 1. Sửa đối mức thuế suất thuế xuất khẩu đối với mặt hàng clanhke xi măng quy định tại Biểu thuế xuất khẩu theo Danh mục mặt hàng chịu thuế ban hành kèm theo Nghị định số 26/2023/NĐ-CP Sửa đổi mức thuế suất thuế xuất khẩu đối với mặt hàng clanhke xi mang quy định tại Phụ lục I - Biểu thuế xuất khâu theo Danh mục mặt hàng chịu thuế ban hành kèm theo Nghị định số 26/2023/NĐ-CP thành các mức thuế suất thuế xuất khẩu mới quy định tại Phụ lục ban hành kèm theo Nghị định này.",
+     "sha256_pdf": "bdb520df6d5dff9e4c43eb2e9fa0bcbf587e0bac1ef369af2d3f788ea46ce187",
+     "van": "462e11766527086da30c17bb6bba9c70f6327951541902d81e28d0db86117db4",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
@@ -36012,11 +36129,339 @@
      "lich_su_tac_dong": []
     },
     {
+     "id": "vb:120-2024-nd-cp:d:1:k:1",
+     "dieu": 1,
+     "noi_dung": "1. Sửa đổi, bd sung khoản 1 Điều 1 như sau: “1. Nghị định này quy định Hệ thống bảo đảm gỗ hợp pháp Việt Nam đối với hoạt động nhập khẩu, xuất khẩu gỗ; tiêu chí, thâm quyên, trình tự, thủ tục phân loại doanh nghiệp. trồng, khai thác và cung cấp gỗ rừng trồng, chế biến, nhập khẩu, xuất khẩu gõ; cấp giấy phép FLEGT.”",
+     "khoan": 1,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "eb3f64226a1b1feb4be9c4ab76f5f48870b7d089e54a007c2689faddc5fc4a4f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:1:k:2",
+     "dieu": 1,
+     "noi_dung": "2. Sửa déi, bd sung khoản 1, khoản 2 và khoản 7 Điều 3 như sau: “1. Gỗ hợp pháp là gỗ, sản phẩm gỗ (sau đây viết tắt là gỗ) được khai thác, nhập khẩu, vận chuyến, mua bán, chế biến, xuất khâu phù hợp với quy định của pháp luật Việt Nam; các quy định liên quan của Điều ước quôc tế mà Việt Nam là thành viên và pháp luật có liên quan của quốc gia, vùng lãnh thé nơi khai thác gỗ, trung chuyên và xuất khẩu gỗ vào Việt Nam. 2. Giấy phép FLEGT là văn bản do cơ quan quản lý nhà nước cấp theo đề nghị của tổ chức, cá nhân để xuất khẩu lô hàng gỗ sang Liên minh châu Âu (sau đây viết tắt là EU) theo các quy định tại Nghị định này, Hiệp định Đối tác tự nguyện giữa nước Cộng hòa xã hội chủ nghĩa Việt Nam và EU về thực thi Luật Lâm nghiệp, Quản trị rừng và Thương mại lâm sản (sau đây viết tắt là VPA/FLEGT) và các văn bản quy phạm pháp luật có liên quan. 7. Lô hàng go nhap khau, xuất khẩu là một số lượng gỖ nhất định được nhập khẩu, xuất khâu một lần cùng với hồ sơ nhập khẩu, xuất khâu.”. '",
+     "khoan": 2,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "bc69bd7540141ebf7200e208e90de4424ab3bf76a227b582b882bfc7ee9b58fc",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:1:k:3",
+     "dieu": 1,
+     "noi_dung": "3. Sửa đối, bỗ sung điểm c khoản 4 Điều 4 như sau: “c) Cung cấp hồ sơ, thực hiện kê khai nguồn gốc gỗ nhập khẩu theo quy định tại khoản 1 Điêu 7 của Nghị định này, chịu trách nhiệm về tính chính xác của ho sơ và thông tin kê khai.”.",
+     "khoan": 3,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "b89bda29e195807584d948c693925b320e76204d8f05a7d222849f1ce37ea1be",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:1:k:4",
+     "dieu": 1,
+     "noi_dung": "4. Sửa đổi, bỗ sung khoản 5 Điều 4 như sau: “5, Hồ sơ khi mua bán, chuyển giao quyền sở hữu gỗ có nguồn gốc nhập khẩu sau thông quan thực hiện theo quy định của Bộ trưởng Bộ Nong nghiép và Phát triển nông thôn về quan lý, truy xuất nguồn gốc lâm sản.”",
+     "khoan": 4,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "9ac7dbed6b4f174bbf9e2c40c5196e177d2d826d91d947ab2f2041d433d37ce9",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:1:k:5",
+     "dieu": 1,
+     "noi_dung": "5. Sửa đổi, bô sung Điều 5 như sau: “Điều 5. Danh sách quốc gia, vùng lãnh thé thuộc vùng dia lý tích cực 1. Quốc gia, vùng lãnh thổ thuộc vùng địa lý tích cực khi bảo đảm một trong các tiêu chí sau: a) Có hệ thống bảo đảm gỗ hợp pháp và cấp giấy phép FLEGT đang vận hành; b) Có quy định pháp luật quốc gia, vùng lãnh thé về trách nhiệm giải trình tính hợp pháp của gỗ cho toàn bộ chuỗi cung ứng từ quốc gia, vùng lãnh thổ nơi khai thác phù hợp với Hệ thống bảo đảm gỗ hợp pháp Việt Nam; c) Có chỉ số hiệu quả Chính phủ từ 0 trở lên theo xếp hạng gần nhất trước đó của Ngân hàng thế giới về chỉ số quản trị toàn câu (WGI); có hệ thống văn bản quy phạm pháp luật về thực thi CITES được xếp | loại I do Ban thư ký CITES công bố và đáp ứng một trong hai tiêu chí sau: Quốc gia, vùng lãnh thô có hệ thống chứng chỉ rừng quốc gia được Việt Nam công nhận đáp ứng tiêu chí 26 hợp pháp theo quy định tại Nghị định này hoặc quoc gia, vùng lãnh thé đã ký Điều ước quốc tế hoặc Thỏa thuận quốc tế với Việt Nam về gồ hợp pháp. 2. Quốc gia, vùng lãnh thô không thuộc vùng địa lý tích cực khi thuộc một trong các trường hợp sau: 8) Quốc gia, vùng lãnh thổ không đáp ứng tiêu chí quy định tại khoản 1 Điều này; b) Quốc gia, vùng lãnh thé đáp ứng tiêu chí quy định tại khoản 1 Điều này nhưng có bằng chứng khai thác, buôn bán gỗ bắt hợp pháp hoặc sử dụng tài liệu giả mạo theo quy định pháp luật của các quốc gia liên quan.",
+     "khoan": 5,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "430085313e652aab08c6359afb7523486112108cd081623595cd87264c76c006",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:1:k:6",
+     "dieu": 1,
+     "noi_dung": "6. Sửa đôi, bỗ sung Điêu 6 như sau: -À `» me “Điêu 6. Danh mục loài gỗ rủi ro 1. Gỗ thuộc Danh mục loài rủi ro nếu thuộc một trong các tiêu chí sau: a) Gỗ thuộc các Phụ lục của Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp (sau đây việt tắt là Phụ lục CITES); b) Gỗ thuộc Danh mục thực vật rừng, động vật rừng nguy cấp, quý, hiểm. Nhóm JA, Nhóm ITA; Danh mục các loài nguy cấp, quý, hiếm được ưu tiên bảo vệ theo quy định của pháp luật Việt Nam; c) Loài gỗ lần đầu nhập khẩu vào Việt Nam; d) Gỗ có nguy cơ bị đe doa tuyệt chủng tại quốc gia, vùng lãnh thổ khai thác hoặc gỗ khai thác, buôn bán trái phép hoặc gỗ do sử dụng tài liệu giả mạo để chứng nhận hợp pháp do Bộ Nông nghiệp và Phát triển nông thôn phối hợp với Bộ Công Thương, Bộ Tài nguyên và Môi trường, Bộ Ngoại giao, các bộ, ngành có liên quan và tô chức được quy định trong Điều ước quốc tế hoặc Thỏa thuận quốc tế mà Việt Nam là thành viên xác định và công khai. 2. Gỗ không thuộc loài rủi ro khi không thuộc các tiêu chí quy định tại khoản 1 Điều này. 3. Danh mục loài gỗ đã nhập khẩu vào Việt Nam bao gồm tên khoa học, tên thương mại tiêng Việt, tiêng Anh (nêu có) do Bộ Nông nghiệp và Phát triên nông thôn chủ trì, phôi hợp với Bộ Tài chính xác định; định kỳ trước ngày 31 tháng 12 hằng năm rà soát và công khai trên Cổng thông tin điện tử của Bộ Nông nghiệp va Phát trién nông thôn va trang thông tin điện tử: www.kiemlam.org.vn khi có thay đôi.”.",
+     "khoan": 6,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "13c0f1fa914a6d317d613a8dba22e259b2de8f94450935ff085067ba1ce7bb24",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:1:k:7",
+     "dieu": 1,
+     "noi_dung": "7. Sửa đối, bỗ sung Điều 7 như sau: “Điều 7. Hồ sơ gỗ nhập khẫu Khi làm thủ tục hải quan đối với lô hàng gỗ nhập khẩu, ngoài bộ hồ sơ hải quan theo quy định của pháp luật về Hải quan, chủ go nhập khâu phải xuất trình cho cơ quan Hải quan nơi đăng ký tờ khai các tài liệu sau: 1. Bản chính Bảng kê gỗ nhập khẩu do chủ gỗ lập theo Mẫu số 01 Phụ lục I ban hành kèm theo Nghị định này. 2. Một trong các tài liệu sau: a) Trường hợp gỗ thuộc Phụ luc CITES: Ban sao giấy phép CITES xuất khẩu hoặc tái xuất khâu do Cơ quan thầm quyền quản lý CITES nước xuất khẩu hoặc nước tái xuất khâu cấp; Bản chính hoặc bản điện tử giấy phép CITES nhập khâu do Cơ quan thâm quyền quản lý CITES Việt Nam cấp; b) Trường hợp gỗ nhập khẩu từ quốc gia, vùng lãnh thé đã ký kết Hiệp định gỗ hợp pháp với EU và đang vận hành hệ thống cấp phép FLEGT: Bản sao giấy phép FLEGT xuất khẩu do cơ quan có thâm quyền nước xuất khẩu cấp. 3. Trường hợp chủ gỗ xuất trình hồ sơ bằng bản giấy: Sau khi thực hiện xong thủ tục hải quan, cơ quan Hải quan trả lại hỗ sơ gỗ nhập khẩu cho chủ gỗ để lưu giữ theo quy định.”.",
+     "khoan": 7,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "779bffe0ef79834dc5ae8b2cfe569b038b1a07022d94cc428b682f3d90305e92",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:1:k:8",
+     "dieu": 1,
+     "noi_dung": "8. Sửa đôi, bố sung khoản 2 Điều 8 như sau: “2, Gỗ xuất khâu được quản lý theo loài gỗ, thị trường xuất khẩu và trên CƠ SỞ kết quả phân loại doanh nghiệp trồng, khai thác và cung cấp gỗ rừng trồng, chế biến, nhập khẩu, xuất khẩu gỗ.”. 9, Sửa d6i, bỗ sung khoản 1 Điều 9 như sau: “1, Đối tượng xác nhận: Lô hàng gỗ xuất khâu của chủ gỗ không phải là doanh nghiệp Nhóm I.”.",
+     "khoan": 8,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "1317f8cd4c9ce67cf4b5dbd40eddcd31454e72163423626e02bf07e405e6b87a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:1:k:10",
+     "dieu": 1,
+     "noi_dung": "10. Sửa đối, bố sung đoạn mở đầu Điều 10 như sau: “Khi làm thủ tục hải quan đối với lô hàng gỗ xuất khẩu, ngoài bộ hồ sơ hải quan theo quy định của pháp luật về Hải quan, chủ gỗ phải xuat trình cho cơ quan Hải quan nơi đăng ký tờ khai một trong các chứng từ sau:”. 11. Bố sung khoản 4 Điều 10 như sau: “4. Trường hợp chủ gỗ xuất trình hồ sơ bằng bản giấy: Sau khi thực hiện xong thủ tục hải quan, cơ quan Hải quan trả lại hô sơ gỗ xuất khâu cho chủ gỗ để lưu giữ theo quy định.”",
+     "khoan": 10,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "06f7cfe4c0b92f845567e14b74baa6af77f6f8c72fefc7c1ab050d535ec88f8d",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:1:k:12",
+     "dieu": 1,
+     "noi_dung": "12. Sửa đổi tên Chương III như sau: “Chương II PHÂN LOẠI DOANH NGHIỆP TRÒNG, KHAI THÁC VÀ CUNG CÁP GO RUNG TRÒNG, CHE BIEN, NHẬP KHẢU, XUẤT KHAU GO”.",
+     "khoan": 12,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "1fb0907a55a1b77695e268ffc92089965fb617b1d25556796cfabf6882773465",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:1:k:13",
+     "dieu": 1,
+     "noi_dung": "13. Sửa đôi, bố sung khoản 3 Điều 11 như sau: “3, Phân loại lần đầu được thực hiện khi doanh nghiệp đăng ký vào Hệ thống thông tin phân loại doanh nghiệp; phân loại các lần tiếp theo đối với doanh nghiệp Nhóm I là 02 năm 01 lần, doanh nghiệp Nhóm II là 01 năm 01 lần.”",
+     "khoan": 13,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "65ff171fd3ce661faaeddd9a61c34eab743cee8e7ee201454abb3c4804cfb3ca",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:1:k:14",
+     "dieu": 1,
+     "noi_dung": "14. Sửa đổi, bỗ sung điểm c khoản 1 Điều 12 như sau: “c) Tuân thủ chế độ báo cáo theo quy định tại khoản 5 Điều 27 Nghị định này và lưu giữ hô sơ gôc theo quy định của pháp luật;”",
+     "khoan": 14,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "7cf684aefe2719af781b3bcb1424a5cc90621ad8734e61fad5d12bfb29c8a5fe",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:1:k:15",
+     "dieu": 1,
+     "noi_dung": "15. Sửa đổi, bé sung khoản 2 Điều 12 như sau: “2. Doanh nghiệp Nhóm II là doanh nghiệp thuộc đối tượng tham gia phân loại doanh nghiệp nhưng chưa đáp ứng được một trong các tiêu chí quy định tại khoản 1 Điêu nay.”. _ 16. Sửa đổi, bd sung khoản 1 Điều 13 như sau: “1, Đối tượng: Doanh nghiệp trồng, khai thác và cung cấp gỗ rừng trồng, chê biên, nhập khẩu, xuât khâu gô.\".",
+     "khoan": 15,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "80f18feef8e067f84b47c0fd46e0a0ba1b3ee5e76eedad953a765eaa315ecb55",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:1:k:17",
+     "dieu": 1,
+     "noi_dung": "17. Sửa đổi, bỗ sung khoản 3, khoản 4 Điều 13 như sau: “3. Trình tự thực hiện: a) Doanh nghiệp đăng ký vào Hệ thống thông tin phân loại doanh nghiệp tự kê khai theo Mẫu số 08 Phụ lục I ban hành kèm theo Nghị định này. Trường hợp doanh nghiệp không ứng dụng được Hệ thống thông tin phân loại doanh nghiệp thì gửi trực tiếp hoặc qua dịch vụ bưu chính công ích hoặc bưu điện Bảng kê khai phân loại doanh nghiệp theo Mẫu số 08 Phụ lục I ban hành kèm theo Nghị định này tới cơ quan tiếp nhận. Cơ quan tiếp nhận có trách nhiệm nhập thông tin vào Hệ thống thông tin phân loại doanh nghiệp; b) Trong thời hạn 01 ngày làm việc ké từ ngày nhận được thông tin kê khai của doanh nghiệp theo quy định tại điểm a khoản này, Hệ thống thông tin phân loại doanh nghiệp của cơ quan tiệp nhận căn cứ các tiêu chí quy định tại khoản 1 Điều 12 Nghị định này tự động phân loại doanh nghiệp Nhóm I. Trường hợp có nghi ngờ những thông tin do doanh nghiệp tự kê khai hoặc nghi ngờ doanh nghiệp sử dụng tài liệu giả mạo cần xác minh làm rõ thì trong thời hạn 03 ngày làm việc ké từ ngày Hệ thống thông tin phân loại doanh ¡nghiệp tự động phân loại doanh nghiệp Nhóm I, cơ quan tiếp nhận thông báo bằng văn bản cho doanh nghiệp đăng ký phân loại doanh nghiệp, trong đó nêu rõ thời gian, nội dung cần xác minh. Trong thời hạn 05 ngày làm việc kế từ ngày thông báo, cơ quan tiếp nhận phối hợp với cơ quan có liên quan tổ chức xác minh làm rõ tính chính xác của thông tin tự kê khai của doanh nghiệp và thông báo kết quả xác minh cho doanh nghiệp đó biết;",
+     "khoan": 17,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "989fe8214323d415ffff4050e48cd84e3bb9557fa09ed64b0a35018e8e5390ac",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:1:k:18",
+     "dieu": 1,
+     "noi_dung": "18. Bd sung khoản 4a Điều 13 như sau: “4a. Doanh nghiệp Nhóm I chịu trách nhiệm kê khai hồ sơ phân loại lại trước 30 ngày tính đên ngày hệt hạn công nhận doanh nghiệp Nhóm I theo quy định tại khoản 3 Điêu 11 Nghị định nay.”.",
+     "khoan": 18,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "60ce1a1cdeced1774df3b9c336ac4af3dca8102e2e637fb3fc4986c77f9ae4bc",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:1:k:19",
+     "dieu": 1,
+     "noi_dung": "19. Sửa đổi, bd sung khoản 1 Điều 14 như sau: “1, Giấy phép FLEGT được cấp cho một lô hàng gỗ hợp pháp có mã HS thuộc Bảng mã số HS đối với danh mục hàng hóa thuộc thẩm quyền quản lý nhà nước của Bộ Nông nghiệp và Phát triển nông thôn, của một chủ gỗ xuất khẩu đến cửa khẩu nhập khẩu đầu tiên vào thị trường EU.”.",
+     "khoan": 19,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "9b90a899aa1c2ffce673eef31c11cbec0d5c78a88d8f083e1041e9fb8a6f0eee",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:1:k:20",
+     "dieu": 1,
+     "noi_dung": "20. Sửa đôi, bd sung khoản 2 Điều 15 như sau: “2. Giấy phép FLEGT không được có bất kỳ sự tây xóa hoặc sửa đổi riào trừ trường hợp gia hạn, cap thay thê, cap lại giây phép FLEGT do Cơ quan được Bộ Nông nghiệp và Phát triển nông thôn giao thực hién.”.",
+     "khoan": 20,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "3fc72eecf27612481927d2f4dbd7ee2a8b30dcb4bc4640c5c362d4d27f8abe1b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:1:k:21",
+     "dieu": 1,
+     "noi_dung": "21. Sửa đổi, bd sung khoản 1, khoản 2 Điều 16 như sau: “1, Đối tượng cấp giấy phép FLEGT: Gỗ hợp pháp có mã HS thuộc Bảng mã sô HS đôi với danh mục hang hóa thuộc thâm quyên quản ly nhà nước của Bộ Nông nghiệp và Phát triển nông thôn xuất khẩu vào thị trường EU, trừ trường hợp go thuộc đôi tượng phải cap giây phép CITES. 2. Cơ quan cấp giấy phép FLEGT: Cơ quan được Bộ Nông nghiệp và Phát triên nông thôn giao thực hiện (sau đây việt tat là Cơ quan cap phép).”.",
+     "khoan": 21,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "c570cbfe70409df2cf5a05b3cf921817f64f5b712c1046b3c1011c8bdc488781",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:1:k:22",
+     "dieu": 1,
+     "noi_dung": "22. Sửa đôi, bd sung Điều 27 như sau: oA z oA * ek A 4 z “Điều 27. Trách nhiệm của cơ quan Kiếm lâm, Cơ quan cap phép, cơ ae ` 2 rs z z A la TT quan Hải quan và của to chức, cá nhân có liên quan 1. Cơ quan Kiểm lâm trung ương: a) Xây dựng và quản lý, vận hành Hệ thống thông tin phân loại doanh nghiệp, áp dụng các biện pháp chuyên môn, nghiệp vụ kỹ thuật cần thiết để bảo mật thông tin, đữ liệu trên Hệ thống thông tin phân loại doanh nghiệp, bảo đảm việc chia sẻ thông tin, dữ liệu chính xác, kịp thời, hiệu quả cho các cơ quan, tổ chức, cá nhân có liên quan; kiểm tra, giám sát quá trình phân loại doanh nghiệp, sự tuân thủ pháp luật về sản xuất, chế biến gỗ trên toàn quốc; công bố kết quả phân loại doanh nghiệp; tham mưu cho Bộ Nông nghiệp và Phát triển nông thôn công bố các thông tin theo quy định tại Nghị định này; b) Phối hợp với cơ quan Hải quan kiểm tra, truy xuất nguồn gốc gỗ nhập khâu, xuat khâu. 2. Cơ quan cấp phép: a) Quản lý việc cấp, gia hạn, thu hồi, cấp lại, cấp thay thế giấy phép FLEGT theo quy định của Nghị định này; b) Quản lý cơ sở dữ liệu về hồ sơ đề nghị cấp giấy phép, bao gồm việc cấp và từ chối cấp giấy phép FLEGT; c) Cung cấp thông tin để làm rõ các vấn đề liên quan đến cấp giấy phép FLEGT theo đề nghị của các cơ quan có thâm quyển tại quốc gia, vùng lãnh thé nhập khẩu gỗ khi có nghi ngờ về tính xác thực và hợp pháp của giây phép. 3. Cơ quan Kiểm lâm cấp tỉnh hoặc Sở Nông nghiệp và Phát triển nông thôn các tỉnh, thành phố trực thuộc trung ương nơi không có cơ quan Kiểm lâm cấp tỉnh:",
+     "khoan": 22,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "9a4ec9ff67ddc20e9a143f1d56f97436c6fe24a3a28297f90e4c3792fe31a81c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:1:k:23",
+     "dieu": 1,
+     "noi_dung": "23. Bổ sung khoản 6 Điều 28 như sau: “6. Trường hợp văn bản quy phạm pháp luật được viện dẫn tại Nghị định này được sửa đối, bô sung, thay thé thì áp dụng theo văn bản sửa đổi, bé sung, thay thế đó.”.",
+     "khoan": 23,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "0d2dd57e9564f0ca7fd8ef4744580fd592aabf53b2d573edc236c6c4585a3763",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:2:k:1",
+     "dieu": 2,
+     "noi_dung": "1. Thay thế cụm từ “Quốc gia thuộc vùng địa lý” bằng cụm từ “Quốc gia, vùng lãnh thổ thuộc vùng địa lý” tại khoản 11 Điều 3, khoản 3 Điều 4 Nghị định số 102/2020/NĐ-CP ngày 01 tháng 9 năm 2020 của Chính phủ quy định Hệ thống bảo đảm gỗ hợp pháp Việt Nam (sau đây viết tắt là Nghị định số 102/2020/NĐ-CP). 2. Thay thé cụm từ “loại gỗ” bằng cụm từ “loài gỗ” tại khoản 3 và điểm b khoản 4 Điêu 4, diém c khoản 6 Điêu 9 và Mau sô 10 Phụ luc I ban hành kèm theo Nghị định sô 102/2020/NĐ-CP.",
+     "khoan": 1,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "799ad13df319a2fbf796068707a78ff5a10f8e38eafe68d78b055dc79fa775c4",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:2:k:3",
+     "dieu": 2,
+     "noi_dung": "3. Thay thế cụm từ “môi trường mạng” bằng cụm từ “môi trường điện tử” tại tên Điều 21 và khoản 1 Điều 21 Nghị định sô 102/2020/NĐ-CP. 10",
+     "khoan": 3,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "07566040fa3f6cf09ad17b386ebc51e53fcfc3052aa05703ebfbdd3081f9cb79",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:2:k:4",
+     "dieu": 2,
+     "noi_dung": "4. Thay thế Mẫu số 01 Phụ lục I ban hành kèm theo Nghị định số 102/2020/NĐ-CP bằng Mẫu số 01 Phụ lục I ban hành kèm theo Nghị định này.",
+     "khoan": 4,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "35524307fcc5ab0e28794b1166f749b43ab2b739bd513cf7706adabb5220ad6f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:2:k:5",
+     "dieu": 2,
+     "noi_dung": "5. Thay thế Mẫu số 04 Phụ lục I ban hành kèm theo Nghị định số 102/2020/NĐ-CP bằng Mẫu số 04 Phụ lục I ban hành kèm theo Nghị định này.",
+     "khoan": 5,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "a9b50d9e480f6a45b0f6e8e95cab2cc6337dfeaaa1da612f589a0abedd656c04",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:2:k:6",
+     "dieu": 2,
+     "noi_dung": "6. Thay thế Mẫu số 05 Phụ lục I ban hành kèm theo Nghị định số 102/2020/NĐ-CP bằng Mẫu số 05 Phụ lục I ban hành kèm theo Nghị định này.",
+     "khoan": 6,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "8f87c00673e212419fbd3eb158bbfe7281ab68d4bd47131a86071b74d0824afd",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:2:k:7",
+     "dieu": 2,
+     "noi_dung": "7. Thay thế Mẫu số 06 Phụ lục I ban hành kèm theo Nghị định số 102/2020/NĐ-CP bằng Mẫu số 06 Phụ lục I ban hành kèm theo Nghị định này.",
+     "khoan": 7,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "616994bd560305b898ec452f7591b70a7eca4309438270fd55e6d5510fb9f8c0",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:2:k:8",
+     "dieu": 2,
+     "noi_dung": "8. Thay thế Mẫu số 08 Phụ lục I ban hành kèm theo Nghị định số 102/2020/NĐ-CP bang Mẫu số 08 Phụ lục I ban hành kèm theo Nghị định này.",
+     "khoan": 8,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "884c29c3c4b5bcab9b6dff1696af8c9ca4ff888104564dac6606a9f1137eb7a4",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:2:k:9",
+     "dieu": 2,
+     "noi_dung": "9. Thay thế Mẫu số 14 Phụ lục I ban hành kèm theo Nghị định số 102/2020/NĐ-CP bằng Mẫu số 14 Phụ lục I ban hành kèm theo Nghị định này.",
+     "khoan": 9,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "a7973c26de7523e9a2eaa24664637db47aaec18046680d602f3fbc69b62b0983",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:2:k:10",
+     "dieu": 2,
+     "noi_dung": "10. Thay thế Phụ lục II ban hành kèm theo Nghị định số 102/2020/NĐ- CP bằng Phụ lục II ban hành kèm theo Nghị định này.",
+     "khoan": 10,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "35a4c1e606df88a1d2c0a24a31615924212202db3507c973cf3bd669f16ef016",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:2:k:11",
+     "dieu": 2,
+     "noi_dung": "11. Bãi bỏ khoản 4 và khoản 5 Điều 28 Nghị định số 102/2020/NĐ-CP.",
+     "khoan": 11,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "011321ef9cc131ae50ad896238324a705cddbd07a682f6714ccebf046a846b4d",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:2:k:12",
+     "dieu": 2,
+     "noi_dung": "12. Bãi bỏ Mẫu số 02, Mẫu số 03 Phụ lục I và Phụ lục III ban hành kèm theo Nghị định sô 102/2020/NĐ-CP.",
+     "khoan": 12,
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "c367d6f322647097080f2af204c60dfae5c10f709eecd4e933fdc78fa2f079a5",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Trách nhiệm tổ chức thực hiện 1. Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn tổ chức thực hiện Nghị định này. 2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương và các cơ quan, tô chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.",
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "ef435400a5a59a015f0d95c369a649640fa5fae962232c37a8d8f826efedb6e1",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2024-nd-cp:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Quy định chuyền tiếp Doanh nghiệp chế biến và xuất khâu gỗ đã nộp hồ sơ đăng ký phân loại doanh nghiệp trước ngày Nghị định này có hiệu lực thi hành thì tiếp tục thực hiện phân loại doanh nghiệp theo quy định tại Nghị định số 102/2020/NĐ-CP ngày 01 tháng 9 năm 2020 của Chính phủ quy định Hệ thống bảo đảm gỗ hợp pháp Việt Nam.",
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "196a8158c9d73b8be6c4aa8585ebc72ac3bd1c7450b6209c39f608400964b39f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
      "id": "vb:120-2024-nd-cp:d:5",
      "dieu": 5,
-     "noi_dung": "Có hiệu lực từ ngày 15-11-2024; quy định phân loại đối với đối tượng ngoài doanh nghiệp chế biến và xuất khẩu gỗ có hiệu lực sau 18 tháng.",
-     "sha256_pdf": "a0b99b467b12986a9cb737b32124c90a509daef17a9a63449ed370fdfb1101a6",
-     "van": "8ddd269de7ec260086e6cc2e22c3462030f5bdf808cc9fafb593ea74a6d46805",
+     "noi_dung": "Điều 5. Điều khoản thi hành 1. Nghị định này có hiệu lực thi hành từ ngày 15 tháng 11 năm 2024. 1] 2. Quy định phân loại doanh nghiệp đối với đối tượng ngoài doanh nghiệp chế biến và xuất khẩu gỗ tại Nghị định này có hiệu lực thi hành sau 18 tháng ké từ ngày Nghị định này có hiệu lực thi hành.",
+     "sha256_pdf": "be4da0218b5368790a9f60259ae533384fd4cc550c7f1933408e12253d5b09aa",
+     "van": "dd75ca0bce1c3b737fe3a91f99201b218f7a3380c63e5442c217cdb03a0d0421",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -73256,20 +73701,47 @@
    "lop_du_lieu": "LUAT",
    "dieu_khoan": [
     {
+     "id": "vb:18-2024-tt-bct:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định về danh mục phế liệu tạm ngừng kinh doanh tạm nhập, tái xuât, chuyên khẩu.",
+     "sha256_pdf": "38699bf975471815356555ed76ce5ab5015787284d430cb3ba233a7db5a5760d",
+     "van": "1c6bd6500c09aa9d0fa40db538354d75978512386ed208a62b31c3560574b257",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:18-2024-tt-bct:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Đối tượng áp dụng ae Thuong nhân tham gia hoạt động kinh doanh tam nhập, tái xuất, chuyên khâu hàng hóa. _2. Các tô chức, cơ quan quản lý hoạt động kinh doanh tạm nhập, tái xuất, chuyên khâu hàng hóa. 3. Các cơ quan, tô chức, cá nhân khác có liên quan đến hoạt động kinh doanh tạm nhập, tái xuất, chuyển khẩu hàng hóa.",
+     "sha256_pdf": "38699bf975471815356555ed76ce5ab5015787284d430cb3ba233a7db5a5760d",
+     "van": "e9f66b4d4474fd5fb74efac84b9f687e7ad3ef97fd784c5b4f79739c8f3a8dc4",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
      "id": "vb:18-2024-tt-bct:d:3",
      "dieu": 3,
-     "noi_dung": "Ban hành Danh mục phế liệu tạm ngừng kinh doanh tạm nhập, tái xuất, chuyển khẩu tại Phụ lục kèm theo; không áp dụng cho chuyển khẩu vận chuyển thẳng không qua cửa khẩu Việt Nam.",
-     "sha256_pdf": "4111149d79c3c0cf8fd28f347a599841529c22b339f63898e3d88db595c5d896",
-     "van": "384f4cd86f0783f7a1b64136125f37e9476208fddad3910a7e5e965fe1ce642d",
+     "noi_dung": "Điều 3. Danh mục phế liệu tạm ngừng kinh doanh tạm nhập tái xuất, chuyến khau _ 1. Danh mục phế liệu tạm ngừng kinh doanh tạm nhập, tái xuất, chuyển khâu tại Phụ lục kèm theo Thông tư này. 2. Danh mục phế liệu quy định tại khoản 1 Điều này không áp dung đối với trường hợp kinh doanh chuyên khẩu theo hình thức hàng hóa được vận chuyên thăng từ nước xuất khẩu đến nước nhập khâu, không qua cửa khẩu Việt Nam. THƯ VIEN PHAP LUAT* Tek +84-28-3930 3279 * www.ThuVienPhapLuat.vn oA A a eA",
+     "sha256_pdf": "38699bf975471815356555ed76ce5ab5015787284d430cb3ba233a7db5a5760d",
+     "van": "ca6713b9c535a14e138b69280ac2f23ff2581d6a55e5fd47d1cfa3c6cc06cddf",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:18-2024-tt-bct:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Tổ chức thực hiện I. Trường hợp các văn bản viện dẫn tại Thông tư này được sửa đôi, bố Lễ sung hoặc thay thé thì thực hiện theo văn bản sửa đổi, bé sung hoặc thay thé đó. 2. Trong quá trình thực hiện Thông tư này, nếu phát sinh vướng mắc, thương nhân, cơ quan, tổ chức, cá nhân có liên quan phản ánh bằng văn bản về Cục Xuất nhập khâu - Bộ Công Thương dé xử lý.",
+     "sha256_pdf": "38699bf975471815356555ed76ce5ab5015787284d430cb3ba233a7db5a5760d",
+     "van": "b7159a7995073fc53112404b0db92adc6bf6ef05226987535bd01da41f727e6f",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
     {
      "id": "vb:18-2024-tt-bct:d:5",
      "dieu": 5,
-     "noi_dung": "Thông tư có hiệu lực từ ngày 01-01-2025 đến hết ngày 31-12-2029.",
-     "sha256_pdf": "4111149d79c3c0cf8fd28f347a599841529c22b339f63898e3d88db595c5d896",
-     "van": "6d0fc940f59a09647e6495fa15227499272678a81efab471676c1e95c4d3e10a",
+     "noi_dung": "Điều 5. Điều khoản thi hành Thông tư này có hiệu lực thi hành ké từ ngày 01 tháng 01 năm 2025 đến hết ngày 31 tháng 12 năm 2029./,",
+     "sha256_pdf": "38699bf975471815356555ed76ce5ab5015787284d430cb3ba233a7db5a5760d",
+     "van": "6d663f5614485df8a9b4962e5554cbdcdb901331f8b0da9069bbb3a68a3f6a90",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -78006,8 +78478,9 @@
     {
      "id": "vb:21-2025-nd-cp:d:1",
      "dieu": 1,
-     "noi_dung": "“Điều 9. Thuế suất thuế nhập khẩu ưu đãi đối với nguyên liệu, vật tư, linh kiện để sản xuất, gia công (lắp ráp) các sản phẩm công nghiệp hỗ trợ ưu tiên phát triển cho ngành sản xuất, lắp ráp ô tô đến ngày 31 tháng 12 năm 2027 (gọi tắt là Chương trình ưu đãi thuế công nghiệp hỗ trợ ô tô) 1. Quy định thuế suất thuế nhập khẩu ưu đãi 0% đối với nguyên liệu, vật tư, linh kiện trong nước chưa sản xuất được để sản xuất, gia công (lắp ráp) các sản phẩm hỗ trợ ưu tiên phát triển cho ngành sản xuất, lắp ráp ô tô (gọi tắt là sản phẩm công nghiệp hỗ trợ ô tô) đến ngày 31 tháng 12 năm 2027 như sau: a) Tại thời điểm đăng ký tờ khai hải quan, người khai hải quan thực hiện kê khai, tính thuế đối với nguyên liệu, vật tư, linh kiện nhập khẩu theo mức thuế suất thuế nhập khẩu thông thường hoặc mức thuế suất thuế nhập khẩu ưu đãi hoặc mức thuế suất thuế nhập khẩu ưu đãi đặc biệt theo quy định, chưa áp dụng mức thuế suất 0%. b) Việc áp dụng mức thuế suất thuế nhập khẩu ưu đãi 0% đối với nguyên liệu, vật tư, linh kiện của Chương trình ưu đãi thuế công nghiệp hỗ trợ ô tô thực hiện theo quy định tại khoản 2, khoản 3, khoản 4, khoản 5, khoản 6, khoản 7, khoản 8 Điều này.”.",
-     "van": "6bb54041cc97211da5e81b93f808b5fc4782fe6ea3dcfab8175155239766e0fd",
+     "noi_dung": "Điều 1. Sửa déi tên Điều 9 và khoản 1 Điều 9 Nghị định số 26/2023/NĐ-CP ngày 31 tháng 5 năm 2023 của Chính phủ về Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hon hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan như sau: «Điều 9. Thuế suất thuế nhập khau ưu đãi đối với nguyên liệu, vật tư, linh kiện dé sản xuất, gia công (lắp ráp) các sản phẩm công nghiệp hỗ trợ ưu tiên phát triển cho ngành san xuất, lắp ráp ô tô đến ngày 31 tháng 12 năm 2027 (gọi tắt là Chương trình ưu đãi thuế công nghiệp hỗ trợ ô tô) 1. Quy định thuế suất thuế nhập khẩu ưu đãi 0% đối với nguyên liệu, vật tư, linh kiện trong nước chưa sản xuất được để sản xuất, gia công (lắp ráp) các sản phẩm hỗ trợ ưu tiên phát triển cho ngành sản xuất, lắp ráp ô tô (gọi tắt là sản phẩm công nghiệp hỗ trợ ô tô) đến ngày 31 tháng 12 năm 2027 như sau: a) Tại thời điểm đăng ký tờ khai hải quan, người khai hải quan thực hiện' kê khai, tính thuế đối với nguyên liệu, vật tư, linh kiện nhập khẩu theo mức thuế suất thuế nhập khẩu thông thường hoặc mức thuế suất thuế nhập khẩu ưu đãi hoặc mức thuế suất thuế nhập khẩu ưu đãi đặc biệt theo quy định, chưa áp dụng mức thuế suất 0%. b) Việc áp dụng mức thuế suất thuế nhập khẩu ưu đãi 0% đối với nguyên liệu, vật tư, linh kiện của Chương trình ưu đãi thuế công nghiệp hỗ trợ ô tô thực hiện theo quy định tại khoản 2, khoản 3, khoản 4, khoản 5, khoản 6, khoản 7, khoản 8 Điều nay.”.",
+     "sha256_pdf": "fd7d24faabf817e6e7f24843b9b50b6c344cc0762f38c22972f8391ffd9387c9",
+     "van": "7f0a0cd9625c39739e40a2d3c747e4b3652dd2ea9f5fa2707f5d8eac172c6b6a",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
@@ -86584,8 +87057,9 @@
     {
      "id": "vb:260-2025-nd-cp:d:1",
      "dieu": 1,
-     "noi_dung": "Sửa đổi mức thuế suất thuế xuất khẩu đối với một số mặt hàng thuộc nhóm 71.13, 71.14 và 71.15 quy định tại Phụ lục I - Biểu thuế xuất khẩu theo Danh mục mặt hàng chịu thuế ban hành kèm theo Nghị định số 26/2023/NĐ-CP ngày 31 tháng 5 năm 2023 của Chính phủ về Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan thành các mức thuế suất thuế xuất khẩu mới quy định tại Phụ lục ban hành kèm theo Nghị định này.",
-     "van": "5fe13dae264facacceece925c97d07b528f69cc7bcaf8d8ca8d7267a3b8d5105",
+     "noi_dung": "Điều 1. Sửa đối mức thuế suất thuế xuất khẩu đối với một số mặt hàng quy định tại Phụ lục I ban hành kèm theo Nghị định sỐ 26/2023/ND- cP ngay 31 tháng 5 năm 2023 của Chính phủ về Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Đanh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan Sửa đổi mức thuế suất thuế xuất khẩu đối với một số mặt hàng thuộc nhóm 71.13, 71.14 và 71.15 quy định tai Phụ lục I - Biểu thuế xuất khẩu theo Danh mục mặt hàng chịu thuế ban hành kèm theo Nghị định số 26/2023/NĐ-CP ngày 31 tháng 5 năm 2023 của Chính phủ về Biểu thuế xuất khẩu, Biểu thuế nhập khâu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan thành các mức thuế suất thuế xuất khẩu mới quy định tại Phụ lục ban hành kèm theo Nghị định này.",
+     "sha256_pdf": "9f46cebbee0eb92dcfcd9ff5c01bffccae7c05b65ba4ae58c7b73e986c06b2ac",
+     "van": "02df330c1217c659bdf6ef31e9528f1efbb3b2e0d2476b6ae70b66a368258fe6",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
@@ -94454,9 +94928,9 @@
     {
      "id": "vb:31-2026-tt-bct:d:1",
      "dieu": 1,
-     "noi_dung": "Điều 1. Phạm vi điều chỉnh 1. Thông tư này quy định về truy xuất nguồn gốc đối với sản phẩm, hàng hóa có mức độ rủi ro cao thuộc phạm vi quản lý của Bộ Công Thương. 2. Sản phẩm, hàng hóa lưu thông trên thị trường không thuộc phạm vi điều chỉnh của khoản 1 Điều này do thương nhân tự nguyện thực hiện truy xuất nguồn gốc theo quy định của Thông tư này.",
-     "trang_pdf": 1,
-     "van": "24a6a0febb5e805909e7f1b1e13dca525b925de6eda918aff5ea3f5448331ad6",
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh 1. Thông tư này quy định về truy xuất nguồn gốc đối với sản phẩm, hàng hóa có mức độ rủi ro cao thuộc phạm vi quản lý của Bộ Công Thương. 2. Sản phẩm, hàng hóa lưu thông trên thị trường không thuộc phạm vi điều chỉnh của khoản 1 Điều này do thương nhân tự nguyện thực hiện truy xuất nguồn gốc theo quy định của Thông tư này. w⁄",
+     "sha256_pdf": "c4777e3446d6cad77afff2db9f3eba0e12106aa0a6923fd01980473d210bc43e",
+     "van": "9976d3c8185b341f0b42e1a0408dffdebae2b4bc514b5a218159370693e1eb1f",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
@@ -94472,54 +94946,117 @@
     {
      "id": "vb:31-2026-tt-bct:d:3",
      "dieu": 3,
-     "noi_dung": "Điều 3. Giải thích từ ngữ Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau: 1. Hàng hóa lưu thông trên thị trường là sản pham, hàng hóa được đưa ra thị trường để thực hiện các hoạt động trưng bày, khuyến mại, vận chuyên, bảo quản, lưu giữ và mua bán, bao gồm cả việc mua bán trên nền tảng số phục vụ giao dịch điện tử;",
-     "trang_pdf": 2,
-     "van": "235a6fdc86ca32e74efc522e691458488ec8e50802bf35efddfa46165c222f37",
+     "noi_dung": "Điều 3. Giải thích từ ngữ Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau: 1. Hàng hóa lưu thông trên thị trường là sản pham, hàng hóa được đưa ra thị trường để thực hiện các hoạt động trưng bày, khuyến mại, vận chuyên, bảo quản, lưu giữ và mua bán, bao gồm cả việc mua bán trên nền tảng số phục vụ giao dịch điện tử; không bao gồm hàng hóa đang trong quá trình vận chuyển từ cửa khẩu về kho lưu giữ đầu tiên và lưu giữ tại kho này đối với hàng nhập khẩu, cũng như hàng hóa xuất khẩu quay trở lại từ cửa khẩu về kho lưu giữ. 2. Mã định danh sản phẩm là mã sé hoặc mã ký hiệu duy nhất được tạo lập trên cơ sở thông tin do thương nhân cung cấp, gắn với một hoặc một nhóm sản phẩm cụ thể, nhằm nhận diện và xác thực thông tin về sản phẩm, phục vụ quản trị và vận hành Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương. 3. Giao diện kết nói dữ liệu ung dung (Application Programming Interface — API) là tập hợp các quy tắc và chuẩn kỹ thuật cho phép các hệ thống phần mềm khác nhau trao đổi dữ liệu tự động, bảo đảm tính chính xác, toàn vẹn và an toàn của dữ liệu trong quá trình kết nối. 4. Hệ thống truy xuất nguôn sóc hàng hóa của Bộ Công Thương là hệ thống bao gồm hoạt động định danh kiểu loại, lô hoặc một đơn vị sản phẩm, hàng hóa, thu thập, lưu trữ và chia sẻ thông tin về sản phẩm, hàng hóa theo thời gian, địa điểm nhằm quản lý thông tin về chất lượng và an toàn của sản phẩm, hàng hóa, do Bộ Công Thương xây dựng và vận hành.",
+     "sha256_pdf": "c4777e3446d6cad77afff2db9f3eba0e12106aa0a6923fd01980473d210bc43e",
+     "van": "4fb0b50aab3e4dece9700c5eee4b8665e160d7bafb1d3a2b278920d0545af4e9",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
     {
      "id": "vb:31-2026-tt-bct:d:4",
      "dieu": 4,
-     "noi_dung": "Điều 4. Nguyên tắc áp dụng 1. Việc truy xuất nguồn gốc sản phẩm, hàng hóa được thực hiện theo các nguyên tac sau: a) Bắt buộc áp dụng đối với sản pham, hàng hóa có mức độ rủi ro cao thuộc phạm vi quản lý của Bộ Công Thương theo quy định tại khoản 1 Điều 1 Thông tư này. b) Khuyến khích áp dụng đối với các sản phẩm, hàng hóa khác do thương nhân tự nguyện thực hiện truy xuất nguồn gốc.",
-     "trang_pdf": 2,
-     "van": "e818638aad21fada95c28b88ca70597c5692c393a7b99fa4609ed430dd9d12f0",
+     "noi_dung": "Điều 4. Nguyên tắc áp dụng 1. Việc truy xuất nguồn gốc sản phẩm, hàng hóa được thực hiện theo các nguyên tac sau: a) Bắt buộc áp dụng đối với sản pham, hàng hóa có mức độ rủi ro cao thuộc phạm vi quản lý của Bộ Công Thương theo quy định tại khoản 1 Điều 1 Thông tư này. b) Khuyến khích áp dụng đối với các sản phẩm, hàng hóa khác do thương nhân tự nguyện thực hiện truy xuất nguồn gốc. 2. Thương nhân sản xuất, kinh doanh, nhập khẩu sản phẩm, hàng hóa theo quy định tại Điều 1 lựa chọn khai báo trên Hệ thống truy xuất nguồn gốc hàng w 3 hóa của Bộ Công Thương hoặc xây dựng hệ thống truy. xuất nguồn gốc nội bộ theo quy định tại Điều 9 Thông tư này. Hệ thông truy xuất nguồn gốc nội bộ của thương nhân phải kết nối với Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương. 3. Bảo đảm các quy định về bảo mật thông tin, an ninh mạng trong quá trình thực hiện truy xuât nguồn gốc sản phâm, hàng hóa và kết nôi, chia sẻ giữa các bên. Chương II TRUY XUAT NGUÒN GOC SAN PHAM, HÀNG HOA",
+     "sha256_pdf": "c4777e3446d6cad77afff2db9f3eba0e12106aa0a6923fd01980473d210bc43e",
+     "van": "1a17b21f45decdd9cb0e27c52027153991c8c4e1fbc327dbbc7f407977419bff",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:31-2026-tt-bct:d:5",
+     "dieu": 5,
+     "noi_dung": "Điều 5. Yêu cầu đối với việc định danh san phẩm 1. Thương nhân khi thực hiện khai báo định danh sản phẩm có trách nhiệm khai báo tối thiểu các thông tin sau đây: a) Tên doanh nghiệp; b) Giấy chứng nhận đăng ký doanh nghiệp hoặc giấy tờ pháp lý tương đương; c) Tên và hình ảnh sản phẩm, hàng hóa do doanh nghiệp sở hữu; d) Văn bằng bảo hộ quyền sở hữu công nghiệp của hàng hóa hoặc hồ sơ, tài liệu chứng minh quyền sở hữu hợp pháp đối với hàng hóa theo quy định của pháp luật về sở hữu trí tuệ (nếu có); đ) Chữ ký số của doanh nghiệp. 2. Việc định danh sản phẩm được thực hiện theo quy định khoản 1 Điều 18 Thông tư này. od A À Ae rie aA £Ẩ A L$ 2 Ả ` lệ",
+     "sha256_pdf": "c4777e3446d6cad77afff2db9f3eba0e12106aa0a6923fd01980473d210bc43e",
+     "van": "a1219f4df541d6ae7953b5703ca06f25c58014b99b6ac7378cb937a63f8b7703",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
     {
      "id": "vb:31-2026-tt-bct:d:6",
      "dieu": 6,
-     "noi_dung": "Điều 6. Yêu cau đôi với việc truy xuât nguôn goc sản phẩm, hàng hóa 1. Thương nhân khi thực hiện khai báo truy xuất nguồn gốc sản phẩm, hàng hóa lưu thông trong nước có trách nhiệm khai báo tôi thiêu các thông tin sau đây: a) Tên sản pham, hàng hóa; b) Xuất xứ sản phẩm, hàng hóa; c) Hình ảnh sản phẩm, hàng hóa; d) Tên đơn vị sản xuất, kinh doanh; đ) Địa chỉ đơn vị sản xuất, kinh doanh; e) Mã truy xuất nguồn gốc (nếu có);",
-     "trang_pdf": 3,
-     "van": "45471ae420f2625f91a8576451cf0ac219e7c20ae7bb5d8878660004f0687c96",
+     "noi_dung": "Điều 6. Yêu cau đôi với việc truy xuât nguôn goc sản phẩm, hàng hóa 1. Thương nhân khi thực hiện khai báo truy xuất nguồn gốc sản phẩm, hàng hóa lưu thông trong nước có trách nhiệm khai báo tôi thiêu các thông tin sau đây: a) Tên sản pham, hàng hóa; b) Xuất xứ sản phẩm, hàng hóa; c) Hình ảnh sản phẩm, hàng hóa; d) Tên đơn vị sản xuất, kinh doanh; đ) Địa chỉ đơn vị sản xuất, kinh doanh; e) Mã truy xuất nguồn gốc (nếu có); g) Các sự kiện theo dõi trọng yếu và thời gian diễn ra sự kiện trong chuỗi cung ứng theo tiêu chuẩn quốc gia TCVN 12850 hoặc tiêu chuẩn về truy xuất nguồn gốc toàn cầu của GS1 (GS1 Global Traceability Standard); 4/ 4 h) Thương hiệu, nhãn hiệu, sô lô/mẻ hoặc sô sé-ri sản phâm, hàng hóa (nêu có); 1) Hạn sử dụng của sản phâm, hàng hóa (nêu có); k) Các tiêu chuẩn quốc gia, quy chuan kỹ thuật quốc gia, tiêu chuẩn quốc tế, tiêu chuẩn khu vực, tiêu chuẩn cơ sở được áp dụng. 2. Đối với hàng hóa nhập khẩu, ngoài các thông tin quy định tại khoản 1 Điều này, thương nhân phải khai báo thêm các thông tin sau đây: a) Tên, địa chỉ, mã số thuế của đơn vị nhập khẩu; b) Thông tin về nhà phân phối chính thức tại Việt Nam (nếu có). 3. Sản phẩm, hàng hóa được khai báo truy xuất trên Hệ thống truy xuất nội bộ của thương nhân và/hoặc cập nhật thông tin trên Hệ thông truy xuât nguôn gôc hàng hóa của Bộ Công Thương trước khi đưa vào lưu thông trên thị trường. 4. Việc truy xuất nguồn gốc sản phẩm, hàng hóa được thực hiện theo quy định tại khoản 2 Điêu 18 Thông tu này.",
+     "sha256_pdf": "c4777e3446d6cad77afff2db9f3eba0e12106aa0a6923fd01980473d210bc43e",
+     "van": "1677aecd7fbebdc2d320070dc730767dd08abd1cd76fd437e2e9972a658daa3e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:31-2026-tt-bct:d:7",
+     "dieu": 7,
+     "noi_dung": "Điều 7. Quyền tiếp cận thông tin của người tiêu dùng 1. Người tiêu dùng được tra cứu, tiếp cận miễn phí các ‘thong tin co ban vé sản phẩm, hang hóa thông qua Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương, bao gôm: a) Tên sản phâm, hàng hóa; b) Xuất xứ sản phẩm, hàng hóa; c) Hình ảnh sản phẩm, hàng hóa; d) Tên đơn vị sản xuất, kinh doanh; đ) Địa chỉ đơn vị sản xuất, kinh doanh; e) Thương hiệu, nhãn hiệu, số lô/mẻ hoặc số sê-ri của sản phẩm, hàng hóa (nêu có); ø) Hạn sử dụng của sản phẩm, hàng hóa (nếu có). 2. Người tiêu dùng có quyền phản ánh về tính xác thực của thông tin hiển thị trên hệ thông đến Bộ Công Thương hoặc cơ quan có thâm quyền theo quy định của pháp luật vê bảo vệ quyên lợi người tiêu dùng.",
+     "sha256_pdf": "c4777e3446d6cad77afff2db9f3eba0e12106aa0a6923fd01980473d210bc43e",
+     "van": "1d0ed28fe2a4df150e05e1125ea7a96fff3a393ac9da47004a68bb85e2d3258e",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
     {
      "id": "vb:31-2026-tt-bct:d:8",
      "dieu": 8,
-     "noi_dung": "Điều 8. Quy định lưu trữ hồ sơ, dữ liệu truy xuất nguồn gốc 1. Dữ liệu truy xuất phải được lưu giữ trong thời hạn tối thiêu 12 tháng đối với hàng hóa có hạn sử dụng, tính từ thời diém hang hóa hét hạn sử dụng; và 60 tháng đối với hàng hóa không có hạn sử dụng.",
-     "trang_pdf": 4,
-     "van": "56fb780c1973ce94c92bab645895ca8df403399eda6988243ed8d0798dcf3ddd",
+     "noi_dung": "Điều 8. Quy định lưu trữ hồ sơ, dữ liệu truy xuất nguồn gốc 1. Dữ liệu truy xuất phải được lưu giữ trong thời hạn tối thiêu 12 tháng đối với hàng hóa có hạn sử dụng, tính từ thời diém hang hóa hét hạn sử dụng; và 60 tháng đối với hàng hóa không có hạn sử dụng. = 2. Dữ liệu lưu giữ trong hệ thống truy xuất nguồn gốc nội bộ của thương nhân phải được kết nối, chia sẻ với Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương, bảo đảm tính toàn vẹn, có cơ chế kiểm soát thay đôi và ghi nhận lịch sử cập nhật, sẵn sàng cung cấp cho cơ quan có thâm quyền khi được yêu cau. 3. Hồ so, dữ liệu truy xuất nguồn góc phải được lưu trữ bang phương tiện điện tử, đảm bảo an toàn, bảo mật, toàn vẹn dữ liệu và phải dễ dàng truy cập, trích xuất khi có yêu cầu của cơ quan nhà nước có thẩm quyền hoặc khi cần thực hiện truy xuất.",
+     "sha256_pdf": "c4777e3446d6cad77afff2db9f3eba0e12106aa0a6923fd01980473d210bc43e",
+     "van": "bb4d926606b9e1fa5a0b04fc06cc32572842d946e0fa3b12d7040ab51b6db620",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
     {
      "id": "vb:31-2026-tt-bct:d:9",
      "dieu": 9,
-     "noi_dung": "Điều 9. Yêu cầu đối với hệ thống truy xuất nguồn gốc nội bộ của thương nhân 1. Hệ thống truy xuất nguồn góc nội bộ của thương nhân phải đảm bảo quy định tại Điều 23 Nghị định số 37/2026/NĐ-CP ngày 23 tháng 01 năm 2026 của Chính phủ. 2. Hệ thống truy xuất nguồn gốc nội bộ của thương nhân phải có khả năng kết nối, chia sẻ dữ liệu với Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương qua Giao diện kêt nôi dữ liệu ứng dụng API.",
-     "trang_pdf": 5,
-     "van": "c535fb3f44360aaa9433899ea4720849eea42ef92f0c2e6cd0440a68c214ffd2",
+     "noi_dung": "Điều 9. Yêu cầu đối với hệ thống truy xuất nguồn gốc nội bộ của thương nhân 1. Hệ thống truy xuất nguồn góc nội bộ của thương nhân phải đảm bảo quy định tại Điều 23 Nghị định số 37/2026/NĐ-CP ngày 23 tháng 01 năm 2026 của Chính phủ. 2. Hệ thống truy xuất nguồn gốc nội bộ của thương nhân phải có khả năng kết nối, chia sẻ dữ liệu với Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương qua Giao diện kêt nôi dữ liệu ứng dụng API. 3. Yêu cầu bảo mật và toàn vẹn dữ liệu: Hệ thông truy xuất nguồn gốc nội bộ phải lưu giữ và truyén dữ liệu theo cách thức bảo đảm an toàn, không bị thay đôi, sai lệch; có cơ chê ghi nhận nhật ky đê phục vụ kiêm tra, truy vét. 4. Khả năng truy xuất và cung cấp dữ liệu: Thương nhân phải bảo đảm hệ thống có thể truy xuất và cung cấp dữ liệu trong thời gian 24 tiếng ké từ khi có yêu cầu của Bộ Công Thương hoặc cơ quan quản lý nhà nước có thâm quyền. Hình thức cung cấp dữ liệu được quy định tại văn bản yêu cầu của Bộ Công Thương hoặc cơ quan quản lý nhà nước có thâm quyên. Chương III HỆ THÓNG TRUY XUÁT NGUÒN GÓC HÀNG HÓA CUA BO CÔNG THƯƠNG",
+     "sha256_pdf": "c4777e3446d6cad77afff2db9f3eba0e12106aa0a6923fd01980473d210bc43e",
+     "van": "75d6dc57c0a1b986ab2e47076e7e8aa49dd339fa4858cf76bea18cb879a086e8",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
     {
      "id": "vb:31-2026-tt-bct:d:10",
      "dieu": 10,
-     "noi_dung": "Điều 10. Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương 1. Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương được vận hành tập trung tại địa chỉ https://verigoods.vn. Hệ thống thực hiện việc tiếp nhận, ghi nhận, lưu trữ và quản lý dữ liệu truy xuất nguồn gốc sản phẩm, hàng hóa do thương nhân cập nhật; đồng thời tạo lập mã phục vụ hiền thị, tra cứu và liên kết dữ liệu.",
-     "trang_pdf": 5,
-     "van": "a930fb6fc6bf2752e31d9a74be0de5d38b48a69b8eb29fc0fb5c62cc2b1ac08c",
+     "noi_dung": "Điều 10. Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương 1. Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương được vận hành tập trung tại địa chỉ https://verigoods.vn. Hệ thống thực hiện việc tiếp nhận, ghi nhận, lưu trữ và quản lý dữ liệu truy xuất nguồn gốc sản phẩm, hàng hóa do thương nhân cập nhật; đồng thời tạo lập mã phục vụ hiền thị, tra cứu và liên kết dữ liệu. 6 2. Thương nhân thực hiện việc tạo lập tài khoản và cập nhật thông tin trên Hệ thống theo các tính năng, trường dữ liệu và hướng dẫn kỹ thuật do Hệ thống cung cấp. 3. Bộ Công Thương quan lý, vận hành Hệ thống: thực hiện kiểm tra trong quá trình vận hành Hệ thống đối với tính đầy đủ và sự phù hợp về mặt kỹ thuật của dữ liệu được ghi nhận; tạm dừng hiệu lực mã truy xuất trên Hệ thống theo quy định tại Điều 11 của Thông tư này. 4. Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương bảo đảm khả năng kết nôi và chia sẻ dữ liệu với Công thông tin truy xuât nguôn gôc sản phâm, hàng hóa quốc gia.",
+     "sha256_pdf": "c4777e3446d6cad77afff2db9f3eba0e12106aa0a6923fd01980473d210bc43e",
+     "van": "246e104d446c887fb990bfc0fcfc4827d7e805f43173ef6e068b8e0cd7e81597",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:31-2026-tt-bct:d:11",
+     "dieu": 11,
+     "noi_dung": "Điều 11. Quản lý và sử dụng mã định danh, mã truy xuất nguồn gốc 1. Thương nhân chịu trách nhiệm quản lý, sử dụng mã đúng mục đích và gan mã trên vật mang dữ liệu theo quy định tại Điều 12 của Thông tư này. 2. Khi phát hiện dâu hiệu vi phạm, rủi ro mât an toàn hoặc có yêu câu băng văn bản của cơ quan nhà nước có thâm quyên, Bộ Công Thương thực hiện việc rà soát thông tin trên Hệ thông. Trường hợp dấu hiệu vi phạm phát sinh từ phản ánh của tổ chức, cá nhân, Bộ Công Thương thông báo dé thương nhân có ý kiến giải trình, làm rõ trong thời hạn 24 tiếng, trừ trường hợp cần áp dụng ngay biện pháp tạm dừng hiển thị thông tin truy xuất nguồn gốc dé phòng ngừa rủi ro, bảo vệ quyền lợi người tiêu dùng hoặc theo yêu cầu của cơ quan có thẩm quyên. Việc tạm dừng hiển thị thông tin truy xuất nguồn gốc được thực hiện trên Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương và được khôi phục sau khi có kết luận của cơ quan có thẩm quyền. 3. Bộ Công Thương thực hiện hủy xác nhận hiển thị thông tin truy xuất nguồn gốc trên Hệ thông trong các trường hợp sau đây: a) Thương nhân cung cấp thông tin truy xuất nguồn gốc không chính xác, không trung thực hoặc có hành vi làm sai lệch bản chất thông tin về sản phẩm, hàng hóa; b) Không duy trì, cập nhật day đủ, liên tục đữ liệu truy xuất nguồn gốc theo quy định của Thông tư này; c) Có kết luận của cơ quan nhà nước có thâm quyền về hành vi vi pham phap luật liên quan đến sản phẩm, hàng hóa gắn với thông tin truy xuất nguồn gốc; d) Không thực hiện hoặc thực hiện không đầy đủ yêu cầu khắc phục vi phạm trong thời hạn do Bộ Công Thương thông báo. ;",
+     "sha256_pdf": "c4777e3446d6cad77afff2db9f3eba0e12106aa0a6923fd01980473d210bc43e",
+     "van": "671d02a00a8283f3432969fea75be554d946be38c0f8a08ffa72f9ac07465856",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:31-2026-tt-bct:d:12",
+     "dieu": 12,
+     "noi_dung": "Điều 12. Quy định về vật mang dữ liệu 1. Mã định danh sản phẩm, mã truy xuất nguồn gốc được in hoặc gắn lên vật mang dữ liệu truy xuất nguồn góc và thể hiện trực tiếp trên hàng hóa hoặc bao bì hàng hóa thông qua việc dan, in, đính, đúc, chạm, khắc hoặc các hình thức phù hợp khác. 2. Việc sử dụng vật mang dữ liệu phải bảo đảm phù hợp tiêu chuẩn quốc gia TCVN 13275:2020 Truy xuất nguồn gốc - Định dạng vật mang dữ liệu. 3. Thương nhân được lựa chọn hình thức thể hiện vật mang dữ liệu phù hợp với đặc tính hàng hóa, nhưng phải bảo đảm khả năng nhận diện và tra cứu thông tin truy xuất nguồn gốc. Chương IV TỎ CHỨC THỰC HIỆN Điều i Trach nhiệm của thương nhân thuộc đối tượng thực hiện truy xuất nguồn gốc sản phẩm, hàng hóa 1. Thương nhân được lựa chọn một trong các phương thức sau dé thực hiện truy xuất nguồn gốc sản phẩm, hàng hóa: a) Xây dựng và vận hành Hệ thống truy xuất nguồn gốc nội bộ, bảo đảm đáp ú ứng các yêu cầu theo quy định, thực hiện kết nối, chia sẻ dữ liệu với Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thuong; b) Cập nhật, khai báo thông tin truy xuất nguồn gốc sản phẩm, hàng hóa trên Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương theo hướng dẫn kỹ thuật do Hệ thống cung cấp. 2. Thiết lập, duy trì và vận hành Hệ thông truy xuất nguồn gốc nội bộ đối với các sản phẩm, hàng hóa do mình sản xuất, kinh doanh, nhập khẩu bảo đảm yêu cầu theo quy định tại Điều 9 Thông tư này. 3. Thực hiện khai báo, cập nhật thông tin lên Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương; đảm bảo việc kết nói, chia sẻ dữ liệu hai chiều với Hệ thống truy xuất nguồn gốc hàng hóa của Bộ Công Thương. 4. Chịu trách nhiệm trước pháp luật về các thông tin truy xuất nguồn gốc sản phẩm, hàng hóa được quy định tại Thông tư này.",
+     "sha256_pdf": "c4777e3446d6cad77afff2db9f3eba0e12106aa0a6923fd01980473d210bc43e",
+     "van": "701ab831db54a766eb805bfd7fb2cd690320ef3758491db1007d43811dc7acf9",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:31-2026-tt-bct:d:14",
+     "dieu": 14,
+     "noi_dung": "Điều 14. Chính sách khuyến khích áp dụng truy xuất nguồn gốc sản phẩm, hàng hóa 1. Thương nhân thực hiện truy xuất nguồn gốc sản phẩm, hàng hóa trên cơ sở tự nguyện theo quy định của Thông tư này được hưởng các chính sách khuyến khích sau đây: a) Được gắn tích xanh hiền thị việc tự nguyện áp dụng truy xuất nguồn gốc, được su dụng tích xanh trên san phẩm, bao bì, tài liệu giới thiệu sản phẩm và trên các nền tảng thương mại điện tử, trong thời hạn tích xanh còn hiệu lực. Tích xanh được hiền thị gắn với thông tin truy xuất nguồn gốc; không thay thế các chứng nhận chất lượng, chứng nhận hợp chuẩn, hợp quy hoặc xác nhận sản phâm, hàng hóa theo quy định của pháp luật; tích xanh không được hiền thi khi thông tin truy xuất nguồn gốc không đáp ứng các yêu cầu theo quy định. b) Được ưu tiên hỗ trợ kỹ thuật, hướng dẫn liên quan đến việc kết nối với Hệ thong truy xuất nguồn gốc hàng hóa của Bộ Công Thương. c) Được tuyên truyền, quảng bá về việc áp dụng truy xuất nguồn gốc trên các phương tiện thông tin đại chúng hoặc trong hoạt động giới thiệu, quảng bá sản phẩm, hàng hóa do Bộ Công Thương tô chức. 2. Bộ Công Thương xây dựng và triển khai Chương trình hỗ trợ thương nhân trong việc thực hiện truy xuất nguồn gốc sản phẩm, hàng hóa. ⁄ 9",
+     "sha256_pdf": "c4777e3446d6cad77afff2db9f3eba0e12106aa0a6923fd01980473d210bc43e",
+     "van": "4f30d52a9b4dd77781b88d58facb530de918aa3c1c015a4785e70e28f93bedda",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:31-2026-tt-bct:d:15",
+     "dieu": 15,
+     "noi_dung": "Điều 15. Trách nhiệm của các đơn vị thuộc Bộ Công Thương 1. Cục Quản lý và Phát triển thị trường trong nước a) Tổ chức hướng dẫn, triển khai, kiểm tra việc thực hiện Thông tư này; b) Chủ trì xây dựng, quản lý, vận hành và phát triển Hệ thống truy xuất nguôn gôc hàng hóa của Bộ Công Thương đảm bảo liên thông, đông bộ dữ liệu với Công thông tin truy xuât nguôn gôc sản pham, hang hóa Quoc gia; c) Tổ chức hướng dẫn, hỗ trợ thương nhân và các đơn vị liên quan trong việc sử dụng Hệ thông truy xuât nguôn gôc hàng hóa của Bộ Công Thương; d) Tổ chức tuyên truyền, phổ biến pháp luật, nâng cao nhận thức của tổ chức, cá nhân sản xuât, kinh doanh và người tiêu dùng về truy xuât nguôn gôc sản phâm, hàng hóa; đ) Tổng hợp, đánh giá tình hình thực hiện công tác truy xuất nguồn gốc sản phâm, hàng hóa thuộc phạm vi điêu chỉnh của Thông tư; e) Chủ trì, phối hợp với các đơn vị có liên quan trong việc thực hiện kiểm tra, giám sát và xử lý vi phạm liên quan đên truy xuât nguôn gôc sản phâm, hàng hóa theo quy định của pháp luật; g) Chủ trì, tổ chức nghiên cứu, đề xuất xây dựng và triển khai các chương trình, đê án, nhiệm vụ liên quan đên truy xuât nguôn gôc sản phâm, hàng hóa phục vụ công tác quản lý nhà nước trong phạm vi ngành Công Thương. 2. Các đơn vị thuộc Bộ a) Phối hợp với Cục Quản lý và Phát triển thị trường trong nước hướng dẫn và tô chức thực hiện các quy định về truy xuât nguôn gôc hàng hóa đôi với các sản phâm, hàng hóa thuộc phạm vi quản lý của Bộ Công Thương; b) Phối hợp với Cục Quản lý và Phát triển thị trường trong nước tô chức kiêm tra, giám sát việc tuân thủ quy định vê truy xuât nguôn gôc, phát hiện và xử lý hoặc kiên nghị xử lý theo quy định của pháp luật.",
+     "sha256_pdf": "c4777e3446d6cad77afff2db9f3eba0e12106aa0a6923fd01980473d210bc43e",
+     "van": "0967ebe86564a4352c790567c73666709901b9c1e49c6097ffe893c70922b880",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:31-2026-tt-bct:d:16",
+     "dieu": 16,
+     "noi_dung": "Điều 16. Trách nhiệm của Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương 1. Tổ chức triển khai thực hiện Thông tư này và các văn bản hướng dẫn liên quan tại địa phương. 2. Hướng dẫn, tuyên truyền, phô biến pháp luật cho các tô chức, cá nhân sản xuất, kinh doanh trên địa bàn về truy xuất nguồn gốc hàng hóa. Hỗ trợ cung cấp thông tin, hướng dẫn doanh nghiệp trong quá trình thực hiện truy xuất nguôn gôc sản phâm, hàng hóa (nêu có). 3. Chỉ đạo các lực lượng chức năng trên địa bàn kiểm tra, giám sát và xử lý vi phạm liên quan đên truy xuât nguôn gôc hàng hóa theo quy định của pháp luật. uv 10 Chương V ĐIÊU KHOẢN THỊ HÀNH",
+     "sha256_pdf": "c4777e3446d6cad77afff2db9f3eba0e12106aa0a6923fd01980473d210bc43e",
+     "van": "8e4fe113084b1758cd989a567e5ad36e67be837852fd6526012358a462a9f14d",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
@@ -94535,9 +95072,9 @@
     {
      "id": "vb:31-2026-tt-bct:d:18",
      "dieu": 18,
-     "noi_dung": "Điều 18. Lộ trình áp dụng 1. Giai đoạn 1: Định danh sản pham Từ ngày Thông tu có hiệu lực, thương nhân thực hiện đăng ký tài khoản, nhận mã định danh sản phẩm và xác thực thông tin đối với sản phẩm. 2. Giai đoạn 2: Truy xuất nguồn gốc sản phẩm, hàng hóa Từ ngày 01 tháng 01 năm 2027, thương nhân thực hiện đầy đủ việc truy xuất nguồn gốc trước khi đưa sản phẩm, hàng hóa vào lưu thông trên thị trường.",
-     "trang_pdf": 10,
-     "van": "a1e0cf67c60076c99213e6723c580ee47fffbf6ab685e4553dda4ff6d92d4de8",
+     "noi_dung": "Điều 18. Lộ trình áp dụng 1. Giai đoạn 1: Định danh sản pham Từ ngày Thông tu có hiệu lực, thương nhân thực hiện đăng ký tài khoản, nhận mã định danh sản phẩm và xác thực thông tin đối với sản phẩm. 2. Giai đoạn 2: Truy xuất nguồn gốc sản phẩm, hàng hóa Từ ngày 01 tháng 01 năm 2027, thương nhân thực hiện đầy đủ việc truy xuất nguồn gốc trước khi đưa sản phẩm, hàng hóa vào lưu thông trên thị trường. 3. Thương nhân thành lập mới hoặc bắt đầu sản xuất, kinh doanh sau ngày 01 tháng 01 năm 2027 phải thực hiện đầy đủ quy định về truy xuất nguồn gốc theo Thông tư này ngay khi bắt đầu hoạt động.",
+     "sha256_pdf": "c4777e3446d6cad77afff2db9f3eba0e12106aa0a6923fd01980473d210bc43e",
+     "van": "c78cba3829b3bd471e207c2dcebfafd067bf7a2402a16c69621143271a5449db",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
@@ -139904,32 +140441,36 @@
     {
      "id": "vb:56-2026-nd-cp:d:1",
      "dieu": 1,
-     "noi_dung": "Nghị định này quy định thuế suất thuế nhập khẩu ưu đãi đặc biệt và điều kiện hưởng thuế suất thuế nhập khẩu ưu đãi đặc biệt theo Bản Thỏa thuận thúc đẩy thương mại song phương giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Campuchia giai đoạn 2025 - 2026 (sau đây viết tắt là Bản Thỏa thuận Việt Nam - Campuchia giai đoạn 2025 - 2026).",
-     "van": "28acc1a83f62cf6c8a335ed87cfc0215d412642a1a7ba7b85aae068b651e1efb",
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh Nghị định này quy định thuế suất thuế nhập khẩu ưu đãi đặc biệt và điều kiện hưởng thuế suất thuế nhập khẩu ưu đãi đặc biệt theo Bản Thỏa thuận thức day thương mại song phương giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Campuchia giai đoạn 2025 - 2026 (sau đây viết tắt là Bản Thỏa thuận Việt Nam - Campuchia giai đoạn 2025 - 2026).",
+     "sha256_pdf": "77b5d8b462817537702cbdc9ebb10a4afd7cfd8820f7f0a01ac97e224be73b0a",
+     "van": "375073855f90e453fab4aaf15be1ef88ba3b78e1468bba400c64807baae584f5",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
     {
      "id": "vb:56-2026-nd-cp:d:2",
      "dieu": 2,
-     "noi_dung": "1. Người nộp thuế theo quy định của Luật Thuế xuất khẩu, thuế nhập khẩu. 2. Cơ quan hải quan, công chức hải quan. 3. Tổ chức, cá nhân có quyền và nghĩa vụ liên quan đến hàng hóa nhập khẩu có xuất xứ từ Vương quốc Campuchia.",
-     "van": "5479561c6b9d89e26bdfb9dc7e0508520efaab462ce8bf4513133cb6b5f0b178",
+     "noi_dung": "Điều 2. Đối tượng áp dụng 1. Người nộp thuế theo quy định của Luật Thuế xuất khẩu, thuế nhập khẩu. 2. Cơ quan hải quan, công chức hải quan. 3. Lô chức, cá nhân có quyên và nghĩa vụ liên quan đến hàng hóa nhậ khâu có xuât xứ từ Vương quôc Campuchia. ke) i",
+     "sha256_pdf": "77b5d8b462817537702cbdc9ebb10a4afd7cfd8820f7f0a01ac97e224be73b0a",
+     "van": "53f3b75a097c60e932a303bf4094c3d1f38f920e77c6d40a25294ac71c12a836",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
     {
      "id": "vb:56-2026-nd-cp:d:3",
      "dieu": 3,
-     "noi_dung": "Ban hành kèm theo Nghị định này: 1. Phụ lục I - Biểu thuế nhập khẩu ưu đãi đặc biệt của Việt Nam để thực hiện Bản Thỏa thuận Việt Nam - Campuchia giai đoạn 2025 - 2026. 2. Phụ lục II - Danh mục hàng hóa nhập khẩu theo hạn ngạch thuế quan của Việt Nam để thực hiện Bản Thỏa thuận Việt Nam - Campuchia giai đoạn 2025 - 2026. 3. Phụ lục III - Danh mục các cặp cửa khẩu được phép thông quan các mặt hàng hưởng thuế suất thuế nhập khẩu ưu đãi đặc biệt theo Bản Thỏa thuận Việt Nam - Campuchia giai đoạn 2025 - 2026.",
-     "van": "561f473427a9a3fb1595c2b838f6733c025b50cd35ac03751a836aceb6ed4318",
+     "noi_dung": "Điều 3. Biểu thuế nhập khẩu ưu đãi đặc biệt; Danh mục hàng hó nhập khau theo hạn ngạch thuế quan và Danh mục các cặp cửa kha được phép thông quan 3 E Ban hành kèm theo Nghị định này: 1. Phụ lục I - Biểu thuế nhập khẩu ưu đãi đặc biệt của Việt Nam để thực hiện Bản Thỏa thuận Việt Nam - Campuchia giai đoạn 2025 - 2026. 2. Phụ lục II - Danh mục hàng hóa nhập khẩu theo hạn ngạch thuế quan của Việt Nam dé thực hiện Bản Thỏa thuận Việt Nam - Campuchia giai đoạn 2025 - 2026. | 3. Phụ lục IH - Danh mục các cặp cửa khâu được phép thông quan các mặt hàng hưởng thuế suất thuế nhập khẩu ưu đãi đặc biệt theo Bản Thỏa thuận Việt Nam - Campuchia giai đoạn 2025 - 2026.",
+     "sha256_pdf": "77b5d8b462817537702cbdc9ebb10a4afd7cfd8820f7f0a01ac97e224be73b0a",
+     "van": "fbc4ad6327356cf7463c56fec8ca028070a9c459e03aee865b0ed451a6aff8e1",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
     {
      "id": "vb:56-2026-nd-cp:d:4",
      "dieu": 4,
-     "noi_dung": "Hàng hóa nhập khẩu được áp dụng thuế suất thuế nhập khẩu ưu đãi đặc biệt của Việt Nam để thực hiện Bản Thỏa thuận Việt Nam - Campuchia giai đoạn 2025 - 2026 phải đáp ứng đủ các điều kiện sau: 1. Thuộc Biểu thuế nhập khẩu ưu đãi đặc biệt để thực hiện Bản Thỏa thuận Việt Nam - Campuchia giai đoạn 2025 - 2026 tại Phụ lục I ban hành kèm theo Nghị định này. 2. Có Giấy chứng nhận xuất xứ hàng hóa mẫu S (C/O form S) do cơ quan có thẩm quyền của Vương quốc Campuchia cấp. 3. Thông quan qua các cặp cửa khẩu quy định tại Phụ lục III ban hành kèm theo Nghị định này.",
-     "van": "3815af8ef5e2c32d387944192beff629b22fbae9000a7c2ca3d9b0a99915d793",
+     "noi_dung": "Điều 4. Điều kiện áp dụng thuế suất thuế nhập khẩu wu đãi đặc biệt Hàng hóa nhập khẩu được áp dụng thuế suất thuế nhập khẩu ưu đãi đặc biệt của Việt Nam để thực hiện Bản Thỏa thuận Việt Nam - Campuchia giai đoạn 2025 - 2026 phải đáp ứng đủ các điều kiện sau: 1. Thuộc Biểu thuế nhập khẩu ưu đãi đặc biệt để thực hiện Bản Thỏa thuận Việt Nam - Campuchia giai đoạn 2025 - 2026 tại Phụ lục I ban hành kèm theo Nghị định này. 2. Có Giấy chứng nhận xuất xứ hàng hóa mẫu S (C/O form S) do cơ quan có thâm quyền của Vương quốc Campuchia cấp. 3. Thông quan qua các cặp cửa khẩu quy định tại Phụ lục II ban hành kèm theo Nghị định này.",
+     "sha256_pdf": "77b5d8b462817537702cbdc9ebb10a4afd7cfd8820f7f0a01ac97e224be73b0a",
+     "van": "c5864d660ae611d869a93649fc71a1bb77f52e930b82f4bf7eea136a452efa2c",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
@@ -139990,8 +140531,9 @@
     {
      "id": "vb:56-2026-nd-cp:d:7",
      "dieu": 7,
-     "noi_dung": "Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương và các tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này.",
-     "van": "74d5c74237ea39230477b1fb973e5c77a6ba43e5b5d31562bd6cd59f030cb63a",
+     "noi_dung": "Điều 7. Trách nhiệm thi hành Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phô trực thuộc trung ương và các tô chức, cá nhân liên quan chịu trách nhiệm thi hành Nghị định này.",
+     "sha256_pdf": "77b5d8b462817537702cbdc9ebb10a4afd7cfd8820f7f0a01ac97e224be73b0a",
+     "van": "2f922bb6b6fbd26244c2972b0c1e9d502f8a372705a989c357b8fa13a5f0eac3",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -141907,27 +142449,108 @@
     {
      "id": "vb:60-2023-nd-cp:d:1",
      "dieu": 1,
-     "noi_dung": "Quy định việc kiểm tra, chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường ô tô nhập khẩu và linh kiện nhập khẩu theo Hiệp định EVFTA và Hiệp định UKVFTA.",
-     "sha256_pdf": "b80811ee27ff611bbe79562809973b469abb97dd4a1c8946104517750b300e42",
-     "van": "020394ae36caba5b7a6f88e7008739d9de62fcbd0f1afdbcb06c099d80e46daa",
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh Nghị định này quy định về việc kiểm tra, chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường ô tô nhập khẩu và linh kiện nhập khẩu của các Hiệp định mà Việt Nam là thành viên, đồng thời thuộc đanh mục sản phẩm, hàng hóa có khả năng gây mắt an toàn thuộc trách nhiệm quản lý nhà nước của Bộ Giao thông vận tải. Các Hiệp định gồm: 1. Hiệp định thương mại tự do giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Liên minh châu Âu (sau đây viết tắt là Hiệp định EVETA). 2. Hiệp định T hương mại tự do giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Liên hiệp Vương quéc Anh và Bắc Ai-Len (sau đây viết tắt là Hiệp định UKVFTA).",
+     "sha256_pdf": "040578f348c7e2aea17fe447beb9c5255ea0a555ec95981e2eb361f9dc7710a7",
+     "van": "d86a865abc5bbdbe3198da3c8dfb978ba8f037d050a632fdf8d2bfeee1cf513a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:60-2023-nd-cp:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Đối tượng áp dụng 1, Nghị định này áp dụng đối với người nhập khẩu và cơ quan, tô chức, cá nhân liên quan đến việc quản lý, kiểm tra, chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường ô tô nhập khẩu và linh kiện nhập khâu theo các Điêu ước quốc tế mà Việt Nam là thành viên nêu tại Điều 1 của Nghị định này. 2. Các quy định tại Nghị định này không áp dụng đối với các loại ô tô nhập khẩu và linh kiện ô tô nhập khẩu phục vụ mục đích quốc phòng, an ninh theo kế hoạch do Thủ tướng Chính phủ phê duyệt.",
+     "sha256_pdf": "040578f348c7e2aea17fe447beb9c5255ea0a555ec95981e2eb361f9dc7710a7",
+     "van": "d547014be95ca8ea3bcc8b7d92231021373578a4b5859676809f03cc0321c00b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:60-2023-nd-cp:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Giải thích từ ngữ Trong Nghị định này các từ ngữ dưới đây được hiểu như sau: 1. Ô tô là ô tô nguyên chiếc loại M1 chưa qua sử dụng nêu tại điểm a khoản 1 Điều 1 Phụ lục 2-B của Hiệp định EVFTA. 2. Linh kiện là các tổng thành, hệ thống và các chỉ tiết chưa qua sử dụng của ô tô nêu tại điểm a, b khoản 1 Điều 1 Phụ lục 2-B của Hilfp dinh EVFTA. 3. Linh kiện chưa qua sử dụng là loại tông thành, hệ thống và các chỉ tiết chưa được sử dụng dé sản xuất, lắp ráp xe ô tô hoặc bất kỳ mục đích nào khác. 4. Ộ tô chưa qua sử dụng là ô tô chưa được đăng ký lưu hành trước khi được nhập khâu vê Việt Nam. 5. Giấy chứng nhận phê duyệt kiêu loại ô tô (Tên tiếng Anh là Vehicle Type Approval, viết tắt là VTA) là Giấy chứng nhận phê duyệt kiêu loại 6 tô theo quy định của UNECE hoặc EC (bao gôm cả các tài liệu về an toàn và bảo vệ môi trường). 6. Giấy chúng nhận phê duyệt kiêu loại linh kiện (Tê ên tiếng Anh là Type Approval, viết tắt là TA) là Giấy chứng nhận phê duyệt kiểu loại linh kiện theo quy định của UNECE (bao gôm cả các tài liệu đỉnh kèm TA). 7. Tài liệu về kết quả đánh giá bảo đảm chất lượng (Tên tiếng Anh là Conformity of Production, | viết tat là COP) là tài liệu thê hiện kết quả đánh giá bảo đảm chất lượng sản phâm tại cơ sở sản xuất còn hiệu lực theo quy định ECE, EC (đối với ô tô), theo quy định ECE (đối với linh kiện) được thực hiện bởi cơ quan, tổ chức có thâm quyển nước ngoài. 8. Báo cáo kết quả đánh giá bảo đảm chất lượng (Tên tiếng Anh là COP Audit Report) là tài liệu về kết quả đánh giá đạt yếu cầu bảo đảm chất lượng sản phẩm tại cơ sở sản xuất của cơ quan, tổ chức có thâm quyền nước ngoài và là căn cứ dé cấp Tài liệu COP.",
+     "sha256_pdf": "040578f348c7e2aea17fe447beb9c5255ea0a555ec95981e2eb361f9dc7710a7",
+     "van": "c1c35f3598994ef8a33d5a3bf60135b1543fc2d0eafb152b8d81979e22b9a26b",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
     {
      "id": "vb:60-2023-nd-cp:d:4",
      "dieu": 4,
-     "noi_dung": "Hồ sơ đăng ký kiểm tra đối với ô tô nhập khẩu (Bản đăng ký Phụ lục I, Bản thông tin Phụ lục IV, CoC/DoC, VTA, COP, C/O, bản giải mã số VIN, hóa đơn thương mại, tờ khai nhập khẩu) và linh kiện nhập khẩu (Phụ lục II, Phụ lục XII, COP, TA, C/O, hóa đơn, tờ khai nhập khẩu).",
-     "sha256_pdf": "b80811ee27ff611bbe79562809973b469abb97dd4a1c8946104517750b300e42",
-     "van": "a2872f88fd84db2c381cfb81c7bf37e8b364fca248e2b23dc4f1b789d7ea9828",
+     "noi_dung": "Điều 4. Hồ sơ đăng ký kiểm tra (bản giấy hoặc bản điện tử) 1. Hồ sơ đăng ký kiểm tra đối với ô tô nhập khẩu a) Bản đăng ký kiêm tra chất lượng an toàn kỹ thuật và bảo vệ môi trường ô tô nhập khâu theo mau quy định tại Phu luc I kèm theo Nghị định nay; 4 b) Bản thông tin xe cơ giới nhập khẩu theo mẫu quy định tại Phụ lục IV kèm theo Nghị định này; c) Bản chính Giấy chứng nhận xuất xưởng cấp cho từng xe ô tô; d) Giấy chứng nhận kiểu loại VTA; đ) Tài liệu COP cấp cho nhà sản xuất ô tô; e) Tài liệu xuất xứ C/O; g) Bản giải mã số VIN của nhà sản xuất xe; h) Hóa đơn thương mại kèm danh mục hàng hóa; i) Tờ khai hàng hóa nhập khâu đối với hồ sơ giấy hoặc số, ngày, thang, năm của tờ khai hàng hóa nhập khẩu đối với hồ sơ điện tử. Các tài liệu quy định tại các điểm: d, đ, e, ø, h và điểm ¡ của khoản 1 Điều này là bản sao có xác nhận của người nhập khâu xe. 2. Hồ sơ đăng ký kiểm tra đối với linh kiện nhập khẩu a) Bản đăng ký kiểm tra chất lượng an toàn kỹ thuật và bảo vệ môi trường linh kiện nhập khẩu theo mẫu quy định tại Phụ lục II kèm theo Nghị định này; b) Bản thông tin về linh kiện theo mẫu quy định tại Phụ lục XI kèm theo Nghị định này; ảnh chụp sản phẩm linh kiện của mỗi kiêu loại (ảnh chụp tong thé sản phẩm ở 2 mặt đối diện và các tem nhãn, các ký hiệu trên sản phẩm); c) Tài liệu COP cấp cho nhà sản xuất linh kiện; d) Giấy chứng nhận kiểu loại TA; đ) Tài liệu xuất xứ C/O; e) Hóa đơn thương mại kèm danh mục hàng hóa; ø) Tờ khai hàng hóa nhập khẩu đối với hồ sơ giấy: số, ngày, thang, năm của tờ khai hàng hóa nhập khẩu đối với hồ sơ điện tử. Các tài liệu quy định tại các điểm: c, d, đ, e và điểm g của khoản 2 Điều này là bản sao có xác nhận của người nhập khâu linh kiện.",
+     "sha256_pdf": "040578f348c7e2aea17fe447beb9c5255ea0a555ec95981e2eb361f9dc7710a7",
+     "van": "6a48cd8ba66e247887f2baecf34f0de81ace52b05523e28209374b5a4f8e7113",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:60-2023-nd-cp:d:5",
+     "dieu": 5,
+     "noi_dung": "Điều 5. Trình tự, cách thức thực hiện 1. Nộp hé sơ đăng ký kiểm tra a) Đối với ô tô nhập khẩu Người nhập khẩu lập 01 bộ hồ sơ đăng ký kiểm tra theo quy định tại khoản 1 Điều 4 của Nghị định này và nộp cho Cơ quan kiểm tra bằng hình thức trực 5 tuyến thông qua Cổng thông tin một cửa quốc gia (nộp hồ sơ điện tử), Trường hợp bất khả kháng, người nhập khâu có thể nộp hồ sơ giấy cho Cơ quan kiểm tra. Đối với kiểu loại ô tô nhập khẩu lần đầu vào Việt Nam, tại thời điểm đăng ký kiểm tra, người nhập khẩu phải cung cấp các tài liệu quy định tại điểm a, b, c, d, đ, e, g, h khoản | Điều 4 (riêng đối với Giấy chứng nhận xuất xưởng, trong trường hợp nộp hồ sơ điện tử, người nhập, khẩu nộp 01 bản sao đại diện cho mỗi kiểu loại trên Công thông tin một cửa quốc gia và nộp bé sung tất cả bản chính Giấy chứng nhận xuất xưởng của các xe trong lô hàng nhập khẩu đó cho cơ quan kiểm tra trước khi kiểm tra xe thực tế). Tài liệu quy định tại điểm ¡ khoản 1 Điều 4 phải nộp khi đề nghị kiếm tra thực tế.",
+     "sha256_pdf": "040578f348c7e2aea17fe447beb9c5255ea0a555ec95981e2eb361f9dc7710a7",
+     "van": "6fb59ef670caf9f69ff5b1ef3d3d1d1245e06bf9bdde6666a13302f9754ecc67",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:60-2023-nd-cp:d:6",
+     "dieu": 6,
+     "noi_dung": "Điều 6. Nguyên tắc phát hành Giấy chứng nhận 1. Đối với hồ sơ điện tử: Phát hành bản giấy của Giấy chứng nhận khi cơ quan có liên quan chưa thực hiện việc kêt nôi sử dụng dữ liệu điện tử với cơ quan kiểm tra. 2. Đối với hồ sơ giấy, các liên của Giấy chứng nhận được phát hành gồm: liên lưu, liên sử dụng để giải quyết thủ tục hải quan, liên sử dụng để thu lệ phí trước bạ và đăng ký xe. 3. Giấy chứng nhận (bản điện tử hoặc bản giấy) được sử dụng vào các mục đích: Giải quyết thủ tục hải quan; thu lệ phí trước bạ; đăng ký xe; kiểm định lưu hành lần đầu hoặc dé giải quyết các thủ tục khác khi có yêu cầu của cơ quan có thâm quyên.",
+     "sha256_pdf": "040578f348c7e2aea17fe447beb9c5255ea0a555ec95981e2eb361f9dc7710a7",
+     "van": "ac0ca597d8d9b36426080a8eed931b9917cb57ffc0abb4b2ab4fdc8cf8fc97a9",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:60-2023-nd-cp:d:7",
+     "dieu": 7,
+     "noi_dung": "Điều 7. Quy định về cấp lại Giấy chứng nhận, Thông báo miễn i; Giấy chứng nhận, Thông báo miễn được cấp lại trong trường hợp bị mắt, bị hỏng, hêt hiệu lực. 2. Người nhập khẩu gửi 01 bộ hồ sơ đề nghị cấp lại Giấy chứng nhận hoặc Thông báo miễn trên Cơ quan kiểm tra bằng hình thức trực tuyến thông qua Cổng thông tin một cửa quốc gia. Trường hợp bất khả kháng, người nhập khâu có thê nộp hồ sơ giấy cho Cơ quan kiểm tra. Hồ sơ bao gồm: a) Văn bản đề nghị cấp lại Thông báo miễn quy định tại Phụ lục IX kèm theo Nghị định này (đối với trường hợp hết hiệu lực); văn bản đề nghị cấp lại Giấy chứng nhận hoặc Thông báo miễn quy định tại Phụ lục X kèm theo Nghị định này (đối với trường hợp bị mắt, hỏng); b) Bản chính Giấy chứng nhận hoặc Thông báo miễn on với trường hợp bị hỏng); c) Tài liệu COP mới được gia hạn (đối với trường hợp Thông báo miễn hết hiệu lực). 3. Cách thức cấp lại do bị mất a) Trường hợp hỗ sơ đầy đủ theo quy định, trong vòng 04 ngày lam việc cơ quan kiểm tra thông báo bằng văn bản gửi người nhập khẩu và co quan hải quan, 9 thuế, công an; trường hợp hồ sơ chưa đầy đủ, Cơ quan kiểm tra hướng x dẫn người nhập khẩu hoàn thiện hồ sơ. b) Sau 24 ngày làm việc, ke từ ngày phát hành văn bản nêu tại điểm a khoản này, nếu không nhận được phản hồi từ các cơ quan có liên quan, cơ quan kiểm tra sẽ cấp bản „sao (của bản giây hoặc của bản điện tử) Giấy chứng nhận hoặc Thông báo miễn; trường hợp không cấp lại, cơ quan kiểm tra có văn bản trả lời và nêu rõ lý do. 4. Cách thức cấp lại đo bị hong: Trường hợp | hồ sơ đầy đủ theo quy định, cơ quan kiểm tra thực hiện việc cấp lại bản chính Giấy chứng nhận hoặc Thông báo miễn trong vòng 04 ngày làm việc; trường hợp không cấp lại, cơ quan kiểm tra có văn bản trả lời và nêu rõ lý do. 5. Cách thức cấp lại khi Thông báo miễn hết hiệu lực",
+     "sha256_pdf": "040578f348c7e2aea17fe447beb9c5255ea0a555ec95981e2eb361f9dc7710a7",
+     "van": "8da7a3b6c51b15cf9df9b5cba6df82b37170ff750e52d40fd1c61746b6d4ee51",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:60-2023-nd-cp:d:8",
+     "dieu": 8,
+     "noi_dung": "Điều 8. Quy định về triệu hồi ô tô bị lỗi kỹ thuật 1. Ô tô thuộc diện phải triệu hồi gồm: a) Ô tô triệu hồi theo công bố của nhà sản xuất; b) Ô tô triệu hồi theo yêu cầu của cơ quan kiểm tra. Việc yêu cầu triệu hồi của cơ quan kiểm tra được thực hiện trên cơ sở bằng chứng cụ thẻ, kết quả xác minh các thông tin phản ánh về chất lượng an toàn kỹ thuật và bảo vệ môi trường ô tô nhập khâu. 2. Trách nhiệm của người nhập khẩu Trường hợp các ô tô đã đưa ra thị trường có lỗi ky thuật phải triệu hồi, người nhập khâu phải thực hiện các công việc sau đây: a) Trong thời gian không quá 05 ngày làm việc kê từ ngày nhận được thông báo triệu hồi từ nhà sản xuất hoặc từ cơ quan kiểm stra, người nhập khẩu phải thông báo bằng văn bản tới các đại lý bán hàng yêu cầu không bán ra thị trường các ô tô thuộc diện triệu hồi mà chưa được khắc phục; b) Trong thời gian không quá 10 ngày làm việc kê từ ngày nhận được thông báo triệu hồi từ nhà sản xuất hoặc từ co quan kiểm tra, người nhập khẩu phải gửi tới cơ quan kiểm tra báo cáo bằng văn bản các nội dung sau: nguyên nhân xảy ra 10 lỗi kỹ thuật; biện pháp khắc phục; số lượng ô tô phải triệu hồi; kế hoạch triệu hồi phù hợp; c) Chủ động thực hiện và tuân thủ theo dúng kế hoạch đriệu hồi, đồng thời người nhập khẩu phải công bố thông tin về kế hoạch triệu hồi và danh sách ô tô phải triệu hồi trên trang thông tin điện tử của người nhập khâu, các đại lý bán hàng một cách kịp thời, đầy đủ. 3. Trách nhiệm của co quan kiểm tra a) Thông báo bằng văn bản cho người nhập khẩu về việc tiếp nhận kế hoạch triệu hồi và các yêu cầu bé sung đối với chương trình triệu hồi (nếu có); b) Yêu cầu người nhập khẩu phải thực hiện việc triệu hỏi; e) Thông tin về ô tô bị triệu hồi trên trang thông tin điện tử của Cơ quan kiểm tra;",
+     "sha256_pdf": "040578f348c7e2aea17fe447beb9c5255ea0a555ec95981e2eb361f9dc7710a7",
+     "van": "73295904a4b9fb2687f2334bd2cce0a20e3a4496b99d9a52c4b0747d8102d8f0",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:60-2023-nd-cp:d:9",
+     "dieu": 9,
+     "noi_dung": "Điều 9. Trách nhiệm của người nhập khẩu I. Chịu trách nhiệm vẻ tính trung thực, chính xác, hợp lệ và hợp pháp của các hồ sơ tai liệu đã cung cấp cho cơ quan kiểm tra. 2. Chịu trách nhiệm về chất lượng hàng hóa theo quy định của pháp luật đối với hàng hóa do mình nhập khâu. 11 3. Bao đảm giữ nguyên trang 6 tô nhập khẩu dé cơ quan kiểm tra thực hiện việc kiêm tra. 4. Phối hợp với cơ quan kiểm tra trong quá trình kiểm tra chất lượng an toàn kỹ thuật và bảo vệ môi trường. 5. Trường hợp xảy ra sự có giao dịch điện tử trên Cổng thông tin một cửa quốc gia, người nhập khẩu phải thông báo cho cơ quan quan lý Cổng thông tin một cửa quôc gia dé phối hợp giải quyết. 6. Nộp các khoản phí, lệ phí, giá dịch vụ theo quy định của pháp luật. 7. Báo cáo bằng văn bản đến cơ quan kiểm tra theo định kỳ hằng năm và ngay sau thời gian kt thúc triệu hoi theo kế hoạch.",
+     "sha256_pdf": "040578f348c7e2aea17fe447beb9c5255ea0a555ec95981e2eb361f9dc7710a7",
+     "van": "b5d51d437234ab404608cd24f4ce5c4f7e9ba384817fc57d35b9c4487a7d5793",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:60-2023-nd-cp:d:10",
+     "dieu": 10,
+     "noi_dung": "Điều 10. Trách nhiệm của cơ quan kiểm tra _ 1, Thống nhất phát hành, quản lý Giấy chứng nhận và chịu trách nhiệm về kết quả kiểm tra, chứng nhận. 2. Thực hiện kiêm tra đột xuất lô hàng linh kiện nhập khẩu khi phát hiện hoặc có khiếu nại, tố cáo về chất lượng hàng hóa nhập khâu. 3. Phối hợp với người nhập khẩu và cơ quan quản lý Cổng thông tin một cửa quốc gia để xử lý sự cố giao dịch điện tử theo quy định. 4. Thu các khoản phí, lệ phí, giá dịch vụ liên quan tới việc kiểm tra, cấp Giấy chứng nhận chat lượng theo quy định của pháp luật. 5. Lưu trữ hồ sơ theo quy định của pháp luật. 6. Tổng hợp kết quả kiểm tra chất lượng an toàn kỹ thuật và bảo vệ môi trường ô tô nhập khâu dé báo cáo Bộ Giao thông vận tải. Chương IV TỎ CHỨC THỰC HIỆN",
+     "sha256_pdf": "040578f348c7e2aea17fe447beb9c5255ea0a555ec95981e2eb361f9dc7710a7",
+     "van": "e4c67dd50e18b6802e27c4de6949b15a51ec88a09cb9b79f95a8175a9153cfd9",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
     {
      "id": "vb:60-2023-nd-cp:d:11",
      "dieu": 11,
-     "noi_dung": "Có hiệu lực thi hành từ ngày 01-10-2023; áp dụng đối với linh kiện từ ngày 01-10-2023 và đối với ô tô từ ngày 01-08-2025.",
-     "sha256_pdf": "b80811ee27ff611bbe79562809973b469abb97dd4a1c8946104517750b300e42",
-     "van": "3e75d0ff56db3a6643656afbfb39ddb690d8fb233dfa5c56898328c0fe220fe2",
+     "noi_dung": "Điều 11. Hiệu lực thi hành 1. Nghị định này có hiệu lực thí hành từ ngày 01 tháng 10 năm 2023 và ap Ậ + Be dụng cu thê cho các đôi tượng như sau: a) Đi với linh kiện: Ké từ ngày Nghị định này có hiệu lực thi hành. b) Đối với 6 tô: Kê từ ngày 01 tháng 8 năm 2025. 2. Các linh kiện và ô tô nhập khẩu có thời điểm về đến cảng, cửa khâu Việt Nam trước ngày hiệu lực được nêu trong Nghị định này thì không áp dụng quy định tại Nghị định này. 12",
+     "sha256_pdf": "040578f348c7e2aea17fe447beb9c5255ea0a555ec95981e2eb361f9dc7710a7",
+     "van": "9a0a7e37251ab17d455e83b9d281a0869ec409579f49a9f10ac5d0c90cd21410",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:60-2023-nd-cp:d:12",
+     "dieu": 12,
+     "noi_dung": "Điều 12. Tổ chức thực hiện 1. Bộ Giao thông vận tải chịu trách nhiệm tổ chức, hướng dẫn thi hành Nghị định này. 2. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các tô chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+     "sha256_pdf": "040578f348c7e2aea17fe447beb9c5255ea0a555ec95981e2eb361f9dc7710a7",
+     "van": "92b5da395478f338190ec8bee685bc49fc4e8c1a3cb95be2f8bb510021db0300",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
