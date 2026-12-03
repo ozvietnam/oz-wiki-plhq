@@ -29,13 +29,13 @@ tags:
 
 # 138/2026/VBHN-TT-BCT — Văn bản hợp nhất Thông tư ban hành QCVN 28:2026/BCT đối với các sản phẩm sữa dạng lỏng
 
-> **Văn bản hợp nhất 138/2026/VBHN-TT-BCT** (`138/VBHN-BCT`) do Thứ trưởng Bộ Công Thương Trương Thanh Hoài ký xác thực ngày `30/11/2026` (`KT. BỘ TRƯỞNG / THỨ TRƯỞNG`), hợp nhất `[[sources/09-2026-tt-bct]]` (Thông tư ban hành `QCVN 28:2026/BCT` ngày `26/02/2026`) và phần sửa đổi, bổ sung tại `[[sources/74-2026-tt-bct]]` (ban hành `26/11/2026`, hiệu lực từ `01/12/2026`). Văn bản gồm **5 Điều và Quy chuẩn kỹ thuật quốc gia `QCVN 28:2026/BCT`** (`18` trang PDF gốc), **còn hiệu lực (`CON_HIEU_LUC`)** để tra cứu thống nhất. Đối với hàng hóa XNK, các sản phẩm sữa dạng lỏng thuộc phạm vi `QCVN 28:2026/BCT` thực hiện cơ chế **`"Công bố sản phẩm"`** từ ngày `01/12/2026`, kèm giai đoạn chuyển tiếp **`12` tháng** kể từ `01/12/2026` cho phép tiếp tục sản xuất, kinh doanh, nhập khẩu đối với sản phẩm đã tự công bố từ kỳ trước khi hoàn thành công bố sản phẩm theo quy chuẩn mới (`Điều 3`).
+> **Văn bản hợp nhất 138/2026/VBHN-TT-BCT** (trên trang 1 bản PDF ký số ghi `Số: 138 /2026/VBHN-TT-BCT`; ký hiệu tệp/URL rút gọn là `138-vbhn-bct`) do Thứ trưởng Bộ Công Thương Trương Thanh Hoài ký xác thực ngày `30/11/2026` (`KT. BỘ TRƯỞNG / THỨ TRƯỞNG`), hợp nhất `[[sources/09-2026-tt-bct]]` (Thông tư ban hành `QCVN 28:2026/BCT` ngày `26/02/2026`) và phần sửa đổi, bổ sung tại `[[sources/74-2026-tt-bct]]` (ban hành `26/11/2026`, hiệu lực từ `01/12/2026`). Văn bản gồm **5 Điều và Quy chuẩn kỹ thuật quốc gia `QCVN 28:2026/BCT`** (`18` trang PDF gốc), **còn hiệu lực (`CON_HIEU_LUC`)** để tra cứu thống nhất. Đối với hàng hóa XNK, các sản phẩm sữa dạng lỏng thuộc phạm vi `QCVN 28:2026/BCT` thực hiện cơ chế **`"Công bố sản phẩm"`** từ ngày `01/12/2026`, kèm giai đoạn chuyển tiếp **`12` tháng** kể từ `01/12/2026` cho phép tiếp tục sản xuất, kinh doanh, nhập khẩu đối với sản phẩm đã tự công bố từ kỳ trước khi hoàn thành công bố sản phẩm theo quy chuẩn mới (`Điều 3`).
 
 ## Thông tin pháp lý & Thành phần cấu thành VBHN
 
 | Thuộc tính / Văn bản cấu thành | Chi tiết |
 | --- | --- |
-| **Số hiệu văn bản hợp nhất** | `138/2026/VBHN-TT-BCT` *(ký hiệu tiêu đề trên bản ký số: `138/VBHN-BCT`)* |
+| **Số hiệu văn bản hợp nhất** | `138/2026/VBHN-TT-BCT` *(trang 1 bản PDF ký số ghi `Số: 138 /2026/VBHN-TT-BCT`; tên tệp/URL rút gọn là `138-vbhn-bct`)* |
 | **Cơ quan xác thực & Người ký** | Bộ Công Thương (`KT. BỘ TRƯỞNG / THỨ TRƯỞNG` Trương Thanh Hoài ký ngày `30/11/2026`; ký số Văn phòng Bộ Công Thương lúc `30-11-2026 21:19:21 +07:00`) |
 | **Văn bản gốc được hợp nhất** | `[[sources/09-2026-tt-bct]]` (`09/2026/TT-BCT` ngày `26/02/2026` — tạm hoãn thi hành đến hết ngày `30/11/2026` theo Quyết định `2130-qd-bct-2026`, chính thức có hiệu lực từ `01/12/2026`) |
 | **Văn bản sửa đổi, bổ sung cấu thành** | `[[sources/74-2026-tt-bct]]` (`74/2026/TT-BCT` ngày `26/11/2026`, hiệu lực `01/12/2026`) — sửa đổi căn cứ, ngày hiệu lực, quy định chuyển tiếp và `Mục IV.2` của `QCVN 28:2026/BCT` qua `Sửa đổi 01:2026 QCVN 28:2026/BCT` |
@@ -47,7 +47,7 @@ tags:
 
 | Vị trí trong VBHN | Nguồn gốc quy định trong `09/2026/TT-BCT` | Điểm cập nhật từ `[[sources/74-2026-tt-bct]]` (hiệu lực `01/12/2026`) |
 | --- | --- | --- |
-| **Phần căn cứ ban hành** | Hệ thống căn cứ ban đầu khi ban hành ngày `26/02/2026` | Được sửa đổi, bổ sung bởi `khoản 1 Điều 1` `[[sources/74-2026-tt-bct]]` để đồng bộ hệ thống luật mới (`70/2025/QH15`, `78/2025/QH15`, `64-2025-qh15`, `87-2025-qh15`), các nghị định (`22/2026/NĐ-CP`, `37/2026/NĐ-CP`, `351/2026/NĐ-CP`) và thông tư (`01-2024-tt-bkhcn`). |
+| **Phần căn cứ ban hành** | Hệ thống căn cứ ban đầu khi ban hành ngày `26/02/2026` | Được sửa đổi, bổ sung bởi `khoản 1 Điều 1` `[[sources/74-2026-tt-bct]]` để đồng bộ hệ thống luật (`64-2025-qh15`, `87-2025-qh15`, `55/2010/QH12`, `68/2006/QH11`, `70/2025/QH15`, `05/2007/QH12`, `78/2025/QH15`) và các nghị định (`351/2026/NĐ-CP`, `22/2026/NĐ-CP`, `37/2026/NĐ-CP`). |
 | **`Điều 2` — Hiệu lực thi hành** | Mốc hiệu lực ban đầu *(tạm hoãn đến hết `30/11/2026` theo `2130-qd-bct-2026`)* | `[[sources/74-2026-tt-bct]]` ấn định Thông tư có hiệu lực thi hành kể từ ngày **`01/12/2026`**. |
 | **`Điều 3` — Quy định chuyển tiếp** | Điều khoản chuyển tiếp ban đầu tại `09/2026/TT-BCT` | Cho phép sản phẩm sữa dạng lỏng đã tự công bố sản phẩm ở giai đoạn trước thời điểm Thông tư có hiệu lực (`01/12/2026`) được tiếp tục sản xuất, kinh doanh, nhập khẩu đến khi hoàn thành công bố sản phẩm theo `QCVN 28:2026/BCT`, với thời hạn hoàn thành công bố sản phẩm là **`12` tháng** kể từ `01/12/2026`. |
 | **`Mục IV.2` `QCVN 28:2026/BCT`** | Quy định quản lý cũ trong `QCVN 28:2026/BCT` | `Phụ lục I` (`Sửa đổi 01:2026 QCVN 28:2026/BCT`) của `[[sources/74-2026-tt-bct]]` sửa đổi `Mục IV.2`, chuyển cơ chế thực hiện sang **`"Công bố sản phẩm"`**. |

@@ -87,7 +87,7 @@ tags:
 
 - **PDF gốc:** `raw/download/datafiles.chinhphu.vn/116-2026-vbhn-tt-bnnmt.pdf` — **`1,547,271` bytes**, **`12` trang**, SHA-256: `71b61632ed1c5f16d549d8c03e23d1097d5bc692c1d4d97bac42dcf69bc18c11` (bản PDF ký số có lớp chữ `pdftotext` dung lượng `34,266` bytes; không có tệp `.ocr.txt` trong `raw/ocr/`).
 - **Tệp điều khoản bóc tách:** `data/dieu-khoan-day-du/116-2026-vbhn-tt-bnnmt.dieu.jsonl` — **`17,275` bytes**, **`14` mục** (`Điều 1`–`Điều 14`), SHA-256: `9fd7104c4012f235b76aa631db1437fc2d5ee825ef15ef13789bb782888f67a2`.
-- **Đối chiếu ảnh PDF gốc & lớp chữ `pdftotext`:** Đã đọc toàn văn `12` trang lớp chữ `pdftotext` và kiểm tra trực tiếp ảnh PNG trang `1`, `7`, `12` của PDF gốc; xác nhận chính xác chữ ký xác thực ngày `23/11/2026` của Thứ trưởng Đặng Ngọc Điệp, bảng `Phụ lục II` (`5,0 kg` cho mỗi loại hạt giống) và `19` chú thích chân trang hợp nhất từ `[[sources/778-qd-bnn-tt-2020]]` và `[[sources/12-2025-tt-bnnmt]]`.
+- **Đối chiếu ảnh PDF gốc & lớp chữ `pdftotext`:** Đã đọc toàn văn `12` trang lớp chữ `pdftotext` và kiểm tra trực tiếp ảnh PNG trang `1`, `7`, `12` của PDF gốc; xác nhận chính xác chữ ký xác thực ngày `23/11/2026` của Thứ trưởng Đặng Ngọc Điệp, bảng `Phụ lục II` (`5,0 kg` cho mỗi loại hạt giống) và `20` chú thích chân trang (bao gồm chú thích số `20` ở cuối `Phụ lục III`, trang `10` PDF) hợp nhất từ `[[sources/778-qd-bnn-tt-2020]]` và `[[sources/12-2025-tt-bnnmt]]`.
 
 ## Related concepts & sources
 

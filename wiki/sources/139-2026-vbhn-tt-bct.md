@@ -29,13 +29,13 @@ tags:
 
 # 139/2026/VBHN-TT-BCT — Văn bản hợp nhất Thông tư ban hành QCVN 29:2026/BCT về dầu thực vật tinh chế
 
-> **Văn bản hợp nhất 139/2026/VBHN-TT-BCT** (`139/VBHN-BCT`) do Thứ trưởng Bộ Công Thương Trương Thanh Hoài ký xác thực ngày `30/11/2026` (`KT. BỘ TRƯỞNG / THỨ TRƯỞNG`), hợp nhất `[[sources/10-2026-tt-bct]]` (Thông tư ban hành `QCVN 29:2026/BCT` ngày `26/02/2026`, hiệu lực từ `01/12/2026`) và phần sửa đổi, bổ sung tại `[[sources/74-2026-tt-bct]]` (ban hành `26/11/2026`, hiệu lực từ `01/12/2026`). Văn bản gồm **5 Điều và Quy chuẩn kỹ thuật quốc gia `QCVN 29:2026/BCT`** (`14` trang PDF gốc), **còn hiệu lực (`CON_HIEU_LUC`)**. Đối với hàng hóa XNK, dầu thực vật tinh chế thuộc phạm vi `QCVN 29:2026/BCT` áp dụng cơ chế **`"Công bố sản phẩm"`** (`Mục IV.13`) và quy định ghi nhãn sửa đổi (`Mục IV.12`) từ ngày `01/12/2026`, kèm giai đoạn chuyển tiếp **`12` tháng** kể từ `01/12/2026` cho phép tiếp tục sản xuất, kinh doanh, nhập khẩu đối với sản phẩm đã tự công bố ở giai đoạn trước thời điểm Thông tư có hiệu lực (`Điều 3`).
+> **Văn bản hợp nhất 139/2026/VBHN-TT-BCT** (trên trang 1 bản PDF ký số ghi `Số: 139 /2026/VBHN-TT-BCT`; ký hiệu tệp/URL rút gọn là `139-vbhn-bct`) do Thứ trưởng Bộ Công Thương Trương Thanh Hoài ký xác thực ngày `30/11/2026` (`KT. BỘ TRƯỞNG / THỨ TRƯỞNG`), hợp nhất `[[sources/10-2026-tt-bct]]` (Thông tư ban hành `QCVN 29:2026/BCT` ngày `26/02/2026`, hiệu lực từ `01/12/2026`) và phần sửa đổi, bổ sung tại `[[sources/74-2026-tt-bct]]` (ban hành `26/11/2026`, hiệu lực từ `01/12/2026`). Văn bản gồm **5 Điều và Quy chuẩn kỹ thuật quốc gia `QCVN 29:2026/BCT`** (`14` trang PDF gốc), **còn hiệu lực (`CON_HIEU_LUC`)**. Đối với hàng hóa XNK, dầu thực vật tinh chế thuộc phạm vi `QCVN 29:2026/BCT` áp dụng cơ chế **`"Công bố sản phẩm"`** (`Mục IV.13`) và quy định ghi nhãn sửa đổi (`Mục IV.12`) từ ngày `01/12/2026`, kèm giai đoạn chuyển tiếp **`12` tháng** kể từ `01/12/2026` cho phép tiếp tục sản xuất, kinh doanh, nhập khẩu đối với sản phẩm đã tự công bố ở giai đoạn trước thời điểm Thông tư có hiệu lực (`Điều 3`).
 
 ## Thông tin pháp lý & Thành phần cấu thành VBHN
 
 | Thuộc tính / Văn bản cấu thành | Chi tiết |
 | --- | --- |
-| **Số hiệu văn bản hợp nhất** | `139/2026/VBHN-TT-BCT` *(ký hiệu tiêu đề trên bản ký số: `139/VBHN-BCT`)* |
+| **Số hiệu văn bản hợp nhất** | `139/2026/VBHN-TT-BCT` *(trang 1 bản PDF ký số ghi `Số: 139 /2026/VBHN-TT-BCT`; tên tệp/URL rút gọn là `139-vbhn-bct`)* |
 | **Cơ quan xác thực & Người ký** | Bộ Công Thương (`KT. BỘ TRƯỞNG / THỨ TRƯỞNG` Trương Thanh Hoài ký ngày `30/11/2026`; ký số Văn phòng Bộ Công Thương lúc `30-11-2026 21:23:37 +07:00`) |
 | **Văn bản gốc được hợp nhất** | `[[sources/10-2026-tt-bct]]` (`10/2026/TT-BCT` ngày `26/02/2026`, hiệu lực thi hành từ `01/12/2026`) |
 | **Văn bản sửa đổi, bổ sung cấu thành** | `[[sources/74-2026-tt-bct]]` (`74/2026/TT-BCT` ngày `26/11/2026`, hiệu lực `01/12/2026`) — sửa đổi căn cứ, `Điều 3` chuyển tiếp và `Mục IV.12`, `Mục IV.13` của `QCVN 29:2026/BCT` qua `Sửa đổi 01:2026 QCVN 29:2026/BCT` |
@@ -47,7 +47,7 @@ tags:
 
 | Vị trí trong VBHN | Nguồn gốc quy định trong `10/2026/TT-BCT` | Điểm cập nhật từ `[[sources/74-2026-tt-bct]]` (hiệu lực `01/12/2026`) |
 | --- | --- | --- |
-| **Phần căn cứ ban hành** | Căn cứ ban hành gốc ngày `26/02/2026` | Được sửa đổi, bổ sung bởi **`khoản 1 Điều 3`** `[[sources/74-2026-tt-bct]]`, cập nhật hệ thống luật mới (`70/2025/QH15`, `78/2025/QH15`, `64-2025-qh15`, `87-2025-qh15`), các nghị định (`22/2026/NĐ-CP`, `37/2026/NĐ-CP`, `351/2026/NĐ-CP`) và thông tư (`04-2025-tt-bkhcn`...). |
+| **Phần căn cứ ban hành** | Căn cứ ban hành gốc ngày `26/02/2026` | Được sửa đổi, bổ sung bởi **`khoản 1 Điều 3`** `[[sources/74-2026-tt-bct]]`, cập nhật hệ thống luật (`64-2025-qh15`, `87-2025-qh15`, `55/2010/QH12`, `68/2006/QH11`, `70/2025/QH15`, `05/2007/QH12`, `78/2025/QH15`) và các nghị định (`351/2026/NĐ-CP`, `22/2026/NĐ-CP`, `37/2026/NĐ-CP`). |
 | **`Điều 3` — Điều khoản chuyển tiếp** | Điều khoản chuyển tiếp ban đầu tại `10/2026/TT-BCT` | Được sửa đổi bởi **`khoản 2 Điều 3`** `[[sources/74-2026-tt-bct]]`: tách thành 2 khoản cho phép tiếp tục sản xuất, kinh doanh, nhập khẩu dầu thực vật tinh chế đã tự công bố sản phẩm ở giai đoạn trước thời điểm Thông tư có hiệu lực (`01/12/2026`) đến khi hoàn thành công bố sản phẩm, với thời hạn hoàn thành là **`12` tháng** kể từ `01/12/2026`. |
 | **`Mục IV.12` `QCVN 29:2026/BCT`** | Quy định ghi nhãn ban đầu trong `QCVN 29:2026/BCT` | `Phụ lục II` (`Sửa đổi 01:2026 QCVN 29:2026/BCT`) của `[[sources/74-2026-tt-bct]]` sửa đổi **`Mục IV.12` về ghi nhãn sản phẩm**. |
 | **`Mục IV.13` `QCVN 29:2026/BCT`** | Quy định công bố áp dụng ban đầu trong `QCVN 29:2026/BCT` | `Phụ lục II` (`Sửa đổi 01:2026 QCVN 29:2026/BCT`) của `[[sources/74-2026-tt-bct]]` sửa đổi **`Mục IV.13`**, quy định cơ chế **`"Công bố sản phẩm"`**. |
