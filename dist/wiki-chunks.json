@@ -133625,10 +133625,10 @@
      "tinh_trang": "CON_HIEU_LUC",
      "hieu_luc_tu": "2026-05-18",
      "het_hieu_luc_tu": null,
-     "hieu_luc_da_doi_chieu": false,
+     "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
-     "nguon_a": null
+     "nguon_a": "https://vbpl.vn/van-ban/chi-tiet/thong-tu-35-2026-tt-btc-quy-dinh-che-do-tiep-khach-nuoc-ngoai-vao-lam-viec-tai-viet-nam-che-do-chi-to-chuc-hoi-nghi-hoi-thao-quoc-te-tai-viet-nam-va-che-do-tiep-khach-trong-nuoc--035c1540-6007-11f1-ad9a-9502dcef9cad"
     },
     {
      "so_hieu": "71/2018/TT-BTC",
@@ -156227,7 +156227,7 @@
    "loai_trang": "sources",
    "tieu_de": "NĐ 51/2019/NĐ-CP — Xử phạt VPHC trong hoạt động KH&CN, chuyển giao công nghệ (bị thay thế bởi 415/2026/NĐ-CP từ 05/01/2027)",
    "muc": "Open questions",
-   "noi_dung": "- Tới ngày **`05/01/2027`**, chuyển `tinh_trang` của `51/2019/NĐ-CP` sang `HET_HIEU_LUC`, chuyển `415/2026/NĐ-CP` sang `CON_HIEU_LUC` và dựng trang `wiki/sources/415-2026-nd-cp.md` từ tệp PDF ký số bậc A `raw/download/datafiles.chinhphu.vn/415-2026-nd-cp.pdf` đã nạp sẵn.",
+   "noi_dung": "- Tới ngày **`05/01/2027`**, chuyển `tinh_trang` của `51/2019/NĐ-CP` sang `HET_HIEU_LUC` và chuyển `415/2026/NĐ-CP` sang `CON_HIEU_LUC` (trang `wiki/sources/415-2026-nd-cp.md` đã dựng sẵn từ tệp PDF ký số bậc A `raw/download/datafiles.chinhphu.vn/415-2026-nd-cp.pdf`).",
    "tags": [
     "nghi-dinh",
     "bkhcn",
@@ -166958,10 +166958,10 @@
      "tinh_trang": "CON_HIEU_LUC",
      "hieu_luc_tu": "2026-05-18",
      "het_hieu_luc_tu": null,
-     "hieu_luc_da_doi_chieu": false,
+     "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
-     "nguon_a": null
+     "nguon_a": "https://vbpl.vn/van-ban/chi-tiet/thong-tu-35-2026-tt-btc-quy-dinh-che-do-tiep-khach-nuoc-ngoai-vao-lam-viec-tai-viet-nam-che-do-chi-to-chuc-hoi-nghi-hoi-thao-quoc-te-tai-viet-nam-va-che-do-tiep-khach-trong-nuoc--035c1540-6007-11f1-ad9a-9502dcef9cad"
     }
    ],
    "canh_bao_hieu_luc": false
