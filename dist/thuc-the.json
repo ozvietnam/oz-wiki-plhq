@@ -7,12 +7,12 @@
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-03).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "thong_ke": {
-  "tong_thuc_the": 3436,
-  "tong_diem_neo_dieu_khoan": 3977,
-  "so_dieu_khoan_nguon_a_da_quet": 12942,
+  "tong_thuc_the": 3437,
+  "tong_diem_neo_dieu_khoan": 3980,
+  "so_dieu_khoan_nguon_a_da_quet": 12971,
   "theo_nhom": {
    "LOAI_HINH_HAI_QUAN": 40,
-   "QUY_CHUAN_TIEU_CHUAN": 49,
+   "QUY_CHUAN_TIEU_CHUAN": 50,
    "CHUNG_TU_BIEU_MAU": 732,
    "THU_TUC_CHUYEN_NGANH": 27,
    "THOI_HAN_LUAT_DINH": 1279,
@@ -4120,6 +4120,50 @@
    "van": "53b7a45984baa7f2e45008558ebe8cb4d204ca2016801afad235f948272d4639"
   },
   {
+   "id": "qc:qcvn-12-32-2026-bct",
+   "nhom": "QUY_CHUAN_TIEU_CHUAN",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "QCVN 12-32:2026/BCT",
+   "ten": "Quy chuẩn kỹ thuật quốc gia QCVN 12-32:2026/BCT",
+   "tu_khoa_dong_nghia": [
+    "QCVN 12-32:2026/BCT"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "78/2026/tt-bct",
+    "qc:qcvn-12-32-2026-bct",
+    "qcvn 12-32:2026/bct",
+    "qcvn-12-32-2026-bct",
+    "quy chuẩn kỹ thuật quốc gia qcvn 12-32:2026/bct"
+   ],
+   "khoa_khong_dau": [
+    "78/2026/tt-bct",
+    "qc:qcvn-12-32-2026-bct",
+    "qcvn 12-32:2026/bct",
+    "qcvn-12-32-2026-bct",
+    "quy chuan ky thuat quoc gia qcvn 12-32:2026/bct"
+   ],
+   "van_ban_can_cu": [
+    "78/2026/TT-BCT"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:78-2026-tt-bct:d:1",
+     "so_hieu": "78/2026/TT-BCT",
+     "vi_tri": [
+      213,
+      232
+     ],
+     "khop_nguyen_van": "QCVN 12-32:2026/BCT",
+     "van_tay": "c5079259f466df5363bc3134798b9dfe4ebb1a2e8df9daca01c20e530dc3a26c"
+    }
+   ],
+   "thuoc_tinh": {
+    "phan_loai": "QCVN",
+    "so_lan_xuat_hien_dieu_khoan": 1
+   },
+   "van": "0d53c81469ee44f10c44f6b4ccbb311404363930a786ed9cdb19eafef8769745"
+  },
+  {
    "id": "qc:qcvn-12-4-2015-byt",
    "nhom": "QUY_CHUAN_TIEU_CHUAN",
    "lop_du_lieu": "RUT_TU_LUAT",
@@ -4531,6 +4575,7 @@
     "QCVN 28:2026/BCT"
    ],
    "khoa_chinh_xac_nfc": [
+    "138/2026/vbhn-tt-bct",
     "74/2026/tt-bct",
     "qc:qcvn-28-2026-bct",
     "qcvn 28:2026/bct",
@@ -4538,6 +4583,7 @@
     "quy chuẩn kỹ thuật quốc gia qcvn 28:2026/bct"
    ],
    "khoa_khong_dau": [
+    "138/2026/vbhn-tt-bct",
     "74/2026/tt-bct",
     "qc:qcvn-28-2026-bct",
     "qcvn 28:2026/bct",
@@ -4545,9 +4591,20 @@
     "quy chuan ky thuat quoc gia qcvn 28:2026/bct"
    ],
    "van_ban_can_cu": [
+    "138/2026/VBHN-TT-BCT",
     "74/2026/TT-BCT"
    ],
    "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:138-2026-vbhn-tt-bct:d:1",
+     "so_hieu": "138/2026/VBHN-TT-BCT",
+     "vi_tri": [
+      112,
+      128
+     ],
+     "khop_nguyen_van": "QCVN 28:2026/BCT",
+     "van_tay": "249711ecd2b5eccbfc14814bcb42c3d5ae3bee230d8bf5dcb685e4a3df2cc21d"
+    },
     {
      "id_dieu": "vb:74-2026-tt-bct:d:2",
      "so_hieu": "74/2026/TT-BCT",
@@ -4571,9 +4628,9 @@
    ],
    "thuoc_tinh": {
     "phan_loai": "QCVN",
-    "so_lan_xuat_hien_dieu_khoan": 2
+    "so_lan_xuat_hien_dieu_khoan": 3
    },
-   "van": "7142b0a5f7490c006a76d0ca58660a5fe89d671b8a41f460d2a70966abf95f38"
+   "van": "8de37da7a0aaba33f617e7baba0641f4e4247d6f1d6960efb91b3abafe53ddfd"
   },
   {
    "id": "qc:qcvn-29-2026-bct",
@@ -4585,6 +4642,7 @@
     "QCVN 29:2026/BCT"
    ],
    "khoa_chinh_xac_nfc": [
+    "139/2026/vbhn-tt-bct",
     "74/2026/tt-bct",
     "qc:qcvn-29-2026-bct",
     "qcvn 29:2026/bct",
@@ -4592,6 +4650,7 @@
     "quy chuẩn kỹ thuật quốc gia qcvn 29:2026/bct"
    ],
    "khoa_khong_dau": [
+    "139/2026/vbhn-tt-bct",
     "74/2026/tt-bct",
     "qc:qcvn-29-2026-bct",
     "qcvn 29:2026/bct",
@@ -4599,9 +4658,20 @@
     "quy chuan ky thuat quoc gia qcvn 29:2026/bct"
    ],
    "van_ban_can_cu": [
+    "139/2026/VBHN-TT-BCT",
     "74/2026/TT-BCT"
    ],
    "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:139-2026-vbhn-tt-bct:d:1",
+     "so_hieu": "139/2026/VBHN-TT-BCT",
+     "vi_tri": [
+      102,
+      118
+     ],
+     "khop_nguyen_van": "QCVN 29:2026/BCT",
+     "van_tay": "0a09ab38f102ed3900b6071d5da6ddd453ca637a868f79fbcb53f9860ef30742"
+    },
     {
      "id_dieu": "vb:74-2026-tt-bct:d:4",
      "so_hieu": "74/2026/TT-BCT",
@@ -4625,9 +4695,9 @@
    ],
    "thuoc_tinh": {
     "phan_loai": "QCVN",
-    "so_lan_xuat_hien_dieu_khoan": 2
+    "so_lan_xuat_hien_dieu_khoan": 3
    },
-   "van": "728461baf029069161cc2d18fd8539420f35a6b05920abd6e4d3afde7871cec8"
+   "van": "64770904d680c131721e0f72a7128d822beb87329b16257590d92537068e1b76"
   },
   {
    "id": "qc:qcvn-33-2026-bct",

@@ -3,7 +3,7 @@
   "luoc_do_phien_ban": "1.7.0",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
-  "tong": 3328,
+  "tong": 3338,
   "van_ban": [
     {
       "id": "vb:01-2009-tt-bkhcn",
@@ -3593,7 +3593,17 @@
       "quan_he_nguoc": {
         "duoc_huong_dan_boi": [
           {
+            "tu": "33/2023/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "05/2007/QH12"
+          },
+          {
             "tu": "37/2026/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "05/2007/QH12"
+          },
+          {
+            "tu": "78/2026/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "05/2007/QH12"
           }
@@ -6959,6 +6969,11 @@
             "so_hieu": "08/2015/NĐ-CP"
           },
           {
+            "tu": "3044/TCHQ-TXNK",
+            "quan_he": "huong_dan",
+            "so_hieu": "08/2015/NĐ-CP"
+          },
+          {
             "tu": "38/2015/TT-BTC",
             "quan_he": "huong_dan",
             "so_hieu": "08/2015/NĐ-CP"
@@ -7184,6 +7199,76 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:08-2026-qh16",
+      "so_hieu": "08/2026/QH16",
+      "so_hieu_khac": [
+        "8/2026/QH16"
+      ],
+      "loai": "LUAT",
+      "ten": "Luật sửa đổi, bổ sung một số điều của Luật Cơ quan đại diện nước Cộng hòa xã hội chủ nghĩa Việt Nam ở nước ngoài",
+      "co_quan": "QH",
+      "ngay_ban_hanh": "2026-04-23",
+      "hieu_luc_tu": "2026-07-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "bo-may"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/luat-so-08-2026-qh16-469535.htm",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/5/27/469535-1779329456_v1_1779843271_signed.pdf",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218101",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/08-qh.signed.pdf",
+          "truy_cap": "2026-12-03"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/08-2026-qh16.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF Công báo số 286 ngày 27-05-2026 (469535-1779329456_v1_1779843271_signed.pdf, 8 trang lớp chữ, SHA-256 9a3f9657c3184a9297645f455ec014df6103ea3e83371ddeaab198881b0034ca) và đối chiếu vanban.chinhphu.vn (docid=218101): Quốc hội khóa XVI thông qua ngày 23-04-2026 (Chủ tịch Quốc hội Trần Thanh Mẫn ký); Điều 1 sửa đổi, bổ sung một số điều của Luật Cơ quan đại diện nước CHXHCN Việt Nam ở nước ngoài số 33/2009/QH12 (đã sửa bởi Luật 19/2017/QH14), gồm chức năng hỗ trợ xác minh tư cách pháp nhân doanh nghiệp nước ngoài, xúc tiến thương mại, bộ phận phụ trách kinh tế - thương mại và nhiệm vụ lãnh sự; Điều 2 khoản 1 quy định có hiệu lực thi hành từ ngày 01-07-2026 (khoản 2 sửa đổi khoản 11 Điều 8 Luật 49/2019/QH14). Đối chiếu tình trạng hiện tại trên Công báo và vanban.chinhphu.vn: đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-03",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "khoan": 1,
+            "noi_dung": "2. Cung cấp thông tin, giới thiệu tình hình, khả năng và nhu cầu hợp tác giữa doanh nghiệp Việt Nam và doanh nghiệp của quốc gia tiếp nhận; hỗ trợ xác minh thông tin liên quan đến hoạt động kinh tế và tư cách pháp nhân của doanh nghiệp tại quốc gia tiếp nhận khi có yêu cầu; hỗ trợ doanh nghiệp Việt Nam phát triển và hoạt động tại quốc gia tiếp nhận; chủ động dự báo về chính sách kinh tế, thương mại và biện pháp mà phía nước ngoài có thể áp dụng đối với Nhà nước, doanh nghiệp Việt Nam.",
+            "trang_pdf": 1,
+            "sha256_pdf": "9a3f9657c3184a9297645f455ec014df6103ea3e83371ddeaab198881b0034ca"
+          },
+          {
+            "dieu": 1,
+            "khoan": 2,
+            "noi_dung": "1. Bảo hộ lãnh sự đối với lợi ích của Nhà nước, quyền và lợi ích hợp pháp của công dân, pháp nhân, doanh nghiệp Việt Nam và thực hiện các nhiệm vụ lãnh sự được quy định tại Điều này trên cơ sở tuân thủ pháp luật Việt Nam, pháp luật của quốc gia tiếp nhận và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam và quốc gia tiếp nhận là thành viên, phù hợp với pháp luật, thông lệ quốc tế.",
+            "trang_pdf": 2,
+            "sha256_pdf": "9a3f9657c3184a9297645f455ec014df6103ea3e83371ddeaab198881b0034ca"
+          },
+          {
+            "dieu": 2,
+            "khoan": 1,
+            "noi_dung": "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026.",
+            "trang_pdf": 8,
+            "sha256_pdf": "9a3f9657c3184a9297645f455ec014df6103ea3e83371ddeaab198881b0034ca"
+          }
+        ]
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#857, biến thể 8/2026/QH16). Quy định chức năng cơ quan đại diện Việt Nam ở nước ngoài về hỗ trợ xác minh tư cách pháp nhân doanh nghiệp nước ngoài, xúc tiến thương mại và công tác lãnh sự.",
+      "slug": "08-2026-qh16",
+      "van": "c318ecb022033cf4ca2daa36039b192c7182df5c70ba62ca7bd944e21552446d",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:08-2026-vbhn-byt",
@@ -9256,6 +9341,54 @@
       "slug": "10-tb-tchq-2020",
       "van": "af17a4ffddbb8b0d414785c823c537f59970d65832fd9c9b53437f758708ae68",
       "bac_nguon_cao_nhat": "C",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:100-2015-qh13",
+      "so_hieu": "100/2015/QH13",
+      "loai": "LUAT",
+      "ten": "Bộ luật Hình sự",
+      "co_quan": "QH",
+      "ngay_ban_hanh": "2015-11-27",
+      "hieu_luc_tu": "2018-01-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "xu-phat"
+      ],
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=183216",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/luat-so-100-2015-qh13-18442/28631.htm",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/01/100.signed_01.pdf",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/01/100_.pdf",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf",
+          "truy_cap": "2026-12-03"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/100-2015-qh13.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu thẻ vanban.chinhphu.vn (docid=183216), Công báo điện tử Chính phủ (số 1263–1270 ngày 31-12-2015), toàn văn PDF ký số 100.signed_01.pdf (SHA-256 ae9befeacaf0cb2130e9f7c3b28bb1bd6547eb8ed30b83700f67e1999a83c196), 100_.pdf và Văn bản hợp nhất 135/VBHN-VPQH trên datafiles.chinhphu.vn: Quốc hội khóa XIII thông qua ngày 27-11-2015, chính thức có hiệu lực thi hành từ ngày 01-01-2018 theo Điều 1 Nghị quyết 41/2017/QH14 (sau khi lùi hiệu lực ban đầu tại Điều 426 theo Nghị quyết 144/2016/QH13), được sửa đổi, bổ sung một số điều bởi Luật 12/2017/QH14 (hiệu lực 01-01-2018), Luật 59/2024/QH15 (hiệu lực 01-01-2026) và Luật 86/2025/QH15 (hiệu lực 01-07-2025). Quy định các tội danh hình sự trọng yếu trong lĩnh vực xuất nhập khẩu, hải quan, thuế và thương mại gồm: Điều 188 (Tội buôn lậu), Điều 189 (Tội vận chuyển trái phép hàng hóa, tiền tệ qua biên giới), Điều 190 (Tội sản xuất, buôn bán hàng cấm), Điều 191 (Tội tàng trữ, vận chuyển hàng cấm), Điều 192–194 (hàng giả), Điều 200 (Tội trốn thuế), Điều 226 (Tội xâm phạm quyền sở hữu công nghiệp). Tại thời điểm đối chiếu (2026-12-03) Bộ luật đang còn hiệu lực (Quốc hội khóa XVI đã biểu quyết thông qua Bộ luật Hình sự sửa đổi ngày 20-11-2026 dự kiến có hiệu lực từ 01-03-2027, chờ công bố toàn văn trên Công báo).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-03",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#843). Bộ luật Hình sự năm 2015 (đã sửa đổi, bổ sung bởi Luật 12/2017/QH14, 59/2024/QH15, 86/2025/QH15) — quy định trách nhiệm hình sự của cá nhân và pháp nhân thương mại đối với các tội buôn lậu (Điều 188), vận chuyển trái phép hàng hóa qua biên giới (Điều 189), hàng cấm (Điều 190–191), hàng giả (Điều 192–194), trốn thuế (Điều 200).",
+      "slug": "100-2015-qh13",
+      "van": "18e5122b5abc5fc0dbcc91897a5eece90c93fd5f989271cd9d51c87a70fd9a72",
+      "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
     {
@@ -29252,6 +29385,94 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:1310-tchq-txnk-2018",
+      "so_hieu": "1310/TCHQ-TXNK/2018",
+      "so_hieu_khac": [
+        "1310/2018/TCHQ-TXNK"
+      ],
+      "loai": "CONG_VAN",
+      "ten": "Về việc phân loại hàng hóa mặt hàng máy công trình",
+      "co_quan": "TCHQ",
+      "ngay_ban_hanh": "2018-03-13",
+      "tinh_trang": "CHUA_XAC_MINH",
+      "nhanh": [
+        "phan-loai-hs/thong-bao-phan-loai",
+        "hai-quan/so-tay-nghiep-vu"
+      ],
+      "nguon": [
+        {
+          "url": "https://luatvietnam.vn/xuat-nhap-khau/cong-van-1310-tchq-txnk-2018-phan-loai-hang-hoa-mat-hang-may-cong-trinh-278684-d6.html",
+          "truy_cap": "2026-12-03"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_B",
+        "pham_vi": "Công văn số 1310/TCHQ-TXNK ban hành ngày 13-03-2018 của Tổng cục Hải quan hướng dẫn phân loại hàng hóa đối với mặt hàng máy công trình; xác minh thông tin cơ bản qua nguồn bậc B (luatvietnam.vn).",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-03",
+        "boi": "antigravity@ozvietnam",
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-03",
+          "viec_tiep": "Công văn hướng dẫn phân loại của Tổng cục Hải quan ngày 13-03-2018; chờ thu thập tệp PDF gốc trên files.customs.gov.vn."
+        }
+      },
+      "ghi_chu": "Nhu cầu #844: ghi rõ năm 2018 tại so_hieu (1310/TCHQ-TXNK/2018) để phân biệt với Công văn 1310/TCHQ-TXNK ngày 24-03-2023 về xác định mã HS xe sát xi chạy trong phạm vi hẹp (1310-tchq-txnk-2023.yaml).",
+      "slug": "1310-tchq-txnk-2018",
+      "van": "1f62831b586f9f7c453fcec870db9a90ee3550bf5960fbb62e7733f42042c3eb",
+      "bac_nguon_cao_nhat": "B",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:1310-tchq-txnk-2023",
+      "so_hieu": "1310/TCHQ-TXNK",
+      "so_hieu_khac": [
+        "1310/2023/TCHQ-TXNK",
+        "1310/TCHQ-TXNK/2023"
+      ],
+      "loai": "CONG_VAN",
+      "ten": "Về việc xác định mã HS và thuế suất đối với mặt hàng xe sát xi chạy trong phạm vi hẹp",
+      "co_quan": "TCHQ",
+      "ngay_ban_hanh": "2023-03-24",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "phan-loai-hs/thong-bao-phan-loai",
+        "hai-quan/so-tay-nghiep-vu"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "31/2022/TT-BTC"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://thuvienphapluat.vn/cong-van/Xuat-nhap-khau/Cong-van-1310-TCHQ-TXNK-2023-xac-dinh-ma-HS-xe-sat-xi-chay-trong-pham-vi-hep-560754.aspx",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://vbpl.ts24.com.vn/support/solutions/articles/16000153938-c%C3%B4ng-v%C4%83n-1310-tchq-txnk-ng%C3%A0y-24-03-2023-x%C3%A1c-%C4%91%E1%BB%8Bnh-m%C3%A3-hs-v%C3%A0-thu%E1%BA%BF-su%E1%BA%A5t-%C4%91%E1%BB%91i-v%E1%BB%9Bi-m%E1%BA%B7t-h%C3%A0ng-xe-s%C3%A1t-xi-ch%E1%BA%A1y-t",
+          "truy_cap": "2026-12-03"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_B",
+        "pham_vi": "Công văn số 1310/TCHQ-TXNK ban hành ngày 24-03-2023 của Tổng cục Hải quan hướng dẫn xác định mã số HS và thuế suất đối với mặt hàng xe sát xi có buồng lái gắn động cơ chạy trong phạm vi hẹp (khu vực mỏ, không tham gia giao thông đường quốc lộ, xem xét phân loại nhóm 87.04 căn cứ Giấy chứng nhận của Cục Đăng kiểm Việt Nam); xác minh chéo qua nguồn bậc B (thuvienphapluat.vn, vbpl.ts24.com.vn).",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-03",
+        "boi": "antigravity@ozvietnam",
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-03",
+          "viec_tiep": "Công văn hướng dẫn phân loại của Tổng cục Hải quan ngày 24-03-2023; chờ thu thập tệp PDF gốc trên files.customs.gov.vn."
+        }
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#844). Công văn mới nhất mang ký hiệu 1310/TCHQ-TXNK (ngày 24-03-2023 về xe sát xi chạy trong phạm vi hẹp); công văn cùng ký hiệu ban hành năm 2018 về máy công trình được tách riêng tại 1310-tchq-txnk-2018.yaml (1310/TCHQ-TXNK/2018).",
+      "slug": "1310-tchq-txnk-2023",
+      "van": "91e5b64b64b1010c4a9c76b4d4f62f459decf99ec7b6494cdbecd9d4d18b8ae4",
+      "bac_nguon_cao_nhat": "B",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:1311-tb-tchq-2019",
       "so_hieu": "1311/TB-TCHQ/2019",
       "loai": "THONG_BAO",
@@ -31695,6 +31916,78 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:138-2026-vbhn-tt-bct",
+      "so_hieu": "138/2026/VBHN-TT-BCT",
+      "so_hieu_khac": [
+        "138/VBHN-BCT",
+        "QCVN 28:2026/BCT"
+      ],
+      "loai": "VAN_BAN_HOP_NHAT",
+      "ten": "Thông tư ban hành Quy chuẩn kỹ thuật quốc gia đối với các sản phẩm sữa dạng lỏng",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2026-11-30",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bct",
+        "kiem-tra-chuyen-nganh/an-toan-thuc-pham"
+      ],
+      "quan_he": {
+        "hop_nhat": [
+          "09/2026/TT-BCT",
+          "74/2026/TT-BCT"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220477",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/138-vbhn-bct.signed.pdf",
+          "truy_cap": "2026-12-03"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/138-2026-vbhn-tt-bct.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF ký số bậc A trên datafiles.chinhphu.vn (138-vbhn-bct.signed.pdf, 18 trang lớp chữ, SHA-256 40cb1eef55ecd8ea0e4dce645eb872745f5483ac4ae53873822ef84a42596807) và đối chiếu thẻ vanban.chinhphu.vn (docid=220477): Thứ trưởng Trương Thanh Hoài ký xác thực ngày 30-11-2026, hợp nhất Thông tư 09/2026/TT-BCT ngày 26-02-2026 và Thông tư 74/2026/TT-BCT ngày 26-11-2026 (có hiệu lực từ ngày 01-12-2026) ban hành QCVN 28:2026/BCT đối với các sản phẩm sữa dạng lỏng sản xuất, kinh doanh, nhập khẩu và xuất khẩu; đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-03",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia đối với các sản phẩm sữa dạng lỏng. Ký hiệu: QCVN 28:2026/BCT",
+            "trang_pdf": 2,
+            "sha256_pdf": "40cb1eef55ecd8ea0e4dce645eb872745f5483ac4ae53873822ef84a42596807"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 12 năm 2026.",
+            "trang_pdf": 2,
+            "sha256_pdf": "40cb1eef55ecd8ea0e4dce645eb872745f5483ac4ae53873822ef84a42596807"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Đối với các sản phẩm sữa dạng lỏng đã tự công bố sản phẩm trước thời điểm Thông tư này có hiệu lực thi hành, tổ chức, cá nhân được tiếp tục sản xuất, kinh doanh, nhập khẩu sản phẩm cho đến khi hoàn thành công bố sản phẩm phù hợp với các quy định tại Quy chuẩn kỹ thuật này. Tổ chức, cá nhân có trách nhiệm hoàn thành công bố sản phẩm theo quy định tại Quy chuẩn kỹ thuật này trong thời hạn 12 tháng kể từ ngày Thông tư này có hiệu lực.",
+            "trang_pdf": 3,
+            "sha256_pdf": "40cb1eef55ecd8ea0e4dce645eb872745f5483ac4ae53873822ef84a42596807"
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Tổ chức thực hiện 1. Cục trưởng Cục Công nghiệp có trách nhiệm tổ chức, hướng dẫn, phổ biến, tuyên truyền, triển khai thực hiện Thông tư này.",
+            "trang_pdf": 3,
+            "sha256_pdf": "40cb1eef55ecd8ea0e4dce645eb872745f5483ac4ae53873822ef84a42596807"
+          }
+        ]
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#850). Hợp nhất Thông tư 09/2026/TT-BCT và Thông tư 74/2026/TT-BCT về QCVN 28:2026/BCT đối với các sản phẩm sữa dạng lỏng.",
+      "slug": "138-2026-vbhn-tt-bct",
+      "van": "dbd36c27567dd794077111e2fcb0fd92bd40fdb45a30d2c6fe7051bb20872a90",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:138-2026-vbhn-tt-bxd",
       "so_hieu": "138/2026/VBHN-TT-BXD",
       "loai": "VAN_BAN_HOP_NHAT",
@@ -31788,6 +32081,84 @@
       "slug": "138-tb-tchq-2020",
       "van": "47979b727924080f64989c476e5f0550077f9041221a6851f76577471b7809a3",
       "bac_nguon_cao_nhat": "C",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:139-2026-vbhn-tt-bct",
+      "so_hieu": "139/2026/VBHN-TT-BCT",
+      "so_hieu_khac": [
+        "139/VBHN-BCT",
+        "QCVN 29:2026/BCT"
+      ],
+      "loai": "VAN_BAN_HOP_NHAT",
+      "ten": "Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về dầu thực vật tinh chế",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2026-11-30",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bct",
+        "kiem-tra-chuyen-nganh/an-toan-thuc-pham"
+      ],
+      "quan_he": {
+        "hop_nhat": [
+          "10/2026/TT-BCT",
+          "74/2026/TT-BCT"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220478",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/139-vbhn-bct.signed.pdf",
+          "truy_cap": "2026-12-03"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/139-2026-vbhn-tt-bct.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF ký số bậc A trên datafiles.chinhphu.vn (139-vbhn-bct.signed.pdf, 14 trang lớp chữ, SHA-256 1a15b7be5f94052118518a5d9ed60b6bb117362ec5397dfb1c1f257b90712808) và đối chiếu thẻ vanban.chinhphu.vn (docid=220478): Thứ trưởng Trương Thanh Hoài ký xác thực ngày 30-11-2026, hợp nhất Thông tư 10/2026/TT-BCT ngày 26-02-2026 và Thông tư 74/2026/TT-BCT ngày 26-11-2026 (có hiệu lực từ ngày 01-12-2026) ban hành QCVN 29:2026/BCT về dầu thực vật tinh chế sản xuất, kinh doanh, nhập khẩu và xuất khẩu; đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-03",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về dầu thực vật tinh chế. Ký hiệu: QCVN 29:2026/BCT",
+            "trang_pdf": 2,
+            "sha256_pdf": "1a15b7be5f94052118518a5d9ed60b6bb117362ec5397dfb1c1f257b90712808"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 12 năm 2026.",
+            "trang_pdf": 2,
+            "sha256_pdf": "1a15b7be5f94052118518a5d9ed60b6bb117362ec5397dfb1c1f257b90712808"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "1. Đối với các sản phẩm dầu thực vật tinh chế đã tự công bố sản phẩm trước thời điểm Thông tư này có hiệu lực thi hành, tổ chức, cá nhân được tiếp tục sản xuất, kinh doanh, nhập khẩu sản phẩm cho đến khi hoàn thành công bố sản phẩm phù hợp với các quy định tại Quy chuẩn kỹ thuật này. 2. Tổ chức, cá nhân có trách nhiệm hoàn thành công bố sản phẩm theo quy định tại Quy chuẩn kỹ thuật này trong thời hạn 12 tháng kể từ ngày Thông tư này có hiệu lực.",
+            "trang_pdf": 2,
+            "sha256_pdf": "1a15b7be5f94052118518a5d9ed60b6bb117362ec5397dfb1c1f257b90712808"
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Trường hợp quy định của pháp luật viện dẫn trong Thông tư này được sửa đổi hoặc thay thế thì áp dụng theo văn bản mới.",
+            "trang_pdf": 2,
+            "sha256_pdf": "1a15b7be5f94052118518a5d9ed60b6bb117362ec5397dfb1c1f257b90712808"
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "1. Cục trưởng Cục Công nghiệp có trách nhiệm tổ chức, hướng dẫn, phổ biến, tuyên truyền, triển khai thực hiện Thông tư này. 2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân các tỉnh, thành phố; Thủ trưởng các cơ quan, đơn vị thuộc và trực thuộc Bộ Công Thương và các tổ chức, cá nhân liên quan đến hoạt động sản xuất, nhập khẩu, kinh doanh, lưu thông và xuất khẩu các sản phẩm dầu thực vật tinh chế chịu trách nhiệm thi hành Thông tư này. 3. Trong quá trình thực hiện, nếu có khó khăn vướng mắc, cơ quan, tổ chức, cá nhân kịp thời phản ánh bằng văn bản về Bộ Công Thương (Cục Công nghiệp) để được hướng dẫn hoặc nghiên cứu sửa đổi, bổ sung phù hợp./.",
+            "trang_pdf": 3,
+            "sha256_pdf": "1a15b7be5f94052118518a5d9ed60b6bb117362ec5397dfb1c1f257b90712808"
+          }
+        ]
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#851). Hợp nhất Thông tư 10/2026/TT-BCT và Thông tư 74/2026/TT-BCT về QCVN 29:2026/BCT đối với dầu thực vật tinh chế.",
+      "slug": "139-2026-vbhn-tt-bct",
+      "van": "45f22a9837859d0c5d0e62685a20f52ed5f32dffca4ecc7211c0f15765ccf7fe",
+      "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
     {
@@ -48445,6 +48816,16 @@
             "quan_he": "huong_dan",
             "so_hieu": "181/2025/NĐ-CP"
           }
+        ],
+        "bi_sua_doi_boi": [
+          {
+            "tu": "421/2026/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "181/2025/NĐ-CP",
+            "pham_vi": "thay thế Phụ lục II (Danh mục sản phẩm xuất khẩu là tài nguyên, khoáng sản khai thác đã chế biến thành sản phẩm khác) đã sửa đổi, bổ sung bởi Nghị định 359/2025/NĐ-CP và Nghị định 144/2026/NĐ-CP; quy định chuyển tiếp tại Điều 3 đối với các nhóm hàng 76.01–76.06, 74.03–74.07, 74.11, 79.01–79.05, 80.01–80.03 thông quan trước ngày 26-11-2026",
+            "tu_ngay": "2026-11-26",
+            "can_cu": "Điều 1, Điều 2 và Điều 3 Nghị định 421/2026/NĐ-CP"
+          }
         ]
       }
     },
@@ -64919,6 +65300,11 @@
             "tu": "74/2026/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "22/2026/NĐ-CP"
+          },
+          {
+            "tu": "78/2026/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "22/2026/NĐ-CP"
           }
         ]
       }
@@ -70008,41 +70394,6 @@
       "toan_van": "chua_co",
       "slug": "2350-tb-tchq-2023",
       "van": "b32b47e095d240cfbbba2995d34a1a83be9d48289929b29b6d16494e67ce3efb",
-      "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
-    },
-    {
-      "id": "vb:2353-qd-ttg-2026",
-      "so_hieu": "2353/QĐ-TTg",
-      "loai": "QUYET_DINH",
-      "ten": "Về việc thành lập Hội đồng cấp Nhà nước xét tặng danh hiệu “Thầy thuốc nhân dân”, “Thầy thuốc ưu tú” lần thứ 15 - năm 2027",
-      "co_quan": "TTG",
-      "ngay_ban_hanh": "2026-12-01",
-      "tinh_trang": "CHUA_XAC_MINH",
-      "nhanh": [
-        "chua-phan-loai"
-      ],
-      "nguon": [
-        {
-          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/2353_qdttg_01122026_1-signed.signed.pdf",
-          "bac": "A",
-          "truy_cap": "2026-12-02"
-        },
-        {
-          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220444",
-          "bac": "A",
-          "truy_cap": "2026-12-02"
-        }
-      ],
-      "xac_minh": {
-        "muc": "CHUA_XAC_MINH",
-        "hieu_luc_da_doi_chieu": false,
-        "ngay": "2026-12-02",
-        "boi": "radar-auto-stub"
-      },
-      "ghi_chu": "Stub tự động từ trạm: vanban_chinhphu — chờ tu-tai-toan-van tải PDF bậc A và đối chiếu hiệu lực.",
-      "slug": "2353-qd-ttg-2026",
-      "van": "fb69a55dd5babb9e3f27c131cd1468f50c3822f13d5b3a7081ea5152ef870d5c",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -85914,6 +86265,60 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:3044-tchq-txnk-2024",
+      "so_hieu": "3044/TCHQ-TXNK",
+      "so_hieu_khac": [
+        "3044/2024/TCHQ-TXNK",
+        "3044/TCHQ-TXNK/2024"
+      ],
+      "loai": "CONG_VAN",
+      "ten": "Về việc mã số HS mặt hàng màng cuộn",
+      "co_quan": "TCHQ",
+      "ngay_ban_hanh": "2024-06-26",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "phan-loai-hs/quy-trinh-phan-loai",
+        "phan-loai-hs/thong-bao-phan-loai",
+        "hai-quan/so-tay-nghiep-vu"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "54/2014/QH13",
+          "08/2015/NĐ-CP",
+          "38/2015/TT-BTC",
+          "39/2018/TT-BTC",
+          "31/2022/TT-BTC"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://thuvienphapluat.vn/cong-van/Xuat-nhap-khau/Cong-van-3044-TCHQ-TXNK-2024-ma-so-HS-mat-hang-mang-cuon-615242.aspx",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://luatvietnam.vn/xuat-nhap-khau/cong-van-3044-tchq-txnk-cua-tong-cuc-hai-quan-ve-ma-so-hs-mat-hang-358037-d6.html",
+          "truy_cap": "2026-12-03"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_B",
+        "pham_vi": "Công văn số 3044/TCHQ-TXNK ban hành ngày 26-06-2024 của Tổng cục Hải quan trả lời Công ty TNHH NML Toàn Cầu về mã số HS mặt hàng màng cuộn khai báo tên thương mại \"PET/CPP Film\" (yêu cầu căn cứ hàm lượng từng loại polymer, tài liệu kỹ thuật nhà sản xuất theo Thông tư 31/2022/TT-BTC hoặc thực hiện thủ tục xác định trước mã số theo Điều 18, 28 Luật Hải quan 54/2014/QH13, Điều 23, 24 NĐ 08/2015/NĐ-CP và khoản 3 Điều 1 TT 39/2018/TT-BTC); xác minh chéo qua nguồn bậc B (thuvienphapluat.vn, luatvietnam.vn).",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-03",
+        "boi": "antigravity@ozvietnam",
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-03",
+          "viec_tiep": "Công văn hướng dẫn phân loại của Tổng cục Hải quan ngày 26-06-2024; chờ thu thập tệp PDF gốc trên files.customs.gov.vn."
+        }
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#846). Hướng dẫn căn cứ hồ sơ kỹ thuật (hàm lượng polymer thành phần) và thủ tục xác định trước mã số đối với mặt hàng màng nhựa ghép dạng cuộn (PET/CPP Film).",
+      "slug": "3044-tchq-txnk-2024",
+      "van": "c01020d51456daa9122a7e5693ce0ac3208b74595b11154b69b74863a02bfb45",
+      "bac_nguon_cao_nhat": "B",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:3054-tb-tchq-2022",
       "so_hieu": "3054/TB-TCHQ/2022",
       "loai": "THONG_BAO",
@@ -87505,6 +87910,11 @@
             "so_hieu": "31/2022/TT-BTC"
           },
           {
+            "tu": "1310/TCHQ-TXNK",
+            "quan_he": "huong_dan",
+            "so_hieu": "31/2022/TT-BTC"
+          },
+          {
             "tu": "1392/CHQ-NVTHQ",
             "quan_he": "huong_dan",
             "so_hieu": "31/2022/TT-BTC"
@@ -87531,6 +87941,11 @@
           },
           {
             "tu": "23489/CHQ-NVTHQ",
+            "quan_he": "huong_dan",
+            "so_hieu": "31/2022/TT-BTC"
+          },
+          {
+            "tu": "3044/TCHQ-TXNK",
             "quan_he": "huong_dan",
             "so_hieu": "31/2022/TT-BTC"
           },
@@ -94005,6 +94420,51 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:33-2023-tt-bct",
+      "so_hieu": "33/2023/TT-BCT",
+      "so_hieu_khac": [
+        "QCVN 12-21:2023/BCT"
+      ],
+      "loai": "THONG_TU",
+      "ten": "Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - kíp nổ vi sai phi điện trên mặt dùng cho lộ thiên, mỏ hầm lò, công trình ngầm không có khí bụi nổ",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2023-12-21",
+      "hieu_luc_tu": "2024-07-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bct"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "68/2006/QH11",
+          "05/2007/QH12"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209384",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/33-bct.pdf",
+          "truy_cap": "2026-12-03"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/33-2023-tt-bct.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu thẻ vanban.chinhphu.vn (docid=209384) và đọc trực tiếp trang 1–3 bản PDF ký số 33-bct.pdf (24 trang, SHA-256 9bd0ed8f464b46dfc35783659d966c51b7a4a7d39e1feaa4e42d5a46015b247d, Thứ trưởng Nguyễn Sinh Nhật Tân ký ngày 21-12-2023): Điều 1 ban hành QCVN 12-21:2023/BCT; Điều 2 khoản 1 và khoản 2 quy định Thông tư và QCVN 12-21:2023/BCT có hiệu lực từ ngày 01-07-2024; khoản 3 Điều 2 quy định chuyển tiếp đối với sản phẩm kíp nổ vi sai phi điện trên mặt đã công bố hợp quy theo QCVN 07:2012/BCT trước ngày 01-07-2024. Đối chiếu tình trạng hiện tại trên vanban.chinhphu.vn: đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-03",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#847). Ban hành QCVN 12-21:2023/BCT về an toàn sản phẩm vật liệu nổ công nghiệp - kíp nổ vi sai phi điện trên mặt (mã HS 3603.40.00); lưu ý Thông tư về kiểm tra, xác định xuất xứ hàng hóa XNK của Bộ Tài chính là 33/2023/TT-BTC (33-2023-tt-btc.yaml).",
+      "slug": "33-2023-tt-bct",
+      "van": "cc64671861931a4e5b1254ca30937c67ddf8f50b71f3100c5d8122a336ac7cfb",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:33-2023-tt-btc",
@@ -103775,6 +104235,11 @@
             "tu": "74/2026/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "37/2026/NĐ-CP"
+          },
+          {
+            "tu": "78/2026/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "37/2026/NĐ-CP"
           }
         ]
       }
@@ -105605,6 +106070,11 @@
           },
           {
             "tu": "23606/CHQ-NVTHQ",
+            "quan_he": "huong_dan",
+            "so_hieu": "38/2015/TT-BTC"
+          },
+          {
+            "tu": "3044/TCHQ-TXNK",
             "quan_he": "huong_dan",
             "so_hieu": "38/2015/TT-BTC"
           },
@@ -108236,6 +108706,11 @@
           },
           {
             "tu": "23606/CHQ-NVTHQ",
+            "quan_he": "huong_dan",
+            "so_hieu": "39/2018/TT-BTC"
+          },
+          {
+            "tu": "3044/TCHQ-TXNK",
             "quan_he": "huong_dan",
             "so_hieu": "39/2018/TT-BTC"
           },
@@ -114835,6 +115310,48 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:419-2026-nd-cp",
+      "so_hieu": "419/2026/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định xử phạt vi phạm hành chính trong lĩnh vực khoáng sản",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2026-11-23",
+      "hieu_luc_tu": "2027-01-15",
+      "tinh_trang": "CHUA_CO_HIEU_LUC",
+      "nhanh": [
+        "xu-phat",
+        "kiem-tra-chuyen-nganh/bnnmt",
+        "kiem-tra-chuyen-nganh/bct"
+      ],
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220359",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/419_2026_ndcp_23112026-signed.signed.pdf",
+          "truy_cap": "2026-12-03"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu thẻ vanban.chinhphu.vn (docid=220359) và đọc trực tiếp trang 1, trang 60–62 bản PDF ký số bậc A trên datafiles.chinhphu.vn (419_2026_ndcp_23112026-signed.signed.pdf, 62 trang, Phó Thủ tướng Phạm Gia Túc ký ngày 23-11-2026 theo đề nghị của Bộ trưởng Bộ Công Thương): gồm 4 Chương, 74 Điều; khoản 1 Điều 73 quy định Nghị định có hiệu lực thi hành từ ngày 15-01-2027; khoản 2 Điều 73 bãi bỏ các nội dung liên quan tới lĩnh vực khoáng sản tại Chương I, bãi bỏ Chương III, Chương IV của Nghị định 36/2020/NĐ-CP ngày 24-03-2020 (đã sửa đổi, bổ sung tại Nghị định 04/2022/NĐ-CP ngày 06-01-2022). Tại thời điểm đối chiếu (2026-12-03) văn bản chưa tới ngày có hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-03",
+          "viec_tiep": "Tệp PDF ký số trên datafiles.chinhphu.vn là bản scan 62 trang nặng 24,8 MB; chờ bản Công báo điện tử nhẹ có lớp chữ để nạp toan_van."
+        },
+        "ngay": "2026-12-03",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#854). Quy định xử phạt vi phạm hành chính trong lĩnh vực khoáng sản (hướng dẫn Luật Địa chất và khoáng sản 54/2024/QH15), có hiệu lực từ ngày 15-01-2027.",
+      "slug": "419-2026-nd-cp",
+      "van": "703887f8a2e47451f0e8c259d2c1ed035a892b82ec409c3a35555d59fb3ccf9f",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:4192-tb-tchq-2018",
       "so_hieu": "4192/TB-TCHQ/2018",
       "loai": "THONG_BAO",
@@ -115541,7 +116058,15 @@
       "slug": "42-2024-qh15",
       "van": "13dc3c69f83f1f64cb3a65a5ad545d306d92a5285fc6508a271037fa6fc40e82",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "78/2026/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "42/2024/QH15"
+          }
+        ]
+      }
     },
     {
       "id": "vb:42-2026-tt-bct",
@@ -115595,6 +116120,53 @@
       ],
       "slug": "42-2026-tt-bct",
       "van": "89e675bfc2140948344bbcacd1e4fbb6c1f5deb5e7282a2e7bdc5b7ccc3d54aa",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:421-2026-nd-cp",
+      "so_hieu": "421/2026/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Thay thế Phụ lục II ban hành kèm theo Nghị định số 181/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ quy định chi tiết thi hành một số điều của Luật Thuế giá trị gia tăng được sửa đổi, bổ sung bởi Nghị định số 359/2025/NĐ-CP và Nghị định số 144/2026/NĐ-CP",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2026-11-26",
+      "hieu_luc_tu": "2026-11-26",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "thue/thue-noi-dia-khau-nk",
+        "thue/bieu-thue"
+      ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "181/2025/NĐ-CP",
+            "pham_vi": "thay thế Phụ lục II (Danh mục sản phẩm xuất khẩu là tài nguyên, khoáng sản khai thác đã chế biến thành sản phẩm khác) đã sửa đổi, bổ sung bởi Nghị định 359/2025/NĐ-CP và Nghị định 144/2026/NĐ-CP; quy định chuyển tiếp tại Điều 3 đối với các nhóm hàng 76.01–76.06, 74.03–74.07, 74.11, 79.01–79.05, 80.01–80.03 thông quan trước ngày 26-11-2026",
+            "tu_ngay": "2026-11-26",
+            "can_cu": "Điều 1, Điều 2 và Điều 3 Nghị định 421/2026/NĐ-CP"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220382",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/421_2026_ndcp_26112026-signed.signed.pdf",
+          "truy_cap": "2026-12-03"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/421-2026-nd-cp.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF ký số bậc A trên datafiles.chinhphu.vn (421_2026_ndcp_26112026-signed.signed.pdf, 9 trang, SHA-256 bfd956244beaf5a321a7dbb99a6256b8ee1ff77f09b7eb3827ab504791afa07d, Phó Thủ tướng Nguyễn Văn Thắng ký ngày 26-11-2026) và đối chiếu thẻ vanban.chinhphu.vn (docid=220382): Điều 1 thay thế Phụ lục II kèm theo Nghị định 181/2025/NĐ-CP (đã sửa đổi, bổ sung bởi Nghị định 359/2025/NĐ-CP và Nghị định 144/2026/NĐ-CP); Điều 2 quy định có hiệu lực thi hành kể từ ngày 26-11-2026; Điều 3 quy định chuyển tiếp đối với hàng hóa xuất khẩu thuộc các nhóm hàng 76.01–76.06, 74.03–74.07, 74.11, 79.01–79.05, 80.01–80.03 đã thông quan trước ngày 26-11-2026 mà thời điểm xác định thuế GTGT theo khoản 1 Điều 15 NĐ 181/2025/NĐ-CP từ ngày 26-11-2026. Đối chiếu tình trạng hiện tại trên vanban.chinhphu.vn: đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-03",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#855). Thay thế Phụ lục II Nghị định 181/2025/NĐ-CP về danh mục sản phẩm xuất khẩu là tài nguyên, khoáng sản khai thác đã chế biến thành sản phẩm khác (đưa một số nhóm nhôm, đồng, kẽm, thiếc ra khỏi Phụ lục II), có hiệu lực từ ngày 26-11-2026.",
+      "slug": "421-2026-nd-cp",
+      "van": "95be68aaeb9b4f15b892e46d1377d22b23d0bb6ed9503923a0c5ae11399e3228",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -130560,6 +131132,11 @@
             "so_hieu": "54/2014/QH13"
           },
           {
+            "tu": "3044/TCHQ-TXNK",
+            "quan_he": "huong_dan",
+            "so_hieu": "54/2014/QH13"
+          },
+          {
             "tu": "38/2015/TT-BTC",
             "quan_he": "huong_dan",
             "so_hieu": "54/2014/QH13"
@@ -131314,6 +131891,51 @@
       "slug": "5439-tb-tchq-2022",
       "van": "a55b83c0979c6e8b4c2fc9738191a543f1992504e86e25342b4ab0884d635006",
       "bac_nguon_cao_nhat": "C",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:544-tchq-txnk-2018",
+      "so_hieu": "544/TCHQ-TXNK",
+      "so_hieu_khac": [
+        "544/2018/TCHQ-TXNK",
+        "544/TCHQ-TXNK/2018"
+      ],
+      "loai": "CONG_VAN",
+      "ten": "V/v phân loại Loa kéo di động",
+      "co_quan": "TCHQ",
+      "ngay_ban_hanh": "2018-01-26",
+      "hieu_luc_tu": "2018-01-26",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "phan-loai-hs/thong-bao-phan-loai",
+        "hai-quan/so-tay-nghiep-vu"
+      ],
+      "nguon": [
+        {
+          "url": "https://www.customs.gov.vn/index.jsp?pageId=3&id=52886&cid=1294",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://files.customs.gov.vn/CustomsCMS/TP_HO_CHI_MINH/2020/Web/Data/DocumentAttachments/544-TCHQ-TXNK.pdf",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://thuvienphapluat.vn/cong-van/Xuat-nhap-khau/Cong-van-544-TCHQ-TXNK-2018-phan-loai-mat-hang-Loa-keo-di-dong-374101.aspx",
+          "truy_cap": "2026-12-03"
+        }
+      ],
+      "toan_van": "raw/download/files.customs.gov.vn/544-tchq-txnk.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn bản PDF ký gốc có dấu đỏ trên Cổng Hải quan (files.customs.gov.vn/CustomsCMS/TP_HO_CHI_MINH/2020/Web/Data/DocumentAttachments/544-TCHQ-TXNK.pdf, id=52886, 1 trang, SHA-256 59f703966dbe34b41d3cfecd25af2dc4196f3304ce99c4bd7dedf6b82d36a4a2, Phó Cục trưởng Cục Thuế XNK Trịnh Mạc Linh ký ngày 26-01-2018): phúc đáp Công văn 3978/HQHCM-TXNK ngày 27-12-2017 của Cục Hải quan TP. Hồ Chí Minh, hướng dẫn phân loại mặt hàng Loa kéo di động (bộ tăng âm điện tích hợp chức năng xử lý âm thanh, Bluetooth, thu Radio FM, micro không dây, bình ắc quy 12VDC, công suất dưới 240W) vào nhóm 85.18, phân nhóm 8518.50 (- Bộ tăng âm điện), mã số 8518.50.90 (- - Loại khác). Đối chiếu trên customs.gov.vn và thuvienphapluat.vn: chưa có văn bản bãi bỏ hoặc thay thế, tiếp tục được dẫn chiếu thống nhất tại các công văn hướng dẫn sau (2746/TCHQ-TXNK, 2437/TCHQ-TXNK).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-03",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#849). Hướng dẫn phân loại mặt hàng Loa kéo di động (bộ tăng âm điện tích hợp Bluetooth, Radio FM, micro không dây, ắc quy 12VDC) vào mã HS 8518.50.90.",
+      "slug": "544-tchq-txnk-2018",
+      "van": "9b09ab84544ce568a4a2cac6905438d248da6547c38f347d46734947349f868d",
+      "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
     {
@@ -144588,7 +145210,17 @@
             "so_hieu": "68/2006/QH11"
           },
           {
+            "tu": "33/2023/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "68/2006/QH11"
+          },
+          {
             "tu": "68/2026/TT-BNNMT",
+            "quan_he": "huong_dan",
+            "so_hieu": "68/2006/QH11"
+          },
+          {
+            "tu": "78/2026/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "68/2006/QH11"
           }
@@ -151026,7 +151658,20 @@
       "slug": "74-2026-tt-bct",
       "van": "18fb55b2f43d75ca5e873e41718314ff6f945256496db4e21c039813b3baee9d",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "duoc_hop_nhat_boi": [
+          {
+            "tu": "138/2026/VBHN-TT-BCT",
+            "quan_he": "hop_nhat",
+            "so_hieu": "74/2026/TT-BCT"
+          },
+          {
+            "tu": "139/2026/VBHN-TT-BCT",
+            "quan_he": "hop_nhat",
+            "so_hieu": "74/2026/TT-BCT"
+          }
+        ]
+      }
     },
     {
       "id": "vb:74-2026-vbhn-tt-bct",
@@ -153014,40 +153659,73 @@
     {
       "id": "vb:78-2026-tt-bct",
       "so_hieu": "78/2026/TT-BCT",
+      "so_hieu_khac": [
+        "QCVN 12-32:2026/BCT"
+      ],
       "loai": "THONG_TU",
-      "ten": "Thông tư Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - thuốc nổ hỗn hợp của các loại thuốc nổ mạnh đơn chất",
+      "ten": "Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - thuốc nổ hỗn hợp của các loại thuốc nổ mạnh đơn chất",
       "co_quan": "BCT",
       "ngay_ban_hanh": "2026-11-30",
-      "tinh_trang": "CHUA_XAC_MINH",
+      "hieu_luc_tu": "2027-07-01",
+      "tinh_trang": "CHUA_CO_HIEU_LUC",
       "nhanh": [
         "kiem-tra-chuyen-nganh/bct"
       ],
+      "quan_he": {
+        "huong_dan": [
+          "68/2006/QH11",
+          "42/2024/QH15",
+          "05/2007/QH12",
+          "22/2026/NĐ-CP",
+          "37/2026/NĐ-CP"
+        ]
+      },
       "nguon": [
         {
-          "url": "https://moit.gov.vn/upload/2005517/20261202/1_TT_2026_78_9f7e4.pdf",
-          "bac": "A",
-          "truy_cap": "2026-12-02"
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220476",
+          "truy_cap": "2026-12-03"
         },
         {
-          "url": "https://moit.gov.vn/upload/2005517/20261202/1_TT_2026_78_9f7e4.pdf#zoom=100",
-          "bac": "A",
-          "truy_cap": "2026-12-02"
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/78-bct.signed.pdf",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://moit.gov.vn/upload/2005517/20261202/1_TT_2026_78_9f7e4.pdf",
+          "truy_cap": "2026-12-03"
         },
         {
           "url": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/thong-tu-quy-chuan-ky-thuat-quoc-gia-ve-an-toan-san-pham-vat-lieu-no-cong-nghiep-thuoc-no-hon-hop-cua-cac-loai-thuoc-no-.html",
-          "bac": "A",
-          "truy_cap": "2026-12-02"
+          "truy_cap": "2026-12-03"
         }
       ],
+      "toan_van": "raw/download/moit.gov.vn/78-2026-tt-bct.pdf",
       "xac_minh": {
-        "muc": "CHUA_XAC_MINH",
-        "hieu_luc_da_doi_chieu": false,
-        "ngay": "2026-12-02",
-        "boi": "radar-auto-stub"
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn bản PDF gốc trên Cổng Bộ Công Thương (1_TT_2026_78_9f7e4.pdf, 24 trang, SHA-256 8c301909d6dba64dae1ce23424bc4998090295b7b515712b27f02ba78e702433) cùng thẻ vanban.chinhphu.vn (docid=220476) và tệp ký số 78-bct.signed.pdf: Thứ trưởng Trương Thanh Hoài ký ban hành ngày 30-11-2026; Điều 1 ban hành QCVN 12-32:2026/BCT về an toàn sản phẩm vật liệu nổ công nghiệp - thuốc nổ hỗn hợp của các loại thuốc nổ mạnh đơn chất; Điều 2 quy định có hiệu lực thi hành từ ngày 01-07-2027 (không có điều khoản bãi bỏ/thay thế thông tư cũ). Tại thời điểm đối chiếu (2026-12-03) văn bản chưa tới ngày có hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-03",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Ban hành Quy chuẩn kỹ thuật quốc gia Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - thuốc nổ hỗn hợp của các loại thuốc nổ mạnh đơn chất. Ký hiệu: QCVN 12-32:2026/BCT.",
+            "sha256_pdf": "8c301909d6dba64dae1ce23424bc4998090295b7b515712b27f02ba78e702433"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Hiệu lực thi hành Thông tư này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2027.",
+            "sha256_pdf": "8c301909d6dba64dae1ce23424bc4998090295b7b515712b27f02ba78e702433"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Tổ chức thực hiện Chánh Văn phòng Bộ, Cục trưởng Cục Kỹ thuật an toàn và Môi trường công nghiệp, Thủ trưởng các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./.",
+            "sha256_pdf": "8c301909d6dba64dae1ce23424bc4998090295b7b515712b27f02ba78e702433"
+          }
+        ]
       },
-      "ghi_chu": "Stub tự động từ trạm: moit_vbpl — chờ tu-tai-toan-van tải PDF bậc A và đối chiếu hiệu lực.",
+      "ghi_chu": "Radar 02-12-2026 (#858): ban hành QCVN 12-32:2026/BCT đối với sản phẩm thuốc nổ hỗn hợp của các loại thuốc nổ mạnh đơn chất sản xuất, nhập khẩu, kinh doanh, sử dụng tại Việt Nam; có hiệu lực từ 01-07-2027.",
       "slug": "78-2026-tt-bct",
-      "van": "bfa3a692ebbc39f10f300a1733eec5993246c8ae0fd61dd0864ad262171014be",
+      "van": "248bcc4d53db0dbaff738f2869c9e2733d1c0341df34b7587bc2596b2f65d2fd",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },

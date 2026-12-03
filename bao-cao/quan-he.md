@@ -260,6 +260,11 @@ flowchart LR
   n_120_2024_N__CP["120/2024/NĐ-CP<br/>còn hiệu lực"]
   n_129_2024_N__CP["129/2024/NĐ-CP<br/>còn hiệu lực"]
   n_91_2016_N__CP["91/2016/NĐ-CP<br/>còn hiệu lực"]
+  n_138_2026_VBHN_TT_BCT["138/2026/VBHN-TT-BCT<br/>còn hiệu lực"]
+  n_09_2026_TT_BCT["09/2026/TT-BCT<br/>chưa có trong sổ"]
+  n_74_2026_TT_BCT["74/2026/TT-BCT<br/>còn hiệu lực"]
+  n_139_2026_VBHN_TT_BCT["139/2026/VBHN-TT-BCT<br/>còn hiệu lực"]
+  n_10_2026_TT_BCT["10/2026/TT-BCT<br/>chưa có trong sổ"]
   n_30_2014_TT_BNNPTNT["30/2014/TT-BNNPTNT<br/>hết hiệu lực"]
   n_146_2025_QH15["146/2025/QH15<br/>còn hiệu lực"]
   n_41_2013_QH13["41/2013/QH13<br/>hết hiệu lực một phần"]
@@ -360,9 +365,6 @@ flowchart LR
   n_24_2018_TT_BNNPTNT["24/2018/TT-BNNPTNT<br/>chưa có trong sổ"]
   n_73_2021_QH14["73/2021/QH14<br/>còn hiệu lực"]
   n_23_2000_QH10["23/2000/QH10<br/>hết hiệu lực"]
-  n_74_2026_TT_BCT["74/2026/TT-BCT<br/>còn hiệu lực"]
-  n_09_2026_TT_BCT["09/2026/TT-BCT<br/>chưa có trong sổ"]
-  n_10_2026_TT_BCT["10/2026/TT-BCT<br/>chưa có trong sổ"]
   n_78_2025_QH15["78/2025/QH15<br/>còn hiệu lực"]
   n_05_2007_QH12["05/2007/QH12<br/>còn hiệu lực"]
   n_6266_Q__BCA["6266/QĐ-BCA<br/>chưa xác minh"]
@@ -431,6 +433,10 @@ flowchart LR
   n_120_2024_N__CP -->|sửa đổi từ 2024-11-15| n_102_2020_N__CP
   n_129_2024_N__CP -->|sửa đổi từ 2024-11-30| n_91_2016_N__CP
   n_129_2024_N__CP -->|sửa đổi từ 2024-11-30| n_155_2018_N__CP
+  n_138_2026_VBHN_TT_BCT -->|hợp nhất| n_09_2026_TT_BCT
+  n_138_2026_VBHN_TT_BCT -->|hợp nhất| n_74_2026_TT_BCT
+  n_139_2026_VBHN_TT_BCT -->|hợp nhất| n_10_2026_TT_BCT
+  n_139_2026_VBHN_TT_BCT -->|hợp nhất| n_74_2026_TT_BCT
   n_14_2024_TT_BNNPTNT -->|thay thế từ 2024-12-15| n_30_2014_TT_BNNPTNT
   n_146_2025_QH15 -->|sửa đổi| n_41_2013_QH13
   n_146_2025_QH15 -->|sửa đổi| n_79_2015_QH13
@@ -831,6 +837,8 @@ flowchart LR
   n_2711_Q__BKHCN["2711/QĐ-BKHCN<br/>hết hiệu lực một phần"]
   n_41_2022_TT_BCT["41/2022/TT-BCT<br/>còn hiệu lực"]
   n_11_2020_TT_BCT["11/2020/TT-BCT<br/>còn hiệu lực"]
+  n_421_2026_N__CP["421/2026/NĐ-CP<br/>còn hiệu lực"]
+  n_181_2025_N__CP["181/2025/NĐ-CP<br/>còn hiệu lực"]
   n_43_2026_NQ_CP["43/2026/NQ-CP<br/>còn hiệu lực"]
   n_19_2026_QH16["19/2026/QH16<br/>còn hiệu lực"]
   n_66_2025_QH15["66/2025/QH15<br/>còn hiệu lực"]
@@ -884,6 +892,7 @@ flowchart LR
   n_3830_Q__BKHCN -->|sửa đổi Hủy bỏ sản phẩm có mã HS 9405.11.99 tại Quyết định số 367/QĐ-BKHCN ngày 12-03-2024 từ 2025-11-21| n_367_Q__BKHCN
   n_3830_Q__BKHCN -->|sửa đổi Bãi bỏ mã HS 9405.11.99 tại mục 10.4 (bóng đèn có đi-ốt phát sáng LED thông dụng cố định) trong Phụ lục Danh mục sản phẩm, hàng hóa nhóm 2 từ 2025-11-21| n_2711_Q__BKHCN
   n_41_2022_TT_BCT -->|sửa đổi Phụ lục II tại điểm b khoản 1 Điều 4 (sửa đổi cụm từ tại cột thứ 3 của Nhóm HS 5309 đến 5311) từ 2023-02-20| n_11_2020_TT_BCT
+  n_421_2026_N__CP -->|sửa đổi thay thế Phụ lục II (Danh mục sản phẩm xuất khẩu là tài nguyên, khoáng sản khai thác đã chế biến thành sản phẩm khác) đã sửa đổi, bổ sung bởi Nghị định 359/2025/NĐ-CP và Nghị định 144/2026/NĐ-CP; quy định chuyển tiếp tại Điều 3 đối với các nhóm hàng 76.01–76.06, 74.03–74.07, 74.11, 79.01–79.05, 80.01–80.03 thông quan trước ngày 26-11-2026 từ 2026-11-26| n_181_2025_N__CP
   n_43_2026_NQ_CP -->|sửa đổi Kéo dài thời hạn áp dụng Điều 1 (thuế bảo vệ môi trường) và Điều 2 (thuế giá trị gia tăng) đối với xăng, dầu và nhiên liệu bay đến hết ngày 31/12/2026 từ 2026-10-01| n_19_2026_QH16
   n_56_2024_QH15 -->|sửa đổi từ 2025-01-01| n_38_2019_QH14
   n_66_2025_QH15 -->|thay thế Điều 8 (sửa đổi, bổ sung một số điều của Luật Thuế tiêu thụ đặc biệt) từ 2026-01-01| n_03_2022_QH15
