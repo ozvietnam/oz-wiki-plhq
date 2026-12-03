@@ -171,8 +171,9 @@ check(
   JSON.stringify({ totalCheckedRefs, missingSoHieu: missingSoHieu.slice(0, 5), missingDieu }),
 );
 
-// 7. Kiểm tra 0% trùng lặp câu hỏi với cau-hoi-nghiep-vu.yaml (60) + holdout-thuc-chien.yaml (48) + nội bộ 200 câu
+// 7. Kiểm tra 0% trùng lặp câu hỏi với cau-hoi-nghiep-vu.yaml + holdout-thuc-chien.yaml + nội bộ 200 câu
 const existingNormSet = new Set([...devQs, ...holdoutQs].map((q) => chuanCau(q.cau_hoi)));
+const expectedExistingCount = devQs.length + holdoutQs.length;
 const overlapWithOld = qs.filter((q) => existingNormSet.has(chuanCau(q.cau_hoi)));
 const seenInternal = new Set();
 const internalDups = [];
@@ -182,9 +183,9 @@ for (const q of qs) {
   seenInternal.add(nq);
 }
 check(
-  '0% trùng câu hỏi với cau-hoi-nghiep-vu.yaml (60 câu), holdout-thuc-chien.yaml (48 câu) và 0% trùng nội bộ',
-  existingNormSet.size === 108 && overlapWithOld.length === 0 && internalDups.length === 0,
-  JSON.stringify({ existingCount: existingNormSet.size, overlapWithOld: overlapWithOld.map((x) => x.id), internalDups }),
+  `0% trùng câu hỏi với cau-hoi-nghiep-vu.yaml (${devQs.length} câu), holdout-thuc-chien.yaml (${holdoutQs.length} câu) và 0% trùng nội bộ`,
+  existingNormSet.size === expectedExistingCount && overlapWithOld.length === 0 && internalDups.length === 0,
+  JSON.stringify({ existingCount: existingNormSet.size, expectedExistingCount, overlapWithOld: overlapWithOld.map((x) => x.id), internalDups }),
 );
 
 // 8. Unit test B1 + B2: gộp trạng thái toàn Điều nghiêm ngặt & kiểm 4 biến thể hợp đồng tac_dong_sau_ngay

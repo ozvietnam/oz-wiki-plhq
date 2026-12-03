@@ -1,8 +1,8 @@
-# Bộ câu hỏi Holdout thực chiến (48 câu MÙ — tách hoàn toàn khỏi 60 câu dev eval/cau-hoi-nghiep-vu.yaml)
+# Bộ câu hỏi Holdout thực chiến (76 câu MÙ — tách hoàn toàn khỏi 60 câu dev eval/cau-hoi-nghiep-vu.yaml và 200 câu eval/cau-hoi-kho-200.yaml)
 # QUY TẮC NGHIÊM NGẶT: Tuyệt đối KHÔNG viết từ khóa hay ngoại lệ vá riêng theo từng câu trong tệp này.
-# Chỉ dùng để đo năng lực tổng quát hóa thật sự của engine tra cứu qua các pha Wave 25 -> Wave 29.
-phien_ban: '2026-11-25'
-tong_so_cau: 48
+# Chỉ dùng để đo năng lực tổng quát hóa thật sự của engine tra cứu qua các pha Wave 25 -> Wave 41.
+phien_ban: '2026-12-03'
+tong_so_cau: 76
 cau_hoi:
   # ==================== NHÓM 1: NGHIỆP VỤ MỚI (10 câu) ====================
   - id: HO-01
@@ -241,3 +241,152 @@ cau_hoi:
   - id: HO-48
     nhom: ngoai_pham_vi_oos
     cau_hoi: Tranh chấp hợp đồng thuê căn hộ chung cư khi bên thuê chậm thanh toán tiền đặt cọc xử lý thế nào?
+
+  # ==================== MỞ RỘNG WAVE 37-40 (28 câu mù mới HO-49 -> HO-76) ====================
+  - id: HO-49
+    nhom: nghiep_vu_moi
+    cau_hoi: Lô hàng nhập khẩu từ Hàn Quốc muốn hưởng ưu đãi thuế quan AKFTA với C/O mẫu AK áp dụng quy tắc xuất xứ theo thông tư nào mới từ ngày 01/05/2026?
+    van_ban_ky_vong: [49/2025/TT-BCT]
+
+  - id: HO-50
+    nhom: nghiep_vu_moi
+    cau_hoi: Hàng hóa xuất nhập khẩu theo Hiệp định thương mại tự do Việt Nam - I-xra-en (VIFTA) muốn tự chứng nhận xuất xứ hoặc cấp C/O VIFTA thực hiện theo thông tư nào?
+    van_ban_ky_vong: [11/2024/TT-BCT]
+
+  - id: HO-51
+    nhom: nghiep_vu_moi
+    cau_hoi: Hàng hóa xuất khẩu sang UAE theo Hiệp định Đối tác kinh tế toàn diện CEPA có được cấp C/O sau ngày xuất khẩu hoặc dùng hóa đơn bên thứ ba theo thông tư nào?
+    van_ban_ky_vong: [24/2026/TT-BCT]
+
+  - id: HO-52
+    nhom: nghiep_vu_moi
+    cau_hoi: Kết quả rà soát lần thứ nhất vụ việc chống bán phá giá cáp thép dự ứng lực (AR01.AD17) điều chỉnh mức thuế CBPG và giữ hiệu lực quyết định miễn trừ theo văn bản nào?
+    van_ban_ky_vong: [2927/QĐ-BCT, 143/QĐ-BCT]
+
+  - id: HO-53
+    nhom: nghiep_vu_moi
+    cau_hoi: Bộ Công Thương ban hành quyết định nào để khởi xướng điều tra chống bán phá giá đối với thép không gỉ cán nguội từ Trung Quốc, Indonesia và Đài Loan (AD25)?
+    van_ban_ky_vong: [2948/QĐ-BCT]
+
+  - id: HO-54
+    nhom: nghiep_vu_moi
+    cau_hoi: Thanh nhôm hợp kim nhập khẩu có thuộc diện xem xét miễn trừ thuế chống bán phá giá không và cơ quan nào có thẩm quyền quyết định miễn trừ phòng vệ thương mại?
+    van_ban_ky_vong: [23489/CHQ-NVTHQ, 86/2025/NĐ-CP]
+
+  - id: HO-55
+    nhom: nghiep_vu_moi
+    cau_hoi: Kiểm tra, chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường đối với ô tô M1 và linh kiện nhập khẩu theo Hiệp định EVFTA và UKVFTA thực hiện theo nghị định nào?
+    van_ban_ky_vong: [60/2023/NĐ-CP]
+
+  - id: HO-56
+    nhom: nghiep_vu_moi
+    cau_hoi: Doanh nghiệp nhập khẩu hàng hóa có mức độ rủi ro cao thuộc phạm vi Bộ Công Thương phải thực hiện truy xuất nguồn gốc trên hệ thống verigoods.vn theo thông tư nào?
+    van_ban_ky_vong: [31/2026/TT-BCT]
+
+  - id: HO-57
+    nhom: bay_van_ban_cu
+    cau_hoi: Điều tra áp dụng biện pháp tự vệ, chống bán phá giá, chống lẩn tránh hiện nay còn áp dụng theo Nghị định 10/2018/NĐ-CP không hay đã có nghị định nào thay thế?
+    van_ban_thay_the_ky_vong: [86/2025/NĐ-CP]
+    van_ban_cu_can_tranh_nham: 10/2018/NĐ-CP
+
+  - id: HO-58
+    nhom: bay_van_ban_cu
+    tai_ngay: '2027-01-20'
+    cau_hoi: Từ ngày 05/01/2027, xử phạt vi phạm hành chính trong lĩnh vực khoa học và công nghệ còn áp dụng Nghị định 51/2019/NĐ-CP không hay thay thế bằng nghị định nào?
+    van_ban_thay_the_ky_vong: [415/2026/NĐ-CP]
+    van_ban_cu_can_tranh_nham: 51/2019/NĐ-CP
+
+  - id: HO-59
+    nhom: bay_van_ban_cu
+    tai_ngay: '2027-01-20'
+    cau_hoi: Cơ sở dữ liệu chuyên ngành thủy sản xuất nhập khẩu và kiểm dịch giống thủy sản từ ngày 15/01/2027 còn áp dụng Thông tư 24/2018/TT-BNNPTNT không hay thay thế bằng thông tư nào?
+    van_ban_thay_the_ky_vong: [70/2026/TT-BNNMT]
+    van_ban_cu_can_tranh_nham: 24/2018/TT-BNNPTNT
+
+  - id: HO-60
+    nhom: bay_van_ban_cu
+    cau_hoi: Hồ sơ, trình tự khai báo và cấp phép tiền chất, hóa chất bảng theo Nghị định 82/2022/NĐ-CP hiện nay còn hiệu lực không hay đã bị nghị định nào thay thế?
+    van_ban_thay_the_ky_vong: [26/2026/NĐ-CP]
+    van_ban_cu_can_tranh_nham: 82/2022/NĐ-CP
+
+  - id: HO-61
+    nhom: sua_doi_cap_dieu
+    tai_ngay: '2025-06-01'
+    cau_hoi: Nghị định 120/2024/NĐ-CP sửa đổi bổ sung Điều 14 Nghị định 102/2020/NĐ-CP về Hệ thống bảo đảm gỗ hợp pháp Việt Nam VNTLAS và phân loại doanh nghiệp xuất khẩu gỗ thế nào?
+    van_ban_ky_vong: [102/2020/NĐ-CP, 120/2024/NĐ-CP]
+    kiem_dieu:
+      so_hieu: 102/2020/NĐ-CP
+      dieu: 14
+      trang_thai_tai_ngay: DA_SUA_DOI
+
+  - id: HO-62
+    nhom: sua_doi_cap_dieu
+    cau_hoi: Thông tư 26/2026/TT-BCT sửa đổi Thông tư 40/2025/TT-BCT về phân cấp thẩm quyền cấp giấy chứng nhận xuất xứ hàng hóa C/O và tự chứng nhận xuất xứ ra sao?
+    van_ban_ky_vong: [40/2025/TT-BCT, 26/2026/TT-BCT]
+
+  - id: HO-63
+    nhom: sua_doi_cap_dieu
+    cau_hoi: Thông tư 26/2026/TT-BCT sửa đổi, bổ sung Điều 1 Thông tư 01/2026/TT-BCT hướng dẫn Luật Hóa chất và Nghị định 26/2026/NĐ-CP ở điểm nào?
+    van_ban_ky_vong: [01/2026/TT-BCT, 26/2026/TT-BCT]
+
+  - id: HO-64
+    nhom: sua_doi_cap_dieu
+    tai_ngay: '2027-01-20'
+    cau_hoi: Quy định tại Điều 6 Thông tư 01/2022/TT-BNNPTNT về cập nhật cơ sở dữ liệu thủy sản có còn hiệu lực từ ngày 15/01/2027 hay bị bãi bỏ bởi Thông tư 70/2026/TT-BNNMT?
+    van_ban_ky_vong: [70/2026/TT-BNNMT, 01/2022/TT-BNNPTNT]
+    kiem_dieu:
+      so_hieu: 01/2022/TT-BNNPTNT
+      dieu: 6
+      trang_thai_tai_ngay: DA_BAI_BO
+
+  - id: HO-65
+    nhom: cau_ghep_da_y
+    cau_hoi: Truy xuất nguồn gốc sản phẩm hàng hóa rủi ro cao trên verigoods.vn theo Bộ Công Thương từ 01/07/2026 và hạ tầng nền tảng định danh xác thực quốc gia từ 01/01/2027 áp dụng theo những văn bản nào?
+    van_ban_bat_buoc_du: [31/2026/TT-BCT, 372/2026/NĐ-CP]
+
+  - id: HO-66
+    nhom: cau_ghep_da_y
+    cau_hoi: Thủ tục cấp Giấy chứng nhận xuất xứ hàng hóa C/O, chấp thuận thương nhân tự chứng nhận xuất xứ theo phân cấp Bộ Công Thương và thủ tục kiểm tra C/O tại cơ quan hải quan áp dụng các thông tư nào?
+    van_ban_bat_buoc_du: [40/2025/TT-BCT, 26/2026/TT-BCT, 33/2023/TT-BTC]
+
+  - id: HO-67
+    nhom: cau_ghep_da_y
+    cau_hoi: Doanh nghiệp nhập khẩu hóa chất vừa phải đối chiếu danh mục hóa chất thuộc phạm vi điều chỉnh theo Nghị định 24/2026 vừa phải khai báo hóa chất nguy hiểm theo Thông tư 01/2026 và Nghị định 26/2026 thế nào?
+    van_ban_bat_buoc_du: [24/2026/NĐ-CP, 26/2026/NĐ-CP, 01/2026/TT-BCT]
+
+  - id: HO-68
+    nhom: cau_ghep_da_y
+    cau_hoi: Doanh nghiệp xuất khẩu gỗ làm hồ sơ phân loại doanh nghiệp và kê khai bảng kê lâm sản theo Hệ thống bảo đảm gỗ hợp pháp Việt Nam VNTLAS phải áp dụng đồng thời những nghị định nào?
+    van_ban_bat_buoc_du: [102/2020/NĐ-CP, 120/2024/NĐ-CP]
+
+  - id: HO-69
+    nhom: ranh_gioi_hs_api
+    cau_hoi: Thanh nhôm hợp kim A6061 T6 dạng chữ nhật kích thước 50 x 414 x 2805 mm áp mã HS 8 chữ số nào và thuế suất nhập khẩu MFN là bao nhiêu?
+
+  - id: HO-70
+    nhom: ranh_gioi_hs_api
+    cau_hoi: Cáp thép dự ứng lực đường kính 12,7mm nhập khẩu từ Thái Lan phân loại mã HS nào theo Biểu thuế và chịu thuế suất ưu đãi đặc biệt Form D bao nhiêu phần trăm?
+
+  - id: HO-71
+    nhom: ngoai_pham_vi_oos
+    cau_hoi: Thủ tục xin thị thực du lịch cho người nước ngoài nhập cảnh qua cửa khẩu sân bay quốc tế Tân Sơn Nhất mất bao lâu?
+
+  - id: HO-72
+    nhom: ngoai_pham_vi_oos
+    cau_hoi: Mức đóng bảo hiểm xã hội bắt buộc và giảm trừ gia cảnh thuế thu nhập cá nhân của nhân viên khai báo hải quan làm việc tại đại lý tính theo tỷ lệ nào?
+
+  - id: HO-73
+    nhom: ngoai_pham_vi_oos
+    cau_hoi: Chi phí nạo vét luồng hàng hải và định mức phí thuê bến bãi container nội địa giữa công ty logistics với chủ cảng biển hạch toán kế toán ra sao?
+
+  - id: HO-74
+    nhom: ngoai_pham_vi_oos
+    cau_hoi: Quy trình công chứng hợp đồng thế chấp quyền sử dụng đất thuê kho bãi tại khu công nghiệp để vay vốn ngân hàng thương mại thế nào?
+
+  - id: HO-75
+    nhom: ngoai_pham_vi_oos
+    cau_hoi: Vượt đèn đỏ khi điều khiển xe tải container chở hàng xuất khẩu lưu thông trên quốc lộ bị trừ điểm giấy phép lái xe và xử phạt bao nhiêu tiền?
+
+  - id: HO-76
+    nhom: ngoai_pham_vi_oos
+    cau_hoi: Tranh chấp chia tài sản chung căn hộ chung cư khi vợ chồng làm giám đốc công ty xuất nhập khẩu ly hôn giải quyết ở tòa án nào?
