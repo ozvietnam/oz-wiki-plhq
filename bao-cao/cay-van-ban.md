@@ -1,6 +1,6 @@
 # Cây văn bản pháp luật XNK — 2026-12-03
 
-3360 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3381 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -3067,7 +3067,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 
 ### Quy tắc xuất xứ, chứng nhận và kiểm tra xuất xứ `xuat-xu-fta/quy-tac-xuat-xu`
 
-26 văn bản, 20 chưa hết hiệu lực.
+47 văn bản, 40 chưa hết hiệu lực.
 
 - 🔵 [1828/QĐ-CHQ](../registry/van-ban/1828-qd-chq-2026.yaml) — Về việc ban hành Quy trình kiểm tra xuất xứ hàng hóa xuất khẩu, nhập khẩu sau khi hàng hóa đã được thông quan
 - 🟢 [384/2026/NĐ-CP](../registry/van-ban/384-2026-nd-cp.yaml) — Quy định xác định xuất xứ Việt Nam đối với hàng hóa sản xuất và lưu thông trong nước
@@ -3075,17 +3075,30 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [48/2026/VBHN-BCT](../registry/van-ban/48-2026-vbhn-bct.yaml) — Hợp nhất quy định về cấp Giấy chứng nhận xuất xứ hàng hóa và chấp thuận thương nhân tự chứng nhận xuất xứ hàng hóa
 - 🟢 [26/2026/TT-BCT](../registry/van-ban/26-2026-tt-bct.yaml) — Sửa đổi, bổ sung một số quy định về phân cấp, cắt giảm, đơn giản hóa thủ tục hành chính trong các lĩnh vực thuộc phạm vi quản lý của Bộ Công Thương
 - 🟢 [24/2026/TT-BCT](../registry/van-ban/24-2026-tt-bct.yaml) — Quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Đối tác kinh tế toàn diện giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Các Tiểu vương quốc Ả-rập Thống nhất
+- 🟢 [14/2026/TT-BCT](../registry/van-ban/14-2026-tt-bct.yaml) — Quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Thương mại tự do giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Liên minh châu Âu
+- 🟢 [12/2026/TT-BCT](../registry/van-ban/12-2026-tt-bct.yaml) — Bãi bỏ một số văn bản quy phạm pháp luật thuộc thẩm quyền của Bộ trưởng Bộ Công Thương
+- 🟡 [44/2025/TT-BCT](../registry/van-ban/44-2025-tt-bct.yaml) — Quy định Quy tắc xuất xứ hàng hóa trong Hiệp định thành lập Khu vực thương mại tự do ASEAN - Úc - Niu Di-lân
 - 🟢 [38/2025/TT-BCT](../registry/van-ban/38-2025-tt-bct.yaml) — Sửa đổi, bổ sung một số quy định về phân cấp thực hiện thủ tục hành chính trong các lĩnh vực thuộc phạm vi quản lý của Bộ Công Thương
 - 🟢 [467/QĐ-CHQ](../registry/van-ban/467-qd-chq-2025.yaml) — Về việc ban hành Quy trình kiểm tra, xác định xuất xứ hàng hóa xuất khẩu, nhập khẩu
 - 🟢 [11/2024/TT-BCT](../registry/van-ban/11-2024-tt-bct.yaml) — Quy định Quy tắc xuất xứ hàng hóa trong Hiệp định thương mại tự do giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Nhà nước I-xra-en
+- 🟢 [08/2024/TT-BCT](../registry/van-ban/08-2024-tt-bct.yaml) — Sửa đổi, bổ sung một số Thông tư của Bộ trưởng Bộ Công Thương trong lĩnh vực xuất nhập khẩu
+- 🟡 [02/2024/TT-BCT](../registry/van-ban/02-2024-tt-bct.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 31/2015/TT-BCT ngày 24 tháng 9 năm 2015 của Bộ trưởng Bộ Công Thương quy định thực hiện Quy tắc xuất xứ trong Hiệp định Thành lập khu vực thương mại tự do ASEAN - Úc - Niu Di-lân
 - 🟢 [33/2023/TT-BTC](../registry/van-ban/33-2023-tt-btc.yaml) — Quy định về xác định xuất xứ hàng hoá xuất khẩu, nhập khẩu
+- 🟢 [37/2022/TT-BCT](../registry/van-ban/37-2022-tt-bct.yaml) — Quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Đối tác kinh tế toàn diện ASEAN - Nhật Bản
 - 🟢 [32/2022/TT-BCT](../registry/van-ban/32-2022-tt-bct.yaml) — Sửa đổi Thông tư số 05/2022/TT-BCT ngày 18 tháng 02 năm 2022 của Bộ trưởng Bộ Công Thương quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Đối tác Kinh tế toàn diện khu vực
+- 🟢 [09/2022/TT-BCT](../registry/van-ban/09-2022-tt-bct.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 40/2015/TT-BCT ngày 18 tháng 11 năm 2015 của Bộ trưởng Bộ Công Thương quy định thực hiện Quy tắc xuất xứ trong Hiệp định Thương mại tự do Việt Nam - Hàn Quốc
 - 🟢 [10/2022/TT-BCT](../registry/van-ban/10-2022-tt-bct.yaml) — Sửa đổi, bổ sung một số Thông tư quy định thực hiện Quy tắc xuất xứ hàng hóa trong Hiệp định Thương mại hàng hóa ASEAN
 - 🟢 [05/2022/TT-BCT](../registry/van-ban/05-2022-tt-bct.yaml) — Quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Đối tác Kinh tế toàn diện khu vực
+- 🟢 [02/2021/TT-BCT](../registry/van-ban/02-2021-tt-bct.yaml) — Quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Thương mại tự do giữa Việt Nam và Liên hiệp Vương quốc Anh và Bắc Ai-len
 - 🟢 [11/2020/TT-BCT](../registry/van-ban/11-2020-tt-bct.yaml) — Quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Thương mại tự do giữa Việt Nam và Liên minh châu Âu
+- 🟢 [08/2020/TT-BCT](../registry/van-ban/08-2020-tt-bct.yaml) — Quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Thương mại Việt Nam - Cuba
+- 🟡 [07/2020/TT-BCT](../registry/van-ban/07-2020-tt-bct.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 31/2015/TT-BCT ngày 24 tháng 9 năm 2015 của Bộ trưởng Bộ Công Thương quy định thực hiện Quy tắc xuất xứ trong Hiệp định Thành lập khu vực thương mại tự do ASEAN - Úc - Niu Di-lân
+- 🟢 [06/2020/TT-BCT](../registry/van-ban/06-2020-tt-bct.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 03/2019/TT-BCT ngày 22 tháng 01 năm 2019 của Bộ trưởng Bộ Công Thương quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương
 - ❔ [755/TCHQ-GSQL](../registry/van-ban/755-tchq-gsql-2020.yaml) — Kiểm tra, xác định xuất xứ, chống gian lận, giả mạo xuất xứ, ghi nhãn hàng hóa, chuyển tải bất hợp pháp và thủ tục hải quan
+- 🟢 [21/2019/TT-BCT](../registry/van-ban/21-2019-tt-bct.yaml) — Quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Thương mại tự do ASEAN - Hồng Công, Trung Quốc
 - ⚫ [62/2019/TT-BTC](../registry/van-ban/62-2019-tt-btc.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 38/2018/TT-BTC ngày 20/4/2018 của Bộ trưởng Bộ Tài chính quy định về xác định xuất xứ hàng hóa xuất khẩu, nhập khẩu _(hết hiệu lực 2023-07-15)_
 - 🟢 [10/2019/TT-BCT](../registry/van-ban/10-2019-tt-bct.yaml) — Sửa đổi, bổ sung Thông tư 22/2016/TT-BCT thực hiện Quy tắc xuất xứ hàng hóa ATIGA
+- ⚫ [42/2018/TT-BCT](../registry/van-ban/42-2018-tt-bct.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 31/2015/TT-BCT ngày 24 tháng 9 năm 2015 của Bộ Công Thương quy định thực hiện Quy tắc xuất xứ trong Hiệp định Thành lập khu vực thương mại tự do ASEAN - Úc - Niu Di-lân _(hết hiệu lực 2024-03-01)_
 - ⚫ [26/2018/TT-BCT](../registry/van-ban/26-2018-tt-bct.yaml) — Sửa đổi, bổ sung Phụ lục IV ban hành kèm theo Thông tư số 20/2014/TT-BCT ngày 25 tháng 6 năm 2014 của Bộ Công Thương quy định thực hiện Quy tắc xuất xứ trong Hiệp định Khu vực thương mại tự do ASEAN - Hàn Quốc _(hết hiệu lực 2026-05-01)_
 - ⚫ [38/2018/TT-BTC](../registry/van-ban/38-2018-tt-btc.yaml) — Quy định về xác định xuất xứ hàng hóa xuất khẩu, nhập khẩu _(hết hiệu lực 2023-07-15)_
 - 🟢 [05/2018/TT-BCT](../registry/van-ban/05-2018-tt-bct.yaml) — Quy định về xuất xứ hàng hóa
@@ -3094,6 +3107,14 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [02/2018/TT-BCT](../registry/van-ban/02-2018-tt-bct.yaml) — Quy định chi tiết Danh mục hàng hóa mua bán, trao đổi của cư dân biên giới
 - ⚫ [136/QĐ-TCHQ](../registry/van-ban/136-qd-tchq-2016.yaml) — Về việc bổ sung Điều 4 Quyết định số 4286/QĐ-TCHQ ngày 31/12/2015 ban hành Quy trình kiểm tra, xác định xuất xứ hàng hóa xuất khẩu, nhập khẩu _(hết hiệu lực 2025-04-29)_
 - ⚫ [4286/QĐ-TCHQ](../registry/van-ban/4286-qd-tchq-2015.yaml) — Về việc ban hành Quy trình kiểm tra, xác định xuất xứ hàng hóa xuất khẩu, nhập khẩu _(hết hiệu lực 2025-04-29)_
+- 🟢 [48/2015/TT-BCT](../registry/van-ban/48-2015-tt-bct.yaml) — Sửa đổi Thông tư số 40/2015/TT-BCT ngày 18 tháng 11 năm 2015 của Bộ Công Thương quy định thực hiện Quy tắc xuất xứ trong Hiệp định Thương mại Tự do Việt Nam - Hàn Quốc
+- 🟡 [40/2015/TT-BCT](../registry/van-ban/40-2015-tt-bct.yaml) — Quy định thực hiện Quy tắc xuất xứ trong Hiệp định Thương mại Tự do Việt Nam - Hàn Quốc
+- 🟡 [31/2015/TT-BCT](../registry/van-ban/31-2015-tt-bct.yaml) — Quy định thực hiện Quy tắc xuất xứ trong Hiệp định Thành lập khu vực thương mại tự do ASEAN - Úc - Niu di lân
+- 🟢 [05/2015/TT-BCT](../registry/van-ban/05-2015-tt-bct.yaml) — Sửa đổi, bổ sung mẫu Giấy chứng nhận xuất xứ hàng hóa ban hành kèm theo Thông tư số 31/2013/TT-BCT ngày 15 tháng 11 năm 2013 của Bộ trưởng Bộ Công Thương quy định thực hiện Quy tắc xuất xứ trong Hiệp định khu vực thương mại tự do Việt Nam - Chi Lê
+- 🟡 [31/2013/TT-BCT](../registry/van-ban/31-2013-tt-bct.yaml) — Quy định thực hiện Quy tắc xuất xứ trong Hiệp định khu vực thương mại tự do Việt Nam - Chi Lê
+- 🟡 [15/2010/TT-BCT](../registry/van-ban/15-2010-tt-bct.yaml) — Thực hiện Quy tắc xuất xứ trong Hiệp định thương mại hàng hóa ASEAN-Ấn Độ
+- 🟡 [04/2010/TT-BCT](../registry/van-ban/04-2010-tt-bct.yaml) — Thực hiện Quy tắc xuất xứ trong Bản Thoả thuận giữa Bộ Công Thương nước Cộng hoà xã hội chủ nghĩa Việt Nam và Bộ Công Thương nước Cộng hoà dân chủ nhân dân Lào về Quy tắc xuất xứ áp dụng cho các mặt hàng được hưởng ưu đãi thuế suất thuế nhập khẩu Việt Nam - Lào
+- 🟡 [10/2009/TT-BCT](../registry/van-ban/10-2009-tt-bct.yaml) — Thực hiện Quy tắc xuất xứ trong Hiệp định giữa nước Cộng hòa Xã hội Chủ nghĩa Việt Nam và Nhật Bản về Đối tác Kinh tế
 - ⚫ [19/2006/NĐ-CP](../registry/van-ban/19-2006-nd-cp.yaml) — Quy định chi tiết Luật Thương mại về xuất xứ hàng hoá _(hết hiệu lực 2018-03-08)_
 
 ### Hiệp định FTA (ACFTA, ATIGA, RCEP, CPTPP, EVFTA...) `xuat-xu-fta/hiep-dinh`

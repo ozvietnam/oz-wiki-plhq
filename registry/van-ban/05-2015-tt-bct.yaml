@@ -1,0 +1,42 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 05/2015/TT-BCT
+loai: THONG_TU
+ten: Sửa đổi, bổ sung mẫu Giấy chứng nhận xuất xứ hàng hóa ban hành kèm theo Thông tư số 31/2013/TT-BCT ngày 15 tháng 11 năm 2013 của Bộ trưởng Bộ Công Thương quy định thực hiện Quy tắc xuất xứ trong Hiệp định khu vực thương mại tự do Việt Nam - Chi Lê
+co_quan: BCT
+ngay_ban_hanh: '2015-03-27'
+hieu_luc_tu: '2015-05-11'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - xuat-xu-fta/quy-tac-xuat-xu
+quan_he:
+  sua_doi:
+    - so_hieu: 31/2013/TT-BCT
+      pham_vi: thay thế Phụ lục IV-A và Phụ lục IV-B (mẫu C/O VC)
+      tu_ngay: '2015-05-11'
+      can_cu: Điều 1 Thông tư 05/2015/TT-BCT
+nguon:
+  - url: https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2015-tt-bct-9941.htm
+    truy_cap: '2026-12-03'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2015/3/9941/5905-1-2015499-500-052015tt-bctpdf
+    truy_cap: '2026-12-03'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu toàn văn PDF Công báo số 499+500 ngày 16-04-2015 có lớp chữ (raw/download/congbaocdn.chinhphu.vn/05-2015-tt-bct.pdf, 5 trang, SHA-256 251af542e1198966f5109f337068979d8967249adb30cbb82bff750af728ce51): ban hành 27-03-2015, hiệu lực từ 11-05-2015 (Điều 2), thay thế mẫu C/O VC của Việt Nam và Chile tại Thông tư 31/2013/TT-BCT. Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-03'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Sửa đổi, bổ sung Thông tư số 31/2013/TT-BCT 1. Bãi bỏ Phụ lục IV-A - Mẫu C/O VC của Việt Nam ban hành kèm theo Thông tư số 31/2013/TT-BCT và thay thế bằng Phụ lục I ban hành kèm theo Thông tư này. 2. Bãi bỏ Phụ lục IV-B - Mẫu C/O VC của Chi Lê ban hành kèm theo Thông tư số 31/2013/TT-BCT và thay thế bằng Phụ lục II ban hành kèm theo Thông tư này.
+      trang_pdf: 1
+      sha256_pdf: 251af542e1198966f5109f337068979d8967249adb30cbb82bff750af728ce51
+    - dieu: 2
+      noi_dung: Điều 2. Hiệu lực thi hành Thông tư này có hiệu lực thi hành kể từ ngày 11 tháng 5 năm 2015./.
+      trang_pdf: 1
+      sha256_pdf: 251af542e1198966f5109f337068979d8967249adb30cbb82bff750af728ce51
+ghi_chu: Cập nhật mẫu C/O form VC trong VCFTA (sửa đổi Thông tư 31/2013/TT-BCT).
+tu_khoa:
+  - vcfta
+  - form-vc
+  - xuat-xu
+toan_van: raw/download/congbaocdn.chinhphu.vn/05-2015-tt-bct.pdf
