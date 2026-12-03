@@ -1,0 +1,28 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 419/2026/NĐ-CP
+loai: NGHI_DINH
+ten: Quy định xử phạt vi phạm hành chính trong lĩnh vực khoáng sản
+co_quan: CP
+ngay_ban_hanh: '2026-11-23'
+hieu_luc_tu: '2027-01-15'
+tinh_trang: CHUA_CO_HIEU_LUC
+nhanh:
+  - xu-phat
+  - kiem-tra-chuyen-nganh/bnnmt
+  - kiem-tra-chuyen-nganh/bct
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220359
+    truy_cap: '2026-12-03'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/419_2026_ndcp_23112026-signed.signed.pdf
+    truy_cap: '2026-12-03'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=220359) và đọc trực tiếp trang 1, trang 60–62 bản PDF ký số bậc A trên datafiles.chinhphu.vn (419_2026_ndcp_23112026-signed.signed.pdf, 62 trang, Phó Thủ tướng Phạm Gia Túc ký ngày 23-11-2026 theo đề nghị của Bộ trưởng Bộ Công Thương): gồm 4 Chương, 74 Điều; khoản 1 Điều 73 quy định Nghị định có hiệu lực thi hành từ ngày 15-01-2027; khoản 2 Điều 73 bãi bỏ các nội dung liên quan tới lĩnh vực khoáng sản tại Chương I, bãi bỏ Chương III, Chương IV của Nghị định 36/2020/NĐ-CP ngày 24-03-2020 (đã sửa đổi, bổ sung tại Nghị định 04/2022/NĐ-CP ngày 06-01-2022). Tại thời điểm đối chiếu (2026-12-03) văn bản chưa tới ngày có hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  chan:
+    ma: THIEU_PDF_A
+    ngay: '2026-12-03'
+    viec_tiep: Tệp PDF ký số trên datafiles.chinhphu.vn là bản scan 62 trang nặng 24,8 MB; chờ bản Công báo điện tử nhẹ có lớp chữ để nạp toan_van.
+  ngay: '2026-12-03'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Đáp ứng nhu cầu tra cứu thực tế (#854). Quy định xử phạt vi phạm hành chính trong lĩnh vực khoáng sản (hướng dẫn Luật Địa chất và khoáng sản 54/2024/QH15), có hiệu lực từ ngày 15-01-2027.'

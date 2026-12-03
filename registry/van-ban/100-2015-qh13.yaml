@@ -1,0 +1,29 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 100/2015/QH13
+loai: LUAT
+ten: Bộ luật Hình sự
+co_quan: QH
+ngay_ban_hanh: '2015-11-27'
+hieu_luc_tu: '2018-01-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - xu-phat
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=183216
+    truy_cap: '2026-12-03'
+  - url: https://congbao.chinhphu.vn/van-ban/luat-so-100-2015-qh13-18442/28631.htm
+    truy_cap: '2026-12-03'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/01/100.signed_01.pdf
+    truy_cap: '2026-12-03'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/01/100_.pdf
+    truy_cap: '2026-12-03'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/135-vbhn-vpqh.pdf
+    truy_cap: '2026-12-03'
+toan_van: raw/download/datafiles.chinhphu.vn/100-2015-qh13.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=183216), Công báo điện tử Chính phủ (số 1263–1270 ngày 31-12-2015), toàn văn PDF ký số 100.signed_01.pdf (SHA-256 ae9befeacaf0cb2130e9f7c3b28bb1bd6547eb8ed30b83700f67e1999a83c196), 100_.pdf và Văn bản hợp nhất 135/VBHN-VPQH trên datafiles.chinhphu.vn: Quốc hội khóa XIII thông qua ngày 27-11-2015, chính thức có hiệu lực thi hành từ ngày 01-01-2018 theo Điều 1 Nghị quyết 41/2017/QH14 (sau khi lùi hiệu lực ban đầu tại Điều 426 theo Nghị quyết 144/2016/QH13), được sửa đổi, bổ sung một số điều bởi Luật 12/2017/QH14 (hiệu lực 01-01-2018), Luật 59/2024/QH15 (hiệu lực 01-01-2026) và Luật 86/2025/QH15 (hiệu lực 01-07-2025). Quy định các tội danh hình sự trọng yếu trong lĩnh vực xuất nhập khẩu, hải quan, thuế và thương mại gồm: Điều 188 (Tội buôn lậu), Điều 189 (Tội vận chuyển trái phép hàng hóa, tiền tệ qua biên giới), Điều 190 (Tội sản xuất, buôn bán hàng cấm), Điều 191 (Tội tàng trữ, vận chuyển hàng cấm), Điều 192–194 (hàng giả), Điều 200 (Tội trốn thuế), Điều 226 (Tội xâm phạm quyền sở hữu công nghiệp). Tại thời điểm đối chiếu (2026-12-03) Bộ luật đang còn hiệu lực (Quốc hội khóa XVI đã biểu quyết thông qua Bộ luật Hình sự sửa đổi ngày 20-11-2026 dự kiến có hiệu lực từ 01-03-2027, chờ công bố toàn văn trên Công báo).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-03'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Đáp ứng nhu cầu tra cứu thực tế (#843). Bộ luật Hình sự năm 2015 (đã sửa đổi, bổ sung bởi Luật 12/2017/QH14, 59/2024/QH15, 86/2025/QH15) — quy định trách nhiệm hình sự của cá nhân và pháp nhân thương mại đối với các tội buôn lậu (Điều 188), vận chuyển trái phép hàng hóa qua biên giới (Điều 189), hàng cấm (Điều 190–191), hàng giả (Điều 192–194), trốn thuế (Điều 200).'
