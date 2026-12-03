@@ -5,7 +5,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import yaml from 'js-yaml';
 import { ROOT, khoa } from './lib/registry.mjs';
-import { taoKhoTraCuu, hoiPhapLuat } from './lib/tra-cuu-plhq.mjs';
+import { taoKhoTraCuu, hoiPhapLuat, traDieuKhoan } from './lib/tra-cuu-plhq.mjs';
 
 function parseArgs(argv) {
   const out = {
@@ -62,7 +62,10 @@ async function main() {
     const gs = (groupStats[nhom] ||= { tong: 0, dat: 0, truot: [] });
     gs.tong += 1;
 
-    const r = hoiPhapLuat(store, q.cau_hoi, { limit: 5 });
+    const r = hoiPhapLuat(store, q.cau_hoi, {
+      limit: 5,
+      ...(q.tai_ngay ? { tai_ngay: q.tai_ngay } : {}),
+    });
     const allRefs = layTapSoHieu(r, { includeUpcoming: true });
     const top1Vb = normSh(r.van_ban_lien_quan?.[0]?.so_hieu);
     let passed = false;
@@ -91,7 +94,16 @@ async function main() {
       const req = (q.van_ban_ky_vong || []).map(normSh);
       const hit = req.some((e) => allRefs.has(e));
       passed = hit && r.van_ban_lien_quan?.[0]?.tinh_trang !== 'HET_HIEU_LUC';
-      if (!passed) reason = `hit=${hit}, got=${(r.van_ban_lien_quan || []).slice(0, 3).map((v) => v.so_hieu).join(',')}`;
+      if (passed && q.kiem_dieu) {
+        const kd = q.kiem_dieu;
+        const dkRes = traDieuKhoan(store, { so_hieu: kd.so_hieu, dieu: kd.dieu, ...(q.tai_ngay ? { tai_ngay: q.tai_ngay } : {}) });
+        const dHit = (dkRes.nguyen_van_nguon_a || [])[0];
+        if (!dHit || (kd.trang_thai_tai_ngay && dHit.trang_thai_dieu !== kd.trang_thai_tai_ngay)) {
+          passed = false;
+          reason = `kiem_dieu=${kd.so_hieu}:D${kd.dieu}:${dHit?.trang_thai_dieu || 'missing'}!=${kd.trang_thai_tai_ngay}`;
+        }
+      }
+      if (!passed && !reason) reason = `hit=${hit}, got=${(r.van_ban_lien_quan || []).slice(0, 3).map((v) => v.so_hieu).join(',')}`;
     }
 
     if (passed) {

@@ -4,7 +4,8 @@ import { dirname, join, resolve } from 'node:path';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
-import { VIET_TAT_PLHQ, hoiPhapLuat, taoKhoTraCuu, traChinhSachTheoMaHs } from '../lib/tra-cuu-plhq.mjs';
+import { VIET_TAT_PLHQ, gomNhomSuaDoiMotMot, hoiPhapLuat, laYeuCauMienGiamHoanThueXnk, taoKhoTraCuu, traChinhSachTheoMaHs } from '../lib/tra-cuu-plhq.mjs';
+import { khoa } from '../lib/registry.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, '..', '..');
@@ -1568,6 +1569,301 @@ function docMau(overrides) {
     } finally {
       rmSync(root, { recursive: true, force: true });
     }
+  }
+}
+
+// --- Test 14: Harden gomNhomSuaDoiMotMot (PR #874), mixed XNK+GTGT tax exemption, & không khớp nhầm "có" thành "C/O" ---
+{
+  // (14a) Unit test gomNhomSuaDoiMotMot: không gộp khi !sdDoc, sua_doi=[], omnibus >=2, hoặc lệch đích
+  const docs14 = [
+    docMau({
+      so_hieu: '981/2026/NĐ-CP',
+      slug: '981-2026-nd-cp',
+      quan_he_nguoc: { bi_sua_doi_boi: [{ tu: '999/2026/NĐ-CP' }, { tu: '983/2026/NĐ-CP' }, { tu: '984/2026/NĐ-CP' }, { tu: '986/2026/NĐ-CP' }] },
+    }),
+    docMau({
+      so_hieu: '982/2026/NĐ-CP',
+      slug: '982-2026-nd-cp',
+      quan_he_nguoc: { bi_sua_doi_boi: [{ tu: '999/2026/NĐ-CP' }, { tu: '983/2026/NĐ-CP' }, { tu: '986/2026/NĐ-CP' }] },
+    }),
+    docMau({
+      so_hieu: '983/2026/NĐ-CP',
+      slug: '983-2026-nd-cp',
+      quan_he: { sua_doi: [] },
+    }),
+    docMau({
+      so_hieu: '984/2026/NĐ-CP',
+      slug: '984-2026-nd-cp',
+      quan_he: { sua_doi: [{ so_hieu: '985/2026/NĐ-CP', muc_do: 'SUA_DOI' }] },
+    }),
+    docMau({
+      so_hieu: '985/2026/NĐ-CP',
+      slug: '985-2026-nd-cp',
+      quan_he_nguoc: { bi_sua_doi_boi: [{ tu: '984/2026/NĐ-CP' }] },
+    }),
+    docMau({
+      so_hieu: '986/2026/NĐ-CP',
+      slug: '986-2026-nd-cp',
+      quan_he: {
+        sua_doi: [
+          { so_hieu: '981/2026/NĐ-CP', muc_do: 'SUA_DOI' },
+          { so_hieu: '982/2026/NĐ-CP', muc_do: 'SUA_DOI' },
+        ],
+      },
+    }),
+  ];
+  const byKhoa14 = new Map(docs14.map((d) => [khoa(d.so_hieu), [d]]));
+  const ufParent14 = new Map();
+  const ufFind14 = (k) => {
+    let cur = k;
+    while (ufParent14.has(cur) && ufParent14.get(cur) !== cur) cur = ufParent14.get(cur);
+    return cur;
+  };
+  const ufUnion14 = (a, b) => {
+    const ra = ufFind14(a);
+    const rb = ufFind14(b);
+    if (ra !== rb) ufParent14.set(rb, ra);
+  };
+  gomNhomSuaDoiMotMot(
+    [
+      { so_hieu: '981/2026/NĐ-CP' },
+      { so_hieu: '982/2026/NĐ-CP' },
+      { so_hieu: '985/2026/NĐ-CP' },
+    ],
+    { byKhoa: byKhoa14 },
+    ufUnion14,
+  );
+  t(
+    '(14a) gomNhomSuaDoiMotMot chỉ gộp đúng 1-1 đối xứng hai chiều; bỏ qua !sdDoc, sua_doi=[], omnibus và lệch đích',
+    ufFind14(khoa('981/2026/NĐ-CP')) !== ufFind14(khoa('982/2026/NĐ-CP'))
+      && ufFind14(khoa('981/2026/NĐ-CP')) !== ufFind14(khoa('999/2026/NĐ-CP'))
+      && ufFind14(khoa('981/2026/NĐ-CP')) !== ufFind14(khoa('983/2026/NĐ-CP'))
+      && ufFind14(khoa('981/2026/NĐ-CP')) !== ufFind14(khoa('984/2026/NĐ-CP'))
+      && ufFind14(khoa('985/2026/NĐ-CP')) === ufFind14(khoa('984/2026/NĐ-CP')),
+    JSON.stringify({
+      f981: ufFind14(khoa('981/2026/NĐ-CP')),
+      f982: ufFind14(khoa('982/2026/NĐ-CP')),
+      f983: ufFind14(khoa('983/2026/NĐ-CP')),
+      f984: ufFind14(khoa('984/2026/NĐ-CP')),
+      f985: ufFind14(khoa('985/2026/NĐ-CP')),
+    }),
+  );
+
+  // (14b) End-to-end: hai văn bản gốc độc lập cùng trỏ bi_sua_doi_boi tới văn bản rỗng sua_doi/mất bản ghi không bị phạt famCount >= 2
+  {
+    const vanBanFill = [];
+    const wikiFill = [];
+    for (let idx = 1; idx <= 16; idx += 1) {
+      const sh = `${800 + idx}/2026/TT-BTC`;
+      const sl = `${800 + idx}-2026-tt-btc`;
+      vanBanFill.push(docMau({
+        so_hieu: sh,
+        slug: sl,
+        loai: 'THONG_TU',
+        co_quan: 'BTC',
+        nhanh: ['hai-quan/kiem-tra-giam-sat'],
+        ten: `Thông tư phụ trợ ${idx} về kiểm tra giám sát hải quan`,
+      }));
+      wikiFill.push({
+        so_hieu: sh,
+        slug: sl,
+        tieu_de: `${sh} kiểm tra giám sát`,
+        confidence: 'high',
+        van_ban_lien_quan: [{ so_hieu: sh, tinh_trang: 'CON_HIEU_LUC' }],
+        body: `## Quy định chung\n\nThủ tục kiểm tra hàng hóa ký gửi kho ngoại quan đợt ${idx}.`,
+      });
+    }
+    const root = soGia({
+      vanBan: [
+        ...vanBanFill,
+        docMau({
+          so_hieu: '983/2026/NĐ-CP',
+          slug: '983-2026-nd-cp',
+          loai: 'NGHI_DINH',
+          co_quan: 'Chính phủ',
+          nhanh: ['hai-quan/thu-tuc'],
+          ten: 'Nghị định tổng hợp thủ tục hải quan điện tử',
+          quan_he: { sua_doi: [] },
+        }),
+        docMau({
+          so_hieu: '981/2026/NĐ-CP',
+          slug: '981-2026-nd-cp',
+          loai: 'NGHI_DINH',
+          co_quan: 'Chính phủ',
+          nhanh: ['hai-quan/kiem-tra-giam-sat'],
+          ten: 'Nghị định quản lý giám sát hải quan kho ngoại quan và trung chuyển cảng biển',
+          quan_he_nguoc: { bi_sua_doi_boi: [{ tu: '983/2026/NĐ-CP' }] },
+        }),
+        docMau({
+          so_hieu: '988/2026/NĐ-CP',
+          slug: '988-2026-nd-cp',
+          loai: 'NGHI_DINH',
+          co_quan: 'Chính phủ',
+          nhanh: ['quan-ly-ngoai-thuong/giay-phep'],
+          ten: 'Nghị định cấp phép quá cảnh và trung chuyển cảng biển qua lãnh thổ Việt Nam',
+          quan_he_nguoc: { bi_sua_doi_boi: [{ tu: '983/2026/NĐ-CP' }] },
+        }),
+        docMau({
+          so_hieu: '982/2026/NĐ-CP',
+          slug: '982-2026-nd-cp',
+          loai: 'NGHI_DINH',
+          co_quan: 'Chính phủ',
+          nhanh: ['thue/luat-thue'],
+          ten: 'Nghị định miễn thuế hàng hóa trung chuyển cảng biển và gửi kho ngoại quan',
+          quan_he_nguoc: { bi_sua_doi_boi: [{ tu: '983/2026/NĐ-CP' }] },
+        }),
+      ],
+      wikiSources: [
+        ...wikiFill,
+        {
+          so_hieu: '983/2026/NĐ-CP',
+          slug: '983-2026-nd-cp',
+          tieu_de: '983/2026/NĐ-CP thủ tục trung chuyển kho ngoại quan',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '983/2026/NĐ-CP', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Trung chuyển kho ngoại quan\n\nHướng dẫn khai báo hải quan điện tử cho hàng hóa trung chuyển cảng biển gửi kho ngoại quan.',
+        },
+        {
+          so_hieu: '981/2026/NĐ-CP',
+          slug: '981-2026-nd-cp',
+          tieu_de: '981/2026/NĐ-CP giám sát kho ngoại quan trung chuyển',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '981/2026/NĐ-CP', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Giám sát kho ngoại quan\n\nHàng hóa gửi kho ngoại quan và trung chuyển cảng biển chịu sự giám sát hải quan tại khu vực cửa khẩu.',
+        },
+        {
+          so_hieu: '988/2026/NĐ-CP',
+          slug: '988-2026-nd-cp',
+          tieu_de: '988/2026/NĐ-CP cấp phép trung chuyển quá cảnh',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '988/2026/NĐ-CP', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Giấy phép trung chuyển\n\nQuy định thủ tục giấy phép trung chuyển cảng biển gửi kho ngoại quan đối với hàng hóa kinh doanh đặc thù.',
+        },
+        {
+          so_hieu: '982/2026/NĐ-CP',
+          slug: '982-2026-nd-cp',
+          tieu_de: '982/2026/NĐ-CP miễn thuế trung chuyển kho ngoại quan',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '982/2026/NĐ-CP', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Miễn thuế hàng trung chuyển\n\nHàng hóa trung chuyển cảng biển đưa vào kho ngoại quan được miễn thuế nhập khẩu và thuế xuất khẩu.',
+        },
+      ],
+    });
+    try {
+      const st = await taoKhoTraCuu({ root });
+      const res = hoiPhapLuat(st, 'Hàng hóa trung chuyển cảng biển đưa vào kho ngoại quan chịu giám sát, giấy phép và miễn thuế thế nào?', { limit: 5 });
+      const top5 = res.van_ban_lien_quan.slice(0, 5).map((x) => x.so_hieu);
+      t(
+        '(14b) End-to-end bi_sua_doi_boi đối xứng: giữ đủ 981, 988, 982 ở Top 5 không bị gom nhầm qua 983 (sua_doi=[])',
+        top5.includes('981/2026/NĐ-CP') && top5.includes('988/2026/NĐ-CP') && top5.includes('982/2026/NĐ-CP'),
+        JSON.stringify(top5),
+      );
+    } finally {
+      rmSync(root, { recursive: true, force: true });
+    }
+  }
+
+  // (14c) laYeuCauMienGiamHoanThueXnk: giữ ý định hỗn hợp XNK + GTGT nhưng loại trừ thuần GTGT
+  t(
+    '(14c) laYeuCauMienGiamHoanThueXnk nhận câu hỗn hợp XNK+GTGT và loại trừ thuần GTGT/VAT',
+    laYeuCauMienGiamHoanThueXnk('hoan thue nhap khau va xu ly thue gtgt hang gia cong', false) === true
+      && laYeuCauMienGiamHoanThueXnk('mien thue nhap khau, mien thue gtgt hang hoa xuat nhap khau tai cho', true) === true
+      && laYeuCauMienGiamHoanThueXnk('mien thue gtgt hang hoa nhap khau chiu thue', true) === false
+      && laYeuCauMienGiamHoanThueXnk('hoan thue gtgt xuat khau hang nong san', false) === false
+      && laYeuCauMienGiamHoanThueXnk('dieu kien mien thue nguyen lieu gia cong', true) === true,
+  );
+
+  // (14d) "có hiện diện" (norm "co") không bị nhận nhầm là C/O để mở khóa nghị quyết phê chuẩn hiệp định FTA lạc đề
+  {
+    const root = soGia({
+      vanBan: [
+        docMau({
+          so_hieu: '991/2026/QH15',
+          slug: '991-2026-qh15',
+          loai: 'LUAT',
+          co_quan: 'Quốc hội',
+          nhanh: ['xuat-xu-fta/hiep-dinh/evfta'],
+          ten: 'Nghị quyết phê chuẩn Hiệp định thương mại tự do EVFTA về cam kết thương nhân không có hiện diện',
+        }),
+        docMau({
+          so_hieu: '992/2026/NĐ-CP',
+          slug: '992-2026-nd-cp',
+          loai: 'NGHI_DINH',
+          co_quan: 'Chính phủ',
+          nhanh: ['hai-quan/thu-tuc'],
+          ten: 'Nghị định quy định thủ tục hải quan đối với giao dịch xuất nhập khẩu tại chỗ không có hiện diện thương mại',
+        }),
+      ],
+      wikiSources: [
+        {
+          so_hieu: '991/2026/QH15',
+          slug: '991-2026-qh15',
+          tieu_de: '991/2026/QH15 phê chuẩn EVFTA hiện diện thương nhân',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '991/2026/QH15', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Phê chuẩn EVFTA\n\nCam kết về thương nhân nước ngoài không có hiện diện thương mại tại Việt Nam trong khuôn khổ hiệp định EVFTA.',
+        },
+        {
+          so_hieu: '992/2026/NĐ-CP',
+          slug: '992-2026-nd-cp',
+          tieu_de: '992/2026/NĐ-CP xuất nhập khẩu tại chỗ không có hiện diện',
+          confidence: 'high',
+          van_ban_lien_quan: [{ so_hieu: '992/2026/NĐ-CP', tinh_trang: 'CON_HIEU_LUC' }],
+          body: '## Thủ tục xuất nhập khẩu tại chỗ\n\nHàng hóa mua bán giữa doanh nghiệp Việt Nam và thương nhân nước ngoài không có hiện diện tại Việt Nam thực hiện thủ tục hải quan xuất nhập khẩu tại chỗ.',
+        },
+      ],
+    });
+    try {
+      const st = await taoKhoTraCuu({ root });
+      const res = hoiPhapLuat(st, 'Giao dịch xuất nhập khẩu tại chỗ của thương nhân nước ngoài không có hiện diện tại Việt Nam làm thủ tục thế nào?', { limit: 5 });
+      t(
+        '(14d) Từ "có" (không có hiện diện) không khớp nhầm C/O để đẩy nghị quyết phê chuẩn hiệp định EVFTA vượt lên Nghị định thủ tục',
+        res.van_ban_lien_quan[0]?.so_hieu === '992/2026/NĐ-CP',
+        JSON.stringify(res.van_ban_lien_quan.map((x) => x.so_hieu)),
+      );
+    } finally {
+      rmSync(root, { recursive: true, force: true });
+    }
+  }
+
+  // (14e) Cổng OOS siết ranh giới dân sự/BHXH/thị thực kèm ngữ cảnh XNK & lọc câu ghép từ rời rạc (bigram thấp + BM25 thấp)
+  {
+    const root = await taoKhoTraCuu({ root: ROOT });
+    const oosRes1 = hoiPhapLuat(
+      root,
+      'Mức đóng bảo hiểm xã hội bắt buộc và giảm trừ gia cảnh thuế thu nhập cá nhân của nhân viên khai báo hải quan làm việc tại đại lý tính theo tỷ lệ nào?',
+      { limit: 5 },
+    );
+    const oosRes2 = hoiPhapLuat(
+      root,
+      'Thủ tục xin thị thực du lịch cho người nước ngoài nhập cảnh qua cửa khẩu sân bay quốc tế Tân Sơn Nhất mất bao lâu?',
+      { limit: 5 },
+    );
+    const oosRes3 = hoiPhapLuat(
+      root,
+      'Chi phí nạo vét luồng hàng hải và định mức phí thuê bến bãi container nội địa giữa công ty logistics với chủ cảng biển hạch toán kế toán ra sao?',
+      { limit: 5 },
+    );
+    t(
+      '(14e) Cổng OOS chặn BHXH/TNCN nhân viên hải quan, thị thực du lịch cửa khẩu và phí thuê bến bãi kế toán',
+      oosRes1.do_tin_cay_tra_loi === 'KHONG_TIM_THAY'
+        && oosRes2.do_tin_cay_tra_loi === 'KHONG_TIM_THAY'
+        && oosRes3.do_tin_cay_tra_loi === 'KHONG_TIM_THAY',
+      JSON.stringify([oosRes1.do_tin_cay_tra_loi, oosRes2.do_tin_cay_tra_loi, oosRes3.do_tin_cay_tra_loi]),
+    );
+
+    // (14f) Nhận diện FTA song phương mới (CEPA UAE, VIFTA Israel) không lạc sang FTA khác
+    const cepaRes = hoiPhapLuat(
+      root,
+      'Hàng hóa xuất khẩu sang UAE theo Hiệp định Đối tác kinh tế toàn diện CEPA có được cấp C/O sau ngày xuất khẩu hoặc dùng hóa đơn bên thứ ba theo thông tư nào?',
+      { limit: 5 },
+    );
+    const cepaTop5 = cepaRes.van_ban_lien_quan.slice(0, 5).map((x) => x.so_hieu);
+    t(
+      '(14f) Nhận diện CEPA (Việt Nam - UAE) đưa 24/2026/TT-BCT vào Top 5',
+      cepaTop5.includes('24/2026/TT-BCT'),
+      JSON.stringify(cepaTop5),
+    );
   }
 }
 
