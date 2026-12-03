@@ -353,6 +353,14 @@ try {
   const ajCh73 = rawPsr.find((r) => r.ma_fta === 'AJCEP' && r.ma_hs === '73');
   const ajCh38Lookup = traPsrTheoMaHs(built, '38249900', { maFta: 'AJCEP' });
   const ajCh73Lookup = traPsrTheoMaHs(built, '73269000', { maFta: 'AJCEP' });
+  const aj060311 = traPsrTheoMaHs(built, '06031100', { maFta: 'AJCEP' });
+  const aj410120 = traPsrTheoMaHs(built, '41012000', { maFta: 'AJCEP' });
+  const aj640399 = traPsrTheoMaHs(built, '64039900', { maFta: 'AJCEP' });
+  const aj650300 = traPsrTheoMaHs(built, '65030000', { maFta: 'AJCEP' });
+  const aj6505 = traPsrTheoMaHs(built, '65050000', { maFta: 'AJCEP' });
+  const aj6505Head = rawPsr.find((r) => r.ma_fta === 'AJCEP' && r.ma_hs === '6505');
+  const aj940490 = traPsrTheoMaHs(built, '94049000', { maFta: 'AJCEP' });
+  const aanz382484 = traPsrTheoMaHs(built, '38248400', { maFta: 'AANZFTA' });
   const aj7323 = traPsrTheoMaHs(built, '73239900', { maFta: 'AJCEP' });
   const aj7324 = traPsrTheoMaHs(built, '73249000', { maFta: 'AJCEP' });
   const aj7325 = traPsrTheoMaHs(built, '73259900', { maFta: 'AJCEP' });
@@ -408,6 +416,13 @@ try {
     && ajCh73?.tieu_chi === 'RVC_HOAC_CTH' && ajCh73?.cong_thuc.includes('Khoản 1 Điều 7 TT 37/2022/TT-BCT')
     && ajCh38Lookup[0]?.cap_khop === 2 && ajCh38Lookup[0]?.tieu_chi === 'RVC_HOAC_CTH'
     && ajCh73Lookup[0]?.cap_khop === 2 && ajCh73Lookup[0]?.tieu_chi === 'RVC_HOAC_CTH'
+    && aj060311[0]?.cap_khop === 2 && aj060311[0]?.tieu_chi === 'CC' && aj060311[0]?.cong_thuc === 'CC'
+    && aj410120[0]?.cap_khop === 2 && aj410120[0]?.tieu_chi === 'CC' && aj410120[0]?.cong_thuc === 'CC'
+    && aj640399[0]?.cap_khop === 2 && aj640399[0]?.tieu_chi === 'CC' && aj640399[0]?.cong_thuc === 'CC'
+    && aj650300[0]?.cap_khop === 2 && aj650300[0]?.tieu_chi === 'RVC_HOAC_CTH' && !aj650300[0]?.cong_thuc.includes('mm')
+    && aj6505[0]?.tieu_chi === 'CTH' && aj6505Head?.mo_ta_hang.includes('lưới bao tóc')
+    && aj940490[0]?.cong_thuc.includes('đối với chăn nhồi lông') && !aj940490[0]?.cong_thuc.includes('doi với')
+    && aanz382484[0]?.mo_ta_hang.endsWith('mirex (ISO)') && !aanz382484[0]?.mo_ta_hang.endsWith('))')
     && aj7323[0]?.ma_hs === '7323' && aj7323[0]?.cong_thuc === 'RVC 40%'
     && aj7324[0]?.ma_hs === '7324' && aj7324[0]?.cong_thuc === 'RVC 40%'
     && aj7325[0]?.ma_hs === '7325' && aj7325[0]?.cong_thuc === 'RVC 40%'
