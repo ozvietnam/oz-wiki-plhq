@@ -1,6 +1,6 @@
-# Cây văn bản pháp luật XNK — 2026-12-03
+# Cây văn bản pháp luật XNK — 2026-12-04
 
-3381 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3386 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -3355,10 +3355,11 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Kiểm tra nhà nước về an toàn thực phẩm `kiem-tra-chuyen-nganh/an-toan-thuc-pham`
 
-26 văn bản, 23 chưa hết hiệu lực.
+27 văn bản, 24 chưa hết hiệu lực.
 
 - 🟢 [138/2026/VBHN-TT-BCT](../registry/van-ban/138-2026-vbhn-tt-bct.yaml) — Thông tư ban hành Quy chuẩn kỹ thuật quốc gia đối với các sản phẩm sữa dạng lỏng
 - 🟢 [139/2026/VBHN-TT-BCT](../registry/van-ban/139-2026-vbhn-tt-bct.yaml) — Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về dầu thực vật tinh chế
+- ❔ [59/2026/TT-BYT](../registry/van-ban/59-2026-tt-byt.yaml) — Quy định về chế độ báo cáo và mẫu biểu báo cáo về an toàn thực phẩm thuộc phạm vi quản lý của ngành y tế
 - 🟢 [74/2026/TT-BCT](../registry/van-ban/74-2026-tt-bct.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 09/2026/TT-BCT ngày 26 tháng 02 năm 2026 của Bộ trưởng Bộ Công Thương ban hành Quy chuẩn kỹ thuật Quốc gia đối với các sản phẩm sữa dạng lỏng và một số điều của Thông tư số 10/2026/TT-BCT ngày 26 tháng 02 năm 2026 của Bộ trưởng Bộ Công Thương ban hành Quy chuẩn kỹ thuật Quốc gia về dầu thực vật tinh chế
 - 🔵 [72/2026/TT-BCT](../registry/van-ban/72-2026-tt-bct.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bún, phở tươi
 - 🔵 [73/2026/TT-BCT](../registry/van-ban/73-2026-tt-bct.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bánh snack
@@ -3513,10 +3514,11 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Danh mục thuộc Bộ Y tế `kiem-tra-chuyen-nganh/byt`
 
-66 văn bản, 49 chưa hết hiệu lực.
+67 văn bản, 50 chưa hết hiệu lực.
 
 - 🟢 [20/2026/VBHN-TT-BYT](../registry/van-ban/20-2026-vbhn-tt-byt.yaml) — Quy định về Thực hành tốt sản xuất thuốc, nguyên liệu làm thuốc
 - 🔵 [56/2026/TT-BYT](../registry/van-ban/56-2026-tt-byt.yaml) — Ban hành danh mục thuốc có ít nhất 03 hãng trong nước sản xuất trên dây chuyền sản xuất thuốc đáp ứng nguyên tắc, tiêu chuẩn EU-GMP hoặc tương đương EU-GMP và đáp ứng tiêu chí kỹ thuật theo quy định của Bộ Y tế và về chất lượng, giá, khả năng cung cấp
+- ❔ [60/2026/TT-BYT](../registry/van-ban/60-2026-tt-byt.yaml) — Ban hành danh mục và quản lý nhà nước về các chất ma túy, tiền chất được sử dụng trong lĩnh vực thiết bị y tế
 - 🟢 [19/2026/VBHN-TT-BYT](../registry/van-ban/19-2026-vbhn-tt-byt.yaml) — Quy định thuốc phải thử tương đương sinh học và các yêu cầu đối với hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học trong đăng ký lưu hành thuốc tại Việt Nam
 - 🟢 [44/2026/TT-BYT](../registry/van-ban/44-2026-tt-byt.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 07/2022/TT-BYT của Bộ trưởng Bộ Y tế quy định thuốc phải thử tương đương sinh học và các yêu cầu đối với hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học trong đăng ký lưu hành thuốc tại Việt Nam
 - 🔵 [45/2026/TT-BYT](../registry/van-ban/45-2026-tt-byt.yaml) — Sửa đổi, bổ sung một số điều tại Thông tư số 28/2025/TT-BYT ngày 01/7/2025 của Bộ trưởng Bộ Y tế quy định về Thực hành tốt sản xuất thuốc, nguyên liệu làm thuốc
@@ -3584,8 +3586,9 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Danh mục thuộc Bộ Nông nghiệp và Môi trường `kiem-tra-chuyen-nganh/bnnmt`
 
-60 văn bản, 41 chưa hết hiệu lực.
+61 văn bản, 42 chưa hết hiệu lực.
 
+- ❔ [74/2026/TT-BNNMT](../registry/van-ban/74-2026-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về giám sát một số thông số chất lượng không khí bằng công nghệ viễn thám
 - 🔵 [68/2026/TT-BNNMT](../registry/van-ban/68-2026-tt-bnnmt.yaml) — Bãi bỏ một số quy định của Thông tư số 48/2012/TT-BNNPTNT ngày 26 tháng 9 năm 2012 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về chứng nhận sản phẩm thủy sản, trồng trọt, chăn nuôi được sản xuất, sơ chế phù hợp với Quy trình thực hành sản xuất nông nghiệp tốt được sửa đổi, bổ sung bởi Thông tư số 06/2018/TT-BNNPTNT
 - 🔵 [70/2026/TT-BNNMT](../registry/van-ban/70-2026-tt-bnnmt.yaml) — Quy định việc cập nhật, khai thác và quản lý cơ sở dữ liệu chuyên ngành thủy sản
 - 🟢 [116/2026/VBHN-TT-BNNMT](../registry/van-ban/116-2026-vbhn-tt-bnnmt.yaml) — Quy định về lưu mẫu giống cây trồng; kiểm định ruộng giống, lấy mẫu vật liệu nhân giống cây trồng; kiểm tra nhà nước về chất lượng giống cây trồng nhập khẩu
@@ -3906,5 +3909,8 @@ _Cần để biết cơ quan nào đang quản lý sau sáp nhập 2025–2026._
 
 ## Chưa phân loại — chờ luồng Hệ thống hoá xếp vào cây `chua-phan-loai`
 
-_Chưa có văn bản — điểm mù, xem bao-cao/diem-mu.md._
+2 văn bản, 2 chưa hết hiệu lực.
+
+- ❔ [427/2026/NĐ-CP](../registry/van-ban/427-2026-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 19/2023/NĐ-CР ngày 28 tháng 4 năm 2023 của Chính phủ quy định chi tiết một số điều của Luật Phòng, chống rửa tiền
+- ❔ [64/2026/TT-BNNMT](../registry/van-ban/64-2026-tt-bnnmt.yaml) — Quy định về quản lý giống cây trồng lâm nghiệp và các biện pháp lâm sinh
 

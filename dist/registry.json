@@ -1,9 +1,9 @@
 {
-  "phien_ban": "2026-12-03",
+  "phien_ban": "2026-12-04",
   "luoc_do_phien_ban": "1.7.0",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
-  "tong": 3381,
+  "tong": 3386,
   "van_ban": [
     {
       "id": "vb:01-2009-tt-bkhcn",
@@ -121553,6 +121553,41 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:427-2026-nd-cp",
+      "so_hieu": "427/2026/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 19/2023/NĐ-CР ngày 28 tháng 4 năm 2023 của Chính phủ quy định chi tiết một số điều của Luật Phòng, chống rửa tiền",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2026-11-30",
+      "tinh_trang": "CHUA_XAC_MINH",
+      "nhanh": [
+        "chua-phan-loai"
+      ],
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/427_2026_ndcp_30112026-signed.signed.pdf",
+          "bac": "A",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220440",
+          "bac": "A",
+          "truy_cap": "2026-12-03"
+        }
+      ],
+      "xac_minh": {
+        "muc": "CHUA_XAC_MINH",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-03",
+        "boi": "radar-auto-stub"
+      },
+      "ghi_chu": "Stub tự động từ thẻ nhu cầu (#891) — chờ tu-tai-toan-van tải PDF bậc A và đối chiếu hiệu lực.",
+      "slug": "427-2026-nd-cp",
+      "van": "634e02f35486b81291780e3d6064a6b80a7cc678febd9512b46f6768d157f510",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:4270-tb-tchq-2023",
       "so_hieu": "4270/TB-TCHQ/2023",
       "loai": "THONG_BAO",
@@ -142059,6 +142094,46 @@
       }
     },
     {
+      "id": "vb:59-2026-tt-byt",
+      "so_hieu": "59/2026/TT-BYT",
+      "loai": "THONG_TU",
+      "ten": "Quy định về chế độ báo cáo và mẫu biểu báo cáo về an toàn thực phẩm thuộc phạm vi quản lý của ngành y tế",
+      "co_quan": "BYT",
+      "ngay_ban_hanh": "2026-11-30",
+      "tinh_trang": "CHUA_XAC_MINH",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/an-toan-thuc-pham"
+      ],
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/59-byt.signed.pdf",
+          "bac": "A",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/59-byt-kem.pdf",
+          "bac": "A",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220471",
+          "bac": "A",
+          "truy_cap": "2026-12-03"
+        }
+      ],
+      "xac_minh": {
+        "muc": "CHUA_XAC_MINH",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-03",
+        "boi": "radar-auto-stub"
+      },
+      "ghi_chu": "Stub tự động từ trạm: vanban_chinhphu — chờ tu-tai-toan-van tải PDF bậc A và đối chiếu hiệu lực.",
+      "slug": "59-2026-tt-byt",
+      "van": "da934b57ce65baa56144925787c1714e89bb7cd7d08b5ec419855cbcfbe61c9d",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:5909-tb-tchq-2018",
       "so_hieu": "5909/TB-TCHQ/2018",
       "loai": "THONG_BAO",
@@ -143127,6 +143202,41 @@
       ],
       "slug": "60-2023-nd-cp",
       "van": "ddffd62ac8294b3cb664c4ed38dd6f47b607a493224cd1d288f4478b8a08db4b",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:60-2026-tt-byt",
+      "so_hieu": "60/2026/TT-BYT",
+      "loai": "THONG_TU",
+      "ten": "Ban hành danh mục và quản lý nhà nước về các chất ma túy, tiền chất được sử dụng trong lĩnh vực thiết bị y tế",
+      "co_quan": "BYT",
+      "ngay_ban_hanh": "2026-11-30",
+      "tinh_trang": "CHUA_XAC_MINH",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/byt"
+      ],
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/60-byt.signed.pdf",
+          "bac": "A",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220472",
+          "bac": "A",
+          "truy_cap": "2026-12-03"
+        }
+      ],
+      "xac_minh": {
+        "muc": "CHUA_XAC_MINH",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-03",
+        "boi": "radar-auto-stub"
+      },
+      "ghi_chu": "Stub tự động từ trạm: vanban_chinhphu — chờ tu-tai-toan-van tải PDF bậc A và đối chiếu hiệu lực.",
+      "slug": "60-2026-tt-byt",
+      "van": "3029c8d4eda4cc3f55bb54a85b074a065e84e66be2577aef18c708fd1426c85d",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -146718,6 +146828,46 @@
       "toan_van": "chua_co",
       "slug": "638-tb-tchq-2025",
       "van": "d611c78ee8170cdc5fb45d9578a80db572aa2a523280292a9e411bce92475403",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:64-2026-tt-bnnmt",
+      "so_hieu": "64/2026/TT-BNNMT",
+      "loai": "THONG_TU",
+      "ten": "Quy định về quản lý giống cây trồng lâm nghiệp và các biện pháp lâm sinh",
+      "co_quan": "BNNMT",
+      "ngay_ban_hanh": "2026-11-28",
+      "tinh_trang": "CHUA_XAC_MINH",
+      "nhanh": [
+        "chua-phan-loai"
+      ],
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/64-bnnmt.signed.pdf",
+          "bac": "A",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/64-bnnmt-kem.pdf",
+          "bac": "A",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220485",
+          "bac": "A",
+          "truy_cap": "2026-12-03"
+        }
+      ],
+      "xac_minh": {
+        "muc": "CHUA_XAC_MINH",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-03",
+        "boi": "radar-auto-stub"
+      },
+      "ghi_chu": "Stub tự động từ thẻ nhu cầu (#892) — chờ tu-tai-toan-van tải PDF bậc A và đối chiếu hiệu lực.",
+      "slug": "64-2026-tt-bnnmt",
+      "van": "9b30fb9682ee4ac5678065a5f9d1fa96464dd21c45f07bdde1e6fda98130380c",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -157282,6 +157432,46 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:74-2026-tt-bnnmt",
+      "so_hieu": "74/2026/TT-BNNMT",
+      "loai": "THONG_TU",
+      "ten": "Ban hành Quy chuẩn kỹ thuật quốc gia về giám sát một số thông số chất lượng không khí bằng công nghệ viễn thám",
+      "co_quan": "BNNMT",
+      "ngay_ban_hanh": "2026-11-30",
+      "tinh_trang": "CHUA_XAC_MINH",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bnnmt"
+      ],
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/74-bnnmt.signed.pdf",
+          "bac": "A",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/74-bnnmt-kem.pdf",
+          "bac": "A",
+          "truy_cap": "2026-12-03"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220487",
+          "bac": "A",
+          "truy_cap": "2026-12-03"
+        }
+      ],
+      "xac_minh": {
+        "muc": "CHUA_XAC_MINH",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-03",
+        "boi": "radar-auto-stub"
+      },
+      "ghi_chu": "Stub tự động từ trạm: vanban_chinhphu — chờ tu-tai-toan-van tải PDF bậc A và đối chiếu hiệu lực.",
+      "slug": "74-2026-tt-bnnmt",
+      "van": "c252817bb2c8dccb885aa27759ef05e6059f1fb8b3b0ec083309d981e3f22c09",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:74-2026-vbhn-tt-bct",
