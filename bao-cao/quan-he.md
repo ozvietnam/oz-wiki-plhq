@@ -11,6 +11,8 @@ flowchart LR
   n_112_2025_QH15["112/2025/QH15<br/>còn hiệu lực"]
   n_105_2016_QH13["105/2016/QH13<br/>còn hiệu lực"]
   n_95_2025_QH15["95/2025/QH15<br/>còn hiệu lực"]
+  n_120_2026_VBHN_N__NHNN["120/2026/VBHN-NĐ-NHNN<br/>còn hiệu lực"]
+  n_427_2026_N__CP["427/2026/NĐ-CP<br/>còn hiệu lực"]
   n_124_2020_N__CP["124/2020/NĐ-CP<br/>còn hiệu lực"]
   n_81_2013_N__CP["81/2013/NĐ-CP<br/>hết hiệu lực"]
   n_155_2026_N__CP["155/2026/NĐ-CP<br/>còn hiệu lực"]
@@ -27,6 +29,7 @@ flowchart LR
   n_105_2022_N__CP -->|thay thế từ 2023-01-15| n_15_2017_N__CP
   n_112_2025_QH15 -->|sửa đổi Bãi bỏ cụm từ “phê duyệt quy hoạch hệ thống kiểm nghiệm của Nhà nước,” tại khoản 5 Điều 104 Luật Dược từ 2026-03-01| n_105_2016_QH13
   n_112_2025_QH15 -->|sửa đổi Sửa đổi một số cụm từ về quy hoạch ngành đường sắt tại Điều 9, Điều 14, Điều 19 và Điều 37 Luật Đường sắt từ 2026-03-01| n_95_2025_QH15
+  n_120_2026_VBHN_N__NHNN -->|hợp nhất| n_427_2026_N__CP
   n_124_2020_N__CP -->|thay thế từ 2020-12-10| n_81_2013_N__CP
   n_155_2026_N__CP -->|sửa đổi từ 2026-07-01| n_124_2020_N__CP
   n_35_2026_TT_BTC -->|thay thế từ 2026-05-18| n_71_2018_TT_BTC
@@ -279,6 +282,8 @@ flowchart LR
   n_139_2026_VBHN_TT_BCT["139/2026/VBHN-TT-BCT<br/>còn hiệu lực"]
   n_10_2026_TT_BCT["10/2026/TT-BCT<br/>còn hiệu lực"]
   n_30_2014_TT_BNNPTNT["30/2014/TT-BNNPTNT<br/>hết hiệu lực"]
+  n_140_VBHN_TT_BCT["140/VBHN-TT-BCT<br/>còn hiệu lực"]
+  n_68_2026_TT_BCT["68/2026/TT-BCT<br/>còn hiệu lực"]
   n_146_2025_QH15["146/2025/QH15<br/>còn hiệu lực"]
   n_41_2013_QH13["41/2013/QH13<br/>hết hiệu lực một phần"]
   n_79_2015_QH13["79/2015/QH13<br/>còn hiệu lực"]
@@ -457,6 +462,7 @@ flowchart LR
   n_139_2026_VBHN_TT_BCT -->|hợp nhất| n_10_2026_TT_BCT
   n_139_2026_VBHN_TT_BCT -->|hợp nhất| n_74_2026_TT_BCT
   n_14_2024_TT_BNNPTNT -->|thay thế từ 2024-12-15| n_30_2014_TT_BNNPTNT
+  n_140_VBHN_TT_BCT -->|hợp nhất| n_68_2026_TT_BCT
   n_146_2025_QH15 -->|sửa đổi| n_41_2013_QH13
   n_146_2025_QH15 -->|sửa đổi| n_79_2015_QH13
   n_15_2018_TT_BTTTT -->|sửa đổi từ 2019-01-01| n_30_2011_TT_BTTTT
@@ -1005,11 +1011,12 @@ flowchart LR
   n_02_2024_TT_BCT["02/2024/TT-BCT<br/>hết hiệu lực một phần"]
   n_31_2015_TT_BCT["31/2015/TT-BCT<br/>hết hiệu lực một phần"]
   n_42_2018_TT_BCT["42/2018/TT-BCT<br/>hết hiệu lực"]
+  n_04_VBHN_BCT["04/VBHN-BCT<br/>hết hiệu lực một phần"]
+  n_07_2020_TT_BCT["07/2020/TT-BCT<br/>hết hiệu lực một phần"]
   n_05_2015_TT_BCT["05/2015/TT-BCT<br/>còn hiệu lực"]
   n_31_2013_TT_BCT["31/2013/TT-BCT<br/>hết hiệu lực một phần"]
   n_06_2020_TT_BCT["06/2020/TT-BCT<br/>còn hiệu lực"]
   n_03_2019_TT_BCT["03/2019/TT-BCT<br/>còn hiệu lực"]
-  n_07_2020_TT_BCT["07/2020/TT-BCT<br/>hết hiệu lực một phần"]
   n_08_2024_TT_BCT["08/2024/TT-BCT<br/>còn hiệu lực"]
   n_10_2009_TT_BCT["10/2009/TT-BCT<br/>hết hiệu lực một phần"]
   n_04_2010_TT_BCT["04/2010/TT-BCT<br/>hết hiệu lực một phần"]
@@ -1034,7 +1041,7 @@ flowchart LR
   n_26_2026_TT_BCT["26/2026/TT-BCT<br/>còn hiệu lực"]
   n_23_2024_TT_BCT["23/2024/TT-BCT<br/>hết hiệu lực một phần"]
   n_38_2025_TT_BCT["38/2025/TT-BCT<br/>còn hiệu lực"]
-  n_57_2018_TT_BCT["57/2018/TT-BCT<br/>còn hiệu lực"]
+  n_57_2018_TT_BCT["57/2018/TT-BCT<br/>hết hiệu lực một phần"]
   n_43_2023_TT_BCT["43/2023/TT-BCT<br/>còn hiệu lực"]
   n_24_2026_TT_BCT["24/2026/TT-BCT<br/>còn hiệu lực"]
   n_12_2018_TT_BCT["12/2018/TT-BCT<br/>hết hiệu lực một phần"]
@@ -1050,6 +1057,10 @@ flowchart LR
   n_48_2026_VBHN_BCT["48/2026/VBHN-BCT<br/>còn hiệu lực"]
   n_02_2024_TT_BCT -->|sửa đổi sửa đổi Điều 2 và thay thế Phụ lục II (PSR theo HS 2022) từ 2024-03-01| n_31_2015_TT_BCT
   n_02_2024_TT_BCT -->|bãi bỏ toàn bộ từ 2024-03-01| n_42_2018_TT_BCT
+  n_04_VBHN_BCT -->|hợp nhất| n_31_2015_TT_BCT
+  n_04_VBHN_BCT -->|hợp nhất| n_42_2018_TT_BCT
+  n_04_VBHN_BCT -->|hợp nhất| n_07_2020_TT_BCT
+  n_04_VBHN_BCT -->|hợp nhất| n_02_2024_TT_BCT
   n_05_2015_TT_BCT -->|sửa đổi thay thế Phụ lục IV-A và Phụ lục IV-B (mẫu C/O VC) từ 2015-05-11| n_31_2013_TT_BCT
   n_06_2020_TT_BCT -->|sửa đổi bổ sung khoản 4, 5 Điều 29; sửa đổi, bổ sung Điều 33; bãi bỏ và thay thế các Phụ lục III, IV, V, VI bằng Phụ lục I, II, III, IV từ 2020-05-08| n_03_2019_TT_BCT
   n_07_2020_TT_BCT -->|sửa đổi sửa đổi, bổ sung một số điều của Thông tư 31/2015/TT-BCT từ 2020-03-30| n_31_2015_TT_BCT

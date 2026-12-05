@@ -1,6 +1,6 @@
 {
   "ngay": "2026-12-05",
-  "tong": 3090,
+  "tong": 3076,
   "diem": [
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
@@ -2505,33 +2505,6 @@
       "trongSo": 0
     },
     {
-      "ma": "HIEU_LUC_CHUA_DOI_CHIEU",
-      "muc": "Thấp",
-      "tieuDe": "120/2026/VBHN-NĐ-NHNN: tình trạng \"CHUA_XAC_MINH\" chưa đối chiếu nguồn A",
-      "muc_tieu": "120/2026/VBHN-NĐ-NHNN",
-      "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
-      "luong": "hieu-luc",
-      "trongSo": 0
-    },
-    {
-      "ma": "KHONG_TOAN_VAN",
-      "muc": "Thấp",
-      "tieuDe": "120/2026/VBHN-NĐ-NHNN: chưa có toàn văn trong raw/",
-      "muc_tieu": "120/2026/VBHN-NĐ-NHNN",
-      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"120/2026/VBHN-NĐ-NHNN\" --ghi",
-      "luong": "nap-lam-sach",
-      "trongSo": 0
-    },
-    {
-      "ma": "CHUA_PHAN_LOAI",
-      "muc": "Thấp",
-      "tieuDe": "120/2026/VBHN-NĐ-NHNN: chưa xếp vào cây",
-      "muc_tieu": "120/2026/VBHN-NĐ-NHNN",
-      "viec": "Chọn nút phù hợp trong registry/cay-xnk.yaml; thiếu nút thì đề xuất nút mới.",
-      "luong": "cay-du-lieu",
-      "trongSo": 0
-    },
-    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "12014/TB-TCHQ/2023: TB-TCHQ chưa có nguồn chính thống",
@@ -3726,24 +3699,6 @@
       "muc_tieu": "14/TB-TCHQ/2021",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "HIEU_LUC_CHUA_DOI_CHIEU",
-      "muc": "Thấp",
-      "tieuDe": "140/VBHN-TT-BCT: tình trạng \"CHUA_XAC_MINH\" chưa đối chiếu nguồn A",
-      "muc_tieu": "140/VBHN-TT-BCT",
-      "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
-      "luong": "hieu-luc",
-      "trongSo": 0
-    },
-    {
-      "ma": "KHONG_TOAN_VAN",
-      "muc": "Thấp",
-      "tieuDe": "140/VBHN-TT-BCT: chưa có toàn văn trong raw/",
-      "muc_tieu": "140/VBHN-TT-BCT",
-      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"140/VBHN-TT-BCT\" --ghi",
-      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {
@@ -9255,6 +9210,24 @@
       "trongSo": 0
     },
     {
+      "ma": "KHONG_NGUON_A",
+      "muc": "Thấp",
+      "tieuDe": "23970/CHQ-NVTHQ: chưa có nguồn chính thống",
+      "muc_tieu": "23970/CHQ-NVTHQ",
+      "viec": "Tìm trang văn bản trên congbao.chinhphu.vn / vanban.chinhphu.vn / vbpl.vn, thêm vào nguon, ghi truy_cap.",
+      "luong": "truy-vet-nguon",
+      "trongSo": 0
+    },
+    {
+      "ma": "HIEU_LUC_CHUA_DOI_CHIEU",
+      "muc": "Thấp",
+      "tieuDe": "23970/CHQ-NVTHQ: tình trạng \"CON_HIEU_LUC\" chưa đối chiếu nguồn A",
+      "muc_tieu": "23970/CHQ-NVTHQ",
+      "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
+      "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
       "ma": "SAP_HET_HIEU_LUC",
       "muc": "Cao",
       "tieuDe": "24/2018/TT-BNNPTNT hết hiệu lực ngày 2027-01-15",
@@ -11484,15 +11457,6 @@
       "muc_tieu": "3078/TB-TCHQ/2019",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "THIEU_VBHN",
-      "muc": "Vừa",
-      "tieuDe": "31/2015/TT-BCT đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất",
-      "muc_tieu": "31/2015/TT-BCT",
-      "viec": "Tìm văn bản hợp nhất (VBHN) của 31/2015/TT-BCT trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 31/2015/TT-BCT.",
-      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {
@@ -16509,33 +16473,6 @@
       "trongSo": 0
     },
     {
-      "ma": "HIEU_LUC_CHUA_DOI_CHIEU",
-      "muc": "Thấp",
-      "tieuDe": "427/2026/NĐ-CP: tình trạng \"CHUA_XAC_MINH\" chưa đối chiếu nguồn A",
-      "muc_tieu": "427/2026/NĐ-CP",
-      "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
-      "luong": "hieu-luc",
-      "trongSo": 0
-    },
-    {
-      "ma": "KHONG_TOAN_VAN",
-      "muc": "Thấp",
-      "tieuDe": "427/2026/NĐ-CP: chưa có toàn văn trong raw/",
-      "muc_tieu": "427/2026/NĐ-CP",
-      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"427/2026/NĐ-CP\" --ghi",
-      "luong": "nap-lam-sach",
-      "trongSo": 0
-    },
-    {
-      "ma": "CHUA_PHAN_LOAI",
-      "muc": "Thấp",
-      "tieuDe": "427/2026/NĐ-CP: chưa xếp vào cây",
-      "muc_tieu": "427/2026/NĐ-CP",
-      "viec": "Chọn nút phù hợp trong registry/cay-xnk.yaml; thiếu nút thì đề xuất nút mới.",
-      "luong": "cay-du-lieu",
-      "trongSo": 0
-    },
-    {
       "ma": "SAP_HET_HIEU_LUC",
       "muc": "Cao",
       "tieuDe": "43/2026/NQ-CP hết hiệu lực ngày 2026-12-31",
@@ -19587,21 +19524,12 @@
       "trongSo": 0
     },
     {
-      "ma": "HIEU_LUC_CHUA_DOI_CHIEU",
-      "muc": "Thấp",
-      "tieuDe": "59/2026/TT-BYT: tình trạng \"CHUA_XAC_MINH\" chưa đối chiếu nguồn A",
+      "ma": "SAP_CO_HIEU_LUC",
+      "muc": "Vừa",
+      "tieuDe": "59/2026/TT-BYT có hiệu lực ngày 2027-01-15",
       "muc_tieu": "59/2026/TT-BYT",
-      "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
-      "luong": "hieu-luc",
-      "trongSo": 0
-    },
-    {
-      "ma": "KHONG_TOAN_VAN",
-      "muc": "Thấp",
-      "tieuDe": "59/2026/TT-BYT: chưa có toàn văn trong raw/",
-      "muc_tieu": "59/2026/TT-BYT",
-      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"59/2026/TT-BYT\" --ghi",
-      "luong": "nap-lam-sach",
+      "viec": "Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.",
+      "luong": "doc-hieu",
       "trongSo": 0
     },
     {
@@ -21063,30 +20991,12 @@
       "trongSo": 0
     },
     {
-      "ma": "HIEU_LUC_CHUA_DOI_CHIEU",
-      "muc": "Thấp",
-      "tieuDe": "64/2026/TT-BNNMT: tình trạng \"CHUA_XAC_MINH\" chưa đối chiếu nguồn A",
+      "ma": "SAP_CO_HIEU_LUC",
+      "muc": "Vừa",
+      "tieuDe": "64/2026/TT-BNNMT có hiệu lực ngày 2027-01-15",
       "muc_tieu": "64/2026/TT-BNNMT",
-      "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
-      "luong": "hieu-luc",
-      "trongSo": 0
-    },
-    {
-      "ma": "KHONG_TOAN_VAN",
-      "muc": "Thấp",
-      "tieuDe": "64/2026/TT-BNNMT: chưa có toàn văn trong raw/",
-      "muc_tieu": "64/2026/TT-BNNMT",
-      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"64/2026/TT-BNNMT\" --ghi",
-      "luong": "nap-lam-sach",
-      "trongSo": 0
-    },
-    {
-      "ma": "CHUA_PHAN_LOAI",
-      "muc": "Thấp",
-      "tieuDe": "64/2026/TT-BNNMT: chưa xếp vào cây",
-      "muc_tieu": "64/2026/TT-BNNMT",
-      "viec": "Chọn nút phù hợp trong registry/cay-xnk.yaml; thiếu nút thì đề xuất nút mới.",
-      "luong": "cay-du-lieu",
+      "viec": "Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.",
+      "luong": "doc-hieu",
       "trongSo": 0
     },
     {
@@ -23652,24 +23562,6 @@
       "muc_tieu": "7395/TB-TCHQ/2018",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "HIEU_LUC_CHUA_DOI_CHIEU",
-      "muc": "Thấp",
-      "tieuDe": "74/2026/TT-BNNMT: tình trạng \"CHUA_XAC_MINH\" chưa đối chiếu nguồn A",
-      "muc_tieu": "74/2026/TT-BNNMT",
-      "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
-      "luong": "hieu-luc",
-      "trongSo": 0
-    },
-    {
-      "ma": "KHONG_TOAN_VAN",
-      "muc": "Thấp",
-      "tieuDe": "74/2026/TT-BNNMT: chưa có toàn văn trong raw/",
-      "muc_tieu": "74/2026/TT-BNNMT",
-      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"74/2026/TT-BNNMT\" --ghi",
-      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {
@@ -27595,24 +27487,6 @@
       "viec": "danh-muc/765-qd-bct-2019.csv dòng 1407 (\"Băng (miếng) và nút bông vệ sinh, khăn và tã lót cho trẻ và \"). Đã ánh xạ sang hs_moi: 96190099 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
-    },
-    {
-      "ma": "HANG_THAT_CHUA_DOI_CHIEU_KTCN",
-      "muc": "Vừa",
-      "tieuDe": "Hàng thật mã 85364990 chưa đối chiếu danh mục KTCN 2026",
-      "muc_tieu": "85364990",
-      "viec": "Món hàng thật (OZ, gặp gần nhất 2026-11-30) mang mã 85364990 nhưng chưa bảng danh mục KTCN 2026 nào trong danh-muc/ phủ mã này. Biểu thuế đang dẫn: 1182/QĐ-BCT, 34/2025/TT-BCT, 42/2019/TT-BCT, 1182/QĐ-BCT-PL1. Bảng KTCN 2026 có dòng cùng nhóm 8536: 33/2026/TT-BCT, 36/2026/TT-BKHCN — mở bản gốc đối chiếu xem mã 85364990 có bị trích sót không. Kết luận: thuộc diện → bổ sung dòng vào bảng (docs/luoc-do-danh-muc-hs.md); không thuộc diện → ghi 1 dòng vào doi-chieu/hang-that.csv (ma_hs,ket_luan,can_cu,ngay,ghi_chu) để việc tự đóng.",
-      "luong": "danh-muc-hs",
-      "trongSo": 2500
-    },
-    {
-      "ma": "HANG_THAT_CHUA_DOI_CHIEU_KTCN",
-      "muc": "Thấp",
-      "tieuDe": "Hàng thật mã 85423900 chưa đối chiếu danh mục KTCN 2026",
-      "muc_tieu": "85423900",
-      "viec": "Món hàng thật (OZ, gặp gần nhất 2026-11-23) mang mã 85423900 nhưng chưa bảng danh mục KTCN 2026 nào trong danh-muc/ phủ mã này. Biểu thuế đang dẫn: 11/2018/TT-BTTTT. Bảng KTCN 2026 có dòng cùng nhóm 8542: 126/2026/TT-BQP — mở bản gốc đối chiếu xem mã 85423900 có bị trích sót không. Kết luận: thuộc diện → bổ sung dòng vào bảng (docs/luoc-do-danh-muc-hs.md); không thuộc diện → ghi 1 dòng vào doi-chieu/hang-that.csv (ma_hs,ket_luan,can_cu,ngay,ghi_chu) để việc tự đóng.",
-      "luong": "danh-muc-hs",
-      "trongSo": 1500
     },
     {
       "ma": "HS_API_CHO_MO_CHAN",

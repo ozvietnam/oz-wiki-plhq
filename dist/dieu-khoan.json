@@ -10,8 +10,8 @@
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "canh_bao_tang_nhap": "Tầng TOM_TAT_NHAP được trích tự động bởi LLM (da_soat: false) — CHỈ dùng để định vị điều khoản, KHÔNG trích dẫn nguyên văn hay làm căn cứ pháp lý; chỉ dùng NGUYEN_VAN_NGUON_A để trích dẫn căn cứ.",
  "thong_ke": {
-  "so_van_ban_nguon_a": 638,
-  "so_dieu_khoan_nguon_a": 14899,
+  "so_van_ban_nguon_a": 645,
+  "so_dieu_khoan_nguon_a": 14936,
   "so_van_ban_tom_tat_nhap": 88,
   "so_dieu_khoan_tom_tat_nhap": 3684,
   "so_tep_doc_hieu": 91,
@@ -6611,6 +6611,57 @@
      "noi_dung": "Điều 6. Điều khoản thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 4Õ tháng 4 năm 2026. Vf poe Ổ a 11 2. Quy định tại Điều 2 Thông tư này hết hiệu lực thi hành kể từ ngày 01 tháng 6 năm 2026. 3. Trường hợp các văn bản quy phạm pháp luật viện dẫn để áp dụng tại Thông tư này được sửa đôi, bổ sung hoặc thay thế bởi các văn bản quy phạm pháp luật khác thì thực hiện theo văn bản sửa đổi, bổ sung hoặc thay thê. 4. Chánh Văn phòng, Chủ tịch Ủy ban Tiêu chuẩn Do lường Chất lượng Quốc gia, Thủ trưởng các cơ quan, đơn vị thuộc Bộ Khoa học và Công nghệ và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./. ma \\",
      "sha256_pdf": "efa3b81519b50d39ef40bea0adcd7f1594e391b131c0f06261235855376c3a77",
      "van": "9640b8c708aa02c663ff71f76728a92de43a82e192923d84abae2c734485959b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "04/VBHN-BCT",
+   "slug": "04-vbhn-bct-2024",
+   "ten": "Hợp nhất Thông tư quy định thực hiện Quy tắc xuất xứ trong Hiệp định Thành lập khu vực thương mại tự do ASEAN - Úc - Niu di-lân",
+   "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+   "hieu_luc_tu": null,
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://chinhphu.vn/?pageid=27160&docid=209920",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:04-vbhn-bct-2024:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Ban hành kèm theo Thông tư này 1. Quy tắc xuất xứ (Phụ lục I).",
+     "trang_pdf": 5,
+     "van": "fecd3d36e710470434fbd18440707451202b9ea29f179bb50627fa7e25279d98",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:04-vbhn-bct-2024:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Thủ tục cấp và kiểm tra Giấy chứng nhận xuất xứ hàng hóa mẫu AANZ³ Thủ tục cấp và kiểm tra C/O mẫu AANZ của Việt Nam thực hiện theo quy định tại:",
+     "trang_pdf": 5,
+     "van": "40db99c9162f5b8cb87c62bd1d4796d0c27aed5757092d2a265e8901b4ce0435",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:04-vbhn-bct-2024:d:2:k:2",
+     "dieu": 2,
+     "khoan": 2,
+     "noi_dung": "2. Nghị định số 31/2018/NĐ-CP ngày 08 tháng 03 năm 2018 của Chính phủ quy định chi tiết Luật Quản lý ngoại thương về xuất xứ hàng hóa và Thông tư số 05/2018/TT-BCT ngày 03 tháng 4 năm 2018 của Bộ trưởng Bộ Công Thương quy định về xuất xứ hàng hóa.",
+     "trang_pdf": 6,
+     "van": "8ecd82e79b68e82557fcf6ae399554f737fae62d48d59b89610c156c998b7826",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:04-vbhn-bct-2024:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Tổ chức thực hiện và điều khoản thi hành⁴&⁵ 1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 10 năm 2015. 2. Thông tư này thay thế Thông tư số 33/2009/TT-BCT ngày 11 tháng 11 năm 2009 của Bộ Công Thương thực hiện Quy tắc xuất xứ trong Hiệp định Thành lập khu vực thương mại tự do ASEAN-Úc-Niu di lân.",
+     "trang_pdf": 6,
+     "van": "551f923d6dd59b46898b0b7e93e8f8a6d8341d7f6ac113790d1af1fdbb05f6a9",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -41161,6 +41212,81 @@
    ]
   },
   {
+   "so_hieu": "120/2026/VBHN-NĐ-NHNN",
+   "slug": "120-2026-vbhn-nd-nhnn",
+   "ten": "Quy định chi tiết một số điều của Luật Phòng, chống rửa tiền",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": null,
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/120-vbhn-nhnn.signed.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:120-2026-vbhn-nd-nhnn:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh Nghị định này quy định chi tiết một số điều, khoản của Luật Phòng, chống rửa tiền về nguyên tắc, tiêu chí, phương pháp đánh giá rủi ro quốc gia về rửa tiền; nhận biết khách hàng; tiêu chí xác định chủ sở hữu hưởng lợi; giao dịch có giá trị lớn bất thường hoặc phức tạp;",
+     "trang_pdf": 1,
+     "sha256_pdf": "09945222f26ef80f0a9c7246a9c28f621f41d5aa42226c54c8c75a37a0c80f5e",
+     "van": "c56b59f441a0fa5901bc51c24303ac69d6d3631dd616b51d82cc38ac90ff3a98",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2026-vbhn-nd-nhnn:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Đối tượng áp dụng 1. Tổ chức tài chính. 2. Tổ chức, cá nhân kinh doanh ngành, nghề phi tài chính có liên quan. 3. Tổ chức, cá nhân Việt Nam, tổ chức nước ngoài, người nước ngoài, tổ chức quốc tế có giao dịch với tổ chức tài chính, tổ chức, cá nhân kinh doanh ngành, nghề phi tài chính có liên quan. 4. Tổ chức, cá nhân khác và các cơ quan có liên quan đến phòng, chống rửa tiền.",
+     "trang_pdf": 2,
+     "sha256_pdf": "09945222f26ef80f0a9c7246a9c28f621f41d5aa42226c54c8c75a37a0c80f5e",
+     "van": "3d1e05f42e3b9f403233b8bf92ed055afc5e6e7d111e3b8fc96082e3b2b5992e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2026-vbhn-nd-nhnn:d:6",
+     "dieu": 6,
+     "noi_dung": "Điều 6. Nhận biết khách hàng 1. Tổ chức tài chính phải nhận biết khách hàng trong các trường hợp sau: a) Khi khách hàng lần đầu mở tài khoản, bao gồm tài khoản thanh toán, ví điện tử và các loại tài khoản khác hoặc khi khách hàng lần đầu thiết lập mối quan hệ với tổ chức tài chính nhằm sử dụng sản phẩm, dịch vụ do tổ chức tài chính cung cấp;",
+     "trang_pdf": 4,
+     "sha256_pdf": "09945222f26ef80f0a9c7246a9c28f621f41d5aa42226c54c8c75a37a0c80f5e",
+     "van": "18c9eb283a669f8eda5bac7f2ded345f909b0f5fc217fe707ecd722fc851ef5e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2026-vbhn-nd-nhnn:d:7:k:1",
+     "dieu": 7,
+     "khoan": 1,
+     "noi_dung": "1. Chủ sở hữu hưởng lợi đối với khách hàng là cá nhân được xác định như sau: a) Trường hợp khách hàng mở tài khoản, đối tượng báo cáo xác định một hoặc nhiều cá nhân sở hữu cuối cùng trên thực tế tài khoản hoặc kiểm soát cuối cùng trên thực tế hoạt động của tài khoản đó;",
+     "trang_pdf": 6,
+     "sha256_pdf": "09945222f26ef80f0a9c7246a9c28f621f41d5aa42226c54c8c75a37a0c80f5e",
+     "van": "563492828d6aa61f7e4d22110edfd5310591c68718d3f34c48b6c37919a4c4a6",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2026-vbhn-nd-nhnn:d:10",
+     "dieu": 10,
+     "noi_dung": "Điều 10. Thu thập, xử lý và phân tích thông tin phòng, chống rửa tiền 1. Cơ quan thực hiện chức năng, nhiệm vụ phòng, chống rửa tiền thuộc Ngân hàng Nhà nước Việt Nam được quyền yêu cầu tổ chức, cá nhân có liên quan cung cấp thông tin, hồ sơ, tài liệu, báo cáo lưu trữ tại tổ chức, cá nhân theo quy định của pháp luật và thông tin, hồ sơ, tài liệu tổ chức, cá nhân tiếp nhận, thu thập được trong phạm vi chức năng, nhiệm vụ, quyền hạn để phục vụ công tác phân tích, trao đổi, cung cấp và chuyển giao thông tin về phòng, chống rửa tiền.",
+     "trang_pdf": 9,
+     "sha256_pdf": "09945222f26ef80f0a9c7246a9c28f621f41d5aa42226c54c8c75a37a0c80f5e",
+     "van": "88bff136014d6a2d08b0d4f978082e532998e45dcde212b34da14fa60fb2fb21",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:120-2026-vbhn-nd-nhnn:d:13",
+     "dieu": 13,
+     "noi_dung": "Điều 13. Hiệu lực thi hành 1. Nghị định này có hiệu lực thi hành kể từ ngày ký, trừ trường hợp quy định tại khoản 2 Điều này.",
+     "trang_pdf": 12,
+     "sha256_pdf": "09945222f26ef80f0a9c7246a9c28f621f41d5aa42226c54c8c75a37a0c80f5e",
+     "van": "7d539a27d941684e510ce81fee096a8ce39a6c89690d2607b6890ea3cd979a66",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "1201/QĐ-TTg",
    "slug": "1201-qd-ttg-2020",
    "ten": "Phê duyệt Kế hoạch thực hiện Hiệp định Thương mại tự do giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Liên Minh châu Âu (EVFTA)",
@@ -56408,6 +56534,80 @@
      "trang_pdf": 14,
      "sha256_pdf": "934d698a545dc58b7283601592f65d148d8ee2e9dc43a240b1237352082c66a3",
      "van": "4d271386294df06d08a5d35ce39efa668d9a0c48938d155ced422a6d8150fc10",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "140/VBHN-TT-BCT",
+   "slug": "140-vbhn-tt-bct-2026",
+   "ten": "Quy định tỷ lệ hao hụt xăng dầu trong hoạt động kinh doanh xăng dầu",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": null,
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/140-vbhn-bct.signed.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:140-vbhn-tt-bct-2026:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định tỷ lệ hao hụt xăng dầu tối đa trong hoạt động kinh doanh xăng dầu, bao gồm: xuất khẩu, nhập khẩu, kinh doanh tạm nhập tái xuất, kinh doanh chuyển khẩu, gia công xăng dầu xuất khẩu; pha chế xăng dầu; mua bán, phân phối xăng dầu tại thị trường trong nước; tiếp nhận, bảo quản và vận chuyển xăng dầu.",
+     "trang_pdf": 1,
+     "sha256_pdf": "1c8baa12b70d5fb9c430c9e999079d43ef5c67d13dbc03063058dae6e26f9d64",
+     "van": "bf45308ab2da4078ac365312ebb9fd8f7a6b8b0070d2c91b75af75cca942af5f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:140-vbhn-tt-bct-2026:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với thương nhân theo quy định của Luật Thương mại, có hoạt động kinh doanh xăng dầu và tổ chức, cá nhân khác có liên quan đến quản lý tỷ lệ hao hụt xăng dầu trong hoạt động kinh doanh xăng dầu tại thị trường Việt Nam.",
+     "trang_pdf": 2,
+     "sha256_pdf": "1c8baa12b70d5fb9c430c9e999079d43ef5c67d13dbc03063058dae6e26f9d64",
+     "van": "9314a58207735b62b3491aa3f20314c4deb9f2cfe8ebbb1c1d7d33e10e53354b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:140-vbhn-tt-bct-2026:d:6",
+     "dieu": 6,
+     "noi_dung": "Điều 6. Tỷ lệ hao hụt xăng dầu công đoạn nhập 1. Hao hụt xăng dầu công đoạn nhập được xác định bằng hiệu số của lượng xăng dầu tại thiết bị chứa xăng dầu của phương tiện vận chuyển hoặc bồn, bể chứa trước khi nhập trừ đi lượng xăng dầu thực tế nhận được tại bồn, bể hoặc lượng xác định tại đồng hồ.",
+     "trang_pdf": 3,
+     "sha256_pdf": "1c8baa12b70d5fb9c430c9e999079d43ef5c67d13dbc03063058dae6e26f9d64",
+     "van": "95809234f95ce9c62723200a85bc0559c8a2f2d439a495401e354cb97ea91798",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:140-vbhn-tt-bct-2026:d:7",
+     "dieu": 7,
+     "noi_dung": "Điều 7. Tỷ lệ hao hụt xăng dầu công đoạn xuất 1. Hao hụt xăng dầu công đoạn xuất được xác định bằng hiệu số của lượng xăng dầu xuất đi tại bồn, bể xuất trừ đi lượng nhận tại thiết bị chứa xăng dầu của phương tiện vận chuyển hoặc bồn, bể hoặc lượng xác định tại đồng hồ.",
+     "trang_pdf": 4,
+     "sha256_pdf": "1c8baa12b70d5fb9c430c9e999079d43ef5c67d13dbc03063058dae6e26f9d64",
+     "van": "01172955a225eab9618373476cd105eb4e3845dceb5b9e2b301af2493916a95c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:140-vbhn-tt-bct-2026:d:11",
+     "dieu": 11,
+     "noi_dung": "Điều 11. Tỷ lệ hao hụt xăng dầu vận chuyển 1. Tỷ lệ hao hụt xăng dầu vận chuyển đường thủy, đường bộ, đường sắt. a) Hao hụt xăng dầu vận chuyển bằng đường thủy, đường bộ, đường sắt được xác định bằng hiệu số giữa lượng xăng dầu xác định tại phương tiện nơi xuất xăng dầu và lượng xăng dầu xác định tại phương tiện nơi nhận xăng dầu;",
+     "trang_pdf": 6,
+     "sha256_pdf": "1c8baa12b70d5fb9c430c9e999079d43ef5c67d13dbc03063058dae6e26f9d64",
+     "van": "12c8c25bc3ea42c344aa90dfe82ce6fc6356d895ba620ac30f292edaabd5d5ea",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:140-vbhn-tt-bct-2026:d:16",
+     "dieu": 16,
+     "noi_dung": "Điều 16. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2027. 2. Thông tư này thay thế Thông tư số 43/2015/TT-BCT ngày 08 tháng 12 năm 2015 của Bộ trưởng Bộ Công Thương quy định tỷ lệ hao hụt xăng dầu trong hoạt động kinh doanh xăng dầu.",
+     "trang_pdf": 8,
+     "sha256_pdf": "1c8baa12b70d5fb9c430c9e999079d43ef5c67d13dbc03063058dae6e26f9d64",
+     "van": "e52db912f2f46a766603f1684766b9fb1fc478054f4096cfe831654c47fd0a91",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -137824,6 +138024,66 @@
    ]
   },
   {
+   "so_hieu": "427/2026/NĐ-CP",
+   "slug": "427-2026-nd-cp",
+   "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 19/2023/NĐ-CP ngày 28 tháng 4 năm 2023 của Chính phủ quy định chi tiết một số điều của Luật Phòng, chống rửa tiền",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2026-12-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/427_2026_ndcp_30112026-signed.signed.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:427-2026-nd-cp:d:1",
+     "dieu": 1,
+     "noi_dung": "“b) Khi khách hàng không có tài khoản hoặc có tài khoản nhưng không giao dịch trong thời gian 6 tháng liên tục trước đó thực hiện một hoặc nhiều giao dịch để nộp, rút, trả tiền hoặc chuyển tiền có tổng giá trị từ 400.000.000 đồng",
+     "trang_pdf": 1,
+     "van": "e583d0a803979b2a0050c4e49bf021b0bad442dd313e484005dc5da77d97041d",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:427-2026-nd-cp:d:1:k:2",
+     "dieu": 1,
+     "khoan": 2,
+     "noi_dung": "tài khoản, ví tài sản mã hóa nhưng không giao dịch trong thời gian 6 tháng liên tục trước đó thực hiện một giao dịch hoặc nhiều giao dịch tài sản mã hóa tại tổ chức cung cấp dịch vụ tài sản mã hóa có tổng giá trị quy đổi tương đương 1.000 đô la Mỹ trở lên trong một ngày.”",
+     "trang_pdf": 2,
+     "van": "6fa94f7ceaba970bd438f3ab7089d1b4243fc25c3c52934805fafa254cd2db5a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:427-2026-nd-cp:d:2",
+     "dieu": 2,
+     "noi_dung": "“Điều 7. Tiêu chí xác định chủ sở hữu hưởng lợi 1. Chủ sở hữu hưởng lợi đối với khách hàng là cá nhân được xác định như sau:",
+     "trang_pdf": 3,
+     "van": "756c211efd1b67c8c60d4313cb47bc17061fe697cc2b5c629d416bd3dcfbea27",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:427-2026-nd-cp:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Sửa đổi, bổ sung một số điểm, khoản của Điều 11",
+     "trang_pdf": 5,
+     "van": "e272d64de68cedd4f5ebd54e673a1a8af2582b17aab14a3a9da78319ae069ae5",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:427-2026-nd-cp:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Điều khoản thi hành 1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 12 năm 2026.",
+     "trang_pdf": 5,
+     "van": "c919ee9ffbafa043ac0260679685da61a4b169cd8ee82a9161983decade342a6",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "43/2013/TT-BCT",
    "slug": "43-2013-tt-bct",
    "ten": "Quy định nội dung, trình tự, thủ tục lập, thẩm định, phê duyệt và điều chỉnh Quy hoạch phát triển điện lực",
@@ -155946,7 +156206,7 @@
    "so_hieu": "57/2018/TT-BCT",
    "slug": "57-2018-tt-bct",
    "ten": "Quy định chi tiết một số điều của các Nghị định liên quan đến kinh doanh thuốc lá",
-   "tinh_trang": "CON_HIEU_LUC",
+   "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
    "hieu_luc_tu": "2019-02-19",
    "het_hieu_luc_tu": null,
    "hieu_luc_da_doi_chieu": true,
@@ -157404,6 +157664,90 @@
      "noi_dung": "Điều 3. Trách nhiệm hướng dẫn, thi hành 1. Bộ Tài chính hướng dẫn, tổ chức thi hành Nghị định này. 4 2. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi bành Nghị định này./.",
      "sha256_pdf": "feb525564fc5346abbca265f99df023d68145dadf9a5995ffc64aed14d04d3cb",
      "van": "816e6b37812aceac9b7fd7e9ffde7239e39f6914c3c6af3426ce464102db5687",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "59/2026/TT-BYT",
+   "slug": "59-2026-tt-byt",
+   "ten": "Quy định về chế độ báo cáo và mẫu biểu báo cáo về an toàn thực phẩm thuộc phạm vi quản lý của ngành y tế",
+   "tinh_trang": "CHUA_CO_HIEU_LUC",
+   "hieu_luc_tu": "2027-01-15",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/59-byt.signed.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:59-2026-tt-byt:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh 1. Thông tư này quy định chế độ báo cáo và mẫu biểu báo cáo về an toàn thực phẩm thuộc phạm vi quản lý của ngành y tế nhằm phục vụ yêu cầu quản lý nhà nước về an toàn thực phẩm.",
+     "trang_pdf": 1,
+     "sha256_pdf": "72d70237d050f44f64eda350eb1e3635e50f09cff2168daa60fbe9a64c41827f",
+     "van": "112d87a3fa6a1bc83ce02e64e06538b86f4e9831a152b84a2c758fee4a5d622e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:59-2026-tt-byt:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Nội dung báo cáo Nội dung báo cáo thực hiện theo mẫu biểu báo cáo về an toàn thực phẩm thuộc phạm vi quản lý của ngành y tế quy định tại Phụ lục I và Phụ lục II ban hành kèm theo Thông tư này.",
+     "trang_pdf": 1,
+     "sha256_pdf": "72d70237d050f44f64eda350eb1e3635e50f09cff2168daa60fbe9a64c41827f",
+     "van": "1d5fd3ab58bcb355c4b2cb42b43be3223f33c0ca1f81eaae62efb723e616a346",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:59-2026-tt-byt:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Đơn vị thực hiện báo cáo, đơn vị nhận báo cáo 1. Ủy ban nhân dân cấp xã có trách nhiệm thực hiện báo cáo gửi cơ quan chuyên môn về an toàn thực phẩm trong phạm vi quản lý của ngành Y tế thuộc Ủy ban nhân dân cấp tỉnh (Sở Y tế hoặc Sở An toàn thực phẩm).",
+     "trang_pdf": 2,
+     "sha256_pdf": "72d70237d050f44f64eda350eb1e3635e50f09cff2168daa60fbe9a64c41827f",
+     "van": "e171da874b5a1d05aab7148e326904b513cd4070761746064f170470d4f50337",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:59-2026-tt-byt:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Phương thức báo cáo 1. Đơn vị thực hiện báo cáo phải gửi báo cáo trên hệ thống thông tin báo cáo chuyên ngành an toàn thực phẩm của ngành Y tế (sau đây gọi tắt là hệ thống báo cáo) do Cục An toàn thực phẩm quản lý, được xác thực bằng tài khoản cấp cho đại diện đơn vị báo cáo và nhận báo cáo.",
+     "trang_pdf": 2,
+     "sha256_pdf": "72d70237d050f44f64eda350eb1e3635e50f09cff2168daa60fbe9a64c41827f",
+     "van": "c024c015318c26f23be0cdb529099c7840aa1f2db642fd9b690f65dbc49f6814",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:59-2026-tt-byt:d:6",
+     "dieu": 6,
+     "noi_dung": "Điều 6. Chỉnh lý, bổ sung số liệu trong báo cáo Khi phát hiện số liệu báo cáo đã gửi còn thiếu hoặc chưa bảo đảm tính chính xác, hợp lý, đơn vị báo cáo có trách nhiệm thông báo cho đơn vị nhận báo cáo kèm theo lý do và nội dung thay đổi, đồng thời thực hiện chỉnh lý, bổ sung theo phương thức quy định tại Điều 4 Thông tư này trong thời hạn tối đa 30 ngày kể từ ngày thông báo cho đơn vị nhận báo cáo.",
+     "trang_pdf": 4,
+     "sha256_pdf": "72d70237d050f44f64eda350eb1e3635e50f09cff2168daa60fbe9a64c41827f",
+     "van": "300f7328aa2b1a06983e4c2949d4e04effd194595b0fb7d32fb14435372ca174",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:59-2026-tt-byt:d:8",
+     "dieu": 8,
+     "noi_dung": "Điều 8. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành từ ngày 15 tháng 01 năm 2027. 2. Quyết định số 3081/QĐ-BYT ngày 15 tháng 7 năm 2020 của Bộ trưởng Bộ Y tế quy định chế độ báo cáo và mẫu biểu báo cáo về an toàn thực phẩm thuộc phạm vi quản lý của ngành Y tế hết hiệu lực kể từ ngày Thông tư này có hiệu lực.",
+     "trang_pdf": 4,
+     "sha256_pdf": "72d70237d050f44f64eda350eb1e3635e50f09cff2168daa60fbe9a64c41827f",
+     "van": "780816ce8d3447437daa5f0be2435c48cdb5a3bfc8cb31718a88a6060804cbb5",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:59-2026-tt-byt:d:9",
+     "dieu": 9,
+     "noi_dung": "Điều 9. Điều khoản chuyển tiếp 1. Đối với các kỳ báo cáo trước ngày Thông tư này có hiệu lực, các đơn vị tiếp tục thực hiện theo quy định tại Quyết định số 3081/QĐ-BYT ngày 15 tháng 07 năm 2020 của Bộ trưởng Bộ Y tế quy định về chế độ báo cáo và mẫu biểu báo cáo về an toàn thực phẩm thuộc phạm vi quản lý của ngành Y tế.",
+     "trang_pdf": 5,
+     "sha256_pdf": "72d70237d050f44f64eda350eb1e3635e50f09cff2168daa60fbe9a64c41827f",
+     "van": "0daae9ef79ad6792cfd0f51fece1c056871dcbaf870749d8a3126baa884dde59",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -159155,6 +159499,80 @@
      "trang_pdf": 2,
      "sha256_pdf": "4f2cacc44e68c9e1c78997e3e5520256edf180bd8dae6ab1f0715371cb080c27",
      "van": "cbe0d89b7e3593cbb14f3f7a8fbd63efc00efabbbe248fb110723972d98ae822",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "64/2026/TT-BNNMT",
+   "slug": "64-2026-tt-bnnmt",
+   "ten": "Quy định về quản lý giống cây trồng lâm nghiệp và các biện pháp lâm sinh",
+   "tinh_trang": "CHUA_CO_HIEU_LUC",
+   "hieu_luc_tu": "2027-01-15",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/64-bnnmt.signed.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:64-2026-tt-bnnmt:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định chi tiết Điều 44 về phát triển giống cây trồng lâm nghiệp và Điều 45 về biện pháp lâm sinh của Luật Lâm nghiệp số 16/2017/QH14, được sửa đổi, bổ sung bởi Luật số 16/2023/QH15, Luật số 31/2024/QH15 và Luật số 146/2025/QH15; quy định nghiệm thu công trình lâm sinh, bảo vệ rừng và trồng cây phân tán.",
+     "trang_pdf": 1,
+     "sha256_pdf": "3f5cac9f1bc3bf10d2d75d6196ea16413b39496fadfe01fce87c38a5219d7192",
+     "van": "da605a246729484faaaea057bea4fd7033620562ca1964c83611bd460635543e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:64-2026-tt-bnnmt:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với cơ quan nhà nước, tổ chức, hộ gia đình, cá nhân, cộng đồng dân cư có hoạt động liên quan đến các nội dung quy định tại Điều 1 Thông tư này.",
+     "trang_pdf": 1,
+     "sha256_pdf": "3f5cac9f1bc3bf10d2d75d6196ea16413b39496fadfe01fce87c38a5219d7192",
+     "van": "5399473ef76c930afbc6f74bb3e1bebca3f853232c2af78f17d995b814f85a25",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:64-2026-tt-bnnmt:d:9",
+     "dieu": 9,
+     "noi_dung": "Điều 9. Lựa chọn loài cây trồng lâm nghiệp và Danh mục loài cây trồng lâm nghiệp chính 1. Việc lựa chọn loài cây trồng lâm nghiệp đối với rừng đặc dụng đáp ứng một trong các tiêu chí sau: a) Loài cây bản địa có phân bố trong khu rừng đặc dụng đó đối với vườn quốc gia, khu dự trữ thiên nhiên, khu bảo tồn loài - sinh cảnh;",
+     "trang_pdf": 15,
+     "sha256_pdf": "3f5cac9f1bc3bf10d2d75d6196ea16413b39496fadfe01fce87c38a5219d7192",
+     "van": "955a3024cce99993861bee6857d2487ecb50037b1e080ec7abcf50f40672c39d",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:64-2026-tt-bnnmt:d:10",
+     "dieu": 10,
+     "noi_dung": "Điều 10. Xuất khẩu, nhập khẩu giống cây trồng lâm nghiệp 1. Việc xuất khẩu, nhập khẩu giống cây trồng lâm nghiệp thuộc Phụ lục Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp (sau đây gọi là CITES) thực hiện theo quy định của Bộ trưởng Bộ Nông nghiệp và Môi trường về Danh mục, chế độ quản lý loài nguy cấp, quý, hiếm và thực thi CITES.",
+     "trang_pdf": 16,
+     "sha256_pdf": "3f5cac9f1bc3bf10d2d75d6196ea16413b39496fadfe01fce87c38a5219d7192",
+     "van": "0a7961f1009e3a6b39e5e13f322a57a4c5d3008ef977cf5cef60f494715d9698",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:64-2026-tt-bnnmt:d:24",
+     "dieu": 24,
+     "noi_dung": "Điều 24. Điều khoản thi hành 1. Thông tư này có hiệu lực thi hành từ ngày 15 tháng 01 năm 2027.",
+     "trang_pdf": 38,
+     "sha256_pdf": "3f5cac9f1bc3bf10d2d75d6196ea16413b39496fadfe01fce87c38a5219d7192",
+     "van": "bef184214d53347026dcb5ef01cfcacec79ac726c36bef2cc5480f7503e90044",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:64-2026-tt-bnnmt:d:25",
+     "dieu": 25,
+     "noi_dung": "Điều 25. Điều khoản chuyển tiếp 1. Hồ sơ đề nghị công nhận giống, công nhận nguồn giống, cấp giấy phép xuất khẩu, nhập khẩu giống cây trồng lâm nghiệp đã được cơ quan, người có thẩm quyền tiếp nhận trước ngày Thông tư này có hiệu lực mà chưa có kết quả thì tiếp tục được giải quyết theo quy định của pháp luật tại thời điểm tiếp nhận, trừ trường hợp tổ chức, cá nhân đề nghị thực hiện theo quy định của Thông tư này.",
+     "trang_pdf": 38,
+     "sha256_pdf": "3f5cac9f1bc3bf10d2d75d6196ea16413b39496fadfe01fce87c38a5219d7192",
+     "van": "e404fae4821a8db9d94f740cf5943d4202f9e276e406ab55acaf437afaeab286",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -165966,6 +166384,50 @@
      "noi_dung": "Điều 6. Tổ chức thực hiện 1. Cục trưởng Cục Công nghiệp có trách nhiệm tổ chức, hướng dẫn, phô biến, tuyên truyền, triển khai thực hiện Thông tư này. 2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân các tỉnh, thành phố; Thủ trưởng các cơ quan, đơn vị thuộc và trực thuộc Bộ Công Thương và các tô chức, cá nhân liên quan đến hoạt động sản xuất, nhập khẩu, kinh doanh, lưu thông và xuất khâu các sản pham sữa dang lỏng, sản phâm dầu thực vật tỉnh chế chịu trách nhiệm thi hành Thông tư này. 3. Trong quá trình thực hiện, nếu có khó khan vướng mắc, co quan, tô chức, cá nhân kip thời phản ánh bằng văn bản về Bộ Công Thương (Cục Công nghiệp) dé được hướng dẫn hoặc nghiên cứu sửa đối, bổ sung phù hợp./.",
      "sha256_pdf": "aa08c586b4a04bbda07171b170bd95c62b97c4aea6b9e644aa1f56083e7dba61",
      "van": "65043d30655b9ad24f33100d3162ab2b8292d128b8d7506a841c11ae6b9a3e04",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "74/2026/TT-BNNMT",
+   "slug": "74-2026-tt-bnnmt",
+   "ten": "Ban hành Quy chuẩn kỹ thuật quốc gia về giám sát một số thông số chất lượng không khí bằng công nghệ viễn thám",
+   "tinh_trang": "CHUA_CO_HIEU_LUC",
+   "hieu_luc_tu": "2027-07-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/74-bnnmt.signed.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:74-2026-tt-bnnmt:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về giám sát một số thông số chất lượng không khí bằng công nghệ viễn thám, số hiệu QCVN 107:2026/BNNMT.",
+     "trang_pdf": 1,
+     "sha256_pdf": "03c39c1bb02e7e9fb3b111fa536e8e746320e3f496fcac08ea41b153358efc55",
+     "van": "d54689fd66271b18a60a077eb2119fc8817e6681d63ab54bffaab06d4bc369fb",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:74-2026-tt-bnnmt:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Hiệu lực thi hành Thông tư này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2027.",
+     "trang_pdf": 1,
+     "sha256_pdf": "03c39c1bb02e7e9fb3b111fa536e8e746320e3f496fcac08ea41b153358efc55",
+     "van": "08f19ff85b88d443b977aa85dbff9c212869e5d13c9c6d2addbd099b83579bb1",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:74-2026-tt-bnnmt:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Tổ chức thực hiện 1. Các Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Sở Nông nghiệp và Môi trường các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này.",
+     "trang_pdf": 1,
+     "sha256_pdf": "03c39c1bb02e7e9fb3b111fa536e8e746320e3f496fcac08ea41b153358efc55",
+     "van": "0239498f1023405a075c44e86f177d32858726ec52331fe8f9e5cd8c09d14d44",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }

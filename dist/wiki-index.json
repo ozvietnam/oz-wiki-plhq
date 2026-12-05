@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-05).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 765,
+ "tong": 773,
  "trang": [
   {
    "slug": "dong-bo-quan-diem-phan-loai",
@@ -8399,6 +8399,60 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "04-vbhn-bct-2024",
+   "duong_dan": "wiki/sources/04-vbhn-bct-2024.md",
+   "loai_trang": "sources",
+   "tieu_de": "04/VBHN-BCT (2024) — Hợp nhất Thông tư thực hiện Quy tắc xuất xứ AANZFTA (cụm 31/2015/TT-BCT, đã chuyển tiếp theo 44/2025/TT-BCT)",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "van-ban-hop-nhat",
+    "bct",
+    "aanzfta",
+    "quy-tac-xuat-xu",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "31/2015/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2015-10-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "44/2025/TT-BCT"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2015-tt-bct-17531.htm"
+    },
+    {
+     "so_hieu": "44/2025/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2025-08-22",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-44-2025-tt-bct-45699.htm"
+    },
+    {
+     "so_hieu": "42/2018/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2019-01-01",
+     "het_hieu_luc_tu": "2024-03-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "02/2024/TT-BCT"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2018-tt-bct-27707.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "04-vbhn-bkhcn-2024",
    "duong_dan": "wiki/sources/04-vbhn-bkhcn-2024.md",
    "loai_trang": "sources",
@@ -12573,7 +12627,7 @@
     },
     {
      "so_hieu": "57/2018/TT-BCT",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2019-02-19",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
@@ -16025,6 +16079,25 @@
      "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/09/102.signed.pdf"
     }
    ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "120-2026-vbhn-nd-nhnn",
+   "duong_dan": "wiki/sources/120-2026-vbhn-nd-nhnn.md",
+   "loai_trang": "sources",
+   "tieu_de": "120/2026/VBHN-NĐ-NHNN — Hợp nhất Nghị định quy định chi tiết Luật Phòng, chống rửa tiền",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "van-ban-hop-nhat",
+    "nhnn",
+    "phong-chong-rua-tien",
+    "tai-san-ma-hoa",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [],
    "canh_bao_hieu_luc": false
   },
   {
@@ -21086,6 +21159,25 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "140-vbhn-tt-bct-2026",
+   "duong_dan": "wiki/sources/140-vbhn-tt-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "140/VBHN-TT-BCT — Hợp nhất Thông tư quy định tỷ lệ hao hụt xăng dầu trong hoạt động kinh doanh xăng dầu (hiệu lực từ 01/01/2027)",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "van-ban-hop-nhat",
+    "bct",
+    "xang-dau",
+    "hao-hut",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "1400-qd-bct-2025",
    "duong_dan": "wiki/sources/1400-qd-bct-2025.md",
    "loai_trang": "sources",
@@ -24726,7 +24818,7 @@
    "loai_trang": "sources",
    "tieu_de": "1798/TCHQ-GSQL — V/v quản lý hoạt động xuất khẩu, nhập khẩu các chất HFC",
    "created": "2026-12-03",
-   "updated": "2026-12-03",
+   "updated": "2026-12-04",
    "tags": [
     "cong-van",
     "tchq",
@@ -29775,6 +29867,27 @@
      "nguon_a": "https://vanban.chinhphu.vn/?docid=190308&pageid=27160"
     }
    ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "23970-chq-nvthq-2026",
+   "duong_dan": "wiki/sources/23970-chq-nvthq-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "23970/CHQ-NVTHQ — Tháo gỡ khó khăn và bảo đảm cạnh tranh công bằng cho ngành kết cấu thép Việt Nam",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "cong-van",
+    "chq",
+    "ket-cau-thep",
+    "nha-tien-che",
+    "thue-xnk",
+    "nguon-b",
+    "con-hieu-luc"
+   ],
+   "confidence": "medium",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [],
    "canh_bao_hieu_luc": false
   },
   {
@@ -39127,7 +39240,7 @@
     },
     {
      "so_hieu": "57/2018/TT-BCT",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2019-02-19",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
@@ -40816,6 +40929,36 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "427-2026-nd-cp",
+   "duong_dan": "wiki/sources/427-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 427/2026/NĐ-CP — Sửa đổi, bổ sung Nghị định 19-2023-nd-cp về phòng, chống rửa tiền",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "nghi-dinh",
+    "phong-chong-rua-tien",
+    "tai-san-ma-hoa",
+    "nhan-biet-khach-hang",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "427/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/427_2026_ndcp_30112026-signed.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "43-2013-tt-bct",
    "duong_dan": "wiki/sources/43-2013-tt-bct.md",
    "loai_trang": "sources",
@@ -40929,7 +41072,7 @@
     },
     {
      "so_hieu": "57/2018/TT-BCT",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2019-02-19",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
@@ -43262,7 +43405,7 @@
    "loai_trang": "sources",
    "tieu_de": "492/CĐ-TTg — Công điện về việc chủ động triển khai các biện pháp cấp bách nhằm giảm ùn ứ và thúc đẩy xuất khẩu nông sản tại các cửa khẩu biên giới phía Bắc",
    "created": "2026-12-03",
-   "updated": "2026-12-03",
+   "updated": "2026-12-04",
    "tags": [
     "cong-dien",
     "thu-tuong",
@@ -44439,7 +44582,7 @@
    "loai_trang": "sources",
    "tieu_de": "57/2018/TT-BCT — Quy định chi tiết một số điều của các Nghị định liên quan đến kinh doanh thuốc lá",
    "created": "2026-12-03",
-   "updated": "2026-12-03",
+   "updated": "2026-12-04",
    "tags": [
     "thuoc-la",
     "nguyen-lieu-thuoc-la",
@@ -44454,7 +44597,7 @@
    "van_ban_lien_quan": [
     {
      "so_hieu": "57/2018/TT-BCT",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2019-02-19",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
@@ -44713,6 +44856,36 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?docid=216764&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "59-2026-tt-byt",
+   "duong_dan": "wiki/sources/59-2026-tt-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 59/2026/TT-BYT — Chế độ báo cáo và mẫu biểu báo cáo an toàn thực phẩm ngành y tế (hiệu lực từ 15/01/2027)",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "thong-tu",
+    "byt",
+    "an-toan-thuc-pham",
+    "bao-cao",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "59/2026/TT-BYT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/59-byt.signed.pdf"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -45323,6 +45496,37 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "64-2026-tt-bnnmt",
+   "duong_dan": "wiki/sources/64-2026-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 64/2026/TT-BNNMT — Quản lý giống cây trồng lâm nghiệp và các biện pháp lâm sinh (hiệu lực từ 15/01/2027)",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "thong-tu",
+    "bnnmt",
+    "giong-cay-trong-lam-nghiep",
+    "giay-phep-xnk",
+    "cites",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "64/2026/TT-BNNMT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/64-bnnmt.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "65-2023-nd-cp",
    "duong_dan": "wiki/sources/65-2023-nd-cp.md",
    "loai_trang": "sources",
@@ -45681,7 +45885,7 @@
     },
     {
      "so_hieu": "57/2018/TT-BCT",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2019-02-19",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
@@ -47340,6 +47544,36 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217095"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "74-2026-tt-bnnmt",
+   "duong_dan": "wiki/sources/74-2026-tt-bnnmt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 74/2026/TT-BNNMT — Ban hành QCVN 107:2026/BNNMT giám sát chất lượng không khí bằng công nghệ viễn thám (hiệu lực từ 01/07/2027)",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "thong-tu",
+    "bnnmt",
+    "qcvn-107-2026-bnnmt",
+    "vien-tham",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "74/2026/TT-BNNMT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/74-bnnmt.signed.pdf"
     }
    ],
    "canh_bao_hieu_luc": false

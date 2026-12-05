@@ -7,12 +7,12 @@
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-05).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "thong_ke": {
-  "tong_thuc_the": 3937,
-  "tong_diem_neo_dieu_khoan": 5516,
-  "so_dieu_khoan_nguon_a_da_quet": 14899,
+  "tong_thuc_the": 3938,
+  "tong_diem_neo_dieu_khoan": 5520,
+  "so_dieu_khoan_nguon_a_da_quet": 14936,
   "theo_nhom": {
    "LOAI_HINH_HAI_QUAN": 40,
-   "QUY_CHUAN_TIEU_CHUAN": 66,
+   "QUY_CHUAN_TIEU_CHUAN": 67,
    "CHUNG_TU_BIEU_MAU": 964,
    "THU_TUC_CHUYEN_NGANH": 27,
    "THOI_HAN_LUAT_DINH": 1531,
@@ -4123,6 +4123,50 @@
    "van": "475a565d0f5b9bad58246f81fd25c259fea61351c81f26ecfed86f70351b01da"
   },
   {
+   "id": "qc:qcvn-107-2026-bnnmt",
+   "nhom": "QUY_CHUAN_TIEU_CHUAN",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "QCVN 107:2026/BNNMT",
+   "ten": "Quy chuẩn kỹ thuật quốc gia QCVN 107:2026/BNNMT",
+   "tu_khoa_dong_nghia": [
+    "QCVN 107:2026/BNNMT"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "74/2026/tt-bnnmt",
+    "qc:qcvn-107-2026-bnnmt",
+    "qcvn 107:2026/bnnmt",
+    "qcvn-107-2026-bnnmt",
+    "quy chuẩn kỹ thuật quốc gia qcvn 107:2026/bnnmt"
+   ],
+   "khoa_khong_dau": [
+    "74/2026/tt-bnnmt",
+    "qc:qcvn-107-2026-bnnmt",
+    "qcvn 107:2026/bnnmt",
+    "qcvn-107-2026-bnnmt",
+    "quy chuan ky thuat quoc gia qcvn 107:2026/bnnmt"
+   ],
+   "van_ban_can_cu": [
+    "74/2026/TT-BNNMT"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2026-tt-bnnmt:d:1",
+     "so_hieu": "74/2026/TT-BNNMT",
+     "vi_tri": [
+      150,
+      169
+     ],
+     "khop_nguyen_van": "QCVN 107:2026/BNNMT",
+     "van_tay": "903f26c739a78af4f47060921fe6fc4ebae7c0b91cac2b9580eaedca9fa4dbe5"
+    }
+   ],
+   "thuoc_tinh": {
+    "phan_loai": "QCVN",
+    "so_lan_xuat_hien_dieu_khoan": 1
+   },
+   "van": "e2d4b1f8827c4458ed5d7ed2d69c91ed479d3e008d3620439dcffa226af04fca"
+  },
+  {
    "id": "qc:qcvn-12-1-2011-byt",
    "nhom": "QUY_CHUAN_TIEU_CHUAN",
    "lop_du_lieu": "RUT_TU_LUAT",
@@ -7230,6 +7274,7 @@
     "02/2024/tt-bct",
     "03/2019/tt-bct",
     "04/2010/tt-bct",
+    "04/vbhn-bct",
     "05/2015/tt-bct",
     "05/2017/qh14",
     "05/2018/tt-bct",
@@ -7303,6 +7348,7 @@
     "02/2024/tt-bct",
     "03/2019/tt-bct",
     "04/2010/tt-bct",
+    "04/vbhn-bct",
     "05/2015/tt-bct",
     "05/2017/qh14",
     "05/2018/tt-bct",
@@ -7376,6 +7422,7 @@
     "02/2024/TT-BCT",
     "03/2019/TT-BCT",
     "04/2010/TT-BCT",
+    "04/VBHN-BCT",
     "05/2015/TT-BCT",
     "05/2017/QH14",
     "05/2018/TT-BCT",
@@ -8904,6 +8951,26 @@
      "vi_tri": [
       493,
       496
+     ],
+     "khop_nguyen_van": "C/O",
+     "van_tay": "b2a0e93d9848c55af2aeca095d7283d42ad80988a553fb8539f70bef433d0c83"
+    },
+    {
+     "id_dieu": "vb:04-vbhn-bct-2024:d:2",
+     "so_hieu": "04/VBHN-BCT",
+     "vi_tri": [
+      32,
+      64
+     ],
+     "khop_nguyen_van": "Giấy chứng nhận xuất xứ hàng hóa",
+     "van_tay": "2cd4155917d5b9678fd6dbd155b3cdebb360c0d70624b179f7bda32b47edb2a4"
+    },
+    {
+     "id_dieu": "vb:04-vbhn-bct-2024:d:2",
+     "so_hieu": "04/VBHN-BCT",
+     "vi_tri": [
+      99,
+      102
      ],
      "khop_nguyen_van": "C/O",
      "van_tay": "b2a0e93d9848c55af2aeca095d7283d42ad80988a553fb8539f70bef433d0c83"
@@ -21522,7 +21589,7 @@
    "thuoc_tinh": {
     "loai_chung_tu": "CHUNG_NHAN_XUAT_XU"
    },
-   "van": "9dc1c5b5f0792543a06f945c6602619a8d3376176928993acc2a02d124cd37c6"
+   "van": "af8ab0f86b775e22a6bd20ea588575fa433212284dd890379b0866e9d23d481e"
   },
   {
    "id": "ct:co-cap-sau",
@@ -22056,6 +22123,7 @@
    ],
    "khoa_chinh_xac_nfc": [
     "02/2024/tt-bct",
+    "04/vbhn-bct",
     "07/2020/tt-bct",
     "12/2026/tt-bct",
     "121/2022/nđ-cp",
@@ -22073,6 +22141,7 @@
    ],
    "khoa_khong_dau": [
     "02/2024/tt-bct",
+    "04/vbhn-bct",
     "07/2020/tt-bct",
     "12/2026/tt-bct",
     "121/2022/nd-cp",
@@ -22090,6 +22159,7 @@
    ],
    "van_ban_can_cu": [
     "02/2024/TT-BCT",
+    "04/VBHN-BCT",
     "07/2020/TT-BCT",
     "12/2026/TT-BCT",
     "121/2022/NĐ-CP",
@@ -22115,6 +22185,16 @@
      "vi_tri": [
       397,
       409
+     ],
+     "khop_nguyen_van": "C/O mẫu AANZ",
+     "van_tay": "2e08a4168482c1443130c28f0fcc90e584a285c1c511fa15ff4f84909ec2139f"
+    },
+    {
+     "id_dieu": "vb:04-vbhn-bct-2024:d:2",
+     "so_hieu": "04/VBHN-BCT",
+     "vi_tri": [
+      99,
+      111
      ],
      "khop_nguyen_van": "C/O mẫu AANZ",
      "van_tay": "2e08a4168482c1443130c28f0fcc90e584a285c1c511fa15ff4f84909ec2139f"
@@ -22224,7 +22304,7 @@
     "loai_chung_tu": "CHUNG_NHAN_XUAT_XU",
     "ma_fta": "AANZFTA"
    },
-   "van": "b664c8d687f4a41126d1f6901909eee88016573f2787f4d09aa88d6e3c3ff250"
+   "van": "f419053cb4f025dc2e5204e4b6132099c7c884a0f430803c9a176d3fa7b6e2a8"
   },
   {
    "id": "ct:co-form-ai",
