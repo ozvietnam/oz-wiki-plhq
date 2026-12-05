@@ -1,0 +1,44 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 185/GSQL-GQ4
+so_hieu_khac:
+  - 185/GSQL-GQ4/2024
+  - 185/2024/GSQL-GQ4
+loai: CONG_VAN
+ten: V/v vướng mắc C/O mẫu E
+co_quan: TCHQ
+ngay_ban_hanh: '2024-02-07'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - xuat-xu-fta/quy-tac-xuat-xu
+  - phan-loai-hs/quy-trinh-phan-loai
+quan_he:
+  huong_dan:
+    - 33/2023/TT-BTC
+    - 12/2019/TT-BCT
+nguon:
+  - url: https://vbpl.ts24.com.vn/support/solutions/articles/16000183248-c%C3%B4ng-v%C4%83n-185-gsql-gq4-ng%C3%A0y-07-02-2024-v%C6%B0%E1%BB%9Bng-m%E1%BA%AFc-c-o-m%E1%BA%ABu-e
+    truy_cap: '2026-12-05'
+  - url: https://luatvietnam.vn/xuat-nhap-khau/cong-van-185-gsql-gq4-2024-ve-vuong-mac-c-o-mau-e-305923-d6.html
+    truy_cap: '2026-12-05'
+  - url: https://thuvienphapluat.vn/cong-van/Xuat-nhap-khau/Cong-van-185-GSQL-GQ4-2024-vuong-mac-C-O-mau-E-603159.aspx
+    truy_cap: '2026-12-05'
+  - url: https://hethongphapluat.com/cong-van-185-gsql-gq4-nam-2024-vuong-mac-c-o-mau-e-do-cuc-giam-sat-quan-ly-ve-hai-quan-ban-hanh.html
+    truy_cap: '2026-12-05'
+xac_minh:
+  muc: NGUON_B
+  pham_vi: 'Công văn số 185/GSQL-GQ4 ngày 07-02-2024 của Cục Giám sát quản lý về Hải quan (Tổng cục Hải quan, Phó Cục trưởng Đào Duy Tám ký) trả lời Cục Hải quan TP. Hồ Chí Minh (theo công văn 303/HQTPHCM-GSQL ngày 02-02-2024) về vướng mắc khác biệt mã số HS giữa C/O mẫu E (số tham chiếu E236798618260028, E236798618260026, E236798618260027, mã HS 5407.61, tiêu chí xuất xứ PE) và Thông báo kết quả phân tích phân loại (mã HS 5801.36 và 5903.90, tiêu chí chung RVC 40% theo điểm 1(a) Điều 7 Thông tư 12/2019/TT-BCT): căn cứ khoản 2 Điều 16 Thông tư 33/2023/TT-BTC ngày 31-05-2023 của Bộ Tài chính, trường hợp tiêu chí xuất xứ khai báo trên chứng từ chứng nhận xuất xứ là PE hoặc RVC 100% thì sự khác biệt mã số hàng hóa không ảnh hưởng đến tính hợp lệ của C/O (trừ trường hợp mã số hàng hóa trên tờ khai phải đạt WO), cơ quan hải quan chấp nhận C/O nếu không có nghi ngờ nào khác. Đã kiểm chứng chéo nội dung qua nguồn bậc B (vbpl.ts24.com.vn bài 16000183248, luatvietnam.vn mã 305923-d6) và hethongphapluat.com; trang thuvienphapluat.vn (603159) chặn Cloudflare (HTTP 403). Đã rà soát toàn bộ kho dữ liệu crawl từ customs.gov.vn (LV305/310/313/320/441 năm 2024), cổng customs.gov.vn, files.customs.gov.vn, vanban.chinhphu.vn, congbao.chinhphu.vn, vbpl.vn và phapluat.gov.vn ngày 05-12-2026 nhưng chưa có tệp PDF công khai bậc A.'
+  hieu_luc_da_doi_chieu: false
+  ngay: '2026-12-05'
+  boi: antigravity@ozvietnam
+  chan:
+    ma: THIEU_PDF_A
+    ngay: '2026-12-05'
+    viec_tiep: 'Công văn giải đáp nghiệp vụ của Cục GSQL (Tổng cục Hải quan) gửi Cục Hải quan TP. Hồ Chí Minh ngày 07-02-2024: chưa đăng tải tệp PDF bậc A trên customs.gov.vn, files.customs.gov.vn, vbpl.vn hay chinhphu.vn; giữ trung thực mức NGUON_B cho tới khi tìm được bản PDF ký gốc trên cổng bậc A.'
+ghi_chu: 'Đáp ứng nhu cầu tra cứu thực tế (#902 — khách tra 3 lần). Tiền lệ quan trọng xử lý khác biệt mã HS giữa C/O mẫu E (tiêu chí PE / RVC 100%) và Thông báo kết quả phân tích phân loại theo khoản 2 Điều 16 Thông tư 33/2023/TT-BTC và điểm 1(a) Điều 7 Thông tư 12/2019/TT-BCT.'
+tu_khoa:
+  - co-mau-e
+  - acfta
+  - lech-ma-hs
+  - tbptpl
+  - pe
+  - rvc-40
