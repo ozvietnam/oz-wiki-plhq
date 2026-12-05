@@ -1,6 +1,6 @@
 # Cây văn bản pháp luật XNK — 2026-12-05
 
-3407 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3408 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -565,7 +565,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 
 ## Phân loại hàng hoá (mã HS) `phan-loai-hs`
 
-2462 văn bản, 2460 chưa hết hiệu lực.
+2463 văn bản, 2461 chưa hết hiệu lực.
 
 - 🟢 [24035/TB-CHQ/2026](../registry/van-ban/24035-tb-chq-2026.yaml) — Thông báo về kết quả xác định trước mã số (Thỏi hợp kim nhôm Aluminium Alloy Ingot chưa gia công, kích thước 60 cm x 10 cm x 5 cm, khối lượng khoảng 7,00-7,56 kg/thỏi, thu được từ quá trình nấu chảy, tinh luyện phế liệu nhôm, dùng để cán, kéo, đúc và làm nguyên liệu đầu vào trong ngành luyện kim, mã số 7601.20.00)
 - 🟢 [23941/TB-CHQ/2026](../registry/van-ban/23941-tb-chq-2026.yaml) — Thông báo về kết quả xác định trước mã số (Hương caramel CARAMEL FLAVOR S2503915, dạng chất lỏng, thành phần Medium chain triglycerides 80-100%, hương liệu 5-10%, Triacetin <2%, dùng làm hương liệu trong sản xuất bánh ngọt, kẹo, mã số 3302.10.30)
@@ -715,6 +715,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [14826/TB-CHQ/2026](../registry/van-ban/14826-tb-chq-2026.yaml) — Thông báo về kết quả xác định trước mã số (Bột chiên giòn Premium Bake SB 050 NE từ bánh mì nướng chín nghiền vụn sấy khô, bột mì 95,9%, dùng tạo độ giòn thực phẩm, đóng gói 20 kg hoặc 650 kg/túi, mã số 1905.90.90)
 - 🟢 [14742/TB-CHQ/2026](../registry/van-ban/14742-tb-chq-2026.yaml) — Thông báo về kết quả xác định trước mã số (Mảnh vải vụn từ sợi PA 66 có phủ silicone PA66-COATED, mã số 6310.10.10)
 - 🟢 [14743/TB-CHQ/2026](../registry/van-ban/14743-tb-chq-2026.yaml) — Thông báo về kết quả xác định trước mã số (Mảnh vải vụn từ sợi PA 66 không tráng phủ PA66-NON-COAT, mã số 6310.10.10)
+- 🟢 [14416/TB-CHQ/2026](../registry/van-ban/14416-tb-chq-2026.yaml) — Thông báo về kết quả xác định trước mã số (Bột Carob / Bột quả minh quyết, mã số 2008.99.90)
 - 🟢 [13727/TB-CHQ/2026](../registry/van-ban/13727-tb-chq-2026.yaml) — Thông báo về kết quả xác định trước mã số (Máy plasma lạnh hỗ trợ điều trị vết thương PlasmaMED-GAP, ký mã hiệu PlasmaMED-BV-M3, mã số 9018.90.31)
 - 🟢 [13270/TB-CHQ/2026](../registry/van-ban/13270-tb-chq-2026.yaml) — Thông báo về kết quả xác định trước mã số (Bộ toan áo phẫu thuật khớp gối Arthroscopy Pack, ký mã hiệu V-ATP-005, vải không dệt polypropylene tiệt trùng bằng khí EO dùng 1 lần, mã số 6307.90.90)
 - 🟢 [13271/TB-CHQ/2026](../registry/van-ban/13271-tb-chq-2026.yaml) — Thông báo về kết quả xác định trước mã số (Bộ toan áo phẫu thuật thần kinh sọ não Neuro Pack with Pouch, ký mã hiệu V-NSP-002, vải không dệt polypropylene tiệt trùng bằng khí EO dùng 1 lần, mã số 6307.90.90)
