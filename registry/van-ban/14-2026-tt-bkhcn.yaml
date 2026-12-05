@@ -1,0 +1,65 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 14/2026/TT-BKHCN
+loai: THONG_TU
+ten: Quy định về công bố hợp chuẩn, công bố hợp quy và phương thức đánh giá sự phù hợp với tiêu chuẩn, quy chuẩn kỹ thuật
+co_quan: BKHCN
+ngay_ban_hanh: '2026-04-09'
+hieu_luc_tu: '2026-05-25'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/khung-chat-luong
+  - kiem-tra-chuyen-nganh/bkhcn
+quan_he:
+  huong_dan:
+    - 68/2006/QH11
+    - 35/2018/QH14
+    - 70/2025/QH15
+    - 05/2007/QH12
+    - 78/2025/QH15
+    - 22/2026/NĐ-CP
+    - 37/2026/NĐ-CP
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/14-bkhcn.pdf
+    truy_cap: '2026-12-05'
+toan_van: raw/download/datafiles.chinhphu.vn/14-2026-tt-bkhcn.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF ký số có lớp chữ bậc A trên datafiles.chinhphu.vn (14-bkhcn.pdf, 33 trang, SHA-256 934d698a545dc58b7283601592f65d148d8ee2e9dc43a240b1237352082c66a3): Bộ trưởng Bộ Khoa học và Công nghệ Vũ Hải Quân ký ngày 09-04-2026; cấu trúc 4 Chương, 18 Điều và 5 Phụ lục (Phụ lục I: dấu hợp quy; Phụ lục II: 08 phương thức chứng nhận sự phù hợp; Phụ lục III–V: mẫu thông báo công bố hợp chuẩn, đăng ký công bố hợp quy và báo cáo tự đánh giá). Điều 16 khoản 1 quy định có hiệu lực thi hành từ ngày 25-05-2026; Điều 16 khoản 2 chấm dứt hiệu lực toàn bộ Thông tư 28/2012/TT-BKHCN, 02/2017/TT-BKHCN, 04/2025/TT-BKHCN và bãi bỏ một phần Thông tư 06/2020/TT-BKHCN (khoản 8 Điều 3, khoản 4 Điều 19), Thông tư 07/2024/TT-BKHCN (Điều 15, Điều 30) — các thông tư bị thay thế/bãi bỏ này chưa nạp trong sổ nên không khai trong quan_he để tránh phát sinh điểm mù THIEU_VAN_BAN. Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-05'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh Thông tư này quy định về công bố hợp chuẩn, công bố hợp quy và phương thức đánh giá sự phù hợp với tiêu chuẩn, quy chuẩn kỹ thuật.
+      trang_pdf: 1
+      sha256_pdf: 934d698a545dc58b7283601592f65d148d8ee2e9dc43a240b1237352082c66a3
+    - dieu: 5
+      noi_dung: 'Điều 5. Các phương thức chứng nhận 1. Việc chứng nhận sự phù hợp được thực hiện theo một trong các phương thức sau đây: a) Phương thức 1: Chứng nhận thông qua thử nghiệm mẫu đại diện cho kiểu, loại sản phẩm, hàng hóa;'
+      trang_pdf: 3
+      sha256_pdf: 934d698a545dc58b7283601592f65d148d8ee2e9dc43a240b1237352082c66a3
+    - dieu: 6
+      noi_dung: Điều 6. Nguyên tắc áp dụng phương thức chứng nhận 1. Phương thức chứng nhận phù hợp quy chuẩn kỹ thuật áp dụng cho sản phẩm, hàng hóa, dịch vụ, quá trình, môi trường hoặc các đối tượng khác trong hoạt động kinh tế - xã hội cụ thể được quy định tại quy chuẩn kỹ thuật tương ứng hoặc văn bản quy phạm pháp luật chuyên ngành có liên quan. Phương thức chứng nhận phải được ghi cụ thể trên giấy chứng nhận phù hợp quy chuẩn kỹ thuật.
+      trang_pdf: 4
+      sha256_pdf: 934d698a545dc58b7283601592f65d148d8ee2e9dc43a240b1237352082c66a3
+    - dieu: 11
+      noi_dung: Điều 11. Nguyên tắc công bố hợp quy 1. Đối tượng của công bố hợp quy là sản phẩm, hàng hóa, dịch vụ, quá trình, môi trường hoặc các đối tượng khác trong hoạt động kinh tế - xã hội được quy định trong quy chuẩn kỹ thuật quốc gia do các Bộ quản lý ngành, lĩnh vực ban hành hoặc được quy định trong quy chuẩn kỹ thuật địa phương do Ủy ban nhân dân tỉnh, thành phố ban hành. Công bố hợp quy là hoạt động bắt buộc.
+      trang_pdf: 9
+      sha256_pdf: 934d698a545dc58b7283601592f65d148d8ee2e9dc43a240b1237352082c66a3
+    - dieu: 13
+      noi_dung: 'Điều 13. Trình tự công bố hợp quy Việc công bố hợp quy được thực hiện theo các bước sau: 1. Bước 1: Tổ chức, cá nhân điền thông tin vào bản đăng ký công bố hợp quy theo mẫu tại Phụ lục IV kèm Thông tư này.'
+      trang_pdf: 10
+      sha256_pdf: 934d698a545dc58b7283601592f65d148d8ee2e9dc43a240b1237352082c66a3
+    - dieu: 16
+      noi_dung: 'Điều 16. Điều khoản thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 25tháng 5 năm 2026. 2. Các Thông tư hết hiệu lực thi hành kể từ ngày Thông tư này có hiệu lực, gồm:'
+      trang_pdf: 13
+      sha256_pdf: 934d698a545dc58b7283601592f65d148d8ee2e9dc43a240b1237352082c66a3
+    - dieu: 17
+      noi_dung: Điều 17. Điều khoản chuyển tiếp 1. Tổ chức, cá nhân đã thực hiện đánh giá phù hợp với tiêu chuẩn, quy chuẩn chuẩn kỹ thuật, công bố hợp chuẩn, công bố hợp quy trước ngày Thông tư này có hiệu lực, tiếp tục được sử dụng giấy chứng nhận hợp chuẩn, giấy chứng nhận hợp quy, dấu hợp chuẩn, dấu hợp quy đến hết thời hạn hiệu lực và không phải thực hiện thông báo lại bản thông báo công bố hợp chuẩn, đăng ký lại bản công bố hợp quy.
+      trang_pdf: 14
+      sha256_pdf: 934d698a545dc58b7283601592f65d148d8ee2e9dc43a240b1237352082c66a3
+ghi_chu: Văn bản khung mới của Bộ KH&CN quy định 08 phương thức đánh giá sự phù hợp và thủ tục công bố hợp chuẩn, hợp quy trên CSDLQG về tiêu chuẩn, đo lường, chất lượng; thay thế Thông tư 28/2012/TT-BKHCN và các thông tư sửa đổi từ 25/05/2026. Được Điều 8 khoản 13 Thông tư 36/2026/TT-BKHCN dẫn chiếu trực tiếp về phương thức đánh giá sự phù hợp.
+tu_khoa:
+  - cong-bo-hop-quy
+  - cong-bo-hop-chuan
+  - phuong-thuc-danh-gia-su-phu-hop
+  - ktcl-2026

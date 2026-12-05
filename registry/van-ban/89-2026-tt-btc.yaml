@@ -1,0 +1,82 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 89/2026/TT-BTC
+loai: THONG_TU
+ten: Quy định chi tiết một số điều của Luật Quản lý thuế và Nghị định số 252/2026/NĐ-CP của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế
+co_quan: BTC
+ngay_ban_hanh: '2026-06-30'
+hieu_luc_tu: '2026-07-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - thue/luat-thue
+  - thue/thue-noi-dia-khau-nk
+quan_he:
+  huong_dan:
+    - 108/2025/QH15
+    - 252/2026/NĐ-CP
+  thay_the:
+    - so_hieu: 103/2014/TT-BTC
+      tu_ngay: '2026-07-01'
+      can_cu: Điểm b khoản 3 Điều 99 Thông tư 89/2026/TT-BTC
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/89-btc.signed.pdf
+    truy_cap: '2026-12-05'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=219015
+    truy_cap: '2026-12-05'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/89-2026-tt-btc.pdf
+  - raw/ocr/89-2026-tt-btc.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã tải và đối chiếu trực tiếp PDF ký số bậc A trên datafiles.chinhphu.vn (89-btc.signed.pdf, 839 trang gồm phần quy định 201 trang và 5 Phụ lục mẫu biểu từ trang 202, SHA-256 952c45ffc0f10bfc176bd9ae6b3d204fd3a034294ee270278957b9c11e1471dc; Thứ trưởng Cao Anh Tuấn ký ngày 30-06-2026; đã OCR trọn vẹn phần quy định trang 1-201 tại raw/ocr/89-2026-tt-btc.ocr.txt và kiểm tra mục 15-19 Phụ lục I tại trang 229-232): cấu trúc 10 Chương, 101 Điều. Hiệu lực từ 01-07-2026 (Điều 99.1). Điều 30, Điều 31, Điều 32, Điều 78 và điểm 15-18 Phụ lục I quy định hồ sơ khai, khấu trừ, nộp thuế và miễn giảm theo Hiệp định thuế đối với nhà thầu nước ngoài, nhà cung cấp nước ngoài và hoạt động vận tải/hàng không quốc tế (mẫu 01/NTNN, NCCNN; 02/NTNN; 03/NTNN; 04/NTNN; 01/HKNN cho hãng hàng không nước ngoài; 01/VTNN kèm 01-3/VTNN; 01/TBH; 01/HTQT). Điều 99 khoản 3 bãi bỏ toàn bộ Thông tư 103/2014/TT-BTC (điểm b) cùng nhiều thông tư thuế nội địa chưa có trong sổ (179-2013-tt-btc, 92-2015-tt-btc, 96-2016-tt-btc, 97-2016-tt-btc, 84-2016-tt-btc, 19-2021-tt-btc, 46-2024-tt-btc, 80-2021-tt-btc, 94-2025-tt-btc, 21-2026-tt-btc). Đã được đính chính kỹ thuật tại khoản 5 Điều 99 bởi Quyết định 2551/QĐ-BTC ngày 15-09-2026. Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-05'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh'
+      trang_pdf: 1
+    - dieu: 2
+      khoan: 1
+      noi_dung: '1. Người nộp thuế, cơ quan thuế theo quy định tại Điều 2 Luật Quản lý thuế, Điều 2 Nghị định số 252/2026/NĐ-CP.'
+      trang_pdf: 2
+    - dieu: 30
+      noi_dung: 'Điều 30. Khai thuế giá trị gia tăng, thuế thu nhập doanh nghiệp đối với nhà thầu nước ngoài, nhà thầu phụ nước ngoài'
+      trang_pdf: 72
+    - dieu: 30
+      khoan: 3
+      diem: a
+      noi_dung: 'a) Nhà thầu nước ngoài, nhà thầu phụ nước ngoài trực tiếp thực hiện khai thuế giá trị gia tăng theo phương pháp khấu trừ, thuế thu nhập doanh nghiệp theo tỷ lệ % trên doanh thu tính thuế nộp hồ sơ khai thuế, hồ sơ khai quyết toán thuế cho cơ quan thuế quản lý trực tiếp bên Việt Nam;'
+      trang_pdf: 74
+    - dieu: 31
+      khoan: 1
+      diem: a
+      noi_dung: 'a) Nhà cung cấp nước ngoài kê khai trực tiếp với cơ quan thuế hoặc thông qua đơn vị nhận ủy quyền.'
+      trang_pdf: 74
+    - dieu: 78
+      khoan: 1
+      noi_dung: '1. Để được xét miễn, giảm thuế theo Hiệp định thuế, nhà thầu nước ngoài hoặc bên Việt Nam ký kết hợp đồng hoặc chỉ trả thu nhập cho nhà thầu nước ngoài'
+      trang_pdf: 153
+    - dieu: 91
+      khoan: 1
+      noi_dung: '1. Cơ quan thuế tiếp nhận hồ sơ xác định nghĩa vụ tài chính điện tử của người nộp thuế'
+      trang_pdf: 186
+    - dieu: 99
+      khoan: 1
+      noi_dung: '1. Thông tư này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026.'
+      trang_pdf: 197
+    - dieu: 99
+      khoan: 3
+      diem: b
+      noi_dung: 'b) Thông tư số 103/2014/TT-BTC ngày 06 tháng 8 năm 2014 của Bộ trưởng Bộ Tài chính'
+      trang_pdf: 197
+    - dieu: 99
+      khoan: 6
+      noi_dung: '6. Trường hợp các văn bản quy phạm pháp luật quy định viện dẫn tại Thông tư này được sửa đổi, bổ sung hoặc thay thê thì thực hiện theo văn ban sửa đôi, bỗ sung hoặc thay thế đó.'
+      trang_pdf: 199
+ghi_chu: Thông tư khung về quản lý thuế từ 01/07/2026 (hướng dẫn Luật 108/2025/QH15 & NĐ 252/2026/NĐ-CP). Điểm b khoản 3 Điều 99 bãi bỏ toàn bộ Thông tư 103/2014/TT-BTC (thuế nhà thầu nước ngoài FCT); hồ sơ khai, nộp thay và miễn giảm thuế nhà thầu/nhà cung cấp nước ngoài thực hiện theo Điều 30–33, Điều 78 và Phụ lục I (mẫu 01/NTNN, NCCNN đến 04/NTNN, 01/VTNN). Đã được đính chính kỹ thuật tại QĐ 2551/QĐ-BTC ngày 15/09/2026. Các thông tư nội địa khác bị bãi bỏ toàn bộ/một phần tại Điều 99.3-99.4 chưa có mục riêng trong sổ nên không khai cạnh quan_he.
+tu_khoa:
+  - quan-ly-thue
+  - thue-nha-thau
+  - fct
+  - nha-cung-cap-nuoc-ngoai
+  - hieu-luc-2026

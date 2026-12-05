@@ -1,0 +1,65 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 103/2014/TT-BTC
+loai: THONG_TU
+ten: Hướng dẫn thực hiện nghĩa vụ thuế áp dụng đối với tổ chức, cá nhân nước ngoài kinh doanh tại Việt Nam hoặc có thu nhập tại Việt Nam
+co_quan: BTC
+ngay_ban_hanh: '2014-08-06'
+hieu_luc_tu: '2014-10-01'
+het_hieu_luc_tu: '2026-07-01'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - thue/thue-noi-dia-khau-nk
+  - thue/luat-thue
+quan_he:
+  huong_dan:
+    - 13/2008/QH12
+    - 78/2006/QH11
+nguon:
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2014/8/12480/7941-1-2014785-786-1032014tt-btcpdf
+    truy_cap: '2026-12-05'
+toan_van: raw/download/congbaocdn.chinhphu.vn/103-2014-tt-btc.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF Công báo số 785+786 ngày 26-08-2014 có lớp chữ trên congbaocdn.chinhphu.vn (SHA-256 76fe2e8d4f4052c48eb326d0a2bda06279eaf44adaaa45d7d8e1c0b0640cd053, 30 trang; Thứ trưởng Đỗ Hoàng Anh Tuấn ký ngày 06-08-2014): cấu trúc 3 Chương, 17 Điều và Mẫu số 01/NTNN. Điều 17 khoản 1 quy định hiệu lực từ 01-10-2014, thay thế Thông tư 60/2012/TT-BTC. Đã đối chiếu Điều 99 khoản 1 và điểm b khoản 3 Thông tư 89/2026/TT-BTC ngày 30-06-2026 (bản PDF ký số bậc A trên datafiles.chinhphu.vn): Thông tư 103/2014/TT-BTC bị bãi bỏ toàn bộ kể từ ngày 01-07-2026. Văn bản hiện đã HET_HIEU_LUC (lưu ý chỉ dẫn trong quan_he tới Luật 13/2008/QH12 và 78/2006/QH11 đã có trong sổ; Luật 14/2008/QH12, 31/2013/QH13, 32/2013/QH13, 21/2012/QH13 và NĐ 209/2013/NĐ-CP, 218/2013/NĐ-CP chưa nạp nên không khai cạnh).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-05'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Đối tượng áp dụng Hướng dẫn tại Thông tư này áp dụng đối với các đối tượng sau (trừ trường hợp nêu tại Điều 2 Chương I):'
+      trang_pdf: 1
+      sha256_pdf: 76fe2e8d4f4052c48eb326d0a2bda06279eaf44adaaa45d7d8e1c0b0640cd053
+    - dieu: 2
+      noi_dung: 'Điều 2. Đối tượng không áp dụng Hướng dẫn tại Thông tư này không áp dụng đối với: 1. Tổ chức, cá nhân nước ngoài kinh doanh tại Việt Nam theo quy định của Luật Đầu tư, Luật Dầu khí, Luật các Tổ chức tín dụng.'
+      trang_pdf: 3
+      sha256_pdf: 76fe2e8d4f4052c48eb326d0a2bda06279eaf44adaaa45d7d8e1c0b0640cd053
+    - dieu: 4
+      noi_dung: 'Điều 4. Người nộp thuế 1. Nhà thầu nước ngoài, Nhà thầu phụ nước ngoài đảm bảo các điều kiện quy định tại Điều 8 Mục 2 Chương II hoặc Điều 14 Mục 4 Chương II, kinh doanh tại Việt Nam hoặc có thu nhập tại Việt Nam.'
+      trang_pdf: 6
+      sha256_pdf: 76fe2e8d4f4052c48eb326d0a2bda06279eaf44adaaa45d7d8e1c0b0640cd053
+    - dieu: 6
+      noi_dung: Điều 6. Đối tượng chịu thuế GTGT 1. Dịch vụ hoặc dịch vụ gắn với hàng hóa thuộc đối tượng chịu thuế GTGT do Nhà thầu nước ngoài, Nhà thầu phụ nước ngoài cung cấp trên cơ sở hợp đồng nhà
+      trang_pdf: 7
+      sha256_pdf: 76fe2e8d4f4052c48eb326d0a2bda06279eaf44adaaa45d7d8e1c0b0640cd053
+    - dieu: 7
+      noi_dung: Điều 7. Thu nhập chịu thuế TNDN 1. Thu nhập chịu thuế TNDN của Nhà thầu nước ngoài, Nhà thầu phụ nước ngoài là thu nhập phát sinh từ hoạt động cung cấp, phân phối hàng hóa; cung cấp dịch vụ, dịch vụ gắn với hàng hóa tại Việt Nam trên cơ sở hợp đồng nhà thầu, hợp đồng nhà thầu phụ (trừ trường hợp quy định tại Điều 2 Chương I).
+      trang_pdf: 8
+      sha256_pdf: 76fe2e8d4f4052c48eb326d0a2bda06279eaf44adaaa45d7d8e1c0b0640cd053
+    - dieu: 12
+      noi_dung: Điều 12. Thuế giá trị gia tăng Căn cứ tính thuế là doanh thu tính thuế giá trị gia tăng và tỷ lệ % để tính thuế GTGT trên doanh thu.
+      trang_pdf: 11
+      sha256_pdf: 76fe2e8d4f4052c48eb326d0a2bda06279eaf44adaaa45d7d8e1c0b0640cd053
+    - dieu: 13
+      noi_dung: Điều 13. Thuế thu nhập doanh nghiệp Căn cứ tính thuế là doanh thu tính thuế TNDN và tỷ lệ (%) thuế TNDN tính trên doanh thu tính thuế.
+      trang_pdf: 18
+      sha256_pdf: 76fe2e8d4f4052c48eb326d0a2bda06279eaf44adaaa45d7d8e1c0b0640cd053
+    - dieu: 17
+      noi_dung: Điều 17. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 01/10/2014, thay thế Thông tư số 60/2012/TT-BTC ngày 12/4/2012 của Bộ Tài chính hướng dẫn thực hiện nghĩa vụ thuế áp dụng đối với tổ chức, cá nhân nước ngoài kinh doanh tại Việt Nam hoặc có thu nhập tại Việt Nam.
+      trang_pdf: 28
+      sha256_pdf: 76fe2e8d4f4052c48eb326d0a2bda06279eaf44adaaa45d7d8e1c0b0640cd053
+ghi_chu: Thông tư khung về Thuế nhà thầu nước ngoài (FCT — GTGT và TNDN) áp dụng từ 01/10/2014 đến hết 30/06/2026; ĐÃ HẾT HIỆU LỰC từ ngày 01/07/2026 theo điểm b khoản 3 Điều 99 Thông tư 89/2026/TT-BTC ngày 30/06/2026.
+tu_khoa:
+  - thue-nha-thau
+  - fct
+  - xnk-tai-cho
+  - het-hieu-luc

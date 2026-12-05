@@ -1,0 +1,36 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 969/HQHCM-TXNK
+so_hieu_khac:
+  - 969/2020/HQHCM-TXNK
+  - 969/HQHCM-TXNK/2020
+loai: CONG_VAN
+ten: V/v phụ phí LSS của phí vận chuyển
+co_quan: TCHQ
+ngay_ban_hanh: '2020-04-17'
+hieu_luc_tu: '2020-04-17'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - hai-quan/tri-gia
+  - hai-quan/so-tay-nghiep-vu
+quan_he:
+  huong_dan:
+    - 39/2015/TT-BTC
+    - 60/2019/TT-BTC
+nguon:
+  - url: https://files.customs.gov.vn/CustomsCMS/TP_HO_CHI_MINH/2020/Web/Data/DocumentAttachments/Vanban_969.PDF
+    truy_cap: '2026-12-05'
+toan_van:
+  - raw/download/files.customs.gov.vn/969-hqhcm-txnk.pdf
+  - raw/ocr/969-hqhcm-txnk-2020.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu trực tiếp PDF bản scan có dấu đỏ Cục Hải quan TP. Hồ Chí Minh trên Cổng Hải quan (files.customs.gov.vn/.../Vanban_969.PDF, 1 trang, SHA-256 c6d06c895e9124b551ec856f334bc9533c708b97effcee4002fc497de8259070, TL. Cục trưởng / Phó Trưởng phòng Nguyễn Quốc Toản ký ngày 17-04-2020; bản OCR tại raw/ocr/969-hqhcm-txnk-2020.ocr.txt): trả lời Công ty TNHH DKSH Việt Nam dẫn chiếu Thông tư 39/2015/TT-BTC, Thông tư 60/2019/TT-BTC và Công văn hướng dẫn của Tổng cục Hải quan số 2008/TCHQ-TXNK ngày 27-03-2020 (chưa nạp riêng vào sổ): phụ phí giảm thải lưu huỳnh LSS (Low Sulphur Surcharge) là khoản phải cộng vào trị giá tính thuế tại tiêu chí phí vận chuyển từ nước xuất khẩu đến nước nhập khẩu theo điểm g khoản 2 Điều 13 Thông tư 39/2015/TT-BTC nếu người nhập khẩu phải thanh toán cho Hãng tàu; nếu Hãng tàu không thu thì không cần kê khai. Chưa có văn bản bãi bỏ.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-05'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Hướng dẫn về phụ phí giảm thải lưu huỳnh LSS (Low Sulphur Surcharge): phải cộng vào trị giá hải quan tại tiêu chí phí vận chuyển theo điểm g khoản 2 Điều 13 TT 39/2015/TT-BTC (trích dẫn CV 2008/TCHQ-TXNK ngày 27/03/2020) nếu người nhập khẩu phải thanh toán cho hãng tàu.'
+tu_khoa:
+  - phu-phi-lss
+  - phi-van-tai
+  - tri-gia-hai-quan
+  - dieu-13-tt-39-2015
