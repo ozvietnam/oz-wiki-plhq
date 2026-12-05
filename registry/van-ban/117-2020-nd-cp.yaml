@@ -1,0 +1,87 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 117/2020/NĐ-CP
+loai: NGHI_DINH
+ten: Quy định xử phạt vi phạm hành chính trong lĩnh vực y tế
+co_quan: CP
+ngay_ban_hanh: '2020-09-28'
+hieu_luc_tu: '2020-11-15'
+het_hieu_luc_tu: '2026-05-15'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/byt
+quan_he:
+  thay_the:
+    - so_hieu: 176/2013/NĐ-CP
+      tu_ngay: '2020-11-15'
+      can_cu: Điều 115 khoản 3 NĐ 117/2020/NĐ-CP
+nguon:
+  - url: https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-117-2020-nd-cp-32160.htm
+    truy_cap: '2026-12-05'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2020/9/32160/32754-1-2020939-940117-2020-nd-cp.pdf
+    truy_cap: '2026-12-05'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2020/9/32160/32757-1-2020941-942117-2020-nd-cp.pdf
+    truy_cap: '2026-12-05'
+toan_van:
+  - raw/download/congbaocdn.chinhphu.vn/117-2020-nd-cp.pdf
+  - raw/download/congbaocdn.chinhphu.vn/32757-1-2020941-942117-2020-nd-cp.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn 2 phần PDF Công báo Chính phủ số 939+940 (95 trang, SHA-256 1249acc431251b759f26b5924607eec1c00c2b19c38cb41a657f0fa2d40fc338, Điều 1–58) và số 941+942 (84 trang, SHA-256 5d5f108698d2d57f954d24fdfc06aff0db2456a46f0f2070804f4412f4585a40, Điều 59–117) ngày 09-10-2020: Thủ tướng Nguyễn Xuân Phúc ký ngày 28-09-2020; Điều 115 khoản 1 quy định có hiệu lực từ 15-11-2020 (một số điều về phòng chống dịch/giá thuốc có hiệu lực từ ngày ký theo khoản 2), khoản 3 quy định Nghị định 176/2013/NĐ-CP hết hiệu lực toàn bộ từ 15-11-2020. Đối chiếu hiệu lực đến 2026-12-05 qua Công báo 213 (90/2026/NĐ-CP): đã HET_HIEU_LUC toàn bộ từ ngày 15-05-2026 do bị Nghị định 90/2026/NĐ-CP thay thế (Điều 115 khoản 1 và khoản 2 điểm a NĐ 90/2026/NĐ-CP).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-05'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      khoan: 1
+      noi_dung: Nghị định này quy định về hành vi vi phạm hành chính, hình thức, mức xử phạt, biện pháp khắc phục hậu quả đối với từng hành vi vi phạm hành chính, thẩm quyền lập biên bản, thẩm quyền xử phạt vi phạm hành chính theo từng chức danh đối với hành vi vi phạm hành chính trong lĩnh vực y tế.
+      trang_pdf: 2
+      sha256_pdf: 1249acc431251b759f26b5924607eec1c00c2b19c38cb41a657f0fa2d40fc338
+    - dieu: 13
+      khoan: 3
+      diem: b
+      noi_dung: Nhập khẩu mẫu máu, huyết thanh, huyết tương, nước tiểu, phân, dịch tiết cơ thể người, các mẫu khác từ người có chứa hoặc có khả năng chứa tác nhân gây bệnh truyền nhiễm cho người, các chủng vi sinh vật, mẫu có chứa vi sinh vật có khả năng gây bệnh cho người nhằm mục đích dự phòng, nghiên cứu, chẩn đoán, chữa bệnh mà chưa có giấy phép nhập khẩu.
+      trang_pdf: 22
+      sha256_pdf: 1249acc431251b759f26b5924607eec1c00c2b19c38cb41a657f0fa2d40fc338
+    - dieu: 60
+      khoan: 5
+      diem: c
+      noi_dung: Nhập khẩu thuốc, nguyên liệu làm thuốc không có giấy phép nhập khẩu hoặc không có giấy đăng ký lưu hành, trừ trường hợp thuốc, nguyên liệu làm thuốc không phải đăng ký, cấp phép nhập khẩu trước khi lưu hành;
+      trang_pdf: 8
+      sha256_pdf: 5d5f108698d2d57f954d24fdfc06aff0db2456a46f0f2070804f4412f4585a40
+    - dieu: 68
+      khoan: 2
+      noi_dung: Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với hành vi đưa sản phẩm mỹ phẩm ra lưu thông khi chưa được cơ quan nhà nước có thẩm quyền cấp số tiếp nhận phiếu công bố sản phẩm mỹ phẩm hoặc số tiếp nhận phiếu công bố sản phẩm mỹ phẩm hết thời hạn hiệu lực.
+      trang_pdf: 23
+      sha256_pdf: 5d5f108698d2d57f954d24fdfc06aff0db2456a46f0f2070804f4412f4585a40
+    - dieu: 76
+      noi_dung: 'Điều 76. Vi phạm các quy định về nhập khẩu trang thiết bị y tế 1. Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với một trong các hành vi sau đây: a) Tài liệu trong hồ sơ xin giấy phép nhập khẩu trang thiết bị y tế không bảo đảm tính hợp pháp theo quy định của pháp luật; b) Xuất khẩu, nhập khẩu trang thiết bị y tế khi không đáp ứng các điều kiện theo quy định của pháp luật. 2. Phạt tiền từ 30.000.000 đồng đến 40.000.000 đồng đối với hành vi nhập khẩu trang thiết bị y tế khi chưa có số đăng ký lưu hành hoặc giấy phép nhập khẩu theo quy định của pháp luật. 3. Hình thức xử phạt bổ sung: Đình chỉ hoạt động trong thời hạn từ 01 tháng đến 03 tháng đối với hành vi quy định tại các khoản 1 và 2 Điều này. 4. Biện pháp khắc phục hậu quả: a) Buộc đưa ra khỏi lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam hoặc tái xuất đối với hành vi quy định tại khoản 2 Điều này. Trường hợp không áp dụng biện pháp này thì buộc tiêu hủy; b) Kiến nghị cơ quan nhà nước có thẩm quyền thu hồi giấy phép nhập khẩu trang thiết bị y tế đối với hành vi quy định tại khoản 1 Điều này.'
+      trang_pdf: 37
+      sha256_pdf: 5d5f108698d2d57f954d24fdfc06aff0db2456a46f0f2070804f4412f4585a40
+    - dieu: 78
+      khoan: 2
+      noi_dung: Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với hành vi nhập khẩu trang thiết bị y tế vào Việt Nam mà trên nhãn chưa thể hiện hoặc thể hiện chưa đủ những nội dung theo quy định của pháp luật mà không có nhãn phụ thể hiện những nội dung bắt buộc bằng tiếng Việt và giữ nguyên nhãn gốc của hàng hóa.
+      trang_pdf: 38
+      sha256_pdf: 5d5f108698d2d57f954d24fdfc06aff0db2456a46f0f2070804f4412f4585a40
+    - dieu: 107
+      khoan: 4
+      noi_dung: 'Cục trưởng Cục Điều tra chống buôn lậu, Cục trưởng Cục Kiểm tra sau thông quan thuộc Tổng cục Hải quan, Cục trưởng Cục Hải quan tỉnh, liên tỉnh, thành phố trực thuộc Trung ương có quyền: a) Phạt cảnh cáo; b) Phạt tiền đến 50.000.000 đồng đối với vi phạm hành chính về y tế dự phòng, dược, mỹ phẩm và trang thiết bị y tế; c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn; d) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá mức tiền phạt quy định tại điểm b khoản này; đ) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm d, đ và i khoản 1 Điều 28 của Luật Xử lý vi phạm hành chính và khoản 3 Điều 3 Nghị định này.'
+      trang_pdf: 72
+      sha256_pdf: 5d5f108698d2d57f954d24fdfc06aff0db2456a46f0f2070804f4412f4585a40
+    - dieu: 115
+      khoan: 1
+      noi_dung: Nghị định này có hiệu lực thi hành từ ngày 15 tháng 11 năm 2020.
+      trang_pdf: 83
+      sha256_pdf: 5d5f108698d2d57f954d24fdfc06aff0db2456a46f0f2070804f4412f4585a40
+    - dieu: 115
+      khoan: 3
+      noi_dung: Nghị định số 176/2013/NĐ-CP ngày 14 tháng 11 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực y tế hết hiệu lực toàn bộ kể từ ngày từ ngày 15 tháng 11 năm 2020.
+      trang_pdf: 84
+      sha256_pdf: 5d5f108698d2d57f954d24fdfc06aff0db2456a46f0f2070804f4412f4585a40
+ghi_chu: 'Đã hết hiệu lực toàn bộ từ 15-05-2026 do bị Nghị định 90/2026/NĐ-CP thay thế (trước đó có hiệu lực từ 15-11-2020 đến 14-05-2026, thay thế NĐ 176/2013/NĐ-CP — nối kín chuỗi 176/2013 -> 117/2020 -> 90/2026).'
+tu_khoa:
+  - xu-phat
+  - y-te
+  - trang-thiet-bi-y-te
+  - duoc-pham
+  - my-pham
+  - het-hieu-luc
