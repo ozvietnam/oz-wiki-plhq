@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-05).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 748,
+ "tong": 765,
  "trang": [
   {
    "slug": "dong-bo-quan-diem-phan-loai",
@@ -1253,7 +1253,9 @@
      "hieu_luc_tu": "2009-01-01",
      "het_hieu_luc_tu": "2025-07-01",
      "hieu_luc_da_doi_chieu": true,
-     "bi_thay_the_boi": [],
+     "bi_thay_the_boi": [
+      "48/2024/QH15"
+     ],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=70797"
     },
@@ -1263,7 +1265,9 @@
      "hieu_luc_tu": "2014-01-01",
      "het_hieu_luc_tu": "2025-07-01",
      "hieu_luc_da_doi_chieu": true,
-     "bi_thay_the_boi": [],
+     "bi_thay_the_boi": [
+      "69/2025/TT-BTC"
+     ],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=172570"
     },
@@ -1274,7 +1278,9 @@
      "het_hieu_luc_tu": "2025-07-01",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "69/2025/TT-BTC"
+     ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=179270"
     },
     {
@@ -12290,6 +12296,100 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "103-2014-tt-btc",
+   "duong_dan": "wiki/sources/103-2014-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "103/2014/TT-BTC — Thuế nhà thầu nước ngoài (FCT) [HET_HIEU_LUC từ 01/07/2026]",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "thue-nha-thau",
+    "fct",
+    "thue-gtgt",
+    "thue-tndn",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "103/2014/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2014-10-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "89/2026/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2014/8/12480/7941-1-2014785-786-1032014tt-btcpdf"
+    },
+    {
+     "so_hieu": "89/2026/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/89-btc.signed.pdf"
+    },
+    {
+     "so_hieu": "13/2008/QH12",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2009-01-01",
+     "het_hieu_luc_tu": "2025-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "48/2024/QH15"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=70797"
+    },
+    {
+     "so_hieu": "48/2024/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat48.pdf"
+    },
+    {
+     "so_hieu": "78/2006/QH11",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2007-07-01",
+     "het_hieu_luc_tu": "2020-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=29975"
+    },
+    {
+     "so_hieu": "108/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=216541"
+    },
+    {
+     "so_hieu": "252/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=105036&cid=1294"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "105-2016-qh13",
    "duong_dan": "wiki/sources/105-2016-qh13.md",
    "loai_trang": "sources",
@@ -16604,6 +16704,36 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "1237-tchq-txnk-2018",
+   "duong_dan": "wiki/sources/1237-tchq-txnk-2018.md",
+   "loai_trang": "sources",
+   "tieu_de": "1237/TCHQ-TXNK — Phí CIC, phí D/O, phí vệ sinh container trong trị giá hải quan [CHUA_XAC_MINH toàn văn nguồn A]",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "cong-van",
+    "phi-cic",
+    "phi-do",
+    "tri-gia-hai-quan",
+    "thieu-pdf-a"
+   ],
+   "confidence": "low",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "39/2015/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-05-10",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=179552&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "124-2020-nd-cp",
    "duong_dan": "wiki/sources/124-2020-nd-cp.md",
    "loai_trang": "sources",
@@ -16765,7 +16895,9 @@
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "48/2024/QH15"
+     ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=178140"
     },
     {
@@ -17769,7 +17901,9 @@
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "48/2024/QH15"
+     ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=178140"
     },
     {
@@ -17936,6 +18070,76 @@
      ],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?docid=201401&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "128-2026-nd-cp",
+   "duong_dan": "wiki/sources/128-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "128/2026/NĐ-CP — Sửa đổi, bổ sung một số điều của Nghị định 85/2024/NĐ-CP quy định chi tiết Luật Giá",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "luat-gia",
+    "sua-doi-nghi-dinh",
+    "ke-khai-gia",
+    "sap-nhap-bo",
+    "chinh-quyen-2-cap"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "128/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-04-06",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/128-nd.signed.pdf"
+    },
+    {
+     "so_hieu": "85/2024/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2024-07-10",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/8/85-cp.signed.pdf"
+    },
+    {
+     "so_hieu": "16/2023/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=208367&classid=1&orggroupid=1"
+    },
+    {
+     "so_hieu": "44/2024/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/luat-so-44-2024-qh15-43548.htm"
+    },
+    {
+     "so_hieu": "95/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214604"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -20669,6 +20873,106 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "14-2026-tt-bkhcn",
+   "duong_dan": "wiki/sources/14-2026-tt-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "14/2026/TT-BKHCN — Quy định về công bố hợp chuẩn, công bố hợp quy và phương thức đánh giá sự phù hợp",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "cong-bo-hop-chuan",
+    "cong-bo-hop-quy",
+    "danh-gia-su-phu-hop",
+    "ktcl-2026",
+    "bkhcn"
+   ],
+   "confidence": "high",
+   "so_chunks": 8,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "14/2026/TT-BKHCN",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-25",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/14-bkhcn.pdf"
+    },
+    {
+     "so_hieu": "37/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-23",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=216764&pageid=27160"
+    },
+    {
+     "so_hieu": "22/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-16",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=216688"
+    },
+    {
+     "so_hieu": "68/2006/QH11",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2007-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=30035"
+    },
+    {
+     "so_hieu": "35/2018/QH14",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206103"
+    },
+    {
+     "so_hieu": "70/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214672"
+    },
+    {
+     "so_hieu": "05/2007/QH12",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2008-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=51259&pageid=27160"
+    },
+    {
+     "so_hieu": "78/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=214606&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "1400-qd-bct-2025",
    "duong_dan": "wiki/sources/1400-qd-bct-2025.md",
    "loai_trang": "sources",
@@ -21108,6 +21412,86 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-201-2026-nd-cp-469729.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "146-2016-nd-cp",
+   "duong_dan": "wiki/sources/146-2016-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "146/2016/NĐ-CP — Niêm yết giá, phụ thu ngoài giá dịch vụ vận chuyển container đường biển và giá dịch vụ tại cảng biển",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "phu-thu-duong-bien",
+    "niem-yet-gia",
+    "cang-bien",
+    "cic-thc-do",
+    "tri-gia-hai-quan"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "146/2016/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2017-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/11/146.signed.pdf"
+    },
+    {
+     "so_hieu": "16/2023/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=208367&classid=1&orggroupid=1"
+    },
+    {
+     "so_hieu": "85/2024/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2024-07-10",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/8/85-cp.signed.pdf"
+    },
+    {
+     "so_hieu": "128/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-04-06",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/128-nd.signed.pdf"
+    },
+    {
+     "so_hieu": "39/2015/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-05-10",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=179552&pageid=27160"
+    },
+    {
+     "so_hieu": "60/2019/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-10-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=197882&pageid=27160"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -22043,7 +22427,9 @@
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "48/2024/QH15"
+     ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=178140"
     },
     {
@@ -22373,6 +22759,38 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=172102"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "1586-txnk-tghq-2018",
+   "duong_dan": "wiki/sources/1586-txnk-tghq-2018.md",
+   "loai_trang": "sources",
+   "tieu_de": "1586/TXNK-TGHQ — Khai báo các khoản phí phải cộng (CIC, THC...) vào trị giá hải quan trên VNACCS/VCIS",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "cong-van",
+    "tri-gia-hai-quan",
+    "cic",
+    "thc",
+    "vnaccs"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "38/2015/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-04-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "86/2026/TT-BTC"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2015-tt-btc-9949.htm"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -22751,6 +23169,46 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?docid=218716&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "161-2024-nd-cp",
+   "duong_dan": "wiki/sources/161-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 161/2024/NĐ-CP — Danh mục hàng hóa nguy hiểm và vận chuyển hàng hóa nguy hiểm trên đường bộ (tách từ NĐ 34/2024/NĐ-CP)",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "nghi-dinh",
+    "hang-nguy-hiem",
+    "ma-un",
+    "van-tai-duong-bo",
+    "kiem-tra-giam-sat"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "161/2024/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": false,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/161-nd.signed.pdf"
+    },
+    {
+     "so_hieu": "34/2024/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-05-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-34-2024-nd-cp-41626.htm"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -27151,6 +27609,46 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "21-vbhn-btc-2020",
+   "duong_dan": "wiki/sources/21-vbhn-btc-2020.md",
+   "loai_trang": "sources",
+   "tieu_de": "21/VBHN-BTC — Văn bản hợp nhất Thông tư quy định về trị giá hải quan đối với hàng hóa XNK",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "tri-gia-hai-quan",
+    "van-ban-hop-nhat",
+    "dieu-chinh-cong",
+    "dieu-chinh-tru",
+    "phi-ban-quyen"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "39/2015/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-05-10",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=179552&pageid=27160"
+    },
+    {
+     "so_hieu": "60/2019/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-10-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=197882&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "211-2025-nd-cp",
    "duong_dan": "wiki/sources/211-2025-nd-cp.md",
    "loai_trang": "sources",
@@ -27508,6 +28006,38 @@
       "117/QĐ-CHQ"
      ],
      "nguon_a": "https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2023/11/21/2022-08%20C%E1%BB%A5c%20ki%E1%BB%83m%20%C4%91%E1%BB%8Bnh%20HQ.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "2135-txnk-tghq-2018",
+   "duong_dan": "wiki/sources/2135-txnk-tghq-2018.md",
+   "loai_trang": "sources",
+   "tieu_de": "2135/TXNK-TGHQ — Khai báo khoản điều chỉnh (CIF/FOB, mã 7/DP) vào trị giá hải quan trên VNACCS",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "cong-van",
+    "tri-gia-hai-quan",
+    "vnaccs",
+    "cif",
+    "fob"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "38/2015/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-04-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "86/2026/TT-BTC"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2015-tt-btc-9949.htm"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -29945,6 +30475,66 @@
       "1921/QĐ-TCHQ"
      ],
      "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=53681&cid=1294"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "2551-qd-btc-2026",
+   "duong_dan": "wiki/sources/2551-qd-btc-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "2551/QĐ-BTC — Đính chính Thông tư 89/2026/TT-BTC (khoản 5 Điều 99)",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "dinh-chinh",
+    "quan-ly-thue",
+    "89-2026-tt-btc"
+   ],
+   "confidence": "high",
+   "so_chunks": 5,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "2551/QĐ-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-09-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/dinh-chinh-tt-89-2026-btc.signed.pdf"
+    },
+    {
+     "so_hieu": "89/2026/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/89-btc.signed.pdf"
+    },
+    {
+     "so_hieu": "103/2014/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2014-10-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "89/2026/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2014/8/12480/7941-1-2014785-786-1032014tt-btcpdf"
+    },
+    {
+     "so_hieu": "108/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=216541"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -35760,6 +36350,16 @@
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-34-2024-nd-cp-41626.htm"
     },
     {
+     "so_hieu": "161/2024/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": false,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/161-nd.signed.pdf"
+    },
+    {
      "so_hieu": "33/2024/NĐ-CP",
      "tinh_trang": "CON_HIEU_LUC",
      "hieu_luc_tu": "2024-05-19",
@@ -36619,6 +37219,56 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=212924"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "353-nq-cp-2026",
+   "duong_dan": "wiki/sources/353-nq-cp-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "353/NQ-CP — Nghị quyết Phiên họp Chính phủ thường kỳ tháng 10 năm 2026",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "nghi-quyet-chinh-phu",
+    "chinh-sach-thue",
+    "thue-gtgt",
+    "kiem-tra-chuyen-nganh",
+    "chong-chuyen-tai"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "353/NQ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-11-06",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220222"
+    },
+    {
+     "so_hieu": "204/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": "2026-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=217343&pageid=27160"
+    },
+    {
+     "so_hieu": "174/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": "2026-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=214310&pageid=27160"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -41410,6 +42060,110 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "48-2024-qh15",
+   "duong_dan": "wiki/sources/48-2024-qh15.md",
+   "loai_trang": "sources",
+   "tieu_de": "48/2024/QH15 — Luật Thuế giá trị gia tăng (2024)",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "thue-gtgt",
+    "luat-thue",
+    "khau-nhap-khau",
+    "xuat-khau-0-phan-tram",
+    "khong-chiu-thue"
+   ],
+   "confidence": "high",
+   "so_chunks": 9,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "48/2024/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat48.pdf"
+    },
+    {
+     "so_hieu": "13/2008/QH12",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2009-01-01",
+     "het_hieu_luc_tu": "2025-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "48/2024/QH15"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=70797"
+    },
+    {
+     "so_hieu": "71/2014/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "48/2024/QH15"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=178140"
+    },
+    {
+     "so_hieu": "90/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214558"
+    },
+    {
+     "so_hieu": "181/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-181-2025-nd-cp-45379.htm"
+    },
+    {
+     "so_hieu": "204/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": "2026-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=217343&pageid=27160"
+    },
+    {
+     "so_hieu": "174/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": "2026-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=214310&pageid=27160"
+    },
+    {
+     "so_hieu": "353/NQ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-11-06",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220222"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "48-2026-tt-bct",
    "duong_dan": "wiki/sources/48-2026-tt-bct.md",
    "loai_trang": "sources",
@@ -41662,7 +42416,9 @@
      "hieu_luc_tu": "2009-01-01",
      "het_hieu_luc_tu": "2025-07-01",
      "hieu_luc_da_doi_chieu": true,
-     "bi_thay_the_boi": [],
+     "bi_thay_the_boi": [
+      "48/2024/QH15"
+     ],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=70797"
     },
@@ -42794,7 +43550,9 @@
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "48/2024/QH15"
+     ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=178140"
     },
     {
@@ -42987,7 +43745,9 @@
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "48/2024/QH15"
+     ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=178140"
     },
     {
@@ -43961,6 +44721,78 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "60-2026-tt-byt",
+   "duong_dan": "wiki/sources/60-2026-tt-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 60/2026/TT-BYT — Danh mục và quản lý chất ma túy, tiền chất dùng trong lĩnh vực thiết bị y tế (hiệu lực từ 15/01/2027)",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "thong-tu",
+    "byt",
+    "thiet-bi-y-te",
+    "ma-tuy",
+    "tien-chat",
+    "kiem-tra-chuyen-nganh",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 9,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "60/2026/TT-BYT",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/60-byt.signed.pdf"
+    },
+    {
+     "so_hieu": "07/2023/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-03-03",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=210028&pageid=27160"
+    },
+    {
+     "so_hieu": "96/2023/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=209491"
+    },
+    {
+     "so_hieu": "28/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-19",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=216717"
+    },
+    {
+     "so_hieu": "98/2021/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=204442&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "61-2016-tt-btc",
    "duong_dan": "wiki/sources/61-2016-tt-btc.md",
    "loai_trang": "sources",
@@ -44517,7 +45349,9 @@
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "48/2024/QH15"
+     ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=178140"
     },
     {
@@ -45056,6 +45890,71 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "69-2025-tt-btc",
+   "duong_dan": "wiki/sources/69-2025-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 69/2025/TT-BTC — Hướng dẫn Luật Thuế GTGT 48-2024-qh15 và NĐ 181/2025/NĐ-CP (hiệu lực từ 01/07/2025)",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "thue-gtgt",
+    "xuat-nhap-khau",
+    "nha-thau-nuoc-ngoai",
+    "hoan-thue"
+   ],
+   "confidence": "high",
+   "so_chunks": 5,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "69/2025/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": false,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/69-btc.signed.pdf"
+    },
+    {
+     "so_hieu": "181/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-181-2025-nd-cp-45379.htm"
+    },
+    {
+     "so_hieu": "219/2013/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2014-01-01",
+     "het_hieu_luc_tu": "2025-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "69/2025/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=172570"
+    },
+    {
+     "so_hieu": "26/2015/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2025-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "69/2025/TT-BTC"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=179270"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "70-2025-qh15",
    "duong_dan": "wiki/sources/70-2025-qh15.md",
    "loai_trang": "sources",
@@ -45281,7 +46180,9 @@
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "48/2024/QH15"
+     ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=178140"
     },
     {
@@ -45290,7 +46191,9 @@
      "hieu_luc_tu": "2009-01-01",
      "het_hieu_luc_tu": "2025-07-01",
      "hieu_luc_da_doi_chieu": true,
-     "bi_thay_the_boi": [],
+     "bi_thay_the_boi": [
+      "48/2024/QH15"
+     ],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=70797"
     },
@@ -47876,6 +48779,86 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "85-2024-nd-cp",
+   "duong_dan": "wiki/sources/85-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "85/2024/NĐ-CP — Quy định chi tiết một số điều của Luật Giá (HET_HIEU_LUC_MOT_PHAN)",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "luat-gia",
+    "ke-khai-gia",
+    "tham-dinh-gia",
+    "gia-than-nhap-khau",
+    "dich-vu-cang-bien"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "85/2024/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2024-07-10",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/8/85-cp.signed.pdf"
+    },
+    {
+     "so_hieu": "16/2023/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=208367&classid=1&orggroupid=1"
+    },
+    {
+     "so_hieu": "163/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214322"
+    },
+    {
+     "so_hieu": "365/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-10-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=219623"
+    },
+    {
+     "so_hieu": "128/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-04-06",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/128-nd.signed.pdf"
+    },
+    {
+     "so_hieu": "146/2016/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2017-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/11/146.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "85-2026-tt-btc",
    "duong_dan": "wiki/sources/85-2026-tt-btc.md",
    "loai_trang": "sources",
@@ -48541,6 +49524,98 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?docid=194022&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "89-2026-tt-btc",
+   "duong_dan": "wiki/sources/89-2026-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "89/2026/TT-BTC — Quy định chi tiết Luật Quản lý thuế 108/2025/QH15 và NĐ 252/2026/NĐ-CP (hiệu lực 01/07/2026, bãi bỏ TT 103/2014/TT-BTC)",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "quan-ly-thue",
+    "thue-nha-thau",
+    "fct",
+    "nha-cung-cap-nuoc-ngoai",
+    "thue-gtgt"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "89/2026/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/89-btc.signed.pdf"
+    },
+    {
+     "so_hieu": "108/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=216541"
+    },
+    {
+     "so_hieu": "252/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=105036&cid=1294"
+    },
+    {
+     "so_hieu": "103/2014/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2014-10-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "89/2026/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2014/8/12480/7941-1-2014785-786-1032014tt-btcpdf"
+    },
+    {
+     "so_hieu": "2551/QĐ-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-09-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/dinh-chinh-tt-89-2026-btc.signed.pdf"
+    },
+    {
+     "so_hieu": "48/2024/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat48.pdf"
+    },
+    {
+     "so_hieu": "181/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-181-2025-nd-cp-45379.htm"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -49227,6 +50302,45 @@
       "96/2023/NĐ-CP"
      ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=195324"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "969-hqhcm-txnk-2020",
+   "duong_dan": "wiki/sources/969-hqhcm-txnk-2020.md",
+   "loai_trang": "sources",
+   "tieu_de": "969/HQHCM-TXNK — Phụ phí LSS (Low Sulphur Surcharge) trong trị giá hải quan",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "cong-van",
+    "phu-phi-lss",
+    "tri-gia-hai-quan",
+    "van-tai-bien"
+   ],
+   "confidence": "high",
+   "so_chunks": 5,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "39/2015/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-05-10",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=179552&pageid=27160"
+    },
+    {
+     "so_hieu": "60/2019/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-10-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=197882&pageid=27160"
     }
    ],
    "canh_bao_hieu_luc": false
