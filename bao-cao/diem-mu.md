@@ -1,6 +1,6 @@
-# Báo cáo điểm mù — 2026-12-04
+# Báo cáo điểm mù — 2026-12-05
 
-Tổng 3077 điểm: **11 cao**, 32 vừa, 3034 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3082 điểm: **11 cao**, 32 vừa, 3039 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
@@ -16,12 +16,12 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 | TB-TCHQ cá biệt chưa đối chiếu nguồn A | Thấp | 1367 | `tb-tchq` |
 | Mã HS AHTN cũ đã ánh xạ sang biểu thuế EN2022 | Thấp | 201 | `danh-muc-hs` |
 | Văn bản của cơ quan đã sáp nhập | Thấp | 29 | `do-tham` |
-| Hiệu lực chưa đối chiếu nguồn A | Thấp | 24 | `hieu-luc` |
+| Hiệu lực chưa đối chiếu nguồn A | Thấp | 26 | `hieu-luc` |
 | Biểu thuế Tổng cục còn coi là hiện hành nhưng sổ ghi hết/tạm ngưng — cần văn bản thay | Thấp | 19 | `hieu-luc` |
 | Chưa có nguồn chính thống | Thấp | 16 | `truy-vet-nguon` |
-| Chưa có toàn văn | Thấp | 5 | `nap-lam-sach` |
+| Chưa có toàn văn | Thấp | 7 | `nap-lam-sach` |
+| Chưa xếp vào cây | Thấp | 3 | `cay-du-lieu` |
 | HS_API đã chặn săn — chờ nguồn A / số hiệu đúng (không săn lặp) | Thấp | 3 | `hieu-luc` |
-| Chưa xếp vào cây | Thấp | 2 | `cay-du-lieu` |
 
 ## Sắp hết hiệu lực (≤60 ngày) (11)
 
@@ -249,10 +249,12 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **778/QĐ-BNN-TT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
 - [ ] **787/TCHQ-TXNK (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
 
-## Hiệu lực chưa đối chiếu nguồn A (24)
+## Hiệu lực chưa đối chiếu nguồn A (26)
 
 - [ ] **117/QĐ-CHQ: tình trạng "CON_HIEU_LUC" chưa đối chiếu nguồn A** — Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.
+- [ ] **120/2026/VBHN-NĐ-NHNN: tình trạng "CHUA_XAC_MINH" chưa đối chiếu nguồn A** — Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.
 - [ ] **1310/TCHQ-TXNK/2018: tình trạng "CHUA_XAC_MINH" chưa đối chiếu nguồn A** — Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.
+- [ ] **140/VBHN-TT-BCT: tình trạng "CHUA_XAC_MINH" chưa đối chiếu nguồn A** — Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.
 - [ ] **1647/QĐ-TCHQ: tình trạng "CON_HIEU_LUC" chưa đối chiếu nguồn A** — Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.
 - [ ] **1920/QĐ-TCHQ: tình trạng "CHUA_XAC_MINH" chưa đối chiếu nguồn A** — Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.
 - [ ] **1925/QĐ-TCHQ: tình trạng "CHUA_XAC_MINH" chưa đối chiếu nguồn A** — Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.
@@ -317,21 +319,24 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **760/QĐ-CHQ: chưa có nguồn chính thống** — Tìm trang văn bản trên congbao.chinhphu.vn / vanban.chinhphu.vn / vbpl.vn, thêm vào nguon, ghi truy_cap.
 - [ ] **9981/QĐ-BCA: chưa có nguồn chính thống** — Tìm trang văn bản trên congbao.chinhphu.vn / vanban.chinhphu.vn / vbpl.vn, thêm vào nguon, ghi truy_cap.
 
-## Chưa có toàn văn (5)
+## Chưa có toàn văn (7)
 
+- [ ] **120/2026/VBHN-NĐ-NHNN: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "120/2026/VBHN-NĐ-NHNN" --ghi
+- [ ] **140/VBHN-TT-BCT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "140/VBHN-TT-BCT" --ghi
 - [ ] **427/2026/NĐ-CP: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "427/2026/NĐ-CP" --ghi
 - [ ] **59/2026/TT-BYT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "59/2026/TT-BYT" --ghi
 - [ ] **60/2026/TT-BYT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "60/2026/TT-BYT" --ghi
 - [ ] **64/2026/TT-BNNMT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "64/2026/TT-BNNMT" --ghi
 - [ ] **74/2026/TT-BNNMT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "74/2026/TT-BNNMT" --ghi
 
+## Chưa xếp vào cây (3)
+
+- [ ] **120/2026/VBHN-NĐ-NHNN: chưa xếp vào cây** — Chọn nút phù hợp trong registry/cay-xnk.yaml; thiếu nút thì đề xuất nút mới.
+- [ ] **427/2026/NĐ-CP: chưa xếp vào cây** — Chọn nút phù hợp trong registry/cay-xnk.yaml; thiếu nút thì đề xuất nút mới.
+- [ ] **64/2026/TT-BNNMT: chưa xếp vào cây** — Chọn nút phù hợp trong registry/cay-xnk.yaml; thiếu nút thì đề xuất nút mới.
+
 ## HS_API đã chặn săn — chờ nguồn A / số hiệu đúng (không săn lặp) (3)
 
 - [ ] **Chờ mở chặn 6266/QĐ-BCA (THIEU_BAI_TUONG_MINH) — 19 mã HS** — Đã ghi xac_minh.chan: THIEU_BAI_TUONG_MINH (2026-11-26). Việc tiếp: Đã có PDF bậc A của 6266/QĐ-BCA và 4814/QĐ-BCA; cổng vanban.bocongan.gov.vn để trống trạng thái 6266 và thiếu PDF bậc A của 8378/QĐ-BCA để xác nhận tường minh Điều 2 thay thế 6266.. Không săn lại cùng URL chết — chạy node tools/san-hieu-luc.mjs để xem hàng đợi còn làm được.
 - [ ] **Chờ mở chặn 2284/QĐ-BKHCN (THIEU_PDF_A) — 19 mã HS** — Đã ghi xac_minh.chan: THIEU_PDF_A (2026-11-26). Việc tiếp: Đã có bản đánh máy lại trên vntr.moit.gov.vn; đã rà soát lại ngày 26-11-2026 trên mst.gov.vn, vbpl.vn, congbao.chinhphu.vn, vanban.chinhphu.vn (chưa đăng tải) và most.gov.vn (timeout). Chờ bản gốc ký số của BKHCN và nguồn A xác nhận tình trạng hiệu lực (danh mục nhóm 2 đã được TT 03/2024/TT-BKHCN cập nhật).. Không săn lại cùng URL chết — chạy node tools/san-hieu-luc.mjs để xem hàng đợi còn làm được.
 - [ ] **Chờ mở chặn 9981/QĐ-BCA (THIEU_PDF_A) — 12 mã HS** — Đã ghi xac_minh.chan: THIEU_PDF_A (2026-11-26). Việc tiếp: Đã rà soát lại ngày 26-11-2026 trên vanban.bocongan.gov.vn (API law-document/directive-document), vbpl.vn, congbao.chinhphu.vn và vanban.chinhphu.vn: đều không công bố QĐ 9981/QĐ-BCA; link customs cũ đã 404. Giữ nguyên tình trạng CHUA_XAC_MINH chờ bản gốc bậc A (không tự chốt từ nguồn thứ cấp hoặc TT 125/2026/TT-BCA).. Không săn lại cùng URL chết — chạy node tools/san-hieu-luc.mjs để xem hàng đợi còn làm được.
-
-## Chưa xếp vào cây (2)
-
-- [ ] **427/2026/NĐ-CP: chưa xếp vào cây** — Chọn nút phù hợp trong registry/cay-xnk.yaml; thiếu nút thì đề xuất nút mới.
-- [ ] **64/2026/TT-BNNMT: chưa xếp vào cây** — Chọn nút phù hợp trong registry/cay-xnk.yaml; thiếu nút thì đề xuất nút mới.

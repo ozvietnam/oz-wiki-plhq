@@ -1,6 +1,6 @@
 {
-  "ngay": "2026-12-04",
-  "tong": 3077,
+  "ngay": "2026-12-05",
+  "tong": 3082,
   "diem": [
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
@@ -2505,6 +2505,33 @@
       "trongSo": 0
     },
     {
+      "ma": "HIEU_LUC_CHUA_DOI_CHIEU",
+      "muc": "Thấp",
+      "tieuDe": "120/2026/VBHN-NĐ-NHNN: tình trạng \"CHUA_XAC_MINH\" chưa đối chiếu nguồn A",
+      "muc_tieu": "120/2026/VBHN-NĐ-NHNN",
+      "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
+      "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
+      "ma": "KHONG_TOAN_VAN",
+      "muc": "Thấp",
+      "tieuDe": "120/2026/VBHN-NĐ-NHNN: chưa có toàn văn trong raw/",
+      "muc_tieu": "120/2026/VBHN-NĐ-NHNN",
+      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"120/2026/VBHN-NĐ-NHNN\" --ghi",
+      "luong": "nap-lam-sach",
+      "trongSo": 0
+    },
+    {
+      "ma": "CHUA_PHAN_LOAI",
+      "muc": "Thấp",
+      "tieuDe": "120/2026/VBHN-NĐ-NHNN: chưa xếp vào cây",
+      "muc_tieu": "120/2026/VBHN-NĐ-NHNN",
+      "viec": "Chọn nút phù hợp trong registry/cay-xnk.yaml; thiếu nút thì đề xuất nút mới.",
+      "luong": "cay-du-lieu",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "12014/TB-TCHQ/2023: TB-TCHQ chưa có nguồn chính thống",
@@ -3690,6 +3717,24 @@
       "muc_tieu": "14/TB-TCHQ/2021",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "HIEU_LUC_CHUA_DOI_CHIEU",
+      "muc": "Thấp",
+      "tieuDe": "140/VBHN-TT-BCT: tình trạng \"CHUA_XAC_MINH\" chưa đối chiếu nguồn A",
+      "muc_tieu": "140/VBHN-TT-BCT",
+      "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
+      "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
+      "ma": "KHONG_TOAN_VAN",
+      "muc": "Thấp",
+      "tieuDe": "140/VBHN-TT-BCT: chưa có toàn văn trong raw/",
+      "muc_tieu": "140/VBHN-TT-BCT",
+      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"140/VBHN-TT-BCT\" --ghi",
+      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {

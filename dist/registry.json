@@ -1,9 +1,9 @@
 {
-  "phien_ban": "2026-12-04",
+  "phien_ban": "2026-12-05",
   "luoc_do_phien_ban": "1.7.0",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
-  "tong": 3386,
+  "tong": 3388,
   "van_ban": [
     {
       "id": "vb:01-2009-tt-bkhcn",
@@ -24580,6 +24580,41 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:120-2026-vbhn-nd-nhnn",
+      "so_hieu": "120/2026/VBHN-NĐ-NHNN",
+      "loai": "VAN_BAN_HOP_NHAT",
+      "ten": "Quy định chi tiết một số điều của Luật Phòng, chống rửa tiền",
+      "co_quan": "NHNN",
+      "ngay_ban_hanh": "2026-12-01",
+      "tinh_trang": "CHUA_XAC_MINH",
+      "nhanh": [
+        "chua-phan-loai"
+      ],
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/120-vbhn-nhnn.signed.pdf",
+          "bac": "A",
+          "truy_cap": "2026-12-04"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220510",
+          "bac": "A",
+          "truy_cap": "2026-12-04"
+        }
+      ],
+      "xac_minh": {
+        "muc": "CHUA_XAC_MINH",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-04",
+        "boi": "radar-auto-stub"
+      },
+      "ghi_chu": "Stub tự động từ thẻ nhu cầu (#906) — chờ tu-tai-toan-van tải PDF bậc A và đối chiếu hiệu lực.",
+      "slug": "120-2026-vbhn-nd-nhnn",
+      "van": "c17581d4947513d15fd311ad9b7f81aed6db6f9afc398ba9ff02097ac6cbf2a5",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:120-tb-chq-2025",
       "so_hieu": "120/TB-CHQ/2025",
       "loai": "THONG_BAO",
@@ -35656,6 +35691,41 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:140-vbhn-tt-bct-2026",
+      "so_hieu": "140/VBHN-TT-BCT",
+      "loai": "VAN_BAN_HOP_NHAT",
+      "ten": "Quy định tỷ lệ hao hụt xăng dầu trong hoạt động kinh doanh xăng dầu",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2026-12-03",
+      "tinh_trang": "CHUA_XAC_MINH",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bct"
+      ],
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/140-vbhn-bct.signed.pdf",
+          "bac": "A",
+          "truy_cap": "2026-12-04"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220512",
+          "bac": "A",
+          "truy_cap": "2026-12-04"
+        }
+      ],
+      "xac_minh": {
+        "muc": "CHUA_XAC_MINH",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-04",
+        "boi": "radar-auto-stub"
+      },
+      "ghi_chu": "Stub tự động từ trạm: vanban_chinhphu — chờ tu-tai-toan-van tải PDF bậc A và đối chiếu hiệu lực.",
+      "slug": "140-vbhn-tt-bct-2026",
+      "van": "223b56f893596211d7ff52f1325b99643020b913a11737d2c998a0bc9bfb6e83",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:1400-qd-bct-2025",
