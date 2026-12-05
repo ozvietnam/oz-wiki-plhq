@@ -1,0 +1,22 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 120/2026/VBHN-NĐ-NHNN
+loai: VAN_BAN_HOP_NHAT
+ten: Quy định chi tiết một số điều của Luật Phòng, chống rửa tiền
+co_quan: NHNN
+ngay_ban_hanh: '2026-12-01'
+tinh_trang: CHUA_XAC_MINH
+nhanh:
+  - chua-phan-loai
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/120-vbhn-nhnn.signed.pdf
+    bac: A
+    truy_cap: '2026-12-04'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220510
+    bac: A
+    truy_cap: '2026-12-04'
+xac_minh:
+  muc: CHUA_XAC_MINH
+  hieu_luc_da_doi_chieu: false
+  ngay: '2026-12-04'
+  boi: radar-auto-stub
+ghi_chu: Stub tự động từ thẻ nhu cầu (#906) — chờ tu-tai-toan-van tải PDF bậc A và đối chiếu hiệu lực.
