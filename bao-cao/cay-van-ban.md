@@ -1,6 +1,6 @@
 # Cây văn bản pháp luật XNK — 2026-12-05
 
-3408 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3409 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -3622,7 +3622,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Danh mục thuộc Bộ Nông nghiệp và Môi trường `kiem-tra-chuyen-nganh/bnnmt`
 
-62 văn bản, 43 chưa hết hiệu lực.
+63 văn bản, 43 chưa hết hiệu lực.
 
 - 🔵 [74/2026/TT-BNNMT](../registry/van-ban/74-2026-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về giám sát một số thông số chất lượng không khí bằng công nghệ viễn thám
 - 🔵 [64/2026/TT-BNNMT](../registry/van-ban/64-2026-tt-bnnmt.yaml) — Quy định về quản lý giống cây trồng lâm nghiệp và các biện pháp lâm sinh
@@ -3685,6 +3685,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🟡 [48/2013/TT-BNNPTNT](../registry/van-ban/48-2013-tt-bnnptnt.yaml) — Quy định về kiểm tra, chứng nhận an toàn thực phẩm thủy sản xuất khẩu
 - 🟡 [48/2012/TT-BNNPTNT](../registry/van-ban/48-2012-tt-bnnptnt.yaml) — Quy định về chứng nhận sản phẩm thủy sản, trồng trọt, chăn nuôi được sản xuất, sơ chế phù hợp với Quy trình thực hành sản xuất nông nghiệp tốt
 - 🟡 [71/2010/TT-BNNPTNT](../registry/van-ban/71-2010-tt-bnnptnt.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về Kiểm dịch và Bảo vệ thực vật
+- ⚫ [379/QĐ-BNN-KHCN](../registry/van-ban/379-qd-bnn-khcn-2008.yaml) — Quy trình thực hành sản xuất nông nghiệp tốt cho rau, quả tươi an toàn tại Việt Nam (VietGAP) _(hết hiệu lực 2018-08-06)_
 - ⚫ [32/2006/NĐ-CP](../registry/van-ban/32-2006-nd-cp.yaml) — Về quản lý thực vật rừng, động vật rừng nguy cấp, quý, hiếm _(hết hiệu lực 2019-03-26)_
 
 ### Danh mục thuộc Bộ Khoa học và Công nghệ `kiem-tra-chuyen-nganh/bkhcn`

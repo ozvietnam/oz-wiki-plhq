@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-05).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 774,
+ "tong": 775,
  "trang": [
   {
    "slug": "dong-bo-quan-diem-phan-loai",
@@ -9248,6 +9248,16 @@
       "68/2026/TT-BNNMT"
      ],
      "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=167920"
+    },
+    {
+     "so_hieu": "379/QĐ-BNN-KHCN",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2018-08-06",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=194563"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -38927,6 +38937,62 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://moit.gov.vn/tin-tuc/thong-bao/bo-cong-thuong-hoan-tat-dieu-tra-ra-soat-cuoi-ky-viec-ap-dung-bien-phap-chong-ban-pha-gia-doi-voi-mot-so-san-pham-thep-k.html"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "379-qd-bnn-khcn-2008",
+   "duong_dan": "wiki/sources/379-qd-bnn-khcn-2008.md",
+   "loai_trang": "sources",
+   "tieu_de": "379/QĐ-BNN-KHCN — Quy trình thực hành sản xuất nông nghiệp tốt cho rau, quả tươi an toàn tại Việt Nam (VietGAP)",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "vietgap",
+    "rau-qua-tuoi",
+    "trong-trot",
+    "an-toan-thuc-pham",
+    "bnnptnt",
+    "quyet-dinh"
+   ],
+   "confidence": "medium",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "379/QĐ-BNN-KHCN",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2018-08-06",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=194563"
+    },
+    {
+     "so_hieu": "06/2018/TT-BNNPTNT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-08-06",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "68/2026/TT-BNNMT"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=194563"
+    },
+    {
+     "so_hieu": "48/2012/TT-BNNPTNT",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2012-11-10",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "06/2018/TT-BNNPTNT",
+      "68/2026/TT-BNNMT"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=167920"
     }
    ],
    "canh_bao_hieu_luc": false

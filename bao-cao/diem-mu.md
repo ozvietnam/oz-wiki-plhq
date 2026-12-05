@@ -1,13 +1,13 @@
 # Báo cáo điểm mù — 2026-12-05
 
-Tổng 3075 điểm: **11 cao**, 35 vừa, 3029 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3074 điểm: **11 cao**, 34 vừa, 3029 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
 | Nhóm | Mức | Số điểm | Luồng việc |
 |---|---|---|---|
 | Sắp hết hiệu lực (≤60 ngày) | Cao | 11 | `hieu-luc` |
-| Wiki nhắc văn bản chưa đăng ký | Vừa | 21 | `lien-ket-cheo` |
+| Wiki nhắc văn bản chưa đăng ký | Vừa | 20 | `lien-ket-cheo` |
 | Sắp có hiệu lực (≤60 ngày) | Vừa | 14 | `doc-hieu` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
 | TB-TCHQ cá biệt chưa đối chiếu nguồn A | Thấp | 1367 | `tb-tchq` |
@@ -32,9 +32,8 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **51/2019/NĐ-CP hết hiệu lực ngày 2027-01-05** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 51/2019/NĐ-CP.
 - [ ] **72/2026/NĐ-CP hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 72/2026/NĐ-CP.
 
-## Wiki nhắc văn bản chưa đăng ký (21)
+## Wiki nhắc văn bản chưa đăng ký (20)
 
-- [ ] **Wiki nhắc 379/QĐ-BNN-KHCN nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2018-tt-bnnptnt.md).
 - [ ] **Wiki nhắc 1121/QĐ-BNN-KHCN nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2018-tt-bnnptnt.md).
 - [ ] **Wiki nhắc 2998/QĐ-BNN-TT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2018-tt-bnnptnt.md).
 - [ ] **Wiki nhắc 2999/QĐ-BNN-TT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2018-tt-bnnptnt.md).

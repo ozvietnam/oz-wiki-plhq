@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-05).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 6709,
+ "tong": 6715,
  "chunks": [
   {
    "chunk_id": "dong-bo-quan-diem-phan-loai#1",
@@ -33542,6 +33542,16 @@
       "68/2026/TT-BNNMT"
      ],
      "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=167920"
+    },
+    {
+     "so_hieu": "379/QĐ-BNN-KHCN",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2018-08-06",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=194563"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -155416,6 +155426,210 @@
      "nguon_a": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/12_%20QD%203765%20gia%20han%20ap%20dung%20bien%20phap%20CBPG%20thep%20can%20nguoi.pdf"
     }
    ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "379-qd-bnn-khcn-2008#1",
+   "slug": "379-qd-bnn-khcn-2008",
+   "duong_dan": "wiki/sources/379-qd-bnn-khcn-2008.md",
+   "loai_trang": "sources",
+   "tieu_de": "379/QĐ-BNN-KHCN — Quy trình thực hành sản xuất nông nghiệp tốt cho rau, quả tươi an toàn tại Việt Nam (VietGAP)",
+   "muc": "",
+   "noi_dung": "# 379/QĐ-BNN-KHCN — Quy trình thực hành sản xuất nông nghiệp tốt cho rau, quả tươi an toàn tại Việt Nam (VietGAP)\n\n> Quyết định ban hành năm 2008 lấy Quy trình thực hành sản xuất nông nghiệp tốt cho rau, quả tươi; **đã bãi bỏ từ 06/08/2018** theo `khoản 2 Điều 3` Thông tư `06/2018/TT-BNNPTNT`.",
+   "tags": [
+    "vietgap",
+    "rau-qua-tuoi",
+    "trong-trot",
+    "an-toan-thuc-pham",
+    "bnnptnt",
+    "quyet-dinh"
+   ],
+   "confidence": "medium",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "379/QĐ-BNN-KHCN",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2018-08-06",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=194563"
+    },
+    {
+     "so_hieu": "06/2018/TT-BNNPTNT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-08-06",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "68/2026/TT-BNNMT"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=194563"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "379-qd-bnn-khcn-2008#2",
+   "slug": "379-qd-bnn-khcn-2008",
+   "duong_dan": "wiki/sources/379-qd-bnn-khcn-2008.md",
+   "loai_trang": "sources",
+   "tieu_de": "379/QĐ-BNN-KHCN — Quy trình thực hành sản xuất nông nghiệp tốt cho rau, quả tươi an toàn tại Việt Nam (VietGAP)",
+   "muc": "Thông tin pháp lý",
+   "noi_dung": "| Thuộc tính | Giá trị |\n| --- | --- |\n| **Số hiệu** | `379/QĐ-BNN-KHCN` |\n| **Loại** | Quyết định |\n| **Cơ quan ban hành** | Bộ Nông nghiệp và Phát triển nông thôn |\n| **Ngày ban hành** | `28/01/2008` |\n| **Ngày có hiệu lực** | *Chưa đối chiếu được* (không có tệp toàn văn — xem mục dưới) |\n| **Ngày hết hiệu lực** | `06/08/2018` |\n| **Tình trạng hiện hành** | Hết hiệu lực (`HET_HIEU_LUC`) |\n| **Lĩnh vực** | Chứng nhận `VietGAP` cho **rau, quả tươi** (lĩnh vực trồng trọt) |",
+   "tags": [
+    "vietgap",
+    "rau-qua-tuoi",
+    "trong-trot",
+    "an-toan-thuc-pham",
+    "bnnptnt",
+    "quyet-dinh"
+   ],
+   "confidence": "medium",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "379/QĐ-BNN-KHCN",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2018-08-06",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=194563"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "379-qd-bnn-khcn-2008#3",
+   "slug": "379-qd-bnn-khcn-2008",
+   "duong_dan": "wiki/sources/379-qd-bnn-khcn-2008.md",
+   "loai_trang": "sources",
+   "tieu_de": "379/QĐ-BNN-KHCN — Quy trình thực hành sản xuất nông nghiệp tốt cho rau, quả tươi an toàn tại Việt Nam (VietGAP)",
+   "muc": "Tình trạng hiệu lực",
+   "noi_dung": "| Mốc | Sự kiện |\n| --- | --- |\n| `28/01/2008` | Ngày ban hành Quyết định `379/QĐ-BNN-KHCN` ban hành Quy trình thực hành sản xuất nông nghiệp tốt cho rau, quả tươi an toàn tại Việt Nam (`VietGAP`). |\n| `06/08/2018` | Bãi bỏ Quyết định: `khoản 2 Điều 3` Thông tư `06/2018/TT-BNNPTNT` bãi bỏ Quyết định này; Thông tư có hiệu lực thi hành từ cùng ngày theo `khoản 1 Điều 3`. |",
+   "tags": [
+    "vietgap",
+    "rau-qua-tuoi",
+    "trong-trot",
+    "an-toan-thuc-pham",
+    "bnnptnt",
+    "quyet-dinh"
+   ],
+   "confidence": "medium",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "379/QĐ-BNN-KHCN",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": null,
+     "het_hieu_luc_tu": "2018-08-06",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=194563"
+    },
+    {
+     "so_hieu": "06/2018/TT-BNNPTNT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-08-06",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "68/2026/TT-BNNMT"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=194563"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "379-qd-bnn-khcn-2008#4",
+   "slug": "379-qd-bnn-khcn-2008",
+   "duong_dan": "wiki/sources/379-qd-bnn-khcn-2008.md",
+   "loai_trang": "sources",
+   "tieu_de": "379/QĐ-BNN-KHCN — Quy trình thực hành sản xuất nông nghiệp tốt cho rau, quả tươi an toàn tại Việt Nam (VietGAP)",
+   "muc": "Cấu trúc & liên kết văn bản",
+   "noi_dung": "- Chưa có tệp toàn văn trong `raw/` nên **chưa bóc tách được cấu trúc điều khoản** của Quyết định; không ghi số Điều/khoản để tránh suy diễn.\n- Quyết định là văn bản trong lĩnh vực **chứng nhận `VietGAP` trồng trọt**; sau ngày `06/08/2018` lĩnh vực trồng trọt được thu hẹp và bãi bỏ khỏi khung chứng nhận của `48/2012/TT-BNNPTNT` theo `[[sources/06-2018-tt-bnnptnt]]` (Điều 1 và Điều 2).\n- Thông tư `48/2012/TT-BNNPTNT` là văn bản chung quy định chứng nhận `VietGAP`: `[[sources/48-2012-tt-bnnptnt]]`.",
+   "tags": [
+    "vietgap",
+    "rau-qua-tuoi",
+    "trong-trot",
+    "an-toan-thuc-pham",
+    "bnnptnt",
+    "quyet-dinh"
+   ],
+   "confidence": "medium",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "48/2012/TT-BNNPTNT",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2012-11-10",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "06/2018/TT-BNNPTNT",
+      "68/2026/TT-BNNMT"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=167920"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "379-qd-bnn-khcn-2008#5",
+   "slug": "379-qd-bnn-khcn-2008",
+   "duong_dan": "wiki/sources/379-qd-bnn-khcn-2008.md",
+   "loai_trang": "sources",
+   "tieu_de": "379/QĐ-BNN-KHCN — Quy trình thực hành sản xuất nông nghiệp tốt cho rau, quả tươi an toàn tại Việt Nam (VietGAP)",
+   "muc": "Nguồn gốc & Kiểm chứng",
+   "noi_dung": "- **Tệp toàn văn:** *chưa có*. Đã tra `vbpl.vn`, `vanban.chinhphu.vn`, `congbao.chinhphu.vn`, `datafiles.chinhphu.vn` và cổng `most.gov.vn` — không có bản PDF bậc A của Quyết định này (Công báo năm 2008 không phát hành PDF toàn văn công khai).\n- **Căn cứ đối chiếu hiệu lực (bậc A):** nguyên văn Thông tư `06/2018/TT-BNNPTNT` — PDF ký số `datafiles.chinhphu.vn/cpp/files/vbpq/2018/08/06-bnnptnt.signed.pdf`, OCR tại `raw/ocr/06-2018-tt-bnnptnt.ocr.txt` (`khoản 2 Điều 3` nêu nguyên văn số hiệu, ngày ban hành, cơ quan ban hành và tên Quyết định).\n- **Mức xác minh trong sổ:** `NGUON_A` (đối chiếu hiệu lực qua nguồn bậc A) + `xac_minh.chan.ma: THIEU_PDF_A` (chưa có tệp toàn văn riêng).",
+   "tags": [
+    "vietgap",
+    "rau-qua-tuoi",
+    "trong-trot",
+    "an-toan-thuc-pham",
+    "bnnptnt",
+    "quyet-dinh"
+   ],
+   "confidence": "medium",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "06/2018/TT-BNNPTNT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-08-06",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "68/2026/TT-BNNMT"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=194563"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "379-qd-bnn-khcn-2008#6",
+   "slug": "379-qd-bnn-khcn-2008",
+   "duong_dan": "wiki/sources/379-qd-bnn-khcn-2008.md",
+   "loai_trang": "sources",
+   "tieu_de": "379/QĐ-BNN-KHCN — Quy trình thực hành sản xuất nông nghiệp tốt cho rau, quả tươi an toàn tại Việt Nam (VietGAP)",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/kiem-tra-chuyen-nganh]]\n- [[concepts/kiem-tra-nha-nuoc-an-toan-thuc-pham]]\n- [[concepts/doc-tinh-trang-hieu-luc]]\n- [[sources/06-2018-tt-bnnptnt]]\n- [[sources/48-2012-tt-bnnptnt]]",
+   "tags": [
+    "vietgap",
+    "rau-qua-tuoi",
+    "trong-trot",
+    "an-toan-thuc-pham",
+    "bnnptnt",
+    "quyet-dinh"
+   ],
+   "confidence": "medium",
+   "van_ban_lien_quan": [],
    "canh_bao_hieu_luc": false
   },
   {
