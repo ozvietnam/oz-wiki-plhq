@@ -1,0 +1,48 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 2551/QĐ-BTC
+so_hieu_khac:
+  - 2551/2026/QĐ-BTC
+loai: QUYET_DINH
+ten: Về việc đính chính Thông tư số 89/2026/TT-BTC ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính quy định chi tiết một số điều của Luật Quản lý thuế và Nghị định số 252/2026/NĐ-CP của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế
+co_quan: BTC
+ngay_ban_hanh: '2026-09-15'
+hieu_luc_tu: '2026-09-15'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - thue/luat-thue
+  - thue/thue-noi-dia-khau-nk
+quan_he:
+  sua_doi:
+    - so_hieu: 89/2026/TT-BTC
+      tu_ngay: '2026-09-15'
+      pham_vi: Đính chính lỗi kỹ thuật ký hiệu mẫu 01/XSBHĐC và 01/BK-XSBHĐC thành 01/XSBHDCMG-CNKD và 01/BK-XSBHDCMG tại khoản 5 Điều 99 Thông tư 89/2026/TT-BTC
+      can_cu: Điều 1, Điều 2 Quyết định 2551/QĐ-BTC
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/dinh-chinh-tt-89-2026-btc.signed.pdf
+    truy_cap: '2026-12-05'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=219853
+    truy_cap: '2026-12-05'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/dinh-chinh-tt-89-2026-btc.signed.pdf
+  - raw/ocr/2551-qd-btc-2026.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu trực tiếp PDF bản scan ký số bậc A trên datafiles.chinhphu.vn (dinh-chinh-tt-89-2026-btc.signed.pdf, 2 trang, SHA-256 4f0c2c4f44783ead748b49786aecc5392936a9e4469acfc3e813387a601029d5, ký số Bộ Tài chính 23-09-2026; Thứ trưởng Cao Anh Tuấn ký ngày 15-09-2026) và bản OCR tại raw/ocr/2551-qd-btc-2026.ocr.txt: Điều 1 đính chính ký hiệu 02 mẫu biểu tại khoản 5 Điều 99 Thông tư 89/2026/TT-BTC từ 01/XSBHĐC và 01/BK-XSBHĐC thành 01/XSBHDCMG-CNKD và 01/BK-XSBHDCMG; Điều 2 xác định nội dung đính chính là phần không tách rời của Thông tư 89/2026/TT-BTC; Điều 3 có hiệu lực kể từ ngày ký 15-09-2026. Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-05'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Đính chính lỗi kỹ thuật tại Thông tư số 89/2026/TT -BTC ngày 30 tháng 6 năm 2026'
+      trang_pdf: 1
+    - dieu: 2
+      noi_dung: 'Điều 2. Nội dung đính chính tại Quyết định này là một phần không tách rời của Thông tư'
+      trang_pdf: 2
+    - dieu: 3
+      noi_dung: 'Điều 3. Quyết định này có hiệu lực thi hành kể từ ngày ký.'
+      trang_pdf: 2
+ghi_chu: Quyết định đính chính lỗi kỹ thuật tại khoản 5 Điều 99 Thông tư 89/2026/TT-BTC (đối với mẫu biểu đại lý xổ số, bảo hiểm, bán hàng đa cấp). Các văn bản nền viện dẫn về ban hành VBQPPL (64-2025-qh15, 87-2025-qh15, 78-2025-nd-cp, 187-2025-nd-cp) và cơ cấu BTC (29-2025-nd-cp, 166-2025-nd-cp) chưa có trong sổ nên không khai cạnh quan_he.
+tu_khoa:
+  - dinh-chinh
+  - quan-ly-thue
+  - 89-2026-tt-btc

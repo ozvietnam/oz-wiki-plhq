@@ -1,0 +1,37 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 2135/TXNK-TGHQ
+so_hieu_khac:
+  - 2135/2018/TXNK-TGHQ
+  - 2135/TXNK-TGHQ/2018
+loai: CONG_VAN
+ten: V/v khai báo các khoản điều chỉnh vào trị giá hải quan trên hệ thống VNACCS
+co_quan: TCHQ
+ngay_ban_hanh: '2018-05-03'
+hieu_luc_tu: '2018-05-03'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - hai-quan/tri-gia
+  - hai-quan/so-tay-nghiep-vu
+quan_he:
+  huong_dan:
+    - 38/2015/TT-BTC
+    - 39/2015/TT-BTC
+nguon:
+  - url: https://files.customs.gov.vn/DA_NANG/Uploads/65e32243-11bf-4695-985d-c1563e8c13ba/2135%20TXNK-TGHQ.tif
+    truy_cap: '2026-12-05'
+toan_van:
+  - raw/download/files.customs.gov.vn/2135-txnk-tghq.tif
+  - raw/ocr/2135-txnk-tghq-2018.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu trực tiếp ảnh quét văn bản gốc bậc A trên Cổng Hải quan (files.customs.gov.vn/DA_NANG/.../2135%20TXNK-TGHQ.tif, 2 trang có dấu đỏ Cục Thuế XNK và chữ ký Phó Cục trưởng Nguyễn Hoàng Tuấn ngày 03-05-2018; bản OCR lưu tại raw/ocr/2135-txnk-tghq-2018.ocr.txt): tiếp theo Công văn 1586/TXNK-TGHQ ngày 04-04-2018 để tháo gỡ vướng mắc không nhập được ô Trị giá khoản điều chỉnh khi khai mã phân loại khai trị giá là 7 trên VNACCS. Hướng dẫn chi tiết 02 trường hợp: (1) nhập khẩu điều kiện CIF dùng mã phân loại DP, ô 3 VND, nhập tổng trị giá tính thuế theo VNĐ, tóm tắt từng khoản cộng/trừ vào Chi tiết khai trị giá; (2) nhập khẩu điều kiện FOB có 2 cách khai (Cách 1 gộp phí vận chuyển liên quan vào chỉ tiêu 1.47 và KHÔNG khai mã DP; Cách 2 khai mục 1.47, 1.48 kết hợp mã DP cộng tổng trị giá tính thuế VNĐ gồm cả F và I). Chưa có văn bản bãi bỏ.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-05'
+  boi: antigravity@ozvietnam
+ghi_chu: Hướng dẫn bổ sung cho Công văn 1586/TXNK-TGHQ về cách khai khoản điều chỉnh (phụ phí vận chuyển đến cửa khẩu nhập đầu tiên) theo điều kiện CIF và FOB trên VNACCS khi khai mã trị giá 7.
+tu_khoa:
+  - tri-gia-hai-quan
+  - cif-fob
+  - ma-dp
+  - vnaccs
+  - phi-van-tai

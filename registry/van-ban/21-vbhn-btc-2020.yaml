@@ -1,0 +1,67 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 21/VBHN-BTC
+loai: VAN_BAN_HOP_NHAT
+ten: Thông tư quy định về trị giá hải quan đối với hàng hóa xuất khẩu, nhập khẩu (Văn bản hợp nhất Thông tư 39/2015/TT-BTC và Thông tư 60/2019/TT-BTC)
+co_quan: BTC
+ngay_ban_hanh: '2020-04-23'
+hieu_luc_tu: '2020-04-23'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - hai-quan/tri-gia
+quan_he:
+  hop_nhat:
+    - 39/2015/TT-BTC
+    - 60/2019/TT-BTC
+nguon:
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2020/4/31319/31160-1-2020583-58421-vbhn-btc.pdf
+    truy_cap: '2026-12-05'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/07/21btc.signed.pdf
+    truy_cap: '2026-12-05'
+toan_van:
+  - raw/download/congbaocdn.chinhphu.vn/21-vbhn-btc.pdf
+  - raw/download/datafiles.chinhphu.vn/21-vbhn-btc.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF Công báo số 583+584 ngày 11-05-2020 có lớp chữ trên congbaocdn.chinhphu.vn (86 trang, SHA-256 fbd5043f11949d754db2001d23c8ae7817d40ac53f0facd43924b420b40b140a) và bản PDF ký xác thực VBHN trên datafiles.chinhphu.vn (21btc.signed.pdf, SHA-256 43f2b0767b5ca02cbb0db0c7c4c08b96897cdbcb8555bf7284a7cd703161776b): Thứ trưởng Bộ Tài chính Vũ Thị Mai ký xác thực ngày 23-04-2020; hợp nhất Thông tư 39/2015/TT-BTC ngày 25-03-2015 (hiệu lực 01-04-2015) và Thông tư 60/2019/TT-BTC ngày 30-08-2019 (hiệu lực 15-10-2019, đã đính chính bởi Quyết định 2681/QĐ-BTC ngày 16-12-2019). Lưu ý hai thông tư gốc đều còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-05'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng 1. Phạm vi điều chỉnh: Thông tư này quy định về trị giá hải quan đối với hàng hóa xuất khẩu, nhập khẩu. 2. Đối tượng áp dụng: Tổ chức, cá nhân xuất khẩu, nhập khẩu hàng hóa, cơ quan hải quan, công chức hải quan và các tổ chức, cá nhân khác có liên quan.'
+      trang_pdf: 3
+      sha256_pdf: fbd5043f11949d754db2001d23c8ae7817d40ac53f0facd43924b420b40b140a
+    - dieu: 5
+      noi_dung: 'a) Trị giá hải quan của hàng hóa nhập khẩu là giá thực tế phải trả tính đến cửa khẩu nhập đầu tiên được xác định bằng cách áp dụng tuần tự các phương pháp từ điểm a đến điểm e khoản 2 Điều này và dừng lại ở phương pháp xác định được trị giá hải quan;'
+      trang_pdf: 14
+      sha256_pdf: fbd5043f11949d754db2001d23c8ae7817d40ac53f0facd43924b420b40b140a
+    - dieu: 6
+      noi_dung: '2. Trị giá giao dịch của hàng hóa nhập khẩu là giá thực tế mà người mua đã thanh toán hay sẽ phải thanh toán cho người bán để mua và nhập khẩu hàng hóa sau khi đã được điều chỉnh theo quy định tại Điều 13, Điều 14 và Điều 15 Thông tư này.'
+      trang_pdf: 14
+      sha256_pdf: fbd5043f11949d754db2001d23c8ae7817d40ac53f0facd43924b420b40b140a
+    - dieu: 13
+      noi_dung: 'Điều 13. Các khoản điều chỉnh cộng 1. Chỉ điều chỉnh cộng nếu đáp ứng đủ các điều kiện sau:'
+      trang_pdf: 31
+      sha256_pdf: fbd5043f11949d754db2001d23c8ae7817d40ac53f0facd43924b420b40b140a
+    - dieu: 13
+      noi_dung: g) Chi phí vận tải và chi phí có liên quan đến việc vận chuyển hàng hóa nhập khẩu đến cửa khẩu nhập đầu tiên, không bao gồm chi phí bốc, dỡ, xếp hàng từ phương tiện vận tải xuống cửa khẩu nhập đầu tiên.
+      trang_pdf: 35
+      sha256_pdf: fbd5043f11949d754db2001d23c8ae7817d40ac53f0facd43924b420b40b140a
+    - dieu: 14
+      noi_dung: '1. Phí bản quyền là khoản tiền mà người mua phải thanh toán trực tiếp hoặc thanh toán gián tiếp cho chủ thể quyền sở hữu trí tuệ, để được chuyển giao quyền sử dụng các đối tượng quyền sở hữu trí tuệ.'
+      trang_pdf: 36
+      sha256_pdf: fbd5043f11949d754db2001d23c8ae7817d40ac53f0facd43924b420b40b140a
+    - dieu: 15
+      noi_dung: 'Điều 15. Các khoản điều chỉnh trừ 1. Chỉ được điều chỉnh trừ nếu đáp ứng đủ các điều kiện sau: a) Có số liệu khách quan, định lượng được phù hợp với các chứng từ hợp pháp liên quan và có sẵn tại thời điểm xác định trị giá; b) Đã được tính trong giá thực tế đã thanh toán hay sẽ phải thanh toán; c) Phù hợp với quy định của pháp luật về kế toán Việt Nam.'
+      trang_pdf: 41
+      sha256_pdf: fbd5043f11949d754db2001d23c8ae7817d40ac53f0facd43924b420b40b140a
+    - dieu: 26
+      noi_dung: 1. Thông tư này có hiệu lực thi hành kể từ ngày 01/4/2015.
+      trang_pdf: 59
+      sha256_pdf: fbd5043f11949d754db2001d23c8ae7817d40ac53f0facd43924b420b40b140a
+ghi_chu: Văn bản hợp nhất quy định về trị giá hải quan đối với hàng hóa XNK (hợp nhất TT 39/2015/TT-BTC và TT 60/2019/TT-BTC, kèm đính chính QĐ 2681/QĐ-BTC). Là căn cứ tra cứu thống nhất về 06 phương pháp trị giá nhập khẩu, phương pháp xác định trị giá xuất khẩu (Điều 4 sửa bởi TT 60/2019) và các khoản điều chỉnh cộng/trừ (Điều 13–15, cơ sở cộng phụ phí vận tải CIC/LSS...).
+tu_khoa:
+  - tri-gia-hai-quan
+  - dieu-chinh-cong
+  - van-ban-hop-nhat
+  - phi-van-tai-quoc-te

@@ -1,0 +1,41 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 69/2025/TT-BTC
+loai: THONG_TU
+ten: Quy định chi tiết một số điều của Luật Thuế giá trị gia tăng và hướng dẫn thực hiện Nghị định số 181/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ quy định chi tiết thi hành một số điều của Luật Thuế giá trị gia tăng
+co_quan: BTC
+ngay_ban_hanh: '2025-07-01'
+hieu_luc_tu: '2025-07-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - thue/thue-noi-dia-khau-nk
+  - thue/mien-giam-hoan
+quan_he:
+  huong_dan:
+    - 181/2025/NĐ-CP
+  thay_the:
+    - 219/2013/TT-BTC
+  bai_bo:
+    - so_hieu: 26/2015/TT-BTC
+      pham_vi: Điều 1
+      tu_ngay: '2025-07-01'
+      can_cu: Điều 10 khoản 3 điểm e
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/69-btc.signed.pdf
+    bac: A
+    truy_cap: '2026-12-05'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=214417
+    bac: A
+    truy_cap: '2026-11-14'
+toan_van: raw/download/datafiles.chinhphu.vn/69-2025-tt-btc.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã tải và đọc toàn văn PDF ký số bậc A (raw/download/datafiles.chinhphu.vn/69-2025-tt-btc.pdf, 21 trang scan, bản OCR raw/ocr/69-2025-tt-btc.ocr.txt và kiểm mắt trang 13 ký tên Thứ trưởng Cao Anh Tuấn, ký số VPCP 04-07-2025, SHA-256 e9f743a8db84b9373ba49b6e82c41defd3a3fce07617f7b8da72dedaba7c8a2f): 10 Điều + 3 Phụ lục, ban hành và có hiệu lực từ 01-07-2025 (Điều 10 khoản 1); thay thế TT 219/2013/TT-BTC cùng 5 TT sửa đổi (193/2015, 173/2016, 82/2018, 43/2021, 13/2023 chưa mở mục riêng) và bãi bỏ các quy định về thuế GTGT tại 09 thông tư (trong đó có Điều 1 TT 26/2015/TT-BTC và Điều 6, 9, 12, 15 TT 103/2014/TT-BTC). Thẻ vanban.chinhphu.vn (docid=214417) timeout khi kiểm từ terminal nên giữ hieu_luc_da_doi_chieu: false để đối chiếu trang tình trạng nguồn A tiếp theo.'
+  hieu_luc_da_doi_chieu: false
+  ngay: '2026-12-05'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Thông tư hướng dẫn Luật Thuế GTGT 48/2024/QH15 và NĐ 181/2025/NĐ-CP từ 01/07/2025: hồ sơ không chịu thuế GTGT (Đ3), thuế suất 0% (Đ4), tỷ lệ % theo phương pháp trực tiếp (Đ5, PL I), thuế GTGT nhà thầu nước ngoài (Đ9 — phân tách giao hàng tại cửa khẩu nước ngoài/VN không kèm dịch vụ tại VN vs cung cấp hàng kèm lắp đặt/bảo hành tại VN), và công thức hoàn thuế XK & 5% (PL II, PL III).'
+tu_khoa:
+  - thue-gtgt
+  - nha-thau-nuoc-ngoai
+  - hoan-thue
+  - thue-suat-0

@@ -4,9 +4,16 @@ loai: THONG_TU
 ten: Ban hành danh mục và quản lý nhà nước về các chất ma túy, tiền chất được sử dụng trong lĩnh vực thiết bị y tế
 co_quan: BYT
 ngay_ban_hanh: '2026-11-30'
-tinh_trang: CHUA_XAC_MINH
+hieu_luc_tu: '2027-01-15'
+tinh_trang: CHUA_CO_HIEU_LUC
 nhanh:
   - kiem-tra-chuyen-nganh/byt
+quan_he:
+  huong_dan:
+    - 98/2021/NĐ-CP
+    - 07/2023/NĐ-CP
+    - 96/2023/NĐ-CP
+    - 28/2026/NĐ-CP
 nguon:
   - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/60-byt.signed.pdf
     bac: A
@@ -14,9 +21,45 @@ nguon:
   - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220472
     bac: A
     truy_cap: '2026-12-03'
+toan_van: raw/download/datafiles.chinhphu.vn/60-2026-tt-byt.pdf
+danh_muc_khong_ma_hs: Phụ lục I (103 chất ma túy) và Phụ lục II (08 tiền chất) sử dụng trong lĩnh vực thiết bị y tế chỉ quy định theo STT, Tên chất và Tên khoa học (xếp theo Danh mục IIA, IIB, III của Nghị định 28/2026/NĐ-CP), không gắn mã HS trong bản gốc bậc A.
 xac_minh:
-  muc: CHUA_XAC_MINH
-  hieu_luc_da_doi_chieu: false
-  ngay: '2026-12-03'
-  boi: radar-auto-stub
-ghi_chu: 'Stub tự động từ trạm: vanban_chinhphu — chờ tu-tai-toan-van tải PDF bậc A và đối chiếu hiệu lực.'
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu toàn văn PDF ký số 60-byt.signed.pdf trên datafiles.chinhphu.vn (raw/download/datafiles.chinhphu.vn/60-2026-tt-byt.pdf, 13 trang, 6 điều + Phụ lục I 103 chất ma túy, Phụ lục II 8 tiền chất, Phụ lục III mẫu báo cáo tiêu hủy, Thứ trưởng Đỗ Xuân Tuyên ký ngày 30-11-2026, ký số Chính phủ 03-12-2026, SHA-256 ff40d10aaf5e86ac10e9ca7cc34e592f4268f5a7dea779e9da1c9fdf2f72e562) và vanban.chinhphu.vn (docid=220472): hiệu lực thi hành kể từ ngày 15-01-2027 (Điều 5 khoản 1); tại ngày 05-12-2026 chưa đến ngày có hiệu lực (CHUA_CO_HIEU_LUC) và chưa có văn bản sửa đổi, bãi bỏ.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-05'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh 1. Thông tư này ban hành danh mục các chất ma túy và tiền chất được sử dụng trong lĩnh vực thiết bị y tế, bao gồm: a) Thiết bị y tế có chứa chất ma túy, tiền chất; b) Nguyên liệu sản xuất thiết bị y tế có chứa chất ma túy, tiền chất; c) Chất ngoại kiểm có chứa chất ma túy, tiền chất. 2. Thông tư này quy định quản lý nhà nước về các chất ma túy và tiền chất được sử dụng trong lĩnh vực thiết bị y tế trong phạm vi chức năng quản lý nhà nước của Bộ Y tế.'
+      trang_pdf: 1
+      sha256_pdf: ff40d10aaf5e86ac10e9ca7cc34e592f4268f5a7dea779e9da1c9fdf2f72e562
+    - dieu: 3
+      noi_dung: 'Điều 3. Danh mục các chất ma túy, tiền chất được sử dụng trong lĩnh vực thiết bị y tế 1. Danh mục các chất ma túy được sử dụng trong lĩnh vực thiết bị y tế quy định tại Phụ lục I kèm theo Thông tư này.'
+      trang_pdf: 1
+      sha256_pdf: ff40d10aaf5e86ac10e9ca7cc34e592f4268f5a7dea779e9da1c9fdf2f72e562
+    - dieu: 3
+      khoan: 2
+      noi_dung: '2. Danh mục các tiền chất được sử dụng trong lĩnh vực thiết bị y tế quy định tại Phụ lục II kèm theo Thông tư này.'
+      trang_pdf: 2
+      sha256_pdf: ff40d10aaf5e86ac10e9ca7cc34e592f4268f5a7dea779e9da1c9fdf2f72e562
+    - dieu: 4
+      khoan: 1
+      noi_dung: '1. Đối với thiết bị y tế có chứa chất ma túy, tiền chất: Việc quản lý sản xuất, nghiên cứu lâm sàng, lưu hành, mua bán, xuất khẩu, nhập khẩu, chuyển nhượng và quản lý, sử dụng thiết bị y tế có chứa chất ma túy, tiền chất thực hiện theo quy định tại Nghị định số 98/2021/NĐ-CP của Chính phủ về quản lý thiết bị y tế được sửa đổi, bổ sung bởi Nghị định số 07/2023/NĐ-CP, Nghị định số 96/2023/NĐ-CP, Nghị định số 04/2025/NĐ-CP và Nghị định số 148/2025/NĐ-CP của Chính phủ quy định về phân quyền, phân cấp trong lĩnh vực y tế.'
+      trang_pdf: 2
+      sha256_pdf: ff40d10aaf5e86ac10e9ca7cc34e592f4268f5a7dea779e9da1c9fdf2f72e562
+    - dieu: 4
+      khoan: 2
+      noi_dung: '2. Đối với chất ngoại kiểm có chứa chất ma túy, tiền chất và nguyên liệu sản xuất thiết bị y tế có chứa chất ma túy, tiền chất: Việc quản lý nhập khẩu, xuất khẩu, mua bán, chuyển nhượng, sử dụng chất ngoại kiểm có chứa chất ma túy, tiền chất và nguyên liệu sản xuất thiết bị y tế có chứa chất ma túy, tiền chất thực hiện theo quy định tại Nghị định số 98/2021/NĐ-CP được sửa đổi, bổ sung bởi Nghị định số 07/2023/NĐ-CP, Nghị định số 96/2023/NĐ-CP, Nghị định số 04/2025/NĐ-CP và Nghị định số 148/2025/NĐ-CP của Chính phủ quy định về phân quyền, phân cấp trong lĩnh vực y tế.'
+      trang_pdf: 2
+      sha256_pdf: ff40d10aaf5e86ac10e9ca7cc34e592f4268f5a7dea779e9da1c9fdf2f72e562
+    - dieu: 5
+      noi_dung: 'Điều 5. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 15 tháng 01 năm 2027 2. Trường hợp các văn bản được viện dẫn tại Thông tư này được sửa đổi, bổ sung hoặc thay thế thì áp dụng theo văn bản sửa đổi, bổ sung hoặc thay thế đó.'
+      trang_pdf: 4
+      sha256_pdf: ff40d10aaf5e86ac10e9ca7cc34e592f4268f5a7dea779e9da1c9fdf2f72e562
+ghi_chu: 'Stub radar 03-12-2026 (docid=220472), đã đối chiếu PDF ký số bậc A 60-byt.signed.pdf ngày 05-12-2026: ban hành 103 chất ma túy (PL I) và 8 tiền chất (PL II) sử dụng trong lĩnh vực thiết bị y tế, nguyên liệu sản xuất TBYT và chất ngoại kiểm; dẫn chiếu NĐ 98/2021/NĐ-CP (sửa bởi 07/2023, 96/2023, 04/2025, 148/2025), NĐ 28/2026/NĐ-CP và báo cáo hằng năm trước 15/01 theo PL VIII TT 44/2025/TT-BYT; hiệu lực từ 15-01-2027 (CHUA_CO_HIEU_LUC tại 05-12-2026).'
+tu_khoa:
+  - thiet-bi-y-te
+  - chat-ma-tuy
+  - tien-chat
+  - chat-ngoai-kiem

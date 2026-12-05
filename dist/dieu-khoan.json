@@ -10,15 +10,15 @@
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "canh_bao_tang_nhap": "Tầng TOM_TAT_NHAP được trích tự động bởi LLM (da_soat: false) — CHỈ dùng để định vị điều khoản, KHÔNG trích dẫn nguyên văn hay làm căn cứ pháp lý; chỉ dùng NGUYEN_VAN_NGUON_A để trích dẫn căn cứ.",
  "thong_ke": {
-  "so_van_ban_nguon_a": 628,
-  "so_dieu_khoan_nguon_a": 14830,
+  "so_van_ban_nguon_a": 638,
+  "so_dieu_khoan_nguon_a": 14899,
   "so_van_ban_tom_tat_nhap": 88,
   "so_dieu_khoan_tom_tat_nhap": 3684,
   "so_tep_doc_hieu": 91,
   "so_tep_dieu_khoan_day_du": 610,
-  "so_tep_sua_doi_dieu": 139,
-  "so_tac_dong_dieu": 1992,
-  "so_dieu_co_lich_su_sua_doi": 971,
+  "so_tep_sua_doi_dieu": 141,
+  "so_tac_dong_dieu": 1994,
+  "so_dieu_co_lich_su_sua_doi": 973,
   "so_dong_loi": 0,
   "so_dong_rac_da_loc": 0
  },
@@ -27830,6 +27830,100 @@
    ]
   },
   {
+   "so_hieu": "103/2014/TT-BTC",
+   "slug": "103-2014-tt-btc",
+   "ten": "Hướng dẫn thực hiện nghĩa vụ thuế áp dụng đối với tổ chức, cá nhân nước ngoài kinh doanh tại Việt Nam hoặc có thu nhập tại Việt Nam",
+   "tinh_trang": "HET_HIEU_LUC",
+   "hieu_luc_tu": "2014-10-01",
+   "het_hieu_luc_tu": "2026-07-01",
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2014/8/12480/7941-1-2014785-786-1032014tt-btcpdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:103-2014-tt-btc:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Đối tượng áp dụng Hướng dẫn tại Thông tư này áp dụng đối với các đối tượng sau (trừ trường hợp nêu tại Điều 2 Chương I):",
+     "trang_pdf": 1,
+     "sha256_pdf": "76fe2e8d4f4052c48eb326d0a2bda06279eaf44adaaa45d7d8e1c0b0640cd053",
+     "van": "b1d987f29bbf995aba81f1bca9c39b4d565b92de77a4dfab873954665d13115c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:103-2014-tt-btc:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Đối tượng không áp dụng Hướng dẫn tại Thông tư này không áp dụng đối với: 1. Tổ chức, cá nhân nước ngoài kinh doanh tại Việt Nam theo quy định của Luật Đầu tư, Luật Dầu khí, Luật các Tổ chức tín dụng.",
+     "trang_pdf": 3,
+     "sha256_pdf": "76fe2e8d4f4052c48eb326d0a2bda06279eaf44adaaa45d7d8e1c0b0640cd053",
+     "van": "28dd37aebb900224b6d8ba5fa86e2b19b774fbd90c96dd79e1565d708ce4195b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:103-2014-tt-btc:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Người nộp thuế 1. Nhà thầu nước ngoài, Nhà thầu phụ nước ngoài đảm bảo các điều kiện quy định tại Điều 8 Mục 2 Chương II hoặc Điều 14 Mục 4 Chương II, kinh doanh tại Việt Nam hoặc có thu nhập tại Việt Nam.",
+     "trang_pdf": 6,
+     "sha256_pdf": "76fe2e8d4f4052c48eb326d0a2bda06279eaf44adaaa45d7d8e1c0b0640cd053",
+     "van": "a81d3bec04e4ca3e09e2e89cb20f997a543b93bac166b70e9433651f9e3f121f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:103-2014-tt-btc:d:6",
+     "dieu": 6,
+     "noi_dung": "Điều 6. Đối tượng chịu thuế GTGT 1. Dịch vụ hoặc dịch vụ gắn với hàng hóa thuộc đối tượng chịu thuế GTGT do Nhà thầu nước ngoài, Nhà thầu phụ nước ngoài cung cấp trên cơ sở hợp đồng nhà",
+     "trang_pdf": 7,
+     "sha256_pdf": "76fe2e8d4f4052c48eb326d0a2bda06279eaf44adaaa45d7d8e1c0b0640cd053",
+     "van": "a0d1eb3f6444fc21697e8808ad9944c2d8de627853c76e63bb93d7b7657190e0",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:103-2014-tt-btc:d:7",
+     "dieu": 7,
+     "noi_dung": "Điều 7. Thu nhập chịu thuế TNDN 1. Thu nhập chịu thuế TNDN của Nhà thầu nước ngoài, Nhà thầu phụ nước ngoài là thu nhập phát sinh từ hoạt động cung cấp, phân phối hàng hóa; cung cấp dịch vụ, dịch vụ gắn với hàng hóa tại Việt Nam trên cơ sở hợp đồng nhà thầu, hợp đồng nhà thầu phụ (trừ trường hợp quy định tại Điều 2 Chương I).",
+     "trang_pdf": 8,
+     "sha256_pdf": "76fe2e8d4f4052c48eb326d0a2bda06279eaf44adaaa45d7d8e1c0b0640cd053",
+     "van": "8e8b76391961d6a9ca81507963275196a3db82e0ec305e45f7d0dd64f889dc14",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:103-2014-tt-btc:d:12",
+     "dieu": 12,
+     "noi_dung": "Điều 12. Thuế giá trị gia tăng Căn cứ tính thuế là doanh thu tính thuế giá trị gia tăng và tỷ lệ % để tính thuế GTGT trên doanh thu.",
+     "trang_pdf": 11,
+     "sha256_pdf": "76fe2e8d4f4052c48eb326d0a2bda06279eaf44adaaa45d7d8e1c0b0640cd053",
+     "van": "609e8ebbd02c7f6486a9a42c3a1e03bd23aa61e0161544116f28b86d25afead5",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:103-2014-tt-btc:d:13",
+     "dieu": 13,
+     "noi_dung": "Điều 13. Thuế thu nhập doanh nghiệp Căn cứ tính thuế là doanh thu tính thuế TNDN và tỷ lệ (%) thuế TNDN tính trên doanh thu tính thuế.",
+     "trang_pdf": 18,
+     "sha256_pdf": "76fe2e8d4f4052c48eb326d0a2bda06279eaf44adaaa45d7d8e1c0b0640cd053",
+     "van": "bb2d4737931984b4cbce04931a14c8027b17c6a533bd91b4c48ac1da2489a575",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:103-2014-tt-btc:d:17",
+     "dieu": 17,
+     "noi_dung": "Điều 17. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 01/10/2014, thay thế Thông tư số 60/2012/TT-BTC ngày 12/4/2012 của Bộ Tài chính hướng dẫn thực hiện nghĩa vụ thuế áp dụng đối với tổ chức, cá nhân nước ngoài kinh doanh tại Việt Nam hoặc có thu nhập tại Việt Nam.",
+     "trang_pdf": 28,
+     "sha256_pdf": "76fe2e8d4f4052c48eb326d0a2bda06279eaf44adaaa45d7d8e1c0b0640cd053",
+     "van": "1900bdae0889e212e2fef76fa1f16c52a8b1a53485fbeb4c0b759f98fb4a9d8f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "105/2016/QH13",
    "slug": "105-2016-qh13",
    "ten": "Luật Dược",
@@ -48455,6 +48549,74 @@
    ]
   },
   {
+   "so_hieu": "128/2026/NĐ-CP",
+   "slug": "128-2026-nd-cp",
+   "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 85/2024/NĐ-CP ngày 10 tháng 7 năm 2024 của Chính phủ quy định chi tiết một số điều của Luật Giá số 16/2023/QH15 được sửa đổi, bổ sung bởi Luật số 44/2024/QH15, Luật số 61/2024/QH15, Luật số 95/2025/QH15 và Luật số 140/2025/QH15",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2026-04-06",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/128-nd.signed.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:128-2026-nd-cp:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Sửa déi, bỗ sung một số điểm, khoản của Điều 10 1. Sửa đôi, bd sung khoản 1 Điều 10 như sau:",
+     "trang_pdf": 3,
+     "van": "af2cbd373e835e7a3d6461547a5df6251a8cbb0ba24097083ee6d87d63b2a902",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:128-2026-nd-cp:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Sửa đôi, bd sung một số điểm, khoản của Điều 11 1. Sửa đổi, bỗ sung điểm b khoản 1 Điều 11 như sau:",
+     "trang_pdf": 3,
+     "van": "4a547774029f78e0233dc346f7b1f579e1e298f316ed85915d7640cfc6be0096",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:128-2026-nd-cp:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Sửa déi, bỗ sung một số điểm, khoản của Điều 16 1. Sửa đôi, bỗ sung điểm a khoản 2 Điều 16 như sau:",
+     "trang_pdf": 4,
+     "van": "6d732b6fff0408e5023f22d69e0d9a10af892fc6525f3ea468462d755fead9ee",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:128-2026-nd-cp:d:5",
+     "dieu": 5,
+     "noi_dung": "Điều 5. Sửa đổi, bé sung một số điểm, khoản của Điều 22 1. Sửa đổi, bố sung khoản 1 Điều 22 như sau:",
+     "trang_pdf": 5,
+     "van": "73655c7310802f55090deeecc2cd02df2e9656d17e8ea8b943cfc323261f0657",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:128-2026-nd-cp:d:6",
+     "dieu": 6,
+     "noi_dung": "Điều 6. Sửa đỗi, bd sung một số điểm, khoản của Điều 25 1. Sửa đổi, bd sung điểm g khoản 1 Điều 25 như sau:",
+     "trang_pdf": 7,
+     "van": "6521aac8e48523699b3f289601f149c5dda739caa5b8859b401218d4abe61ac0",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:128-2026-nd-cp:d:8",
+     "dieu": 8,
+     "noi_dung": "Điều 8. Điều khoản thi hành 1. Nghị định này có hiệu lực thi hành kể từ ngày ký ban hành. 2. Bãi bỏ Điều 32 Nghị định số 125/2025/NĐ- CP ngày 11 tháng 6i năm 2025 của Chính phủ quy định về phân định thâm quyền của chính quyển i phương 02 cấp trong lĩnh vực quản lý nhà nước của Bộ Tài chính. 3. Quy định tại khoản 1 Điều 3 Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2026.",
+     "trang_pdf": 7,
+     "van": "1c8c4ae44822d5975fe467ee7bb209ef24f0dc895950ef9e4358aa6d56bd9ef3",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "128/2026/TT-BTC",
    "slug": "128-2026-tt-btc",
    "ten": "Quy định về kiểm tra, giám sát và quản lý hải quan đối với hàng hóa xuất khẩu, nhập khẩu, quá cảnh và phương tiện vận tải hoạt động trong khu vực cửa khẩu thông minh",
@@ -56168,6 +56330,90 @@
    ]
   },
   {
+   "so_hieu": "14/2026/TT-BKHCN",
+   "slug": "14-2026-tt-bkhcn",
+   "ten": "Quy định về công bố hợp chuẩn, công bố hợp quy và phương thức đánh giá sự phù hợp với tiêu chuẩn, quy chuẩn kỹ thuật",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2026-05-25",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/14-bkhcn.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:14-2026-tt-bkhcn:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định về công bố hợp chuẩn, công bố hợp quy và phương thức đánh giá sự phù hợp với tiêu chuẩn, quy chuẩn kỹ thuật.",
+     "trang_pdf": 1,
+     "sha256_pdf": "934d698a545dc58b7283601592f65d148d8ee2e9dc43a240b1237352082c66a3",
+     "van": "9669d63f291ab5fb9acc75efd26c9077506559a1319130da1671d9a10da5028a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:14-2026-tt-bkhcn:d:5",
+     "dieu": 5,
+     "noi_dung": "Điều 5. Các phương thức chứng nhận 1. Việc chứng nhận sự phù hợp được thực hiện theo một trong các phương thức sau đây: a) Phương thức 1: Chứng nhận thông qua thử nghiệm mẫu đại diện cho kiểu, loại sản phẩm, hàng hóa;",
+     "trang_pdf": 3,
+     "sha256_pdf": "934d698a545dc58b7283601592f65d148d8ee2e9dc43a240b1237352082c66a3",
+     "van": "8e5bd2b1a0ee67b9fd5a3dbbdc263639f678a8dcfba1444999f1bd6d93a89851",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:14-2026-tt-bkhcn:d:6",
+     "dieu": 6,
+     "noi_dung": "Điều 6. Nguyên tắc áp dụng phương thức chứng nhận 1. Phương thức chứng nhận phù hợp quy chuẩn kỹ thuật áp dụng cho sản phẩm, hàng hóa, dịch vụ, quá trình, môi trường hoặc các đối tượng khác trong hoạt động kinh tế - xã hội cụ thể được quy định tại quy chuẩn kỹ thuật tương ứng hoặc văn bản quy phạm pháp luật chuyên ngành có liên quan. Phương thức chứng nhận phải được ghi cụ thể trên giấy chứng nhận phù hợp quy chuẩn kỹ thuật.",
+     "trang_pdf": 4,
+     "sha256_pdf": "934d698a545dc58b7283601592f65d148d8ee2e9dc43a240b1237352082c66a3",
+     "van": "7a1713479a637a28cb9cbe148bcbdcc24f07a18d0d847a8edf7fd097f7707e11",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:14-2026-tt-bkhcn:d:11",
+     "dieu": 11,
+     "noi_dung": "Điều 11. Nguyên tắc công bố hợp quy 1. Đối tượng của công bố hợp quy là sản phẩm, hàng hóa, dịch vụ, quá trình, môi trường hoặc các đối tượng khác trong hoạt động kinh tế - xã hội được quy định trong quy chuẩn kỹ thuật quốc gia do các Bộ quản lý ngành, lĩnh vực ban hành hoặc được quy định trong quy chuẩn kỹ thuật địa phương do Ủy ban nhân dân tỉnh, thành phố ban hành. Công bố hợp quy là hoạt động bắt buộc.",
+     "trang_pdf": 9,
+     "sha256_pdf": "934d698a545dc58b7283601592f65d148d8ee2e9dc43a240b1237352082c66a3",
+     "van": "0646e2846b1a4114ace0bc164a2016e6b9e32860295d5133769d2cecafdb31c1",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:14-2026-tt-bkhcn:d:13",
+     "dieu": 13,
+     "noi_dung": "Điều 13. Trình tự công bố hợp quy Việc công bố hợp quy được thực hiện theo các bước sau: 1. Bước 1: Tổ chức, cá nhân điền thông tin vào bản đăng ký công bố hợp quy theo mẫu tại Phụ lục IV kèm Thông tư này.",
+     "trang_pdf": 10,
+     "sha256_pdf": "934d698a545dc58b7283601592f65d148d8ee2e9dc43a240b1237352082c66a3",
+     "van": "a2f9c0b09839bebb5f64dc6509c30c99f9d45ced260d5c2d28b96174af38460a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:14-2026-tt-bkhcn:d:16",
+     "dieu": 16,
+     "noi_dung": "Điều 16. Điều khoản thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 25tháng 5 năm 2026. 2. Các Thông tư hết hiệu lực thi hành kể từ ngày Thông tư này có hiệu lực, gồm:",
+     "trang_pdf": 13,
+     "sha256_pdf": "934d698a545dc58b7283601592f65d148d8ee2e9dc43a240b1237352082c66a3",
+     "van": "acfd04332ead04f9d884bfa7fe4eb28a1799dcd836c05d2f1bf0cf849ea309fa",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:14-2026-tt-bkhcn:d:17",
+     "dieu": 17,
+     "noi_dung": "Điều 17. Điều khoản chuyển tiếp 1. Tổ chức, cá nhân đã thực hiện đánh giá phù hợp với tiêu chuẩn, quy chuẩn chuẩn kỹ thuật, công bố hợp chuẩn, công bố hợp quy trước ngày Thông tư này có hiệu lực, tiếp tục được sử dụng giấy chứng nhận hợp chuẩn, giấy chứng nhận hợp quy, dấu hợp chuẩn, dấu hợp quy đến hết thời hạn hiệu lực và không phải thực hiện thông báo lại bản thông báo công bố hợp chuẩn, đăng ký lại bản công bố hợp quy.",
+     "trang_pdf": 14,
+     "sha256_pdf": "934d698a545dc58b7283601592f65d148d8ee2e9dc43a240b1237352082c66a3",
+     "van": "4d271386294df06d08a5d35ce39efa668d9a0c48938d155ced422a6d8150fc10",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "1400/QĐ-BCT",
    "slug": "1400-qd-bct-2025",
    "ten": "Áp dụng thuế chống bán phá giá chính thức đối với một số sản phẩm kính nổi không màu có xuất xứ từ Cộng hòa In-đô-nê-xi-a và Ma-lai-xi-a",
@@ -57015,6 +57261,74 @@
      "trang_pdf": 2,
      "sha256_pdf": "d2472a791e2bc2792ffe3a4aa3b2b43c92cf4fa612f73572cf155491b61e9faf",
      "van": "deae50bcc32023bcd5e557fabeef79f18625ba105a1b56a762ca3fd54d0aed42",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "146/2016/NĐ-CP",
+   "slug": "146-2016-nd-cp",
+   "ten": "Quy định việc niêm yết giá, phụ thu ngoài giá dịch vụ vận chuyển hàng hóa công-te-nơ bằng đường biển, giá dịch vụ tại cảng biển",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2017-07-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/11/146.signed.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:146-2016-nd-cp:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh Nghị định này quy định về niêm yết giá dịch vụ vận chuyển hàng hóa công-te-nơ bằng đường biển, phụ thu ngoài giá dịch vụ vận chuyển hàng hóa công-te-nơ bằng đường biển, giá dịch vụ tại cảng biển.",
+     "trang_pdf": 1,
+     "van": "54bc5912e4c149aabf84acaa2a4667bb0be82b987283a0c6bd62886e3813dc0e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:146-2016-nd-cp:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Đồng tiền niêm yết 1. Đồng tiền niêm vết đối với giá dịch vụ vận chuyển hàng. hóa công-te-nơ bằng đường biển của doanh nghiệp thành lập tại Việt Nam là đồng Việt Nam.",
+     "trang_pdf": 1,
+     "van": "85ffb9207a5fa11e2f7a706ecb273542754b17594c3e5d791bfd79c8286ecbb6",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:146-2016-nd-cp:d:4",
+     "dieu": 4,
+     "noi_dung": "2. Phụ thu ngoài giá dich vụ vận chuyển hàng hóa công-te- nơ bằng đường biển (nếu có) là khoản tiền trả thêm cho người vận chuyển ngoài. giá dich vụ vận chuyển hàng hóa công-te-nơ bằng đường bién (sau đây viết tắt là phụ thu).",
+     "trang_pdf": 2,
+     "van": "d41f4dbae465bac4c7e6be17b5b21aa8b59e61d72dd5bf56fd278c2b44178ead",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:146-2016-nd-cp:d:5",
+     "dieu": 5,
+     "noi_dung": "Điều 5. Nội dung niêm yết giá dich vụ vận chuyển bằng đường biển, phụ thu, giá dịch vụ tại cảng biển 1. Nội dung niêm yết giá vận chuyển bằng đường biển, phụ thu: a) Điểm đi và điểm đến của tuyến vận tải;",
+     "trang_pdf": 3,
+     "van": "757e00a0f06e16993591b221247af55af7eae5e692dc5a1333bff4e04c67b76c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:146-2016-nd-cp:d:6",
+     "dieu": 6,
+     "noi_dung": "6. Các doanh nghiệp kinh doanh vận tải biển và doanh nghiệp được ủy quyên chỉ được thu các khoản giá vận chuyên băng đường biên, phụ thu đã niêm yết, không được thu thêm các khoản khác.",
+     "trang_pdf": 4,
+     "van": "d08d54c9d9718b43b0a9c47f804c39f5c5151fe9c42a8c28253f2ddc877a8110",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:146-2016-nd-cp:d:10",
+     "dieu": 10,
+     "noi_dung": "Điều 10. Hiệu lực thi hành Nghị định này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2017.",
+     "trang_pdf": 5,
+     "van": "f11395526ec9451377b139c651575dca08bad442a175b46c49592207c227a9ea",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -86404,6 +86718,100 @@
    ]
   },
   {
+   "so_hieu": "21/VBHN-BTC",
+   "slug": "21-vbhn-btc-2020",
+   "ten": "Thông tư quy định về trị giá hải quan đối với hàng hóa xuất khẩu, nhập khẩu (Văn bản hợp nhất Thông tư 39/2015/TT-BTC và Thông tư 60/2019/TT-BTC)",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2020-04-23",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2020/4/31319/31160-1-2020583-58421-vbhn-btc.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:21-vbhn-btc-2020:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng 1. Phạm vi điều chỉnh: Thông tư này quy định về trị giá hải quan đối với hàng hóa xuất khẩu, nhập khẩu. 2. Đối tượng áp dụng: Tổ chức, cá nhân xuất khẩu, nhập khẩu hàng hóa, cơ quan hải quan, công chức hải quan và các tổ chức, cá nhân khác có liên quan.",
+     "trang_pdf": 3,
+     "sha256_pdf": "fbd5043f11949d754db2001d23c8ae7817d40ac53f0facd43924b420b40b140a",
+     "van": "f8008f3bb975aed3832eef545f4e10aa3002c48c8cb9ad800359084b795f009e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:21-vbhn-btc-2020:d:5",
+     "dieu": 5,
+     "noi_dung": "a) Trị giá hải quan của hàng hóa nhập khẩu là giá thực tế phải trả tính đến cửa khẩu nhập đầu tiên được xác định bằng cách áp dụng tuần tự các phương pháp từ điểm a đến điểm e khoản 2 Điều này và dừng lại ở phương pháp xác định được trị giá hải quan;",
+     "trang_pdf": 14,
+     "sha256_pdf": "fbd5043f11949d754db2001d23c8ae7817d40ac53f0facd43924b420b40b140a",
+     "van": "a83fc7d516876c2909db05fd77b8fc203008bcb7c08f531965ee6f22cc50171e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:21-vbhn-btc-2020:d:6",
+     "dieu": 6,
+     "noi_dung": "2. Trị giá giao dịch của hàng hóa nhập khẩu là giá thực tế mà người mua đã thanh toán hay sẽ phải thanh toán cho người bán để mua và nhập khẩu hàng hóa sau khi đã được điều chỉnh theo quy định tại Điều 13, Điều 14 và Điều 15 Thông tư này.",
+     "trang_pdf": 14,
+     "sha256_pdf": "fbd5043f11949d754db2001d23c8ae7817d40ac53f0facd43924b420b40b140a",
+     "van": "cbbffa62f70c2ea10b41ae6e111310ec39713a67075e7d4774f2762207c490af",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:21-vbhn-btc-2020:d:13",
+     "dieu": 13,
+     "noi_dung": "Điều 13. Các khoản điều chỉnh cộng 1. Chỉ điều chỉnh cộng nếu đáp ứng đủ các điều kiện sau:",
+     "trang_pdf": 31,
+     "sha256_pdf": "fbd5043f11949d754db2001d23c8ae7817d40ac53f0facd43924b420b40b140a",
+     "van": "0ce71d0e98dbbcdac4aea012682e9214b790445c58a187f407e779431a6e871d",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:21-vbhn-btc-2020:d:13",
+     "dieu": 13,
+     "noi_dung": "g) Chi phí vận tải và chi phí có liên quan đến việc vận chuyển hàng hóa nhập khẩu đến cửa khẩu nhập đầu tiên, không bao gồm chi phí bốc, dỡ, xếp hàng từ phương tiện vận tải xuống cửa khẩu nhập đầu tiên.",
+     "trang_pdf": 35,
+     "sha256_pdf": "fbd5043f11949d754db2001d23c8ae7817d40ac53f0facd43924b420b40b140a",
+     "van": "f6a96b670aaa6e4759aa872ca5090a86770ccd691782099022980b96b240a5d3",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:21-vbhn-btc-2020:d:14",
+     "dieu": 14,
+     "noi_dung": "1. Phí bản quyền là khoản tiền mà người mua phải thanh toán trực tiếp hoặc thanh toán gián tiếp cho chủ thể quyền sở hữu trí tuệ, để được chuyển giao quyền sử dụng các đối tượng quyền sở hữu trí tuệ.",
+     "trang_pdf": 36,
+     "sha256_pdf": "fbd5043f11949d754db2001d23c8ae7817d40ac53f0facd43924b420b40b140a",
+     "van": "f9916814493407a75b57eae96fff9630afcc0c6b2e02756024989d1a66b0ddd9",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:21-vbhn-btc-2020:d:15",
+     "dieu": 15,
+     "noi_dung": "Điều 15. Các khoản điều chỉnh trừ 1. Chỉ được điều chỉnh trừ nếu đáp ứng đủ các điều kiện sau: a) Có số liệu khách quan, định lượng được phù hợp với các chứng từ hợp pháp liên quan và có sẵn tại thời điểm xác định trị giá; b) Đã được tính trong giá thực tế đã thanh toán hay sẽ phải thanh toán; c) Phù hợp với quy định của pháp luật về kế toán Việt Nam.",
+     "trang_pdf": 41,
+     "sha256_pdf": "fbd5043f11949d754db2001d23c8ae7817d40ac53f0facd43924b420b40b140a",
+     "van": "1ddc59f2237d9a9640fc09b9453d0880a996114ecef2ab426af76a0993e8403e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:21-vbhn-btc-2020:d:26",
+     "dieu": 26,
+     "noi_dung": "1. Thông tư này có hiệu lực thi hành kể từ ngày 01/4/2015.",
+     "trang_pdf": 59,
+     "sha256_pdf": "fbd5043f11949d754db2001d23c8ae7817d40ac53f0facd43924b420b40b140a",
+     "van": "f040ac79ad282f732432f489c630135f73aea33d848e1f3872b8b0ecf13fa19c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "211/2025/NĐ-CP",
    "slug": "211-2025-nd-cp",
    "ten": "Quy định về hoạt động mật mã dân sự và sửa đổi, bổ sung một số điều của Nghị định số 15/2020/NĐ-CP ngày 03 tháng 02 năm 2020 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực bưu chính, viễn thông, tần số vô tuyến điện, công nghệ thông tin và giao dịch điện tử được sửa đổi, bổ sung một số điều tại Nghị định số 14/2022/NĐ-CP ngày 27 tháng 01 năm 2022 của Chính phủ",
@@ -93421,6 +93829,47 @@
      "noi_dung": "Điều 5. Chánh Văn phòng Bộ, Cục trưởng Cục Phòng vệ thương mại, Thủ trưởng các đơn vị và các bên liên quan chịu trách nhiệm thi hành Quyết định này./.",
      "trang_pdf": 3,
      "van": "5b427c09a704d67ce97142bb3e6bc8527acd0fd3d491a9ed4d511fac1df55d11",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "2551/QĐ-BTC",
+   "slug": "2551-qd-btc-2026",
+   "ten": "Về việc đính chính Thông tư số 89/2026/TT-BTC ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Tài chính quy định chi tiết một số điều của Luật Quản lý thuế và Nghị định số 252/2026/NĐ-CP của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2026-09-15",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/dinh-chinh-tt-89-2026-btc.signed.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:2551-qd-btc-2026:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Đính chính lỗi kỹ thuật tại Thông tư số 89/2026/TT -BTC ngày 30 tháng 6 năm 2026",
+     "trang_pdf": 1,
+     "van": "26a951df76014ac37e7bb60bb8b57736f40634bca6e184f7da6d15162a705ec0",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:2551-qd-btc-2026:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Nội dung đính chính tại Quyết định này là một phần không tách rời của Thông tư",
+     "trang_pdf": 2,
+     "van": "3678adfeb77965750496582d1ec95f4d4233c48baa7c18838ef1cc7649c1d840",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:2551-qd-btc-2026:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Quyết định này có hiệu lực thi hành kể từ ngày ký.",
+     "trang_pdf": 2,
+     "van": "139d58de0c58171dee5ca80be5ab7495b3f2f29f4e001a75fffe3b6e21edd85a",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -142780,6 +143229,90 @@
    ]
   },
   {
+   "so_hieu": "48/2024/QH15",
+   "slug": "48-2024-qh15",
+   "ten": "Luật Thuế giá trị gia tăng",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2025-07-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat48.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:48-2024-qh15:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh Luật này quy định về đối tượng chịu thuế, đối tượng không chịu thuế, người nộp thuế, căn cứ và phương pháp tính thuế, khấu trừ và hoàn thuế giá trị gia tăng.",
+     "trang_pdf": 1,
+     "sha256_pdf": "8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569",
+     "van": "aaa70bd878c089ea6b0ee74dbcf87a4ecdff482407f11985f6a19d35c3584ba5",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2024-qh15:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Người nộp thuế 1. Tổ chức, hộ, cá nhân sản xuất, kinh doanh hàng hóa, dịch vụ chịu thuế giá trị gia tăng (sau đây gọi là cơ sở kinh doanh). 2. Tổ chức, cá nhân nhập khẩu hàng hóa chịu thuế giá trị gia tăng (sau đây gọi là người nhập khẩu).",
+     "trang_pdf": 1,
+     "sha256_pdf": "8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569",
+     "van": "5bbff0f59e96b4f6d45664de323fae2da404b1cefe16c7cc107e452bf3a4d17f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2024-qh15:d:5",
+     "dieu": 5,
+     "noi_dung": "Điều 5. Đối tượng không chịu thuế 1. Sản phẩm cây trồng, rừng trồng, chăn nuôi, thủy sản nuôi trồng, đánh bắt chưa chế biến thành các sản phẩm khác hoặc chỉ qua sơ chế thông thường của tổ chức, cá nhân tự sản xuất, đánh bắt bán ra và ở khâu nhập khẩu.",
+     "trang_pdf": 2,
+     "sha256_pdf": "8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569",
+     "van": "6e8fd04ceb4ff3f3be8cfc635fffc07d9d6053c7c5abead9abfa2695ef4a55d4",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2024-qh15:d:7",
+     "dieu": 7,
+     "noi_dung": "b) Đối với hàng hóa nhập khẩu là trị giá tính thuế nhập khẩu theo quy định của pháp luật về thuế xuất khẩu, thuế nhập khẩu cộng với thuế nhập khẩu cộng với các khoản thuế là thuế nhập khẩu bổ sung theo quy định của pháp luật (nếu có), cộng với thuế tiêu thụ đặc biệt (nếu có) và cộng với thuế bảo vệ môi trường (nếu có);",
+     "trang_pdf": 7,
+     "sha256_pdf": "8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569",
+     "van": "b9301f848c971942985c5f38e62de11ac3d9fdb99bf24edaa79a9652fbab99ea",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2024-qh15:d:9",
+     "dieu": 9,
+     "noi_dung": "Điều 9. Thuế suất 1. Mức thuế suất 0% áp dụng đối với hàng hóa, dịch vụ sau đây: a) Hàng hóa xuất khẩu bao gồm: hàng hóa từ Việt Nam bán cho tổ chức, cá nhân ở nước ngoài và được tiêu dùng ở ngoài Việt Nam;",
+     "trang_pdf": 8,
+     "sha256_pdf": "8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569",
+     "van": "c165cb1f1d9ccd37f0e7dc6e2f27d0e90459a5ab73e12c725a6a112696720f1d",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2024-qh15:d:14",
+     "dieu": 14,
+     "noi_dung": "b) Có chứng từ thanh toán không dùng tiền mặt đối với hàng hóa, dịch vụ mua vào, trừ một số trường hợp đặc thù theo quy định của Chính phủ;",
+     "trang_pdf": 15,
+     "sha256_pdf": "8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569",
+     "van": "7d540381cbb23a53b7e714643bfad82ad3614f645d0ee0f7049c513b3335abb3",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2024-qh15:d:18",
+     "dieu": 18,
+     "noi_dung": "Điều 18. Hiệu lực thi hành 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025, trừ trường hợp quy định tại khoản 2 Điều này. 2. Quy định về mức doanh thu của hộ, cá nhân sản xuất, kinh doanh thuộc đối tượng không chịu thuế tại khoản 25 Điều 5 của Luật này và Điều 17 của Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026. 3. Luật Thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật số 71/2014/QH13 và Luật số 106/2016/QH13 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành./.",
+     "trang_pdf": 19,
+     "sha256_pdf": "8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569",
+     "van": "787c5625415b9b4c12e67bda7bc4f5d3265ee487923c77e50d001b583fc84304",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "48/2026/TT-BCT",
    "slug": "48-2026-tt-bct",
    "ten": "Quy định chi tiết một số điều của Luật Quản lý ngoại thương và Nghị định số 292/2026/NĐ-CP ngày 22 tháng 7 năm 2026 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý ngoại thương",
@@ -158005,6 +158538,83 @@
    ]
   },
   {
+   "so_hieu": "60/2026/TT-BYT",
+   "slug": "60-2026-tt-byt",
+   "ten": "Ban hành danh mục và quản lý nhà nước về các chất ma túy, tiền chất được sử dụng trong lĩnh vực thiết bị y tế",
+   "tinh_trang": "CHUA_CO_HIEU_LUC",
+   "hieu_luc_tu": "2027-01-15",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/60-byt.signed.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:60-2026-tt-byt:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh 1. Thông tư này ban hành danh mục các chất ma túy và tiền chất được sử dụng trong lĩnh vực thiết bị y tế, bao gồm: a) Thiết bị y tế có chứa chất ma túy, tiền chất; b) Nguyên liệu sản xuất thiết bị y tế có chứa chất ma túy, tiền chất; c) Chất ngoại kiểm có chứa chất ma túy, tiền chất. 2. Thông tư này quy định quản lý nhà nước về các chất ma túy và tiền chất được sử dụng trong lĩnh vực thiết bị y tế trong phạm vi chức năng quản lý nhà nước của Bộ Y tế.",
+     "trang_pdf": 1,
+     "sha256_pdf": "ff40d10aaf5e86ac10e9ca7cc34e592f4268f5a7dea779e9da1c9fdf2f72e562",
+     "van": "53af871771376723b402f9eb1c8c1ab2a7acd40d72334054c189e414dc77536c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:60-2026-tt-byt:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Danh mục các chất ma túy, tiền chất được sử dụng trong lĩnh vực thiết bị y tế 1. Danh mục các chất ma túy được sử dụng trong lĩnh vực thiết bị y tế quy định tại Phụ lục I kèm theo Thông tư này.",
+     "trang_pdf": 1,
+     "sha256_pdf": "ff40d10aaf5e86ac10e9ca7cc34e592f4268f5a7dea779e9da1c9fdf2f72e562",
+     "van": "2b70d4aec69d4e9e4233d6ab60c1fd12211bce9d8126053aaa901c9d35f2c63a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:60-2026-tt-byt:d:3:k:2",
+     "dieu": 3,
+     "khoan": 2,
+     "noi_dung": "2. Danh mục các tiền chất được sử dụng trong lĩnh vực thiết bị y tế quy định tại Phụ lục II kèm theo Thông tư này.",
+     "trang_pdf": 2,
+     "sha256_pdf": "ff40d10aaf5e86ac10e9ca7cc34e592f4268f5a7dea779e9da1c9fdf2f72e562",
+     "van": "0cb0c37ab5a53292c77b09f96e74e62b7c06e71710d7d3498d5c05cc1b1cf885",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:60-2026-tt-byt:d:4:k:1",
+     "dieu": 4,
+     "khoan": 1,
+     "noi_dung": "1. Đối với thiết bị y tế có chứa chất ma túy, tiền chất: Việc quản lý sản xuất, nghiên cứu lâm sàng, lưu hành, mua bán, xuất khẩu, nhập khẩu, chuyển nhượng và quản lý, sử dụng thiết bị y tế có chứa chất ma túy, tiền chất thực hiện theo quy định tại Nghị định số 98/2021/NĐ-CP của Chính phủ về quản lý thiết bị y tế được sửa đổi, bổ sung bởi Nghị định số 07/2023/NĐ-CP, Nghị định số 96/2023/NĐ-CP, Nghị định số 04/2025/NĐ-CP và Nghị định số 148/2025/NĐ-CP của Chính phủ quy định về phân quyền, phân cấp trong lĩnh vực y tế.",
+     "trang_pdf": 2,
+     "sha256_pdf": "ff40d10aaf5e86ac10e9ca7cc34e592f4268f5a7dea779e9da1c9fdf2f72e562",
+     "van": "ff7d4665107481a222fa671ca9f59c6ab4f4a98a86fa5d3424de0eac02b6c0f0",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:60-2026-tt-byt:d:4:k:2",
+     "dieu": 4,
+     "khoan": 2,
+     "noi_dung": "2. Đối với chất ngoại kiểm có chứa chất ma túy, tiền chất và nguyên liệu sản xuất thiết bị y tế có chứa chất ma túy, tiền chất: Việc quản lý nhập khẩu, xuất khẩu, mua bán, chuyển nhượng, sử dụng chất ngoại kiểm có chứa chất ma túy, tiền chất và nguyên liệu sản xuất thiết bị y tế có chứa chất ma túy, tiền chất thực hiện theo quy định tại Nghị định số 98/2021/NĐ-CP được sửa đổi, bổ sung bởi Nghị định số 07/2023/NĐ-CP, Nghị định số 96/2023/NĐ-CP, Nghị định số 04/2025/NĐ-CP và Nghị định số 148/2025/NĐ-CP của Chính phủ quy định về phân quyền, phân cấp trong lĩnh vực y tế.",
+     "trang_pdf": 2,
+     "sha256_pdf": "ff40d10aaf5e86ac10e9ca7cc34e592f4268f5a7dea779e9da1c9fdf2f72e562",
+     "van": "89b551f18c638664c92afaf4b70dc43e8f2691079db2a78ca6e0241e1456439a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:60-2026-tt-byt:d:5",
+     "dieu": 5,
+     "noi_dung": "Điều 5. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 15 tháng 01 năm 2027 2. Trường hợp các văn bản được viện dẫn tại Thông tư này được sửa đổi, bổ sung hoặc thay thế thì áp dụng theo văn bản sửa đổi, bổ sung hoặc thay thế đó.",
+     "trang_pdf": 4,
+     "sha256_pdf": "ff40d10aaf5e86ac10e9ca7cc34e592f4268f5a7dea779e9da1c9fdf2f72e562",
+     "van": "6ab75b1c8fa52625d9aaab82ccce0bbf05778304ea37ab12a4f8e8d7f6556a43",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "61/2016/TT-BTC",
    "slug": "61-2016-tt-btc",
    "ten": "Hướng dẫn thu, nộp và quản lý khoản lợi nhuận, cổ tức được chia cho phần vốn nhà nước đầu tư tại doanh nghiệp",
@@ -162870,8 +163480,28 @@
      "noi_dung": "Điều 3 Sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đôi bỗ sung một sô điêu theo Luật sd 31/2013/QH13. 1. Bô sung khoản 3a vào sau khoản 3 Điêu 5 như sau: “3a. Phân bón; máy moc, thiết bị chuyên dùng phục vụ cho sản xuất nông nghiệp; tàu đánh bắt xa bờ; thức ăn gia súc, gia cầm và thức ăn cho vật nuôi khác;” 2. Diém b khoản 2 Điêu 8 được sửa đôi như sau: “b) Quặng đề sản xuất phân bón; thuốc phòng trừ sâu bệnh và chất kích thích tăng trưởng vật nuôi, cây trông;” 3. Bãi bỏ điểm c và điểm k khoản 2 Điều 8.",
      "sha256_pdf": "e7433e286c55a6f2e3ce00c1b1ea7226c01b40bc457f71f49ad986063d541b47",
      "van": "b7ddb16ee4b928d4860fa8bae137f8c6060fe62de91f4389f61dc6e7bab3e0fd",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_BAI_BO",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BAI_BO",
+       "van_ban_nguon": "48/2024/QH15",
+       "slug_nguon": "48-2024-qh15",
+       "slug_dich": "71-2014-qh13",
+       "id_dieu_nguon": "vb:48-2024-qh15:d:18:k:3",
+       "id_dieu_dich": "vb:71-2014-qh13:d:3",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 18,
+       "khoan_nguon": 3,
+       "khoan_dich": null,
+       "phu_luc_dich": null,
+       "tu_ngay": "2025-07-01",
+       "trang_pdf": 19,
+       "can_cu": "Điều 18 khoản 3 48/2024/QH15",
+       "trich_yeu": "Điều 18. Hiệu lực thi hành 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025, trừ trường hợp quy định tại khoản 2 Điều này. 2. Quy định về mức doanh thu của hộ, cá nhân ",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:71-2014-qh13:d:4",
@@ -173338,6 +173968,93 @@
    ]
   },
   {
+   "so_hieu": "85/2024/NĐ-CP",
+   "slug": "85-2024-nd-cp",
+   "ten": "Quy định chi tiết một số điều của Luật Giá",
+   "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+   "hieu_luc_tu": "2024-07-10",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/8/85-cp.signed.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:85-2024-nd-cp:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh Nghị định này quy định chỉ tiết một số điều của Luật Giá, bao gồm: 1. Khoản 4 Điều 17 về trình tự, thủ tục điều chỉnh Danh mục hàng hóa, dich vụ bình ôn gia.",
+     "trang_pdf": 1,
+     "van": "f0d289b96ca1cec42711fdd3a7b3a0429c208136100ad00c036cc0dcfd42a3d8",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:85-2024-nd-cp:d:9",
+     "dieu": 9,
+     "noi_dung": "Điều 9. Lập phương án giá hàng hóa, dịch vụ 1. Việc lập phương án giá đối với hàng hóa, dịch vụ do một cấp định giá được quy định như sau:",
+     "trang_pdf": 11,
+     "van": "1ca2877ba6f75eda919c141e383fd9e7338c9d8eb059059b71e16b8fcaf062a2",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:85-2024-nd-cp:d:14",
+     "dieu": 14,
+     "noi_dung": "Điều 14. Hàng hóa, dịch vụ thực hiện kê khai giá 1. Danh mục hàng hóa, dịch vụ thực hiện kê khai giá được quy định tại Phụ lục V kèm theo Nghị định này.",
+     "trang_pdf": 23,
+     "van": "407a41ef96cded3ac7e40e339a7fa180998209905790909ca78c8e5e3dbae1ea",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:85-2024-nd-cp:d:16",
+     "dieu": 16,
+     "noi_dung": "Điều 16. Cơ quan tiếp nhận và đối tượng thực hiện kê khai giá 1. Bộ, cơ quan ngang bộ, Ủy ban nhân dân cấp tỉnh phân công cơ quan chuyên môn, đơn vị chuyên môn trực thuộc theo ngành, lĩnh vực quản lý vê hàng hóa, dịch vụ, cơ quan hành chính cấp dưới tiếp nhận văn bản kê khai giá bàng hóa, dịch vụ theo quy định tại Phụ lục V kèm theo Nghị định này.",
+     "trang_pdf": 25,
+     "van": "6dc9c1eb83055da422708279cce3eeff9d04a2b35e6d8d5d62320941ffd22692",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:85-2024-nd-cp:d:19",
+     "dieu": 19,
+     "noi_dung": "Điều 19. Giá tham chiếu đối với than nhập khẩu 1. Giá tham chiếu đối với than nhập khẩu được công bồ trên cơ sở giá than nhập khâu do tô chức, cá nhân nhập khâu than về Việt Nam khai báo với cơ quan Hải quan trên tờ khai hàng hóa nhập khâu.",
+     "trang_pdf": 28,
+     "van": "471c6732dc6cfd18bfb273d2423503c8a8a0742f251b3d6fa31afa9303252b2b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:85-2024-nd-cp:d:27",
+     "dieu": 27,
+     "noi_dung": "Điều 27. Sửa đổi, bd sung, bãi bd một số điều, khoản, điểm của các Nghị định có liên quan 1. Sửa đổi, bd sung bãi bỏ một số điểm, khoản, Điều của Nghị định số 40/2017/NĐ-CP ngày 05 tháng 4 năm 2017 của Chính phủ về quản lý sản xuất, kinh doanh muối như sau:",
+     "trang_pdf": 37,
+     "van": "6010cabd4844d10a9bfb399281b5c411a159cc63b7c7b844809cdc4755d3062d",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:85-2024-nd-cp:d:30",
+     "dieu": 30,
+     "noi_dung": "Điều 30. Hiệu lực thi hành 1. Nghị định này có hiệu lực thi hành ké từ ngày ký ban hành.",
+     "trang_pdf": 44,
+     "van": "ff6290c17ddfc456e7988692b0d38b85dc2632b48163d9b043f8830427785b58",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:85-2024-nd-cp:d:30:k:2",
+     "dieu": 30,
+     "khoan": 2,
+     "noi_dung": "2. Kể từ ngày Nghị định này có hiệu lực thi hành, Nghị định số 177/2013/NĐ-CP",
+     "trang_pdf": 45,
+     "van": "18bc55cbd5762c64ac78bc9f4da950b08160394f673e9728a5bf1bcb7d2cb4e7",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "85/2026/TT-BTC",
    "slug": "85-2026-tt-btc",
    "ten": "Quy định về phân loại hàng hoá, phân tích để phân loại hàng hoá xuất khẩu, nhập khẩu",
@@ -176390,6 +177107,181 @@
      "van": "87a6a152e189e445d39fb0c2314728710cac85e89ee5d40ca4647cdf67d3e1a4",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "89/2026/TT-BTC",
+   "slug": "89-2026-tt-btc",
+   "ten": "Quy định chi tiết một số điều của Luật Quản lý thuế và Nghị định số 252/2026/NĐ-CP của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2026-07-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/89-btc.signed.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:89-2026-tt-btc:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh",
+     "trang_pdf": 1,
+     "van": "1546822a3c16355554bf80570b4053096016bcdf49926cf1a5246608fa6f845f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:89-2026-tt-btc:d:2:k:1",
+     "dieu": 2,
+     "khoan": 1,
+     "noi_dung": "1. Người nộp thuế, cơ quan thuế theo quy định tại Điều 2 Luật Quản lý thuế, Điều 2 Nghị định số 252/2026/NĐ-CP.",
+     "trang_pdf": 2,
+     "van": "2ec85ed4d927f8072c8b86eea4b6e2772ca8214330eb2227d6e63537e32efabd",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:89-2026-tt-btc:d:30",
+     "dieu": 30,
+     "noi_dung": "Điều 30. Khai thuế giá trị gia tăng, thuế thu nhập doanh nghiệp đối với nhà thầu nước ngoài, nhà thầu phụ nước ngoài",
+     "trang_pdf": 72,
+     "van": "990cef229aaf19a256d32daeda026c32910dc159d1797b5d40379977e41b53b5",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:89-2026-tt-btc:d:30:k:3:dm:a",
+     "dieu": 30,
+     "khoan": 3,
+     "diem": "a",
+     "noi_dung": "a) Nhà thầu nước ngoài, nhà thầu phụ nước ngoài trực tiếp thực hiện khai thuế giá trị gia tăng theo phương pháp khấu trừ, thuế thu nhập doanh nghiệp theo tỷ lệ % trên doanh thu tính thuế nộp hồ sơ khai thuế, hồ sơ khai quyết toán thuế cho cơ quan thuế quản lý trực tiếp bên Việt Nam;",
+     "trang_pdf": 74,
+     "van": "0c76bae778b24345037ec65b5aee9d921a9fb628c320849bc4099c6c1b52c066",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:89-2026-tt-btc:d:31:k:1:dm:a",
+     "dieu": 31,
+     "khoan": 1,
+     "diem": "a",
+     "noi_dung": "a) Nhà cung cấp nước ngoài kê khai trực tiếp với cơ quan thuế hoặc thông qua đơn vị nhận ủy quyền.",
+     "trang_pdf": 74,
+     "van": "86314405cad46a77f548a07948432db16da7a21767647256bc567f1aa8f1c55c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:89-2026-tt-btc:d:78:k:1",
+     "dieu": 78,
+     "khoan": 1,
+     "noi_dung": "1. Để được xét miễn, giảm thuế theo Hiệp định thuế, nhà thầu nước ngoài hoặc bên Việt Nam ký kết hợp đồng hoặc chỉ trả thu nhập cho nhà thầu nước ngoài",
+     "trang_pdf": 153,
+     "van": "2965ef476d412fa9718e76f8b2736e4c0ef04dd99d7d4aa979f7ffec03894150",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:89-2026-tt-btc:d:91:k:1",
+     "dieu": 91,
+     "khoan": 1,
+     "noi_dung": "1. Cơ quan thuế tiếp nhận hồ sơ xác định nghĩa vụ tài chính điện tử của người nộp thuế",
+     "trang_pdf": 186,
+     "van": "1f3a7d5a0128a60d60e3b343abb64e04d59efd117277fd284e08340720c81a31",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:89-2026-tt-btc:d:99:k:1",
+     "dieu": 99,
+     "khoan": 1,
+     "noi_dung": "1. Thông tư này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026.",
+     "trang_pdf": 197,
+     "van": "4302402de3b4cfe1dd91b067c3976be7ef6d57f2041ffb8925642b5f2aec6df9",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "2551/QĐ-BTC",
+       "slug_nguon": "2551-qd-btc-2026",
+       "slug_dich": "89-2026-tt-btc",
+       "id_dieu_nguon": "vb:2551-qd-btc-2026:d:1",
+       "id_dieu_dich": "vb:89-2026-tt-btc:d:99",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 1,
+       "khoan_nguon": null,
+       "khoan_dich": "5",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-09-15",
+       "trang_pdf": 1,
+       "can_cu": "Điều 1 2551/QĐ-BTC",
+       "trich_yeu": "Điều 1. Đính chính lỗi kỹ thuật tại Thông tư số 89/2026/TT -BTC ngày 30 tháng 6 năm 2026",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
+     "id": "vb:89-2026-tt-btc:d:99:k:3:dm:b",
+     "dieu": 99,
+     "khoan": 3,
+     "diem": "b",
+     "noi_dung": "b) Thông tư số 103/2014/TT-BTC ngày 06 tháng 8 năm 2014 của Bộ trưởng Bộ Tài chính",
+     "trang_pdf": 197,
+     "van": "5d36c38e0d570359414867ac79979d4679211eaf2cde643092a33f1d4fa77fc5",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "2551/QĐ-BTC",
+       "slug_nguon": "2551-qd-btc-2026",
+       "slug_dich": "89-2026-tt-btc",
+       "id_dieu_nguon": "vb:2551-qd-btc-2026:d:1",
+       "id_dieu_dich": "vb:89-2026-tt-btc:d:99",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 1,
+       "khoan_nguon": null,
+       "khoan_dich": "5",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-09-15",
+       "trang_pdf": 1,
+       "can_cu": "Điều 1 2551/QĐ-BTC",
+       "trich_yeu": "Điều 1. Đính chính lỗi kỹ thuật tại Thông tư số 89/2026/TT -BTC ngày 30 tháng 6 năm 2026",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
+    },
+    {
+     "id": "vb:89-2026-tt-btc:d:99:k:6",
+     "dieu": 99,
+     "khoan": 6,
+     "noi_dung": "6. Trường hợp các văn bản quy phạm pháp luật quy định viện dẫn tại Thông tư này được sửa đổi, bổ sung hoặc thay thê thì thực hiện theo văn ban sửa đôi, bỗ sung hoặc thay thế đó.",
+     "trang_pdf": 199,
+     "van": "291a695613677079a9572cd03b2e33aabcb6ff3f4c2d91e3a929ac7388b908d2",
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "2551/QĐ-BTC",
+       "slug_nguon": "2551-qd-btc-2026",
+       "slug_dich": "89-2026-tt-btc",
+       "id_dieu_nguon": "vb:2551-qd-btc-2026:d:1",
+       "id_dieu_dich": "vb:89-2026-tt-btc:d:99",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 1,
+       "khoan_nguon": null,
+       "khoan_dich": "5",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-09-15",
+       "trang_pdf": 1,
+       "can_cu": "Điều 1 2551/QĐ-BTC",
+       "trich_yeu": "Điều 1. Đính chính lỗi kỹ thuật tại Thông tư số 89/2026/TT -BTC ngày 30 tháng 6 năm 2026",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     }
    ]
   },

@@ -1,0 +1,32 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 1237/TCHQ-TXNK
+so_hieu_khac:
+  - 1237/2018/TCHQ-TXNK
+  - 1237/TCHQ-TXNK/2018
+loai: CONG_VAN
+ten: V/v kiểm tra các khoản phí CIC, phí D/O, phí vệ sinh container
+co_quan: TCHQ
+ngay_ban_hanh: '2018-03-08'
+tinh_trang: CHUA_XAC_MINH
+nhanh:
+  - hai-quan/tri-gia
+  - hai-quan/so-tay-nghiep-vu
+nguon:
+  - url: https://www.customs.gov.vn/index.jsp?pageId=3&id=76505&cid=1294
+    truy_cap: '2026-12-05'
+xac_minh:
+  muc: CHUA_XAC_MINH
+  pham_vi: 'Đã kiểm tra mục văn bản id=76505 trên Cổng TTĐT Hải quan (customs.gov.vn, công văn số 1237/TCHQ-TXNK ngày 08-03-2018). Tuy nhiên tệp đính kèm được trỏ tại id=76505 (3508-thi nghiep vu HQ.tif) qua đối chiếu hình ảnh trực tiếp thực chất là Công văn số 3508/TCHQ-HĐNVKHQ ngày 11-07-2012 về thi tuyển công chức/nghiệp vụ hải quan (gắn nhầm tệp trên Cổng Hải quan). Chưa tải được toàn văn bản scan/PDF đúng của 1237/TCHQ-TXNK từ nguồn bậc A nên giữ nguyên xac_minh.muc: CHUA_XAC_MINH, hieu_luc_da_doi_chieu: false và không ghi toan_van hay dieu_khoan.'
+  hieu_luc_da_doi_chieu: false
+  ngay: '2026-12-05'
+  boi: antigravity@ozvietnam
+  chan:
+    ma: THIEU_PDF_A
+    ngay: '2026-12-05'
+    viec_tiep: 'Mục id=76505 trên customs.gov.vn mang số hiệu 1237/TCHQ-TXNK ngày 08-03-2018 nhưng tệp đính kèm 3508-thi nghiep vu HQ.tif bị gắn nhầm văn bản khác (3508/TCHQ-HĐNVKHQ năm 2012). Cần tìm lại bản scan gốc đúng của 1237/TCHQ-TXNK trên customs.gov.vn hoặc mof.gov.vn trước khi xác minh toàn văn và hiệu lực.'
+ghi_chu: Công văn ngày 08/03/2018 liên quan rà soát các khoản phí CIC, phí D/O, phí vệ sinh container trong trị giá hải quan; hiện chờ bản gốc đúng từ nguồn bậc A (đối chiếu cách khai báo trên VNACCS tại Công văn 1586/TXNK-TGHQ và 2135/TXNK-TGHQ).
+tu_khoa:
+  - phi-cic
+  - phi-do
+  - ve-sinh-container
+  - tri-gia-hai-quan
