@@ -7,13 +7,13 @@
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-05).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "thong_ke": {
-  "tong_thuc_the": 3938,
-  "tong_diem_neo_dieu_khoan": 5520,
-  "so_dieu_khoan_nguon_a_da_quet": 14936,
+  "tong_thuc_the": 3940,
+  "tong_diem_neo_dieu_khoan": 5522,
+  "so_dieu_khoan_nguon_a_da_quet": 14946,
   "theo_nhom": {
    "LOAI_HINH_HAI_QUAN": 40,
    "QUY_CHUAN_TIEU_CHUAN": 67,
-   "CHUNG_TU_BIEU_MAU": 964,
+   "CHUNG_TU_BIEU_MAU": 966,
    "THU_TUC_CHUYEN_NGANH": 27,
    "THOI_HAN_LUAT_DINH": 1531,
    "CO_QUAN_THAM_QUYEN": 27,
@@ -56445,6 +56445,54 @@
    "van": "66582909a61d49a0b7d931ea0e97933aa4b46c01cca4d1d1d58edeba2ee9d8df"
   },
   {
+   "id": "ct:mau-so:180-2024-nd-cp:01",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 01",
+   "ten": "Mẫu số 01 (180/2024/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 01",
+    "Mẫu số 01 180/2024/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "180/2024/nđ-cp",
+    "ct:mau-so:180-2024-nd-cp:01",
+    "mau-so:180-2024-nd-cp:01",
+    "mẫu số 01",
+    "mẫu số 01 (180/2024/nđ-cp)",
+    "mẫu số 01 180/2024/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "180/2024/nd-cp",
+    "ct:mau-so:180-2024-nd-cp:01",
+    "mau so 01",
+    "mau so 01 (180/2024/nd-cp)",
+    "mau so 01 180/2024/nd-cp",
+    "mau-so:180-2024-nd-cp:01"
+   ],
+   "van_ban_can_cu": [
+    "180/2024/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:180-2024-nd-cp:d:1:k:6",
+     "so_hieu": "180/2024/NĐ-CP",
+     "vi_tri": [
+      119,
+      128
+     ],
+     "khop_nguyen_van": "Mẫu số 01",
+     "van_tay": "43e32c380bb94dcee85ea9f7f099e54c003f79347b4064dde71269be1c441748"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "01",
+    "so_hieu_van_ban": "180/2024/NĐ-CP"
+   },
+   "van": "66ac12f5fcd3dff35ca60e33666c1aaff9b4db4dac275ef28d55d0edbc9b171b"
+  },
+  {
    "id": "ct:mau-so:1828-qd-chq-2026:01",
    "nhom": "CHUNG_TU_BIEU_MAU",
    "lop_du_lieu": "RUT_TU_LUAT",
@@ -77003,6 +77051,54 @@
     "so_hieu_van_ban": "71/2025/TT-BXD"
    },
    "van": "cc8deaca1edb0e88149d807f98f28eb63e68ee317155e35ddb414f815bfa19a1"
+  },
+  {
+   "id": "ct:mau-so:72-2024-nd-cp:01",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 01",
+   "ten": "Mẫu số 01 (72/2024/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 01",
+    "Mẫu số 01 72/2024/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "72/2024/nđ-cp",
+    "ct:mau-so:72-2024-nd-cp:01",
+    "mau-so:72-2024-nd-cp:01",
+    "mẫu số 01",
+    "mẫu số 01 (72/2024/nđ-cp)",
+    "mẫu số 01 72/2024/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "72/2024/nd-cp",
+    "ct:mau-so:72-2024-nd-cp:01",
+    "mau so 01",
+    "mau so 01 (72/2024/nd-cp)",
+    "mau so 01 72/2024/nd-cp",
+    "mau-so:72-2024-nd-cp:01"
+   ],
+   "van_ban_can_cu": [
+    "72/2024/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:72-2024-nd-cp:d:1:k:6",
+     "so_hieu": "72/2024/NĐ-CP",
+     "vi_tri": [
+      119,
+      128
+     ],
+     "khop_nguyen_van": "Mẫu số 01",
+     "van_tay": "43e32c380bb94dcee85ea9f7f099e54c003f79347b4064dde71269be1c441748"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "01",
+    "so_hieu_van_ban": "72/2024/NĐ-CP"
+   },
+   "van": "01aa67889945b1c89729ec88a28479170119c0b29b3cac1a0080f3c7d7df0e05"
   },
   {
    "id": "ct:mau-so:80-2018-nd-cp:01",

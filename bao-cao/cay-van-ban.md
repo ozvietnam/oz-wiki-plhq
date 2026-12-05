@@ -1,6 +1,6 @@
 # Cây văn bản pháp luật XNK — 2026-12-05
 
-3409 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3412 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -511,7 +511,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 
 ### Thuế GTGT, TTĐB, BVMT ở khâu nhập khẩu (gồm giảm GTGT) `thue/thue-noi-dia-khau-nk`
 
-49 văn bản, 40 chưa hết hiệu lực.
+51 văn bản, 40 chưa hết hiệu lực.
 
 - 🟢 [421/2026/NĐ-CP](../registry/van-ban/421-2026-nd-cp.yaml) — Thay thế Phụ lục II ban hành kèm theo Nghị định số 181/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ quy định chi tiết thi hành một số điều của Luật Thuế giá trị gia tăng được sửa đổi, bổ sung bởi Nghị định số 359/2025/NĐ-CP và Nghị định số 144/2026/NĐ-CP
 - 🟢 [353/NQ-CP](../registry/van-ban/353-nq-cp-2026.yaml) — Phiên họp Chính phủ thường kỳ tháng 10 năm 2026
@@ -531,7 +531,9 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [787/TCHQ-TXNK](../registry/van-ban/787-tchq-txnk-2025.yaml) — Về việc cập nhật nghĩa vụ thuế theo Quyết định số 01/2025/QĐ-TTg ngày 03/01/2025 của Thủ tướng Chính phủ
 - 🟢 [1813/BTC-TCHQ](../registry/van-ban/1813-btc-tchq-2025.yaml) — Về việc thực hiện Quyết định số 01/2025/QĐ-TTg ngày 03/01/2025 của Thủ tướng Chính phủ
 - 🟢 [01/2025/QĐ-TTg](../registry/van-ban/01-2025-qd-ttg.yaml) — Bãi bỏ toàn bộ Quyết định số 78/2010/QĐ-TTg ngày 30 tháng 11 năm 2010 của Thủ tướng Chính phủ về mức giá trị hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh được miễn thuế
+- ⚫ [180/2024/NĐ-CP](../registry/van-ban/180-2024-nd-cp.yaml) — Quy định chính sách giảm thuế giá trị gia tăng theo Nghị quyết số 174/2024/QH15 ngày 30 tháng 11 năm 2024 của Quốc hội _(hết hiệu lực 2025-06-30)_
 - 🟢 [48/2024/QH15](../registry/van-ban/48-2024-qh15.yaml) — Luật Thuế giá trị gia tăng
+- ⚫ [72/2024/NĐ-CP](../registry/van-ban/72-2024-nd-cp.yaml) — Quy định chính sách giảm thuế giá trị gia tăng theo Nghị quyết số 142/2024/QH15 ngày 29 tháng 6 năm 2024 của Quốc hội _(hết hiệu lực 2024-12-31)_
 - 🟢 [3037/TB-TCHQ/2024](../registry/van-ban/3037-tb-tchq-2024.yaml) — V/v Thuế GTGT hóa chất cơ bản và sản phẩm hóa chất (Công ty Cổ phần Stromann)
 - 🟢 [2255/TB-TCHQ/2024](../registry/van-ban/2255-tb-tchq-2024.yaml) — V/v Thuế GTGT theo Nghị định số 94/2023/NĐ-CP (Công ty TNHH Artron Việt Nam)
 - 🟢 [1879/TB-TCHQ/2024](../registry/van-ban/1879-tb-tchq-2024.yaml) — V/v Vướng mắc thuế nhập khẩu chà là sấy dẻo (Công ty TNHH Hạt Dinh Dưỡng)
@@ -3043,13 +3045,14 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 
 ### Phân loại, phân tích để phân loại, xác định trước mã số `phan-loai-hs/quy-trinh-phan-loai`
 
-19 văn bản, 5 chưa hết hiệu lực.
+20 văn bản, 6 chưa hết hiệu lực.
 
 - 🟢 [85/2026/TT-BTC](../registry/van-ban/85-2026-tt-btc.yaml) — Quy định về phân loại hàng hoá, phân tích để phân loại hàng hoá xuất khẩu, nhập khẩu
 - 🟢 [117/QĐ-CHQ](../registry/van-ban/117-qd-chq-2026.yaml) — Ban hành Quy trình Xác định trước mã số; Kiểm tra tên hàng, mô tả hàng hóa, mã số, mức thuế, đơn vị tính của hàng hóa xuất khẩu, nhập khẩu trong thông quan; Thống nhất công tác phân loại hàng hóa, áp dụng mức thuế đối với hàng hóa xuất khẩu, nhập khẩu
 - 🟢 [2169/QĐ-CHQ](../registry/van-ban/2169-qd-chq-2025.yaml) — Ban hành Quy trình phân tích phân loại hàng hoá xuất khẩu, nhập khẩu và kiểm tra, đánh giá tiêu chí kỹ thuật của hàng hoá bằng máy móc, trang thiết bị tại cơ quan Kiểm định hải quan
 - 🟢 [3894/TCHQ-GSQL](../registry/van-ban/3894-tchq-gsql-2024.yaml) — Về việc doanh nghiệp nội địa bán hàng hóa cho doanh nghiệp chế xuất
 - 🟢 [3044/TCHQ-TXNK](../registry/van-ban/3044-tchq-txnk-2024.yaml) — Về việc mã số HS mặt hàng màng cuộn
+- 🟢 [185/GSQL-GQ4](../registry/van-ban/185-gsql-gq4-2024.yaml) — V/v vướng mắc C/O mẫu E
 - ⚫ [2166/QĐ-TCHQ](../registry/van-ban/2166-qd-tchq-2021.yaml) — Ban hành Quy trình Phân tích để phân loại hàng hoá xuất khẩu, nhập khẩu _(hết hiệu lực 2026-02-01)_
 - ⚫ [17/2021/TT-BTC](../registry/van-ban/17-2021-tt-btc.yaml) — Sửa đổi, bổ sung một số điều của Thông tư 14/2015/TT-BTC _(hết hiệu lực 2026-09-15)_
 - ⚫ [1921/QĐ-TCHQ](../registry/van-ban/1921-qd-tchq-2018.yaml) — Về việc ban hành Quy trình phân loại hàng hóa, áp dụng mức thuế đối với hàng hóa xuất khẩu nhập khẩu _(hết hiệu lực 2026-02-01)_
@@ -3096,7 +3099,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 
 ### Quy tắc xuất xứ, chứng nhận và kiểm tra xuất xứ `xuat-xu-fta/quy-tac-xuat-xu`
 
-48 văn bản, 40 chưa hết hiệu lực.
+49 văn bản, 41 chưa hết hiệu lực.
 
 - 🔵 [1828/QĐ-CHQ](../registry/van-ban/1828-qd-chq-2026.yaml) — Về việc ban hành Quy trình kiểm tra xuất xứ hàng hóa xuất khẩu, nhập khẩu sau khi hàng hóa đã được thông quan
 - 🟢 [384/2026/NĐ-CP](../registry/van-ban/384-2026-nd-cp.yaml) — Quy định xác định xuất xứ Việt Nam đối với hàng hóa sản xuất và lưu thông trong nước
@@ -3112,6 +3115,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [11/2024/TT-BCT](../registry/van-ban/11-2024-tt-bct.yaml) — Quy định Quy tắc xuất xứ hàng hóa trong Hiệp định thương mại tự do giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Nhà nước I-xra-en
 - 🟢 [08/2024/TT-BCT](../registry/van-ban/08-2024-tt-bct.yaml) — Sửa đổi, bổ sung một số Thông tư của Bộ trưởng Bộ Công Thương trong lĩnh vực xuất nhập khẩu
 - 🟡 [04/VBHN-BCT](../registry/van-ban/04-vbhn-bct-2024.yaml) — Hợp nhất Thông tư quy định thực hiện Quy tắc xuất xứ trong Hiệp định Thành lập khu vực thương mại tự do ASEAN - Úc - Niu di-lân
+- 🟢 [185/GSQL-GQ4](../registry/van-ban/185-gsql-gq4-2024.yaml) — V/v vướng mắc C/O mẫu E
 - 🟡 [02/2024/TT-BCT](../registry/van-ban/02-2024-tt-bct.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 31/2015/TT-BCT ngày 24 tháng 9 năm 2015 của Bộ trưởng Bộ Công Thương quy định thực hiện Quy tắc xuất xứ trong Hiệp định Thành lập khu vực thương mại tự do ASEAN - Úc - Niu Di-lân
 - 🟢 [33/2023/TT-BTC](../registry/van-ban/33-2023-tt-btc.yaml) — Quy định về xác định xuất xứ hàng hoá xuất khẩu, nhập khẩu
 - 🟢 [37/2022/TT-BCT](../registry/van-ban/37-2022-tt-bct.yaml) — Quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Đối tác kinh tế toàn diện ASEAN - Nhật Bản

@@ -10,8 +10,8 @@
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "canh_bao_tang_nhap": "Tầng TOM_TAT_NHAP được trích tự động bởi LLM (da_soat: false) — CHỈ dùng để định vị điều khoản, KHÔNG trích dẫn nguyên văn hay làm căn cứ pháp lý; chỉ dùng NGUYEN_VAN_NGUON_A để trích dẫn căn cứ.",
  "thong_ke": {
-  "so_van_ban_nguon_a": 645,
-  "so_dieu_khoan_nguon_a": 14936,
+  "so_van_ban_nguon_a": 647,
+  "so_dieu_khoan_nguon_a": 14946,
   "so_van_ban_tom_tat_nhap": 88,
   "so_dieu_khoan_tom_tat_nhap": 3684,
   "so_tep_doc_hieu": 91,
@@ -82026,6 +82026,75 @@
      "trang_pdf": 2,
      "sha256_pdf": "5bf64cb59de2be45aae5321dce2114591ba680b78bd0ae57be86b120f1592965",
      "van": "62ff19969fd1dfdeae664a16a750a210939c27949c604a7a11a2cd66a5dfc50d",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "180/2024/NĐ-CP",
+   "slug": "180-2024-nd-cp",
+   "ten": "Quy định chính sách giảm thuế giá trị gia tăng theo Nghị quyết số 174/2024/QH15 ngày 30 tháng 11 năm 2024 của Quốc hội",
+   "tinh_trang": "HET_HIEU_LUC",
+   "hieu_luc_tu": "2025-01-01",
+   "het_hieu_luc_tu": "2025-06-30",
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-180-2024-nd-cp-43749.htm",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:180-2024-nd-cp:d:1:k:1",
+     "dieu": 1,
+     "khoan": 1,
+     "noi_dung": "1. Giảm thuế giá trị gia tăng đối với các nhóm hàng hóa, dịch vụ đang áp dụng mức thuế suất 10%, trừ nhóm hàng hóa, dịch vụ sau: a) Viễn thông, hoạt động tài chính, ngân hàng, chứng khoán, bảo hiểm, kinh doanh bất động sản, kim loại và sản phẩm từ kim loại đúc sẵn, sản phẩm khai khoáng (không kể khai thác than), than cốc, dầu mỏ tinh chế, sản phẩm hoá chất. Chi tiết tại Phụ lục I ban hành kèm theo Nghị định này. b) Sản phẩm hàng hóa và dịch vụ chịu thuế tiêu thụ đặc biệt. Chi tiết tại Phụ lục II ban hành kèm theo Nghị định này. c) Công nghệ thông tin theo pháp luật về công nghệ thông tin. Chi tiết tại Phụ lục III ban hành kèm theo Nghị định này. d) Việc giảm thuế giá trị gia tăng cho từng loại hàng hóa, dịch vụ quy định tại khoản 1 Điều này được áp dụng thống nhất tại các khâu nhập khẩu, sản xuất, gia công, kinh doanh thương mại. Đối với mặt hàng than khai thác bán ra (bao gồm cả trường hợp than khai thác sau đó qua sàng tuyển, phân loại theo quy trình khép kín mới bán ra) thuộc đối tượng giảm thuế giá trị gia tăng. Mặt hàng than thuộc Phụ lục I ban hành kèm theo Nghị định này, tại các khâu khác ngoài khâu khai thác bán ra không được giảm thuế giá trị gia tăng. Các tổng công ty, tập đoàn kinh tế thực hiện quy trình khép kín mới bán ra cũng thuộc đối tượng giảm thuế giá trị gia tăng đối với mặt hàng than khai thác bán ra. Trường hợp hàng hóa, dịch vụ nêu tại các Phụ lục I, II và III ban hành kèm theo Nghị định này thuộc đối tượng không chịu thuế giá trị gia tăng hoặc đối tượng chịu thuế giá trị gia tăng 5% theo quy định của Luật Thuế giá trị gia tăng thì thực hiện theo quy định của Luật Thuế giá trị gia tăng và không được giảm thuế giá trị gia tăng.",
+     "trang_pdf": 1,
+     "sha256_pdf": "8f6346b8ef96d9748e9f319a02ba04990271362aac721b7340130b1e7638edcc",
+     "van": "ea7c0cdb748c24223f0ff43ce2561614af23553ad0e1ee02d39e701163acbe09",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:180-2024-nd-cp:d:1:k:2",
+     "dieu": 1,
+     "khoan": 2,
+     "noi_dung": "2. Mức giảm thuế giá trị gia tăng a) Cơ sở kinh doanh tính thuế giá trị gia tăng theo phương pháp khấu trừ được áp dụng mức thuế suất thuế giá trị gia tăng 8% đối với hàng hóa, dịch vụ quy định tại khoản 1 Điều này. b) Cơ sở kinh doanh (bao gồm cả hộ kinh doanh, cá nhân kinh doanh) tính thuế giá trị gia tăng theo phương pháp tỷ lệ % trên doanh thu được giảm 20% mức tỷ lệ % để tính thuế giá trị gia tăng khi thực hiện xuất hóa đơn đối với hàng hóa, dịch vụ được giảm thuế giá trị gia tăng quy định tại khoản 1 Điều này.",
+     "trang_pdf": 2,
+     "sha256_pdf": "8f6346b8ef96d9748e9f319a02ba04990271362aac721b7340130b1e7638edcc",
+     "van": "532833ba754db3dda95efd297baeb23fef1f8cce7978f07ab973b5114649bb16",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:180-2024-nd-cp:d:1:k:6",
+     "dieu": 1,
+     "khoan": 6,
+     "noi_dung": "6. Cơ sở kinh doanh quy định tại Điều này thực hiện kê khai các hàng hóa, dịch vụ được giảm thuế giá trị gia tăng theo Mẫu số 01 tại Phụ lục IV ban hành kèm theo Nghị định này cùng với Tờ khai thuế giá trị gia tăng.",
+     "trang_pdf": 3,
+     "sha256_pdf": "8f6346b8ef96d9748e9f319a02ba04990271362aac721b7340130b1e7638edcc",
+     "van": "17f0af16573bb15c6e9b28d978edb2dc0d4df8de14e828edb2ee9085f4e7a042",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:180-2024-nd-cp:d:2:k:1",
+     "dieu": 2,
+     "khoan": 1,
+     "noi_dung": "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2025 đến hết ngày 30 tháng 6 năm 2025.",
+     "trang_pdf": 3,
+     "sha256_pdf": "8f6346b8ef96d9748e9f319a02ba04990271362aac721b7340130b1e7638edcc",
+     "van": "4469ae0f68cf3ff8cc381769f473998f7e82f841c1f761e6aee1426050ba5726",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:180-2024-nd-cp:d:2:k:3",
+     "dieu": 2,
+     "khoan": 3,
+     "noi_dung": "3. Trong quá trình thực hiện nếu phát sinh vướng mắc giao Bộ Tài chính hướng dẫn, giải quyết. 4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các doanh nghiệp, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+     "trang_pdf": 4,
+     "sha256_pdf": "8f6346b8ef96d9748e9f319a02ba04990271362aac721b7340130b1e7638edcc",
+     "van": "a5c27573e2e4bb7d3f06eb0afa61c31162354858640e7efa17dbdea68224536d",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -165282,6 +165351,75 @@
      "noi_dung": "Điều 3. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành từ ngày 25tháng 9 năm 2018. 2. Trong quá trình thực hiện, nếu có khó khăn, vướng mắc, dé nghị các đơn vị, tô chức và cá nhân có liên quan phản ánh kịp thời về Bộ Tài chính dé nghiên cứu sửa đổi, bỗ sung cho phù hợp./ Ee ,",
      "trang_pdf": 2,
      "van": "e667f0feba88032022c3697759ef72195c66d982899b15c1f19fae5611b420fc",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "72/2024/NĐ-CP",
+   "slug": "72-2024-nd-cp",
+   "ten": "Quy định chính sách giảm thuế giá trị gia tăng theo Nghị quyết số 142/2024/QH15 ngày 29 tháng 6 năm 2024 của Quốc hội",
+   "tinh_trang": "HET_HIEU_LUC",
+   "hieu_luc_tu": "2024-07-01",
+   "het_hieu_luc_tu": "2024-12-31",
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-72-2024-nd-cp-42157.htm",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:72-2024-nd-cp:d:1:k:1",
+     "dieu": 1,
+     "khoan": 1,
+     "noi_dung": "1. Giảm thuế giá trị gia tăng đối với các nhóm hàng hóa, dịch vụ đang áp dụng mức thuế suất 10%, trừ nhóm hàng hóa, dịch vụ sau: a) Viễn thông, hoạt động tài chính, ngân hàng, chứng khoán, bảo hiểm, kinh doanh bất động sản, kim loại và sản phẩm từ kim loại đúc sẵn, sản phẩm khai khoáng (không kể khai thác than), than cốc, dầu mỏ tinh chế, sản phẩm hóa chất. Chi tiết tại Phụ lục I ban hành kèm theo Nghị định này. b) Sản phẩm hàng hóa và dịch vụ chịu thuế tiêu thụ đặc biệt. Chi tiết tại Phụ lục II ban hành kèm theo Nghị định này. c) Công nghệ thông tin theo pháp luật về công nghệ thông tin. Chi tiết tại Phụ lục III ban hành kèm theo Nghị định này. d) Việc giảm thuế giá trị gia tăng cho từng loại hàng hóa, dịch vụ quy định tại khoản 1 Điều này được áp dụng thống nhất tại các khâu nhập khẩu, sản xuất, gia công, kinh doanh thương mại. Đối với mặt hàng than khai thác bán ra (bao gồm cả trường hợp than khai thác sau đó qua sàng tuyển, phân loại theo quy trình khép kín mới bán ra) thuộc đối tượng giảm thuế giá trị gia tăng. Mặt hàng than thuộc Phụ lục I ban hành kèm theo Nghị định này, tại các khâu khác ngoài khâu khai thác bán ra không được giảm thuế giá trị gia tăng. Các tổng công ty, tập đoàn kinh tế thực hiện quy trình khép kín mới bán ra cũng thuộc đối tượng giảm thuế giá trị gia tăng đối với mặt hàng than khai thác bán ra. Trường hợp hàng hóa, dịch vụ nêu tại các Phụ lục I, II và III ban hành kèm theo Nghị định này thuộc đối tượng không chịu thuế giá trị gia tăng hoặc đối tượng chịu thuế giá trị gia tăng 5% theo quy định của Luật Thuế giá trị gia tăng thì thực hiện theo quy định của Luật Thuế giá trị gia tăng và không được giảm thuế giá trị gia tăng.",
+     "trang_pdf": 1,
+     "sha256_pdf": "919534dffc7ec7826a7dd3119fd3470d75534fb8dd8440bee3575cc1cb4743a3",
+     "van": "20735197de61ad19bdf216d2d7823074437e66d1ffdca43a35b1068b983fd8e6",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:72-2024-nd-cp:d:1:k:2",
+     "dieu": 1,
+     "khoan": 2,
+     "noi_dung": "2. Mức giảm thuế giá trị gia tăng a) Cơ sở kinh doanh tính thuế giá trị gia tăng theo phương pháp khấu trừ được áp dụng mức thuế suất thuế giá trị gia tăng 8% đối với hàng hóa, dịch vụ quy định tại khoản 1 Điều này. b) Cơ sở kinh doanh (bao gồm cả hộ kinh doanh, cá nhân kinh doanh) tính thuế giá trị gia tăng theo phương pháp tỷ lệ % trên doanh thu được giảm 20% mức tỷ lệ % để tính thuế giá trị gia tăng khi thực hiện xuất hóa đơn đối với hàng hóa, dịch vụ được giảm thuế giá trị gia tăng quy định tại khoản 1 Điều này.",
+     "trang_pdf": 2,
+     "sha256_pdf": "919534dffc7ec7826a7dd3119fd3470d75534fb8dd8440bee3575cc1cb4743a3",
+     "van": "532833ba754db3dda95efd297baeb23fef1f8cce7978f07ab973b5114649bb16",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:72-2024-nd-cp:d:1:k:6",
+     "dieu": 1,
+     "khoan": 6,
+     "noi_dung": "6. Cơ sở kinh doanh quy định tại Điều này thực hiện kê khai các hàng hóa, dịch vụ được giảm thuế giá trị gia tăng theo Mẫu số 01 tại Phụ lục IV ban hành kèm theo Nghị định này cùng với Tờ khai thuế giá trị gia tăng.",
+     "trang_pdf": 3,
+     "sha256_pdf": "919534dffc7ec7826a7dd3119fd3470d75534fb8dd8440bee3575cc1cb4743a3",
+     "van": "17f0af16573bb15c6e9b28d978edb2dc0d4df8de14e828edb2ee9085f4e7a042",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:72-2024-nd-cp:d:2:k:1",
+     "dieu": 2,
+     "khoan": 1,
+     "noi_dung": "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2024 đến hết ngày 31 tháng 12 năm 2024.",
+     "trang_pdf": 3,
+     "sha256_pdf": "919534dffc7ec7826a7dd3119fd3470d75534fb8dd8440bee3575cc1cb4743a3",
+     "van": "75eae3309e8513ecac4add58ba8ab9cd384b102f3e0fe13e185ef52e7a46ad62",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:72-2024-nd-cp:d:2:k:3",
+     "dieu": 2,
+     "khoan": 3,
+     "noi_dung": "3. Trong quá trình thực hiện nếu phát sinh vướng mắc giao Bộ Tài chính hướng dẫn, giải quyết. 4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các doanh nghiệp, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+     "trang_pdf": 4,
+     "sha256_pdf": "919534dffc7ec7826a7dd3119fd3470d75534fb8dd8440bee3575cc1cb4743a3",
+     "van": "85fe7b9845ae8928f7892aabb2c96d6f94d1ed21ff46a1e61d59f5b4ffb02a13",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }

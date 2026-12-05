@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-05).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 775,
+ "tong": 778,
  "trang": [
   {
    "slug": "dong-bo-quan-diem-phan-loai",
@@ -25408,6 +25408,37 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "180-2024-nd-cp",
+   "duong_dan": "wiki/sources/180-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 180/2024/NĐ-CP — Giảm thuế GTGT 10% xuống 8% theo NQ 174-2024-qh15 (đã hết hiệu lực 30/06/2025)",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "thue-gtgt",
+    "giam-thue",
+    "vat-8",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "180/2024/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2025-01-01",
+     "het_hieu_luc_tu": "2025-06-30",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-180-2024-nd-cp-43749.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "181-2025-nd-cp",
    "duong_dan": "wiki/sources/181-2025-nd-cp.md",
    "loai_trang": "sources",
@@ -25738,6 +25769,60 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=99988&cid=1294"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "185-gsql-gq4-2024",
+   "duong_dan": "wiki/sources/185-gsql-gq4-2024.md",
+   "loai_trang": "sources",
+   "tieu_de": "185/GSQL-GQ4 — Hướng dẫn vướng mắc C/O mẫu E (khác biệt mã HS với TBPTPL theo TT 33/2023/TT-BTC)",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "cong-van",
+    "tchq",
+    "gsql",
+    "co-mau-e",
+    "acfta",
+    "xuat-xu-fta",
+    "phan-loai-hs",
+    "nguon-b",
+    "con-hieu-luc"
+   ],
+   "confidence": "medium",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "33/2023/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-07-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=208028&pageid=27160"
+    },
+    {
+     "so_hieu": "12/2019/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-09-12",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/-thong-tu-quy-dinh-quy-tac-xuat-xu-hang-hoa-trong-hiep-dinh-3.html"
+    },
+    {
+     "so_hieu": "124/2026/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-08-22",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-124-2026-tt-btc-470346.htm"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -47084,6 +47169,37 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=195281"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "72-2024-nd-cp",
+   "duong_dan": "wiki/sources/72-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 72/2024/NĐ-CP — Giảm thuế GTGT 10% xuống 8% theo NQ 142-2024-qh15 (đã hết hiệu lực 31/12/2024)",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "thue-gtgt",
+    "giam-thue",
+    "vat-8",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "72/2024/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2024-07-01",
+     "het_hieu_luc_tu": "2024-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-72-2024-nd-cp-42157.htm"
     }
    ],
    "canh_bao_hieu_luc": false

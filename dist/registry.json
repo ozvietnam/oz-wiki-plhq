@@ -3,7 +3,7 @@
   "luoc_do_phien_ban": "1.7.0",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
-  "tong": 3409,
+  "tong": 3412,
   "van_ban": [
     {
       "id": "vb:01-2009-tt-bkhcn",
@@ -24220,7 +24220,15 @@
       "slug": "12-2019-tt-bct",
       "van": "003ec34517549db12561c496e3d7dda4bc76758bd242d94b59189af1f0602b39",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "185/GSQL-GQ4",
+            "quan_he": "huong_dan",
+            "so_hieu": "12/2019/TT-BCT"
+          }
+        ]
+      }
     },
     {
       "id": "vb:12-2020-tt-bnnptnt",
@@ -51857,6 +51865,94 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:180-2024-nd-cp",
+      "so_hieu": "180/2024/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định chính sách giảm thuế giá trị gia tăng theo Nghị quyết số 174/2024/QH15 ngày 30 tháng 11 năm 2024 của Quốc hội",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2024-12-31",
+      "hieu_luc_tu": "2025-01-01",
+      "het_hieu_luc_tu": "2025-06-30",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "thue/thue-noi-dia-khau-nk"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-180-2024-nd-cp-43749.htm",
+          "truy_cap": "2026-12-05"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/12/43749/54042-1-202587-88180-2024-nd-cp.pdf",
+          "truy_cap": "2026-12-05"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/12/43749/54046-1-202589-90180-2024-nd-cp.pdf",
+          "truy_cap": "2026-12-05"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=212248",
+          "truy_cap": "2026-12-05"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/180-2024-nd-cp.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn nguồn bậc A từ PDF Công báo số 87 + 88 ngày 16-01-2025 có lớp chữ (raw/download/congbaocdn.chinhphu.vn/180-2024-nd-cp.pdf, 64 trang PDF, SHA-256 8f6346b8ef96d9748e9f319a02ba04990271362aac721b7340130b1e7638edcc), kèm Công báo số 89 + 90 (phần tiếp Phụ lục II–IV) và thẻ Cổng Chính phủ vanban.chinhphu.vn (docid=212248): Phó Thủ tướng Hồ Đức Phớc ký ban hành ngày 31-12-2024 quy định chính sách giảm thuế GTGT từ 10% xuống 8% (và giảm 20% mức tỷ lệ % trên doanh thu) theo Nghị quyết số 174/2024/QH15 ngày 30-11-2024 của Quốc hội (trừ các nhóm hàng hóa, dịch vụ tại Phụ lục I, II, III). Khoản 1 Điều 2 quy định hiệu lực thi hành từ ngày 01-01-2025 đến hết ngày 30-06-2025; đã HET_HIEU_LUC theo thời hạn (chu kỳ tiếp theo từ 01-07-2025 do Nghị định 174/2025/NĐ-CP đảm nhiệm).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-05",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "khoan": 1,
+            "noi_dung": "1. Giảm thuế giá trị gia tăng đối với các nhóm hàng hóa, dịch vụ đang áp dụng mức thuế suất 10%, trừ nhóm hàng hóa, dịch vụ sau: a) Viễn thông, hoạt động tài chính, ngân hàng, chứng khoán, bảo hiểm, kinh doanh bất động sản, kim loại và sản phẩm từ kim loại đúc sẵn, sản phẩm khai khoáng (không kể khai thác than), than cốc, dầu mỏ tinh chế, sản phẩm hoá chất. Chi tiết tại Phụ lục I ban hành kèm theo Nghị định này. b) Sản phẩm hàng hóa và dịch vụ chịu thuế tiêu thụ đặc biệt. Chi tiết tại Phụ lục II ban hành kèm theo Nghị định này. c) Công nghệ thông tin theo pháp luật về công nghệ thông tin. Chi tiết tại Phụ lục III ban hành kèm theo Nghị định này. d) Việc giảm thuế giá trị gia tăng cho từng loại hàng hóa, dịch vụ quy định tại khoản 1 Điều này được áp dụng thống nhất tại các khâu nhập khẩu, sản xuất, gia công, kinh doanh thương mại. Đối với mặt hàng than khai thác bán ra (bao gồm cả trường hợp than khai thác sau đó qua sàng tuyển, phân loại theo quy trình khép kín mới bán ra) thuộc đối tượng giảm thuế giá trị gia tăng. Mặt hàng than thuộc Phụ lục I ban hành kèm theo Nghị định này, tại các khâu khác ngoài khâu khai thác bán ra không được giảm thuế giá trị gia tăng. Các tổng công ty, tập đoàn kinh tế thực hiện quy trình khép kín mới bán ra cũng thuộc đối tượng giảm thuế giá trị gia tăng đối với mặt hàng than khai thác bán ra. Trường hợp hàng hóa, dịch vụ nêu tại các Phụ lục I, II và III ban hành kèm theo Nghị định này thuộc đối tượng không chịu thuế giá trị gia tăng hoặc đối tượng chịu thuế giá trị gia tăng 5% theo quy định của Luật Thuế giá trị gia tăng thì thực hiện theo quy định của Luật Thuế giá trị gia tăng và không được giảm thuế giá trị gia tăng.",
+            "trang_pdf": 1,
+            "sha256_pdf": "8f6346b8ef96d9748e9f319a02ba04990271362aac721b7340130b1e7638edcc"
+          },
+          {
+            "dieu": 1,
+            "khoan": 2,
+            "noi_dung": "2. Mức giảm thuế giá trị gia tăng a) Cơ sở kinh doanh tính thuế giá trị gia tăng theo phương pháp khấu trừ được áp dụng mức thuế suất thuế giá trị gia tăng 8% đối với hàng hóa, dịch vụ quy định tại khoản 1 Điều này. b) Cơ sở kinh doanh (bao gồm cả hộ kinh doanh, cá nhân kinh doanh) tính thuế giá trị gia tăng theo phương pháp tỷ lệ % trên doanh thu được giảm 20% mức tỷ lệ % để tính thuế giá trị gia tăng khi thực hiện xuất hóa đơn đối với hàng hóa, dịch vụ được giảm thuế giá trị gia tăng quy định tại khoản 1 Điều này.",
+            "trang_pdf": 2,
+            "sha256_pdf": "8f6346b8ef96d9748e9f319a02ba04990271362aac721b7340130b1e7638edcc"
+          },
+          {
+            "dieu": 1,
+            "khoan": 6,
+            "noi_dung": "6. Cơ sở kinh doanh quy định tại Điều này thực hiện kê khai các hàng hóa, dịch vụ được giảm thuế giá trị gia tăng theo Mẫu số 01 tại Phụ lục IV ban hành kèm theo Nghị định này cùng với Tờ khai thuế giá trị gia tăng.",
+            "trang_pdf": 3,
+            "sha256_pdf": "8f6346b8ef96d9748e9f319a02ba04990271362aac721b7340130b1e7638edcc"
+          },
+          {
+            "dieu": 2,
+            "khoan": 1,
+            "noi_dung": "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2025 đến hết ngày 30 tháng 6 năm 2025.",
+            "trang_pdf": 3,
+            "sha256_pdf": "8f6346b8ef96d9748e9f319a02ba04990271362aac721b7340130b1e7638edcc"
+          },
+          {
+            "dieu": 2,
+            "khoan": 3,
+            "noi_dung": "3. Trong quá trình thực hiện nếu phát sinh vướng mắc giao Bộ Tài chính hướng dẫn, giải quyết. 4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các doanh nghiệp, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+            "trang_pdf": 4,
+            "sha256_pdf": "8f6346b8ef96d9748e9f319a02ba04990271362aac721b7340130b1e7638edcc"
+          }
+        ]
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#911). Đã hết hiệu lực từ 30-06-2025 (hết thời hạn áp dụng cuối ngày 30-06-2025 theo khoản 1 Điều 2); dùng đối chiếu lịch sử tờ khai nhập khẩu giai đoạn 01-01-2025 đến 30-06-2025 (tiếp nối Nghị định 72/2024/NĐ-CP và được tiếp nối bởi Nghị định 174/2025/NĐ-CP). Căn cứ gốc Nghị quyết 174/2024/QH15 chưa mở mục riêng trong registry/van-ban/ nên chưa gắn vào quan_he.",
+      "tu_khoa": [
+        "thue-gtgt",
+        "vat-8",
+        "giam-thue",
+        "het-hieu-luc"
+      ],
+      "slug": "180-2024-nd-cp",
+      "van": "5b679ae560391e5249caacc7e0552250f9c9f5646fc591a09a1b10feaabd4142",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:180-tb-tchq-2021",
       "so_hieu": "180/TB-TCHQ/2021",
       "loai": "THONG_BAO",
@@ -54355,6 +54451,72 @@
       "slug": "1849-tb-tchq-2020",
       "van": "c43284802b770fa2f90846d46b86d8a318f957aabc2c2f772acb7a59c68650ec",
       "bac_nguon_cao_nhat": "C",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:185-gsql-gq4-2024",
+      "so_hieu": "185/GSQL-GQ4",
+      "so_hieu_khac": [
+        "185/GSQL-GQ4/2024",
+        "185/2024/GSQL-GQ4"
+      ],
+      "loai": "CONG_VAN",
+      "ten": "V/v vướng mắc C/O mẫu E",
+      "co_quan": "TCHQ",
+      "ngay_ban_hanh": "2024-02-07",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "xuat-xu-fta/quy-tac-xuat-xu",
+        "phan-loai-hs/quy-trinh-phan-loai"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "33/2023/TT-BTC",
+          "12/2019/TT-BCT"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vbpl.ts24.com.vn/support/solutions/articles/16000183248-c%C3%B4ng-v%C4%83n-185-gsql-gq4-ng%C3%A0y-07-02-2024-v%C6%B0%E1%BB%9Bng-m%E1%BA%AFc-c-o-m%E1%BA%ABu-e",
+          "truy_cap": "2026-12-05"
+        },
+        {
+          "url": "https://luatvietnam.vn/xuat-nhap-khau/cong-van-185-gsql-gq4-2024-ve-vuong-mac-c-o-mau-e-305923-d6.html",
+          "truy_cap": "2026-12-05"
+        },
+        {
+          "url": "https://thuvienphapluat.vn/cong-van/Xuat-nhap-khau/Cong-van-185-GSQL-GQ4-2024-vuong-mac-C-O-mau-E-603159.aspx",
+          "truy_cap": "2026-12-05"
+        },
+        {
+          "url": "https://hethongphapluat.com/cong-van-185-gsql-gq4-nam-2024-vuong-mac-c-o-mau-e-do-cuc-giam-sat-quan-ly-ve-hai-quan-ban-hanh.html",
+          "truy_cap": "2026-12-05"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_B",
+        "pham_vi": "Công văn số 185/GSQL-GQ4 ngày 07-02-2024 của Cục Giám sát quản lý về Hải quan (Tổng cục Hải quan, Phó Cục trưởng Đào Duy Tám ký) trả lời Cục Hải quan TP. Hồ Chí Minh (theo công văn 303/HQTPHCM-GSQL ngày 02-02-2024) về vướng mắc khác biệt mã số HS giữa C/O mẫu E (số tham chiếu E236798618260028, E236798618260026, E236798618260027, mã HS 5407.61, tiêu chí xuất xứ PE) và Thông báo kết quả phân tích phân loại (mã HS 5801.36 và 5903.90, tiêu chí chung RVC 40% theo điểm 1(a) Điều 7 Thông tư 12/2019/TT-BCT): căn cứ khoản 2 Điều 16 Thông tư 33/2023/TT-BTC ngày 31-05-2023 của Bộ Tài chính, trường hợp tiêu chí xuất xứ khai báo trên chứng từ chứng nhận xuất xứ là PE hoặc RVC 100% thì sự khác biệt mã số hàng hóa không ảnh hưởng đến tính hợp lệ của C/O (trừ trường hợp mã số hàng hóa trên tờ khai phải đạt WO), cơ quan hải quan chấp nhận C/O nếu không có nghi ngờ nào khác. Đã kiểm chứng chéo nội dung qua nguồn bậc B (vbpl.ts24.com.vn bài 16000183248, luatvietnam.vn mã 305923-d6) và hethongphapluat.com; trang thuvienphapluat.vn (603159) chặn Cloudflare (HTTP 403). Đã rà soát toàn bộ kho dữ liệu crawl từ customs.gov.vn (LV305/310/313/320/441 năm 2024), cổng customs.gov.vn, files.customs.gov.vn, vanban.chinhphu.vn, congbao.chinhphu.vn, vbpl.vn và phapluat.gov.vn ngày 05-12-2026 nhưng chưa có tệp PDF công khai bậc A.",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-05",
+        "boi": "antigravity@ozvietnam",
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-05",
+          "viec_tiep": "Công văn giải đáp nghiệp vụ của Cục GSQL (Tổng cục Hải quan) gửi Cục Hải quan TP. Hồ Chí Minh ngày 07-02-2024: chưa đăng tải tệp PDF bậc A trên customs.gov.vn, files.customs.gov.vn, vbpl.vn hay chinhphu.vn; giữ trung thực mức NGUON_B cho tới khi tìm được bản PDF ký gốc trên cổng bậc A."
+        }
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#902 — khách tra 3 lần). Tiền lệ quan trọng xử lý khác biệt mã HS giữa C/O mẫu E (tiêu chí PE / RVC 100%) và Thông báo kết quả phân tích phân loại theo khoản 2 Điều 16 Thông tư 33/2023/TT-BTC và điểm 1(a) Điều 7 Thông tư 12/2019/TT-BCT.",
+      "tu_khoa": [
+        "co-mau-e",
+        "acfta",
+        "lech-ma-hs",
+        "tbptpl",
+        "pe",
+        "rvc-40"
+      ],
+      "slug": "185-gsql-gq4-2024",
+      "van": "368c352bf8b0df506da4fed5743f34b43ac2b98393994283eca57b0e3920c78b",
+      "bac_nguon_cao_nhat": "B",
       "quan_he_nguoc": {}
     },
     {
@@ -100026,6 +100188,11 @@
         "duoc_huong_dan_boi": [
           {
             "tu": "1828/QĐ-CHQ",
+            "quan_he": "huong_dan",
+            "so_hieu": "33/2023/TT-BTC"
+          },
+          {
+            "tu": "185/GSQL-GQ4",
             "quan_he": "huong_dan",
             "so_hieu": "33/2023/TT-BTC"
           },
@@ -157162,6 +157329,98 @@
       "ghi_chu": "Đáp ứng issue [miss] #417 (72/2018/TT-BTC). Lưu ý: văn bản thống kê ngành Dự trữ quốc gia, không phải quy định thủ tục/thuế XNK trực tiếp.",
       "slug": "72-2018-tt-btc",
       "van": "872b1e7c1489f5ef83fd8124f0edf802d46a951a4343f5aa496293f39769adbc",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:72-2024-nd-cp",
+      "so_hieu": "72/2024/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định chính sách giảm thuế giá trị gia tăng theo Nghị quyết số 142/2024/QH15 ngày 29 tháng 6 năm 2024 của Quốc hội",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2024-06-30",
+      "hieu_luc_tu": "2024-07-01",
+      "het_hieu_luc_tu": "2024-12-31",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "thue/thue-noi-dia-khau-nk"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-72-2024-nd-cp-42157.htm",
+          "truy_cap": "2026-12-05"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/6/42157/50670-1-2024785-78672-2024-nd-cp.pdf",
+          "truy_cap": "2026-12-05"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/6/42157/50683-1-2024787-78872-2024-nd-cp.pdf",
+          "truy_cap": "2026-12-05"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=210526",
+          "truy_cap": "2026-12-05"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/7/72-cp.signed.pdf",
+          "truy_cap": "2026-12-05"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/72-2024-nd-cp.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn nguồn bậc A từ PDF Công báo số 785 + 786 ngày 13-07-2024 có lớp chữ (raw/download/congbaocdn.chinhphu.vn/72-2024-nd-cp.pdf, 95 trang PDF, SHA-256 919534dffc7ec7826a7dd3119fd3470d75534fb8dd8440bee3575cc1cb4743a3), kèm Công báo số 787 + 788 (phần tiếp Phụ lục I–IV) và bản PDF ký số vanban.chinhphu.vn (docid=210526, 72-cp.signed.pdf): Phó Thủ tướng Lê Minh Khái ký ban hành ngày 30-06-2024 quy định chính sách giảm thuế GTGT từ 10% xuống 8% (và giảm 20% mức tỷ lệ % trên doanh thu) theo Nghị quyết số 142/2024/QH15 ngày 29-06-2024 của Quốc hội (trừ các nhóm hàng hóa, dịch vụ tại Phụ lục I, II, III). Khoản 1 Điều 2 quy định hiệu lực thi hành từ ngày 01-07-2024 đến hết ngày 31-12-2024; đã HET_HIEU_LUC theo thời hạn (chu kỳ tiếp theo từ 01-01-2025 do Nghị định 180/2024/NĐ-CP đảm nhiệm).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-05",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "khoan": 1,
+            "noi_dung": "1. Giảm thuế giá trị gia tăng đối với các nhóm hàng hóa, dịch vụ đang áp dụng mức thuế suất 10%, trừ nhóm hàng hóa, dịch vụ sau: a) Viễn thông, hoạt động tài chính, ngân hàng, chứng khoán, bảo hiểm, kinh doanh bất động sản, kim loại và sản phẩm từ kim loại đúc sẵn, sản phẩm khai khoáng (không kể khai thác than), than cốc, dầu mỏ tinh chế, sản phẩm hóa chất. Chi tiết tại Phụ lục I ban hành kèm theo Nghị định này. b) Sản phẩm hàng hóa và dịch vụ chịu thuế tiêu thụ đặc biệt. Chi tiết tại Phụ lục II ban hành kèm theo Nghị định này. c) Công nghệ thông tin theo pháp luật về công nghệ thông tin. Chi tiết tại Phụ lục III ban hành kèm theo Nghị định này. d) Việc giảm thuế giá trị gia tăng cho từng loại hàng hóa, dịch vụ quy định tại khoản 1 Điều này được áp dụng thống nhất tại các khâu nhập khẩu, sản xuất, gia công, kinh doanh thương mại. Đối với mặt hàng than khai thác bán ra (bao gồm cả trường hợp than khai thác sau đó qua sàng tuyển, phân loại theo quy trình khép kín mới bán ra) thuộc đối tượng giảm thuế giá trị gia tăng. Mặt hàng than thuộc Phụ lục I ban hành kèm theo Nghị định này, tại các khâu khác ngoài khâu khai thác bán ra không được giảm thuế giá trị gia tăng. Các tổng công ty, tập đoàn kinh tế thực hiện quy trình khép kín mới bán ra cũng thuộc đối tượng giảm thuế giá trị gia tăng đối với mặt hàng than khai thác bán ra. Trường hợp hàng hóa, dịch vụ nêu tại các Phụ lục I, II và III ban hành kèm theo Nghị định này thuộc đối tượng không chịu thuế giá trị gia tăng hoặc đối tượng chịu thuế giá trị gia tăng 5% theo quy định của Luật Thuế giá trị gia tăng thì thực hiện theo quy định của Luật Thuế giá trị gia tăng và không được giảm thuế giá trị gia tăng.",
+            "trang_pdf": 1,
+            "sha256_pdf": "919534dffc7ec7826a7dd3119fd3470d75534fb8dd8440bee3575cc1cb4743a3"
+          },
+          {
+            "dieu": 1,
+            "khoan": 2,
+            "noi_dung": "2. Mức giảm thuế giá trị gia tăng a) Cơ sở kinh doanh tính thuế giá trị gia tăng theo phương pháp khấu trừ được áp dụng mức thuế suất thuế giá trị gia tăng 8% đối với hàng hóa, dịch vụ quy định tại khoản 1 Điều này. b) Cơ sở kinh doanh (bao gồm cả hộ kinh doanh, cá nhân kinh doanh) tính thuế giá trị gia tăng theo phương pháp tỷ lệ % trên doanh thu được giảm 20% mức tỷ lệ % để tính thuế giá trị gia tăng khi thực hiện xuất hóa đơn đối với hàng hóa, dịch vụ được giảm thuế giá trị gia tăng quy định tại khoản 1 Điều này.",
+            "trang_pdf": 2,
+            "sha256_pdf": "919534dffc7ec7826a7dd3119fd3470d75534fb8dd8440bee3575cc1cb4743a3"
+          },
+          {
+            "dieu": 1,
+            "khoan": 6,
+            "noi_dung": "6. Cơ sở kinh doanh quy định tại Điều này thực hiện kê khai các hàng hóa, dịch vụ được giảm thuế giá trị gia tăng theo Mẫu số 01 tại Phụ lục IV ban hành kèm theo Nghị định này cùng với Tờ khai thuế giá trị gia tăng.",
+            "trang_pdf": 3,
+            "sha256_pdf": "919534dffc7ec7826a7dd3119fd3470d75534fb8dd8440bee3575cc1cb4743a3"
+          },
+          {
+            "dieu": 2,
+            "khoan": 1,
+            "noi_dung": "1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2024 đến hết ngày 31 tháng 12 năm 2024.",
+            "trang_pdf": 3,
+            "sha256_pdf": "919534dffc7ec7826a7dd3119fd3470d75534fb8dd8440bee3575cc1cb4743a3"
+          },
+          {
+            "dieu": 2,
+            "khoan": 3,
+            "noi_dung": "3. Trong quá trình thực hiện nếu phát sinh vướng mắc giao Bộ Tài chính hướng dẫn, giải quyết. 4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các doanh nghiệp, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.",
+            "trang_pdf": 4,
+            "sha256_pdf": "919534dffc7ec7826a7dd3119fd3470d75534fb8dd8440bee3575cc1cb4743a3"
+          }
+        ]
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#916). Đã hết hiệu lực từ 31-12-2024 (hết thời hạn áp dụng cuối ngày 31-12-2024 theo khoản 1 Điều 2); dùng đối chiếu lịch sử tờ khai nhập khẩu giai đoạn 01-07-2024 đến 31-12-2024. Lưu ý phân biệt với Nghị định khác ban hành cùng ngày 30-06-2024 không thuộc phạm vi thuế/XNK. Căn cứ gốc Nghị quyết 142/2024/QH15 chưa mở mục riêng trong registry/van-ban/ nên chưa gắn vào quan_he.",
+      "tu_khoa": [
+        "thue-gtgt",
+        "vat-8",
+        "giam-thue",
+        "het-hieu-luc"
+      ],
+      "slug": "72-2024-nd-cp",
+      "van": "b029428d6c1fee06777c77255b70c2597d368e090e82c64e3a562164eb17872f",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },

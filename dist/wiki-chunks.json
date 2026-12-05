@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-05).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 6715,
+ "tong": 6733,
  "chunks": [
   {
    "chunk_id": "dong-bo-quan-diem-phan-loai#1",
@@ -102035,6 +102035,148 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "180-2024-nd-cp#1",
+   "slug": "180-2024-nd-cp",
+   "duong_dan": "wiki/sources/180-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 180/2024/NĐ-CP — Giảm thuế GTGT 10% xuống 8% theo NQ 174-2024-qh15 (đã hết hiệu lực 30/06/2025)",
+   "muc": "Summary",
+   "noi_dung": "**Nghị định số `180/2024/NĐ-CP`** do Phó Thủ tướng Chính phủ Hồ Đức Phớc ký ban hành ngày **31/12/2024**, có hiệu lực thi hành từ ngày **01/01/2025 đến hết ngày 30/06/2025** (khoản 1 Điều 2), quy định chính sách giảm thuế giá trị gia tăng (`GTGT`) từ `10%` xuống `8%` theo Nghị quyết `174-2024-qh15` ngày `30/11/2024` của Quốc hội (tại Kỳ họp thứ 8, Quốc hội khóa XV).\n\nVăn bản gồm **2 Điều** và **4 Phụ lục** (`Phụ lục I, II, III, IV`), kế tiếp [[sources/72-2024-nd-cp]] để kéo dài chính sách giảm thuế GTGT thêm 6 tháng đầu năm 2025. Hiện **đã hết hiệu lực (`HET_HIEU_LUC`)** do hết thời hạn áp dụng cuối ngày **30/06/2025**; dùng để tra cứu, đối chiếu lịch sử tờ khai nhập khẩu và hóa đơn phát sinh trong giai đoạn `01/01/2025` – `30/06/2025`.\n\n> [!WARNING] Đã hết hiệu lực từ 30/06/2025\n> Nghị định `180/2024/NĐ-CP` chỉ có hiệu lực từ **01/01/2025 đến hết 30/06/2025** (khoản 1 Điều 2). Giai đoạn hiện hành từ **01/07/2025 đến 31/12/2026** áp dụng theo [[sources/174-2025-nd-cp]] và [[sources/204-2025-qh15]] (lưu ý từ `01/07/2025`, [[sources/174-2025-nd-cp]] điều chỉnh phạm vi loại trừ còn 2 phụ lục danh mục hàng hóa/dịch vụ).",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "thue-gtgt",
+    "giam-thue",
+    "vat-8",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "180/2024/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2025-01-01",
+     "het_hieu_luc_tu": "2025-06-30",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-180-2024-nd-cp-43749.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "180-2024-nd-cp#2",
+   "slug": "180-2024-nd-cp",
+   "duong_dan": "wiki/sources/180-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 180/2024/NĐ-CP — Giảm thuế GTGT 10% xuống 8% theo NQ 174-2024-qh15 (đã hết hiệu lực 30/06/2025)",
+   "muc": "Tình trạng hiệu lực",
+   "noi_dung": "| Mốc | Sự kiện |\n|---|---|\n| `30/11/2024` | Quốc hội khóa XV ban hành Nghị quyết `174-2024-qh15` (Kỳ họp thứ 8) |\n| `31/12/2024` | Chính phủ ban hành Nghị định `180/2024/NĐ-CP` (Phó Thủ tướng Hồ Đức Phớc ký) |\n| `01/01/2025` | **Có hiệu lực thi hành** (khoản 1 Điều 2, nối tiếp [[sources/72-2024-nd-cp]]) |\n| `30/06/2025` | **Hết hiệu lực** (hết thời hạn áp dụng cuối ngày `30/06/2025`; từ `01/07/2025` áp dụng [[sources/174-2025-nd-cp]]) |",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "thue-gtgt",
+    "giam-thue",
+    "vat-8",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "180/2024/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2025-01-01",
+     "het_hieu_luc_tu": "2025-06-30",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-180-2024-nd-cp-43749.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "180-2024-nd-cp#3",
+   "slug": "180-2024-nd-cp",
+   "duong_dan": "wiki/sources/180-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 180/2024/NĐ-CP — Giảm thuế GTGT 10% xuống 8% theo NQ 174-2024-qh15 (đã hết hiệu lực 30/06/2025)",
+   "muc": "Nội dung chính (trích đối chiếu Công báo số 87 + 88)",
+   "noi_dung": "- **Phạm vi giảm thuế (khoản 1 Điều 1):** Giảm thuế `GTGT` đối với các nhóm hàng hóa, dịch vụ đang áp dụng mức thuế suất `10%`, trừ các nhóm sau:\n  - **Phụ lục I** *(điểm a)*: Viễn thông, hoạt động tài chính, ngân hàng, chứng khoán, bảo hiểm, kinh doanh bất động sản, kim loại và sản phẩm từ kim loại đúc sẵn, sản phẩm khai khoáng (không kể khai thác than), than cốc, dầu mỏ tinh chế, sản phẩm hóa chất.\n  - **Phụ lục II** *(điểm b)*: Sản phẩm hàng hóa và dịch vụ chịu thuế tiêu thụ đặc biệt.\n  - **Phụ lục III** *(điểm c)*: Công nghệ thông tin theo pháp luật về công nghệ thông tin.\n  - **Điểm d khoản 1 Điều 1:** Áp dụng thống nhất tại các khâu **nhập khẩu, sản xuất, gia công, kinh doanh thương mại**; mặt hàng than khai thác bán ra (kể cả qua sàng tuyển, phân loại theo quy trình khép kín mới bán ra) được giảm thuế, còn than tại khâu khác ngoài khai thác bán ra không được giảm. Hàng hóa, dịch vụ thuộc Phụ lục I, II, III thuộc diện không chịu thuế hoặc chịu `5%` không được giảm.\n- **Mức giảm thuế (khoản 2 Điều 1):**\n  - Cơ sở kinh doanh tính thuế theo phương pháp **khấu trừ**: áp dụng thuế suất **`8%`** (ghi `\"8%\"` trên hóa đơn GTGT).\n  - Cơ sở kinh doanh (gồm hộ, cá nhân kinh doanh) tính theo phương pháp **tỷ lệ % trên doanh thu**: giảm **`20%`** mức tỷ lệ % để tính thuế GTGT.\n- **Kê khai (khoản 6 Điều 1):** Kê khai theo **Mẫu số 01 tại Phụ lục IV** cùng Tờ khai thuế GTGT.\n- **Điều khoản thi hành (Điều 2):** Hiệu lực từ `01/01/2025` đến hết `30/06/2025`; giao Bộ Tài chính hướng dẫn, giải quyết vướng mắc phát sinh.",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "thue-gtgt",
+    "giam-thue",
+    "vat-8",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "180-2024-nd-cp#4",
+   "slug": "180-2024-nd-cp",
+   "duong_dan": "wiki/sources/180-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 180/2024/NĐ-CP — Giảm thuế GTGT 10% xuống 8% theo NQ 174-2024-qh15 (đã hết hiệu lực 30/06/2025)",
+   "muc": "Nguồn gốc & Kiểm chứng",
+   "noi_dung": "- **Toàn văn Công báo (có lớp chữ):** `raw/download/congbaocdn.chinhphu.vn/180-2024-nd-cp.pdf` (Công báo số `87 + 88` ngày `16/01/2025`, `64` trang PDF, `1,197,149` bytes, SHA-256 `8f6346b8ef96d9748e9f319a02ba04990271362aac721b7340130b1e7638edcc`), phần tiếp Phụ lục II–IV tại Công báo số `89 + 90`, kèm thẻ văn bản `vanban.chinhphu.vn` (`docid=212248`).\n- Đã đối chiếu khớp `5/5` mục `xac_minh.dieu_khoan` trong `registry/van-ban/180-2024-nd-cp.yaml`.\n- Nghị quyết gốc `174-2024-qh15` chưa lập mục riêng trong `registry/van-ban/` nên viết dưới dạng slug để tránh cảnh báo `WIKI_NHAC_CHUA_DANG_KY`.",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "thue-gtgt",
+    "giam-thue",
+    "vat-8",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "180-2024-nd-cp#5",
+   "slug": "180-2024-nd-cp",
+   "duong_dan": "wiki/sources/180-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 180/2024/NĐ-CP — Giảm thuế GTGT 10% xuống 8% theo NQ 174-2024-qh15 (đã hết hiệu lực 30/06/2025)",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/thue-gtgt-hang-nhap-khau]]\n- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[concepts/doc-tinh-trang-hieu-luc]]",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "thue-gtgt",
+    "giam-thue",
+    "vat-8",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "180-2024-nd-cp#6",
+   "slug": "180-2024-nd-cp",
+   "duong_dan": "wiki/sources/180-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 180/2024/NĐ-CP — Giảm thuế GTGT 10% xuống 8% theo NQ 174-2024-qh15 (đã hết hiệu lực 30/06/2025)",
+   "muc": "Related sources",
+   "noi_dung": "- [[sources/72-2024-nd-cp]] — Nghị định giảm thuế GTGT giai đoạn trước `01/07/2024` – `31/12/2024` (đã hết hiệu lực)\n- [[sources/174-2025-nd-cp]] — Nghị định giảm thuế GTGT giai đoạn `01/07/2025` – `31/12/2026` theo [[sources/204-2025-qh15]]\n- [[sources/181-2025-nd-cp]] — Nghị định quy định chi tiết Luật Thuế GTGT 2024",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "thue-gtgt",
+    "giam-thue",
+    "vat-8",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "181-2025-nd-cp#1",
    "slug": "181-2025-nd-cp",
    "duong_dan": "wiki/sources/181-2025-nd-cp.md",
@@ -103161,6 +103303,208 @@
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "185-gsql-gq4-2024#1",
+   "slug": "185-gsql-gq4-2024",
+   "duong_dan": "wiki/sources/185-gsql-gq4-2024.md",
+   "loai_trang": "sources",
+   "tieu_de": "185/GSQL-GQ4 — Hướng dẫn vướng mắc C/O mẫu E (khác biệt mã HS với TBPTPL theo TT 33/2023/TT-BTC)",
+   "muc": "Summary",
+   "noi_dung": "**Công văn số `185/GSQL-GQ4`** do Cục Giám sát quản lý về Hải quan (Tổng cục Hải quan, Phó Cục trưởng Đào Duy Tám ký) ban hành ngày **07/02/2024**, trả lời Cục Hải quan TP. Hồ Chí Minh (theo công văn `303/HQTPHCM-GSQL` ngày `02/02/2024`) về vướng mắc **khác biệt mã số HS** trên **C/O mẫu E** so với Thông báo kết quả phân tích phân loại (`TBPTPL`).\n\nCông văn hướng dẫn trực tiếp cách áp dụng **khoản 2 Điều 16 Thông tư `33/2023/TT-BTC`** ([[sources/33-2023-tt-btc]]): khi tiêu chí xuất xứ khai báo trên chứng từ chứng nhận xuất xứ hàng hóa là sản xuất toàn bộ từ nguyên vật liệu có xuất xứ (**`PE`** hoặc **`RVC 100%`**), sự khác biệt về mã số HS **không ảnh hưởng đến tính hợp lệ của C/O** (trừ trường hợp mã số hàng hóa trên tờ khai hải quan bắt buộc phải đạt tiêu chí **`WO`**).\n\n> [!WARNING] Tình trạng xác minh nguồn (`NGUON_B` — `THIEU_PDF_A`)\n> Đã rà soát ngày `05/12/2026` trên Cổng Hải quan (`customs.gov.vn`, dữ liệu crawl `LV305/310/313/320/441` năm 2024, `files.customs.gov.vn`), `vanban.chinhphu.vn`, `congbao.chinhphu.vn`, `vbpl.vn` và `phapluat.gov.vn`: chưa có tệp PDF công khai bậc A. Trang toàn văn `thuvienphapluat.vn` (`603159`) bị Cloudflare chặn (`HTTP 403`). Nội dung dưới đây được kiểm chứng chéo qua `vbpl.ts24.com.vn` (`16000183248`), `luatvietnam.vn` (`305923-d6`) và `hethongphapluat.com`; chưa trích `xac_minh.dieu_khoan` và chưa đặt `hieu_luc_da_doi_chieu: true`.",
+   "tags": [
+    "cong-van",
+    "tchq",
+    "gsql",
+    "co-mau-e",
+    "acfta",
+    "xuat-xu-fta",
+    "phan-loai-hs",
+    "nguon-b",
+    "con-hieu-luc"
+   ],
+   "confidence": "medium",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "33/2023/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-07-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=208028&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "185-gsql-gq4-2024#2",
+   "slug": "185-gsql-gq4-2024",
+   "duong_dan": "wiki/sources/185-gsql-gq4-2024.md",
+   "loai_trang": "sources",
+   "tieu_de": "185/GSQL-GQ4 — Hướng dẫn vướng mắc C/O mẫu E (khác biệt mã HS với TBPTPL theo TT 33/2023/TT-BTC)",
+   "muc": "Metadata",
+   "noi_dung": "| Thuộc tính | Giá trị ghi nhận (`NGUON_B`) |\n| --- | --- |\n| **Số hiệu** | `185/GSQL-GQ4` (`185/GSQL-GQ4/2024`) |\n| **Loại văn bản** | Công văn (`CONG_VAN`) |\n| **Cơ quan ban hành** | Tổng cục Hải quan (`TCHQ` — Cục Giám sát quản lý về Hải quan) |\n| **Người ký** | Phó Cục trưởng Đào Duy Tám *(K.T Cục trưởng)* |\n| **Ngày ban hành** | `2024-02-07` (`07/02/2024`) |\n| **Tình trạng ghi nhận** | `CON_HIEU_LUC` *(công văn nghiệp vụ hướng dẫn `33/2023/TT-BTC`; `hieu_luc_da_doi_chieu: false` do `THIEU_PDF_A`)* |\n| **Nhánh cây XNK** | `xuat-xu-fta/quy-tac-xuat-xu`, `phan-loai-hs/quy-trinh-phan-loai` |",
+   "tags": [
+    "cong-van",
+    "tchq",
+    "gsql",
+    "co-mau-e",
+    "acfta",
+    "xuat-xu-fta",
+    "phan-loai-hs",
+    "nguon-b",
+    "con-hieu-luc"
+   ],
+   "confidence": "medium",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "33/2023/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-07-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=208028&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "185-gsql-gq4-2024#3",
+   "slug": "185-gsql-gq4-2024",
+   "duong_dan": "wiki/sources/185-gsql-gq4-2024.md",
+   "loai_trang": "sources",
+   "tieu_de": "185/GSQL-GQ4 — Hướng dẫn vướng mắc C/O mẫu E (khác biệt mã HS với TBPTPL theo TT 33/2023/TT-BTC)",
+   "muc": "Nội dung hướng dẫn đã kiểm chứng chéo",
+   "noi_dung": "1. **Tình huống vướng mắc (theo `303/HQTPHCM-GSQL` ngày `02/02/2024`):**\n   - Các C/O mẫu E (số tham chiếu `E236798618260028`, `E236798618260026`, `E236798618260027`) khai mã số HS **`5407.61`** với tiêu chí xuất xứ **`PE`** (Produced Entirely — sản xuất toàn bộ từ nguyên vật liệu có xuất xứ).\n   - Theo Thông báo kết quả phân tích phân loại của cơ quan hải quan, hàng hóa thuộc mã số HS **`5801.36`** và **`5903.90`**; do không nằm trong Phụ lục I (Quy tắc cụ thể mặt hàng) của [[sources/12-2019-tt-bct|Thông tư 12/2019/TT-BCT]], tiêu chí xuất xứ áp dụng theo quy tắc chung tại **điểm 1(a) Điều 7 Thông tư `12/2019/TT-BCT`** là **`RVC 40%`**.\n2. **Kết luận xử lý của Cục GSQL (căn cứ khoản 2 Điều 16 [[sources/33-2023-tt-btc]]):**\n   - Trường hợp tiêu chí xuất xứ khai báo trên chứng từ chứng nhận xuất xứ hàng hóa là **`PE`** hoặc **`RVC 100%`**, sự khác biệt về mã số hàng hóa **không ảnh hưởng đến tính hợp lệ** của chứng từ chứng nhận xuất xứ hàng hóa *(trừ trường hợp tiêu chí xuất xứ áp dụng theo mã số hàng hóa trên tờ khai hải quan bắt buộc phải đạt tiêu chí **`WO`** — xuất xứ thuần túy)*.\n   - Cơ quan hải quan **chấp nhận chứng từ chứng nhận xuất xứ hàng hóa** nếu không có nghi ngờ nào khác về tính chính xác của các thông tin khai báo trên chứng từ chứng nhận xuất xứ đó.",
+   "tags": [
+    "cong-van",
+    "tchq",
+    "gsql",
+    "co-mau-e",
+    "acfta",
+    "xuat-xu-fta",
+    "phan-loai-hs",
+    "nguon-b",
+    "con-hieu-luc"
+   ],
+   "confidence": "medium",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "12/2019/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-09-12",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/-thong-tu-quy-dinh-quy-tac-xuat-xu-hang-hoa-trong-hiep-dinh-3.html"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "185-gsql-gq4-2024#4",
+   "slug": "185-gsql-gq4-2024",
+   "duong_dan": "wiki/sources/185-gsql-gq4-2024.md",
+   "loai_trang": "sources",
+   "tieu_de": "185/GSQL-GQ4 — Hướng dẫn vướng mắc C/O mẫu E (khác biệt mã HS với TBPTPL theo TT 33/2023/TT-BTC)",
+   "muc": "Khoảng trống cần hoàn thiện",
+   "noi_dung": "- Cần bổ sung bản PDF gốc ký/đóng dấu từ cổng bậc A (`customs.gov.vn` / `files.customs.gov.vn`) khi được công bố công khai để nâng `xac_minh.muc` từ `NGUON_B` (`THIEU_PDF_A`) lên `NGUON_A`.",
+   "tags": [
+    "cong-van",
+    "tchq",
+    "gsql",
+    "co-mau-e",
+    "acfta",
+    "xuat-xu-fta",
+    "phan-loai-hs",
+    "nguon-b",
+    "con-hieu-luc"
+   ],
+   "confidence": "medium",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "185-gsql-gq4-2024#5",
+   "slug": "185-gsql-gq4-2024",
+   "duong_dan": "wiki/sources/185-gsql-gq4-2024.md",
+   "loai_trang": "sources",
+   "tieu_de": "185/GSQL-GQ4 — Hướng dẫn vướng mắc C/O mẫu E (khác biệt mã HS với TBPTPL theo TT 33/2023/TT-BTC)",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/xuat-xu-fta]]\n- [[concepts/quy-tac-xuat-xu]]\n- [[concepts/acfta]]\n- [[concepts/phan-loai-ma-hs]]\n- [[concepts/doc-tinh-trang-hieu-luc]]",
+   "tags": [
+    "cong-van",
+    "tchq",
+    "gsql",
+    "co-mau-e",
+    "acfta",
+    "xuat-xu-fta",
+    "phan-loai-hs",
+    "nguon-b",
+    "con-hieu-luc"
+   ],
+   "confidence": "medium",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "185-gsql-gq4-2024#6",
+   "slug": "185-gsql-gq4-2024",
+   "duong_dan": "wiki/sources/185-gsql-gq4-2024.md",
+   "loai_trang": "sources",
+   "tieu_de": "185/GSQL-GQ4 — Hướng dẫn vướng mắc C/O mẫu E (khác biệt mã HS với TBPTPL theo TT 33/2023/TT-BTC)",
+   "muc": "Related sources",
+   "noi_dung": "- [[sources/33-2023-tt-btc]] — Thông tư `33/2023/TT-BTC` về xác định xuất xứ hàng hóa XNK (khoản 2 Điều 16 là căn cứ pháp lý trực tiếp)\n- [[sources/124-2026-tt-btc]] — Thông tư `124/2026/TT-BTC` bổ sung khoản 10 Điều 15 `33/2023/TT-BTC` (kiểm tra C/O theo quản lý rủi ro)\n- [[sources/12-2019-tt-bct]] — Thông tư `12/2019/TT-BCT` quy định quy tắc xuất xứ ACFTA (C/O mẫu E)\n- `558-gsql-gq4-2018` — Công văn cũ cùng cục về vướng mắc khai sai mã HS trên C/O theo quy định trước đây (chưa lập trang riêng trong `wiki/sources/`)",
+   "tags": [
+    "cong-van",
+    "tchq",
+    "gsql",
+    "co-mau-e",
+    "acfta",
+    "xuat-xu-fta",
+    "phan-loai-hs",
+    "nguon-b",
+    "con-hieu-luc"
+   ],
+   "confidence": "medium",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "33/2023/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-07-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=208028&pageid=27160"
+    },
+    {
+     "so_hieu": "124/2026/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-08-22",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-124-2026-tt-btc-470346.htm"
+    },
+    {
+     "so_hieu": "12/2019/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-09-12",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/-thong-tu-quy-dinh-quy-tac-xuat-xu-hang-hoa-trong-hiep-dinh-3.html"
+    }
+   ],
    "canh_bao_hieu_luc": false
   },
   {
@@ -188486,6 +188830,148 @@
    "muc": "Nguồn & đối chiếu",
    "noi_dung": "- Đã xác minh mức `NGUON_A` qua `vanban.chinhphu.vn` (`docid=195281`) và bản PDF ký số Chính phủ 26 trang (`72-btc.signed.pdf`, đã OCR 40.289 ký tự).",
    "tags": [],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2024-nd-cp#1",
+   "slug": "72-2024-nd-cp",
+   "duong_dan": "wiki/sources/72-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 72/2024/NĐ-CP — Giảm thuế GTGT 10% xuống 8% theo NQ 142-2024-qh15 (đã hết hiệu lực 31/12/2024)",
+   "muc": "Summary",
+   "noi_dung": "**Nghị định số `72/2024/NĐ-CP`** do Phó Thủ tướng Chính phủ Lê Minh Khái ký ban hành ngày **30/06/2024**, có hiệu lực thi hành từ ngày **01/07/2024 đến hết ngày 31/12/2024** (khoản 1 Điều 2), quy định chính sách giảm thuế giá trị gia tăng (`GTGT`) từ `10%` xuống `8%` theo Nghị quyết `142-2024-qh15` ngày `29/06/2024` của Quốc hội (tại Kỳ họp thứ 7, Quốc hội khóa XV).\n\nVăn bản gồm **2 Điều** và **4 Phụ lục** (`Phụ lục I, II, III, IV`), áp dụng thống nhất tại các khâu nhập khẩu, sản xuất, gia công, kinh doanh thương mại. Hiện **đã hết hiệu lực (`HET_HIEU_LUC`)** do hết thời hạn áp dụng cuối ngày **31/12/2024**; dùng để tra cứu, đối chiếu lịch sử tờ khai nhập khẩu và hóa đơn phát sinh trong giai đoạn `01/07/2024` – `31/12/2024`.\n\n> [!WARNING] Đã hết hiệu lực từ 31/12/2024\n> Nghị định `72/2024/NĐ-CP` chỉ có hiệu lực từ **01/07/2024 đến hết 31/12/2024** (khoản 1 Điều 2). Giai đoạn tiếp theo từ **01/01/2025 đến 30/06/2025** thực hiện theo [[sources/180-2024-nd-cp]], và giai đoạn hiện hành từ **01/07/2025 đến 31/12/2026** thực hiện theo [[sources/174-2025-nd-cp]]. Lưu ý phân biệt với nghị định khác ban hành cùng ngày `30/06/2024` ngoài lĩnh vực thuế/XNK.",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "thue-gtgt",
+    "giam-thue",
+    "vat-8",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "72/2024/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2024-07-01",
+     "het_hieu_luc_tu": "2024-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-72-2024-nd-cp-42157.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2024-nd-cp#2",
+   "slug": "72-2024-nd-cp",
+   "duong_dan": "wiki/sources/72-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 72/2024/NĐ-CP — Giảm thuế GTGT 10% xuống 8% theo NQ 142-2024-qh15 (đã hết hiệu lực 31/12/2024)",
+   "muc": "Tình trạng hiệu lực",
+   "noi_dung": "| Mốc | Sự kiện |\n|---|---|\n| `29/06/2024` | Quốc hội khóa XV ban hành Nghị quyết `142-2024-qh15` (Kỳ họp thứ 7) |\n| `30/06/2024` | Chính phủ ban hành Nghị định `72/2024/NĐ-CP` (Phó Thủ tướng Lê Minh Khái ký) |\n| `01/07/2024` | **Có hiệu lực thi hành** (khoản 1 Điều 2) |\n| `31/12/2024` | **Hết hiệu lực** (hết thời hạn áp dụng cuối ngày `31/12/2024`; chu kỳ `01/01/2025`–`30/06/2025` chuyển sang [[sources/180-2024-nd-cp]]) |",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "thue-gtgt",
+    "giam-thue",
+    "vat-8",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "72/2024/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2024-07-01",
+     "het_hieu_luc_tu": "2024-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-72-2024-nd-cp-42157.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2024-nd-cp#3",
+   "slug": "72-2024-nd-cp",
+   "duong_dan": "wiki/sources/72-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 72/2024/NĐ-CP — Giảm thuế GTGT 10% xuống 8% theo NQ 142-2024-qh15 (đã hết hiệu lực 31/12/2024)",
+   "muc": "Nội dung chính (trích đối chiếu Công báo số 785 + 786)",
+   "noi_dung": "- **Phạm vi giảm thuế (khoản 1 Điều 1):** Giảm thuế `GTGT` đối với các nhóm hàng hóa, dịch vụ đang áp dụng mức thuế suất `10%`, trừ các nhóm sau:\n  - **Phụ lục I** *(điểm a)*: Viễn thông, hoạt động tài chính, ngân hàng, chứng khoán, bảo hiểm, kinh doanh bất động sản, kim loại và sản phẩm từ kim loại đúc sẵn, sản phẩm khai khoáng (không kể khai thác than), than cốc, dầu mỏ tinh chế, sản phẩm hóa chất.\n  - **Phụ lục II** *(điểm b)*: Sản phẩm hàng hóa và dịch vụ chịu thuế tiêu thụ đặc biệt.\n  - **Phụ lục III** *(điểm c)*: Công nghệ thông tin theo pháp luật về công nghệ thông tin.\n  - **Điểm d khoản 1 Điều 1:** Áp dụng thống nhất tại các khâu **nhập khẩu, sản xuất, gia công, kinh doanh thương mại**; mặt hàng than khai thác bán ra (kể cả qua sàng tuyển, phân loại theo quy trình khép kín mới bán ra) thuộc đối tượng giảm thuế, còn than tại các khâu khác ngoài khâu khai thác bán ra không được giảm. Hàng hóa, dịch vụ thuộc Phụ lục I, II, III thuộc diện không chịu thuế hoặc chịu `5%` không được giảm.\n- **Mức giảm thuế (khoản 2 Điều 1):**\n  - Cơ sở kinh doanh tính thuế theo phương pháp **khấu trừ**: áp dụng thuế suất **`8%`** (ghi `\"8%\"` trên hóa đơn GTGT).\n  - Cơ sở kinh doanh (gồm hộ, cá nhân kinh doanh) tính theo phương pháp **tỷ lệ % trên doanh thu**: giảm **`20%`** mức tỷ lệ % để tính thuế GTGT.\n- **Kê khai (khoản 6 Điều 1):** Kê khai hàng hóa, dịch vụ được giảm theo **Mẫu số 01 tại Phụ lục IV** cùng Tờ khai thuế GTGT.\n- **Điều khoản thi hành (Điều 2):** Hiệu lực từ `01/07/2024` đến hết `31/12/2024`; giao Bộ Tài chính hướng dẫn, giải quyết vướng mắc phát sinh.",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "thue-gtgt",
+    "giam-thue",
+    "vat-8",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2024-nd-cp#4",
+   "slug": "72-2024-nd-cp",
+   "duong_dan": "wiki/sources/72-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 72/2024/NĐ-CP — Giảm thuế GTGT 10% xuống 8% theo NQ 142-2024-qh15 (đã hết hiệu lực 31/12/2024)",
+   "muc": "Nguồn gốc & Kiểm chứng",
+   "noi_dung": "- **Toàn văn Công báo (có lớp chữ):** `raw/download/congbaocdn.chinhphu.vn/72-2024-nd-cp.pdf` (Công báo số `785 + 786` ngày `13/07/2024`, `95` trang PDF, `1,055,938` bytes, SHA-256 `919534dffc7ec7826a7dd3119fd3470d75534fb8dd8440bee3575cc1cb4743a3`), phần tiếp Phụ lục tại Công báo số `787 + 788`, kèm bản PDF ký số `72-cp.signed.pdf` (`vanban.chinhphu.vn`, `docid=210526`).\n- Đã đối chiếu khớp `5/5` mục `xac_minh.dieu_khoan` trong `registry/van-ban/72-2024-nd-cp.yaml`.\n- Nghị quyết gốc `142-2024-qh15` chưa lập mục riêng trong `registry/van-ban/` nên viết dưới dạng slug để tránh cảnh báo `WIKI_NHAC_CHUA_DANG_KY`.",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "thue-gtgt",
+    "giam-thue",
+    "vat-8",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2024-nd-cp#5",
+   "slug": "72-2024-nd-cp",
+   "duong_dan": "wiki/sources/72-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 72/2024/NĐ-CP — Giảm thuế GTGT 10% xuống 8% theo NQ 142-2024-qh15 (đã hết hiệu lực 31/12/2024)",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/thue-gtgt-hang-nhap-khau]]\n- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[concepts/doc-tinh-trang-hieu-luc]]",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "thue-gtgt",
+    "giam-thue",
+    "vat-8",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2024-nd-cp#6",
+   "slug": "72-2024-nd-cp",
+   "duong_dan": "wiki/sources/72-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 72/2024/NĐ-CP — Giảm thuế GTGT 10% xuống 8% theo NQ 142-2024-qh15 (đã hết hiệu lực 31/12/2024)",
+   "muc": "Related sources",
+   "noi_dung": "- [[sources/180-2024-nd-cp]] — Nghị định giảm thuế GTGT giai đoạn tiếp theo `01/01/2025` – `30/06/2025` (đã hết hiệu lực)\n- [[sources/174-2025-nd-cp]] — Nghị định giảm thuế GTGT theo [[sources/204-2025-qh15]] giai đoạn `01/07/2025` – `31/12/2026`\n- [[sources/181-2025-nd-cp]] — Nghị định quy định chi tiết Luật Thuế GTGT 2024\n- `44-2023-nd-cp` — Nghị định giảm thuế GTGT giai đoạn `01/07/2023` – `31/12/2023` (chưa lập trang riêng trong `wiki/sources/`)",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "thue-gtgt",
+    "giam-thue",
+    "vat-8",
+    "het-hieu-luc"
+   ],
    "confidence": "high",
    "van_ban_lien_quan": [],
    "canh_bao_hieu_luc": false
