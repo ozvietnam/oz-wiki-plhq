@@ -1,0 +1,28 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 379/QĐ-BNN-KHCN
+loai: QUYET_DINH
+ten: Quy trình thực hành sản xuất nông nghiệp tốt cho rau, quả tươi an toàn tại Việt Nam (VietGAP)
+co_quan: BNNPTNT
+ngay_ban_hanh: '2008-01-28'
+het_hieu_luc_tu: '2018-08-06'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bnnmt
+nguon:
+  - url: https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=194563
+    truy_cap: '2026-12-05'
+  - url: https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2018-tt-bnnptnt-26826.htm
+    truy_cap: '2026-12-05'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/08/06-bnnptnt.signed.pdf
+    truy_cap: '2026-12-05'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu theo toàn văn Thông tư 06/2018/TT-BNNPTNT (PDF ký số bậc A tại datafiles.chinhphu.vn, OCR tại raw/ocr/06-2018-tt-bnnptnt.ocr.txt): khoản 2 Điều 3 Thông tư nêu nguyên văn "Bãi bỏ Quyết định số 379/QĐ-BNN-KHCN ngày 28/01/2008 của Bộ Nông nghiệp và Phát triển nông thôn ban hành Quy trình thực hành sản xuất nông nghiệp tốt cho rau, quả tươi an toàn tại Việt Nam (VietGAP)"; khoản 1 Điều 3 quy định Thông tư có hiệu lực thi hành từ ngày 06/08/2018. Như vậy số hiệu, tên, ngày ban hành (28/01/2008) và cơ quan ban hành của Quyết định đã được đối chiếu với nguồn bậc A, và mốc hết hiệu lực của Quyết định là 06/08/2018. Chưa đối chiếu được tệp toàn văn riêng của Quyết định (xem xac_minh.chan) nên không khai ngày có hiệu lực, không khai toàn văn và không trích điều khoản.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-05'
+  boi: paperclip-agent@ozvietnam
+  chan:
+    ma: THIEU_PDF_A
+    ngay: '2026-12-05'
+    viec_tiep: 'Chưa tìm được tệp PDF toàn văn công khai của Quyết định 379/QĐ-BNN-KHCN. Đã tra trên vbpl.vn, vanban.chinhphu.vn, congbao.chinhphu.vn, datafiles.chinhphu.vn và cổng Bộ Nông nghiệp và Môi trường (most.gov.vn) — không có bản PDF bậc A cho Quyết định này (Công báo năm 2008 không phát hành bản PDF toàn văn công khai). Việc cần làm tiếp: khi có nguồn bậc A (ảnh chụp Công báo hoặc bản PDF của CSDLQG), bổ sung tệp toàn văn vào raw/, khai toan_van, cập nhật hieu_luc_da_doi_chieu và xoá xac_minh.chan. Hiện hiệu lực đã đối chiếu qua nguyên văn Thông tư 06/2018/TT-BNNPTNT.'
+ghi_chu: 'Đã bãi bỏ từ 06/08/2018 theo khoản 2 Điều 3 Thông tư 06/2018/TT-BNNPTNT. Không khai quan_he trong sổ vì quan hệ chỉ đi theo chiều văn bản mới tác động văn bản cũ (khai từ Quyết định 2008 sang Thông tư 2018 là đi ngược chiều thời gian); văn bản bị bãi bỏ được ghi ở ghi_chu này và tại wiki/sources/379-qd-bnn-khcn-2008.md. Chưa có tệp toàn văn trong raw/ nên không khai toan_van, không trích xac_minh.dieu_khoan.'

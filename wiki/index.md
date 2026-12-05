@@ -630,6 +630,7 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/37-2026-nd-cp]]
 - [[sources/372-2026-nd-cp]]
 - [[sources/3765-qd-bct-2025]]
+- [[sources/379-qd-bnn-khcn-2008]]
 - [[sources/38-2014-tt-bct]]
 - [[sources/38-2015-tt-btc]]
 - [[sources/38-2016-qd-ttg]]
