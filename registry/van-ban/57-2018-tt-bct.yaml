@@ -5,7 +5,7 @@ ten: Quy định chi tiết một số điều của các Nghị định liên q
 co_quan: BCT
 ngay_ban_hanh: '2018-12-26'
 hieu_luc_tu: '2019-02-19'
-tinh_trang: CON_HIEU_LUC
+tinh_trang: HET_HIEU_LUC_MOT_PHAN
 nhanh:
   - quan-ly-ngoai-thuong/giay-phep
 quan_he:
@@ -19,11 +19,11 @@ nguon:
     truy_cap: '2026-12-01'
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đã đối chiếu trang công bố trên cổng Bộ Công Thương (moit.gov.vn), đọc bản PDF gốc (_VB_1550220911615_VB_1_TT_2018_57_1.pdf, 129 trang) và đối chiếu Thông tư sửa đổi 43/2023/TT-BCT (registry/van-ban/43-2023-tt-bct.yaml): ban hành ngày 26-12-2018; Điều 22 quy định có hiệu lực từ 19-02-2019 (riêng mẫu Giấy phép sản xuất sản phẩm thuốc lá từ 01-01-2020) và bãi bỏ Thông tư 21/2013/TT-BCT. Đang còn hiệu lực (được sửa đổi, bổ sung bởi TT 53/2020/TT-BCT, TT 30/2022/TT-BCT, TT 43/2023/TT-BCT và hợp nhất tại 34/VBHN-BCT năm 2026).'
+  pham_vi: 'Đã đối chiếu trang công bố trên cổng Bộ Công Thương (moit.gov.vn), bản PDF gốc (_VB_1550220911615_VB_1_TT_2018_57_1.pdf, 129 trang, 22 Điều, 74 Phụ lục), bản OCR và hai văn bản sửa đổi/bãi bỏ trực tiếp trong sổ là 43/2023/TT-BCT (registry/van-ban/43-2023-tt-bct.yaml) và 26/2026/TT-BCT (registry/van-ban/26-2026-tt-bct.yaml, data/sua-doi-dieu/26-2026-tt-bct.json): ban hành ngày 26-12-2018; Điều 22 quy định hiệu lực từ 19-02-2019 (mẫu Giấy phép sản xuất sản phẩm thuốc lá từ 01-01-2020) và bãi bỏ TT 21/2013/TT-BCT. Tình trạng HET_HIEU_LUC_MOT_PHAN: Điều 6 TT 43/2023/TT-BCT (hiệu lực 12-02-2024) bãi bỏ Phụ lục 1–3, 59, 67, 68; khoản 9, 10 Điều 6 TT 26/2026/TT-BCT (hiệu lực 29-05-2026) bãi bỏ Điều 4, 5, 8; khoản 1, 2, 5 Điều 9; khoản 5, 10 Điều 13; khoản 2, 4, 5 Điều 21 và 39 Phụ lục (4–9, 19–29, 34–37, 42–54, 56, 57, 69–71), đồng thời sửa đổi Điều 1, 10, 11, 12, 13, 15, 16, 21 và thay thế Phụ lục 55, 62, 64, 65. Các phần còn lại (như Điều 3 nhập khẩu nguyên liệu thuốc lá, giấy cuốn điếu và Phụ lục 72 danh mục máy móc chuyên ngành) vẫn còn hiệu lực.'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-12-01'
+  ngay: '2026-12-04'
   boi: antigravity@ozvietnam
-ghi_chu: Đáp ứng nhu cầu tra cứu thực tế (#828). Hướng dẫn chi tiết kinh doanh thuốc lá (bao gồm nhập khẩu nguyên liệu thuốc lá, giấy cuốn điếu thuốc lá và máy móc chuyên ngành thuốc lá).
+ghi_chu: Đáp ứng nhu cầu tra cứu thực tế (#828). Hướng dẫn chi tiết kinh doanh thuốc lá (bao gồm Điều 3 nhập khẩu nguyên liệu thuốc lá, giấy cuốn điếu thuốc lá và Phụ lục 72 máy móc chuyên ngành thuốc lá còn hiệu lực; nhiều điều khoản và biểu mẫu khác đã bị bãi bỏ/sửa đổi bởi TT 43/2023/TT-BCT và TT 26/2026/TT-BCT).
 toan_van:
   - raw/download/moit.gov.vn/57-2018-tt-bct.pdf
   - raw/ocr/57-2018-tt-bct.ocr.txt

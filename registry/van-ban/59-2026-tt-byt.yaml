@@ -4,22 +4,62 @@ loai: THONG_TU
 ten: Quy định về chế độ báo cáo và mẫu biểu báo cáo về an toàn thực phẩm thuộc phạm vi quản lý của ngành y tế
 co_quan: BYT
 ngay_ban_hanh: '2026-11-30'
-tinh_trang: CHUA_XAC_MINH
+hieu_luc_tu: '2027-01-15'
+tinh_trang: CHUA_CO_HIEU_LUC
 nhanh:
   - kiem-tra-chuyen-nganh/an-toan-thuc-pham
+quan_he:
+  huong_dan:
+    - 55/2010/QH12
 nguon:
   - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/59-byt.signed.pdf
-    bac: A
-    truy_cap: '2026-12-03'
+    truy_cap: '2026-12-05'
   - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/59-byt-kem.pdf
-    bac: A
-    truy_cap: '2026-12-03'
+    truy_cap: '2026-12-05'
+  - url: https://chinhphu.vn/?pageid=27160&docid=220471
+    truy_cap: '2026-12-05'
   - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220471
-    bac: A
     truy_cap: '2026-12-03'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/59-2026-tt-byt.pdf
+  - raw/download/datafiles.chinhphu.vn/59-2026-tt-byt-kem.pdf
 xac_minh:
-  muc: CHUA_XAC_MINH
-  hieu_luc_da_doi_chieu: false
-  ngay: '2026-12-03'
-  boi: radar-auto-stub
-ghi_chu: 'Stub tự động từ trạm: vanban_chinhphu — chờ tu-tai-toan-van tải PDF bậc A và đối chiếu hiệu lực.'
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu toàn văn 2 tệp PDF bậc A trên datafiles.chinhphu.vn (59-byt.signed.pdf 7 trang, SHA-256 72d70237d050f44f64eda350eb1e3635e50f09cff2168daa60fbe9a64c41827f và 59-byt-kem.pdf 33 trang, SHA-256 515a38bb9db52feda20ffa70d841f6640b3f595d875a9e50e7bf2913dbd86694) cùng thẻ chinhphu.vn (docid=220471): Thứ trưởng Bộ Y tế Đỗ Xuân Tuyên ký ngày 30-11-2026; gồm 9 Điều + Phụ lục I (danh mục báo cáo định kỳ, chuyên đề, đột xuất) + Phụ lục II (8 mẫu biểu BM 1A–1C, 2A–2C, 3A–3B, quy định chế độ báo cáo của UBND cấp xã, Sở Y tế/Sở ATTP lên Cục An toàn thực phẩm, gồm quản lý sản phẩm thực phẩm, phụ gia thực phẩm, chất hỗ trợ chế biến, dụng cụ/bao bì tiếp xúc thực phẩm); có hiệu lực thi hành từ ngày 15-01-2027 (Điều 8 khoản 1) và làm hết hiệu lực Quyết định 3081/QĐ-BYT ngày 15-07-2020 (Điều 8 khoản 2).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-05'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh 1. Thông tư này quy định chế độ báo cáo và mẫu biểu báo cáo về an toàn thực phẩm thuộc phạm vi quản lý của ngành y tế nhằm phục vụ yêu cầu quản lý nhà nước về an toàn thực phẩm.'
+      trang_pdf: 1
+      sha256_pdf: 72d70237d050f44f64eda350eb1e3635e50f09cff2168daa60fbe9a64c41827f
+    - dieu: 2
+      noi_dung: 'Điều 2. Nội dung báo cáo Nội dung báo cáo thực hiện theo mẫu biểu báo cáo về an toàn thực phẩm thuộc phạm vi quản lý của ngành y tế quy định tại Phụ lục I và Phụ lục II ban hành kèm theo Thông tư này.'
+      trang_pdf: 1
+      sha256_pdf: 72d70237d050f44f64eda350eb1e3635e50f09cff2168daa60fbe9a64c41827f
+    - dieu: 3
+      noi_dung: 'Điều 3. Đơn vị thực hiện báo cáo, đơn vị nhận báo cáo 1. Ủy ban nhân dân cấp xã có trách nhiệm thực hiện báo cáo gửi cơ quan chuyên môn về an toàn thực phẩm trong phạm vi quản lý của ngành Y tế thuộc Ủy ban nhân dân cấp tỉnh (Sở Y tế hoặc Sở An toàn thực phẩm).'
+      trang_pdf: 2
+      sha256_pdf: 72d70237d050f44f64eda350eb1e3635e50f09cff2168daa60fbe9a64c41827f
+    - dieu: 4
+      noi_dung: 'Điều 4. Phương thức báo cáo 1. Đơn vị thực hiện báo cáo phải gửi báo cáo trên hệ thống thông tin báo cáo chuyên ngành an toàn thực phẩm của ngành Y tế (sau đây gọi tắt là hệ thống báo cáo) do Cục An toàn thực phẩm quản lý, được xác thực bằng tài khoản cấp cho đại diện đơn vị báo cáo và nhận báo cáo.'
+      trang_pdf: 2
+      sha256_pdf: 72d70237d050f44f64eda350eb1e3635e50f09cff2168daa60fbe9a64c41827f
+    - dieu: 6
+      noi_dung: 'Điều 6. Chỉnh lý, bổ sung số liệu trong báo cáo Khi phát hiện số liệu báo cáo đã gửi còn thiếu hoặc chưa bảo đảm tính chính xác, hợp lý, đơn vị báo cáo có trách nhiệm thông báo cho đơn vị nhận báo cáo kèm theo lý do và nội dung thay đổi, đồng thời thực hiện chỉnh lý, bổ sung theo phương thức quy định tại Điều 4 Thông tư này trong thời hạn tối đa 30 ngày kể từ ngày thông báo cho đơn vị nhận báo cáo.'
+      trang_pdf: 4
+      sha256_pdf: 72d70237d050f44f64eda350eb1e3635e50f09cff2168daa60fbe9a64c41827f
+    - dieu: 8
+      noi_dung: 'Điều 8. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành từ ngày 15 tháng 01 năm 2027. 2. Quyết định số 3081/QĐ-BYT ngày 15 tháng 7 năm 2020 của Bộ trưởng Bộ Y tế quy định chế độ báo cáo và mẫu biểu báo cáo về an toàn thực phẩm thuộc phạm vi quản lý của ngành Y tế hết hiệu lực kể từ ngày Thông tư này có hiệu lực.'
+      trang_pdf: 4
+      sha256_pdf: 72d70237d050f44f64eda350eb1e3635e50f09cff2168daa60fbe9a64c41827f
+    - dieu: 9
+      noi_dung: 'Điều 9. Điều khoản chuyển tiếp 1. Đối với các kỳ báo cáo trước ngày Thông tư này có hiệu lực, các đơn vị tiếp tục thực hiện theo quy định tại Quyết định số 3081/QĐ-BYT ngày 15 tháng 07 năm 2020 của Bộ trưởng Bộ Y tế quy định về chế độ báo cáo và mẫu biểu báo cáo về an toàn thực phẩm thuộc phạm vi quản lý của ngành Y tế.'
+      trang_pdf: 5
+      sha256_pdf: 72d70237d050f44f64eda350eb1e3635e50f09cff2168daa60fbe9a64c41827f
+ghi_chu: 'Chưa có hiệu lực đến trước 15-01-2027; thay thế chế độ báo cáo ATTP tại 3081/QĐ-BYT (chưa mở mục riêng trong sổ đăng ký). Không chứa bảng mã HS.'
+tu_khoa:
+  - an-toan-thuc-pham
+  - bao-cao-attp
+  - cuc-an-toan-thuc-pham

@@ -3,7 +3,7 @@ id: 1798-tchq-gsql
 title: "1798/TCHQ-GSQL — V/v quản lý hoạt động xuất khẩu, nhập khẩu các chất HFC"
 type: source
 created: "2026-12-03"
-updated: "2026-12-03"
+updated: "2026-12-04"
 authors:
   - Tổng cục Hải quan
 year: 2023

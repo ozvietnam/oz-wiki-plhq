@@ -4,19 +4,55 @@ loai: VAN_BAN_HOP_NHAT
 ten: Quy định chi tiết một số điều của Luật Phòng, chống rửa tiền
 co_quan: NHNN
 ngay_ban_hanh: '2026-12-01'
-tinh_trang: CHUA_XAC_MINH
+tinh_trang: CON_HIEU_LUC
 nhanh:
-  - chua-phan-loai
+  - bo-may
+quan_he:
+  hop_nhat:
+    - 427/2026/NĐ-CP
 nguon:
   - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/120-vbhn-nhnn.signed.pdf
-    bac: A
-    truy_cap: '2026-12-04'
+    truy_cap: '2026-12-05'
+  - url: https://chinhphu.vn/?pageid=27160&docid=220510
+    truy_cap: '2026-12-05'
   - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220510
-    bac: A
     truy_cap: '2026-12-04'
+toan_van: raw/download/datafiles.chinhphu.vn/120-2026-vbhn-nd-nhnn.pdf
 xac_minh:
-  muc: CHUA_XAC_MINH
-  hieu_luc_da_doi_chieu: false
-  ngay: '2026-12-04'
-  boi: radar-auto-stub
-ghi_chu: Stub tự động từ thẻ nhu cầu (#906) — chờ tu-tai-toan-van tải PDF bậc A và đối chiếu hiệu lực.
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu toàn văn PDF lớp chữ bậc A trên datafiles.chinhphu.vn (120-vbhn-nhnn.signed.pdf, 20 trang, 14 Điều + Phụ lục Phần I–VII, SHA-256 09945222f26ef80f0a9c7246a9c28f621f41d5aa42226c54c8c75a37a0c80f5e) và thẻ chinhphu.vn (docid=220510): Phó Thống đốc NHNN Đoàn Thái Sơn ký xác thực ngày 01-12-2026, hợp nhất Nghị định 19/2023/NĐ-CP ngày 28-04-2023 (hiệu lực từ 28-04-2023, riêng ngưỡng giao dịch tại điểm b khoản 1, khoản 2 và khoản 4 Điều 6 từ 01-12-2023) và Nghị định 427/2026/NĐ-CP ngày 30-11-2026 (hiệu lực từ 01-12-2026); Phần I và II Phụ lục đánh giá rủi ro quốc gia có các tội phạm nguồn xuyên quốc gia và trong nước gồm tội buôn lậu, vận chuyển trái phép hàng hóa, tiền tệ qua biên giới và tác động đến cán cân xuất - nhập khẩu (Phần VII); đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-05'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh Nghị định này quy định chi tiết một số điều, khoản của Luật Phòng, chống rửa tiền về nguyên tắc, tiêu chí, phương pháp đánh giá rủi ro quốc gia về rửa tiền; nhận biết khách hàng; tiêu chí xác định chủ sở hữu hưởng lợi; giao dịch có giá trị lớn bất thường hoặc phức tạp;'
+      trang_pdf: 1
+      sha256_pdf: 09945222f26ef80f0a9c7246a9c28f621f41d5aa42226c54c8c75a37a0c80f5e
+    - dieu: 2
+      noi_dung: 'Điều 2. Đối tượng áp dụng 1. Tổ chức tài chính. 2. Tổ chức, cá nhân kinh doanh ngành, nghề phi tài chính có liên quan. 3. Tổ chức, cá nhân Việt Nam, tổ chức nước ngoài, người nước ngoài, tổ chức quốc tế có giao dịch với tổ chức tài chính, tổ chức, cá nhân kinh doanh ngành, nghề phi tài chính có liên quan. 4. Tổ chức, cá nhân khác và các cơ quan có liên quan đến phòng, chống rửa tiền.'
+      trang_pdf: 2
+      sha256_pdf: 09945222f26ef80f0a9c7246a9c28f621f41d5aa42226c54c8c75a37a0c80f5e
+    - dieu: 6
+      noi_dung: 'Điều 6. Nhận biết khách hàng 1. Tổ chức tài chính phải nhận biết khách hàng trong các trường hợp sau: a) Khi khách hàng lần đầu mở tài khoản, bao gồm tài khoản thanh toán, ví điện tử và các loại tài khoản khác hoặc khi khách hàng lần đầu thiết lập mối quan hệ với tổ chức tài chính nhằm sử dụng sản phẩm, dịch vụ do tổ chức tài chính cung cấp;'
+      trang_pdf: 4
+      sha256_pdf: 09945222f26ef80f0a9c7246a9c28f621f41d5aa42226c54c8c75a37a0c80f5e
+    - dieu: 7
+      khoan: 1
+      noi_dung: '1. Chủ sở hữu hưởng lợi đối với khách hàng là cá nhân được xác định như sau: a) Trường hợp khách hàng mở tài khoản, đối tượng báo cáo xác định một hoặc nhiều cá nhân sở hữu cuối cùng trên thực tế tài khoản hoặc kiểm soát cuối cùng trên thực tế hoạt động của tài khoản đó;'
+      trang_pdf: 6
+      sha256_pdf: 09945222f26ef80f0a9c7246a9c28f621f41d5aa42226c54c8c75a37a0c80f5e
+    - dieu: 10
+      noi_dung: 'Điều 10. Thu thập, xử lý và phân tích thông tin phòng, chống rửa tiền 1. Cơ quan thực hiện chức năng, nhiệm vụ phòng, chống rửa tiền thuộc Ngân hàng Nhà nước Việt Nam được quyền yêu cầu tổ chức, cá nhân có liên quan cung cấp thông tin, hồ sơ, tài liệu, báo cáo lưu trữ tại tổ chức, cá nhân theo quy định của pháp luật và thông tin, hồ sơ, tài liệu tổ chức, cá nhân tiếp nhận, thu thập được trong phạm vi chức năng, nhiệm vụ, quyền hạn để phục vụ công tác phân tích, trao đổi, cung cấp và chuyển giao thông tin về phòng, chống rửa tiền.'
+      trang_pdf: 9
+      sha256_pdf: 09945222f26ef80f0a9c7246a9c28f621f41d5aa42226c54c8c75a37a0c80f5e
+    - dieu: 13
+      noi_dung: 'Điều 13. Hiệu lực thi hành 1. Nghị định này có hiệu lực thi hành kể từ ngày ký, trừ trường hợp quy định tại khoản 2 Điều này.'
+      trang_pdf: 12
+      sha256_pdf: 09945222f26ef80f0a9c7246a9c28f621f41d5aa42226c54c8c75a37a0c80f5e
+ghi_chu: 'Hợp nhất Nghị định 19/2023/NĐ-CP (chưa mở mục riêng trong sổ đăng ký) và Nghị định 427/2026/NĐ-CP (hiệu lực từ 01-12-2026); thay thế 116/2013/NĐ-CP và 87/2019/NĐ-CP theo Điều 13 khoản 3.'
+tu_khoa:
+  - phong-chong-rua-tien
+  - nhan-biet-khach-hang
+  - chu-so-huu-huong-loi
+  - tai-san-ma-hoa

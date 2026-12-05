@@ -1,0 +1,70 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 04/VBHN-BCT
+so_hieu_khac:
+  - 04/2024/VBHN-BCT
+loai: VAN_BAN_HOP_NHAT
+ten: Hợp nhất Thông tư quy định thực hiện Quy tắc xuất xứ trong Hiệp định Thành lập khu vực thương mại tự do ASEAN - Úc - Niu di-lân
+co_quan: BCT
+ngay_ban_hanh: '2024-02-21'
+tinh_trang: HET_HIEU_LUC_MOT_PHAN
+nhanh:
+  - xuat-xu-fta/quy-tac-xuat-xu
+quan_he:
+  hop_nhat:
+    - 31/2015/TT-BCT
+    - 42/2018/TT-BCT
+    - 07/2020/TT-BCT
+    - 02/2024/TT-BCT
+  huong_dan:
+    - 31/2018/NĐ-CP
+    - 05/2018/TT-BCT
+nguon:
+  - url: https://chinhphu.vn/?pageid=27160&docid=209920
+    truy_cap: '2026-12-05'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=209920
+    truy_cap: '2026-12-05'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/3/1_vbhn-bct_2024_04_1.pdf
+    truy_cap: '2026-12-05'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/3/1_vbhn-bct_2024_04_2.pdf
+    truy_cap: '2026-12-05'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/3/1_vbhn-bct_2024_04_3.pdf
+    truy_cap: '2026-12-05'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/3/1_vbhn-bct_2024_04_4.pdf
+    truy_cap: '2026-12-05'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/3/1_vbhn-bct_2024_04_5.pdf
+    truy_cap: '2026-12-05'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/3/1_vbhn-bct_2024_04_6.pdf
+    truy_cap: '2026-12-05'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/3/1_vbhn-bct_2024_04_7.pdf
+    truy_cap: '2026-12-05'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/3/1_vbhn-bct_2024_04_8.pdf
+    truy_cap: '2026-12-05'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/04-vbhn-bct-2024.pdf
+  - raw/ocr/04-vbhn-bct-2024.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu toàn văn phần 1 bộ PDF scan bậc A trên datafiles.chinhphu.vn (1_vbhn-bct_2024_04_1.pdf, 61 trang đầu gồm lời nói đầu, Điều 1–3, Phụ lục I và đầu Phụ lục II, SHA-256 4da6994bff5cba7017ddab92139ef7c8180a430cfd00668fe37c10318a6b7827, OCR tại raw/ocr/04-vbhn-bct-2024.ocr.txt và kiểm ảnh PNG trang 1, 3, 5, 6, 7, 8, 9, 10, 61; 7 phần tiếp _2 đến _8 là phần còn lại của Phụ lục II–VIII trên chinhphu.vn docid=209920): Thứ trưởng Nguyễn Sinh Nhật Tân ký xác thực ngày 21-02-2024, hợp nhất Thông tư 31/2015/TT-BCT với 42/2018/TT-BCT, 07/2020/TT-BCT và 02/2024/TT-BCT; đến 22-08-2025 đã bị Thông tư 44/2025/TT-BCT thay thế (Điều 36 khoản 2), chỉ còn áp dụng chuyển tiếp theo khoản 3 Điều 36 Thông tư 44/2025/TT-BCT cho các nước thành viên AANZFTA chưa thực thi Nghị định thư thứ hai.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-05'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Ban hành kèm theo Thông tư này 1. Quy tắc xuất xứ (Phụ lục I).'
+      trang_pdf: 5
+    - dieu: 2
+      noi_dung: 'Điều 2. Thủ tục cấp và kiểm tra Giấy chứng nhận xuất xứ hàng hóa mẫu AANZ³ Thủ tục cấp và kiểm tra C/O mẫu AANZ của Việt Nam thực hiện theo quy định tại:'
+      trang_pdf: 5
+    - dieu: 2
+      khoan: 2
+      noi_dung: '2. Nghị định số 31/2018/NĐ-CP ngày 08 tháng 03 năm 2018 của Chính phủ quy định chi tiết Luật Quản lý ngoại thương về xuất xứ hàng hóa và Thông tư số 05/2018/TT-BCT ngày 03 tháng 4 năm 2018 của Bộ trưởng Bộ Công Thương quy định về xuất xứ hàng hóa.'
+      trang_pdf: 6
+    - dieu: 3
+      noi_dung: 'Điều 3. Tổ chức thực hiện và điều khoản thi hành⁴&⁵ 1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 10 năm 2015. 2. Thông tư này thay thế Thông tư số 33/2009/TT-BCT ngày 11 tháng 11 năm 2009 của Bộ Công Thương thực hiện Quy tắc xuất xứ trong Hiệp định Thành lập khu vực thương mại tự do ASEAN-Úc-Niu di lân.'
+      trang_pdf: 6
+ghi_chu: 'Văn bản hợp nhất Quy tắc xuất xứ AANZFTA giai đoạn 2015–2024 (31/2015/TT-BCT, 42/2018/TT-BCT, 07/2020/TT-BCT, 02/2024/TT-BCT; trong đó 42/2018/TT-BCT đã bị 02/2024/TT-BCT bãi bỏ từ 01-03-2024). Toàn cụm đã được thay thế bởi Thông tư 44/2025/TT-BCT từ 22-08-2025, chỉ còn hiệu lực chuyển tiếp theo khoản 3 Điều 36 TT 44/2025/TT-BCT. Phân biệt với 04/VBHN-BCT ngày 23-01-2014 (nhập khẩu xe máy >= 175 cm3).'
+tu_khoa:
+  - aanzfta
+  - form-aanz
+  - xuat-xu
+  - van-ban-hop-nhat

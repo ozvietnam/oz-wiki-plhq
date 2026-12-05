@@ -1,22 +1,60 @@
 # Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
 so_hieu: 140/VBHN-TT-BCT
+so_hieu_khac:
+  - 140/2026/VBHN-TT-BCT
 loai: VAN_BAN_HOP_NHAT
 ten: Quy định tỷ lệ hao hụt xăng dầu trong hoạt động kinh doanh xăng dầu
 co_quan: BCT
 ngay_ban_hanh: '2026-12-03'
-tinh_trang: CHUA_XAC_MINH
+tinh_trang: CON_HIEU_LUC
 nhanh:
   - kiem-tra-chuyen-nganh/bct
+  - quan-ly-ngoai-thuong/giay-phep
+quan_he:
+  hop_nhat:
+    - 68/2026/TT-BCT
 nguon:
   - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/140-vbhn-bct.signed.pdf
-    bac: A
-    truy_cap: '2026-12-04'
+    truy_cap: '2026-12-05'
+  - url: https://chinhphu.vn/?pageid=27160&docid=220512
+    truy_cap: '2026-12-05'
   - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220512
-    bac: A
     truy_cap: '2026-12-04'
+toan_van: raw/download/datafiles.chinhphu.vn/140-vbhn-tt-bct-2026.pdf
 xac_minh:
-  muc: CHUA_XAC_MINH
-  hieu_luc_da_doi_chieu: false
-  ngay: '2026-12-04'
-  boi: radar-auto-stub
-ghi_chu: 'Stub tự động từ trạm: vanban_chinhphu — chờ tu-tai-toan-van tải PDF bậc A và đối chiếu hiệu lực.'
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu toàn văn PDF lớp chữ bậc A trên datafiles.chinhphu.vn (140-vbhn-bct.signed.pdf, 25 trang, 16 Điều + 9 Phụ lục I–IX, SHA-256 1c8baa12b70d5fb9c430c9e999079d43ef5c67d13dbc03063058dae6e26f9d64) và thẻ chinhphu.vn (docid=220512): Thứ trưởng Bộ Công Thương Nguyễn Việt Sơn ký xác thực ngày 03-12-2026, hợp nhất Thông tư 68/2026/TT-BCT ngày 30-10-2026 (có hiệu lực từ ngày 01-01-2027, thay thế Thông tư 43/2015/TT-BCT) với Quyết định đính chính 3168/QĐ-BCT ngày 28-11-2026; phạm vi điều chỉnh bao gồm hoạt động xuất khẩu, nhập khẩu, tạm nhập tái xuất, chuyển khẩu, gia công xăng dầu xuất khẩu (Điều 1).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-05'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh Thông tư này quy định tỷ lệ hao hụt xăng dầu tối đa trong hoạt động kinh doanh xăng dầu, bao gồm: xuất khẩu, nhập khẩu, kinh doanh tạm nhập tái xuất, kinh doanh chuyển khẩu, gia công xăng dầu xuất khẩu; pha chế xăng dầu; mua bán, phân phối xăng dầu tại thị trường trong nước; tiếp nhận, bảo quản và vận chuyển xăng dầu.'
+      trang_pdf: 1
+      sha256_pdf: 1c8baa12b70d5fb9c430c9e999079d43ef5c67d13dbc03063058dae6e26f9d64
+    - dieu: 2
+      noi_dung: 'Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với thương nhân theo quy định của Luật Thương mại, có hoạt động kinh doanh xăng dầu và tổ chức, cá nhân khác có liên quan đến quản lý tỷ lệ hao hụt xăng dầu trong hoạt động kinh doanh xăng dầu tại thị trường Việt Nam.'
+      trang_pdf: 2
+      sha256_pdf: 1c8baa12b70d5fb9c430c9e999079d43ef5c67d13dbc03063058dae6e26f9d64
+    - dieu: 6
+      noi_dung: 'Điều 6. Tỷ lệ hao hụt xăng dầu công đoạn nhập 1. Hao hụt xăng dầu công đoạn nhập được xác định bằng hiệu số của lượng xăng dầu tại thiết bị chứa xăng dầu của phương tiện vận chuyển hoặc bồn, bể chứa trước khi nhập trừ đi lượng xăng dầu thực tế nhận được tại bồn, bể hoặc lượng xác định tại đồng hồ.'
+      trang_pdf: 3
+      sha256_pdf: 1c8baa12b70d5fb9c430c9e999079d43ef5c67d13dbc03063058dae6e26f9d64
+    - dieu: 7
+      noi_dung: 'Điều 7. Tỷ lệ hao hụt xăng dầu công đoạn xuất 1. Hao hụt xăng dầu công đoạn xuất được xác định bằng hiệu số của lượng xăng dầu xuất đi tại bồn, bể xuất trừ đi lượng nhận tại thiết bị chứa xăng dầu của phương tiện vận chuyển hoặc bồn, bể hoặc lượng xác định tại đồng hồ.'
+      trang_pdf: 4
+      sha256_pdf: 1c8baa12b70d5fb9c430c9e999079d43ef5c67d13dbc03063058dae6e26f9d64
+    - dieu: 11
+      noi_dung: 'Điều 11. Tỷ lệ hao hụt xăng dầu vận chuyển 1. Tỷ lệ hao hụt xăng dầu vận chuyển đường thủy, đường bộ, đường sắt. a) Hao hụt xăng dầu vận chuyển bằng đường thủy, đường bộ, đường sắt được xác định bằng hiệu số giữa lượng xăng dầu xác định tại phương tiện nơi xuất xăng dầu và lượng xăng dầu xác định tại phương tiện nơi nhận xăng dầu;'
+      trang_pdf: 6
+      sha256_pdf: 1c8baa12b70d5fb9c430c9e999079d43ef5c67d13dbc03063058dae6e26f9d64
+    - dieu: 16
+      noi_dung: 'Điều 16. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2027. 2. Thông tư này thay thế Thông tư số 43/2015/TT-BCT ngày 08 tháng 12 năm 2015 của Bộ trưởng Bộ Công Thương quy định tỷ lệ hao hụt xăng dầu trong hoạt động kinh doanh xăng dầu.'
+      trang_pdf: 8
+      sha256_pdf: 1c8baa12b70d5fb9c430c9e999079d43ef5c67d13dbc03063058dae6e26f9d64
+ghi_chu: 'Hợp nhất Thông tư 68/2026/TT-BCT (hiệu lực từ 01-01-2027, thay thế 43/2015/TT-BCT) và Quyết định đính chính 3168/QĐ-BCT (chưa mở mục riêng trong sổ đăng ký).'
+tu_khoa:
+  - xang-dau
+  - hao-hut-xang-dau
+  - tam-nhap-tai-xuat
+  - kinh-doanh-xang-dau

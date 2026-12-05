@@ -3,7 +3,7 @@ id: 492-cd-ttg
 title: "492/CĐ-TTg — Công điện về việc chủ động triển khai các biện pháp cấp bách nhằm giảm ùn ứ và thúc đẩy xuất khẩu nông sản tại các cửa khẩu biên giới phía Bắc"
 type: source
 created: "2026-12-03"
-updated: "2026-12-03"
+updated: "2026-12-04"
 authors:
   - Thủ tướng Chính phủ
 year: 2023
@@ -65,7 +65,7 @@ tags:
 - **Tệp PDF gốc:** `raw/download/files.customs.gov.vn/492-cd-ttg-2023.pdf` (`212.181` bytes, `4` trang PDF scan tải từ Cổng Hải quan `id=85451`, SHA-256 `faeb26f3a5422b2067727cd9ee0c662e3ae20f4a3b3df0c541c2c4658c55d152`; chưa có `.ocr.txt` trong `raw/ocr/`).
 - **Xác minh sau khi đọc trực tiếp ảnh PNG (`4/4` trang):**
   - Bản scan đóng dấu mờ nhận dạng lề phải của Thư viện Pháp luật nhưng lưu hành chính thức trên Cổng Hải quan (`id=85451`) với đầy đủ chữ ký và con dấu đỏ của **Thủ tướng Chính phủ Phạm Minh Chính** tại trang `4` PDF ngày `31/05/2023`.
-  - *(Lưu ý đối chiếu sổ đăng ký:* `registry/van-ban/492-cd-ttg.yaml` hiện ghi nhầm người ký là Phó Thủ tướng Lê Minh Khái trong trường tóm tắt `pham_vi`; thực tế trang `4` PDF gốc xác nhận người ký là **Thủ tướng Phạm Minh Chính**.)*
+  - *(Lưu ý đối chiếu sổ đăng ký:* `registry/van-ban/492-cd-ttg.yaml` trước đây ghi nhầm người ký là Phó Thủ tướng Lê Minh Khái trong trường tóm tắt `pham_vi`, nay đã đính chính thống nhất theo trang `4` PDF gốc là **Thủ tướng Phạm Minh Chính**.)*
 
 ## Nguồn & đối chiếu
 
