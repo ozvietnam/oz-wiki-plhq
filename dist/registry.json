@@ -3,7 +3,7 @@
   "luoc_do_phien_ban": "1.7.0",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
-  "tong": 3406,
+  "tong": 3407,
   "van_ban": [
     {
       "id": "vb:01-2009-tt-bkhcn",
@@ -5538,6 +5538,13 @@
       "van": "9030d2f88482ce95018223b89b5e162cad13a9221ec731aa9c1520f2077061b6",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "32/2017/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "06/2007/QH12"
+          }
+        ],
         "bi_thay_the_boi": [
           {
             "tu": "69/2025/QH15",
@@ -19351,6 +19358,13 @@
             "so_hieu": "113/2017/NĐ-CP",
             "tu_ngay": "2026-01-17",
             "can_cu": "Điều 31 khoản 3 NĐ 26/2026/NĐ-CP (\"… hết hiệu lực kể từ ngày Nghị định này có hiệu lực thi hành\")"
+          }
+        ],
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "32/2017/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "113/2017/NĐ-CP"
           }
         ],
         "bi_bai_bo_boi": [
@@ -96603,6 +96617,53 @@
       "toan_van": "raw/download/congbaocdn.chinhphu.vn/32-2015-tt-bct.pdf",
       "slug": "32-2015-tt-bct",
       "van": "64aa8279177c5c9b6a54537a49a90041267fc3b02f87463553ea70c8a474ff2b",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:32-2017-tt-bct",
+      "so_hieu": "32/2017/TT-BCT",
+      "loai": "THONG_TU",
+      "ten": "Quy định cụ thể và hướng dẫn thi hành một số điều của Luật hóa chất và Nghị định số 113/2017/NĐ-CP ngày 09/10/2017 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật hóa chất",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2017-12-28",
+      "hieu_luc_tu": "2017-12-28",
+      "het_hieu_luc_tu": "2026-01-17",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bct"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "06/2007/QH12",
+          "113/2017/NĐ-CP"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/-quy-dinh-cu-the-va-huong-dan-thi-hanh-mot-so-dieu-cua-luat-.html",
+          "truy_cap": "2026-12-05"
+        },
+        {
+          "url": "https://moit.gov.vn/upload/2005517/20210623/_VB_1514866486718_VB_TT%2032%202017%20BCT.pdf",
+          "truy_cap": "2026-12-05"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?docid=206803&pageid=27160",
+          "truy_cap": "2026-12-05",
+          "ghi_chu": "Trích yếu TT 17/2022/TT-BCT xác nhận số hiệu, ngày ban hành 28-12-2017 và nội dung TT 32/2017/TT-BCT (văn bản sửa đổi)."
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Số hiệu, tiêu đề, ngày ban hành/hiệu lực trên moit.gov.vn (bậc A) + PDF đính kèm 122 trang (bản scan ScandAll, không text layer). Hết hiệu lực: Điều 12 khoản 2 TT 01/2026/TT-BCT (đã có trong sổ, NGUON_A) thay thế TT 32/2017/TT-BCT và TT 17/2022/TT-BCT kể từ 17-01-2026. Trang moit vẫn ghi «Đã có hiệu lực» — trạng thái cổng Bộ chưa cập nhật sau khi bị thay thế; lấy mốc hết hiệu lực theo TT 01/2026.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-05",
+        "boi": "tho-cursor-01@ozvietnam"
+      },
+      "ghi_chu": "TT hướng dẫn Luật Hóa chất 2007 + NĐ 113/2017. Đã được TT 17/2022/TT-BCT sửa đổi, bổ sung; hết hiệu lực từ 17-01-2026 khi TT 01/2026/TT-BCT thay thế. PDF nguồn A là bản scan 122 trang — chưa nạp raw/toan_van trong PR này (phạm vi chỉ 2 tệp sổ+wiki).",
+      "slug": "32-2017-tt-bct",
+      "van": "9f36e1d8ae967025a5a2ae7651d75fc496ad6ef30c6993872f93834fbc9fcae1",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
