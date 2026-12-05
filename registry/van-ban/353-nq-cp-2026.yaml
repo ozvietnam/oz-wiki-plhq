@@ -1,0 +1,34 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 353/NQ-CP
+so_hieu_khac:
+  - 353/NQ-CP/2026
+  - 353/2026/NQ-CP
+loai: NGHI_QUYET
+ten: Phiên họp Chính phủ thường kỳ tháng 10 năm 2026
+co_quan: CP
+ngay_ban_hanh: '2026-11-06'
+hieu_luc_tu: '2026-11-06'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - thue/thue-noi-dia-khau-nk
+  - hai-quan/thu-tuc
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220222
+    truy_cap: '2026-12-05'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/353_nq-cp_06112026-signed.signed.pdf
+    truy_cap: '2026-12-05'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/353-nq-cp.pdf
+  - raw/ocr/353-nq-cp-2026.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF ký số bậc A trên datafiles.chinhphu.vn (353_nq-cp_06112026-signed.signed.pdf, docid=220222, 33 trang, SHA-256 2acfaeb86fec43e010546345c743806d3baf352170e80d6b353c8f1730f60dc6; bản OCR đầy đủ tại raw/ocr/353-nq-cp-2026.ocr.txt và kiểm ảnh trang 9 xác nhận chữ ký TM. Chính phủ - Thủ tướng Lê Minh Hưng ngày 06-11-2026): Nghị quyết phiên họp Chính phủ thường kỳ tháng 10/2026 gồm các Mục I–VI và Phụ lục I (chỉ tiêu KTXH 10 tháng 2026), Phụ lục II (nhiệm vụ cụ thể từng bộ, ngành tháng 11/2026 và thời gian tới). Các nội dung trực tiếp liên quan XNK & Thuế: (1) Mục I tr. 2 nêu đã giảm thuế TTĐB xăng xuống 0% từ 01-11-2026; (2) Mục II.8 tr. 6–7 yêu cầu tháo gỡ thủ tục thuế, hải quan, kiểm tra chuyên ngành, kết nối một cửa liên thông; (3) Phụ lục II mục 3.b tr. 6 giao Bộ Tài chính nghiên cứu, đề xuất phương án đối với các chính sách thuế hết hiệu lực từ 01-01-2027 (trong đó có chính sách giảm VAT 8% theo NQ 204/2025/QH15 hết hạn 31-12-2026); (4) Phụ lục II mục 3.k tr. 7 giao Bộ Tài chính trình kế hoạch cao điểm chống buôn lậu, gian lận thương mại dịp cuối năm 2026–Tết Đinh Mùi 2027; (5) Phụ lục II mục 5.đ tr. 9 giao Bộ Công Thương phòng tránh lẩn tránh và chuyển tải bất hợp pháp; (6) Phụ lục II mục 6.e–g tr. 10 giao Bộ NN&MT hoàn thiện sửa đổi NĐ 38/2026/NĐ-CP về nhập khẩu cây mang bầu đất và tháo gỡ thủ tục nhập khẩu gỗ sơ chế thông thường. Văn bản ban hành theo Mục I–VI (không chia Điều 1..N). Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-05'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Nghị quyết điều hành phiên họp thường kỳ tháng 10/2026 (ngày 06/11/2026). Giao Bộ Tài chính nghiên cứu, đề xuất phương án đối với các chính sách thuế hết hiệu lực từ 01/01/2027 (Phụ lục II mục 3.b) — xác nhận đến thời điểm kiểm tra chưa có văn bản gia hạn VAT 8% sang năm 2027.'
+tu_khoa:
+  - nghi-quyet-phien-hop-chinh-phu
+  - chinh-sach-thue-2027
+  - vat-8-phan-tram
+  - mot-cua-lien-thong

@@ -1,0 +1,37 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 161/2024/NĐ-CP
+loai: NGHI_DINH
+ten: Quy định Danh mục hàng hóa nguy hiểm, vận chuyển hàng hóa nguy hiểm và trình tự, thủ tục cấp giấy phép, cấp giấy chứng nhận hoàn thành chương trình tập huấn cho người lái xe hoặc người áp tải vận chuyển hàng hóa nguy hiểm trên đường bộ
+co_quan: CP
+ngay_ban_hanh: '2024-12-18'
+hieu_luc_tu: '2025-01-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - hai-quan/kiem-tra-giam-sat
+quan_he:
+  sua_doi:
+    - so_hieu: 34/2024/NĐ-CP
+      pham_vi: Điều 31 (sửa đổi tên, căn cứ, phạm vi sang đường thủy nội địa và bãi bỏ Mục I Chương III)
+      tu_ngay: '2025-01-01'
+      can_cu: Điều 31
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/161-nd.signed.pdf
+    bac: A
+    truy_cap: '2026-12-05'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=212127
+    bac: A
+    truy_cap: '2026-11-12'
+toan_van: raw/download/datafiles.chinhphu.vn/161-2024-nd-cp.pdf
+danh_muc_khong_ma_hs: Phụ lục I Danh mục hàng hóa nguy hiểm kèm theo Nghị định chỉ phân loại theo STT, Tên gọi/mô tả, Mã số UN (9 loại), Nhãn hiệu/biểu trưng và Số hiệu nguy hiểm — không gắn mã HS trong bản gốc bậc A.
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã tải PDF ký số bậc A (raw/download/datafiles.chinhphu.vn/161-2024-nd-cp.pdf, 164 trang PDF scan ký số VPCP 25-12-2024 16:37:52 +07:00, SHA-256 3441702e339cfa4801dc6e86557f37b6e988bf41fbb2bddf3492e1f3dda938bb); đã OCR và kiểm tra trang 1–28 gồm trọn phần lời 6 Chương / 33 Điều (Phó Thủ tướng Trần Hồng Hà ký ngày 18-12-2024) và phần đầu Phụ lục I: hiệu lực từ 01-01-2025 (Điều 32 khoản 1), tách phần vận chuyển đường bộ ra khỏi NĐ 34/2024/NĐ-CP và sửa đổi/bãi bỏ một số điều của NĐ 34/2024/NĐ-CP tại Điều 31. Thẻ vanban.chinhphu.vn (docid=212127) timeout khi kiểm từ terminal nên giữ hieu_luc_da_doi_chieu: false để đối chiếu trang tình trạng nguồn A tiếp theo.'
+  hieu_luc_da_doi_chieu: false
+  ngay: '2026-12-05'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Tách phạm vi vận chuyển hàng hóa nguy hiểm bằng phương tiện giao thông cơ giới đường bộ từ NĐ 34/2024/NĐ-CP kể từ 01-01-2025 (Điều 31): giữ 9 loại hàng nguy hiểm theo mã số UN (Đ4), đóng gói hàng nhập khẩu theo khuyến cáo nhà sản xuất (Đ6 khoản 1), thẩm quyền cấp phép 4 cơ quan (BCA, BQP, BCT, UBND tỉnh) và 5 ngưỡng miễn giấy phép (Đ14 khoản 8), phối hợp kiểm tra tại cửa khẩu đường bộ (Đ20 khoản 3) và kiểm tra, giám sát hàng nguy hiểm trong địa bàn hoạt động hải quan của Bộ Tài chính (Đ26).'
+tu_khoa:
+  - hang-nguy-hiem
+  - ma-un
+  - van-tai-duong-bo
+  - giam-sat-hai-quan

@@ -2029,7 +2029,8 @@ export function phanLoaiChuDeDanSuNoiDia(qInfo) {
         + '|bằng\\s+lái\\s+xe|giấy\\s+phép\\s+lái\\s+xe|nồng\\s+độ\\s+cồn'
         + '|giảm\\s+trừ\\s+gia\\s+cảnh|thu\\s+nhập\\s+cá\\s+nhân|tncn|nghỉ\\s+hưu|bảo\\s+hiểm\\s+xã\\s+hội|bhxh'
         + '|trợ\\s+cấp\\s+thôi\\s+việc|trợ\\s+cấp\\s+thất\\s+nghiệp|học\\s+phí|sinh\\s+viên\\s+đại\\s+học'
-        + '|thuê\\s+căn\\s+hộ|tạm\\s+giam|tố\\s+tụng\\s+hình\\s+sự|công\\s+thức\\s+nấu|bóng\\s+đá|việt\\s+vị',
+        + '|thuê\\s+căn\\s+hộ|tạm\\s+giam|tố\\s+tụng\\s+hình\\s+sự|công\\s+thức\\s+nấu|bóng\\s+đá|việt\\s+vị'
+        + '|cho\\s+vay\\s+lãi\\s+nặng|giao\\s+dịch\\s+dân\\s+sự|bộ\\s+luật\\s+dân\\s+sự|khởi\\s+tố\\s+hình\\s+sự|đăng\\s+ký\\s+kết\\s+hôn|tình\\s+trạng\\s+hôn\\s+nhân',
       ).test(src)
     : boundary(
         'ly\\s+hon|chia\\s+tai\\s+san|quyen\\s+su\\s+dung\\s+dat|bang\\s+lai\\s+xe|giay\\s+phep\\s+lai\\s+xe|nong\\s+do\\s+con'
@@ -2038,7 +2039,8 @@ export function phanLoaiChuDeDanSuNoiDia(qInfo) {
         + '|so\\s+do\\s+(?:dat(?:\\s+o)?|nha\\s+(?:dat|o)|quyen\\s+su\\s+dung)'
         + '|thue\\s+can\\s+ho|thua\\s+ke\\s+(?:tai\\s+san|dat|theo\\s+phap\\s+luat|di\\s+san)|khai\\s+nhan\\s+thua\\s+ke'
         + '|(?:lap|nguoi\\s+mat|de\\s+lai)\\s+di\\s+chuc|di\\s+chuc\\s+(?:hop\\s+phap|thua\\s+ke)'
-        + '|(?:lenh|thoi\\s+han|gia\\s+han)\\s+tam\\s+giam|dong\\s+hoc\\s+phi|mien\\s+giam\\s+hoc\\s+phi',
+        + '|(?:lenh|thoi\\s+han|gia\\s+han)\\s+tam\\s+giam|dong\\s+hoc\\s+phi|mien\\s+giam\\s+hoc\\s+phi'
+        + '|cho\\s+vay\\s+lai\\s+nang|giao\\s+dich\\s+dan\\s+su|bo\\s+luat\\s+dan\\s+su|khoi\\s+to\\s+hinh\\s+su|dang\\s+ky\\s+ket\\s+hon|tinh\\s+trang\\s+hon\\s+nhan',
       ).test(src))
     || laChungCuOos
     || laVuotDenDoOos;
