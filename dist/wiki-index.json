@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-05).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 773,
+ "tong": 774,
  "trang": [
   {
    "slug": "dong-bo-quan-diem-phan-loai",
@@ -35151,6 +35151,60 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "32-2017-tt-bct",
+   "duong_dan": "wiki/sources/32-2017-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "32/2017/TT-BCT — Hướng dẫn Luật Hóa chất và Nghị định 113/2017/NĐ-CP (đã hết hiệu lực)",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "hoa-chat",
+    "khai-bao-hoa-chat",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 5,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "32/2017/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2017-12-28",
+     "het_hieu_luc_tu": "2026-01-17",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/-quy-dinh-cu-the-va-huong-dan-thi-hanh-mot-so-dieu-cua-luat-.html"
+    },
+    {
+     "so_hieu": "113/2017/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2017-11-25",
+     "het_hieu_luc_tu": "2026-01-17",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "26/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [
+      "33/2024/NĐ-CP"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-113-2017-nd-cp-24884/19507.htm"
+    },
+    {
+     "so_hieu": "06/2007/QH12",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2008-07-01",
+     "het_hieu_luc_tu": "2026-01-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "69/2025/QH15"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=51260"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "32-2020-tt-byt",
    "duong_dan": "wiki/sources/32-2020-tt-byt.md",
    "loai_trang": "sources",
@@ -39249,6 +39303,16 @@
       "26/2026/TT-BCT"
      ],
      "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-dieu-hanh/-thong-tu-quy-dinh-chi-tiet-mot-so-dieu-cua-cac-nghi-dinh-li.html"
+    },
+    {
+     "so_hieu": "32/2017/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2017-12-28",
+     "het_hieu_luc_tu": "2026-01-17",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/-quy-dinh-cu-the-va-huong-dan-thi-hanh-mot-so-dieu-cua-luat-.html"
     },
     {
      "so_hieu": "40/2025/NĐ-CP",

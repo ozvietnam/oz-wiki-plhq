@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-05).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 6704,
+ "tong": 6709,
  "chunks": [
   {
    "chunk_id": "dong-bo-quan-diem-phan-loai#1",
@@ -140757,6 +140757,175 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "32-2017-tt-bct#1",
+   "slug": "32-2017-tt-bct",
+   "duong_dan": "wiki/sources/32-2017-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "32/2017/TT-BCT — Hướng dẫn Luật Hóa chất và Nghị định 113/2017/NĐ-CP (đã hết hiệu lực)",
+   "muc": "",
+   "noi_dung": "# 32/2017/TT-BCT — Hướng dẫn Luật Hóa chất và NĐ 113/2017/NĐ-CP",
+   "tags": [
+    "hoa-chat",
+    "khai-bao-hoa-chat",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "32/2017/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2017-12-28",
+     "het_hieu_luc_tu": "2026-01-17",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/-quy-dinh-cu-the-va-huong-dan-thi-hanh-mot-so-dieu-cua-luat-.html"
+    },
+    {
+     "so_hieu": "113/2017/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2017-11-25",
+     "het_hieu_luc_tu": "2026-01-17",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "26/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [
+      "33/2024/NĐ-CP"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-113-2017-nd-cp-24884/19507.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "32-2017-tt-bct#2",
+   "slug": "32-2017-tt-bct",
+   "duong_dan": "wiki/sources/32-2017-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "32/2017/TT-BCT — Hướng dẫn Luật Hóa chất và Nghị định 113/2017/NĐ-CP (đã hết hiệu lực)",
+   "muc": "Summary",
+   "noi_dung": "Thông tư số `32/2017/TT-BCT` ngày 28/12/2017 của Bộ trưởng Bộ Công Thương quy định cụ thể và hướng dẫn thi hành một số điều của `06/2007/QH12` (Luật Hóa chất 2007) và [[sources/113-2017-nd-cp]]. Đây là thông tư xương sống cũ về quản lý hóa chất (giấy phép, SDS, kiểm soát…) trước khi Luật Hóa chất 2025 / gói 2026 thay thế.\n\n> [!WARNING] Đã hết hiệu lực\n> Từ **17/01/2026**, [[sources/01-2026-tt-bct]] (Điều 12 khoản 2) **thay thế** thông tư này (và thông tư sửa đổi năm 2022 cùng bộ). Không dùng làm căn cứ hiệu lực hiện hành.",
+   "tags": [
+    "hoa-chat",
+    "khai-bao-hoa-chat",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "32/2017/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2017-12-28",
+     "het_hieu_luc_tu": "2026-01-17",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/-quy-dinh-cu-the-va-huong-dan-thi-hanh-mot-so-dieu-cua-luat-.html"
+    },
+    {
+     "so_hieu": "06/2007/QH12",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2008-07-01",
+     "het_hieu_luc_tu": "2026-01-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "69/2025/QH15"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=51260"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "32-2017-tt-bct#3",
+   "slug": "32-2017-tt-bct",
+   "duong_dan": "wiki/sources/32-2017-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "32/2017/TT-BCT — Hướng dẫn Luật Hóa chất và Nghị định 113/2017/NĐ-CP (đã hết hiệu lực)",
+   "muc": "Tình trạng hiệu lực",
+   "noi_dung": "| Thuộc tính | Giá trị |\n| :--- | :--- |\n| **Số hiệu** | `32/2017/TT-BCT` |\n| **Cơ quan ban hành** | Bộ Công Thương (`BCT`) |\n| **Ngày ban hành** | `2017-12-28` |\n| **Ngày có hiệu lực** | `2017-12-28` (theo trang moit.gov.vn) |\n| **Ngày hết hiệu lực** | `2026-01-17` |\n| **Tình trạng** | `HET_HIEU_LUC` |\n| **Hướng dẫn** | `06/2007/QH12`, [[sources/113-2017-nd-cp]] |\n| **Bị sửa đổi bởi** | Thông tư BCT năm 2022 ([vanban.chinhphu.vn `docid=206803`](https://vanban.chinhphu.vn/?docid=206803&pageid=27160)) — số hiệu chưa có mục sổ riêng |\n| **Bị thay thế bởi** | [[sources/01-2026-tt-bct]] Điều 12 khoản 2 |",
+   "tags": [
+    "hoa-chat",
+    "khai-bao-hoa-chat",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "32/2017/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2017-12-28",
+     "het_hieu_luc_tu": "2026-01-17",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/-quy-dinh-cu-the-va-huong-dan-thi-hanh-mot-so-dieu-cua-luat-.html"
+    },
+    {
+     "so_hieu": "06/2007/QH12",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2008-07-01",
+     "het_hieu_luc_tu": "2026-01-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "69/2025/QH15"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=51260"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "32-2017-tt-bct#4",
+   "slug": "32-2017-tt-bct",
+   "duong_dan": "wiki/sources/32-2017-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "32/2017/TT-BCT — Hướng dẫn Luật Hóa chất và Nghị định 113/2017/NĐ-CP (đã hết hiệu lực)",
+   "muc": "Nguồn đã đối chiếu",
+   "noi_dung": "| Bậc | URL | Ghi chú |\n| :--- | :--- | :--- |\n| A | [moit.gov.vn — trang văn bản](https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/-quy-dinh-cu-the-va-huong-dan-thi-hanh-mot-so-dieu-cua-luat-.html) | Số hiệu, tiêu đề, ngày BH/HL, người ký (Thứ trưởng Đỗ Thắng Hải). Trạng thái cổng vẫn «Đã có hiệu lực» — lệch với TT 01/2026. |\n| A | [PDF đính kèm moit (122 trang, scan)](https://moit.gov.vn/upload/2005517/20210623/_VB_1514866486718_VB_TT%2032%202017%20BCT.pdf) | Bản scan, chưa nạp `raw/` trong PR này. |\n| A | [vanban.chinhphu.vn `docid=206803`](https://vanban.chinhphu.vn/?docid=206803&pageid=27160) | Trích yếu thông tư sửa đổi 2022 xác nhận số hiệu / ngày BH của TT 32/2017. |\n| A (sổ) | [[sources/01-2026-tt-bct]] | Căn cứ hết hiệu lực (thay thế từ 17-01-2026). |",
+   "tags": [
+    "hoa-chat",
+    "khai-bao-hoa-chat",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "32-2017-tt-bct#5",
+   "slug": "32-2017-tt-bct",
+   "duong_dan": "wiki/sources/32-2017-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "32/2017/TT-BCT — Hướng dẫn Luật Hóa chất và Nghị định 113/2017/NĐ-CP (đã hết hiệu lực)",
+   "muc": "Chưa đối chiếu trong PR này",
+   "noi_dung": "- Toàn văn điều khoản (PDF scan không text layer; chưa OCR/nạp `toan_van`).\n- Chi tiết các điều bị thông tư sửa đổi 2022 chỉnh (chỉ ghi nhận quan hệ ở mức tiêu đề; số hiệu sửa đổi chưa có mục sổ — ngoài phạm vi PR một số hiệu).\n- Mục sổ `06/2007/QH12` đã có YAML nhưng chưa có trang `wiki/sources/06-2007-qh12.md` — để thẻ bổ sung sổ riêng; trang này ghi số hiệu dạng chữ thường.",
+   "tags": [
+    "hoa-chat",
+    "khai-bao-hoa-chat",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "06/2007/QH12",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2008-07-01",
+     "het_hieu_luc_tu": "2026-01-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "69/2025/QH15"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=51260"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "32-2020-tt-byt#1",
    "slug": "32-2020-tt-byt",
    "duong_dan": "wiki/sources/32-2020-tt-byt.md",
@@ -156541,6 +156710,16 @@
       "48/2026/TT-BCT"
      ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214097&classid=1"
+    },
+    {
+     "so_hieu": "32/2017/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2017-12-28",
+     "het_hieu_luc_tu": "2026-01-17",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/-quy-dinh-cu-the-va-huong-dan-thi-hanh-mot-so-dieu-cua-luat-.html"
     },
     {
      "so_hieu": "26/2026/TT-BCT",

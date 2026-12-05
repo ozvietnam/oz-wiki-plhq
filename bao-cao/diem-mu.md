@@ -1,13 +1,13 @@
 # Báo cáo điểm mù — 2026-12-05
 
-Tổng 3076 điểm: **11 cao**, 36 vừa, 3029 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3075 điểm: **11 cao**, 35 vừa, 3029 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
 | Nhóm | Mức | Số điểm | Luồng việc |
 |---|---|---|---|
 | Sắp hết hiệu lực (≤60 ngày) | Cao | 11 | `hieu-luc` |
-| Wiki nhắc văn bản chưa đăng ký | Vừa | 22 | `lien-ket-cheo` |
+| Wiki nhắc văn bản chưa đăng ký | Vừa | 21 | `lien-ket-cheo` |
 | Sắp có hiệu lực (≤60 ngày) | Vừa | 14 | `doc-hieu` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
 | TB-TCHQ cá biệt chưa đối chiếu nguồn A | Thấp | 1367 | `tb-tchq` |
@@ -32,7 +32,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **51/2019/NĐ-CP hết hiệu lực ngày 2027-01-05** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 51/2019/NĐ-CP.
 - [ ] **72/2026/NĐ-CP hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 72/2026/NĐ-CP.
 
-## Wiki nhắc văn bản chưa đăng ký (22)
+## Wiki nhắc văn bản chưa đăng ký (21)
 
 - [ ] **Wiki nhắc 379/QĐ-BNN-KHCN nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2018-tt-bnnptnt.md).
 - [ ] **Wiki nhắc 1121/QĐ-BNN-KHCN nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2018-tt-bnnptnt.md).
@@ -51,7 +51,6 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **Wiki nhắc 42/2009/QH12 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/36-2026-tt-bkhcn.md).
 - [ ] **Wiki nhắc 09/2022/QH15 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/36-2026-tt-bkhcn.md).
 - [ ] **Wiki nhắc 15/2026/TT-BCT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/38-2025-tt-bct.md).
-- [ ] **Wiki nhắc 32/2017/TT-BCT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/38-2025-tt-bct.md).
 - [ ] **Wiki nhắc 139/2025/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/38-2025-tt-bct.md).
 - [ ] **Wiki nhắc 190/2025/QH15 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/38-2025-tt-bct.md).
 - [ ] **Wiki nhắc 116/2017/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/60-2023-nd-cp.md).
