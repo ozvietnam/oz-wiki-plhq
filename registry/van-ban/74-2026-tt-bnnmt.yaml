@@ -1,25 +1,52 @@
 # Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
 so_hieu: 74/2026/TT-BNNMT
+so_hieu_khac:
+  - QCVN 107:2026/BNNMT
 loai: THONG_TU
 ten: Ban hành Quy chuẩn kỹ thuật quốc gia về giám sát một số thông số chất lượng không khí bằng công nghệ viễn thám
 co_quan: BNNMT
 ngay_ban_hanh: '2026-11-30'
-tinh_trang: CHUA_XAC_MINH
+hieu_luc_tu: '2027-07-01'
+tinh_trang: CHUA_CO_HIEU_LUC
 nhanh:
   - kiem-tra-chuyen-nganh/bnnmt
+quan_he:
+  huong_dan:
+    - 68/2006/QH11
+    - 35/2018/QH14
+    - 70/2025/QH15
+    - 22/2026/NĐ-CP
 nguon:
   - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/74-bnnmt.signed.pdf
-    bac: A
-    truy_cap: '2026-12-03'
+    truy_cap: '2026-12-05'
   - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/74-bnnmt-kem.pdf
-    bac: A
-    truy_cap: '2026-12-03'
+    truy_cap: '2026-12-05'
   - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220487
-    bac: A
     truy_cap: '2026-12-03'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/74-2026-tt-bnnmt.pdf
+  - raw/download/datafiles.chinhphu.vn/74-2026-tt-bnnmt-kem.pdf
 xac_minh:
-  muc: CHUA_XAC_MINH
-  hieu_luc_da_doi_chieu: false
-  ngay: '2026-12-03'
-  boi: radar-auto-stub
-ghi_chu: 'Stub tự động từ trạm: vanban_chinhphu — chờ tu-tai-toan-van tải PDF bậc A và đối chiếu hiệu lực.'
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu toàn văn 2 tệp PDF lớp chữ bậc A trên datafiles.chinhphu.vn (74-bnnmt.signed.pdf 2 trang, 3 Điều, SHA-256 03c39c1bb02e7e9fb3b111fa536e8e746320e3f496fcac08ea41b153358efc55 và 74-bnnmt-kem.pdf 15 trang toàn văn QCVN 107:2026/BNNMT kèm 3 Phụ lục kỹ thuật ảnh vệ tinh, SHA-256 543a0f33942a057c09979da17bdf01d87c857b77d340c0707e4d7d9f03a3f304): Thứ trưởng Nguyễn Thị Loan ký ngày 30-11-2026; ban hành QCVN 107:2026/BNNMT về giám sát bụi PM2.5, NO2, SO2, CO, O3, CH4 bằng dữ liệu ảnh viễn thám quang học/phổ kế, áp dụng cho cơ quan quản lý và tổ chức, cá nhân sử dụng công nghệ viễn thám quan trắc chất lượng không khí; có hiệu lực thi hành từ ngày 01-07-2027 (Điều 2).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-05'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về giám sát một số thông số chất lượng không khí bằng công nghệ viễn thám, số hiệu QCVN 107:2026/BNNMT.'
+      trang_pdf: 1
+      sha256_pdf: 03c39c1bb02e7e9fb3b111fa536e8e746320e3f496fcac08ea41b153358efc55
+    - dieu: 2
+      noi_dung: 'Điều 2. Hiệu lực thi hành Thông tư này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2027.'
+      trang_pdf: 1
+      sha256_pdf: 03c39c1bb02e7e9fb3b111fa536e8e746320e3f496fcac08ea41b153358efc55
+    - dieu: 3
+      noi_dung: 'Điều 3. Tổ chức thực hiện 1. Các Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, Sở Nông nghiệp và Môi trường các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này.'
+      trang_pdf: 1
+      sha256_pdf: 03c39c1bb02e7e9fb3b111fa536e8e746320e3f496fcac08ea41b153358efc55
+ghi_chu: 'Chưa có hiệu lực đến trước 01-07-2027. Ban hành QCVN 107:2026/BNNMT (không kèm bảng mã HS; quy chuẩn kỹ thuật về giám sát chất lượng không khí bằng ảnh viễn thám).'
+tu_khoa:
+  - qcvn-107-2026-bnnmt
+  - vien-tham
+  - chat-luong-khong-khi

@@ -4,22 +4,60 @@ loai: THONG_TU
 ten: Quy định về quản lý giống cây trồng lâm nghiệp và các biện pháp lâm sinh
 co_quan: BNNMT
 ngay_ban_hanh: '2026-11-28'
-tinh_trang: CHUA_XAC_MINH
+hieu_luc_tu: '2027-01-15'
+tinh_trang: CHUA_CO_HIEU_LUC
 nhanh:
-  - chua-phan-loai
+  - kiem-tra-chuyen-nganh/bnnmt
+  - quan-ly-ngoai-thuong/giay-phep
+quan_he:
+  huong_dan:
+    - 146/2025/QH15
 nguon:
   - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/64-bnnmt.signed.pdf
-    bac: A
-    truy_cap: '2026-12-03'
+    truy_cap: '2026-12-05'
   - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/64-bnnmt-kem.pdf
-    bac: A
-    truy_cap: '2026-12-03'
+    truy_cap: '2026-12-05'
+  - url: https://chinhphu.vn/?pageid=27160&docid=220485
+    truy_cap: '2026-12-05'
   - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220485
-    bac: A
     truy_cap: '2026-12-03'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/64-2026-tt-bnnmt.pdf
+  - raw/download/datafiles.chinhphu.vn/64-2026-tt-bnnmt-kem.pdf
 xac_minh:
-  muc: CHUA_XAC_MINH
-  hieu_luc_da_doi_chieu: false
-  ngay: '2026-12-03'
-  boi: radar-auto-stub
-ghi_chu: Stub tự động từ thẻ nhu cầu (#892) — chờ tu-tai-toan-van tải PDF bậc A và đối chiếu hiệu lực.
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu toàn văn 2 tệp PDF bậc A trên datafiles.chinhphu.vn (64-bnnmt.signed.pdf 39 trang, 25 Điều, SHA-256 3f5cac9f1bc3bf10d2d75d6196ea16413b39496fadfe01fce87c38a5219d7192 và 64-bnnmt-kem.pdf 52 trang gồm Phụ lục I Mẫu 01–14, Phụ lục II mã số giống/nguồn giống, Phụ lục III danh mục 32 loài cây trồng lâm nghiệp chính KHÔNG gắn mã HS, Phụ lục IV chỉ tiêu nghiệm thu, SHA-256 27a342187600d4aca1898bd33476653f517e58bc4bd061c3416f46745eacc285) cùng thẻ chinhphu.vn (docid=220485): Thứ trưởng Nguyễn Quốc Trị ký ngày 28-11-2026; Điều 10 quy định xuất khẩu, nhập khẩu giống cây trồng lâm nghiệp (tuân thủ CITES, kiểm dịch thực vật, giấy phép XK/NK do Chủ tịch UBND cấp tỉnh cấp trong 04 ngày làm việc cho giống chưa công nhận phục vụ nghiên cứu/khảo nghiệm/hội chợ/quà tặng, hiệu lực tối đa 12 tháng, theo Mẫu 12–14 Phụ lục I); có hiệu lực thi hành từ ngày 15-01-2027 (Điều 24 khoản 1), làm hết hiệu lực các TT 29/2018/TT-BNNPTNT, 15/2019/TT-BNNPTNT, 17/2022/TT-BNNPTNT, 24/2024/TT-BNNPTNT.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-05'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh Thông tư này quy định chi tiết Điều 44 về phát triển giống cây trồng lâm nghiệp và Điều 45 về biện pháp lâm sinh của Luật Lâm nghiệp số 16/2017/QH14, được sửa đổi, bổ sung bởi Luật số 16/2023/QH15, Luật số 31/2024/QH15 và Luật số 146/2025/QH15; quy định nghiệm thu công trình lâm sinh, bảo vệ rừng và trồng cây phân tán.'
+      trang_pdf: 1
+      sha256_pdf: 3f5cac9f1bc3bf10d2d75d6196ea16413b39496fadfe01fce87c38a5219d7192
+    - dieu: 2
+      noi_dung: 'Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với cơ quan nhà nước, tổ chức, hộ gia đình, cá nhân, cộng đồng dân cư có hoạt động liên quan đến các nội dung quy định tại Điều 1 Thông tư này.'
+      trang_pdf: 1
+      sha256_pdf: 3f5cac9f1bc3bf10d2d75d6196ea16413b39496fadfe01fce87c38a5219d7192
+    - dieu: 9
+      noi_dung: 'Điều 9. Lựa chọn loài cây trồng lâm nghiệp và Danh mục loài cây trồng lâm nghiệp chính 1. Việc lựa chọn loài cây trồng lâm nghiệp đối với rừng đặc dụng đáp ứng một trong các tiêu chí sau: a) Loài cây bản địa có phân bố trong khu rừng đặc dụng đó đối với vườn quốc gia, khu dự trữ thiên nhiên, khu bảo tồn loài - sinh cảnh;'
+      trang_pdf: 15
+      sha256_pdf: 3f5cac9f1bc3bf10d2d75d6196ea16413b39496fadfe01fce87c38a5219d7192
+    - dieu: 10
+      noi_dung: 'Điều 10. Xuất khẩu, nhập khẩu giống cây trồng lâm nghiệp 1. Việc xuất khẩu, nhập khẩu giống cây trồng lâm nghiệp thuộc Phụ lục Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp (sau đây gọi là CITES) thực hiện theo quy định của Bộ trưởng Bộ Nông nghiệp và Môi trường về Danh mục, chế độ quản lý loài nguy cấp, quý, hiếm và thực thi CITES.'
+      trang_pdf: 16
+      sha256_pdf: 3f5cac9f1bc3bf10d2d75d6196ea16413b39496fadfe01fce87c38a5219d7192
+    - dieu: 24
+      noi_dung: 'Điều 24. Điều khoản thi hành 1. Thông tư này có hiệu lực thi hành từ ngày 15 tháng 01 năm 2027.'
+      trang_pdf: 38
+      sha256_pdf: 3f5cac9f1bc3bf10d2d75d6196ea16413b39496fadfe01fce87c38a5219d7192
+    - dieu: 25
+      noi_dung: 'Điều 25. Điều khoản chuyển tiếp 1. Hồ sơ đề nghị công nhận giống, công nhận nguồn giống, cấp giấy phép xuất khẩu, nhập khẩu giống cây trồng lâm nghiệp đã được cơ quan, người có thẩm quyền tiếp nhận trước ngày Thông tư này có hiệu lực mà chưa có kết quả thì tiếp tục được giải quyết theo quy định của pháp luật tại thời điểm tiếp nhận, trừ trường hợp tổ chức, cá nhân đề nghị thực hiện theo quy định của Thông tư này.'
+      trang_pdf: 38
+      sha256_pdf: 3f5cac9f1bc3bf10d2d75d6196ea16413b39496fadfe01fce87c38a5219d7192
+ghi_chu: 'Chưa có hiệu lực đến trước 15-01-2027. Phụ lục III liệt kê 32 loài cây trồng lâm nghiệp chính chỉ gồm tên tiếng Việt và tên khoa học, không kèm mã HS. Điều 10 quy định giấy phép XK/NK giống cây trồng lâm nghiệp.'
+tu_khoa:
+  - giong-cay-trong-lam-nghiep
+  - giay-phep-xnk
+  - cites
+  - lam-sinh

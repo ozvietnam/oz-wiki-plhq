@@ -1,22 +1,49 @@
 # Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
 so_hieu: 427/2026/NĐ-CP
 loai: NGHI_DINH
-ten: Sửa đổi, bổ sung một số điều của Nghị định số 19/2023/NĐ-CР ngày 28 tháng 4 năm 2023 của Chính phủ quy định chi tiết một số điều của Luật Phòng, chống rửa tiền
+ten: Sửa đổi, bổ sung một số điều của Nghị định số 19/2023/NĐ-CP ngày 28 tháng 4 năm 2023 của Chính phủ quy định chi tiết một số điều của Luật Phòng, chống rửa tiền
 co_quan: CP
 ngay_ban_hanh: '2026-11-30'
-tinh_trang: CHUA_XAC_MINH
+hieu_luc_tu: '2026-12-01'
+tinh_trang: CON_HIEU_LUC
 nhanh:
-  - chua-phan-loai
+  - bo-may
 nguon:
   - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/427_2026_ndcp_30112026-signed.signed.pdf
-    bac: A
-    truy_cap: '2026-12-03'
+    truy_cap: '2026-12-05'
+  - url: https://chinhphu.vn/?pageid=27160&docid=220440
+    truy_cap: '2026-12-05'
   - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220440
-    bac: A
     truy_cap: '2026-12-03'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/427-2026-nd-cp.pdf
+  - raw/ocr/427-2026-nd-cp.ocr.txt
 xac_minh:
-  muc: CHUA_XAC_MINH
-  hieu_luc_da_doi_chieu: false
-  ngay: '2026-12-03'
-  boi: radar-auto-stub
-ghi_chu: Stub tự động từ thẻ nhu cầu (#891) — chờ tu-tai-toan-van tải PDF bậc A và đối chiếu hiệu lực.
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu toàn văn PDF scan bậc A trên datafiles.chinhphu.vn (427_2026_ndcp_30112026-signed.signed.pdf, 6 trang, SHA-256 bc3c80e3d1b3256ab0f37c7addefaa9df0e8fbc99807f7a12889d0e71899b875, OCR tại raw/ocr/427-2026-nd-cp.ocr.txt và đọc trực tiếp toàn bộ 6 trang ảnh PNG) cùng thẻ chinhphu.vn (docid=220440): Phó Thủ tướng Nguyễn Văn Thắng ký thay Thủ tướng Chính phủ ngày 30-11-2026; gồm 4 Điều, sửa đổi bổ sung các Điều 6, 7, 11 của Nghị định 19/2023/NĐ-CP (bổ sung ngưỡng 1.000 USD với giao dịch tài sản mã hóa, giao dịch chưa hoàn thành, xác minh khách hàng rủi ro thấp trong 15 ngày làm việc, tiêu chí chủ sở hữu hưởng lợi với cá nhân/tổ chức/quỹ/ủy thác/bảo hiểm nhân thọ, chuyển giao hồ sơ phòng chống rửa tiền); có hiệu lực thi hành từ ngày 01-12-2026 (Điều 4 khoản 1), đã được hợp nhất tại 120/2026/VBHN-NĐ-NHNN; đang còn hiệu lực. Đã sửa lỗi ký tự Kirin 19/2023/NĐ-CР thành Latin CP.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-05'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: '“b) Khi khách hàng không có tài khoản hoặc có tài khoản nhưng không giao dịch trong thời gian 6 tháng liên tục trước đó thực hiện một hoặc nhiều giao dịch để nộp, rút, trả tiền hoặc chuyển tiền có tổng giá trị từ 400.000.000 đồng'
+      trang_pdf: 1
+    - dieu: 1
+      khoan: 2
+      noi_dung: 'tài khoản, ví tài sản mã hóa nhưng không giao dịch trong thời gian 6 tháng liên tục trước đó thực hiện một giao dịch hoặc nhiều giao dịch tài sản mã hóa tại tổ chức cung cấp dịch vụ tài sản mã hóa có tổng giá trị quy đổi tương đương 1.000 đô la Mỹ trở lên trong một ngày.”'
+      trang_pdf: 2
+    - dieu: 2
+      noi_dung: '“Điều 7. Tiêu chí xác định chủ sở hữu hưởng lợi 1. Chủ sở hữu hưởng lợi đối với khách hàng là cá nhân được xác định như sau:'
+      trang_pdf: 3
+    - dieu: 3
+      noi_dung: 'Điều 3. Sửa đổi, bổ sung một số điểm, khoản của Điều 11'
+      trang_pdf: 5
+    - dieu: 4
+      noi_dung: 'Điều 4. Điều khoản thi hành 1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 12 năm 2026.'
+      trang_pdf: 5
+ghi_chu: 'Sửa đổi, bổ sung Nghị định 19/2023/NĐ-CP (chưa mở mục riêng trong sổ đăng ký) thi hành Luật Phòng, chống rửa tiền 14/2022/QH15 sửa đổi bởi 23/2026/QH16; đã được NHNN hợp nhất tại 120/2026/VBHN-NĐ-NHNN (01-12-2026).'
+tu_khoa:
+  - phong-chong-rua-tien
+  - chu-so-huu-huong-loi
+  - tai-san-ma-hoa
+  - nhan-biet-khach-hang
