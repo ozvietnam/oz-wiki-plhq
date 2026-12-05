@@ -1,0 +1,99 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 90/2026/NĐ-CP
+loai: NGHI_DINH
+ten: Quy định xử phạt vi phạm hành chính trong lĩnh vực y tế
+co_quan: CP
+ngay_ban_hanh: '2026-03-30'
+hieu_luc_tu: '2026-05-15'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/byt
+quan_he:
+  thay_the:
+    - so_hieu: 117/2020/NĐ-CP
+      tu_ngay: '2026-05-15'
+      can_cu: Điều 115 khoản 1 và khoản 2 điểm a NĐ 90/2026/NĐ-CP
+nguon:
+  - url: https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-90-2026-nd-cp-469243/63991.htm
+    truy_cap: '2026-12-05'
+  - url: https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/15/469243-1776161409_v1_1776215128_signed.pdf
+    truy_cap: '2026-12-05'
+toan_van: raw/download/congbaocdn.chinhphu.vn/90-2026-nd-cp.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF ký số Công báo số 213 ngày 15-04-2026 (congbao.chinhphu.vn 469243/63991, 156 trang có lớp chữ tại raw/download/congbaocdn.chinhphu.vn/90-2026-nd-cp.pdf, SHA-256 84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb): Phó Thủ tướng Lê Thành Long ký ngày 30-03-2026; cấu trúc 4 Chương, 117 Điều. Điều 115 khoản 1 quy định có hiệu lực thi hành từ ngày 15-05-2026; Điều 115 khoản 2 bãi bỏ toàn bộ Nghị định 117/2020/NĐ-CP, đồng thời bãi bỏ Điều 2 và khoản 1 Điều 3 Nghị định 124/2021/NĐ-CP và Điều 2 Nghị định 371/2025/NĐ-CP (hai nghị định này chưa có trong sổ nên ghi nhận tại pham_vi/ghi_chu, không khai quan_he). Đã kiểm tra Công báo và hệ thống văn bản Chính phủ đến ngày 2026-12-05: chưa có văn bản thay thế hay sửa đổi, đang CON_HIEU_LUC.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-05'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      khoan: 1
+      noi_dung: Nghị định này quy định về hành vi vi phạm hành chính, hình thức, mức xử phạt, biện pháp khắc phục hậu quả đối với từng hành vi vi phạm hành chính, thẩm quyền lập biên bản, thẩm quyền xử phạt vi phạm hành chính theo từng chức danh đối với hành vi vi phạm hành chính trong lĩnh vực y tế.
+      trang_pdf: 2
+      sha256_pdf: 84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb
+    - dieu: 13
+      khoan: 3
+      diem: b
+      noi_dung: Nhập khẩu mẫu máu, huyết thanh, huyết tương, nước tiểu, phân, dịch tiết cơ thể người, các mẫu khác từ người có chứa hoặc có khả năng chứa tác nhân gây bệnh truyền nhiễm cho người, các chủng vi sinh vật, mẫu có chứa vi sinh vật có khả năng gây bệnh cho người nhập khẩu nhằm mục đích dự phòng, nghiên cứu, chẩn đoán, chữa bệnh mà chưa có giấy phép nhập khẩu.
+      trang_pdf: 17
+      sha256_pdf: 84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb
+    - dieu: 60
+      khoan: 5
+      diem: c
+      noi_dung: Nhập khẩu thuốc, nguyên liệu làm thuốc không có giấy đăng ký lưu hành, trừ trường hợp thuốc, nguyên liệu làm thuốc không phải đăng ký trước khi lưu hành hoặc nhập khẩu thuốc, nguyên liệu làm thuốc không có giấy phép nhập khẩu, trừ trường hợp thuốc, nguyên liệu làm thuốc không phải cấp phép nhập khẩu trước khi lưu hành theo quy định của pháp luật hoặc nhập khẩu thuốc, nguyên liệu làm thuốc có một trong các thông tin về hoạt chất, nồng độ/hàm lượng, dạng bào chế, cơ sở sản xuất không phù hợp với giấy phép nhập khẩu;
+      trang_pdf: 88
+      sha256_pdf: 84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb
+    - dieu: 60
+      khoan: 9
+      noi_dung: Buộc đưa ra khỏi lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam hoặc tái xuất đối với thuốc, nguyên liệu làm thuốc do thực hiện hành vi quy định tại điểm c, d, e, h khoản 3 và các khoản 4, 5, 6 Điều này. Trường hợp không áp dụng được biện pháp này thì buộc tiêu hủy.
+      trang_pdf: 90
+      sha256_pdf: 84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb
+    - dieu: 64
+      khoan: 1
+      noi_dung: 'Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với một trong các hành vi sau đây: a) Nhập khẩu, mua, bán buôn thuốc, nguyên liệu làm thuốc không còn nguyên vẹn bao bì thương phẩm của nhà sản xuất, trừ trường hợp được phép theo quy định của pháp luật; b) Nhập khẩu dược liệu không ghi xuất xứ của dược liệu trên bao bì ngoài của dược liệu.'
+      trang_pdf: 95
+      sha256_pdf: 84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb
+    - dieu: 68
+      khoan: 2
+      noi_dung: Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với hành vi đưa sản phẩm mỹ phẩm ra lưu thông khi chưa được cơ quan nhà nước có thẩm quyền cấp số tiếp nhận phiếu công bố sản phẩm mỹ phẩm hoặc hành vi đưa sản phẩm mỹ phẩm ra lưu thông đối với tổ chức, cá nhân chịu trách nhiệm đưa sản phẩm ra thị trường sau thời điểm số tiếp nhận phiếu công bố sản phẩm mỹ phẩm hết thời hạn.
+      trang_pdf: 101
+      sha256_pdf: 84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb
+    - dieu: 71
+      khoan: 2
+      diem: b
+      noi_dung: Không dừng việc thực hiện thủ tục thông quan hàng hóa và không có văn bản báo cáo với Hải quan cửa khẩu nơi dự kiến thông quan hàng hóa để dừng thủ tục thông quan và cơ quan nơi đã cấp số lưu hành để thu hồi số lưu hành đối với trường hợp bản kết quả phân loại đã bị thu hồi nhưng chưa thực hiện thủ tục thông quan hàng hóa;
+      trang_pdf: 104
+      sha256_pdf: 84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb
+    - dieu: 73
+      khoan: 4
+      diem: a
+      noi_dung: Lưu hành thiết bị y tế trên thị trường khi chưa có số lưu hành, số đăng ký lưu hành, giấy chứng nhận đăng ký lưu hành, giấy phép nhập khẩu theo các quy định về quản lý thiết bị y tế hoặc trường hợp thiết bị y tế không thuộc danh mục phải cấp giấy phép nhập khẩu (trừ hóa chất, chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế chỉ có một mục đích là khử khuẩn thiết bị y tế) và chưa có bản phân loại là thiết bị y tế thuộc loại C, D được công bố thông tin trên Cổng thông tin điện tử của Bộ Y tế;
+      trang_pdf: 109
+      sha256_pdf: 84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb
+    - dieu: 75
+      noi_dung: 'Điều 75. Vi phạm các quy định về nhập khẩu thiết bị y tế 1. Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với một trong các hành vi sau đây: a) Hồ sơ đề nghị cấp giấy phép nhập khẩu không bảo đảm tính hợp pháp theo quy định của pháp luật; b) Tổ chức, cá nhân thực hiện nhập khẩu thiết bị y tế đã có số lưu hành khi không đáp ứng các điều kiện theo quy định của pháp luật; c) Hồ sơ đề nghị cấp giấy chứng nhận lưu hành tự do thiết bị y tế không bảo đảm tính hợp pháp theo quy định của pháp luật. d) Không lưu giữ các giấy tờ, tài liệu trong hồ sơ công bố đủ điều kiện mua bán thiết bị y tế thuộc loại B, C, D đã nộp. 2. Hình thức xử phạt bổ sung: Đình chỉ hoạt động có liên quan đến hành vi vi phạm trong thời hạn từ 01 tháng đến 03 tháng đối với hành vi quy định tại khoản 1 Điều này.'
+      trang_pdf: 112
+      sha256_pdf: 84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb
+    - dieu: 76
+      khoan: 2
+      noi_dung: 'Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với một trong các hành vi sau đây: a) Cơ sở thực hiện nhập khẩu nguyên liệu sản xuất thiết bị y tế và chất ngoại kiểm có chứa chất ma túy và tiền chất chưa đăng tải hồ sơ công bố trên Cổng thông tin điện tử về quản lý thiết bị y tế tại các tỉnh, thành phố; b) Cơ sở nhập khẩu, xuất khẩu không thực hiện lại việc công bố nồng độ, hàm lượng ma túy và tiền chất khi có bất kỳ thay đổi trong hồ sơ đã công bố; c) Không lưu giữ các giấy tờ, tài liệu trong hồ sơ công bố đủ điều kiện mua bán thiết bị y tế thuộc loại B, C, D đã nộp.'
+      trang_pdf: 112
+      sha256_pdf: 84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb
+    - dieu: 107
+      khoan: 4
+      noi_dung: 'Cục trưởng Cục Hải quan có quyền: a) Phạt cảnh cáo; b) Phạt tiền đến 50.000.000 đồng đối với vi phạm hành chính về y tế dự phòng và phòng, chống HIV/AIDS; đến 100.000.000 đồng đối với vi phạm hành chính về dược, mỹ phẩm và thiết bị y tế; c) Tịch thu tang vật, phương tiện vi phạm hành chính; d) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn; đ) Áp dụng biện pháp khắc phục hậu quả quy định tại khoản 3 Điều 3 Nghị định này.'
+      trang_pdf: 144
+      sha256_pdf: 84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb
+    - dieu: 115
+      noi_dung: 'Điều 115. Hiệu lực thi hành 1. Nghị định này có hiệu lực thi hành từ ngày 15 tháng 5 năm 2026. 2. Các quy định sau đây hết hiệu lực thi hành kể từ ngày Nghị định này có hiệu lực: a) Nghị định số 117/2020/NĐ-CP ngày 28 tháng 9 năm 2020 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực y tế; b) Điều 2 và khoản 1 Điều 3 Nghị định số 124/2021/NĐ-CP ngày 28 tháng 12 năm 2021 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 115/2018/NĐ-CP ngày 04 tháng 9 năm 2018 của Chính phủ quy định xử phạt vi phạm hành chính về an toàn thực phẩm và Nghị định số 117/2020/NĐ-CP ngày 28 tháng 9 năm 2020 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực y tế; c) Điều 2 Nghị định số 371/2025/NĐ-CP ngày 31 tháng 12 năm 2025 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 77/2013/NĐ-CP ngày 17 tháng 7 năm 2013 của Chính phủ quy định chi tiết thi hành Luật phòng, chống tác hại của thuốc lá về một số biện pháp phòng, chống tác hại của thuốc lá và Nghị định số 117/2020/NĐ-CP ngày 28 tháng 9 năm 2020 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực y tế.'
+      trang_pdf: 154
+      sha256_pdf: 84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb
+ghi_chu: 'Nghị định hiện hành về xử phạt vi phạm hành chính trong lĩnh vực y tế từ 15-05-2026 (thay thế NĐ 117/2020/NĐ-CP, đồng thời làm hết hiệu lực Điều 2 & khoản 1 Điều 3 NĐ 124/2021/NĐ-CP và Điều 2 NĐ 371/2025/NĐ-CP). Liên quan trực tiếp XNK: xử phạt nhập khẩu thuốc/nguyên liệu làm thuốc/dược liệu (Điều 60, 64, 65), công bố mỹ phẩm (Điều 68, 70), phân loại/lưu hành/nhập khẩu thiết bị y tế và nguyên liệu chứa ma túy, tiền chất (Điều 71–76), kiểm dịch y tế biên giới (Điều 13) và thẩm quyền xử phạt của Hải quan các cấp (Điều 107).'
+tu_khoa:
+  - xu-phat
+  - y-te
+  - thiet-bi-y-te
+  - duoc-pham
+  - my-pham
+  - tien-chat
+  - hai-quan
