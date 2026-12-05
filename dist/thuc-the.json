@@ -7,15 +7,15 @@
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-05).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "thong_ke": {
-  "tong_thuc_the": 3940,
-  "tong_diem_neo_dieu_khoan": 5522,
-  "so_dieu_khoan_nguon_a_da_quet": 14946,
+  "tong_thuc_the": 3942,
+  "tong_diem_neo_dieu_khoan": 5524,
+  "so_dieu_khoan_nguon_a_da_quet": 14975,
   "theo_nhom": {
    "LOAI_HINH_HAI_QUAN": 40,
    "QUY_CHUAN_TIEU_CHUAN": 67,
-   "CHUNG_TU_BIEU_MAU": 966,
+   "CHUNG_TU_BIEU_MAU": 967,
    "THU_TUC_CHUYEN_NGANH": 27,
-   "THOI_HAN_LUAT_DINH": 1531,
+   "THOI_HAN_LUAT_DINH": 1532,
    "CO_QUAN_THAM_QUYEN": 27,
    "BIEN_PHAP_PVTM": 24,
    "HOA_CHAT_CAS": 1258
@@ -32163,6 +32163,54 @@
     "so_hieu_van_ban": "01/2022/TT-BNNPTNT"
    },
    "van": "00cd493ac767badf792f33ab018119cee165b43fa472e17e3f0f9ed62a2cde86"
+  },
+  {
+   "id": "ct:mau-so:02-2026-qd-ttg:01",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 01",
+   "ten": "Mẫu số 01 (02/2026/QĐ-TTg)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 01",
+    "Mẫu số 01 02/2026/QĐ-TTg"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "02/2026/qđ-ttg",
+    "ct:mau-so:02-2026-qd-ttg:01",
+    "mau-so:02-2026-qd-ttg:01",
+    "mẫu số 01",
+    "mẫu số 01 (02/2026/qđ-ttg)",
+    "mẫu số 01 02/2026/qđ-ttg"
+   ],
+   "khoa_khong_dau": [
+    "02/2026/qd-ttg",
+    "ct:mau-so:02-2026-qd-ttg:01",
+    "mau so 01",
+    "mau so 01 (02/2026/qd-ttg)",
+    "mau so 01 02/2026/qd-ttg",
+    "mau-so:02-2026-qd-ttg:01"
+   ],
+   "van_ban_can_cu": [
+    "02/2026/QĐ-TTg"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:02-2026-qd-ttg:d:2",
+     "so_hieu": "02/2026/QĐ-TTg",
+     "vi_tri": [
+      1286,
+      1295
+     ],
+     "khop_nguyen_van": "Mẫu số 01",
+     "van_tay": "43e32c380bb94dcee85ea9f7f099e54c003f79347b4064dde71269be1c441748"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "01",
+    "so_hieu_van_ban": "02/2026/QĐ-TTg"
+   },
+   "van": "b80d10f24d2dbe3e0d20f53e70f1846d1f02a39b62e2ca6ee4d87ac9a2977afd"
   },
   {
    "id": "ct:mau-so:04-2018-tt-bnnptnt:1",
@@ -84336,6 +84384,57 @@
     "dieu": "50"
    },
    "van": "bea3d93acf103009248b9298342dbd145c9828b06e94af25c50abd39c73c5216"
+  },
+  {
+   "id": "th:vb:02-2026-qd-ttg:d:2:840",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "05_NGAY_LAM_VIEC",
+   "ten": "Trong thời hạn 05 ngày làm việc kể từ ngày nhận được văn bản đề nghị của Bộ Khoa học và Công nghệ (02/2026/QĐ-TTg, Điều 2)",
+   "tu_khoa_dong_nghia": [
+    "Trong thời hạn 05 ngày làm việc kể từ ngày nhận được văn bản đề nghị của Bộ Khoa học và Công nghệ",
+    "5 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "02/2026/qđ-ttg",
+    "05_ngay_lam_viec",
+    "5 ngày làm việc",
+    "th:vb:02-2026-qd-ttg:d:2:840",
+    "trong thời hạn 05 ngày làm việc kể từ ngày nhận được văn bản đề nghị của bộ khoa học và công nghệ",
+    "trong thời hạn 05 ngày làm việc kể từ ngày nhận được văn bản đề nghị của bộ khoa học và công nghệ (02/2026/qđ-ttg, điều 2)",
+    "vb:02-2026-qd-ttg:d:2:840"
+   ],
+   "khoa_khong_dau": [
+    "02/2026/qd-ttg",
+    "05_ngay_lam_viec",
+    "5 ngay lam viec",
+    "th:vb:02-2026-qd-ttg:d:2:840",
+    "trong thoi han 05 ngay lam viec ke tu ngay nhan duoc van ban de nghi cua bo khoa hoc va cong nghe",
+    "trong thoi han 05 ngay lam viec ke tu ngay nhan duoc van ban de nghi cua bo khoa hoc va cong nghe (02/2026/qd-ttg, dieu 2)",
+    "vb:02-2026-qd-ttg:d:2:840"
+   ],
+   "van_ban_can_cu": [
+    "02/2026/QĐ-TTg"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:02-2026-qd-ttg:d:2",
+     "so_hieu": "02/2026/QĐ-TTg",
+     "vi_tri": [
+      840,
+      937
+     ],
+     "khop_nguyen_van": "Trong thời hạn 05 ngày làm việc kể từ ngày nhận được văn bản đề nghị của Bộ Khoa học và Công nghệ",
+     "van_tay": "3d85bcbd956e4ca07f395c843a92ba253b6f8cfc2b00b71af6f0d781e424ec98"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 5,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:02-2026-qd-ttg:d:2",
+    "dieu": "2"
+   },
+   "van": "6aee2edcda16172821980d7eafdd995243e1c093152cb44459c804395ae54cba"
   },
   {
    "id": "th:vb:02-vbhn-bnnptnt-2021:d:39:584",

@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-05).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 778,
+ "tong": 782,
  "trang": [
   {
    "slug": "dong-bo-quan-diem-phan-loai",
@@ -1517,7 +1517,9 @@
      "hieu_luc_tu": "2013-12-31",
      "het_hieu_luc_tu": "2020-11-15",
      "hieu_luc_da_doi_chieu": true,
-     "bi_thay_the_boi": [],
+     "bi_thay_the_boi": [
+      "117/2020/NĐ-CP"
+     ],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-176-2013-nd-cp-6310.htm"
     },
@@ -7473,6 +7475,59 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?docid=218716&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "02-2026-qd-ttg",
+   "duong_dan": "wiki/sources/02-2026-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "02/2026/QĐ-TTg — Sửa đổi, bãi bỏ các Quyết định cắt giảm, đơn giản hóa TTHC lĩnh vực Bộ KH&CN",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "don-gian-hoa-tthc",
+    "bkhcn",
+    "hang-da-qua-su-dung",
+    "may-moc-cu",
+    "cntt-cu",
+    "bai-bo"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "02/2026/QĐ-TTg",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-08",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-02-2026-qd-ttg-468726.htm"
+    },
+    {
+     "so_hieu": "18/2016/QĐ-TTg",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2016-07-01",
+     "het_hieu_luc_tu": "2026-01-08",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "02/2026/QĐ-TTg"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-18-2016-qd-ttg-19646.htm"
+    },
+    {
+     "so_hieu": "18/2019/QĐ-TTg",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-06-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=196855"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -14850,6 +14905,62 @@
      ],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=188321"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "117-2020-nd-cp",
+   "duong_dan": "wiki/sources/117-2020-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "117/2020/NĐ-CP — Quy định xử phạt vi phạm hành chính trong lĩnh vực y tế (đã hết hiệu lực)",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "xu-phat",
+    "y-te",
+    "trang-thiet-bi-y-te",
+    "duoc-pham",
+    "my-pham",
+    "het-hieu-luc",
+    "byt"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "117/2020/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-11-15",
+     "het_hieu_luc_tu": "2026-05-15",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "90/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-117-2020-nd-cp-32160.htm"
+    },
+    {
+     "so_hieu": "176/2013/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2013-12-31",
+     "het_hieu_luc_tu": "2020-11-15",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "117/2020/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-176-2013-nd-cp-6310.htm"
+    },
+    {
+     "so_hieu": "90/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-90-2026-nd-cp-469243/63991.htm"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -24861,6 +24972,91 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220307"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "18-2016-qd-ttg",
+   "duong_dan": "wiki/sources/18-2016-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "18/2016/QĐ-TTg — Các trường hợp cho phép nhập khẩu sản phẩm CNTT đã qua sử dụng cấm nhập khẩu (đã hết hiệu lực)",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "hang-da-qua-su-dung",
+    "cntt-cu",
+    "giay-phep-nhap-khau",
+    "btttt",
+    "bkhcn",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "18/2016/QĐ-TTg",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2016-07-01",
+     "het_hieu_luc_tu": "2026-01-08",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "02/2026/QĐ-TTg"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-18-2016-qd-ttg-19646.htm"
+    },
+    {
+     "so_hieu": "02/2026/QĐ-TTg",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-08",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-02-2026-qd-ttg-468726.htm"
+    },
+    {
+     "so_hieu": "292/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-09-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-292-2026-nd-cp-470149.htm"
+    },
+    {
+     "so_hieu": "11/2018/TT-BTTTT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-11-30",
+     "het_hieu_luc_tu": "2026-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "63/2026/TT-BKHCN"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2018-tt-btttt-27500.htm"
+    },
+    {
+     "so_hieu": "63/2026/TT-BKHCN",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-63-2026-tt-bkhcn-470884.htm"
+    },
+    {
+     "so_hieu": "187/2013/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2014-02-15",
+     "het_hieu_luc_tu": "2018-06-15",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=176543&pageid=27160"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -50504,6 +50700,63 @@
       "86/2026/TT-BTC"
      ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2015-tt-btc-9949.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "90-2026-nd-cp",
+   "duong_dan": "wiki/sources/90-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "90/2026/NĐ-CP — Quy định xử phạt vi phạm hành chính trong lĩnh vực y tế",
+   "created": "2026-12-05",
+   "updated": "2026-12-05",
+   "tags": [
+    "xu-phat",
+    "y-te",
+    "thiet-bi-y-te",
+    "duoc-pham",
+    "my-pham",
+    "tien-chat",
+    "hai-quan",
+    "byt"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "90/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-90-2026-nd-cp-469243/63991.htm"
+    },
+    {
+     "so_hieu": "117/2020/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-11-15",
+     "het_hieu_luc_tu": "2026-05-15",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "90/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-117-2020-nd-cp-32160.htm"
+    },
+    {
+     "so_hieu": "176/2013/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2013-12-31",
+     "het_hieu_luc_tu": "2020-11-15",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "117/2020/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-176-2013-nd-cp-6310.htm"
     }
    ],
    "canh_bao_hieu_luc": false

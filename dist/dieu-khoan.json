@@ -10,15 +10,15 @@
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "canh_bao_tang_nhap": "Tầng TOM_TAT_NHAP được trích tự động bởi LLM (da_soat: false) — CHỈ dùng để định vị điều khoản, KHÔNG trích dẫn nguyên văn hay làm căn cứ pháp lý; chỉ dùng NGUYEN_VAN_NGUON_A để trích dẫn căn cứ.",
  "thong_ke": {
-  "so_van_ban_nguon_a": 647,
-  "so_dieu_khoan_nguon_a": 14946,
+  "so_van_ban_nguon_a": 651,
+  "so_dieu_khoan_nguon_a": 14975,
   "so_van_ban_tom_tat_nhap": 88,
   "so_dieu_khoan_tom_tat_nhap": 3684,
   "so_tep_doc_hieu": 91,
   "so_tep_dieu_khoan_day_du": 610,
-  "so_tep_sua_doi_dieu": 141,
-  "so_tac_dong_dieu": 1994,
-  "so_dieu_co_lich_su_sua_doi": 973,
+  "so_tep_sua_doi_dieu": 142,
+  "so_tac_dong_dieu": 1997,
+  "so_dieu_co_lich_su_sua_doi": 974,
   "so_dong_loi": 0,
   "so_dong_rac_da_loc": 0
  },
@@ -3326,6 +3326,50 @@
      "trang_pdf": 2,
      "sha256_pdf": "dfee6801b28d197e521df4405b07e658e4d0e9323b70aa812990efe97aa50463",
      "van": "ffea64ff27cfff01a58f60e623317a7ee52f713e4fab4478482c53697365166b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "02/2026/QĐ-TTg",
+   "slug": "02-2026-qd-ttg",
+   "ten": "Sửa đổi, bổ sung một số điều của các Quyết định để cắt giảm, đơn giản hóa thủ tục hành chính liên quan đến hoạt động sản xuất, kinh doanh thuộc phạm vi quản lý nhà nước của Bộ Khoa học và Công nghệ",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2026-01-08",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-02-2026-qd-ttg-468726.htm",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:02-2026-qd-ttg:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Sửa đổi, bổ sung một số điều của Quyết định số 18/2019/QĐ-TTg ngày 19 tháng 4 năm 2019 của Thủ tướng Chính phủ quy định về nhập khẩu máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng 1. Sửa đổi, bổ sung điểm b khoản 2 Điều 9 như sau: “b) Bản sao Giấy chứng nhận đăng ký doanh nghiệp có đóng dấu của doanh nghiệp; Cơ quan tiếp nhận, giải quyết thủ tục hành chính khai thác, sử dụng thông tin đã có trong các cơ sở dữ liệu được cơ quan chủ quản cơ sở dữ liệu công bố để thay thế thành phần hồ sơ giải quyết thủ tục hành chính. Trường hợp không khai thác được thông tin hoặc thông tin khai thác được không đầy đủ, chính xác thì cơ quan, người có thẩm quyền tiếp nhận, giải quyết thủ tục hành chính yêu cầu cá nhân, tổ chức bổ sung thành phần hồ sơ để giải quyết thủ tục hành chính;”. 2. Sửa đổi điểm c khoản 3 Điều 9 như sau: “c) Trong thời hạn 05 ngày làm việc kể từ ngày nhận được văn bản đề nghị của Bộ Khoa học và Công nghệ, các bộ, cơ quan ngang bộ, chuyên gia có ý kiến về việc nhập khẩu máy móc, thiết bị trong lĩnh vực quản lý chuyên ngành và cho ý kiến về đề xuất được nhập khẩu máy móc, thiết bị của doanh nghiệp;” 3. Thay thế Mẫu văn bản đề nghị cho phép nhập khẩu máy móc, thiết bị đã qua sử dụng tại Phụ lục II ban hành kèm theo Quyết định số 18/2019/QĐ-TTg bằng Mẫu số 01 quy định tại Phụ lục ban hành kèm theo Quyết định này.",
+     "trang_pdf": 4,
+     "sha256_pdf": "5c432dc34491ecaabb13b9b9d14bf674cac37aa68351b27a8449f5053db2425d",
+     "van": "b6c678811fcd9a8a2c1c5f108d53edc4c0f4e8bfc451244b0b1e1702389d50ba",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:02-2026-qd-ttg:d:6",
+     "dieu": 6,
+     "noi_dung": "Điều 6. Điều khoản chuyển tiếp Đối với hồ sơ đã được cơ quan có thẩm quyền tiếp nhận trước thời điểm Quyết định này có hiệu lực thì được tiếp tục xử lý theo quy định của pháp luật tại thời điểm tiếp nhận hồ sơ.",
+     "trang_pdf": 8,
+     "sha256_pdf": "5c432dc34491ecaabb13b9b9d14bf674cac37aa68351b27a8449f5053db2425d",
+     "van": "b592902a37104e44e86f0b60b2e7e9e12a4393daafdb0ade190b3af41e0306a0",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:02-2026-qd-ttg:d:7",
+     "dieu": 7,
+     "noi_dung": "Điều 7. Điều khoản thi hành 1. Quyết định này có hiệu lực thi hành kể từ ngày ký ban hành. 2. Các quyết định sau hết hiệu lực kể từ ngày quyết định này có hiệu lực thi hành: a) Quyết định số 18/2016/QĐ-TTg ngày 06 tháng 5 năm 2016 của Thủ tướng Chính phủ quy định các trường hợp cho phép nhập khẩu hàng hóa thuộc Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu; b) Quyết định số 31/2019/QĐ-TTg ngày 09 tháng 10 năm 2019 của Thủ tướng Chính phủ quy định việc nhập khẩu hàng hóa thuộc Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu để nghiên cứu khoa học và thực hiện hoạt động gia công sửa chữa hàng hóa thuộc Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu cho thương nhân nước ngoài để tiêu thụ ở nước ngoài. 3. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Quyết định này.",
+     "trang_pdf": 8,
+     "sha256_pdf": "5c432dc34491ecaabb13b9b9d14bf674cac37aa68351b27a8449f5053db2425d",
+     "van": "a3b5bdd3ad40fef0dacffa2022909d2553f4c43acf3825ef90ce059788aebcb8",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -37146,6 +37190,120 @@
      "trang_pdf": 7,
      "sha256_pdf": "71b61632ed1c5f16d549d8c03e23d1097d5bc692c1d4d97bac42dcf69bc18c11",
      "van": "e377ac2486958c326a7514473f5c5333207f7cd08bab0d118a36ca9eacc51a8b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "117/2020/NĐ-CP",
+   "slug": "117-2020-nd-cp",
+   "ten": "Quy định xử phạt vi phạm hành chính trong lĩnh vực y tế",
+   "tinh_trang": "HET_HIEU_LUC",
+   "hieu_luc_tu": "2020-11-15",
+   "het_hieu_luc_tu": "2026-05-15",
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-117-2020-nd-cp-32160.htm",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:117-2020-nd-cp:d:1:k:1",
+     "dieu": 1,
+     "khoan": 1,
+     "noi_dung": "Nghị định này quy định về hành vi vi phạm hành chính, hình thức, mức xử phạt, biện pháp khắc phục hậu quả đối với từng hành vi vi phạm hành chính, thẩm quyền lập biên bản, thẩm quyền xử phạt vi phạm hành chính theo từng chức danh đối với hành vi vi phạm hành chính trong lĩnh vực y tế.",
+     "trang_pdf": 2,
+     "sha256_pdf": "1249acc431251b759f26b5924607eec1c00c2b19c38cb41a657f0fa2d40fc338",
+     "van": "d65b7dfa761e1d285bc311a6867ebb6f927b2e213e20f2f969ac95bce44fa837",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:117-2020-nd-cp:d:13:k:3:dm:b",
+     "dieu": 13,
+     "khoan": 3,
+     "diem": "b",
+     "noi_dung": "Nhập khẩu mẫu máu, huyết thanh, huyết tương, nước tiểu, phân, dịch tiết cơ thể người, các mẫu khác từ người có chứa hoặc có khả năng chứa tác nhân gây bệnh truyền nhiễm cho người, các chủng vi sinh vật, mẫu có chứa vi sinh vật có khả năng gây bệnh cho người nhằm mục đích dự phòng, nghiên cứu, chẩn đoán, chữa bệnh mà chưa có giấy phép nhập khẩu.",
+     "trang_pdf": 22,
+     "sha256_pdf": "1249acc431251b759f26b5924607eec1c00c2b19c38cb41a657f0fa2d40fc338",
+     "van": "826a08736a05c09ff176edbeeb383e8f1bf74c7a88f74db83f6b2321d7029738",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:117-2020-nd-cp:d:60:k:5:dm:c",
+     "dieu": 60,
+     "khoan": 5,
+     "diem": "c",
+     "noi_dung": "Nhập khẩu thuốc, nguyên liệu làm thuốc không có giấy phép nhập khẩu hoặc không có giấy đăng ký lưu hành, trừ trường hợp thuốc, nguyên liệu làm thuốc không phải đăng ký, cấp phép nhập khẩu trước khi lưu hành;",
+     "trang_pdf": 8,
+     "sha256_pdf": "5d5f108698d2d57f954d24fdfc06aff0db2456a46f0f2070804f4412f4585a40",
+     "van": "5e8478f54abdd3a2dd8fe3585692a5e64c7f4fe801475ae3256a801c01b1b0b6",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:117-2020-nd-cp:d:68:k:2",
+     "dieu": 68,
+     "khoan": 2,
+     "noi_dung": "Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với hành vi đưa sản phẩm mỹ phẩm ra lưu thông khi chưa được cơ quan nhà nước có thẩm quyền cấp số tiếp nhận phiếu công bố sản phẩm mỹ phẩm hoặc số tiếp nhận phiếu công bố sản phẩm mỹ phẩm hết thời hạn hiệu lực.",
+     "trang_pdf": 23,
+     "sha256_pdf": "5d5f108698d2d57f954d24fdfc06aff0db2456a46f0f2070804f4412f4585a40",
+     "van": "43d06b6cf074e839599938cc1c8085fab18b76e62f3df00b15e55a8427c1a6be",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:117-2020-nd-cp:d:76",
+     "dieu": 76,
+     "noi_dung": "Điều 76. Vi phạm các quy định về nhập khẩu trang thiết bị y tế 1. Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với một trong các hành vi sau đây: a) Tài liệu trong hồ sơ xin giấy phép nhập khẩu trang thiết bị y tế không bảo đảm tính hợp pháp theo quy định của pháp luật; b) Xuất khẩu, nhập khẩu trang thiết bị y tế khi không đáp ứng các điều kiện theo quy định của pháp luật. 2. Phạt tiền từ 30.000.000 đồng đến 40.000.000 đồng đối với hành vi nhập khẩu trang thiết bị y tế khi chưa có số đăng ký lưu hành hoặc giấy phép nhập khẩu theo quy định của pháp luật. 3. Hình thức xử phạt bổ sung: Đình chỉ hoạt động trong thời hạn từ 01 tháng đến 03 tháng đối với hành vi quy định tại các khoản 1 và 2 Điều này. 4. Biện pháp khắc phục hậu quả: a) Buộc đưa ra khỏi lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam hoặc tái xuất đối với hành vi quy định tại khoản 2 Điều này. Trường hợp không áp dụng biện pháp này thì buộc tiêu hủy; b) Kiến nghị cơ quan nhà nước có thẩm quyền thu hồi giấy phép nhập khẩu trang thiết bị y tế đối với hành vi quy định tại khoản 1 Điều này.",
+     "trang_pdf": 37,
+     "sha256_pdf": "5d5f108698d2d57f954d24fdfc06aff0db2456a46f0f2070804f4412f4585a40",
+     "van": "45de1deebee17a547ca2135a3ed3df1779fad6943e6334b88fc7bfb4029c3982",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:117-2020-nd-cp:d:78:k:2",
+     "dieu": 78,
+     "khoan": 2,
+     "noi_dung": "Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với hành vi nhập khẩu trang thiết bị y tế vào Việt Nam mà trên nhãn chưa thể hiện hoặc thể hiện chưa đủ những nội dung theo quy định của pháp luật mà không có nhãn phụ thể hiện những nội dung bắt buộc bằng tiếng Việt và giữ nguyên nhãn gốc của hàng hóa.",
+     "trang_pdf": 38,
+     "sha256_pdf": "5d5f108698d2d57f954d24fdfc06aff0db2456a46f0f2070804f4412f4585a40",
+     "van": "65d8c6c0942d7684eeb07e826c6c8dba17098d52ead33010bd48e10eac35c9bc",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:117-2020-nd-cp:d:107:k:4",
+     "dieu": 107,
+     "khoan": 4,
+     "noi_dung": "Cục trưởng Cục Điều tra chống buôn lậu, Cục trưởng Cục Kiểm tra sau thông quan thuộc Tổng cục Hải quan, Cục trưởng Cục Hải quan tỉnh, liên tỉnh, thành phố trực thuộc Trung ương có quyền: a) Phạt cảnh cáo; b) Phạt tiền đến 50.000.000 đồng đối với vi phạm hành chính về y tế dự phòng, dược, mỹ phẩm và trang thiết bị y tế; c) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn; d) Tịch thu tang vật, phương tiện vi phạm hành chính có giá trị không vượt quá mức tiền phạt quy định tại điểm b khoản này; đ) Áp dụng biện pháp khắc phục hậu quả quy định tại các điểm d, đ và i khoản 1 Điều 28 của Luật Xử lý vi phạm hành chính và khoản 3 Điều 3 Nghị định này.",
+     "trang_pdf": 72,
+     "sha256_pdf": "5d5f108698d2d57f954d24fdfc06aff0db2456a46f0f2070804f4412f4585a40",
+     "van": "3e01c5db85dd536c6f9649c9eb2e8dd448a02127f0b332f5ee67c23f1fc6c589",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:117-2020-nd-cp:d:115:k:1",
+     "dieu": 115,
+     "khoan": 1,
+     "noi_dung": "Nghị định này có hiệu lực thi hành từ ngày 15 tháng 11 năm 2020.",
+     "trang_pdf": 83,
+     "sha256_pdf": "5d5f108698d2d57f954d24fdfc06aff0db2456a46f0f2070804f4412f4585a40",
+     "van": "c50ce71cab92d72e02682cedd1d3127d6f515ebf8c544b868cc25f12067da4c2",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:117-2020-nd-cp:d:115:k:3",
+     "dieu": 115,
+     "khoan": 3,
+     "noi_dung": "Nghị định số 176/2013/NĐ-CP ngày 14 tháng 11 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực y tế hết hiệu lực toàn bộ kể từ ngày từ ngày 15 tháng 11 năm 2020.",
+     "trang_pdf": 84,
+     "sha256_pdf": "5d5f108698d2d57f954d24fdfc06aff0db2456a46f0f2070804f4412f4585a40",
+     "van": "f5bc1cd63d057f666c6b9a86f4a62a62c440211cf6edfc49eef3e55f00b2b1bc",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -79405,6 +79563,71 @@
    ]
   },
   {
+   "so_hieu": "18/2016/QĐ-TTg",
+   "slug": "18-2016-qd-ttg",
+   "ten": "Quy định các trường hợp cho phép nhập khẩu hàng hóa thuộc Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu",
+   "tinh_trang": "HET_HIEU_LUC",
+   "hieu_luc_tu": "2016-07-01",
+   "het_hieu_luc_tu": "2026-01-08",
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-18-2016-qd-ttg-19646.htm",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:18-2016-qd-ttg:d:1:k:1",
+     "dieu": 1,
+     "khoan": 1,
+     "noi_dung": "Quyết định này quy định các trường hợp, điều kiện, tiêu chí, thủ tục xem xét, cho phép nhập khẩu hàng hóa thuộc Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu (sau đây gọi tắt là Danh mục cấm nhập khẩu) theo quy định tại Nghị định số 187/2013/NĐ-CP ngày 20 tháng 11 năm 2013 của Chính phủ quy định chi tiết thi hành Luật Thương mại về hoạt động mua bán hàng hóa quốc tế và các hoạt động đại lý mua, bán, gia công và quá cảnh hàng hóa với nước ngoài.",
+     "trang_pdf": 1,
+     "sha256_pdf": "4c66895a492c1b014d3d893bab9b042b0ae46c0ec44879dce27c011b030f792a",
+     "van": "dcde4d8e3e63450b07df25f5f54fb17df61d09a70f69fde2620c100e9ce7c08c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:18-2016-qd-ttg:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Nguyên tắc nhập khẩu hàng hóa thuộc Danh mục cấm nhập khẩu 1. Hàng hóa đã qua sử dụng được nhập khẩu phải bảo đảm các quy định liên quan về an toàn, chất lượng, tiêu chuẩn, quy chuẩn kỹ thuật quốc gia. 2. Không xem xét, cho phép nhập khẩu các hàng hóa đã qua sử dụng mà các nước đã công bố loại bỏ vì lạc hậu, chất lượng kém, gây ô nhiễm môi trường. 3. Hàng hóa đã qua sử dụng được nhập khẩu ngoài việc đáp ứng các điều kiện, tiêu chí quy định tại Điều 5 Quyết định này, phải đáp ứng các quy định hiện hành về nhập khẩu hàng hóa.",
+     "trang_pdf": 2,
+     "sha256_pdf": "4c66895a492c1b014d3d893bab9b042b0ae46c0ec44879dce27c011b030f792a",
+     "van": "86308fd9588e82c7bccf591dbb2aed9b9174a8024ee6b190133edce18c9ec26e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:18-2016-qd-ttg:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Các trường hợp cho phép nhập khẩu hàng hóa thuộc Danh mục cấm nhập khẩu 1. Nhập khẩu sản phẩm công nghệ thông tin đã qua sử dụng theo hình thức di chuyển phương tiện sản xuất trong cùng một tổ chức. 2. Nhập khẩu sản phẩm công nghệ thông tin đã qua sử dụng để làm thiết bị điều khiển, vận hành, khai thác, kiểm tra hoạt động của một phần hoặc toàn bộ hệ thống, dây chuyền sản xuất. 3. Nhập khẩu sản phẩm công nghệ thông tin đã qua sử dụng để phục vụ trực tiếp hoạt động sản xuất sản phẩm phần mềm, gia công quy trình kinh doanh bằng công nghệ thông tin, xử lý dữ liệu cho đối tác nước ngoài. 4. Nhập khẩu sản phẩm công nghệ thông tin chuyên dùng đã qua sử dụng. 5. Tái nhập khẩu sản phẩm công nghệ thông tin đã hết thời hạn bảo hành sau khi đưa ra nước ngoài để sửa chữa. 6. Nhập khẩu sản phẩm, linh kiện đã được tân trang, làm mới để thay thế, sửa chữa cho người sử dụng trong nước mà sản phẩm, linh kiện đó hiện nay không còn được sản xuất.",
+     "trang_pdf": 2,
+     "sha256_pdf": "4c66895a492c1b014d3d893bab9b042b0ae46c0ec44879dce27c011b030f792a",
+     "van": "3a79fb4e0a0f3d584ac80de63d93a27ae9041294d513a0a652b28030822592a5",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:18-2016-qd-ttg:d:6",
+     "dieu": 6,
+     "noi_dung": "Điều 6. Thẩm quyền cho phép nhập khẩu hàng hóa thuộc Danh mục cấm nhập khẩu 1. Bộ trưởng Bộ Thông tin và Truyền thông xem xét, cho phép nhập khẩu hàng hóa thuộc Danh mục cấm nhập khẩu đối với các trường hợp quy định tại Điều 4 Quyết định này. 2. Việc cho phép nhập khẩu hàng hóa thuộc Danh mục cấm nhập khẩu ngoài các trường hợp quy định tại Điều 4 Quyết định này do Thủ tướng Chính phủ xem xét, quyết định theo quy định của pháp luật.",
+     "trang_pdf": 4,
+     "sha256_pdf": "4c66895a492c1b014d3d893bab9b042b0ae46c0ec44879dce27c011b030f792a",
+     "van": "454605c82ca172eac492ea3fbea8bdd920cb663516c130ffd45645dac8bc2d94",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:18-2016-qd-ttg:d:9",
+     "dieu": 9,
+     "noi_dung": "Điều 9. Hiệu lực thi hành Quyết định này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2016.",
+     "trang_pdf": 6,
+     "sha256_pdf": "4c66895a492c1b014d3d893bab9b042b0ae46c0ec44879dce27c011b030f792a",
+     "van": "01254aedb6f90830e8270818c4cefe484bcbfd25c9f7e6f8e8f01cf6d6ed4782",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "18/2017/QH14",
    "slug": "18-2017-qh14",
    "ten": "Luật Thủy sản",
@@ -81158,8 +81381,47 @@
      "trang_pdf": 7,
      "sha256_pdf": "642a888a48b6f924e5cf420fee81bbb82dca4be4972504a69b6b5d01b45ac730",
      "van": "781e66c8533ddd2ae3e4e766d62fed5a7c9c715f2ddc5a15b5a777dc076703a6",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "02/2026/QĐ-TTg",
+       "slug_nguon": "02-2026-qd-ttg",
+       "slug_dich": "18-2019-qd-ttg",
+       "id_dieu_nguon": "vb:02-2026-qd-ttg:d:2:k:1",
+       "id_dieu_dich": "vb:18-2019-qd-ttg:d:9",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 2,
+       "khoan_nguon": 1,
+       "khoan_dich": "2",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-01-08",
+       "trang_pdf": 4,
+       "can_cu": "Điều 2 khoản 1 QĐ 02/2026/QĐ-TTg",
+       "trich_yeu": "Sửa đổi, bổ sung điểm b khoản 2 Điều 9 Quyết định 18/2019/QĐ-TTg (khai thác thông tin Giấy chứng nhận đăng ký doanh nghiệp từ CSDL quốc gia)",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      },
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "02/2026/QĐ-TTg",
+       "slug_nguon": "02-2026-qd-ttg",
+       "slug_dich": "18-2019-qd-ttg",
+       "id_dieu_nguon": "vb:02-2026-qd-ttg:d:2:k:2",
+       "id_dieu_dich": "vb:18-2019-qd-ttg:d:9",
+       "van_dieu_nguon": null,
+       "dieu_nguon": 2,
+       "khoan_nguon": 2,
+       "khoan_dich": "3",
+       "phu_luc_dich": null,
+       "tu_ngay": "2026-01-08",
+       "trang_pdf": 4,
+       "can_cu": "Điều 2 khoản 2 QĐ 02/2026/QĐ-TTg",
+       "trich_yeu": "Sửa đổi điểm c khoản 3 Điều 9 Quyết định 18/2019/QĐ-TTg (rút thời hạn bộ, cơ quan ngang bộ, chuyên gia cho ý kiến còn 05 ngày làm việc)",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:18-2019-qd-ttg:d:10",
@@ -178252,6 +178514,154 @@
      "noi_dung": "Điều 10. Quy định chuyển tiếp 1. Quy định chuyển tiếp các quy định sửa đôi, bd sung Luật Đấu thầu như sau: a) Các gói thầu lựa chọn nhà thâu, dự án đầu tư kinh doanh đã phát hành hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu câu và đã mở thầu trước ngày Luật này có hiệu lực thi hành thì tiếp tục tổ chức lựa chọn danh sách ngắn, lựa chọn nhà thầu, lựa chọn nhà, đầu tư, ký kết và quản lý thực hiện hợp đồng theo quy định của Luật Dau thầu số 22/2023/QH15 đã được sửa đổi, bỗ sung một số điều theo Luật số 57/2024/QH15 và các văn bản quy định chỉ tiết, hướng dẫn thi hành; b) Các gói thầu lựa chọn nhà thầu, dự án đầu tư kinh doanh đã phat hành hồ sơ mời quan tâm, hồ sơ mời sơ tuyển, hỗ sơ mời thầu, hd sơ yêu câu nhưng đến ngày Luật này có hiệu lực thi hành chưa đóng thầu thì được tiếp tục tổ chức lựa chọn danh sách ngắn, lựa chọn nhà thầu, lựa chọn nhà đầu tư, ký kết, quản lý thực hiện hợp đồng theo quy định của Luật Đầu thầu số 22/2023/QH15 đã được sửa đôi, bé sung một số điều theo Luật số 57/2024/QH15 và các văn bản quy định chi tiết, hướng dẫn thi hành hoặc hủy thông báo mời thầu, thông báo mời quan tâm, thông báo mời sơ 'tuyển và được điều chỉnh, sửa đổi kế hoạch lựa chọn nhà thầu (nếu cần thiết), hồ sơ mời thầu, hd sơ mời quan tâm, hồ sơ mời sơ tuyển, hồ sơ yêu cầu dé tổ chức lựa chọn nhà thầu, nhà đầu tư theo quy định của Luật này, trừ quy định tại điểm d khoản này; c) Đối với gói thầu đã phê duyệt kế hoạch lựa chọn nhà thầu nhưng đến ngày Luật này có hiệu lực thi hành chưa phát hành hồ sơ mời quan tâm, hé sơ mời sơ tuyển, hồ sơ mời thầu, hồ sơ yêu câu, chủ đầu tư được điều chỉnh kế hoạch lựa chọn nhà thầu đã được phê duyệt dé thực hiện theo quy định của Luật này, trừ quy định tại điểm d khoản này;",
      "sha256_pdf": "a762173e660801fbc88c6d73d3e836aaeb569392ada2e89ff5a1c0ad838b16b3",
      "van": "561431e32bdb64423d64c2d0f5c6017fb44de8ad39c55cd6109abf096b511104",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "90/2026/NĐ-CP",
+   "slug": "90-2026-nd-cp",
+   "ten": "Quy định xử phạt vi phạm hành chính trong lĩnh vực y tế",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2026-05-15",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-90-2026-nd-cp-469243/63991.htm",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:90-2026-nd-cp:d:1:k:1",
+     "dieu": 1,
+     "khoan": 1,
+     "noi_dung": "Nghị định này quy định về hành vi vi phạm hành chính, hình thức, mức xử phạt, biện pháp khắc phục hậu quả đối với từng hành vi vi phạm hành chính, thẩm quyền lập biên bản, thẩm quyền xử phạt vi phạm hành chính theo từng chức danh đối với hành vi vi phạm hành chính trong lĩnh vực y tế.",
+     "trang_pdf": 2,
+     "sha256_pdf": "84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb",
+     "van": "d65b7dfa761e1d285bc311a6867ebb6f927b2e213e20f2f969ac95bce44fa837",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:90-2026-nd-cp:d:13:k:3:dm:b",
+     "dieu": 13,
+     "khoan": 3,
+     "diem": "b",
+     "noi_dung": "Nhập khẩu mẫu máu, huyết thanh, huyết tương, nước tiểu, phân, dịch tiết cơ thể người, các mẫu khác từ người có chứa hoặc có khả năng chứa tác nhân gây bệnh truyền nhiễm cho người, các chủng vi sinh vật, mẫu có chứa vi sinh vật có khả năng gây bệnh cho người nhập khẩu nhằm mục đích dự phòng, nghiên cứu, chẩn đoán, chữa bệnh mà chưa có giấy phép nhập khẩu.",
+     "trang_pdf": 17,
+     "sha256_pdf": "84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb",
+     "van": "38f9b83ad4d3c7fcf3a66519f51f6b71fd58249ec74717e1464a84df21994fbb",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:90-2026-nd-cp:d:60:k:5:dm:c",
+     "dieu": 60,
+     "khoan": 5,
+     "diem": "c",
+     "noi_dung": "Nhập khẩu thuốc, nguyên liệu làm thuốc không có giấy đăng ký lưu hành, trừ trường hợp thuốc, nguyên liệu làm thuốc không phải đăng ký trước khi lưu hành hoặc nhập khẩu thuốc, nguyên liệu làm thuốc không có giấy phép nhập khẩu, trừ trường hợp thuốc, nguyên liệu làm thuốc không phải cấp phép nhập khẩu trước khi lưu hành theo quy định của pháp luật hoặc nhập khẩu thuốc, nguyên liệu làm thuốc có một trong các thông tin về hoạt chất, nồng độ/hàm lượng, dạng bào chế, cơ sở sản xuất không phù hợp với giấy phép nhập khẩu;",
+     "trang_pdf": 88,
+     "sha256_pdf": "84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb",
+     "van": "0c0c8046b804fdd46682d09c5fd9878be0f462a8d60cb8d90923c15f8e97aa7d",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:90-2026-nd-cp:d:60:k:9",
+     "dieu": 60,
+     "khoan": 9,
+     "noi_dung": "Buộc đưa ra khỏi lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam hoặc tái xuất đối với thuốc, nguyên liệu làm thuốc do thực hiện hành vi quy định tại điểm c, d, e, h khoản 3 và các khoản 4, 5, 6 Điều này. Trường hợp không áp dụng được biện pháp này thì buộc tiêu hủy.",
+     "trang_pdf": 90,
+     "sha256_pdf": "84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb",
+     "van": "0b265c70a66929a1a6fd325769a13fcd3cfb650b2a7741eba32d20362b2b9c3d",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:90-2026-nd-cp:d:64:k:1",
+     "dieu": 64,
+     "khoan": 1,
+     "noi_dung": "Phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng đối với một trong các hành vi sau đây: a) Nhập khẩu, mua, bán buôn thuốc, nguyên liệu làm thuốc không còn nguyên vẹn bao bì thương phẩm của nhà sản xuất, trừ trường hợp được phép theo quy định của pháp luật; b) Nhập khẩu dược liệu không ghi xuất xứ của dược liệu trên bao bì ngoài của dược liệu.",
+     "trang_pdf": 95,
+     "sha256_pdf": "84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb",
+     "van": "1f9f14ce7debc4463429ed452db46d3e082f3e0c229488942d69ff02c0ea79f8",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:90-2026-nd-cp:d:68:k:2",
+     "dieu": 68,
+     "khoan": 2,
+     "noi_dung": "Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với hành vi đưa sản phẩm mỹ phẩm ra lưu thông khi chưa được cơ quan nhà nước có thẩm quyền cấp số tiếp nhận phiếu công bố sản phẩm mỹ phẩm hoặc hành vi đưa sản phẩm mỹ phẩm ra lưu thông đối với tổ chức, cá nhân chịu trách nhiệm đưa sản phẩm ra thị trường sau thời điểm số tiếp nhận phiếu công bố sản phẩm mỹ phẩm hết thời hạn.",
+     "trang_pdf": 101,
+     "sha256_pdf": "84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb",
+     "van": "54630b281c397c82d9863720e67ef9e84fe2375f2b36c16e2c669e2bb54c7b27",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:90-2026-nd-cp:d:71:k:2:dm:b",
+     "dieu": 71,
+     "khoan": 2,
+     "diem": "b",
+     "noi_dung": "Không dừng việc thực hiện thủ tục thông quan hàng hóa và không có văn bản báo cáo với Hải quan cửa khẩu nơi dự kiến thông quan hàng hóa để dừng thủ tục thông quan và cơ quan nơi đã cấp số lưu hành để thu hồi số lưu hành đối với trường hợp bản kết quả phân loại đã bị thu hồi nhưng chưa thực hiện thủ tục thông quan hàng hóa;",
+     "trang_pdf": 104,
+     "sha256_pdf": "84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb",
+     "van": "31633f4542128be44a07b76ff993195f73989fc79d1c147be06e33ff4c3f619f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:90-2026-nd-cp:d:73:k:4:dm:a",
+     "dieu": 73,
+     "khoan": 4,
+     "diem": "a",
+     "noi_dung": "Lưu hành thiết bị y tế trên thị trường khi chưa có số lưu hành, số đăng ký lưu hành, giấy chứng nhận đăng ký lưu hành, giấy phép nhập khẩu theo các quy định về quản lý thiết bị y tế hoặc trường hợp thiết bị y tế không thuộc danh mục phải cấp giấy phép nhập khẩu (trừ hóa chất, chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế chỉ có một mục đích là khử khuẩn thiết bị y tế) và chưa có bản phân loại là thiết bị y tế thuộc loại C, D được công bố thông tin trên Cổng thông tin điện tử của Bộ Y tế;",
+     "trang_pdf": 109,
+     "sha256_pdf": "84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb",
+     "van": "913f52fa0b460d92110d7154d6dd31120068aa2b4168b0baa1883ca44dc4f3a0",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:90-2026-nd-cp:d:75",
+     "dieu": 75,
+     "noi_dung": "Điều 75. Vi phạm các quy định về nhập khẩu thiết bị y tế 1. Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với một trong các hành vi sau đây: a) Hồ sơ đề nghị cấp giấy phép nhập khẩu không bảo đảm tính hợp pháp theo quy định của pháp luật; b) Tổ chức, cá nhân thực hiện nhập khẩu thiết bị y tế đã có số lưu hành khi không đáp ứng các điều kiện theo quy định của pháp luật; c) Hồ sơ đề nghị cấp giấy chứng nhận lưu hành tự do thiết bị y tế không bảo đảm tính hợp pháp theo quy định của pháp luật. d) Không lưu giữ các giấy tờ, tài liệu trong hồ sơ công bố đủ điều kiện mua bán thiết bị y tế thuộc loại B, C, D đã nộp. 2. Hình thức xử phạt bổ sung: Đình chỉ hoạt động có liên quan đến hành vi vi phạm trong thời hạn từ 01 tháng đến 03 tháng đối với hành vi quy định tại khoản 1 Điều này.",
+     "trang_pdf": 112,
+     "sha256_pdf": "84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb",
+     "van": "27489b53fd66b35a5526728d26beabea52649c21511aed47da81874e9dc9be08",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:90-2026-nd-cp:d:76:k:2",
+     "dieu": 76,
+     "khoan": 2,
+     "noi_dung": "Phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng đối với một trong các hành vi sau đây: a) Cơ sở thực hiện nhập khẩu nguyên liệu sản xuất thiết bị y tế và chất ngoại kiểm có chứa chất ma túy và tiền chất chưa đăng tải hồ sơ công bố trên Cổng thông tin điện tử về quản lý thiết bị y tế tại các tỉnh, thành phố; b) Cơ sở nhập khẩu, xuất khẩu không thực hiện lại việc công bố nồng độ, hàm lượng ma túy và tiền chất khi có bất kỳ thay đổi trong hồ sơ đã công bố; c) Không lưu giữ các giấy tờ, tài liệu trong hồ sơ công bố đủ điều kiện mua bán thiết bị y tế thuộc loại B, C, D đã nộp.",
+     "trang_pdf": 112,
+     "sha256_pdf": "84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb",
+     "van": "7d1e0f3cb8ac7c84cd008f8bcf5dd4d54be008c49623f0219227c882a093d31a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:90-2026-nd-cp:d:107:k:4",
+     "dieu": 107,
+     "khoan": 4,
+     "noi_dung": "Cục trưởng Cục Hải quan có quyền: a) Phạt cảnh cáo; b) Phạt tiền đến 50.000.000 đồng đối với vi phạm hành chính về y tế dự phòng và phòng, chống HIV/AIDS; đến 100.000.000 đồng đối với vi phạm hành chính về dược, mỹ phẩm và thiết bị y tế; c) Tịch thu tang vật, phương tiện vi phạm hành chính; d) Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn; đ) Áp dụng biện pháp khắc phục hậu quả quy định tại khoản 3 Điều 3 Nghị định này.",
+     "trang_pdf": 144,
+     "sha256_pdf": "84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb",
+     "van": "ca745895bece0b748caf7c76fffc725260360229c061ef757ea511d6ac045adb",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:90-2026-nd-cp:d:115",
+     "dieu": 115,
+     "noi_dung": "Điều 115. Hiệu lực thi hành 1. Nghị định này có hiệu lực thi hành từ ngày 15 tháng 5 năm 2026. 2. Các quy định sau đây hết hiệu lực thi hành kể từ ngày Nghị định này có hiệu lực: a) Nghị định số 117/2020/NĐ-CP ngày 28 tháng 9 năm 2020 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực y tế; b) Điều 2 và khoản 1 Điều 3 Nghị định số 124/2021/NĐ-CP ngày 28 tháng 12 năm 2021 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 115/2018/NĐ-CP ngày 04 tháng 9 năm 2018 của Chính phủ quy định xử phạt vi phạm hành chính về an toàn thực phẩm và Nghị định số 117/2020/NĐ-CP ngày 28 tháng 9 năm 2020 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực y tế; c) Điều 2 Nghị định số 371/2025/NĐ-CP ngày 31 tháng 12 năm 2025 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 77/2013/NĐ-CP ngày 17 tháng 7 năm 2013 của Chính phủ quy định chi tiết thi hành Luật phòng, chống tác hại của thuốc lá về một số biện pháp phòng, chống tác hại của thuốc lá và Nghị định số 117/2020/NĐ-CP ngày 28 tháng 9 năm 2020 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực y tế.",
+     "trang_pdf": 154,
+     "sha256_pdf": "84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb",
+     "van": "e5802c880eb0f40f60777dac20a2516fe5e655a6cd3bea3b71874af45a421c92",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }

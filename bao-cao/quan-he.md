@@ -271,6 +271,8 @@ flowchart LR
   n_116_2026_VBHN_TT_BNNMT["116/2026/VBHN-TT-BNNMT<br/>còn hiệu lực"]
   n_26_2019_TT_BNNPTNT["26/2019/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_778_Q__BNN_TT["778/QĐ-BNN-TT<br/>còn hiệu lực"]
+  n_117_2020_N__CP["117/2020/NĐ-CP<br/>hết hiệu lực"]
+  n_176_2013_N__CP["176/2013/NĐ-CP<br/>hết hiệu lực"]
   n_12_2022_TT_BGTVT["12/2022/TT-BGTVT<br/>hết hiệu lực"]
   n_41_2018_TT_BGTVT["41/2018/TT-BGTVT<br/>hết hiệu lực"]
   n_120_2024_N__CP["120/2024/NĐ-CP<br/>còn hiệu lực"]
@@ -388,6 +390,7 @@ flowchart LR
   n_78_2025_QH15["78/2025/QH15<br/>còn hiệu lực"]
   n_05_2007_QH12["05/2007/QH12<br/>còn hiệu lực"]
   n_6266_Q__BCA["6266/QĐ-BCA<br/>chưa xác minh"]
+  n_90_2026_N__CP["90/2026/NĐ-CP<br/>còn hiệu lực"]
   n_99_2026_VBHN_TT_BNNMT["99/2026/VBHN-TT-BNNMT<br/>còn hiệu lực"]
   n_20_2021_TT_BNNPTNT["20/2021/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_01_2021_TT_BL_TBXH -->|thay thế từ 2021-07-18| n_22_2018_TT_BL_TBXH
@@ -452,6 +455,7 @@ flowchart LR
   n_116_2026_VBHN_TT_BNNMT -->|hợp nhất| n_26_2019_TT_BNNPTNT
   n_116_2026_VBHN_TT_BNNMT -->|hợp nhất| n_12_2025_TT_BNNMT
   n_116_2026_VBHN_TT_BNNMT -->|hợp nhất| n_778_Q__BNN_TT
+  n_117_2020_N__CP -->|thay thế từ 2020-11-15| n_176_2013_N__CP
   n_12_2020_TT_BNNPTNT -->|sửa đổi| n_18_2018_TT_BNNPTNT
   n_12_2022_TT_BGTVT -->|thay thế toàn bộ từ 2022-08-15| n_41_2018_TT_BGTVT
   n_120_2024_N__CP -->|sửa đổi từ 2024-11-15| n_102_2020_N__CP
@@ -570,6 +574,7 @@ flowchart LR
   n_82_2022_N__CP -->|sửa đổi từ 2022-12-22| n_113_2017_N__CP
   n_8378_Q__BCA -->|thay thế từ 2025-10-14| n_6266_Q__BCA
   n_90_2024_N__CP -->|sửa đổi Bổ sung 14 chất vào Danh mục II và 01 chất vào Danh mục III tại Phụ lục ban hành kèm theo Nghị định 57/2022/NĐ-CP từ 2024-07-17| n_57_2022_N__CP
+  n_90_2026_N__CP -->|thay thế từ 2026-05-15| n_117_2020_N__CP
   n_96_2023_N__CP -->|sửa đổi sửa đổi tên Chương IV; sửa đổi, bổ sung các Điều 12, 13, 14, 15, 16, 17, 18, 19, 20, 30 và bổ sung Điều 32a (riêng khoản 19 Điều 147 sửa đổi, bổ sung Điều 30 áp dụng từ 01/01/2026) từ 2024-01-01| n_98_2021_N__CP
   n_96_2023_N__CP -->|bãi bỏ Điều 11 từ 2024-01-01| n_155_2018_N__CP
   n_99_2026_VBHN_TT_BNNMT -->|hợp nhất| n_20_2021_TT_BNNPTNT
@@ -683,6 +688,9 @@ flowchart LR
   n_11_2021_TT_BNNPTNT["11/2021/TT-BNNPTNT<br/>hết hiệu lực"]
   n_16_2021_TT_BNNPTNT["16/2021/TT-BNNPTNT<br/>hết hiệu lực"]
   n_01_2022_TT_BNNPTNT["01/2022/TT-BNNPTNT<br/>hết hiệu lực một phần"]
+  n_02_2026_Q__TTg["02/2026/QĐ-TTg<br/>còn hiệu lực"]
+  n_18_2019_Q__TTg["18/2019/QĐ-TTg<br/>còn hiệu lực"]
+  n_18_2016_Q__TTg["18/2016/QĐ-TTg<br/>hết hiệu lực"]
   n_03_VBHN_BCT["03/VBHN-BCT<br/>còn hiệu lực"]
   n_98_2020_N__CP["98/2020/NĐ-CP<br/>còn hiệu lực"]
   n_96_2023_N__CP["96/2023/NĐ-CP<br/>còn hiệu lực"]
@@ -750,6 +758,8 @@ flowchart LR
   n_01_2024_TT_BNNPTNT -->|thay thế từ 2024-03-20| n_11_2021_TT_BNNPTNT
   n_01_2024_TT_BNNPTNT -->|sửa đổi mục 3.1, mục 4, mục 8, mục 9 Phụ lục từ 2024-03-20| n_16_2021_TT_BNNPTNT
   n_01_2024_TT_BNNPTNT -->|sửa đổi bãi bỏ Điều 9 và Phụ lục XXIII từ 2024-03-20| n_01_2022_TT_BNNPTNT
+  n_02_2026_Q__TTg -->|sửa đổi Sửa đổi, bổ sung điểm b khoản 2, điểm c khoản 3 Điều 9 và thay thế Mẫu văn bản đề nghị cho phép nhập khẩu máy móc, thiết bị đã qua sử dụng tại Phụ lục II bằng Mẫu số 01 từ 2026-01-08| n_18_2019_Q__TTg
+  n_02_2026_Q__TTg -->|bãi bỏ từ 2026-01-08| n_18_2016_Q__TTg
   n_03_VBHN_BCT -->|hợp nhất| n_98_2020_N__CP
   n_03_VBHN_BCT -->|hợp nhất| n_96_2023_N__CP
   n_04_2021_TT_BXD -->|thay thế toàn bộ từ 2021-08-15| n_05_2019_TT_BXD

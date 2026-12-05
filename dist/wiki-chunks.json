@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-05).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 6733,
+ "tong": 6757,
  "chunks": [
   {
    "chunk_id": "dong-bo-quan-diem-phan-loai#1",
@@ -3113,7 +3113,9 @@
      "hieu_luc_tu": "2013-12-31",
      "het_hieu_luc_tu": "2020-11-15",
      "hieu_luc_da_doi_chieu": true,
-     "bi_thay_the_boi": [],
+     "bi_thay_the_boi": [
+      "117/2020/NĐ-CP"
+     ],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-176-2013-nd-cp-6310.htm"
     }
@@ -3308,7 +3310,9 @@
      "hieu_luc_tu": "2013-12-31",
      "het_hieu_luc_tu": "2020-11-15",
      "hieu_luc_da_doi_chieu": true,
-     "bi_thay_the_boi": [],
+     "bi_thay_the_boi": [
+      "117/2020/NĐ-CP"
+     ],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-176-2013-nd-cp-6310.htm"
     }
@@ -25309,6 +25313,192 @@
     "khai-bao-hai-quan",
     "ma-hs",
     "chat-luong"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "02-2026-qd-ttg#1",
+   "slug": "02-2026-qd-ttg",
+   "duong_dan": "wiki/sources/02-2026-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "02/2026/QĐ-TTg — Sửa đổi, bãi bỏ các Quyết định cắt giảm, đơn giản hóa TTHC lĩnh vực Bộ KH&CN",
+   "muc": "Summary",
+   "noi_dung": "Quyết định số `02/2026/QĐ-TTg` ngày `08/01/2026` của Thủ tướng Chính phủ (Phó Thủ tướng Nguyễn Chí Dũng ký, đăng Công báo số `49` ngày `23/01/2026`) sửa đổi, bổ sung và bãi bỏ một số Quyết định để cắt giảm, đơn giản hóa TTHC thuộc phạm vi quản lý của Bộ Khoa học và Công nghệ. Văn bản có hiệu lực ngay từ ngày ký **`08/01/2026`** (Điều 7 khoản 1), **chấm dứt hiệu lực toàn bộ [[sources/18-2016-qd-ttg|18/2016/QĐ-TTg]]** (và `31-2019-qd-ttg`) về nhập khẩu sản phẩm CNTT đã qua sử dụng, đồng thời sửa đổi thủ tục nhập khẩu máy móc, thiết bị cũ tại [[sources/18-2019-qd-ttg|18/2019/QĐ-TTg]].",
+   "tags": [
+    "don-gian-hoa-tthc",
+    "bkhcn",
+    "hang-da-qua-su-dung",
+    "may-moc-cu",
+    "cntt-cu",
+    "bai-bo"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "02/2026/QĐ-TTg",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-08",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-02-2026-qd-ttg-468726.htm"
+    },
+    {
+     "so_hieu": "18/2016/QĐ-TTg",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2016-07-01",
+     "het_hieu_luc_tu": "2026-01-08",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "02/2026/QĐ-TTg"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-18-2016-qd-ttg-19646.htm"
+    },
+    {
+     "so_hieu": "18/2019/QĐ-TTg",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-06-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=196855"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "02-2026-qd-ttg#2",
+   "slug": "02-2026-qd-ttg",
+   "duong_dan": "wiki/sources/02-2026-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "02/2026/QĐ-TTg — Sửa đổi, bãi bỏ các Quyết định cắt giảm, đơn giản hóa TTHC lĩnh vực Bộ KH&CN",
+   "muc": "Tình trạng hiệu lực và quan hệ văn bản",
+   "noi_dung": "| Thuộc tính | Giá trị |\n|---|---|\n| Số hiệu | `02/2026/QĐ-TTg` |\n| Loại văn bản | Quyết định của Thủ tướng Chính phủ |\n| Cơ quan ban hành | Thủ tướng Chính phủ (`TTG`) |\n| Ngày ban hành | `2026-01-08` |\n| Hiệu lực từ | `2026-01-08` |\n| Tình trạng | `CON_HIEU_LUC` |\n| Nhánh | `quan-ly-ngoai-thuong/hang-da-qua-su-dung`, `kiem-tra-chuyen-nganh/bkhcn` |\n| Mức độ tin cậy | `NGUON_A` (PDF ký số Công báo 49, `16` trang, SHA-256 `5c432dc34491ecaabb13b9b9d14bf674cac37aa68351b27a8449f5053db2425d`) |\n\n**Quan hệ hiệu lực:**\n- **Bãi bỏ hoàn toàn [[sources/18-2016-qd-ttg|Quyết định 18/2016/QĐ-TTg]]** (và `31-2019-qd-ttg`) từ **`08/01/2026`** theo Điều 7 khoản 2 điểm a, b.\n- **Sửa đổi, bổ sung [[sources/18-2019-qd-ttg|Quyết định 18/2019/QĐ-TTg]]** về nhập khẩu máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng từ `08/01/2026` theo Điều 2.\n- Ngoài ra sửa đổi 4 quyết định khác chưa mở mục riêng trong sổ (`30-2018-qd-ttg`, `12-2023-qd-ttg`, `29-2023-qd-ttg` và `55-2010-qd-ttg`). Lưu ý riêng Điều 4 (sửa `29-2023-qd-ttg`) dự kiến hết hiệu lực từ `15/12/2026` theo `49-2026-qd-ttg`.",
+   "tags": [
+    "don-gian-hoa-tthc",
+    "bkhcn",
+    "hang-da-qua-su-dung",
+    "may-moc-cu",
+    "cntt-cu",
+    "bai-bo"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "02/2026/QĐ-TTg",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-08",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-02-2026-qd-ttg-468726.htm"
+    },
+    {
+     "so_hieu": "18/2016/QĐ-TTg",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2016-07-01",
+     "het_hieu_luc_tu": "2026-01-08",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "02/2026/QĐ-TTg"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-18-2016-qd-ttg-19646.htm"
+    },
+    {
+     "so_hieu": "18/2019/QĐ-TTg",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-06-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=196855"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "02-2026-qd-ttg#3",
+   "slug": "02-2026-qd-ttg",
+   "duong_dan": "wiki/sources/02-2026-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "02/2026/QĐ-TTg — Sửa đổi, bãi bỏ các Quyết định cắt giảm, đơn giản hóa TTHC lĩnh vực Bộ KH&CN",
+   "muc": "Nội dung chính liên quan XNK",
+   "noi_dung": "| Điều khoản | Tác động & thay đổi nghiệp vụ | Trang PDF |\n|---|---|---|\n| **Điều 2 (sửa [[sources/18-2019-qd-ttg]])** | 1) Điểm b khoản 2 Điều 9: cho phép cơ quan giải quyết TTHC **khai thác thông tin Giấy chứng nhận đăng ký doanh nghiệp từ CSDL quốc gia** thay cho thành phần hồ sơ giấy (chỉ yêu cầu bổ sung nếu không khai thác được hoặc thiếu). 2) Điểm c khoản 3 Điều 9: rút thời hạn bộ, cơ quan ngang bộ, chuyên gia cho ý kiến về nhập khẩu máy móc, thiết bị chuyên ngành còn **`05` ngày làm việc**. 3) Thay thế Mẫu văn bản đề nghị tại Phụ lục II bằng **Mẫu số 01** (Phụ lục kèm theo, tr. 11) | 4, 11 |\n| **Điều 1 (sửa `30-2018-qd-ttg`)** | Đơn giản hóa hồ sơ xác nhận hàng hóa trực tiếp phục vụ ươm tạo công nghệ, đổi mới công nghệ, phương tiện vận tải chuyên dùng trong dây chuyền sản xuất (cắt giảm tài liệu giấy, cho nộp trực tuyến trên Cổng Dịch vụ công quốc gia, giảm thời hạn thẩm tra hội đồng xuống `14–15` ngày làm việc) | 2–4 |\n| **Điều 3–5** | Cắt giảm giấy tờ ĐKKD/ĐKĐT dựa trên dữ liệu và rút gọn thời hạn xử lý đối với chuyển giao công nghệ khuyến khích (`12-2023-qd-ttg`), tổ chức giám định dự án công nghệ (`29-2023-qd-ttg`), doanh nghiệp công nghệ cao (`55-2010-qd-ttg`) | 4–8 |\n| **Điều 6 (Chuyển tiếp)** | Hồ sơ đã tiếp nhận trước ngày `08/01/2026` tiếp tục xử lý theo quy định tại thời điểm tiếp nhận | 8 |\n| **Điều 7 khoản 2 (Hết hiệu lực)** | Điểm a làm hết hiệu lực **[[sources/18-2016-qd-ttg]]**; điểm b làm hết hiệu lực **`31-2019-qd-ttg`** (nhập khẩu sản phẩm CNTT đã qua sử dụng để NCKH và gia công sửa chữa cho thương nhân nước ngoài) kể từ `08/01/2026` | 8–9 |",
+   "tags": [
+    "don-gian-hoa-tthc",
+    "bkhcn",
+    "hang-da-qua-su-dung",
+    "may-moc-cu",
+    "cntt-cu",
+    "bai-bo"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "02-2026-qd-ttg#4",
+   "slug": "02-2026-qd-ttg",
+   "duong_dan": "wiki/sources/02-2026-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "02/2026/QĐ-TTg — Sửa đổi, bãi bỏ các Quyết định cắt giảm, đơn giản hóa TTHC lĩnh vực Bộ KH&CN",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/hang-cu-cam-nhap-khau]]\n- [[concepts/doc-tinh-trang-hieu-luc]]\n- [[concepts/ktcl-bkhcn-2026]]\n- [[concepts/co-quan-tiep-nhan-sau-sap-nhap]]",
+   "tags": [
+    "don-gian-hoa-tthc",
+    "bkhcn",
+    "hang-da-qua-su-dung",
+    "may-moc-cu",
+    "cntt-cu",
+    "bai-bo"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "02-2026-qd-ttg#5",
+   "slug": "02-2026-qd-ttg",
+   "duong_dan": "wiki/sources/02-2026-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "02/2026/QĐ-TTg — Sửa đổi, bãi bỏ các Quyết định cắt giảm, đơn giản hóa TTHC lĩnh vực Bộ KH&CN",
+   "muc": "Related sources",
+   "noi_dung": "- [[sources/18-2016-qd-ttg]] — Bị bãi bỏ toàn bộ từ `08/01/2026`\n- [[sources/18-2019-qd-ttg]] — Quyết định nhập khẩu máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng (được sửa Điều 9 & Phụ lục II)\n- [[sources/11-2018-tt-btttt]] — Danh mục sản phẩm CNTT đã qua sử dụng cấm nhập khẩu (hết hiệu lực `31/12/2026`)\n- [[sources/63-2026-tt-bkhcn]] — Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu (hiệu lực `01/01/2027`)\n- [[sources/292-2026-nd-cp]] — Nghị định hướng dẫn Luật Quản lý ngoại thương",
+   "tags": [
+    "don-gian-hoa-tthc",
+    "bkhcn",
+    "hang-da-qua-su-dung",
+    "may-moc-cu",
+    "cntt-cu",
+    "bai-bo"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "02-2026-qd-ttg#6",
+   "slug": "02-2026-qd-ttg",
+   "duong_dan": "wiki/sources/02-2026-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "02/2026/QĐ-TTg — Sửa đổi, bãi bỏ các Quyết định cắt giảm, đơn giản hóa TTHC lĩnh vực Bộ KH&CN",
+   "muc": "Notes",
+   "noi_dung": "- Toàn văn đối chiếu tại `raw/download/congbaocdn.chinhphu.vn/02-2026-qd-ttg.pdf` (`16` trang có lớp chữ).\n- Quy định đối chiếu đồ thị sửa đổi cấp Điều đối với [[sources/18-2019-qd-ttg]] (Điều 9 & Phụ lục II) được ghi nhận đồng bộ tại `data/sua-doi-dieu/02-2026-qd-ttg.json`.",
+   "tags": [
+    "don-gian-hoa-tthc",
+    "bkhcn",
+    "hang-da-qua-su-dung",
+    "may-moc-cu",
+    "cntt-cu",
+    "bai-bo"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
@@ -61998,6 +62188,202 @@
     "chung-nhan-hop-quy",
     "bnnmt",
     "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "117-2020-nd-cp#1",
+   "slug": "117-2020-nd-cp",
+   "duong_dan": "wiki/sources/117-2020-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "117/2020/NĐ-CP — Quy định xử phạt vi phạm hành chính trong lĩnh vực y tế (đã hết hiệu lực)",
+   "muc": "Summary",
+   "noi_dung": "Nghị định số `117/2020/NĐ-CP` ngày `28/09/2020` của Chính phủ (Thủ tướng Nguyễn Xuân Phúc ký, đăng Công báo số `939 + 940` và `941 + 942` ngày `09/10/2020`) từng quy định xử phạt vi phạm hành chính trong lĩnh vực y tế từ `15/11/2020` (thay thế `176/2013/NĐ-CP`). Văn bản này đã **hết hiệu lực toàn bộ kể từ ngày `15/05/2026`** do bị [[sources/90-2026-nd-cp|Nghị định 90/2026/NĐ-CP]] thay thế theo Điều 115 khoản 1 và khoản 2 điểm a `90/2026/NĐ-CP`.",
+   "tags": [
+    "xu-phat",
+    "y-te",
+    "trang-thiet-bi-y-te",
+    "duoc-pham",
+    "my-pham",
+    "het-hieu-luc",
+    "byt"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "117/2020/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-11-15",
+     "het_hieu_luc_tu": "2026-05-15",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "90/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-117-2020-nd-cp-32160.htm"
+    },
+    {
+     "so_hieu": "176/2013/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2013-12-31",
+     "het_hieu_luc_tu": "2020-11-15",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "117/2020/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-176-2013-nd-cp-6310.htm"
+    },
+    {
+     "so_hieu": "90/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-90-2026-nd-cp-469243/63991.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "117-2020-nd-cp#2",
+   "slug": "117-2020-nd-cp",
+   "duong_dan": "wiki/sources/117-2020-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "117/2020/NĐ-CP — Quy định xử phạt vi phạm hành chính trong lĩnh vực y tế (đã hết hiệu lực)",
+   "muc": "Tình trạng hiệu lực và quan hệ văn bản",
+   "noi_dung": "| Thuộc tính | Giá trị |\n|---|---|\n| Số hiệu | `117/2020/NĐ-CP` |\n| Loại văn bản | Nghị định |\n| Cơ quan ban hành | Chính phủ |\n| Ngày ban hành | `2020-09-28` |\n| Hiệu lực từ | `2020-11-15` (một số điều phòng chống dịch/giá thuốc từ `2020-09-28`) |\n| Hết hiệu lực từ | `2026-05-15` |\n| Tình trạng | `HET_HIEU_LUC` |\n| Nhánh | `kiem-tra-chuyen-nganh/byt` |\n| Mức độ tin cậy | `NGUON_A` (2 phần PDF Công báo 939+940 và 941+942) |\n\n**Chuỗi hiệu lực:**\n- **Thay thế `176/2013/NĐ-CP`**: Theo Điều 115 khoản 3 `117/2020/NĐ-CP`, `176/2013/NĐ-CP` hết hiệu lực toàn bộ từ `15/11/2020` (riêng các Điều 5–13 về phòng, chống dịch hết hiệu lực từ ngày ký `28/09/2020` theo khoản 4).\n- **Bị thay thế bởi [[sources/90-2026-nd-cp|Nghị định 90/2026/NĐ-CP]]**: Hết hiệu lực toàn bộ từ **`15/05/2026`** (cùng các quy định sửa đổi tại `124-2021-nd-cp` và `371-2025-nd-cp`). Với hành vi xảy ra và kết thúc trước `15/05/2026`, xem quy định chuyển tiếp tại Điều 116 [[sources/90-2026-nd-cp]].",
+   "tags": [
+    "xu-phat",
+    "y-te",
+    "trang-thiet-bi-y-te",
+    "duoc-pham",
+    "my-pham",
+    "het-hieu-luc",
+    "byt"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "117/2020/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-11-15",
+     "het_hieu_luc_tu": "2026-05-15",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "90/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-117-2020-nd-cp-32160.htm"
+    },
+    {
+     "so_hieu": "176/2013/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2013-12-31",
+     "het_hieu_luc_tu": "2020-11-15",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "117/2020/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-176-2013-nd-cp-6310.htm"
+    },
+    {
+     "so_hieu": "90/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-90-2026-nd-cp-469243/63991.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "117-2020-nd-cp#3",
+   "slug": "117-2020-nd-cp",
+   "duong_dan": "wiki/sources/117-2020-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "117/2020/NĐ-CP — Quy định xử phạt vi phạm hành chính trong lĩnh vực y tế (đã hết hiệu lực)",
+   "muc": "Nội dung chính liên quan XNK (giai đoạn hiệu lực `2020-11-15` – `2026-05-14`)",
+   "noi_dung": "- **Kiểm dịch y tế biên giới (Điều 13 khoản 3 điểm b, Part 1 tr. 22):** Nhập khẩu mẫu bệnh phẩm, chủng vi sinh vật gây bệnh chưa có giấy phép nhập khẩu: phạt `7–10` triệu đồng, buộc đưa ra khỏi lãnh thổ VN hoặc tái xuất.\n- **Xuất nhập khẩu thuốc, nguyên liệu làm thuốc (Điều 60, Part 2 tr. 6–10):** Nhập khẩu thuốc/nguyên liệu chưa có giấy phép nhập khẩu hoặc giấy đăng ký lưu hành phạt `70–80` triệu đồng (khoản 5 điểm c), tăng `1,5–2` lần đối với thuốc/nguyên liệu chứa chất gây nghiện, hướng thần, tiền chất (khoản 7).\n- **Công bố mỹ phẩm (Điều 68, Part 2 tr. 23–24):** Lưu thông mỹ phẩm chưa có hoặc hết hạn số tiếp nhận phiếu công bố phạt `20–30` triệu đồng, đình chỉ kinh doanh `3–6` tháng (từ `15/05/2026` theo [[sources/90-2026-nd-cp]] nâng lên `6–9` tháng).\n- **Nhập khẩu và nhãn phụ trang thiết bị y tế (Điều 76, Điều 78 khoản 2, Part 2 tr. 37–38):** Nhập khẩu TBYT chưa có số đăng ký lưu hành hoặc giấy phép nhập khẩu phạt `30–40` triệu đồng và buộc tái xuất/tiêu hủy; nhập khẩu TBYT thiếu nhãn phụ tiếng Việt phạt `5–10` triệu đồng.\n- **Thẩm quyền Hải quan (Điều 107, Part 2 tr. 71–73):** Phân cấp theo tên gọi cơ quan cũ (Tổng cục Hải quan, Cục Hải quan tỉnh/thành phố, Chi cục Hải quan); đã được thay thế bằng cơ cấu Cục Hải quan / Chi cục Hải quan khu vực tại Điều 107 [[sources/90-2026-nd-cp]].",
+   "tags": [
+    "xu-phat",
+    "y-te",
+    "trang-thiet-bi-y-te",
+    "duoc-pham",
+    "my-pham",
+    "het-hieu-luc",
+    "byt"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "117-2020-nd-cp#4",
+   "slug": "117-2020-nd-cp",
+   "duong_dan": "wiki/sources/117-2020-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "117/2020/NĐ-CP — Quy định xử phạt vi phạm hành chính trong lĩnh vực y tế (đã hết hiệu lực)",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/doc-tinh-trang-hieu-luc]]\n- [[concepts/kiem-tra-chuyen-nganh]]",
+   "tags": [
+    "xu-phat",
+    "y-te",
+    "trang-thiet-bi-y-te",
+    "duoc-pham",
+    "my-pham",
+    "het-hieu-luc",
+    "byt"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "117-2020-nd-cp#5",
+   "slug": "117-2020-nd-cp",
+   "duong_dan": "wiki/sources/117-2020-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "117/2020/NĐ-CP — Quy định xử phạt vi phạm hành chính trong lĩnh vực y tế (đã hết hiệu lực)",
+   "muc": "Related sources",
+   "noi_dung": "- [[sources/90-2026-nd-cp]] — Nghị định thay thế hiện hành từ `15/05/2026`\n- [[sources/98-2021-nd-cp]] — Quản lý thiết bị y tế (sửa đổi bởi [[sources/07-2023-nd-cp]])\n- [[sources/06-2011-tt-byt]] — Quản lý mỹ phẩm",
+   "tags": [
+    "xu-phat",
+    "y-te",
+    "trang-thiet-bi-y-te",
+    "duoc-pham",
+    "my-pham",
+    "het-hieu-luc",
+    "byt"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "117-2020-nd-cp#6",
+   "slug": "117-2020-nd-cp",
+   "duong_dan": "wiki/sources/117-2020-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "117/2020/NĐ-CP — Quy định xử phạt vi phạm hành chính trong lĩnh vực y tế (đã hết hiệu lực)",
+   "muc": "Notes",
+   "noi_dung": "- Toàn văn Công báo chia 2 tệp PDF có lớp chữ: `raw/download/congbaocdn.chinhphu.vn/117-2020-nd-cp.pdf` (Công báo `939+940`, Điều 1–58, SHA-256 `1249acc431251b759f26b5924607eec1c00c2b19c38cb41a657f0fa2d40fc338`) và `raw/download/congbaocdn.chinhphu.vn/32757-1-2020941-942117-2020-nd-cp.pdf` (Công báo `941+942`, Điều 59–117, SHA-256 `5d5f108698d2d57f954d24fdfc06aff0db2456a46f0f2070804f4412f4585a40`).\n- Chỉ áp dụng cho hành vi vi phạm xảy ra và kết thúc trước `15/05/2026` theo điều khoản chuyển tiếp; mọi hồ sơ hiện hành áp dụng [[sources/90-2026-nd-cp]].",
+   "tags": [
+    "xu-phat",
+    "y-te",
+    "trang-thiet-bi-y-te",
+    "duoc-pham",
+    "my-pham",
+    "het-hieu-luc",
+    "byt"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
@@ -100390,6 +100776,215 @@
     "hfc",
     "khi-nha-kinh",
     "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "18-2016-qd-ttg#1",
+   "slug": "18-2016-qd-ttg",
+   "duong_dan": "wiki/sources/18-2016-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "18/2016/QĐ-TTg — Các trường hợp cho phép nhập khẩu sản phẩm CNTT đã qua sử dụng cấm nhập khẩu (đã hết hiệu lực)",
+   "muc": "Summary",
+   "noi_dung": "Quyết định số `18/2016/QĐ-TTg` ngày `06/05/2016` của Thủ tướng Chính phủ (Thủ tướng Nguyễn Xuân Phúc ký, đăng Công báo số `347 + 348` ngày `23/05/2016`) từng quy định `6` trường hợp ngoại lệ, điều kiện và thủ tục Bộ TT&TT cấp phép nhập khẩu hàng hóa thuộc Danh mục sản phẩm CNTT đã qua sử dụng cấm nhập khẩu từ `01/07/2016`. Văn bản này đã **hết hiệu lực toàn bộ kể từ ngày `08/01/2026`** theo Điều 7 khoản 1 và khoản 2 điểm a [[sources/02-2026-qd-ttg|Quyết định 02/2026/QĐ-TTg]].",
+   "tags": [
+    "hang-da-qua-su-dung",
+    "cntt-cu",
+    "giay-phep-nhap-khau",
+    "btttt",
+    "bkhcn",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "18/2016/QĐ-TTg",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2016-07-01",
+     "het_hieu_luc_tu": "2026-01-08",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "02/2026/QĐ-TTg"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-18-2016-qd-ttg-19646.htm"
+    },
+    {
+     "so_hieu": "02/2026/QĐ-TTg",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-08",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-02-2026-qd-ttg-468726.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "18-2016-qd-ttg#2",
+   "slug": "18-2016-qd-ttg",
+   "duong_dan": "wiki/sources/18-2016-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "18/2016/QĐ-TTg — Các trường hợp cho phép nhập khẩu sản phẩm CNTT đã qua sử dụng cấm nhập khẩu (đã hết hiệu lực)",
+   "muc": "Tình trạng hiệu lực và quan hệ văn bản",
+   "noi_dung": "| Thuộc tính | Giá trị |\n|---|---|\n| Số hiệu | `18/2016/QĐ-TTg` |\n| Loại văn bản | Quyết định của Thủ tướng Chính phủ |\n| Cơ quan ban hành | Thủ tướng Chính phủ (`TTG`) |\n| Ngày ban hành | `2016-05-06` |\n| Hiệu lực từ | `2016-07-01` |\n| Hết hiệu lực từ | `2026-01-08` |\n| Tình trạng | `HET_HIEU_LUC` |\n| Nhánh | `quan-ly-ngoai-thuong/hang-da-qua-su-dung`, `kiem-tra-chuyen-nganh/bkhcn` |\n| Mức độ tin cậy | `NGUON_A` (PDF Công báo 347+348, `9` trang, SHA-256 `4c66895a492c1b014d3d893bab9b042b0ae46c0ec44879dce27c011b030f792a`) |\n\n**Quan hệ hiệu lực:**\n- **Bị bãi bỏ bởi [[sources/02-2026-qd-ttg|Quyết định 02/2026/QĐ-TTg]]**: Điều 7 khoản 2 điểm a Quyết định `02/2026/QĐ-TTg` quy định `18/2016/QĐ-TTg` **hết hiệu lực kể từ ngày `08/01/2026`**.\n- **Khung thay thế hiện hành cho sản phẩm CNTT/công nghệ số đã qua sử dụng:** Xem [[sources/292-2026-nd-cp|Nghị định 292/2026/NĐ-CP]] (hướng dẫn Luật Quản lý ngoại thương), danh mục chuyển tiếp [[sources/11-2018-tt-btttt|11/2018/TT-BTTTT]] (đến hết `31/12/2026`) và [[sources/63-2026-tt-bkhcn|63/2026/TT-BKHCN]] (hiệu lực từ `01/01/2027`, gồm ngoại lệ cho dự án bán dẫn, R&D tại điểm e khoản 2 Điều 2).",
+   "tags": [
+    "hang-da-qua-su-dung",
+    "cntt-cu",
+    "giay-phep-nhap-khau",
+    "btttt",
+    "bkhcn",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "18/2016/QĐ-TTg",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2016-07-01",
+     "het_hieu_luc_tu": "2026-01-08",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "02/2026/QĐ-TTg"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-18-2016-qd-ttg-19646.htm"
+    },
+    {
+     "so_hieu": "02/2026/QĐ-TTg",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-08",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-02-2026-qd-ttg-468726.htm"
+    },
+    {
+     "so_hieu": "292/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-09-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-292-2026-nd-cp-470149.htm"
+    },
+    {
+     "so_hieu": "11/2018/TT-BTTTT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-11-30",
+     "het_hieu_luc_tu": "2026-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "63/2026/TT-BKHCN"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2018-tt-btttt-27500.htm"
+    },
+    {
+     "so_hieu": "63/2026/TT-BKHCN",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-63-2026-tt-bkhcn-470884.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "18-2016-qd-ttg#3",
+   "slug": "18-2016-qd-ttg",
+   "duong_dan": "wiki/sources/18-2016-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "18/2016/QĐ-TTg — Các trường hợp cho phép nhập khẩu sản phẩm CNTT đã qua sử dụng cấm nhập khẩu (đã hết hiệu lực)",
+   "muc": "Nội dung chính (lịch sử áp dụng `2016-07-01` – `2026-01-07`)",
+   "noi_dung": "- **Phạm vi (Điều 1):** Điều kiện, tiêu chí, thủ tục cho phép nhập khẩu sản phẩm CNTT đã qua sử dụng thuộc Danh mục cấm nhập khẩu ban hành theo Nghị định `187/2013/NĐ-CP`.\n- **6 trường hợp từng được phép xem xét nhập khẩu (Điều 4 & Điều 5):**\n  1. Di chuyển phương tiện sản xuất trong cùng một tổ chức (sở hữu/liên kết góp vốn, chỉ phục vụ sản xuất).\n  2. Làm thiết bị điều khiển, vận hành, khai thác, kiểm tra của hệ thống, dây chuyền sản xuất.\n  3. Phục vụ trực tiếp sản xuất phần mềm, BPO, xử lý dữ liệu cho đối tác nước ngoài (phải tái xuất sau khi kết thúc hợp đồng).\n  4. Sản phẩm CNTT chuyên dùng đã qua sử dụng (thời hạn sử dụng không quá `03` năm từ ngày sản xuất đến ngày mở tờ khai).\n  5. Tái nhập khẩu sản phẩm CNTT đã hết bảo hành sau khi đưa ra nước ngoài sửa chữa.\n  6. Nhập khẩu sản phẩm, linh kiện tân trang, làm mới để thay thế, sửa chữa cho người dùng trong nước khi mẫu cũ không còn sản xuất (cấm chuyển nhượng, bán lại).\n- **Thẩm quyền & thủ tục (Điều 6–8, Phụ lục I–II):** Bộ trưởng Bộ TT&TT (nay là Bộ KH&CN sau sáp nhập) xem xét cấp phép trong `05` ngày làm việc; trường hợp ngoài Điều 4 do Thủ tướng Chính phủ xem xét.",
+   "tags": [
+    "hang-da-qua-su-dung",
+    "cntt-cu",
+    "giay-phep-nhap-khau",
+    "btttt",
+    "bkhcn",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "187/2013/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2014-02-15",
+     "het_hieu_luc_tu": "2018-06-15",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=176543&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "18-2016-qd-ttg#4",
+   "slug": "18-2016-qd-ttg",
+   "duong_dan": "wiki/sources/18-2016-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "18/2016/QĐ-TTg — Các trường hợp cho phép nhập khẩu sản phẩm CNTT đã qua sử dụng cấm nhập khẩu (đã hết hiệu lực)",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/hang-cu-cam-nhap-khau]]\n- [[concepts/doc-tinh-trang-hieu-luc]]\n- [[concepts/co-quan-tiep-nhan-sau-sap-nhap]]",
+   "tags": [
+    "hang-da-qua-su-dung",
+    "cntt-cu",
+    "giay-phep-nhap-khau",
+    "btttt",
+    "bkhcn",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "18-2016-qd-ttg#5",
+   "slug": "18-2016-qd-ttg",
+   "duong_dan": "wiki/sources/18-2016-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "18/2016/QĐ-TTg — Các trường hợp cho phép nhập khẩu sản phẩm CNTT đã qua sử dụng cấm nhập khẩu (đã hết hiệu lực)",
+   "muc": "Related sources",
+   "noi_dung": "- [[sources/02-2026-qd-ttg]] — Văn bản bãi bỏ từ `08/01/2026`\n- [[sources/11-2018-tt-btttt]] — Danh mục sản phẩm CNTT đã qua sử dụng cấm nhập khẩu (hết hiệu lực `31/12/2026`)\n- [[sources/63-2026-tt-bkhcn]] — Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu (hiệu lực `01/01/2027`)\n- [[sources/292-2026-nd-cp]] — Nghị định hướng dẫn Luật Quản lý ngoại thương\n- [[sources/18-2019-qd-ttg]] — Nhập khẩu máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng (không thuộc danh mục cấm)",
+   "tags": [
+    "hang-da-qua-su-dung",
+    "cntt-cu",
+    "giay-phep-nhap-khau",
+    "btttt",
+    "bkhcn",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "18-2016-qd-ttg#6",
+   "slug": "18-2016-qd-ttg",
+   "duong_dan": "wiki/sources/18-2016-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "18/2016/QĐ-TTg — Các trường hợp cho phép nhập khẩu sản phẩm CNTT đã qua sử dụng cấm nhập khẩu (đã hết hiệu lực)",
+   "muc": "Notes",
+   "noi_dung": "- Toàn văn đối chiếu tại `raw/download/congbaocdn.chinhphu.vn/18-2016-qd-ttg.pdf` (`9` trang có lớp chữ). Không còn áp dụng để xin phép nhập khẩu sản phẩm CNTT đã qua sử dụng kể từ `08/01/2026`.",
+   "tags": [
+    "hang-da-qua-su-dung",
+    "cntt-cu",
+    "giay-phep-nhap-khau",
+    "btttt",
+    "bkhcn",
+    "het-hieu-luc"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
@@ -202521,6 +203116,207 @@
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "90-2026-nd-cp#1",
+   "slug": "90-2026-nd-cp",
+   "duong_dan": "wiki/sources/90-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "90/2026/NĐ-CP — Quy định xử phạt vi phạm hành chính trong lĩnh vực y tế",
+   "muc": "Summary",
+   "noi_dung": "Nghị định số `90/2026/NĐ-CP` ngày `30/03/2026` của Chính phủ (Phó Thủ tướng Lê Thành Long ký, đăng Công báo số `213` ngày `15/04/2026`) là khung **xử phạt vi phạm hành chính hiện hành trong lĩnh vực y tế**, có hiệu lực thi hành từ ngày **`15/05/2026`** (Điều 115 khoản 1). Nghị định gồm `4` Chương, `117` Điều và **thay thế toàn bộ** [[sources/117-2020-nd-cp|Nghị định 117/2020/NĐ-CP]] (cùng Điều 2, khoản 1 Điều 3 `124-2021-nd-cp` và Điều 2 `371-2025-nd-cp`).",
+   "tags": [
+    "xu-phat",
+    "y-te",
+    "thiet-bi-y-te",
+    "duoc-pham",
+    "my-pham",
+    "tien-chat",
+    "hai-quan",
+    "byt"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "90/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-90-2026-nd-cp-469243/63991.htm"
+    },
+    {
+     "so_hieu": "117/2020/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-11-15",
+     "het_hieu_luc_tu": "2026-05-15",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "90/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-117-2020-nd-cp-32160.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "90-2026-nd-cp#2",
+   "slug": "90-2026-nd-cp",
+   "duong_dan": "wiki/sources/90-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "90/2026/NĐ-CP — Quy định xử phạt vi phạm hành chính trong lĩnh vực y tế",
+   "muc": "Tình trạng hiệu lực và quan hệ văn bản",
+   "noi_dung": "| Thuộc tính | Giá trị |\n|---|---|\n| Số hiệu | `90/2026/NĐ-CP` |\n| Loại văn bản | Nghị định |\n| Cơ quan ban hành | Chính phủ |\n| Ngày ban hành | `2026-03-30` |\n| Hiệu lực từ | `2026-05-15` |\n| Tình trạng | `CON_HIEU_LUC` |\n| Nhánh | `kiem-tra-chuyen-nganh/byt` |\n| Mức độ tin cậy | `NGUON_A` (PDF ký số Công báo 213, `156` trang, SHA-256 `84c946a8d3c7d8c0070d1e36d91255ee92c78a2237fb2bcfdc2f1f0426387cbb`) |\n\n**Chuỗi hiệu lực xử phạt lĩnh vực y tế:**\n- Tiền thân `176/2013/NĐ-CP` (`31/12/2013` – `14/11/2020`) → bị [[sources/117-2020-nd-cp|117/2020/NĐ-CP]] (`15/11/2020` – `14/05/2026`) thay thế → bị **`90/2026/NĐ-CP`** thay thế từ **`15/05/2026`** (Điều 115 khoản 1 và khoản 2 điểm a).\n- Đồng thời làm hết hiệu lực Điều 2, khoản 1 Điều 3 `124-2021-nd-cp` và Điều 2 `371-2025-nd-cp` từ `15/05/2026` (Điều 115 khoản 2 điểm b, c).",
+   "tags": [
+    "xu-phat",
+    "y-te",
+    "thiet-bi-y-te",
+    "duoc-pham",
+    "my-pham",
+    "tien-chat",
+    "hai-quan",
+    "byt"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "90/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-90-2026-nd-cp-469243/63991.htm"
+    },
+    {
+     "so_hieu": "176/2013/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2013-12-31",
+     "het_hieu_luc_tu": "2020-11-15",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "117/2020/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-176-2013-nd-cp-6310.htm"
+    },
+    {
+     "so_hieu": "117/2020/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-11-15",
+     "het_hieu_luc_tu": "2026-05-15",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "90/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-117-2020-nd-cp-32160.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "90-2026-nd-cp#3",
+   "slug": "90-2026-nd-cp",
+   "duong_dan": "wiki/sources/90-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "90/2026/NĐ-CP — Quy định xử phạt vi phạm hành chính trong lĩnh vực y tế",
+   "muc": "Các nhóm điều khoản liên quan trực tiếp đến XNK & Hải quan",
+   "noi_dung": "| Lĩnh vực / Nhóm hàng | Điều khoản trọng yếu | Chế tài & nghĩa vụ nổi bật | Trang PDF |\n|---|---|---|---|\n| **Kiểm dịch y tế biên giới (mẫu bệnh phẩm/vi sinh vật)** | Điều 13 khoản 3 điểm b, khoản 5 điểm c | Nhập khẩu mẫu máu, huyết thanh, huyết tương, chủng vi sinh vật có khả năng gây bệnh nhằm dự phòng/nghiên cứu/chẩn đoán/chữa bệnh khi **chưa có giấy phép nhập khẩu**: phạt `7–10` triệu đồng và buộc đưa ra khỏi lãnh thổ VN / tái xuất | 17 |\n| **Xuất nhập khẩu thuốc, nguyên liệu làm thuốc, dược liệu** | Điều 60, Điều 64, Điều 65 | Nhập khẩu thuốc/nguyên liệu không có giấy đăng ký lưu hành hoặc giấy phép nhập khẩu (hoặc sai hoạt chất, nồng độ/hàm lượng, dạng bào chế, cơ sở sản xuất): phạt `70–80` triệu đồng (khoản 5 điểm c), đình chỉ nhập khẩu `6–9` tháng và buộc tái xuất/tiêu hủy (khoản 8 điểm g, khoản 9). Phạt tăng `1,5` lần đến `02` lần (tối đa `100` triệu) nếu liên quan thuốc/nguyên liệu gây nghiện, hướng thần, tiền chất (Điều 60 khoản 7). Dược liệu nhập khẩu không ghi xuất xứ trên bao bì ngoài: phạt `5–10` triệu đồng (Điều 64 khoản 1 điểm b) | 86–97 |\n| **Mỹ phẩm nhập khẩu & công bố** | Điều 68, Điều 70 | Lưu thông mỹ phẩm chưa được cấp số tiếp nhận phiếu công bố hoặc sau khi phiếu công bố hết hạn: phạt `20–30` triệu đồng, **đình chỉ kinh doanh mỹ phẩm `6–9` tháng** và buộc thu hồi, tiêu hủy (Điều 68 khoản 2, 4, 5). Kinh doanh mỹ phẩm không có/không xuất trình PIF, sai công thức công bố hoặc chứa chất cấm: phạt `30–40` triệu đồng (Điều 70 khoản 3) | 100–104 |\n| **Thiết bị y tế (phân loại, lưu hành, nhập khẩu)** | Điều 71, Điều 73, Điều 75 | Không dừng thủ tục thông quan và báo Hải quan cửa khẩu khi bản kết quả phân loại bị thu hồi: phạt `50–75` triệu đồng (Điều 71 khoản 2 điểm b, c). Lưu hành TBYT khi chưa có số lưu hành/giấy phép nhập khẩu (hoặc loại C, D chưa công bố phân loại): phạt `80–100` triệu đồng (Điều 73 khoản 4 điểm a). Nhập khẩu TBYT có số lưu hành không đáp ứng điều kiện hoặc hồ sơ xin giấy phép nhập khẩu/CFS không hợp pháp: phạt `20–30` triệu đồng, đình chỉ `1–3` tháng (Điều 75) | 104–112 |\n| **Nguyên liệu, TBYT chứa ma túy và tiền chất** | Điều 72 khoản 3, Điều 74 khoản 2 điểm a & khoản 4, Điều 76 | Nhập khẩu nguyên liệu sản xuất thiết bị y tế và chất ngoại kiểm chứa chất ma túy, tiền chất khi chưa đăng tải hồ sơ công bố hoặc XNK không công bố lại nồng độ, hàm lượng: phạt `20–30` triệu đồng, đình chỉ `1–3` tháng (Điều 76 khoản 2, 3). Không báo cáo mua bán, XNK thiết bị y tế/nguyên liệu chứa ma túy, tiền chất: phạt `5–10` triệu đồng (Điều 74 khoản 2 điểm a) | 106–113 |\n| **Thẩm quyền xử phạt của Hải quan** | Điều 107 | Cập nhật theo mô hình Hải quan mới: Công chức Hải quan phạt đến `2,5` triệu (dự phòng) / `5` triệu (dược, mỹ phẩm, TBYT); Đội trưởng HQ cửa khẩu/ngoài cửa khẩu đến `15` / `30` triệu; Chi cục trưởng HQ khu vực/ĐTCCBL/KTSTQ đến `25` / `50` triệu; **Cục trưởng Cục Hải quan** đến `50` triệu (dự phòng) / `100` triệu đồng (dược, mỹ phẩm, TBYT) và có quyền tịch thu tang vật, tước giấy phép/đình chỉ có thời hạn | 143–144 |",
+   "tags": [
+    "xu-phat",
+    "y-te",
+    "thiet-bi-y-te",
+    "duoc-pham",
+    "my-pham",
+    "tien-chat",
+    "hai-quan",
+    "byt"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "90-2026-nd-cp#4",
+   "slug": "90-2026-nd-cp",
+   "duong_dan": "wiki/sources/90-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "90/2026/NĐ-CP — Quy định xử phạt vi phạm hành chính trong lĩnh vực y tế",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/doc-tinh-trang-hieu-luc]]\n- [[concepts/kiem-tra-chuyen-nganh]]\n- [[concepts/thuoc-theo-luat-duoc-2016]]\n- [[concepts/duoc-lieu-theo-luat-duoc-2016]]\n- [[concepts/nhan-hang-hoa-nhap-khau]]",
+   "tags": [
+    "xu-phat",
+    "y-te",
+    "thiet-bi-y-te",
+    "duoc-pham",
+    "my-pham",
+    "tien-chat",
+    "hai-quan",
+    "byt"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "90-2026-nd-cp#5",
+   "slug": "90-2026-nd-cp",
+   "duong_dan": "wiki/sources/90-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "90/2026/NĐ-CP — Quy định xử phạt vi phạm hành chính trong lĩnh vực y tế",
+   "muc": "Related sources",
+   "noi_dung": "- [[sources/117-2020-nd-cp]] — Tiền thân đã hết hiệu lực từ `15/05/2026`\n- [[sources/105-2016-qh13]] — Luật Dược `2016` (sửa đổi bởi [[sources/44-2024-qh15]])\n- [[sources/98-2021-nd-cp]] — Quản lý thiết bị y tế (sửa đổi bởi [[sources/07-2023-nd-cp]])\n- [[sources/06-2011-tt-byt]] — Quản lý mỹ phẩm\n- [[sources/98-2020-nd-cp]] — Xử phạt VPHC thương mại, hàng giả, hàng cấm, hàng nhập lậu",
+   "tags": [
+    "xu-phat",
+    "y-te",
+    "thiet-bi-y-te",
+    "duoc-pham",
+    "my-pham",
+    "tien-chat",
+    "hai-quan",
+    "byt"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "90-2026-nd-cp#6",
+   "slug": "90-2026-nd-cp",
+   "duong_dan": "wiki/sources/90-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "90/2026/NĐ-CP — Quy định xử phạt vi phạm hành chính trong lĩnh vực y tế",
+   "muc": "Notes",
+   "noi_dung": "- Lưu ý ranh giới: `90/2026/NĐ-CP` xử phạt vi phạm hành chính chuyên ngành y tế; hành vi buôn bán hàng giả, hàng cấm, hàng nhập lậu lưu thông nội địa không thuộc riêng y tế áp dụng [[sources/98-2020-nd-cp]], còn hành vi khai hải quan và xuất nhập khẩu vi phạm pháp luật hải quan áp dụng Nghị định xử phạt VPHC trong lĩnh vực hải quan.\n- Văn bản nền: đối chiếu trực tiếp `raw/download/congbaocdn.chinhphu.vn/90-2026-nd-cp.pdf` (`156` trang có lớp chữ).",
+   "tags": [
+    "xu-phat",
+    "y-te",
+    "thiet-bi-y-te",
+    "duoc-pham",
+    "my-pham",
+    "tien-chat",
+    "hai-quan",
+    "byt"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "90/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-90-2026-nd-cp-469243/63991.htm"
+    }
+   ],
    "canh_bao_hieu_luc": false
   },
   {
