@@ -1,0 +1,37 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 1586/TXNK-TGHQ
+so_hieu_khac:
+  - 1586/2018/TXNK-TGHQ
+  - 1586/TXNK-TGHQ/2018
+loai: CONG_VAN
+ten: V/v khai báo các khoản phí phải cộng vào trị giá hải quan
+co_quan: TCHQ
+ngay_ban_hanh: '2018-04-04'
+hieu_luc_tu: '2018-04-04'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - hai-quan/tri-gia
+  - hai-quan/so-tay-nghiep-vu
+quan_he:
+  huong_dan:
+    - 38/2015/TT-BTC
+    - 39/2015/TT-BTC
+nguon:
+  - url: https://files.customs.gov.vn/DA_NANG/Uploads/65e32243-11bf-4695-985d-c1563e8c13ba/1586%20TXNK-TGHQ.tif
+    truy_cap: '2026-12-05'
+toan_van:
+  - raw/download/files.customs.gov.vn/1586-txnk-tghq.tif
+  - raw/ocr/1586-txnk-tghq-2018.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu trực tiếp ảnh quét văn bản gốc bậc A trên Cổng Hải quan (files.customs.gov.vn/DA_NANG/.../1586%20TXNK-TGHQ.tif, 1 trang có dấu đến 06/04/2018 và chữ ký Phó Cục trưởng Cục Thuế XNK Nguyễn Hoàng Tuấn ký ngày 04-04-2018; bản OCR lưu tại raw/ocr/1586-txnk-tghq-2018.ocr.txt): hướng dẫn các Cục Hải quan tỉnh, thành phố về cách khai báo các khoản phí điều chỉnh cộng (ví dụ phí CIC, THC...) liên quan đến vận chuyển hàng hóa đến cửa khẩu nhập đầu tiên trên hệ thống VNACCS/VCIS khi khai mã phân loại khai trị giá là 6 (theo điểm 1.49 Phụ lục II Thông tư 38/2015/TT-BTC) hoặc mã 7 (dùng mã phân loại DP và ô chi tiết khai trị giá, lưu ý hệ thống chỉ chấp nhận khai 01 dòng duy nhất). Được tiếp nối hướng dẫn chi tiết theo điều kiện CIF/FOB tại Công văn 2135/TXNK-TGHQ ngày 03-05-2018. Chưa có văn bản bãi bỏ.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-05'
+  boi: antigravity@ozvietnam
+ghi_chu: Hướng dẫn khai báo các khoản điều chỉnh cộng (ví dụ phí CIC, THC...) trên hệ thống VNACCS/VCIS đối với mã phân loại khai trị giá 6 và 7 (mã DP). Tiếp nối bởi Công văn 2135/TXNK-TGHQ ngày 03/05/2018.
+tu_khoa:
+  - phi-cic
+  - phi-thc
+  - tri-gia-hai-quan
+  - vnaccs
+  - ma-dp
