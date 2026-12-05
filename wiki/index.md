@@ -412,6 +412,7 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/31-2026-qd-ttg]]
 - [[sources/313-2026-nd-cp]]
 - [[sources/3176-qd-bct-2025]]
+- [[sources/32-2017-tt-bct]]
 - [[sources/32-2020-tt-byt]]
 - [[sources/32-2025-tt-byt]]
 - [[sources/32-2026-tt-byt]]
