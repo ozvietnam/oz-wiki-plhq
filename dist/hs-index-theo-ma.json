@@ -11,8 +11,8 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "luoc_do": "docs/luoc-do-danh-muc-hs.md",
  "cach_tra": "Khoá là nhóm mã HS trong bảng (4, 6 hoặc 8 số). Tra mã 8 số: ghép mọi khoá là tiền tố của mã (độ dài 4, 6) và khoá trùng 8 số. Cạnh giữ nguyên dieu_kien — \"trừ loại…\" là trừ diện, không phải diện áp. canh_bao_ma = nhóm mã không có trong biểu thuế đối chiếu — tra ra các khoá này thì dừng và đối chiếu lại văn bản gốc, đừng kết luận diện áp. tien_le_tb_tchq = mật độ thông báo phân loại của Tổng cục (bậc C, tham khảo).",
- "tong_nhom_ma": 5664,
- "tong_canh": 11243,
+ "tong_nhom_ma": 5673,
+ "tong_canh": 11275,
  "bieu_thue_doi_chieu": {
   "nguon": "https://raw.githubusercontent.com/ozvietnam/hs-code-api/main/data/tax.json",
   "phien_ban": "2026-12-03",
@@ -33548,23 +33548,6 @@
     "van": "054df052c1b74f35372c94379cb940e7cfa708a8b2266cc7efc1574698682636"
    },
    {
-    "so_hieu": "1725/QĐ-BCT",
-    "slug": "1725-qd-bct-2024",
-    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
-    "tinh_trang": "CON_HIEU_LUC",
-    "hieu_luc_tu": "2024-07-01",
-    "het_hieu_luc_tu": null,
-    "hieu_luc_da_doi_chieu": true,
-    "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KHAC",
-    "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
-    "nhom": null,
-    "phu_luc": "Phụ lục",
-    "nut_bieu": "bieu:841451",
-    "van": "59a44aaa331ee93c67e085b5e52a364afcb3edb997d388f5c39e687599aa143b"
-   },
-   {
     "so_hieu": "48/2026/TT-BCT",
     "slug": "48-2026-tt-bct",
     "ten": "Quy định chi tiết một số điều của Luật Quản lý ngoại thương và Nghị định số 292/2026/NĐ-CP ngày 22 tháng 7 năm 2026 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý ngoại thương",
@@ -34262,25 +34245,6 @@
     "van": "b8ae02d4f0db75e9156170ce5a352c1d6fc8dd4cb4155b657eb8ece1c36ddaf4"
    }
   ],
-  "844331": [
-   {
-    "so_hieu": "1725/QĐ-BCT",
-    "slug": "1725-qd-bct-2024",
-    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
-    "tinh_trang": "CON_HIEU_LUC",
-    "hieu_luc_tu": "2024-07-01",
-    "het_hieu_luc_tu": null,
-    "hieu_luc_da_doi_chieu": true,
-    "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KHAC",
-    "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
-    "nhom": null,
-    "phu_luc": "Phụ lục",
-    "nut_bieu": "bieu:844331",
-    "van": "b5b591c9bb730bc3c298bb145ac1d0af53e068462b5fee412162cdf5775da462"
-   }
-  ],
   "845011": [
    {
     "so_hieu": "08/2023/TT-BCT",
@@ -34406,23 +34370,6 @@
     "phu_luc": "Phụ lục I",
     "nut_bieu": "bieu:847130",
     "van": "1cda098c74bb23f182d95dfaa2449bfc4d54006fa7c9eaa413ac5bb784b78521"
-   },
-   {
-    "so_hieu": "1725/QĐ-BCT",
-    "slug": "1725-qd-bct-2024",
-    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
-    "tinh_trang": "CON_HIEU_LUC",
-    "hieu_luc_tu": "2024-07-01",
-    "het_hieu_luc_tu": null,
-    "hieu_luc_da_doi_chieu": true,
-    "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KHAC",
-    "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
-    "nhom": null,
-    "phu_luc": "Phụ lục",
-    "nut_bieu": "bieu:847130",
-    "van": "41b1a34b2ab12679eb32b5da7d956d16f9f2b694876e1bf1674877e89cb6c261"
    }
   ],
   "847160": [
@@ -34482,25 +34429,6 @@
     "van": "e1782fca236c38f67cdfd692f41b3b82a7f1c9d297607f07a016033cd3753050"
    }
   ],
-  "850421": [
-   {
-    "so_hieu": "1725/QĐ-BCT",
-    "slug": "1725-qd-bct-2024",
-    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
-    "tinh_trang": "CON_HIEU_LUC",
-    "hieu_luc_tu": "2024-07-01",
-    "het_hieu_luc_tu": null,
-    "hieu_luc_da_doi_chieu": true,
-    "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KHAC",
-    "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
-    "nhom": null,
-    "phu_luc": "Phụ lục",
-    "nut_bieu": "bieu:850421",
-    "van": "d937154d9b206fba6af519d6bdfaa9d78b75c0a8414908500287ce2a929f0ef0"
-   }
-  ],
   "850710": [
    {
     "so_hieu": "292/2026/NĐ-CP",
@@ -34556,25 +34484,6 @@
     "phu_luc": "Phụ lục II",
     "nut_bieu": "bieu:851220",
     "van": "cb6f91f8be004efee2e0ccf0dbfbd1aa592e360efb2754d6e11b41edf21cf480"
-   }
-  ],
-  "851610": [
-   {
-    "so_hieu": "1725/QĐ-BCT",
-    "slug": "1725-qd-bct-2024",
-    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
-    "tinh_trang": "CON_HIEU_LUC",
-    "hieu_luc_tu": "2024-07-01",
-    "het_hieu_luc_tu": null,
-    "hieu_luc_da_doi_chieu": true,
-    "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KHAC",
-    "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
-    "nhom": null,
-    "phu_luc": "Phụ lục",
-    "nut_bieu": "bieu:851610",
-    "van": "bd9ab9cca1c672ba638e83d169ab5d0fe353027777ef480c44103c3c2df282f2"
    }
   ],
   "851821": [
@@ -136436,6 +136345,23 @@
     "phu_luc": "Phụ lục 1",
     "nut_bieu": "bieu:84021120",
     "van": "0bebfccecb1e69894f063d0c0101056934588bbd4057f16d46db2928f8b78317"
+   },
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Nồi hơi công nghiệp; TCVN 8630:2010, TCVN 8630:2019",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:84021120",
+    "van": "86409a9d4f386b3d380fcb21a143f644c0dc21182124300814a8847f241444d5"
    }
   ],
   "84021211": [
@@ -136493,6 +136419,23 @@
     "phu_luc": "Phụ lục 1",
     "nut_bieu": "bieu:84021221",
     "van": "dc31ebf840f8a6404c93bfaa496df2db462e5097d17970cab1bb7856984f36b1"
+   },
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Nồi hơi công nghiệp; TCVN 8630:2010, TCVN 8630:2019",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:84021221",
+    "van": "d916ee14d8937115c50e8548873fb07467e26cdf9eafc148c068cfd07d70e435"
    }
   ],
   "84021229": [
@@ -136512,6 +136455,23 @@
     "phu_luc": "Phụ lục 1",
     "nut_bieu": "bieu:84021229",
     "van": "db5277b8612e2fc10c604bd8df455c805a472a933e56dd015347f07f65672026"
+   },
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Nồi hơi công nghiệp; TCVN 8630:2010, TCVN 8630:2019",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:84021229",
+    "van": "4604bbb08439fd3e79cfe89394226841808591e5c8f3c692a40aa7e5e6d89c6d"
    }
   ],
   "84021911": [
@@ -136569,6 +136529,23 @@
     "phu_luc": "Phụ lục 1",
     "nut_bieu": "bieu:84021921",
     "van": "c71b4c4850fe4ad0502fc0820a084e323dd089cb3f722a7f5aedba4e197a5693"
+   },
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Nồi hơi công nghiệp; TCVN 8630:2010, TCVN 8630:2019",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:84021921",
+    "van": "546244cd13c8320dc40531352e14de0ac71d839e45ad50c95f24ecf6c9fdad27"
    }
   ],
   "84021929": [
@@ -136588,6 +136565,23 @@
     "phu_luc": "Phụ lục 1",
     "nut_bieu": "bieu:84021929",
     "van": "48a97db4a1d8857798bcb47de9eee474bffe0be837645910289e2eda3fc3e417"
+   },
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Nồi hơi công nghiệp; TCVN 8630:2010, TCVN 8630:2019",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:84021929",
+    "van": "433f10d630a0a274c44700cd55a59ae8c3b8d7947e2ab4bc2d96a216f450394e"
    }
   ],
   "84022010": [
@@ -136626,6 +136620,23 @@
     "phu_luc": "Phụ lục 1",
     "nut_bieu": "bieu:84022020",
     "van": "4cd581648becedff44ede57a42e2de668e19228849bf6f9da53671f2127ceedc"
+   },
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Nồi hơi công nghiệp; TCVN 8630:2010, TCVN 8630:2019",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:84022020",
+    "van": "f21f55ddd8bdf418ab5ed91e20e9a9582126c0ac79b7dc7a0205488162219ffb"
    }
   ],
   "84031000": [
@@ -136837,6 +136848,23 @@
   ],
   "84145110": [
    {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Quạt điện; TCVN 7826:2015; Công suất không quá 125 W",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:84145110",
+    "van": "650c783050aed00ba29d72fe5ab460e4158cee289d62d16feb44175da0dac754"
+   },
+   {
     "so_hieu": "36/2026/TT-BKHCN",
     "slug": "36-2026-tt-bkhcn",
     "ten": "Ban hành Danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao thuộc trách nhiệm quản lý của Bộ Khoa học và Công nghệ",
@@ -136866,11 +136894,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Quạt điện; TCVN 7826:2015; Công suất không quá 125 W",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84145191",
-    "van": "03edf8e1f5e61be33ecaf8ce06853a7781ab47939fcdee4b73a4930efaefbea9"
+    "van": "dd66278a8db93b78103596ae116572f35b764089f42911f9727ac34c2292e891"
    },
    {
     "so_hieu": "36/2026/TT-BKHCN",
@@ -136919,11 +136947,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Quạt điện; TCVN 7826:2015; Công suất không quá 125 W",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84145199",
-    "van": "c1fac42a0b532cc3d813b5deffea2bfe0142bac673198694e57322e6fd6cc542"
+    "van": "e95a1cde0fa327d88bca6b35d18a5ac9c01ea8940f3d038de3701d0ada0c2a6d"
    },
    {
     "so_hieu": "36/2026/TT-BKHCN",
@@ -137067,11 +137095,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy Điều hòa không khí; TCVN 7830:2015, TCVN 7830:2021; Điều hòa không khí không ống gió sử dụng máy nén-động cơ kiểu kín và dàn ngưng tụ làm mát bằng không khí, một hoặc hai cụm, có hoặc không biến tần, năng suất lạnh danh định đến 12.000 W (41.000 BTU/h); Không áp dụng loại làm mát bằng nước, có ống gió, xách tay, đứng sàn, âm trần, nhiều hơn hai cụm hoặc dùng điện ba pha",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84151020",
-    "van": "de4486ff2068eb1ba27f6b06a0d1384ba20778537602af451c4b745035ab7413"
+    "van": "91cddcda89284d6e194ec789d9c69ead7d5ee003e780663239c38b69b3e8a4d1"
    },
    {
     "so_hieu": "36/2026/TT-BKHCN",
@@ -137239,6 +137267,23 @@
     "van": "60e295ca7f84d415739d62998e2e57b8dc96fd407f05ba1b70dc5f2f745410ed"
    },
    {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Tủ lạnh, Tủ kết đông, Tủ giữ lạnh thương mại; TCVN 7828:2016, TCVN 10289:2014; Chỉ áp dụng đến loại 1000L, làm lạnh đối lưu tự nhiên hoặc không khí cưỡng bức; Không áp dụng làm lạnh bằng phương pháp hấp thụ, tủ thương mại, thiết bị làm lạnh chuyên dụng",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:84181031",
+    "van": "b0fd322b25599632293efc2b85b6d7f47f01718f1636d333af3f36846f42974a"
+   },
+   {
     "so_hieu": "36/2026/TT-BKHCN",
     "slug": "36-2026-tt-bkhcn",
     "ten": "Ban hành Danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao thuộc trách nhiệm quản lý của Bộ Khoa học và Công nghệ",
@@ -137274,6 +137319,23 @@
    }
   ],
   "84181032": [
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Tủ lạnh, Tủ kết đông, Tủ giữ lạnh thương mại; TCVN 7828:2016, TCVN 10289:2014; Chỉ áp dụng đến loại 1000L, làm lạnh đối lưu tự nhiên hoặc không khí cưỡng bức; Không áp dụng làm lạnh bằng phương pháp hấp thụ, tủ thương mại, thiết bị làm lạnh chuyên dụng",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:84181032",
+    "van": "77768e16930b734ea26dea7c4c1ec64629453fe9a374f039ab0026790cce2cf6"
+   },
    {
     "so_hieu": "36/2026/TT-BKHCN",
     "slug": "36-2026-tt-bkhcn",
@@ -137321,11 +137383,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Tủ lạnh, Tủ kết đông, Tủ giữ lạnh thương mại; TCVN 7828:2016, TCVN 10289:2014; Chỉ áp dụng đến loại 1000L, làm lạnh đối lưu tự nhiên hoặc không khí cưỡng bức; Không áp dụng làm lạnh bằng phương pháp hấp thụ, tủ thương mại, thiết bị làm lạnh chuyên dụng",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84181039",
-    "van": "b0243b314db13ccc2761da051d270ab60117ccaf998090ccaf35bea850fa6cee"
+    "van": "c1bb1888adba0c1526ef401315c18fc3f7f8f97a8e5e7a535d9e0cbd1807e0b2"
    },
    {
     "so_hieu": "48/2026/TT-BCT",
@@ -137357,11 +137419,30 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Tủ lạnh, Tủ kết đông, Tủ giữ lạnh thương mại; TCVN 7828:2016, TCVN 10289:2014; Chỉ áp dụng đến loại 1000L, làm lạnh đối lưu tự nhiên hoặc không khí cưỡng bức; Không áp dụng làm lạnh bằng phương pháp hấp thụ, tủ thương mại, thiết bị làm lạnh chuyên dụng",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84181091",
-    "van": "4c54410efe55ef9e3dc34d48319d5eacb9b1aca0f56a175b174661cce29260b8"
+    "van": "29f56fb5ef88e7e8f945bdbf0f043063ddabc350bdca4948562b999617ccacdf"
+   }
+  ],
+  "84181099": [
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Tủ lạnh, Tủ kết đông, Tủ giữ lạnh thương mại; TCVN 7828:2016, TCVN 10289:2014; Chỉ áp dụng đến loại 1000L, làm lạnh đối lưu tự nhiên hoặc không khí cưỡng bức; Không áp dụng làm lạnh bằng phương pháp hấp thụ, tủ thương mại, thiết bị làm lạnh chuyên dụng",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:84181099",
+    "van": "dc81d137165cadf3ec77b5c3331a6392ed56ac24510caea49cbaa1a2a8f4d96e"
    }
   ],
   "84182110": [
@@ -137376,11 +137457,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Tủ lạnh, Tủ kết đông, Tủ giữ lạnh thương mại; TCVN 7828:2016, TCVN 10289:2014; Chỉ áp dụng đến loại 1000L, làm lạnh đối lưu tự nhiên hoặc không khí cưỡng bức; Không áp dụng làm lạnh bằng phương pháp hấp thụ, tủ thương mại, thiết bị làm lạnh chuyên dụng",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84182110",
-    "van": "68a7e70740b91543bd3660291e378de9c3b054642551b92a1634ad917b78aa24"
+    "van": "0feb57a698ac05b2e961fbeadb75ef16a4f3c51c74d132716c069e06e4a86a52"
    },
    {
     "so_hieu": "36/2026/TT-BKHCN",
@@ -137412,11 +137493,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Tủ lạnh, Tủ kết đông, Tủ giữ lạnh thương mại; TCVN 7828:2016, TCVN 10289:2014; Chỉ áp dụng đến loại 1000L, làm lạnh đối lưu tự nhiên hoặc không khí cưỡng bức; Không áp dụng làm lạnh bằng phương pháp hấp thụ, tủ thương mại, thiết bị làm lạnh chuyên dụng",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84182190",
-    "van": "2178bc09897ae3551059c1c8a1fb740f7b992b3114707f20513ee44695a83980"
+    "van": "b3bf3bb56674a1df13c3a8d5f9a2fdd8536ad12acd14124193feea995d0caa14"
    },
    {
     "so_hieu": "36/2026/TT-BKHCN",
@@ -137465,11 +137546,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Tủ lạnh, Tủ kết đông, Tủ giữ lạnh thương mại; TCVN 7828:2016, TCVN 10289:2014; Chỉ áp dụng đến loại 1000L, làm lạnh đối lưu tự nhiên hoặc không khí cưỡng bức; Không áp dụng làm lạnh bằng phương pháp hấp thụ, tủ thương mại, thiết bị làm lạnh chuyên dụng",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84182900",
-    "van": "d2eca20000c262c6b60d947a4f75ee7496a432a4105ca4ecb4f6d7bdec5b8d30"
+    "van": "3790918b80718fc48f5c480be41ec87d2ce837448c15f663cd291c38deaee2c1"
    },
    {
     "so_hieu": "36/2026/TT-BKHCN",
@@ -137535,11 +137616,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Tủ lạnh, Tủ kết đông, Tủ giữ lạnh thương mại; TCVN 7828:2016, TCVN 10289:2014; Chỉ áp dụng đến loại 1000L, làm lạnh đối lưu tự nhiên hoặc không khí cưỡng bức; Không áp dụng làm lạnh bằng phương pháp hấp thụ, tủ thương mại, thiết bị làm lạnh chuyên dụng",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84183010",
-    "van": "41446d36dec607d574d091613c6eaa26692e3faa6241416bb6336d2423b54ef2"
+    "van": "5e63dd5aeb9960fc6513ca1f6ae1ec685ac539d65016eefc8a708314c19583ac"
    },
    {
     "so_hieu": "36/2026/TT-BKHCN",
@@ -137588,11 +137669,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Tủ lạnh, Tủ kết đông, Tủ giữ lạnh thương mại; TCVN 7828:2016, TCVN 10289:2014; Chỉ áp dụng đến loại 1000L, làm lạnh đối lưu tự nhiên hoặc không khí cưỡng bức; Không áp dụng làm lạnh bằng phương pháp hấp thụ, tủ thương mại, thiết bị làm lạnh chuyên dụng",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84183090",
-    "van": "0b2257e6081164405105aa257524688d5e0b2a9f83e9c6cda371c3fa632b9d4b"
+    "van": "1e4714d032b27671033d6acb2b3892858551558e2907af811fbea3b122761a3a"
    },
    {
     "so_hieu": "36/2026/TT-BKHCN",
@@ -137629,6 +137710,23 @@
     "phu_luc": "Phụ lục I",
     "nut_bieu": "bieu:84184010",
     "van": "2666346fe3cd7f11a8498c5721f982ba44b386601974e99d831f8e9b1f628ff2"
+   },
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Tủ lạnh, Tủ kết đông, Tủ giữ lạnh thương mại; TCVN 7828:2016, TCVN 10289:2014; Chỉ áp dụng đến loại 1000L, làm lạnh đối lưu tự nhiên hoặc không khí cưỡng bức; Không áp dụng làm lạnh bằng phương pháp hấp thụ, tủ thương mại, thiết bị làm lạnh chuyên dụng",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:84184010",
+    "van": "aa98ce3380535f1e1faeaa800fe567162afb5e85b2f930b66d13b6cfc3845540"
    },
    {
     "so_hieu": "36/2026/TT-BKHCN",
@@ -137677,11 +137775,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Tủ lạnh, Tủ kết đông, Tủ giữ lạnh thương mại; TCVN 7828:2016, TCVN 10289:2014; Chỉ áp dụng đến loại 1000L, làm lạnh đối lưu tự nhiên hoặc không khí cưỡng bức; Không áp dụng làm lạnh bằng phương pháp hấp thụ, tủ thương mại, thiết bị làm lạnh chuyên dụng",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84184090",
-    "van": "176910247e879ba1e221411761d6374d444b4d97060ae710878a24ebaccb74a6"
+    "van": "28f13a950feecc0511aabdc8c026e59e22921add311c802633002fb4e338cdfb"
    },
    {
     "so_hieu": "36/2026/TT-BKHCN",
@@ -137702,6 +137800,23 @@
    }
   ],
   "84185019": [
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Tủ lạnh, Tủ kết đông, Tủ giữ lạnh thương mại; TCVN 7828:2016, TCVN 10289:2014; Chỉ áp dụng đến loại 1000L, làm lạnh đối lưu tự nhiên hoặc không khí cưỡng bức; Không áp dụng làm lạnh bằng phương pháp hấp thụ, tủ thương mại, thiết bị làm lạnh chuyên dụng",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:84185019",
+    "van": "e768ff3ed79b30a9777131aca5c48b3c539319cec49201f4292e1a4d91a6d4f7"
+   },
    {
     "so_hieu": "36/2026/TT-BKHCN",
     "slug": "36-2026-tt-bkhcn",
@@ -137732,11 +137847,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Tủ lạnh, Tủ kết đông, Tủ giữ lạnh thương mại; TCVN 7828:2016, TCVN 10289:2014; Chỉ áp dụng đến loại 1000L, làm lạnh đối lưu tự nhiên hoặc không khí cưỡng bức; Không áp dụng làm lạnh bằng phương pháp hấp thụ, tủ thương mại, thiết bị làm lạnh chuyên dụng",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84185099",
-    "van": "addf4a2a0cc7705ea1db4bd6e08e243e91911488ac3955c1b596262bb833a10c"
+    "van": "6d91726cd6db0fe4968b95af01f9d8c275dcc56a6909ce3b057b7a13b9c7ccc7"
    },
    {
     "so_hieu": "36/2026/TT-BKHCN",
@@ -139403,11 +139518,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy in; TCVN 9509:2012",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84433111",
-    "van": "96b751bd78bb9b02915f0a789c7ab1d62afa260358dbd655f00b62835a940510"
+    "van": "8816a0fe7f4e72661afdf0ecc3f4921263048ea43012105e63f9a43c40aca6c1"
    },
    {
     "so_hieu": "22/2018/TT-BTTTT",
@@ -139456,11 +139571,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy in; TCVN 9509:2012",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84433119",
-    "van": "4aef54921cf182fa629e86f225545fa7f203e1629e06f6dd38b7ec4e443308ed"
+    "van": "d2a28d08a94b9d031adb2e152f9267d3b9b39fdbef8973e5282f6a580ab5ec5b"
    },
    {
     "so_hieu": "63/2026/TT-BKHCN",
@@ -139509,11 +139624,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy in; TCVN 9509:2012",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84433121",
-    "van": "fe553dd87956fa44b5c9423a52dbea9081afaca2d73e93fdcb16939483f0309d"
+    "van": "6c559be9ed45fefa48e449cb5fa601b50b14699f00f75072370260e0af829eee"
    },
    {
     "so_hieu": "22/2018/TT-BTTTT",
@@ -139562,11 +139677,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy in; TCVN 9509:2012",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84433129",
-    "van": "3e4d3acfb6f2dcef28f7337387790f1c2cb5c996575a5569455779e4902581b1"
+    "van": "3fa54b5d01f62053f13c63fa71bb12319b0219ae6589b382d9bdbce9fcc1b431"
    },
    {
     "so_hieu": "63/2026/TT-BKHCN",
@@ -139632,11 +139747,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy in; TCVN 9509:2012",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84433131",
-    "van": "8b3975a02b0f57482173a449c0e7b51e6c356ed8130a5e47cbad92d6b5062359"
+    "van": "c331959355d55f659dd4b4a737688673d63e5a57d8c70c1815817af745c2c3e1"
    },
    {
     "so_hieu": "22/2018/TT-BTTTT",
@@ -139702,11 +139817,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy in; TCVN 9509:2012",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84433139",
-    "van": "5d16f29495b846b4a713a1d63c40b4f56f81d0ea71d498d56f9b23f3c7cecd07"
+    "van": "7a8396901f9178040dea0a868a604c9463b28ec01d941a3755eff7a0774da2e9"
    },
    {
     "so_hieu": "63/2026/TT-BKHCN",
@@ -139772,11 +139887,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy in; TCVN 9509:2012",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84433191",
-    "van": "01af13e93d84ef4164242355e8f86d94f5b7cdcc837f5f97408fc58da9c2b184"
+    "van": "77e4c7278d9a60f0fe6d4aa0c0d23902085b32cf89e7dd08c640a118168fda41"
    },
    {
     "so_hieu": "22/2018/TT-BTTTT",
@@ -139825,11 +139940,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy in; TCVN 9509:2012",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84433199",
-    "van": "2d4f709ec95a58c5bad380c4a5da9d75f5c0379fb2c6759595caf06c739be1c9"
+    "van": "bcf6025c0c5c621baf77ea5aabc461340ca7d6f65455d2801f97033e6499230b"
    },
    {
     "so_hieu": "22/2018/TT-BTTTT",
@@ -140132,11 +140247,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy photocopy; TCVN 9510:2012",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84433910",
-    "van": "9cca983535f69a326cf4bf4cc5211e1d15636f9b02ea47e5163b3f920dc13aec"
+    "van": "0667e1fb0fc20b700c24298edfe1b0cb2c4d9cad45683fa0a1afde47652f2729"
    },
    {
     "so_hieu": "22/2018/TT-BTTTT",
@@ -140221,11 +140336,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy photocopy; TCVN 9510:2012",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84433930",
-    "van": "0daf7c4095d9c9c8b0ec07afff43bffd27aa90cef083a413637ef440002fbc70"
+    "van": "ec2856ebd875e3434760386888cbebc12152a1b4195c3bf9b58f692513d02f12"
    },
    {
     "so_hieu": "22/2018/TT-BTTTT",
@@ -140319,6 +140434,23 @@
   ],
   "84501110": [
    {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy giặt gia đình; TCVN 8526:2013; Chỉ áp dụng đối với loại có sức chứa từ 2 kg đến 15 kg vải khô một lần giặt",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:84501110",
+    "van": "c7a26d14128e5c576e71bddbb3e226031cc31fdd2940225a7f17a279a4782b52"
+   },
+   {
     "so_hieu": "36/2026/TT-BKHCN",
     "slug": "36-2026-tt-bkhcn",
     "ten": "Ban hành Danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao thuộc trách nhiệm quản lý của Bộ Khoa học và Công nghệ",
@@ -140337,6 +140469,23 @@
    }
   ],
   "84501190": [
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy giặt gia đình; TCVN 8526:2013; Chỉ áp dụng đối với loại có sức chứa từ 2 kg đến 15 kg vải khô một lần giặt",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:84501190",
+    "van": "4139036998f863324af72c653bfa6e4d09432d6253c8375f133a47c571b5e596"
+   },
    {
     "so_hieu": "36/2026/TT-BKHCN",
     "slug": "36-2026-tt-bkhcn",
@@ -140367,11 +140516,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy giặt gia đình; TCVN 8526:2013; Chỉ áp dụng đối với loại có sức chứa từ 2 kg đến 15 kg vải khô một lần giặt",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84501210",
-    "van": "904aaaa3a29c94b133cf9743a4ef2d936ceb0402414ac9f4819e035f30849beb"
+    "van": "0289ad655ac0f2182ac14183f8fb4d2843ab6e9814fecea474c784e57e6adb66"
    },
    {
     "so_hieu": "36/2026/TT-BKHCN",
@@ -140403,11 +140552,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy giặt gia đình; TCVN 8526:2013; Chỉ áp dụng đối với loại có sức chứa từ 2 kg đến 15 kg vải khô một lần giặt",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84501290",
-    "van": "69bfaefc3260445e6a49b1b17a2d9b7288d23704f1e4c19a53d91f318d15e330"
+    "van": "936622ce3ebf388f26db63da7018442caa1ffd0b98e3e88450454bc68cbafde4"
    },
    {
     "so_hieu": "36/2026/TT-BKHCN",
@@ -140439,11 +140588,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy giặt gia đình; TCVN 8526:2013; Chỉ áp dụng đối với loại có sức chứa từ 2 kg đến 15 kg vải khô một lần giặt",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84501911",
-    "van": "71317b20e70d5d425c3efad184f0fdebc8322bfbbdd391a318740c2685d6116a"
+    "van": "6441c2bcf916bc92ee3f40ae171785477714e21a682c823d0b0e97696b6218d9"
    },
    {
     "so_hieu": "36/2026/TT-BKHCN",
@@ -140475,11 +140624,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy giặt gia đình; TCVN 8526:2013; Chỉ áp dụng đối với loại có sức chứa từ 2 kg đến 15 kg vải khô một lần giặt",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84501919",
-    "van": "cd50dc3bdfbcdafdd15af23af6f4ca88c9b73b91c548922e517732f49b90ecdf"
+    "van": "c8635e76db5e70bc5a5868fdfff9e15bb188546d505aafa99a646d93fc7b43c2"
    },
    {
     "so_hieu": "36/2026/TT-BKHCN",
@@ -140511,11 +140660,30 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy giặt gia đình; TCVN 8526:2013; Chỉ áp dụng đối với loại có sức chứa từ 2 kg đến 15 kg vải khô một lần giặt",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84501991",
-    "van": "c79e7d8fed71b026209e806bb6e6fbc59a41d932817f8ec3b70ae38a60e78699"
+    "van": "f88f92518f8dd950cf6e9b350bc2c00854e81f3d9afc025b74b0aeab2481b79a"
+   }
+  ],
+  "84501999": [
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy giặt gia đình; TCVN 8526:2013; Chỉ áp dụng đối với loại có sức chứa từ 2 kg đến 15 kg vải khô một lần giặt",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:84501999",
+    "van": "36e287d2a457f44094343aba6ca145c5653759f35f6ea317bf44a669228810e9"
    }
   ],
   "84502000": [
@@ -140530,11 +140698,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy giặt gia đình; TCVN 8526:2013; Chỉ áp dụng đối với loại có sức chứa từ 2 kg đến 15 kg vải khô một lần giặt",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84502000",
-    "van": "07d7b72254caca6447051fee7e178bfb6517f207e31a4c69d9183d0c3f61f91b"
+    "van": "c33cdd6b81ae58ed3d4eeb6c11d908581337ef2aa2539d6305a778bd973561bc"
    }
   ],
   "84509020": [
@@ -140773,6 +140941,23 @@
    }
   ],
   "84713020": [
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy tính xách tay; TCVN 11848:2017, TCVN 11848:2021",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:84713020",
+    "van": "3cd6fadf6399a7c3517c71403196790cd87a65f58804d144a278817ae97cc0b7"
+   },
    {
     "so_hieu": "36/2026/TT-BKHCN",
     "slug": "36-2026-tt-bkhcn",
@@ -141271,6 +141456,23 @@
     "van": "d7598496f513990861d014457ad385e84452c965ac46f56cdd54e40774078a32"
    },
    {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy tính để bàn; TCVN 13371:2021",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:84714110",
+    "van": "c7754eda1b80876b4d5383f23f438a0182e48d722266bfb220162cf591142bc1"
+   },
+   {
     "so_hieu": "36/2026/TT-BKHCN",
     "slug": "36-2026-tt-bkhcn",
     "ten": "Ban hành Danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao thuộc trách nhiệm quản lý của Bộ Khoa học và Công nghệ",
@@ -141732,6 +141934,23 @@
     "van": "f79ec95e08db17d392d52092fd2a5222390fcb0d2621d36d02dad339c888dc64"
    },
    {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy tính để bàn; TCVN 13371:2021",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:84714190",
+    "van": "80b102260f418591326559aa9c4812956c363219c1923002b97834f1e12bf62a"
+   },
+   {
     "so_hieu": "36/2026/TT-BKHCN",
     "slug": "36-2026-tt-bkhcn",
     "ten": "Ban hành Danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao thuộc trách nhiệm quản lý của Bộ Khoa học và Công nghệ",
@@ -141778,11 +141997,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy tính để bàn; TCVN 13371:2021",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84714910",
-    "van": "0650cda21ff8c88267127b7c32b31a37354d38a06fbc3f8285f91950a0f0a5f0"
+    "van": "cf946d5bb5168bb9766c5183b84c7bf1c699ed697baba9d667f78c8c004668bb"
    }
   ],
   "84714990": [
@@ -142239,11 +142458,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy tính để bàn; TCVN 13371:2021",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:84714990",
-    "van": "cb5dcac11d277abcd3775eb9d7100b7f8a9c3012cb262ec5ad758f366d5ca850"
+    "van": "226e390e5fe108cf511a59e9fa97bca645d53c4603bf33bb5864f6f7519ec07c"
    }
   ],
   "84716090": [
@@ -143146,6 +143365,23 @@
     "van": "6a2d4aad5e72e28481916445fb83d2e0534d8897167acee588338fca7e01a181"
    },
    {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Động cơ điện; TCVN 7540-1:2013 (PDF gốc in nhầm TCVN 7450-1:2013); Áp dụng cho động cơ điện không đồng bộ 3 pha rotor lồng sóc công suất từ 0,75 kW đến 150 kW, điện áp danh định đến 1000 V, 2/4/6 cực, chế độ S1; Loại trừ động cơ có hộp số lắp liền không tháo rời mà không hỏng động cơ, động cơ tích hợp hoàn toàn, vận hành trong môi trường khí nổ, thiết kế riêng cho môi trường/đặc tính đặc biệt",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85015219",
+    "van": "0336646c514bf8f94bb075439e066f8de19b0cdb0d5e52e3fedcf3628989174b"
+   },
+   {
     "so_hieu": "33/2026/TT-BCT",
     "slug": "33-2026-tt-bct",
     "ten": "Ban hành Danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao thuộc trách nhiệm quản lý nhà nước của Bộ Công Thương",
@@ -143182,6 +143418,23 @@
     "van": "ddcbe2c72756d88bd8747e266251d6b35bbfe7337146020ec6b88e0ab555ad4d"
    },
    {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Động cơ điện; TCVN 7540-1:2013 (PDF gốc in nhầm TCVN 7450-1:2013); Áp dụng cho động cơ điện không đồng bộ 3 pha rotor lồng sóc công suất từ 0,75 kW đến 150 kW, điện áp danh định đến 1000 V, 2/4/6 cực, chế độ S1; Loại trừ động cơ có hộp số lắp liền không tháo rời mà không hỏng động cơ, động cơ tích hợp hoàn toàn, vận hành trong môi trường khí nổ, thiết kế riêng cho môi trường/đặc tính đặc biệt",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85015229",
+    "van": "585759f2ae556e76307f23bdf56d314881804aba7257fc1de0fde5f275820950"
+   },
+   {
     "so_hieu": "33/2026/TT-BCT",
     "slug": "33-2026-tt-bct",
     "ten": "Ban hành Danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao thuộc trách nhiệm quản lý nhà nước của Bộ Công Thương",
@@ -143216,6 +143469,23 @@
     "phu_luc": "Phụ lục 1",
     "nut_bieu": "bieu:85015239",
     "van": "369dbfcd7885034c4a85e8228cce8fd8c23d6f8438387bf52c4562ff6d70f115"
+   },
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Động cơ điện; TCVN 7540-1:2013 (PDF gốc in nhầm TCVN 7450-1:2013); Áp dụng cho động cơ điện không đồng bộ 3 pha rotor lồng sóc công suất từ 0,75 kW đến 150 kW, điện áp danh định đến 1000 V, 2/4/6 cực, chế độ S1; Loại trừ động cơ có hộp số lắp liền không tháo rời mà không hỏng động cơ, động cơ tích hợp hoàn toàn, vận hành trong môi trường khí nổ, thiết kế riêng cho môi trường/đặc tính đặc biệt",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85015239",
+    "van": "5ebcb04e7d3b090053f5c7419d62cc48d94ca7c13f8175aad3bdde66a9a54310"
    },
    {
     "so_hieu": "33/2026/TT-BCT",
@@ -143269,6 +143539,25 @@
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:85015300",
     "van": "d5e66d0e6796b2ef0ff61b2cb27761b5ddc09072e3ea209cd7a31534b59f5a5d"
+   }
+  ],
+  "85015390": [
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Động cơ điện; TCVN 7540-1:2013 (PDF gốc in nhầm TCVN 7450-1:2013); Áp dụng cho động cơ điện không đồng bộ 3 pha rotor lồng sóc công suất từ 0,75 kW đến 150 kW, điện áp danh định đến 1000 V, 2/4/6 cực, chế độ S1; Loại trừ động cơ có hộp số lắp liền không tháo rời mà không hỏng động cơ, động cơ tích hợp hoàn toàn, vận hành trong môi trường khí nổ, thiết kế riêng cho môi trường/đặc tính đặc biệt",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85015390",
+    "van": "e76f0ddfad71cf5f4f6c499458ff7d41dd1fb4eba9b90c7c8cb017cda1a22409"
    }
   ],
   "85021100": [
@@ -143813,6 +144102,120 @@
     "van": "b4dc979e8ba4e63a8c5839f504ce5e0496e1b221adfe44dce15885255b91f8af"
    }
   ],
+  "85041000": [
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Chấn lưu điện từ cho đèn huỳnh quang; TCVN 8248:2013, TCVN 7897:2013; Chỉ áp dụng công suất từ 4 W đến 65 W",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85041000",
+    "van": "9b34de95d0b6f3352024f208115b680a4c3a448b8a05530c46ab7a0e0e33bede"
+   }
+  ],
+  "85042119": [
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy biến áp; TCVN 8525:2015; Máy biến áp phân phối 3 pha công suất danh định từ 25 kVA đến 2.500 kVA bao gồm cả máy biến áp khô",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85042119",
+    "van": "6560fb887afe34a03ec5a0b3030f6300c87b1fbc43caf575bc61233c21d8b441"
+   }
+  ],
+  "85042192": [
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy biến áp; TCVN 8525:2015; Máy biến áp phân phối 3 pha công suất danh định từ 25 kVA đến 2.500 kVA bao gồm cả máy biến áp khô",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85042192",
+    "van": "93fd0300b902985f95267e79242f2804f1ea2cc30ed34af0f34759808e6893dd"
+   }
+  ],
+  "85042193": [
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy biến áp; TCVN 8525:2015; Máy biến áp phân phối 3 pha công suất danh định từ 25 kVA đến 2.500 kVA bao gồm cả máy biến áp khô",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85042193",
+    "van": "f9c60abac3b172f378edf1307ab24b2c308a2334d1e6fcad0c91a7acd1d6939b"
+   }
+  ],
+  "85042199": [
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy biến áp; TCVN 8525:2015; Máy biến áp phân phối 3 pha công suất danh định từ 25 kVA đến 2.500 kVA bao gồm cả máy biến áp khô",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85042199",
+    "van": "3296e8472960ab29e978e35dd2ddb57323662172a169623b7b68668f76831649"
+   }
+  ],
+  "85042211": [
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy biến áp; TCVN 8525:2015; Máy biến áp phân phối 3 pha công suất danh định từ 25 kVA đến 2.500 kVA bao gồm cả máy biến áp khô",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85042211",
+    "van": "7117c0990babeb1e20c30b58d1b59a0aa1b0fd179c45e0a2cdf9da6a9ee5daab"
+   }
+  ],
   "85042219": [
    {
     "so_hieu": "1725/QĐ-BCT",
@@ -143825,11 +144228,49 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy biến áp; TCVN 8525:2015; Máy biến áp phân phối 3 pha công suất danh định từ 25 kVA đến 2.500 kVA bao gồm cả máy biến áp khô",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:85042219",
-    "van": "e4781a6f637b029c115db8a53093f368514c3f4f51f3ca911e6d355813693cd0"
+    "van": "9b25abb2205f20b545fd504e3a87f1197a6b8edacaa2efddd5079407a90c2ea6"
+   }
+  ],
+  "85042292": [
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy biến áp; TCVN 8525:2015; Máy biến áp phân phối 3 pha công suất danh định từ 25 kVA đến 2.500 kVA bao gồm cả máy biến áp khô",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85042292",
+    "van": "77018ba4bd81dc1dd16ff2aac5802701276156014f72d1056c41200d0fbf0e11"
+   }
+  ],
+  "85042293": [
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy biến áp; TCVN 8525:2015; Máy biến áp phân phối 3 pha công suất danh định từ 25 kVA đến 2.500 kVA bao gồm cả máy biến áp khô",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85042293",
+    "van": "c4d12a6788e951813f6b68af3baaf2e922e5c6b9cfdd8c5d4742bad9bf9785d0"
    }
   ],
   "85042299": [
@@ -143844,11 +144285,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy biến áp; TCVN 8525:2015; Máy biến áp phân phối 3 pha công suất danh định từ 25 kVA đến 2.500 kVA bao gồm cả máy biến áp khô",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:85042299",
-    "van": "61189c0fe7d607ab7c7bfe46a77ec5ea6d72f01857ca1eb520a55832b2f5232e"
+    "van": "46d4db75ddd24eba4a254dbf01c3f8a30cf5f3cab223e27f199c5a322baed6c4"
    }
   ],
   "85043311": [
@@ -144716,11 +145157,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Bình đun nước nóng có dự trữ; TCVN 7898:2009, TCVN 7898:2018; Bình đun nước nóng bằng điện có dự trữ dùng trong gia đình và các mục đích tương tự có dung tích đến 40 lít; Không áp dụng cho các dụng cụ đun nước nóng để uống",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:85161019",
-    "van": "a93bd97e4cdd1bc2c35889aa37ebf9350f72c91f49e47baa7556885d4efe884d"
+    "van": "7e18c1cb3c03b5005bb16e5fc4c91f9ffd3a55a0805f8ab0bc92dad5603fb954"
    },
    {
     "so_hieu": "36/2026/TT-BKHCN",
@@ -144957,6 +145398,23 @@
    }
   ],
   "85166010": [
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Nồi cơm điện; TCVN 8252:2015; Chỉ áp dụng với loại đến 1000 W",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85166010",
+    "van": "c47102d3d532823da8247644607a95ebc22c3ee595ef23fe4269d001d81fc11f"
+   },
    {
     "so_hieu": "36/2026/TT-BKHCN",
     "slug": "36-2026-tt-bkhcn",
@@ -150303,11 +150761,28 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy thu hình; TCVN 9536:2012",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:85287292",
-    "van": "4e2722c4c2b511c446810244730d1d94be1cfd7ce0e8974b0117c6b19b86e4d7"
+    "van": "14d25a53050b2e2450532f0e011e1e14aae99785e67c405067db15845bb6c595"
+   },
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Màn hình máy tính; TCVN 9508:2012; Áp dụng đối với loại đến 24 inch; Loại trừ các loại màn hình dùng trong y tế, chuyên dụng trong công nghiệp",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85287292",
+    "van": "7527ff7b100430640feade7df0c07582bd4f74ee6d4ba0e893422946a2e00a37"
    },
    {
     "so_hieu": "36/2026/TT-BKHCN",
@@ -150339,11 +150814,11 @@
     "phien_ban_ahtn": "AHTN_2022",
     "loai_tac_dong": "KHAC",
     "muc_rui_ro": null,
-    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT)",
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Máy thu hình; TCVN 9536:2012",
     "nhom": null,
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:85287299",
-    "van": "52931a365e1d307d2169e0e8e349e427253eeda78f301ec84b08939c7f61cb32"
+    "van": "02f2281dc367f90534c9c9df588d62b817f989fc7f56e23c381b8bab0a3e23ab"
    },
    {
     "so_hieu": "36/2026/TT-BKHCN",
@@ -151683,6 +152158,23 @@
     "van": "5fa6206b31810dc512ceb6aceb397ff8e44d075c53e0ff9f770d90dc69e5b210"
    },
    {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Đèn Huỳnh quang Compact (CFL); TCVN 7896:2015; Chỉ áp dụng loại công suất từ 5 W đến 60 W",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85393110",
+    "van": "ccf5d6ba2d61a9a283356d274286cf79d62817395f9cbce06528cfff6e027965"
+   },
+   {
     "so_hieu": "48/2026/TT-BCT",
     "slug": "48-2026-tt-bct",
     "ten": "Quy định chi tiết một số điều của Luật Quản lý ngoại thương và Nghị định số 292/2026/NĐ-CP ngày 22 tháng 7 năm 2026 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý ngoại thương",
@@ -151700,7 +152192,43 @@
     "van": "6d6b1c311ae9f37cc1eb3fb65c8b9d0b93a4dda1108575a7c72ec0e2ea9834ad"
    }
   ],
+  "85393120": [
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Đèn huỳnh quang ống thẳng (FL); TCVN 8249:2013; Chỉ áp dụng loại công suất từ 4 W đến 65 W",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85393120",
+    "van": "b66c27951c9483ba9043eb0bb166abc735754f4f9b880269a90ce3fe3cc220f5"
+   }
+  ],
   "85393130": [
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Đèn Huỳnh quang Compact (CFL); TCVN 7896:2015; Chỉ áp dụng loại công suất từ 5 W đến 60 W",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85393130",
+    "van": "1229b4db883029696edfc5f456504fc3f1b342944b62890478e79f47f8552b75"
+   },
    {
     "so_hieu": "33/2026/TT-BCT",
     "slug": "33-2026-tt-bct",
@@ -151810,6 +152338,23 @@
   ],
   "85395210": [
    {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Đèn LED; TCVN 11844:2017, TCVN 12666:2019; Chỉ áp dụng đối với đèn có balat lắp liền đầu đèn E27 và B22, bóng đèn dạng ống đầu đèn G5 và G13 công suất đến 60 W điện áp không quá 250 V; Đèn điện LED chiếu sáng đường và phố công suất lớn hơn hoặc bằng 20 W (kể cả loại có bộ điều khiển lắp rời)",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85395210",
+    "van": "9f532629282be54d84e169b70ee7a64d24f74504e894ffc30e555cb369889d3e"
+   },
+   {
     "so_hieu": "36/2026/TT-BKHCN",
     "slug": "36-2026-tt-bkhcn",
     "ten": "Ban hành Danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao thuộc trách nhiệm quản lý của Bộ Khoa học và Công nghệ",
@@ -151828,6 +152373,23 @@
    }
   ],
   "85395290": [
+   {
+    "so_hieu": "1725/QĐ-BCT",
+    "slug": "1725-qd-bct-2024",
+    "ten": "Về việc ban hành Danh mục các mặt hàng kiểm tra hiệu suất năng lượng và dán nhãn năng lượng thuộc trách nhiệm quản lý của Bộ Công Thương",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2024-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KHAC",
+    "muc_rui_ro": null,
+    "dieu_kien": "Mặt hàng thuộc danh mục kiểm tra hiệu suất năng lượng và dán nhãn năng lượng theo Điều 1 QĐ 1725/QĐ-BCT (thay Phụ lục II QĐ 1182/QĐ-BCT); Đèn LED; TCVN 11844:2017, TCVN 12666:2019; Chỉ áp dụng đối với đèn có balat lắp liền đầu đèn E27 và B22, bóng đèn dạng ống đầu đèn G5 và G13 công suất đến 60 W điện áp không quá 250 V; Đèn điện LED chiếu sáng đường và phố công suất lớn hơn hoặc bằng 20 W (kể cả loại có bộ điều khiển lắp rời)",
+    "nhom": null,
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85395290",
+    "van": "9095512b61f989e033a8f16b83eef7261243821eb9697ef7498d89060ae72142"
+   },
    {
     "so_hieu": "33/2026/TT-BCT",
     "slug": "33-2026-tt-bct",
