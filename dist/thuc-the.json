@@ -9,7 +9,7 @@
  "thong_ke": {
   "tong_thuc_the": 3942,
   "tong_diem_neo_dieu_khoan": 5525,
-  "so_dieu_khoan_nguon_a_da_quet": 14992,
+  "so_dieu_khoan_nguon_a_da_quet": 15029,
   "theo_nhom": {
    "LOAI_HINH_HAI_QUAN": 40,
    "QUY_CHUAN_TIEU_CHUAN": 67,
@@ -4357,7 +4357,7 @@
    "nhom": "QUY_CHUAN_TIEU_CHUAN",
    "lop_du_lieu": "RUT_TU_LUAT",
    "ma": "QCVN 12-3:2011/BYT",
-   "ten": "Quy chuẩn kỹ thuật quốc gia QCVN 12-3:2011/BYT",
+   "ten": "QCVN 12-3:2011/BYT — Quy chuẩn kỹ thuật quốc gia về vệ sinh an toàn đối với bao bì, dụng cụ bằng kim loại tiếp xúc trực tiếp với thực phẩm (ban hành kèm theo Thông tư số 34/2011/TT-BYT)",
    "tu_khoa_dong_nghia": [
     "QCVN 12-3:2011/BYT"
    ],
@@ -4365,18 +4365,19 @@
     "34/2011/tt-byt",
     "qc:qcvn-12-3-2011-byt",
     "qcvn 12-3:2011/byt",
-    "qcvn-12-3-2011-byt",
-    "quy chuẩn kỹ thuật quốc gia qcvn 12-3:2011/byt"
+    "qcvn 12-3:2011/byt — quy chuẩn kỹ thuật quốc gia về vệ sinh an toàn đối với bao bì, dụng cụ bằng kim loại tiếp xúc trực tiếp với thực phẩm (ban hành kèm theo thông tư số 34/2011/tt-byt)",
+    "qcvn-12-3-2011-byt"
    ],
    "khoa_khong_dau": [
     "34/2011/tt-byt",
     "qc:qcvn-12-3-2011-byt",
     "qcvn 12-3:2011/byt",
-    "qcvn-12-3-2011-byt",
-    "quy chuan ky thuat quoc gia qcvn 12-3:2011/byt"
+    "qcvn 12-3:2011/byt — quy chuan ky thuat quoc gia ve ve sinh an toan doi voi bao bi, dung cu bang kim loai tiep xuc truc tiep voi thuc pham (ban hanh kem theo thong tu so 34/2011/tt-byt)",
+    "qcvn-12-3-2011-byt"
    ],
    "van_ban_can_cu": [
-    "34/2011/TT-BYT"
+    "34/2011/TT-BYT",
+    "QCVN 12-3:2011/BYT"
    ],
    "diem_neo_dieu_khoan": [
     {
@@ -4394,7 +4395,7 @@
     "phan_loai": "QCVN",
     "so_lan_xuat_hien_dieu_khoan": 1
    },
-   "van": "53b7a45984baa7f2e45008558ebe8cb4d204ca2016801afad235f948272d4639"
+   "van": "bd6849605fba543201e0185725242d94df9fe2e3283ebb547cb12597582bda0f"
   },
   {
    "id": "qc:qcvn-12-32-2026-bct",

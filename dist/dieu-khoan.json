@@ -10,8 +10,8 @@
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "canh_bao_tang_nhap": "Tầng TOM_TAT_NHAP được trích tự động bởi LLM (da_soat: false) — CHỈ dùng để định vị điều khoản, KHÔNG trích dẫn nguyên văn hay làm căn cứ pháp lý; chỉ dùng NGUYEN_VAN_NGUON_A để trích dẫn căn cứ.",
  "thong_ke": {
-  "so_van_ban_nguon_a": 654,
-  "so_dieu_khoan_nguon_a": 14992,
+  "so_van_ban_nguon_a": 659,
+  "so_dieu_khoan_nguon_a": 15029,
   "so_van_ban_tom_tat_nhap": 88,
   "so_dieu_khoan_tom_tat_nhap": 3684,
   "so_tep_doc_hieu": 91,
@@ -11656,6 +11656,129 @@
      "noi_dung": "Điều 2. Hiệu lực thihành _ 1. Thông tư này có \"hiệu lực thi hành tỉ từ ngày +5 tháng 9 năm 2021. 2. Trong quá trình thực hiện nếu Có vướng mắc, vẫn đề mới phát sinh, yêu cầu các đơn vị có liên quan phản ánh về Cục Điều tiết điện lực để xem xét, giải quyết theo thâm quyền hoặc báo cáo Bộ Công Thương giải quyết./.",
      "trang_pdf": 4,
      "van": "3678ebfc651d34d4622cc11c4223c02090e6fb6a5271b4c67dcb477d01150036",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "06/2022/NĐ-CP",
+   "slug": "06-2022-nd-cp",
+   "ten": "Quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2022-01-07",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:06-2022-nd-cp:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh Nghị định này quy định chi tiết một số điều của Luật Bảo vệ môi trường, bao gồm Điều 91 về giảm nhẹ phát thải khí nhà kính, Điều 92 về bảo vệ tầng ô-dôn, Điều 139 về tổ chức và phát triển thị trường các-bon.",
+     "trang_pdf": 1,
+     "sha256_pdf": "29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4",
+     "van": "b0729c501905bfe9f6cd9b469b9fa714775851140838884f24380eb67cdb34a8",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:06-2022-nd-cp:d:22:k:2",
+     "dieu": 22,
+     "khoan": 2,
+     "noi_dung": "2. Lộ trình quản lý, loại trừ các chất HCFC theo giai đoạn như sau: a) Giai đoạn từ ngày 01 tháng 01 năm 2022 đến hết ngày 31 tháng 12 năm 2024: tổng lượng tiêu thụ quốc gia không vượt 65% mức tiêu thụ cơ sở; b) Giai đoạn từ ngày 01 tháng 01 năm 2025 đến hết ngày 31 tháng 12 năm 2029: tổng lượng tiêu thụ quốc gia không vượt 32,5% mức tiêu thụ cơ sở; c) Giai đoạn từ ngày 01 tháng 01 năm 2030 đến hết ngày 31 tháng 12 năm 2039: tổng lượng tiêu thụ quốc gia trung bình hằng năm không vượt 2,5% mức tiêu thụ cơ sở; d) Từ ngày 01 tháng 01 năm 2040: cấm nhập khẩu và xuất khẩu các chất HCFC.",
+     "trang_pdf": 23,
+     "sha256_pdf": "29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4",
+     "van": "e9d201dfce259657c566f6ec80085b08e1ba390d42d7c71d1d62a264bd286e22",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:06-2022-nd-cp:d:22:k:4",
+     "dieu": 22,
+     "khoan": 4,
+     "noi_dung": "4. Chất Methyl bromide chỉ được nhập khẩu cho mục đích khử trùng và kiểm dịch hàng xuất khẩu.",
+     "trang_pdf": 23,
+     "sha256_pdf": "29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4",
+     "van": "27a355f1c9707febc7126bb23d52df068bb2390cbe99ec4af9fb8f7a00089268",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:06-2022-nd-cp:d:23:k:1",
+     "dieu": 23,
+     "khoan": 1,
+     "noi_dung": "Điều 23. Chất gây hiệu ứng nhà kính được kiểm soát và lộ trình quản lý, loại trừ chất gây hiệu ứng nhà kính được kiểm soát 1. Chất gây hiệu ứng nhà kính được kiểm soát là các chất Hydrofluorocarbon (sau đây gọi tắt là HFC).",
+     "trang_pdf": 24,
+     "sha256_pdf": "29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4",
+     "van": "6bcc066d3652bb9971d8ced75a1d66d064c3d91351be294278e8b6d6e1e8a56f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:06-2022-nd-cp:d:24:k:2",
+     "dieu": 24,
+     "khoan": 2,
+     "noi_dung": "2. Đối tượng quy định tại khoản 1 Điều này nộp về Bộ Tài nguyên và Môi trường 01 bộ hồ sơ đăng ký sử dụng các chất được kiểm soát (sau đây gọi là hồ sơ đăng ký) trước ngày 31 tháng 12 năm 2022, theo một trong các hình thức: nộp trực tiếp, trực tuyến hoặc gửi qua dịch vụ bưu chính.",
+     "trang_pdf": 26,
+     "sha256_pdf": "29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4",
+     "van": "7eedad95edc559f7921f423a295ace8f767099d04df10144936f6cf7882d5199",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:06-2022-nd-cp:d:25:k:1",
+     "dieu": 25,
+     "khoan": 1,
+     "noi_dung": "Điều 25. Yêu cầu về phân bổ, điều chỉnh, bổ sung hạn ngạch sản xuất, nhập khẩu các chất được kiểm soát 1. Hạn ngạch sản xuất, nhập khẩu áp dụng cho các chất được kiểm soát quy định tại điểm e khoản 1 Điều 22 và khoản 1 Điều 23 Nghị định này.",
+     "trang_pdf": 27,
+     "sha256_pdf": "29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4",
+     "van": "cb1fa43661775fd085d2fcd5903b93722efe92d07b4a8357dd4be55ed312ce25",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:06-2022-nd-cp:d:26:k:5",
+     "dieu": 26,
+     "khoan": 5,
+     "noi_dung": "5. Quyết định phân bổ, điều chỉnh, bổ sung hạn ngạch nhập khẩu là cơ sở để Bộ Tài chính kiểm soát hoạt động xuất khẩu và nhập khẩu. Tổ chức nhập khẩu nộp cho cơ quan hải quan các giấy tờ sau khi thực hiện thủ tục nhập khẩu: a) Thông báo phân bổ, điều chỉnh, bổ sung hạn ngạch nhập khẩu các chất được kiểm soát của cơ quan quản lý chuyên ngành về biến đổi khí hậu: 01 bản chính; b) Các giấy tờ khác theo quy định pháp luật về hải quan. Khi hệ thống Cổng thông tin một cửa quốc gia được kết nối, việc theo dõi trừ lùi theo hạn ngạch được thực hiện thông qua Cổng thông tin một cửa quốc gia.",
+     "trang_pdf": 29,
+     "sha256_pdf": "29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4",
+     "van": "01bdf4d0c5db1729395380b1752824507b8d1e03372dd27d2f628a008b2909f2",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:06-2022-nd-cp:d:27:k:1",
+     "dieu": 27,
+     "khoan": 1,
+     "noi_dung": "Điều 27. Kế hoạch quốc gia về quản lý, loại trừ các chất làm suy giảm tầng ô-dôn, chất gây hiệu ứng nhà kính được kiểm soát 1. Kế hoạch quốc gia về quản lý, loại trừ các chất làm suy giảm tầng ô-dôn, chất gây hiệu ứng nhà kính được kiểm soát phải phù hợp với các cam kết quốc tế về bảo vệ tầng ô-dôn mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên; phù hợp với điều kiện thực hiện quản lý, loại trừ các chất làm suy giảm tầng ô-dôn, chất gây hiệu ứng nhà kính được kiểm soát ở Việt Nam.",
+     "trang_pdf": 30,
+     "sha256_pdf": "29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4",
+     "van": "1286ab0502563fc86d5f5d95c5f41c8e79d0c1430848753e4b0b88b6dbf40a30",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:06-2022-nd-cp:d:28:k:1",
+     "dieu": 28,
+     "khoan": 1,
+     "noi_dung": "Điều 28. Thu gom, tái chế, tái sử dụng và xử lý các chất được kiểm soát 1. Tổ chức sản xuất, nhập khẩu thiết bị, sản phẩm có chứa hoặc sản xuất từ chất được kiểm soát; sở hữu thiết bị có chứa các chất được kiểm soát quy định tại điểm c và điểm d khoản 1 Điều 24 Nghị định này thực hiện việc thu gom, tái chế, tái sử dụng và xử lý các chất được kiểm soát theo nguyên tắc sau:",
+     "trang_pdf": 30,
+     "sha256_pdf": "29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4",
+     "van": "873c79bffbae871eebb237d614dfea4d76d2ebaefd9aa24ab19e2ad33f705b43",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:06-2022-nd-cp:d:34:k:1",
+     "dieu": 34,
+     "khoan": 1,
+     "noi_dung": "Điều 34. Hiệu lực thi hành 1. Nghị định này có hiệu lực từ ngày 07 tháng 01 năm 2022.",
+     "trang_pdf": 36,
+     "sha256_pdf": "29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4",
+     "van": "f02f360c5edb8cd2b045f152e4eabf5d343244a73e06f03f0547bdd514969a78",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -85911,6 +86034,80 @@
      "noi_dung": "Điều 9. Hiệu lực thi hành 1. Thông tư này có hiệu lực kể từ ngay/4 tháng QU năm 2022. 2. Thông tư này thay thế Thông tư số 14/2012/TT-BNNPTNT ngày 2? tháng 3 năm 2012 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn hướng dẫn hồ sơ nghiệp vụ kiểm dịch thực vật. Trong quá trình thực hiện, nếu có khó khăn, vướng mắc, đề nghị tổ chức, cá nhân kịp thời phản ánh về Bộ Nông nghiệp và Phát triển nông thôn để xem xét sửa đổi, bổ sung ./.",
      "trang_pdf": 5,
      "van": "19a6e2f8dd3a1d91fee79b111a11550df7134df0df2f664e92c8075dc819f1b9",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "20/2022/TT-BCT",
+   "slug": "20-2022-tt-bct",
+   "ten": "Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - dây nổ thường",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2023-07-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206868",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:20-2022-tt-bct:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - dây nổ thường. Ký hiệu: QCVN 12 - 7:2022/BCT.",
+     "trang_pdf": 1,
+     "sha256_pdf": "0682e29e912c8f8533e847407c3e90a5393c3f503c281d5f555cf2e438d89912",
+     "van": "8bdb5e7208f047a3342040ff4d87e53b8307cb25244ddc3dc82367aa5de83ed6",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:20-2022-tt-bct:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Hiệu lực thi hành Thông tư này có hiệu lực từ ngày 01 tháng 7 năm 2023.",
+     "trang_pdf": 2,
+     "sha256_pdf": "0682e29e912c8f8533e847407c3e90a5393c3f503c281d5f555cf2e438d89912",
+     "van": "8db417485774942b54393976ef49b5079a280d0ccb2c9c113d66865072582d31",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:20-2022-tt-bct:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Tổ chức thực hiện Chánh Văn phòng Bộ, Cục trưởng các Cục: Kỹ thuật an toàn và Môi trường công nghiệp, Hóa chất; Vụ trưởng Vụ Khoa học và Công nghệ; Giám đốc Sở Công Thương các tỉnh, thành phố trực thuộc Trung ương; Thủ trưởng các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./.",
+     "trang_pdf": 2,
+     "sha256_pdf": "0682e29e912c8f8533e847407c3e90a5393c3f503c281d5f555cf2e438d89912",
+     "van": "cc98a0a8b6dc6f6642b12b702dd4c704a48cf29dd5cfd845f70cce0a3c3941f5",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:20-2022-tt-bct:d:1",
+     "dieu": 1,
+     "noi_dung": "1. Phạm vi điều chỉnh Quy chuẩn kỹ thuật này quy định chỉ tiêu kỹ thuật, phương pháp thử và quy định quản lý đối với dây nổ thường có mã HS 3603.20.00.",
+     "trang_pdf": 5,
+     "sha256_pdf": "0682e29e912c8f8533e847407c3e90a5393c3f503c281d5f555cf2e438d89912",
+     "van": "dac085b054cf948ad0f889db0c334f0f35e4e6f2ebb3a030dc2b46aec8a4c9cd",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:20-2022-tt-bct:d:8",
+     "dieu": 8,
+     "noi_dung": "8.1. Dây nổ thường phải công bố hợp quy phù hợp quy định kỹ thuật tại Điều 5 của Quy chuẩn kỹ thuật này, gắn dấu hợp quy (dấu CR) và ghi nhãn hàng hóa trước khi lưu thông trên thị trường.",
+     "trang_pdf": 16,
+     "sha256_pdf": "0682e29e912c8f8533e847407c3e90a5393c3f503c281d5f555cf2e438d89912",
+     "van": "e4c89c6adfcb1dc85d055ce712fa9c6ff9492b27a6b2284db2771fddb411800a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:20-2022-tt-bct:d:12",
+     "dieu": 12,
+     "noi_dung": "12.1. Quy chuẩn kỹ thuật này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2023.",
+     "trang_pdf": 18,
+     "sha256_pdf": "0682e29e912c8f8533e847407c3e90a5393c3f503c281d5f555cf2e438d89912",
+     "van": "2c7186e7383b5c06f1a4a985f4a170a3c12f070ed81ddda974cae94d83bc6f3f",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -163329,6 +163526,80 @@
    ]
   },
   {
+   "so_hieu": "69/2022/NĐ-CP",
+   "slug": "69-2022-nd-cp",
+   "ten": "Sửa đổi, bổ sung một số điều của các Nghị định quy định liên quan đến hoạt động kinh doanh trong lĩnh vực hàng hải",
+   "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+   "hieu_luc_tu": "2022-10-30",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206596",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:69-2022-nd-cp:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Sửa đổi, bổ sung một số điều của Nghị định số 70/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ về điều kiện cung cấp dịch vụ bảo đảm an toàn hàng hải và Nghị định số 147/2018/NĐ-CP ngày 24 tháng 10 năm 2018 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định quy định về điều kiện kinh doanh trong lĩnh vực hàng hải",
+     "trang_pdf": 1,
+     "sha256_pdf": "3d6ddff043aa7046ac89d94d4012e92f37e88b4a4a246dece99826ed6615249b",
+     "van": "a96e18593e7ae11f11a21ab21c2316947b123e533bee99f4fdffa05235a91f27",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:69-2022-nd-cp:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Sửa đổi, bổ sung một số điều của Nghị định số 37/2017/NĐ-CP ngày 04 tháng 4 năm 2017 của Chính phủ về điều kiện kinh doanh khai thác cảng biển",
+     "trang_pdf": 2,
+     "sha256_pdf": "3d6ddff043aa7046ac89d94d4012e92f37e88b4a4a246dece99826ed6615249b",
+     "van": "bea7bad9efa2b7ff063c02dd419e9d399b5989bc1013f638fa3060a6e24b75f6",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:69-2022-nd-cp:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Sửa đổi, bổ sung một số điều của Nghị định số 29/2017/NĐ-CP ngày 20 tháng 3 năm 2017 của Chính phủ quy định về điều kiện cơ sở đào tạo, huấn luyện và tổ chức tuyển dụng, cung ứng thuyền viên hàng hải",
+     "trang_pdf": 4,
+     "sha256_pdf": "3d6ddff043aa7046ac89d94d4012e92f37e88b4a4a246dece99826ed6615249b",
+     "van": "9620f3054c60570f9d570cab6e4a09e7db1ace5b71aef43a8361865575bbb389",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:69-2022-nd-cp:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Sửa đổi, bổ sung một số điều của Nghị định số 58/2017/NĐ-CP ngày 10 tháng 5 năm 2017 của Chính phủ quy định chi tiết một số điều của Bộ luật Hàng hải Việt Nam về quản lý hoạt động hàng hải",
+     "trang_pdf": 6,
+     "sha256_pdf": "3d6ddff043aa7046ac89d94d4012e92f37e88b4a4a246dece99826ed6615249b",
+     "van": "78cbe52e913878f404a2cc5cf1c9db708ef23647c3c01801181925ada8966dff",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:69-2022-nd-cp:d:5",
+     "dieu": 5,
+     "noi_dung": "Điều 5. Sửa đổi, bổ sung một số điều của Nghị định số 05/2017/NĐ-CP ngày 16 tháng 01 năm 2017 của Chính phủ quy định về xử lý tài sản chìm đắm trên tuyến đường thủy nội địa, vùng nước cảng biển và vùng biển Việt Nam",
+     "trang_pdf": 11,
+     "sha256_pdf": "3d6ddff043aa7046ac89d94d4012e92f37e88b4a4a246dece99826ed6615249b",
+     "van": "6c331ca7c4c30f65d56a45044c7d25c67697d89692bf8dddcfdcad3a7eb9b509",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:69-2022-nd-cp:d:6",
+     "dieu": 6,
+     "noi_dung": "Điều 6. Hiệu lực thi hành 1. Nghị định này có hiệu lực thi hành từ ngày 30 tháng 10 năm 2022.",
+     "trang_pdf": 12,
+     "sha256_pdf": "3d6ddff043aa7046ac89d94d4012e92f37e88b4a4a246dece99826ed6615249b",
+     "van": "024a531cc3fdae83d5be90520362e4a0db4192ee6ab57a501c6a46786d5a4fde",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "69/2025/QH15",
    "slug": "69-2025-qh15",
    "ten": "Luật Hóa chất",
@@ -181186,6 +181457,98 @@
    ]
   },
   {
+   "so_hieu": "95/2015/QH13",
+   "slug": "95-2015-qh13",
+   "ten": "Bộ luật Hàng hải Việt Nam",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2017-07-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=183192",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:95-2015-qh13:d:1:k:1",
+     "dieu": 1,
+     "khoan": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh 1. Bộ luật này quy định về hoạt động hàng hải, bao gồm các quy định về tàu biển, thuyền viên, cảng biển, luồng hàng hải, cảng cạn, vận tải biển, an toàn hàng hải, an ninh hàng hải, bảo vệ môi trường, quản lý nhà nước về hàng hải và các hoạt động khác liên quan đến việc sử dụng tàu biển vào mục đích kinh tế, văn hóa, xã hội, thể thao, công vụ và nghiên cứu khoa học.",
+     "trang_pdf": 1,
+     "van": "802cf3d54abc2e18fb251d2db028371390daa5a72ea38d25f3705eb3bab718e5",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:95-2015-qh13:d:7:k:1",
+     "dieu": 7,
+     "khoan": 1,
+     "noi_dung": "Điều 7. Chính sách của Nhà nước về phát triển hàng hải 1. Nhà nước có chính sách phát triển hàng hải phục vụ phát triển kinh tế biển và bảo vệ tổ quốc.",
+     "trang_pdf": 4,
+     "van": "b9c3c1094628c59b425393ab8d7607217d007bd32fd72c50397c79b23893c10c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:95-2015-qh13:d:73:k:1",
+     "dieu": 73,
+     "khoan": 1,
+     "noi_dung": "Điều 73. Cảng bien 1. Cảng biển là khu vực bao gồm vùng đất cảng và vùng nước cảng, được xây dựng kết cấu hạ tầng, lắp đặt trang thiết bị cho tàu thuyền đến, rời để bốc dỡ hàng hóa, đón trả hành khách và thực hiện dịch vụ khác. Cảng biển có một hoặc nhiều bến cảng. Bến cảng có một hoặc nhiều cầu cảng.",
+     "trang_pdf": 34,
+     "van": "98b7c925151fbbb7a348efa171aac3b61ff92ca76914c977f82992b1450fcf0a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:95-2015-qh13:d:90:k:2",
+     "dieu": 90,
+     "khoan": 2,
+     "noi_dung": "2. Giá dịch vụ tại cảng biển bao gồm: a) Giá dịch vụ bốc dỡ container; giá dịch vụ hoa tiêu; giá sử dụng cầu, bến, phao neo; giá dịch vụ lai dắt; b) Giá dịch vụ khác tại cảng biển.",
+     "trang_pdf": 40,
+     "van": "d116b9f721f6b14e36ca40c3d752a010189bd38a356cf34991f946e2886fcaf7",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:95-2015-qh13:d:145:k:1",
+     "dieu": 145,
+     "khoan": 1,
+     "noi_dung": "1. Hợp đồng vận chuyển hàng hóa bằng đường biển là thỏa thuận được giao kết giữa người vận chuyển và người thuê vận chuyền, theo đó người vận chuyển thu giá dịch vụ vận chuyên do người thuê vận chuyển trả và dùng tàu biển dé vận chuyên hàng hóa từ cảng nhận hàng đến cảng trả hàng.",
+     "trang_pdf": 62,
+     "van": "11a23773fe8d860c43ede723d1efb5c94f506575de3aa6dc23800b0c2800f104",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:95-2015-qh13:d:148:k:1",
+     "dieu": 148,
+     "khoan": 1,
+     "noi_dung": "Điều 148. Chứng từ vận chuyển 1. Chứng từ vận chuyển bao gồm vận đơn, vận đơn suốt đường biên, giấy gửi hàng đường biển và chứng từ vận chuyển khác. Mẫu vận đơn, vận đơn suôt đường biên do doanh nghiệp phát hành và phải được gửi, lưu tại cơ quan quản lý nhà nước chuyên ngành hàng hải.",
+     "trang_pdf": 63,
+     "van": "79910f7748b7a76ed98749315305f896345b8a68db4bbc8e575bafbd779b36cb",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:95-2015-qh13:d:340",
+     "dieu": 340,
+     "noi_dung": "Điều 340. Hiệu lực thi hành 1. Bộ luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2017. 2. Bộ luật hàng hải Việt Nam năm 2005 hết hiệu lực ké từ ngày Bộ luật này có hiệu lực thi hành.",
+     "trang_pdf": 125,
+     "van": "fc3d9baf0ffca41c0a7fe2b4480c09c58e0923d1d91786de8b88e8d6997f7ebe",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:95-2015-qh13:d:341",
+     "dieu": 341,
+     "noi_dung": "Điều 341. Quy định chỉ tiết Chính phủ, co quan có thẩm quyền quy định chi tiết các điều, khoản được giao trong Bộ luật.",
+     "trang_pdf": 125,
+     "van": "8fd4c2ae2021b39d9c9cb801fb2e6d7d2af20b6b5507edf101437622c8f69951",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "95/2021/NĐ-CP",
    "slug": "95-2021-nd-cp",
    "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 83/2014/NĐ-CP ngày 03 tháng 9 năm 2014 về kinh doanh xăng dầu",
@@ -192087,6 +192450,90 @@
      "noi_dung": "Điều 5. Tố chức thực hiện i. “Tổng cục trưởng Tổng cục Tiêu chuẩn Đo lường Chất lượng có trách nhiệm tổ chức hướng dẫn, phô biến, tuyên truyền, triển khai thực hiện Thông tư này. 2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tô chức, cá nhân liên quan chịu trách nhiệm thi hành Thông tư này. 3. Trong quá trình thực hiện, néu phat sinh vướng mắc, cơ quan, tô cá nhân kịp thời phản ánh bằng văn bản về Bộ Khoa học và Công nghệ dé-d hướng dan hoặc nghiên cứu sửa đôi, bổ sung cho phù hợp./.",
      "sha256_pdf": "7482ecdcffb38c6cbad29ede5137033f876c22fe137b5a143ceccb2fb9705a97",
      "van": "c2777fa70d5694f587b5f7bb9202365bdd91bf11cd27c06b7eb133593ea72957",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "QCVN 12-3:2011/BYT",
+   "slug": "qcvn-12-3-2011-byt",
+   "ten": "Quy chuẩn kỹ thuật quốc gia về vệ sinh an toàn đối với bao bì, dụng cụ bằng kim loại tiếp xúc trực tiếp với thực phẩm (ban hành kèm theo Thông tư số 34/2011/TT-BYT)",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2012-03-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://vbpl.vn/van-ban/chi-tiet/thong-tu-so-34-2011-tt-byt-ban-hanh-cac-quy-chuan-ky-thuat-quoc-gia-ve-an-toan-ve-sinh-doi-voi-bao-bi-dung-cu-tiep-xuc-truc-tiep-voi-thuc-pham--50295",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:qcvn-12-3-2011-byt:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Ban hành kèm theo Thông tư này các Quy chuẩn kỹ thuật quốc gia về an toàn vệ sinh đối với bao bì, dụng cụ tiếp xúc trực tiếp với thực phẩm: QCVN 12-1:2011/BYT - Quy chuẩn kỹ thuật quốc gia về an toàn vệ sinh đối với bao bì, dụng cụ tiếp xúc trực tiếp với thực phẩm bằng nhựa tổng hợp; QCVN 12-2:2011/BYT - Quy chuẩn kỹ thuật quốc gia về an toàn vệ sinh đối với bao bì, dụng cụ tiếp xúc trực tiếp với thực phẩm bằng cao su; QCVN 12-3:2011/BYT - Quy chuẩn kỹ thuật quốc gia về an toàn vệ sinh đối với bao bì, dụng cụ tiếp xúc trực tiếp với thực phẩm bằng kim loại.",
+     "trang_pdf": 1,
+     "sha256_pdf": "1358fe5495a56534061970c28bac658ef7e542cbf5d5f49b96f1fa06d81cddde",
+     "van": "92778ddbd1d1b3d2bb9f150e4d343ac9eb9c4a07a9b79c9d96736d56b76cd17d",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:qcvn-12-3-2011-byt:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Thông tư này có hiệu lực từ ngày 01 tháng 03 năm 2012",
+     "trang_pdf": 1,
+     "sha256_pdf": "1358fe5495a56534061970c28bac658ef7e542cbf5d5f49b96f1fa06d81cddde",
+     "van": "cfa31ebd0f11a44a1ccdb0216b5109e6118dcf3394c2f7a5cda7ae60c05c90f1",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:qcvn-12-3-2011-byt:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Cục trưởng Cục An toàn vệ sinh thực phẩm, Thủ trưởng các đơn vị thuộc Bộ Y tế, các đơn vị trực thuộc Bộ Y tế; Giám đốc Sở Y tế các tỉnh, thành phố trực thuộc trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./.",
+     "trang_pdf": 1,
+     "sha256_pdf": "1358fe5495a56534061970c28bac658ef7e542cbf5d5f49b96f1fa06d81cddde",
+     "van": "ae3a16725e1053e28e050cd478b8a3caf66baf1c7fedee2df8a55cd0580a1fce",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:qcvn-12-3-2011-byt:d:1",
+     "dieu": 1,
+     "noi_dung": "1. Phạm vi điều chỉnh Quy chuẩn kỹ thuật quốc gia (sau đây gọi tắt là Quy chuẩn) này quy định các yêu cầu kỹ thuật và quản lý về vệ sinh an toàn đối với bao bì, dụng cụ bằng kim loại tiếp xúc trực tiếp với thực phẩm (sau đây gọi tắt là bao bì, dụng cụ kim loại).",
+     "trang_pdf": 3,
+     "sha256_pdf": "aaeabc2c3d2c4c216506eccfdaaa71874cc6bd19c8d8b48559f186f9c6741622",
+     "van": "408b8b72bb7819852c46c07d11e6c5cb3acf25755ad179f0ebb8211d7f00724b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:qcvn-12-3-2011-byt:d:2",
+     "dieu": 2,
+     "noi_dung": "2. Đối tượng áp dụng Quy chuẩn này áp dụng đối với: 2.1. Tổ chức, cá nhân nhập khẩu, sản xuất, buôn bán và sử dụng các sản phẩm bao bì, dụng cụ kim loại. 2.2. Cơ quan quản lý nhà nước và các tổ chức cá nhân có liên quan khác.",
+     "trang_pdf": 3,
+     "sha256_pdf": "aaeabc2c3d2c4c216506eccfdaaa71874cc6bd19c8d8b48559f186f9c6741622",
+     "van": "df2a42275e76e5dd162822d73715f3d6913d914ac0773b5affc9846ba5cc1f88",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:qcvn-12-3-2011-byt:d:4",
+     "dieu": 4,
+     "noi_dung": "1.1 Các sản phẩm bao bì, dụng cụ kim loại nhập khẩu, sản xuất, buôn bán và sử dụng trong nước phải được công bố hợp quy phù hợp với các quy định tại Quy chuẩn này.",
+     "trang_pdf": 4,
+     "sha256_pdf": "aaeabc2c3d2c4c216506eccfdaaa71874cc6bd19c8d8b48559f186f9c6741622",
+     "van": "a186d772604af75f87a99b7545ae8d3809736eb950333d8bad618a75107ecee5",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:qcvn-12-3-2011-byt:d:5",
+     "dieu": 5,
+     "noi_dung": "2. Tổ chức cá nhân chỉ được phép nhập khẩu, sản xuất, buôn bán và sử dụng các sản phẩm bao bì, dụng cụ kim loại sau khi hoàn tất đăng ký bản công bố hợp quy và bảo đảm chất lượng, vệ sinh an toàn phù hợp với các quy định của pháp luật.",
+     "trang_pdf": 5,
+     "sha256_pdf": "aaeabc2c3d2c4c216506eccfdaaa71874cc6bd19c8d8b48559f186f9c6741622",
+     "van": "f82d826b694502a4397d686e76acedf23d1f2cbe1c160d2810fba654762d6035",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }

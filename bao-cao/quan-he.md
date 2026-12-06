@@ -116,6 +116,12 @@ flowchart LR
   n_65_2023_N__CP["65/2023/NĐ-CP<br/>còn hiệu lực"]
   n_103_2006_N__CP["103/2006/NĐ-CP<br/>hết hiệu lực"]
   n_66_2026_TT_BKHCN["66/2026/TT-BKHCN<br/>còn hiệu lực"]
+  n_69_2022_N__CP["69/2022/NĐ-CP<br/>hết hiệu lực một phần"]
+  n_70_2016_N__CP["70/2016/NĐ-CP<br/>chưa có trong sổ"]
+  n_37_2017_N__CP["37/2017/NĐ-CP<br/>chưa có trong sổ"]
+  n_29_2017_N__CP["29/2017/NĐ-CP<br/>chưa có trong sổ"]
+  n_58_2017_N__CP["58/2017/NĐ-CP<br/>chưa có trong sổ"]
+  n_05_2017_N__CP["05/2017/NĐ-CP<br/>chưa có trong sổ"]
   n_76_VBHN_VPQH["76-VBHN/VPQH<br/>còn hiệu lực"]
   n_105_2016_QH13["105/2016/QH13<br/>còn hiệu lực"]
   n_28_2018_QH14["28/2018/QH14<br/>hết hiệu lực"]
@@ -184,6 +190,11 @@ flowchart LR
   n_60_2019_TT_BTC -->|sửa đổi từ 2019-10-15| n_39_2015_TT_BTC
   n_65_2023_N__CP -->|thay thế từ 2023-08-23| n_103_2006_N__CP
   n_66_2026_TT_BKHCN -->|sửa đổi từ 2027-01-01| n_11_2015_TT_BKHCN
+  n_69_2022_N__CP -->|sửa đổi| n_70_2016_N__CP
+  n_69_2022_N__CP -->|sửa đổi| n_37_2017_N__CP
+  n_69_2022_N__CP -->|sửa đổi| n_29_2017_N__CP
+  n_69_2022_N__CP -->|sửa đổi| n_58_2017_N__CP
+  n_69_2022_N__CP -->|sửa đổi| n_05_2017_N__CP
   n_76_VBHN_VPQH -->|hợp nhất| n_105_2016_QH13
   n_76_VBHN_VPQH -->|hợp nhất| n_28_2018_QH14
   n_76_VBHN_VPQH -->|hợp nhất| n_44_2024_QH15

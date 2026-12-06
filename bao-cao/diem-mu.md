@@ -1,14 +1,14 @@
 # Báo cáo điểm mù — 2026-12-06
 
-Tổng 3090 điểm: **16 cao**, 40 vừa, 3034 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3110 điểm: **21 cao**, 55 vừa, 3034 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
 | Nhóm | Mức | Số điểm | Luồng việc |
 |---|---|---|---|
 | Sắp hết hiệu lực (≤60 ngày) | Cao | 11 | `hieu-luc` |
-| Được nhắc nhưng chưa có trong sổ | Cao | 5 | `he-thong-hoa` |
-| Wiki nhắc văn bản chưa đăng ký | Vừa | 26 | `lien-ket-cheo` |
+| Được nhắc nhưng chưa có trong sổ | Cao | 10 | `he-thong-hoa` |
+| Wiki nhắc văn bản chưa đăng ký | Vừa | 41 | `lien-ket-cheo` |
 | Sắp có hiệu lực (≤60 ngày) | Vừa | 14 | `doc-hieu` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
 | TB-TCHQ cá biệt chưa đối chiếu nguồn A | Thấp | 1367 | `tb-tchq` |
@@ -33,21 +33,33 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **51/2019/NĐ-CP hết hiệu lực ngày 2027-01-05** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 51/2019/NĐ-CP.
 - [ ] **72/2026/NĐ-CP hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 72/2026/NĐ-CP.
 
-## Được nhắc nhưng chưa có trong sổ (5)
+## Được nhắc nhưng chưa có trong sổ (10)
 
 - [ ] **Chưa có trong sổ: 78/2014/TT-BTC** — Tạo registry/van-ban/ cho 78/2014/TT-BTC (được nhắc bởi 25/2018/TT-BTC (sua_doi)). Dùng: node tools/them-van-ban.mjs "78/2014/TT-BTC"
 - [ ] **Chưa có trong sổ: 111/2013/TT-BTC** — Tạo registry/van-ban/ cho 111/2013/TT-BTC (được nhắc bởi 25/2018/TT-BTC (sua_doi)). Dùng: node tools/them-van-ban.mjs "111/2013/TT-BTC"
 - [ ] **Chưa có trong sổ: 146/2017/NĐ-CP** — Tạo registry/van-ban/ cho 146/2017/NĐ-CP (được nhắc bởi 25/2018/TT-BTC (huong_dan)). Dùng: node tools/them-van-ban.mjs "146/2017/NĐ-CP"
+- [ ] **Chưa có trong sổ: 70/2016/NĐ-CP** — Tạo registry/van-ban/ cho 70/2016/NĐ-CP (được nhắc bởi 69/2022/NĐ-CP (sua_doi)). Dùng: node tools/them-van-ban.mjs "70/2016/NĐ-CP"
+- [ ] **Chưa có trong sổ: 37/2017/NĐ-CP** — Tạo registry/van-ban/ cho 37/2017/NĐ-CP (được nhắc bởi 69/2022/NĐ-CP (sua_doi)). Dùng: node tools/them-van-ban.mjs "37/2017/NĐ-CP"
+- [ ] **Chưa có trong sổ: 29/2017/NĐ-CP** — Tạo registry/van-ban/ cho 29/2017/NĐ-CP (được nhắc bởi 69/2022/NĐ-CP (sua_doi)). Dùng: node tools/them-van-ban.mjs "29/2017/NĐ-CP"
+- [ ] **Chưa có trong sổ: 58/2017/NĐ-CP** — Tạo registry/van-ban/ cho 58/2017/NĐ-CP (được nhắc bởi 69/2022/NĐ-CP (sua_doi)). Dùng: node tools/them-van-ban.mjs "58/2017/NĐ-CP"
+- [ ] **Chưa có trong sổ: 05/2017/NĐ-CP** — Tạo registry/van-ban/ cho 05/2017/NĐ-CP (được nhắc bởi 69/2022/NĐ-CP (sua_doi)). Dùng: node tools/them-van-ban.mjs "05/2017/NĐ-CP"
 - [ ] **Chưa có trong sổ: 72/2014/TT-BTC** — Tạo registry/van-ban/ cho 72/2014/TT-BTC (được nhắc bởi 84/2026/TT-BTC (thay_the)). Dùng: node tools/them-van-ban.mjs "72/2014/TT-BTC"
 - [ ] **Chưa có trong sổ: 92/2019/TT-BTC** — Tạo registry/van-ban/ cho 92/2019/TT-BTC (được nhắc bởi 84/2026/TT-BTC (thay_the)). Dùng: node tools/them-van-ban.mjs "92/2019/TT-BTC"
 
-## Wiki nhắc văn bản chưa đăng ký (26)
+## Wiki nhắc văn bản chưa đăng ký (41)
 
 - [ ] **Wiki nhắc 2998/QĐ-BNN-TT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2018-tt-bnnptnt.md).
 - [ ] **Wiki nhắc 2999/QĐ-BNN-TT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2018-tt-bnnptnt.md).
+- [ ] **Wiki nhắc 72/2020/QH14 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2022-nd-cp.md).
+- [ ] **Wiki nhắc 119/2025/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2022-nd-cp.md).
+- [ ] **Wiki nhắc 83/2026/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2022-nd-cp.md).
+- [ ] **Wiki nhắc 112/2026/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2022-nd-cp.md).
+- [ ] **Wiki nhắc 396/2026/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2022-nd-cp.md).
+- [ ] **Wiki nhắc 05/2020/TT-BCT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2022-nd-cp.md).
 - [ ] **Wiki nhắc 1165/2001/QĐ-NHNN nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/11-2014-tt-nhnn.md).
 - [ ] **Wiki nhắc 23/2023/TT-BKHCN nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/17640-chq-gsql-2026.md).
 - [ ] **Wiki nhắc 519/QĐ-BKHCN nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/17640-chq-gsql-2026.md).
+- [ ] **Wiki nhắc 36/2019/TT-BCT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/20-2022-tt-bct.md).
 - [ ] **Wiki nhắc 13/2018/TT-BCT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/23-2024-tt-bct.md).
 - [ ] **Wiki nhắc 146/2017/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/25-2018-tt-btc.md).
 - [ ] **Wiki nhắc 78/2014/TT-BTC nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/25-2018-tt-btc.md).
@@ -66,9 +78,17 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **Wiki nhắc 139/2025/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/38-2025-tt-bct.md).
 - [ ] **Wiki nhắc 190/2025/QH15 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/38-2025-tt-bct.md).
 - [ ] **Wiki nhắc 116/2017/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/60-2023-nd-cp.md).
+- [ ] **Wiki nhắc 70/2016/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).
+- [ ] **Wiki nhắc 147/2018/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).
+- [ ] **Wiki nhắc 37/2017/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).
+- [ ] **Wiki nhắc 29/2017/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).
+- [ ] **Wiki nhắc 58/2017/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).
+- [ ] **Wiki nhắc 05/2017/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).
+- [ ] **Wiki nhắc 74/2023/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).
+- [ ] **Wiki nhắc 34/2025/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).
 - [ ] **Wiki nhắc 72/2014/TT-BTC nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/84-2026-tt-btc.md).
 - [ ] **Wiki nhắc 92/2019/TT-BTC nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/84-2026-tt-btc.md).
-- [ ] **Wiki nhắc 17/2012/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/90-2025-nd-cp.md).
+- … và 1 điểm khác (xem bao-cao/diem-mu.json)
 
 ## Sắp có hiệu lực (≤60 ngày) (14)
 

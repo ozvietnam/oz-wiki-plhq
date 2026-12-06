@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-06).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 6783,
+ "tong": 6805,
  "chunks": [
   {
    "chunk_id": "dong-bo-quan-diem-phan-loai#1",
@@ -19181,7 +19181,7 @@
    "loai_trang": "concepts",
    "tieu_de": "Vật liệu bao bì tiếp xúc thực phẩm",
    "muc": "Yêu cầu kỹ thuật",
-   "noi_dung": "### Test di cư (Migration Test)\n- **Di cư tổng thể**: ≤ 10 mg/dm²\n- **Di cư kim loại nặng**:\n  - Pb ≤ 0.05 mg/kg\n  - Cd ≤ 0.01 mg/kg\n  - Hg ≤ 0.005 mg/kg\n- **Di cư monomer đặc biệt** (theo loại nhựa):\n  - Vinyl chloride ≤ 0.01 mg/kg (PVC)\n  - Styrene ≤ 0.5 mg/kg (PS)\n  - Formaldehyde ≤ 15 mg/kg (melamine)\n\n### QCVN áp dụng\n- **QCVN 12-1:2011/BYT** (chất dẻo)\n- **QCVN 12-2:2011/BYT** (kim loại)\n- **QCVN 12-3:2011/BYT** (gốm, sứ, thủy tinh)",
+   "noi_dung": "### Test di cư (Migration Test)\n- **Di cư tổng thể**: ≤ 10 mg/dm²\n- **Di cư kim loại nặng**:\n  - Pb ≤ 0.05 mg/kg\n  - Cd ≤ 0.01 mg/kg\n  - Hg ≤ 0.005 mg/kg\n- **Di cư monomer đặc biệt** (theo loại nhựa):\n  - Vinyl chloride ≤ 0.01 mg/kg (PVC)\n  - Styrene ≤ 0.5 mg/kg (PS)\n  - Formaldehyde ≤ 15 mg/kg (melamine)\n\n### QCVN áp dụng\n- **QCVN 12-1:2011/BYT** (nhựa tổng hợp)\n- **QCVN 12-2:2011/BYT** (cao su)\n- [[sources/qcvn-12-3-2011-byt]] (**QCVN 12-3:2011/BYT** — kim loại)\n- [[sources/qcvn-12-4-2015-byt]] (**QCVN 12-4:2015/BYT** — thủy tinh, gốm, sứ và tráng men)",
    "tags": [
     "byt",
     "bao-bi",
@@ -19238,7 +19238,7 @@
    "loai_trang": "concepts",
    "tieu_de": "Vật liệu bao bì tiếp xúc thực phẩm",
    "muc": "Key sources",
-   "noi_dung": "- [[sources/15-2024-tt-byt]] — VB chính\n- **QCVN 12-1, 12-2, 12-3:2011/BYT**",
+   "noi_dung": "- [[sources/15-2024-tt-byt]] — VB chính\n- [[sources/34-2011-tt-byt]] — Ban hành QCVN 12-1, 12-2, 12-3:2011/BYT\n- [[sources/qcvn-12-3-2011-byt]] — Bao bì, dụng cụ bằng kim loại\n- [[sources/qcvn-12-4-2015-byt]] — Bao bì, dụng cụ thủy tinh, gốm, sứ và tráng men",
    "tags": [
     "byt",
     "bao-bi",
@@ -34772,6 +34772,160 @@
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "06-2022-nd-cp#1",
+   "slug": "06-2022-nd-cp",
+   "duong_dan": "wiki/sources/06-2022-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 06/2022/NĐ-CP — Quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn",
+   "muc": "",
+   "noi_dung": "# Nghị định 06/2022/NĐ-CP — Quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn",
+   "tags": [
+    "nghi-dinh",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "han-ngach",
+    "mot-cua-quoc-gia",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "06-2022-nd-cp#2",
+   "slug": "06-2022-nd-cp",
+   "duong_dan": "wiki/sources/06-2022-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 06/2022/NĐ-CP — Quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn",
+   "muc": "Tóm tắt",
+   "noi_dung": "**Nghị định số `06/2022/NĐ-CP`** (ban hành ngày **07/01/2022**, có hiệu lực từ ngày **07/01/2022**, Phó Thủ tướng Lê Văn Thành ký) quy định chi tiết Điều 91 (giảm nhẹ phát thải khí nhà kính), Điều 92 (bảo vệ tầng ô-dôn) và Điều 139 (tổ chức và phát triển thị trường các-bon) của Luật Bảo vệ môi trường `72/2020/QH14`. Hiện **đang còn hiệu lực (`CON_HIEU_LUC`)** và đã được sửa đổi, bổ sung bởi `119/2025/NĐ-CP` (09/06/2025, hiệu lực `01/08/2025`), `83/2026/NĐ-CP`, `112/2026/NĐ-CP` và `396/2026/NĐ-CP`.",
+   "tags": [
+    "nghi-dinh",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "han-ngach",
+    "mot-cua-quoc-gia",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "06-2022-nd-cp#3",
+   "slug": "06-2022-nd-cp",
+   "duong_dan": "wiki/sources/06-2022-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 06/2022/NĐ-CP — Quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn",
+   "muc": "Quy định XNK, hạn ngạch & đăng ký sử dụng chất ODS/HFC (Điều 22–28)",
+   "noi_dung": "1. **Các chất bị cấm sản xuất, nhập khẩu, tạm nhập, tái xuất (khoản 5 Điều 22):** Nghiêm cấm đối với Bromochloromethane, CTC, CFC, Halon, HBFC, Methyl chloroform, HCFC-141b và sản phẩm, thiết bị có chứa hoặc sản xuất từ các chất này.\n2. **Lộ trình loại trừ HCFC & hạn chế Methyl bromide (Điều 22):**\n   - HCFC giảm dần: 2022–2024 tối đa `65%`, 2025–2029 tối đa `32,5%`, 2030–2039 trung bình tối đa `2,5%` mức tiêu thụ cơ sở (`221,2` tấn ODP); từ `01/01/2040` cấm XNK / loại trừ hoàn toàn HCFC.\n   - Chất **Methyl bromide** chỉ được nhập khẩu cho mục đích khử trùng và kiểm dịch hàng hóa (sửa tại `119/2025/NĐ-CP`).\n3. **Lộ trình loại trừ HFC (Điều 23):** Áp dụng từ `01/01/2024` (giữ ở `100%` mức cơ sở giai đoạn 2024–2028; giảm xuống `90%` từ 2029, `70%` từ 2035, `50%` từ 2040 và `20%` từ `01/01/2045`). Từ `01/01/2024`, quản lý giấy phép XNK các chất HFC chuyển từ `05/2020/TT-BCT` sang cơ chế hạn ngạch tại Nghị định này (xem [[sources/1798-tchq-gsql]]).\n4. **Đăng ký sử dụng chất được kiểm soát (Điều 24):** Áp dụng cho tổ chức sản xuất, xuất nhập khẩu chất được kiểm soát; sản xuất/nhập khẩu thiết bị, sản phẩm có chứa hoặc sản xuất từ chất được kiểm soát; sở hữu điều hòa không khí năng suất lạnh danh định từ `26,5 kW` (`90.000 BTU/h`) trở lên / thiết bị lạnh công nghiệp công suất điện từ `40 kW` trở lên; và đơn vị thu gom, tái chế, xử lý. Báo cáo hằng năm trước `15/01`.\n5. **Phân bổ hạn ngạch & thông quan hải quan (Điều 25–26):** Hạn ngạch sản xuất, nhập khẩu áp dụng cho HCFC và HFC theo từng năm (`80%` phân bổ theo trung bình 3 năm gần nhất, `20%` còn lại ưu tiên chất GWP thấp, đơn vị đăng ký mới hoặc bổ sung). Thông báo phân bổ/điều chỉnh hạn ngạch nhập khẩu là căn cứ để cơ quan hải quan kiểm soát thông quan và theo dõi trừ lùi trên **Cổng thông tin một cửa quốc gia**.\n6. **Thu gom, tái chế, xử lý (Điều 28):** Bắt buộc thu gom chất được kiểm soát khi không còn sử dụng trong thiết bị, sản phẩm từ `01/01/2024`.",
+   "tags": [
+    "nghi-dinh",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "han-ngach",
+    "mot-cua-quoc-gia",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "06-2022-nd-cp#4",
+   "slug": "06-2022-nd-cp",
+   "duong_dan": "wiki/sources/06-2022-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 06/2022/NĐ-CP — Quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn",
+   "muc": "Cập nhật sửa đổi bởi Nghị định 119/2025/NĐ-CP & các nghị định năm 2026",
+   "noi_dung": "- **`119/2025/NĐ-CP`** (ban hành `09/06/2025`, hiệu lực `01/08/2025`): Sửa đổi Điều 22, 24, 25, 26, 29, 33 và phụ lục của `06/2022/NĐ-CP` — quy định loại trừ hoàn toàn HCFC từ `01/01/2040`; cho phép nhập khẩu Methyl bromide phục vụ khử trùng và kiểm dịch hàng hóa; bổ sung **Danh mục số 01 Phụ lục VI** cấm sản xuất/nhập khẩu kèm cơ chế miễn trừ hải quan (chất tái chế cho PCCC hàng không hoặc tạp chất vết có xác nhận chuẩn ISO/IEC, hoặc Thủ tướng cho phép vì quốc phòng/an ninh/dịch bệnh); điều chỉnh ngưỡng thiết bị điều hòa phải đăng ký (`≥ 26,5 kW`); bổ sung quy định chuyển giao trách nhiệm đầu mối sang **Bộ Nông nghiệp và Môi trường (`BNNMT`)** phối hợp Bộ Công Thương phân bổ hạn ngạch và xử lý khi Một cửa quốc gia gặp sự cố.\n- **`83/2026/NĐ-CP`**, **`112/2026/NĐ-CP`**, **`396/2026/NĐ-CP`**: Tiếp tục sửa đổi, bổ sung các quy định về thị trường các-bon và Hệ thống đăng ký quốc gia (Điều 18, 20, 20a; hướng dẫn chi tiết tại [[sources/11-2026-tt-bnnmt]]).",
+   "tags": [
+    "nghi-dinh",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "han-ngach",
+    "mot-cua-quoc-gia",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "06-2022-nd-cp#5",
+   "slug": "06-2022-nd-cp",
+   "duong_dan": "wiki/sources/06-2022-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 06/2022/NĐ-CP — Quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn",
+   "muc": "Nguồn & đối chiếu",
+   "noi_dung": "- Toàn văn Công báo số `131+132` ngày `23/01/2022` (`raw/download/congbaocdn.chinhphu.vn/06-2022-nd-cp.pdf`, 96 trang).\n- [[sources/1798-tchq-gsql]] — Hướng dẫn thủ tục hải quan & giấy phép XNK chất HFC chuyển giao sang `06/2022/NĐ-CP`.\n- [[sources/11-2026-tt-bnnmt]] — Hệ thống đăng ký quốc gia về hạn ngạch phát thải khí nhà kính và tín chỉ các-bon.\n- [[concepts/ktcl-bnnmt-2026]], [[concepts/hoa-chat-nguy-hiem-trong-hang-hoa]], [[concepts/kiem-tra-chuyen-nganh]].",
+   "tags": [
+    "nghi-dinh",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "han-ngach",
+    "mot-cua-quoc-gia",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    }
+   ],
    "canh_bao_hieu_luc": false
   },
   {
@@ -109588,6 +109742,119 @@
    "muc": "Ghi chú nguồn",
    "noi_dung": "- Tổng hợp từ toàn văn PDF ký số (`raw/download/datafiles.chinhphu.vn/20-2021-tt-bnnptnt.pdf`) và bản OCR (`raw/ocr/20-2021-tt-bnnptnt.ocr.txt`).",
    "tags": [],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "20-2022-tt-bct#1",
+   "slug": "20-2022-tt-bct",
+   "duong_dan": "wiki/sources/20-2022-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 20/2022/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - dây nổ thường (QCVN 12-7:2022/BCT)",
+   "muc": "",
+   "noi_dung": "# Thông tư 20/2022/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - dây nổ thường (`QCVN 12-7:2022/BCT`)",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "ma-hs",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "20/2022/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206868"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "20-2022-tt-bct#2",
+   "slug": "20-2022-tt-bct",
+   "duong_dan": "wiki/sources/20-2022-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 20/2022/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - dây nổ thường (QCVN 12-7:2022/BCT)",
+   "muc": "Tóm tắt",
+   "noi_dung": "**Thông tư số `20/2022/TT-BCT`** (ban hành ngày **31/10/2022**, Thứ trưởng Bộ Công Thương Nguyễn Sinh Nhật Tân ký, **có hiệu lực thi hành từ ngày `01/07/2023`**) gồm 3 Điều và ban hành kèm theo Quy chuẩn kỹ thuật quốc gia **`QCVN 12-7:2022/BCT`** về an toàn sản phẩm vật liệu nổ công nghiệp – dây nổ thường (*Detonating Cords*). Đối chiếu trên Công báo và Cổng TTĐT Chính phủ, văn bản hiện **đang còn hiệu lực (`CON_HIEU_LUC`)**.",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "ma-hs",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "20/2022/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206868"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "20-2022-tt-bct#3",
+   "slug": "20-2022-tt-bct",
+   "duong_dan": "wiki/sources/20-2022-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 20/2022/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - dây nổ thường (QCVN 12-7:2022/BCT)",
+   "muc": "Nội dung chính & phạm vi áp dụng",
+   "noi_dung": "| Thuộc tính | Chi tiết |\n| --- | --- |\n| **Số hiệu / Ký hiệu QCVN** | `20/2022/TT-BCT` / **`QCVN 12-7:2022/BCT`** |\n| **Ngày ban hành / Hiệu lực** | `31/10/2022` / **`01/07/2023`** (Điều 2 Thông tư & Mục 12.1 Quy chuẩn) |\n| **Mã HS nêu trong QCVN** | **`3603.20.00`** (*Dây nổ thường*, Mục 1 Quy chuẩn) |\n| **Định nghĩa (Mục 3)** | Phụ kiện nổ dùng để truyền sóng nổ kích nổ trực tiếp lượng thuốc nổ độ nhạy cao, cấu tạo gồm lõi thuốc nổ mạnh bao quanh bằng các lớp sợi xenluno hoặc sợi xenluno pha nilon |\n| **Quản lý hợp quy (Mục 8–11)** | Bắt buộc chứng nhận hợp quy (phương thức 5 hoặc 7), công bố hợp quy, gắn dấu hợp quy (`CR`) và ghi nhãn hàng hóa trước khi lưu thông; dây nổ thường nhập khẩu phải kiểm tra nhà nước về chất lượng theo `36/2019/TT-BCT` và đăng ký bản công bố hợp quy tại Sở Công Thương |",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "ma-hs",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "20/2022/TT-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206868"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "20-2022-tt-bct#4",
+   "slug": "20-2022-tt-bct",
+   "duong_dan": "wiki/sources/20-2022-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 20/2022/TT-BCT — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - dây nổ thường (QCVN 12-7:2022/BCT)",
+   "muc": "Nguồn & đối chiếu",
+   "noi_dung": "- Toàn văn Công báo số `853+854` ngày `20/11/2022` (`raw/download/congbaocdn.chinhphu.vn/20-2022-tt-bct.pdf`, 19 trang).\n- Căn cứ ban hành còn hiệu lực: [[sources/68-2006-qh11]], [[sources/05-2007-qh12]], [[sources/14-2017-qh14]].\n- Thông tư cùng nhóm vật liệu nổ công nghiệp: [[sources/27-2023-tt-bct]] (`QCVN 12-15:2023/BCT`), [[sources/33-2023-tt-bct]] (`QCVN 12-21:2023/BCT`).\n- [[concepts/ktcl-bct-2026]], [[concepts/kiem-tra-chuyen-nganh]], [[concepts/hoa-chat-nguy-hiem-trong-hang-hoa]].",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "qcvn",
+    "vat-lieu-no-cong-nghiep",
+    "ma-hs",
+    "con-hieu-luc"
+   ],
    "confidence": "high",
    "van_ban_lien_quan": [],
    "canh_bao_hieu_luc": false
@@ -187335,6 +187602,115 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "69-2022-nd-cp#1",
+   "slug": "69-2022-nd-cp",
+   "duong_dan": "wiki/sources/69-2022-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 69/2022/NĐ-CP — Sửa đổi, bổ sung một số điều của các Nghị định quy định liên quan đến hoạt động kinh doanh trong lĩnh vực hàng hải",
+   "muc": "",
+   "noi_dung": "# Nghị định 69/2022/NĐ-CP — Sửa đổi, bổ sung một số điều của các Nghị định quy định liên quan đến hoạt động kinh doanh trong lĩnh vực hàng hải",
+   "tags": [
+    "nghi-dinh",
+    "hang-hai",
+    "mot-cua",
+    "thu-tuc",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "69/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-10-30",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206596"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "69-2022-nd-cp#2",
+   "slug": "69-2022-nd-cp",
+   "duong_dan": "wiki/sources/69-2022-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 69/2022/NĐ-CP — Sửa đổi, bổ sung một số điều của các Nghị định quy định liên quan đến hoạt động kinh doanh trong lĩnh vực hàng hải",
+   "muc": "Tóm tắt",
+   "noi_dung": "**Nghị định số `69/2022/NĐ-CP`** (ban hành ngày **23/09/2022**, có hiệu lực thi hành từ ngày **30/10/2022** theo Điều 6, Phó Thủ tướng Lê Văn Thành ký) sửa đổi, bổ sung 05 nghị định trong lĩnh vực hàng hải nhằm cắt giảm điều kiện kinh doanh và bổ sung hình thức nộp/trả hồ sơ trực tuyến, qua dịch vụ công trực tuyến:\n\n- **Điều 1:** Sửa đổi `70/2016/NĐ-CP` (cùng `147/2018/NĐ-CP`) về điều kiện cung cấp dịch vụ bảo đảm an toàn hàng hải (rút yêu cầu kinh nghiệm từ tối thiểu `05` năm xuống `03` năm, bổ sung nộp/trả hồ sơ trực tuyến).\n- **Điều 2:** Sửa đổi `37/2017/NĐ-CP` về điều kiện kinh doanh khai thác cảng biển.\n- **Điều 3:** Sửa đổi `29/2017/NĐ-CP` về điều kiện cơ sở đào tạo, huấn luyện và tổ chức tuyển dụng, cung ứng thuyền viên hàng hải.\n- **Điều 4:** Sửa đổi `58/2017/NĐ-CP` về quản lý hoạt động hàng hải (thủ tục thỏa thuận vị trí công trình, công bố mở luồng, bến cảng, cầu cảng, phá dỡ tàu biển, chấp thuận tàu thuyền nước ngoài đến cảng biển...).\n- **Điều 5:** Sửa đổi `05/2017/NĐ-CP` về xử lý tài sản chìm đắm trên tuyến đường thủy nội địa, vùng nước cảng biển và vùng biển Việt Nam.",
+   "tags": [
+    "nghi-dinh",
+    "hang-hai",
+    "mot-cua",
+    "thu-tuc",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "69/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-10-30",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206596"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "69-2022-nd-cp#3",
+   "slug": "69-2022-nd-cp",
+   "duong_dan": "wiki/sources/69-2022-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 69/2022/NĐ-CP — Sửa đổi, bổ sung một số điều của các Nghị định quy định liên quan đến hoạt động kinh doanh trong lĩnh vực hàng hải",
+   "muc": "Tình trạng hiệu lực (`HET_HIEU_LUC_MOT_PHAN`)",
+   "noi_dung": "| Văn bản tác động | Nội dung đối chiếu từ nguồn bậc A |\n| --- | --- |\n| **`74/2023/NĐ-CP`** (`11/10/2023`, Công báo `1061+1062`) | Điểm a khoản 3 Điều 5 **BÃI BỎ** `Điều 3, khoản 6 và khoản 7 Điều 4` của Nghị định `69/2022/NĐ-CP`. |\n| **`34/2025/NĐ-CP`** (`25/02/2025`, Công báo `579+580`) | Tiếp tục sửa đổi, bổ sung một số quy định của `58/2017/NĐ-CP` đã được sửa bởi `69/2022/NĐ-CP` (như khoản 1 Điều 6, Điều 14, Điều 75). |\n| **Kết luận hiện hành** | **`HET_HIEU_LUC_MOT_PHAN`** — Điều 1, Điều 2, phần còn lại của Điều 4 và Điều 5 vẫn còn hiệu lực. |",
+   "tags": [
+    "nghi-dinh",
+    "hang-hai",
+    "mot-cua",
+    "thu-tuc",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "69/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-10-30",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206596"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "69-2022-nd-cp#4",
+   "slug": "69-2022-nd-cp",
+   "duong_dan": "wiki/sources/69-2022-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 69/2022/NĐ-CP — Sửa đổi, bổ sung một số điều của các Nghị định quy định liên quan đến hoạt động kinh doanh trong lĩnh vực hàng hải",
+   "muc": "Nguồn & đối chiếu",
+   "noi_dung": "- Toàn văn Công báo số `739+740` ngày `02/10/2022` (`raw/download/congbaocdn.chinhphu.vn/69-2022-nd-cp.pdf`, 14 trang).\n- [[sources/95-2015-qh13]] — Bộ luật Hàng hải Việt Nam 2015 (căn cứ ban hành).\n- [[concepts/thu-tuc-hai-quan-xnk]], [[concepts/doc-tinh-trang-hieu-luc]].",
+   "tags": [
+    "nghi-dinh",
+    "hang-hai",
+    "mot-cua",
+    "thu-tuc",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "69-2025-qh15#1",
    "slug": "69-2025-qh15",
    "duong_dan": "wiki/sources/69-2025-qh15.md",
@@ -206068,6 +206444,164 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "95-2015-qh13#1",
+   "slug": "95-2015-qh13",
+   "duong_dan": "wiki/sources/95-2015-qh13.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật 95/2015/QH13 — Bộ luật Hàng hải Việt Nam",
+   "muc": "",
+   "noi_dung": "# Bộ luật Hàng hải Việt Nam (`95/2015/QH13`)",
+   "tags": [
+    "luat",
+    "hang-hai",
+    "cang-bien",
+    "van-don",
+    "thu-tuc",
+    "mot-cua",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "95/2015/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2017-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=183192"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "95-2015-qh13#2",
+   "slug": "95-2015-qh13",
+   "duong_dan": "wiki/sources/95-2015-qh13.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật 95/2015/QH13 — Bộ luật Hàng hải Việt Nam",
+   "muc": "Tóm tắt",
+   "noi_dung": "**Bộ luật Hàng hải Việt Nam số `95/2015/QH13`** (Quốc hội khóa XIII kỳ họp thứ 10 thông qua ngày **25/11/2015**, Chủ tịch Quốc hội Nguyễn Sinh Hùng ký, **có hiệu lực thi hành từ ngày `01/07/2017`** và thay thế Bộ luật Hàng hải Việt Nam năm 2005 theo Điều 340) gồm **20 Chương, 341 Điều**, điều chỉnh toàn diện hoạt động hàng hải tại Việt Nam. Hiện **đang còn hiệu lực (`CON_HIEU_LUC`)**.",
+   "tags": [
+    "luat",
+    "hang-hai",
+    "cang-bien",
+    "van-don",
+    "thu-tuc",
+    "mot-cua",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "95/2015/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2017-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=183192"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "95-2015-qh13#3",
+   "slug": "95-2015-qh13",
+   "duong_dan": "wiki/sources/95-2015-qh13.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật 95/2015/QH13 — Bộ luật Hàng hải Việt Nam",
+   "muc": "Nội dung cốt lõi liên quan đến hải quan & XNK",
+   "noi_dung": "- **Phạm vi & nguyên tắc áp dụng (Điều 1–3):** Điều chỉnh tàu biển, thuyền viên, cảng biển, luồng hàng hải, cảng cạn, vận tải biển, an toàn/an ninh hàng hải và quản lý nhà nước về hàng hải; quy định nguyên tắc giải quyết xung đột pháp luật đối với hợp đồng vận chuyển hàng hóa (áp dụng luật nơi trả hàng theo hợp đồng).\n- **Cảng biển, cảng cạn & thủ tục tàu thuyền (Chương IV, Điều 73–104):** Quy định kết cấu hạ tầng cảng biển, cảng cạn (ICD), miễn giảm thủ tục đến/rời cảng (Điều 97) và giá dịch vụ tại cảng biển (Điều 90). Các nghị định hướng dẫn về thủ tục cảng biển, Cơ chế một cửa quốc gia kết nối chặt chẽ với [[sources/54-2014-qh13]] (Luật Hải quan) và [[sources/08-2015-nd-cp]].\n- **Hợp đồng vận chuyển hàng hóa bằng đường biển & Vận đơn (Chương VII, Điều 145–198):** Định nghĩa hợp đồng vận chuyển hàng hóa bằng đường biển (Điều 145), chứng từ vận chuyển gồm vận đơn (*Bill of Lading*), vận đơn suốt đường biển, giấy gửi hàng đường biển (Điều 148) — cơ sở pháp lý cho chứng từ vận tải trong bộ hồ sơ hải quan.",
+   "tags": [
+    "luat",
+    "hang-hai",
+    "cang-bien",
+    "van-don",
+    "thu-tuc",
+    "mot-cua",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "95-2015-qh13#4",
+   "slug": "95-2015-qh13",
+   "duong_dan": "wiki/sources/95-2015-qh13.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật 95/2015/QH13 — Bộ luật Hàng hải Việt Nam",
+   "muc": "Lịch sử sửa đổi, bổ sung (VBHN `101/VBHN-VPQH` ngày `26/08/2025`)",
+   "noi_dung": "| Văn bản sửa đổi | Ngày ban hành | Hiệu lực | Nội dung chính |\n| --- | --- | --- | --- |\n| [[sources/35-2018-qh14]] (`35/2018/QH14`) | `20/11/2018` | `01/01/2019` | Luật sửa đổi 37 luật có liên quan đến quy hoạch (sửa quy định quy hoạch cảng biển, luồng hàng hải) |\n| [[sources/16-2023-qh15]] (`16/2023/QH15`) | `19/06/2023` | `01/07/2024` | Luật Giá 2023 (sửa đổi, bổ sung khoản 2 và khoản 3 Điều 90 về giá dịch vụ tại cảng biển) |\n| `81/2025/QH15` | `24/06/2025` | `01/07/2025` | Luật sửa đổi Luật Tổ chức Tòa án nhân dân (thẩm quyền tòa án đối với tranh chấp/bắt giữ tàu biển) |",
+   "tags": [
+    "luat",
+    "hang-hai",
+    "cang-bien",
+    "van-don",
+    "thu-tuc",
+    "mot-cua",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "35/2018/QH14",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206103"
+    },
+    {
+     "so_hieu": "16/2023/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=208367&classid=1&orggroupid=1"
+    },
+    {
+     "so_hieu": "81/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/81-2025-qh15.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "95-2015-qh13#5",
+   "slug": "95-2015-qh13",
+   "duong_dan": "wiki/sources/95-2015-qh13.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật 95/2015/QH13 — Bộ luật Hàng hải Việt Nam",
+   "muc": "Nguồn & đối chiếu",
+   "noi_dung": "- Toàn văn PDF ký số 125 trang (`raw/download/datafiles.chinhphu.vn/95-2015-qh13.pdf`) và bản OCR (`raw/ocr/95-2015-qh13.ocr.txt`).\n- [[sources/69-2022-nd-cp]] — Sửa đổi một số nghị định kinh doanh & thủ tục trong lĩnh vực hàng hải.\n- [[concepts/thu-tuc-hai-quan-xnk]], [[concepts/doc-tinh-trang-hieu-luc]].",
+   "tags": [
+    "luat",
+    "hang-hai",
+    "cang-bien",
+    "van-don",
+    "thu-tuc",
+    "mot-cua",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "95-2021-nd-cp#1",
    "slug": "95-2021-nd-cp",
    "duong_dan": "wiki/sources/95-2021-nd-cp.md",
@@ -209275,6 +209809,97 @@
     "kiem-tra-chuyen-nganh",
     "xang-dau",
     "ma-hs",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "qcvn-12-3-2011-byt#1",
+   "slug": "qcvn-12-3-2011-byt",
+   "duong_dan": "wiki/sources/qcvn-12-3-2011-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "QCVN 12-3:2011/BYT — Quy chuẩn kỹ thuật quốc gia về vệ sinh an toàn đối với bao bì, dụng cụ bằng kim loại tiếp xúc trực tiếp với thực phẩm",
+   "muc": "",
+   "noi_dung": "# QCVN 12-3:2011/BYT — Quy chuẩn kỹ thuật quốc gia về vệ sinh an toàn đối với bao bì, dụng cụ bằng kim loại tiếp xúc trực tiếp với thực phẩm",
+   "tags": [
+    "byt",
+    "qcvn",
+    "attp",
+    "bao-bi-thuc-pham",
+    "kim-loai",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "qcvn-12-3-2011-byt#2",
+   "slug": "qcvn-12-3-2011-byt",
+   "duong_dan": "wiki/sources/qcvn-12-3-2011-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "QCVN 12-3:2011/BYT — Quy chuẩn kỹ thuật quốc gia về vệ sinh an toàn đối với bao bì, dụng cụ bằng kim loại tiếp xúc trực tiếp với thực phẩm",
+   "muc": "Tóm tắt",
+   "noi_dung": "**`QCVN 12-3:2011/BYT`** (ban hành kèm theo [[sources/34-2011-tt-byt]] ngày **30/08/2011**, có hiệu lực từ **01/03/2012**, Thứ trưởng Bộ Y tế Trịnh Quân Huấn ký) là Quy chuẩn kỹ thuật quốc gia về vệ sinh an toàn đối với **bao bì, dụng cụ bằng kim loại tiếp xúc trực tiếp với thực phẩm** (*National technical regulation on safety and hygiene for metalic containers in direct contact with foods*).\n\n> [!NOTE] Phân biệt trong bộ QCVN 12:2011/BYT và QCVN 12-4:2015/BYT\n> - `QCVN 12-1:2011/BYT`: nhựa tổng hợp\n> - `QCVN 12-2:2011/BYT`: cao su\n> - **`QCVN 12-3:2011/BYT`**: **kim loại**\n> - [[sources/qcvn-12-4-2015-byt]] (`QCVN 12-4:2015/BYT`): thủy tinh, gốm, sứ và tráng men",
+   "tags": [
+    "byt",
+    "qcvn",
+    "attp",
+    "bao-bi-thuc-pham",
+    "kim-loai",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "qcvn-12-3-2011-byt#3",
+   "slug": "qcvn-12-3-2011-byt",
+   "duong_dan": "wiki/sources/qcvn-12-3-2011-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "QCVN 12-3:2011/BYT — Quy chuẩn kỹ thuật quốc gia về vệ sinh an toàn đối với bao bì, dụng cụ bằng kim loại tiếp xúc trực tiếp với thực phẩm",
+   "muc": "Nội dung & tình trạng hiệu lực",
+   "noi_dung": "- **Tình trạng hiện tại:** `CON_HIEU_LUC` (đối chiếu CSDLQG `vbpl.vn` `ItemID=50295`, `phapluat.gov.vn/legal-documents/50295`, toàn văn `34/2011/TT-BYT` và bản PDF 10 trang `QCVN 12-3:2011/BYT` từ Viện Kiểm nghiệm ATVSTP Quốc gia - Bộ Y tế).\n- **Phạm vi & đối tượng áp dụng (Mục I.1–I.2):** Quy định yêu cầu kỹ thuật và quản lý về vệ sinh an toàn đối với bao bì, dụng cụ bằng kim loại tiếp xúc trực tiếp với thực phẩm; áp dụng đối với tổ chức, cá nhân nhập khẩu, sản xuất, buôn bán và sử dụng sản phẩm bao bì, dụng cụ kim loại.\n- **Chỉ tiêu thử thôi nhiễm (Mục II):** Quy định giới hạn tối đa đối với Arsen (`0,2 μg/ml`), Cadimi (`0,1 μg/ml`), Chì (`0,4 μg/ml`), Phenol (`5 μg/ml`), Formaldehyd (Âm tính), Cặn khô (`30 μg/ml`, riêng một số đồ hộp phủ kẽm oxyd > 3% là `90 μg/ml`), Epichlorohydrin (`0,5 μg/ml`) và Vinylchlorid (`0,05 μg/ml`) theo các dung dịch ngâm thôi (nước, acid citric `0,5%`, heptan, ethanol `20%`, acid acetic `4%`, pentan). Các chỉ tiêu Phenol, Formaldehyd, Cặn khô, Epichlorohydrin, Vinylchlorid không áp dụng cho bao bì/dụng cụ kim loại không phủ lớp nhựa tổng hợp tiếp xúc trực tiếp thực phẩm (Ghi chú `[8]`).\n- **Yêu cầu quản lý & nhập khẩu (Mục IV–V):** Tổ chức, cá nhân nhập khẩu, sản xuất, buôn bán phải công bố hợp quy phù hợp quy chuẩn này (kết nối cơ chế tự công bố & kiểm tra nhà nước ATTP theo [[sources/15-2018-nd-cp]]).",
+   "tags": [
+    "byt",
+    "qcvn",
+    "attp",
+    "bao-bi-thuc-pham",
+    "kim-loai",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "34/2011/TT-BYT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2012-03-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vbpl.vn/van-ban/chi-tiet/thong-tu-so-34-2011-tt-byt-ban-hanh-cac-quy-chuan-ky-thuat-quoc-gia-ve-an-toan-ve-sinh-doi-voi-bao-bi-dung-cu-tiep-xuc-truc-tiep-voi-thuc-pham--50295"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "qcvn-12-3-2011-byt#4",
+   "slug": "qcvn-12-3-2011-byt",
+   "duong_dan": "wiki/sources/qcvn-12-3-2011-byt.md",
+   "loai_trang": "sources",
+   "tieu_de": "QCVN 12-3:2011/BYT — Quy chuẩn kỹ thuật quốc gia về vệ sinh an toàn đối với bao bì, dụng cụ bằng kim loại tiếp xúc trực tiếp với thực phẩm",
+   "muc": "Nguồn & đối chiếu",
+   "noi_dung": "- [[sources/34-2011-tt-byt]] — Thông tư ban hành QCVN 12-1, 12-2, 12-3:2011/BYT.\n- [[sources/qcvn-12-4-2015-byt]] — QCVN 12-4:2015/BYT (thủy tinh, gốm, sứ, tráng men).\n- [[concepts/vat-lieu-bao-bi-tiep-xuc-thuc-pham]], [[concepts/ktcl-byt-attp-2024]], [[concepts/kiem-tra-nha-nuoc-an-toan-thuc-pham]].",
+   "tags": [
+    "byt",
+    "qcvn",
+    "attp",
+    "bao-bi-thuc-pham",
+    "kim-loai",
     "con-hieu-luc"
    ],
    "confidence": "high",
