@@ -265,6 +265,7 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/111-2026-vbhn-tt-bnnmt]]
 - [[sources/112-2022-nd-cp]]
 - [[sources/112-2025-qh15]]
+- [[sources/1121-qd-bnn-khcn-2008]]
 - [[sources/113-2017-nd-cp]]
 - [[sources/113-2022-nd-cp]]
 - [[sources/114-2022-nd-cp]]
