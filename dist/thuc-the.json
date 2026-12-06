@@ -8,8 +8,8 @@
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "thong_ke": {
   "tong_thuc_the": 3942,
-  "tong_diem_neo_dieu_khoan": 5524,
-  "so_dieu_khoan_nguon_a_da_quet": 14975,
+  "tong_diem_neo_dieu_khoan": 5525,
+  "so_dieu_khoan_nguon_a_da_quet": 14992,
   "theo_nhom": {
    "LOAI_HINH_HAI_QUAN": 40,
    "QUY_CHUAN_TIEU_CHUAN": 67,
@@ -7281,6 +7281,7 @@
     "05/2022/tt-bct",
     "06/2020/tt-bct",
     "07/2020/tt-bct",
+    "07/2021/tt-btc",
     "08/2020/tt-bct",
     "09/2022/tt-bct",
     "10/2009/tt-bct",
@@ -7355,6 +7356,7 @@
     "05/2022/tt-bct",
     "06/2020/tt-bct",
     "07/2020/tt-bct",
+    "07/2021/tt-btc",
     "08/2020/tt-bct",
     "09/2022/tt-bct",
     "10/2009/tt-bct",
@@ -7429,6 +7431,7 @@
     "05/2022/TT-BCT",
     "06/2020/TT-BCT",
     "07/2020/TT-BCT",
+    "07/2021/TT-BTC",
     "08/2020/TT-BCT",
     "09/2022/TT-BCT",
     "10/2009/TT-BCT",
@@ -9714,6 +9717,16 @@
      ],
      "khop_nguyen_van": "C/O",
      "van_tay": "b2a0e93d9848c55af2aeca095d7283d42ad80988a553fb8539f70bef433d0c83"
+    },
+    {
+     "id_dieu": "vb:07-2021-tt-btc:d:2",
+     "so_hieu": "07/2021/TT-BTC",
+     "vi_tri": [
+      115,
+      147
+     ],
+     "khop_nguyen_van": "Giấy chứng nhận xuất xứ hàng hóa",
+     "van_tay": "2cd4155917d5b9678fd6dbd155b3cdebb360c0d70624b179f7bda32b47edb2a4"
     },
     {
      "id_dieu": "vb:08-2020-tt-bct:d:2",
@@ -21589,7 +21602,7 @@
    "thuoc_tinh": {
     "loai_chung_tu": "CHUNG_NHAN_XUAT_XU"
    },
-   "van": "af8ab0f86b775e22a6bd20ea588575fa433212284dd890379b0866e9d23d481e"
+   "van": "2e155ed7ffef389b7dae3a835733c5c9da81d6a0ca49386f16008fa676eb64b4"
   },
   {
    "id": "ct:co-cap-sau",

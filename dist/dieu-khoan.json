@@ -10,14 +10,14 @@
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "canh_bao_tang_nhap": "Tầng TOM_TAT_NHAP được trích tự động bởi LLM (da_soat: false) — CHỈ dùng để định vị điều khoản, KHÔNG trích dẫn nguyên văn hay làm căn cứ pháp lý; chỉ dùng NGUYEN_VAN_NGUON_A để trích dẫn căn cứ.",
  "thong_ke": {
-  "so_van_ban_nguon_a": 651,
-  "so_dieu_khoan_nguon_a": 14975,
+  "so_van_ban_nguon_a": 654,
+  "so_dieu_khoan_nguon_a": 14992,
   "so_van_ban_tom_tat_nhap": 88,
   "so_dieu_khoan_tom_tat_nhap": 3684,
   "so_tep_doc_hieu": 91,
   "so_tep_dieu_khoan_day_du": 610,
-  "so_tep_sua_doi_dieu": 142,
-  "so_tac_dong_dieu": 1997,
+  "so_tep_sua_doi_dieu": 143,
+  "so_tac_dong_dieu": 1999,
   "so_dieu_co_lich_su_sua_doi": 974,
   "so_dong_loi": 0,
   "so_dong_rac_da_loc": 0
@@ -12538,6 +12538,58 @@
      "trang_pdf": 2,
      "sha256_pdf": "5b2435a34809448635e9ec2cc7cd6fa028d10374ac3544ebabb8b39bf08cbd79",
      "van": "476bb4ddcdb67c763e9a5c8f8cef317daaece4bcd274c2ccad03df9e36e805e2",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "07/2021/TT-BTC",
+   "slug": "07-2021-tt-btc",
+   "ten": "Quy định thời điểm nộp chứng từ chứng nhận xuất xứ hàng hóa nhập khẩu trong Hiệp định Thương mại tự do giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Liên minh châu Âu",
+   "tinh_trang": "HET_HIEU_LUC",
+   "hieu_luc_tu": "2021-03-11",
+   "het_hieu_luc_tu": "2023-07-15",
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2021/02/07-btc.signed.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:07-2021-tt-btc:d:1",
+     "dieu": 1,
+     "trang_pdf": 2,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định về thời điểm nộp chứng từ chứng nhận xuất xứ hàng hoá nhập khẩu trong Hiệp định thương mại tự do giữa Cộng hòa xã hội chủ nghĩa Việt Nam và Liên minh Châu Âu (Hiệp định EVFTA).",
+     "van": "5d1c5ec4c15c5cbc8d9c057bc099c46f468b22086668779dc07f9b7eee3cbe7b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2021-tt-btc:d:2",
+     "dieu": 2,
+     "trang_pdf": 2,
+     "noi_dung": "Điều 2. Đối tượng áp dụng 1. Người khai hải quan. 2. Cơ quan hải quan, công chức hải quan. 3. Cơ quan, tổ chức cấp Giấy chứng nhận xuất xứ hàng hóa; thương nhân tự chứng nhận xuất xứ hàng hóa.",
+     "van": "a7bbc41e78c4d49c1f20595a7dbf3775741312cc4a41de5b380ff30552b3ef74",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2021-tt-btc:d:3:k:1",
+     "dieu": 3,
+     "khoan": 1,
+     "trang_pdf": 2,
+     "noi_dung": "Điều 3. Thời điểm nộp chứng từ chứng nhận xuất xứ hàng hóa nhập khẩu 1. Thời điểm nộp chứng từ chứng nhận xuất xứ hàng hóa nhập khẩu: a) Người khai hải quan nộp chứng từ chứng nhận xuất xứ hàng hóa nhập khẩu tại thời điểm làm thủ tục hải quan theo quy định tại điểm a khoản 1 Điều 7 Thông tư số 38/2018/TT-BTC ngày 20/4/2018 của Bộ trưởng Bộ Tài chính quy định về xác định xuất xứ hàng hóa xuất khâu, nhập khẩu.",
+     "van": "5dd81e987bf76cbf6705c2905bf708c4a8ab572cd5c0c1cc49217be836979dca",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:07-2021-tt-btc:d:4:k:2",
+     "dieu": 4,
+     "khoan": 2,
+     "trang_pdf": 3,
+     "noi_dung": "2. Đối với các tờ khai hải quan của mặt hàng nhập khẩu đăng ký từ ngày 01 tháng 8 năm 2020 đến trước ngày Thông tư này có hiệu lực thi hành, nếu đáp ứng đủ các quy định để được hưởng thuế suất thuế nhập khẩu ưu đãi đặc biệt theo quy định tại Hiệp định EVFTA, Nghị định số 111/2020/NĐ-CP ngày 18/9/2020 của Chính phủ",
+     "van": "bdb352feadf2f42750fa04187e49e876b25e898ab3785c58ff7c1e907364d050",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -92859,6 +92911,65 @@
      "trang_pdf": 11,
      "sha256_pdf": "d0e52146a23f4cee41f34433282f689f8c656a44ba52702a5b74773164236aaa",
      "van": "60a66589e53d907aa6c5953eb1120c796798d0c526add4c090c22766741385ad",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "25/2018/TT-BTC",
+   "slug": "25-2018-tt-btc",
+   "ten": "Hướng dẫn Nghị định số 146/2017/NĐ-CP ngày 15 tháng 12 năm 2017 của Chính phủ và sửa đổi, bổ sung một số điều của Thông tư số 78/2014/TT-BTC ngày 18 tháng 6 năm 2014 của Bộ Tài chính, Thông tư số 111/2013/TT-BTC ngày 15 tháng 8 năm 2013 của Bộ Tài chính",
+   "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+   "hieu_luc_tu": "2018-05-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2018/3/26235/21977-1-2018499-50025-2018-tt-btc.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:25-2018-tt-btc:d:1",
+     "dieu": 1,
+     "trang_pdf": 2,
+     "noi_dung": "Điều 1. Sửa đổi, bổ sung khoản 23 Điều 4 Thông tư số 219/2013/TT-BTC ngày 31/12/2013 của Bộ Tài chính (đã được sửa đổi, bổ sung theo Thông tư số 130/2016/TT-BTC ngày 12/8/2016 của Bộ Tài chính) như sau: “23. Sản phẩm xuất khẩu là tài nguyên, khoáng sản khai thác chưa chế biến thành sản phẩm khác. Sản phẩm xuất khẩu là hàng hóa được chế biến trực tiếp từ nguyên liệu chính là tài nguyên, khoáng sản có tổng trị giá tài nguyên, khoáng sản cộng với chi phí năng lượng chiếm từ 51% giá thành sản xuất sản phẩm trở lên, trừ một số trường hợp theo quy định tại khoản 1 Điều 1 Nghị định số 146/2017/NĐ-CP.",
+     "van": "c4d120e27b63906ff4c82aebb9f5c07b2012be16b2d6c12bd302906ba2f2a27a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:25-2018-tt-btc:d:2",
+     "dieu": 2,
+     "trang_pdf": 4,
+     "noi_dung": "Điều 2. Sửa đổi, bổ sung khoản 4 Điều 18 Thông tư số 219/2013/TT-BTC ngày 31/12/2013 của Bộ Tài chính (đã được sửa đổi, bổ sung theo Thông tư số 130/2016/TT-BTC ngày 12/8/2016 của Bộ Tài chính) như sau: “4. Hoàn thuế đối với hàng hóa, dịch vụ xuất khẩu a) Cơ sở kinh doanh trong tháng (đối với trường hợp kê khai theo tháng), quý (đối với trường hợp kê khai theo quý) có hàng hóa, dịch vụ xuất khẩu bao gồm cả trường hợp: Hàng hóa nhập khẩu sau đó xuất khẩu vào khu phi thuế quan; hàng hóa nhập khẩu sau đó xuất khẩu ra nước ngoài, có số thuế giá trị gia tăng đầu vào chưa được khấu trừ từ 300 triệu đồng trở lên thì được hoàn thuế giá trị gia tăng theo tháng, quý; trường hợp trong tháng, quý số thuế giá trị gia tăng đầu vào chưa được khấu trừ chưa đủ 300 triệu đồng thì được khấu trừ vào tháng, quý tiếp theo.",
+     "van": "605e2bdb37e07d327878d12bce1f6ad2d75aed3c493b6b3c733b8e47c986e447",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:25-2018-tt-btc:d:3",
+     "dieu": 3,
+     "trang_pdf": 5,
+     "noi_dung": "Điều 3. Sửa đổi, bổ sung tiết e điểm 2.2, tiết b điểm 2.6, điểm 2.11 và điểm 2.30 khoản 2 Điều 6 Thông tư số 78/2014/TT-BTC ngày 18/6/2014 của Bộ Tài chính (đã được sửa đổi, bổ sung tại Điều 4 Thông tư số 96/2015/TT-BTC ngày 22/6/2015 của Bộ Tài chính) như sau:",
+     "van": "b4983aa136d2858c51e7e7e4b34b2c0f9e1d4089ac4df6869b40ab3d808454ab",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:25-2018-tt-btc:d:4",
+     "dieu": 4,
+     "trang_pdf": 7,
+     "noi_dung": "Điều 4. Sửa đổi, bổ sung điểm b khoản 4 Điều 2 Thông tư số 111/2013/TT-BTC ngày 15/8/2013 của Bộ Tài chính như sau: “b. Thu nhập từ chuyển nhượng chứng khoán, bao gồm: thu nhập từ chuyển nhượng cổ phiếu, quyền mua cổ phiếu, trái phiếu, tín phiếu, chứng chỉ quỹ và các loại chứng khoán khác theo quy định tại khoản 1 Điều 6 của Luật chứng khoán. Thu nhập từ chuyển nhượng cổ phiếu của các cá nhân trong công ty cổ phần theo quy định tại khoản 2 Điều 6 của Luật chứng khoán và Điều 120 của Luật doanh nghiệp.”",
+     "van": "154dc59a15c2dede2f3ac077919e050c3a150c458ebeaaa96d4b90bc83548e7d",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:25-2018-tt-btc:d:5",
+     "dieu": 5,
+     "trang_pdf": 7,
+     "noi_dung": "Điều 5. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 5 năm 2018. 2. Các trường hợp phát sinh từ ngày 01/02/2018, chịu sự điều chỉnh của Nghị định số 146/2017/NĐ-CP được thực hiện theo quy định tại Nghị định số 146/2017/NĐ-CP và hướng dẫn tại Điều 1, Điều 2, khoản 2, 3, 4 Điều 3 Thông tư này.",
+     "van": "7f07bf7abe12216aecf515b2644c886441b3f2408d027351b6a3fdca1dd03578",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -174730,6 +174841,98 @@
      "noi_dung": "Điều 16. Điều khoản chuyên tiếp i. Tô chức, cá nhân đã được công nhận là đại lý làm thủ tục hải quan, cấp mã s6 nhân viên đại lý làm thủ tục hải quan theo quy định tại Thông tư sô 12/2015/TT-BTC ngày 30 tháng 01 năm 2015 được sửa đổi, bổ sung bởi Thông tư số 22/2019/TT-BTC ngày 16 tháng 4 năm 2019 và Thông tư số 25/2026/TT-BTC ngày 25 tháng 3 năm 2026 thì được tiếp tục thực hiện hoạt động đại lý làm thủ tục hải quan, chấp hành quy định tại Thông tư này. 2. Đại lý làm thủ tục hải quan đã được công nhận là đại lý làm thủ tục hải quan theo quy định tại Thông tư số 12/2015/TT-BTC ngày 30 thang 01 năm 2015 được sửa đổi, bổ sung bởi Thông tư số 22/2019/TT-BTC ngày 16 tháng 4 năm 2019 và Thông tư so 25/2026/TT-BTC ngày 25 tháng 3 năm 2026 có trách nhiệm thông báo tài khoản kết nói hệ thống xử lý dữ liệu điện tử hải quan của nhân viên đại lý làm thủ tục hải quan về Cục Hải quan theo mẫu số 08 ban hành kèm theo Thông tư này qua Hệ thống dịch vụ công trực tuyến của Cục Hải quan trước ngày 01/8/2026. 3. Đại lý làm thủ tục hải quan đã được công nhận và đang bị tạm dừng hoạt động đại lý làm thủ tục hải quan theo quy định tại Thông tư sô 12/2015/TT-BTC ngày 30 tháng 01 năm 2015 được sửa đôi, bô sung bởi 17 Thông tư số 22/2019/TT-BTC ngày 16 tháng 4 năm 2019 và Thông tư số 25/2026/TT-BTC ngày 25 tháng 3 năm 2026 phải được Cục Hải quan kiểm tra, xác nhận đáp ứng đủ tiêu chuẩn hoạt động đại lý làm thủ tục hải quan theo quy định tại Thông tư này trước khi tiếp tục hoạt động đại lý làm thủ tục hải quan.",
      "sha256_pdf": "5a61203f4ff5acc987acea26485f80d429a1f4726107b29a87a1a6dbece272cf",
      "van": "bf0f770a3a59afdc729e5568ca3ca8759edf4a9eb23ac6b830bf508bcac41783",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "84/2026/TT-BTC",
+   "slug": "84-2026-tt-btc",
+   "ten": "Quy định về hoàn thuế giá trị gia tăng đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mua tại Việt Nam mang theo khi xuất cảnh",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2026-07-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/84-btc.signed.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:84-2026-tt-btc:d:1",
+     "dieu": 1,
+     "trang_pdf": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định về hoàn thuế giá trị gia tăng đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mua tại Việt Nam",
+     "van": "8b14e9f9cbaae308d37ddc8245c123e432fad0893d11e9d7a0f447c7b7aad42a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:84-2026-tt-btc:d:2",
+     "dieu": 2,
+     "trang_pdf": 2,
+     "noi_dung": "Điều 2. Đối tượng áp dụng 1. Người nước ngoài, người Việt Nam định cu ở nước ngoài (sau đây gọi là người nước ngoài) theo quy định tại Điều 33 Nghị định số 181/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ quy định chỉ tiết thi hành một số điều của Luật Thuế giá | trị gia tăng mang hộ chiếu hoặc giấy tờ có gia trị di lại quốc tế do nước ngoài cấp còn giá trị và sử dụng giấy tờ đó dé xuất cảnh Việt Nam, mua hàng hóa tại Việt Nam và mang theo hàng hoá ra nước ngoài qua các cửa khâu hoàn thuế.",
+     "van": "aec1bb5ec40b240d1e17e738bc91dbad2b626652464550a4adb9d8632e84202f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:84-2026-tt-btc:d:3:k:1",
+     "dieu": 3,
+     "khoan": 1,
+     "trang_pdf": 3,
+     "noi_dung": "là hệ thống tích hợp, lưu trữ, trao đổi thông tin liên quan đến việc hoàn thuế giá trị gia tăng cho người nước ngoài giữa các cơ quan, tổ chức, cá nhân được quy định tại Thông tư này do Cục Hải quan chịu trách nhiệm xây dựng, quản lý và vận hành.",
+     "van": "ce0931b8d814ec9b10c02570d4a4a710b1af2fb1bf051242fd1ba1e125742210",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:84-2026-tt-btc:d:4:k:5",
+     "dieu": 4,
+     "khoan": 5,
+     "trang_pdf": 4,
+     "noi_dung": "5. Nộp hóa đơn kiêm tờ khai hoàn thuế và xuất trình hàng hóa chậm nhất 30 phút dé cơ quan hải quan kiểm tra trước khi tàu bay, tàu biên khởi hành.",
+     "van": "225c216995efc902fe99c232df84c55a9d957ae199f721e735db7f3dcf250058",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:84-2026-tt-btc:d:7:k:2",
+     "dieu": 7,
+     "khoan": 2,
+     "trang_pdf": 7,
+     "noi_dung": "2. Kiểm tra hộ chiếu hoặc giấy tờ có giá trị đi lại quốc tế, hóa don kiêm tờ khai hoàn thuế, kiêm tra hàng hoá người nước ngoài xuất trình tại địa điểm kiểm tra hóa đơn kiêm tờ khai hoàn thuế theo quy định tại Phụ lục IV Nghị định số 181/2025/NĐ-CP.",
+     "van": "75c789c6c7fb74ce019ea638f1ffa183820148f40406caafc9146d4a06004f3e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:84-2026-tt-btc:d:15:k:1",
+     "dieu": 15,
+     "khoan": 1,
+     "trang_pdf": 13,
+     "noi_dung": "1. Địa điểm kiểm tra hàng hóa, hóa đơn kiêm tờ khai hoàn thuế được đặt trong khu vực làm thủ tục gửi hành lý và/ hoặc khu vực kiểm tra thẻ lên tàu bay/tàu biển",
+     "van": "c3785902eff6c8e98fdae3791969873f6d5570f447c6f6a6298b7c21622979f0",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:84-2026-tt-btc:d:16:k:1",
+     "dieu": 16,
+     "khoan": 1,
+     "trang_pdf": 13,
+     "noi_dung": "1. Thông tư này có hiệu lực thi hành ké từ ngày 01 tháng 7 năm 2026, thay thế Thông tư số 72/2014/TT-BTC ngày 30/5/2014 của Bộ trưởng Bộ Tài chính quy định về hoàn thuế giá trị gia tăng đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mang theo khi xuất cảnh và Thông tư số 92/2019/TT-BTC ngày 31/12/2019 sửa đổi, bd sung một số điều tại Thông tư số 72/2014/TT-BTC ngày 30/5/2014 của Bộ trưởng Bộ Tài chính, trừ trường hợp quy định tại Điều 17 Thông tư này.",
+     "van": "775dba72aa9974a1db336ce9e852c0823c3c9fcc0b23bf2ca3f858b01e190ceb",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:84-2026-tt-btc:d:17:k:1",
+     "dieu": 17,
+     "khoan": 1,
+     "trang_pdf": 13,
+     "noi_dung": "1. Trong thời gian Hệ thống xử lý dữ liệu điện tử hải quan chưa đáp ứng đê đưa vào sử dung và các Hệ thông liên quan chưa hoàn thành việc két nôi thì tiép tục thực hiện theo quy định tại khoản 2, khoản 3, khoản 5, khoản 6 Điều 1 Thông tư sô 92/2019/TT-BTC",
+     "van": "21e3b0bdf0ff3d146f1e1018a0afdf025098e893c0f4517c790dab41e84cc4b2",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }

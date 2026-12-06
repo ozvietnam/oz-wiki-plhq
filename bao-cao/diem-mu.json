@@ -1,7 +1,52 @@
 {
   "ngay": "2026-12-06",
-  "tong": 3076,
+  "tong": 3090,
   "diem": [
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 78/2014/TT-BTC",
+      "muc_tieu": "78/2014/TT-BTC",
+      "viec": "Tạo registry/van-ban/ cho 78/2014/TT-BTC (được nhắc bởi 25/2018/TT-BTC (sua_doi)). Dùng: node tools/them-van-ban.mjs \"78/2014/TT-BTC\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 111/2013/TT-BTC",
+      "muc_tieu": "111/2013/TT-BTC",
+      "viec": "Tạo registry/van-ban/ cho 111/2013/TT-BTC (được nhắc bởi 25/2018/TT-BTC (sua_doi)). Dùng: node tools/them-van-ban.mjs \"111/2013/TT-BTC\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 146/2017/NĐ-CP",
+      "muc_tieu": "146/2017/NĐ-CP",
+      "viec": "Tạo registry/van-ban/ cho 146/2017/NĐ-CP (được nhắc bởi 25/2018/TT-BTC (huong_dan)). Dùng: node tools/them-van-ban.mjs \"146/2017/NĐ-CP\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 72/2014/TT-BTC",
+      "muc_tieu": "72/2014/TT-BTC",
+      "viec": "Tạo registry/van-ban/ cho 72/2014/TT-BTC (được nhắc bởi 84/2026/TT-BTC (thay_the)). Dùng: node tools/them-van-ban.mjs \"72/2014/TT-BTC\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 92/2019/TT-BTC",
+      "muc_tieu": "92/2019/TT-BTC",
+      "viec": "Tạo registry/van-ban/ cho 92/2019/TT-BTC (được nhắc bởi 84/2026/TT-BTC (thay_the)). Dùng: node tools/them-van-ban.mjs \"92/2019/TT-BTC\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
       "muc": "Thấp",
@@ -4725,6 +4770,24 @@
       "muc_tieu": "1764/TB-TCHQ/2020",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "KHONG_NGUON_A",
+      "muc": "Thấp",
+      "tieuDe": "17640/CHQ-GSQL: chưa có nguồn chính thống",
+      "muc_tieu": "17640/CHQ-GSQL",
+      "viec": "Tìm trang văn bản trên congbao.chinhphu.vn / vanban.chinhphu.vn / vbpl.vn, thêm vào nguon, ghi truy_cap.",
+      "luong": "truy-vet-nguon",
+      "trongSo": 0
+    },
+    {
+      "ma": "HIEU_LUC_CHUA_DOI_CHIEU",
+      "muc": "Thấp",
+      "tieuDe": "17640/CHQ-GSQL: tình trạng \"CON_HIEU_LUC\" chưa đối chiếu nguồn A",
+      "muc_tieu": "17640/CHQ-GSQL",
+      "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
+      "luong": "hieu-luc",
       "trongSo": 0
     },
     {
@@ -25538,9 +25601,54 @@
     {
       "ma": "WIKI_NHAC_CHUA_DANG_KY",
       "muc": "Vừa",
+      "tieuDe": "Wiki nhắc 23/2023/TT-BKHCN nhưng sổ chưa có",
+      "muc_tieu": "23/2023/TT-BKHCN",
+      "viec": "Thêm vào sổ (wiki/sources/17640-chq-gsql-2026.md).",
+      "luong": "lien-ket-cheo",
+      "trongSo": 0
+    },
+    {
+      "ma": "WIKI_NHAC_CHUA_DANG_KY",
+      "muc": "Vừa",
+      "tieuDe": "Wiki nhắc 519/QĐ-BKHCN nhưng sổ chưa có",
+      "muc_tieu": "519/QĐ-BKHCN",
+      "viec": "Thêm vào sổ (wiki/sources/17640-chq-gsql-2026.md).",
+      "luong": "lien-ket-cheo",
+      "trongSo": 0
+    },
+    {
+      "ma": "WIKI_NHAC_CHUA_DANG_KY",
+      "muc": "Vừa",
       "tieuDe": "Wiki nhắc 13/2018/TT-BCT nhưng sổ chưa có",
       "muc_tieu": "13/2018/TT-BCT",
       "viec": "Thêm vào sổ (wiki/sources/23-2024-tt-bct.md).",
+      "luong": "lien-ket-cheo",
+      "trongSo": 0
+    },
+    {
+      "ma": "WIKI_NHAC_CHUA_DANG_KY",
+      "muc": "Vừa",
+      "tieuDe": "Wiki nhắc 146/2017/NĐ-CP nhưng sổ chưa có",
+      "muc_tieu": "146/2017/NĐ-CP",
+      "viec": "Thêm vào sổ (wiki/sources/25-2018-tt-btc.md).",
+      "luong": "lien-ket-cheo",
+      "trongSo": 0
+    },
+    {
+      "ma": "WIKI_NHAC_CHUA_DANG_KY",
+      "muc": "Vừa",
+      "tieuDe": "Wiki nhắc 78/2014/TT-BTC nhưng sổ chưa có",
+      "muc_tieu": "78/2014/TT-BTC",
+      "viec": "Thêm vào sổ (wiki/sources/25-2018-tt-btc.md).",
+      "luong": "lien-ket-cheo",
+      "trongSo": 0
+    },
+    {
+      "ma": "WIKI_NHAC_CHUA_DANG_KY",
+      "muc": "Vừa",
+      "tieuDe": "Wiki nhắc 111/2013/TT-BTC nhưng sổ chưa có",
+      "muc_tieu": "111/2013/TT-BTC",
+      "viec": "Thêm vào sổ (wiki/sources/25-2018-tt-btc.md).",
       "luong": "lien-ket-cheo",
       "trongSo": 0
     },
@@ -25667,6 +25775,24 @@
       "tieuDe": "Wiki nhắc 116/2017/NĐ-CP nhưng sổ chưa có",
       "muc_tieu": "116/2017/NĐ-CP",
       "viec": "Thêm vào sổ (wiki/sources/60-2023-nd-cp.md).",
+      "luong": "lien-ket-cheo",
+      "trongSo": 0
+    },
+    {
+      "ma": "WIKI_NHAC_CHUA_DANG_KY",
+      "muc": "Vừa",
+      "tieuDe": "Wiki nhắc 72/2014/TT-BTC nhưng sổ chưa có",
+      "muc_tieu": "72/2014/TT-BTC",
+      "viec": "Thêm vào sổ (wiki/sources/84-2026-tt-btc.md).",
+      "luong": "lien-ket-cheo",
+      "trongSo": 0
+    },
+    {
+      "ma": "WIKI_NHAC_CHUA_DANG_KY",
+      "muc": "Vừa",
+      "tieuDe": "Wiki nhắc 92/2019/TT-BTC nhưng sổ chưa có",
+      "muc_tieu": "92/2019/TT-BTC",
+      "viec": "Thêm vào sổ (wiki/sources/84-2026-tt-btc.md).",
       "luong": "lien-ket-cheo",
       "trongSo": 0
     },

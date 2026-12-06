@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-06).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 783,
+ "tong": 787,
  "trang": [
   {
    "slug": "dong-bo-quan-diem-phan-loai",
@@ -9968,6 +9968,85 @@
      ],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2015-tt-bct-17531.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "07-2021-tt-btc",
+   "duong_dan": "wiki/sources/07-2021-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "07/2021/TT-BTC — Thời điểm nộp chứng từ chứng nhận xuất xứ hàng hóa nhập khẩu trong Hiệp định EVFTA (đã hết hiệu lực)",
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "evfta",
+    "xuat-xu-hang-hoa",
+    "c-o",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 5,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "07/2021/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2021-03-11",
+     "het_hieu_luc_tu": "2023-07-15",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "33/2023/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2021/02/07-btc.signed.pdf"
+    },
+    {
+     "so_hieu": "33/2023/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-07-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=208028&pageid=27160"
+    },
+    {
+     "so_hieu": "38/2018/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2018-06-05",
+     "het_hieu_luc_tu": "2023-07-15",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "33/2023/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2018-tt-btc-26758.htm"
+    },
+    {
+     "so_hieu": "62/2019/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2019-10-21",
+     "het_hieu_luc_tu": "2023-07-15",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "33/2023/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=197976"
+    },
+    {
+     "so_hieu": "111/2020/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-09-18",
+     "het_hieu_luc_tu": "2022-12-30",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "116/2022/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-111-2020-nd-cp-32112.htm"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -24961,6 +25040,48 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "17640-chq-gsql-2026",
+   "duong_dan": "wiki/sources/17640-chq-gsql-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "17640/CHQ-GSQL — Công tác giám định đối với hàng hóa XNK, quá cảnh có dấu hiệu hàng giả, xâm phạm quyền SHTT",
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "tags": [
+    "cong-van",
+    "chq",
+    "shtt",
+    "hang-gia",
+    "giam-dinh",
+    "nguon-b",
+    "con-hieu-luc"
+   ],
+   "confidence": "medium",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "65/2023/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-08-23",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=208550"
+    },
+    {
+     "so_hieu": "06/2024/TT-BKHCN",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-11-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=211484"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "178-2011-tt-btc",
    "duong_dan": "wiki/sources/178-2011-tt-btc.md",
    "loai_trang": "sources",
@@ -30725,6 +30846,80 @@
       "11/2024/TT-BTTTT"
      ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-05-2016-tt-btttt-19218.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "25-2018-tt-btc",
+   "duong_dan": "wiki/sources/25-2018-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "25/2018/TT-BTC — Hướng dẫn NĐ 146/2017/NĐ-CP và sửa đổi TT 78/2014/TT-BTC (TNDN), TT 111/2013/TT-BTC (TNCN)",
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "thue-gtgt",
+    "hoan-thue",
+    "thue-tndn",
+    "thue-tncn",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "so_chunks": 5,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "25/2018/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2018-05-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2018/3/26235/21977-1-2018499-50025-2018-tt-btc.pdf"
+    },
+    {
+     "so_hieu": "219/2013/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2014-01-01",
+     "het_hieu_luc_tu": "2025-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "69/2025/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=172570"
+    },
+    {
+     "so_hieu": "69/2025/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": false,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/69-btc.signed.pdf"
+    },
+    {
+     "so_hieu": "48/2024/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat48.pdf"
+    },
+    {
+     "so_hieu": "181/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-181-2025-nd-cp-45379.htm"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -49668,6 +49863,78 @@
       "4814/QĐ-BCA"
      ],
      "nguon_a": "https://vanban.bocongan.gov.vn/co-so-du-lieu-van-ban/bai-bo-quyet-dinh-so-8378-qd-bca-ngay-14-thang-10-nam-2025-cua-bo-truong-bo-cong-an-ban-hanh-danh-muc-san-pham-hang-hoa-co-kha-nang-gay-mat-an-toan-thuoc-trach-nhiem-quan-ly-cua-bo-cong-an-1785912640"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "84-2026-tt-btc",
+   "duong_dan": "wiki/sources/84-2026-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "84/2026/TT-BTC — Hoàn thuế GTGT đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mang theo khi xuất cảnh",
+   "created": "2026-12-06",
+   "updated": "2026-12-06",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "hoan-thue-gtgt",
+    "nguoi-nuoc-ngoai",
+    "xuat-canh",
+    "hai-quan",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 5,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "84/2026/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/84-btc.signed.pdf"
+    },
+    {
+     "so_hieu": "252/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=105036&cid=1294"
+    },
+    {
+     "so_hieu": "181/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-181-2025-nd-cp-45379.htm"
+    },
+    {
+     "so_hieu": "108/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=216541"
+    },
+    {
+     "so_hieu": "48/2024/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat48.pdf"
     }
    ],
    "canh_bao_hieu_luc": false
