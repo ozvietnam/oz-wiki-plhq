@@ -22,6 +22,10 @@ import {
   truyVanHammingBit768,
 } from '../lib/adapters/embed-bit768-adapter.mjs';
 import { ocrPdf } from '../ocr-raw.mjs';
+import {
+  TEMPORAL_SQLITE_SCHEMA,
+  taoKhoLuongThoiGianSqlite,
+} from '../lib/adapters/temporal-sqlite-adapter.mjs';
 
 let pass = 0;
 let fail = 0;
@@ -245,6 +249,70 @@ const allHaveNoiDau = radarItems.every((it) => typeof it.noiDau === 'string' && 
 const noForbiddenLicenseInActive = radarItems.every((it) => !/\b(?:AGPL|GPL-3|CC-BY-NC)\b/i.test(`${it.dangDung || ''} ${it.dangThu || ''}`));
 check('7. docs/tech-radar.json đủ 3 mũi công nghệ, mọi adapterFile tồn tại thật trên đĩa, đủ noiDau + hạn 30/60/90 ngày & sạch giấy phép',
   radarItems.length === 3 && allAdaptersExist && allHaveNoiDau && noForbiddenLicenseInActive);
+
+// 8. Kiểm đầu nối lưỡng thời gian `node:sqlite` + `tax_policy_cliffs` mốc 31/12/2026 -> 01/01/2027 (ORD-03)
+const temporalAdapterPath = join(ROOT, 'tools', 'lib', 'adapters', 'temporal-sqlite-adapter.mjs');
+const temporalSrc = readFileSync(temporalAdapterPath, 'utf8');
+const temporalLines = temporalSrc.trimEnd().split('\n').length;
+check(`8a. Đầu nối temporal-sqlite-adapter.mjs mỏng gọn <= 130 dòng (thực đo: ${temporalLines}) & 0 IP nội bộ cứng`,
+  temporalLines <= 130 && !rePrivateIp.test(temporalSrc));
+
+const sqliteStore = await taoKhoLuongThoiGianSqlite();
+try {
+  sqliteStore.ghiNut({
+    nodeVersionId: '174/2025/ND-CP:d1:v1',
+    logicalNodeId: 'VAT_RATE_REDUCTION',
+    docId: '174/2025/NĐ-CP',
+    noiDung: 'Giảm 2% thuế suất thuế GTGT đến hết ngày 31/12/2026.',
+    validFrom: '2025-07-01',
+    hetHieuLucTu: '2026-12-31',
+  });
+  sqliteStore.ghiNut({
+    nodeVersionId: '18/2016/QD-TTg:d1:v1',
+    logicalNodeId: 'USED_IT_IMPORT_BAN',
+    docId: '18/2016/QĐ-TTg',
+    noiDung: 'Cho phe\u0301p nha\u0323p kha\u0309u ha\u0300ng CNTT đa\u0303 qua su\u031b\u0309 du\u0323ng.',
+    validFrom: '2016-07-01',
+    hetHieuLucTu: '2026-01-08',
+  });
+  const q2026Dec31 = sqliteStore.truyVanTaiNgay('2026-12-31');
+  const q2027Jan01 = sqliteStore.truyVanTaiNgay('2027-01-01');
+  const q2026Jan07 = sqliteStore.truyVanTaiNgay('2026-01-07');
+  const cliffJan01 = sqliteStore.kiemCanhBaoCliffTaiNgay('174/2025/NĐ-CP', '2027-01-01');
+  check('8b. Lọc lưỡng thời gian khóa mốc tax_policy_cliffs 31/12/2026 -> 01/01/2027 và bãi bỏ 18/2016 từ 08/01/2026',
+    sqliteStore.schema === TEMPORAL_SQLITE_SCHEMA
+    && q2026Dec31.some((r) => r.doc_id === '174/2025/NĐ-CP' && r.revert_date === '2027-01-01')
+    && q2027Jan01.every((r) => r.doc_id !== '174/2025/NĐ-CP')
+    && cliffJan01?.da_qua_moc_cliff === true
+    && q2026Jan07.some((r) => r.doc_id === '18/2016/QĐ-TTg' && r.noi_dung_nfc === r.noi_dung_nfc.normalize('NFC'))
+    && q2026Dec31.every((r) => r.doc_id !== '18/2016/QĐ-TTg'));
+
+  sqliteStore.dongPhienBanNut('174/2025/ND-CP:d1:v1', '2026-12-06T11:00:00Z');
+  sqliteStore.ghiNut({
+    nodeVersionId: '174/2025/ND-CP:d1:v2',
+    logicalNodeId: 'VAT_RATE_REDUCTION',
+    docId: '174/2025/NĐ-CP',
+    noiDung: 'Phiên bản v2: đồng bộ rà soát không gia hạn sau 31/12/2026.',
+    validFrom: '2025-07-01',
+    hetHieuLucTu: '2026-12-31',
+    partialState: 'AMENDED_VERSION',
+    txStart: '2026-12-06T11:00:00Z',
+  });
+  sqliteStore.ghiCanh({
+    edgeId: '02-2026-qd-ttg:bai-bo:18-2016',
+    sourceDocId: '02/2026/QĐ-TTg',
+    targetLogicalId: 'USED_IT_IMPORT_BAN',
+    relationType: 'BAI_BO_TOAN_BO',
+    validFrom: '2026-01-08',
+  });
+  const qSauDongTx = sqliteStore.truyVanTaiNgay('2026-12-31').filter((r) => r.logical_node_id === 'VAT_RATE_REDUCTION');
+  check('8c. dongPhienBanNut bảo toàn lịch sử 2 phiên bản trong SQLite nhưng chỉ trả về bản mới trên truyVanTaiNgay',
+    sqliteStore.demPhienBanLichSu('VAT_RATE_REDUCTION') === 2
+    && qSauDongTx.length === 1
+    && qSauDongTx[0].node_version_id === '174/2025/ND-CP:d1:v2');
+} finally {
+  sqliteStore.close();
+}
 
 console.log(`\nKết quả test-radar-adapters: PASS=${pass}, FAIL=${fail}`);
 if (fail > 0) process.exit(1);
