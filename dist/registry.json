@@ -1,9 +1,9 @@
 {
-  "phien_ban": "2026-12-05",
+  "phien_ban": "2026-12-06",
   "luoc_do_phien_ban": "1.7.0",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
-  "tong": 3416,
+  "tong": 3417,
   "van_ban": [
     {
       "id": "vb:01-2009-tt-bkhcn",
@@ -19028,6 +19028,50 @@
       "ghi_chu": "Luật Quy hoạch năm 2025 (hiệu lực từ 01-03-2026). Được dẫn chiếu trong VBHN 76-VBHN/VPQH hợp nhất Luật Dược (sửa đổi nội dung liên quan quy hoạch).",
       "slug": "112-2025-qh15",
       "van": "e15b071fb9b588cfad4f22f8456dba1c55b41acc5643cd4f8c62406a8a521e20",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:1121-qd-bnn-khcn-2008",
+      "so_hieu": "1121/QĐ-BNN-KHCN",
+      "loai": "QUYET_DINH",
+      "ten": "Ban hành Quy trình thực hành sản xuất nông nghiệp tốt cho chè búp tươi an toàn tại Việt Nam (VietGAP)",
+      "co_quan": "BNNPTNT",
+      "ngay_ban_hanh": "2008-04-14",
+      "hieu_luc_tu": "2008-04-14",
+      "het_hieu_luc_tu": "2018-08-06",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bnnmt"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-1121-qd-bnn-khcn-26826.htm",
+          "truy_cap": "2026-12-06"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2018-tt-bnnptnt-26826.htm",
+          "truy_cap": "2026-12-06"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/08/06-bnnptnt.signed.pdf",
+          "truy_cap": "2026-12-06"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=194563",
+          "truy_cap": "2026-12-06"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu Điều 3 khoản 2 Thông tư 06/2018/TT-BNNPTNT ngày 21/06/2018 của Bộ Nông nghiệp và Phát triển nông thôn (bãi bỏ Quyết định số 1121/QĐ-BNN-KHCN ngày 14/04/2008 về VietGAP chè búp tươi) trên Công báo Chính phủ (docid/slug 26826) và vanban.chinhphu.vn (docid=194563), kèm PDF ký số datafiles tháng 08/2018.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-06",
+        "boi": "tho-cursor-01@ozvietnam"
+      },
+      "ghi_chu": "Quyết định số 1121/QĐ-BNN-KHCN ngày 14/04/2008 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành Quy trình thực hành sản xuất nông nghiệp tốt cho chè búp tươi an toàn tại Việt Nam (VietGAP). Đã hết hiệu lực toàn bộ từ ngày 06/08/2018; bị bãi bỏ bởi khoản 2 Điều 3 Thông tư 06/2018/TT-BNNPTNT ngày 21/06/2018 của Bộ Nông nghiệp và Phát triển nông thôn (nguồn A: https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2018-tt-bnnptnt-26826.htm).\n",
+      "slug": "1121-qd-bnn-khcn-2008",
+      "van": "0b0c3942e56ee75d8437b90d367bf80bd2ca56a2e14f4436f898cefcf4e2c39a",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },

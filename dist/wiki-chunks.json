@@ -1,11 +1,11 @@
 {
- "phien_ban": "2026-12-05",
+ "phien_ban": "2026-12-06",
  "luoc_do_phien_ban": "1.7.0",
  "lop_du_lieu": "BO_TRO",
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
- "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-05).",
+ "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-06).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 6757,
+ "tong": 6762,
  "chunks": [
   {
    "chunk_id": "dong-bo-quan-diem-phan-loai#1",
@@ -33742,6 +33742,16 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=194563"
+    },
+    {
+     "so_hieu": "1121/QĐ-BNN-KHCN",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2008-04-14",
+     "het_hieu_luc_tu": "2018-08-06",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-1121-qd-bnn-khcn-26826.htm"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -58731,6 +58741,191 @@
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "1121-qd-bnn-khcn-2008#1",
+   "slug": "1121-qd-bnn-khcn-2008",
+   "duong_dan": "wiki/sources/1121-qd-bnn-khcn-2008.md",
+   "loai_trang": "sources",
+   "tieu_de": "QĐ 1121/QĐ-BNN-KHCN — Quy trình VietGAP chè búp tươi (ĐÃ HẾT HIỆU LỰC từ 06/08/2018)",
+   "muc": "",
+   "noi_dung": "# ⚠️ VĂN BẢN ĐÃ HẾT HIỆU LỰC TỪ NGÀY 06/08/2018\n\n> **Lưu ý hiệu lực:** **Quyết định 1121/QĐ-BNN-KHCN** **đã HẾT HIỆU LỰC toàn bộ kể từ ngày 06/08/2018** theo **Điều 3 khoản 2 [[sources/06-2018-tt-bnnptnt|Thông tư 06/2018/TT-BNNPTNT]]** ngày 21/06/2018 của Bộ Nông nghiệp và Phát triển nông thôn.",
+   "tags": [
+    "bnnptnt",
+    "vietgap",
+    "che",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "1121/QĐ-BNN-KHCN",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2008-04-14",
+     "het_hieu_luc_tu": "2018-08-06",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-1121-qd-bnn-khcn-26826.htm"
+    },
+    {
+     "so_hieu": "06/2018/TT-BNNPTNT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-08-06",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "68/2026/TT-BNNMT"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=194563"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "1121-qd-bnn-khcn-2008#2",
+   "slug": "1121-qd-bnn-khcn-2008",
+   "duong_dan": "wiki/sources/1121-qd-bnn-khcn-2008.md",
+   "loai_trang": "sources",
+   "tieu_de": "QĐ 1121/QĐ-BNN-KHCN — Quy trình VietGAP chè búp tươi (ĐÃ HẾT HIỆU LỰC từ 06/08/2018)",
+   "muc": "Summary",
+   "noi_dung": "**Quyết định 1121/QĐ-BNN-KHCN** do Bộ Nông nghiệp và Phát triển nông thôn ban hành ngày **14/04/2008**, ban hành *Quy trình thực hành sản xuất nông nghiệp tốt cho chè búp tươi an toàn tại Việt Nam (VietGAP)*.\n\nVăn bản hiện ở trạng thái **đã hết hiệu lực (`HET_HIEU_LUC`)** kể từ ngày **06/08/2018** theo quy định nguyên văn tại khoản 2 Điều 3 [[sources/06-2018-tt-bnnptnt|Thông tư 06/2018/TT-BNNPTNT]].",
+   "tags": [
+    "bnnptnt",
+    "vietgap",
+    "che",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "1121/QĐ-BNN-KHCN",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2008-04-14",
+     "het_hieu_luc_tu": "2018-08-06",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-1121-qd-bnn-khcn-26826.htm"
+    },
+    {
+     "so_hieu": "06/2018/TT-BNNPTNT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-08-06",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "68/2026/TT-BNNMT"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=194563"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "1121-qd-bnn-khcn-2008#3",
+   "slug": "1121-qd-bnn-khcn-2008",
+   "duong_dan": "wiki/sources/1121-qd-bnn-khcn-2008.md",
+   "loai_trang": "sources",
+   "tieu_de": "QĐ 1121/QĐ-BNN-KHCN — Quy trình VietGAP chè búp tươi (ĐÃ HẾT HIỆU LỰC từ 06/08/2018)",
+   "muc": "Tình trạng hiệu lực",
+   "noi_dung": "| Mốc | Sự kiện |\n|---|---|\n| **14/04/2008** | Bộ NN&PTNT ban hành **Quyết định 1121/QĐ-BNN-KHCN** |\n| **06/08/2018** | **Hết hiệu lực toàn bộ** theo khoản 2 Điều 3 [[sources/06-2018-tt-bnnptnt|Thông tư 06/2018/TT-BNNPTNT]] (ban hành ngày 21/06/2018) |\n| Hiện tại | **ĐÃ HẾT HIỆU LỰC** (`HET_HIEU_LUC`) — tham chiếu [[sources/06-2018-tt-bnnptnt]] |",
+   "tags": [
+    "bnnptnt",
+    "vietgap",
+    "che",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "1121/QĐ-BNN-KHCN",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2008-04-14",
+     "het_hieu_luc_tu": "2018-08-06",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-1121-qd-bnn-khcn-26826.htm"
+    },
+    {
+     "so_hieu": "06/2018/TT-BNNPTNT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-08-06",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "68/2026/TT-BNNMT"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=194563"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "1121-qd-bnn-khcn-2008#4",
+   "slug": "1121-qd-bnn-khcn-2008",
+   "duong_dan": "wiki/sources/1121-qd-bnn-khcn-2008.md",
+   "loai_trang": "sources",
+   "tieu_de": "QĐ 1121/QĐ-BNN-KHCN — Quy trình VietGAP chè búp tươi (ĐÃ HẾT HIỆU LỰC từ 06/08/2018)",
+   "muc": "Phạm vi điều chỉnh lịch sử",
+   "noi_dung": "- Ban hành quy trình VietGAP cho chè búp tươi an toàn tại Việt Nam giai đoạn trước năm 2018.\n- Bị bãi bỏ toàn bộ từ ngày **06/08/2018** theo khoản 2 Điều 3 [[sources/06-2018-tt-bnnptnt|Thông tư 06/2018/TT-BNNPTNT]].",
+   "tags": [
+    "bnnptnt",
+    "vietgap",
+    "che",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "06/2018/TT-BNNPTNT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-08-06",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "68/2026/TT-BNNMT"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=194563"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "1121-qd-bnn-khcn-2008#5",
+   "slug": "1121-qd-bnn-khcn-2008",
+   "duong_dan": "wiki/sources/1121-qd-bnn-khcn-2008.md",
+   "loai_trang": "sources",
+   "tieu_de": "QĐ 1121/QĐ-BNN-KHCN — Quy trình VietGAP chè búp tươi (ĐÃ HẾT HIỆU LỰC từ 06/08/2018)",
+   "muc": "Quan hệ và văn bản thay thế",
+   "noi_dung": "- **Bị chấm dứt hiệu lực / thay thế bởi:** Khoản 2 Điều 3 [[sources/06-2018-tt-bnnptnt|Thông tư 06/2018/TT-BNNPTNT]] (từ ngày 06/08/2018).",
+   "tags": [
+    "bnnptnt",
+    "vietgap",
+    "che",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "06/2018/TT-BNNPTNT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-08-06",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "68/2026/TT-BNNMT"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=194563"
+    }
+   ],
    "canh_bao_hieu_luc": false
   },
   {
