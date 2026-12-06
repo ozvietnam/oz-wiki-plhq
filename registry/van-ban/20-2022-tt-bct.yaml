@@ -1,0 +1,55 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 20/2022/TT-BCT
+so_hieu_khac:
+  - QCVN 12-7:2022/BCT
+loai: THONG_TU
+ten: Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - dây nổ thường
+co_quan: BCT
+ngay_ban_hanh: '2022-10-31'
+hieu_luc_tu: '2023-07-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bct
+quan_he:
+  huong_dan:
+    - 68/2006/QH11
+    - 05/2007/QH12
+    - 14/2017/QH14
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=206868
+    truy_cap: '2026-12-06'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2022/10/38178/42324-1-2022853-85420-2022-tt-bct.pdf
+    truy_cap: '2026-12-06'
+toan_van: raw/download/congbaocdn.chinhphu.vn/20-2022-tt-bct.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu vanban.chinhphu.vn (docid=206868) và toàn văn PDF Công báo số 853+854 ngày 20-11-2022 (raw/download/congbaocdn.chinhphu.vn/20-2022-tt-bct.pdf, 19 trang lớp chữ, SHA-256 0682e29e912c8f8533e847407c3e90a5393c3f503c281d5f555cf2e438d89912, Thứ trưởng Nguyễn Sinh Nhật Tân ký ngày 31-10-2022): Điều 1 ban hành QCVN 12-7:2022/BCT về an toàn sản phẩm vật liệu nổ công nghiệp - dây nổ thường (áp dụng đối với dây nổ thường mã HS 3603.20.00 theo Mục 1 Quy chuẩn); Điều 2 quy định hiệu lực từ ngày 01-07-2023; đối chiếu Công báo và Cổng TTĐT Chính phủ chưa có văn bản thay thế hay bãi bỏ, hiện đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-06'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - dây nổ thường. Ký hiệu: QCVN 12 - 7:2022/BCT.'
+      trang_pdf: 1
+      sha256_pdf: 0682e29e912c8f8533e847407c3e90a5393c3f503c281d5f555cf2e438d89912
+    - dieu: 2
+      noi_dung: Điều 2. Hiệu lực thi hành Thông tư này có hiệu lực từ ngày 01 tháng 7 năm 2023.
+      trang_pdf: 2
+      sha256_pdf: 0682e29e912c8f8533e847407c3e90a5393c3f503c281d5f555cf2e438d89912
+    - dieu: 3
+      noi_dung: 'Điều 3. Tổ chức thực hiện Chánh Văn phòng Bộ, Cục trưởng các Cục: Kỹ thuật an toàn và Môi trường công nghiệp, Hóa chất; Vụ trưởng Vụ Khoa học và Công nghệ; Giám đốc Sở Công Thương các tỉnh, thành phố trực thuộc Trung ương; Thủ trưởng các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./.'
+      trang_pdf: 2
+      sha256_pdf: 0682e29e912c8f8533e847407c3e90a5393c3f503c281d5f555cf2e438d89912
+    - dieu: 1
+      noi_dung: '1. Phạm vi điều chỉnh Quy chuẩn kỹ thuật này quy định chỉ tiêu kỹ thuật, phương pháp thử và quy định quản lý đối với dây nổ thường có mã HS 3603.20.00.'
+      trang_pdf: 5
+      sha256_pdf: 0682e29e912c8f8533e847407c3e90a5393c3f503c281d5f555cf2e438d89912
+    - dieu: 8
+      noi_dung: '8.1. Dây nổ thường phải công bố hợp quy phù hợp quy định kỹ thuật tại Điều 5 của Quy chuẩn kỹ thuật này, gắn dấu hợp quy (dấu CR) và ghi nhãn hàng hóa trước khi lưu thông trên thị trường.'
+      trang_pdf: 16
+      sha256_pdf: 0682e29e912c8f8533e847407c3e90a5393c3f503c281d5f555cf2e438d89912
+    - dieu: 12
+      noi_dung: '12.1. Quy chuẩn kỹ thuật này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2023.'
+      trang_pdf: 18
+      sha256_pdf: 0682e29e912c8f8533e847407c3e90a5393c3f503c281d5f555cf2e438d89912
+ghi_chu: 'Nạp theo nhu cầu tra cứu (#954). Ban hành QCVN 12-7:2022/BCT về an toàn sản phẩm vật liệu nổ công nghiệp - dây nổ thường (mã HS 3603.20.00); dây nổ thường nhập khẩu phải chứng nhận hợp quy theo phương thức 5 hoặc 7 và kiểm tra nhà nước về chất lượng theo TT 36/2019/TT-BCT.'

@@ -61,9 +61,10 @@ tags:
   - Formaldehyde ≤ 15 mg/kg (melamine)
 
 ### QCVN áp dụng
-- **QCVN 12-1:2011/BYT** (chất dẻo)
-- **QCVN 12-2:2011/BYT** (kim loại)
-- **QCVN 12-3:2011/BYT** (gốm, sứ, thủy tinh)
+- **QCVN 12-1:2011/BYT** (nhựa tổng hợp)
+- **QCVN 12-2:2011/BYT** (cao su)
+- [[sources/qcvn-12-3-2011-byt]] (**QCVN 12-3:2011/BYT** — kim loại)
+- [[sources/qcvn-12-4-2015-byt]] (**QCVN 12-4:2015/BYT** — thủy tinh, gốm, sứ và tráng men)
 
 ## Thủ tục NK
 
@@ -80,7 +81,9 @@ tags:
 ## Key sources
 
 - [[sources/15-2024-tt-byt]] — VB chính
-- **QCVN 12-1, 12-2, 12-3:2011/BYT**
+- [[sources/34-2011-tt-byt]] — Ban hành QCVN 12-1, 12-2, 12-3:2011/BYT
+- [[sources/qcvn-12-3-2011-byt]] — Bao bì, dụng cụ bằng kim loại
+- [[sources/qcvn-12-4-2015-byt]] — Bao bì, dụng cụ thủy tinh, gốm, sứ và tráng men
 
 ## Related concepts
 

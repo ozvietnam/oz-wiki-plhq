@@ -1,0 +1,82 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 06/2022/NĐ-CP
+loai: NGHI_DINH
+ten: Quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn
+co_quan: CP
+ngay_ban_hanh: '2022-01-07'
+hieu_luc_tu: '2022-01-07'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - quan-ly-ngoai-thuong/giay-phep
+  - kiem-tra-chuyen-nganh/bnnmt
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=205039
+    truy_cap: '2026-12-06'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2022/1/36560/39440-1-2022131-13206-2022-nd-cp.pdf
+    truy_cap: '2026-12-06'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=213875
+    truy_cap: '2026-12-06'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/6/45046/56700-1-2025769-770119-2025-nd-cp.pdf
+    truy_cap: '2026-12-06'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=217277
+    truy_cap: '2026-12-06'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220100
+    truy_cap: '2026-12-06'
+toan_van: raw/download/congbaocdn.chinhphu.vn/06-2022-nd-cp.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu vanban.chinhphu.vn (docid=205039) và toàn văn PDF Công báo số 131+132 ngày 23-01-2022 (raw/download/congbaocdn.chinhphu.vn/06-2022-nd-cp.pdf, 96 trang lớp chữ, SHA-256 29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4, Phó Thủ tướng Lê Văn Thành ký ngày 07-01-2022): có hiệu lực từ ngày 07-01-2022 (Điều 34); quy định chi tiết Điều 91, 92, 139 Luật Bảo vệ môi trường 2020 về giảm nhẹ phát thải khí nhà kính, bảo vệ tầng ô-dôn (Điều 22–28 về lộ trình loại trừ ODS/HCFC và HFC, cấm XNK chất/thiết bị chứa CFC, Halon, CTC, HBFC, HCFC-141b, đăng ký sử dụng và hạn ngạch sản xuất/nhập khẩu HCFC, HFC trừ lùi qua Một cửa quốc gia) và thị trường các-bon. Đã đối chiếu Nghị định 119/2025/NĐ-CP ngày 09-06-2025 (hiệu lực từ 01-08-2025, docid=213875, Công báo 769+770 ngày 23-06-2025) sửa đổi, bổ sung nhiều điều của 06/2022/NĐ-CP (trong đó sửa Điều 22, 24, 25, 26, 29, 33 về loại trừ hoàn toàn HCFC từ 01-01-2040, chỉ NK Methyl bromide để khử trùng và kiểm dịch hàng hóa, bổ sung Danh mục số 01 Phụ lục VI cấm SX/NK kèm miễn trừ, sửa ngưỡng đăng ký thiết bị từ 26,5 kW/40 kW trở lên, cập nhật cơ chế kiểm soát hạn ngạch hải quan và vai trò Bộ NN&MT phối hợp Bộ Công Thương), cùng các sửa đổi tiếp theo tại 83/2026/NĐ-CP, 112/2026/NĐ-CP và 396/2026/NĐ-CP (sửa Điều 18, 20, 20a thị trường các-bon). Hiện còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-06'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh Nghị định này quy định chi tiết một số điều của Luật Bảo vệ môi trường, bao gồm Điều 91 về giảm nhẹ phát thải khí nhà kính, Điều 92 về bảo vệ tầng ô-dôn, Điều 139 về tổ chức và phát triển thị trường các-bon.
+      trang_pdf: 1
+      sha256_pdf: 29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4
+    - dieu: 22
+      khoan: 2
+      noi_dung: '2. Lộ trình quản lý, loại trừ các chất HCFC theo giai đoạn như sau: a) Giai đoạn từ ngày 01 tháng 01 năm 2022 đến hết ngày 31 tháng 12 năm 2024: tổng lượng tiêu thụ quốc gia không vượt 65% mức tiêu thụ cơ sở; b) Giai đoạn từ ngày 01 tháng 01 năm 2025 đến hết ngày 31 tháng 12 năm 2029: tổng lượng tiêu thụ quốc gia không vượt 32,5% mức tiêu thụ cơ sở; c) Giai đoạn từ ngày 01 tháng 01 năm 2030 đến hết ngày 31 tháng 12 năm 2039: tổng lượng tiêu thụ quốc gia trung bình hằng năm không vượt 2,5% mức tiêu thụ cơ sở; d) Từ ngày 01 tháng 01 năm 2040: cấm nhập khẩu và xuất khẩu các chất HCFC.'
+      trang_pdf: 23
+      sha256_pdf: 29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4
+    - dieu: 22
+      khoan: 4
+      noi_dung: 4. Chất Methyl bromide chỉ được nhập khẩu cho mục đích khử trùng và kiểm dịch hàng xuất khẩu.
+      trang_pdf: 23
+      sha256_pdf: 29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4
+    - dieu: 23
+      khoan: 1
+      noi_dung: 'Điều 23. Chất gây hiệu ứng nhà kính được kiểm soát và lộ trình quản lý, loại trừ chất gây hiệu ứng nhà kính được kiểm soát 1. Chất gây hiệu ứng nhà kính được kiểm soát là các chất Hydrofluorocarbon (sau đây gọi tắt là HFC).'
+      trang_pdf: 24
+      sha256_pdf: 29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4
+    - dieu: 24
+      khoan: 2
+      noi_dung: '2. Đối tượng quy định tại khoản 1 Điều này nộp về Bộ Tài nguyên và Môi trường 01 bộ hồ sơ đăng ký sử dụng các chất được kiểm soát (sau đây gọi là hồ sơ đăng ký) trước ngày 31 tháng 12 năm 2022, theo một trong các hình thức: nộp trực tiếp, trực tuyến hoặc gửi qua dịch vụ bưu chính.'
+      trang_pdf: 26
+      sha256_pdf: 29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4
+    - dieu: 25
+      khoan: 1
+      noi_dung: 'Điều 25. Yêu cầu về phân bổ, điều chỉnh, bổ sung hạn ngạch sản xuất, nhập khẩu các chất được kiểm soát 1. Hạn ngạch sản xuất, nhập khẩu áp dụng cho các chất được kiểm soát quy định tại điểm e khoản 1 Điều 22 và khoản 1 Điều 23 Nghị định này.'
+      trang_pdf: 27
+      sha256_pdf: 29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4
+    - dieu: 26
+      khoan: 5
+      noi_dung: '5. Quyết định phân bổ, điều chỉnh, bổ sung hạn ngạch nhập khẩu là cơ sở để Bộ Tài chính kiểm soát hoạt động xuất khẩu và nhập khẩu. Tổ chức nhập khẩu nộp cho cơ quan hải quan các giấy tờ sau khi thực hiện thủ tục nhập khẩu: a) Thông báo phân bổ, điều chỉnh, bổ sung hạn ngạch nhập khẩu các chất được kiểm soát của cơ quan quản lý chuyên ngành về biến đổi khí hậu: 01 bản chính; b) Các giấy tờ khác theo quy định pháp luật về hải quan. Khi hệ thống Cổng thông tin một cửa quốc gia được kết nối, việc theo dõi trừ lùi theo hạn ngạch được thực hiện thông qua Cổng thông tin một cửa quốc gia.'
+      trang_pdf: 29
+      sha256_pdf: 29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4
+    - dieu: 27
+      khoan: 1
+      noi_dung: 'Điều 27. Kế hoạch quốc gia về quản lý, loại trừ các chất làm suy giảm tầng ô-dôn, chất gây hiệu ứng nhà kính được kiểm soát 1. Kế hoạch quốc gia về quản lý, loại trừ các chất làm suy giảm tầng ô-dôn, chất gây hiệu ứng nhà kính được kiểm soát phải phù hợp với các cam kết quốc tế về bảo vệ tầng ô-dôn mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên; phù hợp với điều kiện thực hiện quản lý, loại trừ các chất làm suy giảm tầng ô-dôn, chất gây hiệu ứng nhà kính được kiểm soát ở Việt Nam.'
+      trang_pdf: 30
+      sha256_pdf: 29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4
+    - dieu: 28
+      khoan: 1
+      noi_dung: 'Điều 28. Thu gom, tái chế, tái sử dụng và xử lý các chất được kiểm soát 1. Tổ chức sản xuất, nhập khẩu thiết bị, sản phẩm có chứa hoặc sản xuất từ chất được kiểm soát; sở hữu thiết bị có chứa các chất được kiểm soát quy định tại điểm c và điểm d khoản 1 Điều 24 Nghị định này thực hiện việc thu gom, tái chế, tái sử dụng và xử lý các chất được kiểm soát theo nguyên tắc sau:'
+      trang_pdf: 30
+      sha256_pdf: 29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4
+    - dieu: 34
+      khoan: 1
+      noi_dung: 'Điều 34. Hiệu lực thi hành 1. Nghị định này có hiệu lực từ ngày 07 tháng 01 năm 2022.'
+      trang_pdf: 36
+      sha256_pdf: 29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4
+ghi_chu: 'Nạp theo nhu cầu tra cứu (#943). Quy định cốt lõi XNK (Điều 22–28): cấm SX/NK/TN-TX các chất Bromochloromethane, CTC, CFC, Halon, HBFC, Methyl chloroform, HCFC-141b và sản phẩm/thiết bị chứa các chất này; HCFC và HFC quản lý theo hạn ngạch SX/NK hằng năm, trừ lùi qua Một cửa quốc gia (từ 01-01-2024 chuyển giao quản lý giấy phép HFC từ TT 05/2020/TT-BCT sang 06/2022/NĐ-CP); Methyl bromide chỉ được NK cho mục đích khử trùng và kiểm dịch. ĐÃ SỬA ĐỔI, BỔ SUNG bởi NĐ 119/2025/NĐ-CP (09/06/2025, hiệu lực 01/08/2025: sửa Điều 22, 24, 25, 26, 29, 33, bổ sung Danh mục số 01 Phụ lục VI cấm SX/NK, đổi cơ quan quản lý sang Bộ NN&MT), và các NĐ 83/2026/NĐ-CP, 112/2026/NĐ-CP, 396/2026/NĐ-CP.'

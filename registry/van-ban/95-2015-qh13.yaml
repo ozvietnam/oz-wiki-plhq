@@ -1,0 +1,59 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 95/2015/QH13
+loai: LUAT
+ten: Bộ luật Hàng hải Việt Nam
+co_quan: QH
+ngay_ban_hanh: '2015-11-25'
+hieu_luc_tu: '2017-07-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - hai-quan/thu-tuc
+  - hai-quan/mot-cua
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=183192
+    truy_cap: '2026-12-06'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/01/95.signed.pdf
+    truy_cap: '2026-12-06'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/8/46009/58598-1-20251259-1260101-vbhn-vpqh.pdf
+    truy_cap: '2026-12-06'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/95-2015-qh13.pdf
+  - raw/ocr/95-2015-qh13.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu vanban.chinhphu.vn (docid=183192), toàn văn PDF ký số 125 trang (raw/download/datafiles.chinhphu.vn/95-2015-qh13.pdf, SHA-256 dcd0daf253c314c1ef6eb06a84756f3a2eaaf7e3cfca515be6314af78544b99a) và bản OCR 125 trang (raw/ocr/95-2015-qh13.ocr.txt): Quốc hội khóa XIII kỳ họp thứ 10 thông qua ngày 25-11-2015, có hiệu lực thi hành từ ngày 01-07-2017, thay thế Bộ luật Hàng hải Việt Nam năm 2005 (Điều 340). Đã đối chiếu VBHN 101/VBHN-VPQH ngày 26-08-2025 (Công báo 1259+1260): được sửa đổi, bổ sung bởi Luật số 35/2018/QH14 ngày 20-11-2018 (quy hoạch, hiệu lực 01-01-2019), Luật Giá số 16/2023/QH15 ngày 19-06-2023 (sửa khoản 2, 3 Điều 90 về giá dịch vụ tại cảng biển, hiệu lực 01-07-2024) và Luật số 81/2025/QH15 ngày 24-06-2025 (sửa đổi Luật Tổ chức TAND, hiệu lực 01-07-2025); đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-06'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      khoan: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh 1. Bộ luật này quy định về hoạt động hàng hải, bao gồm các quy định về tàu biển, thuyền viên, cảng biển, luồng hàng hải, cảng cạn, vận tải biển, an toàn hàng hải, an ninh hàng hải, bảo vệ môi trường, quản lý nhà nước về hàng hải và các hoạt động khác liên quan đến việc sử dụng tàu biển vào mục đích kinh tế, văn hóa, xã hội, thể thao, công vụ và nghiên cứu khoa học.'
+      trang_pdf: 1
+    - dieu: 7
+      khoan: 1
+      noi_dung: 'Điều 7. Chính sách của Nhà nước về phát triển hàng hải 1. Nhà nước có chính sách phát triển hàng hải phục vụ phát triển kinh tế biển và bảo vệ tổ quốc.'
+      trang_pdf: 4
+    - dieu: 73
+      khoan: 1
+      noi_dung: 'Điều 73. Cảng bien 1. Cảng biển là khu vực bao gồm vùng đất cảng và vùng nước cảng, được xây dựng kết cấu hạ tầng, lắp đặt trang thiết bị cho tàu thuyền đến, rời để bốc dỡ hàng hóa, đón trả hành khách và thực hiện dịch vụ khác. Cảng biển có một hoặc nhiều bến cảng. Bến cảng có một hoặc nhiều cầu cảng.'
+      trang_pdf: 34
+    - dieu: 90
+      khoan: 2
+      noi_dung: '2. Giá dịch vụ tại cảng biển bao gồm: a) Giá dịch vụ bốc dỡ container; giá dịch vụ hoa tiêu; giá sử dụng cầu, bến, phao neo; giá dịch vụ lai dắt; b) Giá dịch vụ khác tại cảng biển.'
+      trang_pdf: 40
+    - dieu: 145
+      khoan: 1
+      noi_dung: '1. Hợp đồng vận chuyển hàng hóa bằng đường biển là thỏa thuận được giao kết giữa người vận chuyển và người thuê vận chuyền, theo đó người vận chuyển thu giá dịch vụ vận chuyên do người thuê vận chuyển trả và dùng tàu biển dé vận chuyên hàng hóa từ cảng nhận hàng đến cảng trả hàng.'
+      trang_pdf: 62
+    - dieu: 148
+      khoan: 1
+      noi_dung: 'Điều 148. Chứng từ vận chuyển 1. Chứng từ vận chuyển bao gồm vận đơn, vận đơn suốt đường biên, giấy gửi hàng đường biển và chứng từ vận chuyển khác. Mẫu vận đơn, vận đơn suôt đường biên do doanh nghiệp phát hành và phải được gửi, lưu tại cơ quan quản lý nhà nước chuyên ngành hàng hải.'
+      trang_pdf: 63
+    - dieu: 340
+      noi_dung: 'Điều 340. Hiệu lực thi hành 1. Bộ luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2017. 2. Bộ luật hàng hải Việt Nam năm 2005 hết hiệu lực ké từ ngày Bộ luật này có hiệu lực thi hành.'
+      trang_pdf: 125
+    - dieu: 341
+      noi_dung: 'Điều 341. Quy định chỉ tiết Chính phủ, co quan có thẩm quyền quy định chi tiết các điều, khoản được giao trong Bộ luật.'
+      trang_pdf: 125
+ghi_chu: 'Nạp theo nhu cầu tra cứu (#970). Bộ luật Hàng hải Việt Nam 2015 (20 chương, 341 điều), nền tảng pháp lý về tàu biển, cảng biển, cảng cạn, vận chuyển hàng hóa bằng đường biển, vận đơn (Điều 148) và thủ tục tàu thuyền đến/rời cảng (Cơ chế một cửa quốc gia). Đã được sửa đổi, bổ sung bởi Luật 35/2018/QH14 (quy hoạch), Luật Giá 16/2023/QH15 (khoản 2, 3 Điều 90) và Luật 81/2025/QH15 (hợp nhất tại 101/VBHN-VPQH ngày 26-08-2025).'
