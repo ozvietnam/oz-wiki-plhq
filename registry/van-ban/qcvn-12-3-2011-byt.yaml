@@ -1,0 +1,61 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: QCVN 12-3:2011/BYT
+so_hieu_khac:
+  - QCVN 12-3/2011/BYT
+loai: TIEU_CHUAN
+ten: Quy chuẩn kỹ thuật quốc gia về vệ sinh an toàn đối với bao bì, dụng cụ bằng kim loại tiếp xúc trực tiếp với thực phẩm (ban hành kèm theo Thông tư số 34/2011/TT-BYT)
+co_quan: BYT
+ngay_ban_hanh: '2011-08-30'
+hieu_luc_tu: '2012-03-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/an-toan-thuc-pham
+  - kiem-tra-chuyen-nganh/byt
+nguon:
+  - url: https://vbpl.vn/van-ban/chi-tiet/thong-tu-so-34-2011-tt-byt-ban-hanh-cac-quy-chuan-ky-thuat-quoc-gia-ve-an-toan-ve-sinh-doi-voi-bao-bi-dung-cu-tiep-xuc-truc-tiep-voi-thuc-pham--50295
+    truy_cap: '2026-12-06'
+  - url: https://phapluat.gov.vn/legal-documents/50295
+    truy_cap: '2026-12-06'
+  - url: https://nifc.gov.vn/danh-muc-quy-chuan-ky-thuat-quoc-gia/qcvn-12-3-2011-byt-post230.html
+    truy_cap: '2026-12-06'
+  - url: https://nifc.gov.vn/ajax/research/downloadfile?filecode=3ad711c9-9b58-4906-82e6-6f0913ee36a8
+    truy_cap: '2026-12-06'
+toan_van:
+  - raw/download/nifc.gov.vn/qcvn-12-3-2011-byt.pdf
+  - raw/download/vbpl.vn/34-2011-tt-byt-body.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu CSDLQG vbpl.vn (ItemID=50295), phapluat.gov.vn/legal-documents/50295, toàn văn Thông tư 34/2011/TT-BYT (raw/download/vbpl.vn/34-2011-tt-byt-body.txt) và toàn văn PDF QCVN 12-3:2011/BYT 10 trang từ Viện Kiểm nghiệm ATVSTP Quốc gia - Bộ Y tế (raw/download/nifc.gov.vn/qcvn-12-3-2011-byt.pdf, SHA-256 aaeabc2c3d2c4c216506eccfdaaa71874cc6bd19c8d8b48559f186f9c6741622): ban hành ngày 30-08-2011 kèm Thông tư 34/2011/TT-BYT (Thứ trưởng Trịnh Quân Huấn ký), có hiệu lực từ ngày 01-03-2012 (Điều 2 Thông tư 34/2011/TT-BYT); quy định giới hạn thôi nhiễm Arsen (As), Cadimi (Cd), Chì (Pb), Phenol, Formaldehyd, Cặn khô, Epichlorohydrin, Vinylchlorid và yêu cầu công bố hợp quy đối với bao bì, dụng cụ bằng kim loại tiếp xúc trực tiếp với thực phẩm; đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-06'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Ban hành kèm theo Thông tư này các Quy chuẩn kỹ thuật quốc gia về an toàn vệ sinh đối với bao bì, dụng cụ tiếp xúc trực tiếp với thực phẩm: QCVN 12-1:2011/BYT - Quy chuẩn kỹ thuật quốc gia về an toàn vệ sinh đối với bao bì, dụng cụ tiếp xúc trực tiếp với thực phẩm bằng nhựa tổng hợp; QCVN 12-2:2011/BYT - Quy chuẩn kỹ thuật quốc gia về an toàn vệ sinh đối với bao bì, dụng cụ tiếp xúc trực tiếp với thực phẩm bằng cao su; QCVN 12-3:2011/BYT - Quy chuẩn kỹ thuật quốc gia về an toàn vệ sinh đối với bao bì, dụng cụ tiếp xúc trực tiếp với thực phẩm bằng kim loại.'
+      trang_pdf: 1
+      sha256_pdf: 1358fe5495a56534061970c28bac658ef7e542cbf5d5f49b96f1fa06d81cddde
+    - dieu: 2
+      noi_dung: Điều 2. Thông tư này có hiệu lực từ ngày 01 tháng 03 năm 2012
+      trang_pdf: 1
+      sha256_pdf: 1358fe5495a56534061970c28bac658ef7e542cbf5d5f49b96f1fa06d81cddde
+    - dieu: 3
+      noi_dung: Điều 3. Cục trưởng Cục An toàn vệ sinh thực phẩm, Thủ trưởng các đơn vị thuộc Bộ Y tế, các đơn vị trực thuộc Bộ Y tế; Giám đốc Sở Y tế các tỉnh, thành phố trực thuộc trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./.
+      trang_pdf: 1
+      sha256_pdf: 1358fe5495a56534061970c28bac658ef7e542cbf5d5f49b96f1fa06d81cddde
+    - dieu: 1
+      noi_dung: '1. Phạm vi điều chỉnh Quy chuẩn kỹ thuật quốc gia (sau đây gọi tắt là Quy chuẩn) này quy định các yêu cầu kỹ thuật và quản lý về vệ sinh an toàn đối với bao bì, dụng cụ bằng kim loại tiếp xúc trực tiếp với thực phẩm (sau đây gọi tắt là bao bì, dụng cụ kim loại).'
+      trang_pdf: 3
+      sha256_pdf: aaeabc2c3d2c4c216506eccfdaaa71874cc6bd19c8d8b48559f186f9c6741622
+    - dieu: 2
+      noi_dung: '2. Đối tượng áp dụng Quy chuẩn này áp dụng đối với: 2.1. Tổ chức, cá nhân nhập khẩu, sản xuất, buôn bán và sử dụng các sản phẩm bao bì, dụng cụ kim loại. 2.2. Cơ quan quản lý nhà nước và các tổ chức cá nhân có liên quan khác.'
+      trang_pdf: 3
+      sha256_pdf: aaeabc2c3d2c4c216506eccfdaaa71874cc6bd19c8d8b48559f186f9c6741622
+    - dieu: 4
+      noi_dung: '1.1 Các sản phẩm bao bì, dụng cụ kim loại nhập khẩu, sản xuất, buôn bán và sử dụng trong nước phải được công bố hợp quy phù hợp với các quy định tại Quy chuẩn này.'
+      trang_pdf: 4
+      sha256_pdf: aaeabc2c3d2c4c216506eccfdaaa71874cc6bd19c8d8b48559f186f9c6741622
+    - dieu: 5
+      noi_dung: '2. Tổ chức cá nhân chỉ được phép nhập khẩu, sản xuất, buôn bán và sử dụng các sản phẩm bao bì, dụng cụ kim loại sau khi hoàn tất đăng ký bản công bố hợp quy và bảo đảm chất lượng, vệ sinh an toàn phù hợp với các quy định của pháp luật.'
+      trang_pdf: 5
+      sha256_pdf: aaeabc2c3d2c4c216506eccfdaaa71874cc6bd19c8d8b48559f186f9c6741622
+ghi_chu: 'Nạp theo nhu cầu tra cứu (#939, #971). QCVN 12-3:2011/BYT quy định vệ sinh an toàn bao bì, dụng cụ bằng KIM LOẠI tiếp xúc trực tiếp với thực phẩm (ban hành kèm TT 34/2011/TT-BYT; phân biệt với QCVN 12-4:2015/BYT dành cho thủy tinh, gốm, sứ, tráng men). KHÔNG đưa 34/2011/TT-BYT vào so_hieu_khac vì đã có file 34-2011-tt-byt.yaml riêng.'
