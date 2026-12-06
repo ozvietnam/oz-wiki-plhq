@@ -1,0 +1,77 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 84/2026/TT-BTC
+loai: THONG_TU
+ten: Quy định về hoàn thuế giá trị gia tăng đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mua tại Việt Nam mang theo khi xuất cảnh
+co_quan: BTC
+ngay_ban_hanh: '2026-06-30'
+hieu_luc_tu: '2026-07-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - thue/mien-giam-hoan
+  - hai-quan/thu-tuc
+quan_he:
+  huong_dan:
+    - 252/2026/NĐ-CP
+    - 181/2025/NĐ-CP
+  thay_the:
+    - so_hieu: 72/2014/TT-BTC
+      tu_ngay: '2026-07-01'
+      can_cu: Khoản 1 Điều 16 Thông tư 84/2026/TT-BTC (trừ trường hợp chuyển tiếp tại Điều 17)
+    - so_hieu: 92/2019/TT-BTC
+      tu_ngay: '2026-07-01'
+      can_cu: Khoản 1 Điều 16 Thông tư 84/2026/TT-BTC (trừ trường hợp chuyển tiếp tại Điều 17)
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/84-btc.signed.pdf
+    truy_cap: '2026-12-06'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=218820&classid=1&typegroupid=6
+    truy_cap: '2026-12-06'
+  - url: https://phapluat.gov.vn/legal-documents/5306a710-802b-11f1-b894-15ebfe8cffb9
+    truy_cap: '2026-12-06'
+  - url: https://www.customs.gov.vn/index.jsp?pageId=3&id=105038&cid=1294
+    truy_cap: '2026-12-06'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/84-2026-tt-btc.pdf
+  - raw/ocr/84-2026-tt-btc.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã tải và đối chiếu toàn văn PDF ký số bậc A (raw/download/datafiles.chinhphu.vn/84-2026-tt-btc.pdf, 27 trang scan, SHA-256 c9df43d1e29a6486db30db622200a2a486500e96e39111e9f97a3c40f984c79d, bản OCR raw/ocr/84-2026-tt-btc.ocr.txt, Thứ trưởng Nguyễn Đức Chi ký), vanban.chinhphu.vn (docid=218820), phapluat.gov.vn (5306a710-802b-11f1-b894-15ebfe8cffb9, trạng thái Còn hiệu lực) và customs.gov.vn (id=105038): gồm 3 Chương, 17 Điều và 02 Phụ lục, ban hành 30-06-2026, hiệu lực từ 01-07-2026 (khoản 1 Điều 16); thay thế Thông tư 72/2014/TT-BTC và Thông tư 92/2019/TT-BTC (trừ trường hợp chuyển tiếp tại Điều 17); đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-06'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      trang_pdf: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh Thông tư này quy định về hoàn thuế giá trị gia tăng đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mua tại Việt Nam'
+    - dieu: 2
+      trang_pdf: 2
+      noi_dung: 'Điều 2. Đối tượng áp dụng 1. Người nước ngoài, người Việt Nam định cu ở nước ngoài (sau đây gọi là người nước ngoài) theo quy định tại Điều 33 Nghị định số 181/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ quy định chỉ tiết thi hành một số điều của Luật Thuế giá | trị gia tăng mang hộ chiếu hoặc giấy tờ có gia trị di lại quốc tế do nước ngoài cấp còn giá trị và sử dụng giấy tờ đó dé xuất cảnh Việt Nam, mua hàng hóa tại Việt Nam và mang theo hàng hoá ra nước ngoài qua các cửa khâu hoàn thuế.'
+    - dieu: 3
+      khoan: 1
+      trang_pdf: 3
+      noi_dung: 'là hệ thống tích hợp, lưu trữ, trao đổi thông tin liên quan đến việc hoàn thuế giá trị gia tăng cho người nước ngoài giữa các cơ quan, tổ chức, cá nhân được quy định tại Thông tư này do Cục Hải quan chịu trách nhiệm xây dựng, quản lý và vận hành.'
+    - dieu: 4
+      khoan: 5
+      trang_pdf: 4
+      noi_dung: '5. Nộp hóa đơn kiêm tờ khai hoàn thuế và xuất trình hàng hóa chậm nhất 30 phút dé cơ quan hải quan kiểm tra trước khi tàu bay, tàu biên khởi hành.'
+    - dieu: 7
+      khoan: 2
+      trang_pdf: 7
+      noi_dung: '2. Kiểm tra hộ chiếu hoặc giấy tờ có giá trị đi lại quốc tế, hóa don kiêm tờ khai hoàn thuế, kiêm tra hàng hoá người nước ngoài xuất trình tại địa điểm kiểm tra hóa đơn kiêm tờ khai hoàn thuế theo quy định tại Phụ lục IV Nghị định số 181/2025/NĐ-CP.'
+    - dieu: 15
+      khoan: 1
+      trang_pdf: 13
+      noi_dung: '1. Địa điểm kiểm tra hàng hóa, hóa đơn kiêm tờ khai hoàn thuế được đặt trong khu vực làm thủ tục gửi hành lý và/ hoặc khu vực kiểm tra thẻ lên tàu bay/tàu biển'
+    - dieu: 16
+      khoan: 1
+      trang_pdf: 13
+      noi_dung: '1. Thông tư này có hiệu lực thi hành ké từ ngày 01 tháng 7 năm 2026, thay thế Thông tư số 72/2014/TT-BTC ngày 30/5/2014 của Bộ trưởng Bộ Tài chính quy định về hoàn thuế giá trị gia tăng đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mang theo khi xuất cảnh và Thông tư số 92/2019/TT-BTC ngày 31/12/2019 sửa đổi, bd sung một số điều tại Thông tư số 72/2014/TT-BTC ngày 30/5/2014 của Bộ trưởng Bộ Tài chính, trừ trường hợp quy định tại Điều 17 Thông tư này.'
+    - dieu: 17
+      khoan: 1
+      trang_pdf: 13
+      noi_dung: '1. Trong thời gian Hệ thống xử lý dữ liệu điện tử hải quan chưa đáp ứng đê đưa vào sử dung và các Hệ thông liên quan chưa hoàn thành việc két nôi thì tiép tục thực hiện theo quy định tại khoản 2, khoản 3, khoản 5, khoản 6 Điều 1 Thông tư sô 92/2019/TT-BTC'
+ghi_chu: 'Quy định hoàn thuế GTGT cho người nước ngoài, người Việt Nam định cư ở nước ngoài mua hàng tại Việt Nam mang theo khi xuất cảnh từ 01/07/2026 (thay thế TT 72/2014/TT-BTC và TT 92/2019/TT-BTC, trừ điều khoản chuyển tiếp tại Điều 17).'
+tu_khoa:
+  - hoan-thue-gtgt
+  - nguoi-nuoc-ngoai
+  - xuat-canh
+  - hoa-don-kiem-to-khai
