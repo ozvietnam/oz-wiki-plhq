@@ -41,21 +41,21 @@ xac_minh:
   dieu_khoan:
     - dieu: 1
       khoan: 1
-      noi_dung: 'Điều 1. Sửa đổi, bé sung một số điều của Thông tư liên tịch 47 1. Danh mục các chất HCFC tai Phu luc I quy dinh tai diém a khoan 3 Điều 1 Thông tư liên tịch 47 được thay thê bởi Phụ lục I kèm theo Thông tư này. 2. Bổ sung điểm c vào sau điểm b khoản 3 Điều 1 Thông tư liên tịch 47 như sau:'
+      noi_dung: 'Điều 1. Sửa đổi, bé sung một số điều của Thông tư liên tịch 47 1. Danh mục các chất HCFC tai Phu luc I quy dinh tai diém a khoan 3 Điều 1 Thông tư liên tịch 47 được thay thê bởi Phụ lục I kèm theo Thông tư này.'
       trang_pdf: 1
     - dieu: 1
-      khoan: 3
-      noi_dung: '3. Khoản 1 Điều 3 Thông tư liên tịch 47 được sửa đổi như sau: “1. Lượng hạn ngạch nhập khẩu các chất HCFC thuộc Phụ lục I Thông tư này cho từng năm từ ngày 01 tháng 01 năm 2020 đến ngày 31 tháng 12 năm 2028 được quản lý nhập khẩu theo giấy phép của Bộ Công Thương'
+      khoan: 2
+      noi_dung: '2. Bổ sung điểm c vào sau điểm b khoản 3 Điều 1 Thông tư liên tịch 47 như sau: “c) Các chất hydrofluorocarbon (trong Thông tư gọi tắt là các chất HFC) thuộc Phụ lục Ha và Phụ lục Ib của Thông tư này.”'
       trang_pdf: 2
     - dieu: 1
       khoan: 4
-      noi_dung: '4. Bê sung Điều 3a vào sau Điều 3 Thông tư liên tịch 47 như sau: “Điều 3a. Hạn ngạch nhập khẩu các chất HFC'
+      noi_dung: '4. Bê sung Điều 3a vào sau Điều 3 Thông tư liên tịch 47 như sau: “Điều 3a. Hạn ngạch nhập khẩu các chất HFC 1. Lượng hạn ngạch nhập khẩu các chất HFC thuộc Phụ lục Ha và Ib Thông tư này cho từng năm từ ngày 01 tháng 01 năm 2020 đến ngày 31 tháng 12 năm 2028 được quản lý nhập khẩu theo giấy phép của Bộ Công Thuong.'
       trang_pdf: 2
     - dieu: 1
       khoan: 7
-      noi_dung: '7. Bồ sung khoản 3 vào sau khoản 2 Điều 8 Thông tư liên tịch 47 như sau:'
+      noi_dung: '7. Bồ sung khoản 3 vào sau khoản 2 Điều 8 Thông tư liên tịch 47 như sau: “3, Thương nhân thực hiện chế độ báo cáo tình hình xuất khẩu, nhập khẩu các chất HFC theo từng quý, năm với hình thức và thời gian báo cáo như quy định đối với các chất HCFC tại khoản 1, khoản 2 Điều 8 Thông tư liên tịch 47 và theo hướng dẫn tại Phụ lục V ban hành kèm theo Thông tư nay.”'
       trang_pdf: 3
     - dieu: 2
-      noi_dung: '_ Điều 2. Bãi bỏ khoản 2 Điều 3 Thông tư liên tịch 47.'
+      noi_dung: 'Điều 2. Bãi bỏ khoản 2 Điều 3 Thông tư liên tịch 47.'
       trang_pdf: 3
 ghi_chu: 'Hết hiệu lực toàn bộ từ 31-12-2024 (bị Thông tư 25/2024/TT-BCT bãi bỏ; giấy phép HFC chuyển sang 06/2022/NĐ-CP từ 01-01-2024). Lưu ý 25/2024/TT-BCT và Quyết định đính chính 1575/QĐ-BCT chưa có mục riêng trong sổ. Các đoạn noi_dung trong dieu_khoan giữ nguyên văn lớp OCR của bản scan gốc.'
