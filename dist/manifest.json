@@ -1,11 +1,11 @@
 {
-  "phien_ban": "2026-12-06",
+  "phien_ban": "2026-12-07",
   "luoc_do_phien_ban": "1.7.0",
   "chuan_lop_du_lieu": "lop-kho@1",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
   "bieu_thue_doi_chieu": {
     "nguon": "https://raw.githubusercontent.com/ozvietnam/hs-code-api/main/data/tax.json",
-    "phien_ban": "2026-12-03",
+    "phien_ban": "2026-12-05",
     "tong_ma": 11871,
     "nhom_ngoai_bieu_thue": 136,
     "ghi_chu": "Nhóm mã không có trong bản chụp biểu thuế — thường là mã AHTN cũ (văn bản danh mục ban hành theo AHTN 2017/2022, biểu thuế đã bỏ) hoặc trích lệch. KHÔNG dùng các khoá này làm căn cứ diện áp cho người khai; đối chiếu lại văn bản gốc (ví dụ phân tích danh-muc/kiem-tra-ma-hs-2026.md)."
@@ -13,17 +13,17 @@
   "tong_tep": 13,
   "tep": {
     "registry.json": {
-      "sha256": "25f791ad07eb21d1587cd16705f9e94824fa7ac17c38ce21a4fef351d5de75c7",
+      "sha256": "c042ddc198fefb4a40e560f1e0e0db9628509b2cc8b5be270685ee288f3e863d",
       "bytes": 9899252,
       "lop_du_lieu": "LUAT"
     },
     "hs-index.json": {
-      "sha256": "19d9e18823ffd5df7413fbac95ee5472c291172ace26552aff06a2771eec0fb9",
+      "sha256": "a5e606ab04e2aacbf96098637924f72e4d0110e3323ed5f669a1790bf7d57e1f",
       "bytes": 8387033,
       "lop_du_lieu": "LUAT"
     },
     "hs-index-theo-ma.json": {
-      "sha256": "b83d42a4fd534d9dfb77c5af969e02feebe3065d0359996a6c2dedca2f3c392e",
+      "sha256": "a4cc5c47754184169b4dc7d016afaf6e5aaece3d4f3e3f3cbd9cd0079cb75e9a",
       "bytes": 9574695,
       "lop_du_lieu": "LUAT",
       "truong_lan": {
@@ -34,17 +34,17 @@
       }
     },
     "wiki-index.json": {
-      "sha256": "aeb452963582842454266ecd879105ad0134310dfe6f450bec57f8bd9bccd1b4",
+      "sha256": "6f424695b1404b4353da6e1557ba31a031c5f176c7ccb04531054b7331e9a779",
       "bytes": 1574046,
       "lop_du_lieu": "BO_TRO"
     },
     "wiki-chunks.json": {
-      "sha256": "a5df10f3919cb01cdb3a2ee9d447d2e65a61b0a2c95d501e754248d0c5ec1a9c",
+      "sha256": "db8eebd7378e3db03f6210bcbbda9b72158022017a6be965a604d401a4f61127",
       "bytes": 12495815,
       "lop_du_lieu": "BO_TRO"
     },
     "dieu-khoan.json": {
-      "sha256": "8aaed7eb1dd985406187ed1ba58e3c4b6b36885dd37d0f2ab8c3c4dcee9f828e",
+      "sha256": "179bbd2b0f753d6f74b0e6275c41fd28530925f66d086799bd4917dab012249c",
       "bytes": 28189694,
       "lop_du_lieu": "LUAT",
       "truong_lan": {
@@ -53,37 +53,37 @@
       }
     },
     "cas-index.json": {
-      "sha256": "7f0fa688443f700435ef72920f9b984547a0e68e65bc645fbb1fa6edcfae7835",
+      "sha256": "7f384831e00d65668378a37c6d45465db023878e7f4b76367bdf6d9b8aaa57d8",
       "bytes": 1236943,
       "lop_du_lieu": "LUAT"
     },
     "chinh-sach-mo-ta.json": {
-      "sha256": "43f75b12ca512548200b8d061530ce42872e99a5a545ba599d74d3640a1dcfd6",
+      "sha256": "ebda7aed1cb5d14f3c2884fd4d6534589a43d4bb1c62f9472c579023f140b723",
       "bytes": 49518,
       "lop_du_lieu": "BO_TRO"
     },
     "xuat-xu-fta.json": {
-      "sha256": "5475f08d12bc1badc267caa3feeecee3dead6cd75966b6aaaa68ef02eec483e0",
+      "sha256": "4dc4513b61a83cfbdfdfee327dd8507f1167e7cc1bee8ae00762a87c47d0e885",
       "bytes": 18100518,
       "lop_du_lieu": "LUAT"
     },
     "pvtm.json": {
-      "sha256": "d5a5edef75c9efedccc07f94ea9bf2fc57b090a3cc61c2feaa789f63c47b0413",
+      "sha256": "8c1ec366e0b0d3decf49427ac845b7c069ec81fcb71070a9cdc4c82d3490e94d",
       "bytes": 58908,
       "lop_du_lieu": "LUAT"
     },
     "thu-tuc.json": {
-      "sha256": "060b38f43ddcda8714317d3b4c059397ecdda90abb27f4a058cbba74fd696d45",
+      "sha256": "ecce418b6affdc57a4f877d840670b0dd2d72917f9ab5cb756771dbd5ef658d5",
       "bytes": 136221,
       "lop_du_lieu": "LUAT"
     },
     "thuc-the.json": {
-      "sha256": "aad136516740e357bd318a01f75b56aed77c75d7b9d437fb18553c0d198d4d4c",
+      "sha256": "23ed509952c34747102c9abe846425d7ffbf152494acc9258badd04d658f4f90",
       "bytes": 6306808,
       "lop_du_lieu": "RUT_TU_LUAT"
     },
     "do-thi-plhq.json": {
-      "sha256": "d7e60582618530804954daff15aebb3d449c9135f3669e165304d27e8a8bd1d1",
+      "sha256": "6b9d62b7a1bcab352a3b669d0379aab1607cb898eb9ff6eb18c747e7499c1397",
       "bytes": 11271706,
       "lop_du_lieu": "RUT_TU_LUAT",
       "truong_lan": {
