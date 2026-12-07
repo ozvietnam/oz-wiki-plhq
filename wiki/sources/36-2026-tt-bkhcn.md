@@ -3,7 +3,7 @@ id: 36-2026-tt-bkhcn
 title: "TT 36/2026/TT-BKHCN: KTCL Bộ Khoa học Công nghệ"
 type: source
 created: 2026-10-09
-updated: 2026-12-05
+updated: 2026-12-07
 authors:
   - BKHCN
 year: 2026
@@ -64,7 +64,7 @@ related_concepts:
 
 - **PDF datafiles ký số** (`raw/download/datafiles.chinhphu.vn/36-2026-tt-bkhcn.pdf`, 113 trang, lớp chữ sạch `36-2026-tt-bkhcn-body.txt`) — đã đọc và đối chiếu toàn văn
 - **Bảng danh mục chuẩn hóa:** `danh-muc/36-2026-tt-bkhcn.csv` (**394 dòng dữ liệu, 251 mã HS duy nhất**: Phụ lục I `155` dòng / `116` mã HS; Phụ lục II `239` dòng / `159` mã HS)
-- Căn cứ: **Luật Chất lượng sản phẩm, hàng hóa** `05/2007/QH12` ([[sources/05-2007-qh12]], sửa đổi bởi [[sources/78-2025-qh15]]), **Luật Tiêu chuẩn và Quy chuẩn kỹ thuật** (sửa đổi bởi `70/2025/QH15`), **Luật Viễn thông** `24/2023/QH15`, **Luật Tần số vô tuyến điện** `42/2009/QH12` (sửa đổi bởi `09/2022/QH15`), **NĐ 37/2026/NĐ-CP** ([[sources/37-2026-nd-cp]]), **NĐ 22/2026/NĐ-CP** ([[sources/22-2026-nd-cp]])
+- Căn cứ: **Luật Chất lượng sản phẩm, hàng hóa** `05/2007/QH12` ([[sources/05-2007-qh12]], sửa đổi bởi [[sources/78-2025-qh15]]), **Luật Tiêu chuẩn và Quy chuẩn kỹ thuật** (sửa đổi bởi `70/2025/QH15`), **Luật Viễn thông** `24/2023/QH15` ([[sources/24-2023-qh15]]), **Luật Tần số vô tuyến điện** `42/2009/QH12` ([[sources/42-2009-qh12]], sửa đổi bởi [[sources/09-2022-qh15]]), **NĐ 37/2026/NĐ-CP** ([[sources/37-2026-nd-cp]]), **NĐ 22/2026/NĐ-CP** ([[sources/22-2026-nd-cp]])
 - Cơ quan quản lý: Bộ Khoa học và Công nghệ (Ủy ban Tiêu chuẩn Đo lường Chất lượng Quốc gia và Sở KH&CN địa phương)
 
 ## Chồng lấn và phân ranh chuyên ngành
@@ -89,6 +89,9 @@ related_concepts:
 - [[sources/30-2011-tt-btttt]], [[sources/15-2018-tt-btttt]], [[sources/10-2020-tt-btttt]] — bị bãi bỏ toàn bộ từ `01/07/2026` (Điều 6 khoản 2 điểm b, c, d)
 - [[sources/58-2015-ttlt-bct-bkhcn]] — bị bãi bỏ toàn bộ từ `01/07/2026` (Điều 6 khoản 2 điểm đ)
 - [[sources/01-2009-tt-bkhcn]] — bị bãi bỏ toàn bộ từ `01/07/2026` (Điều 6 khoản 2 điểm e)
+- [[sources/24-2023-qh15]] — Luật Viễn thông năm 2023 (căn cứ quản lý chất lượng, hợp quy thiết bị viễn thông tại Điều 55; `HET_HIEU_LUC_MOT_PHAN`)
+- [[sources/42-2009-qh12]] — Luật Tần số vô tuyến điện năm 2009 (căn cứ hợp quy phát xạ, bức xạ, EMC và thiết bị miễn giấy phép; `HET_HIEU_LUC_MOT_PHAN`)
+- [[sources/09-2022-qh15]] — Luật sửa đổi, bổ sung một số điều của Luật Tần số vô tuyến điện năm 2022 (`CON_HIEU_LUC`)
 
 ## Notes
 

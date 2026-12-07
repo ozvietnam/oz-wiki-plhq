@@ -1,0 +1,80 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 24/2023/QH15
+loai: LUAT
+ten: Luật Viễn thông
+co_quan: QH
+ngay_ban_hanh: '2023-11-24'
+hieu_luc_tu: '2024-07-01'
+tinh_trang: HET_HIEU_LUC_MOT_PHAN
+nhanh:
+  - kiem-tra-chuyen-nganh/bkhcn
+quan_he:
+  sua_doi:
+    - so_hieu: 42/2009/QH12
+      pham_vi: Thay cụm từ “giấy phép thiết lập mạng viễn thông” bằng cụm từ “giấy phép cung cấp dịch vụ viễn thông có hạ tầng mạng” tại điểm b khoản 1 Điều 18a, điểm b khoản 3 Điều 20 và điểm a khoản 2 Điều 24 Luật Tần số vô tuyến điện
+      tu_ngay: '2024-07-01'
+      can_cu: Khoản 1 Điều 71 Luật Viễn thông số 24/2023/QH15
+nguon:
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/11/40834/47896-1-202429-3024-2023-qh15.pdf
+    truy_cap: '2026-12-07'
+  - url: https://congbao.chinhphu.vn/van-ban/luat-so-24-2023-qh15-40834.htm
+    truy_cap: '2026-12-07'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=209631
+    truy_cap: '2026-12-07'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat24.pdf
+    truy_cap: '2026-12-07'
+toan_van: raw/download/congbaocdn.chinhphu.vn/24-2023-qh15.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Toàn văn PDF lớp chữ Công báo số 29+30 ngày 05-01-2024 (10 Chương, 73 Điều; hiệu lực chung 01-07-2024, riêng Điều 28, Điều 29, điểm d khoản 9 Điều 50 và khoản 3 Điều 71 hiệu lực từ 01-01-2025). Đối chiếu hiệu lực với Luật Quy hoạch 112/2025/QH15 (khoản 5 Điều 55: sửa Điều 6 và bãi bỏ Điều 8 từ 01-03-2026) và Luật Tình trạng khẩn cấp 116/2025/QH15 (khoản 7 Điều 43: thay thế/bãi bỏ một số cụm từ từ 01-07-2026); ngoài ra có sửa đổi bởi Luật 47/2024/QH15 và sắp tới bởi Luật 20/2026/QH16 (hiệu lực 01-03-2027).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-07'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh Luật này quy định về hoạt động viễn thông; quyền và nghĩa vụ của tổ chức, cá nhân tham gia hoạt động viễn thông; quản lý nhà nước về viễn thông.
+      trang_pdf: 1
+      sha256_pdf: 4d727ef7f10aee6337833097a50adb96caa54c2f994582f82b7732df3185eac0
+    - dieu: 2
+      noi_dung: Điều 2. Đối tượng áp dụng Luật này áp dụng đối với tổ chức, cá nhân Việt Nam, tổ chức, cá nhân nước ngoài trực tiếp tham gia hoặc có liên quan đến hoạt động viễn thông tại Việt Nam.
+      trang_pdf: 1
+      sha256_pdf: 4d727ef7f10aee6337833097a50adb96caa54c2f994582f82b7732df3185eac0
+    - dieu: 3
+      noi_dung: 'Điều 3. Giải thích từ ngữ Trong Luật này, các từ ngữ dưới đây được hiểu như sau: 1. Viễn thông là việc gửi, truyền, nhận và xử lý ký hiệu, tín hiệu, số liệu, chữ viết, hình ảnh, âm thanh hoặc dạng thông tin khác bằng đường cáp, sóng vô tuyến điện, phương tiện quang học và phương tiện điện từ khác.'
+      trang_pdf: 1
+      sha256_pdf: 4d727ef7f10aee6337833097a50adb96caa54c2f994582f82b7732df3185eac0
+    - dieu: 14
+      noi_dung: 'Điều 14. Quyền, nghĩa vụ của đại lý dịch vụ viễn thông 1. Đại lý dịch vụ viễn thông có các quyền sau đây: a) Thiết lập hệ thống thiết bị đầu cuối tại địa điểm được sử dụng để cung cấp dịch vụ viễn thông cho người sử dụng dịch vụ viễn thông tại địa điểm đó theo thỏa thuận trong hợp đồng đại lý dịch vụ viễn thông; b) Thực hiện việc cung cấp, bán lại dịch vụ viễn thông theo quy định của Luật này;'
+      trang_pdf: 12
+      sha256_pdf: 4d727ef7f10aee6337833097a50adb96caa54c2f994582f82b7732df3185eac0
+    - dieu: 23
+      noi_dung: 'Điều 23. Ngừng kinh doanh dịch vụ viễn thông 1. Doanh nghiệp viễn thông chỉ được ngừng kinh doanh một phần hoặc toàn bộ dịch vụ viễn thông nếu đáp ứng đủ các điều kiện sau đây: a) Có phương án bảo đảm quyền, lợi ích hợp pháp của người sử dụng dịch vụ viễn thông theo hợp đồng cung cấp và sử dụng dịch vụ viễn thông đã giao kết và của các bên có liên quan; b) Đã thông báo cho Bộ Thông tin và Truyền thông về việc ngừng kinh doanh dịch vụ viễn thông.'
+      trang_pdf: 19
+      sha256_pdf: 4d727ef7f10aee6337833097a50adb96caa54c2f994582f82b7732df3185eac0
+    - dieu: 33
+      noi_dung: 'Điều 33. Giấy phép viễn thông 1. Giấy phép viễn thông bao gồm giấy phép kinh doanh dịch vụ viễn thông và giấy phép nghiệp vụ viễn thông. 2. Giấy phép kinh doanh dịch vụ viễn thông bao gồm: a) Giấy phép cung cấp dịch vụ viễn thông có hạ tầng mạng có thời hạn không quá 15 năm được cấp cho doanh nghiệp cung cấp dịch vụ có hạ tầng mạng;'
+      trang_pdf: 27
+      sha256_pdf: 4d727ef7f10aee6337833097a50adb96caa54c2f994582f82b7732df3185eac0
+    - dieu: 42
+      noi_dung: 'Điều 42. Miễn giấy phép viễn thông, đăng ký, thông báo cung cấp dịch vụ viễn thông Tổ chức, cá nhân hoạt động viễn thông được miễn giấy phép viễn thông, đăng ký, thông báo cung cấp dịch vụ viễn thông trong các trường hợp sau đây: 1. Kinh doanh hàng hóa viễn thông; 2. Cung cấp dịch vụ viễn thông dưới hình thức đại lý dịch vụ viễn thông; 3. Thuê đường truyền dẫn để cung cấp dịch vụ ứng dụng viễn thông;'
+      trang_pdf: 34
+      sha256_pdf: 4d727ef7f10aee6337833097a50adb96caa54c2f994582f82b7732df3185eac0
+    - dieu: 52
+      noi_dung: Điều 52. Giải quyết tranh chấp về đăng ký, sử dụng tên miền quốc gia Việt Nam “.vn” 1. Giải quyết tranh chấp về đăng ký, sử dụng tên miền quốc gia Việt Nam “.vn” được thực hiện thông qua hòa giải, trọng tài, tòa án theo quy định của pháp luật.
+      trang_pdf: 42
+      sha256_pdf: 4d727ef7f10aee6337833097a50adb96caa54c2f994582f82b7732df3185eac0
+    - dieu: 61
+      noi_dung: Điều 61. Quản lý thẻ trả trước dịch vụ viễn thông di động và tài khoản SIM di động 1. Thẻ trả trước dịch vụ viễn thông di động là thẻ do doanh nghiệp viễn thông phát hành để người sử dụng nạp giá trị vào tài khoản SIM di động của chính doanh nghiệp viễn thông đó. 2. Tài khoản SIM di động là tài khoản phản ánh giá trị người sử dụng dịch vụ viễn thông đã nạp bằng thẻ trả trước dịch vụ viễn thông di động hoặc bằng phương
+      trang_pdf: 48
+      sha256_pdf: 4d727ef7f10aee6337833097a50adb96caa54c2f994582f82b7732df3185eac0
+    - dieu: 72
+      noi_dung: Điều 72. Hiệu lực thi hành 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2024, trừ quy định tại khoản 3 và khoản 4 Điều này. 2. Luật Viễn thông số 41/2009/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2017/QH14 và Luật số 23/2018/QH14 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành, trừ trường hợp quy định tại khoản 4 Điều 73 của Luật này.
+      trang_pdf: 55
+      sha256_pdf: 4d727ef7f10aee6337833097a50adb96caa54c2f994582f82b7732df3185eac0
+ghi_chu: Hết hiệu lực một phần do bị Luật 112/2025/QH15 (khoản 5 Điều 55) bãi bỏ Điều 8 và sửa đổi Điều 6 từ 01-03-2026, đồng thời bị Luật 116/2025/QH15 (khoản 7 Điều 43) sửa đổi/bãi bỏ cụm từ từ 01-07-2026 (ngoài các sửa đổi tại Luật 47/2024/QH15). Là căn cứ ban hành Thông tư 36/2026/TT-BKHCN về Danh mục sản phẩm, hàng hóa nhóm 2 CNTT-viễn thông và quy chuẩn hợp quy (Điều 55).
+tu_khoa:
+  - vien-thong
+  - hop-quy
+  - thiet-bi-vien-thong
+  - nhom-2
+  - bkhcn
