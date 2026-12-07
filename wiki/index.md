@@ -235,6 +235,7 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/102-2021-nd-cp]]
 - [[sources/103-2014-tt-btc]]
 - [[sources/105-2016-qh13]]
+- [[sources/105-2025-nd-cp]]
 - [[sources/106-2017-nd-cp]]
 - [[sources/107-2016-qh13]]
 - [[sources/108-2016-nd-cp]]
