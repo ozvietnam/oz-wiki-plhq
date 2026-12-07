@@ -3,7 +3,7 @@ id: 2711-qd-bkhcn
 title: "QĐ 2711/QĐ-BKHCN — Danh mục sản phẩm, hàng hóa nhóm 2 (KTCL BKHCN) + 233 mã HS"
 type: source
 created: 2026-10-12
-updated: 2026-10-12
+updated: 2026-12-07
 authors:
   - BKHCN
 year: 2022
@@ -30,8 +30,8 @@ urls:
 
 | Mốc | Sự kiện |
 |---|---|
-| 30/12/2022 | BKHCN ban hành + có hiệu lực |
-| Đang hiệu lực | (theo registry: CHUA_XAC_MINH, cần xác minh lại) |
+| 30/12/2022 | BKHCN ban hành + có hiệu lực, thay thế toàn bộ [[sources/3810-qd-bkhcn-2019|QĐ 3810/QĐ-BKHCN]] (đã hết hiệu lực từ `30/12/2022`) |
+| `HET_HIEU_LUC_MOT_PHAN` | Đã sửa đổi/bổ sung một phần bởi `366/QĐ-BKHCN`, `367/QĐ-BKHCN`, `3830/QĐ-BKHCN`; phần CNTT–viễn thông thay bằng `29-2025-tt-bkhcn` |
 
 ## Cấu trúc (4 điều + phụ lục lớn)
 
@@ -106,17 +106,20 @@ urls:
 
 ## Related sources
 
-- 132-2008-nd-cp (chưa có wiki) — NĐ CLSPHH
-- 127-2007-nd-cp (chưa có wiki) — NĐ Luật TC
-- 36-2026-tt-bkhcn (chưa có wiki) — KTCL BKHCN 2026
-- 366-qd-bkhcn-2023 (chưa có wiki) — bổ sung nhóm 2
+- **132-2008-nd-cp** — NĐ CLSPHH
+- **127-2007-nd-cp** — NĐ Luật TC
+- [[sources/3810-qd-bkhcn-2019]] — QĐ 3810/QĐ-BKHCN (tiền thân, đã hết hiệu lực và bị thay thế bởi QĐ 2711/QĐ-BKHCN từ `30/12/2022`)
+- [[sources/36-2026-tt-bkhcn]] — KTCL BKHCN 2026 (khung rủi ro mới từ `01/07/2026`)
+- [[sources/56-2025-tt-bkhcn]] & [[sources/qcvn-19-2025-bkhcn]] — QCVN 19:2025/BKHCN mới đối với sản phẩm chiếu sáng LED (`01/06/2026`)
+- [[sources/23-2013-tt-bkhcn]] — Phương tiện đo nhóm 2 (đo lường BKHCN)
+- [[sources/366-qd-bkhcn-2023]] — Bổ sung nhóm 2 (`2023`)
 
 ## Notes
 
 - Đã đọc toàn văn qua `datafiles.chinhphu.vn` (43 trang PDF scan, OCR tesseract vie 200dpi)
 - OCR có 1 vài lỗi nhỏ (ký tự) nhưng đọc được 4 điều
 - 233 mã HS rải rộng nhiều Ch.
-- **Lưu ý**: Theo registry `tinh_trang: CHUA_XAC_MINH` — chưa xác minh hiệu lực (cần đối chiếu với NĐ 132/2008 và các VB sửa đổi)
+- **Lưu ý hiệu lực (`NGUON_A`):** Đã đối chiếu PDF ký số `2711-bkhcn.signed.pdf` (`43` trang) — `tinh_trang: HET_HIEU_LUC_MOT_PHAN` (đã thay thế [[sources/3810-qd-bkhcn-2019]] từ `30/12/2022`, và bị sửa đổi bởi `366/QĐ-BKHCN`, `367/QĐ-BKHCN`, `3830/QĐ-BKHCN`). Khung KTCN mới của BKHCN từ `01/07/2026` tra tại [[sources/36-2026-tt-bkhcn]].
 - Phụ lục lớn — cần PDF gốc để có đầy đủ
 - 366/QĐ-BKHCN/2023 bổ sung thêm nhóm 2
 - 36/2026/TT-BKHCN có thể đã thay thế một phần (cần đối chiếu)
