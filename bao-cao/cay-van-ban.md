@@ -1,6 +1,6 @@
 # Cây văn bản pháp luật XNK — 2026-12-07
 
-3426 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3430 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -33,7 +33,7 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 
 ### Thủ tục hải quan, khai báo, hồ sơ `hai-quan/thu-tuc`
 
-91 văn bản, 67 chưa hết hiệu lực.
+94 văn bản, 68 chưa hết hiệu lực.
 
 - 🔵 [417/2026/NĐ-CP](../registry/van-ban/417-2026-nd-cp.yaml) — Quy định về quản lý hải quan đối với hàng hóa xuất khẩu, nhập khẩu qua nền tảng thương mại điện tử
 - 🟢 [3318/QĐ-BTC](../registry/van-ban/3318-qd-btc-2026.yaml) — Công bố danh mục 133 thủ tục hành chính trong lĩnh vực hải quan thực hiện không phụ thuộc vào địa giới hành chính
@@ -94,6 +94,7 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 - ⚫ [58/2020/TT-BCA](../registry/van-ban/58-2020-tt-bca.yaml) — Quy định quy trình cấp, thu hồi đăng ký, biển số phương tiện giao thông cơ giới đường bộ _(hết hiệu lực 2023-08-15)_
 - 🟢 [46/2020/NĐ-CP](../registry/van-ban/46-2020-nd-cp.yaml) — Nghị định số 46/2020/NĐ-CP ngày 09/4/2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh Hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh Hải quan
 - ❔ [755/TCHQ-GSQL](../registry/van-ban/755-tchq-gsql-2020.yaml) — Kiểm tra, xác định xuất xứ, chống gian lận, giả mạo xuất xứ, ghi nhãn hàng hóa, chuyển tải bất hợp pháp và thủ tục hải quan
+- ⚫ [92/2019/TT-BTC](../registry/van-ban/92-2019-tt-btc.yaml) — Sửa đổi, bổ sung một số điều tại Thông tư số 72/2014/TT-BTC ngày 30 tháng 5 năm 2014 quy định về hoàn thuế giá trị gia tăng đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mang theo khi xuất cảnh _(hết hiệu lực 2026-07-01)_
 - 🟢 [80/2019/TT-BTC](../registry/van-ban/80-2019-tt-btc.yaml) — Hướng dẫn thủ tục hải quan, quản lý thuế, phí và lệ phí đối với hàng hóa xuất khẩu, nhập khẩu theo Nghị định số 14/2018/NĐ-CP ngày 23 tháng 01 năm 2018 của Chính phủ quy định chi tiết về hoạt động thương mại biên giới
 - 🟢 [81/2019/TT-BTC](../registry/van-ban/81-2019-tt-btc.yaml) — Quy định quản lý rủi ro trong hoạt động nghiệp vụ hải quan
 - 🟢 [56/2019/TT-BTC](../registry/van-ban/56-2019-tt-btc.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 49/2015/TT-BTC ngày 14 tháng 4 năm 2015 quy định thủ tục hải quan đối với thư, gói, kiện hàng hóa xuất khẩu, nhập khẩu gửi qua dịch vụ bưu chính của doanh nghiệp được chỉ định và Thông tư số 191/2015/TT-BTC ngày 24 tháng 11 năm 2015 quy định thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu, quá cảnh gửi qua dịch vụ chuyển phát nhanh quốc tế
@@ -101,6 +102,7 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 - 🟢 [18/2019/QĐ-TTg](../registry/van-ban/18-2019-qd-ttg.yaml) — Quy định việc nhập khẩu máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng
 - 🟡 [07/2019/TT-BTC](../registry/van-ban/07-2019-tt-btc.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 72/2015/TT-BTC ngày 12 tháng 5 năm 2015 của Bộ trưởng Bộ Tài chính quy định áp dụng chế độ ưu tiên trong việc thực hiện thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa xuất khẩu, nhập khẩu của doanh nghiệp
 - 🟢 [39/2018/TT-BTC](../registry/van-ban/39-2018-tt-btc.yaml) — Sửa đổi, bổ sung một số điều tại Thông tư 38/2015/TT-BTC
+- 🟢 [58/2017/NĐ-CP](../registry/van-ban/58-2017-nd-cp.yaml) — Quy định chi tiết một số điều của Bộ luật Hàng hải Việt Nam về quản lý hoạt động hàng hải
 - 🟢 [04/2017/QĐ-TTg](../registry/van-ban/04-2017-qd-ttg.yaml) — Quy định danh mục phương tiện, thiết bị phải dán nhãn năng lượng, áp dụng mức hiệu suất năng lượng tối thiểu và lộ trình thực hiện
 - 🟢 [146/2016/NĐ-CP](../registry/van-ban/146-2016-nd-cp.yaml) — Quy định việc niêm yết giá, phụ thu ngoài giá dịch vụ vận chuyển hàng hóa công-te-nơ bằng đường biển, giá dịch vụ tại cảng biển
 - ⚫ [24/2016/TT-BTC](../registry/van-ban/24-2016-tt-btc.yaml) — Số hiệu 24/2016/TT-BTC không có văn bản quy phạm pháp luật công bố trên Công báo và CSDLQG về pháp luật (khách tra nhầm giữa 23/2016/TT-BTC, 25/2016/TT-BTC, 240/2016/TT-BTC, 24/2016/TT-BCT hoặc 24/2016/NĐ-CP)
@@ -112,6 +114,7 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 - 🟢 [49/2015/TT-BTC](../registry/van-ban/49-2015-tt-btc.yaml) — Quy định thủ tục hải quan đối với thư, gói, kiện hàng hóa xuất khẩu, nhập khẩu gửi qua dịch vụ bưu chính của doanh nghiệp được chỉ định
 - 🟢 [38/2015/TT-BTC](../registry/van-ban/38-2015-tt-btc.yaml) — Quy định về thủ tục hải quan; kiểm tra, giám sát hải quan; thuế xuất khẩu, thuế nhập khẩu và quản lý thuế đối với hàng hoá xuất khẩu, nhập khẩu
 - ⚫ [12/2015/TT-BTC](../registry/van-ban/12-2015-tt-btc.yaml) — Quy định chi tiết thủ tục cấp Chứng chỉ nghiệp vụ khai hải quan; cấp và thu hồi mã số nhân viên đại lý làm thủ tục hải quan; trình tự, thủ tục công nhận và hoạt động của đại lý làm thủ tục hải quan _(hết hiệu lực 2026-07-01)_
+- ⚫ [72/2014/TT-BTC](../registry/van-ban/72-2014-tt-btc.yaml) — Quy định về hoàn thuế giá trị gia tăng đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mang theo khi xuất cảnh _(hết hiệu lực 2026-07-01)_
 - ⚫ [20/2014/TT-BTC](../registry/van-ban/20-2014-tt-btc.yaml) — Quy định việc nhập khẩu xe ô tô, xe mô tô theo chế độ tài sản di chuyển của công dân Việt Nam định cư ở nước ngoài đã được giải quyết đăng ký thường trú tại Việt Nam _(hết hiệu lực 2023-01-01)_
 - ⚫ [128/2013/TT-BTC](../registry/van-ban/128-2013-tt-btc.yaml) — Quy định về thủ tục hải quan; kiểm tra, giám sát hải quan; thuế xuất khẩu, thuế nhập khẩu và quản lý thuế đối với hàng hóa xuất khẩu, nhập khẩu _(hết hiệu lực 2015-04-01)_
 - 🟢 [178/2011/TT-BTC](../registry/van-ban/178-2011-tt-btc.yaml) — Hướng dẫn về việc tạo, phát hành, sử dụng và quản lý Biên lai thu thuế, lệ phí hải quan đối với hàng hóa xuất khẩu, nhập khẩu của các Doanh nghiệp kinh doanh dịch vụ chuyển phát nhanh đường hàng không quốc tế
@@ -233,12 +236,13 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 
 ### Cơ chế một cửa quốc gia, một cửa ASEAN `hai-quan/mot-cua`
 
-5 văn bản, 4 chưa hết hiệu lực.
+6 văn bản, 5 chưa hết hiệu lực.
 
 - 🟢 [336/2026/NĐ-CP](../registry/van-ban/336-2026-nd-cp.yaml) — Quy định thực hiện thủ tục hành chính đối với hàng hóa xuất khẩu, nhập khẩu, quá cảnh; phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh theo cơ chế một cửa quốc gia, cơ chế một cửa ASEAN
 - 🟡 [69/2022/NĐ-CP](../registry/van-ban/69-2022-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của các Nghị định quy định liên quan đến hoạt động kinh doanh trong lĩnh vực hàng hải
 - ⚫ [85/2019/NĐ-CP](../registry/van-ban/85-2019-nd-cp.yaml) — Quy định thực hiện thủ tục hành chính theo cơ chế một cửa quốc gia, cơ chế một cửa ASEAN và kiểm tra chuyên ngành đối với hàng hóa xuất khẩu, nhập khẩu _(hết hiệu lực 2026-10-15)_
 - 🟢 [1254/QĐ-TTg](../registry/van-ban/1254-qd-ttg-2018.yaml) — Về việc phê duyệt Kế hoạch hành động thúc đẩy Cơ chế một cửa quốc gia, Cơ chế một cửa ASEAN, cải cách công tác kiểm tra chuyên ngành đối với hàng hóa xuất khẩu, nhập khẩu và tạo thuận lợi thương mại giai đoạn 2018 - 2020
+- 🟢 [58/2017/NĐ-CP](../registry/van-ban/58-2017-nd-cp.yaml) — Quy định chi tiết một số điều của Bộ luật Hàng hải Việt Nam về quản lý hoạt động hàng hải
 - 🟢 [95/2015/QH13](../registry/van-ban/95-2015-qh13.yaml) — Bộ luật Hàng hải Việt Nam
 
 ### Sổ tay, quy trình, hướng dẫn nghiệp vụ của cơ quan hải quan `hai-quan/so-tay-nghiep-vu`
@@ -496,7 +500,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 
 ### Miễn, giảm, hoàn thuế `thue/mien-giam-hoan`
 
-19 văn bản, 16 chưa hết hiệu lực.
+22 văn bản, 17 chưa hết hiệu lực.
 
 - 🟢 [24137/CHQ-NVTHQ](../registry/van-ban/24137-chq-nvthq-2026.yaml) — Về chính sách thuế nhập khẩu đối với mặt hàng hạt dưa lưới dùng làm giống
 - 🟢 [84/2026/TT-BTC](../registry/van-ban/84-2026-tt-btc.yaml) — Quy định về hoàn thuế giá trị gia tăng đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mua tại Việt Nam mang theo khi xuất cảnh
@@ -510,17 +514,20 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [2269/TB-TCHQ/2024](../registry/van-ban/2269-tb-tchq-2024.yaml) — V/v Thủ tục hải quan, hoàn thuế NK (Công ty TNHH Global Gases Việt Nam)
 - 🟢 [1008/TB-TCHQ/2024](../registry/van-ban/1008-tb-tchq-2024.yaml) — V/v Hàng hóa tạm nhập miễn thuế thay đổi mục đích sử dụng (Công ty TNHH Seojin Auto)
 - 🟢 [5980/TB-TCHQ/2023](../registry/van-ban/5980-tb-tchq-2023.yaml) — V/v Hàng nhập khẩu để SXXK (Công ty TNHH Kwang Yang Việt Nam)
+- ⚫ [92/2019/TT-BTC](../registry/van-ban/92-2019-tt-btc.yaml) — Sửa đổi, bổ sung một số điều tại Thông tư số 72/2014/TT-BTC ngày 30 tháng 5 năm 2014 quy định về hoàn thuế giá trị gia tăng đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mang theo khi xuất cảnh _(hết hiệu lực 2026-07-01)_
 - 🟡 [25/2018/TT-BTC](../registry/van-ban/25-2018-tt-btc.yaml) — Hướng dẫn Nghị định số 146/2017/NĐ-CP ngày 15 tháng 12 năm 2017 của Chính phủ và sửa đổi, bổ sung một số điều của Thông tư số 78/2014/TT-BTC ngày 18 tháng 6 năm 2014 của Bộ Tài chính, Thông tư số 111/2013/TT-BTC ngày 15 tháng 8 năm 2013 của Bộ Tài chính
+- 🟡 [146/2017/NĐ-CP](../registry/van-ban/146-2017-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 100/2016/NĐ-CP ngày 01 tháng 7 năm 2016 và Nghị định số 12/2015/NĐ-CP ngày 12 tháng 02 năm 2015 của Chính phủ
 - 🟢 [169/2016/TT-BTC](../registry/van-ban/169-2016-tt-btc.yaml) — Quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định hợp đồng chuyển giao công nghệ
 - 🟢 [134/2016/NĐ-CP](../registry/van-ban/134-2016-nd-cp.yaml) — Quy định chi tiết một số điều và biện pháp thi hành Luật Thuế xuất khẩu, thuế nhập khẩu
 - ⚫ [10/2015/TT-BTC](../registry/van-ban/10-2015-tt-btc.yaml) — Quy định chi tiết thi hành Quyết định số 54/2014/QĐ-TTg ngày 19/9/2014 của Thủ tướng Chính phủ về việc miễn thuế nhập khẩu đối với linh kiện nhập khẩu để sản xuất, lắp ráp sản phẩm trang thiết bị y tế cần được ưu tiên nghiên cứu, chế tạo _(hết hiệu lực 2019-01-15)_
+- ⚫ [72/2014/TT-BTC](../registry/van-ban/72-2014-tt-btc.yaml) — Quy định về hoàn thuế giá trị gia tăng đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mang theo khi xuất cảnh _(hết hiệu lực 2026-07-01)_
 - ⚫ [20/2014/TT-BTC](../registry/van-ban/20-2014-tt-btc.yaml) — Quy định việc nhập khẩu xe ô tô, xe mô tô theo chế độ tài sản di chuyển của công dân Việt Nam định cư ở nước ngoài đã được giải quyết đăng ký thường trú tại Việt Nam _(hết hiệu lực 2023-01-01)_
 - 🟢 [24/2012/TT-BTC](../registry/van-ban/24-2012-tt-btc.yaml) — Sửa đổi, bổ sung Thông tư số 77/2008/TT-BTC ngày 15/9/2008 hướng dẫn thi hành một số biện pháp xử lý nợ đọng thuế
 - ⚫ [87/2010/NĐ-CP](../registry/van-ban/87-2010-nd-cp.yaml) — Quy định chi tiết thi hành một số điều của Luật Thuế xuất khẩu, Thuế nhập khẩu _(hết hiệu lực 2016-09-01)_
 
 ### Thuế GTGT, TTĐB, BVMT ở khâu nhập khẩu (gồm giảm GTGT) `thue/thue-noi-dia-khau-nk`
 
-52 văn bản, 41 chưa hết hiệu lực.
+53 văn bản, 42 chưa hết hiệu lực.
 
 - 🟢 [421/2026/NĐ-CP](../registry/van-ban/421-2026-nd-cp.yaml) — Thay thế Phụ lục II ban hành kèm theo Nghị định số 181/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ quy định chi tiết thi hành một số điều của Luật Thuế giá trị gia tăng được sửa đổi, bổ sung bởi Nghị định số 359/2025/NĐ-CP và Nghị định số 144/2026/NĐ-CP
 - 🟢 [353/NQ-CP](../registry/van-ban/353-nq-cp-2026.yaml) — Phiên họp Chính phủ thường kỳ tháng 10 năm 2026
@@ -568,6 +575,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [23/2021/TT-BTC](../registry/van-ban/23-2021-tt-btc.yaml) — Hướng dẫn việc in, phát hành, quản lý và sử dụng tem điện tử rượu và tem điện tử thuốc lá
 - ⚫ [20/2019/NĐ-CP](../registry/van-ban/20-2019-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 140/2016/NĐ-CP ngày 10 tháng 10 năm 2016 của Chính phủ về lệ phí trước bạ _(hết hiệu lực 2022-03-01)_
 - 🟡 [25/2018/TT-BTC](../registry/van-ban/25-2018-tt-btc.yaml) — Hướng dẫn Nghị định số 146/2017/NĐ-CP ngày 15 tháng 12 năm 2017 của Chính phủ và sửa đổi, bổ sung một số điều của Thông tư số 78/2014/TT-BTC ngày 18 tháng 6 năm 2014 của Bộ Tài chính, Thông tư số 111/2013/TT-BTC ngày 15 tháng 8 năm 2013 của Bộ Tài chính
+- 🟡 [146/2017/NĐ-CP](../registry/van-ban/146-2017-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 100/2016/NĐ-CP ngày 01 tháng 7 năm 2016 và Nghị định số 12/2015/NĐ-CP ngày 12 tháng 02 năm 2015 của Chính phủ
 - ⚫ [304/2016/TT-BTC](../registry/van-ban/304-2016-tt-btc.yaml) — Ban hành Bảng giá tính lệ phí trước bạ đối với ô tô, xe máy _(hết hiệu lực 2019-04-10)_
 - ⚫ [140/2016/NĐ-CP](../registry/van-ban/140-2016-nd-cp.yaml) — Về lệ phí trước bạ _(hết hiệu lực 2022-03-01)_
 - 🟢 [71/2014/QH13](../registry/van-ban/71-2014-qh13.yaml) — Luật sửa đổi, bổ sung một số điều của các Luật về thuế

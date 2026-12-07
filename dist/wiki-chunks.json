@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-07).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 6805,
+ "tong": 6825,
  "chunks": [
   {
    "chunk_id": "dong-bo-quan-diem-phan-loai#1",
@@ -89759,6 +89759,205 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "146-2017-nd-cp#1",
+   "slug": "146-2017-nd-cp",
+   "duong_dan": "wiki/sources/146-2017-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "146/2017/NĐ-CP — Sửa đổi NĐ 100/2016/NĐ-CP và NĐ 12/2015/NĐ-CP về thuế GTGT và thuế TNDN",
+   "muc": "Summary",
+   "noi_dung": "**Nghị định `146/2017/NĐ-CP`** do Chính phủ ban hành ngày **15/12/2017** (hiệu lực thi hành từ **`01/02/2018`** theo Điều 3), sửa đổi, bổ sung một số điều của Nghị định `100/2016/NĐ-CP` (sửa `209/2013/NĐ-CP` về thuế GTGT) và Nghị định `12/2015/NĐ-CP` (sửa `218/2013/NĐ-CP` về thuế TNDN), được Bộ Tài chính hướng dẫn trực tiếp tại **[[sources/25-2018-tt-btc|Thông tư 25/2018/TT-BTC]]**. Về tình trạng hiệu lực hiện tại: **Điều 1** (phần thuế GTGT) đã bị **bãi bỏ trực tiếp từ `01/07/2025`** theo khoản 3 Điều 38 **[[sources/181-2025-nd-cp|Nghị định 181/2025/NĐ-CP]]**; **Điều 2** sửa đổi điểm o khoản 2 Điều 9 Nghị định `218/2013/NĐ-CP` (đã sửa tại `12/2015/NĐ-CP`), trong khi các Nghị định gốc `218/2013/NĐ-CP` và `12/2015/NĐ-CP` đã được thay thế bởi khoản 2 Điều 24 Nghị định `320/2025/NĐ-CP` (từ `15/12/2025`, áp dụng kỳ tính thuế TNDN 2025).",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "thue-gtgt",
+    "hoan-thue",
+    "tai-nguyen-khoang-san",
+    "thue-tndn",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "146/2017/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2018-02-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/12/146.signed.pdf"
+    },
+    {
+     "so_hieu": "25/2018/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2018-05-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2018/3/26235/21977-1-2018499-50025-2018-tt-btc.pdf"
+    },
+    {
+     "so_hieu": "181/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-181-2025-nd-cp-45379.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "146-2017-nd-cp#2",
+   "slug": "146-2017-nd-cp",
+   "duong_dan": "wiki/sources/146-2017-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "146/2017/NĐ-CP — Sửa đổi NĐ 100/2016/NĐ-CP và NĐ 12/2015/NĐ-CP về thuế GTGT và thuế TNDN",
+   "muc": "Metadata",
+   "noi_dung": "| Thuộc tính | Giá trị xác minh (`NGUON_A`) |\n|---|---|\n| **Số hiệu** | `146/2017/NĐ-CP` |\n| **Loại văn bản** | Nghị định (`NGHI_DINH`) |\n| **Cơ quan ban hành** | Chính phủ (`CP`, Thủ tướng **Nguyễn Xuân Phúc** ký) |\n| **Ngày ban hành** | `2017-12-15` (`15/12/2017`) |\n| **Hiệu lực từ** | `2018-02-01` (`01/02/2018` — Điều 3) |\n| **Tình trạng** | `HET_HIEU_LUC_MOT_PHAN` *(Điều 1 bị bãi bỏ từ `01/07/2025` bởi `181/2025/NĐ-CP`; văn bản gốc phần TNDN tại Điều 2 đã được thay thế bởi `320/2025/NĐ-CP` từ `15/12/2025`)* |\n| **Nhánh cây XNK** | `thue/mien-giam-hoan`, `thue/thue-noi-dia-khau-nk` |\n| **Tệp gốc cục bộ** | `raw/download/datafiles.chinhphu.vn/146-2017-nd-cp.pdf` (5 trang scan, `SHA-256: c36034dd29b37fd59f1287a02f13eb75e806d8af5181a4659db2e562f8d7e813`) + `raw/ocr/146-2017-nd-cp.ocr.txt` |",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "thue-gtgt",
+    "hoan-thue",
+    "tai-nguyen-khoang-san",
+    "thue-tndn",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "146/2017/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2018-02-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/12/146.signed.pdf"
+    },
+    {
+     "so_hieu": "181/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-181-2025-nd-cp-45379.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "146-2017-nd-cp#3",
+   "slug": "146-2017-nd-cp",
+   "duong_dan": "wiki/sources/146-2017-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "146/2017/NĐ-CP — Sửa đổi NĐ 100/2016/NĐ-CP và NĐ 12/2015/NĐ-CP về thuế GTGT và thuế TNDN",
+   "muc": "Cấu trúc & Nội dung trọng tâm (4 Điều)",
+   "noi_dung": "- **Điều 1 (Sửa đổi, bổ sung Nghị định `209/2013/NĐ-CP` đã sửa tại `100/2016/NĐ-CP` — đã bị bãi bỏ từ `01/07/2025` theo khoản 3 Điều 38 NĐ `181/2025/NĐ-CP`):**\n  - **Khoản 1 (Sửa đổi khoản 11 Điều 3 NĐ `209/2013/NĐ-CP`):** Quy định sản phẩm xuất khẩu là tài nguyên, khoáng sản khai thác chưa chế biến thành sản phẩm khác hoặc sản phẩm được chế biến trực tiếp từ nguyên liệu chính là tài nguyên, khoáng sản có tổng trị giá tài nguyên, khoáng sản cộng chi phí năng lượng từ **51% giá thành sản xuất** trở lên thuộc diện không chịu thuế GTGT, đồng thời tách các trường hợp chế biến sâu thành sản phẩm khác rồi tiếp tục chế biến thành sản phẩm xuất khẩu được áp dụng thuế suất `0%` nếu đáp ứng điều kiện khoản 2 Điều 12 Luật Thuế GTGT.\n  - **Khoản 2 (Sửa đổi khoản 3 Điều 10 NĐ `209/2013/NĐ-CP`):** Quy định hoàn thuế GTGT theo tháng/quý đối với hàng hóa, dịch vụ xuất khẩu (bao gồm hàng hóa nhập khẩu sau đó xuất khẩu vào khu phi thuế quan hoặc xuất khẩu ra nước ngoài) khi số thuế GTGT đầu vào chưa được khấu trừ từ **300 triệu đồng trở lên**; không hoàn thuế nếu hàng hóa xuất khẩu không thực hiện việc xuất khẩu tại địa bàn hoạt động hải quan; áp dụng cơ chế hoàn thuế trước, kiểm tra sau với người nộp thuế đủ điều kiện.\n- **Điều 2 (Sửa đổi, bổ sung điểm o khoản 2 Điều 9 Nghị định `218/2013/NĐ-CP` đã sửa tại khoản 7 Điều 1 NĐ `12/2015/NĐ-CP`):** Nâng ngưỡng phần chi trích nộp quỹ hưu trí tự nguyện, mua bảo hiểm hưu trí tự nguyện, bảo hiểm nhân thọ cho người lao động lên **03 triệu đồng/tháng/người** khi xác định chi phí được trừ tính thuế TNDN (kèm điều kiện ghi cụ thể điều kiện hưởng và mức hưởng tại hợp đồng lao động, thỏa ước lao động tập thể hoặc quy chế tài chính/thưởng). *(Lưu ý: `218/2013/NĐ-CP` và `12/2015/NĐ-CP` đã được thay thế bởi `320/2025/NĐ-CP` từ `15/12/2025`.)*\n- **Điều 3 & Điều 4:** Hiệu lực thi hành từ `01/02/2018`; giao Bộ Tài chính hướng dẫn thi hành.",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "thue-gtgt",
+    "hoan-thue",
+    "tai-nguyen-khoang-san",
+    "thue-tndn",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "181/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-181-2025-nd-cp-45379.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "146-2017-nd-cp#4",
+   "slug": "146-2017-nd-cp",
+   "duong_dan": "wiki/sources/146-2017-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "146/2017/NĐ-CP — Sửa đổi NĐ 100/2016/NĐ-CP và NĐ 12/2015/NĐ-CP về thuế GTGT và thuế TNDN",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/thue-gtgt-hang-nhap-khau]]\n- [[concepts/doc-tinh-trang-hieu-luc]]",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "thue-gtgt",
+    "hoan-thue",
+    "tai-nguyen-khoang-san",
+    "thue-tndn",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "146-2017-nd-cp#5",
+   "slug": "146-2017-nd-cp",
+   "duong_dan": "wiki/sources/146-2017-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "146/2017/NĐ-CP — Sửa đổi NĐ 100/2016/NĐ-CP và NĐ 12/2015/NĐ-CP về thuế GTGT và thuế TNDN",
+   "muc": "Related sources",
+   "noi_dung": "- [[sources/25-2018-tt-btc]] — Thông tư hướng dẫn Nghị định `146/2017/NĐ-CP`\n- [[sources/181-2025-nd-cp]] — Nghị định quy định chi tiết Luật Thuế GTGT `48/2024/QH15` (khoản 3 Điều 38 bãi bỏ Điều 1 `146/2017/NĐ-CP` từ `01/07/2025`)\n- [[sources/69-2025-tt-btc]] — Thông tư hướng dẫn Luật Thuế GTGT `48/2024/QH15` và NĐ `181/2025/NĐ-CP`\n- [[sources/48-2024-qh15]] — Luật Thuế giá trị gia tăng (hiệu lực từ `01/07/2025`)",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "thue-gtgt",
+    "hoan-thue",
+    "tai-nguyen-khoang-san",
+    "thue-tndn",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "146/2017/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2018-02-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/12/146.signed.pdf"
+    },
+    {
+     "so_hieu": "48/2024/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat48.pdf"
+    },
+    {
+     "so_hieu": "181/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-181-2025-nd-cp-45379.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "146-2025-qh15#1",
    "slug": "146-2025-qh15",
    "duong_dan": "wiki/sources/146-2025-qh15.md",
@@ -123565,6 +123764,16 @@
      "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2018/3/26235/21977-1-2018499-50025-2018-tt-btc.pdf"
     },
     {
+     "so_hieu": "146/2017/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2018-02-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/12/146.signed.pdf"
+    },
+    {
      "so_hieu": "219/2013/TT-BTC",
      "tinh_trang": "HET_HIEU_LUC",
      "hieu_luc_tu": "2014-01-01",
@@ -123617,6 +123826,16 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2018/3/26235/21977-1-2018499-50025-2018-tt-btc.pdf"
+    },
+    {
+     "so_hieu": "146/2017/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2018-02-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/12/146.signed.pdf"
     },
     {
      "so_hieu": "219/2013/TT-BTC",
@@ -123703,6 +123922,16 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/69-btc.signed.pdf"
+    },
+    {
+     "so_hieu": "146/2017/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2018-02-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/12/146.signed.pdf"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -180939,6 +181168,149 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "58-2017-nd-cp#1",
+   "slug": "58-2017-nd-cp",
+   "duong_dan": "wiki/sources/58-2017-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 58/2017/NĐ-CP — Quy định chi tiết một số điều của Bộ luật Hàng hải Việt Nam về quản lý hoạt động hàng hải",
+   "muc": "",
+   "noi_dung": "# Nghị định 58/2017/NĐ-CP — Quy định chi tiết một số điều của Bộ luật Hàng hải Việt Nam về quản lý hoạt động hàng hải",
+   "tags": [
+    "nghi-dinh",
+    "hang-hai",
+    "mot-cua",
+    "thu-tuc",
+    "cang-bien",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "58/2017/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2017-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=189779"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "58-2017-nd-cp#2",
+   "slug": "58-2017-nd-cp",
+   "duong_dan": "wiki/sources/58-2017-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 58/2017/NĐ-CP — Quy định chi tiết một số điều của Bộ luật Hàng hải Việt Nam về quản lý hoạt động hàng hải",
+   "muc": "Tóm tắt",
+   "noi_dung": "**Nghị định số `58/2017/NĐ-CP`** (ban hành ngày **10/05/2017**, có hiệu lực thi hành từ ngày **01/07/2017** theo khoản 1 Điều 124, Thủ tướng Nguyễn Xuân Phúc ký) quy định chi tiết thi hành [[sources/95-2015-qh13]] (Bộ luật Hàng hải Việt Nam 2015) gồm **7 Chương, 126 Điều** và Phụ lục **62 mẫu văn bản** sử dụng trong hoạt động hàng hải. Hiện văn bản **đang còn hiệu lực (`CON_HIEU_LUC`)**.",
+   "tags": [
+    "nghi-dinh",
+    "hang-hai",
+    "mot-cua",
+    "thu-tuc",
+    "cang-bien",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "58/2017/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2017-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=189779"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "58-2017-nd-cp#3",
+   "slug": "58-2017-nd-cp",
+   "duong_dan": "wiki/sources/58-2017-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 58/2017/NĐ-CP — Quy định chi tiết một số điều của Bộ luật Hàng hải Việt Nam về quản lý hoạt động hàng hải",
+   "muc": "Nội dung cốt lõi về thủ tục tàu thuyền & Cơ chế một cửa quốc gia",
+   "noi_dung": "- **Định nghĩa Cơ chế một cửa quốc gia tại cảng (Điều 3 khoản 1–8):** Cho phép người làm thủ tục gửi thông tin, chứng từ điện tử qua Cổng thông tin một cửa quốc gia; các cơ quan quản lý nhà nước chuyên ngành tại cảng biển gồm **Cảng vụ hàng hải, Hải quan cửa khẩu, Biên phòng cửa khẩu cảng, Kiểm dịch y tế, Kiểm dịch động vật, Kiểm dịch thực vật** tiếp nhận và ra quyết định trên hệ thống.\n- **Thẩm quyền xử lý thủ tục chuyên ngành (Điều 80 khoản 2):** Hải quan cửa khẩu xử lý, giải quyết hồ sơ đối với hàng hóa, hành lý, nguyên, nhiên vật liệu trên tàu; Cảng vụ hàng hải tổng hợp kết quả từ các cơ quan chuyên ngành để quyết định cuối cùng cho tàu thuyền nhập cảnh, xuất cảnh, quá cảnh, vào, rời cảng biển.\n- **Thủ tục điện tử & sử dụng chữ ký số (Mục 3 Chương IV, Điều 82–86):** Bộ Tài chính chủ trì, phối hợp với Bộ Giao thông vận tải và các bộ, ngành liên quan hoàn thiện thủ tục điện tử đối với tàu thuyền tại Cổng thông tin một cửa quốc gia; người làm thủ tục không phải nộp, xuất trình giấy tờ giấy tại địa điểm làm thủ tục nếu chứng từ điện tử đáp ứng điều kiện.\n- **Thông báo, xác báo và thời hạn giải quyết (Điều 87–92):** Quy định mốc thông báo tàu biển đến cảng, quá cảnh (chậm nhất `08` giờ trước khi tàu đến hoặc `24` giờ đối với bản khai an ninh tàu biển; `02` giờ trước khi rời cảng), xác báo khi đến sớm/muộn hơn `02` giờ (Điều 88), hồ sơ hải quan tại cảng biển (Bản khai chung, Bản khai hàng hóa, Bản khai thông tin vận đơn thứ cấp, Bản khai hàng hóa nguy hiểm, Bản khai dự trữ của tàu, Bản khai hành lý), và thời hạn cơ quan quản lý nhà nước giải quyết chậm nhất **`01` giờ** kể từ khi nhận đủ hồ sơ hợp lệ (khoản 4 Điều 89, khoản 3 Điều 90).\n- **Hiệu lực & bãi bỏ văn bản cũ (Điều 124):** Có hiệu lực từ `01/07/2017`; bãi bỏ Nghị định `21/2012/NĐ-CP` ngày `21/03/2012` và các Điều `4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 16` của Quyết định `34/2016/QĐ-TTg` ngày `23/08/2016`.",
+   "tags": [
+    "nghi-dinh",
+    "hang-hai",
+    "mot-cua",
+    "thu-tuc",
+    "cang-bien",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "58-2017-nd-cp#4",
+   "slug": "58-2017-nd-cp",
+   "duong_dan": "wiki/sources/58-2017-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 58/2017/NĐ-CP — Quy định chi tiết một số điều của Bộ luật Hàng hải Việt Nam về quản lý hoạt động hàng hải",
+   "muc": "Tình trạng hiệu lực & các văn bản sửa đổi (`CON_HIEU_LUC`)",
+   "noi_dung": "| Văn bản tác động | Ngày ban hành | Nội dung đối chiếu từ nguồn bậc A |\n| --- | --- | --- |\n| [[sources/69-2022-nd-cp]] (`69/2022/NĐ-CP`) | `23/09/2022` | Điều 4 sửa đổi, bổ sung một số quy định của `58/2017/NĐ-CP` (bổ sung nộp/trả hồ sơ trực tuyến; khoản 6, 7 Điều 4 sau đó bị bãi bỏ bởi `74/2023/NĐ-CP`). |\n| `74/2023/NĐ-CP` | `11/10/2023` | Điều 1 sửa đổi, bổ sung phân cấp giải quyết thủ tục hành chính và thay thế một số mẫu văn bản (`42, 43, 44, 47, 48, 57, 58`) tại Phụ lục của `58/2017/NĐ-CP`. |\n| `34/2025/NĐ-CP` | `25/02/2025` | Điều 1 tiếp tục sửa đổi, bổ sung nhiều điều của `58/2017/NĐ-CP` (như Điều 1, Điều 3, Điều 6, Điều 8, Điều 13, Điều 14, Điều 20, Điều 22...) về quản lý hoạt động hàng hải. |",
+   "tags": [
+    "nghi-dinh",
+    "hang-hai",
+    "mot-cua",
+    "thu-tuc",
+    "cang-bien",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "69/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-10-30",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206596"
+    },
+    {
+     "so_hieu": "58/2017/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2017-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=189779"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "58-2017-nd-cp#5",
+   "slug": "58-2017-nd-cp",
+   "duong_dan": "wiki/sources/58-2017-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 58/2017/NĐ-CP — Quy định chi tiết một số điều của Bộ luật Hàng hải Việt Nam về quản lý hoạt động hàng hải",
+   "muc": "Nguồn & đối chiếu",
+   "noi_dung": "- Toàn văn lời văn Công báo số `377+378` ngày `28/05/2017` (`raw/download/congbaocdn.chinhphu.vn/58-2017-nd-cp.pdf`, 83 trang) và Phụ lục 62 mẫu văn bản tại Công báo số `379+380` (`raw/download/congbaocdn.chinhphu.vn/17647-1-2017379-38058-2017-nd-cp.pdf`, 87 trang).\n- [[sources/95-2015-qh13]] — Bộ luật Hàng hải Việt Nam 2015 (văn bản gốc được hướng dẫn).\n- [[sources/69-2022-nd-cp]] — Nghị định sửa đổi, bổ sung một số điều của các nghị định trong lĩnh vực hàng hải.\n- [[concepts/thu-tuc-hai-quan-xnk]], [[concepts/doc-tinh-trang-hieu-luc]].",
+   "tags": [
+    "nghi-dinh",
+    "hang-hai",
+    "mot-cua",
+    "thu-tuc",
+    "cang-bien",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "581-chq-nvthq-2026#1",
    "slug": "581-chq-nvthq-2026",
    "duong_dan": "wiki/sources/581-chq-nvthq-2026.md",
@@ -187657,6 +188029,16 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206596"
+    },
+    {
+     "so_hieu": "58/2017/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2017-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=189779"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -187687,6 +188069,16 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206596"
+    },
+    {
+     "so_hieu": "58/2017/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2017-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=189779"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -190204,6 +190596,210 @@
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2014-tt-btc#1",
+   "slug": "72-2014-tt-btc",
+   "duong_dan": "wiki/sources/72-2014-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "72/2014/TT-BTC — Hoàn thuế GTGT đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mang theo khi xuất cảnh",
+   "muc": "Summary",
+   "noi_dung": "**Thông tư `72/2014/TT-BTC`** do Bộ Tài chính ban hành ngày **30/05/2014**, có hiệu lực thi hành từ **`01/07/2014`** (khoản 1 Điều 25, thay thế Thông tư `58/2012/TT-BTC` và Quyết định `1317/QĐ-BTC` thí điểm theo Quyết định `05/2012/QĐ-TTg`), quy định về hoàn thuế giá trị gia tăng (**GTGT**) đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mua tại Việt Nam mang theo khi xuất cảnh qua sân bay quốc tế, cảng biển quốc tế đủ điều kiện. Thông tư đã được sửa đổi, bổ sung một phần bởi **[[sources/92-2019-tt-btc|Thông tư 92/2019/TT-BTC]]** (hiệu lực `01/07/2020`) và **hết hiệu lực từ `01/07/2026`** khi **[[sources/84-2026-tt-btc|Thông tư 84/2026/TT-BTC]]** thay thế toàn bộ cả `72/2014/TT-BTC` và `92/2019/TT-BTC` (trừ điều khoản chuyển tiếp tại Điều 17 Thông tư `84/2026/TT-BTC`).",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "hoan-thue-gtgt",
+    "nguoi-nuoc-ngoai",
+    "xuat-canh",
+    "hai-quan",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "72/2014/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2014-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "84/2026/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [
+      "92/2019/TT-BTC"
+     ],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/07/tt-72.signed.pdf"
+    },
+    {
+     "so_hieu": "92/2019/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "84/2026/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2019/12/30750/30037-1-2020241-24292-2019-tt-btc.pdf"
+    },
+    {
+     "so_hieu": "84/2026/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/84-btc.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2014-tt-btc#2",
+   "slug": "72-2014-tt-btc",
+   "duong_dan": "wiki/sources/72-2014-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "72/2014/TT-BTC — Hoàn thuế GTGT đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mang theo khi xuất cảnh",
+   "muc": "Metadata",
+   "noi_dung": "| Thuộc tính | Giá trị xác minh (`NGUON_A`) |\n|---|---|\n| **Số hiệu** | `72/2014/TT-BTC` |\n| **Loại văn bản** | Thông tư (`THONG_TU`) |\n| **Cơ quan ban hành** | Bộ Tài chính (`BTC`, Thứ trưởng **Đỗ Hoàng Anh Tuấn** ký KT. Bộ trưởng) |\n| **Ngày ban hành** | `2014-05-30` (`30/05/2014`) |\n| **Hiệu lực từ** | `2014-07-01` (`01/07/2014` — khoản 1 Điều 25) |\n| **Hết hiệu lực từ** | `2026-07-01` (`01/07/2026` — thay thế bởi `84/2026/TT-BTC`, trừ Điều 17 chuyển tiếp) |\n| **Tình trạng** | `HET_HIEU_LUC` |\n| **Nhánh cây XNK** | `thue/mien-giam-hoan`, `hai-quan/thu-tuc` |\n| **Tệp gốc cục bộ** | `raw/download/datafiles.chinhphu.vn/72-2014-tt-btc.pdf` (27 trang scan, `SHA-256: 84e510316efd568d14c8c67d630058317ac2b46433876912a20eba64971da1c2`) + `raw/ocr/72-2014-tt-btc.ocr.txt` |",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "hoan-thue-gtgt",
+    "nguoi-nuoc-ngoai",
+    "xuat-canh",
+    "hai-quan",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "72/2014/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2014-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "84/2026/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [
+      "92/2019/TT-BTC"
+     ],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/07/tt-72.signed.pdf"
+    },
+    {
+     "so_hieu": "84/2026/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/84-btc.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2014-tt-btc#3",
+   "slug": "72-2014-tt-btc",
+   "duong_dan": "wiki/sources/72-2014-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "72/2014/TT-BTC — Hoàn thuế GTGT đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mang theo khi xuất cảnh",
+   "muc": "Cấu trúc & Nội dung trọng tâm (3 Mục, 26 Điều + 9 Phụ lục)",
+   "noi_dung": "- **Mục 1 — Những quy định chung (Điều 1–10):**\n  - Phạm vi điều chỉnh, đối tượng áp dụng (người nước ngoài/người Việt Nam định cư ở nước ngoài, trừ thành viên tổ bay/đoàn thủy thủ; cơ quan hải quan, thuế, doanh nghiệp bán hàng, ngân hàng thương mại đại lý hoàn thuế).\n  - Yêu cầu bố trí quầy kiểm tra hóa đơn kiêm tờ khai hoàn thuế, hàng hóa tại khu vực làm thủ tục/kiểm tra thẻ lên tàu và quầy trả tiền hoàn thuế trong khu vực cách ly; khách nộp hóa đơn kiêm tờ khai và xuất trình hàng hóa **chậm nhất 30 phút** trước giờ tàu bay/tàu biển khởi hành (khoản 5 Điều 5).\n- **Mục 2 — Những quy định cụ thể (Điều 11–23):**\n  - **Điều 11 (Điều kiện hàng hóa được hoàn thuế):** Không thuộc danh mục cấm xuất khẩu/quản lý chuyên ngành; chịu thuế GTGT; không thuộc diện cấm đưa lên tàu bay; hóa đơn kiêm tờ khai hoàn thuế lập trong tối đa **60 ngày** tính đến ngày xuất cảnh; trị giá hàng mua tại 01 cửa hàng trong 01 ngày tối thiểu **02 triệu đồng** trở lên.\n  - **Điều 12 (Số tiền hoàn & phí dịch vụ):** Người nước ngoài được hoàn **85%** tổng số tiền thuế GTGT của hàng hóa đủ điều kiện; ngân hàng thương mại đại lý hưởng phí dịch vụ **15%**.\n  - **Điều 13–23:** Thủ tục công nhận/chấm dứt doanh nghiệp bán hàng hoàn thuế (`03`/`07` ngày làm việc), lựa chọn/chấm dứt ngân hàng thương mại làm đại lý (`03`/`07`/`10` ngày làm việc), in/lập hóa đơn kiêm tờ khai hoàn thuế (Phụ lục 3), kiểm tra hải quan, chi trả tiền hoàn thuế, thanh toán hoàn trả ngân sách và chế độ báo cáo.\n- **Mục 3 — Tổ chức thực hiện (Điều 24–26):** Quy định chuyển tiếp thí điểm, hiệu lực từ `01/07/2014` và tổ chức thực hiện.",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "hoan-thue-gtgt",
+    "nguoi-nuoc-ngoai",
+    "xuat-canh",
+    "hai-quan",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2014-tt-btc#4",
+   "slug": "72-2014-tt-btc",
+   "duong_dan": "wiki/sources/72-2014-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "72/2014/TT-BTC — Hoàn thuế GTGT đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mang theo khi xuất cảnh",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[concepts/thue-gtgt-hang-nhap-khau]]\n- [[concepts/doc-tinh-trang-hieu-luc]]",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "hoan-thue-gtgt",
+    "nguoi-nuoc-ngoai",
+    "xuat-canh",
+    "hai-quan",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2014-tt-btc#5",
+   "slug": "72-2014-tt-btc",
+   "duong_dan": "wiki/sources/72-2014-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "72/2014/TT-BTC — Hoàn thuế GTGT đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mang theo khi xuất cảnh",
+   "muc": "Related sources",
+   "noi_dung": "- [[sources/92-2019-tt-btc]] — Thông tư sửa đổi, bổ sung một số điều tại `72/2014/TT-BTC` (hiệu lực `01/07/2020`)\n- [[sources/84-2026-tt-btc]] — Thông tư thay thế toàn bộ `72/2014/TT-BTC` và `92/2019/TT-BTC` từ `01/07/2026`\n- [[sources/181-2025-nd-cp]] — Nghị định quy định chi tiết Luật Thuế GTGT (Điều 33, Phụ lục IV)\n- [[sources/252-2026-nd-cp]] — Nghị định quy định chi tiết Luật Quản lý thuế `108/2025/QH15`",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "hoan-thue-gtgt",
+    "nguoi-nuoc-ngoai",
+    "xuat-canh",
+    "hai-quan",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "72/2014/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2014-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "84/2026/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [
+      "92/2019/TT-BTC"
+     ],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/07/tt-72.signed.pdf"
+    },
+    {
+     "so_hieu": "92/2019/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "84/2026/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2019/12/30750/30037-1-2020241-24292-2019-tt-btc.pdf"
+    },
+    {
+     "so_hieu": "108/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=216541"
+    }
+   ],
    "canh_bao_hieu_luc": false
   },
   {
@@ -200282,6 +200878,32 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-181-2025-nd-cp-45379.htm"
+    },
+    {
+     "so_hieu": "72/2014/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2014-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "84/2026/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [
+      "92/2019/TT-BTC"
+     ],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/07/tt-72.signed.pdf"
+    },
+    {
+     "so_hieu": "92/2019/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "84/2026/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2019/12/30750/30037-1-2020241-24292-2019-tt-btc.pdf"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -200314,6 +200936,32 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/84-btc.signed.pdf"
+    },
+    {
+     "so_hieu": "72/2014/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2014-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "84/2026/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [
+      "92/2019/TT-BTC"
+     ],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/07/tt-72.signed.pdf"
+    },
+    {
+     "so_hieu": "92/2019/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "84/2026/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2019/12/30750/30037-1-2020241-24292-2019-tt-btc.pdf"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -200356,6 +201004,32 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-181-2025-nd-cp-45379.htm"
+    },
+    {
+     "so_hieu": "72/2014/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2014-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "84/2026/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [
+      "92/2019/TT-BTC"
+     ],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/07/tt-72.signed.pdf"
+    },
+    {
+     "so_hieu": "92/2019/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "84/2026/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2019/12/30750/30037-1-2020241-24292-2019-tt-btc.pdf"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -205553,6 +206227,235 @@
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "92-2019-tt-btc#1",
+   "slug": "92-2019-tt-btc",
+   "duong_dan": "wiki/sources/92-2019-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "92/2019/TT-BTC — Sửa đổi, bổ sung Thông tư 72/2014/TT-BTC về hoàn thuế GTGT cho người nước ngoài xuất cảnh",
+   "muc": "Summary",
+   "noi_dung": "**Thông tư `92/2019/TT-BTC`** do Bộ Tài chính ban hành ngày **31/12/2019**, có hiệu lực thi hành từ **`01/07/2020`** (khoản 1 Điều 4), sửa đổi, bổ sung một số điều tại **[[sources/72-2014-tt-btc|Thông tư 72/2014/TT-BTC]]** nhằm điện tử hóa quy trình hoàn thuế GTGT cho người nước ngoài xuất cảnh qua Hệ thống quản lý hoàn thuế GTGT của Tổng cục Hải quan. Thông tư này **hết hiệu lực từ `01/07/2026`** khi **[[sources/84-2026-tt-btc|Thông tư 84/2026/TT-BTC]]** thay thế cả `72/2014/TT-BTC` và `92/2019/TT-BTC`; riêng **khoản 2, 3, 5, 6 Điều 1** Thông tư `92/2019/TT-BTC` tiếp tục được dẫn áp dụng chuyển tiếp theo Điều 17 Thông tư `84/2026/TT-BTC` trong thời gian hệ thống điện tử mới chưa hoàn thành kết nối.",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "hoan-thue-gtgt",
+    "nguoi-nuoc-ngoai",
+    "xuat-canh",
+    "hai-quan",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "92/2019/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "84/2026/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2019/12/30750/30037-1-2020241-24292-2019-tt-btc.pdf"
+    },
+    {
+     "so_hieu": "72/2014/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2014-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "84/2026/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [
+      "92/2019/TT-BTC"
+     ],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/07/tt-72.signed.pdf"
+    },
+    {
+     "so_hieu": "84/2026/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/84-btc.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "92-2019-tt-btc#2",
+   "slug": "92-2019-tt-btc",
+   "duong_dan": "wiki/sources/92-2019-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "92/2019/TT-BTC — Sửa đổi, bổ sung Thông tư 72/2014/TT-BTC về hoàn thuế GTGT cho người nước ngoài xuất cảnh",
+   "muc": "Metadata",
+   "noi_dung": "| Thuộc tính | Giá trị xác minh (`NGUON_A`) |\n|---|---|\n| **Số hiệu** | `92/2019/TT-BTC` |\n| **Loại văn bản** | Thông tư (`THONG_TU`) |\n| **Cơ quan ban hành** | Bộ Tài chính (`BTC`, Thứ trưởng **Vũ Thị Mai** ký KT. Bộ trưởng) |\n| **Ngày ban hành** | `2019-12-31` (`31/12/2019`) |\n| **Hiệu lực từ** | `2020-07-01` (`01/07/2020` — khoản 1 Điều 4) |\n| **Hết hiệu lực từ** | `2026-07-01` (`01/07/2026` — thay thế bởi `84/2026/TT-BTC`, trừ khoản 2, 3, 5, 6 Điều 1 chuyển tiếp theo Điều 17 `84/2026/TT-BTC`) |\n| **Tình trạng** | `HET_HIEU_LUC` |\n| **Nhánh cây XNK** | `thue/mien-giam-hoan`, `hai-quan/thu-tuc` |\n| **Tệp gốc cục bộ** | `raw/download/congbaocdn.chinhphu.vn/92-2019-tt-btc.pdf` (30 trang có lớp chữ ký số VPCP, Công báo số `241 + 242` ngày `26/02/2020`, `SHA-256: 48444e5af0119accc26cc04029aaa42fbe1d37fba15458e6bc3b2e035746730d`) |",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "hoan-thue-gtgt",
+    "nguoi-nuoc-ngoai",
+    "xuat-canh",
+    "hai-quan",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "92/2019/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "84/2026/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2019/12/30750/30037-1-2020241-24292-2019-tt-btc.pdf"
+    },
+    {
+     "so_hieu": "84/2026/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/84-btc.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "92-2019-tt-btc#3",
+   "slug": "92-2019-tt-btc",
+   "duong_dan": "wiki/sources/92-2019-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "92/2019/TT-BTC — Sửa đổi, bổ sung Thông tư 72/2014/TT-BTC về hoàn thuế GTGT cho người nước ngoài xuất cảnh",
+   "muc": "Cấu trúc & Nội dung trọng tâm (4 Điều + Phụ lục)",
+   "noi_dung": "- **Điều 1 (17 khoản sửa đổi, bổ sung Thông tư `72/2014/TT-BTC`):**\n  - **Khoản 1–2:** Cập nhật căn cứ thủ tục hải quan/quản lý thuế tại Điều 3 và **bổ sung Điều 4a** về Hệ thống quản lý hoàn thuế GTGT cho người nước ngoài do Tổng cục Hải quan xây dựng, vận hành và cơ chế cấp tài khoản, ký số trao đổi dữ liệu giữa Hải quan, Thuế, Ngân hàng thương mại và Doanh nghiệp bán hàng.\n  - **Khoản 3–6:** Sửa đổi trách nhiệm doanh nghiệp bán hàng (Điều 6: lập, ký số, truyền hóa đơn kiêm tờ khai hoàn thuế lên Hệ thống hoặc lập bản giấy khi Hệ thống sự cố), ngân hàng thương mại (Điều 7), cơ quan hải quan (Điều 8: truyền thông tin, thông báo vi phạm trong ngày/ngày làm việc tiếp theo) và cơ quan thuế (Điều 9). *(Lưu ý: khoản 2, 3, 5, 6 Điều 1 được tiếp tục áp dụng chuyển tiếp theo Điều 17 Thông tư `84/2026/TT-BTC` khi Hệ thống điện tử mới chưa hoàn thành kết nối.)*\n  - **Khoản 7–11:** Sửa đổi quy định đối chiếu Kho bạc Nhà nước (Điều 10), dẫn chiếu điều kiện hàng hóa theo NĐ `69/2018/NĐ-CP` và thời hạn hóa đơn tối đa **60 ngày** (Điều 11), thủ tục công nhận/chấm dứt doanh nghiệp bán hàng và ngân hàng đại lý (Điều 13–15, yêu cầu cam kết tham gia Hệ thống và thông tin chữ ký số).\n  - **Khoản 12–17:** Sửa đổi lập/sử dụng hóa đơn kiêm tờ khai hoàn thuế, kiểm tra thực tế và xác nhận trên Hệ thống của hải quan (Điều 19), hoàn trả tiền thuế qua tiền mặt hoặc thẻ quốc tế của ngân hàng (Điều 20), thanh toán hoàn trả định kỳ tối đa **05 ngày làm việc/lần** (Điều 21), chế độ báo cáo (Điều 23) và thay thế các Phụ lục 1, 2, 3, 7, 8 kèm bổ sung Phụ lục 10, 11.\n- **Điều 2 (Các nội dung bãi bỏ):** Bãi bỏ khoản 5 Điều 10, khoản 4 Điều 15, khoản 5 Điều 18 và Phụ lục 4 của Thông tư `72/2014/TT-BTC`.\n- **Điều 3 & Điều 4:** Điều khoản chuyển tiếp bổ sung chữ ký số/tài khoản Hệ thống cho doanh nghiệp đã công nhận trước đó; hiệu lực thi hành từ `01/07/2020`.",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "hoan-thue-gtgt",
+    "nguoi-nuoc-ngoai",
+    "xuat-canh",
+    "hai-quan",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "72/2014/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2014-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "84/2026/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [
+      "92/2019/TT-BTC"
+     ],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/07/tt-72.signed.pdf"
+    },
+    {
+     "so_hieu": "84/2026/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/84-btc.signed.pdf"
+    },
+    {
+     "so_hieu": "69/2018/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2018-05-15",
+     "het_hieu_luc_tu": "2026-09-05",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "292/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=193756&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "92-2019-tt-btc#4",
+   "slug": "92-2019-tt-btc",
+   "duong_dan": "wiki/sources/92-2019-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "92/2019/TT-BTC — Sửa đổi, bổ sung Thông tư 72/2014/TT-BTC về hoàn thuế GTGT cho người nước ngoài xuất cảnh",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[concepts/thue-gtgt-hang-nhap-khau]]\n- [[concepts/doc-tinh-trang-hieu-luc]]",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "hoan-thue-gtgt",
+    "nguoi-nuoc-ngoai",
+    "xuat-canh",
+    "hai-quan",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "92-2019-tt-btc#5",
+   "slug": "92-2019-tt-btc",
+   "duong_dan": "wiki/sources/92-2019-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "92/2019/TT-BTC — Sửa đổi, bổ sung Thông tư 72/2014/TT-BTC về hoàn thuế GTGT cho người nước ngoài xuất cảnh",
+   "muc": "Related sources",
+   "noi_dung": "- [[sources/72-2014-tt-btc]] — Thông tư gốc được sửa đổi, bổ sung một số điều\n- [[sources/84-2026-tt-btc]] — Thông tư thay thế `72/2014/TT-BTC` và `92/2019/TT-BTC` từ `01/07/2026` (Điều 17 giữ áp dụng chuyển tiếp khoản 2, 3, 5, 6 Điều 1 `92/2019/TT-BTC`)\n- [[sources/146-2017-nd-cp]] — Nghị định được dẫn làm căn cứ ban hành Thông tư `92/2019/TT-BTC`",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "hoan-thue-gtgt",
+    "nguoi-nuoc-ngoai",
+    "xuat-canh",
+    "hai-quan",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "72/2014/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2014-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "84/2026/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [
+      "92/2019/TT-BTC"
+     ],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/07/tt-72.signed.pdf"
+    },
+    {
+     "so_hieu": "92/2019/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "84/2026/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2019/12/30750/30037-1-2020241-24292-2019-tt-btc.pdf"
+    }
+   ],
    "canh_bao_hieu_luc": false
   },
   {

@@ -117,11 +117,7 @@ flowchart LR
   n_103_2006_N__CP["103/2006/NĐ-CP<br/>hết hiệu lực"]
   n_66_2026_TT_BKHCN["66/2026/TT-BKHCN<br/>còn hiệu lực"]
   n_69_2022_N__CP["69/2022/NĐ-CP<br/>hết hiệu lực một phần"]
-  n_70_2016_N__CP["70/2016/NĐ-CP<br/>chưa có trong sổ"]
-  n_37_2017_N__CP["37/2017/NĐ-CP<br/>chưa có trong sổ"]
-  n_29_2017_N__CP["29/2017/NĐ-CP<br/>chưa có trong sổ"]
-  n_58_2017_N__CP["58/2017/NĐ-CP<br/>chưa có trong sổ"]
-  n_05_2017_N__CP["05/2017/NĐ-CP<br/>chưa có trong sổ"]
+  n_58_2017_N__CP["58/2017/NĐ-CP<br/>còn hiệu lực"]
   n_76_VBHN_VPQH["76-VBHN/VPQH<br/>còn hiệu lực"]
   n_105_2016_QH13["105/2016/QH13<br/>còn hiệu lực"]
   n_28_2018_QH14["28/2018/QH14<br/>hết hiệu lực"]
@@ -190,11 +186,7 @@ flowchart LR
   n_60_2019_TT_BTC -->|sửa đổi từ 2019-10-15| n_39_2015_TT_BTC
   n_65_2023_N__CP -->|thay thế từ 2023-08-23| n_103_2006_N__CP
   n_66_2026_TT_BKHCN -->|sửa đổi từ 2027-01-01| n_11_2015_TT_BKHCN
-  n_69_2022_N__CP -->|sửa đổi| n_70_2016_N__CP
-  n_69_2022_N__CP -->|sửa đổi| n_37_2017_N__CP
-  n_69_2022_N__CP -->|sửa đổi| n_29_2017_N__CP
   n_69_2022_N__CP -->|sửa đổi| n_58_2017_N__CP
-  n_69_2022_N__CP -->|sửa đổi| n_05_2017_N__CP
   n_76_VBHN_VPQH -->|hợp nhất| n_105_2016_QH13
   n_76_VBHN_VPQH -->|hợp nhất| n_28_2018_QH14
   n_76_VBHN_VPQH -->|hợp nhất| n_44_2024_QH15
@@ -883,8 +875,6 @@ flowchart LR
   n_127_2022_N__CP["127/2022/NĐ-CP<br/>hết hiệu lực"]
   n_25_2018_TT_BTC["25/2018/TT-BTC<br/>hết hiệu lực một phần"]
   n_219_2013_TT_BTC["219/2013/TT-BTC<br/>hết hiệu lực"]
-  n_78_2014_TT_BTC["78/2014/TT-BTC<br/>chưa có trong sổ"]
-  n_111_2013_TT_BTC["111/2013/TT-BTC<br/>chưa có trong sổ"]
   n_25_2026_NQ_CP["25/2026/NQ-CP<br/>còn hiệu lực"]
   n_72_2026_N__CP["72/2026/NĐ-CP<br/>còn hiệu lực"]
   n_2551_Q__BTC["2551/QĐ-BTC<br/>còn hiệu lực"]
@@ -910,8 +900,8 @@ flowchart LR
   n_69_2025_TT_BTC["69/2025/TT-BTC<br/>còn hiệu lực"]
   n_73_2025_N__CP["73/2025/NĐ-CP<br/>còn hiệu lực"]
   n_84_2026_TT_BTC["84/2026/TT-BTC<br/>còn hiệu lực"]
-  n_72_2014_TT_BTC["72/2014/TT-BTC<br/>chưa có trong sổ"]
-  n_92_2019_TT_BTC["92/2019/TT-BTC<br/>chưa có trong sổ"]
+  n_72_2014_TT_BTC["72/2014/TT-BTC<br/>hết hiệu lực"]
+  n_92_2019_TT_BTC["92/2019/TT-BTC<br/>hết hiệu lực"]
   n_86_2026_TT_BTC["86/2026/TT-BTC<br/>còn hiệu lực"]
   n_06_2021_TT_BTC["06/2021/TT-BTC<br/>hết hiệu lực"]
   n_38_2015_TT_BTC["38/2015/TT-BTC<br/>còn hiệu lực"]
@@ -954,8 +944,6 @@ flowchart LR
   n_206_2025_N__CP -->|bãi bỏ toàn bộ từ 2025-07-15| n_127_2022_N__CP
   n_21_2025_N__CP -->|sửa đổi tên Điều 9 và khoản 1 Điều 9 (kéo dài Chương trình ưu đãi thuế công nghiệp hỗ trợ ô tô đến ngày 31/12/2027) từ 2025-02-10| n_26_2023_N__CP
   n_25_2018_TT_BTC -->|sửa đổi khoản 23 Điều 4, khoản 4 Điều 18 từ 2018-05-01| n_219_2013_TT_BTC
-  n_25_2018_TT_BTC -->|sửa đổi tiết e điểm 2.2, tiết b điểm 2.6, điểm 2.11 và điểm 2.30 khoản 2 Điều 6 từ 2018-05-01| n_78_2014_TT_BTC
-  n_25_2018_TT_BTC -->|sửa đổi điểm b khoản 4 Điều 2 từ 2018-05-01| n_111_2013_TT_BTC
   n_25_2026_NQ_CP -->|sửa đổi Kéo dài thời hạn áp dụng Nghị định số 72/2026/NĐ-CP từ ngày 01/05/2026 đến hết ngày 30/06/2026 (sau đó được Điều 1 Nghị quyết 43/2026/NQ-CP tiếp tục kéo dài đến hết ngày 31/12/2026) từ 2026-05-01| n_72_2026_N__CP
   n_25_2026_NQ_CP -->|sửa đổi Quy định mức thuế suất thuế nhập khẩu ưu đãi 0% đối với 3 mã hàng nguyên liệu sản xuất xăng, dầu: 2710.19.20 (Dầu thô đã tách phần nhẹ), 2710.19.89 (Dầu trung khác và các chế phẩm) và 2711.19.00 (Loại khác) từ 2026-05-01| n_26_2023_N__CP
   n_2551_Q__BTC -->|sửa đổi Đính chính lỗi kỹ thuật ký hiệu mẫu 01/XSBHĐC và 01/BK-XSBHĐC thành 01/XSBHDCMG-CNKD và 01/BK-XSBHDCMG tại khoản 5 Điều 99 Thông tư 89/2026/TT-BTC từ 2026-09-15| n_89_2026_TT_BTC
@@ -982,6 +970,8 @@ flowchart LR
   n_86_2026_TT_BTC -->|bãi bỏ khoản 64, 65, 67, 68, 71 Điều 1 từ 2026-07-01| n_39_2018_TT_BTC
   n_86_2026_TT_BTC -->|bãi bỏ khoản 58, 60, 61 Điều 1 từ 2026-07-01| n_121_2025_TT_BTC
   n_89_2026_TT_BTC -->|thay thế từ 2026-07-01| n_103_2014_TT_BTC
+  n_92_2019_TT_BTC -->|sửa đổi Điều 3, Điều 4a (bổ sung), khoản 2/6/7/8 Điều 6, khoản 9 Điều 7, khoản 4/5/7/7a Điều 8, khoản 2/2a/8 Điều 9, khoản 2 Điều 10, khoản 1/5 Điều 11, Điều 13, khoản 3 Điều 14, khoản 2/3 Điều 15, khoản 1 Điều 18, khoản 2 Điều 19, khoản 2 Điều 20, Điều 21, khoản 2/3/4 Điều 23 và các Phụ lục từ 2020-07-01| n_72_2014_TT_BTC
+  n_92_2019_TT_BTC -->|bãi bỏ khoản 5 Điều 10, khoản 4 Điều 15, khoản 5 Điều 18 và Phụ lục 4 từ 2020-07-01| n_72_2014_TT_BTC
 ```
 
 ## Xử phạt vi phạm hành chính, cưỡng chế, khiếu nại

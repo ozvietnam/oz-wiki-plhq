@@ -7,15 +7,15 @@
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-07).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "thong_ke": {
-  "tong_thuc_the": 3942,
-  "tong_diem_neo_dieu_khoan": 5525,
-  "so_dieu_khoan_nguon_a_da_quet": 15029,
+  "tong_thuc_the": 3944,
+  "tong_diem_neo_dieu_khoan": 5527,
+  "so_dieu_khoan_nguon_a_da_quet": 15060,
   "theo_nhom": {
    "LOAI_HINH_HAI_QUAN": 40,
    "QUY_CHUAN_TIEU_CHUAN": 67,
-   "CHUNG_TU_BIEU_MAU": 967,
+   "CHUNG_TU_BIEU_MAU": 968,
    "THU_TUC_CHUYEN_NGANH": 27,
-   "THOI_HAN_LUAT_DINH": 1532,
+   "THOI_HAN_LUAT_DINH": 1533,
    "CO_QUAN_THAM_QUYEN": 27,
    "BIEN_PHAP_PVTM": 24,
    "HOA_CHAT_CAS": 1258
@@ -76343,6 +76343,54 @@
    "van": "903b0f69a12f56da675ab6d3e2c0afe5f698c8e40c96587157a332b127a61114"
   },
   {
+   "id": "ct:mau-so:58-2017-nd-cp:44",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 44",
+   "ten": "Mẫu số 44 (58/2017/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 44",
+    "Mẫu số 44 58/2017/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "58/2017/nđ-cp",
+    "ct:mau-so:58-2017-nd-cp:44",
+    "mau-so:58-2017-nd-cp:44",
+    "mẫu số 44",
+    "mẫu số 44 (58/2017/nđ-cp)",
+    "mẫu số 44 58/2017/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "58/2017/nd-cp",
+    "ct:mau-so:58-2017-nd-cp:44",
+    "mau so 44",
+    "mau so 44 (58/2017/nd-cp)",
+    "mau so 44 58/2017/nd-cp",
+    "mau-so:58-2017-nd-cp:44"
+   ],
+   "van_ban_can_cu": [
+    "58/2017/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:58-2017-nd-cp:d:88:k:1",
+     "so_hieu": "58/2017/NĐ-CP",
+     "vi_tri": [
+      253,
+      262
+     ],
+     "khop_nguyen_van": "Mẫu số 44",
+     "van_tay": "8b7ab0cdf143c677ea17cb142cb61c502bc99f08b9a7571deb133d06db8e795a"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "44",
+    "so_hieu_van_ban": "58/2017/NĐ-CP"
+   },
+   "van": "705a1caee354036adf77f58d0151cab234eb008fc69304e0529754296f2d5774"
+  },
+  {
    "id": "ct:mau-so:60-2019-tt-btc:02-dmbx-2015",
    "nhom": "CHUNG_TU_BIEU_MAU",
    "lop_du_lieu": "RUT_TU_LUAT",
@@ -145649,6 +145697,57 @@
     "dieu": "1"
    },
    "van": "95ad77590299d023db182afeab55710d49ede1ad2b0c2a4dce41e6a54ce9788e"
+  },
+  {
+   "id": "th:vb:58-2017-nd-cp:d:89:k:4:3",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "01_GIO",
+   "ten": "Chậm nhất 01 giờ (58/2017/NĐ-CP, Điều 89 khoản 4)",
+   "tu_khoa_dong_nghia": [
+    "Chậm nhất 01 giờ",
+    "1 giờ"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "01_gio",
+    "1 giờ",
+    "58/2017/nđ-cp",
+    "chậm nhất 01 giờ",
+    "chậm nhất 01 giờ (58/2017/nđ-cp, điều 89 khoản 4)",
+    "th:vb:58-2017-nd-cp:d:89:k:4:3",
+    "vb:58-2017-nd-cp:d:89:k:4:3"
+   ],
+   "khoa_khong_dau": [
+    "01_gio",
+    "1 gio",
+    "58/2017/nd-cp",
+    "cham nhat 01 gio",
+    "cham nhat 01 gio (58/2017/nd-cp, dieu 89 khoan 4)",
+    "th:vb:58-2017-nd-cp:d:89:k:4:3",
+    "vb:58-2017-nd-cp:d:89:k:4:3"
+   ],
+   "van_ban_can_cu": [
+    "58/2017/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:58-2017-nd-cp:d:89:k:4",
+     "so_hieu": "58/2017/NĐ-CP",
+     "vi_tri": [
+      3,
+      19
+     ],
+     "khop_nguyen_van": "Chậm nhất 01 giờ",
+     "van_tay": "e75987b0d2ee7f00b4c97d789cd81c381ceb5d579acbb30e2b410e27a281f3d9"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 1,
+    "don_vi": "GIO",
+    "id_dieu": "vb:58-2017-nd-cp:d:89:k:4",
+    "dieu": "89"
+   },
+   "van": "4579cffae987f46087165d1e75fca55cff990437f68f4aab14d941905dfb7154"
   },
   {
    "id": "th:vb:59-2018-nd-cp:d:1:k:11:1406",
