@@ -313,6 +313,21 @@ function fmtHoi(res) {
     }
   }
 
+  const ngan3 = res.goi_bang_chung_quyet_dinh?.ngan_3_ngoai_le_va_cua_khac_phuc;
+  if (Array.isArray(ngan3) && ngan3.length) {
+    lines.push('', 'Ngoại lệ & Cửa khắc phục (Ngăn 3):');
+    for (const m of ngan3) {
+      lines.push(`• [${m.quan_he || m.loai_menh_de}] ${m.unit_eid || m.norm_id}: ${m.trich_yeu || ''}`);
+    }
+  }
+  const phaHe = res.goi_bang_chung_quyet_dinh?.ngan_4_pha_he_va_canh_bao?.pha_he_thay_the;
+  if (Array.isArray(phaHe) && phaHe.length) {
+    lines.push('', 'Phả hệ lịch sử (Ngăn 4):');
+    for (const ph of phaHe) {
+      lines.push(`• ${ph.so_hieu} [${ph.tinh_trang}]${ph.bi_thay_the_boi?.length ? ` -> thay bởi ${ph.bi_thay_the_boi.join(', ')}` : ''}`);
+    }
+  }
+
   if (res.canh_bao?.length) {
     lines.push('', 'Lưu ý hiệu lực:');
     for (const cb of res.canh_bao) lines.push(`  - ${cb}`);

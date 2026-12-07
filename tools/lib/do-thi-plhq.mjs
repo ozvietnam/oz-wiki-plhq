@@ -15,6 +15,7 @@ import { dungPhongVeThuongMai } from './phong-ve-thuong-mai.mjs';
 import { chuanHoaMaDieu, napSuaDoiDieu } from './sua-doi-dieu.mjs';
 import { dungThuTucChuyenNganh } from './thu-tuc-chuyen-nganh.mjs';
 import { idDieuKhoan, LOP_DU_LIEU, nutBieuHs, tinhVanTay } from './van-tay.mjs';
+import { xacDinhPhamViApDungVanBan } from './adapters/norm-graph-sqlite-adapter.mjs';
 import { dungWikiDist } from './wiki-dist.mjs';
 import { dungXuatXuFta } from './xuat-xu-fta.mjs';
 
@@ -60,10 +61,16 @@ export const LOAI_CANH_DO_THI = Object.freeze([
   'QUY_TAC_THAM_DINH_CO',
   'AP_BIEN_PHAP_PVTM',
   'CHINH_SACH_NHOM_HS',
-  // BAC_2_TAT_DINH — dẫn chiếu điều khoản ghim vị trí ký tự & SHA-256
+  // BAC_2_TAT_DINH — dẫn chiếu điều khoản
   'DAN_CHIEU_DIEU',
   // BAC_3_BO_TRO — trang wiki dẫn nguồn
   'WIKI_DAN_NGUON',
+]);
+
+export const LOAI_CANH_MENH_DE_V2 = Object.freeze([
+  'NGOAI_LE_CUA',
+  'KHAC_PHUC_CHO',
+  'THAY_THE_QUY_PHAM',
 ]);
 
 const LOAI_DINH_SET = new Set(LOAI_DINH_DO_THI);
@@ -262,6 +269,7 @@ export function dungDoThiPlhq(so, root = ROOT, today = homNay(), bundles = {}) {
       loai_van_ban: d.loai,
       ten: d.ten,
       tinh_trang: d.tinh_trang,
+      pham_vi_ap_dung: xacDinhPhamViApDungVanBan(d),
       ...(chuanNgay(d.ngay_ban_hanh) ? { ngay_ban_hanh: chuanNgay(d.ngay_ban_hanh) } : {}),
       hieu_luc_tu: chuanNgay(d.hieu_luc_tu),
       het_hieu_luc_tu: chuanNgay(d.het_hieu_luc_tu),

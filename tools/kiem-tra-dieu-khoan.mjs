@@ -13,6 +13,7 @@ const RE_SHA256 = /^[0-9a-f]{64}$/i;
 const RE_CONG_BAO_HEADER = /^(?:[ \t]*\d{1,4}[ \t]*(?:\r?\n)+)?[ \t]*CÔNG BÁO\/Số[^\r\n]*(?:(?:\r?\n)+[ \t]*\d{1,4}[ \t]*(?=\r?\n|$))?/gim;
 // Giữ tương thích lùi cho các tệp Công báo đã trích trên main trước khi gộp xóa số trang đứng trước CÔNG BÁO/Số.
 const RE_CONG_BAO_HEADER_CHI_DONG = /^\s*CÔNG BÁO\/Số[^\r\n]*(?:\r?\n+\s*\d{1,4}\s*(?=\r?\n|$))?/gim;
+const RE_CHU_KY_SO_KIEM_TRA = /^(?:Ký bởi|Cơ quan|Ngày ký)\s*:[^\r\n]*/gim;
 const MAX_PDFTOTEXT_BUFFER = 64 * 1024 * 1024;
 const NGUONG_KY_TU_LOP_CHU = 50;
 
@@ -27,6 +28,13 @@ export function chuanHoaKhopNguyenVan(text) {
     .toLowerCase()
     .replace(/[^\p{L}\p{N}]+/gu, ' ')
     .trim();
+}
+
+export function compactAlnumNfc(text) {
+  return String(text ?? '')
+    .normalize('NFC')
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, '');
 }
 
 function phatHienPdftotext() {
@@ -45,7 +53,9 @@ function tachTrang(rawText) {
 }
 
 function boHeaderCongBaoDauTrang(pageText) {
-  return String(pageText ?? '').replace(RE_CONG_BAO_HEADER, '');
+  return String(pageText ?? '')
+    .replace(RE_CONG_BAO_HEADER, '')
+    .replace(RE_CHU_KY_SO_KIEM_TRA, '');
 }
 
 function boHeaderCongBaoChiDong(pageText) {
@@ -143,9 +153,15 @@ function khopTrongLat(pageNorms, start, end, normNoiDung) {
   return pageNorms.slice(start, end).filter(Boolean).join(' ').includes(normNoiDung);
 }
 
-function khopTrongCuaSo(normPages, cleanNormPages, start, end, normNoiDung) {
-  return khopTrongLat(normPages, start, end, normNoiDung)
-    || khopTrongLat(cleanNormPages, start, end, normNoiDung);
+function khopTrongCuaSo(normPages, cleanNormPages, start, end, normNoiDung, compactNeedle = '') {
+  if (khopTrongLat(normPages, start, end, normNoiDung) || khopTrongLat(cleanNormPages, start, end, normNoiDung)) {
+    return true;
+  }
+  if (!compactNeedle) return false;
+  const compactSlice = cleanNormPages.slice(start, end).filter(Boolean).join('').replace(/\s+/g, '');
+  if (compactSlice.includes(compactNeedle)) return true;
+  const rawCompactSlice = normPages.slice(start, end).filter(Boolean).join('').replace(/\s+/g, '');
+  return rawCompactSlice.includes(compactNeedle);
 }
 
 function layNormPagesRaw(docRes) {
@@ -182,31 +198,35 @@ function layLegacyNormPagesRaw(docRes, raw) {
 
 function kiemTraKhopTrenTaiLieu(docRes, it, normNoiDung) {
   const { pages, out } = docRes;
+  const compactNeedle = compactAlnumNfc(it?.noi_dung || normNoiDung);
   if (!docRes._normPages) {
     docRes._normPages = pages.map((p) => chuanHoaKhopNguyenVan(p));
     docRes._cleanNormPages = pages.map((p) => chuanHoaKhopNguyenVan(boHeaderCongBaoDauTrang(p)));
   }
   // Phương án đối chiếu phụ bằng trích -raw (xem _trichRaw): chỉ chạy khi layout không khớp.
-  if (it.trang_pdf != null) {
-    const p = it.trang_pdf;
-    if (p < 1 || p > pages.length) {
+  const pageStart = it.trang_dau ?? it.trang_pdf;
+  const pageEnd = it.trang_cuoi ?? it.trang_pdf;
+  if (pageStart != null) {
+    const p = pageStart;
+    const pEnd = pageEnd != null && pageEnd >= p ? pageEnd : p;
+    if (p < 1 || pEnd > pages.length) {
       return {
         ok: false,
-        reason: `trang_pdf=${p} ngoài khoảng 1..${pages.length}`,
+        reason: `trang_pdf=${it.trang_pdf}${it.trang_cuoi ? `..${it.trang_cuoi}` : ''} ngoài khoảng 1..${pages.length}`,
       };
     }
     const start = Math.max(0, p - 2);
-    const end = Math.min(pages.length, p + 1);
-    if (khopTrongCuaSo(docRes._normPages, docRes._cleanNormPages, start, end, normNoiDung)) return { ok: true };
+    const end = Math.min(pages.length, pEnd + 1);
+    if (khopTrongCuaSo(docRes._normPages, docRes._cleanNormPages, start, end, normNoiDung, compactNeedle)) return { ok: true };
     const raw = layNormPagesRaw(docRes);
-    if (raw && khopTrongCuaSo(raw.norm, raw.clean, start, end, normNoiDung)) return { ok: true, cheDo: 'raw' };
+    if (raw && khopTrongCuaSo(raw.norm, raw.clean, start, end, normNoiDung, compactNeedle)) return { ok: true, cheDo: 'raw' };
     if (pages.length > 1 && khopTrongLat(layLegacyNormPages(docRes), start, end, normNoiDung)) return { ok: true };
     if (raw && raw.pages.length > 1 && khopTrongLat(layLegacyNormPagesRaw(docRes, raw), start, end, normNoiDung)) {
       return { ok: true, cheDo: 'raw' };
     }
     return {
       ok: false,
-      reason: `không khớp nguyên văn tại trang_pdf=${p} (đã kiểm trang ${start + 1}..${end}, layout và -raw)`,
+      reason: `không khớp nguyên văn tại trang_pdf=${p}${pEnd > p ? `..${pEnd}` : ''} (đã kiểm trang ${start + 1}..${end}, layout và -raw)`,
     };
   }
   if (docRes._normOut == null) {
@@ -217,11 +237,14 @@ function kiemTraKhopTrenTaiLieu(docRes, it, normNoiDung) {
   }
   if (docRes._normOut.includes(normNoiDung)) return { ok: true };
   if (pages.length > 1 && docRes._cleanNormOut.includes(normNoiDung)) return { ok: true };
+  if (compactNeedle && docRes._cleanNormOut.replace(/\s+/g, '').includes(compactNeedle)) return { ok: true };
   const raw = layNormPagesRaw(docRes);
   if (raw) {
     const normRawOut = raw.norm.filter(Boolean).join(' ');
     if (normRawOut.includes(normNoiDung)) return { ok: true, cheDo: 'raw' };
-    if (pages.length > 1 && raw.clean.filter(Boolean).join(' ').includes(normNoiDung)) return { ok: true, cheDo: 'raw' };
+    const cleanRawOut = raw.clean.filter(Boolean).join(' ');
+    if (pages.length > 1 && cleanRawOut.includes(normNoiDung)) return { ok: true, cheDo: 'raw' };
+    if (compactNeedle && cleanRawOut.replace(/\s+/g, '').includes(compactNeedle)) return { ok: true, cheDo: 'raw' };
   }
   if (pages.length > 1) {
     const legacyOut = layLegacyNormPages(docRes).filter(Boolean).join(' ');

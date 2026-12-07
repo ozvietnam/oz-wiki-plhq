@@ -60,6 +60,7 @@ _This catalog is updated by /lumi-ingest and /lumi-init._
 - [[concepts/thuoc-theo-luat-duoc-2016]] — Thuốc theo Luật Dược 2016: định nghĩa, phân loại, hệ quả HS
 - [[concepts/duoc-lieu-theo-luat-duoc-2016]] — Dược liệu: định nghĩa, nguồn gốc, cách phân loại theo mức chế biến
 - [[concepts/phan-biet-3004-3005-3006]] — Phân biệt 3004 vs 3005 vs 3006: thuốc dạng liều vs băng/gạc tẩm dược chất vs chế phẩm đặc thù (decision tree)
+- [[concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan]] — Xử phạt khai sai, khai bổ sung hải quan hàng XNK (`10%`/`20%`, ngưỡng miễn `500.000`/`2.000.000 đ` theo `NĐ 169/2026`) và phả hệ 20 năm (`2006–2026`)
 
 ## Sources
 
@@ -126,6 +127,7 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[concepts/vat-lieu-xay-dung-nhap-khau]]
 - [[concepts/vcfeta]]
 - [[concepts/xi-ga]]
+- [[concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan]]
 - [[concepts/xuat-xu-fta]]
 - [[sources/01-2009-tt-bkhcn]]
 - [[sources/01-2018-nd-cp]]

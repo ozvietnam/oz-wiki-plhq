@@ -541,6 +541,28 @@ function dinhDangHoiPhapLuat(res) {
     }
   }
 
+  const ngan3 = Array.isArray(res?.goi_bang_chung_quyet_dinh?.ngan_3_ngoai_le_va_cua_khac_phuc)
+    ? res.goi_bang_chung_quyet_dinh.ngan_3_ngoai_le_va_cua_khac_phuc
+    : [];
+  if (ngan3.length) {
+    lines.push('', '### Ngoại lệ, ngưỡng miễn & cửa khắc phục (`Ngăn 3`)');
+    for (const m of ngan3) {
+      lines.push(`- [${m.quan_he || m.loai_menh_de}] ${m.unit_eid || m.norm_id}: ${m.trich_yeu || ''}`);
+    }
+  }
+
+  const phaHe = Array.isArray(res?.goi_bang_chung_quyet_dinh?.ngan_4_pha_he_va_canh_bao?.pha_he_thay_the)
+    ? res.goi_bang_chung_quyet_dinh.ngan_4_pha_he_va_canh_bao.pha_he_thay_the
+    : [];
+  if (phaHe.length) {
+    lines.push('', '### Phả hệ thay thế lịch sử (`Ngăn 4`)');
+    for (const ph of phaHe) {
+      lines.push(
+        `- ${ph.so_hieu} [${ph.tinh_trang || 'HET_HIEU_LUC'}${ph.het_hieu_luc_tu ? `, hết từ ${ph.het_hieu_luc_tu}` : ''}]${ph.bi_thay_the_boi?.length ? ` -> thay bằng: ${ph.bi_thay_the_boi.join(', ')}` : ''}`,
+      );
+    }
+  }
+
   if (!ketQua.length && !dieuKhoanA.length && !dieuKhoanNhap.length && !sapCoHieuLuc.length) {
     lines.push('', 'Không tìm thấy nội dung phù hợp trong kho wiki và điều khoản nguồn A.');
   }
