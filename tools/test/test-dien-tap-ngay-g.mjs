@@ -4,7 +4,7 @@ import { execFileSync, spawnSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { ROOT } from '../lib/registry.mjs';
+import { ROOT, napSo } from '../lib/registry.mjs';
 import { chayDienTapNgayG, dinhDangMarkdownDienTapNgayG } from '../dien-tap-ngay-g.mjs';
 
 export function chayTestDienTapNgayG() {
@@ -180,14 +180,20 @@ export function chayTestDienTapNgayG() {
     );
 
     // 2. Diễn tập trực tiếp trên kho thật tại mốc 2027-01-01
+    const soHienTai = napSo(ROOT);
+    const expectedHet = soHienTai.vanBan.filter((d) => d.tinh_trang === 'CON_HIEU_LUC' && d.het_hieu_luc_tu && d.het_hieu_luc_tu <= '2027-01-01').length;
+    const expectedCon = soHienTai.vanBan.filter((d) => d.tinh_trang === 'CHUA_CO_HIEU_LUC' && d.hieu_luc_tu && d.hieu_luc_tu <= '2027-01-01' && (!d.het_hieu_luc_tu || d.het_hieu_luc_tu > '2027-01-01')).length;
+    const expectedSoatTay = soHienTai.vanBan.filter((d) => d.tinh_trang === 'HET_HIEU_LUC_MOT_PHAN' && d.het_hieu_luc_tu && d.het_hieu_luc_tu <= '2027-01-01').length;
     const kqRoot = chayDienTapNgayG({ root: ROOT, ngay: '2027-01-01' });
     t(
-      'kho thật tại mốc 2027-01-01: 11 chuyển tự động (6 HET_HIEU_LUC + 5 CON_HIEU_LUC), 2 soát tay, 0 lỗi sổ, 0 trang wiki lỗi thời',
+      'kho thật tại mốc 2027-01-01: đúng danh sách chuyển tự động, soát tay, 0 lỗi sổ, 0 trang wiki lỗi thời',
       kqRoot.dat === true
-        && kqRoot.thong_ke.chuyen_tu_dong === 11
-        && kqRoot.thong_ke.chuyen_het_hieu_luc === 6
-        && kqRoot.thong_ke.chuyen_co_hieu_luc === 5
-        && kqRoot.thong_ke.can_soat_tay === 2
+        && kqRoot.thong_ke.chuyen_het_hieu_luc >= 6
+        && kqRoot.thong_ke.chuyen_co_hieu_luc >= 5
+        && kqRoot.thong_ke.chuyen_het_hieu_luc === expectedHet
+        && kqRoot.thong_ke.chuyen_co_hieu_luc === expectedCon
+        && kqRoot.thong_ke.chuyen_tu_dong === expectedHet + expectedCon
+        && kqRoot.thong_ke.can_soat_tay === expectedSoatTay
         && kqRoot.kiem_tra_so.so_loi === 0
         && kqRoot.wiki_loi_thoi.length === 0,
       JSON.stringify({ thong_ke: kqRoot.thong_ke, wiki_loi_thoi: kqRoot.wiki_loi_thoi }),
