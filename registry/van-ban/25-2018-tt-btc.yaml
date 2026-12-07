@@ -17,14 +17,6 @@ quan_he:
       pham_vi: khoản 23 Điều 4, khoản 4 Điều 18
       tu_ngay: '2018-05-01'
       can_cu: Điều 1, Điều 2 Thông tư 25/2018/TT-BTC
-    - so_hieu: 78/2014/TT-BTC
-      pham_vi: tiết e điểm 2.2, tiết b điểm 2.6, điểm 2.11 và điểm 2.30 khoản 2 Điều 6
-      tu_ngay: '2018-05-01'
-      can_cu: Điều 3 Thông tư 25/2018/TT-BTC
-    - so_hieu: 111/2013/TT-BTC
-      pham_vi: điểm b khoản 4 Điều 2
-      tu_ngay: '2018-05-01'
-      can_cu: Điều 4 Thông tư 25/2018/TT-BTC
 nguon:
   - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2018/3/26235/21977-1-2018499-50025-2018-tt-btc.pdf
     truy_cap: '2026-12-06'
@@ -37,7 +29,7 @@ nguon:
 toan_van: raw/download/congbaocdn.chinhphu.vn/25-2018-tt-btc.pdf
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đã tải và đối chiếu toàn văn PDF Công báo số 499+500 ngày 11-04-2018 (raw/download/congbaocdn.chinhphu.vn/25-2018-tt-btc.pdf, 7 trang có lớp chữ ký số VPCP, SHA-256 e42cbdf9dbff1904346583e81097e954dffc3837b009df0c64eddd61aa36ffa4, Thứ trưởng Đỗ Hoàng Anh Tuấn ký), Cổng Công báo (26235) và Cổng Pháp luật Quốc gia phapluat.gov.vn (docGUId=128846, đồng bộ CSDLQG vbpl.vn ItemID=128846): ban hành 16-03-2018, hiệu lực từ 01-05-2018 (Điều 5 khoản 1; khoản 2 áp dụng cho trường hợp phát sinh từ 01-02-2018 theo NĐ 146/2017/NĐ-CP). Tình trạng hiện tại trên phapluat.gov.vn là Hết hiệu lực một phần (HHL1P): Điều 1 và Điều 2 (sửa đổi khoản 23 Điều 4 và khoản 4 Điều 18 Thông tư 219/2013/TT-BTC về thuế GTGT tài nguyên/khoáng sản xuất khẩu và hoàn thuế GTGT hàng xuất khẩu) đã hết hiệu lực từ 01-07-2025 khi Luật Thuế GTGT 48/2024/QH15, Nghị định 181/2025/NĐ-CP và Thông tư 69/2025/TT-BTC thay thế Thông tư 219/2013/TT-BTC; Điều 3 sửa đổi Thông tư 78/2014/TT-BTC (TNDN) và Điều 4 sửa đổi Thông tư 111/2013/TT-BTC (TNCN).'
+  pham_vi: 'Đã tải và đối chiếu toàn văn PDF Công báo số 499+500 ngày 11-04-2018 (raw/download/congbaocdn.chinhphu.vn/25-2018-tt-btc.pdf, 7 trang có lớp chữ ký số VPCP, SHA-256 e42cbdf9dbff1904346583e81097e954dffc3837b009df0c64eddd61aa36ffa4, Thứ trưởng Đỗ Hoàng Anh Tuấn ký), Cổng Công báo (26235) và Cổng Pháp luật Quốc gia phapluat.gov.vn (docGUId=128846, đồng bộ CSDLQG vbpl.vn ItemID=128846): ban hành 16-03-2018, hiệu lực từ 01-05-2018 (Điều 5 khoản 1; khoản 2 áp dụng cho trường hợp phát sinh từ 01-02-2018 theo NĐ 146/2017/NĐ-CP). Tình trạng hiện tại trên phapluat.gov.vn là Hết hiệu lực một phần (HHL1P): Điều 1 và Điều 2 (sửa đổi khoản 23 Điều 4 và khoản 4 Điều 18 Thông tư 219/2013/TT-BTC về thuế GTGT tài nguyên/khoáng sản xuất khẩu và hoàn thuế GTGT hàng xuất khẩu) đã hết hiệu lực từ 01-07-2025 khi Luật Thuế GTGT 48/2024/QH15, Nghị định 181/2025/NĐ-CP và Thông tư 69/2025/TT-BTC thay thế Thông tư 219/2013/TT-BTC; Điều 3 (sửa 78/2014/TT-BTC về thuế TNDN) và Điều 4 (sửa 111/2013/TT-BTC về thuế TNCN) thuộc thuế nội địa nên chưa mở mục riêng trong sổ đăng ký PLHQ.'
   hieu_luc_da_doi_chieu: true
   ngay: '2026-12-06'
   boi: antigravity@ozvietnam
@@ -57,7 +49,7 @@ xac_minh:
     - dieu: 5
       trang_pdf: 7
       noi_dung: 'Điều 5. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 5 năm 2018. 2. Các trường hợp phát sinh từ ngày 01/02/2018, chịu sự điều chỉnh của Nghị định số 146/2017/NĐ-CP được thực hiện theo quy định tại Nghị định số 146/2017/NĐ-CP và hướng dẫn tại Điều 1, Điều 2, khoản 2, 3, 4 Điều 3 Thông tư này.'
-ghi_chu: 'Hết hiệu lực một phần: phần sửa đổi TT 219/2013/TT-BTC (Điều 1, Điều 2) hết hiệu lực từ 01/07/2025 theo TT 69/2025/TT-BTC; còn Điều 3 (sửa TT 78/2014/TT-BTC) và Điều 4 (sửa TT 111/2013/TT-BTC).'
+ghi_chu: 'Hết hiệu lực một phần: phần sửa đổi TT 219/2013/TT-BTC (Điều 1, Điều 2) hết hiệu lực từ 01/07/2025 theo TT 69/2025/TT-BTC; Điều 3 (sửa 78/2014/TT-BTC về thuế TNDN) và Điều 4 (sửa 111/2013/TT-BTC về thuế TNCN) thuộc thuế nội địa nên chưa mở mục riêng trong sổ đăng ký PLHQ.'
 tu_khoa:
   - hoan-thue-gtgt
   - tai-nguyen-khoang-san

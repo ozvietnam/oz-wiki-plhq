@@ -1,0 +1,64 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 72/2014/TT-BTC
+loai: THONG_TU
+ten: Quy định về hoàn thuế giá trị gia tăng đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mang theo khi xuất cảnh
+co_quan: BTC
+ngay_ban_hanh: '2014-05-30'
+hieu_luc_tu: '2014-07-01'
+het_hieu_luc_tu: '2026-07-01'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - thue/mien-giam-hoan
+  - hai-quan/thu-tuc
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/07/tt-72.signed.pdf
+    truy_cap: '2026-12-07'
+  - url: https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=174751
+    truy_cap: '2026-12-07'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/72-2014-tt-btc.pdf
+  - raw/ocr/72-2014-tt-btc.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã tải và đối chiếu toàn văn PDF ký số bậc A (raw/download/datafiles.chinhphu.vn/72-2014-tt-btc.pdf, 27 trang scan, SHA-256 84e510316efd568d14c8c67d630058317ac2b46433876912a20eba64971da1c2, bản OCR raw/ocr/72-2014-tt-btc.ocr.txt, Thứ trưởng Đỗ Hoàng Anh Tuấn ký) và vanban.chinhphu.vn (docid=174751): gồm 3 Mục, 26 Điều và 09 Phụ lục, ban hành 30-05-2014, hiệu lực từ 01-07-2014 (khoản 1 Điều 25; thay thế Thông tư 58/2012/TT-BTC, Quyết định 1317/QĐ-BTC hướng dẫn Quyết định 05/2012/QĐ-TTg — các văn bản tiền thân này chưa mở mục riêng trong sổ đăng ký PLHQ nên không khai vào quan_he). Đã được sửa đổi, bổ sung bởi Thông tư 92/2019/TT-BTC (hiệu lực 01-07-2020) và bị thay thế toàn bộ từ 01-07-2026 bởi Thông tư 84/2026/TT-BTC (khoản 1 Điều 16, trừ điều khoản chuyển tiếp tại Điều 17 Thông tư 84/2026/TT-BTC).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-07'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      trang_pdf: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh Thông tư này quy định về hoàn thuế giá trị gia tăng đối với hàng hoá của người nước ngoài, người Việt Nam định cư tai nước ngoài'
+    - dieu: 2
+      khoan: 1
+      trang_pdf: 2
+      noi_dung: '1) Người nước ngoài, người Việt Nam định cư ở nước ngoài, trừ thành viên của Tổ bay theo quy định của pháp luật về hàng không, thành viên của Đoàn thủy thủ theo quy định của pháp luật về hàng hải (sau đây gọi tắt là người nước ngoài) mang hộ chiếu hoặc giây tờ nhập xuất cảnh do nước ngoài cap còn giá trị và sử dụng giấy tờ đó để nhập xuất cảnh Việt Nam, mua hàng hóa tại Việt Nam và mang theo hàng hoá ra nước ngoài qua các cửa khâu hoàn thuế.'
+    - dieu: 5
+      khoan: 5
+      trang_pdf: 3
+      noi_dung: '5. Nộp hóa đơn kiêm tờ khai hoàn thuế và xuất trình nàng hóa chậm nhất 30 phút để cơ quan hải quan kiểm tra trước khi tàu bay/tàu biên khởi hành.'
+    - dieu: 11
+      khoan: 5
+      trang_pdf: 7
+      noi_dung: '5, Hàng hoá mua tại Việt Nam, có hoá đơn kiêm tờ khai hoàn thuế được lập trong thời gian tối đa 60 (sáu mươi) ngày tính đến ngày người nước ngoài xuât cảnh.'
+    - dieu: 11
+      khoan: 6
+      trang_pdf: 7
+      noi_dung: '6. Trị giá hàng hoá ghi trên hoá đơn kiêm tờ khai hoàn thuế mua tại 01 (một) cửa hàng trong 01 (một) ngày (kê cả cộng gộp nhiều hoá đơn mua hàng trong cùng 01 ngảy tại 01 cửa hàng) tối thiểu từ 02 (hai) triệu đồng trở lên.'
+    - dieu: 12
+      khoan: 2
+      trang_pdf: 8
+      noi_dung: '2. Số tiền thuế giá trị gia tăng người nước ngoài được hoan bằng 85% (tám mươi lăm phan trăm) trên tổng số tiền thuế giá trị gia tăng của sô hàng hóa đủ điều kiện được hoàn thuế giá trị gia tăng do người nước ngoài mang theo khi xuất cảnh qua cửa khẩu hoàn thuế.'
+    - dieu: 17
+      khoan: 1
+      trang_pdf: 11
+      noi_dung: '1. Thời điểm hoàn thuế giá trị gia tăng cho người nước ngoài xuất cảnh được thực hiện ngay sau khi người nước ngoài hoàn thành thủ tục kiểm tra hóa đơn kiêm tờ khai hoàn thuế tại quầy hoàn thuế của ngân hàng thương mại làm đại lý hoàn thuế và trước giờ lên tàu bay/tàu biển của chuyên bay/chuyén tau người nước ngoài xuất cảnh.'
+    - dieu: 25
+      khoan: 1
+      trang_pdf: 15
+      noi_dung: '1. Thông tư này có hiệu lực thi hành kể từ ngày 01/07/2014, thay thé Thông tư số 58/2012/TT-BTC ngày 12/4/2012 của Bộ trướng Bộ Tài chính'
+ghi_chu: 'Hết hiệu lực từ 01/07/2026: bị thay thế bởi Thông tư 84/2026/TT-BTC (khoản 1 Điều 16, trừ điều khoản chuyển tiếp tại Điều 17). Tiền thân sửa đổi: TT 92/2019/TT-BTC; các văn bản 2012-2013 dẫn chiếu trong Thông tư (58/2012/TT-BTC, 05/2012/QĐ-TTg, 209/2013/NĐ-CP) chưa mở mục riêng trong sổ đăng ký PLHQ.'
+tu_khoa:
+  - hoan-thue-gtgt
+  - nguoi-nuoc-ngoai
+  - xuat-canh
+  - hoa-don-kiem-to-khai

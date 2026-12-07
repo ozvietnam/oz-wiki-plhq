@@ -1,0 +1,65 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 92/2019/TT-BTC
+loai: THONG_TU
+ten: Sửa đổi, bổ sung một số điều tại Thông tư số 72/2014/TT-BTC ngày 30 tháng 5 năm 2014 quy định về hoàn thuế giá trị gia tăng đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mang theo khi xuất cảnh
+co_quan: BTC
+ngay_ban_hanh: '2019-12-31'
+hieu_luc_tu: '2020-07-01'
+het_hieu_luc_tu: '2026-07-01'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - thue/mien-giam-hoan
+  - hai-quan/thu-tuc
+quan_he:
+  sua_doi:
+    - so_hieu: 72/2014/TT-BTC
+      pham_vi: Điều 3, Điều 4a (bổ sung), khoản 2/6/7/8 Điều 6, khoản 9 Điều 7, khoản 4/5/7/7a Điều 8, khoản 2/2a/8 Điều 9, khoản 2 Điều 10, khoản 1/5 Điều 11, Điều 13, khoản 3 Điều 14, khoản 2/3 Điều 15, khoản 1 Điều 18, khoản 2 Điều 19, khoản 2 Điều 20, Điều 21, khoản 2/3/4 Điều 23 và các Phụ lục
+      tu_ngay: '2020-07-01'
+      can_cu: Điều 1 Thông tư 92/2019/TT-BTC
+  bai_bo:
+    - so_hieu: 72/2014/TT-BTC
+      pham_vi: khoản 5 Điều 10, khoản 4 Điều 15, khoản 5 Điều 18 và Phụ lục 4
+      tu_ngay: '2020-07-01'
+      can_cu: Điều 2 Thông tư 92/2019/TT-BTC
+nguon:
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2019/12/30750/30037-1-2020241-24292-2019-tt-btc.pdf
+    truy_cap: '2026-12-07'
+  - url: https://congbao.chinhphu.vn/van-ban/thong-tu-so-92-2019-tt-btc-30750.htm
+    truy_cap: '2026-12-07'
+  - url: https://phapluat.gov.vn/legal-documents/142619
+    truy_cap: '2026-12-07'
+toan_van: raw/download/congbaocdn.chinhphu.vn/92-2019-tt-btc.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã tải và đối chiếu toàn văn PDF Công báo số 241+242 ngày 26-02-2020 (raw/download/congbaocdn.chinhphu.vn/92-2019-tt-btc.pdf, 30 trang có lớp chữ ký số VPCP ngày 17-03-2020, SHA-256 48444e5af0119accc26cc04029aaa42fbe1d37fba15458e6bc3b2e035746730d, Thứ trưởng Vũ Thị Mai ký), Cổng Công báo (30750) và Cổng Pháp luật Quốc gia phapluat.gov.vn (142619): gồm 4 Điều và các Phụ lục (1, 2, 3, 7, 8, 10, 11), ban hành 31-12-2019, hiệu lực từ 01-07-2020 (khoản 1 Điều 4). Đã hết hiệu lực từ 01-07-2026 khi Thông tư 84/2026/TT-BTC thay thế cả 72/2014/TT-BTC và 92/2019/TT-BTC (khoản 1 Điều 16); riêng khoản 2, 3, 5, 6 Điều 1 Thông tư 92/2019/TT-BTC tiếp tục áp dụng chuyển tiếp theo Điều 17 Thông tư 84/2026/TT-BTC trong thời gian Hệ thống xử lý dữ liệu điện tử hải quan và các hệ thống liên quan chưa hoàn thành kết nối.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-07'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      khoan: 2
+      trang_pdf: 2
+      noi_dung: '2. Bổ sung Điều 4a như sau: “Điều 4a. Hệ thống quản lý hoàn thuế giá trị gia tăng cho người nước ngoài và cách truy cập 1. Hệ thống quản lý hoàn thuế giá trị gia tăng cho người nước ngoài (sau đây gọi tắt là Hệ thống) là hệ thống tích hợp, lưu trữ, trao đổi thông tin liên quan đến việc hoàn thuế giá trị gia tăng cho người nước ngoài giữa các cơ quan, tổ chức, cá nhân được quy định tại Thông tư này do Tổng cục Hải quan chịu trách nhiệm xây dựng, quản lý và vận hành.'
+    - dieu: 1
+      khoan: 8
+      trang_pdf: 6
+      noi_dung: '8. Khoản 1, khoản 5 Điều 11 được sửa đổi, bổ sung như sau: “1. Hàng hóa không thuộc Danh mục hàng hóa cấm xuất khẩu; Danh mục hàng hóa xuất khẩu theo giấy phép của Bộ Công Thương hoặc Danh mục hàng hóa xuất khẩu thuộc diện quản lý chuyên ngành quy định tại Nghị định số 69/2018/NĐ-CP ngày 15/5/2018 của Chính phủ và các văn bản hướng dẫn Nghị định này. 5. Hàng hóa mua tại doanh nghiệp bán hàng hoàn thuế giá trị gia tăng, chưa qua sử dụng, còn nguyên đai, nguyên kiện khi mua hàng, có hóa đơn kiêm tờ khai hoàn thuế được lập trong thời gian tối đa 60 (sáu mươi) ngày tính đến ngày người nước ngoài xuất cảnh.”'
+    - dieu: 1
+      khoan: 13
+      trang_pdf: 8
+      noi_dung: '13. Khoản 2 Điều 19 được sửa đổi, bổ sung như sau: “2. Cơ quan hải quan kiểm tra thực tế hàng hóa tại quầy kiểm tra hóa đơn kiêm tờ khai hoàn thuế, hàng hóa.'
+    - dieu: 2
+      trang_pdf: 12
+      noi_dung: 'Điều 2. Các nội dung bãi bỏ 1. Bãi bỏ khoản 5 Điều 10, khoản 4 Điều 15, khoản 5 Điều 18 Thông tư số 72/2014/TT-BTC. 2. Bãi bỏ Phụ lục 4 ban hành kèm theo Thông tư số 72/2014/TT-BTC.'
+    - dieu: 3
+      trang_pdf: 12
+      noi_dung: 'Điều 3. Điều khoản chuyển tiếp 1. Các doanh nghiệp đã được cơ quan thuế công nhận là doanh nghiệp bán hàng hoàn thuế giá trị gia tăng trước ngày Thông tư này có hiệu lực được tiếp tục hoạt động và phải bổ sung thông tin chữ ký số theo mẫu ban hành kèm theo Phụ lục 8 Thông tư này'
+    - dieu: 4
+      trang_pdf: 13
+      noi_dung: 'Điều 4. Hiệu lực thi hành 1. Thông tư này có hiệu lực kể từ ngày 01 tháng 7 năm 2020.'
+ghi_chu: 'Hết hiệu lực từ 01/07/2026: bị thay thế bởi Thông tư 84/2026/TT-BTC (khoản 1 Điều 16); lưu ý khoản 2, 3, 5, 6 Điều 1 Thông tư 92/2019/TT-BTC được dẫn áp dụng chuyển tiếp theo Điều 17 Thông tư 84/2026/TT-BTC khi Hệ thống điện tử chưa hoàn thành kết nối.'
+tu_khoa:
+  - hoan-thue-gtgt
+  - nguoi-nuoc-ngoai
+  - xuat-canh
+  - hoa-don-kiem-to-khai
