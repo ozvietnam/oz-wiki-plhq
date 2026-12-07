@@ -1,0 +1,59 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 72/2020/QH14
+loai: LUAT
+ten: Luật Bảo vệ môi trường
+co_quan: QH
+ngay_ban_hanh: '2020-11-17'
+hieu_luc_tu: '2022-01-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bnnmt
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=202613
+    truy_cap: '2026-12-07'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2020/11/32703/33751-1-20201185-118672-2020-qh14.pdf
+    truy_cap: '2026-12-07'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2020/11/32703/33754-1-20201187-118872-2020-qh14.pdf
+    truy_cap: '2026-12-07'
+toan_van:
+  - raw/download/congbaocdn.chinhphu.vn/72-2020-qh14.pdf
+  - raw/download/congbaocdn.chinhphu.vn/33754-1-20201187-118872-2020-qh14.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu thẻ vanban.chinhphu.vn (docid=202613) và toàn văn 2 phần PDF Công báo số 1185+1186 và 1187+1188 ngày 25-12-2020 (94 trang phần 1, SHA-256 2254ce1fa475bcce0c565f18e25d7ad18dd2fe15a170ef907935498eb4969a70; 70 trang phần 2, SHA-256 a026d3175634d20300e794da652092b3fb83b7d9b8775b8ddc41101f65ef6b46): Quốc hội thông qua ngày 17-11-2020; hiệu lực từ 01-01-2022 (khoản 3 Điều 29 hiệu lực từ 01-02-2021) và thay thế Luật BVMT 55/2014/QH13 (Điều 170). Quy định khung pháp lý về bảo vệ môi trường trong XNK hàng hóa, máy móc cũ, phế liệu (Điều 70, 71), giảm nhẹ phát thải khí nhà kính (Điều 91), bảo vệ tầng ô-dôn (Điều 92) và thị trường các-bon (Điều 139). Đã đối chiếu Nghị định 06/2022/NĐ-CP và các sửa đổi tiếp theo (119/2025/NĐ-CP, 83/2026/NĐ-CP, 112/2026/NĐ-CP, 396/2026/NĐ-CP); đang còn hiệu lực (một số quy định liên quan khác được sửa đổi bởi Luật 146/2025/QH15).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-07'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh Luật này quy định về hoạt động bảo vệ môi trường; quyền, nghĩa vụ và trách nhiệm của cơ quan, tổ chức, cộng đồng dân cư, hộ gia đình và cá nhân trong hoạt động bảo vệ môi trường.'
+      trang_pdf: 1
+      sha256_pdf: 2254ce1fa475bcce0c565f18e25d7ad18dd2fe15a170ef907935498eb4969a70
+    - dieu: 70
+      noi_dung: 'Điều 70. Bảo vệ môi trường trong nhập khẩu, tạm nhập, tái xuất, quá cảnh hàng hóa 1. Tổ chức, cá nhân không nhập khẩu máy móc, thiết bị, phương tiện, nguyên liệu, phế liệu, hàng hóa sau đây: a) Máy móc, thiết bị, phương tiện đã qua sử dụng để phá dỡ, trừ trường hợp quy định tại khoản 2 Điều này; b) Máy móc, thiết bị, phương tiện, hàng hóa, nguyên liệu, phế liệu bị nhiễm bẩn phóng xạ, vi trùng gây bệnh, chất độc khác chưa được tẩy rửa hoặc không có khả năng làm sạch.'
+      trang_pdf: 73
+      sha256_pdf: 2254ce1fa475bcce0c565f18e25d7ad18dd2fe15a170ef907935498eb4969a70
+    - dieu: 71
+      noi_dung: 'Điều 71. Bảo vệ môi trường trong nhập khẩu phế liệu từ nước ngoài 1. Phế liệu nhập khẩu từ nước ngoài vào Việt Nam phải đáp ứng quy chuẩn kỹ thuật môi trường và thuộc Danh mục phế liệu được phép nhập khẩu từ nước ngoài làm nguyên liệu sản xuất do Thủ tướng Chính phủ ban hành.'
+      trang_pdf: 73
+      sha256_pdf: 2254ce1fa475bcce0c565f18e25d7ad18dd2fe15a170ef907935498eb4969a70
+    - dieu: 91
+      khoan: 1
+      noi_dung: 'Điều 91. Giảm nhẹ phát thải khí nhà kính 1. Các khí nhà kính chính là carbon dioxide (CO2), methane (CH4) và nitrous oxide (N2O). Các khí có hàm lượng thấp nhưng có tiềm năng cao gây hiệu ứng nhà kính là hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), sulphur hexafluoride (SF6) và nitrogen trifluoride (NF3).'
+      trang_pdf: 2
+      sha256_pdf: a026d3175634d20300e794da652092b3fb83b7d9b8775b8ddc41101f65ef6b46
+    - dieu: 92
+      khoan: 1
+      noi_dung: 'Điều 92. Bảo vệ tầng ô-dôn 1. Bảo vệ tầng ô-dôn là hoạt động ứng phó với biến đổi khí hậu nhằm ngăn ngừa sự suy giảm tầng ô-dôn, hạn chế tác động có hại của bức xạ cực tím từ Mặt Trời. 2. Nội dung bảo vệ tầng ô-dôn bao gồm: a) Quản lý hoạt động sản xuất, xuất khẩu, nhập khẩu, tiêu thụ và loại trừ các chất làm suy giảm tầng ô-dôn, chất gây hiệu ứng nhà kính được kiểm soát trong khuôn khổ điều ước quốc tế về bảo vệ tầng ô-dôn mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên;'
+      trang_pdf: 4
+      sha256_pdf: a026d3175634d20300e794da652092b3fb83b7d9b8775b8ddc41101f65ef6b46
+    - dieu: 139
+      khoan: 1
+      noi_dung: 'Điều 139. Tổ chức và phát triển thị trường các-bon 1. Thị trường các-bon trong nước gồm các hoạt động trao đổi hạn ngạch phát thải khí nhà kính và tín chỉ các-bon thu được từ cơ chế trao đổi, bù trừ tín chỉ các-bon trong nước và quốc tế phù hợp với quy định của pháp luật và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.'
+      trang_pdf: 44
+      sha256_pdf: a026d3175634d20300e794da652092b3fb83b7d9b8775b8ddc41101f65ef6b46
+    - dieu: 170
+      noi_dung: 'Điều 170. Hiệu lực thi hành 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2022, trừ trường hợp quy định tại khoản 2 Điều này. 2. Khoản 3 Điều 29 của Luật này có hiệu lực thi hành từ ngày 01 tháng 02 năm 2021. 3. Luật Bảo vệ môi trường số 55/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 35/2018/QH14, Luật số 39/2019/QH14 và Luật số 61/2020/QH14 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành.'
+      trang_pdf: 69
+      sha256_pdf: a026d3175634d20300e794da652092b3fb83b7d9b8775b8ddc41101f65ef6b46
+ghi_chu: 'Luật gốc của chuỗi bảo vệ tầng ô-dôn, giảm nhẹ phát thải khí nhà kính, chất HFC và thị trường các-bon (Điều 91, 92, 139), đồng thời quy định điều kiện BVMT khi nhập khẩu phế liệu, tàu biển phá dỡ, hàng hóa đã qua sử dụng (Điều 70, 71). Luật 55/2014/QH13 và một số luật sửa đổi liên quan trong Điều 169–170 chưa lập mục riêng trong sổ nên không khai báo trong quan_he.'

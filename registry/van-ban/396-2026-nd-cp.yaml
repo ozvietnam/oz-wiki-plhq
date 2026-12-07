@@ -1,0 +1,65 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 396/2026/NĐ-CP
+loai: NGHI_DINH
+ten: Sửa đổi, bổ sung một số điều của Nghị định số 06/2022/NĐ-CP ngày 07 tháng 01 năm 2022 của Chính phủ quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn, được sửa đổi, bổ sung bởi Nghị định số 119/2025/NĐ-CP, Nghị định số 83/2026/NĐ-CP và Nghị định số 112/2026/NĐ-CP
+co_quan: CP
+ngay_ban_hanh: '2026-10-26'
+hieu_luc_tu: '2026-12-12'
+tinh_trang: CHUA_CO_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bnnmt
+quan_he:
+  huong_dan:
+    - 72/2020/QH14
+  sua_doi:
+    - so_hieu: 06/2022/NĐ-CP
+      pham_vi: khoản 2 Điều 18, các khoản 6, 7, 8, 9 và bổ sung khoản 10 Điều 20, thay thế Mẫu số 01, 04A, 04G, 05, 06, 07A Phụ lục V
+      tu_ngay: '2026-12-12'
+      can_cu: Điều 1, Điều 2 và khoản 2 Điều 3 NĐ 396/2026/NĐ-CP
+  bai_bo:
+    - so_hieu: 06/2022/NĐ-CP
+      pham_vi: khoản 3 Điều 20a; Mẫu số 11, Mẫu số 12 Phụ lục V
+      tu_ngay: '2026-12-12'
+      can_cu: khoản 1 và điểm g, h khoản 2 Điều 3 NĐ 396/2026/NĐ-CP
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220100
+    truy_cap: '2026-12-07'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/396_2026_nd-cp_26102026_3-signed.signed.pdf
+    truy_cap: '2026-12-07'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/396_2026_nd-cp_26102026_5-signed.pdf
+    truy_cap: '2026-12-07'
+  - url: https://phapluat.gov.vn/legal-documents/ff82ab50-ef03-11f1-bb04-e97fb54a7a9e
+    truy_cap: '2026-12-07'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/396-2026-nd-cp.pdf
+  - raw/download/datafiles.chinhphu.vn/396_2026_nd-cp_26102026_5-signed.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu vanban.chinhphu.vn (docid=220100), phapluat.gov.vn (legal-documents/ff82ab50-ef03-11f1-bb04-e97fb54a7a9e) và toàn văn 2 tệp PDF ký số có lớp chữ (7 trang phần chính SHA-256 64b635ab7b63994a677b5fa08643a06e74eed350b298bd084fe9208ce9c0cbec, Phó Thủ tướng Hồ Quốc Dũng ký ngày 26-10-2026; 13 trang Phụ lục SHA-256 37fbe0c406edfbd2a09a245fbf10734d68d5b17e95af323947d521109e034678): có hiệu lực thi hành từ ngày 12-12-2026 (Điều 4), nên tại thời điểm đối chiếu 07-12-2026 ở trạng thái CHUA_CO_HIEU_LUC. Phân cấp thẩm quyền cho Chủ tịch UBND cấp tỉnh tiếp nhận, giải quyết thủ tục đăng ký tài khoản Hệ thống đăng ký quốc gia và dự án/tín chỉ các-bon theo cơ chế trao đổi, bù trừ trong nước (sửa khoản 2 Điều 18, khoản 6–9 và bổ sung khoản 10 Điều 20, thay thế Mẫu 01/04A/04G/05/06/07A Phụ lục V, bãi bỏ khoản 3 Điều 20a và Mẫu 11/12 Phụ lục V).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-07'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Sửa đổi, bổ sung khoản 2 Điều 18 “2. Đăng ký tài khoản trên Hệ thống đăng ký quốc gia'
+      trang_pdf: 1
+      sha256_pdf: 64b635ab7b63994a677b5fa08643a06e74eed350b298bd084fe9208ce9c0cbec
+    - dieu: 2
+      khoan: 1
+      noi_dung: 'Điều 2. Sửa đổi, bổ sung một số khoản của Điều 20 1. Sửa đổi, bổ sung các khoản 6, 7, 8 và 9 như sau: “6. Đăng ký, điều chỉnh đăng ký dự án theo cơ chế trao đổi, bù trừ tín chỉ các-bon trong nước'
+      trang_pdf: 2
+      sha256_pdf: 64b635ab7b63994a677b5fa08643a06e74eed350b298bd084fe9208ce9c0cbec
+    - dieu: 2
+      khoan: 2
+      noi_dung: '2. Bổ sung khoản 10 vào sau khoản 9 như sau: “10. Trình tự thực hiện các thủ tục: đăng ký, điều chỉnh, hủy đăng ký dự án các-bon rừng; cấp tín chỉ các-bon rừng theo cơ chế, trao đổi bù trừ tín chỉ các bon trong nước áp dụng theo quy định tại Nghị định số 180/2026/NĐ-CP ngày 21 tháng 5 năm 2026 của Chính phủ quy định về dịch vụ hấp thụ và lưu giữ các-bon của rừng.”.'
+      trang_pdf: 6
+      sha256_pdf: 64b635ab7b63994a677b5fa08643a06e74eed350b298bd084fe9208ce9c0cbec
+    - dieu: 3
+      noi_dung: 'Điều 3. Bãi bỏ, thay thế một số khoản của Điều 20a, mẫu tại Phụ lục V 1. Bãi bỏ khoản 3 Điều 20a. 2. Bãi bỏ, thay thế một số mẫu tại Phụ lục V như sau:'
+      trang_pdf: 6
+      sha256_pdf: 64b635ab7b63994a677b5fa08643a06e74eed350b298bd084fe9208ce9c0cbec
+    - dieu: 4
+      noi_dung: 'Điều 4. Điều khoản thi hành 1. Nghị định này có hiệu lực thi hành từ ngày 12 tháng 12 năm 2026.'
+      trang_pdf: 6
+      sha256_pdf: 64b635ab7b63994a677b5fa08643a06e74eed350b298bd084fe9208ce9c0cbec
+ghi_chu: 'Phân cấp thủ tục đăng ký, điều chỉnh, hủy dự án và cấp tín chỉ các-bon trong nước về Chủ tịch UBND cấp tỉnh; tách phần tín chỉ các-bon rừng dẫn chiếu sang NĐ 180/2026/NĐ-CP (chưa lập mục riêng trong sổ). Hiệu lực từ 12-12-2026 (sắp có hiệu lực sau 5 ngày kể từ 07-12-2026).'

@@ -1,0 +1,61 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 05/2020/TT-BCT
+loai: THONG_TU
+ten: Sửa đổi, bổ sung một số điều của Thông tư liên tịch số 47/2011/TTLT-BCT-BTNMT ngày 30 tháng 12 năm 2011 của Bộ trưởng Bộ Công Thương và Bộ trưởng Bộ Tài nguyên và Môi trường quy định việc quản lý nhập khẩu, xuất khẩu và tạm nhập - tái xuất các chất làm suy giảm tầng ô-dôn theo quy định của Nghị định thư Montreal về các chất làm suy giảm tầng ô-dôn
+co_quan: BCT
+ngay_ban_hanh: '2020-03-16'
+hieu_luc_tu: '2020-05-01'
+tinh_trang: HET_HIEU_LUC
+het_hieu_luc_tu: '2024-12-31'
+nhanh:
+  - quan-ly-ngoai-thuong/giay-phep
+quan_he:
+  sua_doi:
+    - so_hieu: 47/2011/TTLT-BCT-BTNMT
+      pham_vi: Thay thế Phụ lục I; bổ sung điểm c khoản 3 Điều 1, Điều 3a, Điều 4a, Điều 6a, khoản 3 Điều 8 và sửa đổi khoản 1 Điều 3 về hạn ngạch và thủ tục XNK các chất HCFC, HFC
+      tu_ngay: '2020-05-01'
+      can_cu: Điều 1 TT 05/2020/TT-BCT
+  bai_bo:
+    - so_hieu: 47/2011/TTLT-BCT-BTNMT
+      pham_vi: khoản 2 Điều 3
+      tu_ngay: '2020-05-01'
+      can_cu: Điều 2 TT 05/2020/TT-BCT
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=199982
+    truy_cap: '2026-12-07'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/05/05-bct.signed.pdf
+    truy_cap: '2026-12-07'
+  - url: https://phapluat.gov.vn/legal-documents/142381
+    truy_cap: '2026-12-07'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=211811
+    truy_cap: '2026-12-07'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/05-2020-tt-bct.pdf
+  - raw/ocr/05-2020-tt-bct.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu vanban.chinhphu.vn (docid=199982), phapluat.gov.vn (legal-documents/142381), docid=211811 (Thông tư 25/2024/TT-BCT) và bản PDF scan 11 trang + OCR (05-bct.signed.pdf, Bộ trưởng Trần Tuấn Anh ký ngày 16-03-2020): có hiệu lực từ 01-05-2020; sửa đổi, bổ sung Thông tư liên tịch 47/2011/TTLT-BCT-BTNMT (bổ sung quản lý hạn ngạch, cấp phép XNK các chất HFC giai đoạn 2020–2028). Trên thực tế, quản lý giấy phép XNK chất HFC chuyển sang Nghị định 06/2022/NĐ-CP từ 01-01-2024 (xem 1798/TCHQ-GSQL) và Thông tư 05/2020/TT-BCT đã hết hiệu lực toàn bộ từ ngày 31-12-2024 do bị Thông tư 25/2024/TT-BCT ngày 15-11-2024 bãi bỏ.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-07'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      khoan: 1
+      noi_dung: 'Điều 1. Sửa đổi, bé sung một số điều của Thông tư liên tịch 47 1. Danh mục các chất HCFC tai Phu luc I quy dinh tai diém a khoan 3 Điều 1 Thông tư liên tịch 47 được thay thê bởi Phụ lục I kèm theo Thông tư này. 2. Bổ sung điểm c vào sau điểm b khoản 3 Điều 1 Thông tư liên tịch 47 như sau:'
+      trang_pdf: 1
+    - dieu: 1
+      khoan: 3
+      noi_dung: '3. Khoản 1 Điều 3 Thông tư liên tịch 47 được sửa đổi như sau: “1. Lượng hạn ngạch nhập khẩu các chất HCFC thuộc Phụ lục I Thông tư này cho từng năm từ ngày 01 tháng 01 năm 2020 đến ngày 31 tháng 12 năm 2028 được quản lý nhập khẩu theo giấy phép của Bộ Công Thương'
+      trang_pdf: 2
+    - dieu: 1
+      khoan: 4
+      noi_dung: '4. Bê sung Điều 3a vào sau Điều 3 Thông tư liên tịch 47 như sau: “Điều 3a. Hạn ngạch nhập khẩu các chất HFC'
+      trang_pdf: 2
+    - dieu: 1
+      khoan: 7
+      noi_dung: '7. Bồ sung khoản 3 vào sau khoản 2 Điều 8 Thông tư liên tịch 47 như sau:'
+      trang_pdf: 3
+    - dieu: 2
+      noi_dung: '_ Điều 2. Bãi bỏ khoản 2 Điều 3 Thông tư liên tịch 47.'
+      trang_pdf: 3
+ghi_chu: 'Hết hiệu lực toàn bộ từ 31-12-2024 (bị Thông tư 25/2024/TT-BCT bãi bỏ; giấy phép HFC chuyển sang 06/2022/NĐ-CP từ 01-01-2024). Lưu ý 25/2024/TT-BCT và Quyết định đính chính 1575/QĐ-BCT chưa có mục riêng trong sổ. Các đoạn noi_dung trong dieu_khoan giữ nguyên văn lớp OCR của bản scan gốc.'
