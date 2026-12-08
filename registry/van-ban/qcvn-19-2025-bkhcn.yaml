@@ -1,0 +1,44 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: QCVN 19:2025/BKHCN
+so_hieu_khac:
+  - QCVN 19/2025/BKHCN
+loai: TIEU_CHUAN
+ten: Quy chuẩn kỹ thuật quốc gia về an toàn và tương thích điện từ đối với sản phẩm chiếu sáng bằng công nghệ LED (ban hành kèm theo Thông tư số 56/2025/TT-BKHCN)
+co_quan: BKHCN
+ngay_ban_hanh: '2025-12-31'
+hieu_luc_tu: '2026-06-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bkhcn
+  - kiem-tra-chuyen-nganh/khung-chat-luong
+nguon:
+  - url: https://congbao.chinhphu.vn/van-ban/thong-tu-so-56-2025-tt-bkhcn-468722.htm
+    truy_cap: '2026-12-07'
+  - url: https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/28/final-56signed-1769573887473960573588.pdf
+    truy_cap: '2026-12-07'
+toan_van: raw/download/congbaocdn.chinhphu.vn/56-2025-tt-bkhcn.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn QCVN 19:2025/BKHCN (trang 3–13 PDF Công báo Số 51 ngày 23-01-2026, SHA-256 8fd5c836a38fbbc781cba5e8d1492b13e0258a1c27e62d02453eba99319a2669): ban hành kèm Thông tư 56/2025/TT-BKHCN ngày 31-12-2025, hiệu lực từ 01-06-2026, thay thế QCVN 19:2019/BKHCN. Quy định yêu cầu an toàn, EMC (EMI/EMS), chứng nhận hợp quy phương thức 1 (Giấy chứng nhận hiệu lực tối đa 3 năm), gắn dấu CR và công bố hợp quy trước khi lưu thông đối với 5 nhóm đèn LED tại Phụ lục A (8539.52.10, 8539.52.90, 9405.11.91, 9405.11.99, 9405.21.90); miễn áp dụng cho đèn chiếu sáng công cộng/đường giao thông, phương tiện giao thông và đèn phòng nổ mỏ hầm lò (Mục 1.1). Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-07'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: '1.1. Phạm vi điều chỉnh Quy chuẩn kỹ thuật này quy định các yêu cầu về an toàn, tương thích điện từ và các yêu cầu về quản lý đối với các sản phẩm chiếu sáng bằng công nghệ LED được quy định tại Phụ lục A của Quy chuẩn kỹ thuật này.'
+      trang_pdf: 5
+      sha256_pdf: 8fd5c836a38fbbc781cba5e8d1492b13e0258a1c27e62d02453eba99319a2669
+    - dieu: 2
+      noi_dung: '2.2. Yêu cầu về tương thích điện từ (EMC) Các sản phẩm chiếu sáng bằng công nghệ LED tại Phụ lục A của Quy chuẩn kỹ thuật này phải bảo đảm nhiễu điện từ (EMI) và miễn nhiễm điện từ (EMS) phù hợp với các tiêu chuẩn tương ứng nêu trong Phụ lục A.'
+      trang_pdf: 8
+      sha256_pdf: 8fd5c836a38fbbc781cba5e8d1492b13e0258a1c27e62d02453eba99319a2669
+    - dieu: 3
+      noi_dung: '3.1. Các sản phẩm chiếu sáng bằng công nghệ LED tại Phụ lục A Quy chuẩn kỹ thuật này được sản xuất, lắp ráp trong nước, nhập khẩu phải được công bố hợp quy theo Quy chuẩn này, gắn dấu hợp quy (dấu CR) và ghi nhãn hàng hóa theo quy định của pháp luật về nhãn hàng hóa trước khi lưu thông trên thị trường.'
+      trang_pdf: 8
+      sha256_pdf: 8fd5c836a38fbbc781cba5e8d1492b13e0258a1c27e62d02453eba99319a2669
+ghi_chu: 'Nạp theo nhu cầu tra cứu (#986). KHÔNG gộp số hiệu 56/2025/TT-BKHCN vào so_hieu_khac vì đã có file 56-2025-tt-bkhcn.yaml riêng. Lưu ý Mục 3.3.2 cho phép xem xét dùng kết quả thử nghiệm phòng lab nước ngoài ISO/IEC 17025 (APAC/ILAC) với lô NK < 10 đơn vị hoặc chi phí thử nghiệm > trị giá lô hàng; Mục 3.4 bóng đèn LED tích hợp > 50V đã chứng nhận EMC theo QCVN 19:2025 không phải chứng nhận QCVN 9:2012/BKHCN.'
+tu_khoa:
+  - qcvn-19-2025
+  - den-led
+  - emc
+  - cong-bo-hop-quy

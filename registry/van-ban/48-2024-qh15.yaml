@@ -1,11 +1,14 @@
 # Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
 so_hieu: 48/2024/QH15
+so_hieu_khac:
+  - Luật 48/2024/QH15
+  - Luật số 48/2024/QH15
 loai: LUAT
 ten: Luật Thuế giá trị gia tăng
 co_quan: QH
 ngay_ban_hanh: '2024-11-26'
 hieu_luc_tu: '2025-07-01'
-tinh_trang: CON_HIEU_LUC
+tinh_trang: HET_HIEU_LUC_MOT_PHAN
 nhanh:
   - thue/thue-noi-dia-khau-nk
   - thue/luat-thue
@@ -25,9 +28,9 @@ nguon:
 toan_van: raw/download/datafiles.chinhphu.vn/48-2024-qh15.pdf
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đã đối chiếu toàn văn PDF Công báo số 1527+1528 ngày 29-12-2024 có lớp chữ trên datafiles.chinhphu.vn (luat48.pdf, 20 trang, SHA-256 8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569): Quốc hội khóa XV kỳ họp thứ 8 thông qua ngày 26-11-2024 (Chủ tịch Quốc hội Trần Thanh Mẫn ký); cấu trúc 4 Chương, 18 Điều. Điều 18 khoản 1 quy định hiệu lực từ ngày 01-07-2025 (riêng quy định mức doanh thu 200 triệu đồng tại khoản 25 Điều 5 và Điều 17 hiệu lực từ 01-01-2026 theo Điều 18 khoản 2); khoản 3 thay thế/hết hiệu lực Luật Thuế GTGT 13/2008/QH12 đã được sửa đổi bởi Luật 31/2013/QH13, 71/2014/QH13 và 106/2016/QH13 (riêng 31/2013/QH13 và 106/2016/QH13 chưa có mục riêng trong sổ). Đã được sửa đổi, bổ sung điểm a khoản 1 Điều 9 bởi Điều 4 Luật 90/2025/QH15 (từ 01-07-2025) và hướng dẫn chi tiết tại Nghị định 181/2025/NĐ-CP. Đang còn hiệu lực.'
+  pham_vi: 'Đã đối chiếu toàn văn PDF Công báo số 1527+1528 ngày 29-12-2024 có lớp chữ trên datafiles.chinhphu.vn (luat48.pdf, 20 trang, SHA-256 8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569) và toàn văn Luật 149/2025/QH15 (Công báo số 42 ngày 22-01-2026): Quốc hội khóa XV kỳ họp thứ 8 thông qua ngày 26-11-2024 (Chủ tịch Quốc hội Trần Thanh Mẫn ký); cấu trúc 4 Chương, 18 Điều. Điều 18 khoản 1 quy định hiệu lực từ ngày 01-07-2025 (riêng khoản 25 Điều 5 và Điều 17 hiệu lực từ 01-01-2026); khoản 3 thay thế/hết hiệu lực Luật Thuế GTGT 13/2008/QH12 đã được sửa đổi bởi Luật 31/2013/QH13, 71/2014/QH13 và 106/2016/QH13 (riêng 31/2013/QH13 và 106/2016/QH13 chưa có mục riêng trong sổ). Đã được sửa đổi, bổ sung điểm a khoản 1 Điều 9 bởi Điều 4 Luật 90/2025/QH15 (từ 01-07-2025), và tiếp tục được sửa đổi, bổ sung (khoản 1 và 25 Điều 5, khoản 5 Điều 9) đồng thời bãi bỏ khoản 3 Điều 12 và điểm c khoản 9 Điều 15 bởi Luật 149/2025/QH15 ngày 11-12-2025 (hiệu lực 01-01-2026). Tình trạng: hết hiệu lực một phần.'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-12-05'
+  ngay: '2026-12-07'
   boi: antigravity@ozvietnam
   dieu_khoan:
     - dieu: 1
@@ -58,7 +61,7 @@ xac_minh:
       noi_dung: Điều 18. Hiệu lực thi hành 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025, trừ trường hợp quy định tại khoản 2 Điều này. 2. Quy định về mức doanh thu của hộ, cá nhân sản xuất, kinh doanh thuộc đối tượng không chịu thuế tại khoản 25 Điều 5 của Luật này và Điều 17 của Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026. 3. Luật Thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật số 71/2014/QH13 và Luật số 106/2016/QH13 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành./.
       trang_pdf: 19
       sha256_pdf: 8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569
-ghi_chu: 'Luật Thuế GTGT 2024 (hiệu lực từ 01/07/2025), thay thế Luật 13/2008/QH12. Đưa phân bón, tàu khai thác thủy sản vùng biển, máy móc nông nghiệp chuyên dùng vào diện chịu thuế 5%; bắt buộc chứng từ thanh toán không dùng tiền mặt và bổ sung quy định thuế suất 0% cho hàng hóa XNK tại chỗ (sửa bởi Điều 4 Luật 90/2025/QH15). Chính sách giảm 2% VAT xuống 8% theo NQ 204/2025/QH15 & NĐ 174/2025/NĐ-CP chỉ áp dụng đến hết 31/12/2026.'
+ghi_chu: 'Luật Thuế GTGT 2024 (hiệu lực từ 01/07/2025), thay thế Luật 13/2008/QH12. Đưa phân bón, tàu khai thác thủy sản vùng biển, máy móc nông nghiệp chuyên dùng vào diện chịu thuế 5%; bắt buộc chứng từ thanh toán không dùng tiền mặt; bổ sung quy định thuế suất 0% cho hàng hóa XNK tại chỗ (sửa bởi Điều 4 Luật 90/2025/QH15). Từ 01/01/2026, Luật 149/2025/QH15 sửa đổi khoản 1 và khoản 25 Điều 5 (ngưỡng 500 triệu đồng/năm), sửa khoản 5 Điều 9 (phế phẩm/phụ phẩm/phế liệu) và bãi bỏ khoản 3 Điều 12, điểm c khoản 9 Điều 15. Chính sách giảm 2% VAT xuống 8% theo NQ 204/2025/QH15 & NĐ 174/2025/NĐ-CP chỉ áp dụng đến hết 31/12/2026.'
 tu_khoa:
   - thue-gtgt
   - vat-khau-nhap-khau
