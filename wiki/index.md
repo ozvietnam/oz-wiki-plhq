@@ -60,6 +60,7 @@ _This catalog is updated by /lumi-ingest and /lumi-init._
 - [[concepts/thuoc-theo-luat-duoc-2016]] — Thuốc theo Luật Dược 2016: định nghĩa, phân loại, hệ quả HS
 - [[concepts/duoc-lieu-theo-luat-duoc-2016]] — Dược liệu: định nghĩa, nguồn gốc, cách phân loại theo mức chế biến
 - [[concepts/phan-biet-3004-3005-3006]] — Phân biệt 3004 vs 3005 vs 3006: thuốc dạng liều vs băng/gạc tẩm dược chất vs chế phẩm đặc thù (decision tree)
+- [[concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan]] — Xử phạt khai sai, khai bổ sung hải quan hàng XNK (`10%`/`20%`, ngưỡng miễn `500.000`/`2.000.000 đ` theo `NĐ 169/2026`) và phả hệ 20 năm (`2006–2026`)
 
 ## Sources
 
@@ -126,6 +127,7 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[concepts/vat-lieu-xay-dung-nhap-khau]]
 - [[concepts/vcfeta]]
 - [[concepts/xi-ga]]
+- [[concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan]]
 - [[concepts/xuat-xu-fta]]
 - [[sources/01-2009-tt-bkhcn]]
 - [[sources/01-2018-nd-cp]]
@@ -493,12 +495,14 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/2174-qd-bct-2025]]
 - [[sources/22-2018-tt-bldtbxh]]
 - [[sources/22-2018-tt-btttt]]
+- [[sources/22-2019-tt-btc]]
 - [[sources/22-2023-qh15]]
 - [[sources/22-2026-nd-cp]]
 - [[sources/22-2026-tt-bnnmt]]
 - [[sources/22446-chq-nvthq-2026]]
 - [[sources/2284-qd-bkhcn]]
 - [[sources/23-2008-qh12]]
+- [[sources/23-2013-tt-bkhcn]]
 - [[sources/23-2016-tt-bct]]
 - [[sources/23-2021-tt-bct]]
 - [[sources/23-2021-tt-btc]]
@@ -548,6 +552,7 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/2711-qd-bkhcn]]
 - [[sources/273-2026-nd-cp]]
 - [[sources/276-2026-nd-cp]]
+- [[sources/28-2013-tt-bkhcn]]
 - [[sources/28-2016-tt-btc]]
 - [[sources/28-2017-nd-cp]]
 - [[sources/28-2018-qh14]]
@@ -654,6 +659,7 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/38-2018-tt-nhnn]]
 - [[sources/38-2019-qh14]]
 - [[sources/38-2025-tt-bct]]
+- [[sources/3810-qd-bkhcn-2019]]
 - [[sources/3830-qd-bkhcn]]
 - [[sources/384-2026-nd-cp]]
 - [[sources/3894-tchq-gsql-2024]]
@@ -738,6 +744,7 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/55-2024-qh15]]
 - [[sources/55-2025-tt-byt]]
 - [[sources/56-2019-tt-btc]]
+- [[sources/56-2025-tt-bkhcn]]
 - [[sources/56-2026-nd-cp]]
 - [[sources/56-2026-tt-byt]]
 - [[sources/57-2018-tt-bct]]
@@ -782,6 +789,7 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/72-2018-qh14]]
 - [[sources/72-2018-tt-btc]]
 - [[sources/72-2020-qh14]]
+- [[sources/72-2022-tt-btc]]
 - [[sources/72-2024-nd-cp]]
 - [[sources/72-2026-nd-cp]]
 - [[sources/72-2026-tt-bct]]
@@ -802,6 +810,7 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/765-qd-bct]]
 - [[sources/77-2023-nd-cp]]
 - [[sources/778-qd-bnn-tt-2020]]
+- [[sources/78-2010-qd-ttg]]
 - [[sources/78-2019-qh14]]
 - [[sources/78-2025-qh15]]
 - [[sources/78-2026-tt-bct]]
@@ -861,6 +870,7 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/qcvn-1-2023-bkhcn]]
 - [[sources/qcvn-12-3-2011-byt]]
 - [[sources/qcvn-12-4-2015-byt]]
+- [[sources/qcvn-19-2025-bkhcn]]
 - [[summary/dong-bo-quan-diem-phan-loai]]
 - [[summary/khung-kiem-tra-chuyen-nganh-2026]]
 - [[summary/khung-thu-tuc-hai-quan]]

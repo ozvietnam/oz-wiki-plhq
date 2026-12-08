@@ -7,15 +7,16 @@
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-08).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "thong_ke": {
-  "tong_thuc_the": 4042,
-  "tong_diem_neo_dieu_khoan": 5667,
-  "so_dieu_khoan_nguon_a_da_quet": 15343,
+  "tong_thuc_the": 4046,
+  "so_chu_the_tuan_thu": 8,
+  "tong_diem_neo_dieu_khoan": 5666,
+  "so_dieu_khoan_nguon_a_da_quet": 15370,
   "theo_nhom": {
    "LOAI_HINH_HAI_QUAN": 40,
    "QUY_CHUAN_TIEU_CHUAN": 67,
    "CHUNG_TU_BIEU_MAU": 1004,
    "THU_TUC_CHUYEN_NGANH": 27,
-   "THOI_HAN_LUAT_DINH": 1595,
+   "THOI_HAN_LUAT_DINH": 1599,
    "CO_QUAN_THAM_QUYEN": 27,
    "BIEN_PHAP_PVTM": 24,
    "HOA_CHAT_CAS": 1258
@@ -19770,16 +19771,6 @@
      "van_tay": "b2a0e93d9848c55af2aeca095d7283d42ad80988a553fb8539f70bef433d0c83"
     },
     {
-     "id_dieu": "vb:42-2018-tt-bct:d:1",
-     "so_hieu": "42/2018/TT-BCT",
-     "vi_tri": [
-      134,
-      137
-     ],
-     "khop_nguyen_van": "C/O",
-     "van_tay": "b2a0e93d9848c55af2aeca095d7283d42ad80988a553fb8539f70bef433d0c83"
-    },
-    {
      "id_dieu": "vb:42-2018-tt-bct:d:1:k:1",
      "so_hieu": "42/2018/TT-BCT",
      "vi_tri": [
@@ -21603,7 +21594,7 @@
    "thuoc_tinh": {
     "loai_chung_tu": "CHUNG_NHAN_XUAT_XU"
    },
-   "van": "2e155ed7ffef389b7dae3a835733c5c9da81d6a0ca49386f16008fa676eb64b4"
+   "van": "5dbb53d290af981a97e149dbac26fa35ff0cfe6a90ab40fe6f132a0d58b91de5"
   },
   {
    "id": "ct:co-cap-sau",
@@ -22244,16 +22235,6 @@
      "van_tay": "2e08a4168482c1443130c28f0fcc90e584a285c1c511fa15ff4f84909ec2139f"
     },
     {
-     "id_dieu": "vb:42-2018-tt-bct:d:1",
-     "so_hieu": "42/2018/TT-BCT",
-     "vi_tri": [
-      134,
-      146
-     ],
-     "khop_nguyen_van": "C/O mẫu AANZ",
-     "van_tay": "2e08a4168482c1443130c28f0fcc90e584a285c1c511fa15ff4f84909ec2139f"
-    },
-    {
      "id_dieu": "vb:42-2018-tt-bct:d:1:k:1",
      "so_hieu": "42/2018/TT-BCT",
      "vi_tri": [
@@ -22318,7 +22299,7 @@
     "loai_chung_tu": "CHUNG_NHAN_XUAT_XU",
     "ma_fta": "AANZFTA"
    },
-   "van": "f419053cb4f025dc2e5204e4b6132099c7c884a0f430803c9a176d3fa7b6e2a8"
+   "van": "ed849bd6dced123fd575dbd574b59c7d79d09d99ddfbf3b5db272652e26499e7"
   },
   {
    "id": "ct:co-form-ai",
@@ -45011,16 +44992,6 @@
    ],
    "diem_neo_dieu_khoan": [
     {
-     "id_dieu": "vb:129-2024-nd-cp:d:3",
-     "so_hieu": "129/2024/NĐ-CP",
-     "vi_tri": [
-      225,
-      234
-     ],
-     "khop_nguyen_van": "Mẫu số 01",
-     "van_tay": "43e32c380bb94dcee85ea9f7f099e54c003f79347b4064dde71269be1c441748"
-    },
-    {
      "id_dieu": "vb:129-2024-nd-cp:d:3:k:1",
      "so_hieu": "129/2024/NĐ-CP",
      "vi_tri": [
@@ -45036,7 +45007,7 @@
     "ky_hieu_mau": "01",
     "so_hieu_van_ban": "129/2024/NĐ-CP"
    },
-   "van": "d1517cf003491780af077af618f44e65c5493defaa9371cd8d394a68b927692b"
+   "van": "8f72a0866853a23574b7e4894c13b92831406ae4a94b09f4b65326d5a6a18ae8"
   },
   {
    "id": "ct:mau-so:129-2024-nd-cp:02",
@@ -45089,16 +45060,6 @@
      "van_tay": "d731e5eef8de690ec159a76bb1954c5f01f00d4afaec9b13f8e27d0f73bb278b"
     },
     {
-     "id_dieu": "vb:129-2024-nd-cp:d:3",
-     "so_hieu": "129/2024/NĐ-CP",
-     "vi_tri": [
-      236,
-      245
-     ],
-     "khop_nguyen_van": "Mẫu số 02",
-     "van_tay": "d731e5eef8de690ec159a76bb1954c5f01f00d4afaec9b13f8e27d0f73bb278b"
-    },
-    {
      "id_dieu": "vb:129-2024-nd-cp:d:3:k:1",
      "so_hieu": "129/2024/NĐ-CP",
      "vi_tri": [
@@ -45114,7 +45075,7 @@
     "ky_hieu_mau": "02",
     "so_hieu_van_ban": "129/2024/NĐ-CP"
    },
-   "van": "c46c9eaa7db283f1a56290443df434613aa010434506ea0078c9f4554b1d8eef"
+   "van": "055022d69b1a78bb96a8bbe604f7447326b72020cae940954fcfd90d81b47a5e"
   },
   {
    "id": "ct:mau-so:129-2024-nd-cp:03",
@@ -45397,16 +45358,6 @@
    ],
    "diem_neo_dieu_khoan": [
     {
-     "id_dieu": "vb:129-2024-nd-cp:d:3",
-     "so_hieu": "129/2024/NĐ-CP",
-     "vi_tri": [
-      262,
-      271
-     ],
-     "khop_nguyen_van": "Mẫu số 08",
-     "van_tay": "4e5dd9991cfd2f8a71134375de73b063863bf8975fd6be4953fb700266d94de0"
-    },
-    {
      "id_dieu": "vb:129-2024-nd-cp:d:3:k:1",
      "so_hieu": "129/2024/NĐ-CP",
      "vi_tri": [
@@ -45422,7 +45373,7 @@
     "ky_hieu_mau": "08",
     "so_hieu_van_ban": "129/2024/NĐ-CP"
    },
-   "van": "fc74391372e68f90cae4a23b1d7c3f67f1c5c87f7e7662721356650edbde8aea"
+   "van": "2811dcae1c9b2ba734dbbaa0d01e3db4552f799fb82745df3b6f7dcb44d24e19"
   },
   {
    "id": "ct:mau-so:129-2024-nd-cp:09",
@@ -112861,6 +112812,57 @@
    "van": "321a8f587c5448056b75d0a784a0ae11e3ffc8decbbdc2dacf6ed9e787e6d978"
   },
   {
+   "id": "th:vb:169-2026-nd-cp:d:19:k:6:186",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "30_NGAY",
+   "ten": "trong thời hạn 30 ngày kể từ ngày nhận được quyết định xử phạt đối với hành vi vi phạm quy định Điều này (169/2026/NĐ-CP, Điều 19 khoản 6)",
+   "tu_khoa_dong_nghia": [
+    "trong thời hạn 30 ngày kể từ ngày nhận được quyết định xử phạt đối với hành vi vi phạm quy định Điều này",
+    "30 ngày"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "169/2026/nđ-cp",
+    "30 ngày",
+    "30_ngay",
+    "th:vb:169-2026-nd-cp:d:19:k:6:186",
+    "trong thời hạn 30 ngày kể từ ngày nhận được quyết định xử phạt đối với hành vi vi phạm quy định điều này",
+    "trong thời hạn 30 ngày kể từ ngày nhận được quyết định xử phạt đối với hành vi vi phạm quy định điều này (169/2026/nđ-cp, điều 19 khoản 6)",
+    "vb:169-2026-nd-cp:d:19:k:6:186"
+   ],
+   "khoa_khong_dau": [
+    "169/2026/nd-cp",
+    "30 ngay",
+    "30_ngay",
+    "th:vb:169-2026-nd-cp:d:19:k:6:186",
+    "trong thoi han 30 ngay ke tu ngay nhan duoc quyet dinh xu phat doi voi hanh vi vi pham quy dinh dieu nay",
+    "trong thoi han 30 ngay ke tu ngay nhan duoc quyet dinh xu phat doi voi hanh vi vi pham quy dinh dieu nay (169/2026/nd-cp, dieu 19 khoan 6)",
+    "vb:169-2026-nd-cp:d:19:k:6:186"
+   ],
+   "van_ban_can_cu": [
+    "169/2026/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:169-2026-nd-cp:d:19:k:6",
+     "so_hieu": "169/2026/NĐ-CP",
+     "vi_tri": [
+      186,
+      290
+     ],
+     "khop_nguyen_van": "trong thời hạn 30 ngày kể từ ngày nhận được quyết định xử phạt đối với hành vi vi phạm quy định Điều này",
+     "van_tay": "9df160f6e74d5fbf50c2de410f70a4b580743d00d27b1025d6e115a34f7a2a6c"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 30,
+    "don_vi": "NGAY",
+    "id_dieu": "vb:169-2026-nd-cp:d:19:k:6",
+    "dieu": "19"
+   },
+   "van": "b72987c037cc2bc3bcff04a32f97212ba638d32702cb96730b767666695fe91d"
+  },
+  {
    "id": "th:vb:169-2026-nd-cp:d:20:497",
    "nhom": "THOI_HAN_LUAT_DINH",
    "lop_du_lieu": "RUT_TU_LUAT",
@@ -112963,11 +112965,11 @@
    "van": "2763614429925dba15eced021a898d7a33674e44a1cee7b75abd12de0163c1d0"
   },
   {
-   "id": "th:vb:169-2026-nd-cp:d:36:1567",
+   "id": "th:vb:169-2026-nd-cp:d:36:k:1:506",
    "nhom": "THOI_HAN_LUAT_DINH",
    "lop_du_lieu": "RUT_TU_LUAT",
    "ma": "05_NGAY",
-   "ten": "trong thời hạn 05 ngày kể từ ngày tang vật (169/2026/NĐ-CP, Điều 36)",
+   "ten": "trong thời hạn 05 ngày kể từ ngày tang vật (169/2026/NĐ-CP, Điều 36 khoản 1)",
    "tu_khoa_dong_nghia": [
     "trong thời hạn 05 ngày kể từ ngày tang vật",
     "5 ngày"
@@ -112976,77 +112978,26 @@
     "05_ngay",
     "169/2026/nđ-cp",
     "5 ngày",
-    "th:vb:169-2026-nd-cp:d:36:1567",
+    "th:vb:169-2026-nd-cp:d:36:k:1:506",
     "trong thời hạn 05 ngày kể từ ngày tang vật",
-    "trong thời hạn 05 ngày kể từ ngày tang vật (169/2026/nđ-cp, điều 36)",
-    "vb:169-2026-nd-cp:d:36:1567"
+    "trong thời hạn 05 ngày kể từ ngày tang vật (169/2026/nđ-cp, điều 36 khoản 1)",
+    "vb:169-2026-nd-cp:d:36:k:1:506"
    ],
    "khoa_khong_dau": [
     "05_ngay",
     "169/2026/nd-cp",
     "5 ngay",
-    "th:vb:169-2026-nd-cp:d:36:1567",
+    "th:vb:169-2026-nd-cp:d:36:k:1:506",
     "trong thoi han 05 ngay ke tu ngay tang vat",
-    "trong thoi han 05 ngay ke tu ngay tang vat (169/2026/nd-cp, dieu 36)",
-    "vb:169-2026-nd-cp:d:36:1567"
+    "trong thoi han 05 ngay ke tu ngay tang vat (169/2026/nd-cp, dieu 36 khoan 1)",
+    "vb:169-2026-nd-cp:d:36:k:1:506"
    ],
    "van_ban_can_cu": [
     "169/2026/NĐ-CP"
    ],
    "diem_neo_dieu_khoan": [
     {
-     "id_dieu": "vb:169-2026-nd-cp:d:36",
-     "so_hieu": "169/2026/NĐ-CP",
-     "vi_tri": [
-      1567,
-      1609
-     ],
-     "khop_nguyen_van": "trong thời hạn 05 ngày kể từ ngày tang vật",
-     "van_tay": "46a8272b96568a7f800e21338f45b706b5142294c9e0afa32cf4b5dab53174bc"
-    }
-   ],
-   "thuoc_tinh": {
-    "so_luong": 5,
-    "don_vi": "NGAY",
-    "id_dieu": "vb:169-2026-nd-cp:d:36",
-    "dieu": "36"
-   },
-   "van": "86a8ba722f2dc7708c0db91e64077831a6653e628cb07b475ec36075c684b12a"
-  },
-  {
-   "id": "th:vb:169-2026-nd-cp:d:36:506",
-   "nhom": "THOI_HAN_LUAT_DINH",
-   "lop_du_lieu": "RUT_TU_LUAT",
-   "ma": "05_NGAY",
-   "ten": "trong thời hạn 05 ngày kể từ ngày tang vật (169/2026/NĐ-CP, Điều 36)",
-   "tu_khoa_dong_nghia": [
-    "trong thời hạn 05 ngày kể từ ngày tang vật",
-    "5 ngày"
-   ],
-   "khoa_chinh_xac_nfc": [
-    "05_ngay",
-    "169/2026/nđ-cp",
-    "5 ngày",
-    "th:vb:169-2026-nd-cp:d:36:506",
-    "trong thời hạn 05 ngày kể từ ngày tang vật",
-    "trong thời hạn 05 ngày kể từ ngày tang vật (169/2026/nđ-cp, điều 36)",
-    "vb:169-2026-nd-cp:d:36:506"
-   ],
-   "khoa_khong_dau": [
-    "05_ngay",
-    "169/2026/nd-cp",
-    "5 ngay",
-    "th:vb:169-2026-nd-cp:d:36:506",
-    "trong thoi han 05 ngay ke tu ngay tang vat",
-    "trong thoi han 05 ngay ke tu ngay tang vat (169/2026/nd-cp, dieu 36)",
-    "vb:169-2026-nd-cp:d:36:506"
-   ],
-   "van_ban_can_cu": [
-    "169/2026/NĐ-CP"
-   ],
-   "diem_neo_dieu_khoan": [
-    {
-     "id_dieu": "vb:169-2026-nd-cp:d:36",
+     "id_dieu": "vb:169-2026-nd-cp:d:36:k:1",
      "so_hieu": "169/2026/NĐ-CP",
      "vi_tri": [
       506,
@@ -113059,10 +113010,214 @@
    "thuoc_tinh": {
     "so_luong": 5,
     "don_vi": "NGAY",
-    "id_dieu": "vb:169-2026-nd-cp:d:36",
+    "id_dieu": "vb:169-2026-nd-cp:d:36:k:1",
     "dieu": "36"
    },
-   "van": "4f09d522c163b25e498b4fb167bab13a8ec2f7874ad26d5eee940c2202ad97ff"
+   "van": "7745b2057c443110e8cb1a3637c102f64904d3fced854ee43953e926fbc62dc9"
+  },
+  {
+   "id": "th:vb:169-2026-nd-cp:d:36:k:2:892",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "05_NGAY",
+   "ten": "trong thời hạn 05 ngày kể từ ngày tang vật (169/2026/NĐ-CP, Điều 36 khoản 2)",
+   "tu_khoa_dong_nghia": [
+    "trong thời hạn 05 ngày kể từ ngày tang vật",
+    "5 ngày"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "05_ngay",
+    "169/2026/nđ-cp",
+    "5 ngày",
+    "th:vb:169-2026-nd-cp:d:36:k:2:892",
+    "trong thời hạn 05 ngày kể từ ngày tang vật",
+    "trong thời hạn 05 ngày kể từ ngày tang vật (169/2026/nđ-cp, điều 36 khoản 2)",
+    "vb:169-2026-nd-cp:d:36:k:2:892"
+   ],
+   "khoa_khong_dau": [
+    "05_ngay",
+    "169/2026/nd-cp",
+    "5 ngay",
+    "th:vb:169-2026-nd-cp:d:36:k:2:892",
+    "trong thoi han 05 ngay ke tu ngay tang vat",
+    "trong thoi han 05 ngay ke tu ngay tang vat (169/2026/nd-cp, dieu 36 khoan 2)",
+    "vb:169-2026-nd-cp:d:36:k:2:892"
+   ],
+   "van_ban_can_cu": [
+    "169/2026/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:169-2026-nd-cp:d:36:k:2",
+     "so_hieu": "169/2026/NĐ-CP",
+     "vi_tri": [
+      892,
+      934
+     ],
+     "khop_nguyen_van": "trong thời hạn 05 ngày kể từ ngày tang vật",
+     "van_tay": "46a8272b96568a7f800e21338f45b706b5142294c9e0afa32cf4b5dab53174bc"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 5,
+    "don_vi": "NGAY",
+    "id_dieu": "vb:169-2026-nd-cp:d:36:k:2",
+    "dieu": "36"
+   },
+   "van": "cd3bb17a41042a96a15ddc8b8a11dd375475e43da38e1e4bb840f2c6f568df3f"
+  },
+  {
+   "id": "th:vb:169-2026-nd-cp:d:36:k:5:1026",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "05_NGAY",
+   "ten": "trong thời hạn 05 ngày kể từ ngày tiêu hủy (169/2026/NĐ-CP, Điều 36 khoản 5)",
+   "tu_khoa_dong_nghia": [
+    "trong thời hạn 05 ngày kể từ ngày tiêu hủy",
+    "5 ngày"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "05_ngay",
+    "169/2026/nđ-cp",
+    "5 ngày",
+    "th:vb:169-2026-nd-cp:d:36:k:5:1026",
+    "trong thời hạn 05 ngày kể từ ngày tiêu hủy",
+    "trong thời hạn 05 ngày kể từ ngày tiêu hủy (169/2026/nđ-cp, điều 36 khoản 5)",
+    "vb:169-2026-nd-cp:d:36:k:5:1026"
+   ],
+   "khoa_khong_dau": [
+    "05_ngay",
+    "169/2026/nd-cp",
+    "5 ngay",
+    "th:vb:169-2026-nd-cp:d:36:k:5:1026",
+    "trong thoi han 05 ngay ke tu ngay tieu huy",
+    "trong thoi han 05 ngay ke tu ngay tieu huy (169/2026/nd-cp, dieu 36 khoan 5)",
+    "vb:169-2026-nd-cp:d:36:k:5:1026"
+   ],
+   "van_ban_can_cu": [
+    "169/2026/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:169-2026-nd-cp:d:36:k:5",
+     "so_hieu": "169/2026/NĐ-CP",
+     "vi_tri": [
+      1026,
+      1068
+     ],
+     "khop_nguyen_van": "trong thời hạn 05 ngày kể từ ngày tiêu hủy",
+     "van_tay": "bd30c2dc522482eb50b1433d795617084a5d15385f81e1227b46de66fe293fc1"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 5,
+    "don_vi": "NGAY",
+    "id_dieu": "vb:169-2026-nd-cp:d:36:k:5",
+    "dieu": "36"
+   },
+   "van": "e6194fb1c558513d80a1338563422d3452c004fcc1fd07db1984ac09b24f423a"
+  },
+  {
+   "id": "th:vb:169-2026-nd-cp:d:7:k:2:314",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "60_NGAY",
+   "ten": "trong thời hạn 60 ngày kể từ ngày thông quan và trước thời điểm quyết định thanh tra (169/2026/NĐ-CP, Điều 7 khoản 2)",
+   "tu_khoa_dong_nghia": [
+    "trong thời hạn 60 ngày kể từ ngày thông quan và trước thời điểm quyết định thanh tra",
+    "60 ngày"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "169/2026/nđ-cp",
+    "60 ngày",
+    "60_ngay",
+    "th:vb:169-2026-nd-cp:d:7:k:2:314",
+    "trong thời hạn 60 ngày kể từ ngày thông quan và trước thời điểm quyết định thanh tra",
+    "trong thời hạn 60 ngày kể từ ngày thông quan và trước thời điểm quyết định thanh tra (169/2026/nđ-cp, điều 7 khoản 2)",
+    "vb:169-2026-nd-cp:d:7:k:2:314"
+   ],
+   "khoa_khong_dau": [
+    "169/2026/nd-cp",
+    "60 ngay",
+    "60_ngay",
+    "th:vb:169-2026-nd-cp:d:7:k:2:314",
+    "trong thoi han 60 ngay ke tu ngay thong quan va truoc thoi diem quyet dinh thanh tra",
+    "trong thoi han 60 ngay ke tu ngay thong quan va truoc thoi diem quyet dinh thanh tra (169/2026/nd-cp, dieu 7 khoan 2)",
+    "vb:169-2026-nd-cp:d:7:k:2:314"
+   ],
+   "van_ban_can_cu": [
+    "169/2026/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:169-2026-nd-cp:d:7:k:2",
+     "so_hieu": "169/2026/NĐ-CP",
+     "vi_tri": [
+      314,
+      398
+     ],
+     "khop_nguyen_van": "trong thời hạn 60 ngày kể từ ngày thông quan và trước thời điểm quyết định thanh tra",
+     "van_tay": "c55f17a9d74d226cbcdfad9caf9cce09e2d4f1d8af9cebd4539729e6a10ae816"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 60,
+    "don_vi": "NGAY",
+    "id_dieu": "vb:169-2026-nd-cp:d:7:k:2",
+    "dieu": "7"
+   },
+   "van": "1b966968d94335f8ab849b436d7a9b2a474167b2e250641039bee7e3599b4a39"
+  },
+  {
+   "id": "th:vb:169-2026-nd-cp:d:7:k:2:502",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "60_NGAY",
+   "ten": "trong thời hạn 60 ngày kể từ ngày nộp báo cáo quyết toán và trước thời điểm quyết định kiểm tra báo cáo quyết toán (169/2026/NĐ-CP, Điều 7 khoản 2)",
+   "tu_khoa_dong_nghia": [
+    "trong thời hạn 60 ngày kể từ ngày nộp báo cáo quyết toán và trước thời điểm quyết định kiểm tra báo cáo quyết toán",
+    "60 ngày"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "169/2026/nđ-cp",
+    "60 ngày",
+    "60_ngay",
+    "th:vb:169-2026-nd-cp:d:7:k:2:502",
+    "trong thời hạn 60 ngày kể từ ngày nộp báo cáo quyết toán và trước thời điểm quyết định kiểm tra báo cáo quyết toán",
+    "trong thời hạn 60 ngày kể từ ngày nộp báo cáo quyết toán và trước thời điểm quyết định kiểm tra báo cáo quyết toán (169/2026/nđ-cp, điều 7 khoản 2)",
+    "vb:169-2026-nd-cp:d:7:k:2:502"
+   ],
+   "khoa_khong_dau": [
+    "169/2026/nd-cp",
+    "60 ngay",
+    "60_ngay",
+    "th:vb:169-2026-nd-cp:d:7:k:2:502",
+    "trong thoi han 60 ngay ke tu ngay nop bao cao quyet toan va truoc thoi diem quyet dinh kiem tra bao cao quyet toan",
+    "trong thoi han 60 ngay ke tu ngay nop bao cao quyet toan va truoc thoi diem quyet dinh kiem tra bao cao quyet toan (169/2026/nd-cp, dieu 7 khoan 2)",
+    "vb:169-2026-nd-cp:d:7:k:2:502"
+   ],
+   "van_ban_can_cu": [
+    "169/2026/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:169-2026-nd-cp:d:7:k:2",
+     "so_hieu": "169/2026/NĐ-CP",
+     "vi_tri": [
+      502,
+      616
+     ],
+     "khop_nguyen_van": "trong thời hạn 60 ngày kể từ ngày nộp báo cáo quyết toán và trước thời điểm quyết định kiểm tra báo cáo quyết toán",
+     "van_tay": "b15b02186957ddcc287cb8edbc01e3d68a3a2f0860d37f7c53811351226290b7"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 60,
+    "don_vi": "NGAY",
+    "id_dieu": "vb:169-2026-nd-cp:d:7:k:2",
+    "dieu": "7"
+   },
+   "van": "9b5b15bd40c856d3623eb111f3e484dcbaf50056cde629cb621a2419b4e8f6c9"
   },
   {
    "id": "th:vb:17-2023-nd-cp:d:113:1058",
@@ -238482,6 +238637,198 @@
     "so_dong_danh_muc": 1
    },
    "van": "829effa8ec5fce4e089d222366a5679fa9d89283b108c7d414f33b42b3e466dc"
+  }
+ ],
+ "chu_the_tuan_thu": [
+  {
+   "id": "ct_dn:doanh-nghiep-xnk-thuong-mai",
+   "ma": "DN_XNK_THUONG_MAI",
+   "nhom_chu_the": "DOANH_NGHIEP",
+   "actor_bit": 1,
+   "lop_du_lieu": "LUAT",
+   "ten": "Doanh nghiệp xuất nhập khẩu thương mại",
+   "van_ban_can_cu": [
+    "54/2014/QH13",
+    "169/2026/NĐ-CP",
+    "108/2025/QH15"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:169-2026-nd-cp:d:2",
+     "so_hieu": "169/2026/NĐ-CP",
+     "vi_tri": [
+      58,
+      74
+     ],
+     "khop_nguyen_van": "tổ chức, cá nhân",
+     "van_tay": "d9aba52b6a7187b9d3624e2f3d9d1a96df1705bfa963e00b0ae49e9386f777d4"
+    }
+   ]
+  },
+  {
+   "id": "ct_dn:doanh-nghiep-gia-cong-sxxk-dncx",
+   "ma": "DN_GIA_CONG_SXXK_DNCX",
+   "nhom_chu_the": "DOANH_NGHIEP",
+   "actor_bit": 2,
+   "lop_du_lieu": "LUAT",
+   "ten": "Doanh nghiệp gia công, sản xuất xuất khẩu, chế xuất (DNCX)",
+   "van_ban_can_cu": [
+    "169/2026/NĐ-CP",
+    "38/2015/TT-BTC"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:169-2026-nd-cp:d:10:k:1",
+     "so_hieu": "169/2026/NĐ-CP",
+     "vi_tri": [
+      728,
+      766
+     ],
+     "khop_nguyen_van": "gia công, sản xuất xuất khẩu, chế xuất",
+     "van_tay": "17bb2e5c9a465eb8b93ecd7592979af3209c4373905cec1478557bb6339d508a"
+    }
+   ]
+  },
+  {
+   "id": "ct_dn:doanh-nghiep-uu-tien-aeo",
+   "ma": "DN_UU_TIEN_AEO",
+   "nhom_chu_the": "DOANH_NGHIEP",
+   "actor_bit": 4,
+   "lop_du_lieu": "LUAT",
+   "ten": "Doanh nghiệp ưu tiên hải quan (AEO)",
+   "van_ban_can_cu": [
+    "81/2019/TT-BTC",
+    "54/2014/QH13"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:81-2019-tt-btc:d:10",
+     "so_hieu": "81/2019/TT-BTC",
+     "vi_tri": [
+      182,
+      202
+     ],
+     "khop_nguyen_van": "Doanh nghiệp ưu tiên",
+     "van_tay": "7a00ccdab41f3a6d06ecde92061f8109b8f92228e68e12ed38c39b191ecf4880"
+    }
+   ]
+  },
+  {
+   "id": "ct_dn:dai-ly-hai-quan",
+   "ma": "DAI_LY_HAI_QUAN",
+   "nhom_chu_the": "DOANH_NGHIEP",
+   "actor_bit": 8,
+   "lop_du_lieu": "LUAT",
+   "ten": "Đại lý làm thủ tục hải quan",
+   "van_ban_can_cu": [
+    "81/2019/TT-BTC",
+    "54/2014/QH13"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:81-2019-tt-btc:d:6",
+     "so_hieu": "81/2019/TT-BTC",
+     "vi_tri": [
+      204,
+      231
+     ],
+     "khop_nguyen_van": "đại lý làm thủ tục hải quan",
+     "van_tay": "d372b45f6ada2224525471a0a8495e9c7ebc1f1b8591360c5f5b560c6d5142d9"
+    }
+   ]
+  },
+  {
+   "id": "ct_dn:doanh-nghiep-kho-bai-cang-van-tai",
+   "ma": "DN_KHO_BAI_CANG_VAN_TAI",
+   "nhom_chu_the": "DOANH_NGHIEP",
+   "actor_bit": 16,
+   "lop_du_lieu": "LUAT",
+   "ten": "Doanh nghiệp kinh doanh kho, bãi, cảng, vận tải quốc tế",
+   "van_ban_can_cu": [
+    "169/2026/NĐ-CP",
+    "54/2014/QH13"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:169-2026-nd-cp:d:9:k:4",
+     "so_hieu": "169/2026/NĐ-CP",
+     "vi_tri": [
+      586,
+      600
+     ],
+     "khop_nguyen_van": "kho ngoại quan",
+     "van_tay": "67a3f9c6f65058b666914d9b89dfc65947355f5a8967aafff0fd40a78b9d1327"
+    }
+   ]
+  },
+  {
+   "id": "ct_hkd:ho-kinh-doanh",
+   "ma": "HO_KINH_DOANH",
+   "nhom_chu_the": "HO_KINH_DOANH",
+   "actor_bit": 32,
+   "lop_du_lieu": "LUAT",
+   "ten": "Hộ kinh doanh, hộ gia đình",
+   "van_ban_can_cu": [
+    "169/2026/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:169-2026-nd-cp:d:2",
+     "so_hieu": "169/2026/NĐ-CP",
+     "vi_tri": [
+      1199,
+      1225
+     ],
+     "khop_nguyen_van": "Hộ kinh doanh, hộ gia đình",
+     "van_tay": "1287a423389a85cba04b0a8dc639e94f0c94880b853019850e02a4228de7d235"
+    }
+   ]
+  },
+  {
+   "id": "ct_cn:ca-nhan",
+   "ma": "CA_NHAN",
+   "nhom_chu_the": "CA_NHAN",
+   "actor_bit": 64,
+   "lop_du_lieu": "LUAT",
+   "ten": "Cá nhân, hành khách xuất nhập cảnh",
+   "van_ban_can_cu": [
+    "169/2026/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:169-2026-nd-cp:d:5:k:6",
+     "so_hieu": "169/2026/NĐ-CP",
+     "vi_tri": [
+      631,
+      657
+     ],
+     "khop_nguyen_van": "người xuất cảnh, nhập cảnh",
+     "van_tay": "a761c25f6181f864e1109264c57bb464383545bda0ae409dcc5b105924afad07"
+    }
+   ]
+  },
+  {
+   "id": "ct_pn:phap-nhan-thuong-mai-hinh-su",
+   "ma": "PHAP_NHAN_THUONG_MAI_HS",
+   "nhom_chu_the": "DOANH_NGHIEP",
+   "actor_bit": 128,
+   "lop_du_lieu": "LUAT",
+   "ten": "Pháp nhân thương mại (trách nhiệm hình sự)",
+   "van_ban_can_cu": [
+    "100/2015/QH13"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:100-2015-qh13:d:74",
+     "so_hieu": "100/2015/QH13",
+     "vi_tri": [
+      84,
+      104
+     ],
+     "khop_nguyen_van": "Pháp nhân thương mại",
+     "van_tay": "aa616213f46f094adfda8b01a5e80bc3adc3b11fc0382caa574c0afe4833420b"
+    }
+   ]
   }
  ]
 }

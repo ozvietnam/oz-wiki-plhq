@@ -1,0 +1,47 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 72/2022/TT-BTC
+loai: THONG_TU
+ten: Ngưng hiệu lực của Thông tư số 31/2022/TT-BTC ngày 08 tháng 6 năm 2022 của Bộ trưởng Bộ Tài chính ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam
+co_quan: BTC
+ngay_ban_hanh: '2022-11-30'
+hieu_luc_tu: '2022-12-01'
+het_hieu_luc_tu: '2022-12-30'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - phan-loai-hs/danh-muc
+quan_he:
+  huong_dan:
+    - 54/2014/QH13
+    - 08/2015/NĐ-CP
+    - 59/2018/NĐ-CP
+nguon:
+  - url: https://congbao.chinhphu.vn/van-ban/thong-tu-so-72-2022-tt-btc-38279.htm
+    truy_cap: '2026-12-07'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2022/11/38279/42504-1-2022901-90272-2022-tt-btc.pdf
+    truy_cap: '2026-12-07'
+toan_van: raw/download/congbaocdn.chinhphu.vn/72-2022-tt-btc.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF Công báo Số 901 + 902 ngày 12-12-2022 (2 trang, SHA-256 b78f1c400f699624f1cab150638b7567376cffcb606350032e2bedab3e569619): Thứ trưởng Bộ Tài chính Nguyễn Đức Chi ký ban hành ngày 30-11-2022, có hiệu lực từ ngày 01-12-2022 (Điều 3), quy định ngưng hiệu lực thi hành Thông tư 31/2022/TT-BTC từ ngày 01-12-2022 đến hết ngày 29-12-2022 (Điều 1) và cho phép áp dụng chuyển tiếp Thông tư 65/2017/TT-BTC, 09/2019/TT-BTC trong 29 ngày đó (Điều 2). Kể từ ngày 30-12-2022, thời hạn ngưng hiệu lực kết thúc và Thông tư 31/2022/TT-BTC có hiệu lực thi hành trở lại — Thông tư 72/2022/TT-BTC đã hết hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-07'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Ngưng hiệu lực thi hành Ngưng hiệu lực thi hành từ ngày 01 tháng 12 năm 2022 đến hết ngày 29 tháng 12 năm 2022 đối với Thông tư số 31/2022/TT-BTC ngày 08 tháng 6 năm 2022 của Bộ trưởng Bộ Tài chính ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam.'
+      trang_pdf: 2
+      sha256_pdf: b78f1c400f699624f1cab150638b7567376cffcb606350032e2bedab3e569619
+    - dieu: 2
+      noi_dung: 'Điều 2. Điều khoản chuyển tiếp Trong thời gian ngưng hiệu lực của Thông tư, các văn bản quy phạm pháp luật và các quy định sau đây tiếp tục có hiệu lực thi hành: 1. Thông tư số 65/2017/TT-BTC ngày 27/6/2017 của Bộ trưởng Bộ Tài chính ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam; 2. Thông tư số 09/2019/TT-BTC ngày 15/02/2019 của Bộ trưởng Bộ Tài chính sửa đổi, bổ sung một số nội dung tại các Phụ lục của Thông tư số 65/2017/TT-BTC ngày 27/6/2017 của Bộ trưởng Bộ Tài chính ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam.'
+      trang_pdf: 2
+      sha256_pdf: b78f1c400f699624f1cab150638b7567376cffcb606350032e2bedab3e569619
+    - dieu: 3
+      noi_dung: 'Điều 3. Tổ chức thực hiện Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 12 năm 2022./.'
+      trang_pdf: 2
+      sha256_pdf: b78f1c400f699624f1cab150638b7567376cffcb606350032e2bedab3e569619
+ghi_chu: 'Nạp theo nhu cầu tra cứu (#984). Chỉ có hiệu lực lịch sử trong đúng 29 ngày (01/12/2022–29/12/2022) để hoãn áp dụng Danh mục AHTN 2022 (TT 31/2022/TT-BTC); từ 30/12/2022 đã hết hiệu lực và TT 31/2022/TT-BTC đang còn hiệu lực. Cố ý KHÔNG gắn cạnh quan_he.tam_ngung lên 31/2022/TT-BTC vì mô hình đồ thị chưa hỗ trợ ngày kết thúc tạm ngưng.'
+tu_khoa:
+  - ngung-hieu-luc
+  - danh-muc-hang-hoa-xnk
+  - ahtn-2022
+  - het-hieu-luc

@@ -54,6 +54,7 @@ Các văn bản khung khác trong bảng trên (`54/2014/QH13`, `08/2015/NĐ-CP`
 - [[concepts/thue-gtgt-hang-nhap-khau]] — thuế nội địa khâu nhập khẩu.
 - [[concepts/doc-tinh-trang-hieu-luc]] — đọc `sua_doi` / `thay_the` / ngày hết hiệu lực một cửa.
 - [[concepts/mo-ta-hang-hoa-khai-bao]] — ô mô tả hàng hóa (chỉ tiêu 1.78).
+- [[concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan]] — chế tài khai sai, khai bổ sung và ngưỡng miễn phạt (`169/2026/NĐ-CP`).
 
 ## Mentioned in
 

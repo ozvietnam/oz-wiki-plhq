@@ -29,6 +29,85 @@ export const NHOM_THUC_THE_PLHQ = Object.freeze([
   'HOA_CHAT_CAS',
 ]);
 
+/**
+ * 8 chủ thể tuân thủ pháp luật XNK (OASIS Akoma Ntoso TLCOrganization/TLCRole/TLCPerson + LegalRuleML Bearer),
+ * ánh xạ sang mặt nạ 8-bit (`actor_mask`) và kết nối cạnh `AP_DUNG_CHO` trong `do-thi-plhq`.
+ */
+export const CHU_THE_TUAN_THU_PLHQ = Object.freeze([
+  {
+    id: 'ct_dn:doanh-nghiep-xnk-thuong-mai',
+    ma: 'DN_XNK_THUONG_MAI',
+    nhom_chu_the: 'DOANH_NGHIEP',
+    bit: 0x01,
+    ten: 'Doanh nghiệp xuất nhập khẩu thương mại',
+    van_ban_mac_dinh: ['54/2014/QH13', '169/2026/NĐ-CP', '108/2025/QH15'],
+    neo_mau: { slug: '169-2026-nd-cp', phrase: 'tổ chức, cá nhân' },
+  },
+  {
+    id: 'ct_dn:doanh-nghiep-gia-cong-sxxk-dncx',
+    ma: 'DN_GIA_CONG_SXXK_DNCX',
+    nhom_chu_the: 'DOANH_NGHIEP',
+    bit: 0x02,
+    ten: 'Doanh nghiệp gia công, sản xuất xuất khẩu, chế xuất (DNCX)',
+    van_ban_mac_dinh: ['169/2026/NĐ-CP', '38/2015/TT-BTC'],
+    neo_mau: { slug: '169-2026-nd-cp', phrase: 'gia công, sản xuất xuất khẩu, chế xuất' },
+  },
+  {
+    id: 'ct_dn:doanh-nghiep-uu-tien-aeo',
+    ma: 'DN_UU_TIEN_AEO',
+    nhom_chu_the: 'DOANH_NGHIEP',
+    bit: 0x04,
+    ten: 'Doanh nghiệp ưu tiên hải quan (AEO)',
+    van_ban_mac_dinh: ['81/2019/TT-BTC', '54/2014/QH13'],
+    neo_mau: { slug: '81-2019-tt-btc', phrase: 'Doanh nghiệp ưu tiên' },
+  },
+  {
+    id: 'ct_dn:dai-ly-hai-quan',
+    ma: 'DAI_LY_HAI_QUAN',
+    nhom_chu_the: 'DOANH_NGHIEP',
+    bit: 0x08,
+    ten: 'Đại lý làm thủ tục hải quan',
+    van_ban_mac_dinh: ['81/2019/TT-BTC', '54/2014/QH13'],
+    neo_mau: { slug: '81-2019-tt-btc', phrase: 'đại lý làm thủ tục hải quan' },
+  },
+  {
+    id: 'ct_dn:doanh-nghiep-kho-bai-cang-van-tai',
+    ma: 'DN_KHO_BAI_CANG_VAN_TAI',
+    nhom_chu_the: 'DOANH_NGHIEP',
+    bit: 0x10,
+    ten: 'Doanh nghiệp kinh doanh kho, bãi, cảng, vận tải quốc tế',
+    van_ban_mac_dinh: ['169/2026/NĐ-CP', '54/2014/QH13'],
+    neo_mau: { slug: '169-2026-nd-cp', phrase: 'kho ngoại quan' },
+  },
+  {
+    id: 'ct_hkd:ho-kinh-doanh',
+    ma: 'HO_KINH_DOANH',
+    nhom_chu_the: 'HO_KINH_DOANH',
+    bit: 0x20,
+    ten: 'Hộ kinh doanh, hộ gia đình',
+    van_ban_mac_dinh: ['169/2026/NĐ-CP'],
+    neo_mau: { slug: '169-2026-nd-cp', phrase: 'Hộ kinh doanh, hộ gia đình' },
+  },
+  {
+    id: 'ct_cn:ca-nhan',
+    ma: 'CA_NHAN',
+    nhom_chu_the: 'CA_NHAN',
+    bit: 0x40,
+    ten: 'Cá nhân, hành khách xuất nhập cảnh',
+    van_ban_mac_dinh: ['169/2026/NĐ-CP'],
+    neo_mau: { slug: '169-2026-nd-cp', phrase: 'người xuất cảnh, nhập cảnh' },
+  },
+  {
+    id: 'ct_pn:phap-nhan-thuong-mai-hinh-su',
+    ma: 'PHAP_NHAN_THUONG_MAI_HS',
+    nhom_chu_the: 'DOANH_NGHIEP',
+    bit: 0x80,
+    ten: 'Pháp nhân thương mại (trách nhiệm hình sự)',
+    van_ban_mac_dinh: ['100/2015/QH13'],
+    neo_mau: { slug: '100-2015-qh13', phrase: 'Pháp nhân thương mại' },
+  },
+]);
+
 export const CHIEU_LOAI_HINH = Object.freeze(['XUAT_KHAU', 'NHAP_KHAU']);
 export const NHOM_NGHIEP_VU_LOAI_HINH = Object.freeze([
   'KINH_DOANH',
@@ -1170,6 +1249,37 @@ export function dungThucThePlhq(so, root = ROOT, today = homNay(), opts = {}) {
 
   const tongDiemNeo = thucThe.reduce((sum, e) => sum + (e.diem_neo_dieu_khoan?.length || 0), 0);
 
+  // 8 chủ thể tuân thủ (DOANH_NGHIEP + HO_KINH_DOANH + CA_NHAN + PHAP_NHAN_THUONG_MAI_HS), neo luatdo 100% không làm thay đổi NHOM_THUC_THE_PLHQ (8 nhóm)
+  const chuTheTuanThu = CHU_THE_TUAN_THU_PLHQ.map((actor) => {
+    const anchors = [];
+    const target = clauses.find(
+      (c) => c.slug === actor.neo_mau.slug && c.noi_dung.includes(actor.neo_mau.phrase),
+    );
+    if (target) {
+      const start = target.noi_dung.indexOf(actor.neo_mau.phrase);
+      anchors.push(
+        taoDiemNeo(
+          target.id,
+          chuanSoHieuSo(target.so_hieu, so) || target.so_hieu,
+          target.noi_dung,
+          start,
+          start + actor.neo_mau.phrase.length,
+        ),
+      );
+    }
+    const vbCanCu = [...new Set(actor.van_ban_mac_dinh.map((sh) => chuanSoHieuSo(sh, so)).filter(Boolean))];
+    return {
+      id: actor.id,
+      ma: actor.ma,
+      nhom_chu_the: actor.nhom_chu_the,
+      actor_bit: actor.bit,
+      lop_du_lieu: LOP_DU_LIEU.LUAT,
+      ten: actor.ten,
+      van_ban_can_cu: vbCanCu,
+      diem_neo_dieu_khoan: anchors,
+    };
+  });
+
   return {
     phien_ban: today,
     luoc_do_phien_ban: LUOC_DO_PHIEN_BAN,
@@ -1180,11 +1290,13 @@ export function dungThucThePlhq(so, root = ROOT, today = homNay(), opts = {}) {
     mien_tru: MIEN_TRU,
     thong_ke: {
       tong_thuc_the: thucThe.length,
+      so_chu_the_tuan_thu: chuTheTuanThu.length,
       tong_diem_neo_dieu_khoan: tongDiemNeo,
       so_dieu_khoan_nguon_a_da_quet: tongDieuKhoanNguonA,
       theo_nhom: theoNhom,
     },
     thuc_the: thucThe,
+    chu_the_tuan_thu: chuTheTuanThu,
   };
 }
 
@@ -1363,6 +1475,42 @@ export function kiemTraThucThePlhq(so, root = ROOT, thucTheDist = null) {
   }
   if (demTheoNhom.LOAI_HINH_HAI_QUAN !== 40) {
     loi.push(`nhóm LOAI_HINH_HAI_QUAN phải có đúng 40 thực thể (nhận ${demTheoNhom.LOAI_HINH_HAI_QUAN})`);
+  }
+
+  if (Array.isArray(dist.chu_the_tuan_thu)) {
+    const seenActor = new Set();
+    for (let i = 0; i < dist.chu_the_tuan_thu.length; i += 1) {
+      const act = dist.chu_the_tuan_thu[i];
+      const at = act?.id ? `chu_the_tuan_thu[${i}] (${act.id})` : `chu_the_tuan_thu[${i}]`;
+      if (!act?.id || seenActor.has(act.id)) {
+        loi.push(`${at} id rỗng hoặc trùng lặp`);
+        continue;
+      }
+      seenActor.add(act.id);
+      for (const sh of act.van_ban_can_cu || []) {
+        if (!so?.theoKhoa?.get(khoa(sh))?.length) {
+          loi.push(`${at} van_ban_can_cu "${sh}" không tồn tại trong so.theoKhoa`);
+        }
+      }
+      for (const [j, neo] of (act.diem_neo_dieu_khoan || []).entries()) {
+        const pNeo = `${at}.diem_neo_dieu_khoan[${j}]`;
+        const texts = allTextsById.get(neo?.id_dieu);
+        const [s, e] = neo?.vi_tri || [-1, -1];
+        if (!texts || texts.size === 0 || s < 0 || e <= s) {
+          loi.push(`${pNeo} không hợp lệ hoặc thiếu id_dieu "${neo?.id_dieu}"`);
+          continue;
+        }
+        for (const txt of texts) {
+          if (e > txt.length || txt.slice(s, e) !== neo.khop_nguyen_van) {
+            loi.push(`${pNeo} vi phạm bất biến luatdo tại ${neo.id_dieu} [${s}, ${e}]`);
+            break;
+          }
+        }
+        if (neo.van_tay !== tinhVanTay(neo.khop_nguyen_van)) {
+          loi.push(`${pNeo} van_tay lệch SHA-256 thực tế`);
+        }
+      }
+    }
   }
 
   return loi;

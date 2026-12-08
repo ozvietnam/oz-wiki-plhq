@@ -23,9 +23,13 @@ const MAX_BUFFER = 64 * 1024 * 1024;
 
 const RE_CONG_BAO_HEADER_DAU = /^(?:[ \t]*\r?\n)*(?:[ \t]*\d{1,4}[ \t]*(?:\r?\n)+)?[ \t]*CÔNG BÁO\/Số[^\r\n]*(?:(?:\r?\n)+[ \t]*\d{1,4}[ \t]*(?=\r?\n|$))?/i;
 const RE_CONG_BAO_HEADER_LINE = /^(?:[ \t]*\d{1,4}[ \t]*(?:\r?\n)+)?[ \t]*CÔNG BÁO\/Số[^\r\n]*(?:(?:\r?\n)+[ \t]*\d{1,4}[ \t]*(?=\r?\n|$))?/gim;
+const RE_CHU_KY_SO_LINE = /^(?:Ký bởi|Cơ quan|Ngày ký)\s*:/i;
+const RE_PHAN_LINE = /^\s*PHẦN\s+(?:THỨ\s+[A-ZĐÀ-Ỹ]+|[IVXLCDM]+)(?:\s*$|\s+[^.;])/u;
+const RE_CHUONG_LINE = /^\s*Chương\s+([IVXLCDM]+|\d+)(?:\s*$|\s+[A-ZĐÀ-Ỹ]|\s*[:.–-])/u;
+const RE_MUC_LINE = /^\s*(?:Tiểu\s+mục|Mục)\s+(\d+|[IVXLCDM]+)(?:\s*$|\s*[:.–-]|\s+[A-ZĐÀ-Ỹ])/u;
 const RE_DIEU_LINE = /^\s*Điều\s+(\d+)([a-zđ])?\s*[.:–-](?=\s|$|\p{L})/iu;
 const RE_MUC_LUC_DOTS = /(?:\.{3,}|…+|(?:\.\s+){3,})\s*\d+\s*$/;
-const RE_CUOI_VAN_BAN = /^\s*(?:N[oơ]i nhận\s*:|TM\.\s*(?:CH[IÍ]NH PH[UỦ]|ỦY BAN|QUỐC HỘI)(?![\p{L}\p{N}_])|KT\.\s*(?:THỦ TƯỚNG|BỘ TRƯỞNG|CHỦ TỊCH)(?![\p{L}\p{N}_])|TL\.\s*BỘ TRƯỞNG(?![\p{L}\p{N}_])|PHỤ LỤC(?:\s+[IVXLCD\d]+)?\s*$)/iu;
+const RE_CUOI_VAN_BAN = /^\s*(?:N[oơ]i nhận\s*:|TM\.\s*(?:CH[IÍ]NH PH[UỦ]|ỦY BAN|QUỐC HỘI)(?![\p{L}\p{N}_])|KT\.\s*(?:THỦ TƯỚNG|BỘ TRƯỞNG|CHỦ TỊCH)(?![\p{L}\p{N}_])|TL\.\s*BỘ TRƯỞNG(?![\p{L}\p{N}_])|PHỤ LỤC(?:\s+[IVXLCD\d]+)?\s*(?:[:.–-]\s*.*)?$)/iu;
 const RE_THAM_CHIEU_NOI_TIEP = /\b(?:tại|theo|của|trong|với|và|hoặc|các|như|khoản\s+\d+|điểm\s+[a-zđ])\s*$/iu;
 const RE_MO_TRICH_DAN = /như sau\s*:\s*$/iu;
 
@@ -44,10 +48,41 @@ export function tachTrang(rawText) {
   return pages;
 }
 
-export function boHeaderCongBao(text) {
+export function stripCongBaoHeaderFooter(pageText) {
+  const lines = String(pageText ?? '')
+    .normalize('NFC')
+    .replace(/\r\n?/g, '\n')
+    .split('\n');
+  const kept = [];
+  for (let i = 0; i < lines.length; i += 1) {
+    const t = lines[i].trim();
+    if ((i <= 4 || i >= lines.length - 4) && /^CÔNG BÁO\/Số\s+\d+/i.test(t)) continue;
+    if (RE_CHU_KY_SO_LINE.test(t)) continue;
+    if (/^\d{1,4}$/.test(t)) {
+      const nearCongBao = lines
+        .slice(Math.max(0, i - 3), Math.min(lines.length, i + 4))
+        .some((l) => /^CÔNG BÁO\/Số\s+\d+/i.test(l.trim()));
+      const atOuterPageMargin = lines.length >= 8 && (i === 0 || i === lines.length - 1);
+      if (nearCongBao || atOuterPageMargin) continue;
+    }
+    kept.push(lines[i]);
+  }
+  return kept.join('\n').trim();
+}
+
+export function compactAlnumNfc(text) {
   return String(text ?? '')
-    .replace(RE_CONG_BAO_HEADER_DAU, '')
-    .replace(RE_CONG_BAO_HEADER_LINE, '');
+    .normalize('NFC')
+    .replace(/[^\p{L}\p{N}]+/gu, '')
+    .toLowerCase();
+}
+
+export function boHeaderCongBao(text) {
+  return stripCongBaoHeaderFooter(
+    String(text ?? '')
+      .replace(RE_CONG_BAO_HEADER_DAU, '')
+      .replace(RE_CONG_BAO_HEADER_LINE, ''),
+  );
 }
 
 function giaiMaXmlEntities(s) {
@@ -273,6 +308,16 @@ export function phanTichCacKhoiDieu(pages) {
   let daKetThucPhanQuyPham = false;
   let maxDieuSeen = 0;
   let quoteDepth = 0;
+  let currentPhan = null;
+  let currentChuong = null;
+  let currentMuc = null;
+
+  const taoParentEid = () => {
+    if (currentMuc) return currentMuc;
+    if (currentChuong) return `chp:${currentChuong.toLowerCase()}`;
+    if (currentPhan) return `part:${currentPhan.toLowerCase()}`;
+    return null;
+  };
 
   const capNhatQuote = (text) => {
     for (const ch of text) {
@@ -288,12 +333,18 @@ export function phanTichCacKhoiDieu(pages) {
       .join(' ')
       .trim().length;
     if (!cur.skip && totalLen >= MIN_KHOI_KY_TU) {
-      blocks.push({
-        dieu: cur.dieu,
-        segments: cur.segments
-          .map((s) => ({ pageNum: s.pageNum, text: s.lines.join('\n').trim() }))
-          .filter((s) => s.text.length > 0),
-      });
+      const cleanSegs = cur.segments
+        .map((s) => ({ pageNum: s.pageNum, text: s.lines.join('\n').trim() }))
+        .filter((s) => s.text.length > 0);
+      if (cleanSegs.length > 0) {
+        blocks.push({
+          dieu: cur.dieu,
+          trang_dau: cleanSegs[0].pageNum,
+          trang_cuoi: cleanSegs[cleanSegs.length - 1].pageNum,
+          ...(cur.parent_ref ? { parent_ref: cur.parent_ref } : {}),
+          segments: cleanSegs,
+        });
+      }
       if (cur.dieu > maxDieuSeen) maxDieuSeen = cur.dieu;
     }
     cur = null;
@@ -327,13 +378,47 @@ export function phanTichCacKhoiDieu(pages) {
         break;
       }
 
+      const prevNonEmptyLine = recentNonEmptyLines[recentNonEmptyLines.length - 1] || '';
+      const isTocLine = RE_MUC_LUC_DOTS.test(trimmed);
+      const isWrappedRef = RE_THAM_CHIEU_NOI_TIEP.test(prevNonEmptyLine);
+
+      // Đóng ngay Điều đang mở khi gặp tiêu đề cấp trên (PHẦN / Chương / Mục) ngoài ngoặc kép để tránh dính đuôi Điều trước.
+      if (quoteDepth === 0 && !isTocLine && !isWrappedRef) {
+        const mChuong = trimmed.match(RE_CHUONG_LINE);
+        if (mChuong) {
+          dongKhoi();
+          currentChuong = mChuong[1];
+          currentMuc = null;
+          capNhatQuote(trimmed);
+          pushRecentLine(trimmed);
+          continue;
+        }
+        const mMuc = trimmed.match(RE_MUC_LINE);
+        if (mMuc) {
+          dongKhoi();
+          currentMuc = `sec:${mMuc[1].toLowerCase()}`;
+          capNhatQuote(trimmed);
+          pushRecentLine(trimmed);
+          continue;
+        }
+        if (RE_PHAN_LINE.test(trimmed)) {
+          dongKhoi();
+          const pm = trimmed.match(/\b([IVXLCDM]+|\p{L}+)$/iu);
+          currentPhan = pm ? pm[1] : 'p';
+          currentChuong = null;
+          currentMuc = null;
+          capNhatQuote(trimmed);
+          pushRecentLine(trimmed);
+          continue;
+        }
+      }
+
       const m = line.match(RE_DIEU_LINE);
       if (m) {
         const dieuNum = Number(m[1]);
         const suffix = m[2] || '';
-        const isToc = RE_MUC_LUC_DOTS.test(trimmed);
-        const prevNonEmptyLine = recentNonEmptyLines[recentNonEmptyLines.length - 1] || '';
-        const isWrappedCitation = RE_THAM_CHIEU_NOI_TIEP.test(prevNonEmptyLine);
+        const isToc = isTocLine;
+        const isWrappedCitation = isWrappedRef;
         const currentActiveDieu = Math.max(maxDieuSeen, cur && !cur.skip ? cur.dieu : 0);
         const hasRecentMoTrichDan = recentNonEmptyLines.some((l) => RE_MO_TRICH_DAN.test(l));
         const isQuotedBlock = RE_MO_TRICH_DAN.test(prevNonEmptyLine)
@@ -356,6 +441,7 @@ export function phanTichCacKhoiDieu(pages) {
           cur = {
             dieu: dieuNum,
             skip: Boolean(suffix),
+            parent_ref: taoParentEid(),
             segments: [{ pageNum, lines: [trimmed] }],
           };
           capNhatQuote(trimmed);
@@ -393,21 +479,27 @@ export function phanTichCacKhoiDieu(pages) {
   return out;
 }
 
-export function kiemKhopCuaSoTrang(pages, trangPdf, normNoiDung) {
+export function kiemKhopCuaSoTrang(pages, trangPdf, normNoiDung, trangCuoi = null) {
+  const compactNeedle = compactAlnumNfc(normNoiDung);
+  const khopText = (slice) => {
+    if (chuanHoaKhopNguyenVan(slice).includes(normNoiDung)) return true;
+    return Boolean(compactNeedle) && compactAlnumNfc(slice).includes(compactNeedle);
+  };
   if (trangPdf == null) {
     const full = pages.join('\n');
-    if (chuanHoaKhopNguyenVan(full).includes(normNoiDung)) return true;
+    if (khopText(full)) return true;
     const cleanFull = pages.map(boHeaderCongBao).join('\n');
-    return chuanHoaKhopNguyenVan(cleanFull).includes(normNoiDung);
+    return khopText(cleanFull);
   }
   const p = trangPdf;
+  const pEnd = Number.isInteger(trangCuoi) && trangCuoi >= p ? trangCuoi : p;
   if (p < 1 || p > pages.length) return false;
   const start = Math.max(0, p - 2);
-  const end = Math.min(pages.length, p + 1);
+  const end = Math.min(pages.length, pEnd + 1);
   const slice = pages.slice(start, end).join('\n');
-  if (chuanHoaKhopNguyenVan(slice).includes(normNoiDung)) return true;
+  if (khopText(slice)) return true;
   const cleanSlice = pages.slice(start, end).map(boHeaderCongBao).join('\n');
-  return chuanHoaKhopNguyenVan(cleanSlice).includes(normNoiDung);
+  return khopText(cleanSlice);
 }
 
 export function trichDoanTuKhoi(block, docData) {

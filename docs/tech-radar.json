@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.1.0",
   "repo": "oz-wiki-plhq",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08",
   "mission": "Hệ thần kinh pháp luật Hải quan & Quản lý chuyên ngành XNK Việt Nam (0% chồng lấn hs-code-api): giữ sự thật bậc A nguyên văn khớp từng ký tự, đồ thị hiệu lực lưỡng thời gian cho KTSTQ 5 năm và truy hồi thuần Node.js dưới 10ms.",
   "invariants": [
     "0% chồng lấn hs-code-api (không phân loại mô tả hàng sang mã HS, không giải thích GIR 1-6, không tính thuế suất biểu thuế)",
@@ -14,9 +14,9 @@
       "id": "oz-wiki-plhq:semantic-embed-and-dream-llm",
       "repo": "oz-wiki-plhq",
       "noiDau": "Người khai hải quan hỏi bằng từ đời thường khác thuật ngữ văn bản luật làm Top-1 trên bộ 200 ca khó hiện đạt 109/160 (68,1%) và tổng đạt 192/200 (96,0%), nhưng nếu gọi API nhúng lúc chạy sẽ tốn phí, chậm >200ms và làm gãy kiến trúc tĩnh offline.",
-      "nhuCau": "Mô hình nhúng đa ngữ ngoại tuyến lúc dựng gói dist/ (xuất bit(768) 1,79MB) và mô hình chấm chéo đề xuất Ngủ mơ (Dream Data Pha 2) trên trạm GPU nhà",
+      "nhuCau": "Mô hình nhúng đa ngữ ngoại tuyến lúc dựng gói dist/ (xuất bit(768) 1,79MB) và mô hình chấm chéo đề xuất Ngủ mơ (Dream Data Pha 2) + biên dịch trang chủ đề khóa dep_units SHA-256 trên trạm GPU nhà",
       "trangThai": "THU",
-      "dangDung": "Từ điển đồng nghĩa viết tắt XNK tất định + Pha 1 Dream Data 0-token (tools/ngu-mo-plhq.mjs)",
+      "dangDung": "Từ điển đồng nghĩa viết tắt XNK tất định + Pha 1 Dream Data 0-token + ngu-mo-plhq@2 dep_units SHA-256 (tools/ngu-mo-plhq.mjs)",
       "dangThu": "BAAI/bge-m3 (MIT) / Alibaba-NLP/gte-multilingual-base (Apache-2.0) định tâm RaBitQ -> bit(768) trên GPU nhà + gemma4:31b kiểm chéo Dream Data Pha 2",
       "daBo": [
         "Quét nhị phân bit(768) độc lập không qua cổng hiệu lực tai_ngay & ranh giới HS (đo thực tế bị expiredTop1=19, hsBoundaryLeak=20 trên eval-hard-200)",
@@ -25,11 +25,12 @@
       "adapterFile": "tools/lib/adapters/embed-bit768-adapter.mjs",
       "nguonCanh": [
         "Bảng xếp hạng MTEB Tiếng Việt & Đa ngữ (giấy phép MIT / Apache-2.0)",
-        "Bài báo cập nhật họ RaBitQ & Qwen3-Embedding / BGE releases"
+        "Bài báo cập nhật họ RaBitQ & Qwen3-Embedding / BGE releases",
+        "Letta Sleep-time Compute (arXiv:2504.13171, Apache-2.0)"
       ],
-      "reviewCycleDays": 30,
-      "lastReviewedAt": "2026-12-06",
-      "xemLaiNgay": "2027-01-05",
+      "reviewCycleDays": 60,
+      "lastReviewedAt": "2026-12-08",
+      "xemLaiNgay": "2027-02-06",
       "dieuKienXemLai": "Khi nạp bge-m3 bit(768) nâng eval-hard-200 vượt 192/200 (96,0%) mà vẫn giữ expiredTop1 = 0, hsBoundaryLeak = 0, hoặc có mô hình nhúng Việt-Trung nhẹ hơn >= 2x"
     },
     {
@@ -38,13 +39,14 @@
       "noiDau": "tools/ocr-raw.mjs dùng Tesseract CPU làm vỡ 100% bảng phụ lục mã HS/CAS nhiều cột, sai dấu tiếng Việt tại vùng bị con dấu đỏ Bộ/TCHQ đè lên, mất tọa độ bbox và không dùng chung được cho chứng từ chữ Hán của oz-shtt.",
       "nhuCau": "Đầu nối OCR Việt-Trung giữ nguyên cây Chương -> Mục -> Điều -> Khoản -> Bảng phụ lục, lọc con dấu đỏ HSV, gắn trang_pdf + bbox + NFC slice(start,end) + SHA-256 qua OZ_GPU_OCR_URL",
       "trangThai": "THU",
-      "dangDung": "pdftoppm 250 DPI + Tesseract vie+eng CPU (tools/ocr-raw.mjs) + biểu thức chính quy tách Điều (tools/trich-dieu-khoan.mjs)",
+      "dangDung": "pdftoppm 250 DPI + Tesseract vie+eng CPU (tools/ocr-raw.mjs) + FSM tách cây xuyên trang & đối chiếu 2 luồng Poppler layout/-raw (tools/trich-dieu-khoan.mjs)",
       "dangThu": "pypdfium2 (Apache-2.0) + Lọc dấu đỏ HSV (V<85) + PaddleOCR 3.0 (PP-StructureV3 + PP-OCRv5, Apache-2.0) + Docling (MIT) + leo thang Qwen3-VL-8B-Instruct (Apache-2.0); ứng viên nâng cấp Tầng 1 từ ORD-03 (95/100): PaddleOCR-VL-1.8 (0.9B) & Granite-Docling-V2 (Apache-2.0/MIT)",
       "daBo": [
         "PyMuPDF / fitz (bị chặn tự động do giấy phép lây nhiễm AGPL-3.0)",
         "opendatalab/MinerU (dính MinerU Open Source License NOASSERTION có điều khoản ngưỡng thương mại riêng)",
         "VikParuchuri/marker & datalab-to/surya (loại phòng ngừa rủi ro tách giấy phép mã nguồn và trọng số mô hình giới hạn doanh thu thương mại)",
-        "Qwen2.5-VL bản 3B và 72B (vướng Qwen License riêng, chỉ cho phép bản 7B/32B hoặc Qwen3-VL-8B Apache-2.0)"
+        "Qwen2.5-VL bản 3B và 72B (vướng Qwen License riêng, chỉ cho phép bản 7B/32B hoặc Qwen3-VL-8B Apache-2.0)",
+        "laws-africa/bluebell (GPL-3.0) và laws-africa/indigo, laws-africa/cobalt (LGPL-3.0/NOASSERTION)"
       ],
       "adapterFile": "tools/lib/adapters/ocr-gpu-adapter.mjs",
       "nguonCanh": [
@@ -52,30 +54,32 @@
         "Cổng kiểm npm run kiem-tra:dieu-khoan trên các Nghị định/Thông tư scan có bảng phụ lục (tham chiếu ORD-03 ozvietnam/oz-deep-research#26)"
       ],
       "reviewCycleDays": 60,
-      "lastReviewedAt": "2026-12-06",
-      "xemLaiNgay": "2027-02-04",
+      "lastReviewedAt": "2026-12-08",
+      "xemLaiNgay": "2027-02-06",
       "dieuKienXemLai": "Khi có mô hình VLM/OCR Apache-2.0 hoặc MIT đọc bảng phụ lục tiếng Việt + chữ Hán chính xác hơn >= 30% lỗi ký tự hoặc nhanh hơn >= 2x trên RTX PRO 5000"
     },
     {
       "id": "oz-wiki-plhq:zero-dep-csr-ppr-bit768-engine",
       "repo": "oz-wiki-plhq",
-      "noiDau": "Nếu kéo CSDL vector ngoài (Qdrant/Milvus/Postgres) hoặc addon C++ vào oz-wiki-plhq sẽ làm hỏng khả năng chạy tức thì của MCP stdio server, CLI offline và cổng web tĩnh GitHub Pages.",
-      "nhuCau": "Động cơ truy hồi lai 3 kênh (BM25 2 kênh + Đồ thị lưỡng thời gian CSR hippo-ppr@1 + Quét Hamming bit(768)) thuần Node.js 22+ không phụ thuộc ngoài",
+      "noiDau": "Nếu kéo CSDL vector ngoài (Qdrant/Milvus/Postgres) hoặc addon C++ hoặc đẻ thêm hàng loạt tệp JSON rời vào oz-wiki-plhq sẽ làm hỏng khả năng chạy tức thì của MCP stdio server, CLI offline và cổng web tĩnh GitHub Pages.",
+      "nhuCau": "Động cơ truy hồi lai 3 kênh (BM25 2 kênh + Đồ thị lưỡng thời gian CSR hippo-ppr@1 + Lược đồ mệnh đề Akoma Ntoso/LegalRuleML/KAG/Catala node:sqlite + Quét Hamming bit(768)) thuần Node.js 22+ không phụ thuộc ngoài, xuất gói MCP <= 8 KB",
       "trangThai": "DUNG",
-      "dangDung": "Okapi BM25 tiếng Việt 2 kênh + CSR Personalized PageRank Float64Array (<10ms) + Cổng hiệu lực tai_ngay (đạt 192/200 eval-hard-200, expiredTop1 = 0, hsBoundaryLeak = 0)",
-      "dangThu": "Đầu nối lưỡng thời gian thuần Node.js 22+ node:sqlite + bảng tax_policy_cliffs mốc 31/12/2026 (tools/lib/adapters/temporal-sqlite-adapter.mjs, ORD-03 96/100) + gói nhị phân tĩnh dist/plhq-bit768.bin quét Uint32Array SWAR p50 = 0,398 ms",
+      "dangDung": "Okapi BM25 tiếng Việt 2 kênh + CSR Personalized PageRank Float64Array (<10ms) + Cổng hiệu lực tai_ngay & bắc cầu THAY_THE + Tường lửa miền + Gói MCP 4 ngăn <= 8.192 byte (đạt >= 192/200 eval-hard-200, expiredTop1 = 0, hsBoundaryLeak = 0)",
+      "dangThu": "Đầu nối lưỡng thời gian & lược đồ mệnh đề thống nhất thuần Node.js 22+ node:sqlite (tools/lib/adapters/temporal-sqlite-adapter.mjs & tools/lib/adapters/norm-graph-sqlite-adapter.mjs, ORD-03 + Issue #49) + gói nhị phân tĩnh dist/plhq-bit768.bin quét Uint32Array SWAR p50 = 0,398 ms",
       "daBo": [
         "Vòng lặp BigInt trực tiếp trên BigUint64Array trong V8 (bị đóng gói Heap mất 13,78 ms/truy vấn, chậm hơn 34,6 lần so với khung nhìn Uint32Array SWAR)",
-        "Cơ sở dữ liệu vector rời hoặc thư viện native C++ làm mất tính khả chuyển 0-dependency"
+        "Cơ sở dữ liệu vector/đồ thị rời (Neo4j/Qdrant/Postgres/Docker) hoặc thư viện native C++ làm mất tính khả chuyển 0-dependency",
+        "Đẻ thêm tệp JSON rời theo từng chủ đề trong dist/ hoặc dùng laws-africa/bluebell (GPL-3.0)"
       ],
       "adapterFile": "tools/lib/tra-cuu-plhq.mjs",
       "nguonCanh": [
         "Node.js 22/24 V8 TypedArray & WebAssembly SIMD optimizations",
+        "OASIS Akoma Ntoso v1.0, OASIS LegalRuleML v1.0, W3C ODRL 2.2, W3C ORG Ontology, CatalaLang/catala (Apache-2.0), google/langextract (Apache-2.0), outlines-dev/outlines (Apache-2.0), OpenSPG/KAG (Apache-2.0), getzep/graphiti (Apache-2.0), HippoRAG 2 (MIT)",
         "Đấu trường mù eval/cau-hoi-kho-200.yaml và eval/holdout-thuc-chien.yaml"
       ],
-      "reviewCycleDays": 90,
-      "lastReviewedAt": "2026-12-06",
-      "xemLaiNgay": "2027-03-06",
+      "reviewCycleDays": 60,
+      "lastReviewedAt": "2026-12-08",
+      "xemLaiNgay": "2027-02-06",
       "dieuKienXemLai": "Khi tổng số đoạn điều khoản + wiki vượt 250.000 đoạn (lúc quét tuyến tính SWAR vượt 5ms) hoặc khi nâng cấp chuẩn gói dữ liệu lop-kho@2"
     }
   ]

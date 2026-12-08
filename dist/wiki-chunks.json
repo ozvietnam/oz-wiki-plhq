@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-08).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 6839,
+ "tong": 6846,
  "chunks": [
   {
    "chunk_id": "dong-bo-quan-diem-phan-loai#1",
@@ -7067,7 +7067,7 @@
    "loai_trang": "concepts",
    "tieu_de": "Đọc tình trạng hiệu lực: thay thế, sửa đổi, bãi bỏ, tạm ngưng",
    "muc": "Related concepts",
-   "noi_dung": "- [[concepts/muc-do-rui-ro-hang-hoa]]\n- [[concepts/kiem-tra-nha-nuoc-an-toan-thuc-pham]]\n- [[concepts/nhan-hang-hoa-nhap-khau]] — ví dụ bãi bỏ khung nhãn cũ.\n- [[concepts/thu-tuc-hai-quan-xnk]] — ví dụ sửa đổi thông tư và thay thế một cửa.\n- [[concepts/thue-gtgt-hang-nhap-khau]] — ví dụ `het_hieu_luc_tu` có ngày cụ thể trên sổ.",
+   "noi_dung": "- [[concepts/muc-do-rui-ro-hang-hoa]]\n- [[concepts/kiem-tra-nha-nuoc-an-toan-thuc-pham]]\n- [[concepts/nhan-hang-hoa-nhap-khau]] — ví dụ bãi bỏ khung nhãn cũ.\n- [[concepts/thu-tuc-hai-quan-xnk]] — ví dụ sửa đổi thông tư và thay thế một cửa.\n- [[concepts/thue-gtgt-hang-nhap-khau]] — ví dụ `het_hieu_luc_tu` có ngày cụ thể trên sổ.\n- [[concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan]] — phả hệ thay thế 20 năm `97/2007 -> 127/2013 -> 128/2020 -> 169/2026` và quy định chuyển tiếp nhẹ hơn.",
    "tags": [
     "phuong-phap",
     "hieu-luc"
@@ -16798,13 +16798,24 @@
    "loai_trang": "concepts",
    "tieu_de": "Thủ tục hải quan hàng xuất nhập khẩu",
    "muc": "Related concepts",
-   "noi_dung": "- [[concepts/phan-loai-ma-hs]] — mã HS gắn với mô tả hàng và biểu thuế.\n- [[concepts/thue-gtgt-hang-nhap-khau]] — thuế nội địa khâu nhập khẩu.\n- [[concepts/doc-tinh-trang-hieu-luc]] — đọc `sua_doi` / `thay_the` / ngày hết hiệu lực một cửa.\n- [[concepts/mo-ta-hang-hoa-khai-bao]] — ô mô tả hàng hóa (chỉ tiêu 1.78).",
+   "noi_dung": "- [[concepts/phan-loai-ma-hs]] — mã HS gắn với mô tả hàng và biểu thuế.\n- [[concepts/thue-gtgt-hang-nhap-khau]] — thuế nội địa khâu nhập khẩu.\n- [[concepts/doc-tinh-trang-hieu-luc]] — đọc `sua_doi` / `thay_the` / ngày hết hiệu lực một cửa.\n- [[concepts/mo-ta-hang-hoa-khai-bao]] — ô mô tả hàng hóa (chỉ tiêu 1.78).\n- [[concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan]] — chế tài khai sai, khai bổ sung và ngưỡng miễn phạt (`169/2026/NĐ-CP`).",
    "tags": [
     "hai-quan",
     "thu-tuc"
    ],
    "confidence": "medium",
-   "van_ban_lien_quan": [],
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "169/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3244&aid=217408&cid=5277"
+    }
+   ],
    "canh_bao_hieu_luc": false
   },
   {
@@ -19690,6 +19701,301 @@
     "cigar",
     "cuba",
     "thuoc-la"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "xu-phat-khai-sai-va-khai-bo-sung-hai-quan#1",
+   "slug": "xu-phat-khai-sai-va-khai-bo-sung-hai-quan",
+   "duong_dan": "wiki/concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Xử phạt khai sai, khai bổ sung hải quan hàng xuất nhập khẩu và phả hệ 20 năm (2006–2026)",
+   "muc": "Definition",
+   "noi_dung": "Khi doanh nghiệp **khai sai hàng hóa trên tờ khai hải quan hàng nhập khẩu / xuất khẩu** (tên hàng, mã số, lượng, chất lượng, trị giá hải quan, xuất xứ, thuế suất), chế tài xử phạt hiện hành từ ngày **`01/07/2026`** được điều chỉnh trực tiếp bởi **[[sources/169-2026-nd-cp|Nghị định 169/2026/NĐ-CP]]** (thay thế hoàn toàn [[sources/128-2020-nd-cp|Nghị định 128/2020/NĐ-CP]] và bãi bỏ Điều 2 [[sources/102-2021-nd-cp|Nghị định 102/2021/NĐ-CP]]). Tuyệt đối không nhầm với nghị định xử phạt thuế nội địa và hóa đơn (`125/2020/NĐ-CP`).",
+   "tags": [
+    "xu-phat-hai-quan",
+    "khai-sai",
+    "khai-bo-sung",
+    "ktstq",
+    "2026"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "169/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3244&aid=217408&cid=5277"
+    },
+    {
+     "so_hieu": "128/2020/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-12-10",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "169/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=201401&pageid=27160"
+    },
+    {
+     "so_hieu": "102/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2021-nd-cp-34839.htm"
+    },
+    {
+     "so_hieu": "125/2020/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2020-12-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-125-2020-nd-cp-32305.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "xu-phat-khai-sai-va-khai-bo-sung-hai-quan#2",
+   "slug": "xu-phat-khai-sai-va-khai-bo-sung-hai-quan",
+   "duong_dan": "wiki/concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Xử phạt khai sai, khai bổ sung hải quan hàng xuất nhập khẩu và phả hệ 20 năm (2006–2026)",
+   "muc": "Cây quyết định xử phạt khai sai hàng nhập khẩu & cửa khắc phục (từ 01/07/2026 — NĐ 169/2026/NĐ-CP)",
+   "noi_dung": "| Nhánh tình huống khai sai | Căn cứ nguồn A (`169/2026/NĐ-CP`) | Mức phạt tiền (tổ chức; **cá nhân bằng 1/2** theo Khoản 3 Điều 6) | Ngưỡng miễn / Cửa khắc phục & Ghi chú |\n|---|---|---|---|\n| **Ngưỡng miễn phạt khai sai thuế (không trốn thuế)** | Điều 10 Khoản 6 | **Không xử phạt theo Điều 10 Khoản 1–3** nếu số tiền thuế chênh lệch dưới ngưỡng | Chênh lệch từ **`500.000 đồng`/tờ khai** (cá nhân) hoặc **`2.000.000 đồng`/tờ khai** (tổ chức) trở lên mới xử phạt theo Khoản 1–3 Điều 10 |\n| **Tự phát hiện và khai bổ sung sau mốc cho phép (không thiếu thuế / miễn thuế / quá cảnh)** | Điều 9 Khoản 1–6 | Không thiếu thuế: khung cơ bản **`1–40 triệu đồng`** (hàng viện trợ, quá cảnh, miễn thuế/KCT); tự phát hiện & khai bổ sung quá hạn giảm mức phạt (ví dụ K6: `500.000–1.000.000 đ`, `1–2 triệu đ`, `1,5–2,5 triệu đ`) | Trường hợp khai bổ sung đúng thời hạn theo pháp luật hải quan (`54/2014/QH13`, `08/2015/NĐ-CP`) không thuộc phạm vi phạt quá hạn; nếu dẫn đến thiếu thuế áp dụng Điều 10/15 (Điều 9 Khoản 7) |\n| **Khai sai dẫn đến thiếu thuế — Người nộp thuế tự phát hiện & khai bổ sung quá hạn** | Điều 10 Khoản 2 | **Phạt `10%`** tính trên số tiền thuế khai thiếu hoặc số tiền thuế khai tăng được miễn, giảm, hoàn, không thu | Áp dụng khi khai bổ sung **sau thời điểm thông báo kiểm tra hồ sơ** (khi đang làm thủ tục) hoặc **sau 60 ngày kể từ ngày thông quan và trước khi quyết định KTSTQ/thanh tra**; buộc nộp đủ tiền thuế thiếu (Khoản 5) |\n| **Khai sai dẫn đến thiếu thuế — Cơ quan hải quan phát hiện (thông quan / KTSTQ)** | Điều 10 Khoản 3, 4 | **Phạt `20%`** tính trên số tiền thuế khai thiếu hoặc tăng miễn/giảm/hoàn/không thu | Áp dụng khi hải quan phát hiện trong thông quan hoặc khi kiểm tra sau thông quan (`KTSTQ`), thanh tra, kiểm toán. **Cảnh báo chuyển nặng**: nếu không tự nguyện nộp đủ thuế trước khi lập biên bản VPHC (Khoản 4) thì chuyển sang xử phạt **trốn thuế Điều 15** |\n| **Trốn thuế (chứng từ giả/không hợp pháp, khai sai mã/thuế suất đã được hướng dẫn, không nộp thuế khắc phục...)** | Điều 15 Khoản 1–3 | **Phạt `1` lần** số tiền thuế trốn (không tình tiết tăng nặng); mỗi tình tiết tăng nặng cộng thêm `0,2 lần`, **tối đa `3 lần`** | Buộc nộp đủ số tiền thuế trốn; chưa đến mức truy cứu trách nhiệm hình sự (`100/2015/QH13` Điều 200) |\n| **Thời hiệu xử phạt & Truy thu** | Điều 5 Khoản 1 | Thời hiệu xử phạt khai sai thiếu thuế / trốn thuế là **`05 năm`**; hành vi vi phạm hành chính khác là **`02 năm`** | Quá thời hiệu xử phạt vẫn buộc **truy thu đủ số tiền thuế thiếu/trốn và tiền chậm nộp trong thời hạn `10 năm`** trở về trước |",
+   "tags": [
+    "xu-phat-hai-quan",
+    "khai-sai",
+    "khai-bo-sung",
+    "ktstq",
+    "2026"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "169/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3244&aid=217408&cid=5277"
+    },
+    {
+     "so_hieu": "54/2014/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=175358&pageid=27160"
+    },
+    {
+     "so_hieu": "08/2015/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-03-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?docid=178689&pageid=27160"
+    },
+    {
+     "so_hieu": "100/2015/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=183216"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "xu-phat-khai-sai-va-khai-bo-sung-hai-quan#3",
+   "slug": "xu-phat-khai-sai-va-khai-bo-sung-hai-quan",
+   "duong_dan": "wiki/concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Xử phạt khai sai, khai bổ sung hải quan hàng xuất nhập khẩu và phả hệ 20 năm (2006–2026)",
+   "muc": "Phả hệ 20 năm xử phạt VPHC trong lĩnh vực hải quan (2006–2026)",
+   "noi_dung": "| Giai đoạn hiệu lực | Văn bản nền tảng & sửa đổi | Mốc hiệu lực / hết hiệu lực | Điểm nhấn chế tài khai sai hàng XNK qua các thời kỳ |\n|---|---|---|---|\n| **2007 – 2013** | `97/2007/NĐ-CP` (sửa đổi bởi `18/2009/NĐ-CP`) | Ban hành `07/06/2007`; hết hiệu lực `15/12/2013` | Khung xử phạt VPHC hải quan và cưỡng chế thi hành quyết định hành chính thời kỳ đầu sau khi Việt Nam gia nhập WTO (áp dụng mức phạt `10%` tự khai bổ sung quá hạn / `20%` cơ quan phát hiện và `1–3 lần` trốn thuế theo Luật Quản lý thuế 2006) |\n| **2013 – 2020** | `127/2013/NĐ-CP` (sửa đổi bởi `45/2016/NĐ-CP`) | Hiệu lực `15/12/2013` (sửa `01/08/2016`); hết hiệu lực `10/12/2020` | Chuẩn hóa đồng bộ với Luật XLVPHC `15/2012/QH13` và Luật Hải quan `54/2014/QH13`; phân tách rõ khai sai không thiếu thuế, khai sai thiếu thuế (`10%`/`20%` kèm ngưỡng `500.000`/`2.000.000 đồng`), và trốn thuế (`1–3 lần`) |\n| **2020 – 30/06/2026** | [[sources/128-2020-nd-cp|128/2020/NĐ-CP]] (sửa bởi Điều 2 [[sources/102-2021-nd-cp|102/2021/NĐ-CP]]) | Hiệu lực `10/12/2020` (sửa `01/01/2022`); **HẾT HIỆU LỰC từ `01/07/2026`** | Tiếp tục giữ khung `10%` / `20%` / `1–3 lần` (Điều 9 & Điều 14 `128/2020/NĐ-CP`); bổ sung Điều 2a (nhiều tờ khai chỉ phạt 1 lần kèm tình tiết tăng nặng) và công thức tính phạt `±10%` từ `01/01/2022` theo `102/2021/NĐ-CP` |\n| **Từ 01/07/2026 – hiện hành** | [[sources/169-2026-nd-cp|169/2026/NĐ-CP]] (`CON_HIEU_LUC`) | Hiệu lực **`01/07/2026`** (Điều 38) | Thay thế toàn bộ `128/2020/NĐ-CP` & Điều 2 `102/2021/NĐ-CP`; cập nhật phân cấp thẩm quyền Hải quan khu vực, giữ khung `10%` (Đ10 K2) / `20%` (Đ10 K3) / `1–3 lần` (Đ15 K2) và ngưỡng `500.000 / 2.000.000 đ` (Đ10 K6), bổ sung Điều 37 xử phạt trên môi trường điện tử và quy định chuyển tiếp có lợi (Điều 39) |\n\n> **Lưu ý kiểm tra thời điểm vi phạm (`tai_ngay`) & chuyển tiếp:** Đối với hành vi xảy ra và kết thúc trước `01/07/2026`, cần đối chiếu song song [[sources/128-2020-nd-cp]] tại ngày thực hiện hành vi và **Điều 39** [[sources/169-2026-nd-cp]] (áp dụng quy định mới nếu quy định trách nhiệm pháp lý **nhẹ hơn**).",
+   "tags": [
+    "xu-phat-hai-quan",
+    "khai-sai",
+    "khai-bo-sung",
+    "ktstq",
+    "2026"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "15/2012/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": null,
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/luat-so-15-2012-qh13-915.htm"
+    },
+    {
+     "so_hieu": "54/2014/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=175358&pageid=27160"
+    },
+    {
+     "so_hieu": "128/2020/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-12-10",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "169/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=201401&pageid=27160"
+    },
+    {
+     "so_hieu": "102/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2021-nd-cp-34839.htm"
+    },
+    {
+     "so_hieu": "169/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3244&aid=217408&cid=5277"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "xu-phat-khai-sai-va-khai-bo-sung-hai-quan#4",
+   "slug": "xu-phat-khai-sai-va-khai-bo-sung-hai-quan",
+   "duong_dan": "wiki/concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Xử phạt khai sai, khai bổ sung hải quan hàng xuất nhập khẩu và phả hệ 20 năm (2006–2026)",
+   "muc": "Phân biệt ranh giới pháp lý (tránh nhầm thuế nội địa)",
+   "noi_dung": "- **Lĩnh vực Hải quan & hàng hóa XNK:** Áp dụng **[[sources/169-2026-nd-cp]]** (`HAI_QUAN_XNK`).\n- **Xử phạt thuế nội địa & hóa đơn:** `125/2020/NĐ-CP` (`THUE_NOI_DIA_HOA_DON`) **không** điều chỉnh hành vi khai sai tờ khai hải quan hàng xuất khẩu, nhập khẩu.",
+   "tags": [
+    "xu-phat-hai-quan",
+    "khai-sai",
+    "khai-bo-sung",
+    "ktstq",
+    "2026"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "125/2020/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2020-12-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-125-2020-nd-cp-32305.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "xu-phat-khai-sai-va-khai-bo-sung-hai-quan#5",
+   "slug": "xu-phat-khai-sai-va-khai-bo-sung-hai-quan",
+   "duong_dan": "wiki/concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Xử phạt khai sai, khai bổ sung hải quan hàng xuất nhập khẩu và phả hệ 20 năm (2006–2026)",
+   "muc": "Key sources",
+   "noi_dung": "- [[sources/169-2026-nd-cp]] — Nghị định `169/2026/NĐ-CP` (`CON_HIEU_LUC` từ `01/07/2026`): văn bản chủ đạo hiện hành về xử phạt VPHC lĩnh vực hải quan.\n- [[sources/128-2020-nd-cp]] — Nghị định `128/2020/NĐ-CP` (`HET_HIEU_LUC` từ `01/07/2026`): tra cứu cho giai đoạn `10/12/2020 – 30/06/2026`.\n- [[sources/102-2021-nd-cp]] — Nghị định `102/2021/NĐ-CP`: sửa đổi bổ sung Điều 2 đối với `128/2020/NĐ-CP` (phần hải quan hết hiệu lực từ `01/07/2026`).",
+   "tags": [
+    "xu-phat-hai-quan",
+    "khai-sai",
+    "khai-bo-sung",
+    "ktstq",
+    "2026"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "169/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3244&aid=217408&cid=5277"
+    },
+    {
+     "so_hieu": "128/2020/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-12-10",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "169/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=201401&pageid=27160"
+    },
+    {
+     "so_hieu": "102/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2021-nd-cp-34839.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "xu-phat-khai-sai-va-khai-bo-sung-hai-quan#6",
+   "slug": "xu-phat-khai-sai-va-khai-bo-sung-hai-quan",
+   "duong_dan": "wiki/concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Xử phạt khai sai, khai bổ sung hải quan hàng xuất nhập khẩu và phả hệ 20 năm (2006–2026)",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/thu-tuc-hai-quan-xnk]] — Thủ tục khai hải quan và khai bổ sung tờ khai.\n- [[concepts/doc-tinh-trang-hieu-luc]] — Quy tắc đọc trạng thái thay thế & hồi tố có lợi khi chuyển giao nghị định.",
+   "tags": [
+    "xu-phat-hai-quan",
+    "khai-sai",
+    "khai-bo-sung",
+    "ktstq",
+    "2026"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
@@ -49006,7 +49312,7 @@
    "loai_trang": "sources",
    "tieu_de": "NĐ 102/2021/NĐ-CP — Sửa đổi, bổ sung các Nghị định về xử phạt vi phạm hành chính trong lĩnh vực thuế, hóa đơn và hải quan",
    "muc": "Related concepts",
-   "noi_dung": "- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[concepts/phan-loai-ma-hs]]\n- [[concepts/kiem-tra-chuyen-nganh]]\n- [[concepts/co-quan-tiep-nhan-sau-sap-nhap]]\n- [[concepts/doc-tinh-trang-hieu-luc]]",
+   "noi_dung": "- [[concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan]]\n- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[concepts/phan-loai-ma-hs]]\n- [[concepts/kiem-tra-chuyen-nganh]]\n- [[concepts/co-quan-tiep-nhan-sau-sap-nhap]]\n- [[concepts/doc-tinh-trang-hieu-luc]]",
    "tags": [
     "nghi-dinh",
     "btc",
@@ -77535,6 +77841,26 @@
    "duong_dan": "wiki/sources/128-2020-nd-cp.md",
    "loai_trang": "sources",
    "tieu_de": "NĐ 128/2020/NĐ-CP — xử phạt VPHC lĩnh vực hải quan (khai sai mã HS, sai thuế suất) (ĐÃ HẾT HIỆU LỰC từ 01/07/2026)",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan]]",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "xu-phat",
+    "hai-quan",
+    "khai-sai",
+    "het-hieu-luc"
+   ],
+   "confidence": "medium",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "128-2020-nd-cp#6",
+   "slug": "128-2020-nd-cp",
+   "duong_dan": "wiki/sources/128-2020-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 128/2020/NĐ-CP — xử phạt VPHC lĩnh vực hải quan (khai sai mã HS, sai thuế suất) (ĐÃ HẾT HIỆU LỰC từ 01/07/2026)",
    "muc": "Toàn văn (tham chiếu lịch sử)",
    "noi_dung": "PDF 45 trang **không lớp chữ** — OCR toàn bộ kèm `raw/download/datafiles.chinhphu.vn/128-2020-nd-cp-body-ocr.txt` (SHA256; **trích dẫn phải đối chiếu PDF gốc**).",
    "tags": [
@@ -77550,7 +77876,7 @@
    "canh_bao_hieu_luc": false
   },
   {
-   "chunk_id": "128-2020-nd-cp#6",
+   "chunk_id": "128-2020-nd-cp#7",
    "slug": "128-2020-nd-cp",
    "duong_dan": "wiki/sources/128-2020-nd-cp.md",
    "loai_trang": "sources",
@@ -98744,8 +99070,8 @@
    "duong_dan": "wiki/sources/169-2026-nd-cp.md",
    "loai_trang": "sources",
    "tieu_de": "169/2026/NĐ-CP — Xử phạt vi phạm hành chính trong lĩnh vực hải quan (2026)",
-   "muc": "Nội dung trọng tâm cho XNK & Hải quan > 1. Hành vi vi phạm khai hải quan, kiểm soát và quản lý chính sách mặt hàng (Điều 9 – Điều 22)",
-   "noi_dung": "- **Điều 9 (Vi phạm quy định về khai hải quan)** và **Điều 10–13**: Xử phạt khai sai tên hàng, mã số, xuất xứ, lượng, trị giá đối với hàng viện trợ, hàng miễn thuế, hàng gia công/SXXK/chế xuất và hành vi khai sai dẫn đến thiếu số tiền thuế phải nộp hoặc trốn thuế.\n- **Điều 14 (Vi phạm quy định về kiểm soát hải quan)**: Xử phạt hành vi không chấp hành lệnh dừng/khám xét phương tiện vận tải, không cung cấp sơ đồ hầm hàng hoặc mở nơi nghi vấn cất giữ hàng hóa.\n- **Điều 19 (Hàng hóa theo hạn ngạch, giấy phép, điều kiện, tiêu chuẩn, quy chuẩn kỹ thuật)**: Phân bậc mức phạt tiền theo trị giá tang vật từ dưới `20 triệu` đến `100 triệu đồng trở lên` (khung cơ bản từ `5 triệu` đến `70 triệu đồng`, phạt gấp `02 lần` nếu quá thời hạn `30 ngày` kể từ ngày hàng về cửa khẩu mới nộp hồ sơ hải quan); kèm biện pháp buộc đưa ra khỏi lãnh thổ Việt Nam/tái xuất trong `30 ngày` trừ khi được cấp phép kịp thời trong thời hạn này.\n- **Điều 20 – Điều 22**: Xử phạt vi phạm về **chỉ định thương nhân** (`30–50 triệu đồng`), **tạm nhập tái xuất / tạm xuất tái nhập** (`10–100 triệu đồng` kèm tịch thu/buộc tái xuất/tiêu hủy) và **quá cảnh / chuyển khẩu** (`30–80 triệu đồng`).",
+   "muc": "Nội dung trọng tâm cho XNK & Hải quan > 1. Hành vi vi phạm khai hải quan, khai sai thiếu thuế, kiểm soát và quản lý chính sách mặt hàng (Điều 9 – Điều 22)",
+   "noi_dung": "- **Điều 9 (Vi phạm quy định về khai hải quan)**: Phạt tiền từ `1–40 triệu đồng` đối với hành vi khai sai tên hàng, lượng, chất lượng, trị giá, xuất xứ đối với hàng viện trợ, quá cảnh/chuyển khẩu, hàng miễn thuế/không chịu thuế; **Khoản 6 Điều 9** giảm khung phạt khi người khai hải quan tự phát hiện và khai bổ sung quá thời hạn.\n- **Điều 10 (Vi phạm quy định về khai thuế dẫn đến thiếu số tiền thuế phải nộp hoặc tăng số tiền thuế được miễn, giảm, hoàn, không thu — `khai sai hàng hóa`, `sai mã số`, `sai thuế suất`)**:\n  - **Phạt `10%`** số tiền thuế khai thiếu / tăng miễn-giảm-hoàn-không thu khi người nộp thuế **tự phát hiện và khai bổ sung** sau thời điểm thông báo kiểm tra trực tiếp hồ sơ hoặc sau thời hạn `60 ngày` kể từ ngày thông quan trước khi có quyết định KTSTQ/thanh tra (**Khoản 2 Điều 10**).\n  - **Phạt `20%`** khi cơ quan hải quan phát hiện trong quá trình làm thủ tục hoặc khi kiểm tra sau thông quan (`KTSTQ`), thanh tra, kiểm toán (**Khoản 3 Điều 10**); nếu không tự nguyện nộp đủ thuế trước khi lập biên bản VPHC thì bị xử phạt trốn thuế theo Điều 15 (**Khoản 4 Điều 10**).\n  - **Ngưỡng miễn phạt (Khoản 6 Điều 10)**: Chỉ xử phạt theo Khoản 1, 2, 3 Điều 10 khi số tiền thuế chênh lệch từ **`500.000 đồng`/tờ khai** (cá nhân) hoặc **`2.000.000 đồng`/tờ khai** (tổ chức) trở lên (mức phạt cá nhân bằng `1/2` tổ chức theo **Khoản 3 Điều 6**).\n- **Điều 15 (Xử phạt đối với hành vi trốn thuế)**: Phạt **`01` đến `03 lần`** số tiền thuế trốn khi có tình tiết tăng nặng (chưa đến mức truy cứu hình sự) và buộc nộp đủ số tiền thuế trốn (**Khoản 2–3 Điều 15**).\n- **Điều 14 (Vi phạm quy định về kiểm soát hải quan)**: Xử phạt hành vi không chấp hành lệnh dừng/khám xét phương tiện vận tải, không cung cấp sơ đồ hầm hàng hoặc mở nơi nghi vấn cất giữ hàng hóa.\n- **Điều 19 (Hàng hóa theo hạn ngạch, giấy phép, điều kiện, tiêu chuẩn, quy chuẩn kỹ thuật)**: Phân bậc mức phạt tiền theo trị giá tang vật từ dưới `20 triệu` đến `100 triệu đồng trở lên` (khung cơ bản từ `5 triệu` đến `70 triệu đồng`, phạt gấp `02 lần` nếu quá thời hạn `30 ngày` kể từ ngày hàng về cửa khẩu mới nộp hồ sơ hải quan); kèm biện pháp buộc đưa ra khỏi lãnh thổ Việt Nam/tái xuất trong `30 ngày` trừ khi được cấp phép kịp thời trong thời hạn này.\n- **Điều 20 – Điều 22**: Xử phạt vi phạm về **chỉ định thương nhân** (`30–50 triệu đồng`), **tạm nhập tái xuất / tạm xuất tái nhập** (`10–100 triệu đồng` kèm tịch thu/buộc tái xuất/tiêu hủy) và **quá cảnh / chuyển khẩu** (`30–80 triệu đồng`).",
    "tags": [
     "xu-phat-hai-quan",
     "vi-pham-hanh-chinh",
@@ -98912,7 +99238,7 @@
    "loai_trang": "sources",
    "tieu_de": "169/2026/NĐ-CP — Xử phạt vi phạm hành chính trong lĩnh vực hải quan (2026)",
    "muc": "Related concepts",
-   "noi_dung": "- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[concepts/nhan-hang-hoa-nhap-khau]]\n- [[concepts/hang-cu-cam-nhap-khau]]\n- [[concepts/kiem-tra-chuyen-nganh]]",
+   "noi_dung": "- [[concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan]]\n- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[concepts/nhan-hang-hoa-nhap-khau]]\n- [[concepts/hang-cu-cam-nhap-khau]]\n- [[concepts/kiem-tra-chuyen-nganh]]",
    "tags": [
     "xu-phat-hai-quan",
     "vi-pham-hanh-chinh",
