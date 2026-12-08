@@ -1,6 +1,6 @@
 {
   "ngay": "2026-12-08",
-  "tong": 3103,
+  "tong": 3094,
   "diem": [
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
@@ -17796,6 +17796,24 @@
       "trongSo": 0
     },
     {
+      "ma": "KHONG_NGUON_A",
+      "muc": "Thấp",
+      "tieuDe": "519/QĐ-BKHCN: chưa có nguồn chính thống",
+      "muc_tieu": "519/QĐ-BKHCN",
+      "viec": "Tìm trang văn bản trên congbao.chinhphu.vn / vanban.chinhphu.vn / vbpl.vn, thêm vào nguon, ghi truy_cap.",
+      "luong": "truy-vet-nguon",
+      "trongSo": 0
+    },
+    {
+      "ma": "HIEU_LUC_CHUA_DOI_CHIEU",
+      "muc": "Thấp",
+      "tieuDe": "519/QĐ-BKHCN: tình trạng \"CON_HIEU_LUC\" chưa đối chiếu nguồn A",
+      "muc_tieu": "519/QĐ-BKHCN",
+      "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
+      "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "519/TB-TCHQ/2018: TB-TCHQ chưa có nguồn chính thống",
@@ -25646,24 +25664,6 @@
     {
       "ma": "WIKI_NHAC_CHUA_DANG_KY",
       "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 23/2023/TT-BKHCN nhưng sổ chưa có",
-      "muc_tieu": "23/2023/TT-BKHCN",
-      "viec": "Thêm vào sổ (wiki/sources/17640-chq-gsql-2026.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 519/QĐ-BKHCN nhưng sổ chưa có",
-      "muc_tieu": "519/QĐ-BKHCN",
-      "viec": "Thêm vào sổ (wiki/sources/17640-chq-gsql-2026.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
       "tieuDe": "Wiki nhắc 36/2019/TT-BCT nhưng sổ chưa có",
       "muc_tieu": "36/2019/TT-BCT",
       "viec": "Thêm vào sổ (wiki/sources/20-2022-tt-bct.md).",
@@ -25694,24 +25694,6 @@
       "tieuDe": "Wiki nhắc 111/2013/TT-BTC nhưng sổ chưa có",
       "muc_tieu": "111/2013/TT-BTC",
       "viec": "Thêm vào sổ (wiki/sources/25-2018-tt-btc.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 17/2020/NĐ-CP nhưng sổ chưa có",
-      "muc_tieu": "17/2020/NĐ-CP",
-      "viec": "Thêm vào sổ (wiki/sources/26-2026-nd-cp.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 146/2025/NĐ-CP nhưng sổ chưa có",
-      "muc_tieu": "146/2025/NĐ-CP",
-      "viec": "Thêm vào sổ (wiki/sources/26-2026-nd-cp.md, wiki/sources/38-2025-tt-bct.md).",
       "luong": "lien-ket-cheo",
       "trongSo": 0
     },
@@ -25763,60 +25745,6 @@
     {
       "ma": "WIKI_NHAC_CHUA_DANG_KY",
       "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 24/2023/QH15 nhưng sổ chưa có",
-      "muc_tieu": "24/2023/QH15",
-      "viec": "Thêm vào sổ (wiki/sources/36-2026-tt-bkhcn.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 42/2009/QH12 nhưng sổ chưa có",
-      "muc_tieu": "42/2009/QH12",
-      "viec": "Thêm vào sổ (wiki/sources/36-2026-tt-bkhcn.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 09/2022/QH15 nhưng sổ chưa có",
-      "muc_tieu": "09/2022/QH15",
-      "viec": "Thêm vào sổ (wiki/sources/36-2026-tt-bkhcn.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 15/2026/TT-BCT nhưng sổ chưa có",
-      "muc_tieu": "15/2026/TT-BCT",
-      "viec": "Thêm vào sổ (wiki/sources/38-2025-tt-bct.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 139/2025/NĐ-CP nhưng sổ chưa có",
-      "muc_tieu": "139/2025/NĐ-CP",
-      "viec": "Thêm vào sổ (wiki/sources/38-2025-tt-bct.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 190/2025/QH15 nhưng sổ chưa có",
-      "muc_tieu": "190/2025/QH15",
-      "viec": "Thêm vào sổ (wiki/sources/38-2025-tt-bct.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
       "tieuDe": "Wiki nhắc 21/2012/NĐ-CP nhưng sổ chưa có",
       "muc_tieu": "21/2012/NĐ-CP",
       "viec": "Thêm vào sổ (wiki/sources/58-2017-nd-cp.md).",
@@ -25829,15 +25757,6 @@
       "tieuDe": "Wiki nhắc 34/2016/QĐ-TTg nhưng sổ chưa có",
       "muc_tieu": "34/2016/QĐ-TTg",
       "viec": "Thêm vào sổ (wiki/sources/58-2017-nd-cp.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 116/2017/NĐ-CP nhưng sổ chưa có",
-      "muc_tieu": "116/2017/NĐ-CP",
-      "viec": "Thêm vào sổ (wiki/sources/60-2023-nd-cp.md).",
       "luong": "lien-ket-cheo",
       "trongSo": 0
     },

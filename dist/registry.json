@@ -3,7 +3,7 @@
   "luoc_do_phien_ban": "1.7.0",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
-  "tong": 3447,
+  "tong": 3458,
   "van_ban": [
     {
       "id": "vb:01-2009-tt-bkhcn",
@@ -4983,6 +4983,11 @@
             "so_hieu": "05/2017/QH14"
           },
           {
+            "tu": "146/2025/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "05/2017/QH14"
+          },
+          {
             "tu": "1828/QĐ-CHQ",
             "quan_he": "huong_dan",
             "so_hieu": "05/2017/QH14"
@@ -7664,6 +7669,13 @@
             "quan_he": "hop_nhat",
             "so_hieu": "07/2022/QH15"
           }
+        ],
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "23/2023/TT-BKHCN",
+            "quan_he": "huong_dan",
+            "so_hieu": "07/2022/QH15"
+          }
         ]
       }
     },
@@ -9945,6 +9957,107 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:09-2022-qh15",
+      "so_hieu": "09/2022/QH15",
+      "loai": "LUAT",
+      "ten": "Luật sửa đổi, bổ sung một số điều của Luật Tần số vô tuyến điện",
+      "co_quan": "QH",
+      "ngay_ban_hanh": "2022-11-09",
+      "hieu_luc_tu": "2023-07-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bkhcn"
+      ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "42/2009/QH12",
+            "pham_vi": "Sửa đổi, bổ sung một số điều và thuật ngữ của Luật Tần số vô tuyến điện tại các khoản 1–16 và các điểm a–i khoản 17 Điều 1 (hiệu lực chung 01-07-2023; quy định đào tạo, cấp chứng chỉ vô tuyến điện viên hiệu lực 01-07-2024)",
+            "tu_ngay": "2023-07-01",
+            "can_cu": "Điều 1 (khoản 1–16 và các điểm a–i khoản 17), Điều 3 Luật số 09/2022/QH15"
+          },
+          {
+            "so_hieu": "15/2012/QH13",
+            "pham_vi": "Bổ sung cụm từ “, tần số vô tuyến điện” vào sau cụm từ “phòng, chống tác hại của rượu, bia” tại khoản 1 Điều 64 Luật Xử lý vi phạm hành chính",
+            "tu_ngay": "2023-07-01",
+            "can_cu": "Khoản 2 Điều 2 Luật số 09/2022/QH15"
+          }
+        ],
+        "bai_bo": [
+          {
+            "so_hieu": "42/2009/QH12",
+            "pham_vi": "Bãi bỏ khoản 3 Điều 8 và khoản 3 Điều 19 Luật Tần số vô tuyến điện",
+            "tu_ngay": "2023-07-01",
+            "can_cu": "Điểm k khoản 17 Điều 1 Luật số 09/2022/QH15"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2022/11/38288/42520-1-2022905-90609-2022-qh15.pdf",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/luat-so-09-2022-qh15-38288.htm",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=207719",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/4/luat09.pdf",
+          "truy_cap": "2026-12-07"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/09-2022-qh15.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Toàn văn PDF lớp chữ Công báo số 905+906 ngày 14-12-2022 (4 Điều; Điều 1 sửa đổi, bổ sung nhiều điều của Luật Tần số vô tuyến điện 42/2009/QH12 và điểm k khoản 17 Điều 1 bãi bỏ khoản 3 Điều 8, khoản 3 Điều 19; khoản 2 Điều 2 bổ sung thẩm quyền tạm giữ phương tiện tại khoản 1 Điều 64 Luật XLVPHC 15/2012/QH13). Luật sửa đổi riêng có hiệu lực từ 01-07-2023 (đào tạo, cấp chứng chỉ vô tuyến điện viên từ 01-07-2024).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-07",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Sửa đổi, bổ sung một số điều của Luật Tần số vô tuyến điện 1. Sửa đổi, bổ sung một số điểm của khoản 2 Điều 5 như sau: a) Sửa đổi, bổ sung điểm c như sau: “c) Cấp, cấp lại, cấp đổi, sửa đổi, bổ sung, gia hạn, thu hồi giấy phép sử dụng tần số vô tuyến điện; quản lý lệ phí cấp giấy phép sử dụng tần số vô tuyến điện, phí sử dụng tần số vô tuyến điện, tiền cấp quyền sử dụng tần số vô tuyến điện theo quy định của pháp luật;”;",
+            "trang_pdf": 1,
+            "sha256_pdf": "cc3ddd80a593d27689a32a071b18aaa31e5992a0b6f6dc837ead507136fa369c"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Sửa đổi, bổ sung một số điều của các luật có liên quan 1. Bổ sung mục 228 vào sau mục 227 của Phụ lục IV Danh mục ngành, nghề đầu tư kinh doanh có điều kiện ban hành kèm theo Luật Đầu tư số 61/2020/QH14 đã được sửa đổi, bổ sung một số điều theo Luật số 72/2020/QH14, Luật số 03/2022/QH15, Luật số 05/2022/QH15 và Luật số 08/2022/QH15 như sau: “Đào tạo, cấp chứng chỉ vô tuyến điện viên”.",
+            "trang_pdf": 13,
+            "sha256_pdf": "cc3ddd80a593d27689a32a071b18aaa31e5992a0b6f6dc837ead507136fa369c"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Hiệu lực thi hành 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2023, trừ trường hợp quy định tại khoản 2 Điều này. 2. Quy định về đào tạo, cấp chứng chỉ vô tuyến điện viên của Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2024.",
+            "trang_pdf": 13,
+            "sha256_pdf": "cc3ddd80a593d27689a32a071b18aaa31e5992a0b6f6dc837ead507136fa369c"
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Quy định chuyển tiếp 1. Giấy phép sử dụng tần số vô tuyến điện đã cấp trước ngày Luật này có hiệu lực thi hành thì được tiếp tục sử dụng cho đến hết thời hạn được ghi trong giấy",
+            "trang_pdf": 13,
+            "sha256_pdf": "cc3ddd80a593d27689a32a071b18aaa31e5992a0b6f6dc837ead507136fa369c"
+          }
+        ]
+      },
+      "ghi_chu": "Sửa đổi toàn diện cơ chế cấp phép băng tần (đấu giá, thi tuyển, cấp trực tiếp), tiền cấp quyền sử dụng tần số, thiết bị miễn giấy phép/công suất thấp và chứng chỉ vô tuyến điện viên trong Luật Tần số vô tuyến điện 42/2009/QH12. Ngoài ra khoản 1 Điều 2 còn bổ sung mục 228 Phụ lục IV Luật Đầu tư 61/2020/QH14 (chưa đăng ký trong sổ).",
+      "tu_khoa": [
+        "tan-so-vo-tuyen-dien",
+        "sua-doi-bo-sung",
+        "bang-tan",
+        "thiet-bi-vo-tuyen-dien",
+        "bkhcn"
+      ],
+      "slug": "09-2022-qh15",
+      "van": "360a6872913e19ae24c94cfa0c406e8e39bebf8556f4b2339b0326b3664d70bf",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:09-2022-tt-bct",
@@ -20068,6 +20181,41 @@
       "van": "259b5770ec4343b063bb274976ae31fe6253407b914c9faaf5b5d7b8323581b0",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "17/2020/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "113/2017/NĐ-CP",
+            "pham_vi": "bổ sung khoản 11 Điều 1; sửa đổi khoản 1 Điều 3, điểm a khoản 1 và điểm a khoản 2 Điều 9 (ghi chú: Điều 8 và Điều 9 NĐ 17/2020/NĐ-CP sau đó bị bãi bỏ từ 17-01-2026 bởi NĐ 26/2026/NĐ-CP)",
+            "tu_ngay": "2020-03-22",
+            "can_cu": "Điều 8 và Điều 21 khoản 1 NĐ 17/2020/NĐ-CP"
+          },
+          {
+            "tu": "82/2022/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "113/2017/NĐ-CP",
+            "tu_ngay": "2022-12-22",
+            "can_cu": "Điều 1–2 NĐ 82/2022/NĐ-CP (PDF Công báo)"
+          }
+        ],
+        "bi_bai_bo_boi": [
+          {
+            "tu": "17/2020/NĐ-CP",
+            "quan_he": "bai_bo",
+            "so_hieu": "113/2017/NĐ-CP",
+            "pham_vi": "điểm c khoản 1, điểm c và đ khoản 2 Điều 9; điểm b khoản 1 và điểm c khoản 2 Điều 11; một số hóa chất thuộc Danh mục hóa chất sản xuất, kinh doanh có điều kiện tại Phụ lục I",
+            "tu_ngay": "2020-03-22",
+            "can_cu": "Điều 9 và Điều 21 khoản 1 NĐ 17/2020/NĐ-CP"
+          },
+          {
+            "tu": "33/2024/NĐ-CP",
+            "quan_he": "bai_bo",
+            "so_hieu": "113/2017/NĐ-CP",
+            "pham_vi": "bãi bỏ một số hóa chất thuộc Danh mục hóa chất sản xuất, kinh doanh có điều kiện tại Phụ lục I (STT 263, 333, 489, 618, 720) và Danh mục hóa chất phải khai báo tại Phụ lục V (STT 137, 198, 242, 291, 374, 527, 677, 795, 922, 974, 987, 989, 990) được sửa đổi, bổ sung bởi NĐ 82/2022/NĐ-CP",
+            "tu_ngay": "2024-05-19",
+            "can_cu": "Điều 5 khoản 3, khoản 4 và Điều 40 khoản 1 NĐ 33/2024/NĐ-CP"
+          }
+        ],
         "bi_thay_the_boi": [
           {
             "tu": "26/2026/NĐ-CP",
@@ -20082,25 +20230,6 @@
             "tu": "32/2017/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "113/2017/NĐ-CP"
-          }
-        ],
-        "bi_bai_bo_boi": [
-          {
-            "tu": "33/2024/NĐ-CP",
-            "quan_he": "bai_bo",
-            "so_hieu": "113/2017/NĐ-CP",
-            "pham_vi": "bãi bỏ một số hóa chất thuộc Danh mục hóa chất sản xuất, kinh doanh có điều kiện tại Phụ lục I (STT 263, 333, 489, 618, 720) và Danh mục hóa chất phải khai báo tại Phụ lục V (STT 137, 198, 242, 291, 374, 527, 677, 795, 922, 974, 987, 989, 990) được sửa đổi, bổ sung bởi NĐ 82/2022/NĐ-CP",
-            "tu_ngay": "2024-05-19",
-            "can_cu": "Điều 5 khoản 3, khoản 4 và Điều 40 khoản 1 NĐ 33/2024/NĐ-CP"
-          }
-        ],
-        "bi_sua_doi_boi": [
-          {
-            "tu": "82/2022/NĐ-CP",
-            "quan_he": "sua_doi",
-            "so_hieu": "113/2017/NĐ-CP",
-            "tu_ngay": "2022-12-22",
-            "can_cu": "Điều 1–2 NĐ 82/2022/NĐ-CP (PDF Công báo)"
           }
         ]
       }
@@ -21758,6 +21887,114 @@
       "van": "d83f61227701c9a50df1c172a3a9b54c84bdf17dbc777d32a4b31df101df52b6",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:116-2017-nd-cp",
+      "so_hieu": "116/2017/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định điều kiện sản xuất, lắp ráp, nhập khẩu và kinh doanh dịch vụ bảo hành, bảo dưỡng ô tô",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2017-10-17",
+      "hieu_luc_tu": "2017-10-17",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bct",
+        "quan-ly-ngoai-thuong/giay-phep"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2017/10/24922/19573-1-2017797-798116-2017-nd-cp.pdf",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://phapluat.gov.vn/legal-documents/124322",
+          "truy_cap": "2026-12-07"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/116-2017-nd-cp.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF Công báo số 797 + 798 ngày 26-10-2017 có lớp chữ (raw/download/congbaocdn.chinhphu.vn/116-2017-nd-cp.pdf, 55 trang, SHA-256 7b44210734e832043875f69f3fe4637a849f9cd1a5483eb50ab5ab98a80981c6, Thủ tướng Nguyễn Xuân Phúc ký ngày 17-10-2017): cấu trúc 6 Chương, 33 Điều và 2 Phụ lục (Phụ lục I: Định mức tiêu chuẩn phương tiện; Phụ lục II: 14 mẫu đơn, giấy phép, báo cáo). Điều 32 quy định có hiệu lực từ ngày ký 17-10-2017 (điều kiện cấp Giấy phép kinh doanh nhập khẩu ô tô áp dụng từ 01-01-2018 theo điểm b khoản 2 Điều 31). Tình trạng hiện tại HET_HIEU_LUC_MOT_PHAN: Điều 1 và Điều 2 NĐ 17/2020/NĐ-CP (hiệu lực từ 05-02-2020) sửa đổi, bổ sung một số điều và bãi bỏ khoản 11 Điều 3, khoản 2–5 Điều 7, điểm e, h khoản 2 Điều 8 và khoản 8–10 Điều 21; Điều 55 NĐ 146/2025/NĐ-CP phân cấp thẩm quyền tại điểm đ khoản 1 Điều 29 sang Bộ Công Thương; năm 2026 tiếp tục được sửa đổi, bãi bỏ một phần tại NĐ 14/2026/NĐ-CP và NĐ 117/2026/NĐ-CP (bãi bỏ điểm b khoản 2 Điều 8, sửa Điều 2, Điều 3, Điều 8 — hợp nhất trong 27/VBHN-BCT ngày 10-04-2026, chưa nạp sổ). Các quy định cốt lõi về điều kiện kinh doanh nhập khẩu ô tô (Chương III) và trách nhiệm bảo hành, triệu hồi, kiểm tra chất lượng vẫn tiếp tục áp dụng cùng NĐ 60/2023/NĐ-CP.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-07",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Nghị định này quy định điều kiện sản xuất, lắp ráp, nhập khẩu ô tô; kinh doanh dịch vụ bảo hành, bảo dưỡng ô tô cho các doanh nghiệp sản xuất, lắp ráp và doanh nghiệp nhập khẩu ô tô.",
+            "trang_pdf": 1,
+            "sha256_pdf": "7b44210734e832043875f69f3fe4637a849f9cd1a5483eb50ab5ab98a80981c6"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng 1. Nghị định này áp dụng đối với doanh nghiệp sản xuất, lắp ráp, nhập khẩu và kinh doanh dịch vụ bảo hành, bảo dưỡng ô tô tại Việt Nam và các cơ quan, tổ chức, cá nhân liên quan. 2. Các điều kiện kinh doanh quy định tại Nghị định này không áp dụng đối với tổ chức, cá nhân hoạt động sản xuất, lắp ráp, nhập khẩu các loại ô tô sau đây:",
+            "trang_pdf": 1,
+            "sha256_pdf": "7b44210734e832043875f69f3fe4637a849f9cd1a5483eb50ab5ab98a80981c6"
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Trách nhiệm bảo đảm chất lượng an toàn kỹ thuật và bảo vệ môi trường đối với ô tô sản xuất, lắp ráp trong nước và ô tô nhập khẩu",
+            "trang_pdf": 4,
+            "sha256_pdf": "7b44210734e832043875f69f3fe4637a849f9cd1a5483eb50ab5ab98a80981c6"
+          },
+          {
+            "dieu": 14,
+            "noi_dung": "Điều 14. Quy định chung về kinh doanh nhập khẩu ô tô 1. Chỉ doanh nghiệp mới được xem xét cấp Giấy phép kinh doanh nhập khẩu ô tô. 2. Doanh nghiệp được quyền nhập khẩu ô tô sau khi đáp ứng các điều kiện và được cấp Giấy phép kinh doanh nhập khẩu ô tô theo quy định tại Nghị định này. 3. Doanh nghiệp nhập khẩu ô tô phải tuân thủ các quy định về quản lý nhập khẩu ô tô tại Nghị định này và các văn bản pháp luật có liên quan.",
+            "trang_pdf": 12,
+            "sha256_pdf": "7b44210734e832043875f69f3fe4637a849f9cd1a5483eb50ab5ab98a80981c6"
+          },
+          {
+            "dieu": 15,
+            "noi_dung": "Điều 15. Điều kiện kinh doanh nhập khẩu ô tô Doanh nghiệp thành lập theo quy định của pháp luật được cấp Giấy phép kinh doanh nhập khẩu ô tô khi đáp ứng các điều kiện sau: 1. Có cơ sở bảo hành, bảo dưỡng ô tô thuộc sở hữu của doanh nghiệp, hoặc do doanh nghiệp ký hợp đồng thuê, hoặc thuộc hệ thống đại lý ủy quyền của doanh nghiệp đáp ứng quy định tại Nghị định này. 2. Có văn bản xác nhận hoặc tài liệu chứng minh doanh nghiệp được quyền thay mặt doanh nghiệp sản xuất, lắp ráp ô tô nước ngoài thực hiện lệnh triệu hồi ô tô nhập khẩu tại Việt Nam.",
+            "trang_pdf": 12,
+            "sha256_pdf": "7b44210734e832043875f69f3fe4637a849f9cd1a5483eb50ab5ab98a80981c6"
+          },
+          {
+            "dieu": 16,
+            "noi_dung": "Điều 16. Cấp Giấy phép kinh doanh nhập khẩu ô tô 1. Bộ Công Thương là cơ quan có thẩm quyền cấp Giấy phép kinh doanh nhập khẩu ô tô.",
+            "trang_pdf": 12,
+            "sha256_pdf": "7b44210734e832043875f69f3fe4637a849f9cd1a5483eb50ab5ab98a80981c6"
+          },
+          {
+            "dieu": 21,
+            "noi_dung": "Điều 21. Điều kiện cơ sở bảo hành, bảo dưỡng ô tô Doanh nghiệp thành lập theo quy định của pháp luật được cấp Giấy chứng nhận cơ sở bảo hành, bảo dưỡng ô tô khi đáp ứng các điều kiện sau: 1. Nhà xưởng được xây dựng trên khu đất thuộc quyền sử dụng hợp pháp của doanh nghiệp.",
+            "trang_pdf": 17,
+            "sha256_pdf": "7b44210734e832043875f69f3fe4637a849f9cd1a5483eb50ab5ab98a80981c6"
+          },
+          {
+            "dieu": 32,
+            "noi_dung": "Điều 32. Hiệu lực thi hành Nghị định này có hiệu lực thi hành từ ngày ký ban hành.",
+            "trang_pdf": 26,
+            "sha256_pdf": "7b44210734e832043875f69f3fe4637a849f9cd1a5483eb50ab5ab98a80981c6"
+          }
+        ]
+      },
+      "ghi_chu": "Nghị định khung về điều kiện kinh doanh sản xuất, lắp ráp, nhập khẩu ô tô (Giấy phép kinh doanh nhập khẩu ô tô do Bộ Công Thương cấp, cơ sở bảo hành/bảo dưỡng, trách nhiệm triệu hồi và kiểm tra chất lượng ATKT & BVMT). Đã hết hiệu lực một phần theo NĐ 17/2020/NĐ-CP và được sửa đổi bổ sung thêm năm 2026 (hợp nhất tại 27/VBHN-BCT); thủ tục kiểm tra chất lượng ATKT & BVMT đối với ô tô, linh kiện nhập khẩu thực hiện chi tiết tại NĐ 60/2023/NĐ-CP.",
+      "slug": "116-2017-nd-cp",
+      "van": "8700842d1ff0e269ab9ce333405d92c5ffa40de9feaea42cf4cce765e9c82f9b",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "17/2020/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "116/2017/NĐ-CP",
+            "pham_vi": "sửa đổi điểm b khoản 2 Điều 2, điểm a khoản 2 và khoản 3 Điều 6, điểm d khoản 2 Điều 22, Mẫu số 05 Phụ lục; bổ sung khoản 4 Điều 6, điểm đ khoản 1 và điểm i khoản 2 Điều 19, khoản 8 Điều 27",
+            "tu_ngay": "2020-02-05",
+            "can_cu": "Điều 1 và Điều 21 khoản 2 NĐ 17/2020/NĐ-CP"
+          }
+        ],
+        "bi_bai_bo_boi": [
+          {
+            "tu": "17/2020/NĐ-CP",
+            "quan_he": "bai_bo",
+            "so_hieu": "116/2017/NĐ-CP",
+            "pham_vi": "khoản 11 Điều 3; khoản 2, 3, 4 và 5 Điều 7; điểm e và h khoản 2 Điều 8; khoản 8, 9 và 10 Điều 21",
+            "tu_ngay": "2020-02-05",
+            "can_cu": "Điều 2 và Điều 21 khoản 2 NĐ 17/2020/NĐ-CP"
+          }
+        ]
+      }
     },
     {
       "id": "vb:116-2022-nd-cp",
@@ -35768,6 +36005,105 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:139-2025-nd-cp",
+      "so_hieu": "139/2025/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định về phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước của Bộ Công Thương",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2025-06-12",
+      "hieu_luc_tu": "2025-07-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "bo-may",
+        "kiem-tra-chuyen-nganh/bct"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "190/2025/QH15"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/6/45077/56757-1-2025783-784139-2025-nd-cp.pdf",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214019",
+          "truy_cap": "2026-12-07"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/139-2025-nd-cp.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF Công báo số 783 + 784 ngày 24-06-2025 có lớp chữ (raw/download/congbaocdn.chinhphu.vn/139-2025-nd-cp.pdf, 19 trang, SHA-256 7a5d7fbc14bf298aa519357bfc57de9fd7e0f14d913496c3aefaa55a6b1d5fc1, Phó Thủ tướng Thường trực Nguyễn Hòa Bình ký ngày 12-06-2025): cấu trúc 3 Chương, 22 Điều và 5 Phụ lục (Phụ lục I–V). Điều 21 khoản 1 quy định có hiệu lực từ 01-07-2025; khoản 2 quy định hết hiệu lực từ 01-03-2027 trừ trường hợp Quốc hội quyết định kéo dài hoặc văn bản chuyên ngành ban hành sau có hiệu lực trước 01-03-2027. Đối chiếu đến 07-12-2026 chưa có văn bản trong sổ thay thế hoặc bãi bỏ trực tiếp, giữ CON_HIEU_LUC.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-07",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Nghị định này quy định về: 1. Phân định nhiệm vụ, quyền hạn của chính quyền địa phương theo mô hình tổ chức chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước của Bộ Công Thương. 2. Trình tự, thủ tục thực hiện nhiệm vụ, quyền hạn của chính quyền địa phương cấp tỉnh, cấp xã được phân định theo quy định của Nghị định này.",
+            "trang_pdf": 1,
+            "sha256_pdf": "7a5d7fbc14bf298aa519357bfc57de9fd7e0f14d913496c3aefaa55a6b1d5fc1"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Nguyên tắc phân định thẩm quyền 1. Bảo đảm phù hợp với quy định của Hiến pháp, phù hợp với các nguyên tắc, quy định về phân định thẩm quyền, phân quyền, phân cấp của Luật Tổ chức Chính phủ, Luật Tổ chức chính quyền địa phương.",
+            "trang_pdf": 1,
+            "sha256_pdf": "7a5d7fbc14bf298aa519357bfc57de9fd7e0f14d913496c3aefaa55a6b1d5fc1"
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Thẩm quyền trong lĩnh vực sản xuất rượu 1. Thẩm quyền cấp, cấp lại, sửa đổi, bổ sung, thu hồi Giấy phép sản xuất rượu thủ công nhằm mục đích kinh doanh, Giấy phép bán lẻ rượu trên địa bàn trong lĩnh vực sản xuất rượu quy định tại điểm c, điểm d khoản 1 Điều 25; Điều 33 Nghị định số 105/2017/NĐ-CP ngày 14 tháng 9 năm 2017 của Chính phủ về kinh doanh rượu được sửa đổi, bổ sung bởi Nghị định số 17/2020/NĐ-CP ngày 05 tháng 02 năm 2020 (sau đây gọi là Nghị định số 105/2017/NĐ-CP) do Ủy ban nhân dân cấp xã thực hiện.",
+            "trang_pdf": 4,
+            "sha256_pdf": "7a5d7fbc14bf298aa519357bfc57de9fd7e0f14d913496c3aefaa55a6b1d5fc1"
+          },
+          {
+            "dieu": 13,
+            "noi_dung": "Điều 13. Thẩm quyền trong lĩnh vực kinh doanh rượu Thẩm quyền tiếp nhận báo cáo tình hình sản xuất rượu thủ công bán cho cơ sở có Giấy phép sản xuất rượu để chế biến lại trên địa bàn xã trong lĩnh vực kinh doanh rượu quy định tại khoản 2 Điều 32 Nghị định số 105/2017/NĐ-CP do Ủy ban nhân dân cấp tỉnh thực hiện.",
+            "trang_pdf": 6,
+            "sha256_pdf": "7a5d7fbc14bf298aa519357bfc57de9fd7e0f14d913496c3aefaa55a6b1d5fc1"
+          },
+          {
+            "dieu": 14,
+            "noi_dung": "Điều 14. Thẩm quyền trong lĩnh vực kinh doanh khí 1. Thẩm quyền cấp, cấp lại, điều chỉnh, thu hồi Giấy chứng nhận đủ điều kiện cửa hàng bán lẻ LPG chai trong lĩnh vực kinh doanh khí quy định tại khoản 3 Điều 44; Điều 45; Điều 46 Nghị định số 87/2018/NĐ-CP ngày 15 tháng 6 năm 2018 của Chính phủ về kinh doanh khí được sửa đổi, bổ sung bởi Nghị định số 17/2020/NĐ-CP ngày 05 tháng 02 năm 2020 và Nghị định số 85/2024/NĐ-CP ngày 10 tháng 7 năm 2024 của Chính phủ quy định chi tiết một số điều của Luật Giá (sau đây gọi là Nghị định số 87/2018/NĐ-CP) do Ủy ban nhân dân cấp xã thực hiện.",
+            "trang_pdf": 6,
+            "sha256_pdf": "7a5d7fbc14bf298aa519357bfc57de9fd7e0f14d913496c3aefaa55a6b1d5fc1"
+          },
+          {
+            "dieu": 21,
+            "noi_dung": "Điều 21. Hiệu lực thi hành 1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025. 2. Nghị định này hết hiệu lực kể từ ngày 01 tháng 3 năm 2027 trừ các trường hợp sau: a) Bộ, cơ quan ngang bộ báo cáo Chính phủ đề xuất và được Quốc hội quyết định kéo dài thời gian áp dụng toàn bộ hoặc một phần Nghị định này; b) Luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội, nghị định, nghị quyết của Chính phủ, quyết định của Thủ tướng Chính phủ có quy định về thẩm quyền, trách nhiệm quản lý nhà nước, trình tự, thủ tục quy định tại Nghị định này được thông qua hoặc ban hành kể từ ngày 01 tháng 7 năm 2025 và có hiệu lực trước ngày 01 tháng 3 năm 2027 thì các quy định tương ứng trong Nghị định này hết hiệu lực tại thời điểm các văn bản quy phạm pháp luật đó có hiệu lực.",
+            "trang_pdf": 8,
+            "sha256_pdf": "7a5d7fbc14bf298aa519357bfc57de9fd7e0f14d913496c3aefaa55a6b1d5fc1"
+          },
+          {
+            "dieu": 22,
+            "noi_dung": "Điều 22. Điều khoản chuyển tiếp 1. Các mẫu đơn, biểu mẫu ban hành kèm theo các Nghị định được quy định trong Nghị định này được điều chỉnh, sử dụng theo thẩm quyền của cơ quan, tổ chức đã được phân định tại Nghị định này.",
+            "trang_pdf": 9,
+            "sha256_pdf": "7a5d7fbc14bf298aa519357bfc57de9fd7e0f14d913496c3aefaa55a6b1d5fc1"
+          }
+        ]
+      },
+      "ghi_chu": "Phân định thẩm quyền của chính quyền địa phương 02 cấp (tỉnh/xã) trong lĩnh vực Bộ Công Thương từ 01-07-2025 đến trước 01-03-2027 (chuyển nhiệm vụ cấp huyện trong lĩnh vực điện lực, cụm công nghiệp, hóa chất, thuốc lá NĐ 67/2013/NĐ-CP tại Đ10, kinh doanh rượu NĐ 105/2017/NĐ-CP, kinh doanh khí NĐ 87/2018/NĐ-CP và bảo vệ người tiêu dùng sang UBND cấp xã/cấp tỉnh). Là một trong các căn cứ ban hành Thông tư 38/2025/TT-BCT và 15/2026/TT-BCT.",
+      "slug": "139-2025-nd-cp",
+      "van": "f0d17ea73391e4757b3c67dc7d1435f0b9dc05a94eb941cccff466858595ea67",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "15/2026/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "139/2025/NĐ-CP"
+          },
+          {
+            "tu": "38/2025/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "139/2025/NĐ-CP"
+          }
+        ]
+      }
+    },
+    {
       "id": "vb:139-2026-vbhn-tt-bct",
       "so_hieu": "139/2026/VBHN-TT-BCT",
       "so_hieu_khac": [
@@ -39159,6 +39495,148 @@
       }
     },
     {
+      "id": "vb:146-2025-nd-cp",
+      "so_hieu": "146/2025/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định về phân quyền, phân cấp trong lĩnh vực công nghiệp và thương mại",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2025-06-12",
+      "hieu_luc_tu": "2025-07-01",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+      "nhanh": [
+        "bo-may",
+        "quan-ly-ngoai-thuong/giay-phep",
+        "xuat-xu-fta/quy-tac-xuat-xu",
+        "kiem-tra-chuyen-nganh/bct"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "36/2005/QH11",
+          "05/2017/QH14",
+          "190/2025/QH15"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/6/45086/56773-1-2025789-790146-2025-nd-cp.pdf",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/6/45086/56776-1-2025791-792146-2025-nd-cp.pdf",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://phapluat.gov.vn/legal-documents/178269",
+          "truy_cap": "2026-12-07"
+        }
+      ],
+      "toan_van": [
+        "raw/download/congbaocdn.chinhphu.vn/146-2025-nd-cp.pdf",
+        "raw/download/congbaocdn.chinhphu.vn/56776-1-2025791-792146-2025-nd-cp.pdf"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn 02 phần PDF Công báo số 789 + 790 và 791 + 792 ngày 24-06-2025 có lớp chữ (phần nội dung 61 Điều tại raw/download/congbaocdn.chinhphu.vn/146-2025-nd-cp.pdf, 38 trang, SHA-256 624cb0afaed2d6e5e491a559a521eb58a26422ce955c1d2156403e4c3d056498; phần Phụ lục I–XVI tại 56776-1-2025791-792146-2025-nd-cp.pdf, 95 trang) và phapluat.gov.vn/legal-documents/178269 (trạng thái Hết hiệu lực một phần): Phó Thủ tướng Thường trực Nguyễn Hòa Bình ký ngày 12-06-2025, hiệu lực từ 01-07-2025 đến 28-02-2027 (khoản 1–2 Điều 60, trừ trường hợp kéo dài hoặc văn bản chuyên ngành ban hành sau có hiệu lực sớm hơn). Tình trạng hiện tại HET_HIEU_LUC_MOT_PHAN: (1) Điều 6, 7, 8, 9 (lĩnh vực hóa chất) bị bãi bỏ từ 17-01-2026 theo khoản 4 Điều 31 NĐ 26/2026/NĐ-CP; (2) Điều 31 và Phụ lục X (phân cấp theo NĐ 69/2018/NĐ-CP) bị bãi bỏ từ 05-09-2026 theo điểm a khoản 2 Điều 65 NĐ 292/2026/NĐ-CP; (3) Điều 36 (phân cấp theo NĐ 09/2018/NĐ-CP) bị bãi bỏ từ 18-10-2026 theo khoản 2 Điều 45 NĐ 342/2026/NĐ-CP. Các điều khoản còn lại (trong đó có Điều 28 về phân quyền C/O theo Luật Quản lý ngoại thương 05/2017/QH14 — được TT 40/2025/TT-BCT hướng dẫn; Điều 37 về ATTP; Điều 55 về NĐ 116/2017/NĐ-CP) tiếp tục hiệu lực trong giai đoạn chuyển tiếp đến trước 01-03-2027.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-07",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Nghị định này quy định thẩm quyền, trình tự, thủ tục thực hiện nhiệm vụ, quyền hạn của cơ quan, người có thẩm quyền trong lĩnh vực công nghiệp và thương mại được quy định tại luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội, nghị định của Chính phủ, quyết định của Thủ tướng Chính phủ cần điều chỉnh để thực hiện phân quyền, phân cấp.",
+            "trang_pdf": 1,
+            "sha256_pdf": "624cb0afaed2d6e5e491a559a521eb58a26422ce955c1d2156403e4c3d056498"
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Phân quyền nhiệm vụ, quyền hạn của Thủ tướng Chính phủ tại Luật Hóa chất năm 2007 được sửa đổi, bổ sung năm 2018 và năm 2023 (sau đây gọi chung là Luật Hóa chất) 1. Nhiệm vụ, quyền hạn của Thủ tướng Chính phủ về cho phép sản xuất, nhập khẩu, sử dụng hóa chất thuộc Danh mục hóa chất cấm trong trường hợp đặc biệt để phục vụ mục đích nghiên cứu khoa học, bảo đảm quốc phòng, an ninh, phòng, chống dịch bệnh quy định tại khoản 3 Điều 19 Luật Hóa chất do Bộ, cơ quan ngang Bộ được giao thẩm quyền quản lý hóa chất thuộc Danh mục hóa chất cấm thực hiện.",
+            "trang_pdf": 6,
+            "sha256_pdf": "624cb0afaed2d6e5e491a559a521eb58a26422ce955c1d2156403e4c3d056498"
+          },
+          {
+            "dieu": 28,
+            "khoan": 6,
+            "noi_dung": "6. Nhiệm vụ, quyền hạn của Bộ trưởng Bộ Công Thương về cấp Giấy chứng nhận xuất xứ hàng hóa và chấp thuận bằng văn bản cho thương nhân tự chứng nhận xuất xứ hàng hóa xuất khẩu quy định tại Điều 34 Luật Quản lý ngoại thương năm 2017 do Bộ trưởng Bộ Công Thương và Ủy ban nhân dân cấp tỉnh thực hiện theo quy định của pháp luật về xuất xứ hàng hóa.",
+            "trang_pdf": 19,
+            "sha256_pdf": "624cb0afaed2d6e5e491a559a521eb58a26422ce955c1d2156403e4c3d056498"
+          },
+          {
+            "dieu": 31,
+            "noi_dung": "Điều 31. Phân cấp nhiệm vụ, quyền hạn của Thủ tướng Chính phủ, Bộ cơ quan ngang Bộ tại Nghị định số 69/2018/NĐ-CP ngày 15 tháng 5 năm 2018 của Chính phủ quy định chi tiết một số điều của Luật Quản lý ngoại thương 1. Nhiệm vụ, quyền hạn của Thủ tướng Chính phủ trong việc xem xét, quyết định cho phép xuất khẩu hàng hóa cấm xuất khẩu; cho phép nhập khẩu hàng hóa cấm nhập khẩu nhằm phục vụ mục đích đặc dụng, bảo hành, phân tích, kiểm nghiệm, nghiên cứu khoa học, y tế, sản xuất dược phẩm, bảo vệ quốc phòng, an ninh quy định tại khoản 3 Điều 5 Nghị định số 69/2018/NĐ-CP do Bộ, cơ quan ngang Bộ có thẩm quyền quản lý thực hiện",
+            "trang_pdf": 20,
+            "sha256_pdf": "624cb0afaed2d6e5e491a559a521eb58a26422ce955c1d2156403e4c3d056498"
+          },
+          {
+            "dieu": 37,
+            "noi_dung": "Điều 37. Phân cấp nhiệm vụ, quyền hạn của Bộ Công Thương tại Nghị định số 15/2018/NĐ-CP ngày 02 tháng 02 năm 2018 của Chính phủ quy định chi tiết thi hành một số điều của Luật An toàn thực phẩm 1. Nhiệm vụ, quyền hạn của Bộ trưởng Bộ Công Thương về kiểm tra nhà nước đối với thực phẩm xuất khẩu quy định tại khoản 1 Điều 23 Nghị định số 15/2018/NĐ-CP do Chủ tịch Ủy ban nhân dân cấp tỉnh thực hiện.",
+            "trang_pdf": 24,
+            "sha256_pdf": "624cb0afaed2d6e5e491a559a521eb58a26422ce955c1d2156403e4c3d056498"
+          },
+          {
+            "dieu": 55,
+            "noi_dung": "Điều 55. Phân cấp nhiệm vụ, quyền hạn của Thủ tướng Chính phủ tại Nghị định số 116/2017/NĐ-CP ngày 17 tháng 10 năm 2017 của Chính phủ quy định điều kiện sản xuất, lắp ráp, nhập khẩu và kinh doanh dịch vụ bảo hành, bảo dưỡng ô tô",
+            "trang_pdf": 33,
+            "sha256_pdf": "624cb0afaed2d6e5e491a559a521eb58a26422ce955c1d2156403e4c3d056498"
+          },
+          {
+            "dieu": 60,
+            "noi_dung": "Điều 60. Hiệu lực thi hành 1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025. 2. Nghị định này hết hiệu lực kể từ ngày 01 tháng 3 năm 2027 trừ các trường hợp sau: a) Bộ, cơ quan ngang bộ báo cáo Chính phủ đề xuất và được Quốc hội quyết định kéo dài thời gian áp dụng toàn bộ hoặc một phần Nghị định này; b) Luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội, nghị định, nghị quyết của Chính phủ, quyết định của Thủ tướng Chính phủ có quy định về thẩm quyền, trách nhiệm quản lý nhà nước, trình tự, thủ tục quy định tại Nghị định này được thông qua hoặc ban hành kể từ ngày 01 tháng 7 năm 2025 và có hiệu lực trước ngày 01 tháng 3 năm 2027 thì các quy định tương ứng trong Nghị định này hết hiệu lực tại thời điểm các văn bản quy phạm pháp luật đó có hiệu lực.",
+            "trang_pdf": 35,
+            "sha256_pdf": "624cb0afaed2d6e5e491a559a521eb58a26422ce955c1d2156403e4c3d056498"
+          }
+        ]
+      },
+      "ghi_chu": "Nghị định khung phân quyền, phân cấp trong lĩnh vực công nghiệp và thương mại từ 01-07-2025 (25 Chương, 61 Điều, 16 Phụ lục). Đã hết hiệu lực một phần do Điều 6–9 (hóa chất) bị NĐ 26/2026/NĐ-CP bãi bỏ từ 17-01-2026; Điều 31 & PL X (ngoại thương) bị NĐ 292/2026/NĐ-CP bãi bỏ từ 05-09-2026; Điều 36 (mua bán hàng hóa ĐTNN) bị NĐ 342/2026/NĐ-CP bãi bỏ từ 18-10-2026. Điều 28 khoản 6 (cấp C/O) là căn cứ của Thông tư 40/2025/TT-BCT.",
+      "slug": "146-2025-nd-cp",
+      "van": "8313d74aafd44160b60cec470dd4e45500bc1b68b6f983339d3ea016ac9173ea",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "15/2026/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "146/2025/NĐ-CP"
+          },
+          {
+            "tu": "38/2025/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "146/2025/NĐ-CP"
+          },
+          {
+            "tu": "40/2025/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "146/2025/NĐ-CP"
+          }
+        ],
+        "bi_bai_bo_boi": [
+          {
+            "tu": "26/2026/NĐ-CP",
+            "quan_he": "bai_bo",
+            "so_hieu": "146/2025/NĐ-CP",
+            "pham_vi": "Điều 6, 7, 8, 9",
+            "tu_ngay": "2026-01-17",
+            "can_cu": "Điều 31 khoản 4 NĐ 26/2026/NĐ-CP"
+          },
+          {
+            "tu": "292/2026/NĐ-CP",
+            "quan_he": "bai_bo",
+            "so_hieu": "146/2025/NĐ-CP",
+            "pham_vi": "Điều 31 và Phụ lục X",
+            "tu_ngay": "2026-09-05",
+            "can_cu": "Điều 65 khoản 2 điểm a NĐ 292/2026/NĐ-CP (Công báo số 456 ngày 03-08-2026)"
+          },
+          {
+            "tu": "342/2026/NĐ-CP",
+            "quan_he": "bai_bo",
+            "so_hieu": "146/2025/NĐ-CP",
+            "pham_vi": "Điều 36",
+            "tu_ngay": "2026-10-18",
+            "can_cu": "Điều 45 khoản 2 NĐ 342/2026/NĐ-CP"
+          }
+        ]
+      }
+    },
+    {
       "id": "vb:146-2025-qh15",
       "so_hieu": "146/2025/QH15",
       "loai": "LUAT",
@@ -40231,6 +40709,14 @@
         ],
         "bi_sua_doi_boi": [
           {
+            "tu": "09/2022/QH15",
+            "quan_he": "sua_doi",
+            "so_hieu": "15/2012/QH13",
+            "pham_vi": "Bổ sung cụm từ “, tần số vô tuyến điện” vào sau cụm từ “phòng, chống tác hại của rượu, bia” tại khoản 1 Điều 64 Luật Xử lý vi phạm hành chính",
+            "tu_ngay": "2023-07-01",
+            "can_cu": "Khoản 2 Điều 2 Luật số 09/2022/QH15"
+          },
+          {
             "tu": "18/2017/QH14",
             "quan_he": "sua_doi",
             "so_hieu": "15/2012/QH13",
@@ -41181,6 +41667,118 @@
       "van": "d7c97e6bd04e02bb7d384768c364b56aed76b3127308e5f098bcacb6ef4ae8fb",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:15-2026-tt-bct",
+      "so_hieu": "15/2026/TT-BCT",
+      "loai": "THONG_TU",
+      "ten": "Sửa đổi, bổ sung một số điều của Thông tư số 38/2025/TT-BCT của Bộ trưởng Bộ Công Thương sửa đổi, bổ sung một số quy định về phân cấp thực hiện thủ tục hành chính trong các lĩnh vực thuộc phạm vi quản lý của Bộ Công Thương",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2026-03-25",
+      "hieu_luc_tu": "2026-04-10",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+      "nhanh": [
+        "bo-may",
+        "quan-ly-ngoai-thuong/giay-phep"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "139/2025/NĐ-CP",
+          "146/2025/NĐ-CP"
+        ],
+        "sua_doi": [
+          {
+            "so_hieu": "38/2025/TT-BCT",
+            "pham_vi": "sửa đổi, bổ sung khoản 2 và khoản 6 Điều 1; bổ sung khoản 3a Điều 4; sửa đổi, bổ sung Điều 8; khoản 2 Điều 23; bổ sung khoản 6 Điều 27; khoản 1a Điều 33; khoản 1 Điều 35; thay thế một số biểu mẫu Phần II Phụ lục I",
+            "tu_ngay": "2026-04-10",
+            "can_cu": "Điều 1–7 và Điều 8 khoản 1–2 TT 15/2026/TT-BCT"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/15-bct.signed.pdf",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://phapluat.gov.vn/legal-documents/187566",
+          "truy_cap": "2026-12-07"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/15-2026-tt-bct.pdf",
+        "raw/ocr/15-2026-tt-bct.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF scan ký số 29 trang từ datafiles.chinhphu.vn (raw/download/datafiles.chinhphu.vn/15-2026-tt-bct.pdf, SHA-256 5b39ed61cccd31669a3b7f22990ed59ff745e7a5d566807f40a7a4fb08ea5de5, bản OCR raw/ocr/15-2026-tt-bct.ocr.txt, Thứ trưởng Phan Thị Thắng ký ngày 25-03-2026, dấu Văn phòng Chính phủ ký số 30-03-2026) và phapluat.gov.vn/legal-documents/187566 (trạng thái Hết hiệu lực một phần): kiểm tra trực tiếp trang 1, 4, 5 bản scan PDF xác nhận ngày ban hành 25-03-2026 và khoản 1 Điều 8 hiệu lực từ ngày 10 tháng 4 năm 2026 (bản OCR nhận nhầm \"10\" thành \"2O\"). Từ 29-05-2026, Thông tư 26/2026/TT-BCT bãi bỏ khoản 1 Điều 1 (Điều 3), bãi bỏ khoản 2 Điều 8 và Phụ lục 1 (Điều 9), và bãi bỏ Điều 3 (Điều 26); các phần còn lại của TT 15/2026/TT-BCT (khoản 2 Điều 1, Điều 2, 4, 5, 6, 7, khoản 1 & 3 Điều 8, Điều 9, Phụ lục 2) còn hiệu lực (lưu ý Điều 5 bổ sung khoản 6 Điều 27 TT 38/2025/TT-BCT sau này Điều 27 TT 38/2025 bị TT 48/2026/TT-BCT bãi bỏ từ 05-09-2026).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-07",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Sửa đổi, bổ sung khoản 2, khoản 6 Điều 1 Thông tư số 38/2025/TT-BCT của Bộ trưởng Bộ Công Thương sửa đổi, bổ sung một số quy định về phân cấp thực hiện thủ tục hành chính trong các lĩnh vực thuộc phạm vi quản lý của Bộ Công Thương (sửa đổi, bổ sung điểm c khoản 2 Điều 4, điểm e khoản 1 Điều 18 Thông tư số 23/2024/TT-BCT của Bộ trưởng Bộ Công Thương quy định về quản lý, sử dụng vật liệu nổ công nghiệp, tiền chất thuốc nổ thuộc thẩm quyền quản lý của Bộ Công Thương)",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Bổ sung khoản 3a vào sau khoản 3 Điều 4 Thông tư số 38/2025/TT-BCT (bổ sung Điều 28a vào sau Điều 28 Thông tư số 40/2018/TT-BCT của Bộ trưởng Bộ Công Thương quy định về xây dựng và nội dung các tài liệu quản lý an toàn trong hoạt động dầu khí)",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Sửa đổi, bổ sung Điều 8 Thông tư số 38/2025/TT-BCT “Điều 8. Phân cấp thực hiện thủ tục hành chính về vận chuyển hàng hóa nguy hiểm 1. Cục Hóa chất có trách nhiệm tiếp nhận hồ sơ, thẩm định, cấp, cấp điều chỉnh, cấp lại, thu hồi giấy phép vận chuyển hàng hóa nguy hiểm loại 5 và loại 8",
+            "trang_pdf": 3
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Sửa đổi, bổ sung khoản 2 Điều 23 Thông tư số 38/2025/TT-BCT (sửa đổi Phụ lục III Thông tư số 37/2013/TT-BCT của Bộ trưởng Bộ Công Thương quy định nhập khẩu thuốc lá điếu, xì gà) “2. Thay thế cụm từ “Cục Xuất nhập khẩu - Bộ Công Thương (Đ/c: 54 Hai Bà Trưng - Hoàn Kiếm - Hà Nội)” tại phần kính gửi bằng cụm từ “Cơ quan cấp phép”",
+            "trang_pdf": 3
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Bổ sung khoản 6 Điều 27 Thông tư số 38/2025/TT-BCT “6. Thay thế cụm từ “Giấy phép do Bộ Công Thương cấp (Số ... )” bằng cụm từ “Giấy phép do Cơ quan cấp phép cấp (Số ... )” tại Phụ lục V”.",
+            "trang_pdf": 4
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Bổ sung khoản 1a trước khoản 1 Điều 33 Thông tư số 38/2025/TT-BCT (sửa đổi Điều 2 Thông tư số 11/2016/TT-BCT của Bộ trưởng Bộ Công Thương quy định biểu mẫu thực hiện Nghị định số 07/2016/NĐ-CP ngày 25 tháng 01 năm 2016 của Chính phủ",
+            "trang_pdf": 4
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Sửa đổi, bổ sung khoản 1 Điều 35 Thông tư số 38/2025/TT-BCT (sửa đổi, bổ sung khoản 1 Điều 5 Thông tư số 10/2018/TT-BCT của Bộ trưởng Bộ Công Thương quy định chi tiết một số điều của Nghị định số 40/2018/NĐ-CP ngày 12 tháng 3 năm 2018 của Chính phủ về quản lý hoạt động kinh doanh theo phương thức đa cấp)",
+            "trang_pdf": 4
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Điều khoản thi hành 1. Thông tư này có hiệu lực từ ngày 10 tháng 4 năm 2026. 2. Thay thế một số biểu mẫu của phần II Phụ lục I ban hành kèm theo Thông tư số 38/2025/TT-BCT tại Phụ lục 1 Thông tư này. 3. Thay thế Bảng 2 của Phụ lục ban hành kèm theo Thông tư số 11/2016/TT-BCT tại Phụ lục 2 Thông tư này.",
+            "trang_pdf": 4
+          },
+          {
+            "dieu": 9,
+            "noi_dung": "Điều 9. Điều khoản chuyển tiếp 1. Các Giấy phép, Giấy Chứng nhận, Chứng chỉ, văn bản phê duyệt, văn bản chấp thuận đối với các thủ tục hành chính trong các lĩnh vực đã được cơ quan quản lý nhà nước cấp, phê duyệt, chấp thuận trước ngày Thông tư này có hiệu lực tiếp tục có hiệu lực đến hết thời hạn tại Giấy phép, Giấy Chứng nhận, Chứng chỉ, văn bản phê duyệt, văn bản chấp thuận theo quy định.",
+            "trang_pdf": 5
+          }
+        ]
+      },
+      "ghi_chu": "Thông tư sửa đổi, bổ sung Thông tư 38/2025/TT-BCT, hiệu lực từ 10-04-2026 (bản scan trang 4 ghi rõ \"10 tháng 4 năm 2026\"). Đã hết hiệu lực một phần từ 29-05-2026 do Thông tư 26/2026/TT-BCT bãi bỏ khoản 1 Điều 1 (tại Điều 3), khoản 2 Điều 8 và Phụ lục 1 (tại Điều 9), và Điều 3 (tại Điều 26).",
+      "slug": "15-2026-tt-bct",
+      "van": "a2d5e093ae7089d4f424a3d4a2be5e93a10fbd0e21c5b6678e4deee2045e405b",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_bai_bo_boi": [
+          {
+            "tu": "26/2026/TT-BCT",
+            "quan_he": "bai_bo",
+            "so_hieu": "15/2026/TT-BCT",
+            "tu_ngay": "2026-05-29",
+            "pham_vi": "Khoản 1 Điều 1 (Đ3); khoản 2 Điều 8 và Phụ lục 1 (Đ9); Điều 3 (Đ26)",
+            "can_cu": "Điều 3, Điều 9 và Điều 26 TT 26/2026/TT-BCT"
+          }
+        ]
+      }
     },
     {
       "id": "vb:15-tb-tchq-2021",
@@ -47606,6 +48204,154 @@
       "van": "efb3ad65262dcafab2c94d8d06526a1a03f313ae1814b42c7a10542f7e61f586",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:17-2020-nd-cp",
+      "so_hieu": "17/2020/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Sửa đổi, bổ sung một số điều của các Nghị định liên quan đến điều kiện đầu tư kinh doanh thuộc lĩnh vực quản lý nhà nước của Bộ Công Thương",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2020-02-05",
+      "hieu_luc_tu": "2020-03-22",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bct",
+        "quan-ly-ngoai-thuong/giay-phep"
+      ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "116/2017/NĐ-CP",
+            "pham_vi": "sửa đổi điểm b khoản 2 Điều 2, điểm a khoản 2 và khoản 3 Điều 6, điểm d khoản 2 Điều 22, Mẫu số 05 Phụ lục; bổ sung khoản 4 Điều 6, điểm đ khoản 1 và điểm i khoản 2 Điều 19, khoản 8 Điều 27",
+            "tu_ngay": "2020-02-05",
+            "can_cu": "Điều 1 và Điều 21 khoản 2 NĐ 17/2020/NĐ-CP"
+          },
+          {
+            "so_hieu": "113/2017/NĐ-CP",
+            "pham_vi": "bổ sung khoản 11 Điều 1; sửa đổi khoản 1 Điều 3, điểm a khoản 1 và điểm a khoản 2 Điều 9 (ghi chú: Điều 8 và Điều 9 NĐ 17/2020/NĐ-CP sau đó bị bãi bỏ từ 17-01-2026 bởi NĐ 26/2026/NĐ-CP)",
+            "tu_ngay": "2020-03-22",
+            "can_cu": "Điều 8 và Điều 21 khoản 1 NĐ 17/2020/NĐ-CP"
+          },
+          {
+            "so_hieu": "67/2013/NĐ-CP",
+            "pham_vi": "bổ sung khoản 7 và 8 Điều 4; sửa đổi khoản 2 Điều 12 và khoản 4 Điều 13",
+            "tu_ngay": "2020-03-22",
+            "can_cu": "Điều 18 và Điều 21 khoản 1 NĐ 17/2020/NĐ-CP"
+          }
+        ],
+        "bai_bo": [
+          {
+            "so_hieu": "116/2017/NĐ-CP",
+            "pham_vi": "khoản 11 Điều 3; khoản 2, 3, 4 và 5 Điều 7; điểm e và h khoản 2 Điều 8; khoản 8, 9 và 10 Điều 21",
+            "tu_ngay": "2020-02-05",
+            "can_cu": "Điều 2 và Điều 21 khoản 2 NĐ 17/2020/NĐ-CP"
+          },
+          {
+            "so_hieu": "113/2017/NĐ-CP",
+            "pham_vi": "điểm c khoản 1, điểm c và đ khoản 2 Điều 9; điểm b khoản 1 và điểm c khoản 2 Điều 11; một số hóa chất thuộc Danh mục hóa chất sản xuất, kinh doanh có điều kiện tại Phụ lục I",
+            "tu_ngay": "2020-03-22",
+            "can_cu": "Điều 9 và Điều 21 khoản 1 NĐ 17/2020/NĐ-CP"
+          },
+          {
+            "so_hieu": "67/2013/NĐ-CP",
+            "pham_vi": "khoản 4 Điều 7; khoản 5 Điều 9; khoản 3, 4 và 5 Điều 12; khoản 8 và 9 Điều 13; khoản 4, 5 và 6 Điều 17; khoản 8 và 9 Điều 18; khoản 4 Điều 20; điểm h khoản 1 và điểm h khoản 2 Điều 26",
+            "tu_ngay": "2020-03-22",
+            "can_cu": "Điều 19 và Điều 21 khoản 1 NĐ 17/2020/NĐ-CP"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2020/2/30717/29986-1-2020233-23417-2020-nd-cp.pdf",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=199044",
+          "truy_cap": "2026-12-07"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/17-2020-nd-cp.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF Công báo số 233 + 234 ngày 22-02-2020 có lớp chữ (raw/download/congbaocdn.chinhphu.vn/17-2020-nd-cp.pdf, 88 trang, SHA-256 855219e81515c2c4e9be2935c030ff629ddb5f187bf1bf12a1d7b29b0ef6392c, Thủ tướng Nguyễn Xuân Phúc ký ngày 05-02-2020): gồm 9 Chương, 21 Điều và Phụ lục. Điều 21 khoản 1 quy định có hiệu lực từ 22-03-2020 (riêng quy định về ô tô và kinh doanh rượu có hiệu lực từ ngày ký 05-02-2020 theo khoản 2–3). Ngoài các văn bản đã có trong sổ (116/2017/NĐ-CP, 113/2017/NĐ-CP, 67/2013/NĐ-CP), Nghị định còn sửa đổi, bãi bỏ các nghị định chưa nạp sổ gồm 137-2013-nd-cp, 08-2018-nd-cp, 38-2014-nd-cp, 77-2016-nd-cp, 87-2018-nd-cp, 105-2017-nd-cp và 81-2018-nd-cp (chưa đưa vào quan_he để tránh THIEU_VAN_BAN). Tình trạng hiện tại HET_HIEU_LUC_MOT_PHAN: Điều 6 và Điều 7 (sửa NĐ 38/2014/NĐ-CP, NĐ 77/2016/NĐ-CP về hóa chất Bảng/CWC) bị thay thế bởi điểm d khoản 2 Điều 40 NĐ 33/2024/NĐ-CP từ 19-05-2024; Điều 8 và Điều 9 (sửa NĐ 113/2017/NĐ-CP) bị bãi bỏ bởi khoản 4 Điều 31 NĐ 26/2026/NĐ-CP từ 17-01-2026; các nội dung còn lại về ô tô (Đ1–2, Đ20), khoáng sản, khí, rượu, thuốc lá tiếp tục có hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-07",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Sửa đổi, bổ sung một số điều của Nghị định số 116/2017/NĐ-CP ngày 17 tháng 10 năm 2017 của Chính phủ quy định điều kiện sản xuất, lắp ráp, nhập khẩu và kinh doanh dịch vụ bảo hành, bảo dưỡng ô tô",
+            "trang_pdf": 2,
+            "sha256_pdf": "855219e81515c2c4e9be2935c030ff629ddb5f187bf1bf12a1d7b29b0ef6392c"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Bãi bỏ một số điều, khoản của Nghị định số 116/2017/NĐ-CP ngày 17 tháng 10 năm 2017 của Chính phủ quy định điều kiện sản xuất, lắp ráp, nhập khẩu và kinh doanh dịch vụ bảo hành, bảo dưỡng ô tô 1. Bãi bỏ khoản 11 Điều 3. 2. Bãi bỏ khoản 2, 3, 4 và 5 Điều 7. 3. Bãi bỏ điểm e và h khoản 2 Điều 8. 4. Bãi bỏ khoản 8, 9 và 10 Điều 21.",
+            "trang_pdf": 3,
+            "sha256_pdf": "855219e81515c2c4e9be2935c030ff629ddb5f187bf1bf12a1d7b29b0ef6392c"
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Sửa đổi, bổ sung một số điều, khoản Nghị định số 113/2017/NĐ-CP ngày 09 tháng 10 năm 2017 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Hóa chất",
+            "trang_pdf": 13,
+            "sha256_pdf": "855219e81515c2c4e9be2935c030ff629ddb5f187bf1bf12a1d7b29b0ef6392c"
+          },
+          {
+            "dieu": 9,
+            "noi_dung": "Điều 9. Bãi bỏ một số điều, khoản Nghị định số 113/2017/NĐ-CP ngày 09 tháng 10 năm 2017 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Hóa chất 1. Bãi bỏ điểm c khoản 1, điểm c và đ khoản 2 Điều 9. 2. Bãi bỏ điểm b khoản 1 và điểm c khoản 2 Điều 11.",
+            "trang_pdf": 14,
+            "sha256_pdf": "855219e81515c2c4e9be2935c030ff629ddb5f187bf1bf12a1d7b29b0ef6392c"
+          },
+          {
+            "dieu": 18,
+            "noi_dung": "Điều 18. Sửa đổi, bổ sung một số điều, khoản của Nghị định số 67/2013/NĐ-CP ngày 27 tháng 6 năm 2013 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng, chống tác hại của thuốc lá về kinh doanh thuốc lá",
+            "trang_pdf": 35,
+            "sha256_pdf": "855219e81515c2c4e9be2935c030ff629ddb5f187bf1bf12a1d7b29b0ef6392c"
+          },
+          {
+            "dieu": 19,
+            "noi_dung": "Điều 19. Bãi bỏ một số điều, khoản của Nghị định số 67/2013/NĐ-CP ngày 27 tháng 6 năm 2013 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Phòng, chống tác hại của thuốc lá về kinh doanh thuốc lá 1. Bãi bỏ khoản 4 Điều 7. 2. Bãi bỏ khoản 5 Điều 9. 3. Bãi bỏ khoản 3, 4 và 5 Điều 12.",
+            "trang_pdf": 36,
+            "sha256_pdf": "855219e81515c2c4e9be2935c030ff629ddb5f187bf1bf12a1d7b29b0ef6392c"
+          },
+          {
+            "dieu": 20,
+            "noi_dung": "Điều 20. Điều khoản chuyển tiếp Quy định chuyển tiếp đối với khoản 2 Điều 1 Nghị định này như sau: 1. Kết quả kiểm tra, thử nghiệm về chất lượng an toàn kỹ thuật và bảo vệ môi trường đạt yêu cầu đối với kiểu loại ô tô đã nhập khẩu vào Việt Nam được thực hiện theo quy định của Nghị định số 116/2017/NĐ-CP tiếp tục được sử dụng làm căn cứ để đánh giá kiểu loại xe theo quy định.",
+            "trang_pdf": 36,
+            "sha256_pdf": "855219e81515c2c4e9be2935c030ff629ddb5f187bf1bf12a1d7b29b0ef6392c"
+          },
+          {
+            "dieu": 21,
+            "noi_dung": "Điều 21. Hiệu lực thi hành và tổ chức thực hiện 1. Nghị định này có hiệu lực thi hành từ ngày 22 tháng 3 năm 2020, trừ quy định tại khoản 2 và 3 Điều này. 2. Các quy định về sản xuất, lắp ráp, nhập khẩu và kinh doanh dịch vụ bảo hành, bảo dưỡng ô tô tại Nghị định này có hiệu lực kể từ ngày ký ban hành. 3. Các quy định về kinh doanh rượu tại Nghị định này có hiệu lực kể từ ngày ký ban hành.",
+            "trang_pdf": 37,
+            "sha256_pdf": "855219e81515c2c4e9be2935c030ff629ddb5f187bf1bf12a1d7b29b0ef6392c"
+          }
+        ]
+      },
+      "ghi_chu": "Nghị định cắt giảm, sửa đổi điều kiện đầu tư kinh doanh thuộc Bộ Công Thương trên 8 lĩnh vực (ô tô, điện lực, hóa chất, thực phẩm/kinh doanh quốc tế, khí, rượu, thuốc lá, xúc tiến thương mại). Phần hóa chất đã hết hiệu lực một phần do Điều 6–7 bị thay thế bởi NĐ 33/2024/NĐ-CP (19-05-2024) và Điều 8–9 bị bãi bỏ bởi NĐ 26/2026/NĐ-CP (17-01-2026); phần ô tô (Điều 1, 2, 20 sửa NĐ 116/2017/NĐ-CP) hiệu lực ngay từ ngày ký 05-02-2020.",
+      "slug": "17-2020-nd-cp",
+      "van": "56703c325d8d173550f456b7931cd74eea990c836b238e7da4b43efc5fcbe9fb",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_bai_bo_boi": [
+          {
+            "tu": "26/2026/NĐ-CP",
+            "quan_he": "bai_bo",
+            "so_hieu": "17/2020/NĐ-CP",
+            "pham_vi": "Điều 8 và Điều 9",
+            "tu_ngay": "2026-01-17",
+            "can_cu": "Điều 31 khoản 4 NĐ 26/2026/NĐ-CP"
+          },
+          {
+            "tu": "33/2024/NĐ-CP",
+            "quan_he": "bai_bo",
+            "so_hieu": "17/2020/NĐ-CP",
+            "pham_vi": "Điều 6 và Điều 7 NĐ 17/2020/NĐ-CP (sửa đổi, bãi bỏ quy định NĐ 38/2014/NĐ-CP và NĐ 77/2016/NĐ-CP về hóa chất Công ước CWC)",
+            "tu_ngay": "2024-05-19",
+            "can_cu": "Điều 40 khoản 2 điểm d NĐ 33/2024/NĐ-CP"
+          }
+        ]
+      }
     },
     {
       "id": "vb:17-2021-tt-btc",
@@ -58529,6 +59275,99 @@
             "pham_vi": "Điều 22 sửa đổi, bổ sung quy định đã hợp nhất từ Thông tư 33/2014/TT-BNNPTNT và Thông tư 15/2021/TT-BNNPTNT",
             "tu_ngay": "2026-01-23",
             "can_cu": "Điều 22 và khoản 1 Điều 23 Thông tư 07/2026/TT-BNNMT"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vb:190-2025-qh15",
+      "so_hieu": "190/2025/QH15",
+      "loai": "NGHI_QUYET",
+      "ten": "Quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước",
+      "co_quan": "QH",
+      "ngay_ban_hanh": "2025-02-19",
+      "hieu_luc_tu": "2025-02-19",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "bo-may"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44217/54960-1-2025363-364190-2025-qh15.pdf",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://phapluat.gov.vn/legal-documents/175261",
+          "truy_cap": "2026-12-07"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/190-2025-qh15.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF Công báo số 363 + 364 ngày 28-02-2025 có lớp chữ (raw/download/congbaocdn.chinhphu.vn/190-2025-qh15.pdf, 10 trang, SHA-256 7a7fde4ce1f5484a3e5c776d9d8cb12d26bfcd4289f13bce634545e9a461745d, Chủ tịch Quốc hội Trần Thanh Mẫn ký thông qua ngày 19-02-2025) và Cổng Pháp luật quốc gia phapluat.gov.vn/legal-documents/175261: gồm 15 Điều, hiệu lực thi hành từ 19-02-2025 và được thực hiện đến hết ngày 28-02-2027 (trừ khoản 1 Điều 3, khoản 3 Điều 4 và khoản 3 Điều 11; Điều 15 cho phép Chính phủ báo cáo Quốc hội xem xét kéo dài nếu cần). Một số quy định chuyên ngành về thanh tra và xử phạt vi phạm hành chính đã tiếp tục được luật chuyên ngành năm 2025 (Luật Thanh tra 84/2025/QH15, Luật 88/2025/QH15 sửa Luật XLVPHC) cụ thể hóa; trạng thái chung hiện tại CON_HIEU_LUC.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-07",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh 1. Nghị quyết này quy định về việc xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước, bao gồm: nguyên tắc xử lý; việc thay đổi tên gọi của cơ quan, tổ chức, đơn vị (sau đây gọi chung là cơ quan), chức danh có thẩm quyền; việc thực hiện chức năng, nhiệm vụ, quyền hạn của cơ quan, chức danh có thẩm quyền theo quy định của pháp luật, điều ước quốc tế, thỏa thuận quốc tế và việc xử lý một số vấn đề khác khi thực hiện sắp xếp tổ chức bộ máy nhà nước.",
+            "trang_pdf": 1,
+            "sha256_pdf": "7a7fde4ce1f5484a3e5c776d9d8cb12d26bfcd4289f13bce634545e9a461745d"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Nguyên tắc xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước 1. Bảo đảm phù hợp với quy định của Hiến pháp và bảo đảm cơ sở pháp lý cho hoạt động bình thường, liên tục, thông suốt của các cơ quan; không để gián đoạn công việc, không để chồng chéo, trùng lặp hoặc bỏ sót chức năng, nhiệm vụ, lĩnh vực, địa bàn; không làm ảnh hưởng đến hoạt động bình thường của xã hội, người dân, doanh nghiệp.",
+            "trang_pdf": 2,
+            "sha256_pdf": "7a7fde4ce1f5484a3e5c776d9d8cb12d26bfcd4289f13bce634545e9a461745d"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Tên gọi và việc sử dụng con dấu của cơ quan, chức danh có thẩm quyền 1. Khi thực hiện sắp xếp tổ chức bộ máy nhà nước, tên gọi của cơ quan, chức danh có thẩm quyền đã quy định tại các văn bản được chuyển đổi theo tên gọi của cơ quan, chức danh tiếp nhận chức năng, nhiệm vụ, quyền hạn đó.",
+            "trang_pdf": 2,
+            "sha256_pdf": "7a7fde4ce1f5484a3e5c776d9d8cb12d26bfcd4289f13bce634545e9a461745d"
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Thực hiện thủ tục hành chính 1. Trường hợp có sự thay đổi về cơ quan, chức danh có thẩm quyền thực hiện thủ tục hành chính sau khi sắp xếp tổ chức bộ máy nhà nước thì cơ quan, người có thẩm quyền công bố thủ tục hành chính phải thực hiện ngay việc điều chỉnh và công bố thủ tục hành chính đã được điều chỉnh theo quy định của pháp luật.",
+            "trang_pdf": 3,
+            "sha256_pdf": "7a7fde4ce1f5484a3e5c776d9d8cb12d26bfcd4289f13bce634545e9a461745d"
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Thẩm quyền xử phạt vi phạm hành chính 1. Các chức danh có thẩm quyền xử phạt vi phạm hành chính do sắp xếp tổ chức bộ máy nhà nước dẫn đến thay đổi tên gọi nhưng không thay đổi về nhiệm vụ, quyền hạn thì được giữ nguyên thẩm quyền xử phạt vi phạm hành chính theo quy định của pháp luật về xử lý vi phạm hành chính.",
+            "trang_pdf": 5,
+            "sha256_pdf": "7a7fde4ce1f5484a3e5c776d9d8cb12d26bfcd4289f13bce634545e9a461745d"
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Văn bản, giấy tờ đã được cơ quan, chức danh có thẩm quyền ban hành, cấp 1. Văn bản, giấy tờ đã được cơ quan, chức danh có thẩm quyền ban hành, cấp trước khi sắp xếp tổ chức bộ máy nhà nước mà chưa hết hiệu lực hoặc chưa hết thời hạn sử dụng thì tiếp tục được áp dụng, sử dụng theo quy định của pháp luật cho đến khi hết thời hạn hoặc được sửa đổi, bổ sung, thay thế, bãi bỏ, hủy bỏ, thu hồi bởi cơ quan, chức danh tiếp nhận chức năng, nhiệm vụ, quyền hạn hoặc cơ quan, người có thẩm quyền. 2. Không được yêu cầu tổ chức, cá nhân làm thủ tục cấp đổi giấy tờ đã được cơ quan, chức danh có thẩm quyền cấp trước khi thực hiện sắp xếp tổ chức bộ máy nhà nước khi các giấy tờ này chưa hết thời hạn sử dụng, trừ trường hợp pháp luật có quy định khác.",
+            "trang_pdf": 7,
+            "sha256_pdf": "7a7fde4ce1f5484a3e5c776d9d8cb12d26bfcd4289f13bce634545e9a461745d"
+          },
+          {
+            "dieu": 15,
+            "noi_dung": "Điều 15. Hiệu lực thi hành 1. Nghị quyết này có hiệu lực thi hành từ ngày 19 tháng 02 năm 2025. 2. Nghị quyết này được thực hiện đến hết ngày 28 tháng 02 năm 2027, trừ quy định tại khoản 1 Điều 3, khoản 3 Điều 4 và khoản 3 Điều 11 của Nghị quyết này. 3. Căn cứ tình hình thực tế, Chính phủ báo cáo Quốc hội xem xét, quyết định kéo dài thời gian thực hiện Nghị quyết này trước khi kết thúc thời hạn quy định tại khoản 2 Điều này, nếu thấy cần thiết.",
+            "trang_pdf": 10,
+            "sha256_pdf": "7a7fde4ce1f5484a3e5c776d9d8cb12d26bfcd4289f13bce634545e9a461745d"
+          }
+        ]
+      },
+      "ghi_chu": "Nghị quyết khung xử lý chuyển tiếp tên gọi cơ quan, thẩm quyền giải quyết TTHC, xử phạt VPHC và giá trị tiếp tục của giấy phép/giấy tờ đã cấp khi sắp xếp bộ máy nhà nước 2025–2027 (làm căn cứ ban hành cho NĐ 139/2025/NĐ-CP, NĐ 146/2025/NĐ-CP, TT 38/2025/TT-BCT, TT 15/2026/TT-BCT). Theo Điều 15 khoản 2, được thực hiện đến hết 28-02-2027 (trừ K1 Đ3, K3 Đ4, K3 Đ11).",
+      "slug": "190-2025-qh15",
+      "van": "dfc38c450e0d5003792dd69967ce6d1fdb2fbc1b3b1ed0ed90dddf48dab1751b",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "139/2025/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "190/2025/QH15"
+          },
+          {
+            "tu": "146/2025/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "190/2025/QH15"
           }
         ]
       }
@@ -73665,6 +74504,131 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:23-2023-tt-bkhcn",
+      "so_hieu": "23/2023/TT-BKHCN",
+      "loai": "THONG_TU",
+      "ten": "Quy định chi tiết một số điều của Luật Sở hữu trí tuệ và biện pháp thi hành Nghị định số 65/2023/NĐ-CP ngày 23 tháng 8 năm 2023 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về sở hữu công nghiệp, bảo vệ quyền sở hữu công nghiệp, quyền đối với giống cây trồng và quản lý nhà nước về sở hữu trí tuệ liên quan đến thủ tục xác lập quyền sở hữu công nghiệp và bảo đảm thông tin sở hữu công nghiệp",
+      "co_quan": "BKHCN",
+      "ngay_ban_hanh": "2023-11-30",
+      "hieu_luc_tu": "2023-11-30",
+      "het_hieu_luc_tu": "2026-04-01",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "hai-quan/kiem-tra-giam-sat"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "50/2005/QH11",
+          "07/2022/QH15",
+          "65/2023/NĐ-CP"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/11/40691/47552-1-20231329-133023-2023-tt-bkhcn.pdf",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2023-tt-bkhcn-40691",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209160",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-4448-qd-bkhcn-468051.htm",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-10-2026-tt-bkhcn-469297.htm",
+          "truy_cap": "2026-12-07"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/23-2023-tt-bkhcn.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Toàn văn PDF lớp chữ Công báo số 1329+1330 ngày 22-12-2023 (48 Điều + Phụ lục). Kiểm chứng lịch sử hiệu lực trên Công báo Chính phủ: 4448/QĐ-BKHCN ngày 26-12-2025 (Công báo 10/2026) bãi bỏ một phần khoản 1 Điều 5 từ 26-12-2025; Thông tư 10/2026/TT-BKHCN ngày 31-03-2026 (Điều 138 khoản 2, Công báo 231/2026) bãi bỏ toàn bộ Thông tư 23/2023/TT-BKHCN từ 01-04-2026. Đã kiểm tra toàn văn OCR Thông tư 06/2024/TT-BKHCN: 06/2024/TT-BKHCN chỉ sửa đổi 11/2015/TT-BKHCN, không sửa 23/2023/TT-BKHCN.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-07",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định chi tiết một số điều của Luật Sở hữu trí tuệ và biện pháp thi hành các quy định của Nghị định số 65/2023/NĐ-CP ngày 23 tháng 8 năm 2023 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Sở hữu trí tuệ về sở hữu công nghiệp, bảo vệ quyền sở hữu công nghiệp, quyền đối với giống cây trồng và quản lý nhà nước về sở hữu trí tuệ liên quan đến thủ tục xác lập quyền sở hữu công nghiệp",
+            "trang_pdf": 2,
+            "sha256_pdf": "ea2230662257cda6369874eefb4635ba755dc2ab1c851e5b838072cf34279c05"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng Tổ chức, cá nhân thực hiện thủ tục đăng ký, thủ tục khiếu nại, giải quyết khiếu nại các trong hoạt động xác lập quyền sở hữu công nghiệp, bảo đảm thông tin sở hữu công nghiệp và tổ chức, cá nhân khác có liên quan.",
+            "trang_pdf": 2,
+            "sha256_pdf": "ea2230662257cda6369874eefb4635ba755dc2ab1c851e5b838072cf34279c05"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Giải thích từ ngữ Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau: 1. Người nộp đơn đăng ký sở hữu công nghiệp (sau đây gọi là “người nộp đơn”) là tổ chức, cá nhân nộp đơn đăng ký sáng chế, thiết kế bố trí, kiểu dáng công nghiệp, nhãn hiệu, chỉ dẫn địa lý. Khi văn bằng bảo hộ sáng chế, thiết kế bố trí, kiểu dáng công nghiệp, nhãn hiệu được cấp, người nộp đơn được ghi nhận là chủ văn bằng bảo hộ.",
+            "trang_pdf": 2,
+            "sha256_pdf": "ea2230662257cda6369874eefb4635ba755dc2ab1c851e5b838072cf34279c05"
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Công bố đơn hợp lệ 1. Thông tin liên quan đến đơn đã được chấp nhận hợp lệ được Cục Sở hữu trí tuệ công bố trên Công báo sở hữu công nghiệp theo quy định tại Điều 110 của Luật Sở hữu trí tuệ. Người nộp đơn phải nộp phí công bố đơn theo quy định.",
+            "trang_pdf": 9,
+            "sha256_pdf": "ea2230662257cda6369874eefb4635ba755dc2ab1c851e5b838072cf34279c05"
+          },
+          {
+            "dieu": 16,
+            "noi_dung": "Điều 16. Thẩm định nội dung đơn đăng ký sáng chế 1. Người nộp đơn có quyền yêu cầu Cục Sở hữu trí tuệ tiến hành thẩm định nội dung đơn đăng ký sáng chế theo quy định tại Điều 113 của Luật Sở hữu trí tuệ theo các hướng dẫn sau đây: a) Yêu cầu thẩm định nội dung đơn đăng ký sáng chế được thể hiện bằng văn bản làm theo mẫu quy định tại Phụ lục I của Nghị định số 65/2023/NĐ-CP hoặc được thể hiện trong tờ khai đơn đăng ký sáng chế (nếu yêu cầu đó",
+            "trang_pdf": 18,
+            "sha256_pdf": "ea2230662257cda6369874eefb4635ba755dc2ab1c851e5b838072cf34279c05"
+          },
+          {
+            "dieu": 22,
+            "noi_dung": "Điều 22. Thẩm định hình thức, công bố đơn đăng ký kiểu dáng công nghiệp Việc thẩm định hình thức, công bố đơn đăng ký kiểu dáng công nghiệp được thực hiện theo thủ tục chung quy định tại Điều 9 và 10 của Thông tư này.",
+            "trang_pdf": 30,
+            "sha256_pdf": "ea2230662257cda6369874eefb4635ba755dc2ab1c851e5b838072cf34279c05"
+          },
+          {
+            "dieu": 29,
+            "noi_dung": "Điều 29. Thẩm định hình thức, công bố đơn đăng ký chỉ dẫn địa lý Việc thẩm định hình thức, công bố đơn đăng ký chỉ dẫn địa lý được thực hiện theo thủ tục chung quy định tại Điều 9 và 10 của Thông tư này.",
+            "trang_pdf": 51,
+            "sha256_pdf": "ea2230662257cda6369874eefb4635ba755dc2ab1c851e5b838072cf34279c05"
+          },
+          {
+            "dieu": 35,
+            "noi_dung": "Điều 35. Người có quyền khiếu nại, đối tượng bị khiếu nại, thời hiệu khiếu nại và người giải quyết khiếu nại 1. Người có quyền khiếu nại là tổ chức, cá nhân theo quy định tại Điều 119a của Luật Sở hữu trí tuệ.",
+            "trang_pdf": 59,
+            "sha256_pdf": "ea2230662257cda6369874eefb4635ba755dc2ab1c851e5b838072cf34279c05"
+          },
+          {
+            "dieu": 41,
+            "noi_dung": "Điều 41. Các biện pháp hạn chế phát sinh khiếu nại 1. Cục Sở hữu trí tuệ có trách nhiệm kiểm tra, xem xét lại các quyết định, thông báo đã ban hành, nếu thấy có dấu hiệu trái pháp luật thì kịp thời sửa chữa, khắc phục, tránh phát sinh khiếu nại trừ trường hợp quyết định, thông báo đó đang là đối tượng bị khiếu nại.",
+            "trang_pdf": 66,
+            "sha256_pdf": "ea2230662257cda6369874eefb4635ba755dc2ab1c851e5b838072cf34279c05"
+          },
+          {
+            "dieu": 48,
+            "noi_dung": "Điều 48. Hiệu lực thi hành 1. Thông tư này có hiệu lực kể từ ngày 30 tháng 11 năm 2023. 2. Các Thông tư sau đây hết hiệu lực kể từ ngày Thông tư này có hiệu lực: a) Thông tư số 01/2007/TT-BKHCN ngày 14 tháng 02 năm 2007 của Bộ trưởng Bộ Khoa học và Công nghệ hướng dẫn thi hành Nghị định số 103/2006/NĐ-CP ngày 22 tháng 9 năm 2006 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Sở hữu trí tuệ về sở hữu công nghiệp;",
+            "trang_pdf": 69,
+            "sha256_pdf": "ea2230662257cda6369874eefb4635ba755dc2ab1c851e5b838072cf34279c05"
+          }
+        ]
+      },
+      "ghi_chu": "Đã hết hiệu lực toàn bộ từ 01-04-2026 theo khoản 2 Điều 138 Thông tư 10/2026/TT-BKHCN (trước đó bị 4448/QĐ-BKHCN bãi bỏ đoạn thứ 3 khoản 1 Điều 5 từ 26-12-2025). Được Công văn 17640/CHQ-GSQL (18-06-2026) nhắc trong cụm văn bản BKHCN về sở hữu công nghiệp và giám định. Nạp làm điểm tham chiếu lịch sử và đóng điểm mù WIKI_NHAC_CHUA_DANG_KY.",
+      "tu_khoa": [
+        "so-huu-cong-nghiep",
+        "so-huu-tri-tue",
+        "xac-lap-quyen",
+        "giam-dinh-so-huu-cong-nghiep",
+        "het-hieu-luc"
+      ],
+      "slug": "23-2023-tt-bkhcn",
+      "van": "e8e0af9aaffdef80001e6f63ee4817d5b2e9258ae7201b4da80d1abcc09fb409",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:23-2024-tt-bct",
       "so_hieu": "23/2024/TT-BCT",
       "loai": "THONG_TU",
@@ -77925,6 +78889,129 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:24-2023-qh15",
+      "so_hieu": "24/2023/QH15",
+      "loai": "LUAT",
+      "ten": "Luật Viễn thông",
+      "co_quan": "QH",
+      "ngay_ban_hanh": "2023-11-24",
+      "hieu_luc_tu": "2024-07-01",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bkhcn"
+      ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "42/2009/QH12",
+            "pham_vi": "Thay cụm từ “giấy phép thiết lập mạng viễn thông” bằng cụm từ “giấy phép cung cấp dịch vụ viễn thông có hạ tầng mạng” tại điểm b khoản 1 Điều 18a, điểm b khoản 3 Điều 20 và điểm a khoản 2 Điều 24 Luật Tần số vô tuyến điện",
+            "tu_ngay": "2024-07-01",
+            "can_cu": "Khoản 1 Điều 71 Luật Viễn thông số 24/2023/QH15"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/11/40834/47896-1-202429-3024-2023-qh15.pdf",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/luat-so-24-2023-qh15-40834.htm",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=209631",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/luat24.pdf",
+          "truy_cap": "2026-12-07"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/24-2023-qh15.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Toàn văn PDF lớp chữ Công báo số 29+30 ngày 05-01-2024 (10 Chương, 73 Điều; hiệu lực chung 01-07-2024, riêng Điều 28, Điều 29, điểm d khoản 9 Điều 50 và khoản 3 Điều 71 hiệu lực từ 01-01-2025). Đối chiếu hiệu lực với Luật Quy hoạch 112/2025/QH15 (khoản 5 Điều 55: sửa Điều 6 và bãi bỏ Điều 8 từ 01-03-2026) và Luật Tình trạng khẩn cấp 116/2025/QH15 (khoản 7 Điều 43: thay thế/bãi bỏ một số cụm từ từ 01-07-2026); ngoài ra có sửa đổi bởi Luật 47/2024/QH15 và sắp tới bởi Luật 20/2026/QH16 (hiệu lực 01-03-2027).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-07",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Luật này quy định về hoạt động viễn thông; quyền và nghĩa vụ của tổ chức, cá nhân tham gia hoạt động viễn thông; quản lý nhà nước về viễn thông.",
+            "trang_pdf": 1,
+            "sha256_pdf": "4d727ef7f10aee6337833097a50adb96caa54c2f994582f82b7732df3185eac0"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng Luật này áp dụng đối với tổ chức, cá nhân Việt Nam, tổ chức, cá nhân nước ngoài trực tiếp tham gia hoặc có liên quan đến hoạt động viễn thông tại Việt Nam.",
+            "trang_pdf": 1,
+            "sha256_pdf": "4d727ef7f10aee6337833097a50adb96caa54c2f994582f82b7732df3185eac0"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Giải thích từ ngữ Trong Luật này, các từ ngữ dưới đây được hiểu như sau: 1. Viễn thông là việc gửi, truyền, nhận và xử lý ký hiệu, tín hiệu, số liệu, chữ viết, hình ảnh, âm thanh hoặc dạng thông tin khác bằng đường cáp, sóng vô tuyến điện, phương tiện quang học và phương tiện điện từ khác.",
+            "trang_pdf": 1,
+            "sha256_pdf": "4d727ef7f10aee6337833097a50adb96caa54c2f994582f82b7732df3185eac0"
+          },
+          {
+            "dieu": 14,
+            "noi_dung": "Điều 14. Quyền, nghĩa vụ của đại lý dịch vụ viễn thông 1. Đại lý dịch vụ viễn thông có các quyền sau đây: a) Thiết lập hệ thống thiết bị đầu cuối tại địa điểm được sử dụng để cung cấp dịch vụ viễn thông cho người sử dụng dịch vụ viễn thông tại địa điểm đó theo thỏa thuận trong hợp đồng đại lý dịch vụ viễn thông; b) Thực hiện việc cung cấp, bán lại dịch vụ viễn thông theo quy định của Luật này;",
+            "trang_pdf": 12,
+            "sha256_pdf": "4d727ef7f10aee6337833097a50adb96caa54c2f994582f82b7732df3185eac0"
+          },
+          {
+            "dieu": 23,
+            "noi_dung": "Điều 23. Ngừng kinh doanh dịch vụ viễn thông 1. Doanh nghiệp viễn thông chỉ được ngừng kinh doanh một phần hoặc toàn bộ dịch vụ viễn thông nếu đáp ứng đủ các điều kiện sau đây: a) Có phương án bảo đảm quyền, lợi ích hợp pháp của người sử dụng dịch vụ viễn thông theo hợp đồng cung cấp và sử dụng dịch vụ viễn thông đã giao kết và của các bên có liên quan; b) Đã thông báo cho Bộ Thông tin và Truyền thông về việc ngừng kinh doanh dịch vụ viễn thông.",
+            "trang_pdf": 19,
+            "sha256_pdf": "4d727ef7f10aee6337833097a50adb96caa54c2f994582f82b7732df3185eac0"
+          },
+          {
+            "dieu": 33,
+            "noi_dung": "Điều 33. Giấy phép viễn thông 1. Giấy phép viễn thông bao gồm giấy phép kinh doanh dịch vụ viễn thông và giấy phép nghiệp vụ viễn thông. 2. Giấy phép kinh doanh dịch vụ viễn thông bao gồm: a) Giấy phép cung cấp dịch vụ viễn thông có hạ tầng mạng có thời hạn không quá 15 năm được cấp cho doanh nghiệp cung cấp dịch vụ có hạ tầng mạng;",
+            "trang_pdf": 27,
+            "sha256_pdf": "4d727ef7f10aee6337833097a50adb96caa54c2f994582f82b7732df3185eac0"
+          },
+          {
+            "dieu": 42,
+            "noi_dung": "Điều 42. Miễn giấy phép viễn thông, đăng ký, thông báo cung cấp dịch vụ viễn thông Tổ chức, cá nhân hoạt động viễn thông được miễn giấy phép viễn thông, đăng ký, thông báo cung cấp dịch vụ viễn thông trong các trường hợp sau đây: 1. Kinh doanh hàng hóa viễn thông; 2. Cung cấp dịch vụ viễn thông dưới hình thức đại lý dịch vụ viễn thông; 3. Thuê đường truyền dẫn để cung cấp dịch vụ ứng dụng viễn thông;",
+            "trang_pdf": 34,
+            "sha256_pdf": "4d727ef7f10aee6337833097a50adb96caa54c2f994582f82b7732df3185eac0"
+          },
+          {
+            "dieu": 52,
+            "noi_dung": "Điều 52. Giải quyết tranh chấp về đăng ký, sử dụng tên miền quốc gia Việt Nam “.vn” 1. Giải quyết tranh chấp về đăng ký, sử dụng tên miền quốc gia Việt Nam “.vn” được thực hiện thông qua hòa giải, trọng tài, tòa án theo quy định của pháp luật.",
+            "trang_pdf": 42,
+            "sha256_pdf": "4d727ef7f10aee6337833097a50adb96caa54c2f994582f82b7732df3185eac0"
+          },
+          {
+            "dieu": 61,
+            "noi_dung": "Điều 61. Quản lý thẻ trả trước dịch vụ viễn thông di động và tài khoản SIM di động 1. Thẻ trả trước dịch vụ viễn thông di động là thẻ do doanh nghiệp viễn thông phát hành để người sử dụng nạp giá trị vào tài khoản SIM di động của chính doanh nghiệp viễn thông đó. 2. Tài khoản SIM di động là tài khoản phản ánh giá trị người sử dụng dịch vụ viễn thông đã nạp bằng thẻ trả trước dịch vụ viễn thông di động hoặc bằng phương",
+            "trang_pdf": 48,
+            "sha256_pdf": "4d727ef7f10aee6337833097a50adb96caa54c2f994582f82b7732df3185eac0"
+          },
+          {
+            "dieu": 72,
+            "noi_dung": "Điều 72. Hiệu lực thi hành 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2024, trừ quy định tại khoản 3 và khoản 4 Điều này. 2. Luật Viễn thông số 41/2009/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2017/QH14 và Luật số 23/2018/QH14 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành, trừ trường hợp quy định tại khoản 4 Điều 73 của Luật này.",
+            "trang_pdf": 55,
+            "sha256_pdf": "4d727ef7f10aee6337833097a50adb96caa54c2f994582f82b7732df3185eac0"
+          }
+        ]
+      },
+      "ghi_chu": "Hết hiệu lực một phần do bị Luật 112/2025/QH15 (khoản 5 Điều 55) bãi bỏ Điều 8 và sửa đổi Điều 6 từ 01-03-2026, đồng thời bị Luật 116/2025/QH15 (khoản 7 Điều 43) sửa đổi/bãi bỏ cụm từ từ 01-07-2026 (ngoài các sửa đổi tại Luật 47/2024/QH15). Là căn cứ ban hành Thông tư 36/2026/TT-BKHCN về Danh mục sản phẩm, hàng hóa nhóm 2 CNTT-viễn thông và quy chuẩn hợp quy (Điều 55).",
+      "tu_khoa": [
+        "vien-thong",
+        "hop-quy",
+        "thiet-bi-vien-thong",
+        "nhom-2",
+        "bkhcn"
+      ],
+      "slug": "24-2023-qh15",
+      "van": "3de216b634c91d0ec9438c853e76e1e03da085817b90938c1c4c65ffded5569f",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:24-2026-nd-cp",
@@ -83299,6 +84386,26 @@
             "tu_ngay": "2026-01-17",
             "can_cu": "Điều 31 khoản 3 NĐ 26/2026/NĐ-CP (\"… hết hiệu lực kể từ ngày Nghị định này có hiệu lực thi hành\")"
           }
+        ],
+        "bai_bo": [
+          {
+            "so_hieu": "17/2020/NĐ-CP",
+            "pham_vi": "Điều 8 và Điều 9",
+            "tu_ngay": "2026-01-17",
+            "can_cu": "Điều 31 khoản 4 NĐ 26/2026/NĐ-CP"
+          },
+          {
+            "so_hieu": "33/2024/NĐ-CP",
+            "pham_vi": "điểm a khoản 14 Điều 4 và các Điều 10, 11, 12, 13, 14, 15, 17, 18, 19, 20",
+            "tu_ngay": "2026-01-17",
+            "can_cu": "Điều 31 khoản 4 NĐ 26/2026/NĐ-CP"
+          },
+          {
+            "so_hieu": "146/2025/NĐ-CP",
+            "pham_vi": "Điều 6, 7, 8, 9",
+            "tu_ngay": "2026-01-17",
+            "can_cu": "Điều 31 khoản 4 NĐ 26/2026/NĐ-CP"
+          }
         ]
       },
       "nguon": [
@@ -83321,9 +84428,9 @@
       ],
       "xac_minh": {
         "muc": "NGUON_A",
-        "pham_vi": "PDF Công báo số 78 ngày 02-02-2026 (có lớp chữ) và tệp ký số 26-cp.signed.pdf trên vanban.chinhphu.vn (docid=216673): số hiệu, trích yếu, ngày ký 17-01-2026, người ký Phó Thủ tướng Bùi Thanh Sơn. Cấu trúc 5 Chương / 31 Điều / 0 Phụ lục (toàn văn không có phụ lục riêng; chỉ tham chiếu Phụ lục III của NĐ 24/2026/NĐ-CP tại Điều 14, 16). Chương I (Đ1–3) QUY ĐỊNH CHUNG: Đ1 Phạm vi điều chỉnh, Đ2 Giải thích từ ngữ, Đ3 Trách nhiệm quản lý nhà nước về hóa chất. Chương II (Đ4–22) QUẢN LÝ HOẠT ĐỘNG HÓA CHẤT: Đ4 ĐK chung an toàn SX hóa chất, Đ5 ĐK chung an toàn KD hóa chất, Đ6 Khai báo hóa chất NK, Đ7 ĐK SX hóa chất có ĐK, Đ8 ĐK KD hóa chất có ĐK, Đ9 Hồ sơ/trình tự/thủ tục cấp GCN đủ ĐK SX hóa chất có ĐK, Đ10 XK/NK hóa chất có ĐK, Đ11 ĐK SX hóa chất cần kiểm soát đặc biệt, Đ12 ĐK KD hóa chất cần kiểm soát đặc biệt, Đ13 Hồ sơ cấp Giấy phép SX, Đ14 Hồ sơ cấp Giấy phép KD, Đ15 Công bố loại hóa chất và mục đích SD, Đ16 ĐK SX hóa chất cấm, Đ17 Hồ sơ cấp GCN hóa chất cấm, Đ18 XK/NK hóa chất cấm, Đ19 ĐK cấp GCN đủ ĐK dịch vụ tồn trữ hóa chất, Đ20 Hồ sơ cấp GCN dịch vụ tồn trữ, Đ21 Miễn cấp GCN, Đ22 Thu hồi GCN. Chương III (Đ23–27) THÔNG TIN HÓA CHẤT: Đ23 Đăng ký hóa chất mới, Đ24 Tổ chức đánh giá hóa chất mới, Đ25 Quản lý hóa chất mới, Đ26 Bảo mật thông tin, Đ27 Chuyển đổi số trong QLNN về hóa chất. Chương IV (Đ28–29) HÓA CHẤT NGUY HIỂM TRONG SẢN PHẨM, HÀNG HOÁ: Đ28 Kiểm soát HC nguy hiểm trong SX SP, Đ29 Công bố thông tin hàm lượng HC nguy hiểm trong SP/hàng hóa. Chương V (Đ30–31) ĐIỀU KHOẢN THI HÀNH: Đ30 Điều khoản chuyển tiếp, Đ31 Hiệu lực thi hành. Điều 31: khoản 1 hiệu lực từ ngày ký (17-01-2026); khoản 2 quy định Điều 19, Điều 20 hiệu lực từ 01-07-2026; khoản 3 cho NĐ 113/2017/NĐ-CP và NĐ 82/2022/NĐ-CP hết hiệu lực từ 17-01-2026; khoản 4 bãi bỏ một phần NĐ 17/2020/NĐ-CP (Điều 8), NĐ 33/2024/NĐ-CP (khoản 2 Điều 34), NĐ 146/2025/NĐ-CP (Điều 14–16 và Phụ lục II). Đối chiếu tình trạng hiện tại ngày 2026-11-12 trên congbao.chinhphu.vn (https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-26-2026-nd-cp-468804.htm), vanban.chinhphu.vn (https://vanban.chinhphu.vn/?docid=216673&pageid=27160) và sổ đồng bộ ozvietnam/hs-code-api (data/plhq-registry.json, syncedAt 2026-11-12): không có văn bản nào sửa đổi, bổ sung, thay thế hay bãi bỏ NĐ 26/2026/NĐ-CP sau ngày 17-01-2026; toàn bộ Nghị định (kể cả Điều 19, 20 từ 01-07-2026) đang CON_HIEU_LUC.",
+        "pham_vi": "PDF Công báo số 78 ngày 02-02-2026 (có lớp chữ) và tệp ký số 26-cp.signed.pdf trên vanban.chinhphu.vn (docid=216673): số hiệu, trích yếu, ngày ký 17-01-2026, người ký Phó Thủ tướng Bùi Thanh Sơn. Cấu trúc 5 Chương / 31 Điều / 0 Phụ lục (toàn văn không có phụ lục riêng; chỉ tham chiếu Phụ lục III của NĐ 24/2026/NĐ-CP tại Điều 14, 16). Chương I (Đ1–3) QUY ĐỊNH CHUNG: Đ1 Phạm vi điều chỉnh, Đ2 Giải thích từ ngữ, Đ3 Trách nhiệm quản lý nhà nước về hóa chất. Chương II (Đ4–22) QUẢN LÝ HOẠT ĐỘNG HÓA CHẤT: Đ4 ĐK chung an toàn SX hóa chất, Đ5 ĐK chung an toàn KD hóa chất, Đ6 Khai báo hóa chất NK, Đ7 ĐK SX hóa chất có ĐK, Đ8 ĐK KD hóa chất có ĐK, Đ9 Hồ sơ/trình tự/thủ tục cấp GCN đủ ĐK SX hóa chất có ĐK, Đ10 XK/NK hóa chất có ĐK, Đ11 ĐK SX hóa chất cần kiểm soát đặc biệt, Đ12 ĐK KD hóa chất cần kiểm soát đặc biệt, Đ13 Hồ sơ cấp Giấy phép SX, Đ14 Hồ sơ cấp Giấy phép KD, Đ15 Công bố loại hóa chất và mục đích SD, Đ16 ĐK SX hóa chất cấm, Đ17 Hồ sơ cấp GCN hóa chất cấm, Đ18 XK/NK hóa chất cấm, Đ19 ĐK cấp GCN đủ ĐK dịch vụ tồn trữ hóa chất, Đ20 Hồ sơ cấp GCN dịch vụ tồn trữ, Đ21 Miễn cấp GCN, Đ22 Thu hồi GCN. Chương III (Đ23–27) THÔNG TIN HÓA CHẤT: Đ23 Đăng ký hóa chất mới, Đ24 Tổ chức đánh giá hóa chất mới, Đ25 Quản lý hóa chất mới, Đ26 Bảo mật thông tin, Đ27 Chuyển đổi số trong QLNN về hóa chất. Chương IV (Đ28–29) HÓA CHẤT NGUY HIỂM TRONG SẢN PHẨM, HÀNG HOÁ: Đ28 Kiểm soát HC nguy hiểm trong SX SP, Đ29 Công bố thông tin hàm lượng HC nguy hiểm trong SP/hàng hóa. Chương V (Đ30–31) ĐIỀU KHOẢN THI HÀNH: Đ30 Điều khoản chuyển tiếp, Đ31 Hiệu lực thi hành. Điều 31: khoản 1 hiệu lực từ ngày ký (17-01-2026); khoản 2 quy định Điều 19, Điều 20 hiệu lực từ 01-07-2026; khoản 3 cho NĐ 113/2017/NĐ-CP và NĐ 82/2022/NĐ-CP hết hiệu lực từ 17-01-2026; khoản 4 bãi bỏ Điều 8, 9 NĐ 17/2020/NĐ-CP; điểm a khoản 14 Điều 4 và các Điều 10, 11, 12, 13, 14, 15, 17, 18, 19, 20 NĐ 33/2024/NĐ-CP; các Điều 6, 7, 8, 9 NĐ 146/2025/NĐ-CP. Đối chiếu tình trạng hiện tại ngày 2026-12-07 trên congbao.chinhphu.vn (https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-26-2026-nd-cp-468804.htm), vanban.chinhphu.vn (https://vanban.chinhphu.vn/?docid=216673&pageid=27160) và sổ đồng bộ ozvietnam/hs-code-api (data/plhq-registry.json, syncedAt 2026-11-12): không có văn bản nào sửa đổi, bổ sung, thay thế hay bãi bỏ NĐ 26/2026/NĐ-CP sau ngày 17-01-2026; toàn bộ Nghị định (kể cả Điều 19, 20 từ 01-07-2026) đang CON_HIEU_LUC.",
         "hieu_luc_da_doi_chieu": true,
-        "ngay": "2026-11-12",
+        "ngay": "2026-12-07",
         "boi": "tho-bo-ba-01@ozvietnam",
         "dieu_khoan": [
           {
@@ -83388,10 +84495,10 @@
           }
         ]
       },
-      "ghi_chu": "Nghị định quy định chi tiết và hướng dẫn thi hành Luật Hóa chất số 69/2025/QH15 (được hướng dẫn chi tiết bởi Thông tư 01/2026/TT-BCT ban hành cùng ngày 17-01-2026). Danh mục hóa chất ban hành riêng tại NĐ 24/2026/NĐ-CP (cùng ngày 17-01-2026, chưa đăng ký sổ). Điều 30 có quy định chuyển tiếp: giấy chứng nhận/giấy phép cấp theo NĐ 113/2017/NĐ-CP được dùng tiếp tới 31-12-2026, 31-12-2027 hoặc hết hạn tuỳ trường hợp (khoản 2–7). Khoản 4 Điều 31 (bãi bỏ một phần NĐ 17/2020/NĐ-CP, 33/2024/NĐ-CP, 146/2025/NĐ-CP) ghi nhận tại pham_vi, chưa đưa vào quan_he vì các văn bản đó chưa có trong sổ. Đã đối chiếu tình trạng hiện tại ngày 2026-11-12 trên Công báo và Cổng TTĐT Chính phủ: chưa có văn bản sửa đổi, bổ sung hay thay thế.",
+      "ghi_chu": "Nghị định quy định chi tiết và hướng dẫn thi hành Luật Hóa chất số 69/2025/QH15 (được hướng dẫn chi tiết bởi Thông tư 01/2026/TT-BCT ban hành cùng ngày 17-01-2026). Danh mục hóa chất ban hành riêng tại NĐ 24/2026/NĐ-CP (cùng ngày 17-01-2026). Điều 30 có quy định chuyển tiếp: giấy chứng nhận/giấy phép cấp theo NĐ 113/2017/NĐ-CP được dùng tiếp tới 31-12-2026, 31-12-2027 hoặc hết hạn tuỳ trường hợp (khoản 2–7). Khoản 4 Điều 31 (bãi bỏ một phần NĐ 17/2020/NĐ-CP, 33/2024/NĐ-CP, 146/2025/NĐ-CP) đã ghi đủ vào quan_he.bai_bo. Đã đối chiếu tình trạng hiện tại ngày 2026-12-07 trên Công báo và Cổng TTĐT Chính phủ: chưa có văn bản sửa đổi, bổ sung hay thay thế.",
       "toan_van": "raw/download/congbaocdn.chinhphu.vn/26-2026-nd-cp.pdf",
       "slug": "26-2026-nd-cp",
-      "van": "99fe6035fd26704913685932fd8f49b128d442d3bcc83fa0350c72256a56c642",
+      "van": "6e157ad8fbc910320a22b211d68fde31faf44745c7b667dd927372a868a017e5",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "duoc_huong_dan_boi": [
@@ -83507,6 +84614,12 @@
             "tu_ngay": "2026-05-29",
             "pham_vi": "Điểm c, điểm d khoản 2 Điều 3",
             "can_cu": "Khoản 8 Điều 24 26/2026/TT-BCT"
+          },
+          {
+            "so_hieu": "15/2026/TT-BCT",
+            "tu_ngay": "2026-05-29",
+            "pham_vi": "Khoản 1 Điều 1 (Đ3); khoản 2 Điều 8 và Phụ lục 1 (Đ9); Điều 3 (Đ26)",
+            "can_cu": "Điều 3, Điều 9 và Điều 26 TT 26/2026/TT-BCT"
           }
         ]
       },
@@ -83589,7 +84702,7 @@
         "raw/ocr/26-2026-tt-bct.ocr.txt"
       ],
       "slug": "26-2026-tt-bct",
-      "van": "7ff30d0aaffc0fdafb1e704b565ca2c932a89bd25b564670b8f41ee9f99ea346",
+      "van": "59f6c3048b3b1ba1d06935d071388b89cbecef1c58ecc2bac5c5d380ddc0c84b",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "bi_bai_bo_boi": [
@@ -90985,6 +92098,14 @@
         ],
         "huong_dan": [
           "05/2017/QH14"
+        ],
+        "bai_bo": [
+          {
+            "so_hieu": "146/2025/NĐ-CP",
+            "pham_vi": "Điều 31 và Phụ lục X",
+            "tu_ngay": "2026-09-05",
+            "can_cu": "Điều 65 khoản 2 điểm a NĐ 292/2026/NĐ-CP (Công báo số 456 ngày 03-08-2026)"
+          }
         ]
       },
       "nguon": [
@@ -91130,9 +92251,9 @@
           }
         ]
       },
-      "ghi_chu": "Điều 65 khoản 2 còn bãi bỏ Điều 31 và Phụ lục X NĐ 146/2025/NĐ-CP, Mục B.I NQ 19/2026/NQ-CP, một số điểm/mẫu Phụ lục I.2 NQ 66.18/2026/NQ-CP, QĐ 11/2013/QĐ-TTg — chưa ghi thành quan hệ (chưa có trong sổ). Được TT 48/2026/TT-BCT hướng dẫn. Trang tổng hợp Meta AI ghi sai hiệu lực (22-07). Đầu mối: trang tổng hợp do Meta AI sinh (CEO gửi 04/10/2026) — mọi thông tin dưới đây lấy từ nguồn bậc A, không lấy từ trang đó.",
+      "ghi_chu": "Điều 65 khoản 2 bãi bỏ Điều 31 và Phụ lục X NĐ 146/2025/NĐ-CP (đã ghi vào quan_he.bai_bo); ngoài ra còn bãi bỏ Mục B.I NQ 19/2026/NQ-CP, một số điểm/mẫu Phụ lục I.2 NQ 66.18/2026/NQ-CP, QĐ 11/2013/QĐ-TTg (chưa ghi quan hệ vì chưa có trong sổ). Được TT 48/2026/TT-BCT hướng dẫn. Trang tổng hợp Meta AI ghi sai hiệu lực (22-07). Đầu mối: trang tổng hợp do Meta AI sinh (CEO gửi 04/10/2026) — mọi thông tin dưới đây lấy từ nguồn bậc A, không lấy từ trang đó.",
       "slug": "292-2026-nd-cp",
-      "van": "2559e7dbac14f6695513d0d8950f6ae009f46660108bbbc879a31625d83d7014",
+      "van": "d30e0300d65488dd071b743d618191fde5ac5f983183f3568b4b374cd2978781",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -101951,7 +103072,7 @@
       "co_quan": "CP",
       "ngay_ban_hanh": "2024-03-27",
       "hieu_luc_tu": "2024-05-19",
-      "tinh_trang": "CON_HIEU_LUC",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
       "nhanh": [
         "kiem-tra-chuyen-nganh/bct",
         "quan-ly-ngoai-thuong/giay-phep"
@@ -101978,6 +103099,12 @@
             "pham_vi": "bãi bỏ một số hóa chất thuộc Phụ lục I và Phụ lục V NĐ 113/2017/NĐ-CP được sửa đổi, bổ sung bởi NĐ 82/2022/NĐ-CP",
             "tu_ngay": "2024-05-19",
             "can_cu": "Điều 5 khoản 3, khoản 4 và Điều 40 khoản 1 NĐ 33/2024/NĐ-CP"
+          },
+          {
+            "so_hieu": "17/2020/NĐ-CP",
+            "pham_vi": "Điều 6 và Điều 7 NĐ 17/2020/NĐ-CP (sửa đổi, bãi bỏ quy định NĐ 38/2014/NĐ-CP và NĐ 77/2016/NĐ-CP về hóa chất Công ước CWC)",
+            "tu_ngay": "2024-05-19",
+            "can_cu": "Điều 40 khoản 2 điểm d NĐ 33/2024/NĐ-CP"
           }
         ]
       },
@@ -102018,9 +103145,9 @@
       },
       "xac_minh": {
         "muc": "NGUON_A",
-        "pham_vi": "PDF Công báo số 499+500 và 501+502 ngày 12-04-2024 (có lớp chữ) và tệp ký số 33-nd-cp.signed.pdf trên vanban.chinhphu.vn (docid=209957): số hiệu 33/2024/NĐ-CP, trích yếu, ngày ký 27-03-2024, người ký Phó Thủ tướng Trần Lưu Quang; cấu trúc 6 Chương / 41 Điều / 3 Phụ lục (Phụ lục I: Danh mục hóa chất Bảng 1, 2, 3 kèm mã số HS và mã CAS; Phụ lục II: Bảng kê khai; Phụ lục III: 14 mẫu văn bản). Điều 40 (Hiệu lực thi hành, tr. 42–43 Công báo 499+500): \"1. Nghị định này có hiệu lực thi hành từ ngày 19 tháng 5 năm 2024. 2. Nghị định này thay thế các văn bản quy phạm pháp luật; điểm, khoản, điều của các văn bản quy phạm pháp luật sau đây: a) Nghị định số 38/2014/NĐ-CP ngày 06 tháng 5 năm 2014 của Chính phủ về quản lý hóa chất thuộc diện kiểm soát của Công ước cấm phát triển, sản xuất, tàng trữ, sử dụng và phá hủy vũ khí hóa học (https://vanban.chinhphu.vn/?pageid=27160&docid=173712); b) Điều 9, điểm a khoản 2 Điều 47 Nghị định số 77/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ (https://vanban.chinhphu.vn/?pageid=27160&docid=185657); c) Điều 12 và 13 Nghị định số 08/2018/NĐ-CP ngày 15 tháng 01 năm 2018 của Chính phủ (https://vanban.chinhphu.vn/?pageid=27160&docid=192607); d) Điều 6 và 7 Nghị định số 17/2020/NĐ-CP ngày 05 tháng 02 năm 2020 của Chính phủ (https://vanban.chinhphu.vn/?pageid=27160&docid=199044). 3. Bãi bỏ Quyết định số 76/2002/QĐ-TTg ngày 14 tháng 6 năm 2002 của Thủ tướng Chính phủ về việc thành lập Tổ công tác thực hiện Công ước cấm phát triển, sản xuất, tàng trữ, sử dụng vũ khí hóa học và phá huỷ các loại vũ khí này (Công ước Cấm vũ khí hóa học) (https://vanban.chinhphu.vn/?pageid=27160&docid=10891).\" Điều 38 khoản 6 quy định việc báo cáo hóa chất Bảng, DOC, DOC-PSF tại điểm c khoản 2 các Điều 23, 24, 25, 26 qua Cơ sở dữ liệu hóa chất quốc gia áp dụng từ 15-02-2025. Đối chiếu tình trạng hiện tại ngày 2026-11-12 trên congbao.chinhphu.vn, vanban.chinhphu.vn và vbpl.vn: khoản 4 Điều 31 Nghị định 26/2026/NĐ-CP ngày 17-01-2026 (https://vanban.chinhphu.vn/?docid=216673&pageid=27160, Công báo số 78 ngày 02-02-2026) bãi bỏ khoản 2 Điều 34 của NĐ 33/2024/NĐ-CP từ ngày 17-01-2026; toàn bộ các điều khoản quản lý xuất nhập khẩu hóa chất Bảng và Phụ lục I, II, III của NĐ 33/2024/NĐ-CP vẫn đang CON_HIEU_LUC.",
+        "pham_vi": "PDF Công báo số 499+500 và 501+502 ngày 12-04-2024 (có lớp chữ) và tệp ký số 33-nd-cp.signed.pdf trên vanban.chinhphu.vn (docid=209957): số hiệu 33/2024/NĐ-CP, trích yếu, ngày ký 27-03-2024, người ký Phó Thủ tướng Trần Lưu Quang; cấu trúc 6 Chương / 41 Điều / 3 Phụ lục (Phụ lục I: Danh mục hóa chất Bảng 1, 2, 3 kèm mã số HS và mã CAS; Phụ lục II: Bảng kê khai; Phụ lục III: 14 mẫu văn bản). Điều 40 (Hiệu lực thi hành, tr. 42–43 Công báo 499+500): \"1. Nghị định này có hiệu lực thi hành từ ngày 19 tháng 5 năm 2024. 2. Nghị định này thay thế các văn bản quy phạm pháp luật; điểm, khoản, điều của các văn bản quy phạm pháp luật sau đây: a) Nghị định số 38/2014/NĐ-CP ngày 06 tháng 5 năm 2014 của Chính phủ về quản lý hóa chất thuộc diện kiểm soát của Công ước cấm phát triển, sản xuất, tàng trữ, sử dụng và phá hủy vũ khí hóa học (https://vanban.chinhphu.vn/?pageid=27160&docid=173712); b) Điều 9, điểm a khoản 2 Điều 47 Nghị định số 77/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ (https://vanban.chinhphu.vn/?pageid=27160&docid=185657); c) Điều 12 và 13 Nghị định số 08/2018/NĐ-CP ngày 15 tháng 01 năm 2018 của Chính phủ (https://vanban.chinhphu.vn/?pageid=27160&docid=192607); d) Điều 6 và 7 Nghị định số 17/2020/NĐ-CP ngày 05 tháng 02 năm 2020 của Chính phủ (https://vanban.chinhphu.vn/?pageid=27160&docid=199044). 3. Bãi bỏ Quyết định số 76/2002/QĐ-TTg ngày 14 tháng 6 năm 2002 của Thủ tướng Chính phủ về việc thành lập Tổ công tác thực hiện Công ước cấm phát triển, sản xuất, tàng trữ, sử dụng vũ khí hóa học và phá huỷ các loại vũ khí này (Công ước Cấm vũ khí hóa học) (https://vanban.chinhphu.vn/?pageid=27160&docid=10891).\" Điều 38 khoản 6 quy định việc báo cáo hóa chất Bảng, DOC, DOC-PSF tại điểm c khoản 2 các Điều 23, 24, 25, 26 qua Cơ sở dữ liệu hóa chất quốc gia áp dụng từ 15-02-2025. Đối chiếu tình trạng hiện tại ngày 2026-12-07 trên congbao.chinhphu.vn, vanban.chinhphu.vn và vbpl.vn: khoản 4 Điều 31 Nghị định 26/2026/NĐ-CP ngày 17-01-2026 (https://vanban.chinhphu.vn/?docid=216673&pageid=27160, Công báo số 78 ngày 02-02-2026) bãi bỏ điểm a khoản 14 Điều 4 và các Điều 10, 11, 12, 13, 14, 15, 17, 18, 19, 20 của NĐ 33/2024/NĐ-CP từ ngày 17-01-2026; các phần còn lại về danh mục hóa chất Bảng tại Phụ lục I, II, III, chế độ báo cáo và thanh sát quốc tế của NĐ 33/2024/NĐ-CP tiếp tục có hiệu lực (HET_HIEU_LUC_MOT_PHAN).",
         "hieu_luc_da_doi_chieu": true,
-        "ngay": "2026-11-21",
+        "ngay": "2026-12-07",
         "boi": "tho-bo-ba-01@ozvietnam",
         "dieu_khoan": [
           {
@@ -102106,15 +103233,26 @@
           }
         ]
       },
-      "ghi_chu": "Được biểu thuế XNK (hs-code-api) dẫn tại 60 mã HS thuộc Phụ lục I (Danh mục hóa chất Bảng 1, 2, 3). Các văn bản bị thay thế toàn bộ hoặc một phần theo khoản 2, khoản 3 Điều 40 gồm: NĐ 38/2014/NĐ-CP ngày 06-05-2014 (https://vanban.chinhphu.vn/?pageid=27160&docid=173712), Điều 9 và điểm a khoản 2 Điều 47 NĐ 77/2016/NĐ-CP ngày 01-07-2016 (https://vanban.chinhphu.vn/?pageid=27160&docid=185657), Điều 12 và 13 NĐ 08/2018/NĐ-CP ngày 15-01-2018 (https://vanban.chinhphu.vn/?pageid=27160&docid=192607), Điều 6 và 7 NĐ 17/2020/NĐ-CP ngày 05-02-2020 (https://vanban.chinhphu.vn/?pageid=27160&docid=199044) và QĐ 76/2002/QĐ-TTg ngày 14-06-2002 (https://vanban.chinhphu.vn/?pageid=27160&docid=10891) chưa có mục riêng trong sổ nên ghi nhận tại pham_vi và ghi_chu, không đưa vào quan_he để tránh phát sinh điểm mù THIEU_VAN_BAN. Tình trạng hiệu lực hiện tại: khoản 2 Điều 34 (về căn cứ thanh tra đột xuất) đã bị bãi bỏ từ 17-01-2026 theo khoản 4 Điều 31 NĐ 26/2026/NĐ-CP (https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-26-2026-nd-cp-468804.htm).",
+      "ghi_chu": "Được biểu thuế XNK (hs-code-api) dẫn tại 60 mã HS thuộc Phụ lục I (Danh mục hóa chất Bảng 1, 2, 3). Điều 6 và 7 NĐ 17/2020/NĐ-CP (bị thay thế theo điểm d khoản 2 Điều 40) đã ghi vào quan_he.bai_bo; các văn bản cũ khác bị thay/bãi tại khoản 2, khoản 3 Điều 40 (NĐ 38/2014/NĐ-CP, Điều 9 và điểm a khoản 2 Điều 47 NĐ 77/2016/NĐ-CP, Điều 12 và 13 NĐ 08/2018/NĐ-CP, QĐ 76/2002/QĐ-TTg) chưa có mục riêng trong sổ nên ghi nhận tại pham_vi và ghi_chu, không đưa vào quan_he để tránh phát sinh điểm mù THIEU_VAN_BAN. Tình trạng hiệu lực hiện tại: điểm a khoản 14 Điều 4 và các Điều 10, 11, 12, 13, 14, 15, 17, 18, 19, 20 đã bị bãi bỏ từ 17-01-2026 theo khoản 4 Điều 31 NĐ 26/2026/NĐ-CP (https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-26-2026-nd-cp-468804.htm).",
       "toan_van": [
         "raw/download/congbaocdn.chinhphu.vn/33-2024-nd-cp.pdf",
         "wiki/sources/33-2024-nd-cp.md"
       ],
       "slug": "33-2024-nd-cp",
-      "van": "24f894d534a0cce9a4cba73ebc6c998e61a69f93f83941c088af7facd8c89e26",
+      "van": "d351befa9472673f125338bfaf32177823890032af4f30d7b8231654efa63550",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "bi_bai_bo_boi": [
+          {
+            "tu": "26/2026/NĐ-CP",
+            "quan_he": "bai_bo",
+            "so_hieu": "33/2024/NĐ-CP",
+            "pham_vi": "điểm a khoản 14 Điều 4 và các Điều 10, 11, 12, 13, 14, 15, 17, 18, 19, 20",
+            "tu_ngay": "2026-01-17",
+            "can_cu": "Điều 31 khoản 4 NĐ 26/2026/NĐ-CP"
+          }
+        ]
+      }
     },
     {
       "id": "vb:33-2025-nd-cp",
@@ -105319,6 +106457,14 @@
             "tu_ngay": "2026-10-18",
             "can_cu": "Điều 45 khoản 2 NĐ 342/2026/NĐ-CP"
           }
+        ],
+        "bai_bo": [
+          {
+            "so_hieu": "146/2025/NĐ-CP",
+            "pham_vi": "Điều 36",
+            "tu_ngay": "2026-10-18",
+            "can_cu": "Điều 45 khoản 2 NĐ 342/2026/NĐ-CP"
+          }
         ]
       },
       "nguon": [
@@ -105455,14 +106601,14 @@
           }
         ]
       },
-      "ghi_chu": "Trinh sát đêm 9/11, nạp toàn văn và đối chiếu hiệu lực ngày 12/11. Quy định quyền xuất khẩu, quyền nhập khẩu, quyền phân phối của nhà đầu tư nước ngoài và tổ chức kinh tế có vốn đầu tư nước ngoài (hướng dẫn Điều 22 Luật Thương mại 36/2005/QH11 và Điều 5 Luật Quản lý ngoại thương 05/2017/QH14). Điều 45 khoản 2 còn bãi bỏ Điều 36 Nghị định 146/2025/NĐ-CP — chưa ghi vào quan_he vì NĐ 146/2025/NĐ-CP chưa có trong sổ.",
+      "ghi_chu": "Trinh sát đêm 9/11, nạp toàn văn và đối chiếu hiệu lực ngày 12/11. Quy định quyền xuất khẩu, quyền nhập khẩu, quyền phân phối của nhà đầu tư nước ngoài và tổ chức kinh tế có vốn đầu tư nước ngoài (hướng dẫn Điều 22 Luật Thương mại 36/2005/QH11 và Điều 5 Luật Quản lý ngoại thương 05/2017/QH14). Điều 45 khoản 2 bãi bỏ Điều 36 Nghị định 146/2025/NĐ-CP đã ghi vào quan_he.bai_bo.",
       "toan_van": [
         "raw/download/congbaocdn.chinhphu.vn/342-2026-nd-cp.pdf",
         "raw/download/datafiles.chinhphu.vn/342-2026-nd-cp.pdf",
         "wiki/sources/342-2026-nd-cp.md"
       ],
       "slug": "342-2026-nd-cp",
-      "van": "6ed000ecd2da2695880d620e3dc01259b5ae67520efb539a3090faf64590ef73",
+      "van": "b890dd925ef166f751308f3ebb477ed65d80becfab5cd8448a78fd0d0fcb94b3",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -108889,6 +110035,11 @@
             "quan_he": "huong_dan",
             "so_hieu": "36/2005/QH11",
             "can_cu": "Phần Căn cứ và Điều 1 Nghị định 09/2018/NĐ-CP"
+          },
+          {
+            "tu": "146/2025/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "36/2005/QH11"
           },
           {
             "tu": "342/2026/NĐ-CP",
@@ -114361,12 +115512,18 @@
       "co_quan": "BCT",
       "ngay_ban_hanh": "2025-06-19",
       "hieu_luc_tu": "2025-07-01",
-      "tinh_trang": "CON_HIEU_LUC",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
       "nhanh": [
         "bo-may",
         "quan-ly-ngoai-thuong/giay-phep",
         "xuat-xu-fta/quy-tac-xuat-xu"
       ],
+      "quan_he": {
+        "huong_dan": [
+          "139/2025/NĐ-CP",
+          "146/2025/NĐ-CP"
+        ]
+      },
       "nguon": [
         {
           "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214097&classid=1",
@@ -114379,9 +115536,9 @@
       ],
       "xac_minh": {
         "muc": "NGUON_A",
-        "pham_vi": "Đối chiếu PDF Chính phủ 32 trang đã OCR (SHA-256 2df8831647388e24c94679a79c1ade50023d3aa4a643eb8e89f9d3dc8a03a9cd): ban hành 19-06-2025, hiệu lực từ 01-07-2025 (Điều 37); sửa đổi, bổ sung và phân cấp thủ tục hành chính trong nhiều thông tư thuộc Bộ Công Thương. Trong năm 2026 đã bị sửa đổi/bãi bỏ một phần bởi các văn bản đã đăng ký trong sổ: Thông tư 01/2026/TT-BCT (bãi bỏ Điều 7 từ 17-01-2026), Thông tư 26/2026/TT-BCT (sửa đổi Điều 8, bãi bỏ khoản 1-3 Điều 1, khoản 2-5 Điều 19, khoản 2 Điều 20, Điều 21, khoản 1,3,4 Điều 22, khoản 1-4 Điều 30, khoản 1 Điều 31, Mẫu 05-18 Phần II PL I từ 29-05-2026) và Thông tư 48/2026/TT-BCT (bãi bỏ Điều 27 và điểm n, p khoản 4 Điều 37 từ 05-09-2026); còn hiệu lực đối với các chương/điều chưa bị sửa đổi, bãi bỏ.",
+        "pham_vi": "Đối chiếu PDF Chính phủ 32 trang đã OCR (SHA-256 2df8831647388e24c94679a79c1ade50023d3aa4a643eb8e89f9d3dc8a03a9cd): ban hành 19-06-2025, hiệu lực từ 01-07-2025 (Điều 37); sửa đổi, bổ sung và phân cấp thủ tục hành chính trong nhiều thông tư thuộc Bộ Công Thương theo NĐ 139/2025/NĐ-CP và NĐ 146/2025/NĐ-CP. Trong năm 2026 đã hết hiệu lực một phần do bị sửa đổi/bãi bỏ nhiều điều khoản bởi các thông tư đã đăng ký trong sổ: Thông tư 01/2026/TT-BCT (bãi bỏ Điều 7 từ 17-01-2026), Thông tư 15/2026/TT-BCT (sửa đổi, bổ sung khoản 2 và khoản 6 Điều 1, bổ sung khoản 3a Điều 4, sửa đổi Điều 8, khoản 2 Điều 23, bổ sung khoản 6 Điều 27, khoản 1a Điều 33, khoản 1 Điều 35 và thay thế một số biểu mẫu Phần II Phụ lục I từ 10-04-2026), Thông tư 26/2026/TT-BCT (sửa đổi Điều 8 và Điều 32; thay thế Mẫu 19, 20; bãi bỏ khoản 1-3 Điều 1, khoản 2-5 Điều 19, khoản 2 Điều 20, Điều 21, khoản 1,3,4 Điều 22, khoản 1-4 Điều 30, khoản 1 Điều 31, Mẫu 05-18 Phần II PL I từ 29-05-2026) và Thông tư 48/2026/TT-BCT (bãi bỏ Điều 27 và điểm n, p khoản 4 Điều 37 từ 05-09-2026); các chương/điều chưa bị bãi bỏ còn hiệu lực.",
         "hieu_luc_da_doi_chieu": true,
-        "ngay": "2026-12-03",
+        "ngay": "2026-12-07",
         "boi": "antigravity@ozvietnam",
         "dieu_khoan": [
           {
@@ -114436,13 +115593,13 @@
           }
         ]
       },
-      "ghi_chu": "Thông tư phân cấp thực hiện thủ tục hành chính của Bộ Công Thương từ 01-07-2025; các phần còn lại giữ CON_HIEU_LUC sau khi đã bị sửa đổi/bãi bỏ một phần bởi 01/2026/TT-BCT (bãi bỏ Điều 7 từ 17-01-2026), 26/2026/TT-BCT (từ 29-05-2026) và 48/2026/TT-BCT (từ 05-09-2026) đã ghi cạnh trên sổ (riêng 15/2026/TT-BCT đối chiếu ngoại tuyến qua 26/2026/TT-BCT do chưa nạp sổ).",
+      "ghi_chu": "Thông tư phân cấp thực hiện thủ tục hành chính của Bộ Công Thương từ 01-07-2025; đã hết hiệu lực một phần (HET_HIEU_LUC_MOT_PHAN) sau khi bị sửa đổi/bãi bỏ nhiều điều khoản bởi 01/2026/TT-BCT (17-01-2026), 15/2026/TT-BCT (10-04-2026), 26/2026/TT-BCT (29-05-2026) và 48/2026/TT-BCT (05-09-2026); các cạnh sửa đổi/bãi bỏ đã đồng bộ đầy đủ trên sổ.",
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/38-2025-tt-bct.pdf",
         "raw/ocr/38-2025-tt-bct.ocr.txt"
       ],
       "slug": "38-2025-tt-bct",
-      "van": "11c672d1680d13af73c26d417c7ed131a493f83b0230296a8e4743d45e1d6d95",
+      "van": "ad2966aded68c2bb3e26e61183c424a77247697d44dd796cb20be6c7d516d99a",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "bi_bai_bo_boi": [
@@ -114472,6 +115629,14 @@
           }
         ],
         "bi_sua_doi_boi": [
+          {
+            "tu": "15/2026/TT-BCT",
+            "quan_he": "sua_doi",
+            "so_hieu": "38/2025/TT-BCT",
+            "pham_vi": "sửa đổi, bổ sung khoản 2 và khoản 6 Điều 1; bổ sung khoản 3a Điều 4; sửa đổi, bổ sung Điều 8; khoản 2 Điều 23; bổ sung khoản 6 Điều 27; khoản 1a Điều 33; khoản 1 Điều 35; thay thế một số biểu mẫu Phần II Phụ lục I",
+            "tu_ngay": "2026-04-10",
+            "can_cu": "Điều 1–7 và Điều 8 khoản 1–2 TT 15/2026/TT-BCT"
+          },
           {
             "tu": "26/2026/TT-BCT",
             "quan_he": "sua_doi",
@@ -118751,6 +119916,11 @@
       "nhanh": [
         "xuat-xu-fta"
       ],
+      "quan_he": {
+        "huong_dan": [
+          "146/2025/NĐ-CP"
+        ]
+      },
       "nguon": [
         {
           "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214398",
@@ -118826,7 +119996,7 @@
         "raw/ocr/40-2025-tt-bct.ocr.txt"
       ],
       "slug": "40-2025-tt-bct",
-      "van": "ad2c18b02edd3fbce842b56dcf63a4ed8dc8845abe35e9a06ddc14ca3e9622e0",
+      "van": "fc647aac1529ce75ef774c8691a4d2863806f05f5b88905db0b024732f3a887d",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "bi_sua_doi_boi": [
@@ -124052,6 +125222,137 @@
             "tu": "154/2005/NĐ-CP",
             "quan_he": "huong_dan",
             "so_hieu": "42/2005/QH11"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vb:42-2009-qh12",
+      "so_hieu": "42/2009/QH12",
+      "loai": "LUAT",
+      "ten": "Luật Tần số vô tuyến điện",
+      "co_quan": "QH",
+      "ngay_ban_hanh": "2009-11-23",
+      "hieu_luc_tu": "2010-07-01",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bkhcn"
+      ],
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=92521",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2009/12/96367_l42qh.doc",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/136-vbhn-vpqh.signed.pdf",
+          "truy_cap": "2026-12-07"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/42-2009-qh12.doc",
+        "raw/download/datafiles.chinhphu.vn/42-2009-qh12.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Toàn văn tệp .doc chính thức từ Cổng TTĐT Chính phủ (96367_l42qh.doc, docid=92521; 8 Chương, 49 Điều, thông qua 23-11-2009, hiệu lực 01-07-2010) đã chuyển văn bản UTF-8 sạch. Đã đối chiếu toàn văn Luật 09/2022/QH15 (sửa đổi, bổ sung nhiều điều và bãi bỏ khoản 3 Điều 8, khoản 3 Điều 19 từ 01-07-2023), Điều 71 Luật 24/2023/QH15 (thay cụm từ tại Điều 18a, 20, 24 từ 01-07-2024) và Văn bản hợp nhất 136/2026/VBHN-LQ-VPQH ngày 21-09-2026 (còn ghi nhận điểm đ khoản 1 Điều 62 Luật Thanh tra 84/2025/QH15 bãi bỏ Điều 7 từ 01-07-2025; tương lai có Luật 20/2026/QH16 hiệu lực từ 01-03-2027).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-07",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Luật này quy định về quản lý, sử dụng tần số vô tuyến điện, thiết bị vô tuyến điện, quỹ đạo vệ tinh và quản lý an toàn bức xạ vô tuyến điện, tương thích điện từ (sau đây gọi chung là quản lý, sử dụng tần số vô tuyến điện); quyền và nghĩa vụ của tổ chức, cá nhân tham gia quản lý, sử dụng tần số vô tuyến điện.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng Luật này áp dụng đối với tổ chức, cá nhân tham gia quản lý, sử dụng tần số vô tuyến điện tại Việt Nam.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Giải thích từ ngữ Trong Luật này, các từ ngữ dưới đây được hiểu như sau: 1. Tần số vô tuyến điện là tần số của sóng vô tuyến điện. Sóng vô tuyến điện là sóng điện từ có tần số thấp hơn 3000 gigahéc (GHz) truyền lan tự do trong không gian, không có dẫn sóng nhân tạo. 2. Phổ tần số vô tuyến điện là toàn bộ dải tần số vô tuyến điện.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Nguyên tắc xây dựng, phê duyệt quy hoạch tần số vô tuyến điện 1. Tuân thủ quy định của pháp luật Việt Nam, điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên, phù hợp với pháp luật và thông lệ quốc tế. 2. Phù hợp với chiến lược, quy hoạch, kế hoạch phát triển kinh tế - xã hội của đất nước từng thời kỳ; bảo đảm hài hoà nhu cầu sử dụng tần số vô tuyến điện phục vụ phát triển kinh tế - xã hội, quốc phòng, an ninh.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 16,
+            "noi_dung": "Điều 16. Giấy phép sử dụng tần số vô tuyến điện 1. Tổ chức, cá nhân sử dụng tần số vô tuyến điện, thiết bị vô tuyến điện phải có giấy phép sử dụng tần số vô tuyến điện tương ứng, trừ trường hợp quy định tại Điều 27 của Luật này. Giấy phép sử dụng tần số vô tuyến điện bao gồm Giấy phép sử dụng tần số và thiết bị vô tuyến điện, Giấy phép sử dụng băng tần, Giấy phép sử dụng tần số và quỹ đạo vệ tinh.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 23,
+            "noi_dung": "Điều 23. Thu hồi giấy phép sử dụng tần số vô tuyến điện 1. Tổ chức, cá nhân bị thu hồi giấy phép sử dụng tần số vô tuyến điện trong các trường hợp sau đây: a) Sử dụng tần số vô tuyến điện nhằm chống lại Nhà nước Cộng hoà xã hội chủ nghĩa Việt Nam ; làm phương hại đến quốc phòng, an ninh, trật tự, an toàn xã hội;",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 29,
+            "noi_dung": "Điều 29. Quyền và nghĩa vụ của tổ chức được cấp giấy phép sử dụng băng tần 1. Quyết định số lượng, chủng loại thiết bị vô tuyến điện hoạt động trong mạng thông tin vô tuyến điện. 2. Không phải xin giấy phép sử dụng tần số và thiết bị vô tuyến điện cho từng thiết bị vô tuyến điện sử dụng trong mạng thông tin vô tuyến điện. 3. Khiếu nại hành vi vi phạm pháp luật về tần số vô tuyến điện.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 35,
+            "noi_dung": "Điều 35. Trách nhiệm về kiểm tra, kiểm soát tần số vô tuyến điện 1. Bộ Thông tin và Truyền thông tổ chức kiểm tra, kiểm soát tần số vô tuyến điện trong phạm vi cả nước; quy định việc thành lập đoàn kiểm tra, nội dung kiểm tra, thủ tục kiểm tra, trách nhiệm của đối tượng chịu sự kiểm tra. 2. Bộ Quốc phòng, Bộ Công an tổ chức kiểm tra, kiểm soát tần số vô tuyến điện dành riêng cho mục đích quốc phòng, an ninh.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 41,
+            "noi_dung": "Điều 41. Các trường hợp đăng ký, phối hợp quốc tế về tần số vô tuyến điện, quỹ đạo vệ tinh Tổ chức sử dụng tần số vô tuyến điện phải tham gia thực hiện việc đăng ký, phối hợp quốc tế về tần số vô tuyến điện, quỹ đạo vệ tinh trong các trường hợp sau đây: 1. Sử dụng tần số và thiết bị vô tuyến điện có khả năng gây nhiễu có hại cho nghiệp vụ vô tuyến điện của quốc gia khác;",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 48,
+            "noi_dung": "Điều 48. Hiệu lực thi hành 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2010. 2. Các quy định về tần số vô tuyến điện của Pháp lệnh bưu chính, viễn thông số 43/2002/PL-UBTVQH10 hết hiệu lực kể từ ngày Luật này có hiệu lực.",
+            "trang_pdf": 1
+          }
+        ]
+      },
+      "ghi_chu": "Hết hiệu lực một phần: bị Luật 09/2022/QH15 sửa đổi, bổ sung nhiều điều và bãi bỏ khoản 3 Điều 8, khoản 3 Điều 19 từ 01-07-2023; bị Luật Viễn thông 24/2023/QH15 sửa đổi cụm từ tại Điều 18a, 20, 24 từ 01-07-2024; bị Luật Thanh tra 84/2025/QH15 bãi bỏ Điều 7 từ 01-07-2025 (theo VBHN 136/2026/VBHN-LQ-VPQH). Quy định điều kiện hợp chuẩn, hợp quy và giấy phép tần số đối với thiết bị phát, thu-phát sóng vô tuyến điện (Điều 13–15, 27).",
+      "tu_khoa": [
+        "tan-so-vo-tuyen-dien",
+        "thiet-bi-vo-tuyen-dien",
+        "chung-nhan-hop-quy",
+        "cong-bo-hop-quy",
+        "bkhcn"
+      ],
+      "slug": "42-2009-qh12",
+      "van": "a16534babc5d12cd4ecab59506332bffd30d5b213680124661df607f887bc37e",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "09/2022/QH15",
+            "quan_he": "sua_doi",
+            "so_hieu": "42/2009/QH12",
+            "pham_vi": "Sửa đổi, bổ sung một số điều và thuật ngữ của Luật Tần số vô tuyến điện tại các khoản 1–16 và các điểm a–i khoản 17 Điều 1 (hiệu lực chung 01-07-2023; quy định đào tạo, cấp chứng chỉ vô tuyến điện viên hiệu lực 01-07-2024)",
+            "tu_ngay": "2023-07-01",
+            "can_cu": "Điều 1 (khoản 1–16 và các điểm a–i khoản 17), Điều 3 Luật số 09/2022/QH15"
+          },
+          {
+            "tu": "24/2023/QH15",
+            "quan_he": "sua_doi",
+            "so_hieu": "42/2009/QH12",
+            "pham_vi": "Thay cụm từ “giấy phép thiết lập mạng viễn thông” bằng cụm từ “giấy phép cung cấp dịch vụ viễn thông có hạ tầng mạng” tại điểm b khoản 1 Điều 18a, điểm b khoản 3 Điều 20 và điểm a khoản 2 Điều 24 Luật Tần số vô tuyến điện",
+            "tu_ngay": "2024-07-01",
+            "can_cu": "Khoản 1 Điều 71 Luật Viễn thông số 24/2023/QH15"
+          }
+        ],
+        "bi_bai_bo_boi": [
+          {
+            "tu": "09/2022/QH15",
+            "quan_he": "bai_bo",
+            "so_hieu": "42/2009/QH12",
+            "pham_vi": "Bãi bỏ khoản 3 Điều 8 và khoản 3 Điều 19 Luật Tần số vô tuyến điện",
+            "tu_ngay": "2023-07-01",
+            "can_cu": "Điểm k khoản 17 Điều 1 Luật số 09/2022/QH15"
           }
         ]
       }
@@ -134881,6 +136182,13 @@
             "quan_he": "hop_nhat",
             "so_hieu": "50/2005/QH11"
           }
+        ],
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "23/2023/TT-BKHCN",
+            "quan_he": "huong_dan",
+            "so_hieu": "50/2005/QH11"
+          }
         ]
       }
     },
@@ -137843,6 +139151,101 @@
       "toan_van": "chua_co",
       "slug": "5189-tb-tchq-2018",
       "van": "3af0b02229688c1ea10842566de0e00fd1ebc5a0ea62e302707e591b329b11ca",
+      "bac_nguon_cao_nhat": "C",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:519-qd-bkhcn-2025",
+      "so_hieu": "519/QĐ-BKHCN",
+      "so_hieu_khac": [
+        "519/QĐ-BKHCN/2025"
+      ],
+      "loai": "QUYET_DINH",
+      "ten": "Về việc hợp nhất Viện Khoa học Sở hữu trí tuệ và Viện Nghiên cứu sáng chế và Khai thác công nghệ thành Viện Sở hữu trí tuệ quốc gia trực thuộc Bộ Khoa học và Công nghệ",
+      "co_quan": "BKHCN",
+      "ngay_ban_hanh": "2025-04-09",
+      "hieu_luc_tu": "2025-04-09",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "bo-may",
+        "hai-quan/kiem-tra-giam-sat"
+      ],
+      "nguon": [
+        {
+          "url": "https://vipri.gov.vn/Portals/0/519QD-Hop%20nhat%20VIPRI.PDF",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://vipri.gov.vn/tin-tuc/shtt-trong-nuoc/thong-bao-ve-viec-doi-ten-vien-khoa-hoc-so-huu-tri-tue-thanh-vien-so-huu-tri-tue-quoc-gia-46952",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://vipri.gov.vn/giam-dinh/quy-dinh-ve-hoat-dong-giam-dinh",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://thuehaiquan.tapchikinhtetaichinh.vn/truong-hop-khong-trung-cau-giam-dinh-hang-xam-pham-quyen-so-huu-tri-tue-159455.html",
+          "truy_cap": "2026-12-07"
+        }
+      ],
+      "toan_van": [
+        "raw/download/vipri.gov.vn/519-qd-bkhcn-2025.pdf",
+        "raw/ocr/519-qd-bkhcn-2025.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_B",
+        "pham_vi": "Quyết định hành chính tổ chức bộ máy ngày 09-04-2025 (ký: Bộ trưởng Nguyễn Mạnh Hùng, 6 Điều, hiệu lực kể từ ngày ký 09-04-2025): tải bản PDF scan có dấu đỏ từ cổng Viện Sở hữu trí tuệ quốc gia (vipri.gov.vn/Portals/0/519QD-Hop%20nhat%20VIPRI.PDF), đã chạy OCR sạch và đối chiếu mắt ảnh 3 trang. Khớp chính xác QĐ 519/QĐ-BKHCN về chức năng, thẩm quyền giám định SHTT được Công văn 17640/CHQ-GSQL (18-06-2026) viện dẫn (qua trang quy định giám định VIPRI và bài Thuế & Hải quan trên Tạp chí Kinh tế - Tài chính nguồn B; tránh nhầm với QĐ 519/QĐ-BKHCN ngày 23-01-2026 về Viện Thống kê và Đánh giá khoa học). Hiện các cổng bậc A trong sổ nguồn (congbao/vanban.chinhphu.vn, vbpl.vn, mst.gov.vn, ipvietnam.gov.vn) không đăng tải bản PDF của QĐ này.",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-07",
+        "boi": "antigravity@ozvietnam",
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-07",
+          "viec_tiep": "Quyết định hợp nhất tổ chức hành chính của Bộ trưởng BKHCN: đã kiểm tra cổng bậc A (vanban.chinhphu.vn, congbao.chinhphu.vn, vbpl.vn, mst.gov.vn, ipvietnam.gov.vn) nhưng không công bố PDF trên cổng bậc A quy định; bản PDF dấu đỏ hiện chỉ đăng trên vipri.gov.vn (cổng đơn vị sự nghiệp trực thuộc BKHCN) và được đối chiếu qua nguồn bậc B. Giữ NGUON_B cho đến khi cổng bậc A công bố hoặc vipri.gov.vn được bổ sung vào danh mục nguồn."
+        },
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Hợp nhất Viện Khoa học Sở hữu trí tuệ và Viện Nghiên cứu sáng chế và Khai thác công nghệ thành Viện Sở hữu trí tuệ quốc gia trực thuộc Bộ Khoa học và Công nghệ.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Chức năng, nhiệm vụ và quyền hạn Viện Sở hữu trí tuệ quốc gia kế thừa chức năng, nhiệm vụ và quyền hạn của Viện Khoa học Sở hữu trí tuệ tại Quyết định số 1879/QĐ-BKHCN ngày 03/7/2018 của Bộ trưởng Bộ Khoa học và Công nghệ và chức năng, nhiệm vụ, quyền hạn của Viện Nghiên cứu sáng chế và Khai thác công nghệ tại Quyết định số 1872/QĐ-BKHCN ngày 03/7/2018 của Bộ trưởng Bộ Khoa học và Công nghệ, được sửa đổi, bổ sung tại Quyết định số",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Viện Khoa học sở hữu trí tuệ và Viện Nghiên cứu sáng chế và Khai thác công nghệ trực thuộc Bộ Khoa học và Công nghệ chấm dứt hoạt động sau 30 ngày kể từ ngày Quyết định này có hiệu lực thi hành.",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Tổ chức thực hiện 1. Viện Khoa học Sở hữu trí tuệ có trách nhiệm bàn giao nguyên trạng nhân sự, tài chính, tài sản, hồ sơ và tài liệu của Viện Khoa học Sở hữu trí tuệ về Viện Sở hữu trí tuệ quốc gia. 2. Viện Nghiên cứu sáng chế và Khai thác công nghệ có trách nhiệm bàn giao nguyên trạng về nhân sự, tài chính, tài sản, hồ sơ và tài liệu của Viện Nghiên cứu sáng chế và Khai thác công nghệ về Viện Sở hữu trí tuệ quốc gia.",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Quyết định này có hiệu lực thi hành kể từ ngày ký.",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Chánh Văn phòng, Vụ trưởng Vụ Tổ chức cán bộ, Vụ trưởng Vụ Kế hoạch - Tài chính, Viện trưởng Viện Khoa học Sở hữu trí tuệ, Viện trưởng Viện Nghiên cứu sáng chế và Khai thác công nghệ, Viện trưởng Viện Sở hữu trí tuệ quốc gia và Thủ trưởng các cơ quan, đơn vị liên quan chịu trách nhiệm thi hành Quyết định này./.",
+            "trang_pdf": 3
+          }
+        ]
+      },
+      "ghi_chu": "Hợp nhất Viện Khoa học Sở hữu trí tuệ và Viện Nghiên cứu sáng chế và Khai thác công nghệ thành Viện Sở hữu trí tuệ quốc gia (VIPRI) trực thuộc BKHCN, kế thừa chức năng giám định sở hữu công nghiệp (loại trừ nhiệm vụ định giá tài sản trí tuệ, giải mã công nghệ). Không nhầm với QĐ 519/QĐ-BKHCN ngày 23-01-2026 (Viện Thống kê và Đánh giá khoa học trên mst.gov.vn/25320.htm) hay CV 519/BKHCN-CĐSQG ngày 28-01-2026.",
+      "tu_khoa": [
+        "vipri",
+        "vien-so-huu-tri-tue-quoc-gia",
+        "giam-dinh-shtt",
+        "so-huu-cong-nghiep",
+        "sap-nhap-co-quan"
+      ],
+      "slug": "519-qd-bkhcn-2025",
+      "van": "10368cd273edfdc9e5c2cc90806660f32d3fc22edee908d76324d3f8dbd66905",
       "bac_nguon_cao_nhat": "C",
       "quan_he_nguoc": {}
     },
@@ -152874,6 +154277,11 @@
             "tu": "17640/CHQ-GSQL",
             "quan_he": "huong_dan",
             "so_hieu": "65/2023/NĐ-CP"
+          },
+          {
+            "tu": "23/2023/TT-BKHCN",
+            "quan_he": "huong_dan",
+            "so_hieu": "65/2023/NĐ-CP"
           }
         ]
       }
@@ -154213,6 +155621,24 @@
             "so_hieu": "67/2013/NĐ-CP",
             "tu_ngay": "2017-11-01",
             "can_cu": "Điều 1, Điều 2 Nghị định 106/2017/NĐ-CP"
+          },
+          {
+            "tu": "17/2020/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "67/2013/NĐ-CP",
+            "pham_vi": "bổ sung khoản 7 và 8 Điều 4; sửa đổi khoản 2 Điều 12 và khoản 4 Điều 13",
+            "tu_ngay": "2020-03-22",
+            "can_cu": "Điều 18 và Điều 21 khoản 1 NĐ 17/2020/NĐ-CP"
+          }
+        ],
+        "bi_bai_bo_boi": [
+          {
+            "tu": "17/2020/NĐ-CP",
+            "quan_he": "bai_bo",
+            "so_hieu": "67/2013/NĐ-CP",
+            "pham_vi": "khoản 4 Điều 7; khoản 5 Điều 9; khoản 3, 4 và 5 Điều 12; khoản 8 và 9 Điều 13; khoản 4, 5 và 6 Điều 17; khoản 8 và 9 Điều 18; khoản 4 Điều 20; điểm h khoản 1 và điểm h khoản 2 Điều 26",
+            "tu_ngay": "2020-03-22",
+            "can_cu": "Điều 19 và Điều 21 khoản 1 NĐ 17/2020/NĐ-CP"
           }
         ],
         "duoc_huong_dan_boi": [

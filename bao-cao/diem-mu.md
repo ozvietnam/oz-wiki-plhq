@@ -1,21 +1,21 @@
 # Báo cáo điểm mù — 2026-12-08
 
-Tổng 3103 điểm: **11 cao**, 60 vừa, 3032 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3094 điểm: **11 cao**, 49 vừa, 3034 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
 | Nhóm | Mức | Số điểm | Luồng việc |
 |---|---|---|---|
 | Sắp hết hiệu lực (≤60 ngày) | Cao | 11 | `hieu-luc` |
-| Wiki nhắc văn bản chưa đăng ký | Vừa | 43 | `lien-ket-cheo` |
+| Wiki nhắc văn bản chưa đăng ký | Vừa | 32 | `lien-ket-cheo` |
 | Sắp có hiệu lực (≤60 ngày) | Vừa | 15 | `doc-hieu` |
 | THIEU_VBHN | Vừa | 2 | `nap-lam-sach` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
 | TB-TCHQ cá biệt chưa đối chiếu nguồn A | Thấp | 1367 | `tb-tchq` |
 | Mã HS AHTN cũ đã ánh xạ sang biểu thuế EN2022 | Thấp | 201 | `danh-muc-hs` |
 | Văn bản của cơ quan đã sáp nhập | Thấp | 33 | `do-tham` |
-| Hiệu lực chưa đối chiếu nguồn A | Thấp | 23 | `hieu-luc` |
-| Chưa có nguồn chính thống | Thấp | 19 | `truy-vet-nguon` |
+| Hiệu lực chưa đối chiếu nguồn A | Thấp | 24 | `hieu-luc` |
+| Chưa có nguồn chính thống | Thấp | 20 | `truy-vet-nguon` |
 | Biểu thuế Tổng cục còn coi là hiện hành nhưng sổ ghi hết/tạm ngưng — cần văn bản thay | Thấp | 19 | `hieu-luc` |
 | HS_API đã chặn săn — chờ nguồn A / số hiệu đúng (không săn lặp) | Thấp | 3 | `hieu-luc` |
 
@@ -33,7 +33,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **51/2019/NĐ-CP hết hiệu lực ngày 2027-01-05** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 51/2019/NĐ-CP.
 - [ ] **72/2026/NĐ-CP hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 72/2026/NĐ-CP.
 
-## Wiki nhắc văn bản chưa đăng ký (43)
+## Wiki nhắc văn bản chưa đăng ký (32)
 
 - [ ] **Wiki nhắc 97/2007/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan.md).
 - [ ] **Wiki nhắc 18/2009/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan.md).
@@ -47,35 +47,26 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **Wiki nhắc 209/2013/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/146-2017-nd-cp.md).
 - [ ] **Wiki nhắc 218/2013/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/146-2017-nd-cp.md).
 - [ ] **Wiki nhắc 320/2025/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/146-2017-nd-cp.md).
-- [ ] **Wiki nhắc 23/2023/TT-BKHCN nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/17640-chq-gsql-2026.md).
-- [ ] **Wiki nhắc 519/QĐ-BKHCN nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/17640-chq-gsql-2026.md).
 - [ ] **Wiki nhắc 36/2019/TT-BCT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/20-2022-tt-bct.md).
 - [ ] **Wiki nhắc 13/2018/TT-BCT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/23-2024-tt-bct.md).
 - [ ] **Wiki nhắc 78/2014/TT-BTC nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/25-2018-tt-btc.md).
 - [ ] **Wiki nhắc 111/2013/TT-BTC nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/25-2018-tt-btc.md).
-- [ ] **Wiki nhắc 17/2020/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/26-2026-nd-cp.md).
-- [ ] **Wiki nhắc 146/2025/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/26-2026-nd-cp.md, wiki/sources/38-2025-tt-bct.md).
 - [ ] **Wiki nhắc 19/2023/QH15 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/31-2026-tt-bct.md).
 - [ ] **Wiki nhắc 20/2023/QH15 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/31-2026-tt-bct.md).
 - [ ] **Wiki nhắc 55/2024/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/31-2026-tt-bct.md).
 - [ ] **Wiki nhắc 109/2025/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/31-2026-tt-bct.md).
 - [ ] **Wiki nhắc 193/2025/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/31-2026-tt-bct.md).
-- [ ] **Wiki nhắc 24/2023/QH15 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/36-2026-tt-bkhcn.md).
-- [ ] **Wiki nhắc 42/2009/QH12 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/36-2026-tt-bkhcn.md).
-- [ ] **Wiki nhắc 09/2022/QH15 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/36-2026-tt-bkhcn.md).
-- [ ] **Wiki nhắc 15/2026/TT-BCT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/38-2025-tt-bct.md).
-- [ ] **Wiki nhắc 139/2025/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/38-2025-tt-bct.md).
-- [ ] **Wiki nhắc 190/2025/QH15 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/38-2025-tt-bct.md).
 - [ ] **Wiki nhắc 21/2012/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/58-2017-nd-cp.md).
 - [ ] **Wiki nhắc 34/2016/QĐ-TTg nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/58-2017-nd-cp.md).
-- [ ] **Wiki nhắc 116/2017/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/60-2023-nd-cp.md).
 - [ ] **Wiki nhắc 70/2016/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).
 - [ ] **Wiki nhắc 147/2018/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).
 - [ ] **Wiki nhắc 37/2017/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).
 - [ ] **Wiki nhắc 29/2017/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).
 - [ ] **Wiki nhắc 05/2017/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).
 - [ ] **Wiki nhắc 58/2012/TT-BTC nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/72-2014-tt-btc.md).
-- … và 3 điểm khác (xem bao-cao/diem-mu.json)
+- [ ] **Wiki nhắc 1317/QĐ-BTC nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/72-2014-tt-btc.md).
+- [ ] **Wiki nhắc 05/2012/QĐ-TTg nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/72-2014-tt-btc.md).
+- [ ] **Wiki nhắc 17/2012/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/90-2025-nd-cp.md).
 
 ## Sắp có hiệu lực (≤60 ngày) (15)
 
@@ -268,7 +259,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **787/TCHQ-TXNK (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
 - [ ] **969/HQHCM-TXNK (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
 
-## Hiệu lực chưa đối chiếu nguồn A (23)
+## Hiệu lực chưa đối chiếu nguồn A (24)
 
 - [ ] **117/QĐ-CHQ: tình trạng "CON_HIEU_LUC" chưa đối chiếu nguồn A** — Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.
 - [ ] **1237/TCHQ-TXNK: tình trạng "CHUA_XAC_MINH" chưa đối chiếu nguồn A** — Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.
@@ -289,12 +280,13 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **3366/CHQ-GSQL: tình trạng "CON_HIEU_LUC" chưa đối chiếu nguồn A** — Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.
 - [ ] **45/2024/TT-BCT: tình trạng "CON_HIEU_LUC" chưa đối chiếu nguồn A** — Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.
 - [ ] **5133/BCT-HC: tình trạng "CON_HIEU_LUC" chưa đối chiếu nguồn A** — Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.
+- [ ] **519/QĐ-BKHCN: tình trạng "CON_HIEU_LUC" chưa đối chiếu nguồn A** — Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.
 - [ ] **558/GSQL-GQ4: tình trạng "CHUA_XAC_MINH" chưa đối chiếu nguồn A** — Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.
 - [ ] **6266/QĐ-BCA: tình trạng "CHUA_XAC_MINH" chưa đối chiếu nguồn A** — Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.
 - [ ] **760/QĐ-CHQ: tình trạng "CON_HIEU_LUC" chưa đối chiếu nguồn A** — Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.
 - [ ] **9981/QĐ-BCA: tình trạng "CHUA_XAC_MINH" chưa đối chiếu nguồn A** — Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.
 
-## Chưa có nguồn chính thống (19)
+## Chưa có nguồn chính thống (20)
 
 - [ ] **117/QĐ-CHQ: chưa có nguồn chính thống** — Tìm trang văn bản trên congbao.chinhphu.vn / vanban.chinhphu.vn / vbpl.vn, thêm vào nguon, ghi truy_cap.
 - [ ] **1310/TCHQ-TXNK/2018: chưa có nguồn chính thống** — Tìm trang văn bản trên congbao.chinhphu.vn / vanban.chinhphu.vn / vbpl.vn, thêm vào nguon, ghi truy_cap.
@@ -312,6 +304,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **3235/QĐ-BYT: chưa có nguồn chính thống** — Tìm trang văn bản trên congbao.chinhphu.vn / vanban.chinhphu.vn / vbpl.vn, thêm vào nguon, ghi truy_cap.
 - [ ] **3366/CHQ-GSQL: chưa có nguồn chính thống** — Tìm trang văn bản trên congbao.chinhphu.vn / vanban.chinhphu.vn / vbpl.vn, thêm vào nguon, ghi truy_cap.
 - [ ] **5133/BCT-HC: chưa có nguồn chính thống** — Tìm trang văn bản trên congbao.chinhphu.vn / vanban.chinhphu.vn / vbpl.vn, thêm vào nguon, ghi truy_cap.
+- [ ] **519/QĐ-BKHCN: chưa có nguồn chính thống** — Tìm trang văn bản trên congbao.chinhphu.vn / vanban.chinhphu.vn / vbpl.vn, thêm vào nguon, ghi truy_cap.
 - [ ] **558/GSQL-GQ4: chưa có nguồn chính thống** — Tìm trang văn bản trên congbao.chinhphu.vn / vanban.chinhphu.vn / vbpl.vn, thêm vào nguon, ghi truy_cap.
 - [ ] **760/QĐ-CHQ: chưa có nguồn chính thống** — Tìm trang văn bản trên congbao.chinhphu.vn / vanban.chinhphu.vn / vbpl.vn, thêm vào nguon, ghi truy_cap.
 - [ ] **9981/QĐ-BCA: chưa có nguồn chính thống** — Tìm trang văn bản trên congbao.chinhphu.vn / vanban.chinhphu.vn / vbpl.vn, thêm vào nguon, ghi truy_cap.
