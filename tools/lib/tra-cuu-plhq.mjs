@@ -5143,7 +5143,7 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
         const union3Bigram = inCorpBis.length > 0
           ? inCorpBis.filter((t) => covTerm.has(t.term)).reduce((s, t) => s + t.idf, 0) / totBIdf
           : 0;
-        if (union3Idf >= 0.60 && union3Bigram >= 0.22) {
+        if (union3Idf >= 0.60 && union3Bigram >= 0.22 && bestBigramCov >= 0.16) {
           hasMultiDocUnionSupport = true;
         }
       }

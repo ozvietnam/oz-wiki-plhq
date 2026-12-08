@@ -1024,6 +1024,14 @@ function napBanDoNoiDungDieuNguonTuKho(so, root = ROOT) {
       map.set(id, text);
     }
   };
+  for (const d of so?.vanBan || []) {
+    if (!d?._slug || !Array.isArray(d.xac_minh?.dieu_khoan)) continue;
+    for (const c of d.xac_minh.dieu_khoan) {
+      if (Number.isInteger(c?.dieu) && typeof c?.noi_dung === 'string') {
+        ghiNeuDaiHon(idDieuKhoan(d._slug, c.dieu, c.khoan, c.diem), c.noi_dung);
+      }
+    }
+  }
   try {
     const { fullBySlug } = docDieuKhoanDayDu(root);
     for (const [slug, items] of fullBySlug.entries()) {
@@ -1035,14 +1043,6 @@ function napBanDoNoiDungDieuNguonTuKho(so, root = ROOT) {
     }
   } catch {
     // Cho phép chạy trên mock root không có thư mục data/dieu-khoan-day-du
-  }
-  for (const d of so?.vanBan || []) {
-    if (!d?._slug || !Array.isArray(d.xac_minh?.dieu_khoan)) continue;
-    for (const c of d.xac_minh.dieu_khoan) {
-      if (Number.isInteger(c?.dieu) && typeof c?.noi_dung === 'string') {
-        ghiNeuDaiHon(idDieuKhoan(d._slug, c.dieu, c.khoan, c.diem), c.noi_dung);
-      }
-    }
   }
   CACHE_NOI_DUNG_NGUON_THEO_ROOT.set(cacheKey, map);
   return map;
