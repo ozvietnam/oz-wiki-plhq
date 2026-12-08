@@ -27,8 +27,14 @@ export const MAC_DINH_MAX_LEN = 1800;
 const LOSSLESS_MAX_LEN = 65536;
 const MIN_DOAN_DAY_DU_KY_TU = 80;
 
-const RE_KHOAN_SUA_DOI = /^\s*(\d{1,3})\s*[.)]\s+(?=.*?(?:s[uửư][aảe]|b[oổỗd]\s*sung|b[aã]i\s*b[oỏ]|thay\s*th[eế]|[đd]i[eềê]u\s+\d+|kho[aả]n\s+\d+|ph[uụ]\s*l[uụ]c|b[oỏ]\s+c[uụ]m))/iu;
-const RE_KHOAN_DAU_MUC_SUA_DOI = /^\s*(\d{1,3})\s*[.)]\s+(?:(?:kho[aả]n|đi[eể]m|[đd]i[eềê]u|m[uụ]c|ch[uươ]{1,2}ng|ph[uụ]\s*l[uụ]c)(?=$|[\s,.;:])[^\n]{0,140}?(?:đ[uư][oợ]c\s+)?(?:s[uửư][aảe]|b[oổỗd]\s*sung|b[aã]i\s*b[oỏ]|thay\s*th[eế])|(?:s[uửư][aảe]|b[oổỗd]\s*sung|b[aã]i\s*b[oỏ]|thay\s*th[eế]|[đd]ổi\s*tên|b[oỏ]\s+c[uụ]m)(?=$|[\s,.;:]))/iu;
+const RE_KHOAN_SUA_DOI = /^\s*(\d{1,3})\s*[.)]\s+(?=.*?(?:s[uửư][aảe]|b[oốồổỗộd]\s*sung|b[aã]i\s*b[oỏ]|thay\s*th[eế]|thay(?=\s)|[đd]i[eềê]u\s+\d+|kho[aả]n\s+\d+|ph[uụ]\s*l[uụ]c|b[oỏ]\s+c[uụ]m))/iu;
+const RE_DOI_TUONG_SUA_DOI = '(?:(?:các\\s+)?(?:kho[aả]n|đi[eể]m|[đd]i[eềê]u|tên\\s+[đd]i[eềê]u|tên\\s+ch[uươ]{1,2}ng|tên\\s+m[uụ]c|tiêu\\s+[đd][eề]|đo[aạ]n|g[aạ]ch\\s+[đd][aầ]u\\s+d[oò]ng|m[uụ]c|ch[uươ]{1,2}ng|ph[uụ]\\s*l[uụ]c|b[aả]ng|bi[eể]u\\s*m[aẫ]u|m[aẫ]u\\s*s[oố]|danh\\s*m[uụ]c|ch[uú]\\s*gi[aả]i))';
+const RE_HANH_DONG_SUA_DOI = '(?:s[uửư][aảe]|b[oốồổỗộd]\\s*sung|b[aã]i\\s*b[oỏ]|thay\\s*th[eế]|thay(?=$|[\\s,.;:])|[đd][oổ]i\\s*tên|b[oỏ]\\s+c[uụ]m)';
+const RE_KHOAN_DAU_MUC_SUA_DOI = new RegExp(
+  `^\\s*(\\d{1,3})\\s*[.)]\\s+(?:${RE_DOI_TUONG_SUA_DOI}(?=$|[\\s,.;:])[^\\n]{0,160}?(?:đ[uư][oợ]c\\s+)?${RE_HANH_DONG_SUA_DOI}|${RE_HANH_DONG_SUA_DOI}(?=$|[\\s,.;:]))`,
+  'iu',
+);
+const RE_KHOAN_TUAN_TU = /^\s*(\d{1,3})\s*[.)](?:\s+\S|$)/u;
 const RE_KHOAN_SO_CHUNG = /^\s*(\d{1,3})\.\s+\S/u;
 
 export function laVanBanSuaDoiGop(doc) {
@@ -61,39 +67,100 @@ export function trichKhoanSuaDoiTuKhoi(
   const totalTextLen = segs.reduce((s, seg) => s + String(seg.text || '').length, 0);
   if (totalTextLen <= maxLen && segs.length <= 2) return [];
 
+  const flatLines = [];
+  for (const seg of block.segments || []) {
+    const rawLines = String(seg.text || '')
+      .replace(/([”»])(?=\d{1,3}\s*[.)]\s+\p{Lu})/gu, '$1\n')
+      .split('\n');
+    for (const line of rawLines) {
+      flatLines.push({ pageNum: seg.pageNum, trimmed: line.trim() });
+    }
+  }
+
   const subBlocks = [];
   let cur = null;
   const preamble = [];
   let prevKhoan = 0;
   let quoteDepth = 0;
 
-  for (const seg of segs) {
-    const lines = String(seg.text || '').split('\n');
-    for (const line of lines) {
-      const trimmed = line.trim();
-      if (!trimmed) {
-        if (cur) {
-          const last = cur.segments[cur.segments.length - 1];
-          if (last && last.pageNum === seg.pageNum && last.lines[last.lines.length - 1] !== '') {
-            last.lines.push('');
+  const capNhatQuote = (text) => {
+    quoteDepth = capNhatQuoteDepth(quoteDepth, text);
+  };
+
+  const noiDongVaoKhoi = (targetCur, pageNum, textLine) => {
+    let targetSeg = targetCur.segments[targetCur.segments.length - 1];
+    if (!targetSeg || targetSeg.pageNum !== pageNum) {
+      targetSeg = { pageNum, lines: [] };
+      targetCur.segments.push(targetSeg);
+    }
+    targetSeg.lines.push(textLine);
+  };
+
+  for (let i = 0; i < flatLines.length; i += 1) {
+    const { pageNum, trimmed } = flatLines[i];
+    if (!trimmed) {
+      if (cur) {
+        const last = cur.segments[cur.segments.length - 1];
+        if (last && last.pageNum === pageNum && last.lines[last.lines.length - 1] !== '') {
+          last.lines.push('');
+        }
+      }
+      continue;
+    }
+
+    const qdBefore = quoteDepth;
+    let nextNonEmpty = null;
+    for (let j = i + 1; j < flatLines.length; j += 1) {
+      if (flatLines[j].trimmed) {
+        nextNonEmpty = flatLines[j];
+        break;
+      }
+    }
+
+    const startsWithQuote = /^[“"«]/u.test(trimmed);
+    const isDecimalNum = /^\d{1,3}\.\d/.test(trimmed);
+    let mMod = null;
+    if (!startsWithQuote && !isDecimalNum) {
+      mMod = trimmed.match(RE_KHOAN_DAU_MUC_SUA_DOI) || (allowWithoutRelation ? trimmed.match(RE_KHOAN_SUA_DOI) : null);
+      if (!mMod && nextNonEmpty && /^\d{1,3}\s*[.)](?:\s|$)/.test(trimmed)) {
+        const joinedTwoLines = `${trimmed} ${nextNonEmpty.trimmed}`;
+        mMod = joinedTwoLines.match(RE_KHOAN_DAU_MUC_SUA_DOI) || (allowWithoutRelation ? joinedTwoLines.match(RE_KHOAN_SUA_DOI) : null);
+      }
+    }
+    const mGen = !mMod && splitGeneralLongArticle && qdBefore === 0 && !startsWithQuote && !isDecimalNum
+      ? trimmed.match(RE_KHOAN_SO_CHUNG)
+      : null;
+    const m = mMod || mGen;
+
+    if (m) {
+      const kNum = Number(m[1]);
+      if (Number.isInteger(kNum)) {
+        // Nếu các khoản tuần tự vừa tạo trước đó thực ra nằm bên trong trích dẫn bị gãy ngoặc `”`
+        // (khi khoản chuẩn kế tiếp có số <= prevKhoan), gộp ngược các khoản dự đoán đó về khối trước.
+        if (cur && kNum <= prevKhoan && cur.isSequentialFallback) {
+          const allBlocks = [...subBlocks, cur];
+          let keepIdx = allBlocks.length - 1;
+          while (keepIdx > 0 && allBlocks[keepIdx].isSequentialFallback) {
+            keepIdx -= 1;
+          }
+          const anchor = allBlocks[keepIdx];
+          if (anchor && kNum > anchor.khoan && kNum <= anchor.khoan + 8) {
+            for (let idx = keepIdx + 1; idx < allBlocks.length; idx += 1) {
+              for (const s of allBlocks[idx].segments) {
+                for (const l of s.lines) noiDongVaoKhoi(anchor, s.pageNum, l);
+              }
+            }
+            subBlocks.length = keepIdx;
+            cur = anchor;
+            prevKhoan = anchor.khoan;
           }
         }
-        continue;
-      }
 
-      const mMod = trimmed.match(RE_KHOAN_DAU_MUC_SUA_DOI)
-        || (allowWithoutRelation ? trimmed.match(RE_KHOAN_SUA_DOI) : null);
-      const mGen = !mMod && splitGeneralLongArticle && quoteDepth === 0
-        ? trimmed.match(RE_KHOAN_SO_CHUNG)
-        : null;
-      const m = mMod || mGen;
-      if (m) {
-        const kNum = Number(m[1]);
         const maxJump = mGen ? 4 : 8;
         const okSeq = mGen
           ? (prevKhoan === 0 ? kNum === 1 : (kNum > prevKhoan && kNum <= prevKhoan + maxJump))
           : (kNum > prevKhoan && kNum <= prevKhoan + maxJump);
-        if (Number.isInteger(kNum) && okSeq) {
+        if (okSeq) {
           if (cur) subBlocks.push(cur);
           const initSegments = [];
           if (kNum === 1 && preamble.length > 0 && splitGeneralLongArticle) {
@@ -107,50 +174,69 @@ export function trichKhoanSuaDoiTuKhoi(
             }
           }
           const lastCurSeg = initSegments[initSegments.length - 1];
-          if (!lastCurSeg || lastCurSeg.pageNum !== seg.pageNum) {
-            initSegments.push({ pageNum: seg.pageNum, lines: [trimmed] });
+          if (!lastCurSeg || lastCurSeg.pageNum !== pageNum) {
+            initSegments.push({ pageNum, lines: [trimmed] });
           } else {
             lastCurSeg.lines.push(trimmed);
           }
           cur = {
             dieu: block.dieu,
             khoan: kNum,
+            isSequentialFallback: false,
             parent_ref: block.parent_ref || null,
             segments: initSegments,
           };
           prevKhoan = kNum;
-          quoteDepth = capNhatQuoteDepth(quoteDepth, trimmed);
+          quoteDepth = 0;
+          capNhatQuote(trimmed);
           continue;
         }
       }
-
-      if (cur) {
-        let targetSeg = cur.segments[cur.segments.length - 1];
-        if (!targetSeg || targetSeg.pageNum !== seg.pageNum) {
-          targetSeg = { pageNum: seg.pageNum, lines: [] };
-          cur.segments.push(targetSeg);
-        }
-        targetSeg.lines.push(trimmed);
-      } else {
-        preamble.push({ pageNum: seg.pageNum, line: trimmed });
-      }
-      quoteDepth = capNhatQuoteDepth(quoteDepth, trimmed);
     }
+
+    if (!startsWithQuote && !isDecimalNum && prevKhoan > 0 && qdBefore === 0) {
+      const mSeq = trimmed.match(RE_KHOAN_TUAN_TU);
+      const hasBody = mSeq && (/\s+\S/.test(trimmed) || (nextNonEmpty && /^\p{L}/u.test(nextNonEmpty.trimmed)));
+      if (hasBody) {
+        const kNum = Number(mSeq[1]);
+        if (kNum === prevKhoan + 1) {
+          if (cur) subBlocks.push(cur);
+          cur = {
+            dieu: block.dieu,
+            khoan: kNum,
+            isSequentialFallback: true,
+            parent_ref: block.parent_ref || null,
+            segments: [{ pageNum, lines: [trimmed] }],
+          };
+          prevKhoan = kNum;
+          capNhatQuote(trimmed);
+          continue;
+        }
+      }
+    }
+
+    if (cur) {
+      noiDongVaoKhoi(cur, pageNum, trimmed);
+    } else {
+      preamble.push({ pageNum, line: trimmed });
+    }
+    capNhatQuote(trimmed);
   }
   if (cur) subBlocks.push(cur);
   if (subBlocks.length < 2) return [];
 
   const verified = [];
+  const noPage = kind === 'docx' || kind === 'doc';
   for (const sb of subBlocks) {
     const firstSeg = sb.segments[0];
     const lastSeg = sb.segments[sb.segments.length - 1];
     if (!firstSeg || !lastSeg) continue;
     const p0 = firstSeg.pageNum;
     const pEnd = lastSeg.pageNum;
-    const checkPage = kind === 'docx' ? null : p0;
-    const checkEndPage = kind === 'docx' ? null : pEnd;
+    const checkPage = noPage ? null : p0;
+    const checkEndPage = noPage ? null : pEnd;
     const fullSpanText = sb.segments.map((s) => s.lines.join('\n').trim()).filter(Boolean).join('\n\n');
-    const twoPageWin = kind === 'docx'
+    const twoPageWin = noPage
       ? sb.segments
       : sb.segments.filter((s) => s.pageNum >= p0 && s.pageNum <= p0 + 1);
     const candTexts = [fullSpanText];
@@ -169,7 +255,7 @@ export function trichKhoanSuaDoiTuKhoi(
           dieu: sb.dieu,
           khoan: sb.khoan,
           noi_dung: excerpt,
-          ...(kind === 'docx' ? {} : { trang_pdf: p0, trang_dau: p0, trang_cuoi: pEnd }),
+          ...(noPage ? {} : { trang_pdf: p0, trang_dau: p0, trang_cuoi: pEnd }),
           ...(sb.parent_ref ? { parent_ref: sb.parent_ref } : {}),
         };
         break;
@@ -197,16 +283,17 @@ export function duDieuKienTrichDayDu(doc) {
  */
 export function trichKhoiDayDu(block, docData, maxLen = MAC_DINH_MAX_LEN) {
   const { pages, kind } = docData;
+  const noPage = kind === 'docx' || kind === 'doc';
   const firstSeg = block.segments[0];
   const lastSeg = block.segments[block.segments.length - 1];
   if (!firstSeg || !lastSeg) return null;
 
   const p0 = firstSeg.pageNum;
   const pEnd = lastSeg.pageNum;
-  const checkPage = kind === 'docx' ? null : p0;
-  const checkEndPage = kind === 'docx' ? null : pEnd;
+  const checkPage = noPage ? null : p0;
+  const checkEndPage = noPage ? null : pEnd;
   const allSpanText = block.segments.map((s) => s.text).join('\n\n');
-  const inWindow = kind === 'docx'
+  const inWindow = noPage
     ? block.segments
     : block.segments.filter((s) => s.pageNum >= p0 && s.pageNum <= p0 + 1);
 
@@ -226,7 +313,7 @@ export function trichKhoiDayDu(block, docData, maxLen = MAC_DINH_MAX_LEN) {
       return {
         dieu: block.dieu,
         noi_dung: excerpt,
-        ...(kind === 'docx' ? {} : { trang_pdf: p0, trang_dau: p0, trang_cuoi: pEnd }),
+        ...(noPage ? {} : { trang_pdf: p0, trang_dau: p0, trang_cuoi: pEnd }),
         ...(block.parent_ref ? { parent_ref: block.parent_ref } : {}),
       };
     }
@@ -266,6 +353,9 @@ export function trichDieuKhoanDayDuChoVanBan(
     docPdf = null,
     coUnzip = null,
     docDocx = null,
+    coTextutil = null,
+    coAntiword = null,
+    docDoc = null,
   } = {},
 ) {
   const base = { slug: doc._slug, so_hieu: doc.so_hieu || null, file: doc._file };
@@ -295,7 +385,7 @@ export function trichDieuKhoanDayDuChoVanBan(
     : typeof coUnzip === 'boolean'
       ? coUnzip
       : phatHienCongCu('unzip', ['-v']);
-  const readOpts = { coPdftotext: pdfToolReady, docPdf, coUnzip: unzipReady, docDocx };
+  const readOpts = { coPdftotext: pdfToolReady, docPdf, coUnzip: unzipReady, docDocx, coTextutil, coAntiword, docDoc };
   const pdfFiles = candidates.filter((f) => f.ext === '.pdf');
 
   const docFailures = [];
@@ -382,6 +472,9 @@ export function chayTrichDieuKhoanDayDu({
   docPdf = null,
   coUnzip = null,
   docDocx = null,
+  coTextutil = null,
+  coAntiword = null,
+  docDoc = null,
 } = {}) {
   const so = napSo(root);
   const bySlug = new Map(so.vanBan.map((d) => [d._slug, d]));
@@ -422,6 +515,9 @@ export function chayTrichDieuKhoanDayDu({
         docPdf,
         coUnzip: unzipReady,
         docDocx,
+        coTextutil,
+        coAntiword,
+        docDoc,
       }),
     );
   }
