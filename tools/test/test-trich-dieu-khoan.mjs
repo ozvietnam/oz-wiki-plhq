@@ -23,6 +23,7 @@ import {
   catDoanNguyenVan,
   chayTrichDieuKhoan,
   chonLocDieuKhoan,
+  docMotTep,
   layDanhSachToanVan,
   parseArgs,
   phanTichCacKhoiDieu,
@@ -571,6 +572,24 @@ test('phanTichCacKhoiDieu không nuốt Điều N+1 sau như sau: và hỗ trợ
     'Phải bỏ qua Điều 9.29 (<40 ký tự) không làm bẩn Điều 8, bỏ qua Điều 6.2 không tuần tự, và giữ Điều 10, 11.31',
   );
   assert.ok(!vbhnBlocks[0].segments[0].text.includes('Điều 9.29'), 'Điều 9.29 không được dính vào cuối Điều 8');
+});
+
+test('docMotTep loại bỏ khối metadata vietlaw và INCLUDEPICTURE ở tệp .doc/.txt', () => {
+  const sampleDoc = [
+    'Điều 3. Luật này có hiệu lực thi hành từ ngày 01 tháng 6 năm 2006.',
+    'Tên văn bản : Luật sửa đổi, bổ sung một số điều của Luật Khiếu nại, tố cáo',
+    'Loại văn bản : Luật',
+    'Số hiệu : 58/2005/QH11',
+    'INCLUDEPICTURE "http://vietlaw.gov.vn/LAWNET/images/delete.gif" \\* MERGEFORMATINET',
+  ].join('\n');
+  const outDoc = docMotTep(
+    { ext: '.doc', abs: '/tmp/fake-58-2005.doc', rel: 'raw/fake-58-2005.doc', isOcrTxt: false },
+    { docDoc: () => sampleDoc },
+  );
+  assert.equal(outDoc.ok, true);
+  assert.ok(outDoc.raw.includes('Điều 3. Luật này có hiệu lực'));
+  assert.ok(!outDoc.raw.includes('INCLUDEPICTURE'), 'Không được còn INCLUDEPICTURE trong .doc');
+  assert.ok(!outDoc.raw.includes('Tên văn bản :'), 'Không được còn metadata vietlaw trong .doc');
 });
 
 console.log(`\nHoàn tất: ${passed}/${total} bài kiểm thử tools/trich-dieu-khoan.mjs PASS.`);

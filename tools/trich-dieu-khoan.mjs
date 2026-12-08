@@ -135,9 +135,15 @@ function tachDongAoChoVanBanMotDong(raw) {
     .replace(/([.;!?:"”»)]|\.\s*\d{1,3}|\p{Lu}{2,})\s+([ĐÐ]iều\s+\d+[a-zđ]?(?:\s*[.:–-]|\b))/gu, '$1\n$2');
 }
 
+function lamSachRacVanBanWeb(raw) {
+  return String(raw ?? '')
+    .replace(/\r?\n[ \t]*Tên văn bản\s*:[\s\S]*?\bLoại văn bản\s*:[\s\S]*?(?:INCLUDEPICTURE\b[^\n]*|\s*$)/g, '')
+    .replace(/[ \t]*INCLUDEPICTURE\s+"[^"]*"(?:\s*\\\*[^\n]*)?/g, '');
+}
+
 export function docMotTep(fileInfo, { coPdftotext, docPdf, coUnzip, docDocx, coTextutil = null, coAntiword = null, docDoc = null } = {}) {
   if (fileInfo.ext === '.txt' || fileInfo.ext === '.md') {
-    let raw = readFileSync(fileInfo.abs, 'utf8');
+    let raw = lamSachRacVanBanWeb(readFileSync(fileInfo.abs, 'utf8'));
     let pages = tachTrang(raw);
     if (!fileInfo.isOcrTxt && pages.length === 1 && raw.length > 2000 && raw.split(/\r?\n/).length < 15) {
       raw = tachDongAoChoVanBanMotDong(raw);
@@ -245,7 +251,7 @@ except Exception as e:
     if (!success) {
       return { ok: false, code: 'THIEU_CONG_CU_DOC', err: `thiếu textutil/antiword để đọc ${fileInfo.rel}` };
     }
-    const text = rawDoc.replace(/[\u2028\u2029]/g, '\n').replace(/\u00a0/g, ' ');
+    const text = lamSachRacVanBanWeb(rawDoc.replace(/[\u2028\u2029]/g, '\n').replace(/\u00a0/g, ' '));
     return { ok: true, kind: 'doc', fileInfo, raw: text, pages: [text] };
   }
   return { ok: false, code: 'DINH_DANG_CHUA_HO_TRO', err: `định dạng ${fileInfo.ext || fileInfo.rel} chưa hỗ trợ` };
