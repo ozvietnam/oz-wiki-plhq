@@ -199,6 +199,21 @@ export function TAO_DANH_SACH_CONG_CU() {
             pattern: '^\\d{4}-\\d{2}-\\d{2}$',
             description: 'Ngày đối chiếu hiệu lực YYYY-MM-DD (ví dụ ngày đăng ký tờ khai) để phân hạng văn bản theo hiệu lực tại ngày đó.',
           },
+          chu_the: {
+            type: 'string',
+            enum: [
+              'DOANH_NGHIEP',
+              'DN_XNK_THUONG_MAI',
+              'DN_GIA_CONG_SXXK_DNCX',
+              'DN_UU_TIEN_AEO',
+              'DAI_LY_HAI_QUAN',
+              'DN_KHO_BAI_CANG_VAN_TAI',
+              'HO_KINH_DOANH',
+              'CA_NHAN',
+              'PHAP_NHAN_THUONG_MAI_HS',
+            ],
+            description: 'Chủ thể tuân thủ cần kiểm tác động (mặc định DOANH_NGHIEP để lọc bỏ điều khoản cá nhân và quy đổi hệ số phạt + 2 trụ Túi tiền / Danh dự).',
+          },
           limit: {
             type: 'integer',
             minimum: 1,
@@ -541,6 +556,44 @@ function dinhDangHoiPhapLuat(res) {
     }
   }
 
+  const n1Td = res?.goi_bang_chung_quyet_dinh?.ngan_1_ket_luan_hanh_dong;
+  const chuTheAp = n1Td?.chu_the_ap_dung;
+  const tacDongDn = n1Td?.tac_dong_doanh_nghiep;
+  if (tacDongDn && ((tacDongDn.tru_tui_tien?.length || 0) > 0 || (tacDongDn.tru_danh_du_sinh_mang?.length || 0) > 0)) {
+    lines.push('', `### Tác động Tuân thủ (Áp dụng cho: ${chuTheAp?.chu_the || 'DOANH_NGHIEP'}) — Túi tiền & Danh dự`);
+    for (const item of tacDongDn.tru_tui_tien || []) {
+      const phatTxt = item.phat_vnd
+        ? `phạt ${item.phat_vnd[0].toLocaleString('vi-VN')}–${item.phat_vnd[1].toLocaleString('vi-VN')}đ (x${item.he_so})`
+        : (item.phat_phan_tram?.length ? `phạt ${item.phat_phan_tram.join('/')}%` : '');
+      lines.push(`- [Túi tiền] ${item.so_hieu || '?'} Đ${item.dieu ?? '?'}: ${item.nhan?.join('; ') || ''}${phatTxt ? ` — ${phatTxt}` : ''} (${item.unit_eid || ''})`);
+    }
+    for (const item of tacDongDn.tru_danh_du_sinh_mang || []) {
+      lines.push(`- [Danh dự · mức ${item.muc_nghiem_trong || 2}] ${item.so_hieu || '?'} Đ${item.dieu ?? '?'}: ${item.nhan?.join('; ') || ''} (${item.unit_eid || ''})`);
+    }
+  }
+
+  const ngan3 = Array.isArray(res?.goi_bang_chung_quyet_dinh?.ngan_3_ngoai_le_va_cua_khac_phuc)
+    ? res.goi_bang_chung_quyet_dinh.ngan_3_ngoai_le_va_cua_khac_phuc
+    : [];
+  if (ngan3.length) {
+    lines.push('', '### Ngoại lệ, ngưỡng miễn & cửa khắc phục (`Ngăn 3`)');
+    for (const m of ngan3) {
+      lines.push(`- [${m.quan_he || m.loai_menh_de}] ${m.unit_eid || m.norm_id}: ${m.trich_yeu || ''}`);
+    }
+  }
+
+  const phaHe = Array.isArray(res?.goi_bang_chung_quyet_dinh?.ngan_4_pha_he_va_canh_bao?.pha_he_thay_the)
+    ? res.goi_bang_chung_quyet_dinh.ngan_4_pha_he_va_canh_bao.pha_he_thay_the
+    : [];
+  if (phaHe.length) {
+    lines.push('', '### Phả hệ thay thế lịch sử (`Ngăn 4`)');
+    for (const ph of phaHe) {
+      lines.push(
+        `- ${ph.so_hieu} [${ph.tinh_trang || 'HET_HIEU_LUC'}${ph.het_hieu_luc_tu ? `, hết từ ${ph.het_hieu_luc_tu}` : ''}]${ph.bi_thay_the_boi?.length ? ` -> thay bằng: ${ph.bi_thay_the_boi.join(', ')}` : ''}`,
+      );
+    }
+  }
+
   if (!ketQua.length && !dieuKhoanA.length && !dieuKhoanNhap.length && !sapCoHieuLuc.length) {
     lines.push('', 'Không tìm thấy nội dung phù hợp trong kho wiki và điều khoản nguồn A.');
   }
@@ -869,13 +922,17 @@ export function taoMayChuMcp({ store: initialStore, distDir, root } = {}) {
         if (!tn.hopLe) return taoLoiCongCu(name, tn.loi);
         const lim = chuanSoNguyenDuong(args.limit, 'limit');
         if (!lim.hopLe) return taoLoiCongCu(name, lim.loi);
+        if (args.chu_the !== undefined && typeof args.chu_the !== 'string') {
+          return taoLoiCongCu(name, 'Tham số "chu_the" phải là chuỗi.');
+        }
         const opts = {
           ...(laChuoiKhongRong(args.nhanh) ? { nhanh: args.nhanh.trim() } : {}),
+          ...(laChuoiKhongRong(args.chu_the) ? { chu_the: args.chu_the.trim() } : {}),
           ...(tn.giaTri ? { tai_ngay: tn.giaTri } : {}),
           ...(lim.giaTri !== undefined ? { limit: lim.giaTri } : {}),
         };
         const res = hoiPhapLuat(store, args.cau_hoi.trim(), opts);
-        return taoPhanHoiCongCu(dinhDangHoiPhapLuat(res), res);
+        return taoPhanHoiCongCu(dinhDangHoiPhapLuat(res), res, Boolean(res?.loi));
       }
 
       case 'plhq_tra_cas': {

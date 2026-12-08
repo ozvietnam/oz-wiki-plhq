@@ -1,0 +1,329 @@
+// Kiểm thử tích hợp (D1..D5) — Cây quy phạm xuyên trang, Đồ thị mệnh đề `do-thi-plhq@2`, Tường lửa miền, và Gói MCP <= 8 KB.
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { tmpdir } from 'node:os';
+import { napSo, ROOT } from '../lib/registry.mjs';
+import { dungDieuKhoan } from '../lib/dieu-khoan-dist.mjs';
+import { CHUAN_THUC_THE_PLHQ, CHU_THE_TUAN_THU_PLHQ, dungThucThePlhq, kiemTraThucThePlhq } from '../lib/thuc-the-plhq.mjs';
+import { dungDoThiPlhq, kiemTraDoThiPlhq } from '../lib/do-thi-plhq.mjs';
+import { tinhVanTay } from '../lib/van-tay.mjs';
+import {
+  ACTOR_MASK,
+  IMPACT_FLAGS,
+  kiemChungTrichXuatTacDong,
+  quetQuyTacHeSoChuTheVanBan,
+  taoBoChiMucDoThiQuyPham,
+  tinhMucPhatTheoChuThe,
+  xacDinhPhamViApDungVanBan,
+  PHAM_VI_AP_DUNG,
+} from '../lib/adapters/norm-graph-sqlite-adapter.mjs';
+import { taoKhoTraCuu, hoiPhapLuat } from '../lib/tra-cuu-plhq.mjs';
+import { CHUAN_NGU_MO_V2, kiemTraTrangConceptDirty } from '../lib/ngu-mo-plhq.mjs';
+import { chayKiemTacDongDoanhNghiep } from '../kiem-tac-dong-doanh-nghiep.mjs';
+
+let pass = 0;
+let fail = 0;
+function check(name, cond, detail = '') {
+  if (cond) {
+    pass += 1;
+    console.log(`PASS ${name}`);
+  } else {
+    fail += 1;
+    console.error(`FAIL ${name}${detail ? ` — ${detail}` : ''}`);
+  }
+}
+
+// 1. (D1) 169-2026-nd-cp.dieu.jsonl xuyên trang: đủ 8/8 Khoản của Điều 10, có trang_dau, trang_cuoi, parent_eid
+const raw169 = readFileSync(join(ROOT, 'data/dieu-khoan-day-du/169-2026-nd-cp.dieu.jsonl'), 'utf8')
+  .trim()
+  .split('\n')
+  .map((l) => JSON.parse(l));
+const d10 = raw169.filter((x) => x.dieu === 10);
+const d10KhoanSet = new Set(d10.map((x) => x.khoan));
+const d10K2 = d10.find((x) => x.khoan === 2);
+const d10K3 = d10.find((x) => x.khoan === 3);
+const d10K6 = d10.find((x) => x.khoan === 6);
+check(
+  '(D1) 169-2026-nd-cp.dieu.jsonl có đủ 8/8 Khoản Điều 10, xuyên trang & đủ 10% / 20% / 500.000 / 2.000.000',
+  d10.length === 8
+    && [1, 2, 3, 4, 5, 6, 7, 8].every((k) => d10KhoanSet.has(k))
+    && Number.isInteger(d10K2?.trang_dau)
+    && Number.isInteger(d10K2?.trang_cuoi)
+    && typeof d10K2?.parent_eid === 'string'
+    && /Phạt 10%/u.test(d10K2?.noi_dung || '')
+    && /Phạt 20%/u.test(d10K3?.noi_dung || '')
+    && /500\.000\s*đồng/u.test(d10K6?.noi_dung || '')
+    && /2\.000\.000\s*đồng/u.test(d10K6?.noi_dung || ''),
+  JSON.stringify({ len: d10.length, khoans: [...d10KhoanSet] }),
+);
+
+// 2. (D2) node:sqlite 4 bảng + CSR TypedArray (0 BigInt) + phân định miền 125/2020 vs 108/2025 vs 169/2026 + 0 JSON mới trong dist
+const so = napSo(ROOT);
+const dk = dungDieuKhoan(so, ROOT, '2026-12-08');
+const ng = taoBoChiMucDoThiQuyPham();
+ng.napTuKho({ so, dieuKhoanDist: dk });
+const stats = ng.thongKe();
+const csr = ng.bienDichCsrQuyPham();
+const manifestFiles = Object.keys(JSON.parse(readFileSync(join(ROOT, 'dist/manifest.json'), 'utf8')).tep || {});
+const doc125 = so.theoKhoa.get('125/2020/ND-CP')?.[0];
+const doc108 = so.theoKhoa.get('108/2025/QH15')?.[0];
+const doc169 = so.theoKhoa.get('169/2026/ND-CP')?.[0];
+
+check(
+  '(D2) do-thi-plhq@2 SQLite + CSR TypedArray (0 BigInt), phân định miền chính xác và 0 JSON mới trong dist/',
+  stats.so_units > 1000
+    && stats.so_norms > 50
+    && stats.so_edges > 50
+    && csr.rowPtr instanceof Int32Array
+    && csr.colIdx instanceof Int32Array
+    && csr.weights instanceof Float64Array
+    && csr.domainMask instanceof Uint8Array
+    && csr.edgeTypes instanceof Uint8Array
+    && xacDinhPhamViApDungVanBan(doc125) === PHAM_VI_AP_DUNG.THUE_NOI_DIA_HOA_DON
+    && xacDinhPhamViApDungVanBan(doc108) !== PHAM_VI_AP_DUNG.THUE_NOI_DIA_HOA_DON
+    && xacDinhPhamViApDungVanBan(doc169) === PHAM_VI_AP_DUNG.HAI_QUAN_XNK
+    && !manifestFiles.some((f) => f.includes('norm-graph')),
+  JSON.stringify(stats),
+);
+ng.close();
+
+// 3. (D3 + D4) Nạp kho in-memory mới nhất (bao gồm concept page mới + 169-2026 Điều 10) & đo câu hỏi CEO
+const store = await taoKhoTraCuu({ root: ROOT, distDir: join(tmpdir(), `plhq-nonexistent-${Date.now()}`) });
+const qCeo = 'khai sai hàng hóa khi khai báo hải quan hàng nhập khẩu bị phạt bao nhiêu tiền? liệt kê theo các năm trong vòng 20 năm gần đây';
+
+const resNow = hoiPhapLuat(store, qCeo);
+const packNow = resNow.goi_bang_chung_quyet_dinh;
+const jsonNow = JSON.stringify(packNow);
+const bytesNow = Buffer.byteLength(jsonNow, 'utf8');
+
+check(
+  '(D3a) Câu hỏi CEO hiện hành: 169/2026/NĐ-CP chủ đạo, 0 chunk 128/2020 trong ket_qua, 0 rò rỉ 125/2020, đủ phả hệ 128/2020',
+  resNow.van_ban_lien_quan[0]?.so_hieu === '169/2026/NĐ-CP'
+    && ['xu-phat-khai-sai-va-khai-bo-sung-hai-quan', '169-2026-nd-cp'].includes(resNow.ket_qua[0]?.slug)
+    && resNow.ket_qua.every((k) => k.slug !== '128-2020-nd-cp')
+    && !resNow.van_ban_lien_quan.some((v) => v.so_hieu === '125/2020/NĐ-CP')
+    && !resNow.dieu_khoan_nguon_a.some((d) => d.so_hieu === '125/2020/NĐ-CP')
+    && (resNow.mien_bi_chan || []).includes('125/2020/NĐ-CP')
+    && (resNow.pha_he_lich_su || []).some((p) => p.so_hieu === '128/2020/NĐ-CP'),
+  JSON.stringify({
+    top_vb: resNow.van_ban_lien_quan.slice(0, 3).map((v) => v.so_hieu),
+    top_wiki: resNow.ket_qua.slice(0, 2).map((k) => k.slug),
+    pha_he: resNow.pha_he_lich_su,
+  }),
+);
+
+const resHist = hoiPhapLuat(store, qCeo, { tai_ngay: '2025-05-01' });
+check(
+  '(D3b) Truy vấn ngược thời gian tai_ngay=2025-05-01 trả 128/2020/NĐ-CP đang CON_HIEU_LUC',
+  resHist.van_ban_lien_quan.some((v) => v.so_hieu === '128/2020/NĐ-CP' && v.tinh_trang_tai_ngay === 'CON_HIEU_LUC')
+    && !resHist.van_ban_lien_quan.some((v) => v.so_hieu === '169/2026/NĐ-CP' && v.tinh_trang_tai_ngay === 'CON_HIEU_LUC'),
+  JSON.stringify(resHist.van_ban_lien_quan.slice(0, 5).map((v) => `${v.so_hieu}:${v.tinh_trang_tai_ngay}`)),
+);
+
+const ngan2Text = (packNow?.ngan_2_bang_chung_nguyen_van_nguon_a || []).map((x) => x.noi_dung).join('\n');
+const ngan3Ids = (packNow?.ngan_3_ngoai_le_va_cua_khac_phuc || []).map((x) => x.unit_eid || x.norm_id);
+check(
+  '(D4) goi_bang_chung_quyet_dinh đủ 4 ngăn, Ngăn 2 có 10% & 20%, Ngăn 3 có 500k/2tr (Đ10 K6) + khai bổ sung (Đ9 K6), UTF-8 <= 8192 bytes',
+  packNow?.schema === 'mcp-decision-pack-v2'
+    && packNow?.ngan_sach_byte_toi_da === 8192
+    && packNow?.so_byte_utf8 === bytesNow
+    && bytesNow <= 8192
+    && /10%/u.test(ngan2Text)
+    && /20%/u.test(ngan2Text)
+    && ngan3Ids.some((id) => String(id).includes(':d:10:k:6'))
+    && ngan3Ids.some((id) => String(id).includes(':d:9:k:6')),
+  JSON.stringify({ bytesNow, ngan3Ids, has10: /10%/.test(ngan2Text), has20: /20%/.test(ngan2Text) }),
+);
+
+// 4. (D5) dep_units SHA-256 dirty-check trên wiki/concepts
+const dirtyClean = kiemTraTrangConceptDirty(ROOT, dk, so);
+const tmpDirtyRoot = join(tmpdir(), `plhq-dirty-test-${Date.now()}`);
+mkdirSync(join(tmpDirtyRoot, 'wiki', 'concepts'), { recursive: true });
+const flippedSha = d10K2.sha256_pdf === '0'.repeat(64) ? '1'.repeat(64) : '0'.repeat(64);
+writeFileSync(
+  join(tmpDirtyRoot, 'wiki', 'concepts', 'mau-dirty.md'),
+  `---\nid: mau-dirty\ntitle: Test Dirty\ntype: concept\ndep_units:\n  - unit_eid: vb:169-2026-nd-cp:d:10:k:2\n    sha256: ${flippedSha}\n---\n`,
+  'utf8',
+);
+let dirtyFlipped;
+try {
+  dirtyFlipped = kiemTraTrangConceptDirty(tmpDirtyRoot, dk, so);
+} finally {
+  rmSync(tmpDirtyRoot, { recursive: true, force: true });
+}
+check(
+  '(D5) kiemTraTrangConceptDirty = 0 trên kho thật và bật dirty = 1 khi SHA-256 dep_unit lệch',
+  dirtyClean.chuan === CHUAN_NGU_MO_V2
+    && dirtyClean.tong_trang_co_dep_units >= 1
+    && dirtyClean.tong_diem_neo_dep_units >= 10
+    && dirtyClean.so_trang_dirty === 0
+    && dirtyFlipped.so_trang_dirty === 1
+    && dirtyFlipped.trang_dirty[0]?.chi_tiet[0]?.ly_do === 'LECH_SHA256_DEP_UNIT',
+  JSON.stringify({ dirtyClean, dirtyFlipped }),
+);
+
+// 5. (D6) V2.1 — Thực thể DOANH_NGHIEP (CHU_THE_TUAN_THU) trong thuc-the.json & AP_DUNG_CHO + NGUONG_HINH_SU_CUA trong do-thi-plhq.json
+const thucTheFull = dungThucThePlhq(so, ROOT, '2026-12-08', { dieuKhoanDist: dk });
+const ktThucTheFull = kiemTraThucThePlhq(so, ROOT, thucTheFull);
+const doThiFull = dungDoThiPlhq(so, ROOT, '2026-12-08', { dieuKhoan: dk });
+const ktDoThiFull = kiemTraDoThiPlhq(so, doThiFull);
+const coD11ApDungDn = doThiFull.canh.some(
+  (e) => e.loai_canh === 'AP_DUNG_CHO' && e.tu.startsWith('vb:169-2026-nd-cp:d:11') && e.den.startsWith('ct_dn:'),
+);
+check(
+  '(D6) 8 chủ thể tuân thủ DOANH_NGHIEP/HKD/CN/PNTM đạt 0 lỗi luatdo, nối AP_DUNG_CHO & NGUONG_HINH_SU_CUA (chặn Điều 11 khỏi DN)',
+  CHU_THE_TUAN_THU_PLHQ.length === 8
+    && thucTheFull.chu_the_tuan_thu?.length === 8
+    && ktThucTheFull.length === 0
+    && ktDoThiFull.hopLe
+    && doThiFull.thong_ke.dinh_theo_loai.CHU_THE_TUAN_THU === 8
+    && (doThiFull.thong_ke.canh_theo_loai.AP_DUNG_CHO || 0) >= 100
+    && (doThiFull.thong_ke.canh_theo_loai.NGUONG_HINH_SU_CUA || 0) >= 3
+    && !coD11ApDungDn,
+  JSON.stringify({
+    chuan: CHUAN_THUC_THE_PLHQ,
+    chuTheLen: thucTheFull.chu_the_tuan_thu?.length,
+    ktThucTheLen: ktThucTheFull.length,
+    apDungCho: doThiFull.thong_ke.canh_theo_loai.AP_DUNG_CHO,
+    hinhSu: doThiFull.thong_ke.canh_theo_loai.NGUONG_HINH_SU_CUA,
+    coD11ApDungDn,
+  }),
+);
+
+// 6. (D7) V2.1 — Kiểm chứng 3 bẫy hệ số phạt (169/2026, 119/2017, 45/2022, 98/2020) & khóa cụt 1.800 ký tự
+const ngV21 = taoBoChiMucDoThiQuyPham();
+ngV21.napTuKho({ so, dieuKhoanDist: dk });
+const csrV21 = ngV21.bienDichCsrQuyPham();
+const r169 = ngV21.layQuyTacHeSoVanBan('169-2026-nd-cp');
+const r119 = ngV21.layQuyTacHeSoVanBan('119-2017-nd-cp');
+const r45 = ngV21.layQuyTacHeSoVanBan('45-2022-nd-cp');
+const r98 = ngV21.layQuyTacHeSoVanBan('98-2020-nd-cp');
+const r02Vbhn = ngV21.layQuyTacHeSoVanBan('02-vbhn-bnnptnt-2022');
+const r158 = ngV21.layQuyTacHeSoVanBan('158-2013-nd-cp');
+const prof98Dn = ngV21.layHoSoTacDongDoanhNghiepTheoVanBan('98-2020-nd-cp', { chuThe: 'DOANH_NGHIEP', limit: 20, preferDieus: [10, 68, 70] });
+const d68_98 = prof98Dn.tru_tui_tien.find((x) => x.dieu === 68);
+const d70_98 = prof98Dn.tru_tui_tien.find((x) => x.dieu === 70);
+const d10_98 = prof98Dn.tru_tui_tien.find((x) => x.dieu === 10);
+const prof02Dn = ngV21.layHoSoTacDongDoanhNghiepTheoVanBan('02-vbhn-bnnptnt-2022', { chuThe: 'DOANH_NGHIEP', limit: 20, preferDieus: [22, 24, 33] });
+const d22_02 = prof02Dn.tru_tui_tien.find((x) => x.dieu === 22);
+const d33_02 = prof02Dn.tru_tui_tien.find((x) => x.dieu === 33);
+const prof169Cn = ngV21.layHoSoTacDongDoanhNghiepTheoVanBan('169-2026-nd-cp', { chuThe: 'CA_NHAN', limit: 10, preferDieus: [10] });
+const d10K2_Cn = prof169Cn.tru_tui_tien.find((x) => x.dieu === 10 && x.khoan === 2);
+
+const calc45Org = tinhMucPhatTheoChuThe({
+  actor_mask: ACTOR_MASK.ALL_DOANH_NGHIEP | ACTOR_MASK.CA_NHAN,
+  tui_tien_json: JSON.stringify({ min_raw: 1000000, max_raw: 2000000 }),
+  hanh_vi_dieu_kien_json: JSON.stringify({ dieu: 10 }),
+}, r45, 'DOANH_NGHIEP');
+const calc169D11 = tinhMucPhatTheoChuThe({
+  actor_mask: ACTOR_MASK.CA_NHAN,
+  tui_tien_json: JSON.stringify({ min_raw: 2000000, max_raw: 5000000 }),
+  hanh_vi_dieu_kien_json: JSON.stringify({ dieu: 11 }),
+}, r169, 'DOANH_NGHIEP');
+const truncRule = quetQuyTacHeSoChuTheVanBan('mock-trunc', [{
+  dieu: 4,
+  noi_dung: `${'Điều 4. Quy định mức phạt tiền '.padEnd(1550, 'x')} 4. Mức phạt tiền:`,
+}]);
+const lockTrunc = tinhMucPhatTheoChuThe({
+  actor_mask: ACTOR_MASK.ALL_DOANH_NGHIEP,
+  tui_tien_json: JSON.stringify({ min_raw: 1000000, max_raw: 2000000 }),
+  hanh_vi_dieu_kien_json: JSON.stringify({ dieu: 6 }),
+}, truncRule, 'DOANH_NGHIEP');
+
+check(
+  '(D7) CSR có actorMask (Uint8Array) + impactFlags (Uint16Array), đúng hệ số & ngoại lệ 169/2026, 119/2017, 45/2022, 98/2020 (Đ68/Đ70=1x, Đ10 đa khung), 02-VBHN (Đ22/Đ33=1x), 158/2013 & khóa cụt 1.800',
+  csrV21.actorMask instanceof Uint8Array
+    && csrV21.impactFlags instanceof Uint16Array
+    && r169?.org_multiplier === 1 && r169?.ho_kd_multiplier === 0.5
+    && r119?.org_multiplier === 1 && r119?.indiv_multiplier === 0.5
+    && r45?.org_multiplier === 2
+    && r98?.org_multiplier === 2
+    && (r98?.exceptions?.shared_dieu || []).includes(68)
+    && (r98?.exceptions?.shared_dieu || []).includes(70)
+    && d68_98?.muc_phat_quy_doi?.he_so_ap_dung === 1 && d68_98?.muc_phat_quy_doi?.min_vnd === 10000000
+    && d70_98?.muc_phat_quy_doi?.he_so_ap_dung === 1 && d70_98?.muc_phat_quy_doi?.min_vnd === 10000000
+    && (d10_98?.muc_phat_quy_doi?.max_vnd || 0) >= 60000000
+    && (r02Vbhn?.exceptions?.shared_dieu || []).includes(22)
+    && (r02Vbhn?.exceptions?.shared_dieu || []).includes(33)
+    && (r02Vbhn?.exceptions?.shared_clauses || []).includes('24:3')
+    && d22_02?.muc_phat_quy_doi?.he_so_ap_dung === 1
+    && d33_02?.muc_phat_quy_doi?.he_so_ap_dung === 1
+    && (r158?.exceptions?.shared_dieu || []).includes(57)
+    && (r158?.exceptions?.shared_dieu || []).includes(58)
+    && d10K2_Cn?.muc_phat_quy_doi?.he_so_ap_dung === 1
+    && calc45Org.min_vnd === 2000000 && calc45Org.max_vnd === 4000000 && calc45Org.mac_dinh_khong_tinh_tiet_vnd === 3000000
+    && calc169D11.apDung === false
+    && truncRule?.status === 'UNVERIFIED_TRUNCATED_1800'
+    && lockTrunc.trang_thai === 'UNVERIFIED_TRUNCATED_1800' && lockTrunc.min_vnd === undefined,
+  JSON.stringify({ r98, d68: d68_98?.muc_phat_quy_doi, d70: d70_98?.muc_phat_quy_doi, d10: d10_98?.muc_phat_quy_doi, r02: r02Vbhn?.exceptions, r158: r158?.exceptions }),
+);
+
+// 7. (D8) V2.1 — Kiểm 2 trụ Túi tiền (TT_01..06) & Danh dự (DD_01..05) toàn kho + chống ảo giác
+const repoImpact = ngV21.thongKeTacDongToanKho();
+const prof169 = ngV21.layHoSoTacDongDoanhNghiepTheoVanBan('169-2026-nd-cp', { chuThe: 'DOANH_NGHIEP', limit: 20 });
+const prof81 = ngV21.layHoSoTacDongDoanhNghiepTheoVanBan('81-2019-tt-btc', { chuThe: 'DOANH_NGHIEP', limit: 10 });
+const prof108 = ngV21.layHoSoTacDongDoanhNghiepTheoVanBan('108-2025-qh15', { chuThe: 'DOANH_NGHIEP', limit: 10 });
+const prof100 = ngV21.layHoSoTacDongDoanhNghiepTheoVanBan('100-2015-qh13', { chuThe: 'DOANH_NGHIEP', limit: 10 });
+const unitSample = ngV21.db.prepare('SELECT unit_eid, verbatim_nfc, van_sha256 FROM legal_units WHERE unit_eid = ?').get('vb:169-2026-nd-cp:d:10:k:2');
+const gateOk = kiemChungTrichXuatTacDong({ exact_quote: 'Phạt 10% tính trên số tiền thuế khai thiếu', claimed_numbers: [10] }, unitSample, r169);
+const gateBadQuote = kiemChungTrichXuatTacDong({ exact_quote: 'Phạt 15% tự bịa', claimed_numbers: [15] }, unitSample, r169);
+const gateBadNum = kiemChungTrichXuatTacDong({ exact_quote: 'Phạt 10% tính trên số tiền thuế khai thiếu', claimed_numbers: [30] }, unitSample, r169);
+ngV21.close();
+
+const all11FlagsHit = Object.keys(IMPACT_FLAGS).every((k) => (repoImpact.theo_co[k] || 0) > 0);
+check(
+  '(D8) Phủ đủ 11 cờ Túi tiền/Danh dự trên kho thật (>200 văn bản DN), bắt đúng 81/2019, 108/2025, 100/2015 & chặn 100% bịa số/trích sai',
+  all11FlagsHit
+    && repoImpact.so_van_ban_co_tac_dong_doanh_nghiep >= 180
+    && repoImpact.tong_menh_de_ap_dung_doanh_nghiep >= 1500
+    && prof169.tru_tui_tien.length >= 3
+    && prof81.tru_danh_du_sinh_mang.length >= 1
+    && prof108.tru_danh_du_sinh_mang.length >= 1
+    && prof100.tru_danh_du_sinh_mang.some((x) => x.ma_tac_dong.includes('DD_05_KHOI_TO_HINH_SU_PHAP_NHAN'))
+    && gateOk.ok === true
+    && gateBadQuote.maLoi === 'QUOTE_MISMATCH_WITH_VERBATIM_NFC'
+    && gateBadNum.maLoi === 'HALLUCINATED_NUMBER_30',
+  JSON.stringify({ repoImpact, p169: prof169.tru_tui_tien.length, p81: prof81.tru_danh_du_sinh_mang.length, gateBadQuote, gateBadNum }),
+);
+
+// 8. (D9) V2.1 — Gói MCP <= 8.192 byte chứa chu_the_ap_dung + tac_dong_doanh_nghiep (Túi tiền & Danh dự) không lọt Điều 1 rỗng hay Điều 11 cho DN, CA_NHAN sạch nhãn Pháp nhân & chặn chu_the rác
+const ngan1Now = packNow?.ngan_1_ket_luan_hanh_dong;
+const firstTui = ngan1Now?.tac_dong_doanh_nghiep?.tru_tui_tien?.[0];
+const coDieu11TrongPackDn = (packNow?.ngan_2_bang_chung_nguyen_van_nguon_a || []).some((x) => x.so_hieu === '169/2026/NĐ-CP' && x.dieu === 11);
+const resCn11 = hoiPhapLuat(store, 'Nghị định 169/2026/NĐ-CP Điều 11 người xuất cảnh nhập cảnh mang ngoại tệ bị phạt bao nhiêu', { chu_the: 'CA_NHAN' });
+const ddCn11 = resCn11?.goi_bang_chung_quyet_dinh?.ngan_1_ket_luan_hanh_dong?.tac_dong_doanh_nghiep?.tru_danh_du_sinh_mang || [];
+const coNhanPhapNhanChoCaNhan = ddCn11.some((x) => (x.nhan || []).some((lbl) => /pháp nhân thương mại/iu.test(lbl)));
+const res98D70 = hoiPhapLuat(store, 'Điều 70 Nghị định 98/2020/NĐ-CP doanh nghiệp FDI vi phạm bị phạt bao nhiêu', { chu_the: 'DOANH_NGHIEP' });
+const tt98D70 = res98D70?.goi_bang_chung_quyet_dinh?.ngan_1_ket_luan_hanh_dong?.tac_dong_doanh_nghiep?.tru_tui_tien || [];
+const resInvalidCt = hoiPhapLuat(store, 'khai sai hàng hóa', { chu_the: 'INVALID_SUBJECT' });
+
+check(
+  '(D9) Gói MCP v2.1 chứa chu_the_ap_dung + 2 trụ chuẩn định lượng (không dính Điều 1 rỗng), ưu tiên điều trọng tâm, CA_NHAN không gắn Pháp nhân & chặn chu_the không hợp lệ',
+  packNow?.phien_ban_goi === '2.1'
+    && ngan1Now?.chu_the_ap_dung?.chu_the === 'DOANH_NGHIEP'
+    && ngan1Now?.chu_the_ap_dung?.quy_tac_he_so_phat?.he_so_doanh_nghiep === 1
+    && (ngan1Now?.tac_dong_doanh_nghiep?.tru_tui_tien?.length || 0) >= 1
+    && firstTui?.dieu !== 1
+    && ((firstTui?.phat_vnd?.length || 0) === 2 || (firstTui?.phat_phan_tram?.length || 0) > 0)
+    && (ngan1Now?.tac_dong_doanh_nghiep?.tru_danh_du_sinh_mang?.length || 0) >= 1
+    && !coDieu11TrongPackDn
+    && !coNhanPhapNhanChoCaNhan
+    && tt98D70.some((x) => x.dieu === 70 && x.he_so === 1)
+    && Boolean(resInvalidCt?.loi)
+    && bytesNow <= 8192,
+  JSON.stringify({ bytesNow, firstTui, coNhanPhapNhanChoCaNhan, tt98D70Top: tt98D70[0], invalidErr: resInvalidCt?.loi }),
+);
+
+// 9. (D10) V2.1 — CLI kiem-tac-dong-doanh-nghiep chạy sạch 0 lỗi ảo giác trên toàn kho
+const cliOut = chayKiemTacDongDoanhNghiep({ root: ROOT, slug: '169-2026-nd-cp', chuThe: 'DOANH_NGHIEP' });
+check(
+  '(D10) chayKiemTacDongDoanhNghiep chạy toàn kho đạt 0 lỗi ảo giác và trích đủ hồ sơ 169-2026-nd-cp',
+  cliOut.kiem_chung_nguyen_van.da_kiem >= 1500
+    && cliOut.kiem_chung_nguyen_van.loi_ao_giac === 0
+    && cliOut.ho_so_van_ban?.doc_slug === '169-2026-nd-cp'
+    && (cliOut.ho_so_van_ban?.tru_tui_tien?.length || 0) >= 3,
+  JSON.stringify(cliOut.kiem_chung_nguyen_van),
+);
+
+console.log(`\nHoàn tất test-norm-graph-mcp-pack-v2: PASS=${pass}, FAIL=${fail}`);
+if (fail > 0) process.exit(1);

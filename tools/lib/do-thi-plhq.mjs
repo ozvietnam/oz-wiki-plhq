@@ -15,6 +15,8 @@ import { dungPhongVeThuongMai } from './phong-ve-thuong-mai.mjs';
 import { chuanHoaMaDieu, napSuaDoiDieu } from './sua-doi-dieu.mjs';
 import { dungThuTucChuyenNganh } from './thu-tuc-chuyen-nganh.mjs';
 import { idDieuKhoan, LOP_DU_LIEU, nutBieuHs, tinhVanTay } from './van-tay.mjs';
+import { xacDinhPhamViApDungVanBan } from './adapters/norm-graph-sqlite-adapter.mjs';
+import { CHU_THE_TUAN_THU_PLHQ } from './thuc-the-plhq.mjs';
 import { dungWikiDist } from './wiki-dist.mjs';
 import { dungXuatXuFta } from './xuat-xu-fta.mjs';
 
@@ -37,6 +39,7 @@ export const LOAI_DINH_DO_THI = Object.freeze([
   'PVTM',
   'NHOM_HS',
   'TRANG_WIKI',
+  'CHU_THE_TUAN_THU',
 ]);
 
 export const LOAI_CANH_DO_THI = Object.freeze([
@@ -60,10 +63,18 @@ export const LOAI_CANH_DO_THI = Object.freeze([
   'QUY_TAC_THAM_DINH_CO',
   'AP_BIEN_PHAP_PVTM',
   'CHINH_SACH_NHOM_HS',
-  // BAC_2_TAT_DINH — dẫn chiếu điều khoản ghim vị trí ký tự & SHA-256
+  // BAC_2_TAT_DINH — dẫn chiếu điều khoản & thực thể tuân thủ
   'DAN_CHIEU_DIEU',
+  'AP_DUNG_CHO',
+  'NGUONG_HINH_SU_CUA',
   // BAC_3_BO_TRO — trang wiki dẫn nguồn
   'WIKI_DAN_NGUON',
+]);
+
+export const LOAI_CANH_MENH_DE_V2 = Object.freeze([
+  'NGOAI_LE_CUA',
+  'KHAC_PHUC_CHO',
+  'THAY_THE_QUY_PHAM',
 ]);
 
 const LOAI_DINH_SET = new Set(LOAI_DINH_DO_THI);
@@ -262,6 +273,7 @@ export function dungDoThiPlhq(so, root = ROOT, today = homNay(), bundles = {}) {
       loai_van_ban: d.loai,
       ten: d.ten,
       tinh_trang: d.tinh_trang,
+      pham_vi_ap_dung: xacDinhPhamViApDungVanBan(d),
       ...(chuanNgay(d.ngay_ban_hanh) ? { ngay_ban_hanh: chuanNgay(d.ngay_ban_hanh) } : {}),
       hieu_luc_tu: chuanNgay(d.hieu_luc_tu),
       het_hieu_luc_tu: chuanNgay(d.het_hieu_luc_tu),
@@ -675,6 +687,109 @@ export function dungDoThiPlhq(so, root = ROOT, today = homNay(), bundles = {}) {
     }
   }
 
+  // 11. CHU_THE_TUAN_THU (DOANH_NGHIEP + HO_KINH_DOANH + CA_NHAN + PHAP_NHAN_THUONG_MAI_HS) & cạnh AP_DUNG_CHO + NGUONG_HINH_SU_CUA
+  for (const actor of CHU_THE_TUAN_THU_PLHQ) {
+    themDinh({
+      id: actor.id,
+      loai_dinh: 'CHU_THE_TUAN_THU',
+      ma: actor.ma,
+      nhom_chu_the: actor.nhom_chu_the,
+      actor_bit: actor.bit,
+      ten: actor.ten,
+      hieu_luc_tu: null,
+      het_hieu_luc_tu: null,
+    });
+  }
+
+  for (const d of so.vanBan) {
+    const idVb = `vb:${d._slug}`;
+    if (!dinhMap.has(idVb)) continue;
+    const phamVi = xacDinhPhamViApDungVanBan(d);
+    if (phamVi !== 'HAI_QUAN_XNK' && !(d.nhanh || []).includes('xu-phat')) continue;
+    const textCheck = `${d.ten || ''} ${d.ghi_chu || ''}`.toLowerCase();
+    const hFrom = chuanNgay(d.hieu_luc_tu);
+    const hTo = chuanNgay(d.het_hieu_luc_tu);
+    const targetActors = ['ct_dn:doanh-nghiep-xnk-thuong-mai'];
+    if (/(gia công|sản xuất xuất khẩu|chế xuất|dncx|báo cáo quyết toán|định mức)/u.test(textCheck)) {
+      targetActors.push('ct_dn:doanh-nghiep-gia-cong-sxxk-dncx');
+    }
+    if (/(doanh nghiệp ưu tiên|aeo|81\/2019|quản lý rủi ro|tuân thủ)/u.test(textCheck)) {
+      targetActors.push('ct_dn:doanh-nghiep-uu-tien-aeo');
+    }
+    if (/(đại lý làm thủ tục hải quan|đại lý hải quan)/u.test(textCheck)) {
+      targetActors.push('ct_dn:dai-ly-hai-quan');
+    }
+    if (/(kho ngoại quan|cảng|kho bãi|địa điểm tập kết|vận tải|quá cảnh)/u.test(textCheck)) {
+      targetActors.push('ct_dn:doanh-nghiep-kho-bai-cang-van-tai');
+    }
+    for (const aid of targetActors) {
+      themCanh({
+        tu: idVb,
+        den: aid,
+        loai_canh: 'AP_DUNG_CHO',
+        bac_chung_cu: BAC_CHUNG_CU.BAC_2_TAT_DINH,
+        lop_du_lieu: LOP_DU_LIEU.RUT_TU_LUAT,
+        hieu_luc_tu: hFrom,
+        het_hieu_luc_tu: hTo,
+      });
+    }
+  }
+
+  // Tách riêng Điều 11 NĐ 169/2026/NĐ-CP: chỉ áp dụng cho CA_NHAN xuất nhập cảnh, KHÔNG gắn vào DOANH_NGHIEP
+  const vb169Doc = so.theoKhoa.get(khoa('169/2026/NĐ-CP'))?.[0] || null;
+  if (vb169Doc) {
+    const id169D11 = [...dinhMap.keys()].find((k) => k === 'vb:169-2026-nd-cp:d:11' || k.startsWith('vb:169-2026-nd-cp:d:11:'));
+    if (id169D11) {
+      themCanh({
+        tu: id169D11,
+        den: 'ct_cn:ca-nhan',
+        loai_canh: 'AP_DUNG_CHO',
+        bac_chung_cu: BAC_CHUNG_CU.BAC_2_TAT_DINH,
+        lop_du_lieu: LOP_DU_LIEU.RUT_TU_LUAT,
+        hieu_luc_tu: chuanNgay(vb169Doc.hieu_luc_tu),
+        het_hieu_luc_tu: chuanNgay(vb169Doc.het_hieu_luc_tu),
+      });
+    }
+  }
+
+  // Nối NGUONG_HINH_SU_CUA từ Bộ luật Hình sự 100/2015/QH13 (Điều 76, 188, 189, 200) -> 169/2026/NĐ-CP & Pháp nhân thương mại
+  const blhsDoc = so.theoKhoa.get(khoa('100/2015/QH13'))?.[0] || null;
+  if (blhsDoc) {
+    const blhsFrom = chuanNgay(blhsDoc.hieu_luc_tu);
+    const blhsTo = chuanNgay(blhsDoc.het_hieu_luc_tu);
+    const targetAdminId = (vb169Doc && dinhMap.has('vb:169-2026-nd-cp:d:10:k:1'))
+      ? 'vb:169-2026-nd-cp:d:10:k:1'
+      : (vb169Doc ? 'vb:169-2026-nd-cp' : null);
+    for (const dNum of [76, 188, 189, 200]) {
+      const blhsNode = dinhMap.has(`vb:100-2015-qh13:d:${dNum}`)
+        ? `vb:100-2015-qh13:d:${dNum}`
+        : (dinhMap.has('vb:100-2015-qh13') ? 'vb:100-2015-qh13' : null);
+      if (!blhsNode) continue;
+      if (dNum === 76) {
+        themCanh({
+          tu: blhsNode,
+          den: 'ct_pn:phap-nhan-thuong-mai-hinh-su',
+          loai_canh: 'AP_DUNG_CHO',
+          bac_chung_cu: BAC_CHUNG_CU.BAC_2_TAT_DINH,
+          lop_du_lieu: LOP_DU_LIEU.RUT_TU_LUAT,
+          hieu_luc_tu: blhsFrom,
+          het_hieu_luc_tu: blhsTo,
+        });
+      }
+      if (targetAdminId && dNum !== 76) {
+        themCanh({
+          tu: blhsNode,
+          den: targetAdminId,
+          loai_canh: 'NGUONG_HINH_SU_CUA',
+          bac_chung_cu: BAC_CHUNG_CU.BAC_2_TAT_DINH,
+          lop_du_lieu: LOP_DU_LIEU.RUT_TU_LUAT,
+          hieu_luc_tu: blhsFrom,
+          het_hieu_luc_tu: blhsTo,
+        });
+      }
+    }
+  }
+
   const dinh = [...dinhMap.values()].sort((a, b) => a.id.localeCompare(b.id));
 
   const dinhTheoLoai = {};
@@ -909,6 +1024,14 @@ function napBanDoNoiDungDieuNguonTuKho(so, root = ROOT) {
       map.set(id, text);
     }
   };
+  for (const d of so?.vanBan || []) {
+    if (!d?._slug || !Array.isArray(d.xac_minh?.dieu_khoan)) continue;
+    for (const c of d.xac_minh.dieu_khoan) {
+      if (Number.isInteger(c?.dieu) && typeof c?.noi_dung === 'string') {
+        ghiNeuDaiHon(idDieuKhoan(d._slug, c.dieu, c.khoan, c.diem), c.noi_dung);
+      }
+    }
+  }
   try {
     const { fullBySlug } = docDieuKhoanDayDu(root);
     for (const [slug, items] of fullBySlug.entries()) {
@@ -920,14 +1043,6 @@ function napBanDoNoiDungDieuNguonTuKho(so, root = ROOT) {
     }
   } catch {
     // Cho phép chạy trên mock root không có thư mục data/dieu-khoan-day-du
-  }
-  for (const d of so?.vanBan || []) {
-    if (!d?._slug || !Array.isArray(d.xac_minh?.dieu_khoan)) continue;
-    for (const c of d.xac_minh.dieu_khoan) {
-      if (Number.isInteger(c?.dieu) && typeof c?.noi_dung === 'string') {
-        ghiNeuDaiHon(idDieuKhoan(d._slug, c.dieu, c.khoan, c.diem), c.noi_dung);
-      }
-    }
   }
   CACHE_NOI_DUNG_NGUON_THEO_ROOT.set(cacheKey, map);
   return map;
