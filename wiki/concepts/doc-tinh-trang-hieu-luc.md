@@ -40,6 +40,7 @@ Căn cứ xác định hiệu lực thường nằm ở **điều khoản thi h�
 - [[concepts/nhan-hang-hoa-nhap-khau]] — ví dụ bãi bỏ khung nhãn cũ.
 - [[concepts/thu-tuc-hai-quan-xnk]] — ví dụ sửa đổi thông tư và thay thế một cửa.
 - [[concepts/thue-gtgt-hang-nhap-khau]] — ví dụ `het_hieu_luc_tu` có ngày cụ thể trên sổ.
+- [[concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan]] — phả hệ thay thế 20 năm `97/2007 -> 127/2013 -> 128/2020 -> 169/2026` và quy định chuyển tiếp nhẹ hơn.
 
 ## Mentioned in
 

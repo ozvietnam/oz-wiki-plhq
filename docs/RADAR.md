@@ -16,11 +16,13 @@
 | :--- | :---: | :--- | :--- | :---: |
 | `oz-wiki-plhq:semantic-embed-and-dream-llm` | `THỬ` | **Đang dùng:** Từ điển đồng nghĩa XNK tất định + `Dream Data` Pha 1 (`0 token`).<br/>**Đang thử:** Nhúng ngoại tuyến `BAAI/bge-m3` (`MIT`) / `gte-multilingual-base` (`Apache-2.0`) định tâm `RaBitQ → bit(768)` trên `GPU` nội bộ + `gemma4:31b` soát chéo `Dream Data` Pha 2. | [`tools/lib/adapters/embed-bit768-adapter.mjs`](../tools/lib/adapters/embed-bit768-adapter.mjs) | **`30` ngày**<br/>(`2027-01-02`) |
 | `oz-wiki-plhq:ocr-vi-zh-structured-gpu` | `THỬ` | **Đang dùng:** `pdftoppm` + `Tesseract` CPU dự phòng (`tools/ocr-raw.mjs`).<br/>**Đang thử:** `pypdfium2` (`Apache-2.0`) + Lọc dấu đỏ `HSV` (giữ mực đen `V < 85`) + `PaddleOCR PP-StructureV3` (`Apache-2.0`) + `Docling` (`MIT`) + leo thang `Qwen3-VL-8B-Instruct` (`Apache-2.0`) qua `OZ_GPU_OCR_URL` (dùng chung với `oz-shtt`). | [`tools/lib/adapters/ocr-gpu-adapter.mjs`](../tools/lib/adapters/ocr-gpu-adapter.mjs) | **`60` ngày**<br/>(`2027-02-01`) |
-| `oz-wiki-plhq:zero-dep-csr-ppr-bit768-engine` | `DÙNG` | `Okapi BM25` tiếng Việt 2 kênh + Đồ thị lưỡng thời gian `CSR` `hippo-ppr@1` (`Float64Array`, `~6ms`) + Khung nhìn `Uint32Array(db64.buffer)` `SWAR popcnt32` (`p50 = 0,40ms` trên `18.648` đoạn). | [`tools/lib/tra-cuu-plhq.mjs`](../tools/lib/tra-cuu-plhq.mjs) | **`90` ngày**<br/>(`2027-03-03`) |
+| `oz-wiki-plhq:zero-dep-csr-ppr-bit768-engine` | `DÙNG` | `Okapi BM25` tiếng Việt 2 kênh + Đồ thị lưỡng thời gian `CSR` `hippo-ppr@1` (`Float64Array`, `~6ms`) + Lược đồ mệnh đề `do-thi-plhq@2` (`Akoma Ntoso / LegalRuleML / Catala / KAG` trên `node:sqlite`) + Gói bằng chứng `MCP <= 8 KB` + Khung nhìn `Uint32Array(db64.buffer)` `SWAR popcnt32` (`p50 = 0,40ms` trên `18.648` đoạn). | [`tools/lib/tra-cuu-plhq.mjs`](../tools/lib/tra-cuu-plhq.mjs) | **`60` ngày**<br/>(`2027-02-06`) |
 
 ---
 
 ## 3. Sổ Đen Công Nghệ Đã Loại (`daBo` — Cấm Đề Xuất Lại Khi Chưa Đổi Điều Kiện Gốc)
+- **`laws-africa/bluebell` (`GPL-3.0`) & `laws-africa/indigo`, `laws-africa/cobalt` (`LGPL-3.0 / NOASSERTION`):** Lây nhiễm giấy phép hoặc thiếu giấy phép thương mại sạch — bắt sống tại thẩm định `oz-deep-research#49`.
+- **Đẻ thêm tệp `JSON` rời theo từng chủ đề trong `dist/` hoặc kéo `Neo4j` / `Qdrant` / `Postgres` / `Docker` vào đường chạy `MCP` tĩnh:** Mọi nghiệp vụ XNK (chế tài, khai bổ sung `60` ngày, KTSTQ `5` năm, thủ tục, miễn trừ, PVTM, FTA) hợp nhất qua `4` bảng `node:sqlite` + `CSR` và tự chiếu ra `13` tệp `dist/*.json` `1.7.0`.
 - **`PyMuPDF` (`fitz`):** Giấy phép lây nhiễm `AGPL-3.0` → thay bằng `pypdfium2` (`Apache-2.0`) hoặc `pdftoppm`.
 - **`opendatalab/MinerU`:** Giấy phép riêng `MinerU Open Source License` (`NOASSERTION`) có ràng buộc ngưỡng thương mại.
 - **`VikParuchuri/marker` & `datalab-to/surya`:** Tách giấy phép mã nguồn và trọng số mô hình (`AI Pubs Open Rail-M` giới hạn doanh thu thương mại).

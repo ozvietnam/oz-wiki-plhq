@@ -48,6 +48,7 @@ function inTroGiup() {
     '',
     'Cờ dùng chung:',
     '  --tai-ngay <YYYY-MM-DD>               Đối chiếu hiệu lực & lịch sử sửa đổi tại ngày cụ thể (vd ngày tờ khai)',
+    '  --chu-the <DOANH_NGHIEP|HO_KINH_DOANH|CA_NHAN>  Chủ thể áp dụng (mặc định DOANH_NGHIEP)',
     '  --json                                Xuất JSON chuẩn',
     '  --limit <N>                           Giới hạn số kết quả',
     '  --dist <dir>                          Thư mục dist/ tùy chọn',
@@ -75,6 +76,7 @@ export function phanTichThamSoCli(argv) {
     ngay: undefined,
     homNay: undefined,
     taiNgay: undefined,
+    chuThe: undefined,
     soHieu: undefined,
     dist: undefined,
     root: undefined,
@@ -119,6 +121,7 @@ export function phanTichThamSoCli(argv) {
         '--trong-so-ngay': 'ngay',
         '--hom-nay': 'homNay',
         '--tai-ngay': 'taiNgay',
+        '--chu-the': 'chuThe',
         '--so-hieu': 'soHieu',
         '--dist': 'dist',
         '--root': 'root',
@@ -313,6 +316,36 @@ function fmtHoi(res) {
     }
   }
 
+  const n1Td = res.goi_bang_chung_quyet_dinh?.ngan_1_ket_luan_hanh_dong;
+  const tacDongDn = n1Td?.tac_dong_doanh_nghiep;
+  if (tacDongDn && ((tacDongDn.tru_tui_tien?.length || 0) > 0 || (tacDongDn.tru_danh_du_sinh_mang?.length || 0) > 0)) {
+    lines.push('', `Tác động Doanh nghiệp (Áp dụng cho: ${n1Td?.chu_the_ap_dung?.chu_the || 'DOANH_NGHIEP'}):`);
+    for (const item of tacDongDn.tru_tui_tien || []) {
+      const phatTxt = item.phat_vnd
+        ? `phạt ${item.phat_vnd[0].toLocaleString('vi-VN')}–${item.phat_vnd[1].toLocaleString('vi-VN')}đ (x${item.he_so})`
+        : (item.phat_phan_tram?.length ? `phạt ${item.phat_phan_tram.join('/')}%` : '');
+      lines.push(`• [Túi tiền] ${item.so_hieu || '?'} Đ${item.dieu ?? '?'}: ${item.nhan?.join('; ') || ''}${phatTxt ? ` — ${phatTxt}` : ''} (${item.unit_eid || ''})`);
+    }
+    for (const item of tacDongDn.tru_danh_du_sinh_mang || []) {
+      lines.push(`• [Danh dự · mức ${item.muc_nghiem_trong || 2}] ${item.so_hieu || '?'} Đ${item.dieu ?? '?'}: ${item.nhan?.join('; ') || ''} (${item.unit_eid || ''})`);
+    }
+  }
+
+  const ngan3 = res.goi_bang_chung_quyet_dinh?.ngan_3_ngoai_le_va_cua_khac_phuc;
+  if (Array.isArray(ngan3) && ngan3.length) {
+    lines.push('', 'Ngoại lệ & Cửa khắc phục (Ngăn 3):');
+    for (const m of ngan3) {
+      lines.push(`• [${m.quan_he || m.loai_menh_de}] ${m.unit_eid || m.norm_id}: ${m.trich_yeu || ''}`);
+    }
+  }
+  const phaHe = res.goi_bang_chung_quyet_dinh?.ngan_4_pha_he_va_canh_bao?.pha_he_thay_the;
+  if (Array.isArray(phaHe) && phaHe.length) {
+    lines.push('', 'Phả hệ lịch sử (Ngăn 4):');
+    for (const ph of phaHe) {
+      lines.push(`• ${ph.so_hieu} [${ph.tinh_trang}]${ph.bi_thay_the_boi?.length ? ` -> thay bởi ${ph.bi_thay_the_boi.join(', ')}` : ''}`);
+    }
+  }
+
   if (res.canh_bao?.length) {
     lines.push('', 'Lưu ý hiệu lực:');
     for (const cb of res.canh_bao) lines.push(`  - ${cb}`);
@@ -471,6 +504,7 @@ export async function chayCli(argv = process.argv.slice(2)) {
       }
       const res = hoiPhapLuat(store, cauHoi, {
         nhanh: flags.nhanh,
+        ...(flags.chuThe !== undefined ? { chu_the: flags.chuThe } : {}),
         ...(flags.taiNgay !== undefined ? { tai_ngay: flags.taiNgay } : {}),
         limit: limitNum ?? 8,
       });
