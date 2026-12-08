@@ -10,14 +10,14 @@
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "canh_bao_tang_nhap": "Tầng TOM_TAT_NHAP được trích tự động bởi LLM (da_soat: false) — CHỈ dùng để định vị điều khoản, KHÔNG trích dẫn nguyên văn hay làm căn cứ pháp lý; chỉ dùng NGUYEN_VAN_NGUON_A để trích dẫn căn cứ.",
  "thong_ke": {
-  "so_van_ban_nguon_a": 667,
-  "so_dieu_khoan_nguon_a": 15370,
+  "so_van_ban_nguon_a": 675,
+  "so_dieu_khoan_nguon_a": 15488,
   "so_van_ban_tom_tat_nhap": 88,
   "so_dieu_khoan_tom_tat_nhap": 3684,
   "so_tep_doc_hieu": 91,
-  "so_tep_dieu_khoan_day_du": 613,
-  "so_tep_sua_doi_dieu": 147,
-  "so_tac_dong_dieu": 2072,
+  "so_tep_dieu_khoan_day_du": 621,
+  "so_tep_sua_doi_dieu": 148,
+  "so_tac_dong_dieu": 2083,
   "so_dieu_co_lich_su_sua_doi": 981,
   "so_dong_loi": 0,
   "so_dong_rac_da_loc": 0
@@ -92270,6 +92270,172 @@
    ]
   },
   {
+   "so_hieu": "22/2019/TT-BTC",
+   "slug": "22-2019-tt-btc",
+   "ten": "Sửa đổi, bổ sung một số điều của Thông tư số 12/2015/TT-BTC ngày 30 tháng 01 năm 2015 của Bộ trưởng Bộ Tài chính quy định chi tiết thủ tục cấp Chứng chỉ nghiệp vụ khai hải quan; cấp và thu hồi mã số nhân viên đại lý làm thủ tục hải quan; trình tự, thủ tục công nhận và hoạt động đại lý làm thủ tục hải quan",
+   "tinh_trang": "HET_HIEU_LUC",
+   "hieu_luc_tu": "2019-07-01",
+   "het_hieu_luc_tu": "2026-07-01",
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2019-tt-btc-28988.htm",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:22-2019-tt-btc:d:1:k:1",
+     "dieu": 1,
+     "khoan": 1,
+     "noi_dung": "1. Khoản 1, khoản 7 và khoản 9 Điều 3 được sửa đổi, bổ sung như sau: “Điều 3. Thi cấp Chứng chỉ nghiệp vụ khai hải quan 1. Hồ sơ dự thi a) Hồ sơ đăng ký dự thi lần đầu để cấp Chứng chỉ nghiệp vụ khai hải quan, người dự thi nộp một (01) bộ hồ sơ, bao gồm: a.1) Phiếu đăng ký dự thi theo Mẫu số 01 ban hành kèm theo Thông tư này;",
+     "trang_pdf": 1,
+     "sha256_pdf": "4209c19809fe21bf369ad5b61b39f2ac76e9464160fcb95709cd5b07ed88de61",
+     "van": "c547b257c32e2f8e1dbabd6708d9aedcb559c03829bbb6f9ae745df8afb4f670",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:22-2019-tt-btc:d:1:k:2",
+     "dieu": 1,
+     "noi_dung": "2. Điều 4 được sửa đổi, bổ sung như sau: a) Sửa đổi điểm b khoản 1 như sau: “b) Công chức hải quan giữ ngạch kiểm tra viên hải quan có 09 (chín) năm công tác liên tục hoặc kiểm tra viên chính hoặc kiểm tra viên cao cấp sau khi chuyển công tác, nghỉ hưu hoặc nghỉ việc (không bao gồm trường hợp bị kỷ luật buộc thôi việc) được cấp Chứng chỉ nghiệp vụ khai hải quan trong thời hạn 03 năm kể từ ngày có quyết định chuyển công tác, nghỉ hưu hoặc nghỉ việc.” b) Sửa đổi, bổ sung khoản 2 như sau: “a) Đối với các trường hợp quy định tại điểm a khoản 1 Điều này: Trong thời hạn 30 ngày kể từ ngày thông báo kết quả thi trên Cổng thông tin điện tử của Tổng cục Hải quan, Tổng cục trưởng Tổng cục Hải quan cấp Chứng chỉ nghiệp vụ khai hải quan theo Mẫu số 03 ban hành kèm Thông tư này. b) Đối với các trường hợp quy định tại điểm b khoản 1 Điều này: b.1) Trong thời hạn 03 năm kể từ ngày nghỉ hưu hoặc nghỉ việc hoặc chuyển công tác, cá nhân có nhu cầu cấp Chứng chỉ nghiệp vụ khai hải quan có Đơn đề nghị theo Mẫu số 11 ban hành kèm theo Thông tư này gửi Tổng cục Hải quan và",
+     "khoan": 2,
+     "trang_pdf": 4,
+     "sha256_pdf": "4209c19809fe21bf369ad5b61b39f2ac76e9464160fcb95709cd5b07ed88de61",
+     "van": "8fb51b001f51aab5576a87f68473857f5f13fcd6aa5c3cf82e24cd0ea0977bcb",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:22-2019-tt-btc:d:1:k:3",
+     "dieu": 1,
+     "noi_dung": "3. Điều 5 được sửa đổi, bổ sung như sau: “Điều 5. Đại lý làm thủ tục hải quan 1. Đại lý làm thủ tục hải quan là doanh nghiệp đáp ứng đủ điều kiện quy định tại khoản 1 Điều 20 Luật Hải quan, trong phạm vi được ủy quyền theo thỏa thuận trong hợp đồng ký với người có hàng hóa xuất khẩu, nhập khẩu (sau đây gọi là chủ hàng) thay mặt chủ hàng thực hiện toàn bộ hoặc một phần nghĩa vụ của người khai hải quan quy định tại khoản 3 Điều 18 Luật Hải quan. 2. Đại lý làm thủ tục hải quan (người đại diện theo pháp luật hoặc người được người đại diện theo pháp luật ủy quyền theo quy định của pháp luật) phải ký hợp đồng đại lý với chủ hàng. Người được cấp mã số nhân viên đại lý làm thủ tục hải quan thực hiện việc khai và làm thủ tục hải quan trên cơ sở hợp đồng đại lý đã ký với chủ hàng. Đại lý làm thủ tục hải quan chỉ xuất trình hợp đồng đại lý cho cơ quan hải quan để xác định trách nhiệm của các bên khi có hành vi vi phạm pháp luật về hải quan. Người đại diện theo pháp luật hoặc người được người đại diện theo pháp luật của đại lý làm thủ tục hải quan ủy quyền theo quy định của pháp luật thực hiện việc ký tên, đóng dấu trên tờ khai hải quan và các chứng từ thuộc hồ sơ hải quan khi thực hiện các công việc quy định tại khoản 3 Điều 18 Luật Hải quan. 3. Đại lý làm thủ tục hải quan chỉ được khai và làm thủ tục hải quan cho hàng hóa xuất khẩu, nhập khẩu của chủ hàng sau khi chủ hàng thông báo cho cơ quan hải quan danh sách đại lý làm thủ tục hải quan được thay mặt chủ hàng để làm thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu của chủ hàng theo quy định tại khoản 6 Điều 14 Thông tư này.”",
+     "khoan": 3,
+     "trang_pdf": 5,
+     "sha256_pdf": "4209c19809fe21bf369ad5b61b39f2ac76e9464160fcb95709cd5b07ed88de61",
+     "van": "8ea9398da79349395a59b4114cf3efea11affe8ce38d2eab5a456148f75ada2e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:22-2019-tt-btc:d:1:k:4",
+     "dieu": 1,
+     "noi_dung": "4. Khoản 1 Điều 6 được sửa đổi, bổ sung như sau: “1. Doanh nghiệp đáp ứng đủ điều kiện quy định tại khoản 1 Điều 20 Luật Hải quan lập hồ sơ đề nghị công nhận đủ điều kiện hoạt động đại lý làm thủ tục hải quan gửi Tổng cục Hải quan. Hồ sơ gồm: a) Văn bản đề nghị công nhận đủ điều kiện hoạt động đại lý làm thủ tục hải quan theo Mẫu số 04 ban hành kèm Thông tư này: 01 bản chính; b) Hồ sơ đề nghị cấp mã số nhân viên đại lý làm thủ tục hải quan theo quy định tại khoản 1 Điều 9 Thông tư này.”",
+     "khoan": 4,
+     "trang_pdf": 6,
+     "sha256_pdf": "4209c19809fe21bf369ad5b61b39f2ac76e9464160fcb95709cd5b07ed88de61",
+     "van": "0dcc49a8a1b4e8c77389f7899965c763b21b1e2a081d942295d81cfe2cf86f20",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:22-2019-tt-btc:d:1:k:5",
+     "dieu": 1,
+     "noi_dung": "5. Điều 7 được sửa đổi, bổ sung như sau: “Điều 7. Tạm dừng, chấm dứt hoạt động đại lý làm thủ tục hải quan 1. Tạm dừng hoạt động a) Đại lý làm thủ tục hải quan bị tạm dừng hoạt động trong các trường hợp sau đây: a.1) Hoạt động không đảm bảo các điều kiện quy định tại khoản 1 Điều 20 Luật Hải quan hoặc không hoạt động đúng tên và địa chỉ đã đăng ký với cơ quan hải quan; a.2) Đại lý làm thủ tục hải quan không thực hiện quy định tại khoản 5 Điều 13 Thông tư này; a.3) Không thực hiện chế độ báo cáo hoặc thực hiện chế độ báo cáo không đúng, không đủ về nội dung hoặc không đúng thời hạn với cơ quan hải quan theo quy định tại Điều 13 Thông tư này trong 03 lần liên tiếp; a.4) Đại lý làm thủ tục hải quan có văn bản đề nghị tạm dừng hoạt động. b) Tổng cục trưởng Tổng cục Hải quan quyết định tạm dừng hoạt động đại lý làm thủ tục hải quan trong thời hạn tối đa 06 (sáu) tháng đối với các trường hợp quy định tại điểm a khoản này theo Mẫu số 06A ban hành kèm Thông tư này. Trường hợp Cục Hải quan tỉnh, thành phố trong quá trình quản lý hoặc khi kiểm tra phát hiện vi phạm quy định tại tiết a.1, tiết a.2 và tiết a.3 điểm a khoản này thì báo cáo Tổng cục Hải quan thực hiện việc tạm dừng hoạt động đại lý làm thủ tục hải quan theo quy định tại Điều này. Trường hợp đại lý làm thủ tục hải quan đề nghị tạm dừng hoạt động thì có công văn gửi Tổng cục Hải quan theo Mẫu số 12 ban hành kèm Thông tư này.",
+     "khoan": 5,
+     "trang_pdf": 6,
+     "sha256_pdf": "4209c19809fe21bf369ad5b61b39f2ac76e9464160fcb95709cd5b07ed88de61",
+     "van": "e0870bc357164e79a679736b65fd8a2f2f74d08341e62557da56a3fcc926b070",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:22-2019-tt-btc:d:1:k:6",
+     "dieu": 1,
+     "noi_dung": "6. Điểm c, d, đ khoản 1, khoản 2, khoản 3 và khoản 4 Điều 9 được sửa đổi, bổ sung như sau: “1. Đại lý làm thủ tục hải quan lập hồ sơ đề nghị cấp mã số nhân viên đại lý làm thủ tục hải quan, gồm: c) Chứng chỉ nghiệp vụ khai hải quan: 01 bản chụp. Trường hợp Chứng chỉ nghiệp vụ khai hải quan quá thời hạn 05 năm kể từ ngày cấp thì nộp bổ sung 01 bản chụp giấy chứng nhận hoàn thành khóa đào tạo bổ sung kiến thức pháp luật hải quan được cấp trong thời gian ba (03) năm tính đến thời điểm nộp hồ sơ theo quy định tại điểm a.2 khoản 3 Điều này.",
+     "khoan": 6,
+     "trang_pdf": 8,
+     "sha256_pdf": "4209c19809fe21bf369ad5b61b39f2ac76e9464160fcb95709cd5b07ed88de61",
+     "van": "e305cdd36b7c7b4bf0d8ae5d6c2ed359384a32355f35591e577aa0fd0ef8e4fb",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:22-2019-tt-btc:d:1:k:7",
+     "dieu": 1,
+     "noi_dung": "7. Sửa đổi, bổ sung khoản 1 và bổ sung khoản 3 Điều 10 như sau: “Điều 10. Thu hồi mã số nhân viên đại lý làm thủ tục hải quan 1. Tổng cục trưởng Tổng cục Hải quan thực hiện thu hồi mã số nhân viên đại lý làm thủ tục hải quan đã cấp trong các trường hợp sau: a) Nhân viên đại lý làm thủ tục hải quan bị xử lý hành vi vi phạm các quy định của pháp luật đến mức truy cứu trách nhiệm hình sự; b) Nhân viên đại lý làm thủ tục hải quan bị xử lý đối với hành vi buôn lậu; vận chuyển trái phép hàng hóa, tiền tệ qua biên giới; sản xuất, buôn bán hàng cấm; trốn thuế hoặc hối lộ cán bộ, công chức hải quan trong quá trình làm thủ tục hải quan; c) Nhân viên đại lý làm thủ tục hải quan cho người khác sử dụng mã số của mình hoặc sử dụng mã số của người khác hoặc sử dụng mã số không phải do Tổng cục trưởng Tổng cục Hải quan cấp để làm thủ tục hải quan; hoặc cho người khác sử dụng hồ sơ của mình để thực hiện thủ tục công nhận đại lý làm thủ tục hải quan hoặc cấp mã nhân viên đại lý làm thủ tục hải quan; d) Nhân viên đại lý làm thủ tục hải quan chuyển làm việc khác hoặc chuyển sang làm việc cho đại lý làm thủ tục hải quan khác hoặc chấm dứt hợp đồng lao động; Nhân viên đại lý làm thủ tục hải quan khi chuyển sang làm việc cho đại lý làm thủ tục hải quan khác thì phải thực hiện cấp mã số mới theo quy định tại Thông tư này; đ) Đại lý làm thủ tục hải quan bị chấm dứt hoạt động;",
+     "khoan": 7,
+     "trang_pdf": 11,
+     "sha256_pdf": "4209c19809fe21bf369ad5b61b39f2ac76e9464160fcb95709cd5b07ed88de61",
+     "van": "caf1b9f2593307bd0def22cdca638c7e10203875bbcc7400ff6a69eebc9619fc",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:22-2019-tt-btc:d:1:k:8",
+     "dieu": 1,
+     "noi_dung": "8. Khoản 1 Điều 12 được sửa đổi như sau: “1. Mã số nhân viên đại lý làm thủ tục hải quan được Tổng cục trưởng Tổng cục Hải quan cấp sẽ được cập nhật vào hệ thống cơ sở dữ liệu của cơ quan hải quan. Trường hợp việc khai hải quan thực hiện bằng phương thức điện tử, cơ quan hải quan sẽ cấp tên người sử dụng và mật khẩu cho người được cấp mã số nhân viên đại lý làm thủ tục hải quan để truy cập vào hệ thống. Người được cấp mã số nhân viên đại lý làm thủ tục hải quan chịu trách nhiệm bảo mật các thông tin do cơ quan hải quan cung cấp. Khi thực hiện các thủ tục hành chính trực tiếp với cơ quan hải quan, nhân viên đại lý làm thủ tục hải quan phải xuất trình mã số nhân viên đại lý làm thủ tục hải quan.”",
+     "khoan": 8,
+     "trang_pdf": 12,
+     "sha256_pdf": "4209c19809fe21bf369ad5b61b39f2ac76e9464160fcb95709cd5b07ed88de61",
+     "van": "cc1b6c09b4d09ad161081a230b52ee6ec6af711970b0a94749659baf9c6ee269",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:22-2019-tt-btc:d:1:k:9",
+     "dieu": 1,
+     "noi_dung": "9. Khoản 1, khoản 3, khoản 5 và khoản 9 Điều 13 được sửa đổi, bổ sung như sau: “1. Quản lý, sử dụng mã số nhân viên đại lý làm thủ tục hải quan để tiến hành các công việc khai báo và làm thủ tục hải quan trong phạm vi được chủ hàng ủy quyền; Chịu trách nhiệm về việc giới thiệu, đề nghị Tổng cục trưởng Tổng cục Hải",
+     "khoan": 9,
+     "trang_pdf": 12,
+     "sha256_pdf": "4209c19809fe21bf369ad5b61b39f2ac76e9464160fcb95709cd5b07ed88de61",
+     "van": "f1d6d7242dbd57d9a04f65098b05f1c867e8aada993388b5e15ad92eeb4c8c2e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:22-2019-tt-btc:d:1:k:10",
+     "dieu": 1,
+     "noi_dung": "10. Bổ sung các khoản 5, khoản 6 và khoản 7 vào Điều 14 như sau: “5. Bố trí người làm thủ tục hải quan và các thủ tục hành chính trực tiếp với cơ quan hải quan theo quy định của pháp luật hải quan. Trường hợp thực hiện thủ tục qua đại lý làm thủ tục hải quan thì đại lý làm thủ tục hải quan thay mặt chủ hàng để thực hiện các công việc theo hợp đồng dịch vụ đại lý làm thủ tục hải quan đã ký giữa đại lý làm thủ tục hải quan và chủ hàng. 6. Khi phát sinh hợp đồng đại lý làm thủ tục hải quan, chủ hàng thông báo danh sách đại lý làm thủ tục hải quan được thay mặt chủ hàng khai và làm thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu thông qua hệ thống xử lý dữ liệu điện tử hải quan trước khi đại lý làm thủ tục hải quan thực hiện việc khai và làm thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu; trừ các trường hợp sau: a) Khai và làm thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu qua dịch vụ bưu chính, chuyển phát nhanh theo quy định pháp luật về bưu chính và hải quan; b) Hàng hóa xuất khẩu, nhập khẩu của các tổ chức, cá nhân không có mã số thuế; c) Hàng hóa là quà biếu, quà tặng của tổ chức, cá nhân ở Việt Nam gửi cho tổ chức, cá nhân ở nước ngoài; hàng hóa của cơ quan đại diện ngoại giao, tổ chức quốc tế tại Việt Nam và những người làm việc tại các cơ quan, tổ chức này; hàng hóa viện trợ nhân đạo, viện trợ không hoàn lại; hàng hóa là hàng mẫu không thanh toán; hàng hóa là hành lý cá nhân của người nhập cảnh gửi theo vận đơn, hàng hóa mang theo người nhập cảnh vượt tiêu chuẩn miễn thuế. 7. Được cung cấp dữ liệu điện tử liên quan đến tờ khai hải quan của hàng hóa xuất khẩu, nhập khẩu làm thủ tục hải quan qua đại lý làm thủ tục hải quan trong trường hợp chủ hàng có hệ thống công nghệ thông tin đáp ứng theo yêu cầu của cơ quan hải quan.”",
+     "khoan": 10,
+     "trang_pdf": 13,
+     "sha256_pdf": "4209c19809fe21bf369ad5b61b39f2ac76e9464160fcb95709cd5b07ed88de61",
+     "van": "840dd100dd8e55d5f7ad31a2c19ec20c0d3f15c9f5cc6cfdf81e4a395552e669",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:22-2019-tt-btc:d:1:k:11",
+     "dieu": 1,
+     "noi_dung": "11. Khoản 4, khoản 9 và khoản 10 Điều 15 được sửa đổi, bổ sung như sau: “4. Hỗ trợ nhân viên đại lý làm thủ tục hải quan trong quá trình làm thủ tục hải quan; áp dụng cơ chế ưu tiên về thủ tục hải quan đối với các đại lý làm thủ tục hải quan theo quy định của pháp luật. 9. Cục Hải quan tỉnh, thành phố tổng hợp báo cáo về tình hình hoạt động đại lý làm thủ tục hải quan trên địa bàn quản lý khi phát sinh các nội dung báo cáo tại điểm 2, điểm 3, điểm 4 và điểm 5 Mẫu số 10 ban hành kèm theo Thông tư này gửi Tổng cục Hải quan để tổng hợp theo dõi vào trước ngày 10 của tháng đầu quý sau hoặc khi phát hiện đại lý làm thủ tục hải quan vi phạm quy định tại Thông tư này. 10. Ngay sau khi tờ khai hải quan được đăng ký trên hệ thống xử lý dữ liệu điện tử hải quan, cơ quan hải quan cung cấp dữ liệu điện tử liên quan đến tờ khai hải quan của hàng hóa xuất khẩu, nhập khẩu làm thủ tục hải quan qua đại lý làm thủ tục hải quan cho đại lý làm thủ tục hải quan và chủ hàng trong trường hợp chủ hàng hóa có hệ thống công nghệ thông tin đáp ứng theo yêu cầu của cơ quan hải quan. Tổng cục trưởng Tổng cục Hải quan ban hành chuẩn trao đổi dữ liệu giữa hệ thống công nghệ thông tin của cơ quan hải quan và doanh nghiệp xuất khẩu, nhập khẩu hàng hóa.”",
+     "khoan": 11,
+     "trang_pdf": 14,
+     "sha256_pdf": "4209c19809fe21bf369ad5b61b39f2ac76e9464160fcb95709cd5b07ed88de61",
+     "van": "c2a34fc27fcd989486de59e2318a0354141f38bd075a04111f9e0729b687cfd2",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:22-2019-tt-btc:d:1:k:12",
+     "dieu": 1,
+     "noi_dung": "12. Sửa đổi các mẫu ban hành kèm theo Thông tư số 12/2015/TT-BTC ngày 30 tháng 01 năm 2015 như sau: a) Sửa đổi Mẫu số 01, Mẫu số 07, Mẫu số 10 ban hành kèm theo Thông tư số 12/2015/TT-BTC thành Mẫu số 01, Mẫu số 07, Mẫu số 10 ban hành kèm theo Thông tư này. b) Sửa đổi Mẫu số 06 ban hành kèm theo Thông tư số 12/2015/TT-BTC thành Mẫu số 06, Mẫu số 06A ban hành kèm theo Thông tư này.",
+     "khoan": 12,
+     "trang_pdf": 15,
+     "sha256_pdf": "4209c19809fe21bf369ad5b61b39f2ac76e9464160fcb95709cd5b07ed88de61",
+     "van": "ea28cff03be3dab8126916278cbe3bde071aee24eec5736a1a6ed0de85367e2e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:22-2019-tt-btc:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Điều khoản chuyển tiếp 1. Doanh nghiệp xuất khẩu, nhập khẩu hàng hóa đang thực hiện khai và làm thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu qua đại lý làm thủ tục hải quan được tiếp tục thực hiện và thông báo bổ sung danh sách đại lý làm thủ tục hải quan được thay mặt chủ hàng khai và làm thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu thông qua hệ thống xử lý dữ liệu điện tử hải quan theo quy định tại khoản 6 Điều 14 Thông tư này trước ngày 31/12/2019. Sau ngày 31/12/2019, khi có thay đổi danh sách đại lý làm thủ tục hải quan thay mặt chủ hàng khai và làm thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu thì doanh nghiệp xuất khẩu, nhập khẩu hàng hóa tiếp tục thực hiện việc thông báo, cập nhật thông qua hệ thống xử lý dữ liệu điện tử hải quan. 2. Giấy chứng nhận hoàn thành khóa đào tạo bổ sung kiến thức đã cấp cho nhân viên đại lý làm thủ tục hải quan trước ngày Thông tư này có hiệu lực tiếp tục có hiệu lực để Đại lý làm thủ tục hải quan lập hồ sơ đề nghị cấp mới hoặc cấp lại hoặc gia hạn mã số nhân viên đại lý làm thủ tục hải quan theo quy định tại Thông tư này.",
+     "trang_pdf": 15,
+     "sha256_pdf": "4209c19809fe21bf369ad5b61b39f2ac76e9464160fcb95709cd5b07ed88de61",
+     "van": "ed301b136171d7eecfc526717bf4b81f086d0d6621e9527b585b2a034ca9ee19",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:22-2019-tt-btc:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Hiệu lực thi hành 1. Thông tư này có hiệu lực kể từ ngày 01/7/2019. 2. Bãi bỏ Mẫu số 02, Mẫu số 03A và Mẫu số 03B ban hành kèm theo Thông tư số 12/2015/TT-BTC ngày 30 tháng 01 năm 2015 của Bộ trưởng Bộ Tài chính quy định chi tiết thủ tục cấp Chứng chỉ nghiệp vụ khai hải quan; cấp và thu hồi mã số nhân viên đại lý làm thủ tục hải quan; trình tự, thủ tục công nhận và hoạt động đại lý làm thủ tục hải quan. 3. Trong quá trình thực hiện Thông tư này, nếu có vướng mắc phát sinh, đề nghị các tổ chức, cá nhân có liên quan phản ánh về Bộ Tài chính (qua Tổng cục Hải quan) để tổng hợp và hướng dẫn xử lý./.",
+     "trang_pdf": 15,
+     "sha256_pdf": "4209c19809fe21bf369ad5b61b39f2ac76e9464160fcb95709cd5b07ed88de61",
+     "van": "48d622237101c028253e7dd73a7a60b945b09614d2ac65f6d1174c6ee1811c1b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "22/2022/NĐ-CP",
    "slug": "22-2022-nd-cp",
    "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 32/2012/NĐ-CP ngày 12 tháng 4 năm 2012 của Chính phủ về quản lý xuất khẩu, nhập khẩu văn hóa phẩm không nhằm mục đích kinh doanh",
@@ -94322,6 +94488,340 @@
      "trang_pdf": 2,
      "sha256_pdf": "480f7d37b62be3a79e7b25548ba5bf5d15a339068c54b59d5318d330eb5d4821",
      "van": "ce6db4180942058a6dc11557669f8cd9012eb38cd761b92718dc98c845376cc8",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "23/2013/TT-BKHCN",
+   "slug": "23-2013-tt-bkhcn",
+   "ten": "Quy định về đo lường đối với phương tiện đo nhóm 2",
+   "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+   "hieu_luc_tu": "2013-11-15",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2013-tt-bkhcn-8211.htm",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh 1. Thông tư này quy định về đo lường đối với phương tiện đo nhóm 2 (sau đây gọi tắt là phương tiện đo) bao gồm: Danh mục phương tiện đo, biện pháp kiểm soát về đo lường và chu kỳ kiểm định phương tiện đo; phê duyệt mẫu; kiểm định phương tiện đo. 2. Thông tư này không áp dụng đối với phương tiện đo bức xạ, hạt nhân, phương tiện đo là hàng hóa được ưu đãi, miễn trừ thủ tục hải quan, hàng hóa tạm nhập - tái xuất, hàng hóa quá cảnh, chuyển khẩu, hàng hoá gửi kho ngoại quan, hàng hóa phục vụ các yêu cầu khẩn cấp, hàng hóa phục vụ trực tiếp cho hoạt động đo lường đặc thù thuộc lĩnh vực quốc phòng, an ninh.",
+     "trang_pdf": 1,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "88a7c826ff8f6f270e02c12f40a8950e40f354df8c701b94bf993589843f6023",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Đối tượng áp dụng 1. Tổ chức, cá nhân (sau đây gọi tắt là cơ sở) sản xuất, nhập khẩu, kinh doanh, sử dụng phương tiện đo. 2. Tổ chức kiểm định, thử nghiệm phương tiện đo được chỉ định. 3. Cơ quan nhà nước về đo lường, tổ chức, cá nhân khác có liên quan.",
+     "trang_pdf": 1,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "3e81065ef41155caf8c86c4dec095c6bb8226b513f79b2d06889893dc62a66de",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Giải thích từ ngữ Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau: 1. Yêu cầu kỹ thuật đo lường là tập hợp đặc tính kỹ thuật đo lường của phương tiện đo quy định tại văn bản kỹ thuật đo lường Việt Nam (ký hiệu là ĐLVN) hiện hành. 2. Phương tiện đo nhóm 2 là phương tiện đo được sử dụng để định lượng hàng hóa, dịch vụ trong mua bán, thanh toán, bảo đảm an toàn, bảo vệ sức khỏe cộng đồng, bảo vệ môi trường, trong thanh tra, kiểm tra, giám định tư pháp và trong các hoạt động công vụ khác được kiểm soát theo yêu cầu kỹ thuật đo lường quy định tại văn bản kỹ thuật đo lường Việt Nam hiện hành. 3. Phê duyệt mẫu là biện pháp kiểm soát về đo lường do Tổng cục Tiêu chuẩn Đo lường Chất lượng thực hiện để đánh giá, xác nhận mẫu phương tiện đo hoặc mẫu của loại (type) phương tiện đo (sau đây gọi tắt là mẫu) phù hợp với yêu cầu kỹ thuật đo lường. 4. Kiểm định là biện pháp kiểm soát về đo lường do tổ chức kiểm định phương tiện đo được chỉ định thực hiện để đánh giá, xác nhận phương tiện đo đảm bảo phù hợp với yêu cầu kỹ thuật đo lường. 5. Cơ sở sản xuất phương tiện đo là tổ chức, cá nhân thực hiện một hoặc các hoạt động chuyển giao công nghệ, chế tạo, lắp ráp, cải tiến, cải tạo phương tiện đo tại Việt Nam. 6. Cơ sở nhập khẩu phương tiện đo là tổ chức, cá nhân nhập khẩu hoặc ủy thác nhập khẩu phương tiện đo nguyên chiếc. 7. Cơ sở kinh doanh phương tiện đo là tổ chức, cá nhân bán buôn, bán lẻ, đại lý mua bán phương tiện đo tại Việt Nam. 8. Các từ ngữ khác được hiểu theo quy định tại Điều 3 Luật Đo lường ngày 11 tháng 11 năm 2011. Chương II DANH MỤC PHƯƠNG TIỆN ĐO, BIỆN PHÁP KIỂM SOÁT VỀ ĐO LƯỜNG VÀ CHU KỲ KIỂM ĐỊNH PHƯƠNG TIỆN ĐO",
+     "trang_pdf": 2,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "eb2683f1c7441a0b4d73faa700036549841bfc0de53911a9f8852404a0d9ea3a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Danh mục phương tiện đo, biện pháp kiểm soát về đo lường và chu kỳ kiểm định phương tiện đo Danh mục phương tiện đo, biện pháp kiểm soát về đo lường và chu kỳ kiểm định phương tiện đo bao gồm: 1. Các phương tiện đo, biện pháp kiểm soát về đo lường và chu kỳ kiểm định phương tiện đo quy định trong bảng sau đây: TT Tên phương tiện đo (1) (2) Lĩnh vực đo độ dài 1 Thước cuộn 2 Taximet Phương tiện đo kiểm tra tốc độ 3 phương tiện giao thông Lĩnh vực đo khối lượng 4 Cân phân tích 5 Cân kỹ thuật 6 Cân bàn 7 Cân đĩa 8 Cân đồng hồ lò xo 9 Cân treo dọc thép - lá đề 10 Cân treo móc cẩu 11 Cân ô tô 12 Cân tàu hỏa tĩnh 13 Cân tàu hỏa động 14 Cân băng tải 15 Cân kiểm tra tải trọng xe cơ giới 16 Quả cân cấp chính xác E2 17 Quả cân cấp chính xác đến F1 Lĩnh vực đo dung tích, lưu lượng 18 Cột đo xăng dầu 19 Cột đo khí dầu mỏ hóa lỏng 20 Đồng hồ nước lạnh cơ khí 21 Đồng hồ nước lạnh có cơ cấu điện tử 23 Đồng hồ xăng dầu Biện pháp kiểm soát về đo lường Chu kỳ kiểm Kiểm định Phê duyệt Ban Định Sau sửa định mẫu đầu kỳ chữa (3) (4) (5) (6) (7) x x x x x 12 tháng x x x x 12 tháng x x x x x x x x x x - x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x x 12 tháng 12 tháng 12 tháng 12 tháng 12 tháng 12 tháng 12 tháng 12 tháng 12 tháng 24 tháng 12 tháng 12 tháng 24 tháng 12 tháng x x x x x x x x x x x x x x x x x x x x 12 tháng 12 tháng 60 tháng 36 tháng 12 tháng",
+     "trang_pdf": 2,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "6d5419b0d14590673865855b787343e47903ec79ad79acb0496e1e8b776e42ec",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:5",
+     "dieu": 5,
+     "noi_dung": "Điều 5. Sửa đổi, bổ sung Danh mục phương tiện đo, biện pháp kiểm soát về đo lường và chu kỳ kiểm định phương tiện đo Hàng năm, theo đề xuất của các bộ, cơ quan ngang bộ và yêu cầu quản lý nhà nước về đo lường, Tổng cục Tiêu chuẩn Đo lường Chất lượng (sau đây gọi tắt là Tổng cục) tổng hợp, trình Bộ Khoa học và Công nghệ xem xét, quyết định sửa đổi, bổ sung Danh mục phương tiện đo, biện pháp kiểm soát về đo lường đối với phương tiện đo và chu kỳ kiểm định phương tiện đo quy định tại Điều 4 của Thông tư này. Chương III PHÊ DUYỆT MẪU Mục 1 TRÌNH TỰ, THỦ TỤC PHÊ DUYỆT MẪU",
+     "trang_pdf": 6,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "a7438a747f7a365cbaf3504e412564baf736c015cd08fab2b91ecc0ba97779b0",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:6",
+     "dieu": 6,
+     "noi_dung": "Điều 6. Yêu cầu đối với việc phê duyệt mẫu 1. Việc phê duyệt mẫu bao gồm: đăng ký phê duyệt mẫu; thử nghiệm, đánh giá mẫu; quyết định phê duyệt mẫu. 2. Thử nghiệm mẫu phải do tổ chức thử nghiệm thuộc Danh mục các tổ chức thử nghiệm được Tổng cục chỉ định thực hiện. Danh mục các tổ chức thử nghiệm được chỉ định được đăng tải trên Cổng thông tin điện tử của Tổng cục. 3. Mẫu phải có cấu trúc, tính năng kỹ thuật bảo đảm ngăn ngừa tác động làm thay đổi đặc tính kỹ thuật đo lường chính trong quá trình sử dụng; phải được thử nghiệm, đánh giá và kết luận là phù hợp với yêu cầu kỹ thuật đo lường quy định. 4. Cơ sở sản xuất, nhập khẩu phương tiện đo được phê duyệt mẫu phải có biện pháp bảo đảm phương tiện đo được sản xuất hoặc nhập khẩu phù hợp với mẫu đã phê duyệt.",
+     "trang_pdf": 6,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "18c2115d4172f20846dbc6b024d3d735edd8e83d7de68fa8e18819c7ea35cb50",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:7",
+     "dieu": 7,
+     "noi_dung": "Điều 7. Hồ sơ đăng ký phê duyệt mẫu Cơ sở lập một (01) bộ hồ sơ đăng ký phê duyệt mẫu và gửi trực tiếp tại trụ sở hoặc qua đường bưu điện đến Tổng cục. Bộ hồ sơ gồm: 1. Bản đăng ký phê duyệt mẫu phương tiện đo theo Mẫu 1. ĐKPDM tại Phụ lục ban hành kèm theo Thông tư này.",
+     "trang_pdf": 6,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "0b9a8ef2f6ae4827564e674825936007d03d5245124bb2e7e4685e2fdf172678",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:8",
+     "dieu": 8,
+     "noi_dung": "Điều 8. Xử lý hồ sơ đăng ký phê duyệt mẫu 1. Trong thời hạn bảy (07) ngày làm việc kể từ ngày nhận hồ sơ, nếu hồ sơ chưa đầy đủ, hợp lệ, Tổng cục thông báo bằng văn bản cho cơ sở những nội dung cần sửa đổi, bổ sung. 2. Trường hợp trong hồ sơ có đề nghị miễn, giảm thử nghiệm mẫu nhưng không đủ căn cứ được miễn, giảm, Tổng cục thông báo bằng văn bản cho cơ sở về việc phải thử nghiệm mẫu và/hoặc bổ sung, hoàn thiện hồ sơ đăng ký phê duyệt mẫu. 3. Trong thời hạn hai mươi (20) ngày làm việc kể từ ngày nhận được thông báo của Tổng cục, nếu cơ sở chưa đủ hồ sơ để bổ sung, cơ sở phải có văn bản gửi Tổng cục nêu rõ lý do và thời hạn hoàn thành. Việc xử lý hồ sơ chỉ được tiếp tục thực hiện sau khi hồ sơ đầy đủ, hợp lệ. 4. Trong thời hạn mười ngày (10) làm việc kể từ ngày nhận đủ hồ sơ hợp lệ, Tổng cục ra quyết định phê duyệt mẫu theo quy định tại Điều 13 của Thông tư này.",
+     "trang_pdf": 7,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "25bb007eadb109db61486151c547792beee9c3114c2f2f42397b8cec4462a204",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:9",
+     "dieu": 9,
+     "noi_dung": "Điều 9. Thử nghiệm mẫu 1. Việc thử nghiệm mẫu do cơ sở đăng ký phê duyệt mẫu lựa chọn, thực hiện theo thỏa thuận với tổ chức thử nghiệm phương tiện đo được chỉ định. 2. Số lượng mẫu thử nghiệm và trình tự, thủ tục thử nghiệm mẫu thực hiện theo quy trình thử nghiệm tương ứng do Tổng cục ban hành. 3. Trường hợp mẫu chưa có quy trình thử nghiệm, Tổng cục chỉ định tổ chức thử nghiệm xây dựng, trình Tổng cục phê duyệt quy trình thử nghiệm tạm thời và tiến hành thử nghiệm mẫu. Căn cứ để xây dựng quy trình thử nghiệm tạm thời là khuyến nghị của Tổ chức đo lường pháp định quốc tế (OIML), tiêu chuẩn của Ủy ban kỹ thuật điện quốc tế (IEC), tiêu chuẩn của Tổ chức tiêu chuẩn hoá quốc tế (ISO), tiêu chuẩn quốc gia (TCVN), tiêu chuẩn cơ sở (TCCS), tiêu chuẩn của nước ngoài, quy chuẩn kỹ thuật liên quan đến mẫu.",
+     "trang_pdf": 8,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "ddf361db137ccc097dd4e6370e3dd6de27edf6c02b65850dd8af273634a2f470",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:10",
+     "dieu": 10,
+     "noi_dung": "Điều 10. Miễn, giảm thử nghiệm mẫu 1. Miễn thử nghiệm mẫu áp dụng cho một trong các trường hợp sau: a) Phương tiện đo nhập khẩu có giấy chứng nhận phù hợp của tổ chức đo lường quốc tế hoặc có giấy chứng nhận phê duyệt mẫu của cơ quan đo lường có thẩm quyền của nước ngoài và được sự thừa nhận của Tổng cục đối với kết quả thử nghiệm mẫu phương tiện đo đó; b) Phương tiện đo sản xuất hoặc nhập khẩu theo mẫu đã phê duyệt cho cơ sở khác và được cơ sở đó cho phép bằng văn bản; c) Phương tiện đo nhập khẩu trong thiết bị, dây chuyền thiết bị đồng bộ theo dự án đã được cơ quan quản lý nhà nước có thẩm quyền phê duyệt. 2. Giảm thử nghiệm mẫu được xem xét, áp dụng cho một trong các trường hợp sau: a) Phương tiện đo được cải tạo, cải tiến từ mẫu đã được phê duyệt cho cơ sở đăng ký phê duyệt mẫu nhưng làm thay đổi một hoặc một số đặc tính kỹ thuật đo lường chính so với mẫu đã được phê duyệt; b) Phương tiện đo cùng loại với mẫu đã được phê duyệt cho cơ sở đăng ký phê duyệt mẫu. Tổng cục xem xét, quyết định việc giảm và mức độ giảm thử nghiệm mẫu.",
+     "trang_pdf": 8,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "07f11380ab967250383b077cbfd5321f180d22be22736e7d9a46dfb16c3a5d22",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:11",
+     "dieu": 11,
+     "noi_dung": "Điều 11. Đánh giá mẫu 1. Việc đánh giá mẫu đã thử nghiệm do tổ chức thử nghiệm mẫu đó thực hiện. Trường hợp mẫu được miễn thử nghiệm, Tổng cục chỉ định một tổ chức thực hiện việc đánh giá mẫu. 2. Nội dung đánh giá mẫu: a) Sự phù hợp kết quả thử nghiệm mẫu so với yêu cầu kỹ thuật đo lường tương ứng; b) Sự phù hợp của cấu trúc, tính năng kỹ thuật của mẫu so với yêu cầu bảo đảm ngăn ngừa tác động làm thay đổi đặc tính kỹ thuật đo lường chính của phương tiện đo được sản xuất hoặc nhập khẩu theo mẫu đã được phê duyệt trong quá trình sử dụng; c) Sự phù hợp của các ảnh của mẫu so với yêu cầu bảo đảm so sánh, đối chiếu, kiểm tra sự phù hợp của phương tiện đo được sản xuất hoặc nhập khẩu so với mẫu đã được phê duyệt; d) Sự phù hợp của các biện pháp quản lý, kỹ thuật do cơ sở xây dựng và áp dụng với yêu cầu quy định tại Khoản 4 Điều 6 của Thông tư này. 3. Phương pháp đánh giá: a) Xem xét hồ sơ đăng ký, các tài liệu có liên quan; b) Trao đổi với chuyên gia kỹ thuật về những thông tin có liên quan; c) Kiểm tra thực tế tại cơ sở (đối với trường hợp đã thực hiện phương pháp đánh giá quy định tại các điểm a và b Khoản 3 Điều này nhưng không đủ căn cứ để kết luận).",
+     "trang_pdf": 9,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "e27668a53c6862e7c8d11dd1cba2813d464c962fca34c2d95a1039af02414940",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:12",
+     "dieu": 12,
+     "noi_dung": "Điều 12. Hồ sơ kết quả thử nghiệm, đánh giá mẫu Kết thúc việc thử nghiệm, đánh giá mẫu, tổ chức thực hiện thử nghiệm, đánh giá mẫu lập một (01) bộ hồ sơ trình Tổng cục. Hồ sơ gồm: 1. Báo cáo tổng hợp kết quả thử nghiệm, đánh giá mẫu phương tiện đo theo Mẫu 3. BCPDM tại Phụ lục ban hành kèm theo Thông tư này. 2. Giấy chứng nhận thử nghiệm, biên bản kết quả thử nghiệm theo mẫu quy định tại quy trình thử nghiệm tương ứng (đối với mẫu phải thử nghiệm theo quy định).",
+     "trang_pdf": 9,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "aedb397e75cc49e4f9bf379a844cccf57b6233811dc62e98d7fc226afcbb3b43",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:13",
+     "dieu": 13,
+     "noi_dung": "Điều 13. Quyết định phê duyệt mẫu 1. Căn cứ hồ sơ đăng ký phê duyệt mẫu và hồ sơ kết quả thử nghiệm, đánh giá mẫu hợp lệ, Tổng cục xem xét, quyết định phê duyệt mẫu cho cơ sở. Trường hợp hồ sơ của cơ sở không đạt yêu cầu, Tổng cục có văn bản từ chối phê duyệt mẫu và nêu rõ lý do. 2. Quyết định phê duyệt mẫu có các nội dung chủ yếu sau: a) Tên, địa chỉ trụ sở chính của cơ sở; b) Tên hãng sản xuất, nước sản xuất (đối với mẫu nhập khẩu); c) Ký hiệu, kiểu của mẫu; d) Đặc tính kỹ thuật đo lường chính của mẫu; đ) Ký hiệu phê duyệt mẫu; e) Thời hạn hiệu lực. 3. Thời hạn hiệu lực a) Thời hạn hiệu lực của quyết định phê duyệt mẫu, quyết định gia hạn là mười (10) năm kể từ ngày ký; b) Thời hạn hiệu lực của quyết định điều chỉnh lấy theo quyết định phê duyệt đã cấp gần nhất trước đó. 4. Ký hiệu phê duyệt mẫu được quy định trong Mẫu 4. KHPDM tại Phụ lục ban hành kèm theo Thông tư này. 5. Quyết định phê duyệt mẫu được gửi cho cơ sở, Chi cục Tiêu chuẩn Đo lường Chất lượng địa phương nơi cơ sở đăng ký trụ sở chính. 6. Quyết định và hình ảnh của mẫu đã phê duyệt được đăng tải trên Cổng thông tin điện tử của Tổng cục.",
+     "trang_pdf": 9,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "c06e8455ee092d3dfa7a99ae6df50225524e5e0462a9ccd7748486f42cde4d49",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:14",
+     "dieu": 14,
+     "noi_dung": "Điều 14. Lưu giữ hồ sơ của mẫu đã được phê duyệt 1. Bộ hồ sơ của mẫu đã được phê duyệt gồm: Quyết định phê duyệt mẫu, hồ sơ đăng ký phê duyệt mẫu quy định tại Điều 7 và hồ sơ kết quả thử nghiệm, đánh giá mẫu quy định tại Điều 12 của Thông tư này. 2. Một (01) bộ hồ sơ được lưu giữ tại Tổng cục. Cơ sở chịu trách nhiệm lập một (01) bộ hồ sơ của mẫu đã được phê duyệt và lưu giữ tại cơ sở. 3. Thời hạn lưu giữ là năm (05) năm sau khi các quyết định phê duyệt mẫu, quyết định điều chỉnh, quyết định gia hạn hết hiệu lực. Mục 2 GIA HẠN HIỆU LỰC, ĐIỀU CHỈNH NỘI DUNG, ĐÌNH CHỈ, HỦY BỎ CỦA QUYẾT ĐỊNH PHÊ DUYỆT MẪU",
+     "trang_pdf": 10,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "c21d2c86fc028d373b810849a77ae26082a77a04eb15a131356bb857f2976d71",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:15",
+     "dieu": 15,
+     "noi_dung": "Điều 15. Gia hạn hiệu lực của quyết định phê duyệt mẫu 1. Việc gia hạn hiệu lực chỉ thực hiện một (01) lần đối với một (01) quyết định phê duyệt mẫu. 2. Một (01) tháng trước khi quyết định phê duyệt mẫu hết hiệu lực, nếu có nhu cầu, cơ sở lập một (01) bộ hồ sơ đề nghị gia hạn và gửi trực tiếp tại trụ sở hoặc qua đường bưu điện đến Tổng cục. Bộ hồ sơ gồm: a) Đề nghị gia hạn hiệu lực của quyết định phê duyệt mẫu phương tiện đo theo Mẫu 5. ĐNGHPDM của Phụ lục ban hành kèm theo Thông tư này; b) Bản sao (có xác nhận sao y bản chính của cơ sở) quyết định phê duyệt mẫu. 3. Căn cứ hồ sơ đề nghị, Tổng cục xem xét, quyết định gia hạn hiệu lực của quyết định phê duyệt mẫu (sau đây gọi tắt là quyết định gia hạn) theo quy định tại Điều 13 của Thông tư này. 4. Quyết định gia hạn và hồ sơ đề nghị gia hạn hiệu lực được lưu giữ theo quy định tại Điều 14 của Thông tư này.",
+     "trang_pdf": 10,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "13d794a8b2a09a5aab26fb6f4127e53832f28b7ba8078d78dabec87861dcd929",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:16",
+     "dieu": 16,
+     "noi_dung": "Điều 16. Điều chỉnh nội dung của quyết định phê duyệt mẫu 1. Trường hợp đề nghị thay đổi về tên, địa chỉ trụ sở chính của cơ sở có mẫu đã được phê duyệt a) Cơ sở lập một (01) bộ hồ sơ đề nghị điều chỉnh và gửi trực tiếp tại trụ sở hoặc qua đường bưu điện đến Tổng cục. Bộ hồ sơ gồm: - Công văn đề nghị điều chỉnh; - Tài liệu có liên quan đến nội dung đề nghị điều chỉnh. b) Trong thời hạn bảy (07) ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ, Tổng cục xem xét, ban hành quyết định điều chỉnh theo quy định tại Điều 13 của Thông tư này đối với nội dung điều chỉnh. 2. Trường hợp đề nghị điều chỉnh các nội dung liên quan đến quy định tại điểm b, điểm c, điểm d Khoản 2 Điều 13 của Thông tư này a) Cơ sở lập một (01) bộ hồ sơ đề nghị điều chỉnh và gửi trực tiếp tại trụ sở hoặc qua đường bưu điện đến Tổng cục. Bộ hồ sơ gồm: - Công văn nêu rõ nội dung đề nghị điều chỉnh; - Các tài liệu liên quan đến nội dung đề nghị điều chỉnh. b) Trong thời hạn bảy (07) ngày làm việc kể từ ngày nhận hồ sơ hợp lệ, Tổng cục xem xét, có văn bản hướng dẫn cơ sở thực hiện việc phê duyệt mẫu mới hoặc ban hành quyết định điều chỉnh theo quy định tại Điều 13 của Thông tư này đối với nội dung điều chỉnh. 3. Quyết định điều chỉnh và hồ sơ đề nghị điều chỉnh được lưu giữ theo quy định tại Điều 14 của Thông tư này.",
+     "trang_pdf": 11,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "58d91cc8898fef126cf19bae483a94aaa164b25bb0d3c3ffeb2792bdc45ef0f5",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:17",
+     "dieu": 17,
+     "noi_dung": "Điều 17. Đình chỉ hiệu lực của quyết định phê duyệt mẫu 1. Đình chỉ hiệu lực một phần hoặc toàn bộ quyết định phê duyệt mẫu áp dụng cho các trường hợp sau đây: a) Cơ sở không hoàn thành trách nhiệm theo quy định tại Điều 23 của Thông tư này gây hậu quả nghiêm trọng; b) Cơ sở có văn bản đề nghị đình chỉ hiệu lực của quyết định phê duyệt mẫu.",
+     "trang_pdf": 11,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "e6e55b766b4bf22dd0bf6b419fd98c59e10f85032f1d0bd26ab3c9ca6fcf294b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:18",
+     "dieu": 18,
+     "noi_dung": "Điều 18. Hủy bỏ hiệu lực của quyết định phê duyệt mẫu 1. Hủy bỏ hiệu lực của quyết định phê duyệt mẫu được áp dụng cho các trường hợp sau đây: a) Cơ sở có mẫu phê duyệt bị phá sản, giải thể hoặc vi phạm pháp luật nghiêm trọng; b) Cơ sở có quyết định đình chỉ đã quá thời hạn đình chỉ nhưng không hoàn thành việc khắc phục hậu quả; c) Cơ sở có văn bản đề nghị không tiếp tục sản xuất, nhập khẩu phương tiện đo theo mẫu đã được phê duyệt. 2. Tổng cục ban hành quyết định hủy bỏ hiệu lực của quyết định phê duyệt mẫu (gọi tắt là quyết định hủy bỏ). 3. Quyết định hủy bỏ được gửi cho cơ sở, Chi cục Tiêu chuẩn Đo lường Chất lượng địa phương nơi cơ sở đăng ký trụ sở chính và được đăng tải trên Cổng thông tin điện tử của Tổng cục. Chương IV KIỂM ĐỊNH PHƯƠNG TIỆN ĐO Mục 1 YÊU CẦU CHUNG ĐỐI VỚI KIỂM ĐỊNH",
+     "trang_pdf": 12,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "6c69e0c387c115442622e3d900a4ce9c90c43b6b86f08fa78d0c5eef9b86d471",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:19",
+     "dieu": 19,
+     "noi_dung": "Điều 19. Các chế độ kiểm định 1. Kiểm định ban đầu là việc kiểm định lần đầu tiên đối với phương tiện đo trước khi đưa vào sử dụng. 2. Kiểm định định kỳ là việc kiểm định theo chu kỳ quy định tại Điều 4 của Thông tư này đối với phương tiện đo trong quá trình sử dụng. Kiểm định đối chứng là hình thức kiểm định định kỳ được thực hiện theo yêu cầu quy định tại Mục 2 Chương IV của Thông tư này. 3. Kiểm định sau sửa chữa là việc kiểm định đối với phương tiện đo thuộc một trong các trường hợp sau đây: a) Phương tiện đo được sửa chữa do không bảo đảm yêu cầu kỹ thuật đo lường quy định; b) Chứng chỉ kiểm định (dấu kiểm định, tem kiểm định, giấy chứng nhận kiểm định) của phương tiện đo bị mất, bị hỏng hoặc hư hại khác nhưng cấu trúc và các đặc tính kỹ thuật đo lường của phương tiện đo không bị thay đổi so với mẫu đã được phê duyệt; c) Theo kết luận thanh tra, kiểm tra của cơ quan, người có thẩm quyền; d) Người sử dụng phương tiện đo phát hiện dấu hiệu có khả năng phương tiện đo không bảo đảm yêu cầu kỹ thuật đo lường quy định và đề nghị kiểm định lại.",
+     "trang_pdf": 13,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "c807b97af0489fb473cf84eb055e4bb7871e1b653d67889e465246051bf5a713",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:20",
+     "dieu": 20,
+     "noi_dung": "Điều 20. Yêu cầu đối với thực hiện kiểm định 1. Việc kiểm định do cơ sở có phương tiện đo cần kiểm định lựa chọn, thực hiện theo thỏa thuận với tổ chức kiểm định được chỉ định có phạm vi kiểm định phù hợp thuộc Danh mục các tổ chức kiểm định được chỉ định. Danh mục các tổ chức kiểm định được chỉ định được đăng tải trên Cổng thông tin điện tử của Tổng cục. 2. Việc kiểm định do kiểm định viên đo lường của tổ chức kiểm định được chỉ định thực hiện. Kiểm định viên đo lường phải được chứng nhận và cấp thẻ theo quy định. 3. Việc kiểm định được thực hiện theo trình tự, thủ tục quy định tại quy trình kiểm định phương tiện đo tương ứng do Tổng cục ban hành.",
+     "trang_pdf": 13,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "2b8fbcbeca2dba91fff323aacd06fd1dab363c0a1703fedf234716e0eb37c279",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:21",
+     "dieu": 21,
+     "noi_dung": "Điều 21. Phương tiện đo phải được kiểm định đối chứng 1. Phương tiện đo phải được kiểm định đối chứng bao gồm: a) Công tơ điện; b) Đồng hồ nước lạnh. 2. Theo yêu cầu quản lý nhà nước từng giai đoạn, Tổng cục kiến nghị Bộ Khoa học và Công nghệ sửa đổi, bổ sung phương tiện đo phải được kiểm định đối chứng tại Khoản 1 Điều này.",
+     "trang_pdf": 14,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "66ffbf81a25a707aeeb5ed9c90255e16652cc907ead6f0ed64c8e15a19f9670c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:22",
+     "dieu": 22,
+     "noi_dung": "Điều 22. Yêu cầu đối với kiểm định đối chứng 1. Tổ chức được giao thực hiện kiểm định đối chứng (gọi tắt là tổ chức kiểm định đối chứng) phải bảo đảm các yêu cầu sau đây: a) Tổ chức kiểm định đối chứng phải thuộc Danh mục các tổ chức kiểm định được Tổng cục chỉ định quy định tại Khoản 1 Điều 20 của Thông tư này; b) Về số lượng: không ít hơn hai (02) tổ chức cho một (01) loại phương tiện đo phải được kiểm định đối chứng trên địa bàn một (01) tỉnh, thành phố trực thuộc Trung ương. 2. Số lượng phương tiện đo được kiểm định tại từng tổ chức kiểm định đối chứng được xác định trên tổng số phương tiện đo phải được kiểm định đối chứng trong một (01) năm trên địa bàn một (01) tỉnh, thành phố trực thuộc Trung ương và yêu cầu quản lý nhà nước về đo lường tại địa phương đó. 3. Việc xác định và thông báo cụ thể số lượng và tên các tổ chức kiểm định đối chứng, số lượng phương tiện đo phải được kiểm định đối chứng tại từng tổ chức kiểm định đối chứng trên địa bàn địa phương do Tổng cục thực hiện sau khi tham khảo ý kiến của Chi cục Tiêu chuẩn Đo lường Chất lượng địa phương đó. 4. Kiểm định đối chứng được thực hiện theo quy định tại các Khoản 2, 3, 4 ,5, 6 và 7 Điều 20 của Thông tư này. Chương V TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC VỀ ĐO LƯỜNG, TỔ CHỨC, CÁ NHÂN",
+     "trang_pdf": 14,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "735539977c9489e7e6373f18a983d0be4466e0777f6d242984564850866e0ad5",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:23",
+     "dieu": 23,
+     "noi_dung": "Điều 23. Trách nhiệm của cơ sở sản xuất, nhập khẩu phương tiện đo 1. Thực hiện quy định về phê duyệt mẫu phương tiện đo tại Chương II và Chương III của Thông tư này khi sản xuất, nhập khẩu phương tiện đo. 2. Sản xuất, nhập khẩu phương tiện đo theo mẫu đã được phê duyệt. 3. Thực hiện các biện pháp ngăn ngừa, phòng chống sự can thiệp làm thay đổi đặc tính kỹ thuật đo lường chính của phương tiện đo trong quá trình sử dụng. 4. Thực hiện việc kiểm định ban đầu đối với phương tiện đo theo quy định tại Chương IV của Thông tư này. 5. Chấp hành việc thanh tra, kiểm tra về đo lường của cơ quan nhà nước có thẩm quyền theo quy định của pháp luật. 6. Thực hiện quy định tại Thông tư này và các quy định khác của pháp luật có liên quan. 7. Định kỳ hàng năm trước ngày 31 tháng 3 hoặc đột xuất theo yêu cầu quản lý lập báo cáo hoạt động tình hình sản xuất, nhập khẩu phương tiện đo gửi về Tổng cục.",
+     "trang_pdf": 15,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "315822990f8f819f72692db77ff05c6430563fe27b551d58bdf3f91374bd2626",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:24",
+     "dieu": 24,
+     "noi_dung": "Điều 24. Trách nhiệm của cơ sở kinh doanh phương tiện đo 1. Kinh doanh phương tiện đo đã được phê duyệt mẫu theo quy định. 2. Thông tin cho khách hàng về các đặc tính kỹ thuật đo lường của phương tiện đo. 3. Chấp hành việc thanh tra, kiểm tra về đo lường của cơ quan nhà nước có thẩm quyền theo quy định của pháp luật.",
+     "trang_pdf": 15,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "ce41f303d98b5e9de2c22580d3fee08eaf36962395a05e0f2d0da890223ed772",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:25",
+     "dieu": 25,
+     "noi_dung": "Điều 25. Trách nhiệm của cơ sở sử dụng phương tiện đo 1. Bảo đảm các điều kiện bảo quản, sử dụng phương tiện đo theo quy định của nhà sản xuất, yêu cầu kỹ thuật đo lường của cơ quan nhà nước về đo lường có thẩm quyền. 2. Thực hiện việc kiểm định định kỳ, kiểm định sau sửa chữa đối với phương tiện đo trong quá trình sử dụng theo quy định tại Chương IV của Thông tư này. 3. Tuân thủ yêu cầu về trình độ nghiệp vụ, chuyên môn, kinh nghiệm nghề nghiệp đối với người sử dụng phương tiện đo khi thực hiện phép đo nhóm 2 theo quy định của cơ quan quản lý nhà nước về đo lường có thẩm quyền. 4. Bảo đảm điều kiện theo quy định để người có quyền và nghĩa vụ liên quan giám sát, kiểm tra việc thực hiện phép đo, phương pháp đo, phương tiện đo, lượng hàng hóa. 5. Chấp hành việc thanh tra, kiểm tra về đo lường của cơ quan nhà nước có thẩm quyền theo quy định của pháp luật.",
+     "trang_pdf": 16,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "9793579dc9ae81bcb092ef0f15aeb71bdfd04a3e8c44d0b761c5a6df37aa28e2",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:26",
+     "dieu": 26,
+     "noi_dung": "Điều 26. Trách nhiệm của tổ chức kiểm định, thử nghiệm phương tiện đo được chỉ định 1. Thực hiện việc kiểm định, thử nghiệm phương tiện đo theo quy định tại Thông tư này. 2. Thực hiện yêu cầu kiểm định, thử nghiệm phương tiện đo của khách hàng trừ trường hợp bất khả kháng. 3. Thực hiện việc chế tạo và quản lý sử dụng chứng chỉ kiểm định, thử nghiệm theo quy định. 4. Quản lý hoạt động kiểm định, thử nghiệm phương tiện đo của kiểm định viên đo lường, nhân viên thử nghiệm. 5. Chấp hành việc thanh tra, kiểm tra về đo lường của cơ quan nhà nước có thẩm quyền theo quy định của pháp luật. 6. Định kỳ hàng năm trước ngày 31 tháng 3 hoặc đột xuất theo yêu cầu quản lý nhà nước, lập báo cáo hoạt động kiểm định, thử nghiệm gửi về Tổng cục và Chi cục Tiêu chuẩn Đo lường Chất lượng địa phương nơi tổ chức kiểm định, thử nghiệm đăng ký trụ sở chính.",
+     "trang_pdf": 16,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "2d034a94611a8c569b74fb85c5fbc396881b424bbf3f33386fd60b7fef7cd7ec",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:27",
+     "dieu": 27,
+     "noi_dung": "Điều 27. Trách nhiệm của Tổng cục Tiêu chuẩn Đo lường Chất lượng 1. Ban hành văn bản kỹ thuật đo lường Việt Nam về yêu cầu kỹ thuật đo lường, quy trình kiểm định, quy trình thử nghiệm phương tiện đo. 2. Phê duyệt mẫu phương tiện đo. 3. Chỉ định tổ chức kiểm định phương tiện đo, tổ chức thử nghiệm phương tiện đo theo quy định. 4. Định kỳ hằng năm trước ngày 30 tháng 6 hoặc đột xuất theo yêu cầu quản lý nhà nước, thông báo bằng văn bản tới Chi cục Tiêu chuẩn Đo lường Chất lượng địa phương và các tổ chức, cá nhân có liên quan về số lượng phương tiện đo phải được kiểm định đối chứng và tổ chức được chỉ định thực hiện kiểm định đối chứng trên địa bàn địa phương. 5. Thanh tra, kiểm tra theo quy định của pháp luật đối với việc thực hiện Thông tư này.",
+     "trang_pdf": 17,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "2618f70da1a69cb157a4c464c0fe16937d91e20111cb888ebd203fac377c059e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:28",
+     "dieu": 28,
+     "noi_dung": "Điều 28. Trách nhiệm của Sở Khoa học và Công nghệ các tỉnh, thành phố trực thuộc Trung ương 1. Chỉ đạo Chi cục Tiêu chuẩn Đo lường Chất lượng thực hiện kiểm tra nhà nước về đo lường đối với phương tiện đo trong phạm vi trách nhiệm được quy định tại Khoản 3 Điều 13 của Nghị định số 86/2012/NĐ-CP ngày 19/10/2012 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đo lường. 2. Chỉ đạo Thanh tra Sở thực hiện thanh tra, kiểm tra việc chấp hành pháp luật về đo lường trên địa bàn, giải quyết khiếu nại, tố cáo và xử lý vi phạm về đo lường theo quy định của pháp luật.",
+     "trang_pdf": 17,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "9d952d77f17ccf7520f9692479a3f21cf211868f18aa31d0c93b9b349d884a02",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:29",
+     "dieu": 29,
+     "noi_dung": "Điều 29. Trách nhiệm của Chi cục Tiêu chuẩn Đo lường Chất lượng các tỉnh, thành phố trực thuộc Trung ương 1. Thông tin, tuyên truyền, hướng dẫn các tổ chức, cá nhân có liên quan thực hiện các quy định của Thông tư này. 2. Kiểm tra nhà nước về đo lường đối với phương tiện đo trên địa bàn trong phạm vi trách nhiệm được quy định tại Khoản 3 Điều 13 của Nghị định số 86/2012/NĐ-CP ngày 19/10/2012 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đo lường. 3. Định kỳ hàng năm trước ngày 30 tháng 5 hoặc đột xuất theo yêu cầu quản lý nhà nước, lập báo cáo tình hình thực hiện kiểm định đối chứng, đề xuất về số lượng phương tiện đo phải được kiểm định đối chứng, tổ chức được chỉ định thực hiện kiểm định đối chứng trên địa bàn địa phương và gửi về Tổng cục và Sở Khoa học và Công nghệ địa phương. Chương VI ĐIỀU KHOẢN THI HÀNH",
+     "trang_pdf": 17,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "3340dfd201442a654c74cd51b6c7bf7edc1ab8bc7483e0b7688d3c844ad84f1f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:30",
+     "dieu": 30,
+     "noi_dung": "Điều 30. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành từ ngày 15 tháng 11 năm 2013. 2. Bãi bỏ hiệu lực của các văn bản sau đây: a) Quyết định số 1073/QĐ-BKHCNMT ngày 17/5/2002 của Bộ trưởng Bộ Khoa học, Công nghệ và Môi trường (nay là Bộ Khoa học và Công nghệ) về việc ban hành Quy trình kiểm định phương tiện đo; b) Quyết định số 65/2002/QĐ-BKHCNMT ngày 19/8/2002 của Bộ trưởng Bộ Khoa học, Công nghệ và Môi trường (nay là Bộ Khoa học và Công nghệ) quy định về việc ban hành “Danh mục phương tiện đo phải kiểm định và việc đăng ký kiểm định”; c) Quyết định số 22/2006/QĐ-BKHCN ngày 10/11/2006 của Bộ trưởng Bộ Khoa học và Công nghệ quy định về việc phê duyệt mẫu phương tiện đo; d) Quyết định số 13/2007/QĐ-BKHCN ngày 06/7/2007 của Bộ trưởng Bộ Khoa học và Công nghệ ban hành “Danh mục phương tiện đo phải kiểm định”; đ) Quyết định số 25/2007/QĐ-BKHCN ngày 05/10/2007 của Bộ trưởng Bộ Khoa học và Công nghệ quy định về việc áp dụng Quy trình và chu kỳ kiểm định đối với các phương tiện đo thuộc Danh mục phương tiện đo phải kiểm định; e) Quyết định số 11/2008/QĐ-BKHCN ngày 29/8/2008 của Bộ trưởng Bộ Khoa học và Công nghệ sửa đổi, bổ sung “Danh mục phương tiện đo phải kiểm định” ban hành kèm theo Quyết định số 13/2007/QĐ-BKHCN ngày 06/7/2007; g) Thông tư số 14/2011/TT-BKHCN ngày 30/6/2011 của Bộ trưởng Bộ Khoa học và Công nghệ sửa đổi, bổ sung một số điều của Quyết định số 22/2006/QĐBKHCN ngày 10/11/2006 của Bộ trưởng Bộ Khoa học và Công nghệ quy định về việc phê duyệt mẫu phương tiện đo.",
+     "trang_pdf": 18,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "ed2e5402daf70d999a6740147b48bfde1bbc126b18891566a93041dd5ad4fd86",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:31",
+     "dieu": 31,
+     "noi_dung": "Điều 31. Điều khoản chuyển tiếp 1. Phương tiện đo đã được sử dụng trước thời điểm có hiệu lực của Thông tư này nhưng chưa được phê duyệt mẫu theo quy định, cơ sở sử dụng phương tiện đo lập hồ sơ đăng ký phê duyệt mẫu theo quy định tại các Khoản 1, 2, 3, 4 Điều 7 của Thông tư này và gửi về Tổng cục. Căn cứ số lượng, chủng loại phương tiện đo được đề nghị phê duyệt, Tổng cục xem xét, quyết định kiểm tra hồ sơ hoặc kiểm tra, đánh giá thực tế tại nơi sử dụng để quyết định phê duyệt mẫu cho cơ sở. Chi phí đánh giá thực tế do cơ sở bảo đảm. 2. Cơ sở sản xuất, nhập khẩu phương tiện đo có chứng chỉ phê duyệt mẫu còn hiệu lực theo Quyết định số 22/2006/QĐ-BKHCN ngày 10 tháng 11 năm 2006 của Bộ trưởng Bộ Khoa học và Công nghệ được tiếp tục sản xuất, nhập khẩu phương tiện đo phù hợp với mẫu đã phê duyệt và theo các quy định tại Thông tư này cho đến thời điểm hết hiệu lực của chứng chỉ phê duyệt mẫu đã cấp cho cơ sở.",
+     "trang_pdf": 18,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "3236bf4c4dbfcdfcda1b37dbb708378ca8862df74bb442ead62e476289456fdd",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:23-2013-tt-bkhcn:d:32",
+     "dieu": 32,
+     "noi_dung": "Điều 32. Tổ chức thực hiện 1. Tổng cục Tiêu chuẩn Đo lường Chất lượng hướng dẫn và tổ chức thực hiện Thông tư này. 2. Cơ quan nhà nước, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này. 3. Trong quá trình thực hiện, nếu phát sinh những khó khăn, vướng mắc đề nghị phản ánh về Bộ Khoa học và Công nghệ để xem xét, giải quyết./.",
+     "trang_pdf": 19,
+     "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8",
+     "van": "947658de86e404988d279db0149c30ffb299a09dfaed3e5b9445c82a6273979e",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -102336,6 +102836,440 @@
      "noi_dung": "Điều 5. Trách nhiệm thi hành Bộ trưởng Bộ Nội vụ, các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này.",
      "trang_pdf": 13,
      "van": "e4d21e3b9b9005561210db0ecf809a1b50e2dbf9bff01cf4eed973e5f68f1c84",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "28/2013/TT-BKHCN",
+   "slug": "28-2013-tt-bkhcn",
+   "ten": "Quy định kiểm tra nhà nước về đo lường",
+   "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+   "hieu_luc_tu": "2014-06-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2013-tt-bkhcn-8215.htm",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Phạm vi điều chỉnh 1. Thông tư này quy định kiểm tra nhà nước về đo lường bao gồm: a) Kiểm tra đối với phương tiện đo, phép đo, lượng của hàng đóng gói sẵn khi nhập khẩu, trong sản xuất, trên thị trường hoặc trong sử dụng; b) Kiểm tra hoạt động kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường. 2. Kiểm tra đối với phương tiện đo, chuẩn đo lường, phép đo bức xạ, hạt nhân, kiểm tra hoạt động kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường bức xạ, hạt nhân, kiểm tra đối với hoạt động đo lường đặc thù thuộc lĩnh vực quốc phòng, an ninh được quy định tại văn bản quy phạm pháp luật khác.",
+     "trang_pdf": 1,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "e4b6469e941e0292f4d17727142617160e767daa63f8b64e9fe636c215589a20",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Đối tượng áp dụng 1. Cơ quan thực hiện kiểm tra. 2. Tổ chức, cá nhân nhập khẩu, sản xuất, lưu thông trên thị trường phương tiện đo, hàng đóng gói sẵn. 3. Tổ chức, cá nhân sử dụng phương tiện đo, thực hiện phép đo. 4. Tổ chức được chỉ định giữ chuẩn quốc gia. 5. Tổ chức cung cấp dịch vụ kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường. 6. Tổ chức kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường được chỉ định. 7. Cơ quan nhà nước, tổ chức, cá nhân khác có liên quan.",
+     "trang_pdf": 1,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "5e62dfa351637456867854a382ee49ec152ec0fde52a8392b4056aad0d4eef3a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Giải thích từ ngữ Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau: 1. Chuẩn đo lường là phương tiện kỹ thuật để thể hiện, duy trì đơn vị đo của đại lượng đo và được dùng làm chuẩn để so sánh với phương tiện đo hoặc chuẩn đo lường khác. Chất chuẩn là một loại chuẩn đo lường đặc biệt có độ đồng nhất và ổn định nhất định đối với một hoặc một số thuộc tính. Chất chuẩn được sử dụng để hiệu chuẩn, kiểm định thiết bị, phương tiện đo, đánh giá phương pháp đo hoặc để xác định giá trị về thành phần, tính chất của vật liệu hoặc chất khác. 2. Phương tiện đo là phương tiện kỹ thuật để thực hiện phép đo. 3. Phạm vi đo là khoảng giá trị mức đo (từ mức đo nhỏ nhất đến mức đo lớn nhất) của phương tiện đo theo công bố của nhà sản xuất phương tiện đo. 4. Phép đo là tập hợp những thao tác để xác định giá trị đo của đại lượng cần đo. 5. Hàng đóng gói sẵn theo định lượng (sau đây gọi là hàng đóng gói sẵn) là hàng hóa được định lượng theo đơn vị đo khối lượng, thể tích, chiều dài, diện tích hoặc theo số đếm, được đóng gói và ghi định lượng trên nhãn hàng hóa mà không có sự chứng kiến của bên mua. 6. Kiểm định là hoạt động đánh giá, xác nhận đặc tính kỹ thuật đo lường của phương tiện đo theo yêu cầu kỹ thuật đo lường. 7. Hiệu chuẩn là hoạt động xác định, thiết lập mối quan hệ giữa giá trị đo của chuẩn đo lường, phương tiện đo với giá trị đo của đại lượng cần đo. 8. Thử nghiệm là việc xác định một hoặc một số đặc tính kỹ thuật đo lường của phương tiện đo, chuẩn đo lường. 9. Yêu cầu kỹ thuật đo lường là tập hợp các quy định về đặc tính kỹ thuật đo lường của chuẩn đo lường, phương tiện đo, phép đo hoặc lượng của hàng đóng gói sẵn do tổ chức, cá nhân công bố hoặc do cơ quan nhà nước có thẩm quyền quy định.",
+     "trang_pdf": 2,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "24a40672afc6e91c4f73c7d8db3bd45d94fd1afd4ddcf472f0bd56fd359412f3",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Hình thức kiểm tra nhà nước về đo lường, biện pháp kiểm tra đặc thù 1. Hình thức kiểm tra nhà nước về đo lường a) Kiểm tra thường xuyên được tiến hành theo chương trình, kế hoạch đã được cơ quan quản lý nhà nước về đo lường có thẩm quyền phê duyệt; b) Kiểm tra đột xuất được tiến hành khi giải quyết tranh chấp, khiếu nại, tố cáo, khi có dấu hiệu vi phạm pháp luật về đo lường hoặc khi có yêu cầu của cơ quan nhà nước có thẩm quyền. 2. Kiểm tra đặc thù là biện pháp nghiệp vụ kiểm tra có sử dụng phương tiện giao thông, trang thiết bị, phương tiện kỹ thuật chuyên dùng thực hiện lấy mẫu, kiểm tra trước khi xuất trình quyết định kiểm tra theo yêu cầu của cơ quan quản lý nhà nước về đo lường.",
+     "trang_pdf": 2,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "074e16bbc986c5eaa51ea356a2f7ca314ebf8c76da92205aaaeb86dda955b64c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:5",
+     "dieu": 5,
+     "noi_dung": "Điều 5. Phương thức kiểm tra nhà nước về đo lường 1. Kiểm tra nhà nước về đo lường được tổ chức thực hiện theo phương thức đoàn kiểm tra. 2. Đoàn kiểm tra do Thủ trưởng cơ quan thực hiện kiểm tra thành lập trong quyết định kiểm tra nhà nước về đo lường (theo Mẫu 4. QĐKTĐL tại Phụ lục ban hành kèm theo Thông tư này). 3. Thành phần của đoàn kiểm tra bao gồm: Trưởng đoàn và thành viên. Số lượng thành viên đoàn kiểm tra tùy thuộc vào nội dung kiểm tra và do Thủ trưởng cơ quan thực hiện kiểm tra quyết định. 4. Trưởng đoàn là cán bộ quản lý thuộc cơ quan thực hiện kiểm tra. Trưởng đoàn chịu trách nhiệm tổ chức thực hiện nhiệm vụ của đoàn; phân công trách nhiệm cụ thể cho từng thành viên; chịu trách nhiệm về kết quả kiểm tra; tổ chức thực hiện lập biên bản kiểm tra hoặc biên bản vi phạm hành chính theo quy định; thông qua hồ sơ, biên bản để trình cơ quan ra quyết định kiểm tra, chuyển cho cơ quan, người có thẩm quyền xử lý theo quy định của pháp luật. 5. Thành viên a) Cán bộ kỹ thuật có chuyên môn phù hợp với lĩnh vực đo lường cần kiểm tra và làm nhiệm vụ kiểm tra về kỹ thuật đo lường; b) Người của cơ quan thực hiện kiểm tra, người được giao nhiệm vụ thanh tra chuyên ngành, thanh tra viên khoa học và công nghệ, công an, quản lý thị trường, người của cơ quan, tổ chức khác được cử tham gia đoàn kiểm tra và thực hiện nhiệm vụ theo phân công của Trưởng đoàn kiểm tra. 6. Thành viên đoàn kiểm tra chịu trách nhiệm về kết quả kiểm tra, xử lý theo phân công và quy định của pháp luật. 7. Trưởng đoàn, cán bộ kỹ thuật quy định tại Điểm a và người của cơ quan thực hiện kiểm tra quy định tại Điểm b Khoản 5 Điều này phải có chứng chỉ hoàn thành khóa đào tạo nghiệp vụ kiểm tra nhà nước về đo lường do Tổng cục Tiêu chuẩn Đo lường Chất lượng tổ chức.",
+     "trang_pdf": 3,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "6d31f74a0dae8f1dc8b1a39999a65c1feb7b53c892999963312bd674f5906a2a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:6",
+     "dieu": 6,
+     "noi_dung": "Điều 6. Xử lý vi phạm hành chính trong quá trình kiểm tra nhà nước về đo lường Trong quá trình kiểm tra, nếu phát hiện vi phạm hành chính, việc xử lý thực hiện như sau: 1. Trường hợp đoàn kiểm tra không có thành viên là thanh tra viên khoa học và công nghệ, người được giao nhiệm vụ thanh tra chuyên ngành, công an, quản lý thị trường hoặc người có thẩm quyền thì trưởng đoàn kiểm tra lập biên bản vi phạm hành chính (theo Mẫu 11. BBVPHC tại Phụ lục ban hành kèm theo Thông tư này) và đề nghị cơ quan thực hiện kiểm tra chuyển hồ sơ và kiến nghị người có thẩm quyền hoặc cơ quan nhà nước có thẩm quyền xử lý theo quy định của pháp luật về xử lý vi phạm hành chính. Hồ sơ chuyển người có thẩm quyền hoặc cơ quan nhà nước có thẩm quyền xử lý vi phạm hành chính bao gồm: Công văn chuyển hồ sơ của cơ quan thực hiện kiểm tra, quyết định kiểm tra, biên bản kiểm tra, các văn bản, tài liệu và chứng cứ vi phạm hành chính (nếu có), biên bản vi phạm hành chính. 2. Trường hợp đoàn kiểm tra có thành viên là thanh tra viên khoa học và công nghệ, người được giao nhiệm vụ thanh tra chuyên ngành, công an, quản lý thị trường hoặc người có thẩm quyền thì thành viên này lập biên bản vi phạm hành chính và xử lý theo quy định của pháp luật. 3. Người có thẩm quyền, cơ quan nhà nước có thẩm quyền xử lý vi phạm hành chính có trách nhiệm xem xét, xử lý theo quy định của pháp luật. Quyết định xử phạt vi phạm hành chính được gửi cho cơ quan thực hiện kiểm tra để phối hợp. Chương II KIỂM TRA KHI NHẬP KHẨU",
+     "trang_pdf": 3,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "764acc05faa5cea28c5072cb169242b852880abaf5f05f2d9597d22a4c1c5dda",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:7",
+     "dieu": 7,
+     "noi_dung": "Điều 7. Đối tượng kiểm tra khi nhập khẩu 1. Phương tiện đo phải phê duyệt mẫu thuộc Danh mục phương tiện đo nhóm 2 quy định tại Thông tư số 23/2013/TT-BKHCN ngày 26 tháng 9 năm 2013 của Bộ trưởng Bộ Khoa học và Công nghệ quy định về đo lường đối với phương tiện đo nhóm 2 (gọi tắt là phương tiện đo nhóm 2 phải phê duyệt mẫu). 2. Hàng đóng gói sẵn thuộc Danh mục hàng đóng gói sẵn nhóm 2 tại Thông tư của Bộ trưởng Bộ Khoa học và Công nghệ quy định về đo lường đối với lượng của hàng đóng gói sẵn (gọi tắt là hàng đóng gói sẵn nhóm 2). 3. Phương tiện đo, hàng đóng gói sẵn thuộc một trong các trường hợp sau đây: a) Có thông báo của cơ quan thực hiện kiểm tra trên thị trường, trong sử dụng về việc không phù hợp với yêu cầu kỹ thuật đo lường quy định và đề nghị tăng cường kiểm tra khi nhập khẩu; b) Theo yêu cầu của cơ quan quản lý nhà nước về đo lường; c) Thông tin, cảnh báo của tổ chức, cá nhân trong nước, nước ngoài về phương tiện đo, hàng đóng gói sẵn không bảo đảm yêu cầu kỹ thuật đo lường có nguy cơ xâm phạm quyền và lợi ích chính đáng của tổ chức, cá nhân khác; d) Kết quả khảo sát về đo lường đối với phương tiện đo, hàng đóng gói sẵn trên thị trường, trong sử dụng phát hiện sự không bảo đảm yêu cầu kỹ thuật đo lường theo quy định.",
+     "trang_pdf": 4,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "e3bbe6a2cfa726b7a19b814e4530f3c32cc707e3101fac69a1c01a6c36e5e58c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:8",
+     "dieu": 8,
+     "noi_dung": "Điều 8. Miễn kiểm tra khi nhập khẩu Miễn kiểm tra khi nhập khẩu đối với phương tiện đo, hàng đóng gói sẵn là: Hành lý cá nhân, hàng hóa ngoại giao, hàng triển lãm hội chợ, quà biếu; hàng hóa, vật tư thiết bị tạm nhập - tái xuất; hàng quá cảnh chuyển khẩu; hàng gửi kho ngoại quan; hàng doanh nghiệp Việt Nam gia công cho thương nhân nước ngoài; vật tư thiết bị máy móc nhập khẩu phục vụ các dự án đầu tư; hàng hóa thuộc lĩnh vực bí mật quốc gia và các loại hàng hóa khác không nhằm mục đích kinh doanh theo quy định của pháp luật.",
+     "trang_pdf": 4,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "1fb66e4dcd9f0ccf73935c36e9b90d7854f71360748befb8f9b2735a30e1e12c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:9",
+     "dieu": 9,
+     "noi_dung": "Điều 9. Kiểm tra, thông quan phương tiện đo nhóm 2 phải phê duyệt mẫu, lượng của hàng đóng gói sẵn nhóm 2 quy định tại Khoản 1, Khoản 2 Điều 7 của Thông tư này 1. Đối với phương tiện đo nhóm 2 phải phê duyệt mẫu a) Cơ quan Hải quan chỉ cho phép thông quan khi tổ chức, cá nhân (sau đây gọi tắt là cơ sở) nhập khẩu phương tiện đo đó có quyết định phê duyệt mẫu phương tiện đo do Tổng cục Tiêu chuẩn Đo lường Chất lượng cấp; b) Trường hợp phương tiện đo được nhập khẩu để thử nghiệm phục vụ phê duyệt mẫu, cơ quan Hải quan chỉ cho phép tạm thời thông quan khi cơ sở nhập khẩu phương tiện đo đó có văn bản của Tổng cục Tiêu chuẩn Đo lường Chất lượng nêu rõ “đã nhận hồ sơ đăng ký phê duyệt mẫu phương tiện đo”. Cơ quan Hải quan chỉ làm thủ tục chính thức thông quan khi phương tiện đo đáp ứng yêu cầu quy định tại Điểm a Khoản 1 Điều này. 2. Đối với lượng của hàng đóng gói sẵn nhóm 2 a) Cơ quan Hải quan chỉ cho phép thông quan khi hàng đóng gói sẵn có dấu định lượng theo quy định trên nhãn hàng đóng gói sẵn do Tổng cục Tiêu chuẩn Đo lường Chất lượng hoặc Chi cục Tiêu chuẩn Đo lường Chất lượng tỉnh, thành phố trực thuộc Trung ương (gọi tắt là Chi cục Tiêu chuẩn Đo lường Chất lượng) cấp; b) Trường hợp hàng đóng gói sẵn được nhập khẩu để đánh giá phục vụ việc cấp giấy chứng nhận đủ điều kiện sử dụng dấu định lượng trên nhãn hàng đóng gói sẵn của cơ quan nhà nước về đo lường có thẩm quyền, hàng đóng gói sẵn chỉ được cơ quan Hải quan cho tạm thời thông quan khi có văn bản của Tổng cục Tiêu chuẩn Đo lường Chất lượng hoặc của Chi cục Tiêu chuẩn Đo lường Chất lượng nêu rõ “đã nhận hồ sơ đề nghị cấp giấy chứng nhận đủ điều kiện sử dụng dấu định lượng trên nhãn hàng đóng gói sẵn”.",
+     "trang_pdf": 5,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "143cc23fce052e5c8c0914af9b2b348384ba340af7733a894c878de375cd11c9",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:10",
+     "dieu": 10,
+     "noi_dung": "Điều 10. Kiểm tra, thông quan phương tiện đo, lượng của hàng đóng gói sẵn quy định tại Khoản 3 Điều 7 của Thông tư này 1. Cơ quan kiểm tra",
+     "trang_pdf": 5,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "4eaf8d724e294431e4e2215c7bc3d269dafa73b23092961cfdaa5ecdb7768db2",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:11",
+     "dieu": 11,
+     "noi_dung": "Điều 11. Xử lý trong quá trình kiểm tra khi nhập khẩu đối với các trường hợp không phù hợp quy định 1. Trường hợp phương tiện đo được nhập khẩu để thử nghiệm phục vụ phê duyệt mẫu quy định tại Điểm b Khoản 1 Điều 9 của Thông tư này có kết quả thử nghiệm mẫu không đạt yêu cầu kỹ thuật đo lường, Tổng cục Tiêu chuẩn Đo lường Chất lượng thông báo bằng văn bản với kết luận “không đạt yêu cầu kỹ thuật đo lường” tới cơ sở nhập khẩu và cơ quan Hải quan. 2. Trường hợp kết quả kiểm tra tại Điểm d Khoản 6 Điều 10 của Thông tư này không đạt yêu cầu kỹ thuật đo lường, cơ quan kiểm tra gửi thông báo kết quả kiểm tra nhà nước về đo lường với kết luận “không đạt yêu cầu kỹ thuật đo lường” tới cơ sở nhập khẩu và cơ quan Hải quan. 3. Cơ sở nhập khẩu chịu trách nhiệm lựa chọn việc thực hiện biện pháp khắc phục hoặc tái xuất phương tiện đo, hàng đóng gói sẵn đó và báo cáo với cơ quan Hải quan, cơ quan kiểm tra. Trường hợp cơ sở nhập khẩu thực hiện biện pháp khắc phục, cơ quan kiểm tra chủ trì việc kiểm tra sau khi đã khắc phục và thông báo cho cơ quan Hải quan để làm thủ tục thông quan. 4. Cơ quan Hải quan chỉ cho phép thông quan khi phương tiện đo, lượng của hàng đóng gói sẵn nhập khẩu phù hợp yêu cầu quy định. Chương III TRA TRONG SẢN XUẤT KIỂM",
+     "trang_pdf": 8,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "05d73826a1bc66bb64e551fa63d4508cdeb596add435a7f7de6be5b0e279e323",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:12",
+     "dieu": 12,
+     "noi_dung": "Điều 12. Đối tượng kiểm tra trong sản xuất 1. Phương tiện đo trong sản xuất. 2. Lượng của hàng đóng gói sẵn trong sản xuất.",
+     "trang_pdf": 8,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "26f7c6c34854906169ac952da0e1eb5c1e4ca5e19bebdf7be564d6fa95aefa17",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:13",
+     "dieu": 13,
+     "noi_dung": "Điều 13. Cơ quan chủ trì kiểm tra trong sản xuất 1. Tổng cục Tiêu chuẩn Đo lường Chất lượng chủ trì kiểm tra đột xuất đối với phương tiện đo, lượng của hàng đóng gói sẵn trong sản xuất trên phạm vi cả nước. 2. Chi cục Tiêu chuẩn Đo lường Chất lượng chủ trì kiểm tra đối với phương tiện đo, lượng của hàng đóng gói sẵn trong sản xuất trên địa bàn địa phương.",
+     "trang_pdf": 8,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "ed80881f13558de7c8a2db61320b002dbe34f73e27424bb0115e2a9f75befd4f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:14",
+     "dieu": 14,
+     "noi_dung": "Điều 14. Nội dung kiểm tra trong sản xuất 1. Kiểm tra việc thực hiện các yêu cầu kỹ thuật đo lường và các biện pháp quản lý nhà nước về đo lường trong sản xuất phương tiện đo, hàng đóng gói sẵn bao gồm: a) Kiểm tra việc xây dựng và công bố yêu cầu kỹ thuật đo lường (đối với phương tiện đo nhóm 1); hồ sơ phê duyệt mẫu được lưu giữ (đối với phương tiện đo phải phê duyệt mẫu theo quy định); hồ sơ chứng nhận đủ điều kiện sử dụng dấu định lượng trên nhãn hàng đóng gói sẵn được lưu giữ (đối với hàng đóng gói sẵn nhóm 2); hồ sơ hệ thống quản lý chất lượng phù hợp tiêu chuẩn; kiểm tra việc thực hiện các biện pháp quản lý nhà nước về đo lường trong sản xuất do cơ quan có thẩm quyền quy định; b) Kiểm tra việc ghi nhãn; thể hiện ký hiệu phê duyệt mẫu (đối với phương tiện đo phải mang ký hiệu phê duyệt mẫu theo quy định); thể hiện dấu định lượng (đối với hàng đóng gói sẵn nhóm 2); tài liệu hướng dẫn sử dụng, bảo quản, vận chuyển và các tài liệu khác đi kèm phương tiện đo, hàng đóng gói sẵn cần kiểm tra; c) Kiểm tra việc duy trì, bảo đảm các điều kiện để sử dụng dấu định lượng trên nhãn hàng đóng gói sẵn (đối với cơ sở được chứng nhận đủ điều kiện sử dụng dấu định lượng trên nhãn hàng đóng gói sẵn); d) Kiểm tra việc duy trì, bảo đảm các điều kiện quy định đối với cơ sở sản xuất phương tiện đo.",
+     "trang_pdf": 9,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "ef1842d223c07c371cae4a4fe68ec0fa4da13bd1323069a28d8270783bd0a8c1",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:15",
+     "dieu": 15,
+     "noi_dung": "Điều 15. Trình tự, thủ tục kiểm tra 1. Đoàn kiểm tra xuất trình quyết định kiểm tra trước khi tiến hành kiểm tra. 2. Tiến hành kiểm tra theo nội dung của quyết định kiểm tra. 3. Việc kiểm tra kỹ thuật đo lường được tiến hành theo trình tự, thủ tục quy định sau đây: a) Đoàn kiểm tra yêu cầu cơ sở cung cấp hồ sơ, tài liệu liên quan đến nội dung được kiểm tra; b) Căn cứ hồ sơ, tài liệu của cơ sở và các quy định quản lý nhà nước về đo lường, đoàn kiểm tra tiến hành quan sát, kiểm tra theo các yêu cầu quy định tại Khoản 1, Khoản 2 Điều 14 của Thông tư này; c) Việc kiểm tra sự phù hợp của phương tiện đo với yêu cầu đo lường theo quy định tại Khoản 3 Điều 14 của Thông tư này được thực hiện như sau: - Trưởng đoàn kiểm tra quyết định lựa chọn mức đo, yêu cầu kỹ thuật đo lường cụ thể của phương tiện đo và tổ chức thực hiện kiểm tra; - Số lượng mức đo, giá trị mức đo và yêu cầu kỹ thuật đo lường cụ thể của phương tiện đo được lựa chọn phải bảo đảm có khả năng phát hiện sự không phù hợp của phương tiện đo với yêu cầu đo lường. d) Việc kiểm tra sự phù hợp lượng của hàng đóng gói sẵn với yêu cầu đo lường theo quy định tại Khoản 3 Điều 14 của Thông tư này được thực hiện như sau: Căn cứ quy định về phương pháp lấy mẫu và phương pháp đánh giá lượng của hàng đóng gói sẵn trong Thông tư quy định về đo lường đối với lượng của hàng đóng gói sẵn, trưởng đoàn kiểm tra quyết định lấy mẫu và tổ chức thực hiện kiểm tra. 4. Trường hợp phát hiện sự không phù hợp, lập biên bản kiểm tra về đo lường (theo Mẫu 5. BBKT tại Phụ lục ban hành kèm theo Thông tư này) và xử lý theo quy định tại Điều 16 của Thông tư này.",
+     "trang_pdf": 10,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "a5b599f9141f3014a04ee099b030241820fad65144a8475b9fe9c0ad26e32e6e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:16",
+     "dieu": 16,
+     "noi_dung": "Điều 16. Xử lý trong quá trình kiểm tra trong sản xuất 1. Trong quá trình kiểm tra trong sản xuất, nếu phát hiện phương tiện đo, lượng của hàng đóng gói sẵn hoặc các yêu cầu liên quan đến quá trình sản xuất phương tiện đo, hàng đóng gói sẵn không phù hợp quy định, việc xử lý thực hiện như sau: a) Đoàn kiểm tra yêu cầu cơ sở sản xuất phương tiện đo, hàng đóng gói sẵn tạm dừng sản xuất phương tiện đo, hàng đóng gói sẵn đó và thực hiện các biện pháp khắc phục trong thời hạn ghi trong biên bản; b) Trong thời gian ba (03) ngày làm việc, đoàn kiểm tra phải báo cáo với cơ quan chủ trì kiểm tra để cơ quan chủ trì kiểm tra ra thông báo tạm dừng hoạt động đo lường không phù hợp (theo Mẫu 6. TBTDHĐ tại Phụ lục ban hành kèm theo Thông tư này) và xử lý theo thẩm quyền; thời gian tạm dừng ghi trong thông báo tạm dừng hoạt động đo lường không phù hợp được tính từ thời điểm ký biên bản kiểm tra;",
+     "trang_pdf": 10,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "04cbfba98f0d44fef2c6248cd9373e10169dba682cbece989bace700b7d76819",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:17",
+     "dieu": 17,
+     "noi_dung": "Điều 17. Đối tượng kiểm tra trên thị trường, trong sử dụng 1. Phương tiện đo khi lưu thông trên thị trường hoặc trong sử dụng. 2. Phép đo. 3. Lượng của hàng đóng gói sẵn khi lưu thông trên thị trường.",
+     "trang_pdf": 11,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "9028b8a85265dca0617e70c88de5353c1f884ba743f99cfcd8d2593097aba456",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:18",
+     "dieu": 18,
+     "noi_dung": "Điều 18. Cơ quan chủ trì, phối hợp kiểm tra trên thị trường, trong sử dụng 1. Tổng cục Tiêu chuẩn Đo lường Chất lượng chủ trì kiểm tra đột xuất đối với phương tiện đo, phép đo, lượng của hàng đóng gói sẵn trên phạm vi cả nước theo nội dung kiểm tra quy định tại Khoản 1, Khoản 2, Khoản 3 Điều 19 của Thông tư này. 2. Chi cục Tiêu chuẩn Đo lường Chất lượng chịu trách nhiệm chủ trì kiểm tra đối với phương tiện đo, phép đo, lượng của hàng đóng gói sẵn trên địa bàn địa phương theo nội dung kiểm tra quy định tại Khoản 1, Khoản 2, Khoản 3 Điều 19 của Thông tư này. 3. Ủy ban nhân dân cấp huyện chịu trách nhiệm chủ trì kiểm tra đối với phương tiện đo, phép đo, lượng của hàng đóng gói sẵn tại các chợ, trung tâm thương mại, các điểm bán buôn, bán lẻ trên địa bàn theo nội dung kiểm tra quy định tại Điểm a Khoản 1, Điểm d Khoản 2, Điểm a Khoản 3 Điều 19 của Thông tư này. 4. Ủy ban nhân dân cấp xã chịu trách nhiệm kiểm tra đối với phép đo tại các chợ, trung tâm thương mại, các điểm bán buôn, bán lẻ trên địa bàn theo nội dung kiểm tra quy định tại Điểm d Khoản 2 Điều 19 và trình tự, thủ tục quy định tại Tiết b.2 Điểm b Khoản 4, Khoản 5 Điều 20 của Thông tư này. 5. Cơ quan có thẩm quyền, tổ chức, cá nhân có liên quan chịu trách nhiệm phối hợp với cơ quan chủ trì kiểm tra quy định tại Khoản 1, Khoản 2, Khoản 3, Khoản 4 Điều này thực hiện kiểm tra trên thị trường, trong sử dụng.",
+     "trang_pdf": 12,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "f0cc3dcab8bc8fd3ddf12a3fb0f6155d7e5e626ca666ee175b9beec0a5df58f5",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:19",
+     "dieu": 19,
+     "noi_dung": "Điều 19. Nội dung kiểm tra trên thị trường, trong sử dụng 1. Nội dung kiểm tra đối với phương tiện đo bao gồm: a) Kiểm tra sự phù hợp của phương tiện đo với quy định về việc phê duyệt mẫu, kiểm định, hiệu chuẩn theo quy định; b) Kiểm tra sự phù hợp của phương tiện đo với quy định về thể hiện yêu cầu kỹ thuật đo lường cơ bản trên phương tiện đo hoặc trên nhãn hàng hóa, tài liệu kèm theo; c) Kiểm tra sự phù hợp của phương tiện đo với điều kiện về vận chuyển, bảo quản, lưu giữ; d) Kiểm tra sự phù hợp của phương tiện đo với yêu cầu kỹ thuật đo lường do cơ sở sản xuất, nhập khẩu công bố (đối với phương tiện đo nhóm 1) hoặc do Tổng cục Tiêu chuẩn Đo lường Chất lượng ban hành (đối với phương tiện đo nhóm 2); 2. Nội dung kiểm tra đối với phép đo bao gồm: a) Kiểm tra, xác định sự phù hợp của phương tiện đo, phương pháp đo đã sử dụng và điều kiện đo với yêu cầu kỹ thuật đo lường; b) Kiểm tra chứng chỉ đào tạo theo quy định đối với người thực hiện phép đo; c) Kiểm tra việc thực hiện các điều kiện theo quy định để người có quyền và nghĩa vụ liên quan giám sát, kiểm tra việc thực hiện phép đo, phương pháp đo, phương tiện đo, lượng hàng hóa;",
+     "trang_pdf": 12,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "d5ea2b03f4cdc4e70e3d89e92081adb2299f15f735dca753b40ae892e0d0bc39",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:20",
+     "dieu": 20,
+     "noi_dung": "Điều 20. Trình tự, thủ tục kiểm tra trên thị trường, trong sử dụng 1. Đoàn kiểm tra xuất trình quyết định kiểm tra trước khi tiến hành kiểm tra. Trường hợp kiểm tra đặc thù theo quy định tại Chương VI của Thông tư này, đoàn kiểm tra được phép lấy mẫu kiểm tra trước khi xuất trình quyết định kiểm tra. 2. Tiến hành kiểm tra đối với đối tượng và nội dung kiểm tra trong quyết định kiểm tra. 3. Đoàn kiểm tra yêu cầu cơ sở cung cấp hồ sơ, tài liệu liên quan đến điều kiện vận chuyển, bảo quản, lưu giữ, sử dụng và các yêu cầu kỹ thuật đo lường của phương tiện đo, lượng của hàng đóng gói sẵn cần được kiểm tra.",
+     "trang_pdf": 13,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "b9960909dc17e8ef1d764171ab316a1e9a591eca075227191f3103f8d586020c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:21",
+     "dieu": 21,
+     "noi_dung": "Điều 21. Xử lý trong quá trình kiểm tra trên thị trường, trong sử dụng 1. Trong quá trình kiểm tra trên thị trường, trong sử dụng, nếu phát hiện phương tiện đo, phép đo, lượng của hàng đóng gói sẵn không phù hợp quy định thì tùy theo mức độ không phù hợp, quy mô ảnh hưởng, việc xử lý thực hiện như sau: a) Đoàn kiểm tra yêu cầu cơ sở kinh doanh phương tiện đo, hàng đóng gói sẵn tạm dừng kinh doanh phương tiện đo, hàng đóng gói sẵn đó và chủ động, phối hợp với cơ sở sản xuất, cơ sở nhập khẩu phương tiện đo, hàng đóng gói sẵn đó thực hiện các biện pháp khắc phục trong thời hạn ghi trong biên bản; b) Đoàn kiểm tra yêu cầu cơ sở sử dụng phương tiện đo, cơ sở thực hiện phép đo tạm dừng sử dụng phương tiện đo, thực hiện phép đo đó và thực hiện các biện pháp khắc phục trong thời hạn ghi trong biên bản; c) Trong thời gian ba (03) ngày làm việc, đoàn kiểm tra phải báo cáo với cơ quan chủ trì kiểm tra để cơ quan chủ trì kiểm tra ra thông báo tạm dừng hoạt động đo lường không phù hợp (theo Mẫu 6. TBTDHĐ tại Phụ lục ban hành kèm theo Thông tư này) và xử lý theo thẩm quyền; thời gian tạm dừng ghi trong thông báo tạm dừng hoạt động đo lường không phù hợp được tính từ thời điểm ký biên bản kiểm tra; d) Cơ quan chủ trì kiểm tra chỉ ra thông báo hoạt động đo lường được tiếp tục thực hiện (theo Mẫu 7. TBTTHĐ tại Phụ lục ban hành kèm theo Thông tư này) khi cơ sở bị tạm dừng hoạt động đo lường đã khắc phục đạt yêu cầu và báo cáo bằng văn bản kèm theo bằng chứng cho cơ quan thực hiện kiểm tra; đ) Xử lý theo quy định tại Khoản 2 Điều này.",
+     "trang_pdf": 14,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "06c0ae19dab3444394812ff17bdcc5a0878bb126d3ee6ae5982ba297b36826cf",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:22",
+     "dieu": 22,
+     "noi_dung": "Điều 22. Đối tượng kiểm tra 1. Hoạt động duy trì, bảo quản, sử dụng chuẩn quốc gia. 2. Hoạt động kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường.",
+     "trang_pdf": 16,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "e5a452d6d9c54afce9e021fbba325aa33125077eab6e5f2ffcda7096a0828aee",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:23",
+     "dieu": 23,
+     "noi_dung": "Điều 23. Cơ quan chủ trì kiểm tra hoạt động kiểm định, hiệu chuẩn, thử nghiệm 1. Tổng cục Tiêu chuẩn Đo lường Chất lượng chịu trách nhiệm chủ trì kiểm tra đối với hoạt động đo lường quy định tại Điều 22 của Thông tư này. 2. Chi cục Tiêu chuẩn Đo lường Chất lượng chủ trì kiểm tra đột xuất đối với hoạt động đo lường quy định tại Khoản 2 Điều 22 của Thông tư này trên địa bàn địa phương.",
+     "trang_pdf": 16,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "b67b0edec63e151fbdcfc3cc393232088decc576356a17ea180408f5dd34ae77",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:24",
+     "dieu": 24,
+     "noi_dung": "Điều 24. Nội dung kiểm tra hoạt động kiểm định, hiệu chuẩn, thử nghiệm 1. Nội dung kiểm tra đối với hoạt động duy trì, bảo quản, sử dụng chuẩn quốc gia bao gồm: a) Kiểm tra việc bảo đảm điều kiện hoạt động của tổ chức được chỉ định giữ chuẩn quốc gia theo quy định; b) Kiểm tra việc thực hiện quy định về duy trì, bảo quản, sử dụng chuẩn quốc gia tại tổ chức được chỉ định giữ chuẩn quốc gia; c) Kiểm tra việc thực hiện hiệu chuẩn hoặc so sánh chuẩn quốc gia với chuẩn quốc tế hoặc với chuẩn quốc gia của nước ngoài đã được hiệu chuẩn hoặc đã được so sánh với chuẩn quốc tế; d) Kiểm tra việc thực hiện hiệu chuẩn hoặc so sánh để truyền độ chính xác của chuẩn quốc gia tới chuẩn đo lường có độ chính xác thấp hơn. 2. Nội dung kiểm tra đối với hoạt động kiểm định, hiệu chuẩn, thử nghiệm bao gồm: a) Trường hợp địa điểm thực hiện hoạt động kiểm định, hiệu chuẩn, thử nghiệm khác với địa chỉ trụ sở chính của tổ chức kiểm định, hiệu chuẩn, thử nghiệm, việc kiểm tra được thực hiện với các nội dung sau đây: - Kiểm tra sự phù hợp của chuẩn chính, chuẩn công tác và các điều kiện vật chất kỹ thuật khác so với yêu cầu quy định;",
+     "trang_pdf": 16,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "e0cbbb17442da12ce94b04adccccb0a634beccd8dc1ca6653b0a6ecf97fefee7",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:25",
+     "dieu": 25,
+     "noi_dung": "Điều 25. Trình tự, thủ tục kiểm tra hoạt động kiểm định, hiệu chuẩn, thử nghiệm 1. Đoàn kiểm tra xuất trình quyết định kiểm tra trước khi tiến hành kiểm tra. Trường hợp kiểm tra đặc thù theo quy định tại Chương VI của Thông tư này, đoàn kiểm tra được phép tiến hành kiểm tra các nội dung kỹ thuật nghiệp vụ cần thiết trước khi xuất trình quyết định kiểm tra. 2. Tiến hành kiểm tra theo nội dung của quyết định kiểm tra. 3. Trình tự, thủ tục và phương pháp kỹ thuật nghiệp vụ kiểm tra: a) Đoàn kiểm tra yêu cầu cơ sở cung cấp hồ sơ, tài liệu liên quan hoạt động duy trì, bảo quản, sử dụng chuẩn quốc gia, hoạt động kiểm định, hiệu chuẩn, thử nghiệm cần kiểm tra; b) Căn cứ hồ sơ, tài liệu của cơ sở và các quy định quản lý nhà nước về đo lường, đoàn kiểm tra tiến hành quan sát, kiểm tra các yêu cầu quy định; c) Phương pháp kỹ thuật nghiệp vụ kiểm tra - Áp dụng phương pháp đánh giá và trình tự, thủ tục đánh giá để chỉ định tổ chức giữ chuẩn quốc gia tại Thông tư số 14/2013/TT-BKHCN ngày 12/7/2013 của Bộ trưởng Bộ Khoa học và Công nghệ quy định về đo lường đối với chuẩn quốc gia để kiểm tra hoạt động duy trì, bảo quản, sử dụng chuẩn quốc gia; - Áp dụng phương pháp đánh giá và trình tự, thủ tục đánh giá để chỉ định tổ chức kiểm định, hiệu chuẩn, thử nghiệm tại Thông tư số 24/2013/TT-BKHCN ngày 30/9/2013 của Bộ trưởng Bộ Khoa học và Công nghệ quy định về hoạt động kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường để kiểm tra hoạt động kiểm định, hiệu chuẩn, thử nghiệm. 4. Trường hợp nếu phát hiện sự không phù hợp, lập biên bản kiểm tra về đo lường (theo Mẫu 5. BBKT tại Phụ lục ban hành kèm theo Thông tư này) và xử lý theo quy định tại Điều 26 của Thông tư này.",
+     "trang_pdf": 17,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "aaac3a4158635b0dd30bbcc13442f959bdb566fcee45812568ef7391274cc65b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:26",
+     "dieu": 26,
+     "noi_dung": "Điều 26. Xử lý trong quá trình kiểm tra hoạt động kiểm định, hiệu chuẩn, thử nghiệm 1. Trong quá trình kiểm tra hoạt động duy trì, bảo quản, sử dụng chuẩn quốc gia, nếu phát hiện sự không phù hợp với yêu cầu quy định, việc xử lý thực hiện như sau: a) Đoàn kiểm tra yêu cầu tổ chức được chỉ định giữ chuẩn quốc gia tạm dừng sử dụng chuẩn quốc gia đó và chủ động thực hiện các biện pháp khắc phục trong thời hạn ghi trong biên bản kiểm tra về đo lường; b) Trong thời gian ba (03) ngày làm việc, đoàn kiểm tra phải báo cáo với Tổng cục Tiêu chuẩn Đo lường Chất lượng để Tổng cục Tiêu chuẩn Đo lường Chất lượng xử lý theo quy định về đo lường đối với chuẩn quốc gia; c) Trường hợp phát hiện vi phạm hành chính, việc xử lý vi phạm hành chính thực hiện theo quy định của pháp luật. 2. Trong quá trình kiểm tra hoạt động kiểm định, hiệu chuẩn, thử nghiệm, nếu phát hiện sự không phù hợp với yêu cầu quy định, việc xử lý thực hiện như sau: a) Đoàn kiểm tra yêu cầu nhân viên kiểm định, hiệu chuẩn, thử nghiệm, tổ chức kiểm định, hiệu chuẩn, thử nghiệm tạm dừng hoạt động kiểm định, hiệu chuẩn, thử nghiệm đó, đồng thời tổ chức kiểm định, hiệu chuẩn, thử nghiệm phải chủ động thực hiện các biện pháp khắc phục trong thời hạn ghi trong biên bản kiểm tra về đo lường; b) Trong thời gian ba (03) ngày làm việc, đoàn kiểm tra phải báo cáo với cơ quan chủ trì kiểm tra hoạt động kiểm định, hiệu chuẩn, thử nghiệm để cơ quan chủ trì kiểm tra ra thông báo tạm dừng hoạt động đo lường không phù hợp (theo Mẫu 6. TBTDHĐ tại Phụ lục ban hành kèm theo Thông tư này) và xử lý theo thẩm quyền; thời gian tạm dừng ghi trong thông báo tạm dừng hoạt động đo lường không phù hợp quy định được tính từ thời điểm ký biên bản kiểm tra về đo lường.",
+     "trang_pdf": 18,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "619e00b3777774a8f9004af3ec15338943f58dabf5da61def18a16d1957e3470",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:27",
+     "dieu": 27,
+     "noi_dung": "Điều 27. Đối tượng kiểm tra đặc thù 1. Phương tiện đo được sử dụng đo xăng dầu. 2. Phép đo xăng dầu. 3. Hoạt động kiểm định, hiệu chuẩn, thử nghiệm. 4. Theo yêu cầu quản lý nhà nước về đo lường từng thời kỳ, Bộ trưởng Bộ Khoa học và Công nghệ quyết định đối tượng kiểm tra đặc thù.",
+     "trang_pdf": 19,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "af9b3e98ad3d55d9f66f400fb72600f5e92dad309737b241fcb6925703bce849",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:28",
+     "dieu": 28,
+     "noi_dung": "Điều 28. Cơ quan tổ chức thực hiện kiểm tra đặc thù 1. Bộ Khoa học và Công nghệ căn cứ yêu cầu quản lý nhà nước về đo lường trên phạm vi cả nước và kiến nghị của Tổng cục Tiêu chuẩn Đo lường Chất lượng, của các Bộ, cơ quan ngang Bộ, Ủy ban nhân dân cấp tỉnh tổ chức thực hiện kiểm tra đặc thù trên phạm vi cả nước. 2. Ủy ban nhân dân cấp tỉnh căn cứ yêu cầu quản lý nhà nước về đo lường tại địa phương, kiến nghị của Chi cục Tiêu chuẩn Đo lường Chất lượng trực thuộc Sở Khoa học và Công nghệ tỉnh và các cơ quan, tổ chức, cá nhân trên địa bàn tổ chức thực hiện kiểm tra đặc thù tại địa phương.",
+     "trang_pdf": 20,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "a4546b016185e864c3d6e08f8167e49de7baf50bcb123e6839aef6a8cf470f1b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:29",
+     "dieu": 29,
+     "noi_dung": "Điều 29. Cơ quan chủ trì thực hiện kiểm tra đặc thù 1. Chi cục Tiêu chuẩn Đo lường Chất lượng chủ trì thực hiện kiểm tra đặc thù đối với phương tiện đo được sử dụng đo xăng dầu, phép đo xăng dầu trên địa bàn địa phương. 2. Tổng cục Tiêu chuẩn Đo lường Chất lượng chủ trì thực hiện kiểm tra đặc thù đối với phương tiện đo được sử dụng đo xăng dầu, phép đo xăng dầu, hoạt động kiểm định, hiệu chuẩn, thử nghiệm trên phạm vi cả nước.",
+     "trang_pdf": 20,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "c50941e63a366212bbe14fa2d5ed89a784f5a9a98a2c90e72df183279e19a328",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:30",
+     "dieu": 30,
+     "noi_dung": "Điều 30. Nội dung kiểm tra đặc thù Cơ quan chủ trì thực hiện kiểm tra đặc thù căn cứ đối tượng, phạm vi kiểm tra đặc thù được giao, quyết định nội dung kiểm tra đặc thù tương ứng với loại hình kiểm tra (kiểm tra trong sử dụng hoặc kiểm tra hoạt động kiểm định, hiệu chuẩn, thử nghiệm) quy định tại Chương IV hoặc Chương V của Thông tư này.",
+     "trang_pdf": 20,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "bc967ee678df3472a6f12e08ff0f22bd1c31bfe0ee70ade7323c1a4baddcbd44",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:31",
+     "dieu": 31,
+     "noi_dung": "Điều 31. Phương tiện kiểm tra đặc thù 1. Phương tiện kiểm tra đặc thù gồm phương tiện giao thông, trang thiết bị, phương tiện kỹ thuật chuyên dùng để thực hiện lấy mẫu kiểm tra. 2. Phương tiện giao thông, trang thiết bị, phương tiện kỹ thuật chuyên dùng quy định tại Khoản 1 Điều này được trang bị, sử dụng phù hợp với hướng dẫn kỹ thuật nghiệp vụ của Tổng cục Tiêu chuẩn Đo lường Chất luợng, của nhà sản xuất, nhập khẩu. 3. Trường hợp phương tiện giao thông chuyên dùng để thực hiện kiểm tra đặc thù cần được hoán cải, ngụy trang cho phù hợp với mục đích kiểm tra đặc thù thì việc hoán cải, ngụy trang phương tiện giao thông đó thực hiện theo quy định tại Thông tư số 29/2012/TT-BGTVT ngày 30 tháng 7 năm 2012 của Bộ trưởng Bộ Giao thông vận tải ban hành quy định về cải tạo phương tiện giao thông cơ giới đường bộ và các quy định khác của pháp luật có liên quan.",
+     "trang_pdf": 20,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "3b4ad1feb191a27426ed7a933ece3e5a4f62a5d4d9fdb868a6215c64940d94a1",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:32",
+     "dieu": 32,
+     "noi_dung": "Điều 32. Trình tự, thủ tục kiểm tra đặc thù 1. Đoàn kiểm tra được sử dụng phương tiện kiểm tra đặc thù thực hiện lấy mẫu, kiểm tra trước khi xuất trình quyết định kiểm tra. Quyết định kiểm tra nhà nước về đo lường phải ghi rõ chế độ kiểm tra đặc thù. 2. Các bước kiểm tra tiếp theo được thực hiện theo trình tự, thủ tục tương ứng với loại hình kiểm tra (kiểm tra trong sử dụng hoặc kiểm tra hoạt động kiểm định, hiệu chuẩn, thử nghiệm) quy định tại Chương IV hoặc Chương V của Thông tư này. 3. Kết quả kiểm tra thu được thông qua sử dụng phương tiện kiểm tra đặc thù là cơ sở pháp lý để xử lý hành vi vi phạm về đo lường của tổ chức, cá nhân. 4. Việc xử lý vi phạm trong quá trình kiểm tra đặc thù thực hiện theo quy định xử lý vi phạm trong quá trình kiểm tra tương ứng với loại hình kiểm tra (kiểm tra trong sử dụng hoặc kiểm tra hoạt động kiểm định, hiệu chuẩn, thử nghiệm) tại Chương IV hoặc Chương V của Thông tư này.",
+     "trang_pdf": 20,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "f4a8d92266c4d7b21d33878d7ed917ca79f5d3554c6f1ee68f6aaa256458eb27",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:33",
+     "dieu": 33,
+     "noi_dung": "Điều 33. Trang bị, duy trì, sử dụng phương tiện kiểm tra đặc thù, lấy mẫu kiểm tra đặc thù 1. Việc trang bị phương tiện giao thông, trang thiết bị, phương tiện kỹ thuật chuyên dùng để thực hiện kiểm tra đặc thù thực hiện theo nhiệm vụ, dự án do cấp có thẩm quyền phê duyệt. Cơ quan thực hiện kiểm tra đặc thù triển khai thực hiện đúng trình tự, thủ tục theo quy định hiện hành của nhà nước về đấu thầu, mua sắm hàng hóa. 2. Việc quản lý và sử dụng phương tiện giao thông, trang thiết bị, phương tiện kỹ thuật chuyên dùng để thực hiện kiểm tra đặc thù được thực hiện theo quy định của pháp luật về quản lý tài sản nhà nước. 3. Kinh phí trang bị, duy trì, sử dụng phương tiện giao thông, trang thiết bị, phương tiện kỹ thuật chuyên dùng để thực hiện kiểm tra đặc thù được bố trí trong dự toán chi ngân sách nhà nước hàng năm của Bộ Khoa học và Công nghệ, của Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương. 4. Kinh phí lấy mẫu kiểm tra đặc thù thực hiện theo quy định tại Điều 18 Nghị định số 86/2012/NĐ-CP ngày 19 tháng 10 năm 2012 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đo lường và áp dụng theo quy định tại Thông tư liên tịch số 28/2010/TTLT-BTC-BKHCN ngày 03 tháng 3 năm 2010 của Bộ Tài chính và Bộ Khoa học và Công nghệ hướng dẫn quản lý và sử dụng kinh phí đối với hoạt động kiểm tra nhà nước về chất lượng sản phẩm. Kinh phí lấy mẫu kiểm tra đặc thù được giao theo nhiệm vụ chi đặc thù hàng năm hoặc đột xuất cho cơ quan thực hiện kiểm tra đặc thù. Chương VII TRÁCH NHIỆM CỦA CƠ QUAN NHÀ NƯỚC, TỔ CHỨC, CÁ NHÂN",
+     "trang_pdf": 21,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "c5ae89025fe8019796053c370039f26b6c0c9a7b92b8b638a59cb68ba98d1258",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:34",
+     "dieu": 34,
+     "noi_dung": "Điều 34. Trách nhiệm của Tổng cục Tiêu chuẩn Đo lường Chất lượng 1. Ban hành văn bản kỹ thuật đo lường về trình tự, thủ tục kiểm tra kỹ thuật đo lường đối với từng đối tượng kiểm tra cụ thể. 2. Thực hiện kiểm tra nhà nước về đo lường theo phân công tại Nghị định số 86/2012/NĐ-CP ngày 19 tháng 10 năm 2012 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đo lường và quy định tại Thông tư này. 3. Phê duyệt chương trình, tài liệu đào tạo và tổ chức thực hiện đào tạo nghiệp vụ kiểm tra nhà nước về đo lường. 4. Hướng dẫn chuyên môn, nghiệp vụ kỹ thuật về kiểm tra cho Chi cục Tiêu chuẩn Đo lường Chất lượng, Ủy ban nhân dân cấp huyện. 5. Kiểm tra hoạt động kiểm tra nhà nước về đo lường của Chi cục Tiêu chuẩn Đo lường Chất lượng, của Ủy ban nhân dân cấp huyện. 6. Tổng hợp, xử lý kết quả hoạt động kiểm tra và định kỳ hàng năm hoặc đột xuất theo yêu cầu, báo cáo Bộ Khoa học và Công nghệ tình hình thực hiện hoạt động kiểm tra nhà nước về đo lường.",
+     "trang_pdf": 21,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "e3dcc39d36c4f05c56de0db9bc97ce7510b700452ca6eceda0d2752383f00d6f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:35",
+     "dieu": 35,
+     "noi_dung": "Điều 35. Trách nhiệm của Sở Khoa học và Công nghệ các tỉnh, thành phố trực thuộc Trung ương 1. Phê duyệt kế hoạch và bảo đảm kinh phí cho hoạt động kiểm tra nhà nước về đo lường của Chi cục Tiêu chuẩn Đo lường Chất lượng; tổ chức thực hiện kế hoạch đó sau khi được phê duyệt. 2. Chỉ đạo Thanh tra Khoa học và Công nghệ của Sở phối hợp tham gia, xử lý các hành vi vi phạm pháp luật về đo lường trong quá trình kiểm tra nhà nước về đo lường theo quy định. 3. Định kỳ hàng năm hoặc đột xuất theo yêu cầu, báo cáo Bộ Khoa học và Công nghệ, Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương tình hình thực hiện hoạt động kiểm tra nhà nước về đo lường trên địa bàn.",
+     "trang_pdf": 22,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "712f5ad02618bae423a52f1cb8506d8fb22de782498ca3d97463247dcc80f952",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:36",
+     "dieu": 36,
+     "noi_dung": "Điều 36. Trách nhiệm của Chi cục Tiêu chuẩn Đo lường Chất lượng các tỉnh, thành phố trực thuộc Trung ương 1. Chịu trách nhiệm thực hiện nhiệm vụ quản lý nhà nước về đo lường theo phân cấp trên địa bàn địa phương và quy định tại Thông tư này. 2. Xây dựng, trình Sở Khoa học và Công nghệ phê duyệt kế hoạch kiểm tra nhà nước về đo lường hàng năm. 3. Thực hiện kiểm tra nhà nước về đo lường theo phân công tại Nghị định số 86/2012/NĐ-CP ngày 19 tháng 10 năm 2012 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đo lường và quy định tại Thông tư này; giải quyết khiếu nại, tố cáo về đo lường theo quy định của pháp luật. 4. Hướng dẫn về nghiệp vụ chuyên môn kiểm tra nhà nước về đo lường cho các cơ quan, cá nhân thực hiện kiểm tra ở cấp huyện, cấp xã và các cơ quan nhà nước, tổ chức, cá nhân khác có liên quan. 5. Định kỳ kiểm tra, giám sát hoạt động kiểm tra nhà nước về đo lường của Ủy ban nhân dân cấp huyện. 6. Định kỳ hàng năm hoặc đột xuất theo yêu cầu, báo cáo Tổng cục Tiêu chuẩn Đo lường Chất lượng, Sở Khoa học và Công nghệ tình hình thực hiện hoạt động kiểm tra nhà nước về đo lường trên địa bàn.",
+     "trang_pdf": 22,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "b246f11110d7e0639c8f831f35519c4dbd87fa4fde905a763fde2bece597c259",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:37",
+     "dieu": 37,
+     "noi_dung": "Điều 37. Trách nhiệm của Ủy ban nhân cấp huyện 1. Chịu trách nhiệm thực hiện nhiệm vụ quản lý nhà nước về đo lường theo phân cấp trên địa bàn và quy định tại Thông tư này. 2. Phê duyệt kế hoạch kiểm tra nhà nước về đo lường hàng năm trên địa bàn sau khi có ý kiến của Sở Khoa học và Công nghệ. 3. Bảo đảm kinh phí cho hoạt động kiểm tra nhà nước về đo lường. 4. Chủ trì, phối hợp với cơ quan nhà nước, tổ chức, cá nhân có liên quan kiểm tra nhà nước về đo lường theo phân công tại Nghị định số 86/2012/NĐ-CP ngày 19 tháng 10 năm 2012 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đo lường và quy định tại Thông tư này. 5. Giải quyết khiếu nại, tố cáo, xử lý vi phạm pháp luật về đo lường theo quy định của pháp luật. 6. Định kỳ hàng năm hoặc đột xuất theo yêu cầu, báo cáo Sở Khoa học và Công nghệ tình hình thực hiện hoạt động kiểm tra nhà nước về đo lường trên địa bàn.",
+     "trang_pdf": 23,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "318f61879b68691a8a045e515f4ec7a1ed024d9cd2e5f1e60e3682241bb9c3e1",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:38",
+     "dieu": 38,
+     "noi_dung": "Điều 38. Trách nhiệm của Ủy ban nhân cấp xã 1. Chịu trách nhiệm kiểm tra nhà nước về đo lường trên địa bàn theo quy định tại Thông tư này. 2. Phối hợp với Chi cục Tiêu chuẩn Đo lường Chất lượng và các cơ quan liên quan thực hiện thanh tra, kiểm tra về đo lường trên địa bàn theo quy định của pháp luật; kiểm tra việc thực hiện biện pháp khắc phục của cơ sở được kiểm tra theo thông báo của cơ quan chủ trì kiểm tra. 3. Tuyên truyền, phổ biến quy định về kiểm tra nhà nước về đo lường tại Thông tư này. 4. Giải quyết khiếu nại, tố cáo, xử lý vi phạm pháp luật về đo lường theo quy định của pháp luật.",
+     "trang_pdf": 23,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "86e13c19a0bf1e71fc798b51e48052242aad656c923ddd700168514f8743bcc2",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:39",
+     "dieu": 39,
+     "noi_dung": "Điều 39. Trách nhiệm của cơ quan nhà nước, tổ chức, cá nhân khác có liên quan 1. Cơ quan Hải quan tại các cửa khẩu có trách nhiệm thông báo và hướng dẫn cơ sở nhập khẩu về việc đăng ký kiểm tra nhà nước về đo lường đối với phương tiện đo, hàng đóng gói sẵn khi nhập khẩu theo quy định tại Thông tư này. 2. Cơ quan Thanh tra Khoa học và Công nghệ, Công an, Hải quan, Quản lý thị trường và các cơ quan nhà nước có thẩm quyền khác chịu trách nhiệm phối hợp với cơ quan thực hiện kiểm tra trong kiểm tra nhà nước về đo lường và xử lý vi phạm theo quy định của pháp luật. 3. Cơ quan nhà nước, tổ chức, cá nhân khác có liên quan chịu trách nhiệm phối hợp thực hiện kiểm tra nhà nước về đo lường theo phân công, phân cấp tại Nghị định số 86/2012/NĐ-CP ngày 19 tháng 10 năm 2012 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Đo lường và quy định tại Thông tư này.",
+     "trang_pdf": 23,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "799a22141d48d507825869a70f8ef8712149d83e5a806d2ed28f08a27f24b522",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:40",
+     "dieu": 40,
+     "noi_dung": "Điều 40. Trách nhiệm của tổ chức, cá nhân được kiểm tra 1. Thực hiện yêu cầu của đoàn kiểm tra trong quá trình kiểm tra; chấp hành kết luận kiểm tra của cơ quan, người có thẩm quyền. 2. Chủ động kiểm tra, kiểm soát đối với: Quá trình sản xuất, nhập khẩu, lưu thông, sử dụng chuẩn đo lường, phương tiện đo, lượng của hàng đóng gói sẵn; quá trình thực hiện phép đo; hoạt động kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường của cơ sở để bảo đảm phù hợp với yêu cầu quy định. 3. Dừng ngay hành vi vi phạm pháp luật, thực hiện biện pháp khắc phục trong thời hạn được yêu cầu. Không được tẩu tán, tiêu thụ hoặc thay đổi đối tượng kiểm tra mà chưa có kết luận và cho phép của cơ quan thực hiện kiểm tra. Chương VIII ĐIỀU KHOẢN THI HÀNH",
+     "trang_pdf": 24,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "14e846ad21b085abcb06b5dab041bc25ffa4e9687deb7a4f09529d66bbe08108",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:41",
+     "dieu": 41,
+     "noi_dung": "Điều 41. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 6 năm 2014. 2. Bãi bỏ hiệu lực thi hành của Quyết định số 31/2002/QĐ-BKHCNMT ngày 17 tháng 5 năm 2002 của Bộ trưởng Bộ Khoa học, Công nghệ và Môi trường (nay là Bộ Khoa học và Công nghệ) về việc ban hành “Quy định về đo lường đối với các phép đo trong thương mại bán lẻ”.",
+     "trang_pdf": 24,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "d442d4979abcadd632a93a195c782f654f681db6561c9f3264f074ffa9a24987",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:28-2013-tt-bkhcn:d:42",
+     "dieu": 42,
+     "noi_dung": "Điều 42. Tổ chức thực hiện 1. Trường hợp kết hợp kiểm tra nhà nước về đo lường và kiểm tra nhà nước về chất lượng sản phẩm, hàng hóa, cơ quan kiểm tra được kết hợp thực hiện quy định tại Thông tư này và quy định về kiểm tra của pháp luật về chất lượng sản phẩm, hàng hóa. 2. Tổng cục Tiêu chuẩn Đo lường Chất lượng chịu trách nhiệm hướng dẫn thực hiện Thông tư này. 3. Cơ quan nhà nước, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này. 4. Trong quá trình thực hiện nếu có khó khăn, vướng mắc, đề nghị các cơ quan, đơn vị phản ánh về Bộ Khoa học và Công nghệ (qua Tổng cục Tiêu chuẩn Đo lường Chất lượng) để nghiên cứu, giải quyết./.",
+     "trang_pdf": 24,
+     "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359",
+     "van": "2f0f060baf5b59f7386ee8328d932b00c7fe8d1e9fa5709431595f377a53cde8",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -132358,6 +133292,60 @@
    ]
   },
   {
+   "so_hieu": "3810/QĐ-BKHCN",
+   "slug": "3810-qd-bkhcn-2019",
+   "ten": "Về việc công bố sản phẩm, hàng hóa nhóm 2 thuộc trách nhiệm quản lý của Bộ Khoa học và Công nghệ",
+   "tinh_trang": "HET_HIEU_LUC",
+   "hieu_luc_tu": "2019-12-18",
+   "het_hieu_luc_tu": "2022-12-30",
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://vntr.moit.gov.vn/vi/download/1632541374%20_%203810_QD-BKHCN.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:3810-qd-bkhcn-2019:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Công bố sản phẩn, hàng hóa nhóm 2 thuộc trách nhiệm quản lý của Bộ Khoa học và Công nghệ tại Phụ lục ban hành kèm theo Quyết định này, bao gồm mã HS, quy chuẩn kỹ thuật quốc gia (QCVN) tương ứng và văn bản quy phạm pháp luật quản lý. 1. Đối với sản phẩm, hàng hóa nhóm 2 sản xuất trong nước, biện pháp quản lý được quy định tại các quy chuẩn kỹ thuật quốc gia tương ứng. 2. Đối với sản phẩm, hàng hóa nhóm 2 nhập khẩu, biện pháp quản lý được áp dụng theo quy định tại: a) Thông tư số 07/2017/TT-BKHCN ngày 16 tháng 6 năm 2017 của Bộ trưởng Bộ Khoa học và Công nghệ sửa đổi, bổ sung một số điều của Thông tư số 27/2012/TT-BKHCN ngày 12 tháng 12 năm 2012 của Bộ trưởng Bộ Khoa học và Công nghệ quy định việc kiểm tra nhà nước về chất lượng hàng hóa nhập khẩu thuộc trách nhiệm quản lý của Bộ Khoa học và Công nghệ và thay thế cho biện pháp quản lý đối với sản phẩm, hàng hóa nhóm 2 nhập khẩu quy định tại các quy chuẩn kỹ thuật quốc gia tương ứng; b) Các quy chuẩn kỹ thuật quốc gia QCVN 14:2018/BKHCN, QCVN 19:2019/BKHCN, QCVN 20:2019/BKHCN.",
+     "trang_pdf": 1,
+     "sha256_pdf": "31f2979fb04c814b73181bb3b67fdd9e9c2bc8bdeec1f4341a2c56652a8c6be8",
+     "van": "683356cea1c696999f9eeea2b1e01de620f2fabfe5d4e327f48aac262bc5af01",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:3810-qd-bkhcn-2019:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Giao Tổng cục Tiêu chuẩn Đo lường Chất lượng chủ trì, phối hợp với các cơ quan, đơn vị liên quan hằng năm tổ chức rà soát, đề xuất Lãnh đạo Bộ Khoa học và Công nghệ công bố sửa đổi, bổ sung sản phẩm, hàng hóa thuộc trách nhiệm quản lý của Bộ Khoa học và Công nghệ phù hợp với yêu cầu quản lý (nếu có).",
+     "trang_pdf": 2,
+     "sha256_pdf": "31f2979fb04c814b73181bb3b67fdd9e9c2bc8bdeec1f4341a2c56652a8c6be8",
+     "van": "5bde40d1a542066c0190d8f15a7d106f4edb2a2f49feb773b7010fbaf3bb6785",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:3810-qd-bkhcn-2019:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Quyết định này có hiệu lực kể từ ngày ký ban hành. 1. Quyết định này thay thế Quyết định số 3482/QĐ-BKHCN ngày 08 tháng 12 năm 2017 của Bộ trưởng Bộ Khoa học và Công nghệ về việc công bố sản phẩm, hàng hóa nhóm 2 thuộc trách nhiệm quản lý của Bộ Khoa học và Công nghệ. 2. Trong quá trình thực hiện nếu có khó khăn, vướng mắc tổ chức, cá nhân kịp thời phản ánh bằng văn bản về Bộ Khoa học và Công nghệ (thông qua Tổng cục Tiêu chuẩn Đo lường Chất lượng) để được hướng dẫn hoặc nghiên cứu sửa đổi, bổ sung cho phù hợp.",
+     "trang_pdf": 2,
+     "sha256_pdf": "31f2979fb04c814b73181bb3b67fdd9e9c2bc8bdeec1f4341a2c56652a8c6be8",
+     "van": "1a9a420ca868d855a61034f15e6a85f3816d74e20799a71db80b57a769d65b90",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:3810-qd-bkhcn-2019:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Tổng cục trưởng Tổng cục Tiêu chuẩn Đo lường Chất lượng, Vụ trưởng Vụ Pháp chế và các tổ chức, cá nhân liên quan có trách nhiệm thi hành Quyết định này./.",
+     "trang_pdf": 2,
+     "sha256_pdf": "31f2979fb04c814b73181bb3b67fdd9e9c2bc8bdeec1f4341a2c56652a8c6be8",
+     "van": "61a4fabf41c0f61a0a83c9ecc48c958aeb1db859c52c089206ffd8b3637b8480",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "3830/QĐ-BKHCN",
    "slug": "3830-qd-bkhcn",
    "ten": "Quyết định về việc hủy bỏ sản phẩm có mã HS 9405.11.99 tại Quyết định số 367/QĐ-BKHCN ngày 12 tháng 3 năm 2024 của Bộ trưởng Bộ Khoa học và Công nghệ",
@@ -147964,7 +148952,7 @@
    "so_hieu": "48/2024/QH15",
    "slug": "48-2024-qh15",
    "ten": "Luật Thuế giá trị gia tăng",
-   "tinh_trang": "CON_HIEU_LUC",
+   "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
    "hieu_luc_tu": "2025-07-01",
    "het_hieu_luc_tu": null,
    "hieu_luc_da_doi_chieu": true,
@@ -147983,62 +148971,172 @@
      "lich_su_tac_dong": []
     },
     {
-     "id": "vb:48-2024-qh15:d:4",
-     "dieu": 4,
-     "noi_dung": "Điều 4. Người nộp thuế 1. Tổ chức, hộ, cá nhân sản xuất, kinh doanh hàng hóa, dịch vụ chịu thuế giá trị gia tăng (sau đây gọi là cơ sở kinh doanh). 2. Tổ chức, cá nhân nhập khẩu hàng hóa chịu thuế giá trị gia tăng (sau đây gọi là người nhập khẩu).",
+     "id": "vb:48-2024-qh15:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Thuế giá trị gia tăng Thuế giá trị gia tăng là thuế tính trên giá trị tăng thêm của hàng hóa, dịch vụ phát sinh trong quá trình từ sản xuất, lưu thông đến tiêu dùng.",
      "trang_pdf": 1,
      "sha256_pdf": "8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569",
-     "van": "5bbff0f59e96b4f6d45664de323fae2da404b1cefe16c7cc107e452bf3a4d17f",
+     "van": "95d2f7ca4a77e728da3a926ca923f2c85f2f7ad48251cf2f9bec16d1df2bd17f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2024-qh15:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Đối tượng chịu thuế Hàng hóa, dịch vụ sử dụng cho sản xuất, kinh doanh và tiêu dùng ở Việt Nam là đối tượng chịu thuế giá trị gia tăng, trừ các đối tượng quy định tại Điều 5 của Luật này.",
+     "trang_pdf": 1,
+     "sha256_pdf": "8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569",
+     "van": "5e6f9db65a63ecdb3b97497ef4dc3704ffa9f9820f9bdba651b9d3abe9dd76f4",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2024-qh15:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Người nộp thuế 1. Tổ chức, hộ, cá nhân sản xuất, kinh doanh hàng hóa, dịch vụ chịu thuế giá trị gia tăng (sau đây gọi là cơ sở kinh doanh). 2. Tổ chức, cá nhân nhập khẩu hàng hóa chịu thuế giá trị gia tăng (sau đây gọi là người nhập khẩu). 3. Tổ chức, cá nhân sản xuất, kinh doanh tại Việt Nam mua dịch vụ (kể cả trường hợp mua dịch vụ gắn với hàng hóa) của tổ chức nước ngoài không có cơ sở thường trú tại Việt Nam, cá nhân ở nước ngoài là đối tượng không cư trú tại Việt Nam, trừ trường hợp quy định tại khoản 4 và khoản 5 Điều này; tổ chức sản xuất, kinh doanh tại Việt Nam mua hàng hóa, dịch vụ để tiến hành hoạt động tìm kiếm thăm dò, phát triển mỏ dầu khí và khai thác dầu khí của tổ chức nước ngoài không có cơ sở thường trú tại Việt Nam, cá nhân ở nước ngoài là đối tượng không cư trú tại Việt Nam.",
+     "trang_pdf": 1,
+     "sha256_pdf": "8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569",
+     "van": "a9538b78d6c7848ac9501db246fadd5e7b24ebf0fa60a920d358062ca817c1fe",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
     {
      "id": "vb:48-2024-qh15:d:5",
      "dieu": 5,
-     "noi_dung": "Điều 5. Đối tượng không chịu thuế 1. Sản phẩm cây trồng, rừng trồng, chăn nuôi, thủy sản nuôi trồng, đánh bắt chưa chế biến thành các sản phẩm khác hoặc chỉ qua sơ chế thông thường của tổ chức, cá nhân tự sản xuất, đánh bắt bán ra và ở khâu nhập khẩu.",
+     "noi_dung": "Điều 5. Đối tượng không chịu thuế 1. Sản phẩm cây trồng, rừng trồng, chăn nuôi, thủy sản nuôi trồng, đánh bắt chưa chế biến thành các sản phẩm khác hoặc chỉ qua sơ chế thông thường của tổ chức, cá nhân tự sản xuất, đánh bắt bán ra và ở khâu nhập khẩu. 2. Sản phẩm giống vật nuôi theo quy định của pháp luật về chăn nuôi, vật liệu nhân giống cây trồng theo quy định của pháp luật về trồng trọt. 3. Thức ăn chăn nuôi theo quy định của pháp luật về chăn nuôi; thức ăn thủy sản theo quy định của pháp luật về thủy sản. 4. Sản phẩm muối được sản xuất từ nước biển, muối mỏ tự nhiên, muối tinh, muối i-ốt mà thành phần chính là Na-tri-clo-rua (NaCl). 5. Nhà ở thuộc tài sản công do Nhà nước bán cho người đang thuê. 6. Tưới, tiêu nước; cày, bừa đất; nạo vét kênh, mương nội đồng phục vụ sản xuất nông nghiệp; dịch vụ thu hoạch sản phẩm nông nghiệp. 7. Chuyển quyền sử dụng đất. 8. Bảo hiểm nhân thọ, bảo hiểm sức khỏe, bảo hiểm người học, các dịch vụ bảo hiểm khác liên quan đến con người; bảo hiểm vật nuôi, bảo hiểm cây trồng, các dịch vụ bảo hiểm nông nghiệp khác; bảo hiểm tàu, thuyền, trang thiết bị và các dụng cụ cần thiết khác phục vụ trực tiếp đánh bắt thủy sản; tái bảo hiểm;",
      "trang_pdf": 2,
      "sha256_pdf": "8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569",
-     "van": "6e8fd04ceb4ff3f3be8cfc635fffc07d9d6053c7c5abead9abfa2695ef4a55d4",
+     "van": "19d1c52221f011620aa8ca2d1626eb6512da7e94f21237d889c7d8ae3a097ef2",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2024-qh15:d:6",
+     "dieu": 6,
+     "noi_dung": "Điều 6. Căn cứ tính thuế Căn cứ tính thuế giá trị gia tăng là giá tính thuế và thuế suất.",
+     "trang_pdf": 6,
+     "sha256_pdf": "8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569",
+     "van": "17d4b77f6a4d0e74155216666437597e62b44f2b977915ade9ad4e397fdf0119",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
     {
      "id": "vb:48-2024-qh15:d:7",
      "dieu": 7,
-     "noi_dung": "b) Đối với hàng hóa nhập khẩu là trị giá tính thuế nhập khẩu theo quy định của pháp luật về thuế xuất khẩu, thuế nhập khẩu cộng với thuế nhập khẩu cộng với các khoản thuế là thuế nhập khẩu bổ sung theo quy định của pháp luật (nếu có), cộng với thuế tiêu thụ đặc biệt (nếu có) và cộng với thuế bảo vệ môi trường (nếu có);",
-     "trang_pdf": 7,
+     "noi_dung": "Điều 7. Giá tính thuế 1. Giá tính thuế được quy định như sau: a) Đối với hàng hóa, dịch vụ do cơ sở kinh doanh bán ra là giá bán chưa có thuế giá trị gia tăng; đối với hàng hóa, dịch vụ chịu thuế tiêu thụ đặc biệt là giá bán đã có thuế tiêu thụ đặc biệt nhưng chưa có thuế giá trị gia tăng; đối với hàng hóa chịu thuế bảo vệ môi trường là giá bán đã có thuế bảo vệ môi trường nhưng chưa có thuế giá trị gia tăng; đối với hàng hóa chịu thuế tiêu thụ đặc biệt và thuế bảo vệ môi trường là giá bán đã có thuế tiêu thụ đặc biệt và thuế bảo vệ môi trường nhưng chưa có thuế giá trị gia tăng;",
+     "trang_pdf": 6,
      "sha256_pdf": "8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569",
-     "van": "b9301f848c971942985c5f38e62de11ac3d9fdb99bf24edaa79a9652fbab99ea",
+     "van": "7247bd0fffe8189c0d0ed7e4475f7c5f27be18f78db7e1d2928117ed386e29e8",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2024-qh15:d:8",
+     "dieu": 8,
+     "noi_dung": "Điều 8. Thời điểm xác định thuế giá trị gia tăng 1. Thời điểm xác định thuế giá trị gia tăng được quy định như sau: a) Đối với hàng hóa là thời điểm chuyển giao quyền sở hữu hoặc quyền sử dụng hàng hóa cho người mua hoặc thời điểm lập hóa đơn, không phân biệt đã thu được tiền hay chưa thu được tiền; b) Đối với dịch vụ là thời điểm hoàn thành việc cung cấp dịch vụ hoặc thời điểm lập hóa đơn cung cấp dịch vụ, không phân biệt đã thu được tiền hay chưa thu được tiền. 2. Thời điểm xác định thuế giá trị gia tăng đối với hàng hóa, dịch vụ sau đây do Chính phủ quy định: a) Hàng hóa xuất khẩu, hàng hóa nhập khẩu; b) Dịch vụ viễn thông; c) Dịch vụ kinh doanh bảo hiểm; d) Hoạt động cung cấp điện, hoạt động sản xuất điện, nước sạch; đ) Hoạt động kinh doanh bất động sản; e) Hoạt động xây dựng, lắp đặt và hoạt động dầu khí.",
+     "trang_pdf": 8,
+     "sha256_pdf": "8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569",
+     "van": "e2be49fee91d7394affe965e3cf093f2938ec8890034a0c950385bb8ae2ddeda",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
     {
      "id": "vb:48-2024-qh15:d:9",
      "dieu": 9,
-     "noi_dung": "Điều 9. Thuế suất 1. Mức thuế suất 0% áp dụng đối với hàng hóa, dịch vụ sau đây: a) Hàng hóa xuất khẩu bao gồm: hàng hóa từ Việt Nam bán cho tổ chức, cá nhân ở nước ngoài và được tiêu dùng ở ngoài Việt Nam;",
+     "noi_dung": "Điều 9. Thuế suất 1. Mức thuế suất 0% áp dụng đối với hàng hóa, dịch vụ sau đây: a) Hàng hóa xuất khẩu bao gồm: hàng hóa từ Việt Nam bán cho tổ chức, cá nhân ở nước ngoài và được tiêu dùng ở ngoài Việt Nam; hàng hóa từ nội địa Việt Nam bán cho tổ chức trong khu phi thuế quan và được tiêu dùng trong khu phi thuế quan phục vụ trực tiếp cho hoạt động sản xuất xuất khẩu; hàng hóa đã bán tại khu vực cách ly cho cá nhân (người nước ngoài hoặc người Việt Nam) đã làm thủ tục xuất cảnh; hàng hóa đã bán tại cửa hàng miễn thuế;",
      "trang_pdf": 8,
      "sha256_pdf": "8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569",
-     "van": "c165cb1f1d9ccd37f0e7dc6e2f27d0e90459a5ab73e12c725a6a112696720f1d",
+     "van": "ade81fdc3b72ae90d8872600b40e297cc985a087d34c2f3b2c357e80ff720a03",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2024-qh15:d:10",
+     "dieu": 10,
+     "noi_dung": "Điều 10. Phương pháp tính thuế Phương pháp tính thuế giá trị gia tăng gồm phương pháp khấu trừ thuế và phương pháp tính trực tiếp.",
+     "trang_pdf": 11,
+     "sha256_pdf": "8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569",
+     "van": "8f084ea8f2810957e87c724875075f2ef762e351b3d2281b6715ce4cfe237e2a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2024-qh15:d:11",
+     "dieu": 11,
+     "noi_dung": "Điều 11. Phương pháp khấu trừ thuế 1. Phương pháp khấu trừ thuế được quy định như sau: a) Số thuế giá trị gia tăng phải nộp theo phương pháp khấu trừ thuế bằng số thuế giá trị gia tăng đầu ra trừ số thuế giá trị gia tăng đầu vào được khấu trừ; b) Số thuế giá trị gia tăng đầu ra bằng tổng số thuế giá trị gia tăng của hàng hóa, dịch vụ bán ra ghi trên hóa đơn giá trị gia tăng. Thuế giá trị gia tăng của hàng hóa, dịch vụ bán ra ghi trên hóa đơn giá trị gia tăng bằng giá tính thuế của hàng hóa, dịch vụ chịu thuế bán ra nhân với thuế suất thuế giá trị gia tăng của hàng hóa, dịch vụ đó. Trường hợp sử dụng hóa đơn ghi giá thanh toán là giá đã có thuế giá trị gia tăng thì thuế giá trị gia tăng đầu ra được xác định bằng giá thanh toán trừ giá tính thuế giá trị gia tăng xác định theo quy định tại điểm k khoản 1 Điều 7 của Luật này; c) Số thuế giá trị gia tăng đầu vào được khấu trừ bằng tổng số thuế giá trị gia tăng ghi trên hóa đơn giá trị gia tăng mua hàng hóa, dịch vụ, chứng từ nộp thuế giá trị gia tăng của hàng hóa nhập khẩu hoặc chứng từ nộp thuế đối với trường hợp mua dịch vụ quy định tại khoản 3, khoản 4 Điều 4 của Luật này và đáp ứng điều kiện quy định tại Điều 14 của Luật này.",
+     "trang_pdf": 11,
+     "sha256_pdf": "8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569",
+     "van": "d3dd0615a4d2852f7bb3dd9a4b7b57bf5d1c21b02069eb05bc14bf099cf4f910",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2024-qh15:d:12",
+     "dieu": 12,
+     "noi_dung": "Điều 12. Phương pháp tính trực tiếp 1. Số thuế giá trị gia tăng phải nộp theo phương pháp tính trực tiếp trên giá trị gia tăng bằng giá trị gia tăng nhân với thuế suất thuế giá trị gia tăng áp dụng đối với hoạt động mua, bán, chế tác vàng, bạc, đá quý.",
+     "trang_pdf": 11,
+     "sha256_pdf": "8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569",
+     "van": "22c1d7be989c060feac45b2219e7e2278c8ba288f120b554fc07b00aede4b7a5",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2024-qh15:d:13",
+     "dieu": 13,
+     "noi_dung": "Điều 13. Các hành vi bị nghiêm cấm trong khấu trừ, hoàn thuế 1. Mua, cho, bán, tổ chức quảng cáo, môi giới mua, bán hóa đơn. 2. Tạo lập giao dịch mua, bán hàng hóa, cung cấp dịch vụ không có thật hoặc giao dịch không đúng quy định của pháp luật. 3. Lập hóa đơn bán hàng hóa, cung cấp dịch vụ trong thời gian tạm ngừng hoạt động kinh doanh, trừ trường hợp lập hóa đơn giao cho khách hàng để thực hiện các hợp đồng đã ký trước ngày thông báo tạm ngừng kinh doanh. 4. Sử dụng hóa đơn, chứng từ không hợp pháp, sử dụng không hợp pháp hóa đơn, chứng từ theo quy định của Chính phủ. 5. Không chuyển dữ liệu hóa đơn điện tử về cơ quan thuế theo quy định. 6. Làm sai lệch, sử dụng sai mục đích, truy cập trái phép, phá hủy hệ thống thông tin về hóa đơn, chứng từ. 7. Đưa, nhận, môi giới hối lộ hoặc thực hiện các hành vi khác liên quan đến hóa đơn, chứng từ để được khấu trừ thuế, hoàn thuế, chiếm đoạt tiền thuế, trốn thuế giá trị gia tăng. 8. Thông đồng, bao che; móc nối giữa công chức quản lý thuế, cơ quan quản lý thuế và cơ sở kinh doanh, người nhập khẩu, giữa các cơ sở kinh doanh, người nhập khẩu trong việc sử dụng hóa đơn, chứng từ không hợp pháp, sử dụng không hợp pháp hóa đơn, chứng từ để được khấu trừ thuế, hoàn thuế, chiếm đoạt tiền thuế, trốn thuế giá trị gia tăng.",
+     "trang_pdf": 13,
+     "sha256_pdf": "8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569",
+     "van": "3617ef55c8b3740c4335f0639e7849c70cc526d3f422a0004f524f409be01130",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
     {
      "id": "vb:48-2024-qh15:d:14",
      "dieu": 14,
-     "noi_dung": "b) Có chứng từ thanh toán không dùng tiền mặt đối với hàng hóa, dịch vụ mua vào, trừ một số trường hợp đặc thù theo quy định của Chính phủ;",
+     "noi_dung": "Điều 14. Khấu trừ thuế giá trị gia tăng đầu vào 1. Cơ sở kinh doanh nộp thuế giá trị gia tăng theo phương pháp khấu trừ thuế được khấu trừ thuế giá trị gia tăng đầu vào như sau: a) Thuế giá trị gia tăng đầu vào của hàng hóa, dịch vụ sử dụng cho sản xuất, kinh doanh hàng hóa, dịch vụ chịu thuế giá trị gia tăng được khấu trừ toàn bộ, kể cả thuế giá trị gia tăng đầu vào không được bồi thường của hàng hóa, dịch vụ chịu thuế giá trị gia tăng bị tổn thất, hàng hóa bị hao hụt tự nhiên do tính chất lý hóa trong quá trình vận chuyển; b) Thuế giá trị gia tăng đầu vào của hàng hóa, dịch vụ sử dụng đồng thời cho sản xuất, kinh doanh hàng hóa, dịch vụ chịu thuế và không chịu thuế thì chỉ được khấu trừ số thuế giá trị gia tăng đầu vào của hàng hóa, dịch vụ sử dụng cho sản xuất, kinh doanh hàng hóa, dịch vụ chịu thuế giá trị gia tăng. Cơ sở kinh doanh",
+     "trang_pdf": 13,
+     "sha256_pdf": "8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569",
+     "van": "8f521c3378726460f15a1a00546bcf697447e550575652e210f59ddc8010c845",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2024-qh15:d:15",
+     "dieu": 15,
+     "noi_dung": "Điều 15. Hoàn thuế giá trị gia tăng 1. Việc hoàn thuế đối với xuất khẩu được quy định như sau: a) Cơ sở kinh doanh trong tháng, quý có hàng hóa, dịch vụ xuất khẩu nếu có số thuế giá trị gia tăng đầu vào chưa được khấu trừ hết từ 300 triệu đồng trở lên thì được hoàn thuế giá trị gia tăng theo tháng, quý, trừ trường hợp hàng hóa nhập khẩu sau đó xuất khẩu sang nước khác; b) Cơ sở kinh doanh trong tháng, quý vừa có hàng hóa, dịch vụ xuất khẩu, vừa có hàng hóa, dịch vụ tiêu thụ nội địa thì cơ sở kinh doanh phải hạch toán riêng số thuế giá trị gia tăng đầu vào sử dụng cho sản xuất, kinh doanh hàng hóa, dịch vụ xuất khẩu; trường hợp không hạch toán riêng được thì số thuế giá trị gia tăng đầu vào của hàng hóa, dịch vụ xuất khẩu được xác định theo tỷ lệ giữa doanh thu của hàng hóa, dịch vụ xuất khẩu trên tổng doanh thu hàng hóa, dịch vụ chịu thuế của kỳ hoàn thuế. Kỳ hoàn thuế được xác định từ kỳ tính thuế giá trị gia tăng có số thuế giá trị gia tăng đầu vào chưa khấu trừ hết liên tục chưa được hoàn thuế đến kỳ tính thuế có đề nghị hoàn thuế. Số thuế giá trị gia tăng đầu vào của hàng hóa, dịch vụ xuất khẩu (bao gồm số thuế giá trị gia tăng đầu vào hạch toán riêng được và số thuế giá trị gia tăng đầu vào được xác định theo tỷ lệ nêu trên) nếu sau khi bù trừ với số thuế giá trị gia tăng phải nộp của hàng hóa, dịch vụ tiêu thụ nội địa còn lại từ 300 triệu đồng trở lên thì",
      "trang_pdf": 15,
      "sha256_pdf": "8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569",
-     "van": "7d540381cbb23a53b7e714643bfad82ad3614f645d0ee0f7049c513b3335abb3",
+     "van": "0b8f8711b67188d99b889561719305a8a8a36de494257d852879a0f34db780aa",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2024-qh15:d:16",
+     "dieu": 16,
+     "noi_dung": "Điều 16. Hóa đơn, chứng từ 1. Việc mua bán hàng hóa, dịch vụ phải có hóa đơn, chứng từ theo quy định của pháp luật và các quy định sau đây: a) Cơ sở kinh doanh áp dụng phương pháp khấu trừ thuế sử dụng hóa đơn giá trị gia tăng. Trường hợp bán hàng hóa, dịch vụ chịu thuế giá trị gia tăng mà trên hóa đơn giá trị gia tăng không ghi khoản thuế giá trị gia tăng thì thuế giá trị gia tăng đầu ra được xác định bằng giá thanh toán ghi trên hóa đơn nhân với thuế suất thuế giá trị gia tăng, trừ trường hợp quy định tại khoản 2 Điều này; b) Cơ sở kinh doanh áp dụng phương pháp tính trực tiếp sử dụng hóa đơn bán hàng. 2. Đối với các loại tem, vé, thẻ là chứng từ thanh toán in sẵn giá thanh toán thì giá thanh toán tem, vé, thẻ đó đã bao gồm thuế giá trị gia tăng. Chương IV ĐIỀU KHOẢN THI HÀNH",
+     "trang_pdf": 18,
+     "sha256_pdf": "8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569",
+     "van": "d29da21def7793269c4c2eebc464c672009ee8eb1d9d1f89d7f754f59377577b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:48-2024-qh15:d:17",
+     "dieu": 17,
+     "noi_dung": "Điều 17. Sửa đổi, bổ sung khoản 1 Điều 3 của Luật Thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13 và Luật số 71/2014/QH13 “1. Thu nhập từ kinh doanh, bao gồm: a) Thu nhập từ hoạt động sản xuất, kinh doanh hàng hóa, dịch vụ; b) Thu nhập từ hoạt động hành nghề độc lập của cá nhân có giấy phép hoặc chứng chỉ hành nghề theo quy định của pháp luật. Thu nhập từ kinh doanh quy định tại khoản này không bao gồm thu nhập của hộ, cá nhân sản xuất, kinh doanh có doanh thu dưới mức quy định tại khoản 25 Điều 5 của Luật Thuế giá trị gia tăng.”",
+     "trang_pdf": 19,
+     "sha256_pdf": "8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569",
+     "van": "759450f04b3831cb82dce992015742a4bdc3be4fc2c3bf2532fb960c1d7554e6",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     },
     {
      "id": "vb:48-2024-qh15:d:18",
      "dieu": 18,
-     "noi_dung": "Điều 18. Hiệu lực thi hành 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025, trừ trường hợp quy định tại khoản 2 Điều này. 2. Quy định về mức doanh thu của hộ, cá nhân sản xuất, kinh doanh thuộc đối tượng không chịu thuế tại khoản 25 Điều 5 của Luật này và Điều 17 của Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026. 3. Luật Thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật số 71/2014/QH13 và Luật số 106/2016/QH13 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành./.",
+     "noi_dung": "Điều 18. Hiệu lực thi hành 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025, trừ trường hợp quy định tại khoản 2 Điều này. 2. Quy định về mức doanh thu của hộ, cá nhân sản xuất, kinh doanh thuộc đối tượng không chịu thuế tại khoản 25 Điều 5 của Luật này và Điều 17 của Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026. 3. Luật Thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13, Luật số 71/2014/QH13 và Luật số 106/2016/QH13 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành./. Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV, kỳ họp thứ 8 thông qua ngày 26 tháng 11 năm 2024. CHỦ TỊCH QUỐC HỘI Trần Thanh Mẫn",
      "trang_pdf": 19,
      "sha256_pdf": "8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569",
-     "van": "787c5625415b9b4c12e67bda7bc4f5d3265ee487923c77e50d001b583fc84304",
+     "van": "afc3b8b6d1cda66dc4b7db43244769044844c77ec5c9103672240b1261577722",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -160460,6 +161558,70 @@
    ]
   },
   {
+   "so_hieu": "56/2025/TT-BKHCN",
+   "slug": "56-2025-tt-bkhcn",
+   "ten": "Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn và tương thích điện từ đối với sản phẩm chiếu sáng bằng công nghệ LED",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2026-06-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-56-2025-tt-bkhcn-468722.htm",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:56-2025-tt-bkhcn:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Ban hành kèm theo Thông tư này quy chuẩn kỹ thuật quốc gia về an toàn và tương thích điện từ đối với sản phẩm chiếu sáng bằng công nghệ LED (QCVN 19:2025/BKHCN).",
+     "trang_pdf": 1,
+     "sha256_pdf": "8fd5c836a38fbbc781cba5e8d1492b13e0258a1c27e62d02453eba99319a2669",
+     "van": "8f5caaded7b5f11bd1c187bc9a0bd5b3b8d4d965eb834ceffafed7277f468333",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:56-2025-tt-bkhcn:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 6 năm 2026. 2. Thông tư số 08/2019/TT-BKHCN ngày 25 tháng 9 năm 2019 của Bộ Trưởng Bộ Khoa học và Công nghệ ban hành Quy chuẩn kỹ thuật quốc gia về sản phẩm chiếu sáng bằng công nghệ LED hết hiệu lực thi hành kể từ ngày Thông tư này có hiệu lực.",
+     "trang_pdf": 2,
+     "sha256_pdf": "8fd5c836a38fbbc781cba5e8d1492b13e0258a1c27e62d02453eba99319a2669",
+     "van": "28669cf121a080ad414ac4e391944e19831f9dfc117461ec6952355050c6d355",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:56-2025-tt-bkhcn:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Điều khoản chuyển tiếp Các sản phẩm quy định tại Phụ lục A ban hành kèm theo QCVN 19:2019/BKHCN sản xuất, lắp ráp trong nước, nhập khẩu đã được chứng nhận hợp quy theo QCVN 19:2019/BKHCN trước lộ trình quy định tại Điều 4 thì tiếp tục được lưu thông trên thị trường.",
+     "trang_pdf": 2,
+     "sha256_pdf": "8fd5c836a38fbbc781cba5e8d1492b13e0258a1c27e62d02453eba99319a2669",
+     "van": "610a5f39a141aaa18da9c29d8d2ce670ce977257fd0b8d921cab201412f3d876",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:56-2025-tt-bkhcn:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Lộ trình áp dụng 1. Kể từ ngày 01 tháng 6 năm 2026, tất cả các sản phẩm chiếu sáng bằng công nghệ LED quy định tại Phụ lục A của QCVN 19:2025/BKHCN ngoại trừ sản phẩm chiếu sáng bằng công nghệ LED có mã HS là 9405.11.99 phải đáp ứng các quy định tại QCVN 19:2025/BKHCN trước khi lưu thông trên thị trường. 2. Kể từ ngày 01 tháng 01 năm 2027, tất cả các sản phẩm chiếu sáng bằng công nghệ LED quy định tại Phụ lục A của QCVN 19:2025/BKHCN phải đáp ứng các quy định tại QCVN 19:2025/BKHCN trước khi lưu thông trên thị trường.",
+     "trang_pdf": 2,
+     "sha256_pdf": "8fd5c836a38fbbc781cba5e8d1492b13e0258a1c27e62d02453eba99319a2669",
+     "van": "49f9d33dc6354c4bbb5da52aedc81fba05b94a2b02951bbaef1d1673b5ac9610",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:56-2025-tt-bkhcn:d:5",
+     "dieu": 5,
+     "noi_dung": "Điều 5. Tổ chức thực hiện Chánh Văn phòng, Chủ tịch Ủy ban Tiêu chuẩn Đo lường Chất lượng Quốc gia, Thủ trưởng các cơ quan, đơn vị thuộc Bộ Khoa học và Công nghệ, Giám đốc Sở Khoa học và Công nghệ các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./. BỘ TRƯỞNG Nguyễn Mạnh Hùng CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM QCVN 19:2025/BKHCN QUY CHUẨN KỸ THUẬT QUỐC GIA VỀ AN TOÀN VÀ TƯƠNG THÍCH ĐIỆN TỪ ĐỐI VỚI SẢN PHẨM CHIẾU SÁNG BẰNG CÔNG NGHỆ LED National technical regulation on safety and electromagnetic compatibility (EMC) of LED lighting products HÀ NỘI - 2025 45",
+     "trang_pdf": 2,
+     "sha256_pdf": "8fd5c836a38fbbc781cba5e8d1492b13e0258a1c27e62d02453eba99319a2669",
+     "van": "3de4814d05e9c91519874d3c641177b88d0aec3c3033a872ef8fb44e7ec3a1b7",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "56/2026/NĐ-CP",
    "slug": "56-2026-nd-cp",
    "ten": "Biểu thuế nhập khẩu ưu đãi đặc biệt của Việt Nam để thực hiện Bản Thỏa thuận thúc đẩy thương mại song phương giữa Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam và Chính phủ Vương quốc Campuchia giai đoạn 2025 - 2026",
@@ -170211,6 +171373,50 @@
    ]
   },
   {
+   "so_hieu": "72/2022/TT-BTC",
+   "slug": "72-2022-tt-btc",
+   "ten": "Ngưng hiệu lực của Thông tư số 31/2022/TT-BTC ngày 08 tháng 6 năm 2022 của Bộ trưởng Bộ Tài chính ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam",
+   "tinh_trang": "HET_HIEU_LUC",
+   "hieu_luc_tu": "2022-12-01",
+   "het_hieu_luc_tu": "2022-12-30",
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-72-2022-tt-btc-38279.htm",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:72-2022-tt-btc:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Ngưng hiệu lực thi hành Ngưng hiệu lực thi hành từ ngày 01 tháng 12 năm 2022 đến hết ngày 29 tháng 12 năm 2022 đối với Thông tư số 31/2022/TT-BTC ngày 08 tháng 6 năm 2022 của Bộ trưởng Bộ Tài chính ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam.",
+     "trang_pdf": 2,
+     "sha256_pdf": "b78f1c400f699624f1cab150638b7567376cffcb606350032e2bedab3e569619",
+     "van": "c3b71bfc03f2b4f682a9a64e2f43b2282fbdcffdb225b929f373ce0d6897ac9b",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:72-2022-tt-btc:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Điều khoản chuyển tiếp Trong thời gian ngưng hiệu lực của Thông tư, các văn bản quy phạm pháp luật và các quy định sau đây tiếp tục có hiệu lực thi hành: 1. Thông tư số 65/2017/TT-BTC ngày 27/6/2017 của Bộ trưởng Bộ Tài chính ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam; 2. Thông tư số 09/2019/TT-BTC ngày 15/02/2019 của Bộ trưởng Bộ Tài chính sửa đổi, bổ sung một số nội dung tại các Phụ lục của Thông tư số 65/2017/TT-BTC ngày 27/6/2017 của Bộ trưởng Bộ Tài chính ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam.",
+     "trang_pdf": 2,
+     "sha256_pdf": "b78f1c400f699624f1cab150638b7567376cffcb606350032e2bedab3e569619",
+     "van": "258c5ffab6aacf91c59bcc86eb9b4cef982b333b76c82b842622fa6497a49e74",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:72-2022-tt-btc:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Tổ chức thực hiện Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 12 năm 2022./.",
+     "trang_pdf": 2,
+     "sha256_pdf": "b78f1c400f699624f1cab150638b7567376cffcb606350032e2bedab3e569619",
+     "van": "925dae5b0fba34281ac0af739c5b3db1c03697b2997cbd45402a8b0983549210",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "72/2024/NĐ-CP",
    "slug": "72-2024-nd-cp",
    "ten": "Quy định chính sách giảm thuế giá trị gia tăng theo Nghị quyết số 142/2024/QH15 ngày 29 tháng 6 năm 2024 của Quốc hội",
@@ -172199,6 +173405,60 @@
      "trang_pdf": 1,
      "sha256_pdf": "816ec18f2b504bce8caf1bf47b5aeb88d6b62528648398ac0b7db5588246bc61",
      "van": "30af94fc8ed16acd5aca2a8ab48cdcafdf08ec3e8f25d66ba4a945cd66acfff8",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "78/2010/QĐ-TTg",
+   "slug": "78-2010-qd-ttg",
+   "ten": "Về mức giá trị hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh được miễn thuế",
+   "tinh_trang": "HET_HIEU_LUC",
+   "hieu_luc_tu": "2011-02-01",
+   "het_hieu_luc_tu": "2025-02-18",
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-78-2010-qd-ttg-5960/3011.htm",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:78-2010-qd-ttg:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh có giá trị từ 1.000.000 đồng (một triệu đồng) trở xuống được miễn thuế nhập khẩu và thuế giá trị gia tăng. Hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh có giá trị trên 1.000.000 đồng (một triệu đồng) phải nộp thuế nhập khẩu, thuế giá trị gia tăng theo quy định của pháp luật.",
+     "trang_pdf": 1,
+     "sha256_pdf": "16b156553bb9198e319b4e903d746d6e51ae2d6e5395add2448cbdf0ab88c93f",
+     "van": "507858ca6116d09877b726d2d72537ee83fc697efc4af565ceee716bdae63e81",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:78-2010-qd-ttg:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Giao Bộ Tài chính căn cứ tình hình thực tế trong từng thời kỳ quyết định điều chỉnh trong phạm vi 20% mức giá trị hàng hóa quy định tại Điều 1 Quyết định này nhằm thực hiện chủ trương cải cách thủ tục hành chính và phù hợp với thông lệ quốc tế. Trường hợp điều chỉnh trên 20% mức giá trị hàng hóa quy định tại Điều 1 Quyết định này, Bộ Tài chính trình Thủ tướng Chính phủ quyết định.",
+     "trang_pdf": 2,
+     "sha256_pdf": "16b156553bb9198e319b4e903d746d6e51ae2d6e5395add2448cbdf0ab88c93f",
+     "van": "e8cd0711650c9e93e56bbf6178f1e50dd6b9aa0005727994d54404a5104d96db",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:78-2010-qd-ttg:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Quyết định này có hiệu lực thi hành từ ngày 01 tháng 02 năm 2011.",
+     "trang_pdf": 2,
+     "sha256_pdf": "16b156553bb9198e319b4e903d746d6e51ae2d6e5395add2448cbdf0ab88c93f",
+     "van": "496fdc0f080e9cd09ce63123151632afb0152ba62f2e131d83c23710aa42279e",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:78-2010-qd-ttg:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./. THỦ TƯỚNG Nguyễn Tấn Dũng",
+     "trang_pdf": 2,
+     "sha256_pdf": "16b156553bb9198e319b4e903d746d6e51ae2d6e5395add2448cbdf0ab88c93f",
+     "van": "28394af76014c7affadda9638c0d0f552919214b2898868ab5a9acb026a7dfe8",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -196990,6 +198250,50 @@
      "noi_dung": "Điều 3. Cục trưởng Cục An toàn thực phẩm, thủ trưởng các don vi thuộc Bộ Y tê, đơn vị trực thuộc Bộ Y tê; giám đốc Sở Y tê các tỉnh, thành phô trực thuộc trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./.",
      "trang_pdf": 1,
      "van": "442ec8277f6fd1c255b593fcb555326c2fc77fa993af335a40754adee85ca8d6",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "QCVN 19:2025/BKHCN",
+   "slug": "qcvn-19-2025-bkhcn",
+   "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn và tương thích điện từ đối với sản phẩm chiếu sáng bằng công nghệ LED (ban hành kèm theo Thông tư số 56/2025/TT-BKHCN)",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2026-06-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-56-2025-tt-bkhcn-468722.htm",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:qcvn-19-2025-bkhcn:d:1",
+     "dieu": 1,
+     "noi_dung": "1.1. Phạm vi điều chỉnh Quy chuẩn kỹ thuật này quy định các yêu cầu về an toàn, tương thích điện từ và các yêu cầu về quản lý đối với các sản phẩm chiếu sáng bằng công nghệ LED được quy định tại Phụ lục A của Quy chuẩn kỹ thuật này.",
+     "trang_pdf": 5,
+     "sha256_pdf": "8fd5c836a38fbbc781cba5e8d1492b13e0258a1c27e62d02453eba99319a2669",
+     "van": "ed327db2cddc35554f959a17da558401a077bb889e2cfa8efe69bb9f70188216",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:qcvn-19-2025-bkhcn:d:2",
+     "dieu": 2,
+     "noi_dung": "2.2. Yêu cầu về tương thích điện từ (EMC) Các sản phẩm chiếu sáng bằng công nghệ LED tại Phụ lục A của Quy chuẩn kỹ thuật này phải bảo đảm nhiễu điện từ (EMI) và miễn nhiễm điện từ (EMS) phù hợp với các tiêu chuẩn tương ứng nêu trong Phụ lục A.",
+     "trang_pdf": 8,
+     "sha256_pdf": "8fd5c836a38fbbc781cba5e8d1492b13e0258a1c27e62d02453eba99319a2669",
+     "van": "9e11382b550925bd44123148281d2cc46cbf7033ddf1f315c7e4a6bed36c459f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:qcvn-19-2025-bkhcn:d:3",
+     "dieu": 3,
+     "noi_dung": "3.1. Các sản phẩm chiếu sáng bằng công nghệ LED tại Phụ lục A Quy chuẩn kỹ thuật này được sản xuất, lắp ráp trong nước, nhập khẩu phải được công bố hợp quy theo Quy chuẩn này, gắn dấu hợp quy (dấu CR) và ghi nhãn hàng hóa theo quy định của pháp luật về nhãn hàng hóa trước khi lưu thông trên thị trường.",
+     "trang_pdf": 8,
+     "sha256_pdf": "8fd5c836a38fbbc781cba5e8d1492b13e0258a1c27e62d02453eba99319a2669",
+     "van": "15b2e985a08bc19c7654b7bcbc5ee55e70c7eb9e9762faa36cb2bafc611aba5d",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }

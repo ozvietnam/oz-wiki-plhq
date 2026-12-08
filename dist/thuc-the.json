@@ -7,16 +7,16 @@
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-08).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "thong_ke": {
-  "tong_thuc_the": 4046,
+  "tong_thuc_the": 4061,
   "so_chu_the_tuan_thu": 8,
-  "tong_diem_neo_dieu_khoan": 5666,
-  "so_dieu_khoan_nguon_a_da_quet": 15370,
+  "tong_diem_neo_dieu_khoan": 5697,
+  "so_dieu_khoan_nguon_a_da_quet": 15488,
   "theo_nhom": {
    "LOAI_HINH_HAI_QUAN": 40,
-   "QUY_CHUAN_TIEU_CHUAN": 67,
-   "CHUNG_TU_BIEU_MAU": 1004,
+   "QUY_CHUAN_TIEU_CHUAN": 69,
+   "CHUNG_TU_BIEU_MAU": 1016,
    "THU_TUC_CHUYEN_NGANH": 27,
-   "THOI_HAN_LUAT_DINH": 1599,
+   "THOI_HAN_LUAT_DINH": 1600,
    "CO_QUAN_THAM_QUYEN": 27,
    "BIEN_PHAP_PVTM": 24,
    "HOA_CHAT_CAS": 1258
@@ -4485,6 +4485,50 @@
    "van": "e7382ab47a042c707bca0525e17665a52825fb662645539d2b583d9875b07f75"
   },
   {
+   "id": "qc:qcvn-14-2018-bkhcn",
+   "nhom": "QUY_CHUAN_TIEU_CHUAN",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "QCVN 14:2018/BKHCN",
+   "ten": "Quy chuẩn kỹ thuật quốc gia QCVN 14:2018/BKHCN",
+   "tu_khoa_dong_nghia": [
+    "QCVN 14:2018/BKHCN"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "3810/qđ-bkhcn",
+    "qc:qcvn-14-2018-bkhcn",
+    "qcvn 14:2018/bkhcn",
+    "qcvn-14-2018-bkhcn",
+    "quy chuẩn kỹ thuật quốc gia qcvn 14:2018/bkhcn"
+   ],
+   "khoa_khong_dau": [
+    "3810/qd-bkhcn",
+    "qc:qcvn-14-2018-bkhcn",
+    "qcvn 14:2018/bkhcn",
+    "qcvn-14-2018-bkhcn",
+    "quy chuan ky thuat quoc gia qcvn 14:2018/bkhcn"
+   ],
+   "van_ban_can_cu": [
+    "3810/QĐ-BKHCN"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:3810-qd-bkhcn-2019:d:1",
+     "so_hieu": "3810/QĐ-BKHCN",
+     "vi_tri": [
+      989,
+      1007
+     ],
+     "khop_nguyen_van": "QCVN 14:2018/BKHCN",
+     "van_tay": "4f93597700e22bf6b061474ea641e7db489213131fc87698303e932f4f973e66"
+    }
+   ],
+   "thuoc_tinh": {
+    "phan_loai": "QCVN",
+    "so_lan_xuat_hien_dieu_khoan": 1
+   },
+   "van": "eb160304c4267b3ffdbbf802d5e3f252997711b0d77ecacd687ee58f7ad2b5eb"
+  },
+  {
    "id": "qc:qcvn-16-1-2015-byt",
    "nhom": "QUY_CHUAN_TIEU_CHUAN",
    "lop_du_lieu": "RUT_TU_LUAT",
@@ -4713,6 +4757,8 @@
    ],
    "khoa_chinh_xac_nfc": [
     "04/2026/tt-bkhcn",
+    "3810/qđ-bkhcn",
+    "56/2025/tt-bkhcn",
     "qc:qcvn-19-2019-bkhcn",
     "qcvn 19:2019/bkhcn",
     "qcvn-19-2019-bkhcn",
@@ -4720,13 +4766,17 @@
    ],
    "khoa_khong_dau": [
     "04/2026/tt-bkhcn",
+    "3810/qd-bkhcn",
+    "56/2025/tt-bkhcn",
     "qc:qcvn-19-2019-bkhcn",
     "qcvn 19:2019/bkhcn",
     "qcvn-19-2019-bkhcn",
     "quy chuan ky thuat quoc gia qcvn 19:2019/bkhcn"
    ],
    "van_ban_can_cu": [
-    "04/2026/TT-BKHCN"
+    "04/2026/TT-BKHCN",
+    "3810/QĐ-BKHCN",
+    "56/2025/TT-BKHCN"
    ],
    "diem_neo_dieu_khoan": [
     {
@@ -4738,13 +4788,138 @@
      ],
      "khop_nguyen_van": "QCVN 19:2019/BKHCN",
      "van_tay": "fcb8b071ac2f8c35b0f5ac7b99fa56e2a9df7bca9b19f2774f843dc8a01c8035"
+    },
+    {
+     "id_dieu": "vb:3810-qd-bkhcn-2019:d:1",
+     "so_hieu": "3810/QĐ-BKHCN",
+     "vi_tri": [
+      1009,
+      1027
+     ],
+     "khop_nguyen_van": "QCVN 19:2019/BKHCN",
+     "van_tay": "fcb8b071ac2f8c35b0f5ac7b99fa56e2a9df7bca9b19f2774f843dc8a01c8035"
+    },
+    {
+     "id_dieu": "vb:56-2025-tt-bkhcn:d:3",
+     "so_hieu": "56/2025/TT-BKHCN",
+     "vi_tri": [
+      85,
+      103
+     ],
+     "khop_nguyen_van": "QCVN 19:2019/BKHCN",
+     "van_tay": "fcb8b071ac2f8c35b0f5ac7b99fa56e2a9df7bca9b19f2774f843dc8a01c8035"
+    },
+    {
+     "id_dieu": "vb:56-2025-tt-bkhcn:d:3",
+     "so_hieu": "56/2025/TT-BKHCN",
+     "vi_tri": [
+      176,
+      194
+     ],
+     "khop_nguyen_van": "QCVN 19:2019/BKHCN",
+     "van_tay": "fcb8b071ac2f8c35b0f5ac7b99fa56e2a9df7bca9b19f2774f843dc8a01c8035"
     }
    ],
    "thuoc_tinh": {
     "phan_loai": "QCVN",
-    "so_lan_xuat_hien_dieu_khoan": 1
+    "so_lan_xuat_hien_dieu_khoan": 4
    },
-   "van": "0a9caca3d67e3a32466b22417292fe6099db91b93b8647bca52cbcc12e0c227c"
+   "van": "b152c6b88666dea47299fcf55922448c8ef2d2e4c9152e15dd7f4b0f47419bae"
+  },
+  {
+   "id": "qc:qcvn-19-2025-bkhcn",
+   "nhom": "QUY_CHUAN_TIEU_CHUAN",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "QCVN 19:2025/BKHCN",
+   "ten": "QCVN 19:2025/BKHCN — Quy chuẩn kỹ thuật quốc gia về an toàn và tương thích điện từ đối với sản phẩm chiếu sáng bằng công nghệ LED (ban hành kèm theo Thông tư số 56/2025/TT-BKHCN)",
+   "tu_khoa_dong_nghia": [
+    "QCVN 19:2025/BKHCN"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "56/2025/tt-bkhcn",
+    "qc:qcvn-19-2025-bkhcn",
+    "qcvn 19:2025/bkhcn",
+    "qcvn 19:2025/bkhcn — quy chuẩn kỹ thuật quốc gia về an toàn và tương thích điện từ đối với sản phẩm chiếu sáng bằng công nghệ led (ban hành kèm theo thông tư số 56/2025/tt-bkhcn)",
+    "qcvn-19-2025-bkhcn"
+   ],
+   "khoa_khong_dau": [
+    "56/2025/tt-bkhcn",
+    "qc:qcvn-19-2025-bkhcn",
+    "qcvn 19:2025/bkhcn",
+    "qcvn 19:2025/bkhcn — quy chuan ky thuat quoc gia ve an toan va tuong thich dien tu doi voi san pham chieu sang bang cong nghe led (ban hanh kem theo thong tu so 56/2025/tt-bkhcn)",
+    "qcvn-19-2025-bkhcn"
+   ],
+   "van_ban_can_cu": [
+    "56/2025/TT-BKHCN",
+    "QCVN 19:2025/BKHCN"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:56-2025-tt-bkhcn:d:1",
+     "so_hieu": "56/2025/TT-BKHCN",
+     "vi_tri": [
+      149,
+      167
+     ],
+     "khop_nguyen_van": "QCVN 19:2025/BKHCN",
+     "van_tay": "c2111159a66721ebaa723b4a55fc3427b05e1c43278f53773b669f079d2ecfbb"
+    },
+    {
+     "id_dieu": "vb:56-2025-tt-bkhcn:d:4",
+     "so_hieu": "56/2025/TT-BKHCN",
+     "vi_tri": [
+      137,
+      155
+     ],
+     "khop_nguyen_van": "QCVN 19:2025/BKHCN",
+     "van_tay": "c2111159a66721ebaa723b4a55fc3427b05e1c43278f53773b669f079d2ecfbb"
+    },
+    {
+     "id_dieu": "vb:56-2025-tt-bkhcn:d:4",
+     "so_hieu": "56/2025/TT-BKHCN",
+     "vi_tri": [
+      258,
+      276
+     ],
+     "khop_nguyen_van": "QCVN 19:2025/BKHCN",
+     "van_tay": "c2111159a66721ebaa723b4a55fc3427b05e1c43278f53773b669f079d2ecfbb"
+    },
+    {
+     "id_dieu": "vb:56-2025-tt-bkhcn:d:4",
+     "so_hieu": "56/2025/TT-BKHCN",
+     "vi_tri": [
+      427,
+      445
+     ],
+     "khop_nguyen_van": "QCVN 19:2025/BKHCN",
+     "van_tay": "c2111159a66721ebaa723b4a55fc3427b05e1c43278f53773b669f079d2ecfbb"
+    },
+    {
+     "id_dieu": "vb:56-2025-tt-bkhcn:d:4",
+     "so_hieu": "56/2025/TT-BKHCN",
+     "vi_tri": [
+      476,
+      494
+     ],
+     "khop_nguyen_van": "QCVN 19:2025/BKHCN",
+     "van_tay": "c2111159a66721ebaa723b4a55fc3427b05e1c43278f53773b669f079d2ecfbb"
+    },
+    {
+     "id_dieu": "vb:56-2025-tt-bkhcn:d:5",
+     "so_hieu": "56/2025/TT-BKHCN",
+     "vi_tri": [
+      380,
+      398
+     ],
+     "khop_nguyen_van": "QCVN 19:2025/BKHCN",
+     "van_tay": "c2111159a66721ebaa723b4a55fc3427b05e1c43278f53773b669f079d2ecfbb"
+    }
+   ],
+   "thuoc_tinh": {
+    "phan_loai": "QCVN",
+    "so_lan_xuat_hien_dieu_khoan": 6
+   },
+   "van": "d6161214d779048130a4cb32140c4f14127b69ca934087a7881a929be3da45f9"
   },
   {
    "id": "qc:qcvn-20-2019-bkhcn",
@@ -4757,6 +4932,7 @@
    ],
    "khoa_chinh_xac_nfc": [
     "2711/qđ-bkhcn",
+    "3810/qđ-bkhcn",
     "qc:qcvn-20-2019-bkhcn",
     "qcvn 20:2019/bkhcn",
     "qcvn-20-2019-bkhcn",
@@ -4764,13 +4940,15 @@
    ],
    "khoa_khong_dau": [
     "2711/qd-bkhcn",
+    "3810/qd-bkhcn",
     "qc:qcvn-20-2019-bkhcn",
     "qcvn 20:2019/bkhcn",
     "qcvn-20-2019-bkhcn",
     "quy chuan ky thuat quoc gia qcvn 20:2019/bkhcn"
    ],
    "van_ban_can_cu": [
-    "2711/QĐ-BKHCN"
+    "2711/QĐ-BKHCN",
+    "3810/QĐ-BKHCN"
    ],
    "diem_neo_dieu_khoan": [
     {
@@ -4792,13 +4970,23 @@
      ],
      "khop_nguyen_van": "QCVN 20:2019/BKHCN",
      "van_tay": "69e11b64575edd72399c6debba19acf20ddc66af9f0cb4117e3100eb847f5602"
+    },
+    {
+     "id_dieu": "vb:3810-qd-bkhcn-2019:d:1",
+     "so_hieu": "3810/QĐ-BKHCN",
+     "vi_tri": [
+      1029,
+      1047
+     ],
+     "khop_nguyen_van": "QCVN 20:2019/BKHCN",
+     "van_tay": "69e11b64575edd72399c6debba19acf20ddc66af9f0cb4117e3100eb847f5602"
     }
    ],
    "thuoc_tinh": {
     "phan_loai": "QCVN",
-    "so_lan_xuat_hien_dieu_khoan": 2
+    "so_lan_xuat_hien_dieu_khoan": 3
    },
-   "van": "a6d559109fe77af614c62c77f940cc46ec7f7731bff8761ba2591a0aaa053f8a"
+   "van": "92f4cb9ee87131dc2bb4d70c4c78bb15a2fa1cbd2442f78ffc1bcaa9f390bf01"
   },
   {
    "id": "qc:qcvn-25-2025-bkhcn",
@@ -57830,6 +58018,652 @@
     "so_hieu_van_ban": "2123/QĐ-CHQ"
    },
    "van": "04e987bea44228650fd63a7b01701917cbf71677d4266466e79ce54896bb1b97"
+  },
+  {
+   "id": "ct:mau-so:22-2019-tt-btc:01",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 01",
+   "ten": "Mẫu số 01 (22/2019/TT-BTC)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 01",
+    "Mẫu số 01 22/2019/TT-BTC"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "22/2019/tt-btc",
+    "ct:mau-so:22-2019-tt-btc:01",
+    "mau-so:22-2019-tt-btc:01",
+    "mẫu số 01",
+    "mẫu số 01 (22/2019/tt-btc)",
+    "mẫu số 01 22/2019/tt-btc"
+   ],
+   "khoa_khong_dau": [
+    "22/2019/tt-btc",
+    "ct:mau-so:22-2019-tt-btc:01",
+    "mau so 01",
+    "mau so 01 (22/2019/tt-btc)",
+    "mau so 01 22/2019/tt-btc",
+    "mau-so:22-2019-tt-btc:01"
+   ],
+   "van_ban_can_cu": [
+    "22/2019/TT-BTC"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:22-2019-tt-btc:d:1:k:1",
+     "so_hieu": "22/2019/TT-BTC",
+     "vi_tri": [
+      286,
+      295
+     ],
+     "khop_nguyen_van": "Mẫu số 01",
+     "van_tay": "43e32c380bb94dcee85ea9f7f099e54c003f79347b4064dde71269be1c441748"
+    },
+    {
+     "id_dieu": "vb:22-2019-tt-btc:d:1:k:12",
+     "so_hieu": "22/2019/TT-BTC",
+     "vi_tri": [
+      111,
+      120
+     ],
+     "khop_nguyen_van": "Mẫu số 01",
+     "van_tay": "43e32c380bb94dcee85ea9f7f099e54c003f79347b4064dde71269be1c441748"
+    },
+    {
+     "id_dieu": "vb:22-2019-tt-btc:d:1:k:12",
+     "so_hieu": "22/2019/TT-BTC",
+     "vi_tri": [
+      194,
+      203
+     ],
+     "khop_nguyen_van": "Mẫu số 01",
+     "van_tay": "43e32c380bb94dcee85ea9f7f099e54c003f79347b4064dde71269be1c441748"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "01",
+    "so_hieu_van_ban": "22/2019/TT-BTC"
+   },
+   "van": "a065e8ad1d4182e1d1a23aa6c219e6c1bba14dcb95339a137d3ac36ccbf1bae5"
+  },
+  {
+   "id": "ct:mau-so:22-2019-tt-btc:02",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 02",
+   "ten": "Mẫu số 02 (22/2019/TT-BTC)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 02",
+    "Mẫu số 02 22/2019/TT-BTC"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "22/2019/tt-btc",
+    "ct:mau-so:22-2019-tt-btc:02",
+    "mau-so:22-2019-tt-btc:02",
+    "mẫu số 02",
+    "mẫu số 02 (22/2019/tt-btc)",
+    "mẫu số 02 22/2019/tt-btc"
+   ],
+   "khoa_khong_dau": [
+    "22/2019/tt-btc",
+    "ct:mau-so:22-2019-tt-btc:02",
+    "mau so 02",
+    "mau so 02 (22/2019/tt-btc)",
+    "mau so 02 22/2019/tt-btc",
+    "mau-so:22-2019-tt-btc:02"
+   ],
+   "van_ban_can_cu": [
+    "22/2019/TT-BTC"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:22-2019-tt-btc:d:3",
+     "so_hieu": "22/2019/TT-BTC",
+     "vi_tri": [
+      86,
+      95
+     ],
+     "khop_nguyen_van": "Mẫu số 02",
+     "van_tay": "d731e5eef8de690ec159a76bb1954c5f01f00d4afaec9b13f8e27d0f73bb278b"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "02",
+    "so_hieu_van_ban": "22/2019/TT-BTC"
+   },
+   "van": "ac10ced8b201837147197a58a71feed8dc0ba25c1ba25cf79a7c065d2d1fbe08"
+  },
+  {
+   "id": "ct:mau-so:22-2019-tt-btc:03",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 03",
+   "ten": "Mẫu số 03 (22/2019/TT-BTC)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 03",
+    "Mẫu số 03 22/2019/TT-BTC"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "22/2019/tt-btc",
+    "ct:mau-so:22-2019-tt-btc:03",
+    "mau-so:22-2019-tt-btc:03",
+    "mẫu số 03",
+    "mẫu số 03 (22/2019/tt-btc)",
+    "mẫu số 03 22/2019/tt-btc"
+   ],
+   "khoa_khong_dau": [
+    "22/2019/tt-btc",
+    "ct:mau-so:22-2019-tt-btc:03",
+    "mau so 03",
+    "mau so 03 (22/2019/tt-btc)",
+    "mau so 03 22/2019/tt-btc",
+    "mau-so:22-2019-tt-btc:03"
+   ],
+   "van_ban_can_cu": [
+    "22/2019/TT-BTC"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:22-2019-tt-btc:d:1:k:2",
+     "so_hieu": "22/2019/TT-BTC",
+     "vi_tri": [
+      740,
+      749
+     ],
+     "khop_nguyen_van": "Mẫu số 03",
+     "van_tay": "0a45b55be884cc7ad1c0b742e88e0c99831d3c82584e755b3f5b9d28668900f1"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "03",
+    "so_hieu_van_ban": "22/2019/TT-BTC"
+   },
+   "van": "132c8475f3b4125cda34d754c4bb877f81b9f7571412b47a90c8f841ee33ea53"
+  },
+  {
+   "id": "ct:mau-so:22-2019-tt-btc:03a",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 03A",
+   "ten": "Mẫu số 03A (22/2019/TT-BTC)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 03A",
+    "Mẫu số 03A 22/2019/TT-BTC"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "22/2019/tt-btc",
+    "ct:mau-so:22-2019-tt-btc:03a",
+    "mau-so:22-2019-tt-btc:03a",
+    "mẫu số 03a",
+    "mẫu số 03a (22/2019/tt-btc)",
+    "mẫu số 03a 22/2019/tt-btc"
+   ],
+   "khoa_khong_dau": [
+    "22/2019/tt-btc",
+    "ct:mau-so:22-2019-tt-btc:03a",
+    "mau so 03a",
+    "mau so 03a (22/2019/tt-btc)",
+    "mau so 03a 22/2019/tt-btc",
+    "mau-so:22-2019-tt-btc:03a"
+   ],
+   "van_ban_can_cu": [
+    "22/2019/TT-BTC"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:22-2019-tt-btc:d:3",
+     "so_hieu": "22/2019/TT-BTC",
+     "vi_tri": [
+      97,
+      107
+     ],
+     "khop_nguyen_van": "Mẫu số 03A",
+     "van_tay": "faf212dc67681151d13756afeaeb1b6400e3010c7b7c29b73f6be02160a7512e"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "03A",
+    "so_hieu_van_ban": "22/2019/TT-BTC"
+   },
+   "van": "bc341090f006f8ebcf177d813e36d6da4aab783e14df7c6f3d0a5738c313e2e2"
+  },
+  {
+   "id": "ct:mau-so:22-2019-tt-btc:03b",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 03B",
+   "ten": "Mẫu số 03B (22/2019/TT-BTC)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 03B",
+    "Mẫu số 03B 22/2019/TT-BTC"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "22/2019/tt-btc",
+    "ct:mau-so:22-2019-tt-btc:03b",
+    "mau-so:22-2019-tt-btc:03b",
+    "mẫu số 03b",
+    "mẫu số 03b (22/2019/tt-btc)",
+    "mẫu số 03b 22/2019/tt-btc"
+   ],
+   "khoa_khong_dau": [
+    "22/2019/tt-btc",
+    "ct:mau-so:22-2019-tt-btc:03b",
+    "mau so 03b",
+    "mau so 03b (22/2019/tt-btc)",
+    "mau so 03b 22/2019/tt-btc",
+    "mau-so:22-2019-tt-btc:03b"
+   ],
+   "van_ban_can_cu": [
+    "22/2019/TT-BTC"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:22-2019-tt-btc:d:3",
+     "so_hieu": "22/2019/TT-BTC",
+     "vi_tri": [
+      111,
+      121
+     ],
+     "khop_nguyen_van": "Mẫu số 03B",
+     "van_tay": "df6b4f347494824b87f3f3df61c01143c0639762b858503a57eb0c711ee8accd"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "03B",
+    "so_hieu_van_ban": "22/2019/TT-BTC"
+   },
+   "van": "045127404656b20d4f47e51a478678aca1116c80e283b0aad74d57eccbab98b3"
+  },
+  {
+   "id": "ct:mau-so:22-2019-tt-btc:04",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 04",
+   "ten": "Mẫu số 04 (22/2019/TT-BTC)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 04",
+    "Mẫu số 04 22/2019/TT-BTC"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "22/2019/tt-btc",
+    "ct:mau-so:22-2019-tt-btc:04",
+    "mau-so:22-2019-tt-btc:04",
+    "mẫu số 04",
+    "mẫu số 04 (22/2019/tt-btc)",
+    "mẫu số 04 22/2019/tt-btc"
+   ],
+   "khoa_khong_dau": [
+    "22/2019/tt-btc",
+    "ct:mau-so:22-2019-tt-btc:04",
+    "mau so 04",
+    "mau so 04 (22/2019/tt-btc)",
+    "mau so 04 22/2019/tt-btc",
+    "mau-so:22-2019-tt-btc:04"
+   ],
+   "van_ban_can_cu": [
+    "22/2019/TT-BTC"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:22-2019-tt-btc:d:1:k:4",
+     "so_hieu": "22/2019/TT-BTC",
+     "vi_tri": [
+      328,
+      337
+     ],
+     "khop_nguyen_van": "Mẫu số 04",
+     "van_tay": "fdb153f0b3fab0e1792abfde46c1994424dd1ec7f81626da8b3c29ece6e91a63"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "04",
+    "so_hieu_van_ban": "22/2019/TT-BTC"
+   },
+   "van": "acf35341cab6249b411149380ee1fe405a319ffef449109bf74c13f031747b6f"
+  },
+  {
+   "id": "ct:mau-so:22-2019-tt-btc:06",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 06",
+   "ten": "Mẫu số 06 (22/2019/TT-BTC)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 06",
+    "Mẫu số 06 22/2019/TT-BTC"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "22/2019/tt-btc",
+    "ct:mau-so:22-2019-tt-btc:06",
+    "mau-so:22-2019-tt-btc:06",
+    "mẫu số 06",
+    "mẫu số 06 (22/2019/tt-btc)",
+    "mẫu số 06 22/2019/tt-btc"
+   ],
+   "khoa_khong_dau": [
+    "22/2019/tt-btc",
+    "ct:mau-so:22-2019-tt-btc:06",
+    "mau so 06",
+    "mau so 06 (22/2019/tt-btc)",
+    "mau so 06 22/2019/tt-btc",
+    "mau-so:22-2019-tt-btc:06"
+   ],
+   "van_ban_can_cu": [
+    "22/2019/TT-BTC"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:22-2019-tt-btc:d:1:k:12",
+     "so_hieu": "22/2019/TT-BTC",
+     "vi_tri": [
+      269,
+      278
+     ],
+     "khop_nguyen_van": "Mẫu số 06",
+     "van_tay": "14aaddcdaa8bdd514f34905d92bbba4e79be6ef2f2ebd0b52313d6e2b898ef90"
+    },
+    {
+     "id_dieu": "vb:22-2019-tt-btc:d:1:k:12",
+     "so_hieu": "22/2019/TT-BTC",
+     "vi_tri": [
+      330,
+      339
+     ],
+     "khop_nguyen_van": "Mẫu số 06",
+     "van_tay": "14aaddcdaa8bdd514f34905d92bbba4e79be6ef2f2ebd0b52313d6e2b898ef90"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "06",
+    "so_hieu_van_ban": "22/2019/TT-BTC"
+   },
+   "van": "5f0fe8754be5374282d0ef8af931ddae632274478291aa346adfd5584533534d"
+  },
+  {
+   "id": "ct:mau-so:22-2019-tt-btc:06a",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 06A",
+   "ten": "Mẫu số 06A (22/2019/TT-BTC)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 06A",
+    "Mẫu số 06A 22/2019/TT-BTC"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "22/2019/tt-btc",
+    "ct:mau-so:22-2019-tt-btc:06a",
+    "mau-so:22-2019-tt-btc:06a",
+    "mẫu số 06a",
+    "mẫu số 06a (22/2019/tt-btc)",
+    "mẫu số 06a 22/2019/tt-btc"
+   ],
+   "khoa_khong_dau": [
+    "22/2019/tt-btc",
+    "ct:mau-so:22-2019-tt-btc:06a",
+    "mau so 06a",
+    "mau so 06a (22/2019/tt-btc)",
+    "mau so 06a 22/2019/tt-btc",
+    "mau-so:22-2019-tt-btc:06a"
+   ],
+   "van_ban_can_cu": [
+    "22/2019/TT-BTC"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:22-2019-tt-btc:d:1:k:5",
+     "so_hieu": "22/2019/TT-BTC",
+     "vi_tri": [
+      934,
+      944
+     ],
+     "khop_nguyen_van": "Mẫu số 06A",
+     "van_tay": "a8e7599150f2e74c733bee38e3bf10c24a032e6a9a2ab5b61dac6b8f1729f278"
+    },
+    {
+     "id_dieu": "vb:22-2019-tt-btc:d:1:k:12",
+     "so_hieu": "22/2019/TT-BTC",
+     "vi_tri": [
+      341,
+      351
+     ],
+     "khop_nguyen_van": "Mẫu số 06A",
+     "van_tay": "a8e7599150f2e74c733bee38e3bf10c24a032e6a9a2ab5b61dac6b8f1729f278"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "06A",
+    "so_hieu_van_ban": "22/2019/TT-BTC"
+   },
+   "van": "d036947301ebdc9d75f4e4e43d6d446ca69a7cf58059534c124188526a3ddc27"
+  },
+  {
+   "id": "ct:mau-so:22-2019-tt-btc:07",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 07",
+   "ten": "Mẫu số 07 (22/2019/TT-BTC)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 07",
+    "Mẫu số 07 22/2019/TT-BTC"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "22/2019/tt-btc",
+    "ct:mau-so:22-2019-tt-btc:07",
+    "mau-so:22-2019-tt-btc:07",
+    "mẫu số 07",
+    "mẫu số 07 (22/2019/tt-btc)",
+    "mẫu số 07 22/2019/tt-btc"
+   ],
+   "khoa_khong_dau": [
+    "22/2019/tt-btc",
+    "ct:mau-so:22-2019-tt-btc:07",
+    "mau so 07",
+    "mau so 07 (22/2019/tt-btc)",
+    "mau so 07 22/2019/tt-btc",
+    "mau-so:22-2019-tt-btc:07"
+   ],
+   "van_ban_can_cu": [
+    "22/2019/TT-BTC"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:22-2019-tt-btc:d:1:k:12",
+     "so_hieu": "22/2019/TT-BTC",
+     "vi_tri": [
+      122,
+      131
+     ],
+     "khop_nguyen_van": "Mẫu số 07",
+     "van_tay": "2dcaa447f87c6a2022fd77b836b8d3bbc44d2a9f72f68107b1fb2718e5451845"
+    },
+    {
+     "id_dieu": "vb:22-2019-tt-btc:d:1:k:12",
+     "so_hieu": "22/2019/TT-BTC",
+     "vi_tri": [
+      205,
+      214
+     ],
+     "khop_nguyen_van": "Mẫu số 07",
+     "van_tay": "2dcaa447f87c6a2022fd77b836b8d3bbc44d2a9f72f68107b1fb2718e5451845"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "07",
+    "so_hieu_van_ban": "22/2019/TT-BTC"
+   },
+   "van": "1d786c52c6ed6c4a58485b596554d1840a7b6b86a7b6d2ca3b4058c0064b2cc0"
+  },
+  {
+   "id": "ct:mau-so:22-2019-tt-btc:10",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 10",
+   "ten": "Mẫu số 10 (22/2019/TT-BTC)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 10",
+    "Mẫu số 10 22/2019/TT-BTC"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "22/2019/tt-btc",
+    "ct:mau-so:22-2019-tt-btc:10",
+    "mau-so:22-2019-tt-btc:10",
+    "mẫu số 10",
+    "mẫu số 10 (22/2019/tt-btc)",
+    "mẫu số 10 22/2019/tt-btc"
+   ],
+   "khoa_khong_dau": [
+    "22/2019/tt-btc",
+    "ct:mau-so:22-2019-tt-btc:10",
+    "mau so 10",
+    "mau so 10 (22/2019/tt-btc)",
+    "mau so 10 22/2019/tt-btc",
+    "mau-so:22-2019-tt-btc:10"
+   ],
+   "van_ban_can_cu": [
+    "22/2019/TT-BTC"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:22-2019-tt-btc:d:1:k:11",
+     "so_hieu": "22/2019/TT-BTC",
+     "vi_tri": [
+      464,
+      473
+     ],
+     "khop_nguyen_van": "Mẫu số 10",
+     "van_tay": "600c304f6dd0a99d30679b2ecdef71717c98bb3b3257e70925168f5a049a49d0"
+    },
+    {
+     "id_dieu": "vb:22-2019-tt-btc:d:1:k:12",
+     "so_hieu": "22/2019/TT-BTC",
+     "vi_tri": [
+      133,
+      142
+     ],
+     "khop_nguyen_van": "Mẫu số 10",
+     "van_tay": "600c304f6dd0a99d30679b2ecdef71717c98bb3b3257e70925168f5a049a49d0"
+    },
+    {
+     "id_dieu": "vb:22-2019-tt-btc:d:1:k:12",
+     "so_hieu": "22/2019/TT-BTC",
+     "vi_tri": [
+      216,
+      225
+     ],
+     "khop_nguyen_van": "Mẫu số 10",
+     "van_tay": "600c304f6dd0a99d30679b2ecdef71717c98bb3b3257e70925168f5a049a49d0"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "10",
+    "so_hieu_van_ban": "22/2019/TT-BTC"
+   },
+   "van": "2599230e6737cde709ce941e29e7b39f6bdb18c6cfcb27644a94f1271851d5ba"
+  },
+  {
+   "id": "ct:mau-so:22-2019-tt-btc:11",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 11",
+   "ten": "Mẫu số 11 (22/2019/TT-BTC)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 11",
+    "Mẫu số 11 22/2019/TT-BTC"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "22/2019/tt-btc",
+    "ct:mau-so:22-2019-tt-btc:11",
+    "mau-so:22-2019-tt-btc:11",
+    "mẫu số 11",
+    "mẫu số 11 (22/2019/tt-btc)",
+    "mẫu số 11 22/2019/tt-btc"
+   ],
+   "khoa_khong_dau": [
+    "22/2019/tt-btc",
+    "ct:mau-so:22-2019-tt-btc:11",
+    "mau so 11",
+    "mau so 11 (22/2019/tt-btc)",
+    "mau so 11 22/2019/tt-btc",
+    "mau-so:22-2019-tt-btc:11"
+   ],
+   "van_ban_can_cu": [
+    "22/2019/TT-BTC"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:22-2019-tt-btc:d:1:k:2",
+     "so_hieu": "22/2019/TT-BTC",
+     "vi_tri": [
+      1002,
+      1011
+     ],
+     "khop_nguyen_van": "Mẫu số 11",
+     "van_tay": "df7bc1e6c924c214d30daa8c96df4b6ebd91d2aff27f80a8a2c2dc5cdaf8cc53"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "11",
+    "so_hieu_van_ban": "22/2019/TT-BTC"
+   },
+   "van": "bae95a262c862de5f80b65913ef316b77203d1e83b06b46eaadc1ca7ac51a976"
+  },
+  {
+   "id": "ct:mau-so:22-2019-tt-btc:12",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 12",
+   "ten": "Mẫu số 12 (22/2019/TT-BTC)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 12",
+    "Mẫu số 12 22/2019/TT-BTC"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "22/2019/tt-btc",
+    "ct:mau-so:22-2019-tt-btc:12",
+    "mau-so:22-2019-tt-btc:12",
+    "mẫu số 12",
+    "mẫu số 12 (22/2019/tt-btc)",
+    "mẫu số 12 22/2019/tt-btc"
+   ],
+   "khoa_khong_dau": [
+    "22/2019/tt-btc",
+    "ct:mau-so:22-2019-tt-btc:12",
+    "mau so 12",
+    "mau so 12 (22/2019/tt-btc)",
+    "mau so 12 22/2019/tt-btc",
+    "mau-so:22-2019-tt-btc:12"
+   ],
+   "van_ban_can_cu": [
+    "22/2019/TT-BTC"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:22-2019-tt-btc:d:1:k:5",
+     "so_hieu": "22/2019/TT-BTC",
+     "vi_tri": [
+      1362,
+      1371
+     ],
+     "khop_nguyen_van": "Mẫu số 12",
+     "van_tay": "7f43c900eb3d37aff9b86cfdb388a21bab5d7efc7241f0bc260169d203a042b2"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "12",
+    "so_hieu_van_ban": "22/2019/TT-BTC"
+   },
+   "van": "c25e1234b9862471373c02561091a6398f5f85146067a7c7cb7c07f8b2b2d4f7"
   },
   {
    "id": "ct:mau-so:22-2026-nd-cp:01",
@@ -117145,6 +117979,57 @@
     "dieu": "13"
    },
    "van": "9c1e7752eda9096cabc88fe9801b25e6eefeed46f6432551aca001f5eb1207d1"
+  },
+  {
+   "id": "th:vb:22-2019-tt-btc:d:1:k:2:556",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "30_NGAY",
+   "ten": "Trong thời hạn 30 ngày kể từ ngày thông báo kết quả thi trên Cổng thông tin điện tử của Tổng cục Hải quan (22/2019/TT-BTC, Điều 1 khoản 2)",
+   "tu_khoa_dong_nghia": [
+    "Trong thời hạn 30 ngày kể từ ngày thông báo kết quả thi trên Cổng thông tin điện tử của Tổng cục Hải quan",
+    "30 ngày"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "22/2019/tt-btc",
+    "30 ngày",
+    "30_ngay",
+    "th:vb:22-2019-tt-btc:d:1:k:2:556",
+    "trong thời hạn 30 ngày kể từ ngày thông báo kết quả thi trên cổng thông tin điện tử của tổng cục hải quan",
+    "trong thời hạn 30 ngày kể từ ngày thông báo kết quả thi trên cổng thông tin điện tử của tổng cục hải quan (22/2019/tt-btc, điều 1 khoản 2)",
+    "vb:22-2019-tt-btc:d:1:k:2:556"
+   ],
+   "khoa_khong_dau": [
+    "22/2019/tt-btc",
+    "30 ngay",
+    "30_ngay",
+    "th:vb:22-2019-tt-btc:d:1:k:2:556",
+    "trong thoi han 30 ngay ke tu ngay thong bao ket qua thi tren cong thong tin dien tu cua tong cuc hai quan",
+    "trong thoi han 30 ngay ke tu ngay thong bao ket qua thi tren cong thong tin dien tu cua tong cuc hai quan (22/2019/tt-btc, dieu 1 khoan 2)",
+    "vb:22-2019-tt-btc:d:1:k:2:556"
+   ],
+   "van_ban_can_cu": [
+    "22/2019/TT-BTC"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:22-2019-tt-btc:d:1:k:2",
+     "so_hieu": "22/2019/TT-BTC",
+     "vi_tri": [
+      556,
+      661
+     ],
+     "khop_nguyen_van": "Trong thời hạn 30 ngày kể từ ngày thông báo kết quả thi trên Cổng thông tin điện tử của Tổng cục Hải quan",
+     "van_tay": "e2b5cab342549aaa72a4e0a2bdb7c1f195bddc1e29a327fe27d8339336c4d3c4"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 30,
+    "don_vi": "NGAY",
+    "id_dieu": "vb:22-2019-tt-btc:d:1:k:2",
+    "dieu": "1"
+   },
+   "van": "aaf5c277888b7bd249b9b18dcb5117317687e23dd86e3fb3addb5b5ebed496d5"
   },
   {
    "id": "th:vb:22-2023-qh15:d:14:2299",
