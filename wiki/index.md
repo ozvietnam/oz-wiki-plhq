@@ -490,6 +490,7 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/2174-qd-bct-2025]]
 - [[sources/22-2018-tt-bldtbxh]]
 - [[sources/22-2018-tt-btttt]]
+- [[sources/22-2019-tt-btc]]
 - [[sources/22-2023-qh15]]
 - [[sources/22-2026-nd-cp]]
 - [[sources/22-2026-tt-bnnmt]]
