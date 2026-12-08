@@ -1,6 +1,6 @@
 {
-  "ngay": "2026-12-07",
-  "tong": 3106,
+  "ngay": "2026-12-08",
+  "tong": 3103,
   "diem": [
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
@@ -4068,15 +4068,6 @@
       "muc_tieu": "16011/TB-TCHQ/2024",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "HIEU_LUC_CHUA_DOI_CHIEU",
-      "muc": "Thấp",
-      "tieuDe": "161/2024/NĐ-CP: tình trạng \"CON_HIEU_LUC\" chưa đối chiếu nguồn A",
-      "muc_tieu": "161/2024/NĐ-CP",
-      "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
-      "luong": "hieu-luc",
       "trongSo": 0
     },
     {
@@ -19371,6 +19362,15 @@
       "trongSo": 0
     },
     {
+      "ma": "THIEU_VBHN",
+      "muc": "Vừa",
+      "tieuDe": "58/2017/NĐ-CP đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất",
+      "muc_tieu": "58/2017/NĐ-CP",
+      "viec": "Tìm văn bản hợp nhất (VBHN) của 58/2017/NĐ-CP trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 58/2017/NĐ-CP.",
+      "luong": "nap-lam-sach",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "581/TB-TCHQ/2021: TB-TCHQ chưa có nguồn chính thống",
@@ -22059,15 +22059,6 @@
       "muc_tieu": "6895/TB-TCHQ/2018",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "HIEU_LUC_CHUA_DOI_CHIEU",
-      "muc": "Thấp",
-      "tieuDe": "69/2025/TT-BTC: tình trạng \"CON_HIEU_LUC\" chưa đối chiếu nguồn A",
-      "muc_tieu": "69/2025/TT-BTC",
-      "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
-      "luong": "hieu-luc",
       "trongSo": 0
     },
     {
@@ -25838,24 +25829,6 @@
       "tieuDe": "Wiki nhắc 34/2016/QĐ-TTg nhưng sổ chưa có",
       "muc_tieu": "34/2016/QĐ-TTg",
       "viec": "Thêm vào sổ (wiki/sources/58-2017-nd-cp.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 74/2023/NĐ-CP nhưng sổ chưa có",
-      "muc_tieu": "74/2023/NĐ-CP",
-      "viec": "Thêm vào sổ (wiki/sources/58-2017-nd-cp.md, wiki/sources/69-2022-nd-cp.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 34/2025/NĐ-CP nhưng sổ chưa có",
-      "muc_tieu": "34/2025/NĐ-CP",
-      "viec": "Thêm vào sổ (wiki/sources/58-2017-nd-cp.md, wiki/sources/69-2022-nd-cp.md).",
       "luong": "lien-ket-cheo",
       "trongSo": 0
     },

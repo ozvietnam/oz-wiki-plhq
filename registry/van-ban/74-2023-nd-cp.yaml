@@ -1,0 +1,60 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 74/2023/NĐ-CP
+loai: NGHI_DINH
+ten: Sửa đổi, bổ sung một số điều của các Nghị định quy định liên quan đến phân cấp giải quyết thủ tục hành chính trong lĩnh vực hàng hải
+co_quan: CP
+ngay_ban_hanh: '2023-10-11'
+hieu_luc_tu: '2023-11-27'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - hai-quan/mot-cua
+  - hai-quan/thu-tuc
+quan_he:
+  sua_doi:
+    - so_hieu: 58/2017/NĐ-CP
+      pham_vi: Khoản 2, khoản 5 và bổ sung khoản 5a Điều 39; Điều 40; Điều 41; điểm a khoản 2 Điều 99; bổ sung điểm a1 khoản 2 Điều 100; khoản 3 Điều 110; thay thế Mẫu số 42, 43, 44, 47, 48, 57, 58 (riêng khoản 7 Điều 1 hiệu lực từ 11-10-2024)
+      tu_ngay: '2023-11-27'
+      can_cu: Điều 1
+  bai_bo:
+    - so_hieu: 69/2022/NĐ-CP
+      pham_vi: Điều 3, khoản 6 và khoản 7 Điều 4
+      tu_ngay: '2023-11-27'
+      can_cu: Điều 5 khoản 3 điểm a
+nguon:
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/10/40194/46609-1-20231061-106274-2023-nd-cp.pdf
+    bac: A
+    truy_cap: '2026-12-07'
+toan_van: raw/download/congbaocdn.chinhphu.vn/74-2023-nd-cp.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu toàn văn PDF Công báo số 1061+1062 ngày 15-10-2023 (raw/download/congbaocdn.chinhphu.vn/74-2023-nd-cp.pdf, 36 trang thực tế có lớp chữ, SHA-256 dd970d35a571df096e2688b2167ee982d287f9055ee63920a6fd6acbf110cedb): Phó Thủ tướng Trần Hồng Hà ký ngày 11-10-2023, có hiệu lực thi hành từ ngày 27-11-2023 (riêng khoản 7 Điều 1 thay thế một số biểu mẫu của NĐ 58/2017/NĐ-CP có hiệu lực từ ngày 11-10-2024 theo Điều 5 khoản 1). Điều 1 sửa đổi, bổ sung NĐ 58/2017/NĐ-CP và Điều 5 khoản 3 điểm a bãi bỏ Điều 3, khoản 6 và khoản 7 Điều 4 NĐ 69/2022/NĐ-CP (đã khai vào quan_he). Điều 2, 3, 4 và điểm b khoản 3 Điều 5 còn sửa đổi/bãi bỏ các nghị định hàng hải nội địa 38/2017/NĐ-CP, 29/2017/NĐ-CP và 82/2019/NĐ-CP (thuộc chuyên ngành nội địa nên chưa mở mục riêng trong sổ đăng ký). Đối chiếu NĐ 34/2025/NĐ-CP (25-02-2025) và VBHN 120/2026/VBHN-NĐ-BXD (30-09-2026): không có điều khoản nào của 74/2023/NĐ-CP bị bãi bỏ trực tiếp (chỉ một số quy định đã sửa tại NĐ 58/2017/NĐ-CP được NĐ 34/2025/NĐ-CP và NĐ 14/2026/NĐ-CP sửa đổi tiếp), nên giữ tình trạng CON_HIEU_LUC.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-07'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      khoan: 4
+      noi_dung: '4. Sửa đổi, bổ sung điểm a khoản 2 Điều 99 như sau: “a) Giấy tờ phải nộp (bản chính), mỗi loại 01 bản, bao gồm (các mẫu văn bản được quy định tại Phụ lục ban hành kèm theo Nghị định này): Bản khai chung (đối với phương tiện thủy nội địa) theo Mẫu số 59, Danh sách thuyền viên (đối với phương tiện thủy nội địa) theo Mẫu số 60, Danh sách hành khách (đối với phương tiện chở khách) theo Mẫu số 61, Giấy phép rời cảng;”'
+      trang_pdf: 4
+      sha256_pdf: dd970d35a571df096e2688b2167ee982d287f9055ee63920a6fd6acbf110cedb
+    - dieu: 1
+      khoan: 5
+      noi_dung: '5. Bổ sung điểm a1 vào sau điểm a khoản 2 Điều 100 như sau: “a1. Danh sách thuyền viên (nếu có thay đổi) theo Mẫu số 60;”'
+      trang_pdf: 4
+      sha256_pdf: dd970d35a571df096e2688b2167ee982d287f9055ee63920a6fd6acbf110cedb
+    - dieu: 5
+      khoan: 1
+      noi_dung: '1. Nghị định này có hiệu lực thi hành từ ngày 27 tháng 11 năm 2023. Khoản 7 Điều 1 Nghị định này có hiệu lực thi hành từ ngày 11 tháng 10 năm 2024.'
+      trang_pdf: 11
+      sha256_pdf: dd970d35a571df096e2688b2167ee982d287f9055ee63920a6fd6acbf110cedb
+    - dieu: 5
+      khoan: 3
+      noi_dung: '3. Nghị định này bãi bỏ: a) Điều 3, khoản 6 và khoản 7 Điều 4 Nghị định số 69/2022/NĐ-CP ngày 23 tháng 9 năm 2022 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định quy định liên quan đến hoạt động kinh doanh trong lĩnh vực hàng hải; b) Điều 18 Nghị định số 29/2017/NĐ-CP ngày 20 tháng 3 năm 2017 của Chính phủ quy định về điều kiện cơ sở đào tạo, huấn luyện và tổ chức tuyển dụng, cung ứng thuyền viên hàng hải.'
+      trang_pdf: 11
+      sha256_pdf: dd970d35a571df096e2688b2167ee982d287f9055ee63920a6fd6acbf110cedb
+ghi_chu: 'Phân cấp giải quyết TTHC lĩnh vực hàng hải: sửa đổi Điều 39–41, 99–100, 110 và các Mẫu 42–44, 47–48, 57–58 của NĐ 58/2017/NĐ-CP (Cơ chế một cửa quốc gia tại cảng biển và thủ tục phương tiện thủy nội địa); đồng thời bãi bỏ Điều 3, khoản 6 và khoản 7 Điều 4 NĐ 69/2022/NĐ-CP. Phần sửa đổi các nghị định nội địa 38/2017/NĐ-CP, 29/2017/NĐ-CP và 82/2019/NĐ-CP chưa mở mục riêng trong sổ đăng ký.'
+tu_khoa:
+  - hang-hai
+  - mot-cua-quoc-gia
+  - phan-cap-tthc
+  - thu-tuc-tau-thuyen
