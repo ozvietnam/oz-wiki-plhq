@@ -1,15 +1,15 @@
 # Báo cáo điểm mù — 2026-12-08
 
-Tổng 3107 điểm: **11 cao**, 64 vừa, 3032 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3103 điểm: **11 cao**, 60 vừa, 3032 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
 | Nhóm | Mức | Số điểm | Luồng việc |
 |---|---|---|---|
 | Sắp hết hiệu lực (≤60 ngày) | Cao | 11 | `hieu-luc` |
-| Wiki nhắc văn bản chưa đăng ký | Vừa | 49 | `lien-ket-cheo` |
-| Sắp có hiệu lực (≤60 ngày) | Vừa | 14 | `doc-hieu` |
-| THIEU_VBHN | Vừa | 1 | `nap-lam-sach` |
+| Wiki nhắc văn bản chưa đăng ký | Vừa | 43 | `lien-ket-cheo` |
+| Sắp có hiệu lực (≤60 ngày) | Vừa | 15 | `doc-hieu` |
+| THIEU_VBHN | Vừa | 2 | `nap-lam-sach` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
 | TB-TCHQ cá biệt chưa đối chiếu nguồn A | Thấp | 1367 | `tb-tchq` |
 | Mã HS AHTN cũ đã ánh xạ sang biểu thuế EN2022 | Thấp | 201 | `danh-muc-hs` |
@@ -33,7 +33,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **51/2019/NĐ-CP hết hiệu lực ngày 2027-01-05** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 51/2019/NĐ-CP.
 - [ ] **72/2026/NĐ-CP hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 72/2026/NĐ-CP.
 
-## Wiki nhắc văn bản chưa đăng ký (49)
+## Wiki nhắc văn bản chưa đăng ký (43)
 
 - [ ] **Wiki nhắc 97/2007/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan.md).
 - [ ] **Wiki nhắc 18/2009/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan.md).
@@ -41,12 +41,6 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **Wiki nhắc 45/2016/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan.md).
 - [ ] **Wiki nhắc 2998/QĐ-BNN-TT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2018-tt-bnnptnt.md).
 - [ ] **Wiki nhắc 2999/QĐ-BNN-TT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2018-tt-bnnptnt.md).
-- [ ] **Wiki nhắc 72/2020/QH14 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2022-nd-cp.md).
-- [ ] **Wiki nhắc 119/2025/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2022-nd-cp.md).
-- [ ] **Wiki nhắc 83/2026/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2022-nd-cp.md).
-- [ ] **Wiki nhắc 112/2026/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2022-nd-cp.md).
-- [ ] **Wiki nhắc 396/2026/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2022-nd-cp.md).
-- [ ] **Wiki nhắc 05/2020/TT-BCT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2022-nd-cp.md).
 - [ ] **Wiki nhắc 1165/2001/QĐ-NHNN nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/11-2014-tt-nhnn.md).
 - [ ] **Wiki nhắc 100/2016/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/146-2017-nd-cp.md).
 - [ ] **Wiki nhắc 12/2015/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/146-2017-nd-cp.md).
@@ -75,13 +69,20 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **Wiki nhắc 21/2012/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/58-2017-nd-cp.md).
 - [ ] **Wiki nhắc 34/2016/QĐ-TTg nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/58-2017-nd-cp.md).
 - [ ] **Wiki nhắc 116/2017/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/60-2023-nd-cp.md).
-- … và 9 điểm khác (xem bao-cao/diem-mu.json)
+- [ ] **Wiki nhắc 70/2016/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).
+- [ ] **Wiki nhắc 147/2018/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).
+- [ ] **Wiki nhắc 37/2017/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).
+- [ ] **Wiki nhắc 29/2017/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).
+- [ ] **Wiki nhắc 05/2017/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).
+- [ ] **Wiki nhắc 58/2012/TT-BTC nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/72-2014-tt-btc.md).
+- … và 3 điểm khác (xem bao-cao/diem-mu.json)
 
-## Sắp có hiệu lực (≤60 ngày) (14)
+## Sắp có hiệu lực (≤60 ngày) (15)
 
 - [ ] **154/2026/TT-BTC có hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **1828/QĐ-CHQ có hiệu lực ngày 2026-12-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **372/2026/NĐ-CP có hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
+- [ ] **396/2026/NĐ-CP có hiệu lực ngày 2026-12-12** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **415/2026/NĐ-CP có hiệu lực ngày 2027-01-05** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **419/2026/NĐ-CP có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **45/2026/TT-BYT có hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
@@ -94,8 +95,9 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **70/2026/TT-BNNMT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **71/2026/TT-BCT có hiệu lực ngày 2027-01-08** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 
-## THIEU_VBHN (1)
+## THIEU_VBHN (2)
 
+- [ ] **06/2022/NĐ-CP đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 06/2022/NĐ-CP trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 06/2022/NĐ-CP.
 - [ ] **58/2017/NĐ-CP đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 58/2017/NĐ-CP trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 58/2017/NĐ-CP.
 
 ## TB-TCHQ cá biệt chưa có nguồn chính thống (1367)

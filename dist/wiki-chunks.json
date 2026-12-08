@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-08).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 6892,
+ "tong": 6917,
  "chunks": [
   {
    "chunk_id": "dong-bo-quan-diem-phan-loai#1",
@@ -32747,6 +32747,133 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "05-2020-tt-bct#1",
+   "slug": "05-2020-tt-bct",
+   "duong_dan": "wiki/sources/05-2020-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 05/2020/TT-BCT — Sửa đổi, bổ sung Thông tư liên tịch 47/2011/TTLT-BCT-BTNMT về XNK chất HCFC, HFC (HET_HIEU_LUC)",
+   "muc": "",
+   "noi_dung": "# Thông tư 05/2020/TT-BCT (Đã hết hiệu lực từ 31/12/2024)",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "05/2020/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-05-01",
+     "het_hieu_luc_tu": "2024-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=199982"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "05-2020-tt-bct#2",
+   "slug": "05-2020-tt-bct",
+   "duong_dan": "wiki/sources/05-2020-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 05/2020/TT-BCT — Sửa đổi, bổ sung Thông tư liên tịch 47/2011/TTLT-BCT-BTNMT về XNK chất HCFC, HFC (HET_HIEU_LUC)",
+   "muc": "Tóm tắt",
+   "noi_dung": "**Thông tư số `05/2020/TT-BCT`** do Bộ Công Thương ban hành ngày **16/03/2020**, có hiệu lực từ **01/05/2020**, từng sửa đổi, bổ sung `47/2011/TTLT-BCT-BTNMT` (cùng chỉnh lý từ [[sources/51-2018-tt-bct]]) để đưa các chất **HFC** vào danh mục quản lý hạn ngạch, cấp phép xuất khẩu, nhập khẩu giai đoạn `2020–2028`.\n\n> [!WARNING] Tình trạng hết hiệu lực & chuyển giao thẩm quyền\n> Thông tư này **đã hết hiệu lực toàn bộ (`HET_HIEU_LUC`) kể từ ngày 31/12/2024** (bị bãi bỏ bởi thông tư ban hành tháng `11/2024` của Bộ Công Thương). Trên thực tế, từ ngày **01/01/2024**, quản lý giấy phép xuất nhập khẩu các chất HFC đã được chuyển giao từ Thông tư này sang cơ chế hạn ngạch của [[sources/06-2022-nd-cp]] (xem hướng dẫn hải quan tại [[sources/1798-tchq-gsql]]).",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "05/2020/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-05-01",
+     "het_hieu_luc_tu": "2024-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=199982"
+    },
+    {
+     "so_hieu": "47/2011/TTLT-BCT-BTNMT",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2012-02-15",
+     "het_hieu_luc_tu": "2022-02-20",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "05-2020-tt-bct#3",
+   "slug": "05-2020-tt-bct",
+   "duong_dan": "wiki/sources/05-2020-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 05/2020/TT-BCT — Sửa đổi, bổ sung Thông tư liên tịch 47/2011/TTLT-BCT-BTNMT về XNK chất HCFC, HFC (HET_HIEU_LUC)",
+   "muc": "Mốc lịch sử áp dụng (chỉ tra cứu tờ khai cũ)",
+   "noi_dung": "- **Giai đoạn 01/05/2020 – 31/12/2023:** Bổ sung **Điều 3a, 4a, 6a** và **Phụ lục I, IIa, IIb, III, IV, V** vào `47/2011/TTLT-BCT-BTNMT`; Bộ Công Thương cấp giấy phép nhập khẩu/xuất khẩu chất HFC và HCFC, bãi bỏ khoản 2 Điều 3 của Thông tư liên tịch `47/2011/TTLT-BCT-BTNMT`.\n- **Từ 01/01/2024 trở đi:** Không dùng làm căn cứ cấp phép HFC; áp dụng trực tiếp [[sources/06-2022-nd-cp]] và các văn bản sửa đổi [[sources/119-2025-nd-cp]], [[sources/83-2026-nd-cp]].",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "47/2011/TTLT-BCT-BTNMT",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2012-02-15",
+     "het_hieu_luc_tu": "2022-02-20",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "05-2020-tt-bct#4",
+   "slug": "05-2020-tt-bct",
+   "duong_dan": "wiki/sources/05-2020-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 05/2020/TT-BCT — Sửa đổi, bổ sung Thông tư liên tịch 47/2011/TTLT-BCT-BTNMT về XNK chất HCFC, HFC (HET_HIEU_LUC)",
+   "muc": "Nguồn & đối chiếu",
+   "noi_dung": "- Toàn văn bản scan ký số 11 trang (`05-bct.signed.pdf`) + bản OCR (`raw/ocr/05-2020-tt-bct.ocr.txt`).\n- `vanban.chinhphu.vn` (`docid=199982`, `docid=211811`) và `phapluat.gov.vn/legal-documents/142381`.\n- Liên kết nội dung: [[sources/06-2022-nd-cp]], [[sources/1798-tchq-gsql]], [[sources/51-2018-tt-bct]].",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "05-2022-tt-bct#1",
    "slug": "05-2022-tt-bct",
    "duong_dan": "wiki/sources/05-2022-tt-bct.md",
@@ -35134,18 +35261,22 @@
     "han-ngach",
     "mot-cua-quoc-gia",
     "bnnmt",
-    "con-hieu-luc"
+    "het-hieu-luc-mot-phan"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [
     {
      "so_hieu": "06/2022/NĐ-CP",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2022-01-07",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
     }
    ],
@@ -35158,7 +35289,7 @@
    "loai_trang": "sources",
    "tieu_de": "Nghị định 06/2022/NĐ-CP — Quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn",
    "muc": "Tóm tắt",
-   "noi_dung": "**Nghị định số `06/2022/NĐ-CP`** (ban hành ngày **07/01/2022**, có hiệu lực từ ngày **07/01/2022**, Phó Thủ tướng Lê Văn Thành ký) quy định chi tiết Điều 91 (giảm nhẹ phát thải khí nhà kính), Điều 92 (bảo vệ tầng ô-dôn) và Điều 139 (tổ chức và phát triển thị trường các-bon) của Luật Bảo vệ môi trường `72/2020/QH14`. Hiện **đang còn hiệu lực (`CON_HIEU_LUC`)** và đã được sửa đổi, bổ sung bởi `119/2025/NĐ-CP` (09/06/2025, hiệu lực `01/08/2025`), `83/2026/NĐ-CP`, `112/2026/NĐ-CP` và `396/2026/NĐ-CP`.",
+   "noi_dung": "**Nghị định số `06/2022/NĐ-CP`** (ban hành ngày **07/01/2022**, có hiệu lực từ ngày **07/01/2022**, Phó Thủ tướng Lê Văn Thành ký) quy định chi tiết Điều 91 (giảm nhẹ phát thải khí nhà kính), Điều 92 (bảo vệ tầng ô-dôn) và Điều 139 (tổ chức và phát triển thị trường các-bon) của [[sources/72-2020-qh14]] (Luật Bảo vệ môi trường `72/2020/QH14`). Hiện ở trạng thái **hết hiệu lực một phần (`HET_HIEU_LUC_MOT_PHAN`)**: đã được sửa đổi, bổ sung nhiều lần bởi [[sources/119-2025-nd-cp]] (`119/2025/NĐ-CP`, hiệu lực `01/08/2025`, đồng thời bãi bỏ khoản 4 Điều 8 và một số mẫu Phụ lục II, III, V), [[sources/83-2026-nd-cp]] (`83/2026/NĐ-CP`, hiệu lực `23/03/2026`), [[sources/112-2026-nd-cp]] (`112/2026/NĐ-CP`, hiệu lực `19/05/2026`, bãi bỏ các khoản 2, 4, 5, 6 Điều 20a) và sắp tiếp tục có sửa đổi bởi [[sources/396-2026-nd-cp]] (`396/2026/NĐ-CP`, hiệu lực từ `12/12/2026`).",
    "tags": [
     "nghi-dinh",
     "o-don",
@@ -35167,19 +35298,73 @@
     "han-ngach",
     "mot-cua-quoc-gia",
     "bnnmt",
-    "con-hieu-luc"
+    "het-hieu-luc-mot-phan"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [
     {
      "so_hieu": "06/2022/NĐ-CP",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2022-01-07",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    },
+    {
+     "so_hieu": "72/2020/QH14",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=202613"
+    },
+    {
+     "so_hieu": "119/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-08-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=213875"
+    },
+    {
+     "so_hieu": "83/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-03-23",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217277"
+    },
+    {
+     "so_hieu": "112/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-19",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217414"
+    },
+    {
+     "so_hieu": "396/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-12",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220100"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -35191,7 +35376,7 @@
    "loai_trang": "sources",
    "tieu_de": "Nghị định 06/2022/NĐ-CP — Quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn",
    "muc": "Quy định XNK, hạn ngạch & đăng ký sử dụng chất ODS/HFC (Điều 22–28)",
-   "noi_dung": "1. **Các chất bị cấm sản xuất, nhập khẩu, tạm nhập, tái xuất (khoản 5 Điều 22):** Nghiêm cấm đối với Bromochloromethane, CTC, CFC, Halon, HBFC, Methyl chloroform, HCFC-141b và sản phẩm, thiết bị có chứa hoặc sản xuất từ các chất này.\n2. **Lộ trình loại trừ HCFC & hạn chế Methyl bromide (Điều 22):**\n   - HCFC giảm dần: 2022–2024 tối đa `65%`, 2025–2029 tối đa `32,5%`, 2030–2039 trung bình tối đa `2,5%` mức tiêu thụ cơ sở (`221,2` tấn ODP); từ `01/01/2040` cấm XNK / loại trừ hoàn toàn HCFC.\n   - Chất **Methyl bromide** chỉ được nhập khẩu cho mục đích khử trùng và kiểm dịch hàng hóa (sửa tại `119/2025/NĐ-CP`).\n3. **Lộ trình loại trừ HFC (Điều 23):** Áp dụng từ `01/01/2024` (giữ ở `100%` mức cơ sở giai đoạn 2024–2028; giảm xuống `90%` từ 2029, `70%` từ 2035, `50%` từ 2040 và `20%` từ `01/01/2045`). Từ `01/01/2024`, quản lý giấy phép XNK các chất HFC chuyển từ `05/2020/TT-BCT` sang cơ chế hạn ngạch tại Nghị định này (xem [[sources/1798-tchq-gsql]]).\n4. **Đăng ký sử dụng chất được kiểm soát (Điều 24):** Áp dụng cho tổ chức sản xuất, xuất nhập khẩu chất được kiểm soát; sản xuất/nhập khẩu thiết bị, sản phẩm có chứa hoặc sản xuất từ chất được kiểm soát; sở hữu điều hòa không khí năng suất lạnh danh định từ `26,5 kW` (`90.000 BTU/h`) trở lên / thiết bị lạnh công nghiệp công suất điện từ `40 kW` trở lên; và đơn vị thu gom, tái chế, xử lý. Báo cáo hằng năm trước `15/01`.\n5. **Phân bổ hạn ngạch & thông quan hải quan (Điều 25–26):** Hạn ngạch sản xuất, nhập khẩu áp dụng cho HCFC và HFC theo từng năm (`80%` phân bổ theo trung bình 3 năm gần nhất, `20%` còn lại ưu tiên chất GWP thấp, đơn vị đăng ký mới hoặc bổ sung). Thông báo phân bổ/điều chỉnh hạn ngạch nhập khẩu là căn cứ để cơ quan hải quan kiểm soát thông quan và theo dõi trừ lùi trên **Cổng thông tin một cửa quốc gia**.\n6. **Thu gom, tái chế, xử lý (Điều 28):** Bắt buộc thu gom chất được kiểm soát khi không còn sử dụng trong thiết bị, sản phẩm từ `01/01/2024`.",
+   "noi_dung": "1. **Các chất bị cấm sản xuất, nhập khẩu, tạm nhập, tái xuất (khoản 5 Điều 22):** Nghiêm cấm đối với Bromochloromethane, CTC, CFC, Halon, HBFC, Methyl chloroform, HCFC-141b và sản phẩm, thiết bị có chứa hoặc sản xuất từ các chất này.\n2. **Lộ trình loại trừ HCFC & hạn chế Methyl bromide (Điều 22):**\n   - HCFC giảm dần: 2022–2024 tối đa `65%`, 2025–2029 tối đa `32,5%`, 2030–2039 trung bình tối đa `2,5%` mức tiêu thụ cơ sở (`221,2` tấn ODP); từ `01/01/2040` cấm XNK / loại trừ hoàn toàn HCFC.\n   - Chất **Methyl bromide** chỉ được nhập khẩu cho mục đích khử trùng và kiểm dịch hàng hóa (sửa tại [[sources/119-2025-nd-cp]]).\n3. **Lộ trình loại trừ HFC (Điều 23):** Áp dụng từ `01/01/2024` (giữ ở `100%` mức cơ sở giai đoạn 2024–2028; giảm xuống `90%` từ 2029, `70%` từ 2035, `50%` từ 2040 và `20%` từ `01/01/2045`). Từ `01/01/2024`, quản lý giấy phép XNK các chất HFC chuyển từ [[sources/05-2020-tt-bct]] (`05/2020/TT-BCT`) sang cơ chế hạn ngạch tại Nghị định này (xem [[sources/1798-tchq-gsql]]).\n4. **Đăng ký sử dụng chất được kiểm soát (Điều 24):** Áp dụng cho tổ chức sản xuất, xuất nhập khẩu chất được kiểm soát; sản xuất/nhập khẩu thiết bị, sản phẩm có chứa hoặc sản xuất từ chất được kiểm soát; sở hữu điều hòa không khí năng suất lạnh danh định từ `26,5 kW` (`90.000 BTU/h`) trở lên / thiết bị lạnh công nghiệp công suất điện từ `40 kW` trở lên; và đơn vị thu gom, tái chế, xử lý. Báo cáo hằng năm trước `15/01`.\n5. **Phân bổ hạn ngạch & thông quan hải quan (Điều 25–26):** Hạn ngạch sản xuất, nhập khẩu áp dụng cho HCFC và HFC theo từng năm (`80%` phân bổ theo trung bình 3 năm gần nhất, `20%` còn lại ưu tiên chất GWP thấp, đơn vị đăng ký mới hoặc bổ sung). Thông báo phân bổ/điều chỉnh hạn ngạch nhập khẩu là căn cứ để cơ quan hải quan kiểm soát thông quan và theo dõi trừ lùi trên **Cổng thông tin một cửa quốc gia**.\n6. **Thu gom, tái chế, xử lý (Điều 28):** Bắt buộc thu gom chất được kiểm soát khi không còn sử dụng trong thiết bị, sản phẩm từ `01/01/2024`.",
    "tags": [
     "nghi-dinh",
     "o-don",
@@ -35200,10 +35385,21 @@
     "han-ngach",
     "mot-cua-quoc-gia",
     "bnnmt",
-    "con-hieu-luc"
+    "het-hieu-luc-mot-phan"
    ],
    "confidence": "high",
-   "van_ban_lien_quan": [],
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "05/2020/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-05-01",
+     "het_hieu_luc_tu": "2024-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=199982"
+    }
+   ],
    "canh_bao_hieu_luc": false
   },
   {
@@ -35213,7 +35409,7 @@
    "loai_trang": "sources",
    "tieu_de": "Nghị định 06/2022/NĐ-CP — Quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn",
    "muc": "Cập nhật sửa đổi bởi Nghị định 119/2025/NĐ-CP & các nghị định năm 2026",
-   "noi_dung": "- **`119/2025/NĐ-CP`** (ban hành `09/06/2025`, hiệu lực `01/08/2025`): Sửa đổi Điều 22, 24, 25, 26, 29, 33 và phụ lục của `06/2022/NĐ-CP` — quy định loại trừ hoàn toàn HCFC từ `01/01/2040`; cho phép nhập khẩu Methyl bromide phục vụ khử trùng và kiểm dịch hàng hóa; bổ sung **Danh mục số 01 Phụ lục VI** cấm sản xuất/nhập khẩu kèm cơ chế miễn trừ hải quan (chất tái chế cho PCCC hàng không hoặc tạp chất vết có xác nhận chuẩn ISO/IEC, hoặc Thủ tướng cho phép vì quốc phòng/an ninh/dịch bệnh); điều chỉnh ngưỡng thiết bị điều hòa phải đăng ký (`≥ 26,5 kW`); bổ sung quy định chuyển giao trách nhiệm đầu mối sang **Bộ Nông nghiệp và Môi trường (`BNNMT`)** phối hợp Bộ Công Thương phân bổ hạn ngạch và xử lý khi Một cửa quốc gia gặp sự cố.\n- **`83/2026/NĐ-CP`**, **`112/2026/NĐ-CP`**, **`396/2026/NĐ-CP`**: Tiếp tục sửa đổi, bổ sung các quy định về thị trường các-bon và Hệ thống đăng ký quốc gia (Điều 18, 20, 20a; hướng dẫn chi tiết tại [[sources/11-2026-tt-bnnmt]]).",
+   "noi_dung": "- **[[sources/119-2025-nd-cp]] (`119/2025/NĐ-CP`)** (ban hành `09/06/2025`, hiệu lực `01/08/2025`): Sửa đổi, bổ sung Điều 2, 3, 7–22, 24–29, 33 và phụ lục của `06/2022/NĐ-CP` (bãi bỏ khoản 4 Điều 8 cùng một số mẫu Phụ lục II, III, V) — quy định loại trừ hoàn toàn HCFC từ `01/01/2040`; cho phép nhập khẩu Methyl bromide phục vụ khử trùng và kiểm dịch hàng hóa; bổ sung **Danh mục số 01 Phụ lục VI** cấm sản xuất/nhập khẩu kèm mã HS và cơ chế miễn trừ hải quan (chất tái chế cho PCCC hàng không hoặc tạp chất vết có xác nhận chuẩn ISO/IEC, hoặc Thủ tướng cho phép vì quốc phòng/an ninh/dịch bệnh); bổ sung **Biểu số 01 Phụ lục VI** về lộ trình GWP thiết bị lạnh/điều hòa; điều chỉnh ngưỡng thiết bị điều hòa phải đăng ký (`≥ 26,5 kW`); bổ sung quy định chuyển giao trách nhiệm đầu mối sang **Bộ Nông nghiệp và Môi trường (`BNNMT`)** phối hợp Bộ Công Thương phân bổ hạn ngạch và xử lý khi Một cửa quốc gia gặp sự cố.\n- **[[sources/83-2026-nd-cp]] (`83/2026/NĐ-CP`)** (ban hành và hiệu lực `23/03/2026`): Sửa đổi khoản 3, 4, 5 Điều 24 và khoản 2, 3, 4 Điều 26, thay thế Mẫu 01, 02, 04 Phụ lục VI nhằm đơn giản hóa thủ tục đăng ký và phân bổ, điều chỉnh hạn ngạch chất được kiểm soát trên cơ sở dữ liệu quốc gia.\n- **[[sources/112-2026-nd-cp]] (`112/2026/NĐ-CP`)** (ban hành `01/04/2026`, hiệu lực `19/05/2026`): Quy định riêng về trao đổi quốc tế kết quả giảm nhẹ phát thải khí nhà kính và tín chỉ các-bon (Điều 6.2, Điều 6.4 Thỏa thuận Paris) và bãi bỏ các khoản 2, 4, 5, 6 Điều 20a của `06/2022/NĐ-CP`.\n- **[[sources/396-2026-nd-cp]] (`396/2026/NĐ-CP`)** (ban hành `26/10/2026`, hiệu lực từ `12/12/2026`): Phân cấp cho Chủ tịch UBND cấp tỉnh thực hiện thủ tục tại khoản 2 Điều 18, khoản 6–9 Điều 20 (bổ sung khoản 10 Điều 20 về các-bon rừng) và bãi bỏ khoản 3 Điều 20a cùng Mẫu 11, 12 Phụ lục V (hướng dẫn hệ thống đăng ký quốc gia xem thêm [[sources/11-2026-tt-bnnmt]]).",
    "tags": [
     "nghi-dinh",
     "o-don",
@@ -35222,19 +35418,63 @@
     "han-ngach",
     "mot-cua-quoc-gia",
     "bnnmt",
-    "con-hieu-luc"
+    "het-hieu-luc-mot-phan"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [
     {
-     "so_hieu": "06/2022/NĐ-CP",
+     "so_hieu": "119/2025/NĐ-CP",
      "tinh_trang": "CON_HIEU_LUC",
-     "hieu_luc_tu": "2022-01-07",
+     "hieu_luc_tu": "2025-08-01",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=213875"
+    },
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    },
+    {
+     "so_hieu": "83/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-03-23",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217277"
+    },
+    {
+     "so_hieu": "112/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-19",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217414"
+    },
+    {
+     "so_hieu": "396/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-12",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220100"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -35246,7 +35486,7 @@
    "loai_trang": "sources",
    "tieu_de": "Nghị định 06/2022/NĐ-CP — Quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn",
    "muc": "Nguồn & đối chiếu",
-   "noi_dung": "- Toàn văn Công báo số `131+132` ngày `23/01/2022` (`raw/download/congbaocdn.chinhphu.vn/06-2022-nd-cp.pdf`, 96 trang).\n- [[sources/1798-tchq-gsql]] — Hướng dẫn thủ tục hải quan & giấy phép XNK chất HFC chuyển giao sang `06/2022/NĐ-CP`.\n- [[sources/11-2026-tt-bnnmt]] — Hệ thống đăng ký quốc gia về hạn ngạch phát thải khí nhà kính và tín chỉ các-bon.\n- [[concepts/ktcl-bnnmt-2026]], [[concepts/hoa-chat-nguy-hiem-trong-hang-hoa]], [[concepts/kiem-tra-chuyen-nganh]].",
+   "noi_dung": "- Toàn văn Công báo số `131+132` ngày `23/01/2022` (`raw/download/congbaocdn.chinhphu.vn/06-2022-nd-cp.pdf`, 96 trang) và trạng thái `HET_HIEU_LUC_MOT_PHAN` trên `phapluat.gov.vn`.\n- Chuỗi văn bản liên quan đã lập trang nguồn: [[sources/72-2020-qh14]], [[sources/05-2020-tt-bct]], [[sources/119-2025-nd-cp]], [[sources/83-2026-nd-cp]], [[sources/112-2026-nd-cp]], [[sources/396-2026-nd-cp]].\n- [[sources/1798-tchq-gsql]] — Hướng dẫn thủ tục hải quan & giấy phép XNK chất HFC chuyển giao sang `06/2022/NĐ-CP`.\n- [[sources/11-2026-tt-bnnmt]] — Hệ thống đăng ký quốc gia về hạn ngạch phát thải khí nhà kính và tín chỉ các-bon.\n- [[concepts/ktcl-bnnmt-2026]], [[concepts/hoa-chat-nguy-hiem-trong-hang-hoa]], [[concepts/kiem-tra-chuyen-nganh]].",
    "tags": [
     "nghi-dinh",
     "o-don",
@@ -35255,18 +35495,22 @@
     "han-ngach",
     "mot-cua-quoc-gia",
     "bnnmt",
-    "con-hieu-luc"
+    "het-hieu-luc-mot-phan"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [
     {
      "so_hieu": "06/2022/NĐ-CP",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2022-01-07",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
     }
    ],
@@ -59567,6 +59811,133 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "112-2026-nd-cp#1",
+   "slug": "112-2026-nd-cp",
+   "duong_dan": "wiki/sources/112-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 112/2026/NĐ-CP — Trao đổi quốc tế kết quả giảm nhẹ phát thải KNK và tín chỉ các-bon",
+   "muc": "",
+   "noi_dung": "# Nghị định 112/2026/NĐ-CP — Trao đổi quốc tế kết quả giảm nhẹ phát thải KNK và tín chỉ các-bon",
+   "tags": [
+    "nghi-dinh",
+    "khi-nha-kinh",
+    "tin-chi-cac-bon",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "112/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-19",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217414"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "112-2026-nd-cp#2",
+   "slug": "112-2026-nd-cp",
+   "duong_dan": "wiki/sources/112-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 112/2026/NĐ-CP — Trao đổi quốc tế kết quả giảm nhẹ phát thải KNK và tín chỉ các-bon",
+   "muc": "Tóm tắt",
+   "noi_dung": "**Nghị định số `112/2026/NĐ-CP`** (ban hành ngày **01/04/2026**, có hiệu lực từ ngày **19/05/2026** theo khoản 1 Điều 32) quy định chi tiết [[sources/72-2020-qh14]] về hoạt động trao đổi quốc tế kết quả giảm nhẹ phát thải khí nhà kính và tín chỉ các-bon với đối tác quốc tế để thực hiện Thỏa thuận Paris. Khoản 2 Điều 32 **bãi bỏ các khoản 2, 4, 5 và 6 Điều 20a** của [[sources/06-2022-nd-cp]] (đã bổ sung tại [[sources/119-2025-nd-cp]]), góp phần chuyển `06/2022/NĐ-CP` sang trạng thái `HET_HIEU_LUC_MOT_PHAN`. Nghị định hiện **còn hiệu lực (`CON_HIEU_LUC`)**.",
+   "tags": [
+    "nghi-dinh",
+    "khi-nha-kinh",
+    "tin-chi-cac-bon",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "112/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-19",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217414"
+    },
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "112-2026-nd-cp#3",
+   "slug": "112-2026-nd-cp",
+   "duong_dan": "wiki/sources/112-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 112/2026/NĐ-CP — Trao đổi quốc tế kết quả giảm nhẹ phát thải KNK và tín chỉ các-bon",
+   "muc": "Nội dung chính & tác động liên kết",
+   "noi_dung": "1. **Phạm vi tách biệt khỏi thủ tục ODS/HFC (Điều 1–29):** Điều chỉnh các cơ chế chuyển giao quốc tế theo Thỏa thuận Điều `6.2`, Cơ chế Điều `6.4` Thỏa thuận Paris, tiêu chuẩn các-bon độc lập và các mục tiêu giảm nhẹ quốc tế kèm cơ chế cấp văn bản chấp thuận chuyển giao quốc tế và điều chỉnh tương ứng (`ITMO`) do Bộ Nông nghiệp và Môi trường làm đầu mối. Không điều chỉnh trực tiếp thủ tục hải quan nhập khẩu hàng hóa hay hạn ngạch chất ODS/HFC.\n2. **Bãi bỏ phần lớn Điều 20a Nghị định 06/2022/NĐ-CP (khoản 2 Điều 32):** Tách toàn bộ thủ tục phê duyệt và báo cáo trao đổi tín chỉ các-bon quốc tế (khoản 2, 4, 5, 6 Điều 20a) ra khỏi khung `06/2022/NĐ-CP`; phần khoản 3 Điều 20a còn lại được bãi bỏ tiếp theo tại [[sources/396-2026-nd-cp]].\n3. **Liên thông thị trường các-bon:** Kết nối dữ liệu với Hệ thống đăng ký quốc gia về hạn ngạch phát thải KNK và tín chỉ các-bon hướng dẫn tại [[sources/11-2026-tt-bnnmt]].",
+   "tags": [
+    "nghi-dinh",
+    "khi-nha-kinh",
+    "tin-chi-cac-bon",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "112-2026-nd-cp#4",
+   "slug": "112-2026-nd-cp",
+   "duong_dan": "wiki/sources/112-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 112/2026/NĐ-CP — Trao đổi quốc tế kết quả giảm nhẹ phát thải KNK và tín chỉ các-bon",
+   "muc": "Nguồn & đối chiếu",
+   "noi_dung": "- Toàn văn PDF scan 60 trang (`112-ndcp.signed.pdf`) + bản OCR (`raw/ocr/112-2026-nd-cp.ocr.txt`).\n- `vanban.chinhphu.vn` (`docid=217414`) và `phapluat.gov.vn/legal-documents/187749`.\n- Liên kết nội dung: [[sources/72-2020-qh14]], [[sources/06-2022-nd-cp]], [[sources/119-2025-nd-cp]], [[sources/396-2026-nd-cp]], [[sources/11-2026-tt-bnnmt]].",
+   "tags": [
+    "nghi-dinh",
+    "khi-nha-kinh",
+    "tin-chi-cac-bon",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "1121-qd-bnn-khcn-2008#1",
    "slug": "1121-qd-bnn-khcn-2008",
    "duong_dan": "wiki/sources/1121-qd-bnn-khcn-2008.md",
@@ -67253,6 +67624,159 @@
     "xuat-xu-fta",
     "han-ngach-thue-quan",
     "ma-hs",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "119-2025-nd-cp#1",
+   "slug": "119-2025-nd-cp",
+   "duong_dan": "wiki/sources/119-2025-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 119/2025/NĐ-CP — Sửa đổi, bổ sung Nghị định 06/2022/NĐ-CP về giảm nhẹ phát thải KNK và bảo vệ tầng ô-dôn",
+   "muc": "",
+   "noi_dung": "# Nghị định 119/2025/NĐ-CP — Sửa đổi, bổ sung Nghị định 06/2022/NĐ-CP",
+   "tags": [
+    "nghi-dinh",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "han-ngach",
+    "mot-cua-quoc-gia",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "119/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-08-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=213875"
+    },
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "119-2025-nd-cp#2",
+   "slug": "119-2025-nd-cp",
+   "duong_dan": "wiki/sources/119-2025-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 119/2025/NĐ-CP — Sửa đổi, bổ sung Nghị định 06/2022/NĐ-CP về giảm nhẹ phát thải KNK và bảo vệ tầng ô-dôn",
+   "muc": "Tóm tắt",
+   "noi_dung": "**Nghị định số `119/2025/NĐ-CP`** (ban hành ngày **09/06/2025**, có hiệu lực từ ngày **01/08/2025**, Phó Thủ tướng Trần Hồng Hà ký) sửa đổi, bổ sung `28` khoản tại Điều 1 đối với [[sources/06-2022-nd-cp]] (`06/2022/NĐ-CP`, quy định chi tiết [[sources/72-2020-qh14]]). Nghị định hiện **còn hiệu lực (`CON_HIEU_LUC`)**, cập nhật toàn diện đầu mối quản lý sang **Bộ Nông nghiệp và Môi trường (`BNNMT`)**, bổ sung **Danh mục số 01 Phụ lục VI** (danh mục chất, hỗn hợp và thiết bị cấm sản xuất/nhập khẩu gắn mã HS), **Biểu số 01 Phụ lục VI** (lộ trình GWP cho thiết bị lạnh/điều hòa), đồng thời chuẩn hóa cơ chế kiểm soát hạn ngạch hải quan và miễn trừ nhập khẩu.",
+   "tags": [
+    "nghi-dinh",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "han-ngach",
+    "mot-cua-quoc-gia",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "119/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-08-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=213875"
+    },
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "119-2025-nd-cp#3",
+   "slug": "119-2025-nd-cp",
+   "duong_dan": "wiki/sources/119-2025-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 119/2025/NĐ-CP — Sửa đổi, bổ sung Nghị định 06/2022/NĐ-CP về giảm nhẹ phát thải KNK và bảo vệ tầng ô-dôn",
+   "muc": "Thay đổi cốt lõi đối với XNK, Hải quan & kiểm soát ODS/HFC",
+   "noi_dung": "1. **Loại trừ HCFC & hạn chế Methyl bromide (khoản 20 Điều 1 sửa Điều 22):**\n   - Từ `01/01/2040`: loại trừ hoàn toàn các chất HCFC.\n   - **Methyl bromide** chỉ được nhập khẩu cho mục đích khử trùng và kiểm dịch hàng hóa.\n2. **Danh mục cấm SX/NK kèm mã HS & cơ chế miễn trừ hải quan (khoản 20, 28 Điều 1):**\n   - Bổ sung **Danh mục số 01 Phụ lục VI** liệt kê chất đơn chất (nhóm `2903.xx`), hỗn hợp chứa CFC/HBFC/CTC/Methyl chloroform/Halon/HCFC-141b trong polyol (`3827.11`, `3827.12`, `3827.13`, `3827.14`, `3827.20`, `3827.32.00`), máy điều hòa dùng HCFC-22 (`8415.10.20`, `8415.10.30`, `8415.20.10`) và thiết bị PCCC dùng HFC-23 (`8424.10.90`).\n   - Trường hợp có khác biệt phân loại mã hàng hóa thực hiện theo quy định pháp luật về hải quan.\n   - Quy định miễn trừ khi nhập khẩu chất tái chế phục vụ PCCC hàng không hoặc chất còn tồn tại dạng tạp chất vết (nộp bản chụp văn bản xác nhận của tổ chức giám định/thử nghiệm/kiểm định đáp ứng chuẩn ISO/IEC) và trường hợp Thủ tướng Chính phủ cho phép vì mục đích quốc phòng, an ninh, phòng chống dịch bệnh.\n3. **Ngưỡng thiết bị phải đăng ký & trách nhiệm thu gom (khoản 21, 25 Điều 1 sửa Điều 24, 28):**\n   - Giữ ngưỡng đăng ký đối với tổ chức sở hữu máy điều hòa công suất lạnh danh định từ `26,5 kW` (`90.000 BTU/h`) trở lên và thiết bị lạnh công nghiệp công suất điện từ `40 kW` trở lên; bổ sung trách nhiệm thu gom, tái chế, xử lý đối với nhà sản xuất, nhập khẩu thiết bị dưới ngưỡng từ `01/01/2028`.\n   - Bổ sung **Biểu số 01 Phụ lục VI** (khoản 24, 28 Điều 1 sửa Điều 27) quy định giá trị GWP trần theo từng giai đoạn `2029–2035–2040–2045` cho các nhóm thiết bị sản xuất, nhập khẩu.\n4. **Thông quan hạn ngạch qua Một cửa quốc gia & xử lý sự cố (khoản 23, 26 Điều 1 sửa Điều 26, 29):**\n   - Thông báo phân bổ, điều chỉnh, bổ sung hạn ngạch nhập khẩu là cơ sở để cơ quan hải quan kiểm soát thông quan; khi Cổng Một cửa quốc gia gặp sự cố hoặc bất khả kháng, doanh nghiệp nộp `01` bản chụp Thông báo trên Hệ thống xử lý dữ liệu điện tử hải quan.\n   - **Bộ Nông nghiệp và Môi trường** làm đầu mối quốc gia Công ước Vienna/Nghị định thư Montreal, phối hợp Bộ Công Thương phân bổ hạn ngạch và cấp phép XNK Methyl bromide.\n5. **Thị trường các-bon & bãi bỏ một phần quy định cũ (khoản 4, 15–19, 28 Điều 1):**\n   - Sửa Điều 16–21 và bổ sung **Điều 20a** về cơ chế trao đổi, bù trừ tín chỉ các-bon quốc tế; bãi bỏ khoản 4 Điều 8, Mẫu 02/04 Phụ lục II, Mẫu 03 Phụ lục III, Mẫu 03/04 Phụ lục V của `06/2022/NĐ-CP`. Sau này, một phần Điều 18, 20, 20a tiếp tục được điều chỉnh/bãi bỏ tại [[sources/83-2026-nd-cp]], [[sources/112-2026-nd-cp]] và [[sources/396-2026-nd-cp]].",
+   "tags": [
+    "nghi-dinh",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "han-ngach",
+    "mot-cua-quoc-gia",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "119-2025-nd-cp#4",
+   "slug": "119-2025-nd-cp",
+   "duong_dan": "wiki/sources/119-2025-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 119/2025/NĐ-CP — Sửa đổi, bổ sung Nghị định 06/2022/NĐ-CP về giảm nhẹ phát thải KNK và bảo vệ tầng ô-dôn",
+   "muc": "Nguồn & đối chiếu",
+   "noi_dung": "- Toàn văn Công báo số `769+770` (65 trang) và số `771+772` (85 trang) ngày `23/06/2025`.\n- `vanban.chinhphu.vn` (`docid=213875`) và `phapluat.gov.vn/legal-documents/178361`.\n- Liên kết nội dung: [[sources/72-2020-qh14]], [[sources/06-2022-nd-cp]], [[sources/83-2026-nd-cp]], [[sources/112-2026-nd-cp]], [[sources/396-2026-nd-cp]], [[sources/11-2026-tt-bnnmt]], [[concepts/ktcl-bnnmt-2026]].",
+   "tags": [
+    "nghi-dinh",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "han-ngach",
+    "mot-cua-quoc-gia",
+    "bnnmt",
     "con-hieu-luc"
    ],
    "confidence": "high",
@@ -90487,7 +91011,7 @@
    "loai_trang": "sources",
    "tieu_de": "Luật số 146/2025/QH15 sửa đổi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường",
    "muc": "Tình trạng hiệu lực",
-   "noi_dung": "| Thông tin | Chi tiết |\n| :--- | :--- |\n| **Số hiệu** | `146/2025/QH15` |\n| **Loại văn bản** | Luật (`LUAT`) |\n| **Cơ quan ban hành** | Quốc hội (khóa XV, kỳ họp thứ 10 — Chủ tịch Quốc hội Trần Thanh Mẫn ký) |\n| **Ngày ban hành** | 11/12/2025 |\n| **Hiệu lực** | Từ **01/01/2026** (khoản 3 Điều 16 về khoản 4 Điều 40 Luật Thủy sản từ **01/07/2026**; điểm a khoản 3 Điều 10 về quy hoạch tài nguyên nước & chuyển giao kiểm tra chất lượng thuốc thú y NK về tỉnh tại khoản 13 Điều 17 từ **01/01/2027**) — **Còn hiệu lực** |\n| **Sửa đổi, bổ sung trong sổ đăng ký** | [[sources/41-2013-qh13]] (Điều 2), [[sources/79-2015-qh13]] (Điều 12), và đồng bộ thẩm quyền liên quan [[sources/43-2024-qh15]] (khoản 4 Điều 16 bãi bỏ điểm a khoản 4 Điều 182 Luật Đất đai) |\n| **Sửa đổi tổng thể** | 15 luật thuộc lĩnh vực nông nghiệp và môi trường (bên cạnh hai luật trên còn có các luật về BVMT, Chăn nuôi, Đa dạng sinh học, Đê điều, Đo đạc & bản đồ, Khí tượng thủy văn, Lâm nghiệp, Phòng chống thiên tai, Tài nguyên nước, TNMT biển & hải đảo, Thủy lợi, Thủy sản, Trồng trọt) |\n\n---",
+   "noi_dung": "| Thông tin | Chi tiết |\n| :--- | :--- |\n| **Số hiệu** | `146/2025/QH15` |\n| **Loại văn bản** | Luật (`LUAT`) |\n| **Cơ quan ban hành** | Quốc hội (khóa XV, kỳ họp thứ 10 — Chủ tịch Quốc hội Trần Thanh Mẫn ký) |\n| **Ngày ban hành** | 11/12/2025 |\n| **Hiệu lực** | Từ **01/01/2026** (khoản 3 Điều 16 về khoản 4 Điều 40 Luật Thủy sản từ **01/07/2026**; điểm a khoản 3 Điều 10 về quy hoạch tài nguyên nước & chuyển giao kiểm tra chất lượng thuốc thú y NK về tỉnh tại khoản 13 Điều 17 từ **01/01/2027**) — **Còn hiệu lực** |\n| **Sửa đổi, bổ sung trong sổ đăng ký** | [[sources/72-2020-qh14]] (Điều 1), [[sources/41-2013-qh13]] (Điều 2), [[sources/79-2015-qh13]] (Điều 12), và đồng bộ thẩm quyền liên quan [[sources/43-2024-qh15]] (khoản 4 Điều 16 bãi bỏ điểm a khoản 4 Điều 182 Luật Đất đai) |\n| **Sửa đổi tổng thể** | 15 luật thuộc lĩnh vực nông nghiệp và môi trường (bên cạnh hai luật trên còn có các luật về BVMT, Chăn nuôi, Đa dạng sinh học, Đê điều, Đo đạc & bản đồ, Khí tượng thủy văn, Lâm nghiệp, Phòng chống thiên tai, Tài nguyên nước, TNMT biển & hải đảo, Thủy lợi, Thủy sản, Trồng trọt) |\n\n---",
    "tags": [
     "kiem-dich",
     "nong-nghiep-moi-truong",
@@ -90517,7 +91041,7 @@
    "loai_trang": "sources",
    "tieu_de": "Luật số 146/2025/QH15 sửa đổi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường",
    "muc": "Cấu trúc",
-   "noi_dung": "Luật gồm **17 Điều** (Điều 1–15 tương ứng sửa đổi 15 luật, Điều 16–17 về thi hành và chuyển tiếp):\n\n| Điều | Luật được sửa đổi, bổ sung | Trọng tâm sửa đổi |\n| :--- | :--- | :--- |\n| **Điều 1** | Luật Bảo vệ môi trường (`72-2020-qh14`) | Thẩm quyền ĐTM, giấy phép môi trường của Bộ NN&MT; điều kiện **nhập khẩu phế liệu từ nước ngoài làm nguyên liệu sản xuất** (Điều 71) |\n| **Điều 2** | **Luật Bảo vệ và kiểm dịch thực vật** ([[sources/41-2013-qh13]]) | Tổ chức cơ quan KDTV (Điều 9); cấm đưa đất & sinh vật gây hại vào VN (Điều 13); **Chủ tịch UBND tỉnh cấp GPNK thuốc BVTV** (Điều 67); rút ngắn thời hạn thẩm định thuốc BVTV/giấy chứng nhận |\n| **Điều 3** | Luật Chăn nuôi (`32-2018-qh14`) | Nhập khẩu đực giống, tinh, phôi; xuất khẩu giống vật nuôi đặc biệt; điều kiện **nhập khẩu thức ăn chăn nuôi** và cấp phép phục vụ xuất khẩu |\n| **Điều 4** | Luật Đa dạng sinh học (`20-2008-qh12`) | Loài ngoại lai xâm hại nhập khẩu; nguồn gen thuộc danh mục cấm xuất khẩu |\n| **Điều 5–7, 9–11, 13** | Đê điều, Đo đạc & bản đồ, Khí tượng thủy văn, PCTT, Tài nguyên nước, Biển & hải đảo, Thủy lợi | Sắp xếp bộ máy, quy hoạch, phân quyền từ cấp huyện về cấp tỉnh/xã và chuyển thẩm quyền về Bộ NN&MT |\n| **Điều 8** | Luật Lâm nghiệp (`16-2017-qh14`) | Bộ trưởng Bộ NN&MT quy định Danh mục nguy cấp, quý, hiếm, **thực thi CITES** (Điều 38) và **XNK giống cây trồng lâm nghiệp** (Điều 44) |\n| **Điều 12** | **Luật Thú y** ([[sources/79-2015-qh13]]) | Thủ tục **kiểm dịch động vật, sản phẩm động vật trên cạn & thủy sản XK/NK/TNTX/TXTN/chuyển cửa khẩu/kho ngoại quan/quá cảnh** (Điều 46, 49, 50, 56–58); phân quyền **Chủ tịch UBND tỉnh** cấp GCN đủ ĐK nhập khẩu và kiểm tra chất lượng thuốc thú y NK (Điều 98, 100) |\n| **Điều 14** | Luật Thủy sản (`18-2017-qh14`) | Phân quyền địa phương; xuất nhập khẩu thủy sản và giống thủy sản theo yêu cầu nước nhập khẩu và quy định Chính phủ |\n| **Điều 15** | Luật Trồng trọt (`31-2018-qh14`) | **Kiểm tra nhà nước chất lượng & cấp phép NK giống cây trồng** (Điều 29); **Mã số vùng trồng, mã số cơ sở đóng gói** truy xuất nguồn gốc nông sản (Điều 64); phân quyền UBND tỉnh |\n| **Điều 16–17** | Hiệu lực và chuyển tiếp | Hiệu lực **01/01/2026**; lộ trình chuyển tiếp hồ sơ trước 30/06/2026; lộ trình chuyển giao kiểm tra chất lượng thuốc thú y NK trên NSW từ 01/01/2027 |\n\n---",
+   "noi_dung": "Luật gồm **17 Điều** (Điều 1–15 tương ứng sửa đổi 15 luật, Điều 16–17 về thi hành và chuyển tiếp):\n\n| Điều | Luật được sửa đổi, bổ sung | Trọng tâm sửa đổi |\n| :--- | :--- | :--- |\n| **Điều 1** | Luật Bảo vệ môi trường ([[sources/72-2020-qh14]]) | Thẩm quyền ĐTM, giấy phép môi trường của Bộ NN&MT; điều kiện **nhập khẩu phế liệu từ nước ngoài làm nguyên liệu sản xuất** (Điều 71); bãi bỏ một số khoản, điểm tại khoản 36 Điều 1 |\n| **Điều 2** | **Luật Bảo vệ và kiểm dịch thực vật** ([[sources/41-2013-qh13]]) | Tổ chức cơ quan KDTV (Điều 9); cấm đưa đất & sinh vật gây hại vào VN (Điều 13); **Chủ tịch UBND tỉnh cấp GPNK thuốc BVTV** (Điều 67); rút ngắn thời hạn thẩm định thuốc BVTV/giấy chứng nhận |\n| **Điều 3** | Luật Chăn nuôi (`32-2018-qh14`) | Nhập khẩu đực giống, tinh, phôi; xuất khẩu giống vật nuôi đặc biệt; điều kiện **nhập khẩu thức ăn chăn nuôi** và cấp phép phục vụ xuất khẩu |\n| **Điều 4** | Luật Đa dạng sinh học (`20-2008-qh12`) | Loài ngoại lai xâm hại nhập khẩu; nguồn gen thuộc danh mục cấm xuất khẩu |\n| **Điều 5–7, 9–11, 13** | Đê điều, Đo đạc & bản đồ, Khí tượng thủy văn, PCTT, Tài nguyên nước, Biển & hải đảo, Thủy lợi | Sắp xếp bộ máy, quy hoạch, phân quyền từ cấp huyện về cấp tỉnh/xã và chuyển thẩm quyền về Bộ NN&MT |\n| **Điều 8** | Luật Lâm nghiệp (`16-2017-qh14`) | Bộ trưởng Bộ NN&MT quy định Danh mục nguy cấp, quý, hiếm, **thực thi CITES** (Điều 38) và **XNK giống cây trồng lâm nghiệp** (Điều 44) |\n| **Điều 12** | **Luật Thú y** ([[sources/79-2015-qh13]]) | Thủ tục **kiểm dịch động vật, sản phẩm động vật trên cạn & thủy sản XK/NK/TNTX/TXTN/chuyển cửa khẩu/kho ngoại quan/quá cảnh** (Điều 46, 49, 50, 56–58); phân quyền **Chủ tịch UBND tỉnh** cấp GCN đủ ĐK nhập khẩu và kiểm tra chất lượng thuốc thú y NK (Điều 98, 100) |\n| **Điều 14** | Luật Thủy sản (`18-2017-qh14`) | Phân quyền địa phương; xuất nhập khẩu thủy sản và giống thủy sản theo yêu cầu nước nhập khẩu và quy định Chính phủ |\n| **Điều 15** | Luật Trồng trọt (`31-2018-qh14`) | **Kiểm tra nhà nước chất lượng & cấp phép NK giống cây trồng** (Điều 29); **Mã số vùng trồng, mã số cơ sở đóng gói** truy xuất nguồn gốc nông sản (Điều 64); phân quyền UBND tỉnh |\n| **Điều 16–17** | Hiệu lực và chuyển tiếp | Hiệu lực **01/01/2026**; lộ trình chuyển tiếp hồ sơ trước 30/06/2026; lộ trình chuyển giao kiểm tra chất lượng thuốc thú y NK trên NSW từ 01/01/2027 |\n\n---",
    "tags": [
     "kiem-dich",
     "nong-nghiep-moi-truong",
@@ -90631,7 +91155,7 @@
    "loai_trang": "sources",
    "tieu_de": "Luật số 146/2025/QH15 sửa đổi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường",
    "muc": "Related concepts & sources",
-   "noi_dung": "### Khái niệm liên quan\n- [[concepts/kiem-dich-dong-thuc-vat]]\n- [[concepts/kiem-tra-chuyen-nganh]]\n- [[concepts/ktcl-bnnmt-2026]]\n- [[concepts/cites-vn]]\n- [[concepts/thuoc-bvtv-nhap-khau]]\n- [[concepts/phan-bon-nhap-khau]]\n- [[concepts/co-quan-tiep-nhan-sau-sap-nhap]]\n\n### Văn bản liên quan\n- [[sources/41-2013-qh13]] — Luật Bảo vệ và kiểm dịch thực vật (được sửa đổi trực tiếp tại Điều 2)\n- [[sources/79-2015-qh13]] — Luật Thú y (được sửa đổi trực tiếp tại Điều 12)\n- [[sources/06-2019-nd-cp]] — Nghị định thực thi CITES và quản lý loài rừng nguy cấp, quý, hiếm\n- [[sources/43-2024-qh15]] — Luật Đất đai sửa đổi (liên quan khoản 4 Điều 16 Luật 146/2025/QH15)\n\n---",
+   "noi_dung": "### Khái niệm liên quan\n- [[concepts/kiem-dich-dong-thuc-vat]]\n- [[concepts/kiem-tra-chuyen-nganh]]\n- [[concepts/ktcl-bnnmt-2026]]\n- [[concepts/cites-vn]]\n- [[concepts/thuoc-bvtv-nhap-khau]]\n- [[concepts/phan-bon-nhap-khau]]\n- [[concepts/co-quan-tiep-nhan-sau-sap-nhap]]\n\n### Văn bản liên quan\n- [[sources/72-2020-qh14]] — Luật Bảo vệ môi trường (được sửa đổi, bãi bỏ một số quy định tại Điều 1; giữ hiệu lực phần XNK, phế liệu, ô-dôn, KNK)\n- [[sources/41-2013-qh13]] — Luật Bảo vệ và kiểm dịch thực vật (được sửa đổi trực tiếp tại Điều 2)\n- [[sources/79-2015-qh13]] — Luật Thú y (được sửa đổi trực tiếp tại Điều 12)\n- [[sources/06-2019-nd-cp]] — Nghị định thực thi CITES và quản lý loài rừng nguy cấp, quý, hiếm\n- [[sources/43-2024-qh15]] — Luật Đất đai sửa đổi (liên quan khoản 4 Điều 16 Luật 146/2025/QH15)\n\n---",
    "tags": [
     "kiem-dich",
     "nong-nghiep-moi-truong",
@@ -90680,7 +91204,7 @@
    "loai_trang": "sources",
    "tieu_de": "Luật số 146/2025/QH15 sửa đổi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường",
    "muc": "Notes",
-   "noi_dung": "- Toàn văn bản ký số `raw/download/datafiles.chinhphu.vn/146-2025-qh15.pdf` (`raw/ocr/146-2025-qh15.ocr.txt`, 79–80 trang, 17 Điều) đã đối chiếu khớp với `vanban.chinhphu.vn` (`docid=216543`) và `vbpl.vn` (`186269`).\n- Các luật gốc chưa mở phiếu riêng trong sổ đăng ký XNK (`72-2020-qh14`, `16-2017-qh14`, `18-2017-qh14`, `31-2018-qh14`, `32-2018-qh14`, `20-2008-qh12`, `31-2024-qh15`...) được nêu bằng tên luật hoặc mã slug để bảo đảm không phát sinh cảnh báo sổ đăng ký.",
+   "noi_dung": "- Toàn văn bản ký số `raw/download/datafiles.chinhphu.vn/146-2025-qh15.pdf` (`raw/ocr/146-2025-qh15.ocr.txt`, 79–80 trang, 17 Điều) đã đối chiếu khớp với `vanban.chinhphu.vn` (`docid=216543`) và `vbpl.vn` (`186269`).\n- Các luật gốc chưa mở phiếu riêng trong sổ đăng ký XNK (`16-2017-qh14`, `18-2017-qh14`, `31-2018-qh14`, `32-2018-qh14`, `20-2008-qh12`, `31-2024-qh15`...) được nêu bằng tên luật hoặc mã slug để bảo đảm không phát sinh cảnh báo sổ đăng ký.",
    "tags": [
     "kiem-dich",
     "nong-nghiep-moi-truong",
@@ -161995,6 +162519,118 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "396-2026-nd-cp#1",
+   "slug": "396-2026-nd-cp",
+   "duong_dan": "wiki/sources/396-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 396/2026/NĐ-CP — Phân cấp thủ tục thị trường các-bon trong nước của NĐ 06/2022/NĐ-CP (hiệu lực 12/12/2026)",
+   "muc": "",
+   "noi_dung": "# Nghị định 396/2026/NĐ-CP — Sửa đổi Điều 18, Điều 20 và bãi bỏ khoản 3 Điều 20a Nghị định 06/2022/NĐ-CP",
+   "tags": [
+    "nghi-dinh",
+    "khi-nha-kinh",
+    "tin-chi-cac-bon",
+    "bnnmt",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "396/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-12",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220100"
+    },
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "396-2026-nd-cp#2",
+   "slug": "396-2026-nd-cp",
+   "duong_dan": "wiki/sources/396-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 396/2026/NĐ-CP — Phân cấp thủ tục thị trường các-bon trong nước của NĐ 06/2022/NĐ-CP (hiệu lực 12/12/2026)",
+   "muc": "Tóm tắt",
+   "noi_dung": "**Nghị định số `396/2026/NĐ-CP`** do Phó Thủ tướng Hồ Quốc Dũng ký ban hành ngày **26/10/2026**, có hiệu lực thi hành từ ngày **12/12/2026** (Điều 4). Tại ngày đối chiếu `07/12/2026`, văn bản ở trạng thái **chưa có hiệu lực (`CHUA_CO_HIEU_LUC`)** và sẽ chính thức áp dụng sau 5 ngày nữa để phân cấp thẩm quyền thị trường các-bon trong nước của [[sources/06-2022-nd-cp]] (đã sửa đổi bởi [[sources/119-2025-nd-cp]], [[sources/83-2026-nd-cp]], [[sources/112-2026-nd-cp]]) dựa trên [[sources/72-2020-qh14]].",
+   "tags": [
+    "nghi-dinh",
+    "khi-nha-kinh",
+    "tin-chi-cac-bon",
+    "bnnmt",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "396/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-12",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220100"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "396-2026-nd-cp#3",
+   "slug": "396-2026-nd-cp",
+   "duong_dan": "wiki/sources/396-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 396/2026/NĐ-CP — Phân cấp thủ tục thị trường các-bon trong nước của NĐ 06/2022/NĐ-CP (hiệu lực 12/12/2026)",
+   "muc": "Nội dung sửa đổi từ 12/12/2026",
+   "noi_dung": "1. **Đăng ký tài khoản Hệ thống đăng ký quốc gia (Điều 1 sửa khoản 2 Điều 18):** Phân biệt thẩm quyền cấp tài khoản giữa Bộ Nông nghiệp và Môi trường (cơ sở được phân bổ hạn ngạch, dự án Điều `6.2`/`6.4`, dự án các-bon rừng liên tỉnh `≥ 2` tỉnh) và **Chủ tịch UBND cấp tỉnh** (dự án Điều 20 và điểm c khoản 1 Điều 20a); hồ sơ tiếp nhận qua Trung tâm Phục vụ hành chính công cấp tỉnh hoặc Cổng dịch vụ công quốc gia, thời hạn cấp tài khoản `05` ngày làm việc (xem thêm [[sources/11-2026-tt-bnnmt]]).\n2. **Phân cấp đăng ký dự án & cấp tín chỉ các-bon trong nước (Điều 2 sửa khoản 6–9 và bổ sung khoản 10 Điều 20):** Chuyển giao việc tiếp nhận, lấy ý kiến địa phương, phê duyệt đăng ký, thay đổi thành phần, hủy đăng ký dự án và cấp tín chỉ các-bon cơ chế trong nước về Chủ tịch UBND cấp tỉnh; tách riêng trình tự dự án/tín chỉ các-bon rừng sang nghị định chuyên ngành về dịch vụ hấp thụ và lưu giữ các-bon của rừng ban hành tháng `05/2026`.\n3. **Bãi bỏ & thay thế phụ lục (Điều 3):** Bãi bỏ khoản 3 Điều 20a cùng Mẫu số `11`, `12` Phụ lục V; thay thế các Mẫu `01`, `04A`, `04G`, `05`, `06`, `07A` Phụ lục V. Không sửa đổi các điều khoản kiểm soát hạn ngạch chất ODS/HFC (Điều 22–28).",
+   "tags": [
+    "nghi-dinh",
+    "khi-nha-kinh",
+    "tin-chi-cac-bon",
+    "bnnmt",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "396-2026-nd-cp#4",
+   "slug": "396-2026-nd-cp",
+   "duong_dan": "wiki/sources/396-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 396/2026/NĐ-CP — Phân cấp thủ tục thị trường các-bon trong nước của NĐ 06/2022/NĐ-CP (hiệu lực 12/12/2026)",
+   "muc": "Nguồn & đối chiếu",
+   "noi_dung": "- Toàn văn PDF ký số có lớp chữ 7 trang phần chính (`396-2026-nd-cp.pdf`) và 13 trang Phụ lục (`396_2026_nd-cp_26102026_5-signed.pdf`).\n- `vanban.chinhphu.vn` (`docid=220100`) và `phapluat.gov.vn/legal-documents/ff82ab50-ef03-11f1-bb04-e97fb54a7a9e`.\n- Liên kết nội dung: [[sources/72-2020-qh14]], [[sources/06-2022-nd-cp]], [[sources/119-2025-nd-cp]], [[sources/112-2026-nd-cp]], [[sources/11-2026-tt-bnnmt]].",
+   "tags": [
+    "nghi-dinh",
+    "khi-nha-kinh",
+    "tin-chi-cac-bon",
+    "bnnmt",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "3982-tchq-gsql#1",
    "slug": "3982-tchq-gsql",
    "duong_dan": "wiki/sources/3982-tchq-gsql.md",
@@ -166577,7 +167213,9 @@
      "het_hieu_luc_tu": "2022-02-20",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
     },
     {
@@ -166650,7 +167288,9 @@
      "het_hieu_luc_tu": "2022-02-20",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
     },
     {
@@ -178256,7 +178896,9 @@
      "het_hieu_luc_tu": "2022-02-20",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
     },
     {
@@ -178323,7 +178965,9 @@
      "het_hieu_luc_tu": "2022-02-20",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
     }
    ],
@@ -178354,7 +178998,9 @@
      "het_hieu_luc_tu": "2022-02-20",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
     },
     {
@@ -178417,7 +179063,9 @@
      "het_hieu_luc_tu": "2022-02-20",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
     }
    ],
@@ -178448,7 +179096,9 @@
      "het_hieu_luc_tu": "2022-02-20",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
     },
     {
@@ -178503,7 +179153,9 @@
      "het_hieu_luc_tu": "2022-02-20",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
     }
    ],
@@ -178629,7 +179281,9 @@
      "het_hieu_luc_tu": "2022-02-20",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
     },
     {
@@ -178706,7 +179360,9 @@
      "het_hieu_luc_tu": "2022-02-20",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
     },
     {
@@ -192935,6 +193591,183 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "72-2020-qh14#1",
+   "slug": "72-2020-qh14",
+   "duong_dan": "wiki/sources/72-2020-qh14.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật Bảo vệ môi trường 72/2020/QH14 — Khung pháp lý BVMT, phế liệu, khí nhà kính và bảo vệ tầng ô-dôn",
+   "muc": "",
+   "noi_dung": "# Luật Bảo vệ môi trường 72/2020/QH14",
+   "tags": [
+    "luat",
+    "bnnmt",
+    "o-don",
+    "khi-nha-kinh",
+    "phe-lieu",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "72/2020/QH14",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=202613"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2020-qh14#2",
+   "slug": "72-2020-qh14",
+   "duong_dan": "wiki/sources/72-2020-qh14.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật Bảo vệ môi trường 72/2020/QH14 — Khung pháp lý BVMT, phế liệu, khí nhà kính và bảo vệ tầng ô-dôn",
+   "muc": "Tóm tắt",
+   "noi_dung": "**Luật Bảo vệ môi trường số `72/2020/QH14`** được Quốc hội khóa XIV thông qua ngày **17/11/2020**, có hiệu lực thi hành từ ngày **01/01/2022** (riêng khoản 3 Điều 29 hiệu lực sớm từ `01/02/2021`) và thay thế Luật Bảo vệ môi trường năm 2014 (Điều 170). Luật hiện ở trạng thái **hết hiệu lực một phần (`HET_HIEU_LUC_MOT_PHAN`)** do [[sources/146-2025-qh15]] (Điều 1, hiệu lực từ `01/01/2026`) sửa đổi nhiều điều và bãi bỏ một số khoản, điểm ngoài cụm XNK tại khoản 36 Điều 1 (như điểm b, c khoản 1 Điều 19; khoản 1 Điều 44; điểm a khoản 5 Điều 52; khoản 5, 7 Điều 85; khoản 4 Điều 102; khoản 4 Điều 107; điểm b khoản 1 Điều 109; điểm c khoản 2 Điều 131; khoản 2 Điều 168), trong khi các quy định cốt lõi về XNK hàng hóa, phế liệu (Điều 70, 71), giảm nhẹ phát thải khí nhà kính (KNK), bảo vệ tầng ô-dôn (Điều 91, 92) và thị trường các-bon (Điều 139) vẫn còn hiệu lực.",
+   "tags": [
+    "luat",
+    "bnnmt",
+    "o-don",
+    "khi-nha-kinh",
+    "phe-lieu",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "72/2020/QH14",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=202613"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2020-qh14#3",
+   "slug": "72-2020-qh14",
+   "duong_dan": "wiki/sources/72-2020-qh14.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật Bảo vệ môi trường 72/2020/QH14 — Khung pháp lý BVMT, phế liệu, khí nhà kính và bảo vệ tầng ô-dôn",
+   "muc": "Các điều khoản trọng yếu đối với XNK & Hải quan",
+   "noi_dung": "1. **Hàng hóa đã qua sử dụng, nhiễm bẩn & phế liệu nhập khẩu (Điều 70–71):**\n   - **Điều 70:** Cấm nhập khẩu máy móc, thiết bị, phương tiện đã qua sử dụng để phá dỡ (trừ tàu biển đáp ứng quy chuẩn kỹ thuật môi trường) và hàng hóa, nguyên liệu, phế liệu nhiễm bẩn phóng xạ, vi trùng gây bệnh, chất độc chưa được tẩy rửa.\n   - **Điều 71:** Phế liệu nhập khẩu từ nước ngoài phải đáp ứng quy chuẩn kỹ thuật môi trường và thuộc Danh mục phế liệu được phép nhập khẩu làm nguyên liệu sản xuất do Thủ tướng Chính phủ ban hành; tổ chức nhập khẩu phải có cơ sở sản xuất phù hợp, giấy phép môi trường, ký quỹ bảo vệ môi trường trước khi dỡ hàng/nhập khẩu và cam kết tái xuất hoặc xử lý nếu không đạt chuẩn.\n2. **Giảm nhẹ phát thải khí nhà kính & chất HFC (Điều 91):** Xác định các khí nhà kính chính (`CO2`, `CH4`, `N2O`) và nhóm khí tiềm năng nóng lên toàn cầu cao gồm **hydrofluorocarbons (`HFCs`)**, `PFCs`, `SF6`, `NF3`; quy định danh mục cơ sở phải kiểm kê KNK định kỳ `02 năm/lần` và cơ chế kiểm kê, giảm nhẹ phát thải.\n3. **Bảo vệ tầng ô-dôn & kiểm soát chất ODS/HFC (Điều 92):** Quy định quản lý sản xuất, xuất khẩu, nhập khẩu, tiêu thụ và loại trừ các chất làm suy giảm tầng ô-dôn, chất gây hiệu ứng nhà kính được kiểm soát theo điều ước quốc tế; yêu cầu thu gom, tái chế, tái sử dụng hoặc tiêu hủy chất được kiểm soát trong thiết bị khi không còn sử dụng.\n4. **Thị trường các-bon (Điều 139):** Tạo khung pháp lý cho thị trường các-bon trong nước (trao đổi hạn ngạch phát thải KNK và tín chỉ các-bon trong nước, quốc tế).",
+   "tags": [
+    "luat",
+    "bnnmt",
+    "o-don",
+    "khi-nha-kinh",
+    "phe-lieu",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2020-qh14#4",
+   "slug": "72-2020-qh14",
+   "duong_dan": "wiki/sources/72-2020-qh14.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật Bảo vệ môi trường 72/2020/QH14 — Khung pháp lý BVMT, phế liệu, khí nhà kính và bảo vệ tầng ô-dôn",
+   "muc": "Hệ thống nghị định quy định chi tiết & cập nhật liên quan",
+   "noi_dung": "- **[[sources/06-2022-nd-cp]] (`06/2022/NĐ-CP`)** — Nghị định quy định chi tiết Điều 91, Điều 92 và Điều 139 của Luật này (hiện ở trạng thái `HET_HIEU_LUC_MOT_PHAN`).\n- **[[sources/119-2025-nd-cp]] (`119/2025/NĐ-CP`)** — Sửa đổi, bổ sung toàn diện các quy định chi tiết về KNK, thị trường các-bon và danh mục/hạn ngạch ODS, HFC.\n- **[[sources/83-2026-nd-cp]] (`83/2026/NĐ-CP`)**, **[[sources/112-2026-nd-cp]] (`112/2026/NĐ-CP`)**, **[[sources/396-2026-nd-cp]] (`396/2026/NĐ-CP`)** — Các nghị định sửa đổi tiếp nối và quy định trao đổi quốc tế tín chỉ các-bon theo Điều 91, 139 của Luật.",
+   "tags": [
+    "luat",
+    "bnnmt",
+    "o-don",
+    "khi-nha-kinh",
+    "phe-lieu",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    },
+    {
+     "so_hieu": "119/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-08-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=213875"
+    },
+    {
+     "so_hieu": "83/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-03-23",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217277"
+    },
+    {
+     "so_hieu": "112/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-19",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217414"
+    },
+    {
+     "so_hieu": "396/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-12",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220100"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2020-qh14#5",
+   "slug": "72-2020-qh14",
+   "duong_dan": "wiki/sources/72-2020-qh14.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật Bảo vệ môi trường 72/2020/QH14 — Khung pháp lý BVMT, phế liệu, khí nhà kính và bảo vệ tầng ô-dôn",
+   "muc": "Nguồn & đối chiếu",
+   "noi_dung": "- Toàn văn Công báo số `1185+1186` (94 trang, Điều 1–89) và Công báo số `1187+1188` (70 trang, Điều 90–171) ngày `25/12/2020`.\n- `vanban.chinhphu.vn` (`docid=202613`).\n- Liên kết nội dung: [[sources/06-2022-nd-cp]], [[sources/146-2025-qh15]], [[concepts/ktcl-bnnmt-2026]], [[concepts/hoa-chat-nguy-hiem-trong-hang-hoa]], [[concepts/kiem-tra-chuyen-nganh]].",
+   "tags": [
+    "luat",
+    "bnnmt",
+    "o-don",
+    "khi-nha-kinh",
+    "phe-lieu",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "72-2022-tt-btc#1",
    "slug": "72-2022-tt-btc",
    "duong_dan": "wiki/sources/72-2022-tt-btc.md",
@@ -202572,6 +203405,126 @@
     "giay-phep",
     "quan-ly-ngoai-thuong",
     "bct"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "83-2026-nd-cp#1",
+   "slug": "83-2026-nd-cp",
+   "duong_dan": "wiki/sources/83-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 83/2026/NĐ-CP — Cắt giảm, đơn giản hóa thủ tục đăng ký và phân bổ hạn ngạch chất ODS/HFC",
+   "muc": "",
+   "noi_dung": "# Nghị định 83/2026/NĐ-CP — Sửa đổi Điều 24, Điều 26 và Phụ lục VI Nghị định 06/2022/NĐ-CP",
+   "tags": [
+    "nghi-dinh",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "han-ngach",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "83/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-03-23",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217277"
+    },
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "83-2026-nd-cp#2",
+   "slug": "83-2026-nd-cp",
+   "duong_dan": "wiki/sources/83-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 83/2026/NĐ-CP — Cắt giảm, đơn giản hóa thủ tục đăng ký và phân bổ hạn ngạch chất ODS/HFC",
+   "muc": "Tóm tắt",
+   "noi_dung": "**Nghị định số `83/2026/NĐ-CP`** (ban hành ngày **23/03/2026**, có hiệu lực thi hành kể từ ngày ký **23/03/2026** theo Điều 4) sửa đổi, bổ sung một số khoản của Điều 24, Điều 26 và thay thế các Mẫu số `01`, `02`, `04` Phụ lục VI của [[sources/06-2022-nd-cp]] (đã được sửa đổi bởi [[sources/119-2025-nd-cp]]), dựa trên căn cứ [[sources/72-2020-qh14]] nhằm cắt giảm, đơn giản hóa thủ tục hành chính trên cơ sở dữ liệu quốc gia. Nghị định hiện **còn hiệu lực (`CON_HIEU_LUC`)**.",
+   "tags": [
+    "nghi-dinh",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "han-ngach",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "83/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-03-23",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217277"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "83-2026-nd-cp#3",
+   "slug": "83-2026-nd-cp",
+   "duong_dan": "wiki/sources/83-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 83/2026/NĐ-CP — Cắt giảm, đơn giản hóa thủ tục đăng ký và phân bổ hạn ngạch chất ODS/HFC",
+   "muc": "Nội dung sửa đổi trực tiếp",
+   "noi_dung": "1. **Đăng ký sử dụng chất được kiểm soát (Điều 1 sửa khoản 3, 4, 5 Điều 24):**\n   - Miễn nộp bản sao văn bản chứng minh tư cách pháp nhân khi thông tin có thể khai thác từ Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp hoặc cơ sở dữ liệu chuyên ngành khác.\n   - Rút thời hạn thông báo tính hợp lệ hồ sơ còn **02 ngày làm việc** (tổ chức bổ sung trong tối đa `05` ngày làm việc) và công bố tổ chức hoàn thành đăng ký trong **05 ngày làm việc** trên Hệ thống giải quyết thủ tục hành chính và Cổng thông tin điện tử của **Bộ Nông nghiệp và Môi trường (`BNNMT`)**.\n2. **Phân bổ, điều chỉnh hạn ngạch sản xuất và nhập khẩu (Điều 2 sửa khoản 2, 3, 4 Điều 26):**\n   - Trong thời hạn **22 ngày làm việc**, Bộ NN&MT xem xét quyết định phân bổ hạn ngạch (Mẫu `03A` Phụ lục VI); thời gian lấy ý kiến Bộ Công Thương tối đa **07 ngày làm việc** (quá hạn không có văn bản trả lời được xác định là thống nhất).\n   - Tổ chức đề nghị điều chỉnh, bổ sung hạn ngạch gửi hồ sơ theo Mẫu `04` Phụ lục VI trước ngày **10 tháng 7 hằng năm**, thời hạn giải quyết `22` ngày làm việc; cơ quan chuyên ngành thông báo kết quả trong **02 ngày làm việc** theo Mẫu `05A`, `05B`.\n3. **Thay thế biểu mẫu (Điều 3):** Thay thế Mẫu số `01` (Đơn đăng ký), Mẫu số `02` (Báo cáo sử dụng hằng năm) và Mẫu số `04` (Đơn đề nghị điều chỉnh, bổ sung hạn ngạch) tại Phụ lục VI, giữ ngưỡng thiết bị `≥ 26,5 kW` (`90.000 BTU/h`) và `≥ 40 kW`.",
+   "tags": [
+    "nghi-dinh",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "han-ngach",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "83-2026-nd-cp#4",
+   "slug": "83-2026-nd-cp",
+   "duong_dan": "wiki/sources/83-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 83/2026/NĐ-CP — Cắt giảm, đơn giản hóa thủ tục đăng ký và phân bổ hạn ngạch chất ODS/HFC",
+   "muc": "Nguồn & đối chiếu",
+   "noi_dung": "- Toàn văn PDF scan 19 trang (`83-ndcp.signed.pdf`) + bản OCR (`raw/ocr/83-2026-nd-cp.ocr.txt`).\n- `vanban.chinhphu.vn` (`docid=217277`) và `phapluat.gov.vn/legal-documents/187576`.\n- Liên kết nội dung: [[sources/72-2020-qh14]], [[sources/06-2022-nd-cp]], [[sources/119-2025-nd-cp]], [[concepts/ktcl-bnnmt-2026]].",
+   "tags": [
+    "nghi-dinh",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "han-ngach",
+    "bnnmt",
+    "con-hieu-luc"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],

@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-08).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 808,
+ "tong": 814,
  "trang": [
   {
    "slug": "dong-bo-quan-diem-phan-loai",
@@ -9100,6 +9100,49 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "05-2020-tt-bct",
+   "duong_dan": "wiki/sources/05-2020-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 05/2020/TT-BCT — Sửa đổi, bổ sung Thông tư liên tịch 47/2011/TTLT-BCT-BTNMT về XNK chất HCFC, HFC (HET_HIEU_LUC)",
+   "created": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 4,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "05/2020/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-05-01",
+     "het_hieu_luc_tu": "2024-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=199982"
+    },
+    {
+     "so_hieu": "47/2011/TTLT-BCT-BTNMT",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2012-02-15",
+     "het_hieu_luc_tu": "2022-02-20",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "05-2022-tt-bct",
    "duong_dan": "wiki/sources/05-2022-tt-bct.md",
    "loai_trang": "sources",
@@ -9655,7 +9698,7 @@
    "loai_trang": "sources",
    "tieu_de": "Nghị định 06/2022/NĐ-CP — Quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn",
    "created": "2026-12-06",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "tags": [
     "nghi-dinh",
     "o-don",
@@ -9664,20 +9707,84 @@
     "han-ngach",
     "mot-cua-quoc-gia",
     "bnnmt",
-    "con-hieu-luc"
+    "het-hieu-luc-mot-phan"
    ],
    "confidence": "high",
    "so_chunks": 5,
    "van_ban_lien_quan": [
     {
      "so_hieu": "06/2022/NĐ-CP",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2022-01-07",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    },
+    {
+     "so_hieu": "72/2020/QH14",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=202613"
+    },
+    {
+     "so_hieu": "119/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-08-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=213875"
+    },
+    {
+     "so_hieu": "83/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-03-23",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217277"
+    },
+    {
+     "so_hieu": "112/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-19",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217414"
+    },
+    {
+     "so_hieu": "396/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-12",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220100"
+    },
+    {
+     "so_hieu": "05/2020/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-05-01",
+     "het_hieu_luc_tu": "2024-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=199982"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -14577,6 +14684,50 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "112-2026-nd-cp",
+   "duong_dan": "wiki/sources/112-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 112/2026/NĐ-CP — Trao đổi quốc tế kết quả giảm nhẹ phát thải KNK và tín chỉ các-bon",
+   "created": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": [
+    "nghi-dinh",
+    "khi-nha-kinh",
+    "tin-chi-cac-bon",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 4,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "112/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-19",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217414"
+    },
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "1121-qd-bnn-khcn-2008",
    "duong_dan": "wiki/sources/1121-qd-bnn-khcn-2008.md",
    "loai_trang": "sources",
@@ -16090,6 +16241,53 @@
      ],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-157-2017-nd-cp-25474/20558.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "119-2025-nd-cp",
+   "duong_dan": "wiki/sources/119-2025-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 119/2025/NĐ-CP — Sửa đổi, bổ sung Nghị định 06/2022/NĐ-CP về giảm nhẹ phát thải KNK và bảo vệ tầng ô-dôn",
+   "created": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": [
+    "nghi-dinh",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "han-ngach",
+    "mot-cua-quoc-gia",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 4,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "119/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-08-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=213875"
+    },
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -22221,7 +22419,7 @@
    "loai_trang": "sources",
    "tieu_de": "Luật số 146/2025/QH15 sửa đổi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường",
    "created": "2026-11-22",
-   "updated": "2026-11-22",
+   "updated": "2026-12-07",
    "tags": [
     "kiem-dich",
     "nong-nghiep-moi-truong",
@@ -40937,6 +41135,50 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "396-2026-nd-cp",
+   "duong_dan": "wiki/sources/396-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 396/2026/NĐ-CP — Phân cấp thủ tục thị trường các-bon trong nước của NĐ 06/2022/NĐ-CP (hiệu lực 12/12/2026)",
+   "created": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": [
+    "nghi-dinh",
+    "khi-nha-kinh",
+    "tin-chi-cac-bon",
+    "bnnmt",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 4,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "396/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-12",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220100"
+    },
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "3982-tchq-gsql",
    "duong_dan": "wiki/sources/3982-tchq-gsql.md",
    "loai_trang": "sources",
@@ -42000,7 +42242,9 @@
      "het_hieu_luc_tu": "2022-02-20",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
     },
     {
@@ -44895,7 +45139,9 @@
      "het_hieu_luc_tu": "2022-02-20",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
     },
     {
@@ -48439,6 +48685,91 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "72-2020-qh14",
+   "duong_dan": "wiki/sources/72-2020-qh14.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật Bảo vệ môi trường 72/2020/QH14 — Khung pháp lý BVMT, phế liệu, khí nhà kính và bảo vệ tầng ô-dôn",
+   "created": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": [
+    "luat",
+    "bnnmt",
+    "o-don",
+    "khi-nha-kinh",
+    "phe-lieu",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "so_chunks": 5,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "72/2020/QH14",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=202613"
+    },
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    },
+    {
+     "so_hieu": "119/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-08-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=213875"
+    },
+    {
+     "so_hieu": "83/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-03-23",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217277"
+    },
+    {
+     "so_hieu": "112/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-19",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217414"
+    },
+    {
+     "so_hieu": "396/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-12",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220100"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "72-2022-tt-btc",
    "duong_dan": "wiki/sources/72-2022-tt-btc.md",
    "loai_trang": "sources",
@@ -50728,6 +51059,52 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=204393"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "83-2026-nd-cp",
+   "duong_dan": "wiki/sources/83-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 83/2026/NĐ-CP — Cắt giảm, đơn giản hóa thủ tục đăng ký và phân bổ hạn ngạch chất ODS/HFC",
+   "created": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": [
+    "nghi-dinh",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "han-ngach",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 4,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "83/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-03-23",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217277"
+    },
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
     }
    ],
    "canh_bao_hieu_luc": false
