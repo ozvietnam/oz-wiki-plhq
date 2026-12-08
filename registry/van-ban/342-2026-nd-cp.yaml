@@ -17,6 +17,11 @@ quan_he:
     - so_hieu: 09/2018/NĐ-CP
       tu_ngay: '2026-10-18'
       can_cu: Điều 45 khoản 2 NĐ 342/2026/NĐ-CP
+  bai_bo:
+    - so_hieu: 146/2025/NĐ-CP
+      pham_vi: Điều 36
+      tu_ngay: '2026-10-18'
+      can_cu: Điều 45 khoản 2 NĐ 342/2026/NĐ-CP
 nguon:
   - url: https://vanban.chinhphu.vn/?pageid=27160&docid=219372
     truy_cap: '2026-11-12'
@@ -104,7 +109,7 @@ xac_minh:
       noi_dung: '1. Nghị định này có hiệu lực thi hành từ ngày 18 tháng 10 năm 2026. 2. Nghị định này thay thế Nghị định số 09/2018/NĐ-CP ngày 15 tháng 01 năm 2018 của Chính phủ quy định chi tiết Luật Thương mại và Luật Quản lý ngoại thương về hoạt động mua bán hàng hóa và các hoạt động liên quan trực tiếp đến mua bán hàng hóa của nhà đầu tư nước ngoài, tổ chức kinh tế có vốn đầu tư nước ngoài tại Việt Nam; bãi bỏ Điều 36 Nghị định 146/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của Chính phủ quy định về phân quyền, phân cấp trong lĩnh vực công nghiệp và thương mại. 3. Trường hợp các văn bản quy phạm pháp luật được viện dẫn tại Nghị định này được sửa đổi, bổ sung, thay thế thì áp dụng theo quy định của văn bản quy phạm pháp luật được sửa đổi, bổ sung, thay thế đó. 4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm hướng dẫn và thi hành Nghị định này.'
       trang_pdf: 40
       sha256_pdf: 22f16f75c82b06e47a8f9d1af0b42e04b38a19e307e4aec7ff7d0fb6347fe30b
-ghi_chu: 'Trinh sát đêm 9/11, nạp toàn văn và đối chiếu hiệu lực ngày 12/11. Quy định quyền xuất khẩu, quyền nhập khẩu, quyền phân phối của nhà đầu tư nước ngoài và tổ chức kinh tế có vốn đầu tư nước ngoài (hướng dẫn Điều 22 Luật Thương mại 36/2005/QH11 và Điều 5 Luật Quản lý ngoại thương 05/2017/QH14). Điều 45 khoản 2 còn bãi bỏ Điều 36 Nghị định 146/2025/NĐ-CP — chưa ghi vào quan_he vì NĐ 146/2025/NĐ-CP chưa có trong sổ.'
+ghi_chu: 'Trinh sát đêm 9/11, nạp toàn văn và đối chiếu hiệu lực ngày 12/11. Quy định quyền xuất khẩu, quyền nhập khẩu, quyền phân phối của nhà đầu tư nước ngoài và tổ chức kinh tế có vốn đầu tư nước ngoài (hướng dẫn Điều 22 Luật Thương mại 36/2005/QH11 và Điều 5 Luật Quản lý ngoại thương 05/2017/QH14). Điều 45 khoản 2 bãi bỏ Điều 36 Nghị định 146/2025/NĐ-CP đã ghi vào quan_he.bai_bo.'
 toan_van:
   - raw/download/congbaocdn.chinhphu.vn/342-2026-nd-cp.pdf
   - raw/download/datafiles.chinhphu.vn/342-2026-nd-cp.pdf
