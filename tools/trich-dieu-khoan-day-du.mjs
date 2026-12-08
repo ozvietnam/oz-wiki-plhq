@@ -91,12 +91,13 @@ export function trichKhoanSuaDoiTuKhoi(block, docData, maxLen = MAC_DINH_MAX_LEN
   if (subBlocks.length < 2) return [];
 
   const verified = [];
+  const noPage = kind === 'docx' || kind === 'doc';
   for (const sb of subBlocks) {
     const firstSeg = sb.segments[0];
     if (!firstSeg) continue;
     const p0 = firstSeg.pageNum;
-    const checkPage = kind === 'docx' ? null : p0;
-    const inWindow = kind === 'docx'
+    const checkPage = noPage ? null : p0;
+    const inWindow = noPage
       ? sb.segments
       : sb.segments.filter((s) => s.pageNum >= p0 && s.pageNum <= p0 + 1);
     const candTexts = [];
@@ -116,7 +117,7 @@ export function trichKhoanSuaDoiTuKhoi(block, docData, maxLen = MAC_DINH_MAX_LEN
           dieu: sb.dieu,
           khoan: sb.khoan,
           noi_dung: excerpt,
-          ...(kind === 'docx' ? {} : { trang_pdf: p0 }),
+          ...(noPage ? {} : { trang_pdf: p0 }),
         };
         break;
       }
@@ -143,12 +144,13 @@ export function duDieuKienTrichDayDu(doc) {
  */
 export function trichKhoiDayDu(block, docData, maxLen = MAC_DINH_MAX_LEN) {
   const { pages, kind } = docData;
+  const noPage = kind === 'docx' || kind === 'doc';
   const firstSeg = block.segments[0];
   if (!firstSeg) return null;
 
   const p0 = firstSeg.pageNum;
-  const checkPage = kind === 'docx' ? null : p0;
-  const inWindow = kind === 'docx'
+  const checkPage = noPage ? null : p0;
+  const inWindow = noPage
     ? block.segments
     : block.segments.filter((s) => s.pageNum >= p0 && s.pageNum <= p0 + 1);
 
@@ -167,7 +169,7 @@ export function trichKhoiDayDu(block, docData, maxLen = MAC_DINH_MAX_LEN) {
       return {
         dieu: block.dieu,
         noi_dung: excerpt,
-        ...(kind === 'docx' ? {} : { trang_pdf: p0 }),
+        ...(noPage ? {} : { trang_pdf: p0 }),
       };
     }
   }
@@ -202,6 +204,9 @@ export function trichDieuKhoanDayDuChoVanBan(
     docPdf = null,
     coUnzip = null,
     docDocx = null,
+    coTextutil = null,
+    coAntiword = null,
+    docDoc = null,
   } = {},
 ) {
   const base = { slug: doc._slug, so_hieu: doc.so_hieu || null, file: doc._file };
@@ -231,7 +236,7 @@ export function trichDieuKhoanDayDuChoVanBan(
     : typeof coUnzip === 'boolean'
       ? coUnzip
       : phatHienCongCu('unzip', ['-v']);
-  const readOpts = { coPdftotext: pdfToolReady, docPdf, coUnzip: unzipReady, docDocx };
+  const readOpts = { coPdftotext: pdfToolReady, docPdf, coUnzip: unzipReady, docDocx, coTextutil, coAntiword, docDoc };
   const pdfFiles = candidates.filter((f) => f.ext === '.pdf');
 
   const docFailures = [];
@@ -307,6 +312,9 @@ export function chayTrichDieuKhoanDayDu({
   docPdf = null,
   coUnzip = null,
   docDocx = null,
+  coTextutil = null,
+  coAntiword = null,
+  docDoc = null,
 } = {}) {
   const so = napSo(root);
   const bySlug = new Map(so.vanBan.map((d) => [d._slug, d]));
@@ -347,6 +355,9 @@ export function chayTrichDieuKhoanDayDu({
         docPdf,
         coUnzip: unzipReady,
         docDocx,
+        coTextutil,
+        coAntiword,
+        docDoc,
       }),
     );
   }

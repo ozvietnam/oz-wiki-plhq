@@ -23,7 +23,7 @@ const MAX_BUFFER = 64 * 1024 * 1024;
 
 const RE_CONG_BAO_HEADER_DAU = /^(?:[ \t]*\r?\n)*(?:[ \t]*\d{1,4}[ \t]*(?:\r?\n)+)?[ \t]*CÔNG BÁO\/Số[^\r\n]*(?:(?:\r?\n)+[ \t]*\d{1,4}[ \t]*(?=\r?\n|$))?/i;
 const RE_CONG_BAO_HEADER_LINE = /^(?:[ \t]*\d{1,4}[ \t]*(?:\r?\n)+)?[ \t]*CÔNG BÁO\/Số[^\r\n]*(?:(?:\r?\n)+[ \t]*\d{1,4}[ \t]*(?=\r?\n|$))?/gim;
-const RE_DIEU_LINE = /^\s*Điều\s+(\d+)([a-zđ])?\s*[.:–-](?=\s|$|\p{L})/iu;
+const RE_DIEU_LINE = /^\s*[ĐÐ]iều\s+(\d+)([a-zđ])?(?:\s*[.:–-](?=\s|$|\p{L})|\s*$)/iu;
 const RE_MUC_LUC_DOTS = /(?:\.{3,}|…+|(?:\.\s+){3,})\s*\d+\s*$/;
 const RE_CUOI_VAN_BAN = /^\s*(?:N[oơ]i nhận\s*:|TM\.\s*(?:CH[IÍ]NH PH[UỦ]|ỦY BAN|QUỐC HỘI)(?![\p{L}\p{N}_])|KT\.\s*(?:THỦ TƯỚNG|BỘ TRƯỞNG|CHỦ TỊCH)(?![\p{L}\p{N}_])|TL\.\s*BỘ TRƯỞNG(?![\p{L}\p{N}_])|PHỤ LỤC(?:\s+[IVXLCD\d]+)?\s*$)/iu;
 const RE_THAM_CHIEU_NOI_TIEP = /\b(?:tại|theo|của|trong|với|và|hoặc|các|như|khoản\s+\d+|điểm\s+[a-zđ])\s*$/iu;
@@ -111,6 +111,7 @@ export function uuTienNguonDoc(fileInfo) {
   if (fileInfo.ext === '.md' && !fileInfo.isWiki) return 2;
   if (fileInfo.ext === '.pdf') return 3;
   if (fileInfo.ext === '.docx') return 4;
+  if (fileInfo.ext === '.doc') return 5;
   return 9;
 }
 
@@ -128,10 +129,20 @@ function laPdfBanScan(out, pages) {
   return false;
 }
 
-export function docMotTep(fileInfo, { coPdftotext, docPdf, coUnzip, docDocx }) {
+function tachDongAoChoVanBanMotDong(raw) {
+  return String(raw ?? '')
+    .replace(/([.;!?:"”»)]|\p{Lu}{2,})\s+(Chương\s+[IVXLCDM]+\b)/gu, '$1\n$2')
+    .replace(/([.;!?:"”»)]|\.\s*\d{1,3}|\p{Lu}{2,})\s+([ĐÐ]iều\s+\d+[a-zđ]?(?:\s*[.:–-]|\b))/gu, '$1\n$2');
+}
+
+export function docMotTep(fileInfo, { coPdftotext, docPdf, coUnzip, docDocx, coTextutil = null, coAntiword = null, docDoc = null } = {}) {
   if (fileInfo.ext === '.txt' || fileInfo.ext === '.md') {
-    const raw = readFileSync(fileInfo.abs, 'utf8');
-    const pages = tachTrang(raw);
+    let raw = readFileSync(fileInfo.abs, 'utf8');
+    let pages = tachTrang(raw);
+    if (!fileInfo.isOcrTxt && pages.length === 1 && raw.length > 2000 && raw.split(/\r?\n/).length < 15) {
+      raw = tachDongAoChoVanBanMotDong(raw);
+      pages = tachTrang(raw);
+    }
     return { ok: true, kind: fileInfo.isOcrTxt ? 'ocr_txt' : 'text', fileInfo, raw, pages };
   }
   if (fileInfo.ext === '.pdf') {
@@ -198,6 +209,44 @@ except Exception as e:
     }
     const text = trichDoanTuDocxXml(xmlContent);
     return { ok: true, kind: 'docx', fileInfo, raw: text, pages: [text] };
+  }
+  if (fileInfo.ext === '.doc') {
+    let rawDoc = '';
+    let success = false;
+    if (typeof docDoc === 'function') {
+      rawDoc = String(docDoc(fileInfo.abs) ?? '');
+      success = true;
+    } else {
+      const textutilReady = typeof coTextutil === 'boolean' ? coTextutil : phatHienCongCu('textutil', ['-help']);
+      if (textutilReady) {
+        const r = spawnSync('textutil', ['-convert', 'txt', '-stdout', fileInfo.abs], {
+          encoding: 'utf8',
+          maxBuffer: MAX_BUFFER,
+        });
+        if (!r.error && r.status === 0 && (r.stdout || '').trim().length >= MIN_KHOI_KY_TU) {
+          rawDoc = r.stdout || '';
+          success = true;
+        }
+      }
+      if (!success) {
+        const antiwordReady = typeof coAntiword === 'boolean' ? coAntiword : phatHienCongCu('antiword', ['-h']);
+        if (antiwordReady) {
+          const r = spawnSync('antiword', [fileInfo.abs], {
+            encoding: 'utf8',
+            maxBuffer: MAX_BUFFER,
+          });
+          if (!r.error && r.status === 0 && (r.stdout || '').trim().length >= MIN_KHOI_KY_TU) {
+            rawDoc = r.stdout || '';
+            success = true;
+          }
+        }
+      }
+    }
+    if (!success) {
+      return { ok: false, code: 'THIEU_CONG_CU_DOC', err: `thiếu textutil/antiword để đọc ${fileInfo.rel}` };
+    }
+    const text = rawDoc.replace(/[\u2028\u2029]/g, '\n').replace(/\u00a0/g, ' ');
+    return { ok: true, kind: 'doc', fileInfo, raw: text, pages: [text] };
   }
   return { ok: false, code: 'DINH_DANG_CHUA_HO_TRO', err: `định dạng ${fileInfo.ext || fileInfo.rel} chưa hỗ trợ` };
 }
@@ -336,9 +385,12 @@ export function phanTichCacKhoiDieu(pages) {
         const isWrappedCitation = RE_THAM_CHIEU_NOI_TIEP.test(prevNonEmptyLine);
         const currentActiveDieu = Math.max(maxDieuSeen, cur && !cur.skip ? cur.dieu : 0);
         const hasRecentMoTrichDan = recentNonEmptyLines.some((l) => RE_MO_TRICH_DAN.test(l));
-        const isQuotedBlock = RE_MO_TRICH_DAN.test(prevNonEmptyLine)
+        const isFirstMainDieuAfterPreamble = currentActiveDieu === 0 && dieuNum === 1 && quoteDepth === 0 && !/^[“"«]/u.test(trimmed);
+        const isQuotedBlock = !isFirstMainDieuAfterPreamble && (
+          RE_MO_TRICH_DAN.test(prevNonEmptyLine)
           || hasRecentMoTrichDan
-          || (quoteDepth > 0 && dieuNum !== currentActiveDieu + 1);
+          || (quoteDepth > 0 && dieuNum !== currentActiveDieu + 1)
+        );
         const isBackwardDieu = currentActiveDieu > 0 && (suffix ? dieuNum < currentActiveDieu : dieuNum <= currentActiveDieu);
         const isLargeForwardJump = currentActiveDieu > 0 && dieuNum > currentActiveDieu + 3;
 
@@ -359,6 +411,7 @@ export function phanTichCacKhoiDieu(pages) {
             segments: [{ pageNum, lines: [trimmed] }],
           };
           capNhatQuote(trimmed);
+          recentNonEmptyLines.length = 0;
           pushRecentLine(trimmed);
           continue;
         }
@@ -412,27 +465,28 @@ export function kiemKhopCuaSoTrang(pages, trangPdf, normNoiDung) {
 
 export function trichDoanTuKhoi(block, docData) {
   const { pages, kind } = docData;
+  const noPage = kind === 'docx' || kind === 'doc';
   const candidates = [];
   for (const seg of block.segments) {
     const excerpt = catDoanNguyenVan(seg.text);
     if (!excerpt) continue;
     const norm = chuanHoaKhopNguyenVan(excerpt);
     if (!norm) continue;
-    const pageOk = kind === 'docx'
+    const pageOk = noPage
       ? kiemKhopCuaSoTrang(pages, null, norm)
       : kiemKhopCuaSoTrang(pages, seg.pageNum, norm);
     if (!pageOk) continue;
     candidates.push({
       dieu: block.dieu,
       noi_dung: excerpt,
-      ...(kind === 'docx' ? {} : { trang_pdf: seg.pageNum }),
+      ...(noPage ? {} : { trang_pdf: seg.pageNum }),
       _len: excerpt.length,
     });
   }
   if (candidates.length === 0) return null;
 
   const first = candidates[0];
-  const preferred = (first._len >= 70 && /^\s*Điều\s+\d+/iu.test(first.noi_dung) && /[.;!?]\s*$/.test(first.noi_dung))
+  const preferred = (first._len >= 70 && /^\s*[ĐÐ]iều\s+\d+/iu.test(first.noi_dung) && /[.;!?]\s*$/.test(first.noi_dung))
     ? first
     : candidates.find((c) => c._len >= MIN_DOAN_KY_TU);
   if (preferred) {
@@ -515,7 +569,7 @@ export function chonLocDieuKhoan(items, maxClauses = MAC_DINH_MAX_CLAUSES) {
 }
 
 export function ganShaPdfNeuKhop(items, docData, pdfFiles, pdfReadOpts) {
-  if (docData.kind === 'docx') return items;
+  if (docData.kind === 'docx' || docData.kind === 'doc') return items;
   if (docData.kind === 'pdf') {
     return items.map((it) => ({ ...it, sha256_pdf: docData.sha256 }));
   }
@@ -571,6 +625,9 @@ export function trichDieuKhoanChoVanBan(
     docPdf = null,
     coUnzip = null,
     docDocx = null,
+    coTextutil = null,
+    coAntiword = null,
+    docDoc = null,
   } = {},
 ) {
   const base = { slug: doc._slug, so_hieu: doc.so_hieu || null, file: doc._file };
@@ -593,7 +650,7 @@ export function trichDieuKhoanChoVanBan(
 
   const pdfToolReady = typeof coPdftotext === 'boolean' ? coPdftotext : phatHienCongCu('pdftotext', ['-v']);
   const unzipReady = typeof coUnzip === 'boolean' ? coUnzip : phatHienCongCu('unzip', ['-v']);
-  const readOpts = { coPdftotext: pdfToolReady, docPdf, coUnzip: unzipReady, docDocx };
+  const readOpts = { coPdftotext: pdfToolReady, docPdf, coUnzip: unzipReady, docDocx, coTextutil, coAntiword, docDoc };
 
   const pdfFiles = candidates.filter((f) => f.ext === '.pdf');
   const docFailures = [];
@@ -679,6 +736,9 @@ export function chayTrichDieuKhoan({
   docPdf = null,
   coUnzip = null,
   docDocx = null,
+  coTextutil = null,
+  coAntiword = null,
+  docDoc = null,
 } = {}) {
   const so = napSo(root);
   const bySlug = new Map(so.vanBan.map((d) => [d._slug, d]));
@@ -715,6 +775,9 @@ export function chayTrichDieuKhoan({
         docPdf,
         coUnzip: unzipReady,
         docDocx,
+        coTextutil,
+        coAntiword,
+        docDoc,
       }),
     );
   }

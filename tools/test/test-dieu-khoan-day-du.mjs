@@ -300,7 +300,76 @@ try {
     assert.equal(ver.loi.length, 0, JSON.stringify(ver.loi));
   });
 
-  console.log(`\n${passed}/5 test điều khoản đầy đủ đạt.`);
+  // 6. Tách dòng ảo cho tệp .md một dòng dài (>2000 ký tự) & trích .doc với mock docDoc (0 lỗi kiemTraDieuKhoan)
+  await test('chayTrichDieuKhoanDayDu tách được tệp .md một dòng dài và tệp .doc, đạt 0 lỗi kiểm chứng', () => {
+    const tmp = makeTmp();
+    mkdirSync(join(tmp, 'raw'), { recursive: true });
+    const longMd = [
+      'QUỐC HỘI ban hành Luật mẫu hợp nhất.',
+      'Chương I NHỮNG QUY ÐỊNH CHUNG',
+      `Ðiều 1. Phạm vi điều chỉnh của văn bản quy phạm pháp luật hợp nhất về thủ tục kiểm tra chuyên ngành và tuân thủ doanh nghiệp trên toàn lãnh thổ Việt Nam (${'a '.repeat(450)}).`,
+      `Điều 2. Đối tượng áp dụng bao gồm mọi tổ chức, doanh nghiệp xuất khẩu, nhập khẩu, đại lý làm thủ tục hải quan theo quy định hiện hành tại Điều 1 và Điều 3 của Luật này (${'b '.repeat(450)}).`,
+      `Điều 3. Xử lý vi phạm hành chính và thu hồi giấy phép nếu doanh nghiệp khai sai hàng hóa (${'c '.repeat(350)}).`,
+    ].join(' ');
+    writeFileSync(join(tmp, 'raw', 'hop-nhat-1-dong.md'), longMd, 'utf8');
+
+    const docPath = join(tmp, 'raw', 'luat-nhi-phan.doc');
+    writeFileSync(docPath, Buffer.from([0xd0, 0xcf, 0x11, 0xe0, 1, 2, 3, 4]));
+
+    writeMinimalRegistry(tmp, [
+      {
+        slug: 'hop-nhat-1-dong',
+        data: {
+          so_hieu: '77/VBHN-VPQH',
+          loai: 'VAN_BAN_HOP_NHAT',
+          ten: 'Luật hợp nhất một dòng',
+          co_quan: 'VPQH',
+          ngay_ban_hanh: '2026-03-01',
+          tinh_trang: 'CON_HIEU_LUC',
+          nguon: [{ url: 'https://vbpl.vn/hn', truy_cap: '2026-03-02' }],
+          toan_van: 'raw/hop-nhat-1-dong.md',
+          xac_minh: { muc: 'NGUON_A', hieu_luc_da_doi_chieu: true, ngay: '2026-03-02' },
+        },
+      },
+      {
+        slug: 'luat-nhi-phan',
+        data: {
+          so_hieu: '88/2010/QH12',
+          loai: 'LUAT',
+          ten: 'Luật định dạng doc',
+          co_quan: 'QH',
+          ngay_ban_hanh: '2010-06-15',
+          tinh_trang: 'CON_HIEU_LUC',
+          nguon: [{ url: 'https://vbpl.vn/doc', truy_cap: '2026-03-02' }],
+          toan_van: 'raw/luat-nhi-phan.doc',
+          xac_minh: { muc: 'NGUON_A', hieu_luc_da_doi_chieu: true, ngay: '2026-03-02' },
+        },
+      },
+    ]);
+
+    const res = chayTrichDieuKhoanDayDu({
+      root: tmp,
+      slugs: ['hop-nhat-1-dong', 'luat-nhi-phan'],
+      write: true,
+      coPdftotext: false,
+      docDoc: () => [
+        'Điều 1. Quy định chung đối với tổ chức, cá nhân sản xuất và nhập khẩu hàng hóa phải đạt quy chuẩn kỹ thuật quốc gia.',
+        'Điều 2. Trách nhiệm của doanh nghiệp trong việc lưu giữ hồ sơ kiểm tra chất lượng và chịu kiểm tra của cơ quan nhà nước.',
+      ].join('\n'),
+    });
+    assert.equal(res.da_trich, 2, JSON.stringify(res));
+    assert.equal(res.tong_dieu_khoan, 5);
+    const mdOut = readFileSync(join(tmp, 'data', 'dieu-khoan-day-du', 'hop-nhat-1-dong.dieu.jsonl'), 'utf8');
+    assert.ok(mdOut.includes('"dieu":1') && mdOut.includes('"dieu":2') && mdOut.includes('"dieu":3'));
+    const docOut = readFileSync(join(tmp, 'data', 'dieu-khoan-day-du', 'luat-nhi-phan.dieu.jsonl'), 'utf8');
+    assert.ok(!docOut.includes('"trang_pdf"') && docOut.includes('"sha256_pdf"'));
+
+    const soTmp = napSo(tmp);
+    const ver = kiemTraDieuKhoan(soTmp, { root: tmp, coPdftotext: false });
+    assert.equal(ver.loi.length, 0, JSON.stringify(ver.loi));
+  });
+
+  console.log(`\n${passed}/6 test điều khoản đầy đủ đạt.`);
 } finally {
   for (const d of tmpDirs) {
     rmSync(d, { recursive: true, force: true });

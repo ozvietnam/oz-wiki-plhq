@@ -475,4 +475,42 @@ test('CLI --help trả mã 0 và hiển thị cú pháp đầy đủ', () => {
   assert.ok(cli.stderr.includes('--all-ready') && cli.stderr.includes('--max-clauses'));
 });
 
+// 11. Hỗ trợ dòng mở đầu chỉ có `Điều 1`, ký tự `Ð` (U+00D0), lời mở đầu `... như sau:` và tệp `.doc` (mock docDoc)
+test('phanTichCacKhoiDieu & .doc hỗ trợ Ðiều, lời mở đầu như sau: và trích không cần trang_pdf', () => {
+  const tmp = makeTmp();
+  try {
+    const blocks = phanTichCacKhoiDieu([
+      [
+        'Bộ trưởng ban hành Thông tư như sau:',
+        'Điều 1. Sửa đổi quy định về thủ tục khai báo hải quan điện tử đối với hàng hóa xuất khẩu.',
+        'Điều 2',
+        'Sửa đổi khoản 3 Điều 5 về kiểm tra thực tế hàng hóa tại cửa khẩu quốc tế.',
+      ].join('\n'),
+    ]);
+    assert.deepEqual(blocks.map((b) => b.dieu), [1, 2]);
+
+    const docPath = join(tmp, 'raw', 'luat-doc.doc');
+    mkdirSync(join(tmp, 'raw'), { recursive: true });
+    writeFileSync(docPath, Buffer.from([0xd0, 0xcf, 0x11, 0xe0, 0, 1, 2, 3]));
+    writeDocYaml(tmp, 'luat-doc', {
+      so_hieu: '99/2010/QH12',
+      loai: 'LUAT',
+      tinh_trang: 'CON_HIEU_LUC',
+      toan_van: 'raw/luat-doc.doc',
+    });
+    const res = chayTrichDieuKhoan({
+      root: tmp,
+      slugs: ['luat-doc'],
+      docDoc: () => 'Ðiều 1. Phạm vi điều chỉnh của Luật đối với tổ chức, cá nhân sản xuất kinh doanh hàng hóa.\u2028Điều 2. Đối tượng áp dụng tại Việt Nam cho doanh nghiệp xuất nhập khẩu.',
+    });
+    assert.equal(res.da_trich, 1);
+    const kq = res.ket_qua[0];
+    assert.equal(kq.loai_nguon, 'doc');
+    assert.equal(kq.dieu_khoan.length, 2);
+    assert.equal(kq.dieu_khoan[0].trang_pdf, undefined);
+  } finally {
+    rmSync(tmp, { recursive: true, force: true });
+  }
+});
+
 console.log(`\nHoàn tất: ${passed}/${total} bài kiểm thử tools/trich-dieu-khoan.mjs PASS.`);
