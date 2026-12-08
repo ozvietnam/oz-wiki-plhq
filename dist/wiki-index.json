@@ -1,11 +1,11 @@
 {
- "phien_ban": "2026-12-07",
+ "phien_ban": "2026-12-08",
  "luoc_do_phien_ban": "1.7.0",
  "lop_du_lieu": "BO_TRO",
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
- "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-07).",
+ "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-08).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 796,
+ "tong": 799,
  "trang": [
   {
    "slug": "dong-bo-quan-diem-phan-loai",
@@ -975,7 +975,9 @@
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "105/2025/NĐ-CP"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-34-2024-nd-cp-41626.htm"
     },
     {
@@ -3526,7 +3528,9 @@
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "105/2025/NĐ-CP"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-34-2024-nd-cp-41626.htm"
     },
     {
@@ -12770,6 +12774,46 @@
      ],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=189761"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "105-2025-nd-cp",
+   "duong_dan": "wiki/sources/105-2025-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 105/2025/NĐ-CP — Quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ",
+   "created": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": [
+    "nghi-dinh",
+    "pccc",
+    "hang-nguy-hiem",
+    "kiem-tra-giam-sat",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "so_chunks": 4,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "105/2025/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/5/44912/56374-1-2025717-718105-2025-nd-cp.pdf"
+    },
+    {
+     "so_hieu": "55/2024/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=212483"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -23730,7 +23774,7 @@
    "loai_trang": "sources",
    "tieu_de": "NĐ 161/2024/NĐ-CP — Danh mục hàng hóa nguy hiểm và vận chuyển hàng hóa nguy hiểm trên đường bộ (tách từ NĐ 34/2024/NĐ-CP)",
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-07",
    "tags": [
     "nghi-dinh",
     "hang-nguy-hiem",
@@ -23743,12 +23787,14 @@
    "van_ban_lien_quan": [
     {
      "so_hieu": "161/2024/NĐ-CP",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2025-01-01",
      "het_hieu_luc_tu": null,
-     "hieu_luc_da_doi_chieu": false,
+     "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "105/2025/NĐ-CP"
+     ],
      "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/161-nd.signed.pdf"
     },
     {
@@ -23758,7 +23804,9 @@
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "105/2025/NĐ-CP"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-34-2024-nd-cp-41626.htm"
     }
    ],
@@ -31032,7 +31080,7 @@
      "tinh_trang": "CON_HIEU_LUC",
      "hieu_luc_tu": "2025-07-01",
      "het_hieu_luc_tu": null,
-     "hieu_luc_da_doi_chieu": false,
+     "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/69-btc.signed.pdf"
@@ -37331,7 +37379,7 @@
    "loai_trang": "sources",
    "tieu_de": "NĐ 34/2024/NĐ-CP — Danh mục hàng hóa nguy hiểm, vận chuyển hàng hóa nguy hiểm bằng phương tiện giao thông cơ giới đường bộ và phương tiện thủy nội địa",
    "created": "2026-11-21",
-   "updated": "2026-11-21",
+   "updated": "2026-12-07",
    "tags": [
     "nghi-dinh",
     "thu-tuc-hai-quan",
@@ -37349,18 +37397,32 @@
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "105/2025/NĐ-CP"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-34-2024-nd-cp-41626.htm"
     },
     {
      "so_hieu": "161/2024/NĐ-CP",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2025-01-01",
      "het_hieu_luc_tu": null,
-     "hieu_luc_da_doi_chieu": false,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "105/2025/NĐ-CP"
+     ],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/161-nd.signed.pdf"
+    },
+    {
+     "so_hieu": "105/2025/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
-     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/161-nd.signed.pdf"
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/5/44912/56374-1-2025717-718105-2025-nd-cp.pdf"
     },
     {
      "so_hieu": "33/2024/NĐ-CP",
@@ -37371,6 +37433,48 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-33-2024-nd-cp-41584.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "34-2025-nd-cp",
+   "duong_dan": "wiki/sources/34-2025-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 34/2025/NĐ-CP — Sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực hàng hải",
+   "created": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": [
+    "nghi-dinh",
+    "hang-hai",
+    "mot-cua",
+    "thu-tuc",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 5,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "34/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-04-10",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44517/55594-1-2025579-58034-2025-nd-cp.pdf"
+    },
+    {
+     "so_hieu": "58/2017/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2017-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "34/2025/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=189779"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -45482,19 +45586,21 @@
     "mot-cua",
     "thu-tuc",
     "cang-bien",
-    "con-hieu-luc"
+    "het-hieu-luc-mot-phan"
    ],
    "confidence": "high",
    "so_chunks": 5,
    "van_ban_lien_quan": [
     {
      "so_hieu": "58/2017/NĐ-CP",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2017-07-01",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "34/2025/NĐ-CP"
+     ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=189779"
     },
     {
@@ -45504,8 +45610,30 @@
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "74/2023/NĐ-CP"
+     ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206596"
+    },
+    {
+     "so_hieu": "74/2023/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-11-27",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/10/40194/46609-1-20231061-106274-2023-nd-cp.pdf"
+    },
+    {
+     "so_hieu": "34/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-04-10",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44517/55594-1-2025579-58034-2025-nd-cp.pdf"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -47052,7 +47180,7 @@
    "loai_trang": "sources",
    "tieu_de": "Nghị định 69/2022/NĐ-CP — Sửa đổi, bổ sung một số điều của các Nghị định quy định liên quan đến hoạt động kinh doanh trong lĩnh vực hàng hải",
    "created": "2026-12-06",
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "tags": [
     "nghi-dinh",
     "hang-hai",
@@ -47070,18 +47198,42 @@
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "74/2023/NĐ-CP"
+     ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=206596"
     },
     {
      "so_hieu": "58/2017/NĐ-CP",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2017-07-01",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "34/2025/NĐ-CP"
+     ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=189779"
+    },
+    {
+     "so_hieu": "74/2023/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-11-27",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/10/40194/46609-1-20231061-106274-2023-nd-cp.pdf"
+    },
+    {
+     "so_hieu": "34/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-04-10",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44517/55594-1-2025579-58034-2025-nd-cp.pdf"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -47176,7 +47328,7 @@
    "loai_trang": "sources",
    "tieu_de": "TT 69/2025/TT-BTC — Hướng dẫn Luật Thuế GTGT 48-2024-qh15 và NĐ 181/2025/NĐ-CP (hiệu lực từ 01/07/2025)",
    "created": "2026-12-05",
-   "updated": "2026-12-05",
+   "updated": "2026-12-07",
    "tags": [
     "thong-tu",
     "btc",
@@ -47193,7 +47345,7 @@
      "tinh_trang": "CON_HIEU_LUC",
      "hieu_luc_tu": "2025-07-01",
      "het_hieu_luc_tu": null,
-     "hieu_luc_da_doi_chieu": false,
+     "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/69-btc.signed.pdf"
@@ -47231,6 +47383,26 @@
       "69/2025/TT-BTC"
      ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=179270"
+    },
+    {
+     "so_hieu": "154/2026/TT-BTC",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220072&classid=1"
+    },
+    {
+     "so_hieu": "80/2019/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2020-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-80-2019-tt-btc-30090.htm"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -48466,6 +48638,36 @@
       "37/2026/NĐ-CP"
      ],
      "nguon_a": "https://vanban.chinhphu.vn/?docid=193720&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "74-2023-nd-cp",
+   "duong_dan": "wiki/sources/74-2023-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 74/2023/NĐ-CP — Sửa đổi, bổ sung một số điều của các Nghị định quy định liên quan đến phân cấp giải quyết thủ tục hành chính trong lĩnh vực hàng hải",
+   "created": "2026-12-07",
+   "updated": "2026-12-07",
+   "tags": [
+    "nghi-dinh",
+    "hang-hai",
+    "mot-cua",
+    "thu-tuc",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 5,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "74/2023/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-11-27",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/10/40194/46609-1-20231061-106274-2023-nd-cp.pdf"
     }
    ],
    "canh_bao_hieu_luc": false
