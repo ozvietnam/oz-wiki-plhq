@@ -1,0 +1,42 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 28/2013/TT-BKHCN
+loai: THONG_TU
+ten: Quy định kiểm tra nhà nước về đo lường
+co_quan: BKHCN
+ngay_ban_hanh: '2013-12-17'
+hieu_luc_tu: '2014-06-01'
+tinh_trang: HET_HIEU_LUC_MOT_PHAN
+nhanh:
+  - kiem-tra-chuyen-nganh/bkhcn
+  - kiem-tra-chuyen-nganh/khung-chat-luong
+nguon:
+  - url: https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2013-tt-bkhcn-8215.htm
+    truy_cap: '2026-12-07'
+  - url: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-09-vbhn-bkhcn-38091.htm
+    truy_cap: '2026-12-07'
+toan_van: raw/download/g7.cdnchinhphu.vn/28-2013-tt-bkhcn.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF Công báo Số 417 + 418 ngày 06-04-2014 (39 trang, SHA-256 b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359), Thông tư 10/2022/TT-BKHCN (Công báo Số 689 + 690 ngày 20-08-2022) và Văn bản hợp nhất 09/VBHN-BKHCN (Công báo Số 803 + 804 ngày 01-11-2022): Bộ KH&CN ban hành ngày 17-12-2013 (Thứ trưởng Trần Việt Thanh ký), hiệu lực từ ngày 01-06-2014 (Điều 41 khoản 1). Thông tư 10/2022/TT-BKHCN (hiệu lực từ 12-09-2022) đã bãi bỏ toàn bộ Chương II (kiểm tra nhà nước khi nhập khẩu đối với phương tiện đo và lượng hàng đóng gói sẵn), khoản 1 Điều 39 và các Mẫu 1.ĐKKT, Mẫu 2.PTNHSĐK, Mẫu 3.TBKQKT. Tình trạng: hết hiệu lực một phần.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-07'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh 1. Thông tư này quy định kiểm tra nhà nước về đo lường bao gồm: a) Kiểm tra đối với phương tiện đo, phép đo, lượng của hàng đóng gói sẵn khi nhập khẩu, trong sản xuất, trên thị trường hoặc trong sử dụng; b) Kiểm tra hoạt động kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường.'
+      trang_pdf: 1
+      sha256_pdf: b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359
+    - dieu: 40
+      noi_dung: 'Điều 40. Trách nhiệm của tổ chức, cá nhân được kiểm tra 1. Thực hiện yêu cầu của đoàn kiểm tra trong quá trình kiểm tra; chấp hành kết luận kiểm tra của cơ quan, người có thẩm quyền.'
+      trang_pdf: 24
+      sha256_pdf: b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359
+    - dieu: 41
+      noi_dung: 'Điều 41. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 6 năm 2014. 2. Bãi bỏ hiệu lực thi hành của Quyết định số 31/2002/QĐ-BKHCNMT ngày 17 tháng 5 năm 2002 của Bộ trưởng Bộ Khoa học, Công nghệ và Môi trường (nay là Bộ Khoa học và Công nghệ) về việc ban hành “Quy định về đo lường đối với các phép đo trong thương mại bán lẻ”.'
+      trang_pdf: 24
+      sha256_pdf: b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359
+ghi_chu: 'Nạp theo nhu cầu tra cứu (#981). Lưu ý trọng yếu cho XNK: toàn bộ Chương II (kiểm tra nhà nước về đo lường khi nhập khẩu đối với phương tiện đo và lượng hàng đóng gói sẵn) và khoản 1 Điều 39 (trách nhiệm cơ quan Hải quan tại cửa khẩu hướng dẫn đăng ký kiểm tra) đã bị bãi bỏ từ 12/09/2022 theo Thông tư 10/2022/TT-BKHCN (hợp nhất tại 09/VBHN-BKHCN); chỉ còn kiểm tra trong sản xuất, lưu thông trên thị trường và sử dụng (tăng cường kiểm tra tại cửa khẩu chỉ áp dụng theo thông báo xử lý vi phạm cụ thể tại khoản 3 Điều 21 sửa đổi).'
+tu_khoa:
+  - kiem-tra-nha-nuoc-do-luong
+  - hang-dong-goi-san
+  - phuong-tien-do
+  - bkhcn

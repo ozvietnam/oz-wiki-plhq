@@ -155,12 +155,12 @@ async function runAppInVm(siteDir, { initialHash = '' } = {}) {
     elMap.set(id, makeEl(id, tag, parsed, onDynamic));
   }
 
-  const tabBtns = ['hieu-luc', 'wiki', 'dieu-khoan', 'cas', 'chinh-sach-hs'].map((tab) => {
+  const tabBtns = ['hieu-luc', 'wiki', 'dieu-khoan', 'cas', 'chinh-sach-hs', 'so-do-dn'].map((tab) => {
     const existing = elMap.get(`btn-tab-${tab}`) || makeEl(`btn-tab-${tab}`, 'button', { 'data-tab': tab }, onDynamic);
     existing.setAttribute('data-tab', tab);
     return existing;
   });
-  const panels = ['hieu-luc', 'wiki', 'dieu-khoan', 'cas', 'chinh-sach-hs'].map((tab) => {
+  const panels = ['hieu-luc', 'wiki', 'dieu-khoan', 'cas', 'chinh-sach-hs', 'so-do-dn'].map((tab) => {
     return elMap.get(`panel-${tab}`) || makeEl(`panel-${tab}`, 'section', {}, onDynamic);
   });
   const hsSampleBtns = [...html.matchAll(/<button\b([^>]*\bdata-hs-sample="([^"]+)"[^>]*)>/g)].map((m) => {
@@ -1236,6 +1236,113 @@ try {
     && dkFetchedGlobalSearch.includes('data/dieu-khoan.json')
     && dkGlobalSearchHtml.includes('Hồ sơ lưu tại cơ quan hải quan.'),
     JSON.stringify({ dkFetchedSingle, dkFetchedGlobalSearch }));
+
+  // 14. Kiểm Web V2.1: Sơ đồ Quan hệ Trực quan + Thực thể DOANH_NGHIEP + 2 Trụ Túi Tiền & Danh Dự
+  const cliTacDongPath = join(outCli, 'data', 'tac-dong-doanh-nghiep.json');
+  const cliTacDong = JSON.parse(readFileSync(cliTacDongPath, 'utf8'));
+  const td169 = cliTacDong.theo_slug['169-2026-nd-cp'];
+  const td45 = cliTacDong.theo_slug['45-2022-nd-cp'];
+  const cliNoAiPurple = !/#(7c3aed|8b5cf6|6366f1|a855f7)/i.test(readFileSync(join(outCli, 'style.css'), 'utf8'));
+  const cliNoExternalCdn = !/https?:\/\/[^\s"'<>]*(?:cdn|unpkg|jsdelivr|cloudflare|googleapis)/i.test(
+    readFileSync(join(outCli, 'index.html'), 'utf8') + '\n' + readFileSync(join(outCli, 'app.js'), 'utf8')
+  );
+
+  t('Web V2.1 tac-dong-doanh-nghiep.json: đủ 8 chủ thể, 11 cờ 2 trụ, >=200 văn bản, 169/2026 (1x) & 45/2022 (x2), 0 CDN, 0 màu tím AI',
+    cliTacDong.schema_do_thi === 'do-thi-plhq@2'
+    && cliTacDong.chu_the_tuan_thu?.length === 8
+    && cliTacDong.danh_muc_co_tac_dong?.length === 11
+    && Object.keys(cliTacDong.theo_slug || {}).length >= 200
+    && td169?.quy_tac_he_so?.he_so_to_chuc === 1
+    && (td169?.co_tac_dong || []).includes('TT_01_PHAT_TIEN_TO_CHUC')
+    && td45?.quy_tac_he_so?.he_so_to_chuc === 2
+    && cliNoAiPurple
+    && cliNoExternalCdn,
+    JSON.stringify({
+      soVbWeb: Object.keys(cliTacDong.theo_slug || {}).length,
+      td169Rule: td169?.quy_tac_he_so,
+      td45Rule: td45?.quy_tac_he_so,
+      cliNoAiPurple,
+      cliNoExternalCdn,
+    }));
+
+  // Kiểm VM trên dist/ thật cho Tab 1 sơ đồ + bộ lọc chủ thể + Tab 6 (#sodo=169-2026-nd-cp & #sodo=45-2022-nd-cp) + chống XSS
+  await vmReal.clickTab('hieu-luc');
+  const regChuTheEl = vmReal.elMap.get('reg-chu-the');
+  const regOnlyDnEl = vmReal.elMap.get('reg-only-dn');
+  regQEl.value = '169/2026/NĐ-CP';
+  await regQEl.listeners.input[0]({ target: regQEl });
+  regChuTheEl.value = 'DOANH_NGHIEP';
+  await regChuTheEl.listeners.change[0]({ target: regChuTheEl });
+  regOnlyDnEl.checked = true;
+  await regOnlyDnEl.listeners.change[0]({ target: regOnlyDnEl });
+  const reg169Html = vmReal.elMap.get('reg-list').innerHTML;
+
+  await vmReal.triggerHashChange('#sodo=169-2026-nd-cp');
+  const sodo169GraphHtml = vmReal.elMap.get('sodo-graph-stage').innerHTML;
+  const sodo169ImpactHtml = vmReal.elMap.get('sodo-impact-stage').innerHTML;
+
+  await vmReal.triggerHashChange('#sodo=45-2022-nd-cp');
+  const sodo45GraphHtml = vmReal.elMap.get('sodo-graph-stage').innerHTML;
+  const sodo45ImpactHtml = vmReal.elMap.get('sodo-impact-stage').innerHTML;
+
+  await vmReal.triggerHashChange('#sodo=<script>alert(99)</script>');
+  const sodoXssHtml = vmReal.elMap.get('sodo-graph-stage').innerHTML;
+
+  t('VM Web V2.1: Tab 1 lọc chủ thể DOANH_NGHIEP + sơ đồ mini + 2 trụ; Tab 6 #sodo=169-2026 & #sodo=45-2022 + thoát XSS + quy đổi CA_NHAN & ngoại lệ 1x',
+    reg169Html.includes('169/2026/NĐ-CP')
+    && reg169Html.includes('sodo-mini-flow')
+    && reg169Html.includes('dn-impact-strip')
+    && sodo169GraphHtml.includes('169/2026/NĐ-CP')
+    && sodo169GraphHtml.includes('1×')
+    && sodo169ImpactHtml.includes('Trụ Túi Tiền (')
+    && sodo169ImpactHtml.includes('Trụ Danh Dự &amp; Sinh Mạng Pháp Lý')
+    && sodo169ImpactHtml.includes('mức cố định trực tiếp Tổ chức 1×')
+    && sodo169ImpactHtml.includes('data-jump-dk="169-2026-nd-cp:')
+    && sodo45GraphHtml.includes('×2')
+    && sodo45ImpactHtml.includes('data-jump-dk="45-2022-nd-cp:')
+    && !sodoXssHtml.includes('<script>alert(99)</script>')
+    && sodoXssHtml.includes('&lt;script&gt;alert(99)&lt;/script&gt;'),
+    JSON.stringify({
+      reg169Ok: reg169Html.includes('dn-impact-strip'),
+      sodo169Ok: sodo169GraphHtml.includes('169/2026/NĐ-CP'),
+      sodo45Ok: sodo45GraphHtml.includes('×2'),
+      sodoXssEscaped: sodoXssHtml.includes('&lt;script&gt;alert(99)&lt;/script&gt;'),
+    }));
+
+  // Kiểm chuyển #sodo-chu-the sang CA_NHAN trên 169-2026-nd-cp (0,5x + nhãn Cá nhân) và 119-2017-nd-cp (ngoại lệ 1x)
+  await vmReal.triggerHashChange('#sodo=169-2026-nd-cp');
+  const sodoChuTheEl = vmReal.elMap.get('sodo-chu-the');
+  sodoChuTheEl.value = 'CA_NHAN';
+  await sodoChuTheEl.listeners.change[0]({ target: sodoChuTheEl });
+  const sodo169CnGraph = vmReal.elMap.get('sodo-graph-stage').innerHTML;
+  const sodo169CnImpact = vmReal.elMap.get('sodo-impact-stage').innerHTML;
+
+  await vmReal.triggerHashChange('#sodo=119-2017-nd-cp');
+  const sodo119CnImpact = vmReal.elMap.get('sodo-impact-stage').innerHTML;
+  const has119Exempt = (cliTacDong.theo_slug['119-2017-nd-cp']?.quy_tac_he_so?.ngoai_le_1x_dieu || []).includes(11);
+
+  await vmReal.triggerHashChange('#sodo=45-2022-nd-cp');
+  const sodo45CnImpact = vmReal.elMap.get('sodo-impact-stage').innerHTML;
+
+  sodoChuTheEl.value = 'DOANH_NGHIEP';
+  await sodoChuTheEl.listeners.change[0]({ target: sodoChuTheEl });
+
+  t('VM Web V2.1: đổi chủ thể CA_NHAN quy đổi 0,5x đúng trên 169/2026/NĐ-CP, giữ nguyên ngoại lệ 1x, 45/2022 không gắn nhầm nhãn ngoại lệ & đổi nhãn TT_01',
+    sodo169CnGraph.includes('0,5× mức Tổ chức')
+    && sodo169CnImpact.includes('Phạt tiền áp dụng cho Cá nhân')
+    && sodo169CnImpact.includes('0,5× Tổ chức')
+    && has119Exempt
+    && (!sodo119CnImpact.includes('Điều 11') || sodo119CnImpact.includes('ngoại lệ 1× chung Tổ chức &amp; Cá nhân') || sodo119CnImpact.includes('0,5× Tổ chức'))
+    && sodo45CnImpact.includes('mức Cá nhân/HKĐ = 1/2 Tổ chức')
+    && !sodo45CnImpact.includes('ngoại lệ 1× chung Tổ chức'),
+    JSON.stringify({
+      hasHalfGraph: sodo169CnGraph.includes('0,5× mức Tổ chức'),
+      hasIndivLabel: sodo169CnImpact.includes('Phạt tiền áp dụng cho Cá nhân'),
+      hasHalfBadge: sodo169CnImpact.includes('0,5× Tổ chức'),
+      has119Exempt,
+      has45CnHalfLabel: sodo45CnImpact.includes('mức Cá nhân/HKĐ = 1/2 Tổ chức'),
+      no45FalseExempt: !sodo45CnImpact.includes('ngoại lệ 1× chung Tổ chức'),
+    }));
 } finally {
   for (const d of tmpDirs) {
     try {

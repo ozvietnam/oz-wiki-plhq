@@ -89,8 +89,9 @@ flowchart LR
   n_60_2019_TT_BTC["60/2019/TT-BTC<br/>còn hiệu lực"]
   n_211_2025_N__CP["211/2025/NĐ-CP<br/>còn hiệu lực"]
   n_32_2023_N__CP["32/2023/NĐ-CP<br/>hết hiệu lực"]
-  n_25_2026_TT_BTC["25/2026/TT-BTC<br/>hết hiệu lực"]
+  n_22_2019_TT_BTC["22/2019/TT-BTC<br/>hết hiệu lực"]
   n_12_2015_TT_BTC["12/2015/TT-BTC<br/>hết hiệu lực"]
+  n_25_2026_TT_BTC["25/2026/TT-BTC<br/>hết hiệu lực"]
   n_25_VBHN_BKHCN["25/VBHN-BKHCN<br/>còn hiệu lực"]
   n_46_2024_N__CP["46/2024/NĐ-CP<br/>còn hiệu lực"]
   n_2538_Q__TCHQ["2538/QĐ-TCHQ<br/>còn hiệu lực"]
@@ -164,7 +165,9 @@ flowchart LR
   n_21_VBHN_BTC -->|hợp nhất| n_39_2015_TT_BTC
   n_21_VBHN_BTC -->|hợp nhất| n_60_2019_TT_BTC
   n_211_2025_N__CP -->|bãi bỏ toàn bộ từ 2025-09-09| n_32_2023_N__CP
+  n_22_2019_TT_BTC -->|sửa đổi Khoản 1, khoản 7, khoản 9 Điều 3; Điều 4; Điều 5; khoản 1 Điều 6; Điều 7; điểm c, d, đ khoản 1 và khoản 2, 3, 4 Điều 9; khoản 1 và bổ sung khoản 3 Điều 10; khoản 1 Điều 12; khoản 1, 3, 5, 9 Điều 13; bổ sung khoản 5, 6, 7 Điều 14; khoản 4, 9, 10 Điều 15; sửa đổi Mẫu số 01, 06 (thành 06, 06A), 07, 10; bổ sung Mẫu số 02, 06B, 07A, 07B, 07C, 11, 12; bãi bỏ Mẫu số 02, 03A, 03B cũ từ 2019-07-01| n_12_2015_TT_BTC
   n_25_2026_TT_BTC -->|sửa đổi từ 2026-05-10| n_12_2015_TT_BTC
+  n_25_2026_TT_BTC -->|sửa đổi Thay thế Mẫu số 06A, 06B, 07C; bãi bỏ Mẫu số 07A, 07B; thay thế một số cụm từ tại khoản 1, 5, 7, 8, 9, 11 Điều 1 và khoản 3 Điều 3 từ 2026-05-10| n_22_2019_TT_BTC
   n_25_VBHN_BKHCN -->|hợp nhất| n_99_2013_N__CP
   n_25_VBHN_BKHCN -->|hợp nhất| n_126_2021_N__CP
   n_25_VBHN_BKHCN -->|hợp nhất| n_46_2024_N__CP
@@ -203,6 +206,7 @@ flowchart LR
   n_81_2019_TT_BTC -->|bãi bỏ Quyết định ban hành quy định quản lý rủi ro trong hoạt động nghiệp vụ hải quan từ 2021-01-01| n_464_Q__BTC
   n_81_2019_TT_BTC -->|bãi bỏ Bộ tiêu chí quản lý rủi ro trong hoạt động nghiệp vụ hải quan từ 2021-01-01| n_465_Q__BTC
   n_83_2026_TT_BTC -->|bãi bỏ toàn bộ từ 2026-07-01| n_12_2015_TT_BTC
+  n_83_2026_TT_BTC -->|bãi bỏ toàn bộ từ 2026-07-01| n_22_2019_TT_BTC
   n_83_2026_TT_BTC -->|bãi bỏ toàn bộ từ 2026-07-01| n_25_2026_TT_BTC
   n_93_2025_QH15 -->|sửa đổi Sửa đổi, bổ sung điểm b khoản 1 Điều 86, khoản 1 và khoản 3 Điều 135, điểm b khoản 2 Điều 164, câu mở đầu và điểm a khoản 1 cùng khoản 3 Điều 191; bỏ cụm từ ", Điều 86a" tại khoản 3 Điều 60, khoản 4 Điều 65 và khoản 2 Điều 71; bãi bỏ các Điều 86a, 133a, khoản 2 Điều 135, Điều 136a, khoản 6 Điều 139, khoản 3 và khoản 4 Điều 164, khoản 2 Điều 191, Điều 191a, Điều 191b, khoản 4 Điều 194 của Luật Sở hữu trí tuệ số 50/2005/QH11 từ 2025-10-01| n_50_2005_QH11
 ```
@@ -349,6 +353,8 @@ flowchart LR
   n_29_2019_TT_BNN["29/2019/TT-BNN<br/>hết hiệu lực"]
   n_26_2026_N__CP["26/2026/NĐ-CP<br/>còn hiệu lực"]
   n_82_2022_N__CP["82/2022/NĐ-CP<br/>hết hiệu lực"]
+  n_2711_Q__BKHCN["2711/QĐ-BKHCN<br/>hết hiệu lực một phần"]
+  n_3810_Q__BKHCN["3810/QĐ-BKHCN<br/>hết hiệu lực"]
   n_28_2018_QH14["28/2018/QH14<br/>hết hiệu lực"]
   n_05_2018_TT_BYT["05/2018/TT-BYT<br/>hết hiệu lực"]
   n_28_2026_N__CP["28/2026/NĐ-CP<br/>còn hiệu lực"]
@@ -367,7 +373,6 @@ flowchart LR
   n_58_2015_TTLT_BCT_BKHCN["58/2015/TTLT-BCT-BKHCN<br/>hết hiệu lực"]
   n_01_2009_TT_BKHCN["01/2009/TT-BKHCN<br/>hết hiệu lực"]
   n_366_Q__BKHCN["366/QĐ-BKHCN<br/>còn hiệu lực"]
-  n_2711_Q__BKHCN["2711/QĐ-BKHCN<br/>hết hiệu lực một phần"]
   n_367_Q__BKHCN["367/QĐ-BKHCN<br/>hết hiệu lực một phần"]
   n_37_2026_N__CP["37/2026/NĐ-CP<br/>còn hiệu lực"]
   n_132_2008_N__CP["132/2008/NĐ-CP<br/>hết hiệu lực"]
@@ -528,6 +533,7 @@ flowchart LR
   n_26_2026_N__CP -->|thay thế từ 2026-01-17| n_113_2017_N__CP
   n_26_2026_N__CP -->|thay thế từ 2026-01-17| n_82_2022_N__CP
   n_27_2024_TT_BYT -->|sửa đổi sửa đổi, bổ sung một số điều; bãi bỏ STT 7 Danh mục phụ lục và Phụ lục VII từ 2025-01-30| n_20_2017_TT_BYT
+  n_2711_Q__BKHCN -->|thay thế từ 2022-12-30| n_3810_Q__BKHCN
   n_28_2018_QH14 -->|sửa đổi Sửa đổi Điều 10, khoản 2 Điều 106 và bãi bỏ Điều 9 Luật Dược (liên quan đến quy hoạch) từ 2019-01-01| n_105_2016_QH13
   n_28_2021_TT_BYT -->|bãi bỏ toàn bộ từ 2022-02-02| n_05_2018_TT_BYT
   n_28_2025_TT_BYT -->|bãi bỏ khoản 6 Điều 1 từ 2025-07-01| n_29_2020_TT_BYT
@@ -825,6 +831,8 @@ flowchart LR
 
 ```mermaid
 flowchart LR
+  n_01_2025_Q__TTg["01/2025/QĐ-TTg<br/>còn hiệu lực"]
+  n_78_2010_Q__TTg["78/2010/QĐ-TTg<br/>hết hiệu lực"]
   n_07_VBHN_BTC["07/VBHN-BTC<br/>còn hiệu lực"]
   n_26_2023_N__CP["26/2023/NĐ-CP<br/>còn hiệu lực"]
   n_144_2024_N__CP["144/2024/NĐ-CP<br/>còn hiệu lực"]
@@ -902,7 +910,7 @@ flowchart LR
   n_181_2025_N__CP["181/2025/NĐ-CP<br/>còn hiệu lực"]
   n_43_2026_NQ_CP["43/2026/NQ-CP<br/>còn hiệu lực"]
   n_19_2026_QH16["19/2026/QH16<br/>còn hiệu lực"]
-  n_48_2024_QH15["48/2024/QH15<br/>còn hiệu lực"]
+  n_48_2024_QH15["48/2024/QH15<br/>hết hiệu lực một phần"]
   n_13_2008_QH12["13/2008/QH12<br/>hết hiệu lực"]
   n_71_2014_QH13["71/2014/QH13<br/>còn hiệu lực"]
   n_66_2025_QH15["66/2025/QH15<br/>còn hiệu lực"]
@@ -918,6 +926,7 @@ flowchart LR
   n_39_2018_TT_BTC["39/2018/TT-BTC<br/>còn hiệu lực"]
   n_121_2025_TT_BTC["121/2025/TT-BTC<br/>còn hiệu lực"]
   n_103_2014_TT_BTC["103/2014/TT-BTC<br/>hết hiệu lực"]
+  n_01_2025_Q__TTg -->|bãi bỏ từ 2025-02-18| n_78_2010_Q__TTg
   n_07_VBHN_BTC -->|hợp nhất| n_26_2023_N__CP
   n_07_VBHN_BTC -->|hợp nhất| n_144_2024_N__CP
   n_07_VBHN_BTC -->|hợp nhất| n_21_2025_N__CP

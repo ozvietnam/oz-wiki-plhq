@@ -212,6 +212,7 @@ export function taoBoTruyHoiHippoPpr(doThi, thucTheDist = null) {
 
     const bac = e.bac_chung_cu || 'BAC_1_CONG_BO';
     const loaiCanh = e.loai_canh || e.loai || 'HUONG_DAN';
+    if (loaiCanh === 'AP_DUNG_CHO') continue;
     const wBase = (TRONG_SO_BAC_CHUNG_CU[bac] ?? 0.5) * (HE_SO_LOAI_CANH[loaiCanh] ?? 1.0);
     const tierRank = bac === 'BAC_1_CONG_BO' ? 3 : (bac === 'BAC_2_TAT_DINH' ? 2 : 1);
     if (tierRank > maxTierByNode[u] && nodeIsWiki[u] === 0) maxTierByNode[u] = tierRank;

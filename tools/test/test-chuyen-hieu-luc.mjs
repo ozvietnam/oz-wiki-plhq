@@ -28,6 +28,21 @@ const makeTmp = (prefix) => {
 };
 
 try {
+  const soHienTai = napSo(ROOT);
+  const expectedHet = soHienTai.vanBan
+    .filter((d) => d.tinh_trang === 'CON_HIEU_LUC' && d.het_hieu_luc_tu && d.het_hieu_luc_tu <= '2027-01-01')
+    .map((d) => d.so_hieu)
+    .sort();
+  const expectedCon = soHienTai.vanBan
+    .filter((d) => d.tinh_trang === 'CHUA_CO_HIEU_LUC' && d.hieu_luc_tu && d.hieu_luc_tu <= '2027-01-01' && (!d.het_hieu_luc_tu || d.het_hieu_luc_tu > '2027-01-01'))
+    .map((d) => d.so_hieu)
+    .sort();
+  const expectedSoatTay = soHienTai.vanBan
+    .filter((d) => d.tinh_trang === 'HET_HIEU_LUC_MOT_PHAN' && d.het_hieu_luc_tu && d.het_hieu_luc_tu <= '2027-01-01')
+    .map((d) => d.so_hieu)
+    .sort();
+  const expectedTongTuDong = expectedHet.length + expectedCon.length;
+
   // 1. Dry-run trên kho thật tại mốc 2027-01-01
   const kq2027 = phanTichChuyenHieuLuc({ root: ROOT, ngay: '2027-01-01' });
   const sangHet = kq2027.chuyen_trang_thai
@@ -40,8 +55,9 @@ try {
     .sort();
   const soatTay = kq2027.can_soat_tay.map((x) => x.so_hieu).sort();
 
-  t('dry-run 2027-01-01: nhận diện đúng 6 VB CON_HIEU_LUC → HET_HIEU_LUC',
-    sangHet.length === 6
+  t('dry-run 2027-01-01: nhận diện đúng các VB CON_HIEU_LUC → HET_HIEU_LUC',
+    sangHet.length >= 6
+    && JSON.stringify(sangHet) === JSON.stringify(expectedHet)
     && sangHet.includes('11/2018/TT-BTTTT')
     && sangHet.includes('173/2018/TT-BQP')
     && sangHet.includes('174/2025/NĐ-CP')
@@ -50,8 +66,9 @@ try {
     && sangHet.includes('72/2026/NĐ-CP'),
     JSON.stringify(sangHet));
 
-  t('dry-run 2027-01-01: nhận diện đúng 5 VB CHUA_CO_HIEU_LUC → CON_HIEU_LUC và không chạm nhóm 2027-03-01',
-    sangCon.length === 5
+  t('dry-run 2027-01-01: nhận diện đúng các VB CHUA_CO_HIEU_LUC → CON_HIEU_LUC và không chạm nhóm 2027-03-01',
+    sangCon.length >= 5
+    && JSON.stringify(sangCon) === JSON.stringify(expectedCon)
     && sangCon.includes('154/2026/TT-BTC')
     && sangCon.includes('1828/QĐ-CHQ')
     && sangCon.includes('372/2026/NĐ-CP')
@@ -61,8 +78,9 @@ try {
     && !sangCon.includes('11/2026/QH16'),
     JSON.stringify(sangCon));
 
-  t('dry-run 2027-01-01: bảo vệ 2 VB HET_HIEU_LUC_MOT_PHAN vào can_soat_tay & cảnh báo trang wiki cần rà',
-    soatTay.length === 2
+  t('dry-run 2027-01-01: bảo vệ VB HET_HIEU_LUC_MOT_PHAN vào can_soat_tay & cảnh báo trang wiki cần rà',
+    soatTay.length >= 2
+    && JSON.stringify(soatTay) === JSON.stringify(expectedSoatTay)
     && soatTay.includes('08/2023/TT-BCT')
     && soatTay.includes('12/2018/TT-BCT')
     && kq2027.da_ghi.length === 0
@@ -97,9 +115,9 @@ try {
   });
   const lapLai = phanTichChuyenHieuLuc({ root: tmpRepo, ngay: '2027-01-01' });
 
-  t('--ghi trên tmpdir(): cập nhật đúng 11 YAML, giữ nguyên HET_HIEU_LUC_MOT_PHAN, kiemTra(2027-01-01) đạt 0 lỗi 0 cảnh báo & idempotent',
+  t('--ghi trên tmpdir(): cập nhật đúng toàn bộ YAML đến hạn, giữ nguyên HET_HIEU_LUC_MOT_PHAN, kiemTra(2027-01-01) đạt 0 lỗi 0 cảnh báo & idempotent',
     applied.ghi === true
-    && applied.da_ghi.length === 11
+    && applied.da_ghi.length === expectedTongTuDong
     && tt174.tinh_trang === 'HET_HIEU_LUC'
     && tt154.tinh_trang === 'CON_HIEU_LUC'
     && tt08.tinh_trang === 'HET_HIEU_LUC_MOT_PHAN'
@@ -144,7 +162,7 @@ try {
   t('CLI: --help (exit 0), --json xuất cấu trúc hợp lệ & chặn ngày không hợp lệ (exit != 0)',
     cliHelp.includes('--ngay YYYY-MM-DD')
     && cliJson.ghi === false
-    && cliJson.thong_ke?.tong_tu_dong === 11
+    && cliJson.thong_ke?.tong_tu_dong === expectedTongTuDong
     && cliBadDate.status !== 0
     && cliBadDate.stderr.includes('LỖI'),
     JSON.stringify({ status: cliBadDate.status, tongTuDong: cliJson.thong_ke?.tong_tu_dong }));

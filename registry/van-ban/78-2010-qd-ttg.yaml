@@ -1,0 +1,41 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 78/2010/QĐ-TTg
+loai: QUYET_DINH
+ten: Về mức giá trị hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh được miễn thuế
+co_quan: TTG
+ngay_ban_hanh: '2010-11-30'
+hieu_luc_tu: '2011-02-01'
+het_hieu_luc_tu: '2025-02-18'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - thue/mien-giam-hoan
+  - thue/thue-noi-dia-khau-nk
+nguon:
+  - url: https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-78-2010-qd-ttg-5960/3011.htm
+    truy_cap: '2026-12-07'
+toan_van: raw/download/g7.cdnchinhphu.vn/78-2010-qd-ttg.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF Công báo Số 717 + 718 ngày 11-12-2010 (2 trang, SHA-256 16b156553bb9198e319b4e903d746d6e51ae2d6e5395add2448cbdf0ab88c93f) và Quyết định 01/2025/QĐ-TTg ngày 03-01-2025: Thủ tướng Chính phủ Nguyễn Tấn Dũng ký ban hành ngày 30-11-2010, hiệu lực từ 01-02-2011 (Điều 3), miễn thuế nhập khẩu và thuế GTGT đối với hàng hóa gửi qua dịch vụ chuyển phát nhanh có giá trị từ 1.000.000 đồng trở xuống (Điều 1). Đã bị bãi bỏ toàn bộ bởi Điều 1 Quyết định 01/2025/QĐ-TTg kể từ ngày 18-02-2025.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-07'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh có giá trị từ 1.000.000 đồng (một triệu đồng) trở xuống được miễn thuế nhập khẩu và thuế giá trị gia tăng. Hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh có giá trị trên 1.000.000 đồng (một triệu đồng) phải nộp thuế nhập khẩu, thuế giá trị gia tăng theo quy định của pháp luật.'
+      trang_pdf: 1
+      sha256_pdf: 16b156553bb9198e319b4e903d746d6e51ae2d6e5395add2448cbdf0ab88c93f
+    - dieu: 2
+      noi_dung: 'Điều 2. Giao Bộ Tài chính căn cứ tình hình thực tế trong từng thời kỳ quyết định điều chỉnh trong phạm vi 20% mức giá trị hàng hóa quy định tại Điều 1 Quyết định này nhằm thực hiện chủ trương cải cách thủ tục hành chính và phù hợp với thông lệ quốc tế.'
+      trang_pdf: 2
+      sha256_pdf: 16b156553bb9198e319b4e903d746d6e51ae2d6e5395add2448cbdf0ab88c93f
+    - dieu: 3
+      noi_dung: 'Điều 3. Quyết định này có hiệu lực thi hành từ ngày 01 tháng 02 năm 2011.'
+      trang_pdf: 2
+      sha256_pdf: 16b156553bb9198e319b4e903d746d6e51ae2d6e5395add2448cbdf0ab88c93f
+ghi_chu: 'Nạp theo nhu cầu tra cứu (#985). Trước đây quy định ngưỡng miễn thuế NK & GTGT 1.000.000 đồng qua chuyển phát nhanh; đã bị bãi bỏ toàn bộ từ 18/02/2025 theo QĐ 01/2025/QĐ-TTg.'
+tu_khoa:
+  - chuyen-phat-nhanh
+  - mien-thue
+  - thue-gtgt
+  - het-hieu-luc
