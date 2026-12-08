@@ -1,4 +1,4 @@
-# Quan hệ cũ – mới giữa các văn bản — 2026-12-07
+# Quan hệ cũ – mới giữa các văn bản — 2026-12-08
 
 Mũi tên đi từ văn bản MỚI tới văn bản bị tác động. Sinh tự động bằng `node tools/dung.mjs`.
 
@@ -53,6 +53,9 @@ flowchart LR
   n_07_2022_QH15["07/2022/QH15<br/>còn hiệu lực"]
   n_50_2005_QH11["50/2005/QH11<br/>còn hiệu lực"]
   n_54_2014_QH13["54/2014/QH13<br/>còn hiệu lực"]
+  n_105_2025_N__CP["105/2025/NĐ-CP<br/>hết hiệu lực một phần"]
+  n_161_2024_N__CP["161/2024/NĐ-CP<br/>hết hiệu lực một phần"]
+  n_34_2024_N__CP["34/2024/NĐ-CP<br/>còn hiệu lực"]
   n_11_2026_QH16["11/2026/QH16<br/>chưa có hiệu lực"]
   n_119_2010_N__CP["119/2010/NĐ-CP<br/>hết hiệu lực"]
   n_105_2006_N__CP["105/2006/NĐ-CP<br/>hết hiệu lực"]
@@ -73,8 +76,6 @@ flowchart LR
   n_36_2009_QH12["36/2009/QH12<br/>còn hiệu lực"]
   n_42_2019_QH14["42/2019/QH14<br/>còn hiệu lực"]
   n_93_2025_QH15["93/2025/QH15<br/>còn hiệu lực"]
-  n_161_2024_N__CP["161/2024/NĐ-CP<br/>còn hiệu lực"]
-  n_34_2024_N__CP["34/2024/NĐ-CP<br/>còn hiệu lực"]
   n_167_2025_N__CP["167/2025/NĐ-CP<br/>còn hiệu lực"]
   n_08_2015_N__CP["08/2015/NĐ-CP<br/>còn hiệu lực"]
   n_59_2018_N__CP["59/2018/NĐ-CP<br/>hết hiệu lực"]
@@ -103,6 +104,8 @@ flowchart LR
   n_23_2019_Q__TTg["23/2019/QĐ-TTg<br/>hết hiệu lực"]
   n_336_2026_N__CP["336/2026/NĐ-CP<br/>còn hiệu lực"]
   n_85_2019_N__CP["85/2019/NĐ-CP<br/>hết hiệu lực"]
+  n_34_2025_N__CP["34/2025/NĐ-CP<br/>còn hiệu lực"]
+  n_58_2017_N__CP["58/2017/NĐ-CP<br/>hết hiệu lực một phần"]
   n_35_2018_QH14["35/2018/QH14<br/>còn hiệu lực"]
   n_35_2024_QH15["35/2024/QH15<br/>còn hiệu lực"]
   n_23_2008_QH12["23/2008/QH12<br/>hết hiệu lực"]
@@ -117,7 +120,7 @@ flowchart LR
   n_103_2006_N__CP["103/2006/NĐ-CP<br/>hết hiệu lực"]
   n_66_2026_TT_BKHCN["66/2026/TT-BKHCN<br/>còn hiệu lực"]
   n_69_2022_N__CP["69/2022/NĐ-CP<br/>hết hiệu lực một phần"]
-  n_58_2017_N__CP["58/2017/NĐ-CP<br/>còn hiệu lực"]
+  n_74_2023_N__CP["74/2023/NĐ-CP<br/>còn hiệu lực"]
   n_76_VBHN_VPQH["76-VBHN/VPQH<br/>còn hiệu lực"]
   n_105_2016_QH13["105/2016/QH13<br/>còn hiệu lực"]
   n_28_2018_QH14["28/2018/QH14<br/>hết hiệu lực"]
@@ -132,6 +135,9 @@ flowchart LR
   n_06_2026_TT_BTC -->|sửa đổi từ 2026-03-01| n_13_2015_TT_BTC
   n_07_2022_QH15 -->|sửa đổi từ 2023-01-01| n_50_2005_QH11
   n_07_2022_QH15 -->|sửa đổi từ 2023-01-01| n_54_2014_QH13
+  n_105_2025_N__CP -->|sửa đổi Khoản 3 Điều 14; khoản 1, khoản 3, khoản 4 Điều 23; điểm b khoản 7 và khoản 13 Điều 31 từ 2025-07-01| n_161_2024_N__CP
+  n_105_2025_N__CP -->|bãi bỏ Khoản 1 Điều 14 và Điều 19 từ 2025-07-01| n_161_2024_N__CP
+  n_105_2025_N__CP -->|bãi bỏ Khoản 1 Điều 17 và Điều 22 từ 2025-07-01| n_34_2024_N__CP
   n_11_2026_QH16 -->|sửa đổi từ 2027-03-01| n_54_2014_QH13
   n_119_2010_N__CP -->|sửa đổi từ 2011-02-20| n_105_2006_N__CP
   n_121_2025_TT_BTC -->|sửa đổi từ 2026-02-01| n_38_2015_TT_BTC
@@ -171,6 +177,8 @@ flowchart LR
   n_29_2025_TT_BTC -->|sửa đổi từ 2025-07-09| n_191_2015_TT_BTC
   n_31_2026_Q__TTg -->|thay thế từ 2026-08-14| n_23_2019_Q__TTg
   n_336_2026_N__CP -->|thay thế từ 2026-10-15| n_85_2019_N__CP
+  n_34_2025_N__CP -->|sửa đổi 45 khoản Điều 1 sửa đổi, bổ sung các Điều 1, 3, 6, 8, 10, 12–14, 16, 20, 22–24, 39–41, 44–45, 48–54, 62, 64, 67–69, 73, 75–76, 84–85, 99–100, 107, 110, 113–114; bổ sung Chương IVa (Điều 105a–105m) và thay thế, bổ sung các biểu mẫu Phụ lục I–IV (riêng 9 mẫu 42, 43, 46–51, 57 hiệu lực từ 10-04-2027) từ 2025-04-10| n_58_2017_N__CP
+  n_34_2025_N__CP -->|bãi bỏ Khoản 3, khoản 6, khoản 13 Điều 3 và khoản 4 Điều 39 từ 2025-04-10| n_58_2017_N__CP
   n_35_2018_QH14 -->|sửa đổi từ 2019-01-01| n_54_2014_QH13
   n_35_2024_QH15 -->|thay thế toàn bộ (cùng Luật 36/2024/QH15) từ 2025-01-01| n_23_2008_QH12
   n_36_2009_QH12 -->|sửa đổi từ 2010-01-01| n_50_2005_QH11
@@ -187,6 +195,8 @@ flowchart LR
   n_65_2023_N__CP -->|thay thế từ 2023-08-23| n_103_2006_N__CP
   n_66_2026_TT_BKHCN -->|sửa đổi từ 2027-01-01| n_11_2015_TT_BKHCN
   n_69_2022_N__CP -->|sửa đổi| n_58_2017_N__CP
+  n_74_2023_N__CP -->|sửa đổi Khoản 2, khoản 5 và bổ sung khoản 5a Điều 39; Điều 40; Điều 41; điểm a khoản 2 Điều 99; bổ sung điểm a1 khoản 2 Điều 100; khoản 3 Điều 110; thay thế Mẫu số 42, 43, 44, 47, 48, 57, 58 (riêng khoản 7 Điều 1 hiệu lực từ 11-10-2024) từ 2023-11-27| n_58_2017_N__CP
+  n_74_2023_N__CP -->|bãi bỏ Điều 3, khoản 6 và khoản 7 Điều 4 từ 2023-11-27| n_69_2022_N__CP
   n_76_VBHN_VPQH -->|hợp nhất| n_105_2016_QH13
   n_76_VBHN_VPQH -->|hợp nhất| n_28_2018_QH14
   n_76_VBHN_VPQH -->|hợp nhất| n_44_2024_QH15

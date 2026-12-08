@@ -1,0 +1,59 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 34/2025/NĐ-CP
+loai: NGHI_DINH
+ten: Sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực hàng hải
+co_quan: CP
+ngay_ban_hanh: '2025-02-25'
+hieu_luc_tu: '2025-04-10'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - hai-quan/mot-cua
+  - hai-quan/thu-tuc
+quan_he:
+  sua_doi:
+    - so_hieu: 58/2017/NĐ-CP
+      pham_vi: 45 khoản Điều 1 sửa đổi, bổ sung các Điều 1, 3, 6, 8, 10, 12–14, 16, 20, 22–24, 39–41, 44–45, 48–54, 62, 64, 67–69, 73, 75–76, 84–85, 99–100, 107, 110, 113–114; bổ sung Chương IVa (Điều 105a–105m) và thay thế, bổ sung các biểu mẫu Phụ lục I–IV (riêng 9 mẫu 42, 43, 46–51, 57 hiệu lực từ 10-04-2027)
+      tu_ngay: '2025-04-10'
+      can_cu: Điều 1
+  bai_bo:
+    - so_hieu: 58/2017/NĐ-CP
+      pham_vi: Khoản 3, khoản 6, khoản 13 Điều 3 và khoản 4 Điều 39
+      tu_ngay: '2025-04-10'
+      can_cu: Điều 2 khoản 1
+nguon:
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44517/55594-1-2025579-58034-2025-nd-cp.pdf
+    bac: A
+    truy_cap: '2026-12-07'
+toan_van: raw/download/congbaocdn.chinhphu.vn/34-2025-nd-cp.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu toàn văn PDF Công báo số 579+580 ngày 19-03-2025 (raw/download/congbaocdn.chinhphu.vn/34-2025-nd-cp.pdf, 91 trang thực tế có lớp chữ, SHA-256 0cc78fafef490034e00e1b3246071a273f12a90de86161bcdffad531b8ec6695): Phó Thủ tướng Trần Hồng Hà ký ngày 25-02-2025, có hiệu lực thi hành từ ngày 10-04-2025; riêng các biểu mẫu số 42, 43, 46, 47, 48, 49, 50, 51, 57 tại khoản 43 Điều 1 có hiệu lực từ ngày 10-04-2027 (Điều 3). Điều 1 (45 khoản) sửa đổi, bổ sung diện rộng NĐ 58/2017/NĐ-CP và Điều 2 khoản 1 bãi bỏ khoản 3, 6, 13 Điều 3 và khoản 4 Điều 39 NĐ 58/2017/NĐ-CP (đã khai vào quan_he). Điều 2 khoản 2 còn bãi bỏ một phần NĐ 70/2016/NĐ-CP (đã sửa bởi NĐ 147/2018/NĐ-CP, chưa mở mục riêng trong sổ đăng ký vì là điều kiện kinh doanh hàng hải nội địa). Đối chiếu VBHN 120/2026/VBHN-NĐ-BXD (30-09-2026): không ghi nhận văn bản nào bãi bỏ quy định riêng của NĐ 34/2025/NĐ-CP, chỉ một số điều của NĐ 58/2017/NĐ-CP được NĐ 14/2026/NĐ-CP tiếp tục sửa đổi, nên giữ tình trạng CON_HIEU_LUC.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-07'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      khoan: 1
+      noi_dung: '1. Sửa đổi, bổ sung Điều 1 Nghị định số 58/2017/NĐ-CP như sau: “Điều 1. Phạm vi điều chỉnh 1. Nghị định này quy định chi tiết một số điều và biện pháp thi hành của Bộ luật Hàng hải Việt Nam về quản lý hoạt động hàng hải, bao gồm: đầu tư xây dựng, khai thác cảng biển, luồng hàng hải, công trình hàng hải, báo hiệu hàng hải, thông báo hàng hải, hoạt động của hoa tiêu hàng hải và quản lý hoạt động của tàu thuyền tại vùng nước cảng biển, trong vùng biển Việt Nam. 2. Các quy định tại Nghị định này về an toàn hàng hải, an ninh hàng hải và bảo vệ môi trường cũng được áp dụng đối với cảng cá và cảng, bến thủy nội địa nằm trong vùng nước cảng biển.”.'
+      trang_pdf: 1
+      sha256_pdf: 0cc78fafef490034e00e1b3246071a273f12a90de86161bcdffad531b8ec6695
+    - dieu: 1
+      khoan: 43
+      noi_dung: 'b) Thay thế các biểu mẫu số 42, 43, 44, 47, 48, 57 của Nghị định số 58/2017/NĐ-CP đã được sửa đổi, bổ sung bởi Nghị định số 74/2023/NĐ-CP bằng các biểu mẫu số 42, 43, 44, 47, 48, 57 tại Phụ lục II ban hành kèm theo Nghị định này.'
+      trang_pdf: 29
+      sha256_pdf: 0cc78fafef490034e00e1b3246071a273f12a90de86161bcdffad531b8ec6695
+    - dieu: 2
+      khoan: 1
+      noi_dung: '1. Bãi bỏ một phần Nghị định số 58/2017/NĐ-CP ngày 10 tháng 5 năm 2017 của Chính phủ quy định chi tiết một số điều của Bộ luật Hàng hải Việt Nam về quản lý hoạt động hàng hải như sau: a) Bãi bỏ khoản 3, khoản 6 và khoản 13 Điều 3 của Nghị định số 58/2017/NĐ-CP; b) Bãi bỏ khoản 4 Điều 39 của Nghị định số 58/2017/NĐ-CP.'
+      trang_pdf: 30
+      sha256_pdf: 0cc78fafef490034e00e1b3246071a273f12a90de86161bcdffad531b8ec6695
+    - dieu: 3
+      noi_dung: 'Điều 3. Hiệu lực thi hành Nghị định này có hiệu lực thi hành từ ngày 10 tháng 4 năm 2025. Riêng các biểu mẫu số 42, 43, 46, 47, 48, 49, 50, 51, 57 quy định tại khoản 43 Điều 1 Nghị định này có hiệu lực thi hành kể từ ngày 10 tháng 4 năm 2027.'
+      trang_pdf: 30
+      sha256_pdf: 0cc78fafef490034e00e1b3246071a273f12a90de86161bcdffad531b8ec6695
+ghi_chu: 'Sửa đổi tổng thể NĐ 58/2017/NĐ-CP về quản lý hoạt động hàng hải, thủ tục tàu thuyền, chuyển đổi biểu mẫu điện tử và bổ sung Chương IVa về quản lý tàu lặn; đồng thời bãi bỏ khoản 3, 6, 13 Điều 3 và khoản 4 Điều 39 NĐ 58/2017/NĐ-CP (cùng một phần NĐ 70/2016/NĐ-CP đã sửa bởi NĐ 147/2018/NĐ-CP — chưa mở mục riêng trong sổ). Lưu ý khoản 16 Điều 1 bản gốc Công báo in nhầm số hiệu "74/2024/NĐ-CP" khi dẫn lại điểm a khoản 1 Điều 41 NĐ 58/2017/NĐ-CP đã được NĐ 74/2023/NĐ-CP sửa đổi.'
+tu_khoa:
+  - hang-hai
+  - mot-cua-quoc-gia
+  - thu-tuc-tau-thuyen
+  - bieu-mau-dien-tu
