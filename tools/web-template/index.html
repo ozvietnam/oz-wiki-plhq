@@ -91,6 +91,17 @@
         >
           5. Chính sách theo mã HS
         </button>
+        <button
+          type="button"
+          class="tab-btn"
+          role="tab"
+          id="btn-tab-so-do-dn"
+          aria-selected="false"
+          aria-controls="panel-so-do-dn"
+          data-tab="so-do-dn"
+        >
+          6. Sơ đồ &amp; Tác động DN
+        </button>
       </div>
     </div>
   </nav>
@@ -169,6 +180,22 @@
             <span>Tại ngày (tờ khai)</span>
             <input type="date" id="reg-tai-ngay" class="date-input" aria-label="Đối chiếu hiệu lực tại ngày cụ thể">
           </label>
+
+          <label class="filter-field">
+            <span>Chủ thể tuân thủ</span>
+            <select id="reg-chu-the">
+              <option value="">Tất cả chủ thể</option>
+              <option value="DOANH_NGHIEP">Doanh nghiệp / Tổ chức (mọi vai trò)</option>
+              <option value="DN_XNK_THUONG_MAI">DN XNK thương mại</option>
+              <option value="DN_GIA_CONG_SXXK_DNCX">DN Gia công / SXXK / DNCX</option>
+              <option value="DN_UU_TIEN_AEO">DN Ưu tiên (AEO)</option>
+              <option value="DAI_LY_HAI_QUAN">Đại lý làm thủ tục hải quan</option>
+              <option value="DN_KHO_BAI_CANG_VAN_TAI">DN Kho bãi / Cảng / Vận tải</option>
+              <option value="HO_KINH_DOANH">Hộ kinh doanh</option>
+              <option value="CA_NHAN">Cá nhân</option>
+              <option value="PHAP_NHAN_THUONG_MAI_HS">Pháp nhân thương mại (Hình sự)</option>
+            </select>
+          </label>
         </div>
         <div class="filter-checks">
           <label class="check-inline">
@@ -178,6 +205,10 @@
           <label class="check-inline check-inline-warn">
             <input type="checkbox" id="reg-only-expiring">
             <span>Sắp hết hiệu lực (≤60 ngày)</span>
+          </label>
+          <label class="check-inline">
+            <input type="checkbox" id="reg-only-dn">
+            <span>Chỉ văn bản tác động Túi tiền / Danh dự DN</span>
           </label>
         </div>
         <div id="reg-active-filter" class="active-chip-row hidden" hidden></div>
@@ -408,6 +439,71 @@
       <div id="hs-summary" class="result-summary"></div>
       <div id="hs-list" class="card-list"></div>
       <div id="hs-pager" class="pager"></div>
+    </section>
+
+    <!-- TAB 6: SƠ ĐỒ QUAN HỆ & KIỂM KỸ TÁC ĐỘNG DOANH NGHIỆP -->
+    <section id="panel-so-do-dn" class="tab-panel" role="tabpanel" aria-labelledby="btn-tab-so-do-dn" hidden>
+      <div id="sodo-stats" class="stats-bar"></div>
+
+      <div class="notice notice-info">
+        <strong>Sơ đồ Quan hệ Pháp lý &amp; 2 Trụ Kiểm Kỹ Doanh Nghiệp (<code>do-thi-plhq@2 v2.1</code>):</strong>
+        Trực quan hóa dây chuyền văn bản (tiền nhiệm → hiện hành → sửa đổi/thay thế sau, kèm cạnh sửa đổi cấp Điều) và kiểm kỹ mọi điểm chạm tới <strong>Túi tiền</strong> (phạt tiền Tổ chức <code>1x/2x</code>, truy thu, tịch thu, bác C/O, PVTM, kẹt thông quan) &amp; <strong>Danh dự / Sinh mạng pháp lý</strong> (Luồng Đỏ, tước AEO/giấy phép, công khai, cưỡng chế, khởi tố pháp nhân BLHS).
+      </div>
+
+      <div class="filter-card">
+        <div class="search-row">
+          <label class="sr-only" for="sodo-q">Tìm văn bản theo sơ đồ &amp; tác động DN</label>
+          <input
+            type="search"
+            id="sodo-q"
+            class="input-search"
+            placeholder="Tìm theo số hiệu (vd 169/2026/NĐ-CP, 128/2020/NĐ-CP), tên văn bản hoặc nội dung chế tài..."
+            autocomplete="off"
+          >
+          <button type="button" id="sodo-reset" class="btn-secondary">Đặt lại</button>
+        </div>
+        <div class="filters-grid filters-grid-2">
+          <label class="filter-field">
+            <span>Chủ thể tuân thủ áp dụng</span>
+            <select id="sodo-chu-the">
+              <option value="DOANH_NGHIEP">Doanh nghiệp / Tổ chức (mọi vai trò)</option>
+              <option value="DN_XNK_THUONG_MAI">DN XNK thương mại</option>
+              <option value="DN_GIA_CONG_SXXK_DNCX">DN Gia công / SXXK / DNCX</option>
+              <option value="DN_UU_TIEN_AEO">DN Ưu tiên (AEO)</option>
+              <option value="DAI_LY_HAI_QUAN">Đại lý làm thủ tục hải quan</option>
+              <option value="DN_KHO_BAI_CANG_VAN_TAI">DN Kho bãi / Cảng / Vận tải</option>
+              <option value="HO_KINH_DOANH">Hộ kinh doanh</option>
+              <option value="CA_NHAN">Cá nhân</option>
+              <option value="PHAP_NHAN_THUONG_MAI_HS">Pháp nhân thương mại (Hình sự)</option>
+            </select>
+          </label>
+          <label class="filter-field">
+            <span>Trụ tác động &amp; Cờ rủi ro</span>
+            <select id="sodo-co">
+              <option value="">Tất cả tác động Túi tiền &amp; Danh dự</option>
+              <option value="TUI_TIEN">Chỉ Trụ Túi tiền (TT_01..TT_06)</option>
+              <option value="DANH_DU">Chỉ Trụ Danh dự &amp; Sinh mạng (DD_01..DD_05)</option>
+              <option value="TT_01_PHAT_TIEN_TO_CHUC">TT_01 · Phạt tiền Tổ chức / DN</option>
+              <option value="TT_02_TRUY_THU_CHAM_NOP_AN_DINH">TT_02 · Truy thu / Chậm nộp / Ấn định</option>
+              <option value="TT_03_TANG_VAT_TICH_THU_TIEU_HUY_TAI_XUAT">TT_03 · Tịch thu / Buộc tái xuất / Tiêu hủy</option>
+              <option value="TT_04_BAC_CO_MAT_UU_DAI_FTA">TT_04 · Bác C/O / Mất ưu đãi FTA</option>
+              <option value="TT_05_AP_THUE_PVTM">TT_05 · Áp thuế PVTM (CBPG/CTC/TV)</option>
+              <option value="TT_06_KET_THONG_QUAN_LUU_KHO_KY_QUY">TT_06 · Dừng giải phóng hàng / Ký quỹ</option>
+              <option value="DD_01_HA_BAC_TUAN_THU_LUONG_DO">DD_01 · Hạ bậc tuân thủ / Luồng Đỏ</option>
+              <option value="DD_02_DINH_CHI_THU_HOI_AEO_GIAY_PHEP">DD_02 · Tước giấy phép / AEO / Đại lý HQ</option>
+              <option value="DD_03_CONG_KHAI_VI_PHAM_NO_THUE">DD_03 · Công khai vi phạm / Nợ thuế</option>
+              <option value="DD_04_CUONG_CHE_DUNG_THU_TUC_HOA_DON_XUAT_CANH">DD_04 · Cưỡng chế thủ tục / Hóa đơn / Xuất cảnh</option>
+              <option value="DD_05_KHOI_TO_HINH_SU_PHAP_NHAN">DD_05 · Truy cứu hình sự Pháp nhân BLHS</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div id="sodo-graph-stage" class="sodo-stage-wrap"></div>
+      <div id="sodo-impact-stage" class="sodo-impact-wrap"></div>
+      <div id="sodo-summary" class="result-summary"></div>
+      <div id="sodo-list" class="card-list"></div>
+      <div id="sodo-pager" class="pager"></div>
     </section>
   </main>
 

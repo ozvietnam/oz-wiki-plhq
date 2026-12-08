@@ -19,6 +19,17 @@ import { dungJson } from './dung.mjs';
 import { dungChiMuc, dungChiMucTheoMa } from './lib/danh-muc.mjs';
 import { dungWikiDist } from './lib/wiki-dist.mjs';
 import { dungDieuKhoan, dungCasIndex } from './lib/dieu-khoan-dist.mjs';
+import { CHU_THE_TUAN_THU_PLHQ } from './lib/thuc-the-plhq.mjs';
+import {
+  ACTOR_MASK,
+  IMPACT_FLAGS,
+  NHAN_TAC_DONG_DOANH_NGHIEP,
+  taoBoChiMucDoThiQuyPham,
+} from './lib/adapters/norm-graph-sqlite-adapter.mjs';
+import { napSuaDoiDieu } from './lib/sua-doi-dieu.mjs';
+import { dungThuTucChuyenNganh } from './lib/thu-tuc-chuyen-nganh.mjs';
+import { dungPhongVeThuongMai } from './lib/phong-ve-thuong-mai.mjs';
+import { dungXuatXuFta } from './lib/xuat-xu-fta.mjs';
 
 const TEP_DU_LIEU = [
   'registry.json',
@@ -196,6 +207,238 @@ export function rutGonHsPolicy(hsIndexTheoMa, { phien_ban, luoc_do_phien_ban } =
   };
 }
 
+const FLAG_ENTRIES = Object.entries(IMPACT_FLAGS);
+
+function taoSlugAnToanHoSo(s) {
+  return String(s || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[đĐ]/g, 'd')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
+/**
+ * Dựng dữ liệu gọn cho Web V2 (`data/tac-dong-doanh-nghiep.json`):
+ * 8 chủ thể tuân thủ, 11 cờ 2 trụ (Túi tiền TT_01..06 & Danh dự DD_01..05),
+ * quy tắc hệ số phạt Tổ chức/Cá nhân, và thống kê sửa đổi cấp Điều.
+ */
+export function dungTacDongDoanhNghiepWeb({
+  root = ROOT,
+  so = null,
+  datasets = {},
+  optionalDist = {},
+  phienBan,
+  luocDoPhienBan,
+  thoiDiemDung,
+} = {}) {
+  const reg = datasets['registry.json'] || { van_ban: [] };
+  const byKhoa = new Map();
+  const slugBySoHieu = new Map();
+  for (const d of reg.van_ban || []) {
+    if (!d?.so_hieu) continue;
+    const key = String(d.so_hieu).normalize('NFC').toUpperCase().replace(/Đ/g, 'D').replace(/\s+/g, '');
+    if (!byKhoa.has(key)) byKhoa.set(key, []);
+    byKhoa.get(key).push(d);
+    if (d.slug) slugBySoHieu.set(key, d.slug);
+  }
+
+  const normIdx = taoBoChiMucDoThiQuyPham();
+  try {
+    normIdx.napTuKho({
+      so,
+      registry: reg,
+      byKhoa,
+      dieuKhoanDist: datasets['dieu-khoan.json'] || null,
+      thuTucDist: optionalDist.thuTucDist || null,
+      pvtmDist: optionalDist.pvtmDist || null,
+      xuatXuFtaDist: optionalDist.xuatXuFtaDist || null,
+    });
+
+    const normAggRows = normIdx.db.prepare(`
+      SELECT doc_slug, actor_mask, impact_flags
+      FROM legal_norms
+    `).all();
+    const maskBySlug = new Map();
+    for (const r of normAggRows) {
+      if (!r.doc_slug) continue;
+      const cur = maskBySlug.get(r.doc_slug) || { actorMask: 0, impactMask: 0 };
+      cur.actorMask |= Number(r.actor_mask || 0);
+      cur.impactMask |= Number(r.impact_flags || 0);
+      maskBySlug.set(r.doc_slug, cur);
+    }
+
+    const suaDoiOutBySlug = new Map();
+    const suaDoiInBySlug = new Map();
+    try {
+      const sd = napSuaDoiDieu(root);
+      for (const rec of sd.banGhi || []) {
+        const sNguon = rec.slug_nguon || taoSlugAnToanHoSo(rec.van_ban_nguon);
+        const byTarget = new Map();
+        for (const t of Array.isArray(rec.tac_dong) ? rec.tac_dong : []) {
+          const sDich = t.slug_dich
+            || slugBySoHieu.get(String(t.van_ban_dich || '').normalize('NFC').toUpperCase().replace(/Đ/g, 'D').replace(/\s+/g, ''))
+            || taoSlugAnToanHoSo(t.van_ban_dich);
+          if (!sDich) continue;
+          const curOut = byTarget.get(sDich) || {
+            slug_dich: sDich,
+            so_hieu_dich: t.van_ban_dich,
+            so_tac_dong: 0,
+            dieu_mau: [],
+            loai: new Set(),
+          };
+          curOut.so_tac_dong += 1;
+          if (t.loai) curOut.loai.add(t.loai);
+          if (t.dieu_dich != null && curOut.dieu_mau.length < 4 && !curOut.dieu_mau.includes(String(t.dieu_dich))) {
+            curOut.dieu_mau.push(String(t.dieu_dich));
+          }
+          byTarget.set(sDich, curOut);
+        }
+        if (sNguon && byTarget.size > 0) {
+          const listOut = [...byTarget.values()].map((x) => ({
+            slug_dich: x.slug_dich,
+            so_hieu_dich: x.so_hieu_dich,
+            so_tac_dong: x.so_tac_dong,
+            dieu_mau: x.dieu_mau,
+            loai: [...x.loai],
+          }));
+          suaDoiOutBySlug.set(sNguon, listOut);
+          for (const edge of listOut) {
+            if (!suaDoiInBySlug.has(edge.slug_dich)) suaDoiInBySlug.set(edge.slug_dich, []);
+            suaDoiInBySlug.get(edge.slug_dich).push({
+              slug_nguon: sNguon,
+              so_hieu_nguon: rec.van_ban_nguon,
+              so_tac_dong: edge.so_tac_dong,
+              tu_ngay: rec.tu_ngay || null,
+              dieu_mau: edge.dieu_mau,
+              loai: edge.loai,
+            });
+          }
+        }
+      }
+    } catch { /* bỏ qua nếu chưa có data/sua-doi-dieu */ }
+
+    const theoSlug = {};
+    for (const d of reg.van_ban || []) {
+      const slug = d?.slug || taoSlugAnToanHoSo(d?.so_hieu);
+      if (!slug) continue;
+      const masks = maskBySlug.get(slug) || { actorMask: 0, impactMask: 0 };
+      const outEdges = suaDoiOutBySlug.get(slug) || [];
+      const inEdges = suaDoiInBySlug.get(slug) || [];
+      const hoSoDn = normIdx.layHoSoTacDongDoanhNghiepTheoVanBan(slug, {
+        chuThe: 'DOANH_NGHIEP',
+        limit: 4,
+      });
+      const hoSoCn = (masks.actorMask & ACTOR_MASK.ALL_DOANH_NGHIEP) === 0 && (masks.actorMask & ACTOR_MASK.CA_NHAN) !== 0
+        ? normIdx.layHoSoTacDongDoanhNghiepTheoVanBan(slug, { chuThe: 'CA_NHAN', limit: 3 })
+        : null;
+      const hoSoChinh = hoSoCn || hoSoDn;
+      const rule = hoSoDn.quy_tac_he_so || null;
+      const hoSoHkdMap = rule
+        ? new Map((normIdx.layHoSoTacDongDoanhNghiepTheoVanBan(slug, { chuThe: 'HO_KINH_DOANH', limit: 6 }).tru_tui_tien || []).map((x) => [x.norm_id, x.muc_phat_quy_doi]))
+        : null;
+      const hoSoCaNhanMap = rule
+        ? new Map((normIdx.layHoSoTacDongDoanhNghiepTheoVanBan(slug, { chuThe: 'CA_NHAN', limit: 6 }).tru_tui_tien || []).map((x) => [x.norm_id, x.muc_phat_quy_doi]))
+        : null;
+
+      if (masks.impactMask === 0 && masks.actorMask === 0 && !rule && outEdges.length === 0 && inEdges.length === 0) {
+        continue;
+      }
+
+      const coTacDong = FLAG_ENTRIES
+        .filter(([, bit]) => (masks.impactMask & bit) !== 0)
+        .map(([ma]) => ma);
+
+      const truTuiTien = (hoSoChinh.tru_tui_tien || []).map((it) => {
+        const entryTt = {
+          dieu: it.dieu,
+          khoan: it.khoan,
+          ma_tac_dong: it.ma_tac_dong,
+          muc_phat_quy_doi: it.muc_phat_quy_doi || null,
+          trich_ngan: String(it.trich_nguyen_van_ngan || '').slice(0, 170),
+        };
+        if (rule) {
+          const mpHk = hoSoHkdMap?.get(it.norm_id) || null;
+          const mpCn = hoSoCaNhanMap?.get(it.norm_id) || null;
+          entryTt.muc_phat_theo_chu_the = {
+            DOANH_NGHIEP: it.muc_phat_quy_doi || null,
+            HO_KINH_DOANH: mpHk,
+            CA_NHAN: mpCn,
+          };
+        }
+        return entryTt;
+      });
+      const truDanhDu = (hoSoChinh.tru_danh_du_sinh_mang || []).map((it) => ({
+        dieu: it.dieu,
+        khoan: it.khoan,
+        muc_nghiem_trong: Number(it.muc_nghiem_trong || 2),
+        ma_tac_dong: it.ma_tac_dong,
+        trich_ngan: String(it.trich_nguyen_van_ngan || '').slice(0, 170),
+      }));
+      const mucDdMax = truDanhDu.reduce((mx, x) => Math.max(mx, x.muc_nghiem_trong || 0), 0);
+
+      const entry = {
+        actor_mask: masks.actorMask,
+        impact_mask: masks.impactMask,
+        co_tac_dong: coTacDong,
+        quy_tac_he_so: rule ? {
+          base_subject: rule.base_subject || 'CA_NHAN',
+          he_so_to_chuc: rule.org_multiplier,
+          he_so_ho_kd: rule.ho_kd_multiplier,
+          he_so_ca_nhan: rule.indiv_multiplier,
+          trang_thai: rule.status || 'AP_DUNG_CHUAN',
+          ngoai_le_1x_dieu: Array.isArray(rule.exceptions?.shared_dieu) ? rule.exceptions.shared_dieu : [],
+          ngoai_le_1x_khoan: Array.isArray(rule.exceptions?.shared_clauses) ? rule.exceptions.shared_clauses : [],
+        } : null,
+        muc_dd_max: mucDdMax,
+        tru_tui_tien: truTuiTien,
+        tru_danh_du: truDanhDu,
+      };
+      if (outEdges.length || inEdges.length) {
+        entry.sua_doi_cap_dieu = {
+          di: outEdges.slice(0, 8),
+          den: inEdges.slice(0, 8),
+        };
+      }
+      theoSlug[slug] = entry;
+    }
+
+    const thongKeToanKho = normIdx.thongKeTacDongToanKho();
+    const thongKeDoThi = normIdx.thongKe();
+
+    return {
+      phien_ban: phienBan || reg.phien_ban || homNay(),
+      luoc_do_phien_ban: luocDoPhienBan || reg.luoc_do_phien_ban || LUOC_DO_PHIEN_BAN,
+      thoi_diem_dung: thoiDiemDung || null,
+      schema_do_thi: normIdx.schema,
+      phien_ban_do_thi: normIdx.phien_ban_luoc_do,
+      chu_the_tuan_thu: CHU_THE_TUAN_THU_PLHQ.map((a) => ({
+        id: a.id,
+        ma: a.ma,
+        nhom_chu_the: a.nhom_chu_the,
+        bit: a.bit,
+        ten: a.ten,
+      })),
+      danh_muc_co_tac_dong: FLAG_ENTRIES.map(([ma, bit]) => ({
+        ma,
+        bit,
+        tru: ma.startsWith('TT_') ? 'TUI_TIEN' : 'DANH_DU',
+        nhan: NHAN_TAC_DONG_DOANH_NGHIEP[ma] || ma,
+      })),
+      thong_ke: {
+        ...thongKeToanKho,
+        so_van_ban_trong_web: Object.keys(theoSlug).length,
+        so_quy_tac_he_so: thongKeDoThi.so_multiplier_rules || 0,
+        so_canh_do_thi: thongKeDoThi.so_edges || 0,
+      },
+      theo_slug: theoSlug,
+    };
+  } finally {
+    normIdx.close();
+  }
+}
+
 /** Lọc văn bản chưa HET_HIEU_LUC có het_hieu_luc_tu từ `today` đến `today + trong_so_ngay` (mặc định 60 ngày), sắp tăng dần. */
 export function tinhSapHetHieuLuc(reg, { today, trongSoNgay = 60, trong_so_ngay, nguonUyTin } = {}) {
   const rawWindow = trong_so_ngay ?? trongSoNgay;
@@ -356,6 +599,8 @@ export function dungWeb({
 
   let datasets;
   let hsTheoMa = null;
+  let soLoaded = null;
+  const optionalDist = {};
   let nguonDuLieu = 'dist';
   const du5TepDist = existsSync(inDist) && TEP_DU_LIEU.every((f) => existsSync(join(inDist, f)));
 
@@ -371,9 +616,16 @@ export function dungWeb({
     if (existsSync(hsTheoMaPath)) {
       hsTheoMa = docJson(hsTheoMaPath);
     }
+    const thuTucPath = join(inDist, 'thu-tuc.json');
+    if (existsSync(thuTucPath)) optionalDist.thuTucDist = docJson(thuTucPath);
+    const pvtmPath = join(inDist, 'pvtm.json');
+    if (existsSync(pvtmPath)) optionalDist.pvtmDist = docJson(pvtmPath);
+    const ftaPath = join(inDist, 'xuat-xu-fta.json');
+    if (existsSync(ftaPath)) optionalDist.xuatXuFtaDist = docJson(ftaPath);
   } else if (existsSync(join(baseRoot, 'registry', 'van-ban'))) {
     nguonDuLieu = 'in-memory';
     const so = napSo(baseRoot);
+    soLoaded = so;
     const reg = dungJson(so, ngayDung);
     const { index: wikiIndex, chunks: wikiChunks } = dungWikiDist(so, baseRoot, ngayDung);
     const dieuKhoan = dungDieuKhoan(so, baseRoot, ngayDung);
@@ -382,6 +634,9 @@ export function dungWeb({
     if (chiMuc.van_ban.length) {
       hsTheoMa = dungChiMucTheoMa(chiMuc);
     }
+    optionalDist.thuTucDist = dungThuTucChuyenNganh(so, baseRoot, ngayDung);
+    optionalDist.pvtmDist = dungPhongVeThuongMai(so, baseRoot, ngayDung);
+    optionalDist.xuatXuFtaDist = dungXuatXuFta(so, baseRoot, ngayDung);
     datasets = {
       'registry.json': reg,
       'wiki-index.json': wikiIndex,
@@ -408,6 +663,15 @@ export function dungWeb({
     today: today || regGon.phien_ban || ngayDung,
     nguonUyTin: taiNguonUyTin(baseRoot),
   });
+  const tacDongDoanhNghiep = dungTacDongDoanhNghiepWeb({
+    root: baseRoot,
+    so: soLoaded,
+    datasets,
+    optionalDist,
+    phienBan: meta.phien_ban,
+    luocDoPhienBan: meta.luoc_do_phien_ban,
+    thoiDiemDung: meta.thoi_diem_dung,
+  });
 
   const { index: dieuKhoanIndex, shards: dieuKhoanShards } = chiaManhDieuKhoan(datasets['dieu-khoan.json']);
 
@@ -420,6 +684,7 @@ export function dungWeb({
     'cas-index.json': datasets['cas-index.json'],
     'hs-policy.json': hsPolicy,
     'sap-het-hieu-luc.json': sapHetHieuLuc,
+    'tac-dong-doanh-nghiep.json': tacDongDoanhNghiep,
   };
 
   const dataOutDir = join(targetOut, 'data');

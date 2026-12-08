@@ -8,10 +8,49 @@
     dk: 10,
     cas: 50,
     hs: 15,
+    sodo: 12,
   };
 
-  const VALID_TABS = ['hieu-luc', 'wiki', 'dieu-khoan', 'cas', 'chinh-sach-hs'];
+  const VALID_TABS = ['hieu-luc', 'wiki', 'dieu-khoan', 'cas', 'chinh-sach-hs', 'so-do-dn'];
   const GHI_NGUON_CC_BY = 'Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0).';
+
+  const ACTOR_MASK_MAP = {
+    DOANH_NGHIEP: 0x1f,
+    DN_XNK_THUONG_MAI: 0x01,
+    DN_GIA_CONG_SXXK_DNCX: 0x02,
+    DN_UU_TIEN_AEO: 0x04,
+    DAI_LY_HAI_QUAN: 0x08,
+    DN_KHO_BAI_CANG_VAN_TAI: 0x10,
+    HO_KINH_DOANH: 0x20,
+    CA_NHAN: 0x40,
+    PHAP_NHAN_THUONG_MAI_HS: 0x80,
+  };
+
+  const TEN_CHU_THE = {
+    DOANH_NGHIEP: 'Doanh nghiệp / Tổ chức',
+    DN_XNK_THUONG_MAI: 'DN XNK thương mại',
+    DN_GIA_CONG_SXXK_DNCX: 'DN Gia công / SXXK / DNCX',
+    DN_UU_TIEN_AEO: 'DN Ưu tiên (AEO)',
+    DAI_LY_HAI_QUAN: 'Đại lý hải quan',
+    DN_KHO_BAI_CANG_VAN_TAI: 'DN Kho bãi / Cảng / Vận tải',
+    HO_KINH_DOANH: 'Hộ kinh doanh',
+    CA_NHAN: 'Cá nhân',
+    PHAP_NHAN_THUONG_MAI_HS: 'Pháp nhân thương mại (BLHS)',
+  };
+
+  const TEN_CO_TAC_DONG_NGAN = {
+    TT_01_PHAT_TIEN_TO_CHUC: 'Phạt tiền Tổ chức/DN',
+    TT_02_TRUY_THU_CHAM_NOP_AN_DINH: 'Truy thu / Chậm nộp / Ấn định thuế',
+    TT_03_TANG_VAT_TICH_THU_TIEU_HUY_TAI_XUAT: 'Tịch thu / Tái xuất / Tiêu hủy',
+    TT_04_BAC_CO_MAT_UU_DAI_FTA: 'Bác C/O / Mất ưu đãi FTA',
+    TT_05_AP_THUE_PVTM: 'Áp thuế PVTM',
+    TT_06_KET_THONG_QUAN_LUU_KHO_KY_QUY: 'Dừng giải phóng hàng / Ký quỹ',
+    DD_01_HA_BAC_TUAN_THU_LUONG_DO: 'Hạ bậc tuân thủ / Luồng Đỏ',
+    DD_02_DINH_CHI_THU_HOI_AEO_GIAY_PHEP: 'Tước GP / AEO / Đại lý HQ',
+    DD_03_CONG_KHAI_VI_PHAM_NO_THUE: 'Công khai vi phạm / Nợ thuế',
+    DD_04_CUONG_CHE_DUNG_THU_TUC_HOA_DON_XUAT_CANH: 'Cưỡng chế thủ tục / Hóa đơn / Xuất cảnh',
+    DD_05_KHOI_TO_HINH_SU_PHAP_NHAN: 'Khởi tố hình sự Pháp nhân',
+  };
 
   const TEN_LOAI_TAC_DONG = {
     GIAY_PHEP: 'Giấy phép',
@@ -208,8 +247,10 @@
       loai: '',
       nhanh: '',
       taiNgay: '',
+      chuThe: '',
       onlyRel: false,
       onlyExpiring: false,
+      onlyDn: false,
       page: 1,
       highlightDoc: '',
       highlightSlug: '',
@@ -220,6 +261,7 @@
     dk: { q: '', tier: '', docKey: '', taiNgay: '', dieuFilter: '', pendingRoute: null, missingRoute: null, page: 1, expandedDocs: {} },
     cas: { q: '', phuLuc: '', casMode: 'all', page: 1 },
     hs: { q: '', tinhTrang: '', loaiTacDong: '', page: 1 },
+    sodo: { q: '', chuThe: 'DOANH_NGHIEP', co: '', selectedSlug: '', page: 1 },
   };
 
   function esc(v) {
@@ -412,6 +454,28 @@
         window.scrollTo({ top: 0, behavior: 'smooth' });
       });
     });
+    containerEl.querySelectorAll('[data-open-sodo]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const slug = btn.getAttribute('data-open-sodo') || '';
+        if (!slug) return;
+        applyHashRoute(`#sodo=${encodeURIComponent(slug)}`, { updateHash: true, push: true });
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    });
+    containerEl.querySelectorAll('[data-sodo-select]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const ref = btn.getAttribute('data-sodo-select') || '';
+        if (!ref) return;
+        const reg = state.cache.registry;
+        const matched = reg?._byKey?.get(normDocNo(ref))
+          || (reg?.van_ban || []).find((x) => x.slug === ref);
+        const targetSlug = matched?.slug || ref;
+        state.sodo.selectedSlug = targetSlug;
+        setUrlHash(`#sodo=${encodeURIComponent(targetSlug)}`, true);
+        renderTabSoDoDn();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    });
     containerEl.querySelectorAll('[data-copy-link]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const hash = btn.getAttribute('data-copy-link') || '';
@@ -525,6 +589,7 @@
       'reg-loai': state.reg.loai,
       'reg-nhanh': state.reg.nhanh,
       'reg-tai-ngay': state.reg.taiNgay || '',
+      'reg-chu-the': state.reg.chuThe || '',
     };
     for (const [id, val] of Object.entries(map)) {
       const el = document.getElementById(id);
@@ -534,6 +599,8 @@
     if (relEl) relEl.checked = Boolean(state.reg.onlyRel);
     const expEl = document.getElementById('reg-only-expiring');
     if (expEl) expEl.checked = Boolean(state.reg.onlyExpiring);
+    const dnEl = document.getElementById('reg-only-dn');
+    if (dnEl) dnEl.checked = Boolean(state.reg.onlyDn);
   }
 
   function jumpToDoc(soHieu) {
@@ -544,8 +611,10 @@
     state.reg.muc = '';
     state.reg.loai = '';
     state.reg.nhanh = '';
+    state.reg.chuThe = '';
     state.reg.onlyRel = false;
     state.reg.onlyExpiring = false;
+    state.reg.onlyDn = false;
     state.reg.page = 1;
     state.reg.highlightDoc = normDocNo(matched?.so_hieu || soHieu);
     state.reg.highlightSlug = matched?.slug || '';
@@ -556,6 +625,154 @@
     const targetHash = matched?.slug ? `#vb=${encodeURIComponent(matched.slug)}` : '#tab=hieu-luc';
     activateTab('hieu-luc', { updateHash: true, hashStr: targetHash, push: Boolean(matched?.slug) });
     window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  async function loadTacDongDoanhNghiep() {
+    if (state.cache.tacDongDn !== undefined) return state.cache.tacDongDn;
+    try {
+      const data = await fetchJson('tacDongDn', 'data/tac-dong-doanh-nghiep.json');
+      return data;
+    } catch {
+      state.cache.tacDongDn = null;
+      return null;
+    }
+  }
+
+  function docMatchesChuThe(td, chuThe) {
+    if (!chuThe) return true;
+    if (!td) return false;
+    const reqMask = ACTOR_MASK_MAP[chuThe];
+    if (!reqMask) return true;
+    return (Number(td.actor_mask || 0) & reqMask) !== 0;
+  }
+
+  function svgFlowArrowHtml() {
+    return '<svg class="sodo-arrow-svg" viewBox="0 0 28 24" aria-hidden="true"><path d="M2 12h20m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  }
+
+  function formatActorsInline(actorMask) {
+    const mask = Number(actorMask || 0);
+    if (!mask) return [];
+    const labels = [];
+    if ((mask & 0x1f) !== 0) labels.push('Doanh nghiệp');
+    if ((mask & 0x20) !== 0) labels.push('Hộ kinh doanh');
+    if ((mask & 0x40) !== 0) labels.push('Cá nhân');
+    if ((mask & 0x80) !== 0) labels.push('Pháp nhân BLHS');
+    return labels;
+  }
+
+  function renderSoDoQuanHeBlock(d, td, { interactiveSodo = false } = {}) {
+    const leftGroups = [];
+    const rightGroups = [];
+    const outSuaDoiMap = new Map((td?.sua_doi_cap_dieu?.di || []).map((x) => [normDocNo(x.so_hieu_dich), x]));
+    const inSuaDoiMap = new Map((td?.sua_doi_cap_dieu?.den || []).map((x) => [normDocNo(x.so_hieu_nguon), x]));
+
+    const renderChips = (arr, isReverse, mapDieu) => arr.map((rawItem) => {
+      const soHieu = typeof rawItem === 'string'
+        ? rawItem
+        : (isReverse ? (rawItem.tu || rawItem.so_hieu) : rawItem.so_hieu);
+      const sdInfo = mapDieu?.get(normDocNo(soHieu));
+      const parts = [];
+      if (typeof rawItem === 'object' && rawItem) {
+        if (rawItem.pham_vi) parts.push(esc(rawItem.pham_vi));
+        if (rawItem.tu_ngay) parts.push(`từ ${esc(rawItem.tu_ngay)}`);
+      }
+      if (sdInfo?.so_tac_dong) {
+        parts.push(`sửa ${fmtNum(sdInfo.so_tac_dong)} điểm/điều`);
+      }
+      const extra = parts.length ? ` <span class="text-soft">(${parts.join(' · ')})</span>` : '';
+      const attrAction = interactiveSodo
+        ? `data-sodo-select="${esc(soHieu)}"`
+        : `data-jump-doc="${esc(soHieu)}"`;
+      return `<button type="button" class="sodo-node-btn" ${attrAction}><span>${esc(soHieu)}</span>${extra}</button>`;
+    }).join('');
+
+    for (const [k, label] of Object.entries(TEN_QUAN_HE_DI)) {
+      const arr = d.quan_he?.[k];
+      if (!Array.isArray(arr) || !arr.length) continue;
+      leftGroups.push(`<div><strong>${esc(label)}:</strong><div class="sodo-node-list">${renderChips(arr, false, outSuaDoiMap)}</div></div>`);
+    }
+    for (const [k, label] of Object.entries(TEN_QUAN_HE_NGUOC)) {
+      const arr = d.quan_he_nguoc?.[k];
+      if (!Array.isArray(arr) || !arr.length) continue;
+      rightGroups.push(`<div><strong>${esc(label)}:</strong><div class="sodo-node-list">${renderChips(arr, true, inSuaDoiMap)}</div></div>`);
+    }
+
+    if (!leftGroups.length && !rightGroups.length) return '';
+
+    const sodoBtn = !interactiveSodo && d.slug
+      ? `<button type="button" class="btn-small" data-open-sodo="${esc(d.slug)}">🕸️ Xem sơ đồ &amp; kiểm kỹ DN</button>`
+      : '';
+
+    return `
+      <div class="sodo-mini-flow">
+        <div class="sodo-mini-header">
+          <span>Sơ đồ Phả hệ &amp; Quan hệ văn bản</span>
+          ${sodoBtn}
+        </div>
+        <div class="sodo-flow-grid">
+          <div class="sodo-lane">
+            <div class="sodo-lane-title">Tiền nhiệm / Tác động đi</div>
+            ${leftGroups.length ? leftGroups.join('') : '<span class="text-soft">Không có dẫn chiếu gốc trực tiếp</span>'}
+          </div>
+          ${svgFlowArrowHtml()}
+          <div class="sodo-lane sodo-lane-center">
+            <div class="sodo-lane-title">Văn bản đang xem</div>
+            <div><strong>${esc(d.so_hieu)}</strong></div>
+            <div class="text-soft">${esc(TEN_TINH_TRANG[d.tinh_trang] || d.tinh_trang || '')}</div>
+          </div>
+          ${svgFlowArrowHtml()}
+          <div class="sodo-lane">
+            <div class="sodo-lane-title">Kế nhiệm / Bị tác động bởi</div>
+            ${rightGroups.length ? rightGroups.join('') : '<span class="text-soft">Chưa bị thay thế / sửa đổi</span>'}
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderDnImpactStrip(d, td) {
+    if (!td) return '';
+    const actors = formatActorsInline(td.actor_mask);
+    const rule = td.quy_tac_he_so;
+    const ruleBadge = rule
+      ? (Number(rule.he_so_to_chuc) === 2
+        ? '<span class="badge badge-warn">Phạt Tổ chức: x2 Cá nhân</span>'
+        : `<span class="badge badge-tier-a">Mức phạt trực tiếp ${esc(rule.he_so_to_chuc || 1)}x cho Tổ chức</span>`)
+      : '';
+    const ttFlags = (td.co_tac_dong || []).filter((c) => c.startsWith('TT_'));
+    const ddFlags = (td.co_tac_dong || []).filter((c) => c.startsWith('DD_'));
+    const topTt = td.tru_tui_tien?.[0];
+    const topDd = td.tru_danh_du?.[0];
+
+    const jumpBtns = [];
+    if (d.slug && topTt?.dieu != null) {
+      jumpBtns.push(`<button type="button" class="btn-link" data-jump-dk="${esc(`${d.slug}:${topTt.dieu}`)}">Túi tiền: Điều ${esc(topTt.dieu)}</button>`);
+    }
+    if (d.slug && topDd?.dieu != null && topDd.dieu !== topTt?.dieu) {
+      jumpBtns.push(`<button type="button" class="btn-link" data-jump-dk="${esc(`${d.slug}:${topDd.dieu}`)}">Danh dự: Điều ${esc(topDd.dieu)}</button>`);
+    }
+    if (d.slug) {
+      jumpBtns.push(`<button type="button" class="btn-link" data-open-sodo="${esc(d.slug)}">Kiểm kỹ 2 trụ DN ↗</button>`);
+    }
+
+    return `
+      <div class="dn-impact-strip">
+        <div class="dn-impact-head">
+          <strong>Thực thể &amp; 2 Trụ Kiểm Kỹ DN:</strong>
+          ${actors.map((a) => `<span class="badge badge-soft">${esc(a)}</span>`).join('')}
+          ${ruleBadge}
+          ${ttFlags.length ? `<span class="badge badge-pillar-money">Túi tiền (${ttFlags.length} cờ)</span>` : ''}
+          ${ddFlags.length ? `<span class="badge badge-pillar-honor">Danh dự (${ddFlags.length} cờ · Mức ${esc(td.muc_dd_max || 2)})</span>` : ''}
+        </div>
+        ${(ttFlags.length || ddFlags.length) ? `
+          <div class="text-soft">
+            ${[...ttFlags, ...ddFlags].slice(0, 4).map((c) => esc(TEN_CO_TAC_DONG_NGAN[c] || c)).join(' · ')}
+          </div>
+        ` : ''}
+        ${jumpBtns.length ? `<div class="dn-impact-head">${jumpBtns.join(' · ')}</div>` : ''}
+      </div>
+    `;
   }
 
   // ==================== CẢNH BÁO SẮP HẾT HIỆU LỰC ====================
@@ -613,8 +830,11 @@
       muc: '',
       loai: '',
       nhanh: '',
+      taiNgay: '',
+      chuThe: '',
       onlyRel: false,
       onlyExpiring: true,
+      onlyDn: false,
       page: 1,
       highlightDoc: '',
       highlightSlug: '',
@@ -820,7 +1040,8 @@
 
     const qNorm = normText(state.reg.q);
     const qDoc = normDocNo(state.reg.q);
-    const { tinhTrang, muc, loai, nhanh, onlyRel, onlyExpiring } = state.reg;
+    const { tinhTrang, muc, loai, nhanh, chuThe, onlyRel, onlyExpiring, onlyDn } = state.reg;
+    const tdBySlug = state.cache.tacDongDn?.theo_slug || {};
 
     let filtered = state.reg.missingSlug ? [] : docs.filter((d) => {
       const effTt = getEffStatus(d).tinh_trang;
@@ -831,6 +1052,9 @@
       if (nhanh && !(d.nhanh || []).some((n) => n === nhanh || n.startsWith(`${nhanh}/`))) return false;
       if (onlyRel && !d._hasRel) return false;
       if (onlyExpiring && !getExp(d)) return false;
+      const td = d.slug ? tdBySlug[d.slug] : null;
+      if (chuThe && !docMatchesChuThe(td, chuThe)) return false;
+      if (onlyDn && !(td && (td.impact_mask > 0 || td.quy_tac_he_so))) return false;
       if (qNorm) {
         const matchSearch = d._search.includes(qNorm)
           || (qDoc && (d._docKey.includes(qDoc) || d._altKeys.some((k) => k.includes(qDoc))));
@@ -894,32 +1118,9 @@
         || (state.reg.highlightDoc && d._docKey === state.reg.highlightDoc)
       );
       const vbHash = `#vb=${encodeURIComponent(d.slug || d.so_hieu)}`;
-
-      const qhDiHtml = [];
-      for (const [k, label] of Object.entries(TEN_QUAN_HE_DI)) {
-        const arr = d.quan_he?.[k];
-        if (!Array.isArray(arr) || !arr.length) continue;
-        const items = arr.map((rawItem) => {
-          if (typeof rawItem === 'string') return renderQuanHeItem(rawItem);
-          return renderQuanHeItem(rawItem.so_hieu, rawItem);
-        }).join('');
-        qhDiHtml.push(`<div><strong>${esc(label)}:</strong><ul class="rel-list">${items}</ul></div>`);
-      }
-
-      const qhNguocHtml = [];
-      for (const [k, label] of Object.entries(TEN_QUAN_HE_NGUOC)) {
-        const arr = d.quan_he_nguoc?.[k];
-        if (!Array.isArray(arr) || !arr.length) continue;
-        const items = arr.map((e) => renderQuanHeItem(e.tu || e.so_hieu, e)).join('');
-        qhNguocHtml.push(`<div><strong>${esc(label)}:</strong><ul class="rel-list">${items}</ul></div>`);
-      }
-
-      const relBlock = (qhDiHtml.length || qhNguocHtml.length) ? `
-        <div class="rel-grid">
-          ${qhDiHtml.length ? `<div class="rel-box"><div class="rel-heading">Quan hệ chiều đi (văn bản này tác động)</div>${qhDiHtml.join('')}</div>` : ''}
-          ${qhNguocHtml.length ? `<div class="rel-box rel-box-reverse"><div class="rel-heading">Quan hệ ngược (bị văn bản khác tác động)</div>${qhNguocHtml.join('')}</div>` : ''}
-        </div>
-      ` : '';
+      const td = d.slug ? tdBySlug[d.slug] : null;
+      const relBlock = renderSoDoQuanHeBlock(d, td, { interactiveSodo: false });
+      const dnStrip = renderDnImpactStrip(d, td);
 
       const nguonLinks = (d.nguon || []).map((n) => {
         const u = safeUrl(n.url);
@@ -963,6 +1164,7 @@
           </div>
           ${nhanhChips ? `<div class="tag-row">${nhanhChips}</div>` : ''}
           ${d.ghi_chu ? `<div class="card-note">${esc(d.ghi_chu)}</div>` : ''}
+          ${dnStrip}
           ${relBlock}
           <div class="source-row">
             <strong>Nguồn gốc:</strong>
@@ -2170,6 +2372,313 @@
     });
   }
 
+  // ==================== TAB 6: SƠ ĐỒ QUAN HỆ & TÁC ĐỘNG DOANH NGHIỆP ====================
+  function layNhanCoTheoChuThe(ma, chuThe, defaultNhan) {
+    if (ma === 'TT_01_PHAT_TIEN_TO_CHUC') {
+      if (chuThe === 'CA_NHAN') return 'Phạt tiền áp dụng cho Cá nhân';
+      if (chuThe === 'HO_KINH_DOANH') return 'Phạt tiền áp dụng cho Hộ kinh doanh';
+    }
+    if (ma === 'DD_05_KHOI_TO_HINH_SU_PHAP_NHAN' && chuThe === 'CA_NHAN') {
+      return 'Rủi ro chuyển hồ sơ truy cứu trách nhiệm hình sự cá nhân (BLHS)';
+    }
+    return defaultNhan || TEN_CO_TAC_DONG_NGAN[ma] || ma;
+  }
+
+  function kiemNgoaiLe1xDieuKhoan(item, rule) {
+    if (!rule || item?.dieu == null) return false;
+    const dieuNum = Number(item.dieu);
+    if (Array.isArray(rule.ngoai_le_1x_dieu) && rule.ngoai_le_1x_dieu.includes(dieuNum)) {
+      return true;
+    }
+    if (item.khoan != null && Array.isArray(rule.ngoai_le_1x_khoan)) {
+      return rule.ngoai_le_1x_khoan.includes(`${dieuNum}:${Number(item.khoan)}`);
+    }
+    return false;
+  }
+
+  function renderMucPhatTheoChuTheHtml(item, rule, chuThe) {
+    const actorBucket = chuThe === 'HO_KINH_DOANH'
+      ? 'HO_KINH_DOANH'
+      : chuThe === 'CA_NHAN'
+        ? 'CA_NHAN'
+        : 'DOANH_NGHIEP';
+    const precomputed = item?.muc_phat_theo_chu_the?.[actorBucket] || null;
+    const rawRange = precomputed || item?.muc_phat_quy_doi;
+    const isExempt = kiemNgoaiLe1xDieuKhoan(item, rule)
+      || (item?.muc_phat_theo_chu_the?.DOANH_NGHIEP?.he_so_ap_dung === 1
+        && item?.muc_phat_theo_chu_the?.CA_NHAN?.he_so_ap_dung === 1);
+    const isIndiv = actorBucket === 'CA_NHAN' || actorBucket === 'HO_KINH_DOANH';
+
+    let minVal = rawRange?.min_vnd ?? rawRange?.min_to_chuc_vnd ?? rawRange?.min_raw ?? null;
+    let maxVal = rawRange?.max_vnd ?? rawRange?.max_to_chuc_vnd ?? rawRange?.max_raw ?? null;
+    let appliedMult = precomputed?.he_so_ap_dung ?? rawRange?.he_so_ap_dung ?? null;
+
+    if (!precomputed && (minVal != null || maxVal != null) && rule?.trang_thai === 'VERIFIED_SOURCE') {
+      const targetMult = isExempt
+        ? 1
+        : (chuThe === 'CA_NHAN' ? rule.he_so_ca_nhan : chuThe === 'HO_KINH_DOANH' ? rule.he_so_ho_kd : rule.he_so_to_chuc);
+      const baseMult = rawRange?.he_so_ap_dung ?? (kiemNgoaiLe1xDieuKhoan(item, rule) ? 1 : rule.he_so_to_chuc) ?? 1;
+      if (targetMult != null && baseMult && Number(targetMult) !== Number(baseMult)) {
+        const ratio = Number(targetMult) / Number(baseMult);
+        if (minVal != null) minVal = Math.round(Number(minVal) * ratio);
+        if (maxVal != null) maxVal = Math.round(Number(maxVal) * ratio);
+      }
+      appliedMult = targetMult ?? appliedMult;
+    }
+
+    const parts = [];
+    if (minVal != null || maxVal != null) {
+      const lo = minVal != null ? `${fmtNum(Number(minVal))} đ` : '';
+      const hi = maxVal != null ? `${fmtNum(Number(maxVal))} đ` : '';
+      const span = lo && hi && lo !== hi ? `${lo} – ${hi}` : (lo || hi);
+      if (span) {
+        let note = ' (mức cố định trực tiếp)';
+        if (isExempt && (Number(rule?.he_so_to_chuc) === 2 || Number(rule?.he_so_ca_nhan) === 0.5)) {
+          note = ' (ngoại lệ 1× chung Tổ chức & Cá nhân)';
+        } else if (appliedMult === 0.5) {
+          note = ' (mức Cá nhân/HKĐ = 0,5× Tổ chức)';
+        } else if (appliedMult === 2) {
+          note = ' (đã quy đổi mức Tổ chức ×2)';
+        } else if (isIndiv && Number(rule?.he_so_to_chuc) === 2 && !isExempt) {
+          note = ' (mức Cá nhân/HKĐ = 1/2 Tổ chức)';
+        } else if (!isIndiv && appliedMult === 1 && Number(rule?.he_so_to_chuc) === 1) {
+          note = ' (mức cố định trực tiếp Tổ chức 1×)';
+        }
+        parts.push(`<span class="badge badge-pillar-money">${esc(span)}${esc(note)}</span>`);
+      }
+    }
+    const pcts = rawRange?.ty_le_phan_tram || item?.muc_phat_quy_doi?.ty_le_phan_tram;
+    const soLan = rawRange?.so_lan_thue || item?.muc_phat_quy_doi?.so_lan_thue;
+    if (Array.isArray(pcts) && pcts.length) {
+      parts.push(`<span class="badge badge-warn">Phạt ${esc(pcts.join(' / '))}% thuế thiếu/trốn</span>`);
+    }
+    if (Array.isArray(soLan) && soLan.length) {
+      parts.push(`<span class="badge badge-warn">Phạt ${esc(soLan.join(' / '))} lần tiền thuế</span>`);
+    }
+    return parts.join(' ');
+  }
+
+  function renderTabSoDoDn() {
+    const statsEl = document.getElementById('sodo-stats');
+    const graphEl = document.getElementById('sodo-graph-stage');
+    const impactEl = document.getElementById('sodo-impact-stage');
+    const summaryEl = document.getElementById('sodo-summary');
+    const listEl = document.getElementById('sodo-list');
+    const pagerEl = document.getElementById('sodo-pager');
+    if (!listEl || !graphEl || !impactEl) return;
+
+    const reg = state.cache.registry;
+    const tdData = state.cache.tacDongDn;
+    if (!reg) return;
+    prepareRegistry(reg);
+
+    const tdBySlug = tdData?.theo_slug || {};
+    const docs = reg.van_ban || [];
+    const tk = tdData?.thong_ke || {};
+    const flagsMetaMap = new Map((tdData?.danh_muc_co_tac_dong || []).map((f) => [f.ma, f]));
+
+    if (statsEl) {
+      statsEl.innerHTML = `
+        <div class="stat-tile"><div class="stat-num">${fmtNum(tk.so_van_ban_trong_web ?? Object.keys(tdBySlug).length)}</div><div class="stat-label">VB tác động DN &amp; quan hệ</div></div>
+        <div class="stat-tile"><div class="stat-num">${fmtNum(tk.tong_menh_de_ap_dung_doanh_nghiep ?? 0)}</div><div class="stat-label">Mệnh đề áp dụng DN</div></div>
+        <div class="stat-tile"><div class="stat-num">${fmtNum(tk.so_quy_tac_he_so ?? 0)}</div><div class="stat-label">Quy tắc hệ số phạt x1/x2</div></div>
+        <div class="stat-tile"><div class="stat-num">${fmtNum(tk.so_canh_do_thi ?? 0)}</div><div class="stat-label">Cạnh đồ thị quy phạm</div></div>
+      `;
+    }
+
+    const qNorm = normText(state.sodo.q);
+    const qDoc = normDocNo(state.sodo.q);
+    const chuThe = state.sodo.chuThe || 'DOANH_NGHIEP';
+    const coFilter = state.sodo.co || '';
+
+    const docWithTd = docs.filter((d) => {
+      const td = d.slug ? tdBySlug[d.slug] : null;
+      return Boolean(td && (td.impact_mask > 0 || td.quy_tac_he_so || td.sua_doi_cap_dieu || d._hasRel));
+    });
+
+    const filtered = docWithTd.filter((d) => {
+      const td = tdBySlug[d.slug];
+      if (!td) return false;
+      if (chuThe && td.actor_mask > 0 && !docMatchesChuThe(td, chuThe)) return false;
+      if (coFilter === 'TUI_TIEN' && !(td.co_tac_dong || []).some((c) => c.startsWith('TT_'))) return false;
+      if (coFilter === 'DANH_DU' && !(td.co_tac_dong || []).some((c) => c.startsWith('DD_'))) return false;
+      if (coFilter && coFilter !== 'TUI_TIEN' && coFilter !== 'DANH_DU' && !(td.co_tac_dong || []).includes(coFilter)) return false;
+      if (qNorm) {
+        const extraTxt = normText([
+          ...(td.tru_tui_tien || []).map((x) => x.trich_ngan),
+          ...(td.tru_danh_du || []).map((x) => x.trich_ngan),
+        ].join(' '));
+        const match = d._search.includes(qNorm)
+          || extraTxt.includes(qNorm)
+          || (qDoc && (d._docKey.includes(qDoc) || d._altKeys.some((k) => k.includes(qDoc))));
+        if (!match) return false;
+      }
+      return true;
+    });
+
+    const selectedSlug = state.sodo.selectedSlug;
+    let selectedDoc = null;
+    if (selectedSlug) {
+      const selKey = normDocNo(selectedSlug);
+      selectedDoc = filtered.find((d) => d.slug === selectedSlug || d._docKey === selKey)
+        || docs.find((d) => d.slug === selectedSlug || d._docKey === selKey)
+        || null;
+    }
+    if (!selectedDoc && !selectedSlug && filtered.length) {
+      selectedDoc = filtered[0];
+    }
+
+    if (selectedDoc) {
+      const selTd = selectedDoc.slug ? tdBySlug[selectedDoc.slug] : null;
+      const flowHtml = renderSoDoQuanHeBlock(selectedDoc, selTd, { interactiveSodo: true })
+        || '<div class="text-soft">Văn bản này chưa có cạnh quan hệ thay thế / sửa đổi chéo với văn bản khác.</div>';
+      const actors = selTd ? formatActorsInline(selTd.actor_mask) : [];
+      const rule = selTd?.quy_tac_he_so;
+      const exemptTxt = (rule?.ngoai_le_1x_dieu?.length)
+        ? ` (ngoại lệ 1× ở Điều ${rule.ngoai_le_1x_dieu.join(', ')})`
+        : '';
+      const ruleLabel = rule
+        ? (rule.trang_thai !== 'VERIFIED_SOURCE'
+          ? `Chưa xác minh tự động (${rule.trang_thai || 'UNVERIFIED'}) — đối chiếu nguyên văn`
+          : (chuThe === 'CA_NHAN' || chuThe === 'HO_KINH_DOANH')
+            ? (rule.base_subject === 'TO_CHUC'
+              ? `Áp dụng mức ${TEN_CHU_THE[chuThe] || chuThe}: 0,5× mức Tổ chức${exemptTxt}`
+              : `Áp dụng trực tiếp 1× mức gốc Cá nhân (= 1/2 Tổ chức)${exemptTxt}`)
+            : (Number(rule.he_so_to_chuc) === 2
+              ? `Áp hệ số phạt Tổ chức ×2 Cá nhân (nguyên văn nền: ${rule.base_subject || 'CA_NHAN'})${exemptTxt}`
+              : `Áp trực tiếp ${rule.he_so_to_chuc || 1}× cho Tổ chức / Doanh nghiệp${exemptTxt}`))
+        : 'Chưa phát hiện điều khoản nhân hệ số xử phạt';
+
+      graphEl.innerHTML = `
+        <div class="sodo-stage-card">
+          <div class="card-header">
+            <div class="card-title-group">
+              <span class="doc-code">${esc(selectedDoc.so_hieu)}</span>
+              ${badgeTinhTrang(selectedDoc.tinh_trang)}
+              ${badgeMucXacMinh(selectedDoc.xac_minh?.muc)}
+            </div>
+            <div class="card-badges">
+              <button type="button" class="btn-small" data-jump-doc="${esc(selectedDoc.so_hieu)}">Xem hồ sơ Tab 1</button>
+              ${selectedDoc.slug ? `<button type="button" class="btn-small" data-jump-dk="${esc(selectedDoc.slug)}">Đọc điều khoản bậc A</button>` : ''}
+              <button type="button" class="btn-small btn-copy" data-copy-link="${esc(`#sodo=${encodeURIComponent(selectedDoc.slug || selectedDoc.so_hieu)}`) }">🔗 Sao chép liên kết</button>
+            </div>
+          </div>
+          <h2 class="card-title">${esc(selectedDoc.ten)}</h2>
+          <div class="meta-row">
+            <span><strong>Chủ thể đang xem:</strong> ${esc(TEN_CHU_THE[chuThe] || chuThe)}</span>
+            <span><strong>Chủ thể văn bản điều chỉnh:</strong> ${actors.length ? esc(actors.join(', ')) : 'Theo phạm vi chuyên ngành'}</span>
+            <span><strong>Quy tắc hệ số:</strong> ${esc(ruleLabel)}</span>
+          </div>
+          ${flowHtml}
+        </div>
+      `;
+
+      const ttList = selTd?.tru_tui_tien || [];
+      const ddList = selTd?.tru_danh_du || [];
+      const renderPillarRow = (it, isHonor) => {
+        const flagsHtml = (it.ma_tac_dong || []).map((ma) => {
+          const nhanGoc = flagsMetaMap.get(ma)?.nhan || TEN_CO_TAC_DONG_NGAN[ma] || ma;
+          const nhan = layNhanCoTheoChuThe(ma, chuThe, nhanGoc);
+          return `<span class="badge ${isHonor ? 'badge-pillar-honor' : 'badge-pillar-money'}">${esc(nhan)}</span>`;
+        }).join(' ');
+        const dieuBadge = it.dieu != null
+          ? `<button type="button" class="btn-link" data-jump-dk="${esc(`${selectedDoc.slug}:${it.dieu}`)}">Điều ${esc(it.dieu)}${it.khoan != null ? ` khoản ${esc(it.khoan)}` : ''} ↗</button>`
+          : '<span class="text-soft">Quy định chung</span>';
+        const severityBadge = isHonor
+          ? `<span class="badge badge-expired">Mức ${esc(it.muc_nghiem_trong || 2)}</span>`
+          : renderMucPhatTheoChuTheHtml(it, rule, chuThe);
+        return `
+          <div class="pillar-item">
+            <div class="pillar-item-head">
+              <div>${dieuBadge}</div>
+              <div>${severityBadge}</div>
+            </div>
+            <div class="card-badges" style="margin-bottom:0.35rem">${flagsHtml}</div>
+            ${it.trich_ngan ? `<div class="text-soft">${esc(it.trich_ngan)}${it.trich_ngan.length >= 165 ? '…' : ''}</div>` : ''}
+          </div>
+        `;
+      };
+
+      impactEl.innerHTML = `
+        <div class="sodo-pillars-grid">
+          <div class="pillar-box pillar-box-money">
+            <h3 class="pillar-title">
+              <span>💰 Trụ Túi Tiền (${esc(TEN_CHU_THE[chuThe] || chuThe)})</span>
+              <span class="badge badge-pillar-money">${fmtNum(ttList.length)} điều khoản tiêu biểu</span>
+            </h3>
+            ${ttList.length
+              ? ttList.map((it) => renderPillarRow(it, false)).join('')
+              : '<div class="empty-state">Chưa ghi nhận chế tài phạt tiền / truy thu / bác C/O / PVTM trong chỉ mục trích xuất của văn bản này.</div>'}
+          </div>
+          <div class="pillar-box pillar-box-honor">
+            <h3 class="pillar-title">
+              <span>🛡️ Trụ Danh Dự &amp; Sinh Mạng Pháp Lý</span>
+              <span class="badge badge-pillar-honor">${fmtNum(ddList.length)} điều khoản tiêu biểu</span>
+            </h3>
+            ${ddList.length
+              ? ddList.map((it) => renderPillarRow(it, true)).join('')
+              : '<div class="empty-state">Chưa ghi nhận chế tài Luồng Đỏ / tước giấy phép / cưỡng chế / hình sự pháp nhân ở văn bản này.</div>'}
+          </div>
+        </div>
+      `;
+    } else {
+      graphEl.innerHTML = selectedSlug
+        ? `<div class="empty-state">Không tìm thấy văn bản <code>${esc(selectedSlug)}</code> trong dữ liệu sơ đồ.</div>`
+        : '<div class="empty-state">Chọn một văn bản bên dưới để mở Sơ đồ quan hệ &amp; Kiểm kỹ 2 trụ doanh nghiệp.</div>';
+      impactEl.innerHTML = '';
+    }
+
+    const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE.sodo));
+    if (state.sodo.page > totalPages) state.sodo.page = totalPages;
+    const start = (state.sodo.page - 1) * PAGE_SIZE.sodo;
+    const slice = filtered.slice(start, start + PAGE_SIZE.sodo);
+
+    if (summaryEl) {
+      summaryEl.innerHTML = `<span>Tìm thấy <strong>${fmtNum(filtered.length)}</strong> văn bản khớp điều kiện lọc chủ thể <strong>${esc(TEN_CHU_THE[chuThe] || chuThe)}</strong></span>`
+        + (filtered.length ? `<span>Hiển thị ${start + 1}–${Math.min(start + PAGE_SIZE.sodo, filtered.length)}</span>` : '');
+    }
+
+    if (!slice.length) {
+      listEl.innerHTML = '<div class="empty-state">Không có văn bản nào khớp bộ lọc Chủ thể / Cờ tác động hiện tại.</div>';
+      pagerEl.innerHTML = '';
+    } else {
+      listEl.innerHTML = slice.map((d) => {
+        const td = tdBySlug[d.slug];
+        const isCur = selectedDoc && d.slug === selectedDoc.slug;
+        const ttCount = td?.tru_tui_tien?.length || 0;
+        const ddCount = td?.tru_danh_du?.length || 0;
+        const sdDi = td?.sua_doi_cap_dieu?.di?.length || 0;
+        const sdDen = td?.sua_doi_cap_dieu?.den?.length || 0;
+        return `
+          <article class="card${isCur ? ' card-highlight' : ''}">
+            <div class="card-header">
+              <div class="card-title-group">
+                <span class="doc-code">${esc(d.so_hieu)}</span>
+                ${badgeTinhTrang(d.tinh_trang)}
+                ${ttCount ? `<span class="badge badge-pillar-money">Túi tiền: ${ttCount}</span>` : ''}
+                ${ddCount ? `<span class="badge badge-pillar-honor">Danh dự: ${ddCount} (Mức ${esc(td.muc_dd_max || 2)})</span>` : ''}
+                ${(sdDi || sdDen) ? `<span class="badge badge-soft">Sửa đổi cấp Điều: đi ${sdDi} · đến ${sdDen}</span>` : ''}
+              </div>
+              <div class="card-badges">
+                <button type="button" class="btn-small" data-sodo-select="${esc(d.slug || d.so_hieu)}">🕸️ Soi sơ đồ &amp; 2 trụ</button>
+              </div>
+            </div>
+            <h3 class="card-title">${esc(d.ten)}</h3>
+          </article>
+        `;
+      }).join('');
+      renderPager(pagerEl, state.sodo.page, filtered.length, PAGE_SIZE.sodo, (p) => {
+        state.sodo.page = p;
+        renderTabSoDoDn();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
+
+    bindCardActions(graphEl);
+    bindCardActions(impactEl);
+    bindCardActions(listEl);
+  }
+
   // ==================== ĐIỀU PHỐI TAB, ROUTER & SỰ KIỆN ====================
   async function ensureTabLoaded(tabName) {
     showGlobalAlert('');
@@ -2179,9 +2688,13 @@
         await Promise.all([
           fetchJson('registry', 'data/registry.json'),
           loadSapHetHieuLuc(),
+          loadTacDongDoanhNghiep(),
         ]);
-      } else if (state.cache.sapHetHieuLuc === undefined) {
-        await loadSapHetHieuLuc();
+      } else {
+        await Promise.all([
+          state.cache.sapHetHieuLuc === undefined ? loadSapHetHieuLuc() : Promise.resolve(),
+          state.cache.tacDongDn === undefined ? loadTacDongDoanhNghiep() : Promise.resolve(),
+        ]);
       }
       renderTabRegistry();
     } else if (tabName === 'wiki') {
@@ -2218,6 +2731,16 @@
         await fetchJson('hsPolicy', 'data/hs-policy.json');
       }
       renderTabHs();
+    } else if (tabName === 'so-do-dn') {
+      if (!state.cache.registry || state.cache.tacDongDn === undefined) {
+        const sodoList = document.getElementById('sodo-list');
+        if (sodoList) sodoList.innerHTML = '<div class="loading-box">Đang tải sơ đồ quan hệ &amp; hồ sơ tác động doanh nghiệp…</div>';
+        await Promise.all([
+          state.cache.registry ? Promise.resolve() : fetchJson('registry', 'data/registry.json'),
+          state.cache.tacDongDn === undefined ? loadTacDongDoanhNghiep() : Promise.resolve(),
+        ]);
+      }
+      renderTabSoDoDn();
     }
   }
 
@@ -2273,6 +2796,9 @@
     if (clean.startsWith('hs=')) {
       return { type: 'hs', code: decodeSafe(clean.slice(3)) };
     }
+    if (clean.startsWith('sodo=')) {
+      return { type: 'sodo', slug: decodeSafe(clean.slice(5)) };
+    }
     return { type: 'tab', tab: 'hieu-luc' };
   }
 
@@ -2284,8 +2810,10 @@
       state.reg.muc = '';
       state.reg.loai = '';
       state.reg.nhanh = '';
+      state.reg.chuThe = '';
       state.reg.onlyRel = false;
       state.reg.onlyExpiring = false;
+      state.reg.onlyDn = false;
       state.reg.page = 1;
       state.reg.highlightDoc = '';
       state.reg.highlightSlug = route.slug;
@@ -2382,6 +2910,17 @@
       return;
     }
 
+    if (route.type === 'sodo') {
+      state.sodo.selectedSlug = route.slug;
+      state.sodo.page = 1;
+      activateTab('so-do-dn', {
+        updateHash,
+        hashStr: `#sodo=${encodeURIComponent(route.slug)}`,
+        push,
+      });
+      return;
+    }
+
     activateTab(route.tab, { updateHash, hashStr: `#tab=${route.tab}`, push });
   }
 
@@ -2451,6 +2990,18 @@
       state.reg.page = 1;
       renderTabRegistry();
     });
+    document.getElementById('reg-chu-the')?.addEventListener('change', (e) => {
+      state.reg.chuThe = e.target.value;
+      state.reg.missingSlug = '';
+      state.reg.page = 1;
+      renderTabRegistry();
+    });
+    document.getElementById('reg-only-dn')?.addEventListener('change', (e) => {
+      state.reg.onlyDn = e.target.checked;
+      state.reg.missingSlug = '';
+      state.reg.page = 1;
+      renderTabRegistry();
+    });
     document.getElementById('reg-reset')?.addEventListener('click', () => {
       state.reg = {
         q: '',
@@ -2459,8 +3010,10 @@
         loai: '',
         nhanh: '',
         taiNgay: '',
+        chuThe: '',
         onlyRel: false,
         onlyExpiring: false,
+        onlyDn: false,
         page: 1,
         highlightDoc: '',
         highlightSlug: '',
@@ -2605,6 +3158,34 @@
         setUrlHash(`#hs=${encodeURIComponent(sample)}`);
         renderTabHs();
       });
+    });
+
+    // Tab 6 controls
+    document.getElementById('sodo-q')?.addEventListener('input', (e) => {
+      state.sodo.q = e.target.value;
+      state.sodo.page = 1;
+      renderTabSoDoDn();
+    });
+    document.getElementById('sodo-chu-the')?.addEventListener('change', (e) => {
+      state.sodo.chuThe = e.target.value;
+      state.sodo.page = 1;
+      renderTabSoDoDn();
+    });
+    document.getElementById('sodo-co')?.addEventListener('change', (e) => {
+      state.sodo.co = e.target.value;
+      state.sodo.page = 1;
+      renderTabSoDoDn();
+    });
+    document.getElementById('sodo-reset')?.addEventListener('click', () => {
+      state.sodo = { q: '', chuThe: 'DOANH_NGHIEP', co: '', selectedSlug: '', page: 1 };
+      const sq = document.getElementById('sodo-q');
+      const sc = document.getElementById('sodo-chu-the');
+      const sf = document.getElementById('sodo-co');
+      if (sq) sq.value = '';
+      if (sc) sc.value = 'DOANH_NGHIEP';
+      if (sf) sf.value = '';
+      setUrlHash('#tab=so-do-dn');
+      renderTabSoDoDn();
     });
 
     window.addEventListener('hashchange', () => {
