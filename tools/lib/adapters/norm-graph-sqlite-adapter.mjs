@@ -6,11 +6,92 @@
 import { createRequire } from 'node:module';
 import { chuanHoaTaiNgay } from '../hieu-luc-theo-ngay.mjs';
 import { khoa } from '../registry.mjs';
+import { CHU_THE_TUAN_THU_PLHQ } from '../thuc-the-plhq.mjs';
 import { idDieuKhoan, tinhVanTay } from '../van-tay.mjs';
 
 const requireNode = createRequire(import.meta.url);
 
 export const NORM_GRAPH_SCHEMA = 'do-thi-plhq@2';
+export const NORM_GRAPH_VERSION = '2.1';
+
+export const ACTOR_MASK = Object.freeze({
+  DN_XNK_THUONG_MAI: 0x01,
+  DN_GIA_CONG_SXXK_DNCX: 0x02,
+  DN_UU_TIEN_AEO: 0x04,
+  DAI_LY_HAI_QUAN: 0x08,
+  DN_KHO_BAI_CANG_VAN_TAI: 0x10,
+  ALL_DOANH_NGHIEP: 0x1f,
+  HO_KINH_DOANH: 0x20,
+  CA_NHAN: 0x40,
+  PHAP_NHAN_THUONG_MAI_HS: 0x80,
+});
+
+export const IMPACT_FLAGS = Object.freeze({
+  TT_01_PHAT_TIEN_TO_CHUC: 1 << 0,
+  TT_02_TRUY_THU_CHAM_NOP_AN_DINH: 1 << 1,
+  TT_03_TANG_VAT_TICH_THU_TIEU_HUY_TAI_XUAT: 1 << 2,
+  TT_04_BAC_CO_MAT_UU_DAI_FTA: 1 << 3,
+  TT_05_AP_THUE_PVTM: 1 << 4,
+  TT_06_KET_THONG_QUAN_LUU_KHO_KY_QUY: 1 << 5,
+  DD_01_HA_BAC_TUAN_THU_LUONG_DO: 1 << 6,
+  DD_02_DINH_CHI_THU_HOI_AEO_GIAY_PHEP: 1 << 7,
+  DD_03_CONG_KHAI_VI_PHAM_NO_THUE: 1 << 8,
+  DD_04_CUONG_CHE_DUNG_THU_TUC_HOA_DON_XUAT_CANH: 1 << 9,
+  DD_05_KHOI_TO_HINH_SU_PHAP_NHAN: 1 << 10,
+});
+
+export const NHAN_TAC_DONG_DOANH_NGHIEP = Object.freeze({
+  TT_01_PHAT_TIEN_TO_CHUC: 'Phạt tiền theo mức Tổ chức / Doanh nghiệp',
+  TT_02_TRUY_THU_CHAM_NOP_AN_DINH: 'Truy thu thuế, tiền chậm nộp 0,03%/ngày hoặc ấn định thuế',
+  TT_03_TANG_VAT_TICH_THU_TIEU_HUY_TAI_XUAT: 'Tịch thu, buộc tái xuất, tiêu hủy hoặc nộp lại trị giá tang vật',
+  TT_04_BAC_CO_MAT_UU_DAI_FTA: 'Bác C/O, mất ưu đãi thuế FTA',
+  TT_05_AP_THUE_PVTM: 'Áp thuế phòng vệ thương mại (CBPG / CTC / TV)',
+  TT_06_KET_THONG_QUAN_LUU_KHO_KY_QUY: 'Tạm dừng giải phóng hàng / lưu kho bãi / buộc ký quỹ',
+  DD_01_HA_BAC_TUAN_THU_LUONG_DO: 'Hạ bậc tuân thủ hải quan, tăng tỷ lệ kiểm hóa Luồng Đỏ',
+  DD_02_DINH_CHI_THU_HOI_AEO_GIAY_PHEP: 'Tước giấy phép, đình chỉ hoạt động, thu hồi AEO / đại lý HQ',
+  DD_03_CONG_KHAI_VI_PHAM_NO_THUE: 'Công khai thông tin vi phạm / nợ thuế trên phương tiện đại chúng',
+  DD_04_CUONG_CHE_DUNG_THU_TUC_HOA_DON_XUAT_CANH: 'Cưỡng chế dừng thủ tục hải quan / hóa đơn / tạm hoãn xuất cảnh',
+  DD_05_KHOI_TO_HINH_SU_PHAP_NHAN: 'Rủi ro truy cứu hình sự Pháp nhân thương mại (BLHS)',
+});
+
+const CHU_THE_TO_MASK = Object.freeze({
+  DOANH_NGHIEP: ACTOR_MASK.ALL_DOANH_NGHIEP,
+  DN_XNK_THUONG_MAI: ACTOR_MASK.DN_XNK_THUONG_MAI,
+  DN_GIA_CONG_SXXK_DNCX: ACTOR_MASK.DN_GIA_CONG_SXXK_DNCX,
+  DN_UU_TIEN_AEO: ACTOR_MASK.DN_UU_TIEN_AEO,
+  DAI_LY_HAI_QUAN: ACTOR_MASK.DAI_LY_HAI_QUAN,
+  DN_KHO_BAI_CANG_VAN_TAI: ACTOR_MASK.DN_KHO_BAI_CANG_VAN_TAI,
+  HO_KINH_DOANH: ACTOR_MASK.HO_KINH_DOANH,
+  CA_NHAN: ACTOR_MASK.CA_NHAN,
+  PHAP_NHAN_THUONG_MAI_HS: ACTOR_MASK.PHAP_NHAN_THUONG_MAI_HS,
+});
+
+export const DANH_SACH_CHU_THE_HOP_LE = Object.freeze(Object.keys(CHU_THE_TO_MASK));
+
+export function chuanHoaChuTheTuanThu(rawChuThe) {
+  if (rawChuThe === undefined || rawChuThe === null || String(rawChuThe).trim() === '') {
+    return { hopLe: true, giaTri: 'DOANH_NGHIEP' };
+  }
+  const val = String(rawChuThe).trim().toUpperCase();
+  if (!Object.prototype.hasOwnProperty.call(CHU_THE_TO_MASK, val)) {
+    return {
+      hopLe: false,
+      loi: `Tham số "chu_the" không hợp lệ: "${rawChuThe}". Giá trị hỗ trợ: ${DANH_SACH_CHU_THE_HOP_LE.join(', ')}.`,
+    };
+  }
+  return { hopLe: true, giaTri: val };
+}
+
+export function layNhanTacDongTheoChuThe(ma, chuThe = 'DOANH_NGHIEP') {
+  if (ma === 'TT_01_PHAT_TIEN_TO_CHUC') {
+    if (chuThe === 'CA_NHAN') return 'Phạt tiền áp dụng cho Cá nhân';
+    if (chuThe === 'HO_KINH_DOANH') return 'Phạt tiền áp dụng cho Hộ kinh doanh';
+  }
+  if (ma === 'DD_05_KHOI_TO_HINH_SU_PHAP_NHAN' && chuThe === 'CA_NHAN') {
+    return 'Rủi ro chuyển hồ sơ truy cứu trách nhiệm hình sự cá nhân (BLHS)';
+  }
+  return NHAN_TAC_DONG_DOANH_NGHIEP[ma] || ma;
+}
 
 export const PHAM_VI_AP_DUNG = Object.freeze({
   HAI_QUAN_XNK: 'HAI_QUAN_XNK',
@@ -80,27 +161,417 @@ export function xacDinhPhamViApDungVanBan(doc) {
   return PHAM_VI_AP_DUNG.CHUNG_TOAN_QUOC;
 }
 
-function rutHeQuaVaDieuKienTuKhoan(dk, doc, soHieu) {
+function rutDanhSachSoDieu(cum) {
+  return [...String(cum || '').matchAll(/\b(\d+[a-z]?)\b/giu)].map((m) => Number(m[1])).filter(Number.isInteger);
+}
+
+function phanTichNgoaiLeDieuKhoan(chunkText, sharedDieuSet, sharedClauseSet) {
+  const s = String(chunkText || '');
+  const reDieu = /(?<![\p{L}\p{N}])điều\s+(\d+[a-z]?)(?![\p{L}\p{N}])/giu;
+  const matches = [...s.matchAll(reDieu)];
+  let prevEnd = 0;
+
+  for (let i = 0; i < matches.length; i += 1) {
+    const m = matches[i];
+    const dieuNum = Number(m[1]);
+    const gap = s.slice(prevEnd, m.index);
+    const tailEnd = i + 1 < matches.length ? matches[i + 1].index : s.length;
+    const afterMatch = s.slice(m.index + m[0].length, tailEnd);
+    prevEnd = m.index + m[0].length;
+
+    if (!Number.isInteger(dieuNum)) continue;
+    if (/khoản/u.test(gap)) {
+      const khoanNums = new Set();
+      for (const mk of gap.matchAll(/khoản\s+([0-9,\s và]+)/gu)) {
+        for (const kn of rutDanhSachSoDieu(mk[1])) {
+          if (kn > 0 && kn < 200) khoanNums.add(kn);
+        }
+      }
+      if (khoanNums.size > 0) {
+        for (const k of khoanNums) sharedClauseSet.add(`${dieuNum}:${k}`);
+      } else {
+        sharedDieuSet.add(dieuNum);
+      }
+    } else if (!/điểm/u.test(gap)) {
+      sharedDieuSet.add(dieuNum);
+      // Bắt chuỗi liệt kê rút gọn không lặp chữ "Điều": "các Điều 11, 12 và 13"
+      const mBare = afterMatch.match(/^((?:\s*(?:,|và)\s*\d+)+)/u);
+      if (mBare && !/khoản|điểm/u.test(afterMatch.slice(0, mBare[0].length))) {
+        for (const extraDieu of rutDanhSachSoDieu(mBare[1])) sharedDieuSet.add(extraDieu);
+      }
+    }
+  }
+}
+
+/**
+ * Rút tất định quy tắc nhân hệ số phạt theo chủ thể (`TO_CHUC` vs `CA_NHAN` vs `HO_KINH_DOANH`)
+ * trực tiếp từ phần Quy định chung (`Điều 1..8`) của văn bản xử phạt, kèm chốt chống cụt 1.800 ký tự.
+ */
+export function quetQuyTacHeSoChuTheVanBan(slug, dieuKhoanList = []) {
+  const chung = (dieuKhoanList || []).filter((x) => Number(x?.dieu) >= 1 && Number(x?.dieu) <= 8);
+  let truncatedCandidate = null;
+
+  for (const dk of chung) {
+    const txt = String(dk.noi_dung || '').normalize('NFC');
+    const lower = txt.toLowerCase();
+    const isRuleArticle = /(mức phạt tiền|hình thức xử phạt|nguyên tắc xử phạt|đối tượng bị xử phạt)/u.test(lower);
+    if (!isRuleArticle) continue;
+
+    const unitEid = dk.id || idDieuKhoan(slug, dk.dieu, dk.khoan, dk.diem);
+    const vanSha = dk.van || tinhVanTay(txt);
+
+    const laGocToChuc = /(?:mức phạt tiền[^.;]{0,140}(?:là mức phạt tiền|áp dụng)\s*(?:đối với|cho)\s*(?:tổ|tô)\s*chức|(?:tổ|tô)\s*chức có cùng hành vi[^.;]{0,60}(?:gấp|bằng)|cá nhân[^.;]{0,90}(?:bằng\s*1\/2|giảm\s*đi\s*một\s*nửa))/u.test(lower)
+      && !/là mức phạt tiền[^.;]{0,90}áp dụng đối với[^.;]{0,60}cá nhân thực hiện/u.test(lower);
+    const laGocCaNhan = /(?:là mức phạt tiền[^.;]{0,90}(?:áp dụng đối với|của)[^.;]{0,70}cá nhân thực hiện|do\s*(?:tổ|tô)\s*chức\s*thực\s*hiện\s*thì\s*phạt\s*tiền\s*gấp\s*(?:02|2|hai)\s*lần)/u.test(lower);
+
+    if (laGocToChuc || laGocCaNhan) {
+      const indivOnlySet = new Set();
+      const sharedSet = new Set();
+      const sharedClauseSet = new Set();
+
+      const mIndivOnly = lower.match(/mức phạt tiền đối với hành vi vi phạm quy định tại\s+(?:các\s+)?điều\s+([0-9,\s và]+)\s+nghị định này\s+là\s+mức phạt tiền đối với cá nhân/u);
+      if (mIndivOnly) {
+        for (const n of rutDanhSachSoDieu(mIndivOnly[1])) indivOnlySet.add(n);
+      }
+
+      // Quét toàn bộ cụm ngoại lệ (chấp nhận dấu `;` nối tiếp nhiều Điều và không cắt trần 90 ký tự)
+      const reSharedBlock = /(?:áp dụng đối với cả cá nhân và tổ chức|trừ(?:\s+trường\s+hợp|\s+các\s+hành\s+vi\s+vi\s+phạm(?:\s+hành\s+chính)?)?\s+quy\s+định\s+tại)\s+([^\n.]*(?:\.\s*(?=\d|\s*mức)[^\n.]*)*)/gu;
+      for (const ms of lower.matchAll(reSharedBlock)) {
+        const segment = ms[1].split(/(?:nghị định này|đối với tổ chức|trường hợp hành vi)/u)[0] || ms[1];
+        phanTichNgoaiLeDieuKhoan(segment, sharedSet, sharedClauseSet);
+      }
+      for (const ms2 of lower.matchAll(/(?:quy định tại|tại)\s+([^.\n]{1,160}?)\s+(?:nghị định này\s+)?(?:là\s+)?(?:mức phạt tiền\s+)?(?:được\s+)?áp dụng đối với\s+(?:tổ chức|cả cá nhân và tổ chức)/gu)) {
+        if (/điều/u.test(ms2[1])) {
+          phanTichNgoaiLeDieuKhoan(ms2[1], sharedSet, sharedClauseSet);
+        }
+      }
+      if (/điều\s*10,\s*điều\s*15/u.test(lower)) {
+        sharedSet.add(10);
+        sharedSet.add(15);
+      }
+
+      const orgMult = laGocToChuc ? 1.0 : 2.0;
+      const indivMult = laGocToChuc ? 0.5 : 1.0;
+      return {
+        doc_slug: slug,
+        base_subject: laGocToChuc ? 'TO_CHUC' : 'CA_NHAN',
+        org_multiplier: orgMult,
+        ho_kd_multiplier: indivMult,
+        indiv_multiplier: indivMult,
+        exceptions: {
+          indiv_only_dieu: [...indivOnlySet].sort((a, b) => a - b),
+          shared_dieu: [...sharedSet].sort((a, b) => a - b),
+          shared_clauses: [...sharedClauseSet].sort(),
+        },
+        anchor_unit_eid: unitEid,
+        anchor_van_sha256: vanSha,
+        status: 'VERIFIED_SOURCE',
+      };
+    }
+
+    if (txt.length >= 1500 && /[:;]\s*$/u.test(txt)) {
+      truncatedCandidate = {
+        doc_slug: slug,
+        base_subject: 'CHUA_XAC_DINH',
+        org_multiplier: null,
+        ho_kd_multiplier: null,
+        indiv_multiplier: null,
+        exceptions: { indiv_only_dieu: [], shared_dieu: [], shared_clauses: [] },
+        anchor_unit_eid: unitEid,
+        anchor_van_sha256: vanSha,
+        status: 'UNVERIFIED_TRUNCATED_1800',
+      };
+    }
+  }
+  return truncatedCandidate;
+}
+
+function rutKhungTienRawTuDoan(txt) {
+  const ranges = [...String(txt || '').matchAll(/phạt\s+tiền\s+từ\s+(\d{1,3}(?:\.\d{3})+)\s*đồng\s+đến\s+(\d{1,3}(?:\.\d{3})+)\s*đồng/giu)];
+  if (ranges.length > 0) {
+    const mins = ranges.map((m) => Number(m[1].replace(/\./g, '')));
+    const maxs = ranges.map((m) => Number(m[2].replace(/\./g, '')));
+    return {
+      min_raw: Math.min(...mins),
+      max_raw: Math.max(...maxs),
+    };
+  }
+  const vndMatches = [...String(txt || '').matchAll(/(\d{1,3}(?:\.\d{3})+)\s*đồng/giu)].map((m) => Number(m[1].replace(/\./g, '')));
+  if (vndMatches.length >= 2) {
+    return { min_raw: Math.min(...vndMatches), max_raw: Math.max(...vndMatches) };
+  }
+  if (vndMatches.length === 1) {
+    return { min_raw: vndMatches[0], max_raw: vndMatches[0] };
+  }
+  return { min_raw: null, max_raw: null };
+}
+
+/**
+ * Tính dải phạt tiền theo chủ thể (`DOANH_NGHIEP`, `HO_KINH_DOANH`, `CA_NHAN`),
+ * tự khóa nếu điều khoản chỉ áp cho cá nhân (như Điều 11 NĐ 169/2026) hoặc văn bản gốc đang cụt 1.800 ký tự.
+ */
+export function tinhMucPhatTheoChuThe(normRow, rule, chuThe = 'DOANH_NGHIEP') {
+  const maskReq = CHU_THE_TO_MASK[chuThe] ?? ACTOR_MASK.ALL_DOANH_NGHIEP;
+  const actorMask = Number(normRow?.actor_mask ?? ACTOR_MASK.ALL_DOANH_NGHIEP);
+  if ((actorMask & maskReq) === 0) {
+    return {
+      apDung: false,
+      chu_the: chuThe,
+      lyDo: 'Ngoài phạm vi chủ thể của điều khoản (ví dụ chỉ áp dụng cho cá nhân xuất nhập cảnh)',
+    };
+  }
+  let tt = {};
+  try {
+    tt = typeof normRow?.tui_tien_json === 'string'
+      ? JSON.parse(normRow.tui_tien_json || '{}')
+      : (normRow?.tui_tien || {});
+  } catch {
+    tt = {};
+  }
+  if (tt.shared_percent && (tt.ty_le_phan_tram?.length || 0) > 0) {
+    return {
+      apDung: true,
+      chu_the: chuThe,
+      kieu_phat: 'PHAN_TRAM_THUE',
+      ty_le_phan_tram: tt.ty_le_phan_tram,
+      he_so_ap_dung: 1.0,
+      trang_thai: rule?.status || 'VERIFIED_SOURCE',
+    };
+  }
+  if (!rule || rule.status !== 'VERIFIED_SOURCE') {
+    return {
+      apDung: true,
+      chu_the: chuThe,
+      he_so_ap_dung: null,
+      trang_thai: rule?.status || 'UNVERIFIED_MULTIPLIER',
+    };
+  }
+  const hdk = typeof normRow?.hanh_vi_dieu_kien_json === 'string'
+    ? JSON.parse(normRow.hanh_vi_dieu_kien_json || '{}')
+    : (normRow?.hanh_vi_dieu_kien || {});
+  const dieuNum = Number(hdk.dieu);
+  const clauseKey = hdk.khoan != null ? `${dieuNum}:${Number(hdk.khoan)}` : null;
+  const isSharedDieu = Array.isArray(rule.exceptions?.shared_dieu) && rule.exceptions.shared_dieu.includes(dieuNum);
+  const isSharedKhoan = Boolean(clauseKey && Array.isArray(rule.exceptions?.shared_clauses) && rule.exceptions.shared_clauses.includes(clauseKey));
+  const partialClauseExempts = Array.isArray(rule.exceptions?.shared_clauses)
+    ? rule.exceptions.shared_clauses
+      .filter((k) => k.startsWith(`${dieuNum}:`))
+      .map((k) => Number(k.split(':')[1]))
+      .filter(Number.isInteger)
+    : [];
+  const isSharedClause = isSharedDieu || isSharedKhoan;
+  let mult = chuThe === 'CA_NHAN'
+    ? rule.indiv_multiplier
+    : chuThe === 'HO_KINH_DOANH'
+      ? rule.ho_kd_multiplier
+      : rule.org_multiplier;
+  if (isSharedClause) mult = 1.0;
+
+  if (tt.min_raw == null || tt.max_raw == null || mult == null) {
+    return {
+      apDung: true,
+      chu_the: chuThe,
+      he_so_ap_dung: mult,
+      trang_thai: 'VERIFIED_SOURCE',
+      ty_le_phan_tram: tt.ty_le_phan_tram || [],
+      so_lan_thue: tt.so_lan_thue || [],
+      ...(partialClauseExempts.length > 0 && !isSharedClause ? { ngoai_le_khoan_1x: partialClauseExempts } : {}),
+    };
+  }
+  const minVnd = Math.round(tt.min_raw * mult);
+  const maxVnd = Math.round(tt.max_raw * mult);
+  return {
+    apDung: true,
+    chu_the: chuThe,
+    he_so_ap_dung: mult,
+    min_vnd: minVnd,
+    max_vnd: maxVnd,
+    mac_dinh_khong_tinh_tiet_vnd: Math.round((minVnd + maxVnd) / 2),
+    trang_thai: 'VERIFIED_SOURCE',
+    anchor_van_sha256: rule.anchor_van_sha256 || null,
+    ...(partialClauseExempts.length > 0 && !isSharedClause ? { ngoai_le_khoan_1x: partialClauseExempts } : {}),
+  };
+}
+
+function thuThapSoTrongVanBan(text) {
+  const nums = new Set();
+  for (const m of String(text || '').matchAll(/\d+(?:[.,]\d+)*/gu)) {
+    const raw = m[0];
+    if (/^\d{1,3}(?:\.\d{3})+$/.test(raw)) {
+      nums.add(Number(raw.replace(/\./g, '')));
+    } else {
+      const normalized = Number(raw.replace(',', '.'));
+      if (Number.isFinite(normalized)) nums.add(normalized);
+    }
+  }
+  return nums;
+}
+
+/**
+ * Cổng chống ảo giác `LangExtract + Numeric Consistency Gate`:
+ * 1. `exact_quote` phải khớp 100% chuỗi con chuẩn NFC trong `unitRow.verbatim_nfc`.
+ * 2. Mọi con số trong `claimed_numbers` phải có thật trong điều luật gốc hoặc khớp phép nhân đúng `org_multiplier`.
+ */
+export function kiemChungTrichXuatTacDong(candidate, unitRow, rule = null) {
+  const verbatim = String(unitRow?.verbatim_nfc || unitRow?.noi_dung || '').normalize('NFC');
+  const quote = String(candidate?.exact_quote || '').normalize('NFC').trim();
+  if (!quote || !verbatim.includes(quote)) {
+    return {
+      ok: false,
+      maLoi: 'QUOTE_MISMATCH_WITH_VERBATIM_NFC',
+      lyDo: 'Đoạn trích exact_quote không khớp nguyên văn chuỗi con NFC của điều khoản bậc A',
+    };
+  }
+
+  const rawNums = thuThapSoTrongVanBan(quote);
+  const allowedMults = new Set([1]);
+  if (rule?.status === 'VERIFIED_SOURCE') {
+    for (const m of [rule.org_multiplier, rule.ho_kd_multiplier, rule.indiv_multiplier]) {
+      if (Number.isFinite(m) && m > 0) allowedMults.add(m);
+    }
+  }
+  const claimed = Array.isArray(candidate?.claimed_numbers) ? candidate.claimed_numbers : [];
+  for (const val of claimed) {
+    const num = Number(val);
+    if (!Number.isFinite(num)) continue;
+    let grounded = rawNums.has(num);
+    if (!grounded) {
+      for (const mult of allowedMults) {
+        if (rawNums.has(Math.round(num / mult))) {
+          grounded = true;
+          break;
+        }
+      }
+    }
+    if (!grounded) {
+      return {
+        ok: false,
+        maLoi: `HALLUCINATED_NUMBER_${num}`,
+        lyDo: `Số liệu ${num} không tồn tại trong điều luật gốc hoặc không khớp quy tắc nhân đã neo SHA-256`,
+      };
+    }
+  }
+  return {
+    ok: true,
+    van_sha256: unitRow?.van_sha256 || tinhVanTay(verbatim),
+    unit_eid: unitRow?.unit_eid || null,
+  };
+}
+
+function rutHeQuaVaDieuKienTuKhoan(dk, doc, soHieu, docRule = null) {
   const txt = String(dk?.noi_dung || '').normalize('NFC');
   const lower = txt.toLowerCase();
-  const isCheTai = /phạt tiền từ|phạt \d+\s*%|phạt \d+\s*lần|xử phạt|trốn thuế|khai sai/u.test(lower);
+  const slug = doc?._slug || doc?.slug || '';
+
+  let impactFlags = 0;
+  const tuiTienMa = [];
+  const danhDuMa = [];
+
+  const laDieuKhaiBaoChung = /^điều\s+[1234]\.\s*(?:phạm vi điều chỉnh|đối tượng áp dụng|giải thích từ ngữ)/u.test(lower);
+  const hasQuantitativeFine = /(phạt tiền từ|phạt\s+\d+(?:,\d+)?\s*%|phạt\s+(?:0?[1-9])\s*lần|bằng\s+0?[1-9]\s+lần\s+số\s+tiền\s+thuế)/u.test(lower);
+  const isPhatTien = !laDieuKhaiBaoChung && (hasQuantitativeFine || (/mức phạt tiền/u.test(lower) && /(\d{1,3}(?:\.\d{3})+\s*đồng|\d+\s*%|\d+\s*lần)/u.test(lower)));
+  const isTruyThu = /(truy thu|tiền chậm nộp|0,03%|ấn định thuế|nộp đủ số tiền thuế thiếu|nộp đủ số tiền thuế trốn)/u.test(lower);
+  const isTangVat = /(tịch thu tang vật|buộc tái xuất|buộc tiêu hủy|buộc đưa ra khỏi lãnh thổ|nộp lại số tiền bằng trị giá tang vật|nộp lại số lợi bất hợp pháp)/u.test(lower);
+  const isBacCo = /(từ chối|bác bỏ|không công nhận|không chấp nhận|hủy|thu hồi)[^.;\n]{0,60}(c\/o|chứng nhận xuất xứ|tự chứng nhận xuất xứ|ưu đãi thuế|thuế suất ưu đãi)/u.test(lower);
+  const isPvtm = /(chống bán phá giá|chống trợ cấp|tự vệ thương mại|phòng vệ thương mại|lẩn tránh biện pháp phòng vệ)/u.test(lower);
+  const isKetThongQuan = /(tạm dừng làm thủ tục|tạm dừng thông quan|chưa giải phóng hàng|lưu kho bãi|ký quỹ|bảo lãnh tiền thuế)/u.test(lower);
+
+  const isHaBac = /(mức độ tuân thủ|phân loại mức độ rủi ro|luồng đỏ|kiểm tra thực tế hàng hóa|đánh giá tuân thủ|mức 4|mức 5)/u.test(lower);
+  const isThuHoiGiayPhep = /(tước quyền sử dụng giấy phép|đình chỉ hoạt động|thu hồi giấy phép|doanh nghiệp ưu tiên|đại lý làm thủ tục hải quan|kinh doanh tạm nhập,\s*tái xuất)/u.test(lower);
+  const isCongKhai = /(công khai thông tin|phương tiện thông tin đại chúng|công khai[^.;\n]{0,50}(?:vi phạm|nợ thuế|người nộp thuế))/u.test(lower);
+  const isCuongChe = /(dừng làm thủ tục hải quan|ngừng sử dụng hóa đơn|phong tỏa tài khoản|tạm hoãn xuất cảnh|trích tiền từ tài khoản)/u.test(lower);
+  const isHinhSu = /(pháp nhân thương mại|truy cứu trách nhiệm hình sự|tội buôn lậu|tội vận chuyển trái phép hàng hóa|tội trốn thuế|chuyển hồ sơ[^.;\n]{0,50}cơ quan điều tra)/u.test(lower);
+
+  if (isPhatTien) { impactFlags |= IMPACT_FLAGS.TT_01_PHAT_TIEN_TO_CHUC; tuiTienMa.push('TT_01_PHAT_TIEN_TO_CHUC'); }
+  if (isTruyThu) { impactFlags |= IMPACT_FLAGS.TT_02_TRUY_THU_CHAM_NOP_AN_DINH; tuiTienMa.push('TT_02_TRUY_THU_CHAM_NOP_AN_DINH'); }
+  if (isTangVat) { impactFlags |= IMPACT_FLAGS.TT_03_TANG_VAT_TICH_THU_TIEU_HUY_TAI_XUAT; tuiTienMa.push('TT_03_TANG_VAT_TICH_THU_TIEU_HUY_TAI_XUAT'); }
+  if (isBacCo) { impactFlags |= IMPACT_FLAGS.TT_04_BAC_CO_MAT_UU_DAI_FTA; tuiTienMa.push('TT_04_BAC_CO_MAT_UU_DAI_FTA'); }
+  if (isPvtm) { impactFlags |= IMPACT_FLAGS.TT_05_AP_THUE_PVTM; tuiTienMa.push('TT_05_AP_THUE_PVTM'); }
+  if (isKetThongQuan) { impactFlags |= IMPACT_FLAGS.TT_06_KET_THONG_QUAN_LUU_KHO_KY_QUY; tuiTienMa.push('TT_06_KET_THONG_QUAN_LUU_KHO_KY_QUY'); }
+
+  if (isHaBac) { impactFlags |= IMPACT_FLAGS.DD_01_HA_BAC_TUAN_THU_LUONG_DO; danhDuMa.push('DD_01_HA_BAC_TUAN_THU_LUONG_DO'); }
+  if (isThuHoiGiayPhep) { impactFlags |= IMPACT_FLAGS.DD_02_DINH_CHI_THU_HOI_AEO_GIAY_PHEP; danhDuMa.push('DD_02_DINH_CHI_THU_HOI_AEO_GIAY_PHEP'); }
+  if (isCongKhai) { impactFlags |= IMPACT_FLAGS.DD_03_CONG_KHAI_VI_PHAM_NO_THUE; danhDuMa.push('DD_03_CONG_KHAI_VI_PHAM_NO_THUE'); }
+  if (isCuongChe) { impactFlags |= IMPACT_FLAGS.DD_04_CUONG_CHE_DUNG_THU_TUC_HOA_DON_XUAT_CANH; danhDuMa.push('DD_04_CUONG_CHE_DUNG_THU_TUC_HOA_DON_XUAT_CANH'); }
+  if (isHinhSu) { impactFlags |= IMPACT_FLAGS.DD_05_KHOI_TO_HINH_SU_PHAP_NHAN; danhDuMa.push('DD_05_KHOI_TO_HINH_SU_PHAP_NHAN'); }
+
+  const isCheTai = isPhatTien || /xử phạt|trốn thuế|khai sai/u.test(lower);
   const isNguongMien = /không xử phạt|chỉ áp dụng trong trường hợp|số tiền thuế chênh lệch từ|bằng 1\/2 mức phạt tiền/u.test(lower);
   const isKhacPhuc = /khai bổ sung|trước thời điểm|trong thời hạn 60 ngày|tự phát hiện|nộp đủ số tiền thuế/u.test(lower);
   const isKtstq = /thời hiệu xử phạt|kiểm tra sau thông quan|05 năm/u.test(lower);
 
-  if (!isCheTai && !isNguongMien && !isKhacPhuc && !isKtstq) return null;
+  if (!isCheTai && !isNguongMien && !isKhacPhuc && !isKtstq && impactFlags === 0) return null;
 
   let loaiMenhDe = LOAI_MENH_DE.NGHIA_VU;
   if (isNguongMien) loaiMenhDe = LOAI_MENH_DE.QUYEN_MIEN;
   else if (isKhacPhuc && !/phạt 20%|phạt 01 lần|trốn thuế/u.test(lower)) loaiMenhDe = LOAI_MENH_DE.KHAC_PHUC;
-  else if (isCheTai || isKtstq) loaiMenhDe = LOAI_MENH_DE.CHE_TAI;
+  else if (isCheTai || isKtstq || impactFlags !== 0) loaiMenhDe = LOAI_MENH_DE.CHE_TAI;
 
-  const pctMatches = [...txt.matchAll(/(\d{1,3})\s*%/gu)].map((m) => Number(m[1]));
+  // Xác định actor_mask chính xác cho điều khoản
+  const laDieuCaNhanRieng = Boolean(docRule?.exceptions?.indiv_only_dieu?.includes(Number(dk.dieu)))
+    || (/người xuất cảnh, nhập cảnh/u.test(lower) && !/(tổ chức|doanh nghiệp|pháp nhân)/u.test(lower));
+  let actorMask = 0;
+  if (laDieuCaNhanRieng) {
+    actorMask = ACTOR_MASK.CA_NHAN;
+  } else {
+    actorMask = ACTOR_MASK.DN_XNK_THUONG_MAI;
+    if (/(gia công|sản xuất xuất khẩu|chế xuất|dncx|báo cáo quyết toán|định mức)/u.test(lower)) {
+      actorMask |= ACTOR_MASK.DN_GIA_CONG_SXXK_DNCX;
+    }
+    if (/(doanh nghiệp ưu tiên|tuân thủ|aeo|mức 1)/u.test(lower)) {
+      actorMask |= ACTOR_MASK.DN_UU_TIEN_AEO;
+    }
+    if (/(đại lý làm thủ tục hải quan|đại lý hải quan)/u.test(lower)) {
+      actorMask |= ACTOR_MASK.DAI_LY_HAI_QUAN;
+    }
+    if (/(kho ngoại quan|kho bãi|cảng|địa điểm thu gom|tập kết|quá cảnh|vận tải)/u.test(lower)) {
+      actorMask |= ACTOR_MASK.DN_KHO_BAI_CANG_VAN_TAI;
+    }
+    if (actorMask === ACTOR_MASK.DN_XNK_THUONG_MAI) {
+      actorMask = ACTOR_MASK.ALL_DOANH_NGHIEP;
+    }
+    if (/(hộ kinh doanh|hộ gia đình)/u.test(lower) || docRule?.ho_kd_multiplier != null) {
+      actorMask |= ACTOR_MASK.HO_KINH_DOANH;
+    }
+    if (/(cá nhân|người nộp thuế|tổ chức, cá nhân)/u.test(lower) || docRule?.indiv_multiplier != null) {
+      actorMask |= ACTOR_MASK.CA_NHAN;
+    }
+    if (slug === '100-2015-qh13' || isHinhSu) {
+      actorMask |= ACTOR_MASK.PHAP_NHAN_THUONG_MAI_HS;
+    }
+  }
+
+  const pctMatches = [...txt.matchAll(/(\d{1,3}(?:,\d+)?)\s*%/gu)].map((m) => Number(m[1].replace(',', '.')));
   const vndMatches = [...txt.matchAll(/(\d{1,3}(?:\.\d{3})+)\s*đồng/giu)].map((m) => Number(m[1].replace(/\./g, '')));
   const lanMatches = [...txt.matchAll(/(\d{1,2})\s*lần/giu)].map((m) => Number(m[1]));
+  const rawRange = rutKhungTienRawTuDoan(txt);
+
+  const tuiTienObj = {
+    ma: tuiTienMa,
+    ty_le_phan_tram: pctMatches,
+    khung_tien_vnd: vndMatches,
+    so_lan_thue: lanMatches,
+    min_raw: rawRange.min_raw,
+    max_raw: rawRange.max_raw,
+    shared_percent: pctMatches.length > 0 && rawRange.min_raw == null,
+  };
+  const danhDuObj = {
+    ma: danhDuMa,
+    muc_nghiem_trong_toi_da: danhDuMa.includes('DD_05_KHOI_TO_HINH_SU_PHAP_NHAN')
+      ? 5
+      : danhDuMa.includes('DD_04_CUONG_CHE_DUNG_THU_TUC_HOA_DON_XUAT_CANH')
+        ? 4
+        : danhDuMa.some((m) => m === 'DD_02_DINH_CHI_THU_HOI_AEO_GIAY_PHEP' || m === 'DD_03_CONG_KHAI_VI_PHAM_NO_THUE')
+          ? 3
+          : danhDuMa.length > 0 ? 2 : 0,
+  };
 
   return {
     loai_menh_de: loaiMenhDe,
+    actor_mask: actorMask,
+    impact_flags: impactFlags,
+    tui_tien: tuiTienObj,
+    danh_du: danhDuObj,
     hanh_vi_dieu_kien: {
       so_hieu: soHieu,
       dieu: dk.dieu,
@@ -111,7 +582,9 @@ function rutHeQuaVaDieuKienTuKhoan(dk, doc, soHieu) {
           ? 'TU_KHAI_BO_SUNG_KHAC_PHUC'
           : isKtstq
             ? 'THOI_HIEU_KTSTQ'
-            : 'XU_PHAT_HAI_QUAN',
+            : isHinhSu
+              ? 'NGUONG_HINH_SU_PHAP_NHAN'
+              : 'XU_PHAT_HAI_QUAN',
     },
     he_qua: {
       ty_le_phan_tram: pctMatches,
@@ -143,6 +616,24 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
       van_sha256 TEXT NOT NULL,
       sha256_pdf TEXT
     );
+    CREATE TABLE IF NOT EXISTS compliance_actors (
+      actor_id TEXT PRIMARY KEY,
+      actor_bit INTEGER NOT NULL,
+      actor_group TEXT NOT NULL,
+      title_vi TEXT NOT NULL,
+      legal_basis_eid TEXT
+    );
+    CREATE TABLE IF NOT EXISTS doc_actor_multiplier_rules (
+      doc_slug TEXT PRIMARY KEY,
+      base_subject TEXT NOT NULL,
+      org_multiplier REAL,
+      ho_kd_multiplier REAL,
+      indiv_multiplier REAL,
+      exceptions_json TEXT,
+      anchor_unit_eid TEXT,
+      anchor_van_sha256 TEXT,
+      status TEXT NOT NULL
+    );
     CREATE TABLE IF NOT EXISTS legal_norms (
       norm_id TEXT PRIMARY KEY,
       doc_slug TEXT NOT NULL,
@@ -153,6 +644,10 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
       nguong_so_json TEXT,
       hs_prefix_mask TEXT,
       loai_hinh_mask TEXT,
+      actor_mask INTEGER NOT NULL DEFAULT 31,
+      impact_flags INTEGER NOT NULL DEFAULT 0,
+      tui_tien_json TEXT,
+      danh_du_json TEXT,
       valid_from TEXT NOT NULL,
       valid_to TEXT NOT NULL DEFAULT '9999-12-31',
       status TEXT NOT NULL DEFAULT 'CON_HIEU_LUC'
@@ -175,10 +670,20 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
     );
     CREATE INDEX IF NOT EXISTS idx_units_slug ON legal_units(doc_slug);
     CREATE INDEX IF NOT EXISTS idx_norms_slug ON legal_norms(doc_slug, pham_vi_ap_dung);
+    CREATE INDEX IF NOT EXISTS idx_norms_actor ON legal_norms(actor_mask, impact_flags);
     CREATE INDEX IF NOT EXISTS idx_edges_src ON norm_edges(src_id);
     CREATE INDEX IF NOT EXISTS idx_edges_dst ON norm_edges(dst_id);
   `);
 
+  const insActor = db.prepare(`
+    INSERT OR REPLACE INTO compliance_actors (actor_id, actor_bit, actor_group, title_vi, legal_basis_eid)
+    VALUES (?, ?, ?, ?, ?)
+  `);
+  const insMultRule = db.prepare(`
+    INSERT OR REPLACE INTO doc_actor_multiplier_rules
+      (doc_slug, base_subject, org_multiplier, ho_kd_multiplier, indiv_multiplier, exceptions_json, anchor_unit_eid, anchor_van_sha256, status)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+  `);
   const insUnit = db.prepare(`
     INSERT OR REPLACE INTO legal_units
       (unit_eid, doc_slug, unit_type, parent_eid, code, heading, trang_dau, trang_cuoi, char_start, char_end, verbatim_nfc, van_sha256, sha256_pdf)
@@ -186,8 +691,8 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
   `);
   const insNorm = db.prepare(`
     INSERT OR REPLACE INTO legal_norms
-      (norm_id, doc_slug, pham_vi_ap_dung, loai_menh_de, hanh_vi_dieu_kien_json, he_qua_json, nguong_so_json, hs_prefix_mask, loai_hinh_mask, valid_from, valid_to, status)
-    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+      (norm_id, doc_slug, pham_vi_ap_dung, loai_menh_de, hanh_vi_dieu_kien_json, he_qua_json, nguong_so_json, hs_prefix_mask, loai_hinh_mask, actor_mask, impact_flags, tui_tien_json, danh_du_json, valid_from, valid_to, status)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
   `);
   const insAnchor = db.prepare('INSERT OR REPLACE INTO norm_unit_anchors (norm_id, unit_eid, vai_tro_neo) VALUES (?, ?, ?)');
   const insEdge = db.prepare(`
@@ -207,7 +712,11 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
 
     db.exec('BEGIN');
     try {
-      // 1. Nạp mọi điều/khoản NGUYEN_VAN_NGUON_A vào `legal_units` + rút mệnh đề xử phạt/khắc phục/miễn ngưỡng tất định
+      for (const act of CHU_THE_TUAN_THU_PLHQ) {
+        insActor.run(act.id, act.bit, act.nhom_chu_the, act.ten, act.neo_mau ? `vb:${act.neo_mau.slug}` : null);
+      }
+
+      // 1. Nạp mọi điều/khoản NGUYEN_VAN_NGUON_A vào `legal_units` + rút quy tắc hệ số chủ thể + 2 trụ Túi tiền & Danh dự
       for (const vb of dieuKhoanDist?.nguyen_van_nguon_a || []) {
         const doc = bySlug.get(vb.slug) || so?.theoKhoa?.get(khoa(vb.so_hieu))?.[0] || null;
         const slug = doc?._slug || doc?.slug || vb.slug;
@@ -215,6 +724,21 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
         const vFrom = kiemNgayOrMax(vb.hieu_luc_tu ?? doc?.hieu_luc_tu, '1970-01-01');
         const vTo = kiemNgayOrMax(vb.het_hieu_luc_tu ?? doc?.het_hieu_luc_tu, '9999-12-31');
         const status = vb.tinh_trang || doc?.tinh_trang || 'CON_HIEU_LUC';
+
+        const docRule = quetQuyTacHeSoChuTheVanBan(slug, vb.dieu_khoan || []);
+        if (docRule) {
+          insMultRule.run(
+            slug,
+            docRule.base_subject,
+            docRule.org_multiplier,
+            docRule.ho_kd_multiplier,
+            docRule.indiv_multiplier,
+            JSON.stringify(docRule.exceptions || {}),
+            docRule.anchor_unit_eid,
+            docRule.anchor_van_sha256,
+            docRule.status,
+          );
+        }
 
         for (const dk of vb.dieu_khoan || []) {
           const eid = dk.id || idDieuKhoan(slug, dk.dieu, dk.khoan, dk.diem);
@@ -239,7 +763,7 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
             dk.sha256_pdf || null,
           );
 
-          const parsedNorm = rutHeQuaVaDieuKienTuKhoan(dk, doc || vb, vb.so_hieu);
+          const parsedNorm = rutHeQuaVaDieuKienTuKhoan(dk, { ...(doc || vb), _slug: slug }, vb.so_hieu, docRule);
           if (parsedNorm) {
             const normId = `norm:${slug}:d${dk.dieu}${dk.khoan != null ? `:k${dk.khoan}` : ''}`;
             insNorm.run(
@@ -252,6 +776,10 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
               parsedNorm.nguong_so ? JSON.stringify(parsedNorm.nguong_so) : null,
               null,
               null,
+              parsedNorm.actor_mask,
+              parsedNorm.impact_flags,
+              JSON.stringify(parsedNorm.tui_tien),
+              JSON.stringify(parsedNorm.danh_du),
               vFrom,
               vTo,
               status,
@@ -359,6 +887,10 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
           null,
           (tt.danh_muc_ap_dung || []).join(',') || null,
           null,
+          ACTOR_MASK.ALL_DOANH_NGHIEP,
+          IMPACT_FLAGS.TT_06_KET_THONG_QUAN_LUU_KHO_KY_QUY,
+          null,
+          null,
           vFrom,
           vTo,
           tt.tinh_trang || 'CON_HIEU_LUC',
@@ -377,6 +909,10 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
               JSON.stringify({ loai_mien: m.loai_mien || 'MIEN_GIAM' }),
               JSON.stringify({ mo_ta: m.mo_ta || '' }),
               null,
+              null,
+              null,
+              ACTOR_MASK.ALL_DOANH_NGHIEP,
+              0,
               null,
               null,
               vFrom,
@@ -401,6 +937,10 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
           null,
           (vv.ma_hs || []).slice(0, 64).join(',') || null,
           null,
+          ACTOR_MASK.ALL_DOANH_NGHIEP,
+          IMPACT_FLAGS.TT_05_AP_THUE_PVTM,
+          JSON.stringify({ ma: ['TT_05_AP_THUE_PVTM'] }),
+          null,
           kiemNgayOrMax(vv.hieu_luc_tu, '1970-01-01'),
           kiemNgayOrMax(vv.het_hieu_luc_tu, '9999-12-31'),
           vv.trang_thai === 'HET_HIEU_LUC' ? 'HET_HIEU_LUC' : 'CON_HIEU_LUC',
@@ -418,6 +958,10 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
           JSON.stringify({ ten_hiep_dinh: fta.ten_hiep_dinh }),
           null,
           null,
+          null,
+          ACTOR_MASK.ALL_DOANH_NGHIEP,
+          IMPACT_FLAGS.TT_04_BAC_CO_MAT_UU_DAI_FTA,
+          JSON.stringify({ ma: ['TT_04_BAC_CO_MAT_UU_DAI_FTA'] }),
           null,
           kiemNgayOrMax(fta.hieu_luc_tu, '1970-01-01'),
           kiemNgayOrMax(fta.het_hieu_luc_tu, '9999-12-31'),
@@ -441,6 +985,8 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
     const N = norms.length;
     const idToIdx = new Map();
     const domainMask = new Uint8Array(N); // 1=HAI_QUAN_XNK, 2=THUE_NOI_DIA_HOA_DON, 3=CHUNG_TOAN_QUOC
+    const actorMask = new Uint8Array(N);
+    const impactFlags = new Uint16Array(N);
     for (let i = 0; i < N; i += 1) {
       idToIdx.set(norms[i].norm_id, i);
       const pv = norms[i].pham_vi_ap_dung;
@@ -449,6 +995,8 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
         : pv === PHAM_VI_AP_DUNG.CHUNG_TOAN_QUOC
           ? 3
           : 1;
+      actorMask[i] = Number(norms[i].actor_mask ?? ACTOR_MASK.ALL_DOANH_NGHIEP) & 0xff;
+      impactFlags[i] = Number(norms[i].impact_flags ?? 0) & 0xffff;
     }
     const buckets = Array.from({ length: N }, () => []);
     for (const e of edges) {
@@ -479,11 +1027,14 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
     }
     return {
       schema: NORM_GRAPH_SCHEMA,
+      phien_ban_luoc_do: NORM_GRAPH_VERSION,
       so_menh_de: N,
       so_canh: totalEdges,
       norms,
       idToIdx,
       domainMask,
+      actorMask,
+      impactFlags,
       rowPtr,
       colIdx,
       weights,
@@ -547,9 +1098,140 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
     return [...seen.values()];
   }
 
+  function layQuyTacHeSoVanBan(docSlug) {
+    if (!docSlug) return null;
+    const row = db.prepare('SELECT * FROM doc_actor_multiplier_rules WHERE doc_slug = ?').get(docSlug);
+    if (!row) return null;
+    return {
+      ...row,
+      exceptions: row.exceptions_json ? JSON.parse(row.exceptions_json) : { indiv_only_dieu: [], shared_dieu: [], shared_clauses: [] },
+    };
+  }
+
+  function layHoSoTacDongDoanhNghiepTheoVanBan(docSlug, {
+    taiNgay = null,
+    chuThe = 'DOANH_NGHIEP',
+    limit = 16,
+    preferUnitEids = [],
+    preferDieus = [],
+  } = {}) {
+    if (!docSlug) return { doc_slug: docSlug, chu_the: chuThe, quy_tac_he_so: null, tru_tui_tien: [], tru_danh_du_sinh_mang: [] };
+    const rule = layQuyTacHeSoVanBan(docSlug);
+    const ngay = taiNgay ? kiemNgayOrMax(taiNgay) : null;
+    const maskReq = CHU_THE_TO_MASK[chuThe] ?? ACTOR_MASK.ALL_DOANH_NGHIEP;
+    const rows = db.prepare(`
+      SELECT n.*, u.unit_eid, u.verbatim_nfc, u.van_sha256, u.trang_dau, u.trang_cuoi
+      FROM legal_norms n
+      LEFT JOIN norm_unit_anchors a ON a.norm_id = n.norm_id
+      LEFT JOIN legal_units u ON u.unit_eid = a.unit_eid
+      WHERE n.doc_slug = ? AND n.impact_flags > 0
+      ORDER BY n.norm_id ASC
+    `).all(docSlug);
+
+    const preferEidSet = new Set((preferUnitEids || []).filter(Boolean));
+    const preferDieuSet = new Set((preferDieus || []).filter((d) => Number.isInteger(Number(d))).map(Number));
+    const sortedRows = [...rows].sort((a, b) => {
+      const scoreRow = (r) => {
+        let s = 0;
+        if (r.unit_eid && preferEidSet.has(r.unit_eid)) s += 100;
+        let hdkR = {};
+        try { hdkR = r.hanh_vi_dieu_kien_json ? JSON.parse(r.hanh_vi_dieu_kien_json) : {}; } catch { /* ignore */ }
+        if (hdkR.dieu != null && preferDieuSet.has(Number(hdkR.dieu))) s += 40;
+        let ttR = {};
+        try { ttR = r.tui_tien_json ? JSON.parse(r.tui_tien_json) : {}; } catch { /* ignore */ }
+        if (ttR.min_raw != null || (ttR.ty_le_phan_tram?.length || 0) > 0 || (ttR.so_lan_thue?.length || 0) > 0) s += 10;
+        return s;
+      };
+      return scoreRow(b) - scoreRow(a) || (a.norm_id < b.norm_id ? -1 : a.norm_id > b.norm_id ? 1 : 0);
+    });
+
+    const truTuiTien = [];
+    const truDanhDu = [];
+    const seenNorm = new Set();
+    for (const r of sortedRows) {
+      if (seenNorm.has(r.norm_id)) continue;
+      if (ngay && (r.valid_from > ngay || ngay >= r.valid_to)) continue;
+      if ((Number(r.actor_mask) & maskReq) === 0) continue;
+      seenNorm.add(r.norm_id);
+
+      const hdk = r.hanh_vi_dieu_kien_json ? JSON.parse(r.hanh_vi_dieu_kien_json) : {};
+      const tt = r.tui_tien_json ? JSON.parse(r.tui_tien_json) : { ma: [] };
+      const dd = r.danh_du_json ? JSON.parse(r.danh_du_json) : { ma: [] };
+      const mucPhat = tinhMucPhatTheoChuThe(r, rule, chuThe);
+      const quoteShort = String(r.verbatim_nfc || '').trim().slice(0, 220);
+
+      if ((tt.ma || []).length > 0 && truTuiTien.length < limit) {
+        truTuiTien.push({
+          norm_id: r.norm_id,
+          unit_eid: r.unit_eid || null,
+          van_sha256: r.van_sha256 || null,
+          dieu: hdk.dieu ?? null,
+          khoan: hdk.khoan ?? null,
+          ma_tac_dong: tt.ma,
+          nhan_tac_dong: tt.ma.map((k) => layNhanTacDongTheoChuThe(k, chuThe)),
+          muc_phat_quy_doi: mucPhat,
+          trich_nguyen_van_ngan: quoteShort,
+        });
+      }
+      if ((dd.ma || []).length > 0 && truDanhDu.length < limit) {
+        truDanhDu.push({
+          norm_id: r.norm_id,
+          unit_eid: r.unit_eid || null,
+          van_sha256: r.van_sha256 || null,
+          dieu: hdk.dieu ?? null,
+          khoan: hdk.khoan ?? null,
+          ma_tac_dong: dd.ma,
+          muc_nghiem_trong: dd.muc_nghiem_trong_toi_da || 2,
+          nhan_tac_dong: dd.ma.map((k) => layNhanTacDongTheoChuThe(k, chuThe)),
+          trich_nguyen_van_ngan: quoteShort,
+        });
+      }
+    }
+    return {
+      doc_slug: docSlug,
+      chu_the: chuThe,
+      quy_tac_he_so: rule,
+      tru_tui_tien: truTuiTien,
+      tru_danh_du_sinh_mang: truDanhDu,
+    };
+  }
+
+  function thongKeTacDongToanKho({ taiNgay = null } = {}) {
+    const ngay = taiNgay ? kiemNgayOrMax(taiNgay) : null;
+    const rows = db.prepare(`
+      SELECT doc_slug, actor_mask, impact_flags, valid_from, valid_to
+      FROM legal_norms
+      WHERE impact_flags > 0
+    `).all();
+    const theoCo = Object.fromEntries(Object.keys(IMPACT_FLAGS).map((k) => [k, 0]));
+    const docSet = new Set();
+    let tongMenhDeTacDong = 0;
+    let tongTacDongDoanhNghiep = 0;
+    for (const r of rows) {
+      if (ngay && (r.valid_from > ngay || ngay >= r.valid_to)) continue;
+      tongMenhDeTacDong += 1;
+      if ((Number(r.actor_mask) & ACTOR_MASK.ALL_DOANH_NGHIEP) !== 0) {
+        tongTacDongDoanhNghiep += 1;
+        docSet.add(r.doc_slug);
+      }
+      for (const [k, bit] of Object.entries(IMPACT_FLAGS)) {
+        if ((Number(r.impact_flags) & bit) !== 0) theoCo[k] += 1;
+      }
+    }
+    return {
+      so_van_ban_co_tac_dong_doanh_nghiep: docSet.size,
+      tong_menh_de_co_tac_dong: tongMenhDeTacDong,
+      tong_menh_de_ap_dung_doanh_nghiep: tongTacDongDoanhNghiep,
+      theo_co: theoCo,
+    };
+  }
+
   function thongKe() {
     return {
       schema: NORM_GRAPH_SCHEMA,
+      phien_ban_luoc_do: NORM_GRAPH_VERSION,
+      so_actors: Number(db.prepare('SELECT COUNT(*) AS c FROM compliance_actors').get().c || 0),
+      so_multiplier_rules: Number(db.prepare('SELECT COUNT(*) AS c FROM doc_actor_multiplier_rules').get().c || 0),
       so_units: Number(db.prepare('SELECT COUNT(*) AS c FROM legal_units').get().c || 0),
       so_norms: Number(db.prepare('SELECT COUNT(*) AS c FROM legal_norms').get().c || 0),
       so_anchors: Number(db.prepare('SELECT COUNT(*) AS c FROM norm_unit_anchors').get().c || 0),
@@ -559,12 +1241,16 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
 
   return {
     schema: NORM_GRAPH_SCHEMA,
+    phien_ban_luoc_do: NORM_GRAPH_VERSION,
     db,
     napTuKho,
     bienDichCsrQuyPham,
     truyVanTaiNgay,
     layNgoaiLeVaKhacPhuc,
     layNgoaiLeVaKhacPhucTheoDieuKhoan,
+    layQuyTacHeSoVanBan,
+    layHoSoTacDongDoanhNghiepTheoVanBan,
+    thongKeTacDongToanKho,
     thongKe,
     close() { db.close(); },
   };
