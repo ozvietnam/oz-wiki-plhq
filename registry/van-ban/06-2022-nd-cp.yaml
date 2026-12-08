@@ -5,10 +5,13 @@ ten: Quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng
 co_quan: CP
 ngay_ban_hanh: '2022-01-07'
 hieu_luc_tu: '2022-01-07'
-tinh_trang: CON_HIEU_LUC
+tinh_trang: HET_HIEU_LUC_MOT_PHAN
 nhanh:
   - quan-ly-ngoai-thuong/giay-phep
   - kiem-tra-chuyen-nganh/bnnmt
+quan_he:
+  huong_dan:
+    - 72/2020/QH14
 nguon:
   - url: https://vanban.chinhphu.vn/?pageid=27160&docid=205039
     truy_cap: '2026-12-06'
@@ -22,12 +25,14 @@ nguon:
     truy_cap: '2026-12-06'
   - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220100
     truy_cap: '2026-12-06'
+  - url: https://phapluat.gov.vn/legal-documents/152647
+    truy_cap: '2026-12-07'
 toan_van: raw/download/congbaocdn.chinhphu.vn/06-2022-nd-cp.pdf
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đối chiếu vanban.chinhphu.vn (docid=205039) và toàn văn PDF Công báo số 131+132 ngày 23-01-2022 (raw/download/congbaocdn.chinhphu.vn/06-2022-nd-cp.pdf, 96 trang lớp chữ, SHA-256 29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4, Phó Thủ tướng Lê Văn Thành ký ngày 07-01-2022): có hiệu lực từ ngày 07-01-2022 (Điều 34); quy định chi tiết Điều 91, 92, 139 Luật Bảo vệ môi trường 2020 về giảm nhẹ phát thải khí nhà kính, bảo vệ tầng ô-dôn (Điều 22–28 về lộ trình loại trừ ODS/HCFC và HFC, cấm XNK chất/thiết bị chứa CFC, Halon, CTC, HBFC, HCFC-141b, đăng ký sử dụng và hạn ngạch sản xuất/nhập khẩu HCFC, HFC trừ lùi qua Một cửa quốc gia) và thị trường các-bon. Đã đối chiếu Nghị định 119/2025/NĐ-CP ngày 09-06-2025 (hiệu lực từ 01-08-2025, docid=213875, Công báo 769+770 ngày 23-06-2025) sửa đổi, bổ sung nhiều điều của 06/2022/NĐ-CP (trong đó sửa Điều 22, 24, 25, 26, 29, 33 về loại trừ hoàn toàn HCFC từ 01-01-2040, chỉ NK Methyl bromide để khử trùng và kiểm dịch hàng hóa, bổ sung Danh mục số 01 Phụ lục VI cấm SX/NK kèm miễn trừ, sửa ngưỡng đăng ký thiết bị từ 26,5 kW/40 kW trở lên, cập nhật cơ chế kiểm soát hạn ngạch hải quan và vai trò Bộ NN&MT phối hợp Bộ Công Thương), cùng các sửa đổi tiếp theo tại 83/2026/NĐ-CP, 112/2026/NĐ-CP và 396/2026/NĐ-CP (sửa Điều 18, 20, 20a thị trường các-bon). Hiện còn hiệu lực.'
+  pham_vi: 'Đối chiếu vanban.chinhphu.vn (docid=205039), phapluat.gov.vn (legal-documents/152647) và toàn văn PDF Công báo số 131+132 ngày 23-01-2022 (raw/download/congbaocdn.chinhphu.vn/06-2022-nd-cp.pdf, 96 trang lớp chữ, SHA-256 29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4, Phó Thủ tướng Lê Văn Thành ký ngày 07-01-2022): có hiệu lực từ ngày 07-01-2022 (Điều 34); quy định chi tiết Điều 91, 92, 139 Luật Bảo vệ môi trường 72/2020/QH14 về giảm nhẹ phát thải khí nhà kính, bảo vệ tầng ô-dôn (Điều 22–28 về lộ trình loại trừ ODS/HCFC và HFC, cấm XNK chất/thiết bị chứa CFC, Halon, CTC, HBFC, HCFC-141b, đăng ký sử dụng và hạn ngạch sản xuất/nhập khẩu HCFC, HFC trừ lùi qua Một cửa quốc gia) và thị trường các-bon. Đã đối chiếu toàn văn nguồn bậc A của 119/2025/NĐ-CP (hiệu lực 01-08-2025: sửa đổi nhiều điều và bãi bỏ khoản 4 Điều 8, Mẫu 02/04 Phụ lục II, Mẫu 03 Phụ lục III, Mẫu 03/04 Phụ lục V), 83/2026/NĐ-CP (hiệu lực 23-03-2026: sửa Điều 24, Điều 26, Mẫu 01/02/04 Phụ lục VI), 112/2026/NĐ-CP (hiệu lực 19-05-2026: bãi bỏ các khoản 2, 4, 5 và 6 Điều 20a) và 396/2026/NĐ-CP (ban hành 26-10-2026, hiệu lực từ 12-12-2026: sửa Điều 18, Điều 20, Phụ lục V và bãi bỏ khoản 3 Điều 20a, Mẫu 11/12 Phụ lục V). Tình trạng hiện hành: hết hiệu lực một phần (HET_HIEU_LUC_MOT_PHAN).'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-12-06'
+  ngay: '2026-12-07'
   boi: antigravity@ozvietnam
   dieu_khoan:
     - dieu: 1
@@ -79,4 +84,4 @@ xac_minh:
       noi_dung: 'Điều 34. Hiệu lực thi hành 1. Nghị định này có hiệu lực từ ngày 07 tháng 01 năm 2022.'
       trang_pdf: 36
       sha256_pdf: 29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4
-ghi_chu: 'Nạp theo nhu cầu tra cứu (#943). Quy định cốt lõi XNK (Điều 22–28): cấm SX/NK/TN-TX các chất Bromochloromethane, CTC, CFC, Halon, HBFC, Methyl chloroform, HCFC-141b và sản phẩm/thiết bị chứa các chất này; HCFC và HFC quản lý theo hạn ngạch SX/NK hằng năm, trừ lùi qua Một cửa quốc gia (từ 01-01-2024 chuyển giao quản lý giấy phép HFC từ TT 05/2020/TT-BCT sang 06/2022/NĐ-CP); Methyl bromide chỉ được NK cho mục đích khử trùng và kiểm dịch. ĐÃ SỬA ĐỔI, BỔ SUNG bởi NĐ 119/2025/NĐ-CP (09/06/2025, hiệu lực 01/08/2025: sửa Điều 22, 24, 25, 26, 29, 33, bổ sung Danh mục số 01 Phụ lục VI cấm SX/NK, đổi cơ quan quản lý sang Bộ NN&MT), và các NĐ 83/2026/NĐ-CP, 112/2026/NĐ-CP, 396/2026/NĐ-CP.'
+ghi_chu: 'Nạp theo nhu cầu tra cứu (#943). Quy định cốt lõi XNK (Điều 22–28): cấm SX/NK/TN-TX các chất làm suy giảm tầng ô-dôn (CFC, Halon, CTC, HBFC, HCFC-141b...) và sản phẩm/thiết bị chứa các chất này (sửa đổi sang Danh mục số 01 Phụ lục VI tại NĐ 119/2025/NĐ-CP kèm miễn trừ hải quan); HCFC và HFC quản lý theo hạn ngạch SX/NK hằng năm, trừ lùi qua Một cửa quốc gia (từ 01-01-2024 chuyển giao quản lý giấy phép HFC từ TT 05/2020/TT-BCT sang 06/2022/NĐ-CP); Methyl bromide chỉ được NK cho mục đích khử trùng và kiểm dịch hàng hóa. Hiện trạng HET_HIEU_LUC_MOT_PHAN do NĐ 119/2025/NĐ-CP (hiệu lực 01-08-2025) bãi bỏ khoản 4 Điều 8 cùng một số mẫu Phụ lục II, III, V và NĐ 112/2026/NĐ-CP (hiệu lực 19-05-2026) bãi bỏ các khoản 2, 4, 5, 6 Điều 20a; tiếp tục được sửa đổi bởi NĐ 83/2026/NĐ-CP (hiệu lực 23-03-2026) và NĐ 396/2026/NĐ-CP (hiệu lực từ 12-12-2026).'

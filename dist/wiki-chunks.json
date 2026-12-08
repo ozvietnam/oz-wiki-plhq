@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-08).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 6839,
+ "tong": 6917,
  "chunks": [
   {
    "chunk_id": "dong-bo-quan-diem-phan-loai#1",
@@ -7067,7 +7067,7 @@
    "loai_trang": "concepts",
    "tieu_de": "Đọc tình trạng hiệu lực: thay thế, sửa đổi, bãi bỏ, tạm ngưng",
    "muc": "Related concepts",
-   "noi_dung": "- [[concepts/muc-do-rui-ro-hang-hoa]]\n- [[concepts/kiem-tra-nha-nuoc-an-toan-thuc-pham]]\n- [[concepts/nhan-hang-hoa-nhap-khau]] — ví dụ bãi bỏ khung nhãn cũ.\n- [[concepts/thu-tuc-hai-quan-xnk]] — ví dụ sửa đổi thông tư và thay thế một cửa.\n- [[concepts/thue-gtgt-hang-nhap-khau]] — ví dụ `het_hieu_luc_tu` có ngày cụ thể trên sổ.",
+   "noi_dung": "- [[concepts/muc-do-rui-ro-hang-hoa]]\n- [[concepts/kiem-tra-nha-nuoc-an-toan-thuc-pham]]\n- [[concepts/nhan-hang-hoa-nhap-khau]] — ví dụ bãi bỏ khung nhãn cũ.\n- [[concepts/thu-tuc-hai-quan-xnk]] — ví dụ sửa đổi thông tư và thay thế một cửa.\n- [[concepts/thue-gtgt-hang-nhap-khau]] — ví dụ `het_hieu_luc_tu` có ngày cụ thể trên sổ.\n- [[concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan]] — phả hệ thay thế 20 năm `97/2007 -> 127/2013 -> 128/2020 -> 169/2026` và quy định chuyển tiếp nhẹ hơn.",
    "tags": [
     "phuong-phap",
     "hieu-luc"
@@ -16798,13 +16798,24 @@
    "loai_trang": "concepts",
    "tieu_de": "Thủ tục hải quan hàng xuất nhập khẩu",
    "muc": "Related concepts",
-   "noi_dung": "- [[concepts/phan-loai-ma-hs]] — mã HS gắn với mô tả hàng và biểu thuế.\n- [[concepts/thue-gtgt-hang-nhap-khau]] — thuế nội địa khâu nhập khẩu.\n- [[concepts/doc-tinh-trang-hieu-luc]] — đọc `sua_doi` / `thay_the` / ngày hết hiệu lực một cửa.\n- [[concepts/mo-ta-hang-hoa-khai-bao]] — ô mô tả hàng hóa (chỉ tiêu 1.78).",
+   "noi_dung": "- [[concepts/phan-loai-ma-hs]] — mã HS gắn với mô tả hàng và biểu thuế.\n- [[concepts/thue-gtgt-hang-nhap-khau]] — thuế nội địa khâu nhập khẩu.\n- [[concepts/doc-tinh-trang-hieu-luc]] — đọc `sua_doi` / `thay_the` / ngày hết hiệu lực một cửa.\n- [[concepts/mo-ta-hang-hoa-khai-bao]] — ô mô tả hàng hóa (chỉ tiêu 1.78).\n- [[concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan]] — chế tài khai sai, khai bổ sung và ngưỡng miễn phạt (`169/2026/NĐ-CP`).",
    "tags": [
     "hai-quan",
     "thu-tuc"
    ],
    "confidence": "medium",
-   "van_ban_lien_quan": [],
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "169/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3244&aid=217408&cid=5277"
+    }
+   ],
    "canh_bao_hieu_luc": false
   },
   {
@@ -19696,6 +19707,301 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "xu-phat-khai-sai-va-khai-bo-sung-hai-quan#1",
+   "slug": "xu-phat-khai-sai-va-khai-bo-sung-hai-quan",
+   "duong_dan": "wiki/concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Xử phạt khai sai, khai bổ sung hải quan hàng xuất nhập khẩu và phả hệ 20 năm (2006–2026)",
+   "muc": "Definition",
+   "noi_dung": "Khi doanh nghiệp **khai sai hàng hóa trên tờ khai hải quan hàng nhập khẩu / xuất khẩu** (tên hàng, mã số, lượng, chất lượng, trị giá hải quan, xuất xứ, thuế suất), chế tài xử phạt hiện hành từ ngày **`01/07/2026`** được điều chỉnh trực tiếp bởi **[[sources/169-2026-nd-cp|Nghị định 169/2026/NĐ-CP]]** (thay thế hoàn toàn [[sources/128-2020-nd-cp|Nghị định 128/2020/NĐ-CP]] và bãi bỏ Điều 2 [[sources/102-2021-nd-cp|Nghị định 102/2021/NĐ-CP]]). Tuyệt đối không nhầm với nghị định xử phạt thuế nội địa và hóa đơn (`125/2020/NĐ-CP`).",
+   "tags": [
+    "xu-phat-hai-quan",
+    "khai-sai",
+    "khai-bo-sung",
+    "ktstq",
+    "2026"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "169/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3244&aid=217408&cid=5277"
+    },
+    {
+     "so_hieu": "128/2020/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-12-10",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "169/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=201401&pageid=27160"
+    },
+    {
+     "so_hieu": "102/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2021-nd-cp-34839.htm"
+    },
+    {
+     "so_hieu": "125/2020/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2020-12-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-125-2020-nd-cp-32305.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "xu-phat-khai-sai-va-khai-bo-sung-hai-quan#2",
+   "slug": "xu-phat-khai-sai-va-khai-bo-sung-hai-quan",
+   "duong_dan": "wiki/concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Xử phạt khai sai, khai bổ sung hải quan hàng xuất nhập khẩu và phả hệ 20 năm (2006–2026)",
+   "muc": "Cây quyết định xử phạt khai sai hàng nhập khẩu & cửa khắc phục (từ 01/07/2026 — NĐ 169/2026/NĐ-CP)",
+   "noi_dung": "| Nhánh tình huống khai sai | Căn cứ nguồn A (`169/2026/NĐ-CP`) | Mức phạt tiền (tổ chức; **cá nhân bằng 1/2** theo Khoản 3 Điều 6) | Ngưỡng miễn / Cửa khắc phục & Ghi chú |\n|---|---|---|---|\n| **Ngưỡng miễn phạt khai sai thuế (không trốn thuế)** | Điều 10 Khoản 6 | **Không xử phạt theo Điều 10 Khoản 1–3** nếu số tiền thuế chênh lệch dưới ngưỡng | Chênh lệch từ **`500.000 đồng`/tờ khai** (cá nhân) hoặc **`2.000.000 đồng`/tờ khai** (tổ chức) trở lên mới xử phạt theo Khoản 1–3 Điều 10 |\n| **Tự phát hiện và khai bổ sung sau mốc cho phép (không thiếu thuế / miễn thuế / quá cảnh)** | Điều 9 Khoản 1–6 | Không thiếu thuế: khung cơ bản **`1–40 triệu đồng`** (hàng viện trợ, quá cảnh, miễn thuế/KCT); tự phát hiện & khai bổ sung quá hạn giảm mức phạt (ví dụ K6: `500.000–1.000.000 đ`, `1–2 triệu đ`, `1,5–2,5 triệu đ`) | Trường hợp khai bổ sung đúng thời hạn theo pháp luật hải quan (`54/2014/QH13`, `08/2015/NĐ-CP`) không thuộc phạm vi phạt quá hạn; nếu dẫn đến thiếu thuế áp dụng Điều 10/15 (Điều 9 Khoản 7) |\n| **Khai sai dẫn đến thiếu thuế — Người nộp thuế tự phát hiện & khai bổ sung quá hạn** | Điều 10 Khoản 2 | **Phạt `10%`** tính trên số tiền thuế khai thiếu hoặc số tiền thuế khai tăng được miễn, giảm, hoàn, không thu | Áp dụng khi khai bổ sung **sau thời điểm thông báo kiểm tra hồ sơ** (khi đang làm thủ tục) hoặc **sau 60 ngày kể từ ngày thông quan và trước khi quyết định KTSTQ/thanh tra**; buộc nộp đủ tiền thuế thiếu (Khoản 5) |\n| **Khai sai dẫn đến thiếu thuế — Cơ quan hải quan phát hiện (thông quan / KTSTQ)** | Điều 10 Khoản 3, 4 | **Phạt `20%`** tính trên số tiền thuế khai thiếu hoặc tăng miễn/giảm/hoàn/không thu | Áp dụng khi hải quan phát hiện trong thông quan hoặc khi kiểm tra sau thông quan (`KTSTQ`), thanh tra, kiểm toán. **Cảnh báo chuyển nặng**: nếu không tự nguyện nộp đủ thuế trước khi lập biên bản VPHC (Khoản 4) thì chuyển sang xử phạt **trốn thuế Điều 15** |\n| **Trốn thuế (chứng từ giả/không hợp pháp, khai sai mã/thuế suất đã được hướng dẫn, không nộp thuế khắc phục...)** | Điều 15 Khoản 1–3 | **Phạt `1` lần** số tiền thuế trốn (không tình tiết tăng nặng); mỗi tình tiết tăng nặng cộng thêm `0,2 lần`, **tối đa `3 lần`** | Buộc nộp đủ số tiền thuế trốn; chưa đến mức truy cứu trách nhiệm hình sự (`100/2015/QH13` Điều 200) |\n| **Thời hiệu xử phạt & Truy thu** | Điều 5 Khoản 1 | Thời hiệu xử phạt khai sai thiếu thuế / trốn thuế là **`05 năm`**; hành vi vi phạm hành chính khác là **`02 năm`** | Quá thời hiệu xử phạt vẫn buộc **truy thu đủ số tiền thuế thiếu/trốn và tiền chậm nộp trong thời hạn `10 năm`** trở về trước |",
+   "tags": [
+    "xu-phat-hai-quan",
+    "khai-sai",
+    "khai-bo-sung",
+    "ktstq",
+    "2026"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "169/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3244&aid=217408&cid=5277"
+    },
+    {
+     "so_hieu": "54/2014/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=175358&pageid=27160"
+    },
+    {
+     "so_hieu": "08/2015/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-03-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?docid=178689&pageid=27160"
+    },
+    {
+     "so_hieu": "100/2015/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=183216"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "xu-phat-khai-sai-va-khai-bo-sung-hai-quan#3",
+   "slug": "xu-phat-khai-sai-va-khai-bo-sung-hai-quan",
+   "duong_dan": "wiki/concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Xử phạt khai sai, khai bổ sung hải quan hàng xuất nhập khẩu và phả hệ 20 năm (2006–2026)",
+   "muc": "Phả hệ 20 năm xử phạt VPHC trong lĩnh vực hải quan (2006–2026)",
+   "noi_dung": "| Giai đoạn hiệu lực | Văn bản nền tảng & sửa đổi | Mốc hiệu lực / hết hiệu lực | Điểm nhấn chế tài khai sai hàng XNK qua các thời kỳ |\n|---|---|---|---|\n| **2007 – 2013** | `97/2007/NĐ-CP` (sửa đổi bởi `18/2009/NĐ-CP`) | Ban hành `07/06/2007`; hết hiệu lực `15/12/2013` | Khung xử phạt VPHC hải quan và cưỡng chế thi hành quyết định hành chính thời kỳ đầu sau khi Việt Nam gia nhập WTO (áp dụng mức phạt `10%` tự khai bổ sung quá hạn / `20%` cơ quan phát hiện và `1–3 lần` trốn thuế theo Luật Quản lý thuế 2006) |\n| **2013 – 2020** | `127/2013/NĐ-CP` (sửa đổi bởi `45/2016/NĐ-CP`) | Hiệu lực `15/12/2013` (sửa `01/08/2016`); hết hiệu lực `10/12/2020` | Chuẩn hóa đồng bộ với Luật XLVPHC `15/2012/QH13` và Luật Hải quan `54/2014/QH13`; phân tách rõ khai sai không thiếu thuế, khai sai thiếu thuế (`10%`/`20%` kèm ngưỡng `500.000`/`2.000.000 đồng`), và trốn thuế (`1–3 lần`) |\n| **2020 – 30/06/2026** | [[sources/128-2020-nd-cp|128/2020/NĐ-CP]] (sửa bởi Điều 2 [[sources/102-2021-nd-cp|102/2021/NĐ-CP]]) | Hiệu lực `10/12/2020` (sửa `01/01/2022`); **HẾT HIỆU LỰC từ `01/07/2026`** | Tiếp tục giữ khung `10%` / `20%` / `1–3 lần` (Điều 9 & Điều 14 `128/2020/NĐ-CP`); bổ sung Điều 2a (nhiều tờ khai chỉ phạt 1 lần kèm tình tiết tăng nặng) và công thức tính phạt `±10%` từ `01/01/2022` theo `102/2021/NĐ-CP` |\n| **Từ 01/07/2026 – hiện hành** | [[sources/169-2026-nd-cp|169/2026/NĐ-CP]] (`CON_HIEU_LUC`) | Hiệu lực **`01/07/2026`** (Điều 38) | Thay thế toàn bộ `128/2020/NĐ-CP` & Điều 2 `102/2021/NĐ-CP`; cập nhật phân cấp thẩm quyền Hải quan khu vực, giữ khung `10%` (Đ10 K2) / `20%` (Đ10 K3) / `1–3 lần` (Đ15 K2) và ngưỡng `500.000 / 2.000.000 đ` (Đ10 K6), bổ sung Điều 37 xử phạt trên môi trường điện tử và quy định chuyển tiếp có lợi (Điều 39) |\n\n> **Lưu ý kiểm tra thời điểm vi phạm (`tai_ngay`) & chuyển tiếp:** Đối với hành vi xảy ra và kết thúc trước `01/07/2026`, cần đối chiếu song song [[sources/128-2020-nd-cp]] tại ngày thực hiện hành vi và **Điều 39** [[sources/169-2026-nd-cp]] (áp dụng quy định mới nếu quy định trách nhiệm pháp lý **nhẹ hơn**).",
+   "tags": [
+    "xu-phat-hai-quan",
+    "khai-sai",
+    "khai-bo-sung",
+    "ktstq",
+    "2026"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "15/2012/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": null,
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/luat-so-15-2012-qh13-915.htm"
+    },
+    {
+     "so_hieu": "54/2014/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=175358&pageid=27160"
+    },
+    {
+     "so_hieu": "128/2020/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-12-10",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "169/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=201401&pageid=27160"
+    },
+    {
+     "so_hieu": "102/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2021-nd-cp-34839.htm"
+    },
+    {
+     "so_hieu": "169/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3244&aid=217408&cid=5277"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "xu-phat-khai-sai-va-khai-bo-sung-hai-quan#4",
+   "slug": "xu-phat-khai-sai-va-khai-bo-sung-hai-quan",
+   "duong_dan": "wiki/concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Xử phạt khai sai, khai bổ sung hải quan hàng xuất nhập khẩu và phả hệ 20 năm (2006–2026)",
+   "muc": "Phân biệt ranh giới pháp lý (tránh nhầm thuế nội địa)",
+   "noi_dung": "- **Lĩnh vực Hải quan & hàng hóa XNK:** Áp dụng **[[sources/169-2026-nd-cp]]** (`HAI_QUAN_XNK`).\n- **Xử phạt thuế nội địa & hóa đơn:** `125/2020/NĐ-CP` (`THUE_NOI_DIA_HOA_DON`) **không** điều chỉnh hành vi khai sai tờ khai hải quan hàng xuất khẩu, nhập khẩu.",
+   "tags": [
+    "xu-phat-hai-quan",
+    "khai-sai",
+    "khai-bo-sung",
+    "ktstq",
+    "2026"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "125/2020/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2020-12-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-125-2020-nd-cp-32305.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "xu-phat-khai-sai-va-khai-bo-sung-hai-quan#5",
+   "slug": "xu-phat-khai-sai-va-khai-bo-sung-hai-quan",
+   "duong_dan": "wiki/concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Xử phạt khai sai, khai bổ sung hải quan hàng xuất nhập khẩu và phả hệ 20 năm (2006–2026)",
+   "muc": "Key sources",
+   "noi_dung": "- [[sources/169-2026-nd-cp]] — Nghị định `169/2026/NĐ-CP` (`CON_HIEU_LUC` từ `01/07/2026`): văn bản chủ đạo hiện hành về xử phạt VPHC lĩnh vực hải quan.\n- [[sources/128-2020-nd-cp]] — Nghị định `128/2020/NĐ-CP` (`HET_HIEU_LUC` từ `01/07/2026`): tra cứu cho giai đoạn `10/12/2020 – 30/06/2026`.\n- [[sources/102-2021-nd-cp]] — Nghị định `102/2021/NĐ-CP`: sửa đổi bổ sung Điều 2 đối với `128/2020/NĐ-CP` (phần hải quan hết hiệu lực từ `01/07/2026`).",
+   "tags": [
+    "xu-phat-hai-quan",
+    "khai-sai",
+    "khai-bo-sung",
+    "ktstq",
+    "2026"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "169/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3244&aid=217408&cid=5277"
+    },
+    {
+     "so_hieu": "128/2020/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-12-10",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "169/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=201401&pageid=27160"
+    },
+    {
+     "so_hieu": "102/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2021-nd-cp-34839.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "xu-phat-khai-sai-va-khai-bo-sung-hai-quan#6",
+   "slug": "xu-phat-khai-sai-va-khai-bo-sung-hai-quan",
+   "duong_dan": "wiki/concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Xử phạt khai sai, khai bổ sung hải quan hàng xuất nhập khẩu và phả hệ 20 năm (2006–2026)",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/thu-tuc-hai-quan-xnk]] — Thủ tục khai hải quan và khai bổ sung tờ khai.\n- [[concepts/doc-tinh-trang-hieu-luc]] — Quy tắc đọc trạng thái thay thế & hồi tố có lợi khi chuyển giao nghị định.",
+   "tags": [
+    "xu-phat-hai-quan",
+    "khai-sai",
+    "khai-bo-sung",
+    "ktstq",
+    "2026"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "xuat-xu-fta#1",
    "slug": "xuat-xu-fta",
    "duong_dan": "wiki/concepts/xuat-xu-fta.md",
@@ -22080,7 +22386,7 @@
    "loai_trang": "sources",
    "tieu_de": "Quyết định 01/2025/QĐ-TTg — Bãi bỏ toàn bộ Quyết định số 78 (78-2010-qd-ttg) ngày 30/11/2010 của Thủ tướng Chính phủ về mức giá trị hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh được miễn thuế",
    "muc": "",
-   "noi_dung": "# Quyết định 01/2025/QĐ-TTg — Bãi bỏ toàn bộ Quyết định số 78 (78-2010-qd-ttg) ngày 30/11/2010 của Thủ tướng Chính phủ về mức giá trị hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh được miễn thuế\n\n> **Quyết định 01/2025/QĐ-TTg** ban hành ngày `03/01/2025` (`KT. THỦ TƯỚNG`, Phó Thủ tướng Hồ Đức Phớc ký), **có hiệu lực thi hành từ ngày `18/02/2025`** (`khoản 1 Điều 2`). Văn bản gồm **2 Điều** (`2` trang PDF gốc), **bãi bỏ toàn bộ** Quyết định số `78-2010-qd-ttg` ngày `30/11/2010` của Thủ tướng Chính phủ về mức giá trị hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh được miễn thuế. Hiện **đang còn hiệu lực (`CON_HIEU_LUC`)**. Kể từ `18/02/2025`, hàng hóa nhập khẩu trị giá nhỏ gửi qua dịch vụ chuyển phát nhanh vốn được miễn thuế GTGT theo `78-2010-qd-ttg` (văn bản quy định ngưỡng trị giá cũ chưa nạp toàn văn trong kho) không còn được miễn thuế theo cơ chế cũ mà chịu thuế giá trị gia tăng (`GTGT`) theo quy định hướng dẫn của Bộ Tài chính / Tổng cục Hải quan.",
+   "noi_dung": "# Quyết định 01/2025/QĐ-TTg — Bãi bỏ toàn bộ Quyết định số 78 (78-2010-qd-ttg) ngày 30/11/2010 của Thủ tướng Chính phủ về mức giá trị hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh được miễn thuế\n\n> **Quyết định 01/2025/QĐ-TTg** ban hành ngày `03/01/2025` (`KT. THỦ TƯỚNG`, Phó Thủ tướng Hồ Đức Phớc ký), **có hiệu lực thi hành từ ngày `18/02/2025`** (`khoản 1 Điều 2`). Văn bản gồm **2 Điều** (`2` trang PDF gốc), **bãi bỏ toàn bộ** [[sources/78-2010-qd-ttg|Quyết định số 78/2010/QĐ-TTg]] ngày `30/11/2010` của Thủ tướng Chính phủ (đã hết hiệu lực từ `18/02/2025`) về mức giá trị hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh được miễn thuế. Hiện **đang còn hiệu lực (`CON_HIEU_LUC`)**. Kể từ `18/02/2025`, hàng hóa nhập khẩu trị giá nhỏ gửi qua dịch vụ chuyển phát nhanh vốn được miễn thuế GTGT theo [[sources/78-2010-qd-ttg]] không còn được miễn thuế theo cơ chế cũ mà chịu thuế giá trị gia tăng (`GTGT`) theo quy định hướng dẫn của Bộ Tài chính / Tổng cục Hải quan.",
    "tags": [
     "xnk",
     "chuyen-phat-nhanh",
@@ -22100,6 +22406,18 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=98391&cid=1294"
+    },
+    {
+     "so_hieu": "78/2010/QĐ-TTg",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2011-02-01",
+     "het_hieu_luc_tu": "2025-02-18",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "01/2025/QĐ-TTg"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-78-2010-qd-ttg-5960/3011.htm"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -22162,7 +22480,7 @@
    "loai_trang": "sources",
    "tieu_de": "Quyết định 01/2025/QĐ-TTg — Bãi bỏ toàn bộ Quyết định số 78 (78-2010-qd-ttg) ngày 30/11/2010 của Thủ tướng Chính phủ về mức giá trị hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh được miễn thuế",
    "muc": "Căn cứ ban hành & Liên kết văn bản",
-   "noi_dung": "- **Căn cứ luật & nghị định đã có wiki:**\n  - `[[sources/107-2016-qh13]]` — Luật Thuế xuất khẩu, thuế nhập khẩu.\n  - `[[sources/134-2016-nd-cp]]` và `[[sources/18-2021-nd-cp]]` — Quy định chi tiết và biện pháp thi hành Luật Thuế xuất khẩu, thuế nhập khẩu (miễn thuế theo trị giá hải quan trong giới hạn định mức tại Nghị định).\n- **Công văn hướng dẫn triển khai thu thuế GTGT hàng chuyển phát nhanh trị giá thấp (đã có wiki):**\n  - `[[sources/1813-btc-tchq-2025]]` và `[[sources/787-tchq-txnk-2025]]` — Hướng dẫn nghiệp vụ khai báo, tính và nộp thuế GTGT khi Quyết định `01/2025/QĐ-TTg` có hiệu lực từ `18/02/2025`.\n- **Văn bản liên quan chưa lập trang wiki riêng:** Luật Tổ chức Chính phủ năm `2015` (sửa đổi, bổ sung năm `2019`), Nghị quyết `174-2024-qh15` ngày `30/11/2024` của Quốc hội, Quyết định `78-2010-qd-ttg` ngày `30/11/2010` (đã bị bãi bỏ toàn bộ từ `18/02/2025`).",
+   "noi_dung": "- **Căn cứ luật & nghị định đã có wiki:**\n  - `[[sources/107-2016-qh13]]` — Luật Thuế xuất khẩu, thuế nhập khẩu.\n  - `[[sources/134-2016-nd-cp]]` và `[[sources/18-2021-nd-cp]]` — Quy định chi tiết và biện pháp thi hành Luật Thuế xuất khẩu, thuế nhập khẩu (miễn thuế theo trị giá hải quan trong giới hạn định mức tại Nghị định).\n- **Công văn hướng dẫn triển khai thu thuế GTGT hàng chuyển phát nhanh trị giá thấp (đã có wiki):**\n  - `[[sources/1813-btc-tchq-2025]]` và `[[sources/787-tchq-txnk-2025]]` — Hướng dẫn nghiệp vụ khai báo, tính và nộp thuế GTGT khi Quyết định `01/2025/QĐ-TTg` có hiệu lực từ `18/02/2025`.\n- **Văn bản liên quan chưa lập trang wiki riêng:** Luật Tổ chức Chính phủ năm `2015` (sửa đổi, bổ sung năm `2019`), Nghị quyết `174-2024-qh15` ngày `30/11/2024` của Quốc hội.\n- **Văn bản bị bãi bỏ:** [[sources/78-2010-qd-ttg]] — Quyết định `78/2010/QĐ-TTg` ngày `30/11/2010` (đã bị bãi bỏ toàn bộ từ `18/02/2025`).",
    "tags": [
     "xnk",
     "chuyen-phat-nhanh",
@@ -22182,6 +22500,18 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=98391&cid=1294"
+    },
+    {
+     "so_hieu": "78/2010/QĐ-TTg",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2011-02-01",
+     "het_hieu_luc_tu": "2025-02-18",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "01/2025/QĐ-TTg"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-78-2010-qd-ttg-5960/3011.htm"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -22224,7 +22554,7 @@
    "loai_trang": "sources",
    "tieu_de": "Quyết định 01/2025/QĐ-TTg — Bãi bỏ toàn bộ Quyết định số 78 (78-2010-qd-ttg) ngày 30/11/2010 của Thủ tướng Chính phủ về mức giá trị hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh được miễn thuế",
    "muc": "Related concepts & sources",
-   "noi_dung": "- [[concepts/thue-gtgt-hang-nhap-khau]]\n- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[concepts/doc-tinh-trang-hieu-luc]]\n- [[sources/107-2016-qh13]]\n- [[sources/134-2016-nd-cp]]\n- [[sources/18-2021-nd-cp]]\n- [[sources/1813-btc-tchq-2025]]\n- [[sources/787-tchq-txnk-2025]]",
+   "noi_dung": "- [[concepts/thue-gtgt-hang-nhap-khau]]\n- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[concepts/doc-tinh-trang-hieu-luc]]\n- [[sources/107-2016-qh13]]\n- [[sources/134-2016-nd-cp]]\n- [[sources/18-2021-nd-cp]]\n- [[sources/78-2010-qd-ttg]]\n- [[sources/1813-btc-tchq-2025]]\n- [[sources/787-tchq-txnk-2025]]",
    "tags": [
     "xnk",
     "chuyen-phat-nhanh",
@@ -32417,6 +32747,133 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "05-2020-tt-bct#1",
+   "slug": "05-2020-tt-bct",
+   "duong_dan": "wiki/sources/05-2020-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 05/2020/TT-BCT — Sửa đổi, bổ sung Thông tư liên tịch 47/2011/TTLT-BCT-BTNMT về XNK chất HCFC, HFC (HET_HIEU_LUC)",
+   "muc": "",
+   "noi_dung": "# Thông tư 05/2020/TT-BCT (Đã hết hiệu lực từ 31/12/2024)",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "05/2020/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-05-01",
+     "het_hieu_luc_tu": "2024-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=199982"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "05-2020-tt-bct#2",
+   "slug": "05-2020-tt-bct",
+   "duong_dan": "wiki/sources/05-2020-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 05/2020/TT-BCT — Sửa đổi, bổ sung Thông tư liên tịch 47/2011/TTLT-BCT-BTNMT về XNK chất HCFC, HFC (HET_HIEU_LUC)",
+   "muc": "Tóm tắt",
+   "noi_dung": "**Thông tư số `05/2020/TT-BCT`** do Bộ Công Thương ban hành ngày **16/03/2020**, có hiệu lực từ **01/05/2020**, từng sửa đổi, bổ sung `47/2011/TTLT-BCT-BTNMT` (cùng chỉnh lý từ [[sources/51-2018-tt-bct]]) để đưa các chất **HFC** vào danh mục quản lý hạn ngạch, cấp phép xuất khẩu, nhập khẩu giai đoạn `2020–2028`.\n\n> [!WARNING] Tình trạng hết hiệu lực & chuyển giao thẩm quyền\n> Thông tư này **đã hết hiệu lực toàn bộ (`HET_HIEU_LUC`) kể từ ngày 31/12/2024** (bị bãi bỏ bởi thông tư ban hành tháng `11/2024` của Bộ Công Thương). Trên thực tế, từ ngày **01/01/2024**, quản lý giấy phép xuất nhập khẩu các chất HFC đã được chuyển giao từ Thông tư này sang cơ chế hạn ngạch của [[sources/06-2022-nd-cp]] (xem hướng dẫn hải quan tại [[sources/1798-tchq-gsql]]).",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "05/2020/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-05-01",
+     "het_hieu_luc_tu": "2024-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=199982"
+    },
+    {
+     "so_hieu": "47/2011/TTLT-BCT-BTNMT",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2012-02-15",
+     "het_hieu_luc_tu": "2022-02-20",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "05-2020-tt-bct#3",
+   "slug": "05-2020-tt-bct",
+   "duong_dan": "wiki/sources/05-2020-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 05/2020/TT-BCT — Sửa đổi, bổ sung Thông tư liên tịch 47/2011/TTLT-BCT-BTNMT về XNK chất HCFC, HFC (HET_HIEU_LUC)",
+   "muc": "Mốc lịch sử áp dụng (chỉ tra cứu tờ khai cũ)",
+   "noi_dung": "- **Giai đoạn 01/05/2020 – 31/12/2023:** Bổ sung **Điều 3a, 4a, 6a** và **Phụ lục I, IIa, IIb, III, IV, V** vào `47/2011/TTLT-BCT-BTNMT`; Bộ Công Thương cấp giấy phép nhập khẩu/xuất khẩu chất HFC và HCFC, bãi bỏ khoản 2 Điều 3 của Thông tư liên tịch `47/2011/TTLT-BCT-BTNMT`.\n- **Từ 01/01/2024 trở đi:** Không dùng làm căn cứ cấp phép HFC; áp dụng trực tiếp [[sources/06-2022-nd-cp]] và các văn bản sửa đổi [[sources/119-2025-nd-cp]], [[sources/83-2026-nd-cp]].",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "47/2011/TTLT-BCT-BTNMT",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2012-02-15",
+     "het_hieu_luc_tu": "2022-02-20",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "05-2020-tt-bct#4",
+   "slug": "05-2020-tt-bct",
+   "duong_dan": "wiki/sources/05-2020-tt-bct.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 05/2020/TT-BCT — Sửa đổi, bổ sung Thông tư liên tịch 47/2011/TTLT-BCT-BTNMT về XNK chất HCFC, HFC (HET_HIEU_LUC)",
+   "muc": "Nguồn & đối chiếu",
+   "noi_dung": "- Toàn văn bản scan ký số 11 trang (`05-bct.signed.pdf`) + bản OCR (`raw/ocr/05-2020-tt-bct.ocr.txt`).\n- `vanban.chinhphu.vn` (`docid=199982`, `docid=211811`) và `phapluat.gov.vn/legal-documents/142381`.\n- Liên kết nội dung: [[sources/06-2022-nd-cp]], [[sources/1798-tchq-gsql]], [[sources/51-2018-tt-bct]].",
+   "tags": [
+    "thong-tu",
+    "bct",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "05-2022-tt-bct#1",
    "slug": "05-2022-tt-bct",
    "duong_dan": "wiki/sources/05-2022-tt-bct.md",
@@ -34804,18 +35261,22 @@
     "han-ngach",
     "mot-cua-quoc-gia",
     "bnnmt",
-    "con-hieu-luc"
+    "het-hieu-luc-mot-phan"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [
     {
      "so_hieu": "06/2022/NĐ-CP",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2022-01-07",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
     }
    ],
@@ -34828,7 +35289,7 @@
    "loai_trang": "sources",
    "tieu_de": "Nghị định 06/2022/NĐ-CP — Quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn",
    "muc": "Tóm tắt",
-   "noi_dung": "**Nghị định số `06/2022/NĐ-CP`** (ban hành ngày **07/01/2022**, có hiệu lực từ ngày **07/01/2022**, Phó Thủ tướng Lê Văn Thành ký) quy định chi tiết Điều 91 (giảm nhẹ phát thải khí nhà kính), Điều 92 (bảo vệ tầng ô-dôn) và Điều 139 (tổ chức và phát triển thị trường các-bon) của Luật Bảo vệ môi trường `72/2020/QH14`. Hiện **đang còn hiệu lực (`CON_HIEU_LUC`)** và đã được sửa đổi, bổ sung bởi `119/2025/NĐ-CP` (09/06/2025, hiệu lực `01/08/2025`), `83/2026/NĐ-CP`, `112/2026/NĐ-CP` và `396/2026/NĐ-CP`.",
+   "noi_dung": "**Nghị định số `06/2022/NĐ-CP`** (ban hành ngày **07/01/2022**, có hiệu lực từ ngày **07/01/2022**, Phó Thủ tướng Lê Văn Thành ký) quy định chi tiết Điều 91 (giảm nhẹ phát thải khí nhà kính), Điều 92 (bảo vệ tầng ô-dôn) và Điều 139 (tổ chức và phát triển thị trường các-bon) của [[sources/72-2020-qh14]] (Luật Bảo vệ môi trường `72/2020/QH14`). Hiện ở trạng thái **hết hiệu lực một phần (`HET_HIEU_LUC_MOT_PHAN`)**: đã được sửa đổi, bổ sung nhiều lần bởi [[sources/119-2025-nd-cp]] (`119/2025/NĐ-CP`, hiệu lực `01/08/2025`, đồng thời bãi bỏ khoản 4 Điều 8 và một số mẫu Phụ lục II, III, V), [[sources/83-2026-nd-cp]] (`83/2026/NĐ-CP`, hiệu lực `23/03/2026`), [[sources/112-2026-nd-cp]] (`112/2026/NĐ-CP`, hiệu lực `19/05/2026`, bãi bỏ các khoản 2, 4, 5, 6 Điều 20a) và sắp tiếp tục có sửa đổi bởi [[sources/396-2026-nd-cp]] (`396/2026/NĐ-CP`, hiệu lực từ `12/12/2026`).",
    "tags": [
     "nghi-dinh",
     "o-don",
@@ -34837,19 +35298,73 @@
     "han-ngach",
     "mot-cua-quoc-gia",
     "bnnmt",
-    "con-hieu-luc"
+    "het-hieu-luc-mot-phan"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [
     {
      "so_hieu": "06/2022/NĐ-CP",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2022-01-07",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    },
+    {
+     "so_hieu": "72/2020/QH14",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=202613"
+    },
+    {
+     "so_hieu": "119/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-08-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=213875"
+    },
+    {
+     "so_hieu": "83/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-03-23",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217277"
+    },
+    {
+     "so_hieu": "112/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-19",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217414"
+    },
+    {
+     "so_hieu": "396/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-12",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220100"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -34861,7 +35376,7 @@
    "loai_trang": "sources",
    "tieu_de": "Nghị định 06/2022/NĐ-CP — Quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn",
    "muc": "Quy định XNK, hạn ngạch & đăng ký sử dụng chất ODS/HFC (Điều 22–28)",
-   "noi_dung": "1. **Các chất bị cấm sản xuất, nhập khẩu, tạm nhập, tái xuất (khoản 5 Điều 22):** Nghiêm cấm đối với Bromochloromethane, CTC, CFC, Halon, HBFC, Methyl chloroform, HCFC-141b và sản phẩm, thiết bị có chứa hoặc sản xuất từ các chất này.\n2. **Lộ trình loại trừ HCFC & hạn chế Methyl bromide (Điều 22):**\n   - HCFC giảm dần: 2022–2024 tối đa `65%`, 2025–2029 tối đa `32,5%`, 2030–2039 trung bình tối đa `2,5%` mức tiêu thụ cơ sở (`221,2` tấn ODP); từ `01/01/2040` cấm XNK / loại trừ hoàn toàn HCFC.\n   - Chất **Methyl bromide** chỉ được nhập khẩu cho mục đích khử trùng và kiểm dịch hàng hóa (sửa tại `119/2025/NĐ-CP`).\n3. **Lộ trình loại trừ HFC (Điều 23):** Áp dụng từ `01/01/2024` (giữ ở `100%` mức cơ sở giai đoạn 2024–2028; giảm xuống `90%` từ 2029, `70%` từ 2035, `50%` từ 2040 và `20%` từ `01/01/2045`). Từ `01/01/2024`, quản lý giấy phép XNK các chất HFC chuyển từ `05/2020/TT-BCT` sang cơ chế hạn ngạch tại Nghị định này (xem [[sources/1798-tchq-gsql]]).\n4. **Đăng ký sử dụng chất được kiểm soát (Điều 24):** Áp dụng cho tổ chức sản xuất, xuất nhập khẩu chất được kiểm soát; sản xuất/nhập khẩu thiết bị, sản phẩm có chứa hoặc sản xuất từ chất được kiểm soát; sở hữu điều hòa không khí năng suất lạnh danh định từ `26,5 kW` (`90.000 BTU/h`) trở lên / thiết bị lạnh công nghiệp công suất điện từ `40 kW` trở lên; và đơn vị thu gom, tái chế, xử lý. Báo cáo hằng năm trước `15/01`.\n5. **Phân bổ hạn ngạch & thông quan hải quan (Điều 25–26):** Hạn ngạch sản xuất, nhập khẩu áp dụng cho HCFC và HFC theo từng năm (`80%` phân bổ theo trung bình 3 năm gần nhất, `20%` còn lại ưu tiên chất GWP thấp, đơn vị đăng ký mới hoặc bổ sung). Thông báo phân bổ/điều chỉnh hạn ngạch nhập khẩu là căn cứ để cơ quan hải quan kiểm soát thông quan và theo dõi trừ lùi trên **Cổng thông tin một cửa quốc gia**.\n6. **Thu gom, tái chế, xử lý (Điều 28):** Bắt buộc thu gom chất được kiểm soát khi không còn sử dụng trong thiết bị, sản phẩm từ `01/01/2024`.",
+   "noi_dung": "1. **Các chất bị cấm sản xuất, nhập khẩu, tạm nhập, tái xuất (khoản 5 Điều 22):** Nghiêm cấm đối với Bromochloromethane, CTC, CFC, Halon, HBFC, Methyl chloroform, HCFC-141b và sản phẩm, thiết bị có chứa hoặc sản xuất từ các chất này.\n2. **Lộ trình loại trừ HCFC & hạn chế Methyl bromide (Điều 22):**\n   - HCFC giảm dần: 2022–2024 tối đa `65%`, 2025–2029 tối đa `32,5%`, 2030–2039 trung bình tối đa `2,5%` mức tiêu thụ cơ sở (`221,2` tấn ODP); từ `01/01/2040` cấm XNK / loại trừ hoàn toàn HCFC.\n   - Chất **Methyl bromide** chỉ được nhập khẩu cho mục đích khử trùng và kiểm dịch hàng hóa (sửa tại [[sources/119-2025-nd-cp]]).\n3. **Lộ trình loại trừ HFC (Điều 23):** Áp dụng từ `01/01/2024` (giữ ở `100%` mức cơ sở giai đoạn 2024–2028; giảm xuống `90%` từ 2029, `70%` từ 2035, `50%` từ 2040 và `20%` từ `01/01/2045`). Từ `01/01/2024`, quản lý giấy phép XNK các chất HFC chuyển từ [[sources/05-2020-tt-bct]] (`05/2020/TT-BCT`) sang cơ chế hạn ngạch tại Nghị định này (xem [[sources/1798-tchq-gsql]]).\n4. **Đăng ký sử dụng chất được kiểm soát (Điều 24):** Áp dụng cho tổ chức sản xuất, xuất nhập khẩu chất được kiểm soát; sản xuất/nhập khẩu thiết bị, sản phẩm có chứa hoặc sản xuất từ chất được kiểm soát; sở hữu điều hòa không khí năng suất lạnh danh định từ `26,5 kW` (`90.000 BTU/h`) trở lên / thiết bị lạnh công nghiệp công suất điện từ `40 kW` trở lên; và đơn vị thu gom, tái chế, xử lý. Báo cáo hằng năm trước `15/01`.\n5. **Phân bổ hạn ngạch & thông quan hải quan (Điều 25–26):** Hạn ngạch sản xuất, nhập khẩu áp dụng cho HCFC và HFC theo từng năm (`80%` phân bổ theo trung bình 3 năm gần nhất, `20%` còn lại ưu tiên chất GWP thấp, đơn vị đăng ký mới hoặc bổ sung). Thông báo phân bổ/điều chỉnh hạn ngạch nhập khẩu là căn cứ để cơ quan hải quan kiểm soát thông quan và theo dõi trừ lùi trên **Cổng thông tin một cửa quốc gia**.\n6. **Thu gom, tái chế, xử lý (Điều 28):** Bắt buộc thu gom chất được kiểm soát khi không còn sử dụng trong thiết bị, sản phẩm từ `01/01/2024`.",
    "tags": [
     "nghi-dinh",
     "o-don",
@@ -34870,10 +35385,21 @@
     "han-ngach",
     "mot-cua-quoc-gia",
     "bnnmt",
-    "con-hieu-luc"
+    "het-hieu-luc-mot-phan"
    ],
    "confidence": "high",
-   "van_ban_lien_quan": [],
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "05/2020/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-05-01",
+     "het_hieu_luc_tu": "2024-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=199982"
+    }
+   ],
    "canh_bao_hieu_luc": false
   },
   {
@@ -34883,7 +35409,7 @@
    "loai_trang": "sources",
    "tieu_de": "Nghị định 06/2022/NĐ-CP — Quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn",
    "muc": "Cập nhật sửa đổi bởi Nghị định 119/2025/NĐ-CP & các nghị định năm 2026",
-   "noi_dung": "- **`119/2025/NĐ-CP`** (ban hành `09/06/2025`, hiệu lực `01/08/2025`): Sửa đổi Điều 22, 24, 25, 26, 29, 33 và phụ lục của `06/2022/NĐ-CP` — quy định loại trừ hoàn toàn HCFC từ `01/01/2040`; cho phép nhập khẩu Methyl bromide phục vụ khử trùng và kiểm dịch hàng hóa; bổ sung **Danh mục số 01 Phụ lục VI** cấm sản xuất/nhập khẩu kèm cơ chế miễn trừ hải quan (chất tái chế cho PCCC hàng không hoặc tạp chất vết có xác nhận chuẩn ISO/IEC, hoặc Thủ tướng cho phép vì quốc phòng/an ninh/dịch bệnh); điều chỉnh ngưỡng thiết bị điều hòa phải đăng ký (`≥ 26,5 kW`); bổ sung quy định chuyển giao trách nhiệm đầu mối sang **Bộ Nông nghiệp và Môi trường (`BNNMT`)** phối hợp Bộ Công Thương phân bổ hạn ngạch và xử lý khi Một cửa quốc gia gặp sự cố.\n- **`83/2026/NĐ-CP`**, **`112/2026/NĐ-CP`**, **`396/2026/NĐ-CP`**: Tiếp tục sửa đổi, bổ sung các quy định về thị trường các-bon và Hệ thống đăng ký quốc gia (Điều 18, 20, 20a; hướng dẫn chi tiết tại [[sources/11-2026-tt-bnnmt]]).",
+   "noi_dung": "- **[[sources/119-2025-nd-cp]] (`119/2025/NĐ-CP`)** (ban hành `09/06/2025`, hiệu lực `01/08/2025`): Sửa đổi, bổ sung Điều 2, 3, 7–22, 24–29, 33 và phụ lục của `06/2022/NĐ-CP` (bãi bỏ khoản 4 Điều 8 cùng một số mẫu Phụ lục II, III, V) — quy định loại trừ hoàn toàn HCFC từ `01/01/2040`; cho phép nhập khẩu Methyl bromide phục vụ khử trùng và kiểm dịch hàng hóa; bổ sung **Danh mục số 01 Phụ lục VI** cấm sản xuất/nhập khẩu kèm mã HS và cơ chế miễn trừ hải quan (chất tái chế cho PCCC hàng không hoặc tạp chất vết có xác nhận chuẩn ISO/IEC, hoặc Thủ tướng cho phép vì quốc phòng/an ninh/dịch bệnh); bổ sung **Biểu số 01 Phụ lục VI** về lộ trình GWP thiết bị lạnh/điều hòa; điều chỉnh ngưỡng thiết bị điều hòa phải đăng ký (`≥ 26,5 kW`); bổ sung quy định chuyển giao trách nhiệm đầu mối sang **Bộ Nông nghiệp và Môi trường (`BNNMT`)** phối hợp Bộ Công Thương phân bổ hạn ngạch và xử lý khi Một cửa quốc gia gặp sự cố.\n- **[[sources/83-2026-nd-cp]] (`83/2026/NĐ-CP`)** (ban hành và hiệu lực `23/03/2026`): Sửa đổi khoản 3, 4, 5 Điều 24 và khoản 2, 3, 4 Điều 26, thay thế Mẫu 01, 02, 04 Phụ lục VI nhằm đơn giản hóa thủ tục đăng ký và phân bổ, điều chỉnh hạn ngạch chất được kiểm soát trên cơ sở dữ liệu quốc gia.\n- **[[sources/112-2026-nd-cp]] (`112/2026/NĐ-CP`)** (ban hành `01/04/2026`, hiệu lực `19/05/2026`): Quy định riêng về trao đổi quốc tế kết quả giảm nhẹ phát thải khí nhà kính và tín chỉ các-bon (Điều 6.2, Điều 6.4 Thỏa thuận Paris) và bãi bỏ các khoản 2, 4, 5, 6 Điều 20a của `06/2022/NĐ-CP`.\n- **[[sources/396-2026-nd-cp]] (`396/2026/NĐ-CP`)** (ban hành `26/10/2026`, hiệu lực từ `12/12/2026`): Phân cấp cho Chủ tịch UBND cấp tỉnh thực hiện thủ tục tại khoản 2 Điều 18, khoản 6–9 Điều 20 (bổ sung khoản 10 Điều 20 về các-bon rừng) và bãi bỏ khoản 3 Điều 20a cùng Mẫu 11, 12 Phụ lục V (hướng dẫn hệ thống đăng ký quốc gia xem thêm [[sources/11-2026-tt-bnnmt]]).",
    "tags": [
     "nghi-dinh",
     "o-don",
@@ -34892,19 +35418,63 @@
     "han-ngach",
     "mot-cua-quoc-gia",
     "bnnmt",
-    "con-hieu-luc"
+    "het-hieu-luc-mot-phan"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [
     {
-     "so_hieu": "06/2022/NĐ-CP",
+     "so_hieu": "119/2025/NĐ-CP",
      "tinh_trang": "CON_HIEU_LUC",
-     "hieu_luc_tu": "2022-01-07",
+     "hieu_luc_tu": "2025-08-01",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=213875"
+    },
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    },
+    {
+     "so_hieu": "83/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-03-23",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217277"
+    },
+    {
+     "so_hieu": "112/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-19",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217414"
+    },
+    {
+     "so_hieu": "396/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-12",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220100"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -34916,7 +35486,7 @@
    "loai_trang": "sources",
    "tieu_de": "Nghị định 06/2022/NĐ-CP — Quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn",
    "muc": "Nguồn & đối chiếu",
-   "noi_dung": "- Toàn văn Công báo số `131+132` ngày `23/01/2022` (`raw/download/congbaocdn.chinhphu.vn/06-2022-nd-cp.pdf`, 96 trang).\n- [[sources/1798-tchq-gsql]] — Hướng dẫn thủ tục hải quan & giấy phép XNK chất HFC chuyển giao sang `06/2022/NĐ-CP`.\n- [[sources/11-2026-tt-bnnmt]] — Hệ thống đăng ký quốc gia về hạn ngạch phát thải khí nhà kính và tín chỉ các-bon.\n- [[concepts/ktcl-bnnmt-2026]], [[concepts/hoa-chat-nguy-hiem-trong-hang-hoa]], [[concepts/kiem-tra-chuyen-nganh]].",
+   "noi_dung": "- Toàn văn Công báo số `131+132` ngày `23/01/2022` (`raw/download/congbaocdn.chinhphu.vn/06-2022-nd-cp.pdf`, 96 trang) và trạng thái `HET_HIEU_LUC_MOT_PHAN` trên `phapluat.gov.vn`.\n- Chuỗi văn bản liên quan đã lập trang nguồn: [[sources/72-2020-qh14]], [[sources/05-2020-tt-bct]], [[sources/119-2025-nd-cp]], [[sources/83-2026-nd-cp]], [[sources/112-2026-nd-cp]], [[sources/396-2026-nd-cp]].\n- [[sources/1798-tchq-gsql]] — Hướng dẫn thủ tục hải quan & giấy phép XNK chất HFC chuyển giao sang `06/2022/NĐ-CP`.\n- [[sources/11-2026-tt-bnnmt]] — Hệ thống đăng ký quốc gia về hạn ngạch phát thải khí nhà kính và tín chỉ các-bon.\n- [[concepts/ktcl-bnnmt-2026]], [[concepts/hoa-chat-nguy-hiem-trong-hang-hoa]], [[concepts/kiem-tra-chuyen-nganh]].",
    "tags": [
     "nghi-dinh",
     "o-don",
@@ -34925,18 +35495,22 @@
     "han-ngach",
     "mot-cua-quoc-gia",
     "bnnmt",
-    "con-hieu-luc"
+    "het-hieu-luc-mot-phan"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [
     {
      "so_hieu": "06/2022/NĐ-CP",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2022-01-07",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
     }
    ],
@@ -49006,7 +49580,7 @@
    "loai_trang": "sources",
    "tieu_de": "NĐ 102/2021/NĐ-CP — Sửa đổi, bổ sung các Nghị định về xử phạt vi phạm hành chính trong lĩnh vực thuế, hóa đơn và hải quan",
    "muc": "Related concepts",
-   "noi_dung": "- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[concepts/phan-loai-ma-hs]]\n- [[concepts/kiem-tra-chuyen-nganh]]\n- [[concepts/co-quan-tiep-nhan-sau-sap-nhap]]\n- [[concepts/doc-tinh-trang-hieu-luc]]",
+   "noi_dung": "- [[concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan]]\n- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[concepts/phan-loai-ma-hs]]\n- [[concepts/kiem-tra-chuyen-nganh]]\n- [[concepts/co-quan-tiep-nhan-sau-sap-nhap]]\n- [[concepts/doc-tinh-trang-hieu-luc]]",
    "tags": [
     "nghi-dinh",
     "btc",
@@ -49276,7 +49850,7 @@
     },
     {
      "so_hieu": "48/2024/QH15",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2025-07-01",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
@@ -59237,6 +59811,133 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "112-2026-nd-cp#1",
+   "slug": "112-2026-nd-cp",
+   "duong_dan": "wiki/sources/112-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 112/2026/NĐ-CP — Trao đổi quốc tế kết quả giảm nhẹ phát thải KNK và tín chỉ các-bon",
+   "muc": "",
+   "noi_dung": "# Nghị định 112/2026/NĐ-CP — Trao đổi quốc tế kết quả giảm nhẹ phát thải KNK và tín chỉ các-bon",
+   "tags": [
+    "nghi-dinh",
+    "khi-nha-kinh",
+    "tin-chi-cac-bon",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "112/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-19",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217414"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "112-2026-nd-cp#2",
+   "slug": "112-2026-nd-cp",
+   "duong_dan": "wiki/sources/112-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 112/2026/NĐ-CP — Trao đổi quốc tế kết quả giảm nhẹ phát thải KNK và tín chỉ các-bon",
+   "muc": "Tóm tắt",
+   "noi_dung": "**Nghị định số `112/2026/NĐ-CP`** (ban hành ngày **01/04/2026**, có hiệu lực từ ngày **19/05/2026** theo khoản 1 Điều 32) quy định chi tiết [[sources/72-2020-qh14]] về hoạt động trao đổi quốc tế kết quả giảm nhẹ phát thải khí nhà kính và tín chỉ các-bon với đối tác quốc tế để thực hiện Thỏa thuận Paris. Khoản 2 Điều 32 **bãi bỏ các khoản 2, 4, 5 và 6 Điều 20a** của [[sources/06-2022-nd-cp]] (đã bổ sung tại [[sources/119-2025-nd-cp]]), góp phần chuyển `06/2022/NĐ-CP` sang trạng thái `HET_HIEU_LUC_MOT_PHAN`. Nghị định hiện **còn hiệu lực (`CON_HIEU_LUC`)**.",
+   "tags": [
+    "nghi-dinh",
+    "khi-nha-kinh",
+    "tin-chi-cac-bon",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "112/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-19",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217414"
+    },
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "112-2026-nd-cp#3",
+   "slug": "112-2026-nd-cp",
+   "duong_dan": "wiki/sources/112-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 112/2026/NĐ-CP — Trao đổi quốc tế kết quả giảm nhẹ phát thải KNK và tín chỉ các-bon",
+   "muc": "Nội dung chính & tác động liên kết",
+   "noi_dung": "1. **Phạm vi tách biệt khỏi thủ tục ODS/HFC (Điều 1–29):** Điều chỉnh các cơ chế chuyển giao quốc tế theo Thỏa thuận Điều `6.2`, Cơ chế Điều `6.4` Thỏa thuận Paris, tiêu chuẩn các-bon độc lập và các mục tiêu giảm nhẹ quốc tế kèm cơ chế cấp văn bản chấp thuận chuyển giao quốc tế và điều chỉnh tương ứng (`ITMO`) do Bộ Nông nghiệp và Môi trường làm đầu mối. Không điều chỉnh trực tiếp thủ tục hải quan nhập khẩu hàng hóa hay hạn ngạch chất ODS/HFC.\n2. **Bãi bỏ phần lớn Điều 20a Nghị định 06/2022/NĐ-CP (khoản 2 Điều 32):** Tách toàn bộ thủ tục phê duyệt và báo cáo trao đổi tín chỉ các-bon quốc tế (khoản 2, 4, 5, 6 Điều 20a) ra khỏi khung `06/2022/NĐ-CP`; phần khoản 3 Điều 20a còn lại được bãi bỏ tiếp theo tại [[sources/396-2026-nd-cp]].\n3. **Liên thông thị trường các-bon:** Kết nối dữ liệu với Hệ thống đăng ký quốc gia về hạn ngạch phát thải KNK và tín chỉ các-bon hướng dẫn tại [[sources/11-2026-tt-bnnmt]].",
+   "tags": [
+    "nghi-dinh",
+    "khi-nha-kinh",
+    "tin-chi-cac-bon",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "112-2026-nd-cp#4",
+   "slug": "112-2026-nd-cp",
+   "duong_dan": "wiki/sources/112-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 112/2026/NĐ-CP — Trao đổi quốc tế kết quả giảm nhẹ phát thải KNK và tín chỉ các-bon",
+   "muc": "Nguồn & đối chiếu",
+   "noi_dung": "- Toàn văn PDF scan 60 trang (`112-ndcp.signed.pdf`) + bản OCR (`raw/ocr/112-2026-nd-cp.ocr.txt`).\n- `vanban.chinhphu.vn` (`docid=217414`) và `phapluat.gov.vn/legal-documents/187749`.\n- Liên kết nội dung: [[sources/72-2020-qh14]], [[sources/06-2022-nd-cp]], [[sources/119-2025-nd-cp]], [[sources/396-2026-nd-cp]], [[sources/11-2026-tt-bnnmt]].",
+   "tags": [
+    "nghi-dinh",
+    "khi-nha-kinh",
+    "tin-chi-cac-bon",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "1121-qd-bnn-khcn-2008#1",
    "slug": "1121-qd-bnn-khcn-2008",
    "duong_dan": "wiki/sources/1121-qd-bnn-khcn-2008.md",
@@ -66923,6 +67624,159 @@
     "xuat-xu-fta",
     "han-ngach-thue-quan",
     "ma-hs",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "119-2025-nd-cp#1",
+   "slug": "119-2025-nd-cp",
+   "duong_dan": "wiki/sources/119-2025-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 119/2025/NĐ-CP — Sửa đổi, bổ sung Nghị định 06/2022/NĐ-CP về giảm nhẹ phát thải KNK và bảo vệ tầng ô-dôn",
+   "muc": "",
+   "noi_dung": "# Nghị định 119/2025/NĐ-CP — Sửa đổi, bổ sung Nghị định 06/2022/NĐ-CP",
+   "tags": [
+    "nghi-dinh",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "han-ngach",
+    "mot-cua-quoc-gia",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "119/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-08-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=213875"
+    },
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "119-2025-nd-cp#2",
+   "slug": "119-2025-nd-cp",
+   "duong_dan": "wiki/sources/119-2025-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 119/2025/NĐ-CP — Sửa đổi, bổ sung Nghị định 06/2022/NĐ-CP về giảm nhẹ phát thải KNK và bảo vệ tầng ô-dôn",
+   "muc": "Tóm tắt",
+   "noi_dung": "**Nghị định số `119/2025/NĐ-CP`** (ban hành ngày **09/06/2025**, có hiệu lực từ ngày **01/08/2025**, Phó Thủ tướng Trần Hồng Hà ký) sửa đổi, bổ sung `28` khoản tại Điều 1 đối với [[sources/06-2022-nd-cp]] (`06/2022/NĐ-CP`, quy định chi tiết [[sources/72-2020-qh14]]). Nghị định hiện **còn hiệu lực (`CON_HIEU_LUC`)**, cập nhật toàn diện đầu mối quản lý sang **Bộ Nông nghiệp và Môi trường (`BNNMT`)**, bổ sung **Danh mục số 01 Phụ lục VI** (danh mục chất, hỗn hợp và thiết bị cấm sản xuất/nhập khẩu gắn mã HS), **Biểu số 01 Phụ lục VI** (lộ trình GWP cho thiết bị lạnh/điều hòa), đồng thời chuẩn hóa cơ chế kiểm soát hạn ngạch hải quan và miễn trừ nhập khẩu.",
+   "tags": [
+    "nghi-dinh",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "han-ngach",
+    "mot-cua-quoc-gia",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "119/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-08-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=213875"
+    },
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "119-2025-nd-cp#3",
+   "slug": "119-2025-nd-cp",
+   "duong_dan": "wiki/sources/119-2025-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 119/2025/NĐ-CP — Sửa đổi, bổ sung Nghị định 06/2022/NĐ-CP về giảm nhẹ phát thải KNK và bảo vệ tầng ô-dôn",
+   "muc": "Thay đổi cốt lõi đối với XNK, Hải quan & kiểm soát ODS/HFC",
+   "noi_dung": "1. **Loại trừ HCFC & hạn chế Methyl bromide (khoản 20 Điều 1 sửa Điều 22):**\n   - Từ `01/01/2040`: loại trừ hoàn toàn các chất HCFC.\n   - **Methyl bromide** chỉ được nhập khẩu cho mục đích khử trùng và kiểm dịch hàng hóa.\n2. **Danh mục cấm SX/NK kèm mã HS & cơ chế miễn trừ hải quan (khoản 20, 28 Điều 1):**\n   - Bổ sung **Danh mục số 01 Phụ lục VI** liệt kê chất đơn chất (nhóm `2903.xx`), hỗn hợp chứa CFC/HBFC/CTC/Methyl chloroform/Halon/HCFC-141b trong polyol (`3827.11`, `3827.12`, `3827.13`, `3827.14`, `3827.20`, `3827.32.00`), máy điều hòa dùng HCFC-22 (`8415.10.20`, `8415.10.30`, `8415.20.10`) và thiết bị PCCC dùng HFC-23 (`8424.10.90`).\n   - Trường hợp có khác biệt phân loại mã hàng hóa thực hiện theo quy định pháp luật về hải quan.\n   - Quy định miễn trừ khi nhập khẩu chất tái chế phục vụ PCCC hàng không hoặc chất còn tồn tại dạng tạp chất vết (nộp bản chụp văn bản xác nhận của tổ chức giám định/thử nghiệm/kiểm định đáp ứng chuẩn ISO/IEC) và trường hợp Thủ tướng Chính phủ cho phép vì mục đích quốc phòng, an ninh, phòng chống dịch bệnh.\n3. **Ngưỡng thiết bị phải đăng ký & trách nhiệm thu gom (khoản 21, 25 Điều 1 sửa Điều 24, 28):**\n   - Giữ ngưỡng đăng ký đối với tổ chức sở hữu máy điều hòa công suất lạnh danh định từ `26,5 kW` (`90.000 BTU/h`) trở lên và thiết bị lạnh công nghiệp công suất điện từ `40 kW` trở lên; bổ sung trách nhiệm thu gom, tái chế, xử lý đối với nhà sản xuất, nhập khẩu thiết bị dưới ngưỡng từ `01/01/2028`.\n   - Bổ sung **Biểu số 01 Phụ lục VI** (khoản 24, 28 Điều 1 sửa Điều 27) quy định giá trị GWP trần theo từng giai đoạn `2029–2035–2040–2045` cho các nhóm thiết bị sản xuất, nhập khẩu.\n4. **Thông quan hạn ngạch qua Một cửa quốc gia & xử lý sự cố (khoản 23, 26 Điều 1 sửa Điều 26, 29):**\n   - Thông báo phân bổ, điều chỉnh, bổ sung hạn ngạch nhập khẩu là cơ sở để cơ quan hải quan kiểm soát thông quan; khi Cổng Một cửa quốc gia gặp sự cố hoặc bất khả kháng, doanh nghiệp nộp `01` bản chụp Thông báo trên Hệ thống xử lý dữ liệu điện tử hải quan.\n   - **Bộ Nông nghiệp và Môi trường** làm đầu mối quốc gia Công ước Vienna/Nghị định thư Montreal, phối hợp Bộ Công Thương phân bổ hạn ngạch và cấp phép XNK Methyl bromide.\n5. **Thị trường các-bon & bãi bỏ một phần quy định cũ (khoản 4, 15–19, 28 Điều 1):**\n   - Sửa Điều 16–21 và bổ sung **Điều 20a** về cơ chế trao đổi, bù trừ tín chỉ các-bon quốc tế; bãi bỏ khoản 4 Điều 8, Mẫu 02/04 Phụ lục II, Mẫu 03 Phụ lục III, Mẫu 03/04 Phụ lục V của `06/2022/NĐ-CP`. Sau này, một phần Điều 18, 20, 20a tiếp tục được điều chỉnh/bãi bỏ tại [[sources/83-2026-nd-cp]], [[sources/112-2026-nd-cp]] và [[sources/396-2026-nd-cp]].",
+   "tags": [
+    "nghi-dinh",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "han-ngach",
+    "mot-cua-quoc-gia",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "119-2025-nd-cp#4",
+   "slug": "119-2025-nd-cp",
+   "duong_dan": "wiki/sources/119-2025-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 119/2025/NĐ-CP — Sửa đổi, bổ sung Nghị định 06/2022/NĐ-CP về giảm nhẹ phát thải KNK và bảo vệ tầng ô-dôn",
+   "muc": "Nguồn & đối chiếu",
+   "noi_dung": "- Toàn văn Công báo số `769+770` (65 trang) và số `771+772` (85 trang) ngày `23/06/2025`.\n- `vanban.chinhphu.vn` (`docid=213875`) và `phapluat.gov.vn/legal-documents/178361`.\n- Liên kết nội dung: [[sources/72-2020-qh14]], [[sources/06-2022-nd-cp]], [[sources/83-2026-nd-cp]], [[sources/112-2026-nd-cp]], [[sources/396-2026-nd-cp]], [[sources/11-2026-tt-bnnmt]], [[concepts/ktcl-bnnmt-2026]].",
+   "tags": [
+    "nghi-dinh",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "han-ngach",
+    "mot-cua-quoc-gia",
+    "bnnmt",
     "con-hieu-luc"
    ],
    "confidence": "high",
@@ -77535,6 +78389,26 @@
    "duong_dan": "wiki/sources/128-2020-nd-cp.md",
    "loai_trang": "sources",
    "tieu_de": "NĐ 128/2020/NĐ-CP — xử phạt VPHC lĩnh vực hải quan (khai sai mã HS, sai thuế suất) (ĐÃ HẾT HIỆU LỰC từ 01/07/2026)",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan]]",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "xu-phat",
+    "hai-quan",
+    "khai-sai",
+    "het-hieu-luc"
+   ],
+   "confidence": "medium",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "128-2020-nd-cp#6",
+   "slug": "128-2020-nd-cp",
+   "duong_dan": "wiki/sources/128-2020-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 128/2020/NĐ-CP — xử phạt VPHC lĩnh vực hải quan (khai sai mã HS, sai thuế suất) (ĐÃ HẾT HIỆU LỰC từ 01/07/2026)",
    "muc": "Toàn văn (tham chiếu lịch sử)",
    "noi_dung": "PDF 45 trang **không lớp chữ** — OCR toàn bộ kèm `raw/download/datafiles.chinhphu.vn/128-2020-nd-cp-body-ocr.txt` (SHA256; **trích dẫn phải đối chiếu PDF gốc**).",
    "tags": [
@@ -77550,7 +78424,7 @@
    "canh_bao_hieu_luc": false
   },
   {
-   "chunk_id": "128-2020-nd-cp#6",
+   "chunk_id": "128-2020-nd-cp#7",
    "slug": "128-2020-nd-cp",
    "duong_dan": "wiki/sources/128-2020-nd-cp.md",
    "loai_trang": "sources",
@@ -90079,7 +90953,7 @@
     },
     {
      "so_hieu": "48/2024/QH15",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2025-07-01",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
@@ -90137,7 +91011,7 @@
    "loai_trang": "sources",
    "tieu_de": "Luật số 146/2025/QH15 sửa đổi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường",
    "muc": "Tình trạng hiệu lực",
-   "noi_dung": "| Thông tin | Chi tiết |\n| :--- | :--- |\n| **Số hiệu** | `146/2025/QH15` |\n| **Loại văn bản** | Luật (`LUAT`) |\n| **Cơ quan ban hành** | Quốc hội (khóa XV, kỳ họp thứ 10 — Chủ tịch Quốc hội Trần Thanh Mẫn ký) |\n| **Ngày ban hành** | 11/12/2025 |\n| **Hiệu lực** | Từ **01/01/2026** (khoản 3 Điều 16 về khoản 4 Điều 40 Luật Thủy sản từ **01/07/2026**; điểm a khoản 3 Điều 10 về quy hoạch tài nguyên nước & chuyển giao kiểm tra chất lượng thuốc thú y NK về tỉnh tại khoản 13 Điều 17 từ **01/01/2027**) — **Còn hiệu lực** |\n| **Sửa đổi, bổ sung trong sổ đăng ký** | [[sources/41-2013-qh13]] (Điều 2), [[sources/79-2015-qh13]] (Điều 12), và đồng bộ thẩm quyền liên quan [[sources/43-2024-qh15]] (khoản 4 Điều 16 bãi bỏ điểm a khoản 4 Điều 182 Luật Đất đai) |\n| **Sửa đổi tổng thể** | 15 luật thuộc lĩnh vực nông nghiệp và môi trường (bên cạnh hai luật trên còn có các luật về BVMT, Chăn nuôi, Đa dạng sinh học, Đê điều, Đo đạc & bản đồ, Khí tượng thủy văn, Lâm nghiệp, Phòng chống thiên tai, Tài nguyên nước, TNMT biển & hải đảo, Thủy lợi, Thủy sản, Trồng trọt) |\n\n---",
+   "noi_dung": "| Thông tin | Chi tiết |\n| :--- | :--- |\n| **Số hiệu** | `146/2025/QH15` |\n| **Loại văn bản** | Luật (`LUAT`) |\n| **Cơ quan ban hành** | Quốc hội (khóa XV, kỳ họp thứ 10 — Chủ tịch Quốc hội Trần Thanh Mẫn ký) |\n| **Ngày ban hành** | 11/12/2025 |\n| **Hiệu lực** | Từ **01/01/2026** (khoản 3 Điều 16 về khoản 4 Điều 40 Luật Thủy sản từ **01/07/2026**; điểm a khoản 3 Điều 10 về quy hoạch tài nguyên nước & chuyển giao kiểm tra chất lượng thuốc thú y NK về tỉnh tại khoản 13 Điều 17 từ **01/01/2027**) — **Còn hiệu lực** |\n| **Sửa đổi, bổ sung trong sổ đăng ký** | [[sources/72-2020-qh14]] (Điều 1), [[sources/41-2013-qh13]] (Điều 2), [[sources/79-2015-qh13]] (Điều 12), và đồng bộ thẩm quyền liên quan [[sources/43-2024-qh15]] (khoản 4 Điều 16 bãi bỏ điểm a khoản 4 Điều 182 Luật Đất đai) |\n| **Sửa đổi tổng thể** | 15 luật thuộc lĩnh vực nông nghiệp và môi trường (bên cạnh hai luật trên còn có các luật về BVMT, Chăn nuôi, Đa dạng sinh học, Đê điều, Đo đạc & bản đồ, Khí tượng thủy văn, Lâm nghiệp, Phòng chống thiên tai, Tài nguyên nước, TNMT biển & hải đảo, Thủy lợi, Thủy sản, Trồng trọt) |\n\n---",
    "tags": [
     "kiem-dich",
     "nong-nghiep-moi-truong",
@@ -90167,7 +91041,7 @@
    "loai_trang": "sources",
    "tieu_de": "Luật số 146/2025/QH15 sửa đổi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường",
    "muc": "Cấu trúc",
-   "noi_dung": "Luật gồm **17 Điều** (Điều 1–15 tương ứng sửa đổi 15 luật, Điều 16–17 về thi hành và chuyển tiếp):\n\n| Điều | Luật được sửa đổi, bổ sung | Trọng tâm sửa đổi |\n| :--- | :--- | :--- |\n| **Điều 1** | Luật Bảo vệ môi trường (`72-2020-qh14`) | Thẩm quyền ĐTM, giấy phép môi trường của Bộ NN&MT; điều kiện **nhập khẩu phế liệu từ nước ngoài làm nguyên liệu sản xuất** (Điều 71) |\n| **Điều 2** | **Luật Bảo vệ và kiểm dịch thực vật** ([[sources/41-2013-qh13]]) | Tổ chức cơ quan KDTV (Điều 9); cấm đưa đất & sinh vật gây hại vào VN (Điều 13); **Chủ tịch UBND tỉnh cấp GPNK thuốc BVTV** (Điều 67); rút ngắn thời hạn thẩm định thuốc BVTV/giấy chứng nhận |\n| **Điều 3** | Luật Chăn nuôi (`32-2018-qh14`) | Nhập khẩu đực giống, tinh, phôi; xuất khẩu giống vật nuôi đặc biệt; điều kiện **nhập khẩu thức ăn chăn nuôi** và cấp phép phục vụ xuất khẩu |\n| **Điều 4** | Luật Đa dạng sinh học (`20-2008-qh12`) | Loài ngoại lai xâm hại nhập khẩu; nguồn gen thuộc danh mục cấm xuất khẩu |\n| **Điều 5–7, 9–11, 13** | Đê điều, Đo đạc & bản đồ, Khí tượng thủy văn, PCTT, Tài nguyên nước, Biển & hải đảo, Thủy lợi | Sắp xếp bộ máy, quy hoạch, phân quyền từ cấp huyện về cấp tỉnh/xã và chuyển thẩm quyền về Bộ NN&MT |\n| **Điều 8** | Luật Lâm nghiệp (`16-2017-qh14`) | Bộ trưởng Bộ NN&MT quy định Danh mục nguy cấp, quý, hiếm, **thực thi CITES** (Điều 38) và **XNK giống cây trồng lâm nghiệp** (Điều 44) |\n| **Điều 12** | **Luật Thú y** ([[sources/79-2015-qh13]]) | Thủ tục **kiểm dịch động vật, sản phẩm động vật trên cạn & thủy sản XK/NK/TNTX/TXTN/chuyển cửa khẩu/kho ngoại quan/quá cảnh** (Điều 46, 49, 50, 56–58); phân quyền **Chủ tịch UBND tỉnh** cấp GCN đủ ĐK nhập khẩu và kiểm tra chất lượng thuốc thú y NK (Điều 98, 100) |\n| **Điều 14** | Luật Thủy sản (`18-2017-qh14`) | Phân quyền địa phương; xuất nhập khẩu thủy sản và giống thủy sản theo yêu cầu nước nhập khẩu và quy định Chính phủ |\n| **Điều 15** | Luật Trồng trọt (`31-2018-qh14`) | **Kiểm tra nhà nước chất lượng & cấp phép NK giống cây trồng** (Điều 29); **Mã số vùng trồng, mã số cơ sở đóng gói** truy xuất nguồn gốc nông sản (Điều 64); phân quyền UBND tỉnh |\n| **Điều 16–17** | Hiệu lực và chuyển tiếp | Hiệu lực **01/01/2026**; lộ trình chuyển tiếp hồ sơ trước 30/06/2026; lộ trình chuyển giao kiểm tra chất lượng thuốc thú y NK trên NSW từ 01/01/2027 |\n\n---",
+   "noi_dung": "Luật gồm **17 Điều** (Điều 1–15 tương ứng sửa đổi 15 luật, Điều 16–17 về thi hành và chuyển tiếp):\n\n| Điều | Luật được sửa đổi, bổ sung | Trọng tâm sửa đổi |\n| :--- | :--- | :--- |\n| **Điều 1** | Luật Bảo vệ môi trường ([[sources/72-2020-qh14]]) | Thẩm quyền ĐTM, giấy phép môi trường của Bộ NN&MT; điều kiện **nhập khẩu phế liệu từ nước ngoài làm nguyên liệu sản xuất** (Điều 71); bãi bỏ một số khoản, điểm tại khoản 36 Điều 1 |\n| **Điều 2** | **Luật Bảo vệ và kiểm dịch thực vật** ([[sources/41-2013-qh13]]) | Tổ chức cơ quan KDTV (Điều 9); cấm đưa đất & sinh vật gây hại vào VN (Điều 13); **Chủ tịch UBND tỉnh cấp GPNK thuốc BVTV** (Điều 67); rút ngắn thời hạn thẩm định thuốc BVTV/giấy chứng nhận |\n| **Điều 3** | Luật Chăn nuôi (`32-2018-qh14`) | Nhập khẩu đực giống, tinh, phôi; xuất khẩu giống vật nuôi đặc biệt; điều kiện **nhập khẩu thức ăn chăn nuôi** và cấp phép phục vụ xuất khẩu |\n| **Điều 4** | Luật Đa dạng sinh học (`20-2008-qh12`) | Loài ngoại lai xâm hại nhập khẩu; nguồn gen thuộc danh mục cấm xuất khẩu |\n| **Điều 5–7, 9–11, 13** | Đê điều, Đo đạc & bản đồ, Khí tượng thủy văn, PCTT, Tài nguyên nước, Biển & hải đảo, Thủy lợi | Sắp xếp bộ máy, quy hoạch, phân quyền từ cấp huyện về cấp tỉnh/xã và chuyển thẩm quyền về Bộ NN&MT |\n| **Điều 8** | Luật Lâm nghiệp (`16-2017-qh14`) | Bộ trưởng Bộ NN&MT quy định Danh mục nguy cấp, quý, hiếm, **thực thi CITES** (Điều 38) và **XNK giống cây trồng lâm nghiệp** (Điều 44) |\n| **Điều 12** | **Luật Thú y** ([[sources/79-2015-qh13]]) | Thủ tục **kiểm dịch động vật, sản phẩm động vật trên cạn & thủy sản XK/NK/TNTX/TXTN/chuyển cửa khẩu/kho ngoại quan/quá cảnh** (Điều 46, 49, 50, 56–58); phân quyền **Chủ tịch UBND tỉnh** cấp GCN đủ ĐK nhập khẩu và kiểm tra chất lượng thuốc thú y NK (Điều 98, 100) |\n| **Điều 14** | Luật Thủy sản (`18-2017-qh14`) | Phân quyền địa phương; xuất nhập khẩu thủy sản và giống thủy sản theo yêu cầu nước nhập khẩu và quy định Chính phủ |\n| **Điều 15** | Luật Trồng trọt (`31-2018-qh14`) | **Kiểm tra nhà nước chất lượng & cấp phép NK giống cây trồng** (Điều 29); **Mã số vùng trồng, mã số cơ sở đóng gói** truy xuất nguồn gốc nông sản (Điều 64); phân quyền UBND tỉnh |\n| **Điều 16–17** | Hiệu lực và chuyển tiếp | Hiệu lực **01/01/2026**; lộ trình chuyển tiếp hồ sơ trước 30/06/2026; lộ trình chuyển giao kiểm tra chất lượng thuốc thú y NK trên NSW từ 01/01/2027 |\n\n---",
    "tags": [
     "kiem-dich",
     "nong-nghiep-moi-truong",
@@ -90281,7 +91155,7 @@
    "loai_trang": "sources",
    "tieu_de": "Luật số 146/2025/QH15 sửa đổi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường",
    "muc": "Related concepts & sources",
-   "noi_dung": "### Khái niệm liên quan\n- [[concepts/kiem-dich-dong-thuc-vat]]\n- [[concepts/kiem-tra-chuyen-nganh]]\n- [[concepts/ktcl-bnnmt-2026]]\n- [[concepts/cites-vn]]\n- [[concepts/thuoc-bvtv-nhap-khau]]\n- [[concepts/phan-bon-nhap-khau]]\n- [[concepts/co-quan-tiep-nhan-sau-sap-nhap]]\n\n### Văn bản liên quan\n- [[sources/41-2013-qh13]] — Luật Bảo vệ và kiểm dịch thực vật (được sửa đổi trực tiếp tại Điều 2)\n- [[sources/79-2015-qh13]] — Luật Thú y (được sửa đổi trực tiếp tại Điều 12)\n- [[sources/06-2019-nd-cp]] — Nghị định thực thi CITES và quản lý loài rừng nguy cấp, quý, hiếm\n- [[sources/43-2024-qh15]] — Luật Đất đai sửa đổi (liên quan khoản 4 Điều 16 Luật 146/2025/QH15)\n\n---",
+   "noi_dung": "### Khái niệm liên quan\n- [[concepts/kiem-dich-dong-thuc-vat]]\n- [[concepts/kiem-tra-chuyen-nganh]]\n- [[concepts/ktcl-bnnmt-2026]]\n- [[concepts/cites-vn]]\n- [[concepts/thuoc-bvtv-nhap-khau]]\n- [[concepts/phan-bon-nhap-khau]]\n- [[concepts/co-quan-tiep-nhan-sau-sap-nhap]]\n\n### Văn bản liên quan\n- [[sources/72-2020-qh14]] — Luật Bảo vệ môi trường (được sửa đổi, bãi bỏ một số quy định tại Điều 1; giữ hiệu lực phần XNK, phế liệu, ô-dôn, KNK)\n- [[sources/41-2013-qh13]] — Luật Bảo vệ và kiểm dịch thực vật (được sửa đổi trực tiếp tại Điều 2)\n- [[sources/79-2015-qh13]] — Luật Thú y (được sửa đổi trực tiếp tại Điều 12)\n- [[sources/06-2019-nd-cp]] — Nghị định thực thi CITES và quản lý loài rừng nguy cấp, quý, hiếm\n- [[sources/43-2024-qh15]] — Luật Đất đai sửa đổi (liên quan khoản 4 Điều 16 Luật 146/2025/QH15)\n\n---",
    "tags": [
     "kiem-dich",
     "nong-nghiep-moi-truong",
@@ -90330,7 +91204,7 @@
    "loai_trang": "sources",
    "tieu_de": "Luật số 146/2025/QH15 sửa đổi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường",
    "muc": "Notes",
-   "noi_dung": "- Toàn văn bản ký số `raw/download/datafiles.chinhphu.vn/146-2025-qh15.pdf` (`raw/ocr/146-2025-qh15.ocr.txt`, 79–80 trang, 17 Điều) đã đối chiếu khớp với `vanban.chinhphu.vn` (`docid=216543`) và `vbpl.vn` (`186269`).\n- Các luật gốc chưa mở phiếu riêng trong sổ đăng ký XNK (`72-2020-qh14`, `16-2017-qh14`, `18-2017-qh14`, `31-2018-qh14`, `32-2018-qh14`, `20-2008-qh12`, `31-2024-qh15`...) được nêu bằng tên luật hoặc mã slug để bảo đảm không phát sinh cảnh báo sổ đăng ký.",
+   "noi_dung": "- Toàn văn bản ký số `raw/download/datafiles.chinhphu.vn/146-2025-qh15.pdf` (`raw/ocr/146-2025-qh15.ocr.txt`, 79–80 trang, 17 Điều) đã đối chiếu khớp với `vanban.chinhphu.vn` (`docid=216543`) và `vbpl.vn` (`186269`).\n- Các luật gốc chưa mở phiếu riêng trong sổ đăng ký XNK (`16-2017-qh14`, `18-2017-qh14`, `31-2018-qh14`, `32-2018-qh14`, `20-2008-qh12`, `31-2024-qh15`...) được nêu bằng tên luật hoặc mã slug để bảo đảm không phát sinh cảnh báo sổ đăng ký.",
    "tags": [
     "kiem-dich",
     "nong-nghiep-moi-truong",
@@ -98744,8 +99618,8 @@
    "duong_dan": "wiki/sources/169-2026-nd-cp.md",
    "loai_trang": "sources",
    "tieu_de": "169/2026/NĐ-CP — Xử phạt vi phạm hành chính trong lĩnh vực hải quan (2026)",
-   "muc": "Nội dung trọng tâm cho XNK & Hải quan > 1. Hành vi vi phạm khai hải quan, kiểm soát và quản lý chính sách mặt hàng (Điều 9 – Điều 22)",
-   "noi_dung": "- **Điều 9 (Vi phạm quy định về khai hải quan)** và **Điều 10–13**: Xử phạt khai sai tên hàng, mã số, xuất xứ, lượng, trị giá đối với hàng viện trợ, hàng miễn thuế, hàng gia công/SXXK/chế xuất và hành vi khai sai dẫn đến thiếu số tiền thuế phải nộp hoặc trốn thuế.\n- **Điều 14 (Vi phạm quy định về kiểm soát hải quan)**: Xử phạt hành vi không chấp hành lệnh dừng/khám xét phương tiện vận tải, không cung cấp sơ đồ hầm hàng hoặc mở nơi nghi vấn cất giữ hàng hóa.\n- **Điều 19 (Hàng hóa theo hạn ngạch, giấy phép, điều kiện, tiêu chuẩn, quy chuẩn kỹ thuật)**: Phân bậc mức phạt tiền theo trị giá tang vật từ dưới `20 triệu` đến `100 triệu đồng trở lên` (khung cơ bản từ `5 triệu` đến `70 triệu đồng`, phạt gấp `02 lần` nếu quá thời hạn `30 ngày` kể từ ngày hàng về cửa khẩu mới nộp hồ sơ hải quan); kèm biện pháp buộc đưa ra khỏi lãnh thổ Việt Nam/tái xuất trong `30 ngày` trừ khi được cấp phép kịp thời trong thời hạn này.\n- **Điều 20 – Điều 22**: Xử phạt vi phạm về **chỉ định thương nhân** (`30–50 triệu đồng`), **tạm nhập tái xuất / tạm xuất tái nhập** (`10–100 triệu đồng` kèm tịch thu/buộc tái xuất/tiêu hủy) và **quá cảnh / chuyển khẩu** (`30–80 triệu đồng`).",
+   "muc": "Nội dung trọng tâm cho XNK & Hải quan > 1. Hành vi vi phạm khai hải quan, khai sai thiếu thuế, kiểm soát và quản lý chính sách mặt hàng (Điều 9 – Điều 22)",
+   "noi_dung": "- **Điều 9 (Vi phạm quy định về khai hải quan)**: Phạt tiền từ `1–40 triệu đồng` đối với hành vi khai sai tên hàng, lượng, chất lượng, trị giá, xuất xứ đối với hàng viện trợ, quá cảnh/chuyển khẩu, hàng miễn thuế/không chịu thuế; **Khoản 6 Điều 9** giảm khung phạt khi người khai hải quan tự phát hiện và khai bổ sung quá thời hạn.\n- **Điều 10 (Vi phạm quy định về khai thuế dẫn đến thiếu số tiền thuế phải nộp hoặc tăng số tiền thuế được miễn, giảm, hoàn, không thu — `khai sai hàng hóa`, `sai mã số`, `sai thuế suất`)**:\n  - **Phạt `10%`** số tiền thuế khai thiếu / tăng miễn-giảm-hoàn-không thu khi người nộp thuế **tự phát hiện và khai bổ sung** sau thời điểm thông báo kiểm tra trực tiếp hồ sơ hoặc sau thời hạn `60 ngày` kể từ ngày thông quan trước khi có quyết định KTSTQ/thanh tra (**Khoản 2 Điều 10**).\n  - **Phạt `20%`** khi cơ quan hải quan phát hiện trong quá trình làm thủ tục hoặc khi kiểm tra sau thông quan (`KTSTQ`), thanh tra, kiểm toán (**Khoản 3 Điều 10**); nếu không tự nguyện nộp đủ thuế trước khi lập biên bản VPHC thì bị xử phạt trốn thuế theo Điều 15 (**Khoản 4 Điều 10**).\n  - **Ngưỡng miễn phạt (Khoản 6 Điều 10)**: Chỉ xử phạt theo Khoản 1, 2, 3 Điều 10 khi số tiền thuế chênh lệch từ **`500.000 đồng`/tờ khai** (cá nhân) hoặc **`2.000.000 đồng`/tờ khai** (tổ chức) trở lên (mức phạt cá nhân bằng `1/2` tổ chức theo **Khoản 3 Điều 6**).\n- **Điều 15 (Xử phạt đối với hành vi trốn thuế)**: Phạt **`01` đến `03 lần`** số tiền thuế trốn khi có tình tiết tăng nặng (chưa đến mức truy cứu hình sự) và buộc nộp đủ số tiền thuế trốn (**Khoản 2–3 Điều 15**).\n- **Điều 14 (Vi phạm quy định về kiểm soát hải quan)**: Xử phạt hành vi không chấp hành lệnh dừng/khám xét phương tiện vận tải, không cung cấp sơ đồ hầm hàng hoặc mở nơi nghi vấn cất giữ hàng hóa.\n- **Điều 19 (Hàng hóa theo hạn ngạch, giấy phép, điều kiện, tiêu chuẩn, quy chuẩn kỹ thuật)**: Phân bậc mức phạt tiền theo trị giá tang vật từ dưới `20 triệu` đến `100 triệu đồng trở lên` (khung cơ bản từ `5 triệu` đến `70 triệu đồng`, phạt gấp `02 lần` nếu quá thời hạn `30 ngày` kể từ ngày hàng về cửa khẩu mới nộp hồ sơ hải quan); kèm biện pháp buộc đưa ra khỏi lãnh thổ Việt Nam/tái xuất trong `30 ngày` trừ khi được cấp phép kịp thời trong thời hạn này.\n- **Điều 20 – Điều 22**: Xử phạt vi phạm về **chỉ định thương nhân** (`30–50 triệu đồng`), **tạm nhập tái xuất / tạm xuất tái nhập** (`10–100 triệu đồng` kèm tịch thu/buộc tái xuất/tiêu hủy) và **quá cảnh / chuyển khẩu** (`30–80 triệu đồng`).",
    "tags": [
     "xu-phat-hai-quan",
     "vi-pham-hanh-chinh",
@@ -98912,7 +99786,7 @@
    "loai_trang": "sources",
    "tieu_de": "169/2026/NĐ-CP — Xử phạt vi phạm hành chính trong lĩnh vực hải quan (2026)",
    "muc": "Related concepts",
-   "noi_dung": "- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[concepts/nhan-hang-hoa-nhap-khau]]\n- [[concepts/hang-cu-cam-nhap-khau]]\n- [[concepts/kiem-tra-chuyen-nganh]]",
+   "noi_dung": "- [[concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan]]\n- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[concepts/nhan-hang-hoa-nhap-khau]]\n- [[concepts/hang-cu-cam-nhap-khau]]\n- [[concepts/kiem-tra-chuyen-nganh]]",
    "tags": [
     "xu-phat-hai-quan",
     "vi-pham-hanh-chinh",
@@ -116781,6 +117655,354 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "22-2019-tt-btc#1",
+   "slug": "22-2019-tt-btc",
+   "duong_dan": "wiki/sources/22-2019-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 22/2019/TT-BTC — Sửa đổi, bổ sung quy định về chứng chỉ khai hải quan và đại lý làm thủ tục hải quan",
+   "muc": "",
+   "noi_dung": "# Thông tư 22/2019/TT-BTC — Sửa đổi, bổ sung Thông tư 12/2015/TT-BTC về chứng chỉ khai hải quan và đại lý làm thủ tục hải quan",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "hai-quan",
+    "dai-ly-hai-quan",
+    "chung-chi-khai-hai-quan",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "22/2019/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2019-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "83/2026/TT-BTC"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2019-tt-btc-28988.htm"
+    },
+    {
+     "so_hieu": "12/2015/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2015-03-15",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "83/2026/TT-BTC"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=179327"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "22-2019-tt-btc#2",
+   "slug": "22-2019-tt-btc",
+   "duong_dan": "wiki/sources/22-2019-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 22/2019/TT-BTC — Sửa đổi, bổ sung quy định về chứng chỉ khai hải quan và đại lý làm thủ tục hải quan",
+   "muc": "Summary",
+   "noi_dung": "**Thông tư số `22/2019/TT-BTC`** do Bộ Tài chính ban hành ngày **16/04/2019** (Thứ trưởng Vũ Thị Mai ký), có hiệu lực thi hành từ ngày **01/07/2019** (`khoản 1 Điều 3`), sửa đổi, bổ sung một số điều của Thông tư `12/2015/TT-BTC` ngày `30/01/2015` quy định chi tiết thủ tục cấp Chứng chỉ nghiệp vụ khai hải quan; cấp và thu hồi mã số nhân viên đại lý làm thủ tục hải quan; trình tự, thủ tục công nhận và hoạt động đại lý làm thủ tục hải quan. Thông tư này đã **hết hiệu lực toàn bộ kể từ ngày 01/07/2026** do bị bãi bỏ theo khoản 2 Điều 15 [[sources/83-2026-tt-btc]].",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "hai-quan",
+    "dai-ly-hai-quan",
+    "chung-chi-khai-hai-quan",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "22/2019/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2019-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "83/2026/TT-BTC"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2019-tt-btc-28988.htm"
+    },
+    {
+     "so_hieu": "12/2015/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2015-03-15",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "83/2026/TT-BTC"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=179327"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "22-2019-tt-btc#3",
+   "slug": "22-2019-tt-btc",
+   "duong_dan": "wiki/sources/22-2019-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 22/2019/TT-BTC — Sửa đổi, bổ sung quy định về chứng chỉ khai hải quan và đại lý làm thủ tục hải quan",
+   "muc": "Tình trạng hiệu lực",
+   "noi_dung": "| Mốc | Sự kiện |\n|---|---|\n| `16/04/2019` | Bộ Tài chính ban hành Thông tư `22/2019/TT-BTC` (Công báo số `431 + 432` ngày `12/05/2019`) |\n| `01/07/2019` | Có hiệu lực thi hành (`khoản 1 Điều 3`); bãi bỏ `Mẫu số 02`, `Mẫu số 03A`, `Mẫu số 03B` của `12/2015/TT-BTC` (`khoản 2 Điều 3`) |\n| `10/05/2026` | Sửa đổi, thay thế một số biểu mẫu và cụm từ cơ cấu tổ chức bởi Thông tư `25/2026/TT-BTC` |\n| `01/07/2026` | **Hết hiệu lực toàn bộ** (`HET_HIEU_LUC`) — bị bãi bỏ theo khoản 2 Điều 15 [[sources/83-2026-tt-btc]] |",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "hai-quan",
+    "dai-ly-hai-quan",
+    "chung-chi-khai-hai-quan",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "22/2019/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2019-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "83/2026/TT-BTC"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2019-tt-btc-28988.htm"
+    },
+    {
+     "so_hieu": "12/2015/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2015-03-15",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "83/2026/TT-BTC"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=179327"
+    },
+    {
+     "so_hieu": "25/2026/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-10",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "83/2026/TT-BTC"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217361"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "22-2019-tt-btc#4",
+   "slug": "22-2019-tt-btc",
+   "duong_dan": "wiki/sources/22-2019-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 22/2019/TT-BTC — Sửa đổi, bổ sung quy định về chứng chỉ khai hải quan và đại lý làm thủ tục hải quan",
+   "muc": "Cấu trúc",
+   "noi_dung": "Văn bản gồm **03 Điều** và **12 Biểu mẫu** ban hành kèm theo (`Mẫu số 01`, `02`, `03`, `06`, `06A`, `06B`, `07`, `07A`, `07B`, `07C`, `10`, `11`, `12`):\n\n- **Điều 1 (`khoản 1`–`khoản 12`)**: Sửa đổi, bổ sung các điều `3, 4, 5, 6, 7, 9, 10, 12, 13, 14, 15` và hệ thống biểu mẫu của Thông tư `12/2015/TT-BTC`.\n- **Điều 2**: Điều khoản chuyển tiếp đối với danh sách đại lý thông báo qua hệ thống xử lý dữ liệu điện tử hải quan và giấy chứng nhận đào tạo bổ sung kiến thức đã cấp trước `01/07/2019`.\n- **Điều 3**: Hiệu lực thi hành từ `01/07/2019` và bãi bỏ `Mẫu số 02`, `03A`, `03B` cũ của `12/2015/TT-BTC`.",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "hai-quan",
+    "dai-ly-hai-quan",
+    "chung-chi-khai-hai-quan",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "12/2015/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2015-03-15",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "83/2026/TT-BTC"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=179327"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "22-2019-tt-btc#5",
+   "slug": "22-2019-tt-btc",
+   "duong_dan": "wiki/sources/22-2019-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 22/2019/TT-BTC — Sửa đổi, bổ sung quy định về chứng chỉ khai hải quan và đại lý làm thủ tục hải quan",
+   "muc": "Nội dung chính > 1. Thi và cấp Chứng chỉ nghiệp vụ khai hải quan (Điều 1 khoản 1–2)",
+   "noi_dung": "- **Hồ sơ dự thi (`Điều 3 khoản 1` sửa đổi):** Chuẩn hóa hồ sơ dự thi lần đầu (`Mẫu số 01`, bằng cao đẳng trở lên ngành kinh tế/luật/kỹ thuật, 02 ảnh màu `3x4cm` chụp trong `06` tháng) và hồ sơ thi lại các môn chưa đạt.\n- **Miễn thi & bảo lưu (`Điều 3 khoản 7, 9` sửa đổi):** Miễn thi môn Pháp luật về hải quan và Kỹ thuật nghiệp vụ hải quan đối với người tốt nghiệp chuyên ngành hải quan hoặc giảng viên hải quan từ `05` năm trở lên (trong hạn `03` năm); miễn thi môn Kỹ thuật nghiệp vụ ngoại thương đối với chuyên ngành kinh tế ngoại thương, thương mại quốc tế, kinh tế đối ngoại, kinh tế quốc tế hoặc logistics và quản lý chuỗi cung ứng; tự động bảo lưu kết quả môn đạt (`>= 50/100` điểm) trong `01` năm.\n- **Cấp chứng chỉ cho công chức hải quan (`Điều 4` sửa đổi):** Công chức giữ ngạch kiểm tra viên hải quan có `09` năm công tác liên tục trở lên (hoặc kiểm tra viên chính/cao cấp) sau khi chuyển công tác, nghỉ hưu, nghỉ việc được đề nghị cấp Chứng chỉ theo `Mẫu số 11` trong thời hạn `03` năm.",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "hai-quan",
+    "dai-ly-hai-quan",
+    "chung-chi-khai-hai-quan",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "22-2019-tt-btc#6",
+   "slug": "22-2019-tt-btc",
+   "duong_dan": "wiki/sources/22-2019-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 22/2019/TT-BTC — Sửa đổi, bổ sung quy định về chứng chỉ khai hải quan và đại lý làm thủ tục hải quan",
+   "muc": "Nội dung chính > 2. Công nhận, tạm dừng, chấm dứt hoạt động đại lý (Điều 1 khoản 3–5)",
+   "noi_dung": "- **Ký hợp đồng & thông báo danh sách đại lý (`Điều 5` sửa đổi, `Điều 14 khoản 6` bổ sung):** Đại lý phải ký hợp đồng với chủ hàng (chỉ xuất trình khi xác định trách nhiệm vi phạm); chủ hàng phải thông báo danh sách đại lý thay mặt khai hải quan qua hệ thống điện tử trước khi đại lý làm thủ tục (trừ bưu chính/chuyển phát nhanh, tổ chức/cá nhân không có mã số thuế, quà biếu/hàng mẫu/viện trợ).\n- **Tạm dừng & chấm dứt hoạt động (`Điều 7` sửa đổi):** Tạm dừng hoạt động tối đa `06` tháng theo `Mẫu số 06A` (đề nghị hoạt động lại theo `Mẫu số 06B`); chấm dứt hoạt động theo `Mẫu số 06` và không được công nhận lại trong `02` năm kể từ ngày quyết định chấm dứt hoạt động (trừ trường hợp tự đề nghị hết thời hạn tạm dừng).",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "hai-quan",
+    "dai-ly-hai-quan",
+    "chung-chi-khai-hai-quan",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "22-2019-tt-btc#7",
+   "slug": "22-2019-tt-btc",
+   "duong_dan": "wiki/sources/22-2019-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 22/2019/TT-BTC — Sửa đổi, bổ sung quy định về chứng chỉ khai hải quan và đại lý làm thủ tục hải quan",
+   "muc": "Nội dung chính > 3. Cấp, gia hạn, cấp lại, thu hồi mã số nhân viên đại lý (Điều 1 khoản 6–9)",
+   "noi_dung": "- **Cấp & gia hạn mã số (`Điều 9` sửa đổi):** Mã số nhân viên trùng số định danh cá nhân/CMND/CCCD và có giá trị `03` năm; chứng chỉ quá `05` năm phải kèm giấy chứng nhận hoàn thành khóa đào tạo bổ sung kiến thức pháp luật hải quan (`tối thiểu 03 ngày, 8 tiết/ngày`, `Mẫu số 02`) trong `03` năm gần nhất. Gia hạn `03` năm (`Mẫu số 07A`), cấp lại (`Mẫu số 07B`) và thu hồi mã số/tài khoản kết nối trong `05` ngày kể từ ngày phát sinh (`Mẫu số 07C`, `Mẫu số 09`).\n- **Tài khoản điện tử & báo cáo định kỳ (`Điều 12, 13, 15` sửa đổi):** Cấp tên người dùng và mật khẩu truy cập hệ thống điện tử riêng; đại lý báo cáo định kỳ vào ngày `05` tháng đầu quý sau theo `Mẫu số 10`.",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "hai-quan",
+    "dai-ly-hai-quan",
+    "chung-chi-khai-hai-quan",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "22-2019-tt-btc#8",
+   "slug": "22-2019-tt-btc",
+   "duong_dan": "wiki/sources/22-2019-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 22/2019/TT-BTC — Sửa đổi, bổ sung quy định về chứng chỉ khai hải quan và đại lý làm thủ tục hải quan",
+   "muc": "Căn cứ pháp lý",
+   "noi_dung": "- [[sources/54-2014-qh13]] (Luật Hải quan ngày `23/06/2014`).\n- Văn bản gốc được sửa đổi: Thông tư `12/2015/TT-BTC` ngày `30/01/2015` (cùng văn bản sửa đổi kế tiếp `25/2026/TT-BTC` ngày `25/03/2026`, đều đã hết hiệu lực từ `01/07/2026`).",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "hai-quan",
+    "dai-ly-hai-quan",
+    "chung-chi-khai-hai-quan",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "12/2015/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2015-03-15",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "83/2026/TT-BTC"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=179327"
+    },
+    {
+     "so_hieu": "25/2026/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-10",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "83/2026/TT-BTC"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217361"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "22-2019-tt-btc#9",
+   "slug": "22-2019-tt-btc",
+   "duong_dan": "wiki/sources/22-2019-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 22/2019/TT-BTC — Sửa đổi, bổ sung quy định về chứng chỉ khai hải quan và đại lý làm thủ tục hải quan",
+   "muc": "Related sources",
+   "noi_dung": "- [[sources/83-2026-tt-btc]] — Thông tư `83/2026/TT-BTC` (thay thế và bãi bỏ toàn bộ `22/2019/TT-BTC` từ `01/07/2026`)\n- [[sources/54-2014-qh13]] — Luật Hải quan (căn cứ pháp lý)",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "hai-quan",
+    "dai-ly-hai-quan",
+    "chung-chi-khai-hai-quan",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "83/2026/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=218769"
+    },
+    {
+     "so_hieu": "22/2019/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2019-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "83/2026/TT-BTC"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2019-tt-btc-28988.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "22-2019-tt-btc#10",
+   "slug": "22-2019-tt-btc",
+   "duong_dan": "wiki/sources/22-2019-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "Thông tư 22/2019/TT-BTC — Sửa đổi, bổ sung quy định về chứng chỉ khai hải quan và đại lý làm thủ tục hải quan",
+   "muc": "Notes",
+   "noi_dung": "- **Provenance**: `replayable` — trích xuất từ toàn văn PDF Công báo Chính phủ số `431 + 432` ngày `12/05/2019` (`raw/download/congbaocdn.chinhphu.vn/22-2019-tt-btc.pdf`, 35 trang có lớp chữ) và danh sách điều khoản `data/dieu-khoan-day-du/22-2019-tt-btc.dieu.jsonl`.",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "hai-quan",
+    "dai-ly-hai-quan",
+    "chung-chi-khai-hai-quan",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "22-2023-qh15#1",
    "slug": "22-2023-qh15",
    "duong_dan": "wiki/sources/22-2023-qh15.md",
@@ -118649,6 +119871,150 @@
    "muc": "Nguồn & đối chiếu",
    "noi_dung": "- Đã xác minh mức `NGUON_A`.\n- Tham chiếu liên quan: [[concepts/phuong-tien-giao-thong-van-tai]].",
    "tags": [],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "23-2013-tt-bkhcn#1",
+   "slug": "23-2013-tt-bkhcn",
+   "duong_dan": "wiki/sources/23-2013-tt-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 23/2013/TT-BKHCN — Quy định về đo lường đối với phương tiện đo nhóm 2",
+   "muc": "",
+   "noi_dung": "# Thông tư 23/2013/TT-BKHCN — Quy định về đo lường đối với phương tiện đo nhóm 2",
+   "tags": [
+    "bkhcn",
+    "do-luong",
+    "phuong-tien-do-nhom-2",
+    "phe-duyet-mau",
+    "kiem-dinh",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "23/2013/TT-BKHCN",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2013-11-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2013-tt-bkhcn-8211.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "23-2013-tt-bkhcn#2",
+   "slug": "23-2013-tt-bkhcn",
+   "duong_dan": "wiki/sources/23-2013-tt-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 23/2013/TT-BKHCN — Quy định về đo lường đối với phương tiện đo nhóm 2",
+   "muc": "Summary",
+   "noi_dung": "**Thông tư số `23/2013/TT-BKHCN`** do Bộ Khoa học và Công nghệ ban hành ngày **26/09/2013**, có hiệu lực thi hành từ ngày **15/11/2013** (Điều 30 khoản 1), là văn bản khung quy định về **Danh mục phương tiện đo nhóm 2**, biện pháp kiểm soát về đo lường (**phê duyệt mẫu**, kiểm định ban đầu, kiểm định định kỳ, kiểm định sau sửa chữa) và chu kỳ kiểm định phương tiện đo.\n\nTheo đối chiếu Công báo Số `547-VBHN` ngày `07/10/2026`, Thông tư này đã được sửa đổi, bổ sung, đính chính và **bãi bỏ một phần** qua `8` lần sửa đổi (`07-2019-tt-bkhcn`, `3138-qd-bkhcn-2019`, `03-2024-tt-bkhcn`, `07-2024-tt-bkhcn`, `58-2025-tt-bkhcn`, `04-2026-tt-bkhcn`, `22-2026-tt-bkhcn`, `45-2026-tt-bkhcn`) và hợp nhất tại **`23-2026-vbhn-tt-bkhcn`** ngày `30/09/2026`. Hiện Thông tư đang ở trạng thái **`HET_HIEU_LUC_MOT_PHAN`** (`Điều 15`, `Điều 16`, `Mẫu 2. CKPM`, `Mẫu 5. ĐNGHPDM` đã bị bãi bỏ trong giai đoạn `2025–2026`).",
+   "tags": [
+    "bkhcn",
+    "do-luong",
+    "phuong-tien-do-nhom-2",
+    "phe-duyet-mau",
+    "kiem-dinh",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "23/2013/TT-BKHCN",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2013-11-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2013-tt-bkhcn-8211.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "23-2013-tt-bkhcn#3",
+   "slug": "23-2013-tt-bkhcn",
+   "duong_dan": "wiki/sources/23-2013-tt-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 23/2013/TT-BKHCN — Quy định về đo lường đối với phương tiện đo nhóm 2",
+   "muc": "Tình trạng hiệu lực và nguồn đối chiếu",
+   "noi_dung": "| Thuộc tính | Giá trị |\n|---|---|\n| Số hiệu | `23/2013/TT-BKHCN` |\n| Cơ quan ban hành | Bộ Khoa học và Công nghệ (Thứ trưởng Trần Việt Thanh ký) |\n| Ngày ban hành | `2013-09-26` |\n| Hiệu lực từ | `2013-11-15` (Điều 30 khoản 1) |\n| Tình trạng hiện hành | **`HET_HIEU_LUC_MOT_PHAN`** (`NGUON_A` Công báo Số `719+720` và VBHN `23-2026-vbhn-tt-bkhcn`) |\n| Bãi bỏ / sửa đổi đáng chú ý | Danh mục khoản 1 Điều 4 cập nhật đến `04-2026-tt-bkhcn` (từ `15/04/2026`); `58-2025-tt-bkhcn` bãi bỏ `Mẫu 2. CKPM`; `22-2026-tt-bkhcn` bãi bỏ Điều 15 & `Mẫu 5. ĐNGHPDM` (`20/05/2026`); `45-2026-tt-bkhcn` bãi bỏ Điều 16 (`01/09/2026`) |",
+   "tags": [
+    "bkhcn",
+    "do-luong",
+    "phuong-tien-do-nhom-2",
+    "phe-duyet-mau",
+    "kiem-dinh",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "23/2013/TT-BKHCN",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2013-11-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2013-tt-bkhcn-8211.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "23-2013-tt-bkhcn#4",
+   "slug": "23-2013-tt-bkhcn",
+   "duong_dan": "wiki/sources/23-2013-tt-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 23/2013/TT-BKHCN — Quy định về đo lường đối với phương tiện đo nhóm 2",
+   "muc": "Nội dung cốt lõi cho nghiệp vụ nhập khẩu phương tiện đo",
+   "noi_dung": "### 1. Phạm vi & trường hợp miễn áp dụng (Điều 1)\n- **Điều chỉnh (`Điều 1.1`):** Danh mục phương tiện đo nhóm 2, biện pháp kiểm soát đo lường và chu kỳ kiểm định; thủ tục phê duyệt mẫu; kiểm định phương tiện đo nhập khẩu, sản xuất, kinh doanh và sử dụng.\n- **Loại trừ (`Điều 1.2`):** Không áp dụng đối với phương tiện đo bức xạ, hạt nhân; phương tiện đo là hàng hóa được ưu đãi, miễn trừ thủ tục hải quan; **hàng hóa tạm nhập – tái xuất, quá cảnh, chuyển khẩu, gửi kho ngoại quan**; hàng phục vụ yêu cầu khẩn cấp hoặc đo lường đặc thù quốc phòng, an ninh.\n\n### 2. Nghĩa vụ phê duyệt mẫu & kiểm định của cơ sở nhập khẩu (Điều 3, Điều 6–23)\n- **Cơ sở nhập khẩu phương tiện đo (`Điều 3`):** Tổ chức, cá nhân nhập khẩu hoặc ủy thác nhập khẩu phương tiện đo nguyên chiếc.\n- **Phê duyệt mẫu (`Điều 6`, `Điều 23.1–23.2`):** Đối với phương tiện đo có đánh dấu `x` tại cột *Phê duyệt mẫu* trong Bảng Danh mục tại Điều 4 (như cân thông dụng, cân ô tô, cột đo xăng dầu, công tơ điện, đồng hồ nước, taximet...), cơ sở nhập khẩu phải thực hiện thủ tục **phê duyệt mẫu** (`ký hiệu PDM nnn-YYYY`, theo `Mẫu 4. KHPDM`) và chỉ được nhập khẩu đúng mẫu đã được phê duyệt.\n- **Kiểm định (`Điều 19`, `Điều 23.4`):** Phải kiểm định ban đầu (và định kỳ/sau sửa chữa trong sử dụng) tại tổ chức kiểm định được chỉ định trước khi đưa vào sử dụng theo đúng mục đích quản lý nhóm 2.\n- **Lưu ý phân biệt với kiểm tra nhà nước về đo lường khi nhập khẩu:** Thủ tục kiểm tra nhà nước tại khâu nhập khẩu theo Chương II của [[sources/28-2013-tt-bkhcn]] đã bị bãi bỏ từ `12/09/2022` (`10-2022-tt-bkhcn`), nhưng nghĩa vụ **phê duyệt mẫu & kiểm định** đối với phương tiện đo nhóm 2 theo `23/2013/TT-BKHCN` (cập nhật tại `23-2026-vbhn-tt-bkhcn`) vẫn tiếp tục áp dụng.",
+   "tags": [
+    "bkhcn",
+    "do-luong",
+    "phuong-tien-do-nhom-2",
+    "phe-duyet-mau",
+    "kiem-dinh",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "23/2013/TT-BKHCN",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2013-11-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2013-tt-bkhcn-8211.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "23-2013-tt-bkhcn#5",
+   "slug": "23-2013-tt-bkhcn",
+   "duong_dan": "wiki/sources/23-2013-tt-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 23/2013/TT-BKHCN — Quy định về đo lường đối với phương tiện đo nhóm 2",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/kiem-tra-chuyen-nganh]]\n- [[concepts/ktcl-bkhcn-2026]]\n- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[sources/28-2013-tt-bkhcn]] — Quy định kiểm tra nhà nước về đo lường (`HET_HIEU_LUC_MOT_PHAN`, đã bãi bỏ Chương II kiểm tra khâu nhập khẩu)\n- [[sources/2711-qd-bkhcn]] — Danh mục sản phẩm, hàng hóa nhóm 2 thuộc trách nhiệm quản lý của BKHCN (`HET_HIEU_LUC_MOT_PHAN`)",
+   "tags": [
+    "bkhcn",
+    "do-luong",
+    "phuong-tien-do-nhom-2",
+    "phe-duyet-mau",
+    "kiem-dinh",
+    "het-hieu-luc-mot-phan"
+   ],
    "confidence": "high",
    "van_ban_lien_quan": [],
    "canh_bao_hieu_luc": false
@@ -124046,7 +125412,7 @@
     },
     {
      "so_hieu": "48/2024/QH15",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2025-07-01",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
@@ -124151,7 +125517,7 @@
     },
     {
      "so_hieu": "48/2024/QH15",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2025-07-01",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
@@ -129873,7 +131239,7 @@
    "loai_trang": "sources",
    "tieu_de": "QĐ 2711/QĐ-BKHCN — Danh mục sản phẩm, hàng hóa nhóm 2 (KTCL BKHCN) + 233 mã HS",
    "muc": "Tình trạng hiệu lực",
-   "noi_dung": "| Mốc | Sự kiện |\n|---|---|\n| 30/12/2022 | BKHCN ban hành + có hiệu lực |\n| Đang hiệu lực | (theo registry: CHUA_XAC_MINH, cần xác minh lại) |",
+   "noi_dung": "| Mốc | Sự kiện |\n|---|---|\n| 30/12/2022 | BKHCN ban hành + có hiệu lực, thay thế toàn bộ [[sources/3810-qd-bkhcn-2019|QĐ 3810/QĐ-BKHCN]] (đã hết hiệu lực từ `30/12/2022`) |\n| `HET_HIEU_LUC_MOT_PHAN` | Đã sửa đổi/bổ sung một phần bởi `366/QĐ-BKHCN`, `367/QĐ-BKHCN`, `3830/QĐ-BKHCN`; phần CNTT–viễn thông thay bằng `29-2025-tt-bkhcn` |",
    "tags": [
     "bkhcn",
     "kiem-tra-chuyen-nganh",
@@ -129884,7 +131250,50 @@
     "tieu-chuan"
    ],
    "confidence": "high",
-   "van_ban_lien_quan": [],
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "3810/QĐ-BKHCN",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2019-12-18",
+     "het_hieu_luc_tu": "2022-12-30",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "2711/QĐ-BKHCN"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vntr.moit.gov.vn/vi/download/1632541374%20_%203810_QD-BKHCN.pdf"
+    },
+    {
+     "so_hieu": "366/QĐ-BKHCN",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-03-14",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=207620"
+    },
+    {
+     "so_hieu": "367/QĐ-BKHCN",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2024-03-12",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=209891&pageid=27160"
+    },
+    {
+     "so_hieu": "3830/QĐ-BKHCN",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-11-21",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://mst.gov.vn/van-ban-phap-luat/25249.htm"
+    }
+   ],
    "canh_bao_hieu_luc": false
   },
   {
@@ -130109,7 +131518,7 @@
    "loai_trang": "sources",
    "tieu_de": "QĐ 2711/QĐ-BKHCN — Danh mục sản phẩm, hàng hóa nhóm 2 (KTCL BKHCN) + 233 mã HS",
    "muc": "Related sources",
-   "noi_dung": "- 132-2008-nd-cp (chưa có wiki) — NĐ CLSPHH\n- 127-2007-nd-cp (chưa có wiki) — NĐ Luật TC\n- 36-2026-tt-bkhcn (chưa có wiki) — KTCL BKHCN 2026\n- 366-qd-bkhcn-2023 (chưa có wiki) — bổ sung nhóm 2",
+   "noi_dung": "- **132-2008-nd-cp** — NĐ CLSPHH\n- **127-2007-nd-cp** — NĐ Luật TC\n- [[sources/3810-qd-bkhcn-2019]] — QĐ 3810/QĐ-BKHCN (tiền thân, đã hết hiệu lực và bị thay thế bởi QĐ 2711/QĐ-BKHCN từ `30/12/2022`)\n- [[sources/36-2026-tt-bkhcn]] — KTCL BKHCN 2026 (khung rủi ro mới từ `01/07/2026`)\n- [[sources/56-2025-tt-bkhcn]] & [[sources/qcvn-19-2025-bkhcn]] — QCVN 19:2025/BKHCN mới đối với sản phẩm chiếu sáng LED (`01/06/2026`)\n- [[sources/23-2013-tt-bkhcn]] — Phương tiện đo nhóm 2 (đo lường BKHCN)\n- [[sources/366-qd-bkhcn-2023]] — Bổ sung nhóm 2 (`2023`)",
    "tags": [
     "bkhcn",
     "kiem-tra-chuyen-nganh",
@@ -130120,7 +131529,30 @@
     "tieu-chuan"
    ],
    "confidence": "high",
-   "van_ban_lien_quan": [],
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "3810/QĐ-BKHCN",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2019-12-18",
+     "het_hieu_luc_tu": "2022-12-30",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "2711/QĐ-BKHCN"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vntr.moit.gov.vn/vi/download/1632541374%20_%203810_QD-BKHCN.pdf"
+    },
+    {
+     "so_hieu": "2711/QĐ-BKHCN",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-12-30",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?classid=2&docid=207275&pageid=27160"
+    }
+   ],
    "canh_bao_hieu_luc": false
   },
   {
@@ -130130,7 +131562,7 @@
    "loai_trang": "sources",
    "tieu_de": "QĐ 2711/QĐ-BKHCN — Danh mục sản phẩm, hàng hóa nhóm 2 (KTCL BKHCN) + 233 mã HS",
    "muc": "Notes",
-   "noi_dung": "- Đã đọc toàn văn qua `datafiles.chinhphu.vn` (43 trang PDF scan, OCR tesseract vie 200dpi)\n- OCR có 1 vài lỗi nhỏ (ký tự) nhưng đọc được 4 điều\n- 233 mã HS rải rộng nhiều Ch.\n- **Lưu ý**: Theo registry `tinh_trang: CHUA_XAC_MINH` — chưa xác minh hiệu lực (cần đối chiếu với NĐ 132/2008 và các VB sửa đổi)\n- Phụ lục lớn — cần PDF gốc để có đầy đủ\n- 366/QĐ-BKHCN/2023 bổ sung thêm nhóm 2\n- 36/2026/TT-BKHCN có thể đã thay thế một phần (cần đối chiếu)",
+   "noi_dung": "- Đã đọc toàn văn qua `datafiles.chinhphu.vn` (43 trang PDF scan, OCR tesseract vie 200dpi)\n- OCR có 1 vài lỗi nhỏ (ký tự) nhưng đọc được 4 điều\n- 233 mã HS rải rộng nhiều Ch.\n- **Lưu ý hiệu lực (`NGUON_A`):** Đã đối chiếu PDF ký số `2711-bkhcn.signed.pdf` (`43` trang) — `tinh_trang: HET_HIEU_LUC_MOT_PHAN` (đã thay thế [[sources/3810-qd-bkhcn-2019]] từ `30/12/2022`, và bị sửa đổi bởi `366/QĐ-BKHCN`, `367/QĐ-BKHCN`, `3830/QĐ-BKHCN`). Khung KTCN mới của BKHCN từ `01/07/2026` tra tại [[sources/36-2026-tt-bkhcn]].\n- Phụ lục lớn — cần PDF gốc để có đầy đủ\n- 366/QĐ-BKHCN/2023 bổ sung thêm nhóm 2\n- 36/2026/TT-BKHCN có thể đã thay thế một phần (cần đối chiếu)",
    "tags": [
     "bkhcn",
     "kiem-tra-chuyen-nganh",
@@ -130151,6 +131583,26 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=207620"
+    },
+    {
+     "so_hieu": "367/QĐ-BKHCN",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2024-03-12",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=209891&pageid=27160"
+    },
+    {
+     "so_hieu": "3830/QĐ-BKHCN",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-11-21",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://mst.gov.vn/van-ban-phap-luat/25249.htm"
     },
     {
      "so_hieu": "36/2026/TT-BKHCN",
@@ -130981,6 +132433,134 @@
     "bao-ho-lao-dong",
     "thay-the",
     "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "28-2013-tt-bkhcn#1",
+   "slug": "28-2013-tt-bkhcn",
+   "duong_dan": "wiki/sources/28-2013-tt-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 28/2013/TT-BKHCN — Quy định kiểm tra nhà nước về đo lường",
+   "muc": "",
+   "noi_dung": "# Thông tư 28/2013/TT-BKHCN — Quy định kiểm tra nhà nước về đo lường",
+   "tags": [
+    "bkhcn",
+    "do-luong",
+    "kiem-tra-nha-nuoc",
+    "hang-dong-goi-san",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "28/2013/TT-BKHCN",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2014-06-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2013-tt-bkhcn-8215.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "28-2013-tt-bkhcn#2",
+   "slug": "28-2013-tt-bkhcn",
+   "duong_dan": "wiki/sources/28-2013-tt-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 28/2013/TT-BKHCN — Quy định kiểm tra nhà nước về đo lường",
+   "muc": "Summary",
+   "noi_dung": "**Thông tư số `28/2013/TT-BKHCN`** do Bộ Khoa học và Công nghệ ban hành ngày **17/12/2013**, có hiệu lực thi hành kể từ ngày **01/06/2014** (Điều 41 khoản 1), quy định trình tự, thủ tục **kiểm tra nhà nước về đo lường** đối với chuẩn đo lường, phương tiện đo, phép đo, lượng của hàng đóng gói sẵn và hoạt động kiểm định/hiệu chuẩn/thử nghiệm.\n\n> [!IMPORTANT] Điểm chốt XNK: ĐÃ BÃI BỎ kiểm tra nhà nước về đo lường khi nhập khẩu từ 12/09/2022\n> Thông tư `10-2022-tt-bkhcn` (có hiệu lực từ **12/09/2022**, hợp nhất tại `09-vbhn-bkhcn`) đã **bãi bỏ toàn bộ Chương II (`Điều 7–11`: Kiểm tra khi nhập khẩu)**, **khoản 1 Điều 39** (trách nhiệm cơ quan Hải quan tại cửa khẩu hướng dẫn đăng ký kiểm tra) và các mẫu đăng ký/kết quả kiểm tra nhập khẩu (`Mẫu 1. ĐKKT`, `Mẫu 2. PTNHSĐK`, `Mẫu 3. TBKQKT`). Hiện Thông tư ở trạng thái **`HET_HIEU_LUC_MOT_PHAN`**.",
+   "tags": [
+    "bkhcn",
+    "do-luong",
+    "kiem-tra-nha-nuoc",
+    "hang-dong-goi-san",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "28/2013/TT-BKHCN",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2014-06-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2013-tt-bkhcn-8215.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "28-2013-tt-bkhcn#3",
+   "slug": "28-2013-tt-bkhcn",
+   "duong_dan": "wiki/sources/28-2013-tt-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 28/2013/TT-BKHCN — Quy định kiểm tra nhà nước về đo lường",
+   "muc": "Tình trạng hiệu lực và nguồn đối chiếu",
+   "noi_dung": "| Thuộc tính | Giá trị |\n|---|---|\n| Số hiệu | `28/2013/TT-BKHCN` |\n| Cơ quan ban hành | Bộ Khoa học và Công nghệ (Thứ trưởng Trần Việt Thanh ký) |\n| Ngày ban hành | `2013-12-17` |\n| Hiệu lực từ | `2014-06-01` (Điều 41 khoản 1) |\n| Tình trạng hiện hành | **`HET_HIEU_LUC_MOT_PHAN`** (`NGUON_A` Công báo Số `417+418`, `10-2022-tt-bkhcn`, VBHN `09-vbhn-bkhcn`) |\n| Nội dung bị bãi bỏ | Toàn bộ Chương II (`Điều 7–11`), khoản 1 Điều 39, `Mẫu 1. ĐKKT`, `Mẫu 2. PTNHSĐK`, `Mẫu 3. TBKQKT` kể từ `12/09/2022` |",
+   "tags": [
+    "bkhcn",
+    "do-luong",
+    "kiem-tra-nha-nuoc",
+    "hang-dong-goi-san",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "28/2013/TT-BKHCN",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2014-06-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2013-tt-bkhcn-8215.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "28-2013-tt-bkhcn#4",
+   "slug": "28-2013-tt-bkhcn",
+   "duong_dan": "wiki/sources/28-2013-tt-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 28/2013/TT-BKHCN — Quy định kiểm tra nhà nước về đo lường",
+   "muc": "Cấu trúc văn bản & tác động đến hàng hóa nhập khẩu",
+   "noi_dung": "1. **Quy định hiện hành sau sửa đổi `10-2022-tt-bkhcn` (từ `12/09/2022`):**\n   - **Phạm vi (`Điều 1.1.a` sửa đổi):** Tập trung kiểm tra đối với phương tiện đo, phép đo, lượng của hàng đóng gói sẵn **trong sản xuất, lưu thông trên thị trường hoặc trong sử dụng** (không còn kiểm tra nhà nước định kỳ ở khâu thông quan nhập khẩu).\n   - **Cơ chế hậu kiểm cảnh báo tại cửa khẩu (`Điều 21.3` sửa đổi):** Trường hợp kiểm tra trong lưu thông trên thị trường hoặc trong sử dụng phát hiện phương tiện đo, lượng của hàng đóng gói sẵn nhập khẩu không phù hợp quy định pháp luật về đo lường, Tổng cục (nay là Ủy ban) Tiêu chuẩn Đo lường Chất lượng thông báo cho cơ quan Hải quan nơi nhập khẩu để **tăng cường kiểm tra tại cửa khẩu** hoặc kiến nghị tạm dừng/dừng nhập khẩu loại hàng đó.\n2. **Nghĩa vụ còn giữ nguyên với phương tiện đo nhóm 2:** Hàng là phương tiện đo nhóm 2 vẫn phải đáp ứng **phê duyệt mẫu** và **kiểm định** theo quy định của [[sources/23-2013-tt-bkhcn]] trước khi đưa vào lưu thông, sử dụng.",
+   "tags": [
+    "bkhcn",
+    "do-luong",
+    "kiem-tra-nha-nuoc",
+    "hang-dong-goi-san",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "28-2013-tt-bkhcn#5",
+   "slug": "28-2013-tt-bkhcn",
+   "duong_dan": "wiki/sources/28-2013-tt-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 28/2013/TT-BKHCN — Quy định kiểm tra nhà nước về đo lường",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/kiem-tra-chuyen-nganh]]\n- [[concepts/ktcl-bkhcn-2026]]\n- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[sources/23-2013-tt-bkhcn]] — Quy định về đo lường đối với phương tiện đo nhóm 2 (`HET_HIEU_LUC_MOT_PHAN`)",
+   "tags": [
+    "bkhcn",
+    "do-luong",
+    "kiem-tra-nha-nuoc",
+    "hang-dong-goi-san",
+    "het-hieu-luc-mot-phan"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
@@ -140907,7 +142487,7 @@
    "loai_trang": "sources",
    "tieu_de": "TT 31/2022/TT-BTC — Ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam (AHTN 2022)",
    "muc": "Tình trạng hiệu lực",
-   "noi_dung": "| Mốc | Sự kiện / Chi tiết |\n|---|---|\n| 08/06/2022 | Thứ trưởng Bộ Tài chính Vũ Thị Mai ký ban hành |\n| 08/07/2022 | Đăng Công báo Chính phủ (18 kỳ liên tiếp từ Số `523+524` đến Số `557+558` năm 2022) |\n| **01/12/2022** | **Có hiệu lực thi hành** (Điều 4.1); thay thế `65/2017/TT-BTC` và `09/2019/TT-BTC` |\n| Tình trạng hiện hành | `CON_HIEU_LUC` (`NGUON_A` Công báo Chính phủ); toàn bộ biểu thuế XNK (`26/2023/NĐ-CP`, `144/2024/NĐ-CP`, `199/2025/NĐ-CP`) và các danh mục kiểm tra chuyên ngành (như `27/2026/TT-BYT`) đều dẫn chiếu hệ mã 8 chữ số của Thông tư này |",
+   "noi_dung": "| Mốc | Sự kiện / Chi tiết |\n|---|---|\n| 08/06/2022 | Thứ trưởng Bộ Tài chính Vũ Thị Mai ký ban hành |\n| 08/07/2022 | Đăng Công báo Chính phủ (18 kỳ liên tiếp từ Số `523+524` đến Số `557+558` năm 2022) |\n| **01/12/2022** | **Có hiệu lực thi hành** (Điều 4.1); thay thế `65/2017/TT-BTC` và `09/2019/TT-BTC` |\n| Tình trạng hiện hành | `CON_HIEU_LUC` (`NGUON_A` Công báo Chính phủ; từng bị tạm ngưng hiệu lực trong đúng `29` ngày từ `01/12/2022` đến hết `29/12/2022` theo [[sources/72-2022-tt-btc|TT 72/2022/TT-BTC]] — văn bản đã hết hiệu lực từ `30/12/2022`); toàn bộ biểu thuế XNK (`26/2023/NĐ-CP`, `144/2024/NĐ-CP`, `199/2025/NĐ-CP`) và các danh mục kiểm tra chuyên ngành (như `27/2026/TT-BYT`) đều dẫn chiếu hệ mã 8 chữ số của Thông tư này |",
    "tags": [
     "thong-tu",
     "btc",
@@ -140942,6 +142522,16 @@
      ],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=196480"
+    },
+    {
+     "so_hieu": "72/2022/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2022-12-01",
+     "het_hieu_luc_tu": "2022-12-30",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-72-2022-tt-btc-38279.htm"
     },
     {
      "so_hieu": "26/2023/NĐ-CP",
@@ -141180,7 +142770,7 @@
    "loai_trang": "sources",
    "tieu_de": "TT 31/2022/TT-BTC — Ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam (AHTN 2022)",
    "muc": "Related sources",
-   "noi_dung": "- [[sources/54-2014-qh13]] — Luật Hải quan (khung pháp lý phân loại hàng hóa)\n- [[sources/26-2023-nd-cp]] — Biểu thuế xuất khẩu, biểu thuế nhập khẩu ưu đãi theo Danh mục `31/2022/TT-BTC`\n- [[sources/144-2024-nd-cp]] — Nghị định sửa đổi biểu thuế ưu đãi\n- [[sources/199-2025-nd-cp]] — Nghị định sửa đổi thuế suất ưu đãi MFN năm 2025\n- [[sources/85-2026-tt-btc]] — Thông tư mới về phân loại hàng hóa, mức thuế",
+   "noi_dung": "- [[sources/54-2014-qh13]] — Luật Hải quan (khung pháp lý phân loại hàng hóa)\n- [[sources/26-2023-nd-cp]] — Biểu thuế xuất khẩu, biểu thuế nhập khẩu ưu đãi theo Danh mục `31/2022/TT-BTC`\n- [[sources/144-2024-nd-cp]] — Nghị định sửa đổi biểu thuế ưu đãi\n- [[sources/199-2025-nd-cp]] — Nghị định sửa đổi thuế suất ưu đãi MFN năm 2025\n- [[sources/72-2022-tt-btc]] — Thông tư ngưng hiệu lực `31/2022/TT-BTC` trong giai đoạn `01–29/12/2022` (đã hết hiệu lực từ `30/12/2022`)\n- [[sources/56-2025-tt-bkhcn]] & [[sources/qcvn-19-2025-bkhcn]] — Quy chuẩn kỹ thuật quốc gia LED dẫn chiếu mã HS theo `31/2022/TT-BTC`\n- [[sources/85-2026-tt-btc]] — Thông tư mới về phân loại hàng hóa, mức thuế",
    "tags": [
     "thong-tu",
     "btc",
@@ -159569,6 +161159,158 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "3810-qd-bkhcn-2019#1",
+   "slug": "3810-qd-bkhcn-2019",
+   "duong_dan": "wiki/sources/3810-qd-bkhcn-2019.md",
+   "loai_trang": "sources",
+   "tieu_de": "QĐ 3810/QĐ-BKHCN — Danh mục sản phẩm, hàng hóa nhóm 2 thuộc quản lý của BKHCN (2019 — đã hết hiệu lực)",
+   "muc": "",
+   "noi_dung": "# Quyết định 3810/QĐ-BKHCN — Danh mục sản phẩm, hàng hóa nhóm 2 thuộc quản lý của Bộ Khoa học và Công nghệ (2019)",
+   "tags": [
+    "bkhcn",
+    "nhom-2",
+    "danh-muc-ktcl",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "3810/QĐ-BKHCN",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2019-12-18",
+     "het_hieu_luc_tu": "2022-12-30",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "2711/QĐ-BKHCN"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vntr.moit.gov.vn/vi/download/1632541374%20_%203810_QD-BKHCN.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "3810-qd-bkhcn-2019#2",
+   "slug": "3810-qd-bkhcn-2019",
+   "duong_dan": "wiki/sources/3810-qd-bkhcn-2019.md",
+   "loai_trang": "sources",
+   "tieu_de": "QĐ 3810/QĐ-BKHCN — Danh mục sản phẩm, hàng hóa nhóm 2 thuộc quản lý của BKHCN (2019 — đã hết hiệu lực)",
+   "muc": "Summary",
+   "noi_dung": "**Quyết định số `3810/QĐ-BKHCN`** do Bộ trưởng Bộ Khoa học và Công nghệ ban hành và có hiệu lực từ ngày **18/12/2019** (Thứ trưởng Trần Văn Tùng ký), công bố danh mục sản phẩm, hàng hóa nhóm 2 kèm mã HS và QCVN tương ứng thuộc trách nhiệm quản lý của Bộ KH&CN, thay thế `3482-qd-bkhcn-2017` và từng được sửa đổi bởi `3115-qd-bkhcn-2020`.\n\n> [!WARNING] Tình trạng hiện hành: ĐÃ HẾT HIỆU LỰC (`HET_HIEU_LUC`) từ ngày 30/12/2022\n> Quyết định `3810/QĐ-BKHCN` đã hết hiệu lực và **bị thay thế toàn bộ bởi [[sources/2711-qd-bkhcn]]** ngày `30/12/2022` (theo Điều 3 khoản 2 điểm a của Quyết định `2711/QĐ-BKHCN`). Với khung quản lý rủi ro KTCN mới của Bộ KH&CN từ `01/07/2026`, tra cứu thêm [[sources/36-2026-tt-bkhcn]].",
+   "tags": [
+    "bkhcn",
+    "nhom-2",
+    "danh-muc-ktcl",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "3810/QĐ-BKHCN",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2019-12-18",
+     "het_hieu_luc_tu": "2022-12-30",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "2711/QĐ-BKHCN"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vntr.moit.gov.vn/vi/download/1632541374%20_%203810_QD-BKHCN.pdf"
+    },
+    {
+     "so_hieu": "2711/QĐ-BKHCN",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-12-30",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?classid=2&docid=207275&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "3810-qd-bkhcn-2019#3",
+   "slug": "3810-qd-bkhcn-2019",
+   "duong_dan": "wiki/sources/3810-qd-bkhcn-2019.md",
+   "loai_trang": "sources",
+   "tieu_de": "QĐ 3810/QĐ-BKHCN — Danh mục sản phẩm, hàng hóa nhóm 2 thuộc quản lý của BKHCN (2019 — đã hết hiệu lực)",
+   "muc": "Tình trạng hiệu lực và nguồn đối chiếu",
+   "noi_dung": "| Thuộc tính | Giá trị |\n|---|---|\n| Số hiệu | `3810/QĐ-BKHCN` |\n| Cơ quan ban hành | Bộ Khoa học và Công nghệ |\n| Ngày ban hành & hiệu lực từ | `2019-12-18` (Điều 3) |\n| Ngày hết hiệu lực | **`2022-12-30`** |\n| Tình trạng hiện hành | **`HET_HIEU_LUC`** — bị thay thế toàn bộ bởi [[sources/2711-qd-bkhcn]] |\n| Văn bản nối tiếp | [[sources/2711-qd-bkhcn]] (`30/12/2022`) → khung mới [[sources/36-2026-tt-bkhcn]] (`01/07/2026`) |",
+   "tags": [
+    "bkhcn",
+    "nhom-2",
+    "danh-muc-ktcl",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "3810/QĐ-BKHCN",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2019-12-18",
+     "het_hieu_luc_tu": "2022-12-30",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "2711/QĐ-BKHCN"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vntr.moit.gov.vn/vi/download/1632541374%20_%203810_QD-BKHCN.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "3810-qd-bkhcn-2019#4",
+   "slug": "3810-qd-bkhcn-2019",
+   "duong_dan": "wiki/sources/3810-qd-bkhcn-2019.md",
+   "loai_trang": "sources",
+   "tieu_de": "QĐ 3810/QĐ-BKHCN — Danh mục sản phẩm, hàng hóa nhóm 2 thuộc quản lý của BKHCN (2019 — đã hết hiệu lực)",
+   "muc": "Cấu trúc văn bản lịch sử (`4` Điều + Phụ lục)",
+   "noi_dung": "- **Điều 1:** Công bố sản phẩm, hàng hóa nhóm 2 tại Phụ lục (gồm xăng/nhiên liệu diesel/sinh học, thiết bị điện – điện tử, sản phẩm LED theo `QCVN 19-2019-BKHCN`, thép, đồ chơi trẻ em, mũ bảo hiểm...), dẫn chiếu mã HS theo `65-2017-tt-btc` (lịch sử).\n- **Điều 3:** Hiệu lực từ ngày ký `18/12/2019`; thay thế `3482-qd-bkhcn-2017`.",
+   "tags": [
+    "bkhcn",
+    "nhom-2",
+    "danh-muc-ktcl",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "3810-qd-bkhcn-2019#5",
+   "slug": "3810-qd-bkhcn-2019",
+   "duong_dan": "wiki/sources/3810-qd-bkhcn-2019.md",
+   "loai_trang": "sources",
+   "tieu_de": "QĐ 3810/QĐ-BKHCN — Danh mục sản phẩm, hàng hóa nhóm 2 thuộc quản lý của BKHCN (2019 — đã hết hiệu lực)",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/doc-tinh-trang-hieu-luc]]\n- [[concepts/ktcl-bkhcn-2026]]\n- [[sources/2711-qd-bkhcn]] — Văn bản thay thế toàn bộ `3810/QĐ-BKHCN` kể từ `30/12/2022`\n- [[sources/36-2026-tt-bkhcn]] — Danh mục hàng hóa rủi ro KTCN mới của BKHCN (hiệu lực `01/07/2026`)",
+   "tags": [
+    "bkhcn",
+    "nhom-2",
+    "danh-muc-ktcl",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "3810/QĐ-BKHCN",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2019-12-18",
+     "het_hieu_luc_tu": "2022-12-30",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "2711/QĐ-BKHCN"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vntr.moit.gov.vn/vi/download/1632541374%20_%203810_QD-BKHCN.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "3830-qd-bkhcn#1",
    "slug": "3830-qd-bkhcn",
    "duong_dan": "wiki/sources/3830-qd-bkhcn.md",
@@ -160774,6 +162516,118 @@
      "nguon_a": "https://vanban.chinhphu.vn/?docid=193970&pageid=27160"
     }
    ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "396-2026-nd-cp#1",
+   "slug": "396-2026-nd-cp",
+   "duong_dan": "wiki/sources/396-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 396/2026/NĐ-CP — Phân cấp thủ tục thị trường các-bon trong nước của NĐ 06/2022/NĐ-CP (hiệu lực 12/12/2026)",
+   "muc": "",
+   "noi_dung": "# Nghị định 396/2026/NĐ-CP — Sửa đổi Điều 18, Điều 20 và bãi bỏ khoản 3 Điều 20a Nghị định 06/2022/NĐ-CP",
+   "tags": [
+    "nghi-dinh",
+    "khi-nha-kinh",
+    "tin-chi-cac-bon",
+    "bnnmt",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "396/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-12",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220100"
+    },
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "396-2026-nd-cp#2",
+   "slug": "396-2026-nd-cp",
+   "duong_dan": "wiki/sources/396-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 396/2026/NĐ-CP — Phân cấp thủ tục thị trường các-bon trong nước của NĐ 06/2022/NĐ-CP (hiệu lực 12/12/2026)",
+   "muc": "Tóm tắt",
+   "noi_dung": "**Nghị định số `396/2026/NĐ-CP`** do Phó Thủ tướng Hồ Quốc Dũng ký ban hành ngày **26/10/2026**, có hiệu lực thi hành từ ngày **12/12/2026** (Điều 4). Tại ngày đối chiếu `07/12/2026`, văn bản ở trạng thái **chưa có hiệu lực (`CHUA_CO_HIEU_LUC`)** và sẽ chính thức áp dụng sau 5 ngày nữa để phân cấp thẩm quyền thị trường các-bon trong nước của [[sources/06-2022-nd-cp]] (đã sửa đổi bởi [[sources/119-2025-nd-cp]], [[sources/83-2026-nd-cp]], [[sources/112-2026-nd-cp]]) dựa trên [[sources/72-2020-qh14]].",
+   "tags": [
+    "nghi-dinh",
+    "khi-nha-kinh",
+    "tin-chi-cac-bon",
+    "bnnmt",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "396/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-12",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220100"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "396-2026-nd-cp#3",
+   "slug": "396-2026-nd-cp",
+   "duong_dan": "wiki/sources/396-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 396/2026/NĐ-CP — Phân cấp thủ tục thị trường các-bon trong nước của NĐ 06/2022/NĐ-CP (hiệu lực 12/12/2026)",
+   "muc": "Nội dung sửa đổi từ 12/12/2026",
+   "noi_dung": "1. **Đăng ký tài khoản Hệ thống đăng ký quốc gia (Điều 1 sửa khoản 2 Điều 18):** Phân biệt thẩm quyền cấp tài khoản giữa Bộ Nông nghiệp và Môi trường (cơ sở được phân bổ hạn ngạch, dự án Điều `6.2`/`6.4`, dự án các-bon rừng liên tỉnh `≥ 2` tỉnh) và **Chủ tịch UBND cấp tỉnh** (dự án Điều 20 và điểm c khoản 1 Điều 20a); hồ sơ tiếp nhận qua Trung tâm Phục vụ hành chính công cấp tỉnh hoặc Cổng dịch vụ công quốc gia, thời hạn cấp tài khoản `05` ngày làm việc (xem thêm [[sources/11-2026-tt-bnnmt]]).\n2. **Phân cấp đăng ký dự án & cấp tín chỉ các-bon trong nước (Điều 2 sửa khoản 6–9 và bổ sung khoản 10 Điều 20):** Chuyển giao việc tiếp nhận, lấy ý kiến địa phương, phê duyệt đăng ký, thay đổi thành phần, hủy đăng ký dự án và cấp tín chỉ các-bon cơ chế trong nước về Chủ tịch UBND cấp tỉnh; tách riêng trình tự dự án/tín chỉ các-bon rừng sang nghị định chuyên ngành về dịch vụ hấp thụ và lưu giữ các-bon của rừng ban hành tháng `05/2026`.\n3. **Bãi bỏ & thay thế phụ lục (Điều 3):** Bãi bỏ khoản 3 Điều 20a cùng Mẫu số `11`, `12` Phụ lục V; thay thế các Mẫu `01`, `04A`, `04G`, `05`, `06`, `07A` Phụ lục V. Không sửa đổi các điều khoản kiểm soát hạn ngạch chất ODS/HFC (Điều 22–28).",
+   "tags": [
+    "nghi-dinh",
+    "khi-nha-kinh",
+    "tin-chi-cac-bon",
+    "bnnmt",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "396-2026-nd-cp#4",
+   "slug": "396-2026-nd-cp",
+   "duong_dan": "wiki/sources/396-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 396/2026/NĐ-CP — Phân cấp thủ tục thị trường các-bon trong nước của NĐ 06/2022/NĐ-CP (hiệu lực 12/12/2026)",
+   "muc": "Nguồn & đối chiếu",
+   "noi_dung": "- Toàn văn PDF ký số có lớp chữ 7 trang phần chính (`396-2026-nd-cp.pdf`) và 13 trang Phụ lục (`396_2026_nd-cp_26102026_5-signed.pdf`).\n- `vanban.chinhphu.vn` (`docid=220100`) và `phapluat.gov.vn/legal-documents/ff82ab50-ef03-11f1-bb04-e97fb54a7a9e`.\n- Liên kết nội dung: [[sources/72-2020-qh14]], [[sources/06-2022-nd-cp]], [[sources/119-2025-nd-cp]], [[sources/112-2026-nd-cp]], [[sources/11-2026-tt-bnnmt]].",
+   "tags": [
+    "nghi-dinh",
+    "khi-nha-kinh",
+    "tin-chi-cac-bon",
+    "bnnmt",
+    "chua-co-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
    "canh_bao_hieu_luc": false
   },
   {
@@ -165359,7 +167213,9 @@
      "het_hieu_luc_tu": "2022-02-20",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
     },
     {
@@ -165432,7 +167288,9 @@
      "het_hieu_luc_tu": "2022-02-20",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
     },
     {
@@ -172431,13 +174289,14 @@
     "luat-thue",
     "khau-nhap-khau",
     "xuat-khau-0-phan-tram",
-    "khong-chiu-thue"
+    "khong-chiu-thue",
+    "het-hieu-luc-mot-phan"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [
     {
      "so_hieu": "48/2024/QH15",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2025-07-01",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
@@ -172479,19 +174338,20 @@
    "loai_trang": "sources",
    "tieu_de": "48/2024/QH15 — Luật Thuế giá trị gia tăng (2024)",
    "muc": "Tình trạng hiệu lực và quan hệ văn bản",
-   "noi_dung": "| Thuộc tính | Giá trị |\n|---|---|\n| Số hiệu | `48/2024/QH15` |\n| Loại văn bản | Luật |\n| Cơ quan ban hành | Quốc hội |\n| Ngày ban hành | `2024-11-26` |\n| Hiệu lực từ | `2025-07-01` (riêng khoản 25 Điều 5 và Điều 17 từ `2026-01-01`) |\n| Tình trạng | `CON_HIEU_LUC` |\n| Nhánh | `thue/thue-noi-dia-khau-nk`, `thue/luat-thue` |\n| Mức độ tin cậy | `NGUON_A` (PDF Công báo số `1527+1528` ngày `29/12/2024` có lớp chữ trên `datafiles.chinhphu.vn`) |\n\n**Quan hệ hiệu lực:**\n- **Thay thế / hết hiệu lực (Điều 18 khoản 3)**: Thay thế `13/2008/QH12` và bãi bỏ nội dung sửa đổi Luật GTGT tại [[sources/71-2014-qh13|71/2014/QH13]] (cùng các luật sửa đổi GTGT năm 2013, 2016) kể từ `01/07/2025`.\n- **Được sửa đổi bởi [[sources/90-2025-qh15|Luật 90/2025/QH15]] (Điều 4)**: Sửa đổi điểm a khoản 1 Điều 9 để bảo đảm áp dụng thuế suất `0%` đối với hàng hóa xuất khẩu tại chỗ theo pháp luật hải quan từ `01/07/2025`.\n- **Văn bản hướng dẫn & chính sách giảm thuế ngắn hạn**: Quy định chi tiết bởi [[sources/181-2025-nd-cp|Nghị định 181/2025/NĐ-CP]]; đồng thời mức giảm 2% thuế suất xuống `8%` đối với nhóm `10%` chỉ có hiệu lực đến hết `31/12/2026` (hết hiệu lực / hết hạn từ `01/01/2027`) theo [[sources/204-2025-qh15|Nghị quyết 204/2025/QH15]] và [[sources/174-2025-nd-cp|Nghị định 174/2025/NĐ-CP]] (xem thêm [[sources/353-nq-cp-2026|353/NQ-CP]] — đến `05/12/2026` chưa có văn bản gia hạn sau `2026-12-31`).",
+   "noi_dung": "| Thuộc tính | Giá trị |\n|---|---|\n| Số hiệu | `48/2024/QH15` |\n| Loại văn bản | Luật |\n| Cơ quan ban hành | Quốc hội |\n| Ngày ban hành | `2024-11-26` |\n| Hiệu lực từ | `2025-07-01` (riêng khoản 25 Điều 5 và Điều 17 từ `2026-01-01`) |\n| Tình trạng | **`HET_HIEU_LUC_MOT_PHAN`** (bị bãi bỏ khoản 3 Điều 12 và điểm c khoản 9 Điều 15, đồng thời sửa khoản 1, khoản 25 Điều 5 và khoản 5 Điều 9 từ `01/01/2026` theo `149-2025-qh15`) |\n| Nhánh | `thue/thue-noi-dia-khau-nk`, `thue/luat-thue` |\n| Mức độ tin cậy | `NGUON_A` (PDF Công báo số `1527+1528` ngày `29/12/2024` có lớp chữ trên `datafiles.chinhphu.vn`) |\n\n**Quan hệ hiệu lực:**\n- **Thay thế / hết hiệu lực (Điều 18 khoản 3)**: Thay thế `13/2008/QH12` và bãi bỏ nội dung sửa đổi Luật GTGT tại [[sources/71-2014-qh13|71/2014/QH13]] (cùng các luật sửa đổi GTGT năm 2013, 2016) kể từ `01/07/2025`.\n- **Được sửa đổi bởi [[sources/90-2025-qh15|Luật 90/2025/QH15]] (Điều 4)**: Sửa đổi điểm a khoản 1 Điều 9 để bảo đảm áp dụng thuế suất `0%` đối với hàng hóa xuất khẩu tại chỗ theo pháp luật hải quan từ `01/07/2025`.\n- **Được sửa đổi, bổ sung và bãi bỏ một phần bởi Luật `149-2025-qh15` ngày `11/12/2025` (hiệu lực từ `01/01/2026`):** Sửa khoản 1 Điều 5 (nông, lâm, thủy sản chưa chế biến/sơ chế thông thường bán giữa DN/HTX không phải kê khai, tính nộp nhưng được khấu trừ đầu vào); nâng ngưỡng doanh thu không chịu thuế của hộ, cá nhân kinh doanh lên `<= 500` triệu đồng/năm (khoản 25 Điều 5); làm rõ phế phẩm, phụ phẩm, phế liệu thu hồi áp dụng thuế suất mặt hàng đó (khoản 5 Điều 9); và **bãi bỏ khoản 3 Điều 12 cùng điểm c khoản 9 Điều 15** (gỡ điều kiện người bán đã kê khai, nộp thuế trong hồ sơ hoàn thuế).\n- **Văn bản hướng dẫn & chính sách giảm thuế ngắn hạn**: Quy định chi tiết bởi [[sources/181-2025-nd-cp|Nghị định 181/2025/NĐ-CP]]; đồng thời mức giảm 2% thuế suất xuống `8%` đối với nhóm `10%` chỉ có hiệu lực đến hết `31/12/2026` (hết hiệu lực / hết hạn từ `01/01/2027`) theo [[sources/204-2025-qh15|Nghị quyết 204/2025/QH15]] và [[sources/174-2025-nd-cp|Nghị định 174/2025/NĐ-CP]] (xem thêm [[sources/353-nq-cp-2026|353/NQ-CP]] — đến `05/12/2026` chưa có văn bản gia hạn sau `2026-12-31`).",
    "tags": [
     "thue-gtgt",
     "luat-thue",
     "khau-nhap-khau",
     "xuat-khau-0-phan-tram",
-    "khong-chiu-thue"
+    "khong-chiu-thue",
+    "het-hieu-luc-mot-phan"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [
     {
      "so_hieu": "48/2024/QH15",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2025-07-01",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
@@ -172589,7 +174449,8 @@
     "luat-thue",
     "khau-nhap-khau",
     "xuat-khau-0-phan-tram",
-    "khong-chiu-thue"
+    "khong-chiu-thue",
+    "het-hieu-luc-mot-phan"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
@@ -172608,7 +174469,8 @@
     "luat-thue",
     "khau-nhap-khau",
     "xuat-khau-0-phan-tram",
-    "khong-chiu-thue"
+    "khong-chiu-thue",
+    "het-hieu-luc-mot-phan"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
@@ -172627,7 +174489,8 @@
     "luat-thue",
     "khau-nhap-khau",
     "xuat-khau-0-phan-tram",
-    "khong-chiu-thue"
+    "khong-chiu-thue",
+    "het-hieu-luc-mot-phan"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [
@@ -172659,7 +174522,8 @@
     "luat-thue",
     "khau-nhap-khau",
     "xuat-khau-0-phan-tram",
-    "khong-chiu-thue"
+    "khong-chiu-thue",
+    "het-hieu-luc-mot-phan"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [
@@ -172689,7 +174553,8 @@
     "luat-thue",
     "khau-nhap-khau",
     "xuat-khau-0-phan-tram",
-    "khong-chiu-thue"
+    "khong-chiu-thue",
+    "het-hieu-luc-mot-phan"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
@@ -172708,13 +174573,14 @@
     "luat-thue",
     "khau-nhap-khau",
     "xuat-khau-0-phan-tram",
-    "khong-chiu-thue"
+    "khong-chiu-thue",
+    "het-hieu-luc-mot-phan"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [
     {
      "so_hieu": "48/2024/QH15",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2025-07-01",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
@@ -172738,7 +174604,8 @@
     "luat-thue",
     "khau-nhap-khau",
     "xuat-khau-0-phan-tram",
-    "khong-chiu-thue"
+    "khong-chiu-thue",
+    "het-hieu-luc-mot-phan"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [
@@ -177029,7 +178896,9 @@
      "het_hieu_luc_tu": "2022-02-20",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
     },
     {
@@ -177096,7 +178965,9 @@
      "het_hieu_luc_tu": "2022-02-20",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
     }
    ],
@@ -177127,7 +178998,9 @@
      "het_hieu_luc_tu": "2022-02-20",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
     },
     {
@@ -177190,7 +179063,9 @@
      "het_hieu_luc_tu": "2022-02-20",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
     }
    ],
@@ -177221,7 +179096,9 @@
      "het_hieu_luc_tu": "2022-02-20",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
     },
     {
@@ -177276,7 +179153,9 @@
      "het_hieu_luc_tu": "2022-02-20",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
     }
    ],
@@ -177402,7 +179281,9 @@
      "het_hieu_luc_tu": "2022-02-20",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
     },
     {
@@ -177479,7 +179360,9 @@
      "het_hieu_luc_tu": "2022-02-20",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "05/2020/TT-BCT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-lien-tich-so-47-2011-ttlt-bct-btnmt-5581.htm"
     },
     {
@@ -180486,6 +182369,134 @@
    "muc": "Nguồn & đối chiếu",
    "noi_dung": "- Đã đối chiếu Cổng TTĐT Chính phủ (`docid=197800`) và PDF ký số 105 trang đã OCR (`raw/ocr/56-2019-tt-btc.ocr.txt`), tình trạng `CON_HIEU_LUC`.\n- Tham chiếu liên quan: [[concepts/thu-tuc-hai-quan-xnk]], [[sources/54-2026-vbhn-tt-btc]], [[sources/142-2026-tt-btc]].",
    "tags": [],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "56-2025-tt-bkhcn#1",
+   "slug": "56-2025-tt-bkhcn",
+   "duong_dan": "wiki/sources/56-2025-tt-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 56/2025/TT-BKHCN — Ban hành QCVN 19:2025/BKHCN đối với sản phẩm chiếu sáng bằng công nghệ LED",
+   "muc": "",
+   "noi_dung": "# Thông tư 56/2025/TT-BKHCN — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn và tương thích điện từ đối với sản phẩm chiếu sáng bằng công nghệ LED",
+   "tags": [
+    "bkhcn",
+    "den-led",
+    "qcvn-19-2025",
+    "cong-bo-hop-quy",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "56/2025/TT-BKHCN",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-06-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-56-2025-tt-bkhcn-468722.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "56-2025-tt-bkhcn#2",
+   "slug": "56-2025-tt-bkhcn",
+   "duong_dan": "wiki/sources/56-2025-tt-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 56/2025/TT-BKHCN — Ban hành QCVN 19:2025/BKHCN đối với sản phẩm chiếu sáng bằng công nghệ LED",
+   "muc": "Summary",
+   "noi_dung": "**Thông tư số `56/2025/TT-BKHCN`** do Bộ trưởng Bộ Khoa học và Công nghệ Nguyễn Mạnh Hùng ký ban hành ngày **31/12/2025**, có hiệu lực thi hành từ ngày **01/06/2026** (Điều 2 khoản 1), ban hành kèm theo Quy chuẩn kỹ thuật quốc gia **`[[sources/qcvn-19-2025-bkhcn|QCVN 19:2025/BKHCN]]`** và **thay thế** `08-2019-tt-bkhcn` kể từ `01/06/2026` (Điều 2 khoản 2). Hiện Thông tư đang còn hiệu lực (`CON_HIEU_LUC`).",
+   "tags": [
+    "bkhcn",
+    "den-led",
+    "qcvn-19-2025",
+    "cong-bo-hop-quy",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "56/2025/TT-BKHCN",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-06-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-56-2025-tt-bkhcn-468722.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "56-2025-tt-bkhcn#3",
+   "slug": "56-2025-tt-bkhcn",
+   "duong_dan": "wiki/sources/56-2025-tt-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 56/2025/TT-BKHCN — Ban hành QCVN 19:2025/BKHCN đối với sản phẩm chiếu sáng bằng công nghệ LED",
+   "muc": "Tình trạng hiệu lực và nguồn đối chiếu",
+   "noi_dung": "| Thuộc tính | Giá trị |\n|---|---|\n| Số hiệu | `56/2025/TT-BKHCN` |\n| Cơ quan ban hành | Bộ Khoa học và Công nghệ |\n| Ngày ban hành | `2025-12-31` |\n| Hiệu lực từ | **`2026-06-01`** (Điều 2 khoản 1) |\n| Tình trạng hiện hành | **`CON_HIEU_LUC`** (`NGUON_A` Công báo Số `51` ngày `23/01/2026`) |\n| Quy chuẩn ban hành kèm | [[sources/qcvn-19-2025-bkhcn]] (`QCVN 19:2025/BKHCN`) |\n| Văn bản bị thay thế | `08-2019-tt-bkhcn` (hết hiệu lực từ `01/06/2026`) |",
+   "tags": [
+    "bkhcn",
+    "den-led",
+    "qcvn-19-2025",
+    "cong-bo-hop-quy",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "56/2025/TT-BKHCN",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-06-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-56-2025-tt-bkhcn-468722.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "56-2025-tt-bkhcn#4",
+   "slug": "56-2025-tt-bkhcn",
+   "duong_dan": "wiki/sources/56-2025-tt-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 56/2025/TT-BKHCN — Ban hành QCVN 19:2025/BKHCN đối với sản phẩm chiếu sáng bằng công nghệ LED",
+   "muc": "Cấu trúc văn bản & lộ trình áp dụng (`5` Điều)",
+   "noi_dung": "| Điều | Nội dung trọng tâm |\n|---|---|\n| **Điều 1** | Ban hành kèm theo Thông tư này [[sources/qcvn-19-2025-bkhcn|QCVN 19:2025/BKHCN]]. |\n| **Điều 2** | Hiệu lực thi hành kể từ ngày **`01/06/2026`**; chấm dứt hiệu lực `08-2019-tt-bkhcn` từ cùng ngày. |\n| **Điều 3** | **Điều khoản chuyển tiếp:** Sản phẩm thuộc Phụ lục A của `QCVN 19-2019-BKHCN` đã được chứng nhận hợp quy theo `QCVN 19-2019-BKHCN` trước các mốc lộ trình tại Điều 4 thì tiếp tục được lưu thông trên thị trường. |\n| **Điều 4** | **Lộ trình áp dụng:** (1) Từ **`01/06/2026`**, mọi sản phẩm LED Phụ lục A (trừ mã HS **`9405.11.99`**) phải đáp ứng `QCVN 19:2025/BKHCN`; (2) Từ **`01/01/2027`**, tất cả sản phẩm LED Phụ lục A (bao gồm cả mã HS **`9405.11.99`**) phải đáp ứng `QCVN 19:2025/BKHCN` trước khi lưu thông. |\n| **Điều 5** | Tổ chức thực hiện (Ủy ban Tiêu chuẩn Đo lường Chất lượng Quốc gia, Sở KH&CN và các tổ chức, cá nhân liên quan). |",
+   "tags": [
+    "bkhcn",
+    "den-led",
+    "qcvn-19-2025",
+    "cong-bo-hop-quy",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "56-2025-tt-bkhcn#5",
+   "slug": "56-2025-tt-bkhcn",
+   "duong_dan": "wiki/sources/56-2025-tt-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 56/2025/TT-BKHCN — Ban hành QCVN 19:2025/BKHCN đối với sản phẩm chiếu sáng bằng công nghệ LED",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/ktcl-bkhcn-2026]]\n- [[concepts/kiem-tra-chuyen-nganh]]\n- [[sources/qcvn-19-2025-bkhcn]] — Nội dung kỹ thuật, Phụ lục A (`5` mã HS theo [[sources/31-2022-tt-btc]]) và yêu cầu chứng nhận hợp quy\n- [[sources/2711-qd-bkhcn]] — Danh mục sản phẩm hàng hóa nhóm 2 BKHCN (lịch sử `HET_HIEU_LUC_MOT_PHAN`)\n- [[sources/31-2022-tt-btc]] — Danh mục hàng hóa XNK Việt Nam (`AHTN 2022`) làm căn cứ mã HS",
+   "tags": [
+    "bkhcn",
+    "den-led",
+    "qcvn-19-2025",
+    "cong-bo-hop-quy",
+    "con-hieu-luc"
+   ],
    "confidence": "high",
    "van_ban_lien_quan": [],
    "canh_bao_hieu_luc": false
@@ -191580,6 +193591,346 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "72-2020-qh14#1",
+   "slug": "72-2020-qh14",
+   "duong_dan": "wiki/sources/72-2020-qh14.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật Bảo vệ môi trường 72/2020/QH14 — Khung pháp lý BVMT, phế liệu, khí nhà kính và bảo vệ tầng ô-dôn",
+   "muc": "",
+   "noi_dung": "# Luật Bảo vệ môi trường 72/2020/QH14",
+   "tags": [
+    "luat",
+    "bnnmt",
+    "o-don",
+    "khi-nha-kinh",
+    "phe-lieu",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "72/2020/QH14",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=202613"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2020-qh14#2",
+   "slug": "72-2020-qh14",
+   "duong_dan": "wiki/sources/72-2020-qh14.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật Bảo vệ môi trường 72/2020/QH14 — Khung pháp lý BVMT, phế liệu, khí nhà kính và bảo vệ tầng ô-dôn",
+   "muc": "Tóm tắt",
+   "noi_dung": "**Luật Bảo vệ môi trường số `72/2020/QH14`** được Quốc hội khóa XIV thông qua ngày **17/11/2020**, có hiệu lực thi hành từ ngày **01/01/2022** (riêng khoản 3 Điều 29 hiệu lực sớm từ `01/02/2021`) và thay thế Luật Bảo vệ môi trường năm 2014 (Điều 170). Luật hiện ở trạng thái **hết hiệu lực một phần (`HET_HIEU_LUC_MOT_PHAN`)** do [[sources/146-2025-qh15]] (Điều 1, hiệu lực từ `01/01/2026`) sửa đổi nhiều điều và bãi bỏ một số khoản, điểm ngoài cụm XNK tại khoản 36 Điều 1 (như điểm b, c khoản 1 Điều 19; khoản 1 Điều 44; điểm a khoản 5 Điều 52; khoản 5, 7 Điều 85; khoản 4 Điều 102; khoản 4 Điều 107; điểm b khoản 1 Điều 109; điểm c khoản 2 Điều 131; khoản 2 Điều 168), trong khi các quy định cốt lõi về XNK hàng hóa, phế liệu (Điều 70, 71), giảm nhẹ phát thải khí nhà kính (KNK), bảo vệ tầng ô-dôn (Điều 91, 92) và thị trường các-bon (Điều 139) vẫn còn hiệu lực.",
+   "tags": [
+    "luat",
+    "bnnmt",
+    "o-don",
+    "khi-nha-kinh",
+    "phe-lieu",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "72/2020/QH14",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=202613"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2020-qh14#3",
+   "slug": "72-2020-qh14",
+   "duong_dan": "wiki/sources/72-2020-qh14.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật Bảo vệ môi trường 72/2020/QH14 — Khung pháp lý BVMT, phế liệu, khí nhà kính và bảo vệ tầng ô-dôn",
+   "muc": "Các điều khoản trọng yếu đối với XNK & Hải quan",
+   "noi_dung": "1. **Hàng hóa đã qua sử dụng, nhiễm bẩn & phế liệu nhập khẩu (Điều 70–71):**\n   - **Điều 70:** Cấm nhập khẩu máy móc, thiết bị, phương tiện đã qua sử dụng để phá dỡ (trừ tàu biển đáp ứng quy chuẩn kỹ thuật môi trường) và hàng hóa, nguyên liệu, phế liệu nhiễm bẩn phóng xạ, vi trùng gây bệnh, chất độc chưa được tẩy rửa.\n   - **Điều 71:** Phế liệu nhập khẩu từ nước ngoài phải đáp ứng quy chuẩn kỹ thuật môi trường và thuộc Danh mục phế liệu được phép nhập khẩu làm nguyên liệu sản xuất do Thủ tướng Chính phủ ban hành; tổ chức nhập khẩu phải có cơ sở sản xuất phù hợp, giấy phép môi trường, ký quỹ bảo vệ môi trường trước khi dỡ hàng/nhập khẩu và cam kết tái xuất hoặc xử lý nếu không đạt chuẩn.\n2. **Giảm nhẹ phát thải khí nhà kính & chất HFC (Điều 91):** Xác định các khí nhà kính chính (`CO2`, `CH4`, `N2O`) và nhóm khí tiềm năng nóng lên toàn cầu cao gồm **hydrofluorocarbons (`HFCs`)**, `PFCs`, `SF6`, `NF3`; quy định danh mục cơ sở phải kiểm kê KNK định kỳ `02 năm/lần` và cơ chế kiểm kê, giảm nhẹ phát thải.\n3. **Bảo vệ tầng ô-dôn & kiểm soát chất ODS/HFC (Điều 92):** Quy định quản lý sản xuất, xuất khẩu, nhập khẩu, tiêu thụ và loại trừ các chất làm suy giảm tầng ô-dôn, chất gây hiệu ứng nhà kính được kiểm soát theo điều ước quốc tế; yêu cầu thu gom, tái chế, tái sử dụng hoặc tiêu hủy chất được kiểm soát trong thiết bị khi không còn sử dụng.\n4. **Thị trường các-bon (Điều 139):** Tạo khung pháp lý cho thị trường các-bon trong nước (trao đổi hạn ngạch phát thải KNK và tín chỉ các-bon trong nước, quốc tế).",
+   "tags": [
+    "luat",
+    "bnnmt",
+    "o-don",
+    "khi-nha-kinh",
+    "phe-lieu",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2020-qh14#4",
+   "slug": "72-2020-qh14",
+   "duong_dan": "wiki/sources/72-2020-qh14.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật Bảo vệ môi trường 72/2020/QH14 — Khung pháp lý BVMT, phế liệu, khí nhà kính và bảo vệ tầng ô-dôn",
+   "muc": "Hệ thống nghị định quy định chi tiết & cập nhật liên quan",
+   "noi_dung": "- **[[sources/06-2022-nd-cp]] (`06/2022/NĐ-CP`)** — Nghị định quy định chi tiết Điều 91, Điều 92 và Điều 139 của Luật này (hiện ở trạng thái `HET_HIEU_LUC_MOT_PHAN`).\n- **[[sources/119-2025-nd-cp]] (`119/2025/NĐ-CP`)** — Sửa đổi, bổ sung toàn diện các quy định chi tiết về KNK, thị trường các-bon và danh mục/hạn ngạch ODS, HFC.\n- **[[sources/83-2026-nd-cp]] (`83/2026/NĐ-CP`)**, **[[sources/112-2026-nd-cp]] (`112/2026/NĐ-CP`)**, **[[sources/396-2026-nd-cp]] (`396/2026/NĐ-CP`)** — Các nghị định sửa đổi tiếp nối và quy định trao đổi quốc tế tín chỉ các-bon theo Điều 91, 139 của Luật.",
+   "tags": [
+    "luat",
+    "bnnmt",
+    "o-don",
+    "khi-nha-kinh",
+    "phe-lieu",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    },
+    {
+     "so_hieu": "119/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-08-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=213875"
+    },
+    {
+     "so_hieu": "83/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-03-23",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217277"
+    },
+    {
+     "so_hieu": "112/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-05-19",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217414"
+    },
+    {
+     "so_hieu": "396/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-12",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220100"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2020-qh14#5",
+   "slug": "72-2020-qh14",
+   "duong_dan": "wiki/sources/72-2020-qh14.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật Bảo vệ môi trường 72/2020/QH14 — Khung pháp lý BVMT, phế liệu, khí nhà kính và bảo vệ tầng ô-dôn",
+   "muc": "Nguồn & đối chiếu",
+   "noi_dung": "- Toàn văn Công báo số `1185+1186` (94 trang, Điều 1–89) và Công báo số `1187+1188` (70 trang, Điều 90–171) ngày `25/12/2020`.\n- `vanban.chinhphu.vn` (`docid=202613`).\n- Liên kết nội dung: [[sources/06-2022-nd-cp]], [[sources/146-2025-qh15]], [[concepts/ktcl-bnnmt-2026]], [[concepts/hoa-chat-nguy-hiem-trong-hang-hoa]], [[concepts/kiem-tra-chuyen-nganh]].",
+   "tags": [
+    "luat",
+    "bnnmt",
+    "o-don",
+    "khi-nha-kinh",
+    "phe-lieu",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2022-tt-btc#1",
+   "slug": "72-2022-tt-btc",
+   "duong_dan": "wiki/sources/72-2022-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 72/2022/TT-BTC — Ngưng hiệu lực Thông tư 31/2022/TT-BTC giai đoạn 01–29/12/2022 (đã hết hiệu lực)",
+   "muc": "",
+   "noi_dung": "# Thông tư 72/2022/TT-BTC — Ngưng hiệu lực của Thông tư số 31/2022/TT-BTC ngày 08/06/2022",
+   "tags": [
+    "btc",
+    "danh-muc-hang-hoa-xnk",
+    "ngung-hieu-luc",
+    "ahtn-2022",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "72/2022/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2022-12-01",
+     "het_hieu_luc_tu": "2022-12-30",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-72-2022-tt-btc-38279.htm"
+    },
+    {
+     "so_hieu": "31/2022/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-12-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2022-tt-btc-37431.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2022-tt-btc#2",
+   "slug": "72-2022-tt-btc",
+   "duong_dan": "wiki/sources/72-2022-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 72/2022/TT-BTC — Ngưng hiệu lực Thông tư 31/2022/TT-BTC giai đoạn 01–29/12/2022 (đã hết hiệu lực)",
+   "muc": "Summary",
+   "noi_dung": "**Thông tư số `72/2022/TT-BTC`** do Bộ Tài chính ban hành ngày **30/11/2022** (Thứ trưởng Nguyễn Đức Chi ký), có hiệu lực từ ngày **01/12/2022** (Điều 3), được ban hành để **ngưng hiệu lực thi hành [[sources/31-2022-tt-btc]] trong thời hạn `29` ngày từ `01/12/2022` đến hết ngày `29/12/2022`** (Điều 1) nhằm chuyển tiếp sang Biểu thuế `AHTN 2022` đồng bộ với Nghị định biểu thuế.\n\n> [!NOTE] Tình trạng hiện hành: ĐÃ HẾT HIỆU LỰC (`HET_HIEU_LUC`) từ ngày 30/12/2022\n> Kể từ ngày **30/12/2022**, thời hạn ngưng hiệu lực `01/12/2022 – 29/12/2022` kết thúc nên Thông tư `72/2022/TT-BTC` **đã hết hiệu lực** và [[sources/31-2022-tt-btc]] **có hiệu lực thi hành trở lại** cho đến nay (`CON_HIEU_LUC`).",
+   "tags": [
+    "btc",
+    "danh-muc-hang-hoa-xnk",
+    "ngung-hieu-luc",
+    "ahtn-2022",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "72/2022/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2022-12-01",
+     "het_hieu_luc_tu": "2022-12-30",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-72-2022-tt-btc-38279.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2022-tt-btc#3",
+   "slug": "72-2022-tt-btc",
+   "duong_dan": "wiki/sources/72-2022-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 72/2022/TT-BTC — Ngưng hiệu lực Thông tư 31/2022/TT-BTC giai đoạn 01–29/12/2022 (đã hết hiệu lực)",
+   "muc": "Tình trạng hiệu lực và nguồn đối chiếu",
+   "noi_dung": "| Thuộc tính | Giá trị |\n|---|---|\n| Số hiệu | `72/2022/TT-BTC` |\n| Cơ quan ban hành | Bộ Tài chính |\n| Ngày ban hành | `2022-11-30` |\n| Hiệu lực từ | `2022-12-01` (Điều 3) |\n| Ngày hết hiệu lực | **`2022-12-30`** (kết thúc thời hạn ngưng `29/12/2022` tại Điều 1) |\n| Tình trạng hiện hành | **`HET_HIEU_LUC`** (`NGUON_A` Công báo Số `901+902` ngày `12/12/2022`) |",
+   "tags": [
+    "btc",
+    "danh-muc-hang-hoa-xnk",
+    "ngung-hieu-luc",
+    "ahtn-2022",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "72/2022/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2022-12-01",
+     "het_hieu_luc_tu": "2022-12-30",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-72-2022-tt-btc-38279.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2022-tt-btc#4",
+   "slug": "72-2022-tt-btc",
+   "duong_dan": "wiki/sources/72-2022-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 72/2022/TT-BTC — Ngưng hiệu lực Thông tư 31/2022/TT-BTC giai đoạn 01–29/12/2022 (đã hết hiệu lực)",
+   "muc": "Nội dung `3` Điều khoản",
+   "noi_dung": "- **Điều 1:** Ngưng hiệu lực thi hành từ `01/12/2022` đến hết `29/12/2022` đối với [[sources/31-2022-tt-btc]].\n- **Điều 2:** Trong thời gian ngưng hiệu lực (`01–29/12/2022`), tiếp tục áp dụng chuyển tiếp `65/2017/TT-BTC` và `09/2019/TT-BTC` (hai Thông tư này đã hết hiệu lực sau giai đoạn chuyển tiếp, bị thay thế bởi [[sources/31-2022-tt-btc]]).\n- **Điều 3:** Hiệu lực thi hành từ `01/12/2022`.",
+   "tags": [
+    "btc",
+    "danh-muc-hang-hoa-xnk",
+    "ngung-hieu-luc",
+    "ahtn-2022",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "65/2017/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2018-01-01",
+     "het_hieu_luc_tu": "2022-12-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "31/2022/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=190622"
+    },
+    {
+     "so_hieu": "09/2019/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2019-04-01",
+     "het_hieu_luc_tu": "2022-12-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "31/2022/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=196480"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "72-2022-tt-btc#5",
+   "slug": "72-2022-tt-btc",
+   "duong_dan": "wiki/sources/72-2022-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 72/2022/TT-BTC — Ngưng hiệu lực Thông tư 31/2022/TT-BTC giai đoạn 01–29/12/2022 (đã hết hiệu lực)",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/doc-tinh-trang-hieu-luc]]\n- [[concepts/phan-loai-ma-hs]]\n- [[sources/31-2022-tt-btc]] — Danh mục hàng hóa XNK Việt Nam (`AHTN 2022`, `CON_HIEU_LUC` trở lại từ `30/12/2022`)\n- [[sources/54-2014-qh13]] — Luật Hải quan (căn cứ ban hành)\n- [[sources/08-2015-nd-cp]] & [[sources/59-2018-nd-cp]] — Nghị định hướng dẫn Luật Hải quan (căn cứ ban hành)",
+   "tags": [
+    "btc",
+    "danh-muc-hang-hoa-xnk",
+    "ngung-hieu-luc",
+    "ahtn-2022",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "72-2024-nd-cp#1",
    "slug": "72-2024-nd-cp",
    "duong_dan": "wiki/sources/72-2024-nd-cp.md",
@@ -197241,6 +199592,153 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "78-2010-qd-ttg#1",
+   "slug": "78-2010-qd-ttg",
+   "duong_dan": "wiki/sources/78-2010-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "QĐ 78/2010/QĐ-TTg — Miễn thuế hàng nhập khẩu chuyển phát nhanh từ 1.000.000 đồng trở xuống (đã bị bãi bỏ)",
+   "muc": "",
+   "noi_dung": "# Quyết định 78/2010/QĐ-TTg — Về mức giá trị hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh được miễn thuế (đã bị bãi bỏ)",
+   "tags": [
+    "thu-tuong-chinh-phu",
+    "chuyen-phat-nhanh",
+    "mien-thue",
+    "thue-gtgt",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "78/2010/QĐ-TTg",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2011-02-01",
+     "het_hieu_luc_tu": "2025-02-18",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "01/2025/QĐ-TTg"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-78-2010-qd-ttg-5960/3011.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "78-2010-qd-ttg#2",
+   "slug": "78-2010-qd-ttg",
+   "duong_dan": "wiki/sources/78-2010-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "QĐ 78/2010/QĐ-TTg — Miễn thuế hàng nhập khẩu chuyển phát nhanh từ 1.000.000 đồng trở xuống (đã bị bãi bỏ)",
+   "muc": "Summary",
+   "noi_dung": "**Quyết định số `78/2010/QĐ-TTg`** do Thủ tướng Chính phủ Nguyễn Tấn Dũng ký ban hành ngày **30/11/2010**, có hiệu lực từ ngày **01/02/2011** (Điều 3), từng quy định hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh có giá trị từ **`1.000.000` đồng trở xuống** được miễn **thuế nhập khẩu** và **thuế giá trị gia tăng (`GTGT`)**.\n\n> [!WARNING] Tình trạng hiện hành: ĐÃ HẾT HIỆU LỰC (`HET_HIEU_LUC`) — Bị bãi bỏ toàn bộ từ ngày 18/02/2025\n> Quyết định `78/2010/QĐ-TTg` đã **bị bãi bỏ toàn bộ bởi [[sources/01-2025-qd-ttg]]** (Điều 1) kể từ ngày **18/02/2025**. Theo hướng dẫn triển khai tại [[sources/1813-btc-tchq-2025]] và [[sources/787-tchq-txnk-2025]], hàng hóa nhập khẩu trị giá nhỏ qua chuyển phát nhanh **không còn được miễn thuế GTGT** như trước (thuế nhập khẩu tiếp tục xét theo định mức miễn thuế tại Luật [[sources/107-2016-qh13]] và Nghị định [[sources/134-2016-nd-cp]], [[sources/18-2021-nd-cp]]).",
+   "tags": [
+    "thu-tuong-chinh-phu",
+    "chuyen-phat-nhanh",
+    "mien-thue",
+    "thue-gtgt",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "78/2010/QĐ-TTg",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2011-02-01",
+     "het_hieu_luc_tu": "2025-02-18",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "01/2025/QĐ-TTg"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-78-2010-qd-ttg-5960/3011.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "78-2010-qd-ttg#3",
+   "slug": "78-2010-qd-ttg",
+   "duong_dan": "wiki/sources/78-2010-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "QĐ 78/2010/QĐ-TTg — Miễn thuế hàng nhập khẩu chuyển phát nhanh từ 1.000.000 đồng trở xuống (đã bị bãi bỏ)",
+   "muc": "Tình trạng hiệu lực và nguồn đối chiếu",
+   "noi_dung": "| Thuộc tính | Giá trị |\n|---|---|\n| Số hiệu | `78/2010/QĐ-TTg` |\n| Cơ quan ban hành | Thủ tướng Chính phủ |\n| Ngày ban hành | `2010-11-30` |\n| Hiệu lực từ | `2011-02-01` (Điều 3) |\n| Ngày hết hiệu lực | **`2025-02-18`** (Điều 1 Quyết định [[sources/01-2025-qd-ttg]]) |\n| Tình trạng hiện hành | **`HET_HIEU_LUC`** (`NGUON_A` Công báo Số `717+718` ngày `11/12/2010`) |",
+   "tags": [
+    "thu-tuong-chinh-phu",
+    "chuyen-phat-nhanh",
+    "mien-thue",
+    "thue-gtgt",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "78/2010/QĐ-TTg",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2011-02-01",
+     "het_hieu_luc_tu": "2025-02-18",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "01/2025/QĐ-TTg"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-78-2010-qd-ttg-5960/3011.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "78-2010-qd-ttg#4",
+   "slug": "78-2010-qd-ttg",
+   "duong_dan": "wiki/sources/78-2010-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "QĐ 78/2010/QĐ-TTg — Miễn thuế hàng nhập khẩu chuyển phát nhanh từ 1.000.000 đồng trở xuống (đã bị bãi bỏ)",
+   "muc": "Nội dung `4` Điều khoản (giá trị tham chiếu lịch sử)",
+   "noi_dung": "- **Điều 1:** Miễn thuế nhập khẩu và thuế GTGT cho hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh có giá trị từ `1.000.000` đồng trở xuống; hàng có giá trị trên `1.000.000` đồng phải nộp đủ hai sắc thuế theo quy định (đã bãi bỏ từ `18/02/2025`).\n- **Điều 2:** Giao Bộ Tài chính thẩm quyền điều chỉnh trong phạm vi `20%` mức giá trị tại Điều 1 (trên `20%` trình Thủ tướng Chính phủ).\n- **Điều 3–4:** Hiệu lực thi hành từ `01/02/2011` và trách nhiệm thi hành.",
+   "tags": [
+    "thu-tuong-chinh-phu",
+    "chuyen-phat-nhanh",
+    "mien-thue",
+    "thue-gtgt",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "78-2010-qd-ttg#5",
+   "slug": "78-2010-qd-ttg",
+   "duong_dan": "wiki/sources/78-2010-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "QĐ 78/2010/QĐ-TTg — Miễn thuế hàng nhập khẩu chuyển phát nhanh từ 1.000.000 đồng trở xuống (đã bị bãi bỏ)",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/doc-tinh-trang-hieu-luc]]\n- [[concepts/thue-gtgt-hang-nhap-khau]]\n- [[sources/01-2025-qd-ttg]] — Quyết định bãi bỏ toàn bộ `78/2010/QĐ-TTg` từ `18/02/2025`\n- [[sources/1813-btc-tchq-2025]] & [[sources/787-tchq-txnk-2025]] — Công văn hướng dẫn thu thuế GTGT hàng chuyển phát nhanh từ `18/02/2025`",
+   "tags": [
+    "thu-tuong-chinh-phu",
+    "chuyen-phat-nhanh",
+    "mien-thue",
+    "thue-gtgt",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "78/2010/QĐ-TTg",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2011-02-01",
+     "het_hieu_luc_tu": "2025-02-18",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "01/2025/QĐ-TTg"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-78-2010-qd-ttg-5960/3011.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "78-2019-qh14#1",
    "slug": "78-2019-qh14",
    "duong_dan": "wiki/sources/78-2019-qh14.md",
@@ -200913,6 +203411,126 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "83-2026-nd-cp#1",
+   "slug": "83-2026-nd-cp",
+   "duong_dan": "wiki/sources/83-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 83/2026/NĐ-CP — Cắt giảm, đơn giản hóa thủ tục đăng ký và phân bổ hạn ngạch chất ODS/HFC",
+   "muc": "",
+   "noi_dung": "# Nghị định 83/2026/NĐ-CP — Sửa đổi Điều 24, Điều 26 và Phụ lục VI Nghị định 06/2022/NĐ-CP",
+   "tags": [
+    "nghi-dinh",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "han-ngach",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "83/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-03-23",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217277"
+    },
+    {
+     "so_hieu": "06/2022/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-07",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "112/2026/NĐ-CP",
+      "119/2025/NĐ-CP",
+      "396/2026/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "83-2026-nd-cp#2",
+   "slug": "83-2026-nd-cp",
+   "duong_dan": "wiki/sources/83-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 83/2026/NĐ-CP — Cắt giảm, đơn giản hóa thủ tục đăng ký và phân bổ hạn ngạch chất ODS/HFC",
+   "muc": "Tóm tắt",
+   "noi_dung": "**Nghị định số `83/2026/NĐ-CP`** (ban hành ngày **23/03/2026**, có hiệu lực thi hành kể từ ngày ký **23/03/2026** theo Điều 4) sửa đổi, bổ sung một số khoản của Điều 24, Điều 26 và thay thế các Mẫu số `01`, `02`, `04` Phụ lục VI của [[sources/06-2022-nd-cp]] (đã được sửa đổi bởi [[sources/119-2025-nd-cp]]), dựa trên căn cứ [[sources/72-2020-qh14]] nhằm cắt giảm, đơn giản hóa thủ tục hành chính trên cơ sở dữ liệu quốc gia. Nghị định hiện **còn hiệu lực (`CON_HIEU_LUC`)**.",
+   "tags": [
+    "nghi-dinh",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "han-ngach",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "83/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-03-23",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217277"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "83-2026-nd-cp#3",
+   "slug": "83-2026-nd-cp",
+   "duong_dan": "wiki/sources/83-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 83/2026/NĐ-CP — Cắt giảm, đơn giản hóa thủ tục đăng ký và phân bổ hạn ngạch chất ODS/HFC",
+   "muc": "Nội dung sửa đổi trực tiếp",
+   "noi_dung": "1. **Đăng ký sử dụng chất được kiểm soát (Điều 1 sửa khoản 3, 4, 5 Điều 24):**\n   - Miễn nộp bản sao văn bản chứng minh tư cách pháp nhân khi thông tin có thể khai thác từ Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp hoặc cơ sở dữ liệu chuyên ngành khác.\n   - Rút thời hạn thông báo tính hợp lệ hồ sơ còn **02 ngày làm việc** (tổ chức bổ sung trong tối đa `05` ngày làm việc) và công bố tổ chức hoàn thành đăng ký trong **05 ngày làm việc** trên Hệ thống giải quyết thủ tục hành chính và Cổng thông tin điện tử của **Bộ Nông nghiệp và Môi trường (`BNNMT`)**.\n2. **Phân bổ, điều chỉnh hạn ngạch sản xuất và nhập khẩu (Điều 2 sửa khoản 2, 3, 4 Điều 26):**\n   - Trong thời hạn **22 ngày làm việc**, Bộ NN&MT xem xét quyết định phân bổ hạn ngạch (Mẫu `03A` Phụ lục VI); thời gian lấy ý kiến Bộ Công Thương tối đa **07 ngày làm việc** (quá hạn không có văn bản trả lời được xác định là thống nhất).\n   - Tổ chức đề nghị điều chỉnh, bổ sung hạn ngạch gửi hồ sơ theo Mẫu `04` Phụ lục VI trước ngày **10 tháng 7 hằng năm**, thời hạn giải quyết `22` ngày làm việc; cơ quan chuyên ngành thông báo kết quả trong **02 ngày làm việc** theo Mẫu `05A`, `05B`.\n3. **Thay thế biểu mẫu (Điều 3):** Thay thế Mẫu số `01` (Đơn đăng ký), Mẫu số `02` (Báo cáo sử dụng hằng năm) và Mẫu số `04` (Đơn đề nghị điều chỉnh, bổ sung hạn ngạch) tại Phụ lục VI, giữ ngưỡng thiết bị `≥ 26,5 kW` (`90.000 BTU/h`) và `≥ 40 kW`.",
+   "tags": [
+    "nghi-dinh",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "han-ngach",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "83-2026-nd-cp#4",
+   "slug": "83-2026-nd-cp",
+   "duong_dan": "wiki/sources/83-2026-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "Nghị định 83/2026/NĐ-CP — Cắt giảm, đơn giản hóa thủ tục đăng ký và phân bổ hạn ngạch chất ODS/HFC",
+   "muc": "Nguồn & đối chiếu",
+   "noi_dung": "- Toàn văn PDF scan 19 trang (`83-ndcp.signed.pdf`) + bản OCR (`raw/ocr/83-2026-nd-cp.ocr.txt`).\n- `vanban.chinhphu.vn` (`docid=217277`) và `phapluat.gov.vn/legal-documents/187576`.\n- Liên kết nội dung: [[sources/72-2020-qh14]], [[sources/06-2022-nd-cp]], [[sources/119-2025-nd-cp]], [[concepts/ktcl-bnnmt-2026]].",
+   "tags": [
+    "nghi-dinh",
+    "o-don",
+    "hfc",
+    "hcfc",
+    "han-ngach",
+    "bnnmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "83-2026-tt-btc#1",
    "slug": "83-2026-tt-btc",
    "duong_dan": "wiki/sources/83-2026-tt-btc.md",
@@ -200949,7 +203567,7 @@
    "loai_trang": "sources",
    "tieu_de": "Thông tư 83/2026/TT-BTC - Tiêu chuẩn, thi cấp chứng chỉ và quản lý đại lý làm thủ tục hải quan",
    "muc": "Summary",
-   "noi_dung": "**Thông tư số 83/2026/TT-BTC** ngày 30/06/2026 của Bộ trưởng Bộ Tài chính thay thế toàn bộ khung quy định cũ (`12/2015/TT-BTC`, `22-2019-TT-BTC`, `25/2026/TT-BTC`) về tiêu chuẩn hoạt động đại lý làm thủ tục hải quan, tiêu chuẩn nhân viên đại lý, thi và cấp/hủy chứng chỉ nghiệp vụ khai hải quan, cấp mã số nhân viên và quản lý tài khoản kết nối hệ thống xử lý dữ liệu điện tử hải quan của đại lý.",
+   "noi_dung": "**Thông tư số 83/2026/TT-BTC** ngày 30/06/2026 của Bộ trưởng Bộ Tài chính thay thế toàn bộ khung quy định cũ (`12/2015/TT-BTC`, [[sources/22-2019-tt-btc]], `25/2026/TT-BTC`) về tiêu chuẩn hoạt động đại lý làm thủ tục hải quan, tiêu chuẩn nhân viên đại lý, thi và cấp/hủy chứng chỉ nghiệp vụ khai hải quan, cấp mã số nhân viên và quản lý tài khoản kết nối hệ thống xử lý dữ liệu điện tử hải quan của đại lý.",
    "tags": [
     "source",
     "btc",
@@ -201003,7 +203621,7 @@
    "loai_trang": "sources",
    "tieu_de": "Thông tư 83/2026/TT-BTC - Tiêu chuẩn, thi cấp chứng chỉ và quản lý đại lý làm thủ tục hải quan",
    "muc": "Tình trạng hiệu lực",
-   "noi_dung": "- **Số hiệu**: `83/2026/TT-BTC`\n- **Loại văn bản**: Thông tư (`THONG_TU`)\n- **Cơ quan ban hành**: Bộ Tài chính\n- **Ngày ban hành**: 30/06/2026\n- **Hiệu lực từ**: 01/07/2026 (`CON_HIEU_LUC` theo `khoản 1 Điều 15`)\n- **Văn bản bị bãi bỏ toàn bộ** (`khoản 2 Điều 15`):\n  - Thông tư `12/2015/TT-BTC` ngày 30/01/2015;\n  - Thông tư `22-2019-TT-BTC` ngày 16/04/2019;\n  - Thông tư `25/2026/TT-BTC` ngày 25/03/2026 (sửa đổi `12/2015/TT-BTC`, `22-2019-TT-BTC`, `79-2022-TT-BTC`).",
+   "noi_dung": "- **Số hiệu**: `83/2026/TT-BTC`\n- **Loại văn bản**: Thông tư (`THONG_TU`)\n- **Cơ quan ban hành**: Bộ Tài chính\n- **Ngày ban hành**: 30/06/2026\n- **Hiệu lực từ**: 01/07/2026 (`CON_HIEU_LUC` theo `khoản 1 Điều 15`)\n- **Văn bản bị bãi bỏ toàn bộ** (`khoản 2 Điều 15`):\n  - Thông tư `12/2015/TT-BTC` ngày 30/01/2015;\n  - [[sources/22-2019-tt-btc]] (`22/2019/TT-BTC` ngày 16/04/2019);\n  - Thông tư `25/2026/TT-BTC` ngày 25/03/2026 (sửa đổi `12/2015/TT-BTC`, [[sources/22-2019-tt-btc]], `79-2022-TT-BTC`).",
    "tags": [
     "source",
     "btc",
@@ -201034,6 +203652,18 @@
       "83/2026/TT-BTC"
      ],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=179327"
+    },
+    {
+     "so_hieu": "22/2019/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2019-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "83/2026/TT-BTC"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2019-tt-btc-28988.htm"
     },
     {
      "so_hieu": "25/2026/TT-BTC",
@@ -201152,7 +203782,7 @@
    "loai_trang": "sources",
    "tieu_de": "Thông tư 83/2026/TT-BTC - Tiêu chuẩn, thi cấp chứng chỉ và quản lý đại lý làm thủ tục hải quan",
    "muc": "Related sources",
-   "noi_dung": "- [[sources/54-2014-qh13]]\n- [[sources/90-2025-qh15]]\n- [[sources/78-2026-tt-btc]]\n- [[sources/49-2015-tt-btc]]\n- [[sources/80-2019-tt-btc]]",
+   "noi_dung": "- [[sources/54-2014-qh13]]\n- [[sources/90-2025-qh15]]\n- [[sources/78-2026-tt-btc]]\n- [[sources/49-2015-tt-btc]]\n- [[sources/80-2019-tt-btc]]\n- [[sources/22-2019-tt-btc]]",
    "tags": [
     "source",
     "btc",
@@ -201607,7 +204237,7 @@
     },
     {
      "so_hieu": "48/2024/QH15",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2025-07-01",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
@@ -204968,7 +207598,7 @@
     },
     {
      "so_hieu": "48/2024/QH15",
-     "tinh_trang": "CON_HIEU_LUC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
      "hieu_luc_tu": "2025-07-01",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
@@ -211387,6 +214017,153 @@
    "muc": "Nguồn & đối chiếu",
    "noi_dung": "- Đã xác minh mức `NGUON_A`.\n- Tham chiếu liên quan: [[concepts/vat-lieu-bao-bi-tiep-xuc-thuc-pham]], [[concepts/ktcl-byt-attp-2024]].",
    "tags": [],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "qcvn-19-2025-bkhcn#1",
+   "slug": "qcvn-19-2025-bkhcn",
+   "duong_dan": "wiki/sources/qcvn-19-2025-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "QCVN 19:2025/BKHCN — Quy chuẩn kỹ thuật quốc gia về an toàn và tương thích điện từ đối với sản phẩm chiếu sáng bằng công nghệ LED",
+   "muc": "",
+   "noi_dung": "# QCVN 19:2025/BKHCN — Quy chuẩn kỹ thuật quốc gia về an toàn và tương thích điện từ đối với sản phẩm chiếu sáng bằng công nghệ LED",
+   "tags": [
+    "bkhcn",
+    "qcvn",
+    "den-led",
+    "an-toan-dien",
+    "emc",
+    "cong-bo-hop-quy",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "qcvn-19-2025-bkhcn#2",
+   "slug": "qcvn-19-2025-bkhcn",
+   "duong_dan": "wiki/sources/qcvn-19-2025-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "QCVN 19:2025/BKHCN — Quy chuẩn kỹ thuật quốc gia về an toàn và tương thích điện từ đối với sản phẩm chiếu sáng bằng công nghệ LED",
+   "muc": "Summary",
+   "noi_dung": "**`QCVN 19:2025/BKHCN`** được ban hành kèm theo [[sources/56-2025-tt-bkhcn]] ngày **31/12/2025** và có hiệu lực từ ngày **01/06/2026** (hiện đang **`CON_HIEU_LUC`**), thay thế hoàn toàn `QCVN 19-2019-BKHCN`. Quy chuẩn quy định yêu cầu kỹ thuật về **an toàn điện**, **tương thích điện từ (`EMC`: `EMI` & `EMS`)**, chứng nhận hợp quy (`Phương thức 1`), gắn dấu `CR` và công bố hợp quy trước khi lưu thông đối với `5` nhóm sản phẩm chiếu sáng bằng công nghệ LED trong Phụ lục A.",
+   "tags": [
+    "bkhcn",
+    "qcvn",
+    "den-led",
+    "an-toan-dien",
+    "emc",
+    "cong-bo-hop-quy",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "qcvn-19-2025-bkhcn#3",
+   "slug": "qcvn-19-2025-bkhcn",
+   "duong_dan": "wiki/sources/qcvn-19-2025-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "QCVN 19:2025/BKHCN — Quy chuẩn kỹ thuật quốc gia về an toàn và tương thích điện từ đối với sản phẩm chiếu sáng bằng công nghệ LED",
+   "muc": "Phạm vi điều chỉnh & đối tượng loại trừ (Mục 1.1)",
+   "noi_dung": "- **Áp dụng:** Các sản phẩm chiếu sáng bằng công nghệ LED nêu tại **Phụ lục A** và thuộc phạm vi áp dụng của các tiêu chuẩn kỹ thuật tương ứng dẫn chiếu trong Phụ lục A (áp dụng cho doanh nghiệp sản xuất, lắp ráp trong nước, nhập khẩu và kinh doanh).\n- **Không áp dụng (loại trừ rõ ràng tại Mục 1.1):**\n  1. Sản phẩm chiếu sáng LED dùng trong công trình chiếu sáng đường giao thông, trung tâm đô thị, điểm dân cư tập trung và không gian công cộng (khu vui chơi công cộng, quảng trường, công viên, vườn hoa).\n  2. Sản phẩm chiếu sáng LED của phương tiện giao thông.\n  3. Sản phẩm chiếu sáng LED phòng nổ, sử dụng trong mỏ, hầm lò.",
+   "tags": [
+    "bkhcn",
+    "qcvn",
+    "den-led",
+    "an-toan-dien",
+    "emc",
+    "cong-bo-hop-quy",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "qcvn-19-2025-bkhcn#4",
+   "slug": "qcvn-19-2025-bkhcn",
+   "duong_dan": "wiki/sources/qcvn-19-2025-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "QCVN 19:2025/BKHCN — Quy chuẩn kỹ thuật quốc gia về an toàn và tương thích điện từ đối với sản phẩm chiếu sáng bằng công nghệ LED",
+   "muc": "Phụ lục A — Danh mục sản phẩm LED và mã HS (`[[sources/31-2022-tt-btc]]`)",
+   "noi_dung": "| TT | Phạm vi điều chỉnh QCVN 19:2025/BKHCN | Mã HS (theo TT `31/2022/TT-BTC`) | Tiêu chuẩn An toàn | Tiêu chuẩn EMC (`EMS` & `EMI`) | Mốc bắt buộc theo Điều 4 TT `56/2025/TT-BKHCN` |\n|---:|---|---|---|---|---|\n| 1 | Bóng đèn LED tích hợp làm việc ở điện áp `> 50 V` | `8539.52.10`, `8539.52.90` | `TCVN 8782:2017` (`IEC 62560:2011, AMD1:2015`) | `TCVN 7186:2018` (`CISPR 15:2018`), `TCVN 12679:2019` (`IEC 61547:2009`) | Từ `01/06/2026` |\n| 2 | Bóng đèn LED hai đầu được thiết kế thay thế bóng đèn huỳnh quang ống thẳng | `8539.52.90` | `TCVN 11846:2017` (`IEC 62776:2014`) | `TCVN 7186:2018`, `TCVN 12679:2019` | Từ `01/06/2026` |\n| 3 | Đèn LED thông dụng cố định | `9405.11.91` | `IEC 60598-2-1:2020`, `TCVN 7722-1:2017` | `TCVN 7186:2018`, `TCVN 12679:2019` | Từ `01/06/2026` |\n| 4 | Đèn LED thông dụng cố định lắp chìm | `9405.11.99` | `IEC 60598-2-2:2023`, `TCVN 7722-1:2017` | `TCVN 7186:2018`, `TCVN 12679:2019` | **Từ `01/01/2027`** |\n| 5 | Đèn LED thông dụng di động | `9405.21.90` | `IEC 60598-2-4:2017`, `TCVN 7722-1:2017` | `TCVN 7186:2018`, `TCVN 12679:2019` | Từ `01/06/2026` |",
+   "tags": [
+    "bkhcn",
+    "qcvn",
+    "den-led",
+    "an-toan-dien",
+    "emc",
+    "cong-bo-hop-quy",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "31/2022/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-12-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-31-2022-tt-btc-37431.htm"
+    },
+    {
+     "so_hieu": "56/2025/TT-BKHCN",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-06-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-56-2025-tt-bkhcn-468722.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "qcvn-19-2025-bkhcn#5",
+   "slug": "qcvn-19-2025-bkhcn",
+   "duong_dan": "wiki/sources/qcvn-19-2025-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "QCVN 19:2025/BKHCN — Quy chuẩn kỹ thuật quốc gia về an toàn và tương thích điện từ đối với sản phẩm chiếu sáng bằng công nghệ LED",
+   "muc": "Yêu cầu quản lý khi nhập khẩu & lưu thông (Mục 3)",
+   "noi_dung": "- **Chứng nhận & công bố hợp quy (`Mục 3.1 – 3.2`):** Thực hiện chứng nhận theo **Phương thức 1** (thử nghiệm mẫu điển hình theo `28-2012-tt-bkhcn` & `02-2017-tt-bkhcn`), hiệu lực Giấy chứng nhận tối đa **`3` năm**; đăng ký công bố hợp quy qua Cơ sở dữ liệu quốc gia về tiêu chuẩn, đo lường, chất lượng; gắn dấu `CR` (`26-2019-tt-bkhcn`) và ghi nhãn hàng hóa trước khi lưu thông.\n- **Thừa nhận kết quả thử nghiệm nước ngoài cho lô nhỏ (`Mục 3.3.2`):** Lô nhập khẩu **dưới `10` đơn vị sản phẩm** hoặc chi phí thử nghiệm lớn hơn trị giá lô hàng được phép đề nghị tổ chức chứng nhận xem xét sử dụng kết quả thử nghiệm của phòng thử nghiệm nước ngoài được công nhận `ISO/IEC 17025` bởi thành viên `APAC` hoặc `ILAC` (đúng tiêu chuẩn & sản phẩm).\n- **Tránh chứng nhận trùng EMC (`Mục 3.4`):** Bóng đèn LED tích hợp làm việc ở điện áp `> 50 V` đã chứng nhận hợp quy EMC theo `QCVN 19:2025/BKHCN` thì **không phải chứng nhận hợp quy theo `QCVN 9-2012-BKHCN`**.",
+   "tags": [
+    "bkhcn",
+    "qcvn",
+    "den-led",
+    "an-toan-dien",
+    "emc",
+    "cong-bo-hop-quy",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "qcvn-19-2025-bkhcn#6",
+   "slug": "qcvn-19-2025-bkhcn",
+   "duong_dan": "wiki/sources/qcvn-19-2025-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "QCVN 19:2025/BKHCN — Quy chuẩn kỹ thuật quốc gia về an toàn và tương thích điện từ đối với sản phẩm chiếu sáng bằng công nghệ LED",
+   "muc": "Related concepts & sources",
+   "noi_dung": "- [[concepts/ktcl-bkhcn-2026]]\n- [[concepts/kiem-tra-chuyen-nganh]]\n- [[sources/56-2025-tt-bkhcn]] — Thông tư ban hành `QCVN 19:2025/BKHCN` và quy định lộ trình `01/06/2026` – `01/01/2027`\n- [[sources/31-2022-tt-btc]] — Danh mục hàng hóa XNK Việt Nam (`AHTN 2022`) căn cứ xác định mã HS tại Phụ lục A\n- [[sources/2711-qd-bkhcn]] — Danh mục sản phẩm, hàng hóa nhóm 2 BKHCN (lịch sử `HET_HIEU_LUC_MOT_PHAN`)",
+   "tags": [
+    "bkhcn",
+    "qcvn",
+    "den-led",
+    "an-toan-dien",
+    "emc",
+    "cong-bo-hop-quy",
+    "con-hieu-luc"
+   ],
    "confidence": "high",
    "van_ban_lien_quan": [],
    "canh_bao_hieu_luc": false

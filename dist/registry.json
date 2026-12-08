@@ -3,7 +3,7 @@
   "luoc_do_phien_ban": "1.7.0",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
-  "tong": 3433,
+  "tong": 3447,
   "van_ban": [
     {
       "id": "vb:01-2009-tt-bkhcn",
@@ -893,6 +893,13 @@
         "thue/thue-noi-dia-khau-nk"
       ],
       "quan_he": {
+        "bai_bo": [
+          {
+            "so_hieu": "78/2010/QĐ-TTg",
+            "tu_ngay": "2025-02-18",
+            "can_cu": "Điều 1 Quyết định 01/2025/QĐ-TTg"
+          }
+        ],
         "huong_dan": [
           "107/2016/QH13",
           "134/2016/NĐ-CP",
@@ -934,7 +941,7 @@
         "raw/ocr/01-2025-qd-ttg.ocr.txt"
       ],
       "slug": "01-2025-qd-ttg",
-      "van": "442efa43d5a482b0cf5b90ae3c42d05b5bef72509ccb67b9b5e4c9a03299c327",
+      "van": "b8ba930edc4c61a251766edaf85413107fd730974a64fabd952204c4285b874a",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "duoc_huong_dan_boi": [
@@ -5264,6 +5271,103 @@
       }
     },
     {
+      "id": "vb:05-2020-tt-bct",
+      "so_hieu": "05/2020/TT-BCT",
+      "loai": "THONG_TU",
+      "ten": "Sửa đổi, bổ sung một số điều của Thông tư liên tịch số 47/2011/TTLT-BCT-BTNMT ngày 30 tháng 12 năm 2011 của Bộ trưởng Bộ Công Thương và Bộ trưởng Bộ Tài nguyên và Môi trường quy định việc quản lý nhập khẩu, xuất khẩu và tạm nhập - tái xuất các chất làm suy giảm tầng ô-dôn theo quy định của Nghị định thư Montreal về các chất làm suy giảm tầng ô-dôn",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2020-03-16",
+      "hieu_luc_tu": "2020-05-01",
+      "tinh_trang": "HET_HIEU_LUC",
+      "het_hieu_luc_tu": "2024-12-31",
+      "nhanh": [
+        "quan-ly-ngoai-thuong/giay-phep"
+      ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "47/2011/TTLT-BCT-BTNMT",
+            "pham_vi": "Thay thế Phụ lục I; bổ sung điểm c khoản 3 Điều 1, Điều 3a, Điều 4a, Điều 6a, khoản 3 Điều 8 và sửa đổi khoản 1 Điều 3 về hạn ngạch và thủ tục XNK các chất HCFC, HFC",
+            "tu_ngay": "2020-05-01",
+            "can_cu": "Điều 1 TT 05/2020/TT-BCT"
+          }
+        ],
+        "bai_bo": [
+          {
+            "so_hieu": "47/2011/TTLT-BCT-BTNMT",
+            "pham_vi": "khoản 2 Điều 3",
+            "tu_ngay": "2020-05-01",
+            "can_cu": "Điều 2 TT 05/2020/TT-BCT"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=199982",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/05/05-bct.signed.pdf",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://phapluat.gov.vn/legal-documents/142381",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=211811",
+          "truy_cap": "2026-12-07"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/05-2020-tt-bct.pdf",
+        "raw/ocr/05-2020-tt-bct.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu vanban.chinhphu.vn (docid=199982), phapluat.gov.vn (legal-documents/142381), docid=211811 (Thông tư 25/2024/TT-BCT) và bản PDF scan 11 trang + OCR (05-bct.signed.pdf, Bộ trưởng Trần Tuấn Anh ký ngày 16-03-2020): có hiệu lực từ 01-05-2020; sửa đổi, bổ sung Thông tư liên tịch 47/2011/TTLT-BCT-BTNMT (bổ sung quản lý hạn ngạch, cấp phép XNK các chất HFC giai đoạn 2020–2028). Trên thực tế, quản lý giấy phép XNK chất HFC chuyển sang Nghị định 06/2022/NĐ-CP từ 01-01-2024 (xem 1798/TCHQ-GSQL) và Thông tư 05/2020/TT-BCT đã hết hiệu lực toàn bộ từ ngày 31-12-2024 do bị Thông tư 25/2024/TT-BCT ngày 15-11-2024 bãi bỏ.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-07",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "khoan": 1,
+            "noi_dung": "Điều 1. Sửa đổi, bổ sung một số điều của Thông tư liên tịch 47 1. Danh mục các chất HCFC tại Phụ lục I quy định tại điểm a khoản 3 Điều 1 Thông tư liên tịch 47 được thay thế bởi Phụ lục I kèm theo Thông tư này.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 1,
+            "khoan": 2,
+            "noi_dung": "2. Bổ sung điểm c vào sau điểm b khoản 3 Điều 1 Thông tư liên tịch 47 như sau: “c) Các chất hydrofluorocarbon (trong Thông tư gọi tắt là các chất HFC) thuộc Phụ lục IIa và Phụ lục IIb của Thông tư này.”",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 1,
+            "khoan": 4,
+            "noi_dung": "4. Bổ sung Điều 3a vào sau Điều 3 Thông tư liên tịch 47 như sau: “Điều 3a. Hạn ngạch nhập khẩu các chất HFC 1. Lượng hạn ngạch nhập khẩu các chất HFC thuộc Phụ lục IIa và IIb Thông tư này cho từng năm từ ngày 01 tháng 01 năm 2020 đến ngày 31 tháng 12 năm 2028 được quản lý nhập khẩu theo giấy phép của Bộ Công Thương, cụ thể như sau:",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 1,
+            "khoan": 7,
+            "noi_dung": "7. Bổ sung khoản 3 vào sau khoản 2 Điều 8 Thông tư liên tịch 47 như sau: “3. Thương nhân thực hiện chế độ báo cáo tình hình xuất khẩu, nhập khẩu các chất HFC theo từng quý, năm với hình thức và thời gian báo cáo như quy định đối với các chất HCFC tại khoản 1, khoản 2 Điều 8 Thông tư liên tịch 47 và theo hướng dẫn tại Phụ lục V ban hành kèm theo Thông tư này.”",
+            "trang_pdf": 3
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Bãi bỏ khoản 2 Điều 3 Thông tư liên tịch 47.",
+            "trang_pdf": 3
+          }
+        ]
+      },
+      "ghi_chu": "Hết hiệu lực toàn bộ từ 31-12-2024 (bị Thông tư 25/2024/TT-BCT bãi bỏ; giấy phép HFC chuyển sang 06/2022/NĐ-CP từ 01-01-2024). Lưu ý 25/2024/TT-BCT và Quyết định đính chính 1575/QĐ-BCT chưa có mục riêng trong sổ.",
+      "slug": "05-2020-tt-bct",
+      "van": "6b3d1c04be9555a29163d6d7fc9d8c95ca7dce31e6637d07112c77ffb60a1f9e",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:05-2022-tt-bct",
       "so_hieu": "05/2022/TT-BCT",
       "loai": "THONG_TU",
@@ -6312,11 +6416,16 @@
       "co_quan": "CP",
       "ngay_ban_hanh": "2022-01-07",
       "hieu_luc_tu": "2022-01-07",
-      "tinh_trang": "CON_HIEU_LUC",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
       "nhanh": [
         "quan-ly-ngoai-thuong/giay-phep",
         "kiem-tra-chuyen-nganh/bnnmt"
       ],
+      "quan_he": {
+        "huong_dan": [
+          "72/2020/QH14"
+        ]
+      },
       "nguon": [
         {
           "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=205039",
@@ -6341,14 +6450,18 @@
         {
           "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220100",
           "truy_cap": "2026-12-06"
+        },
+        {
+          "url": "https://phapluat.gov.vn/legal-documents/152647",
+          "truy_cap": "2026-12-07"
         }
       ],
       "toan_van": "raw/download/congbaocdn.chinhphu.vn/06-2022-nd-cp.pdf",
       "xac_minh": {
         "muc": "NGUON_A",
-        "pham_vi": "Đối chiếu vanban.chinhphu.vn (docid=205039) và toàn văn PDF Công báo số 131+132 ngày 23-01-2022 (raw/download/congbaocdn.chinhphu.vn/06-2022-nd-cp.pdf, 96 trang lớp chữ, SHA-256 29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4, Phó Thủ tướng Lê Văn Thành ký ngày 07-01-2022): có hiệu lực từ ngày 07-01-2022 (Điều 34); quy định chi tiết Điều 91, 92, 139 Luật Bảo vệ môi trường 2020 về giảm nhẹ phát thải khí nhà kính, bảo vệ tầng ô-dôn (Điều 22–28 về lộ trình loại trừ ODS/HCFC và HFC, cấm XNK chất/thiết bị chứa CFC, Halon, CTC, HBFC, HCFC-141b, đăng ký sử dụng và hạn ngạch sản xuất/nhập khẩu HCFC, HFC trừ lùi qua Một cửa quốc gia) và thị trường các-bon. Đã đối chiếu Nghị định 119/2025/NĐ-CP ngày 09-06-2025 (hiệu lực từ 01-08-2025, docid=213875, Công báo 769+770 ngày 23-06-2025) sửa đổi, bổ sung nhiều điều của 06/2022/NĐ-CP (trong đó sửa Điều 22, 24, 25, 26, 29, 33 về loại trừ hoàn toàn HCFC từ 01-01-2040, chỉ NK Methyl bromide để khử trùng và kiểm dịch hàng hóa, bổ sung Danh mục số 01 Phụ lục VI cấm SX/NK kèm miễn trừ, sửa ngưỡng đăng ký thiết bị từ 26,5 kW/40 kW trở lên, cập nhật cơ chế kiểm soát hạn ngạch hải quan và vai trò Bộ NN&MT phối hợp Bộ Công Thương), cùng các sửa đổi tiếp theo tại 83/2026/NĐ-CP, 112/2026/NĐ-CP và 396/2026/NĐ-CP (sửa Điều 18, 20, 20a thị trường các-bon). Hiện còn hiệu lực.",
+        "pham_vi": "Đối chiếu vanban.chinhphu.vn (docid=205039), phapluat.gov.vn (legal-documents/152647) và toàn văn PDF Công báo số 131+132 ngày 23-01-2022 (raw/download/congbaocdn.chinhphu.vn/06-2022-nd-cp.pdf, 96 trang lớp chữ, SHA-256 29e28ab67fcd93754a82d0ce3a974231eae3c599c1c51e1b74e727af9d05f4e4, Phó Thủ tướng Lê Văn Thành ký ngày 07-01-2022): có hiệu lực từ ngày 07-01-2022 (Điều 34); quy định chi tiết Điều 91, 92, 139 Luật Bảo vệ môi trường 72/2020/QH14 về giảm nhẹ phát thải khí nhà kính, bảo vệ tầng ô-dôn (Điều 22–28 về lộ trình loại trừ ODS/HCFC và HFC, cấm XNK chất/thiết bị chứa CFC, Halon, CTC, HBFC, HCFC-141b, đăng ký sử dụng và hạn ngạch sản xuất/nhập khẩu HCFC, HFC trừ lùi qua Một cửa quốc gia) và thị trường các-bon. Đã đối chiếu toàn văn nguồn bậc A của 119/2025/NĐ-CP (hiệu lực 01-08-2025: sửa đổi nhiều điều và bãi bỏ khoản 4 Điều 8, Mẫu 02/04 Phụ lục II, Mẫu 03 Phụ lục III, Mẫu 03/04 Phụ lục V), 83/2026/NĐ-CP (hiệu lực 23-03-2026: sửa Điều 24, Điều 26, Mẫu 01/02/04 Phụ lục VI), 112/2026/NĐ-CP (hiệu lực 19-05-2026: bãi bỏ các khoản 2, 4, 5 và 6 Điều 20a) và 396/2026/NĐ-CP (ban hành 26-10-2026, hiệu lực từ 12-12-2026: sửa Điều 18, Điều 20, Phụ lục V và bãi bỏ khoản 3 Điều 20a, Mẫu 11/12 Phụ lục V). Tình trạng hiện hành: hết hiệu lực một phần (HET_HIEU_LUC_MOT_PHAN).",
         "hieu_luc_da_doi_chieu": true,
-        "ngay": "2026-12-06",
+        "ngay": "2026-12-07",
         "boi": "antigravity@ozvietnam",
         "dieu_khoan": [
           {
@@ -6422,11 +6535,64 @@
           }
         ]
       },
-      "ghi_chu": "Nạp theo nhu cầu tra cứu (#943). Quy định cốt lõi XNK (Điều 22–28): cấm SX/NK/TN-TX các chất Bromochloromethane, CTC, CFC, Halon, HBFC, Methyl chloroform, HCFC-141b và sản phẩm/thiết bị chứa các chất này; HCFC và HFC quản lý theo hạn ngạch SX/NK hằng năm, trừ lùi qua Một cửa quốc gia (từ 01-01-2024 chuyển giao quản lý giấy phép HFC từ TT 05/2020/TT-BCT sang 06/2022/NĐ-CP); Methyl bromide chỉ được NK cho mục đích khử trùng và kiểm dịch. ĐÃ SỬA ĐỔI, BỔ SUNG bởi NĐ 119/2025/NĐ-CP (09/06/2025, hiệu lực 01/08/2025: sửa Điều 22, 24, 25, 26, 29, 33, bổ sung Danh mục số 01 Phụ lục VI cấm SX/NK, đổi cơ quan quản lý sang Bộ NN&MT), và các NĐ 83/2026/NĐ-CP, 112/2026/NĐ-CP, 396/2026/NĐ-CP.",
+      "ghi_chu": "Nạp theo nhu cầu tra cứu (#943). Quy định cốt lõi XNK (Điều 22–28): cấm SX/NK/TN-TX các chất làm suy giảm tầng ô-dôn (CFC, Halon, CTC, HBFC, HCFC-141b...) và sản phẩm/thiết bị chứa các chất này (sửa đổi sang Danh mục số 01 Phụ lục VI tại NĐ 119/2025/NĐ-CP kèm miễn trừ hải quan); HCFC và HFC quản lý theo hạn ngạch SX/NK hằng năm, trừ lùi qua Một cửa quốc gia (từ 01-01-2024 chuyển giao quản lý giấy phép HFC từ TT 05/2020/TT-BCT sang 06/2022/NĐ-CP); Methyl bromide chỉ được NK cho mục đích khử trùng và kiểm dịch hàng hóa. Hiện trạng HET_HIEU_LUC_MOT_PHAN do NĐ 119/2025/NĐ-CP (hiệu lực 01-08-2025) bãi bỏ khoản 4 Điều 8 cùng một số mẫu Phụ lục II, III, V và NĐ 112/2026/NĐ-CP (hiệu lực 19-05-2026) bãi bỏ các khoản 2, 4, 5, 6 Điều 20a; tiếp tục được sửa đổi bởi NĐ 83/2026/NĐ-CP (hiệu lực 23-03-2026) và NĐ 396/2026/NĐ-CP (hiệu lực từ 12-12-2026).",
       "slug": "06-2022-nd-cp",
-      "van": "44a8f78678e8f3b36c1a8b5246b3dc8bf9a78e136b035d37c6e8f99477da01c3",
+      "van": "6882bdd907b2845e96ac3e2f867cd20de04a9b7b5b11ebb906a874fa5c4c63ad",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "bi_bai_bo_boi": [
+          {
+            "tu": "112/2026/NĐ-CP",
+            "quan_he": "bai_bo",
+            "so_hieu": "06/2022/NĐ-CP",
+            "pham_vi": "các khoản 2, 4, 5 và 6 Điều 20a (đã được sửa đổi, bổ sung bởi NĐ 119/2025/NĐ-CP)",
+            "tu_ngay": "2026-05-19",
+            "can_cu": "khoản 2 Điều 32 NĐ 112/2026/NĐ-CP"
+          },
+          {
+            "tu": "119/2025/NĐ-CP",
+            "quan_he": "bai_bo",
+            "so_hieu": "06/2022/NĐ-CP",
+            "pham_vi": "khoản 4 Điều 8; Mẫu số 02, Mẫu số 04 Phụ lục II; Mẫu số 03 Phụ lục III; Mẫu số 03, Mẫu số 04 Phụ lục V",
+            "tu_ngay": "2025-08-01",
+            "can_cu": "điểm c khoản 4 và khoản 28 Điều 1 NĐ 119/2025/NĐ-CP"
+          },
+          {
+            "tu": "396/2026/NĐ-CP",
+            "quan_he": "bai_bo",
+            "so_hieu": "06/2022/NĐ-CP",
+            "pham_vi": "khoản 3 Điều 20a; Mẫu số 11, Mẫu số 12 Phụ lục V",
+            "tu_ngay": "2026-12-12",
+            "can_cu": "khoản 1 và điểm g, h khoản 2 Điều 3 NĐ 396/2026/NĐ-CP"
+          }
+        ],
+        "bi_sua_doi_boi": [
+          {
+            "tu": "119/2025/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "06/2022/NĐ-CP",
+            "pham_vi": "Điều 2, 3, 7, 8 (khoản 3), 9, 10, 11, 12, 13, 14, 15, tiêu đề Mục 2 Chương II, 16, 17, 18, 19, 20, bổ sung 20a, 21, 22, 24, 25, 26, 27, 28, 29, 33 và Phụ lục I, II, V, VI",
+            "tu_ngay": "2025-08-01",
+            "can_cu": "Điều 1 NĐ 119/2025/NĐ-CP"
+          },
+          {
+            "tu": "396/2026/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "06/2022/NĐ-CP",
+            "pham_vi": "khoản 2 Điều 18, các khoản 6, 7, 8, 9 và bổ sung khoản 10 Điều 20, thay thế Mẫu số 01, 04A, 04G, 05, 06, 07A Phụ lục V",
+            "tu_ngay": "2026-12-12",
+            "can_cu": "Điều 1, Điều 2 và khoản 2 Điều 3 NĐ 396/2026/NĐ-CP"
+          },
+          {
+            "tu": "83/2026/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "06/2022/NĐ-CP",
+            "pham_vi": "khoản 3, 4, 5 Điều 24; khoản 2, 3, 4 Điều 26; thay thế Mẫu số 01, Mẫu số 02, Mẫu số 04 Phụ lục VI",
+            "tu_ngay": "2026-03-23",
+            "can_cu": "Điều 1, Điều 2 và Điều 3 NĐ 83/2026/NĐ-CP"
+          }
+        ]
+      }
     },
     {
       "id": "vb:06-2023-tt-btc",
@@ -8559,6 +8725,11 @@
           },
           {
             "tu": "72/2015/TT-BTC",
+            "quan_he": "huong_dan",
+            "so_hieu": "08/2015/NĐ-CP"
+          },
+          {
+            "tu": "72/2022/TT-BTC",
             "quan_he": "huong_dan",
             "so_hieu": "08/2015/NĐ-CP"
           },
@@ -19379,6 +19550,79 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:112-2026-nd-cp",
+      "so_hieu": "112/2026/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Về trao đổi quốc tế kết quả giảm nhẹ phát thải khí nhà kính và tín chỉ các-bon",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2026-04-01",
+      "hieu_luc_tu": "2026-05-19",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bnnmt"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "72/2020/QH14"
+        ],
+        "bai_bo": [
+          {
+            "so_hieu": "06/2022/NĐ-CP",
+            "pham_vi": "các khoản 2, 4, 5 và 6 Điều 20a (đã được sửa đổi, bổ sung bởi NĐ 119/2025/NĐ-CP)",
+            "tu_ngay": "2026-05-19",
+            "can_cu": "khoản 2 Điều 32 NĐ 112/2026/NĐ-CP"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217414",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/112-ndcp.signed.pdf",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://phapluat.gov.vn/legal-documents/187749",
+          "truy_cap": "2026-12-07"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/112-2026-nd-cp.pdf",
+        "raw/ocr/112-2026-nd-cp.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu vanban.chinhphu.vn (docid=217414), phapluat.gov.vn (legal-documents/187749) và bản PDF scan 60 trang + OCR (112-ndcp.signed.pdf): ban hành ngày 01-04-2026, có hiệu lực từ ngày 19-05-2026 (khoản 1 Điều 32). Quy định chi tiết trao đổi quốc tế kết quả giảm nhẹ phát thải khí nhà kính, tín chỉ các-bon (Điều 6.2, Cơ chế Điều 6.4 Thỏa thuận Paris, tiêu chuẩn các-bon độc lập, ITMO và điều chỉnh tương ứng); khoản 2 Điều 32 bãi bỏ các khoản 2, 4, 5 và 6 Điều 20a của NĐ 06/2022/NĐ-CP (đã được sửa đổi, bổ sung bởi NĐ 119/2025/NĐ-CP). Hiện còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-07",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Nghị định này quy định về trao đổi kết quả giảm nhẹ phát thải khí nhà kính, tín chỉ các-bon với đối tác quốc tế nhằm thực hiện Thỏa thuận Paris thuộc Công ước khung của Liên hợp quốc về biến đổi khí hậu, hỗ trợ thực hiện mục tiêu giảm nhẹ phát thải khí nhà kính quốc gia và các mục tiêu giảm nhẹ phát thải khí nhà kính khác.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng Nghị định này áp dụng đối với cơ quan, tổ chức thực hiện trao đổi quốc tế kết quả giảm nhẹ phát thải khí nhà kính, tín chỉ các-bon.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 32,
+            "noi_dung": "Điều 32. Hiệu lực thi hành 1. Nghị định này có hiệu lực thi hành từ ngày 19 tháng 5 năm 2026. 2. Bãi bỏ các khoản 2, 4, 5 và 6 Điều 20a của Nghị định số 06/2022/NĐ-CP ngày 07 tháng 01 năm 2022 của Chính phủ quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn được sửa đổi, bổ sung bởi Nghị định số 119/2025/NĐ-CP ngày 09 tháng 6 năm 2025.",
+            "trang_pdf": 27
+          }
+        ]
+      },
+      "ghi_chu": "Tách khung pháp lý trao đổi quốc tế kết quả giảm nhẹ phát thải KNK và tín chỉ các-bon (Điều 6.2, 6.4 Thỏa thuận Paris, ITMO) ra khỏi Điều 20a NĐ 06/2022/NĐ-CP. Không áp dụng trực tiếp cho hạn ngạch chất ODS/HFC của Hải quan nhưng kết nối vào chuỗi thị trường các-bon quốc gia.",
+      "slug": "112-2026-nd-cp",
+      "van": "663459c864dd85031439467f72b2d0896de129bff21497782f5173c5b7b73a94",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:1121-qd-bnn-khcn-2008",
       "so_hieu": "1121/QĐ-BNN-KHCN",
       "loai": "QUYET_DINH",
@@ -23986,6 +24230,132 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:119-2025-nd-cp",
+      "so_hieu": "119/2025/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 06/2022/NĐ-CP ngày 07 tháng 01 năm 2022 của Chính phủ quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2025-06-09",
+      "hieu_luc_tu": "2025-08-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "quan-ly-ngoai-thuong/giay-phep",
+        "kiem-tra-chuyen-nganh/bnnmt"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "72/2020/QH14"
+        ],
+        "sua_doi": [
+          {
+            "so_hieu": "06/2022/NĐ-CP",
+            "pham_vi": "Điều 2, 3, 7, 8 (khoản 3), 9, 10, 11, 12, 13, 14, 15, tiêu đề Mục 2 Chương II, 16, 17, 18, 19, 20, bổ sung 20a, 21, 22, 24, 25, 26, 27, 28, 29, 33 và Phụ lục I, II, V, VI",
+            "tu_ngay": "2025-08-01",
+            "can_cu": "Điều 1 NĐ 119/2025/NĐ-CP"
+          }
+        ],
+        "bai_bo": [
+          {
+            "so_hieu": "06/2022/NĐ-CP",
+            "pham_vi": "khoản 4 Điều 8; Mẫu số 02, Mẫu số 04 Phụ lục II; Mẫu số 03 Phụ lục III; Mẫu số 03, Mẫu số 04 Phụ lục V",
+            "tu_ngay": "2025-08-01",
+            "can_cu": "điểm c khoản 4 và khoản 28 Điều 1 NĐ 119/2025/NĐ-CP"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=213875",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/6/45046/56700-1-2025769-770119-2025-nd-cp.pdf",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/6/45046/56703-1-2025771-772119-2025-nd-cp.pdf",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://phapluat.gov.vn/legal-documents/178361",
+          "truy_cap": "2026-12-07"
+        }
+      ],
+      "toan_van": [
+        "raw/download/congbaocdn.chinhphu.vn/119-2025-nd-cp.pdf",
+        "raw/download/congbaocdn.chinhphu.vn/56703-1-2025771-772119-2025-nd-cp.pdf"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu vanban.chinhphu.vn (docid=213875), phapluat.gov.vn (legal-documents/178361) và toàn văn 2 phần PDF Công báo số 769+770 và 771+772 ngày 23-06-2025 (SHA-256 phần 1 0eaaa96485a78e6f063890cd540414c3adebe5f8a88b3dbd055667070872f3fa, Phó Thủ tướng Trần Hồng Hà ký ngày 09-06-2025; phần 2 770dbd27678443bc24896eb8dec22e9bda5c66ccad3a1f1b48eb2bc0577251b1): có hiệu lực từ ngày 01-08-2025 (Điều 2). Điều 1 gồm 28 khoản sửa đổi, bổ sung toàn diện NĐ 06/2022/NĐ-CP về kiểm kê và phân bổ hạn ngạch KNK, sàn giao dịch các-bon, cơ chế trao đổi/bù trừ tín chỉ các-bon trong nước & quốc tế (bổ sung Điều 20a), bảo vệ tầng ô-dôn (loại trừ hoàn toàn HCFC từ 01-01-2040, Methyl bromide chỉ NK để khử trùng và kiểm dịch hàng hóa, bổ sung Danh mục số 01 Phụ lục VI cấm SX/NK kèm miễn trừ hải quan và Biểu số 01 lộ trình GWP thiết bị), chuyển đầu mối quản lý sang Bộ NN&MT phối hợp Bộ Công Thương và Bộ Tài chính. Còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-07",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "khoan": 1,
+            "noi_dung": "1. Sửa đổi Điều 2 như sau: “Nghị định này áp dụng đối với tổ chức, cá nhân có liên quan đến hoạt động phát thải khí nhà kính, giảm nhẹ phát thải và hấp thụ khí nhà kính; tổ chức và phát triển thị trường các-bon, thực hiện các cơ chế trao đổi, bù trừ tín chỉ các-bon trong nước, quốc tế; sản xuất, nhập khẩu, xuất khẩu, tiêu thụ và xử lý các chất làm suy giảm tầng ô-dôn, chất gây hiệu ứng nhà kính được kiểm soát theo Nghị định thư Montreal về các chất làm suy giảm tầng ô-dôn.”",
+            "trang_pdf": 1,
+            "sha256_pdf": "0eaaa96485a78e6f063890cd540414c3adebe5f8a88b3dbd055667070872f3fa"
+          },
+          {
+            "dieu": 1,
+            "khoan": 4,
+            "noi_dung": "b) Bổ sung điểm d khoản 3 như sau: “d) Chủ trì xây dựng phương pháp tạo tín chỉ các-bon từ hoạt động giảm phát thải khí nhà kính hoặc hấp thụ khí nhà kính khi thực hiện dự án quản lý rừng bền vững, bảo vệ và nâng cao tỷ lệ che phủ, sinh khối và chất lượng rừng phục vụ triển khai cơ chế trao đổi, bù trừ tín chỉ các-bon trong nước.” c) Bãi bỏ khoản 4.",
+            "trang_pdf": 3,
+            "sha256_pdf": "0eaaa96485a78e6f063890cd540414c3adebe5f8a88b3dbd055667070872f3fa"
+          },
+          {
+            "dieu": 1,
+            "khoan": 20,
+            "noi_dung": "b) Sửa đổi khoản 4 như sau: “4. Chất Methyl bromide chỉ được nhập khẩu cho mục đích khử trùng và kiểm dịch hàng hóa.”",
+            "trang_pdf": 27,
+            "sha256_pdf": "0eaaa96485a78e6f063890cd540414c3adebe5f8a88b3dbd055667070872f3fa"
+          },
+          {
+            "dieu": 1,
+            "khoan": 21,
+            "noi_dung": "b) Sửa đổi điểm d khoản 1 như sau: “d) Tổ chức sở hữu thiết bị có chứa các chất được kiểm soát: máy điều hòa không khí có năng suất lạnh danh định từ 26,5 kW (90.000 BTU/h) trở lên; thiết bị lạnh công nghiệp có công suất điện từ 40 kW trở lên;”",
+            "trang_pdf": 28,
+            "sha256_pdf": "0eaaa96485a78e6f063890cd540414c3adebe5f8a88b3dbd055667070872f3fa"
+          },
+          {
+            "dieu": 1,
+            "khoan": 23,
+            "noi_dung": "b) Sửa đổi khoản 5 như sau: “5. Thông báo phân bổ, điều chỉnh, bổ sung hạn ngạch nhập khẩu là cơ sở để cơ quan hải quan kiểm soát, giải quyết thủ tục hải quan đối với các chất được kiểm soát nhập khẩu.",
+            "trang_pdf": 29,
+            "sha256_pdf": "0eaaa96485a78e6f063890cd540414c3adebe5f8a88b3dbd055667070872f3fa"
+          },
+          {
+            "dieu": 1,
+            "khoan": 26,
+            "noi_dung": "“1. Bộ Nông nghiệp và Môi trường là cơ quan đầu mối quốc gia thực hiện Công ước Vienna và Nghị định thư Montreal, chịu trách nhiệm trước Chính phủ thực hiện quản lý nhà nước về các chất được kiểm soát.",
+            "trang_pdf": 31,
+            "sha256_pdf": "0eaaa96485a78e6f063890cd540414c3adebe5f8a88b3dbd055667070872f3fa"
+          },
+          {
+            "dieu": 1,
+            "khoan": 28,
+            "noi_dung": "28. Sửa đổi các phụ lục kèm theo Nghị định số 06/2022/NĐ-CP như sau: a) Thay thế Phụ lục I; b) Sửa đổi các Mẫu số 03, Mẫu số 05 và bãi bỏ các Mẫu số 02, Mẫu số 04 Phụ lục II; c) Bãi bỏ Mẫu số 03 Phụ lục III; d) Thay thế các Mẫu số 01, Mẫu số 02, Mẫu số 05; bãi bỏ các Mẫu số 03, Mẫu số 04; bổ sung Mẫu số 03A, Mẫu số 03B, Mẫu số 03C, Mẫu số 03D, Mẫu số 03Đ, Mẫu số 03E, Mẫu số 04A, Mẫu số 04B, Mẫu số 04C, Mẫu số 04D, Mẫu số 04Đ, Mẫu số 04E, Mẫu số 04G, Mẫu số 06, Mẫu số 07A, Mẫu 07B, Mẫu số 07C, Mẫu số 08, Mẫu số 09, Mẫu số 10, Mẫu số 11, Mẫu số 12 và Danh mục số 01 Phụ lục V; đ) Sửa đổi các Mẫu số 01, Mẫu số 02, Mẫu số 03A, Mẫu số 03B, Mẫu số 04, Mẫu số 05A, Mẫu số 05B và bổ sung Danh mục số 01, Biểu số 01 Phụ lục VI.",
+            "trang_pdf": 32,
+            "sha256_pdf": "0eaaa96485a78e6f063890cd540414c3adebe5f8a88b3dbd055667070872f3fa"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Điều khoản thi hành Nghị định này có hiệu lực thi hành từ ngày 01 tháng 8 năm 2025.",
+            "trang_pdf": 33,
+            "sha256_pdf": "0eaaa96485a78e6f063890cd540414c3adebe5f8a88b3dbd055667070872f3fa"
+          }
+        ]
+      },
+      "ghi_chu": "Sửa đổi lớn nhất đối với 06/2022/NĐ-CP: bổ sung Danh mục số 01 Phụ lục VI (cấm SX/NK kèm mã HS 2903.xx, 3827.xx, 8415.10.20/30, 8415.20.10, 8424.10.90) và Biểu số 01 lộ trình GWP thiết bị lạnh/điều hòa/PCCC/xốp (2029–2045); cập nhật cơ chế kiểm soát hạn ngạch hải quan trên Cổng Một cửa quốc gia và cơ chế xử lý sự cố nộp bản chụp.",
+      "slug": "119-2025-nd-cp",
+      "van": "a7e7b043539fdc1d6ae0c796ce741cd82f1b264ba45d18b23ada87c54cb4f3b6",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:119-tb-chq-2025",
       "so_hieu": "119/TB-CHQ/2025",
       "so_hieu_khac": [
@@ -24517,19 +24887,27 @@
       "van": "b793698dec8f6c92358db40573ee673102a568a299ff973450e7c402e4a9c9eb",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
-        "duoc_huong_dan_boi": [
-          {
-            "tu": "248/GSQL-TH",
-            "quan_he": "huong_dan",
-            "so_hieu": "12/2015/TT-BTC"
-          }
-        ],
         "bi_sua_doi_boi": [
+          {
+            "tu": "22/2019/TT-BTC",
+            "quan_he": "sua_doi",
+            "so_hieu": "12/2015/TT-BTC",
+            "pham_vi": "Khoản 1, khoản 7, khoản 9 Điều 3; Điều 4; Điều 5; khoản 1 Điều 6; Điều 7; điểm c, d, đ khoản 1 và khoản 2, 3, 4 Điều 9; khoản 1 và bổ sung khoản 3 Điều 10; khoản 1 Điều 12; khoản 1, 3, 5, 9 Điều 13; bổ sung khoản 5, 6, 7 Điều 14; khoản 4, 9, 10 Điều 15; sửa đổi Mẫu số 01, 06 (thành 06, 06A), 07, 10; bổ sung Mẫu số 02, 06B, 07A, 07B, 07C, 11, 12; bãi bỏ Mẫu số 02, 03A, 03B cũ",
+            "tu_ngay": "2019-07-01",
+            "can_cu": "Điều 1 và Điều 3 khoản 2"
+          },
           {
             "tu": "25/2026/TT-BTC",
             "quan_he": "sua_doi",
             "so_hieu": "12/2015/TT-BTC",
             "tu_ngay": "2026-05-10"
+          }
+        ],
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "248/GSQL-TH",
+            "quan_he": "huong_dan",
+            "so_hieu": "12/2015/TT-BTC"
           }
         ],
         "bi_bai_bo_boi": [
@@ -38795,6 +39173,9 @@
       "quan_he": {
         "sua_doi": [
           {
+            "so_hieu": "72/2020/QH14"
+          },
+          {
             "so_hieu": "41/2013/QH13"
           },
           {
@@ -38889,7 +39270,7 @@
         "raw/ocr/146-2025-qh15.ocr.txt"
       ],
       "slug": "146-2025-qh15",
-      "van": "bbd2b99006f23cc723f92d70f54ab6f8359bfc5907dc73ae5adff97f89c9bc09",
+      "van": "55d97708e9a4ea630b5f4105af171e8a1f890e4d89f3c4241a65f47320026655",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "duoc_huong_dan_boi": [
@@ -70438,6 +70819,105 @@
       }
     },
     {
+      "id": "vb:22-2019-tt-btc",
+      "so_hieu": "22/2019/TT-BTC",
+      "loai": "THONG_TU",
+      "ten": "Sửa đổi, bổ sung một số điều của Thông tư số 12/2015/TT-BTC ngày 30 tháng 01 năm 2015 của Bộ trưởng Bộ Tài chính quy định chi tiết thủ tục cấp Chứng chỉ nghiệp vụ khai hải quan; cấp và thu hồi mã số nhân viên đại lý làm thủ tục hải quan; trình tự, thủ tục công nhận và hoạt động đại lý làm thủ tục hải quan",
+      "co_quan": "BTC",
+      "ngay_ban_hanh": "2019-04-16",
+      "hieu_luc_tu": "2019-07-01",
+      "het_hieu_luc_tu": "2026-07-01",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "hai-quan/thu-tuc"
+      ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "12/2015/TT-BTC",
+            "pham_vi": "Khoản 1, khoản 7, khoản 9 Điều 3; Điều 4; Điều 5; khoản 1 Điều 6; Điều 7; điểm c, d, đ khoản 1 và khoản 2, 3, 4 Điều 9; khoản 1 và bổ sung khoản 3 Điều 10; khoản 1 Điều 12; khoản 1, 3, 5, 9 Điều 13; bổ sung khoản 5, 6, 7 Điều 14; khoản 4, 9, 10 Điều 15; sửa đổi Mẫu số 01, 06 (thành 06, 06A), 07, 10; bổ sung Mẫu số 02, 06B, 07A, 07B, 07C, 11, 12; bãi bỏ Mẫu số 02, 03A, 03B cũ",
+            "tu_ngay": "2019-07-01",
+            "can_cu": "Điều 1 và Điều 3 khoản 2"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2019-tt-btc-28988.htm",
+          "truy_cap": "2026-12-08"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2019/4/28988/26802-1-2019431-43222-2019-tt-btc.pdf",
+          "truy_cap": "2026-12-08"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=196918",
+          "truy_cap": "2026-12-08"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/22-2019-tt-btc.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF Công báo Số 431 + 432 ngày 12-05-2019 (raw/download/congbaocdn.chinhphu.vn/22-2019-tt-btc.pdf, 35 trang có lớp chữ, SHA-256 4209c19809fe21bf369ad5b61b39f2ac76e9464160fcb95709cd5b07ed88de61) và thẻ vanban.chinhphu.vn (docid=196918): Thứ trưởng Bộ Tài chính Vũ Thị Mai ký ngày 16-04-2019, hiệu lực thi hành từ ngày 01-07-2019 (khoản 1 Điều 3), sửa đổi, bổ sung một số điều của Thông tư 12/2015/TT-BTC và bãi bỏ Mẫu số 02, 03A, 03B cũ (khoản 2 Điều 3). Đã được Thông tư 25/2026/TT-BTC sửa đổi, thay thế một số biểu mẫu/cụm từ từ 10-05-2026 và bị bãi bỏ toàn bộ kể từ ngày 01-07-2026 theo khoản 2 Điều 15 Thông tư 83/2026/TT-BTC (docid=218769).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-08",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "khoan": 1,
+            "noi_dung": "1. Khoản 1, khoản 7 và khoản 9 Điều 3 được sửa đổi, bổ sung như sau: “Điều 3. Thi cấp Chứng chỉ nghiệp vụ khai hải quan 1. Hồ sơ dự thi a) Hồ sơ đăng ký dự thi lần đầu để cấp Chứng chỉ nghiệp vụ khai hải quan, người dự thi nộp một (01) bộ hồ sơ, bao gồm: a.1) Phiếu đăng ký dự thi theo Mẫu số 01 ban hành kèm theo Thông tư này;",
+            "trang_pdf": 1,
+            "sha256_pdf": "4209c19809fe21bf369ad5b61b39f2ac76e9464160fcb95709cd5b07ed88de61"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Điều khoản chuyển tiếp 1. Doanh nghiệp xuất khẩu, nhập khẩu hàng hóa đang thực hiện khai và làm thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu qua đại lý làm thủ tục hải quan được tiếp tục thực hiện và thông báo bổ sung danh sách đại lý làm thủ tục hải quan được thay mặt chủ hàng khai và làm thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu thông qua hệ thống xử lý dữ liệu điện tử hải quan theo quy định tại khoản 6 Điều 14 Thông tư này trước ngày 31/12/2019.",
+            "trang_pdf": 15,
+            "sha256_pdf": "4209c19809fe21bf369ad5b61b39f2ac76e9464160fcb95709cd5b07ed88de61"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Hiệu lực thi hành 1. Thông tư này có hiệu lực kể từ ngày 01/7/2019. 2. Bãi bỏ Mẫu số 02, Mẫu số 03A và Mẫu số 03B ban hành kèm theo Thông tư số 12/2015/TT-BTC ngày 30 tháng 01 năm 2015 của Bộ trưởng Bộ Tài chính quy định chi tiết thủ tục cấp Chứng chỉ nghiệp vụ khai hải quan; cấp và thu hồi mã số nhân viên đại lý làm thủ tục hải quan; trình tự, thủ tục công nhận và hoạt động đại lý làm thủ tục hải quan.",
+            "trang_pdf": 15,
+            "sha256_pdf": "4209c19809fe21bf369ad5b61b39f2ac76e9464160fcb95709cd5b07ed88de61"
+          }
+        ]
+      },
+      "ghi_chu": "Nạp toàn văn nguồn A đóng Issue #990. Sửa đổi, bổ sung nhiều điều khoản và biểu mẫu của Thông tư 12/2015/TT-BTC (đại lý làm thủ tục hải quan, thi cấp chứng chỉ nghiệp vụ khai hải quan, cấp/gia hạn/cấp lại/thu hồi mã số nhân viên đại lý). Hết hiệu lực toàn bộ từ 01-07-2026 theo khoản 2 Điều 15 Thông tư 83/2026/TT-BTC.",
+      "tu_khoa": [
+        "hai-quan",
+        "dai-ly-hai-quan",
+        "chung-chi-khai-hai-quan",
+        "thu-tuc-hai-quan"
+      ],
+      "slug": "22-2019-tt-btc",
+      "van": "06c5d33a024bebded95492d129311701cc455024679aa39114db8be46379dab5",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "25/2026/TT-BTC",
+            "quan_he": "sua_doi",
+            "so_hieu": "22/2019/TT-BTC",
+            "pham_vi": "Thay thế Mẫu số 06A, 06B, 07C; bãi bỏ Mẫu số 07A, 07B; thay thế một số cụm từ tại khoản 1, 5, 7, 8, 9, 11 Điều 1 và khoản 3 Điều 3",
+            "tu_ngay": "2026-05-10",
+            "can_cu": "Điều 7 khoản 6–7, Điều 8 khoản 1–3, 5 TT 25/2026/TT-BTC"
+          }
+        ],
+        "bi_bai_bo_boi": [
+          {
+            "tu": "83/2026/TT-BTC",
+            "quan_he": "bai_bo",
+            "so_hieu": "22/2019/TT-BTC",
+            "pham_vi": "toàn bộ",
+            "tu_ngay": "2026-07-01",
+            "can_cu": "Điều 15 khoản 2 TT 83/2026/TT-BTC"
+          }
+        ]
+      }
+    },
+    {
       "id": "vb:22-2022-nd-cp",
       "so_hieu": "22/2022/NĐ-CP",
       "loai": "NGHI_DINH",
@@ -72815,6 +73295,75 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:23-2013-tt-bkhcn",
+      "so_hieu": "23/2013/TT-BKHCN",
+      "loai": "THONG_TU",
+      "ten": "Quy định về đo lường đối với phương tiện đo nhóm 2",
+      "co_quan": "BKHCN",
+      "ngay_ban_hanh": "2013-09-26",
+      "hieu_luc_tu": "2013-11-15",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bkhcn",
+        "kiem-tra-chuyen-nganh/khung-chat-luong"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-23-2013-tt-bkhcn-8211.htm",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-23-2026-vbhn-tt-bkhcn-470683.htm",
+          "truy_cap": "2026-12-07"
+        }
+      ],
+      "toan_van": "raw/download/g7.cdnchinhphu.vn/23-2013-tt-bkhcn.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF Công báo Số 719 + 720 ngày 03-11-2013 (26 trang, SHA-256 2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8) và Văn bản hợp nhất số 23/2026/VBHN-TT-BKHCN ngày 30-09-2026 (Công báo Số 547-VBHN ngày 07-10-2026): Bộ trưởng Bộ KH&CN (Thứ trưởng Trần Việt Thanh ký) ban hành ngày 26-09-2013, hiệu lực từ 15-11-2013 (Điều 30 khoản 1), bãi bỏ các quyết định đo lường năm 2002-2011 tại Điều 30 khoản 2. Đã được sửa đổi, bổ sung, đính chính và bãi bỏ một phần qua 8 văn bản (07/2019/TT-BKHCN, 3138/QĐ-BKHCN, 03/2024/TT-BKHCN, 07/2024/TT-BKHCN, 58/2025/TT-BKHCN bãi bỏ Mẫu 2.CKPM, 04/2026/TT-BKHCN sửa khoản 1 Điều 4 từ 15-04-2026, 22/2026/TT-BKHCN bãi bỏ Điều 15 và Mẫu 5.ĐNGHPDM từ 20-05-2026, 45/2026/TT-BKHCN bãi bỏ Điều 16 từ 01-09-2026). Tình trạng: hết hiệu lực một phần.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-07",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh 1. Thông tư này quy định về đo lường đối với phương tiện đo nhóm 2 (sau đây gọi tắt là phương tiện đo) bao gồm: Danh mục phương tiện đo, biện pháp kiểm soát về đo lường và chu kỳ kiểm định phương tiện đo; phê duyệt mẫu; kiểm định phương tiện đo.",
+            "trang_pdf": 1,
+            "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8"
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Yêu cầu đối với việc phê duyệt mẫu 1. Việc phê duyệt mẫu bao gồm: đăng ký phê duyệt mẫu; thử nghiệm, đánh giá mẫu; quyết định phê duyệt mẫu. 2. Thử nghiệm mẫu phải do tổ chức thử nghiệm thuộc Danh mục các tổ chức thử nghiệm được Tổng cục chỉ định thực hiện.",
+            "trang_pdf": 6,
+            "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8"
+          },
+          {
+            "dieu": 23,
+            "noi_dung": "Điều 23. Trách nhiệm của cơ sở sản xuất, nhập khẩu phương tiện đo 1. Thực hiện quy định về phê duyệt mẫu phương tiện đo tại Chương II và Chương III của Thông tư này khi sản xuất, nhập khẩu phương tiện đo. 2. Sản xuất, nhập khẩu phương tiện đo theo mẫu đã được phê duyệt.",
+            "trang_pdf": 15,
+            "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8"
+          },
+          {
+            "dieu": 30,
+            "noi_dung": "Điều 30. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành từ ngày 15 tháng 11 năm 2013.",
+            "trang_pdf": 18,
+            "sha256_pdf": "2a434fbe34aed622268e35c4f076e87ca4387c9327ea48ea947ab76510601cb8"
+          }
+        ]
+      },
+      "ghi_chu": "Nạp theo nhu cầu tra cứu (#980). Quy định Danh mục phương tiện đo nhóm 2, biện pháp phê duyệt mẫu (bắt buộc khi nhập khẩu nguyên chiếc đối với loại có dấu x ở cột Phê duyệt mẫu tại Điều 4) và chế độ kiểm định ban đầu/định kỳ/sau sửa chữa. Danh mục tại khoản 1 Điều 4 đã được sửa đổi nhiều lần đến 04/2026/TT-BKHCN và hợp nhất tại 23/2026/VBHN-TT-BKHCN; Điều 15, Điều 16 đã bị bãi bỏ từ 2026.",
+      "tu_khoa": [
+        "phuong-tien-do-nhom-2",
+        "phe-duyet-mau",
+        "kiem-dinh-do-luong",
+        "bkhcn"
+      ],
+      "slug": "23-2013-tt-bkhcn",
+      "van": "d6d5907131fb935329d71014f0f08b70fa3a0688e7e86833ee013d5373a5820d",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:23-2016-tt-bct",
@@ -80157,6 +80706,12 @@
           {
             "so_hieu": "12/2015/TT-BTC",
             "tu_ngay": "2026-05-10"
+          },
+          {
+            "so_hieu": "22/2019/TT-BTC",
+            "pham_vi": "Thay thế Mẫu số 06A, 06B, 07C; bãi bỏ Mẫu số 07A, 07B; thay thế một số cụm từ tại khoản 1, 5, 7, 8, 9, 11 Điều 1 và khoản 3 Điều 3",
+            "tu_ngay": "2026-05-10",
+            "can_cu": "Điều 7 khoản 6–7, Điều 8 khoản 1–3, 5 TT 25/2026/TT-BTC"
           }
         ]
       },
@@ -80187,7 +80742,7 @@
         "raw/ocr/25-2026-tt-btc.ocr.txt"
       ],
       "slug": "25-2026-tt-btc",
-      "van": "a2b6cf92362f037a66f1ade03f4866fe8f95af02b0a35bdad33863a25592166f",
+      "van": "4eacaf94f3d6ac8a6674898ee2f70522b6cf216abc02c8814eb19e342977e33f",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "bi_bai_bo_boi": [
@@ -84803,6 +85358,15 @@
       "nhanh": [
         "kiem-tra-chuyen-nganh/bkhcn"
       ],
+      "quan_he": {
+        "thay_the": [
+          {
+            "so_hieu": "3810/QĐ-BKHCN",
+            "tu_ngay": "2022-12-30",
+            "can_cu": "Điều 3 khoản 2 điểm a Quyết định 2711/QĐ-BKHCN"
+          }
+        ]
+      },
       "nguon": [
         {
           "url": "https://vanban.chinhphu.vn/?classid=2&docid=207275&pageid=27160",
@@ -84853,7 +85417,7 @@
         "raw/ocr/2711-qd-bkhcn.ocr.txt"
       ],
       "slug": "2711-qd-bkhcn",
-      "van": "15b2e013274b4ef61282114999dbdb7ed6fbe5dc24336566b9911bf2611f5eb3",
+      "van": "fdd6c1916efac9dc934bb2f19db6af97f69d9bab2bedb32055070ad9ed0093f9",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "bi_sua_doi_boi": [
@@ -86369,6 +86933,69 @@
       "slug": "2795-tb-tchq-2018",
       "van": "7c117474879cd70f2807c35054a71ade853f66f248856a7c9ca4e36bc79ebe84",
       "bac_nguon_cao_nhat": "C",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:28-2013-tt-bkhcn",
+      "so_hieu": "28/2013/TT-BKHCN",
+      "loai": "THONG_TU",
+      "ten": "Quy định kiểm tra nhà nước về đo lường",
+      "co_quan": "BKHCN",
+      "ngay_ban_hanh": "2013-12-17",
+      "hieu_luc_tu": "2014-06-01",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bkhcn",
+        "kiem-tra-chuyen-nganh/khung-chat-luong"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2013-tt-bkhcn-8215.htm",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-09-vbhn-bkhcn-38091.htm",
+          "truy_cap": "2026-12-07"
+        }
+      ],
+      "toan_van": "raw/download/g7.cdnchinhphu.vn/28-2013-tt-bkhcn.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF Công báo Số 417 + 418 ngày 06-04-2014 (39 trang, SHA-256 b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359), Thông tư 10/2022/TT-BKHCN (Công báo Số 689 + 690 ngày 20-08-2022) và Văn bản hợp nhất 09/VBHN-BKHCN (Công báo Số 803 + 804 ngày 01-11-2022): Bộ KH&CN ban hành ngày 17-12-2013 (Thứ trưởng Trần Việt Thanh ký), hiệu lực từ ngày 01-06-2014 (Điều 41 khoản 1). Thông tư 10/2022/TT-BKHCN (hiệu lực từ 12-09-2022) đã bãi bỏ toàn bộ Chương II (kiểm tra nhà nước khi nhập khẩu đối với phương tiện đo và lượng hàng đóng gói sẵn), khoản 1 Điều 39 và các Mẫu 1.ĐKKT, Mẫu 2.PTNHSĐK, Mẫu 3.TBKQKT. Tình trạng: hết hiệu lực một phần.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-07",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh 1. Thông tư này quy định kiểm tra nhà nước về đo lường bao gồm: a) Kiểm tra đối với phương tiện đo, phép đo, lượng của hàng đóng gói sẵn khi nhập khẩu, trong sản xuất, trên thị trường hoặc trong sử dụng; b) Kiểm tra hoạt động kiểm định, hiệu chuẩn, thử nghiệm phương tiện đo, chuẩn đo lường.",
+            "trang_pdf": 1,
+            "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359"
+          },
+          {
+            "dieu": 40,
+            "noi_dung": "Điều 40. Trách nhiệm của tổ chức, cá nhân được kiểm tra 1. Thực hiện yêu cầu của đoàn kiểm tra trong quá trình kiểm tra; chấp hành kết luận kiểm tra của cơ quan, người có thẩm quyền.",
+            "trang_pdf": 24,
+            "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359"
+          },
+          {
+            "dieu": 41,
+            "noi_dung": "Điều 41. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 6 năm 2014. 2. Bãi bỏ hiệu lực thi hành của Quyết định số 31/2002/QĐ-BKHCNMT ngày 17 tháng 5 năm 2002 của Bộ trưởng Bộ Khoa học, Công nghệ và Môi trường (nay là Bộ Khoa học và Công nghệ) về việc ban hành “Quy định về đo lường đối với các phép đo trong thương mại bán lẻ”.",
+            "trang_pdf": 24,
+            "sha256_pdf": "b09cae2f5f90192865b5bf94d98ec0506b26901dabdcae3b609dd9b9be44b359"
+          }
+        ]
+      },
+      "ghi_chu": "Nạp theo nhu cầu tra cứu (#981). Lưu ý trọng yếu cho XNK: toàn bộ Chương II (kiểm tra nhà nước về đo lường khi nhập khẩu đối với phương tiện đo và lượng hàng đóng gói sẵn) và khoản 1 Điều 39 (trách nhiệm cơ quan Hải quan tại cửa khẩu hướng dẫn đăng ký kiểm tra) đã bị bãi bỏ từ 12/09/2022 theo Thông tư 10/2022/TT-BKHCN (hợp nhất tại 09/VBHN-BKHCN); chỉ còn kiểm tra trong sản xuất, lưu thông trên thị trường và sử dụng (tăng cường kiểm tra tại cửa khẩu chỉ áp dụng theo thông báo xử lý vi phạm cụ thể tại khoản 3 Điều 21 sửa đổi).",
+      "tu_khoa": [
+        "kiem-tra-nha-nuoc-do-luong",
+        "hang-dong-goi-san",
+        "phuong-tien-do",
+        "bkhcn"
+      ],
+      "slug": "28-2013-tt-bkhcn",
+      "van": "79ccd0cd7e8831278797e4a36e45a0339a2818071488e09a2e66341570303c00",
+      "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
     {
@@ -114035,6 +114662,72 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:3810-qd-bkhcn-2019",
+      "so_hieu": "3810/QĐ-BKHCN",
+      "so_hieu_khac": [
+        "3810/QĐ-BKHCN/2019"
+      ],
+      "loai": "QUYET_DINH",
+      "ten": "Về việc công bố sản phẩm, hàng hóa nhóm 2 thuộc trách nhiệm quản lý của Bộ Khoa học và Công nghệ",
+      "co_quan": "BKHCN",
+      "ngay_ban_hanh": "2019-12-18",
+      "hieu_luc_tu": "2019-12-18",
+      "het_hieu_luc_tu": "2022-12-30",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bkhcn"
+      ],
+      "nguon": [
+        {
+          "url": "https://vntr.moit.gov.vn/vi/download/1632541374%20_%203810_QD-BKHCN.pdf",
+          "truy_cap": "2026-12-07"
+        }
+      ],
+      "toan_van": "raw/download/vntr.moit.gov.vn/3810-qd-bkhcn-2019.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF 35 trang từ Cổng thông tin thương mại Việt Nam - Bộ Công Thương (vntr.moit.gov.vn, SHA-256 31f2979fb04c814b73181bb3b67fdd9e9c2bc8bdeec1f4341a2c56652a8c6be8) và Điều 3 khoản 2 điểm a Quyết định 2711/QĐ-BKHCN ngày 30-12-2022: Quyết định 3810/QĐ-BKHCN ban hành ngày 18-12-2019 (Thứ trưởng Trần Văn Tùng ký), có hiệu lực từ ngày ký (18-12-2019), thay thế QĐ 3482/QĐ-BKHCN ngày 08-12-2017; sau đó được sửa đổi, bổ sung bởi QĐ 3115/QĐ-BKHCN ngày 13-11-2020 và đã hết hiệu lực, bị thay thế toàn bộ bởi Quyết định 2711/QĐ-BKHCN kể từ ngày 30-12-2022.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-07",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Công bố sản phẩn, hàng hóa nhóm 2 thuộc trách nhiệm quản lý của Bộ Khoa học và Công nghệ tại Phụ lục ban hành kèm theo Quyết định này, bao gồm mã HS, quy chuẩn kỹ thuật quốc gia (QCVN) tương ứng và văn bản quy phạm pháp luật quản lý.",
+            "trang_pdf": 1,
+            "sha256_pdf": "31f2979fb04c814b73181bb3b67fdd9e9c2bc8bdeec1f4341a2c56652a8c6be8"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Quyết định này có hiệu lực kể từ ngày ký ban hành. 1. Quyết định này thay thế Quyết định số 3482/QĐ-BKHCN ngày 08 tháng 12 năm 2017 của Bộ trưởng Bộ Khoa học và Công nghệ về việc công bố sản phẩm, hàng hóa nhóm 2 thuộc trách nhiệm quản lý của Bộ Khoa học và Công nghệ.",
+            "trang_pdf": 2,
+            "sha256_pdf": "31f2979fb04c814b73181bb3b67fdd9e9c2bc8bdeec1f4341a2c56652a8c6be8"
+          }
+        ]
+      },
+      "ghi_chu": "Nạp theo nhu cầu tra cứu (#982). Đã hết hiệu lực từ 30/12/2022 — bị thay thế toàn bộ bởi QĐ 2711/QĐ-BKHCN (hiện nay khung quản lý mới từ 01/07/2026 theo TT 36/2026/TT-BKHCN).",
+      "tu_khoa": [
+        "nhom-2",
+        "bkhcn",
+        "danh-muc-ktcl",
+        "het-hieu-luc"
+      ],
+      "slug": "3810-qd-bkhcn-2019",
+      "van": "b05ef7856153dcc9b839be7e9f5c769305e37e6dc5b247f29188027e6cebb316",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_thay_the_boi": [
+          {
+            "tu": "2711/QĐ-BKHCN",
+            "quan_he": "thay_the",
+            "so_hieu": "3810/QĐ-BKHCN",
+            "tu_ngay": "2022-12-30",
+            "can_cu": "Điều 3 khoản 2 điểm a Quyết định 2711/QĐ-BKHCN"
+          }
+        ]
+      }
+    },
+    {
       "id": "vb:3811-tb-tchq-2024",
       "so_hieu": "3811/TB-TCHQ/2024",
       "loai": "THONG_BAO",
@@ -116878,6 +117571,108 @@
       "toan_van": "chua_co",
       "slug": "3940-tb-tchq-2021",
       "van": "8362a974ca5f467e3c1290a5b9c7835438bc2833a2055191462703c6f0ebaa01",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:396-2026-nd-cp",
+      "so_hieu": "396/2026/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 06/2022/NĐ-CP ngày 07 tháng 01 năm 2022 của Chính phủ quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn, được sửa đổi, bổ sung bởi Nghị định số 119/2025/NĐ-CP, Nghị định số 83/2026/NĐ-CP và Nghị định số 112/2026/NĐ-CP",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2026-10-26",
+      "hieu_luc_tu": "2026-12-12",
+      "tinh_trang": "CHUA_CO_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bnnmt"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "72/2020/QH14"
+        ],
+        "sua_doi": [
+          {
+            "so_hieu": "06/2022/NĐ-CP",
+            "pham_vi": "khoản 2 Điều 18, các khoản 6, 7, 8, 9 và bổ sung khoản 10 Điều 20, thay thế Mẫu số 01, 04A, 04G, 05, 06, 07A Phụ lục V",
+            "tu_ngay": "2026-12-12",
+            "can_cu": "Điều 1, Điều 2 và khoản 2 Điều 3 NĐ 396/2026/NĐ-CP"
+          }
+        ],
+        "bai_bo": [
+          {
+            "so_hieu": "06/2022/NĐ-CP",
+            "pham_vi": "khoản 3 Điều 20a; Mẫu số 11, Mẫu số 12 Phụ lục V",
+            "tu_ngay": "2026-12-12",
+            "can_cu": "khoản 1 và điểm g, h khoản 2 Điều 3 NĐ 396/2026/NĐ-CP"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220100",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/396_2026_nd-cp_26102026_3-signed.signed.pdf",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/396_2026_nd-cp_26102026_5-signed.pdf",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://phapluat.gov.vn/legal-documents/ff82ab50-ef03-11f1-bb04-e97fb54a7a9e",
+          "truy_cap": "2026-12-07"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/396-2026-nd-cp.pdf",
+        "raw/download/datafiles.chinhphu.vn/396_2026_nd-cp_26102026_5-signed.pdf"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu vanban.chinhphu.vn (docid=220100), phapluat.gov.vn (legal-documents/ff82ab50-ef03-11f1-bb04-e97fb54a7a9e) và toàn văn 2 tệp PDF ký số có lớp chữ (7 trang phần chính SHA-256 64b635ab7b63994a677b5fa08643a06e74eed350b298bd084fe9208ce9c0cbec, Phó Thủ tướng Hồ Quốc Dũng ký ngày 26-10-2026; 13 trang Phụ lục SHA-256 37fbe0c406edfbd2a09a245fbf10734d68d5b17e95af323947d521109e034678): có hiệu lực thi hành từ ngày 12-12-2026 (Điều 4), nên tại thời điểm đối chiếu 07-12-2026 ở trạng thái CHUA_CO_HIEU_LUC. Phân cấp thẩm quyền cho Chủ tịch UBND cấp tỉnh tiếp nhận, giải quyết thủ tục đăng ký tài khoản Hệ thống đăng ký quốc gia và dự án/tín chỉ các-bon theo cơ chế trao đổi, bù trừ trong nước (sửa khoản 2 Điều 18, khoản 6–9 và bổ sung khoản 10 Điều 20, thay thế Mẫu 01/04A/04G/05/06/07A Phụ lục V, bãi bỏ khoản 3 Điều 20a và Mẫu 11/12 Phụ lục V).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-07",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Sửa đổi, bổ sung khoản 2 Điều 18 “2. Đăng ký tài khoản trên Hệ thống đăng ký quốc gia a) Đối với cơ sở được phân bổ hạn ngạch phát thải khí nhà kính, cơ quan, tổ chức tham gia chương trình, dự án được đăng ký theo các cơ chế tại điểm a và điểm b khoản 1 Điều 20a Nghị định này, cơ quan, tổ chức tham gia dự án các-bon rừng có diện tích rừng thuộc phạm vi hành chính trên địa bàn 02 đơn vị hành chính cấp tỉnh trở lên được Bộ Nông nghiệp và Môi trường cấp tài khoản trên Hệ thống đăng ký quốc gia và gửi thông tin cho cơ sở, cơ quan, tổ chức; b) Đối với cơ quan, tổ chức tham gia dự án được đăng ký theo cơ chế tại Điều 20 Nghị định này, được Chủ tịch Ủy ban nhân dân cấp tỉnh nơi tiếp nhận hồ sơ đăng ký dự án cấp tài khoản trên Hệ thống đăng ký quốc gia và gửi thông tin cho tổ chức sau khi phê duyệt đăng ký dự án; c) Đối với cơ quan, tổ chức tham gia chương trình, dự án đăng ký theo cơ chế tại điểm c khoản 1 Điều 20a Nghị định này, cơ quan, tổ chức gửi hồ sơ đăng ký tài khoản theo một trong các hình thức: trực tiếp hoặc qua dịch vụ bưu chính tới Trung tâm Phục vụ hành chính công cấp tỉnh trong trường hợp dự án đăng ký trên địa bàn 01 đơn vị hành chính cấp tỉnh hoặc tới Trung tâm Phục vụ 2 hành chính công cấp tỉnh của một trong các khu vực thực hiện dự án trong trường hợp dự án đăng ký trên địa bàn 02 đơn vị hành chính cấp tỉnh trở lên hoặc trực tuyến tại Cổng dịch vụ công quốc gia hoặc Ứng dụng định danh quốc gia. Hồ sơ đăng ký bao gồm: Đơn đề nghị đăng ký theo Mẫu số 01 Phụ lục V ban hành kèm theo Nghị định này; Tài liệu chương trình, dự án được đăng ký theo quy định của cơ chế; Phương thức liên lạc của chương trình, dự án được đăng ký theo quy định của cơ chế. Trong thời hạn 05 ngày làm việc kể từ ngày nhận được hồ sơ đăng ký, Chủ tịch Ủy ban nhân dân cấp tỉnh nơi tiếp nhận hồ sơ cấp tài khoản trên Hệ thống đăng ký quốc gia và gửi thông tin cho cơ quan, tổ chức; trường hợp từ chối cấp tài khoản phải nêu rõ lý do; d) Việc định danh và xác thực tổ chức, cá nhân khi truy cập, sử dụng Hệ thống đăng ký quốc gia được thực hiện theo quy định của pháp luật về định danh và xác thực điện tử.”",
+            "trang_pdf": 1,
+            "sha256_pdf": "64b635ab7b63994a677b5fa08643a06e74eed350b298bd084fe9208ce9c0cbec"
+          },
+          {
+            "dieu": 2,
+            "khoan": 1,
+            "noi_dung": "Điều 2. Sửa đổi, bổ sung một số khoản của Điều 20 1. Sửa đổi, bổ sung các khoản 6, 7, 8 và 9 như sau: “6. Đăng ký, điều chỉnh đăng ký dự án theo cơ chế trao đổi, bù trừ tín chỉ các-bon trong nước a) Cơ quan, tổ chức có đề nghị đăng ký dự án lựa chọn phương pháp tạo tín chỉ các-bon quy định tại khoản 4 Điều này và gửi hồ sơ đăng ký dự án theo một trong các hình thức: trực tiếp hoặc qua dịch vụ bưu chính tới Trung tâm Phục vụ hành chính công cấp tỉnh trong trường hợp dự án đăng ký trên địa bàn 01 đơn vị hành chính cấp tỉnh hoặc tới Trung tâm Phục vụ hành chính công cấp tỉnh của một trong các khu vực thực hiện dự án trong trường hợp dự án đăng ký trên địa bàn 02 đơn vị hành chính cấp tỉnh trở lên hoặc trực tuyến tại Cổng dịch vụ công quốc gia hoặc Ứng dụng định danh quốc gia.",
+            "trang_pdf": 2,
+            "sha256_pdf": "64b635ab7b63994a677b5fa08643a06e74eed350b298bd084fe9208ce9c0cbec"
+          },
+          {
+            "dieu": 2,
+            "khoan": 2,
+            "noi_dung": "2. Bổ sung khoản 10 vào sau khoản 9 như sau: “10. Trình tự thực hiện các thủ tục: đăng ký, điều chỉnh, hủy đăng ký dự án các-bon rừng; cấp tín chỉ các-bon rừng theo cơ chế, trao đổi bù trừ tín chỉ các bon trong nước áp dụng theo quy định tại Nghị định số 180/2026/NĐ-CP ngày 21 tháng 5 năm 2026 của Chính phủ quy định về dịch vụ hấp thụ và lưu giữ các-bon của rừng.”.",
+            "trang_pdf": 6,
+            "sha256_pdf": "64b635ab7b63994a677b5fa08643a06e74eed350b298bd084fe9208ce9c0cbec"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Bãi bỏ, thay thế một số khoản của Điều 20a, mẫu tại Phụ lục V 1. Bãi bỏ khoản 3 Điều 20a. 2. Bãi bỏ, thay thế một số mẫu tại Phụ lục V như sau: a) Thay thế Mẫu số 01; b) Thay thế Mẫu số 04A; c) Thay thế Mẫu số 04G; d) Thay thế Mẫu số 05; đ) Thay thế Mẫu số 06; e) Thay thế Mẫu số 07A; g) Bãi bỏ Mẫu số 11; h) Bãi bỏ Mẫu số 12.",
+            "trang_pdf": 6,
+            "sha256_pdf": "64b635ab7b63994a677b5fa08643a06e74eed350b298bd084fe9208ce9c0cbec"
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Điều khoản thi hành 1. Nghị định này có hiệu lực thi hành từ ngày 12 tháng 12 năm 2026.",
+            "trang_pdf": 6,
+            "sha256_pdf": "64b635ab7b63994a677b5fa08643a06e74eed350b298bd084fe9208ce9c0cbec"
+          }
+        ]
+      },
+      "ghi_chu": "Phân cấp thủ tục đăng ký, điều chỉnh, hủy dự án và cấp tín chỉ các-bon trong nước về Chủ tịch UBND cấp tỉnh; tách phần tín chỉ các-bon rừng dẫn chiếu sang NĐ 180/2026/NĐ-CP (chưa lập mục riêng trong sổ). Hiệu lực từ 12-12-2026 (sắp có hiệu lực sau 5 ngày kể từ 07-12-2026).",
+      "slug": "396-2026-nd-cp",
+      "van": "c6875500bfe93e82c14ad0cceb7a1e12462547e51addbed9b94f761692729123",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -129968,7 +130763,28 @@
       "slug": "47-2011-ttlt-bct-btnmt",
       "van": "05604aa5bc471c3e4427bea0b69f5832fc854ef0d6a1f6e71364cb48aac141a6",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "05/2020/TT-BCT",
+            "quan_he": "sua_doi",
+            "so_hieu": "47/2011/TTLT-BCT-BTNMT",
+            "pham_vi": "Thay thế Phụ lục I; bổ sung điểm c khoản 3 Điều 1, Điều 3a, Điều 4a, Điều 6a, khoản 3 Điều 8 và sửa đổi khoản 1 Điều 3 về hạn ngạch và thủ tục XNK các chất HCFC, HFC",
+            "tu_ngay": "2020-05-01",
+            "can_cu": "Điều 1 TT 05/2020/TT-BCT"
+          }
+        ],
+        "bi_bai_bo_boi": [
+          {
+            "tu": "05/2020/TT-BCT",
+            "quan_he": "bai_bo",
+            "so_hieu": "47/2011/TTLT-BCT-BTNMT",
+            "pham_vi": "khoản 2 Điều 3",
+            "tu_ngay": "2020-05-01",
+            "can_cu": "Điều 2 TT 05/2020/TT-BCT"
+          }
+        ]
+      }
     },
     {
       "id": "vb:47-2017-nd-cp",
@@ -131565,12 +132381,16 @@
     {
       "id": "vb:48-2024-qh15",
       "so_hieu": "48/2024/QH15",
+      "so_hieu_khac": [
+        "Luật 48/2024/QH15",
+        "Luật số 48/2024/QH15"
+      ],
       "loai": "LUAT",
       "ten": "Luật Thuế giá trị gia tăng",
       "co_quan": "QH",
       "ngay_ban_hanh": "2024-11-26",
       "hieu_luc_tu": "2025-07-01",
-      "tinh_trang": "CON_HIEU_LUC",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
       "nhanh": [
         "thue/thue-noi-dia-khau-nk",
         "thue/luat-thue"
@@ -131601,9 +132421,9 @@
       "toan_van": "raw/download/datafiles.chinhphu.vn/48-2024-qh15.pdf",
       "xac_minh": {
         "muc": "NGUON_A",
-        "pham_vi": "Đã đối chiếu toàn văn PDF Công báo số 1527+1528 ngày 29-12-2024 có lớp chữ trên datafiles.chinhphu.vn (luat48.pdf, 20 trang, SHA-256 8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569): Quốc hội khóa XV kỳ họp thứ 8 thông qua ngày 26-11-2024 (Chủ tịch Quốc hội Trần Thanh Mẫn ký); cấu trúc 4 Chương, 18 Điều. Điều 18 khoản 1 quy định hiệu lực từ ngày 01-07-2025 (riêng quy định mức doanh thu 200 triệu đồng tại khoản 25 Điều 5 và Điều 17 hiệu lực từ 01-01-2026 theo Điều 18 khoản 2); khoản 3 thay thế/hết hiệu lực Luật Thuế GTGT 13/2008/QH12 đã được sửa đổi bởi Luật 31/2013/QH13, 71/2014/QH13 và 106/2016/QH13 (riêng 31/2013/QH13 và 106/2016/QH13 chưa có mục riêng trong sổ). Đã được sửa đổi, bổ sung điểm a khoản 1 Điều 9 bởi Điều 4 Luật 90/2025/QH15 (từ 01-07-2025) và hướng dẫn chi tiết tại Nghị định 181/2025/NĐ-CP. Đang còn hiệu lực.",
+        "pham_vi": "Đã đối chiếu toàn văn PDF Công báo số 1527+1528 ngày 29-12-2024 có lớp chữ trên datafiles.chinhphu.vn (luat48.pdf, 20 trang, SHA-256 8be4caa345b42bce86386831da0bf4a9ed2bebbc54b471535c758431a5277569) và toàn văn Luật 149/2025/QH15 (Công báo số 42 ngày 22-01-2026): Quốc hội khóa XV kỳ họp thứ 8 thông qua ngày 26-11-2024 (Chủ tịch Quốc hội Trần Thanh Mẫn ký); cấu trúc 4 Chương, 18 Điều. Điều 18 khoản 1 quy định hiệu lực từ ngày 01-07-2025 (riêng khoản 25 Điều 5 và Điều 17 hiệu lực từ 01-01-2026); khoản 3 thay thế/hết hiệu lực Luật Thuế GTGT 13/2008/QH12 đã được sửa đổi bởi Luật 31/2013/QH13, 71/2014/QH13 và 106/2016/QH13 (riêng 31/2013/QH13 và 106/2016/QH13 chưa có mục riêng trong sổ). Đã được sửa đổi, bổ sung điểm a khoản 1 Điều 9 bởi Điều 4 Luật 90/2025/QH15 (từ 01-07-2025), và tiếp tục được sửa đổi, bổ sung (khoản 1 và 25 Điều 5, khoản 5 Điều 9) đồng thời bãi bỏ khoản 3 Điều 12 và điểm c khoản 9 Điều 15 bởi Luật 149/2025/QH15 ngày 11-12-2025 (hiệu lực 01-01-2026). Tình trạng: hết hiệu lực một phần.",
         "hieu_luc_da_doi_chieu": true,
-        "ngay": "2026-12-05",
+        "ngay": "2026-12-07",
         "boi": "antigravity@ozvietnam",
         "dieu_khoan": [
           {
@@ -131650,7 +132470,7 @@
           }
         ]
       },
-      "ghi_chu": "Luật Thuế GTGT 2024 (hiệu lực từ 01/07/2025), thay thế Luật 13/2008/QH12. Đưa phân bón, tàu khai thác thủy sản vùng biển, máy móc nông nghiệp chuyên dùng vào diện chịu thuế 5%; bắt buộc chứng từ thanh toán không dùng tiền mặt và bổ sung quy định thuế suất 0% cho hàng hóa XNK tại chỗ (sửa bởi Điều 4 Luật 90/2025/QH15). Chính sách giảm 2% VAT xuống 8% theo NQ 204/2025/QH15 & NĐ 174/2025/NĐ-CP chỉ áp dụng đến hết 31/12/2026.",
+      "ghi_chu": "Luật Thuế GTGT 2024 (hiệu lực từ 01/07/2025), thay thế Luật 13/2008/QH12. Đưa phân bón, tàu khai thác thủy sản vùng biển, máy móc nông nghiệp chuyên dùng vào diện chịu thuế 5%; bắt buộc chứng từ thanh toán không dùng tiền mặt; bổ sung quy định thuế suất 0% cho hàng hóa XNK tại chỗ (sửa bởi Điều 4 Luật 90/2025/QH15). Từ 01/01/2026, Luật 149/2025/QH15 sửa đổi khoản 1 và khoản 25 Điều 5 (ngưỡng 500 triệu đồng/năm), sửa khoản 5 Điều 9 (phế phẩm/phụ phẩm/phế liệu) và bãi bỏ khoản 3 Điều 12, điểm c khoản 9 Điều 15. Chính sách giảm 2% VAT xuống 8% theo NQ 204/2025/QH15 & NĐ 174/2025/NĐ-CP chỉ áp dụng đến hết 31/12/2026.",
       "tu_khoa": [
         "thue-gtgt",
         "vat-khau-nhap-khau",
@@ -131658,7 +132478,7 @@
         "thue-suat-0-5-10"
       ],
       "slug": "48-2024-qh15",
-      "van": "cb13e604e0396a8485cafb5747e3e8d0fc2f46acd99ef4dc5c8fd2d52d3701bd",
+      "van": "ec20d0580369cfdfac5e78cf22cbb47c7ad5619464ccadfdb0165bc5d829256d",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -139647,6 +140467,11 @@
             "tu": "72/2015/TT-BTC",
             "quan_he": "huong_dan",
             "so_hieu": "54/2014/QH13"
+          },
+          {
+            "tu": "72/2022/TT-BTC",
+            "quan_he": "huong_dan",
+            "so_hieu": "54/2014/QH13"
           }
         ],
         "duoc_hop_nhat_boi": [
@@ -142124,6 +142949,75 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:56-2025-tt-bkhcn",
+      "so_hieu": "56/2025/TT-BKHCN",
+      "loai": "THONG_TU",
+      "ten": "Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn và tương thích điện từ đối với sản phẩm chiếu sáng bằng công nghệ LED",
+      "co_quan": "BKHCN",
+      "ngay_ban_hanh": "2025-12-31",
+      "hieu_luc_tu": "2026-06-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bkhcn",
+        "kiem-tra-chuyen-nganh/khung-chat-luong"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-56-2025-tt-bkhcn-468722.htm",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/28/final-56signed-1769573887473960573588.pdf",
+          "truy_cap": "2026-12-07"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/56-2025-tt-bkhcn.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF Công báo Số 51 ngày 23-01-2026 (13 trang, SHA-256 8fd5c836a38fbbc781cba5e8d1492b13e0258a1c27e62d02453eba99319a2669): Bộ trưởng Bộ KH&CN Nguyễn Mạnh Hùng ký ban hành ngày 31-12-2025 kèm theo QCVN 19:2025/BKHCN; có hiệu lực từ ngày 01-06-2026 (Điều 2 khoản 1) và thay thế Thông tư 08/2019/TT-BKHCN ngày 25-09-2019 (Điều 2 khoản 2). Lộ trình áp dụng tại Điều 4: từ 01-06-2026 áp dụng cho toàn bộ sản phẩm LED Phụ lục A trừ mã HS 9405.11.99; từ 01-01-2027 áp dụng cho toàn bộ Phụ lục A (gồm cả 9405.11.99). Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-07",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Ban hành kèm theo Thông tư này quy chuẩn kỹ thuật quốc gia về an toàn và tương thích điện từ đối với sản phẩm chiếu sáng bằng công nghệ LED (QCVN 19:2025/BKHCN).",
+            "trang_pdf": 1,
+            "sha256_pdf": "8fd5c836a38fbbc781cba5e8d1492b13e0258a1c27e62d02453eba99319a2669"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 6 năm 2026. 2. Thông tư số 08/2019/TT-BKHCN ngày 25 tháng 9 năm 2019 của Bộ Trưởng Bộ Khoa học và Công nghệ ban hành Quy chuẩn kỹ thuật quốc gia về sản phẩm chiếu sáng bằng công nghệ LED hết hiệu lực thi hành kể từ ngày Thông tư này có hiệu lực.",
+            "trang_pdf": 2,
+            "sha256_pdf": "8fd5c836a38fbbc781cba5e8d1492b13e0258a1c27e62d02453eba99319a2669"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Điều khoản chuyển tiếp Các sản phẩm quy định tại Phụ lục A ban hành kèm theo QCVN 19:2019/BKHCN sản xuất, lắp ráp trong nước, nhập khẩu đã được chứng nhận hợp quy theo QCVN 19:2019/BKHCN trước lộ trình quy định tại Điều 4 thì tiếp tục được lưu thông trên thị trường.",
+            "trang_pdf": 2,
+            "sha256_pdf": "8fd5c836a38fbbc781cba5e8d1492b13e0258a1c27e62d02453eba99319a2669"
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Lộ trình áp dụng 1. Kể từ ngày 01 tháng 6 năm 2026, tất cả các sản phẩm chiếu sáng bằng công nghệ LED quy định tại Phụ lục A của QCVN 19:2025/BKHCN ngoại trừ sản phẩm chiếu sáng bằng công nghệ LED có mã HS là 9405.11.99 phải đáp ứng các quy định tại QCVN 19:2025/BKHCN trước khi lưu thông trên thị trường. 2. Kể từ ngày 01 tháng 01 năm 2027, tất cả các sản phẩm chiếu sáng bằng công nghệ LED quy định tại Phụ lục A của QCVN 19:2025/BKHCN phải đáp ứng các quy định tại QCVN 19:2025/BKHCN trước khi lưu thông trên thị trường.",
+            "trang_pdf": 2,
+            "sha256_pdf": "8fd5c836a38fbbc781cba5e8d1492b13e0258a1c27e62d02453eba99319a2669"
+          }
+        ]
+      },
+      "ghi_chu": "Nạp theo nhu cầu tra cứu (#983, tách riêng với bản ghi TIEU_CHUAN qcvn-19-2025-bkhcn.yaml). Thay thế TT 08/2019/TT-BKHCN từ 01/06/2026; mã HS 9405.11.99 (đèn LED thông dụng cố định lắp chìm) áp dụng bắt buộc theo QCVN mới từ 01/01/2027.",
+      "tu_khoa": [
+        "den-led",
+        "qcvn-19-2025",
+        "tuong-thich-dien-tu",
+        "cong-bo-hop-quy"
+      ],
+      "slug": "56-2025-tt-bkhcn",
+      "van": "200937715ca9529c37e37de892c9e747084bc9685cf22b1bf5051b19010bf1b0",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:56-2026-nd-cp",
@@ -145275,6 +146169,11 @@
           },
           {
             "tu": "1391/CHQ-NVTHQ",
+            "quan_he": "huong_dan",
+            "so_hieu": "59/2018/NĐ-CP"
+          },
+          {
+            "tu": "72/2022/TT-BTC",
             "quan_he": "huong_dan",
             "so_hieu": "59/2018/NĐ-CP"
           }
@@ -159003,6 +159902,201 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:72-2020-qh14",
+      "so_hieu": "72/2020/QH14",
+      "loai": "LUAT",
+      "ten": "Luật Bảo vệ môi trường",
+      "co_quan": "QH",
+      "ngay_ban_hanh": "2020-11-17",
+      "hieu_luc_tu": "2022-01-01",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bnnmt"
+      ],
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=202613",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2020/11/32703/33751-1-20201185-118672-2020-qh14.pdf",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2020/11/32703/33754-1-20201187-118872-2020-qh14.pdf",
+          "truy_cap": "2026-12-07"
+        }
+      ],
+      "toan_van": [
+        "raw/download/congbaocdn.chinhphu.vn/72-2020-qh14.pdf",
+        "raw/download/congbaocdn.chinhphu.vn/33754-1-20201187-118872-2020-qh14.pdf"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu thẻ vanban.chinhphu.vn (docid=202613) và toàn văn 2 phần PDF Công báo số 1185+1186 và 1187+1188 ngày 25-12-2020 (94 trang phần 1, SHA-256 2254ce1fa475bcce0c565f18e25d7ad18dd2fe15a170ef907935498eb4969a70; 70 trang phần 2, SHA-256 a026d3175634d20300e794da652092b3fb83b7d9b8775b8ddc41101f65ef6b46): Quốc hội thông qua ngày 17-11-2020; hiệu lực từ 01-01-2022 (khoản 3 Điều 29 hiệu lực từ 01-02-2021) và thay thế Luật BVMT 55/2014/QH13 (Điều 170). Quy định khung pháp lý về bảo vệ môi trường trong XNK hàng hóa, máy móc cũ, phế liệu (Điều 70, 71), giảm nhẹ phát thải khí nhà kính (Điều 91), bảo vệ tầng ô-dôn (Điều 92) và thị trường các-bon (Điều 139). Đã đối chiếu Nghị định 06/2022/NĐ-CP và các sửa đổi tiếp theo (119/2025/NĐ-CP, 83/2026/NĐ-CP, 112/2026/NĐ-CP, 396/2026/NĐ-CP); hiệu lực một phần (HET_HIEU_LUC_MOT_PHAN) do Luật 146/2025/QH15 (Điều 1, hiệu lực từ 01-01-2026) sửa đổi, bổ sung nhiều điều và bãi bỏ một số khoản, điểm tại khoản 36 Điều 1 (điểm b, c khoản 1 Điều 19; khoản 1 Điều 44; điểm a khoản 5 Điều 52; khoản 5, 7 Điều 85; khoản 4 Điều 102; khoản 4 Điều 107; điểm b khoản 1 Điều 109; điểm c khoản 2 Điều 131; khoản 2 Điều 168); các điều XNK, phế liệu, ô-dôn và KNK trọng yếu (Điều 70, 71, 91, 92, 139) vẫn còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-07",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Luật này quy định về hoạt động bảo vệ môi trường; quyền, nghĩa vụ và trách nhiệm của cơ quan, tổ chức, cộng đồng dân cư, hộ gia đình và cá nhân trong hoạt động bảo vệ môi trường.",
+            "trang_pdf": 1,
+            "sha256_pdf": "2254ce1fa475bcce0c565f18e25d7ad18dd2fe15a170ef907935498eb4969a70"
+          },
+          {
+            "dieu": 70,
+            "noi_dung": "Điều 70. Bảo vệ môi trường trong nhập khẩu, tạm nhập, tái xuất, quá cảnh hàng hóa 1. Tổ chức, cá nhân không nhập khẩu máy móc, thiết bị, phương tiện, nguyên liệu, phế liệu, hàng hóa sau đây: a) Máy móc, thiết bị, phương tiện đã qua sử dụng để phá dỡ, trừ trường hợp quy định tại khoản 2 Điều này; b) Máy móc, thiết bị, phương tiện, hàng hóa, nguyên liệu, phế liệu bị nhiễm bẩn phóng xạ, vi trùng gây bệnh, chất độc khác chưa được tẩy rửa hoặc không có khả năng làm sạch.",
+            "trang_pdf": 73,
+            "sha256_pdf": "2254ce1fa475bcce0c565f18e25d7ad18dd2fe15a170ef907935498eb4969a70"
+          },
+          {
+            "dieu": 71,
+            "noi_dung": "Điều 71. Bảo vệ môi trường trong nhập khẩu phế liệu từ nước ngoài 1. Phế liệu nhập khẩu từ nước ngoài vào Việt Nam phải đáp ứng quy chuẩn kỹ thuật môi trường và thuộc Danh mục phế liệu được phép nhập khẩu từ nước ngoài làm nguyên liệu sản xuất do Thủ tướng Chính phủ ban hành.",
+            "trang_pdf": 73,
+            "sha256_pdf": "2254ce1fa475bcce0c565f18e25d7ad18dd2fe15a170ef907935498eb4969a70"
+          },
+          {
+            "dieu": 91,
+            "khoan": 1,
+            "noi_dung": "Điều 91. Giảm nhẹ phát thải khí nhà kính 1. Các khí nhà kính chính là carbon dioxide (CO2), methane (CH4) và nitrous oxide (N2O). Các khí có hàm lượng thấp nhưng có tiềm năng cao gây hiệu ứng nhà kính là hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), sulphur hexafluoride (SF6) và nitrogen trifluoride (NF3).",
+            "trang_pdf": 2,
+            "sha256_pdf": "a026d3175634d20300e794da652092b3fb83b7d9b8775b8ddc41101f65ef6b46"
+          },
+          {
+            "dieu": 92,
+            "khoan": 1,
+            "noi_dung": "Điều 92. Bảo vệ tầng ô-dôn 1. Bảo vệ tầng ô-dôn là hoạt động ứng phó với biến đổi khí hậu nhằm ngăn ngừa sự suy giảm tầng ô-dôn, hạn chế tác động có hại của bức xạ cực tím từ Mặt Trời. 2. Nội dung bảo vệ tầng ô-dôn bao gồm: a) Quản lý hoạt động sản xuất, xuất khẩu, nhập khẩu, tiêu thụ và loại trừ các chất làm suy giảm tầng ô-dôn, chất gây hiệu ứng nhà kính được kiểm soát trong khuôn khổ điều ước quốc tế về bảo vệ tầng ô-dôn mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên;",
+            "trang_pdf": 4,
+            "sha256_pdf": "a026d3175634d20300e794da652092b3fb83b7d9b8775b8ddc41101f65ef6b46"
+          },
+          {
+            "dieu": 139,
+            "khoan": 1,
+            "noi_dung": "Điều 139. Tổ chức và phát triển thị trường các-bon 1. Thị trường các-bon trong nước gồm các hoạt động trao đổi hạn ngạch phát thải khí nhà kính và tín chỉ các-bon thu được từ cơ chế trao đổi, bù trừ tín chỉ các-bon trong nước và quốc tế phù hợp với quy định của pháp luật và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.",
+            "trang_pdf": 44,
+            "sha256_pdf": "a026d3175634d20300e794da652092b3fb83b7d9b8775b8ddc41101f65ef6b46"
+          },
+          {
+            "dieu": 170,
+            "noi_dung": "Điều 170. Hiệu lực thi hành 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2022, trừ trường hợp quy định tại khoản 2 Điều này. 2. Khoản 3 Điều 29 của Luật này có hiệu lực thi hành từ ngày 01 tháng 02 năm 2021. 3. Luật Bảo vệ môi trường số 55/2014/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 35/2018/QH14, Luật số 39/2019/QH14 và Luật số 61/2020/QH14 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành.",
+            "trang_pdf": 69,
+            "sha256_pdf": "a026d3175634d20300e794da652092b3fb83b7d9b8775b8ddc41101f65ef6b46"
+          }
+        ]
+      },
+      "ghi_chu": "Luật gốc của chuỗi bảo vệ tầng ô-dôn, giảm nhẹ phát thải khí nhà kính, chất HFC và thị trường các-bon (Điều 91, 92, 139), đồng thời quy định điều kiện BVMT khi nhập khẩu phế liệu, tàu biển phá dỡ, hàng hóa đã qua sử dụng (Điều 70, 71). Luật 55/2014/QH13 và một số luật sửa đổi liên quan trong Điều 169–170 chưa lập mục riêng trong sổ nên không khai báo trong quan_he.",
+      "slug": "72-2020-qh14",
+      "van": "37d7415f5e23c13d502d2cc1d5a106c2c44d90fbbfcb637ea310bda6d0fbe21b",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "06/2022/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "72/2020/QH14"
+          },
+          {
+            "tu": "112/2026/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "72/2020/QH14"
+          },
+          {
+            "tu": "119/2025/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "72/2020/QH14"
+          },
+          {
+            "tu": "396/2026/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "72/2020/QH14"
+          },
+          {
+            "tu": "83/2026/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "72/2020/QH14"
+          }
+        ],
+        "bi_sua_doi_boi": [
+          {
+            "tu": "146/2025/QH15",
+            "quan_he": "sua_doi",
+            "so_hieu": "72/2020/QH14"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vb:72-2022-tt-btc",
+      "so_hieu": "72/2022/TT-BTC",
+      "loai": "THONG_TU",
+      "ten": "Ngưng hiệu lực của Thông tư số 31/2022/TT-BTC ngày 08 tháng 6 năm 2022 của Bộ trưởng Bộ Tài chính ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam",
+      "co_quan": "BTC",
+      "ngay_ban_hanh": "2022-11-30",
+      "hieu_luc_tu": "2022-12-01",
+      "het_hieu_luc_tu": "2022-12-30",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "phan-loai-hs/danh-muc"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "54/2014/QH13",
+          "08/2015/NĐ-CP",
+          "59/2018/NĐ-CP"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-72-2022-tt-btc-38279.htm",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2022/11/38279/42504-1-2022901-90272-2022-tt-btc.pdf",
+          "truy_cap": "2026-12-07"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/72-2022-tt-btc.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF Công báo Số 901 + 902 ngày 12-12-2022 (2 trang, SHA-256 b78f1c400f699624f1cab150638b7567376cffcb606350032e2bedab3e569619): Thứ trưởng Bộ Tài chính Nguyễn Đức Chi ký ban hành ngày 30-11-2022, có hiệu lực từ ngày 01-12-2022 (Điều 3), quy định ngưng hiệu lực thi hành Thông tư 31/2022/TT-BTC từ ngày 01-12-2022 đến hết ngày 29-12-2022 (Điều 1) và cho phép áp dụng chuyển tiếp Thông tư 65/2017/TT-BTC, 09/2019/TT-BTC trong 29 ngày đó (Điều 2). Kể từ ngày 30-12-2022, thời hạn ngưng hiệu lực kết thúc và Thông tư 31/2022/TT-BTC có hiệu lực thi hành trở lại — Thông tư 72/2022/TT-BTC đã hết hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-07",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Ngưng hiệu lực thi hành Ngưng hiệu lực thi hành từ ngày 01 tháng 12 năm 2022 đến hết ngày 29 tháng 12 năm 2022 đối với Thông tư số 31/2022/TT-BTC ngày 08 tháng 6 năm 2022 của Bộ trưởng Bộ Tài chính ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam.",
+            "trang_pdf": 2,
+            "sha256_pdf": "b78f1c400f699624f1cab150638b7567376cffcb606350032e2bedab3e569619"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Điều khoản chuyển tiếp Trong thời gian ngưng hiệu lực của Thông tư, các văn bản quy phạm pháp luật và các quy định sau đây tiếp tục có hiệu lực thi hành: 1. Thông tư số 65/2017/TT-BTC ngày 27/6/2017 của Bộ trưởng Bộ Tài chính ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam; 2. Thông tư số 09/2019/TT-BTC ngày 15/02/2019 của Bộ trưởng Bộ Tài chính sửa đổi, bổ sung một số nội dung tại các Phụ lục của Thông tư số 65/2017/TT-BTC ngày 27/6/2017 của Bộ trưởng Bộ Tài chính ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam.",
+            "trang_pdf": 2,
+            "sha256_pdf": "b78f1c400f699624f1cab150638b7567376cffcb606350032e2bedab3e569619"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Tổ chức thực hiện Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 12 năm 2022./.",
+            "trang_pdf": 2,
+            "sha256_pdf": "b78f1c400f699624f1cab150638b7567376cffcb606350032e2bedab3e569619"
+          }
+        ]
+      },
+      "ghi_chu": "Nạp theo nhu cầu tra cứu (#984). Chỉ có hiệu lực lịch sử trong đúng 29 ngày (01/12/2022–29/12/2022) để hoãn áp dụng Danh mục AHTN 2022 (TT 31/2022/TT-BTC); từ 30/12/2022 đã hết hiệu lực và TT 31/2022/TT-BTC đang còn hiệu lực. Cố ý KHÔNG gắn cạnh quan_he.tam_ngung lên 31/2022/TT-BTC vì mô hình đồ thị chưa hỗ trợ ngày kết thúc tạm ngưng.",
+      "tu_khoa": [
+        "ngung-hieu-luc",
+        "danh-muc-hang-hoa-xnk",
+        "ahtn-2022",
+        "het-hieu-luc"
+      ],
+      "slug": "72-2022-tt-btc",
+      "van": "b7dcad90a2a199905ca135467e8d1612e09a37a52d4cda873bd365d5470fdef8",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:72-2024-nd-cp",
       "so_hieu": "72/2024/NĐ-CP",
       "loai": "NGHI_DINH",
@@ -163358,6 +164452,76 @@
       }
     },
     {
+      "id": "vb:78-2010-qd-ttg",
+      "so_hieu": "78/2010/QĐ-TTg",
+      "loai": "QUYET_DINH",
+      "ten": "Về mức giá trị hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh được miễn thuế",
+      "co_quan": "TTG",
+      "ngay_ban_hanh": "2010-11-30",
+      "hieu_luc_tu": "2011-02-01",
+      "het_hieu_luc_tu": "2025-02-18",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "thue/mien-giam-hoan",
+        "thue/thue-noi-dia-khau-nk"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-78-2010-qd-ttg-5960/3011.htm",
+          "truy_cap": "2026-12-07"
+        }
+      ],
+      "toan_van": "raw/download/g7.cdnchinhphu.vn/78-2010-qd-ttg.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF Công báo Số 717 + 718 ngày 11-12-2010 (2 trang, SHA-256 16b156553bb9198e319b4e903d746d6e51ae2d6e5395add2448cbdf0ab88c93f) và Quyết định 01/2025/QĐ-TTg ngày 03-01-2025: Thủ tướng Chính phủ Nguyễn Tấn Dũng ký ban hành ngày 30-11-2010, hiệu lực từ 01-02-2011 (Điều 3), miễn thuế nhập khẩu và thuế GTGT đối với hàng hóa gửi qua dịch vụ chuyển phát nhanh có giá trị từ 1.000.000 đồng trở xuống (Điều 1). Đã bị bãi bỏ toàn bộ bởi Điều 1 Quyết định 01/2025/QĐ-TTg kể từ ngày 18-02-2025.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-07",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh có giá trị từ 1.000.000 đồng (một triệu đồng) trở xuống được miễn thuế nhập khẩu và thuế giá trị gia tăng. Hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh có giá trị trên 1.000.000 đồng (một triệu đồng) phải nộp thuế nhập khẩu, thuế giá trị gia tăng theo quy định của pháp luật.",
+            "trang_pdf": 1,
+            "sha256_pdf": "16b156553bb9198e319b4e903d746d6e51ae2d6e5395add2448cbdf0ab88c93f"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Giao Bộ Tài chính căn cứ tình hình thực tế trong từng thời kỳ quyết định điều chỉnh trong phạm vi 20% mức giá trị hàng hóa quy định tại Điều 1 Quyết định này nhằm thực hiện chủ trương cải cách thủ tục hành chính và phù hợp với thông lệ quốc tế.",
+            "trang_pdf": 2,
+            "sha256_pdf": "16b156553bb9198e319b4e903d746d6e51ae2d6e5395add2448cbdf0ab88c93f"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Quyết định này có hiệu lực thi hành từ ngày 01 tháng 02 năm 2011.",
+            "trang_pdf": 2,
+            "sha256_pdf": "16b156553bb9198e319b4e903d746d6e51ae2d6e5395add2448cbdf0ab88c93f"
+          }
+        ]
+      },
+      "ghi_chu": "Nạp theo nhu cầu tra cứu (#985). Trước đây quy định ngưỡng miễn thuế NK & GTGT 1.000.000 đồng qua chuyển phát nhanh; đã bị bãi bỏ toàn bộ từ 18/02/2025 theo QĐ 01/2025/QĐ-TTg.",
+      "tu_khoa": [
+        "chuyen-phat-nhanh",
+        "mien-thue",
+        "thue-gtgt",
+        "het-hieu-luc"
+      ],
+      "slug": "78-2010-qd-ttg",
+      "van": "224594db4cbf8ea812631a6bd86710f39032b5a7fd910ee5675366f512259c5d",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_bai_bo_boi": [
+          {
+            "tu": "01/2025/QĐ-TTg",
+            "quan_he": "bai_bo",
+            "so_hieu": "78/2010/QĐ-TTg",
+            "tu_ngay": "2025-02-18",
+            "can_cu": "Điều 1 Quyết định 01/2025/QĐ-TTg"
+          }
+        ]
+      }
+    },
+    {
       "id": "vb:78-2014-nd-cp",
       "so_hieu": "78/2014/NĐ-CP",
       "loai": "NGHI_DINH",
@@ -166585,6 +167749,92 @@
       }
     },
     {
+      "id": "vb:83-2026-nd-cp",
+      "so_hieu": "83/2026/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 06/2022/NĐ-CP ngày 07 tháng 01 năm 2022 của Chính phủ quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn, được sửa đổi, bổ sung bởi Nghị định số 119/2025/NĐ-CP ngày 09 tháng 6 năm 2025 của Chính phủ",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2026-03-23",
+      "hieu_luc_tu": "2026-03-23",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "quan-ly-ngoai-thuong/giay-phep",
+        "kiem-tra-chuyen-nganh/bnnmt"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "72/2020/QH14"
+        ],
+        "sua_doi": [
+          {
+            "so_hieu": "06/2022/NĐ-CP",
+            "pham_vi": "khoản 3, 4, 5 Điều 24; khoản 2, 3, 4 Điều 26; thay thế Mẫu số 01, Mẫu số 02, Mẫu số 04 Phụ lục VI",
+            "tu_ngay": "2026-03-23",
+            "can_cu": "Điều 1, Điều 2 và Điều 3 NĐ 83/2026/NĐ-CP"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=217277",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/83-ndcp.signed.pdf",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://phapluat.gov.vn/legal-documents/187576",
+          "truy_cap": "2026-12-07"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/83-2026-nd-cp.pdf",
+        "raw/ocr/83-2026-nd-cp.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu vanban.chinhphu.vn (docid=217277), phapluat.gov.vn (legal-documents/187576) và bản PDF scan 19 trang + OCR (83-ndcp.signed.pdf): ban hành và có hiệu lực kể từ ngày 23-03-2026 (Điều 4). Sửa đổi, bổ sung các khoản 3, 4, 5 Điều 24 và các khoản 2, 3, 4 Điều 26 của NĐ 06/2022/NĐ-CP (đã được sửa đổi bởi NĐ 119/2025/NĐ-CP) nhằm cắt giảm, đơn giản hóa thủ tục hành chính dựa trên dữ liệu đối với đăng ký sử dụng và phân bổ, điều chỉnh, bổ sung hạn ngạch sản xuất, nhập khẩu các chất được kiểm soát; thay thế Mẫu số 01, Mẫu số 02, Mẫu số 04 Phụ lục VI. Hiện còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-07",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Sửa đổi, bổ sung một số khoản của Điều 24 1. Sửa đổi, bổ sung khoản 3 như sau: “3. Hồ sơ đăng ký bao gồm: a) Đơn đăng ký sử dụng các chất được kiểm soát theo Mẫu số 01 của Phụ lục VI ban hành kèm theo Nghị định này: 01 bản chính; b) Văn bản chứng minh tư cách pháp nhân của tổ chức đăng ký theo quy định của pháp luật về doanh nghiệp, pháp luật về đầu tư hoặc pháp luật có liên quan: 01 bản sao có xác nhận và đóng dấu sao y bản chính của tổ chức đăng ký hoặc bản sao điện tử từ sổ gốc hoặc bản sao điện tử được chứng thực từ bản chính, trừ trường hợp thông tin có thể khai thác từ Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp hoặc cơ sở dữ liệu chuyên ngành khác. Trường hợp thông tin của tổ chức đăng ký không khai thác được hoặc khai thác được nhưng không đầy đủ, không chính xác từ các cơ sở dữ liệu nêu trên, Bộ Nông nghiệp và Môi trường yêu cầu tổ chức bổ sung bản sao có xác nhận và đóng dấu sao y bản chính của tổ chức đăng ký hoặc bản sao điện tử từ sổ gốc hoặc bản sao điện tử được chứng thực từ bản chính của văn bản quy định tại điểm này.”.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "khoan": 1,
+            "noi_dung": "Điều 2. Sửa đổi, bổ sung một số khoản của Điều 26 1. Sửa đổi, bổ sung khoản 2 như sau: “2. Căn cứ quy định tại Điều 24, Điều 25 Nghị định này, trong thời hạn 22 ngày làm việc, Bộ Nông nghiệp và Môi trường xem xét quyết định phân bổ hạn ngạch sản xuất và nhập khẩu cho tổ chức theo quy định tại Mẫu số 03A của Phụ lục VI ban hành kèm theo Nghị định này thông qua các hoạt động sau: a) Rà soát, đánh giá thông tin đăng ký và báo cáo tình hình sử dụng các chất được kiểm soát của tổ chức; b) Đối chiếu tổng lượng tiêu thụ quốc gia và mục tiêu, yêu cầu quản lý về các chất được kiểm soát; c) Tổ chức kiểm tra thực tế nhằm xác minh thông tin đăng ký, đánh giá hồ sơ năng lực, kỹ thuật và công nghệ sản xuất trong trường hợp cần thiết; d) Lấy ý kiến Bộ Công Thương bằng văn bản về dự kiến phân bổ hạn ngạch. Thời gian tham gia ý kiến của Bộ Công Thương là không quá 07 ngày làm việc, kể từ ngày nhận được văn bản lấy ý kiến. Quá thời hạn nêu trên mà cơ quan được lấy ý kiến không có văn bản trả lời thì được xác định là thống nhất với nội dung hồ sơ.”.",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 2,
+            "khoan": 2,
+            "noi_dung": "Tổ chức có nhu cầu điều chỉnh, bổ sung hạn ngạch sản xuất và nhập khẩu các chất được kiểm soát gửi đơn đề nghị theo Mẫu số 04 của Phụ lục VI ban hành kèm theo Nghị định này đến Bộ Nông nghiệp và Môi trường bằng hình thức trực tiếp, trực tuyến hoặc gửi theo dịch vụ bưu chính để được xem xét, điều chỉnh, bổ sung trước ngày 10 tháng 7 hằng năm.",
+            "trang_pdf": 3
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Thay thế một số mẫu tại Phụ lục VI 1. Thay thế Mẫu số 01. 2. Thay thế Mẫu số 02. 3. Thay thế Mẫu số 04.",
+            "trang_pdf": 3
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Điều khoản thi hành 1. Nghị định này có hiệu lực thi hành kể từ ngày ký ban hành.",
+            "trang_pdf": 3
+          }
+        ]
+      },
+      "ghi_chu": "Cắt giảm thành phần hồ sơ pháp nhân khai thác từ CSDL doanh nghiệp khi đăng ký sử dụng chất được kiểm soát; rút ngắn thời hạn kiểm tra tính hợp lệ (02 ngày) và công bố đăng ký (05 ngày); quy định thời hạn lấy ý kiến Bộ Công Thương tối đa 07 ngày làm việc và điều chỉnh hạn ngạch trước ngày 10-07 hằng năm.",
+      "slug": "83-2026-nd-cp",
+      "van": "55e730451deeb1cc631d903008d4f8ee506763fda1ad84cf12f3f5e66bc7a5c3",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:83-2026-tt-btc",
       "so_hieu": "83/2026/TT-BTC",
       "loai": "THONG_TU",
@@ -166600,6 +167850,12 @@
         "bai_bo": [
           {
             "so_hieu": "12/2015/TT-BTC",
+            "pham_vi": "toàn bộ",
+            "tu_ngay": "2026-07-01",
+            "can_cu": "Điều 15 khoản 2 TT 83/2026/TT-BTC"
+          },
+          {
+            "so_hieu": "22/2019/TT-BTC",
             "pham_vi": "toàn bộ",
             "tu_ngay": "2026-07-01",
             "can_cu": "Điều 15 khoản 2 TT 83/2026/TT-BTC"
@@ -166685,13 +167941,13 @@
           }
         ]
       },
-      "ghi_chu": "Trinh sát đêm 10/11, đối chiếu nguồn A ngày 14/11. Đại lý HQ chuyển quản lý công nhận → tiêu chuẩn thông báo (Luật HQ sửa đổi bởi Luật 90/2025/QH15). Khoản 2 Điều 15 bãi bỏ toàn bộ 12/2015/TT-BTC, 22/2019/TT-BTC và 25/2026/TT-BTC từ 01-07-2026 (22/2019/TT-BTC chưa có mục riêng trong sổ nên ghi nhận tại pham_vi).",
+      "ghi_chu": "Trinh sát đêm 10/11, đối chiếu nguồn A ngày 14/11. Đại lý HQ chuyển quản lý công nhận → tiêu chuẩn thông báo (Luật HQ sửa đổi bởi Luật 90/2025/QH15). Khoản 2 Điều 15 bãi bỏ toàn bộ 12/2015/TT-BTC, 22/2019/TT-BTC và 25/2026/TT-BTC từ 01-07-2026.",
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/83-2026-tt-btc.pdf",
         "raw/ocr/83-2026-tt-btc.ocr.txt"
       ],
       "slug": "83-2026-tt-btc",
-      "van": "1dceb9da34acc7923c7af6e5dbe371cb6207e7a2419dd3106fe7084b8b190962",
+      "van": "2dbd50ca8605b41ec587dc271f5a303f3bc11aa079a9fed4cd2ba067fbf25fac",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -174520,6 +175776,72 @@
       "ghi_chu": "Nạp từ nhu cầu khách tra (issue [miss] #423). QCVN chuyên ngành ATTP bao bì thủy tinh, gốm, sứ, tráng men tiếp xúc thực phẩm.",
       "slug": "qcvn-12-4-2015-byt",
       "van": "bd98f0aec57e12f76b504704cad8aa3074d3e632d5e50251c3eb1382e83d8b94",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:qcvn-19-2025-bkhcn",
+      "so_hieu": "QCVN 19:2025/BKHCN",
+      "so_hieu_khac": [
+        "QCVN 19/2025/BKHCN"
+      ],
+      "loai": "TIEU_CHUAN",
+      "ten": "Quy chuẩn kỹ thuật quốc gia về an toàn và tương thích điện từ đối với sản phẩm chiếu sáng bằng công nghệ LED (ban hành kèm theo Thông tư số 56/2025/TT-BKHCN)",
+      "co_quan": "BKHCN",
+      "ngay_ban_hanh": "2025-12-31",
+      "hieu_luc_tu": "2026-06-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bkhcn",
+        "kiem-tra-chuyen-nganh/khung-chat-luong"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-56-2025-tt-bkhcn-468722.htm",
+          "truy_cap": "2026-12-07"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/28/final-56signed-1769573887473960573588.pdf",
+          "truy_cap": "2026-12-07"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/56-2025-tt-bkhcn.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn QCVN 19:2025/BKHCN (trang 3–13 PDF Công báo Số 51 ngày 23-01-2026, SHA-256 8fd5c836a38fbbc781cba5e8d1492b13e0258a1c27e62d02453eba99319a2669): ban hành kèm Thông tư 56/2025/TT-BKHCN ngày 31-12-2025, hiệu lực từ 01-06-2026, thay thế QCVN 19:2019/BKHCN. Quy định yêu cầu an toàn, EMC (EMI/EMS), chứng nhận hợp quy phương thức 1 (Giấy chứng nhận hiệu lực tối đa 3 năm), gắn dấu CR và công bố hợp quy trước khi lưu thông đối với 5 nhóm đèn LED tại Phụ lục A (8539.52.10, 8539.52.90, 9405.11.91, 9405.11.99, 9405.21.90); miễn áp dụng cho đèn chiếu sáng công cộng/đường giao thông, phương tiện giao thông và đèn phòng nổ mỏ hầm lò (Mục 1.1). Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-07",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "1.1. Phạm vi điều chỉnh Quy chuẩn kỹ thuật này quy định các yêu cầu về an toàn, tương thích điện từ và các yêu cầu về quản lý đối với các sản phẩm chiếu sáng bằng công nghệ LED được quy định tại Phụ lục A của Quy chuẩn kỹ thuật này.",
+            "trang_pdf": 5,
+            "sha256_pdf": "8fd5c836a38fbbc781cba5e8d1492b13e0258a1c27e62d02453eba99319a2669"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "2.2. Yêu cầu về tương thích điện từ (EMC) Các sản phẩm chiếu sáng bằng công nghệ LED tại Phụ lục A của Quy chuẩn kỹ thuật này phải bảo đảm nhiễu điện từ (EMI) và miễn nhiễm điện từ (EMS) phù hợp với các tiêu chuẩn tương ứng nêu trong Phụ lục A.",
+            "trang_pdf": 8,
+            "sha256_pdf": "8fd5c836a38fbbc781cba5e8d1492b13e0258a1c27e62d02453eba99319a2669"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "3.1. Các sản phẩm chiếu sáng bằng công nghệ LED tại Phụ lục A Quy chuẩn kỹ thuật này được sản xuất, lắp ráp trong nước, nhập khẩu phải được công bố hợp quy theo Quy chuẩn này, gắn dấu hợp quy (dấu CR) và ghi nhãn hàng hóa theo quy định của pháp luật về nhãn hàng hóa trước khi lưu thông trên thị trường.",
+            "trang_pdf": 8,
+            "sha256_pdf": "8fd5c836a38fbbc781cba5e8d1492b13e0258a1c27e62d02453eba99319a2669"
+          }
+        ]
+      },
+      "ghi_chu": "Nạp theo nhu cầu tra cứu (#986). KHÔNG gộp số hiệu 56/2025/TT-BKHCN vào so_hieu_khac vì đã có file 56-2025-tt-bkhcn.yaml riêng. Lưu ý Mục 3.3.2 cho phép xem xét dùng kết quả thử nghiệm phòng lab nước ngoài ISO/IEC 17025 (APAC/ILAC) với lô NK < 10 đơn vị hoặc chi phí thử nghiệm > trị giá lô hàng; Mục 3.4 bóng đèn LED tích hợp > 50V đã chứng nhận EMC theo QCVN 19:2025 không phải chứng nhận QCVN 9:2012/BKHCN.",
+      "tu_khoa": [
+        "qcvn-19-2025",
+        "den-led",
+        "emc",
+        "cong-bo-hop-quy"
+      ],
+      "slug": "qcvn-19-2025-bkhcn",
+      "van": "11ede20b7ab8e41fcb0657ef94399180b89afc392907926f87f07800fb3e7a31",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     }

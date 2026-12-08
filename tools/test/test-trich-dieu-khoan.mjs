@@ -23,6 +23,7 @@ import {
   catDoanNguyenVan,
   chayTrichDieuKhoan,
   chonLocDieuKhoan,
+  docMotTep,
   layDanhSachToanVan,
   parseArgs,
   phanTichCacKhoiDieu,
@@ -473,6 +474,122 @@ test('CLI --help trả mã 0 và hiển thị cú pháp đầy đủ', () => {
   });
   assert.equal(cli.status, 0);
   assert.ok(cli.stderr.includes('--all-ready') && cli.stderr.includes('--max-clauses'));
+});
+
+// 11. Hỗ trợ dòng mở đầu chỉ có `Điều 1`, ký tự `Ð` (U+00D0), lời mở đầu `... như sau:` và tệp `.doc` (mock docDoc)
+test('phanTichCacKhoiDieu & .doc hỗ trợ Ðiều, lời mở đầu như sau: và trích không cần trang_pdf', () => {
+  const tmp = makeTmp();
+  try {
+    const blocks = phanTichCacKhoiDieu([
+      [
+        'Bộ trưởng ban hành Thông tư như sau:',
+        'Điều 1. Sửa đổi quy định về thủ tục khai báo hải quan điện tử đối với hàng hóa xuất khẩu.',
+        'Điều 2',
+        'Sửa đổi khoản 3 Điều 5 về kiểm tra thực tế hàng hóa tại cửa khẩu quốc tế.',
+      ].join('\n'),
+    ]);
+    assert.deepEqual(blocks.map((b) => b.dieu), [1, 2]);
+
+    const docPath = join(tmp, 'raw', 'luat-doc.doc');
+    mkdirSync(join(tmp, 'raw'), { recursive: true });
+    writeFileSync(docPath, Buffer.from([0xd0, 0xcf, 0x11, 0xe0, 0, 1, 2, 3]));
+    writeDocYaml(tmp, 'luat-doc', {
+      so_hieu: '99/2010/QH12',
+      loai: 'LUAT',
+      tinh_trang: 'CON_HIEU_LUC',
+      toan_van: 'raw/luat-doc.doc',
+    });
+    const res = chayTrichDieuKhoan({
+      root: tmp,
+      slugs: ['luat-doc'],
+      docDoc: () => 'Ðiều 1. Phạm vi điều chỉnh của Luật đối với tổ chức, cá nhân sản xuất kinh doanh hàng hóa.\u2028Điều 2. Đối tượng áp dụng tại Việt Nam cho doanh nghiệp xuất nhập khẩu.',
+    });
+    assert.equal(res.da_trich, 1);
+    const kq = res.ket_qua[0];
+    assert.equal(kq.loai_nguon, 'doc');
+    assert.equal(kq.dieu_khoan.length, 2);
+    assert.equal(kq.dieu_khoan[0].trang_pdf, undefined);
+  } finally {
+    rmSync(tmp, { recursive: true, force: true });
+  }
+});
+
+// 12. Hồi quy lỗi (a) `như sau:` không nuốt Điều N+1 khi đã đóng ngoặc ” hoặc liệt kê a), b) bình thường;
+//     và lỗi (b) hỗ trợ số chú thích chân trang VBHN dính liền sau số Điều khi dieuNum === currentActiveDieu + 1.
+test('phanTichCacKhoiDieu không nuốt Điều N+1 sau như sau: và hỗ trợ chú thích VBHN Điều X.Y', () => {
+  // (a1) Trích dẫn ngắn sau `như sau:` đã đóng ngoặc `”`, liền kề trong 2 dòng bởi `Điều 2.`
+  const closedQuoteBlocks = phanTichCacKhoiDieu([
+    [
+      'Điều 1. Sửa đổi, bổ sung một số điều của Nghị định về kiểm tra chuyên ngành',
+      '1. Sửa đổi Điều 14 như sau:',
+      '“Điều 14. Hàng hóa nhập khẩu thuộc diện kiểm tra chất lượng phải công bố hợp quy.”',
+      'Điều 2. Hiệu lực thi hành',
+      'Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2026 trên phạm vi toàn quốc.',
+    ].join('\n'),
+  ]);
+  assert.deepEqual(closedQuoteBlocks.map((b) => b.dieu), [1, 2], 'Phải tách được Điều 2 sau khi ngoặc ” đã đóng');
+
+  // (a2) `như sau:` dẫn vào các điểm a), b) bình thường không có ngoặc kép (như Điều 50 -> Điều 51 Luật 02/2011/QH13)
+  const listBlocks = phanTichCacKhoiDieu([
+    [
+      'Điều 50. Thời hạn thụ lý và giải quyết khiếu nại',
+      'Thời hạn thụ lý và giải quyết khiếu nại lần đầu, lần hai như sau:',
+      'a) Trong thời hạn 10 ngày phải thụ lý để giải quyết và thông báo bằng văn bản cho người khiếu nại;',
+      'b) Thời hạn giải quyết không quá 30 ngày kể từ ngày thụ lý, trường hợp phức tạp không quá 45 ngày.',
+      'Điều 51. Thẩm quyền giải quyết khiếu nại',
+      '1. Người đứng đầu cơ quan có thẩm quyền quản lý cán bộ, công chức giải quyết khiếu nại lần đầu.',
+    ].join('\n'),
+  ]);
+  assert.deepEqual(listBlocks.map((b) => b.dieu), [50, 51], 'Không được nuốt Điều 51 sau liệt kê như sau:');
+
+  // (a3) Dòng ngay sau `như sau:` không ngoặc kép nhưng `dieuNum !== currentActiveDieu + 1` vẫn phải bị chặn
+  const unquotedNestedBlocks = phanTichCacKhoiDieu([
+    [
+      'Điều 1. Sửa đổi quy định tại Điều 16 của Nghị định gốc về thủ tục hải quan điện tử',
+      '1. Điều 16 được sửa đổi, bổ sung như sau:',
+      'Điều 16. Hồ sơ hải quan khi làm thủ tục hải quan điện tử đối với hàng hóa xuất khẩu, nhập khẩu.',
+      'Điều 2. Hiệu lực thi hành và tổ chức thực hiện quy định thống nhất từ ngày 01 tháng 03 năm 2026.',
+    ].join('\n'),
+  ]);
+  assert.deepEqual(unquotedNestedBlocks.map((b) => b.dieu), [1, 2], 'Phải chặn Điều 16 lồng và vẫn giữ Điều 2');
+
+  // (b) Chú thích chân trang VBHN dính liền sau số Điều khi `dieuNum === currentActiveDieu + 1`
+  const vbhnBlocks = phanTichCacKhoiDieu([
+    [
+      'Điều 8. Chính sách của Nhà nước về phát triển công nghiệp dược',
+      'Nhà nước ưu tiên nghiên cứu, chuyển giao công nghệ sản xuất nguyên liệu làm thuốc trong nước.',
+      'Điều 9.29 (được bãi bỏ)',
+      'Điều 10. Trách nhiệm trong phát triển công nghiệp dược của Bộ Y tế',
+      '1. Bộ Y tế chủ trì phối hợp với bộ, cơ quan ngang bộ xây dựng chiến lược phát triển công nghiệp dược.',
+      'Điều 6.2 Thỏa thuận Paris về trao đổi kết quả giảm nhẹ phát thải khí nhà kính không phải tiêu đề điều mới.',
+      'Điều 11.31 Quy định chuyển tiếp đối với chứng chỉ hành nghề dược đã cấp trước ngày Luật có hiệu lực',
+      'Người đã được cấp chứng chỉ hành nghề dược trước ngày Luật có hiệu lực được tiếp tục sử dụng.',
+    ].join('\n'),
+  ]);
+  assert.deepEqual(
+    vbhnBlocks.map((b) => b.dieu),
+    [8, 10, 11],
+    'Phải bỏ qua Điều 9.29 (<40 ký tự) không làm bẩn Điều 8, bỏ qua Điều 6.2 không tuần tự, và giữ Điều 10, 11.31',
+  );
+  assert.ok(!vbhnBlocks[0].segments[0].text.includes('Điều 9.29'), 'Điều 9.29 không được dính vào cuối Điều 8');
+});
+
+test('docMotTep loại bỏ khối metadata vietlaw và INCLUDEPICTURE ở tệp .doc/.txt', () => {
+  const sampleDoc = [
+    'Điều 3. Luật này có hiệu lực thi hành từ ngày 01 tháng 6 năm 2006.',
+    'Tên văn bản : Luật sửa đổi, bổ sung một số điều của Luật Khiếu nại, tố cáo',
+    'Loại văn bản : Luật',
+    'Số hiệu : 58/2005/QH11',
+    'INCLUDEPICTURE "http://vietlaw.gov.vn/LAWNET/images/delete.gif" \\* MERGEFORMATINET',
+  ].join('\n');
+  const outDoc = docMotTep(
+    { ext: '.doc', abs: '/tmp/fake-58-2005.doc', rel: 'raw/fake-58-2005.doc', isOcrTxt: false },
+    { docDoc: () => sampleDoc },
+  );
+  assert.equal(outDoc.ok, true);
+  assert.ok(outDoc.raw.includes('Điều 3. Luật này có hiệu lực'));
+  assert.ok(!outDoc.raw.includes('INCLUDEPICTURE'), 'Không được còn INCLUDEPICTURE trong .doc');
+  assert.ok(!outDoc.raw.includes('Tên văn bản :'), 'Không được còn metadata vietlaw trong .doc');
 });
 
 console.log(`\nHoàn tất: ${passed}/${total} bài kiểm thử tools/trich-dieu-khoan.mjs PASS.`);

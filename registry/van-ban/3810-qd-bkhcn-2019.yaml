@@ -1,0 +1,38 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 3810/QĐ-BKHCN
+so_hieu_khac:
+  - 3810/QĐ-BKHCN/2019
+loai: QUYET_DINH
+ten: Về việc công bố sản phẩm, hàng hóa nhóm 2 thuộc trách nhiệm quản lý của Bộ Khoa học và Công nghệ
+co_quan: BKHCN
+ngay_ban_hanh: '2019-12-18'
+hieu_luc_tu: '2019-12-18'
+het_hieu_luc_tu: '2022-12-30'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bkhcn
+nguon:
+  - url: https://vntr.moit.gov.vn/vi/download/1632541374%20_%203810_QD-BKHCN.pdf
+    truy_cap: '2026-12-07'
+toan_van: raw/download/vntr.moit.gov.vn/3810-qd-bkhcn-2019.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF 35 trang từ Cổng thông tin thương mại Việt Nam - Bộ Công Thương (vntr.moit.gov.vn, SHA-256 31f2979fb04c814b73181bb3b67fdd9e9c2bc8bdeec1f4341a2c56652a8c6be8) và Điều 3 khoản 2 điểm a Quyết định 2711/QĐ-BKHCN ngày 30-12-2022: Quyết định 3810/QĐ-BKHCN ban hành ngày 18-12-2019 (Thứ trưởng Trần Văn Tùng ký), có hiệu lực từ ngày ký (18-12-2019), thay thế QĐ 3482/QĐ-BKHCN ngày 08-12-2017; sau đó được sửa đổi, bổ sung bởi QĐ 3115/QĐ-BKHCN ngày 13-11-2020 và đã hết hiệu lực, bị thay thế toàn bộ bởi Quyết định 2711/QĐ-BKHCN kể từ ngày 30-12-2022.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-07'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Công bố sản phẩn, hàng hóa nhóm 2 thuộc trách nhiệm quản lý của Bộ Khoa học và Công nghệ tại Phụ lục ban hành kèm theo Quyết định này, bao gồm mã HS, quy chuẩn kỹ thuật quốc gia (QCVN) tương ứng và văn bản quy phạm pháp luật quản lý.'
+      trang_pdf: 1
+      sha256_pdf: 31f2979fb04c814b73181bb3b67fdd9e9c2bc8bdeec1f4341a2c56652a8c6be8
+    - dieu: 3
+      noi_dung: 'Điều 3. Quyết định này có hiệu lực kể từ ngày ký ban hành. 1. Quyết định này thay thế Quyết định số 3482/QĐ-BKHCN ngày 08 tháng 12 năm 2017 của Bộ trưởng Bộ Khoa học và Công nghệ về việc công bố sản phẩm, hàng hóa nhóm 2 thuộc trách nhiệm quản lý của Bộ Khoa học và Công nghệ.'
+      trang_pdf: 2
+      sha256_pdf: 31f2979fb04c814b73181bb3b67fdd9e9c2bc8bdeec1f4341a2c56652a8c6be8
+ghi_chu: 'Nạp theo nhu cầu tra cứu (#982). Đã hết hiệu lực từ 30/12/2022 — bị thay thế toàn bộ bởi QĐ 2711/QĐ-BKHCN (hiện nay khung quản lý mới từ 01/07/2026 theo TT 36/2026/TT-BKHCN).'
+tu_khoa:
+  - nhom-2
+  - bkhcn
+  - danh-muc-ktcl
+  - het-hieu-luc

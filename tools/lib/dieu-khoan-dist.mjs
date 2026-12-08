@@ -145,17 +145,40 @@ export function gopDieuKhoanNguonA(yamlClauses = [], fullClauses = []) {
 
   const dieuCoNhieuKhoanTrongFull = new Set();
   const countKhoanByDieu = new Map();
+  const sumLenKhoanByDieu = new Map();
   for (const fc of fullClauses) {
     if (fc?.khoan != null && Number.isInteger(Number(fc.dieu))) {
       const dNum = Number(fc.dieu);
       countKhoanByDieu.set(dNum, (countKhoanByDieu.get(dNum) || 0) + 1);
+      sumLenKhoanByDieu.set(dNum, (sumLenKhoanByDieu.get(dNum) || 0) + String(fc.noi_dung || '').length);
     }
   }
   for (const [dNum, cnt] of countKhoanByDieu) {
     if (cnt >= 2) dieuCoNhieuKhoanTrongFull.add(dNum);
   }
 
-  const out = [...base];
+  // Nếu YAML chỉ có 1 mục cấp Điều đơn (không có phân khoản) bị cắt cụt trong khi .dieu.jsonl đã bóc đủ Khoản 1..K dài hơn, thay thế mục Điều cụt đó để tránh giữ bản cắt 1.800 ký tự song song.
+  const out = base.filter((yc) => {
+    const dNum = Number(yc?.dieu);
+    if (!Number.isInteger(dNum) || dNum < 1) return true;
+    if (yc.khoan != null || yc.diem != null) return true;
+    if (!dieuCoPhanCapYaml.has(dNum) && dieuCoNhieuKhoanTrongFull.has(dNum)) {
+      const fullLen = sumLenKhoanByDieu.get(dNum) || 0;
+      if (fullLen > String(yc.noi_dung || '').length) return false;
+    }
+    return true;
+  });
+  idxTheoKhoaDayDu.clear();
+  idxMucDieuDon.clear();
+  out.forEach((yc, idx) => {
+    const dNum = Number(yc?.dieu);
+    if (!Number.isInteger(dNum) || dNum < 1) return;
+    const compKey = `${dNum}:${yc.khoan ?? ''}:${yc.diem ?? ''}`;
+    idxTheoKhoaDayDu.set(compKey, idx);
+    if (yc.khoan == null && yc.diem == null && !idxMucDieuDon.has(dNum)) {
+      idxMucDieuDon.set(dNum, idx);
+    }
+  });
   for (const fc of fullClauses) {
     const dNum = Number(fc?.dieu);
     if (!Number.isInteger(dNum) || dNum < 1) continue;
@@ -224,6 +247,9 @@ export function docDieuKhoanDayDu(root = ROOT) {
         if (rec.khoan != null) entry.khoan = rec.khoan;
         if (rec.diem != null) entry.diem = rec.diem;
         if (rec.trang_pdf != null) entry.trang_pdf = rec.trang_pdf;
+        if (rec.trang_dau != null) entry.trang_dau = rec.trang_dau;
+        if (rec.trang_cuoi != null) entry.trang_cuoi = rec.trang_cuoi;
+        if (rec.parent_eid != null) entry.parent_eid = rec.parent_eid;
         if (rec.sha256_pdf != null) entry.sha256_pdf = rec.sha256_pdf;
         items.push(entry);
       } catch {

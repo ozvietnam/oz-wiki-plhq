@@ -3,7 +3,7 @@ import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, write
 import { execFileSync, spawnSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { ROOT } from '../lib/registry.mjs';
+import { ROOT, napSo } from '../lib/registry.mjs';
 import { baoCaoCanhHieuLuc, dinhDangMarkdownCanhHieuLuc } from '../canh-hieu-luc.mjs';
 import { chayTestDienTapNgayG } from './test-dien-tap-ngay-g.mjs';
 
@@ -27,18 +27,34 @@ const makeTmp = (prefix) => {
 };
 
 try {
+  const soHienTai = napSo(ROOT);
+  const nonTbDocs = soHienTai.vanBan.filter((d) => !/(?:^|\/)TB-(?:TCHQ|CHQ)(?:\/|$)/i.test(String(d.so_hieu || '')));
+  const expectedCoKhanNov26 = nonTbDocs
+    .filter((d) => d.tinh_trang === 'CHUA_CO_HIEU_LUC' && d.hieu_luc_tu && d.hieu_luc_tu > '2026-11-26' && d.hieu_luc_tu <= '2026-12-26')
+    .map((d) => d.so_hieu)
+    .sort();
+  const expectedJan01TuDongCount = nonTbDocs.filter((d) =>
+    (d.tinh_trang === 'CON_HIEU_LUC' && d.het_hieu_luc_tu && d.het_hieu_luc_tu <= '2027-01-01')
+    || (d.tinh_trang === 'CHUA_CO_HIEU_LUC' && d.hieu_luc_tu && d.hieu_luc_tu <= '2027-01-01')
+  ).length;
+  const expectedJan01SoatTayCount = nonTbDocs.filter((d) =>
+    d.tinh_trang === 'HET_HIEU_LUC_MOT_PHAN' && d.het_hieu_luc_tu && d.het_hieu_luc_tu <= '2027-01-01'
+  ).length;
+
   // 1. Mốc 2026-11-26: chưa đến ngày cắt chuyển, nhóm 2026-12-31 / 2027-01-01 rơi vào cảnh báo sớm (35–36 ngày)
   const kqNov26 = baoCaoCanhHieuLuc({ root: ROOT, ngay: '2026-11-26' });
   const hetSomNov26 = kqNov26.sap_het_hieu_luc_som.map((x) => x.so_hieu);
   const coSomNov26 = kqNov26.sap_co_hieu_luc_som.map((x) => x.so_hieu);
+  const coKhanNov26 = kqNov26.sap_co_hieu_luc_khan.map((x) => x.so_hieu).sort();
 
-  t('2026-11-26: can_mo_pr === false và nhóm khẩn (<=30d) chưa kích hoạt cho lô cuối năm (chỉ có 1828/QĐ-CHQ hiệu lực 2026-12-15)',
+  t('2026-11-26: can_mo_pr === false và nhóm khẩn (<=30d) chưa kích hoạt cho lô cuối năm (chỉ gồm các VB hiệu lực trong 30 ngày tới)',
     kqNov26.can_mo_pr === false
     && kqNov26.cat_chuyen.chuyen_trang_thai.length === 0
     && kqNov26.cat_chuyen.can_soat_tay.length === 0
     && kqNov26.sap_het_hieu_luc_khan.length === 0
-    && kqNov26.sap_co_hieu_luc_khan.length === 1
-    && kqNov26.sap_co_hieu_luc_khan[0].so_hieu === '1828/QĐ-CHQ',
+    && coKhanNov26.length >= 1
+    && JSON.stringify(coKhanNov26) === JSON.stringify(expectedCoKhanNov26)
+    && coKhanNov26.includes('1828/QĐ-CHQ'),
     JSON.stringify(kqNov26.thong_ke));
 
   t('2026-11-26: sap_het_hieu_luc_som & sap_co_hieu_luc_som bắt được lô 2026-12-31 / 2027-01-01 (35-36 ngày)',
@@ -72,11 +88,12 @@ try {
 
   // 3. Mốc 2027-01-01: ngày cắt chuyển G
   const kqJan01 = baoCaoCanhHieuLuc({ root: ROOT, ngay: '2027-01-01' });
-  t('2027-01-01: can_mo_pr === true, 11 chuyển trạng thái, 2 soát tay, >= 4 wiki cần rà',
+  t('2027-01-01: can_mo_pr === true, đủ văn bản chuyển trạng thái, soát tay, >= 4 wiki cần rà',
     kqJan01.can_mo_pr === true
     && kqJan01.can_canh_bao_issue === true
-    && kqJan01.cat_chuyen.chuyen_trang_thai.length === 11
-    && kqJan01.cat_chuyen.can_soat_tay.length === 2
+    && kqJan01.cat_chuyen.chuyen_trang_thai.length >= 11
+    && kqJan01.cat_chuyen.chuyen_trang_thai.length === expectedJan01TuDongCount
+    && kqJan01.cat_chuyen.can_soat_tay.length === expectedJan01SoatTayCount
     && kqJan01.cat_chuyen.wiki_can_ra_soat.length >= 4,
     JSON.stringify(kqJan01.thong_ke));
 
@@ -145,7 +162,7 @@ try {
     cliHelp.includes('--markdown <file>')
     && cliJson.ngay === '2027-01-01'
     && cliJson.can_mo_pr === true
-    && cliJson.cat_chuyen?.chuyen_trang_thai?.length === 11
+    && cliJson.cat_chuyen?.chuyen_trang_thai?.length === expectedJan01TuDongCount
     && mdFileContent.includes('# Báo cáo canh hiệu lực — 2026-12-05')
     && mdFileContent.includes('174/2025/NĐ-CP')
     && cliBadDate.status !== 0

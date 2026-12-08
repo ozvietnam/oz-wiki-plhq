@@ -7,7 +7,8 @@
 //     + Cổng phản biện chéo khác dòng mô hình (`dong_mo_hinh_viet !== dong_mo_hinh_soat_cheo`).
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { chuanCanh, homNay, khoa, LUOC_DO_PHIEN_BAN, ROOT } from './registry.mjs';
+import yaml from 'js-yaml';
+import { chuanCanh, homNay, khoa, LUOC_DO_PHIEN_BAN, napSo, ROOT } from './registry.mjs';
 import { docDieuKhoanDayDu, dungDieuKhoan } from './dieu-khoan-dist.mjs';
 import { napSuaDoiDieu } from './sua-doi-dieu.mjs';
 import { dungThuTucChuyenNganh } from './thu-tuc-chuyen-nganh.mjs';
@@ -17,6 +18,7 @@ import { dungWikiDist } from './wiki-dist.mjs';
 import { idDieuKhoan, LOP_DU_LIEU, tinhVanTay } from './van-tay.mjs';
 
 export const CHUAN_NGU_MO = 'ngu-mo-plhq@1';
+export const CHUAN_NGU_MO_V2 = 'ngu-mo-plhq@2';
 export const TRANG_THAI_DREAM = Object.freeze(['DE_XUAT', 'DA_SOAT_CHEO', 'DA_DUYET', 'TU_CHOI']);
 export const LOAI_DE_XUAT_DREAM = Object.freeze([
   'HO_SO_WIKI_MOI',
@@ -165,6 +167,72 @@ export function quetLechVanTayDieuKhoan(so, root = ROOT, today = homNay(), bundl
  *   - Tìm văn bản nguồn A đã có điều khoản nhưng có quan hệ `sua_doi`/`bai_bo`/`tam_ngung` chưa bóc được cạnh cấp điều.
  *   - Gom cụm văn bản còn hiệu lực mồ côi (chưa có trang Wiki tổng hợp) theo nhánh `cay-xnk` và xếp hạng độ ưu tiên.
  */
+export function kiemTraTrangConceptDirty(root = ROOT, dieuKhoanDist = null, so = null) {
+  const conceptsDir = join(root, 'wiki', 'concepts');
+  if (!existsSync(conceptsDir)) {
+    return {
+      chuan: CHUAN_NGU_MO_V2,
+      tong_trang_co_dep_units: 0,
+      tong_diem_neo_dep_units: 0,
+      so_trang_dirty: 0,
+      trang_dirty: [],
+    };
+  }
+  const dk = dieuKhoanDist || dungDieuKhoan(so || napSo(root), root, homNay());
+  const { byId } = xayBanDoDieuNguonA(dk, root);
+  const files = readdirSync(conceptsDir).filter((f) => f.endsWith('.md')).sort();
+  let tongTrang = 0;
+  let tongDiem = 0;
+  const trangDirty = [];
+
+  for (const f of files) {
+    const raw = readFileSync(join(conceptsDir, f), 'utf8');
+    const fmMatch = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+    if (!fmMatch) continue;
+    let fm;
+    try {
+      fm = yaml.load(fmMatch[1]);
+    } catch {
+      continue;
+    }
+    const deps = Array.isArray(fm?.dep_units) ? fm.dep_units : [];
+    if (deps.length === 0) continue;
+    tongTrang += 1;
+    const lechMuc = [];
+    for (const dep of deps) {
+      const unitEid = String(dep?.unit_eid || '').trim();
+      const shaSaved = String(dep?.sha256 || '').trim().toLowerCase();
+      if (!unitEid) continue;
+      tongDiem += 1;
+      const hit = byId.get(unitEid);
+      if (!hit) {
+        lechMuc.push({ unit_eid: unitEid, ly_do: 'THIEU_UNIT_EID', sha_da_luu: shaSaved, sha_hien_tai: null });
+        continue;
+      }
+      const actualSha = hit.van_sha256 || tinhVanTay(hit.noi_dung || '');
+      if (actualSha !== shaSaved) {
+        lechMuc.push({ unit_eid: unitEid, ly_do: 'LECH_SHA256_DEP_UNIT', sha_da_luu: shaSaved, sha_hien_tai: actualSha });
+      }
+    }
+    if (lechMuc.length > 0) {
+      trangDirty.push({
+        file: `wiki/concepts/${f}`,
+        id: fm.id || f.replace(/\.md$/, ''),
+        so_muc_lech: lechMuc.length,
+        chi_tiet: lechMuc,
+      });
+    }
+  }
+
+  return {
+    chuan: CHUAN_NGU_MO_V2,
+    tong_trang_co_dep_units: tongTrang,
+    tong_diem_neo_dep_units: tongDiem,
+    so_trang_dirty: trangDirty.length,
+    trang_dirty: trangDirty,
+  };
+}
+
 export function chayNguMoTatDinh(so, root = ROOT, today = homNay(), bundles = {}) {
   const t0 = performance.now();
   const dieuKhoan = bundles.dieuKhoan || dungDieuKhoan(so, root, today);
@@ -172,6 +240,7 @@ export function chayNguMoTatDinh(so, root = ROOT, today = homNay(), bundles = {}
   const sdd = bundles.suaDoiDieu || napSuaDoiDieu(root);
 
   const vanTayRes = quetLechVanTayDieuKhoan(so, root, today, { ...bundles, dieuKhoan, suaDoiDieu: sdd });
+  const kiemDepUnitsWiki = kiemTraTrangConceptDirty(root, dieuKhoan, so);
 
   const dkSlugs = new Set((dieuKhoan?.nguyen_van_nguon_a || []).map((v) => v.slug));
   const dkClauseCountBySlug = new Map((dieuKhoan?.nguyen_van_nguon_a || []).map((v) => [v.slug, (v.dieu_khoan || []).length]));
@@ -232,10 +301,12 @@ export function chayNguMoTatDinh(so, root = ROOT, today = homNay(), bundles = {}
 
   return {
     chuan: CHUAN_NGU_MO,
+    chuan_v2: CHUAN_NGU_MO_V2,
     phien_ban: today,
     luoc_do_phien_ban: LUOC_DO_PHIEN_BAN,
     lop_du_lieu: LOP_DU_LIEU.KY_THUAT,
     kiem_van_tay: vanTayRes,
+    kiem_dep_units_wiki: kiemDepUnitsWiki,
     thieu_sua_doi_dieu: {
       tong: thieuSuaDoiDieu.length,
       danh_sach: thieuSuaDoiDieu.slice(0, 30),
