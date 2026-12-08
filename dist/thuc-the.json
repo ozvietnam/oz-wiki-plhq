@@ -1,21 +1,21 @@
 {
- "phien_ban": "2026-12-07",
+ "phien_ban": "2026-12-08",
  "luoc_do_phien_ban": "1.7.0",
  "chuan_thuc_the": "thuc-the-plhq@1",
  "lop_du_lieu": "RUT_TU_LUAT",
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
- "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-07).",
+ "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-08).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "thong_ke": {
-  "tong_thuc_the": 3944,
-  "tong_diem_neo_dieu_khoan": 5527,
-  "so_dieu_khoan_nguon_a_da_quet": 15060,
+  "tong_thuc_the": 4042,
+  "tong_diem_neo_dieu_khoan": 5667,
+  "so_dieu_khoan_nguon_a_da_quet": 15343,
   "theo_nhom": {
    "LOAI_HINH_HAI_QUAN": 40,
    "QUY_CHUAN_TIEU_CHUAN": 67,
-   "CHUNG_TU_BIEU_MAU": 968,
+   "CHUNG_TU_BIEU_MAU": 1004,
    "THU_TUC_CHUYEN_NGANH": 27,
-   "THOI_HAN_LUAT_DINH": 1533,
+   "THOI_HAN_LUAT_DINH": 1595,
    "CO_QUAN_THAM_QUYEN": 27,
    "BIEN_PHAP_PVTM": 24,
    "HOA_CHAT_CAS": 1258
@@ -66281,6 +66281,1356 @@
    "van": "005facbdc5924ac94bc0e8f8273d7d1b277592ddc01549ac43991229eb1e880f"
   },
   {
+   "id": "ct:mau-so:34-2025-nd-cp:01",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 01",
+   "ten": "Mẫu số 01 (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 01",
+    "Mẫu số 01 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:01",
+    "mau-so:34-2025-nd-cp:01",
+    "mẫu số 01",
+    "mẫu số 01 (34/2025/nđ-cp)",
+    "mẫu số 01 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:01",
+    "mau so 01",
+    "mau so 01 (34/2025/nd-cp)",
+    "mau so 01 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:01"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:3",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      181,
+      190
+     ],
+     "khop_nguyen_van": "Mẫu số 01",
+     "van_tay": "43e32c380bb94dcee85ea9f7f099e54c003f79347b4064dde71269be1c441748"
+    },
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:43",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      141,
+      150
+     ],
+     "khop_nguyen_van": "mẫu số 01",
+     "van_tay": "13faffa638a9b30b6220f49555794209bdba5f3d04562c151cb76857cfb1ee8c"
+    },
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:43",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      313,
+      322
+     ],
+     "khop_nguyen_van": "mẫu số 01",
+     "van_tay": "13faffa638a9b30b6220f49555794209bdba5f3d04562c151cb76857cfb1ee8c"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "01",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "499ed7fbeb7d70e70700a98a9ba163e80b1992a2ed53012674c314860ed704f6"
+  },
+  {
+   "id": "ct:mau-so:34-2025-nd-cp:02",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 02",
+   "ten": "Mẫu số 02 (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 02",
+    "Mẫu số 02 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:02",
+    "mau-so:34-2025-nd-cp:02",
+    "mẫu số 02",
+    "mẫu số 02 (34/2025/nđ-cp)",
+    "mẫu số 02 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:02",
+    "mau so 02",
+    "mau so 02 (34/2025/nd-cp)",
+    "mau so 02 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:02"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      2940,
+      2949
+     ],
+     "khop_nguyen_van": "Mẫu số 02",
+     "van_tay": "d731e5eef8de690ec159a76bb1954c5f01f00d4afaec9b13f8e27d0f73bb278b"
+    },
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      3575,
+      3584
+     ],
+     "khop_nguyen_van": "Mẫu số 02",
+     "van_tay": "d731e5eef8de690ec159a76bb1954c5f01f00d4afaec9b13f8e27d0f73bb278b"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "02",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "8cd209b4054fc1ca47864c85238b39536b52a7f7510dd7f9d2aa4ab257d474cd"
+  },
+  {
+   "id": "ct:mau-so:34-2025-nd-cp:03",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 03",
+   "ten": "Mẫu số 03 (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 03",
+    "Mẫu số 03 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:03",
+    "mau-so:34-2025-nd-cp:03",
+    "mẫu số 03",
+    "mẫu số 03 (34/2025/nđ-cp)",
+    "mẫu số 03 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:03",
+    "mau so 03",
+    "mau so 03 (34/2025/nd-cp)",
+    "mau so 03 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:03"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:5",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      296,
+      305
+     ],
+     "khop_nguyen_van": "Mẫu số 03",
+     "van_tay": "0a45b55be884cc7ad1c0b742e88e0c99831d3c82584e755b3f5b9d28668900f1"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "03",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "a26ab6d533060aec68b84294b3b05cb873e69f9131847331f39e3b347e0f23dc"
+  },
+  {
+   "id": "ct:mau-so:34-2025-nd-cp:04",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 04",
+   "ten": "Mẫu số 04 (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 04",
+    "Mẫu số 04 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:04",
+    "mau-so:34-2025-nd-cp:04",
+    "mẫu số 04",
+    "mẫu số 04 (34/2025/nđ-cp)",
+    "mẫu số 04 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:04",
+    "mau so 04",
+    "mau so 04 (34/2025/nd-cp)",
+    "mau so 04 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:04"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:7",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      379,
+      388
+     ],
+     "khop_nguyen_van": "Mẫu số 04",
+     "van_tay": "fdb153f0b3fab0e1792abfde46c1994424dd1ec7f81626da8b3c29ece6e91a63"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "04",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "9ac41d4f46b1de56e8ab0f9c44213d3f56e55c052939cd07280013bee632f2c2"
+  },
+  {
+   "id": "ct:mau-so:34-2025-nd-cp:05",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 05",
+   "ten": "Mẫu số 05 (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 05",
+    "Mẫu số 05 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:05",
+    "mau-so:34-2025-nd-cp:05",
+    "mẫu số 05",
+    "mẫu số 05 (34/2025/nđ-cp)",
+    "mẫu số 05 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:05",
+    "mau so 05",
+    "mau so 05 (34/2025/nd-cp)",
+    "mau so 05 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:05"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:7",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      1812,
+      1821
+     ],
+     "khop_nguyen_van": "Mẫu số 05",
+     "van_tay": "b6211b450d6d528e7d068493ec6982f3bf50d0e6a0a27add497c8fbc8b7ad9dc"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "05",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "997c298f3011c4afbf029a0a4b7ebb7c7e9be6e63e072dbc89b01ba6a72977bc"
+  },
+  {
+   "id": "ct:mau-so:34-2025-nd-cp:06",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 06",
+   "ten": "Mẫu số 06 (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 06",
+    "Mẫu số 06 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:06",
+    "mau-so:34-2025-nd-cp:06",
+    "mẫu số 06",
+    "mẫu số 06 (34/2025/nđ-cp)",
+    "mẫu số 06 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:06",
+    "mau so 06",
+    "mau so 06 (34/2025/nd-cp)",
+    "mau so 06 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:06"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:8",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      1465,
+      1474
+     ],
+     "khop_nguyen_van": "Mẫu số 06",
+     "van_tay": "14aaddcdaa8bdd514f34905d92bbba4e79be6ef2f2ebd0b52313d6e2b898ef90"
+    },
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:8",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      2324,
+      2333
+     ],
+     "khop_nguyen_van": "Mẫu số 06",
+     "van_tay": "14aaddcdaa8bdd514f34905d92bbba4e79be6ef2f2ebd0b52313d6e2b898ef90"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "06",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "07f859af5eee78a734c13d68dcaddb533da5570df5d3c6dac7f67f7cbf4bc537"
+  },
+  {
+   "id": "ct:mau-so:34-2025-nd-cp:07",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 07",
+   "ten": "Mẫu số 07 (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 07",
+    "Mẫu số 07 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:07",
+    "mau-so:34-2025-nd-cp:07",
+    "mẫu số 07",
+    "mẫu số 07 (34/2025/nđ-cp)",
+    "mẫu số 07 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:07",
+    "mau so 07",
+    "mau so 07 (34/2025/nd-cp)",
+    "mau so 07 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:07"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:8",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      3336,
+      3345
+     ],
+     "khop_nguyen_van": "Mẫu số 07",
+     "van_tay": "2dcaa447f87c6a2022fd77b836b8d3bbc44d2a9f72f68107b1fb2718e5451845"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "07",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "734bced5776a207e2dce5514927465cdd7b835fc8a66ac6a08f643098bcb8733"
+  },
+  {
+   "id": "ct:mau-so:34-2025-nd-cp:09",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 09",
+   "ten": "Mẫu số 09 (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 09",
+    "Mẫu số 09 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:09",
+    "mau-so:34-2025-nd-cp:09",
+    "mẫu số 09",
+    "mẫu số 09 (34/2025/nđ-cp)",
+    "mẫu số 09 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:09",
+    "mau so 09",
+    "mau so 09 (34/2025/nd-cp)",
+    "mau so 09 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:09"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:9",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      846,
+      855
+     ],
+     "khop_nguyen_van": "Mẫu số 09",
+     "van_tay": "f895fc19e1bdc445283691150a82011d2dfe7595627febd034791eec0f046dca"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "09",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "b81eff11822ba9a29104d870060f5dc8b7b40da8662590ff8235a9584ccb2b34"
+  },
+  {
+   "id": "ct:mau-so:34-2025-nd-cp:10",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 10",
+   "ten": "Mẫu số 10 (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 10",
+    "Mẫu số 10 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:10",
+    "mau-so:34-2025-nd-cp:10",
+    "mẫu số 10",
+    "mẫu số 10 (34/2025/nđ-cp)",
+    "mẫu số 10 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:10",
+    "mau so 10",
+    "mau so 10 (34/2025/nd-cp)",
+    "mau so 10 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:10"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:9",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      374,
+      383
+     ],
+     "khop_nguyen_van": "Mẫu số 10",
+     "van_tay": "600c304f6dd0a99d30679b2ecdef71717c98bb3b3257e70925168f5a049a49d0"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "10",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "a45cfc238285570c715634437fe8add6d09bd3519c3e0106fe85ac85aaa96c3b"
+  },
+  {
+   "id": "ct:mau-so:34-2025-nd-cp:15",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 15",
+   "ten": "Mẫu số 15 (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 15",
+    "Mẫu số 15 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:15",
+    "mau-so:34-2025-nd-cp:15",
+    "mẫu số 15",
+    "mẫu số 15 (34/2025/nđ-cp)",
+    "mẫu số 15 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:15",
+    "mau so 15",
+    "mau so 15 (34/2025/nd-cp)",
+    "mau so 15 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:15"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:15",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      154,
+      163
+     ],
+     "khop_nguyen_van": "Mẫu số 15",
+     "van_tay": "59b0ccdbdff8ef00e77d659834b180c4d2c3f5b6f061f1aad9cf8d21bbe624f2"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "15",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "c1335e1b51ea7d49770357278dc90be4785e6447141a7c7fd64620e10b460b1a"
+  },
+  {
+   "id": "ct:mau-so:34-2025-nd-cp:16",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 16",
+   "ten": "Mẫu số 16 (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 16",
+    "Mẫu số 16 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:16",
+    "mau-so:34-2025-nd-cp:16",
+    "mẫu số 16",
+    "mẫu số 16 (34/2025/nđ-cp)",
+    "mẫu số 16 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:16",
+    "mau so 16",
+    "mau so 16 (34/2025/nd-cp)",
+    "mau so 16 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:16"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:16",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      225,
+      234
+     ],
+     "khop_nguyen_van": "Mẫu số 16",
+     "van_tay": "c6387e7d815fb4db3502705b2e3216139f09f6e8331d320190fa0ce6cacefce5"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "16",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "e21da0fb963271f88bfc814bf97d67be9916a4dba79b994df2fd64b8e03d3724"
+  },
+  {
+   "id": "ct:mau-so:34-2025-nd-cp:2a",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 2a",
+   "ten": "Mẫu số 2a (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 2a",
+    "Mẫu số 2a 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:2a",
+    "mau-so:34-2025-nd-cp:2a",
+    "mẫu số 2a",
+    "mẫu số 2a (34/2025/nđ-cp)",
+    "mẫu số 2a 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:2a",
+    "mau so 2a",
+    "mau so 2a (34/2025/nd-cp)",
+    "mau so 2a 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:2a"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      4779,
+      4788
+     ],
+     "khop_nguyen_van": "Mẫu số 2a",
+     "van_tay": "8c2d4c75ba60558b62204baaeae061d5f09f3e2f2baf07ab69175c642408dd3f"
+    },
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      6319,
+      6328
+     ],
+     "khop_nguyen_van": "Mẫu số 2a",
+     "van_tay": "8c2d4c75ba60558b62204baaeae061d5f09f3e2f2baf07ab69175c642408dd3f"
+    },
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      8254,
+      8263
+     ],
+     "khop_nguyen_van": "Mẫu số 2a",
+     "van_tay": "8c2d4c75ba60558b62204baaeae061d5f09f3e2f2baf07ab69175c642408dd3f"
+    },
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:44",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      21,
+      30
+     ],
+     "khop_nguyen_van": "mẫu số 2a",
+     "van_tay": "966bcdd09c72b9221ed783a91f628b52d97ec9020e0700eebe43cc29606ca84a"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "2a",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "513fc0d39cb6a8cc0aef28a6bdce0cb50fc17b01cf138fc78022b9cba0d2ae73"
+  },
+  {
+   "id": "ct:mau-so:34-2025-nd-cp:31",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 31",
+   "ten": "Mẫu số 31 (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 31",
+    "Mẫu số 31 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:31",
+    "mau-so:34-2025-nd-cp:31",
+    "mẫu số 31",
+    "mẫu số 31 (34/2025/nđ-cp)",
+    "mẫu số 31 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:31",
+    "mau so 31",
+    "mau so 31 (34/2025/nd-cp)",
+    "mau so 31 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:31"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:19",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      437,
+      446
+     ],
+     "khop_nguyen_van": "Mẫu số 31",
+     "van_tay": "93fe702234401795ae502d6a8cd8f285d30c7d0b971034f221aa80877d085531"
+    },
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:20",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      447,
+      456
+     ],
+     "khop_nguyen_van": "Mẫu số 31",
+     "van_tay": "93fe702234401795ae502d6a8cd8f285d30c7d0b971034f221aa80877d085531"
+    },
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:21",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      524,
+      533
+     ],
+     "khop_nguyen_van": "Mẫu số 31",
+     "van_tay": "93fe702234401795ae502d6a8cd8f285d30c7d0b971034f221aa80877d085531"
+    },
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:22",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      411,
+      420
+     ],
+     "khop_nguyen_van": "Mẫu số 31",
+     "van_tay": "93fe702234401795ae502d6a8cd8f285d30c7d0b971034f221aa80877d085531"
+    },
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:23",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      376,
+      385
+     ],
+     "khop_nguyen_van": "Mẫu số 31",
+     "van_tay": "93fe702234401795ae502d6a8cd8f285d30c7d0b971034f221aa80877d085531"
+    },
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:24",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      411,
+      420
+     ],
+     "khop_nguyen_van": "Mẫu số 31",
+     "van_tay": "93fe702234401795ae502d6a8cd8f285d30c7d0b971034f221aa80877d085531"
+    },
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:25",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      411,
+      420
+     ],
+     "khop_nguyen_van": "Mẫu số 31",
+     "van_tay": "93fe702234401795ae502d6a8cd8f285d30c7d0b971034f221aa80877d085531"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "31",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "2ef21c4b9705c77cf2c0bf6d4e0dfd227b7d6a2210b090c2e26fb2ea64dbfd6e"
+  },
+  {
+   "id": "ct:mau-so:34-2025-nd-cp:35",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 35",
+   "ten": "Mẫu số 35 (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 35",
+    "Mẫu số 35 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:35",
+    "mau-so:34-2025-nd-cp:35",
+    "mẫu số 35",
+    "mẫu số 35 (34/2025/nđ-cp)",
+    "mẫu số 35 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:35",
+    "mau so 35",
+    "mau so 35 (34/2025/nd-cp)",
+    "mau so 35 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:35"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:26",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      799,
+      808
+     ],
+     "khop_nguyen_van": "Mẫu số 35",
+     "van_tay": "742e09685da3003b0b4e6864d8932252139e63f150d6273af96ded9a6f99e75e"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "35",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "10141cb3ec35623dbad14171c9bc7cb8607c9104235a9fe3e8d3c80cd15885b1"
+  },
+  {
+   "id": "ct:mau-so:34-2025-nd-cp:35a",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 35a",
+   "ten": "Mẫu số 35a (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 35a",
+    "Mẫu số 35a 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:35a",
+    "mau-so:34-2025-nd-cp:35a",
+    "mẫu số 35a",
+    "mẫu số 35a (34/2025/nđ-cp)",
+    "mẫu số 35a 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:35a",
+    "mau so 35a",
+    "mau so 35a (34/2025/nd-cp)",
+    "mau so 35a 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:35a"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:26",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      1070,
+      1080
+     ],
+     "khop_nguyen_van": "Mẫu số 35a",
+     "van_tay": "53971efc7e227e8ef08b7e33680493fe69c04e7b11160a9ea66c2044a0190d5d"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "35a",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "6d62b4fb5942409b502e6790f8b25284093e0fe5bc73b73f07d01e1b1847b7c9"
+  },
+  {
+   "id": "ct:mau-so:34-2025-nd-cp:40",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 40",
+   "ten": "Mẫu số 40 (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 40",
+    "Mẫu số 40 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:40",
+    "mau-so:34-2025-nd-cp:40",
+    "mẫu số 40",
+    "mẫu số 40 (34/2025/nđ-cp)",
+    "mẫu số 40 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:40",
+    "mau so 40",
+    "mau so 40 (34/2025/nd-cp)",
+    "mau so 40 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:40"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:32",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      350,
+      359
+     ],
+     "khop_nguyen_van": "Mẫu số 40",
+     "van_tay": "29194cf41020959206bfc1d2fb2389771969c042fd1dd66a9dfdbdc8750c3ee5"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "40",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "5064c951dff1c3d664b59ec660d96efe52d902fbc966d5dee04bce137a03c69d"
+  },
+  {
+   "id": "ct:mau-so:34-2025-nd-cp:42",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 42",
+   "ten": "Mẫu số 42 (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 42",
+    "Mẫu số 42 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:42",
+    "mau-so:34-2025-nd-cp:42",
+    "mẫu số 42",
+    "mẫu số 42 (34/2025/nđ-cp)",
+    "mẫu số 42 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:42",
+    "mau so 42",
+    "mau so 42 (34/2025/nd-cp)",
+    "mau so 42 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:42"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:43",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      499,
+      508
+     ],
+     "khop_nguyen_van": "mẫu số 42",
+     "van_tay": "9c3fdb5c4891399df3fe2057b58665904e9ead99f04e798be63898cfbd20b268"
+    },
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:43",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      630,
+      639
+     ],
+     "khop_nguyen_van": "mẫu số 42",
+     "van_tay": "9c3fdb5c4891399df3fe2057b58665904e9ead99f04e798be63898cfbd20b268"
+    },
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:3",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      105,
+      114
+     ],
+     "khop_nguyen_van": "mẫu số 42",
+     "van_tay": "9c3fdb5c4891399df3fe2057b58665904e9ead99f04e798be63898cfbd20b268"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "42",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "0f08e4db64d51135214008fcede510f15d755f323461e65f7bd5f9c995f76289"
+  },
+  {
+   "id": "ct:mau-so:34-2025-nd-cp:63",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 63",
+   "ten": "Mẫu số 63 (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 63",
+    "Mẫu số 63 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:63",
+    "mau-so:34-2025-nd-cp:63",
+    "mẫu số 63",
+    "mẫu số 63 (34/2025/nđ-cp)",
+    "mẫu số 63 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:63",
+    "mau so 63",
+    "mau so 63 (34/2025/nd-cp)",
+    "mau so 63 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:63"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:10",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      923,
+      932
+     ],
+     "khop_nguyen_van": "Mẫu số 63",
+     "van_tay": "1ce1e519f316ccb51aef42e4e7cc432a045ebe5d087d18e5aa34424f9bfb7531"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "63",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "570130e1d08891951bc05acd938a834bd1d80cd8b898b51a155a9288f1092f4f"
+  },
+  {
+   "id": "ct:mau-so:34-2025-nd-cp:64",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 64",
+   "ten": "Mẫu số 64 (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 64",
+    "Mẫu số 64 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:64",
+    "mau-so:34-2025-nd-cp:64",
+    "mẫu số 64",
+    "mẫu số 64 (34/2025/nđ-cp)",
+    "mẫu số 64 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:64",
+    "mau so 64",
+    "mau so 64 (34/2025/nd-cp)",
+    "mau so 64 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:64"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:10",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      713,
+      722
+     ],
+     "khop_nguyen_van": "Mẫu số 64",
+     "van_tay": "5ded503e0d3b8709c4eebba3974c416f836ad38def1f4f89d16a1706e0bb6a5e"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "64",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "13d9b664191c6cf6494e1b9452f7999b14702b1c732b248e700b235be556542f"
+  },
+  {
+   "id": "ct:mau-so:34-2025-nd-cp:65",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 65",
+   "ten": "Mẫu số 65 (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 65",
+    "Mẫu số 65 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:65",
+    "mau-so:34-2025-nd-cp:65",
+    "mẫu số 65",
+    "mẫu số 65 (34/2025/nđ-cp)",
+    "mẫu số 65 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:65",
+    "mau so 65",
+    "mau so 65 (34/2025/nd-cp)",
+    "mau so 65 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:65"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:36",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      1513,
+      1522
+     ],
+     "khop_nguyen_van": "Mẫu số 65",
+     "van_tay": "4c67e04b023b5a4b7a15b4340ff73550916806be527cc7b4f17782d20221ede2"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "65",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "2a7d3a09d7667f4eb6bae58df7b382845e6565a077c8bfdc68e87880d5b7ab39"
+  },
+  {
+   "id": "ct:mau-so:34-2025-nd-cp:66",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 66",
+   "ten": "Mẫu số 66 (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 66",
+    "Mẫu số 66 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:66",
+    "mau-so:34-2025-nd-cp:66",
+    "mẫu số 66",
+    "mẫu số 66 (34/2025/nđ-cp)",
+    "mẫu số 66 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:66",
+    "mau so 66",
+    "mau so 66 (34/2025/nd-cp)",
+    "mau so 66 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:66"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:36",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      1319,
+      1328
+     ],
+     "khop_nguyen_van": "Mẫu số 66",
+     "van_tay": "934cec3e62f50f51fad8ea9ee92fc16c71b9fd1878b300f2fde1134e775b035b"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "66",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "7025991406e86482f68f165c479798a7b423157d3a7652524d9ffecba006caa3"
+  },
+  {
+   "id": "ct:mau-so:34-2025-nd-cp:67",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 67",
+   "ten": "Mẫu số 67 (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 67",
+    "Mẫu số 67 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:67",
+    "mau-so:34-2025-nd-cp:67",
+    "mẫu số 67",
+    "mẫu số 67 (34/2025/nđ-cp)",
+    "mẫu số 67 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:67",
+    "mau so 67",
+    "mau so 67 (34/2025/nd-cp)",
+    "mau so 67 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:67"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:36",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      4836,
+      4845
+     ],
+     "khop_nguyen_van": "Mẫu số 67",
+     "van_tay": "edab8afe51926b32324eeb95c98dad59d54b432eea090f9c24dd066fdd64f33f"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "67",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "22df2fabb974b82248a75c865c497ae7024d34188f3fe2f3658aee28b10d470f"
+  },
+  {
+   "id": "ct:mau-so:34-2025-nd-cp:68",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 68",
+   "ten": "Mẫu số 68 (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 68",
+    "Mẫu số 68 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:68",
+    "mau-so:34-2025-nd-cp:68",
+    "mẫu số 68",
+    "mẫu số 68 (34/2025/nđ-cp)",
+    "mẫu số 68 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:68",
+    "mau so 68",
+    "mau so 68 (34/2025/nd-cp)",
+    "mau so 68 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:68"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:36",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      4533,
+      4542
+     ],
+     "khop_nguyen_van": "Mẫu số 68",
+     "van_tay": "9f9d899af15f944b6d132e1d53ecad867299f2c89a3d13362aacccf5b113a067"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "68",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "94776af9d8ff605a7b19ba0a76d7df262262db658bc32921af06f916716a144c"
+  },
+  {
+   "id": "ct:mau-so:34-2025-nd-cp:69",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 69",
+   "ten": "Mẫu số 69 (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 69",
+    "Mẫu số 69 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:69",
+    "mau-so:34-2025-nd-cp:69",
+    "mẫu số 69",
+    "mẫu số 69 (34/2025/nđ-cp)",
+    "mẫu số 69 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:69",
+    "mau so 69",
+    "mau so 69 (34/2025/nd-cp)",
+    "mau so 69 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:69"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:36",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      6257,
+      6266
+     ],
+     "khop_nguyen_van": "Mẫu số 69",
+     "van_tay": "e7e413325563b3de0e30d81ae9121a12a3aff68d5727772743c0dc11b924fdf3"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "69",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "d98d26ad99cee1ee6a181b0a690ff7a15d2faf8a250ac736a3168825f9ceeb8a"
+  },
+  {
+   "id": "ct:mau-so:34-2025-nd-cp:70",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 70",
+   "ten": "Mẫu số 70 (34/2025/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 70",
+    "Mẫu số 70 34/2025/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "34/2025/nđ-cp",
+    "ct:mau-so:34-2025-nd-cp:70",
+    "mau-so:34-2025-nd-cp:70",
+    "mẫu số 70",
+    "mẫu số 70 (34/2025/nđ-cp)",
+    "mẫu số 70 34/2025/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "34/2025/nd-cp",
+    "ct:mau-so:34-2025-nd-cp:70",
+    "mau so 70",
+    "mau so 70 (34/2025/nd-cp)",
+    "mau so 70 34/2025/nd-cp",
+    "mau-so:34-2025-nd-cp:70"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:36",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      6454,
+      6463
+     ],
+     "khop_nguyen_van": "Mẫu số 70",
+     "van_tay": "215dbe0423d224b7abec78cb47839e90ae6b5142bf797b3986cc1767ef10a55a"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "70",
+    "so_hieu_van_ban": "34/2025/NĐ-CP"
+   },
+   "van": "549df71ad14ef0bb1815583074b5afac2657836dd17a55af1c199d18fbbf4d3e"
+  },
+  {
    "id": "ct:mau-so:342-2026-nd-cp:01",
    "nhom": "CHUNG_TU_BIEU_MAU",
    "lop_du_lieu": "RUT_TU_LUAT",
@@ -77209,6 +78559,804 @@
     "so_hieu_van_ban": "72/2024/NĐ-CP"
    },
    "van": "01aa67889945b1c89729ec88a28479170119c0b29b3cac1a0080f3c7d7df0e05"
+  },
+  {
+   "id": "ct:mau-so:74-2023-nd-cp:01",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 01",
+   "ten": "Mẫu số 01 (74/2023/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 01",
+    "Mẫu số 01 74/2023/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "74/2023/nđ-cp",
+    "ct:mau-so:74-2023-nd-cp:01",
+    "mau-so:74-2023-nd-cp:01",
+    "mẫu số 01",
+    "mẫu số 01 (74/2023/nđ-cp)",
+    "mẫu số 01 74/2023/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "74/2023/nd-cp",
+    "ct:mau-so:74-2023-nd-cp:01",
+    "mau so 01",
+    "mau so 01 (74/2023/nd-cp)",
+    "mau so 01 74/2023/nd-cp",
+    "mau-so:74-2023-nd-cp:01"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:3:k:2",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      337,
+      346
+     ],
+     "khop_nguyen_van": "Mẫu số 01",
+     "van_tay": "43e32c380bb94dcee85ea9f7f099e54c003f79347b4064dde71269be1c441748"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:3:k:3",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      243,
+      252
+     ],
+     "khop_nguyen_van": "Mẫu số 01",
+     "van_tay": "43e32c380bb94dcee85ea9f7f099e54c003f79347b4064dde71269be1c441748"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:3:k:10",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      13,
+      22
+     ],
+     "khop_nguyen_van": "Mẫu số 01",
+     "van_tay": "43e32c380bb94dcee85ea9f7f099e54c003f79347b4064dde71269be1c441748"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:3:k:10",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      120,
+      129
+     ],
+     "khop_nguyen_van": "Mẫu số 01",
+     "van_tay": "43e32c380bb94dcee85ea9f7f099e54c003f79347b4064dde71269be1c441748"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:4:k:2",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      431,
+      440
+     ],
+     "khop_nguyen_van": "Mẫu số 01",
+     "van_tay": "43e32c380bb94dcee85ea9f7f099e54c003f79347b4064dde71269be1c441748"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:4:k:5",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      12,
+      21
+     ],
+     "khop_nguyen_van": "Mẫu số 01",
+     "van_tay": "43e32c380bb94dcee85ea9f7f099e54c003f79347b4064dde71269be1c441748"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:4:k:5",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      103,
+      112
+     ],
+     "khop_nguyen_van": "Mẫu số 01",
+     "van_tay": "43e32c380bb94dcee85ea9f7f099e54c003f79347b4064dde71269be1c441748"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "01",
+    "so_hieu_van_ban": "74/2023/NĐ-CP"
+   },
+   "van": "dcbf9b15c918d55761e41be18cea7992386659f271ec30b688bf7e675b866b6a"
+  },
+  {
+   "id": "ct:mau-so:74-2023-nd-cp:02",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 02",
+   "ten": "Mẫu số 02 (74/2023/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 02",
+    "Mẫu số 02 74/2023/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "74/2023/nđ-cp",
+    "ct:mau-so:74-2023-nd-cp:02",
+    "mau-so:74-2023-nd-cp:02",
+    "mẫu số 02",
+    "mẫu số 02 (74/2023/nđ-cp)",
+    "mẫu số 02 74/2023/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "74/2023/nd-cp",
+    "ct:mau-so:74-2023-nd-cp:02",
+    "mau so 02",
+    "mau so 02 (74/2023/nd-cp)",
+    "mau so 02 74/2023/nd-cp",
+    "mau-so:74-2023-nd-cp:02"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:3:k:2",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      765,
+      774
+     ],
+     "khop_nguyen_van": "Mẫu số 02",
+     "van_tay": "d731e5eef8de690ec159a76bb1954c5f01f00d4afaec9b13f8e27d0f73bb278b"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:4:k:2",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      1736,
+      1745
+     ],
+     "khop_nguyen_van": "Mẫu số 02",
+     "van_tay": "d731e5eef8de690ec159a76bb1954c5f01f00d4afaec9b13f8e27d0f73bb278b"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:4:k:5",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      23,
+      32
+     ],
+     "khop_nguyen_van": "Mẫu số 02",
+     "van_tay": "d731e5eef8de690ec159a76bb1954c5f01f00d4afaec9b13f8e27d0f73bb278b"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:4:k:5",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      114,
+      123
+     ],
+     "khop_nguyen_van": "Mẫu số 02",
+     "van_tay": "d731e5eef8de690ec159a76bb1954c5f01f00d4afaec9b13f8e27d0f73bb278b"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "02",
+    "so_hieu_van_ban": "74/2023/NĐ-CP"
+   },
+   "van": "227c6eed292fc5ccefde4687e00afbc1f507221260fe8255c711cb157ce60796"
+  },
+  {
+   "id": "ct:mau-so:74-2023-nd-cp:03",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 03",
+   "ten": "Mẫu số 03 (74/2023/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 03",
+    "Mẫu số 03 74/2023/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "74/2023/nđ-cp",
+    "ct:mau-so:74-2023-nd-cp:03",
+    "mau-so:74-2023-nd-cp:03",
+    "mẫu số 03",
+    "mẫu số 03 (74/2023/nđ-cp)",
+    "mẫu số 03 74/2023/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "74/2023/nd-cp",
+    "ct:mau-so:74-2023-nd-cp:03",
+    "mau so 03",
+    "mau so 03 (74/2023/nd-cp)",
+    "mau so 03 74/2023/nd-cp",
+    "mau-so:74-2023-nd-cp:03"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:3:k:2",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      1232,
+      1241
+     ],
+     "khop_nguyen_van": "Mẫu số 03",
+     "van_tay": "0a45b55be884cc7ad1c0b742e88e0c99831d3c82584e755b3f5b9d28668900f1"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:3:k:10",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      24,
+      33
+     ],
+     "khop_nguyen_van": "Mẫu số 03",
+     "van_tay": "0a45b55be884cc7ad1c0b742e88e0c99831d3c82584e755b3f5b9d28668900f1"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:3:k:10",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      131,
+      140
+     ],
+     "khop_nguyen_van": "Mẫu số 03",
+     "van_tay": "0a45b55be884cc7ad1c0b742e88e0c99831d3c82584e755b3f5b9d28668900f1"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:4:k:5",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      36,
+      45
+     ],
+     "khop_nguyen_van": "Mẫu số 03",
+     "van_tay": "0a45b55be884cc7ad1c0b742e88e0c99831d3c82584e755b3f5b9d28668900f1"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:4:k:5",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      127,
+      136
+     ],
+     "khop_nguyen_van": "Mẫu số 03",
+     "van_tay": "0a45b55be884cc7ad1c0b742e88e0c99831d3c82584e755b3f5b9d28668900f1"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "03",
+    "so_hieu_van_ban": "74/2023/NĐ-CP"
+   },
+   "van": "4d779cf4d7777ef92b64d9268283be693e9b98a9f2aa319522e4f6b148d13e57"
+  },
+  {
+   "id": "ct:mau-so:74-2023-nd-cp:04",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 04",
+   "ten": "Mẫu số 04 (74/2023/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 04",
+    "Mẫu số 04 74/2023/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "74/2023/nđ-cp",
+    "ct:mau-so:74-2023-nd-cp:04",
+    "mau-so:74-2023-nd-cp:04",
+    "mẫu số 04",
+    "mẫu số 04 (74/2023/nđ-cp)",
+    "mẫu số 04 74/2023/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "74/2023/nd-cp",
+    "ct:mau-so:74-2023-nd-cp:04",
+    "mau so 04",
+    "mau so 04 (74/2023/nd-cp)",
+    "mau so 04 74/2023/nd-cp",
+    "mau-so:74-2023-nd-cp:04"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:2:k:1",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      512,
+      521
+     ],
+     "khop_nguyen_van": "Mẫu số 04",
+     "van_tay": "fdb153f0b3fab0e1792abfde46c1994424dd1ec7f81626da8b3c29ece6e91a63"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:2:k:3",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      12,
+      21
+     ],
+     "khop_nguyen_van": "Mẫu số 04",
+     "van_tay": "fdb153f0b3fab0e1792abfde46c1994424dd1ec7f81626da8b3c29ece6e91a63"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:2:k:3",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      108,
+      117
+     ],
+     "khop_nguyen_van": "Mẫu số 04",
+     "van_tay": "fdb153f0b3fab0e1792abfde46c1994424dd1ec7f81626da8b3c29ece6e91a63"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:3:k:7",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      284,
+      293
+     ],
+     "khop_nguyen_van": "Mẫu số 04",
+     "van_tay": "fdb153f0b3fab0e1792abfde46c1994424dd1ec7f81626da8b3c29ece6e91a63"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:3:k:8",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      328,
+      337
+     ],
+     "khop_nguyen_van": "Mẫu số 04",
+     "van_tay": "fdb153f0b3fab0e1792abfde46c1994424dd1ec7f81626da8b3c29ece6e91a63"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:3:k:10",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      35,
+      44
+     ],
+     "khop_nguyen_van": "Mẫu số 04",
+     "van_tay": "fdb153f0b3fab0e1792abfde46c1994424dd1ec7f81626da8b3c29ece6e91a63"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:3:k:10",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      142,
+      151
+     ],
+     "khop_nguyen_van": "Mẫu số 04",
+     "van_tay": "fdb153f0b3fab0e1792abfde46c1994424dd1ec7f81626da8b3c29ece6e91a63"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "04",
+    "so_hieu_van_ban": "74/2023/NĐ-CP"
+   },
+   "van": "37dd09abd0d012d463fdec3469d88d01f5c0a5022ffe68d335a57140bf0f743a"
+  },
+  {
+   "id": "ct:mau-so:74-2023-nd-cp:05",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 05",
+   "ten": "Mẫu số 05 (74/2023/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 05",
+    "Mẫu số 05 74/2023/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "74/2023/nđ-cp",
+    "ct:mau-so:74-2023-nd-cp:05",
+    "mau-so:74-2023-nd-cp:05",
+    "mẫu số 05",
+    "mẫu số 05 (74/2023/nđ-cp)",
+    "mẫu số 05 74/2023/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "74/2023/nd-cp",
+    "ct:mau-so:74-2023-nd-cp:05",
+    "mau so 05",
+    "mau so 05 (74/2023/nd-cp)",
+    "mau so 05 74/2023/nd-cp",
+    "mau-so:74-2023-nd-cp:05"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:2:k:1",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      744,
+      753
+     ],
+     "khop_nguyen_van": "Mẫu số 05",
+     "van_tay": "b6211b450d6d528e7d068493ec6982f3bf50d0e6a0a27add497c8fbc8b7ad9dc"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:2:k:3",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      23,
+      32
+     ],
+     "khop_nguyen_van": "Mẫu số 05",
+     "van_tay": "b6211b450d6d528e7d068493ec6982f3bf50d0e6a0a27add497c8fbc8b7ad9dc"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:2:k:3",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      119,
+      128
+     ],
+     "khop_nguyen_van": "Mẫu số 05",
+     "van_tay": "b6211b450d6d528e7d068493ec6982f3bf50d0e6a0a27add497c8fbc8b7ad9dc"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:3:k:7",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      1515,
+      1524
+     ],
+     "khop_nguyen_van": "Mẫu số 05",
+     "van_tay": "b6211b450d6d528e7d068493ec6982f3bf50d0e6a0a27add497c8fbc8b7ad9dc"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:3:k:10",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      48,
+      57
+     ],
+     "khop_nguyen_van": "Mẫu số 05",
+     "van_tay": "b6211b450d6d528e7d068493ec6982f3bf50d0e6a0a27add497c8fbc8b7ad9dc"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:3:k:10",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      155,
+      164
+     ],
+     "khop_nguyen_van": "Mẫu số 05",
+     "van_tay": "b6211b450d6d528e7d068493ec6982f3bf50d0e6a0a27add497c8fbc8b7ad9dc"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "05",
+    "so_hieu_van_ban": "74/2023/NĐ-CP"
+   },
+   "van": "50e8acbcabe17cc1a8ac007f39a50edc20b95d6e099dec93006e8046f8af653a"
+  },
+  {
+   "id": "ct:mau-so:74-2023-nd-cp:06",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 06",
+   "ten": "Mẫu số 06 (74/2023/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 06",
+    "Mẫu số 06 74/2023/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "74/2023/nđ-cp",
+    "ct:mau-so:74-2023-nd-cp:06",
+    "mau-so:74-2023-nd-cp:06",
+    "mẫu số 06",
+    "mẫu số 06 (74/2023/nđ-cp)",
+    "mẫu số 06 74/2023/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "74/2023/nd-cp",
+    "ct:mau-so:74-2023-nd-cp:06",
+    "mau so 06",
+    "mau so 06 (74/2023/nd-cp)",
+    "mau so 06 74/2023/nd-cp",
+    "mau-so:74-2023-nd-cp:06"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:2:k:2",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      250,
+      259
+     ],
+     "khop_nguyen_van": "Mẫu số 06",
+     "van_tay": "14aaddcdaa8bdd514f34905d92bbba4e79be6ef2f2ebd0b52313d6e2b898ef90"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:2:k:3",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      36,
+      45
+     ],
+     "khop_nguyen_van": "Mẫu số 06",
+     "van_tay": "14aaddcdaa8bdd514f34905d92bbba4e79be6ef2f2ebd0b52313d6e2b898ef90"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:2:k:3",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      132,
+      141
+     ],
+     "khop_nguyen_van": "Mẫu số 06",
+     "van_tay": "14aaddcdaa8bdd514f34905d92bbba4e79be6ef2f2ebd0b52313d6e2b898ef90"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "06",
+    "so_hieu_van_ban": "74/2023/NĐ-CP"
+   },
+   "van": "599603e099543b4baf19d01c975e548b3edf135bb9f9a17997a3b8ae15511fef"
+  },
+  {
+   "id": "ct:mau-so:74-2023-nd-cp:15",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 15",
+   "ten": "Mẫu số 15 (74/2023/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 15",
+    "Mẫu số 15 74/2023/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "74/2023/nđ-cp",
+    "ct:mau-so:74-2023-nd-cp:15",
+    "mau-so:74-2023-nd-cp:15",
+    "mẫu số 15",
+    "mẫu số 15 (74/2023/nđ-cp)",
+    "mẫu số 15 74/2023/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "74/2023/nd-cp",
+    "ct:mau-so:74-2023-nd-cp:15",
+    "mau so 15",
+    "mau so 15 (74/2023/nd-cp)",
+    "mau so 15 74/2023/nd-cp",
+    "mau-so:74-2023-nd-cp:15"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:1:k:2",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      201,
+      210
+     ],
+     "khop_nguyen_van": "Mẫu số 15",
+     "van_tay": "59b0ccdbdff8ef00e77d659834b180c4d2c3f5b6f061f1aad9cf8d21bbe624f2"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "15",
+    "so_hieu_van_ban": "74/2023/NĐ-CP"
+   },
+   "van": "caeda51f68c9aa5f6789b2db87505d7523bcd79f5ff2805a89e22d4ff66a2c57"
+  },
+  {
+   "id": "ct:mau-so:74-2023-nd-cp:16",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 16",
+   "ten": "Mẫu số 16 (74/2023/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 16",
+    "Mẫu số 16 74/2023/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "74/2023/nđ-cp",
+    "ct:mau-so:74-2023-nd-cp:16",
+    "mau-so:74-2023-nd-cp:16",
+    "mẫu số 16",
+    "mẫu số 16 (74/2023/nđ-cp)",
+    "mẫu số 16 74/2023/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "74/2023/nd-cp",
+    "ct:mau-so:74-2023-nd-cp:16",
+    "mau so 16",
+    "mau so 16 (74/2023/nd-cp)",
+    "mau so 16 74/2023/nd-cp",
+    "mau-so:74-2023-nd-cp:16"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:1:k:3",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      200,
+      209
+     ],
+     "khop_nguyen_van": "Mẫu số 16",
+     "van_tay": "c6387e7d815fb4db3502705b2e3216139f09f6e8331d320190fa0ce6cacefce5"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "16",
+    "so_hieu_van_ban": "74/2023/NĐ-CP"
+   },
+   "van": "cdc626b7346ff05546448569a0595970fd7f11217b345708efa5b0416d630675"
+  },
+  {
+   "id": "ct:mau-so:74-2023-nd-cp:59",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 59",
+   "ten": "Mẫu số 59 (74/2023/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 59",
+    "Mẫu số 59 74/2023/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "74/2023/nđ-cp",
+    "ct:mau-so:74-2023-nd-cp:59",
+    "mau-so:74-2023-nd-cp:59",
+    "mẫu số 59",
+    "mẫu số 59 (74/2023/nđ-cp)",
+    "mẫu số 59 74/2023/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "74/2023/nd-cp",
+    "ct:mau-so:74-2023-nd-cp:59",
+    "mau so 59",
+    "mau so 59 (74/2023/nd-cp)",
+    "mau so 59 74/2023/nd-cp",
+    "mau-so:74-2023-nd-cp:59"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:1:k:4",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      243,
+      252
+     ],
+     "khop_nguyen_van": "Mẫu số 59",
+     "van_tay": "410075da6ebfead352041d04c9bc700884a4b823429419bacad90d37b61a0c29"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "59",
+    "so_hieu_van_ban": "74/2023/NĐ-CP"
+   },
+   "van": "7e7925c5e50112df8c1d7d2aa5ed6a9b981215c9a2dcc5aa76a09a79007c9bdd"
+  },
+  {
+   "id": "ct:mau-so:74-2023-nd-cp:60",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 60",
+   "ten": "Mẫu số 60 (74/2023/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 60",
+    "Mẫu số 60 74/2023/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "74/2023/nđ-cp",
+    "ct:mau-so:74-2023-nd-cp:60",
+    "mau-so:74-2023-nd-cp:60",
+    "mẫu số 60",
+    "mẫu số 60 (74/2023/nđ-cp)",
+    "mẫu số 60 74/2023/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "74/2023/nd-cp",
+    "ct:mau-so:74-2023-nd-cp:60",
+    "mau so 60",
+    "mau so 60 (74/2023/nd-cp)",
+    "mau so 60 74/2023/nd-cp",
+    "mau-so:74-2023-nd-cp:60"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:1:k:4",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      316,
+      325
+     ],
+     "khop_nguyen_van": "Mẫu số 60",
+     "van_tay": "fa805b3848b7627f4a120c6ed0cd1e325180570032d1b68ce9996d20b591c4b2"
+    },
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:1:k:5",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      110,
+      119
+     ],
+     "khop_nguyen_van": "Mẫu số 60",
+     "van_tay": "fa805b3848b7627f4a120c6ed0cd1e325180570032d1b68ce9996d20b591c4b2"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "60",
+    "so_hieu_van_ban": "74/2023/NĐ-CP"
+   },
+   "van": "11b28e65c835bf3812bc9d886c147425ca4e25d268ea0fe4710bb0f837f37b6d"
+  },
+  {
+   "id": "ct:mau-so:74-2023-nd-cp:61",
+   "nhom": "CHUNG_TU_BIEU_MAU",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "Mẫu số 61",
+   "ten": "Mẫu số 61 (74/2023/NĐ-CP)",
+   "tu_khoa_dong_nghia": [
+    "Mẫu số 61",
+    "Mẫu số 61 74/2023/NĐ-CP"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "74/2023/nđ-cp",
+    "ct:mau-so:74-2023-nd-cp:61",
+    "mau-so:74-2023-nd-cp:61",
+    "mẫu số 61",
+    "mẫu số 61 (74/2023/nđ-cp)",
+    "mẫu số 61 74/2023/nđ-cp"
+   ],
+   "khoa_khong_dau": [
+    "74/2023/nd-cp",
+    "ct:mau-so:74-2023-nd-cp:61",
+    "mau so 61",
+    "mau so 61 (74/2023/nd-cp)",
+    "mau so 61 74/2023/nd-cp",
+    "mau-so:74-2023-nd-cp:61"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:1:k:4",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      385,
+      394
+     ],
+     "khop_nguyen_van": "Mẫu số 61",
+     "van_tay": "6eda7d9410878deb9e0c9263042ffd7589fb9f0a1839acfb82e3c55dbe51b886"
+    }
+   ],
+   "thuoc_tinh": {
+    "loai_chung_tu": "BIEU_MAU_HANH_CHINH",
+    "ky_hieu_mau": "61",
+    "so_hieu_van_ban": "74/2023/NĐ-CP"
+   },
+   "van": "315b3ad066a024907850bb2517606321ed5a6abb1a08b05a93a496591674460c"
   },
   {
    "id": "ct:mau-so:80-2018-nd-cp:01",
@@ -95411,6 +97559,822 @@
     "dieu": "9"
    },
    "van": "09a229b560c8d950fdaa26891ab298c6dd4361197666b7118b5779c82ff5cb85"
+  },
+  {
+   "id": "th:vb:105-2025-nd-cp:d:10:k:3:285",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "05_NGAY_LAM_VIEC",
+   "ten": "Trong thời hạn 05 ngày làm việc kể từ ngày thông qua biên bản kiểm tra (105/2025/NĐ-CP, Điều 10 khoản 3)",
+   "tu_khoa_dong_nghia": [
+    "Trong thời hạn 05 ngày làm việc kể từ ngày thông qua biên bản kiểm tra",
+    "5 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "05_ngay_lam_viec",
+    "105/2025/nđ-cp",
+    "5 ngày làm việc",
+    "th:vb:105-2025-nd-cp:d:10:k:3:285",
+    "trong thời hạn 05 ngày làm việc kể từ ngày thông qua biên bản kiểm tra",
+    "trong thời hạn 05 ngày làm việc kể từ ngày thông qua biên bản kiểm tra (105/2025/nđ-cp, điều 10 khoản 3)",
+    "vb:105-2025-nd-cp:d:10:k:3:285"
+   ],
+   "khoa_khong_dau": [
+    "05_ngay_lam_viec",
+    "105/2025/nd-cp",
+    "5 ngay lam viec",
+    "th:vb:105-2025-nd-cp:d:10:k:3:285",
+    "trong thoi han 05 ngay lam viec ke tu ngay thong qua bien ban kiem tra",
+    "trong thoi han 05 ngay lam viec ke tu ngay thong qua bien ban kiem tra (105/2025/nd-cp, dieu 10 khoan 3)",
+    "vb:105-2025-nd-cp:d:10:k:3:285"
+   ],
+   "van_ban_can_cu": [
+    "105/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:105-2025-nd-cp:d:10:k:3",
+     "so_hieu": "105/2025/NĐ-CP",
+     "vi_tri": [
+      285,
+      355
+     ],
+     "khop_nguyen_van": "Trong thời hạn 05 ngày làm việc kể từ ngày thông qua biên bản kiểm tra",
+     "van_tay": "aa163bdee2456e4ec6f319809c5685db53f9db219bed118e7d10727ce4f9d8ed"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 5,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:105-2025-nd-cp:d:10:k:3",
+    "dieu": "10"
+   },
+   "van": "8b4424c306f21281fff6dfa9fd6b29af1bba36da0f39b29aa668781f3125f6b3"
+  },
+  {
+   "id": "th:vb:105-2025-nd-cp:d:10:k:3:83",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "05_NGAY_LAM_VIEC",
+   "ten": "Trong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ (105/2025/NĐ-CP, Điều 10 khoản 3)",
+   "tu_khoa_dong_nghia": [
+    "Trong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ",
+    "5 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "05_ngay_lam_viec",
+    "105/2025/nđ-cp",
+    "5 ngày làm việc",
+    "th:vb:105-2025-nd-cp:d:10:k:3:83",
+    "trong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ",
+    "trong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ (105/2025/nđ-cp, điều 10 khoản 3)",
+    "vb:105-2025-nd-cp:d:10:k:3:83"
+   ],
+   "khoa_khong_dau": [
+    "05_ngay_lam_viec",
+    "105/2025/nd-cp",
+    "5 ngay lam viec",
+    "th:vb:105-2025-nd-cp:d:10:k:3:83",
+    "trong thoi han 05 ngay lam viec ke tu ngay nhan du ho so hop le",
+    "trong thoi han 05 ngay lam viec ke tu ngay nhan du ho so hop le (105/2025/nd-cp, dieu 10 khoan 3)",
+    "vb:105-2025-nd-cp:d:10:k:3:83"
+   ],
+   "van_ban_can_cu": [
+    "105/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:105-2025-nd-cp:d:10:k:3",
+     "so_hieu": "105/2025/NĐ-CP",
+     "vi_tri": [
+      83,
+      146
+     ],
+     "khop_nguyen_van": "Trong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ",
+     "van_tay": "82f2c37eac2d635933bc89e8ac738cfc91918cbff3ac8e6f63cfa677b2d115d9"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 5,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:105-2025-nd-cp:d:10:k:3",
+    "dieu": "10"
+   },
+   "van": "9238be07621086cd89ab35892a4eb72d0aaebec60de07e28db6a5e310f76d405"
+  },
+  {
+   "id": "th:vb:105-2025-nd-cp:d:23:k:4:146",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "05_NGAY_LAM_VIEC",
+   "ten": "Trong thời hạn 05 ngày làm việc (105/2025/NĐ-CP, Điều 23 khoản 4)",
+   "tu_khoa_dong_nghia": [
+    "Trong thời hạn 05 ngày làm việc",
+    "5 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "05_ngay_lam_viec",
+    "105/2025/nđ-cp",
+    "5 ngày làm việc",
+    "th:vb:105-2025-nd-cp:d:23:k:4:146",
+    "trong thời hạn 05 ngày làm việc",
+    "trong thời hạn 05 ngày làm việc (105/2025/nđ-cp, điều 23 khoản 4)",
+    "vb:105-2025-nd-cp:d:23:k:4:146"
+   ],
+   "khoa_khong_dau": [
+    "05_ngay_lam_viec",
+    "105/2025/nd-cp",
+    "5 ngay lam viec",
+    "th:vb:105-2025-nd-cp:d:23:k:4:146",
+    "trong thoi han 05 ngay lam viec",
+    "trong thoi han 05 ngay lam viec (105/2025/nd-cp, dieu 23 khoan 4)",
+    "vb:105-2025-nd-cp:d:23:k:4:146"
+   ],
+   "van_ban_can_cu": [
+    "105/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:105-2025-nd-cp:d:23:k:4",
+     "so_hieu": "105/2025/NĐ-CP",
+     "vi_tri": [
+      146,
+      177
+     ],
+     "khop_nguyen_van": "Trong thời hạn 05 ngày làm việc",
+     "van_tay": "30cd339b4183d19afa7d6b62db7130f0ef256b6335bae5199116ec34d67eccad"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 5,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:105-2025-nd-cp:d:23:k:4",
+    "dieu": "23"
+   },
+   "van": "31229bff539e584b7a742327a18554593e7dfb18ad665566900179814d80838d"
+  },
+  {
+   "id": "th:vb:105-2025-nd-cp:d:26:634",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "03_NGAY",
+   "ten": "không quá 03 ngày (105/2025/NĐ-CP, Điều 26)",
+   "tu_khoa_dong_nghia": [
+    "không quá 03 ngày",
+    "3 ngày"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "03_ngay",
+    "105/2025/nđ-cp",
+    "3 ngày",
+    "không quá 03 ngày",
+    "không quá 03 ngày (105/2025/nđ-cp, điều 26)",
+    "th:vb:105-2025-nd-cp:d:26:634",
+    "vb:105-2025-nd-cp:d:26:634"
+   ],
+   "khoa_khong_dau": [
+    "03_ngay",
+    "105/2025/nd-cp",
+    "3 ngay",
+    "khong qua 03 ngay",
+    "khong qua 03 ngay (105/2025/nd-cp, dieu 26)",
+    "th:vb:105-2025-nd-cp:d:26:634",
+    "vb:105-2025-nd-cp:d:26:634"
+   ],
+   "van_ban_can_cu": [
+    "105/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:105-2025-nd-cp:d:26",
+     "so_hieu": "105/2025/NĐ-CP",
+     "vi_tri": [
+      634,
+      651
+     ],
+     "khop_nguyen_van": "không quá 03 ngày",
+     "van_tay": "73726e95f28514a3729789dbd2eb9c1da6d826f0ac343758c7d192c7d3043989"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 3,
+    "don_vi": "NGAY",
+    "id_dieu": "vb:105-2025-nd-cp:d:26",
+    "dieu": "26"
+   },
+   "van": "f32602997f17ebc41a2fa392e8a91b29de647da475f0328d574d386cd518abbd"
+  },
+  {
+   "id": "th:vb:105-2025-nd-cp:d:26:922",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "03_NGAY",
+   "ten": "không quá 03 ngày (105/2025/NĐ-CP, Điều 26)",
+   "tu_khoa_dong_nghia": [
+    "không quá 03 ngày",
+    "3 ngày"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "03_ngay",
+    "105/2025/nđ-cp",
+    "3 ngày",
+    "không quá 03 ngày",
+    "không quá 03 ngày (105/2025/nđ-cp, điều 26)",
+    "th:vb:105-2025-nd-cp:d:26:922",
+    "vb:105-2025-nd-cp:d:26:922"
+   ],
+   "khoa_khong_dau": [
+    "03_ngay",
+    "105/2025/nd-cp",
+    "3 ngay",
+    "khong qua 03 ngay",
+    "khong qua 03 ngay (105/2025/nd-cp, dieu 26)",
+    "th:vb:105-2025-nd-cp:d:26:922",
+    "vb:105-2025-nd-cp:d:26:922"
+   ],
+   "van_ban_can_cu": [
+    "105/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:105-2025-nd-cp:d:26",
+     "so_hieu": "105/2025/NĐ-CP",
+     "vi_tri": [
+      922,
+      939
+     ],
+     "khop_nguyen_van": "không quá 03 ngày",
+     "van_tay": "73726e95f28514a3729789dbd2eb9c1da6d826f0ac343758c7d192c7d3043989"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 3,
+    "don_vi": "NGAY",
+    "id_dieu": "vb:105-2025-nd-cp:d:26",
+    "dieu": "26"
+   },
+   "van": "d1ea408545f2e8373ee012991f0e4ba96aab61f7368a3f10800bab9f2f05b7ea"
+  },
+  {
+   "id": "th:vb:105-2025-nd-cp:d:29:k:1:734",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "12_GIO",
+   "ten": "không quá 12 giờ (105/2025/NĐ-CP, Điều 29 khoản 1)",
+   "tu_khoa_dong_nghia": [
+    "không quá 12 giờ",
+    "12 giờ"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "105/2025/nđ-cp",
+    "12 giờ",
+    "12_gio",
+    "không quá 12 giờ",
+    "không quá 12 giờ (105/2025/nđ-cp, điều 29 khoản 1)",
+    "th:vb:105-2025-nd-cp:d:29:k:1:734",
+    "vb:105-2025-nd-cp:d:29:k:1:734"
+   ],
+   "khoa_khong_dau": [
+    "105/2025/nd-cp",
+    "12 gio",
+    "12_gio",
+    "khong qua 12 gio",
+    "khong qua 12 gio (105/2025/nd-cp, dieu 29 khoan 1)",
+    "th:vb:105-2025-nd-cp:d:29:k:1:734",
+    "vb:105-2025-nd-cp:d:29:k:1:734"
+   ],
+   "van_ban_can_cu": [
+    "105/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:105-2025-nd-cp:d:29:k:1",
+     "so_hieu": "105/2025/NĐ-CP",
+     "vi_tri": [
+      734,
+      750
+     ],
+     "khop_nguyen_van": "không quá 12 giờ",
+     "van_tay": "52c24d2fb56d029d261dad9dd6b44d0b4addc209660e202b5dd98dd3d045e07d"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 12,
+    "don_vi": "GIO",
+    "id_dieu": "vb:105-2025-nd-cp:d:29:k:1",
+    "dieu": "29"
+   },
+   "van": "9ca60df4f61772f56665d870deda20a3279380f4632f898499878eec13bf55d8"
+  },
+  {
+   "id": "th:vb:105-2025-nd-cp:d:29:k:1:834",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "08_GIO",
+   "ten": "không quá 08 giờ (105/2025/NĐ-CP, Điều 29 khoản 1)",
+   "tu_khoa_dong_nghia": [
+    "không quá 08 giờ",
+    "8 giờ"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "08_gio",
+    "105/2025/nđ-cp",
+    "8 giờ",
+    "không quá 08 giờ",
+    "không quá 08 giờ (105/2025/nđ-cp, điều 29 khoản 1)",
+    "th:vb:105-2025-nd-cp:d:29:k:1:834",
+    "vb:105-2025-nd-cp:d:29:k:1:834"
+   ],
+   "khoa_khong_dau": [
+    "08_gio",
+    "105/2025/nd-cp",
+    "8 gio",
+    "khong qua 08 gio",
+    "khong qua 08 gio (105/2025/nd-cp, dieu 29 khoan 1)",
+    "th:vb:105-2025-nd-cp:d:29:k:1:834",
+    "vb:105-2025-nd-cp:d:29:k:1:834"
+   ],
+   "van_ban_can_cu": [
+    "105/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:105-2025-nd-cp:d:29:k:1",
+     "so_hieu": "105/2025/NĐ-CP",
+     "vi_tri": [
+      834,
+      850
+     ],
+     "khop_nguyen_van": "không quá 08 giờ",
+     "van_tay": "1776e63c2a510e352c573d4ab3c34d6dc7d4f115b3bc21c8e2d5d0c4f7295e7d"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 8,
+    "don_vi": "GIO",
+    "id_dieu": "vb:105-2025-nd-cp:d:29:k:1",
+    "dieu": "29"
+   },
+   "van": "428cef9ade3b4d823cdc35d98ef7e86ada26e70de1685b9c209a9c73cea0b62c"
+  },
+  {
+   "id": "th:vb:105-2025-nd-cp:d:29:k:2:281",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "24_GIO",
+   "ten": "không quá 24 giờ (105/2025/NĐ-CP, Điều 29 khoản 2)",
+   "tu_khoa_dong_nghia": [
+    "không quá 24 giờ",
+    "24 giờ"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "105/2025/nđ-cp",
+    "24 giờ",
+    "24_gio",
+    "không quá 24 giờ",
+    "không quá 24 giờ (105/2025/nđ-cp, điều 29 khoản 2)",
+    "th:vb:105-2025-nd-cp:d:29:k:2:281",
+    "vb:105-2025-nd-cp:d:29:k:2:281"
+   ],
+   "khoa_khong_dau": [
+    "105/2025/nd-cp",
+    "24 gio",
+    "24_gio",
+    "khong qua 24 gio",
+    "khong qua 24 gio (105/2025/nd-cp, dieu 29 khoan 2)",
+    "th:vb:105-2025-nd-cp:d:29:k:2:281",
+    "vb:105-2025-nd-cp:d:29:k:2:281"
+   ],
+   "van_ban_can_cu": [
+    "105/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:105-2025-nd-cp:d:29:k:2",
+     "so_hieu": "105/2025/NĐ-CP",
+     "vi_tri": [
+      281,
+      297
+     ],
+     "khop_nguyen_van": "không quá 24 giờ",
+     "van_tay": "c17569f18570df12b9d7edcc6dd0f4e0d29e4701a7347bd230441923d8fa1516"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 24,
+    "don_vi": "GIO",
+    "id_dieu": "vb:105-2025-nd-cp:d:29:k:2",
+    "dieu": "29"
+   },
+   "van": "43722cafde0f812d4d771090a522f64598ddd4dcdfee0282f6fe5843ab585680"
+  },
+  {
+   "id": "th:vb:105-2025-nd-cp:d:29:k:2:381",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "08_GIO",
+   "ten": "không quá 08 giờ (105/2025/NĐ-CP, Điều 29 khoản 2)",
+   "tu_khoa_dong_nghia": [
+    "không quá 08 giờ",
+    "8 giờ"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "08_gio",
+    "105/2025/nđ-cp",
+    "8 giờ",
+    "không quá 08 giờ",
+    "không quá 08 giờ (105/2025/nđ-cp, điều 29 khoản 2)",
+    "th:vb:105-2025-nd-cp:d:29:k:2:381",
+    "vb:105-2025-nd-cp:d:29:k:2:381"
+   ],
+   "khoa_khong_dau": [
+    "08_gio",
+    "105/2025/nd-cp",
+    "8 gio",
+    "khong qua 08 gio",
+    "khong qua 08 gio (105/2025/nd-cp, dieu 29 khoan 2)",
+    "th:vb:105-2025-nd-cp:d:29:k:2:381",
+    "vb:105-2025-nd-cp:d:29:k:2:381"
+   ],
+   "van_ban_can_cu": [
+    "105/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:105-2025-nd-cp:d:29:k:2",
+     "so_hieu": "105/2025/NĐ-CP",
+     "vi_tri": [
+      381,
+      397
+     ],
+     "khop_nguyen_van": "không quá 08 giờ",
+     "van_tay": "1776e63c2a510e352c573d4ab3c34d6dc7d4f115b3bc21c8e2d5d0c4f7295e7d"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 8,
+    "don_vi": "GIO",
+    "id_dieu": "vb:105-2025-nd-cp:d:29:k:2",
+    "dieu": "29"
+   },
+   "van": "1b2add90f1c7284db1b79f40817d5187848b4c84d29a8cd0b5d916a209e30eba"
+  },
+  {
+   "id": "th:vb:105-2025-nd-cp:d:29:k:3:405",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "32_GIO",
+   "ten": "không quá 32 giờ (105/2025/NĐ-CP, Điều 29 khoản 3)",
+   "tu_khoa_dong_nghia": [
+    "không quá 32 giờ",
+    "32 giờ"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "105/2025/nđ-cp",
+    "32 giờ",
+    "32_gio",
+    "không quá 32 giờ",
+    "không quá 32 giờ (105/2025/nđ-cp, điều 29 khoản 3)",
+    "th:vb:105-2025-nd-cp:d:29:k:3:405",
+    "vb:105-2025-nd-cp:d:29:k:3:405"
+   ],
+   "khoa_khong_dau": [
+    "105/2025/nd-cp",
+    "32 gio",
+    "32_gio",
+    "khong qua 32 gio",
+    "khong qua 32 gio (105/2025/nd-cp, dieu 29 khoan 3)",
+    "th:vb:105-2025-nd-cp:d:29:k:3:405",
+    "vb:105-2025-nd-cp:d:29:k:3:405"
+   ],
+   "van_ban_can_cu": [
+    "105/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:105-2025-nd-cp:d:29:k:3",
+     "so_hieu": "105/2025/NĐ-CP",
+     "vi_tri": [
+      405,
+      421
+     ],
+     "khop_nguyen_van": "không quá 32 giờ",
+     "van_tay": "3bcfc9fd6f26879016539532f1d04bb2937c3e5cfdad73e0d09509f0e38ec7b9"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 32,
+    "don_vi": "GIO",
+    "id_dieu": "vb:105-2025-nd-cp:d:29:k:3",
+    "dieu": "29"
+   },
+   "van": "acf6fac9914e21eb5539bbf95a4ffc9124df48e60dc928db7787d990ea7a46da"
+  },
+  {
+   "id": "th:vb:105-2025-nd-cp:d:29:k:3:505",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "12_GIO",
+   "ten": "không quá 12 giờ (105/2025/NĐ-CP, Điều 29 khoản 3)",
+   "tu_khoa_dong_nghia": [
+    "không quá 12 giờ",
+    "12 giờ"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "105/2025/nđ-cp",
+    "12 giờ",
+    "12_gio",
+    "không quá 12 giờ",
+    "không quá 12 giờ (105/2025/nđ-cp, điều 29 khoản 3)",
+    "th:vb:105-2025-nd-cp:d:29:k:3:505",
+    "vb:105-2025-nd-cp:d:29:k:3:505"
+   ],
+   "khoa_khong_dau": [
+    "105/2025/nd-cp",
+    "12 gio",
+    "12_gio",
+    "khong qua 12 gio",
+    "khong qua 12 gio (105/2025/nd-cp, dieu 29 khoan 3)",
+    "th:vb:105-2025-nd-cp:d:29:k:3:505",
+    "vb:105-2025-nd-cp:d:29:k:3:505"
+   ],
+   "van_ban_can_cu": [
+    "105/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:105-2025-nd-cp:d:29:k:3",
+     "so_hieu": "105/2025/NĐ-CP",
+     "vi_tri": [
+      505,
+      521
+     ],
+     "khop_nguyen_van": "không quá 12 giờ",
+     "van_tay": "52c24d2fb56d029d261dad9dd6b44d0b4addc209660e202b5dd98dd3d045e07d"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 12,
+    "don_vi": "GIO",
+    "id_dieu": "vb:105-2025-nd-cp:d:29:k:3",
+    "dieu": "29"
+   },
+   "van": "1e4b2f52f1aea2984bc93f57118381305912c6b0ed90f685b8bdd06c6d2c581d"
+  },
+  {
+   "id": "th:vb:105-2025-nd-cp:d:33:k:4:424",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "05_NGAY_LAM_VIEC",
+   "ten": "Trong thời hạn 05 ngày làm việc (105/2025/NĐ-CP, Điều 33 khoản 4)",
+   "tu_khoa_dong_nghia": [
+    "Trong thời hạn 05 ngày làm việc",
+    "5 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "05_ngay_lam_viec",
+    "105/2025/nđ-cp",
+    "5 ngày làm việc",
+    "th:vb:105-2025-nd-cp:d:33:k:4:424",
+    "trong thời hạn 05 ngày làm việc",
+    "trong thời hạn 05 ngày làm việc (105/2025/nđ-cp, điều 33 khoản 4)",
+    "vb:105-2025-nd-cp:d:33:k:4:424"
+   ],
+   "khoa_khong_dau": [
+    "05_ngay_lam_viec",
+    "105/2025/nd-cp",
+    "5 ngay lam viec",
+    "th:vb:105-2025-nd-cp:d:33:k:4:424",
+    "trong thoi han 05 ngay lam viec",
+    "trong thoi han 05 ngay lam viec (105/2025/nd-cp, dieu 33 khoan 4)",
+    "vb:105-2025-nd-cp:d:33:k:4:424"
+   ],
+   "van_ban_can_cu": [
+    "105/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:105-2025-nd-cp:d:33:k:4",
+     "so_hieu": "105/2025/NĐ-CP",
+     "vi_tri": [
+      424,
+      455
+     ],
+     "khop_nguyen_van": "Trong thời hạn 05 ngày làm việc",
+     "van_tay": "30cd339b4183d19afa7d6b62db7130f0ef256b6335bae5199116ec34d67eccad"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 5,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:105-2025-nd-cp:d:33:k:4",
+    "dieu": "33"
+   },
+   "van": "fd4bb346e91d8b18697baa91dd6c2d60553a41163cef754468b185eaaeb51191"
+  },
+  {
+   "id": "th:vb:105-2025-nd-cp:d:34:k:3:442",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "05_NGAY_LAM_VIEC",
+   "ten": "Trong thời hạn 05 ngày làm việc (105/2025/NĐ-CP, Điều 34 khoản 3)",
+   "tu_khoa_dong_nghia": [
+    "Trong thời hạn 05 ngày làm việc",
+    "5 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "05_ngay_lam_viec",
+    "105/2025/nđ-cp",
+    "5 ngày làm việc",
+    "th:vb:105-2025-nd-cp:d:34:k:3:442",
+    "trong thời hạn 05 ngày làm việc",
+    "trong thời hạn 05 ngày làm việc (105/2025/nđ-cp, điều 34 khoản 3)",
+    "vb:105-2025-nd-cp:d:34:k:3:442"
+   ],
+   "khoa_khong_dau": [
+    "05_ngay_lam_viec",
+    "105/2025/nd-cp",
+    "5 ngay lam viec",
+    "th:vb:105-2025-nd-cp:d:34:k:3:442",
+    "trong thoi han 05 ngay lam viec",
+    "trong thoi han 05 ngay lam viec (105/2025/nd-cp, dieu 34 khoan 3)",
+    "vb:105-2025-nd-cp:d:34:k:3:442"
+   ],
+   "van_ban_can_cu": [
+    "105/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:105-2025-nd-cp:d:34:k:3",
+     "so_hieu": "105/2025/NĐ-CP",
+     "vi_tri": [
+      442,
+      473
+     ],
+     "khop_nguyen_van": "Trong thời hạn 05 ngày làm việc",
+     "van_tay": "30cd339b4183d19afa7d6b62db7130f0ef256b6335bae5199116ec34d67eccad"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 5,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:105-2025-nd-cp:d:34:k:3",
+    "dieu": "34"
+   },
+   "van": "54a993aade26d4063754abffa006413b2fe266a17456ad690c90f916ba6af3ea"
+  },
+  {
+   "id": "th:vb:105-2025-nd-cp:d:9:k:6:303",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "10_NGAY",
+   "ten": "không quá 10 ngày (105/2025/NĐ-CP, Điều 9 khoản 6)",
+   "tu_khoa_dong_nghia": [
+    "không quá 10 ngày",
+    "10 ngày"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "10 ngày",
+    "105/2025/nđ-cp",
+    "10_ngay",
+    "không quá 10 ngày",
+    "không quá 10 ngày (105/2025/nđ-cp, điều 9 khoản 6)",
+    "th:vb:105-2025-nd-cp:d:9:k:6:303",
+    "vb:105-2025-nd-cp:d:9:k:6:303"
+   ],
+   "khoa_khong_dau": [
+    "10 ngay",
+    "105/2025/nd-cp",
+    "10_ngay",
+    "khong qua 10 ngay",
+    "khong qua 10 ngay (105/2025/nd-cp, dieu 9 khoan 6)",
+    "th:vb:105-2025-nd-cp:d:9:k:6:303",
+    "vb:105-2025-nd-cp:d:9:k:6:303"
+   ],
+   "van_ban_can_cu": [
+    "105/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:105-2025-nd-cp:d:9:k:6",
+     "so_hieu": "105/2025/NĐ-CP",
+     "vi_tri": [
+      303,
+      320
+     ],
+     "khop_nguyen_van": "không quá 10 ngày",
+     "van_tay": "acc19c3733641e42d773a94ac19c51b8b109bca51960a30501a4cf0f0729d5a3"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 10,
+    "don_vi": "NGAY",
+    "id_dieu": "vb:105-2025-nd-cp:d:9:k:6",
+    "dieu": "9"
+   },
+   "van": "0242ddb33710d3596589ed56ef5c94cd45c9370f2178a3046a4cde49ff0d4325"
+  },
+  {
+   "id": "th:vb:105-2025-nd-cp:d:9:k:6:382",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "06_NGAY_LAM_VIEC",
+   "ten": "không quá 06 ngày làm việc (105/2025/NĐ-CP, Điều 9 khoản 6)",
+   "tu_khoa_dong_nghia": [
+    "không quá 06 ngày làm việc",
+    "6 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "06_ngay_lam_viec",
+    "105/2025/nđ-cp",
+    "6 ngày làm việc",
+    "không quá 06 ngày làm việc",
+    "không quá 06 ngày làm việc (105/2025/nđ-cp, điều 9 khoản 6)",
+    "th:vb:105-2025-nd-cp:d:9:k:6:382",
+    "vb:105-2025-nd-cp:d:9:k:6:382"
+   ],
+   "khoa_khong_dau": [
+    "06_ngay_lam_viec",
+    "105/2025/nd-cp",
+    "6 ngay lam viec",
+    "khong qua 06 ngay lam viec",
+    "khong qua 06 ngay lam viec (105/2025/nd-cp, dieu 9 khoan 6)",
+    "th:vb:105-2025-nd-cp:d:9:k:6:382",
+    "vb:105-2025-nd-cp:d:9:k:6:382"
+   ],
+   "van_ban_can_cu": [
+    "105/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:105-2025-nd-cp:d:9:k:6",
+     "so_hieu": "105/2025/NĐ-CP",
+     "vi_tri": [
+      382,
+      408
+     ],
+     "khop_nguyen_van": "không quá 06 ngày làm việc",
+     "van_tay": "73dd503ffb7401376a5d068a05d8a5bec8cadf8d89dd0716625837003cfd8ee0"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 6,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:105-2025-nd-cp:d:9:k:6",
+    "dieu": "9"
+   },
+   "van": "b7ebbc82734d9cd61cbeabeb7e5d661619d30bee19f327f64bd9e7ece0dd086e"
+  },
+  {
+   "id": "th:vb:105-2025-nd-cp:d:9:k:6:529",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "06_NGAY_LAM_VIEC",
+   "ten": "không quá 06 ngày làm việc (105/2025/NĐ-CP, Điều 9 khoản 6)",
+   "tu_khoa_dong_nghia": [
+    "không quá 06 ngày làm việc",
+    "6 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "06_ngay_lam_viec",
+    "105/2025/nđ-cp",
+    "6 ngày làm việc",
+    "không quá 06 ngày làm việc",
+    "không quá 06 ngày làm việc (105/2025/nđ-cp, điều 9 khoản 6)",
+    "th:vb:105-2025-nd-cp:d:9:k:6:529",
+    "vb:105-2025-nd-cp:d:9:k:6:529"
+   ],
+   "khoa_khong_dau": [
+    "06_ngay_lam_viec",
+    "105/2025/nd-cp",
+    "6 ngay lam viec",
+    "khong qua 06 ngay lam viec",
+    "khong qua 06 ngay lam viec (105/2025/nd-cp, dieu 9 khoan 6)",
+    "th:vb:105-2025-nd-cp:d:9:k:6:529",
+    "vb:105-2025-nd-cp:d:9:k:6:529"
+   ],
+   "van_ban_can_cu": [
+    "105/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:105-2025-nd-cp:d:9:k:6",
+     "so_hieu": "105/2025/NĐ-CP",
+     "vi_tri": [
+      529,
+      555
+     ],
+     "khop_nguyen_van": "không quá 06 ngày làm việc",
+     "van_tay": "73dd503ffb7401376a5d068a05d8a5bec8cadf8d89dd0716625837003cfd8ee0"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 6,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:105-2025-nd-cp:d:9:k:6",
+    "dieu": "9"
+   },
+   "van": "a43f25614fb3d500a3e67cc7b341ce03bf1cbe21b9bd54131f58bab18bfda483"
   },
   {
    "id": "th:vb:106-2017-nd-cp:d:1:k:14:48",
@@ -129685,6 +132649,1638 @@
    "van": "1c3cb87398dbfefc57223281216879ce88f88ca7d1f7924f776cf275c1eb4e75"
   },
   {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:10:545",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "07_NGAY_LAM_VIEC",
+   "ten": "chậm nhất 07 ngày làm việc (34/2025/NĐ-CP, Điều 1 khoản 10)",
+   "tu_khoa_dong_nghia": [
+    "chậm nhất 07 ngày làm việc",
+    "7 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "07_ngay_lam_viec",
+    "34/2025/nđ-cp",
+    "7 ngày làm việc",
+    "chậm nhất 07 ngày làm việc",
+    "chậm nhất 07 ngày làm việc (34/2025/nđ-cp, điều 1 khoản 10)",
+    "th:vb:34-2025-nd-cp:d:1:k:10:545",
+    "vb:34-2025-nd-cp:d:1:k:10:545"
+   ],
+   "khoa_khong_dau": [
+    "07_ngay_lam_viec",
+    "34/2025/nd-cp",
+    "7 ngay lam viec",
+    "cham nhat 07 ngay lam viec",
+    "cham nhat 07 ngay lam viec (34/2025/nd-cp, dieu 1 khoan 10)",
+    "th:vb:34-2025-nd-cp:d:1:k:10:545",
+    "vb:34-2025-nd-cp:d:1:k:10:545"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:10",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      545,
+      571
+     ],
+     "khop_nguyen_van": "chậm nhất 07 ngày làm việc",
+     "van_tay": "d3d71e5fb33ac0efe03d3d047e7529015dc6b75f61bb0451d55b432cc1cd37b4"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 7,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:10",
+    "dieu": "1"
+   },
+   "van": "d186e0acaea9235b24cc58736180436e5666c8be85d2bd1df6a18a415f9f05ec"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:26:863",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "04_GIO",
+   "ten": "Chậm nhất 04 giờ làm việc (34/2025/NĐ-CP, Điều 1 khoản 26)",
+   "tu_khoa_dong_nghia": [
+    "Chậm nhất 04 giờ làm việc",
+    "4 giờ làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "04_gio",
+    "34/2025/nđ-cp",
+    "4 giờ làm việc",
+    "chậm nhất 04 giờ làm việc",
+    "chậm nhất 04 giờ làm việc (34/2025/nđ-cp, điều 1 khoản 26)",
+    "th:vb:34-2025-nd-cp:d:1:k:26:863",
+    "vb:34-2025-nd-cp:d:1:k:26:863"
+   ],
+   "khoa_khong_dau": [
+    "04_gio",
+    "34/2025/nd-cp",
+    "4 gio lam viec",
+    "cham nhat 04 gio lam viec",
+    "cham nhat 04 gio lam viec (34/2025/nd-cp, dieu 1 khoan 26)",
+    "th:vb:34-2025-nd-cp:d:1:k:26:863",
+    "vb:34-2025-nd-cp:d:1:k:26:863"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:26",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      863,
+      888
+     ],
+     "khop_nguyen_van": "Chậm nhất 04 giờ làm việc",
+     "van_tay": "21dedc03fffbc8d776e5fc5b662d97019f87e0236325a06198bf1472eaf8647e"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 4,
+    "don_vi": "GIO",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:26",
+    "dieu": "1"
+   },
+   "van": "e854cb450674a4abfd1724f3034c90dc80cacb7049ae5924f0cc340cd5a31269"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:32:725",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "02_NGAY_LAM_VIEC",
+   "ten": "chậm nhất 02 ngày làm việc (34/2025/NĐ-CP, Điều 1 khoản 32)",
+   "tu_khoa_dong_nghia": [
+    "chậm nhất 02 ngày làm việc",
+    "2 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "02_ngay_lam_viec",
+    "2 ngày làm việc",
+    "34/2025/nđ-cp",
+    "chậm nhất 02 ngày làm việc",
+    "chậm nhất 02 ngày làm việc (34/2025/nđ-cp, điều 1 khoản 32)",
+    "th:vb:34-2025-nd-cp:d:1:k:32:725",
+    "vb:34-2025-nd-cp:d:1:k:32:725"
+   ],
+   "khoa_khong_dau": [
+    "02_ngay_lam_viec",
+    "2 ngay lam viec",
+    "34/2025/nd-cp",
+    "cham nhat 02 ngay lam viec",
+    "cham nhat 02 ngay lam viec (34/2025/nd-cp, dieu 1 khoan 32)",
+    "th:vb:34-2025-nd-cp:d:1:k:32:725",
+    "vb:34-2025-nd-cp:d:1:k:32:725"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:32",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      725,
+      751
+     ],
+     "khop_nguyen_van": "chậm nhất 02 ngày làm việc",
+     "van_tay": "82aca8bd1c8477cf6fe30481b0fbca08bad9492957ebb4da55116f2914ba136c"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 2,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:32",
+    "dieu": "1"
+   },
+   "van": "0032073c7e319692c3dc8931d4274f2c8f686d1b0438c7ab19ed40bf370b0fe4"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:32:857",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "07_NGAY_LAM_VIEC",
+   "ten": "chậm nhất 07 ngày làm việc (34/2025/NĐ-CP, Điều 1 khoản 32)",
+   "tu_khoa_dong_nghia": [
+    "chậm nhất 07 ngày làm việc",
+    "7 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "07_ngay_lam_viec",
+    "34/2025/nđ-cp",
+    "7 ngày làm việc",
+    "chậm nhất 07 ngày làm việc",
+    "chậm nhất 07 ngày làm việc (34/2025/nđ-cp, điều 1 khoản 32)",
+    "th:vb:34-2025-nd-cp:d:1:k:32:857",
+    "vb:34-2025-nd-cp:d:1:k:32:857"
+   ],
+   "khoa_khong_dau": [
+    "07_ngay_lam_viec",
+    "34/2025/nd-cp",
+    "7 ngay lam viec",
+    "cham nhat 07 ngay lam viec",
+    "cham nhat 07 ngay lam viec (34/2025/nd-cp, dieu 1 khoan 32)",
+    "th:vb:34-2025-nd-cp:d:1:k:32:857",
+    "vb:34-2025-nd-cp:d:1:k:32:857"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:32",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      857,
+      883
+     ],
+     "khop_nguyen_van": "chậm nhất 07 ngày làm việc",
+     "van_tay": "d3d71e5fb33ac0efe03d3d047e7529015dc6b75f61bb0451d55b432cc1cd37b4"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 7,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:32",
+    "dieu": "1"
+   },
+   "van": "c21348430754fee757aa0e4abf161efcac14a7ade2a448bd25b56a0522e27059"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:36:1116",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "10_NGAY",
+   "ten": "Trong thời hạn 10 ngày kể từ ngày nhận được văn bản trả lời của Bộ Quốc phòng (34/2025/NĐ-CP, Điều 1 khoản 36)",
+   "tu_khoa_dong_nghia": [
+    "Trong thời hạn 10 ngày kể từ ngày nhận được văn bản trả lời của Bộ Quốc phòng",
+    "10 ngày"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "10 ngày",
+    "10_ngay",
+    "34/2025/nđ-cp",
+    "th:vb:34-2025-nd-cp:d:1:k:36:1116",
+    "trong thời hạn 10 ngày kể từ ngày nhận được văn bản trả lời của bộ quốc phòng",
+    "trong thời hạn 10 ngày kể từ ngày nhận được văn bản trả lời của bộ quốc phòng (34/2025/nđ-cp, điều 1 khoản 36)",
+    "vb:34-2025-nd-cp:d:1:k:36:1116"
+   ],
+   "khoa_khong_dau": [
+    "10 ngay",
+    "10_ngay",
+    "34/2025/nd-cp",
+    "th:vb:34-2025-nd-cp:d:1:k:36:1116",
+    "trong thoi han 10 ngay ke tu ngay nhan duoc van ban tra loi cua bo quoc phong",
+    "trong thoi han 10 ngay ke tu ngay nhan duoc van ban tra loi cua bo quoc phong (34/2025/nd-cp, dieu 1 khoan 36)",
+    "vb:34-2025-nd-cp:d:1:k:36:1116"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:36",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      1116,
+      1193
+     ],
+     "khop_nguyen_van": "Trong thời hạn 10 ngày kể từ ngày nhận được văn bản trả lời của Bộ Quốc phòng",
+     "van_tay": "e023dfe92e4cd5b34933b3f173804c7ed31754c4ced45d5b46cdbc3fc8ea2287"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 10,
+    "don_vi": "NGAY",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:36",
+    "dieu": "1"
+   },
+   "van": "37fa6fcbb561649d46d2a931217927278f8c009f24c30ed79c2840961a4d7805"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:36:3919",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "03_NGAY_LAM_VIEC",
+   "ten": "Trong thời hạn 03 ngày làm việc (34/2025/NĐ-CP, Điều 1 khoản 36)",
+   "tu_khoa_dong_nghia": [
+    "Trong thời hạn 03 ngày làm việc",
+    "3 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "03_ngay_lam_viec",
+    "3 ngày làm việc",
+    "34/2025/nđ-cp",
+    "th:vb:34-2025-nd-cp:d:1:k:36:3919",
+    "trong thời hạn 03 ngày làm việc",
+    "trong thời hạn 03 ngày làm việc (34/2025/nđ-cp, điều 1 khoản 36)",
+    "vb:34-2025-nd-cp:d:1:k:36:3919"
+   ],
+   "khoa_khong_dau": [
+    "03_ngay_lam_viec",
+    "3 ngay lam viec",
+    "34/2025/nd-cp",
+    "th:vb:34-2025-nd-cp:d:1:k:36:3919",
+    "trong thoi han 03 ngay lam viec",
+    "trong thoi han 03 ngay lam viec (34/2025/nd-cp, dieu 1 khoan 36)",
+    "vb:34-2025-nd-cp:d:1:k:36:3919"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:36",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      3919,
+      3950
+     ],
+     "khop_nguyen_van": "Trong thời hạn 03 ngày làm việc",
+     "van_tay": "3042546fe3f70d887610d6c31eb74845f9913021214e5f01186e6d4d6a29183e"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 3,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:36",
+    "dieu": "1"
+   },
+   "van": "a30662a6e2f0fb0ebfb9f8cfe6df1d763da2a76d7954c9d45008175278ab3e96"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:36:4243",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "10_NGAY",
+   "ten": "Trong thời hạn 10 ngày kể từ ngày nhận được văn bản xin ý kiến (34/2025/NĐ-CP, Điều 1 khoản 36)",
+   "tu_khoa_dong_nghia": [
+    "Trong thời hạn 10 ngày kể từ ngày nhận được văn bản xin ý kiến",
+    "10 ngày"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "10 ngày",
+    "10_ngay",
+    "34/2025/nđ-cp",
+    "th:vb:34-2025-nd-cp:d:1:k:36:4243",
+    "trong thời hạn 10 ngày kể từ ngày nhận được văn bản xin ý kiến",
+    "trong thời hạn 10 ngày kể từ ngày nhận được văn bản xin ý kiến (34/2025/nđ-cp, điều 1 khoản 36)",
+    "vb:34-2025-nd-cp:d:1:k:36:4243"
+   ],
+   "khoa_khong_dau": [
+    "10 ngay",
+    "10_ngay",
+    "34/2025/nd-cp",
+    "th:vb:34-2025-nd-cp:d:1:k:36:4243",
+    "trong thoi han 10 ngay ke tu ngay nhan duoc van ban xin y kien",
+    "trong thoi han 10 ngay ke tu ngay nhan duoc van ban xin y kien (34/2025/nd-cp, dieu 1 khoan 36)",
+    "vb:34-2025-nd-cp:d:1:k:36:4243"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:36",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      4243,
+      4305
+     ],
+     "khop_nguyen_van": "Trong thời hạn 10 ngày kể từ ngày nhận được văn bản xin ý kiến",
+     "van_tay": "eed136c10df7e0d29a88f08b6df1357ac83956e7876525da80645cf91ca458b2"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 10,
+    "don_vi": "NGAY",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:36",
+    "dieu": "1"
+   },
+   "van": "828672da0d40ea6d1566c5e5a75415ae6ecb38d4e1dcfbf7ca50be1e47045652"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:36:4375",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "07_NGAY_LAM_VIEC",
+   "ten": "Chậm nhất 07 ngày làm việc (34/2025/NĐ-CP, Điều 1 khoản 36)",
+   "tu_khoa_dong_nghia": [
+    "Chậm nhất 07 ngày làm việc",
+    "7 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "07_ngay_lam_viec",
+    "34/2025/nđ-cp",
+    "7 ngày làm việc",
+    "chậm nhất 07 ngày làm việc",
+    "chậm nhất 07 ngày làm việc (34/2025/nđ-cp, điều 1 khoản 36)",
+    "th:vb:34-2025-nd-cp:d:1:k:36:4375",
+    "vb:34-2025-nd-cp:d:1:k:36:4375"
+   ],
+   "khoa_khong_dau": [
+    "07_ngay_lam_viec",
+    "34/2025/nd-cp",
+    "7 ngay lam viec",
+    "cham nhat 07 ngay lam viec",
+    "cham nhat 07 ngay lam viec (34/2025/nd-cp, dieu 1 khoan 36)",
+    "th:vb:34-2025-nd-cp:d:1:k:36:4375",
+    "vb:34-2025-nd-cp:d:1:k:36:4375"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:36",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      4375,
+      4401
+     ],
+     "khop_nguyen_van": "Chậm nhất 07 ngày làm việc",
+     "van_tay": "79eb1ceca4537bb3c979ae62d95953ee3b27351cb2b17c3ff2358077dbaf51e0"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 7,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:36",
+    "dieu": "1"
+   },
+   "van": "7d7ad3b62eef65c775aa4446add2dddf4a103aa30279c6ab65ca6ee77bcb600e"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:36:6324",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "03_NGAY_LAM_VIEC",
+   "ten": "Trong thời hạn 03 ngày làm việc (34/2025/NĐ-CP, Điều 1 khoản 36)",
+   "tu_khoa_dong_nghia": [
+    "Trong thời hạn 03 ngày làm việc",
+    "3 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "03_ngay_lam_viec",
+    "3 ngày làm việc",
+    "34/2025/nđ-cp",
+    "th:vb:34-2025-nd-cp:d:1:k:36:6324",
+    "trong thời hạn 03 ngày làm việc",
+    "trong thời hạn 03 ngày làm việc (34/2025/nđ-cp, điều 1 khoản 36)",
+    "vb:34-2025-nd-cp:d:1:k:36:6324"
+   ],
+   "khoa_khong_dau": [
+    "03_ngay_lam_viec",
+    "3 ngay lam viec",
+    "34/2025/nd-cp",
+    "th:vb:34-2025-nd-cp:d:1:k:36:6324",
+    "trong thoi han 03 ngay lam viec",
+    "trong thoi han 03 ngay lam viec (34/2025/nd-cp, dieu 1 khoan 36)",
+    "vb:34-2025-nd-cp:d:1:k:36:6324"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:36",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      6324,
+      6355
+     ],
+     "khop_nguyen_van": "Trong thời hạn 03 ngày làm việc",
+     "van_tay": "3042546fe3f70d887610d6c31eb74845f9913021214e5f01186e6d4d6a29183e"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 3,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:36",
+    "dieu": "1"
+   },
+   "van": "439a02be80c876d313a211761e6382d7c66f73d9d443e94ed5e6052fda572796"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:36:711",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "03_NGAY_LAM_VIEC",
+   "ten": "Trong thời hạn 03 ngày làm việc (34/2025/NĐ-CP, Điều 1 khoản 36)",
+   "tu_khoa_dong_nghia": [
+    "Trong thời hạn 03 ngày làm việc",
+    "3 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "03_ngay_lam_viec",
+    "3 ngày làm việc",
+    "34/2025/nđ-cp",
+    "th:vb:34-2025-nd-cp:d:1:k:36:711",
+    "trong thời hạn 03 ngày làm việc",
+    "trong thời hạn 03 ngày làm việc (34/2025/nđ-cp, điều 1 khoản 36)",
+    "vb:34-2025-nd-cp:d:1:k:36:711"
+   ],
+   "khoa_khong_dau": [
+    "03_ngay_lam_viec",
+    "3 ngay lam viec",
+    "34/2025/nd-cp",
+    "th:vb:34-2025-nd-cp:d:1:k:36:711",
+    "trong thoi han 03 ngay lam viec",
+    "trong thoi han 03 ngay lam viec (34/2025/nd-cp, dieu 1 khoan 36)",
+    "vb:34-2025-nd-cp:d:1:k:36:711"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:36",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      711,
+      742
+     ],
+     "khop_nguyen_van": "Trong thời hạn 03 ngày làm việc",
+     "van_tay": "3042546fe3f70d887610d6c31eb74845f9913021214e5f01186e6d4d6a29183e"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 3,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:36",
+    "dieu": "1"
+   },
+   "van": "ecd3338d09854c5b41ee640b51e61760813a1f2aa5eb6cf94207b7c030556f66"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:36:979",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "30_NGAY",
+   "ten": "Trong thời hạn 30 ngày kể từ ngày nhận được văn bản xin ý kiến (34/2025/NĐ-CP, Điều 1 khoản 36)",
+   "tu_khoa_dong_nghia": [
+    "Trong thời hạn 30 ngày kể từ ngày nhận được văn bản xin ý kiến",
+    "30 ngày"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "30 ngày",
+    "30_ngay",
+    "34/2025/nđ-cp",
+    "th:vb:34-2025-nd-cp:d:1:k:36:979",
+    "trong thời hạn 30 ngày kể từ ngày nhận được văn bản xin ý kiến",
+    "trong thời hạn 30 ngày kể từ ngày nhận được văn bản xin ý kiến (34/2025/nđ-cp, điều 1 khoản 36)",
+    "vb:34-2025-nd-cp:d:1:k:36:979"
+   ],
+   "khoa_khong_dau": [
+    "30 ngay",
+    "30_ngay",
+    "34/2025/nd-cp",
+    "th:vb:34-2025-nd-cp:d:1:k:36:979",
+    "trong thoi han 30 ngay ke tu ngay nhan duoc van ban xin y kien",
+    "trong thoi han 30 ngay ke tu ngay nhan duoc van ban xin y kien (34/2025/nd-cp, dieu 1 khoan 36)",
+    "vb:34-2025-nd-cp:d:1:k:36:979"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:36",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      979,
+      1041
+     ],
+     "khop_nguyen_van": "Trong thời hạn 30 ngày kể từ ngày nhận được văn bản xin ý kiến",
+     "van_tay": "f7bbddffa378decf31b424994473ef34c1af84db99ba0a2a9584b9a04199a936"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 30,
+    "don_vi": "NGAY",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:36",
+    "dieu": "1"
+   },
+   "van": "d67822571f0046af59f6249cf5385c06d90ffa184a3fef9fcacb785635eb8c11"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:4:4048",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "03_NGAY_LAM_VIEC",
+   "ten": "chậm nhất 03 ngày làm việc kể từ ngày nhận hồ sơ (34/2025/NĐ-CP, Điều 1 khoản 4)",
+   "tu_khoa_dong_nghia": [
+    "chậm nhất 03 ngày làm việc kể từ ngày nhận hồ sơ",
+    "3 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "03_ngay_lam_viec",
+    "3 ngày làm việc",
+    "34/2025/nđ-cp",
+    "chậm nhất 03 ngày làm việc kể từ ngày nhận hồ sơ",
+    "chậm nhất 03 ngày làm việc kể từ ngày nhận hồ sơ (34/2025/nđ-cp, điều 1 khoản 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:4048",
+    "vb:34-2025-nd-cp:d:1:k:4:4048"
+   ],
+   "khoa_khong_dau": [
+    "03_ngay_lam_viec",
+    "3 ngay lam viec",
+    "34/2025/nd-cp",
+    "cham nhat 03 ngay lam viec ke tu ngay nhan ho so",
+    "cham nhat 03 ngay lam viec ke tu ngay nhan ho so (34/2025/nd-cp, dieu 1 khoan 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:4048",
+    "vb:34-2025-nd-cp:d:1:k:4:4048"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      4048,
+      4096
+     ],
+     "khop_nguyen_van": "chậm nhất 03 ngày làm việc kể từ ngày nhận hồ sơ",
+     "van_tay": "ca64995c70feeb5f88bf97e64a6e168cf20596fc1c937b8a6367417c19a8ada4"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 3,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+    "dieu": "1"
+   },
+   "van": "2300f884ea1c613114178ce8e4a2992b2697e3c1360d2aad364b42e9b70cb9f8"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:4:4200",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "02_NGAY_LAM_VIEC",
+   "ten": "chậm nhất 02 ngày làm việc kể từ ngày nhận hồ sơ (34/2025/NĐ-CP, Điều 1 khoản 4)",
+   "tu_khoa_dong_nghia": [
+    "chậm nhất 02 ngày làm việc kể từ ngày nhận hồ sơ",
+    "2 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "02_ngay_lam_viec",
+    "2 ngày làm việc",
+    "34/2025/nđ-cp",
+    "chậm nhất 02 ngày làm việc kể từ ngày nhận hồ sơ",
+    "chậm nhất 02 ngày làm việc kể từ ngày nhận hồ sơ (34/2025/nđ-cp, điều 1 khoản 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:4200",
+    "vb:34-2025-nd-cp:d:1:k:4:4200"
+   ],
+   "khoa_khong_dau": [
+    "02_ngay_lam_viec",
+    "2 ngay lam viec",
+    "34/2025/nd-cp",
+    "cham nhat 02 ngay lam viec ke tu ngay nhan ho so",
+    "cham nhat 02 ngay lam viec ke tu ngay nhan ho so (34/2025/nd-cp, dieu 1 khoan 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:4200",
+    "vb:34-2025-nd-cp:d:1:k:4:4200"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      4200,
+      4248
+     ],
+     "khop_nguyen_van": "chậm nhất 02 ngày làm việc kể từ ngày nhận hồ sơ",
+     "van_tay": "3e57397d7b889050f83696de5f8ec33117cecb2c38cf1709a6bbaeee21f357f0"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 2,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+    "dieu": "1"
+   },
+   "van": "bbb0b9106176cf933879a170821644db1e242dd29d423bb113e18c00d5e6a22e"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:4:4381",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "02_NGAY_LAM_VIEC",
+   "ten": "Trong vòng 02 ngày làm việc kể từ ngày nhận được văn bản xin ý kiến cùng hồ sơ liên quan kèm theo (34/2025/NĐ-CP, Điều 1 khoản 4)",
+   "tu_khoa_dong_nghia": [
+    "Trong vòng 02 ngày làm việc kể từ ngày nhận được văn bản xin ý kiến cùng hồ sơ liên quan kèm theo",
+    "2 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "02_ngay_lam_viec",
+    "2 ngày làm việc",
+    "34/2025/nđ-cp",
+    "th:vb:34-2025-nd-cp:d:1:k:4:4381",
+    "trong vòng 02 ngày làm việc kể từ ngày nhận được văn bản xin ý kiến cùng hồ sơ liên quan kèm theo",
+    "trong vòng 02 ngày làm việc kể từ ngày nhận được văn bản xin ý kiến cùng hồ sơ liên quan kèm theo (34/2025/nđ-cp, điều 1 khoản 4)",
+    "vb:34-2025-nd-cp:d:1:k:4:4381"
+   ],
+   "khoa_khong_dau": [
+    "02_ngay_lam_viec",
+    "2 ngay lam viec",
+    "34/2025/nd-cp",
+    "th:vb:34-2025-nd-cp:d:1:k:4:4381",
+    "trong vong 02 ngay lam viec ke tu ngay nhan duoc van ban xin y kien cung ho so lien quan kem theo",
+    "trong vong 02 ngay lam viec ke tu ngay nhan duoc van ban xin y kien cung ho so lien quan kem theo (34/2025/nd-cp, dieu 1 khoan 4)",
+    "vb:34-2025-nd-cp:d:1:k:4:4381"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      4381,
+      4478
+     ],
+     "khop_nguyen_van": "Trong vòng 02 ngày làm việc kể từ ngày nhận được văn bản xin ý kiến cùng hồ sơ liên quan kèm theo",
+     "van_tay": "2e367b13a01a552c7ecf480085fbffdd919f13a18ae427a370eab45dcc102eee"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 2,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+    "dieu": "1"
+   },
+   "van": "9170e804a86ade792127ef19c8669309491848043c05a3204ef868863e8918d4"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:4:4593",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "03_NGAY_LAM_VIEC",
+   "ten": "Chậm nhất 03 ngày làm việc (34/2025/NĐ-CP, Điều 1 khoản 4)",
+   "tu_khoa_dong_nghia": [
+    "Chậm nhất 03 ngày làm việc",
+    "3 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "03_ngay_lam_viec",
+    "3 ngày làm việc",
+    "34/2025/nđ-cp",
+    "chậm nhất 03 ngày làm việc",
+    "chậm nhất 03 ngày làm việc (34/2025/nđ-cp, điều 1 khoản 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:4593",
+    "vb:34-2025-nd-cp:d:1:k:4:4593"
+   ],
+   "khoa_khong_dau": [
+    "03_ngay_lam_viec",
+    "3 ngay lam viec",
+    "34/2025/nd-cp",
+    "cham nhat 03 ngay lam viec",
+    "cham nhat 03 ngay lam viec (34/2025/nd-cp, dieu 1 khoan 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:4593",
+    "vb:34-2025-nd-cp:d:1:k:4:4593"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      4593,
+      4619
+     ],
+     "khop_nguyen_van": "Chậm nhất 03 ngày làm việc",
+     "van_tay": "8b19324aec0b4d4131a124d0cc5f1c89a9cb409d8749cccd6d6acbd81228cf96"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 3,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+    "dieu": "1"
+   },
+   "van": "b0c9b71133986f67bae59adcabbc1e206caecaf4cf338d63dc385eeb6dde09f9"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:4:5156",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "03_NGAY_LAM_VIEC",
+   "ten": "chậm nhất 03 ngày làm việc kể từ ngày nhận hồ sơ (34/2025/NĐ-CP, Điều 1 khoản 4)",
+   "tu_khoa_dong_nghia": [
+    "chậm nhất 03 ngày làm việc kể từ ngày nhận hồ sơ",
+    "3 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "03_ngay_lam_viec",
+    "3 ngày làm việc",
+    "34/2025/nđ-cp",
+    "chậm nhất 03 ngày làm việc kể từ ngày nhận hồ sơ",
+    "chậm nhất 03 ngày làm việc kể từ ngày nhận hồ sơ (34/2025/nđ-cp, điều 1 khoản 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:5156",
+    "vb:34-2025-nd-cp:d:1:k:4:5156"
+   ],
+   "khoa_khong_dau": [
+    "03_ngay_lam_viec",
+    "3 ngay lam viec",
+    "34/2025/nd-cp",
+    "cham nhat 03 ngay lam viec ke tu ngay nhan ho so",
+    "cham nhat 03 ngay lam viec ke tu ngay nhan ho so (34/2025/nd-cp, dieu 1 khoan 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:5156",
+    "vb:34-2025-nd-cp:d:1:k:4:5156"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      5156,
+      5204
+     ],
+     "khop_nguyen_van": "chậm nhất 03 ngày làm việc kể từ ngày nhận hồ sơ",
+     "van_tay": "ca64995c70feeb5f88bf97e64a6e168cf20596fc1c937b8a6367417c19a8ada4"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 3,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+    "dieu": "1"
+   },
+   "van": "0bc13f11bfc1f6e5c564220f55d2ec81329123c4a977307d422071de1dab741d"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:4:5308",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "02_NGAY_LAM_VIEC",
+   "ten": "chậm nhất 02 ngày làm việc kể từ ngày nhận hồ sơ (34/2025/NĐ-CP, Điều 1 khoản 4)",
+   "tu_khoa_dong_nghia": [
+    "chậm nhất 02 ngày làm việc kể từ ngày nhận hồ sơ",
+    "2 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "02_ngay_lam_viec",
+    "2 ngày làm việc",
+    "34/2025/nđ-cp",
+    "chậm nhất 02 ngày làm việc kể từ ngày nhận hồ sơ",
+    "chậm nhất 02 ngày làm việc kể từ ngày nhận hồ sơ (34/2025/nđ-cp, điều 1 khoản 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:5308",
+    "vb:34-2025-nd-cp:d:1:k:4:5308"
+   ],
+   "khoa_khong_dau": [
+    "02_ngay_lam_viec",
+    "2 ngay lam viec",
+    "34/2025/nd-cp",
+    "cham nhat 02 ngay lam viec ke tu ngay nhan ho so",
+    "cham nhat 02 ngay lam viec ke tu ngay nhan ho so (34/2025/nd-cp, dieu 1 khoan 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:5308",
+    "vb:34-2025-nd-cp:d:1:k:4:5308"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      5308,
+      5356
+     ],
+     "khop_nguyen_van": "chậm nhất 02 ngày làm việc kể từ ngày nhận hồ sơ",
+     "van_tay": "3e57397d7b889050f83696de5f8ec33117cecb2c38cf1709a6bbaeee21f357f0"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 2,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+    "dieu": "1"
+   },
+   "van": "e4425cc4f2ef58d3a28dc1cd80c8f99232065f7ce1b6b79d0d66f00c61f234f9"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:4:5489",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "02_NGAY_LAM_VIEC",
+   "ten": "Trong vòng 02 ngày làm việc kể từ ngày nhận được văn bản xin ý kiến cùng hồ sơ liên quan kèm theo (34/2025/NĐ-CP, Điều 1 khoản 4)",
+   "tu_khoa_dong_nghia": [
+    "Trong vòng 02 ngày làm việc kể từ ngày nhận được văn bản xin ý kiến cùng hồ sơ liên quan kèm theo",
+    "2 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "02_ngay_lam_viec",
+    "2 ngày làm việc",
+    "34/2025/nđ-cp",
+    "th:vb:34-2025-nd-cp:d:1:k:4:5489",
+    "trong vòng 02 ngày làm việc kể từ ngày nhận được văn bản xin ý kiến cùng hồ sơ liên quan kèm theo",
+    "trong vòng 02 ngày làm việc kể từ ngày nhận được văn bản xin ý kiến cùng hồ sơ liên quan kèm theo (34/2025/nđ-cp, điều 1 khoản 4)",
+    "vb:34-2025-nd-cp:d:1:k:4:5489"
+   ],
+   "khoa_khong_dau": [
+    "02_ngay_lam_viec",
+    "2 ngay lam viec",
+    "34/2025/nd-cp",
+    "th:vb:34-2025-nd-cp:d:1:k:4:5489",
+    "trong vong 02 ngay lam viec ke tu ngay nhan duoc van ban xin y kien cung ho so lien quan kem theo",
+    "trong vong 02 ngay lam viec ke tu ngay nhan duoc van ban xin y kien cung ho so lien quan kem theo (34/2025/nd-cp, dieu 1 khoan 4)",
+    "vb:34-2025-nd-cp:d:1:k:4:5489"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      5489,
+      5586
+     ],
+     "khop_nguyen_van": "Trong vòng 02 ngày làm việc kể từ ngày nhận được văn bản xin ý kiến cùng hồ sơ liên quan kèm theo",
+     "van_tay": "2e367b13a01a552c7ecf480085fbffdd919f13a18ae427a370eab45dcc102eee"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 2,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+    "dieu": "1"
+   },
+   "van": "1eac9597242332d75043e7c16185817abfaee502cce8d91fc4268a1acfd910ad"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:4:5701",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "01_NGAY_LAM_VIEC",
+   "ten": "Chậm nhất 01 ngày làm việc (34/2025/NĐ-CP, Điều 1 khoản 4)",
+   "tu_khoa_dong_nghia": [
+    "Chậm nhất 01 ngày làm việc",
+    "1 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "01_ngay_lam_viec",
+    "1 ngày làm việc",
+    "34/2025/nđ-cp",
+    "chậm nhất 01 ngày làm việc",
+    "chậm nhất 01 ngày làm việc (34/2025/nđ-cp, điều 1 khoản 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:5701",
+    "vb:34-2025-nd-cp:d:1:k:4:5701"
+   ],
+   "khoa_khong_dau": [
+    "01_ngay_lam_viec",
+    "1 ngay lam viec",
+    "34/2025/nd-cp",
+    "cham nhat 01 ngay lam viec",
+    "cham nhat 01 ngay lam viec (34/2025/nd-cp, dieu 1 khoan 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:5701",
+    "vb:34-2025-nd-cp:d:1:k:4:5701"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      5701,
+      5727
+     ],
+     "khop_nguyen_van": "Chậm nhất 01 ngày làm việc",
+     "van_tay": "594321bc0242453a61d373708f40ab9bbb3dc2583062689413f6af2edc69b8d8"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 1,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+    "dieu": "1"
+   },
+   "van": "267cb0cf557f2c7ea73331ab5bd06a16e4e2dca899ffadcfd26f76b3469b265d"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:4:5872",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "03_NGAY_LAM_VIEC",
+   "ten": "Chậm nhất 03 ngày làm việc kể từ ngày nhận được văn bản xin ý kiến của Cảng vụ hàng hải (34/2025/NĐ-CP, Điều 1 khoản 4)",
+   "tu_khoa_dong_nghia": [
+    "Chậm nhất 03 ngày làm việc kể từ ngày nhận được văn bản xin ý kiến của Cảng vụ hàng hải",
+    "3 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "03_ngay_lam_viec",
+    "3 ngày làm việc",
+    "34/2025/nđ-cp",
+    "chậm nhất 03 ngày làm việc kể từ ngày nhận được văn bản xin ý kiến của cảng vụ hàng hải",
+    "chậm nhất 03 ngày làm việc kể từ ngày nhận được văn bản xin ý kiến của cảng vụ hàng hải (34/2025/nđ-cp, điều 1 khoản 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:5872",
+    "vb:34-2025-nd-cp:d:1:k:4:5872"
+   ],
+   "khoa_khong_dau": [
+    "03_ngay_lam_viec",
+    "3 ngay lam viec",
+    "34/2025/nd-cp",
+    "cham nhat 03 ngay lam viec ke tu ngay nhan duoc van ban xin y kien cua cang vu hang hai",
+    "cham nhat 03 ngay lam viec ke tu ngay nhan duoc van ban xin y kien cua cang vu hang hai (34/2025/nd-cp, dieu 1 khoan 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:5872",
+    "vb:34-2025-nd-cp:d:1:k:4:5872"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      5872,
+      5959
+     ],
+     "khop_nguyen_van": "Chậm nhất 03 ngày làm việc kể từ ngày nhận được văn bản xin ý kiến của Cảng vụ hàng hải",
+     "van_tay": "fa34e897011ae177a33c93a3805e867883db187bb662cab216638b3d1850fa67"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 3,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+    "dieu": "1"
+   },
+   "van": "d7def435065d8049a6ef8252aed983b6f996fc4b4a9d7110248c202191e8cc3a"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:4:6155",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "03_NGAY_LAM_VIEC",
+   "ten": "Chậm nhất 03 ngày làm việc (34/2025/NĐ-CP, Điều 1 khoản 4)",
+   "tu_khoa_dong_nghia": [
+    "Chậm nhất 03 ngày làm việc",
+    "3 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "03_ngay_lam_viec",
+    "3 ngày làm việc",
+    "34/2025/nđ-cp",
+    "chậm nhất 03 ngày làm việc",
+    "chậm nhất 03 ngày làm việc (34/2025/nđ-cp, điều 1 khoản 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:6155",
+    "vb:34-2025-nd-cp:d:1:k:4:6155"
+   ],
+   "khoa_khong_dau": [
+    "03_ngay_lam_viec",
+    "3 ngay lam viec",
+    "34/2025/nd-cp",
+    "cham nhat 03 ngay lam viec",
+    "cham nhat 03 ngay lam viec (34/2025/nd-cp, dieu 1 khoan 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:6155",
+    "vb:34-2025-nd-cp:d:1:k:4:6155"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      6155,
+      6181
+     ],
+     "khop_nguyen_van": "Chậm nhất 03 ngày làm việc",
+     "van_tay": "8b19324aec0b4d4131a124d0cc5f1c89a9cb409d8749cccd6d6acbd81228cf96"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 3,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+    "dieu": "1"
+   },
+   "van": "5da26000f94fc51b34bb9e28bbe309f1f9542096b098e8636666ee6e848940fa"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:4:6701",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "03_NGAY_LAM_VIEC",
+   "ten": "chậm nhất 03 ngày làm việc kể từ ngày nhận hồ sơ (34/2025/NĐ-CP, Điều 1 khoản 4)",
+   "tu_khoa_dong_nghia": [
+    "chậm nhất 03 ngày làm việc kể từ ngày nhận hồ sơ",
+    "3 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "03_ngay_lam_viec",
+    "3 ngày làm việc",
+    "34/2025/nđ-cp",
+    "chậm nhất 03 ngày làm việc kể từ ngày nhận hồ sơ",
+    "chậm nhất 03 ngày làm việc kể từ ngày nhận hồ sơ (34/2025/nđ-cp, điều 1 khoản 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:6701",
+    "vb:34-2025-nd-cp:d:1:k:4:6701"
+   ],
+   "khoa_khong_dau": [
+    "03_ngay_lam_viec",
+    "3 ngay lam viec",
+    "34/2025/nd-cp",
+    "cham nhat 03 ngay lam viec ke tu ngay nhan ho so",
+    "cham nhat 03 ngay lam viec ke tu ngay nhan ho so (34/2025/nd-cp, dieu 1 khoan 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:6701",
+    "vb:34-2025-nd-cp:d:1:k:4:6701"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      6701,
+      6749
+     ],
+     "khop_nguyen_van": "chậm nhất 03 ngày làm việc kể từ ngày nhận hồ sơ",
+     "van_tay": "ca64995c70feeb5f88bf97e64a6e168cf20596fc1c937b8a6367417c19a8ada4"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 3,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+    "dieu": "1"
+   },
+   "van": "939c679cdf49327bee5a3b4681999f3e1a3e3d1ccf9eb6a1c6980ca4c250fcef"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:4:6876",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "03_NGAY_LAM_VIEC",
+   "ten": "chậm nhất 03 ngày làm việc kể từ ngày nhận hồ sơ (34/2025/NĐ-CP, Điều 1 khoản 4)",
+   "tu_khoa_dong_nghia": [
+    "chậm nhất 03 ngày làm việc kể từ ngày nhận hồ sơ",
+    "3 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "03_ngay_lam_viec",
+    "3 ngày làm việc",
+    "34/2025/nđ-cp",
+    "chậm nhất 03 ngày làm việc kể từ ngày nhận hồ sơ",
+    "chậm nhất 03 ngày làm việc kể từ ngày nhận hồ sơ (34/2025/nđ-cp, điều 1 khoản 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:6876",
+    "vb:34-2025-nd-cp:d:1:k:4:6876"
+   ],
+   "khoa_khong_dau": [
+    "03_ngay_lam_viec",
+    "3 ngay lam viec",
+    "34/2025/nd-cp",
+    "cham nhat 03 ngay lam viec ke tu ngay nhan ho so",
+    "cham nhat 03 ngay lam viec ke tu ngay nhan ho so (34/2025/nd-cp, dieu 1 khoan 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:6876",
+    "vb:34-2025-nd-cp:d:1:k:4:6876"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      6876,
+      6924
+     ],
+     "khop_nguyen_van": "chậm nhất 03 ngày làm việc kể từ ngày nhận hồ sơ",
+     "van_tay": "ca64995c70feeb5f88bf97e64a6e168cf20596fc1c937b8a6367417c19a8ada4"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 3,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+    "dieu": "1"
+   },
+   "van": "27ca2f90add3c2390a7f9905e4952b90c37c829471d28aaa0d88589469838f9e"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:4:7382",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "15_NGAY",
+   "ten": "Trong vòng 15 ngày (34/2025/NĐ-CP, Điều 1 khoản 4)",
+   "tu_khoa_dong_nghia": [
+    "Trong vòng 15 ngày",
+    "15 ngày"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "15 ngày",
+    "15_ngay",
+    "34/2025/nđ-cp",
+    "th:vb:34-2025-nd-cp:d:1:k:4:7382",
+    "trong vòng 15 ngày",
+    "trong vòng 15 ngày (34/2025/nđ-cp, điều 1 khoản 4)",
+    "vb:34-2025-nd-cp:d:1:k:4:7382"
+   ],
+   "khoa_khong_dau": [
+    "15 ngay",
+    "15_ngay",
+    "34/2025/nd-cp",
+    "th:vb:34-2025-nd-cp:d:1:k:4:7382",
+    "trong vong 15 ngay",
+    "trong vong 15 ngay (34/2025/nd-cp, dieu 1 khoan 4)",
+    "vb:34-2025-nd-cp:d:1:k:4:7382"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      7382,
+      7400
+     ],
+     "khop_nguyen_van": "Trong vòng 15 ngày",
+     "van_tay": "dbd8942f551c270ceca33eda5e1e13265aff1921b88f5dcf6220e56d0452709b"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 15,
+    "don_vi": "NGAY",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+    "dieu": "1"
+   },
+   "van": "58d0184086007f135703014d8a4215271ef68fc779b22a9bab8889221dda567b"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:4:7553",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "07_NGAY_LAM_VIEC",
+   "ten": "Chậm nhất 07 ngày làm việc kể từ ngày nhận được ý kiến của cơ quan chuyên môn về xây dựng thuộc Bộ Giao thông vận tải (34/2025/NĐ-CP, Điều 1 khoản 4)",
+   "tu_khoa_dong_nghia": [
+    "Chậm nhất 07 ngày làm việc kể từ ngày nhận được ý kiến của cơ quan chuyên môn về xây dựng thuộc Bộ Giao thông vận tải",
+    "7 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "07_ngay_lam_viec",
+    "34/2025/nđ-cp",
+    "7 ngày làm việc",
+    "chậm nhất 07 ngày làm việc kể từ ngày nhận được ý kiến của cơ quan chuyên môn về xây dựng thuộc bộ giao thông vận tải",
+    "chậm nhất 07 ngày làm việc kể từ ngày nhận được ý kiến của cơ quan chuyên môn về xây dựng thuộc bộ giao thông vận tải (34/2025/nđ-cp, điều 1 khoản 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:7553",
+    "vb:34-2025-nd-cp:d:1:k:4:7553"
+   ],
+   "khoa_khong_dau": [
+    "07_ngay_lam_viec",
+    "34/2025/nd-cp",
+    "7 ngay lam viec",
+    "cham nhat 07 ngay lam viec ke tu ngay nhan duoc y kien cua co quan chuyen mon ve xay dung thuoc bo giao thong van tai",
+    "cham nhat 07 ngay lam viec ke tu ngay nhan duoc y kien cua co quan chuyen mon ve xay dung thuoc bo giao thong van tai (34/2025/nd-cp, dieu 1 khoan 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:7553",
+    "vb:34-2025-nd-cp:d:1:k:4:7553"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      7553,
+      7670
+     ],
+     "khop_nguyen_van": "Chậm nhất 07 ngày làm việc kể từ ngày nhận được ý kiến của cơ quan chuyên môn về xây dựng thuộc Bộ Giao thông vận tải",
+     "van_tay": "7ca2e54942f8eeba07bb0df874b98e9c6a9c72ac5e36358e2d95b170e5888279"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 7,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+    "dieu": "1"
+   },
+   "van": "af1dfd3a1c484cfb9efdfb24c0d3c7fd95248ad389e64ca675fc2f366b58cef0"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:4:7996",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "05_NGAY_LAM_VIEC",
+   "ten": "Chậm nhất 05 ngày làm việc (34/2025/NĐ-CP, Điều 1 khoản 4)",
+   "tu_khoa_dong_nghia": [
+    "Chậm nhất 05 ngày làm việc",
+    "5 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "05_ngay_lam_viec",
+    "34/2025/nđ-cp",
+    "5 ngày làm việc",
+    "chậm nhất 05 ngày làm việc",
+    "chậm nhất 05 ngày làm việc (34/2025/nđ-cp, điều 1 khoản 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:7996",
+    "vb:34-2025-nd-cp:d:1:k:4:7996"
+   ],
+   "khoa_khong_dau": [
+    "05_ngay_lam_viec",
+    "34/2025/nd-cp",
+    "5 ngay lam viec",
+    "cham nhat 05 ngay lam viec",
+    "cham nhat 05 ngay lam viec (34/2025/nd-cp, dieu 1 khoan 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:7996",
+    "vb:34-2025-nd-cp:d:1:k:4:7996"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      7996,
+      8022
+     ],
+     "khop_nguyen_van": "Chậm nhất 05 ngày làm việc",
+     "van_tay": "3ba7eb9496c0a63a521d52898d564252f276fae7666806d5b2930e9c8d736706"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 5,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+    "dieu": "1"
+   },
+   "van": "8a43e63991f5c77792b0e1afcfdcaba144dd1f1d3468042b9e0effc85aa70abd"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:4:8091",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "05_NGAY_LAM_VIEC",
+   "ten": "Chậm nhất 05 ngày làm việc (34/2025/NĐ-CP, Điều 1 khoản 4)",
+   "tu_khoa_dong_nghia": [
+    "Chậm nhất 05 ngày làm việc",
+    "5 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "05_ngay_lam_viec",
+    "34/2025/nđ-cp",
+    "5 ngày làm việc",
+    "chậm nhất 05 ngày làm việc",
+    "chậm nhất 05 ngày làm việc (34/2025/nđ-cp, điều 1 khoản 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:8091",
+    "vb:34-2025-nd-cp:d:1:k:4:8091"
+   ],
+   "khoa_khong_dau": [
+    "05_ngay_lam_viec",
+    "34/2025/nd-cp",
+    "5 ngay lam viec",
+    "cham nhat 05 ngay lam viec",
+    "cham nhat 05 ngay lam viec (34/2025/nd-cp, dieu 1 khoan 4)",
+    "th:vb:34-2025-nd-cp:d:1:k:4:8091",
+    "vb:34-2025-nd-cp:d:1:k:4:8091"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      8091,
+      8117
+     ],
+     "khop_nguyen_van": "Chậm nhất 05 ngày làm việc",
+     "van_tay": "3ba7eb9496c0a63a521d52898d564252f276fae7666806d5b2930e9c8d736706"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 5,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:4",
+    "dieu": "1"
+   },
+   "van": "529f3a5526c7f6b091cf73593738e5e5ece965b8ebe37b4683ea03d3b216a8eb"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:7:1648",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "03_NGAY_LAM_VIEC",
+   "ten": "Chậm nhất 03 ngày làm việc kể từ ngày nhận được văn bản đề nghị của Cục Hàng hải Việt Nam (34/2025/NĐ-CP, Điều 1 khoản 7)",
+   "tu_khoa_dong_nghia": [
+    "Chậm nhất 03 ngày làm việc kể từ ngày nhận được văn bản đề nghị của Cục Hàng hải Việt Nam",
+    "3 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "03_ngay_lam_viec",
+    "3 ngày làm việc",
+    "34/2025/nđ-cp",
+    "chậm nhất 03 ngày làm việc kể từ ngày nhận được văn bản đề nghị của cục hàng hải việt nam",
+    "chậm nhất 03 ngày làm việc kể từ ngày nhận được văn bản đề nghị của cục hàng hải việt nam (34/2025/nđ-cp, điều 1 khoản 7)",
+    "th:vb:34-2025-nd-cp:d:1:k:7:1648",
+    "vb:34-2025-nd-cp:d:1:k:7:1648"
+   ],
+   "khoa_khong_dau": [
+    "03_ngay_lam_viec",
+    "3 ngay lam viec",
+    "34/2025/nd-cp",
+    "cham nhat 03 ngay lam viec ke tu ngay nhan duoc van ban de nghi cua cuc hang hai viet nam",
+    "cham nhat 03 ngay lam viec ke tu ngay nhan duoc van ban de nghi cua cuc hang hai viet nam (34/2025/nd-cp, dieu 1 khoan 7)",
+    "th:vb:34-2025-nd-cp:d:1:k:7:1648",
+    "vb:34-2025-nd-cp:d:1:k:7:1648"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:7",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      1648,
+      1737
+     ],
+     "khop_nguyen_van": "Chậm nhất 03 ngày làm việc kể từ ngày nhận được văn bản đề nghị của Cục Hàng hải Việt Nam",
+     "van_tay": "a07c877319199c32a8fc929723cc69430731b40007eae3fa9259072c11149d2c"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 3,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:7",
+    "dieu": "1"
+   },
+   "van": "a236ad8e0710c60e40e2125385181f4a41b7cb0ec022e791452f2997af9c7a3a"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:8:2987",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "03_NGAY_LAM_VIEC",
+   "ten": "chậm nhất 03 ngày làm việc (34/2025/NĐ-CP, Điều 1 khoản 8)",
+   "tu_khoa_dong_nghia": [
+    "chậm nhất 03 ngày làm việc",
+    "3 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "03_ngay_lam_viec",
+    "3 ngày làm việc",
+    "34/2025/nđ-cp",
+    "chậm nhất 03 ngày làm việc",
+    "chậm nhất 03 ngày làm việc (34/2025/nđ-cp, điều 1 khoản 8)",
+    "th:vb:34-2025-nd-cp:d:1:k:8:2987",
+    "vb:34-2025-nd-cp:d:1:k:8:2987"
+   ],
+   "khoa_khong_dau": [
+    "03_ngay_lam_viec",
+    "3 ngay lam viec",
+    "34/2025/nd-cp",
+    "cham nhat 03 ngay lam viec",
+    "cham nhat 03 ngay lam viec (34/2025/nd-cp, dieu 1 khoan 8)",
+    "th:vb:34-2025-nd-cp:d:1:k:8:2987",
+    "vb:34-2025-nd-cp:d:1:k:8:2987"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:8",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      2987,
+      3013
+     ],
+     "khop_nguyen_van": "chậm nhất 03 ngày làm việc",
+     "van_tay": "6741b401b1301d21dd6c33a4c2fea847c087b28a62a2b5fbbaa07e1ebd1ea3ab"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 3,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:8",
+    "dieu": "1"
+   },
+   "van": "000e33a34a1b4bf23445dec70ff083f1d01896006279c00524af50804f421f57"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:8:3141",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "03_NGAY_LAM_VIEC",
+   "ten": "chậm nhất 03 ngày làm việc kể từ ngày nhận được hồ sơ (34/2025/NĐ-CP, Điều 1 khoản 8)",
+   "tu_khoa_dong_nghia": [
+    "chậm nhất 03 ngày làm việc kể từ ngày nhận được hồ sơ",
+    "3 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "03_ngay_lam_viec",
+    "3 ngày làm việc",
+    "34/2025/nđ-cp",
+    "chậm nhất 03 ngày làm việc kể từ ngày nhận được hồ sơ",
+    "chậm nhất 03 ngày làm việc kể từ ngày nhận được hồ sơ (34/2025/nđ-cp, điều 1 khoản 8)",
+    "th:vb:34-2025-nd-cp:d:1:k:8:3141",
+    "vb:34-2025-nd-cp:d:1:k:8:3141"
+   ],
+   "khoa_khong_dau": [
+    "03_ngay_lam_viec",
+    "3 ngay lam viec",
+    "34/2025/nd-cp",
+    "cham nhat 03 ngay lam viec ke tu ngay nhan duoc ho so",
+    "cham nhat 03 ngay lam viec ke tu ngay nhan duoc ho so (34/2025/nd-cp, dieu 1 khoan 8)",
+    "th:vb:34-2025-nd-cp:d:1:k:8:3141",
+    "vb:34-2025-nd-cp:d:1:k:8:3141"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:8",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      3141,
+      3194
+     ],
+     "khop_nguyen_van": "chậm nhất 03 ngày làm việc kể từ ngày nhận được hồ sơ",
+     "van_tay": "e914028941a1c255ab36c5ef4c4c3d5c0a231014d208238b9175dbe76b9034ee"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 3,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:8",
+    "dieu": "1"
+   },
+   "van": "ae7fa3ea7a71c1eaede70823d5cdbc1465a94c60d05c1c79b5ee5b0fe212dc23"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:9:505",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "01_NGAY_LAM_VIEC",
+   "ten": "chậm nhất 01 ngày làm việc kể từ ngày nhận văn bản (34/2025/NĐ-CP, Điều 1 khoản 9)",
+   "tu_khoa_dong_nghia": [
+    "chậm nhất 01 ngày làm việc kể từ ngày nhận văn bản",
+    "1 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "01_ngay_lam_viec",
+    "1 ngày làm việc",
+    "34/2025/nđ-cp",
+    "chậm nhất 01 ngày làm việc kể từ ngày nhận văn bản",
+    "chậm nhất 01 ngày làm việc kể từ ngày nhận văn bản (34/2025/nđ-cp, điều 1 khoản 9)",
+    "th:vb:34-2025-nd-cp:d:1:k:9:505",
+    "vb:34-2025-nd-cp:d:1:k:9:505"
+   ],
+   "khoa_khong_dau": [
+    "01_ngay_lam_viec",
+    "1 ngay lam viec",
+    "34/2025/nd-cp",
+    "cham nhat 01 ngay lam viec ke tu ngay nhan van ban",
+    "cham nhat 01 ngay lam viec ke tu ngay nhan van ban (34/2025/nd-cp, dieu 1 khoan 9)",
+    "th:vb:34-2025-nd-cp:d:1:k:9:505",
+    "vb:34-2025-nd-cp:d:1:k:9:505"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:9",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      505,
+      555
+     ],
+     "khop_nguyen_van": "chậm nhất 01 ngày làm việc kể từ ngày nhận văn bản",
+     "van_tay": "f6a001f162bde277cf521362cc02fa49f6e16d9c6aa2621e00c1041cfc4183a2"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 1,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:9",
+    "dieu": "1"
+   },
+   "van": "45606fb85abc838fac2530397fa69501b2f07c09f6714fcfa8588a9d0c26beba"
+  },
+  {
+   "id": "th:vb:34-2025-nd-cp:d:1:k:9:660",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "05_NGAY_LAM_VIEC",
+   "ten": "chậm nhất 05 ngày làm việc kể từ ngày nhận được văn bản đề nghị (34/2025/NĐ-CP, Điều 1 khoản 9)",
+   "tu_khoa_dong_nghia": [
+    "chậm nhất 05 ngày làm việc kể từ ngày nhận được văn bản đề nghị",
+    "5 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "05_ngay_lam_viec",
+    "34/2025/nđ-cp",
+    "5 ngày làm việc",
+    "chậm nhất 05 ngày làm việc kể từ ngày nhận được văn bản đề nghị",
+    "chậm nhất 05 ngày làm việc kể từ ngày nhận được văn bản đề nghị (34/2025/nđ-cp, điều 1 khoản 9)",
+    "th:vb:34-2025-nd-cp:d:1:k:9:660",
+    "vb:34-2025-nd-cp:d:1:k:9:660"
+   ],
+   "khoa_khong_dau": [
+    "05_ngay_lam_viec",
+    "34/2025/nd-cp",
+    "5 ngay lam viec",
+    "cham nhat 05 ngay lam viec ke tu ngay nhan duoc van ban de nghi",
+    "cham nhat 05 ngay lam viec ke tu ngay nhan duoc van ban de nghi (34/2025/nd-cp, dieu 1 khoan 9)",
+    "th:vb:34-2025-nd-cp:d:1:k:9:660",
+    "vb:34-2025-nd-cp:d:1:k:9:660"
+   ],
+   "van_ban_can_cu": [
+    "34/2025/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:34-2025-nd-cp:d:1:k:9",
+     "so_hieu": "34/2025/NĐ-CP",
+     "vi_tri": [
+      660,
+      723
+     ],
+     "khop_nguyen_van": "chậm nhất 05 ngày làm việc kể từ ngày nhận được văn bản đề nghị",
+     "van_tay": "6be2950e27523077b3e519f76ce1cc6d19ae895983ff4f2549270ad3130c0769"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 5,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:34-2025-nd-cp:d:1:k:9",
+    "dieu": "1"
+   },
+   "van": "304fa0ccfa03865edcecca7a8b43be44b156c038d7e645c74a1aa78d1d8686f8"
+  },
+  {
    "id": "th:vb:342-2026-nd-cp:d:12:1273",
    "nhom": "THOI_HAN_LUAT_DINH",
    "lop_du_lieu": "RUT_TU_LUAT",
@@ -151052,6 +155648,720 @@
     "dieu": "43"
    },
    "van": "970c41e79b0ca85b75334f572f46244c9b66ecdb98082a3d000ac17b9eef25d8"
+  },
+  {
+   "id": "th:vb:74-2023-nd-cp:d:1:k:2:1061",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "05_NGAY_LAM_VIEC",
+   "ten": "trong thời hạn 05 ngày làm việc kể từ ngày nhận được hồ sơ (74/2023/NĐ-CP, Điều 1 khoản 2)",
+   "tu_khoa_dong_nghia": [
+    "trong thời hạn 05 ngày làm việc kể từ ngày nhận được hồ sơ",
+    "5 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "05_ngay_lam_viec",
+    "5 ngày làm việc",
+    "74/2023/nđ-cp",
+    "th:vb:74-2023-nd-cp:d:1:k:2:1061",
+    "trong thời hạn 05 ngày làm việc kể từ ngày nhận được hồ sơ",
+    "trong thời hạn 05 ngày làm việc kể từ ngày nhận được hồ sơ (74/2023/nđ-cp, điều 1 khoản 2)",
+    "vb:74-2023-nd-cp:d:1:k:2:1061"
+   ],
+   "khoa_khong_dau": [
+    "05_ngay_lam_viec",
+    "5 ngay lam viec",
+    "74/2023/nd-cp",
+    "th:vb:74-2023-nd-cp:d:1:k:2:1061",
+    "trong thoi han 05 ngay lam viec ke tu ngay nhan duoc ho so",
+    "trong thoi han 05 ngay lam viec ke tu ngay nhan duoc ho so (74/2023/nd-cp, dieu 1 khoan 2)",
+    "vb:74-2023-nd-cp:d:1:k:2:1061"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:1:k:2",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      1061,
+      1119
+     ],
+     "khop_nguyen_van": "trong thời hạn 05 ngày làm việc kể từ ngày nhận được hồ sơ",
+     "van_tay": "ea315ce6db29e86e7a2a692a3cd01a0b76db87f5883c8e2c37ad4d07f26614be"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 5,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:74-2023-nd-cp:d:1:k:2",
+    "dieu": "1"
+   },
+   "van": "dc4eb2026dddfe6cf16054f06268db1c21585e09df8fe67877ee81ee7de09496"
+  },
+  {
+   "id": "th:vb:74-2023-nd-cp:d:1:k:2:1962",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "05_NGAY_LAM_VIEC",
+   "ten": "trong thời hạn 05 ngày làm việc kể từ ngày nhận được hồ sơ (74/2023/NĐ-CP, Điều 1 khoản 2)",
+   "tu_khoa_dong_nghia": [
+    "trong thời hạn 05 ngày làm việc kể từ ngày nhận được hồ sơ",
+    "5 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "05_ngay_lam_viec",
+    "5 ngày làm việc",
+    "74/2023/nđ-cp",
+    "th:vb:74-2023-nd-cp:d:1:k:2:1962",
+    "trong thời hạn 05 ngày làm việc kể từ ngày nhận được hồ sơ",
+    "trong thời hạn 05 ngày làm việc kể từ ngày nhận được hồ sơ (74/2023/nđ-cp, điều 1 khoản 2)",
+    "vb:74-2023-nd-cp:d:1:k:2:1962"
+   ],
+   "khoa_khong_dau": [
+    "05_ngay_lam_viec",
+    "5 ngay lam viec",
+    "74/2023/nd-cp",
+    "th:vb:74-2023-nd-cp:d:1:k:2:1962",
+    "trong thoi han 05 ngay lam viec ke tu ngay nhan duoc ho so",
+    "trong thoi han 05 ngay lam viec ke tu ngay nhan duoc ho so (74/2023/nd-cp, dieu 1 khoan 2)",
+    "vb:74-2023-nd-cp:d:1:k:2:1962"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:1:k:2",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      1962,
+      2020
+     ],
+     "khop_nguyen_van": "trong thời hạn 05 ngày làm việc kể từ ngày nhận được hồ sơ",
+     "van_tay": "ea315ce6db29e86e7a2a692a3cd01a0b76db87f5883c8e2c37ad4d07f26614be"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 5,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:74-2023-nd-cp:d:1:k:2",
+    "dieu": "1"
+   },
+   "van": "733976d00d470cee2ace966b0ecf44ce0de665ad0cdbedf88e736be2691a3326"
+  },
+  {
+   "id": "th:vb:74-2023-nd-cp:d:1:k:3:1446",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "05_NGAY_LAM_VIEC",
+   "ten": "trong thời hạn 05 ngày làm việc kể từ ngày nhận được hồ sơ (74/2023/NĐ-CP, Điều 1 khoản 3)",
+   "tu_khoa_dong_nghia": [
+    "trong thời hạn 05 ngày làm việc kể từ ngày nhận được hồ sơ",
+    "5 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "05_ngay_lam_viec",
+    "5 ngày làm việc",
+    "74/2023/nđ-cp",
+    "th:vb:74-2023-nd-cp:d:1:k:3:1446",
+    "trong thời hạn 05 ngày làm việc kể từ ngày nhận được hồ sơ",
+    "trong thời hạn 05 ngày làm việc kể từ ngày nhận được hồ sơ (74/2023/nđ-cp, điều 1 khoản 3)",
+    "vb:74-2023-nd-cp:d:1:k:3:1446"
+   ],
+   "khoa_khong_dau": [
+    "05_ngay_lam_viec",
+    "5 ngay lam viec",
+    "74/2023/nd-cp",
+    "th:vb:74-2023-nd-cp:d:1:k:3:1446",
+    "trong thoi han 05 ngay lam viec ke tu ngay nhan duoc ho so",
+    "trong thoi han 05 ngay lam viec ke tu ngay nhan duoc ho so (74/2023/nd-cp, dieu 1 khoan 3)",
+    "vb:74-2023-nd-cp:d:1:k:3:1446"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:1:k:3",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      1446,
+      1504
+     ],
+     "khop_nguyen_van": "trong thời hạn 05 ngày làm việc kể từ ngày nhận được hồ sơ",
+     "van_tay": "ea315ce6db29e86e7a2a692a3cd01a0b76db87f5883c8e2c37ad4d07f26614be"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 5,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:74-2023-nd-cp:d:1:k:3",
+    "dieu": "1"
+   },
+   "van": "76b9c382918992fda8f9cbe3dabea2155dae7cc341c88b95da168197c5cef5db"
+  },
+  {
+   "id": "th:vb:74-2023-nd-cp:d:1:k:3:2358",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "05_NGAY_LAM_VIEC",
+   "ten": "trong thời hạn 05 ngày làm việc kể từ ngày nhận được hồ sơ (74/2023/NĐ-CP, Điều 1 khoản 3)",
+   "tu_khoa_dong_nghia": [
+    "trong thời hạn 05 ngày làm việc kể từ ngày nhận được hồ sơ",
+    "5 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "05_ngay_lam_viec",
+    "5 ngày làm việc",
+    "74/2023/nđ-cp",
+    "th:vb:74-2023-nd-cp:d:1:k:3:2358",
+    "trong thời hạn 05 ngày làm việc kể từ ngày nhận được hồ sơ",
+    "trong thời hạn 05 ngày làm việc kể từ ngày nhận được hồ sơ (74/2023/nđ-cp, điều 1 khoản 3)",
+    "vb:74-2023-nd-cp:d:1:k:3:2358"
+   ],
+   "khoa_khong_dau": [
+    "05_ngay_lam_viec",
+    "5 ngay lam viec",
+    "74/2023/nd-cp",
+    "th:vb:74-2023-nd-cp:d:1:k:3:2358",
+    "trong thoi han 05 ngay lam viec ke tu ngay nhan duoc ho so",
+    "trong thoi han 05 ngay lam viec ke tu ngay nhan duoc ho so (74/2023/nd-cp, dieu 1 khoan 3)",
+    "vb:74-2023-nd-cp:d:1:k:3:2358"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:1:k:3",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      2358,
+      2416
+     ],
+     "khop_nguyen_van": "trong thời hạn 05 ngày làm việc kể từ ngày nhận được hồ sơ",
+     "van_tay": "ea315ce6db29e86e7a2a692a3cd01a0b76db87f5883c8e2c37ad4d07f26614be"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 5,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:74-2023-nd-cp:d:1:k:3",
+    "dieu": "1"
+   },
+   "van": "46c77b1c49281576a34e1d3fe4c466a3ec38b6859527b6e6a40273b413d445e5"
+  },
+  {
+   "id": "th:vb:74-2023-nd-cp:d:2:k:2:620",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "03_NGAY_LAM_VIEC",
+   "ten": "Trong thời hạn 03 ngày làm việc (74/2023/NĐ-CP, Điều 2 khoản 2)",
+   "tu_khoa_dong_nghia": [
+    "Trong thời hạn 03 ngày làm việc",
+    "3 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "03_ngay_lam_viec",
+    "3 ngày làm việc",
+    "74/2023/nđ-cp",
+    "th:vb:74-2023-nd-cp:d:2:k:2:620",
+    "trong thời hạn 03 ngày làm việc",
+    "trong thời hạn 03 ngày làm việc (74/2023/nđ-cp, điều 2 khoản 2)",
+    "vb:74-2023-nd-cp:d:2:k:2:620"
+   ],
+   "khoa_khong_dau": [
+    "03_ngay_lam_viec",
+    "3 ngay lam viec",
+    "74/2023/nd-cp",
+    "th:vb:74-2023-nd-cp:d:2:k:2:620",
+    "trong thoi han 03 ngay lam viec",
+    "trong thoi han 03 ngay lam viec (74/2023/nd-cp, dieu 2 khoan 2)",
+    "vb:74-2023-nd-cp:d:2:k:2:620"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:2:k:2",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      620,
+      651
+     ],
+     "khop_nguyen_van": "Trong thời hạn 03 ngày làm việc",
+     "van_tay": "3042546fe3f70d887610d6c31eb74845f9913021214e5f01186e6d4d6a29183e"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 3,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:74-2023-nd-cp:d:2:k:2",
+    "dieu": "2"
+   },
+   "van": "bf16a91df620e3131b51b575772ebb94937657e23e74daee673a9318ae55aafc"
+  },
+  {
+   "id": "th:vb:74-2023-nd-cp:d:3:k:2:1097",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "15_NGAY_LAM_VIEC",
+   "ten": "trong thời hạn 15 ngày làm việc kể từ ngày nhận được hồ sơ (74/2023/NĐ-CP, Điều 3 khoản 2)",
+   "tu_khoa_dong_nghia": [
+    "trong thời hạn 15 ngày làm việc kể từ ngày nhận được hồ sơ",
+    "15 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "15 ngày làm việc",
+    "15_ngay_lam_viec",
+    "74/2023/nđ-cp",
+    "th:vb:74-2023-nd-cp:d:3:k:2:1097",
+    "trong thời hạn 15 ngày làm việc kể từ ngày nhận được hồ sơ",
+    "trong thời hạn 15 ngày làm việc kể từ ngày nhận được hồ sơ (74/2023/nđ-cp, điều 3 khoản 2)",
+    "vb:74-2023-nd-cp:d:3:k:2:1097"
+   ],
+   "khoa_khong_dau": [
+    "15 ngay lam viec",
+    "15_ngay_lam_viec",
+    "74/2023/nd-cp",
+    "th:vb:74-2023-nd-cp:d:3:k:2:1097",
+    "trong thoi han 15 ngay lam viec ke tu ngay nhan duoc ho so",
+    "trong thoi han 15 ngay lam viec ke tu ngay nhan duoc ho so (74/2023/nd-cp, dieu 3 khoan 2)",
+    "vb:74-2023-nd-cp:d:3:k:2:1097"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:3:k:2",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      1097,
+      1155
+     ],
+     "khop_nguyen_van": "trong thời hạn 15 ngày làm việc kể từ ngày nhận được hồ sơ",
+     "van_tay": "a03d3cab044c61b9f00307751f45966927820d79139d67484d090e544c961ab8"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 15,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:74-2023-nd-cp:d:3:k:2",
+    "dieu": "3"
+   },
+   "van": "89b485a9daf0548acb73c534f603b2ed94b4d3b94035211e611c7785fb5b30b7"
+  },
+  {
+   "id": "th:vb:74-2023-nd-cp:d:3:k:2:897",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "03_NGAY_LAM_VIEC",
+   "ten": "trong thời hạn 03 ngày làm việc kể từ ngày nhận được hồ sơ (74/2023/NĐ-CP, Điều 3 khoản 2)",
+   "tu_khoa_dong_nghia": [
+    "trong thời hạn 03 ngày làm việc kể từ ngày nhận được hồ sơ",
+    "3 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "03_ngay_lam_viec",
+    "3 ngày làm việc",
+    "74/2023/nđ-cp",
+    "th:vb:74-2023-nd-cp:d:3:k:2:897",
+    "trong thời hạn 03 ngày làm việc kể từ ngày nhận được hồ sơ",
+    "trong thời hạn 03 ngày làm việc kể từ ngày nhận được hồ sơ (74/2023/nđ-cp, điều 3 khoản 2)",
+    "vb:74-2023-nd-cp:d:3:k:2:897"
+   ],
+   "khoa_khong_dau": [
+    "03_ngay_lam_viec",
+    "3 ngay lam viec",
+    "74/2023/nd-cp",
+    "th:vb:74-2023-nd-cp:d:3:k:2:897",
+    "trong thoi han 03 ngay lam viec ke tu ngay nhan duoc ho so",
+    "trong thoi han 03 ngay lam viec ke tu ngay nhan duoc ho so (74/2023/nd-cp, dieu 3 khoan 2)",
+    "vb:74-2023-nd-cp:d:3:k:2:897"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:3:k:2",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      897,
+      955
+     ],
+     "khop_nguyen_van": "trong thời hạn 03 ngày làm việc kể từ ngày nhận được hồ sơ",
+     "van_tay": "8eebdfda4941e075e28608dfdfa3d89736fc490d43d02fc4e51122dbd36a08f2"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 3,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:74-2023-nd-cp:d:3:k:2",
+    "dieu": "3"
+   },
+   "van": "07794c97ec1fb15597ac55c12a1bb154b675e2711bcb0ff97ebf492069feee20"
+  },
+  {
+   "id": "th:vb:74-2023-nd-cp:d:3:k:3:415",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "03_NGAY_LAM_VIEC",
+   "ten": "Trong thời hạn 03 ngày làm việc kể từ ngày nhận được văn bản đề nghị (74/2023/NĐ-CP, Điều 3 khoản 3)",
+   "tu_khoa_dong_nghia": [
+    "Trong thời hạn 03 ngày làm việc kể từ ngày nhận được văn bản đề nghị",
+    "3 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "03_ngay_lam_viec",
+    "3 ngày làm việc",
+    "74/2023/nđ-cp",
+    "th:vb:74-2023-nd-cp:d:3:k:3:415",
+    "trong thời hạn 03 ngày làm việc kể từ ngày nhận được văn bản đề nghị",
+    "trong thời hạn 03 ngày làm việc kể từ ngày nhận được văn bản đề nghị (74/2023/nđ-cp, điều 3 khoản 3)",
+    "vb:74-2023-nd-cp:d:3:k:3:415"
+   ],
+   "khoa_khong_dau": [
+    "03_ngay_lam_viec",
+    "3 ngay lam viec",
+    "74/2023/nd-cp",
+    "th:vb:74-2023-nd-cp:d:3:k:3:415",
+    "trong thoi han 03 ngay lam viec ke tu ngay nhan duoc van ban de nghi",
+    "trong thoi han 03 ngay lam viec ke tu ngay nhan duoc van ban de nghi (74/2023/nd-cp, dieu 3 khoan 3)",
+    "vb:74-2023-nd-cp:d:3:k:3:415"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:3:k:3",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      415,
+      483
+     ],
+     "khop_nguyen_van": "Trong thời hạn 03 ngày làm việc kể từ ngày nhận được văn bản đề nghị",
+     "van_tay": "0fa64ea1b42fa7a646410ddd5840cd049759d6691b102d2485ec213c94b3cf91"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 3,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:74-2023-nd-cp:d:3:k:3",
+    "dieu": "3"
+   },
+   "van": "4e32b6ea667d33fc99f73e6536e440b78afa362ccc61018c4e449bd92812f8a9"
+  },
+  {
+   "id": "th:vb:74-2023-nd-cp:d:3:k:7:1160",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "03_NGAY_LAM_VIEC",
+   "ten": "trong thời hạn 03 ngày làm việc kể từ ngày nhận được hồ sơ (74/2023/NĐ-CP, Điều 3 khoản 7)",
+   "tu_khoa_dong_nghia": [
+    "trong thời hạn 03 ngày làm việc kể từ ngày nhận được hồ sơ",
+    "3 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "03_ngay_lam_viec",
+    "3 ngày làm việc",
+    "74/2023/nđ-cp",
+    "th:vb:74-2023-nd-cp:d:3:k:7:1160",
+    "trong thời hạn 03 ngày làm việc kể từ ngày nhận được hồ sơ",
+    "trong thời hạn 03 ngày làm việc kể từ ngày nhận được hồ sơ (74/2023/nđ-cp, điều 3 khoản 7)",
+    "vb:74-2023-nd-cp:d:3:k:7:1160"
+   ],
+   "khoa_khong_dau": [
+    "03_ngay_lam_viec",
+    "3 ngay lam viec",
+    "74/2023/nd-cp",
+    "th:vb:74-2023-nd-cp:d:3:k:7:1160",
+    "trong thoi han 03 ngay lam viec ke tu ngay nhan duoc ho so",
+    "trong thoi han 03 ngay lam viec ke tu ngay nhan duoc ho so (74/2023/nd-cp, dieu 3 khoan 7)",
+    "vb:74-2023-nd-cp:d:3:k:7:1160"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:3:k:7",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      1160,
+      1218
+     ],
+     "khop_nguyen_van": "trong thời hạn 03 ngày làm việc kể từ ngày nhận được hồ sơ",
+     "van_tay": "8eebdfda4941e075e28608dfdfa3d89736fc490d43d02fc4e51122dbd36a08f2"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 3,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:74-2023-nd-cp:d:3:k:7",
+    "dieu": "3"
+   },
+   "van": "9c0fa75b1563c6589a5c6de32632741ab12da018ef908c915a200fad15eadaa6"
+  },
+  {
+   "id": "th:vb:74-2023-nd-cp:d:3:k:7:1401",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "03_NGAY_LAM_VIEC",
+   "ten": "trong thời hạn 03 ngày làm việc kể từ ngày nhận được hồ sơ (74/2023/NĐ-CP, Điều 3 khoản 7)",
+   "tu_khoa_dong_nghia": [
+    "trong thời hạn 03 ngày làm việc kể từ ngày nhận được hồ sơ",
+    "3 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "03_ngay_lam_viec",
+    "3 ngày làm việc",
+    "74/2023/nđ-cp",
+    "th:vb:74-2023-nd-cp:d:3:k:7:1401",
+    "trong thời hạn 03 ngày làm việc kể từ ngày nhận được hồ sơ",
+    "trong thời hạn 03 ngày làm việc kể từ ngày nhận được hồ sơ (74/2023/nđ-cp, điều 3 khoản 7)",
+    "vb:74-2023-nd-cp:d:3:k:7:1401"
+   ],
+   "khoa_khong_dau": [
+    "03_ngay_lam_viec",
+    "3 ngay lam viec",
+    "74/2023/nd-cp",
+    "th:vb:74-2023-nd-cp:d:3:k:7:1401",
+    "trong thoi han 03 ngay lam viec ke tu ngay nhan duoc ho so",
+    "trong thoi han 03 ngay lam viec ke tu ngay nhan duoc ho so (74/2023/nd-cp, dieu 3 khoan 7)",
+    "vb:74-2023-nd-cp:d:3:k:7:1401"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:3:k:7",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      1401,
+      1459
+     ],
+     "khop_nguyen_van": "trong thời hạn 03 ngày làm việc kể từ ngày nhận được hồ sơ",
+     "van_tay": "8eebdfda4941e075e28608dfdfa3d89736fc490d43d02fc4e51122dbd36a08f2"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 3,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:74-2023-nd-cp:d:3:k:7",
+    "dieu": "3"
+   },
+   "van": "d07c912941c401f1796b313fe3e5235c9ee275249583ad20d306f8af02f02c09"
+  },
+  {
+   "id": "th:vb:74-2023-nd-cp:d:3:k:8:651",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "03_NGAY_LAM_VIEC",
+   "ten": "Trong thời hạn 03 ngày làm việc (74/2023/NĐ-CP, Điều 3 khoản 8)",
+   "tu_khoa_dong_nghia": [
+    "Trong thời hạn 03 ngày làm việc",
+    "3 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "03_ngay_lam_viec",
+    "3 ngày làm việc",
+    "74/2023/nđ-cp",
+    "th:vb:74-2023-nd-cp:d:3:k:8:651",
+    "trong thời hạn 03 ngày làm việc",
+    "trong thời hạn 03 ngày làm việc (74/2023/nđ-cp, điều 3 khoản 8)",
+    "vb:74-2023-nd-cp:d:3:k:8:651"
+   ],
+   "khoa_khong_dau": [
+    "03_ngay_lam_viec",
+    "3 ngay lam viec",
+    "74/2023/nd-cp",
+    "th:vb:74-2023-nd-cp:d:3:k:8:651",
+    "trong thoi han 03 ngay lam viec",
+    "trong thoi han 03 ngay lam viec (74/2023/nd-cp, dieu 3 khoan 8)",
+    "vb:74-2023-nd-cp:d:3:k:8:651"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:3:k:8",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      651,
+      682
+     ],
+     "khop_nguyen_van": "Trong thời hạn 03 ngày làm việc",
+     "van_tay": "3042546fe3f70d887610d6c31eb74845f9913021214e5f01186e6d4d6a29183e"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 3,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:74-2023-nd-cp:d:3:k:8",
+    "dieu": "3"
+   },
+   "van": "e3b22f1b768d71db3703e0208f7b49d7eff1dae9ce14dbf564146a41f4379fbd"
+  },
+  {
+   "id": "th:vb:74-2023-nd-cp:d:4:k:2:1593",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "05_NGAY_LAM_VIEC",
+   "ten": "Trong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ (74/2023/NĐ-CP, Điều 4 khoản 2)",
+   "tu_khoa_dong_nghia": [
+    "Trong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ",
+    "5 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "05_ngay_lam_viec",
+    "5 ngày làm việc",
+    "74/2023/nđ-cp",
+    "th:vb:74-2023-nd-cp:d:4:k:2:1593",
+    "trong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ",
+    "trong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ (74/2023/nđ-cp, điều 4 khoản 2)",
+    "vb:74-2023-nd-cp:d:4:k:2:1593"
+   ],
+   "khoa_khong_dau": [
+    "05_ngay_lam_viec",
+    "5 ngay lam viec",
+    "74/2023/nd-cp",
+    "th:vb:74-2023-nd-cp:d:4:k:2:1593",
+    "trong thoi han 05 ngay lam viec ke tu ngay nhan du ho so hop le",
+    "trong thoi han 05 ngay lam viec ke tu ngay nhan du ho so hop le (74/2023/nd-cp, dieu 4 khoan 2)",
+    "vb:74-2023-nd-cp:d:4:k:2:1593"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:4:k:2",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      1593,
+      1656
+     ],
+     "khop_nguyen_van": "Trong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ",
+     "van_tay": "82f2c37eac2d635933bc89e8ac738cfc91918cbff3ac8e6f63cfa677b2d115d9"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 5,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:74-2023-nd-cp:d:4:k:2",
+    "dieu": "4"
+   },
+   "van": "a0bd0779b8d10d15a816ff77e7f45a8f0bbefbc061038e17e5963eeacac44771"
+  },
+  {
+   "id": "th:vb:74-2023-nd-cp:d:4:k:3:405",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "01_NGAY_LAM_VIEC",
+   "ten": "trong thời hạn 01 ngày làm việc (74/2023/NĐ-CP, Điều 4 khoản 3)",
+   "tu_khoa_dong_nghia": [
+    "trong thời hạn 01 ngày làm việc",
+    "1 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "01_ngay_lam_viec",
+    "1 ngày làm việc",
+    "74/2023/nđ-cp",
+    "th:vb:74-2023-nd-cp:d:4:k:3:405",
+    "trong thời hạn 01 ngày làm việc",
+    "trong thời hạn 01 ngày làm việc (74/2023/nđ-cp, điều 4 khoản 3)",
+    "vb:74-2023-nd-cp:d:4:k:3:405"
+   ],
+   "khoa_khong_dau": [
+    "01_ngay_lam_viec",
+    "1 ngay lam viec",
+    "74/2023/nd-cp",
+    "th:vb:74-2023-nd-cp:d:4:k:3:405",
+    "trong thoi han 01 ngay lam viec",
+    "trong thoi han 01 ngay lam viec (74/2023/nd-cp, dieu 4 khoan 3)",
+    "vb:74-2023-nd-cp:d:4:k:3:405"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:4:k:3",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      405,
+      436
+     ],
+     "khop_nguyen_van": "trong thời hạn 01 ngày làm việc",
+     "van_tay": "9d5b0e6bc9bc168ecbc1340a326b31ea42a7eb6f64a6a299f9c48d12afb9d20b"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 1,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:74-2023-nd-cp:d:4:k:3",
+    "dieu": "4"
+   },
+   "van": "71f9eb5a21dfd93c39ae8a33612832c9b12db430444a4b65f8c7f4a4a3609725"
+  },
+  {
+   "id": "th:vb:74-2023-nd-cp:d:4:k:4:549",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "05_NGAY_LAM_VIEC",
+   "ten": "trong thời hạn 05 ngày làm việc (74/2023/NĐ-CP, Điều 4 khoản 4)",
+   "tu_khoa_dong_nghia": [
+    "trong thời hạn 05 ngày làm việc",
+    "5 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "05_ngay_lam_viec",
+    "5 ngày làm việc",
+    "74/2023/nđ-cp",
+    "th:vb:74-2023-nd-cp:d:4:k:4:549",
+    "trong thời hạn 05 ngày làm việc",
+    "trong thời hạn 05 ngày làm việc (74/2023/nđ-cp, điều 4 khoản 4)",
+    "vb:74-2023-nd-cp:d:4:k:4:549"
+   ],
+   "khoa_khong_dau": [
+    "05_ngay_lam_viec",
+    "5 ngay lam viec",
+    "74/2023/nd-cp",
+    "th:vb:74-2023-nd-cp:d:4:k:4:549",
+    "trong thoi han 05 ngay lam viec",
+    "trong thoi han 05 ngay lam viec (74/2023/nd-cp, dieu 4 khoan 4)",
+    "vb:74-2023-nd-cp:d:4:k:4:549"
+   ],
+   "van_ban_can_cu": [
+    "74/2023/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:74-2023-nd-cp:d:4:k:4",
+     "so_hieu": "74/2023/NĐ-CP",
+     "vi_tri": [
+      549,
+      580
+     ],
+     "khop_nguyen_van": "trong thời hạn 05 ngày làm việc",
+     "van_tay": "7662b5d72f89084cfa90a7f84ee03009bbd7b4a63b2d4d89c29891a92403aa5f"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 5,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:74-2023-nd-cp:d:4:k:4",
+    "dieu": "4"
+   },
+   "van": "b21e595694f99f74588ceaaae026928cd6bebd02734cd18c25fec1b8da1abfd7"
   },
   {
    "id": "th:vb:77-2023-nd-cp:d:12:1192",

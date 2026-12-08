@@ -5,7 +5,7 @@ ten: Quy định Danh mục hàng hóa nguy hiểm, vận chuyển hàng hóa ng
 co_quan: CP
 ngay_ban_hanh: '2024-12-18'
 hieu_luc_tu: '2025-01-01'
-tinh_trang: CON_HIEU_LUC
+tinh_trang: HET_HIEU_LUC_MOT_PHAN
 nhanh:
   - hai-quan/kiem-tra-giam-sat
 quan_he:
@@ -25,11 +25,11 @@ toan_van: raw/download/datafiles.chinhphu.vn/161-2024-nd-cp.pdf
 danh_muc_khong_ma_hs: Phụ lục I Danh mục hàng hóa nguy hiểm kèm theo Nghị định chỉ phân loại theo STT, Tên gọi/mô tả, Mã số UN (9 loại), Nhãn hiệu/biểu trưng và Số hiệu nguy hiểm — không gắn mã HS trong bản gốc bậc A.
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đã tải PDF ký số bậc A (raw/download/datafiles.chinhphu.vn/161-2024-nd-cp.pdf, 164 trang PDF scan ký số VPCP 25-12-2024 16:37:52 +07:00, SHA-256 3441702e339cfa4801dc6e86557f37b6e988bf41fbb2bddf3492e1f3dda938bb); đã OCR và kiểm tra trang 1–28 gồm trọn phần lời 6 Chương / 33 Điều (Phó Thủ tướng Trần Hồng Hà ký ngày 18-12-2024) và phần đầu Phụ lục I: hiệu lực từ 01-01-2025 (Điều 32 khoản 1), tách phần vận chuyển đường bộ ra khỏi NĐ 34/2024/NĐ-CP và sửa đổi/bãi bỏ một số điều của NĐ 34/2024/NĐ-CP tại Điều 31. Thẻ vanban.chinhphu.vn (docid=212127) timeout khi kiểm từ terminal nên giữ hieu_luc_da_doi_chieu: false để đối chiếu trang tình trạng nguồn A tiếp theo.'
-  hieu_luc_da_doi_chieu: false
-  ngay: '2026-12-05'
+  pham_vi: 'Đã tải PDF ký số bậc A (raw/download/datafiles.chinhphu.vn/161-2024-nd-cp.pdf, 164 trang PDF scan ký số VPCP 25-12-2024 16:37:52 +07:00, SHA-256 3441702e339cfa4801dc6e86557f37b6e988bf41fbb2bddf3492e1f3dda938bb); đã OCR kiểm tra trang 1–28 gồm trọn phần lời 6 Chương / 33 Điều (Phó Thủ tướng Trần Hồng Hà ký ngày 18-12-2024, hiệu lực từ 01-01-2025 theo Điều 32 khoản 1) và phần đầu Phụ lục I. Đối chiếu nguồn bậc A đến 07-12-2026 gồm toàn văn PDF NĐ 105/2025/NĐ-CP (15-05-2025, hiệu lực 01-07-2025) và VBHN 79/2026/VBHN-NĐ-BXD (15-09-2026): khoản 4 Điều 44 NĐ 105/2025/NĐ-CP bãi bỏ khoản 1 Điều 14, Điều 19 và sửa đổi khoản 3 Điều 14, khoản 1/3/4 Điều 23, điểm b khoản 7 và khoản 13 Điều 31 của NĐ 161/2024/NĐ-CP; chưa ghi nhận văn bản sửa đổi/bãi bỏ nào khác đến 07-12-2026 nên chốt HET_HIEU_LUC_MOT_PHAN.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-07'
   boi: antigravity@ozvietnam
-ghi_chu: 'Tách phạm vi vận chuyển hàng hóa nguy hiểm bằng phương tiện giao thông cơ giới đường bộ từ NĐ 34/2024/NĐ-CP kể từ 01-01-2025 (Điều 31): giữ 9 loại hàng nguy hiểm theo mã số UN (Đ4), đóng gói hàng nhập khẩu theo khuyến cáo nhà sản xuất (Đ6 khoản 1), thẩm quyền cấp phép 4 cơ quan (BCA, BQP, BCT, UBND tỉnh) và 5 ngưỡng miễn giấy phép (Đ14 khoản 8), phối hợp kiểm tra tại cửa khẩu đường bộ (Đ20 khoản 3) và kiểm tra, giám sát hàng nguy hiểm trong địa bàn hoạt động hải quan của Bộ Tài chính (Đ26).'
+ghi_chu: 'Tách phạm vi vận chuyển hàng hóa nguy hiểm bằng phương tiện giao thông cơ giới đường bộ từ NĐ 34/2024/NĐ-CP kể từ 01-01-2025 (Điều 31): giữ 9 loại hàng nguy hiểm theo mã số UN (Đ4), đóng gói hàng nhập khẩu theo khuyến cáo nhà sản xuất (Đ6 khoản 1), thẩm quyền cấp phép ban đầu 4 cơ quan nay còn 3 cơ quan (BQP, BCT mở rộng sang loại 1, 2, 3, 4, 9 và UBND tỉnh) sau khi NĐ 105/2025/NĐ-CP (01-07-2025) bãi bỏ thẩm quyền của Bộ Công an tại khoản 1 Điều 14 và Điều 19; giữ 5 ngưỡng miễn giấy phép (Đ14 khoản 8), phối hợp kiểm tra tại cửa khẩu đường bộ (Đ20 khoản 3) và kiểm tra, giám sát hàng nguy hiểm trong địa bàn hoạt động hải quan của Bộ Tài chính (Đ26).'
 tu_khoa:
   - hang-nguy-hiem
   - ma-un
