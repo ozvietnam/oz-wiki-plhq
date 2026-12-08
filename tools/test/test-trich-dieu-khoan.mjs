@@ -513,4 +513,64 @@ test('phanTichCacKhoiDieu & .doc hỗ trợ Ðiều, lời mở đầu như sau:
   }
 });
 
+// 12. Hồi quy lỗi (a) `như sau:` không nuốt Điều N+1 khi đã đóng ngoặc ” hoặc liệt kê a), b) bình thường;
+//     và lỗi (b) hỗ trợ số chú thích chân trang VBHN dính liền sau số Điều khi dieuNum === currentActiveDieu + 1.
+test('phanTichCacKhoiDieu không nuốt Điều N+1 sau như sau: và hỗ trợ chú thích VBHN Điều X.Y', () => {
+  // (a1) Trích dẫn ngắn sau `như sau:` đã đóng ngoặc `”`, liền kề trong 2 dòng bởi `Điều 2.`
+  const closedQuoteBlocks = phanTichCacKhoiDieu([
+    [
+      'Điều 1. Sửa đổi, bổ sung một số điều của Nghị định về kiểm tra chuyên ngành',
+      '1. Sửa đổi Điều 14 như sau:',
+      '“Điều 14. Hàng hóa nhập khẩu thuộc diện kiểm tra chất lượng phải công bố hợp quy.”',
+      'Điều 2. Hiệu lực thi hành',
+      'Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2026 trên phạm vi toàn quốc.',
+    ].join('\n'),
+  ]);
+  assert.deepEqual(closedQuoteBlocks.map((b) => b.dieu), [1, 2], 'Phải tách được Điều 2 sau khi ngoặc ” đã đóng');
+
+  // (a2) `như sau:` dẫn vào các điểm a), b) bình thường không có ngoặc kép (như Điều 50 -> Điều 51 Luật 02/2011/QH13)
+  const listBlocks = phanTichCacKhoiDieu([
+    [
+      'Điều 50. Thời hạn thụ lý và giải quyết khiếu nại',
+      'Thời hạn thụ lý và giải quyết khiếu nại lần đầu, lần hai như sau:',
+      'a) Trong thời hạn 10 ngày phải thụ lý để giải quyết và thông báo bằng văn bản cho người khiếu nại;',
+      'b) Thời hạn giải quyết không quá 30 ngày kể từ ngày thụ lý, trường hợp phức tạp không quá 45 ngày.',
+      'Điều 51. Thẩm quyền giải quyết khiếu nại',
+      '1. Người đứng đầu cơ quan có thẩm quyền quản lý cán bộ, công chức giải quyết khiếu nại lần đầu.',
+    ].join('\n'),
+  ]);
+  assert.deepEqual(listBlocks.map((b) => b.dieu), [50, 51], 'Không được nuốt Điều 51 sau liệt kê như sau:');
+
+  // (a3) Dòng ngay sau `như sau:` không ngoặc kép nhưng `dieuNum !== currentActiveDieu + 1` vẫn phải bị chặn
+  const unquotedNestedBlocks = phanTichCacKhoiDieu([
+    [
+      'Điều 1. Sửa đổi quy định tại Điều 16 của Nghị định gốc về thủ tục hải quan điện tử',
+      '1. Điều 16 được sửa đổi, bổ sung như sau:',
+      'Điều 16. Hồ sơ hải quan khi làm thủ tục hải quan điện tử đối với hàng hóa xuất khẩu, nhập khẩu.',
+      'Điều 2. Hiệu lực thi hành và tổ chức thực hiện quy định thống nhất từ ngày 01 tháng 03 năm 2026.',
+    ].join('\n'),
+  ]);
+  assert.deepEqual(unquotedNestedBlocks.map((b) => b.dieu), [1, 2], 'Phải chặn Điều 16 lồng và vẫn giữ Điều 2');
+
+  // (b) Chú thích chân trang VBHN dính liền sau số Điều khi `dieuNum === currentActiveDieu + 1`
+  const vbhnBlocks = phanTichCacKhoiDieu([
+    [
+      'Điều 8. Chính sách của Nhà nước về phát triển công nghiệp dược',
+      'Nhà nước ưu tiên nghiên cứu, chuyển giao công nghệ sản xuất nguyên liệu làm thuốc trong nước.',
+      'Điều 9.29 (được bãi bỏ)',
+      'Điều 10. Trách nhiệm trong phát triển công nghiệp dược của Bộ Y tế',
+      '1. Bộ Y tế chủ trì phối hợp với bộ, cơ quan ngang bộ xây dựng chiến lược phát triển công nghiệp dược.',
+      'Điều 6.2 Thỏa thuận Paris về trao đổi kết quả giảm nhẹ phát thải khí nhà kính không phải tiêu đề điều mới.',
+      'Điều 11.31 Quy định chuyển tiếp đối với chứng chỉ hành nghề dược đã cấp trước ngày Luật có hiệu lực',
+      'Người đã được cấp chứng chỉ hành nghề dược trước ngày Luật có hiệu lực được tiếp tục sử dụng.',
+    ].join('\n'),
+  ]);
+  assert.deepEqual(
+    vbhnBlocks.map((b) => b.dieu),
+    [8, 10, 11],
+    'Phải bỏ qua Điều 9.29 (<40 ký tự) không làm bẩn Điều 8, bỏ qua Điều 6.2 không tuần tự, và giữ Điều 10, 11.31',
+  );
+  assert.ok(!vbhnBlocks[0].segments[0].text.includes('Điều 9.29'), 'Điều 9.29 không được dính vào cuối Điều 8');
+});
+
 console.log(`\nHoàn tất: ${passed}/${total} bài kiểm thử tools/trich-dieu-khoan.mjs PASS.`);

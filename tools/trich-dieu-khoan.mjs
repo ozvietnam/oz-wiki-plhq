@@ -23,7 +23,7 @@ const MAX_BUFFER = 64 * 1024 * 1024;
 
 const RE_CONG_BAO_HEADER_DAU = /^(?:[ \t]*\r?\n)*(?:[ \t]*\d{1,4}[ \t]*(?:\r?\n)+)?[ \t]*CÔNG BÁO\/Số[^\r\n]*(?:(?:\r?\n)+[ \t]*\d{1,4}[ \t]*(?=\r?\n|$))?/i;
 const RE_CONG_BAO_HEADER_LINE = /^(?:[ \t]*\d{1,4}[ \t]*(?:\r?\n)+)?[ \t]*CÔNG BÁO\/Số[^\r\n]*(?:(?:\r?\n)+[ \t]*\d{1,4}[ \t]*(?=\r?\n|$))?/gim;
-const RE_DIEU_LINE = /^\s*[ĐÐ]iều\s+(\d+)([a-zđ])?(?:\s*[.:–-](?=\s|$|\p{L})|\s*$)/iu;
+const RE_DIEU_LINE = /^\s*[ĐÐ]iều\s+(\d+)([a-zđ])?(?:\s*[.:–-](?:(\d{1,3})(?=\s|$|\p{L}|\(|\[)|(?=\s|$|\p{L}))|\s*$)/iu;
 const RE_MUC_LUC_DOTS = /(?:\.{3,}|…+|(?:\.\s+){3,})\s*\d+\s*$/;
 const RE_CUOI_VAN_BAN = /^\s*(?:N[oơ]i nhận\s*:|TM\.\s*(?:CH[IÍ]NH PH[UỦ]|ỦY BAN|QUỐC HỘI)(?![\p{L}\p{N}_])|KT\.\s*(?:THỦ TƯỚNG|BỘ TRƯỞNG|CHỦ TỊCH)(?![\p{L}\p{N}_])|TL\.\s*BỘ TRƯỞNG(?![\p{L}\p{N}_])|PHỤ LỤC(?:\s+[IVXLCD\d]+)?\s*$)/iu;
 const RE_THAM_CHIEU_NOI_TIEP = /\b(?:tại|theo|của|trong|với|và|hoặc|các|như|khoản\s+\d+|điểm\s+[a-zđ])\s*$/iu;
@@ -380,22 +380,24 @@ export function phanTichCacKhoiDieu(pages) {
       if (m) {
         const dieuNum = Number(m[1]);
         const suffix = m[2] || '';
+        const footnoteSuffix = m[3] || '';
         const isToc = RE_MUC_LUC_DOTS.test(trimmed);
         const prevNonEmptyLine = recentNonEmptyLines[recentNonEmptyLines.length - 1] || '';
         const isWrappedCitation = RE_THAM_CHIEU_NOI_TIEP.test(prevNonEmptyLine);
         const currentActiveDieu = Math.max(maxDieuSeen, cur && !cur.skip ? cur.dieu : 0);
-        const hasRecentMoTrichDan = recentNonEmptyLines.some((l) => RE_MO_TRICH_DAN.test(l));
+        const isSequentialNext = dieuNum === currentActiveDieu + 1;
+        const isFootnoteAllowed = !footnoteSuffix || isSequentialNext;
         const isFirstMainDieuAfterPreamble = currentActiveDieu === 0 && dieuNum === 1 && quoteDepth === 0 && !/^[“"«]/u.test(trimmed);
         const isQuotedBlock = !isFirstMainDieuAfterPreamble && (
-          RE_MO_TRICH_DAN.test(prevNonEmptyLine)
-          || hasRecentMoTrichDan
-          || (quoteDepth > 0 && dieuNum !== currentActiveDieu + 1)
+          (RE_MO_TRICH_DAN.test(prevNonEmptyLine) && !isSequentialNext)
+          || (quoteDepth > 0 && !isSequentialNext)
         );
         const isBackwardDieu = currentActiveDieu > 0 && (suffix ? dieuNum < currentActiveDieu : dieuNum <= currentActiveDieu);
         const isLargeForwardJump = currentActiveDieu > 0 && dieuNum > currentActiveDieu + 3;
 
         if (
-          !isToc
+          isFootnoteAllowed
+          && !isToc
           && !isWrappedCitation
           && !isQuotedBlock
           && !isBackwardDieu
@@ -403,7 +405,7 @@ export function phanTichCacKhoiDieu(pages) {
           && Number.isInteger(dieuNum)
           && dieuNum >= 1
         ) {
-          if (quoteDepth > 0 && dieuNum === currentActiveDieu + 1) quoteDepth = 0;
+          if (quoteDepth > 0 && isSequentialNext) quoteDepth = 0;
           dongKhoi();
           cur = {
             dieu: dieuNum,

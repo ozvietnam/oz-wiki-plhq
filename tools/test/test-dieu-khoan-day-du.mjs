@@ -369,7 +369,58 @@ try {
     assert.equal(ver.loi.length, 0, JSON.stringify(ver.loi));
   });
 
-  console.log(`\n${passed}/6 test điều khoản đầy đủ đạt.`);
+  // 7. Hồi quy trichKhoanSuaDoiTuKhoi: tiêu đề mở rộng (Đoạn/Bảng/Mẫu số/Các Phụ lục/Thay cụm từ),
+  //    xuống dòng 2 dòng, trích dẫn lồng ”10. dính liền, giữ trích dẫn 1./2. bên trong “...” và loại năm 2026.
+  await test('trichKhoanSuaDoiTuKhoi tách đủ khoản mở rộng, nối 2 dòng, tuần tự ngoài ngoặc và không nuốt nhầm trích dẫn/năm', async () => {
+    const { phanTichCacKhoiDieu } = await import('../trich-dieu-khoan.mjs');
+    const { trichKhoanSuaDoiTuKhoi } = await import('../trich-dieu-khoan-day-du.mjs');
+    const pad = 'quy định chi tiết thủ tục kiểm tra chuyên ngành và thông quan hàng hóa xuất nhập khẩu '.repeat(12);
+    const rawText = [
+      'Điều 1. Sửa đổi, bổ sung một số điều của Nghị định gốc',
+      `1. Đoạn 2 khoản 1 Điều 3 được sửa đổi như sau: “Thực hiện khai báo điện tử ${pad}.”`,
+      `2. Gạch đầu dòng thứ nhất điểm a khoản 2 Điều 4 được bãi bỏ kể từ ngày có hiệu lực ${pad}.`,
+      `3. Tên Điều 5 được sửa đổi như sau: “Điều 5. Trình tự kiểm tra” và ${pad}.`,
+      `4. Bảng 1 Phụ lục I và Biểu mẫu số 01 được thay thế bằng Mẫu số 02 và Danh mục mới ${pad}.`,
+      '5.',
+      `Chú giải Chương 85 được bổ sung như sau: “Chú giải bổ sung ${pad}.”`,
+      `6. Các Phụ lục ban hành kèm theo được sửa đổi, bổ sung như sau: “1. Mẫu số 01 ${pad}\n2. Mẫu số 02 ${pad}.”`,
+      `7. Thay cụm từ “hải quan tỉnh” bằng cụm từ “chi cục hải quan khu vực” tại năm\n2026. Văn bản thi hành ${pad}.`,
+      `8. Nội dung chuyển tiếp tiếp theo ngoài trích dẫn không khớp mẫu đầu mục sửa đổi ${pad}.”9. Điều 12 được sửa đổi như sau: “Điều 12. Áp dụng ${pad}.”`,
+      'Điều 2. Hiệu lực thi hành từ ngày ký.',
+    ].join('\n');
+
+    const docData = { kind: 'text', pages: [rawText] };
+    const blocks = phanTichCacKhoiDieu(docData.pages);
+    assert.equal(blocks.length, 1);
+    const items = trichKhoanSuaDoiTuKhoi(blocks[0], docData, 1800, { allowWithoutRelation: false });
+    assert.deepEqual(
+      items.map((x) => x.khoan),
+      [1, 2, 3, 4, 5, 6, 7, 8, 9],
+      `Phải tách đủ 9 khoản 1..9, nhận: ${JSON.stringify(items.map((x) => x.khoan))}`,
+    );
+    assert.ok(!items.some((x) => x.khoan === 2026), 'Không được nuốt nhầm năm 2026.');
+
+    // Kiểm tra hồi phục khi có dấu ” gãy bên trong trích dẫn (giống 32/2022/TT-BNNPTNT)
+    const brokenQuoteText = [
+      'Điều 1. Sửa đổi Thông tư gốc',
+      `1. Sửa đổi Điều 10 như sau: “Nội dung Điều 10 ${pad}.”`,
+      `2. Sửa đổi Điều 11 như sau: “Nội dung Điều 11 ${pad}.”`,
+      `3. Sửa đổi khoản 3, khoản 4 và khoản 5 Điều 17 như sau: “3. Hồ sơ đăng ký ${pad}.”\n4. Trình tự thủ tục thực tế.\n5. Cấp lại giấy phép.”`,
+      `4. Sửa đổi Điều 18 như sau: “Điều 18. Giấy xác nhận tập huấn kiến thức ${pad}.”`,
+      `5. Bãi bỏ Điều 20 kể từ ngày Thông tư này có hiệu lực thi hành ${pad}.`,
+    ].join('\n');
+    const docBroken = { kind: 'text', pages: [brokenQuoteText] };
+    const blocksBroken = phanTichCacKhoiDieu(docBroken.pages);
+    const itemsBroken = trichKhoanSuaDoiTuKhoi(blocksBroken[0], docBroken, 1800, { allowWithoutRelation: false });
+    assert.deepEqual(
+      itemsBroken.map((x) => x.khoan),
+      [1, 2, 3, 4, 5],
+      'Phải hồi phục khi gặp dấu ” gãy giữa khoản 3 trước khoản 4 chuẩn',
+    );
+    assert.ok(itemsBroken[3].noi_dung.includes('Sửa đổi Điều 18'));
+  });
+
+  console.log(`\n${passed}/7 test điều khoản đầy đủ đạt.`);
 } finally {
   for (const d of tmpDirs) {
     rmSync(d, { recursive: true, force: true });
