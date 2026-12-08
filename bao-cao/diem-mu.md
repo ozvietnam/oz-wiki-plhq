@@ -1,13 +1,13 @@
 # Báo cáo điểm mù — 2026-12-08
 
-Tổng 3103 điểm: **11 cao**, 60 vừa, 3032 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3107 điểm: **11 cao**, 64 vừa, 3032 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
 | Nhóm | Mức | Số điểm | Luồng việc |
 |---|---|---|---|
 | Sắp hết hiệu lực (≤60 ngày) | Cao | 11 | `hieu-luc` |
-| Wiki nhắc văn bản chưa đăng ký | Vừa | 45 | `lien-ket-cheo` |
+| Wiki nhắc văn bản chưa đăng ký | Vừa | 49 | `lien-ket-cheo` |
 | Sắp có hiệu lực (≤60 ngày) | Vừa | 14 | `doc-hieu` |
 | THIEU_VBHN | Vừa | 1 | `nap-lam-sach` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
@@ -33,8 +33,12 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **51/2019/NĐ-CP hết hiệu lực ngày 2027-01-05** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 51/2019/NĐ-CP.
 - [ ] **72/2026/NĐ-CP hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 72/2026/NĐ-CP.
 
-## Wiki nhắc văn bản chưa đăng ký (45)
+## Wiki nhắc văn bản chưa đăng ký (49)
 
+- [ ] **Wiki nhắc 97/2007/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan.md).
+- [ ] **Wiki nhắc 18/2009/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan.md).
+- [ ] **Wiki nhắc 127/2013/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan.md).
+- [ ] **Wiki nhắc 45/2016/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan.md).
 - [ ] **Wiki nhắc 2998/QĐ-BNN-TT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2018-tt-bnnptnt.md).
 - [ ] **Wiki nhắc 2999/QĐ-BNN-TT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2018-tt-bnnptnt.md).
 - [ ] **Wiki nhắc 72/2020/QH14 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/06-2022-nd-cp.md).
@@ -71,11 +75,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **Wiki nhắc 21/2012/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/58-2017-nd-cp.md).
 - [ ] **Wiki nhắc 34/2016/QĐ-TTg nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/58-2017-nd-cp.md).
 - [ ] **Wiki nhắc 116/2017/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/60-2023-nd-cp.md).
-- [ ] **Wiki nhắc 70/2016/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).
-- [ ] **Wiki nhắc 147/2018/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).
-- [ ] **Wiki nhắc 37/2017/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).
-- [ ] **Wiki nhắc 29/2017/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).
-- … và 5 điểm khác (xem bao-cao/diem-mu.json)
+- … và 9 điểm khác (xem bao-cao/diem-mu.json)
 
 ## Sắp có hiệu lực (≤60 ngày) (14)
 
