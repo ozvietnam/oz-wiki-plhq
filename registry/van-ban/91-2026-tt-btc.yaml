@@ -1,0 +1,60 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 91/2026/TT-BTC
+loai: THONG_TU
+ten: Quy định một số điều của Luật Quản lý thuế và Nghị định số 254/2026/NĐ-CP của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế số 108/2025/QH15 về hóa đơn điện tử, chứng từ điện tử
+co_quan: BTC
+ngay_ban_hanh: '2026-06-30'
+hieu_luc_tu: '2026-07-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - thue/luat-thue
+  - hai-quan/thu-tuc
+quan_he:
+  huong_dan:
+    - so_hieu: 108/2025/QH15
+      pham_vi: Luật Quản lý thuế năm 2025 (quy định về hóa đơn điện tử, chứng từ điện tử)
+      tu_ngay: '2026-07-01'
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/91-btc.signed.pdf
+    truy_cap: '2026-12-09'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/91-2026-tt-btc.pdf
+  - raw/ocr/91-2026-tt-btc.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (91-btc.signed.pdf, 97 trang, SHA-256 3986d7970bd3658ce66523d8f8fcfca22c34abffb807e733b459e4729e06aab6) qua raw/ocr/91-2026-tt-btc.ocr.txt: ban hành ngày 30-06-2026; Điều 25 quy định có hiệu lực thi hành từ ngày 01-07-2026 và thay thế TT 32/2025/TT-BTC (chưa có trong sổ); NĐ 254/2026/NĐ-CP chưa có trong sổ. Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-10'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh 1. Quy định chỉ tiết khoản 4, khoản 7 Điều 26, khoản 3, khoản 5 Điều 27 Luật Quản lý thuế, bao gồm:'
+      trang_pdf: 1
+    - dieu: 2
+      noi_dung: Điều 2. Đối tượng áp dụng Đối tượng áp dụng quy định tại Thông tư này là tổ chức, cá nhân quy _ định tại Điều 2 Nghị định số 254/2026/NĐ-CP.
+      trang_pdf: 2
+    - dieu: 3
+      noi_dung: Điều 3. Định dạng hóa đơn điện tử 1. Định dạng hóa đơn điện tử là tiêu chuẩn kỹ thuật quy, định kiểu đữ liệu, chiều dài đữ liệu của các trường, thông tin phục vụ truyền nhận, lưu trữ và biển thị héa đơn điện tử. Định dang hóa đơn điện tử sử dung ngôn ngữ định dạng văn bản XML (XML là chữ viết tắt của cụm từ tiếng Anh “eXtensible Markup Language” được tạo ra với mục đích chia sẻ dữ liệu điện tử giữa các hệ thông công nghệ thông tin).
+      trang_pdf: 3
+    - dieu: 7
+      noi_dung: 'Điều 7. Tiêu chí xác định người nộp thuế có rủi ro cao trong đăng ky sử dụng hóa don điện tử Trường hợp kết quả đối chiếu thông tin tại điểm a khoản 2 Điều 6 Thông tư này khớp đúng, người nộp thuế xác nhận trên Hệ thống thông tin quản lý thuế đúng thời han nhưng người nộp thuế có một trong những dấu hiệu sau thì thực hiện theo quy định tại điểm c khoản 2 Điều 6 Thông tư này:'
+      trang_pdf: 10
+    - dieu: 9
+      noi_dung: 'Điều 9. Ủy nhiệm lập hóa đơn điện tử 1. Nguyên tắc ủy nhiệm lập hóa đơn: a) Nguoi ban hang hóa, cung cấp dich vụ được ủy nhiệm cho bên thứ ba là đối tượng đủ điều kiện sử dụng hoá đơn điện tử dé lập hóa đơn điện tử cho hoạt động bán hàng hoá, cung cấp dịch vụ.'
+      trang_pdf: 15
+    - dieu: 12
+      noi_dung: 'Điều 12. Điều kiện kỹ thuật, nhân sự, bảo đảm an toàn thông tin, bao mật đữ liệu của to chức cung cấp dịch vụ hóa đơn điện tử, chứng từ điện tử 1. Tiêu chí đối với tổ chức cung cấp giải pháp hóa đơn điện tử, t, chứng từ điện tử cho người bán và người mua. ¬ Hào a) Về chủ thể: a.l) La tổ chức hoạt động trong lĩnh vực công nghệ thông tin được thành lập theo pháp luật Việt Nam;'
+      trang_pdf: 23
+    - dieu: 15
+      noi_dung: 'Điều 15. Trình tự, thủ tục cấp hóa đơn điện tử có mã của cơ quan thuế theo từng lần phát sinh 1. Tổ chức kinh tế, tổ chức khác, hộ kinh doanh, cá nhân kinh doanh thuộc trường hợp được cấp hóa đơn điện tử có mã của cơ quan thuế theo từng lần phát sinh thực hiện như sau: a) Gửi đơn đề nghị cấp hóa đơn điện tử có mã của cơ quan thuê theo'
+      trang_pdf: 26
+    - dieu: 18
+      noi_dung: 'Điều 18. Định đạng chứng từ điện tử 1. Các loại chứng từ quy định tại Điều 22 Nghị định số 254/2026/NĐ- CP phải thực hiện theo định dạng sau: a) Định dạng chứng từ điện tử sử dụng ngôn ngữ định dạng văn bản XML (XML là chữ viết tắt của cụm từ tiếng Anh “eXtensible Markup Language” được tạo ra với mục đích chia sẻ dữ liệu điện tử giữa các hệ thống công nghệ thông tin);'
+      trang_pdf: 29
+    - dieu: 21
+      noi_dung: Điều 21. Cung cấp, tra cứu thông tin hóa đơn điện tử 1. Nội dung thông tin hóa đơn điện tử được cung cấp là các nội dung của hóa đơn điện tử theo quy định tại Điều 10 Nghị định số 254/2026/NĐ-CP và tình trạng hóa đơn điện tử. 2. Thông tin hóa đơn điện tử được cơ quan thuế cung cấp dưới dạng văn bản hoặc dữ liệu điện tử.
+      trang_pdf: 30
+    - dieu: 25
+      noi_dung: Điều 25. Hiệu lực thi hành 1. Trường hợp tổ chức cung 1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2026.
+      trang_pdf: 32
+ghi_chu: Đóng issue

@@ -500,7 +500,89 @@ try {
     assert.deepEqual(kq.loi, []);
   });
 
-  console.log(`\n${passed}/8 test điều khoản đầy đủ đạt.`);
+  // 9. Hồi quy VBHN: cuối trang trước có số chú thích đứng riêng + dòng trống, đầu trang sau có số trang
+  await test('kiemTraDieuKhoan khớp VBHN giữ số mũ chú thích cuối trang và bỏ số trang đầu trang kế', () => {
+    const tmp = makeTmp();
+    mkdirSync(join(tmp, 'raw'), { recursive: true });
+    const fakePdfRel = 'raw/79-vbhn-test.pdf';
+    writeFileSync(join(tmp, fakePdfRel), 'fake-vbhn-content', 'utf8');
+    const shaPdf = createHash('sha256').update('fake-vbhn-content').digest('hex');
+
+    const p1 = [
+      '17',
+      '',
+      'Điều 24. Bộ Nông nghiệp và Phát triển nông thôn',
+      '1. Quản lý danh mục hàng hóa nguy hiểm là hóa chất bảo vệ thực vật.',
+      '2. Chủ trì, phối hợp với Bộ Giao thông vận tải sửa đổi danh mục.',
+      'Khoản này được sửa đổi, bổ sung theo Nghị định 105/2025/NĐ-CP.',
+      'Khoản này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2025.',
+      '5',
+      '',
+      '',
+    ].join('\n');
+    const p2 = [
+      '18',
+      '',
+      '3. Phối hợp với các bộ, ngành có liên quan trong công tác kiểm tra.',
+      'Điều 25. Bộ Công Thương',
+      '1. Tổ chức thực hiện nhiệm vụ quản lý chuyên ngành.',
+      '2. Phối hợp kiểm tra điều kiện an toàn vận chuyển.',
+      '3. Báo cáo kết quả thực hiện định kỳ hàng năm.',
+      '4. Công bố danh mục hàng hóa thuộc phạm vi quản lý.',
+      '',
+    ].join('\n');
+    const rawPdfText = `${p1}\f${p2}`;
+
+    writeMinimalRegistry(tmp, [
+      {
+        slug: '79-2026-vbhn-nd-bxd',
+        data: {
+          so_hieu: '79/2026/VBHN-NĐ-BXD',
+          loai: 'VAN_BAN_HOP_NHAT',
+          ten: 'Thử nghiệm VBHN số chú thích cuối trang',
+          ngay_ban_hanh: '2026-09-15',
+          hieu_luc_tu: '2026-09-15',
+          tinh_trang: 'CON_HIEU_LUC',
+          nhanh: ['kiem-tra-chuyen-nganh/bxd'],
+          nguon: [{ url: 'https://vbpl.vn/test', truy_cap: '2026-12-10' }],
+          toan_van: fakePdfRel,
+          xac_minh: {
+            muc: 'NGUON_A',
+            pham_vi: 'test',
+            hieu_luc_da_doi_chieu: true,
+            ngay: '2026-12-10',
+            boi: 'test',
+            dieu_khoan: [
+              {
+                dieu: 24,
+                noi_dung: 'Điều 24. Bộ Nông nghiệp và Phát triển nông thôn 1. Quản lý danh mục hàng hóa nguy hiểm là hóa chất bảo vệ thực vật.',
+                trang_pdf: 1,
+                sha256_pdf: shaPdf,
+              },
+            ],
+          },
+        },
+      },
+    ]);
+
+    const resTrich = chayTrichDieuKhoanDayDu({
+      root: tmp,
+      write: true,
+      slugs: ['79-2026-vbhn-nd-bxd'],
+      coPdftotext: true,
+      docPdf: () => rawPdfText,
+    });
+    assert.equal(resTrich.da_trich, 1);
+
+    const kq = kiemTraDieuKhoan(napSo(tmp), {
+      root: tmp,
+      coPdftotext: true,
+      docPdf: () => rawPdfText,
+    });
+    assert.deepEqual(kq.loi, []);
+  });
+
+  console.log(`\n${passed}/9 test điều khoản đầy đủ đạt.`);
 } finally {
   for (const d of tmpDirs) {
     rmSync(d, { recursive: true, force: true });

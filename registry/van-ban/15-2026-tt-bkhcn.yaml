@@ -1,0 +1,77 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 15/2026/TT-BKHCN
+loai: THONG_TU
+ten: Quy định chi tiết xây dựng, thẩm định và ban hành quy chuẩn kỹ thuật
+co_quan: BKHCN
+ngay_ban_hanh: '2026-04-09'
+hieu_luc_tu: '2026-05-24'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/khung-chat-luong
+  - kiem-tra-chuyen-nganh/bkhcn
+quan_he:
+  huong_dan:
+    - so_hieu: 68/2006/QH11
+      pham_vi: Luật Tiêu chuẩn và quy chuẩn kỹ thuật
+      tu_ngay: '2007-01-01'
+    - so_hieu: 35/2018/QH14
+      pham_vi: Luật sửa đổi, bổ sung một số điều của 37 Luật có liên quan đến quy hoạch
+      tu_ngay: '2019-01-01'
+    - so_hieu: 70/2025/QH15
+      pham_vi: Luật sửa đổi, bổ sung Luật Tiêu chuẩn và quy chuẩn kỹ thuật
+      tu_ngay: '2026-01-01'
+    - so_hieu: 22/2026/NĐ-CP
+      pham_vi: Nghị định quy định chi tiết Luật Tiêu chuẩn và quy chuẩn kỹ thuật
+      tu_ngay: '2026-01-16'
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/15-bkhcn.pdf
+    truy_cap: '2026-12-09'
+toan_van: raw/download/datafiles.chinhphu.vn/15-2026-tt-bkhcn.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (15-bkhcn.pdf, 41 trang, SHA-256 e56f47fb545e2e5448028664ee95252b77a311962a9b06cc753cbd32d03df32f): ban hành ngày 09-04-2026; Điều 13 quy định có hiệu lực thi hành sau 45 ngày kể từ ngày ký (24-05-2026), bãi bỏ TT 26/2019/TT-BKHCN và TT 10/2023/TT-BKHCN (chưa có trong sổ). Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-10'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh Thông tư này quy định chi tiết xây dựng, thẩm định và ban hành quy chuẩn kỹ thuật, bao gồm các hoạt động: 1. Lập và phê duyệt kế hoạch xây dựng quy chuẩn kỹ thuật; 2. Xây dựng, thẩm định và ban hành quy chuẩn kỹ thuật; 3. Trình bày và thể hiện nội dung quy chuẩn kỹ thuật; 4. Tổ chức kiểm tra, giám sát việc triển khai xây dựng, ban hành, áp dụng quy chuẩn kỹ thuật.'
+      trang_pdf: 1
+      sha256_pdf: e56f47fb545e2e5448028664ee95252b77a311962a9b06cc753cbd32d03df32f
+    - dieu: 2
+      noi_dung: Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân tỉnh, thành phố và các cơ quan, tổ chức, cá nhân có liên quan đến hoạt động xây dựng, thẩm định và ban hành quy chuẩn kỹ thuật.
+      trang_pdf: 1
+      sha256_pdf: e56f47fb545e2e5448028664ee95252b77a311962a9b06cc753cbd32d03df32f
+    - dieu: 3
+      noi_dung: 'Điều 3. Trình tự, thủ tục lập và phê duyệt kế hoạch xây dựng quy chuẩn kỹ thuật quốc gia 1. Kế hoạch xây dựng quy chuẩn kỹ thuật quốc gia (sau đây gọi tắt là QCVN) hằng năm: Nội dung của kế hoạch xây dựng QCVN hằng năm bao gồm: căn cứ pháp lý, tên QCVN cần xây dựng sắp xếp theo chuyên ngành, lĩnh vực quy chuẩn kỹ thuật; phạm vi điều chỉnh của quy chuẩn kỹ thuật, loại quy chuẩn kỹ thuật, tên cơ quan biên soạn dự thảo; thời gian thực hiện;'
+      trang_pdf: 2
+      sha256_pdf: e56f47fb545e2e5448028664ee95252b77a311962a9b06cc753cbd32d03df32f
+    - dieu: 5
+      noi_dung: Điều 5. Trình tự, thủ tục lập và phê duyệt kế hoạch năm năm xây dựng quy chuẩn kỹ thuật 1. Lập dự thảo kế hoạch năm năm xây dựng quy chuẩn kỹ thuật a) Việc lập và phê duyệt kế hoạch năm năm xây dựng quy chuẩn kỹ thuật của bộ, cơ quan ngang bộ và Ủy ban nhân dân tỉnh, thành phố được thực hiện vào năm trước năm bắt đầu kế hoạch năm năm.
+      trang_pdf: 5
+      sha256_pdf: e56f47fb545e2e5448028664ee95252b77a311962a9b06cc753cbd32d03df32f
+    - dieu: 6
+      noi_dung: 'Điều 6. Trình tự, thủ tục xây dựng, thẩm định và ban hành QCVN 1. Bước 1: thành lập tổ soạn thảo a) Tùy theo điều kiện cụ thể, các bộ, cơ quan ngang bộ thành lập tổ soạn thảo QCVN khi cần thiết hoặc chỉ định cơ quan chuyên môn quản lý chuyên ngành, tổ chức khoa học và công nghệ trực thuộc (sau đây viết tắt là tổ soạn thảo) để xây dựng QCVN.'
+      trang_pdf: 6
+      sha256_pdf: e56f47fb545e2e5448028664ee95252b77a311962a9b06cc753cbd32d03df32f
+    - dieu: 7
+      noi_dung: 'Điều 7. Trình tự, thủ tục xây dựng, thẩm định và ban hành QCĐP 1. Bước 1: thành lập tổ soạn thảo Căn cứ kế hoạch đã được phê duyệt, Ủy ban nhân dân tỉnh, thành phố thành lập tổ soạn thảo QCĐP hoặc chỉ định cơ quan chủ trì, phối hợp với các cơ quan tham mưu, giúp việc Ủy ban nhân dân tỉnh, thành phố để xây dựng dự thảo QCĐP (sau đây viết tắt là tổ soạn thảo).'
+      trang_pdf: 9
+      sha256_pdf: e56f47fb545e2e5448028664ee95252b77a311962a9b06cc753cbd32d03df32f
+    - dieu: 9
+      noi_dung: Điều 9. Bố cục quy chuẩn kỹ thuật 1. Quy định chung a) Phạm vi điều chỉnh. b) Đối tượng áp dụng. c) Giải thích từ ngữ (nếu có). d) Tài liệu viện dẫn (nếu có). 2. Quy định về kỹ thuật a) Nội dung quy định kỹ thuật trong quy chuẩn có thể viện dẫn một phần hoặc toàn bộ các QCVN, tiêu chuẩn quốc gia, tiêu chuẩn quốc tế, tiêu chuẩn khu vực, tiêu chuẩn nước ngoài hoặc đưa ra yêu cầu kỹ thuật cụ thể về mức giới hạn của đặc tính
+      trang_pdf: 12
+      sha256_pdf: e56f47fb545e2e5448028664ee95252b77a311962a9b06cc753cbd32d03df32f
+    - dieu: 10
+      noi_dung: Điều 10. Trình bày quy chuẩn kỹ thuật 1. Kỹ thuật trình bày quy chuẩn kỹ thuật bảo đảm tính hệ thống, hiệu lực pháp lý, không trái với quy định pháp luật và cam kết quốc tế có liên quan. Ngôn ngữ của quy chuẩn kỹ thuật bảo đảm thống nhất, chính xác, phổ thông; cách diễn đạt bảo đảm đơn giản, dễ hiểu. Sử dụng thuật ngữ chuyên môn cần xác định rõ nội dung, được giải thích rõ nghĩa trong quy chuẩn kỹ thuật.
+      trang_pdf: 14
+      sha256_pdf: e56f47fb545e2e5448028664ee95252b77a311962a9b06cc753cbd32d03df32f
+    - dieu: 11
+      noi_dung: Điều 11. Hình thức, nội dung kiểm tra, giám sát 1. Bộ Khoa học và Công nghệ thực hiện việc kiểm tra, giám sát việc tổ chức thi hành các quy định của pháp luật về xây dựng, ban hành và áp dụng quy chuẩn kỹ thuật tại các bộ, cơ quan ngang bộ và Ủy ban nhân dân tỉnh, thành phố.
+      trang_pdf: 16
+      sha256_pdf: e56f47fb545e2e5448028664ee95252b77a311962a9b06cc753cbd32d03df32f
+    - dieu: 13
+      noi_dung: 'Điều 13. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành sau 45 ngày kể từ ngày ký. 2. Các Thông tư sau hết hiệu lực kể từ ngày Thông tư này có hiệu lực thi hành: a) Thông tư số 26/2019/TT-BKHCN ngày 26 tháng 12 năm 2019 của Bộ trưởng Bộ Khoa học và Công nghệ quy định chi tiết việc xây dựng, thẩm định và ban hành quy chuẩn kỹ thuật (sau đây viết tắt là Thông tư số 26/2019/TT-BKHCN);'
+      trang_pdf: 18
+      sha256_pdf: e56f47fb545e2e5448028664ee95252b77a311962a9b06cc753cbd32d03df32f
+ghi_chu: Đóng issue

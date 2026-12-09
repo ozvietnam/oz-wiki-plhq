@@ -1,0 +1,31 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 108/2026/VBHN-TT-BCT
+so_hieu_khac:
+  - 108/VBHN-BCT
+loai: VAN_BAN_HOP_NHAT
+ten: Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - thuốc nổ Amonit AD1
+co_quan: BCT
+ngay_ban_hanh: '2026-09-14'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bct
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/108-vbhn-bct.signed.pdf
+    truy_cap: '2026-12-10'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/108-2026-vbhn-tt-bct.pdf
+  - raw/ocr/108-2026-vbhn-tt-bct.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (108-vbhn-bct.signed.pdf, 26 trang, SHA-256 8fcd99030ba2e635fe8a771e522a4264647a08a973624ee2106ffb84703bf0de) qua raw/ocr/108-2026-vbhn-tt-bct.ocr.txt: xác thực ngày 14-09-2026; hợp nhất TT 30/2024/TT-BCT với TT 45/2026/TT-BCT và QĐ 2312/QĐ-BCT (các văn bản này chưa có trong sổ). Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-10'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Ban hành Quy chuẩn kỹ thuật quốc gia Ban hành kèm theo Thông tư này Quy chuân kỹ thuật quốc gia về an toàn sản phẩm vật liệu nỗ công nghiệp - thuốc nô Amonit ADI. Ký hiệu: QCVN 12-23:2024/BCT. Điêu 2. Hiệu lực thi hành? Thông tư này có hiệu lực từ ngày 01 tháng 7 năm 2025 và thay thế Thông tư số 19/2015/TT-BCT ngày 22 tháng 6 năm 2015 của Bộ trưởng Bộ Công Thương ban hành quy chuẩn kỹ thuật quốc gia về thuốc nỗ Amonit ADI.'
+      trang_pdf: 3
+    - dieu: 3
+      noi_dung: 'Điều 3. Tổ chức thực hiện ! Thông tư số 45/2026/TT-BCT có căn cứ ban hành và được đính chính tại khoản 20 Điều 1 Quyết định số 2312/QĐ-BCT ngày 14 tháng 9 năm 2026 của Bộ Công Thương. có hiệu lực ké từ ngày 14 tháng 9 năm 2026 như sau: “Can cứ Luật Tiêu chuẩn và Quy chuẩn kỹ thuật số 68/2006 QHI1 được sửa đổi. bổ sung bởi Luật số 35/2018/QH14 và Luật số 70/2025/QH15;'
+      trang_pdf: 3
+ghi_chu: Đóng issue

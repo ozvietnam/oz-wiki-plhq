@@ -1,0 +1,68 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 20/2026/TT-BTC
+loai: THONG_TU
+ten: Quy định chi tiết một số điều của Luật Thuế thu nhập doanh nghiệp và Nghị định số 320/2025/NĐ-CP ngày 15 tháng 12 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp
+co_quan: BTC
+ngay_ban_hanh: '2026-03-12'
+hieu_luc_tu: '2026-03-12'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - thue/luat-thue
+quan_he:
+  huong_dan:
+    - so_hieu: 320/2025/NĐ-CP
+      pham_vi: Nghị định quy định chi tiết Luật Thuế thu nhập doanh nghiệp
+      tu_ngay: '2025-12-15'
+  thay_the:
+    - so_hieu: 78/2014/TT-BTC
+      tu_ngay: '2026-03-12'
+      can_cu: Điều 10 khoản 6 điểm a TT 20/2026/TT-BTC
+  bai_bo:
+    - so_hieu: 103/2014/TT-BTC
+      pham_vi: Điều 1, Điều 2, Điều 7, Điều 10, Điều 13 (trừ điểm b.11 khoản 1 Điều 13) và Điều 16 về chính sách thuế TNDN
+      tu_ngay: '2026-03-12'
+      can_cu: Điều 10 khoản 7 điểm a TT 20/2026/TT-BTC
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/20-btc.pdf
+    truy_cap: '2026-12-09'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/20-2026-tt-btc.pdf
+  - raw/ocr/20-2026-tt-btc.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (20-btc.pdf, 22 trang, SHA-256 babcb501e6850d8068b8d608f94d8bccbb47ef4da99f5177616e659bf7912ec1) qua raw/ocr/20-2026-tt-btc.ocr.txt: ban hành và hiệu lực từ ngày 12-03-2026 (áp dụng từ kỳ tính thuế năm 2025, Điều 10 khoản 1); thay thế TT 78/2014/TT-BTC và TT 96/2015/TT-BTC (chưa có trong sổ); bãi bỏ các điều về TNDN tại TT 103/2014/TT-BTC, Điều 6 TT 119/2014/TT-BTC và TT 151/2014/TT-BTC; Luật 67/2025/QH15 chưa có trong sổ. Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-10'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh Thông tư này quy định về: wd. Hồ sơ của khoản chi được tính vào chi phí được trừ quy định tại điểm b và điểm c khoản | Điêu 9 của Luật Thuê thu nhập doanh nghiệp. 2. Hồ sơ hưởng ưu đãi thuế đối với các trường hợp quy định tại các điều 4, 13, 14 và 15 của Luật Thuê thu nhập doanh nghiệp.'
+      trang_pdf: 1
+    - dieu: 2
+      noi_dung: Điều 2. Đối tượng áp dụng _ Thông tư này áp dung đối với các tổ chức, cá nhân có liên quan đến phạm vi điêu chỉnh quy định tại Điêu 1 của Thông tư này.
+      trang_pdf: 2
+    - dieu: 3
+      noi_dung: 'Điều 3. Hồ sơ của khoản chỉ được tính vào chỉ phí được trừ quy định tại điểm b và điểm c khoản 1 Điều 9 của Luật Thuế thu nhập doanh nghiệp Các khoản chỉ được tính vào chỉ phí được trừ quy định tại điểm b và điểm c khoản 1 Điều 9 của Luật Thuế thu nhập doanh nghiệp phải có đủ hóa đơn, chứng từ theo quy định và các thành phần hồ sơ. Thanh phan hồ sơ cụ thê như sau:'
+      trang_pdf: 2
+    - dieu: 4
+      noi_dung: Điều 4. Hồ sơ hưởng ưu đãi thuế quy định tại các điều 4, 13, 14 và 15 của Luật Thuế thu nhập doanh nghiệp 1. Thủ tục, hồ sơ được hưởng miễn thuế, giảm thuế, thuế suất ưu đãi, thời gian miễn thuế, giảm thuế thực hiện theo quy định của pháp luật về quản lý thuế.
+      trang_pdf: 8
+    - dieu: 5
+      noi_dung: 'Điều 5. Thời điểm xác định doanh thu tính thuế thu nhập doanh nghiệp trong một số trường hợp quy định tại điểm c khoản 2 Điều 8 và khoản 3 Điều 12 của Nghị định số 320/2025/NĐ-CP 1. Thời điểm xác định doanh thu tính thuế thu nhập doanh nghiệp trong một sô trường hợp đôi với doanh nghiệp được thành lập theo quy định của pháp luật Việt Nam như sau:'
+      trang_pdf: 9
+    - dieu: 6
+      noi_dung: Điều 6. Hồ sơ kê khai và nộp thuế của doanh nghiệp Việt Nam đầu tư ra nước ngoài đối với khoản thu nhập từ dự án đầu tư tại nước ngoài quy định tại khoản 2 Điều 12 của Nghị định số 320/2025/NĐ-CP Hồ sơ kê khai và nộp thuế của doanh nghiệp Việt Nam đầu tư ra nước ngoài đối với khoản thu nhập từ dự án đâu tư tại nước ngoài thực hiện theo quy định tại Thông tư số 80/2021/TT-BTC ngày 29 tháng 9 năm 2021 của Bộ trưởng
+      trang_pdf: 9
+    - dieu: 7
+      noi_dung: 'Điều 7. Thuế thu nhập doanh nghiệp đối với doanh nghiệp nước ngoài kinh doanh tại Việt Nam quy định tại Điều 2, khoản 4 Điều 3 và khoản 3 Điều 12 của Nghị định số 320/2025/NĐ-CP 1. Quy định tại Điều nay áp dụng đối với doanh nghiệp nước ngoài quy định tại các điểm b2, b3 và b4 khoản 1 Điều 2 của Nghị định số 320/2025/ND- CP (trừ các trường hợp quy định tại khoản 2 Điều này) thuộc các trường hợp sau đây:'
+      trang_pdf: 10
+    - dieu: 8
+      noi_dung: Điều 8. Đăng ký số vốn đầu tư để thực hiện dự án đầu tư mở rộng của doanh nghiệp quy định tại Điều 20 của Nghị định số 320/2025/NĐ-CP 1. Khi triển khai thực hiện dự án đầu tư mở rộng, doanh nghiệp có văn bản gửi cơ quan thuế quản lý trực tiếp cùng thời điểm nộp Tờ khai quyết toán thuế thu nhập doanh nghiệp chậm nhất vào năm thực hiện dự án đầu tư mở rộng đề thông báo về số vốn đăng ký đầu tư của dự án đầu tư mở rộng.
+      trang_pdf: 16
+    - dieu: 9
+      noi_dung: Điều 9. Nghĩa vụ thuế trong trường hợp tài sản cố định đã được hình thành từ nguồn Quỹ phát triển khoa học và công nghệ của doanh nghiệp để phục vụ cho hoạt động nghiên cứu khoa học và công nghệ chưa hết hao mòn mà được doanh nghiệp chuyên giao cho hoạt động sản xuất, kinh doanh của doanh nghiệp và mẫu Báo cáo trích lập, sử dụng Quỹ phát triển khoa học và công nghệ của doanh nghiệp quy định tại khoản 4 Điều 22 của Nghị định số 320/2025/NĐ-CP
+      trang_pdf: 16
+    - dieu: 10
+      noi_dung: Điều 10. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành từ ngày 12 tháng 3 năm 2026 và áp dụng ké từ ky tính thuế năm 2025.
+      trang_pdf: 17
+ghi_chu: Đóng issue

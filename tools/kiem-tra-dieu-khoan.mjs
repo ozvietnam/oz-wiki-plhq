@@ -52,7 +52,7 @@ function tachTrang(rawText) {
   return pages;
 }
 
-function boHeaderCongBaoDauTrang(pageText) {
+function boHeaderCongBaoDauTrang(pageText, { stripBottom = true, minTotalLines = false } = {}) {
   const cleaned = String(pageText ?? '')
     .replace(RE_CONG_BAO_HEADER, '')
     .replace(RE_CHU_KY_SO_KIEM_TRA, '');
@@ -66,10 +66,10 @@ function boHeaderCongBaoDauTrang(pageText) {
     }
   }
   const nonEmptyCount = lines.reduce((n, l) => n + (l.trim() !== '' ? 1 : 0), 0);
-  if (nonEmptyCount < 8) return cleaned;
+  if ((minTotalLines ? lines.length : nonEmptyCount) < 8) return cleaned;
   return lines
     .filter((line, i) => {
-      if (i !== firstNonEmpty && i !== lastNonEmpty) return true;
+      if (i !== firstNonEmpty && (!stripBottom || i !== lastNonEmpty)) return true;
       return !/^\d{1,4}$/.test(line.trim());
     })
     .join('\n');
@@ -213,6 +213,26 @@ function layLegacyNormPagesRaw(docRes, raw) {
   return docRes._legacyNormPagesRaw;
 }
 
+// Trên VBHN, cuối trang thường có số mũ chú thích đứng riêng ngay trên dòng trống cuối trang;
+// trich-dieu-khoan giữ số chú thích đó trong khi chỉ cắt số trang ở dòng đầu trang.
+function layTopOnlyNormPages(docRes) {
+  if (!docRes._topOnlyNormPages) {
+    docRes._topOnlyNormPages = docRes.pages.map((p) =>
+      chuanHoaKhopNguyenVan(boHeaderCongBaoDauTrang(p, { stripBottom: false, minTotalLines: true })),
+    );
+  }
+  return docRes._topOnlyNormPages;
+}
+
+function layTopOnlyNormPagesRaw(docRes, raw) {
+  if (!docRes._topOnlyNormPagesRaw) {
+    docRes._topOnlyNormPagesRaw = raw.pages.map((p) =>
+      chuanHoaKhopNguyenVan(boHeaderCongBaoDauTrang(p, { stripBottom: false, minTotalLines: true })),
+    );
+  }
+  return docRes._topOnlyNormPagesRaw;
+}
+
 function kiemTraKhopTrenTaiLieu(docRes, it, normNoiDung) {
   const { pages, out } = docRes;
   const compactNeedle = compactAlnumNfc(it?.noi_dung || normNoiDung);
@@ -235,8 +255,12 @@ function kiemTraKhopTrenTaiLieu(docRes, it, normNoiDung) {
     const start = Math.max(0, p - 2);
     const end = Math.min(pages.length, pEnd + 1);
     if (khopTrongCuaSo(docRes._normPages, docRes._cleanNormPages, start, end, normNoiDung, compactNeedle)) return { ok: true };
+    if (khopTrongCuaSo(docRes._normPages, layTopOnlyNormPages(docRes), start, end, normNoiDung, compactNeedle)) return { ok: true };
     const raw = layNormPagesRaw(docRes);
     if (raw && khopTrongCuaSo(raw.norm, raw.clean, start, end, normNoiDung, compactNeedle)) return { ok: true, cheDo: 'raw' };
+    if (raw && khopTrongCuaSo(raw.norm, layTopOnlyNormPagesRaw(docRes, raw), start, end, normNoiDung, compactNeedle)) {
+      return { ok: true, cheDo: 'raw' };
+    }
     if (pages.length > 1 && khopTrongLat(layLegacyNormPages(docRes), start, end, normNoiDung)) return { ok: true };
     if (raw && raw.pages.length > 1 && khopTrongLat(layLegacyNormPagesRaw(docRes, raw), start, end, normNoiDung)) {
       return { ok: true, cheDo: 'raw' };
