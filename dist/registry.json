@@ -3,7 +3,7 @@
   "luoc_do_phien_ban": "1.7.0",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
-  "tong": 3459,
+  "tong": 3476,
   "van_ban": [
     {
       "id": "vb:01-2009-tt-bkhcn",
@@ -4373,6 +4373,11 @@
             "so_hieu": "05/2007/QH12"
           },
           {
+            "tu": "36/2019/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "05/2007/QH12"
+          },
+          {
             "tu": "37/2026/NĐ-CP",
             "quan_he": "huong_dan",
             "so_hieu": "05/2007/QH12"
@@ -4487,6 +4492,109 @@
       "van": "77ae8163a355095d42ba0a0fba45308f08eb3e3a1b240eab782df7000b480727",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:05-2012-qd-ttg",
+      "so_hieu": "05/2012/QĐ-TTg",
+      "loai": "QUYET_DINH",
+      "ten": "Về việc thí điểm hoàn thuế giá trị gia tăng đối với hàng hóa của người nước ngoài mua tại Việt Nam mang theo khi xuất cảnh qua cửa khẩu sân bay quốc tế Nội Bài và sân bay quốc tế Tân Sơn Nhất",
+      "co_quan": "TTG",
+      "ngay_ban_hanh": "2012-01-19",
+      "hieu_luc_tu": "2012-07-01",
+      "het_hieu_luc_tu": "2014-07-01",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "thue/mien-giam-hoan",
+        "hai-quan/thu-tuc"
+      ],
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=154331",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://phapluat.gov.vn/legal-documents/27267",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/vanban.chinhphu.vn/05-2012-qd-ttg.txt",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn nguồn bậc A từ Cổng TTĐT Chính phủ (vanban.chinhphu.vn docid=154331, HTML SHA-256 6b186291060a49d4f664ab148c8b4bbc115760b1dce3558e448a23c77140c421, bản chữ sạch SHA-256 5070194a474ddc84795320cb6723c986a9d3a10759e761a9571d3fa03a45a792, Thủ tướng Nguyễn Tấn Dũng ký) và phapluat.gov.vn (27267): ban hành 19-01-2012, hiệu lực từ 01-07-2012 (Điều 11). Điều 8 quy định thời gian thí điểm từ 01-07-2012 đến hết ngày 30-06-2014; hết hiệu lực toàn bộ từ 01-07-2014 (thay thế bởi chế độ hoàn thuế thường xuyên tại Thông tư 72/2014/TT-BTC và nay là NĐ 181/2025/NĐ-CP, TT 84/2026/TT-BTC).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Quyết định này quy định về đối tượng, địa điểm, thủ tục, thời gian thực hiện thí điểm hoàn thuế giá trị gia tăng đối với hàng hóa của người nước ngoài mua tại Việt Nam mang theo khi xuất cảnh qua cửa khẩu sân bay quốc tế Nội Bài và sân bay quốc tế Tân Sơn Nhất.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng Đối tượng áp dụng Quyết định này là: Người nước ngoài mua hàng hóa tại Việt Nam mang theo khi xuất cảnh qua cửa khẩu sân bay quốc tế Nội Bài và sân bay quốc tế Tân Sơn Nhất (sau đây gọi chung là người nước ngoài); cơ quan hải quan, cơ quan thuế; công chức hải quan, công chức thuế; cơ sở kinh doanh, ngân hàng thương mại được chọn làm thí điểm;",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Người nước ngoài, hàng hóa thuộc đối tượng hoàn thuế 1. Người nước ngoài thuộc đối tượng được hoàn thuế giá trị gia tăng theo quy định tại Quyết định này là người: a) Có hộ chiếu mang theo không phải là hộ chiếu do các cơ quan nhà nước có thẩm quyền của Việt Nam cấp; b) Không phải là thành viên của tổ bay trên các chuyến bay xuất cảnh từ Việt Nam ra nước ngoài.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Điều kiện, việc lựa chọn cơ sở kinh doanh, ngân hàng tham gia thực hiện thí điểm 1. Điều kiện, việc lựa chọn cơ sở kinh doanh tham gia thực hiện thí điểm. a) Cơ sở kinh doanh tham gia thực hiện Quyết định này phải đáp ứng đủ các điều kiện sau:",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Địa điểm kiểm tra hàng hóa, kiểm tra hóa đơn kiêm tờ khai hoàn thuế và địa điểm trả tiền hoàn thuế giá trị gia tăng 1. Địa điểm kiểm tra hàng hóa, kiểm tra hóa đơn kiêm tờ khai hoàn thuế được đặt ở khu vực làm thủ tục gửi hành lý và thẻ lên tàu bay của sân bay quốc tế Nội Bài, sân bay quốc tế Tân Sơn Nhất và đảm bảo các điều kiện sau:",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Hóa đơn kiêm tờ khai hoàn thuế; hồ sơ, thủ tục kiểm tra hàng hóa, kiểm tra hóa đơn kiêm tờ khai hoàn thuế; hồ sơ, thủ tục trả tiền hoàn thuế 1. Hóa đơn kiêm tờ khai hoàn thuế do Bộ Tài chính quy định.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Số tiền thuế được hoàn, phí dịch vụ; trả tiền hoàn thuế và thanh, quyết toán tiền hoàn thuế đã trả. 1. Xác định số tiền thuế được hoàn để trả cho người nước ngoài: Số tiền thuế được hoàn để trả cho người nước ngoài = Tổng số tiền thuế giá trị gia tăng phải hoàn trừ (-) phí dịch vụ hoàn thuế, trong đó:",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Thời gian thực hiện thí điểm Thời gian thí điểm hoàn thuế giá trị gia tăng theo quy định tại Quyết định này từ ngày 01 tháng 7 năm 2012 đến hết ngày 30 tháng 6 năm 2014.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 9,
+            "noi_dung": "Điều 9. Xử lý vi phạm 1. Tổ chức, cá nhân có hành vi khai sai làm tăng số thuế được hoàn hoặc có hành vi gian lận, trốn thuế thì tùy theo mức độ, hành vi vi phạm sẽ bị xử lý theo quy định của pháp luật quản lý thuế.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Trách nhiệm tổ chức thực hiện 1. Bộ Tài chính có trách nhiệm: a) Hướng dẫn thực hiện Quyết định này; b) Chủ trì, phối hợp với Bộ Văn hóa, Thể thao và Du lịch, Bộ Công Thương, Ngân hàng Nhà nước Việt Nam và các cơ quan, địa phương liên quan quyết định việc lựa chọn doanh nghiệp, ngân hàng thương mại làm đại lý hoàn thuế quy định tại Điều 4 Quyết định này;",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 11,
+            "noi_dung": "Điều 11. Điều khoản thi hành 1. Quyết định này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2012. 2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này.",
+            "trang_pdf": 1
+          }
+        ]
+      },
+      "ghi_chu": "Quyết định thí điểm hết thời hạn thực hiện sau ngày 30/06/2014 (hết hiệu lực toàn bộ từ 01/07/2014).",
+      "slug": "05-2012-qd-ttg",
+      "van": "29d07821e66422fb7f43bacd46c1faec5e431171cf5029d11ccc4e1236c78f5b",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "58/2012/TT-BTC",
+            "quan_he": "huong_dan",
+            "so_hieu": "05/2012/QĐ-TTg"
+          }
+        ]
+      }
     },
     {
       "id": "vb:05-2014-tt-nhnn",
@@ -11835,6 +11943,93 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:100-2016-nd-cp",
+      "so_hieu": "100/2016/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, Luật thuế tiêu thụ đặc biệt và Luật quản lý thuế",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2016-07-01",
+      "hieu_luc_tu": "2016-07-01",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+      "nhanh": [
+        "thue/luat-thue",
+        "thue/thue-noi-dia-khau-nk"
+      ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "209/2013/NĐ-CP",
+            "pham_vi": "sửa đổi, bổ sung một số điều về thuế GTGT (Điều 1)",
+            "tu_ngay": "2016-07-01",
+            "can_cu": "Điều 1 và khoản 1 Điều 5 Nghị định 100/2016/NĐ-CP"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-100-2016-nd-cp-20531.htm",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=185760",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://phapluat.gov.vn/legal-documents/112489",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/08/100-nd.signed.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/g7.cdnchinhphu.vn/100-2016-nd-cp.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF Công báo số 845+846 ngày 07-08-2016 có lớp chữ (raw/download/g7.cdnchinhphu.vn/100-2016-nd-cp.pdf, 10 trang, SHA-256 317082e016f971c357ba2f768af090e52ac2e40485e2eea5bc22c6279d727384), vanban.chinhphu.vn (docid=185760) và phapluat.gov.vn (112489, trạng thái \"Hết hiệu lực một phần\" cập nhật 08-05-2026): ban hành 01-07-2016, hiệu lực từ 01-07-2016 (riêng khoản 2 Điều 3 từ 01-09-2016). Điều 1 (GTGT) bị bãi bỏ trực tiếp bởi khoản 3 Điều 38 NĐ 181/2025/NĐ-CP từ 01-07-2025; Điều 2 (TTĐB) bị bãi bỏ bởi Điều 9 NĐ 360/2025/NĐ-CP từ 01-01-2026; Điều 3 (QLT) bị bãi bỏ bởi Điều 42 NĐ 126/2020/NĐ-CP từ 05-12-2020; còn Điều 4 sửa khoản 3 Điều 13 NĐ 129/2013/NĐ-CP (đã được thay thế bởi NĐ 125/2020/NĐ-CP).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Sửa đổi, bổ sung Nghị định số 209/2013/NĐ-CP ngày 18 tháng 12 năm 2013 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật thuế giá trị gia tăng đã được sửa đổi bổ sung tại Nghị định số 12/2015/NĐ-CP ngày 12 tháng 02 năm 2015 của Chính phủ như sau: 1. Đoạn đầu Điều 3 và khoản 1 Điều 3 được sửa đổi, bổ sung như sau: “Điều 3. Đối tượng không chịu thuế Đối tượng không chịu thuế giá trị gia tăng thực hiện theo quy định",
+            "trang_pdf": 1,
+            "sha256_pdf": "317082e016f971c357ba2f768af090e52ac2e40485e2eea5bc22c6279d727384"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Sửa đổi, bổ sung Nghị định số 108/2015/NĐ-CP ngày 28 tháng 10 năm 2015 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật thuế tiêu thụ đặc biệt và Luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt như sau: 1. Khoản 1 Điều 4 được sửa đổi như sau: “1. Đối với hàng hóa sản xuất trong nước, hàng hóa nhập khẩu là giá do cơ sở sản xuất, cơ sở nhập khẩu bán ra.",
+            "trang_pdf": 6,
+            "sha256_pdf": "317082e016f971c357ba2f768af090e52ac2e40485e2eea5bc22c6279d727384"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Sửa đổi, bổ sung Nghị định số 83/2013/NĐ-CP ngày 22 tháng 7 năm 2013 của Chính phủ quy định chi tiết thi hành một số điều của Luật quản lý thuế và Luật sửa đổi, bổ sung một số điều của Luật quản lý thuế đã được sửa đổi, bổ sung tại Nghị định số 91/2014/NĐ-CP ngày 01 tháng 10 năm 2014 và Nghị định số 12/2015/NĐ-CP ngày 12 tháng 02 năm 2015 của Chính phủ về quản lý thuế như sau: 1. Sửa đổi khoản 1 Điều 28a như sau: “1.",
+            "trang_pdf": 8,
+            "sha256_pdf": "317082e016f971c357ba2f768af090e52ac2e40485e2eea5bc22c6279d727384"
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Sửa đổi khoản 3 Điều 13 Nghị định số 129/2013/NĐ-CP ngày 16 tháng 10 năm 2013 của Chính phủ về xử phạt vi phạm hành chính về thuế và cưỡng chế thi hành quyết định hành chính thuế như sau: “3.",
+            "trang_pdf": 9,
+            "sha256_pdf": "317082e016f971c357ba2f768af090e52ac2e40485e2eea5bc22c6279d727384"
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Hiệu lực và trách nhiệm thi hành 1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2016, trừ quy định tại khoản 2 Điều này.",
+            "trang_pdf": 9,
+            "sha256_pdf": "317082e016f971c357ba2f768af090e52ac2e40485e2eea5bc22c6279d727384"
+          }
+        ]
+      },
+      "ghi_chu": "Hết hiệu lực một phần theo Cổng Pháp luật Quốc gia (phapluat.gov.vn/legal-documents/112489): Điều 1 (GTGT) bị bãi bỏ từ 01/07/2025 (NĐ 181/2025/NĐ-CP); Điều 2 (TTĐB) bị bãi bỏ từ 01/01/2026 (NĐ 360/2025/NĐ-CP); Điều 3 (QLT) bị bãi bỏ từ 05/12/2020 (NĐ 126/2020/NĐ-CP).",
+      "slug": "100-2016-nd-cp",
+      "van": "f560dd24789f07efe25a011e43c2a3051846ddea64cfae2d5428e03324308c0b",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:100-2020-nd-cp",
       "so_hieu": "100/2020/NĐ-CP",
       "loai": "NGHI_DINH",
@@ -18819,6 +19014,110 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:111-2013-tt-btc",
+      "so_hieu": "111/2013/TT-BTC",
+      "loai": "THONG_TU",
+      "ten": "Hướng dẫn thực hiện Luật Thuế thu nhập cá nhân, Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập cá nhân và Nghị định số 65/2013/NĐ-CP của Chính phủ quy định chi tiết một số điều của Luật Thuế thu nhập cá nhân và Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập cá nhân",
+      "co_quan": "BTC",
+      "ngay_ban_hanh": "2013-08-15",
+      "hieu_luc_tu": "2013-10-01",
+      "het_hieu_luc_tu": "2026-07-01",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "thue/luat-thue",
+        "thue/thue-noi-dia-khau-nk"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-111-2013-tt-btc-7822.htm",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=169566",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2013/09/tt-111.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/g7.cdnchinhphu.vn/111-2013-tt-btc.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF Công báo số 563+564 ngày 12-09-2013 có lớp chữ (raw/download/g7.cdnchinhphu.vn/111-2013-tt-btc.pdf, 83 trang, SHA-256 97aa84d0748bb97147126eb59763c3f26ad9a4daf152d96bb7d93fb024534a68) và vanban.chinhphu.vn (docid=169566): ban hành 15-08-2013, hiệu lực từ 01-10-2013 (hướng dẫn NĐ 65/2013/NĐ-CP chưa mở mục riêng trong sổ). Được sửa đổi bởi TT 119/2014/TT-BTC, TT 151/2014/TT-BTC, TT 92/2015/TT-BTC, TT 25/2018/TT-BTC; đã hết hiệu lực từ 01-07-2026 khi Thông tư 87/2026/TT-BTC ngày 30-06-2026 thay thế.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Người nộp thuế Người nộp thuế là cá nhân cư trú và cá nhân không cư trú theo quy định tại Điều 2 Luật Thuế thu nhập cá nhân, Điều 2 Nghị định số 65/2013/NĐ-CP ngày 27/6/2013 của Chính phủ quy định chi tiết một số điều của Luật Thuế thu nhập cá nhân và Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập cá nhân (sau đây gọi tắt là Nghị định số 65/2013/NĐ-CP), có thu nhập chịu thuế theo quy định tại Điều 3 Luật Thuế thu nhập cá nhân",
+            "trang_pdf": 2,
+            "sha256_pdf": "97aa84d0748bb97147126eb59763c3f26ad9a4daf152d96bb7d93fb024534a68"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Các khoản thu nhập chịu thuế Theo quy định tại Điều 3 Luật Thuế thu nhập cá nhân và Điều 3 Nghị định số 65/2013/NĐ-CP, các khoản thu nhập chịu thuế thu nhập cá nhân bao gồm: 1. Thu nhập từ kinh doanh Thu nhập từ kinh doanh là thu nhập có được từ hoạt động sản xuất, kinh doanh trong các lĩnh vực sau: a) Thu nhập từ sản xuất, kinh doanh hàng hóa, dịch vụ thuộc tất cả các lĩnh vực, ngành nghề kinh doanh theo quy định của pháp luật như: sản",
+            "trang_pdf": 4,
+            "sha256_pdf": "97aa84d0748bb97147126eb59763c3f26ad9a4daf152d96bb7d93fb024534a68"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Các khoản thu nhập được miễn thuế 1. Căn cứ quy định tại Điều 4 của Luật Thuế thu nhập cá nhân, Điều 4 của Nghị định số 65/2013/NĐ-CP, các khoản thu nhập được miễn thuế bao gồm: a) Thu nhập từ chuyển nhượng bất động sản (bao gồm cả nhà ở hình thành trong tương lai, công trình xây dựng hình thành trong tương lai theo quy định pháp luật về kinh doanh bất động sản) giữa: vợ với chồng; cha đẻ, mẹ đẻ với con đẻ; cha nuôi, mẹ nuôi với con nuôi;",
+            "trang_pdf": 14,
+            "sha256_pdf": "97aa84d0748bb97147126eb59763c3f26ad9a4daf152d96bb7d93fb024534a68"
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Xác định thu nhập chịu thuế từ kinh doanh, từ tiền lương, tiền công 1. Xác định thu nhập chịu thuế từ kinh doanh Thu nhập chịu thuế từ kinh doanh được xác định bằng doanh thu trừ các khoản chi phí hợp lý liên quan trực tiếp đến việc tạo ra thu nhập chịu thuế trong kỳ tính thuế.",
+            "trang_pdf": 27,
+            "sha256_pdf": "97aa84d0748bb97147126eb59763c3f26ad9a4daf152d96bb7d93fb024534a68"
+          },
+          {
+            "dieu": 11,
+            "noi_dung": "Điều 11. Căn cứ tính thuế đối với thu nhập từ chuyển nhượng vốn 1. Đối với thu nhập từ chuyển nhượng phần vốn góp Căn cứ tính thuế đối với thu nhập từ chuyển nhượng phần vốn góp là thu nhập tính thuế và thuế suất.",
+            "trang_pdf": 44,
+            "sha256_pdf": "97aa84d0748bb97147126eb59763c3f26ad9a4daf152d96bb7d93fb024534a68"
+          },
+          {
+            "dieu": 15,
+            "noi_dung": "Điều 15. Căn cứ tính thuế đối với thu nhập từ trúng thưởng Căn cứ tính thuế đối với thu nhập từ trúng thưởng là thu nhập tính thuế và thuế suất. 1. Thu nhập tính thuế Thu nhập tính thuế từ trúng thưởng là phần giá trị giải thưởng vượt trên 10 triệu đồng mà người nộp thuế nhận được theo từng lần trúng thưởng không phụ thuộc vào số lần nhận tiền thưởng.",
+            "trang_pdf": 55,
+            "sha256_pdf": "97aa84d0748bb97147126eb59763c3f26ad9a4daf152d96bb7d93fb024534a68"
+          },
+          {
+            "dieu": 18,
+            "noi_dung": "Điều 18. Đối với thu nhập từ tiền lương, tiền công 1. Thuế thu nhập cá nhân đối với thu nhập từ tiền lương, tiền công của cá nhân không cư trú được xác định bằng thu nhập chịu thuế từ tiền lương, tiền công nhân (×) với thuế suất 20%.",
+            "trang_pdf": 60,
+            "sha256_pdf": "97aa84d0748bb97147126eb59763c3f26ad9a4daf152d96bb7d93fb024534a68"
+          },
+          {
+            "dieu": 22,
+            "noi_dung": "Điều 22. Đối với thu nhập từ bản quyền, nhượng quyền thương mại 1. Thuế đối với thu nhập từ bản quyền a) Thuế đối với thu nhập từ bản quyền của cá nhân không cư trú được xác định bằng phần thu nhập vượt trên 10 triệu đồng theo từng hợp đồng chuyển giao,",
+            "trang_pdf": 62,
+            "sha256_pdf": "97aa84d0748bb97147126eb59763c3f26ad9a4daf152d96bb7d93fb024534a68"
+          },
+          {
+            "dieu": 25,
+            "noi_dung": "Điều 25. Khấu trừ thuế và chứng từ khấu trừ thuế 1. Khấu trừ thuế Khấu trừ thuế là việc tổ chức, cá nhân trả thu nhập thực hiện tính trừ số thuế phải nộp vào thu nhập của người nộp thuế trước khi trả thu nhập, cụ thể như sau:",
+            "trang_pdf": 65,
+            "sha256_pdf": "97aa84d0748bb97147126eb59763c3f26ad9a4daf152d96bb7d93fb024534a68"
+          },
+          {
+            "dieu": 30,
+            "noi_dung": "Điều 30. Trách nhiệm thi hành 1. Các nội dung khác liên quan đến quản lý thuế không hướng dẫn tại Thông tư này được thực hiện theo quy định tại Luật Quản lý thuế và các văn bản hướng dẫn thực hiện Luật Quản lý thuế. 2. Việc giải quyết những tồn tại, vướng mắc về thuế thu nhập cá nhân phát sinh trước ngày 01 tháng 7 năm 2013 tiếp tục thực hiện theo quy định tại các văn bản hướng dẫn có hiệu lực cùng thời điểm.",
+            "trang_pdf": 79,
+            "sha256_pdf": "97aa84d0748bb97147126eb59763c3f26ad9a4daf152d96bb7d93fb024534a68"
+          }
+        ]
+      },
+      "ghi_chu": "Hết hiệu lực từ 01/07/2026 (bị thay thế bởi Thông tư 87/2026/TT-BTC ngày 30/06/2026).",
+      "slug": "111-2013-tt-btc",
+      "van": "34885359836d6dc71232c4c64336379f6770d3b610b1f9b4d40a2f67cff36e7d",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:111-2017-nd-cp",
       "so_hieu": "111/2017/NĐ-CP",
       "loai": "NGHI_DINH",
@@ -22310,6 +22609,81 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:1165-2001-qd-nhnn",
+      "so_hieu": "1165/2001/QĐ-NHNN",
+      "loai": "QUYET_DINH",
+      "ten": "Về việc mang vàng của cá nhân khi xuất cảnh, nhập cảnh",
+      "co_quan": "NHNN",
+      "ngay_ban_hanh": "2001-09-12",
+      "hieu_luc_tu": "2001-09-27",
+      "het_hieu_luc_tu": "2014-05-15",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "hai-quan/kiem-tra-giam-sat"
+      ],
+      "nguon": [
+        {
+          "url": "https://phapluat.gov.vn/legal-documents/23037",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/phapluat.gov.vn/1165-2001-qd-nhnn.txt",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn nguồn bậc A trên Cổng Pháp luật Quốc gia (phapluat.gov.vn/legal-documents/23037, HTML SHA-256 72ad617fa9c3ff37ad47dc1afcbf2f7e8f351b7d08d846fff9b70564d9651286, bản chữ sạch SHA-256 38d47d4bfd08a64a3639a3855240afe41703ab0c2ff7c12c0cb09d9b120d057c): ban hành 12-09-2001, hiệu lực sau 15 ngày từ ngày ký tức 27-09-2001 (Điều 8, thay thế QĐ 416/1998/QĐ-NHNN7 chưa mở mục riêng). Đã hết hiệu lực toàn bộ từ 15-05-2014 theo khoản 1 Điều 6 Thông tư 11/2014/TT-NHNN.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1: Đối tượng, phạm vi điều chỉnh 1. Quyết định này áp dụng đối với việc mang theo vàng trang sức, vàng mỹ nghệ, vàng miếng, vàng nguyên liệu, vàng tiêu chuẩn quốc tế khi xuất cảnh, nhập cảnh của các đối tượng sau: a. Cá nhân Việt Nam và nước ngoài mang theo vàng khi xuất cảnh, nhập cảnh qua cửa khẩu Việt Nam bằng hộ chiếu do các cơ quan có thẩm quyền của Việt Nam hoặc của nước ngoài cấp (sau đây gọi là \"cá nhân xuất cảnh, nhập cảnh\" );",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2: Giải thích từ ngữ Trong Quyết định này, các cụm từ dưới đây được hiểu như sau: 1. \"Vàng trang sức\" là các sản phẩm vàng có gắn hoặc không gắn đá quý, kim loại quý hoặc vật liệu khác để phục vụ nhu cầu trang sức của con người như các loại: nhẫn, dây, vòng, hoa tai, kim cài và các loại trang sức khác.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3: Mang vàng tiêu chuẩn quốc tế khi xuất cảnh, nhập cảnh bằng hộ chiếu 1. Cá nhân nhập cảnh được mang theo vàng tiêu chuẩn quốc tế với khối lượng 1 (Một) kilôgam và phải khai báo Hải quan. Nếu mang vượt quá 1 (Một) kilôgam phải làm thủ tục gửi tại kho Hải quan phần vượt quá để mang ra khi xuất cảnh hoặc làm thủ tục chuyển ra nước ngoài và phải chịu mọi chi phí liên quan phát sinh.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4: Mang vàng không phải vàng tiêu chuẩn quốc tế khi xuất cảnh, nhập cảnh bằng hộ chiếu 1. Cá nhân xuất cảnh mang theo vàng trang sức, mỹ nghệ, vàng miếng, vàng nguyên liệu với tổng khối lượng từ 300 (Ba trăm) gam trở lên phải khai báo Hải quan.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5: Mang vàng khi xuất cảnh, nhập cảnh bằng giấy thông hành, chứng minh thư biên giới 1. Cá nhân Việt Nam và nước ngoài xuất cảnh, nhập cảnh bằng giấy thông hành, chứng minh thư biên giới không được mang theo vàng mỹ nghệ, vàng miếng, vàng nguyên liệu, vàng tiêu chuẩn quốc tế.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6: Mang vàng khi xuất cảnh, nhập cảnh trong trường hợp định cư 1. Cá nhân nước ngoài được phép định cư ở Việt Nam khi nhập cảnh mang theo vàng trang sức, vàng mỹ nghệ, vàng miếng, vàng nguyên liệu với tổng khối lượng từ 300 (Ba trăm) gam trở lên hoặc mang theo vàng tiêu chuẩn quốc tế phải khai báo Hải quan nhưng không phải xin giấy phép của Ngân hàng Nhà nước.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7: Hồ sơ, thủ tục cấp giấy phép Cá nhân muốn xin giấy phép mang vàng khi xuất cảnh phải gửi hồ sơ đến Chi nhánh Ngân hàng Nhà nước tỉnh, thành phố trực thuộc Trung ương nơi cư trú. Hồ sơ gồm: 1. Đơn xin cấp giấy phép mang vàng khi xuất cảnh theo mẫu tại Phụ lục 1 Quyết định này; 2. Hoá đơn mua hàng hoặc giấy tờ khác chứng minh nguồn gốc hợp pháp hoặc giấy cam đoan của cá nhân mang vàng về tính hợp pháp của lượng vàng cần mang đi;",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8: Hiệu lực thi hành 1. Quyết định này có hiệu lực sau 15 ngày kể từ ngày ký và thay thế Quyết định số 416/1998/QĐ-NHNN7 ngày 08/12/1998 của Thống đốc Ngân hàng Nhà nước về việc mang vàng của cá nhân khi xuất nhập cảnh.",
+            "trang_pdf": 1
+          }
+        ]
+      },
+      "ghi_chu": "Hết hiệu lực toàn bộ từ 15/05/2014 (bị thay thế bởi Thông tư 11/2014/TT-NHNN).",
+      "slug": "1165-2001-qd-nhnn",
+      "van": "0beec98524f69da49da3a364e4d80415a55989bbaeb1bbcc20049389c8a1f42b",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:1165-tb-tchq-2019",
       "so_hieu": "1165/TB-TCHQ/2019",
       "loai": "THONG_BAO",
@@ -25081,6 +25455,112 @@
       "van": "8828dae94e352bb41eb8eb0363e20173c08dc2143ba435cb96183891f81a1d5d",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:12-2015-nd-cp",
+      "so_hieu": "12/2015/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định chi tiết thi hành Luật sửa đổi, bổ sung một số điều của các Luật về thuế và sửa đổi, bổ sung một số điều của các Nghị định về thuế",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2015-02-12",
+      "het_hieu_luc_tu": "2025-12-15",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "thue/luat-thue",
+        "thue/thue-noi-dia-khau-nk"
+      ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "218/2013/NĐ-CP",
+            "pham_vi": "sửa đổi, bổ sung một số điều về thuế TNDN (Điều 1)",
+            "tu_ngay": "2015-01-01",
+            "can_cu": "Điều 1 và khoản 1 Điều 6 Nghị định 12/2015/NĐ-CP"
+          },
+          {
+            "so_hieu": "209/2013/NĐ-CP",
+            "pham_vi": "sửa đổi, bổ sung một số điều về thuế GTGT (Điều 3)",
+            "tu_ngay": "2015-01-01",
+            "can_cu": "Điều 3 và khoản 1 Điều 6 Nghị định 12/2015/NĐ-CP"
+          }
+        ],
+        "bai_bo": [
+          {
+            "so_hieu": "218/2013/NĐ-CP",
+            "pham_vi": "điểm n khoản 2 Điều 3 và điểm g khoản 2 Điều 9",
+            "tu_ngay": "2015-01-01",
+            "can_cu": "khoản 3 Điều 6 Nghị định 12/2015/NĐ-CP"
+          },
+          {
+            "so_hieu": "209/2013/NĐ-CP",
+            "pham_vi": "điểm c khoản 2 Điều 6",
+            "tu_ngay": "2015-01-01",
+            "can_cu": "khoản 5 Điều 6 Nghị định 12/2015/NĐ-CP"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://phapluat.gov.vn/legal-documents/51578",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/phapluat.gov.vn/12-2015-nd-cp.txt",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn nguồn bậc A trên Cổng Pháp luật Quốc gia (phapluat.gov.vn/legal-documents/51578, HTML SHA-256 cdaf87a7e66c9497fdd684ab1001b72f318a98f5ca20ee390ccaf86675e3d178, bản chữ sạch SHA-256 8276eb747ed8d49ec0f6ad4c22cbf6c61a168626f7aca407f5e1e4ea91817a95, Thủ tướng Nguyễn Tấn Dũng ký): ban hành 12-02-2015, hiệu lực hồi tố từ ngày Luật 71/2014/QH13 có hiệu lực (01-01-2015 theo khoản 1 Điều 6; bỏ trường hieu_luc_tu trong YAML để tránh lệch kiểm tra ngay_ban_hanh). Tình trạng trên Cổng Pháp luật Quốc gia là \"Hết hiệu lực toàn bộ\": Điều 3 bị bãi bỏ từ 01-07-2025 theo khoản 3 Điều 38 NĐ 181/2025/NĐ-CP, còn toàn bộ NĐ 12/2015/NĐ-CP được thay thế bởi điểm c khoản 2 Điều 24 NĐ 320/2025/NĐ-CP từ 15-12-2025.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Sửa đổi, bổ sung một số điều của Nghị định số 218/2013/NĐ-CP ngày 26 tháng 12 năm 2013 quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế thu nhập doanh nghiệp, Điều 1 Nghị định số 91/2014/NĐ-CP ngày 01 tháng 10 năm 2014 sửa đổi, bổ sung một số điều tại các Nghị định quy định về thuế như sau: 1. Sửa đổi, bổ sung Khoản 3 Điều 3 như sau:",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Sửa đổi, bổ sung một số điều của Nghị định số 65 / 2013 / NĐ-CP ngày 27 tháng 6 năm 2013 quy định chi tiết một số điều của Luật Thuế thu nhập cá nhân và Luật sửa đổi, bổ sung một số điều của Luật Thuế thu nhập cá nhân, Điều 3 Nghị định số 91/2014/NĐ-CP ngày 01 tháng 10 năm 2014 sửa đổi, bổ sung một số điều tại các Nghị định quy định về thuế như sau: 1. Sửa đổi, bổ sung Khoản 1 Điều 3 như sau: “1. Thu nhập từ kinh doanh, bao gồm:",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Sửa đổi, bổ sung một số điều của Nghị định số 209/2013/NĐ-CP ngày 18 tháng 12 năm 2013 quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế giá trị gia tăng, Điều 2 Nghị định số 91/2014/NĐ-CP ngày 01 tháng 10 năm 2014 sửa đổi, bổ sung một số điều tại các Nghị định quy định về thuế như sau: 1. Bổ sung Khoản 1b và 1c vào Điều 3 như sau:",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Sửa đổi, bổ sung một số điều của Nghị định số 50/2010/NĐ-CP ngày 14 tháng 5 năm 2010 quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế tài nguyên như sau: 1. Sửa đổi, bổ sung Khoản 8 Điều 2 như sau: “Nước thiên nhiên, bao gồm nước mặt và nước dưới đất, trừ nước thiên nhiên dùng cho nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp và nước biển để làm mát máy.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Sửa đổi, bổ sung một số điều của Nghị định số 83/2013/NĐ-CP ngày 22 tháng 7 năm 2013 quy định chi tiết thi hành một số điều của Luật Quản lý thuế và Luật sửa đổi, bổ sung một số điều của Luật Quản lý thuế, Điều 4 Nghị định số 91/2014/NĐ-CP ngày 01 tháng 10 năm 2014 sửa đổi, bổ sung một số điều tại các Nghị định quy định về thuế như sau: 1. Bổ sung Khoản 4 Điều 9 như sau:",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Hiệu lực và trách nhiệm thi hành 1. Nghị định này có hiệu lực thi hành kể từ ngày Luật sửa đổi, bổ sung một số điều của các Luật về thuế ngày 26 tháng 11 năm 2014 có hiệu lực thi hành.",
+            "trang_pdf": 1
+          }
+        ]
+      },
+      "ghi_chu": "Hiệu lực thi hành theo Luật 71/2014/QH13 từ 01/01/2015 (hồi tố trước ngày ký 12/02/2015). Hết hiệu lực toàn bộ từ 15/12/2025 (Điều 3 bị bãi bỏ bởi NĐ 181/2025/NĐ-CP; văn bản bị thay thế tại điểm c khoản 2 Điều 24 NĐ 320/2025/NĐ-CP).",
+      "slug": "12-2015-nd-cp",
+      "van": "62ccde7a7d139e80628743580bf7486d98e4cf6c50397b713fecade55c129c71",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_thay_the_boi": [
+          {
+            "tu": "320/2025/NĐ-CP",
+            "quan_he": "thay_the",
+            "so_hieu": "12/2015/NĐ-CP",
+            "pham_vi": "toàn bộ phần quy định về thuế TNDN",
+            "tu_ngay": "2025-12-15",
+            "can_cu": "điểm c khoản 2 Điều 24 Nghị định 320/2025/NĐ-CP"
+          }
+        ]
+      }
     },
     {
       "id": "vb:12-2015-tt-btc",
@@ -30468,6 +30948,139 @@
       }
     },
     {
+      "id": "vb:127-2013-nd-cp",
+      "so_hieu": "127/2013/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định xử phạt vi phạm hành chính và cưỡng chế thi hành quyết định hành chính trong lĩnh vực hải quan",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2013-10-15",
+      "hieu_luc_tu": "2013-12-15",
+      "het_hieu_luc_tu": "2020-12-10",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "xu-phat"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "15/2012/QH13"
+        ],
+        "bai_bo": [
+          {
+            "so_hieu": "97/2007/NĐ-CP",
+            "pham_vi": "toàn bộ",
+            "tu_ngay": "2013-12-15",
+            "can_cu": "khoản 2 Điều 70 Nghị định 127/2013/NĐ-CP"
+          },
+          {
+            "so_hieu": "18/2009/NĐ-CP",
+            "pham_vi": "toàn bộ",
+            "tu_ngay": "2013-12-15",
+            "can_cu": "khoản 2 Điều 70 Nghị định 127/2013/NĐ-CP"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/so-127-2013-nd-cp-948.htm",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=170216",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2013/10/127-nd.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/g7.cdnchinhphu.vn/127-2013-nd-cp.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF Công báo số 709+710 năm 2013 có lớp chữ (raw/download/g7.cdnchinhphu.vn/127-2013-nd-cp.pdf, SHA-256 79e3feddbf2af2e57ac235c60c8e971266435da6fb835a5b5ea478de1888a271) và vanban.chinhphu.vn (docid=170216): ban hành 15-10-2013, hiệu lực từ 15-12-2013 (khoản 1 Điều 70), bãi bỏ NĐ 97/2007/NĐ-CP và NĐ 18/2009/NĐ-CP (khoản 2 Điều 70). Được sửa đổi bởi NĐ 45/2016/NĐ-CP và hết hiệu lực toàn bộ từ 10-12-2020 khi NĐ 128/2020/NĐ-CP thay thế.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh 1. Chương này quy định hành vi vi phạm, hình thức, mức xử phạt, biện pháp khắc phục hậu quả; thẩm quyền xử phạt; thủ tục xử phạt vi phạm hành chính; việc áp dụng các biện pháp ngăn chặn và bảo đảm việc xử phạt vi phạm hành chính trong lĩnh vực hải quan.",
+            "trang_pdf": 1,
+            "sha256_pdf": "79e3feddbf2af2e57ac235c60c8e971266435da6fb835a5b5ea478de1888a271"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Tình tiết giảm nhẹ trong lĩnh vực hải quan 1. Các tình tiết giảm nhẹ quy định tại Điều 9 Luật xử lý vi phạm hành chính. 2. Vi phạm lần đầu. 3. Tang vật vi phạm có trị giá không quá 50% mức tiền phạt tối thiểu của khung tiền phạt đối với hành vi vi phạm.",
+            "trang_pdf": 2,
+            "sha256_pdf": "79e3feddbf2af2e57ac235c60c8e971266435da6fb835a5b5ea478de1888a271"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Thời hiệu xử phạt hành chính trong lĩnh vực hải quan 1. Thời hiệu xử phạt vi phạm pháp luật về thuế trong lĩnh vực hải quan: a) Đối với vi phạm hành chính là hành vi trốn thuế, gian lận thuế chưa đến mức truy cứu trách nhiệm hình sự, hành vi khai sai dẫn đến thiếu số thuế phải nộp hoặc tăng số thuế được miễn, giảm, hoàn thì thời hiệu xử phạt là 05 năm, kể từ ngày thực hiện hành vi vi phạm.",
+            "trang_pdf": 2,
+            "sha256_pdf": "79e3feddbf2af2e57ac235c60c8e971266435da6fb835a5b5ea478de1888a271"
+          },
+          {
+            "dieu": 13,
+            "noi_dung": "Điều 13. Xử phạt đối với hành vi trốn thuế, gian lận thuế 1. Các hành vi trốn thuế, gian lận thuế trong lĩnh vực hải quan gồm:",
+            "trang_pdf": 11,
+            "sha256_pdf": "79e3feddbf2af2e57ac235c60c8e971266435da6fb835a5b5ea478de1888a271"
+          },
+          {
+            "dieu": 23,
+            "noi_dung": "Điều 23. Xử lý đối với trường hợp hàng hóa nhập khẩu quá thời hạn làm thủ tục hải quan, hàng hóa không có chủ sở hữu, hàng hóa nhập khẩu buộc phải đưa ra khỏi lãnh thổ Việt Nam hoặc buộc phải tái xuất 1. Hàng hóa nhập khẩu quá thời hạn 90 (chín mươi) ngày, kể từ ngày hàng hóa tới cửa khẩu dỡ hàng mà không có người đến làm thủ tục hải quan thì người có thẩm quyền tại các Khoản 3, 4 và 5 Điều 19 Nghị định này phải thông báo trên phương tiện thông",
+            "trang_pdf": 20,
+            "sha256_pdf": "79e3feddbf2af2e57ac235c60c8e971266435da6fb835a5b5ea478de1888a271"
+          },
+          {
+            "dieu": 32,
+            "noi_dung": "Điều 32. Hiệu lực thi hành quyết định cưỡng chế 1. Quyết định cưỡng chế thi hành quyết định hành chính thuế có liệu lực thi hành trong thời hạn 01 (một) năm, kể từ ngày ban hành quyết định; trừ trường hợp quy định tại Khoản 5 Điều 39 Nghị định này. Trường hợp tổ chức, cá nhân bị cưỡng chế cố tình trốn tránh, trì hoãn thi hành quyết định cưỡng chế thì thời hiệu thi hành được tính lại kể từ thời điểm hành vi trốn tránh, trì hoãn được chấm dứt.",
+            "trang_pdf": 26,
+            "sha256_pdf": "79e3feddbf2af2e57ac235c60c8e971266435da6fb835a5b5ea478de1888a271"
+          },
+          {
+            "dieu": 42,
+            "noi_dung": "Điều 42. Phạm vi và đối tượng bị áp dụng cưỡng chế Biện pháp này được áp dụng đối với cá nhân bị cưỡng chế là cán bộ, công chức hoặc cá nhân đang làm việc được hưởng tiền lương hoặc thu nhập tại một cơ quan, tổ chức theo hợp đồng có thời hạn từ 06 (sáu) tháng trở lên, hợp đồng không xác định thời hạn hoặc hưởng trợ cấp hưu trí hoặc mất sức hàng tháng hoặc cá nhân có các nguồn thu nhập hợp pháp khác.",
+            "trang_pdf": 32,
+            "sha256_pdf": "79e3feddbf2af2e57ac235c60c8e971266435da6fb835a5b5ea478de1888a271"
+          },
+          {
+            "dieu": 51,
+            "noi_dung": "Điều 51. Thủ tục thực hiện biện pháp kê biên tài sản 1. Việc kê biên tài sản phải thực hiện vào ban ngày và trong giờ làm việc hành chính áp dụng tại địa phương kê biên tài sản. 2. Người ra quyết định cưỡng chế hoặc người được phân công thực hiện quyết định cưỡng chế chủ trì thực hiện việc kê biên.",
+            "trang_pdf": 36,
+            "sha256_pdf": "79e3feddbf2af2e57ac235c60c8e971266435da6fb835a5b5ea478de1888a271"
+          },
+          {
+            "dieu": 61,
+            "noi_dung": "Điều 61. Trình tự, thủ tục cưỡng chế 1. Người có thẩm quyền ra quyết định cưỡng chế có văn bản yêu cầu bên thứ ba đang nắm giữ tiền, tài sản của đối tượng bị cưỡng chế cung cấp thông tin về tiền, tài sản đang nắm giữ hoặc công nợ phải trả đối với đối tượng bị cưỡng chế.",
+            "trang_pdf": 41,
+            "sha256_pdf": "79e3feddbf2af2e57ac235c60c8e971266435da6fb835a5b5ea478de1888a271"
+          },
+          {
+            "dieu": 71,
+            "noi_dung": "Điều 71. Điều khoản chuyển tiếp 1. Các quy định về xử phạt, quy định về hoãn, miễn thi hành quyết định xử phạt và các quy định về xử phạt khác có lợi cho cá nhân, tổ chức vi phạm hành chính được áp dụng đối với hành vi xảy ra trước thời điểm Nghị định này có hiệu lực mà sau đó mới bị phát hiện hoặc đang xem xét, giải quyết.",
+            "trang_pdf": 46,
+            "sha256_pdf": "79e3feddbf2af2e57ac235c60c8e971266435da6fb835a5b5ea478de1888a271"
+          }
+        ]
+      },
+      "ghi_chu": "Hết hiệu lực toàn bộ từ 10/12/2020 (thay thế bởi NĐ 128/2020/NĐ-CP, sau đó đến 01/07/2026 thay thế bởi NĐ 169/2026/NĐ-CP).",
+      "slug": "127-2013-nd-cp",
+      "van": "cbe22ffa97462a92289d27198b6778a978e838f11975a248dffccd4140c096a4",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "45/2016/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "127/2013/NĐ-CP",
+            "pham_vi": "sửa đổi, bổ sung một số điều (Điều 1, Điều 2)",
+            "tu_ngay": "2016-08-01",
+            "can_cu": "Điều 1, Điều 2 và Điều 3 Nghị định 45/2016/NĐ-CP"
+          }
+        ]
+      }
+    },
+    {
       "id": "vb:127-2022-nd-cp",
       "so_hieu": "127/2022/NĐ-CP",
       "loai": "NGHI_DINH",
@@ -31681,6 +32294,11 @@
             "tu": "103/2014/TT-BTC",
             "quan_he": "huong_dan",
             "so_hieu": "13/2008/QH12"
+          },
+          {
+            "tu": "209/2013/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "13/2008/QH12"
           }
         ],
         "bi_thay_the_boi": [
@@ -31933,6 +32551,119 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:13-2018-tt-bct",
+      "so_hieu": "13/2018/TT-BCT",
+      "loai": "THONG_TU",
+      "ten": "Quy định về quản lý, sử dụng vật liệu nổ công nghiệp, tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2018-06-15",
+      "hieu_luc_tu": "2018-07-01",
+      "het_hieu_luc_tu": "2025-01-01",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "quan-ly-ngoai-thuong/giay-phep",
+        "kiem-tra-chuyen-nganh/bct"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "14/2017/QH14"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2018-tt-bct-26933.htm",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2018/6/26933/23147-1-2018791-79213-2018-tt-bct.pdf",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=194364",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://phapluat.gov.vn/legal-documents/129476",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/13-2018-tt-bct.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF Công báo số 791+792 năm 2018 có lớp chữ (raw/download/congbaocdn.chinhphu.vn/13-2018-tt-bct.pdf, 73 trang, SHA-256 797ded165e27a2125827f07726f273dfb78ec037942f668869b96916d4aef46e), vanban.chinhphu.vn (docid=194364) và phapluat.gov.vn (129476): ban hành 15-06-2018, hiệu lực từ 01-07-2018 (khoản 1 Điều 27). Đã hết hiệu lực toàn bộ từ 01-01-2025 do bị bãi bỏ theo khoản 2 Điều 20 Thông tư 23/2024/TT-BCT.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định danh mục vật liệu nổ công nghiệp, tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp; thẩm quyền cấp giấy phép, giấy chứng nhận về quản lý, sử dụng vật liệu nổ công nghiệp, tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp;",
+            "trang_pdf": 1,
+            "sha256_pdf": "797ded165e27a2125827f07726f273dfb78ec037942f668869b96916d4aef46e"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với cơ quan, tổ chức, cá nhân liên quan đến quản lý, nghiên cứu, sản xuất, kinh doanh, vận chuyển, bảo quản, sử dụng và tiêu hủy vật liệu nổ công nghiệp, tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp tại Việt Nam.",
+            "trang_pdf": 2,
+            "sha256_pdf": "797ded165e27a2125827f07726f273dfb78ec037942f668869b96916d4aef46e"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Danh mục vật liệu nổ công nghiệp được phép sản xuất, kinh doanh, sử dụng tại Việt Nam 1. Danh mục vật liệu nổ công nghiệp được phép sản xuất, kinh doanh, sử dụng tại Việt Nam (Danh mục vật liệu nổ công nghiệp) bao gồm vật liệu nổ công nghiệp phục vụ thăm dò, khai thác dầu khí và vật liệu nổ công nghiệp quy định tại Phụ lục I ban hành kèm theo Thông tư này.",
+            "trang_pdf": 2,
+            "sha256_pdf": "797ded165e27a2125827f07726f273dfb78ec037942f668869b96916d4aef46e"
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Thẩm quyền cấp giấy phép, giấy chứng nhận về quản lý, sử dụng vật liệu nổ công nghiệp, tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp 1. Cục Kỹ thuật an toàn và Môi trường công nghiệp cấp, cấp lại, cấp điều chỉnh, thu hồi: a) Giấy phép, giấy chứng nhận quy định tại khoản 1, 2, 3, 8 Điều 5 của Thông tư này;",
+            "trang_pdf": 3,
+            "sha256_pdf": "797ded165e27a2125827f07726f273dfb78ec037942f668869b96916d4aef46e"
+          },
+          {
+            "dieu": 9,
+            "noi_dung": "Điều 9. Quản lý Cơ sở dữ liệu 1. Cơ quan thực hiện chức năng đầu mối thông tin của Bộ Công Thương có trách nhiệm tổ chức thực hiện cập nhật thông tin của bộ, ngành, địa phương và chịu trách nhiệm về nội dung thông tin được cập nhật vào Cơ sở dữ liệu.",
+            "trang_pdf": 5,
+            "sha256_pdf": "797ded165e27a2125827f07726f273dfb78ec037942f668869b96916d4aef46e"
+          },
+          {
+            "dieu": 11,
+            "noi_dung": "Điều 11. Duy trì và phát triển Cơ sở dữ liệu Cơ quan quản lý và các cơ quan, tổ chức tham gia xây dựng, vận hành Cơ sở dữ liệu có trách nhiệm bố trí nhân lực, cơ sở vật chất và bảo đảm kinh phí thường xuyên cho việc duy trì và phát triển Cơ sở dữ liệu.",
+            "trang_pdf": 6,
+            "sha256_pdf": "797ded165e27a2125827f07726f273dfb78ec037942f668869b96916d4aef46e"
+          },
+          {
+            "dieu": 14,
+            "noi_dung": "Điều 14. Trách nhiệm chung 1. Tuân thủ quy định tại giấy phép, giấy chứng nhận về quản lý, sử dụng vật liệu nổ công nghiệp, tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp hoặc phê duyệt của cơ quan có thẩm quyền. 2. Thành lập bộ phận an toàn, vệ sinh lao động theo quy định tại Điều 36 Nghị định số 39/2016/NĐ-CP ngày 15 tháng 5 năm 2016 của Chính phủ quy định chi tiết thi hành một số điều của Luật An toàn vệ sinh lao động.",
+            "trang_pdf": 7,
+            "sha256_pdf": "797ded165e27a2125827f07726f273dfb78ec037942f668869b96916d4aef46e"
+          },
+          {
+            "dieu": 16,
+            "noi_dung": "Điều 16. Phương án, hộ chiếu nổ mìn 1. Tổ chức sử dụng vật liệu nổ công nghiệp phải lập Phương án nổ mìn theo nội dung quy định tại Phụ lục VI ban hành kèm theo Thông tư này và được lãnh đạo của tổ chức phê duyệt. 2. Căn cứ nội dung của Phương án nổ mìn, tổ chức sử dụng vật liệu nổ công nghiệp phải lập Hộ chiếu nổ mìn theo mẫu quy định tại Phụ lục VII ban hành kèm theo Thông tư này cho mỗi lần nổ mìn.",
+            "trang_pdf": 8,
+            "sha256_pdf": "797ded165e27a2125827f07726f273dfb78ec037942f668869b96916d4aef46e"
+          },
+          {
+            "dieu": 19,
+            "noi_dung": "Điều 19. Báo cáo đột xuất 1. Tổ chức hoạt động vật liệu nổ công nghiệp, tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp báo cáo đột xuất với cơ quan có thẩm quyền trong các trường hợp sau: a) Báo cáo Công an cấp huyện và Sở Công Thương nơi tiến hành hoạt động vật liệu nổ công nghiệp, tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp trong vòng 24 giờ kể từ khi phát hiện: Xảy ra xâm nhập trái phép khu vực",
+            "trang_pdf": 9,
+            "sha256_pdf": "797ded165e27a2125827f07726f273dfb78ec037942f668869b96916d4aef46e"
+          },
+          {
+            "dieu": 22,
+            "noi_dung": "Điều 22. Điều khoản thi hành 1. Thông tư này có hiệu lực kể từ ngày 01 tháng 7 năm 2018. 2. Bãi bỏ Thông tư số 23/2009/TT-BCT ngày 11 tháng 8 năm 2009 của Bộ trưởng Bộ Công Thương quy định chi tiết một số điều của Nghị định số 39/2009/NĐ-CP ngày 23 tháng 4 năm 2009 của Chính phủ về vật liệu nổ công nghiệp;",
+            "trang_pdf": 13,
+            "sha256_pdf": "797ded165e27a2125827f07726f273dfb78ec037942f668869b96916d4aef46e"
+          }
+        ]
+      },
+      "ghi_chu": "Hết hiệu lực toàn bộ từ 01/01/2025 (bị bãi bỏ theo khoản 2 Điều 20 Thông tư 23/2024/TT-BCT).",
+      "slug": "13-2018-tt-bct",
+      "van": "3d6972979d9bb793228adb477063539a95d2190c48dad2f194911de6ac6d95a5",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:13-2018-tt-btttt",
@@ -33621,6 +34352,67 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:1317-qd-btc-2012",
+      "so_hieu": "1317/QĐ-BTC",
+      "loai": "QUYET_DINH",
+      "ten": "Về việc đính chính Thông tư số 58/2012/TT-BTC của Bộ Tài chính hướng dẫn việc thực hiện một số nội dung của Quyết định số 05/2012/QĐ-TTg ngày 19/01/2012 của Thủ tướng Chính phủ về việc thí điểm hoàn thuế giá trị gia tăng đối với hàng hoá của người nước ngoài mua tại Việt Nam mang theo khi xuất cảnh qua cửa khẩu sân bay quốc tế Nội Bài và sân bay quốc tế Tân Sơn Nhất",
+      "co_quan": "BTC",
+      "ngay_ban_hanh": "2012-05-28",
+      "hieu_luc_tu": "2012-06-01",
+      "het_hieu_luc_tu": "2014-07-01",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "thue/mien-giam-hoan",
+        "hai-quan/thu-tuc"
+      ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "58/2012/TT-BTC",
+            "pham_vi": "đính chính một số nội dung kỹ thuật tại Thông tư 58/2012/TT-BTC",
+            "tu_ngay": "2012-06-01",
+            "can_cu": "Điều 1 và Điều 2 Quyết định 1317/QĐ-BTC"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=162006",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/vanban.chinhphu.vn/1317-qd-btc-2012.txt",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn nguồn bậc A từ Cổng TTĐT Chính phủ (vanban.chinhphu.vn docid=162006, HTML SHA-256 81a7ea7ee984b82e4c69166b2749daf0024119ac74d0d44cd2889dddb7797d02, bản chữ sạch SHA-256 f27eb9c1865b97c767f5d0f154e4674fab63c238d5bc4fb1c5a8d459650fbd5e, Chánh Văn phòng Nguyễn Đức Chi ký TUQ. Bộ trưởng): ban hành 28-05-2012, hiệu lực từ 01-06-2012 và là phần không tách rời của TT 58/2012/TT-BTC (Điều 2). Hết hiệu lực toàn bộ từ 01-07-2014 do bị thay thế cùng TT 58/2012/TT-BTC bởi khoản 1 Điều 25 Thông tư 72/2014/TT-BTC.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1 . Đính chính một số kỹ thuật trình bày văn bản tại Thông tư số 58/2012/TT-BTC ngày 12/04/2012 của Bộ Tài chính hướng dẫn việc thực hiện một số nội dung của Quyết định số 05/2012/QĐ-TTg ngày 19/01/2012 của Thủ tướng Chính phủ về việc thí điểm hoàn thuế giá trị gia tăng đối với hàng hoá của người nước ngoài mua tại Việt Nam mang theo khi xuất cảnh qua cửa khẩu sân bay quốc tế Nội Bài và sân bay quốc tế Tân Sơn Nhất như sau:",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2 . Hiệu lực thi hành: Quyết định này có hiệu lực kể từ ngày 01 tháng 6 năm 2012 và là một phần không tách rời của Thông tư số 58/2012/TT-BTC ngày 12/04/2012 của Bộ Tài chính hướng dẫn thực hiện một số nội dung của Quyết định số 05/2012/QĐ-TTg ngày 19/01/2012 của Thủ tướng Chính phủ về việc thí điểm hoàn thuế giá trị gia tăng đối với hàng hoá của người nước ngoài mua tại Việt Nam mang theo khi xuất cảnh qua cửa khẩu sân bay quốc tế Nội Bài",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Trách nhiệm thi hành Tổng cục trưởng Tổng cục Hải quan, Tổng cục trưởng Tổng cục Thuế và các đơn vị có liên quan chịu trách nhiệm thực hiện đầy đủ các hướng dẫn tại Thông tư số 58/2012/TT-BTC ngày 12/04/2012 của Bộ Tài chính và đính chính tại Quyết định này. Trong quá trình thực hiện nếu có vướng mắc, đề nghị các đơn vị báo cáo kịp thời về Bộ Tài chính để nghiên cứu, giải quyết./.",
+            "trang_pdf": 1
+          }
+        ]
+      },
+      "ghi_chu": "Quyết định đính chính TT 58/2012/TT-BTC; hết hiệu lực từ 01/07/2014 (bị thay thế bởi khoản 1 Điều 25 TT 72/2014/TT-BTC).",
+      "slug": "1317-qd-btc-2012",
+      "van": "fdfc24b0f601127e86991728a90b048f3888a5b47346d75002ebf710e6968211",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:1317-tb-tchq-2019",
       "so_hieu": "1317/TB-TCHQ/2019",
       "loai": "THONG_BAO",
@@ -33768,6 +34560,11 @@
           },
           {
             "tu": "32/2022/TT-BNNPTNT",
+            "quan_he": "huong_dan",
+            "so_hieu": "132/2008/NĐ-CP"
+          },
+          {
+            "tu": "36/2019/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "132/2008/NĐ-CP"
           },
@@ -36667,6 +37464,11 @@
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "duoc_huong_dan_boi": [
+          {
+            "tu": "13/2018/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "14/2017/QH14"
+          },
           {
             "tu": "20/2022/TT-BCT",
             "quan_he": "huong_dan",
@@ -40697,7 +41499,17 @@
             "so_hieu": "15/2012/QH13"
           },
           {
+            "tu": "127/2013/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "15/2012/QH13"
+          },
+          {
             "tu": "14/2021/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "15/2012/QH13"
+          },
+          {
+            "tu": "45/2016/NĐ-CP",
             "quan_he": "huong_dan",
             "so_hieu": "15/2012/QH13"
           },
@@ -52857,6 +53669,72 @@
       "van": "38e71f6ea4bd70a1acf04f19996cd27c423868a4309ad5cb1811bdbd90f71812",
       "bac_nguon_cao_nhat": "C",
       "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:18-2009-nd-cp",
+      "so_hieu": "18/2009/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Sửa đổi, bổ sung một số điều Nghị định số 97/2007/NĐ-CP ngày 07 tháng 6 năm 2007 của Chính phủ quy định việc xử lý vi phạm hành chính và cưỡng chế thi hành quyết định hành chính trong lĩnh vực hải quan",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2009-02-18",
+      "hieu_luc_tu": "2009-05-01",
+      "het_hieu_luc_tu": "2013-12-15",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "xu-phat"
+      ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "97/2007/NĐ-CP",
+            "pham_vi": "sửa đổi, bổ sung một số điều (Điều 1)",
+            "tu_ngay": "2009-05-01",
+            "can_cu": "Điều 1 và khoản 1 Điều 2 Nghị định 18/2009/NĐ-CP"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=83802",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/vanban.chinhphu.vn/18-2009-nd-cp.txt",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn nguồn bậc A từ Cổng TTĐT Chính phủ (vanban.chinhphu.vn docid=83802, HTML SHA-256 5ba898e272f3e31c2e705fdc50d3e4b6617aba85d8b367887c88c8f4ce7f6f5a, bản chữ sạch SHA-256 bc3333d13a4907a422f6ae995c880839d455a173daa93186a7acdebfab8342c6, Thủ tướng Nguyễn Tấn Dũng ký): ban hành 18-02-2009, hiệu lực từ 01-05-2009 (khoản 1 Điều 2), sửa đổi, bổ sung NĐ 97/2007/NĐ-CP. Đã hết hiệu lực toàn bộ từ 15-12-2013 theo khoản 2 Điều 70 NĐ 127/2013/NĐ-CP.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Sửa đổi, bổ sung một số điều Nghị định số 97/2007/NĐ-CP ngày 07 tháng 6 năm 2007 của Chính phủ quy định việc xử lý vi phạm hành chính và cưỡng chế thi hành quyết định hành chính trong lĩnh vực hải quan như sau: 1. Điều 6 được sửa đổi, bổ sung như sau: “Điều 6. Các hình thức xử phạt vi phạm hành chính trong lĩnh vực hải quan 1. Đối với mỗi vi phạm hành chính, cá nhân, tổ chức vi phạm phải chịu một trong các hình thức xử phạt chính sau đây:",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. 1. Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 5 năm 2009. 2. Hành vi vi phạm hành chính quy định tại khoản 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 Điều 1 Nghị định này xảy ra trước ngày Nghị định này có hiệu lực thi hành, nhưng tại thời điểm xử phạt Nghị định này đã có hiệu lực thì xử phạt theo quy định của Nghị định này nếu Nghị định này không quy định trách nhiệm pháp lý hoặc quy định trách nhiệm pháp lý nhẹ hơn.",
+            "trang_pdf": 1
+          }
+        ]
+      },
+      "ghi_chu": "Hết hiệu lực toàn bộ từ 15/12/2013 (bị bãi bỏ theo khoản 2 Điều 70 NĐ 127/2013/NĐ-CP).",
+      "slug": "18-2009-nd-cp",
+      "van": "dbaf8cf2ff8ddc44500403a8eb50c9f453ce1a70948df1040457ed39aeec27d0",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_bai_bo_boi": [
+          {
+            "tu": "127/2013/NĐ-CP",
+            "quan_he": "bai_bo",
+            "so_hieu": "18/2009/NĐ-CP",
+            "pham_vi": "toàn bộ",
+            "tu_ngay": "2013-12-15",
+            "can_cu": "khoản 2 Điều 70 Nghị định 127/2013/NĐ-CP"
+          }
+        ]
+      }
     },
     {
       "id": "vb:18-2016-qd-ttg",
@@ -66794,6 +67672,156 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:209-2013-nd-cp",
+      "so_hieu": "209/2013/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định chi tiết và hướng dẫn thi hành một số điều Luật thuế giá trị gia tăng",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2013-12-18",
+      "hieu_luc_tu": "2014-01-01",
+      "het_hieu_luc_tu": "2025-07-01",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "thue/luat-thue",
+        "thue/thue-noi-dia-khau-nk"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "13/2008/QH12"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-209-2013-nd-cp-601.htm",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=171341",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2013/12/209-nd.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/g7.cdnchinhphu.vn/209-2013-nd-cp.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF Công báo số 03+04 năm 2014 có lớp chữ (raw/download/g7.cdnchinhphu.vn/209-2013-nd-cp.pdf, 19 trang, SHA-256 681c14ccc3d0355bf4fe90603d8e683010c4ef34894e1e0d596d02947380f513) và vanban.chinhphu.vn (docid=171341): ban hành 18-12-2013, hiệu lực từ 01-01-2014 (khoản 1 Điều 12, thay thế NĐ 123/2008/NĐ-CP và NĐ 121/2011/NĐ-CP chưa mở mục riêng trong sổ). Được sửa đổi bởi NĐ 91/2014/NĐ-CP, NĐ 12/2015/NĐ-CP, NĐ 100/2016/NĐ-CP, NĐ 146/2017/NĐ-CP, NĐ 49/2022/NĐ-CP; đã bị thay thế toàn bộ từ 01-07-2025 theo điểm a khoản 2 Điều 38 NĐ 181/2025/NĐ-CP.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Nghị định này quy định chi tiết và hướng dẫn thi hành một số điều của Luật thuế giá trị gia tăng và Luật sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng về người nộp thuế, đối tượng không chịu thuế, giá tính thuế, thuế suất, phương pháp tính thuế, khấu trừ thuế, hoàn thuế và nơi nộp thuế.",
+            "trang_pdf": 1,
+            "sha256_pdf": "681c14ccc3d0355bf4fe90603d8e683010c4ef34894e1e0d596d02947380f513"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Người nộp thuế 1. Người nộp thuế giá trị gia tăng là tổ chức, cá nhân sản xuất, kinh doanh hàng hóa, dịch vụ chịu thuế giá trị gia tăng (sau đây gọi là cơ sở kinh doanh) và tổ chức, cá nhân nhập khẩu hàng hóa chịu thuế giá trị gia tăng (sau đây gọi là người nhập khẩu).",
+            "trang_pdf": 1,
+            "sha256_pdf": "681c14ccc3d0355bf4fe90603d8e683010c4ef34894e1e0d596d02947380f513"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Đối tượng không chịu thuế Đối tượng không chịu thuế giá trị gia tăng thực hiện theo quy định tại Điều 5 Luật thuế giá trị gia tăng và Khoản 1 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng.",
+            "trang_pdf": 2,
+            "sha256_pdf": "681c14ccc3d0355bf4fe90603d8e683010c4ef34894e1e0d596d02947380f513"
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Giá tính thuế Giá tính thuế thực hiện theo quy định tại Điều 7 Luật thuế giá trị gia tăng và Khoản 2 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng.",
+            "trang_pdf": 5,
+            "sha256_pdf": "681c14ccc3d0355bf4fe90603d8e683010c4ef34894e1e0d596d02947380f513"
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Thời điểm xác định thuế giá trị gia tăng 1. Thời điểm xác định thuế giá trị gia tăng đối với hàng hóa là thời điểm chuyển giao quyền sở hữu hoặc quyền sử dụng hàng hóa cho người mua, không phân biệt đã thu được tiền hay chưa thu được tiền.",
+            "trang_pdf": 7,
+            "sha256_pdf": "681c14ccc3d0355bf4fe90603d8e683010c4ef34894e1e0d596d02947380f513"
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Thuế suất Thuế suất thuế giá trị gia tăng thực hiện theo quy định tại Điều 8 Luật thuế giá trị gia tăng và Khoản 3 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng.",
+            "trang_pdf": 7,
+            "sha256_pdf": "681c14ccc3d0355bf4fe90603d8e683010c4ef34894e1e0d596d02947380f513"
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Phương pháp khấu trừ thuế Phương pháp khấu trừ thuế thực hiện theo quy định tại Điều 10 Luật thuế giá trị gia tăng và Khoản 4 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng. 1. Số thuế giá trị gia tăng phải nộp tính theo phương pháp khấu trừ bằng số thuế giá trị gia tăng đầu ra trừ (-) số thuế giá trị gia tăng đầu vào được khấu trừ.",
+            "trang_pdf": 10,
+            "sha256_pdf": "681c14ccc3d0355bf4fe90603d8e683010c4ef34894e1e0d596d02947380f513"
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Phương pháp tính trực tiếp trên giá trị gia tăng Phương pháp tính trực tiếp trên giá trị gia tăng thực hiện theo quy định tại Điều 11 Luật thuế giá trị gia tăng và Khoản 5 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng.",
+            "trang_pdf": 12,
+            "sha256_pdf": "681c14ccc3d0355bf4fe90603d8e683010c4ef34894e1e0d596d02947380f513"
+          },
+          {
+            "dieu": 9,
+            "noi_dung": "Điều 9. Khấu trừ thuế giá trị gia tăng đầu vào Khấu trừ thuế giá trị gia tăng đầu vào được thực hiện theo quy định tại Điều 12 Luật thuế giá trị gia tăng và Khoản 6 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng.",
+            "trang_pdf": 13,
+            "sha256_pdf": "681c14ccc3d0355bf4fe90603d8e683010c4ef34894e1e0d596d02947380f513"
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Hoàn thuế giá trị gia tăng Việc hoàn thuế giá trị gia tăng thực hiện theo quy định tại Điều 13 Luật thuế giá trị gia tăng và Khoản 7 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng.",
+            "trang_pdf": 17,
+            "sha256_pdf": "681c14ccc3d0355bf4fe90603d8e683010c4ef34894e1e0d596d02947380f513"
+          },
+          {
+            "dieu": 11,
+            "noi_dung": "Điều 11. Nơi nộp thuế 1. Người nộp thuế kê khai, nộp thuế giá trị gia tăng tại địa phương nơi sản xuất, kinh doanh. 2. Người nộp thuế kê khai, nộp thuế giá trị gia tăng theo phương pháp khấu trừ có cơ sở sản xuất hạch toán phụ thuộc đóng trên địa bàn tỉnh, thành phố trực thuộc Trung ương khác với tỉnh, thành phố nơi đóng trụ sở chính thì phải nộp thuế giá trị gia tăng tại địa phương nơi có cơ sở sản xuất và địa phương nơi đóng trụ sở chính.",
+            "trang_pdf": 19,
+            "sha256_pdf": "681c14ccc3d0355bf4fe90603d8e683010c4ef34894e1e0d596d02947380f513"
+          },
+          {
+            "dieu": 12,
+            "noi_dung": "Điều 12. Hiệu lực và trách nhiệm thi hành 1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2014 và thay thế các Nghị định số 123/2008/NĐ-CP ngày 08 tháng 12 năm 2008 và số 121/2011/NĐ-CP ngày 27 tháng 12 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật thuế giá trị gia tăng.",
+            "trang_pdf": 19,
+            "sha256_pdf": "681c14ccc3d0355bf4fe90603d8e683010c4ef34894e1e0d596d02947380f513"
+          }
+        ]
+      },
+      "ghi_chu": "Hết hiệu lực toàn bộ từ 01/07/2025 (bị thay thế bởi điểm a khoản 2 Điều 38 NĐ 181/2025/NĐ-CP).",
+      "slug": "209-2013-nd-cp",
+      "van": "e688a81361993ea382598a0b927b84da4022303e0553290ed9f89d343c4fff8f",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "100/2016/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "209/2013/NĐ-CP",
+            "pham_vi": "sửa đổi, bổ sung một số điều về thuế GTGT (Điều 1)",
+            "tu_ngay": "2016-07-01",
+            "can_cu": "Điều 1 và khoản 1 Điều 5 Nghị định 100/2016/NĐ-CP"
+          },
+          {
+            "tu": "12/2015/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "209/2013/NĐ-CP",
+            "pham_vi": "sửa đổi, bổ sung một số điều về thuế GTGT (Điều 3)",
+            "tu_ngay": "2015-01-01",
+            "can_cu": "Điều 3 và khoản 1 Điều 6 Nghị định 12/2015/NĐ-CP"
+          }
+        ],
+        "bi_bai_bo_boi": [
+          {
+            "tu": "12/2015/NĐ-CP",
+            "quan_he": "bai_bo",
+            "so_hieu": "209/2013/NĐ-CP",
+            "pham_vi": "điểm c khoản 2 Điều 6",
+            "tu_ngay": "2015-01-01",
+            "can_cu": "khoản 5 Điều 6 Nghị định 12/2015/NĐ-CP"
+          }
+        ]
+      }
+    },
+    {
       "id": "vb:209-tb-tchq-2021",
       "so_hieu": "209/TB-TCHQ/2021",
       "loai": "THONG_BAO",
@@ -71037,6 +72065,148 @@
       "van": "4223e65d0c630274bd6df2d42f9a693141ae5330be6a5f801896042285a6f0f1",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:218-2013-nd-cp",
+      "so_hieu": "218/2013/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định chi tiết và hướng dẫn thi hành Luật thuế thu nhập doanh nghiệp",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2013-12-26",
+      "hieu_luc_tu": "2014-02-15",
+      "het_hieu_luc_tu": "2025-12-15",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "thue/luat-thue",
+        "thue/mien-giam-hoan"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-218-2013-nd-cp-1737.htm",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=171546",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2013/12/218-nd.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/g7.cdnchinhphu.vn/218-2013-nd-cp.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF Công báo số 71+72 năm 2014 có lớp chữ (raw/download/g7.cdnchinhphu.vn/218-2013-nd-cp.pdf, 33 trang, SHA-256 7b2cbb3e817147a6e0c1bdb6d9324f0ba1945ff58d39c51d506a32991ac7eb05) và vanban.chinhphu.vn (docid=171546): ban hành 26-12-2013, hiệu lực từ 15-02-2014 áp dụng từ kỳ tính thuế 2014 (hướng dẫn Luật Thuế TNDN 14/2008/QH12 chưa mở mục riêng trong sổ; bãi bỏ NĐ 124/2008/NĐ-CP và NĐ 122/2011/NĐ-CP). Đã bị thay thế toàn bộ từ 15-12-2025 theo điểm a khoản 2 Điều 24 NĐ 320/2025/NĐ-CP.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Nghị định này quy định chi tiết và hướng dẫn thi hành một số điều của Luật thuế thu nhập doanh nghiệp và Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp về: Người nộp thuế; thu nhập chịu thuế, thu nhập miễn thuế; xác định thu nhập tính thuế, xác định lỗ và chuyển lỗ; doanh thu; các khoản chi phí được trừ và không được trừ khi xác định thu nhập chịu thuế; thuế suất; phương pháp tính thuế;",
+            "trang_pdf": 1,
+            "sha256_pdf": "7b2cbb3e817147a6e0c1bdb6d9324f0ba1945ff58d39c51d506a32991ac7eb05"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Người nộp thuế Người nộp thuế thực hiện theo quy định tại Điều 2 Luật thuế thu nhập doanh nghiệp và Khoản 1 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp. 1. Người nộp thuế theo quy định tại Khoản 1 Điều 2 Luật thuế thu nhập doanh nghiệp bao gồm: a) Doanh nghiệp được thành lập và hoạt động theo quy định của Luật doanh nghiệp, Luật đầu tư, Luật các tổ chức tín dụng, Luật kinh doanh bảo hiểm, Luật chứng khoán,",
+            "trang_pdf": 1,
+            "sha256_pdf": "7b2cbb3e817147a6e0c1bdb6d9324f0ba1945ff58d39c51d506a32991ac7eb05"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Thu nhập chịu thuế 1. Thu nhập chịu thuế bao gồm thu nhập từ hoạt động sản xuất, kinh doanh hàng hóa, dịch vụ và thu nhập khác quy định tại Khoản 2 Điều này. Đối với doanh nghiệp đăng ký kinh doanh và có thu nhập quy định tại Khoản 2 Điều này thì thu nhập này được xác định là thu nhập từ hoạt động sản xuất, kinh doanh của cơ sở.",
+            "trang_pdf": 2,
+            "sha256_pdf": "7b2cbb3e817147a6e0c1bdb6d9324f0ba1945ff58d39c51d506a32991ac7eb05"
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Xác định thu nhập tính thuế 1. Thu nhập tính thuế trong kỳ tính thuế được xác định như sau: Thu nhập tính thuế = Thu nhập chịu thuế - Thu nhập được miễn thuế Các khoản lỗ được kết chuyển theo + quy định 2. Thu nhập chịu thuế được xác định như sau: Thu nhập chịu thuế = Doanh thu - Chi phí được trừ + Các khoản thu nhập khác",
+            "trang_pdf": 7,
+            "sha256_pdf": "7b2cbb3e817147a6e0c1bdb6d9324f0ba1945ff58d39c51d506a32991ac7eb05"
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Doanh thu Doanh thu để tính thu nhập chịu thuế thực hiện theo quy định tại Điều 8 Luật thuế thu nhập doanh nghiệp. 1. Doanh thu để tính thu nhập chịu thuế là toàn bộ tiền bán hàng, tiền gia công, tiền cung ứng dịch vụ kể cả trợ giá, phụ thu, phụ trội mà doanh nghiệp được hưởng, không phân biệt đã thu được tiền hay chưa thu được tiền.",
+            "trang_pdf": 9,
+            "sha256_pdf": "7b2cbb3e817147a6e0c1bdb6d9324f0ba1945ff58d39c51d506a32991ac7eb05"
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Thuế suất Thuế suất thuế thu nhập doanh nghiệp thực hiện theo quy định tại Khoản 6 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp: 1. Thuế suất thuế thu nhập doanh nghiệp là 22%, trừ trường hợp doanh nghiệp thuộc đối tượng áp dụng thuế suất 20% và thuế suất từ 32% đến 50% quy định tại Khoản 2, Khoản 3 Điều này và đối tượng được ưu đãi về thuế suất quy định tại Điều 15 và Điều 16 Nghị định này.",
+            "trang_pdf": 16,
+            "sha256_pdf": "7b2cbb3e817147a6e0c1bdb6d9324f0ba1945ff58d39c51d506a32991ac7eb05"
+          },
+          {
+            "dieu": 13,
+            "noi_dung": "Điều 13. Thu nhập từ chuyển nhượng bất động sản bao gồm thu nhập từ chuyển quyền sử dụng đất, chuyển nhượng quyền thuê đất; thu nhập từ cho thuê lại đất của doanh nghiệp kinh doanh bất động sản theo quy định của pháp luật về đất đai không phân biệt có hay không có kết cấu hạ tầng, công trình kiến trúc gắn liền với đất;",
+            "trang_pdf": 18,
+            "sha256_pdf": "7b2cbb3e817147a6e0c1bdb6d9324f0ba1945ff58d39c51d506a32991ac7eb05"
+          },
+          {
+            "dieu": 15,
+            "noi_dung": "a) Thu nhập của doanh nghiệp từ thực hiện dự án đầu tư mới tại địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn quy định tại Phụ lục ban hành kèm theo Nghị định này, khu kinh tế, khu công nghệ cao kể cả khu công nghệ thông tin tập trung được thành lập theo Quyết định của Thủ tướng Chính phủ; b) Thu nhập của doanh nghiệp từ thực hiện dự án đầu tư mới thuộc các lĩnh vực: Nghiên cứu khoa học và phát triển công nghệ;",
+            "trang_pdf": 20,
+            "sha256_pdf": "7b2cbb3e817147a6e0c1bdb6d9324f0ba1945ff58d39c51d506a32991ac7eb05"
+          },
+          {
+            "dieu": 17,
+            "noi_dung": "Điều 17. Giảm thuế đối với các trường hợp khác 1. Doanh nghiệp sản xuất, xây dựng, vận tải sử dụng từ 10 đến 100 lao động nữ, trong đó số lao động nữ chiếm trên 50% tổng số lao động có mặt thường xuyên hoặc sử dụng thường xuyên trên 100 lao động nữ mà số lao động nữ chiếm trên 30% tổng số lao động có mặt thường xuyên của doanh nghiệp được giảm thuế thu nhập doanh nghiệp bằng số chi thêm cho lao động nữ, gồm: a) Chi đào tạo lại nghề;",
+            "trang_pdf": 24,
+            "sha256_pdf": "7b2cbb3e817147a6e0c1bdb6d9324f0ba1945ff58d39c51d506a32991ac7eb05"
+          },
+          {
+            "dieu": 20,
+            "noi_dung": "Điều 20. Hiệu lực thi hành 1. Nghị định này có hiệu lực thi hành kể từ ngày 15 tháng 02 năm 2014 và áp dụng cho kỳ tính thuế từ năm 2014 trở đi.",
+            "trang_pdf": 28,
+            "sha256_pdf": "7b2cbb3e817147a6e0c1bdb6d9324f0ba1945ff58d39c51d506a32991ac7eb05"
+          }
+        ]
+      },
+      "ghi_chu": "Hết hiệu lực toàn bộ từ 15/12/2025 (thay thế bởi NĐ 320/2025/NĐ-CP).",
+      "slug": "218-2013-nd-cp",
+      "van": "c221345e8445cb80999cc2b8399a31a631df43ad893682cb45e7a313daafb95e",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "12/2015/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "218/2013/NĐ-CP",
+            "pham_vi": "sửa đổi, bổ sung một số điều về thuế TNDN (Điều 1)",
+            "tu_ngay": "2015-01-01",
+            "can_cu": "Điều 1 và khoản 1 Điều 6 Nghị định 12/2015/NĐ-CP"
+          }
+        ],
+        "bi_bai_bo_boi": [
+          {
+            "tu": "12/2015/NĐ-CP",
+            "quan_he": "bai_bo",
+            "so_hieu": "218/2013/NĐ-CP",
+            "pham_vi": "điểm n khoản 2 Điều 3 và điểm g khoản 2 Điều 9",
+            "tu_ngay": "2015-01-01",
+            "can_cu": "khoản 3 Điều 6 Nghị định 12/2015/NĐ-CP"
+          }
+        ],
+        "bi_thay_the_boi": [
+          {
+            "tu": "320/2025/NĐ-CP",
+            "quan_he": "thay_the",
+            "so_hieu": "218/2013/NĐ-CP",
+            "pham_vi": "toàn bộ",
+            "tu_ngay": "2025-12-15",
+            "can_cu": "điểm a khoản 2 Điều 24 Nghị định 320/2025/NĐ-CP"
+          }
+        ],
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "78/2014/TT-BTC",
+            "quan_he": "huong_dan",
+            "so_hieu": "218/2013/NĐ-CP"
+          }
+        ]
+      }
     },
     {
       "id": "vb:218-tb-tchq-2019",
@@ -100264,6 +101434,129 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:320-2025-nd-cp",
+      "so_hieu": "320/2025/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2025-12-15",
+      "hieu_luc_tu": "2025-12-15",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "thue/luat-thue",
+        "thue/mien-giam-hoan"
+      ],
+      "quan_he": {
+        "thay_the": [
+          {
+            "so_hieu": "218/2013/NĐ-CP",
+            "pham_vi": "toàn bộ",
+            "tu_ngay": "2025-12-15",
+            "can_cu": "điểm a khoản 2 Điều 24 Nghị định 320/2025/NĐ-CP"
+          },
+          {
+            "so_hieu": "12/2015/NĐ-CP",
+            "pham_vi": "toàn bộ phần quy định về thuế TNDN",
+            "tu_ngay": "2025-12-15",
+            "can_cu": "điểm c khoản 2 Điều 24 Nghị định 320/2025/NĐ-CP"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-320-2025-nd-cp-46841.htm",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/12/46841/60374-1-20251737-1738320-2025-nd-cp.pdf",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216219",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/12/320-ndcp.signed.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/320-2025-nd-cp.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF Công báo số 1737+1738 ngày 28-12-2025 có lớp chữ (raw/download/congbaocdn.chinhphu.vn/320-2025-nd-cp.pdf, 82 trang, SHA-256 3412b4c65ebca3190086e3ef580cc531aa54ef4f7271ebdab977d2eba0a2c68c, Phó Thủ tướng Hồ Đức Phớc ký, VPCP ký số 30-12-2025) và vanban.chinhphu.vn (docid=216219): ban hành 15-12-2025, hiệu lực thi hành từ ngày ký 15-12-2025 và áp dụng từ kỳ tính thuế TNDN năm 2025 (khoản 1 Điều 24, hướng dẫn Luật Thuế TNDN 67/2025/QH15 chưa mở mục riêng trong sổ); thay thế NĐ 218/2013/NĐ-CP, NĐ 91/2014/NĐ-CP, NĐ 12/2015/NĐ-CP và NĐ 57/2021/NĐ-CP (khoản 2 Điều 24). Đang còn hiệu lực (đã được NĐ 141/2026/NĐ-CP ngày 29-04-2026 bổ sung khoản 15 Điều 4 về miễn thuế cho doanh nghiệp doanh thu năm <= 01 tỷ đồng).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng 1. Phạm vi điều chỉnh a) Quy định chi tiết một số điều của Luật Thuế thu nhập doanh nghiệp, bao gồm: Điều 2; Điều 3; Điều 4; Điều 8; Điều 9; khoản 3 Điều 10; khoản 2 Điều 11; các khoản 2, 3 và 4 Điều 12; khoản 1 Điều 13; khoản 6 Điều 14; Điều 15; Điều 16; các khoản 1, 3 và 5 Điều 18; khoản 3 Điều 19;",
+            "trang_pdf": 1,
+            "sha256_pdf": "3412b4c65ebca3190086e3ef580cc531aa54ef4f7271ebdab977d2eba0a2c68c"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Người nộp thuế 1. Người nộp thuế theo quy định tại khoản 1 Điều 2 Luật Thuế thu nhập doanh nghiệp (sau đây gọi là doanh nghiệp) bao gồm: a) Doanh nghiệp được thành lập và hoạt động theo quy định của Luật Doanh nghiệp, Luật Đầu tư, Luật Kinh doanh bảo hiểm, Luật Chứng khoán, Luật Dầu khí, Luật Thương mại, Điều ước quốc tế và quy định tại các văn bản quy phạm pháp luật khác;",
+            "trang_pdf": 2,
+            "sha256_pdf": "3412b4c65ebca3190086e3ef580cc531aa54ef4f7271ebdab977d2eba0a2c68c"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Thu nhập chịu thuế 1. Thu nhập để xác định thu nhập chịu thuế bao gồm thu nhập từ hoạt động sản xuất, kinh doanh hàng hóa, dịch vụ quy định tại khoản 2 và thu nhập khác quy định tại khoản 3 Điều này.",
+            "trang_pdf": 4,
+            "sha256_pdf": "3412b4c65ebca3190086e3ef580cc531aa54ef4f7271ebdab977d2eba0a2c68c"
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Xác định lỗ và chuyển lỗ 1. Lỗ phát sinh trong kỳ tính thuế là số chênh lệch âm về thu nhập tính thuế chưa bao gồm các khoản lỗ được kết chuyển từ các năm trước chuyển sang. 2. Doanh nghiệp sau khi quyết toán thuế mà bị lỗ thì chuyển toàn bộ và liên tục số lỗ vào thu nhập chịu thuế những năm tiếp theo. Thời gian chuyển lỗ tính liên tục không quá 05 năm, kể từ năm tiếp theo năm phát sinh lỗ.",
+            "trang_pdf": 18,
+            "sha256_pdf": "3412b4c65ebca3190086e3ef580cc531aa54ef4f7271ebdab977d2eba0a2c68c"
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Các khoản chi không được trừ khi xác định thu nhập chịu thuế Các khoản chi không được trừ khi xác định thu nhập chịu thuế thực hiện theo quy định tại khoản 2 Điều 9 Luật Thuế thu nhập doanh nghiệp, cụ thể như sau: 1. Các khoản chi không đáp ứng đủ các điều kiện quy định tại khoản 1 Điều 9 của Nghị định này.",
+            "trang_pdf": 30,
+            "sha256_pdf": "3412b4c65ebca3190086e3ef580cc531aa54ef4f7271ebdab977d2eba0a2c68c"
+          },
+          {
+            "dieu": 13,
+            "noi_dung": "Điều 13. Thu nhập từ chuyển nhượng vốn 1. Thu nhập từ chuyển nhượng vốn của doanh nghiệp là thu nhập có được từ chuyển nhượng một phần hoặc toàn bộ số vốn của doanh nghiệp đã đầu tư cho một hoặc nhiều tổ chức, cá nhân khác (bao gồm cả trường hợp bán doanh nghiệp, chuyển nhượng quyền góp vốn và các hình thức chuyển nhượng vốn khác theo quy định của pháp luật), chuyển nhượng cổ phần của công ty không phải là công ty đại",
+            "trang_pdf": 49,
+            "sha256_pdf": "3412b4c65ebca3190086e3ef580cc531aa54ef4f7271ebdab977d2eba0a2c68c"
+          },
+          {
+            "dieu": 15,
+            "noi_dung": "Điều 15. Thu nhập từ chuyển nhượng bất động sản Thu nhập từ hoạt động chuyển nhượng bất động sản bao gồm: 1. Thu nhập từ chuyển nhượng quyền sử dụng đất, chuyển nhượng quyền thuê đất (bao gồm cả chuyển nhượng dự án gắn với chuyển nhượng quyền sử dụng đất, quyền thuê đất theo quy định của pháp luật).",
+            "trang_pdf": 53,
+            "sha256_pdf": "3412b4c65ebca3190086e3ef580cc531aa54ef4f7271ebdab977d2eba0a2c68c"
+          },
+          {
+            "dieu": 18,
+            "noi_dung": "Điều 18. Nguyên tắc, đối tượng áp dụng ưu đãi thuế thu nhập doanh nghiệp 1. Doanh nghiệp được hưởng ưu đãi thuế thu nhập doanh nghiệp theo ngành, nghề ưu đãi thuế thu nhập doanh nghiệp, địa bàn ưu đãi thuế thu nhập doanh nghiệp quy định tại Điều này. Mức ưu đãi thuế thu nhập doanh nghiệp thực hiện theo quy định tại Điều 19 và Điều 20 của Nghị định này.",
+            "trang_pdf": 61,
+            "sha256_pdf": "3412b4c65ebca3190086e3ef580cc531aa54ef4f7271ebdab977d2eba0a2c68c"
+          },
+          {
+            "dieu": 21,
+            "noi_dung": "Điều 21. Các trường hợp miễn thuế, giảm thuế khác 1. Doanh nghiệp sản xuất, xây dựng, vận tải (trừ đơn vị sự nghiệp, văn phòng thuộc các tập đoàn, tổng công ty không trực tiếp sản xuất, kinh doanh) sử dụng từ 10 đến 100 lao động nữ, trong đó số lao động nữ chiếm trên 50% tổng số lao động có mặt thường xuyên hoặc sử dụng thường xuyên trên 100 lao động nữ mà số lao động nữ chiếm trên 30% tổng số lao động có mặt thường xuyên của doanh nghiệp, được",
+            "trang_pdf": 70,
+            "sha256_pdf": "3412b4c65ebca3190086e3ef580cc531aa54ef4f7271ebdab977d2eba0a2c68c"
+          },
+          {
+            "dieu": 25,
+            "noi_dung": "Điều 25. Điều khoản chuyển tiếp 1. Doanh nghiệp có dự án đầu tư mới trước ngày Luật Thuế thu nhập doanh nghiệp có hiệu lực còn đang trong thời gian hưởng ưu đãi thuế thu nhập doanh nghiệp, kể cả trường hợp dự án đầu tư mới chưa được hưởng ưu đãi theo quy định của các văn bản quy phạm pháp luật về thuế thu nhập doanh nghiệp trước thời điểm Nghị định này có hiệu lực thi hành, thì được hưởng ưu đãi cho thời gian còn lại theo quy định của các văn",
+            "trang_pdf": 80,
+            "sha256_pdf": "3412b4c65ebca3190086e3ef580cc531aa54ef4f7271ebdab977d2eba0a2c68c"
+          }
+        ]
+      },
+      "ghi_chu": "Còn hiệu lực (áp dụng từ kỳ tính thuế TNDN năm 2025, hướng dẫn Luật Thuế TNDN 67/2025/QH15; được sửa đổi bổ sung bởi NĐ 141/2026/NĐ-CP). Lưu ý: còn quy định chứng từ thanh toán không dùng tiền mặt từ 05 triệu đồng tại điểm c khoản 1 Điều 9.",
+      "slug": "320-2025-nd-cp",
+      "van": "502699a4572260abea39a7f2918722b41a2a0a3fd1b969c29b8352baf16cfe61",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:3207-tb-tchq-2018",
       "so_hieu": "3207/TB-TCHQ/2018",
       "loai": "THONG_BAO",
@@ -110457,6 +111750,117 @@
       "ghi_chu": "Nạp từ nhu cầu khách tra (issue [miss] #411). Lĩnh vực chứng khoán, đã hết hiệu lực.",
       "slug": "36-2017-tt-btc",
       "van": "f0b5e714485d8709462cb8ebbea27c248fe63b647b982d8bc912b640bd9faec8",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:36-2019-tt-bct",
+      "so_hieu": "36/2019/TT-BCT",
+      "loai": "THONG_TU",
+      "ten": "Quy định quản lý chất lượng sản phẩm, hàng hóa thuộc trách nhiệm quản lý của Bộ Công Thương",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2019-11-29",
+      "hieu_luc_tu": "2020-01-15",
+      "het_hieu_luc_tu": "2026-07-01",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bct",
+        "kiem-tra-chuyen-nganh/khung-chat-luong"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "05/2007/QH12",
+          "132/2008/NĐ-CP",
+          "74/2018/NĐ-CP"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2019-tt-bct-30427.htm",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2019/11/30427/29425-1-202061-6236-2019-tt-bct.pdf",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/-thong-tu-quy-dinh-quan-ly-chat-luong-san-pham-hang-hoa-thuo.html",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/36-2019-tt-bct.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF Công báo số 61+62 năm 2020 có lớp chữ (raw/download/congbaocdn.chinhphu.vn/36-2019-tt-bct.pdf, 22 trang, SHA-256 4bce2b0f38979103b344bbf4a9afe0517a5dc9496e395a094dd3e179d0728eba, Bộ trưởng Trần Tuấn Anh ký), moit.gov.vn và Thông tư 34/2026/TT-BCT trên phapluat.gov.vn (c07c6060-7ab2-11f1-9a13-eb79261d7dc9): ban hành 29-11-2019, hiệu lực từ 15-01-2020 (Điều 20, thay thế TT 48/2011/TT-BCT chưa mở mục riêng). Đã hết hiệu lực toàn bộ từ ngày 01-07-2026 do bị bãi bỏ/thay thế theo Thông tư 34/2026/TT-BCT ngày 30-06-2026.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định về quản lý chất lượng đối với sản phẩm, hàng hóa thuộc trách nhiệm quản lý của Bộ Công Thương quy định tại Điều 70 Luật Chất lượng Sản phẩm, hàng hóa và khoản 14, Điều 1 Nghị định số 74/2018/NĐ-CP ngày 15 tháng 5 năm 2018 của Chính phủ.",
+            "trang_pdf": 2,
+            "sha256_pdf": "4bce2b0f38979103b344bbf4a9afe0517a5dc9496e395a094dd3e179d0728eba"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng 1. Các cơ quan quản lý nhà nước về chất lượng sản phẩm, hàng hóa thuộc trách nhiệm quản lý của Bộ Công Thương. 2. Các tổ chức, cá nhân sản xuất, kinh doanh, nhập khẩu, xuất khẩu sản phẩm, hàng hóa thuộc trách nhiệm quản lý của Bộ Công Thương. 3. Các tổ chức đánh giá sự phù hợp có đủ điều kiện, nhu cầu tham gia hoạt động đánh giá sự phù hợp về chất lượng sản phẩm, hàng hóa thuộc trách nhiệm quản lý của Bộ Công Thương.",
+            "trang_pdf": 2,
+            "sha256_pdf": "4bce2b0f38979103b344bbf4a9afe0517a5dc9496e395a094dd3e179d0728eba"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Phân loại sản phẩm, hàng hóa 1. Sản phẩm, hàng hóa thuộc Danh mục sản phẩm, hàng hóa nhóm 2 thuộc trách nhiệm quản lý của Bộ Công Thương được quy định theo từng thời kỳ. 2. Sản phẩm, hàng hóa được quản lý theo quy chuẩn kỹ thuật quốc gia. 3. Sản phẩm, hàng hóa được quản lý theo tiêu chuẩn công bố áp dụng.",
+            "trang_pdf": 2,
+            "sha256_pdf": "4bce2b0f38979103b344bbf4a9afe0517a5dc9496e395a094dd3e179d0728eba"
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Nội dung quản lý chất lượng sản phẩm, hàng hóa 1. Quản lý chất lượng hàng hóa nhập khẩu. Việc quản lý chất lượng hàng hóa nhập khẩu thực hiện theo quy định tại Mục 4 Chương III Luật Chất lượng sản phẩm, hàng hóa, Mục 2 Chương II Nghị định số 132/2008/NĐ-CP ngày 31 tháng 12 năm 2008 được sửa đổi, bổ sung tại Nghị định số 74/2018/NĐ-CP ngày 15 tháng 5 năm 2018 và Nghị định số 154/2018/NĐ-CP ngày 09 tháng 11 năm 2018 của Chính phủ.",
+            "trang_pdf": 3,
+            "sha256_pdf": "4bce2b0f38979103b344bbf4a9afe0517a5dc9496e395a094dd3e179d0728eba"
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Tổ chức đánh giá sự phù hợp sản phẩm, hàng hóa 1. Các tổ chức đánh giá sự phù hợp tham gia hoạt động thử nghiệm, chứng nhận, kiểm định, giám định phục vụ công bố hợp chuẩn đối với sản phẩm hàng hóa được quản lý trên cơ sở tiêu chuẩn công bố áp dụng hoặc phục vụ công bố hợp quy đối với sản phẩm, hàng hóa thuộc Danh mục sản phẩm hàng hóa nhóm 2 và sản phẩm, hàng hóa quản lý bằng quy chuẩn kỹ thuật thuộc trách nhiệm của Bộ Công Thương, bao",
+            "trang_pdf": 5,
+            "sha256_pdf": "4bce2b0f38979103b344bbf4a9afe0517a5dc9496e395a094dd3e179d0728eba"
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Trình tự, thủ tục chỉ định tổ chức đánh giá sự phù hợp 1. Trình tự, thủ tục chỉ định tổ chức đánh giá sự phù hợp thực hiện theo quy định tại Nghị định số 74/2018/NĐ-CP ngày 15 tháng 5 năm 2018 của Chính phủ được sửa đổi, bổ sung tại Nghị định số 154/2018/NĐ-CP ngày 09 tháng 11 năm 2018 của Chính phủ. 2. Quy trình đánh giá chỉ định tổ chức đánh giá sự phù hợp được quy định chi tiết tại Phụ lục I của Thông tư này.",
+            "trang_pdf": 6,
+            "sha256_pdf": "4bce2b0f38979103b344bbf4a9afe0517a5dc9496e395a094dd3e179d0728eba"
+          },
+          {
+            "dieu": 13,
+            "noi_dung": "Điều 13. Trách nhiệm của Vụ Khoa học và Công nghệ 1. Tham mưu Bộ trưởng Bộ Công Thương thực hiện chức năng đầu mối quản lý nhà nước về chất lượng sản phẩm, hàng hóa.",
+            "trang_pdf": 7,
+            "sha256_pdf": "4bce2b0f38979103b344bbf4a9afe0517a5dc9496e395a094dd3e179d0728eba"
+          },
+          {
+            "dieu": 15,
+            "noi_dung": "Điều 15. Cục Kỹ thuật an toàn và Môi trường công nghiệp 1. Tổ chức thực hiện việc kiểm tra chất lượng đối với sản phẩm, hàng hóa nhóm 2 nhập khẩu là máy, thiết bị đặc thù công nghiệp nêu tại Mục II Phụ lục Danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý của Bộ Công Thương ban hành kèm theo Thông tư số 33/2017/TT-BCT ngày 28 tháng 12 năm 2017.",
+            "trang_pdf": 8,
+            "sha256_pdf": "4bce2b0f38979103b344bbf4a9afe0517a5dc9496e395a094dd3e179d0728eba"
+          },
+          {
+            "dieu": 17,
+            "noi_dung": "Điều 17. Trách nhiệm của Sở Công Thương 1. Cấp thông báo tiếp nhận hồ sơ công bố hợp quy và quản lý hồ sơ công bố hợp quy đối với sản phẩm, hàng hóa. 2. Kiểm tra việc tuân thủ các quy định về quản lý chất lượng sản phẩm, hàng hóa tại các doanh nghiệp trên địa bàn quản lý.",
+            "trang_pdf": 9,
+            "sha256_pdf": "4bce2b0f38979103b344bbf4a9afe0517a5dc9496e395a094dd3e179d0728eba"
+          },
+          {
+            "dieu": 20,
+            "noi_dung": "Điều 20. Hiệu lực thi hành Thông tư này có hiệu lực thi hành kể từ ngày 15 tháng 01 năm 2020 và thay thế Thông tư số 48/2011/TT-BCT ngày 30 tháng 12 năm 2011 của Bộ trưởng Bộ Công Thương quy định quản lý chất lượng sản phẩm, hàng hóa nhóm 2 thuộc phạm vi quản lý của Bộ Công Thương.",
+            "trang_pdf": 10,
+            "sha256_pdf": "4bce2b0f38979103b344bbf4a9afe0517a5dc9496e395a094dd3e179d0728eba"
+          }
+        ]
+      },
+      "ghi_chu": "Hết hiệu lực từ 01/07/2026 (bị thay thế bởi Thông tư 34/2026/TT-BCT ngày 30/06/2026).",
+      "slug": "36-2019-tt-bct",
+      "van": "a0c37c814ad293ace5aaaa2cea25ba21f963e70548a65cfd296f74ef78a7b71a",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -129464,6 +130868,89 @@
       }
     },
     {
+      "id": "vb:45-2016-nd-cp",
+      "so_hieu": "45/2016/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 127/2013/NĐ-CP ngày 15 tháng 10 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính và cưỡng chế thi hành quyết định hành chính trong lĩnh vực hải quan",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2016-05-26",
+      "hieu_luc_tu": "2016-08-01",
+      "het_hieu_luc_tu": "2020-12-10",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "xu-phat"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "54/2014/QH13",
+          "15/2012/QH13"
+        ],
+        "sua_doi": [
+          {
+            "so_hieu": "127/2013/NĐ-CP",
+            "pham_vi": "sửa đổi, bổ sung một số điều (Điều 1, Điều 2)",
+            "tu_ngay": "2016-08-01",
+            "can_cu": "Điều 1, Điều 2 và Điều 3 Nghị định 45/2016/NĐ-CP"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-45-2016-nd-cp-19719.htm",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://phapluat.gov.vn/legal-documents/105676",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/g7.cdnchinhphu.vn/45-2016-nd-cp.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF Công báo số 371+372 ngày 01-06-2016 có lớp chữ (raw/download/g7.cdnchinhphu.vn/45-2016-nd-cp.pdf, 24 trang, SHA-256 c841c1b7fd74c3c373cfbe222749e6454fc24f9a6dea0f9325a8259a528ba668) và phapluat.gov.vn (105676): ban hành 26-05-2016, hiệu lực từ 01-08-2016 (Điều 3), sửa đổi, bổ sung NĐ 127/2013/NĐ-CP. Đã hết hiệu lực toàn bộ từ 10-12-2020 theo NĐ 128/2020/NĐ-CP.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Sửa đổi, bổ sung một số Điều của Nghị định số 127/2013/NĐ-CP ngày 15 tháng 10 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính và cưỡng chế thi hành quyết định hành chính trong lĩnh vực hải quan 1. Sửa đổi, bổ sung Điều 4 như sau: “Điều 4. Hình thức xử phạt, biện pháp khắc phục hậu quả 1. Đối với mỗi hành vi vi phạm hành chính trong lĩnh vực hải quan, tổ chức, cá nhân bị áp dụng một trong các hình thức xử phạt chính là cảnh cáo",
+            "trang_pdf": 1,
+            "sha256_pdf": "c841c1b7fd74c3c373cfbe222749e6454fc24f9a6dea0f9325a8259a528ba668"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Bãi bỏ Điều 23 Nghị định số 127/2013/NĐ-CP ngày 15 tháng 10 năm 2013 của Chính phủ.",
+            "trang_pdf": 23,
+            "sha256_pdf": "c841c1b7fd74c3c373cfbe222749e6454fc24f9a6dea0f9325a8259a528ba668"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Hiệu lực thi hành Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 8 năm 2016.",
+            "trang_pdf": 23,
+            "sha256_pdf": "c841c1b7fd74c3c373cfbe222749e6454fc24f9a6dea0f9325a8259a528ba668"
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Điều khoản chuyển tiếp Đối với hành vi vi phạm hành chính trong lĩnh vực hải quan xảy ra trước ngày Nghị định này có hiệu lực thi hành nhưng sau đó mới bị phát hiện hoặc đang xem xét, giải quyết thì áp dụng các quy định có lợi cho tổ chức, cá nhân vi phạm.",
+            "trang_pdf": 24,
+            "sha256_pdf": "c841c1b7fd74c3c373cfbe222749e6454fc24f9a6dea0f9325a8259a528ba668"
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Trách nhiệm hướng dẫn, thi hành 1. Bộ Tài chính hướng dẫn, tổ chức thi hành Nghị định này và phối hợp với các cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị - xã hội, tổ chức xã hội, tổ chức xã hội - nghề nghiệp tuyên truyền, giáo dục và vận động nhân dân thực hiện, giám sát việc thi hành Nghị định này.",
+            "trang_pdf": 24,
+            "sha256_pdf": "c841c1b7fd74c3c373cfbe222749e6454fc24f9a6dea0f9325a8259a528ba668"
+          }
+        ]
+      },
+      "ghi_chu": "Hết hiệu lực toàn bộ từ 10/12/2020 (cùng NĐ 127/2013/NĐ-CP được thay thế bởi NĐ 128/2020/NĐ-CP).",
+      "slug": "45-2016-nd-cp",
+      "van": "2390335d5dd7dc48264e03d48f1a6e06d65a096a29234330d90bc2387c5dd85e",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:45-2016-tt-btc",
       "so_hieu": "45/2016/TT-BTC",
       "loai": "THONG_TU",
@@ -141923,6 +143410,11 @@
             "pham_vi": "Quy định chi tiết quản lý hải quan đối với hàng hóa XNK qua nền tảng thương mại điện tử"
           },
           {
+            "tu": "45/2016/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "54/2014/QH13"
+          },
+          {
             "tu": "49/2015/TT-BTC",
             "quan_he": "huong_dan",
             "so_hieu": "54/2014/QH13"
@@ -146668,6 +148160,108 @@
       "van": "11580abe762952943e5bf6536b0ff2f2c7cfbaac26c4cb4267041174efa98c96",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:58-2012-tt-btc",
+      "so_hieu": "58/2012/TT-BTC",
+      "loai": "THONG_TU",
+      "ten": "Hướng dẫn thực hiện Quyết định số 05/2012/QĐ-TTg ngày 19/01/2012 của Thủ tướng Chính phủ về việc thí điểm hoàn thuế giá trị gia tăng đối với hàng hoá của người nước ngoài mua tại Việt Nam mang theo khi xuất cảnh qua cửa khẩu sân bay quốc tế Nội Bài và sân bay quốc tế Tân Sơn Nhất",
+      "co_quan": "BTC",
+      "ngay_ban_hanh": "2012-04-12",
+      "hieu_luc_tu": "2012-06-01",
+      "het_hieu_luc_tu": "2014-07-01",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "thue/mien-giam-hoan",
+        "hai-quan/thu-tuc"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "05/2012/QĐ-TTg"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=159472",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/vanban.chinhphu.vn/58-2012-tt-btc.txt",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn nguồn bậc A từ Cổng TTĐT Chính phủ (vanban.chinhphu.vn docid=159472, HTML SHA-256 c99d1c1e0b08fb67d50a2d7ecb744a187f1a0d1ada6e8bde6f6a695302db98fe, bản chữ sạch SHA-256 fd04bc278c7127fe86e477bff5350bc80b15185f31257e0bb18a85e21572465c, Thứ trưởng Đỗ Hoàng Anh Tuấn ký): ban hành 12-04-2012, hiệu lực từ 01-06-2012 (riêng Điều 9, 10, 15–21 từ 01-07-2012). Được đính chính bởi QĐ 1317/QĐ-BTC và hết hiệu lực toàn bộ từ 01-07-2014 khi Thông tư 72/2014/TT-BTC thay thế (khoản 1 Điều 25).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh, đối tượng áp dụng 1. Phạm vi điều chỉnh: Thông tư này hướng dẫn thực hiện một số nội dung về thí điểm hoàn thuế giá trị gia tăng đối với hàng hoá của người nước ngoài mua tại Việt Nam mang theo khi xuất cảnh qua cửa khẩu sân bay quốc tế Nội Bài và sân bay quốc tế Tân Sơn Nhất theo quy định tại Quyết định số 05/2012/QĐ-TTg (sau đây gọi tắt là hoàn thuế giá trị gia tăng cho người nước ngoài). 2. Đối tượng áp dụng:",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Nguyên tắc tiến hành thủ tục hải quan, kiểm tra, giám sát hải quan, quản lý thuế Việc kiểm tra thực tế hàng hóa, giám sát hải quan, quản lý thuế đối với việc thí điểm hoàn thuế giá trị gia tăng cho người nước ngoài được thực hiện theo nguyên tắc quy định tại Điều 3 Nghị định số 154 /2005/NĐ-CP ngày 15 tháng 12 năm 2005 của Chính phủ quy định về thủ tục hải quan, chế độ kiểm tra, giám sát hải quan;",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3 . Quyền , nghĩa vụ của người nước ngoài 1. Đượ c hoàn thuế giá trị gia tăng đối với hàng hoá đáp ứng các điều kiện quy định tại Điều 3 Quyết định số 05/2012/QĐ-TTg. 2. Được hướng dẫn, cung cấp thông tin, tài liệu có liên quan để thực hiện nghĩa vụ, quyền lợi về thuế.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Quyền, nghĩa vụ của doanh nghiệp bán hàng thí điểm 1. Được áp dụng các hình thức tuyên truyền, quảng cáo bán hàng thí điểm hoàn thuế giá trị gia tăng cho người nước ngoài xuất cảnh. 2. Đăng ký việc bán hàng thí điểm đúng địa chỉ và chịu trách nhiệm trước pháp luật về việc đăng ký bán hàng thí điểm.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Quyền, nghĩa vụ của ngân hàng thương mại 1. Được cơ quan hải quan, cơ quan thuế hướng dẫn việc triển khai thực hiện thí điểm hoàn thuế giá trị gia tăng cho người nước ngoài.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Trách nhiệm, quyền hạn của cơ quan hải quan 1. Tuyên truyền, phổ biến, hướng dẫn, giải thích, cung cấp thông tin liên quan đến việc thí điểm hoàn thuế giá trị gia tăng cho người nước ngoài. 2. Kiểm tra hộ chiếu hoặc giấy tờ nhập xuất cảnh , hoá đơn kiêm tờ khai hoàn thuế, kiểm tra hàng hoá người nước ngoài xuất trình tại quầy kiểm tra hóa đơn kiêm tờ khai hoàn thuế .",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7 . Trách nhiệm , quyền hạn của cơ quan thuế 1. Hỗ trợ, tuyên truyền, phổ biến, hướng dẫn, giải thích, cung cấp thông tin liên quan đến việc thí điểm hoàn thuế giá trị gia tăng cho người nước ngoài. 2. Tiếp nhận hồ sơ, lựa chọn doanh nghiệp bán hàng thí điểm theo đúng quy định tại Quyết định số 05/2012/QĐ-TTg và hướng dẫn tại Thông tư này.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Trách nhiệm , quyền hạn của Kho bạc Nhà nước 1. Chuyển cho ngân hàng thương mại số tiền thuế giá trị gia tăng ngân hàng thương mại đã ứng trước và tiền phí dịch vụ hoàn thuế ngân hàng thương mại được hưởng theo hướng dẫn tại Thông tư này.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 9,
+            "noi_dung": "Điều 9 . Hàng hoá được hoàn thuế giá trị gia tăng Hàng hoá được hoàn thuế giá trị gia tăng là hàng hóa đáp ứng quy định tại Điều 3 Quyết định số 05/2012/QĐ-TTg, trong đó:",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10 . Phí dịch vụ hoàn thuế, số tiền được hoàn thuế, đồng tiền hoàn thuế: 1. Phí dịch vụ hoàn thuế ngân hàng thương mại được hưởng bằng 15% (mười lăm phần trăm)/tổng số tiền thuế giá trị gia tăng của số hàng hóa đủ điều kiện được hoàn thuế người nước ngoài mang theo khi xuất cảnh tại sân bay quốc tế Nội Bài hoặc sân bay quốc tế Tân Sơn Nhất.",
+            "trang_pdf": 1
+          }
+        ]
+      },
+      "ghi_chu": "Hết hiệu lực từ 01/07/2014 (bị thay thế bởi Thông tư 72/2014/TT-BTC).",
+      "slug": "58-2012-tt-btc",
+      "van": "b51701ef1aba3b9f3f1ff3a6549b37261c59161a99f9f9128540dd74d9ce347f",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "1317/QĐ-BTC",
+            "quan_he": "sua_doi",
+            "so_hieu": "58/2012/TT-BTC",
+            "pham_vi": "đính chính một số nội dung kỹ thuật tại Thông tư 58/2012/TT-BTC",
+            "tu_ngay": "2012-06-01",
+            "can_cu": "Điều 1 và Điều 2 Quyết định 1317/QĐ-BTC"
+          }
+        ]
+      }
     },
     {
       "id": "vb:58-2015-ttlt-bct-bkhcn",
@@ -163795,6 +165389,11 @@
             "tu": "32/2022/TT-BNNPTNT",
             "quan_he": "huong_dan",
             "so_hieu": "74/2018/NĐ-CP"
+          },
+          {
+            "tu": "36/2019/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "74/2018/NĐ-CP"
           }
         ],
         "bi_bai_bo_boi": [
@@ -166041,6 +167640,107 @@
       "ghi_chu": "Nạp đợt \"làm tất\" 6/11 (#87 P1/P2 + #209). CẢNH BÁO NHẪM: issue #87 gán \"78/2014/NĐ-CP — Vận chuyển hàng hóa XNK (sửa bởi 59/2018, 160/2023?)\" — SAI; đây là NĐ về giải thưởng KHCN. Hệ thống quốc gia KHÔNG cho thấy 59/2018/NĐ-CP hay 160/2023/NĐ-CP sửa NĐ này (chỉ có 60/2019/NĐ-CP). Thủ tục TTHC đối với hàng XNK, quá cảnh và phương tiện vận tải xuất nhập cảnh hiện tập trung tại NĐ 336/2026/NĐ-CP (22/8/2026, HL 15/10/2026, thay NĐ 85/2019/NĐ-CP) — nếu cần VB vận tải gốc cũ phải săn riêng, lượt này không xác định được số hiệu. Liên quan XNK: không liên quan; gắn nhãn quan-ly-ngoai-thuong tạm để theo mẫu sổ, nên bỏ khi hợp nhất.",
       "slug": "78-2014-nd-cp",
       "van": "8e957c1f52dfef226a21f2fce1f29c3a0786c2170feb4b1454a2541beeb742f7",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:78-2014-tt-btc",
+      "so_hieu": "78/2014/TT-BTC",
+      "loai": "THONG_TU",
+      "ten": "Hướng dẫn thi hành Nghị định số 218/2013/NĐ-CP ngày 26/12/2013 của Chính phủ quy định và hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp",
+      "co_quan": "BTC",
+      "ngay_ban_hanh": "2014-06-18",
+      "hieu_luc_tu": "2014-08-02",
+      "het_hieu_luc_tu": "2026-03-12",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "thue/luat-thue",
+        "thue/mien-giam-hoan"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "218/2013/NĐ-CP"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-78-2014-tt-btc-8165.htm",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/g7.cdnchinhphu.vn/78-2014-tt-btc.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF Công báo số 657+658 ngày 10-07-2014 có lớp chữ (raw/download/g7.cdnchinhphu.vn/78-2014-tt-btc.pdf, 82 trang, SHA-256 95b27c30902f614aecd4fb38a40a92729ddf9e0b7c73b04f006238cdd1e379ed, Thứ trưởng Đỗ Hoàng Anh Tuấn ký): ban hành 18-06-2014, hiệu lực từ 02-08-2014 áp dụng từ kỳ tính thuế 2014 (Điều 23). Được sửa đổi qua các TT 119/2014/TT-BTC, 151/2014/TT-BTC, 96/2015/TT-BTC, 25/2018/TT-BTC; đã hết hiệu lực toàn bộ từ 12-03-2026 khi Thông tư 20/2026/TT-BTC hướng dẫn Luật Thuế TNDN 67/2025/QH15 và NĐ 320/2025/NĐ-CP thay thế.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này hướng dẫn thi hành Nghị định số 218/2013/NĐ-CP ngày 26/12/2013 của Chính phủ quy định chi tiết một số điều của Luật Thuế thu nhập doanh nghiệp và Luật sửa đổi, bổ sung một số điều của Luật Thuế thu nhập doanh nghiệp.",
+            "trang_pdf": 1,
+            "sha256_pdf": "95b27c30902f614aecd4fb38a40a92729ddf9e0b7c73b04f006238cdd1e379ed"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Người nộp thuế 1. Người nộp thuế thu nhập doanh nghiệp là tổ chức hoạt động sản xuất, kinh doanh hàng hóa, dịch vụ có thu nhập chịu thuế (sau đây gọi là doanh nghiệp), bao gồm: a) Doanh nghiệp được thành lập và hoạt động theo quy định của Luật Doanh nghiệp, Luật Đầu tư, Luật các tổ chức tín dụng, Luật Kinh doanh bảo hiểm, Luật Chứng khoán, Luật Dầu khí, Luật Thương mại và các văn bản quy phạm pháp luật khác dưới các hình thức: Công ty cổ",
+            "trang_pdf": 1,
+            "sha256_pdf": "95b27c30902f614aecd4fb38a40a92729ddf9e0b7c73b04f006238cdd1e379ed"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Phương pháp tính thuế 1. Số thuế thu nhập doanh nghiệp phải nộp trong kỳ tính thuế bằng thu nhập tính thuế nhân với thuế suất.",
+            "trang_pdf": 2,
+            "sha256_pdf": "95b27c30902f614aecd4fb38a40a92729ddf9e0b7c73b04f006238cdd1e379ed"
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Thu nhập khác Thu nhập khác là các khoản thu nhập chịu thuế trong kỳ tính thuế mà khoản thu nhập này không thuộc các ngành nghề, lĩnh vực kinh doanh ghi trong đăng ký kinh doanh của doanh nghiệp. Thu nhập khác bao gồm các khoản thu nhập sau: 1. Thu nhập từ chuyển nhượng vốn, chuyển nhượng chứng khoán theo hướng dẫn tại Chương IV Thông tư này. 2. Thu nhập từ chuyển nhượng bất động sản theo hướng dẫn tại Chương V Thông tư này.",
+            "trang_pdf": 28,
+            "sha256_pdf": "95b27c30902f614aecd4fb38a40a92729ddf9e0b7c73b04f006238cdd1e379ed"
+          },
+          {
+            "dieu": 9,
+            "noi_dung": "Điều 9. Xác định lỗ và chuyển lỗ 1. Lỗ phát sinh trong kỳ tính thuế là số chênh lệch âm về thu nhập tính thuế chưa bao gồm các khoản lỗ được kết chuyển từ các năm trước chuyển sang. 2. Doanh nghiệp sau khi quyết toán thuế mà bị lỗ thì chuyển toàn bộ và liên tục số lỗ vào thu nhập (thu nhập chịu thuế đã trừ thu nhập miễn thuế) của những năm tiếp theo. Thời gian chuyển lỗ tính liên tục không quá 5 năm, kể từ năm tiếp sau năm phát sinh lỗ.",
+            "trang_pdf": 39,
+            "sha256_pdf": "95b27c30902f614aecd4fb38a40a92729ddf9e0b7c73b04f006238cdd1e379ed"
+          },
+          {
+            "dieu": 12,
+            "noi_dung": "Điều 12. Nguyên tắc xác định Doanh nghiệp nộp thuế tại nơi có trụ sở chính. Trường hợp doanh nghiệp có cơ sở sản xuất (bao gồm cả cơ sở gia công, lắp ráp) hạch toán phụ thuộc hoạt động tại địa bàn tỉnh, thành phố trực thuộc Trung ương khác với địa bàn nơi doanh nghiệp đóng trụ sở chính thì số thuế được tính nộp ở nơi có trụ sở chính và ở nơi có cơ sở sản xuất.",
+            "trang_pdf": 44,
+            "sha256_pdf": "95b27c30902f614aecd4fb38a40a92729ddf9e0b7c73b04f006238cdd1e379ed"
+          },
+          {
+            "dieu": 14,
+            "noi_dung": "Điều 14. Thu nhập từ chuyển nhượng vốn 1. Phạm vi áp dụng: Thu nhập từ chuyển nhượng vốn của doanh nghiệp là thu nhập có được từ chuyển nhượng một phần hoặc toàn bộ số vốn của doanh nghiệp đã đầu tư cho một hoặc nhiều tổ chức, cá nhân khác (bao gồm cả trường hợp bán doanh nghiệp). Thời điểm xác định thu nhập từ chuyển nhượng vốn là thời điểm chuyển quyền sở hữu vốn.",
+            "trang_pdf": 45,
+            "sha256_pdf": "95b27c30902f614aecd4fb38a40a92729ddf9e0b7c73b04f006238cdd1e379ed"
+          },
+          {
+            "dieu": 17,
+            "noi_dung": "Điều 17. Căn cứ tính thuế Căn cứ tính thuế thu nhập từ chuyển nhượng bất động sản là thu nhập tính thuế và thuế suất. Thu nhập tính thuế bằng (=) thu nhập chịu thuế trừ (-) các khoản lỗ của hoạt động chuyển nhượng bất động sản của các năm trước (nếu có). 1. Thu nhập chịu thuế.",
+            "trang_pdf": 50,
+            "sha256_pdf": "95b27c30902f614aecd4fb38a40a92729ddf9e0b7c73b04f006238cdd1e379ed"
+          },
+          {
+            "dieu": 19,
+            "noi_dung": "Điều 19. Thuế suất ưu đãi 1. Thuế suất ưu đãi 10% trong thời hạn mười lăm năm (15 năm) áp dụng đối với: a) Thu nhập của doanh nghiệp từ thực hiện dự án đầu tư mới tại: địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn quy định tại Phụ lục ban hành kèm",
+            "trang_pdf": 63,
+            "sha256_pdf": "95b27c30902f614aecd4fb38a40a92729ddf9e0b7c73b04f006238cdd1e379ed"
+          },
+          {
+            "dieu": 23,
+            "noi_dung": "Điều 23. Hiệu lực thi hành 1. Thông tư này có hiệu lực từ ngày 02 tháng 8 năm 2014 và áp dụng cho kỳ tính thuế thu nhập doanh nghiệp từ năm 2014 trở đi.",
+            "trang_pdf": 70,
+            "sha256_pdf": "95b27c30902f614aecd4fb38a40a92729ddf9e0b7c73b04f006238cdd1e379ed"
+          }
+        ]
+      },
+      "ghi_chu": "Hết hiệu lực toàn bộ từ 12/03/2026 (bị thay thế bởi Thông tư 20/2026/TT-BTC hướng dẫn NĐ 320/2025/NĐ-CP).",
+      "slug": "78-2014-tt-btc",
+      "van": "ed91918fcfa40c8280bfa9c8adbf21fdf06a96f14f4620683fc51f5e615fd4fe",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -175256,6 +176956,112 @@
       "van": "81d45cf1249f682c9c91f28b49cf658236f46d09571f36912cb5ffbac9bde708",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:97-2007-nd-cp",
+      "so_hieu": "97/2007/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định việc xử lý vi phạm hành chính và cưỡng chế thi hành quyết định hành chính trong lĩnh vực hải quan",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2007-06-07",
+      "hieu_luc_tu": "2007-07-01",
+      "het_hieu_luc_tu": "2013-12-15",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "xu-phat"
+      ],
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=27058",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/vanban.chinhphu.vn/97-2007-nd-cp.txt",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn nguồn bậc A từ Cổng TTĐT Chính phủ (vanban.chinhphu.vn docid=27058, HTML SHA-256 6af919de67dd09417b776d53ad578e983b112ac5eb0d3700f7e02193bd7c3d01, bản chữ sạch SHA-256 23b693e0c8eeabe01766dc41b0daee63e3aeabcc59b4d01bf7edca553089e981, Thủ tướng Nguyễn Tấn Dũng ký): ban hành 07-06-2007, hiệu lực từ 01-07-2007 (khoản 1 Điều 55, bãi bỏ NĐ 138/2004/NĐ-CP chưa mở mục riêng trong sổ). Được sửa đổi, bổ sung một số điều bởi NĐ 18/2009/NĐ-CP và hết hiệu lực toàn bộ từ ngày 15-12-2013 do bị bãi bỏ theo khoản 2 Điều 70 NĐ 127/2013/NĐ-CP.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi và đối tượng áp dụng 1. Chương này quy định việc xử phạt vi phạm hành chính đối với cá nhân, tổ chức có hành vi cố ý hoặc vô ý vi phạm các quy định quản lý nhà nước về hải quan và vi phạm pháp luật về thuế đối với hàng hoá xuất khẩu, nhập khẩu (sau đây gọi chung là lĩnh vực hải quan) mà không phải là tội phạm; xử lý vi phạm đối với cơ quan hải quan và công chức hải quan.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Nguyên tắc xử phạt vi phạm hành chính trong lĩnh vực hải quan 1. Mọi hành vi vi phạm hành chính trong lĩnh vực hải quan (sau đây gọi chung là vi phạm hành chính) phải được phát hiện kịp thời và phải bị đình chỉ ngay. Việc xử phạt vi phạm hành chính phải được tiến hành kịp thời, công minh, triệt để. Mọi hậu quả do vi phạm hành chính gây ra phải được khắc phục theo đúng quy định của pháp luật.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Các tình tiết giảm nhẹ 1. Vi phạm lần đầu. 2. Tang vật vi phạm có trị giá nhỏ hơn mức tiền phạt tối thiểu của khung tiền phạt đối với hành vi vi phạm. 3. Người vi phạm hành chính đã ngăn chặn, làm giảm bớt tác hại của vi phạm hoặc đã tự nguyện khai báo và khắc phục hậu quả, bồi thường thiệt hại. 4. Vi phạm trong tình trạng bị kích động về tinh thần do hành vi trái pháp luật của người khác gây ra.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 11,
+            "noi_dung": "Điều 11 . Vi phạm quy định về kiểm tra hải quan, thanh tra thuế 1. Phạt tiền từ 500.000 đồng đến 3.000.000 đồng đối với một trong các vi phạm sau: a) Không bố trí người, phương tiện phục vụ việc kiểm tra thực tế hàng hoá, phương tiện vận tải khi cơ quan hải quan yêu cầu mà không có lý do xác đáng; b) Không xuất trình hàng hoá còn đang lưu giữ là đối tượng kiểm tra sau thông quan theo yêu cầu của cơ quan hải quan;",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 18,
+            "noi_dung": "Điều 18. Xúc phạm, đe doạ, cản trở công chức hải quan đang thi hành công vụ 1. Phạt tiền từ 1.000.000 đồng đến 3.000.000 đồng đối với hành vi xúc phạm danh dự hoặc cản trở công chức hải quan đang thi hành công vụ. 2. Phạt tiền từ 3.000.000 đồng đến 5.000.000 đồng đối với hành vi đe doạ hoặc dùng vũ lực chống lại công chức hải quan đang thi hành công vụ mà không phải là tội phạm.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 25,
+            "noi_dung": "Điều 25. Khám người theo thủ tục hành chính 1. Việc khám người theo thủ tục hành chính chỉ được tiến hành khi có căn cứ cho rằng người đó cất giấu trong người hàng hoá, tài liệu, phương tiện vi phạm hành chính. Việc khám người phải có quyết định bằng văn bản của người có thẩm quyền và phải giao cho người bị khám một bản.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 33,
+            "noi_dung": "Điều 33. Quyết định xử phạt Hình thức, nội dung, trình tự, thủ tục ban hành quyết định xử phạt vi phạm hành chính trong lĩnh vực hải quan thực hiện theo quy định tại Điều 56 của Pháp lệnh Xử lý vi phạm hành chính.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 40,
+            "noi_dung": "Điều 40. Trả lại hồ sơ vụ vi phạm để xử phạt vi phạm hành chính 1. Trường hợp hồ sơ vụ vi phạm đã được chuyển cho cơ quan tiến hành tố tụng hình sự nhưng xét thấy hành vi vi phạm không đủ dấu hiệu cấu thành tội phạm thì người có thẩm quyền của cơ quan tiến hành tố tụng hình sự ra quyết định không khởi tố vụ án hình sự theo quy định tại Điều 103 Bộ luật Tố tụng hình sự.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 47,
+            "noi_dung": "Điều 47. Trách nhiệm tổ chức thi hành quyết định cưỡng chế 1. Người ra quyết định cưỡng chế có trách nhiệm tổ chức thi hành quyết định cưỡng chế. 2. Các cơ quan, tổ chức, cá nhân có liên quan có nghĩa vụ phối hợp với người có thẩm quyền ra quyết định cưỡng chế hoặc cơ quan chủ trì tổ chức cưỡng chế triển khai các biện pháp nhằm thực hiện các quyết định cưỡng chế.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 55,
+            "noi_dung": "Điều 55. Hiệu lực thi hành 1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2007. 2. Bãi bỏ Nghị định số 138/2004/NĐ-CP ngày 17 tháng 6 năm 2004 của Chính phủ quy định về xử phạt vi phạm hành chính trong lĩnh vực hải quan.",
+            "trang_pdf": 1
+          }
+        ]
+      },
+      "ghi_chu": "Hết hiệu lực toàn bộ từ 15/12/2013 (bị bãi bỏ theo khoản 2 Điều 70 NĐ 127/2013/NĐ-CP; giai đoạn hiện hành 01/07/2026 áp dụng NĐ 169/2026/NĐ-CP).",
+      "slug": "97-2007-nd-cp",
+      "van": "2bae26c0f5b2f7aa69788938937ab40531eb4effb1a82b70be5ce9cfd9dd3f6b",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_bai_bo_boi": [
+          {
+            "tu": "127/2013/NĐ-CP",
+            "quan_he": "bai_bo",
+            "so_hieu": "97/2007/NĐ-CP",
+            "pham_vi": "toàn bộ",
+            "tu_ngay": "2013-12-15",
+            "can_cu": "khoản 2 Điều 70 Nghị định 127/2013/NĐ-CP"
+          }
+        ],
+        "bi_sua_doi_boi": [
+          {
+            "tu": "18/2009/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "97/2007/NĐ-CP",
+            "pham_vi": "sửa đổi, bổ sung một số điều (Điều 1)",
+            "tu_ngay": "2009-05-01",
+            "can_cu": "Điều 1 và khoản 1 Điều 2 Nghị định 18/2009/NĐ-CP"
+          }
+        ]
+      }
     },
     {
       "id": "vb:97-tb-chq-2025",

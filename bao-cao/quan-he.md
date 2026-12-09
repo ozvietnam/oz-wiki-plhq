@@ -882,6 +882,8 @@ flowchart LR
   n_26_2023_N__CP["26/2023/NĐ-CP<br/>còn hiệu lực"]
   n_144_2024_N__CP["144/2024/NĐ-CP<br/>còn hiệu lực"]
   n_21_2025_N__CP["21/2025/NĐ-CP<br/>còn hiệu lực"]
+  n_100_2016_N__CP["100/2016/NĐ-CP<br/>hết hiệu lực một phần"]
+  n_209_2013_N__CP["209/2013/NĐ-CP<br/>hết hiệu lực"]
   n_102_2021_N__CP["102/2021/NĐ-CP<br/>còn hiệu lực"]
   n_128_2020_N__CP["128/2020/NĐ-CP<br/>hết hiệu lực"]
   n_107_2016_QH13["107/2016/QH13<br/>còn hiệu lực"]
@@ -906,6 +908,8 @@ flowchart LR
   n_153_2017_N__CP["153/2017/NĐ-CP<br/>hết hiệu lực"]
   n_119_2022_N__CP["119/2022/NĐ-CP<br/>còn hiệu lực"]
   n_157_2017_N__CP["157/2017/NĐ-CP<br/>hết hiệu lực"]
+  n_12_2015_N__CP["12/2015/NĐ-CP<br/>hết hiệu lực"]
+  n_218_2013_N__CP["218/2013/NĐ-CP<br/>hết hiệu lực"]
   n_120_2022_N__CP["120/2022/NĐ-CP<br/>còn hiệu lực"]
   n_160_2017_N__CP["160/2017/NĐ-CP<br/>hết hiệu lực"]
   n_121_2022_N__CP["121/2022/NĐ-CP<br/>còn hiệu lực"]
@@ -925,6 +929,8 @@ flowchart LR
   n_126_2022_N__CP["126/2022/NĐ-CP<br/>còn hiệu lực"]
   n_156_2017_N__CP["156/2017/NĐ-CP<br/>hết hiệu lực"]
   n_13_2025_N__CP["13/2025/NĐ-CP<br/>còn hiệu lực"]
+  n_1317_Q__BTC["1317/QĐ-BTC<br/>hết hiệu lực"]
+  n_58_2012_TT_BTC["58/2012/TT-BTC<br/>hết hiệu lực"]
   n_15_2023_Q__TTg["15/2023/QĐ-TTg<br/>còn hiệu lực"]
   n_45_2017_Q__TTg["45/2017/QĐ-TTg<br/>hết hiệu lực"]
   n_18_2021_N__CP["18/2021/NĐ-CP<br/>còn hiệu lực"]
@@ -944,6 +950,7 @@ flowchart LR
   n_89_2026_TT_BTC["89/2026/TT-BTC<br/>còn hiệu lực"]
   n_26_2015_TT_BTC["26/2015/TT-BTC<br/>hết hiệu lực"]
   n_57_2020_N__CP["57/2020/NĐ-CP<br/>hết hiệu lực"]
+  n_320_2025_N__CP["320/2025/NĐ-CP<br/>còn hiệu lực"]
   n_346_2025_N__CP["346/2025/NĐ-CP<br/>còn hiệu lực"]
   n_53_2020_N__CP["53/2020/NĐ-CP<br/>hết hiệu lực"]
   n_3830_Q__BKHCN["3830/QĐ-BKHCN<br/>còn hiệu lực"]
@@ -975,6 +982,7 @@ flowchart LR
   n_07_VBHN_BTC -->|hợp nhất| n_26_2023_N__CP
   n_07_VBHN_BTC -->|hợp nhất| n_144_2024_N__CP
   n_07_VBHN_BTC -->|hợp nhất| n_21_2025_N__CP
+  n_100_2016_N__CP -->|sửa đổi sửa đổi, bổ sung một số điều về thuế GTGT (Điều 1) từ 2016-07-01| n_209_2013_N__CP
   n_102_2021_N__CP -->|sửa đổi sửa đổi, bổ sung một số điều của Nghị định 128/2020/NĐ-CP quy định xử phạt vi phạm hành chính trong lĩnh vực hải quan (bổ sung Điều 2a và Điều 33a; sửa đổi, bổ sung một số điểm, khoản của các Điều 4, 5, 26, 28, 29, 30, 31, 32, 33, 34 và 36) từ 2022-01-01| n_128_2020_N__CP
   n_107_2016_QH13 -->|thay thế từ 2016-09-01| n_45_2005_QH11
   n_108_2025_N__CP -->|sửa đổi Phụ lục I - Biểu thuế xuất khẩu theo Danh mục mặt hàng chịu thuế (mặt hàng clanhke xi măng nhóm 25.23) từ 2025-05-19| n_26_2023_N__CP
@@ -988,6 +996,10 @@ flowchart LR
   n_117_2022_N__CP -->|thay thế toàn bộ từ 2022-12-30| n_53_2021_N__CP
   n_118_2022_N__CP -->|thay thế toàn bộ từ 2022-12-30| n_153_2017_N__CP
   n_119_2022_N__CP -->|thay thế toàn bộ từ 2022-12-30| n_157_2017_N__CP
+  n_12_2015_N__CP -->|sửa đổi sửa đổi, bổ sung một số điều về thuế TNDN (Điều 1) từ 2015-01-01| n_218_2013_N__CP
+  n_12_2015_N__CP -->|sửa đổi sửa đổi, bổ sung một số điều về thuế GTGT (Điều 3) từ 2015-01-01| n_209_2013_N__CP
+  n_12_2015_N__CP -->|bãi bỏ điểm n khoản 2 Điều 3 và điểm g khoản 2 Điều 9 từ 2015-01-01| n_218_2013_N__CP
+  n_12_2015_N__CP -->|bãi bỏ điểm c khoản 2 Điều 6 từ 2015-01-01| n_209_2013_N__CP
   n_120_2022_N__CP -->|thay thế toàn bộ từ 2022-12-30| n_160_2017_N__CP
   n_121_2022_N__CP -->|thay thế toàn bộ từ 2022-12-30| n_158_2017_N__CP
   n_122_2016_N__CP -->|bãi bỏ toàn bộ từ 2016-09-01| n_182_2015_TT_BTC
@@ -998,6 +1010,7 @@ flowchart LR
   n_125_2022_N__CP -->|thay thế toàn bộ từ 2022-12-30| n_149_2017_N__CP
   n_126_2022_N__CP -->|thay thế toàn bộ từ 2022-12-30| n_156_2017_N__CP
   n_13_2025_N__CP -->|sửa đổi từ 2025-01-21| n_115_2022_N__CP
+  n_1317_Q__BTC -->|sửa đổi đính chính một số nội dung kỹ thuật tại Thông tư 58/2012/TT-BTC từ 2012-06-01| n_58_2012_TT_BTC
   n_144_2024_N__CP -->|sửa đổi từ 2024-12-16| n_26_2023_N__CP
   n_15_2023_Q__TTg -->|bãi bỏ toàn bộ từ 2023-07-15| n_45_2017_Q__TTg
   n_18_2021_N__CP -->|sửa đổi từ 2021-04-25| n_134_2016_N__CP
@@ -1013,6 +1026,8 @@ flowchart LR
   n_2551_Q__BTC -->|sửa đổi Đính chính lỗi kỹ thuật ký hiệu mẫu 01/XSBHĐC và 01/BK-XSBHĐC thành 01/XSBHDCMG-CNKD và 01/BK-XSBHDCMG tại khoản 5 Điều 99 Thông tư 89/2026/TT-BTC từ 2026-09-15| n_89_2026_TT_BTC
   n_26_2015_TT_BTC -->|sửa đổi từ 2015-01-01| n_219_2013_TT_BTC
   n_26_2023_N__CP -->|bãi bỏ toàn bộ từ 2023-07-15| n_57_2020_N__CP
+  n_320_2025_N__CP -->|thay thế toàn bộ từ 2025-12-15| n_218_2013_N__CP
+  n_320_2025_N__CP -->|thay thế toàn bộ phần quy định về thuế TNDN từ 2025-12-15| n_12_2015_N__CP
   n_346_2025_N__CP -->|thay thế toàn bộ từ 2026-01-01| n_53_2020_N__CP
   n_3830_Q__BKHCN -->|sửa đổi Hủy bỏ sản phẩm có mã HS 9405.11.99 tại Quyết định số 367/QĐ-BKHCN ngày 12-03-2024 từ 2025-11-21| n_367_Q__BKHCN
   n_3830_Q__BKHCN -->|sửa đổi Bãi bỏ mã HS 9405.11.99 tại mục 10.4 (bóng đèn có đi-ốt phát sáng LED thông dụng cố định) trong Phụ lục Danh mục sản phẩm, hàng hóa nhóm 2 từ 2025-11-21| n_2711_Q__BKHCN
@@ -1050,6 +1065,9 @@ flowchart LR
   n_35_2019_N__CP["35/2019/NĐ-CP<br/>còn hiệu lực"]
   n_109_2011_N__CP["109/2011/NĐ-CP<br/>hết hiệu lực"]
   n_47_2009_N__CP["47/2009/NĐ-CP<br/>hết hiệu lực"]
+  n_127_2013_N__CP["127/2013/NĐ-CP<br/>hết hiệu lực"]
+  n_97_2007_N__CP["97/2007/NĐ-CP<br/>hết hiệu lực"]
+  n_18_2009_N__CP["18/2009/NĐ-CP<br/>hết hiệu lực"]
   n_169_2026_N__CP["169/2026/NĐ-CP<br/>còn hiệu lực"]
   n_128_2020_N__CP["128/2020/NĐ-CP<br/>hết hiệu lực"]
   n_23_VBHN_BTC["23/VBHN-BTC<br/>hết hiệu lực"]
@@ -1062,6 +1080,7 @@ flowchart LR
   n_45_2022_N__CP["45/2022/NĐ-CP<br/>hết hiệu lực"]
   n_415_2026_N__CP["415/2026/NĐ-CP<br/>chưa có hiệu lực"]
   n_51_2019_N__CP["51/2019/NĐ-CP<br/>còn hiệu lực"]
+  n_45_2016_N__CP["45/2016/NĐ-CP<br/>hết hiệu lực"]
   n_58_2005_QH11["58/2005/QH11<br/>hết hiệu lực"]
   n_90_2020_TT_BTC["90/2020/TT-BTC<br/>hết hiệu lực"]
   n_155_2016_TT_BTC["155/2016/TT-BTC<br/>hết hiệu lực"]
@@ -1078,14 +1097,18 @@ flowchart LR
   n_07_2022_N__CP -->|bãi bỏ khoản 6 Điều 32; điểm b khoản 3 Điều 33; khoản 6 Điều 35; điểm b khoản 2 Điều 36; khoản 4 Điều 38 từ 2022-01-10| n_90_2017_N__CP
   n_07_2022_N__CP -->|bãi bỏ khoản 7 Điều 26 từ 2022-01-10| n_14_2021_N__CP
   n_109_2011_N__CP -->|sửa đổi từ 2012-01-20| n_47_2009_N__CP
+  n_127_2013_N__CP -->|bãi bỏ toàn bộ từ 2013-12-15| n_97_2007_N__CP
+  n_127_2013_N__CP -->|bãi bỏ toàn bộ từ 2013-12-15| n_18_2009_N__CP
   n_14_2021_N__CP -->|bãi bỏ điểm b khoản 7 Điều 20 từ 2021-04-20| n_90_2017_N__CP
   n_169_2026_N__CP -->|thay thế toàn bộ| n_128_2020_N__CP
+  n_18_2009_N__CP -->|sửa đổi sửa đổi, bổ sung một số điều (Điều 1) từ 2009-05-01| n_97_2007_N__CP
   n_23_VBHN_BTC -->|hợp nhất| n_128_2020_N__CP
   n_23_VBHN_BTC -->|hợp nhất| n_102_2021_N__CP
   n_26_2004_QH11 -->|sửa đổi từ 2004-10-01| n_09_1998_QH10
   n_282_2025_N__CP -->|thay thế toàn bộ từ 2025-12-15| n_144_2021_N__CP
   n_412_2026_N__CP -->|thay thế từ 2026-11-14| n_45_2022_N__CP
   n_415_2026_N__CP -->|thay thế từ 2027-01-05| n_51_2019_N__CP
+  n_45_2016_N__CP -->|sửa đổi sửa đổi, bổ sung một số điều (Điều 1, Điều 2) từ 2016-08-01| n_127_2013_N__CP
   n_58_2005_QH11 -->|sửa đổi từ 2006-06-01| n_09_1998_QH10
   n_90_2020_TT_BTC -->|thay thế từ 2020-12-26| n_155_2016_TT_BTC
 ```
