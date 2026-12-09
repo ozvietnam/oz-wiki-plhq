@@ -1,0 +1,68 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 111/2013/TT-BTC
+loai: THONG_TU
+ten: Hướng dẫn thực hiện Luật Thuế thu nhập cá nhân, Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập cá nhân và Nghị định số 65/2013/NĐ-CP của Chính phủ quy định chi tiết một số điều của Luật Thuế thu nhập cá nhân và Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập cá nhân
+co_quan: BTC
+ngay_ban_hanh: '2013-08-15'
+hieu_luc_tu: '2013-10-01'
+het_hieu_luc_tu: '2026-07-01'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - thue/luat-thue
+  - thue/thue-noi-dia-khau-nk
+nguon:
+  - url: https://congbao.chinhphu.vn/van-ban/thong-tu-so-111-2013-tt-btc-7822.htm
+    truy_cap: '2026-12-09'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=169566
+    truy_cap: '2026-12-09'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2013/09/tt-111.pdf
+    truy_cap: '2026-12-09'
+toan_van: raw/download/g7.cdnchinhphu.vn/111-2013-tt-btc.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF Công báo số 563+564 ngày 12-09-2013 có lớp chữ (raw/download/g7.cdnchinhphu.vn/111-2013-tt-btc.pdf, 83 trang, SHA-256 97aa84d0748bb97147126eb59763c3f26ad9a4daf152d96bb7d93fb024534a68) và vanban.chinhphu.vn (docid=169566): ban hành 15-08-2013, hiệu lực từ 01-10-2013 (hướng dẫn NĐ 65/2013/NĐ-CP chưa mở mục riêng trong sổ). Được sửa đổi bởi TT 119/2014/TT-BTC, TT 151/2014/TT-BTC, TT 92/2015/TT-BTC, TT 25/2018/TT-BTC; đã hết hiệu lực từ 01-07-2026 khi Thông tư 87/2026/TT-BTC ngày 30-06-2026 thay thế.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-09'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Người nộp thuế Người nộp thuế là cá nhân cư trú và cá nhân không cư trú theo quy định tại Điều 2 Luật Thuế thu nhập cá nhân, Điều 2 Nghị định số 65/2013/NĐ-CP ngày 27/6/2013 của Chính phủ quy định chi tiết một số điều của Luật Thuế thu nhập cá nhân và Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập cá nhân (sau đây gọi tắt là Nghị định số 65/2013/NĐ-CP), có thu nhập chịu thuế theo quy định tại Điều 3 Luật Thuế thu nhập cá nhân
+      trang_pdf: 2
+      sha256_pdf: 97aa84d0748bb97147126eb59763c3f26ad9a4daf152d96bb7d93fb024534a68
+    - dieu: 2
+      noi_dung: 'Điều 2. Các khoản thu nhập chịu thuế Theo quy định tại Điều 3 Luật Thuế thu nhập cá nhân và Điều 3 Nghị định số 65/2013/NĐ-CP, các khoản thu nhập chịu thuế thu nhập cá nhân bao gồm: 1. Thu nhập từ kinh doanh Thu nhập từ kinh doanh là thu nhập có được từ hoạt động sản xuất, kinh doanh trong các lĩnh vực sau: a) Thu nhập từ sản xuất, kinh doanh hàng hóa, dịch vụ thuộc tất cả các lĩnh vực, ngành nghề kinh doanh theo quy định của pháp luật như: sản'
+      trang_pdf: 4
+      sha256_pdf: 97aa84d0748bb97147126eb59763c3f26ad9a4daf152d96bb7d93fb024534a68
+    - dieu: 3
+      noi_dung: 'Điều 3. Các khoản thu nhập được miễn thuế 1. Căn cứ quy định tại Điều 4 của Luật Thuế thu nhập cá nhân, Điều 4 của Nghị định số 65/2013/NĐ-CP, các khoản thu nhập được miễn thuế bao gồm: a) Thu nhập từ chuyển nhượng bất động sản (bao gồm cả nhà ở hình thành trong tương lai, công trình xây dựng hình thành trong tương lai theo quy định pháp luật về kinh doanh bất động sản) giữa: vợ với chồng; cha đẻ, mẹ đẻ với con đẻ; cha nuôi, mẹ nuôi với con nuôi;'
+      trang_pdf: 14
+      sha256_pdf: 97aa84d0748bb97147126eb59763c3f26ad9a4daf152d96bb7d93fb024534a68
+    - dieu: 8
+      noi_dung: Điều 8. Xác định thu nhập chịu thuế từ kinh doanh, từ tiền lương, tiền công 1. Xác định thu nhập chịu thuế từ kinh doanh Thu nhập chịu thuế từ kinh doanh được xác định bằng doanh thu trừ các khoản chi phí hợp lý liên quan trực tiếp đến việc tạo ra thu nhập chịu thuế trong kỳ tính thuế.
+      trang_pdf: 27
+      sha256_pdf: 97aa84d0748bb97147126eb59763c3f26ad9a4daf152d96bb7d93fb024534a68
+    - dieu: 11
+      noi_dung: Điều 11. Căn cứ tính thuế đối với thu nhập từ chuyển nhượng vốn 1. Đối với thu nhập từ chuyển nhượng phần vốn góp Căn cứ tính thuế đối với thu nhập từ chuyển nhượng phần vốn góp là thu nhập tính thuế và thuế suất.
+      trang_pdf: 44
+      sha256_pdf: 97aa84d0748bb97147126eb59763c3f26ad9a4daf152d96bb7d93fb024534a68
+    - dieu: 15
+      noi_dung: Điều 15. Căn cứ tính thuế đối với thu nhập từ trúng thưởng Căn cứ tính thuế đối với thu nhập từ trúng thưởng là thu nhập tính thuế và thuế suất. 1. Thu nhập tính thuế Thu nhập tính thuế từ trúng thưởng là phần giá trị giải thưởng vượt trên 10 triệu đồng mà người nộp thuế nhận được theo từng lần trúng thưởng không phụ thuộc vào số lần nhận tiền thưởng.
+      trang_pdf: 55
+      sha256_pdf: 97aa84d0748bb97147126eb59763c3f26ad9a4daf152d96bb7d93fb024534a68
+    - dieu: 18
+      noi_dung: Điều 18. Đối với thu nhập từ tiền lương, tiền công 1. Thuế thu nhập cá nhân đối với thu nhập từ tiền lương, tiền công của cá nhân không cư trú được xác định bằng thu nhập chịu thuế từ tiền lương, tiền công nhân (×) với thuế suất 20%.
+      trang_pdf: 60
+      sha256_pdf: 97aa84d0748bb97147126eb59763c3f26ad9a4daf152d96bb7d93fb024534a68
+    - dieu: 22
+      noi_dung: Điều 22. Đối với thu nhập từ bản quyền, nhượng quyền thương mại 1. Thuế đối với thu nhập từ bản quyền a) Thuế đối với thu nhập từ bản quyền của cá nhân không cư trú được xác định bằng phần thu nhập vượt trên 10 triệu đồng theo từng hợp đồng chuyển giao,
+      trang_pdf: 62
+      sha256_pdf: 97aa84d0748bb97147126eb59763c3f26ad9a4daf152d96bb7d93fb024534a68
+    - dieu: 25
+      noi_dung: 'Điều 25. Khấu trừ thuế và chứng từ khấu trừ thuế 1. Khấu trừ thuế Khấu trừ thuế là việc tổ chức, cá nhân trả thu nhập thực hiện tính trừ số thuế phải nộp vào thu nhập của người nộp thuế trước khi trả thu nhập, cụ thể như sau:'
+      trang_pdf: 65
+      sha256_pdf: 97aa84d0748bb97147126eb59763c3f26ad9a4daf152d96bb7d93fb024534a68
+    - dieu: 30
+      noi_dung: Điều 30. Trách nhiệm thi hành 1. Các nội dung khác liên quan đến quản lý thuế không hướng dẫn tại Thông tư này được thực hiện theo quy định tại Luật Quản lý thuế và các văn bản hướng dẫn thực hiện Luật Quản lý thuế. 2. Việc giải quyết những tồn tại, vướng mắc về thuế thu nhập cá nhân phát sinh trước ngày 01 tháng 7 năm 2013 tiếp tục thực hiện theo quy định tại các văn bản hướng dẫn có hiệu lực cùng thời điểm.
+      trang_pdf: 79
+      sha256_pdf: 97aa84d0748bb97147126eb59763c3f26ad9a4daf152d96bb7d93fb024534a68
+ghi_chu: Hết hiệu lực từ 01/07/2026 (bị thay thế bởi Thông tư 87/2026/TT-BTC ngày 30/06/2026).

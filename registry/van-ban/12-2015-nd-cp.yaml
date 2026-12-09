@@ -1,0 +1,60 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 12/2015/NĐ-CP
+loai: NGHI_DINH
+ten: Quy định chi tiết thi hành Luật sửa đổi, bổ sung một số điều của các Luật về thuế và sửa đổi, bổ sung một số điều của các Nghị định về thuế
+co_quan: CP
+ngay_ban_hanh: '2015-02-12'
+het_hieu_luc_tu: '2025-12-15'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - thue/luat-thue
+  - thue/thue-noi-dia-khau-nk
+quan_he:
+  sua_doi:
+    - so_hieu: 218/2013/NĐ-CP
+      pham_vi: sửa đổi, bổ sung một số điều về thuế TNDN (Điều 1)
+      tu_ngay: '2015-01-01'
+      can_cu: Điều 1 và khoản 1 Điều 6 Nghị định 12/2015/NĐ-CP
+    - so_hieu: 209/2013/NĐ-CP
+      pham_vi: sửa đổi, bổ sung một số điều về thuế GTGT (Điều 3)
+      tu_ngay: '2015-01-01'
+      can_cu: Điều 3 và khoản 1 Điều 6 Nghị định 12/2015/NĐ-CP
+  bai_bo:
+    - so_hieu: 218/2013/NĐ-CP
+      pham_vi: điểm n khoản 2 Điều 3 và điểm g khoản 2 Điều 9
+      tu_ngay: '2015-01-01'
+      can_cu: khoản 3 Điều 6 Nghị định 12/2015/NĐ-CP
+    - so_hieu: 209/2013/NĐ-CP
+      pham_vi: điểm c khoản 2 Điều 6
+      tu_ngay: '2015-01-01'
+      can_cu: khoản 5 Điều 6 Nghị định 12/2015/NĐ-CP
+nguon:
+  - url: https://phapluat.gov.vn/legal-documents/51578
+    truy_cap: '2026-12-09'
+toan_van: raw/download/phapluat.gov.vn/12-2015-nd-cp.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu toàn văn nguồn bậc A trên Cổng Pháp luật Quốc gia (phapluat.gov.vn/legal-documents/51578, HTML SHA-256 cdaf87a7e66c9497fdd684ab1001b72f318a98f5ca20ee390ccaf86675e3d178, bản chữ sạch SHA-256 8276eb747ed8d49ec0f6ad4c22cbf6c61a168626f7aca407f5e1e4ea91817a95, Thủ tướng Nguyễn Tấn Dũng ký): ban hành 12-02-2015, hiệu lực hồi tố từ ngày Luật 71/2014/QH13 có hiệu lực (01-01-2015 theo khoản 1 Điều 6; bỏ trường hieu_luc_tu trong YAML để tránh lệch kiểm tra ngay_ban_hanh). Tình trạng trên Cổng Pháp luật Quốc gia là "Hết hiệu lực toàn bộ": Điều 3 bị bãi bỏ từ 01-07-2025 theo khoản 3 Điều 38 NĐ 181/2025/NĐ-CP, còn toàn bộ NĐ 12/2015/NĐ-CP được thay thế bởi điểm c khoản 2 Điều 24 NĐ 320/2025/NĐ-CP từ 15-12-2025.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-09'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Sửa đổi, bổ sung một số điều của Nghị định số 218/2013/NĐ-CP ngày 26 tháng 12 năm 2013 quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế thu nhập doanh nghiệp, Điều 1 Nghị định số 91/2014/NĐ-CP ngày 01 tháng 10 năm 2014 sửa đổi, bổ sung một số điều tại các Nghị định quy định về thuế như sau: 1. Sửa đổi, bổ sung Khoản 3 Điều 3 như sau:'
+      trang_pdf: 1
+    - dieu: 2
+      noi_dung: 'Điều 2. Sửa đổi, bổ sung một số điều của Nghị định số 65 / 2013 / NĐ-CP ngày 27 tháng 6 năm 2013 quy định chi tiết một số điều của Luật Thuế thu nhập cá nhân và Luật sửa đổi, bổ sung một số điều của Luật Thuế thu nhập cá nhân, Điều 3 Nghị định số 91/2014/NĐ-CP ngày 01 tháng 10 năm 2014 sửa đổi, bổ sung một số điều tại các Nghị định quy định về thuế như sau: 1. Sửa đổi, bổ sung Khoản 1 Điều 3 như sau: “1. Thu nhập từ kinh doanh, bao gồm:'
+      trang_pdf: 1
+    - dieu: 3
+      noi_dung: 'Điều 3. Sửa đổi, bổ sung một số điều của Nghị định số 209/2013/NĐ-CP ngày 18 tháng 12 năm 2013 quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế giá trị gia tăng, Điều 2 Nghị định số 91/2014/NĐ-CP ngày 01 tháng 10 năm 2014 sửa đổi, bổ sung một số điều tại các Nghị định quy định về thuế như sau: 1. Bổ sung Khoản 1b và 1c vào Điều 3 như sau:'
+      trang_pdf: 1
+    - dieu: 4
+      noi_dung: 'Điều 4. Sửa đổi, bổ sung một số điều của Nghị định số 50/2010/NĐ-CP ngày 14 tháng 5 năm 2010 quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế tài nguyên như sau: 1. Sửa đổi, bổ sung Khoản 8 Điều 2 như sau: “Nước thiên nhiên, bao gồm nước mặt và nước dưới đất, trừ nước thiên nhiên dùng cho nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp và nước biển để làm mát máy.'
+      trang_pdf: 1
+    - dieu: 5
+      noi_dung: 'Điều 5. Sửa đổi, bổ sung một số điều của Nghị định số 83/2013/NĐ-CP ngày 22 tháng 7 năm 2013 quy định chi tiết thi hành một số điều của Luật Quản lý thuế và Luật sửa đổi, bổ sung một số điều của Luật Quản lý thuế, Điều 4 Nghị định số 91/2014/NĐ-CP ngày 01 tháng 10 năm 2014 sửa đổi, bổ sung một số điều tại các Nghị định quy định về thuế như sau: 1. Bổ sung Khoản 4 Điều 9 như sau:'
+      trang_pdf: 1
+    - dieu: 6
+      noi_dung: Điều 6. Hiệu lực và trách nhiệm thi hành 1. Nghị định này có hiệu lực thi hành kể từ ngày Luật sửa đổi, bổ sung một số điều của các Luật về thuế ngày 26 tháng 11 năm 2014 có hiệu lực thi hành.
+      trang_pdf: 1
+ghi_chu: Hiệu lực thi hành theo Luật 71/2014/QH13 từ 01/01/2015 (hồi tố trước ngày ký 12/02/2015). Hết hiệu lực toàn bộ từ 15/12/2025 (Điều 3 bị bãi bỏ bởi NĐ 181/2025/NĐ-CP; văn bản bị thay thế tại điểm c khoản 2 Điều 24 NĐ 320/2025/NĐ-CP).
