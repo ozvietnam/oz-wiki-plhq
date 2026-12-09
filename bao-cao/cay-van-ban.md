@@ -1,6 +1,6 @@
-# Cây văn bản pháp luật XNK — 2026-12-08
+# Cây văn bản pháp luật XNK — 2026-12-09
 
-3458 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3459 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -3250,8 +3250,9 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 
 ## Quản lý ngoại thương `quan-ly-ngoai-thuong`
 
-25 văn bản, 23 chưa hết hiệu lực.
+26 văn bản, 24 chưa hết hiệu lực.
 
+- 🟢 [3261/QĐ-BCT](../registry/van-ban/3261-qd-bct-2026.yaml) — Quyết định Ban hành Đề án Thúc đẩy thương mại điện tử xuyên biên giới nhằm nâng cao năng lực xuất khẩu của doanh nghiệp Việt Nam đến năm 2030
 - 🔵 [71/2026/TT-BCT](../registry/van-ban/71-2026-tt-bct.yaml) — Quy định tiêu chí phân loại, phân hạng trung tâm logistics
 - 🔵 [372/2026/NĐ-CP](../registry/van-ban/372-2026-nd-cp.yaml) — Quy định về hoạt động định danh, xác thực, truy xuất nguồn gốc sản phẩm, hàng hoá
 - 🟢 [365/2026/NĐ-CP](../registry/van-ban/365-2026-nd-cp.yaml) — Về kinh doanh xuất, nhập khẩu gạo

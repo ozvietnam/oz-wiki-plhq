@@ -1,9 +1,9 @@
 {
-  "phien_ban": "2026-12-08",
+  "phien_ban": "2026-12-09",
   "luoc_do_phien_ban": "1.7.0",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
-  "tong": 3458,
+  "tong": 3459,
   "van_ban": [
     {
       "id": "vb:01-2009-tt-bkhcn",
@@ -101820,6 +101820,64 @@
       "slug": "3260-tb-tchq-2018",
       "van": "62a60c4ed2d797feadaf8865b2e68e80752e9272502319452b0f35d6fd434fe5",
       "bac_nguon_cao_nhat": "C",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:3261-qd-bct-2026",
+      "so_hieu": "3261/QĐ-BCT",
+      "loai": "QUYET_DINH",
+      "ten": "Quyết định Ban hành Đề án Thúc đẩy thương mại điện tử xuyên biên giới nhằm nâng cao năng lực xuất khẩu của doanh nghiệp Việt Nam đến năm 2030",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2026-12-08",
+      "hieu_luc_tu": "2026-12-08",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "quan-ly-ngoai-thuong"
+      ],
+      "nguon": [
+        {
+          "url": "https://moit.gov.vn/upload/2005517/20261208/Du_thao_QD_ban_hanh_De_an__TT_lan_2__cleaned__d6782.pdf",
+          "bac": "A",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://moit.gov.vn/van-ban-phap-luat/quyet-dinh-ban-hanh-de-an-thuc-day-thuong-mai-dien-tu-xuyen-bien-gioi-nham-nang-cao-nang-luc-xuat-khau-cua-doanh-nghiep-.html",
+          "bac": "A",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/moit.gov.vn/3261-qd-bct-2026.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF ký số trên Cổng TTĐT Bộ Công Thương (moit.gov.vn, ký bởi Văn phòng Bộ Công Thương ngày 08-12-2026 09:40:47 +07:00, KT. Bộ trưởng Thứ trưởng Nguyễn Việt Sơn, 10 trang lớp chữ sạch): Quyết định 3261/QĐ-BCT ban hành Đề án Thúc đẩy thương mại điện tử xuyên biên giới nhằm nâng cao năng lực xuất khẩu của doanh nghiệp Việt Nam đến năm 2030; Điều 2 quy định Quyết định này có hiệu lực thi hành kể từ ngày ký (08/12/2026); hiện đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "tu-lenh-plhq@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Ban hành kèm theo Quyết định này Đề án Thúc đẩy thương mại điện tử xuyên biên giới nhằm nâng cao năng lực xuất khẩu của doanh nghiệp Việt Nam đến năm 2030.",
+            "trang_pdf": 1,
+            "sha256_pdf": "49461211fd4ae94448b9fe1b563055df0dff0dd1261b8346335bf70a1fb905f1"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày ký.",
+            "trang_pdf": 1,
+            "sha256_pdf": "49461211fd4ae94448b9fe1b563055df0dff0dd1261b8346335bf70a1fb905f1"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Chánh Văn phòng Bộ, Cục trưởng Cục Thương mại điện tử, Thủ trưởng các đơn vị thuộc Bộ chịu trách nhiệm thi hành Quyết định này./.",
+            "trang_pdf": 1,
+            "sha256_pdf": "49461211fd4ae94448b9fe1b563055df0dff0dd1261b8346335bf70a1fb905f1"
+          }
+        ]
+      },
+      "ghi_chu": "Đã đối chiếu bản PDF ký số nguồn A từ moit.gov.vn (10 trang, gồm Quyết định 3 điều + Đề án kèm theo mục tiêu 2026–2030, nâng cao năng lực xuất khẩu qua thương mại điện tử xuyên biên giới và khai thác cam kết thương mại số trong các FTA).",
+      "slug": "3261-qd-bct-2026",
+      "van": "89c83cf558e8c5a96e77a5c643679e8593bbb4c2887bb65bc44330432f26d453",
+      "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
     {

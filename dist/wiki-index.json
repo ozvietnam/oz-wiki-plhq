@@ -1,11 +1,11 @@
 {
- "phien_ban": "2026-12-08",
+ "phien_ban": "2026-12-09",
  "luoc_do_phien_ban": "1.7.0",
  "lop_du_lieu": "BO_TRO",
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
- "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-08).",
+ "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-09).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 825,
+ "tong": 826,
  "trang": [
   {
    "slug": "dong-bo-quan-diem-phan-loai",
@@ -37541,6 +37541,36 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-dieu-hanh/-quyet-dinh-phe-duyet-danh-muc-thu-tuc-hanh-chinh-thuoc-chuc.html"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "3261-qd-bct-2026",
+   "duong_dan": "wiki/sources/3261-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "3261/QĐ-BCT — Ban hành Đề án Thúc đẩy thương mại điện tử xuyên biên giới nâng cao năng lực xuất khẩu đến năm 2030",
+   "created": "2026-12-09",
+   "updated": "2026-12-09",
+   "tags": [
+    "thuong-mai-dien-tu",
+    "xuat-khau",
+    "bo-cong-thuong",
+    "quyet-dinh",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "3261/QĐ-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-08",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/upload/2005517/20261208/Du_thao_QD_ban_hanh_De_an__TT_lan_2__cleaned__d6782.pdf"
     }
    ],
    "canh_bao_hieu_luc": false

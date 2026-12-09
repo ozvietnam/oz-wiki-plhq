@@ -1,5 +1,5 @@
 {
- "phien_ban": "2026-12-08",
+ "phien_ban": "2026-12-09",
  "luoc_do_phien_ban": "1.7.0",
  "lop_du_lieu": "LUAT",
  "lop_du_lieu_khoi": {
@@ -10,12 +10,12 @@
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "canh_bao_tang_nhap": "Tầng TOM_TAT_NHAP được trích tự động bởi LLM (da_soat: false) — CHỈ dùng để định vị điều khoản, KHÔNG trích dẫn nguyên văn hay làm căn cứ pháp lý; chỉ dùng NGUYEN_VAN_NGUON_A để trích dẫn căn cứ.",
  "thong_ke": {
-  "so_van_ban_nguon_a": 700,
-  "so_dieu_khoan_nguon_a": 18579,
+  "so_van_ban_nguon_a": 701,
+  "so_dieu_khoan_nguon_a": 18582,
   "so_van_ban_tom_tat_nhap": 88,
   "so_dieu_khoan_tom_tat_nhap": 3684,
   "so_tep_doc_hieu": 91,
-  "so_tep_dieu_khoan_day_du": 693,
+  "so_tep_dieu_khoan_day_du": 694,
   "so_tep_sua_doi_dieu": 167,
   "so_tac_dong_dieu": 2285,
   "so_dieu_co_lich_su_sua_doi": 1194,
@@ -134080,6 +134080,50 @@
      "trang_pdf": 54,
      "sha256_pdf": "3cc49b74f85b61614af1cff2b966467a3636e5e6b159718470f409aeae8e26fa",
      "van": "bc67aef83de8c52089d538a941eef73afe468de76cfdff95c3650e85267fa3d3",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "3261/QĐ-BCT",
+   "slug": "3261-qd-bct-2026",
+   "ten": "Quyết định Ban hành Đề án Thúc đẩy thương mại điện tử xuyên biên giới nhằm nâng cao năng lực xuất khẩu của doanh nghiệp Việt Nam đến năm 2030",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2026-12-08",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://moit.gov.vn/upload/2005517/20261208/Du_thao_QD_ban_hanh_De_an__TT_lan_2__cleaned__d6782.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:3261-qd-bct-2026:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Ban hành kèm theo Quyết định này Đề án Thúc đẩy thương mại điện tử xuyên biên giới nhằm nâng cao năng lực xuất khẩu của doanh nghiệp Việt Nam đến năm 2030.",
+     "trang_pdf": 1,
+     "sha256_pdf": "49461211fd4ae94448b9fe1b563055df0dff0dd1261b8346335bf70a1fb905f1",
+     "van": "c6b8e6708e75ebd88f87d6f1f7dc57d994f93a9123d2a948f855c7032bc91de7",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:3261-qd-bct-2026:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày ký.",
+     "trang_pdf": 1,
+     "sha256_pdf": "49461211fd4ae94448b9fe1b563055df0dff0dd1261b8346335bf70a1fb905f1",
+     "van": "734d6d0500c2252cdbf935adac767e1388642eeb831292be28358231cdf2f2b2",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:3261-qd-bct-2026:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Chánh Văn phòng Bộ, Cục trưởng Cục Thương mại điện tử, Thủ trưởng các đơn vị thuộc Bộ chịu trách nhiệm thi hành Quyết định này./.",
+     "trang_pdf": 1,
+     "sha256_pdf": "49461211fd4ae94448b9fe1b563055df0dff0dd1261b8346335bf70a1fb905f1",
+     "van": "4ff32634f74594542f0648a373e2818e8977b1e5405226fbfcec8f524b52d1b2",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }

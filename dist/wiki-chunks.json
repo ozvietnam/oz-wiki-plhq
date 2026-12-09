@@ -1,11 +1,11 @@
 {
- "phien_ban": "2026-12-08",
+ "phien_ban": "2026-12-09",
  "luoc_do_phien_ban": "1.7.0",
  "lop_du_lieu": "BO_TRO",
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
- "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-08).",
+ "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-09).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 6980,
+ "tong": 6986,
  "chunks": [
   {
    "chunk_id": "dong-bo-quan-diem-phan-loai#1",
@@ -148192,6 +148192,153 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "3261-qd-bct-2026#1",
+   "slug": "3261-qd-bct-2026",
+   "duong_dan": "wiki/sources/3261-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "3261/QĐ-BCT — Ban hành Đề án Thúc đẩy thương mại điện tử xuyên biên giới nâng cao năng lực xuất khẩu đến năm 2030",
+   "muc": "",
+   "noi_dung": "# 3261/QĐ-BCT — Ban hành Đề án Thúc đẩy thương mại điện tử xuyên biên giới nhằm nâng cao năng lực xuất khẩu của doanh nghiệp Việt Nam đến năm 2030\n\n> **Hiệu lực (`CON_HIEU_LUC`):** Quyết định ký ban hành ngày `08/12/2026` (KT. Bộ trưởng Thứ trưởng Nguyễn Việt Sơn ký số bởi Văn phòng Bộ Công Thương lúc `09:40:47 +07:00`), **có hiệu lực thi hành kể từ ngày ký** (`08/12/2026` — Điều 2).\n\n---",
+   "tags": [
+    "thuong-mai-dien-tu",
+    "xuat-khau",
+    "bo-cong-thuong",
+    "quyet-dinh",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "3261/QĐ-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-08",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/upload/2005517/20261208/Du_thao_QD_ban_hanh_De_an__TT_lan_2__cleaned__d6782.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "3261-qd-bct-2026#2",
+   "slug": "3261-qd-bct-2026",
+   "duong_dan": "wiki/sources/3261-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "3261/QĐ-BCT — Ban hành Đề án Thúc đẩy thương mại điện tử xuyên biên giới nâng cao năng lực xuất khẩu đến năm 2030",
+   "muc": "Summary",
+   "noi_dung": "Quyết định số `3261/QĐ-BCT` gồm `03` Điều kèm Đề án tổng thể (`10` trang PDF ký số) trên cơ sở chức năng, nhiệm vụ của Bộ Công Thương tại [[sources/351-2026-nd-cp]], giao **Cục Thương mại điện tử** làm đầu mối chủ trì thúc đẩy hoạt động **xuất khẩu qua thương mại điện tử xuyên biên giới** giai đoạn đến năm `2030`:\n\n- **Mục tiêu trọng tâm:** Nâng tỷ trọng xuất khẩu trực tuyến qua nền tảng số quốc tế (nhất là nông sản, thực phẩm chế biến, thủ công mỹ nghệ, dệt may, đồ gỗ, hàng tiêu dùng, điện tử); đào tạo, tư vấn tối thiểu `5.000` lượt doanh nghiệp; phát triển tối thiểu `10` bộ cẩm nang hướng dẫn quy trình xuất nhập khẩu thương mại điện tử xuyên biên giới; hỗ trợ chuyên sâu tối thiểu `100` doanh nghiệp (tối thiểu `10` doanh nghiệp đạt doanh thu xuất khẩu trực tuyến trên `10` triệu USD); ký kết tối thiểu `05` bản ghi nhớ hợp tác thị trường và hoàn thiện thống kê trước năm `2030`.\n- **Khai thác cam kết thương mại số trong FTA:** Biên soạn tối thiểu `05` bộ hướng dẫn khai thác cam kết về thương mại điện tử và thương mại số trong các hiệp định thương mại tự do mà Việt Nam là thành viên để phục vụ trực tiếp doanh nghiệp xuất khẩu (liên hệ [[concepts/xuat-xu-fta]]).\n- **Hoàn thiện khung quy trình XNK số:** Rà soát hướng dẫn xác thực người bán, truy xuất nguồn gốc, thông tin hàng hóa và quy trình xuất nhập khẩu qua nền tảng số, tiêu chuẩn hàng hóa theo từng thị trường.",
+   "tags": [
+    "thuong-mai-dien-tu",
+    "xuat-khau",
+    "bo-cong-thuong",
+    "quyet-dinh",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "3261/QĐ-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-08",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/upload/2005517/20261208/Du_thao_QD_ban_hanh_De_an__TT_lan_2__cleaned__d6782.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "3261-qd-bct-2026#3",
+   "slug": "3261-qd-bct-2026",
+   "duong_dan": "wiki/sources/3261-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "3261/QĐ-BCT — Ban hành Đề án Thúc đẩy thương mại điện tử xuyên biên giới nâng cao năng lực xuất khẩu đến năm 2030",
+   "muc": "Cấu trúc điều khoản (Trang 1 PDF)",
+   "noi_dung": "- **Điều 1:** Ban hành kèm theo Quyết định Đề án Thúc đẩy thương mại điện tử xuyên biên giới nhằm nâng cao năng lực xuất khẩu của doanh nghiệp Việt Nam đến năm `2030`.\n- **Điều 2:** Quyết định có hiệu lực thi hành kể từ ngày ký (`08/12/2026`).\n- **Điều 3:** Trách nhiệm thi hành của Chánh Văn phòng Bộ, Cục trưởng Cục Thương mại điện tử và Thủ trưởng các đơn vị thuộc Bộ.",
+   "tags": [
+    "thuong-mai-dien-tu",
+    "xuat-khau",
+    "bo-cong-thuong",
+    "quyet-dinh",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "3261-qd-bct-2026#4",
+   "slug": "3261-qd-bct-2026",
+   "duong_dan": "wiki/sources/3261-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "3261/QĐ-BCT — Ban hành Đề án Thúc đẩy thương mại điện tử xuyên biên giới nâng cao năng lực xuất khẩu đến năm 2030",
+   "muc": "Related sources",
+   "noi_dung": "- [[sources/351-2026-nd-cp]] — Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương (căn cứ ban hành Quyết định `3261/QĐ-BCT`).",
+   "tags": [
+    "thuong-mai-dien-tu",
+    "xuat-khau",
+    "bo-cong-thuong",
+    "quyet-dinh",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "3261/QĐ-BCT",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-12-08",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://moit.gov.vn/upload/2005517/20261208/Du_thao_QD_ban_hanh_De_an__TT_lan_2__cleaned__d6782.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "3261-qd-bct-2026#5",
+   "slug": "3261-qd-bct-2026",
+   "duong_dan": "wiki/sources/3261-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "3261/QĐ-BCT — Ban hành Đề án Thúc đẩy thương mại điện tử xuyên biên giới nâng cao năng lực xuất khẩu đến năm 2030",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/xuat-xu-fta]] — Khai thác cam kết xuất xứ & hiệp định FTA cho doanh nghiệp xuất khẩu.",
+   "tags": [
+    "thuong-mai-dien-tu",
+    "xuat-khau",
+    "bo-cong-thuong",
+    "quyet-dinh",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "3261-qd-bct-2026#6",
+   "slug": "3261-qd-bct-2026",
+   "duong_dan": "wiki/sources/3261-qd-bct-2026.md",
+   "loai_trang": "sources",
+   "tieu_de": "3261/QĐ-BCT — Ban hành Đề án Thúc đẩy thương mại điện tử xuyên biên giới nâng cao năng lực xuất khẩu đến năm 2030",
+   "muc": "Notes",
+   "noi_dung": "- Đã đối chiếu toàn văn bản PDF ký số nguồn A (`raw/download/moit.gov.vn/3261-qd-bct-2026.pdf`, `SHA-256` `49461211fd4ae94448b9fe1b563055df0dff0dd1261b8346335bf70a1fb905f1`) và tách đầy đủ `03` Điều vào `data/dieu-khoan-day-du/3261-qd-bct-2026.dieu.jsonl`.",
+   "tags": [
+    "thuong-mai-dien-tu",
+    "xuat-khau",
+    "bo-cong-thuong",
+    "quyet-dinh",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "328-qd-ttg-2022#1",
    "slug": "328-qd-ttg-2022",
    "duong_dan": "wiki/sources/328-qd-ttg-2022.md",
@@ -156537,7 +156684,7 @@
    "loai_trang": "sources",
    "tieu_de": "NĐ 351/2026/NĐ-CP — Chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương (hiệu lực từ 15/09/2026)",
    "muc": "Related sources",
-   "noi_dung": "- [[sources/40-2025-nd-cp]] (Nghị định chức năng Bộ Công Thương năm 2025 — bị thay thế bởi Điều 4 Nghị định này từ `15/09/2026`)\n- [[sources/05-2017-qh14]] & [[sources/86-2025-nd-cp]] (Luật Quản lý ngoại thương và Nghị định hướng dẫn về phòng vệ thương mại)\n- [[sources/69-2025-qh15]], [[sources/24-2026-nd-cp]] & [[sources/25-2026-nd-cp]] (Luật Hóa chất 2025 và các nghị định quy định danh mục, an toàn, an ninh hóa chất)\n- [[sources/28-2026-tt-bct]] & [[sources/40-2025-tt-bct]] (Thông tư chuyên ngành Bộ Công Thương về KTCN / C/O)",
+   "noi_dung": "- [[sources/40-2025-nd-cp]] (Nghị định chức năng Bộ Công Thương năm 2025 — bị thay thế bởi Điều 4 Nghị định này từ `15/09/2026`)\n- [[sources/05-2017-qh14]] & [[sources/86-2025-nd-cp]] (Luật Quản lý ngoại thương và Nghị định hướng dẫn về phòng vệ thương mại)\n- [[sources/69-2025-qh15]], [[sources/24-2026-nd-cp]] & [[sources/25-2026-nd-cp]] (Luật Hóa chất 2025 và các nghị định quy định danh mục, an toàn, an ninh hóa chất)\n- [[sources/28-2026-tt-bct]] & [[sources/40-2025-tt-bct]] (Thông tư chuyên ngành Bộ Công Thương về KTCN / C/O)\n- [[sources/3261-qd-bct-2026]] (Quyết định ban hành Đề án thúc đẩy thương mại điện tử xuyên biên giới đến năm 2030 — căn cứ ban hành từ Nghị định 351/2026/NĐ-CP)",
    "tags": [
     "nghi-dinh",
     "bct",
@@ -156549,7 +156696,18 @@
     "con-hieu-luc"
    ],
    "confidence": "high",
-   "van_ban_lien_quan": [],
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "351/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-09-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=219447&pageid=27160"
+    }
+   ],
    "canh_bao_hieu_luc": false
   },
   {
