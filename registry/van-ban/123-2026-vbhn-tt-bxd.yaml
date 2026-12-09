@@ -1,0 +1,63 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 123/2026/VBHN-TT-BXD
+so_hieu_khac:
+  - 123/VBHN-BXD
+loai: VAN_BAN_HOP_NHAT
+ten: Áp dụng sửa đổi, bổ sung năm 2002 của Công ước quốc tế về an toàn sinh mạng con người trên biển năm 1974 ban hành kèm theo Bộ luật quốc tế về an ninh tàu biển và cảng biển
+co_quan: BXD
+ngay_ban_hanh: '2026-09-30'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - hai-quan/kiem-tra-giam-sat
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/123-vbhn-bxd.signed.pdf
+    truy_cap: '2026-12-10'
+toan_van: raw/download/datafiles.chinhphu.vn/123-2026-vbhn-tt-bxd.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (123-vbhn-bxd.signed.pdf, 63 trang, SHA-256 e07b4fec56b156d8fc2b52bf02593c4b8b2075989fe0588530c710814e970206): xác thực ngày 30-09-2026; hợp nhất TT 27/2011/TT-BGTVT với TT 27/2023/TT-BGTVT và TT 03/2024/TT-BGTVT (các thông tư này chưa có trong sổ). Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-10'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh Thông tư này quy định việc áp dụng Sửa đổi, bổ sung năm 2002 của Công ước quốc tế về an toàn sinh mạng con người trên biển năm 1974 (sau đây gọi tắt là Công ước SOLAS 74) ban hành kèm theo Bộ luật quốc tế về an ninh tàu biển và cảng biển (sau đây gọi tắt là Bộ luật ISPS), thủ tục cấp các giấy chứng nhận theo quy định của Bộ luật ISPS.
+      trang_pdf: 3
+      sha256_pdf: e07b4fec56b156d8fc2b52bf02593c4b8b2075989fe0588530c710814e970206
+    - dieu: 2
+      noi_dung: 'Điều 2. Đối tượng áp dụng 1. Thông tư này áp dụng đối với các tổ chức, cá nhân Việt Nam và tổ chức, cá nhân nước ngoài liên quan đến việc đánh giá, phê duyệt và cấp giấy chứng nhận an ninh cho tàu biển sau đây hoạt động trên tuyến quốc tế: a) Tàu khách; b) Tàu hàng có tổng dung tích từ 500 GT trở lên; c) Giàn khoan di động ngoài khơi.'
+      trang_pdf: 3
+      sha256_pdf: e07b4fec56b156d8fc2b52bf02593c4b8b2075989fe0588530c710814e970206
+    - dieu: 3
+      noi_dung: 'Điều 3. Trách nhiệm tổ chức thực hiện Bộ luật ISPS 1. Trách nhiệm của Cục Hàng hải Việt Nam Cục Hàng hải Việt Nam - Cơ quan quản lý nhà nước chuyên ngành hàng hải thực hiện chức năng “Cơ quan có thẩm quyền”, có trách nhiệm và quyền hạn sau: a) Hướng dẫn các Doanh nghiệp cảng biển xây dựng Kế hoạch an ninh cảng biển; phê duyệt Kế hoạch an ninh cảng biển và các bổ sung, sửa đổi đối với Kế hoạch an ninh cảng biển;'
+      trang_pdf: 3
+      sha256_pdf: e07b4fec56b156d8fc2b52bf02593c4b8b2075989fe0588530c710814e970206
+    - dieu: 4
+      noi_dung: Điều 4. Thủ tục cấp giấy chứng nhận quốc tế về an ninh tàu biển 1. Trình tự thực hiện a) Công ty tàu biển nộp hồ sơ cho Cục Đăng kiểm Việt Nam.
+      trang_pdf: 7
+      sha256_pdf: e07b4fec56b156d8fc2b52bf02593c4b8b2075989fe0588530c710814e970206
+    - dieu: 5
+      noi_dung: Điều 5. Thủ tục phê duyệt kế hoạch an ninh tàu biển 1. Trình tự thực hiện a) Công ty tàu biển nộp hồ sơ cho Cục Đăng kiểm Việt Nam.
+      trang_pdf: 8
+      sha256_pdf: e07b4fec56b156d8fc2b52bf02593c4b8b2075989fe0588530c710814e970206
+    - dieu: 7
+      noi_dung: Điều 7. Thủ tục thẩm định - phê duyệt đánh giá an ninh cảng biển 1. Trình tự thực hiện a) Doanh nghiệp cảng biển nộp hồ sơ đề nghị cho Cảng vụ Hàng hải khu vực quản lý. b) Cảng vụ Hàng hải tiếp nhận và xem xét hồ sơ; nếu hồ sơ chưa đầy đủ thì hướng dẫn cho Doanh nghiệp cảng biển bổ sung hoàn chỉnh, nếu đầy đủ thì thông báo về thời gian đánh giá tại cảng biển. c) Cảng vụ Hàng hải tiến hành đánh giá an ninh cảng biển tại cảng biển.
+      trang_pdf: 9
+      sha256_pdf: e07b4fec56b156d8fc2b52bf02593c4b8b2075989fe0588530c710814e970206
+    - dieu: 8
+      noi_dung: Điều 8. Thủ tục cấp Giấy chứng nhận phù hợp của cảng biển 1. Trình tự thực hiện a) Doanh nghiệp cảng biển nộp hồ sơ đề nghị cho Cục Hàng hải Việt Nam. b) Cục Hàng hải Việt Nam tiếp nhận và xem xét hồ sơ; nếu hồ sơ chưa đầy đủ thì hướng dẫn cho Doanh nghiệp cảng biển bổ sung hoàn chỉnh, nếu đầy đủ thì thông báo về thời gian kiểm tra tại cảng biển. c) Cục Hàng hải Việt Nam tiến hành kiểm tra kế hoạch an ninh cảng biển tại cảng biển.
+      trang_pdf: 10
+      sha256_pdf: e07b4fec56b156d8fc2b52bf02593c4b8b2075989fe0588530c710814e970206
+    - dieu: 9
+      noi_dung: Điều 9. Thủ tục xác nhận hàng năm Giấy chứng nhận phù hợp của cảng biển 1. Trình tự thực hiện a) Doanh nghiệp cảng biển nộp hồ sơ đề nghị cho Cục Hàng hải Việt Nam. b) Cục Hàng hải Việt Nam tiếp nhận và xem xét hồ sơ; nếu hồ sơ chưa đầy đủ thì hướng dẫn cho Doanh nghiệp cảng biển bổ sung hoàn chỉnh, nếu hồ sơ đầy đủ thì ghi giấy hẹn theo qui định tại khoản 4 Điều này.
+      trang_pdf: 11
+      sha256_pdf: e07b4fec56b156d8fc2b52bf02593c4b8b2075989fe0588530c710814e970206
+    - dieu: 10
+      noi_dung: Điều 10. Hiệu lực thi hành 1. Thông tư này có hiệu lực kể từ ngày 28 tháng 05 năm 2011. 2. Thông tư này bãi bỏ Quyết định số 170/2004/QĐ-BGTVT ngày 16/01/2004 của Bộ trưởng Bộ Giao thông vận tải về việc áp dụng Sửa đổi, bổ sung năm 2002 của Công ước SOLAS 74 và Bộ luật quốc tế về an ninh tàu biển và cảng biển.
+      trang_pdf: 13
+      sha256_pdf: e07b4fec56b156d8fc2b52bf02593c4b8b2075989fe0588530c710814e970206
+    - dieu: 11
+      noi_dung: Điều 11. Tổ chức thực hiện 1. Cục Hàng hải Việt Nam và Cục Đăng kiểm Việt Nam có trách nhiệm tổ chức thực hiện Thông tư này. 2. Chánh Văn phòng Bộ, Chánh Thanh tra Bộ, Vụ trưởng các Vụ liên quan thuộc Bộ Giao thông vận tải, Cục trưởng Cục Hàng hải Việt Nam, Cục trưởng Cục Đăng kiểm Việt Nam, Thủ trưởng các cơ quan, đơn vị và cá nhân liên quan chịu trách nhiệm thi hành Thông tư này./.
+      trang_pdf: 13
+      sha256_pdf: e07b4fec56b156d8fc2b52bf02593c4b8b2075989fe0588530c710814e970206
+ghi_chu: Đóng issue

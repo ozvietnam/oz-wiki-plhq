@@ -1,0 +1,77 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 127/2026/VBHN-NĐ-BXD
+so_hieu_khac:
+  - 127/2026/VBHN-NĐ-CP
+  - 127/VBHN-BXD
+loai: VAN_BAN_HOP_NHAT
+ten: Nghị định quy định về việc kiểm tra, chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường ô tô nhập khẩu và linh kiện nhập khẩu theo các điều ước quốc tế mà Việt Nam là thành viên
+co_quan: BXD
+ngay_ban_hanh: '2026-10-02'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bxd
+quan_he:
+  hop_nhat:
+    - so_hieu: 60/2023/NĐ-CP
+      tu_ngay: '2026-10-02'
+      pham_vi: Nghị định gốc về kiểm tra, chứng nhận CLATKT và BVMT ô tô nhập khẩu và linh kiện nhập khẩu theo các điều ước quốc tế (HL 01-10-2023)
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/127-vbhn-bxd.signed.pdf
+    truy_cap: '2026-12-10'
+toan_van: raw/download/datafiles.chinhphu.vn/127-2026-vbhn-nd-bxd.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (127-vbhn-bxd.signed.pdf, 42 trang, SHA-256 df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4): xác thực ngày 02-10-2026 (trên PDF ghi số gốc 127/2026/VBHN-NĐ-CP trước đính chính 18278/BXD-ĐKVN sang 127/2026/VBHN-NĐ-BXD, đã khai cả hai trong so_hieu_khac); hợp nhất NĐ 60/2023/NĐ-CP và NĐ 14/2026/NĐ-CP (chưa có trong sổ). Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-10'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh Nghị định này quy định về việc kiểm tra, chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường ô tô nhập khẩu và linh kiện nhập khẩu của các Hiệp định mà Việt Nam là thành viên, đồng thời thuộc danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý nhà nước của Bộ Giao thông vận tải.
+      trang_pdf: 2
+      sha256_pdf: df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4
+    - dieu: 2
+      noi_dung: Điều 2. Đối tượng áp dụng 1. Nghị định này áp dụng đối với người nhập khẩu và cơ quan, tổ chức, cá nhân liên quan đến việc quản lý, kiểm tra, chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường ô tô nhập khẩu và linh kiện nhập khẩu theo các Điều ước quốc tế mà Việt Nam là thành viên nêu tại Điều 1 của Nghị định này.
+      trang_pdf: 2
+      sha256_pdf: df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4
+    - dieu: 3
+      noi_dung: 'Điều 3. Giải thích từ ngữ Trong Nghị định này các từ ngữ dưới đây được hiểu như sau: 1. Ô tô là ô tô nguyên chiếc loại M1 chưa qua sử dụng nêu tại điểm a khoản 1 Điều 1 Phụ lục 2-B của Hiệp định EVFTA. 2. Linh kiện là các tổng thành, hệ thống và các chi tiết chưa qua sử dụng của ô tô nêu tại điểm a, b khoản 1 Điều 1 Phụ lục 2-B của Hiệp định EVFTA.'
+      trang_pdf: 2
+      sha256_pdf: df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4
+    - dieu: 4
+      noi_dung: Điều 4. Hồ sơ đăng ký kiểm tra (bản giấy hoặc bản điện tử) 1. Hồ sơ đăng ký kiểm tra đối với ô tô nhập khẩu a) Bản đăng ký kiểm tra chất lượng an toàn kỹ thuật và bảo vệ môi trường ô tô nhập khẩu theo mẫu quy định tại Phụ lục I kèm theo Nghị định này; b) Bản thông tin xe cơ giới nhập khẩu theo mẫu quy định tại Phụ lục IV kèm theo Nghị định này; c) Bản chính Giấy chứng nhận xuất xưởng cấp cho từng xe ô tô; d) Giấy chứng nhận kiểu loại VTA;
+      trang_pdf: 4
+      sha256_pdf: df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4
+    - dieu: 5
+      noi_dung: Điều 5. Trình tự, cách thức thực hiện 1.7 Nộp hồ sơ đăng ký kiểm tra a) Đối với ô tô nhập khẩu người nhập khẩu lập 01 bộ hồ sơ đăng ký kiểm tra theo quy định tại khoản 1 Điều 4 của Nghị định này và nộp cho Cơ quan kiểm tra bằng hình thức trực tuyến thông qua Cổng thông tin một cửa quốc gia (nộp hồ sơ điện tử). Trường hợp bất khả kháng, người nhập khẩu có thể nộp hồ sơ giấy cho Cơ quan kiểm tra.
+      trang_pdf: 5
+      sha256_pdf: df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4
+    - dieu: 6
+      noi_dung: 'Điều 6. Nguyên tắc phát hành Giấy chứng nhận 1. Đối với hồ sơ điện tử: Phát hành bản giấy của Giấy chứng nhận khi cơ quan có liên quan chưa thực hiện việc kết nối sử dụng dữ liệu điện tử với cơ quan kiểm tra. 2. Đối với hồ sơ giấy, các liên của Giấy chứng nhận được phát hành gồm: liên lưu, liên sử dụng để giải quyết thủ tục hải quan, liên sử dụng để thu lệ phí trước bạ và đăng ký xe.'
+      trang_pdf: 9
+      sha256_pdf: df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4
+    - dieu: 7
+      noi_dung: Điều 7. Quy định về cấp lại Giấy chứng nhận, Thông báo miễn 1. Giấy chứng nhận, Thông báo miễn được cấp lại trong trường hợp bị mất, bị hỏng, hết hiệu lực. 2. Người nhập khẩu gửi 01 bộ hồ sơ đề nghị cấp lại Giấy chứng nhận hoặc Thông báo miễn trên Cơ quan kiểm tra bằng hình thức trực tuyến thông qua Cổng thông tin một cửa quốc gia. Trường hợp bất khả kháng, người nhập khẩu có thể nộp hồ sơ giấy cho Cơ quan kiểm tra.
+      trang_pdf: 9
+      sha256_pdf: df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4
+    - dieu: 8
+      noi_dung: 'Điều 8. Quy định về triệu hồi ô tô bị lỗi kỹ thuật 1. Ô tô thuộc diện phải triệu hồi gồm: a) Ô tô triệu hồi theo công bố của nhà sản xuất; b) Ô tô triệu hồi theo yêu cầu của cơ quan kiểm tra. Việc yêu cầu triệu hồi của cơ quan kiểm tra được thực hiện trên cơ sở bằng chứng cụ thể, kết quả xác minh các thông tin phản ánh về chất lượng an toàn kỹ thuật và bảo vệ môi trường ô tô nhập khẩu.'
+      trang_pdf: 10
+      sha256_pdf: df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4
+    - dieu: 9
+      noi_dung: Điều 9. Trách nhiệm của người nhập khẩu 1. Chịu trách nhiệm về tính trung thực, chính xác, hợp lệ và hợp pháp của các hồ sơ tài liệu đã cung cấp cho cơ quan kiểm tra. 2. Chịu trách nhiệm về chất lượng hàng hóa theo quy định của pháp luật đối với hàng hóa do mình nhập khẩu. 3. Bảo đảm giữ nguyên trạng ô tô nhập khẩu để cơ quan kiểm tra thực hiện việc kiểm tra.
+      trang_pdf: 11
+      sha256_pdf: df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4
+    - dieu: 10
+      noi_dung: Điều 10. Trách nhiệm của cơ quan kiểm tra 1. Thống nhất phát hành, quản lý Giấy chứng nhận và chịu trách nhiệm về kết quả kiểm tra, chứng nhận. 2. Thực hiện kiểm tra đột xuất lô hàng linh kiện nhập khẩu khi phát hiện hoặc có khiếu nại, tố cáo về chất lượng hàng hóa nhập khẩu. 3. Phối hợp với người nhập khẩu và cơ quan quản lý Cổng thông tin một cửa quốc gia để xử lý sự cố giao dịch điện tử theo quy định.
+      trang_pdf: 12
+      sha256_pdf: df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4
+    - dieu: 11
+      noi_dung: 'Điều 11. Hiệu lực thi hành13 1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 10 năm 2023 và áp dụng cụ thể cho các đối tượng như sau: a) Đối với linh kiện: Kể từ ngày Nghị định này có hiệu lực thi hành. b) Đối với ô tô: Kể từ ngày 01 tháng 8 năm 2025. 2. Các linh kiện và ô tô nhập khẩu có thời điểm về đến cảng, cửa khẩu Việt Nam trước ngày hiệu lực được nêu trong Nghị định này thì không áp dụng quy định tại Nghị định này.'
+      trang_pdf: 12
+      sha256_pdf: df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4
+    - dieu: 12
+      noi_dung: Điều 12. Tổ chức thực hiện 1. Bộ Giao thông vận tải chịu trách nhiệm tổ chức, hướng dẫn thi hành Nghị định này. 13 Nghị định số 14/2026/NĐ-CP có hiệu lực kể từ ngày 15 tháng 01 năm 2026.
+      trang_pdf: 12
+      sha256_pdf: df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4
+ghi_chu: Đóng issue

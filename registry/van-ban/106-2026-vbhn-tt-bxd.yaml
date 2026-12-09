@@ -1,0 +1,63 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 106/2026/VBHN-TT-BXD
+so_hieu_khac:
+  - 106/VBHN-BXD
+loai: VAN_BAN_HOP_NHAT
+ten: Thông tư quy định về trình tự, thủ tục xác nhận việc trình kháng nghị hàng hải
+co_quan: BXD
+ngay_ban_hanh: '2026-09-30'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - hai-quan/thu-tuc
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/106-vbhn-bxd.signed.pdf
+    truy_cap: '2026-12-10'
+toan_van: raw/download/datafiles.chinhphu.vn/106-2026-vbhn-tt-bxd.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (106-vbhn-bxd.signed.pdf, 5 trang, SHA-256 602e5f781a67571fd478a5855f335c58999eaa313abc675e39e9b4d8add50f58): xác thực ngày 30-09-2026; hợp nhất TT 30/2016/TT-BGTVT và TT 07/2018/TT-BGTVT (hai thông tư này chưa có trong sổ). Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-10'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh 1 Thông tư số 30/2016/TT-BGTVT có căn cứ ban hành như sau: “Căn cứ Bộ luật Hàng hải Việt Nam ngày 25 tháng 11 năm 2015; Căn cứ Nghị định số 107/2012/NĐ-CP ngày 20 tháng 12 năm 2012 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giao thông vận tải; Theo đề nghị của Vụ trưởng Vụ Pháp chế và Cục trưởng Cục Hàng hải Việt Nam;'
+      trang_pdf: 1
+      sha256_pdf: 602e5f781a67571fd478a5855f335c58999eaa313abc675e39e9b4d8add50f58
+    - dieu: 2
+      noi_dung: Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với tổ chức, cá nhân liên quan đến việc trình và xác nhận việc trình kháng nghị hàng hải đối với tàu thuyền hoạt động trong vùng nước cảng biển, vùng biển Việt Nam và hoạt động tuyến quốc tế.
+      trang_pdf: 2
+      sha256_pdf: 602e5f781a67571fd478a5855f335c58999eaa313abc675e39e9b4d8add50f58
+    - dieu: 3
+      noi_dung: 'Điều 3. Những nội dung chính của kháng nghị hàng hải Kháng nghị hàng hải gồm một số nội dung chính sau: 1. Họ, tên, ngày, tháng, năm sinh, số, ngày cấp, nơi cấp của chứng minh thư nhân dân hoặc căn cước công dân hoặc hộ chiếu của thuyền trưởng. 2. Thông tin về tàu thuyền gồm: tên tàu thuyền, cảng (nơi) đăng ký, số đăng ký, cảng đến (cảng rời, cảng trung chuyển), tổng dung tích, quốc tịch, số IMO (nếu có).'
+      trang_pdf: 2
+      sha256_pdf: 602e5f781a67571fd478a5855f335c58999eaa313abc675e39e9b4d8add50f58
+    - dieu: 4
+      noi_dung: 1. Cơ quan nhà nước có thẩm quyền xác nhận việc trình kháng nghị hàng hải tại Việt Nam là Cảng vụ hàng hải hoặc Đại diện Cảng vụ hàng hải hoặc Ủy ban nhân dân cấp xã nơi gần nhất. 2. Cơ quan nhà nước có thẩm quyền xác nhận việc trình kháng nghị hàng hải ở nước ngoài là cơ quan đại diện của Việt Nam nơi gần nhất hoặc cơ quan, tổ chức có thẩm quyền của quốc gia nơi tàu thuyền hoạt động.
+      trang_pdf: 3
+      sha256_pdf: 602e5f781a67571fd478a5855f335c58999eaa313abc675e39e9b4d8add50f58
+    - dieu: 5
+      noi_dung: 'Điều 5. Hồ sơ xác nhận việc trình kháng nghị hàng hải 1. Các giấy tờ phải nộp đối với tàu biển, tàu công vụ, giàn di động, tàu ngầm, tàu lặn, thủy phi cơ và phương tiện thủy nội địa mang cấp VR-SB: a) Kháng nghị hàng hải (02 bản); b) Bản trích sao các loại Nhật ký của tàu thuyền có liên quan đến vụ việc (01 bản);'
+      trang_pdf: 3
+      sha256_pdf: 602e5f781a67571fd478a5855f335c58999eaa313abc675e39e9b4d8add50f58
+    - dieu: 6
+      noi_dung: 1. Thuyền trưởng lập hồ sơ theo quy định tại Điều 5 của Thông tư này gửi trực tiếp đến cơ quan có thẩm quyền xác nhận việc trình kháng nghị hàng hải quy định tại khoản 1 Điều 4 và cơ quan đại diện của Việt Nam ở nước ngoài quy định tại khoản 2 Điều 4 của Thông tư này. 2. Cơ quan có thẩm quyền tiếp nhận hồ sơ, kiểm tra sự phù hợp của hồ sơ.
+      trang_pdf: 4
+      sha256_pdf: 602e5f781a67571fd478a5855f335c58999eaa313abc675e39e9b4d8add50f58
+    - dieu: 7
+      noi_dung: Điều 7. Nội dung xác nhận việc trình kháng nghị hàng hải 1. Ngày, giờ nhận trình kháng nghị hàng hải. 2. Xác nhận việc đã nhận trình kháng nghị hàng hải. 3. Họ, tên, chức danh và chữ ký của người xác nhận việc trình kháng nghị hàng hải. 4. Đóng dấu của cơ quan xác nhận việc trình kháng nghị hàng hải.
+      trang_pdf: 4
+      sha256_pdf: 602e5f781a67571fd478a5855f335c58999eaa313abc675e39e9b4d8add50f58
+    - dieu: 8
+      noi_dung: Điều 8. Phí xác nhận việc trình kháng nghị hàng hải Cơ quan có thẩm quyền xác nhận việc trình kháng nghị hàng hải được thu phí xác nhận việc trình, kháng nghị hàng hải theo quy định của Bộ Tài chính.
+      trang_pdf: 4
+      sha256_pdf: 602e5f781a67571fd478a5855f335c58999eaa313abc675e39e9b4d8add50f58
+    - dieu: 9
+      noi_dung: Điều 9. Hiệu lực thi hành Thông tư này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2017 và thay thế Quyết định số 41/2005/QĐ-BGTVT ngày 16 tháng 9 năm 2005 của Bộ trưởng Bộ Giao thông vận tải quy định về trình tự, thủ tục xác nhận việc trình kháng nghị hàng hải tại Việt Nam.
+      trang_pdf: 5
+      sha256_pdf: 602e5f781a67571fd478a5855f335c58999eaa313abc675e39e9b4d8add50f58
+    - dieu: 10
+      noi_dung: Điều 10. Trách nhiệm thi hành Chánh Văn phòng Bộ, Chánh Thanh tra Bộ, các Vụ trưởng, Cục trưởng Cục Hàng hải Việt Nam, Thủ trưởng các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./. BỘ XÂY DỰNG
+      trang_pdf: 5
+      sha256_pdf: 602e5f781a67571fd478a5855f335c58999eaa313abc675e39e9b4d8add50f58
+ghi_chu: Đóng issue

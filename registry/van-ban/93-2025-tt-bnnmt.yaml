@@ -1,0 +1,57 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 93/2025/TT-BNNMT
+loai: THONG_TU
+ten: Ban hành Quy chuẩn kỹ thuật quốc gia về chất lượng hạt giống lúa, ngô
+co_quan: BNNMT
+ngay_ban_hanh: '2025-12-31'
+hieu_luc_tu: '2026-07-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bnnmt
+quan_he:
+  huong_dan:
+    - so_hieu: 68/2006/QH11
+      pham_vi: Luật Tiêu chuẩn và quy chuẩn kỹ thuật
+      tu_ngay: '2007-01-01'
+    - so_hieu: 35/2018/QH14
+      pham_vi: Luật sửa đổi Luật Tiêu chuẩn và quy chuẩn kỹ thuật
+      tu_ngay: '2019-01-01'
+    - so_hieu: 70/2025/QH15
+      pham_vi: Luật sửa đổi Luật Tiêu chuẩn và quy chuẩn kỹ thuật
+      tu_ngay: '2026-01-01'
+    - so_hieu: 05/2007/QH12
+      pham_vi: Luật Chất lượng sản phẩm, hàng hóa
+      tu_ngay: '2008-07-01'
+    - so_hieu: 78/2025/QH15
+      pham_vi: Luật sửa đổi Luật Chất lượng sản phẩm, hàng hóa
+      tu_ngay: '2026-01-01'
+    - so_hieu: 146/2025/QH15
+      pham_vi: Luật sửa đổi 15 Luật trong lĩnh vực nông nghiệp và môi trường
+      tu_ngay: '2026-01-01'
+    - so_hieu: 127/2007/NĐ-CP
+      pham_vi: Nghị định hướng dẫn Luật Tiêu chuẩn và quy chuẩn kỹ thuật
+      tu_ngay: '2007-09-01'
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/93-bnnmt.pdf
+    truy_cap: '2026-12-10'
+toan_van: raw/download/datafiles.chinhphu.vn/93-2025-tt-bnnmt.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (93-bnnmt.pdf, 2 trang phần lời, SHA-256 c6362ab39ae2e5bb958d68f4c97ab5e06bda5c6f2aefc0fc65ea472016e078be): ban hành ngày 31-12-2025; Điều 2 quy định có hiệu lực từ ngày 01-07-2026 và làm hết hiệu lực TT 45/2011/TT-BNNPTNT, TT 46/2015/TT-BNNPTNT (hai thông tư này chưa có trong sổ). Đang còn hiệu lực. Tiếp tục có hiệu lực độc lập theo Luật Tiêu chuẩn và quy chuẩn kỹ thuật 68/2006/QH11 sửa đổi bởi 70/2025/QH15 sau khi NĐ 127/2007/NĐ-CP hết hiệu lực và được thay thế bởi NĐ 22/2026/NĐ-CP.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-10'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Ban hành kèm theo Thông tư này 05 Quy chuẩn kỹ thuật quốc gia về chất lượng hạt giống lúa và hạt giống ngô, bao gồm: 1. QCVN 101:2025/BNNMT - Quy chuẩn kỹ thuật quốc gia về chất lượng hạt giống lúa thuần; 2. QCVN 102:2025/BNNMT - Quy chuẩn kỹ thuật quốc gia về chất lượng hạt giống lúa lai hai dòng;'
+      trang_pdf: 1
+      sha256_pdf: c6362ab39ae2e5bb958d68f4c97ab5e06bda5c6f2aefc0fc65ea472016e078be
+    - dieu: 2
+      noi_dung: Điều 2. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2026. 2. Thông tư số 45/2011/TT-BNNPTNT ngày 24 tháng 6 năm 2011 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành Quy chuẩn kỹ thuật Quốc gia về chất lượng giống cây trồng và Thông tư số 46/2015/TT-BNNPTNT ngày 15 tháng 12 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về chứng nhận hợp quy, công bố hợp quy giống cây
+      trang_pdf: 2
+      sha256_pdf: c6362ab39ae2e5bb958d68f4c97ab5e06bda5c6f2aefc0fc65ea472016e078be
+    - dieu: 3
+      noi_dung: Điều 3. Tổ chức thực hiện 1. Vụ trưởng Vụ Khoa học và Công nghệ, Cục trưởng Cục Trồng trọt và Bảo vệ thực vật, Thủ trưởng các đơn vị thuộc Bộ Nông nghiệp và Môi trường, Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này.
+      trang_pdf: 2
+      sha256_pdf: c6362ab39ae2e5bb958d68f4c97ab5e06bda5c6f2aefc0fc65ea472016e078be
+ghi_chu: Đóng issue

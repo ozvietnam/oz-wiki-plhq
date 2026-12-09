@@ -1,0 +1,71 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 79/2026/VBHN-NĐ-BXD
+so_hieu_khac:
+  - 79/VBHN-BXD
+loai: VAN_BAN_HOP_NHAT
+ten: Nghị định quy định danh mục hàng hóa nguy hiểm, vận chuyển hàng hóa nguy hiểm và trình tự, thủ tục cấp giấy phép, cấp giấy chứng nhận hoàn thành chương trình tập huấn cho người lái xe hoặc người áp tải vận chuyển hàng hóa nguy hiểm trên đường bộ
+co_quan: BXD
+ngay_ban_hanh: '2026-09-15'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bxd
+quan_he:
+  hop_nhat:
+    - so_hieu: 161/2024/NĐ-CP
+      tu_ngay: '2026-09-15'
+      pham_vi: Nghị định gốc về danh mục hàng hóa nguy hiểm và vận chuyển hàng hóa nguy hiểm trên đường bộ (HL 01-01-2025)
+    - so_hieu: 105/2025/NĐ-CP
+      tu_ngay: '2026-09-15'
+      pham_vi: Nghị định quy định chi tiết Luật PCCC và CNCH sửa đổi một số quy định vận chuyển hàng hóa nguy hiểm (HL 01-07-2025)
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/79-vbhn-bxd.signed.pdf
+    truy_cap: '2026-12-10'
+toan_van: raw/download/datafiles.chinhphu.vn/79-2026-vbhn-nd-bxd.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (79-vbhn-bxd.signed.pdf, 25 trang, SHA-256 8a676a13d5364d35304e4b6fb762f500c0cba5e97a04ab09c3732f7db3077760): xác thực ngày 15-09-2026; hợp nhất NĐ 161/2024/NĐ-CP và NĐ 105/2025/NĐ-CP. Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-10'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh 1. Nghị định này quy định Danh mục hàng hóa nguy hiểm, việc vận chuyển hàng hóa nguy hiểm, cấp giấy phép vận chuyển hàng hóa nguy hiểm bằng phương tiện giao thông cơ giới đường bộ, cấp giấy chứng nhận hoàn thành chương trình tập huấn cho người lái xe hoặc người áp tải vận chuyển hàng hóa nguy hiểm bằng phương tiện giao thông cơ giới đường bộ.
+      trang_pdf: 2
+      sha256_pdf: 8a676a13d5364d35304e4b6fb762f500c0cba5e97a04ab09c3732f7db3077760
+    - dieu: 2
+      noi_dung: Điều 2. Đối tượng áp dụng Nghị định này áp dụng với tổ chức, cá nhân Việt Nam và nước ngoài liên quan đến việc vận chuyển hàng hoá nguy hiểm bằng phương tiện giao thông cơ giới đường bộ trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam.
+      trang_pdf: 2
+      sha256_pdf: 8a676a13d5364d35304e4b6fb762f500c0cba5e97a04ab09c3732f7db3077760
+    - dieu: 3
+      noi_dung: 'Điều 3. Giải thích từ ngữ Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau: “Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025; Căn cứ Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ ngày 29 tháng 11 năm 2024; Theo đề nghị của Bộ trưởng Bộ Công an; Chính phủ ban hành Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ.”'
+      trang_pdf: 2
+      sha256_pdf: 8a676a13d5364d35304e4b6fb762f500c0cba5e97a04ab09c3732f7db3077760
+    - dieu: 8
+      noi_dung: Điều 8. Tập huấn an toàn hàng hóa nguy hiểm 1. Tổ chức tập huấn an toàn hàng hóa nguy hiểm a) Người thuê vận tải hoặc người vận tải có trách nhiệm tổ chức tập huấn an toàn hàng hóa nguy hiểm hoặc cử các đối tượng được quy định tại khoản 2
+      trang_pdf: 5
+      sha256_pdf: 8a676a13d5364d35304e4b6fb762f500c0cba5e97a04ab09c3732f7db3077760
+    - dieu: 11
+      noi_dung: Điều 11. Vận chuyển hàng hóa nguy hiểm là các chất dễ cháy, nổ qua công trình hầm, phà 1. Không được vận chuyển các loại thuốc nổ, khí đốt, xăng, dầu và các chất dễ cháy, nổ, chất rắn khử nhạy khác đi qua các công trình hầm có chiều dài từ 100 m trở lên.
+      trang_pdf: 8
+      sha256_pdf: 8a676a13d5364d35304e4b6fb762f500c0cba5e97a04ab09c3732f7db3077760
+    - dieu: 15
+      noi_dung: 'Điều 15. Hồ sơ đề nghị cấp, cấp lại Giấy phép vận chuyển hàng hóa nguy hiểm 1. Hồ sơ đề nghị cấp Giấy phép vận chuyển hàng hóa nguy hiểm loại 5, loại 8 bao gồm: a) Giấy đề nghị cấp Giấy phép vận chuyển hàng hóa nguy hiểm theo mẫu quy định tại Phụ lục IV kèm theo Nghị định này;'
+      trang_pdf: 10
+      sha256_pdf: 8a676a13d5364d35304e4b6fb762f500c0cba5e97a04ab09c3732f7db3077760
+    - dieu: 20
+      noi_dung: Điều 20. Bộ Quốc phòng 1. Tổ chức thực hiện hoạt động vận chuyển các loại hàng hóa nguy hiểm phục vụ mục đích an ninh, quốc phòng thuộc phạm vi quản lý theo quy định của Nghị định này. 2. Quản lý hoạt động vận chuyển hàng hóa nguy hiểm và tổ chức thực hiện việc cấp Giấy phép vận chuyển hàng hóa nguy hiểm trong phạm vi quản lý theo quy định tại khoản 2 Điều 14 của Nghị định này.
+      trang_pdf: 16
+      sha256_pdf: 8a676a13d5364d35304e4b6fb762f500c0cba5e97a04ab09c3732f7db3077760
+    - dieu: 24
+      noi_dung: Điều 24. Bộ Nông nghiệp và Phát triển nông thôn 1. Quản lý danh mục hàng hóa nguy hiểm là hóa chất bảo vệ thực vật. 2. Chủ trì, phối hợp với Bộ Giao thông vận tải tham mưu Chính phủ sửa đổi, bổ sung danh mục hàng hóa nguy hiểm liên quan đến hóa chất bảo vệ thực vật.
+      trang_pdf: 17
+      sha256_pdf: 8a676a13d5364d35304e4b6fb762f500c0cba5e97a04ab09c3732f7db3077760
+    - dieu: 27
+      noi_dung: Điều 27. Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương 1. Quản lý hoạt động vận chuyển hàng hóa nguy hiểm và tổ chức thực hiện cấp Giấy phép vận chuyển hàng hóa nguy hiểm là hóa chất bảo vệ thực vật theo quy định tại khoản 4 Điều 14 của Nghị định này. 2. Phối hợp với các bộ, ngành có liên quan trong công tác quản lý, thanh tra, kiểm tra và xử lý vi phạm đối với hoạt động vận chuyển hàng hóa nguy hiểm theo thẩm quyền.
+      trang_pdf: 18
+      sha256_pdf: 8a676a13d5364d35304e4b6fb762f500c0cba5e97a04ab09c3732f7db3077760
+    - dieu: 32
+      noi_dung: Điều 32. Hiệu lực thi hành10 10 Điều 45 của Nghị định số 105/2025/NĐ-CP, có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2025 quy
+      trang_pdf: 24
+      sha256_pdf: 8a676a13d5364d35304e4b6fb762f500c0cba5e97a04ab09c3732f7db3077760
+ghi_chu: Đóng issue

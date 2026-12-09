@@ -1,0 +1,55 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 05/2026/TT-BYT
+loai: THONG_TU
+ten: Ban hành Danh mục hóa chất không được sử dụng và Danh mục hóa chất nguy hiểm cần công bố thông tin trong chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế
+co_quan: BYT
+ngay_ban_hanh: '2026-03-31'
+hieu_luc_tu: '2026-05-15'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/byt
+quan_he:
+  huong_dan:
+    - so_hieu: 69/2025/QH15
+      pham_vi: Luật Hóa chất năm 2025 (khoản 4 Điều 15 và khoản 2 Điều 31)
+      tu_ngay: '2026-01-01'
+    - so_hieu: 26/2026/NĐ-CP
+      pham_vi: Nghị định quy định chi tiết Luật Hóa chất về quản lý hoạt động hóa chất và hóa chất nguy hiểm trong sản phẩm, hàng hóa
+      tu_ngay: '2026-01-17'
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/05-byt.pdf
+    truy_cap: '2026-12-09'
+toan_van: raw/download/datafiles.chinhphu.vn/05-2026-tt-byt.pdf
+danh_muc_khong_ma_hs: Phụ lục I và Phụ lục II quy định Danh mục hóa chất không được sử dụng và Danh mục hóa chất nguy hiểm cần công bố thông tin trong chế phẩm diệt côn trùng, diệt khuẩn theo tên hóa chất và mã CAS; bản gốc bậc A không gắn mã HS.
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (05-byt.pdf, 8 trang, SHA-256 ddccfc81a8b469f16daaa657fed05981667ef63ddc946fb198dc58626b4f0521): ban hành ngày 31-03-2026; Điều 4 quy định có hiệu lực thi hành từ ngày 15-05-2026 và làm hết hiệu lực TT 11/2020/TT-BYT (chưa có trong sổ). Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-10'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh Thông tư này quy định chi tiết và hướng dẫn khoản 4 Điều 15 và khoản 2 Điều 31 của Luật Hóa chất, bao gồm Danh mục hóa chất không được sử dụng và Danh mục hóa chất nguy hiểm cần công bố thông tin trong chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế.
+      trang_pdf: 1
+      sha256_pdf: ddccfc81a8b469f16daaa657fed05981667ef63ddc946fb198dc58626b4f0521
+    - dieu: 2
+      noi_dung: Điều 2. Nguyên tắc phân loại hóa chất Thực hiện theo quy định tại Điều 7 của Thông tư số 01/2026/TT-BCT của Bộ Công thương quy định chi tiết và hướng dẫn thi hành một số điều của Luật Hóa chất và Nghị định số 26/2026/NĐ-CP của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Hóa chất về quản lý hoạt động hóa chất và hóa chất nguy hiểm trong sản phẩm, hàng hóa.
+      trang_pdf: 1
+      sha256_pdf: ddccfc81a8b469f16daaa657fed05981667ef63ddc946fb198dc58626b4f0521
+    - dieu: 3
+      noi_dung: Điều 3. Ban hành kèm theo Thông tư này Danh mục 1. Hóa chất không được sử dụng trong chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế quy định tại Phụ lục I ban hành kèm theo Thông tư này.
+      trang_pdf: 1
+      sha256_pdf: ddccfc81a8b469f16daaa657fed05981667ef63ddc946fb198dc58626b4f0521
+    - dieu: 4
+      noi_dung: Điều 4. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 15 tháng 5 năm 2026. 2. Thông tư số 11/2020/TT-BYT ngày 19 tháng 6 năm 2020 của Bộ trưởng Bộ Y tế ban hành Danh mục hóa chất cấm sử dụng và hạn chế phạm vi sử dụng trong chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế hết hiệu lực kể từ ngày Thông tư này có hiệu lực thi hành.
+      trang_pdf: 2
+      sha256_pdf: ddccfc81a8b469f16daaa657fed05981667ef63ddc946fb198dc58626b4f0521
+    - dieu: 5
+      noi_dung: Điều 5. Điều khoản chuyển tiếp Đối với các chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế có chứa hóa chất nguy hiểm thuộc danh mục tại Phụ lục II ban hành kèm theo Thông tư này được cấp số đăng ký lưu hành còn hiệu lực trước ngày Thông tư này có hiệu lực thi hành thì tổ chức, cá nhân sản xuất, nhập khẩu chế phẩm có trách nhiệm thực hiện công bố thông tin theo quy định tại Điều 32 Luật Hóa chất số 69/2025/QH15 và Điều
+      trang_pdf: 2
+      sha256_pdf: ddccfc81a8b469f16daaa657fed05981667ef63ddc946fb198dc58626b4f0521
+    - dieu: 6
+      noi_dung: Điều 6. Trách nhiệm thi hành 1. Căn cứ vào yêu cầu thực tế và thực tiễn quản lý Cục Phòng bệnh đề xuất Bộ trưởng Bộ Y tế xem xét, quyết định việc sửa đổi, bổ sung Danh mục hóa chất không được sử dụng và Danh mục hóa chất nguy hiểm cần công bố thông tin trong chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế (nếu có).
+      trang_pdf: 2
+      sha256_pdf: ddccfc81a8b469f16daaa657fed05981667ef63ddc946fb198dc58626b4f0521
+ghi_chu: Đóng issue
