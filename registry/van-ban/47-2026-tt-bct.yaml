@@ -1,0 +1,75 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 47/2026/TT-BCT
+loai: THONG_TU
+ten: Quy định chi tiết về hồ sơ đề nghị thành lập Sở giao dịch hàng hóa, chế độ báo cáo và kết nối dữ liệu trong hoạt động mua bán hàng hóa qua Sở giao dịch hàng hóa
+co_quan: BCT
+ngay_ban_hanh: '2026-09-03'
+hieu_luc_tu: '2026-09-15'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - quan-ly-ngoai-thuong
+quan_he:
+  huong_dan:
+    - so_hieu: 36/2005/QH11
+      pham_vi: Luật Thương mại (mua bán hàng hóa qua Sở giao dịch hàng hóa)
+      tu_ngay: '2006-01-01'
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/47-bct.signed.pdf
+    truy_cap: '2026-12-09'
+toan_van: raw/download/datafiles.chinhphu.vn/47-2026-tt-bct.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (47-bct.signed.pdf, 41 trang, SHA-256 393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d; phần đầu trang 1 PDF có lỗi đánh máy "tháng 98", đã xác thực ngày ký số 04-09-2026 và CSDLQG VBPL phapluat.gov.vn ghi ngày ban hành 03-09-2026): quy định chi tiết khoản 4 Điều 6 và khoản 2 Điều 17 Nghị định 302/2026/NĐ-CP (chưa có trong sổ); Điều 12 quy định hiệu lực từ ngày 15-09-2026 và thay thế Thông tư 38/2013/TT-BCT (chưa có trong sổ). Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-10'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng 1. Thông tư này quy định chi tiết khoản 4 Điều 6 và khoản 2 Điều 17 Nghị định số 302/2026/NĐ-CP ngày 01 tháng 8 năm 2026 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Thương mại về hoạt động mua bán hàng hóa qua Sở giao dịch hàng hóa, bao gồm: a) Báo cáo mô tả hệ thống công nghệ thông tin và các tài liệu chứng minh đáp ứng điều kiện về hệ thống công nghệ thông tin trong hồ'
+      trang_pdf: 1
+      sha256_pdf: 393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d
+    - dieu: 2
+      noi_dung: 'Điều 2. Giải thích từ ngữ Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau: 1. Nền tảng quản lý thương mại và thị trường là hệ thống thông tin do Bộ Công Thương quản lý, vận hành để tiếp nhận, quản lý, lưu trữ, khai thác dữ liệu phục vụ công tác quản lý nhà nước đối với hoạt động mua bán hàng hóa qua Sở giao dịch hàng hóa. 2. Kết nối dữ liệu là việc kết nối, cung cấp và chia sẻ dữ liệu theo quy định tại Thông tư này.'
+      trang_pdf: 2
+      sha256_pdf: 393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d
+    - dieu: 3
+      noi_dung: Điều 3. Báo cáo mô tả hệ thống công nghệ thông tin và các tài liệu chứng minh đáp ứng điều kiện 1. Doanh nghiệp đề nghị thành lập Sở giao dịch hàng hóa có trách nhiệm lập Báo cáo mô tả hệ thống công nghệ thông tin theo Mẫu số 01, Phụ lục I ban hành kèm theo Thông tư này.
+      trang_pdf: 2
+      sha256_pdf: 393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d
+    - dieu: 4
+      noi_dung: Điều 4. Yêu cầu đối với Đề án 1. Doanh nghiệp đề nghị thành lập Sở giao dịch hàng hóa có trách nhiệm xây dựng Đề án theo Mẫu số 02 tại Phụ lục II ban hành kèm theo Thông tư này.
+      trang_pdf: 3
+      sha256_pdf: 393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d
+    - dieu: 5
+      noi_dung: Điều 5. Kết nối, cung cấp và chia sẻ dữ liệu 1. Sở giao dịch hàng hóa, Trung tâm thanh toán bù trừ có trách nhiệm kết nối, cung cấp và chia sẻ dữ liệu với Bộ Công Thương theo quy định của Nghị định số 302/2026/NĐ-CP và Thông tư này. 2. Việc kết nối, cung cấp và chia sẻ dữ liệu được thực hiện thông qua Nền tảng quản lý thương mại và thị trường hoặc phương thức khác do Bộ Công Thương thông báo.
+      trang_pdf: 4
+      sha256_pdf: 393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d
+    - dieu: 6
+      noi_dung: Điều 6. Thời điểm và tần suất cung cấp dữ liệu 1. Dữ liệu về lệnh giao dịch, kết quả giao dịch, giá giao dịch, khối lượng giao dịch, vị thế giao dịch, nghĩa vụ ký quỹ, nghĩa vụ thanh toán và cảnh báo rủi ro được cung cấp theo thời gian thực. 2. Dữ liệu tổng hợp về hoạt động giao dịch, thanh toán bù trừ, ký quỹ và quản lý vị thế được cung cấp sau khi kết thúc phiên giao dịch, chậm nhất trước khi bắt đầu phiên giao dịch tiếp theo.
+      trang_pdf: 5
+      sha256_pdf: 393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d
+    - dieu: 7
+      noi_dung: Điều 7. Nguyên tắc thực hiện chế độ báo cáo 1. Sở giao dịch hàng hóa, Trung tâm thanh toán bù trừ thực hiện chế độ báo cáo định kỳ và báo cáo đột xuất theo quy định tại Thông tư này. 2. Báo cáo được gửi đến Bộ Công Thương thông qua Nền tảng quản lý thương mại và thị trường. Trường hợp chưa thực hiện được việc gửi báo cáo qua Nền tảng quản lý thương mại và thị trường thì thực hiện theo phương thức khác do Bộ Công Thương thông báo.
+      trang_pdf: 5
+      sha256_pdf: 393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d
+    - dieu: 8
+      noi_dung: 'Điều 8. Báo cáo định kỳ 1. Sở giao dịch hàng hóa, Trung tâm thanh toán bù trừ thực hiện chế độ báo cáo định kỳ theo mẫu quy định tại Phụ lục IV ban hành kèm theo Thông tư này. 2. Các loại báo cáo định kỳ bao gồm: a) Báo cáo tuần; b) Báo cáo tháng; c) Báo cáo quý; d) Báo cáo 06 tháng; đ) Báo cáo năm.'
+      trang_pdf: 6
+      sha256_pdf: 393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d
+    - dieu: 9
+      noi_dung: 'Điều 9. Báo cáo đột xuất 1. Sở giao dịch hàng hóa, Trung tâm thanh toán bù trừ có trách nhiệm thực hiện báo cáo đột xuất khi xảy ra một trong các trường hợp sau đây: a) Xảy ra sự cố kỹ thuật hoặc có nguy cơ ảnh hưởng đến an toàn hệ thống, hoạt động giao dịch, thanh toán bù trừ hoặc việc kết nối, cung cấp dữ liệu;'
+      trang_pdf: 7
+      sha256_pdf: 393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d
+    - dieu: 10
+      noi_dung: 'Điều 10. Trách nhiệm của các đơn vị thuộc Bộ Công Thương 1. Cục Quản lý và Phát triển thị trường trong nước có trách nhiệm: a) Là đầu mối giúp Bộ trưởng Bộ Công Thương tổ chức thực hiện Thông tư này; b) Chủ trì tiếp nhận, tổng hợp, thẩm tra hồ sơ đề nghị thành lập Sở giao dịch hàng hóa theo quy định của pháp luật; c) Chủ trì xây dựng, quản lý, vận hành Nền tảng quản lý thương mại và thị trường;'
+      trang_pdf: 8
+      sha256_pdf: 393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d
+    - dieu: 11
+      noi_dung: Điều 11. Trách nhiệm của Sở giao dịch hàng hóa, Trung tâm thanh toán bù trừ 1. Thực hiện chế độ báo cáo, kết nối, cung cấp và chia sẻ dữ liệu theo quy định tại Thông tư này. 2. Bảo đảm tính đầy đủ, chính xác, trung thực, kịp thời của dữ liệu và báo cáo cung cấp cho Bộ Công Thương. 3. Duy trì các điều kiện cần thiết để thực hiện việc kết nối, cung cấp và chia sẻ dữ liệu theo quy định tại Thông tư này.
+      trang_pdf: 8
+      sha256_pdf: 393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d
+    - dieu: 12
+      noi_dung: Điều 12. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 15 tháng 9 năm 2026.
+      trang_pdf: 8
+      sha256_pdf: 393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d
+ghi_chu: Đóng issue

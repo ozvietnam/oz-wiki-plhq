@@ -1,0 +1,45 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 02/2026/TT-BCT
+loai: THONG_TU
+ten: Quy định một số biện pháp thi hành Luật Hóa chất và Nghị định số 25/2026/NĐ-CP của Chính phủ quy định chi tiết và biện pháp để tổ chức, hướng dẫn thi hành một số điều của Luật Hóa chất về phát triển ngành công nghiệp hóa chất và an toàn, an ninh hóa chất
+co_quan: BCT
+ngay_ban_hanh: '2026-01-17'
+hieu_luc_tu: '2026-01-17'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bct
+  - quan-ly-ngoai-thuong/giay-phep
+quan_he:
+  huong_dan:
+    - so_hieu: 69/2025/QH15
+      pham_vi: Luật Hóa chất năm 2025
+      tu_ngay: '2026-01-01'
+    - so_hieu: 25/2026/NĐ-CP
+      pham_vi: Nghị định quy định chi tiết về phát triển ngành công nghiệp hóa chất và an toàn, an ninh hóa chất
+      tu_ngay: '2026-01-17'
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/02-bct.signed.pdf
+    truy_cap: '2026-12-09'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/02-2026-tt-bct.pdf
+  - raw/ocr/02-2026-tt-bct.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (02-bct.signed.pdf, 46 trang, SHA-256 42a22840c0ec1bf6fa9ff543446328be3851568cf36f937620e4b785777a432a) qua raw/ocr/02-2026-tt-bct.ocr.txt và Cổng TTĐT Chính phủ (chinhphu.vn) / Bộ Công Thương (moit.gov.vn): ban hành và có hiệu lực cùng ngày 17-01-2026 (Điều 6 khoản 1). Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-10'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh Thông tư này quy định một số biện pháp thi hành Luật Hóa chất và.Nghị định sô 25/2026/NĐ-CP của Chính phủ quy định chi tiết và biện pháp dé tổ chức, hướng dẫn thi hành một số điều của Luật Hóa chất về phát triển ngành công nghiệp hóa chất và an toàn, an ninh hóa chất, bao gồm: 1. Ghi mã số chứng chỉ tư vấn chuyên ngành hóa chất.'
+      trang_pdf: 1
+    - dieu: 3
+      noi_dung: Điều 3. Ghi mã SỐ chứng chỉ, biểu mẫu sử dung trong cấp, cấp lại, cấp điều chỉnh, thu hồi chứng chỉ tư vẫn chuyên ngành hóa chất 1. Ghi mã số chứng chỉ tư vấn chuyên ngành hóa chất ` a) Mã số chứng chỉ cấp mới được ghi theo số định danh cá nhân đối với . công dân nước Cộng hòa xã hội chủ nghĩa Việt Nam hoặc số giấy phép lao động, hoặc số giấy xác nhận không thuộc diện cấp giấy phép lao động tại Việt Nam đối với người nước ngoài;
+      trang_pdf: 2
+    - dieu: 4
+      noi_dung: Điều 4. Phòng ngừa, ứng phó sự cố hóa chất 1. Nội dung của Kế hoạch phòng ngừa, ứng phó sự có hóa chất; Biện pháp phòng ngừa, ứng phó sự có hóa chất; Biện pháp phòng ngừa, ứng phó sự cô hóa chất trong vận chuyển; Kế hoạch phòng ngừa, ứng phó sự cô hóa chất cấp tinh thực hiện theo hướng dẫn tại Phụ lục II ban hành kèm theo Thông tư này.
+      trang_pdf: 2
+    - dieu: 6
+      noi_dung: Điều 6. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành từ ngày? thángØ 4 năm 2026. 2. Trong quá trình. triển khai, nếu phát sinh vướng mắc, các cơ quan, tổ _chức, cá nhân gửi ý kiến về Bộ Công Thương (qua Cục Hóa chất) dé được xem xét sửa đổi, bỗ sung hoặc hướng dẫn kịp thời. /. p/
+      trang_pdf: 4
+ghi_chu: Đóng issue

@@ -1,0 +1,41 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 149/2025/QH15
+loai: LUAT
+ten: Luật sửa đổi, bổ sung một số điều của Luật Thuế giá trị gia tăng
+co_quan: QH
+ngay_ban_hanh: '2025-12-11'
+hieu_luc_tu: '2026-01-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - thue/thue-noi-dia-khau-nk
+quan_he:
+  sua_doi:
+    - so_hieu: 48/2024/QH15
+      pham_vi: Sửa đổi, bổ sung khoản 1 và khoản 25 Điều 5; khoản 5 Điều 9 Luật Thuế giá trị gia tăng
+      tu_ngay: '2026-01-01'
+      can_cu: Điều 1 khoản 1 và khoản 2 Luật 149/2025/QH15
+  bai_bo:
+    - so_hieu: 48/2024/QH15
+      pham_vi: Bãi bỏ khoản 3 Điều 12 và điểm c khoản 9 Điều 15 Luật Thuế giá trị gia tăng
+      tu_ngay: '2026-01-01'
+      can_cu: Điều 1 khoản 3 Luật 149/2025/QH15
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat149.signed.pdf
+    truy_cap: '2026-12-09'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/149-2025-qh15.pdf
+  - raw/ocr/149-2025-qh15.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (luat149.signed.pdf, 2 trang, SHA-256 5c9ee94f7139165174b437e042dcd9385d6d146bcee1fa4889a0f10ef7177183) qua bản OCR raw/ocr/149-2025-qh15.ocr.txt: Quốc hội khóa XV kỳ họp thứ 10 thông qua ngày 11-12-2025; Điều 2 quy định hiệu lực từ ngày 01-01-2026; Điều 1 sửa đổi, bổ sung khoản 1, khoản 25 Điều 5, khoản 5 Điều 9 và bãi bỏ khoản 3 Điều 12, điểm c khoản 9 Điều 15 Luật Thuế giá trị gia tăng 48/2024/QH15 (đã được sửa đổi bởi 90/2025/QH15). Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-10'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Sửa đỗi, bỗ sung một số điều của Luật Thuế giá tri gia tăng 1. Sửa đổi, bd sung một số khoản của Điều 5 như sau: a) Sửa đổi, bổ sung khoản | như sau: “1. Sản phẩm cây trồng, rừng trồng, chăn nuôi, thủy sản nuôi trồng, đánh bắt chưa chế biến thành các sản phẩm khác hoặc chỉ qua sơ chế thông thường của tổ chức, cá nhân tự sản xuất, đánh bắt bán ra và ở khâu nhập khẩu.'
+      trang_pdf: 1
+    - dieu: 2
+      noi_dung: Điều 2. Hiệu lực thi hành Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026. Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV, Ky hop thứ 10 thông qua ngày 11 thang 12 năm 2025. TỊCH QUÓC HỘI
+      trang_pdf: 2
+ghi_chu: Đóng issue

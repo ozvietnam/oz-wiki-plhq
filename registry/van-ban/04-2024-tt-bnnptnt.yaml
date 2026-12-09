@@ -1,0 +1,46 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 04/2024/TT-BNNPTNT
+loai: THONG_TU
+ten: Sửa đổi, bổ sung một số điều của các Thông tư quy định về kiểm dịch động vật, sản phẩm động vật trên cạn
+co_quan: BNNPTNT
+ngay_ban_hanh: '2024-04-01'
+hieu_luc_tu: '2024-05-16'
+het_hieu_luc_tu: '2026-01-01'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/kiem-dich
+  - kiem-tra-chuyen-nganh/bnnmt
+quan_he:
+  huong_dan:
+    - so_hieu: 79/2015/QH13
+      pham_vi: Luật Thú y
+      tu_ngay: '2016-07-01'
+  sua_doi:
+    - so_hieu: 25/2016/TT-BNNPTNT
+      pham_vi: Sửa đổi, bổ sung, thay thế, bãi bỏ một số điều, cụm từ, phụ lục, biểu mẫu về kiểm dịch động vật, sản phẩm động vật trên cạn (gồm bổ sung cột mã số HS 8 số tại các mẫu hồ sơ)
+      tu_ngay: '2024-05-16'
+      can_cu: Điều 1 và Điều 2 TT 04/2024/TT-BNNPTNT
+nguon:
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/4/41801/49942-1-2024601-60204-2024-tt-bnnptnt.pdf
+    truy_cap: '2026-12-09'
+toan_van: raw/download/congbaocdn.chinhphu.vn/04-2024-tt-bnnptnt.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên Công báo Chính phủ (Số 601+602 ngày 07-05-2024, 13 trang, SHA-256 0c27564186f08dab1fd63c46460e316d45a27d9957532ce2fea66fb3c3ef93eb) và Điều 30 khoản 2 điểm d Thông tư 01/2026/TT-BNNMT: ban hành 01-04-2024, hiệu lực từ 16-05-2024 (Điều 3 khoản 1), sửa đổi bổ sung TT 25/2016/TT-BNNPTNT. Đã hết hiệu lực toàn bộ từ ngày 01-01-2026 do bị Thông tư 01/2026/TT-BNNMT thay thế.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-10'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Sửa đổi, bổ sung một số điều của Thông tư số 25/2016/TTBNNPTNT ngày 30/6/2016 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về kiểm dịch động vật, sản phẩm động vật trên cạn (được sửa đổi, bổ sung tại Thông tư số 35/2018/TT-BNNPTNT ngày 25/12/2018, Thông tư số 09/2022/TT-BNNPTNT ngày 19/8/2022 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) 1. Sửa đổi, bổ sung khoản 1 Điều 9 như sau: “1.'
+      trang_pdf: 1
+      sha256_pdf: 0c27564186f08dab1fd63c46460e316d45a27d9957532ce2fea66fb3c3ef93eb
+    - dieu: 2
+      noi_dung: Điều 2. Sửa đổi, bổ sung, thay thế, bãi bỏ một số cụm từ, phụ lục, biểu mẫu của Thông tư số 25/2016/TT-BNNPTNT ngày 30/6/2016 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về kiểm dịch động vật, sản phẩm động vật trên cạn (được sửa đổi, bổ sung tại Thông tư số 35/2018/TTBNNPTNT ngày 25/12/2018, Thông tư số 09/2022/TT-BNNPTNT ngày 19/8/2022 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) 1. Bãi bỏ khoản 1a Điều 1, khoản 2a
+      trang_pdf: 2
+      sha256_pdf: 0c27564186f08dab1fd63c46460e316d45a27d9957532ce2fea66fb3c3ef93eb
+    - dieu: 3
+      noi_dung: Điều 3. Điều khoản thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 16 tháng 5 năm 2024. 2. Đối với các hồ sơ đăng ký, khai báo kiểm dịch, đăng ký kiểm tra xác nhận chất lượng thức ăn chăn nuôi, thủy sản có nguồn gốc động vật nhập khẩu, hồ sơ đề nghị miễn giảm kiểm tra nhà nước về chất lượng thức ăn chăn nuôi, thủy sản có nguồn gốc động vật nhập khẩu đã nộp trước thời điểm Thông tư này có hiệu lực thi hành thì thực hiện theo quy định của
+      trang_pdf: 7
+      sha256_pdf: 0c27564186f08dab1fd63c46460e316d45a27d9957532ce2fea66fb3c3ef93eb
+ghi_chu: Đóng issue

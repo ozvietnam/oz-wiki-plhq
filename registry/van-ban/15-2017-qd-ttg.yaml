@@ -1,0 +1,45 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 15/2017/QĐ-TTg
+loai: QUYET_DINH
+ten: Ban hành Danh mục hàng hóa nhập khẩu phải làm thủ tục hải quan tại cửa khẩu nhập
+co_quan: TTG
+ngay_ban_hanh: '2017-05-12'
+hieu_luc_tu: '2017-07-01'
+het_hieu_luc_tu: '2019-09-01'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - hai-quan/thu-tuc
+quan_he:
+  huong_dan:
+    - so_hieu: 54/2014/QH13
+      pham_vi: Luật Hải quan
+      tu_ngay: '2015-01-01'
+    - so_hieu: 08/2015/NĐ-CP
+      pham_vi: Nghị định quy định chi tiết Luật Hải quan
+      tu_ngay: '2015-03-15'
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/05/15.signed.pdf
+    truy_cap: '2026-12-09'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/15-2017-qd-ttg.pdf
+  - raw/ocr/15-2017-qd-ttg.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (15.signed.pdf, 6 trang, SHA-256 bd8dcd57f3ac86a4f952e13d9c725e3cff3f1115e4dea7990c70c5e17670b586) qua bản OCR raw/ocr/15-2017-qd-ttg.ocr.txt và Điều 6 khoản 1 Quyết định 23/2019/QĐ-TTg: ban hành 12-05-2017, hiệu lực từ 01-07-2017 (Điều 4). Đã hết hiệu lực toàn bộ từ ngày 01-09-2019 do bị Quyết định 23/2019/QĐ-TTg thay thế (sau đó 23/2019/QĐ-TTg cũng đã bị thay thế bởi 31/2026/QĐ-TTg từ 14-08-2026).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-10'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Ban hành kèm theo Quyết định nảy Danh mục hàng hóa nhập khẩu phải làm thủ tục hải quan tại cửa khẩu nhập (sau đây gọi tắt là ‘Danh mục). Hàng hóa không thuộc Danh mục kèm theo Quyết định này được làm thủ tục hải quan tại cửa khẩu nhập hoặc các địa điểm làm thủ tục hải quan ngoài cửa khẩu nhập theo quy định của Luật hải quan, Nghị định số 08/2015/NĐ-CP ngày 21 tháng 01 năm 2015 của Chính phủ.
+      trang_pdf: 1
+    - dieu: 2
+      noi_dung: 'Điều 2. Hàng hóa nhập khẩu thuộc Danh mục kèm theo Quyết định này được làm thủ tục hải quan tại cửa khâu nhập hoặc tại các địa điễm làm thủ tục hải quan ngoài cửa khâu nhập trong các trường hợp sau: 1. Thiết bị, máy móc, vật tư nhập khẩu để xây dựng nhà máy, công trình được làm thủ tục hải quan tại cơ quan hải quan nơi có nhà máy, công trình _ hoặc kho của nhà máy, công trình.'
+      trang_pdf: 1
+    - dieu: 3
+      noi_dung: Điều 3. Bộ Tài chính chỉ đạo cơ quan hải quan phối hợp với cơ quan quản lý chuyên ngành liên quan tăng cường kiểm soát đối với các hàng hóa nhập khẩu có rủi ro cao trong quản lý, đảm bảo yêu cầu về quản lý thuế, quốc phòng, an ninh, kiểm dich hàng hóa thuộc Danh mục hàng hóa nhập khẩu phải làm thủ tục hải quan tại cửa khẩu nhập.
+      trang_pdf: 2
+    - dieu: 4
+      noi_dung: Điều 4. Quyết định này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2017. Căn cứ tình hình xuất khẩu, nhập khẩu trong từng thời kỳ, Bộ Tài chính có trách nhiệm chủ trì, phối hợp với Bộ Công Thương và các bộ quản lý chuyên ngành theo dõi, rà soát, báo cáo Thủ tướng Chính phủ sửa đổi, bé sung Quyết định này.
+      trang_pdf: 2
+ghi_chu: Đóng issue

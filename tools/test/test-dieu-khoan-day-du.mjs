@@ -420,7 +420,87 @@ try {
     assert.ok(itemsBroken[3].noi_dung.includes('Sửa đổi Điều 18'));
   });
 
-  console.log(`\n${passed}/7 test điều khoản đầy đủ đạt.`);
+  // 8. Hồi quy đồng bộ số trang đứng riêng ở lề đầu/cuối trang giữa trích điều khoản đầy đủ và kiểm tra điều khoản
+  await test('kiemTraDieuKhoan khớp Điều vắt qua 2 trang có số trang lề riêng trên PDF không có CÔNG BÁO/Số', () => {
+    const tmp = makeTmp();
+    mkdirSync(join(tmp, 'raw'), { recursive: true });
+    const fakePdfRel = 'raw/47-test.pdf';
+    const fakePdfAbs = join(tmp, fakePdfRel);
+    writeFileSync(fakePdfAbs, 'fake-pdf-content', 'utf8');
+    const shaPdf = createHash('sha256').update('fake-pdf-content').digest('hex');
+
+    const p1 = [
+      'BỘ CÔNG THƯƠNG',
+      'Số: 47/2026/TT-BCT',
+      'THÔNG TƯ',
+      'Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng',
+      '1. Thông tư này quy định chi tiết hồ sơ thành lập Sở giao dịch hàng hóa.',
+      'a) Báo cáo mô tả hệ thống công nghệ thông tin đáp ứng điều kiện.',
+      'b) Nội dung Đề án giải trình mô hình tổ chức hoạt động giao dịch.',
+      'c) Chế độ báo cáo và kết nối dữ liệu trong hoạt động mua bán',
+    ].join('\n');
+    const p2 = [
+      '2',
+      'hàng hóa qua Sở giao dịch hàng hóa thuộc phạm vi quản lý nhà nước.',
+      '2. Thông tư này áp dụng đối với:',
+      'a) Sở giao dịch hàng hóa được thành lập và hoạt động tại Việt Nam;',
+      'b) Trung tâm thanh toán bù trừ;',
+      'c) Thành viên của Sở giao dịch hàng hóa và tổ chức liên quan.',
+      'Điều 2. Hiệu lực thi hành',
+      'Thông tư này có hiệu lực thi hành kể từ ngày 15 tháng 9 năm 2026.',
+    ].join('\n');
+    const rawPdfText = `${p1}\f${p2}`;
+
+    writeMinimalRegistry(tmp, [
+      {
+        slug: '47-2026-tt-bct',
+        data: {
+          so_hieu: '47/2026/TT-BCT',
+          loai: 'THONG_TU',
+          ten: 'Thử nghiệm bỏ số trang lề',
+          ngay_ban_hanh: '2026-09-03',
+          hieu_luc_tu: '2026-09-15',
+          tinh_trang: 'CON_HIEU_LUC',
+          nhanh: ['quan-ly-ngoai-thuong'],
+          nguon: [{ url: 'https://vbpl.vn/test', truy_cap: '2026-12-10' }],
+          toan_van: fakePdfRel,
+          xac_minh: {
+            muc: 'NGUON_A',
+            pham_vi: 'test',
+            hieu_luc_da_doi_chieu: true,
+            ngay: '2026-12-10',
+            boi: 'test',
+            dieu_khoan: [
+              {
+                dieu: 1,
+                noi_dung: 'Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng 1. Thông tư này quy định chi tiết hồ sơ thành lập Sở giao dịch hàng hóa.',
+                trang_pdf: 1,
+                sha256_pdf: shaPdf,
+              },
+            ],
+          },
+        },
+      },
+    ]);
+
+    const resTrich = chayTrichDieuKhoanDayDu({
+      root: tmp,
+      write: true,
+      slugs: ['47-2026-tt-bct'],
+      coPdftotext: true,
+      docPdf: () => rawPdfText,
+    });
+    assert.equal(resTrich.da_trich, 1);
+
+    const kq = kiemTraDieuKhoan(napSo(tmp), {
+      root: tmp,
+      coPdftotext: true,
+      docPdf: () => rawPdfText,
+    });
+    assert.deepEqual(kq.loi, []);
+  });
+
+  console.log(`\n${passed}/8 test điều khoản đầy đủ đạt.`);
 } finally {
   for (const d of tmpDirs) {
     rmSync(d, { recursive: true, force: true });

@@ -53,9 +53,26 @@ function tachTrang(rawText) {
 }
 
 function boHeaderCongBaoDauTrang(pageText) {
-  return String(pageText ?? '')
+  const cleaned = String(pageText ?? '')
     .replace(RE_CONG_BAO_HEADER, '')
     .replace(RE_CHU_KY_SO_KIEM_TRA, '');
+  const lines = cleaned.replace(/\r\n?/g, '\n').split('\n');
+  let firstNonEmpty = -1;
+  let lastNonEmpty = -1;
+  for (let i = 0; i < lines.length; i += 1) {
+    if (lines[i].trim() !== '') {
+      if (firstNonEmpty === -1) firstNonEmpty = i;
+      lastNonEmpty = i;
+    }
+  }
+  const nonEmptyCount = lines.reduce((n, l) => n + (l.trim() !== '' ? 1 : 0), 0);
+  if (nonEmptyCount < 8) return cleaned;
+  return lines
+    .filter((line, i) => {
+      if (i !== firstNonEmpty && i !== lastNonEmpty) return true;
+      return !/^\d{1,4}$/.test(line.trim());
+    })
+    .join('\n');
 }
 
 function boHeaderCongBaoChiDong(pageText) {
