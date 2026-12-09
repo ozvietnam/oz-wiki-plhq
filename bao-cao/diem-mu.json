@@ -1,16 +1,7 @@
 {
   "ngay": "2026-12-09",
-  "tong": 3088,
+  "tong": 3075,
   "diem": [
-    {
-      "ma": "CO_QUAN_DA_SAP_NHAP",
-      "muc": "Thấp",
-      "tieuDe": "01/2024/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT",
-      "muc_tieu": "01/2024/TT-BNNPTNT",
-      "viec": "Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.",
-      "luong": "do-tham",
-      "trongSo": 0
-    },
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
       "muc": "Thấp",
@@ -45,15 +36,6 @@
       "muc_tieu": "06/2018/TT-BNNPTNT",
       "viec": "Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.",
       "luong": "do-tham",
-      "trongSo": 0
-    },
-    {
-      "ma": "THIEU_VBHN",
-      "muc": "Vừa",
-      "tieuDe": "06/2022/NĐ-CP đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất",
-      "muc_tieu": "06/2022/NĐ-CP",
-      "viec": "Tìm văn bản hợp nhất (VBHN) của 06/2022/NĐ-CP trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 06/2022/NĐ-CP.",
-      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {
@@ -6078,6 +6060,15 @@
       "trongSo": 0
     },
     {
+      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
+      "muc": "Vừa",
+      "tieuDe": "19/2023/QH15: văn bản nền tảng chưa có trang wiki/sources/19-2023-qh15.md",
+      "muc_tieu": "19/2023/QH15",
+      "viec": "Đã có toàn văn (raw/download/datafiles.chinhphu.vn/19-2023-qh15.pdf) nhưng chưa có wiki/sources/19-2023-qh15.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
+      "luong": "doc-hieu",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "1900/TB-TCHQ/2018: TB-TCHQ chưa có nguồn chính thống",
@@ -6561,6 +6552,15 @@
       "muc_tieu": "1927/TB-TCHQ/2020",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
+      "muc": "Vừa",
+      "tieuDe": "193/2025/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/193-2025-nd-cp.md",
+      "muc_tieu": "193/2025/NĐ-CP",
+      "viec": "Đã có toàn văn (raw/download/congbaocdn.chinhphu.vn/193-2025-nd-cp.pdf,raw/download/congbaocdn.chinhphu.vn/57490-1-2025931-932193-2025-nd-cp.pdf,raw/download/congbaocdn.chinhphu.vn/57493-1-2025933-934193-2025-nd-cp.pdf) nhưng chưa có wiki/sources/193-2025-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
+      "luong": "doc-hieu",
       "trongSo": 0
     },
     {
@@ -7299,6 +7299,15 @@
       "muc_tieu": "20/2022/TT-BCT",
       "viec": "Đối chiếu hiệu lực áp dụng của 20/2022/TT-BCT: quan_he.huong_dan đang dẫn 14/2017/QH14 (HET_HIEU_LUC). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/20-2022-tt-bct.yaml.",
       "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
+      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
+      "muc": "Vừa",
+      "tieuDe": "20/2023/QH15: văn bản nền tảng chưa có trang wiki/sources/20-2023-qh15.md",
+      "muc_tieu": "20/2023/QH15",
+      "viec": "Đã có toàn văn (raw/download/datafiles.chinhphu.vn/20-2023-qh15.pdf) nhưng chưa có wiki/sources/20-2023-qh15.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
+      "luong": "doc-hieu",
       "trongSo": 0
     },
     {
@@ -17634,6 +17643,15 @@
       "trongSo": 0
     },
     {
+      "ma": "CO_QUAN_DA_SAP_NHAP",
+      "muc": "Thấp",
+      "tieuDe": "51/VBHN-BGTVT (Bộ Giao thông vận tải) còn ghi hiệu lực — cơ quan đã sáp nhập vào BXD",
+      "muc_tieu": "51/VBHN-BGTVT",
+      "viec": "Kiểm tra BXD đã ban hành văn bản thay thế chưa.",
+      "luong": "do-tham",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "510/TB-TCHQ/2018: TB-TCHQ chưa có nguồn chính thống",
@@ -18795,6 +18813,15 @@
       "trongSo": 0
     },
     {
+      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
+      "muc": "Vừa",
+      "tieuDe": "55/2024/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/55-2024-nd-cp.md",
+      "muc_tieu": "55/2024/NĐ-CP",
+      "viec": "Đã có toàn văn (raw/download/congbaocdn.chinhphu.vn/55-2024-nd-cp.pdf) nhưng chưa có wiki/sources/55-2024-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
+      "luong": "doc-hieu",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "552/TB-TCHQ/2019: TB-TCHQ chưa có nguồn chính thống",
@@ -19467,15 +19494,6 @@
       "muc_tieu": "5768/TB-TCHQ/2018",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "THIEU_VBHN",
-      "muc": "Vừa",
-      "tieuDe": "58/2017/NĐ-CP đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất",
-      "muc_tieu": "58/2017/NĐ-CP",
-      "viec": "Tìm văn bản hợp nhất (VBHN) của 58/2017/NĐ-CP trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 58/2017/NĐ-CP.",
-      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {
@@ -25632,141 +25650,6 @@
       "muc_tieu": "99899/TB-TCHQ/2023",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 2998/QĐ-BNN-TT nhưng sổ chưa có",
-      "muc_tieu": "2998/QĐ-BNN-TT",
-      "viec": "Thêm vào sổ (wiki/sources/06-2018-tt-bnnptnt.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 2999/QĐ-BNN-TT nhưng sổ chưa có",
-      "muc_tieu": "2999/QĐ-BNN-TT",
-      "viec": "Thêm vào sổ (wiki/sources/06-2018-tt-bnnptnt.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 19/2023/QH15 nhưng sổ chưa có",
-      "muc_tieu": "19/2023/QH15",
-      "viec": "Thêm vào sổ (wiki/sources/31-2026-tt-bct.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 20/2023/QH15 nhưng sổ chưa có",
-      "muc_tieu": "20/2023/QH15",
-      "viec": "Thêm vào sổ (wiki/sources/31-2026-tt-bct.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 55/2024/NĐ-CP nhưng sổ chưa có",
-      "muc_tieu": "55/2024/NĐ-CP",
-      "viec": "Thêm vào sổ (wiki/sources/31-2026-tt-bct.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 109/2025/NĐ-CP nhưng sổ chưa có",
-      "muc_tieu": "109/2025/NĐ-CP",
-      "viec": "Thêm vào sổ (wiki/sources/31-2026-tt-bct.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 193/2025/NĐ-CP nhưng sổ chưa có",
-      "muc_tieu": "193/2025/NĐ-CP",
-      "viec": "Thêm vào sổ (wiki/sources/31-2026-tt-bct.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 21/2012/NĐ-CP nhưng sổ chưa có",
-      "muc_tieu": "21/2012/NĐ-CP",
-      "viec": "Thêm vào sổ (wiki/sources/58-2017-nd-cp.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 34/2016/QĐ-TTg nhưng sổ chưa có",
-      "muc_tieu": "34/2016/QĐ-TTg",
-      "viec": "Thêm vào sổ (wiki/sources/58-2017-nd-cp.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 70/2016/NĐ-CP nhưng sổ chưa có",
-      "muc_tieu": "70/2016/NĐ-CP",
-      "viec": "Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 147/2018/NĐ-CP nhưng sổ chưa có",
-      "muc_tieu": "147/2018/NĐ-CP",
-      "viec": "Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 37/2017/NĐ-CP nhưng sổ chưa có",
-      "muc_tieu": "37/2017/NĐ-CP",
-      "viec": "Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 29/2017/NĐ-CP nhưng sổ chưa có",
-      "muc_tieu": "29/2017/NĐ-CP",
-      "viec": "Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 05/2017/NĐ-CP nhưng sổ chưa có",
-      "muc_tieu": "05/2017/NĐ-CP",
-      "viec": "Thêm vào sổ (wiki/sources/69-2022-nd-cp.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 17/2012/NĐ-CP nhưng sổ chưa có",
-      "muc_tieu": "17/2012/NĐ-CP",
-      "viec": "Thêm vào sổ (wiki/sources/90-2025-nd-cp.md).",
-      "luong": "lien-ket-cheo",
       "trongSo": 0
     },
     {

@@ -3,7 +3,7 @@
   "luoc_do_phien_ban": "1.7.0",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
-  "tong": 3476,
+  "tong": 3494,
   "van_ban": [
     {
       "id": "vb:01-2009-tt-bkhcn",
@@ -710,7 +710,7 @@
       "co_quan": "BNNPTNT",
       "ngay_ban_hanh": "2024-02-02",
       "hieu_luc_tu": "2024-03-20",
-      "tinh_trang": "CON_HIEU_LUC",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
       "nhanh": [
         "quan-ly-ngoai-thuong/giay-phep"
       ],
@@ -759,7 +759,7 @@
       },
       "xac_minh": {
         "muc": "NGUON_A",
-        "pham_vi": "PDF Công báo số 329+330 ngày 21-02-2024 (lớp chữ): Điều 3 khoản 1 hiệu lực 20-03-2024; khoản 2 thay/bãi 11/2021, một phần 16/2021 và 01/2022 TT-BNNPTNT; tình trạng hiện tại: sổ không có văn bản sau ghi thay/bãi TT 01/2024",
+        "pham_vi": "Đối chiếu toàn văn PDF (48972-1-2024329-33001-2024-tt-bnnptnt.pdf), thẻ vanban.chinhphu.vn (docid=209723) và khoản 3 Điều 6 Thông tư 27/2026/TT-BNNMT: ban hành 02-02-2024, hiệu lực từ 20-03-2024; từ 01-07-2026 hết hiệu lực một phần do Điều 6 khoản 3 TT 27/2026/TT-BNNMT bãi bỏ các quy định về kiểm tra chất lượng đối với sản phẩm, hàng hóa tại Phụ lục II và Phụ lục III.",
         "hieu_luc_da_doi_chieu": true,
         "ngay": "2026-11-21",
         "boi": "tho-bo-ba-01@ozvietnam",
@@ -867,9 +867,19 @@
         "wiki/sources/01-2024-tt-bnnptnt.md"
       ],
       "slug": "01-2024-tt-bnnptnt",
-      "van": "6cd34aa3d8673fd9419292fc44b6d4152ed3051a9fff52649a3fa54983952793",
+      "van": "0b5a934a43984a173c5a62dd8fcceeab12eba32654876a61bfcd2725c52e7a60",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
+        "bi_bai_bo_boi": [
+          {
+            "tu": "27/2026/TT-BNNMT",
+            "quan_he": "bai_bo",
+            "so_hieu": "01/2024/TT-BNNPTNT",
+            "pham_vi": "bãi bỏ các quy định về kiểm tra chất lượng đối với sản phẩm, hàng hóa tại Phụ lục II và Phụ lục III",
+            "tu_ngay": "2026-07-01",
+            "can_cu": "Điều 6 khoản 3 TT 27/2026/TT-BNNMT"
+          }
+        ],
         "duoc_huong_dan_boi": [
           {
             "tu": "8882/CHQ-GSQL",
@@ -1117,11 +1127,18 @@
             "pham_vi": "NĐ chức năng BNNMT",
             "tu_ngay": "2025-02-25"
           }
+        ],
+        "thay_the": [
+          {
+            "so_hieu": "25/2016/TT-BNNPTNT",
+            "tu_ngay": "2026-01-01",
+            "can_cu": "Điều 30 khoản 2 điểm a TT 01/2026/TT-BNNMT"
+          }
         ]
       },
       "xac_minh": {
         "muc": "NGUON_A",
-        "pham_vi": "Đối chiếu thẻ vanban.chinhphu.vn (docid=216592) và toàn văn PDF bậc A có lớp chữ (raw/download/datafiles.chinhphu.vn/01-2026-tt-bnnmt.pdf, 125 trang, SHA-256 832a983a825a26ef5414b1b320a65753c7877719f0c2d51d8ea0de0d7ec81818): Thông tư số 01/2026/TT-BNNMT ngày 01-01-2026 của Bộ Nông nghiệp và Môi trường quy định về kiểm dịch động vật, sản phẩm động vật trên cạn, cấu trúc 4 Chương, 30 Điều (trang 1–27) và 14 Phụ lục (trang 28–125); có hiệu lực thi hành từ ngày 01-01-2026 theo khoản 1 Điều 30 và thay thế 07 Thông tư cũ của Bộ NN&PTNT (25/2016/TT-BNNPTNT, 35/2018/TT-BNNPTNT, 09/2022/TT-BNNPTNT, 04/2024/TT-BNNPTNT, 24/2019/TT-BNNPTNT, 11/2021/TT-BNNPTNT phần liên quan động vật trên cạn, 01/2024/TT-BNNPTNT phần liên quan); đang còn hiệu lực.",
+        "pham_vi": "Đối chiếu thẻ vanban.chinhphu.vn (docid=216592) và toàn văn PDF bậc A có lớp chữ (raw/download/datafiles.chinhphu.vn/01-2026-tt-bnnmt.pdf, 125 trang, SHA-256 832a983a825a26ef5414b1b320a65753c7877719f0c2d51d8ea0de0d7ec81818): Thông tư số 01/2026/TT-BNNMT ngày 01-01-2026 của Bộ Nông nghiệp và Môi trường quy định về kiểm dịch động vật, sản phẩm động vật trên cạn, cấu trúc 4 Chương, 30 Điều (trang 1–27) và 14 Phụ lục (trang 28–125); theo Điều 30 có hiệu lực thi hành từ ngày 01-01-2026, thay thế 05 Thông tư (25/2016/TT-BNNPTNT, 35/2018/TT-BNNPTNT, 09/2022/TT-BNNPTNT, 04/2024/TT-BNNPTNT, 28/2025/TT-BNNMT) và bãi bỏ Điều 22 Thông tư 09/2025/TT-BNNMT (chỉ nối quan_he.thay_the tới 25/2016/TT-BNNPTNT đã có trong sổ); đang còn hiệu lực.",
         "hieu_luc_da_doi_chieu": true,
         "ngay": "2026-11-22",
         "boi": "tho-bo-ba-01@ozvietnam",
@@ -1393,7 +1410,7 @@
         }
       ],
       "slug": "01-2026-tt-bnnmt",
-      "van": "217762c5e8341e371f8f1269caed58ba826b62554f67553f492d1f3ce7b5547b",
+      "van": "5010d068c27cbd686d2a8f7c23fb8070267752d1688fa7e26755bb7100705330",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "duoc_hop_nhat_boi": [
@@ -4996,6 +5013,56 @@
       }
     },
     {
+      "id": "vb:05-2017-nd-cp",
+      "so_hieu": "05/2017/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định về xử lý tài sản chìm đắm trên tuyến đường thủy nội địa, vùng nước cảng biển và vùng biển Việt Nam",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2017-01-16",
+      "hieu_luc_tu": "2017-07-01",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+      "nhanh": [
+        "hai-quan/thu-tuc"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "95/2015/QH13"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-05-2017-nd-cp-22189.htm",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRK-FV6TnNJDgStWqx1rrZrNlgT_1qeDjGxg0y7Lrs4t8oD5_xTsOC-H5_kS4Vrngu&file_name=05_2017_N%c4%90-CP(16724).pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/g7.cdnchinhphu.vn/05-2017-nd-cp.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF lớp chữ Công báo số 125+126/2017 (18 trang, SHA-256 e3483d74f99419fe06ef4782d2a15d844c0fab1d684a0a00d41cd64d95a4a33e) và Điều 5 NĐ 69/2022/NĐ-CP: ban hành 16-01-2017, hiệu lực từ 01-07-2017 (Điều 29, bãi bỏ NĐ 128/2013/NĐ-CP); hết hiệu lực một phần do được sửa đổi, bổ sung khoản 1, khoản 3 Điều 13 bởi Điều 5 NĐ 69/2022/NĐ-CP.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam"
+      },
+      "slug": "05-2017-nd-cp",
+      "van": "19c60b2b941ec458f9a2ba9b2d7c74ca868a1cc178e42d3491eff51afaa523d0",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "69/2022/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "05/2017/NĐ-CP",
+            "tu_ngay": "2022-10-30",
+            "can_cu": "Điều 5"
+          }
+        ]
+      }
+    },
+    {
       "id": "vb:05-2017-qh14",
       "so_hieu": "05/2017/QH14",
       "loai": "LUAT",
@@ -6118,6 +6185,18 @@
             "pham_vi": "các cụm từ về trồng trọt, sơ chế; khoản 2 Điều 4; Phụ lục IXB; mục III Phụ lục XI",
             "tu_ngay": "2018-08-06",
             "can_cu": "Điều 2"
+          },
+          {
+            "so_hieu": "2998/QĐ-BNN-TT",
+            "pham_vi": "bãi bỏ toàn bộ Quy trình VietGAP cho lúa",
+            "tu_ngay": "2018-08-06",
+            "can_cu": "Điều 3 khoản 2"
+          },
+          {
+            "so_hieu": "2999/QĐ-BNN-TT",
+            "pham_vi": "bãi bỏ toàn bộ Quy trình VietGAP cho cà phê",
+            "tu_ngay": "2018-08-06",
+            "can_cu": "Điều 3 khoản 2"
           }
         ]
       },
@@ -6180,7 +6259,7 @@
       },
       "ghi_chu": "Sửa đổi Thông tư 48/2012/TT-BNNPTNT (bỏ lĩnh vực trồng trọt, sơ chế, giữ thủy sản và chăn nuôi); phần thủy sản sẽ bị bãi bỏ từ 15-01-2027 theo Thông tư 68/2026/TT-BNNMT.",
       "slug": "06-2018-tt-bnnptnt",
-      "van": "e1d3f4179e6c783ba9668b4f5760ba8094c005352ed567cbe69c621b8ecd13de",
+      "van": "98781ff81e4f4137f6a082cd294aecffc83701b126de365bca62e160afde6cc1",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "bi_bai_bo_boi": [
@@ -6677,6 +6756,13 @@
             "pham_vi": "khoản 3 Điều 20a; Mẫu số 11, Mẫu số 12 Phụ lục V",
             "tu_ngay": "2026-12-12",
             "can_cu": "khoản 1 và điểm g, h khoản 2 Điều 3 NĐ 396/2026/NĐ-CP"
+          }
+        ],
+        "duoc_hop_nhat_boi": [
+          {
+            "tu": "112/2026/VBHN-NĐ-BNNMT",
+            "quan_he": "hop_nhat",
+            "so_hieu": "06/2022/NĐ-CP"
           }
         ],
         "bi_sua_doi_boi": [
@@ -16420,6 +16506,37 @@
       }
     },
     {
+      "id": "vb:109-2025-nd-cp",
+      "so_hieu": "109/2025/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Thanh tra Chính phủ",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2025-05-20",
+      "hieu_luc_tu": "2025-06-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "bo-may"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/5/44903/56357-1-2025715-716109-2025-nd-cp.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/109-2025-nd-cp.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF lớp chữ Công báo số 715+716/2025 (9 trang, SHA-256 b7475d8bcf0cda143b984eb192ff7c5c72ce2eeb37f5dc3d1277f1b37612ae78): ban hành ngày 20-05-2025; Điều 5 quy định có hiệu lực từ 01-06-2025 và thay thế NĐ 81/2023/NĐ-CP; đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam"
+      },
+      "slug": "109-2025-nd-cp",
+      "van": "d875f054aafb7b7c567abf8af1b46ed62b82c4a05d8676274e8adc5cbd4e54a6",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:109-2025-ubtvqh15",
       "so_hieu": "109/2025/UBTVQH15",
       "loai": "NGHI_QUYET",
@@ -20031,6 +20148,54 @@
       "ghi_chu": "Tách khung pháp lý trao đổi quốc tế kết quả giảm nhẹ phát thải KNK và tín chỉ các-bon (Điều 6.2, 6.4 Thỏa thuận Paris, ITMO) ra khỏi Điều 20a NĐ 06/2022/NĐ-CP. Không áp dụng trực tiếp cho hạn ngạch chất ODS/HFC của Hải quan nhưng kết nối vào chuỗi thị trường các-bon quốc gia.",
       "slug": "112-2026-nd-cp",
       "van": "663459c864dd85031439467f72b2d0896de129bff21497782f5173c5b7b73a94",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "duoc_hop_nhat_boi": [
+          {
+            "tu": "112/2026/VBHN-NĐ-BNNMT",
+            "quan_he": "hop_nhat",
+            "so_hieu": "112/2026/NĐ-CP"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vb:112-2026-vbhn-nd-bnnmt",
+      "so_hieu": "112/2026/VBHN-NĐ-BNNMT",
+      "loai": "VAN_BAN_HOP_NHAT",
+      "ten": "Văn bản hợp nhất Nghị định quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn",
+      "co_quan": "BNNMT",
+      "ngay_ban_hanh": "2026-11-03",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "quan-ly-ngoai-thuong/giay-phep",
+        "kiem-tra-chuyen-nganh/bnnmt"
+      ],
+      "quan_he": {
+        "hop_nhat": [
+          "06/2022/NĐ-CP",
+          "119/2025/NĐ-CP",
+          "83/2026/NĐ-CP",
+          "112/2026/NĐ-CP",
+          "396/2026/NĐ-CP"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/112-vbhn-bnnmt.signed.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/112-2026-vbhn-nd-bnnmt.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF ký số bậc A trên datafiles.chinhphu.vn (173 trang, SHA-256 6a8548ca178748e29db3f5c37df91806e47b3cdfdbe328842ff549a7fefadb7c): Thứ trưởng Bộ NN&MT Lê Trọng Yên ký xác thực ngày 03-11-2026, hợp nhất NĐ 06/2022/NĐ-CP (07-01-2022) cùng các NĐ sửa đổi/bổ sung 119/2025/NĐ-CP, 83/2026/NĐ-CP, 112/2026/NĐ-CP và 396/2026/NĐ-CP (hiệu lực từ 12-12-2026); đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam"
+      },
+      "slug": "112-2026-vbhn-nd-bnnmt",
+      "van": "d1e3e8226c47ddd579e92a8013b2844d3e92ca1710ed8fd09b3ed3f22a1f01d4",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -24964,7 +25129,15 @@
       "slug": "119-2025-nd-cp",
       "van": "a7e7b043539fdc1d6ae0c796ce741cd82f1b264ba45d18b23ada87c54cb4f3b6",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "duoc_hop_nhat_boi": [
+          {
+            "tu": "112/2026/VBHN-NĐ-BNNMT",
+            "quan_he": "hop_nhat",
+            "so_hieu": "119/2025/NĐ-CP"
+          }
+        ]
+      }
     },
     {
       "id": "vb:119-tb-chq-2025",
@@ -26565,6 +26738,45 @@
       ],
       "slug": "120-2024-nd-cp",
       "van": "a5df3b5a4fcd6e8c5067c05dfa67d30e3b451ff8ca38b97ee07be7370245ef6d",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:120-2026-vbhn-nd-bxd",
+      "so_hieu": "120/2026/VBHN-NĐ-BXD",
+      "loai": "VAN_BAN_HOP_NHAT",
+      "ten": "Văn bản hợp nhất Nghị định quy định chi tiết một số điều của Bộ luật Hàng hải Việt Nam về quản lý hoạt động hàng hải",
+      "co_quan": "BXD",
+      "ngay_ban_hanh": "2026-09-30",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "hai-quan/mot-cua",
+        "hai-quan/thu-tuc"
+      ],
+      "quan_he": {
+        "hop_nhat": [
+          "58/2017/NĐ-CP",
+          "69/2022/NĐ-CP",
+          "74/2023/NĐ-CP",
+          "34/2025/NĐ-CP"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://moc.gov.vn/Images/FileVanBan/BXD_120-2026-VBHN-ND-BXD_30092026.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/moc.gov.vn/120-2026-vbhn-nd-bxd.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF lớp chữ từ Cổng TTĐT Bộ Xây dựng (moc.gov.vn, SHA-256 13924f3a34febfeb45b8193c310596f9e697929882c827e467b9b55ab1f17b7a): xác thực ngày 30-09-2026, hợp nhất NĐ 58/2017/NĐ-CP (10-05-2017) cùng 07 văn bản sửa đổi/bổ sung/ngưng hiệu lực gồm 43/2018/NĐ-CP, 84/2018/NĐ-CP, 76/2021/NĐ-CP, 69/2022/NĐ-CP, 74/2023/NĐ-CP, 34/2025/NĐ-CP và 14/2026/NĐ-CP (chỉ liên kết quan_he.hop_nhat tới các NĐ đã có trong sổ); đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam"
+      },
+      "slug": "120-2026-vbhn-nd-bxd",
+      "van": "3df90933aa267019f04772673519a658ca6749cf0e3167125b213cb552af012b",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -40675,6 +40887,89 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:147-2018-nd-cp",
+      "so_hieu": "147/2018/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Sửa đổi, bổ sung một số điều của các Nghị định quy định về điều kiện kinh doanh trong lĩnh vực hàng hải",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2018-10-24",
+      "hieu_luc_tu": "2018-10-24",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+      "nhanh": [
+        "hai-quan/thu-tuc"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "95/2015/QH13"
+        ],
+        "sua_doi": [
+          {
+            "so_hieu": "29/2017/NĐ-CP",
+            "pham_vi": "sửa đổi, bổ sung một số điều về điều kiện cơ sở đào tạo, huấn luyện và tuyển dụng thuyền viên",
+            "tu_ngay": "2018-10-24",
+            "can_cu": "Điều 1"
+          },
+          {
+            "so_hieu": "70/2016/NĐ-CP",
+            "pham_vi": "sửa đổi, bổ sung một số điều về điều kiện cung cấp dịch vụ bảo đảm an toàn hàng hải",
+            "tu_ngay": "2018-10-24",
+            "can_cu": "Điều 2"
+          },
+          {
+            "so_hieu": "37/2017/NĐ-CP",
+            "pham_vi": "sửa đổi, bổ sung một số điều về điều kiện kinh doanh khai thác cảng biển",
+            "tu_ngay": "2018-10-24",
+            "can_cu": "Điều 5"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/10/147-2018-nd-cp.signed.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/147-2018-nd-cp.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF ký số trên datafiles.chinhphu.vn (14 trang, SHA-256 3c6457360a1aa2fa8cfd63c9092db8e0fba65668daf2feb613e1b9f20235cd9a; lớp chữ OCR cũ bị lỗi mã hoá nên không trích JSONL tự động) và đối chiếu qua NĐ 69/2022/NĐ-CP, NĐ 34/2025/NĐ-CP: ban hành ngày 24-10-2018, Điều 7 quy định có hiệu lực từ ngày ký ban hành (24-10-2018); đã được sửa đổi/bãi bỏ một phần bởi NĐ 69/2022/NĐ-CP (Điều 1) và NĐ 34/2025/NĐ-CP (Điều 2 khoản 2).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam"
+      },
+      "slug": "147-2018-nd-cp",
+      "van": "658869c8bb575a0ad5352a5f9f43664c07c79d2f2d348a87b33a61082bfdc744",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_bai_bo_boi": [
+          {
+            "tu": "34/2025/NĐ-CP",
+            "quan_he": "bai_bo",
+            "so_hieu": "147/2018/NĐ-CP",
+            "pham_vi": "bãi bỏ các quy định sửa đổi Mục 3 Chương II NĐ 70/2016/NĐ-CP",
+            "tu_ngay": "2025-04-10",
+            "can_cu": "Điều 2 khoản 2 điểm b"
+          }
+        ],
+        "duoc_hop_nhat_boi": [
+          {
+            "tu": "51/VBHN-BGTVT",
+            "quan_he": "hop_nhat",
+            "so_hieu": "147/2018/NĐ-CP"
+          }
+        ],
+        "bi_sua_doi_boi": [
+          {
+            "tu": "69/2022/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "147/2018/NĐ-CP",
+            "tu_ngay": "2022-10-30",
+            "can_cu": "Điều 1"
+          }
+        ]
+      }
+    },
+    {
       "id": "vb:14742-tb-chq-2026",
       "so_hieu": "14742/TB-CHQ/2026",
       "so_hieu_khac": [
@@ -46157,6 +46452,16 @@
             "tu_ngay": "2024-03-20",
             "can_cu": "Điều 3 khoản 2 điểm b TT 01/2024/TT-BNNPTNT"
           }
+        ],
+        "bi_bai_bo_boi": [
+          {
+            "tu": "27/2026/TT-BNNMT",
+            "quan_he": "bai_bo",
+            "so_hieu": "16/2021/TT-BNNPTNT",
+            "pham_vi": "hết hiệu lực toàn bộ danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn",
+            "tu_ngay": "2026-07-01",
+            "can_cu": "Điều 6 khoản 2 TT 27/2026/TT-BNNMT"
+          }
         ]
       }
     },
@@ -48942,6 +49247,52 @@
       "van": "a312b9def5594b030616454c3022839f68af11e870824346bacdbf9af470fbff",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:17-2012-nd-cp",
+      "so_hieu": "17/2012/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Kiểm toán độc lập",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2012-03-13",
+      "hieu_luc_tu": "2012-05-01",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+      "nhanh": [
+        "bo-may"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-17-2012-nd-cp-3624.htm",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbREw-i3X_kCggRf62Znp7Eao9Cu1FrNF3_zIC7CsG--DWOOmBaDNZ-9fTYnMDdg0Br&file_name=2012_271+%2b+272-17_2012_N%c4%90-CP.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/g7.cdnchinhphu.vn/17-2012-nd-cp.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF lớp chữ Công báo số 271+272/2012 (12 trang, SHA-256 2b8658938e844e62df75e8e05f4db9e08dc68702622069b2ea00438e346a90c2) và NĐ 90/2025/NĐ-CP: ban hành 13-03-2012, hiệu lực từ 01-05-2012 (Điều 23); hết hiệu lực một phần do được sửa đổi, bổ sung một số điều bởi NĐ 90/2025/NĐ-CP ngày 14-04-2025.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam"
+      },
+      "slug": "17-2012-nd-cp",
+      "van": "a8d356717896b3d66b41cc3489d70fa65bdf00b8b38c2b14ecca1bf69da307bb",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "90/2025/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "17/2012/NĐ-CP",
+            "pham_vi": "sửa đổi, bổ sung một số điều hướng dẫn Luật Kiểm toán độc lập",
+            "tu_ngay": "2025-04-14",
+            "can_cu": "Điều 1"
+          }
+        ]
+      }
     },
     {
       "id": "vb:17-2015-tt-btnmt",
@@ -59510,6 +59861,45 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:19-2023-qh15",
+      "so_hieu": "19/2023/QH15",
+      "loai": "LUAT",
+      "ten": "Luật Bảo vệ quyền lợi người tiêu dùng",
+      "co_quan": "QH",
+      "ngay_ban_hanh": "2023-06-20",
+      "hieu_luc_tu": "2024-07-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "quan-ly-ngoai-thuong"
+      ],
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/7/luat19_2023.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/19-2023-qh15.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF lớp chữ Công báo số 865+866/2023 từ Cổng TTĐT Chính phủ (54 trang, SHA-256 d9d8d76b585eaf81c5e59f51f2c309a7c1e3797ee2b165d4c2fd38d83ad50a19): Quốc hội khóa XV thông qua ngày 20-06-2023; Điều 79 quy định có hiệu lực thi hành từ 01-07-2024 và làm hết hiệu lực Luật 59/2010/QH12 đã được sửa đổi bởi Luật 35/2018/QH14 (trừ trường hợp chuyển tiếp tại Điều 80); đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam"
+      },
+      "slug": "19-2023-qh15",
+      "van": "faea47a8fadaf459b31a3b6859b96619245004f61f912d4f64c5c5f4ac718ca3",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "55/2024/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "19/2023/QH15"
+          }
+        ]
+      }
+    },
+    {
       "id": "vb:19-2024-tt-byt",
       "so_hieu": "19/2024/TT-BYT",
       "loai": "THONG_TU",
@@ -61857,6 +62247,49 @@
       "toan_van": "chua_co",
       "slug": "1929-tb-tchq-2020",
       "van": "e2b5293ddc612042133b8fee93914208b1a00f824f0c6726aa60a75dcc7f5a82",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:193-2025-nd-cp",
+      "so_hieu": "193/2025/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định chi tiết một số điều và biện pháp thi hành Luật Địa chất và khoáng sản",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2025-07-02",
+      "hieu_luc_tu": "2025-07-02",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "quan-ly-ngoai-thuong"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/7/45461/57487-1-2025929-930193-2025-nd-cp.pdf",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/7/45461/57490-1-2025931-932193-2025-nd-cp.pdf",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/7/45461/57493-1-2025933-934193-2025-nd-cp.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": [
+        "raw/download/congbaocdn.chinhphu.vn/193-2025-nd-cp.pdf",
+        "raw/download/congbaocdn.chinhphu.vn/57490-1-2025931-932193-2025-nd-cp.pdf",
+        "raw/download/congbaocdn.chinhphu.vn/57493-1-2025933-934193-2025-nd-cp.pdf"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn 03 kỳ Công báo lớp chữ (số 929+930/2025, 931+932/2025, 933+934/2025; SHA-256 27eb7e0b877ab3910770e7ca7327fc91d01d8d017f3f45f2c4d38fa033f53e41, 43bf4af04fe391fb7ec79420bc557dcd05f5448623569fe257a511c01ba4ce3a, bfeb6f3ccf71bc2db6b469ece6536af6aa801336b7df5ef0447d4412bb02d4f4): ban hành ngày 02-07-2025, có 155 Điều; Điều 155 khoản 1 quy định có hiệu lực kể từ ngày ký ban hành (02-07-2025) và thay thế các NĐ 22/2012, 158/2016, 67/2019, 23/2020, 51/2021, 10/2025, 11/2025; đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam"
+      },
+      "slug": "193-2025-nd-cp",
+      "van": "3b62e2fd49cc5e11e948449da130a79a75a30563b7883f59e78cf48ee677602e",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -65038,6 +65471,38 @@
       "ghi_chu": "Nạp theo nhu cầu tra cứu (#954). Ban hành QCVN 12-7:2022/BCT về an toàn sản phẩm vật liệu nổ công nghiệp - dây nổ thường (mã HS 3603.20.00); dây nổ thường nhập khẩu phải chứng nhận hợp quy theo phương thức 5 hoặc 7 và kiểm tra nhà nước về chất lượng theo TT 36/2019/TT-BCT.",
       "slug": "20-2022-tt-bct",
       "van": "881f63e1f03f6b058eecdd3b956edea71456a61a0a73d2cf9b2d610de363d68c",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:20-2023-qh15",
+      "so_hieu": "20/2023/QH15",
+      "loai": "LUAT",
+      "ten": "Luật Giao dịch điện tử",
+      "co_quan": "QH",
+      "ngay_ban_hanh": "2023-06-22",
+      "hieu_luc_tu": "2024-07-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "quan-ly-ngoai-thuong",
+        "hai-quan/mot-cua"
+      ],
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/8/luat20-2023-qh15..pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/20-2023-qh15.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF lớp chữ Công báo số 867+868/2023 từ Cổng TTĐT Chính phủ (30 trang, SHA-256 2458d01d6453cd11ab7aaddbae36e988110754bcb53a59eda729987a63882914): Quốc hội khóa XV thông qua ngày 22-06-2023; Điều 52 quy định có hiệu lực thi hành từ 01-07-2024 và thay thế Luật Giao dịch điện tử 51/2005/QH11 (trừ quy định chuyển tiếp tại Điều 53); đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam"
+      },
+      "slug": "20-2023-qh15",
+      "van": "92cfff408601982279cab3d3adc821527055ffb8d61a2cad96fae00436256f11",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -68284,6 +68749,61 @@
             "tu": "36/2016/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "21/2011/NĐ-CP"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vb:21-2012-nd-cp",
+      "so_hieu": "21/2012/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Về quản lý cảng biển và luồng hàng hải",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2012-03-21",
+      "hieu_luc_tu": "2012-06-01",
+      "het_hieu_luc_tu": "2017-07-01",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "hai-quan/mot-cua",
+        "hai-quan/thu-tuc"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-21-2012-nd-cp-103.htm",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRwXfS20jnifMnnHy2ux4r0TiCwmxur4kB4WMuFMIpjS0weopTaSvg0wUVQp6dhQ8O&file_name=2012_305+%2b+306-21_2012_N%c4%90-CP.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/g7.cdnchinhphu.vn/21-2012-nd-cp.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF lớp chữ Công báo số 305+306/2012 (93 trang, SHA-256 894cd473c8d63d96f166ecf37de27db34d65349d76523bf83b76ceb21abf4dd0) và Điều 124 khoản 2 điểm a NĐ 58/2017/NĐ-CP: ban hành ngày 21-03-2012, hiệu lực từ 01-06-2012 (thay thế NĐ 71/2006/NĐ-CP); đã hết hiệu lực toàn bộ từ 01-07-2017 do bị bãi bỏ bởi NĐ 58/2017/NĐ-CP.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam"
+      },
+      "slug": "21-2012-nd-cp",
+      "van": "a207c82da4d499ec8f29fca37a08350da85e3acffa12f25d2ecb43c357e336de",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "34/2016/QĐ-TTg",
+            "quan_he": "huong_dan",
+            "so_hieu": "21/2012/NĐ-CP"
+          }
+        ],
+        "bi_bai_bo_boi": [
+          {
+            "tu": "58/2017/NĐ-CP",
+            "quan_he": "bai_bo",
+            "so_hieu": "21/2012/NĐ-CP",
+            "pham_vi": "bãi bỏ toàn bộ Nghị định về quản lý cảng biển và luồng hàng hải",
+            "tu_ngay": "2017-07-01",
+            "can_cu": "Điều 124 khoản 2 điểm a"
           }
         ]
       }
@@ -82368,13 +82888,13 @@
       "co_quan": "BNNPTNT",
       "ngay_ban_hanh": "2016-06-30",
       "hieu_luc_tu": "2016-08-15",
-      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+      "tinh_trang": "HET_HIEU_LUC",
       "nhanh": [
         "kiem-tra-chuyen-nganh/kiem-dich"
       ],
       "xac_minh": {
         "muc": "NGUON_A",
-        "pham_vi": "số hiệu, trích yếu, ngày ban hành 30-06-2016, hiệu lực 15-08-2016 và tệp 25-bnnptnt.signed.pdf trên vanban.chinhphu.vn (docid=185870); hết hiệu lực một phần do được sửa đổi, bổ sung bởi TT 35/2018/TT-BNNPTNT, TT 09/2022/TT-BNNPTNT, TT 04/2024/TT-BNNPTNT",
+        "pham_vi": "Đối chiếu toàn văn 25-bnnptnt.signed.pdf (vanban.chinhphu.vn, docid=185870) và Điều 30 khoản 2 điểm a Thông tư 01/2026/TT-BNNMT: từng được sửa đổi một phần bởi TT 35/2018, 09/2022, 04/2024, 28/2025 và đã hết hiệu lực toàn bộ từ ngày 01-01-2026 do bị Thông tư 01/2026/TT-BNNMT thay thế.",
         "hieu_luc_da_doi_chieu": true,
         "ngay": "2026-11-15",
         "boi": "tho-bo-ba-01@ozvietnam",
@@ -82431,7 +82951,7 @@
           }
         ]
       },
-      "ghi_chu": "Quy định kiểm dịch động vật, sản phẩm động vật trên cạn.",
+      "ghi_chu": "Đã hết hiệu lực toàn bộ từ 01-01-2026 do bị Thông tư 01/2026/TT-BNNMT thay thế (Điều 30 khoản 2 điểm a).",
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/25-2016-tt-bnnptnt.pdf",
         "raw/ocr/25-2016-tt-bnnptnt.ocr.txt"
@@ -82446,10 +82966,21 @@
           "truy_cap": "2026-11-15"
         }
       ],
+      "het_hieu_luc_tu": "2026-01-01",
       "slug": "25-2016-tt-bnnptnt",
-      "van": "e6ce74e0dfaf34d2ef124e6d934d1c4e6b139b09911f3075843b57d722fb05ec",
+      "van": "94df2272c506587b5428c8838628c01f566a39090f40a44c968571c5aff03a61",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "bi_thay_the_boi": [
+          {
+            "tu": "01/2026/TT-BNNMT",
+            "quan_he": "thay_the",
+            "so_hieu": "25/2016/TT-BNNPTNT",
+            "tu_ngay": "2026-01-01",
+            "can_cu": "Điều 30 khoản 2 điểm a TT 01/2026/TT-BNNMT"
+          }
+        ]
+      }
     },
     {
       "id": "vb:25-2016-tt-btc",
@@ -87149,6 +87680,20 @@
       "quan_he": {
         "huong_dan": [
           "37/2026/NĐ-CP"
+        ],
+        "bai_bo": [
+          {
+            "so_hieu": "16/2021/TT-BNNPTNT",
+            "pham_vi": "hết hiệu lực toàn bộ danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn",
+            "tu_ngay": "2026-07-01",
+            "can_cu": "Điều 6 khoản 2 TT 27/2026/TT-BNNMT"
+          },
+          {
+            "so_hieu": "01/2024/TT-BNNPTNT",
+            "pham_vi": "bãi bỏ các quy định về kiểm tra chất lượng đối với sản phẩm, hàng hóa tại Phụ lục II và Phụ lục III",
+            "tu_ngay": "2026-07-01",
+            "can_cu": "Điều 6 khoản 3 TT 27/2026/TT-BNNMT"
+          }
         ]
       },
       "danh_muc_hs": {
@@ -87230,7 +87775,7 @@
       ],
       "toan_van": "raw/download/congbaocdn.chinhphu.vn/27-2026-tt-bnnmt.pdf",
       "slug": "27-2026-tt-bnnmt",
-      "van": "2e3674e7c6e844bafe962bc0ecbf0a4a852e2711259ccacab6b5eb83cd5c8bcf",
+      "van": "d45b524e6f8613607267c561b7acc100cb2ca3cd6f14685a3785169285ed9791",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "bi_sua_doi_boi": [
@@ -92387,6 +92932,79 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:29-2017-nd-cp",
+      "so_hieu": "29/2017/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định về điều kiện cơ sở đào tạo, huấn luyện và tổ chức tuyển dụng, cung ứng thuyền viên hàng hải",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2017-03-20",
+      "hieu_luc_tu": "2017-07-01",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+      "nhanh": [
+        "hai-quan/thu-tuc"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "95/2015/QH13"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-29-2017-nd-cp-22520.htm",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRN1GwGlgheRZRhr1EmDPCg0tIG-TmmoQDCt6gnNCDFRwNwrw9ZzMVECkW1m9U_R46&file_name=29_2017_N%c4%90-CP(17035).pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/g7.cdnchinhphu.vn/29-2017-nd-cp.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF lớp chữ Công báo số 217+218/2017 (16 trang, SHA-256 19e7cb08cd7db77f85c4b9d84550252840e66f541cc014fba62785aa75c5fce6) và các NĐ 147/2018/NĐ-CP, 69/2022/NĐ-CP (Điều 3), 74/2023/NĐ-CP (Điều 3): ban hành 20-03-2017, hiệu lực từ 01-07-2017 (Điều 17); hết hiệu lực một phần do được sửa đổi, bổ sung qua các Nghị định nêu trên.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam"
+      },
+      "slug": "29-2017-nd-cp",
+      "van": "f004d9b431d10b925c7eaaa8bac643588124b5214d5a28935c5173df9bc50d5e",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "147/2018/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "29/2017/NĐ-CP",
+            "pham_vi": "sửa đổi, bổ sung một số điều về điều kiện cơ sở đào tạo, huấn luyện và tuyển dụng thuyền viên",
+            "tu_ngay": "2018-10-24",
+            "can_cu": "Điều 1"
+          },
+          {
+            "tu": "69/2022/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "29/2017/NĐ-CP",
+            "tu_ngay": "2022-10-30",
+            "can_cu": "Điều 3"
+          },
+          {
+            "tu": "74/2023/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "29/2017/NĐ-CP",
+            "pham_vi": "sửa đổi, bổ sung một số điều và thay thế Mẫu số 01, 03, 04, 05 Phụ lục",
+            "tu_ngay": "2023-11-27",
+            "can_cu": "Điều 3"
+          }
+        ],
+        "duoc_hop_nhat_boi": [
+          {
+            "tu": "51/VBHN-BGTVT",
+            "quan_he": "hop_nhat",
+            "so_hieu": "29/2017/NĐ-CP"
+          }
+        ]
+      }
+    },
+    {
       "id": "vb:29-2019-tt-bnn",
       "so_hieu": "29/2019/TT-BNN",
       "so_hieu_khac": [
@@ -94565,6 +95183,98 @@
       "van": "a092638a5721909c8f12be666b6b13fcf1871f0794f285947a7b64288aac5ae5",
       "bac_nguon_cao_nhat": "C",
       "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:2998-qd-bnn-tt-2010",
+      "so_hieu": "2998/QĐ-BNN-TT",
+      "loai": "QUYET_DINH",
+      "ten": "Ban hành Quy trình thực hành sản xuất nông nghiệp tốt (VietGAP) cho lúa",
+      "co_quan": "BNNPTNT",
+      "ngay_ban_hanh": "2010-11-09",
+      "hieu_luc_tu": "2010-11-09",
+      "het_hieu_luc_tu": "2018-08-06",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bnnmt"
+      ],
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=194563",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/08/06-bnnptnt.signed.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu khoản 2 Điều 3 Thông tư 06/2018/TT-BNNPTNT (raw/download/datafiles.chinhphu.vn/06-2018-tt-bnnptnt.pdf và raw/ocr/06-2018-tt-bnnptnt.ocr.txt): Quyết định số 2998/QĐ-BNN-TT ngày 09-11-2010 của Bộ NN&PTNT về Quy trình thực hành sản xuất nông nghiệp tốt (VietGAP) cho lúa đã bị bãi bỏ toàn bộ kể từ ngày 06-08-2018.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam"
+      },
+      "slug": "2998-qd-bnn-tt-2010",
+      "van": "aa308fd91b967750c717b8dc1c2cd40c40878ca5def9fac54c510f43c67108c5",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_bai_bo_boi": [
+          {
+            "tu": "06/2018/TT-BNNPTNT",
+            "quan_he": "bai_bo",
+            "so_hieu": "2998/QĐ-BNN-TT",
+            "pham_vi": "bãi bỏ toàn bộ Quy trình VietGAP cho lúa",
+            "tu_ngay": "2018-08-06",
+            "can_cu": "Điều 3 khoản 2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vb:2999-qd-bnn-tt-2010",
+      "so_hieu": "2999/QĐ-BNN-TT",
+      "loai": "QUYET_DINH",
+      "ten": "Ban hành Quy trình thực hành sản xuất nông nghiệp tốt (VietGAP) cho cà phê",
+      "co_quan": "BNNPTNT",
+      "ngay_ban_hanh": "2010-11-09",
+      "hieu_luc_tu": "2010-11-09",
+      "het_hieu_luc_tu": "2018-08-06",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bnnmt"
+      ],
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=194563",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/08/06-bnnptnt.signed.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu khoản 2 Điều 3 Thông tư 06/2018/TT-BNNPTNT (raw/download/datafiles.chinhphu.vn/06-2018-tt-bnnptnt.pdf và raw/ocr/06-2018-tt-bnnptnt.ocr.txt): Quyết định số 2999/QĐ-BNN-TT ngày 09-11-2010 của Bộ NN&PTNT về Quy trình thực hành sản xuất nông nghiệp tốt (VietGAP) cho cà phê đã bị bãi bỏ toàn bộ kể từ ngày 06-08-2018.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam"
+      },
+      "slug": "2999-qd-bnn-tt-2010",
+      "van": "0f4fdcbd8eb403ae4b3b0a2b5ac0c4271e9b355c297483d16569b50b39817260",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_bai_bo_boi": [
+          {
+            "tu": "06/2018/TT-BNNPTNT",
+            "quan_he": "bai_bo",
+            "so_hieu": "2999/QĐ-BNN-TT",
+            "pham_vi": "bãi bỏ toàn bộ Quy trình VietGAP cho cà phê",
+            "tu_ngay": "2018-08-06",
+            "can_cu": "Điều 3 khoản 2"
+          }
+        ]
+      }
     },
     {
       "id": "vb:2999-qd-tchq-2017",
@@ -106961,6 +107671,58 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:34-2016-qd-ttg",
+      "so_hieu": "34/2016/QĐ-TTg",
+      "loai": "QUYET_DINH",
+      "ten": "Quy định thủ tục điện tử đối với tàu thuyền vào, rời cảng biển, cảng thủy nội địa, cảng dầu khí ngoài khơi thông qua Cơ chế một cửa quốc gia",
+      "co_quan": "TTG",
+      "ngay_ban_hanh": "2016-08-23",
+      "hieu_luc_tu": "2016-11-15",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+      "nhanh": [
+        "hai-quan/mot-cua",
+        "hai-quan/thu-tuc"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "21/2012/NĐ-CP"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-34-2016-qd-ttg-20772.htm",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRoI4iNlEN7nln9CPTfK77q8aivwpLMVGiIkAy20pcRhhEIYSZW66iEqwkZdAhCJRl&file_name=34_2016_Q%c4%90-TTg(15265).pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/g7.cdnchinhphu.vn/34-2016-qd-ttg.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF lớp chữ Công báo số 913+914/2016 (44 trang, SHA-256 56696d9f099af12f7d71b331acce3b1a1fb4e25f93fb49f1c24ac507714b4e48) và điểm b khoản 2 Điều 124 NĐ 58/2017/NĐ-CP: ban hành ngày 23-08-2016, hiệu lực từ 15-11-2016 (Điều 26); hết hiệu lực một phần từ 01-07-2017 do NĐ 58/2017/NĐ-CP bãi bỏ các Điều 4, 5, 6, 7, 8, 9, 10, 12, 13, 14 và 16 liên quan tàu biển.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam"
+      },
+      "slug": "34-2016-qd-ttg",
+      "van": "a3ec2a12d8f9092e418774a137a6706ce365b494931d8b7b01e34afb1a0e0652",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_bai_bo_boi": [
+          {
+            "tu": "58/2017/NĐ-CP",
+            "quan_he": "bai_bo",
+            "so_hieu": "34/2016/QĐ-TTg",
+            "pham_vi": "bãi bỏ các Điều 4, 5, 6, 7, 8, 9, 10, 12, 13, 14 và 16 liên quan thủ tục tàu biển",
+            "tu_ngay": "2017-07-01",
+            "can_cu": "Điều 124 khoản 2 điểm b"
+          }
+        ]
+      }
+    },
+    {
       "id": "vb:34-2018-tt-bnnptnt",
       "so_hieu": "34/2018/TT-BNNPTNT",
       "so_hieu_khac": [
@@ -107271,6 +108033,18 @@
             "pham_vi": "Khoản 3, khoản 6, khoản 13 Điều 3 và khoản 4 Điều 39",
             "tu_ngay": "2025-04-10",
             "can_cu": "Điều 2 khoản 1"
+          },
+          {
+            "so_hieu": "70/2016/NĐ-CP",
+            "pham_vi": "điểm b khoản 1 Điều 1 và Mục 3 Chương II (đã được sửa đổi bởi NĐ 147/2018/NĐ-CP)",
+            "tu_ngay": "2025-04-10",
+            "can_cu": "Điều 2 khoản 2"
+          },
+          {
+            "so_hieu": "147/2018/NĐ-CP",
+            "pham_vi": "bãi bỏ các quy định sửa đổi Mục 3 Chương II NĐ 70/2016/NĐ-CP",
+            "tu_ngay": "2025-04-10",
+            "can_cu": "Điều 2 khoản 2 điểm b"
           }
         ]
       },
@@ -107326,9 +108100,17 @@
         "bieu-mau-dien-tu"
       ],
       "slug": "34-2025-nd-cp",
-      "van": "c7e53d05663036885b5ca8e704cfd43832c381b1b7c3b1b332888cefcc9f1d40",
+      "van": "8c5ba13622399c831ee80918d1d332ec1ce58ce7c47be1d0ebf91d6db833524a",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "duoc_hop_nhat_boi": [
+          {
+            "tu": "120/2026/VBHN-NĐ-BXD",
+            "quan_he": "hop_nhat",
+            "so_hieu": "34/2025/NĐ-CP"
+          }
+        ]
+      }
     },
     {
       "id": "vb:34-2025-tt-bct",
@@ -114251,6 +115033,64 @@
       }
     },
     {
+      "id": "vb:37-2017-nd-cp",
+      "so_hieu": "37/2017/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Về điều kiện kinh doanh khai thác cảng biển",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2017-04-04",
+      "hieu_luc_tu": "2017-07-01",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+      "nhanh": [
+        "hai-quan/thu-tuc"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "95/2015/QH13"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-37-2017-nd-cp-22661.htm",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRQA1sJrsfuqghFsINY23oJMsBRT_ctpMQSCiFeGRpu8U_f_l22MnEazFEuaoZdzNH&file_name=37_2017_N%c4%90-CP(17180).pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/g7.cdnchinhphu.vn/37-2017-nd-cp.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF lớp chữ Công báo số 273+274/2017 (9 trang, SHA-256 e5ea1b2fa1dfcbf86fb01d9bada396de1403cb9b4ce0f8151004282fa2131ed1) và NĐ 147/2018/NĐ-CP, NĐ 69/2022/NĐ-CP (Điều 2): ban hành 04-04-2017, hiệu lực từ 01-07-2017 (Điều 14); hết hiệu lực một phần do được sửa đổi, bổ sung một số điều bởi Điều 5 NĐ 147/2018/NĐ-CP và Điều 2 NĐ 69/2022/NĐ-CP.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam"
+      },
+      "slug": "37-2017-nd-cp",
+      "van": "bfa2dd98c1bfa2015751a2b50bff96ab895e9146cec46397cf41123b2b68a409",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "147/2018/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "37/2017/NĐ-CP",
+            "pham_vi": "sửa đổi, bổ sung một số điều về điều kiện kinh doanh khai thác cảng biển",
+            "tu_ngay": "2018-10-24",
+            "can_cu": "Điều 5"
+          },
+          {
+            "tu": "69/2022/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "37/2017/NĐ-CP",
+            "tu_ngay": "2022-10-30",
+            "can_cu": "Điều 2"
+          }
+        ]
+      }
+    },
+    {
       "id": "vb:37-2022-tt-bct",
       "so_hieu": "37/2022/TT-BCT",
       "loai": "THONG_TU",
@@ -120304,7 +121144,15 @@
       "slug": "396-2026-nd-cp",
       "van": "c6875500bfe93e82c14ad0cceb7a1e12462547e51addbed9b94f761692729123",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "duoc_hop_nhat_boi": [
+          {
+            "tu": "112/2026/VBHN-NĐ-BNNMT",
+            "quan_he": "hop_nhat",
+            "so_hieu": "396/2026/NĐ-CP"
+          }
+        ]
+      }
     },
     {
       "id": "vb:3961-tb-tchq-2018",
@@ -139197,6 +140045,46 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:51-vbhn-bgtvt-2023",
+      "so_hieu": "51/VBHN-BGTVT",
+      "so_hieu_khac": [
+        "51/2023/VBHN-BGTVT"
+      ],
+      "loai": "VAN_BAN_HOP_NHAT",
+      "ten": "Văn bản hợp nhất Nghị định quy định về điều kiện cơ sở đào tạo, huấn luyện và tổ chức tuyển dụng, cung ứng thuyền viên hàng hải",
+      "co_quan": "BGTVT",
+      "ngay_ban_hanh": "2023-10-27",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "hai-quan/thu-tuc"
+      ],
+      "quan_he": {
+        "hop_nhat": [
+          "29/2017/NĐ-CP",
+          "147/2018/NĐ-CP",
+          "74/2023/NĐ-CP"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/11/51-vbhn-bgtvt.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/51-vbhn-bgtvt-2023.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF trên datafiles.chinhphu.vn (SHA-256 fa6f85954c9c621e71015c1a4985e7d5bc97cffc3418770658b132d59b37d73d): Bộ Giao thông vận tải xác thực ngày 27-10-2023, hợp nhất NĐ 29/2017/NĐ-CP (20-03-2017) cùng các NĐ sửa đổi/bổ sung 147/2018/NĐ-CP và 74/2023/NĐ-CP; đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam"
+      },
+      "slug": "51-vbhn-bgtvt-2023",
+      "van": "5146e4e55017a986d45dc103c24c5cbdf18c47946662d7afb53e7ebedf6af631",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:510-tb-tchq-2018",
       "so_hieu": "510/TB-TCHQ/2018",
       "loai": "THONG_BAO",
@@ -144560,6 +145448,42 @@
       }
     },
     {
+      "id": "vb:55-2024-nd-cp",
+      "so_hieu": "55/2024/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định chi tiết một số điều của Luật Bảo vệ quyền lợi người tiêu dùng",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2024-05-16",
+      "hieu_luc_tu": "2024-07-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "quan-ly-ngoai-thuong"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "19/2023/QH15"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/5/41942/50266-1-2024687-68855-2024-nd-cp.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/55-2024-nd-cp.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF lớp chữ Công báo số 687+688/2024 (41 trang, SHA-256 b928208ad4453ee835521b99e41a063a4cf62b28d260625ac7b8e1c007ba0c47): ban hành ngày 16-05-2024 quy định chi tiết Luật 19/2023/QH15; Điều 29 quy định có hiệu lực từ 01-07-2024 và làm hết hiệu lực NĐ 99/2011/NĐ-CP; đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam"
+      },
+      "slug": "55-2024-nd-cp",
+      "van": "a41bf08b2acc88e32565e895b622554c6eaaa34a436fdda7e66b5e103bfbba3d",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:55-2024-qh15",
       "so_hieu": "55/2024/QH15",
       "loai": "LUAT",
@@ -148324,6 +149248,20 @@
       "quan_he": {
         "huong_dan": [
           "95/2015/QH13"
+        ],
+        "bai_bo": [
+          {
+            "so_hieu": "21/2012/NĐ-CP",
+            "pham_vi": "bãi bỏ toàn bộ Nghị định về quản lý cảng biển và luồng hàng hải",
+            "tu_ngay": "2017-07-01",
+            "can_cu": "Điều 124 khoản 2 điểm a"
+          },
+          {
+            "so_hieu": "34/2016/QĐ-TTg",
+            "pham_vi": "bãi bỏ các Điều 4, 5, 6, 7, 8, 9, 10, 12, 13, 14 và 16 liên quan thủ tục tàu biển",
+            "tu_ngay": "2017-07-01",
+            "can_cu": "Điều 124 khoản 2 điểm b"
+          }
         ]
       },
       "nguon": [
@@ -148451,9 +149389,16 @@
       },
       "ghi_chu": "Nạp để khép chuỗi dẫn chiếu của Nghị định 69/2022/NĐ-CP, 74/2023/NĐ-CP và 34/2025/NĐ-CP. Quy định chi tiết Bộ luật Hàng hải Việt Nam 95/2015/QH13 (7 Chương, 126 Điều, 62 Mẫu văn bản), trong đó Chương IV (Điều 71–100) quy định thủ tục tàu thuyền nhập cảnh, xuất cảnh, quá cảnh, vào/rời cảng biển và thủ tục điện tử qua Cơ chế một cửa quốc gia (phối hợp giữa Cảng vụ hàng hải, Hải quan cửa khẩu, Biên phòng và Kiểm dịch). Điều 124 bãi bỏ Nghị định 21/2012/NĐ-CP và các điều 4–10, 12–14, 16 của Quyết định 34/2016/QĐ-TTg (chưa mở mục riêng trong sổ đăng ký). Đã được sửa đổi, bổ sung và bãi bỏ một phần bởi các Nghị định 76/2021/NĐ-CP, 69/2022/NĐ-CP, 74/2023/NĐ-CP, 34/2025/NĐ-CP (bãi bỏ khoản 3, 6, 13 Điều 3 và khoản 4 Điều 39) và 14/2026/NĐ-CP.",
       "slug": "58-2017-nd-cp",
-      "van": "0343cdff05e92583bca73b844e12b0062b8cae012a724fd4cdeaebc6f260a9a4",
+      "van": "fa732387a16e06651fb72e40ce1b4bf138ac3aea4ebdd563f56e5b9d6edaa272",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
+        "duoc_hop_nhat_boi": [
+          {
+            "tu": "120/2026/VBHN-NĐ-BXD",
+            "quan_he": "hop_nhat",
+            "so_hieu": "58/2017/NĐ-CP"
+          }
+        ],
         "bi_sua_doi_boi": [
           {
             "tu": "34/2025/NĐ-CP",
@@ -159196,7 +160141,32 @@
       ],
       "quan_he": {
         "sua_doi": [
-          "58/2017/NĐ-CP"
+          "58/2017/NĐ-CP",
+          {
+            "so_hieu": "70/2016/NĐ-CP",
+            "tu_ngay": "2022-10-30",
+            "can_cu": "Điều 1"
+          },
+          {
+            "so_hieu": "147/2018/NĐ-CP",
+            "tu_ngay": "2022-10-30",
+            "can_cu": "Điều 1"
+          },
+          {
+            "so_hieu": "37/2017/NĐ-CP",
+            "tu_ngay": "2022-10-30",
+            "can_cu": "Điều 2"
+          },
+          {
+            "so_hieu": "29/2017/NĐ-CP",
+            "tu_ngay": "2022-10-30",
+            "can_cu": "Điều 3"
+          },
+          {
+            "so_hieu": "05/2017/NĐ-CP",
+            "tu_ngay": "2022-10-30",
+            "can_cu": "Điều 5"
+          }
         ]
       },
       "nguon": [
@@ -159265,9 +160235,16 @@
       },
       "ghi_chu": "Nạp theo nhu cầu tra cứu (#967). Sửa đổi, bổ sung các Nghị định 70/2016/NĐ-CP (cùng 147/2018/NĐ-CP), 37/2017/NĐ-CP, 29/2017/NĐ-CP, 58/2017/NĐ-CP và 05/2017/NĐ-CP để bổ sung nộp/trả kết quả trực tuyến và rút ngắn điều kiện kinh doanh hàng hải. Đã bị NĐ 74/2023/NĐ-CP bãi bỏ Điều 3, khoản 6 và khoản 7 Điều 4; đồng thời NĐ 34/2025/NĐ-CP sửa đổi tiếp một số điểm tại NĐ 58/2017/NĐ-CP (HET_HIEU_LUC_MOT_PHAN). Đã nạp đầy đủ NĐ 58/2017/NĐ-CP, 74/2023/NĐ-CP và 34/2025/NĐ-CP vào sổ đăng ký; các Nghị định 70/2016/NĐ-CP, 37/2017/NĐ-CP, 29/2017/NĐ-CP và 05/2017/NĐ-CP thuộc phạm vi hàng hải nội địa nên chưa mở mục riêng trong sổ đăng ký PLHQ.",
       "slug": "69-2022-nd-cp",
-      "van": "29534fe369e50379d633e7fc7334faeb069a919b4c1678514c0634ba6633e51f",
+      "van": "1cac5adff8aceb083cf3e777268c7f43f70e8734465df9a938453cab0a8cfebc",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
+        "duoc_hop_nhat_boi": [
+          {
+            "tu": "120/2026/VBHN-NĐ-BXD",
+            "quan_he": "hop_nhat",
+            "so_hieu": "69/2022/NĐ-CP"
+          }
+        ],
         "bi_bai_bo_boi": [
           {
             "tu": "74/2023/NĐ-CP",
@@ -160203,6 +161180,74 @@
       "van": "e70f0c436259f5cb85b86811a3b2fec36f5f9c8c40ab963778252e12b1dc3bb5",
       "bac_nguon_cao_nhat": "C",
       "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:70-2016-nd-cp",
+      "so_hieu": "70/2016/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Về điều kiện cung cấp dịch vụ bảo đảm an toàn hàng hải",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2016-07-01",
+      "hieu_luc_tu": "2016-07-01",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+      "nhanh": [
+        "hai-quan/thu-tuc"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "95/2015/QH13"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-70-2016-nd-cp-20092.htm",
+          "truy_cap": "2026-12-09"
+        },
+        {
+          "url": "https://g7.cdnchinhphu.vn/api/download/stream?Url=tm-8mq6BhNw0NbrKRhTDAQWsKg3tuqaY0aWypnY78U6M2BY68Ekp0Gvvr483flbRfp4LHq_KOdCBSerzLsLK0tGCb6CbXg-f45zNc8yZC6Pe0HHztg-erQYiZZJe4l6m&file_name=70_2016_N%c4%90-CP(14587).pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/g7.cdnchinhphu.vn/70-2016-nd-cp.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF lớp chữ Công báo số 555+556/2016 (16 trang, SHA-256 6d09f442ec6ae65ddc2895cb59883823a3332b9f5e7bd04e3ebbcc4fa1ac2aba) và các NĐ 147/2018/NĐ-CP, 69/2022/NĐ-CP (Điều 1), 34/2025/NĐ-CP (khoản 2 Điều 2): ban hành 01-07-2016 (quy định nhập khẩu pháo hiệu hàng hải hiệu lực từ 01-07-2016, phần khác từ 01-07-2017 theo Điều 24); hết hiệu lực một phần do được sửa đổi, bổ sung và bãi bỏ một phần qua 147/2018, 69/2022 và 34/2025.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-09",
+        "boi": "antigravity@ozvietnam"
+      },
+      "slug": "70-2016-nd-cp",
+      "van": "315f824d9eda02ee808b86a4cd748558c08ce1be66440f76f9c0af5afb12c292",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "147/2018/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "70/2016/NĐ-CP",
+            "pham_vi": "sửa đổi, bổ sung một số điều về điều kiện cung cấp dịch vụ bảo đảm an toàn hàng hải",
+            "tu_ngay": "2018-10-24",
+            "can_cu": "Điều 2"
+          },
+          {
+            "tu": "69/2022/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "70/2016/NĐ-CP",
+            "tu_ngay": "2022-10-30",
+            "can_cu": "Điều 1"
+          }
+        ],
+        "bi_bai_bo_boi": [
+          {
+            "tu": "34/2025/NĐ-CP",
+            "quan_he": "bai_bo",
+            "so_hieu": "70/2016/NĐ-CP",
+            "pham_vi": "điểm b khoản 1 Điều 1 và Mục 3 Chương II (đã được sửa đổi bởi NĐ 147/2018/NĐ-CP)",
+            "tu_ngay": "2025-04-10",
+            "can_cu": "Điều 2 khoản 2"
+          }
+        ]
+      }
     },
     {
       "id": "vb:70-2025-qh15",
@@ -165427,6 +166472,12 @@
             "pham_vi": "Khoản 2, khoản 5 và bổ sung khoản 5a Điều 39; Điều 40; Điều 41; điểm a khoản 2 Điều 99; bổ sung điểm a1 khoản 2 Điều 100; khoản 3 Điều 110; thay thế Mẫu số 42, 43, 44, 47, 48, 57, 58 (riêng khoản 7 Điều 1 hiệu lực từ 11-10-2024)",
             "tu_ngay": "2023-11-27",
             "can_cu": "Điều 1"
+          },
+          {
+            "so_hieu": "29/2017/NĐ-CP",
+            "pham_vi": "sửa đổi, bổ sung một số điều và thay thế Mẫu số 01, 03, 04, 05 Phụ lục",
+            "tu_ngay": "2023-11-27",
+            "can_cu": "Điều 3"
           }
         ],
         "bai_bo": [
@@ -165491,9 +166542,22 @@
         "thu-tuc-tau-thuyen"
       ],
       "slug": "74-2023-nd-cp",
-      "van": "3ca4559169b5c69496ddfe8544bd3827d8eafbe61f5cc24c92b3abf1fa9fe555",
+      "van": "bc3a7ffdd94c566e7eb3199efec7cd15cecb74ce8ed7c12371f79bd672294821",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "duoc_hop_nhat_boi": [
+          {
+            "tu": "120/2026/VBHN-NĐ-BXD",
+            "quan_he": "hop_nhat",
+            "so_hieu": "74/2023/NĐ-CP"
+          },
+          {
+            "tu": "51/VBHN-BGTVT",
+            "quan_he": "hop_nhat",
+            "so_hieu": "74/2023/NĐ-CP"
+          }
+        ]
+      }
     },
     {
       "id": "vb:74-2026-tt-bct",
@@ -171019,7 +172083,15 @@
       "slug": "83-2026-nd-cp",
       "van": "55e730451deeb1cc631d903008d4f8ee506763fda1ad84cf12f3f5e66bc7a5c3",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "duoc_hop_nhat_boi": [
+          {
+            "tu": "112/2026/VBHN-NĐ-BNNMT",
+            "quan_he": "hop_nhat",
+            "so_hieu": "83/2026/NĐ-CP"
+          }
+        ]
+      }
     },
     {
       "id": "vb:83-2026-tt-btc",
@@ -173895,8 +174967,18 @@
       },
       "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#834).",
       "toan_van": "raw/download/congbaocdn.chinhphu.vn/90-2025-nd-cp.pdf",
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "17/2012/NĐ-CP",
+            "pham_vi": "sửa đổi, bổ sung một số điều hướng dẫn Luật Kiểm toán độc lập",
+            "tu_ngay": "2025-04-14",
+            "can_cu": "Điều 1"
+          }
+        ]
+      },
       "slug": "90-2025-nd-cp",
-      "van": "65b08584f53fabf3db311fa54a436d1479d39071a61242296b773399a6f4d5e6",
+      "van": "8c372a590f5e74116bc38c1f2569d89899bc6695ab57a9ccccf3bbf3777e6062",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -176110,7 +177192,32 @@
       "quan_he_nguoc": {
         "duoc_huong_dan_boi": [
           {
+            "tu": "05/2017/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "95/2015/QH13"
+          },
+          {
+            "tu": "147/2018/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "95/2015/QH13"
+          },
+          {
+            "tu": "29/2017/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "95/2015/QH13"
+          },
+          {
+            "tu": "37/2017/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "95/2015/QH13"
+          },
+          {
             "tu": "58/2017/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "95/2015/QH13"
+          },
+          {
+            "tu": "70/2016/NĐ-CP",
             "quan_he": "huong_dan",
             "so_hieu": "95/2015/QH13"
           }
