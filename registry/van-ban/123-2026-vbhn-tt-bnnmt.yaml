@@ -1,0 +1,23 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 123/2026/VBHN-TT-BNNMT
+loai: VAN_BAN_HOP_NHAT
+ten: Ban hành Quy chuẩn kỹ thuật quốc gia về bảo vệ và kiểm dịch thực vật
+co_quan: BNNMT
+ngay_ban_hanh: '2026-12-07'
+tinh_trang: CHUA_XAC_MINH
+nhanh:
+  - kiem-tra-chuyen-nganh/kiem-dich
+  - kiem-tra-chuyen-nganh/bnnmt
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/123-vbhn-bnnmt.signed.pdf
+    bac: A
+    truy_cap: '2026-12-09'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220533
+    bac: A
+    truy_cap: '2026-12-09'
+xac_minh:
+  muc: CHUA_XAC_MINH
+  hieu_luc_da_doi_chieu: false
+  ngay: '2026-12-09'
+  boi: radar-auto-stub
+ghi_chu: 'Stub tự động từ trạm: vanban_chinhphu — chờ tu-tai-toan-van tải PDF bậc A và đối chiếu hiệu lực.'
