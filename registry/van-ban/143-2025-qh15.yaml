@@ -9,6 +9,11 @@ tinh_trang: CON_HIEU_LUC
 nhanh:
   - quan-ly-ngoai-thuong
 quan_he:
+  thay_the:
+    - so_hieu: 61/2020/QH14
+      pham_vi: Thay thế toàn bộ Luật Đầu tư 2020 (hiệu lực chung từ 01-03-2026; riêng Điều 7 và Phụ lục IV hết hiệu lực từ 01-07-2026)
+      tu_ngay: '2026-03-01'
+      can_cu: Khoản 4 Điều 51 Luật Đầu tư số 143/2025/QH15
   sua_doi:
     - so_hieu: 105/2016/QH13
       pham_vi: Sửa đổi đoạn đầu khoản 2 Điều 8 Luật Dược về ưu đãi và hỗ trợ đầu tư đặc biệt cho dự án phát triển công nghiệp dược
@@ -28,7 +33,7 @@ nguon:
 toan_van: raw/download/datafiles.chinhphu.vn/143-2025-qh15.pdf
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đối chiếu Cổng TTĐT Chính phủ (vanban.chinhphu.vn docid=216524, luat143-2025.pdf 76 trang có lớp chữ, Chủ tịch Quốc hội Trần Thanh Mẫn ký thông qua ngày 11-12-2025) và CSDLQG về VBPL (vbpl.vn ItemID=187601): Điều 51 quy định có hiệu lực từ 01-03-2026 (riêng Điều 7 và Phụ lục IV ngành, nghề đầu tư kinh doanh có điều kiện có hiệu lực từ 01-07-2026; khoản 3 Điều 50 có hiệu lực từ 01-01-2026), thay thế Luật Đầu tư số 61/2020/QH14 (chưa ghi vào quan_he vì 61/2020/QH14 chưa có trong sổ); Điều 50 khoản 1 sửa Luật Dược 105/2016/QH13; đang còn hiệu lực.'
+  pham_vi: 'Đối chiếu Cổng TTĐT Chính phủ (vanban.chinhphu.vn docid=216524, luat143-2025.pdf 76 trang có lớp chữ, Chủ tịch Quốc hội Trần Thanh Mẫn ký thông qua ngày 11-12-2025) và CSDLQG về VBPL (vbpl.vn ItemID=187601): Điều 51 quy định có hiệu lực từ 01-03-2026 (riêng Điều 7 và Phụ lục IV ngành, nghề đầu tư kinh doanh có điều kiện có hiệu lực từ 01-07-2026; khoản 3 Điều 50 có hiệu lực từ 01-01-2026), thay thế Luật Đầu tư số 61/2020/QH14; Điều 50 khoản 1 sửa Luật Dược 105/2016/QH13; đang còn hiệu lực.'
   hieu_luc_da_doi_chieu: true
   ngay: '2026-11-22'
   boi: ong-w15-nap-gap@ozvietnam
