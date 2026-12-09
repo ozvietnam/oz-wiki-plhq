@@ -1,6 +1,6 @@
 # Cây văn bản pháp luật XNK — 2026-12-09
 
-3494 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3505 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -33,7 +33,7 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 
 ### Thủ tục hải quan, khai báo, hồ sơ `hai-quan/thu-tuc`
 
-109 văn bản, 78 chưa hết hiệu lực.
+110 văn bản, 78 chưa hết hiệu lực.
 
 - 🔵 [417/2026/NĐ-CP](../registry/van-ban/417-2026-nd-cp.yaml) — Quy định về quản lý hải quan đối với hàng hóa xuất khẩu, nhập khẩu qua nền tảng thương mại điện tử
 - 🟢 [3318/QĐ-BTC](../registry/van-ban/3318-qd-btc-2026.yaml) — Công bố danh mục 133 thủ tục hành chính trong lĩnh vực hải quan thực hiện không phụ thuộc vào địa giới hành chính
@@ -108,6 +108,7 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 - 🟡 [07/2019/TT-BTC](../registry/van-ban/07-2019-tt-btc.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 72/2015/TT-BTC ngày 12 tháng 5 năm 2015 của Bộ trưởng Bộ Tài chính quy định áp dụng chế độ ưu tiên trong việc thực hiện thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa xuất khẩu, nhập khẩu của doanh nghiệp
 - 🟡 [147/2018/NĐ-CP](../registry/van-ban/147-2018-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của các Nghị định quy định về điều kiện kinh doanh trong lĩnh vực hàng hải
 - 🟢 [39/2018/TT-BTC](../registry/van-ban/39-2018-tt-btc.yaml) — Sửa đổi, bổ sung một số điều tại Thông tư 38/2015/TT-BTC
+- ⚫ [15/2017/QĐ-TTg](../registry/van-ban/15-2017-qd-ttg.yaml) — Ban hành Danh mục hàng hóa nhập khẩu phải làm thủ tục hải quan tại cửa khẩu nhập _(hết hiệu lực 2019-09-01)_
 - 🟡 [58/2017/NĐ-CP](../registry/van-ban/58-2017-nd-cp.yaml) — Quy định chi tiết một số điều của Bộ luật Hàng hải Việt Nam về quản lý hoạt động hàng hải
 - 🟡 [37/2017/NĐ-CP](../registry/van-ban/37-2017-nd-cp.yaml) — Về điều kiện kinh doanh khai thác cảng biển
 - 🟡 [29/2017/NĐ-CP](../registry/van-ban/29-2017-nd-cp.yaml) — Quy định về điều kiện cơ sở đào tạo, huấn luyện và tổ chức tuyển dụng, cung ứng thuyền viên hàng hải
@@ -147,7 +148,7 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 
 ### Kiểm tra, giám sát, kiểm soát hải quan `hai-quan/kiem-tra-giam-sat`
 
-73 văn bản, 57 chưa hết hiệu lực.
+74 văn bản, 58 chưa hết hiệu lực.
 
 - 🟢 [24259/CHQ-GSQL](../registry/van-ban/24259-chq-gsql-2026.yaml) — Về việc xử lý khó khăn, vướng mắc và kiến nghị của cộng đồng doanh nghiệp
 - 🔵 [1828/QĐ-CHQ](../registry/van-ban/1828-qd-chq-2026.yaml) — Về việc ban hành Quy trình kiểm tra xuất xứ hàng hóa xuất khẩu, nhập khẩu sau khi hàng hóa đã được thông quan
@@ -161,6 +162,7 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 - 🟢 [20245/TB-CHQ/2026](../registry/van-ban/20245-tb-chq-2026.yaml) — Thông báo việc phát hành ấn chỉ bán thu tiền
 - 🟢 [18837/CHQ-GSQL](../registry/van-ban/18837-chq-gsql-2026.yaml) — Về việc triển khai các giải pháp tạo thuận lợi thông quan đối với hàng hóa nông sản xuất khẩu
 - 🟢 [18689/TB-CHQ/2026](../registry/van-ban/18689-tb-chq-2026.yaml) — Thông báo việc phát hành ấn chỉ bán thu tiền
+- 🟢 [82/2026/TT-BTC](../registry/van-ban/82-2026-tt-btc.yaml) — Quy định tiêu chuẩn địa điểm kinh doanh hàng miễn thuế và quản lý hoạt động kinh doanh hàng miễn thuế
 - 🟢 [17640/CHQ-GSQL](../registry/van-ban/17640-chq-gsql-2026.yaml) — Về công tác giám định đối với hàng hóa xuất khẩu, nhập khẩu, quá cảnh có dấu hiệu hàng giả, hàng xâm phạm quyền sở hữu trí tuệ
 - 🟢 [186/2026/NĐ-CP](../registry/van-ban/186-2026-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 99/2013/NĐ-CP ngày 29 tháng 8 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp đã được sửa đổi, bổ sung một số điều theo Nghị định số 126/2021/NĐ-CP ngày 30 tháng 12 năm 2021 và Nghị định số 46/2024/NĐ-CP ngày 04 tháng 5 năm 2024 của Chính phủ
 - 🟢 [15029/CHQ-GSQL](../registry/van-ban/15029-chq-gsql-2026.yaml) — Về việc thực hiện thủ tục hải quan đối với người nhập cảnh mang theo vàng trang sức
@@ -532,9 +534,10 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 
 ### Miễn, giảm, hoàn thuế `thue/mien-giam-hoan`
 
-29 văn bản, 18 chưa hết hiệu lực.
+30 văn bản, 19 chưa hết hiệu lực.
 
 - 🟢 [24137/CHQ-NVTHQ](../registry/van-ban/24137-chq-nvthq-2026.yaml) — Về chính sách thuế nhập khẩu đối với mặt hàng hạt dưa lưới dùng làm giống
+- 🟢 [82/2026/TT-BTC](../registry/van-ban/82-2026-tt-btc.yaml) — Quy định tiêu chuẩn địa điểm kinh doanh hàng miễn thuế và quản lý hoạt động kinh doanh hàng miễn thuế
 - 🟢 [84/2026/TT-BTC](../registry/van-ban/84-2026-tt-btc.yaml) — Quy định về hoàn thuế giá trị gia tăng đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mua tại Việt Nam mang theo khi xuất cảnh
 - 🟢 [13251/CHQ-NVTHQ](../registry/van-ban/13251-chq-nvthq-2026.yaml) — Về việc chính sách thuế nhập khẩu và thủ tục hải quan đối với loại hình gia công lại
 - 🟢 [581/CHQ-NVTHQ](../registry/van-ban/581-chq-nvthq-2026.yaml) — Về việc triển khai thực hiện Thông tư số 121/2025/TT-BTC ngày 18/12/2025 (hướng dẫn thủ tục xác nhận hoàn thành nghĩa vụ nộp thuế theo khoản 61 Điều 1 sửa đổi Điều 140 Thông tư số 38/2015/TT-BTC)
@@ -566,7 +569,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 
 ### Thuế GTGT, TTĐB, BVMT ở khâu nhập khẩu (gồm giảm GTGT) `thue/thue-noi-dia-khau-nk`
 
-58 văn bản, 43 chưa hết hiệu lực.
+59 văn bản, 44 chưa hết hiệu lực.
 
 - 🟢 [421/2026/NĐ-CP](../registry/van-ban/421-2026-nd-cp.yaml) — Thay thế Phụ lục II ban hành kèm theo Nghị định số 181/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ quy định chi tiết thi hành một số điều của Luật Thuế giá trị gia tăng được sửa đổi, bổ sung bởi Nghị định số 359/2025/NĐ-CP và Nghị định số 144/2026/NĐ-CP
 - 🟢 [353/NQ-CP](../registry/van-ban/353-nq-cp-2026.yaml) — Phiên họp Chính phủ thường kỳ tháng 10 năm 2026
@@ -578,6 +581,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [19/2026/QH16](../registry/van-ban/19-2026-qh16.yaml) — Về thuế bảo vệ môi trường, thuế giá trị gia tăng, thuế tiêu thụ đặc biệt đối với xăng, dầu và nhiên liệu bay
 - ⚫ [14487/CHQ-NVTHQ](../registry/van-ban/14487-chq-nvthq-2026.yaml) — Về việc áp dụng mức thuế bảo vệ môi trường, thuế giá trị gia tăng, thuế tiêu thụ đặc biệt đối với xăng, dầu và nhiên liệu bay theo Quyết định số 482/QĐ-TTg _(hết hiệu lực 2026-04-16)_
 - ⚫ [482/QĐ-TTg](../registry/van-ban/482-qd-ttg-2026.yaml) — Về việc áp dụng mức thuế bảo vệ môi trường, thuế giá trị gia tăng, thuế tiêu thụ đặc biệt đối với xăng, dầu và nhiên liệu bay trong trường hợp cần thiết vì lợi ích quốc gia _(hết hiệu lực 2026-04-16)_
+- 🟢 [149/2025/QH15](../registry/van-ban/149-2025-qh15.yaml) — Luật sửa đổi, bổ sung một số điều của Luật Thuế giá trị gia tăng
 - 🟢 [2371/QĐ-BTC](../registry/van-ban/2371-qd-btc-2025.yaml) — Về việc công bố thủ tục hành chính được sửa đổi, bổ sung trong lĩnh vực hải quan thuộc phạm vi chức năng quản lý của Bộ Tài chính
 - 🟢 [69/2025/TT-BTC](../registry/van-ban/69-2025-tt-btc.yaml) — Quy định chi tiết một số điều của Luật Thuế giá trị gia tăng và hướng dẫn thực hiện Nghị định số 181/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ quy định chi tiết thi hành một số điều của Luật Thuế giá trị gia tăng
 - 🟢 [174/2025/NĐ-CP](../registry/van-ban/174-2025-nd-cp.yaml) — Quy định chính sách giảm thuế giá trị gia tăng theo Nghị quyết số 204/2025/QH15 ngày 17 tháng 6 năm 2025 của Quốc hội _(hết hiệu lực 2026-12-31)_
@@ -3284,13 +3288,14 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 
 ## Quản lý ngoại thương `quan-ly-ngoai-thuong`
 
-30 văn bản, 28 chưa hết hiệu lực.
+32 văn bản, 29 chưa hết hiệu lực.
 
 - 🟢 [3261/QĐ-BCT](../registry/van-ban/3261-qd-bct-2026.yaml) — Quyết định Ban hành Đề án Thúc đẩy thương mại điện tử xuyên biên giới nhằm nâng cao năng lực xuất khẩu của doanh nghiệp Việt Nam đến năm 2030
 - 🔵 [71/2026/TT-BCT](../registry/van-ban/71-2026-tt-bct.yaml) — Quy định tiêu chí phân loại, phân hạng trung tâm logistics
 - 🔵 [372/2026/NĐ-CP](../registry/van-ban/372-2026-nd-cp.yaml) — Quy định về hoạt động định danh, xác thực, truy xuất nguồn gốc sản phẩm, hàng hoá
 - 🟢 [365/2026/NĐ-CP](../registry/van-ban/365-2026-nd-cp.yaml) — Về kinh doanh xuất, nhập khẩu gạo
 - 🟢 [342/2026/NĐ-CP](../registry/van-ban/342-2026-nd-cp.yaml) — Quy định chi tiết Luật Thương mại và Luật Quản lý ngoại thương về hoạt động mua bán hàng hóa và các hoạt động liên quan trực tiếp đến mua bán hàng hóa của nhà đầu tư nước ngoài, tổ chức kinh tế có vốn đầu tư nước ngoài tại Việt Nam
+- 🟢 [47/2026/TT-BCT](../registry/van-ban/47-2026-tt-bct.yaml) — Quy định chi tiết về hồ sơ đề nghị thành lập Sở giao dịch hàng hóa, chế độ báo cáo và kết nối dữ liệu trong hoạt động mua bán hàng hóa qua Sở giao dịch hàng hóa
 - 🟢 [42/2026/TT-BCT](../registry/van-ban/42-2026-tt-bct.yaml) — Quy định về việc xác định 31 mặt hàng hàng hóa lưỡng dụng
 - 🟢 [31/2026/TT-BCT](../registry/van-ban/31-2026-tt-bct.yaml) — Quy định về truy xuất nguồn gốc sản phẩm, hàng hóa thuộc phạm vi quản lý của Bộ Công Thương
 - 🟢 [03/2026/TT-BCT](../registry/van-ban/03-2026-tt-bct.yaml) — Quy định về hạn ngạch thuế quan nhập khẩu mặt hàng muối và trứng gia cầm năm 2026
@@ -3307,6 +3312,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - ⚫ [144/2021/NĐ-CP](../registry/van-ban/144-2021-nd-cp.yaml) — Nghị định số 144/2021/NĐ-CP ngày 31/12/2021 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực an ninh, trật tự, an toàn xã hội; phòng, chống tệ nạn xã hội; phòng cháy, chữa cháy; cứu nạn, cứu hộ; phòng, chống bạo lực gia đình _(hết hiệu lực 2025-12-15)_
 - 🟢 [11/2021/QĐ-TTg](../registry/van-ban/11-2021-qd-ttg.yaml) — Về việc kéo dài thời gian thực hiện cơ chế tài chính đặc thù của một số cơ quan, đơn vị hành chính nhà nước
 - 🟢 [98/2020/NĐ-CP](../registry/van-ban/98-2020-nd-cp.yaml) — Nghị định số 98/2020/NĐ-CP ngày 26/8/2020 của Chính phủ quy định xử phạt vi phạm hành chính trong hoạt động thương mại, sản xuất, buôn bán hàng giả, hàng cấm và bảo vệ quyền lợi người tiêu dùng
+- ⚫ [61/2020/QH14](../registry/van-ban/61-2020-qh14.yaml) — Luật Đầu tư _(hết hiệu lực 2026-03-01)_
 - 🟡 [42/2019/TT-BCT](../registry/van-ban/42-2019-tt-bct.yaml) — Sửa đổi, bổ sung một số quy định về chế độ báo cáo định kỳ tại các Thông tư do Bộ trưởng Bộ Công Thương ban hành hoặc liên tịch ban hành
 - 🟢 [19/2019/TT-BTC](../registry/van-ban/19-2019-tt-btc.yaml) — Thông tư bãi bỏ Thông tư số 304/2016/TT-BTC ngày 15/11/2016 của Bộ trưởng Bộ Tài chính ban hành Bảng giá tính lệ phí trước bạ đối với ô tô, xe mô tô
 - 🟢 [25/2018/NĐ-CP](../registry/van-ban/25-2018-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 60/2014/NĐ-CP ngày 19 tháng 6 năm 2014 của Chính phủ quy định về hoạt động in
@@ -3337,7 +3343,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 
 ### Giấy phép, hạn ngạch, hàng cấm, tạm ngừng `quan-ly-ngoai-thuong/giay-phep`
 
-73 văn bản, 57 chưa hết hiệu lực.
+74 văn bản, 58 chưa hết hiệu lực.
 
 - 🟢 [140/VBHN-TT-BCT](../registry/van-ban/140-vbhn-tt-bct-2026.yaml) — Quy định tỷ lệ hao hụt xăng dầu trong hoạt động kinh doanh xăng dầu
 - 🔵 [64/2026/TT-BNNMT](../registry/van-ban/64-2026-tt-bnnmt.yaml) — Quy định về quản lý giống cây trồng lâm nghiệp và các biện pháp lâm sinh
@@ -3353,6 +3359,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟡 [15/2026/TT-BCT](../registry/van-ban/15-2026-tt-bct.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 38/2025/TT-BCT của Bộ trưởng Bộ Công Thương sửa đổi, bổ sung một số quy định về phân cấp thực hiện thủ tục hành chính trong các lĩnh vực thuộc phạm vi quản lý của Bộ Công Thương
 - 🟢 [83/2026/NĐ-CP](../registry/van-ban/83-2026-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 06/2022/NĐ-CP ngày 07 tháng 01 năm 2022 của Chính phủ quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn, được sửa đổi, bổ sung bởi Nghị định số 119/2025/NĐ-CP ngày 09 tháng 6 năm 2025 của Chính phủ
 - 🟢 [07/2026/TT-BCT](../registry/van-ban/07-2026-tt-bct.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 37/2013/TT-BCT ngày 30 tháng 12 năm 2013 của Bộ trưởng Bộ Công Thương quy định nhập khẩu thuốc lá điếu, xì gà
+- 🟢 [02/2026/TT-BCT](../registry/van-ban/02-2026-tt-bct.yaml) — Quy định một số biện pháp thi hành Luật Hóa chất và Nghị định số 25/2026/NĐ-CP của Chính phủ quy định chi tiết và biện pháp để tổ chức, hướng dẫn thi hành một số điều của Luật Hóa chất về phát triển ngành công nghiệp hóa chất và an toàn, an ninh hóa chất
 - 🟡 [38/2025/TT-BCT](../registry/van-ban/38-2025-tt-bct.yaml) — Sửa đổi, bổ sung một số quy định về phân cấp thực hiện thủ tục hành chính trong các lĩnh vực thuộc phạm vi quản lý của Bộ Công Thương
 - 🟡 [146/2025/NĐ-CP](../registry/van-ban/146-2025-nd-cp.yaml) — Quy định về phân quyền, phân cấp trong lĩnh vực công nghiệp và thương mại
 - 🟢 [119/2025/NĐ-CP](../registry/van-ban/119-2025-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 06/2022/NĐ-CP ngày 07 tháng 01 năm 2022 của Chính phủ quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn
@@ -3513,7 +3520,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Kiểm dịch động vật, thực vật, thuỷ sản, y tế `kiem-tra-chuyen-nganh/kiem-dich`
 
-45 văn bản, 36 chưa hết hiệu lực.
+47 văn bản, 37 chưa hết hiệu lực.
 
 - 🟢 [114/2026/VBHN-TT-BNNMT](../registry/van-ban/114-2026-vbhn-tt-bnnmt.yaml) — Văn bản hợp nhất Quy chuẩn kỹ thuật quốc gia về Kiểm dịch và Bảo vệ thực vật
 - 🟢 [115/2026/VBHN-TT-BNNMT](../registry/van-ban/115-2026-vbhn-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật Quốc gia về Kiểm dịch và Bảo vệ thực vật
@@ -3521,6 +3528,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🟢 [111/2026/VBHN-TT-BNNMT](../registry/van-ban/111-2026-vbhn-tt-bnnmt.yaml) — Hợp nhất Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về yêu cầu đối với vật thể thuộc diện kiểm dịch thực vật nhập khẩu
 - 🟢 [108/2026/VBHN-TT-BNNMT](../registry/van-ban/108-2026-vbhn-tt-bnnmt.yaml) — Hợp nhất Thông tư quy định về kiểm dịch thực vật nội địa
 - 🟢 [109/2026/VBHN-TT-BNNMT](../registry/van-ban/109-2026-vbhn-tt-bnnmt.yaml) — Ban hành Danh mục vật thể thuộc diện kiểm dịch thực vật; Danh mục vật thể thuộc diện kiểm dịch thực vật phải phân tích nguy cơ dịch hại trước khi nhập khẩu vào Việt Nam
+- 🔵 [49/2026/TT-BNNMT](../registry/van-ban/49-2026-tt-bnnmt.yaml) — Quy định về kiểm soát giết mổ và kiểm tra vệ sinh thú y
 - 🟢 [910/2026/SPS-BNNMT](../registry/van-ban/910-2026-sps-bnnmt.yaml) — Văn phòng SPS Việt Nam thông tin quy định mới của Trung Quốc đối với doanh nghiệp xuất khẩu, nhập khẩu thực phẩm
 - 🟢 [100/2026/VBHN-TT-BNNMT](../registry/van-ban/100-2026-vbhn-tt-bnnmt.yaml) — Hợp nhất Thông tư ban hành Danh mục đối tượng kiểm dịch thực vật của nước Cộng hòa xã hội chủ nghĩa Việt Nam
 - 🟢 [99/2026/VBHN-TT-BNNMT](../registry/van-ban/99-2026-vbhn-tt-bnnmt.yaml) — Hợp nhất Thông tư quy định hồ sơ nghiệp vụ kiểm dịch thực vật
@@ -3538,6 +3546,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🟢 [43/2024/QH15](../registry/van-ban/43-2024-qh15.yaml) — Luật sửa đổi, bổ sung một số điều của Luật Đất đai số 31/2024/QH15, Luật Nhà ở số 27/2023/QH15, Luật Kinh doanh bất động sản số 29/2023/QH15 và Luật Các tổ chức tín dụng số 32/2024/QH15
 - 🟡 [19/VBHN-BNNPTNT/2024](../registry/van-ban/19-vbhn-bnnptnt-2024.yaml) — Thông tư quy định trình tự, thủ tục kiểm dịch thực vật nhập khẩu, xuất khẩu, quá cảnh và sau nhập khẩu vật thể thuộc diện kiểm dịch thực vật
 - 🟢 [03/2024/TT-BNNPTNT](../registry/van-ban/03-2024-tt-bnnptnt.yaml) — Bãi bỏ một số quy định tại Thông tư số 34/2018/TT-BNNPTNT ngày 16 tháng 11 năm 2018 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn sửa đổi, bổ sung một số điều của Thông tư số 33/2014/TT-BNNPTNT ngày 30 tháng 10 năm 2014 và Thông tư số 20/2017/TT-BNNPTNT ngày 10 tháng 11 năm 2017 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn
+- ⚫ [04/2024/TT-BNNPTNT](../registry/van-ban/04-2024-tt-bnnptnt.yaml) — Sửa đổi, bổ sung một số điều của các Thông tư quy định về kiểm dịch động vật, sản phẩm động vật trên cạn _(hết hiệu lực 2026-01-01)_
 - 🟢 [15/2023/TT-BNNPTNT](../registry/van-ban/15-2023-tt-bnnptnt.yaml) — Bãi bỏ các thông tư do Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành
 - 🟢 [04/2023/TT-BNNPTNT](../registry/van-ban/04-2023-tt-bnnptnt.yaml) — Ban hành Danh mục đối tượng kiểm dịch thực vật của nước Cộng hòa xã hội chủ nghĩa Việt Nam
 - ⚫ [06/VBHN-BNNPTNT](../registry/van-ban/06-vbhn-bnnptnt.yaml) — Hợp nhất Thông tư quy định về trình tự, thủ tục kiểm dịch thực vật nhập khẩu, xuất khẩu, quá cảnh và sau nhập khẩu vật thể thuộc diện kiểm dịch thực vật _(hết hiệu lực 2024-05-27)_
@@ -3563,7 +3572,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Danh mục thuộc Bộ Công Thương `kiem-tra-chuyen-nganh/bct`
 
-81 văn bản, 57 chưa hết hiệu lực.
+83 văn bản, 59 chưa hết hiệu lực.
 
 - 🟢 [140/VBHN-TT-BCT](../registry/van-ban/140-vbhn-tt-bct-2026.yaml) — Quy định tỷ lệ hao hụt xăng dầu trong hoạt động kinh doanh xăng dầu
 - 🟢 [138/2026/VBHN-TT-BCT](../registry/van-ban/138-2026-vbhn-tt-bct.yaml) — Thông tư ban hành Quy chuẩn kỹ thuật quốc gia đối với các sản phẩm sữa dạng lỏng
@@ -3575,12 +3584,14 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🔵 [73/2026/TT-BCT](../registry/van-ban/73-2026-tt-bct.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia đối với bánh snack
 - 🟢 [63/2026/TT-BCT](../registry/van-ban/63-2026-tt-bct.yaml) — Quy định về cơ sở dữ liệu thực phẩm thuộc phạm vi quản lý của Bộ Công Thương
 - 🟢 [33/2026/TT-BCT](../registry/van-ban/33-2026-tt-bct.yaml) — Ban hành Danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao thuộc trách nhiệm quản lý nhà nước của Bộ Công Thương
+- 🟢 [36/2026/TT-BCT](../registry/van-ban/36-2026-tt-bct.yaml) — Ban hành “Sửa đổi 01:2026 QCVN 03:2012/BCT Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng để sản xuất thuốc nổ ANFO”; “Sửa đổi 01:2026 QCVN 05:2015/BCT Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng để sản xuất thuốc nổ nhũ tương” và “Sửa đổi 01:2026 QCVN 04A:2020/BCT Quy chuẩn kỹ thuật quốc gia về chất lượng tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp”
 - 🟢 [28/2026/TT-BCT](../registry/van-ban/28-2026-tt-bct.yaml) — Ban hành Danh mục các mặt hàng nhập khẩu (kèm theo mã số HS) thực hiện kiểm tra nhà nước về an toàn thực phẩm thuộc trách nhiệm quản lý nhà nước của Bộ Công Thương
 - 🟢 [26/2026/TT-BCT](../registry/van-ban/26-2026-tt-bct.yaml) — Sửa đổi, bổ sung một số quy định về phân cấp, cắt giảm, đơn giản hóa thủ tục hành chính trong các lĩnh vực thuộc phạm vi quản lý của Bộ Công Thương
 - 🟢 [09/2026/TT-BCT](../registry/van-ban/09-2026-tt-bct.yaml) — Ban hành Quy chuẩn kỹ thuật Quốc gia đối với các sản phẩm sữa dạng lỏng
 - 🟢 [10/2026/TT-BCT](../registry/van-ban/10-2026-tt-bct.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về dầu thực vật tinh chế
 - 🟢 [28/2026/NĐ-CP](../registry/van-ban/28-2026-nd-cp.yaml) — Quy định các danh mục chất ma túy và tiền chất
 - 🟢 [01/2026/TT-BCT](../registry/van-ban/01-2026-tt-bct.yaml) — Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Hóa chất và Nghị định số 26/2026/NĐ-CP của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Hóa chất về quản lý hoạt động hóa chất và hóa chất nguy hiểm trong sản phẩm, hàng hóa
+- 🟢 [02/2026/TT-BCT](../registry/van-ban/02-2026-tt-bct.yaml) — Quy định một số biện pháp thi hành Luật Hóa chất và Nghị định số 25/2026/NĐ-CP của Chính phủ quy định chi tiết và biện pháp để tổ chức, hướng dẫn thi hành một số điều của Luật Hóa chất về phát triển ngành công nghiệp hóa chất và an toàn, an ninh hóa chất
 - 🟢 [26/2026/NĐ-CP](../registry/van-ban/26-2026-nd-cp.yaml) — Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Hóa chất về quản lý hoạt động hóa chất và hóa chất nguy hiểm trong sản phẩm, hàng hóa
 - 🟢 [5133/BCT-HC](../registry/van-ban/5133-bct-hc-2025.yaml) — Ý kiến đối với việc xuất nhập khẩu sản phẩm, hàng hóa có chứa tiền chất công nghiệp
 - 🟢 [69/2025/QH15](../registry/van-ban/69-2025-qh15.yaml) — Luật Hóa chất
@@ -3724,7 +3735,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Danh mục thuộc Bộ Nông nghiệp và Môi trường `kiem-tra-chuyen-nganh/bnnmt`
 
-73 văn bản, 50 chưa hết hiệu lực.
+76 văn bản, 52 chưa hết hiệu lực.
 
 - 🔵 [74/2026/TT-BNNMT](../registry/van-ban/74-2026-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về giám sát một số thông số chất lượng không khí bằng công nghệ viễn thám
 - 🔵 [64/2026/TT-BNNMT](../registry/van-ban/64-2026-tt-bnnmt.yaml) — Quy định về quản lý giống cây trồng lâm nghiệp và các biện pháp lâm sinh
@@ -3734,6 +3745,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🔵 [419/2026/NĐ-CP](../registry/van-ban/419-2026-nd-cp.yaml) — Quy định xử phạt vi phạm hành chính trong lĩnh vực khoáng sản
 - 🟢 [412/2026/NĐ-CP](../registry/van-ban/412-2026-nd-cp.yaml) — Quy định về xử phạt vi phạm hành chính trong lĩnh vực bảo vệ môi trường
 - 🟢 [112/2026/VBHN-NĐ-BNNMT](../registry/van-ban/112-2026-vbhn-nd-bnnmt.yaml) — Văn bản hợp nhất Nghị định quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn
+- 🔵 [49/2026/TT-BNNMT](../registry/van-ban/49-2026-tt-bnnmt.yaml) — Quy định về kiểm soát giết mổ và kiểm tra vệ sinh thú y
 - 🔵 [396/2026/NĐ-CP](../registry/van-ban/396-2026-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 06/2022/NĐ-CP ngày 07 tháng 01 năm 2022 của Chính phủ quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn, được sửa đổi, bổ sung bởi Nghị định số 119/2025/NĐ-CP, Nghị định số 83/2026/NĐ-CP và Nghị định số 112/2026/NĐ-CP
 - 🟢 [44/2026/TT-BNNMT](../registry/van-ban/44-2026-tt-bnnmt.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 27/2026/TT-BNNMT ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường ban hành Danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao thuộc trách nhiệm quản lý của Bộ Nông nghiệp và Môi trường
 - 🟢 [91/2026/VBHN-TT-BNNMT](../registry/van-ban/91-2026-vbhn-tt-bnnmt.yaml) — Hợp nhất Thông tư ban hành Danh mục loài cây trồng biến đổi gen được phép khảo nghiệm đánh giá rủi ro đối với đa dạng sinh học và môi trường cho mục đích làm giống cây trồng ở Việt Nam
@@ -3751,7 +3763,9 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🟢 [119/2025/NĐ-CP](../registry/van-ban/119-2025-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 06/2022/NĐ-CP ngày 07 tháng 01 năm 2022 của Chính phủ quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn
 - 🟢 [1340/BTNMT-KSONMT](../registry/van-ban/1340-btnmt-ksonmt-2025.yaml) — Về việc quy định về bảo vệ môi trường đối với hoạt động nhập khẩu máy kéo để sửa chữa
 - ⚫ [13/2024/TT-BLĐTBXH](../registry/van-ban/13-2024-tt-bldtbxh.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 26/2018/TT-BLĐTBXH ngày 25 tháng 12 năm 2018 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội quy định về quản lý chất lượng sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý nhà nước của Bộ Lao động - Thương binh và Xã hội _(hết hiệu lực 2026-07-28)_
+- 🟢 [18/2024/TT-BNNPTNT](../registry/van-ban/18-2024-tt-bnnptnt.yaml) — Danh mục thuốc thú y được phép lưu hành tại Việt Nam, Danh mục thuốc thú y cấm sử dụng tại Việt Nam và sửa đổi, bổ sung một số điều của Thông tư số 01/2024/TT-BNNPTNT ngày 02 tháng 02 năm 2024 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành bảng mã số HS đối với Danh mục hàng hóa thuộc thẩm quyền quản lý nhà nước của Bộ Nông nghiệp và Phát triển nông thôn và Danh mục hàng hóa xuất, nhập khẩu phải kiểm tra chuyên ngành trong lĩnh vực nông nghiệp và phát triển nông thôn
 - 🟢 [120/2024/NĐ-CP](../registry/van-ban/120-2024-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 102/2020/NĐ-CP ngày 01 tháng 9 năm 2020 của Chính phủ quy định Hệ thống bảo đảm gỗ hợp pháp Việt Nam
+- ⚫ [04/2024/TT-BNNPTNT](../registry/van-ban/04-2024-tt-bnnptnt.yaml) — Sửa đổi, bổ sung một số điều của các Thông tư quy định về kiểm dịch động vật, sản phẩm động vật trên cạn _(hết hiệu lực 2026-01-01)_
 - 🟢 [15/2023/TT-BNNPTNT](../registry/van-ban/15-2023-tt-bnnptnt.yaml) — Bãi bỏ các thông tư do Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành
 - 🟢 [17/2023/TT-BNNPTNT](../registry/van-ban/17-2023-tt-bnnptnt.yaml) — Ban hành Bảng mã HS đối với hàng hóa là thực vật rừng, động vật rừng nguy cấp, quý, hiếm và động vật, thực vật thuộc các Phụ lục Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp
 - 🟢 [04/2023/TT-BNNPTNT](../registry/van-ban/04-2023-tt-bnnptnt.yaml) — Ban hành Danh mục đối tượng kiểm dịch thực vật của nước Cộng hòa xã hội chủ nghĩa Việt Nam
@@ -3865,7 +3879,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Danh mục thuộc Bộ Công an `kiem-tra-chuyen-nganh/bca`
 
-10 văn bản, 7 chưa hết hiệu lực.
+11 văn bản, 8 chưa hết hiệu lực.
 
 - 🟢 [4814/QĐ-BCA](../registry/van-ban/4814-qd-bca-2026.yaml) — Bãi bỏ Quyết định 8378/QĐ-BCA ngày 14/10/2025 về danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý của Bộ Công an
 - 🟢 [125/2026/TT-BCA](../registry/van-ban/125-2026-tt-bca.yaml) — Ban hành Danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao thuộc trách nhiệm quản lý của Bộ Công an
@@ -3877,6 +3891,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - ❔ [9981/QĐ-BCA](../registry/van-ban/9981-qd-bca.yaml) — Về việc công bố mã số HS đối với Danh mục sản phẩm, hàng hóa nhóm 2 thuộc trách nhiệm quản lý của Bộ Công an
 - ⚫ [08/2019/TT-BCA](../registry/van-ban/08-2019-tt-bca.yaml) — Ban hành Danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý của Bộ Công an _(hết hiệu lực 2024-02-01)_
 - ⚫ [73/2018/NĐ-CP](../registry/van-ban/73-2018-nd-cp.yaml) — Quy định các danh mục chất ma túy và tiền chất _(hết hiệu lực 2022-08-25)_
+- 🟡 [96/2016/NĐ-CP](../registry/van-ban/96-2016-nd-cp.yaml) — Quy định điều kiện về an ninh, trật tự đối với một số ngành, nghề đầu tư kinh doanh có điều kiện
 
 ### Danh mục thuộc Bộ Quốc phòng (mật mã dân sự) `kiem-tra-chuyen-nganh/bqp`
 

@@ -3,7 +3,7 @@
   "luoc_do_phien_ban": "1.7.0",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
-  "tong": 3494,
+  "tong": 3505,
   "van_ban": [
     {
       "id": "vb:01-2009-tt-bkhcn",
@@ -870,6 +870,16 @@
       "van": "0b5a934a43984a173c5a62dd8fcceeab12eba32654876a61bfcd2725c52e7a60",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "18/2024/TT-BNNPTNT",
+            "quan_he": "sua_doi",
+            "so_hieu": "01/2024/TT-BNNPTNT",
+            "pham_vi": "Sửa đổi, bổ sung thứ tự 5 phần B Danh mục bảng mã số HS đối với nguyên liệu làm thuốc thú y tại Mục 18 Phụ lục I (17 hoạt chất nhóm 2916, 2924, 2925, 2926, 2930, 2932, 2933, 2934)",
+            "tu_ngay": "2025-01-13",
+            "can_cu": "Điều 2 TT 18/2024/TT-BNNPTNT"
+          }
+        ],
         "bi_bai_bo_boi": [
           {
             "tu": "27/2026/TT-BNNMT",
@@ -1133,12 +1143,17 @@
             "so_hieu": "25/2016/TT-BNNPTNT",
             "tu_ngay": "2026-01-01",
             "can_cu": "Điều 30 khoản 2 điểm a TT 01/2026/TT-BNNMT"
+          },
+          {
+            "so_hieu": "04/2024/TT-BNNPTNT",
+            "tu_ngay": "2026-01-01",
+            "can_cu": "Điều 30 khoản 2 điểm d TT 01/2026/TT-BNNMT"
           }
         ]
       },
       "xac_minh": {
         "muc": "NGUON_A",
-        "pham_vi": "Đối chiếu thẻ vanban.chinhphu.vn (docid=216592) và toàn văn PDF bậc A có lớp chữ (raw/download/datafiles.chinhphu.vn/01-2026-tt-bnnmt.pdf, 125 trang, SHA-256 832a983a825a26ef5414b1b320a65753c7877719f0c2d51d8ea0de0d7ec81818): Thông tư số 01/2026/TT-BNNMT ngày 01-01-2026 của Bộ Nông nghiệp và Môi trường quy định về kiểm dịch động vật, sản phẩm động vật trên cạn, cấu trúc 4 Chương, 30 Điều (trang 1–27) và 14 Phụ lục (trang 28–125); theo Điều 30 có hiệu lực thi hành từ ngày 01-01-2026, thay thế 05 Thông tư (25/2016/TT-BNNPTNT, 35/2018/TT-BNNPTNT, 09/2022/TT-BNNPTNT, 04/2024/TT-BNNPTNT, 28/2025/TT-BNNMT) và bãi bỏ Điều 22 Thông tư 09/2025/TT-BNNMT (chỉ nối quan_he.thay_the tới 25/2016/TT-BNNPTNT đã có trong sổ); đang còn hiệu lực.",
+        "pham_vi": "Đối chiếu thẻ vanban.chinhphu.vn (docid=216592) và toàn văn PDF bậc A có lớp chữ (raw/download/datafiles.chinhphu.vn/01-2026-tt-bnnmt.pdf, 125 trang, SHA-256 832a983a825a26ef5414b1b320a65753c7877719f0c2d51d8ea0de0d7ec81818): Thông tư số 01/2026/TT-BNNMT ngày 01-01-2026 của Bộ Nông nghiệp và Môi trường quy định về kiểm dịch động vật, sản phẩm động vật trên cạn, cấu trúc 4 Chương, 30 Điều (trang 1–27) và 14 Phụ lục (trang 28–125); theo Điều 30 có hiệu lực thi hành từ ngày 01-01-2026, thay thế 05 Thông tư (25/2016/TT-BNNPTNT, 35/2018/TT-BNNPTNT, 09/2022/TT-BNNPTNT, 04/2024/TT-BNNPTNT, 28/2025/TT-BNNMT) và bãi bỏ Điều 22 Thông tư 09/2025/TT-BNNMT (nối quan_he.thay_the tới 25/2016/TT-BNNPTNT và 04/2024/TT-BNNPTNT đã có trong sổ); đang còn hiệu lực.",
         "hieu_luc_da_doi_chieu": true,
         "ngay": "2026-11-22",
         "boi": "tho-bo-ba-01@ozvietnam",
@@ -1410,7 +1425,7 @@
         }
       ],
       "slug": "01-2026-tt-bnnmt",
-      "van": "5010d068c27cbd686d2a8f7c23fb8070267752d1688fa7e26755bb7100705330",
+      "van": "a549c39a72949643f73cacd226ced4908d4081baad18dddb3dd44ab6f48d7e6c",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "duoc_hop_nhat_boi": [
@@ -2051,6 +2066,78 @@
       ],
       "slug": "02-2026-qd-ttg",
       "van": "19c69047eacf00fe81861e9b48b813ab30a582cf8233883810aa4de9583f3f8b",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:02-2026-tt-bct",
+      "so_hieu": "02/2026/TT-BCT",
+      "loai": "THONG_TU",
+      "ten": "Quy định một số biện pháp thi hành Luật Hóa chất và Nghị định số 25/2026/NĐ-CP của Chính phủ quy định chi tiết và biện pháp để tổ chức, hướng dẫn thi hành một số điều của Luật Hóa chất về phát triển ngành công nghiệp hóa chất và an toàn, an ninh hóa chất",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2026-01-17",
+      "hieu_luc_tu": "2026-01-17",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bct",
+        "quan-ly-ngoai-thuong/giay-phep"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "69/2025/QH15",
+            "pham_vi": "Luật Hóa chất năm 2025",
+            "tu_ngay": "2026-01-01"
+          },
+          {
+            "so_hieu": "25/2026/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết về phát triển ngành công nghiệp hóa chất và an toàn, an ninh hóa chất",
+            "tu_ngay": "2026-01-17"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/02-bct.signed.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/02-2026-tt-bct.pdf",
+        "raw/ocr/02-2026-tt-bct.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (02-bct.signed.pdf, 46 trang, SHA-256 42a22840c0ec1bf6fa9ff543446328be3851568cf36f937620e4b785777a432a) qua raw/ocr/02-2026-tt-bct.ocr.txt và Cổng TTĐT Chính phủ (chinhphu.vn) / Bộ Công Thương (moit.gov.vn): ban hành và có hiệu lực cùng ngày 17-01-2026 (Điều 6 khoản 1). Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định một số biện pháp thi hành Luật Hóa chất và.Nghị định sô 25/2026/NĐ-CP của Chính phủ quy định chi tiết và biện pháp dé tổ chức, hướng dẫn thi hành một số điều của Luật Hóa chất về phát triển ngành công nghiệp hóa chất và an toàn, an ninh hóa chất, bao gồm: 1. Ghi mã số chứng chỉ tư vấn chuyên ngành hóa chất.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Ghi mã SỐ chứng chỉ, biểu mẫu sử dung trong cấp, cấp lại, cấp điều chỉnh, thu hồi chứng chỉ tư vẫn chuyên ngành hóa chất 1. Ghi mã số chứng chỉ tư vấn chuyên ngành hóa chất ` a) Mã số chứng chỉ cấp mới được ghi theo số định danh cá nhân đối với . công dân nước Cộng hòa xã hội chủ nghĩa Việt Nam hoặc số giấy phép lao động, hoặc số giấy xác nhận không thuộc diện cấp giấy phép lao động tại Việt Nam đối với người nước ngoài;",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Phòng ngừa, ứng phó sự cố hóa chất 1. Nội dung của Kế hoạch phòng ngừa, ứng phó sự có hóa chất; Biện pháp phòng ngừa, ứng phó sự có hóa chất; Biện pháp phòng ngừa, ứng phó sự cô hóa chất trong vận chuyển; Kế hoạch phòng ngừa, ứng phó sự cô hóa chất cấp tinh thực hiện theo hướng dẫn tại Phụ lục II ban hành kèm theo Thông tư này.",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành từ ngày? thángØ 4 năm 2026. 2. Trong quá trình. triển khai, nếu phát sinh vướng mắc, các cơ quan, tổ _chức, cá nhân gửi ý kiến về Bộ Công Thương (qua Cục Hóa chất) dé được xem xét sửa đổi, bỗ sung hoặc hướng dẫn kịp thời. /. p/",
+            "trang_pdf": 4
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "02-2026-tt-bct",
+      "van": "9ea80dbc448e8166b96d9af56c9478d1d6755da3a99c9fbf070751e1583e9d7e",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -3871,6 +3958,87 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:04-2024-tt-bnnptnt",
+      "so_hieu": "04/2024/TT-BNNPTNT",
+      "loai": "THONG_TU",
+      "ten": "Sửa đổi, bổ sung một số điều của các Thông tư quy định về kiểm dịch động vật, sản phẩm động vật trên cạn",
+      "co_quan": "BNNPTNT",
+      "ngay_ban_hanh": "2024-04-01",
+      "hieu_luc_tu": "2024-05-16",
+      "het_hieu_luc_tu": "2026-01-01",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/kiem-dich",
+        "kiem-tra-chuyen-nganh/bnnmt"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "79/2015/QH13",
+            "pham_vi": "Luật Thú y",
+            "tu_ngay": "2016-07-01"
+          }
+        ],
+        "sua_doi": [
+          {
+            "so_hieu": "25/2016/TT-BNNPTNT",
+            "pham_vi": "Sửa đổi, bổ sung, thay thế, bãi bỏ một số điều, cụm từ, phụ lục, biểu mẫu về kiểm dịch động vật, sản phẩm động vật trên cạn (gồm bổ sung cột mã số HS 8 số tại các mẫu hồ sơ)",
+            "tu_ngay": "2024-05-16",
+            "can_cu": "Điều 1 và Điều 2 TT 04/2024/TT-BNNPTNT"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/4/41801/49942-1-2024601-60204-2024-tt-bnnptnt.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/04-2024-tt-bnnptnt.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên Công báo Chính phủ (Số 601+602 ngày 07-05-2024, 13 trang, SHA-256 0c27564186f08dab1fd63c46460e316d45a27d9957532ce2fea66fb3c3ef93eb) và Điều 30 khoản 2 điểm d Thông tư 01/2026/TT-BNNMT: ban hành 01-04-2024, hiệu lực từ 16-05-2024 (Điều 3 khoản 1), sửa đổi bổ sung TT 25/2016/TT-BNNPTNT. Đã hết hiệu lực toàn bộ từ ngày 01-01-2026 do bị Thông tư 01/2026/TT-BNNMT thay thế.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Sửa đổi, bổ sung một số điều của Thông tư số 25/2016/TTBNNPTNT ngày 30/6/2016 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về kiểm dịch động vật, sản phẩm động vật trên cạn (được sửa đổi, bổ sung tại Thông tư số 35/2018/TT-BNNPTNT ngày 25/12/2018, Thông tư số 09/2022/TT-BNNPTNT ngày 19/8/2022 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) 1. Sửa đổi, bổ sung khoản 1 Điều 9 như sau: “1.",
+            "trang_pdf": 1,
+            "sha256_pdf": "0c27564186f08dab1fd63c46460e316d45a27d9957532ce2fea66fb3c3ef93eb"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Sửa đổi, bổ sung, thay thế, bãi bỏ một số cụm từ, phụ lục, biểu mẫu của Thông tư số 25/2016/TT-BNNPTNT ngày 30/6/2016 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về kiểm dịch động vật, sản phẩm động vật trên cạn (được sửa đổi, bổ sung tại Thông tư số 35/2018/TTBNNPTNT ngày 25/12/2018, Thông tư số 09/2022/TT-BNNPTNT ngày 19/8/2022 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn) 1. Bãi bỏ khoản 1a Điều 1, khoản 2a",
+            "trang_pdf": 2,
+            "sha256_pdf": "0c27564186f08dab1fd63c46460e316d45a27d9957532ce2fea66fb3c3ef93eb"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Điều khoản thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 16 tháng 5 năm 2024. 2. Đối với các hồ sơ đăng ký, khai báo kiểm dịch, đăng ký kiểm tra xác nhận chất lượng thức ăn chăn nuôi, thủy sản có nguồn gốc động vật nhập khẩu, hồ sơ đề nghị miễn giảm kiểm tra nhà nước về chất lượng thức ăn chăn nuôi, thủy sản có nguồn gốc động vật nhập khẩu đã nộp trước thời điểm Thông tư này có hiệu lực thi hành thì thực hiện theo quy định của",
+            "trang_pdf": 7,
+            "sha256_pdf": "0c27564186f08dab1fd63c46460e316d45a27d9957532ce2fea66fb3c3ef93eb"
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "04-2024-tt-bnnptnt",
+      "van": "4bd8245ec92d4eb30d293408ed720c16ab20ba0420c3d82d7bdce48d7279c4c3",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_thay_the_boi": [
+          {
+            "tu": "01/2026/TT-BNNMT",
+            "quan_he": "thay_the",
+            "so_hieu": "04/2024/TT-BNNPTNT",
+            "tu_ngay": "2026-01-01",
+            "can_cu": "Điều 30 khoản 2 điểm d TT 01/2026/TT-BNNMT"
+          }
+        ]
+      }
+    },
+    {
       "id": "vb:04-2026-tt-bkhcn",
       "so_hieu": "04/2026/TT-BKHCN",
       "loai": "THONG_TU",
@@ -4393,6 +4561,13 @@
             "tu": "36/2019/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "05/2007/QH12"
+          },
+          {
+            "tu": "36/2026/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "05/2007/QH12",
+            "pham_vi": "Luật Chất lượng sản phẩm, hàng hóa",
+            "tu_ngay": "2008-07-01"
           },
           {
             "tu": "37/2026/NĐ-CP",
@@ -8888,6 +9063,13 @@
             "tu": "1391/CHQ-NVTHQ",
             "quan_he": "huong_dan",
             "so_hieu": "08/2015/NĐ-CP"
+          },
+          {
+            "tu": "15/2017/QĐ-TTg",
+            "quan_he": "huong_dan",
+            "so_hieu": "08/2015/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết Luật Hải quan",
+            "tu_ngay": "2015-03-15"
           },
           {
             "tu": "15029/CHQ-GSQL",
@@ -39488,6 +39670,14 @@
         "quan-ly-ngoai-thuong"
       ],
       "quan_he": {
+        "thay_the": [
+          {
+            "so_hieu": "61/2020/QH14",
+            "pham_vi": "Thay thế toàn bộ Luật Đầu tư 2020 (hiệu lực chung từ 01-03-2026; riêng Điều 7 và Phụ lục IV hết hiệu lực từ 01-07-2026)",
+            "tu_ngay": "2026-03-01",
+            "can_cu": "Khoản 4 Điều 51 Luật Đầu tư số 143/2025/QH15"
+          }
+        ],
         "sua_doi": [
           {
             "so_hieu": "105/2016/QH13",
@@ -39520,7 +39710,7 @@
       "toan_van": "raw/download/datafiles.chinhphu.vn/143-2025-qh15.pdf",
       "xac_minh": {
         "muc": "NGUON_A",
-        "pham_vi": "Đối chiếu Cổng TTĐT Chính phủ (vanban.chinhphu.vn docid=216524, luat143-2025.pdf 76 trang có lớp chữ, Chủ tịch Quốc hội Trần Thanh Mẫn ký thông qua ngày 11-12-2025) và CSDLQG về VBPL (vbpl.vn ItemID=187601): Điều 51 quy định có hiệu lực từ 01-03-2026 (riêng Điều 7 và Phụ lục IV ngành, nghề đầu tư kinh doanh có điều kiện có hiệu lực từ 01-07-2026; khoản 3 Điều 50 có hiệu lực từ 01-01-2026), thay thế Luật Đầu tư số 61/2020/QH14 (chưa ghi vào quan_he vì 61/2020/QH14 chưa có trong sổ); Điều 50 khoản 1 sửa Luật Dược 105/2016/QH13; đang còn hiệu lực.",
+        "pham_vi": "Đối chiếu Cổng TTĐT Chính phủ (vanban.chinhphu.vn docid=216524, luat143-2025.pdf 76 trang có lớp chữ, Chủ tịch Quốc hội Trần Thanh Mẫn ký thông qua ngày 11-12-2025) và CSDLQG về VBPL (vbpl.vn ItemID=187601): Điều 51 quy định có hiệu lực từ 01-03-2026 (riêng Điều 7 và Phụ lục IV ngành, nghề đầu tư kinh doanh có điều kiện có hiệu lực từ 01-07-2026; khoản 3 Điều 50 có hiệu lực từ 01-01-2026), thay thế Luật Đầu tư số 61/2020/QH14; Điều 50 khoản 1 sửa Luật Dược 105/2016/QH13; đang còn hiệu lực.",
         "hieu_luc_da_doi_chieu": true,
         "ngay": "2026-11-22",
         "boi": "ong-w15-nap-gap@ozvietnam",
@@ -39601,7 +39791,7 @@
       },
       "ghi_chu": "Luật Đầu tư năm 2025 (thông qua 11-12-2025, hiệu lực chính từ 01-03-2026; Điều 7 và Phụ lục IV ngành nghề kinh doanh có điều kiện từ 01-07-2026). Có hiệu lực đồng bộ với Luật Dược hợp nhất 76-VBHN/VPQH và quy định các ngành, nghề kinh doanh có điều kiện liên quan đến xuất nhập khẩu, dược phẩm, hóa chất, thương mại quốc tế.",
       "slug": "143-2025-qh15",
-      "van": "bb089b0d6c123d6b9f396ed532093d32583ec17149358192dd4ada61da7bf6fc",
+      "van": "34f4936c69c91b6c4b61fe06444b6641959c1b462089d35d3d04538dc9707f4e",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -41337,6 +41527,71 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:149-2025-qh15",
+      "so_hieu": "149/2025/QH15",
+      "loai": "LUAT",
+      "ten": "Luật sửa đổi, bổ sung một số điều của Luật Thuế giá trị gia tăng",
+      "co_quan": "QH",
+      "ngay_ban_hanh": "2025-12-11",
+      "hieu_luc_tu": "2026-01-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "thue/thue-noi-dia-khau-nk"
+      ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "48/2024/QH15",
+            "pham_vi": "Sửa đổi, bổ sung khoản 1 và khoản 25 Điều 5; khoản 5 Điều 9 Luật Thuế giá trị gia tăng",
+            "tu_ngay": "2026-01-01",
+            "can_cu": "Điều 1 khoản 1 và khoản 2 Luật 149/2025/QH15"
+          }
+        ],
+        "bai_bo": [
+          {
+            "so_hieu": "48/2024/QH15",
+            "pham_vi": "Bãi bỏ khoản 3 Điều 12 và điểm c khoản 9 Điều 15 Luật Thuế giá trị gia tăng",
+            "tu_ngay": "2026-01-01",
+            "can_cu": "Điều 1 khoản 3 Luật 149/2025/QH15"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat149.signed.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/149-2025-qh15.pdf",
+        "raw/ocr/149-2025-qh15.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (luat149.signed.pdf, 2 trang, SHA-256 5c9ee94f7139165174b437e042dcd9385d6d146bcee1fa4889a0f10ef7177183) qua bản OCR raw/ocr/149-2025-qh15.ocr.txt: Quốc hội khóa XV kỳ họp thứ 10 thông qua ngày 11-12-2025; Điều 2 quy định hiệu lực từ ngày 01-01-2026; Điều 1 sửa đổi, bổ sung khoản 1, khoản 25 Điều 5, khoản 5 Điều 9 và bãi bỏ khoản 3 Điều 12, điểm c khoản 9 Điều 15 Luật Thuế giá trị gia tăng 48/2024/QH15 (đã được sửa đổi bởi 90/2025/QH15). Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Sửa đỗi, bỗ sung một số điều của Luật Thuế giá tri gia tăng 1. Sửa đổi, bd sung một số khoản của Điều 5 như sau: a) Sửa đổi, bổ sung khoản | như sau: “1. Sản phẩm cây trồng, rừng trồng, chăn nuôi, thủy sản nuôi trồng, đánh bắt chưa chế biến thành các sản phẩm khác hoặc chỉ qua sơ chế thông thường của tổ chức, cá nhân tự sản xuất, đánh bắt bán ra và ở khâu nhập khẩu.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Hiệu lực thi hành Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026. Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XV, Ky hop thứ 10 thông qua ngày 11 thang 12 năm 2025. TỊCH QUÓC HỘI",
+            "trang_pdf": 2
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "149-2025-qh15",
+      "van": "8526c9ceb554a9ba9b4cf4961d3198e48e973a3f9d5fff6a8af2924059b6e56c",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:149-tb-tchq-2019",
       "so_hieu": "149/TB-TCHQ/2019",
       "loai": "THONG_BAO",
@@ -41893,6 +42148,88 @@
             "tu": "26/2019/TT-BNNPTNT",
             "quan_he": "huong_dan",
             "so_hieu": "15/2017/NĐ-CP"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vb:15-2017-qd-ttg",
+      "so_hieu": "15/2017/QĐ-TTg",
+      "loai": "QUYET_DINH",
+      "ten": "Ban hành Danh mục hàng hóa nhập khẩu phải làm thủ tục hải quan tại cửa khẩu nhập",
+      "co_quan": "TTG",
+      "ngay_ban_hanh": "2017-05-12",
+      "hieu_luc_tu": "2017-07-01",
+      "het_hieu_luc_tu": "2019-09-01",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "hai-quan/thu-tuc"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "54/2014/QH13",
+            "pham_vi": "Luật Hải quan",
+            "tu_ngay": "2015-01-01"
+          },
+          {
+            "so_hieu": "08/2015/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết Luật Hải quan",
+            "tu_ngay": "2015-03-15"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/05/15.signed.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/15-2017-qd-ttg.pdf",
+        "raw/ocr/15-2017-qd-ttg.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (15.signed.pdf, 6 trang, SHA-256 bd8dcd57f3ac86a4f952e13d9c725e3cff3f1115e4dea7990c70c5e17670b586) qua bản OCR raw/ocr/15-2017-qd-ttg.ocr.txt và Điều 6 khoản 1 Quyết định 23/2019/QĐ-TTg: ban hành 12-05-2017, hiệu lực từ 01-07-2017 (Điều 4). Đã hết hiệu lực toàn bộ từ ngày 01-09-2019 do bị Quyết định 23/2019/QĐ-TTg thay thế (sau đó 23/2019/QĐ-TTg cũng đã bị thay thế bởi 31/2026/QĐ-TTg từ 14-08-2026).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Ban hành kèm theo Quyết định nảy Danh mục hàng hóa nhập khẩu phải làm thủ tục hải quan tại cửa khẩu nhập (sau đây gọi tắt là ‘Danh mục). Hàng hóa không thuộc Danh mục kèm theo Quyết định này được làm thủ tục hải quan tại cửa khẩu nhập hoặc các địa điểm làm thủ tục hải quan ngoài cửa khẩu nhập theo quy định của Luật hải quan, Nghị định số 08/2015/NĐ-CP ngày 21 tháng 01 năm 2015 của Chính phủ.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Hàng hóa nhập khẩu thuộc Danh mục kèm theo Quyết định này được làm thủ tục hải quan tại cửa khâu nhập hoặc tại các địa điễm làm thủ tục hải quan ngoài cửa khâu nhập trong các trường hợp sau: 1. Thiết bị, máy móc, vật tư nhập khẩu để xây dựng nhà máy, công trình được làm thủ tục hải quan tại cơ quan hải quan nơi có nhà máy, công trình _ hoặc kho của nhà máy, công trình.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Bộ Tài chính chỉ đạo cơ quan hải quan phối hợp với cơ quan quản lý chuyên ngành liên quan tăng cường kiểm soát đối với các hàng hóa nhập khẩu có rủi ro cao trong quản lý, đảm bảo yêu cầu về quản lý thuế, quốc phòng, an ninh, kiểm dich hàng hóa thuộc Danh mục hàng hóa nhập khẩu phải làm thủ tục hải quan tại cửa khẩu nhập.",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Quyết định này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2017. Căn cứ tình hình xuất khẩu, nhập khẩu trong từng thời kỳ, Bộ Tài chính có trách nhiệm chủ trì, phối hợp với Bộ Công Thương và các bộ quản lý chuyên ngành theo dõi, rà soát, báo cáo Thủ tướng Chính phủ sửa đổi, bé sung Quyết định này.",
+            "trang_pdf": 2
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "15-2017-qd-ttg",
+      "van": "519cb5a779426f9fa6ab610aa63336868017069c521436d1af57a8fd0705f740",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_thay_the_boi": [
+          {
+            "tu": "23/2019/QĐ-TTg",
+            "quan_he": "thay_the",
+            "so_hieu": "15/2017/QĐ-TTg",
+            "tu_ngay": "2019-09-01",
+            "can_cu": "Điều 6 khoản 1 QĐ 23/2019/QĐ-TTg"
           }
         ]
       }
@@ -54799,6 +55136,86 @@
       ],
       "slug": "18-2024-tt-bct",
       "van": "bd6a3e0e1a2d6c8e28ffb5f15738421b94edbe86b9f663d7d9a4fc8039489e5f",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:18-2024-tt-bnnptnt",
+      "so_hieu": "18/2024/TT-BNNPTNT",
+      "loai": "THONG_TU",
+      "ten": "Danh mục thuốc thú y được phép lưu hành tại Việt Nam, Danh mục thuốc thú y cấm sử dụng tại Việt Nam và sửa đổi, bổ sung một số điều của Thông tư số 01/2024/TT-BNNPTNT ngày 02 tháng 02 năm 2024 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành bảng mã số HS đối với Danh mục hàng hóa thuộc thẩm quyền quản lý nhà nước của Bộ Nông nghiệp và Phát triển nông thôn và Danh mục hàng hóa xuất, nhập khẩu phải kiểm tra chuyên ngành trong lĩnh vực nông nghiệp và phát triển nông thôn",
+      "co_quan": "BNNPTNT",
+      "ngay_ban_hanh": "2024-11-29",
+      "hieu_luc_tu": "2025-01-13",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bnnmt"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "79/2015/QH13",
+            "pham_vi": "Luật Thú y",
+            "tu_ngay": "2016-07-01"
+          },
+          {
+            "so_hieu": "69/2018/NĐ-CP",
+            "pham_vi": "Nghị định hướng dẫn Luật Quản lý ngoại thương",
+            "tu_ngay": "2018-05-15"
+          },
+          {
+            "so_hieu": "85/2019/NĐ-CP",
+            "pham_vi": "Nghị định về Cơ chế một cửa quốc gia, ASEAN và kiểm tra chuyên ngành",
+            "tu_ngay": "2020-01-01"
+          }
+        ],
+        "sua_doi": [
+          {
+            "so_hieu": "01/2024/TT-BNNPTNT",
+            "pham_vi": "Sửa đổi, bổ sung thứ tự 5 phần B Danh mục bảng mã số HS đối với nguyên liệu làm thuốc thú y tại Mục 18 Phụ lục I (17 hoạt chất nhóm 2916, 2924, 2925, 2926, 2930, 2932, 2933, 2934)",
+            "tu_ngay": "2025-01-13",
+            "can_cu": "Điều 2 TT 18/2024/TT-BNNPTNT"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/18-bnn.signed.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/18-2024-tt-bnnptnt.pdf",
+        "raw/ocr/18-2024-tt-bnnptnt.ocr.txt"
+      ],
+      "danh_muc_khong_ma_hs": "Bản PDF bậc A trên Cổng TTĐT Chính phủ (18-bnn.signed.pdf, 3 trang) ban hành Phụ lục I và II danh mục thuốc thú y theo tên/hoạt chất không kèm bảng mã HS riêng; phần điều chỉnh mã HS 17 hoạt chất thuốc trị ký sinh trùng tại Điều 2 là sửa đổi Mục 18 Phụ lục I của TT 01/2024/TT-BNNPTNT (đã có danh-muc/01-2024-tt-bnnptnt.csv).",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (18-bnn.signed.pdf, 3 trang phần lời, SHA-256 9c2cdb7afa0b5bfcfd2888a72422b876315e0f8540007467a68f80013aba5f84) qua raw/ocr/18-2024-tt-bnnptnt.ocr.txt và CSDLQG VBPL (phapluat.gov.vn): ban hành 29-11-2024, hiệu lực từ 13-01-2025 (Điều 3 khoản 1), thay thế TT 10/2016/TT-BNNPTNT (chưa có trong sổ) và sửa đổi mục 18 Phụ lục I TT 01/2024/TT-BNNPTNT; phần quy định về danh mục thuốc thú y tiếp tục có hiệu lực độc lập dù hai văn bản dẫn chiếu ở phần căn cứ (69/2018/NĐ-CP và 85/2019/NĐ-CP) đã được thay thế trong năm 2026. Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Ban hành kèm theo Thông tư này: 1. Danh mục thuốc thú y được phép lưu hành tại Việt Nam (Phụ lục ]). 2. Danh mục thuốc thú y cắm sử dụng tại Việt Nam (Phụ lục II).",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Sửa đối, bd sung một số điều của Thông tư số 01/2024/TT- BNNPTNT ngày 02/02/2024 của Bộ trưởng Bộ Nông nghiệp và Phát triển",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Điều khoản thi hành 1. Thông tư này có hiệu lực thi hành ké từ ngay/3 tháng 04 năm 2025. 2. Thông tư này thay thế Thông tư số 10/2016/TT-BNNPTNT ngày 01 tháng 6 năm 2016 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn .. ——_-",
+            "trang_pdf": 2
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "18-2024-tt-bnnptnt",
+      "van": "8d0b1b15abcbf715f4233392b991c4b72a2164aca78a68e6fd417c56caf7fbf7",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -73761,6 +74178,13 @@
             "so_hieu": "22/2026/NĐ-CP"
           },
           {
+            "tu": "36/2026/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "22/2026/NĐ-CP",
+            "pham_vi": "Nghị định hướng dẫn Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2026-01-16"
+          },
+          {
             "tu": "68/2026/TT-BNNMT",
             "quan_he": "huong_dan",
             "so_hieu": "22/2026/NĐ-CP"
@@ -75961,6 +76385,15 @@
       "nhanh": [
         "hai-quan/thu-tuc"
       ],
+      "quan_he": {
+        "thay_the": [
+          {
+            "so_hieu": "15/2017/QĐ-TTg",
+            "tu_ngay": "2019-09-01",
+            "can_cu": "Điều 6 khoản 1 QĐ 23/2019/QĐ-TTg"
+          }
+        ]
+      },
       "nguon": [
         {
           "url": "https://vanban.chinhphu.vn/default.aspx?docid=197288&pageid=27160",
@@ -75986,7 +76419,7 @@
       "ghi_chu": "Bị 31/2026/QĐ-TTg thay thế từ 2026-08-14. Điều 5 khoản 1 QĐ 31/2026: hàng thuộc danh mục cũ nhưng không thuộc danh mục mới, đã đăng ký tờ khai trước 14-08-2026, tiếp tục làm thủ tục tại hải quan cửa khẩu. Biểu thuế hs-code-api còn dẫn văn bản này ở nhiều mã — cần chuyển sang 31/2026/QĐ-TTg. Nhập từ hs-code-api data/legal-docs.json (văn bản được dẫn trong cột chính sách của biểu thuế, 749 mã HS). Tiêu đề đã đối chiếu (vanban.chinhphu.vn).",
       "toan_van": "raw/download/datafiles.chinhphu.vn/23-2019-qd-ttg.pdf",
       "slug": "23-2019-qd-ttg",
-      "van": "fd8c0a3e03974950cf24d9d66f39a8a71de430c4818d3ad8701c8478bd996478",
+      "van": "e019eeb7f9b42e869ee97963767469bb20b83beab9fe2f22b94c8ffdce5ae5ef",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "bi_thay_the_boi": [
@@ -82979,6 +83412,16 @@
             "tu_ngay": "2026-01-01",
             "can_cu": "Điều 30 khoản 2 điểm a TT 01/2026/TT-BNNMT"
           }
+        ],
+        "bi_sua_doi_boi": [
+          {
+            "tu": "04/2024/TT-BNNPTNT",
+            "quan_he": "sua_doi",
+            "so_hieu": "25/2016/TT-BNNPTNT",
+            "pham_vi": "Sửa đổi, bổ sung, thay thế, bãi bỏ một số điều, cụm từ, phụ lục, biểu mẫu về kiểm dịch động vật, sản phẩm động vật trên cạn (gồm bổ sung cột mã số HS 8 số tại các mẫu hồ sơ)",
+            "tu_ngay": "2024-05-16",
+            "can_cu": "Điều 1 và Điều 2 TT 04/2024/TT-BNNPTNT"
+          }
         ]
       }
     },
@@ -83392,7 +83835,17 @@
       "slug": "25-2026-nd-cp",
       "van": "7a1fd4fc31bf20997fcaf4cd99dda6a16ef58a52dbd680488775c02271d2d04c",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "02/2026/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "25/2026/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết về phát triển ngành công nghiệp hóa chất và an toàn, an ninh hóa chất",
+            "tu_ngay": "2026-01-17"
+          }
+        ]
+      }
     },
     {
       "id": "vb:25-2026-nq-cp",
@@ -109315,6 +109768,13 @@
             "so_hieu": "35/2018/QH14"
           },
           {
+            "tu": "36/2026/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "35/2018/QH14",
+            "pham_vi": "Luật sửa đổi, bổ sung một số điều của 37 Luật có liên quan đến quy hoạch",
+            "tu_ngay": "2019-01-01"
+          },
+          {
             "tu": "74/2026/TT-BNNMT",
             "quan_he": "huong_dan",
             "so_hieu": "35/2018/QH14"
@@ -112178,6 +112638,13 @@
             "tu": "342/2026/NĐ-CP",
             "quan_he": "huong_dan",
             "so_hieu": "36/2005/QH11"
+          },
+          {
+            "tu": "47/2026/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "36/2005/QH11",
+            "pham_vi": "Luật Thương mại (mua bán hàng hóa qua Sở giao dịch hàng hóa)",
+            "tu_ngay": "2006-01-01"
           }
         ]
       }
@@ -112822,6 +113289,107 @@
       ],
       "slug": "36-2024-qh15",
       "van": "b31d81e965f2399713a7cbe2f79f0d2da7f6e64141bb4cb0db6856e90d1df08c",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:36-2026-tt-bct",
+      "so_hieu": "36/2026/TT-BCT",
+      "loai": "THONG_TU",
+      "ten": "Ban hành “Sửa đổi 01:2026 QCVN 03:2012/BCT Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng để sản xuất thuốc nổ ANFO”; “Sửa đổi 01:2026 QCVN 05:2015/BCT Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng để sản xuất thuốc nổ nhũ tương” và “Sửa đổi 01:2026 QCVN 04A:2020/BCT Quy chuẩn kỹ thuật quốc gia về chất lượng tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp”",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2026-06-30",
+      "hieu_luc_tu": "2026-07-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bct"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "68/2006/QH11",
+            "pham_vi": "Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2007-01-01"
+          },
+          {
+            "so_hieu": "05/2007/QH12",
+            "pham_vi": "Luật Chất lượng sản phẩm, hàng hóa",
+            "tu_ngay": "2008-07-01"
+          },
+          {
+            "so_hieu": "35/2018/QH14",
+            "pham_vi": "Luật sửa đổi, bổ sung một số điều của 37 Luật có liên quan đến quy hoạch",
+            "tu_ngay": "2019-01-01"
+          },
+          {
+            "so_hieu": "70/2025/QH15",
+            "pham_vi": "Luật sửa đổi, bổ sung Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2026-01-01"
+          },
+          {
+            "so_hieu": "78/2025/QH15",
+            "pham_vi": "Luật sửa đổi, bổ sung Luật Chất lượng sản phẩm, hàng hóa",
+            "tu_ngay": "2026-01-01"
+          },
+          {
+            "so_hieu": "22/2026/NĐ-CP",
+            "pham_vi": "Nghị định hướng dẫn Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2026-01-16"
+          },
+          {
+            "so_hieu": "37/2026/NĐ-CP",
+            "pham_vi": "Nghị định hướng dẫn Luật Chất lượng sản phẩm, hàng hóa",
+            "tu_ngay": "2026-01-23"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/36-bct.signed.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/36-2026-tt-bct.pdf",
+        "raw/ocr/36-2026-tt-bct.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (36-bct.signed.pdf, 20 trang, SHA-256 ea73b9d7332a1c58a67c511882be1470386bdc38c9a2cbb949c79280b8a3225a) qua raw/ocr/36-2026-tt-bct.ocr.txt: ban hành 30-06-2026; Điều 4 quy định có hiệu lực thi hành kể từ ngày 01-07-2026; sửa đổi 03 quy chuẩn kỹ thuật quốc gia (QCVN 03:2012/BCT theo TT 12/2012/TT-BCT, QCVN 05:2015/BCT theo TT 17/2015/TT-BCT và QCVN 04A:2020/BCT theo TT 47/2020/TT-BCT — 3 thông tư này chưa có trong sổ). Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Sửa đối 01:2026 QCVN 03:2012/BCT Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng dé sản xuất thuốc nỗ ANFO Ban hành Sửa đổi 01:2026 QCVN 03:2012/BCT Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng để sản xuất thuốc nỗ ANFO được ban hành kèm theo Thông tư số 12/2012/TT-BCT ngày 12 tháng 6 năm 2012 của Bộ trưởng Bộ Công Thương tại Phụ lục I kèm theo Thông tư này. Tổ chức: Bộ Công thương",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Sửa đổi 01:2026 QCVN 05:2015/BCT Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng dé sản xuất thuốc nỗ nhũ tương Ban hành Sửa đổi 01:2026 QCVN 05:2015/BCT Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng đề sản xuất thuốc nô nhũ tương được ban hành kèm theo Thông tư số 17/2015/TT-BCT ngày 22 tháng 6 năm 2015 của Bộ trưởng Bộ Công Thương tại Phụ lục II kèm theo Thông tư này.",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Sửa đổi 01:2026 QCVN 04A:2020/BCT Quy chuẩn kỹ thuật quốc gia về chất lượng tiền chất thuốc nỗ sử dụng dé sản xuat vật liệu nỗ công nghiệp Ban hành Sửa đổi 01:2026 QCVN 04A:2020/BCT Quy chuẩn kỹ thuật quốc gia về chất lượng tiền chất thuốc nỗ sử dụng dé sản xuất vật liệu nô công nghiệp được ban hành kèm theo Thông tư số 47/2020/TT-BCT ngày 21 tháng 12 năm 2020 của Bộ trưởng Bộ Công Thương tại Phụ lục II kèm theo Thông tư này.",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Hiệu lực thi hành Thông tư này có hiệu lực thi hành ké từ ngày 01 tháng 7 năm 2026.",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Tổ chức thực hiện 1. Cục trưởng Cục Hóa chất có trách nhiệm tô chức hướng dẫn và triển khai thực hiện Thông tư này. 2. Cục trưởng Cục Hóa chất, Ủy ban nhân dân các tỉnh, thành phố, Thủ trưởng các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này.",
+            "trang_pdf": 2
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "36-2026-tt-bct",
+      "van": "067eacfaa5da3969f528d388cb1af81b0d5fdbcf3b105d188f77c2856f83c846",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -115370,6 +115938,13 @@
             "tu": "33/2026/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "37/2026/NĐ-CP"
+          },
+          {
+            "tu": "36/2026/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "37/2026/NĐ-CP",
+            "pham_vi": "Nghị định hướng dẫn Luật Chất lượng sản phẩm, hàng hóa",
+            "tu_ngay": "2026-01-23"
           },
           {
             "tu": "36/2026/TT-BKHCN",
@@ -134706,6 +135281,121 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:47-2026-tt-bct",
+      "so_hieu": "47/2026/TT-BCT",
+      "loai": "THONG_TU",
+      "ten": "Quy định chi tiết về hồ sơ đề nghị thành lập Sở giao dịch hàng hóa, chế độ báo cáo và kết nối dữ liệu trong hoạt động mua bán hàng hóa qua Sở giao dịch hàng hóa",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2026-09-03",
+      "hieu_luc_tu": "2026-09-15",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "quan-ly-ngoai-thuong"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "36/2005/QH11",
+            "pham_vi": "Luật Thương mại (mua bán hàng hóa qua Sở giao dịch hàng hóa)",
+            "tu_ngay": "2006-01-01"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/47-bct.signed.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/47-2026-tt-bct.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (47-bct.signed.pdf, 41 trang, SHA-256 393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d; phần đầu trang 1 PDF có lỗi đánh máy \"tháng 98\", đã xác thực ngày ký số 04-09-2026 và CSDLQG VBPL phapluat.gov.vn ghi ngày ban hành 03-09-2026): quy định chi tiết khoản 4 Điều 6 và khoản 2 Điều 17 Nghị định 302/2026/NĐ-CP (chưa có trong sổ); Điều 12 quy định hiệu lực từ ngày 15-09-2026 và thay thế Thông tư 38/2013/TT-BCT (chưa có trong sổ). Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng 1. Thông tư này quy định chi tiết khoản 4 Điều 6 và khoản 2 Điều 17 Nghị định số 302/2026/NĐ-CP ngày 01 tháng 8 năm 2026 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Thương mại về hoạt động mua bán hàng hóa qua Sở giao dịch hàng hóa, bao gồm: a) Báo cáo mô tả hệ thống công nghệ thông tin và các tài liệu chứng minh đáp ứng điều kiện về hệ thống công nghệ thông tin trong hồ",
+            "trang_pdf": 1,
+            "sha256_pdf": "393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Giải thích từ ngữ Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau: 1. Nền tảng quản lý thương mại và thị trường là hệ thống thông tin do Bộ Công Thương quản lý, vận hành để tiếp nhận, quản lý, lưu trữ, khai thác dữ liệu phục vụ công tác quản lý nhà nước đối với hoạt động mua bán hàng hóa qua Sở giao dịch hàng hóa. 2. Kết nối dữ liệu là việc kết nối, cung cấp và chia sẻ dữ liệu theo quy định tại Thông tư này.",
+            "trang_pdf": 2,
+            "sha256_pdf": "393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Báo cáo mô tả hệ thống công nghệ thông tin và các tài liệu chứng minh đáp ứng điều kiện 1. Doanh nghiệp đề nghị thành lập Sở giao dịch hàng hóa có trách nhiệm lập Báo cáo mô tả hệ thống công nghệ thông tin theo Mẫu số 01, Phụ lục I ban hành kèm theo Thông tư này.",
+            "trang_pdf": 2,
+            "sha256_pdf": "393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d"
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Yêu cầu đối với Đề án 1. Doanh nghiệp đề nghị thành lập Sở giao dịch hàng hóa có trách nhiệm xây dựng Đề án theo Mẫu số 02 tại Phụ lục II ban hành kèm theo Thông tư này.",
+            "trang_pdf": 3,
+            "sha256_pdf": "393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d"
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Kết nối, cung cấp và chia sẻ dữ liệu 1. Sở giao dịch hàng hóa, Trung tâm thanh toán bù trừ có trách nhiệm kết nối, cung cấp và chia sẻ dữ liệu với Bộ Công Thương theo quy định của Nghị định số 302/2026/NĐ-CP và Thông tư này. 2. Việc kết nối, cung cấp và chia sẻ dữ liệu được thực hiện thông qua Nền tảng quản lý thương mại và thị trường hoặc phương thức khác do Bộ Công Thương thông báo.",
+            "trang_pdf": 4,
+            "sha256_pdf": "393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d"
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Thời điểm và tần suất cung cấp dữ liệu 1. Dữ liệu về lệnh giao dịch, kết quả giao dịch, giá giao dịch, khối lượng giao dịch, vị thế giao dịch, nghĩa vụ ký quỹ, nghĩa vụ thanh toán và cảnh báo rủi ro được cung cấp theo thời gian thực. 2. Dữ liệu tổng hợp về hoạt động giao dịch, thanh toán bù trừ, ký quỹ và quản lý vị thế được cung cấp sau khi kết thúc phiên giao dịch, chậm nhất trước khi bắt đầu phiên giao dịch tiếp theo.",
+            "trang_pdf": 5,
+            "sha256_pdf": "393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d"
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Nguyên tắc thực hiện chế độ báo cáo 1. Sở giao dịch hàng hóa, Trung tâm thanh toán bù trừ thực hiện chế độ báo cáo định kỳ và báo cáo đột xuất theo quy định tại Thông tư này. 2. Báo cáo được gửi đến Bộ Công Thương thông qua Nền tảng quản lý thương mại và thị trường. Trường hợp chưa thực hiện được việc gửi báo cáo qua Nền tảng quản lý thương mại và thị trường thì thực hiện theo phương thức khác do Bộ Công Thương thông báo.",
+            "trang_pdf": 5,
+            "sha256_pdf": "393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d"
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Báo cáo định kỳ 1. Sở giao dịch hàng hóa, Trung tâm thanh toán bù trừ thực hiện chế độ báo cáo định kỳ theo mẫu quy định tại Phụ lục IV ban hành kèm theo Thông tư này. 2. Các loại báo cáo định kỳ bao gồm: a) Báo cáo tuần; b) Báo cáo tháng; c) Báo cáo quý; d) Báo cáo 06 tháng; đ) Báo cáo năm.",
+            "trang_pdf": 6,
+            "sha256_pdf": "393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d"
+          },
+          {
+            "dieu": 9,
+            "noi_dung": "Điều 9. Báo cáo đột xuất 1. Sở giao dịch hàng hóa, Trung tâm thanh toán bù trừ có trách nhiệm thực hiện báo cáo đột xuất khi xảy ra một trong các trường hợp sau đây: a) Xảy ra sự cố kỹ thuật hoặc có nguy cơ ảnh hưởng đến an toàn hệ thống, hoạt động giao dịch, thanh toán bù trừ hoặc việc kết nối, cung cấp dữ liệu;",
+            "trang_pdf": 7,
+            "sha256_pdf": "393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d"
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Trách nhiệm của các đơn vị thuộc Bộ Công Thương 1. Cục Quản lý và Phát triển thị trường trong nước có trách nhiệm: a) Là đầu mối giúp Bộ trưởng Bộ Công Thương tổ chức thực hiện Thông tư này; b) Chủ trì tiếp nhận, tổng hợp, thẩm tra hồ sơ đề nghị thành lập Sở giao dịch hàng hóa theo quy định của pháp luật; c) Chủ trì xây dựng, quản lý, vận hành Nền tảng quản lý thương mại và thị trường;",
+            "trang_pdf": 8,
+            "sha256_pdf": "393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d"
+          },
+          {
+            "dieu": 11,
+            "noi_dung": "Điều 11. Trách nhiệm của Sở giao dịch hàng hóa, Trung tâm thanh toán bù trừ 1. Thực hiện chế độ báo cáo, kết nối, cung cấp và chia sẻ dữ liệu theo quy định tại Thông tư này. 2. Bảo đảm tính đầy đủ, chính xác, trung thực, kịp thời của dữ liệu và báo cáo cung cấp cho Bộ Công Thương. 3. Duy trì các điều kiện cần thiết để thực hiện việc kết nối, cung cấp và chia sẻ dữ liệu theo quy định tại Thông tư này.",
+            "trang_pdf": 8,
+            "sha256_pdf": "393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d"
+          },
+          {
+            "dieu": 12,
+            "noi_dung": "Điều 12. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 15 tháng 9 năm 2026.",
+            "trang_pdf": 8,
+            "sha256_pdf": "393aa0d52f6c671f5cab7daedb1c773410e77c0c612fc14bb684c747663c799d"
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "47-2026-tt-bct",
+      "van": "328cf4350ab6a94d7b27012def2ef1e130f836730548ced48c805b568811e62f",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:4706-tb-tchq-2024",
       "so_hieu": "4706/TB-TCHQ/2024",
       "loai": "THONG_BAO",
@@ -136177,7 +136867,28 @@
       "slug": "48-2024-qh15",
       "van": "ec20d0580369cfdfac5e78cf22cbb47c7ad5619464ccadfdb0165bc5d829256d",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "149/2025/QH15",
+            "quan_he": "sua_doi",
+            "so_hieu": "48/2024/QH15",
+            "pham_vi": "Sửa đổi, bổ sung khoản 1 và khoản 25 Điều 5; khoản 5 Điều 9 Luật Thuế giá trị gia tăng",
+            "tu_ngay": "2026-01-01",
+            "can_cu": "Điều 1 khoản 1 và khoản 2 Luật 149/2025/QH15"
+          }
+        ],
+        "bi_bai_bo_boi": [
+          {
+            "tu": "149/2025/QH15",
+            "quan_he": "bai_bo",
+            "so_hieu": "48/2024/QH15",
+            "pham_vi": "Bãi bỏ khoản 3 Điều 12 và điểm c khoản 9 Điều 15 Luật Thuế giá trị gia tăng",
+            "tu_ngay": "2026-01-01",
+            "can_cu": "Điều 1 khoản 3 Luật 149/2025/QH15"
+          }
+        ]
+      }
     },
     {
       "id": "vb:48-2026-tt-bct",
@@ -137319,6 +138030,110 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:49-2026-tt-bnnmt",
+      "so_hieu": "49/2026/TT-BNNMT",
+      "loai": "THONG_TU",
+      "ten": "Quy định về kiểm soát giết mổ và kiểm tra vệ sinh thú y",
+      "co_quan": "BNNMT",
+      "ngay_ban_hanh": "2026-10-31",
+      "hieu_luc_tu": "2026-12-15",
+      "tinh_trang": "CHUA_CO_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/kiem-dich",
+        "kiem-tra-chuyen-nganh/bnnmt"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "79/2015/QH13",
+            "pham_vi": "Luật Thú y (Điều 74 kiểm soát giết mổ và kiểm tra vệ sinh thú y)",
+            "tu_ngay": "2016-07-01"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/49-bnnmt.signed.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/49-2026-tt-bnnmt.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (49-bnnmt.signed.pdf, 67 trang, SHA-256 def2b752f72a026437bf7cacea44cfdee27921822df2fb763772eaa9e0e08e70): ban hành ngày 31-10-2026 (ký số 05-11-2026); Điều 18 quy định có hiệu lực thi hành từ ngày 15-12-2026 và bãi bỏ TT 09/2016/TT-BNNPTNT, TT 10/2022/TT-BNNPTNT, TT 15/2024/TT-BNNPTNT cùng Điều 24 TT 09/2025/TT-BNNMT (các văn bản bị bãi bỏ chưa có trong sổ). Tại thời điểm đối chiếu (10-12-2026) chưa có hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định một số nội dung, gồm: 1. Khoản 2 Điều 74 Luật Thú y về Danh mục động vật thuộc diện phải kiểm soát giết mổ, Danh mục đối tượng thuộc diện phải kiểm tra vệ sinh thú y, Danh mục đối tượng kiểm tra vệ sinh thú y.",
+            "trang_pdf": 1,
+            "sha256_pdf": "def2b752f72a026437bf7cacea44cfdee27921822df2fb763772eaa9e0e08e70"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với cơ quan nhà nước, tổ chức, cá nhân có liên quan đến hoạt động quy định tại Điều 1 Thông tư này.",
+            "trang_pdf": 1,
+            "sha256_pdf": "def2b752f72a026437bf7cacea44cfdee27921822df2fb763772eaa9e0e08e70"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Giải thích từ ngữ Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau: 1. Ca giết mổ là khoảng thời gian từ khi bắt đầu giết mổ đến khi kết thúc giết mổ và vệ sinh, tiêu độc, khử trùng khu vực giết mổ tại cơ sở giết mổ. 2. Ngày giết mổ là ngày bắt đầu ca giết mổ, bao gồm cả trường hợp ca giết",
+            "trang_pdf": 1,
+            "sha256_pdf": "def2b752f72a026437bf7cacea44cfdee27921822df2fb763772eaa9e0e08e70"
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Kiểm tra trước giết mổ 1. Nhân viên thú y kiểm tra động vật trước giết mổ tại nơi tiếp nhận động",
+            "trang_pdf": 2,
+            "sha256_pdf": "def2b752f72a026437bf7cacea44cfdee27921822df2fb763772eaa9e0e08e70"
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Kiểm tra việc thực hiện yêu cầu vệ sinh thú y 1. Kiểm tra việc thực hiện yêu cầu vệ sinh thú y được thực hiện đồng thời trong quá trình kiểm tra trước giết mổ, kiểm tra sau giết mổ quy định tại Điều 6 và Điều 7 Thông tư này. 2. Trường hợp phát hiện yêu cầu vệ sinh thú y không bảo đảm, nhân viên thú y yêu cầu cơ sở giết mổ khắc phục.",
+            "trang_pdf": 3,
+            "sha256_pdf": "def2b752f72a026437bf7cacea44cfdee27921822df2fb763772eaa9e0e08e70"
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Tem vệ sinh thú y 1. Tem vệ sinh thú y được thể hiện theo một trong các hình thức sau đây: tem vật lý; tem in trên bao bì, nhãn hàng hóa theo quy định tại khoản 5 Điều này; tem điện tử. 2. Mẫu tem, quy cách kỹ thuật của tem theo quy định tại mục II Phụ lục III ban hành kèm theo Thông tư này. 3. Đối tượng dán tem vệ sinh thú y: a) Sản phẩm động vật đã pha lóc, sơ chế hoặc bao gói kín; b) Phủ tạng sử dụng làm thực phẩm.",
+            "trang_pdf": 4,
+            "sha256_pdf": "def2b752f72a026437bf7cacea44cfdee27921822df2fb763772eaa9e0e08e70"
+          },
+          {
+            "dieu": 11,
+            "noi_dung": "Điều 11. Lưu trữ, chia sẻ thông tin kiểm soát giết mổ 1. Thông tin về kiểm soát giết mổ được ghi nhận, lưu trữ đầy đủ, trung thực, bảo đảm tra cứu và truy xuất nguồn gốc. 2. Thông tin kiểm soát giết mổ được cập nhật theo Mẫu 07 Phụ lục V ban hành kèm theo Thông tư này bằng sổ giấy hoặc dữ liệu điện tử và được cập nhật vào cơ sở dữ liệu của ngành chăn nuôi và thú y.",
+            "trang_pdf": 5,
+            "sha256_pdf": "def2b752f72a026437bf7cacea44cfdee27921822df2fb763772eaa9e0e08e70"
+          },
+          {
+            "dieu": 13,
+            "noi_dung": "Điều 13. Quy trình, hồ sơ kiểm tra vệ sinh thú y 1. Hồ sơ kiểm tra vệ sinh thú y gồm: Quyết định kiểm tra, Biên bản kiểm tra, biên bản lấy mẫu (nếu có), kết quả xét nghiệm (nếu có), báo cáo kết quả khắc phục (nếu có) và văn bản xử lý, chuyển hồ sơ, kiến nghị (nếu có). Hồ sơ kiểm tra vệ sinh thú y được lưu trữ theo quy định của pháp luật về lưu trữ.",
+            "trang_pdf": 6,
+            "sha256_pdf": "def2b752f72a026437bf7cacea44cfdee27921822df2fb763772eaa9e0e08e70"
+          },
+          {
+            "dieu": 15,
+            "noi_dung": "Điều 15. Giám sát vệ sinh thú y và an toàn thực phẩm đối với động vật, sản phẩm động vật 1. Giám sát vệ sinh thú y và an toàn thực phẩm được thực hiện đối với động vật thuộc Danh mục quy định tại mục 1 Phụ lục I và sản phẩm động vật sử dụng làm thực phẩm quy định tại điểm b mục 2 Phụ lục I ban hành kèm theo Thông tư này, theo chương trình, kế hoạch giám sát được cấp có thẩm quyền phê duyệt trên cơ sở phân tích nguy cơ.",
+            "trang_pdf": 8,
+            "sha256_pdf": "def2b752f72a026437bf7cacea44cfdee27921822df2fb763772eaa9e0e08e70"
+          },
+          {
+            "dieu": 18,
+            "noi_dung": "Điều 18. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành từ ngày 15 tháng 12 năm 2026 . 2. Bãi bỏ các văn bản, quy định sau đây: a) Thông tư số 09/2016/TT-BNNPTNT ngày 01 tháng 6 năm 2016 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về kiểm soát giết mổ và kiểm tra vệ sinh thú y;",
+            "trang_pdf": 10,
+            "sha256_pdf": "def2b752f72a026437bf7cacea44cfdee27921822df2fb763772eaa9e0e08e70"
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "49-2026-tt-bnnmt",
+      "van": "3cf311bc00e7969c7039bad8f71889a8f78f3667564b92f8068cacb7a12ebe0b",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:49-2026-tt-bxd",
@@ -144226,6 +145041,13 @@
             "so_hieu": "54/2014/QH13"
           },
           {
+            "tu": "15/2017/QĐ-TTg",
+            "quan_he": "huong_dan",
+            "so_hieu": "54/2014/QH13",
+            "pham_vi": "Luật Hải quan",
+            "tu_ngay": "2015-01-01"
+          },
+          {
             "tu": "15029/CHQ-GSQL",
             "quan_he": "huong_dan",
             "so_hieu": "54/2014/QH13"
@@ -144316,6 +145138,13 @@
             "tu": "72/2022/TT-BTC",
             "quan_he": "huong_dan",
             "so_hieu": "54/2014/QH13"
+          },
+          {
+            "tu": "82/2026/TT-BTC",
+            "quan_he": "huong_dan",
+            "so_hieu": "54/2014/QH13",
+            "pham_vi": "Luật Hải quan (được sửa đổi, bổ sung bởi Luật số 90/2025/QH15)",
+            "tu_ngay": "2015-01-01"
           }
         ],
         "duoc_hop_nhat_boi": [
@@ -152326,6 +153155,105 @@
       }
     },
     {
+      "id": "vb:61-2020-qh14",
+      "so_hieu": "61/2020/QH14",
+      "loai": "LUAT",
+      "ten": "Luật Đầu tư",
+      "co_quan": "QH",
+      "ngay_ban_hanh": "2020-06-17",
+      "hieu_luc_tu": "2021-01-01",
+      "het_hieu_luc_tu": "2026-03-01",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "quan-ly-ngoai-thuong"
+      ],
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/07/61.signed.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/61-2020-qh14.pdf",
+        "raw/ocr/61-2020-qh14.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (61.signed.pdf, 54 trang, SHA-256 8fd33752c6c3373eb36f5298b54ef8a0b82235ef2102e86e94bd521ccb0c4343) qua raw/ocr/61-2020-qh14.ocr.txt và Điều 51 khoản 4 Luật Đầu tư số 143/2025/QH15: thông qua ngày 17-06-2020, hiệu lực chính từ 01-01-2021 (riêng khoản 3 Điều 75 từ 01-09-2020), thay thế Luật Đầu tư 67/2014/QH14 (trừ Điều 75 Luật 67/2014/QH14; 67/2014 chưa có trong sổ). Đã hết hiệu lực chính từ 01-03-2026 (riêng Điều 7 và Phụ lục IV hết hiệu lực từ 01-07-2026) do bị Luật Đầu tư số 143/2025/QH15 thay thế.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Luật này quy định về hoạt động đầu tư kinh doanh tại Việt Nam và hoạt động dau tư kinh doanh từ Việt Nam ra nước ngoài.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dung | Luật này áp dụng đối với nhà đầu tư và cơ quan, tô chức, cá nhân liên quan đến hoạt động đầu tư kinh doanh.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Giải thích từ ngữ Trong Luật này, các từ ngữ dưới đây được hiểu như sau: 1. Chấp thuận chủ trương đâu tư là Việc cơ quan nhà nước có thẩm quyền chấp thuận về mục tiêu, địa điểm, quy mô, tiến độ, thời hạn thực hiện dự án; nhà đầu tư hoặc hình thức lựa chọn nhà đầu tư và các cơ chế, chính sách đặc biệt (nếu có) để thực hiện dự án đầu tư.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 16,
+            "noi_dung": "Điều 16. Ngành, nghề ưu đãi đầu tư và địa bàn ưu đãi đầu tư 1. Ngành, nghề ưu đãi đầu tư bao gồm: a) Hoạt động công nghệ cao, sản phẩm công nghiệp hỗ trợ công nghệ cao, hoạt động nghiên cứu và phát triển, sản xuất các sản phẩm hình thành từ kết quả khoa học và công nghệ theo quy định của pháp luật về khoa học và công nghệ;",
+            "trang_pdf": 11
+          },
+          {
+            "dieu": 27,
+            "noi_dung": "Điều 27. Đầu tư theo hình thức hợp đồng BCC 1. Hợp đồng BCC được ký kết giữa các nhà đầu tư trong nước thực hiện",
+            "trang_pdf": 16
+          },
+          {
+            "dieu": 37,
+            "noi_dung": "Điều 37. Trường hợp thực hiện tha tục cấp Giấy chứng nhận đăng ký đầu tư 1. Các trường hợp phải thực hiện thủ tục cấp Giấy chứng nhận đăng ký dau tư bao gôm: a) Dự án đầu tư của nhà đầu tư nước ngoài;",
+            "trang_pdf": 24
+          },
+          {
+            "dieu": 46,
+            "noi_dung": "Điều 46. Chuyển nhượng dự án đầu tư 1. Nhà đầu tư có quyền chuyển nhượng toàn bộ hoặc một phần dự án đầu tư cho nhà dau tư khác khi đáp ứng các điều kiện sau đây: a) Dự án đầu tư hoặc phần đự án đầu tư chuyên nhượng không bị chấm dứt hoạt động theo quy định tại khoản 1 và khoản 2 Điêu 48 của Luật này; b) Nhà đầu tư nước ; ngoài nhận chuyển nhượng dy án đầu tư, một phần dự án đầu tư phải đáp ứng điều kiện quy định tại khoản 2 Điều 24 của Luật nay;",
+            "trang_pdf": 30
+          },
+          {
+            "dieu": 56,
+            "noi_dung": "Điều 56. Tham quyén chap thuận chủ trương đầu tư ra nước ngoài 1. Quốc hội chấp thuận chủ trương đầu tư ra nước ngoài đối với các dự án đầu tư sau đây: a) Dự án đầu tư có vốn đầu tư ra nước ngoài từ 20.000 tỷ đồng trở lên; b) Dự án đầu tư có yêu cầu áp dụng cơ chế, chính sách đặc biệt cần được Quốc hội quyét định.",
+            "trang_pdf": 35
+          },
+          {
+            "dieu": 66,
+            "noi_dung": "Điều 66. Chuyển vốn đầu tư ra nước ngoài 1. Nhà đầu tư được chuyển vốn đầu tư ra nước ngoài để thực hiện hoạt động đầu tư khi đáp ú ứng các điều kiện sau đây: a) Đã được cấp Giấy chứng nhận đăng ký đầu tư ra nước ngoài, trừ trường hợp quy định tại khoản 3 Điều này;",
+            "trang_pdf": 42
+          },
+          {
+            "dieu": 77,
+            "noi_dung": "Điều 77. Quy định chuyển tiếp 1. Nhà đầu tư đã được cấp Giấy phép đầu tư, Giấy chứng nhận ưu đãi đầu tư, Giấy chứng nhận đầu tư, Giấy chứng nhận đăng ký đầu tư trước ngày Luật này có hiệu lực thi hành được thực hiện dự án đầu tư theo Giấy phép đầu tư, Giấy chứng nhận ưu đãi đầu tư, Giấy chứng nhận đầu tư, Giấy chứng nhận đăng ký đầu tư đã được cấp.",
+            "trang_pdf": 52
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "61-2020-qh14",
+      "van": "cde901686bcb29ca2169e400c5f2aad530423e88e153b8febe05fa18c4fabb83",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_thay_the_boi": [
+          {
+            "tu": "143/2025/QH15",
+            "quan_he": "thay_the",
+            "so_hieu": "61/2020/QH14",
+            "pham_vi": "Thay thế toàn bộ Luật Đầu tư 2020 (hiệu lực chung từ 01-03-2026; riêng Điều 7 và Phụ lục IV hết hiệu lực từ 01-07-2026)",
+            "tu_ngay": "2026-03-01",
+            "can_cu": "Khoản 4 Điều 51 Luật Đầu tư số 143/2025/QH15"
+          }
+        ]
+      }
+    },
+    {
       "id": "vb:6101-tb-tchq-2018",
       "so_hieu": "6101/TB-TCHQ/2018",
       "loai": "THONG_BAO",
@@ -159336,6 +160264,13 @@
             "so_hieu": "68/2006/QH11"
           },
           {
+            "tu": "36/2026/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "68/2006/QH11",
+            "pham_vi": "Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2007-01-01"
+          },
+          {
             "tu": "68/2026/TT-BNNMT",
             "quan_he": "huong_dan",
             "so_hieu": "68/2006/QH11"
@@ -160113,6 +161048,13 @@
             "tu": "18/2024/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "69/2018/NĐ-CP"
+          },
+          {
+            "tu": "18/2024/TT-BNNPTNT",
+            "quan_he": "huong_dan",
+            "so_hieu": "69/2018/NĐ-CP",
+            "pham_vi": "Nghị định hướng dẫn Luật Quản lý ngoại thương",
+            "tu_ngay": "2018-05-15"
           }
         ],
         "bi_thay_the_boi": [
@@ -160364,6 +161306,13 @@
             "tu": "01/2026/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "69/2025/QH15"
+          },
+          {
+            "tu": "02/2026/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "69/2025/QH15",
+            "pham_vi": "Luật Hóa chất năm 2025",
+            "tu_ngay": "2026-01-01"
           },
           {
             "tu": "24/2026/NĐ-CP",
@@ -161309,6 +162258,13 @@
             "tu": "14/2026/TT-BKHCN",
             "quan_he": "huong_dan",
             "so_hieu": "70/2025/QH15"
+          },
+          {
+            "tu": "36/2026/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "70/2025/QH15",
+            "pham_vi": "Luật sửa đổi, bổ sung Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2026-01-01"
           },
           {
             "tu": "74/2026/TT-BNNMT",
@@ -168992,6 +169948,13 @@
             "tu": "31/2026/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "78/2025/QH15"
+          },
+          {
+            "tu": "36/2026/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "78/2025/QH15",
+            "pham_vi": "Luật sửa đổi, bổ sung Luật Chất lượng sản phẩm, hàng hóa",
+            "tu_ngay": "2026-01-01"
           }
         ]
       }
@@ -169432,6 +170395,13 @@
             "so_hieu": "79/2015/QH13"
           },
           {
+            "tu": "04/2024/TT-BNNPTNT",
+            "quan_he": "huong_dan",
+            "so_hieu": "79/2015/QH13",
+            "pham_vi": "Luật Thú y",
+            "tu_ngay": "2016-07-01"
+          },
+          {
             "tu": "07/2022/NĐ-CP",
             "quan_he": "huong_dan",
             "so_hieu": "79/2015/QH13"
@@ -169450,6 +170420,20 @@
             "tu": "18/2018/TT-BNNPTNT",
             "quan_he": "huong_dan",
             "so_hieu": "79/2015/QH13"
+          },
+          {
+            "tu": "18/2024/TT-BNNPTNT",
+            "quan_he": "huong_dan",
+            "so_hieu": "79/2015/QH13",
+            "pham_vi": "Luật Thú y",
+            "tu_ngay": "2016-07-01"
+          },
+          {
+            "tu": "49/2026/TT-BNNMT",
+            "quan_he": "huong_dan",
+            "so_hieu": "79/2015/QH13",
+            "pham_vi": "Luật Thú y (Điều 74 kiểm soát giết mổ và kiểm tra vệ sinh thú y)",
+            "tu_ngay": "2016-07-01"
           },
           {
             "tu": "90/2017/NĐ-CP",
@@ -171561,6 +172545,108 @@
       }
     },
     {
+      "id": "vb:82-2026-tt-btc",
+      "so_hieu": "82/2026/TT-BTC",
+      "loai": "THONG_TU",
+      "ten": "Quy định tiêu chuẩn địa điểm kinh doanh hàng miễn thuế và quản lý hoạt động kinh doanh hàng miễn thuế",
+      "co_quan": "BTC",
+      "ngay_ban_hanh": "2026-06-30",
+      "hieu_luc_tu": "2026-07-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "hai-quan/kiem-tra-giam-sat",
+        "thue/mien-giam-hoan"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "54/2014/QH13",
+            "pham_vi": "Luật Hải quan (được sửa đổi, bổ sung bởi Luật số 90/2025/QH15)",
+            "tu_ngay": "2015-01-01"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/82-btc.signed.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/82-2026-tt-btc.pdf",
+        "raw/ocr/82-2026-tt-btc.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (82-btc.signed.pdf, 13 trang, SHA-256 cbc3af73f34ea3794a26e60d679b663dd8affb18dd2e967bb6aa5190802c712d) qua raw/ocr/82-2026-tt-btc.ocr.txt: ban hành ngày 30-06-2026; Điều 10 quy định có hiệu lực thi hành từ ngày 01-07-2026. Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định tiêu chuẩn địa điểm kinh doanh hàng miễn thuế và quản lý đôi với hoạt động kinh doanh hàng miền thuê; việc kêt nôi dữ liệu, hình ảnh camera giám sát hàng hóa kinh doanh miền thuê.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng 1. Doanh nghiệp kinh doanh hàng miễn thuế. 2. Cơ quan hải quan, công chức hải quan. 3. Các tổ chức, cá nhân khác có liên quan.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Giải thích từ ngữ Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau: 1. Địa điểm kinh doanh hàng miễn thuế là địa điểm lưu giữ, bán và giao nhận hàng hóa có nguôn gôc nhập khâu, sản xuât trong nước cho các đôi tượng được mua hàng miền thuê theo quy định của pháp luật. Địa điêm kinh doanh hang miên",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Tiêu chuẩn địa điểm kinh doanh hàng miễn thuế 1. Tiêu chuân ve vị trí cửa hàng miền thuê, kho chứa hàng miễn thuê, quây nhận hàng",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Thông báo hoạt động, mở rộng diện tích liền kề, thu hẹp, di chuyền, chuyền quyền sở hữu địa điểm kinh doanh hàng miễn thuế 1. Khi có nhu cầu hoạt động, mở rộng diện tích liền kề, thu hẹp, di chuyền,",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Tạm dừng hoạt động kinh doanh hàng miễn thuế 1. Các trường hợp tạm dừng hoạt động a) Tạm dừng theo đề nghị của doanh nghiệp;",
+            "trang_pdf": 3
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Cham dứt hoạt động kinh doanh hàng miễn thuế 1. Khi không có nhu cầu hoạt động kinh doanh hàng miễn thuế, doanh nghiệp thực hiện: a) Xử lý hàng tồn đọng tại địa điểm kinh doanh hàng miễn thuế theo quy định của pháp luật. b) Thông báo chấm dứt hoạt động kinh doanh hàng miễn thuế theo Mẫu số 01 Phụ lục ban hành kèm Thông tư này đên Chi cục Hải quan khu vực qua Công thông tin điện tử Hải quan (mục Dich vụ công trực tuyên).",
+            "trang_pdf": 5
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Trách nhiệm của doanh nghiệp 1. Chịu trách nhiệm trước pháp luật về các thông tin thông báo cho cơ quan hải quan và lưu giữ các chứng từ chứng minh đáp ứng các tiêu chuẩn khi thực hiện thông báo hoạt động, mở rộng diện tích liền kề, thu hẹp, di chuyên, chuyên quyền sở hữu, tạm dừng hoạt động, cham dứt hoạt động địa điểm kinh doanh hàng miễn thuế theo quy định tại Thông tư này;",
+            "trang_pdf": 6
+          },
+          {
+            "dieu": 9,
+            "noi_dung": "Điều 9. Trách nhiệm của cơ quan hải quan 1. Cục Hải quan a) Xây dựng, vận hành hệ thống xử lý dữ liệu điện tử hải quan; b) Hướng dẫn việc kết nói, trao đổi dữ liệu hệ thống thông tin của doanh nghiệp với hệ thông xử lý dữ liệu điện tử hải quan theo quy định tại khoản 2 Điêu 5 Thông tư này; c) Thực hiện cập nhật thông tin địa điểm kinh doanh hàng miễn thuế, cấp mã địa điểm lưu kho đối với địa điểm kinh doanh hàng miễn thuế;",
+            "trang_pdf": 6
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Hiệu lực thi hành Thông tư này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026.",
+            "trang_pdf": 7
+          },
+          {
+            "dieu": 11,
+            "noi_dung": "Điều 11. Điều khoản chuyền tiếp 1. Các trường hợp đã được công nhận, hoạt động trước khi Thông tư này có hiệu lực, doanh nghiệp tiếp tục hoạt động và không phải thông báo hoạt động kinh doanh hàng miễn thuế. Doanh nghiệp có trách nhiệm duy trì, đảm bảo các tiêu chuẩn tại Điều 4 Thông tư này.",
+            "trang_pdf": 7
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "82-2026-tt-btc",
+      "van": "6ab5146248de8395316825717ec93e8b7d8e8ecdf8a26070241037c8e730c913",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:820-tb-tchq-2019",
       "so_hieu": "820/TB-TCHQ/2019",
       "loai": "THONG_BAO",
@@ -172540,6 +173626,15 @@
       "van": "2b778650193eb317a593c584f40393539c1343c77dd078f383a7c9382386988e",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "18/2024/TT-BNNPTNT",
+            "quan_he": "huong_dan",
+            "so_hieu": "85/2019/NĐ-CP",
+            "pham_vi": "Nghị định về Cơ chế một cửa quốc gia, ASEAN và kiểm tra chuyên ngành",
+            "tu_ngay": "2020-01-01"
+          }
+        ],
         "bi_thay_the_boi": [
           {
             "tu": "336/2026/NĐ-CP",
@@ -177617,6 +178712,93 @@
       "toan_van": "raw/download/files.customs.gov.vn/9572-tb-chq-2026.pdf",
       "slug": "9572-tb-chq-2026",
       "van": "9987c0caf9a83966594f672849d14ef99ddb0c5278a3de1f11fb76b7d3e0c474",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:96-2016-nd-cp",
+      "so_hieu": "96/2016/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định điều kiện về an ninh, trật tự đối với một số ngành, nghề đầu tư kinh doanh có điều kiện",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2016-07-01",
+      "hieu_luc_tu": "2016-07-01",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bca"
+      ],
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/08/96-nd.signed.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/96-2016-nd-cp.pdf",
+        "raw/ocr/96-2016-nd-cp.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (96-nd.signed.pdf, 50 trang, SHA-256 c13481efe5357b045d5621e005570c46277deeec3878468c5cd6f73504b7f0f1) qua raw/ocr/96-2016-nd-cp.ocr.txt và Cổng TTĐT Chính phủ (chinhphu.vn): ban hành và hiệu lực từ ngày 01-07-2016 (Điều 51); đã được sửa đổi, bổ sung một số điều bởi Nghị định 56/2023/NĐ-CP (hiệu lực 15-08-2023) và Nghị định 58/2026/NĐ-CP (ngày 13-02-2026, chưa có trong sổ). Tình trạng: hết hiệu lực một phần.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Nghị định này quy định điều kiện về an ninh, trật tự, công tác quản lý nhà nước và trách nhiệm của tổ chức, cá nhân trong hoạt động ngành, nghề đầu tư kinh doanh có điều kiện về an ninh, trật tự trên lãnh thé Việt Nam.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng Nghị định này áp dụng đối với cơ quan, tô chức, cá nhân Việt Nam và tổ chức, cá nhân nước ngoài liên quan đến hoạt động đầu tư kinh doanh và thành lập, cấp phép, đăng ký, quản lý ngành, nghề đầu tư kinh doanh có điều kiện về an ninh, trật tự.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Ngành, nghề đầu tư kinh doanh có điều kiện về an ninh, trật tự và phạm vi quản lý 1. Sản xuất con dấu, gồm: Sản xuất con dấu có hình Quốc huy nước Cộng hòa xã hội chủ nghĩa Việt Nam, con dấu có hình biểu tượng, con dấu không có hình biểu tượng theo quy định của pháp luật về quản lý và sử dụng con dấu.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Điều kiện về an ninh, trật tự đối với kinh doanh dịch vụ đồi nợ Ngoài điều kiện quy định tại Điều 7 Nghị định này, cơ sở kinh doanh dich vụ đòi nợ phải dap ứng điều kiện sau đây:",
+            "trang_pdf": 9
+          },
+          {
+            "dieu": 17,
+            "noi_dung": "Điều 17. Quản lý, sử dụng Giấy chứng nhận đủ điều kiện về an ninh, trật tự 1. Người chịu trách nhiệm về an ninh, trật tự của cơ sở kinh doanh có trách nhiệm quản lý chặt chẽ Giấy chứng nhận đủ điều kiện về an ninh, trật tự và phải xuất trình Giấy chứng nhận đủ điều kiện về an ninh, trật tự cho cơ quan Công an và cơ quan quản lý nhà nước có thâm quyền khi có yêu cầu.",
+            "trang_pdf": 13
+          },
+          {
+            "dieu": 23,
+            "noi_dung": "Điều 23. Trình tự, thủ tục nộp hồ sơ và thời hạn cấp Giấy chứng nhận da điều kiện về an ninh, trật tự 1. Trình tự, thủ tục nộp hồ sơ: _a) Cơ sở kinh doanh. nộp một bộ hồ sơ cho cơ quan Công an có thâm quyền đề nghị cấp mới, cấp đổi, cấp lại Giấy chứng nhận đủ điều kiện về an ninh, trật tự quy định tại các Điều 19, 20, 21 và Điều 22 Nghị định này; b) Tại một địa điểm kinh doanh có nhiều ngành, nghề khác nhau thuộc",
+            "trang_pdf": 19
+          },
+          {
+            "dieu": 31,
+            "noi_dung": "Điều 31. Trách nhiệm của cơ sở kinh doanh thiết bị phát tín hiệu của xe được quyền ưu tiên Ngoài trách nhiệm quy định tại Điều 25 Nghị định này, cơ sở kinh doanh thiết bị phát tín hiệu của xe được quyền ưu tiên có trách nhiệm:",
+            "trang_pdf": 27
+          },
+          {
+            "dieu": 37,
+            "noi_dung": "Điều 37. Trách nhiệm của cơ sở kinh doanh vật liệu nỗ công nghiệp và cơ sở kinh đoanh tiền chất thuốc nỗ Ngoài trách nhiệm quy định tại Điều 25 Nghị định này, cơ sở kinh doanh vật liệu nỗ công nghiệp và kinh doanh tiền chất thuốc nỗ có trách nhiệm: 1. Ban hành nội quy quy định về công tác đảm bảo an ninh, trật tự, phòng chống cháy, nỗ, niêm yết tại nơi dé thấy, dé đọc.",
+            "trang_pdf": 30
+          },
+          {
+            "dieu": 44,
+            "noi_dung": "Điều 44. Trách nhiệm của cơ sở kinh đoanh dịch vụ lưu trú _ Ngoài trách nhiệm quy định tại Điều 25 Nghị định này, cơ sở kinh doanh dịch vụ lưu trú có trách nhiệm: 1. Ban hành nội quy quy định về công tác đảm bảo an ninh, trật tự, phòng chống tệ nạn xã hội, phòng cháy và chữa cháy, niêm yết tại nơi dễ thay, dé đọc.",
+            "trang_pdf": 33
+          },
+          {
+            "dieu": 51,
+            "noi_dung": "Điều 51. Hiệu lực thi hành 1. Nghị định này. -cồ hiệu lực thi hành từ ngày 01 tháng 7 năm 2016; bãi bỏ Nghị định số 52/2008ÌNĐ- -CP ngày 22 tháng 4 năm 2008 về quản lý kinh doanh dịch vụ bảo vệ và, Nghị định số 72/2009/NĐ-CP ngày 03 tháng 9 năm 2009 quy định điều” kiện vé an ninh, trật tự đối với một số ngành, nghề kinh doanh có điều kiện.",
+            "trang_pdf": 39
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "96-2016-nd-cp",
+      "van": "3d513e2e3c045bbade1f762d07b2a0f1e4a13627bb610df02afab068c7e74104",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },

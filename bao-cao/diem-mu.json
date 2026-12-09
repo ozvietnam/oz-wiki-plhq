@@ -1,6 +1,6 @@
 {
   "ngay": "2026-12-09",
-  "tong": 3075,
+  "tong": 3078,
   "diem": [
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
@@ -3891,6 +3891,15 @@
       "trongSo": 0
     },
     {
+      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
+      "muc": "Vừa",
+      "tieuDe": "149/2025/QH15: văn bản nền tảng chưa có trang wiki/sources/149-2025-qh15.md",
+      "muc_tieu": "149/2025/QH15",
+      "viec": "Đã có toàn văn (raw/download/datafiles.chinhphu.vn/149-2025-qh15.pdf,raw/ocr/149-2025-qh15.ocr.txt) nhưng chưa có wiki/sources/149-2025-qh15.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
+      "luong": "doc-hieu",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "149/TB-TCHQ/2019: TB-TCHQ chưa có nguồn chính thống",
@@ -5211,6 +5220,15 @@
       "muc_tieu": "18/2024/TT-BCT",
       "viec": "Đối chiếu hiệu lực áp dụng của 18/2024/TT-BCT: quan_he.huong_dan đang dẫn 69/2018/NĐ-CP (thay/bãi bởi 292/2026/NĐ-CP). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/18-2024-tt-bct.yaml.",
       "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
+      "ma": "CO_QUAN_DA_SAP_NHAP",
+      "muc": "Thấp",
+      "tieuDe": "18/2024/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT",
+      "muc_tieu": "18/2024/TT-BNNPTNT",
+      "viec": "Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.",
+      "luong": "do-tham",
       "trongSo": 0
     },
     {
@@ -17361,6 +17379,15 @@
       "muc_tieu": "4847/TB-TCHQ/2018",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "SAP_CO_HIEU_LUC",
+      "muc": "Vừa",
+      "tieuDe": "49/2026/TT-BNNMT có hiệu lực ngày 2026-12-15",
+      "muc_tieu": "49/2026/TT-BNNMT",
+      "viec": "Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.",
+      "luong": "doc-hieu",
       "trongSo": 0
     },
     {
