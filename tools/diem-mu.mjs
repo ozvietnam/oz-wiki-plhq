@@ -8,6 +8,7 @@
 // Có nhu-cau/bieu-thue-van-ban.json thì thêm văn bản biểu thuế XNK Tổng cục nêu mà sổ chưa có / đã hết hiệu lực.
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
+import yaml from 'js-yaml';
 import { napSo, khoa, bacNguon, chuanCanh, dungDoThi, homNay, ROOT, QUAN_HE_LAM_MAT_HIEU_LUC } from './lib/registry.mjs';
 import { napDanhMuc, kiemDinhDang, doiChieu, docBieuThue, laVanBanDanhMuc, docAnhXaAhtn } from './lib/danh-muc.mjs';
 import { laDieuRac, timVanBanTheoSlug } from './lib/dieu-khoan-dist.mjs';
@@ -17,6 +18,13 @@ const MUC = { CAO: 'Cao', VUA: 'Vừa', THAP: 'Thấp' };
 const RE_SO_HIEU = /\b\d{1,4}\/(?:\d{4}\/)?(?:TT|NĐ|ND|QĐ|QD|NQ|TTLT|CT)-[A-ZĐa-z]+(?:-[A-ZĐ]+)?\b|\b\d{1,3}\/\d{4}\/QH\d{2}\b/g;
 const NHANH_COT_LOI_WIKI = new Set(['hai-quan', 'thue', 'xuat-xu-fta', 'quan-ly-ngoai-thuong', 'kiem-tra-chuyen-nganh', 'xu-phat']);
 const RE_LICH_SU_WIKI = /hết hiệu lực|bị thay|bị bãi bỏ|bãi bỏ bởi|thay thế bởi|tiền thân|trước đây|lịch sử|tạm ngưng|không còn áp dụng/i;
+const RE_CHUYEN_TIEP_HD = /chuyển tiếp|hiệu lực độc lập|giữ hiệu lực|tiếp tục có hiệu lực|tiếp tục áp dụng/i;
+const RE_NGU_CANH_LICH_SU_QA = /(hết(?:\s|\*|_|`)*hiệu lực|hết(?:\s|\*|_|`)*hl|có hiệu lực đến|hết hạn|đã ngưng|ngưng hiệu lực|bị thay|thay(?:\s|\*|_|`)*thế|bị bãi bỏ|bãi bỏ|tiền thân|trước đây|trước đó|từng áp dụng|trước\s+\d{1,2}\/\d{1,2}\/\d{4}|lịch sử|tạm ngưng|không còn|đã hết|cũ|chuyển tiếp|đã thay|thay cho|đừng dẫn|không dẫn|hết từ|\bthay\b|HET_HIEU_LUC)/i;
+const RE_DA_XAC_NHAN_HET_HL_QA = /(hết(?:\s|\*|_|`)*hiệu lực|HET_HIEU_LUC|đã bị bãi bỏ|bị bãi bỏ)/i;
+const RE_NGU_CANH_CHUA_CAP_NHAT_QA = /(sắp thay|sắp đổi|chưa xác minh)/i;
+const RE_NGU_CANH_CHUA_HIEU_LUC_QA = /(chưa có hiệu lực|CHUA_CO_HIEU_LUC)/i;
+const RE_MUC_NGUYEN_VAN_NGUON_QA = /^##\s*(Toàn văn|Toan van|Nguyên văn|Nguyen van|Nội dung|Noi dung|Key claims|Căn cứ pháp lý|Can cu phap ly|Điều\s+\d+|Phụ lục|Evidence)\b/i;
+const HAU_TO_DOC_HIEU_QA = ['-body-ocr', '-ocr-body', '-toanvan', '-body', '-ocr', '-tiep'];
 
 /** Thông báo kết quả phân loại / xác định trước cá biệt (TB-TCHQ, TB-CHQ). */
 export const laTbTchq = (d) => d.loai === 'THONG_BAO' && /TB-(?:TCHQ|CHQ)/i.test(String(d.so_hieu || ''));
@@ -224,7 +232,7 @@ export function docDoiChieu(root = ROOT) {
 /** Văn bản danh mục thuộc khung KTCN 2026 (nhánh kiểm tra chuyên ngành, hiệu lực từ 01/7/2026). */
 const laKtcn2026 = (d) => (d.nhanh || []).some((n) => n.startsWith('kiem-tra-chuyen-nganh')) && String(d.hieu_luc_tu || '') >= '2026-07-01';
 
-export function timDiemMu(so, { today = homNay(), root = ROOT, nhuCau = docNhuCau(root), bieuThue = docBieuThue(root), hangThat = docHangThat(root), ketLuan = docDoiChieu(root), vanBanBieuThue = docVanBanBieuThue(root), mappingAhtn = docAnhXaAhtn(root) } = {}) {
+export function timDiemMu(so, { today = homNay(), root = ROOT, nhuCau = docNhuCau(root), bieuThue = docBieuThue(root), hangThat = docHangThat(root), ketLuan = docDoiChieu(root), vanBanBieuThue = docVanBanBieuThue(root), mappingAhtn = docAnhXaAhtn(root), boQuaEvalQa = false } = {}) {
   const ds = [];
   // trongSo: xếp trong cùng nhóm (vd số mã HS chịu ảnh hưởng) — lớn trước.
   const add = (ma, muc, tieuDe, muc_tieu, viec, luong, trongSo = 0) => ds.push({ ma, muc, tieuDe, muc_tieu, viec, luong, trongSo });
@@ -299,11 +307,52 @@ export function timDiemMu(so, { today = homNay(), root = ROOT, nhuCau = docNhuCa
 
     // D6 — hướng dẫn mồ côi: văn bản còn hiệu lực nhưng mọi văn bản nó hướng dẫn đã hết hiệu lực
     const hd = (d.quan_he?.huong_dan || []).map(chuanCanh).filter(Boolean);
+    let daMoCoi = false;
     if (d.tinh_trang === 'CON_HIEU_LUC' && hd.length) {
       const goc = hd.map((c) => theoKhoa(c.so_hieu)).filter(Boolean);
-      if (goc.length === hd.length && goc.every((g) => g.tinh_trang === 'HET_HIEU_LUC')) {
+      daMoCoi = goc.length === hd.length && goc.every((g) => g.tinh_trang === 'HET_HIEU_LUC');
+      if (daMoCoi) {
         add('HUONG_DAN_MO_COI', MUC.CAO, `${d.so_hieu} hướng dẫn văn bản đã hết hiệu lực (${hd.map((c) => c.so_hieu).join(', ')})`, d.so_hieu,
           'Kiểm tra văn bản này còn được áp dụng không (thường hết hiệu lực theo văn bản gốc), hoặc đã có văn bản hướng dẫn mới.', 'hieu-luc');
+      }
+    }
+    // D6b — DAN_CHIEU_VB_HET_HIEU_LUC: văn bản còn hiệu lực (bỏ qua TB-TCHQ và đã chặn) dẫn văn bản căn cứ đã hết hiệu lực trong huong_dan
+    if (d.tinh_trang === 'CON_HIEU_LUC' && hd.length && !daMoCoi && !laTbTchq(d) && !d.xac_minh?.chan?.ma) {
+      const ghiChuText = `${d.xac_minh?.pham_vi || ''} ${d.ghi_chu || ''}`;
+      if (!RE_CHUYEN_TIEP_HD.test(ghiChuText)) {
+        const hdKeys = new Set(hd.map((c) => khoa(c.so_hieu)));
+        const daThayKey = new Set();
+        const hetChuaXuLy = [];
+        for (const c of hd) {
+          const target = theoKhoa(c.so_hieu);
+          if (!target || target.tinh_trang !== 'HET_HIEU_LUC') continue;
+          const tk = khoa(target.so_hieu);
+          if (daThayKey.has(tk)) continue;
+          daThayKey.add(tk);
+          const ngTarget = nguoc.get(tk) || {};
+          const thayBoi = [...(ngTarget.bi_thay_the_boi || []), ...(ngTarget.bi_bai_bo_boi || [])];
+          const daCoCanCuMoi = thayBoi.some((e) => {
+            const src = theoKhoa(e.tu);
+            if (!src || src.tinh_trang === 'HET_HIEU_LUC') return false;
+            return [e.tu, ...(src.so_hieu_khac || [])].some((s) => hdKeys.has(khoa(s)));
+          });
+          if (!daCoCanCuMoi) hetChuaXuLy.push({ target, thayBoi });
+        }
+        if (hetChuaXuLy.length) {
+          const dsGoc = hetChuaXuLy.map((x) => x.target.so_hieu);
+          const chiTiet = hetChuaXuLy.map(({ target, thayBoi }) => {
+            const dsThay = [...new Set(thayBoi.map((e) => e.tu))];
+            return dsThay.length ? `${target.so_hieu} (thay/bãi bởi ${dsThay.join(', ')})` : `${target.so_hieu} (HET_HIEU_LUC)`;
+          });
+          add(
+            'DAN_CHIEU_VB_HET_HIEU_LUC',
+            MUC.VUA,
+            `${d.so_hieu} còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (${dsGoc.join(', ')})`,
+            d.so_hieu,
+            `Đối chiếu hiệu lực áp dụng của ${d.so_hieu}: quan_he.huong_dan đang dẫn ${chiTiet.join('; ')}. Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong ${d._file}.`,
+            'hieu-luc',
+          );
+        }
       }
     }
     // D15 — văn bản quy phạm pháp luật (VBQPPL) bị sửa đổi ≥3 lần mà chưa có văn bản hợp nhất (VBHN)
@@ -600,7 +649,234 @@ export function timDiemMu(so, { today = homNay(), root = ROOT, nhuCau = docNhuCa
       }
     }
   }
+  // D-QA — câu hỏi nghiệp vụ trong eval/cau-hoi-nghiep-vu.yaml chưa đạt DAT_NGUON_A
+  kiemTraCauHoiNghiepVu({ root, so, nguoc, boQuaEvalQa, add });
   return ds;
+}
+
+function chuanHoaSlugDocHieuQa(tenTep) {
+  let slug = tenTep.replace(/\.dieu\.jsonl$/i, '');
+  let daDoi = true;
+  while (daDoi) {
+    daDoi = false;
+    for (const hauTo of HAU_TO_DOC_HIEU_QA) {
+      if (slug.endsWith(hauTo)) {
+        slug = slug.slice(0, -hauTo.length);
+        daDoi = true;
+        break;
+      }
+    }
+  }
+  if (slug.endsWith('ocr') && !slug.endsWith('-ocr')) slug = slug.slice(0, -3);
+  return slug;
+}
+
+function napChiMucDocHieuQa(root) {
+  const dir = join(root, 'data', 'doc-hieu');
+  const map = new Map();
+  if (!existsSync(dir)) return map;
+  for (const name of readdirSync(dir)) {
+    if (!name.endsWith('.dieu.jsonl')) continue;
+    const slug = chuanHoaSlugDocHieuQa(name);
+    if (!map.has(slug)) map.set(slug, []);
+    map.get(slug).push(name);
+  }
+  return map;
+}
+
+function chonBanGhiQa(ds, k) {
+  if (!Array.isArray(ds) || !ds.length) return null;
+  if (ds.length === 1) return ds[0];
+  const score = (d) =>
+    (khoa(d.so_hieu) === k ? 8 : 0) +
+    (d.tinh_trang !== 'HET_HIEU_LUC' ? 4 : 0) +
+    (d.xac_minh?.muc === 'NGUON_A' ? 2 : 0);
+  return [...ds].sort((a, b) => (score(b) - score(a)) || String(b.ngay_ban_hanh || '').localeCompare(String(a.ngay_ban_hanh || '')))[0];
+}
+
+function traCuuVanBanQa(theoKhoaMap, soHieu) {
+  const k = khoa(soHieu);
+  if (!k) return null;
+  const val = theoKhoaMap instanceof Map ? theoKhoaMap.get(k) : theoKhoaMap?.[k];
+  if (!val) return null;
+  return Array.isArray(val) ? chonBanGhiQa(val, k) : val;
+}
+
+function tachDongThanMarkdownQa(noiDung) {
+  const lines = noiDung.split(/\r?\n/);
+  let i = 0;
+  if (lines[0]?.trim() === '---') {
+    i = 1;
+    while (i < lines.length && lines[i].trim() !== '---') i += 1;
+    if (i < lines.length) i += 1;
+  }
+  const ketQua = [];
+  let trongCode = false;
+  for (; i < lines.length; i += 1) {
+    const dong = lines[i];
+    if (/^\s*```/.test(dong)) {
+      trongCode = !trongCode;
+      ketQua.push('');
+      continue;
+    }
+    ketQua.push(trongCode ? '' : dong);
+  }
+  return ketQua;
+}
+
+function trichMenhDeQa(dong, viTri, doDai) {
+  let start = 0;
+  let end = dong.length;
+  for (let i = viTri - 1; i >= 0; i -= 1) {
+    const ch = dong[i];
+    if (ch === '|' || ch === ';') { start = i + 1; break; }
+    if (ch === '.' && /\s/.test(dong[i + 1] || '') && !/\d/.test(dong[i - 1] || '')) { start = i + 1; break; }
+  }
+  for (let i = viTri + doDai; i < dong.length; i += 1) {
+    const ch = dong[i];
+    if (ch === '|' || ch === ';') { end = i; break; }
+    if (ch === '.' && (i + 1 === dong.length || /\s/.test(dong[i + 1])) && !/\d/.test(dong[i - 1] || '')) { end = i + 1; break; }
+  }
+  return dong.slice(start, end).trim();
+}
+
+function kiemTraTrangWikiQa({ root, slug, so, nguoc, docTheoSlug, tapCanTranh }) {
+  const relPath = `wiki/${slug}.md`;
+  const absPath = join(root, relPath);
+  if (!existsSync(absPath)) {
+    return { slug, path: relPath, ton_tai: false, loi_thoi: false, dan_vb_can_tranh: false, canh_bao: ['KHONG_TON_TAI'] };
+  }
+  const canhBao = [];
+  let danVbCanTranh = false;
+  const laTrangNguon = slug.startsWith('sources/');
+  if (laTrangNguon) {
+    const docNguon = docTheoSlug.get(slug.slice('sources/'.length));
+    if (docNguon && docNguon.tinh_trang === 'HET_HIEU_LUC') canhBao.push(`NGUON_HET_HIEU_LUC: ${docNguon.so_hieu} đã HET_HIEU_LUC`);
+  }
+  const dongThan = tachDongThanMarkdownQa(readFileSync(absPath, 'utf8'));
+  const daGhi = new Set();
+  let mucHienTai = '';
+  let boQuaNguyenVan = false;
+  for (let idx = 0; idx < dongThan.length; idx += 1) {
+    const dong = dongThan[idx];
+    if (!dong) continue;
+    if (/^##\s+/.test(dong)) {
+      mucHienTai = dong;
+      boQuaNguyenVan = laTrangNguon && RE_MUC_NGUYEN_VAN_NGUON_QA.test(dong);
+      continue;
+    }
+    if (boQuaNguyenVan) continue;
+    const matches = [...dong.matchAll(new RegExp(RE_SO_HIEU.source, 'g'))];
+    if (!matches.length) continue;
+    const laBangHoacMuc = /^\s*(?:\||[-*]\s)/.test(dong);
+    const nguCanhRong = laBangHoacMuc ? `${mucHienTai} ${dong}` : `${mucHienTai} ${dongThan[idx - 1] || ''} ${dong}`;
+    for (const m of matches) {
+      const rawSo = m[0];
+      const k = khoa(rawSo);
+      const doc = traCuuVanBanQa(so.theoKhoa, rawSo);
+      if (!doc || doc.loai === 'THONG_BAO') continue;
+      const menhDe = trichMenhDeQa(dong, m.index ?? 0, rawSo.length);
+      const laCanTranh = tapCanTranh.has(k);
+      const laLichSu = RE_NGU_CANH_LICH_SU_QA.test(nguCanhRong);
+      const nutDoThi = nguoc.get(k);
+      const coVbThayThe = Boolean(nutDoThi?.bi_thay_the_boi?.length || nutDoThi?.bi_bai_bo_boi?.length);
+      const capNhatCu = menhDe.match(RE_NGU_CANH_CHUA_CAP_NHAT_QA);
+      const biDanhDauChuaCapNhat = Boolean(capNhatCu) && (/(sắp thay|sắp đổi)/i.test(capNhatCu[0]) || !RE_DA_XAC_NHAN_HET_HL_QA.test(menhDe));
+      if (doc.tinh_trang === 'HET_HIEU_LUC') {
+        if (!laLichSu) {
+          const msg = `${slug}: dòng ${idx + 1} dẫn ${doc.so_hieu} (HET_HIEU_LUC) không kèm ngữ cảnh lịch sử/thay thế`;
+          if (!daGhi.has(msg)) { canhBao.push(msg); daGhi.add(msg); }
+          if (laCanTranh) danVbCanTranh = true;
+        } else if (biDanhDauChuaCapNhat && coVbThayThe) {
+          const msg = `${slug}: dòng ${idx + 1} ghi "${rawSo}" theo ngữ cảnh cũ (${capNhatCu[0]}) dù đã có văn bản thay thế/bãi bỏ`;
+          if (!daGhi.has(msg)) { canhBao.push(msg); daGhi.add(msg); }
+          if (laCanTranh) danVbCanTranh = true;
+        }
+      } else if (doc.tinh_trang === 'CON_HIEU_LUC' && RE_NGU_CANH_CHUA_HIEU_LUC_QA.test(menhDe)) {
+        const msg = `${slug}: dòng ${idx + 1} đánh dấu ${doc.so_hieu} là chưa có hiệu lực dù sổ ghi CON_HIEU_LUC`;
+        if (!daGhi.has(msg)) { canhBao.push(msg); daGhi.add(msg); }
+      }
+    }
+  }
+  return { slug, path: relPath, ton_tai: true, loi_thoi: canhBao.length > 0, dan_vb_can_tranh: danVbCanTranh, canh_bao: canhBao };
+}
+
+function kiemTraCauHoiNghiepVu({ root, so, nguoc, boQuaEvalQa, add }) {
+  if (boQuaEvalQa || !root) return;
+  const evalPath = join(root, 'eval', 'cau-hoi-nghiep-vu.yaml');
+  if (!existsSync(evalPath)) return;
+  let boCauHoi;
+  try {
+    boCauHoi = yaml.load(readFileSync(evalPath, 'utf8'), { schema: yaml.CORE_SCHEMA });
+  } catch {
+    return;
+  }
+  if (!boCauHoi || !Array.isArray(boCauHoi.cau_hoi)) return;
+  const docHieuMap = napChiMucDocHieuQa(root);
+  const docTheoSlug = new Map(so.vanBan.map((d) => [d._slug, d]));
+  for (const cauHoi of boCauHoi.cau_hoi) {
+    if (!cauHoi?.id) continue;
+    const batBuoc = Array.isArray(cauHoi.van_ban_bat_buoc) ? cauHoi.van_ban_bat_buoc : [];
+    const canTranh = Array.isArray(cauHoi.van_ban_het_hieu_luc_can_tranh) ? cauHoi.van_ban_het_hieu_luc_can_tranh : [];
+    const trangWiki = Array.isArray(cauHoi.trang_wiki) ? cauHoi.trang_wiki : (Array.isArray(cauHoi.wiki_lien_quan) ? cauHoi.wiki_lien_quan : []);
+    const chiTietVb = batBuoc.map((soHieu) => {
+      const doc = traCuuVanBanQa(so.theoKhoa, soHieu);
+      if (!doc) return { so_hieu: soHieu, ton_tai: false, tinh_trang: null, muc: null, hieu_luc_da_doi_chieu: false, dat_a: false, dat_c: false };
+      const coDieuKhoan = Array.isArray(doc.xac_minh?.dieu_khoan) && doc.xac_minh.dieu_khoan.length > 0;
+      const coDocHieu = (docHieuMap.get(doc._slug) || []).length > 0;
+      const hieuLucDoiChieu = doc.xac_minh?.hieu_luc_da_doi_chieu === true;
+      const muc = doc.xac_minh?.muc || null;
+      const tinhTrang = doc.tinh_trang || null;
+      const datA = tinhTrang !== 'HET_HIEU_LUC' && muc === 'NGUON_A' && hieuLucDoiChieu;
+      return { so_hieu: doc.so_hieu, slug: doc._slug, ton_tai: true, tinh_trang: tinhTrang, muc, hieu_luc_da_doi_chieu: hieuLucDoiChieu, dat_a: datA, dat_c: coDieuKhoan || coDocHieu };
+    });
+    const tapCanTranh = new Set(canTranh.map((s) => khoa(s)));
+    const chiTietWiki = trangWiki.map((slug) => kiemTraTrangWikiQa({ root, slug, so, nguoc, docTheoSlug, tapCanTranh }));
+    const tieuChiA = batBuoc.length > 0 && chiTietVb.every((v) => v.dat_a);
+    const wikiTonTai = chiTietWiki.filter((w) => w.ton_tai);
+    const wikiSach = wikiTonTai.filter((w) => !w.loi_thoi);
+    const coDanVbCanTranh = wikiTonTai.some((w) => w.dan_vb_can_tranh);
+    const tieuChiB = wikiTonTai.length > 0 && wikiSach.length > 0 && !coDanVbCanTranh;
+    const tieuChiC = batBuoc.length > 0 && chiTietVb.some((v) => v.dat_c);
+    if (tieuChiA && tieuChiB && tieuChiC) continue;
+
+    const lyDo = [];
+    const viecChiTiet = [];
+    if (!tieuChiA) {
+      const vbThieu = chiTietVb.filter((v) => !v.ton_tai).map((v) => v.so_hieu);
+      const vbHet = chiTietVb.filter((v) => v.tinh_trang === 'HET_HIEU_LUC').map((v) => v.so_hieu);
+      const vbChuaA = chiTietVb.filter((v) => v.ton_tai && v.tinh_trang !== 'HET_HIEU_LUC' && !v.dat_a)
+        .map((v) => `${v.so_hieu} (${v.muc || '?'}${v.hieu_luc_da_doi_chieu ? '' : ', chưa đối chiếu HL'})`);
+      const parts = [];
+      if (!batBuoc.length) parts.push('chưa khai báo van_ban_bat_buoc');
+      if (vbThieu.length) parts.push(`thiếu sổ: ${vbThieu.join(', ')}`);
+      if (vbHet.length) parts.push(`hết HL: ${vbHet.join(', ')}`);
+      if (vbChuaA.length) parts.push(`chưa NGUON_A: ${vbChuaA.join(', ')}`);
+      lyDo.push(`tiêu chí (a): ${parts.join('; ')}`);
+      viecChiTiet.push(`Bổ sung/xác minh nguồn A cho ${parts.join('; ')}`);
+    }
+    if (!tieuChiB) {
+      const cbWiki = chiTietWiki.flatMap((w) => w.canh_bao.filter((c) => c !== 'KHONG_TON_TAI'));
+      const thieuWiki = chiTietWiki.filter((w) => !w.ton_tai).map((w) => w.path);
+      const msgB = !trangWiki.length
+        ? 'chưa khai báo trang_wiki'
+        : (!wikiTonTai.length ? `chưa có ${thieuWiki.join(', ')}` : `wiki lỗi thời (${cbWiki.join('; ')})`);
+      lyDo.push(`tiêu chí (b): ${msgB}`);
+      viecChiTiet.push(`Tạo/cập nhật ${trangWiki.length ? trangWiki.map((s) => `wiki/${s}.md`).join(', ') : 'trang wiki liên quan'}`);
+    }
+    if (!tieuChiC) {
+      lyDo.push('tiêu chí (c): thiếu xac_minh.dieu_khoan và data/doc-hieu');
+      viecChiTiet.push(`Trích điều khoản cho một trong các văn bản (${batBuoc.join(', ')})`);
+    }
+    add(
+      'CAU_HOI_NGHIEP_VU_CHUA_DAT_A',
+      MUC.VUA,
+      `${cauHoi.id}: câu hỏi nghiệp vụ chưa đạt DAT_NGUON_A (${lyDo.join('; ')})`,
+      cauHoi.id,
+      `Hoàn thiện ${cauHoi.id} ("${String(cauHoi.cau_hoi || '').slice(0, 80)}") trong eval/cau-hoi-nghiep-vu.yaml: ${viecChiTiet.join('; ')}.`,
+      'truy-vet-nguon',
+    );
+  }
 }
 
 const THU_TU = { Cao: 0, 'Vừa': 1, 'Thấp': 2 };
@@ -626,6 +902,8 @@ const TEN_MA = {
   WIKI_CHUA_CO_VB_NEN_TANG: 'Văn bản nền tảng (có toàn văn) chưa có trang wiki/sources/',
   DOC_HIEU_DIEU_RAC: 'Tệp doc-hieu chứa dòng điều rác / placeholder',
   DOC_HIEU_THIEU_NGHIA_VU: 'Tệp doc-hieu thiếu nghĩa vụ XNK (≥50% điều hợp lệ trống)',
+  DAN_CHIEU_VB_HET_HIEU_LUC: 'Văn bản còn hiệu lực dẫn chiếu văn bản căn cứ đã hết hiệu lực',
+  CAU_HOI_NGHIEP_VU_CHUA_DAT_A: 'Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A',
 };
 
 export function veMarkdown(ds, { today = homNay(), gioiHan = 40 } = {}) {
