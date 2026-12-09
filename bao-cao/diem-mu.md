@@ -1,6 +1,6 @@
 # Báo cáo điểm mù — 2026-12-09
 
-Tổng 3094 điểm: **11 cao**, 49 vừa, 3034 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3104 điểm: **11 cao**, 59 vừa, 3034 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
@@ -9,7 +9,9 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 | Sắp hết hiệu lực (≤60 ngày) | Cao | 11 | `hieu-luc` |
 | Wiki nhắc văn bản chưa đăng ký | Vừa | 32 | `lien-ket-cheo` |
 | Sắp có hiệu lực (≤60 ngày) | Vừa | 15 | `doc-hieu` |
+| Văn bản còn hiệu lực dẫn chiếu văn bản căn cứ đã hết hiệu lực | Vừa | 8 | `hieu-luc` |
 | THIEU_VBHN | Vừa | 2 | `nap-lam-sach` |
+| Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A | Vừa | 2 | `truy-vet-nguon` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
 | TB-TCHQ cá biệt chưa đối chiếu nguồn A | Thấp | 1367 | `tb-tchq` |
 | Mã HS AHTN cũ đã ánh xạ sang biểu thuế EN2022 | Thấp | 201 | `danh-muc-hs` |
@@ -86,10 +88,26 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **70/2026/TT-BNNMT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **71/2026/TT-BCT có hiệu lực ngày 2027-01-08** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 
+## Văn bản còn hiệu lực dẫn chiếu văn bản căn cứ đã hết hiệu lực (8)
+
+- [ ] **1310/TCHQ-TXNK còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (59/2018/NĐ-CP)** — Đối chiếu hiệu lực áp dụng của 1310/TCHQ-TXNK: quan_he.huong_dan đang dẫn 59/2018/NĐ-CP (thay/bãi bởi 167/2025/NĐ-CP). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/1310-tchq-txnk-2023.yaml.
+- [ ] **13251/CHQ-NVTHQ còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (69/2018/NĐ-CP)** — Đối chiếu hiệu lực áp dụng của 13251/CHQ-NVTHQ: quan_he.huong_dan đang dẫn 69/2018/NĐ-CP (thay/bãi bởi 292/2026/NĐ-CP). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/13251-chq-nvthq-2026.yaml.
+- [ ] **1391/CHQ-NVTHQ còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (59/2018/NĐ-CP)** — Đối chiếu hiệu lực áp dụng của 1391/CHQ-NVTHQ: quan_he.huong_dan đang dẫn 59/2018/NĐ-CP (thay/bãi bởi 167/2025/NĐ-CP). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/1391-chq-nvthq-2025.yaml.
+- [ ] **1392/CHQ-NVTHQ còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (14/2015/TT-BTC, 17/2021/TT-BTC)** — Đối chiếu hiệu lực áp dụng của 1392/CHQ-NVTHQ: quan_he.huong_dan đang dẫn 14/2015/TT-BTC (thay/bãi bởi 85/2026/TT-BTC); 17/2021/TT-BTC (thay/bãi bởi 85/2026/TT-BTC). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/1392-chq-nvthq-2025.yaml.
+- [ ] **18/2024/TT-BCT còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (69/2018/NĐ-CP)** — Đối chiếu hiệu lực áp dụng của 18/2024/TT-BCT: quan_he.huong_dan đang dẫn 69/2018/NĐ-CP (thay/bãi bởi 292/2026/NĐ-CP). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/18-2024-tt-bct.yaml.
+- [ ] **19525/CHQ-NVTHQ còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (14/2015/TT-BTC, 17/2021/TT-BTC)** — Đối chiếu hiệu lực áp dụng của 19525/CHQ-NVTHQ: quan_he.huong_dan đang dẫn 14/2015/TT-BTC (thay/bãi bởi 85/2026/TT-BTC); 17/2021/TT-BTC (thay/bãi bởi 85/2026/TT-BTC). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/19525-chq-nvthq-2026.yaml.
+- [ ] **20/2022/TT-BCT còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (14/2017/QH14)** — Đối chiếu hiệu lực áp dụng của 20/2022/TT-BCT: quan_he.huong_dan đang dẫn 14/2017/QH14 (HET_HIEU_LUC). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/20-2022-tt-bct.yaml.
+- [ ] **8997/CHQ-NVTHQ còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (14/2015/TT-BTC, 17/2021/TT-BTC)** — Đối chiếu hiệu lực áp dụng của 8997/CHQ-NVTHQ: quan_he.huong_dan đang dẫn 14/2015/TT-BTC (thay/bãi bởi 85/2026/TT-BTC); 17/2021/TT-BTC (thay/bãi bởi 85/2026/TT-BTC). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/8997-chq-nvthq-2026.yaml.
+
 ## THIEU_VBHN (2)
 
 - [ ] **06/2022/NĐ-CP đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 06/2022/NĐ-CP trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 06/2022/NĐ-CP.
 - [ ] **58/2017/NĐ-CP đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 58/2017/NĐ-CP trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 58/2017/NĐ-CP.
+
+## Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A (2)
+
+- [ ] **CH-08: câu hỏi nghiệp vụ chưa đạt DAT_NGUON_A (tiêu chí (a): chưa NGUON_A: 117/QĐ-CHQ (NGUON_B, chưa đối chiếu HL))** — Hoàn thiện CH-08 ("Khi nào được xác định trước mã số? Hồ sơ, thời hạn?") trong eval/cau-hoi-nghiep-vu.yaml: Bổ sung/xác minh nguồn A cho chưa NGUON_A: 117/QĐ-CHQ (NGUON_B, chưa đối chiếu HL).
+- [ ] **CH-21: câu hỏi nghiệp vụ chưa đạt DAT_NGUON_A (tiêu chí (a): chưa NGUON_A: 2123/QĐ-CHQ (NGUON_B, chưa đối chiếu HL))** — Hoàn thiện CH-21 ("Các trường hợp kiểm tra sau thông quan và quy trình kiểm tra tại trụ sở cơ quan ") trong eval/cau-hoi-nghiep-vu.yaml: Bổ sung/xác minh nguồn A cho chưa NGUON_A: 2123/QĐ-CHQ (NGUON_B, chưa đối chiếu HL).
 
 ## TB-TCHQ cá biệt chưa có nguồn chính thống (1367)
 

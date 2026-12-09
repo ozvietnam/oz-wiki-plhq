@@ -1,6 +1,6 @@
 {
   "ngay": "2026-12-09",
-  "tong": 3094,
+  "tong": 3104,
   "diem": [
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
@@ -3189,6 +3189,15 @@
       "trongSo": 0
     },
     {
+      "ma": "DAN_CHIEU_VB_HET_HIEU_LUC",
+      "muc": "Vừa",
+      "tieuDe": "1310/TCHQ-TXNK còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (59/2018/NĐ-CP)",
+      "muc_tieu": "1310/TCHQ-TXNK",
+      "viec": "Đối chiếu hiệu lực áp dụng của 1310/TCHQ-TXNK: quan_he.huong_dan đang dẫn 59/2018/NĐ-CP (thay/bãi bởi 167/2025/NĐ-CP). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/1310-tchq-txnk-2023.yaml.",
+      "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
       "ma": "CO_QUAN_DA_SAP_NHAP",
       "muc": "Thấp",
       "tieuDe": "1310/TCHQ-TXNK (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ",
@@ -3357,6 +3366,15 @@
       "muc_tieu": "1325/TB-TCHQ/2018",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "DAN_CHIEU_VB_HET_HIEU_LUC",
+      "muc": "Vừa",
+      "tieuDe": "13251/CHQ-NVTHQ còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (69/2018/NĐ-CP)",
+      "muc_tieu": "13251/CHQ-NVTHQ",
+      "viec": "Đối chiếu hiệu lực áp dụng của 13251/CHQ-NVTHQ: quan_he.huong_dan đang dẫn 69/2018/NĐ-CP (thay/bãi bởi 292/2026/NĐ-CP). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/13251-chq-nvthq-2026.yaml.",
+      "luong": "hieu-luc",
       "trongSo": 0
     },
     {
@@ -3690,6 +3708,24 @@
       "muc_tieu": "139/TXNK-CST",
       "viec": "Kiểm tra CHQ đã ban hành văn bản thay thế chưa.",
       "luong": "do-tham",
+      "trongSo": 0
+    },
+    {
+      "ma": "DAN_CHIEU_VB_HET_HIEU_LUC",
+      "muc": "Vừa",
+      "tieuDe": "1391/CHQ-NVTHQ còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (59/2018/NĐ-CP)",
+      "muc_tieu": "1391/CHQ-NVTHQ",
+      "viec": "Đối chiếu hiệu lực áp dụng của 1391/CHQ-NVTHQ: quan_he.huong_dan đang dẫn 59/2018/NĐ-CP (thay/bãi bởi 167/2025/NĐ-CP). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/1391-chq-nvthq-2025.yaml.",
+      "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
+      "ma": "DAN_CHIEU_VB_HET_HIEU_LUC",
+      "muc": "Vừa",
+      "tieuDe": "1392/CHQ-NVTHQ còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (14/2015/TT-BTC, 17/2021/TT-BTC)",
+      "muc_tieu": "1392/CHQ-NVTHQ",
+      "viec": "Đối chiếu hiệu lực áp dụng của 1392/CHQ-NVTHQ: quan_he.huong_dan đang dẫn 14/2015/TT-BTC (thay/bãi bởi 85/2026/TT-BTC); 17/2021/TT-BTC (thay/bãi bởi 85/2026/TT-BTC). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/1392-chq-nvthq-2025.yaml.",
+      "luong": "hieu-luc",
       "trongSo": 0
     },
     {
@@ -5187,6 +5223,15 @@
       "trongSo": 0
     },
     {
+      "ma": "DAN_CHIEU_VB_HET_HIEU_LUC",
+      "muc": "Vừa",
+      "tieuDe": "18/2024/TT-BCT còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (69/2018/NĐ-CP)",
+      "muc_tieu": "18/2024/TT-BCT",
+      "viec": "Đối chiếu hiệu lực áp dụng của 18/2024/TT-BCT: quan_he.huong_dan đang dẫn 69/2018/NĐ-CP (thay/bãi bởi 292/2026/NĐ-CP). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/18-2024-tt-bct.yaml.",
+      "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "18/TB-TCHQ/2019: TB-TCHQ chưa có nguồn chính thống",
@@ -6609,6 +6654,15 @@
       "trongSo": 0
     },
     {
+      "ma": "DAN_CHIEU_VB_HET_HIEU_LUC",
+      "muc": "Vừa",
+      "tieuDe": "19525/CHQ-NVTHQ còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (14/2015/TT-BTC, 17/2021/TT-BTC)",
+      "muc_tieu": "19525/CHQ-NVTHQ",
+      "viec": "Đối chiếu hiệu lực áp dụng của 19525/CHQ-NVTHQ: quan_he.huong_dan đang dẫn 14/2015/TT-BTC (thay/bãi bởi 85/2026/TT-BTC); 17/2021/TT-BTC (thay/bãi bởi 85/2026/TT-BTC). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/19525-chq-nvthq-2026.yaml.",
+      "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "1953/TB-TCHQ/2018: TB-TCHQ chưa có nguồn chính thống",
@@ -7236,6 +7290,15 @@
       "muc_tieu": "1995/TB-TCHQ/2019",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "DAN_CHIEU_VB_HET_HIEU_LUC",
+      "muc": "Vừa",
+      "tieuDe": "20/2022/TT-BCT còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (14/2017/QH14)",
+      "muc_tieu": "20/2022/TT-BCT",
+      "viec": "Đối chiếu hiệu lực áp dụng của 20/2022/TT-BCT: quan_he.huong_dan đang dẫn 14/2017/QH14 (HET_HIEU_LUC). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/20-2022-tt-bct.yaml.",
+      "luong": "hieu-luc",
       "trongSo": 0
     },
     {
@@ -25023,6 +25086,15 @@
       "trongSo": 0
     },
     {
+      "ma": "DAN_CHIEU_VB_HET_HIEU_LUC",
+      "muc": "Vừa",
+      "tieuDe": "8997/CHQ-NVTHQ còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (14/2015/TT-BTC, 17/2021/TT-BTC)",
+      "muc_tieu": "8997/CHQ-NVTHQ",
+      "viec": "Đối chiếu hiệu lực áp dụng của 8997/CHQ-NVTHQ: quan_he.huong_dan đang dẫn 14/2015/TT-BTC (thay/bãi bởi 85/2026/TT-BTC); 17/2021/TT-BTC (thay/bãi bởi 85/2026/TT-BTC). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/8997-chq-nvthq-2026.yaml.",
+      "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "90/TB-TCHQ/2019: TB-TCHQ chưa có nguồn chính thống",
@@ -27846,6 +27918,24 @@
       "muc_tieu": "41/2022/TT-BCT",
       "viec": "văn bản hiện hành của biểu/danh mục — Quy tắc mặt hàng cụ thể EVFTA. Sổ ghi bị bãi bỏ bởi 14/2026/TT-BCT (đã đối chiếu nguồn A) — phần sổ đã xong; lệch còn lại nằm ở bản chụp biểu của Tổng cục, cầu nối hs-code-api báo khi sổ đổi.",
       "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
+      "ma": "CAU_HOI_NGHIEP_VU_CHUA_DAT_A",
+      "muc": "Vừa",
+      "tieuDe": "CH-08: câu hỏi nghiệp vụ chưa đạt DAT_NGUON_A (tiêu chí (a): chưa NGUON_A: 117/QĐ-CHQ (NGUON_B, chưa đối chiếu HL))",
+      "muc_tieu": "CH-08",
+      "viec": "Hoàn thiện CH-08 (\"Khi nào được xác định trước mã số? Hồ sơ, thời hạn?\") trong eval/cau-hoi-nghiep-vu.yaml: Bổ sung/xác minh nguồn A cho chưa NGUON_A: 117/QĐ-CHQ (NGUON_B, chưa đối chiếu HL).",
+      "luong": "truy-vet-nguon",
+      "trongSo": 0
+    },
+    {
+      "ma": "CAU_HOI_NGHIEP_VU_CHUA_DAT_A",
+      "muc": "Vừa",
+      "tieuDe": "CH-21: câu hỏi nghiệp vụ chưa đạt DAT_NGUON_A (tiêu chí (a): chưa NGUON_A: 2123/QĐ-CHQ (NGUON_B, chưa đối chiếu HL))",
+      "muc_tieu": "CH-21",
+      "viec": "Hoàn thiện CH-21 (\"Các trường hợp kiểm tra sau thông quan và quy trình kiểm tra tại trụ sở cơ quan \") trong eval/cau-hoi-nghiep-vu.yaml: Bổ sung/xác minh nguồn A cho chưa NGUON_A: 2123/QĐ-CHQ (NGUON_B, chưa đối chiếu HL).",
+      "luong": "truy-vet-nguon",
       "trongSo": 0
     }
   ]
