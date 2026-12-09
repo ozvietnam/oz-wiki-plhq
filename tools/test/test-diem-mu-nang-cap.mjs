@@ -344,7 +344,122 @@ try {
   rmSync(rDh, { recursive: true, force: true });
 }
 
-// 6. Chạy timDiemMu(napSo()) trên kho thật (chỉ trong RAM, không ghi dist/ hay bao-cao/)
+// 6. DAN_CHIEU_VB_HET_HIEU_LUC (dương tính & âm tính)
+const rDanHet = soGia({
+  '69-2018-nd-cp.yaml': `so_hieu: 69/2018/NĐ-CP\nloai: NGHI_DINH\nten: Nghị định đã hết hiệu lực\nco_quan: CP\ntinh_trang: HET_HIEU_LUC\nnhanh: [quan-ly-ngoai-thuong/luat-khung]\n${XM_A}\n`,
+  '292-2026-nd-cp.yaml': `so_hieu: 292/2026/NĐ-CP\nloai: NGHI_DINH\nten: Nghị định thay thế 69/2018\nco_quan: CP\ntinh_trang: CON_HIEU_LUC\nnhanh: [quan-ly-ngoai-thuong/luat-khung]\nquan_he:\n  thay_the:\n    - 69/2018/NĐ-CP\n${XM_A}\n`,
+  '31-2022-tt-btc.yaml': `so_hieu: 31/2022/TT-BTC\nloai: THONG_TU\nten: Danh mục hàng hóa XNK\nco_quan: BTC\ntinh_trang: CON_HIEU_LUC\nnhanh: [phan-loai-hs]\n${XM_A}\n`,
+  '14-2017-qh14.yaml': `so_hieu: 14/2017/QH14\nloai: LUAT\nten: Luật cũ chưa ghi VB thay\nco_quan: QH\ntinh_trang: HET_HIEU_LUC\nnhanh: [kiem-tra-chuyen-nganh/bct]\n${XM_A}\n`,
+  '18-2024-tt-bct.yaml': `so_hieu: 18/2024/TT-BCT\nloai: THONG_TU\nten: Thông tư hướng dẫn NĐ đã hết mà chưa nối NĐ mới\nco_quan: BCT\ntinh_trang: CON_HIEU_LUC\nnhanh: [kiem-tra-chuyen-nganh/bct]\nquan_he:\n  huong_dan:\n    - 69/2018/NĐ-CP\n    - 31/2022/TT-BTC\n${XM_A}\n`,
+  '20-2022-tt-bct.yaml': `so_hieu: 20/2022/TT-BCT\nloai: THONG_TU\nten: Thông tư dẫn luật hết hiệu lực (chưa có VB thay)\nco_quan: BCT\ntinh_trang: CON_HIEU_LUC\nnhanh: [kiem-tra-chuyen-nganh/bct]\nquan_he:\n  huong_dan:\n    - 14/2017/QH14\n    - 31/2022/TT-BTC\n${XM_A}\n`,
+  '21-2024-tt-bct.yaml': `so_hieu: 21/2024/TT-BCT\nloai: THONG_TU\nten: Thông tư đã nối căn cứ mới 292/2026 trong huong_dan\nco_quan: BCT\ntinh_trang: CON_HIEU_LUC\nnhanh: [kiem-tra-chuyen-nganh/bct]\nquan_he:\n  huong_dan:\n    - 69/2018/NĐ-CP\n    - 292/2026/NĐ-CP\n${XM_A}\n`,
+  '22-2024-tt-bct.yaml': `so_hieu: 22/2024/TT-BCT\nloai: THONG_TU\nten: Thông tư đã xác nhận chuyển tiếp\nco_quan: BCT\ntinh_trang: CON_HIEU_LUC\nnhanh: [kiem-tra-chuyen-nganh/bct]\nquan_he:\n  huong_dan:\n    - 69/2018/NĐ-CP\n    - 31/2022/TT-BTC\nghi_chu: Tiếp tục áp dụng chuyển tiếp theo Điều 64 Nghị định 292/2026/NĐ-CP.\n${XM_A}\n`,
+  '23-2024-tt-bct.yaml': `so_hieu: 23/2024/TT-BCT\nloai: THONG_TU\nten: Thông tư đã gắn chan\nco_quan: BCT\ntinh_trang: CON_HIEU_LUC\nnhanh: [kiem-tra-chuyen-nganh/bct]\nquan_he:\n  huong_dan:\n    - 69/2018/NĐ-CP\n    - 31/2022/TT-BTC\nxac_minh: {muc: NGUON_A, hieu_luc_da_doi_chieu: false, ngay: "2026-10-01", chan: {ma: THIEU_DIEU_THI_HANH_A, ngay: "2026-10-01", viec_tiep: "Chờ kiểm"}}\nnguon: [{url: "https://vanban.chinhphu.vn/x", truy_cap: "2026-10-01"}]\n`,
+  '24-2024-tt-bct.yaml': `so_hieu: 24/2024/TT-BCT\nloai: THONG_TU\nten: Thông tư đã hết hiệu lực\nco_quan: BCT\ntinh_trang: HET_HIEU_LUC\nnhanh: [kiem-tra-chuyen-nganh/bct]\nquan_he:\n  huong_dan:\n    - 69/2018/NĐ-CP\n    - 31/2022/TT-BTC\n${XM_A}\n`,
+  '25-2024-tt-bct.yaml': `so_hieu: 25/2024/TT-BCT\nloai: THONG_TU\nten: Thông tư mất toàn bộ gốc (HUONG_DAN_MO_COI)\nco_quan: BCT\ntinh_trang: CON_HIEU_LUC\nnhanh: [kiem-tra-chuyen-nganh/bct]\nquan_he:\n  huong_dan:\n    - 69/2018/NĐ-CP\n${XM_A}\n`,
+  '99-tb-tchq-2024.yaml': `so_hieu: 99/TB-TCHQ/2024\nloai: THONG_BAO\nten: TB-TCHQ bỏ qua\nco_quan: TCHQ\ntinh_trang: CON_HIEU_LUC\nnhanh: [phan-loai-hs/thong-bao-phan-loai]\nquan_he:\n  huong_dan:\n    - 69/2018/NĐ-CP\n    - 31/2022/TT-BTC\n${XM_A}\n`,
+});
+
+try {
+  const dmDanHet = timDiemMu(napSo(rDanHet), { today: '2026-11-22', root: rDanHet, nhuCau: null, hangThat: null, vanBanBieuThue: null });
+  const danHet = dmDanHet.filter((d) => d.ma === 'DAN_CHIEU_VB_HET_HIEU_LUC');
+
+  t('DAN_CHIEU_VB_HET_HIEU_LUC dương tính: phát mức Vừa (hieu-luc) cho 18/2024 (kèm 292/2026) và 20/2022',
+    danHet.length === 2
+    && danHet.every((d) => d.muc === 'Vừa' && d.luong === 'hieu-luc')
+    && danHet.some((d) => d.muc_tieu === '18/2024/TT-BCT' && d.tieuDe.includes('69/2018/NĐ-CP') && d.viec.includes('292/2026/NĐ-CP'))
+    && danHet.some((d) => d.muc_tieu === '20/2022/TT-BCT' && d.tieuDe.includes('14/2017/QH14')),
+    JSON.stringify(danHet));
+
+  t('DAN_CHIEU_VB_HET_HIEU_LUC âm tính: bỏ qua khi đã nối VB mới, có ghi chú chuyển tiếp, có chan, HET_HIEU_LUC, TB-TCHQ, hoặc đã báo HUONG_DAN_MO_COI',
+    !danHet.some((d) => ['21/2024/TT-BCT', '22/2024/TT-BCT', '23/2024/TT-BCT', '24/2024/TT-BCT', '25/2024/TT-BCT', '99/TB-TCHQ/2024'].includes(d.muc_tieu))
+    && dmDanHet.some((d) => d.ma === 'HUONG_DAN_MO_COI' && d.muc_tieu === '25/2024/TT-BCT'),
+    JSON.stringify(danHet));
+} finally {
+  rmSync(rDanHet, { recursive: true, force: true });
+}
+
+// 7. CAU_HOI_NGHIEP_VU_CHUA_DAT_A (dương tính & âm tính)
+const rQa = soGia({
+  '54-2014-qh13.yaml': `so_hieu: 54/2014/QH13\nloai: LUAT\nten: Luật Hải quan\nco_quan: QH\ntinh_trang: CON_HIEU_LUC\nnhanh: [hai-quan/luat-khung]\nnguon: [{url: "https://vanban.chinhphu.vn/54", truy_cap: "2026-10-01"}]\nxac_minh:\n  muc: NGUON_A\n  hieu_luc_da_doi_chieu: true\n  ngay: "2026-10-01"\n  dieu_khoan:\n    - {dieu: 1, noi_dung: "Phạm vi điều chỉnh"}\n`,
+  '08-2015-nd-cp.yaml': `so_hieu: 08/2015/NĐ-CP\nloai: NGHI_DINH\nten: Nghị định chưa có điều khoản\nco_quan: CP\ntinh_trang: CON_HIEU_LUC\nnhanh: [hai-quan/thu-tuc]\n${XM_A}\n`,
+  '38-2015-tt-btc.yaml': `so_hieu: 38/2015/TT-BTC\nloai: THONG_TU\nten: Thông tư có doc-hieu\nco_quan: BTC\ntinh_trang: CON_HIEU_LUC\nnhanh: [hai-quan/thu-tuc]\n${XM_A}\n`,
+  '117-qd-chq.yaml': `so_hieu: 117/QĐ-CHQ\nloai: QUYET_DINH\nten: Quy trình phân loại nguồn B\nco_quan: CHQ\ntinh_trang: CON_HIEU_LUC\nnhanh: [phan-loai-hs/quy-trinh-phan-loai]\nnguon: [{url: "https://luatvietnam.vn/117", truy_cap: "2026-10-01"}]\nxac_minh:\n  muc: NGUON_B\n  hieu_luc_da_doi_chieu: false\n  ngay: "2026-10-01"\n  dieu_khoan:\n    - {dieu: 1, noi_dung: "Quy trình"}\n`,
+  '14-2015-tt-btc.yaml': `so_hieu: 14/2015/TT-BTC\nloai: THONG_TU\nten: Thông tư đã hết hiệu lực\nco_quan: BTC\ntinh_trang: HET_HIEU_LUC\nnhanh: [phan-loai-hs/quy-trinh-phan-loai]\n${XM_A}\n`,
+}, {
+  wiki: {
+    'concepts/ok.md': '---\nid: ok\n---\n\nTheo 54/2014/QH13 và 38/2015/TT-BTC.\n',
+    'concepts/loi-thoi.md': '---\nid: loi-thoi\n---\n\nÁp dụng 14/2015/TT-BTC khi phân loại.\n',
+  },
+  docHieu: {
+    '38-2015-tt-btc.dieu.jsonl': JSON.stringify({ dieu: 'Điều 1', ten: 'Phạm vi', nghia_vu_xnk: ['Khai hải quan'] }) + '\n',
+  },
+  extra: {
+    'eval/cau-hoi-nghiep-vu.yaml': [
+      'phien_ban: "2026-11-22"',
+      'tong_so_cau: 6',
+      'cau_hoi:',
+      '  - id: CH-OK',
+      '    nhanh: hai-quan/luat-khung',
+      '    cau_hoi: Câu đạt đủ 3 tiêu chí qua dieu_khoan',
+      '    van_ban_bat_buoc: [54/2014/QH13]',
+      '    trang_wiki: [concepts/ok]',
+      '  - id: CH-OK-DH',
+      '    nhanh: hai-quan/thu-tuc',
+      '    cau_hoi: Câu đạt đủ 3 tiêu chí qua doc-hieu',
+      '    van_ban_bat_buoc: [38/2015/TT-BTC]',
+      '    trang_wiki: [concepts/ok]',
+      '  - id: CH-FAIL-A',
+      '    nhanh: phan-loai-hs/quy-trinh-phan-loai',
+      '    cau_hoi: Câu thiếu NGUON_A cho 117/QĐ-CHQ',
+      '    van_ban_bat_buoc: [54/2014/QH13, 117/QĐ-CHQ]',
+      '    trang_wiki: [concepts/ok]',
+      '  - id: CH-FAIL-B',
+      '    nhanh: hai-quan/luat-khung',
+      '    cau_hoi: Câu thiếu trang wiki',
+      '    van_ban_bat_buoc: [54/2014/QH13]',
+      '    trang_wiki: [concepts/chua-co]',
+      '  - id: CH-FAIL-B-OLD',
+      '    nhanh: phan-loai-hs/quy-trinh-phan-loai',
+      '    cau_hoi: Câu dẫn trang wiki lỗi thời',
+      '    van_ban_bat_buoc: [54/2014/QH13]',
+      '    van_ban_het_hieu_luc_can_tranh: [14/2015/TT-BTC]',
+      '    trang_wiki: [concepts/loi-thoi]',
+      '  - id: CH-FAIL-C',
+      '    nhanh: hai-quan/thu-tuc',
+      '    cau_hoi: Câu thiếu điều khoản và doc-hieu',
+      '    van_ban_bat_buoc: [08/2015/NĐ-CP]',
+      '    trang_wiki: [concepts/ok]',
+    ].join('\n') + '\n',
+  },
+});
+
+try {
+  const soQa = napSo(rQa);
+  const dmQa = timDiemMu(soQa, { today: '2026-11-22', root: rQa, nhuCau: null, hangThat: null, vanBanBieuThue: null });
+  const qaHits = dmQa.filter((d) => d.ma === 'CAU_HOI_NGHIEP_VU_CHUA_DAT_A');
+
+  t('CAU_HOI_NGHIEP_VU_CHUA_DAT_A dương tính: bắt đủ thiếu (a) 117/QĐ-CHQ, thiếu (b) wiki vắng/lỗi thời, thiếu (c) điều khoản',
+    qaHits.length === 4
+    && qaHits.every((d) => d.muc === 'Vừa' && d.luong === 'truy-vet-nguon')
+    && qaHits.some((d) => d.muc_tieu === 'CH-FAIL-A' && /tiêu chí \(a\)/.test(d.tieuDe) && d.tieuDe.includes('117/QĐ-CHQ'))
+    && qaHits.some((d) => d.muc_tieu === 'CH-FAIL-B' && /tiêu chí \(b\)/.test(d.tieuDe) && d.tieuDe.includes('concepts/chua-co'))
+    && qaHits.some((d) => d.muc_tieu === 'CH-FAIL-B-OLD' && /tiêu chí \(b\)/.test(d.tieuDe))
+    && qaHits.some((d) => d.muc_tieu === 'CH-FAIL-C' && /tiêu chí \(c\)/.test(d.tieuDe)),
+    JSON.stringify(qaHits));
+
+  t('CAU_HOI_NGHIEP_VU_CHUA_DAT_A âm tính: bỏ qua câu đạt đủ 3 tiêu chí (dieu_khoan & doc-hieu)',
+    !qaHits.some((d) => ['CH-OK', 'CH-OK-DH'].includes(d.muc_tieu)),
+    JSON.stringify(qaHits));
+
+  const dmQaSkip = timDiemMu(soQa, { today: '2026-11-22', root: rQa, nhuCau: null, hangThat: null, vanBanBieuThue: null, boQuaEvalQa: true });
+  t('CAU_HOI_NGHIEP_VU_CHUA_DAT_A tôn trọng opts.boQuaEvalQa = true',
+    !dmQaSkip.some((d) => d.ma === 'CAU_HOI_NGHIEP_VU_CHUA_DAT_A'));
+} finally {
+  rmSync(rQa, { recursive: true, force: true });
+}
+
+// 8. Chạy timDiemMu(napSo()) trên kho thật (chỉ trong RAM, không ghi dist/ hay bao-cao/)
 const soThat = napSo();
 const dmThat = timDiemMu(soThat);
 const mdThat = veMarkdown(dmThat);
@@ -375,11 +490,23 @@ t('kho thật: kiểm tra DOC_HIEU_DIEU_RAC (= 0) và DOC_HIEU_THIEU_NGHIA_VU (=
   nDocHieuRacThat === 0 && nDocHieuThieuThat === 0,
   JSON.stringify({ DOC_HIEU_DIEU_RAC: nDocHieuRacThat, DOC_HIEU_THIEU_NGHIA_VU: nDocHieuThieuThat }));
 
-t('kho thật: TEN_MA dịch đủ 7 mã mới (4 mã Wave trước + 3 mã Wave 8) sang tiếng Việt trong veMarkdown()',
+t('kho thật: TEN_MA dịch đủ 9 mã mới (4 mã Wave trước + 3 mã Wave 8 + 2 mã Issue #7) sang tiếng Việt trong veMarkdown()',
   [
     'TB_TCHQ_KHONG_NGUON_A', 'TB_TCHQ_CHUA_DOI_CHIEU', 'WIKI_DAN_VB_HET_HIEU_LUC', 'WIKI_CHUA_CO_VB_NEN_TANG',
     'HS_AHTN_CU_DA_ANH_XA', 'DOC_HIEU_DIEU_RAC', 'DOC_HIEU_THIEU_NGHIA_VU',
+    'DAN_CHIEU_VB_HET_HIEU_LUC', 'CAU_HOI_NGHIEP_VU_CHUA_DAT_A',
   ].every((ma) => !mdThat.includes(`| ${ma} |`) && !mdThat.includes(`## ${ma} (`)));
+
+const qaThat = dmThat.filter((d) => d.ma === 'CAU_HOI_NGHIEP_VU_CHUA_DAT_A');
+const danHetThat = dmThat.filter((d) => d.ma === 'DAN_CHIEU_VB_HET_HIEU_LUC');
+t('kho thật: CAU_HOI_NGHIEP_VU_CHUA_DAT_A khớp CH-08 (117/QĐ-CHQ) và CH-21 (2123/QĐ-CHQ)',
+  qaThat.some((d) => d.muc_tieu === 'CH-08' && d.tieuDe.includes('117/QĐ-CHQ') && d.muc === 'Vừa' && d.luong === 'truy-vet-nguon')
+  && qaThat.some((d) => d.muc_tieu === 'CH-21' && d.tieuDe.includes('2123/QĐ-CHQ') && d.muc === 'Vừa' && d.luong === 'truy-vet-nguon'),
+  JSON.stringify(qaThat));
+
+t('kho thật: DAN_CHIEU_VB_HET_HIEU_LUC mọi mục đều mức Vừa và luồng hieu-luc',
+  danHetThat.length >= 0 && danHetThat.every((d) => d.muc === 'Vừa' && d.luong === 'hieu-luc'),
+  JSON.stringify(danHetThat));
 
 console.log('\n--- Tóm tắt điểm mù trên kho thật ---');
 for (const r of [...demTheoMa.values()].sort((a, b) => b.n - a.n)) {
