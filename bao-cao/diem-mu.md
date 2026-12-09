@@ -1,6 +1,6 @@
 # Báo cáo điểm mù — 2026-12-09
 
-Tổng 3078 điểm: **11 cao**, 32 vừa, 3035 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3079 điểm: **11 cao**, 33 vừa, 3035 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
@@ -9,7 +9,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 | Sắp hết hiệu lực (≤60 ngày) | Cao | 11 | `hieu-luc` |
 | Sắp có hiệu lực (≤60 ngày) | Vừa | 16 | `doc-hieu` |
 | Văn bản còn hiệu lực dẫn chiếu văn bản căn cứ đã hết hiệu lực | Vừa | 8 | `hieu-luc` |
-| Văn bản nền tảng (có toàn văn) chưa có trang wiki/sources/ | Vừa | 6 | `doc-hieu` |
+| Văn bản nền tảng (có toàn văn) chưa có trang wiki/sources/ | Vừa | 7 | `doc-hieu` |
 | Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A | Vừa | 2 | `truy-vet-nguon` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
 | TB-TCHQ cá biệt chưa đối chiếu nguồn A | Thấp | 1367 | `tb-tchq` |
@@ -64,7 +64,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **20/2022/TT-BCT còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (14/2017/QH14)** — Đối chiếu hiệu lực áp dụng của 20/2022/TT-BCT: quan_he.huong_dan đang dẫn 14/2017/QH14 (HET_HIEU_LUC). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/20-2022-tt-bct.yaml.
 - [ ] **8997/CHQ-NVTHQ còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (14/2015/TT-BTC, 17/2021/TT-BTC)** — Đối chiếu hiệu lực áp dụng của 8997/CHQ-NVTHQ: quan_he.huong_dan đang dẫn 14/2015/TT-BTC (thay/bãi bởi 85/2026/TT-BTC); 17/2021/TT-BTC (thay/bãi bởi 85/2026/TT-BTC). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/8997-chq-nvthq-2026.yaml.
 
-## Văn bản nền tảng (có toàn văn) chưa có trang wiki/sources/ (6)
+## Văn bản nền tảng (có toàn văn) chưa có trang wiki/sources/ (7)
 
 - [ ] **149/2025/QH15: văn bản nền tảng chưa có trang wiki/sources/149-2025-qh15.md** — Đã có toàn văn (raw/download/datafiles.chinhphu.vn/149-2025-qh15.pdf,raw/ocr/149-2025-qh15.ocr.txt) nhưng chưa có wiki/sources/149-2025-qh15.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.
 - [ ] **19/2023/QH15: văn bản nền tảng chưa có trang wiki/sources/19-2023-qh15.md** — Đã có toàn văn (raw/download/datafiles.chinhphu.vn/19-2023-qh15.pdf) nhưng chưa có wiki/sources/19-2023-qh15.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.
@@ -72,6 +72,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **20/2023/QH15: văn bản nền tảng chưa có trang wiki/sources/20-2023-qh15.md** — Đã có toàn văn (raw/download/datafiles.chinhphu.vn/20-2023-qh15.pdf) nhưng chưa có wiki/sources/20-2023-qh15.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.
 - [ ] **320/2025/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/320-2025-nd-cp.md** — Đã có toàn văn (raw/download/congbaocdn.chinhphu.vn/320-2025-nd-cp.pdf) nhưng chưa có wiki/sources/320-2025-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.
 - [ ] **55/2024/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/55-2024-nd-cp.md** — Đã có toàn văn (raw/download/congbaocdn.chinhphu.vn/55-2024-nd-cp.pdf) nhưng chưa có wiki/sources/55-2024-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.
+- [ ] **56/2023/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/56-2023-nd-cp.md** — Đã có toàn văn (raw/download/datafiles.chinhphu.vn/56-2023-nd-cp.pdf,raw/ocr/56-2023-nd-cp.ocr.txt) nhưng chưa có wiki/sources/56-2023-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.
 
 ## Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A (2)
 

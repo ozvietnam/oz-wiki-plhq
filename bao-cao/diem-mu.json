@@ -1,6 +1,6 @@
 {
   "ngay": "2026-12-09",
-  "tong": 3078,
+  "tong": 3079,
   "diem": [
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
@@ -19062,6 +19062,15 @@
       "muc_tieu": "5586/TB-TCHQ/2021",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
+      "muc": "Vừa",
+      "tieuDe": "56/2023/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/56-2023-nd-cp.md",
+      "muc_tieu": "56/2023/NĐ-CP",
+      "viec": "Đã có toàn văn (raw/download/datafiles.chinhphu.vn/56-2023-nd-cp.pdf,raw/ocr/56-2023-nd-cp.ocr.txt) nhưng chưa có wiki/sources/56-2023-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
+      "luong": "doc-hieu",
       "trongSo": 0
     },
     {

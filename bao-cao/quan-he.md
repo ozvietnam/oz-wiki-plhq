@@ -340,6 +340,8 @@ flowchart LR
   n_12_2022_TT_BGTVT["12/2022/TT-BGTVT<br/>hết hiệu lực"]
   n_41_2018_TT_BGTVT["41/2018/TT-BGTVT<br/>hết hiệu lực"]
   n_120_2024_N__CP["120/2024/NĐ-CP<br/>còn hiệu lực"]
+  n_127_2026_VBHN_N__BXD["127/2026/VBHN-NĐ-BXD<br/>còn hiệu lực"]
+  n_60_2023_N__CP["60/2023/NĐ-CP<br/>còn hiệu lực"]
   n_129_2024_N__CP["129/2024/NĐ-CP<br/>còn hiệu lực"]
   n_91_2016_N__CP["91/2016/NĐ-CP<br/>còn hiệu lực"]
   n_138_2026_VBHN_TT_BCT["138/2026/VBHN-TT-BCT<br/>còn hiệu lực"]
@@ -448,6 +450,9 @@ flowchart LR
   n_71_2025_TT_BXD["71/2025/TT-BXD<br/>hết hiệu lực một phần"]
   n_499_2019_Q__BCT["499/2019/QĐ-BCT<br/>còn hiệu lực"]
   n_326_2018_Q__BCT["326/2018/QĐ-BCT<br/>còn hiệu lực"]
+  n_56_2023_N__CP["56/2023/NĐ-CP<br/>còn hiệu lực"]
+  n_96_2016_N__CP["96/2016/NĐ-CP<br/>hết hiệu lực một phần"]
+  n_137_2020_N__CP["137/2020/NĐ-CP<br/>còn hiệu lực"]
   n_56_2026_TT_BYT["56/2026/TT-BYT<br/>chưa có hiệu lực"]
   n_03_2024_TT_BYT["03/2024/TT-BYT<br/>còn hiệu lực"]
   n_73_2018_N__CP["73/2018/NĐ-CP<br/>hết hiệu lực"]
@@ -462,6 +467,10 @@ flowchart LR
   n_23_2000_QH10["23/2000/QH10<br/>hết hiệu lực"]
   n_78_2025_QH15["78/2025/QH15<br/>còn hiệu lực"]
   n_05_2007_QH12["05/2007/QH12<br/>còn hiệu lực"]
+  n_79_2026_VBHN_N__BXD["79/2026/VBHN-NĐ-BXD<br/>còn hiệu lực"]
+  n_161_2024_N__CP["161/2024/NĐ-CP<br/>hết hiệu lực một phần"]
+  n_105_2025_N__CP["105/2025/NĐ-CP<br/>hết hiệu lực một phần"]
+  n_80_2026_VBHN_TT_BXD["80/2026/VBHN-TT-BXD<br/>còn hiệu lực"]
   n_6266_Q__BCA["6266/QĐ-BCA<br/>chưa xác minh"]
   n_90_2026_N__CP["90/2026/NĐ-CP<br/>còn hiệu lực"]
   n_99_2026_VBHN_TT_BNNMT["99/2026/VBHN-TT-BNNMT<br/>còn hiệu lực"]
@@ -541,6 +550,7 @@ flowchart LR
   n_12_2020_TT_BNNPTNT -->|sửa đổi| n_18_2018_TT_BNNPTNT
   n_12_2022_TT_BGTVT -->|thay thế toàn bộ từ 2022-08-15| n_41_2018_TT_BGTVT
   n_120_2024_N__CP -->|sửa đổi từ 2024-11-15| n_102_2020_N__CP
+  n_127_2026_VBHN_N__BXD -->|hợp nhất Nghị định gốc về kiểm tra, chứng nhận CLATKT và BVMT ô tô nhập khẩu và linh kiện nhập khẩu theo các điều ước quốc tế (HL 01-10-2023) từ 2026-10-02| n_60_2023_N__CP
   n_129_2024_N__CP -->|sửa đổi từ 2024-11-30| n_91_2016_N__CP
   n_129_2024_N__CP -->|sửa đổi từ 2024-11-30| n_155_2018_N__CP
   n_138_2026_VBHN_TT_BCT -->|hợp nhất| n_09_2026_TT_BCT
@@ -656,6 +666,8 @@ flowchart LR
   n_49_2026_TT_BXD -->|bãi bỏ từ 2026-07-01| n_62_2024_TT_BGTVT
   n_49_2026_TT_BXD -->|bãi bỏ Chương X, Phụ lục II và Phụ lục III từ 2026-07-01| n_71_2025_TT_BXD
   n_499_2019_Q__BCT -->|sửa đổi Cập nhật phạm vi danh mục mặt hàng và cơ quan kiểm tra chuyên ngành thuộc Bộ Công Thương từ 2019-08-01| n_326_2018_Q__BCT
+  n_56_2023_N__CP -->|sửa đổi Sửa đổi, bổ sung một số điều về điều kiện an ninh, trật tự đối với một số ngành, nghề đầu tư kinh doanh có điều kiện từ 2023-08-15| n_96_2016_N__CP
+  n_56_2023_N__CP -->|sửa đổi Sửa đổi, bổ sung một số điều về quản lý, sử dụng pháo từ 2023-08-15| n_137_2020_N__CP
   n_56_2026_TT_BYT -->|thay thế từ 2027-01-15| n_03_2024_TT_BYT
   n_57_2022_N__CP -->|thay thế từ 2022-08-25| n_73_2018_N__CP
   n_62_2024_TT_BGTVT -->|sửa đổi khoản 2–3 Điều 3; Điều 6–7; thay Phụ lục I–II từ 2025-02-15| n_12_2022_TT_BGTVT
@@ -671,6 +683,9 @@ flowchart LR
   n_74_2026_TT_BCT -->|sửa đổi căn cứ ban hành, Điều 3 (điều khoản chuyển tiếp 12 tháng đối với dầu thực vật tinh chế sản xuất, kinh doanh, nhập khẩu) và Mục IV.2, IV.3 QCVN 29:2026/BCT (Sửa đổi 01:2026 QCVN 29:2026/BCT tại Phụ lục II) từ 2026-12-01| n_10_2026_TT_BCT
   n_778_Q__BNN_TT -->|sửa đổi| n_26_2019_TT_BNNPTNT
   n_78_2025_QH15 -->|sửa đổi| n_05_2007_QH12
+  n_79_2026_VBHN_N__BXD -->|hợp nhất Nghị định gốc về danh mục hàng hóa nguy hiểm và vận chuyển hàng hóa nguy hiểm trên đường bộ (HL 01-01-2025) từ 2026-09-15| n_161_2024_N__CP
+  n_79_2026_VBHN_N__BXD -->|hợp nhất Nghị định quy định chi tiết Luật PCCC và CNCH sửa đổi một số quy định vận chuyển hàng hóa nguy hiểm (HL 01-07-2025) từ 2026-09-15| n_105_2025_N__CP
+  n_80_2026_VBHN_TT_BXD -->|hợp nhất Thông tư sửa đổi, bổ sung một số điều cắt giảm, đơn giản hóa TTHC lĩnh vực đăng kiểm thuộc Bộ Xây dựng (HL 31-12-2025) từ 2026-09-16| n_71_2025_TT_BXD
   n_82_2022_N__CP -->|sửa đổi từ 2022-12-22| n_113_2017_N__CP
   n_8378_Q__BCA -->|thay thế từ 2025-10-14| n_6266_Q__BCA
   n_90_2024_N__CP -->|sửa đổi Bổ sung 14 chất vào Danh mục II và 01 chất vào Danh mục III tại Phụ lục ban hành kèm theo Nghị định 57/2022/NĐ-CP từ 2024-07-17| n_57_2022_N__CP
@@ -830,6 +845,7 @@ flowchart LR
   n_135_2026_VBHN_TT_BCT["135/2026/VBHN-TT-BCT<br/>còn hiệu lực"]
   n_19_2026_TT_BCT["19/2026/TT-BCT<br/>còn hiệu lực"]
   n_67_2026_TT_BCT["67/2026/TT-BCT<br/>còn hiệu lực"]
+  n_14_2026_VBHN_Q__BKHCN["14/2026/VBHN-QĐ-BKHCN<br/>còn hiệu lực"]
   n_143_2025_QH15["143/2025/QH15<br/>còn hiệu lực"]
   n_61_2020_QH14["61/2020/QH14<br/>hết hiệu lực"]
   n_105_2016_QH13["105/2016/QH13<br/>còn hiệu lực"]
@@ -898,6 +914,8 @@ flowchart LR
   n_131_2022_N__CP -->|bãi bỏ toàn bộ từ 2023-01-01| n_22_2022_N__CP
   n_135_2026_VBHN_TT_BCT -->|hợp nhất| n_19_2026_TT_BCT
   n_135_2026_VBHN_TT_BCT -->|hợp nhất| n_67_2026_TT_BCT
+  n_14_2026_VBHN_Q__BKHCN -->|hợp nhất Quyết định gốc quy định việc nhập khẩu máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng (ban hành 19-04-2019, HL 15-06-2019) từ 2026-08-27| n_18_2019_Q__TTg
+  n_14_2026_VBHN_Q__BKHCN -->|hợp nhất Quyết định sửa đổi, bổ sung một số điều để cắt giảm, đơn giản hóa TTHC thuộc Bộ KH&CN (ban hành và HL 08-01-2026) từ 2026-08-27| n_02_2026_Q__TTg
   n_143_2025_QH15 -->|thay thế Thay thế toàn bộ Luật Đầu tư 2020 (hiệu lực chung từ 01-03-2026; riêng Điều 7 và Phụ lục IV hết hiệu lực từ 01-07-2026) từ 2026-03-01| n_61_2020_QH14
   n_143_2025_QH15 -->|sửa đổi Sửa đổi đoạn đầu khoản 2 Điều 8 Luật Dược về ưu đãi và hỗ trợ đầu tư đặc biệt cho dự án phát triển công nghiệp dược từ 2026-03-01| n_105_2016_QH13
   n_143_2025_QH15 -->|sửa đổi Sửa đổi, bổ sung một số điều của Luật Đường sắt (điểm c khoản 3 Điều 24 và tên Mục 2 Chương II) từ 2026-01-01| n_95_2025_QH15
@@ -1000,6 +1018,9 @@ flowchart LR
   n_199_2025_N__CP["199/2025/NĐ-CP<br/>còn hiệu lực"]
   n_20_2019_N__CP["20/2019/NĐ-CP<br/>hết hiệu lực"]
   n_140_2016_N__CP["140/2016/NĐ-CP<br/>hết hiệu lực"]
+  n_20_2026_TT_BTC["20/2026/TT-BTC<br/>còn hiệu lực"]
+  n_78_2014_TT_BTC["78/2014/TT-BTC<br/>hết hiệu lực"]
+  n_103_2014_TT_BTC["103/2014/TT-BTC<br/>hết hiệu lực"]
   n_201_2026_N__CP["201/2026/NĐ-CP<br/>còn hiệu lực"]
   n_206_2025_N__CP["206/2025/NĐ-CP<br/>còn hiệu lực"]
   n_127_2022_N__CP["127/2022/NĐ-CP<br/>hết hiệu lực"]
@@ -1037,7 +1058,6 @@ flowchart LR
   n_38_2015_TT_BTC["38/2015/TT-BTC<br/>còn hiệu lực"]
   n_39_2018_TT_BTC["39/2018/TT-BTC<br/>còn hiệu lực"]
   n_121_2025_TT_BTC["121/2025/TT-BTC<br/>còn hiệu lực"]
-  n_103_2014_TT_BTC["103/2014/TT-BTC<br/>hết hiệu lực"]
   n_01_2025_Q__TTg -->|bãi bỏ từ 2025-02-18| n_78_2010_Q__TTg
   n_07_VBHN_BTC -->|hợp nhất| n_26_2023_N__CP
   n_07_VBHN_BTC -->|hợp nhất| n_144_2024_N__CP
@@ -1079,6 +1099,8 @@ flowchart LR
   n_182_2025_N__CP -->|sửa đổi từ 2025-07-01| n_134_2016_N__CP
   n_199_2025_N__CP -->|sửa đổi bổ sung điểm c.3.6, c.3.7 và bãi bỏ điểm a.7 khoản 3 Điều 8; bãi bỏ điểm 1 phần Chú giải mặt hàng Chương 72 Mục I Phụ lục II; sửa đổi mức thuế suất thuế xuất khẩu tại Phụ lục I (nhóm 28.04) và thuế suất thuế nhập khẩu ưu đãi tại Phụ lục II (nhóm 39.01, 39.02, 72.09) từ 2025-07-08| n_26_2023_N__CP
   n_20_2019_N__CP -->|sửa đổi từ 2019-04-10| n_140_2016_N__CP
+  n_20_2026_TT_BTC -->|thay thế từ 2026-03-12| n_78_2014_TT_BTC
+  n_20_2026_TT_BTC -->|bãi bỏ Điều 1, Điều 2, Điều 7, Điều 10, Điều 13 (trừ điểm b.11 khoản 1 Điều 13) và Điều 16 về chính sách thuế TNDN từ 2026-03-12| n_103_2014_TT_BTC
   n_201_2026_N__CP -->|sửa đổi Phụ lục I — thuế suất thuế xuất khẩu một số mặt hàng thuộc nhóm 25.29 và 81.06 từ 2026-07-23| n_26_2023_N__CP
   n_206_2025_N__CP -->|bãi bỏ toàn bộ từ 2025-07-15| n_127_2022_N__CP
   n_21_2025_N__CP -->|sửa đổi tên Điều 9 và khoản 1 Điều 9 (kéo dài Chương trình ưu đãi thuế công nghiệp hỗ trợ ô tô đến ngày 31/12/2027) từ 2025-02-10| n_26_2023_N__CP

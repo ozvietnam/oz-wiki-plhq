@@ -3,7 +3,7 @@
   "luoc_do_phien_ban": "1.7.0",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
-  "tong": 3505,
+  "tong": 3526,
   "van_ban": [
     {
       "id": "vb:01-2009-tt-bkhcn",
@@ -2067,7 +2067,17 @@
       "slug": "02-2026-qd-ttg",
       "van": "19c69047eacf00fe81861e9b48b813ab30a582cf8233883810aa4de9583f3f8b",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "duoc_hop_nhat_boi": [
+          {
+            "tu": "14/2026/VBHN-QĐ-BKHCN",
+            "quan_he": "hop_nhat",
+            "so_hieu": "02/2026/QĐ-TTg",
+            "tu_ngay": "2026-08-27",
+            "pham_vi": "Quyết định sửa đổi, bổ sung một số điều để cắt giảm, đơn giản hóa TTHC thuộc Bộ KH&CN (ban hành và HL 08-01-2026)"
+          }
+        ]
+      }
     },
     {
       "id": "vb:02-2026-tt-bct",
@@ -4583,6 +4593,13 @@
             "tu": "78/2026/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "05/2007/QH12"
+          },
+          {
+            "tu": "93/2025/TT-BNNMT",
+            "quan_he": "huong_dan",
+            "so_hieu": "05/2007/QH12",
+            "pham_vi": "Luật Chất lượng sản phẩm, hàng hóa",
+            "tu_ngay": "2008-07-01"
           }
         ],
         "bi_sua_doi_boi": [
@@ -6009,6 +6026,91 @@
       ],
       "slug": "05-2026-tt-btc",
       "van": "3211b79c6de5c93d8cb8725d6833ff972c372e52168bc668952e17110bcfc0fd",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:05-2026-tt-byt",
+      "so_hieu": "05/2026/TT-BYT",
+      "loai": "THONG_TU",
+      "ten": "Ban hành Danh mục hóa chất không được sử dụng và Danh mục hóa chất nguy hiểm cần công bố thông tin trong chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế",
+      "co_quan": "BYT",
+      "ngay_ban_hanh": "2026-03-31",
+      "hieu_luc_tu": "2026-05-15",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/byt"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "69/2025/QH15",
+            "pham_vi": "Luật Hóa chất năm 2025 (khoản 4 Điều 15 và khoản 2 Điều 31)",
+            "tu_ngay": "2026-01-01"
+          },
+          {
+            "so_hieu": "26/2026/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết Luật Hóa chất về quản lý hoạt động hóa chất và hóa chất nguy hiểm trong sản phẩm, hàng hóa",
+            "tu_ngay": "2026-01-17"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/05-byt.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/05-2026-tt-byt.pdf",
+      "danh_muc_khong_ma_hs": "Phụ lục I và Phụ lục II quy định Danh mục hóa chất không được sử dụng và Danh mục hóa chất nguy hiểm cần công bố thông tin trong chế phẩm diệt côn trùng, diệt khuẩn theo tên hóa chất và mã CAS; bản gốc bậc A không gắn mã HS.",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (05-byt.pdf, 8 trang, SHA-256 ddccfc81a8b469f16daaa657fed05981667ef63ddc946fb198dc58626b4f0521): ban hành ngày 31-03-2026; Điều 4 quy định có hiệu lực thi hành từ ngày 15-05-2026 và làm hết hiệu lực TT 11/2020/TT-BYT (chưa có trong sổ). Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định chi tiết và hướng dẫn khoản 4 Điều 15 và khoản 2 Điều 31 của Luật Hóa chất, bao gồm Danh mục hóa chất không được sử dụng và Danh mục hóa chất nguy hiểm cần công bố thông tin trong chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế.",
+            "trang_pdf": 1,
+            "sha256_pdf": "ddccfc81a8b469f16daaa657fed05981667ef63ddc946fb198dc58626b4f0521"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Nguyên tắc phân loại hóa chất Thực hiện theo quy định tại Điều 7 của Thông tư số 01/2026/TT-BCT của Bộ Công thương quy định chi tiết và hướng dẫn thi hành một số điều của Luật Hóa chất và Nghị định số 26/2026/NĐ-CP của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Hóa chất về quản lý hoạt động hóa chất và hóa chất nguy hiểm trong sản phẩm, hàng hóa.",
+            "trang_pdf": 1,
+            "sha256_pdf": "ddccfc81a8b469f16daaa657fed05981667ef63ddc946fb198dc58626b4f0521"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Ban hành kèm theo Thông tư này Danh mục 1. Hóa chất không được sử dụng trong chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế quy định tại Phụ lục I ban hành kèm theo Thông tư này.",
+            "trang_pdf": 1,
+            "sha256_pdf": "ddccfc81a8b469f16daaa657fed05981667ef63ddc946fb198dc58626b4f0521"
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 15 tháng 5 năm 2026. 2. Thông tư số 11/2020/TT-BYT ngày 19 tháng 6 năm 2020 của Bộ trưởng Bộ Y tế ban hành Danh mục hóa chất cấm sử dụng và hạn chế phạm vi sử dụng trong chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế hết hiệu lực kể từ ngày Thông tư này có hiệu lực thi hành.",
+            "trang_pdf": 2,
+            "sha256_pdf": "ddccfc81a8b469f16daaa657fed05981667ef63ddc946fb198dc58626b4f0521"
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Điều khoản chuyển tiếp Đối với các chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế có chứa hóa chất nguy hiểm thuộc danh mục tại Phụ lục II ban hành kèm theo Thông tư này được cấp số đăng ký lưu hành còn hiệu lực trước ngày Thông tư này có hiệu lực thi hành thì tổ chức, cá nhân sản xuất, nhập khẩu chế phẩm có trách nhiệm thực hiện công bố thông tin theo quy định tại Điều 32 Luật Hóa chất số 69/2025/QH15 và Điều",
+            "trang_pdf": 2,
+            "sha256_pdf": "ddccfc81a8b469f16daaa657fed05981667ef63ddc946fb198dc58626b4f0521"
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Trách nhiệm thi hành 1. Căn cứ vào yêu cầu thực tế và thực tiễn quản lý Cục Phòng bệnh đề xuất Bộ trưởng Bộ Y tế xem xét, quyết định việc sửa đổi, bổ sung Danh mục hóa chất không được sử dụng và Danh mục hóa chất nguy hiểm cần công bố thông tin trong chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế (nếu có).",
+            "trang_pdf": 2,
+            "sha256_pdf": "ddccfc81a8b469f16daaa657fed05981667ef63ddc946fb198dc58626b4f0521"
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "05-2026-tt-byt",
+      "van": "535d8737a0860036c6aa727c19396e125dfd97ce45df70607effc192440913bd",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -14529,6 +14631,16 @@
       "van": "9a80496a2cc0163ec4b77cf4dd578335dec76a5444daf7700ce1a6c3e0d7ef51",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
+        "bi_bai_bo_boi": [
+          {
+            "tu": "20/2026/TT-BTC",
+            "quan_he": "bai_bo",
+            "so_hieu": "103/2014/TT-BTC",
+            "pham_vi": "Điều 1, Điều 2, Điều 7, Điều 10, Điều 13 (trừ điểm b.11 khoản 1 Điều 13) và Điều 16 về chính sách thuế TNDN",
+            "tu_ngay": "2026-03-12",
+            "can_cu": "Điều 10 khoản 7 điểm a TT 20/2026/TT-BTC"
+          }
+        ],
         "bi_thay_the_boi": [
           {
             "tu": "89/2026/TT-BTC",
@@ -15381,7 +15493,17 @@
       "slug": "105-2025-nd-cp",
       "van": "4269bfc542178c0dc024df250fd7036d200c5b3788a5ab4f5276189ab9821eec",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "duoc_hop_nhat_boi": [
+          {
+            "tu": "79/2026/VBHN-NĐ-BXD",
+            "quan_he": "hop_nhat",
+            "so_hieu": "105/2025/NĐ-CP",
+            "tu_ngay": "2026-09-15",
+            "pham_vi": "Nghị định quy định chi tiết Luật PCCC và CNCH sửa đổi một số quy định vận chuyển hàng hóa nguy hiểm (HL 01-07-2025)"
+          }
+        ]
+      }
     },
     {
       "id": "vb:105-tb-tchq-2020",
@@ -15704,6 +15826,102 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:106-2026-vbhn-tt-bxd",
+      "so_hieu": "106/2026/VBHN-TT-BXD",
+      "so_hieu_khac": [
+        "106/VBHN-BXD"
+      ],
+      "loai": "VAN_BAN_HOP_NHAT",
+      "ten": "Thông tư quy định về trình tự, thủ tục xác nhận việc trình kháng nghị hàng hải",
+      "co_quan": "BXD",
+      "ngay_ban_hanh": "2026-09-30",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "hai-quan/thu-tuc"
+      ],
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/106-vbhn-bxd.signed.pdf",
+          "truy_cap": "2026-12-10"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/106-2026-vbhn-tt-bxd.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (106-vbhn-bxd.signed.pdf, 5 trang, SHA-256 602e5f781a67571fd478a5855f335c58999eaa313abc675e39e9b4d8add50f58): xác thực ngày 30-09-2026; hợp nhất TT 30/2016/TT-BGTVT và TT 07/2018/TT-BGTVT (hai thông tư này chưa có trong sổ). Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh 1 Thông tư số 30/2016/TT-BGTVT có căn cứ ban hành như sau: “Căn cứ Bộ luật Hàng hải Việt Nam ngày 25 tháng 11 năm 2015; Căn cứ Nghị định số 107/2012/NĐ-CP ngày 20 tháng 12 năm 2012 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giao thông vận tải; Theo đề nghị của Vụ trưởng Vụ Pháp chế và Cục trưởng Cục Hàng hải Việt Nam;",
+            "trang_pdf": 1,
+            "sha256_pdf": "602e5f781a67571fd478a5855f335c58999eaa313abc675e39e9b4d8add50f58"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với tổ chức, cá nhân liên quan đến việc trình và xác nhận việc trình kháng nghị hàng hải đối với tàu thuyền hoạt động trong vùng nước cảng biển, vùng biển Việt Nam và hoạt động tuyến quốc tế.",
+            "trang_pdf": 2,
+            "sha256_pdf": "602e5f781a67571fd478a5855f335c58999eaa313abc675e39e9b4d8add50f58"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Những nội dung chính của kháng nghị hàng hải Kháng nghị hàng hải gồm một số nội dung chính sau: 1. Họ, tên, ngày, tháng, năm sinh, số, ngày cấp, nơi cấp của chứng minh thư nhân dân hoặc căn cước công dân hoặc hộ chiếu của thuyền trưởng. 2. Thông tin về tàu thuyền gồm: tên tàu thuyền, cảng (nơi) đăng ký, số đăng ký, cảng đến (cảng rời, cảng trung chuyển), tổng dung tích, quốc tịch, số IMO (nếu có).",
+            "trang_pdf": 2,
+            "sha256_pdf": "602e5f781a67571fd478a5855f335c58999eaa313abc675e39e9b4d8add50f58"
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "1. Cơ quan nhà nước có thẩm quyền xác nhận việc trình kháng nghị hàng hải tại Việt Nam là Cảng vụ hàng hải hoặc Đại diện Cảng vụ hàng hải hoặc Ủy ban nhân dân cấp xã nơi gần nhất. 2. Cơ quan nhà nước có thẩm quyền xác nhận việc trình kháng nghị hàng hải ở nước ngoài là cơ quan đại diện của Việt Nam nơi gần nhất hoặc cơ quan, tổ chức có thẩm quyền của quốc gia nơi tàu thuyền hoạt động.",
+            "trang_pdf": 3,
+            "sha256_pdf": "602e5f781a67571fd478a5855f335c58999eaa313abc675e39e9b4d8add50f58"
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Hồ sơ xác nhận việc trình kháng nghị hàng hải 1. Các giấy tờ phải nộp đối với tàu biển, tàu công vụ, giàn di động, tàu ngầm, tàu lặn, thủy phi cơ và phương tiện thủy nội địa mang cấp VR-SB: a) Kháng nghị hàng hải (02 bản); b) Bản trích sao các loại Nhật ký của tàu thuyền có liên quan đến vụ việc (01 bản);",
+            "trang_pdf": 3,
+            "sha256_pdf": "602e5f781a67571fd478a5855f335c58999eaa313abc675e39e9b4d8add50f58"
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "1. Thuyền trưởng lập hồ sơ theo quy định tại Điều 5 của Thông tư này gửi trực tiếp đến cơ quan có thẩm quyền xác nhận việc trình kháng nghị hàng hải quy định tại khoản 1 Điều 4 và cơ quan đại diện của Việt Nam ở nước ngoài quy định tại khoản 2 Điều 4 của Thông tư này. 2. Cơ quan có thẩm quyền tiếp nhận hồ sơ, kiểm tra sự phù hợp của hồ sơ.",
+            "trang_pdf": 4,
+            "sha256_pdf": "602e5f781a67571fd478a5855f335c58999eaa313abc675e39e9b4d8add50f58"
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Nội dung xác nhận việc trình kháng nghị hàng hải 1. Ngày, giờ nhận trình kháng nghị hàng hải. 2. Xác nhận việc đã nhận trình kháng nghị hàng hải. 3. Họ, tên, chức danh và chữ ký của người xác nhận việc trình kháng nghị hàng hải. 4. Đóng dấu của cơ quan xác nhận việc trình kháng nghị hàng hải.",
+            "trang_pdf": 4,
+            "sha256_pdf": "602e5f781a67571fd478a5855f335c58999eaa313abc675e39e9b4d8add50f58"
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Phí xác nhận việc trình kháng nghị hàng hải Cơ quan có thẩm quyền xác nhận việc trình kháng nghị hàng hải được thu phí xác nhận việc trình, kháng nghị hàng hải theo quy định của Bộ Tài chính.",
+            "trang_pdf": 4,
+            "sha256_pdf": "602e5f781a67571fd478a5855f335c58999eaa313abc675e39e9b4d8add50f58"
+          },
+          {
+            "dieu": 9,
+            "noi_dung": "Điều 9. Hiệu lực thi hành Thông tư này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2017 và thay thế Quyết định số 41/2005/QĐ-BGTVT ngày 16 tháng 9 năm 2005 của Bộ trưởng Bộ Giao thông vận tải quy định về trình tự, thủ tục xác nhận việc trình kháng nghị hàng hải tại Việt Nam.",
+            "trang_pdf": 5,
+            "sha256_pdf": "602e5f781a67571fd478a5855f335c58999eaa313abc675e39e9b4d8add50f58"
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Trách nhiệm thi hành Chánh Văn phòng Bộ, Chánh Thanh tra Bộ, các Vụ trưởng, Cục trưởng Cục Hàng hải Việt Nam, Thủ trưởng các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./. BỘ XÂY DỰNG",
+            "trang_pdf": 5,
+            "sha256_pdf": "602e5f781a67571fd478a5855f335c58999eaa313abc675e39e9b4d8add50f58"
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "106-2026-vbhn-tt-bxd",
+      "van": "bee31b67619720597f8a2eb562098d7f338c6fe060083b5fe32cd80f72cfcbd3",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:1061-tb-tchq-2022",
@@ -16396,9 +16614,65 @@
             "tu": "89/2026/TT-BTC",
             "quan_he": "huong_dan",
             "so_hieu": "108/2025/QH15"
+          },
+          {
+            "tu": "91/2026/TT-BTC",
+            "quan_he": "huong_dan",
+            "so_hieu": "108/2025/QH15",
+            "pham_vi": "Luật Quản lý thuế năm 2025 (quy định về hóa đơn điện tử, chứng từ điện tử)",
+            "tu_ngay": "2026-07-01"
           }
         ]
       }
+    },
+    {
+      "id": "vb:108-2026-vbhn-tt-bct",
+      "so_hieu": "108/2026/VBHN-TT-BCT",
+      "so_hieu_khac": [
+        "108/VBHN-BCT"
+      ],
+      "loai": "VAN_BAN_HOP_NHAT",
+      "ten": "Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - thuốc nổ Amonit AD1",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2026-09-14",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bct"
+      ],
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/108-vbhn-bct.signed.pdf",
+          "truy_cap": "2026-12-10"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/108-2026-vbhn-tt-bct.pdf",
+        "raw/ocr/108-2026-vbhn-tt-bct.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (108-vbhn-bct.signed.pdf, 26 trang, SHA-256 8fcd99030ba2e635fe8a771e522a4264647a08a973624ee2106ffb84703bf0de) qua raw/ocr/108-2026-vbhn-tt-bct.ocr.txt: xác thực ngày 14-09-2026; hợp nhất TT 30/2024/TT-BCT với TT 45/2026/TT-BCT và QĐ 2312/QĐ-BCT (các văn bản này chưa có trong sổ). Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Ban hành Quy chuẩn kỹ thuật quốc gia Ban hành kèm theo Thông tư này Quy chuân kỹ thuật quốc gia về an toàn sản phẩm vật liệu nỗ công nghiệp - thuốc nô Amonit ADI. Ký hiệu: QCVN 12-23:2024/BCT. Điêu 2. Hiệu lực thi hành? Thông tư này có hiệu lực từ ngày 01 tháng 7 năm 2025 và thay thế Thông tư số 19/2015/TT-BCT ngày 22 tháng 6 năm 2015 của Bộ trưởng Bộ Công Thương ban hành quy chuẩn kỹ thuật quốc gia về thuốc nỗ Amonit ADI.",
+            "trang_pdf": 3
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Tổ chức thực hiện ! Thông tư số 45/2026/TT-BCT có căn cứ ban hành và được đính chính tại khoản 20 Điều 1 Quyết định số 2312/QĐ-BCT ngày 14 tháng 9 năm 2026 của Bộ Công Thương. có hiệu lực ké từ ngày 14 tháng 9 năm 2026 như sau: “Can cứ Luật Tiêu chuẩn và Quy chuẩn kỹ thuật số 68/2006 QHI1 được sửa đổi. bổ sung bởi Luật số 35/2018/QH14 và Luật số 70/2025/QH15;",
+            "trang_pdf": 3
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "108-2026-vbhn-tt-bct",
+      "van": "bdb6b8a038a9cce82ecadd0e578e7738c7c9e896397b5b6d416968d8d3c1789b",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:108-2026-vbhn-tt-bnnmt",
@@ -29339,6 +29613,102 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:123-2026-vbhn-tt-bxd",
+      "so_hieu": "123/2026/VBHN-TT-BXD",
+      "so_hieu_khac": [
+        "123/VBHN-BXD"
+      ],
+      "loai": "VAN_BAN_HOP_NHAT",
+      "ten": "Áp dụng sửa đổi, bổ sung năm 2002 của Công ước quốc tế về an toàn sinh mạng con người trên biển năm 1974 ban hành kèm theo Bộ luật quốc tế về an ninh tàu biển và cảng biển",
+      "co_quan": "BXD",
+      "ngay_ban_hanh": "2026-09-30",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "hai-quan/kiem-tra-giam-sat"
+      ],
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/123-vbhn-bxd.signed.pdf",
+          "truy_cap": "2026-12-10"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/123-2026-vbhn-tt-bxd.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (123-vbhn-bxd.signed.pdf, 63 trang, SHA-256 e07b4fec56b156d8fc2b52bf02593c4b8b2075989fe0588530c710814e970206): xác thực ngày 30-09-2026; hợp nhất TT 27/2011/TT-BGTVT với TT 27/2023/TT-BGTVT và TT 03/2024/TT-BGTVT (các thông tư này chưa có trong sổ). Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định việc áp dụng Sửa đổi, bổ sung năm 2002 của Công ước quốc tế về an toàn sinh mạng con người trên biển năm 1974 (sau đây gọi tắt là Công ước SOLAS 74) ban hành kèm theo Bộ luật quốc tế về an ninh tàu biển và cảng biển (sau đây gọi tắt là Bộ luật ISPS), thủ tục cấp các giấy chứng nhận theo quy định của Bộ luật ISPS.",
+            "trang_pdf": 3,
+            "sha256_pdf": "e07b4fec56b156d8fc2b52bf02593c4b8b2075989fe0588530c710814e970206"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng 1. Thông tư này áp dụng đối với các tổ chức, cá nhân Việt Nam và tổ chức, cá nhân nước ngoài liên quan đến việc đánh giá, phê duyệt và cấp giấy chứng nhận an ninh cho tàu biển sau đây hoạt động trên tuyến quốc tế: a) Tàu khách; b) Tàu hàng có tổng dung tích từ 500 GT trở lên; c) Giàn khoan di động ngoài khơi.",
+            "trang_pdf": 3,
+            "sha256_pdf": "e07b4fec56b156d8fc2b52bf02593c4b8b2075989fe0588530c710814e970206"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Trách nhiệm tổ chức thực hiện Bộ luật ISPS 1. Trách nhiệm của Cục Hàng hải Việt Nam Cục Hàng hải Việt Nam - Cơ quan quản lý nhà nước chuyên ngành hàng hải thực hiện chức năng “Cơ quan có thẩm quyền”, có trách nhiệm và quyền hạn sau: a) Hướng dẫn các Doanh nghiệp cảng biển xây dựng Kế hoạch an ninh cảng biển; phê duyệt Kế hoạch an ninh cảng biển và các bổ sung, sửa đổi đối với Kế hoạch an ninh cảng biển;",
+            "trang_pdf": 3,
+            "sha256_pdf": "e07b4fec56b156d8fc2b52bf02593c4b8b2075989fe0588530c710814e970206"
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Thủ tục cấp giấy chứng nhận quốc tế về an ninh tàu biển 1. Trình tự thực hiện a) Công ty tàu biển nộp hồ sơ cho Cục Đăng kiểm Việt Nam.",
+            "trang_pdf": 7,
+            "sha256_pdf": "e07b4fec56b156d8fc2b52bf02593c4b8b2075989fe0588530c710814e970206"
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Thủ tục phê duyệt kế hoạch an ninh tàu biển 1. Trình tự thực hiện a) Công ty tàu biển nộp hồ sơ cho Cục Đăng kiểm Việt Nam.",
+            "trang_pdf": 8,
+            "sha256_pdf": "e07b4fec56b156d8fc2b52bf02593c4b8b2075989fe0588530c710814e970206"
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Thủ tục thẩm định - phê duyệt đánh giá an ninh cảng biển 1. Trình tự thực hiện a) Doanh nghiệp cảng biển nộp hồ sơ đề nghị cho Cảng vụ Hàng hải khu vực quản lý. b) Cảng vụ Hàng hải tiếp nhận và xem xét hồ sơ; nếu hồ sơ chưa đầy đủ thì hướng dẫn cho Doanh nghiệp cảng biển bổ sung hoàn chỉnh, nếu đầy đủ thì thông báo về thời gian đánh giá tại cảng biển. c) Cảng vụ Hàng hải tiến hành đánh giá an ninh cảng biển tại cảng biển.",
+            "trang_pdf": 9,
+            "sha256_pdf": "e07b4fec56b156d8fc2b52bf02593c4b8b2075989fe0588530c710814e970206"
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Thủ tục cấp Giấy chứng nhận phù hợp của cảng biển 1. Trình tự thực hiện a) Doanh nghiệp cảng biển nộp hồ sơ đề nghị cho Cục Hàng hải Việt Nam. b) Cục Hàng hải Việt Nam tiếp nhận và xem xét hồ sơ; nếu hồ sơ chưa đầy đủ thì hướng dẫn cho Doanh nghiệp cảng biển bổ sung hoàn chỉnh, nếu đầy đủ thì thông báo về thời gian kiểm tra tại cảng biển. c) Cục Hàng hải Việt Nam tiến hành kiểm tra kế hoạch an ninh cảng biển tại cảng biển.",
+            "trang_pdf": 10,
+            "sha256_pdf": "e07b4fec56b156d8fc2b52bf02593c4b8b2075989fe0588530c710814e970206"
+          },
+          {
+            "dieu": 9,
+            "noi_dung": "Điều 9. Thủ tục xác nhận hàng năm Giấy chứng nhận phù hợp của cảng biển 1. Trình tự thực hiện a) Doanh nghiệp cảng biển nộp hồ sơ đề nghị cho Cục Hàng hải Việt Nam. b) Cục Hàng hải Việt Nam tiếp nhận và xem xét hồ sơ; nếu hồ sơ chưa đầy đủ thì hướng dẫn cho Doanh nghiệp cảng biển bổ sung hoàn chỉnh, nếu hồ sơ đầy đủ thì ghi giấy hẹn theo qui định tại khoản 4 Điều này.",
+            "trang_pdf": 11,
+            "sha256_pdf": "e07b4fec56b156d8fc2b52bf02593c4b8b2075989fe0588530c710814e970206"
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Hiệu lực thi hành 1. Thông tư này có hiệu lực kể từ ngày 28 tháng 05 năm 2011. 2. Thông tư này bãi bỏ Quyết định số 170/2004/QĐ-BGTVT ngày 16/01/2004 của Bộ trưởng Bộ Giao thông vận tải về việc áp dụng Sửa đổi, bổ sung năm 2002 của Công ước SOLAS 74 và Bộ luật quốc tế về an ninh tàu biển và cảng biển.",
+            "trang_pdf": 13,
+            "sha256_pdf": "e07b4fec56b156d8fc2b52bf02593c4b8b2075989fe0588530c710814e970206"
+          },
+          {
+            "dieu": 11,
+            "noi_dung": "Điều 11. Tổ chức thực hiện 1. Cục Hàng hải Việt Nam và Cục Đăng kiểm Việt Nam có trách nhiệm tổ chức thực hiện Thông tư này. 2. Chánh Văn phòng Bộ, Chánh Thanh tra Bộ, Vụ trưởng các Vụ liên quan thuộc Bộ Giao thông vận tải, Cục trưởng Cục Hàng hải Việt Nam, Cục trưởng Cục Đăng kiểm Việt Nam, Thủ trưởng các cơ quan, đơn vị và cá nhân liên quan chịu trách nhiệm thi hành Thông tư này./.",
+            "trang_pdf": 13,
+            "sha256_pdf": "e07b4fec56b156d8fc2b52bf02593c4b8b2075989fe0588530c710814e970206"
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "123-2026-vbhn-tt-bxd",
+      "van": "5b39f4bfebc4b97982330e2d01ff1c83006212c17ee8d7ad74e39cf5d2663f89",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:123-tb-chq-2025",
       "so_hieu": "123/TB-CHQ/2025",
       "so_hieu_khac": [
@@ -31338,6 +31708,22 @@
             "pham_vi": "toàn bộ",
             "can_cu": "Điểm a khoản 2 Điều 69 Nghị định 22/2026/NĐ-CP"
           }
+        ],
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "44/2025/TT-BNNMT",
+            "quan_he": "huong_dan",
+            "so_hieu": "127/2007/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2007-09-01"
+          },
+          {
+            "tu": "93/2025/TT-BNNMT",
+            "quan_he": "huong_dan",
+            "so_hieu": "127/2007/NĐ-CP",
+            "pham_vi": "Nghị định hướng dẫn Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2007-09-01"
+          }
         ]
       }
     },
@@ -31690,6 +32076,124 @@
       ],
       "slug": "127-2026-tt-btc",
       "van": "62e12655429e6f1dccad86f7c33ea53f60213952fe54068515116211c78e3fe3",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:127-2026-vbhn-nd-bxd",
+      "so_hieu": "127/2026/VBHN-NĐ-BXD",
+      "so_hieu_khac": [
+        "127/2026/VBHN-NĐ-CP",
+        "127/VBHN-BXD"
+      ],
+      "loai": "VAN_BAN_HOP_NHAT",
+      "ten": "Nghị định quy định về việc kiểm tra, chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường ô tô nhập khẩu và linh kiện nhập khẩu theo các điều ước quốc tế mà Việt Nam là thành viên",
+      "co_quan": "BXD",
+      "ngay_ban_hanh": "2026-10-02",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bxd"
+      ],
+      "quan_he": {
+        "hop_nhat": [
+          {
+            "so_hieu": "60/2023/NĐ-CP",
+            "tu_ngay": "2026-10-02",
+            "pham_vi": "Nghị định gốc về kiểm tra, chứng nhận CLATKT và BVMT ô tô nhập khẩu và linh kiện nhập khẩu theo các điều ước quốc tế (HL 01-10-2023)"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/127-vbhn-bxd.signed.pdf",
+          "truy_cap": "2026-12-10"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/127-2026-vbhn-nd-bxd.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (127-vbhn-bxd.signed.pdf, 42 trang, SHA-256 df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4): xác thực ngày 02-10-2026 (trên PDF ghi số gốc 127/2026/VBHN-NĐ-CP trước đính chính 18278/BXD-ĐKVN sang 127/2026/VBHN-NĐ-BXD, đã khai cả hai trong so_hieu_khac); hợp nhất NĐ 60/2023/NĐ-CP và NĐ 14/2026/NĐ-CP (chưa có trong sổ). Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Nghị định này quy định về việc kiểm tra, chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường ô tô nhập khẩu và linh kiện nhập khẩu của các Hiệp định mà Việt Nam là thành viên, đồng thời thuộc danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý nhà nước của Bộ Giao thông vận tải.",
+            "trang_pdf": 2,
+            "sha256_pdf": "df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng 1. Nghị định này áp dụng đối với người nhập khẩu và cơ quan, tổ chức, cá nhân liên quan đến việc quản lý, kiểm tra, chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường ô tô nhập khẩu và linh kiện nhập khẩu theo các Điều ước quốc tế mà Việt Nam là thành viên nêu tại Điều 1 của Nghị định này.",
+            "trang_pdf": 2,
+            "sha256_pdf": "df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Giải thích từ ngữ Trong Nghị định này các từ ngữ dưới đây được hiểu như sau: 1. Ô tô là ô tô nguyên chiếc loại M1 chưa qua sử dụng nêu tại điểm a khoản 1 Điều 1 Phụ lục 2-B của Hiệp định EVFTA. 2. Linh kiện là các tổng thành, hệ thống và các chi tiết chưa qua sử dụng của ô tô nêu tại điểm a, b khoản 1 Điều 1 Phụ lục 2-B của Hiệp định EVFTA.",
+            "trang_pdf": 2,
+            "sha256_pdf": "df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4"
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Hồ sơ đăng ký kiểm tra (bản giấy hoặc bản điện tử) 1. Hồ sơ đăng ký kiểm tra đối với ô tô nhập khẩu a) Bản đăng ký kiểm tra chất lượng an toàn kỹ thuật và bảo vệ môi trường ô tô nhập khẩu theo mẫu quy định tại Phụ lục I kèm theo Nghị định này; b) Bản thông tin xe cơ giới nhập khẩu theo mẫu quy định tại Phụ lục IV kèm theo Nghị định này; c) Bản chính Giấy chứng nhận xuất xưởng cấp cho từng xe ô tô; d) Giấy chứng nhận kiểu loại VTA;",
+            "trang_pdf": 4,
+            "sha256_pdf": "df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4"
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Trình tự, cách thức thực hiện 1.7 Nộp hồ sơ đăng ký kiểm tra a) Đối với ô tô nhập khẩu người nhập khẩu lập 01 bộ hồ sơ đăng ký kiểm tra theo quy định tại khoản 1 Điều 4 của Nghị định này và nộp cho Cơ quan kiểm tra bằng hình thức trực tuyến thông qua Cổng thông tin một cửa quốc gia (nộp hồ sơ điện tử). Trường hợp bất khả kháng, người nhập khẩu có thể nộp hồ sơ giấy cho Cơ quan kiểm tra.",
+            "trang_pdf": 5,
+            "sha256_pdf": "df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4"
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Nguyên tắc phát hành Giấy chứng nhận 1. Đối với hồ sơ điện tử: Phát hành bản giấy của Giấy chứng nhận khi cơ quan có liên quan chưa thực hiện việc kết nối sử dụng dữ liệu điện tử với cơ quan kiểm tra. 2. Đối với hồ sơ giấy, các liên của Giấy chứng nhận được phát hành gồm: liên lưu, liên sử dụng để giải quyết thủ tục hải quan, liên sử dụng để thu lệ phí trước bạ và đăng ký xe.",
+            "trang_pdf": 9,
+            "sha256_pdf": "df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4"
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Quy định về cấp lại Giấy chứng nhận, Thông báo miễn 1. Giấy chứng nhận, Thông báo miễn được cấp lại trong trường hợp bị mất, bị hỏng, hết hiệu lực. 2. Người nhập khẩu gửi 01 bộ hồ sơ đề nghị cấp lại Giấy chứng nhận hoặc Thông báo miễn trên Cơ quan kiểm tra bằng hình thức trực tuyến thông qua Cổng thông tin một cửa quốc gia. Trường hợp bất khả kháng, người nhập khẩu có thể nộp hồ sơ giấy cho Cơ quan kiểm tra.",
+            "trang_pdf": 9,
+            "sha256_pdf": "df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4"
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Quy định về triệu hồi ô tô bị lỗi kỹ thuật 1. Ô tô thuộc diện phải triệu hồi gồm: a) Ô tô triệu hồi theo công bố của nhà sản xuất; b) Ô tô triệu hồi theo yêu cầu của cơ quan kiểm tra. Việc yêu cầu triệu hồi của cơ quan kiểm tra được thực hiện trên cơ sở bằng chứng cụ thể, kết quả xác minh các thông tin phản ánh về chất lượng an toàn kỹ thuật và bảo vệ môi trường ô tô nhập khẩu.",
+            "trang_pdf": 10,
+            "sha256_pdf": "df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4"
+          },
+          {
+            "dieu": 9,
+            "noi_dung": "Điều 9. Trách nhiệm của người nhập khẩu 1. Chịu trách nhiệm về tính trung thực, chính xác, hợp lệ và hợp pháp của các hồ sơ tài liệu đã cung cấp cho cơ quan kiểm tra. 2. Chịu trách nhiệm về chất lượng hàng hóa theo quy định của pháp luật đối với hàng hóa do mình nhập khẩu. 3. Bảo đảm giữ nguyên trạng ô tô nhập khẩu để cơ quan kiểm tra thực hiện việc kiểm tra.",
+            "trang_pdf": 11,
+            "sha256_pdf": "df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4"
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Trách nhiệm của cơ quan kiểm tra 1. Thống nhất phát hành, quản lý Giấy chứng nhận và chịu trách nhiệm về kết quả kiểm tra, chứng nhận. 2. Thực hiện kiểm tra đột xuất lô hàng linh kiện nhập khẩu khi phát hiện hoặc có khiếu nại, tố cáo về chất lượng hàng hóa nhập khẩu. 3. Phối hợp với người nhập khẩu và cơ quan quản lý Cổng thông tin một cửa quốc gia để xử lý sự cố giao dịch điện tử theo quy định.",
+            "trang_pdf": 12,
+            "sha256_pdf": "df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4"
+          },
+          {
+            "dieu": 11,
+            "noi_dung": "Điều 11. Hiệu lực thi hành13 1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 10 năm 2023 và áp dụng cụ thể cho các đối tượng như sau: a) Đối với linh kiện: Kể từ ngày Nghị định này có hiệu lực thi hành. b) Đối với ô tô: Kể từ ngày 01 tháng 8 năm 2025. 2. Các linh kiện và ô tô nhập khẩu có thời điểm về đến cảng, cửa khẩu Việt Nam trước ngày hiệu lực được nêu trong Nghị định này thì không áp dụng quy định tại Nghị định này.",
+            "trang_pdf": 12,
+            "sha256_pdf": "df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4"
+          },
+          {
+            "dieu": 12,
+            "noi_dung": "Điều 12. Tổ chức thực hiện 1. Bộ Giao thông vận tải chịu trách nhiệm tổ chức, hướng dẫn thi hành Nghị định này. 13 Nghị định số 14/2026/NĐ-CP có hiệu lực kể từ ngày 15 tháng 01 năm 2026.",
+            "trang_pdf": 12,
+            "sha256_pdf": "df11d81e4caecdd0d2e15b890ed7525452715719515798a381306b6e3a73dac4"
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "127-2026-vbhn-nd-bxd",
+      "van": "79cabf15f0cfc9cd28bbb4beb03a3abca066556d6a503a97bc2d7612d4a80ec6",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -33733,6 +34237,125 @@
       ],
       "slug": "13-2025-nd-cp",
       "van": "2e7be08fe5091cfc7fc5db2408d2304aed52c63690afedae46897d0bdcb8f2fe",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:13-2026-tt-bkhcn",
+      "so_hieu": "13/2026/TT-BKHCN",
+      "loai": "THONG_TU",
+      "ten": "Quy định chi tiết xây dựng và áp dụng tiêu chuẩn",
+      "co_quan": "BKHCN",
+      "ngay_ban_hanh": "2026-04-09",
+      "hieu_luc_tu": "2026-05-24",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/khung-chat-luong",
+        "kiem-tra-chuyen-nganh/bkhcn"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "68/2006/QH11",
+            "pham_vi": "Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2007-01-01"
+          },
+          {
+            "so_hieu": "35/2018/QH14",
+            "pham_vi": "Luật sửa đổi, bổ sung một số điều của 37 Luật có liên quan đến quy hoạch",
+            "tu_ngay": "2019-01-01"
+          },
+          {
+            "so_hieu": "70/2025/QH15",
+            "pham_vi": "Luật sửa đổi, bổ sung Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2026-01-01"
+          },
+          {
+            "so_hieu": "22/2026/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2026-01-16"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/13-bkhcn.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/13-2026-tt-bkhcn.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (13-bkhcn.pdf, 33 trang, SHA-256 798ff362833fa098631be083c1a647eda0bd6983857d1125a15d2fdc60569d22): ban hành ngày 09-04-2026; Điều 26 quy định có hiệu lực thi hành sau 45 ngày kể từ ngày ký (24-05-2026) và làm hết hiệu lực TT 11/2021/TT-BKHCN (chưa có trong sổ). Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định chi tiết lập, phê duyệt kế hoạch, xây dựng, thẩm định, công bố, xuất bản, phát hành tiêu chuẩn quốc gia (TCVN); áp dụng TCVN, tiêu chuẩn quốc tế, tiêu chuẩn khu vực và tiêu chuẩn nước ngoài; xây dựng, công bố tiêu chuẩn cơ sở (TCCS).",
+            "trang_pdf": 1,
+            "sha256_pdf": "798ff362833fa098631be083c1a647eda0bd6983857d1125a15d2fdc60569d22"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với cơ quan nhà nước, tổ chức, cá nhân liên quan trong quá trình lập, phê duyệt kế hoạch, xây dựng, thẩm định, công bố, xuất bản, phát hành TCVN; áp dụng TCVN, tiêu chuẩn quốc tế, tiêu chuẩn khu vực và tiêu chuẩn nước ngoài; xây dựng, công bố TCCS tại Việt Nam.",
+            "trang_pdf": 1,
+            "sha256_pdf": "798ff362833fa098631be083c1a647eda0bd6983857d1125a15d2fdc60569d22"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Giải thích từ ngữ 1. Điều chỉnh, bổ sung kế hoạch là việc thay đổi các nội dung, rút khỏi hoặc đề xuất thêm TCVN so với kế hoạch xây dựng TCVN đã được cơ quan có thẩm quyền phê duyệt. 2. Áp dụng tiêu chuẩn là sử dụng tiêu chuẩn trong hoạt động quản lý, sản xuất, kinh doanh sản phẩm, hàng hóa, dịch vụ, quá trình, môi trường và trong các hoạt động kinh tế - xã hội khác.",
+            "trang_pdf": 1,
+            "sha256_pdf": "798ff362833fa098631be083c1a647eda0bd6983857d1125a15d2fdc60569d22"
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Trình tự, thủ tục lập, phê duyệt, điều chỉnh, bổ sung, thông báo kế hoạch hằng năm xây dựng TCVN 1. Lập dự thảo kế hoạch hằng năm xây dựng TCVN: a) Quý II hằng năm, căn cứ vào kế hoạch năm năm xây dựng TCVN hoặc căn cứ quy định tại khoản 1 Điều 14 của Luật, các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ tổ chức xét duyệt, tổng hợp các đề xuất xây dựng TCVN của các đơn vị trực thuộc.",
+            "trang_pdf": 4,
+            "sha256_pdf": "798ff362833fa098631be083c1a647eda0bd6983857d1125a15d2fdc60569d22"
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Trình tự, thủ tục xây dựng, thẩm định, công bố TCVN do Bộ Khoa học và Công nghệ tổ chức xây dựng 1. Trình tự, thủ tục xây dựng, thẩm định, công bố TCVN do Bộ Khoa học và Công nghệ tổ chức xây dựng thông qua Ban kỹ thuật tiêu chuẩn quốc gia được thực hiện theo quy định tại các khoản 2, 3 và 4 Điều 9 Thông tư này. Hồ sơ thẩm định, công bố TCVN thực hiện theo quy định tại điểm a và điểm b khoản 3 Điều 14 Nghị định số 22/2026/NĐ-CP.",
+            "trang_pdf": 10,
+            "sha256_pdf": "798ff362833fa098631be083c1a647eda0bd6983857d1125a15d2fdc60569d22"
+          },
+          {
+            "dieu": 13,
+            "noi_dung": "Điều 13. Sửa đổi, bổ sung, thay thế TCVN 1. Sửa đổi, bổ sung, thay thế TCVN được lập kế hoạch xây dựng TCVN theo quy định tại khoản 1 Điều 5 và khoản 1 Điều 7 Thông tư này. 2. Sửa đổi, bổ sung, thay thế TCVN thực hiện theo trình tự, thủ tục tương ứng quy định tại các Điều 8, 9, 10, 11 Thông tư này. 3. Kết quả sửa đổi, bổ sung, thay thế TCVN là quyết định công bố bản sửa đổi, bổ sung TCVN hoặc công bố TCVN thay thế.",
+            "trang_pdf": 13,
+            "sha256_pdf": "798ff362833fa098631be083c1a647eda0bd6983857d1125a15d2fdc60569d22"
+          },
+          {
+            "dieu": 16,
+            "noi_dung": "Điều 16. Lưu trữ hồ sơ dự thảo TCVN Hồ sơ thẩm định, công bố dự thảo TCVN; hồ sơ xây dựng, sửa đổi, bổ sung, thay thế, bãi bỏ TCVN thuộc thẩm quyền giải quyết của Ủy ban Tiêu chuẩn Đo lường Chất lượng quốc gia theo quy định tại Thông tư này được lưu trữ tại Ủy ban Tiêu chuẩn Đo lường Chất lượng Quốc gia theo quy định pháp luật về lưu trữ văn bản, tài liệu.",
+            "trang_pdf": 14,
+            "sha256_pdf": "798ff362833fa098631be083c1a647eda0bd6983857d1125a15d2fdc60569d22"
+          },
+          {
+            "dieu": 19,
+            "noi_dung": "Điều 19. Mục đích, nguyên tắc và biện pháp thúc đẩy áp dụng TCVN 1. Mục đích sử dụng TCVN bao gồm: a) Cơ quan, tổ chức, cá nhân sử dụng TCVN để tổ chức và thực hiện hoạt động đánh giá sự phù hợp; b) Cơ quan, tổ chức, cá nhân lập kế hoạch cụ thể và có lộ trình đầu tư công nghệ, quản lý, đáp ứng yêu cầu của TCVN được dự kiến đưa vào áp dụng; c) Các mục đích phù hợp khác.",
+            "trang_pdf": 15,
+            "sha256_pdf": "798ff362833fa098631be083c1a647eda0bd6983857d1125a15d2fdc60569d22"
+          },
+          {
+            "dieu": 22,
+            "noi_dung": "Điều 22. Trình tự, thủ tục xây dựng và công bố TCCS 1. Xây dựng TCCS tùy theo quy mô, chức năng quản lý, loại hình sản xuất kinh doanh của tổ chức công bố TCCS (cơ sở).",
+            "trang_pdf": 17,
+            "sha256_pdf": "798ff362833fa098631be083c1a647eda0bd6983857d1125a15d2fdc60569d22"
+          },
+          {
+            "dieu": 26,
+            "noi_dung": "Điều 26. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành sau 45 ngày kể từ ngày ký ban hành. 2. Thông tư số 11/2021/TT-BKHCN ngày 18 tháng 11 năm 2021 của Bộ trưởng Bộ Khoa học và Công nghệ quy định chi tiết xây dựng và áp dụng tiêu chuẩn hết hiệu lực kể từ ngày Thông tư này có hiệu lực thi hành.",
+            "trang_pdf": 19,
+            "sha256_pdf": "798ff362833fa098631be083c1a647eda0bd6983857d1125a15d2fdc60569d22"
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "13-2026-tt-bkhcn",
+      "van": "d6507015580974e6aad0d54b8700ca69b8d06b9419a38f7d965ba1df3011c20e",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -36829,7 +37452,18 @@
       "slug": "137-2020-nd-cp",
       "van": "c5ad6e99f60bd0323c75ddd090db349c8c7983ad33c1ce576f65a12946bb6964",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "56/2023/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "137/2020/NĐ-CP",
+            "pham_vi": "Sửa đổi, bổ sung một số điều về quản lý, sử dụng pháo",
+            "tu_ngay": "2023-08-15",
+            "can_cu": "Điều 3 Nghị định 56/2023/NĐ-CP"
+          }
+        ]
+      }
     },
     {
       "id": "vb:137-tb-tchq-2020",
@@ -38721,6 +39355,118 @@
       ],
       "slug": "14-2026-tt-bkhcn",
       "van": "d4b18f11a412fdee44408941e820d3fefa4c9d6bb420cb02eba1feb3052e1e9c",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:14-2026-vbhn-qd-bkhcn",
+      "so_hieu": "14/2026/VBHN-QĐ-BKHCN",
+      "so_hieu_khac": [
+        "14/VBHN-BKHCN",
+        "14/2026/VBHN-BKHCN"
+      ],
+      "loai": "VAN_BAN_HOP_NHAT",
+      "ten": "Quyết định quy định việc nhập khẩu máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng",
+      "co_quan": "BKHCN",
+      "ngay_ban_hanh": "2026-08-27",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "quan-ly-ngoai-thuong/hang-da-qua-su-dung",
+        "kiem-tra-chuyen-nganh/bkhcn"
+      ],
+      "quan_he": {
+        "hop_nhat": [
+          {
+            "so_hieu": "18/2019/QĐ-TTg",
+            "tu_ngay": "2026-08-27",
+            "pham_vi": "Quyết định gốc quy định việc nhập khẩu máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng (ban hành 19-04-2019, HL 15-06-2019)"
+          },
+          {
+            "so_hieu": "02/2026/QĐ-TTg",
+            "tu_ngay": "2026-08-27",
+            "pham_vi": "Quyết định sửa đổi, bổ sung một số điều để cắt giảm, đơn giản hóa TTHC thuộc Bộ KH&CN (ban hành và HL 08-01-2026)"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/8/14-vbhn-bkhcn.signed.pdf",
+          "truy_cap": "2026-12-10"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/14-2026-vbhn-qd-bkhcn.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (14-vbhn-bkhcn.signed.pdf, 19 trang, SHA-256 d3ea97531e309acf0aa299becb5311e13c914802e6f8d2dfda5fb9c3ca0b1d68): xác thực ngày 27-08-2026 (ký số 28-08-2026); hợp nhất Quyết định 18/2019/QĐ-TTg với Quyết định 02/2026/QĐ-TTg. Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh 1. Quyết định này quy định tiêu chí, hồ sơ, trình tự, thủ tục nhập khẩu và hoạt động giám định đối với máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng có mã hàng hóa (mã số HS) thuộc Chương 84 và Chương 85 quy định tại Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam, được nhập khẩu nhằm sử dụng cho hoạt động sản xuất tại Việt Nam mà không thuộc các danh mục hàng hóa cấm nhập khẩu do Chính phủ, Thủ tướng Chính",
+            "trang_pdf": 2,
+            "sha256_pdf": "d3ea97531e309acf0aa299becb5311e13c914802e6f8d2dfda5fb9c3ca0b1d68"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng Quyết định này áp dụng đối với: 1. Tổ chức, doanh nghiệp (sau đây viết chung là doanh nghiệp) nhập khẩu máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng. 2. Tổ chức giám định thực hiện giám định máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng theo quy định tại Quyết định này.",
+            "trang_pdf": 3,
+            "sha256_pdf": "d3ea97531e309acf0aa299becb5311e13c914802e6f8d2dfda5fb9c3ca0b1d68"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Giải thích từ ngữ Trong Quyết định này, các từ ngữ dưới đây được hiểu như sau: 1. Máy móc, thiết bị là một kết cấu hoàn chỉnh, gồm các chi tiết, cụm chi tiết, bộ phận có liên kết với nhau để vận hành, chuyển động theo mục đích sử dụng được thiết kế.",
+            "trang_pdf": 3,
+            "sha256_pdf": "d3ea97531e309acf0aa299becb5311e13c914802e6f8d2dfda5fb9c3ca0b1d68"
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Tiêu chí nhập khẩu đối với máy móc, thiết bị đã qua sử dụng Máy móc, thiết bị đã qua sử dụng được phép nhập khẩu khi đáp ứng các tiêu chí sau: 1. Tuổi thiết bị không vượt quá 10 năm. Đối với máy móc, thiết bị thuộc một số lĩnh vực cụ thể, tuổi thiết bị được quy định chi tiết tại Phụ lục I ban hành kèm theo Quyết định này.",
+            "trang_pdf": 5,
+            "sha256_pdf": "d3ea97531e309acf0aa299becb5311e13c914802e6f8d2dfda5fb9c3ca0b1d68"
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Hồ sơ, trình tự thủ tục nhập khẩu dây chuyền công nghệ đã qua sử dụng 1. Hồ sơ nhập khẩu: Ngoài hồ sơ nhập khẩu theo quy định của Luật Hải quan, doanh nghiệp phải bổ sung tài liệu sau: a) Bản sao Giấy chứng nhận đăng ký doanh nghiệp có đóng dấu của doanh nghiệp.",
+            "trang_pdf": 5,
+            "sha256_pdf": "d3ea97531e309acf0aa299becb5311e13c914802e6f8d2dfda5fb9c3ca0b1d68"
+          },
+          {
+            "dieu": 9,
+            "noi_dung": "Điều 9. Nhập khẩu máy móc, thiết bị đã qua sử dụng trong trường hợp khác 1. Trong trường hợp doanh nghiệp đang tiến hành sản xuất tại Việt Nam, để bảo đảm duy trì hoạt động sản xuất, có nhu cầu nhập khẩu máy móc, thiết bị đã qua sử dụng có tuổi thiết bị vượt quá quy định tại khoản 1 Điều 6 Quyết định này nhưng công suất (tính theo số lượng sản phẩm được tạo ra bởi máy móc, thiết bị trong một đơn vị thời gian) hoặc hiệu suất còn lại của máy móc,",
+            "trang_pdf": 7,
+            "sha256_pdf": "d3ea97531e309acf0aa299becb5311e13c914802e6f8d2dfda5fb9c3ca0b1d68"
+          },
+          {
+            "dieu": 11,
+            "noi_dung": "Điều 11. Hồ sơ, trình tự thủ tục chỉ định tổ chức giám định máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng 1. Bộ Khoa học và Công nghệ phối hợp với các bộ, cơ quan ngang bộ tổ chức thực hiện việc chỉ định, thừa nhận theo thỏa thuận thừa nhận song phương hoặc đa phương các tổ chức giám định máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng, công bố công khai danh sách các tổ chức giám định đã được chỉ định, thừa nhận trên Cổng thông",
+            "trang_pdf": 10,
+            "sha256_pdf": "d3ea97531e309acf0aa299becb5311e13c914802e6f8d2dfda5fb9c3ca0b1d68"
+          },
+          {
+            "dieu": 13,
+            "noi_dung": "Điều 13. Trách nhiệm của các bộ, cơ quan ngang bộ 1. Phối hợp với Bộ Khoa học và Công nghệ trong triển khai thực hiện Quyết định này. 2. Căn cứ tình hình phát triển kinh tế - xã hội, yêu cầu quản lý nhà nước về lĩnh vực chuyên ngành, đề xuất tiêu chí về tuổi thiết bị đối với máy móc, thiết bị đã qua sử dụng khác thuộc lĩnh vực được phân công quản lý, gửi về Bộ Khoa học và Công nghệ để tổng hợp, trình Thủ tướng Chính phủ xem xét, phê duyệt.",
+            "trang_pdf": 12,
+            "sha256_pdf": "d3ea97531e309acf0aa299becb5311e13c914802e6f8d2dfda5fb9c3ca0b1d68"
+          },
+          {
+            "dieu": 14,
+            "noi_dung": "Điều 14. Trách nhiệm của doanh nghiệp nhập khẩu máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng 1. Thực hiện nhập khẩu máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng theo quy định tại Quyết định này và các văn bản quy phạm pháp luật liên quan. 2. Chịu sự kiểm tra của cơ quan quản lý nhà nước có thẩm quyền; chịu trách nhiệm trước pháp luật về hành vi vi phạm quy định tại Quyết định này và các văn bản quy phạm pháp luật liên quan.",
+            "trang_pdf": 12,
+            "sha256_pdf": "d3ea97531e309acf0aa299becb5311e13c914802e6f8d2dfda5fb9c3ca0b1d68"
+          },
+          {
+            "dieu": 17,
+            "noi_dung": "Điều 17. Điều khoản thi hành4 Điều 6, Điều 7 của Quyết định số 02/2026/QĐ-TTg, có hiệu lực kể từ ngày 08 tháng 01 năm 2026 quy định như sau: “Điều 6. Điều khoản chuyển tiếp Đối với hồ sơ đã được cơ quan có thẩm quyền tiếp nhận trước thời điểm Quyết định này có hiệu lực thì được tiếp tục xử lý theo quy định của pháp luật tại thời điểm tiếp nhận hồ sơ. Điều 7. Điều khoản thi hành 1. Quyết định này có hiệu lực thi hành kể từ ngày ký ban hành.",
+            "trang_pdf": 13,
+            "sha256_pdf": "d3ea97531e309acf0aa299becb5311e13c914802e6f8d2dfda5fb9c3ca0b1d68"
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "14-2026-vbhn-qd-bkhcn",
+      "van": "2c363b1c24e697e395f5a96a0fad3a850f9547268ddd8c9ad97a4ce0386ab12b",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -40960,6 +41706,20 @@
             "tu": "64/2026/TT-BNNMT",
             "quan_he": "huong_dan",
             "so_hieu": "146/2025/QH15"
+          },
+          {
+            "tu": "93/2025/TT-BNNMT",
+            "quan_he": "huong_dan",
+            "so_hieu": "146/2025/QH15",
+            "pham_vi": "Luật sửa đổi 15 Luật trong lĩnh vực nông nghiệp và môi trường",
+            "tu_ngay": "2026-01-01"
+          },
+          {
+            "tu": "94/2025/TT-BNNMT",
+            "quan_he": "huong_dan",
+            "so_hieu": "146/2025/QH15",
+            "pham_vi": "Luật sửa đổi, bổ sung một số điều của 15 Luật trong lĩnh vực nông nghiệp và môi trường (các khoản tại Điều 3)",
+            "tu_ngay": "2026-01-01"
           }
         ]
       }
@@ -42353,6 +43113,13 @@
             "so_hieu": "15/2018/NĐ-CP"
           },
           {
+            "tu": "48/2025/TT-BYT",
+            "quan_he": "huong_dan",
+            "so_hieu": "15/2018/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết Luật An toàn thực phẩm",
+            "tu_ngay": "2018-02-02"
+          },
+          {
             "tu": "8881/CHQ-GSQL",
             "quan_he": "huong_dan",
             "so_hieu": "15/2018/NĐ-CP"
@@ -43223,6 +43990,125 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:15-2026-tt-bkhcn",
+      "so_hieu": "15/2026/TT-BKHCN",
+      "loai": "THONG_TU",
+      "ten": "Quy định chi tiết xây dựng, thẩm định và ban hành quy chuẩn kỹ thuật",
+      "co_quan": "BKHCN",
+      "ngay_ban_hanh": "2026-04-09",
+      "hieu_luc_tu": "2026-05-24",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/khung-chat-luong",
+        "kiem-tra-chuyen-nganh/bkhcn"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "68/2006/QH11",
+            "pham_vi": "Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2007-01-01"
+          },
+          {
+            "so_hieu": "35/2018/QH14",
+            "pham_vi": "Luật sửa đổi, bổ sung một số điều của 37 Luật có liên quan đến quy hoạch",
+            "tu_ngay": "2019-01-01"
+          },
+          {
+            "so_hieu": "70/2025/QH15",
+            "pham_vi": "Luật sửa đổi, bổ sung Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2026-01-01"
+          },
+          {
+            "so_hieu": "22/2026/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2026-01-16"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/15-bkhcn.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/15-2026-tt-bkhcn.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (15-bkhcn.pdf, 41 trang, SHA-256 e56f47fb545e2e5448028664ee95252b77a311962a9b06cc753cbd32d03df32f): ban hành ngày 09-04-2026; Điều 13 quy định có hiệu lực thi hành sau 45 ngày kể từ ngày ký (24-05-2026), bãi bỏ TT 26/2019/TT-BKHCN và TT 10/2023/TT-BKHCN (chưa có trong sổ). Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định chi tiết xây dựng, thẩm định và ban hành quy chuẩn kỹ thuật, bao gồm các hoạt động: 1. Lập và phê duyệt kế hoạch xây dựng quy chuẩn kỹ thuật; 2. Xây dựng, thẩm định và ban hành quy chuẩn kỹ thuật; 3. Trình bày và thể hiện nội dung quy chuẩn kỹ thuật; 4. Tổ chức kiểm tra, giám sát việc triển khai xây dựng, ban hành, áp dụng quy chuẩn kỹ thuật.",
+            "trang_pdf": 1,
+            "sha256_pdf": "e56f47fb545e2e5448028664ee95252b77a311962a9b06cc753cbd32d03df32f"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân tỉnh, thành phố và các cơ quan, tổ chức, cá nhân có liên quan đến hoạt động xây dựng, thẩm định và ban hành quy chuẩn kỹ thuật.",
+            "trang_pdf": 1,
+            "sha256_pdf": "e56f47fb545e2e5448028664ee95252b77a311962a9b06cc753cbd32d03df32f"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Trình tự, thủ tục lập và phê duyệt kế hoạch xây dựng quy chuẩn kỹ thuật quốc gia 1. Kế hoạch xây dựng quy chuẩn kỹ thuật quốc gia (sau đây gọi tắt là QCVN) hằng năm: Nội dung của kế hoạch xây dựng QCVN hằng năm bao gồm: căn cứ pháp lý, tên QCVN cần xây dựng sắp xếp theo chuyên ngành, lĩnh vực quy chuẩn kỹ thuật; phạm vi điều chỉnh của quy chuẩn kỹ thuật, loại quy chuẩn kỹ thuật, tên cơ quan biên soạn dự thảo; thời gian thực hiện;",
+            "trang_pdf": 2,
+            "sha256_pdf": "e56f47fb545e2e5448028664ee95252b77a311962a9b06cc753cbd32d03df32f"
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Trình tự, thủ tục lập và phê duyệt kế hoạch năm năm xây dựng quy chuẩn kỹ thuật 1. Lập dự thảo kế hoạch năm năm xây dựng quy chuẩn kỹ thuật a) Việc lập và phê duyệt kế hoạch năm năm xây dựng quy chuẩn kỹ thuật của bộ, cơ quan ngang bộ và Ủy ban nhân dân tỉnh, thành phố được thực hiện vào năm trước năm bắt đầu kế hoạch năm năm.",
+            "trang_pdf": 5,
+            "sha256_pdf": "e56f47fb545e2e5448028664ee95252b77a311962a9b06cc753cbd32d03df32f"
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Trình tự, thủ tục xây dựng, thẩm định và ban hành QCVN 1. Bước 1: thành lập tổ soạn thảo a) Tùy theo điều kiện cụ thể, các bộ, cơ quan ngang bộ thành lập tổ soạn thảo QCVN khi cần thiết hoặc chỉ định cơ quan chuyên môn quản lý chuyên ngành, tổ chức khoa học và công nghệ trực thuộc (sau đây viết tắt là tổ soạn thảo) để xây dựng QCVN.",
+            "trang_pdf": 6,
+            "sha256_pdf": "e56f47fb545e2e5448028664ee95252b77a311962a9b06cc753cbd32d03df32f"
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Trình tự, thủ tục xây dựng, thẩm định và ban hành QCĐP 1. Bước 1: thành lập tổ soạn thảo Căn cứ kế hoạch đã được phê duyệt, Ủy ban nhân dân tỉnh, thành phố thành lập tổ soạn thảo QCĐP hoặc chỉ định cơ quan chủ trì, phối hợp với các cơ quan tham mưu, giúp việc Ủy ban nhân dân tỉnh, thành phố để xây dựng dự thảo QCĐP (sau đây viết tắt là tổ soạn thảo).",
+            "trang_pdf": 9,
+            "sha256_pdf": "e56f47fb545e2e5448028664ee95252b77a311962a9b06cc753cbd32d03df32f"
+          },
+          {
+            "dieu": 9,
+            "noi_dung": "Điều 9. Bố cục quy chuẩn kỹ thuật 1. Quy định chung a) Phạm vi điều chỉnh. b) Đối tượng áp dụng. c) Giải thích từ ngữ (nếu có). d) Tài liệu viện dẫn (nếu có). 2. Quy định về kỹ thuật a) Nội dung quy định kỹ thuật trong quy chuẩn có thể viện dẫn một phần hoặc toàn bộ các QCVN, tiêu chuẩn quốc gia, tiêu chuẩn quốc tế, tiêu chuẩn khu vực, tiêu chuẩn nước ngoài hoặc đưa ra yêu cầu kỹ thuật cụ thể về mức giới hạn của đặc tính",
+            "trang_pdf": 12,
+            "sha256_pdf": "e56f47fb545e2e5448028664ee95252b77a311962a9b06cc753cbd32d03df32f"
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Trình bày quy chuẩn kỹ thuật 1. Kỹ thuật trình bày quy chuẩn kỹ thuật bảo đảm tính hệ thống, hiệu lực pháp lý, không trái với quy định pháp luật và cam kết quốc tế có liên quan. Ngôn ngữ của quy chuẩn kỹ thuật bảo đảm thống nhất, chính xác, phổ thông; cách diễn đạt bảo đảm đơn giản, dễ hiểu. Sử dụng thuật ngữ chuyên môn cần xác định rõ nội dung, được giải thích rõ nghĩa trong quy chuẩn kỹ thuật.",
+            "trang_pdf": 14,
+            "sha256_pdf": "e56f47fb545e2e5448028664ee95252b77a311962a9b06cc753cbd32d03df32f"
+          },
+          {
+            "dieu": 11,
+            "noi_dung": "Điều 11. Hình thức, nội dung kiểm tra, giám sát 1. Bộ Khoa học và Công nghệ thực hiện việc kiểm tra, giám sát việc tổ chức thi hành các quy định của pháp luật về xây dựng, ban hành và áp dụng quy chuẩn kỹ thuật tại các bộ, cơ quan ngang bộ và Ủy ban nhân dân tỉnh, thành phố.",
+            "trang_pdf": 16,
+            "sha256_pdf": "e56f47fb545e2e5448028664ee95252b77a311962a9b06cc753cbd32d03df32f"
+          },
+          {
+            "dieu": 13,
+            "noi_dung": "Điều 13. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành sau 45 ngày kể từ ngày ký. 2. Các Thông tư sau hết hiệu lực kể từ ngày Thông tư này có hiệu lực thi hành: a) Thông tư số 26/2019/TT-BKHCN ngày 26 tháng 12 năm 2019 của Bộ trưởng Bộ Khoa học và Công nghệ quy định chi tiết việc xây dựng, thẩm định và ban hành quy chuẩn kỹ thuật (sau đây viết tắt là Thông tư số 26/2019/TT-BKHCN);",
+            "trang_pdf": 18,
+            "sha256_pdf": "e56f47fb545e2e5448028664ee95252b77a311962a9b06cc753cbd32d03df32f"
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "15-2026-tt-bkhcn",
+      "van": "d893c159541dac871bf2bb330dd79eda851486ccce7dd960df0ef694868a90f4",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:15-tb-tchq-2021",
@@ -47479,6 +48365,15 @@
             "pham_vi": "Khoản 1 Điều 14 và Điều 19",
             "tu_ngay": "2025-07-01",
             "can_cu": "Điều 44 khoản 4 điểm a"
+          }
+        ],
+        "duoc_hop_nhat_boi": [
+          {
+            "tu": "79/2026/VBHN-NĐ-BXD",
+            "quan_he": "hop_nhat",
+            "so_hieu": "161/2024/NĐ-CP",
+            "tu_ngay": "2026-09-15",
+            "pham_vi": "Nghị định gốc về danh mục hàng hóa nguy hiểm và vận chuyển hàng hóa nguy hiểm trên đường bộ (HL 01-01-2025)"
           }
         ]
       }
@@ -54901,6 +55796,15 @@
             "pham_vi": "Sửa đổi, bổ sung điểm b khoản 2, điểm c khoản 3 Điều 9 và thay thế Mẫu văn bản đề nghị cho phép nhập khẩu máy móc, thiết bị đã qua sử dụng tại Phụ lục II bằng Mẫu số 01",
             "tu_ngay": "2026-01-08",
             "can_cu": "Điều 2 và Điều 7 khoản 1 QĐ 02/2026/QĐ-TTg"
+          }
+        ],
+        "duoc_hop_nhat_boi": [
+          {
+            "tu": "14/2026/VBHN-QĐ-BKHCN",
+            "quan_he": "hop_nhat",
+            "so_hieu": "18/2019/QĐ-TTg",
+            "tu_ngay": "2026-08-27",
+            "pham_vi": "Quyết định gốc quy định việc nhập khẩu máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng (ban hành 19-04-2019, HL 15-06-2019)"
           }
         ]
       }
@@ -65924,6 +66828,117 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:20-2026-tt-btc",
+      "so_hieu": "20/2026/TT-BTC",
+      "loai": "THONG_TU",
+      "ten": "Quy định chi tiết một số điều của Luật Thuế thu nhập doanh nghiệp và Nghị định số 320/2025/NĐ-CP ngày 15 tháng 12 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp",
+      "co_quan": "BTC",
+      "ngay_ban_hanh": "2026-03-12",
+      "hieu_luc_tu": "2026-03-12",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "thue/luat-thue"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "320/2025/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết Luật Thuế thu nhập doanh nghiệp",
+            "tu_ngay": "2025-12-15"
+          }
+        ],
+        "thay_the": [
+          {
+            "so_hieu": "78/2014/TT-BTC",
+            "tu_ngay": "2026-03-12",
+            "can_cu": "Điều 10 khoản 6 điểm a TT 20/2026/TT-BTC"
+          }
+        ],
+        "bai_bo": [
+          {
+            "so_hieu": "103/2014/TT-BTC",
+            "pham_vi": "Điều 1, Điều 2, Điều 7, Điều 10, Điều 13 (trừ điểm b.11 khoản 1 Điều 13) và Điều 16 về chính sách thuế TNDN",
+            "tu_ngay": "2026-03-12",
+            "can_cu": "Điều 10 khoản 7 điểm a TT 20/2026/TT-BTC"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/20-btc.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/20-2026-tt-btc.pdf",
+        "raw/ocr/20-2026-tt-btc.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (20-btc.pdf, 22 trang, SHA-256 babcb501e6850d8068b8d608f94d8bccbb47ef4da99f5177616e659bf7912ec1) qua raw/ocr/20-2026-tt-btc.ocr.txt: ban hành và hiệu lực từ ngày 12-03-2026 (áp dụng từ kỳ tính thuế năm 2025, Điều 10 khoản 1); thay thế TT 78/2014/TT-BTC và TT 96/2015/TT-BTC (chưa có trong sổ); bãi bỏ các điều về TNDN tại TT 103/2014/TT-BTC, Điều 6 TT 119/2014/TT-BTC và TT 151/2014/TT-BTC; Luật 67/2025/QH15 chưa có trong sổ. Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định về: wd. Hồ sơ của khoản chi được tính vào chi phí được trừ quy định tại điểm b và điểm c khoản | Điêu 9 của Luật Thuê thu nhập doanh nghiệp. 2. Hồ sơ hưởng ưu đãi thuế đối với các trường hợp quy định tại các điều 4, 13, 14 và 15 của Luật Thuê thu nhập doanh nghiệp.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng _ Thông tư này áp dung đối với các tổ chức, cá nhân có liên quan đến phạm vi điêu chỉnh quy định tại Điêu 1 của Thông tư này.",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Hồ sơ của khoản chỉ được tính vào chỉ phí được trừ quy định tại điểm b và điểm c khoản 1 Điều 9 của Luật Thuế thu nhập doanh nghiệp Các khoản chỉ được tính vào chỉ phí được trừ quy định tại điểm b và điểm c khoản 1 Điều 9 của Luật Thuế thu nhập doanh nghiệp phải có đủ hóa đơn, chứng từ theo quy định và các thành phần hồ sơ. Thanh phan hồ sơ cụ thê như sau:",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Hồ sơ hưởng ưu đãi thuế quy định tại các điều 4, 13, 14 và 15 của Luật Thuế thu nhập doanh nghiệp 1. Thủ tục, hồ sơ được hưởng miễn thuế, giảm thuế, thuế suất ưu đãi, thời gian miễn thuế, giảm thuế thực hiện theo quy định của pháp luật về quản lý thuế.",
+            "trang_pdf": 8
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Thời điểm xác định doanh thu tính thuế thu nhập doanh nghiệp trong một số trường hợp quy định tại điểm c khoản 2 Điều 8 và khoản 3 Điều 12 của Nghị định số 320/2025/NĐ-CP 1. Thời điểm xác định doanh thu tính thuế thu nhập doanh nghiệp trong một sô trường hợp đôi với doanh nghiệp được thành lập theo quy định của pháp luật Việt Nam như sau:",
+            "trang_pdf": 9
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Hồ sơ kê khai và nộp thuế của doanh nghiệp Việt Nam đầu tư ra nước ngoài đối với khoản thu nhập từ dự án đầu tư tại nước ngoài quy định tại khoản 2 Điều 12 của Nghị định số 320/2025/NĐ-CP Hồ sơ kê khai và nộp thuế của doanh nghiệp Việt Nam đầu tư ra nước ngoài đối với khoản thu nhập từ dự án đâu tư tại nước ngoài thực hiện theo quy định tại Thông tư số 80/2021/TT-BTC ngày 29 tháng 9 năm 2021 của Bộ trưởng",
+            "trang_pdf": 9
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Thuế thu nhập doanh nghiệp đối với doanh nghiệp nước ngoài kinh doanh tại Việt Nam quy định tại Điều 2, khoản 4 Điều 3 và khoản 3 Điều 12 của Nghị định số 320/2025/NĐ-CP 1. Quy định tại Điều nay áp dụng đối với doanh nghiệp nước ngoài quy định tại các điểm b2, b3 và b4 khoản 1 Điều 2 của Nghị định số 320/2025/ND- CP (trừ các trường hợp quy định tại khoản 2 Điều này) thuộc các trường hợp sau đây:",
+            "trang_pdf": 10
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Đăng ký số vốn đầu tư để thực hiện dự án đầu tư mở rộng của doanh nghiệp quy định tại Điều 20 của Nghị định số 320/2025/NĐ-CP 1. Khi triển khai thực hiện dự án đầu tư mở rộng, doanh nghiệp có văn bản gửi cơ quan thuế quản lý trực tiếp cùng thời điểm nộp Tờ khai quyết toán thuế thu nhập doanh nghiệp chậm nhất vào năm thực hiện dự án đầu tư mở rộng đề thông báo về số vốn đăng ký đầu tư của dự án đầu tư mở rộng.",
+            "trang_pdf": 16
+          },
+          {
+            "dieu": 9,
+            "noi_dung": "Điều 9. Nghĩa vụ thuế trong trường hợp tài sản cố định đã được hình thành từ nguồn Quỹ phát triển khoa học và công nghệ của doanh nghiệp để phục vụ cho hoạt động nghiên cứu khoa học và công nghệ chưa hết hao mòn mà được doanh nghiệp chuyên giao cho hoạt động sản xuất, kinh doanh của doanh nghiệp và mẫu Báo cáo trích lập, sử dụng Quỹ phát triển khoa học và công nghệ của doanh nghiệp quy định tại khoản 4 Điều 22 của Nghị định số 320/2025/NĐ-CP",
+            "trang_pdf": 16
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành từ ngày 12 tháng 3 năm 2026 và áp dụng ké từ ky tính thuế năm 2025.",
+            "trang_pdf": 17
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "20-2026-tt-btc",
+      "van": "b9b63f9badb738c42795d6340a82905c9bf89c7b6b8cfaa1c489259a4cdc851b",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:20-2026-vbhn-tt-byt",
       "so_hieu": "20/2026/VBHN-TT-BYT",
       "so_hieu_khac": [
@@ -69540,6 +70555,78 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:21-2026-tt-bkhcn",
+      "so_hieu": "21/2026/TT-BKHCN",
+      "loai": "THONG_TU",
+      "ten": "Sửa đổi, bổ sung một số điều của các Thông tư để phân cấp, cắt giảm, đơn giản hóa thủ tục hành chính trong lĩnh vực viễn thông thuộc phạm vi quản lý nhà nước của Bộ Khoa học và Công nghệ",
+      "co_quan": "BKHCN",
+      "ngay_ban_hanh": "2026-05-20",
+      "hieu_luc_tu": "2026-05-20",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bkhcn"
+      ],
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/21-bkhcn.pdf",
+          "truy_cap": "2026-12-10"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/21-2026-tt-bkhcn.pdf",
+        "raw/ocr/21-2026-tt-bkhcn.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (21-bkhcn.pdf, 10 trang, SHA-256 a800ca4625fecad17c1644b7f5e8e862ec8d34cf9d843545047bf5d4e16635e3) qua raw/ocr/21-2026-tt-bkhcn.ocr.txt và Cổng TTĐT Chính phủ (chinhphu.vn): ban hành và hiệu lực chung từ ngày ký 20-05-2026 (riêng thẩm quyền giải quyết TTHC tại Điều 1, 2, 4, 5 có hiệu lực từ 29-05-2026, Điều 7). Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Sửa déi, bỗ sung một số điều của Thông tư số 08/2013/TT- BTTTT ngày 26 tháng 3 năm 2013 của Bộ trưởng Bộ Thông tin và Truyền thông quy định về quản lý chất lượng dịch vụ viễn thông 1. Sửa đổi, bỗ sung lời dẫn Điều 4 như sau: “Doanh nghiệp viễn thông được cơ quan nhà nước có thầm quyền cấp giấy phép kinh doanh dịch vụ viễn thông có trách nhiệm:” 2. Sửa đồi, bổ sung lời dẫn Điều 6 như sau:",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Sửa doi, bỗ sung một số điều của Thông tư số 07/2015/TT- BTTTT ngày 24 tháng 3 năm 2015 của Bộ trưởng Bộ Thông tin và Truyền thông quy định về kết nối viễn thông 1. Sửa đổi, bé sung khoản 1 Điều 8 như sau:",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Sửa déi, bo sung một s số điều của Thông tư số 07/2020/TT- BTTTT ngày 13 tháng 4 năm 2020 của Bộ trưởng Bộ l1 tin và Truyền thông quy định về kiểm định thiết bị viễn thông, đài vô tuyến điện 1. Sửa đổi, bỗ sung khoản 3, khoản 4 và khoản 5 Điều 7 như sau: a) Sửa đôi, bổ sung khoản 3 như sau:",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Sửa đổi, bổ sung một số điều của Thông tư số 33/2020/TT- BTTTT ngày 04 thang 11 năm 2020 của Bộ trưởng Bộ Thông tin và Truyền thông sửa đổi, bỗ sung một số điều của Thông tư số 08/2013/TT-BTTTT ngày 26 tháng 3 năm 2013 của Bộ trưởng Bộ Thông tin và Truyền thông quy định về quản lý chất lượng dịch vụ viễn thông 1. Sửa đổi, bố sung khoản 1 Điều 1 như sau: “1. Sửa đổi, bổ sung khoản 1 Điều 5 như sau:",
+            "trang_pdf": 3
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Sửa đổi, bổ sung một số điều của Thông tư số 13/2025/TT- BKHCN ngày 16 tháng 7 năm 2025 của Bộ trưởng Bộ Khoa học và Công nghệ quy định việc phân cấp thẩm quyền cấp, gia hạn, cấp lại, sửa đỗi, bố sung, thu hồi giấy phép viễn thông, yêu cầu chấm dứt hoạt động cung cấp dịch vụ viễn thông 1. Sửa đổi, bổ sung Điều 1 như sau: “Điều 1. Phạm vi điều chỉnh",
+            "trang_pdf": 4
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Điêu khoản chuyên tiêp Việc giải quyết các hồ sơ thủ tục hành chính đã được tiếp nhận hoặc đã có dâu xác nhận của đơn vi bưu chính trước ngày Thông tư này có hiệu lực thi hành thì tiếp tục thực hiện theo các quy định của pháp luật đang có hiệu lực tại thời điêm tiêp nhận hô sơ.",
+            "trang_pdf": 5
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Điều khoản thi hành 1. Thông tư này có hiệu lực thi hành kê từ ngày ký, trừ trường hợp quy định tại khoản 2 Điều này. 2. Tham quyền giải quyết các thủ tục hành chính quy định tại Điều 1, Điều 2, Điêu 4 và Điêu 5 Thông tư này có hiệu lực kê từ ngày 29 thang 5 năm 2026. 3. Cục trưởng Cục Viễn thông có trách nhiệm:",
+            "trang_pdf": 5
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "21-2026-tt-bkhcn",
+      "van": "e5c254bf41900bbc6ecec14fb71f9e51eaf02df703b737a0627dffe779ae9321",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:21-tb-tchq-2019",
@@ -74173,9 +75260,23 @@
             "so_hieu": "22/2026/NĐ-CP"
           },
           {
+            "tu": "13/2026/TT-BKHCN",
+            "quan_he": "huong_dan",
+            "so_hieu": "22/2026/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2026-01-16"
+          },
+          {
             "tu": "14/2026/TT-BKHCN",
             "quan_he": "huong_dan",
             "so_hieu": "22/2026/NĐ-CP"
+          },
+          {
+            "tu": "15/2026/TT-BKHCN",
+            "quan_he": "huong_dan",
+            "so_hieu": "22/2026/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2026-01-16"
           },
           {
             "tu": "36/2026/TT-BCT",
@@ -86660,6 +87761,13 @@
             "tu": "01/2026/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "26/2026/NĐ-CP"
+          },
+          {
+            "tu": "05/2026/TT-BYT",
+            "quan_he": "huong_dan",
+            "so_hieu": "26/2026/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết Luật Hóa chất về quản lý hoạt động hóa chất và hóa chất nguy hiểm trong sản phẩm, hàng hóa",
+            "tu_ngay": "2026-01-17"
           }
         ]
       }
@@ -102717,7 +103825,17 @@
       "slug": "320-2025-nd-cp",
       "van": "502699a4572260abea39a7f2918722b41a2a0a3fd1b969c29b8352baf16cfe61",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "20/2026/TT-BTC",
+            "quan_he": "huong_dan",
+            "so_hieu": "320/2025/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết Luật Thuế thu nhập doanh nghiệp",
+            "tu_ngay": "2025-12-15"
+          }
+        ]
+      }
     },
     {
       "id": "vb:3207-tb-tchq-2018",
@@ -109763,9 +110881,23 @@
       "quan_he_nguoc": {
         "duoc_huong_dan_boi": [
           {
+            "tu": "13/2026/TT-BKHCN",
+            "quan_he": "huong_dan",
+            "so_hieu": "35/2018/QH14",
+            "pham_vi": "Luật sửa đổi, bổ sung một số điều của 37 Luật có liên quan đến quy hoạch",
+            "tu_ngay": "2019-01-01"
+          },
+          {
             "tu": "14/2026/TT-BKHCN",
             "quan_he": "huong_dan",
             "so_hieu": "35/2018/QH14"
+          },
+          {
+            "tu": "15/2026/TT-BKHCN",
+            "quan_he": "huong_dan",
+            "so_hieu": "35/2018/QH14",
+            "pham_vi": "Luật sửa đổi, bổ sung một số điều của 37 Luật có liên quan đến quy hoạch",
+            "tu_ngay": "2019-01-01"
           },
           {
             "tu": "36/2026/TT-BCT",
@@ -109778,6 +110910,13 @@
             "tu": "74/2026/TT-BNNMT",
             "quan_he": "huong_dan",
             "so_hieu": "35/2018/QH14"
+          },
+          {
+            "tu": "93/2025/TT-BNNMT",
+            "quan_he": "huong_dan",
+            "so_hieu": "35/2018/QH14",
+            "pham_vi": "Luật sửa đổi Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2019-01-01"
           }
         ]
       }
@@ -120762,6 +121901,74 @@
       }
     },
     {
+      "id": "vb:39-2026-tt-btc",
+      "so_hieu": "39/2026/TT-BTC",
+      "loai": "THONG_TU",
+      "ten": "Quy định mức thu, chế độ thu, nộp phí, lệ phí áp dụng tại cảng, bến thủy nội địa",
+      "co_quan": "BTC",
+      "ngay_ban_hanh": "2026-03-31",
+      "hieu_luc_tu": "2026-04-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "hai-quan/thu-tuc",
+        "thue/luat-thue"
+      ],
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/39-btc.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/39-2026-tt-btc.pdf",
+        "raw/ocr/39-2026-tt-btc.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (39-btc.pdf, 6 trang, SHA-256 42ee2c2a7aaad1a574e1297ee8736309ab7578a002c8b347b02227b65a3c6440) qua raw/ocr/39-2026-tt-btc.ocr.txt: ban hành ngày 31-03-2026; Điều 6 khoản 1 quy định có hiệu lực từ ngày 01-04-2026 và thay thế TT 248/2016/TT-BTC (chưa có trong sổ). Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Pham vi điều chỉnh và đối tượng áp dụng 1. Thông tư này quy định đối tượng chịu phí, lệ phí, t6 chức thu phí, lệ phi, đối tượng được miền phí, lệ phí, mức thu, chế độ thu, nộp phí, lệ phí áp dụng tại cảng, bến thủy nội địa (bao gom cả cảng, bén thủy nội địa chuyên dùng) bao gồm: phí trọng tải tàu, thuyền; phí trình báo đường thủy nội địa; phí bảo đảm hàng hải thu đối với tàu biển: lệ phí ra, vào cảng, bến thủy nội địa.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng chịu phí, lệ phí và tổ chức thu phí, lệ phí 1. Đối tượng chịu phí, lệ phi áp dụng tại cảng, bến thủy nội địa là các phương tiện thủy nội địa, thủy phi cơ, phương tiện thủy nước ngoài, tàu biên (sau đây gọi là phương tiện) ra, vào hoạt động tại các cảng, bến thủy nội địa da được cơ quan có thâm quyên công bố hoạt động, trừ trường hợp không thu phí, lệ phí quy định tại khoản 2 Điều này và đối tượng được miễn phí, lệ phí quy định",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Đối tượng được miễn phí, lệ phí Miễn phí, lệ phí áp dụng tại cảng, bến thủy nội địa đối với các trường hợp sau: 1. Phương tiện thuộc Bộ Quốc phòng và Bộ Công an sử dụng vào mục dich quốc phòng, an ninh (trừ các phương tiện sử dụng vào hoạt động kinh tế); phương tiện của cơ quan hải quan đang làm nhiệm vụ; phương tiện của cảng vụ đường thủy nội địa, cảng vụ hàng hải, cơ quan quản lý nhà nước khác khi thực hiện công vụ.",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Mức thu phí, lệ phí 1. Mức thu phí, lệ phí áp dụng tại cảng, bến thủy nội địa như sau: Số thứ by Nội dung khoản thu Mức thu 1 | Phí trọng tải tàu, thuyền 165 déng/tan a) | Lượt vào (ké cả có tải, không tải) trọng tải toàn phân 165 déng/tan b) | Lượt ra (kê cả có tải, không tai) trọng tải toàn phân 2 Lệ phí ra, vào cảng, bến thủy nội địa a) | Phương tiện chở hàng có trọng tải toàn phan từ 10 tắn đến 50| 5.000 - tân đông/chuyên",
+            "trang_pdf": 3
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Khai, thu, nộp phí, lệ phí và quyết toán phí 1. Tổ chức thu phí, lệ phí nộp 100% số tiền phí, lệ phí thu được vào ngân sách nhà nước theo chương, tiêu mục của Mục lục ngân sách nhà nước hiện hành. Nguồn chỉ phí trang trải cho việc thu phí, lệ phí được ngân sách nhà nước bố trí trong dự toán của tô chức thu phí, lệ phí theo chê độ, định mức chi ngân sách nhà nước theo quy định của pháp luật.",
+            "trang_pdf": 5
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Hiệu lực thi hành 1. Thông tu này có hiệu lực kể từ ngày 01 tháng 4 năm 2026 va thay thé Thông tư số 248/2016/TT-BTC ngày 11 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính quy định mức thu, chế độ thu, nộp, quan lý và sử dụng phí, lệ phí áp dụng tại cảng, bến thủy nội địa.",
+            "trang_pdf": 5
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "39-2026-tt-btc",
+      "van": "019609959a57bbb10415b1d158865ee24bac3a3ca244921704be170ca2a0c712",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:3903-tb-tchq-2023",
       "so_hieu": "3903/TB-TCHQ/2023",
       "loai": "THONG_BAO",
@@ -131457,6 +132664,88 @@
       }
     },
     {
+      "id": "vb:44-2025-tt-bnnmt",
+      "so_hieu": "44/2025/TT-BNNMT",
+      "loai": "THONG_TU",
+      "ten": "Ban hành quy chuẩn kỹ thuật quốc gia về ngưỡng chất thải nguy hại",
+      "co_quan": "BNNMT",
+      "ngay_ban_hanh": "2025-08-06",
+      "hieu_luc_tu": "2026-02-09",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bnnmt"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "68/2006/QH11",
+            "pham_vi": "Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2007-01-01"
+          },
+          {
+            "so_hieu": "70/2025/QH15",
+            "pham_vi": "Luật sửa đổi Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2026-01-01"
+          },
+          {
+            "so_hieu": "72/2020/QH14",
+            "pham_vi": "Luật Bảo vệ môi trường",
+            "tu_ngay": "2022-01-01"
+          },
+          {
+            "so_hieu": "127/2007/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2007-09-01"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/8/44-bnnmt.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/44-2025-tt-bnnmt.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (44-bnnmt.pdf, 38 trang, SHA-256 a9e47b6143605e57350e23570b5fa796388ed33d22fccb6995e98862fb02ce4e): ban hành ngày 06-08-2025; Điều 2 quy định có hiệu lực từ ngày 09-02-2026, ban hành QCVN 07:2025/BNNMT thay thế QCVN 07:2009/BTNMT và QCVN 50:2013/BTNMT. Đang còn hiệu lực. Tiếp tục có hiệu lực độc lập theo Luật Tiêu chuẩn và quy chuẩn kỹ thuật 68/2006/QH11 sửa đổi bởi 70/2025/QH15 sau khi NĐ 127/2007/NĐ-CP hết hiệu lực và được thay thế bởi NĐ 22/2026/NĐ-CP.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về ngưỡng chất thải nguy hại (QCVN 07:2025/BNNMT).",
+            "trang_pdf": 1,
+            "sha256_pdf": "a9e47b6143605e57350e23570b5fa796388ed33d22fccb6995e98862fb02ce4e"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 09 tháng 02 năm 2026. 2. Các quy chuẩn kỹ thuật quốc gia sau đây hết hiệu lực thi hành kể từ ngày Thông tư này có hiệu lực thi hành, trừ trường hợp quy định tại Điều 3 Thông tư này: a) QCVN 07:2009/BTNMT - Quy chuẩn kỹ thuật quốc gia về ngưỡng chất thải nguy hại ban hành kèm theo Thông tư số 25/2009/TT-BTNMT ngày 16 tháng 11 năm 2009 của Bộ trưởng Bộ Tài nguyên và Môi",
+            "trang_pdf": 1,
+            "sha256_pdf": "a9e47b6143605e57350e23570b5fa796388ed33d22fccb6995e98862fb02ce4e"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Điều khoản chuyển tiếp 1. Các vụ việc đang triển khai phân định, phân loại chất thải theo quy định của pháp luật trước ngày Thông tư này có hiệu lực thi hành được tiếp tục áp dụng theo quy chuẩn kỹ thuật quốc gia tương ứng: QCVN 07:2009/BTNMT, QCVN 50:2013/BTNMT cho đến hết thời điểm xử lý vụ việc theo quy định của pháp luật.",
+            "trang_pdf": 2,
+            "sha256_pdf": "a9e47b6143605e57350e23570b5fa796388ed33d22fccb6995e98862fb02ce4e"
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Tổ chức thực hiện 1. Bộ, cơ quan ngang bộ, Ủy ban nhân dân các cấp, Sở Nông nghiệp và Môi trường các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này. 2. Trong quá trình thực hiện Thông tư này, nếu phát sinh vướng mắc, cơ quan, tổ chức, cá nhân kịp thời phản ánh bằng văn bản về Bộ Nông nghiệp và Môi trường để được xem xét, giải quyết./.",
+            "trang_pdf": 2,
+            "sha256_pdf": "a9e47b6143605e57350e23570b5fa796388ed33d22fccb6995e98862fb02ce4e"
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "44-2025-tt-bnnmt",
+      "van": "5970935f4204cdb383283729cd7de9293ecc2e0994f65f550573b000d24ac5d3",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:44-2026-tt-bnnmt",
       "so_hieu": "44/2026/TT-BNNMT",
       "so_hieu_khac": [
@@ -136889,6 +138178,79 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:48-2025-tt-byt",
+      "so_hieu": "48/2025/TT-BYT",
+      "loai": "THONG_TU",
+      "ten": "Quy định việc phân cấp thực hiện một số nhiệm vụ và giải quyết thủ tục hành chính trong lĩnh vực an toàn thực phẩm thuộc thẩm quyền của Bộ Y tế",
+      "co_quan": "BYT",
+      "ngay_ban_hanh": "2025-12-30",
+      "hieu_luc_tu": "2025-12-30",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/an-toan-thuc-pham",
+        "kiem-tra-chuyen-nganh/byt"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "55/2010/QH12",
+            "pham_vi": "Luật An toàn thực phẩm",
+            "tu_ngay": "2011-07-01"
+          },
+          {
+            "so_hieu": "15/2018/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết Luật An toàn thực phẩm",
+            "tu_ngay": "2018-02-02"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/48-byt.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/48-2025-tt-byt.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (48-byt.pdf, 3 trang, SHA-256 0aff9eeae8278c78a335608a8168204c2f13ef6711b55e0cf8381dfb0759ae2e): ban hành ngày 30-12-2025; Điều 3 quy định có hiệu lực thi hành kể từ ngày 30-12-2025. Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư quy định việc phân cấp thực hiện một số nhiệm vụ và giải quyết một số thủ tục hành chính trong lĩnh vực an toàn thực phẩm thuộc thẩm quyền của Bộ Y tế.",
+            "trang_pdf": 1,
+            "sha256_pdf": "0aff9eeae8278c78a335608a8168204c2f13ef6711b55e0cf8381dfb0759ae2e"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Phân cấp thực hiện một số nhiệm vụ và giải quyết một số thủ tục hành chính trong lĩnh vực an toàn thực phẩm thuộc thẩm quyền của Bộ Y tế cho Cục An toàn thực phẩm",
+            "trang_pdf": 1,
+            "sha256_pdf": "0aff9eeae8278c78a335608a8168204c2f13ef6711b55e0cf8381dfb0759ae2e"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Hiệu lực thi hành Thông tư này có hiệu lực thi hành kể từ ngày 30 tháng 12 năm 2025.",
+            "trang_pdf": 3,
+            "sha256_pdf": "0aff9eeae8278c78a335608a8168204c2f13ef6711b55e0cf8381dfb0759ae2e"
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Tổ chức thực hiện Các ông/bà: Chánh Văn phòng Bộ; Vụ trưởng Vụ Tổ chức cán bộ; Cục trưởng Cục An toàn thực phẩm và cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thực hiện Thông tư này. Trong quá trình thực hiện, nếu có khó khăn, vướng mắc; đề nghị cơ quan, tổ chức, cá nhân, phản ánh về Bộ Y tế (Cục An toàn thực phẩm) để kịp thời hướng dẫn, giải quyết./.",
+            "trang_pdf": 3,
+            "sha256_pdf": "0aff9eeae8278c78a335608a8168204c2f13ef6711b55e0cf8381dfb0759ae2e"
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "48-2025-tt-byt",
+      "van": "832e53f9bcb6ef2429bb0c9ee69b0bd4f4f0b5555a767ff552e29594f25d5e5d",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:48-2026-tt-bct",
@@ -146249,6 +147611,13 @@
             "so_hieu": "55/2010/QH12"
           },
           {
+            "tu": "48/2025/TT-BYT",
+            "quan_he": "huong_dan",
+            "so_hieu": "55/2010/QH12",
+            "pham_vi": "Luật An toàn thực phẩm",
+            "tu_ngay": "2011-07-01"
+          },
+          {
             "tu": "59/2026/TT-BYT",
             "quan_he": "huong_dan",
             "so_hieu": "55/2010/QH12"
@@ -147597,6 +148966,84 @@
       "ghi_chu": "Nạp từ nhu cầu khách tra (issue [miss] #413). Mắt xích cốt lõi trong chuỗi thủ tục hải quan hàng bưu chính (49/2015) và chuyển phát nhanh quốc tế (191/2015).",
       "slug": "56-2019-tt-btc",
       "van": "7c0ea4247cfc79734304f5b68bbbf4ed7101a9a918bfe2283edbde13bbb96e8a",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:56-2023-nd-cp",
+      "so_hieu": "56/2023/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 96/2016/NĐ-CP ngày 01 tháng 7 năm 2016 quy định điều kiện về an ninh, trật tự đối với một số ngành, nghề đầu tư kinh doanh có điều kiện, Nghị định số 99/2016/NĐ-CP ngày 01 tháng 7 năm 2016 về quản lý và sử dụng con dấu, Nghị định số 137/2020/NĐ-CP ngày 27 tháng 11 năm 2020 quy định về quản lý, sử dụng pháo",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2023-07-24",
+      "hieu_luc_tu": "2023-08-15",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bca"
+      ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "96/2016/NĐ-CP",
+            "pham_vi": "Sửa đổi, bổ sung một số điều về điều kiện an ninh, trật tự đối với một số ngành, nghề đầu tư kinh doanh có điều kiện",
+            "tu_ngay": "2023-08-15",
+            "can_cu": "Điều 1 Nghị định 56/2023/NĐ-CP"
+          },
+          {
+            "so_hieu": "137/2020/NĐ-CP",
+            "pham_vi": "Sửa đổi, bổ sung một số điều về quản lý, sử dụng pháo",
+            "tu_ngay": "2023-08-15",
+            "can_cu": "Điều 3 Nghị định 56/2023/NĐ-CP"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/7/56-cp.signed.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/56-2023-nd-cp.pdf",
+        "raw/ocr/56-2023-nd-cp.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (56-cp.signed.pdf, 32 trang, SHA-256 601fa0aef204c800c7b91562218812713a4497157618fe1e4ba86af4c438dd14) qua raw/ocr/56-2023-nd-cp.ocr.txt: ban hành ngày 24-07-2023; Điều 4 khoản 1 quy định có hiệu lực thi hành từ ngày 15-08-2023; sửa đổi NĐ 96/2016/NĐ-CP, NĐ 99/2016/NĐ-CP (chưa có trong sổ) và NĐ 137/2020/NĐ-CP. Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Sửa déi, bỗ sung một số điều của Nghị định số 26/2016/NĐ- CP ngay 01 tháng 7 nam 2016 quy định điều kiện về an ninh, trật tự đối với một số ngành, nghề đầu tư kinh doanh có điều kiện (sau đây viết gọn là Nghị định số 96/2016/NĐ-CP) 1. Sửa đổi, bổ sung Điều 9 như sau: “Điều 9. Điều kiện về an ninh, trật tự đếi với kinh doanh dịch vụ cam đồ",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Sửa đỗi, bỗ sung một số điều của Nghị định số 99/2016/NĐ-CP ngày 01 tháng 7 năm 2016 về quản lý và sử dụng con dấu (sau đây viết gọn là Nghị định số 99/2016/NĐ-CP) 1. Sửa đổi, bổ sung khoản 12 Điều 3 như sau:",
+            "trang_pdf": 5
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Sửa đổi, bd sung một số điều của Nghị định số 137/2020/NĐ-CP ngày 27 tháng 11 năm 2020 về quản lý, sử dụng pháo (sau đây viết gọn là Nghị định số 137/2020/NĐ-CP) 1. Sửa đổi, bỗ sung khoản 4 Điều 10 như sau: “4. Thủ tục cấp giấy phép xuất khẩu, nhập khẩu pháo hoa nỗ, thuốc pháo nỗ và thiết bị, phụ kiện bắn pháo hoa nỗ, gồm:",
+            "trang_pdf": 7
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Hiệu lực thi hành và quy định chuyén tiếp 1. Nghị định này có hiệu lực thi hành từ ngày 15 tháng 8 năm 2023. 2. Giấy chứng nhận đủ điều kiện về an ninh, trật tự và chứng chỉ nghiệp vụ bảo vệ đã được cấp trước ngày Nghị định này có hiệu lực thi hành vần tiêp tục có giá trị sử dụng: trường hợp cấp đổi, cấp lại sau ngày Nghị định này co hiệu lực thi hành thì thực hiện theo quy định tại Nghị định này.",
+            "trang_pdf": 14
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Trách nhiệm thi hành Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này và thực hiện công bố thủ tục hành chính theo quy định thuộc phạm vi chức năng quản lý của mình.",
+            "trang_pdf": 15
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "56-2023-nd-cp",
+      "van": "d53e90013f2feaa6cdbde2301e203f319a36a6db28409714ca51c16f2cdb6c56",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -152254,7 +153701,17 @@
       "slug": "60-2023-nd-cp",
       "van": "ddffd62ac8294b3cb664c4ed38dd6f47b607a493224cd1d288f4478b8a08db4b",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "duoc_hop_nhat_boi": [
+          {
+            "tu": "127/2026/VBHN-NĐ-BXD",
+            "quan_he": "hop_nhat",
+            "so_hieu": "60/2023/NĐ-CP",
+            "tu_ngay": "2026-10-02",
+            "pham_vi": "Nghị định gốc về kiểm tra, chứng nhận CLATKT và BVMT ô tô nhập khẩu và linh kiện nhập khẩu theo các điều ước quốc tế (HL 01-10-2023)"
+          }
+        ]
+      }
     },
     {
       "id": "vb:60-2026-tt-byt",
@@ -160249,9 +161706,23 @@
             "so_hieu": "68/2006/QH11"
           },
           {
+            "tu": "13/2026/TT-BKHCN",
+            "quan_he": "huong_dan",
+            "so_hieu": "68/2006/QH11",
+            "pham_vi": "Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2007-01-01"
+          },
+          {
             "tu": "14/2026/TT-BKHCN",
             "quan_he": "huong_dan",
             "so_hieu": "68/2006/QH11"
+          },
+          {
+            "tu": "15/2026/TT-BKHCN",
+            "quan_he": "huong_dan",
+            "so_hieu": "68/2006/QH11",
+            "pham_vi": "Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2007-01-01"
           },
           {
             "tu": "20/2022/TT-BCT",
@@ -160271,6 +161742,13 @@
             "tu_ngay": "2007-01-01"
           },
           {
+            "tu": "44/2025/TT-BNNMT",
+            "quan_he": "huong_dan",
+            "so_hieu": "68/2006/QH11",
+            "pham_vi": "Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2007-01-01"
+          },
+          {
             "tu": "68/2026/TT-BNNMT",
             "quan_he": "huong_dan",
             "so_hieu": "68/2006/QH11"
@@ -160284,6 +161762,13 @@
             "tu": "78/2026/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "68/2006/QH11"
+          },
+          {
+            "tu": "93/2025/TT-BNNMT",
+            "quan_he": "huong_dan",
+            "so_hieu": "68/2006/QH11",
+            "pham_vi": "Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2007-01-01"
           }
         ]
       }
@@ -161315,6 +162800,13 @@
             "tu_ngay": "2026-01-01"
           },
           {
+            "tu": "05/2026/TT-BYT",
+            "quan_he": "huong_dan",
+            "so_hieu": "69/2025/QH15",
+            "pham_vi": "Luật Hóa chất năm 2025 (khoản 4 Điều 15 và khoản 2 Điều 31)",
+            "tu_ngay": "2026-01-01"
+          },
+          {
             "tu": "24/2026/NĐ-CP",
             "quan_he": "huong_dan",
             "so_hieu": "69/2025/QH15"
@@ -162255,9 +163747,23 @@
       "quan_he_nguoc": {
         "duoc_huong_dan_boi": [
           {
+            "tu": "13/2026/TT-BKHCN",
+            "quan_he": "huong_dan",
+            "so_hieu": "70/2025/QH15",
+            "pham_vi": "Luật sửa đổi, bổ sung Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2026-01-01"
+          },
+          {
             "tu": "14/2026/TT-BKHCN",
             "quan_he": "huong_dan",
             "so_hieu": "70/2025/QH15"
+          },
+          {
+            "tu": "15/2026/TT-BKHCN",
+            "quan_he": "huong_dan",
+            "so_hieu": "70/2025/QH15",
+            "pham_vi": "Luật sửa đổi, bổ sung Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2026-01-01"
           },
           {
             "tu": "36/2026/TT-BCT",
@@ -162267,9 +163773,23 @@
             "tu_ngay": "2026-01-01"
           },
           {
+            "tu": "44/2025/TT-BNNMT",
+            "quan_he": "huong_dan",
+            "so_hieu": "70/2025/QH15",
+            "pham_vi": "Luật sửa đổi Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2026-01-01"
+          },
+          {
             "tu": "74/2026/TT-BNNMT",
             "quan_he": "huong_dan",
             "so_hieu": "70/2025/QH15"
+          },
+          {
+            "tu": "93/2025/TT-BNNMT",
+            "quan_he": "huong_dan",
+            "so_hieu": "70/2025/QH15",
+            "pham_vi": "Luật sửa đổi Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2026-01-01"
           }
         ]
       }
@@ -163431,6 +164951,15 @@
             "pham_vi": "Chương X, Phụ lục II và Phụ lục III",
             "tu_ngay": "2026-07-01",
             "can_cu": "Điều 6 khoản 3 điểm c TT 49/2026/TT-BXD"
+          }
+        ],
+        "duoc_hop_nhat_boi": [
+          {
+            "tu": "80/2026/VBHN-TT-BXD",
+            "quan_he": "hop_nhat",
+            "so_hieu": "71/2025/TT-BXD",
+            "tu_ngay": "2026-09-16",
+            "pham_vi": "Thông tư sửa đổi, bổ sung một số điều cắt giảm, đơn giản hóa TTHC lĩnh vực đăng kiểm thuộc Bộ Xây dựng (HL 31-12-2025)"
           }
         ]
       }
@@ -165092,6 +166621,13 @@
             "tu": "396/2026/NĐ-CP",
             "quan_he": "huong_dan",
             "so_hieu": "72/2020/QH14"
+          },
+          {
+            "tu": "44/2025/TT-BNNMT",
+            "quan_he": "huong_dan",
+            "so_hieu": "72/2020/QH14",
+            "pham_vi": "Luật Bảo vệ môi trường",
+            "tu_ngay": "2022-01-01"
           },
           {
             "tu": "83/2026/NĐ-CP",
@@ -169762,7 +171298,17 @@
       "slug": "78-2014-tt-btc",
       "van": "ed91918fcfa40c8280bfa9c8adbf21fdf06a96f14f4620683fc51f5e615fd4fe",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "bi_thay_the_boi": [
+          {
+            "tu": "20/2026/TT-BTC",
+            "quan_he": "thay_the",
+            "so_hieu": "78/2014/TT-BTC",
+            "tu_ngay": "2026-03-12",
+            "can_cu": "Điều 10 khoản 6 điểm a TT 20/2026/TT-BTC"
+          }
+        ]
+      }
     },
     {
       "id": "vb:78-2019-qh14",
@@ -169954,6 +171500,13 @@
             "quan_he": "huong_dan",
             "so_hieu": "78/2025/QH15",
             "pham_vi": "Luật sửa đổi, bổ sung Luật Chất lượng sản phẩm, hàng hóa",
+            "tu_ngay": "2026-01-01"
+          },
+          {
+            "tu": "93/2025/TT-BNNMT",
+            "quan_he": "huong_dan",
+            "so_hieu": "78/2025/QH15",
+            "pham_vi": "Luật sửa đổi Luật Chất lượng sản phẩm, hàng hóa",
             "tu_ngay": "2026-01-01"
           }
         ]
@@ -170449,6 +172002,116 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:79-2026-vbhn-nd-bxd",
+      "so_hieu": "79/2026/VBHN-NĐ-BXD",
+      "so_hieu_khac": [
+        "79/VBHN-BXD"
+      ],
+      "loai": "VAN_BAN_HOP_NHAT",
+      "ten": "Nghị định quy định danh mục hàng hóa nguy hiểm, vận chuyển hàng hóa nguy hiểm và trình tự, thủ tục cấp giấy phép, cấp giấy chứng nhận hoàn thành chương trình tập huấn cho người lái xe hoặc người áp tải vận chuyển hàng hóa nguy hiểm trên đường bộ",
+      "co_quan": "BXD",
+      "ngay_ban_hanh": "2026-09-15",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bxd"
+      ],
+      "quan_he": {
+        "hop_nhat": [
+          {
+            "so_hieu": "161/2024/NĐ-CP",
+            "tu_ngay": "2026-09-15",
+            "pham_vi": "Nghị định gốc về danh mục hàng hóa nguy hiểm và vận chuyển hàng hóa nguy hiểm trên đường bộ (HL 01-01-2025)"
+          },
+          {
+            "so_hieu": "105/2025/NĐ-CP",
+            "tu_ngay": "2026-09-15",
+            "pham_vi": "Nghị định quy định chi tiết Luật PCCC và CNCH sửa đổi một số quy định vận chuyển hàng hóa nguy hiểm (HL 01-07-2025)"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/79-vbhn-bxd.signed.pdf",
+          "truy_cap": "2026-12-10"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/79-2026-vbhn-nd-bxd.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (79-vbhn-bxd.signed.pdf, 25 trang, SHA-256 8a676a13d5364d35304e4b6fb762f500c0cba5e97a04ab09c3732f7db3077760): xác thực ngày 15-09-2026; hợp nhất NĐ 161/2024/NĐ-CP và NĐ 105/2025/NĐ-CP. Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh 1. Nghị định này quy định Danh mục hàng hóa nguy hiểm, việc vận chuyển hàng hóa nguy hiểm, cấp giấy phép vận chuyển hàng hóa nguy hiểm bằng phương tiện giao thông cơ giới đường bộ, cấp giấy chứng nhận hoàn thành chương trình tập huấn cho người lái xe hoặc người áp tải vận chuyển hàng hóa nguy hiểm bằng phương tiện giao thông cơ giới đường bộ.",
+            "trang_pdf": 2,
+            "sha256_pdf": "8a676a13d5364d35304e4b6fb762f500c0cba5e97a04ab09c3732f7db3077760"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng Nghị định này áp dụng với tổ chức, cá nhân Việt Nam và nước ngoài liên quan đến việc vận chuyển hàng hoá nguy hiểm bằng phương tiện giao thông cơ giới đường bộ trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam.",
+            "trang_pdf": 2,
+            "sha256_pdf": "8a676a13d5364d35304e4b6fb762f500c0cba5e97a04ab09c3732f7db3077760"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Giải thích từ ngữ Trong Nghị định này, các từ ngữ dưới đây được hiểu như sau: “Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 02 năm 2025; Căn cứ Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ ngày 29 tháng 11 năm 2024; Theo đề nghị của Bộ trưởng Bộ Công an; Chính phủ ban hành Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ.”",
+            "trang_pdf": 2,
+            "sha256_pdf": "8a676a13d5364d35304e4b6fb762f500c0cba5e97a04ab09c3732f7db3077760"
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Tập huấn an toàn hàng hóa nguy hiểm 1. Tổ chức tập huấn an toàn hàng hóa nguy hiểm a) Người thuê vận tải hoặc người vận tải có trách nhiệm tổ chức tập huấn an toàn hàng hóa nguy hiểm hoặc cử các đối tượng được quy định tại khoản 2",
+            "trang_pdf": 5,
+            "sha256_pdf": "8a676a13d5364d35304e4b6fb762f500c0cba5e97a04ab09c3732f7db3077760"
+          },
+          {
+            "dieu": 11,
+            "noi_dung": "Điều 11. Vận chuyển hàng hóa nguy hiểm là các chất dễ cháy, nổ qua công trình hầm, phà 1. Không được vận chuyển các loại thuốc nổ, khí đốt, xăng, dầu và các chất dễ cháy, nổ, chất rắn khử nhạy khác đi qua các công trình hầm có chiều dài từ 100 m trở lên.",
+            "trang_pdf": 8,
+            "sha256_pdf": "8a676a13d5364d35304e4b6fb762f500c0cba5e97a04ab09c3732f7db3077760"
+          },
+          {
+            "dieu": 15,
+            "noi_dung": "Điều 15. Hồ sơ đề nghị cấp, cấp lại Giấy phép vận chuyển hàng hóa nguy hiểm 1. Hồ sơ đề nghị cấp Giấy phép vận chuyển hàng hóa nguy hiểm loại 5, loại 8 bao gồm: a) Giấy đề nghị cấp Giấy phép vận chuyển hàng hóa nguy hiểm theo mẫu quy định tại Phụ lục IV kèm theo Nghị định này;",
+            "trang_pdf": 10,
+            "sha256_pdf": "8a676a13d5364d35304e4b6fb762f500c0cba5e97a04ab09c3732f7db3077760"
+          },
+          {
+            "dieu": 20,
+            "noi_dung": "Điều 20. Bộ Quốc phòng 1. Tổ chức thực hiện hoạt động vận chuyển các loại hàng hóa nguy hiểm phục vụ mục đích an ninh, quốc phòng thuộc phạm vi quản lý theo quy định của Nghị định này. 2. Quản lý hoạt động vận chuyển hàng hóa nguy hiểm và tổ chức thực hiện việc cấp Giấy phép vận chuyển hàng hóa nguy hiểm trong phạm vi quản lý theo quy định tại khoản 2 Điều 14 của Nghị định này.",
+            "trang_pdf": 16,
+            "sha256_pdf": "8a676a13d5364d35304e4b6fb762f500c0cba5e97a04ab09c3732f7db3077760"
+          },
+          {
+            "dieu": 24,
+            "noi_dung": "Điều 24. Bộ Nông nghiệp và Phát triển nông thôn 1. Quản lý danh mục hàng hóa nguy hiểm là hóa chất bảo vệ thực vật. 2. Chủ trì, phối hợp với Bộ Giao thông vận tải tham mưu Chính phủ sửa đổi, bổ sung danh mục hàng hóa nguy hiểm liên quan đến hóa chất bảo vệ thực vật.",
+            "trang_pdf": 17,
+            "sha256_pdf": "8a676a13d5364d35304e4b6fb762f500c0cba5e97a04ab09c3732f7db3077760"
+          },
+          {
+            "dieu": 27,
+            "noi_dung": "Điều 27. Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương 1. Quản lý hoạt động vận chuyển hàng hóa nguy hiểm và tổ chức thực hiện cấp Giấy phép vận chuyển hàng hóa nguy hiểm là hóa chất bảo vệ thực vật theo quy định tại khoản 4 Điều 14 của Nghị định này. 2. Phối hợp với các bộ, ngành có liên quan trong công tác quản lý, thanh tra, kiểm tra và xử lý vi phạm đối với hoạt động vận chuyển hàng hóa nguy hiểm theo thẩm quyền.",
+            "trang_pdf": 18,
+            "sha256_pdf": "8a676a13d5364d35304e4b6fb762f500c0cba5e97a04ab09c3732f7db3077760"
+          },
+          {
+            "dieu": 32,
+            "noi_dung": "Điều 32. Hiệu lực thi hành10 10 Điều 45 của Nghị định số 105/2025/NĐ-CP, có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2025 quy",
+            "trang_pdf": 24,
+            "sha256_pdf": "8a676a13d5364d35304e4b6fb762f500c0cba5e97a04ab09c3732f7db3077760"
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "79-2026-vbhn-nd-bxd",
+      "van": "054caf6f2b2b04253f4bfff810259b1ed8cc5c3be76fc2a2fc90dd9f1ee8ca51",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:7911-tb-chq-2026",
@@ -171386,6 +173049,111 @@
       ],
       "slug": "80-2023-nd-cp",
       "van": "2c814d2f0cf8a61c750e4a17ec0d1210318e2191ff49fd1aebe855a3f97a97e4",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:80-2026-vbhn-tt-bxd",
+      "so_hieu": "80/2026/VBHN-TT-BXD",
+      "so_hieu_khac": [
+        "80/VBHN-BXD"
+      ],
+      "loai": "VAN_BAN_HOP_NHAT",
+      "ten": "Thông tư quy định về trình tự, thủ tục chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường xe cơ giới, xe máy chuyên dùng, phụ tùng xe cơ giới trong nhập khẩu",
+      "co_quan": "BXD",
+      "ngay_ban_hanh": "2026-09-16",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bxd"
+      ],
+      "quan_he": {
+        "hop_nhat": [
+          {
+            "so_hieu": "71/2025/TT-BXD",
+            "tu_ngay": "2026-09-16",
+            "pham_vi": "Thông tư sửa đổi, bổ sung một số điều cắt giảm, đơn giản hóa TTHC lĩnh vực đăng kiểm thuộc Bộ Xây dựng (HL 31-12-2025)"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/80-vbhn-bxd.signed.pdf",
+          "truy_cap": "2026-12-10"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/80-2026-vbhn-tt-bxd.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (80-vbhn-bxd.signed.pdf, 111 trang, SHA-256 1556547f75a999879e201da3ec515f2c73c30fec4d2d9aef1e3e5341cb2c9331): xác thực ngày 16-09-2026 (ký số 17-09-2026); hợp nhất TT 54/2024/TT-BGTVT (chưa có trong sổ) với TT 69/2025/TT-BXD (chưa có trong sổ) và TT 71/2025/TT-BXD. Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh 1. Thông tư này quy định về trình tự, thủ tục chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường xe cơ giới, xe máy chuyên dùng, phụ tùng xe cơ giới trong nhập khẩu.",
+            "trang_pdf": 3,
+            "sha256_pdf": "1556547f75a999879e201da3ec515f2c73c30fec4d2d9aef1e3e5341cb2c9331"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với tổ chức, cá nhân liên quan đến thủ tục chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường xe cơ giới, xe máy chuyên dùng, phụ tùng xe cơ giới nhập khẩu.",
+            "trang_pdf": 3,
+            "sha256_pdf": "1556547f75a999879e201da3ec515f2c73c30fec4d2d9aef1e3e5341cb2c9331"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Giải thích từ ngữ Trong Thông tư này các từ ngữ dưới đây được hiểu như sau: 1. Xe cơ giới, xe máy chuyên dùng (sau đây gọi tắt là xe) bao gồm: a) Các loại xe được quy định tại Thông tư của Bộ trưởng Bộ Giao thông vận tải quy định về phân loại phương tiện giao thông đường bộ và dấu hiệu nhận biết xe cơ giới sử dụng năng lượng sạch, năng lượng xanh, thân thiện môi trường;",
+            "trang_pdf": 3,
+            "sha256_pdf": "1556547f75a999879e201da3ec515f2c73c30fec4d2d9aef1e3e5341cb2c9331"
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Phương thức kiểm tra 1. Kiểm tra, thử nghiệm xe mẫu Phương thức này áp dụng đối với lô xe cơ giới chưa qua sử dụng (trừ trường hợp quy định tại khoản 4 của Điều này và xe chở người bốn bánh có gắn động cơ hoạt động trên đường chuyên dùng, đường nội bộ) và thuộc một trong các trường hợp sau:",
+            "trang_pdf": 17,
+            "sha256_pdf": "1556547f75a999879e201da3ec515f2c73c30fec4d2d9aef1e3e5341cb2c9331"
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Đánh giá đảm bảo chất lượng đối với nhà máy sản xuất, lắp ráp ô tô của doanh nghiệp sản xuất ô tô nước ngoài 1. Nội dung đánh giá: Cơ quan chứng nhận thực hiện đánh giá đảm bảo chất lượng đối với nhà máy sản xuất, lắp ráp ô tô của doanh nghiệp sản xuất ô tô nước ngoài (đánh giá COP) theo đề nghị của người nhập khẩu, bao gồm các nội dung: a) Kiểm tra hồ sơ pháp lý của nhà máy sản xuất, lắp ráp ô tô nước ngoài được đánh giá lần đầu gồm các",
+            "trang_pdf": 22,
+            "sha256_pdf": "1556547f75a999879e201da3ec515f2c73c30fec4d2d9aef1e3e5341cb2c9331"
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Hồ sơ đăng ký kiểm tra 1. Hồ sơ đăng ký kiểm tra phụ tùng nhập khẩu gồm có các tài liệu sau: a) Bản đăng ký kiểm tra chất lượng an toàn kỹ thuật và bảo vệ môi trường phụ tùng nhập khẩu theo mẫu quy định tại mục II của Phụ lục VI ban hành kèm theo Thông tư này; b) Bản thông tin về phụ tùng theo mẫu quy định tại Phụ lục XIV ban hành kèm theo Thông tư này;",
+            "trang_pdf": 27,
+            "sha256_pdf": "1556547f75a999879e201da3ec515f2c73c30fec4d2d9aef1e3e5341cb2c9331"
+          },
+          {
+            "dieu": 12,
+            "noi_dung": "Điều 12. Số liên phát hành và thời hạn hiệu lực của Chứng chỉ chất lượng 1. Trường hợp hồ sơ giấy, các liên được cấp như sau: a) Đối với giấy chứng nhận hoặc thông báo miễn cấp cho xe: liên lưu, liên sử dụng để giải quyết thủ tục hải quan, liên sử dụng để thu lệ phí trước bạ và đăng ký xe hoặc để giải quyết các thủ tục khác khi có yêu cầu của cơ quan có thẩm quyền;",
+            "trang_pdf": 31,
+            "sha256_pdf": "1556547f75a999879e201da3ec515f2c73c30fec4d2d9aef1e3e5341cb2c9331"
+          },
+          {
+            "dieu": 14,
+            "noi_dung": "Điều 14. Quy định về đình chỉ, thu hồi Chứng chỉ chất lượng 1. Cơ quan chứng nhận đình chỉ hiệu lực của giấy chứng nhận cấp cho kiểu loại phụ tùng nhập khẩu và thông báo tới người nhập khẩu, cơ quan hải quan cửa khẩu thông qua Cổng thông tin một cửa quốc gia hoặc bằng văn bản nếu thuộc một trong các trường hợp sau đây: a) Thông báo kết quả đánh giá COP hết hiệu lực nhưng người nhập khẩu không cung cấp được một trong các tài liệu sau: thông báo",
+            "trang_pdf": 33,
+            "sha256_pdf": "1556547f75a999879e201da3ec515f2c73c30fec4d2d9aef1e3e5341cb2c9331"
+          },
+          {
+            "dieu": 18,
+            "noi_dung": "Điều 18.26 Cách thức thực hiện việc triệu hồi 22 Tiêu đề Chương này được sửa đổi, bổ sung theo quy định tại Điều 28 Thông tư số 45/2026/TT-BXD, có hiệu lực",
+            "trang_pdf": 34,
+            "sha256_pdf": "1556547f75a999879e201da3ec515f2c73c30fec4d2d9aef1e3e5341cb2c9331"
+          },
+          {
+            "dieu": 22,
+            "noi_dung": "Điều 22. Hiệu lực thi hành33 33 Điều 12 Thông tư số 69/2025/TT-BXD, có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026 quy định như sau:",
+            "trang_pdf": 38,
+            "sha256_pdf": "1556547f75a999879e201da3ec515f2c73c30fec4d2d9aef1e3e5341cb2c9331"
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "80-2026-vbhn-tt-bxd",
+      "van": "1c9ae57d9d4759e352e146d894b8644f6d979412ed976d1a679273209ab6f430",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -172643,6 +174411,60 @@
       "ghi_chu": "Đóng issue",
       "slug": "82-2026-tt-btc",
       "van": "6ab5146248de8395316825717ec93e8b7d8e8ecdf8a26070241037c8e730c913",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:82-2026-vbhn-tt-bct",
+      "so_hieu": "82/2026/VBHN-TT-BCT",
+      "so_hieu_khac": [
+        "82/VBHN-BCT"
+      ],
+      "loai": "VAN_BAN_HOP_NHAT",
+      "ten": "Ban hành Quy chuẩn kỹ thuật Quốc gia về thuốc nổ nhũ tương dùng cho lộ thiên",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2026-09-14",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bct"
+      ],
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/82-vbhn-bct.signed.pdf",
+          "truy_cap": "2026-12-10"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/82-2026-vbhn-tt-bct.pdf",
+        "raw/ocr/82-2026-vbhn-tt-bct.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (82-vbhn-bct.signed.pdf, 24 trang, SHA-256 5601bf7e258e25a32d3f53ae91416d6384220534dde5d84ac9da6031a65e37f6) qua raw/ocr/82-2026-vbhn-tt-bct.ocr.txt: xác thực ngày 14-09-2026 (ký số Bộ Công Thương 05-10-2026); hợp nhất TT 34/2020/TT-BCT với TT 45/2026/TT-BCT (hai thông tư này chưa có trong sổ). Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Ban hành Quy chuẩn kỹ thuật quốc gia về thuốc nô nhũ tương dùng cho lộ thiên. Ký hiệu QCVN 04: 2020/BCT.",
+            "trang_pdf": 3
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Thông tư này có hiệu lực từ ngày 01 tháng 7 năm 2021.",
+            "trang_pdf": 3
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Chánh Văn phòng Bộ, Cục trưởng Cục Kỹ thuật an toàn và Môi trường công nghiệp, Vụ trưởng Vụ Khoa học và Công nghệ; Giám đốc Sở Công Thương các tỉnh, thành phố trực thuộc trung ương: Thủ trưởng các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này ./. ! Thông tư số 45/2026/TT-BCT có căn cứ ban hành và được đính chính tại khoản 20 Điều | Quyết định số 2312/QD-",
+            "trang_pdf": 3
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "82-2026-vbhn-tt-bct",
+      "van": "4c473e20ab73469f241f2715243bfd2b928a3b5da084424791b75505dbde5ddc",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -176747,6 +178569,103 @@
       }
     },
     {
+      "id": "vb:91-2026-tt-btc",
+      "so_hieu": "91/2026/TT-BTC",
+      "loai": "THONG_TU",
+      "ten": "Quy định một số điều của Luật Quản lý thuế và Nghị định số 254/2026/NĐ-CP của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế số 108/2025/QH15 về hóa đơn điện tử, chứng từ điện tử",
+      "co_quan": "BTC",
+      "ngay_ban_hanh": "2026-06-30",
+      "hieu_luc_tu": "2026-07-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "thue/luat-thue",
+        "hai-quan/thu-tuc"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "108/2025/QH15",
+            "pham_vi": "Luật Quản lý thuế năm 2025 (quy định về hóa đơn điện tử, chứng từ điện tử)",
+            "tu_ngay": "2026-07-01"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/91-btc.signed.pdf",
+          "truy_cap": "2026-12-09"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/91-2026-tt-btc.pdf",
+        "raw/ocr/91-2026-tt-btc.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (91-btc.signed.pdf, 97 trang, SHA-256 3986d7970bd3658ce66523d8f8fcfca22c34abffb807e733b459e4729e06aab6) qua raw/ocr/91-2026-tt-btc.ocr.txt: ban hành ngày 30-06-2026; Điều 25 quy định có hiệu lực thi hành từ ngày 01-07-2026 và thay thế TT 32/2025/TT-BTC (chưa có trong sổ); NĐ 254/2026/NĐ-CP chưa có trong sổ. Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh 1. Quy định chỉ tiết khoản 4, khoản 7 Điều 26, khoản 3, khoản 5 Điều 27 Luật Quản lý thuế, bao gồm:",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng Đối tượng áp dụng quy định tại Thông tư này là tổ chức, cá nhân quy _ định tại Điều 2 Nghị định số 254/2026/NĐ-CP.",
+            "trang_pdf": 2
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Định dạng hóa đơn điện tử 1. Định dạng hóa đơn điện tử là tiêu chuẩn kỹ thuật quy, định kiểu đữ liệu, chiều dài đữ liệu của các trường, thông tin phục vụ truyền nhận, lưu trữ và biển thị héa đơn điện tử. Định dang hóa đơn điện tử sử dung ngôn ngữ định dạng văn bản XML (XML là chữ viết tắt của cụm từ tiếng Anh “eXtensible Markup Language” được tạo ra với mục đích chia sẻ dữ liệu điện tử giữa các hệ thông công nghệ thông tin).",
+            "trang_pdf": 3
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Tiêu chí xác định người nộp thuế có rủi ro cao trong đăng ky sử dụng hóa don điện tử Trường hợp kết quả đối chiếu thông tin tại điểm a khoản 2 Điều 6 Thông tư này khớp đúng, người nộp thuế xác nhận trên Hệ thống thông tin quản lý thuế đúng thời han nhưng người nộp thuế có một trong những dấu hiệu sau thì thực hiện theo quy định tại điểm c khoản 2 Điều 6 Thông tư này:",
+            "trang_pdf": 10
+          },
+          {
+            "dieu": 9,
+            "noi_dung": "Điều 9. Ủy nhiệm lập hóa đơn điện tử 1. Nguyên tắc ủy nhiệm lập hóa đơn: a) Nguoi ban hang hóa, cung cấp dich vụ được ủy nhiệm cho bên thứ ba là đối tượng đủ điều kiện sử dụng hoá đơn điện tử dé lập hóa đơn điện tử cho hoạt động bán hàng hoá, cung cấp dịch vụ.",
+            "trang_pdf": 15
+          },
+          {
+            "dieu": 12,
+            "noi_dung": "Điều 12. Điều kiện kỹ thuật, nhân sự, bảo đảm an toàn thông tin, bao mật đữ liệu của to chức cung cấp dịch vụ hóa đơn điện tử, chứng từ điện tử 1. Tiêu chí đối với tổ chức cung cấp giải pháp hóa đơn điện tử, t, chứng từ điện tử cho người bán và người mua. ¬ Hào a) Về chủ thể: a.l) La tổ chức hoạt động trong lĩnh vực công nghệ thông tin được thành lập theo pháp luật Việt Nam;",
+            "trang_pdf": 23
+          },
+          {
+            "dieu": 15,
+            "noi_dung": "Điều 15. Trình tự, thủ tục cấp hóa đơn điện tử có mã của cơ quan thuế theo từng lần phát sinh 1. Tổ chức kinh tế, tổ chức khác, hộ kinh doanh, cá nhân kinh doanh thuộc trường hợp được cấp hóa đơn điện tử có mã của cơ quan thuế theo từng lần phát sinh thực hiện như sau: a) Gửi đơn đề nghị cấp hóa đơn điện tử có mã của cơ quan thuê theo",
+            "trang_pdf": 26
+          },
+          {
+            "dieu": 18,
+            "noi_dung": "Điều 18. Định đạng chứng từ điện tử 1. Các loại chứng từ quy định tại Điều 22 Nghị định số 254/2026/NĐ- CP phải thực hiện theo định dạng sau: a) Định dạng chứng từ điện tử sử dụng ngôn ngữ định dạng văn bản XML (XML là chữ viết tắt của cụm từ tiếng Anh “eXtensible Markup Language” được tạo ra với mục đích chia sẻ dữ liệu điện tử giữa các hệ thống công nghệ thông tin);",
+            "trang_pdf": 29
+          },
+          {
+            "dieu": 21,
+            "noi_dung": "Điều 21. Cung cấp, tra cứu thông tin hóa đơn điện tử 1. Nội dung thông tin hóa đơn điện tử được cung cấp là các nội dung của hóa đơn điện tử theo quy định tại Điều 10 Nghị định số 254/2026/NĐ-CP và tình trạng hóa đơn điện tử. 2. Thông tin hóa đơn điện tử được cơ quan thuế cung cấp dưới dạng văn bản hoặc dữ liệu điện tử.",
+            "trang_pdf": 30
+          },
+          {
+            "dieu": 25,
+            "noi_dung": "Điều 25. Hiệu lực thi hành 1. Trường hợp tổ chức cung 1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2026.",
+            "trang_pdf": 32
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "91-2026-tt-btc",
+      "van": "4f47ff0f21af1127709e8e053fca257a2c691aaf5ccb594392c4418d63856922",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:91-2026-vbhn-tt-bnnmt",
       "so_hieu": "91/2026/VBHN-TT-BNNMT",
       "so_hieu_khac": [
@@ -177954,6 +179873,97 @@
       }
     },
     {
+      "id": "vb:93-2025-tt-bnnmt",
+      "so_hieu": "93/2025/TT-BNNMT",
+      "loai": "THONG_TU",
+      "ten": "Ban hành Quy chuẩn kỹ thuật quốc gia về chất lượng hạt giống lúa, ngô",
+      "co_quan": "BNNMT",
+      "ngay_ban_hanh": "2025-12-31",
+      "hieu_luc_tu": "2026-07-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bnnmt"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "68/2006/QH11",
+            "pham_vi": "Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2007-01-01"
+          },
+          {
+            "so_hieu": "35/2018/QH14",
+            "pham_vi": "Luật sửa đổi Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2019-01-01"
+          },
+          {
+            "so_hieu": "70/2025/QH15",
+            "pham_vi": "Luật sửa đổi Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2026-01-01"
+          },
+          {
+            "so_hieu": "05/2007/QH12",
+            "pham_vi": "Luật Chất lượng sản phẩm, hàng hóa",
+            "tu_ngay": "2008-07-01"
+          },
+          {
+            "so_hieu": "78/2025/QH15",
+            "pham_vi": "Luật sửa đổi Luật Chất lượng sản phẩm, hàng hóa",
+            "tu_ngay": "2026-01-01"
+          },
+          {
+            "so_hieu": "146/2025/QH15",
+            "pham_vi": "Luật sửa đổi 15 Luật trong lĩnh vực nông nghiệp và môi trường",
+            "tu_ngay": "2026-01-01"
+          },
+          {
+            "so_hieu": "127/2007/NĐ-CP",
+            "pham_vi": "Nghị định hướng dẫn Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2007-09-01"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/93-bnnmt.pdf",
+          "truy_cap": "2026-12-10"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/93-2025-tt-bnnmt.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (93-bnnmt.pdf, 2 trang phần lời, SHA-256 c6362ab39ae2e5bb958d68f4c97ab5e06bda5c6f2aefc0fc65ea472016e078be): ban hành ngày 31-12-2025; Điều 2 quy định có hiệu lực từ ngày 01-07-2026 và làm hết hiệu lực TT 45/2011/TT-BNNPTNT, TT 46/2015/TT-BNNPTNT (hai thông tư này chưa có trong sổ). Đang còn hiệu lực. Tiếp tục có hiệu lực độc lập theo Luật Tiêu chuẩn và quy chuẩn kỹ thuật 68/2006/QH11 sửa đổi bởi 70/2025/QH15 sau khi NĐ 127/2007/NĐ-CP hết hiệu lực và được thay thế bởi NĐ 22/2026/NĐ-CP.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Ban hành kèm theo Thông tư này 05 Quy chuẩn kỹ thuật quốc gia về chất lượng hạt giống lúa và hạt giống ngô, bao gồm: 1. QCVN 101:2025/BNNMT - Quy chuẩn kỹ thuật quốc gia về chất lượng hạt giống lúa thuần; 2. QCVN 102:2025/BNNMT - Quy chuẩn kỹ thuật quốc gia về chất lượng hạt giống lúa lai hai dòng;",
+            "trang_pdf": 1,
+            "sha256_pdf": "c6362ab39ae2e5bb958d68f4c97ab5e06bda5c6f2aefc0fc65ea472016e078be"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2026. 2. Thông tư số 45/2011/TT-BNNPTNT ngày 24 tháng 6 năm 2011 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành Quy chuẩn kỹ thuật Quốc gia về chất lượng giống cây trồng và Thông tư số 46/2015/TT-BNNPTNT ngày 15 tháng 12 năm 2015 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về chứng nhận hợp quy, công bố hợp quy giống cây",
+            "trang_pdf": 2,
+            "sha256_pdf": "c6362ab39ae2e5bb958d68f4c97ab5e06bda5c6f2aefc0fc65ea472016e078be"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Tổ chức thực hiện 1. Vụ trưởng Vụ Khoa học và Công nghệ, Cục trưởng Cục Trồng trọt và Bảo vệ thực vật, Thủ trưởng các đơn vị thuộc Bộ Nông nghiệp và Môi trường, Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này.",
+            "trang_pdf": 2,
+            "sha256_pdf": "c6362ab39ae2e5bb958d68f4c97ab5e06bda5c6f2aefc0fc65ea472016e078be"
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "93-2025-tt-bnnmt",
+      "van": "6113528a9652743dcd5dba6a0bcd1c27ddd633a76ef9384d5691471ea18022f6",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:93-tb-chq-2025",
       "so_hieu": "93/TB-CHQ/2025",
       "so_hieu_khac": [
@@ -178081,6 +180091,109 @@
       "ghi_chu": "Quy định về Cơ chế thử nghiệm có kiểm soát trong lĩnh vực ngân hàng.",
       "slug": "94-2025-nd-cp",
       "van": "320862195f7f046d7dbba86b51a9bcb645828e5f176399559b2967abe1c220a5",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:94-2025-tt-bnnmt",
+      "so_hieu": "94/2025/TT-BNNMT",
+      "loai": "THONG_TU",
+      "ten": "Hướng dẫn chi tiết một số điều của Luật Chăn nuôi",
+      "co_quan": "BNNMT",
+      "ngay_ban_hanh": "2025-12-31",
+      "hieu_luc_tu": "2026-01-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bnnmt"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "146/2025/QH15",
+            "pham_vi": "Luật sửa đổi, bổ sung một số điều của 15 Luật trong lĩnh vực nông nghiệp và môi trường (các khoản tại Điều 3)",
+            "tu_ngay": "2026-01-01"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/94-bnnmt.pdf",
+          "truy_cap": "2026-12-10"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/94-2025-tt-bnnmt.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (94-bnnmt.pdf, 46 trang, SHA-256 0e96321d8e3287b1f5cbb09193029a3f60ab58db4736cd55dde0241ddac61268): ban hành ngày 31-12-2025; Điều 18 quy định có hiệu lực thi hành từ ngày 01-01-2026 và bãi bỏ một phần TT 22/2019/TT-BNNPTNT (chưa có trong sổ). Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Thông tư này hướng dẫn chi tiết các khoản 3, 4, 5, 6, 8, 11, 15, 16 và điểm b khoản 19 Điều 3 Luật sửa đổi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường.",
+            "trang_pdf": 1,
+            "sha256_pdf": "0e96321d8e3287b1f5cbb09193029a3f60ab58db4736cd55dde0241ddac61268"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với tổ chức, cá nhân Việt Nam và tổ chức, cá nhân nước ngoài có liên quan đến chăn nuôi trên lãnh thổ Việt Nam.",
+            "trang_pdf": 1,
+            "sha256_pdf": "0e96321d8e3287b1f5cbb09193029a3f60ab58db4736cd55dde0241ddac61268"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Quy định chung về nộp hồ sơ Hồ sơ nộp bằng hình thức trực tiếp hoặc qua môi trường mạng hoặc qua dịch vụ bưu chính. Hồ sơ điện tử thực hiện theo quy định tại Nghị định số 45/2020/NĐ-CP ngày 08 tháng 4 năm 2020 của Chính phủ về thực hiện thủ tục hành chính trên môi trường điện tử.",
+            "trang_pdf": 1,
+            "sha256_pdf": "0e96321d8e3287b1f5cbb09193029a3f60ab58db4736cd55dde0241ddac61268"
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Danh mục giống vật nuôi cấm xuất khẩu 1. Giống vật nuôi đưa vào Danh mục giống vật nuôi cấm xuất khẩu phải đáp ứng các tiêu chí sau đây: a) Giống vật nuôi bản địa mang nguồn gen quý, hiếm; b) Có tính độc đáo, đặc hữu của Việt Nam. 2. Danh mục giống vật nuôi cấm xuất khẩu được quy định tại Phụ lục II ban hành kèm theo Thông tư này. 3. Cập nhật Danh mục giống vật nuôi cấm xuất khẩu theo quy định tại Điều 7 Thông tư này.",
+            "trang_pdf": 3,
+            "sha256_pdf": "0e96321d8e3287b1f5cbb09193029a3f60ab58db4736cd55dde0241ddac61268"
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Trình tự, thủ tục nhập khẩu đực giống, tinh, phôi giống gia súc 1. Thành phần hồ sơ bao gồm:",
+            "trang_pdf": 3,
+            "sha256_pdf": "0e96321d8e3287b1f5cbb09193029a3f60ab58db4736cd55dde0241ddac61268"
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Nội dung, địa điểm, thời gian và phương pháp khảo nghiệm dòng, giống vật nuôi 1. Nội dung khảo nghiệm Theo dõi dòng, giống vật nuôi cụ thể trong điều kiện và thời gian nhất định để xác định tính khác biệt, tính ổn định, tính đồng nhất về năng suất, chất lượng, khả năng kháng bệnh và đánh giá tác hại của dòng, giống vật nuôi đó.",
+            "trang_pdf": 5,
+            "sha256_pdf": "0e96321d8e3287b1f5cbb09193029a3f60ab58db4736cd55dde0241ddac61268"
+          },
+          {
+            "dieu": 11,
+            "noi_dung": "Điều 11. Trình tự, thủ tục khảo nghiệm dòng, giống vật nuôi 1. Thẩm định và phê duyệt đề cương khảo nghiệm a) Thành phần hồ sơ bao gồm: Đơn đề nghị khảo nghiệm dòng, giống vật nuôi theo Mẫu số 06 Phụ lục I ban hành kèm theo Thông tư này; Đề cương khảo nghiệm dòng, giống vật nuôi",
+            "trang_pdf": 5,
+            "sha256_pdf": "0e96321d8e3287b1f5cbb09193029a3f60ab58db4736cd55dde0241ddac61268"
+          },
+          {
+            "dieu": 13,
+            "noi_dung": "Điều 13. Nội dung, địa điểm, thời gian và phương pháp khảo nghiệm thức ăn chăn nuôi 1. Nội dung khảo nghiệm thức ăn chăn nuôi a) Đánh giá chất lượng thức ăn chăn nuôi: Đánh giá chất lượng của sản phẩm bằng cảm quan, phân tích lý học và phân tích hóa học; b) Đánh giá độc tính, độ an toàn đối với vật nuôi và môi trường: Đánh giá bằng phân tích chỉ tiêu an toàn;",
+            "trang_pdf": 8,
+            "sha256_pdf": "0e96321d8e3287b1f5cbb09193029a3f60ab58db4736cd55dde0241ddac61268"
+          },
+          {
+            "dieu": 15,
+            "noi_dung": "Điều 15. Quy mô chăn nuôi 1. Quy mô chăn nuôi được xác định bằng số đơn vị vật nuôi tại cùng một thời điểm đối với các loại vật nuôi được quy định tại Phụ lục IV ban hành kèm theo Thông tư này.",
+            "trang_pdf": 10,
+            "sha256_pdf": "0e96321d8e3287b1f5cbb09193029a3f60ab58db4736cd55dde0241ddac61268"
+          },
+          {
+            "dieu": 18,
+            "noi_dung": "Điều 18. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026. 2. Thông tư này bãi bỏ: a) Điều 4, Điều 5, Điều 6 Thông tư số 22/2019/TT-BNNPTNT ngày 30 tháng 11 năm 2019 của Bộ Nông nghiệp và Phát triển nông thôn hướng dẫn một số điều của Luật Chăn nuôi về quản lý giống và sản phẩm giống vật nuôi;",
+            "trang_pdf": 11,
+            "sha256_pdf": "0e96321d8e3287b1f5cbb09193029a3f60ab58db4736cd55dde0241ddac61268"
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "94-2025-tt-bnnmt",
+      "van": "83e9f97617d4ce50a2a0b741631981919af1016c7647c7351fbacc3dee241b56",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -178559,6 +180672,60 @@
       }
     },
     {
+      "id": "vb:95-2026-vbhn-tt-bct",
+      "so_hieu": "95/2026/VBHN-TT-BCT",
+      "so_hieu_khac": [
+        "95/VBHN-BCT"
+      ],
+      "loai": "VAN_BAN_HOP_NHAT",
+      "ten": "Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn sản phẩm vật liệu nổ công nghiệp - mồi nổ tăng cường",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2026-09-14",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bct"
+      ],
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/95-vbhn-bct.signed.pdf",
+          "truy_cap": "2026-12-10"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/95-2026-vbhn-tt-bct.pdf",
+        "raw/ocr/95-2026-vbhn-tt-bct.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (95-vbhn-bct.signed.pdf, 22 trang, SHA-256 691c1a5a24cfb6fe7a5ee1cf60b7a5ded0277be07f77dce7e02dc84fb1691f42) qua raw/ocr/95-2026-vbhn-tt-bct.ocr.txt: xác thực ngày 14-09-2026 (ký số Bộ Công Thương 05-10-2026); hợp nhất TT 24/2022/TT-BCT với TT 45/2026/TT-BCT (hai thông tư này chưa có trong sổ). Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-10",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Ban hành kèm theo Thông tư này Quy chuân kỹ thuật quốc gia về an toàn sản phâm vật liệu nô công nghiệp - mỗi né tăng cường. Ký hiệu: QCVN 12 - 11:2022/BCT.",
+            "trang_pdf": 3
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Hiệu lực thi hành? Thông tư này có hiệu lực từ ngày 01 tháng 7 năm 2023.",
+            "trang_pdf": 3
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Tổ chức thực hiện: Chánh Văn phòng Bộ, Cục trưởng các Cục: Kỹ thuật an toàn và Môi trường công nghiệp, Hóa chất; Vụ trưởng Vụ Khoa học và Công nghệ; Giám đốc Sở Công Thương các tỉnh, thành phó trực thuộc Trung ương; Thủ trưởng các cơ quan, tô chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./. ! Thông tư số 45/2026/TT-BCT có căn cứ ban hành và được đính chính tại khoản 20 Điều 1 Quyết định số 2312/QD-",
+            "trang_pdf": 3
+          }
+        ]
+      },
+      "ghi_chu": "Đóng issue",
+      "slug": "95-2026-vbhn-tt-bct",
+      "van": "3a89c55b0f335470594a5e474d10369fd081601e495d13ec35de9cba379849f5",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:95-tb-chq-2025",
       "so_hieu": "95/TB-CHQ/2025",
       "so_hieu_khac": [
@@ -178800,7 +180967,18 @@
       "slug": "96-2016-nd-cp",
       "van": "3d513e2e3c045bbade1f762d07b2a0f1e4a13627bb610df02afab068c7e74104",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "56/2023/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "96/2016/NĐ-CP",
+            "pham_vi": "Sửa đổi, bổ sung một số điều về điều kiện an ninh, trật tự đối với một số ngành, nghề đầu tư kinh doanh có điều kiện",
+            "tu_ngay": "2023-08-15",
+            "can_cu": "Điều 1 Nghị định 56/2023/NĐ-CP"
+          }
+        ]
+      }
     },
     {
       "id": "vb:96-2022-nd-cp",
