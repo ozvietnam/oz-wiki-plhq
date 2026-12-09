@@ -5,12 +5,12 @@ ten: Quy định về kiểm dịch động vật, sản phẩm động vật tr
 co_quan: BNNPTNT
 ngay_ban_hanh: '2016-06-30'
 hieu_luc_tu: '2016-08-15'
-tinh_trang: HET_HIEU_LUC_MOT_PHAN
+tinh_trang: HET_HIEU_LUC
 nhanh:
   - kiem-tra-chuyen-nganh/kiem-dich
 xac_minh:
   muc: NGUON_A
-  pham_vi: số hiệu, trích yếu, ngày ban hành 30-06-2016, hiệu lực 15-08-2016 và tệp 25-bnnptnt.signed.pdf trên vanban.chinhphu.vn (docid=185870); hết hiệu lực một phần do được sửa đổi, bổ sung bởi TT 35/2018/TT-BNNPTNT, TT 09/2022/TT-BNNPTNT, TT 04/2024/TT-BNNPTNT
+  pham_vi: 'Đối chiếu toàn văn 25-bnnptnt.signed.pdf (vanban.chinhphu.vn, docid=185870) và Điều 30 khoản 2 điểm a Thông tư 01/2026/TT-BNNMT: từng được sửa đổi một phần bởi TT 35/2018, 09/2022, 04/2024, 28/2025 và đã hết hiệu lực toàn bộ từ ngày 01-01-2026 do bị Thông tư 01/2026/TT-BNNMT thay thế.'
   hieu_luc_da_doi_chieu: true
   ngay: '2026-11-15'
   boi: tho-bo-ba-01@ozvietnam
@@ -45,7 +45,7 @@ xac_minh:
     - dieu: 25
       noi_dung: 'Điều 25. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày ⁄ 5 tháng 8 nam 2016. 2. Thông tư này thay thế các văn bản sau: a) Quyết định số 45/2005/QĐ-BNN BNN ngày 25/7/2005 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn Ban hành Danh mục đôi tượng kiểm dịch động vật, sản phẩm động vật, Danh mục động vật, sản phầm động vật thuộc điện phải kiêm dich;'
       trang_pdf: 16
-ghi_chu: Quy định kiểm dịch động vật, sản phẩm động vật trên cạn.
+ghi_chu: Đã hết hiệu lực toàn bộ từ 01-01-2026 do bị Thông tư 01/2026/TT-BNNMT thay thế (Điều 30 khoản 2 điểm a).
 toan_van:
   - raw/download/datafiles.chinhphu.vn/25-2016-tt-bnnptnt.pdf
   - raw/ocr/25-2016-tt-bnnptnt.ocr.txt
@@ -54,3 +54,4 @@ nguon:
     truy_cap: '2026-11-15'
   - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/08/25-bnnptnt.signed.pdf
     truy_cap: '2026-11-15'
+het_hieu_luc_tu: '2026-01-01'

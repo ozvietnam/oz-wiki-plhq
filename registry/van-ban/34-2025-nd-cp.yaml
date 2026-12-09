@@ -20,6 +20,14 @@ quan_he:
       pham_vi: Khoản 3, khoản 6, khoản 13 Điều 3 và khoản 4 Điều 39
       tu_ngay: '2025-04-10'
       can_cu: Điều 2 khoản 1
+    - so_hieu: 70/2016/NĐ-CP
+      pham_vi: điểm b khoản 1 Điều 1 và Mục 3 Chương II (đã được sửa đổi bởi NĐ 147/2018/NĐ-CP)
+      tu_ngay: '2025-04-10'
+      can_cu: Điều 2 khoản 2
+    - so_hieu: 147/2018/NĐ-CP
+      pham_vi: bãi bỏ các quy định sửa đổi Mục 3 Chương II NĐ 70/2016/NĐ-CP
+      tu_ngay: '2025-04-10'
+      can_cu: Điều 2 khoản 2 điểm b
 nguon:
   - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/2/44517/55594-1-2025579-58034-2025-nd-cp.pdf
     bac: A
@@ -39,7 +47,7 @@ xac_minh:
       sha256_pdf: 0cc78fafef490034e00e1b3246071a273f12a90de86161bcdffad531b8ec6695
     - dieu: 1
       khoan: 43
-      noi_dung: 'b) Thay thế các biểu mẫu số 42, 43, 44, 47, 48, 57 của Nghị định số 58/2017/NĐ-CP đã được sửa đổi, bổ sung bởi Nghị định số 74/2023/NĐ-CP bằng các biểu mẫu số 42, 43, 44, 47, 48, 57 tại Phụ lục II ban hành kèm theo Nghị định này.'
+      noi_dung: b) Thay thế các biểu mẫu số 42, 43, 44, 47, 48, 57 của Nghị định số 58/2017/NĐ-CP đã được sửa đổi, bổ sung bởi Nghị định số 74/2023/NĐ-CP bằng các biểu mẫu số 42, 43, 44, 47, 48, 57 tại Phụ lục II ban hành kèm theo Nghị định này.
       trang_pdf: 29
       sha256_pdf: 0cc78fafef490034e00e1b3246071a273f12a90de86161bcdffad531b8ec6695
     - dieu: 2
@@ -48,10 +56,10 @@ xac_minh:
       trang_pdf: 30
       sha256_pdf: 0cc78fafef490034e00e1b3246071a273f12a90de86161bcdffad531b8ec6695
     - dieu: 3
-      noi_dung: 'Điều 3. Hiệu lực thi hành Nghị định này có hiệu lực thi hành từ ngày 10 tháng 4 năm 2025. Riêng các biểu mẫu số 42, 43, 46, 47, 48, 49, 50, 51, 57 quy định tại khoản 43 Điều 1 Nghị định này có hiệu lực thi hành kể từ ngày 10 tháng 4 năm 2027.'
+      noi_dung: Điều 3. Hiệu lực thi hành Nghị định này có hiệu lực thi hành từ ngày 10 tháng 4 năm 2025. Riêng các biểu mẫu số 42, 43, 46, 47, 48, 49, 50, 51, 57 quy định tại khoản 43 Điều 1 Nghị định này có hiệu lực thi hành kể từ ngày 10 tháng 4 năm 2027.
       trang_pdf: 30
       sha256_pdf: 0cc78fafef490034e00e1b3246071a273f12a90de86161bcdffad531b8ec6695
-ghi_chu: 'Sửa đổi tổng thể NĐ 58/2017/NĐ-CP về quản lý hoạt động hàng hải, thủ tục tàu thuyền, chuyển đổi biểu mẫu điện tử và bổ sung Chương IVa về quản lý tàu lặn; đồng thời bãi bỏ khoản 3, 6, 13 Điều 3 và khoản 4 Điều 39 NĐ 58/2017/NĐ-CP (cùng một phần NĐ 70/2016/NĐ-CP đã sửa bởi NĐ 147/2018/NĐ-CP — chưa mở mục riêng trong sổ). Lưu ý khoản 16 Điều 1 bản gốc Công báo in nhầm số hiệu "74/2024/NĐ-CP" khi dẫn lại điểm a khoản 1 Điều 41 NĐ 58/2017/NĐ-CP đã được NĐ 74/2023/NĐ-CP sửa đổi.'
+ghi_chu: Sửa đổi tổng thể NĐ 58/2017/NĐ-CP về quản lý hoạt động hàng hải, thủ tục tàu thuyền, chuyển đổi biểu mẫu điện tử và bổ sung Chương IVa về quản lý tàu lặn; đồng thời bãi bỏ khoản 3, 6, 13 Điều 3 và khoản 4 Điều 39 NĐ 58/2017/NĐ-CP (cùng một phần NĐ 70/2016/NĐ-CP đã sửa bởi NĐ 147/2018/NĐ-CP — chưa mở mục riêng trong sổ). Lưu ý khoản 16 Điều 1 bản gốc Công báo in nhầm số hiệu "74/2024/NĐ-CP" khi dẫn lại điểm a khoản 1 Điều 41 NĐ 58/2017/NĐ-CP đã được NĐ 74/2023/NĐ-CP sửa đổi.
 tu_khoa:
   - hang-hai
   - mot-cua-quoc-gia
