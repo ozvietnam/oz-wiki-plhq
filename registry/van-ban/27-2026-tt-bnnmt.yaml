@@ -11,6 +11,15 @@ nhanh:
 quan_he:
   huong_dan:
     - 37/2026/NĐ-CP
+  bai_bo:
+    - so_hieu: 16/2021/TT-BNNPTNT
+      pham_vi: hết hiệu lực toàn bộ danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn
+      tu_ngay: '2026-07-01'
+      can_cu: Điều 6 khoản 2 TT 27/2026/TT-BNNMT
+    - so_hieu: 01/2024/TT-BNNPTNT
+      pham_vi: bãi bỏ các quy định về kiểm tra chất lượng đối với sản phẩm, hàng hóa tại Phụ lục II và Phụ lục III
+      tu_ngay: '2026-07-01'
+      can_cu: Điều 6 khoản 3 TT 27/2026/TT-BNNMT
 danh_muc_hs:
   tep: danh-muc/27-2026-tt-bnnmt.csv
   phien_ban_ahtn: AHTN_2022
