@@ -1,6 +1,6 @@
-# Cây văn bản pháp luật XNK — 2026-12-09
+# Cây văn bản pháp luật XNK — 2026-12-10
 
-3526 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3527 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -3531,8 +3531,9 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Kiểm dịch động vật, thực vật, thuỷ sản, y tế `kiem-tra-chuyen-nganh/kiem-dich`
 
-47 văn bản, 37 chưa hết hiệu lực.
+48 văn bản, 38 chưa hết hiệu lực.
 
+- 🟢 [123/2026/VBHN-TT-BNNMT](../registry/van-ban/123-2026-vbhn-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về bảo vệ và kiểm dịch thực vật
 - 🟢 [114/2026/VBHN-TT-BNNMT](../registry/van-ban/114-2026-vbhn-tt-bnnmt.yaml) — Văn bản hợp nhất Quy chuẩn kỹ thuật quốc gia về Kiểm dịch và Bảo vệ thực vật
 - 🟢 [115/2026/VBHN-TT-BNNMT](../registry/van-ban/115-2026-vbhn-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật Quốc gia về Kiểm dịch và Bảo vệ thực vật
 - 🟢 [110/2026/VBHN-TT-BNNMT](../registry/van-ban/110-2026-vbhn-tt-bnnmt.yaml) — Ban hành quy định về quy trình phân tích nguy cơ dịch hại đối với vật thể thuộc diện kiểm dịch thực vật phải phân tích nguy cơ trước khi nhập khẩu vào Việt Nam
@@ -3751,8 +3752,9 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Danh mục thuộc Bộ Nông nghiệp và Môi trường `kiem-tra-chuyen-nganh/bnnmt`
 
-79 văn bản, 55 chưa hết hiệu lực.
+80 văn bản, 56 chưa hết hiệu lực.
 
+- 🟢 [123/2026/VBHN-TT-BNNMT](../registry/van-ban/123-2026-vbhn-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về bảo vệ và kiểm dịch thực vật
 - 🔵 [74/2026/TT-BNNMT](../registry/van-ban/74-2026-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về giám sát một số thông số chất lượng không khí bằng công nghệ viễn thám
 - 🔵 [64/2026/TT-BNNMT](../registry/van-ban/64-2026-tt-bnnmt.yaml) — Quy định về quản lý giống cây trồng lâm nghiệp và các biện pháp lâm sinh
 - 🔵 [68/2026/TT-BNNMT](../registry/van-ban/68-2026-tt-bnnmt.yaml) — Bãi bỏ một số quy định của Thông tư số 48/2012/TT-BNNPTNT ngày 26 tháng 9 năm 2012 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về chứng nhận sản phẩm thủy sản, trồng trọt, chăn nuôi được sản xuất, sơ chế phù hợp với Quy trình thực hành sản xuất nông nghiệp tốt được sửa đổi, bổ sung bởi Thông tư số 06/2018/TT-BNNPTNT

@@ -1,4 +1,4 @@
-# Quan hệ cũ – mới giữa các văn bản — 2026-12-09
+# Quan hệ cũ – mới giữa các văn bản — 2026-12-10
 
 Mũi tên đi từ văn bản MỚI tới văn bản bị tác động. Sinh tự động bằng `node tools/dung.mjs`.
 
@@ -340,6 +340,7 @@ flowchart LR
   n_12_2022_TT_BGTVT["12/2022/TT-BGTVT<br/>hết hiệu lực"]
   n_41_2018_TT_BGTVT["41/2018/TT-BGTVT<br/>hết hiệu lực"]
   n_120_2024_N__CP["120/2024/NĐ-CP<br/>còn hiệu lực"]
+  n_123_2026_VBHN_TT_BNNMT["123/2026/VBHN-TT-BNNMT<br/>còn hiệu lực"]
   n_127_2026_VBHN_N__BXD["127/2026/VBHN-NĐ-BXD<br/>còn hiệu lực"]
   n_60_2023_N__CP["60/2023/NĐ-CP<br/>còn hiệu lực"]
   n_129_2024_N__CP["129/2024/NĐ-CP<br/>còn hiệu lực"]
@@ -550,6 +551,8 @@ flowchart LR
   n_12_2020_TT_BNNPTNT -->|sửa đổi| n_18_2018_TT_BNNPTNT
   n_12_2022_TT_BGTVT -->|thay thế toàn bộ từ 2022-08-15| n_41_2018_TT_BGTVT
   n_120_2024_N__CP -->|sửa đổi từ 2024-11-15| n_102_2020_N__CP
+  n_123_2026_VBHN_TT_BNNMT -->|hợp nhất Bãi bỏ khoản 1 Điều 1 TT 55/2009/TT-BNNPTNT (hiệu lực từ 05-02-2024) từ 2026-12-07| n_15_2023_TT_BNNPTNT
+  n_123_2026_VBHN_TT_BNNMT -->|hợp nhất Quy định phân cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực trồng trọt và bảo vệ thực vật (hiệu lực từ 01-07-2025) từ 2026-12-07| n_12_2025_TT_BNNMT
   n_127_2026_VBHN_N__BXD -->|hợp nhất Nghị định gốc về kiểm tra, chứng nhận CLATKT và BVMT ô tô nhập khẩu và linh kiện nhập khẩu theo các điều ước quốc tế (HL 01-10-2023) từ 2026-10-02| n_60_2023_N__CP
   n_129_2024_N__CP -->|sửa đổi từ 2024-11-30| n_91_2016_N__CP
   n_129_2024_N__CP -->|sửa đổi từ 2024-11-30| n_155_2018_N__CP

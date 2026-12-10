@@ -1,19 +1,19 @@
 {
- "phien_ban": "2026-12-09",
+ "phien_ban": "2026-12-10",
  "luoc_do_phien_ban": "1.7.0",
  "chuan_thuc_the": "thuc-the-plhq@1",
  "lop_du_lieu": "RUT_TU_LUAT",
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
- "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-09).",
+ "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-10).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "thong_ke": {
-  "tong_thuc_the": 5280,
+  "tong_thuc_the": 5282,
   "so_chu_the_tuan_thu": 8,
-  "tong_diem_neo_dieu_khoan": 7445,
-  "so_dieu_khoan_nguon_a_da_quet": 21702,
+  "tong_diem_neo_dieu_khoan": 7450,
+  "so_dieu_khoan_nguon_a_da_quet": 21705,
   "theo_nhom": {
    "LOAI_HINH_HAI_QUAN": 40,
-   "QUY_CHUAN_TIEU_CHUAN": 111,
+   "QUY_CHUAN_TIEU_CHUAN": 113,
    "CHUNG_TU_BIEU_MAU": 1406,
    "THU_TUC_CHUYEN_NGANH": 27,
    "THOI_HAN_LUAT_DINH": 2387,
@@ -2359,6 +2359,53 @@
    "van": "77533bf7234eb79abf2832c10cf7e00cf54b705c40be20ad4604de77337b9249"
   },
   {
+   "id": "qc:qcvn-01-1-2009-bnnptnt",
+   "nhom": "QUY_CHUAN_TIEU_CHUAN",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "QCVN 01-1:2009/BNNPTNT",
+   "ten": "Quy chuẩn kỹ thuật quốc gia QCVN 01-1:2009/BNNPTNT",
+   "tu_khoa_dong_nghia": [
+    "QCVN 01-1 : 2009/BNNPTNT",
+    "QCVN 01-1:2009/BNNPTNT"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "123/2026/vbhn-tt-bnnmt",
+    "qc:qcvn-01-1-2009-bnnptnt",
+    "qcvn 01-1 : 2009/bnnptnt",
+    "qcvn 01-1:2009/bnnptnt",
+    "qcvn-01-1-2009-bnnptnt",
+    "quy chuẩn kỹ thuật quốc gia qcvn 01-1:2009/bnnptnt"
+   ],
+   "khoa_khong_dau": [
+    "123/2026/vbhn-tt-bnnmt",
+    "qc:qcvn-01-1-2009-bnnptnt",
+    "qcvn 01-1 : 2009/bnnptnt",
+    "qcvn 01-1:2009/bnnptnt",
+    "qcvn-01-1-2009-bnnptnt",
+    "quy chuan ky thuat quoc gia qcvn 01-1:2009/bnnptnt"
+   ],
+   "van_ban_can_cu": [
+    "123/2026/VBHN-TT-BNNMT"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:123-2026-vbhn-tt-bnnmt:d:3",
+     "so_hieu": "123/2026/VBHN-TT-BNNMT",
+     "vi_tri": [
+      373,
+      397
+     ],
+     "khop_nguyen_van": "QCVN 01-1 : 2009/BNNPTNT",
+     "van_tay": "d5f22529da30116a53b42ca9935c998d9b11e254ce26a11a94b8daa9551ea829"
+    }
+   ],
+   "thuoc_tinh": {
+    "phan_loai": "QCVN",
+    "so_lan_xuat_hien_dieu_khoan": 1
+   },
+   "van": "a087d2e46cab3b0819522ec7704e8e0327112de1f5556be6e49ae579ecd8fb17"
+  },
+  {
    "id": "qc:qcvn-01-105-2012-bnnptnt",
    "nhom": "QUY_CHUAN_TIEU_CHUAN",
    "lop_du_lieu": "RUT_TU_LUAT",
@@ -2772,6 +2819,86 @@
     "so_lan_xuat_hien_dieu_khoan": 4
    },
    "van": "d3af27fbe7d26b981c37ae54e91d90bf6d8f4fd6aecf3a4b54f4fc66d143fee1"
+  },
+  {
+   "id": "qc:qcvn-01-2-2009-bnnptnt",
+   "nhom": "QUY_CHUAN_TIEU_CHUAN",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "QCVN 01-2:2009/BNNPTNT",
+   "ten": "Quy chuẩn kỹ thuật quốc gia QCVN 01-2:2009/BNNPTNT",
+   "tu_khoa_dong_nghia": [
+    "QCVN 01-2 : 2009/BNNPTNT",
+    "QCVN 01-2:2009/BNNPTNT",
+    "QCVN 01-2: 2009/BNNPTNT"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "123/2026/vbhn-tt-bnnmt",
+    "qc:qcvn-01-2-2009-bnnptnt",
+    "qcvn 01-2 : 2009/bnnptnt",
+    "qcvn 01-2: 2009/bnnptnt",
+    "qcvn 01-2:2009/bnnptnt",
+    "qcvn-01-2-2009-bnnptnt",
+    "quy chuẩn kỹ thuật quốc gia qcvn 01-2:2009/bnnptnt"
+   ],
+   "khoa_khong_dau": [
+    "123/2026/vbhn-tt-bnnmt",
+    "qc:qcvn-01-2-2009-bnnptnt",
+    "qcvn 01-2 : 2009/bnnptnt",
+    "qcvn 01-2: 2009/bnnptnt",
+    "qcvn 01-2:2009/bnnptnt",
+    "qcvn-01-2-2009-bnnptnt",
+    "quy chuan ky thuat quoc gia qcvn 01-2:2009/bnnptnt"
+   ],
+   "van_ban_can_cu": [
+    "123/2026/VBHN-TT-BNNMT"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:123-2026-vbhn-tt-bnnmt:d:1",
+     "so_hieu": "123/2026/VBHN-TT-BNNMT",
+     "vi_tri": [
+      231,
+      255
+     ],
+     "khop_nguyen_van": "QCVN 01-2 : 2009/BNNPTNT",
+     "van_tay": "91794de895e82cae8045ad96d968252642c3e18c60fa41d17bd4f66879fd0ab7"
+    },
+    {
+     "id_dieu": "vb:123-2026-vbhn-tt-bnnmt:d:3",
+     "so_hieu": "123/2026/VBHN-TT-BNNMT",
+     "vi_tri": [
+      2411,
+      2435
+     ],
+     "khop_nguyen_van": "QCVN 01-2 : 2009/BNNPTNT",
+     "van_tay": "91794de895e82cae8045ad96d968252642c3e18c60fa41d17bd4f66879fd0ab7"
+    },
+    {
+     "id_dieu": "vb:123-2026-vbhn-tt-bnnmt:d:3",
+     "so_hieu": "123/2026/VBHN-TT-BNNMT",
+     "vi_tri": [
+      2619,
+      2642
+     ],
+     "khop_nguyen_van": "QCVN 01-2: 2009/BNNPTNT",
+     "van_tay": "063c0e654dcdf0a08a40630c914a3ead605f62cdb6e6252853e5c316e5b64d0e"
+    },
+    {
+     "id_dieu": "vb:123-2026-vbhn-tt-bnnmt:d:3",
+     "so_hieu": "123/2026/VBHN-TT-BNNMT",
+     "vi_tri": [
+      2873,
+      2896
+     ],
+     "khop_nguyen_van": "QCVN 01-2: 2009/BNNPTNT",
+     "van_tay": "063c0e654dcdf0a08a40630c914a3ead605f62cdb6e6252853e5c316e5b64d0e"
+    }
+   ],
+   "thuoc_tinh": {
+    "phan_loai": "QCVN",
+    "so_lan_xuat_hien_dieu_khoan": 4
+   },
+   "van": "dee1cfce326e6c13a0383322dafff20277b502d628a7414d9331295a9eb5a032"
   },
   {
    "id": "qc:qcvn-01-2012-bct",
