@@ -2,7 +2,7 @@
 
 > **Trạng thái:** bản nháp, CHỜ CEO DUYỆT. Chưa duyệt thì không viết mã.
 > **Ngày:** 11/12/2026 · **Bước 2** trong quy trình chuẩn (tầm nhìn → **thiết kế** → kế hoạch thực thi → thực thi).
-> **Phạm vi:** chỉ Quý 1/2027 của tầm nhìn 12 tháng. Mỗi quý sau có bản thiết kế riêng, viết khi quý đó bắt đầu.
+> **Phạm vi:** chỉ Quý 1/2027 của [tầm nhìn 12 tháng](../../TAM-NHIN-2027.md). Mỗi quý sau có bản thiết kế riêng, viết khi quý đó bắt đầu.
 > **Kế hoạch thực thi đi kèm:** [`../plans/2026-12-11-quy-1-2027-va-giac-quan.md`](../plans/2026-12-11-quy-1-2027-va-giac-quan.md)
 
 ## 1. Vấn đề
