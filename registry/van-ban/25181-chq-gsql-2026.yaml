@@ -1,0 +1,49 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 25181/CHQ-GSQL
+so_hieu_khac:
+  - 25181/CHQ-GSQL/2026
+loai: CONG_VAN
+ten: Về thủ tục hải quan đối với hàng hóa vận chuyển chịu sự giám sát hải quan (khai 01 tờ khai vận chuyển độc lập cho toàn bộ chặng có thay đổi phương thức vận chuyển, phương tiện vận tải tại cảng trung chuyển)
+co_quan: CHQ
+ngay_ban_hanh: '2026-12-08'
+tinh_trang: CHUA_XAC_MINH
+nhanh:
+  - hai-quan/kiem-tra-giam-sat
+  - hai-quan/thu-tuc
+  - hai-quan/so-tay-nghiep-vu
+nguon:
+  - url: https://thuvienphapluat.vn/cong-van/Xuat-nhap-khau/Cong-van-25181-CHQ-GSQL-2026-thu-tuc-hai-quan-hang-hoa-van-chuyen-chiu-su-giam-sat-hai-quan-737576.aspx
+    truy_cap: '2026-12-11'
+xac_minh:
+  muc: CHUA_XAC_MINH
+  pham_vi: >-
+    Chỉ có đầu mối: (1) bài Facebook trang "Thủ Tục Hải Quan Việt Nam" (gắn nhãn "Nội dung AI", bậc C) nêu Công văn số
+    25181/CHQ-GSQL ngày 08-12-2026 của Cục Hải quan trả lời Công văn 060/2026/GSC của Gemadept về việc khai 01 tờ khai
+    vận chuyển độc lập cho toàn bộ chặng có thay đổi phương thức vận chuyển, phương tiện vận tải tại cảng trung chuyển;
+    (2) đoạn trích kết quả tìm kiếm của thuvienphapluat.vn (id 737576) ghi số hiệu 25181/CHQ-GSQL, ngày ban hành
+    08-12-2026, người ký Nguyễn Bắc Hải, liên quan cảng trung chuyển khu vực Cái Mép - Thị Vải. Ngày 11-12-2026 chưa mở
+    được toàn văn: thuvienphapluat.vn trả HTTP 403, customs.gov.vn và files.customs.gov.vn không kết nối được từ môi
+    trường làm việc. Chưa đối chiếu số hiệu, trích yếu, nội dung, người ký trên nguồn bậc A hay B.
+  hieu_luc_da_doi_chieu: false
+  ngay: '2026-12-11'
+  boi: claude-code@ozvietnam
+  chan:
+    ma: THIEU_PDF_A
+    ngay: '2026-12-11'
+    viec_tiep: >-
+      Tìm PDF ký số trên customs.gov.vn (chuyên mục văn bản, cid=1294) hoặc files.customs.gov.vn; đối chiếu trích yếu,
+      người ký, căn cứ dẫn (Thông tư 121/2025/TT-BTC, Công văn 13720/CHQ-GSQL, 15885/CHQ-GSQL năm 2026) rồi mới ghi
+      quan_he, toan_van và nâng mức xác minh.
+ghi_chu: >-
+  Đầu mối từ người dùng (ảnh chụp bài Facebook ngày 11-12-2026). Bài viết nêu các điểm cần đối chiếu khi có bản gốc,
+  CHƯA kiểm chứng: Mẫu số 09a/VBĐN/GSQL (đánh dấu nội dung đề nghị "Thay đổi phương thức vận chuyển, phương tiện vận
+  tải" / "Chuyển tải lưu kho", liệt kê từng chặng), Mẫu số 10/BBBG/GSQL (biên bản bàn giao khi đổi phương tiện tại cảng
+  trung chuyển), mã cờ báo nhập/xuất khẩu (C, E, I) và mã mục đích vận chuyển (CTR, ECD, ICD), thời gian vận chuyển theo
+  chỉ tiêu 7.17 tiết d điểm 2 Phụ lục I Thông tư 121/2025/TT-BTC và từng chặng đường thủy nội địa. Không dùng các điểm
+  này làm căn cứ khai báo khi chưa đối chiếu bản gốc.
+tu_khoa:
+  - van-chuyen-doc-lap
+  - hang-van-chuyen-chiu-su-giam-sat
+  - cang-trung-chuyen
+  - cai-mep-thi-vai
+  - thay-doi-phuong-thuc-van-chuyen
