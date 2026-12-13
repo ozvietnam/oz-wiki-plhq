@@ -1,6 +1,6 @@
 {
   "phien_ban": "2026-12-13",
-  "luoc_do_phien_ban": "1.8.0",
+  "luoc_do_phien_ban": "1.9.0",
   "chuan_thay_doi": "bang-thay-doi@1",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
@@ -9,13 +9,13 @@
   "che_do_so_sanh": "SO_SANH_BAN_CHUP",
   "tu_phien_ban": "2026-12-13",
   "den_phien_ban": "2026-12-13",
-  "co_thay_doi": false,
+  "co_thay_doi": true,
   "thong_ke": {
     "van_ban_moi": 0,
     "van_ban_go_bo": 0,
     "doi_tinh_trang": 0,
-    "canh_quan_he_moi": 0,
-    "dieu_khoan_bi_sua": 0,
+    "canh_quan_he_moi": 3,
+    "dieu_khoan_bi_sua": 4,
     "so_van_ban_bo_sung_dieu_khoan_nguon_a": 0,
     "pvtm_thay_doi": 0,
     "fta_thay_doi": 0,
@@ -25,11 +25,95 @@
   "van_ban_moi": [],
   "van_ban_go_bo": [],
   "doi_tinh_trang": [],
-  "canh_quan_he_moi": [],
-  "dieu_khoan_bi_sua": [],
+  "canh_quan_he_moi": [
+    {
+      "loai_quan_he": "sua_doi",
+      "tu": "90/2025/QH15",
+      "den": "107/2016/QH13",
+      "pham_vi": "Sửa đổi, bổ sung khoản 21 và bãi bỏ khoản 18 Điều 16 Luật Thuế XK, thuế NK về miễn thuế khoa học công nghệ, đổi mới sáng tạo (Điều 5)",
+      "tu_ngay": "2025-07-01",
+      "can_cu": "Điều 5 Luật 90/2025/QH15",
+      "ma_hs_anh_huong": [],
+      "thu_tuc_anh_huong": []
+    },
+    {
+      "loai_quan_he": "sua_doi",
+      "tu": "90/2025/QH15",
+      "den": "48/2024/QH15",
+      "pham_vi": "Sửa đổi, bổ sung điểm a khoản 1 Điều 9 Luật Thuế GTGT về xuất khẩu tại chỗ và DNCX (Điều 4)",
+      "tu_ngay": "2025-07-01",
+      "can_cu": "Điều 4 Luật 90/2025/QH15",
+      "ma_hs_anh_huong": [],
+      "thu_tuc_anh_huong": []
+    },
+    {
+      "loai_quan_he": "sua_doi",
+      "tu": "90/2025/QH15",
+      "den": "54/2014/QH13",
+      "pham_vi": "Sửa đổi, bổ sung Điều 42 và chế độ ưu tiên Luật Hải quan (Điều 3)",
+      "tu_ngay": "2025-07-01",
+      "can_cu": "Điều 3 Luật 90/2025/QH15",
+      "ma_hs_anh_huong": [],
+      "thu_tuc_anh_huong": []
+    }
+  ],
+  "dieu_khoan_bi_sua": [
+    {
+      "id": "vb:107-2016-qh13:d:16",
+      "so_hieu": "107/2016/QH13",
+      "dieu": 16,
+      "loai_bien_dong": "TRANG_THAI_DIEU_DOI",
+      "trang_thai_dieu_cu": "NGUYEN_BAN",
+      "trang_thai_dieu": "DA_SUA_DOI",
+      "van_ban_tac_dong": null,
+      "van_cu": "80d98fc62131ee5c5346bb11bd990b0ab75826aa90f1b52061e8b4962aaf45f0",
+      "van_moi": "80d98fc62131ee5c5346bb11bd990b0ab75826aa90f1b52061e8b4962aaf45f0",
+      "ma_hs_anh_huong": [],
+      "thu_tuc_anh_huong": []
+    },
+    {
+      "id": "vb:107-2016-qh13:d:17",
+      "so_hieu": "107/2016/QH13",
+      "dieu": 17,
+      "loai_bien_dong": "TRANG_THAI_DIEU_DOI",
+      "trang_thai_dieu_cu": "NGUYEN_BAN",
+      "trang_thai_dieu": "DA_SUA_DOI",
+      "van_ban_tac_dong": null,
+      "van_cu": "16d4a04c1c7d1892d04446472b63f83ba35a21e17c2fb822153a1102f9204049",
+      "van_moi": "16d4a04c1c7d1892d04446472b63f83ba35a21e17c2fb822153a1102f9204049",
+      "ma_hs_anh_huong": [],
+      "thu_tuc_anh_huong": []
+    },
+    {
+      "id": "vb:48-2024-qh15:d:9",
+      "so_hieu": "48/2024/QH15",
+      "dieu": 9,
+      "loai_bien_dong": "TRANG_THAI_DIEU_DOI",
+      "trang_thai_dieu_cu": "NGUYEN_BAN",
+      "trang_thai_dieu": "DA_SUA_DOI",
+      "van_ban_tac_dong": null,
+      "van_cu": "ade81fdc3b72ae90d8872600b40e297cc985a087d34c2f3b2c357e80ff720a03",
+      "van_moi": "ade81fdc3b72ae90d8872600b40e297cc985a087d34c2f3b2c357e80ff720a03",
+      "ma_hs_anh_huong": [],
+      "thu_tuc_anh_huong": []
+    },
+    {
+      "id": "vb:54-2014-qh13:d:42",
+      "so_hieu": "54/2014/QH13",
+      "dieu": 42,
+      "loai_bien_dong": "TRANG_THAI_DIEU_DOI",
+      "trang_thai_dieu_cu": "NGUYEN_BAN",
+      "trang_thai_dieu": "DA_SUA_DOI",
+      "van_ban_tac_dong": null,
+      "van_cu": "d8137e2baed0642cc019531483b020d2b4ed75dd265a153f6c552a9c2de1edbf",
+      "van_moi": "d8137e2baed0642cc019531483b020d2b4ed75dd265a153f6c552a9c2de1edbf",
+      "ma_hs_anh_huong": [],
+      "thu_tuc_anh_huong": []
+    }
+  ],
   "pvtm_thay_doi": [],
   "fta_thay_doi": [],
   "thu_tuc_anh_huong": [],
   "ma_hs_anh_huong": [],
-  "van": "4cbac695a38d2fa91250ee02b276338def6c1f7cc9446fabf088d700c7685782"
+  "van": "11b27762e1dc829adcbdc441c228b1df6d6a2cf7acb3a778640f1d8a436eeca0"
 }

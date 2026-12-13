@@ -1,11 +1,11 @@
 {
  "phien_ban": "2026-12-13",
- "luoc_do_phien_ban": "1.8.0",
+ "luoc_do_phien_ban": "1.9.0",
  "lop_du_lieu": "BO_TRO",
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-13).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 6989,
+ "tong": 7011,
  "chunks": [
   {
    "chunk_id": "dong-bo-quan-diem-phan-loai#1",
@@ -5778,6 +5778,184 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "bao-ho-so-huu-tri-tue-tai-bien-gioi#1",
+   "slug": "bao-ho-so-huu-tri-tue-tai-bien-gioi",
+   "duong_dan": "wiki/concepts/bao-ho-so-huu-tri-tue-tai-bien-gioi.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Bảo hộ quyền sở hữu trí tuệ tại biên giới và kiểm soát hàng giả XNK",
+   "muc": "Definition",
+   "noi_dung": "**Bảo hộ quyền sở hữu trí tuệ (SHTT) tại biên giới** là cơ chế kiểm tra, giám sát và tạm dừng làm thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu có dấu hiệu xâm phạm quyền SHTT hoặc là hàng giả mạo nhãn hiệu, chỉ dẫn địa lý, sao chép lậu. Hệ thống pháp lý hiện hành gồm Điều 73–76 Luật Hải quan [[sources/54-2014-qh13|54/2014/QH13]], Điều 216–218 Luật SHTT [[sources/50-2005-qh11|50/2005/QH11]] (sửa đổi tại [[sources/07-2022-qh15|07/2022/QH15]]), Thông tư [[sources/13-2015-tt-btc|13/2015/TT-BTC]] được sửa đổi bởi [[sources/13-2020-tt-btc|13/2020/TT-BTC]] và [[sources/06-2026-tt-btc|06/2026/TT-BTC]] (hiệu lực `01/03/2026`). Đây là trụ cột tri thức pháp lý cho hệ thống `oz-shtt` và hồ sơ tuân thủ lô hàng (`ho-so-tuan-thu@1`).",
+   "tags": [
+    "so-huu-tri-tue",
+    "shtt",
+    "tam-dung-thong-quan",
+    "hang-gia",
+    "nhan-hang-hoa"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "54/2014/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=175358&pageid=27160"
+    },
+    {
+     "so_hieu": "50/2005/QH11",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2006-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=30015"
+    },
+    {
+     "so_hieu": "07/2022/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/155-vbhn-vpqh.pdf"
+    },
+    {
+     "so_hieu": "13/2015/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-03-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2015-tt-btc-7958.htm"
+    },
+    {
+     "so_hieu": "13/2020/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2020-04-20",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-13-2020-tt-btc-30929.htm"
+    },
+    {
+     "so_hieu": "06/2026/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-03-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2026-tt-btc-468899.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "bao-ho-so-huu-tri-tue-tai-bien-gioi#2",
+   "slug": "bao-ho-so-huu-tri-tue-tai-bien-gioi",
+   "duong_dan": "wiki/concepts/bao-ho-so-huu-tri-tue-tai-bien-gioi.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Bảo hộ quyền sở hữu trí tuệ tại biên giới và kiểm soát hàng giả XNK",
+   "muc": "Ba cơ chế kiểm soát SHTT qua biên giới",
+   "noi_dung": "1. **Đăng ký kiểm tra, giám sát SHTT tại Cục Hải quan (Điều 74–75 [[sources/54-2014-qh13]], Điều 1 khoản 2–3 [[sources/06-2026-tt-btc]]):**\n   - Chủ thể quyền hoặc người được ủy quyền nộp hồ sơ điện tử qua Hệ thống xử lý dữ liệu điện tử hải quan kèm văn bằng bảo hộ còn hiệu lực và đặc điểm nhận diện hàng thật/hàng vi phạm.\n   - Thời hạn xử lý đơn của Cục Hải quan: chậm nhất **20 ngày làm việc** kể từ ngày nhận đủ hồ sơ.\n   - Thời hạn áp dụng biện pháp giám sát: **02 năm** kể từ ngày được chấp nhận (có thể gia hạn **02 năm**, không vượt quá thời hạn bảo hộ văn bằng). Khi phát hiện lô hàng nghi vấn, chủ thể quyền có **03 ngày làm việc** từ lúc nhận thông báo để nộp đơn yêu cầu tạm dừng + khoản bảo đảm.\n2. **Tạm dừng làm thủ tục hải quan theo yêu cầu (Điều 74, 76 [[sources/54-2014-qh13]], Điều 217 [[sources/50-2005-qh11]], Điều 9–10 [[sources/13-2015-tt-btc]]):**\n   - Tiếp nhận tại Hải quan nơi làm thủ tục và xử lý trong vòng **02 giờ làm việc** kể từ khi nhận đủ hồ sơ + khoản tiền bảo đảm bằng **20% giá trị lô hàng** (hoặc tối thiểu **20.000.000 VNĐ** nếu không xác định được trị giá) hoặc **chứng thư bảo lãnh của ngân hàng / tổ chức tín dụng**.\n   - Thời hạn tạm dừng: **10 ngày làm việc** (có thể gia hạn một lần nhưng tổng không quá **20 ngày làm việc** nếu có lý do chính đáng và nộp thêm khoản bảo đảm). Hoàn trả khoản bảo đảm trong **10 ngày làm việc** sau khi hoàn thành thủ tục nếu tiếp tục thông quan theo Điều 11 [[sources/06-2026-tt-btc|06/2026/TT-BTC]].\n3. **Chủ động tạm dừng hàng giả mạo SHTT & kiểm soát TMĐT xuyên biên giới (Điều 10a & Điều 14a [[sources/06-2026-tt-btc]]):**\n   - **Điều 10a:** Đội trưởng Hải quan nơi đăng ký tờ khai chủ động ban hành Quyết định tạm dừng (Mẫu số 10 Phụ lục II) khi có căn cứ rõ ràng về hàng giả mạo nhãn hiệu, chỉ dẫn địa lý, sao chép lậu và thông báo cho chủ thể quyền trong **08 giờ làm việc**.\n   - **Điều 14a:** Kiểm tra, giám sát hàng hóa XNK liên quan SHTT giao dịch qua thương mại điện tử theo nguyên tắc quản lý rủi ro; áp dụng ngay trình tự chủ động tạm dừng khi có căn cứ rõ ràng.",
+   "tags": [
+    "so-huu-tri-tue",
+    "shtt",
+    "tam-dung-thong-quan",
+    "hang-gia",
+    "nhan-hang-hoa"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "06/2026/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-03-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2026-tt-btc-468899.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "bao-ho-so-huu-tri-tue-tai-bien-gioi#3",
+   "slug": "bao-ho-so-huu-tri-tue-tai-bien-gioi",
+   "duong_dan": "wiki/concepts/bao-ho-so-huu-tri-tue-tai-bien-gioi.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Bảo hộ quyền sở hữu trí tuệ tại biên giới và kiểm soát hàng giả XNK",
+   "muc": "Liên thông [[concepts/nhan-hang-hoa-nhap-khau|Ghi nhãn hàng hóa (`37/2026/NĐ-CP`)]] & Chế tài doanh nghiệp",
+   "noi_dung": "- **Tại khâu thông quan:** Hàng nhập khẩu bắt buộc có **nhãn gốc vật lý** thể hiện tên hàng hóa, xuất xứ hàng hóa (hoặc nơi hoàn thiện cuối cùng), tên và địa chỉ tổ chức sản xuất/chịu trách nhiệm ở nước ngoài (khoản 2 Điều 42 [[sources/37-2026-nd-cp]]).\n- **Trước khi lưu thông thị trường:** Phải gắn **nhãn phụ tiếng Việt** giữ nguyên nhãn gốc (Điều 39 khoản 3, Điều 40), trừ 4 trường hợp miễn nhãn phụ tại khoản 4 Điều 40 (linh kiện bảo hành, nguyên liệu/phụ gia/linh kiện sản xuất nội bộ, hàng mẫu thử nghiệm/hội chợ, thiết bị hỗ trợ máy móc sản xuất không bán ra thị trường) hoặc các loại trừ ghi nhãn tại khoản 2 Điều 35 (TNTX, quá cảnh, trung chuyển, kho ngoại quan xuất đi nước thứ 3).\n- **Chế tài Túi tiền & Danh dự:** Hành vi nhập khẩu, quá cảnh, buôn bán hàng giả mạo nhãn hiệu/chỉ dẫn địa lý bị xử phạt tới **500.000.000 VNĐ** đối với tổ chức (`250.000.000 VNĐ` đối với cá nhân) theo Điều 2 & Điều 12 [[sources/99-2013-nd-cp]] (sửa đổi bởi [[sources/46-2024-nd-cp]]) và buộc tiêu hủy/tái xuất, gắn với định nghĩa hàng giả tại [[sources/98-2020-nd-cp]].",
+   "tags": [
+    "so-huu-tri-tue",
+    "shtt",
+    "tam-dung-thong-quan",
+    "hang-gia",
+    "nhan-hang-hoa"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "37/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-23",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=216764&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "bao-ho-so-huu-tri-tue-tai-bien-gioi#4",
+   "slug": "bao-ho-so-huu-tri-tue-tai-bien-gioi",
+   "duong_dan": "wiki/concepts/bao-ho-so-huu-tri-tue-tai-bien-gioi.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Bảo hộ quyền sở hữu trí tuệ tại biên giới và kiểm soát hàng giả XNK",
+   "muc": "Key sources",
+   "noi_dung": "- [[sources/54-2014-qh13]] — Luật Hải quan (Điều 73–76).\n- [[sources/50-2005-qh11]] & [[sources/07-2022-qh15]] — Luật Sở hữu trí tuệ (Điều 216–218).\n- [[sources/13-2015-tt-btc]], [[sources/13-2020-tt-btc]], [[sources/06-2026-tt-btc]] — Quy trình giám sát, tạm dừng chủ động Điều 10a và TMĐT Điều 14a.\n- [[sources/99-2013-nd-cp]], [[sources/46-2024-nd-cp]], [[sources/98-2020-nd-cp]] — Chế tài xử phạt vi phạm SHTT và hàng giả.\n- [[sources/37-2026-nd-cp]] — Quy định hiện hành về nhãn hàng hóa và nhãn phụ tiếng Việt.",
+   "tags": [
+    "so-huu-tri-tue",
+    "shtt",
+    "tam-dung-thong-quan",
+    "hang-gia",
+    "nhan-hang-hoa"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "bao-ho-so-huu-tri-tue-tai-bien-gioi#5",
+   "slug": "bao-ho-so-huu-tri-tue-tai-bien-gioi",
+   "duong_dan": "wiki/concepts/bao-ho-so-huu-tri-tue-tai-bien-gioi.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Bảo hộ quyền sở hữu trí tuệ tại biên giới và kiểm soát hàng giả XNK",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/nhan-hang-hoa-nhap-khau]]\n- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[concepts/doc-tinh-trang-hieu-luc]]",
+   "tags": [
+    "so-huu-tri-tue",
+    "shtt",
+    "tam-dung-thong-quan",
+    "hang-gia",
+    "nhan-hang-hoa"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "cat-giam-thu-tuc-hanh-chinh-bnnmt#1",
    "slug": "cat-giam-thu-tuc-hanh-chinh-bnnmt",
    "duong_dan": "wiki/concepts/cat-giam-thu-tuc-hanh-chinh-bnnmt.md",
@@ -7733,6 +7911,117 @@
     "evfta",
     "eu",
     "xuat-xu"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "giao-thoa-kiem-tra-chuyen-nganh-da-bo#1",
+   "slug": "giao-thoa-kiem-tra-chuyen-nganh-da-bo",
+   "duong_dan": "wiki/concepts/giao-thoa-kiem-tra-chuyen-nganh-da-bo.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Giao thoa kiểm tra chuyên ngành đa bộ ngành trong thông quan XNK",
+   "muc": "Definition",
+   "noi_dung": "**Giao thoa kiểm tra chuyên ngành đa bộ ngành** xảy ra khi một lô hàng xuất nhập khẩu đồng thời chịu sự điều chỉnh của từ 2 bộ quản lý chuyên ngành trở lên hoặc vừa phải kiểm tra chất lượng / cấp phép vừa chịu điều tiết hải quan, thuế hoặc ghi nhãn. Khi lập bộ hồ sơ tuân thủ lô hàng (`ho-so-tuan-thu@1`), doanh nghiệp phải đối chiếu song song tất cả văn bản đang có hiệu lực tại ngày mở tờ khai để tránh kẹt thông quan do thiếu một mảnh ghép.",
+   "tags": [
+    "kiem-tra-chuyen-nganh",
+    "giao-thoa-da-bo",
+    "attp",
+    "kiem-dich",
+    "hoa-chat",
+    "xang-dau"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "giao-thoa-kiem-tra-chuyen-nganh-da-bo#2",
+   "slug": "giao-thoa-kiem-tra-chuyen-nganh-da-bo",
+   "duong_dan": "wiki/concepts/giao-thoa-kiem-tra-chuyen-nganh-da-bo.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Giao thoa kiểm tra chuyên ngành đa bộ ngành trong thông quan XNK",
+   "muc": "Bốn vùng giao thoa điển hình",
+   "noi_dung": "1. **Thực phẩm, thủy sản, nông sản & lâm sản (`BYT` + `BNNMT` + `CHQ` + Ghi nhãn):**\n   - Sản phẩm động vật trên cạn, thủy sản làm thực phẩm vừa phải **kiểm dịch** vừa phải **kiểm tra nhà nước về ATTP** theo Nghị định [[sources/15-2018-nd-cp]] (tiếp tục áp dụng trong thời gian Nghị định [[sources/46-2026-nd-cp]] bị tạm ngưng theo Nghị quyết [[sources/09-2026-nq-cp]]), cùng hướng dẫn tháo gỡ vướng mắc cửa khẩu tại Công văn [[sources/8881-chq-gsql-2026|8881/CHQ-GSQL]] và chuẩn nhãn hàng hóa [[sources/37-2026-nd-cp]].\n   - Gỗ tròn, gỗ xẻ nhập khẩu vừa phải **kiểm dịch thực vật** theo Thông tư [[sources/33-2014-tt-bnnptnt]] (và sửa đổi bổ sung danh mục tại [[sources/14-2024-tt-bnnptnt]]) vừa phải chứng minh nguồn gốc **gỗ hợp pháp VNTLAS** theo Nghị định [[sources/102-2020-nd-cp]] (sửa đổi bởi [[sources/120-2024-nd-cp]]).\n2. **Hóa chất lưỡng dụng vs Tiền chất công nghiệp vs Tiền chất thuốc nổ (`BCT` + `BCA` + `BQP`):**\n   - Luật Hóa chất [[sources/69-2025-qh15]] cùng bộ 3 Nghị định [[sources/24-2026-nd-cp]], [[sources/25-2026-nd-cp]], [[sources/26-2026-nd-cp]] quy định danh mục hóa chất cấm, hóa chất kiểm soát đặc biệt, khai báo hóa chất nhập khẩu qua NSW.\n   - Khi chất hóa học đồng thời là **tiền chất thuốc nổ hoặc vật liệu nổ công nghiệp**, giao thoa thêm chế độ quản lý nghiêm ngặt về giấy phép vận chuyển, sử dụng và kinh doanh theo Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ [[sources/42-2024-qh15]] (và bắt buộc làm thủ tục tại cửa khẩu nhập theo `31/2026/QĐ-TTg`).\n3. **Xăng, nhiên liệu điêzen và nhiên liệu sinh học (`BKHCN` + `BCT` + Thuế):**\n   - Kiểm tra chất lượng nhóm sản phẩm rủi ro cao / công bố hợp quy thực hiện theo Quy chuẩn [[sources/qcvn-1-2023-bkhcn|QCVN 1:2023/BKHCN]] (`16/2022/TT-BKHCN` và Sửa đổi `01:2026` theo `19/2026/TT-BKHCN`) gắn với Danh mục rủi ro của Thông tư [[sources/36-2026-tt-bkhcn]] (theo [[sources/37-2026-nd-cp]]), song song với chính sách thuế suất nhập khẩu xăng dầu theo [[sources/72-2026-nd-cp]].\n4. **Doanh nghiệp chế xuất (DNCX), xuất khẩu tại chỗ & Công nghệ cao (Hải quan + GTGT + Miễn thuế):**\n   - Hàng hóa giao dịch qua khu phi thuế quan / DNCX chịu đồng thời Luật Hải quan `54/2014/QH13` (được sửa bởi Điều 3 Luật [[sources/90-2025-qh15]]), Luật Thuế GTGT [[sources/48-2024-qh15]] (sửa bởi Điều 4 Luật [[sources/90-2025-qh15]] và hướng dẫn tại Nghị định [[sources/181-2025-nd-cp]]) và chính sách miễn thuế XNK / bán dẫn tại Điều 5 Luật [[sources/90-2025-qh15]] & Nghị định [[sources/182-2025-nd-cp]].",
+   "tags": [
+    "kiem-tra-chuyen-nganh",
+    "giao-thoa-da-bo",
+    "attp",
+    "kiem-dich",
+    "hoa-chat",
+    "xang-dau"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "31/2026/QĐ-TTg",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-08-14",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-31-2026-qd-ttg-469911.htm"
+    },
+    {
+     "so_hieu": "QCVN 1:2023/BKHCN",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-02-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=207068"
+    },
+    {
+     "so_hieu": "54/2014/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=175358&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "giao-thoa-kiem-tra-chuyen-nganh-da-bo#3",
+   "slug": "giao-thoa-kiem-tra-chuyen-nganh-da-bo",
+   "duong_dan": "wiki/concepts/giao-thoa-kiem-tra-chuyen-nganh-da-bo.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Giao thoa kiểm tra chuyên ngành đa bộ ngành trong thông quan XNK",
+   "muc": "Key sources",
+   "noi_dung": "- [[sources/15-2018-nd-cp]], [[sources/09-2026-nq-cp]], [[sources/8881-chq-gsql-2026]], [[sources/37-2026-nd-cp]] — Giao thoa ATTP, kiểm dịch và ghi nhãn.\n- [[sources/33-2014-tt-bnnptnt]], [[sources/14-2024-tt-bnnptnt]], [[sources/102-2020-nd-cp]], [[sources/120-2024-nd-cp]] — Kiểm dịch thực vật và hệ thống bảo đảm gỗ hợp pháp VNTLAS.\n- [[sources/69-2025-qh15]], [[sources/24-2026-nd-cp]], [[sources/25-2026-nd-cp]], [[sources/26-2026-nd-cp]], [[sources/42-2024-qh15]] — Hóa chất, tiền chất và vật liệu nổ.\n- [[sources/qcvn-1-2023-bkhcn]], [[sources/36-2026-tt-bkhcn]], [[sources/72-2026-nd-cp]] — Quy chuẩn kỹ thuật và thuế xăng dầu / nhiên liệu sinh học.\n- [[sources/90-2025-qh15]], [[sources/48-2024-qh15]], [[sources/181-2025-nd-cp]], [[sources/182-2025-nd-cp]] — Giao thoa Hải quan – GTGT – Miễn thuế công nghệ cao.",
+   "tags": [
+    "kiem-tra-chuyen-nganh",
+    "giao-thoa-da-bo",
+    "attp",
+    "kiem-dich",
+    "hoa-chat",
+    "xang-dau"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "giao-thoa-kiem-tra-chuyen-nganh-da-bo#4",
+   "slug": "giao-thoa-kiem-tra-chuyen-nganh-da-bo",
+   "duong_dan": "wiki/concepts/giao-thoa-kiem-tra-chuyen-nganh-da-bo.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Giao thoa kiểm tra chuyên ngành đa bộ ngành trong thông quan XNK",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/kiem-tra-nha-nuoc-an-toan-thuc-pham]]\n- [[concepts/hoa-chat-tien-chat-cas-xnk]]\n- [[concepts/nhan-hang-hoa-nhap-khau]]\n- [[concepts/go-rung]]\n- [[concepts/mien-thue-xuat-nhap-khau]]",
+   "tags": [
+    "kiem-tra-chuyen-nganh",
+    "giao-thoa-da-bo",
+    "attp",
+    "kiem-dich",
+    "hoa-chat",
+    "xang-dau"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
@@ -13329,6 +13618,232 @@
     "ban-co-yeu",
     "crypto",
     "xnk"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "mien-thue-xuat-nhap-khau#1",
+   "slug": "mien-thue-xuat-nhap-khau",
+   "duong_dan": "wiki/concepts/mien-thue-xuat-nhap-khau.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Miễn thuế, giảm thuế và không thu thuế xuất nhập khẩu đa bước",
+   "muc": "Definition",
+   "noi_dung": "**Miễn thuế, giảm thuế và không thu thuế xuất khẩu, thuế nhập khẩu** là cơ chế ưu đãi theo mục đích sử dụng và loại hình tờ khai (`E21`, `E31`, `E11`, `A12`, `G13`, `H11`), được quy định tập trung tại Điều 16 Luật [[sources/107-2016-qh13|107/2016/QH13]] (sửa đổi bởi Điều 5 Luật [[sources/90-2025-qh15|90/2025/QH15]]), Nghị định [[sources/134-2016-nd-cp|134/2016/NĐ-CP]] được sửa đổi bởi Nghị định [[sources/18-2021-nd-cp|18/2021/NĐ-CP]] và Nghị định [[sources/182-2025-nd-cp|182/2025/NĐ-CP]], cùng quy định định mức hàng giá trị nhỏ qua chuyển phát nhanh / TMĐT tại Quyết định [[sources/01-2025-qd-ttg|01/2025/QĐ-TTg]] và Nghị định [[sources/417-2026-nd-cp|417/2026/NĐ-CP]].",
+   "tags": [
+    "mien-thue",
+    "gia-cong",
+    "sxxk",
+    "dncx",
+    "tai-cho",
+    "tmdt"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "107/2016/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2016-09-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=184599&pageid=27160"
+    },
+    {
+     "so_hieu": "90/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214558"
+    },
+    {
+     "so_hieu": "134/2016/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2016-09-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=186707&pageid=27160"
+    },
+    {
+     "so_hieu": "18/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2021-04-25",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=202806&pageid=27160"
+    },
+    {
+     "so_hieu": "182/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=214329&pageid=27160"
+    },
+    {
+     "so_hieu": "01/2025/QĐ-TTg",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-02-18",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=98391&cid=1294"
+    },
+    {
+     "so_hieu": "417/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-03-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220347"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "mien-thue-xuat-nhap-khau#2",
+   "slug": "mien-thue-xuat-nhap-khau",
+   "duong_dan": "wiki/concepts/mien-thue-xuat-nhap-khau.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Miễn thuế, giảm thuế và không thu thuế xuất nhập khẩu đa bước",
+   "muc": "Các nhóm miễn thuế trọng tâm theo điều kiện đa bước",
+   "noi_dung": "1. **Gia công, sản xuất xuất khẩu (SXXK), DNCX và xuất nhập khẩu tại chỗ (`E21`, `E31`, `E11`):**\n   - Điều kiện miễn thuế nguyên liệu, vật tư, linh kiện nhập khẩu để gia công / sản xuất hàng hóa xuất khẩu — bao gồm trường hợp thuê gia công lại, sản xuất sản phẩm xuất khẩu vào khu phi thuế quan / DNCX, định mức tiêu hao thực tế và xử lý phế liệu, phế phẩm — quy định tại Điều 10, Điều 11, Điều 12 [[sources/134-2016-nd-cp]] đã sửa đổi toàn diện bởi [[sources/18-2021-nd-cp]].\n   - Trường hợp chuyển đổi mục đích sử dụng, chuyển tiêu thụ nội địa nguyên liệu/sản phẩm gia công hoặc SXXK thì không còn đáp ứng điều kiện miễn thuế: người nộp thuế phải đăng ký tờ khai hải quan mới và kê khai, nộp đủ tiền thuế nhập khẩu và thuế GTGT theo quy định tại [[sources/134-2016-nd-cp]] và [[sources/38-2015-tt-btc]].\n   - Thủ tục thông báo cơ sở sản xuất, lập và nộp báo cáo quyết toán tình hình sử dụng nguyên liệu vật tư theo năm tài chính và thủ tục hải quan xuất nhập khẩu tại chỗ thực hiện theo Điều 60, Điều 86 [[sources/38-2015-tt-btc]], [[sources/39-2018-tt-btc]] và [[sources/121-2025-tt-btc]] cùng [[sources/08-2015-nd-cp]] & [[sources/167-2025-nd-cp]].\n2. **Tạo tài sản cố định, khoa học công nghệ, bán dẫn và đổi mới sáng tạo:**\n   - Luật [[sources/90-2025-qh15]] Điều 5 (hiệu lực `01/07/2025`) sửa đổi khoản 21 Điều 16 [[sources/107-2016-qh13]], mở rộng miễn thuế nhập khẩu cho hàng hóa nhập khẩu phát triển khoa học, công nghệ, đổi mới sáng tạo, công nghiệp công nghệ số và bán dẫn.\n   - [[sources/182-2025-nd-cp]] hướng dẫn chi tiết hồ sơ, danh mục, cơ chế tự kê khai / xác định danh mục miễn thuế sửa đổi [[sources/134-2016-nd-cp]] và [[sources/18-2021-nd-cp]].\n3. **Hàng tạm nhập, tái xuất có thời hạn, bảo hành, sửa chữa và quà biếu:**\n   - Bảo đảm thực hiện điều kiện tái xuất trong thời hạn đăng ký tại Điều 50–55 [[sources/08-2015-nd-cp]] (sửa bởi [[sources/167-2025-nd-cp]]) kết hợp Điều 13–15 [[sources/134-2016-nd-cp]] & [[sources/18-2021-nd-cp]]; nếu quá hạn không tái xuất hoặc chuyển tiêu thụ nội địa phải mở tờ khai mới và nộp đủ thuế.\n4. **Hàng hóa gửi qua dịch vụ chuyển phát nhanh và thương mại điện tử (TMĐT):**\n   - Từ `18/02/2025`, Quyết định [[sources/01-2025-qd-ttg|01/2025/QĐ-TTg]] bãi bỏ Quyết định `78/2010/QĐ-TTg` (chấm dứt miễn thuế GTGT hàng gửi qua CPN).\n   - Từ `01/03/2027`, Nghị định [[sources/417-2026-nd-cp|417/2026/NĐ-CP]] (Điều 12, hiện trạng `CHUA_CO_HIEU_LUC` đến trước `2027-03-01`) quy định miễn thuế nhập khẩu đối với đơn hàng giao dịch qua nền tảng TMĐT có trị giá hải quan từ `1.000.000 VNĐ` trở xuống (và ngưỡng định mức năm `48.000.000 VNĐ`).\n5. **Miễn thuế hàng viện trợ nhân đạo, thiết bị y tế, dược phẩm & hành lý, quà biếu (`134/2016/NĐ-CP` Điều 6, 7, 8, 9, 27):**\n   - Miễn thuế nhập khẩu theo định mức đối với hành lý, quà biếu, quà tặng, hàng viện trợ nhân đạo, hàng thử nghiệm lâm sàng / nghiên cứu khoa học tại [[sources/134-2016-nd-cp]], đồng thời giao thoa miễn giấy phép nhập khẩu / miễn đăng ký lưu hành theo quy định chuyên ngành dược [[sources/163-2025-nd-cp|163/2025/NĐ-CP]] và trang thiết bị y tế [[sources/98-2021-nd-cp|98/2021/NĐ-CP]] / [[sources/155-2018-nd-cp|155/2018/NĐ-CP]] khi đáp ứng đủ hồ sơ viện trợ, phi mậu dịch hoặc nghiên cứu.",
+   "tags": [
+    "mien-thue",
+    "gia-cong",
+    "sxxk",
+    "dncx",
+    "tai-cho",
+    "tmdt"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "01/2025/QĐ-TTg",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-02-18",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=98391&cid=1294"
+    },
+    {
+     "so_hieu": "78/2010/QĐ-TTg",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2011-02-01",
+     "het_hieu_luc_tu": "2025-02-18",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "01/2025/QĐ-TTg"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-78-2010-qd-ttg-5960/3011.htm"
+    },
+    {
+     "so_hieu": "417/2026/NĐ-CP",
+     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "hieu_luc_tu": "2027-03-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=220347"
+    },
+    {
+     "so_hieu": "134/2016/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2016-09-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=186707&pageid=27160"
+    },
+    {
+     "so_hieu": "163/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214322"
+    },
+    {
+     "so_hieu": "98/2021/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=204442&pageid=27160"
+    },
+    {
+     "so_hieu": "155/2018/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "96/2023/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=195324"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "mien-thue-xuat-nhap-khau#3",
+   "slug": "mien-thue-xuat-nhap-khau",
+   "duong_dan": "wiki/concepts/mien-thue-xuat-nhap-khau.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Miễn thuế, giảm thuế và không thu thuế xuất nhập khẩu đa bước",
+   "muc": "Key sources",
+   "noi_dung": "- [[sources/107-2016-qh13]] & [[sources/90-2025-qh15]] — Luật Thuế XK, thuế NK và Luật sửa đổi 8 luật (Điều 3 Luật HQ, Điều 4 Thuế GTGT, Điều 5 Thuế XNK).\n- [[sources/134-2016-nd-cp]], [[sources/18-2021-nd-cp]], [[sources/182-2025-nd-cp]] — Chuỗi nghị định quy định chi tiết điều kiện và hồ sơ miễn, giảm, hoàn thuế.\n- [[sources/08-2015-nd-cp]], [[sources/167-2025-nd-cp]], [[sources/38-2015-tt-btc]], [[sources/39-2018-tt-btc]], [[sources/121-2025-tt-btc]] — Thủ tục TNTX, kho bãi, DNCX, gia công/SXXK.\n- [[sources/01-2025-qd-ttg]] & [[sources/417-2026-nd-cp]] — Quản lý hải quan và miễn thuế hàng TMĐT / chuyển phát nhanh.\n- [[sources/163-2025-nd-cp]], [[sources/98-2021-nd-cp]], [[sources/155-2018-nd-cp]] — Miễn giấy phép nhập khẩu dược phẩm, trang thiết bị y tế không nhằm mục đích thương mại.",
+   "tags": [
+    "mien-thue",
+    "gia-cong",
+    "sxxk",
+    "dncx",
+    "tai-cho",
+    "tmdt"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "mien-thue-xuat-nhap-khau#4",
+   "slug": "mien-thue-xuat-nhap-khau",
+   "duong_dan": "wiki/concepts/mien-thue-xuat-nhap-khau.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Miễn thuế, giảm thuế và không thu thuế xuất nhập khẩu đa bước",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/xuat-nhap-khau-tai-cho]]\n\n- [[concepts/thue-gtgt-hang-nhap-khau]]\n- [[concepts/thu-tuc-hai-quan-xnk]]\n- [[concepts/doc-tinh-trang-hieu-luc]]",
+   "tags": [
+    "mien-thue",
+    "gia-cong",
+    "sxxk",
+    "dncx",
+    "tai-cho",
+    "tmdt"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
@@ -19268,6 +19783,178 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "van-chuyen-trung-chuyen-qua-canh-hai-quan#1",
+   "slug": "van-chuyen-trung-chuyen-qua-canh-hai-quan",
+   "duong_dan": "wiki/concepts/van-chuyen-trung-chuyen-qua-canh-hai-quan.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Vận chuyển độc lập, trung chuyển, quá cảnh và cửa khẩu nhập hải quan",
+   "muc": "Definition",
+   "noi_dung": "Chế độ **vận chuyển hàng hóa chịu sự giám sát hải quan** (gồm vận chuyển độc lập `OLA` / chuyển cửa khẩu, quá cảnh và trung chuyển cảng biển) và quy tắc **cửa khẩu nhập bắt buộc / thương mại biên giới** xác định rõ hàng hóa được phép đi qua điểm thông quan nào, phải giữ nguyên niêm phong hải quan ra sao và thời hạn lưu giữ tối đa tại lãnh thổ Việt Nam trước khi xuất ra nước ngoài hoặc thông quan nhập khẩu. Đây là lớp tri thức pháp lý cốt lõi phục vụ tuyến vận tải xuyên biên giới (`oz-freight-api`) và bộ hồ sơ tuân thủ lô hàng (`ho-so-tuan-thu@1`).",
+   "tags": [
+    "van-chuyen-hai-quan",
+    "qua-canh",
+    "trung-chuyen",
+    "cua-khau-nhap",
+    "bien-gioi"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "van-chuyen-trung-chuyen-qua-canh-hai-quan#2",
+   "slug": "van-chuyen-trung-chuyen-qua-canh-hai-quan",
+   "duong_dan": "wiki/concepts/van-chuyen-trung-chuyen-qua-canh-hai-quan.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Vận chuyển độc lập, trung chuyển, quá cảnh và cửa khẩu nhập hải quan",
+   "muc": "Phân biệt 3 chế độ vận chuyển chịu sự giám sát hải quan",
+   "noi_dung": "| Chế độ | Phạm vi & tuyến đường | Thời hạn tối đa | Căn cứ hiện hành |\n|---|---|---|---|\n| **Vận chuyển độc lập (`OLA`) / Chuyển cửa khẩu** | Vận chuyển từ cửa khẩu nhập đến địa điểm làm thủ tục ngoài cửa khẩu, khu phi thuế quan, kho ngoại quan, CFS hoặc giữa các cảng/bến; khai Tờ khai vận chuyển độc lập mẫu số 07 + bản kê mẫu số 09 (và mẫu số 09b nếu đổi phương tiện/chặng) | Theo lịch trình vận chuyển đã đăng ký với cơ quan hải quan | [[sources/54-2014-qh13]] Điều 64–65; [[sources/38-2015-tt-btc]] & [[sources/121-2025-tt-btc]] Điều 50–51 |\n| **Quá cảnh lãnh thổ Việt Nam** | Chỉ qua **cửa khẩu quốc tế** và đúng tuyến đường quá cảnh; làm thủ tục tại cửa khẩu nhập đầu tiên và cửa khẩu xuất cuối cùng; khai bổ sung các bản kê mẫu số 09, 10, 11 Phụ lục II. Hàng thuộc Danh mục cấm/tạm ngừng XNK phải có Giấy phép Bộ Công Thương; vũ khí/VLN/tiền chất thuốc nổ thực hiện theo Điều 26 NĐ `292/2026/NĐ-CP`; tuyến quá cảnh Trung Quốc tuân thủ [[sources/11-2015-tt-bct]] | Tối đa **30 ngày** kể từ ngày hoàn thành thủ tục tại cửa khẩu nhập (gia hạn tại Điều 47 Luật `05/2017/QH14` & Điều 27 NĐ `292/2026/NĐ-CP`) | [[sources/05-2017-qh14]] Điều 44–47; [[sources/292-2026-nd-cp]] Điều 25–28 (thay thế `69/2018/NĐ-CP`); [[sources/08-2015-nd-cp]] & [[sources/167-2025-nd-cp]] Điều 43; [[sources/38-2015-tt-btc]] & [[sources/121-2025-tt-btc]] Điều 51a |\n| **Trung chuyển tại cảng biển** | Hàng vận chuyển đường biển từ nước ngoài vào bến cảng biển Việt Nam, sau đó xuất ra nước ngoài từ chính bến đó hoặc chuyển sang bến/cảng biển khác; **không tiêu thụ nội địa** | Không quá **30 ngày** kể từ ngày hoàn thành thủ tục tại cửa khẩu nhập (gia hạn khi hư hỏng, tổn thất có xác nhận hải quan) | [[sources/08-2015-nd-cp]] & [[sources/167-2025-nd-cp]] Điều 44; [[sources/121-2025-tt-btc]] Điều 51b |",
+   "tags": [
+    "van-chuyen-hai-quan",
+    "qua-canh",
+    "trung-chuyen",
+    "cua-khau-nhap",
+    "bien-gioi"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "292/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-09-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-292-2026-nd-cp-470149.htm"
+    },
+    {
+     "so_hieu": "05/2017/QH14",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=190308&pageid=27160"
+    },
+    {
+     "so_hieu": "69/2018/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2018-05-15",
+     "het_hieu_luc_tu": "2026-09-05",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "292/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=193756&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "van-chuyen-trung-chuyen-qua-canh-hai-quan#3",
+   "slug": "van-chuyen-trung-chuyen-qua-canh-hai-quan",
+   "duong_dan": "wiki/concepts/van-chuyen-trung-chuyen-qua-canh-hai-quan.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Vận chuyển độc lập, trung chuyển, quá cảnh và cửa khẩu nhập hải quan",
+   "muc": "Ranh giới Cửa khẩu nhập bắt buộc (`31/2026/QĐ-TTg`) & Cửa khẩu phụ (`14/2018/NĐ-CP`)",
+   "noi_dung": "1. **12 nhóm hàng nhạy cảm tại [[concepts/thu-tuc-tai-cua-khau-nhap|QĐ 31/2026/QĐ-TTg]]:** Bao gồm thuốc lá, rượu, bia, ô tô dưới 16 chỗ, máy bay/du thuyền, xăng động cơ/máy bay, điều hòa `<= 90.000 BTU`, bộ bài, giấy vàng mã, tiền chất thuốc nổ & vật liệu nổ, hàng QP-AN và hàng vùng dịch bệnh. Khi nhập khẩu đường bộ/đường sông, bắt buộc đi qua **cửa khẩu quốc tế hoặc cửa khẩu chính** — không được đi qua cửa khẩu phụ, lối mở biên giới và không được chuyển cửa khẩu về nội địa, trừ 11 ngoại lệ tại khoản 3 Điều 3 (như gia công/SXXK, DNCX, xây dựng nhà máy, bưu chính/chuyển phát nhanh theo [[sources/167-2025-nd-cp]], kho ngoại quan/khu phi thuế quan).\n2. **Quy tắc vận đơn hỗn hợp (khoản 2 Điều 3 [[sources/31-2026-qd-ttg]]):** Nếu vận đơn gom cả hàng thuộc Phụ lục `31/2026/QĐ-TTg` và hàng thông thường thì **toàn bộ lô hàng trên vận đơn** phải làm thủ tục tại hải quan cửa khẩu nhập.\n3. **Thương mại biên giới qua [[concepts/cua-khau-phu-loi-mo|cửa khẩu phụ, lối mở]]:** Chỉ áp dụng cho các nhóm nông sản, khoáng sản, nguyên liệu thuộc Phụ lục I [[sources/33-2025-tt-bct]] (sửa `01/2018/TT-BCT`) nằm ngoài khu kinh tế cửa khẩu; thương nhân bắt buộc thanh toán qua ngân hàng hoặc bù trừ (tiền mặt chỉ dành cho cư dân biên giới) và hàng phải đáp ứng tiêu chuẩn, truy xuất nguồn gốc theo [[sources/122-2024-nd-cp]]. Mọi lô hàng mua bán qua biên giới vẫn chịu đầy đủ kiểm dịch động thực vật/thủy sản/y tế và ATTP theo [[sources/14-2018-nd-cp]].",
+   "tags": [
+    "van-chuyen-hai-quan",
+    "qua-canh",
+    "trung-chuyen",
+    "cua-khau-nhap",
+    "bien-gioi"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "31/2026/QĐ-TTg",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-08-14",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-31-2026-qd-ttg-469911.htm"
+    },
+    {
+     "so_hieu": "14/2018/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-01-23",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=192765"
+    },
+    {
+     "so_hieu": "01/2018/TT-BCT",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2018-02-27",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-01-2018-tt-bct-26084/21710.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "van-chuyen-trung-chuyen-qua-canh-hai-quan#4",
+   "slug": "van-chuyen-trung-chuyen-qua-canh-hai-quan",
+   "duong_dan": "wiki/concepts/van-chuyen-trung-chuyen-qua-canh-hai-quan.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Vận chuyển độc lập, trung chuyển, quá cảnh và cửa khẩu nhập hải quan",
+   "muc": "Key sources",
+   "noi_dung": "- [[sources/54-2014-qh13]] — Luật Hải quan (Điều 22, 61–66).\n- [[sources/05-2017-qh14]] — Luật Quản lý ngoại thương (Điều 43–47 về chuyển khẩu, quá cảnh).\n- [[sources/08-2015-nd-cp]] & [[sources/167-2025-nd-cp]] — Điều 4 (địa điểm làm thủ tục, CPN), Điều 43 (quá cảnh), Điều 44 (trung chuyển).\n- [[sources/292-2026-nd-cp]] — Quy định chi tiết Luật QLNT thay thế NĐ `69/2018/NĐ-CP` (Điều 25–28 quá cảnh).\n- [[sources/38-2015-tt-btc]] & [[sources/121-2025-tt-btc]] — Điều 50, 51, 51a, 51b thủ tục vận chuyển độc lập `OLA`, quá cảnh, trung chuyển.\n- [[sources/31-2026-qd-ttg]] — Danh mục 12 nhóm hàng làm thủ tục tại cửa khẩu nhập từ `14/08/2026`.\n- [[sources/14-2018-nd-cp]], [[sources/122-2024-nd-cp]], [[sources/33-2025-tt-bct]] — Khung thương mại biên giới và danh mục hàng hóa cửa khẩu phụ.\n- [[sources/11-2015-tt-bct]] — Quy định quá cảnh hàng hóa của Cộng hòa nhân dân Trung Hoa qua lãnh thổ Việt Nam.",
+   "tags": [
+    "van-chuyen-hai-quan",
+    "qua-canh",
+    "trung-chuyen",
+    "cua-khau-nhap",
+    "bien-gioi"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "69/2018/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2018-05-15",
+     "het_hieu_luc_tu": "2026-09-05",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "292/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=193756&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "van-chuyen-trung-chuyen-qua-canh-hai-quan#5",
+   "slug": "van-chuyen-trung-chuyen-qua-canh-hai-quan",
+   "duong_dan": "wiki/concepts/van-chuyen-trung-chuyen-qua-canh-hai-quan.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Vận chuyển độc lập, trung chuyển, quá cảnh và cửa khẩu nhập hải quan",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/thu-tuc-tai-cua-khau-nhap]]\n- [[concepts/cua-khau-phu-loi-mo]]\n- [[concepts/hang-hoa-bien-gioi]]\n- [[concepts/thu-tuc-hai-quan-xnk]]",
+   "tags": [
+    "van-chuyen-hai-quan",
+    "qua-canh",
+    "trung-chuyen",
+    "cua-khau-nhap",
+    "bien-gioi"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "vat-lieu-bao-bi-tiep-xuc-thuc-pham#1",
    "slug": "vat-lieu-bao-bi-tiep-xuc-thuc-pham",
    "duong_dan": "wiki/concepts/vat-lieu-bao-bi-tiep-xuc-thuc-pham.md",
@@ -20157,6 +20844,214 @@
     "khai-bo-sung",
     "ktstq",
     "2026"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "xuat-nhap-khau-tai-cho#1",
+   "slug": "xuat-nhap-khau-tai-cho",
+   "duong_dan": "wiki/concepts/xuat-nhap-khau-tai-cho.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Thủ tục hải quan, thuế XNK và GTGT 0% đối với xuất nhập khẩu tại chỗ và DNCX",
+   "muc": "Definition",
+   "noi_dung": "**Xuất nhập khẩu tại chỗ** là giao dịch hàng hóa được sản xuất tại Việt Nam bán cho thương nhân nước ngoài (hoặc theo chỉ định của thương nhân nước ngoài) nhưng giao, nhận hàng hóa ngay tại Việt Nam cho doanh nghiệp khác hoặc doanh nghiệp chế xuất (DNCX). Khung pháp lý thống nhất từ `01/07/2025` được luật hóa trực tiếp tại **Điều 47a Luật Hải quan `54/2014/QH13`** (bổ sung bởi Điều 3 Luật [[sources/90-2025-qh15|90/2025/QH15]]), quy định chi tiết tại Điều 35 [[sources/08-2015-nd-cp|08/2015/NĐ-CP]] (sửa đổi bởi [[sources/167-2025-nd-cp|167/2025/NĐ-CP]]), Điều 86 [[sources/38-2015-tt-btc|38/2015/TT-BTC]] (sửa bởi [[sources/39-2018-tt-btc|39/2018/TT-BTC]] & [[sources/121-2025-tt-btc|121/2025/TT-BTC]]).",
+   "tags": [
+    "tai-cho",
+    "dncx",
+    "gia-cong",
+    "sxxk",
+    "gtgt-0",
+    "hoan-thue"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "54/2014/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=175358&pageid=27160"
+    },
+    {
+     "so_hieu": "90/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214558"
+    },
+    {
+     "so_hieu": "08/2015/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-03-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?docid=178689&pageid=27160"
+    },
+    {
+     "so_hieu": "167/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-08-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214375"
+    },
+    {
+     "so_hieu": "38/2015/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-04-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "86/2026/TT-BTC"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2015-tt-btc-9949.htm"
+    },
+    {
+     "so_hieu": "39/2018/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-06-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "86/2026/TT-BTC"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=193970&pageid=27160"
+    },
+    {
+     "so_hieu": "121/2025/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-02-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "86/2026/TT-BTC"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-121-2025-tt-btc-468755.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "xuat-nhap-khau-tai-cho#2",
+   "slug": "xuat-nhap-khau-tai-cho",
+   "duong_dan": "wiki/concepts/xuat-nhap-khau-tai-cho.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Thủ tục hải quan, thuế XNK và GTGT 0% đối với xuất nhập khẩu tại chỗ và DNCX",
+   "muc": "Đồng bộ giữa Hải quan, Miễn thuế XNK và Thuế GTGT 0%",
+   "noi_dung": "1. **Điều kiện hải quan (Điều 3 Luật [[sources/90-2025-qh15]] & Điều 35 [[sources/08-2015-nd-cp]] sửa bởi [[sources/167-2025-nd-cp]]):**\n   - Người xuất khẩu tại chỗ và người nhập khẩu tại chỗ làm thủ tục hải quan điện tử trong thời hạn **15 ngày làm việc** kể từ ngày thông quan tờ khai xuất khẩu tại chỗ theo Điều 86 [[sources/38-2015-tt-btc]] & [[sources/121-2025-tt-btc]].\n2. **Thuế suất GTGT `0%` & hoàn thuế (Điều 4 Luật [[sources/90-2025-qh15]] & Luật [[sources/48-2024-qh15]]):**\n   - Sửa đổi điểm a khoản 1 Điều 9 Luật Thuế GTGT [[sources/48-2024-qh15]] để hàng hóa xuất khẩu tại chỗ đủ điều kiện hải quan, hợp đồng mua bán, chứng từ thanh toán không dùng tiền mặt được áp dụng **thuế suất GTGT `0%`** theo hướng dẫn tại [[sources/181-2025-nd-cp|NĐ 181/2025/NĐ-CP]], [[sources/69-2025-tt-btc|TT 69/2025/TT-BTC]] và [[sources/84-2026-tt-btc|TT 84/2026/TT-BTC]].\n3. **Miễn thuế / không thu thuế XNK cho hàng gia công, SXXK tại chỗ:**\n   - Thực hiện theo Điều 10, 11, 12 [[sources/134-2016-nd-cp|134/2016/NĐ-CP]] đã được sửa đổi bởi [[sources/18-2021-nd-cp|18/2021/NĐ-CP]] khi doanh nghiệp nộp báo cáo quyết toán đúng hạn và chứng minh được hàng hóa đã giao nhận vào khâu xuất khẩu thực tế hoặc DNCX.",
+   "tags": [
+    "tai-cho",
+    "dncx",
+    "gia-cong",
+    "sxxk",
+    "gtgt-0",
+    "hoan-thue"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "181/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-181-2025-nd-cp-45379.htm"
+    },
+    {
+     "so_hieu": "69/2025/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/69-btc.signed.pdf"
+    },
+    {
+     "so_hieu": "84/2026/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/84-btc.signed.pdf"
+    },
+    {
+     "so_hieu": "134/2016/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2016-09-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=186707&pageid=27160"
+    },
+    {
+     "so_hieu": "18/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2021-04-25",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=202806&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "xuat-nhap-khau-tai-cho#3",
+   "slug": "xuat-nhap-khau-tai-cho",
+   "duong_dan": "wiki/concepts/xuat-nhap-khau-tai-cho.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Thủ tục hải quan, thuế XNK và GTGT 0% đối với xuất nhập khẩu tại chỗ và DNCX",
+   "muc": "Key sources",
+   "noi_dung": "- [[sources/54-2014-qh13]], [[sources/90-2025-qh15]] — Điều 47a Luật Hải quan, Điều 9 Luật Thuế GTGT, Điều 16 Luật Thuế XNK.\n- [[sources/08-2015-nd-cp]], [[sources/167-2025-nd-cp]], [[sources/38-2015-tt-btc]], [[sources/39-2018-tt-btc]], [[sources/121-2025-tt-btc]] — Quy trình tờ khai xuất/nhập tại chỗ và gia công chuyển tiếp.\n- [[sources/48-2024-qh15]], [[sources/181-2025-nd-cp]], [[sources/69-2025-tt-btc]], [[sources/84-2026-tt-btc]] — Quy định GTGT `0%` và hoàn thuế.\n- [[sources/134-2016-nd-cp]], [[sources/18-2021-nd-cp]] — Điều kiện miễn thuế XNK gia công, SXXK, DNCX.",
+   "tags": [
+    "tai-cho",
+    "dncx",
+    "gia-cong",
+    "sxxk",
+    "gtgt-0",
+    "hoan-thue"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "xuat-nhap-khau-tai-cho#4",
+   "slug": "xuat-nhap-khau-tai-cho",
+   "duong_dan": "wiki/concepts/xuat-nhap-khau-tai-cho.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Thủ tục hải quan, thuế XNK và GTGT 0% đối với xuất nhập khẩu tại chỗ và DNCX",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/mien-thue-xuat-nhap-khau]]\n- [[concepts/thue-gtgt-hang-nhap-khau]]\n- [[concepts/thu-tuc-hai-quan-xnk]]",
+   "tags": [
+    "tai-cho",
+    "dncx",
+    "gia-cong",
+    "sxxk",
+    "gtgt-0",
+    "hoan-thue"
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
@@ -168957,7 +169852,7 @@
    "loai_trang": "sources",
    "tieu_de": "417/2026/NĐ-CP — Quản lý hải quan đối với hàng hóa XNK qua nền tảng thương mại điện tử",
    "muc": "Điểm nổi bật về chính sách thuế & kiểm tra chuyên ngành",
-   "noi_dung": "- **Miễn thuế nhập khẩu (Điều 12):** Hàng hóa nhập khẩu qua nền tảng thương mại điện tử có trị giá hải quan theo từng đơn hàng từ **1.000.000 đồng** trở xuống được miễn thuế nhập khẩu, tối đa không quá **48.000.000 đồng/năm** cho mỗi tổ chức, cá nhân mua hàng.\n- **Tách khỏi định mức bưu chính/chuyển phát nhanh chung:** Chính sách thuế đối với hàng nhập khẩu qua nền tảng thương mại điện tử gửi qua bưu chính, chuyển phát nhanh áp dụng theo Điều 12 Nghị định này, không thực hiện theo định mức chung tại [[sources/134-2016-nd-cp]].\n- **Tình trạng hiện tại:** `CHUA_CO_HIEU_LUC` (hiệu lực từ `2027-03-01` theo Điều 30).",
+   "noi_dung": "- **Miễn thuế nhập khẩu TMĐT (Điều 12 khoản 1):** Hàng hóa nhập khẩu qua nền tảng thương mại điện tử (TMĐT) có trị giá hải quan theo từng đơn hàng từ **1.000.000 đồng** trở xuống được miễn thuế nhập khẩu, tối đa không quá **48.000.000 đồng/năm** cho mỗi tổ chức, cá nhân mua hàng.\n- **Tách khỏi định mức bưu chính/chuyển phát nhanh chung (Điều 12 khoản 2–3):** Chính sách thuế đối với hàng nhập khẩu qua nền tảng TMĐT gửi qua dịch vụ bưu chính, chuyển phát nhanh (CPN) thực hiện riêng theo Điều 12 Nghị định này (đối chiếu bối cảnh chuyển tiếp sau [[sources/01-2025-qd-ttg]]), **không thực hiện** theo định mức chung tại [[sources/134-2016-nd-cp]] (đã sửa đổi bởi [[sources/18-2021-nd-cp]] và [[sources/182-2025-nd-cp]]). Các loại thuế khác thực hiện theo pháp luật về thuế.\n- **Tình trạng hiện tại:** `CHUA_CO_HIEU_LUC` (hiệu lực từ `2027-03-01` theo Điều 30).",
    "tags": [],
    "confidence": "high",
    "van_ban_lien_quan": [],

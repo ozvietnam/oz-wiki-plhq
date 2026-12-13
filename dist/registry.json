@@ -1,6 +1,6 @@
 {
   "phien_ban": "2026-12-13",
-  "luoc_do_phien_ban": "1.8.0",
+  "luoc_do_phien_ban": "1.9.0",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
   "tong": 3551,
@@ -9131,6 +9131,7 @@
       "tinh_trang": "CON_HIEU_LUC",
       "nhanh": [
         "hai-quan/luat-khung",
+        "hai-quan/thu-tuc",
         "hai-quan/kiem-tra-giam-sat"
       ],
       "quan_he": {
@@ -9224,6 +9225,11 @@
           },
           {
             "tu": "12/2015/TT-BTC",
+            "quan_he": "huong_dan",
+            "so_hieu": "08/2015/NĐ-CP"
+          },
+          {
+            "tu": "121/2025/TT-BTC",
             "quan_he": "huong_dan",
             "so_hieu": "08/2015/NĐ-CP"
           },
@@ -16250,6 +16256,11 @@
             "so_hieu": "107/2016/QH13"
           },
           {
+            "tu": "182/2025/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "107/2016/QH13"
+          },
+          {
             "tu": "23489/CHQ-NVTHQ",
             "quan_he": "huong_dan",
             "so_hieu": "107/2016/QH13"
@@ -16270,6 +16281,16 @@
             "so_hieu": "107/2016/QH13",
             "tu_ngay": "2027-03-01",
             "pham_vi": "Quy định miễn thuế nhập khẩu đối với đơn hàng thương mại điện tử trị giá hải quan từ 1 triệu đồng trở xuống (Điều 12)"
+          }
+        ],
+        "bi_sua_doi_boi": [
+          {
+            "tu": "90/2025/QH15",
+            "quan_he": "sua_doi",
+            "so_hieu": "107/2016/QH13",
+            "tu_ngay": "2025-07-01",
+            "pham_vi": "Sửa đổi, bổ sung khoản 21 và bãi bỏ khoản 18 Điều 16 Luật Thuế XK, thuế NK về miễn thuế khoa học công nghệ, đổi mới sáng tạo (Điều 5)",
+            "can_cu": "Điều 5 Luật 90/2025/QH15"
           }
         ]
       }
@@ -27898,6 +27919,11 @@
         "hai-quan/thu-tuc"
       ],
       "quan_he": {
+        "huong_dan": [
+          "90/2025/QH15",
+          "08/2015/NĐ-CP",
+          "167/2025/NĐ-CP"
+        ],
         "sua_doi": [
           {
             "so_hieu": "38/2015/TT-BTC",
@@ -27999,7 +28025,7 @@
       "ghi_chu": "Sửa TT 38/2015 (có Điều 86 XNK tại chỗ) và TT 39/2018; Điều 2 bãi bỏ một phần TT 39/2015, 06/2021, 47/2025 và một số mẫu TT 14/2015 — chưa ghi thành quan hệ (văn bản chưa có đủ trong sổ). Đầu mối: trang tổng hợp do Meta AI sinh (CEO gửi 04/10/2026) — mọi thông tin dưới đây lấy từ nguồn bậc A, không lấy từ trang đó.",
       "toan_van": "raw/download/congbaocdn.chinhphu.vn/121-2025-tt-btc.pdf",
       "slug": "121-2025-tt-btc",
-      "van": "ea4a738f0d518c7c8266fc607d074679ef6f7cc2b55eaf4b7c7e4bd235f6475d",
+      "van": "836f3c33a12edef571cfd4a955191b7d7edff8ffac0dc046ff8024ff75b2d1c4",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "duoc_huong_dan_boi": [
@@ -43417,14 +43443,12 @@
       "van": "0bcd61e5075f4f6b6824c5cf34e8f1f577d45ea0a55124106e712d3d1661bcdd",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
-        "bi_sua_doi_boi": [
-          {
-            "tu": "155/2018/NĐ-CP",
-            "quan_he": "sua_doi",
-            "so_hieu": "15/2018/NĐ-CP"
-          }
-        ],
         "duoc_huong_dan_boi": [
+          {
+            "tu": "15/2024/TT-BYT",
+            "quan_he": "huong_dan",
+            "so_hieu": "15/2018/NĐ-CP"
+          },
           {
             "tu": "22/2026/TT-BNNMT",
             "quan_he": "huong_dan",
@@ -43455,6 +43479,13 @@
           {
             "tu": "8882/CHQ-GSQL",
             "quan_he": "huong_dan",
+            "so_hieu": "15/2018/NĐ-CP"
+          }
+        ],
+        "bi_sua_doi_boi": [
+          {
+            "tu": "155/2018/NĐ-CP",
+            "quan_he": "sua_doi",
             "so_hieu": "15/2018/NĐ-CP"
           }
         ],
@@ -43988,6 +44019,9 @@
             "tu_ngay": "2024-11-02",
             "can_cu": "Điều 5 khoản 2 TT 15/2024/TT-BYT — nguyên văn Công báo số 629+630 ngày 12-04-2025"
           }
+        ],
+        "huong_dan": [
+          "15/2018/NĐ-CP"
         ]
       },
       "nguon": [
@@ -44139,7 +44173,7 @@
         "wiki/sources/15-2024-tt-byt.md"
       ],
       "slug": "15-2024-tt-byt",
-      "van": "97b32d8e141d437fe65e46a4812a0469c66648c888e283ae1628b0b9e6ccdc5a",
+      "van": "20d187c72d6dd8619e5cf23f2352f1287af260e01f7d5f619fc56912f68c4d36",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "duoc_huong_dan_boi": [
@@ -50109,9 +50143,15 @@
       "hieu_luc_tu": "2025-08-15",
       "tinh_trang": "CON_HIEU_LUC",
       "nhanh": [
-        "hai-quan"
+        "hai-quan",
+        "hai-quan/thu-tuc",
+        "hai-quan/kiem-tra-giam-sat"
       ],
       "quan_he": {
+        "huong_dan": [
+          "54/2014/QH13",
+          "90/2025/QH15"
+        ],
         "sua_doi": [
           {
             "so_hieu": "08/2015/NĐ-CP"
@@ -50173,10 +50213,15 @@
         "raw/ocr/167-2025-nd-cp.ocr.txt"
       ],
       "slug": "167-2025-nd-cp",
-      "van": "88c68901b4f41f73fcb5370c58805853452bd0296208be831fe6b77cb9504098",
+      "van": "445cae1cd13a6291f3bd397586c0b03c87d3e9291e221ed777d5c7bdc1900e5d",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "duoc_huong_dan_boi": [
+          {
+            "tu": "121/2025/TT-BTC",
+            "quan_he": "huong_dan",
+            "so_hieu": "167/2025/NĐ-CP"
+          },
           {
             "tu": "15029/CHQ-GSQL",
             "quan_he": "huong_dan",
@@ -56210,7 +56255,8 @@
       "hieu_luc_tu": "2021-04-25",
       "tinh_trang": "CON_HIEU_LUC",
       "nhanh": [
-        "thue/luat-thue"
+        "thue/luat-thue",
+        "thue/mien-giam-hoan"
       ],
       "quan_he": {
         "sua_doi": [
@@ -57536,8 +57582,15 @@
       "hieu_luc_tu": "2025-07-01",
       "tinh_trang": "CON_HIEU_LUC",
       "nhanh": [
-        "thue/bieu-thue"
+        "thue/bieu-thue",
+        "thue/thue-noi-dia-khau-nk"
       ],
+      "quan_he": {
+        "huong_dan": [
+          "48/2024/QH15",
+          "90/2025/QH15"
+        ]
+      },
       "nguon": [
         {
           "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-181-2025-nd-cp-45379.htm",
@@ -57721,7 +57774,7 @@
         "wiki/sources/181-2025-nd-cp.md"
       ],
       "slug": "181-2025-nd-cp",
-      "van": "811b0ed7706f84a571d582886070f1065d53eb91bf9863e7f3de604aef5ce75b",
+      "van": "c8f4c818c928e612c34e9fb2750a8ea18008bd9d3609d1f7026f43f0fd851dfb",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "duoc_huong_dan_boi": [
@@ -58428,9 +58481,14 @@
       "hieu_luc_tu": "2025-07-01",
       "tinh_trang": "CON_HIEU_LUC",
       "nhanh": [
-        "thue/luat-thue"
+        "thue/luat-thue",
+        "thue/mien-giam-hoan"
       ],
       "quan_he": {
+        "huong_dan": [
+          "107/2016/QH13",
+          "90/2025/QH15"
+        ],
         "sua_doi": [
           {
             "so_hieu": "134/2016/NĐ-CP",
@@ -58498,7 +58556,7 @@
         "raw/ocr/182-2025-nd-cp.ocr.txt"
       ],
       "slug": "182-2025-nd-cp",
-      "van": "a5ea6dcad3d2112d40442a5a047d01a123da8304da85f84e4f428acc03997532",
+      "van": "476779175c64292877ab361035669076a44554b72ef588838133cba1b1fb3fb4",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -104506,7 +104564,7 @@
       "tinh_trang": "CON_HIEU_LUC",
       "nhanh": [
         "thue/luat-thue",
-        "thue/mien-giam-hoan"
+        "thue/thue-noi-dia-khau-nk"
       ],
       "quan_he": {
         "thay_the": [
@@ -129236,7 +129294,8 @@
       "hieu_luc_tu": "2027-03-01",
       "tinh_trang": "CHUA_CO_HIEU_LUC",
       "nhanh": [
-        "hai-quan/thu-tuc"
+        "hai-quan/thu-tuc",
+        "thue/mien-giam-hoan"
       ],
       "quan_he": {
         "huong_dan": [
@@ -130901,7 +130960,10 @@
       "hieu_luc_tu": "2025-01-01",
       "tinh_trang": "CON_HIEU_LUC",
       "nhanh": [
-        "quan-ly-ngoai-thuong"
+        "quan-ly-ngoai-thuong",
+        "quan-ly-ngoai-thuong/giay-phep",
+        "kiem-tra-chuyen-nganh/bca",
+        "kiem-tra-chuyen-nganh/bct"
       ],
       "nguon": [
         {
@@ -139251,6 +139313,14 @@
             "pham_vi": "Sửa đổi, bổ sung khoản 1 và khoản 25 Điều 5; khoản 5 Điều 9 Luật Thuế giá trị gia tăng",
             "tu_ngay": "2026-01-01",
             "can_cu": "Điều 1 khoản 1 và khoản 2 Luật 149/2025/QH15"
+          },
+          {
+            "tu": "90/2025/QH15",
+            "quan_he": "sua_doi",
+            "so_hieu": "48/2024/QH15",
+            "tu_ngay": "2025-07-01",
+            "pham_vi": "Sửa đổi, bổ sung điểm a khoản 1 Điều 9 Luật Thuế GTGT về xuất khẩu tại chỗ và DNCX (Điều 4)",
+            "can_cu": "Điều 4 Luật 90/2025/QH15"
           }
         ],
         "bi_bai_bo_boi": [
@@ -139261,6 +139331,13 @@
             "pham_vi": "Bãi bỏ khoản 3 Điều 12 và điểm c khoản 9 Điều 15 Luật Thuế giá trị gia tăng",
             "tu_ngay": "2026-01-01",
             "can_cu": "Điều 1 khoản 3 Luật 149/2025/QH15"
+          }
+        ],
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "181/2025/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "48/2024/QH15"
           }
         ]
       }
@@ -147496,6 +147573,14 @@
             "quan_he": "sua_doi",
             "so_hieu": "54/2014/QH13",
             "tu_ngay": "2019-01-01"
+          },
+          {
+            "tu": "90/2025/QH15",
+            "quan_he": "sua_doi",
+            "so_hieu": "54/2014/QH13",
+            "tu_ngay": "2025-07-01",
+            "pham_vi": "Sửa đổi, bổ sung Điều 42 và chế độ ưu tiên Luật Hải quan (Điều 3)",
+            "can_cu": "Điều 3 Luật 90/2025/QH15"
           }
         ],
         "duoc_huong_dan_boi": [
@@ -147543,6 +147628,11 @@
           },
           {
             "tu": "16107/CHQ-NVTHQ",
+            "quan_he": "huong_dan",
+            "so_hieu": "54/2014/QH13"
+          },
+          {
+            "tu": "167/2025/NĐ-CP",
             "quan_he": "huong_dan",
             "so_hieu": "54/2014/QH13"
           },
@@ -179250,8 +179340,34 @@
       "hieu_luc_tu": "2025-07-01",
       "tinh_trang": "CON_HIEU_LUC",
       "nhanh": [
-        "hai-quan/luat-khung"
+        "hai-quan/luat-khung",
+        "hai-quan/thu-tuc",
+        "thue/luat-thue",
+        "thue/mien-giam-hoan",
+        "thue/thue-noi-dia-khau-nk"
       ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "54/2014/QH13",
+            "tu_ngay": "2025-07-01",
+            "pham_vi": "Sửa đổi, bổ sung Điều 42 và chế độ ưu tiên Luật Hải quan (Điều 3)",
+            "can_cu": "Điều 3 Luật 90/2025/QH15"
+          },
+          {
+            "so_hieu": "48/2024/QH15",
+            "tu_ngay": "2025-07-01",
+            "pham_vi": "Sửa đổi, bổ sung điểm a khoản 1 Điều 9 Luật Thuế GTGT về xuất khẩu tại chỗ và DNCX (Điều 4)",
+            "can_cu": "Điều 4 Luật 90/2025/QH15"
+          },
+          {
+            "so_hieu": "107/2016/QH13",
+            "tu_ngay": "2025-07-01",
+            "pham_vi": "Sửa đổi, bổ sung khoản 21 và bãi bỏ khoản 18 Điều 16 Luật Thuế XK, thuế NK về miễn thuế khoa học công nghệ, đổi mới sáng tạo (Điều 5)",
+            "can_cu": "Điều 5 Luật 90/2025/QH15"
+          }
+        ]
+      },
       "nguon": [
         {
           "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=214558",
@@ -179327,9 +179443,32 @@
       ],
       "ghi_chu": "Sửa đổi, bổ sung một số điều của 8 luật (trong đó có Luật Hải quan 54/2014/QH13, Luật Thuế XNK 107/2016/QH13, Luật Thuế GTGT 48/2024/QH15).",
       "slug": "90-2025-qh15",
-      "van": "1edd05c8aab26302ab2ddf0f562365af46a69fdc557faae1ded7390dfc3fe361",
+      "van": "9dd57f1089d86c234572348dd585e9d9b7b7b0366ff6ffa31079367379ce3368",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "121/2025/TT-BTC",
+            "quan_he": "huong_dan",
+            "so_hieu": "90/2025/QH15"
+          },
+          {
+            "tu": "167/2025/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "90/2025/QH15"
+          },
+          {
+            "tu": "181/2025/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "90/2025/QH15"
+          },
+          {
+            "tu": "182/2025/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "90/2025/QH15"
+          }
+        ]
+      }
     },
     {
       "id": "vb:90-2026-nd-cp",
@@ -184710,7 +184849,9 @@
       "hieu_luc_tu": "2023-02-01",
       "tinh_trang": "CON_HIEU_LUC",
       "nhanh": [
-        "quan-ly-ngoai-thuong/giay-phep"
+        "quan-ly-ngoai-thuong/giay-phep",
+        "kiem-tra-chuyen-nganh/bkhcn",
+        "kiem-tra-chuyen-nganh/khung-chat-luong"
       ],
       "nguon": [
         {

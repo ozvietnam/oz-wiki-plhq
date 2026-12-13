@@ -147,6 +147,9 @@ flowchart LR
   n_464_Q__BTC["464/QĐ-BTC<br/>hết hiệu lực"]
   n_465_Q__BTC["465/QĐ-BTC<br/>hết hiệu lực"]
   n_83_2026_TT_BTC["83/2026/TT-BTC<br/>còn hiệu lực"]
+  n_90_2025_QH15["90/2025/QH15<br/>còn hiệu lực"]
+  n_48_2024_QH15["48/2024/QH15<br/>hết hiệu lực một phần"]
+  n_107_2016_QH13["107/2016/QH13<br/>còn hiệu lực"]
   n_04_VBHN_BKHCN -->|hợp nhất| n_11_2015_TT_BKHCN
   n_04_VBHN_BKHCN -->|hợp nhất| n_06_2024_TT_BKHCN
   n_06_2024_TT_BKHCN -->|sửa đổi từ 2024-11-15| n_11_2015_TT_BKHCN
@@ -248,6 +251,9 @@ flowchart LR
   n_83_2026_TT_BTC -->|bãi bỏ toàn bộ từ 2026-07-01| n_12_2015_TT_BTC
   n_83_2026_TT_BTC -->|bãi bỏ toàn bộ từ 2026-07-01| n_22_2019_TT_BTC
   n_83_2026_TT_BTC -->|bãi bỏ toàn bộ từ 2026-07-01| n_25_2026_TT_BTC
+  n_90_2025_QH15 -->|sửa đổi Sửa đổi, bổ sung Điều 42 và chế độ ưu tiên Luật Hải quan (Điều 3) từ 2025-07-01| n_54_2014_QH13
+  n_90_2025_QH15 -->|sửa đổi Sửa đổi, bổ sung điểm a khoản 1 Điều 9 Luật Thuế GTGT về xuất khẩu tại chỗ và DNCX (Điều 4) từ 2025-07-01| n_48_2024_QH15
+  n_90_2025_QH15 -->|sửa đổi Sửa đổi, bổ sung khoản 21 và bãi bỏ khoản 18 Điều 16 Luật Thuế XK, thuế NK về miễn thuế khoa học công nghệ, đổi mới sáng tạo (Điều 5) từ 2025-07-01| n_107_2016_QH13
   n_93_2025_QH15 -->|sửa đổi Sửa đổi, bổ sung điểm b khoản 1 Điều 86, khoản 1 và khoản 3 Điều 135, điểm b khoản 2 Điều 164, câu mở đầu và điểm a khoản 1 cùng khoản 3 Điều 191; bỏ cụm từ ", Điều 86a" tại khoản 3 Điều 60, khoản 4 Điều 65 và khoản 2 Điều 71; bãi bỏ các Điều 86a, 133a, khoản 2 Điều 135, Điều 136a, khoản 6 Điều 139, khoản 3 và khoản 4 Điều 164, khoản 2 Điều 191, Điều 191a, Điều 191b, khoản 4 Điều 194 của Luật Sở hữu trí tuệ số 50/2005/QH11 từ 2025-10-01| n_50_2005_QH11
 ```
 
