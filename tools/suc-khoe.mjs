@@ -13,6 +13,7 @@ import {
   capNhatBangSucKhoe,
   docTrangThaiTuMarkdown,
   taoNoiDungTheSucKhoe,
+  tinhTrangThaiSucKhoe,
 } from './lib/suc-khoe.mjs';
 
 export const TIEU_DE_MAC_DINH = 'Sức khoẻ vận hành (tự động)';
@@ -134,8 +135,22 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
 
   const viecKey = chuanTenViec(opts.loai);
   let rawInput = {};
-  if (opts.tuJson && existsSync(opts.tuJson)) {
-    rawInput = JSON.parse(readFileSync(opts.tuJson, 'utf8'));
+  let jsonReadError = null;
+  if (opts.tuJson) {
+    if (!existsSync(opts.tuJson)) {
+      jsonReadError = `Không tìm thấy tệp JSON đầu ra (${opts.tuJson})`;
+    } else {
+      const txt = readFileSync(opts.tuJson, 'utf8').trim();
+      if (!txt) {
+        jsonReadError = `Tệp JSON đầu ra rỗng (${opts.tuJson})`;
+      } else {
+        try {
+          rawInput = JSON.parse(txt);
+        } catch (err) {
+          jsonReadError = `Tệp JSON đầu ra không hợp lệ (${err.message})`;
+        }
+      }
+    }
   }
   if (opts.loiNhuCau) {
     rawInput = { ...rawInput, nhu_cau_ok: false, nhu_cau_loi: opts.loiNhuCau };
@@ -152,9 +167,24 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
 
   const bangCu = docTrangThaiTuMarkdown(bodyCu);
   const soLanTruoc = bangCu[viecKey]?.so_lan_canh_bao_lien_tiep || 0;
-  const banGhiMoi = converter(rawInput, { soLanCanhBaoTruoc: soLanTruoc });
-  const bangMoi = capNhatBangSucKhoe(bangCu, banGhiMoi);
   const luc = new Date().toISOString();
+  const banGhiMoi = jsonReadError
+    ? {
+        viec: viecKey,
+        luc,
+        con_viec: 0,
+        da_xu_ly: 0,
+        moi: 0,
+        ...tinhTrangThaiSucKhoe({
+          loiNguon: true,
+          conViec: 0,
+          daXuLy: 0,
+          lyDo: [jsonReadError],
+          soLanCanhBaoTruoc: soLanTruoc,
+        }),
+      }
+    : converter(rawInput, { soLanCanhBaoTruoc: soLanTruoc });
+  const bangMoi = capNhatBangSucKhoe(bangCu, banGhiMoi);
   const markdown = taoNoiDungTheSucKhoe(bangMoi, { luc });
 
   const outMdPath = opts.ghiMarkdown ? resolve(opts.ghiMarkdown) : resolve('/tmp', `suc-khoe-${viecKey}.md`);

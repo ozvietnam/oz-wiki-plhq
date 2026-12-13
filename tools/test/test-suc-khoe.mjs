@@ -220,6 +220,27 @@ export async function chayTestSucKhoe() {
         res3.status === 1 && res3.stdout.includes('::error::') && mdSau3.includes('LOI') && mdSau3.includes('3 lần'),
         `status=${res3.status} out=${res3.stdout}`,
       );
+
+      // 9. Tệp --tu-json rỗng 0 byte (script nguồn crash) -> vẫn ra CANH_BAO an toàn, không văng SyntaxError
+      const emptyJsonPath = join(tmp, 'empty.json');
+      writeFileSync(emptyJsonPath, '', 'utf8');
+      const resEmpty = spawnSync(
+        'node',
+        [
+          join(ROOT, 'tools', 'suc-khoe.mjs'),
+          '--loai', 'radar-va-hieu-luc',
+          '--tu-json', emptyJsonPath,
+          '--in-actions',
+          '--json',
+        ],
+        { encoding: 'utf8' },
+      );
+      const parsedEmpty = JSON.parse(resEmpty.stdout.split('\n').filter((l) => !l.startsWith('::')).join('\n'));
+      check(
+        '9. Tệp JSON rỗng 0 byte không crash SyntaxError mà ghi CANH_BAO rõ lý do',
+        resEmpty.status === 0 && parsedEmpty.ban_ghi?.trang_thai === 'CANH_BAO' && parsedEmpty.ban_ghi?.ly_do?.some((x) => /rỗng/i.test(x)),
+        resEmpty.stderr || resEmpty.stdout,
+      );
     } finally {
       rmSync(tmp, { recursive: true, force: true });
     }
