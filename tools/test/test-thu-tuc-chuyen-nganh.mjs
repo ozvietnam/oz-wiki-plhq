@@ -16,6 +16,7 @@ import {
   THOI_DIEM_KIEM_TRA,
   VAI_TRO_VAN_BAN_THU_TUC,
   DON_VI_THOI_HAN,
+  MUC_DICH_NHAP_KHAU,
   docThuTucChuyenNganh,
   kiemTraThuTucChuyenNganh,
   dungThuTucChuyenNganh,
@@ -483,6 +484,49 @@ await (async () => {
       && ttBytChePham.truong_hop_mien_giam[0].dieu_kien.includes('khoản 2 Điều 48 Nghị định 91/2016/NĐ-CP')
       && ttCites.thoi_han_giai_quyet.id_dieu === 'vb:06-2019-nd-cp:d:25'
       && ttCites.thoi_han_giai_quyet.dieu === '25');
+
+    // Ca 17 (Q3-Đ1): Kiểm làm giàu truong_hop_mien_giam[] (muc_dich_ap_dung, loai_hinh_goi_y, chung_tu_chung_minh) & kiểm lỗi biên
+    const enrichedProcs = built.thu_tuc.filter((x) =>
+      x.truong_hop_mien_giam.some((m) => Array.isArray(m.muc_dich_ap_dung) && m.muc_dich_ap_dung.length > 0));
+    const enrichedMinistries = new Set(enrichedProcs.map((x) => x.bo_quan_ly));
+    const invalidPurposeErrs = kiemTraThuTucChuyenNganh({
+      ...baseValid,
+      thu_tuc: [{
+        ...baseValid.thu_tuc[0],
+        truong_hop_mien_giam: [{
+          ...baseValid.thu_tuc[0].truong_hop_mien_giam[0],
+          muc_dich_ap_dung: ['MUC_DICH_KHONG_TON_TAI'],
+        }],
+      }],
+    }, so, ROOT);
+    const invalidLoaiHinhErrs = kiemTraThuTucChuyenNganh({
+      ...baseValid,
+      thu_tuc: [{
+        ...baseValid.thu_tuc[0],
+        truong_hop_mien_giam: [{
+          ...baseValid.thu_tuc[0].truong_hop_mien_giam[0],
+          loai_hinh_goi_y: ['sai-ma'],
+        }],
+      }],
+    }, so, ROOT);
+    const emptyProofErrs = kiemTraThuTucChuyenNganh({
+      ...baseValid,
+      thu_tuc: [{
+        ...baseValid.thu_tuc[0],
+        truong_hop_mien_giam: [{
+          ...baseValid.thu_tuc[0].truong_hop_mien_giam[0],
+          chung_tu_chung_minh: [''],
+        }],
+      }],
+    }, so, ROOT);
+    t('17. Q3-Đ1 truong_hop_mien_giam: >= 14 thủ tục phủ đủ 6 Bộ có muc_dich_ap_dung/loai_hinh_goi_y/chung_tu_chung_minh & bắt lỗi biên hợp đồng mới',
+      Object.isFrozen(MUC_DICH_NHAP_KHAU)
+      && enrichedProcs.length >= 14
+      && BO_QUAN_LY.every((b) => enrichedMinistries.has(b))
+      && ttBkhcn.truong_hop_mien_giam.some((m) => m.muc_dich_ap_dung?.includes('GIA_CONG_SXXK') && m.loai_hinh_goi_y?.includes('E21') && m.chung_tu_chung_minh?.length > 0)
+      && invalidPurposeErrs.some((e) => e.includes('muc_dich_ap_dung'))
+      && invalidLoaiHinhErrs.some((e) => e.includes('loai_hinh_goi_y'))
+      && emptyProofErrs.some((e) => e.includes('chung_tu_chung_minh')));
   } finally {
     for (const d of tmpDirs) {
       try { rmSync(d, { recursive: true, force: true }); } catch {}

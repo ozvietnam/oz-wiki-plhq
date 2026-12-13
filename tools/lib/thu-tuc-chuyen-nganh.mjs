@@ -58,6 +58,33 @@ export const DON_VI_THOI_HAN = Object.freeze([
   'THEO_LOAI_HO_SO',
 ]);
 
+export const MUC_DICH_NHAP_KHAU = Object.freeze([
+  'KINH_DOANH_TIEU_THU',
+  'SAN_XUAT_NOI_BO',
+  'GIA_CONG_SXXK',
+  'NGHIEN_CUU_THU_NGHIEM_MAU',
+  'BAO_HANH_SUA_CHUA_THAY_THE',
+  'HOI_CHO_TRIEN_LAM_TNTX',
+  'QUA_BIEU_QUA_TANG_TAI_SAN_DI_CHUYEN',
+  'VIEN_TRO_NHAN_DAO_Y_TE_CA_NHAN',
+  'HANH_LY_CA_NHAN',
+  'BUU_CHINH_TMDT',
+  'GIA_CONG_SXXK_XUAT_KHAU',
+  'MAU_THU_NGHIEM_NGHIEN_CUU',
+  'BAO_HANH_SUA_CHUA',
+  'TAM_NHAP_TAI_XUAT_HOI_CHO',
+  'HANH_LY_QUA_BIEU_CA_NHAN',
+  'VIEN_TRO_NHAN_DAO',
+  'TAO_TAI_SAN_CO_DINH',
+  'KHO_NGOAI_QUAN_QUA_CANH',
+  'QUA_CANH',
+  'TRUNG_CHUYEN',
+  'KHO_XANG_DAU_DU_DIEU_KIEN',
+  'DONG_CHUNG_CFS',
+  'CUA_HANG_MIEN_THUE',
+  'AN_NINH_QUOC_PHONG',
+]);
+
 const BO_QUAN_LY_SET = new Set(BO_QUAN_LY);
 const LOAI_NGHIA_VU_SET = new Set(LOAI_NGHIA_VU);
 const THOI_DIEM_SET = new Set(THOI_DIEM_KIEM_TRA);
@@ -386,6 +413,33 @@ export function kiemTraThuTucChuyenNganh(doc, so, root = ROOT) {
           loi.push(`${mAt} thiếu dieu_kien`);
         }
         kiemThamChieuDieu(m.id_dieu ?? null, m.so_hieu ?? null, m.dieu ?? null, mAt, false);
+        if (m.muc_dich_ap_dung !== undefined && m.muc_dich_ap_dung !== null) {
+          if (!Array.isArray(m.muc_dich_ap_dung)) {
+            loi.push(`${mAt}.muc_dich_ap_dung phải là mảng`);
+          } else {
+            for (const md of m.muc_dich_ap_dung) {
+              if (typeof md !== 'string' || !MUC_DICH_NHAP_KHAU.includes(md)) {
+                loi.push(`${mAt}.muc_dich_ap_dung có giá trị không hợp lệ: "${md}"`);
+              }
+            }
+          }
+        }
+        if (m.loai_hinh_goi_y !== undefined && m.loai_hinh_goi_y !== null) {
+          if (!Array.isArray(m.loai_hinh_goi_y)) {
+            loi.push(`${mAt}.loai_hinh_goi_y phải là mảng`);
+          } else {
+            for (const lh of m.loai_hinh_goi_y) {
+              if (typeof lh !== 'string' || !/^[A-Z][0-9]{2}$/.test(lh.trim())) {
+                loi.push(`${mAt}.loai_hinh_goi_y có mã loại hình không hợp lệ: "${lh}"`);
+              }
+            }
+          }
+        }
+        if (m.chung_tu_chung_minh !== undefined && m.chung_tu_chung_minh !== null) {
+          if (!Array.isArray(m.chung_tu_chung_minh) || m.chung_tu_chung_minh.some((c) => typeof c !== 'string' || !c.trim())) {
+            loi.push(`${mAt}.chung_tu_chung_minh phải là mảng chuỗi không rỗng`);
+          }
+        }
       });
     }
 
@@ -544,13 +598,23 @@ export function dungThuTucChuyenNganh(so, root = ROOT, today = homNay()) {
         bySlug,
         so,
       );
-      return {
+      const item = {
         loai_mien: String(m.loai_mien || '').trim(),
         dieu_kien: String(m.dieu_kien || '').trim(),
         id_dieu: mRef.id_dieu,
         so_hieu: mRef.so_hieu,
         dieu: mRef.dieu,
       };
+      if (Array.isArray(m.muc_dich_ap_dung)) {
+        item.muc_dich_ap_dung = m.muc_dich_ap_dung.map((x) => String(x).trim()).filter(Boolean);
+      }
+      if (Array.isArray(m.loai_hinh_goi_y)) {
+        item.loai_hinh_goi_y = m.loai_hinh_goi_y.map((x) => String(x).trim()).filter(Boolean);
+      }
+      if (Array.isArray(m.chung_tu_chung_minh)) {
+        item.chung_tu_chung_minh = m.chung_tu_chung_minh.map((x) => String(x).trim()).filter(Boolean);
+      }
+      return item;
     });
 
     const danhMucApDung = Array.isArray(tt.danh_muc_ap_dung)

@@ -16,7 +16,7 @@ export const CHUAN_BIEN_GIOI_VAN_CHUYEN = 'bien-gioi-van-chuyen@1';
 export const GIAY_PHEP = 'CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/';
 export const MIEN_TRU = 'Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.';
 
-const PHUONG_THUC_CHUAN = Object.freeze([
+export const PHUONG_THUC_CHUAN = Object.freeze([
   'DUONG_BIEN',
   'DUONG_HANG_KHONG',
   'DUONG_SAT',

@@ -118,10 +118,11 @@ try {
     'plhq_chinh_sach_theo_hs',
     'plhq_sap_het_hieu_luc',
     'plhq_tra_thay_doi',
+    'plhq_lap_ho_so_tuan_thu',
   ];
   t(
-    'TAO_DANH_SACH_CONG_CU: đủ 7 công cụ với readOnlyHint=true',
-    toolsList.length === 7
+    'TAO_DANH_SACH_CONG_CU: đủ 8 công cụ với readOnlyHint=true',
+    toolsList.length === 8
       && expectedTools.every((name) => toolsList.some((x) => x.name === name))
       && toolsList.every((x) => x.annotations?.readOnlyHint === true && x.inputSchema?.type === 'object'),
     JSON.stringify(toolsList.map((x) => x.name)),
@@ -129,11 +130,12 @@ try {
 
   const resList = TAO_DANH_SACH_TAI_NGUYEN();
   t(
-    'TAO_DANH_SACH_TAI_NGUYEN: đủ 4 resource chuẩn',
-    resList.length === 4
+    'TAO_DANH_SACH_TAI_NGUYEN: đủ 5 resource chuẩn',
+    resList.length === 5
       && resList.some((r) => r.uri === 'plhq://meta/luoc-do' && r.mimeType === 'application/json')
       && resList.some((r) => r.uri === 'plhq://bao-cao/sap-het-hieu-luc' && r.mimeType === 'application/json')
       && resList.some((r) => r.uri === 'plhq://bao-cao/bang-thay-doi' && r.mimeType === 'application/json')
+      && resList.some((r) => r.uri === 'plhq://danh-muc/bien-gioi-shtt' && r.mimeType === 'application/json')
       && resList.some((r) => r.uri === 'plhq://huong-dan/quy-trinh-agent' && r.mimeType === 'text/markdown'),
   );
 
@@ -181,10 +183,10 @@ try {
   t('ping: trả {} với đúng id', pingRes?.id === 'p-1' && JSON.stringify(pingRes?.result) === '{}');
 
   const toolsRpc = await server.xuLyYeuCau({ jsonrpc: '2.0', id: 3, method: 'tools/list' });
-  t('tools/list: trả đúng 7 công cụ', toolsRpc?.result?.tools?.length === 7);
+  t('tools/list: trả đúng 8 công cụ', toolsRpc?.result?.tools?.length === 8);
 
   const resRpc = await server.xuLyYeuCau({ jsonrpc: '2.0', id: 4, method: 'resources/list' });
-  t('resources/list: trả đúng 4 tài nguyên', resRpc?.result?.resources?.length === 4);
+  t('resources/list: trả đúng 5 tài nguyên', resRpc?.result?.resources?.length === 5);
 
   // 3. Cả 6 tools/call trên kho dữ liệu thật
   // 3a. plhq_tra_hieu_luc (chính xác + so_hieu_khac + không thấy + thiếu tham số)
@@ -884,7 +886,7 @@ try {
   ]);
   t(
     'taoMayChuMcp({ store }) + JSON-RPC batch: bỏ notification và trả 2 phản hồi',
-    Array.isArray(batchRes) && batchRes.length === 2 && batchRes[0].id === 'b1' && batchRes[1].result?.tools?.length === 7,
+    Array.isArray(batchRes) && batchRes.length === 2 && batchRes[0].id === 'b1' && batchRes[1].result?.tools?.length === 8,
   );
 
   // 6. Fallback in_memory trên mock root (không có dist/)
@@ -972,7 +974,7 @@ try {
       && !nlOutStr.includes('Content-Length:')
       && nlMsgs.length === 7
       && nlMsgs[0].id === 101 && nlMsgs[0].result?.protocolVersion === '2024-11-05'
-      && nlMsgs[1].id === 102 && nlMsgs[1].result?.tools?.length === 7
+      && nlMsgs[1].id === 102 && nlMsgs[1].result?.tools?.length === 8
       && nlMsgs[2].id === 103 && nlMsgs[2].result?.structuredContent?.tinh_trang === 'CON_HIEU_LUC'
       && nlMsgs[3].id === 104 && nlMsgs[3].result?.structuredContent?.chuyen_huong?.he_thong === 'hs-code-api'
       && nlMsgs[4].id === 105 && nlMsgs[4].result?.contents?.[0]?.uri === 'plhq://meta/luoc-do'
