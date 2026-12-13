@@ -194,6 +194,12 @@ const kChanDaDoiChieuConflict = kiemTra(napSo(soGia({
 t('chan: hieu_luc_da_doi_chieu=true kèm mã chan khác THIEU_PDF_A hoặc đã có toan_van → lỗi kiểm',
   kChanDaDoiChieuConflict.loi.filter((e) => /không vừa hieu_luc_da_doi_chieu: true vừa có xac_minh\.chan/.test(e.msg)).length === 2,
   JSON.stringify(kChanDaDoiChieuConflict.loi));
+const kChanSoHieuLech = kiemTra(napSo(soGia({
+  'ok-lech.yaml': `so_hieu: 326/2018/QĐ-BCT\nloai: QUYET_DINH\nten: Bản ghi sai số hiệu\nco_quan: BCT\ntinh_trang: CON_HIEU_LUC\ntoan_van: chua_co\nnhanh: [kiem-tra-chuyen-nganh/bct]\nnguon: [{url: "https://vanban.chinhphu.vn/?docid=193197", truy_cap: "2026-11-14"}]\nxac_minh: {muc: NGUON_A, hieu_luc_da_doi_chieu: true, ngay: "2026-11-14", chan: {ma: SO_HIEU_LECH, ngay: "2026-12-13", viec_tiep: "Tìm đúng nguồn"}}\n`,
+})), { today: '2026-12-13' });
+t('chan: hieu_luc_da_doi_chieu=true kèm SO_HIEU_LECH khi toan_van: chua_co → hợp lệ',
+  kChanSoHieuLech.loi.length === 0,
+  JSON.stringify(kChanSoHieuLech.loi));
 // 6. Bảng danh mục mã HS
 t('CSV: ngoặc kép, dấu phẩy và xuống dòng trong ô', JSON.stringify(docCsv('a,b\n"x, ""y""","dòng 1\ndòng 2"\n')) === JSON.stringify([['a', 'b'], ['x, "y"', 'dòng 1\ndòng 2']]));
 const HEAD = 'ma_hs,mo_ta,nhom,phu_luc,loai_tac_dong,muc_rui_ro,dieu_kien,dan_chieu,trang\n';

@@ -24,7 +24,7 @@ import { kiemTra } from './kiem-tra.mjs';
 import { kiemTraDieuKhoan } from './kiem-tra-dieu-khoan.mjs';
 import { kiemTraPdfCoLopChu } from './lib/kiem-tra-raw.mjs';
 import { quetHieuLucThiHanh } from './lib/quet-hieu-luc-thi-hanh.mjs';
-import { bacNguon, boDau, khoa, napSo, ROOT } from './lib/registry.mjs';
+import { bacNguon, boDau, homNay, khoa, napSo, ROOT } from './lib/registry.mjs';
 import { laTbTchq, layDanhSachToanVan, uuTienNguonDoc } from './trich-dieu-khoan.mjs';
 import { chayTrichDieuKhoanDayDu } from './trich-dieu-khoan-day-du.mjs';
 
@@ -467,7 +467,51 @@ function ghiYamlGiuHeader(absPath, origRaw, obj) {
 function phanLoaiLoiNap(err) {
   const msg = `${err?.message || ''}\n${err?.stderr || ''}\n${err?.stdout || ''}`;
   if (/50 MB|quá.*MB|QUA_DUNG_LUONG/i.test(msg)) return 'QUA_DUNG_LUONG';
-  return 'HTTP_LOI';
+  if (/HTTP\s*(?:404|410)\b|404\s+Not\s+Found/i.test(msg)) return 'HTTP_404';
+  return 'HTTP_TAM_THOI';
+}
+
+async function kiemTraVaGhiChanYaml({
+  root,
+  doc,
+  ma,
+  ngay,
+  viecTiep,
+  _kiemTraRegistry = null,
+}) {
+  const yamlPath = join(root, doc._file);
+  const { raw: origRaw, obj } = docYamlVanBan(yamlPath);
+  const origBuf = readFileSync(yamlPath);
+  const prevXm = obj.xac_minh && typeof obj.xac_minh === 'object' ? { ...obj.xac_minh } : {
+    muc: doc.xac_minh?.muc || 'CHUA_XAC_MINH',
+    hieu_luc_da_doi_chieu: Boolean(doc.xac_minh?.hieu_luc_da_doi_chieu),
+    ngay,
+  };
+  obj.xac_minh = {
+    ...prevXm,
+    chan: {
+      ma,
+      ngay,
+      viec_tiep: String(viecTiep || '').trim() || `Cần xử lý ${ma}`,
+    },
+  };
+  ghiYamlGiuHeader(yamlPath, origRaw, obj);
+
+  const regCheck = typeof _kiemTraRegistry === 'function'
+    ? await _kiemTraRegistry({ root, slug: doc._slug, file: doc._file })
+    : kiemTra(napSo(root), {
+        root,
+        kiemChinhSachMoTa: false,
+        kiemAnhXaAhtn: false,
+        kiemSuaDoiDieu: false,
+        kiemFta: false,
+      });
+  const regDocErrors = (regCheck?.loi || []).filter((e) => e.file === doc._file);
+  if (regDocErrors.length > 0) {
+    writeFileSync(yamlPath, origBuf);
+    return { ok: false, loi: regDocErrors };
+  }
+  return { ok: true, chan: obj.xac_minh.chan };
 }
 
 async function macDinhChayNap({ url, soHieu, root }) {
@@ -500,6 +544,8 @@ export async function chayTuTaiToanVan({
   slug = null,
   maxFileMb = MAC_DINH_MAX_FILE_MB,
   dryRun = false,
+  ngayHienTai = homNay(),
+  loiTamThoiTruoc = {},
   coPdftotext = null,
   docPdf = null,
   coUnzip = null,
@@ -517,8 +563,10 @@ export async function chayTuTaiToanVan({
   const maxBytes = maxFileMb * 1024 * 1024;
 
   const da_xu_ly = [];
+  const da_ghi_chan = [];
   const bo_qua_can_thu_cong = [];
   const that_bai = [];
+  const loi_tam_thoi_moi = {};
 
   if (!dryRun) {
     const chayNap = _chayNap || macDinhChayNap;
@@ -528,6 +576,7 @@ export async function chayTuTaiToanVan({
       const snap = taoSnapshotVanBan(root, doc);
       const yamlPath = join(root, doc._file);
       let didDownload = false;
+      let giuPdfScanChoOcr = false;
       let currentDoc = doc;
 
       try {
@@ -545,17 +594,91 @@ export async function chayTuTaiToanVan({
             continue;
           }
 
-          try {
-            await chayNap({ url: item.url, soHieu: doc.so_hieu, slug: doc._slug, file: doc._file, root });
-          } catch (err) {
-            snap.restore();
+          const urlThu = Array.isArray(item.urls_bac_a) && item.urls_bac_a.length > 0 ? item.urls_bac_a : [item.url];
+          let usedUrl = urlThu[0];
+          let lastErr = null;
+          let napOk = false;
+
+          for (const candidateUrl of urlThu) {
+            usedUrl = candidateUrl;
+            try {
+              await chayNap({ url: candidateUrl, soHieu: doc.so_hieu, slug: doc._slug, file: doc._file, root });
+              napOk = true;
+              lastErr = null;
+              break;
+            } catch (err) {
+              lastErr = err;
+              snap.restore();
+              if (phanLoaiLoiNap(err) !== 'HTTP_404') break;
+            }
+          }
+
+          if (!napOk && lastErr) {
+            const loaiLoi = phanLoaiLoiNap(lastErr);
+            const chiTiet = String(lastErr?.stderr || lastErr?.message || lastErr).trim().slice(0, 300);
+            if (loaiLoi === 'HTTP_404') {
+              const chanRes = await kiemTraVaGhiChanYaml({
+                root,
+                doc,
+                ma: 'THIEU_PDF_A',
+                ngay: ngayHienTai,
+                viecTiep: `Liên kết nguồn bậc A trả HTTP 404 khi tự tải (${usedUrl}); tìm lại địa chỉ PDF đúng.`,
+                _kiemTraRegistry,
+              });
+              if (chanRes.ok) {
+                da_ghi_chan.push({
+                  slug: doc._slug,
+                  so_hieu: doc.so_hieu,
+                  file: doc._file,
+                  url: usedUrl,
+                  ma: 'THIEU_PDF_A',
+                  ly_do: 'HTTP_404',
+                });
+                continue;
+              }
+            } else if (loaiLoi === 'HTTP_TAM_THOI') {
+              const lan = Number(loiTamThoiTruoc?.[doc._slug] || 0) + 1;
+              loi_tam_thoi_moi[doc._slug] = lan;
+              if (lan >= 3) {
+                const chanRes = await kiemTraVaGhiChanYaml({
+                  root,
+                  doc,
+                  ma: 'THIEU_PDF_A',
+                  ngay: ngayHienTai,
+                  viecTiep: `Lỗi mạng tạm thời ${lan} đêm liên tiếp khi tự tải (${usedUrl}: ${chiTiet}); soát lại nguồn bậc A.`,
+                  _kiemTraRegistry,
+                });
+                if (chanRes.ok) {
+                  da_ghi_chan.push({
+                    slug: doc._slug,
+                    so_hieu: doc.so_hieu,
+                    file: doc._file,
+                    url: usedUrl,
+                    ma: 'THIEU_PDF_A',
+                    ly_do: 'HTTP_TAM_THOI_3_DEM',
+                    lan_thu: lan,
+                  });
+                  continue;
+                }
+              }
+              bo_qua_can_thu_cong.push({
+                slug: doc._slug,
+                so_hieu: doc.so_hieu,
+                file: doc._file,
+                url: usedUrl,
+                ly_do: 'HTTP_TAM_THOI',
+                lan_thu: lan,
+                chi_tiet: chiTiet,
+              });
+              continue;
+            }
             bo_qua_can_thu_cong.push({
               slug: doc._slug,
               so_hieu: doc.so_hieu,
               file: doc._file,
-              url: item.url,
-              ly_do: phanLoaiLoiNap(err),
-              chi_tiet: String(err?.stderr || err?.message || err).trim().slice(0, 300),
+              url: usedUrl,
+              ly_do: loaiLoi,
+              chi_tiet: chiTiet,
             });
             continue;
           }
@@ -664,40 +787,65 @@ export async function chayTuTaiToanVan({
               pdfCheck = { trang_thai: 'KHONG_CO_PDFTOTEXT' };
             }
 
-            if (pdfCheck?.trang_thai === 'PDF_BAN_SCAN_CAN_OCR' || pdfCheck?.trang_thai === 'LOI_DOC_PDF') {
+            if (pdfCheck?.trang_thai === 'LOI_DOC_PDF') {
               snap.restore();
               bo_qua_can_thu_cong.push({
                 slug: doc._slug,
                 so_hieu: doc.so_hieu,
                 file: doc._file,
-                url: item.url,
+                url: usedUrl,
                 ly_do: pdfCheck.trang_thai,
               });
               continue;
             }
 
-            // Kiểm khớp số hiệu/tiêu đề PDF để tránh gắn nhầm tài liệu liên quan khác (vd VBHN)
-            const headText = trichDauPdfText(pdfFile.abs, { coPdftotext, docPdf });
-            const khopCheck = kiemTraKhopNoiDungPdf(doc, headText);
-            if (!khopCheck.khop) {
-              snap.restore();
-              bo_qua_can_thu_cong.push({
-                slug: doc._slug,
-                so_hieu: doc.so_hieu,
-                file: doc._file,
-                url: item.url,
-                ly_do: 'PDF_KHONG_KHOP_VAN_BAN',
-                chi_tiet: khopCheck.lyDo,
-              });
-              continue;
+            if (pdfCheck?.trang_thai === 'PDF_BAN_SCAN_CAN_OCR') {
+              // V4: giữ tệp PDF gốc trên đĩa & đưa vào hàng chờ OCR (tools/ocr-raw.mjs), không tính là lỗi.
+              giuPdfScanChoOcr = true;
+            } else {
+              // Kiểm khớp số hiệu/tiêu đề PDF để tránh gắn nhầm tài liệu liên quan khác (vd VBHN)
+              const headText = trichDauPdfText(pdfFile.abs, { coPdftotext, docPdf });
+              const khopCheck = kiemTraKhopNoiDungPdf(doc, headText);
+              if (!khopCheck.khop) {
+                snap.restore();
+                const chanRes = await kiemTraVaGhiChanYaml({
+                  root,
+                  doc,
+                  ma: 'SO_HIEU_LECH',
+                  ngay: ngayHienTai,
+                  viecTiep: `PDF tải từ ${usedUrl} không khớp số hiệu/tiêu đề (${khopCheck.lyDo}); soát lại nguồn.`,
+                  _kiemTraRegistry,
+                });
+                if (chanRes.ok) {
+                  da_ghi_chan.push({
+                    slug: doc._slug,
+                    so_hieu: doc.so_hieu,
+                    file: doc._file,
+                    url: usedUrl,
+                    ma: 'SO_HIEU_LECH',
+                    ly_do: 'PDF_KHONG_KHOP_VAN_BAN',
+                    chi_tiet: khopCheck.lyDo,
+                  });
+                } else {
+                  bo_qua_can_thu_cong.push({
+                    slug: doc._slug,
+                    so_hieu: doc.so_hieu,
+                    file: doc._file,
+                    url: usedUrl,
+                    ly_do: 'PDF_KHONG_KHOP_VAN_BAN',
+                    chi_tiet: khopCheck.lyDo,
+                  });
+                }
+                continue;
+              }
             }
           }
 
           didDownload = true;
         }
 
-        // Bước 2: Trích điều khoản đầy đủ (với Nhóm 2, hoặc Nhóm 1 vừa tải xong & thuộc NGUON_A)
-        const shouldExtract = item.nhom === 'can_trich_dieu_khoan' || currentDoc.xac_minh?.muc === 'NGUON_A';
+        // Bước 2: Trích điều khoản đầy đủ (bỏ qua nếu vừa tải PDF scan chờ OCR)
+        const shouldExtract = !giuPdfScanChoOcr && (item.nhom === 'can_trich_dieu_khoan' || currentDoc.xac_minh?.muc === 'NGUON_A');
         let soDieuKhoan = 0;
 
         if (shouldExtract) {
@@ -794,7 +942,7 @@ export async function chayTuTaiToanVan({
               kiemFta: false,
             });
         const regDocErrors = (regCheck?.loi || []).filter((e) => e.file === doc._file);
-        if (regDocErrors.length > 0 || regCheck?.ok === false) {
+        if (regDocErrors.length > 0) {
           snap.restore();
           that_bai.push({
             slug: doc._slug,
@@ -828,9 +976,11 @@ export async function chayTuTaiToanVan({
           slug: doc._slug,
           so_hieu: currentDoc.so_hieu || null,
           file: doc._file,
-          hanh_dong: didDownload
-            ? (soDieuKhoan > 0 ? 'tai_va_trich' : 'tai_toan_van')
-            : 'trich_dieu_khoan',
+          hanh_dong: giuPdfScanChoOcr
+            ? 'tai_pdf_scan_cho_ocr'
+            : didDownload
+              ? (soDieuKhoan > 0 ? 'tai_va_trich' : 'tai_toan_van')
+              : 'trich_dieu_khoan',
           toan_van: currentDoc.toan_van || null,
           so_dieu_khoan: soDieuKhoan,
           tac_dong_day_chuyen,
@@ -862,13 +1012,16 @@ export async function chayTuTaiToanVan({
       ung_vien_trich_dieu_khoan: discovery.can_trich_dieu_khoan.length,
       du_kien_xu_ly: discovery.duoc_chon.length,
       da_xu_ly: da_xu_ly.length,
+      da_ghi_chan: da_ghi_chan.length,
       bo_qua_can_thu_cong: bo_qua_can_thu_cong.length,
       that_bai: that_bai.length,
     },
     ung_vien: discovery.duoc_chon.map(thuGonUngVien),
     da_xu_ly,
+    da_ghi_chan,
     bo_qua_can_thu_cong,
     that_bai,
+    loi_tam_thoi_moi,
   };
 }
 
@@ -878,6 +1031,7 @@ export function dinhDangMarkdownTuTai(result) {
   const ngay = (result?.thoi_gian || new Date().toISOString()).slice(0, 10);
   const cheDoLabel = result?.che_do === 'dry_run' ? 'dry-run (chỉ liệt kê, không ghi tệp)' : 'thực thi';
   const daXuLy = result?.da_xu_ly || [];
+  const daGhiChan = result?.da_ghi_chan || [];
   const boQua = result?.bo_qua_can_thu_cong || [];
   const thatBai = result?.that_bai || [];
   const ungVien = result?.ung_vien || [];
@@ -893,6 +1047,7 @@ export function dinhDangMarkdownTuTai(result) {
 
   if (result?.che_do !== 'dry_run') {
     lines.push(`- **Đã xử lý thành công**: ${tk.da_xu_ly ?? daXuLy.length}`);
+    lines.push(`- **Đã ghi mã chặn vào sổ**: ${tk.da_ghi_chan ?? daGhiChan.length}`);
     lines.push(`- **Bỏ qua (cần xử lý thủ công)**: ${tk.bo_qua_can_thu_cong ?? boQua.length}`);
     lines.push(`- **Thất bại (đã hoàn tác)**: ${tk.that_bai ?? thatBai.length}`);
   }
@@ -970,6 +1125,14 @@ export function dinhDangMarkdownTuTai(result) {
       } else if (td.chua_co_wiki_source !== false) {
         lines.push(`  - [ ] **Hồ sơ nguồn wiki**: biên soạn trang \`wiki/sources/${d.slug}.md\` cho văn bản mới.`);
       }
+    }
+  }
+
+  if (daGhiChan.length > 0) {
+    lines.push('');
+    lines.push(`### Đã ghi mã chặn vào sổ (${daGhiChan.length})`);
+    for (const c of daGhiChan) {
+      lines.push(`- \`${c.slug}\` (**${c.so_hieu || 'không rõ số'}**) → \`${c.ma}\` (${c.ly_do}${c.url ? ` · ${c.url}` : ''})`);
     }
   }
 
