@@ -1,0 +1,31 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 344/CHQ-GSQL
+so_hieu_khac:
+  - 344/CHQ-GSQL/2026
+loai: CONG_VAN
+ten: Về việc hướng dẫn thủ tục hải quan khi doanh nghiệp thay đổi tên nhưng giữ nguyên mã số thuế
+co_quan: CHQ
+ngay_ban_hanh: '2026-01-07'
+tinh_trang: CHUA_XAC_MINH
+nhanh:
+  - hai-quan/thu-tuc
+  - hai-quan/so-tay-nghiep-vu
+nguon:
+  - url: https://ecus.vn/van-ban-hddt/cong-van-344-chq-gsql
+    truy_cap: '2026-12-13'
+xac_minh:
+  muc: CHUA_XAC_MINH
+  pham_vi: >-
+    Phát hiện qua radar B3 ngày 13-12-2026 (ecus.vn): Công văn ngày 07-01-2026 của Cục Giám sát quản lý về hải quan (Cục
+    Hải quan) hướng dẫn thủ tục hải quan khi thay đổi tên doanh nghiệp, không đổi MST. Do customs.gov.vn chặn CAPTCHA
+    (BI_CHAN_CAPTCHA) nên chưa tải được PDF bậc A.
+  hieu_luc_da_doi_chieu: false
+  ngay: '2026-12-13'
+  boi: antigravity@ozvietnam
+  chan:
+    ma: THIEU_PDF_A
+    ngay: '2026-12-13'
+    viec_tiep: >-
+      Tìm PDF ký số gốc trên customs.gov.vn / mof.gov.vn khi cổng mở truy cập hoặc tra cứu trực tiếp, đối chiếu trích
+      yếu và nội dung rồi mới nâng mức NGUON_A.
+ghi_chu: Hoàn tất nốt mục cuối kiểm kê V9 (#1129). Không dùng làm căn cứ pháp lý trước khi đối chiếu PDF bậc A.
