@@ -265,6 +265,7 @@ flowchart LR
   n_01_2026_TT_BNNMT["01/2026/TT-BNNMT<br/>còn hiệu lực"]
   n_25_2016_TT_BNNPTNT["25/2016/TT-BNNPTNT<br/>hết hiệu lực"]
   n_04_2024_TT_BNNPTNT["04/2024/TT-BNNPTNT<br/>hết hiệu lực"]
+  n_02_2026_TT_BNNMT["02/2026/TT-BNNMT<br/>còn hiệu lực"]
   n_02_VBHN_BNNPTNT_2021["02/VBHN-BNNPTNT/2021<br/>hết hiệu lực một phần"]
   n_13_2016_TT_BNNPTNT["13/2016/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_18_2018_TT_BNNPTNT["18/2018/TT-BNNPTNT<br/>hết hiệu lực một phần"]
@@ -478,6 +479,8 @@ flowchart LR
   n_80_2026_VBHN_TT_BXD["80/2026/VBHN-TT-BXD<br/>còn hiệu lực"]
   n_6266_Q__BCA["6266/QĐ-BCA<br/>chưa xác minh"]
   n_90_2026_N__CP["90/2026/NĐ-CP<br/>còn hiệu lực"]
+  n_98_2026_VBHN_N__BXD["98/2026/VBHN-NĐ-BXD<br/>còn hiệu lực"]
+  n_34_2024_N__CP["34/2024/NĐ-CP<br/>còn hiệu lực"]
   n_99_2026_VBHN_TT_BNNMT["99/2026/VBHN-TT-BNNMT<br/>còn hiệu lực"]
   n_20_2021_TT_BNNPTNT["20/2021/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_01_2021_TT_BL_TBXH -->|thay thế từ 2021-07-18| n_22_2018_TT_BL_TBXH
@@ -486,6 +489,7 @@ flowchart LR
   n_01_2026_TT_BCT -->|bãi bỏ Điều 7 từ 2026-01-17| n_38_2025_TT_BCT
   n_01_2026_TT_BNNMT -->|thay thế từ 2026-01-01| n_25_2016_TT_BNNPTNT
   n_01_2026_TT_BNNMT -->|thay thế từ 2026-01-01| n_04_2024_TT_BNNPTNT
+  n_02_2026_TT_BNNMT -->|sửa đổi| n_01_2022_TT_BNNPTNT
   n_02_VBHN_BNNPTNT_2021 -->|hợp nhất| n_13_2016_TT_BNNPTNT
   n_02_VBHN_BNNPTNT_2021 -->|hợp nhất| n_18_2018_TT_BNNPTNT
   n_02_VBHN_BNNPTNT_2021 -->|hợp nhất| n_12_2020_TT_BNNPTNT
@@ -701,6 +705,9 @@ flowchart LR
   n_90_2026_N__CP -->|thay thế từ 2026-05-15| n_117_2020_N__CP
   n_96_2023_N__CP -->|sửa đổi sửa đổi tên Chương IV; sửa đổi, bổ sung các Điều 12, 13, 14, 15, 16, 17, 18, 19, 20, 30 và bổ sung Điều 32a (riêng khoản 19 Điều 147 sửa đổi, bổ sung Điều 30 áp dụng từ 01/01/2026) từ 2024-01-01| n_98_2021_N__CP
   n_96_2023_N__CP -->|bãi bỏ Điều 11 từ 2024-01-01| n_155_2018_N__CP
+  n_98_2026_VBHN_N__BXD -->|hợp nhất| n_34_2024_N__CP
+  n_98_2026_VBHN_N__BXD -->|hợp nhất| n_161_2024_N__CP
+  n_98_2026_VBHN_N__BXD -->|hợp nhất| n_105_2025_N__CP
   n_99_2026_VBHN_TT_BNNMT -->|hợp nhất| n_20_2021_TT_BNNPTNT
 ```
 

@@ -3,7 +3,7 @@
   "luoc_do_phien_ban": "1.7.0",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
-  "tong": 3544,
+  "tong": 3550,
   "van_ban": [
     {
       "id": "vb:01-2009-tt-bkhcn",
@@ -678,6 +678,11 @@
             "pham_vi": "bãi bỏ Điều 9 và Phụ lục XXIII",
             "tu_ngay": "2024-03-20",
             "can_cu": "Điều 3 khoản 2 điểm c và d TT 01/2024/TT-BNNPTNT"
+          },
+          {
+            "tu": "02/2026/TT-BNNMT",
+            "quan_he": "sua_doi",
+            "so_hieu": "01/2022/TT-BNNPTNT"
           }
         ],
         "duoc_hop_nhat_boi": [
@@ -2148,6 +2153,51 @@
       "ghi_chu": "Đóng issue",
       "slug": "02-2026-tt-bct",
       "van": "9ea80dbc448e8166b96d9af56c9478d1d6755da3a99c9fbf070751e1583e9d7e",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:02-2026-tt-bnnmt",
+      "so_hieu": "02/2026/TT-BNNMT",
+      "loai": "THONG_TU",
+      "ten": "Quy định về đăng kiểm viên tàu cá; bảo đảm an toàn kỹ thuật; đăng ký, xóa đăng ký tàu cá, tàu công vụ thủy sản, tàu phục vụ nuôi trồng thủy sản; treo cờ và đánh dấu tàu cá, tàu phục vụ nuôi trồng thủy sản; nhập khẩu tàu cá; phân loại cảng cá; công bố mở, đóng cảng cá",
+      "co_quan": "BNNMT",
+      "ngay_ban_hanh": "2026-01-01",
+      "hieu_luc_tu": "2026-01-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bnnmt",
+        "quan-ly-ngoai-thuong/giay-phep"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "18/2017/QH14"
+        ],
+        "sua_doi": [
+          "01/2022/TT-BNNPTNT"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-02-2026-tt-bnnmt-468660.htm",
+          "truy_cap": "2026-12-13"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/27/02signed-1769483820076800862650.pdf",
+          "truy_cap": "2026-12-13"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/02-2026-tt-bnnmt.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF Công báo số 45 (congbaocdn.chinhphu.vn, chữ ký số Văn phòng Chính phủ ngày 27-01-2026): ban hành 01-01-2026; Điều 40 quy định hiệu lực từ 01-01-2026, quy định thủ tục/điều kiện nhập khẩu tàu cá và bãi bỏ Điều 5 TT 01/2022/TT-BNNPTNT.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-13",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Đáp ứng thẻ [miss] #1008. Tham chiếu Luật Thủy sản 18/2017/QH14 (sửa bởi 146/2025/QH15).",
+      "slug": "02-2026-tt-bnnmt",
+      "van": "2d064053d5de264fc19bd6e9b7d3651890450ea328e4c3e2ae2d473841ffd787",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -15526,6 +15576,11 @@
             "so_hieu": "105/2025/NĐ-CP",
             "tu_ngay": "2026-09-15",
             "pham_vi": "Nghị định quy định chi tiết Luật PCCC và CNCH sửa đổi một số quy định vận chuyển hàng hóa nguy hiểm (HL 01-07-2025)"
+          },
+          {
+            "tu": "98/2026/VBHN-NĐ-BXD",
+            "quan_he": "hop_nhat",
+            "so_hieu": "105/2025/NĐ-CP"
           }
         ]
       }
@@ -27985,6 +28040,42 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:121-2026-vbhn-tt-bct",
+      "so_hieu": "121/2026/VBHN-TT-BCT",
+      "loai": "VAN_BAN_HOP_NHAT",
+      "ten": "Văn bản hợp nhất Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về an toàn chai LPG composite (QCVN 16:2022/BCT)",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2026-09-14",
+      "hieu_luc_tu": "2026-09-14",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bct"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-121-2026-vbhn-tt-bct-470736/69433.htm",
+          "truy_cap": "2026-12-13"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/10/9/470736-1791541580_v1_1791543122_signed.pdf",
+          "truy_cap": "2026-12-13"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/121-2026-vbhn-tt-bct.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF Công báo số 553-VBHN (congbaocdn.chinhphu.vn, chữ ký số VPCP 09-10-2026): ký xác thực 14-09-2026, hợp nhất TT 27/2022/TT-BCT (QCVN 16:2022/BCT), TT 46/2026/TT-BCT (hiệu lực từ 15-11-2026) và QĐ 2312/QĐ-BCT; áp dụng tổ chức, cá nhân sản xuất, nhập khẩu, kinh doanh chai LPG composite.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-13",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Đáp ứng thẻ [miss] #1025.",
+      "slug": "121-2026-vbhn-tt-bct",
+      "van": "ad4b9ec9341092a8da0ebbaa3ec154b6598597202777c98b93738790d8458d8a",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:121-qd-bct-2025",
@@ -48625,6 +48716,11 @@
             "so_hieu": "161/2024/NĐ-CP",
             "tu_ngay": "2026-09-15",
             "pham_vi": "Nghị định gốc về danh mục hàng hóa nguy hiểm và vận chuyển hàng hóa nguy hiểm trên đường bộ (HL 01-01-2025)"
+          },
+          {
+            "tu": "98/2026/VBHN-NĐ-BXD",
+            "quan_he": "hop_nhat",
+            "so_hieu": "161/2024/NĐ-CP"
           }
         ]
       }
@@ -55799,6 +55895,11 @@
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "duoc_huong_dan_boi": [
+          {
+            "tu": "02/2026/TT-BNNMT",
+            "quan_he": "huong_dan",
+            "so_hieu": "18/2017/QH14"
+          },
           {
             "tu": "24/2018/TT-BNNPTNT",
             "quan_he": "huong_dan",
@@ -110372,6 +110473,13 @@
             "tu_ngay": "2025-01-01",
             "can_cu": "Điều 31"
           }
+        ],
+        "duoc_hop_nhat_boi": [
+          {
+            "tu": "98/2026/VBHN-NĐ-BXD",
+            "quan_he": "hop_nhat",
+            "so_hieu": "34/2024/NĐ-CP"
+          }
         ]
       }
     },
@@ -111334,6 +111442,45 @@
       "slug": "344-2026-qd-btc",
       "van": "d014f12eff4e0568dbef9eefdadbe7fed0ca33426d3a29778a3be05c05431cc0",
       "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:344-chq-gsql-2026",
+      "so_hieu": "344/CHQ-GSQL",
+      "so_hieu_khac": [
+        "344/CHQ-GSQL/2026"
+      ],
+      "loai": "CONG_VAN",
+      "ten": "Về việc hướng dẫn thủ tục hải quan khi doanh nghiệp thay đổi tên nhưng giữ nguyên mã số thuế",
+      "co_quan": "CHQ",
+      "ngay_ban_hanh": "2026-01-07",
+      "tinh_trang": "CHUA_XAC_MINH",
+      "nhanh": [
+        "hai-quan/thu-tuc",
+        "hai-quan/so-tay-nghiep-vu"
+      ],
+      "nguon": [
+        {
+          "url": "https://ecus.vn/van-ban-hddt/cong-van-344-chq-gsql",
+          "truy_cap": "2026-12-13"
+        }
+      ],
+      "xac_minh": {
+        "muc": "CHUA_XAC_MINH",
+        "pham_vi": "Phát hiện qua radar B3 ngày 13-12-2026 (ecus.vn): Công văn ngày 07-01-2026 của Cục Giám sát quản lý về hải quan (Cục Hải quan) hướng dẫn thủ tục hải quan khi thay đổi tên doanh nghiệp, không đổi MST. Do customs.gov.vn chặn CAPTCHA (BI_CHAN_CAPTCHA) nên chưa tải được PDF bậc A.",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-13",
+        "boi": "antigravity@ozvietnam",
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-13",
+          "viec_tiep": "Tìm PDF ký số gốc trên customs.gov.vn / mof.gov.vn khi cổng mở truy cập hoặc tra cứu trực tiếp, đối chiếu trích yếu và nội dung rồi mới nâng mức NGUON_A."
+        }
+      },
+      "ghi_chu": "Hoàn tất nốt mục cuối kiểm kê V9 (#1129). Không dùng làm căn cứ pháp lý trước khi đối chiếu PDF bậc A.",
+      "slug": "344-chq-gsql-2026",
+      "van": "9bc5bb3a542620f1ec6d3f55a4b304aebe0357521062423fc034bb5ad94843e8",
+      "bac_nguon_cao_nhat": "C",
       "quan_he_nguoc": {}
     },
     {
@@ -142980,6 +143127,42 @@
       }
     },
     {
+      "id": "vb:51-2025-tt-byt",
+      "so_hieu": "51/2025/TT-BYT",
+      "loai": "THONG_TU",
+      "ten": "Ban hành Quy chuẩn kỹ thuật quốc gia đối với thuốc lá điếu (QCVN 16-1:2025/BYT)",
+      "co_quan": "BYT",
+      "ngay_ban_hanh": "2025-12-31",
+      "hieu_luc_tu": "2026-02-14",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/byt"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-51-2025-tt-byt-468812/62114.htm",
+          "truy_cap": "2026-12-13"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/2/4/51signed-17701957202071262125325.pdf",
+          "truy_cap": "2026-12-13"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/51-2025-tt-byt.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF Công báo số 81 (congbaocdn.chinhphu.vn, chữ ký số VPCP 04-02-2026): ban hành 31-12-2025; Điều 2 hiệu lực từ 14-02-2026; QCVN 16-1:2025/BYT áp dụng cho tổ chức, cá nhân sản xuất, kinh doanh, nhập khẩu thuốc lá điếu.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-13",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Đáp ứng thẻ [miss] #1074.",
+      "slug": "51-2025-tt-byt",
+      "van": "0780282d27ffbaeb599171bbf692f7462c5c1ab7e827d273b434e08aa775cf5f",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:51-tb-tchq-2024",
       "so_hieu": "51/TB-TCHQ/2024",
       "loai": "THONG_BAO",
@@ -153379,6 +153562,46 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:59-2025-tt-bkhcn",
+      "so_hieu": "59/2025/TT-BKHCN",
+      "loai": "THONG_TU",
+      "ten": "Quy định về bảo đảm an toàn bức xạ và ứng phó sự cố bức xạ và hạt nhân",
+      "co_quan": "BKHCN",
+      "ngay_ban_hanh": "2025-12-31",
+      "hieu_luc_tu": "2026-01-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bkhcn"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-59-2025-tt-bkhcn-468790.htm",
+          "truy_cap": "2026-12-13"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/31/59signed-1769852133357917788162.pdf",
+          "truy_cap": "2026-12-13"
+        },
+        {
+          "url": "https://mst.gov.vn/van-ban-phap-luat/25309.htm",
+          "truy_cap": "2026-12-13"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/59-2025-tt-bkhcn.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF Công báo số 73 (congbaocdn.chinhphu.vn, chữ ký số VPCP 31-01-2026): ban hành 31-12-2025; Điều 113 hiệu lực từ 01-01-2026; khoản 3 Điều 1 quy định kiểm soát hàng hóa nhập khẩu có dấu hiệu chứa chất phóng xạ hoặc nhiễm phóng xạ & sắt thép phế liệu nhập khẩu.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-13",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Đáp ứng thẻ [miss] #1078.",
+      "slug": "59-2025-tt-bkhcn",
+      "van": "bdedce49aaf3d04eebf9649a2f51c471fbd624741fb07fa84cf151b3c66c55da",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:59-2025-tt-byt",
@@ -183252,6 +183475,54 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:98-2026-vbhn-nd-bxd",
+      "so_hieu": "98/2026/VBHN-NĐ-BXD",
+      "loai": "VAN_BAN_HOP_NHAT",
+      "ten": "Văn bản hợp nhất Nghị định quy định về Danh mục hàng hóa nguy hiểm, vận chuyển hàng hóa nguy hiểm bằng phương tiện thủy nội địa",
+      "co_quan": "BXD",
+      "ngay_ban_hanh": "2026-09-30",
+      "hieu_luc_tu": "2026-09-30",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bxd",
+        "hai-quan/kiem-tra-giam-sat"
+      ],
+      "quan_he": {
+        "hop_nhat": [
+          "34/2024/NĐ-CP",
+          "161/2024/NĐ-CP",
+          "105/2025/NĐ-CP"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-98-2026-vbhn-nd-bxd-470638.htm",
+          "truy_cap": "2026-12-13"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/10/5/470638-1791200496_v1_1791201304_signed.pdf",
+          "truy_cap": "2026-12-13"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=219701",
+          "truy_cap": "2026-12-13"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/98-2026-vbhn-nd-bxd.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đối chiếu toàn văn PDF Công báo số 535-VBHN (congbaocdn.chinhphu.vn, chữ ký số VPCP 05-10-2026) và vanban.chinhphu.vn (docid=219701): ký xác thực 30-09-2026, hợp nhất NĐ 34/2024/NĐ-CP, NĐ 161/2024/NĐ-CP và NĐ 105/2025/NĐ-CP; có điều chỉnh bao bì hàng nguy hiểm nhập khẩu & vận chuyển trong khu vực biên giới, cửa khẩu cảng, địa bàn hoạt động hải quan.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-13",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Đáp ứng thẻ [miss] #1103.",
+      "slug": "98-2026-vbhn-nd-bxd",
+      "van": "bc09c6ca6419e89cb159144ee09b00415a063c4926e7a7030cdca4dd693b1b89",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:98-tb-chq-2025",
