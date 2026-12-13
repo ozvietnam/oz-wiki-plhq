@@ -11,8 +11,8 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "thong_ke": {
-  "tong_dinh": 27644,
-  "tong_canh": 12837,
+  "tong_dinh": 27645,
+  "tong_canh": 12839,
   "dinh_theo_loai": {
    "NHOM_HS": 797,
    "QUY_TAC_CO": 8,
@@ -20,13 +20,13 @@
    "FTA": 21,
    "PVTM": 25,
    "THU_TUC": 27,
-   "VAN_BAN": 3533,
+   "VAN_BAN": 3534,
    "DIEU_KHOAN": 22399,
    "TRANG_WIKI": 826
   },
   "canh_theo_bac": {
    "BAC_1_CONG_BO": 6206,
-   "BAC_2_TAT_DINH": 2960,
+   "BAC_2_TAT_DINH": 2962,
    "BAC_3_BO_TRO": 3671
   },
   "canh_theo_loai": {
@@ -49,7 +49,7 @@
    "CHINH_SACH_NHOM_HS": 2131,
    "DAN_CHIEU_DIEU": 1909,
    "WIKI_DAN_NGUON": 3671,
-   "AP_DUNG_CHO": 1048,
+   "AP_DUNG_CHO": 1050,
    "NGUONG_HINH_SU_CUA": 3
   }
  },
@@ -175510,6 +175510,19 @@
    "pham_vi_ap_dung": "CHUNG_TOAN_QUOC",
    "ngay_ban_hanh": "2024-06-03",
    "hieu_luc_tu": "2024-06-03",
+   "het_hieu_luc_tu": null
+  },
+  {
+   "id": "vb:25181-chq-gsql-2026",
+   "loai_dinh": "VAN_BAN",
+   "so_hieu": "25181/CHQ-GSQL",
+   "slug": "25181-chq-gsql-2026",
+   "loai_van_ban": "CONG_VAN",
+   "ten": "Về thủ tục hải quan đối với hàng hóa vận chuyển chịu sự giám sát hải quan (khai 01 tờ khai vận chuyển độc lập cho toàn bộ chặng có thay đổi phương thức vận chuyển, phương tiện vận tải tại cảng trung chuyển)",
+   "tinh_trang": "CHUA_XAC_MINH",
+   "pham_vi_ap_dung": "HAI_QUAN_XNK",
+   "ngay_ban_hanh": "2026-12-08",
+   "hieu_luc_tu": null,
    "het_hieu_luc_tu": null
   },
   {
@@ -512081,6 +512094,28 @@
   },
   {
    "id": "e:12368",
+   "tu": "vb:25181-chq-gsql-2026",
+   "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
+   "loai_canh": "AP_DUNG_CHO",
+   "bac_chung_cu": "BAC_2_TAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "hieu_luc_tu": null,
+   "het_hieu_luc_tu": null,
+   "phien_ban_ghi_nhan": "2026-12-13"
+  },
+  {
+   "id": "e:12369",
+   "tu": "vb:25181-chq-gsql-2026",
+   "den": "ct_dn:doanh-nghiep-kho-bai-cang-van-tai",
+   "loai_canh": "AP_DUNG_CHO",
+   "bac_chung_cu": "BAC_2_TAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "hieu_luc_tu": null,
+   "het_hieu_luc_tu": null,
+   "phien_ban_ghi_nhan": "2026-12-13"
+  },
+  {
+   "id": "e:12370",
    "tu": "vb:252-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512091,7 +512126,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12369",
+   "id": "e:12371",
    "tu": "vb:2531-qd-bct-2024",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512102,7 +512137,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12370",
+   "id": "e:12372",
    "tu": "vb:2538-qd-tchq",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512113,7 +512148,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12371",
+   "id": "e:12373",
    "tu": "vb:2551-qd-btc-2026",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512124,7 +512159,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12372",
+   "id": "e:12374",
    "tu": "vb:26-2004-qh11",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512135,7 +512170,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12373",
+   "id": "e:12375",
    "tu": "vb:26-2011-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512146,7 +512181,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12374",
+   "id": "e:12376",
    "tu": "vb:26-2015-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512157,7 +512192,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12375",
+   "id": "e:12377",
    "tu": "vb:26-2018-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512168,7 +512203,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12376",
+   "id": "e:12378",
    "tu": "vb:26-2018-tt-bldtbxh",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512179,7 +512214,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12377",
+   "id": "e:12379",
    "tu": "vb:26-2018-tt-bnnptnt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512190,7 +512225,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12378",
+   "id": "e:12380",
    "tu": "vb:26-2019-tt-bnnptnt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512201,7 +512236,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12379",
+   "id": "e:12381",
    "tu": "vb:26-2022-tt-bnnptnt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512212,7 +512247,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12380",
+   "id": "e:12382",
    "tu": "vb:26-2023-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512223,7 +512258,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12381",
+   "id": "e:12383",
    "tu": "vb:26-2025-tt-bnnmt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512234,7 +512269,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12382",
+   "id": "e:12384",
    "tu": "vb:26-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512245,7 +512280,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12383",
+   "id": "e:12385",
    "tu": "vb:26-2026-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512256,7 +512291,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12384",
+   "id": "e:12386",
    "tu": "vb:26-2026-tt-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512267,7 +512302,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12385",
+   "id": "e:12387",
    "tu": "vb:260-2025-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512278,7 +512313,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12386",
+   "id": "e:12388",
    "tu": "vb:2652-qd-bct-2026",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512289,7 +512324,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12387",
+   "id": "e:12389",
    "tu": "vb:27-2013-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512300,7 +512335,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12388",
+   "id": "e:12390",
    "tu": "vb:27-2018-tt-bnnptnt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512311,7 +512346,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12389",
+   "id": "e:12391",
    "tu": "vb:27-2023-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512322,7 +512357,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12390",
+   "id": "e:12392",
    "tu": "vb:27-2024-tt-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512333,7 +512368,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12391",
+   "id": "e:12393",
    "tu": "vb:27-2026-tt-bnnmt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512344,7 +512379,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12392",
+   "id": "e:12394",
    "tu": "vb:27-2026-tt-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512355,7 +512390,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12393",
+   "id": "e:12395",
    "tu": "vb:27091-tb-chq-2025",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512366,7 +512401,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12394",
+   "id": "e:12396",
    "tu": "vb:2711-qd-bkhcn",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512377,7 +512412,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12395",
+   "id": "e:12397",
    "tu": "vb:273-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512388,7 +512423,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12396",
+   "id": "e:12398",
    "tu": "vb:28-2013-tt-bkhcn",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512399,7 +512434,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12397",
+   "id": "e:12399",
    "tu": "vb:28-2017-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512410,7 +512445,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12398",
+   "id": "e:12400",
    "tu": "vb:28-2018-qh14",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512421,7 +512456,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12399",
+   "id": "e:12401",
    "tu": "vb:28-2020-qd-ttg",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512432,7 +512467,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12400",
+   "id": "e:12402",
    "tu": "vb:28-2021-tt-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512443,7 +512478,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12401",
+   "id": "e:12403",
    "tu": "vb:28-2025-tt-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512454,7 +512489,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12402",
+   "id": "e:12404",
    "tu": "vb:28-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512465,7 +512500,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12403",
+   "id": "e:12405",
    "tu": "vb:28-2026-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512476,7 +512511,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12404",
+   "id": "e:12406",
    "tu": "vb:28-2026-tt-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512487,7 +512522,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12405",
+   "id": "e:12407",
    "tu": "vb:282-2025-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512498,7 +512533,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12406",
+   "id": "e:12408",
    "tu": "vb:2822-qd-bct-2024",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512509,7 +512544,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12407",
+   "id": "e:12409",
    "tu": "vb:285-2025-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512520,7 +512555,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12408",
+   "id": "e:12410",
    "tu": "vb:29-2001-qh10",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512531,7 +512566,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12409",
+   "id": "e:12411",
    "tu": "vb:29-2012-qh12",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512542,7 +512577,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12410",
+   "id": "e:12412",
    "tu": "vb:29-2014-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512553,7 +512588,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12411",
+   "id": "e:12413",
    "tu": "vb:29-2017-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512564,7 +512599,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12412",
+   "id": "e:12414",
    "tu": "vb:29-2019-tt-bnn",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512575,7 +512610,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12413",
+   "id": "e:12415",
    "tu": "vb:29-2020-tt-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512586,7 +512621,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12414",
+   "id": "e:12416",
    "tu": "vb:29-2025-tt-bkhcn",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512597,7 +512632,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12415",
+   "id": "e:12417",
    "tu": "vb:29-2025-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512608,7 +512643,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12416",
+   "id": "e:12418",
    "tu": "vb:29-2025-tt-btc",
    "den": "ct_dn:doanh-nghiep-kho-bai-cang-van-tai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512619,7 +512654,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12417",
+   "id": "e:12419",
    "tu": "vb:29-2025-tt-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512630,7 +512665,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12418",
+   "id": "e:12420",
    "tu": "vb:292-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512641,7 +512676,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12419",
+   "id": "e:12421",
    "tu": "vb:2927-qd-bct-2026",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512652,7 +512687,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12420",
+   "id": "e:12422",
    "tu": "vb:293-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512663,7 +512698,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12421",
+   "id": "e:12423",
    "tu": "vb:2948-qd-bct-2026",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512674,7 +512709,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12422",
+   "id": "e:12424",
    "tu": "vb:295-da-pbp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512685,7 +512720,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12423",
+   "id": "e:12425",
    "tu": "vb:2961-qd-bct-2022",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512696,7 +512731,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12424",
+   "id": "e:12426",
    "tu": "vb:2998-qd-bnn-tt-2010",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512707,7 +512742,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12425",
+   "id": "e:12427",
    "tu": "vb:2999-qd-bnn-tt-2010",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512718,7 +512753,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12426",
+   "id": "e:12428",
    "tu": "vb:2999-qd-tchq-2017",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512729,7 +512764,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12427",
+   "id": "e:12429",
    "tu": "vb:30-2008-qd-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512740,7 +512775,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12428",
+   "id": "e:12430",
    "tu": "vb:30-2011-tt-btttt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512751,7 +512786,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12429",
+   "id": "e:12431",
    "tu": "vb:30-2014-tt-bnnptnt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512762,7 +512797,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12430",
+   "id": "e:12432",
    "tu": "vb:30-2024-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512773,7 +512808,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12431",
+   "id": "e:12433",
    "tu": "vb:3011-qd-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512784,7 +512819,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12432",
+   "id": "e:12434",
    "tu": "vb:3044-tchq-txnk-2024",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512795,7 +512830,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12433",
+   "id": "e:12435",
    "tu": "vb:31-2013-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512806,7 +512841,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12434",
+   "id": "e:12436",
    "tu": "vb:31-2015-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512817,7 +512852,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12435",
+   "id": "e:12437",
    "tu": "vb:31-2015-tt-btttt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512828,7 +512863,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12436",
+   "id": "e:12438",
    "tu": "vb:31-2018-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512839,7 +512874,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12437",
+   "id": "e:12439",
    "tu": "vb:31-2018-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512850,7 +512885,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12438",
+   "id": "e:12440",
    "tu": "vb:31-2020-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512861,7 +512896,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12439",
+   "id": "e:12441",
    "tu": "vb:31-2021-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512872,7 +512907,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12440",
+   "id": "e:12442",
    "tu": "vb:31-2022-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512883,7 +512918,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12441",
+   "id": "e:12443",
    "tu": "vb:31-2025-tt-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512894,7 +512929,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12442",
+   "id": "e:12444",
    "tu": "vb:31-2026-qd-ttg",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512905,7 +512940,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12443",
+   "id": "e:12445",
    "tu": "vb:31-2026-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512916,7 +512951,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12444",
+   "id": "e:12446",
    "tu": "vb:3176-qd-bct-2025",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512927,7 +512962,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12445",
+   "id": "e:12447",
    "tu": "vb:32-2006-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512938,7 +512973,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12446",
+   "id": "e:12448",
    "tu": "vb:32-2012-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512949,7 +512984,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12447",
+   "id": "e:12449",
    "tu": "vb:32-2017-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512960,7 +512995,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12448",
+   "id": "e:12450",
    "tu": "vb:32-2020-tt-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512971,7 +513006,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12449",
+   "id": "e:12451",
    "tu": "vb:32-2022-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512982,7 +513017,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12450",
+   "id": "e:12452",
    "tu": "vb:32-2022-tt-bnnptnt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -512993,7 +513028,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12451",
+   "id": "e:12453",
    "tu": "vb:32-2023-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513004,7 +513039,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12452",
+   "id": "e:12454",
    "tu": "vb:32-2025-tt-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513015,7 +513050,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12453",
+   "id": "e:12455",
    "tu": "vb:32-2026-tt-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513026,7 +513061,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12454",
+   "id": "e:12456",
    "tu": "vb:3235-qd-byt-2024",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513037,7 +513072,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12455",
+   "id": "e:12457",
    "tu": "vb:326-2018-qd-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513048,7 +513083,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12456",
+   "id": "e:12458",
    "tu": "vb:3261-qd-bct-2026",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513059,7 +513094,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12457",
+   "id": "e:12459",
    "tu": "vb:328-qd-ttg-2022",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513070,7 +513105,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12458",
+   "id": "e:12460",
    "tu": "vb:33-2014-tt-bnnptnt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513081,7 +513116,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12459",
+   "id": "e:12461",
    "tu": "vb:33-2014-tt-bnnptnt",
    "den": "ct_dn:doanh-nghiep-kho-bai-cang-van-tai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513092,7 +513127,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12460",
+   "id": "e:12462",
    "tu": "vb:33-2016-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513103,7 +513138,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12461",
+   "id": "e:12463",
    "tu": "vb:33-2023-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513114,7 +513149,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12462",
+   "id": "e:12464",
    "tu": "vb:33-2023-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513125,7 +513160,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12463",
+   "id": "e:12465",
    "tu": "vb:33-2024-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513136,7 +513171,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12464",
+   "id": "e:12466",
    "tu": "vb:33-2025-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513147,7 +513182,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12465",
+   "id": "e:12467",
    "tu": "vb:33-2026-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513158,7 +513193,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12466",
+   "id": "e:12468",
    "tu": "vb:3316-qd-bct-2026",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513169,7 +513204,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12467",
+   "id": "e:12469",
    "tu": "vb:3318-qd-btc-2026",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513180,7 +513215,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12468",
+   "id": "e:12470",
    "tu": "vb:333-nvthq-qlt-2025",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513191,7 +513226,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12469",
+   "id": "e:12471",
    "tu": "vb:3334-qd-bct-2026",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513202,7 +513237,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12470",
+   "id": "e:12472",
    "tu": "vb:336-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513213,7 +513248,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12471",
+   "id": "e:12473",
    "tu": "vb:336-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-kho-bai-cang-van-tai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513224,7 +513259,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12472",
+   "id": "e:12474",
    "tu": "vb:3366-chq-gsql-2025",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513235,7 +513270,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12473",
+   "id": "e:12475",
    "tu": "vb:34-2005-qh11",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513246,7 +513281,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12474",
+   "id": "e:12476",
    "tu": "vb:34-2011-tt-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513257,7 +513292,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12475",
+   "id": "e:12477",
    "tu": "vb:34-2011-tt-byt",
    "den": "ct_dn:doanh-nghiep-gia-cong-sxxk-dncx",
    "loai_canh": "AP_DUNG_CHO",
@@ -513268,7 +513303,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12476",
+   "id": "e:12478",
    "tu": "vb:34-2016-qd-ttg",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513279,7 +513314,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12477",
+   "id": "e:12479",
    "tu": "vb:34-2016-qd-ttg",
    "den": "ct_dn:doanh-nghiep-kho-bai-cang-van-tai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513290,7 +513325,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12478",
+   "id": "e:12480",
    "tu": "vb:34-2018-tt-bnnptnt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513301,7 +513336,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12479",
+   "id": "e:12481",
    "tu": "vb:34-2024-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513312,7 +513347,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12480",
+   "id": "e:12482",
    "tu": "vb:34-2024-nd-cp",
    "den": "ct_dn:doanh-nghiep-kho-bai-cang-van-tai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513323,7 +513358,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12481",
+   "id": "e:12483",
    "tu": "vb:34-2025-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513334,7 +513369,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12482",
+   "id": "e:12484",
    "tu": "vb:34-2025-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513345,7 +513380,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12483",
+   "id": "e:12485",
    "tu": "vb:34-2025-tt-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513356,7 +513391,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12484",
+   "id": "e:12486",
    "tu": "vb:342-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513367,7 +513402,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12485",
+   "id": "e:12487",
    "tu": "vb:344-2026-qd-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513378,7 +513413,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12486",
+   "id": "e:12488",
    "tu": "vb:3445-qd-bnnmt-2026",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513389,7 +513424,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12487",
+   "id": "e:12489",
    "tu": "vb:3453-qd-bct-2024",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513400,7 +513435,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12488",
+   "id": "e:12490",
    "tu": "vb:35-2018-qh14",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513411,7 +513446,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12489",
+   "id": "e:12491",
    "tu": "vb:35-2019-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513422,7 +513457,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12490",
+   "id": "e:12492",
    "tu": "vb:35-2024-qh15",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513433,7 +513468,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12491",
+   "id": "e:12493",
    "tu": "vb:35-2025-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513444,7 +513479,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12492",
+   "id": "e:12494",
    "tu": "vb:353-nq-cp-2026",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513455,7 +513490,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12493",
+   "id": "e:12495",
    "tu": "vb:3546-qd-bct-2025",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513466,7 +513501,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12494",
+   "id": "e:12496",
    "tu": "vb:355-tb-tchq-2024",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513477,7 +513512,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12495",
+   "id": "e:12497",
    "tu": "vb:35822-tb-chq-2025",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513488,7 +513523,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12496",
+   "id": "e:12498",
    "tu": "vb:36-2005-qh11",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513499,7 +513534,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12497",
+   "id": "e:12499",
    "tu": "vb:36-2009-qh12",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513510,7 +513545,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12498",
+   "id": "e:12500",
    "tu": "vb:36-2010-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513521,7 +513556,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12499",
+   "id": "e:12501",
    "tu": "vb:36-2015-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513532,7 +513567,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12500",
+   "id": "e:12502",
    "tu": "vb:36-2015-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513543,7 +513578,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12501",
+   "id": "e:12503",
    "tu": "vb:36-2016-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513554,7 +513589,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12502",
+   "id": "e:12504",
    "tu": "vb:36-2017-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513565,7 +513600,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12503",
+   "id": "e:12505",
    "tu": "vb:36-2019-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513576,7 +513611,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12504",
+   "id": "e:12506",
    "tu": "vb:36-2024-qh15",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513587,7 +513622,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12505",
+   "id": "e:12507",
    "tu": "vb:36-2026-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513598,7 +513633,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12506",
+   "id": "e:12508",
    "tu": "vb:36-2026-tt-bkhcn",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513609,7 +513644,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12507",
+   "id": "e:12509",
    "tu": "vb:365-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513620,7 +513655,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12508",
+   "id": "e:12510",
    "tu": "vb:366-qd-bkhcn-2023",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513631,7 +513666,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12509",
+   "id": "e:12511",
    "tu": "vb:367-qd-bkhcn-2024",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513642,7 +513677,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12510",
+   "id": "e:12512",
    "tu": "vb:37-2013-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513653,7 +513688,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12511",
+   "id": "e:12513",
    "tu": "vb:37-2017-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513664,7 +513699,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12512",
+   "id": "e:12514",
    "tu": "vb:37-2017-nd-cp",
    "den": "ct_dn:doanh-nghiep-kho-bai-cang-van-tai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513675,7 +513710,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12513",
+   "id": "e:12515",
    "tu": "vb:37-2022-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513686,7 +513721,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12514",
+   "id": "e:12516",
    "tu": "vb:37-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513697,7 +513732,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12515",
+   "id": "e:12517",
    "tu": "vb:3702-tb-tchq-2024",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513708,7 +513743,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12516",
+   "id": "e:12518",
    "tu": "vb:372-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513719,7 +513754,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12517",
+   "id": "e:12519",
    "tu": "vb:3765-qd-bct-2025",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513730,7 +513765,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12518",
+   "id": "e:12520",
    "tu": "vb:377-tb-tchq-2024",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513741,7 +513776,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12519",
+   "id": "e:12521",
    "tu": "vb:377-tb-tchq-2024",
    "den": "ct_dn:doanh-nghiep-gia-cong-sxxk-dncx",
    "loai_canh": "AP_DUNG_CHO",
@@ -513752,7 +513787,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12520",
+   "id": "e:12522",
    "tu": "vb:379-qd-bnn-khcn-2008",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513763,7 +513798,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12521",
+   "id": "e:12523",
    "tu": "vb:38-2014-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513774,7 +513809,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12522",
+   "id": "e:12524",
    "tu": "vb:38-2015-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513785,7 +513820,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12523",
+   "id": "e:12525",
    "tu": "vb:38-2016-qd-ttg",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513796,7 +513831,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12524",
+   "id": "e:12526",
    "tu": "vb:38-2018-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513807,7 +513842,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12525",
+   "id": "e:12527",
    "tu": "vb:38-2018-tt-nhnn",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513818,7 +513853,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12526",
+   "id": "e:12528",
    "tu": "vb:38-2019-qh14",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513829,7 +513864,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12527",
+   "id": "e:12529",
    "tu": "vb:38-2025-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513840,7 +513875,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12528",
+   "id": "e:12530",
    "tu": "vb:3810-qd-bkhcn-2019",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513851,7 +513886,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12529",
+   "id": "e:12531",
    "tu": "vb:384-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513862,7 +513897,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12530",
+   "id": "e:12532",
    "tu": "vb:3894-tchq-gsql-2024",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513873,7 +513908,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12531",
+   "id": "e:12533",
    "tu": "vb:3894-tchq-gsql-2024",
    "den": "ct_dn:doanh-nghiep-gia-cong-sxxk-dncx",
    "loai_canh": "AP_DUNG_CHO",
@@ -513884,7 +513919,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12532",
+   "id": "e:12534",
    "tu": "vb:39-2015-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513895,7 +513930,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12533",
+   "id": "e:12535",
    "tu": "vb:39-2018-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513906,7 +513941,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12534",
+   "id": "e:12536",
    "tu": "vb:39-2020-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513917,7 +513952,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12535",
+   "id": "e:12537",
    "tu": "vb:39-2026-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513928,7 +513963,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12536",
+   "id": "e:12538",
    "tu": "vb:39-2026-tt-btc",
    "den": "ct_dn:doanh-nghiep-gia-cong-sxxk-dncx",
    "loai_canh": "AP_DUNG_CHO",
@@ -513939,7 +513974,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12537",
+   "id": "e:12539",
    "tu": "vb:39-2026-tt-btc",
    "den": "ct_dn:doanh-nghiep-kho-bai-cang-van-tai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513950,7 +513985,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12538",
+   "id": "e:12540",
    "tu": "vb:396-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513961,7 +513996,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12539",
+   "id": "e:12541",
    "tu": "vb:3982-tchq-gsql",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513972,7 +514007,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12540",
+   "id": "e:12542",
    "tu": "vb:40-2007-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513983,7 +514018,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12541",
+   "id": "e:12543",
    "tu": "vb:40-2015-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -513994,7 +514029,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12542",
+   "id": "e:12544",
    "tu": "vb:40-2017-tt-bqp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514005,7 +514040,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12543",
+   "id": "e:12545",
    "tu": "vb:40-2025-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514016,7 +514051,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12544",
+   "id": "e:12546",
    "tu": "vb:4023-qd-tchq-2013",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514027,7 +514062,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12545",
+   "id": "e:12547",
    "tu": "vb:41-2013-qh13",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514038,7 +514073,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12546",
+   "id": "e:12548",
    "tu": "vb:41-2016-tt-btttt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514049,7 +514084,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12547",
+   "id": "e:12549",
    "tu": "vb:41-2018-tt-bgtvt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514060,7 +514095,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12548",
+   "id": "e:12550",
    "tu": "vb:41-2018-tt-bgtvt",
    "den": "ct_dn:doanh-nghiep-kho-bai-cang-van-tai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514071,7 +514106,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12549",
+   "id": "e:12551",
    "tu": "vb:41-2019-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514082,7 +514117,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12550",
+   "id": "e:12552",
    "tu": "vb:41-2022-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514093,7 +514128,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12551",
+   "id": "e:12553",
    "tu": "vb:41-2023-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514104,7 +514139,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12552",
+   "id": "e:12554",
    "tu": "vb:41-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514115,7 +514150,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12553",
+   "id": "e:12555",
    "tu": "vb:41-2026-tt-bxd",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514126,7 +514161,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12554",
+   "id": "e:12556",
    "tu": "vb:412-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514137,7 +514172,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12555",
+   "id": "e:12557",
    "tu": "vb:415-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514148,7 +514183,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12556",
+   "id": "e:12558",
    "tu": "vb:4151-tb-tchq-2024",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514159,7 +514194,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12557",
+   "id": "e:12559",
    "tu": "vb:417-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514170,7 +514205,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12558",
+   "id": "e:12560",
    "tu": "vb:419-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514181,7 +514216,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12559",
+   "id": "e:12561",
    "tu": "vb:42-2005-qh11",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514192,7 +514227,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12560",
+   "id": "e:12562",
    "tu": "vb:42-2009-qh12",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514203,7 +514238,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12561",
+   "id": "e:12563",
    "tu": "vb:42-2013-qh13",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514214,7 +514249,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12562",
+   "id": "e:12564",
    "tu": "vb:42-2018-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514225,7 +514260,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12563",
+   "id": "e:12565",
    "tu": "vb:42-2019-qh14",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514236,7 +514271,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12564",
+   "id": "e:12566",
    "tu": "vb:42-2019-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514247,7 +514282,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12565",
+   "id": "e:12567",
    "tu": "vb:42-2024-qh15",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514258,7 +514293,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12566",
+   "id": "e:12568",
    "tu": "vb:42-2026-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514269,7 +514304,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12567",
+   "id": "e:12569",
    "tu": "vb:421-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514280,7 +514315,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12568",
+   "id": "e:12570",
    "tu": "vb:428-tb-tchq-2024",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514291,7 +514326,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12569",
+   "id": "e:12571",
    "tu": "vb:4286-qd-tchq-2015",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514302,7 +514337,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12570",
+   "id": "e:12572",
    "tu": "vb:43-2013-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514313,7 +514348,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12571",
+   "id": "e:12573",
    "tu": "vb:43-2017-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514324,7 +514359,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12572",
+   "id": "e:12574",
    "tu": "vb:43-2023-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514335,7 +514370,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12573",
+   "id": "e:12575",
    "tu": "vb:43-2024-qh15",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514346,7 +514381,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12574",
+   "id": "e:12576",
    "tu": "vb:43-2026-nq-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514357,7 +514392,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12575",
+   "id": "e:12577",
    "tu": "vb:437-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514368,7 +514403,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12576",
+   "id": "e:12578",
    "tu": "vb:437-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-kho-bai-cang-van-tai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514379,7 +514414,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12577",
+   "id": "e:12579",
    "tu": "vb:438-chq-nvthq-2025",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514390,7 +514425,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12578",
+   "id": "e:12580",
    "tu": "vb:438-tchq-txnk-2025",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514401,7 +514436,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12579",
+   "id": "e:12581",
    "tu": "vb:44-2001-tt-bkhcnmt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514412,7 +514447,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12580",
+   "id": "e:12582",
    "tu": "vb:44-2023-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514423,7 +514458,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12581",
+   "id": "e:12583",
    "tu": "vb:44-2024-qh15",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514434,7 +514469,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12582",
+   "id": "e:12584",
    "tu": "vb:44-2025-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514445,7 +514480,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12583",
+   "id": "e:12585",
    "tu": "vb:44-2025-tt-bnnmt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514456,7 +514491,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12584",
+   "id": "e:12586",
    "tu": "vb:44-2026-tt-bnnmt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514467,7 +514502,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12585",
+   "id": "e:12587",
    "tu": "vb:44-2026-tt-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514478,7 +514513,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12586",
+   "id": "e:12588",
    "tu": "vb:45-2005-qh11",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514489,7 +514524,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12587",
+   "id": "e:12589",
    "tu": "vb:45-2016-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514500,7 +514535,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12588",
+   "id": "e:12590",
    "tu": "vb:45-2017-qd-ttg",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514511,7 +514546,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12589",
+   "id": "e:12591",
    "tu": "vb:45-2022-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514522,7 +514557,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12590",
+   "id": "e:12592",
    "tu": "vb:45-2023-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514533,7 +514568,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12591",
+   "id": "e:12593",
    "tu": "vb:45-2024-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514544,7 +514579,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12592",
+   "id": "e:12594",
    "tu": "vb:45-2026-tt-bkhcn",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514555,7 +514590,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12593",
+   "id": "e:12595",
    "tu": "vb:45-2026-tt-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514566,7 +514601,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12594",
+   "id": "e:12596",
    "tu": "vb:4502-qd-bkhcn-2026",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514577,7 +514612,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12595",
+   "id": "e:12597",
    "tu": "vb:46-2017-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514588,7 +514623,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12596",
+   "id": "e:12598",
    "tu": "vb:46-2020-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514599,7 +514634,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12597",
+   "id": "e:12599",
    "tu": "vb:46-2020-nd-cp",
    "den": "ct_dn:doanh-nghiep-kho-bai-cang-van-tai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514610,7 +514645,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12598",
+   "id": "e:12600",
    "tu": "vb:46-2024-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514621,7 +514656,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12599",
+   "id": "e:12601",
    "tu": "vb:46-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514632,7 +514667,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12600",
+   "id": "e:12602",
    "tu": "vb:460-qd-bct-2025",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514643,30 +514678,8 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12601",
-   "tu": "vb:464-qd-btc-2015",
-   "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
-   "loai_canh": "AP_DUNG_CHO",
-   "bac_chung_cu": "BAC_2_TAT_DINH",
-   "lop_du_lieu": "RUT_TU_LUAT",
-   "hieu_luc_tu": null,
-   "het_hieu_luc_tu": "2021-01-01",
-   "phien_ban_ghi_nhan": "2026-12-13"
-  },
-  {
-   "id": "e:12602",
-   "tu": "vb:464-qd-btc-2015",
-   "den": "ct_dn:doanh-nghiep-uu-tien-aeo",
-   "loai_canh": "AP_DUNG_CHO",
-   "bac_chung_cu": "BAC_2_TAT_DINH",
-   "lop_du_lieu": "RUT_TU_LUAT",
-   "hieu_luc_tu": null,
-   "het_hieu_luc_tu": "2021-01-01",
-   "phien_ban_ghi_nhan": "2026-12-13"
-  },
-  {
    "id": "e:12603",
-   "tu": "vb:465-qd-btc-2015",
+   "tu": "vb:464-qd-btc-2015",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
    "bac_chung_cu": "BAC_2_TAT_DINH",
@@ -514677,7 +514690,7 @@
   },
   {
    "id": "e:12604",
-   "tu": "vb:465-qd-btc-2015",
+   "tu": "vb:464-qd-btc-2015",
    "den": "ct_dn:doanh-nghiep-uu-tien-aeo",
    "loai_canh": "AP_DUNG_CHO",
    "bac_chung_cu": "BAC_2_TAT_DINH",
@@ -514688,6 +514701,28 @@
   },
   {
    "id": "e:12605",
+   "tu": "vb:465-qd-btc-2015",
+   "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
+   "loai_canh": "AP_DUNG_CHO",
+   "bac_chung_cu": "BAC_2_TAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "hieu_luc_tu": null,
+   "het_hieu_luc_tu": "2021-01-01",
+   "phien_ban_ghi_nhan": "2026-12-13"
+  },
+  {
+   "id": "e:12606",
+   "tu": "vb:465-qd-btc-2015",
+   "den": "ct_dn:doanh-nghiep-uu-tien-aeo",
+   "loai_canh": "AP_DUNG_CHO",
+   "bac_chung_cu": "BAC_2_TAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "hieu_luc_tu": null,
+   "het_hieu_luc_tu": "2021-01-01",
+   "phien_ban_ghi_nhan": "2026-12-13"
+  },
+  {
+   "id": "e:12607",
    "tu": "vb:467-qd-chq-2025",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514698,7 +514733,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12606",
+   "id": "e:12608",
    "tu": "vb:47-2009-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514709,7 +514744,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12607",
+   "id": "e:12609",
    "tu": "vb:47-2011-ttlt-bct-btnmt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514720,7 +514755,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12608",
+   "id": "e:12610",
    "tu": "vb:47-2017-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514731,7 +514766,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12609",
+   "id": "e:12611",
    "tu": "vb:47-2017-nd-cp",
    "den": "ct_dn:doanh-nghiep-gia-cong-sxxk-dncx",
    "loai_canh": "AP_DUNG_CHO",
@@ -514742,7 +514777,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12610",
+   "id": "e:12612",
    "tu": "vb:47-2017-nd-cp",
    "den": "ct_dn:doanh-nghiep-kho-bai-cang-van-tai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514753,7 +514788,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12611",
+   "id": "e:12613",
    "tu": "vb:47-2018-tt-nhnn",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514764,7 +514799,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12612",
+   "id": "e:12614",
    "tu": "vb:47-2025-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514775,7 +514810,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12613",
+   "id": "e:12615",
    "tu": "vb:47-2025-tt-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514786,7 +514821,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12614",
+   "id": "e:12616",
    "tu": "vb:47-2026-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514797,7 +514832,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12615",
+   "id": "e:12617",
    "tu": "vb:48-2012-tt-bnnptnt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514808,7 +514843,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12616",
+   "id": "e:12618",
    "tu": "vb:48-2013-tt-bnnptnt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514819,7 +514854,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12617",
+   "id": "e:12619",
    "tu": "vb:48-2015-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514830,7 +514865,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12618",
+   "id": "e:12620",
    "tu": "vb:48-2018-tt-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514841,7 +514876,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12619",
+   "id": "e:12621",
    "tu": "vb:48-2025-tt-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514852,7 +514887,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12620",
+   "id": "e:12622",
    "tu": "vb:48-2026-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514863,7 +514898,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12621",
+   "id": "e:12623",
    "tu": "vb:48-2026-vbhn-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514874,7 +514909,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12622",
+   "id": "e:12624",
    "tu": "vb:4814-qd-bca-2026",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514885,7 +514920,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12623",
+   "id": "e:12625",
    "tu": "vb:49-2010-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514896,7 +514931,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12624",
+   "id": "e:12626",
    "tu": "vb:49-2015-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514907,7 +514942,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12625",
+   "id": "e:12627",
    "tu": "vb:49-2015-tt-bct",
    "den": "ct_dn:doanh-nghiep-gia-cong-sxxk-dncx",
    "loai_canh": "AP_DUNG_CHO",
@@ -514918,7 +514953,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12626",
+   "id": "e:12628",
    "tu": "vb:49-2015-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514929,7 +514964,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12627",
+   "id": "e:12629",
    "tu": "vb:49-2025-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514940,7 +514975,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12628",
+   "id": "e:12630",
    "tu": "vb:49-2026-tt-bnnmt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514951,30 +514986,8 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12629",
-   "tu": "vb:49-2026-tt-bxd",
-   "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
-   "loai_canh": "AP_DUNG_CHO",
-   "bac_chung_cu": "BAC_2_TAT_DINH",
-   "lop_du_lieu": "RUT_TU_LUAT",
-   "hieu_luc_tu": "2026-07-01",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-13"
-  },
-  {
-   "id": "e:12630",
-   "tu": "vb:49-2026-tt-bxd",
-   "den": "ct_dn:doanh-nghiep-kho-bai-cang-van-tai",
-   "loai_canh": "AP_DUNG_CHO",
-   "bac_chung_cu": "BAC_2_TAT_DINH",
-   "lop_du_lieu": "RUT_TU_LUAT",
-   "hieu_luc_tu": "2026-07-01",
-   "het_hieu_luc_tu": null,
-   "phien_ban_ghi_nhan": "2026-12-13"
-  },
-  {
    "id": "e:12631",
-   "tu": "vb:49-pl1-2026-tt-bxd",
+   "tu": "vb:49-2026-tt-bxd",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
    "bac_chung_cu": "BAC_2_TAT_DINH",
@@ -514985,6 +514998,28 @@
   },
   {
    "id": "e:12632",
+   "tu": "vb:49-2026-tt-bxd",
+   "den": "ct_dn:doanh-nghiep-kho-bai-cang-van-tai",
+   "loai_canh": "AP_DUNG_CHO",
+   "bac_chung_cu": "BAC_2_TAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "hieu_luc_tu": "2026-07-01",
+   "het_hieu_luc_tu": null,
+   "phien_ban_ghi_nhan": "2026-12-13"
+  },
+  {
+   "id": "e:12633",
+   "tu": "vb:49-pl1-2026-tt-bxd",
+   "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
+   "loai_canh": "AP_DUNG_CHO",
+   "bac_chung_cu": "BAC_2_TAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "hieu_luc_tu": "2026-07-01",
+   "het_hieu_luc_tu": null,
+   "phien_ban_ghi_nhan": "2026-12-13"
+  },
+  {
+   "id": "e:12634",
    "tu": "vb:49-pl2-2026-tt-bxd",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -514995,7 +515030,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12633",
+   "id": "e:12635",
    "tu": "vb:492-cd-ttg",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515006,7 +515041,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12634",
+   "id": "e:12636",
    "tu": "vb:499-2019-qd-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515017,7 +515052,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12635",
+   "id": "e:12637",
    "tu": "vb:50-2005-qh11",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515028,7 +515063,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12636",
+   "id": "e:12638",
    "tu": "vb:51-2018-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515039,7 +515074,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12637",
+   "id": "e:12639",
    "tu": "vb:51-2019-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515050,7 +515085,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12638",
+   "id": "e:12640",
    "tu": "vb:51-vbhn-bct-2026",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515061,7 +515096,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12639",
+   "id": "e:12641",
    "tu": "vb:51-vbhn-bgtvt-2023",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515072,7 +515107,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12640",
+   "id": "e:12642",
    "tu": "vb:5133-bct-hc-2025",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515083,7 +515118,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12641",
+   "id": "e:12643",
    "tu": "vb:5159-tb-tchq-2023",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515094,7 +515129,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12642",
+   "id": "e:12644",
    "tu": "vb:519-qd-bkhcn-2025",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515105,7 +515140,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12643",
+   "id": "e:12645",
    "tu": "vb:5262-tb-tchq-2024",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515116,7 +515151,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12644",
+   "id": "e:12646",
    "tu": "vb:53-2021-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515127,7 +515162,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12645",
+   "id": "e:12647",
    "tu": "vb:54-2014-qh13",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515138,7 +515173,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12646",
+   "id": "e:12648",
    "tu": "vb:54-2017-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515149,7 +515184,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12647",
+   "id": "e:12649",
    "tu": "vb:54-2026-vbhn-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515160,7 +515195,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12648",
+   "id": "e:12650",
    "tu": "vb:54-vbhn-vpqh",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515171,7 +515206,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12649",
+   "id": "e:12651",
    "tu": "vb:544-tchq-txnk-2018",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515182,7 +515217,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12650",
+   "id": "e:12652",
    "tu": "vb:55-2010-qh12",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515193,7 +515228,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12651",
+   "id": "e:12653",
    "tu": "vb:55-2024-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515204,7 +515239,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12652",
+   "id": "e:12654",
    "tu": "vb:55-2024-qh15",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515215,7 +515250,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12653",
+   "id": "e:12655",
    "tu": "vb:55-2025-tt-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515226,7 +515261,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12654",
+   "id": "e:12656",
    "tu": "vb:558-gsql-gq4-2018",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515237,7 +515272,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12655",
+   "id": "e:12657",
    "tu": "vb:56-2019-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515248,7 +515283,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12656",
+   "id": "e:12658",
    "tu": "vb:56-2019-tt-btc",
    "den": "ct_dn:doanh-nghiep-kho-bai-cang-van-tai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515259,7 +515294,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12657",
+   "id": "e:12659",
    "tu": "vb:56-2023-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515270,7 +515305,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12658",
+   "id": "e:12660",
    "tu": "vb:56-2024-qh15",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515281,7 +515316,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12659",
+   "id": "e:12661",
    "tu": "vb:56-2025-tt-bkhcn",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515292,7 +515327,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12660",
+   "id": "e:12662",
    "tu": "vb:56-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515303,7 +515338,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12661",
+   "id": "e:12663",
    "tu": "vb:56-2026-tt-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515314,7 +515349,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12662",
+   "id": "e:12664",
    "tu": "vb:5639-tb-chq-2025",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515325,7 +515360,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12663",
+   "id": "e:12665",
    "tu": "vb:57-2018-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515336,7 +515371,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12664",
+   "id": "e:12666",
    "tu": "vb:57-2019-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515347,7 +515382,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12665",
+   "id": "e:12667",
    "tu": "vb:57-2020-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515358,7 +515393,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12666",
+   "id": "e:12668",
    "tu": "vb:57-2022-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515369,7 +515404,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12667",
+   "id": "e:12669",
    "tu": "vb:58-2005-qh11",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515380,7 +515415,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12668",
+   "id": "e:12670",
    "tu": "vb:58-2012-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515391,7 +515426,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12669",
+   "id": "e:12671",
    "tu": "vb:58-2015-ttlt-bct-bkhcn",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515402,7 +515437,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12670",
+   "id": "e:12672",
    "tu": "vb:58-2017-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515413,7 +515448,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12671",
+   "id": "e:12673",
    "tu": "vb:58-2017-nd-cp",
    "den": "ct_dn:doanh-nghiep-kho-bai-cang-van-tai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515424,7 +515459,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12672",
+   "id": "e:12674",
    "tu": "vb:58-2020-tt-bca",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515435,7 +515470,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12673",
+   "id": "e:12675",
    "tu": "vb:581-chq-nvthq-2026",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515446,7 +515481,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12674",
+   "id": "e:12676",
    "tu": "vb:583-qd-tchq-2019",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515457,7 +515492,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12675",
+   "id": "e:12677",
    "tu": "vb:59-2018-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515468,7 +515503,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12676",
+   "id": "e:12678",
    "tu": "vb:59-2025-tt-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515479,7 +515514,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12677",
+   "id": "e:12679",
    "tu": "vb:59-2026-tt-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515490,7 +515525,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12678",
+   "id": "e:12680",
    "tu": "vb:5980-tb-tchq-2023",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515501,7 +515536,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12679",
+   "id": "e:12681",
    "tu": "vb:60-2014-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515512,7 +515547,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12680",
+   "id": "e:12682",
    "tu": "vb:60-2019-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515523,7 +515558,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12681",
+   "id": "e:12683",
    "tu": "vb:60-2023-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515534,7 +515569,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12682",
+   "id": "e:12684",
    "tu": "vb:60-2026-tt-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515545,7 +515580,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12683",
+   "id": "e:12685",
    "tu": "vb:61-2020-qh14",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515556,7 +515591,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12684",
+   "id": "e:12686",
    "tu": "vb:6156-tchq-gsql-2023",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515567,7 +515602,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12685",
+   "id": "e:12687",
    "tu": "vb:62-2019-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515578,7 +515613,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12686",
+   "id": "e:12688",
    "tu": "vb:62-2024-tt-bgtvt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515589,7 +515624,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12687",
+   "id": "e:12689",
    "tu": "vb:62-2024-tt-bgtvt",
    "den": "ct_dn:doanh-nghiep-kho-bai-cang-van-tai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515600,7 +515635,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12688",
+   "id": "e:12690",
    "tu": "vb:6266-qd-bca-2023",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515611,7 +515646,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12689",
+   "id": "e:12691",
    "tu": "vb:63-2012-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515622,7 +515657,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12690",
+   "id": "e:12692",
    "tu": "vb:63-2026-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515633,7 +515668,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12691",
+   "id": "e:12693",
    "tu": "vb:63-2026-tt-bkhcn",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515644,7 +515679,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12692",
+   "id": "e:12694",
    "tu": "vb:64-2026-tt-bnnmt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515655,7 +515690,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12693",
+   "id": "e:12695",
    "tu": "vb:65-2017-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515666,7 +515701,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12694",
+   "id": "e:12696",
    "tu": "vb:65-2023-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515677,7 +515712,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12695",
+   "id": "e:12697",
    "tu": "vb:66-2026-tt-bkhcn",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515688,7 +515723,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12696",
+   "id": "e:12698",
    "tu": "vb:662-qd-bct-2025",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515699,7 +515734,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12697",
+   "id": "e:12699",
    "tu": "vb:67-2013-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515710,7 +515745,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12698",
+   "id": "e:12700",
    "tu": "vb:67-2026-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515721,7 +515756,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12699",
+   "id": "e:12701",
    "tu": "vb:67-2026-vbhn-bnnmt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515732,7 +515767,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12700",
+   "id": "e:12702",
    "tu": "vb:6735-tb-tchq-2020",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515743,7 +515778,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12701",
+   "id": "e:12703",
    "tu": "vb:68-2006-qh11",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515754,7 +515789,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12702",
+   "id": "e:12704",
    "tu": "vb:68-2026-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515765,7 +515800,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12703",
+   "id": "e:12705",
    "tu": "vb:68-2026-tt-bnnmt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515776,7 +515811,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12704",
+   "id": "e:12706",
    "tu": "vb:69-2018-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515787,7 +515822,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12705",
+   "id": "e:12707",
    "tu": "vb:69-2022-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515798,7 +515833,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12706",
+   "id": "e:12708",
    "tu": "vb:69-2025-qh15",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515809,7 +515844,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12707",
+   "id": "e:12709",
    "tu": "vb:69-2025-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515820,7 +515855,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12708",
+   "id": "e:12710",
    "tu": "vb:691-qd-bct-2023",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515831,7 +515866,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12709",
+   "id": "e:12711",
    "tu": "vb:693-qd-bct-2023",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515842,7 +515877,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12710",
+   "id": "e:12712",
    "tu": "vb:70-2016-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515853,7 +515888,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12711",
+   "id": "e:12713",
    "tu": "vb:70-2025-qh15",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515864,7 +515899,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12712",
+   "id": "e:12714",
    "tu": "vb:70-2026-tt-bnnmt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515875,7 +515910,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12713",
+   "id": "e:12715",
    "tu": "vb:71-2007-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515886,7 +515921,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12714",
+   "id": "e:12716",
    "tu": "vb:71-2010-tt-bnnptnt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515897,7 +515932,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12715",
+   "id": "e:12717",
    "tu": "vb:71-2025-tt-bxd",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515908,7 +515943,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12716",
+   "id": "e:12718",
    "tu": "vb:71-2026-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515919,7 +515954,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12717",
+   "id": "e:12719",
    "tu": "vb:715-qd-bct-2020",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515930,7 +515965,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12718",
+   "id": "e:12720",
    "tu": "vb:72-2014-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515941,7 +515976,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12719",
+   "id": "e:12721",
    "tu": "vb:72-2015-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515952,7 +515987,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12720",
+   "id": "e:12722",
    "tu": "vb:72-2015-tt-btc",
    "den": "ct_dn:doanh-nghiep-uu-tien-aeo",
    "loai_canh": "AP_DUNG_CHO",
@@ -515963,7 +515998,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12721",
+   "id": "e:12723",
    "tu": "vb:72-2018-qh14",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515974,7 +516009,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12722",
+   "id": "e:12724",
    "tu": "vb:72-2020-qh14",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515985,7 +516020,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12723",
+   "id": "e:12725",
    "tu": "vb:72-2022-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -515996,7 +516031,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12724",
+   "id": "e:12726",
    "tu": "vb:72-2024-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516007,7 +516042,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12725",
+   "id": "e:12727",
    "tu": "vb:72-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516018,7 +516053,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12726",
+   "id": "e:12728",
    "tu": "vb:72-2026-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516029,7 +516064,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12727",
+   "id": "e:12729",
    "tu": "vb:73-2018-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516040,7 +516075,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12728",
+   "id": "e:12730",
    "tu": "vb:73-2021-qh14",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516051,7 +516086,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12729",
+   "id": "e:12731",
    "tu": "vb:73-2025-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516062,7 +516097,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12730",
+   "id": "e:12732",
    "tu": "vb:73-2026-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516073,7 +516108,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12731",
+   "id": "e:12733",
    "tu": "vb:73-2026-vbhn-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516084,7 +516119,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12732",
+   "id": "e:12734",
    "tu": "vb:734-qd-ttg-2019",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516095,7 +516130,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12733",
+   "id": "e:12735",
    "tu": "vb:738-nvthq-pl-2026",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516106,7 +516141,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12734",
+   "id": "e:12736",
    "tu": "vb:74-2018-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516117,7 +516152,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12735",
+   "id": "e:12737",
    "tu": "vb:74-2023-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516128,7 +516163,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12736",
+   "id": "e:12738",
    "tu": "vb:74-2023-nd-cp",
    "den": "ct_dn:doanh-nghiep-kho-bai-cang-van-tai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516139,7 +516174,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12737",
+   "id": "e:12739",
    "tu": "vb:74-2026-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516150,7 +516185,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12738",
+   "id": "e:12740",
    "tu": "vb:74-2026-tt-bnnmt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516161,7 +516196,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12739",
+   "id": "e:12741",
    "tu": "vb:74-2026-vbhn-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516172,7 +516207,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12740",
+   "id": "e:12742",
    "tu": "vb:755-tchq-gsql-2020",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516183,7 +516218,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12741",
+   "id": "e:12743",
    "tu": "vb:76-vbhn-vpqh",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516194,7 +516229,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12742",
+   "id": "e:12744",
    "tu": "vb:760-qd-chq-2025",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516205,7 +516240,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12743",
+   "id": "e:12745",
    "tu": "vb:765-qd-bct-2019",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516216,7 +516251,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12744",
+   "id": "e:12746",
    "tu": "vb:77-2023-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516227,7 +516262,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12745",
+   "id": "e:12747",
    "tu": "vb:778-qd-bnn-tt-2020",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516238,7 +516273,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12746",
+   "id": "e:12748",
    "tu": "vb:78-2006-qh11",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516249,7 +516284,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12747",
+   "id": "e:12749",
    "tu": "vb:78-2010-qd-ttg",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516260,7 +516295,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12748",
+   "id": "e:12750",
    "tu": "vb:78-2019-qh14",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516271,7 +516306,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12749",
+   "id": "e:12751",
    "tu": "vb:78-2021-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516282,7 +516317,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12750",
+   "id": "e:12752",
    "tu": "vb:78-2025-qh15",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516293,7 +516328,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12751",
+   "id": "e:12753",
    "tu": "vb:78-2026-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516304,7 +516339,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12752",
+   "id": "e:12754",
    "tu": "vb:78-2026-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516315,7 +516350,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12753",
+   "id": "e:12755",
    "tu": "vb:7866-qd-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516326,7 +516361,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12754",
+   "id": "e:12756",
    "tu": "vb:787-tchq-txnk-2025",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516337,7 +516372,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12755",
+   "id": "e:12757",
    "tu": "vb:79-2009-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516348,7 +516383,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12756",
+   "id": "e:12758",
    "tu": "vb:79-2015-qh13",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516359,7 +516394,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12757",
+   "id": "e:12759",
    "tu": "vb:79-2026-vbhn-nd-bxd",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516370,7 +516405,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12758",
+   "id": "e:12760",
    "tu": "vb:80-2018-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516381,7 +516416,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12759",
+   "id": "e:12761",
    "tu": "vb:80-2019-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516392,7 +516427,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12760",
+   "id": "e:12762",
    "tu": "vb:80-2023-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516403,7 +516438,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12761",
+   "id": "e:12763",
    "tu": "vb:80-2026-vbhn-tt-bxd",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516414,7 +516449,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12762",
+   "id": "e:12764",
    "tu": "vb:81-2013-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516425,7 +516460,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12763",
+   "id": "e:12765",
    "tu": "vb:81-2019-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516436,7 +516471,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12764",
+   "id": "e:12766",
    "tu": "vb:81-2019-tt-btc",
    "den": "ct_dn:doanh-nghiep-uu-tien-aeo",
    "loai_canh": "AP_DUNG_CHO",
@@ -516447,7 +516482,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12765",
+   "id": "e:12767",
    "tu": "vb:81-2026-tt-bxd",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516458,7 +516493,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12766",
+   "id": "e:12768",
    "tu": "vb:81-2026-tt-bxd",
    "den": "ct_dn:doanh-nghiep-gia-cong-sxxk-dncx",
    "loai_canh": "AP_DUNG_CHO",
@@ -516469,7 +516504,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12767",
+   "id": "e:12769",
    "tu": "vb:81-2026-tt-bxd",
    "den": "ct_dn:doanh-nghiep-kho-bai-cang-van-tai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516480,7 +516515,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12768",
+   "id": "e:12770",
    "tu": "vb:82-2022-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516491,7 +516526,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12769",
+   "id": "e:12771",
    "tu": "vb:82-2026-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516502,7 +516537,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12770",
+   "id": "e:12772",
    "tu": "vb:82-2026-vbhn-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516513,7 +516548,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12771",
+   "id": "e:12773",
    "tu": "vb:83-2013-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516524,7 +516559,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12772",
+   "id": "e:12774",
    "tu": "vb:83-2014-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516535,7 +516570,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12773",
+   "id": "e:12775",
    "tu": "vb:83-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516546,7 +516581,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12774",
+   "id": "e:12776",
    "tu": "vb:83-2026-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516557,7 +516592,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12775",
+   "id": "e:12777",
    "tu": "vb:83-2026-tt-btc",
    "den": "ct_dn:dai-ly-hai-quan",
    "loai_canh": "AP_DUNG_CHO",
@@ -516568,7 +516603,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12776",
+   "id": "e:12778",
    "tu": "vb:8378-qd-bca-2025",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516579,7 +516614,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12777",
+   "id": "e:12779",
    "tu": "vb:84-2026-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516590,7 +516625,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12778",
+   "id": "e:12780",
    "tu": "vb:85-2003-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516601,7 +516636,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12779",
+   "id": "e:12781",
    "tu": "vb:85-2019-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516612,7 +516647,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12780",
+   "id": "e:12782",
    "tu": "vb:85-2024-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516623,7 +516658,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12781",
+   "id": "e:12783",
    "tu": "vb:85-2024-nd-cp",
    "den": "ct_dn:doanh-nghiep-kho-bai-cang-van-tai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516634,7 +516669,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12782",
+   "id": "e:12784",
    "tu": "vb:85-2026-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516645,7 +516680,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12783",
+   "id": "e:12785",
    "tu": "vb:86-2025-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516656,7 +516691,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12784",
+   "id": "e:12786",
    "tu": "vb:86-2026-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516667,7 +516702,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12785",
+   "id": "e:12787",
    "tu": "vb:87-2010-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516678,7 +516713,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12786",
+   "id": "e:12788",
    "tu": "vb:87-2026-tt-bxd",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516689,7 +516724,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12787",
+   "id": "e:12789",
    "tu": "vb:88-2026-tt-bxd",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516700,7 +516735,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12788",
+   "id": "e:12790",
    "tu": "vb:8881-chq-gsql-2026",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516711,7 +516746,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12789",
+   "id": "e:12791",
    "tu": "vb:8882-chq-gsql-2026",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516722,7 +516757,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12790",
+   "id": "e:12792",
    "tu": "vb:8883-chq-gsql-2026",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516733,7 +516768,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12791",
+   "id": "e:12793",
    "tu": "vb:89-2018-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516744,7 +516779,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12792",
+   "id": "e:12794",
    "tu": "vb:89-2026-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516755,7 +516790,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12793",
+   "id": "e:12795",
    "tu": "vb:90-2017-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516766,7 +516801,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12794",
+   "id": "e:12796",
    "tu": "vb:90-2020-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516777,7 +516812,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12795",
+   "id": "e:12797",
    "tu": "vb:90-2024-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516788,7 +516823,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12796",
+   "id": "e:12798",
    "tu": "vb:90-2025-qh15",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516799,7 +516834,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12797",
+   "id": "e:12799",
    "tu": "vb:90-2026-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516810,7 +516845,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12798",
+   "id": "e:12800",
    "tu": "vb:91-2016-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516821,7 +516856,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12799",
+   "id": "e:12801",
    "tu": "vb:91-2026-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516832,7 +516867,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12800",
+   "id": "e:12802",
    "tu": "vb:91-2026-vbhn-tt-bnnmt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516843,7 +516878,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12801",
+   "id": "e:12803",
    "tu": "vb:910-2026-sps-bnnmt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516854,7 +516889,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12802",
+   "id": "e:12804",
    "tu": "vb:914-qd-bct-2025",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516865,7 +516900,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12803",
+   "id": "e:12805",
    "tu": "vb:915-qd-bct-2025",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516876,7 +516911,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12804",
+   "id": "e:12806",
    "tu": "vb:918-tb-tchq-2024",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516887,7 +516922,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12805",
+   "id": "e:12807",
    "tu": "vb:92-2019-tt-btc",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516898,7 +516933,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12806",
+   "id": "e:12808",
    "tu": "vb:924-qd-bnn-2017",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516909,7 +516944,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12807",
+   "id": "e:12809",
    "tu": "vb:924-qd-bnn-tcln-2017",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516920,7 +516955,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12808",
+   "id": "e:12810",
    "tu": "vb:93-2025-qh15",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516931,7 +516966,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12809",
+   "id": "e:12811",
    "tu": "vb:93-2025-tt-bnnmt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516942,7 +516977,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12810",
+   "id": "e:12812",
    "tu": "vb:94-2025-tt-bnnmt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516953,7 +516988,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12811",
+   "id": "e:12813",
    "tu": "vb:95-2015-qh13",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516964,7 +516999,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12812",
+   "id": "e:12814",
    "tu": "vb:95-2015-qh13",
    "den": "ct_dn:doanh-nghiep-kho-bai-cang-van-tai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516975,7 +517010,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12813",
+   "id": "e:12815",
    "tu": "vb:95-2021-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516986,7 +517021,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12814",
+   "id": "e:12816",
    "tu": "vb:95-2025-qh15",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -516997,7 +517032,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12815",
+   "id": "e:12817",
    "tu": "vb:95-2026-vbhn-tt-bct",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -517008,7 +517043,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12816",
+   "id": "e:12818",
    "tu": "vb:96-2016-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -517019,7 +517054,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12817",
+   "id": "e:12819",
    "tu": "vb:96-2023-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -517030,7 +517065,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12818",
+   "id": "e:12820",
    "tu": "vb:963-tb-tchq-2024",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -517041,7 +517076,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12819",
+   "id": "e:12821",
    "tu": "vb:963-tb-tchq-2024",
    "den": "ct_dn:doanh-nghiep-gia-cong-sxxk-dncx",
    "loai_canh": "AP_DUNG_CHO",
@@ -517052,7 +517087,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12820",
+   "id": "e:12822",
    "tu": "vb:969-hqhcm-txnk-2020",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -517063,7 +517098,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12821",
+   "id": "e:12823",
    "tu": "vb:97-2007-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -517074,7 +517109,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12822",
+   "id": "e:12824",
    "tu": "vb:98-2020-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -517085,7 +517120,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12823",
+   "id": "e:12825",
    "tu": "vb:98-2021-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -517096,7 +517131,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12824",
+   "id": "e:12826",
    "tu": "vb:99-2013-nd-cp",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -517107,7 +517142,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12825",
+   "id": "e:12827",
    "tu": "vb:99-2015-qh13",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -517118,7 +517153,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12826",
+   "id": "e:12828",
    "tu": "vb:99-2026-vbhn-tt-bnnmt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -517129,7 +517164,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12827",
+   "id": "e:12829",
    "tu": "vb:9981-qd-bca",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -517140,7 +517175,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12828",
+   "id": "e:12830",
    "tu": "vb:cong-uoc-vien-1980-cisg",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -517151,7 +517186,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12829",
+   "id": "e:12831",
    "tu": "vb:qcvn-1-2023-bkhcn",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -517162,7 +517197,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12830",
+   "id": "e:12832",
    "tu": "vb:qcvn-12-3-2011-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -517173,7 +517208,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12831",
+   "id": "e:12833",
    "tu": "vb:qcvn-12-4-2015-byt",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -517184,7 +517219,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12832",
+   "id": "e:12834",
    "tu": "vb:qcvn-19-2025-bkhcn",
    "den": "ct_dn:doanh-nghiep-xnk-thuong-mai",
    "loai_canh": "AP_DUNG_CHO",
@@ -517195,7 +517230,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12833",
+   "id": "e:12835",
    "tu": "vb:169-2026-nd-cp:d:11:k:1",
    "den": "ct_cn:ca-nhan",
    "loai_canh": "AP_DUNG_CHO",
@@ -517206,7 +517241,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12834",
+   "id": "e:12836",
    "tu": "vb:100-2015-qh13:d:76",
    "den": "ct_pn:phap-nhan-thuong-mai-hinh-su",
    "loai_canh": "AP_DUNG_CHO",
@@ -517217,7 +517252,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12835",
+   "id": "e:12837",
    "tu": "vb:100-2015-qh13:d:188",
    "den": "vb:169-2026-nd-cp:d:10:k:1",
    "loai_canh": "NGUONG_HINH_SU_CUA",
@@ -517228,7 +517263,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12836",
+   "id": "e:12838",
    "tu": "vb:100-2015-qh13:d:189",
    "den": "vb:169-2026-nd-cp:d:10:k:1",
    "loai_canh": "NGUONG_HINH_SU_CUA",
@@ -517239,7 +517274,7 @@
    "phien_ban_ghi_nhan": "2026-12-13"
   },
   {
-   "id": "e:12837",
+   "id": "e:12839",
    "tu": "vb:100-2015-qh13:d:200",
    "den": "vb:169-2026-nd-cp:d:10:k:1",
    "loai_canh": "NGUONG_HINH_SU_CUA",
