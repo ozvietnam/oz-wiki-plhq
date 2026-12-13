@@ -6,10 +6,11 @@
 import { existsSync, readFileSync, realpathSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { LUOC_DO_PHIEN_BAN, napSo } from './lib/registry.mjs';
+import { LUOC_DO_PHIEN_BAN, boDau, khoa, napSo } from './lib/registry.mjs';
 import { chuanHoaTaiNgay } from './lib/hieu-luc-theo-ngay.mjs';
 import { dungPhongVeThuongMai, locPvtmTheoHsVaNgay } from './lib/phong-ve-thuong-mai.mjs';
 import { dungThuTucChuyenNganh, locThuTucTheoSoHieuVaNgay } from './lib/thu-tuc-chuyen-nganh.mjs';
+import { dungXuatXuFta, locXuatXuFtaTaiNgay, traPsrTheoMaHs } from './lib/xuat-xu-fta.mjs';
 import {
   GHI_NGUON_CC_BY,
   MIEN_TRU_PHAP_LY,
@@ -35,6 +36,159 @@ const CHI_DAN_RANH_GIOI_HS =
   'Ranh giới 0% trùng lặp với hs-code-api: oz-wiki-plhq chỉ cung cấp hiệu lực & quan hệ VBQPPL, điều khoản pháp lý 2 tầng, wiki nghiệp vụ PLHQ, phụ lục HS đã biết và danh mục hóa chất CAS; không phân loại/áp mã HS, không giải thích 6 quy tắc GIR hay chú giải HS WCO/AHTN, không tính thuế suất và không tra tiền lệ phân loại.';
 
 const CHAN_TRANG_CHUAN = `---\n${GHI_NGUON_CC_BY}\n${MIEN_TRU_PHAP_LY}`;
+
+const DANH_SACH_NUOC_XUAT_XU = [
+  { ma_iso2: 'CN', ten_nuoc: 'Trung Quốc', doi_tac: ['Trung Quốc'], aliases: ['CN', 'CHN', 'TRUNG QUOC', 'CHINA', 'TQ', 'PRC'] },
+  { ma_iso2: 'HK', ten_nuoc: 'Hồng Kông (Trung Quốc)', doi_tac: ['Hồng Kông (Trung Quốc)'], aliases: ['HK', 'HKG', 'HONG KONG', 'HONG KONG (TRUNG QUOC)'] },
+  { ma_iso2: 'KR', ten_nuoc: 'Hàn Quốc', doi_tac: ['Hàn Quốc'], aliases: ['KR', 'KOR', 'HAN QUOC', 'SOUTH KOREA', 'KOREA', 'HQ'] },
+  { ma_iso2: 'JP', ten_nuoc: 'Nhật Bản', doi_tac: ['Nhật Bản'], aliases: ['JP', 'JPN', 'NHAT BAN', 'NHAT', 'JAPAN'] },
+  { ma_iso2: 'TH', ten_nuoc: 'Thái Lan', doi_tac: ['Thái Lan'], aliases: ['TH', 'THA', 'THAI LAN', 'THAILAND'] },
+  { ma_iso2: 'SG', ten_nuoc: 'Singapore', doi_tac: ['Singapore'], aliases: ['SG', 'SGP', 'SINGAPORE', 'SING'] },
+  { ma_iso2: 'MY', ten_nuoc: 'Malaysia', doi_tac: ['Malaysia'], aliases: ['MY', 'MYS', 'MALAYSIA', 'MA LAI'] },
+  { ma_iso2: 'ID', ten_nuoc: 'Indonesia', doi_tac: ['Indonesia'], aliases: ['ID', 'IDN', 'INDONESIA', 'INDO'] },
+  { ma_iso2: 'PH', ten_nuoc: 'Philippines', doi_tac: ['Philippines'], aliases: ['PH', 'PHL', 'PHILIPPINES'] },
+  { ma_iso2: 'BN', ten_nuoc: 'Brunei', doi_tac: ['Brunei'], aliases: ['BN', 'BRN', 'BRUNEI'] },
+  { ma_iso2: 'KH', ten_nuoc: 'Campuchia', doi_tac: ['Campuchia'], aliases: ['KH', 'KHM', 'CAMPUCHIA', 'CAMBODIA'] },
+  { ma_iso2: 'LA', ten_nuoc: 'Lào', doi_tac: ['Lào'], aliases: ['LA', 'LAO', 'LAOS'] },
+  { ma_iso2: 'MM', ten_nuoc: 'Myanmar', doi_tac: ['Myanmar'], aliases: ['MM', 'MMR', 'MYANMAR'] },
+  { ma_iso2: 'AU', ten_nuoc: 'Australia', doi_tac: ['Australia'], aliases: ['AU', 'AUS', 'AUSTRALIA', 'UC'] },
+  { ma_iso2: 'NZ', ten_nuoc: 'New Zealand', doi_tac: ['New Zealand'], aliases: ['NZ', 'NZL', 'NEW ZEALAND'] },
+  { ma_iso2: 'IN', ten_nuoc: 'Ấn Độ', doi_tac: ['Ấn Độ'], aliases: ['IN', 'IND', 'AN DO', 'INDIA'] },
+  { ma_iso2: 'CL', ten_nuoc: 'Chile', doi_tac: ['Chile'], aliases: ['CL', 'CHL', 'CHILE', 'CHI LE'] },
+  { ma_iso2: 'RU', ten_nuoc: 'Liên bang Nga', doi_tac: ['Liên bang Nga'], aliases: ['RU', 'RUS', 'NGA', 'LIEN BANG NGA', 'RUSSIA'] },
+  { ma_iso2: 'BY', ten_nuoc: 'Belarus', doi_tac: ['Belarus'], aliases: ['BY', 'BLR', 'BELARUS'] },
+  { ma_iso2: 'KZ', ten_nuoc: 'Kazakhstan', doi_tac: ['Kazakhstan'], aliases: ['KZ', 'KAZ', 'KAZAKHSTAN'] },
+  { ma_iso2: 'AM', ten_nuoc: 'Armenia', doi_tac: ['Armenia'], aliases: ['AM', 'ARM', 'ARMENIA'] },
+  { ma_iso2: 'KG', ten_nuoc: 'Kyrgyzstan', doi_tac: ['Kyrgyzstan'], aliases: ['KG', 'KGZ', 'KYRGYZSTAN'] },
+  { ma_iso2: 'CA', ten_nuoc: 'Canada', doi_tac: ['Canada'], aliases: ['CA', 'CAN', 'CANADA'] },
+  { ma_iso2: 'MX', ten_nuoc: 'Mexico', doi_tac: ['Mexico'], aliases: ['MX', 'MEX', 'MEXICO'] },
+  { ma_iso2: 'PE', ten_nuoc: 'Peru', doi_tac: ['Peru'], aliases: ['PE', 'PER', 'PERU'] },
+  { ma_iso2: 'GB', ten_nuoc: 'Vương quốc Anh', doi_tac: ['Vương quốc Anh', 'Liên hiệp Vương quốc Anh và Bắc Ai-len'], aliases: ['GB', 'UK', 'GBR', 'VUONG QUOC ANH', 'ANH', 'UNITED KINGDOM', 'BRITAIN'] },
+  { ma_iso2: 'EU', ten_nuoc: 'Liên minh châu Âu (EU)', doi_tac: ['Liên minh châu Âu (27 nước thành viên)', 'Andorra', 'San Marino', 'Ceuta và Melilla'], aliases: ['EU', 'EUR', 'LIEN MINH CHAU AU', 'CHAU AU', 'EUROPEAN UNION', 'DE', 'FR', 'IT', 'NL', 'ES', 'BE', 'AT', 'PL', 'SE', 'DK', 'FI', 'IE', 'PT', 'GR', 'CZ', 'HU', 'RO', 'BG', 'HR', 'SK', 'SI', 'LT', 'LV', 'EE', 'CY', 'MT', 'LU', 'DUC', 'PHAP', 'Y', 'HA LAN', 'TAY BAN NHA'] },
+  { ma_iso2: 'CU', ten_nuoc: 'Cuba', doi_tac: ['Cuba'], aliases: ['CU', 'CUB', 'CUBA'] },
+  { ma_iso2: 'IL', ten_nuoc: 'Israel', doi_tac: ['Nhà nước Israel'], aliases: ['IL', 'ISR', 'ISRAEL', 'NHA NUOC ISRAEL'] },
+  { ma_iso2: 'AE', ten_nuoc: 'UAE', doi_tac: ['Các Tiểu vương quốc Ả-rập Thống nhất (UAE)'], aliases: ['AE', 'ARE', 'UAE', 'CAC TIEU VUONG QUOC A RAP THONG NHAT', 'CAC TIEU VUONG QUOC A-RAP THONG NHAT (UAE)'] },
+  { ma_iso2: 'US', ten_nuoc: 'Hoa Kỳ', doi_tac: [], aliases: ['US', 'USA', 'HOA KY', 'NUOC MY', 'UNITED STATES'] },
+  { ma_iso2: 'TW', ten_nuoc: 'Đài Loan', doi_tac: [], aliases: ['TW', 'TWN', 'DAI LOAN', 'TAIWAN'] },
+];
+
+const ENTRY_HOA_KY = DANH_SACH_NUOC_XUAT_XU.find((e) => e.ma_iso2 === 'US');
+
+const BAN_DO_NUOC_XUAT_XU = new Map();
+for (const entry of DANH_SACH_NUOC_XUAT_XU) {
+  for (const al of entry.aliases) {
+    const k = boDau(String(al)).toLowerCase().replace(/\s+/g, ' ').trim();
+    if (k) BAN_DO_NUOC_XUAT_XU.set(k, entry);
+  }
+}
+
+export function chuanHoaNuocXuatXu(raw) {
+  if (raw === undefined || raw === null || raw === '') return { hopLe: true, giaTri: null };
+  if (typeof raw !== 'string') {
+    return { hopLe: false, loi: 'Tham số "nuoc_xuat_xu" phải là chuỗi (mã ISO-2 hoặc tên nước, ví dụ "CN", "Trung Quốc").' };
+  }
+  const exactNfc = raw.trim().normalize('NFC').toLowerCase().replace(/\s+/g, ' ');
+  if ((exactNfc === 'mỹ' || exactNfc === 'nước mỹ') && ENTRY_HOA_KY) {
+    return { hopLe: true, giaTri: ENTRY_HOA_KY };
+  }
+  const k = boDau(raw).toLowerCase().replace(/\s+/g, ' ').trim();
+  const entry = BAN_DO_NUOC_XUAT_XU.get(k);
+  if (!entry) {
+    return {
+      hopLe: false,
+      loi: `Không nhận diện được "nuoc_xuat_xu": "${raw}". Hỗ trợ mã ISO-2 (CN, KR, JP, TH, SG, AU, GB, EU, US, TW...) hoặc tên nước tiếng Việt.`,
+    };
+  }
+  return { hopLe: true, giaTri: entry };
+}
+
+const RE_NHANH_NEN_NK = /^(?:hai-quan|quan-ly-ngoai-thuong|kiem-tra-chuyen-nganh|thue|xu-phat|xuat-xu)/;
+
+function taoXuatXuFtaTheoNuoc(ftaRaw, nx, maHs, taiNgay, store) {
+  const ftaHieuLuc = taiNgay ? locXuatXuFtaTaiNgay(ftaRaw, taiNgay, store) : ftaRaw;
+  const refDay = taiNgay || ftaHieuLuc?.phien_ban || null;
+  const doiTacSet = new Set(nx.doi_tac || []);
+  const matchingFtas = (Array.isArray(ftaHieuLuc?.hiep_dinh) ? ftaHieuLuc.hiep_dinh : []).filter((f) => {
+    if (!Array.isArray(f.doi_tac) || !f.doi_tac.some((dt) => doiTacSet.has(dt))) return false;
+    if (!taiNgay && f.het_hieu_luc_tu) {
+      return Boolean(refDay && refDay < f.het_hieu_luc_tu);
+    }
+    return true;
+  });
+
+  const psrList = traPsrTheoMaHs(ftaHieuLuc, maHs, taiNgay ? { taiNgay } : {});
+  const psrByFta = new Map();
+  for (const r of psrList) {
+    if (!psrByFta.has(r.ma_fta)) psrByFta.set(r.ma_fta, []);
+    psrByFta.get(r.ma_fta).push({
+      ma_hs: r.ma_hs,
+      cap_khop: r.cap_khop,
+      tieu_chi: r.tieu_chi,
+      cong_thuc: r.cong_thuc,
+      mo_ta_hang: r.mo_ta_hang || null,
+      phien_ban_hs: r.phien_ban_hs || null,
+      so_hieu_nguon: r.so_hieu_nguon || null,
+      ghi_chu: r.ghi_chu || null,
+    });
+  }
+
+  return {
+    chuan_fta: 'fta-psr@2',
+    nuoc_xuat_xu: nx.ten_nuoc,
+    ...(taiNgay ? { tai_ngay: taiNgay } : {}),
+    tong_hiep_dinh: matchingFtas.length,
+    hiep_dinh: matchingFtas.map((f) => ({
+      id: f.id,
+      ma_fta: f.ma_fta,
+      ten_hiep_dinh: f.ten_hiep_dinh,
+      mau_co: f.mau_co,
+      tu_chung_nhan: f.tu_chung_nhan,
+      de_minimis_mac_dinh: f.de_minimis_mac_dinh ?? null,
+      van_ban: f.van_ban || [],
+      psr_ap_dung: psrByFta.get(f.ma_fta) || [],
+      ...(f.ghi_chu_phap_ly ? { ghi_chu_phap_ly: f.ghi_chu_phap_ly } : {}),
+    })),
+  };
+}
+
+function taoLuuYNenNhapKhau(store, res, taiNgay) {
+  const sapHet = lietKeSapHetHieuLuc(store, {
+    trong_so_ngay: 30,
+    ...(taiNgay ? { hom_nay: taiNgay } : {}),
+  });
+  const resultSoHieuSet = new Set((res.ket_qua || []).map((x) => x.so_hieu).filter(Boolean));
+  const canhBaoSapHet = (sapHet?.ket_qua || [])
+    .filter((vb) => {
+      if (vb.loai === 'CONG_VAN') return false;
+      if (resultSoHieuSet.has(vb.so_hieu)) return true;
+      const docList = store?.byKhoa instanceof Map ? store.byKhoa.get(khoa(vb.so_hieu)) : null;
+      const doc = Array.isArray(docList) ? docList[0] : docList;
+      return Array.isArray(doc?.nhanh) && doc.nhanh.some((n) => RE_NHANH_NEN_NK.test(n));
+    })
+    .slice(0, 10)
+    .map((vb) => ({
+      so_hieu: vb.so_hieu,
+      ten: vb.ten,
+      het_hieu_luc_tu: vb.het_hieu_luc_tu,
+      so_ngay_con_lai: vb.so_ngay_con_lai,
+      tinh_trang: vb.tinh_trang,
+      bi_thay_the_boi: vb.bi_thay_the_boi || [],
+    }));
+
+  const phanBietNhomHs = String(res.ma_hs || '').startsWith('711311')
+    ? 'Lưu ý ranh giới nhóm 71.13: Thông tư 22/2013/TT-BKHCN (đã sửa đổi khoản 1 và khoản 3 Điều 4 bởi Thông tư 04/2026/TT-BKHCN) chỉ điều chỉnh quản lý đo lường trong kinh doanh vàng và quản lý chất lượng vàng trang sức, mỹ nghệ (cùng sản phẩm kim loại nền khác có bọc, phủ, mạ vàng đạt ngưỡng tại điểm c khoản 2 Điều 7) — KHÔNG áp dụng cho đồ trang sức bằng bạc thuần (HS 7113.11).'
+    : null;
+
+  return {
+    ghi_nhan_hang_hoa: {
+      van_ban: ['43/2017/NĐ-CP', '111/2021/NĐ-CP', '37/2026/NĐ-CP'],
+      tom_tat:
+        'Hàng hóa nhập khẩu lưu thông tại Việt Nam phải có nhãn gốc và bổ sung nhãn phụ tiếng Việt thể hiện đầy đủ nội dung bắt buộc trước khi đưa ra lưu thông theo Nghị định 43/2017/NĐ-CP (sửa đổi bởi 111/2021/NĐ-CP) và Điều 37–42 Nghị định 37/2026/NĐ-CP (trừ trường hợp miễn nhãn phụ theo khoản 4 Điều 40 Nghị định 37/2026/NĐ-CP đối với linh kiện bảo hành, nguyên liệu nhập khẩu để sản xuất nội bộ, hàng mẫu không tiêu thụ trên thị trường).',
+    },
+    canh_bao_nen_sap_het_hieu_luc: canhBaoSapHet,
+    phan_biet_pham_vi_nhom_hs: phanBietNhomHs,
+  };
+}
 
 function laObjectThuong(val) {
   return val !== null && typeof val === 'object' && !Array.isArray(val);
@@ -254,7 +408,7 @@ export function TAO_DANH_SACH_CONG_CU() {
     {
       name: 'plhq_chinh_sach_theo_hs',
       description:
-        'Tra cứu văn bản quản lý chuyên ngành, kiểm tra chất lượng, giấy phép, cấm XNK, đồ thị thủ tục chuyên ngành (thu-tuc@1) và cảnh báo Phòng vệ thương mại (pvtm@1) cho mã HS 4/6/8 số ĐÃ BIẾT. Không thực hiện phân loại mã HS hay tính thuế suất (thuộc hs-code-api).',
+        'Tra cứu văn bản quản lý chuyên ngành, kiểm tra chất lượng, giấy phép, cấm XNK, đồ thị thủ tục chuyên ngành (thu-tuc@1), cảnh báo Phòng vệ thương mại (pvtm@1) và (khi truyền nuoc_xuat_xu) đối chiếu FTA/PSR (fta-psr@2) cùng lưu ý nền nhập khẩu cho mã HS 4/6/8 số ĐÃ BIẾT. Không thực hiện phân loại mã HS hay tính thuế suất (thuộc hs-code-api).',
       inputSchema: {
         type: 'object',
         properties: {
@@ -266,6 +420,11 @@ export function TAO_DANH_SACH_CONG_CU() {
             type: 'string',
             pattern: '^\\d{4}-\\d{2}-\\d{2}$',
             description: 'Ngày đối chiếu hiệu lực YYYY-MM-DD (ví dụ ngày đăng ký tờ khai) cho các văn bản quản lý chuyên ngành.',
+          },
+          nuoc_xuat_xu: {
+            type: 'string',
+            description:
+              'Mã ISO-2 hoặc tên nước xuất xứ (tuỳ chọn, ví dụ: "CN", "Trung Quốc", "KR", "JP") để lọc PVTM theo xuất xứ, đối chiếu FTA/PSR (fta-psr@2) và đính kèm lưu ý nền nhập khẩu (nhãn hàng hóa, văn bản nền sắp hết hiệu lực <= 30 ngày).',
           },
           limit: {
             type: 'integer',
@@ -645,6 +804,9 @@ function dinhDangChinhSachHs(res) {
   if (res?.tai_ngay) {
     lines.push(`- Ngày đối chiếu hiệu lực: **${res.tai_ngay}**`);
   }
+  if (res?.nuoc_xuat_xu) {
+    lines.push(`- Nước xuất xứ đối chiếu: **${res.nuoc_xuat_xu.ten_nuoc}** (\`${res.nuoc_xuat_xu.ma_iso2}\`)`);
+  }
   if (res?.can_kiem_cas) {
     lines.push(`- 🧪 Cần kiểm tra mã CAS (\`plhq_tra_cas\`): ${res.ly_do_kiem_cas || 'Hàng hóa thuộc chương hóa chất / văn bản kiểm soát CAS.'}`);
   }
@@ -702,6 +864,42 @@ function dinhDangChinhSachHs(res) {
       lines.push(
         `  Cơ quan: ${tt.co_quan_thuc_hien} | Cổng NSW: ${nswStr} | SLA: ${slaStr}${shKhop ? ` | Khớp VB: ${shKhop}` : ''}`,
       );
+    }
+  }
+  if (res?.xuat_xu_fta) {
+    const fta = res.xuat_xu_fta;
+    const hiepDinh = Array.isArray(fta.hiep_dinh) ? fta.hiep_dinh : [];
+    lines.push('', `### Xuất xứ ưu đãi & Quy tắc mặt hàng (\`${fta.chuan_fta || 'fta-psr@2'}\` — ${hiepDinh.length} hiệp định khớp ${fta.nuoc_xuat_xu})`);
+    if (!hiepDinh.length) {
+      lines.push('Không có FTA hiệu lực giữa Việt Nam và nước xuất xứ này.');
+    } else {
+      for (const hd of hiepDinh) {
+        const mauCo = Array.isArray(hd.mau_co) && hd.mau_co.length ? hd.mau_co.join(', ') : '—';
+        const vbStr = (hd.van_ban || []).map((v) => `${v.so_hieu} [${v.tinh_trang_tai_ngay || v.tinh_trang || '?'}]`).join(', ');
+        lines.push(`- **${hd.ma_fta}** — ${hd.ten_hiep_dinh} | C/O: **${mauCo}**${vbStr ? ` | VB: ${vbStr}` : ''}`);
+        if (Array.isArray(hd.psr_ap_dung) && hd.psr_ap_dung.length > 0) {
+          for (const p of hd.psr_ap_dung) {
+            lines.push(`  PSR (\`${p.ma_hs}\`, cấp ${p.cap_khop}): **${p.cong_thuc}** [${p.tieu_chi}] (${p.so_hieu_nguon || '?'})`);
+          }
+        }
+      }
+    }
+  }
+  if (res?.luu_y_nen_nhap_khau) {
+    const ln = res.luu_y_nen_nhap_khau;
+    lines.push('', '### Lưu ý nền nhập khẩu');
+    if (ln.ghi_nhan_hang_hoa?.tom_tat) {
+      lines.push(`- **Ghi nhãn & nhãn phụ** (${(ln.ghi_nhan_hang_hoa.van_ban || []).join(', ')}): ${ln.ghi_nhan_hang_hoa.tom_tat}`);
+    }
+    if (ln.phan_biet_pham_vi_nhom_hs) {
+      lines.push(`- **Phân biệt phạm vi mặt hàng:** ${ln.phan_biet_pham_vi_nhom_hs}`);
+    }
+    if (Array.isArray(ln.canh_bao_nen_sap_het_hieu_luc) && ln.canh_bao_nen_sap_het_hieu_luc.length > 0) {
+      lines.push(`- **Văn bản nền sắp hết hiệu lực <= 30 ngày (${ln.canh_bao_nen_sap_het_hieu_luc.length} văn bản):**`);
+      for (const vb of ln.canh_bao_nen_sap_het_hieu_luc) {
+        const thay = Array.isArray(vb.bi_thay_the_boi) && vb.bi_thay_the_boi.length ? ` -> ${vb.bi_thay_the_boi.join(', ')}` : '';
+        lines.push(`  + **${vb.het_hieu_luc_tu}** (còn ${vb.so_ngay_con_lai} ngày): **${vb.so_hieu}**${thay}`);
+      }
     }
   }
   if (Array.isArray(res?.dieu_khoan_lien_quan) && res.dieu_khoan_lien_quan.length > 0) {
@@ -805,6 +1003,7 @@ export function taoMayChuMcp({ store: initialStore, distDir, root } = {}) {
   let storePromise = initialStore ? Promise.resolve(initialStore) : null;
   let pvtmCache = undefined;
   let thuTucCache = undefined;
+  let xuatXuFtaCache = undefined;
   const layKho = () => {
     if (!storePromise) {
       const opts = {};
@@ -859,6 +1058,29 @@ export function taoMayChuMcp({ store: initialStore, distDir, root } = {}) {
     }
     thuTucCache = { thu_tuc: [] };
     return thuTucCache;
+  };
+  const layXuatXuFta = (store) => {
+    if (xuatXuFtaCache !== undefined) return xuatXuFtaCache;
+    if (store?.xuatXuFta && typeof store.xuatXuFta === 'object') {
+      xuatXuFtaCache = store.xuatXuFta;
+      return xuatXuFtaCache;
+    }
+    const dDir = store?.dist_dir || distDir || null;
+    if (dDir && existsSync(join(dDir, 'xuat-xu-fta.json'))) {
+      try {
+        xuatXuFtaCache = JSON.parse(readFileSync(join(dDir, 'xuat-xu-fta.json'), 'utf8'));
+        return xuatXuFtaCache;
+      } catch { /* fallback sang in-memory nếu có */ }
+    }
+    const rDir = store?.root || root || null;
+    if (rDir && existsSync(join(rDir, 'registry', 'xuat-xu-fta.yaml'))) {
+      try {
+        xuatXuFtaCache = dungXuatXuFta(napSo(rDir), rDir);
+        return xuatXuFtaCache;
+      } catch { /* bỏ qua nếu kho giả lập thiếu phụ thuộc */ }
+    }
+    xuatXuFtaCache = { hiep_dinh: [], psr_theo_ma: {} };
+    return xuatXuFtaCache;
   };
 
   async function goiCongCu(name, args) {
@@ -955,6 +1177,8 @@ export function taoMayChuMcp({ store: initialStore, distDir, root } = {}) {
         }
         const tn = kiemTraTaiNgay();
         if (!tn.hopLe) return taoLoiCongCu(name, tn.loi);
+        const nx = chuanHoaNuocXuatXu(args.nuoc_xuat_xu);
+        if (!nx.hopLe) return taoLoiCongCu(name, nx.loi);
         const lim = chuanSoNguyenDuong(args.limit, 'limit');
         if (!lim.hopLe) return taoLoiCongCu(name, lim.loi);
         const opts = {
@@ -963,7 +1187,13 @@ export function taoMayChuMcp({ store: initialStore, distDir, root } = {}) {
         };
         const res = traChinhSachTheoMaHs(store, args.ma_hs.trim(), opts);
         if (res && !res.loi) {
-          res.phong_ve_thuong_mai = locPvtmTheoHsVaNgay(layPvtm(store), res.ma_hs, tn.giaTri);
+          let pvtmMatches = locPvtmTheoHsVaNgay(layPvtm(store), res.ma_hs, tn.giaTri);
+          if (nx.giaTri) {
+            pvtmMatches = pvtmMatches.filter(
+              (v) => !Array.isArray(v.xuat_xu_bi_ap) || v.xuat_xu_bi_ap.length === 0 || v.xuat_xu_bi_ap.includes(nx.giaTri.ma_iso2),
+            );
+          }
+          res.phong_ve_thuong_mai = pvtmMatches;
           const canDuyetDayDu = typeof res.tong_truoc_gioi_han === 'number' && res.tong_truoc_gioi_han > (res.ket_qua?.length || 0);
           const dangApDung = canDuyetDayDu
             ? (traChinhSachTheoMaHs(store, args.ma_hs.trim(), {
@@ -982,6 +1212,11 @@ export function taoMayChuMcp({ store: initialStore, distDir, root } = {}) {
             taiNgay: tn.giaTri,
             maHs: res.ma_hs,
           });
+          if (nx.giaTri) {
+            res.nuoc_xuat_xu = { ma_iso2: nx.giaTri.ma_iso2, ten_nuoc: nx.giaTri.ten_nuoc };
+            res.xuat_xu_fta = taoXuatXuFtaTheoNuoc(layXuatXuFta(store), nx.giaTri, res.ma_hs, tn.giaTri, store);
+            res.luu_y_nen_nhap_khau = taoLuuYNenNhapKhau(store, res, tn.giaTri);
+          }
         }
         return taoPhanHoiCongCu(dinhDangChinhSachHs(res), res, Boolean(res?.loi));
       }
