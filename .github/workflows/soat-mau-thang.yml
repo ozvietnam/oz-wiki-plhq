@@ -27,9 +27,10 @@ jobs:
       - name: Rút 20 văn bản mẫu & mở thẻ danh sách kiểm
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INPUT_THANG: ${{ github.event.inputs.thang }}
         run: |
           set -euo pipefail
-          THANG="${{ github.event.inputs.thang }}"
+          THANG="$INPUT_THANG"
           if [ -z "$THANG" ]; then
             THANG="$(TZ=Asia/Ho_Chi_Minh date +%Y-%m)"
           fi

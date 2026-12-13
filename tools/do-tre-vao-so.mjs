@@ -154,7 +154,7 @@ export function veBangDoTreMarkdown(kq) {
   const lines = [
     `## Độ trễ văn bản mới vào sổ (${kq?.cua_so_ngay ?? 90} ngày gần nhất tính đến ${kq?.ngay || ''})`,
     '',
-    `- **Số văn bản đo được** (loại \`TB-TCHQ\`): **${kq?.tong_do ?? 0}** · **Trung vị**: **${fmtNgay(tq.trung_vi)}** · **Mức 90%**: **${fmtNgay(tq.muc_90)}** · **Trung bình**: ${fmtNgay(tq.trung_binh)}`,
+    `- **Số văn bản đo được** (loại trừ \`TB-TCHQ\`): **${kq?.tong_do ?? 0}** · **Trung vị**: **${fmtNgay(tq.trung_vi)}** · **Mức 90%**: **${fmtNgay(tq.muc_90)}** · **Trung bình**: ${fmtNgay(tq.trung_binh)}`,
     '',
     '| Nhóm nguồn | Số văn bản | Trung vị | Mức 90% | Trung bình |',
     '|---|---:|---:|---:|---:|',
