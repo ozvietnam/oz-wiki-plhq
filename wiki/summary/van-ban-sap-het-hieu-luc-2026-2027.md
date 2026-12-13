@@ -3,7 +3,7 @@ id: van-ban-sap-het-hieu-luc-2026-2027
 title: "Cẩm nang hành động: 8 văn bản sắp hết hiệu lực & 5 văn bản sắp có hiệu lực 2026 – 2027"
 type: summary
 created: 2026-11-22
-updated: 2026-11-26
+updated: 2026-12-13
 covers:
   - thue-gtgt-hang-nhap-khau
   - hang-cu-cam-nhap-khau
@@ -42,7 +42,7 @@ Số liệu đối chiếu trực tiếp từ từng tệp YAML trong `registry/
 | `174/2025/NĐ-CP` | `CP` | `CON_HIEU_LUC` | `2025-07-01` | `2026-12-31` | `NGUON_A` (`hieu_luc_da_doi_chieu: true`) | **Chưa ban hành** NĐ/NQ kéo dài (có hiệu lực đến hết `31/12/2026` theo Điều 2 khoản 1) |
 | `43/2026/NQ-CP` | `CP` | `CON_HIEU_LUC` | `2026-10-01` | `2026-12-31` | `NGUON_A` (`hieu_luc_da_doi_chieu: true`) | **Chưa ban hành** NQ Chính phủ kéo dài ưu đãi thuế xăng dầu sang 2027 (có hiệu lực đến hết `31/12/2026`) |
 | `72/2026/NĐ-CP` | `CP` | `CON_HIEU_LUC` | `2026-03-09` | `2027-01-01` | `NGUON_A` (`hieu_luc_da_doi_chieu: true`) | **Chưa có** gia hạn mới sau hạn `43/2026/NQ-CP`; hết hạn thì thuế MFN quay về `26/2023/NĐ-CP` |
-| `11/2018/TT-BTTTT` | `BTTTT` | `CON_HIEU_LUC` | `2018-11-30` | `2026-12-31` | `NGUON_A` (`hieu_luc_da_doi_chieu: true`) | **ĐÃ CÓ** `63/2026/TT-BKHCN` (hiệu lực từ `2027-01-01`, thay thế `11/2018/TT-BTTTT` hết hạn `31/12/2026`) |
+| `11/2018/TT-BTTTT` | `BTTTT` | `CON_HIEU_LUC` (đến hết `31/12/2026`) | `2018-11-30` | `2026-12-31` | `NGUON_A` (`hieu_luc_da_doi_chieu: true`) | **ĐÃ CÓ** `63/2026/TT-BKHCN` (hiệu lực từ `2027-01-01`, thay thế `11/2018/TT-BTTTT` hết hiệu lực từ `01/01/2027`) |
 | `12/2018/TT-BCT` | `BCT` | `HET_HIEU_LUC_MOT_PHAN` | `2018-06-15` | `2026-12-31` | `NGUON_A` (`hieu_luc_da_doi_chieu: true`) | Khung chính đã bị `48/2026/TT-BCT` bãi bỏ từ `05/09/2026`; riêng PL I (thiết bị y tế cũ) chuyển tiếp hết `31/12/2026`, **chưa có TT mới thay phần này** |
 | `08/2023/TT-BCT` | `BCT` | `HET_HIEU_LUC_MOT_PHAN` | `2023-05-16` | `2026-12-31` | `NGUON_A` (`hieu_luc_da_doi_chieu: true`) | Khoản 1 Đ1 & PL I bị `48/2026/TT-BCT` bãi từ `05/09/2026` (trừ TB y tế cũ chuyển tiếp hết `31/12/2026`, **chưa có TT thay riêng**); **PL II–V vẫn còn hiệu lực** |
 | `173/2018/TT-BQP` | `BQP` | `CON_HIEU_LUC` | `2019-01-01` | `2026-12-31` | `NGUON_A` (`hieu_luc_da_doi_chieu: true`) | Chuyển tiếp hết `31/12/2026` theo Đ64 khoản 4 `292/2026/NĐ-CP`; **chưa có TT-BQP mới thay thế** danh mục cấm theo mã HS |

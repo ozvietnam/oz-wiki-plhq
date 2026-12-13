@@ -3,7 +3,7 @@ id: khung-thu-tuc-hai-quan
 title: "Khung thủ tục hải quan hàng xuất nhập khẩu"
 type: summary
 created: 2026-10-04
-updated: 2026-11-24
+updated: 2026-12-13
 covers:
   - thu-tuc-hai-quan-xnk
   - phan-loai-ma-hs
@@ -37,7 +37,7 @@ Thủ tục hải quan hàng xuất nhập khẩu nằm trên ba tầng văn b�
 - **Làm thủ tục tại cửa khẩu nhập** — xem [[concepts/thu-tuc-tai-cua-khau-nhap]]. Danh mục 12 nhóm hàng nhập khẩu phải làm thủ tục hải quan tại cửa khẩu nhập từ `14/08/2026` áp dụng theo `31/2026/QĐ-TTg` (`CON_HIEU_LUC`, `NGUON_A`, trên nền Điều 4 `08/2015/NĐ-CP` sửa bởi `167/2025/NĐ-CP`), thay thế `23/2019/QĐ-TTg` (**đã hết hiệu lực** từ `14/08/2026`).
 - **Thuế chống bán phá giá thép** — xem [[concepts/thue-chong-ban-pha-gia-thep]]. Khung phòng vệ thương mại hiện hành gồm Luật `05/2017/QH14` và Nghị định `86/2025/NĐ-CP` (`CON_HIEU_LUC` từ `01/07/2025`, thay thế `10/2018/NĐ-CP` **đã hết hiệu lực**), cùng 07 quyết định thép còn hiệu lực (`143/QĐ-BCT`, `1959/QĐ-BCT`, `2310/QĐ-BCT`, `2822/QĐ-BCT`, `3011/QĐ-BCT`, `3765/QĐ-BCT`, `3176/QĐ-BCT`); tách bạch với các quyết định **đã hết hiệu lực** (`691/QĐ-BCT`, `693/QĐ-BCT`, `1975/QĐ-BCT`).
 - **Hóa chất, tiền chất Danh mục IV & hàng nguy hiểm XNK** — xem [[concepts/hoa-chat-tien-chat-cas-xnk]] (`24/2026/NĐ-CP`, `28/2026/NĐ-CP`, `33/2024/NĐ-CP`, `34/2024/NĐ-CP`, `73/2021/QH14`).
-- **Theo dõi văn bản mức Cao sắp hết hiệu lực 31/12/2026 & 01/01/2027** — xem [[summary/van-ban-sap-het-hieu-luc-2026-2027]] (gồm giảm GTGT 8% `204/2025/QH15` + `174/2025/NĐ-CP`, xăng dầu `72/2026/NĐ-CP` + `43/2026/NQ-CP`, CNTT cũ `11/2018/TT-BTTTT`, BCT `08/2023/TT-BCT` + `12/2018/TT-BCT`, BQP `173/2018/TT-BQP`).
+- **Theo dõi văn bản mức Cao có hiệu lực đến hết `31/12/2026` (hết hiệu lực từ `01/01/2027`)** — xem [[summary/van-ban-sap-het-hieu-luc-2026-2027]] (gồm giảm GTGT 8% `204/2025/QH15` + `174/2025/NĐ-CP` đến hết `31/12/2026`, xăng dầu `72/2026/NĐ-CP` + `43/2026/NQ-CP` đến hết `31/12/2026`, CNTT cũ `11/2018/TT-BTTTT` hết hiệu lực chuyển sang `63/2026/TT-BKHCN` từ `01/01/2027`, BCT `08/2023/TT-BCT` + `12/2018/TT-BCT` hết chuyển tiếp TB y tế cũ ngày `31/12/2026`, BQP `173/2018/TT-BQP` hết chuyển tiếp ngày `31/12/2026`).
 
 ## Sources covered
 
