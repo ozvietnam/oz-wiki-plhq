@@ -29,7 +29,7 @@ raw_paths:
 **Thông tư 22/2013/TT-BKHCN** ngày **26/09/2013** của Bộ Khoa học và Công nghệ (hiệu lực từ **01/06/2014** theo Điều 19; đăng Công báo số `773 + 774` ngày `08/11/2013`) quy định quản lý đo lường trong kinh doanh vàng và quản lý chất lượng **vàng trang sức, mỹ nghệ** lưu thông trên thị trường (gồm tổ chức, cá nhân **nhập khẩu, xuất khẩu**, sản xuất, mua, bán theo khoản 1 Điều 2).
 
 - **Phạm vi tách bạch mặt hàng (chống nhầm nhóm HS 71.13):** Thông tư này chỉ điều chỉnh **vàng trang sức, mỹ nghệ** (và sản phẩm có bọc/phủ/mạ vàng từ ngưỡng quy định tại điểm c khoản 2 Điều 7) — **không áp dụng cho đồ trang sức bằng bạc thuần (`7113.11`)**.
-- **Nghĩa vụ khi nhập khẩu & lưu thông vàng trang sức, mỹ nghệ:** Tự công bố tiêu chuẩn áp dụng (Điều 7), bảo đảm phân hạng độ tinh khiết và hàm lượng vàng theo **Bảng 3 Điều 6** (`24K` = `999‰` đến `12K` = `500‰`), ghi nhãn hàng hóa và ký hiệu (`G.P`, `G.F`, `C`, `P`), và đáp ứng yêu cầu cân đo kiểm định tại **Điều 4** (khoản 1 và khoản 3 Điều 4 đã được sửa đổi, bổ sung bởi Điều 1 [[sources/04-2026-tt-bkhcn]] có hiệu lực từ `15/04/2026`).
+- **Nghĩa vụ khi nhập khẩu & lưu thông vàng trang sức, mỹ nghệ:** Tự công bố tiêu chuẩn áp dụng (Điều 7), bảo đảm phân hạng độ tinh khiết và hàm lượng vàng theo **Bảng 3 Điều 6** (`24K` = `999‰` đến `8K` = `333‰`), ghi nhãn hàng hóa và ký hiệu (`G.P`, `G.F`, `C`, `P`), và đáp ứng yêu cầu cân đo kiểm định tại **Điều 4** (khoản 1 và khoản 3 Điều 4 đã được sửa đổi, bổ sung bởi Điều 1 [[sources/04-2026-tt-bkhcn]] có hiệu lực từ `15/04/2026`).
 
 ## Metadata
 
