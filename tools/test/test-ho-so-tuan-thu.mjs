@@ -233,6 +233,28 @@ await (async () => {
         && bgShttJson.shtt_bien_gioi?.chuan_shtt_bien_gioi === 'shtt-bien-gioi@1'
         && cliJson.bo_ho_so?.cua_khau_va_van_chuyen_hai_quan?.duoc_phep_cua_khau_phu_33_2025 === true,
     );
+
+    // Ca 7: Hồi quy Phần 7 chế tài tham chiếu — đọc phẳng traHieuLuc() & tách đúng mốc 169/2026 vs 128/2020 theo tai_ngay
+    const ctHienHanh = resDist.bo_ho_so.che_tai_va_thay_doi_gan_day.che_tai_tham_chieu || [];
+    const hqHienHanh = ctHienHanh.find((x) => x.so_hieu === '169/2026/NĐ-CP');
+    const resLichSu = lapHoSoTuanThu(
+      { ma_hs: '76042190', nuoc_xuat_xu: 'CN', tai_ngay: '2025-12-01' },
+      { store: storeDist, distDir: tmpDist },
+    );
+    const ctLichSu = resLichSu.bo_ho_so.che_tai_va_thay_doi_gan_day.che_tai_tham_chieu || [];
+    const hqLichSu = ctLichSu.find((x) => x.so_hieu === '128/2020/NĐ-CP');
+    t(
+      '7. Hồi quy chế tài Phần 7: đọc đúng traHieuLuc() phẳng (hieu_luc_tu thật != null), hiện hành dùng 169/2026 CON_HIEU_LUC, lịch sử < 2026-07-01 dùng 128/2020 + 102/2021',
+      hqHienHanh?.tinh_trang_tai_ngay === 'CON_HIEU_LUC'
+        && hqHienHanh?.hieu_luc_tu === '2026-07-01'
+        && !ctHienHanh.some((x) => x.so_hieu === '128/2020/NĐ-CP' || x.so_hieu === '102/2025/NĐ-CP')
+        && ctHienHanh.every((x) => Boolean(x.hieu_luc_tu) && x.tinh_trang_tai_ngay === 'CON_HIEU_LUC')
+        && hqLichSu?.tinh_trang_tai_ngay === 'CON_HIEU_LUC'
+        && hqLichSu?.hieu_luc_tu === '2020-12-10'
+        && Boolean(hqLichSu?.luu_y_pvtm?.includes('128/2020/NĐ-CP'))
+        && ctLichSu.some((x) => x.so_hieu === '102/2021/NĐ-CP'),
+      JSON.stringify({ hqHienHanh, hqLichSu }),
+    );
   } finally {
     for (const d of tmpDirs) {
       try { rmSync(d, { recursive: true, force: true }); } catch {}

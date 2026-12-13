@@ -1,7 +1,7 @@
 # Báo cáo Nghiệm thu Quý 3/2027: Bộ hồ sơ tuân thủ theo lô hàng (`1.9.0` · `ho-so-tuan-thu@1`)
 
 - **Ngày nghiệm thu:** 2026-12-13
-- **Nhánh & Đợt phát hành:** `PR #1136` (đã gộp `a1c5380b` và phát hành Release `1.9.0` qua `bao-hs-code-api.yml`) + PR 2 (`agy/q3-3-4-ho-so-tuan-thu-mcp-nghiem-thu`)
+- **Nhánh & Đợt phát hành:** `PR #1136` (đã gộp `a1c5380b` và phát hành Release `dist-2026-12-13.9` mang lược đồ `1.9.0` qua `bao-hs-code-api.yml`) + PR `#1137` (`agy/q3-3-4-ho-so-tuan-thu-mcp-nghiem-thu`)
 - **Phiên bản lược đồ:** `1.9.0` (`16` tệp `dist/*.json` + `dist/manifest.json` chuẩn `lop-kho@1`)
 
 ---
@@ -23,7 +23,7 @@
 
 - `node tools/kiem-tra.mjs`: **`3551 văn bản · 0 lỗi · 0 cảnh báo`**.
 - `node _lumina/scripts/lint.mjs --summary`: **`{"errors":0,"warnings":0,"fixable":0}`**.
-- `npm test`: **`EXIT=0`** trên toàn bộ suite (bao gồm `test-ho-so-tuan-thu.mjs` **`6/6`**).
+- `npm test`: **`EXIT=0`** trên toàn bộ suite (bao gồm `test-ho-so-tuan-thu.mjs` **`7/7`**).
 - `npm run eval:qa`: **`DAT_NGUON_A` `58/60 (96.7%)`, `MOT_PHAN` `2/60`, `CHUA_PHU` `0/60`, tổng `60/60 (100%)`**.
 - `npm run eval:retrieval`: **`hitAny 60/60 (100.0%)`, `hitAll 59/60 (98.3%)`, `hitTop1 59/60 (98.3%)`, `expiredTop1 0/60`, `soHieuPinRate 5/5`, `abbrQueriesRate 5/5`, `outOfScopeFallbackRate 2/2`**.
 - `node tools/quet-bai-viet-loi-thoi.mjs --thu-muc wiki/concepts --strict-sla --json`: **`67/67` trang đạt (`0` vi phạm SLA 7 ngày)**.

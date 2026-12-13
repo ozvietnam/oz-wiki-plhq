@@ -170,17 +170,26 @@ function chuanHoaDanhSachCas(raw) {
 }
 
 function xacDinhCheTaiVaPhatNguoi(store, taiNgay, { coYeuToCam, coPvtm, thuTucKhop, shttRes, bienGioiRes }) {
+  const dungLuatHqSau2026 = !taiNgay || taiNgay >= '2026-07-01';
+  const vbVphcHaiQuan = dungLuatHqSau2026 ? '169/2026/NĐ-CP' : '128/2020/NĐ-CP';
   const dsCanTra = [
     {
-      so_hieu: '128/2020/NĐ-CP',
-      pham_vi: 'Xử phạt VPHC trong lĩnh vực hải quan (khai sai C/O, không nộp chứng từ KTCN/giấy phép, chuyển cửa khẩu sai quy định)',
+      so_hieu: vbVphcHaiQuan,
+      la_vphc_hq: true,
+      pham_vi: dungLuatHqSau2026
+        ? 'Xử phạt VPHC trong lĩnh vực hải quan (thay thế NĐ 128/2020 từ 01/7/2026: khai sai C/O, không nộp chứng từ KTCN/giấy phép, chuyển cửa khẩu sai quy định)'
+        : 'Xử phạt VPHC trong lĩnh vực hải quan (khai sai C/O, không nộp chứng từ KTCN/giấy phép, chuyển cửa khẩu sai quy định)',
       tac_dong_tui_tien_danh_du: 'Phạt tiền theo mức vi phạm; buộc nộp đủ hồ sơ hoặc buộc tái xuất/tiêu hủy tang vật; ghi nhận lịch sử vi phạm phục vụ phân luồng kiểm tra.',
     },
-    {
-      so_hieu: '102/2025/NĐ-CP',
-      pham_vi: 'Sửa đổi, bổ sung Nghị định 128/2020/NĐ-CP về xử phạt VPHC hải quan',
-      tac_dong_tui_tien_danh_du: 'Cập nhật khung phạt tiền, thẩm quyền xử phạt và biện pháp khắc phục hậu quả khi khai/nộp chứng từ chuyên ngành, xuất xứ.',
-    },
+    ...(dungLuatHqSau2026
+      ? []
+      : [
+          {
+            so_hieu: '102/2021/NĐ-CP',
+            pham_vi: 'Sửa đổi, bổ sung một số điều của các Nghị định về xử phạt VPHC trong lĩnh vực thuế, hải quan (NĐ 128/2020/NĐ-CP)',
+            tac_dong_tui_tien_danh_du: 'Cập nhật khung phạt tiền, thẩm quyền xử phạt và thời hiệu xử phạt VPHC hải quan cho giai đoạn trước 01/7/2026.',
+          },
+        ]),
     {
       so_hieu: '99/2013/NĐ-CP',
       pham_vi: 'Xử phạt VPHC trong lĩnh vực sở hữu công nghiệp (hàng giả mạo nhãn hiệu, xâm phạm SHTT tại biên giới)',
@@ -207,8 +216,9 @@ function xacDinhCheTaiVaPhatNguoi(store, taiNgay, { coYeuToCam, coPvtm, thuTucKh
     });
   }
   if (coYeuToCam) {
+    const dung292 = !taiNgay || taiNgay >= '2026-09-05';
     dsCanTra.unshift({
-      so_hieu: '69/2018/NĐ-CP',
+      so_hieu: dung292 ? '292/2026/NĐ-CP' : '69/2018/NĐ-CP',
       pham_vi: 'Danh mục hàng hóa cấm xuất khẩu, cấm nhập khẩu & hậu quả buộc tái xuất/tiêu hủy',
       tac_dong_tui_tien_danh_du: 'Không được thông quan hàng hóa; buộc tái xuất hoặc tiêu hủy toàn bộ lô hàng, mất toàn bộ chi phí logistics và đối mặt xử phạt/hình sự.',
     });
@@ -216,14 +226,14 @@ function xacDinhCheTaiVaPhatNguoi(store, taiNgay, { coYeuToCam, coPvtm, thuTucKh
 
   return dsCanTra.map((item) => {
     const hl = store?.byKhoa ? traHieuLuc(store, item.so_hieu, taiNgay ? { tai_ngay: taiNgay } : {}) : null;
-    const vb = hl?.van_ban || {};
+    const timThay = Boolean(hl && hl.tim_thay);
     return {
-      so_hieu: item.so_hieu,
-      tinh_trang_tai_ngay: hl?.tinh_trang_tai_ngay || vb.tinh_trang || 'THAM_CHIEU',
-      hieu_luc_tu: vb.hieu_luc_tu || null,
+      so_hieu: hl?.so_hieu || item.so_hieu,
+      tinh_trang_tai_ngay: timThay ? (hl.tinh_trang_tai_ngay || hl.tinh_trang || 'CHUA_XAC_MINH') : 'THAM_CHIEU',
+      hieu_luc_tu: timThay ? (hl.hieu_luc_tu || null) : null,
       pham_vi_ap_dung: item.pham_vi,
       tac_dong_tui_tien_danh_du: item.tac_dong_tui_tien_danh_du,
-      ...(coPvtm && item.so_hieu === '128/2020/NĐ-CP' ? { luu_y_pvtm: 'Kê khai sai xuất xứ để né thuế CBPG/CTC/TV bị ấn định truy thu và xử phạt theo 128/2020/NĐ-CP.' } : {}),
+      ...(coPvtm && item.la_vphc_hq ? { luu_y_pvtm: `Kê khai sai xuất xứ để né thuế CBPG/CTC/TV bị ấn định truy thu và xử phạt theo ${vbVphcHaiQuan}.` } : {}),
     };
   });
 }
