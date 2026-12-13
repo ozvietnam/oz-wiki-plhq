@@ -16,6 +16,7 @@ import {
   LOI_YEU_CAU,
   TAO_DANH_SACH_CONG_CU,
   TAO_DANH_SACH_TAI_NGUYEN,
+  chuanHoaNuocXuatXu,
   dongGoiThongDiep,
   taoBoPhanTichKhung,
   taoMayChuMcp,
@@ -571,6 +572,90 @@ try {
     params: { name: 'plhq_chinh_sach_theo_hs', arguments: { ma_hs: 'khong-hop-le' } },
   });
   t('tools/call plhq_chinh_sach_theo_hs: mã HS sai định dạng trả isError=true', csBad?.result?.isError === true);
+
+  // 3e-bis. plhq_chinh_sach_theo_hs với nuoc_xuat_xu (TQ->VN 71131190, lọc PVTM, và mã nước lỗi)
+  // Dùng distDir rỗng để đọc trực tiếp danh-muc/psr/acfta.csv & registry/ mới nhất trên nhánh PR (trước khi dist/ được dựng lại sau merge).
+  const liveOriginServer = taoMayChuMcp({ root: ROOT, distDir: makeTmp('oz-mcp-live-') });
+  const cs7113Cn = await liveOriginServer.xuLyYeuCau({
+    jsonrpc: '2.0',
+    id: 230,
+    method: 'tools/call',
+    params: { name: 'plhq_chinh_sach_theo_hs', arguments: { ma_hs: '71131190', nuoc_xuat_xu: 'CN', tai_ngay: '2026-12-13' } },
+  });
+  const cs7113CnSc = cs7113Cn?.result?.structuredContent;
+  const acfta7113 = cs7113CnSc?.xuat_xu_fta?.hiep_dinh?.find((f) => f.ma_fta === 'ACFTA');
+  const rcep7113 = cs7113CnSc?.xuat_xu_fta?.hiep_dinh?.find((f) => f.ma_fta === 'RCEP');
+  const cs7113CnTxt = cs7113Cn?.result?.content?.[0]?.text || '';
+  t(
+    'tools/call plhq_chinh_sach_theo_hs ("71131190", nuoc_xuat_xu="CN", tai_ngay="2026-12-13"): đủ ACFTA Form E PSR Ch.71 + RCEP + nhãn 37/2026 + ranh giới 22/2013 & 0% thuế suất',
+    !cs7113Cn?.result?.isError
+      && cs7113CnSc?.nuoc_xuat_xu?.ma_iso2 === 'CN'
+      && cs7113CnSc?.nuoc_xuat_xu?.ten_nuoc === 'Trung Quốc'
+      && Boolean(acfta7113)
+      && acfta7113.mau_co?.includes('Form E')
+      && acfta7113.van_ban?.some((v) => v.so_hieu === '12/2019/TT-BCT')
+      && acfta7113.psr_ap_dung?.some((p) => p.ma_hs === '71' && p.cong_thuc === 'RVC(40) hoặc CTH')
+      && Boolean(rcep7113)
+      && cs7113CnSc?.luu_y_nen_nhap_khau?.ghi_nhan_hang_hoa?.van_ban?.includes('37/2026/NĐ-CP')
+      && String(cs7113CnSc?.luu_y_nen_nhap_khau?.phan_biet_pham_vi_nhom_hs || '').includes('22/2013/TT-BKHCN')
+      && Array.isArray(cs7113CnSc?.luu_y_nen_nhap_khau?.canh_bao_nen_sap_het_hieu_luc)
+      && cs7113CnTxt.includes('RVC(40) hoặc CTH')
+      && cs7113CnTxt.includes('37/2026/NĐ-CP')
+      && !/thue_suat|mfn_rate|acfta_rate/i.test(JSON.stringify(cs7113CnSc)),
+  );
+
+  const cs7113Alias = await server.xuLyYeuCau({
+    jsonrpc: '2.0',
+    id: 231,
+    method: 'tools/call',
+    params: { name: 'plhq_chinh_sach_theo_hs', arguments: { ma_hs: '71131190', nuoc_xuat_xu: 'Trung Quốc', tai_ngay: '2026-12-13' } },
+  });
+  t(
+    'tools/call plhq_chinh_sach_theo_hs: alias "Trung Quốc" chuẩn hóa về CN',
+    !cs7113Alias?.result?.isError
+      && cs7113Alias?.result?.structuredContent?.nuoc_xuat_xu?.ma_iso2 === 'CN'
+      && cs7113Alias?.result?.structuredContent?.xuat_xu_fta?.hiep_dinh?.some((f) => f.ma_fta === 'ACFTA'),
+  );
+
+  const csPvtmCn = await liveOriginServer.xuLyYeuCau({
+    jsonrpc: '2.0',
+    id: 232,
+    method: 'tools/call',
+    params: { name: 'plhq_chinh_sach_theo_hs', arguments: { ma_hs: '76041010', nuoc_xuat_xu: 'CN' } },
+  });
+  const csPvtmJp = await liveOriginServer.xuLyYeuCau({
+    jsonrpc: '2.0',
+    id: 233,
+    method: 'tools/call',
+    params: { name: 'plhq_chinh_sach_theo_hs', arguments: { ma_hs: '76041010', nuoc_xuat_xu: 'JP' } },
+  });
+  t(
+    'tools/call plhq_chinh_sach_theo_hs ("76041010"): lọc PVTM đúng theo nuoc_xuat_xu (giữ CN, loại JP)',
+    !csPvtmCn?.result?.isError
+      && !csPvtmJp?.result?.isError
+      && csPvtmCn?.result?.structuredContent?.phong_ve_thuong_mai?.some((v) => v.id === 'pvtm:er01.ad05')
+      && !csPvtmJp?.result?.structuredContent?.phong_ve_thuong_mai?.some((v) => v.id === 'pvtm:er01.ad05'),
+  );
+
+  const csBadCountry = await server.xuLyYeuCau({
+    jsonrpc: '2.0',
+    id: 234,
+    method: 'tools/call',
+    params: { name: 'plhq_chinh_sach_theo_hs', arguments: { ma_hs: '71131190', nuoc_xuat_xu: 'MA_SAI_999' } },
+  });
+  t(
+    'tools/call plhq_chinh_sach_theo_hs: nuoc_xuat_xu không hợp lệ trả isError=true + giữ tương thích ngược khi bỏ trống',
+    csBadCountry?.result?.isError === true
+      && cs3808Sc?.nuoc_xuat_xu === undefined
+      && cs3808Sc?.xuat_xu_fta === undefined
+      && cs3808Sc?.luu_y_nen_nhap_khau === undefined,
+  );
+  t(
+    'chuanHoaNuocXuatXu: phân biệt chính xác "MY" (Malaysia) và "Mỹ" (Hoa Kỳ)',
+    chuanHoaNuocXuatXu('MY')?.giaTri?.ma_iso2 === 'MY'
+      && chuanHoaNuocXuatXu('my')?.giaTri?.ma_iso2 === 'MY'
+      && chuanHoaNuocXuatXu('Mỹ')?.giaTri?.ma_iso2 === 'US',
+  );
 
   // 3f. plhq_sap_het_hieu_luc
   const sapHet = await server.xuLyYeuCau({
