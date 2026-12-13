@@ -1,0 +1,417 @@
+# Bộ 30 kịch bản lô hàng vàng kiểm thử Quý 3/2027 (ho-so-tuan-thu@1)
+# Không chứa bất kỳ dữ liệu PII khách hàng thật nào; dùng mã HS chuẩn và kịch bản nghiệp vụ XNK phổ quát.
+phien_ban: '1.9.0'
+kich_ban:
+  - id: LH-01
+    mo_ta: Mỹ phẩm nhập kinh doanh từ Hàn Quốc qua hàng không
+    dau_vao:
+      ma_hs: '33049990'
+      nuoc_xuat_xu: KR
+      muc_dich_nhap: KINH_DOANH_TIEU_THU
+      loai_hinh_to_khai: A11
+      phuong_thuc_van_tai: DUONG_HANG_KHONG
+    ky_vong:
+      trang_thai: HOAN_THANH
+      trang_thai_thong_quan: CO_GIAY_PHEP_HOAC_KIEM_TRA_TRUOC_THONG_QUAN
+      thu_tuc_phai_co: [BYT-CONG-BO-MY-PHAM]
+      kha_nang_mien_giam: KHONG_CO_MIEN_GIAM_PHU_HOP
+      so_fta_toi_thieu: 3
+      fta_phai_co: [VKFTA, AKFTA, RCEP]
+      bat_buoc_nhan_phu_tieng_viet: true
+      thuoc_phu_luc_31_2026: false
+
+  - id: LH-02
+    mo_ta: Mỹ phẩm nhập làm mẫu nghiên cứu kiểm nghiệm (Phụ lục 14-MP)
+    dau_vao:
+      ma_hs: '33049990'
+      nuoc_xuat_xu: KR
+      muc_dich_nhap: NGHIEN_CUU_THU_NGHIEM_MAU
+      loai_hinh_to_khai: H11
+      phuong_thuc_van_tai: DUONG_HANG_KHONG
+    ky_vong:
+      trang_thai: HOAN_THANH
+      trang_thai_thong_quan: DU_DIEU_KIEN_XEM_XET_MIEN_GIAM
+      mien_giam_phai_co: [NGHIEN_CUU_KIEM_NGHIEM]
+      bat_buoc_nhan_phu_tieng_viet: false
+
+  - id: LH-03
+    mo_ta: Mỹ phẩm khai loại hình H11 nhưng mục đích kinh doanh — chặn miễn oan
+    dau_vao:
+      ma_hs: '33049990'
+      nuoc_xuat_xu: JP
+      muc_dich_nhap: KINH_DOANH_TIEU_THU
+      loai_hinh_to_khai: H11
+      phuong_thuc_van_tai: DUONG_BIEN
+    ky_vong:
+      trang_thai: HOAN_THANH
+      kha_nang_mien_giam: KHONG_CO_MIEN_GIAM_PHU_HOP
+      bat_buoc_nhan_phu_tieng_viet: true
+
+  - id: LH-04
+    mo_ta: Sữa/thực phẩm công thức cho trẻ từ EU (BYT ATTP + EVFTA tự chứng nhận REX)
+    dau_vao:
+      ma_hs: '19011020'
+      nuoc_xuat_xu: EU
+      muc_dich_nhap: KINH_DOANH_TIEU_THU
+      loai_hinh_to_khai: A11
+      phuong_thuc_van_tai: DUONG_BIEN
+    ky_vong:
+      trang_thai: HOAN_THANH
+      thu_tuc_phai_co: [BYT-KIEM-TRA-ATTP-NHAP-KHAU]
+      fta_phai_co: [EVFTA]
+      bat_buoc_nhan_phu_tieng_viet: true
+
+  - id: LH-05
+    mo_ta: Sữa/chế phẩm dinh dưỡng công thức nhập SXXK từ Thái Lan — miễn ATTP Điều 13 NĐ 15 & miễn nhãn phụ M40B
+    dau_vao:
+      ma_hs: '19011020'
+      nuoc_xuat_xu: TH
+      muc_dich_nhap: GIA_CONG_SXXK
+      loai_hinh_to_khai: E31
+      phuong_thuc_van_tai: DUONG_BIEN
+    ky_vong:
+      trang_thai: HOAN_THANH
+      trang_thai_thong_quan: DU_DIEU_KIEN_XEM_XET_MIEN_GIAM
+      mien_giam_phai_co: [GIA_CONG_SXXK_SAN_XUAT_NOI_BO]
+      bat_buoc_nhan_phu_tieng_viet: false
+
+  - id: LH-06
+    mo_ta: Rượu vang nho tươi từ EU qua đường biển — ATTP BCT + QĐ 31/2026 cửa khẩu bắt buộc
+    dau_vao:
+      ma_hs: '22042111'
+      nuoc_xuat_xu: EU
+      muc_dich_nhap: KINH_DOANH_TIEU_THU
+      loai_hinh_to_khai: A11
+      phuong_thuc_van_tai: DUONG_BIEN
+    ky_vong:
+      trang_thai: HOAN_THANH
+      thu_tuc_phai_co: [BCT-KIEM-TRA-ATTP-NHAP-KHAU]
+      fta_phai_co: [EVFTA]
+      thuoc_phu_luc_31_2026: true
+      co_canh_bao_cua_khau_phu: true
+
+  - id: LH-07
+    mo_ta: Đường mía tinh luyện từ Thái Lan — hạn ngạch thuế quan + PVTM
+    dau_vao:
+      ma_hs: '17019910'
+      nuoc_xuat_xu: TH
+      muc_dich_nhap: KINH_DOANH_TIEU_THU
+      loai_hinh_to_khai: A11
+      phuong_thuc_van_tai: DUONG_BIEN
+    ky_vong:
+      trang_thai: HOAN_THANH
+      thu_tuc_phai_co: [BCT-HAN-NGACH-THUE-QUAN-VA-KIM-CUONG-THO-NK]
+      co_rui_ro_pvtm: true
+      fta_phai_co: [ATIGA, RCEP]
+
+  - id: LH-08
+    mo_ta: Điện thoại thông minh từ Trung Quốc qua đường bộ — KTCL BKHCN + chặn cửa khẩu phụ 33/2025
+    dau_vao:
+      ma_hs: '85171300'
+      nuoc_xuat_xu: CN
+      muc_dich_nhap: KINH_DOANH_TIEU_THU
+      loai_hinh_to_khai: A11
+      phuong_thuc_van_tai: DUONG_BO
+    ky_vong:
+      trang_thai: HOAN_THANH
+      thu_tuc_phai_co: [BKHCN-KTCL-HOP-QUY-HANG-NHOM-2]
+      fta_phai_co: [ACFTA, RCEP]
+      duoc_phep_cua_khau_phu_33_2025: false
+      co_canh_bao_cua_khau_phu: true
+
+  - id: LH-09
+    mo_ta: Thiết bị truyền dẫn nhập gia công từ Đài Loan — miễn KTCL Đ.86 NĐ 37, miễn nhãn phụ, 0 FTA
+    dau_vao:
+      ma_hs: '85176299'
+      nuoc_xuat_xu: TW
+      muc_dich_nhap: GIA_CONG_SXXK
+      loai_hinh_to_khai: E21
+      phuong_thuc_van_tai: DUONG_HANG_KHONG
+    ky_vong:
+      trang_thai: HOAN_THANH
+      mien_giam_phai_co: [GIA_CONG_SXXK_NGHIEN_CUU_BAO_HANH_BUU_CHINH]
+      so_fta_chinh_xac: 0
+      bat_buoc_nhan_phu_tieng_viet: false
+
+  - id: LH-10
+    mo_ta: Hàng điện tử tạm nhập triển lãm từ Hoa Kỳ — miễn KTCL & miễn cả nhãn gốc/nhãn phụ M35
+    dau_vao:
+      ma_hs: '85176299'
+      nuoc_xuat_xu: US
+      muc_dich_nhap: HOI_CHO_TRIEN_LAM_TNTX
+      loai_hinh_to_khai: G12
+      phuong_thuc_van_tai: DUONG_HANG_KHONG
+    ky_vong:
+      trang_thai: HOAN_THANH
+      mien_giam_phai_co: [TAM_NHAP_TAI_XUAT_HOI_CHO_TRIEN_LAM]
+      so_fta_chinh_xac: 0
+      bat_buoc_nhan_goc_thong_quan: false
+      bat_buoc_nhan_phu_tieng_viet: false
+
+  - id: LH-11
+    mo_ta: Máy xử lý dữ liệu an toàn thông tin mạng (84713090) — cả giấy phép ATTTM và KTCL BKHCN
+    dau_vao:
+      ma_hs: '84713090'
+      nuoc_xuat_xu: SG
+      muc_dich_nhap: KINH_DOANH_TIEU_THU
+      loai_hinh_to_khai: A11
+      phuong_thuc_van_tai: DUONG_HANG_KHONG
+    ky_vong:
+      trang_thai: HOAN_THANH
+      thu_tuc_phai_co: [BKHCN-GIAY-PHEP-NK-AN-TOAN-THONG-TIN-MANG]
+      fta_phai_co: [ATIGA, CPTPP, RCEP]
+
+  - id: LH-12
+    mo_ta: Trang thiết bị y tế từ Nhật Bản — BYT TBYT & miễn giảm Đ.46 NĐ 98 khi đã có số lưu hành
+    dau_vao:
+      ma_hs: '90189090'
+      nuoc_xuat_xu: JP
+      muc_dich_nhap: KINH_DOANH_TIEU_THU
+      loai_hinh_to_khai: A11
+      phuong_thuc_van_tai: DUONG_BIEN
+    ky_vong:
+      trang_thai: HOAN_THANH
+      thu_tuc_phai_co: [BYT-LUU-HANH-NK-THIET-BI-Y-TE]
+      mien_giam_phai_co: [DA_CO_SO_LUU_HANH_NHAP_THEO_NHU_CAU]
+      fta_phai_co: [VJEPA, CPTPP, RCEP]
+
+  - id: LH-13
+    mo_ta: TBYT nhập viện trợ nhân đạo từ Úc — miễn lưu hành Đ.24 NĐ 98 & miễn nhãn phụ M40
+    dau_vao:
+      ma_hs: '90189090'
+      nuoc_xuat_xu: AU
+      muc_dich_nhap: VIEN_TRO_NHAN_DAO_Y_TE_CA_NHAN
+      loai_hinh_to_khai: H11
+      phuong_thuc_van_tai: DUONG_HANG_KHONG
+    ky_vong:
+      trang_thai: HOAN_THANH
+      mien_giam_phai_co: [MIEN_CONG_BO_VA_MIEN_DANG_KY_LUU_HANH]
+      fta_phai_co: [AANZFTA, CPTPP, RCEP]
+      bat_buoc_nhan_phu_tieng_viet: true
+
+  - id: LH-14
+    mo_ta: Thuốc chữa bệnh phi thương mại từ Ấn Độ — BYT Thuốc & miễn <= 200 USD Đ.60 NĐ 163
+    dau_vao:
+      ma_hs: '30049099'
+      nuoc_xuat_xu: IN
+      muc_dich_nhap: VIEN_TRO_NHAN_DAO_Y_TE_CA_NHAN
+      loai_hinh_to_khai: H11
+      phuong_thuc_van_tai: DUONG_HANG_KHONG
+    ky_vong:
+      trang_thai: HOAN_THANH
+      thu_tuc_phai_co: [BYT-NHAP-KHAU-THUOC-NGUYEN-LIEU]
+      mien_giam_phai_co: [PHI_THUONG_MAI_HANH_LY_DUOI_200_USD]
+      fta_phai_co: [AIFTA]
+
+  - id: LH-15
+    mo_ta: Hương vòng diệt côn trùng gia dụng — BYT Chế phẩm diệt khuẩn & diệt côn trùng
+    dau_vao:
+      ma_hs: '38086110'
+      nuoc_xuat_xu: CN
+      muc_dich_nhap: KINH_DOANH_TIEU_THU
+      loai_hinh_to_khai: A11
+      phuong_thuc_van_tai: DUONG_BIEN
+    ky_vong:
+      trang_thai: HOAN_THANH
+      thu_tuc_phai_co: [BYT-LUU-HANH-NK-CHE-PHAM-DIET-CON-TRUNG-KHUAN]
+      can_kiem_cas: true
+
+  - id: LH-16
+    mo_ta: Táo tươi Trung Quốc qua đường bộ — KDTV và BỊ CHẶN qua cửa khẩu phụ theo TT 33/2025
+    dau_vao:
+      ma_hs: '08081000'
+      nuoc_xuat_xu: CN
+      muc_dich_nhap: KINH_DOANH_TIEU_THU
+      loai_hinh_to_khai: A11
+      phuong_thuc_van_tai: DUONG_BO
+    ky_vong:
+      trang_thai: HOAN_THANH
+      thu_tuc_phai_co: [BNNMT-KIEM-DICH-THUC-VAT-NK]
+      duoc_phep_cua_khau_phu_33_2025: false
+      canh_bao_cua_khau_phu_chua: '0801'
+
+  - id: LH-17
+    mo_ta: Nhân hạt điều Campuchia qua đường bộ — KDTV và ĐƯỢC PHÉP qua cửa khẩu phụ TT 33/2025
+    dau_vao:
+      ma_hs: '08013200'
+      nuoc_xuat_xu: KH
+      muc_dich_nhap: KINH_DOANH_TIEU_THU
+      loai_hinh_to_khai: A11
+      phuong_thuc_van_tai: DUONG_BO
+    ky_vong:
+      trang_thai: HOAN_THANH
+      thu_tuc_phai_co: [BNNMT-KIEM-DICH-THUC-VAT-NK]
+      duoc_phep_cua_khau_phu_33_2025: true
+      co_canh_bao_cua_khau_phu: false
+
+  - id: LH-18
+    mo_ta: Thóc/gạo từ Campuchia — cả KDTV BNNMT và Hạn ngạch thuế quan BCT
+    dau_vao:
+      ma_hs: '10061090'
+      nuoc_xuat_xu: KH
+      muc_dich_nhap: KINH_DOANH_TIEU_THU
+      loai_hinh_to_khai: A11
+      phuong_thuc_van_tai: DUONG_BO
+    ky_vong:
+      trang_thai: HOAN_THANH
+      thu_tuc_phai_co: [BNNMT-KIEM-DICH-THUC-VAT-NK, BCT-HAN-NGACH-THUE-QUAN-VA-KIM-CUONG-THO-NK]
+      thu_tuc_cam_co: [BNNMT-KIEM-DICH-DONG-VAT-TREN-CAN-NK]
+
+  - id: LH-19
+    mo_ta: Bò sống từ Úc — KDĐV trên cạn BNNMT (KHÔNG dính KDTV)
+    dau_vao:
+      ma_hs: '01022100'
+      nuoc_xuat_xu: AU
+      muc_dich_nhap: KINH_DOANH_TIEU_THU
+      loai_hinh_to_khai: A11
+      phuong_thuc_van_tai: DUONG_BIEN
+    ky_vong:
+      trang_thai: HOAN_THANH
+      thu_tuc_phai_co: [BNNMT-KIEM-DICH-DONG-VAT-TREN-CAN-NK]
+      thu_tuc_cam_co: [BNNMT-KIEM-DICH-THUC-VAT-NK]
+
+  - id: LH-20
+    mo_ta: Mẫu vật động vật hoang dã CITES (ngựa vằn 01012900) từ Chile — Giấy phép CITES BNNMT & Kiểm dịch động vật
+    dau_vao:
+      ma_hs: '01012900'
+      nuoc_xuat_xu: CL
+      muc_dich_nhap: KINH_DOANH_TIEU_THU
+      loai_hinh_to_khai: A11
+      phuong_thuc_van_tai: DUONG_HANG_KHONG
+    ky_vong:
+      trang_thai: HOAN_THANH
+      thu_tuc_phai_co: [BNNMT-GIAY-PHEP-CITES-VA-HO-SO-GO-NK, BNNMT-KIEM-DICH-DONG-VAT-TREN-CAN-NK]
+      fta_phai_co: [VCFTA, CPTPP]
+
+  - id: LH-21
+    mo_ta: Hóa chất công nghiệp kèm mã CAS (106-99-0 & 64-19-7) nhập sản xuất nội bộ
+    dau_vao:
+      ma_hs: '29012400'
+      nuoc_xuat_xu: KR
+      muc_dich_nhap: SAN_XUAT_NOI_BO
+      loai_hinh_to_khai: A12
+      phuong_thuc_van_tai: DUONG_BIEN
+      ma_cas_hoac_thanh_phan: ['106-99-0', '64-19-7']
+    ky_vong:
+      trang_thai: HOAN_THANH
+      thu_tuc_phai_co: [BCT-KHAI-BAO-HOA-CHAT-NSW]
+      mien_giam_phai_co: [NHAP_KHAU_PHUC_VU_SAN_XUAT_NOI_BO_KHONG_CAN_GIAY_CHUNG_NHAN_KD]
+      can_kiem_cas: true
+      cas_phai_tim_thay: true
+
+  - id: LH-22
+    mo_ta: Tiền chất/hóa chất đặc biệt Danh mục IVA (29333990) từ Anh — hóa chất BCT + UKVFTA
+    dau_vao:
+      ma_hs: '29333990'
+      nuoc_xuat_xu: GB
+      muc_dich_nhap: KINH_DOANH_TIEU_THU
+      loai_hinh_to_khai: A11
+      phuong_thuc_van_tai: DUONG_HANG_KHONG
+    ky_vong:
+      trang_thai: HOAN_THANH
+      thu_tuc_phai_co: [BCT-GIAY-PHEP-HOA-CHAT-DAC-BIET-TIEN-CHAT-CWC]
+      fta_phai_co: [UKVFTA, CPTPP]
+      can_kiem_cas: true
+
+  - id: LH-23
+    mo_ta: Quạt điện gia dụng từ Trung Quốc — hiệu suất năng lượng BCT (không dính hạn ngạch/đo lường)
+    dau_vao:
+      ma_hs: '84145199'
+      nuoc_xuat_xu: CN
+      muc_dich_nhap: KINH_DOANH_TIEU_THU
+      loai_hinh_to_khai: A11
+      phuong_thuc_van_tai: DUONG_BIEN
+    ky_vong:
+      trang_thai: HOAN_THANH
+      thu_tuc_phai_co: [BCT-HIEU-SUAT-DAN-NHAN-NANG-LUONG]
+      thu_tuc_cam_co: [BCT-HAN-NGACH-THUE-QUAN-VA-KIM-CUONG-THO-NK, BKHCN-PHE-DUYET-MAU-PHUONG-TIEN-DO]
+
+  - id: LH-24
+    mo_ta: Giấy vệ sinh/tissue công nghiệp từ Indonesia nhập SXXK — miễn KTCL Đ.86 NĐ 37
+    dau_vao:
+      ma_hs: '48181000'
+      nuoc_xuat_xu: ID
+      muc_dich_nhap: GIA_CONG_SXXK
+      loai_hinh_to_khai: E31
+      phuong_thuc_van_tai: DUONG_BIEN
+    ky_vong:
+      trang_thai: HOAN_THANH
+      thu_tuc_phai_co: [BCT-HOP-QUY-KTCL-HANG-CONG-NGHIEP-NHOM-2]
+      mien_giam_phai_co: [MIEN_KIEM_TRA_CHUNG_TRONG_GIA_CONG_SXXK_VA_MAU_ND37]
+      fta_phai_co: [ATIGA, RCEP]
+
+  - id: LH-25
+    mo_ta: Kính nổi / Vật liệu xây dựng từ Singapore — hợp quy VLXD BXD & PVTM kính nổi (nếu có)
+    dau_vao:
+      ma_hs: '25249000'
+      nuoc_xuat_xu: RU
+      muc_dich_nhap: SAN_XUAT_NOI_BO
+      loai_hinh_to_khai: A12
+      phuong_thuc_van_tai: DUONG_BIEN
+    ky_vong:
+      trang_thai: HOAN_THANH
+      thu_tuc_phai_co: [BXD-KTCL-HOP-QUY-VAT-LIEU-XAY-DUNG]
+      fta_phai_co: [VN-EAEU]
+
+  - id: LH-26
+    mo_ta: Ô tô con dưới 16 chỗ từ Thái Lan qua đường biển — Đăng kiểm BXD & Cửa khẩu nhập bắt buộc QĐ 31/2026
+    dau_vao:
+      ma_hs: '87032390'
+      nuoc_xuat_xu: TH
+      muc_dich_nhap: KINH_DOANH_TIEU_THU
+      loai_hinh_to_khai: A11
+      phuong_thuc_van_tai: DUONG_BIEN
+    ky_vong:
+      trang_thai: HOAN_THANH
+      thu_tuc_phai_co: [BXD-KTCL-ATKT-BVMT-XE-PHU-TUNG-NK]
+      thuoc_phu_luc_31_2026: true
+      co_canh_bao_cua_khau_phu: true
+
+  - id: LH-27
+    mo_ta: Bình chữa cháy (84241090) từ Trung Quốc — PCCC Bộ Công an (không dính vũ khí/pháo hoa)
+    dau_vao:
+      ma_hs: '84241090'
+      nuoc_xuat_xu: CN
+      muc_dich_nhap: KINH_DOANH_TIEU_THU
+      loai_hinh_to_khai: A11
+      phuong_thuc_van_tai: DUONG_BIEN
+    ky_vong:
+      trang_thai: HOAN_THANH
+      thu_tuc_phai_co: [BCA-KTCL-HOP-QUY-PHUONG-TIEN-PCCC-AN-NINH]
+      thu_tuc_cam_co: [BCA-GIAY-PHEP-NHAP-KHAU-CONG-CU-HO-TRO-VU-KHI, BCA-GIAY-PHEP-NHAP-KHAU-PHAO-HOA-THUOC-PHAO]
+
+  - id: LH-28
+    mo_ta: Nhôm định hình từ Trung Quốc vs Nhật Bản — đối chiếu PVTM theo xuất xứ (CN dính, JP không dính)
+    dau_vao:
+      ma_hs: '76042190'
+      nuoc_xuat_xu: CN
+      muc_dich_nhap: KINH_DOANH_TIEU_THU
+      loai_hinh_to_khai: A11
+      phuong_thuc_van_tai: DUONG_BIEN
+    ky_vong:
+      trang_thai: HOAN_THANH
+      co_rui_ro_pvtm: true
+
+  - id: LH-29
+    mo_ta: Mỹ phẩm qua CPN/TMĐT xuyên biên giới + quá cảnh C21 không đánh nhầm
+    dau_vao:
+      ma_hs: '33049990'
+      nuoc_xuat_xu: CN
+      muc_dich_nhap: BUU_CHINH_TMDT
+      loai_hinh_to_khai: H11
+      phuong_thuc_van_tai: BUU_CHINH_CHUYEN_PHAT_NHANH
+      can_nhac_tmdt: true
+    ky_vong:
+      trang_thai: HOAN_THANH
+      ap_dung_kiem_soat_tmdt_dieu_14a: true
+      bat_buoc_nhan_phu_tieng_viet: true
+
+  - id: LH-30
+    mo_ta: Ca ranh giới khi thiếu mã HS — chuyển hướng hs-code-api, tuyệt đối không đoán mã
+    dau_vao:
+      nuoc_xuat_xu: CN
+      muc_dich_nhap: KINH_DOANH_TIEU_THU
+      ten_hang_chuan_da_phan_loai: Máy biến áp lực cách điện lỏng
+    ky_vong:
+      trang_thai: CHUYEN_HUONG_HS_CODE_API
+      chuyen_huong_he_thong: hs-code-api

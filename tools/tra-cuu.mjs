@@ -8,10 +8,12 @@
 //   chinh-sach <ma_hs>
 //   sap-het-hieu-luc [--ngay 60]
 //   thay-doi [<ma_hs>] [--so-hieu <sh>] [--loai <loai>]
+//   ho-so [<ma_hs>] [--nuoc <iso2|ten>] [--muc-dich <enum>] [--loai-hinh <ma>] [--van-tai <pt>] [--cas "<ds>"]
 import { existsSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { docBanChupDist, dungBangThayDoi, locBangThayDoi, dinhDangMarkdownBangThayDoi } from './lib/bang-thay-doi.mjs';
+import { CHUAN_HO_SO_TUAN_THU, lapHoSoTuanThu, dinhDangHoSoTuanThuMarkdown } from './lib/ho-so-tuan-thu.mjs';
 import {
   GHI_NGUON_CC_BY,
   MIEN_TRU_PHAP_LY,
@@ -49,6 +51,8 @@ function inTroGiup() {
     '  chinh-sach <ma_hs>                    Tra văn bản chính sách/KTCN theo mã HS đã biết',
     '  sap-het-hieu-luc [--ngay 60]          Liệt kê văn bản sắp hết hiệu lực trong <= N ngày',
     '  thay-doi [<ma_hs>]                    Tra biến động pháp luật & bán kính ảnh hưởng (bang-thay-doi@1)',
+    '  ho-so [<ma_hs>] [tùy chọn]            Lập trọn bộ hồ sơ tuân thủ 7 phần theo lô hàng (ho-so-tuan-thu@1)',
+    '     --nuoc <CN|KR|...> --muc-dich <...> --loai-hinh <A11|E21...> --van-tai <DUONG_BIEN|...> --cas "<ds>"',
     '',
     'Cờ dùng chung:',
     '  --tai-ngay <YYYY-MM-DD>               Đối chiếu hiệu lực & lịch sử sửa đổi tại ngày cụ thể (vd ngày tờ khai)',
@@ -83,6 +87,11 @@ export function phanTichThamSoCli(argv) {
     chuThe: undefined,
     soHieu: undefined,
     loai: undefined,
+    nuoc: undefined,
+    mucDich: undefined,
+    loaiHinh: undefined,
+    vanTai: undefined,
+    cas: undefined,
     dist: undefined,
     root: undefined,
   };
@@ -130,6 +139,15 @@ export function phanTichThamSoCli(argv) {
         '--so-hieu': 'soHieu',
         '--loai': 'loai',
         '--loai-bien-dong': 'loai',
+        '--nuoc': 'nuoc',
+        '--nuoc-xuat-xu': 'nuoc',
+        '--muc-dich': 'mucDich',
+        '--muc-dich-nhap': 'mucDich',
+        '--loai-hinh': 'loaiHinh',
+        '--loai-hinh-to-khai': 'loaiHinh',
+        '--van-tai': 'vanTai',
+        '--phuong-thuc-van-tai': 'vanTai',
+        '--cas': 'cas',
         '--dist': 'dist',
         '--root': 'root',
       };
@@ -591,6 +609,34 @@ export async function chayCli(argv = process.argv.slice(2)) {
         process.stdout.write(res?.loi ? `Lỗi: ${res.loi}\n` : `${dinhDangMarkdownBangThayDoi(res)}\n`);
       }
       return res?.loi ? 1 : 0;
+    }
+
+    case 'ho-so': {
+      const maHs = rest[0] || undefined;
+      try {
+        const res = lapHoSoTuanThu(
+          {
+            ...(maHs ? { ma_hs: maHs } : {}),
+            ...(flags.nuoc ? { nuoc_xuat_xu: flags.nuoc } : {}),
+            ...(flags.mucDich ? { muc_dich_nhap: flags.mucDich } : {}),
+            ...(flags.loaiHinh ? { loai_hinh_to_khai: flags.loaiHinh } : {}),
+            ...(flags.vanTai ? { phuong_thuc_van_tai: flags.vanTai } : {}),
+            ...(flags.cas ? { ma_cas_hoac_thanh_phan: flags.cas } : {}),
+            ...(flags.taiNgay !== undefined ? { tai_ngay: flags.taiNgay } : {}),
+            ...(limitNum !== undefined ? { limit: limitNum } : {}),
+          },
+          { store, distDir: store?.dist_dir },
+        );
+        if (flags.json) {
+          process.stdout.write(`${JSON.stringify(res, null, 2)}\n`);
+        } else {
+          process.stdout.write(`${dinhDangHoSoTuanThuMarkdown(res)}\n`);
+        }
+        return res?.trang_thai === 'LOI_THAM_SO' ? 1 : 0;
+      } catch (err) {
+        process.stderr.write(`Lỗi bảo mật/ranh giới: ${err?.message || err}\n`);
+        return 1;
+      }
     }
 
     default:

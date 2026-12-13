@@ -56,16 +56,31 @@ thu_tuc:
         id_dieu: vb:34-2025-tt-byt:d:1:k:4
         so_hieu: 34/2025/TT-BYT
         dieu: '1'
+        muc_dich_ap_dung: [NGHIEN_CUU_THU_NGHIEM_MAU]
+        loai_hinh_goi_y: [H11]
+        chung_tu_chung_minh:
+          - "Đơn hàng nhập khẩu mỹ phẩm theo Phụ lục 14-MP (tối đa 10 mẫu/sản phẩm)"
+          - "Văn bản cam kết chỉ dùng nghiên cứu, kiểm nghiệm và không đưa ra lưu thông"
       - loai_mien: QUA_BIEU_QUA_TANG_DINH_MUC
         dieu_kien: "Mỹ phẩm là quà biếu, quà tặng có tổng trị giá mỗi lần nhận không vượt quá định mức hàng hóa miễn thuế nhập khẩu, làm thủ tục tại cơ quan Hải quan và không đưa ra lưu thông."
         id_dieu: vb:06-2011-tt-byt:d:35
         so_hieu: 06/2011/TT-BYT
         dieu: '35'
+        muc_dich_ap_dung: [QUA_BIEU_QUA_TANG_TAI_SAN_DI_CHUYEN, HANH_LY_CA_NHAN]
+        loai_hinh_goi_y: [H11]
+        chung_tu_chung_minh:
+          - "Hóa đơn/chứng từ chứng minh trị giá không vượt định mức miễn thuế"
+          - "Cam kết không đưa hàng hóa ra lưu thông thương mại"
       - loai_mien: HOI_CHO_TRIEN_LAM_TNTX
         dieu_kien: "Mỹ phẩm nhập khẩu để trưng bày tại hội chợ, triển lãm và các trường hợp tạm nhập tái xuất khác (thực hiện theo giấy phép tạm nhập tái xuất của Bộ Công Thương)."
         id_dieu: vb:06-2011-tt-byt:d:35
         so_hieu: 06/2011/TT-BYT
         dieu: '35'
+        muc_dich_ap_dung: [HOI_CHO_TRIEN_LAM_TNTX]
+        loai_hinh_goi_y: [G11, G12]
+        chung_tu_chung_minh:
+          - "Giấy phép tạm nhập tái xuất của Bộ Công Thương (nếu thuộc diện phải cấp phép)"
+          - "Danh mục hàng trưng bày và kế hoạch tái xuất sau triển lãm"
     danh_muc_ap_dung:
       - danh-muc/09-2024-tt-byt.csv
     so_hieu_danh_muc:
@@ -121,11 +136,21 @@ thu_tuc:
         id_dieu: vb:98-2021-nd-cp:d:46
         so_hieu: 98/2021/NĐ-CP
         dieu: '46'
+        muc_dich_ap_dung: [KINH_DOANH_TIEU_THU, BAO_HANH_SUA_CHUA_THAY_THE]
+        loai_hinh_goi_y: [A11, A12]
+        chung_tu_chung_minh:
+          - "Số lưu hành hoặc số công bố tiêu chuẩn áp dụng còn hiệu lực"
+          - "Văn bản ủy quyền của chủ sở hữu số lưu hành (nếu đơn vị nhập khẩu không phải chủ sở hữu)"
       - loai_mien: MIEN_CONG_BO_VA_MIEN_DANG_KY_LUU_HANH
         dieu_kien: "TBYT chỉ phục vụ nghiên cứu, thử nghiệm, kiểm định, kiểm nghiệm, đào tạo sử dụng/sửa chữa, viện trợ nhân đạo, hội chợ triển lãm, quà biếu tặng cơ sở y tế hoặc chữa bệnh cá nhân được miễn công bố tiêu chuẩn áp dụng và miễn đăng ký lưu hành (thực hiện cấp giấy phép nhập khẩu theo Điều 48)."
         id_dieu: vb:98-2021-nd-cp:d:24
         so_hieu: 98/2021/NĐ-CP
         dieu: '24'
+        muc_dich_ap_dung: [NGHIEN_CUU_THU_NGHIEM_MAU, VIEN_TRO_NHAN_DAO_Y_TE_CA_NHAN, HOI_CHO_TRIEN_LAM_TNTX, QUA_BIEU_QUA_TANG_TAI_SAN_DI_CHUYEN, BAO_HANH_SUA_CHUA_THAY_THE]
+        loai_hinh_goi_y: [G11, G12, G13, H11]
+        chung_tu_chung_minh:
+          - "Giấy phép nhập khẩu TBYT đặc thù theo Điều 48 Nghị định 98/2021/NĐ-CP"
+          - "Tài liệu chứng minh mục đích nghiên cứu, viện trợ, triển lãm hoặc chữa bệnh cá nhân"
     danh_muc_ap_dung:
       - danh-muc/19-2024-tt-byt.csv
       - danh-muc/24-2026-tt-byt.csv
@@ -175,16 +200,28 @@ thu_tuc:
         id_dieu: vb:15-2018-nd-cp:d:13
         so_hieu: 15/2018/NĐ-CP
         dieu: '13'
+        muc_dich_ap_dung: [KINH_DOANH_TIEU_THU]
+        loai_hinh_goi_y: [A11, A12]
+        chung_tu_chung_minh:
+          - "Giấy tiếp nhận đăng ký bản công bố sản phẩm còn hiệu lực"
       - loai_mien: GIA_CONG_SXXK_SAN_XUAT_NOI_BO
         dieu_kien: "Sản phẩm, nguyên liệu nhập khẩu chỉ dùng để sản xuất, gia công hàng xuất khẩu hoặc phục vụ sản xuất nội bộ của tổ chức, cá nhân không tiêu thụ tại thị trường trong nước được miễn tự công bố và miễn kiểm tra nhà nước về ATTP nhập khẩu."
         id_dieu: vb:15-2018-nd-cp:d:13
         so_hieu: 15/2018/NĐ-CP
         dieu: '13'
+        muc_dich_ap_dung: [GIA_CONG_SXXK, SAN_XUAT_NOI_BO]
+        loai_hinh_goi_y: [E21, E31, E41]
+        chung_tu_chung_minh:
+          - "Hợp đồng gia công hoặc định mức SXXK / tài liệu chứng minh phục vụ sản xuất nội bộ không bán ra thị trường"
       - loai_mien: HANH_LY_QUA_BIEU_TNTX_MAU_THU
         dieu_kien: "Miễn kiểm tra nhà nước đối với hàng mang theo người nhập cảnh, quà biếu tặng trong định mức miễn thuế, hàng ngoại giao, quá cảnh, chuyển khẩu, tạm nhập tái xuất, kho ngoại quan, mẫu thử nghiệm/nghiên cứu, hội chợ triển lãm."
         id_dieu: vb:15-2018-nd-cp:d:13
         so_hieu: 15/2018/NĐ-CP
         dieu: '13'
+        muc_dich_ap_dung: [HANH_LY_CA_NHAN, QUA_BIEU_QUA_TANG_TAI_SAN_DI_CHUYEN, HOI_CHO_TRIEN_LAM_TNTX, NGHIEN_CUU_THU_NGHIEM_MAU, KHO_NGOAI_QUAN_QUA_CANH]
+        loai_hinh_goi_y: [G11, G12, C21, H11]
+        chung_tu_chung_minh:
+          - "Tờ khai tạm nhập/quá cảnh hoặc chứng từ quà biếu, mẫu thử nghiệm không đưa ra tiêu thụ thương mại"
     danh_muc_ap_dung:
       - danh-muc/15-2024-tt-byt.csv
       - danh-muc/27-2026-tt-byt.csv
@@ -242,11 +279,21 @@ thu_tuc:
         id_dieu: vb:163-2025-nd-cp:d:60
         so_hieu: 163/2025/NĐ-CP
         dieu: '60'
+        muc_dich_ap_dung: [VIEN_TRO_NHAN_DAO_Y_TE_CA_NHAN, HANH_LY_CA_NHAN, QUA_BIEU_QUA_TANG_TAI_SAN_DI_CHUYEN, BUU_CHINH_TMDT]
+        loai_hinh_goi_y: [H11]
+        chung_tu_chung_minh:
+          - "Đơn thuốc điều trị cá nhân và căn cứ trị giá <= 200 USD/lần (tối đa 03 lần/năm)"
+          - "Cam kết không thuộc danh mục gây nghiện, hướng thần, tiền chất và không kinh doanh"
       - loai_mien: DUA_HANG_VE_BAO_QUAN_PHONG_DICH_NHOM_A
         dieu_kien: "Cơ sở đã nộp hồ sơ đề nghị cấp phép nhập khẩu thuốc phòng, điều trị bệnh truyền nhiễm nhóm A đã công bố dịch được đăng ký tờ khai hải quan và đưa hàng về bảo quản tại kho đạt chuẩn GSP trong thời gian chờ cấp phép."
         id_dieu: vb:163-2025-nd-cp:d:64
         so_hieu: 163/2025/NĐ-CP
         dieu: '64'
+        muc_dich_ap_dung: [VIEN_TRO_NHAN_DAO_Y_TE_CA_NHAN, KINH_DOANH_TIEU_THU]
+        loai_hinh_goi_y: [A11, A12]
+        chung_tu_chung_minh:
+          - "Phiếu tiếp nhận hồ sơ cấp phép nhập khẩu thuốc chống dịch nhóm A"
+          - "Giấy chứng nhận kho đạt chuẩn GSP và văn bản cam kết đưa hàng về bảo quản"
     danh_muc_ap_dung:
       - danh-muc/09-2024-tt-byt.csv
       - danh-muc/28-2026-tt-byt.csv
@@ -296,6 +343,10 @@ thu_tuc:
         id_dieu: null
         so_hieu: 91/2016/NĐ-CP
         dieu: '48'
+        muc_dich_ap_dung: [KINH_DOANH_TIEU_THU, SAN_XUAT_NOI_BO]
+        loai_hinh_goi_y: [A11, A12]
+        chung_tu_chung_minh:
+          - "Giấy chứng nhận đăng ký lưu hành chế phẩm còn hiệu lực"
     danh_muc_ap_dung:
       - danh-muc/16-2024-tt-byt.csv
     so_hieu_danh_muc:
@@ -348,11 +399,20 @@ thu_tuc:
         id_dieu: vb:14-2024-tt-bnnptnt:d:3
         so_hieu: 14/2024/TT-BNNPTNT
         dieu: '3'
+        muc_dich_ap_dung: [NGHIEN_CUU_THU_NGHIEM_MAU]
+        loai_hinh_goi_y: [H11]
+        chung_tu_chung_minh:
+          - "Đề cương nghiên cứu khoa học / thử nghiệm trong phòng thí nghiệm"
+          - "Giấy phép kiểm dịch thực vật nhập khẩu (chỉ miễn khâu PRA)"
       - loai_mien: LOAI_TRU_THANH_PHAM_DONG_GOI_KIN
         dieu_kien: "Thức ăn chăn nuôi nguồn gốc thực vật ở dạng thành phẩm đã đóng gói kín và ghi nhãn; nấm ở dạng muối, đông lạnh, đóng hộp, nấm men không thuộc danh mục vật thể kiểm dịch thực vật tại Điều 1."
         id_dieu: vb:14-2024-tt-bnnptnt:d:1
         so_hieu: 14/2024/TT-BNNPTNT
         dieu: '1'
+        muc_dich_ap_dung: [KINH_DOANH_TIEU_THU, SAN_XUAT_NOI_BO]
+        loai_hinh_goi_y: [A11, A12]
+        chung_tu_chung_minh:
+          - "Quy cách thành phẩm đóng gói kín và nhãn hàng hóa đúng đối tượng loại trừ tại Điều 1"
     danh_muc_ap_dung:
       - danh-muc/01-2024-tt-bnnptnt.csv
     so_hieu_danh_muc:
@@ -401,11 +461,19 @@ thu_tuc:
         id_dieu: vb:01-2026-tt-bnnmt:d:3
         so_hieu: 01/2026/TT-BNNMT
         dieu: '3'
+        muc_dich_ap_dung: [KINH_DOANH_TIEU_THU, SAN_XUAT_NOI_BO]
+        loai_hinh_goi_y: [A11, A12]
+        chung_tu_chung_minh:
+          - "Tài liệu mô tả hàng hóa đối chiếu khớp Phụ lục II Thông tư 01/2026/TT-BNNMT"
       - loai_mien: KHAI_BAO_RUT_GON_DONG_VAT_MANG_THEO_NGUOI
         dieu_kien: "Mang theo người không quá 02 con động vật để nuôi làm cảnh, sinh hoạt gia đình hoặc du lịch, công tác (không thuộc diện cấm) chỉ khai báo kiểm dịch trực tiếp tại Cơ quan kiểm dịch động vật cửa khẩu."
         id_dieu: vb:01-2026-tt-bnnmt:d:14
         so_hieu: 01/2026/TT-BNNMT
         dieu: '14'
+        muc_dich_ap_dung: [HANH_LY_CA_NHAN]
+        loai_hinh_goi_y: [H11]
+        chung_tu_chung_minh:
+          - "Giấy chứng nhận tiêm phòng/sức khỏe thú y nước xuất khẩu và khai báo trực tiếp tại cửa khẩu"
     danh_muc_ap_dung:
       - danh-muc/01-2024-tt-bnnptnt.csv
     so_hieu_danh_muc:
@@ -558,6 +626,11 @@ thu_tuc:
         id_dieu: vb:102-2020-nd-cp:d:7
         so_hieu: 102/2020/NĐ-CP
         dieu: '7'
+        muc_dich_ap_dung: [KINH_DOANH_TIEU_THU, SAN_XUAT_NOI_BO, GIA_CONG_SXXK]
+        loai_hinh_goi_y: [A11, A12, E21, E31]
+        chung_tu_chung_minh:
+          - "Bảng kê gỗ nhập khẩu Mẫu 01/02 và Bảng kê khai nguồn gốc gỗ Mẫu số 03 Phụ lục I"
+          - "Tài liệu chứng minh loài gỗ không thuộc Phụ lục CITES và vùng địa lý tích cực"
     danh_muc_ap_dung:
       - danh-muc/17-2023-tt-bnnptnt.csv
     so_hieu_danh_muc:
@@ -608,16 +681,37 @@ thu_tuc:
         id_dieu: null
         so_hieu: 37/2026/NĐ-CP
         dieu: '86'
+        muc_dich_ap_dung: [HOI_CHO_TRIEN_LAM_TNTX]
+        loai_hinh_goi_y: [G11, G12, G13]
+        chung_tu_chung_minh:
+          - "Tờ khai tạm nhập (G11/G12/G13) và hồ sơ xác nhận tham gia hội chợ/triển lãm hoặc tái xuất không tiêu thụ nội địa"
+      - loai_mien: GIA_CONG_SXXK_NGHIEN_CUU_BAO_HANH_BUU_CHINH
+        dieu_kien: "Miễn kiểm tra chất lượng đối với nguyên liệu/vật tư/hàng mẫu gia công hoặc SXXK; mẫu nghiên cứu khoa học/thử nghiệm chứng nhận hợp quy; hàng tái nhập sửa chữa/bảo hành; hàng bưu chính/CPN trong định mức miễn thuế nhập khẩu và XNK tại chỗ (khoản 1 Điều 86 Nghị định 37/2026/NĐ-CP, trừ hàng có cảnh báo mất an toàn)."
+        id_dieu: vb:37-2026-nd-cp:d:86:k:1
+        so_hieu: 37/2026/NĐ-CP
+        dieu: '86'
+        muc_dich_ap_dung: [GIA_CONG_SXXK, NGHIEN_CUU_THU_NGHIEM_MAU, BAO_HANH_SUA_CHUA_THAY_THE, BUU_CHINH_TMDT, QUA_BIEU_QUA_TANG_TAI_SAN_DI_CHUYEN, HANH_LY_CA_NHAN]
+        loai_hinh_goi_y: [E21, E31, E41, G13, H11]
+        chung_tu_chung_minh:
+          - "Hợp đồng gia công/SXXK (E21/E31), hoặc đề cương thử nghiệm mẫu, hoặc văn bản xác nhận tái nhập sửa chữa/định mức miễn thuế bưu chính"
       - loai_mien: MIEN_GIAM_KIEM_TRA_HANG_RUI_RO_CAO_NHAP_LIEN_TIEP_DAT
         dieu_kien: "Áp dụng cơ chế miễn, giảm kiểm tra nhà nước về chất lượng đối với hàng hóa nhập khẩu mức độ rủi ro cao đáp ứng điều kiện tuân thủ liên tiếp theo Điều 86 Nghị định 37/2026/NĐ-CP."
         id_dieu: null
         so_hieu: 37/2026/NĐ-CP
         dieu: '86'
+        muc_dich_ap_dung: [KINH_DOANH_TIEU_THU, SAN_XUAT_NOI_BO]
+        loai_hinh_goi_y: [A11, A12]
+        chung_tu_chung_minh:
+          - "Văn bản xác nhận miễn, giảm kiểm tra chất lượng sau các lần nhập khẩu liên tiếp đạt yêu cầu"
       - loai_mien: CHUYEN_TIEP_GIAY_HOP_QUY_DA_CAP
         dieu_kien: "Giấy chứng nhận hợp quy, Thông báo tiếp nhận bản công bố hợp quy cấp trước ngày 01/7/2026 còn hiệu lực được tiếp tục áp dụng đến hết thời hạn ghi trên giấy."
         id_dieu: vb:36-2026-tt-bkhcn:d:7
         so_hieu: 36/2026/TT-BKHCN
         dieu: '7'
+        muc_dich_ap_dung: [KINH_DOANH_TIEU_THU, SAN_XUAT_NOI_BO]
+        loai_hinh_goi_y: [A11, A12]
+        chung_tu_chung_minh:
+          - "Bản sao Giấy chứng nhận hợp quy hoặc Thông báo tiếp nhận hợp quy cấp trước 01/7/2026 còn hiệu lực"
     danh_muc_ap_dung:
       - danh-muc/36-2026-tt-bkhcn.csv
     so_hieu_danh_muc:
@@ -666,6 +760,10 @@ thu_tuc:
         id_dieu: vb:13-2018-tt-btttt:d:3
         so_hieu: 13/2018/TT-BTTTT
         dieu: '3'
+        muc_dich_ap_dung: [SAN_XUAT_NOI_BO, BAO_HANH_SUA_CHUA_THAY_THE, GIA_CONG_SXXK]
+        loai_hinh_goi_y: [A11, A12, E21, E31]
+        chung_tu_chung_minh:
+          - "Tài liệu kỹ thuật chứng minh hàng hóa là linh kiện, phụ kiện hoặc bộ phận rời không hoạt động độc lập"
     danh_muc_ap_dung:
       - danh-muc/10-2022-tt-btttt.csv
     so_hieu_danh_muc:
@@ -714,6 +812,11 @@ thu_tuc:
         id_dieu: vb:23-2026-vbhn-tt-bkhcn:d:10
         so_hieu: 23/2026/VBHN-TT-BKHCN
         dieu: '10'
+        muc_dich_ap_dung: [TAO_TAI_SAN_CO_DINH, SAN_XUAT_NOI_BO, KINH_DOANH_TIEU_THU]
+        loai_hinh_goi_y: [A11, A12]
+        chung_tu_chung_minh:
+          - "Giấy chứng nhận phù hợp OIML / tổ chức đo lường được thừa nhận hoặc hồ sơ dự án dây chuyền đồng bộ"
+          - "Văn bản cho phép sử dụng mẫu đã phê duyệt (nếu nhập theo mẫu cơ sở khác)"
     danh_muc_ap_dung: []
     so_hieu_danh_muc:
       - 2284/QĐ-BKHCN
@@ -816,6 +919,20 @@ thu_tuc:
         id_dieu: vb:26-2026-nd-cp:d:21
         so_hieu: 26/2026/NĐ-CP
         dieu: '21'
+        muc_dich_ap_dung: [KINH_DOANH_TIEU_THU, SAN_XUAT_NOI_BO, GIA_CONG_SXXK]
+        loai_hinh_goi_y: [A11, A12, E21, E31]
+        chung_tu_chung_minh:
+          - "Phiếu an toàn hóa chất (SDS) thể hiện nồng độ thành phần dưới ngưỡng 0,1% / 1% / 5% theo Điều 21 Nghị định 26/2026/NĐ-CP"
+      - loai_mien: NHAP_KHAU_PHUC_VU_SAN_XUAT_NOI_BO_KHONG_CAN_GIAY_CHUNG_NHAN_KD
+        dieu_kien: "Tổ chức, cá nhân nhập khẩu hóa chất có điều kiện phục vụ mục đích sử dụng của chính tổ chức, cá nhân đó (sản xuất nội bộ) phải công bố mục đích sử dụng trên Cơ sở dữ liệu chuyên ngành hóa chất và không cần Giấy chứng nhận đủ điều kiện sản xuất, kinh doanh hóa chất có điều kiện (khoản 3 Điều 10 Nghị định 26/2026/NĐ-CP)."
+        id_dieu: vb:26-2026-nd-cp:d:10
+        so_hieu: 26/2026/NĐ-CP
+        dieu: '10'
+        muc_dich_ap_dung: [SAN_XUAT_NOI_BO, GIA_CONG_SXXK]
+        loai_hinh_goi_y: [A12, E21, E31]
+        chung_tu_chung_minh:
+          - "Bản công bố mục đích sử dụng hóa chất trên Cơ sở dữ liệu chuyên ngành hóa chất"
+          - "Cam kết không bán thương mại ra thị trường"
     danh_muc_ap_dung:
       - danh-muc/24-2026-nd-cp-cas.csv
     so_hieu_danh_muc:
@@ -876,6 +993,10 @@ thu_tuc:
         id_dieu: vb:26-2026-nd-cp:d:21
         so_hieu: 26/2026/NĐ-CP
         dieu: '21'
+        muc_dich_ap_dung: [KINH_DOANH_TIEU_THU, SAN_XUAT_NOI_BO, GIA_CONG_SXXK, NGHIEN_CUU_THU_NGHIEM_MAU]
+        loai_hinh_goi_y: [A11, A12, E21, E31, H11]
+        chung_tu_chung_minh:
+          - "Phiếu an toàn hóa chất (SDS) / bảng thành phần hỗn hợp chứng minh nồng độ nhóm 1 < 1% hoặc nhóm 2 < 5%"
     danh_muc_ap_dung:
       - danh-muc/24-2026-nd-cp-cas.csv
       - danh-muc/33-2024-nd-cp.csv
@@ -929,6 +1050,10 @@ thu_tuc:
         id_dieu: vb:04-2017-qd-ttg:d:3
         so_hieu: 04/2017/QĐ-TTg
         dieu: '3'
+        muc_dich_ap_dung: [KINH_DOANH_TIEU_THU, SAN_XUAT_NOI_BO, TAO_TAI_SAN_CO_DINH, NGHIEN_CUU_THU_NGHIEM_MAU]
+        loai_hinh_goi_y: [A11, A12, H11]
+        chung_tu_chung_minh:
+          - "Catalogue kỹ thuật thể hiện công suất/dải thông số ngoài phạm vi bắt buộc hoặc chứng từ hàng mẫu thử nghiệm"
     danh_muc_ap_dung:
       - danh-muc/1725-qd-bct-2024.csv
     so_hieu_danh_muc:
@@ -977,11 +1102,20 @@ thu_tuc:
         id_dieu: vb:15-2018-nd-cp:d:13
         so_hieu: 15/2018/NĐ-CP
         dieu: '13'
+        muc_dich_ap_dung: [GIA_CONG_SXXK, SAN_XUAT_NOI_BO, HOI_CHO_TRIEN_LAM_TNTX, NGHIEN_CUU_THU_NGHIEM_MAU, QUA_BIEU_QUA_TANG_TAI_SAN_DI_CHUYEN, KHO_NGOAI_QUAN_QUA_CANH, HANH_LY_CA_NHAN]
+        loai_hinh_goi_y: [E21, E31, E41, G11, G12, C21, H11]
+        chung_tu_chung_minh:
+          - "Hợp đồng gia công/SXXK hoặc tài liệu sản xuất nội bộ không tiêu thụ trong nước"
+          - "Hoặc tờ khai tạm nhập/quá cảnh, chứng từ mẫu thử/quà biếu định mức miễn thuế"
       - loai_mien: LOAI_TRU_DUNG_CU_BAO_GOI_THUC_PHAM
         dieu_kien: "Danh mục kiểm tra nhà nước về ATTP thuộc Bộ Công Thương tại Thông tư 28/2026/TT-BCT không bao gồm dụng cụ, vật liệu bao gói, chứa đựng thực phẩm."
         id_dieu: vb:28-2026-tt-bct:d:1
         so_hieu: 28/2026/TT-BCT
         dieu: '1'
+        muc_dich_ap_dung: [KINH_DOANH_TIEU_THU, SAN_XUAT_NOI_BO]
+        loai_hinh_goi_y: [A11, A12]
+        chung_tu_chung_minh:
+          - "Mô tả kỹ thuật hàng hóa là bao bì/dụng cụ chứa đựng (thuộc thẩm quyền Bộ Y tế nếu có tiếp xúc trực tiếp thực phẩm)"
     danh_muc_ap_dung:
       - danh-muc/28-2026-tt-bct.csv
     so_hieu_danh_muc:
@@ -1029,6 +1163,19 @@ thu_tuc:
         id_dieu: vb:33-2026-tt-bct:d:5
         so_hieu: 33/2026/TT-BCT
         dieu: '5'
+        muc_dich_ap_dung: [KINH_DOANH_TIEU_THU, SAN_XUAT_NOI_BO]
+        loai_hinh_goi_y: [A11, A12]
+        chung_tu_chung_minh:
+          - "Giấy chứng nhận hợp quy / kết quả đánh giá sự phù hợp đã cấp trước hiệu lực Thông tư 33/2026/TT-BCT"
+      - loai_mien: MIEN_KIEM_TRA_CHUNG_TRONG_GIA_CONG_SXXK_VA_MAU_ND37
+        dieu_kien: "Miễn kiểm tra chất lượng đối với hàng hóa rủi ro cao nhập khẩu làm nguyên liệu/vật tư/mẫu để gia công, SXXK, nghiên cứu thử nghiệm hoặc bưu chính trong định mức miễn thuế theo khoản 1 Điều 86 Nghị định 37/2026/NĐ-CP (trừ trường hợp có cảnh báo mất an toàn)."
+        id_dieu: vb:37-2026-nd-cp:d:86:k:1
+        so_hieu: 37/2026/NĐ-CP
+        dieu: '86'
+        muc_dich_ap_dung: [GIA_CONG_SXXK, NGHIEN_CUU_THU_NGHIEM_MAU, HOI_CHO_TRIEN_LAM_TNTX, BUU_CHINH_TMDT]
+        loai_hinh_goi_y: [E21, E31, E41, G11, G12, H11]
+        chung_tu_chung_minh:
+          - "Hợp đồng gia công/SXXK hoặc tài liệu chứng minh mẫu thử nghiệm, triển lãm, định mức miễn thuế"
     danh_muc_ap_dung:
       - danh-muc/33-2026-tt-bct.csv
     so_hieu_danh_muc:
@@ -1124,11 +1271,19 @@ thu_tuc:
         id_dieu: vb:41-2026-tt-bxd:d:12
         so_hieu: 41/2026/TT-BXD
         dieu: '12'
+        muc_dich_ap_dung: [KINH_DOANH_TIEU_THU, SAN_XUAT_NOI_BO, TAO_TAI_SAN_CO_DINH]
+        loai_hinh_goi_y: [A11, A12]
+        chung_tu_chung_minh:
+          - "Chứng chỉ/Báo cáo thử nghiệm của tổ chức đánh giá sự phù hợp nước ngoài thuộc diện thừa nhận song phương/đa phương"
       - loai_mien: NHOM_RUI_RO_TRUNG_BINH_TU_DANH_GIA
         dieu_kien: "Vật liệu xây dựng nhóm rủi ro trung bình (Phụ lục III) được phép công bố hợp quy dựa trên kết quả tự đánh giá của tổ chức, cá nhân trên cơ sở kết quả thử nghiệm của phòng thử nghiệm được công nhận/chỉ định."
         id_dieu: vb:41-2026-tt-bxd:d:12
         so_hieu: 41/2026/TT-BXD
         dieu: '12'
+        muc_dich_ap_dung: [KINH_DOANH_TIEU_THU, SAN_XUAT_NOI_BO]
+        loai_hinh_goi_y: [A11, A12]
+        chung_tu_chung_minh:
+          - "Phiếu kết quả thử nghiệm phòng LAS-XD/ISO 17025 được chỉ định và Bản tự đánh giá hợp quy"
     danh_muc_ap_dung:
       - danh-muc/41-2026-tt-bxd.csv
     so_hieu_danh_muc:
@@ -1180,6 +1335,19 @@ thu_tuc:
         id_dieu: vb:49-2026-tt-bxd:d:7
         so_hieu: 49/2026/TT-BXD
         dieu: '7'
+        muc_dich_ap_dung: [KINH_DOANH_TIEU_THU, TAO_TAI_SAN_CO_DINH]
+        loai_hinh_goi_y: [A11, A12]
+        chung_tu_chung_minh:
+          - "Bản đăng ký kiểm tra chất lượng ATKT & BVMT đã được Cục Đăng kiểm tiếp nhận trước 01/7/2026"
+      - loai_mien: TAI_NHAP_SUA_CHUA_VA_PHU_TUNG_BAO_HANH_TRIEN_LAM
+        dieu_kien: "Đối chiếu miễn kiểm tra chất lượng theo khoản 1 Điều 86 Nghị định 37/2026/NĐ-CP đối với hàng tạm nhập triển lãm, quá cảnh hoặc tái nhập sửa chữa (lưu ý: hành lý/quà biếu miễn thuế không áp dụng miễn KTCL cho xe cơ giới, xe máy chuyên dùng, xe đạp điện)."
+        id_dieu: vb:37-2026-nd-cp:d:86:k:1
+        so_hieu: 37/2026/NĐ-CP
+        dieu: '86'
+        muc_dich_ap_dung: [HOI_CHO_TRIEN_LAM_TNTX, KHO_NGOAI_QUAN_QUA_CANH, BAO_HANH_SUA_CHUA_THAY_THE]
+        loai_hinh_goi_y: [G11, G12, G13, C21]
+        chung_tu_chung_minh:
+          - "Tờ khai tạm nhập/quá cảnh hoặc chứng từ tái nhập sửa chữa; KHÔNG áp dụng cho xe cơ giới/xe đạp điện diện quà biếu hành lý"
     danh_muc_ap_dung:
       - danh-muc/49-2026-tt-bxd.csv
     so_hieu_danh_muc:
@@ -1268,11 +1436,19 @@ thu_tuc:
         id_dieu: vb:55-2024-qh15:d:44
         so_hieu: 55/2024/QH15
         dieu: '44'
+        muc_dich_ap_dung: [KINH_DOANH_TIEU_THU, SAN_XUAT_NOI_BO, TAO_TAI_SAN_CO_DINH]
+        loai_hinh_goi_y: [A11, A12]
+        chung_tu_chung_minh:
+          - "Giấy chứng nhận/Báo cáo thử nghiệm PCCC thuộc phạm vi điều ước thừa nhận kết quả đánh giá sự phù hợp"
       - loai_mien: CHUYEN_TIEP_GIAY_CHUNG_NHAN_HOP_QUY_CON_HAN
         dieu_kien: "Giấy chứng nhận hợp quy, Thông báo tiếp nhận bản công bố hợp quy đã cấp trước ngày 01/7/2026 còn giá trị sử dụng được tiếp tục sử dụng cho đến hết thời hạn ghi trên giấy."
         id_dieu: vb:125-2026-tt-bca:d:6
         so_hieu: 125/2026/TT-BCA
         dieu: '6'
+        muc_dich_ap_dung: [KINH_DOANH_TIEU_THU, TAO_TAI_SAN_CO_DINH]
+        loai_hinh_goi_y: [A11, A12]
+        chung_tu_chung_minh:
+          - "Giấy chứng nhận hợp quy / Thông báo tiếp nhận hợp quy PCCC còn thời hạn sử dụng"
     danh_muc_ap_dung:
       - danh-muc/125-2026-tt-bca.csv
     so_hieu_danh_muc:
@@ -1316,6 +1492,10 @@ thu_tuc:
         id_dieu: vb:42-2024-qh15:d:51
         so_hieu: 42/2024/QH15
         dieu: '51'
+        muc_dich_ap_dung: [AN_NINH_QUOC_PHONG]
+        loai_hinh_goi_y: [A12]
+        chung_tu_chung_minh:
+          - "Quyết định phê duyệt/giấy phép nhập khẩu của Bộ trưởng Bộ Quốc phòng theo thẩm quyền riêng"
     danh_muc_ap_dung: []
     so_hieu_danh_muc:
       - 42/2024/QH15

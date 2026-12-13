@@ -1,11 +1,11 @@
 # Cổng MCP & CLI tra cứu pháp luật hải quan (`oz-wiki-plhq`)
 
-Kho **`oz-wiki-plhq`** cung cấp sẵn hai đường tra cứu tại máy (**0 dependency ngoài mới**, thuần Node.js `>= 20`, dùng trực tiếp gói dữ liệu máy lược đồ `1.8.0` trong `dist/` hoặc tự dựng in-memory từ `registry/`, `wiki/`, `danh-muc/`, `data/sua-doi-dieu/`, `data/doc-hieu/` khi chưa có `dist/`):
+Kho **`oz-wiki-plhq`** cung cấp sẵn hai đường tra cứu tại máy (**0 dependency ngoài mới**, thuần Node.js `>= 20`, dùng trực tiếp gói dữ liệu máy lược đồ `1.9.0` trong `dist/` hoặc tự dựng in-memory từ `registry/`, `wiki/`, `danh-muc/`, `data/sua-doi-dieu/`, `data/doc-hieu/` khi chưa có `dist/`):
 
 1. **MCP Stdio Server (`npm run mcp:server`):** máy chủ [Model Context Protocol](https://modelcontextprotocol.io/) chạy giao thức JSON-RPC 2.0 qua `stdin`/`stdout` cho **Claude Desktop**, **Antigravity**, **Cursor**, **Cổng MCP `ozplugin`** và các agent tương thích.
 2. **CLI tra cứu (`npm run tra-cuu`):** công cụ dòng lệnh cho người làm xuất nhập khẩu, kỹ sư và script tự động.
 
-> **Kiến trúc, lược đồ & mẫu tích hợp:** Xem [docs/SO-DO-HE-THONG.md](SO-DO-HE-THONG.md), [docs/tich-hop.md](tich-hop.md) và [docs/mau-tich-hop-he-sinh-thai.md](mau-tich-hop-he-sinh-thai.md) để nắm chi tiết gói **14 tệp dữ liệu** `dist/*.json` + `dist/manifest.json` (`1.8.0` / `lop-kho@1` / `bang-thay-doi@1`) và giao thức 3 bước với `hs-code-api`.
+> **Kiến trúc, lược đồ & mẫu tích hợp:** Xem [docs/SO-DO-HE-THONG.md](SO-DO-HE-THONG.md), [docs/tich-hop.md](tich-hop.md) và [docs/mau-tich-hop-he-sinh-thai.md](mau-tich-hop-he-sinh-thai.md) để nắm chi tiết gói **16 tệp dữ liệu** `dist/*.json` + `dist/manifest.json` (`1.9.0` / `lop-kho@1` / `ho-so-tuan-thu@1` / `bang-thay-doi@1`) và giao thức 3 bước với `hs-code-api`.
 
 ---
 
@@ -32,7 +32,7 @@ npm install
 ```
 
 - **Node.js `>= 20`** (`package.json` khai báo `"engines": { "node": ">=20" }`).
-- Kho có sẵn dữ liệu trong `registry/`, `wiki/`, `danh-muc/`, `data/sua-doi-dieu/`, `data/doc-hieu/`. Để tốc độ nạp nhanh nhất trên MCP server và CLI, nên dựng sẵn gói `dist/` (`1.8.0` kèm `dist/bang-thay-doi.json` và `dist/manifest.json`):
+- Kho có sẵn dữ liệu trong `registry/`, `wiki/`, `danh-muc/`, `data/sua-doi-dieu/`, `data/doc-hieu/`. Để tốc độ nạp nhanh nhất trên MCP server và CLI, nên dựng sẵn gói `dist/` (`1.9.0`, gồm 16 tệp JSON và `dist/manifest.json`):
 
 ```bash
 npm run dung
@@ -48,10 +48,10 @@ Tệp thực thi: [`tools/mcp-server.mjs`](../tools/mcp-server.mjs) (chạy tr�
 
 - **Giao thức:** JSON-RPC 2.0 trên `stdio`, tương thích chuẩn MCP (`2024-11-05` / `2025-03-26`), hỗ trợ `initialize`, `notifications/initialized`, `ping`, `tools/list`, `tools/call`, `resources/list`, `resources/read`.
 - **Đóng khung vận chuyển (stdio framing):** tự nhận diện và trả lời đúng theo định dạng client gửi — hỗ trợ cả **newline-delimited JSON** (`{...}\n`, chuẩn MCP stdio hiện hành) lẫn **`Content-Length: N\r\n\r\n<body>`** (chuẩn header LSP/MCP).
-- **Chế độ an toàn:** toàn bộ **7 tool** đều gắn `readOnlyHint: true`, chỉ đọc dữ liệu cục bộ, không sửa tệp và không gọi mạng ra ngoài.
+- **Chế độ an toàn:** toàn bộ **8 tool** đều gắn `readOnlyHint: true`, chỉ đọc dữ liệu cục bộ, không sửa tệp và không gọi mạng ra ngoài (kèm tường lửa 0-PII và chặn trường thuế/GIR của `hs-code-api`).
 - **Tùy chọn CLI của server:** hỗ trợ `--dist <thư_mục>` và `--root <thư_mục>` nếu cần trỏ tới bản chụp `dist/` hoặc bản sao kho ở vị trí khác.
 
-### Bảng 7 MCP Tools
+### Bảng 8 MCP Tools
 
 | Tên tool | Tham số | Chức năng & quy tắc đầu ra |
 |---|---|---|
@@ -62,19 +62,21 @@ Tệp thực thi: [`tools/mcp-server.mjs`](../tools/mcp-server.mjs) (chạy tr�
 | `plhq_chinh_sach_theo_hs` | `ma_hs` *(bắt buộc)*, `tai_ngay?`, `limit?` | Tra cứu thuần dữ liệu theo tiền tố mã HS 4/6/8 số **đã biết** trên `hs-index-theo-ma.json` (lọc/đánh giá hiệu lực tại `tai_ngay` nếu truyền): trả `nut_bieu` (`bieu:<ma>`), `nhom_theo_trang_thai` (`dang_ap_dung`, `cat_giam`, `het_hieu_luc_hoac_sap_co_hieu_luc`), cờ `can_kiem_cas` + `ly_do_kiem_cas`, liên kết `dieu_khoan_lien_quan[]` (`NGUYEN_VAN_NGUON_A` kèm `id`, `trang_thai_dieu`, `van`) + `dieu_khoan_ids[]` trên từng cạnh, và cảnh báo `canh_bao_ma` & `anh_xa_ahtn_cu`. Không dùng để áp mã HS mới (việc của `hs-code-api`). |
 | `plhq_sap_het_hieu_luc` | `trong_so_ngay?`, `hom_nay?` | Liệt kê các văn bản có `het_hieu_luc_tu` trong vòng `<= trong_so_ngay` ngày (mặc định `60` ngày) tính từ `hom_nay` (mặc định theo ngày `phien_ban` dữ liệu hoặc ngày hiện tại), sắp tăng dần theo ngày hết hiệu lực. |
 | `plhq_tra_thay_doi` | `ma_hs?`, `so_hieu?`, `loai_bien_dong?`, `limit?` | Tra cứu bảng biến động pháp luật (`bang-thay-doi@1`) & bán kính ảnh hưởng tới mã HS (khớp tiền tố 4/6/8 số), số hiệu văn bản (kể cả `thay_the_boi` / `bai_bo_boi` / `sua_doi_boi`), điều khoản bị sửa và thủ tục chuyên ngành bị tác động. |
+| `plhq_lap_ho_so_tuan_thu` | `ma_hs?`, `nuoc_xuat_xu?`, `muc_dich_nhap?`, `loai_hinh_to_khai?`, `phuong_thuc_van_tai?`, `tai_ngay?`, `ma_cas_hoac_thanh_phan?`, `ten_hang_chuan_da_phan_loai?`, `can_nhac_tmdt?`, `limit?` | Lập trọn bộ **7 phần** hồ sơ tuân thủ theo lô hàng (`ho-so-tuan-thu@1`, 0-PII, 0% `hs-code-api`): (1) Tóm tắt quyết định, (2) KTCN + CAS, (3) Miễn giảm theo mục đích/loại hình (chặn miễn oan `A11/A12/H11`), (4) Xuất xứ FTA/PSR + PVTM, (5) Cửa khẩu `31/2026` & `33/2025` + vận chuyển OLA/quá cảnh, (6) SHTT biên giới & nhãn phụ tiếng Việt `NĐ 37/2026`, (7) Chế tài túi tiền–danh dự & biến động `<= 30` ngày. Thiếu `ma_hs` tự trả `CHUYEN_HUONG_HS_CODE_API`. |
 
 Mỗi lời gọi `tools/call` đều trả đồng thời:
 - `content`: văn bản tiếng Việt có cấu trúc, kèm sẵn chuỗi ghi nguồn CC BY 4.0 và câu miễn trừ pháp lý.
 - `structuredContent`: đối tượng JSON có cấu trúc để agent/ứng dụng đọc lập trình chính xác.
 
-### Bảng 4 MCP Resources
+### Bảng 5 MCP Resources
 
 | URI resource | MIME type | Nội dung trả về |
 |---|---|---|
-| `plhq://meta/luoc-do` | `application/json` | Metadata phiên bản lược đồ (`1.8.0`), ngày `phien_ban`, thống kê 2 tầng điều khoản, `thong_ke.sua_doi_cap_dieu`, cờ năng lực `tinh_nang_ozplugin` (`ho_tro_tai_ngay`, `hai_tuyen_sap_co_hieu_luc`, `do_thi_sua_doi_cap_dieu`, `cong_ngoai_pham_vi`, `van_tay_sha256`, `chuan_lop_du_lieu: "lop-kho@1"`, `manifest: "dist/manifest.json"`, `bang_thay_doi: "bang-thay-doi@1"`, `nhom_chinh_sach_thuan_du_lieu`, `can_kiem_cas`, `giao_thuc_he_sinh_thai: "hs-code-api (ho-so-ma@1) <-> oz-wiki-plhq (1.8.0) <-> ozplugin"`, `tai_nguyen_quy_trinh: "plhq://huong-dan/quy-trinh-agent"`), CC BY 4.0 và ranh giới `hs-code-api`. |
+| `plhq://meta/luoc-do` | `application/json` | Metadata phiên bản lược đồ (`1.9.0`), ngày `phien_ban`, thống kê 2 tầng điều khoản, `thong_ke.sua_doi_cap_dieu`, cờ năng lực `tinh_nang_ozplugin` (`ho_tro_tai_ngay`, `hai_tuyen_sap_co_hieu_luc`, `do_thi_sua_doi_cap_dieu`, `cong_ngoai_pham_vi`, `van_tay_sha256`, `chuan_lop_du_lieu: "lop-kho@1"`, `manifest: "dist/manifest.json"`, `thu_tuc_chuyen_nganh: "thu-tuc@1"`, `bien_gioi_van_chuyen: "bien-gioi-van-chuyen@1"`, `shtt_bien_gioi: "shtt-bien-gioi@1"`, `ho_so_tuan_thu: "ho-so-tuan-thu@1"`, `bang_thay_doi: "bang-thay-doi@1"`, `nhom_chinh_sach_thuan_du_lieu`, `can_kiem_cas`, `giao_thuc_he_sinh_thai: "hs-code-api (ho-so-ma@1) <-> oz-wiki-plhq (1.9.0) <-> ozplugin"`, `tai_nguyen_quy_trinh: "plhq://huong-dan/quy-trinh-agent"`), CC BY 4.0 và ranh giới `hs-code-api`. |
 | `plhq://bao-cao/sap-het-hieu-luc` | `application/json` | Danh sách JSON các văn bản sắp hết hiệu lực trong vòng `<= 60` ngày để client chủ động rà soát trước khi áp dụng. |
 | `plhq://bao-cao/bang-thay-doi` | `application/json` | Toàn văn bảng thay đổi pháp luật kỳ phát hành gần nhất (`dist/bang-thay-doi.json`, chuẩn `bang-thay-doi@1`) để client đồng bộ hoặc lọc bán kính ảnh hưởng. |
-| `plhq://huong-dan/quy-trinh-agent` | `text/markdown` | Quy trình thao tác chuẩn cho AI Agent & `ozplugin`: dùng `tai_ngay`, quy trình 2 bước `NGUYEN_VAN_NGUON_A`, xử lý `trang_thai_dieu`, 2 tuyến `sap_co_hieu_luc`, cổng OOS, ranh giới `hs-code-api`, **giao thức liên thông 3 bước `hs-code-api` (`ho-so-ma@1`) ↔ `oz-wiki-plhq` (`1.8.0`) ↔ `ozplugin`**, và mục 8 theo dõi biến động `bang-thay-doi@1`. |
+| `plhq://danh-muc/bien-gioi-shtt` | `application/json` | Gói chuẩn `bien-gioi-van-chuyen@1` (QĐ `31/2026/QĐ-TTg`, TT `33/2025/TT-BCT`, vận chuyển OLA/quá cảnh) và `shtt-bien-gioi@1` (bảo hộ SHTT biên giới & nhãn phụ `NĐ 37/2026/NĐ-CP`). |
+| `plhq://huong-dan/quy-trinh-agent` | `text/markdown` | Quy trình thao tác chuẩn cho AI Agent & `ozplugin`: dùng `tai_ngay`, quy trình 2 bước `NGUYEN_VAN_NGUON_A`, xử lý `trang_thai_dieu`, 2 tuyến `sap_co_hieu_luc`, cổng OOS, ranh giới `hs-code-api`, **giao thức liên thông 3 bước `hs-code-api` (`ho-so-ma@1`) ↔ `oz-wiki-plhq` (`1.9.0`) ↔ `ozplugin`**, mục 8 `bang-thay-doi@1` và mục 9 `ho-so-tuan-thu@1`. |
 
 ### Cấu hình JSON mẫu (copy-paste cho Claude Desktop / Cursor / Antigravity)
 
@@ -115,6 +117,7 @@ Tệp thực thi: [`tools/tra-cuu.mjs`](../tools/tra-cuu.mjs). Có thể gọi t
 | `chinh-sach <ma_hs>` | `--tai-ngay <YYYY-MM-DD>`, `--limit <N>`, `--json` | Tra văn bản KTCN / giấy phép / cấm theo mã HS đã biết (lọc hiệu lực theo `--tai-ngay`) |
 | `sap-het-hieu-luc` | `--ngay <số_ngày>` *(hoặc `--trong-so-ngay`)*, `--hom-nay <YYYY-MM-DD>`, `--limit <N>`, `--json` | Liệt kê văn bản sắp hết hiệu lực trong `N` ngày tới (mặc định `60`) |
 | `thay-doi [<ma_hs>]` | `--so-hieu <so_hieu>`, `--loai <loai_bien_dong>`, `--limit <N>`, `--json` | Tra cứu bảng biến động `bang-thay-doi@1` và bán kính ảnh hưởng tới mã HS / văn bản / thủ tục |
+| `ho-so [<ma_hs>]` | `--nuoc <CN\|KR\|...>`, `--muc-dich <ENUM>`, `--loai-hinh <A11\|E21...>`, `--van-tai <PT>`, `--cas "<ds>"`, `--tai-ngay <YYYY-MM-DD>`, `--json` | Lập trọn bộ hồ sơ tuân thủ 7 phần theo lô hàng (`ho-so-tuan-thu@1`, 0-PII, 0% `hs-code-api`) |
 
 Cờ dùng chung cho mọi lệnh con: `--tai-ngay <YYYY-MM-DD>`, `--json`, `--limit <N>`, `--dist <thư_mục>`, `--root <thư_mục>`, `-h` / `--help`.
 
@@ -144,6 +147,9 @@ node tools/tra-cuu.mjs sap-het-hieu-luc --ngay 60 --json
 
 # 8. Tra cứu bảng thay đổi pháp luật & bán kính ảnh hưởng theo mã HS
 node tools/tra-cuu.mjs thay-doi "8517" --json
+
+# 9. Lập trọn bộ hồ sơ tuân thủ 7 phần theo lô hàng (ho-so-tuan-thu@1)
+node tools/tra-cuu.mjs ho-so "33049990" --nuoc KR --muc-dich NGHIEN_CUU_THU_NGHIEM_MAU --loai-hinh H11 --json
 ```
 
 Nếu gọi qua `npm run tra-cuu`, luôn thêm `--` trước lệnh con và cờ để `npm` chuyển nguyên tham số sang Node:

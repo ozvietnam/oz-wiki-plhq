@@ -879,3 +879,116 @@ export function traQuyTacThamDinhCo(xuatXuFta, { maQuyTac, maFta, tuKhoa } = {})
     return true;
   });
 }
+
+export const DANH_SACH_NUOC_XUAT_XU = Object.freeze([
+  { ma_iso2: 'CN', ten_nuoc: 'Trung Quốc', doi_tac: ['Trung Quốc'], aliases: ['CN', 'CHN', 'TRUNG QUOC', 'CHINA', 'TQ', 'PRC'] },
+  { ma_iso2: 'HK', ten_nuoc: 'Hồng Kông (Trung Quốc)', doi_tac: ['Hồng Kông (Trung Quốc)'], aliases: ['HK', 'HKG', 'HONG KONG', 'HONG KONG (TRUNG QUOC)'] },
+  { ma_iso2: 'KR', ten_nuoc: 'Hàn Quốc', doi_tac: ['Hàn Quốc'], aliases: ['KR', 'KOR', 'HAN QUOC', 'SOUTH KOREA', 'KOREA', 'HQ'] },
+  { ma_iso2: 'JP', ten_nuoc: 'Nhật Bản', doi_tac: ['Nhật Bản'], aliases: ['JP', 'JPN', 'NHAT BAN', 'NHAT', 'JAPAN'] },
+  { ma_iso2: 'TH', ten_nuoc: 'Thái Lan', doi_tac: ['Thái Lan'], aliases: ['TH', 'THA', 'THAI LAN', 'THAILAND'] },
+  { ma_iso2: 'SG', ten_nuoc: 'Singapore', doi_tac: ['Singapore'], aliases: ['SG', 'SGP', 'SINGAPORE', 'SING'] },
+  { ma_iso2: 'MY', ten_nuoc: 'Malaysia', doi_tac: ['Malaysia'], aliases: ['MY', 'MYS', 'MALAYSIA', 'MA LAI'] },
+  { ma_iso2: 'ID', ten_nuoc: 'Indonesia', doi_tac: ['Indonesia'], aliases: ['ID', 'IDN', 'INDONESIA', 'INDO'] },
+  { ma_iso2: 'PH', ten_nuoc: 'Philippines', doi_tac: ['Philippines'], aliases: ['PH', 'PHL', 'PHILIPPINES'] },
+  { ma_iso2: 'BN', ten_nuoc: 'Brunei', doi_tac: ['Brunei'], aliases: ['BN', 'BRN', 'BRUNEI'] },
+  { ma_iso2: 'KH', ten_nuoc: 'Campuchia', doi_tac: ['Campuchia'], aliases: ['KH', 'KHM', 'CAMPUCHIA', 'CAMBODIA'] },
+  { ma_iso2: 'LA', ten_nuoc: 'Lào', doi_tac: ['Lào'], aliases: ['LA', 'LAO', 'LAOS'] },
+  { ma_iso2: 'MM', ten_nuoc: 'Myanmar', doi_tac: ['Myanmar'], aliases: ['MM', 'MMR', 'MYANMAR'] },
+  { ma_iso2: 'AU', ten_nuoc: 'Australia', doi_tac: ['Australia'], aliases: ['AU', 'AUS', 'AUSTRALIA', 'UC'] },
+  { ma_iso2: 'NZ', ten_nuoc: 'New Zealand', doi_tac: ['New Zealand'], aliases: ['NZ', 'NZL', 'NEW ZEALAND'] },
+  { ma_iso2: 'IN', ten_nuoc: 'Ấn Độ', doi_tac: ['Ấn Độ'], aliases: ['IN', 'IND', 'AN DO', 'INDIA'] },
+  { ma_iso2: 'CL', ten_nuoc: 'Chile', doi_tac: ['Chile'], aliases: ['CL', 'CHL', 'CHILE', 'CHI LE'] },
+  { ma_iso2: 'RU', ten_nuoc: 'Liên bang Nga', doi_tac: ['Liên bang Nga'], aliases: ['RU', 'RUS', 'NGA', 'LIEN BANG NGA', 'RUSSIA'] },
+  { ma_iso2: 'BY', ten_nuoc: 'Belarus', doi_tac: ['Belarus'], aliases: ['BY', 'BLR', 'BELARUS'] },
+  { ma_iso2: 'KZ', ten_nuoc: 'Kazakhstan', doi_tac: ['Kazakhstan'], aliases: ['KZ', 'KAZ', 'KAZAKHSTAN'] },
+  { ma_iso2: 'AM', ten_nuoc: 'Armenia', doi_tac: ['Armenia'], aliases: ['AM', 'ARM', 'ARMENIA'] },
+  { ma_iso2: 'KG', ten_nuoc: 'Kyrgyzstan', doi_tac: ['Kyrgyzstan'], aliases: ['KG', 'KGZ', 'KYRGYZSTAN'] },
+  { ma_iso2: 'CA', ten_nuoc: 'Canada', doi_tac: ['Canada'], aliases: ['CA', 'CAN', 'CANADA'] },
+  { ma_iso2: 'MX', ten_nuoc: 'Mexico', doi_tac: ['Mexico'], aliases: ['MX', 'MEX', 'MEXICO'] },
+  { ma_iso2: 'PE', ten_nuoc: 'Peru', doi_tac: ['Peru'], aliases: ['PE', 'PER', 'PERU'] },
+  { ma_iso2: 'GB', ten_nuoc: 'Vương quốc Anh', doi_tac: ['Vương quốc Anh', 'Liên hiệp Vương quốc Anh và Bắc Ai-len'], aliases: ['GB', 'UK', 'GBR', 'VUONG QUOC ANH', 'ANH', 'UNITED KINGDOM', 'BRITAIN'] },
+  { ma_iso2: 'EU', ten_nuoc: 'Liên minh châu Âu (EU)', doi_tac: ['Liên minh châu Âu (27 nước thành viên)', 'Andorra', 'San Marino', 'Ceuta và Melilla'], aliases: ['EU', 'EUR', 'LIEN MINH CHAU AU', 'CHAU AU', 'EUROPEAN UNION', 'DE', 'FR', 'IT', 'NL', 'ES', 'BE', 'AT', 'PL', 'SE', 'DK', 'FI', 'IE', 'PT', 'GR', 'CZ', 'HU', 'RO', 'BG', 'HR', 'SK', 'SI', 'LT', 'LV', 'EE', 'CY', 'MT', 'LU', 'DUC', 'PHAP', 'Y', 'HA LAN', 'TAY BAN NHA'] },
+  { ma_iso2: 'CU', ten_nuoc: 'Cuba', doi_tac: ['Cuba'], aliases: ['CU', 'CUB', 'CUBA'] },
+  { ma_iso2: 'IL', ten_nuoc: 'Israel', doi_tac: ['Nhà nước Israel'], aliases: ['IL', 'ISR', 'ISRAEL', 'NHA NUOC ISRAEL'] },
+  { ma_iso2: 'AE', ten_nuoc: 'UAE', doi_tac: ['Các Tiểu vương quốc Ả-rập Thống nhất (UAE)'], aliases: ['AE', 'ARE', 'UAE', 'CAC TIEU VUONG QUOC A RAP THONG NHAT', 'CAC TIEU VUONG QUOC A-RAP THONG NHAT (UAE)'] },
+  { ma_iso2: 'US', ten_nuoc: 'Hoa Kỳ', doi_tac: [], aliases: ['US', 'USA', 'HOA KY', 'NUOC MY', 'UNITED STATES'] },
+  { ma_iso2: 'TW', ten_nuoc: 'Đài Loan', doi_tac: [], aliases: ['TW', 'TWN', 'DAI LOAN', 'TAIWAN'] },
+]);
+
+const ENTRY_HOA_KY = DANH_SACH_NUOC_XUAT_XU.find((e) => e.ma_iso2 === 'US');
+const BAN_DO_NUOC_XUAT_XU = new Map();
+for (const entry of DANH_SACH_NUOC_XUAT_XU) {
+  for (const al of entry.aliases) {
+    const k = boDau(String(al)).toLowerCase().replace(/\s+/g, ' ').trim();
+    if (k) BAN_DO_NUOC_XUAT_XU.set(k, entry);
+  }
+}
+
+/** Chuẩn hóa mã nước ISO-2 / tên nước xuất xứ sang mục cấu trúc. */
+export function chuanHoaNuocXuatXu(raw) {
+  if (raw === undefined || raw === null || raw === '') return { hopLe: true, giaTri: null };
+  if (typeof raw !== 'string') {
+    return { hopLe: false, loi: 'Tham số "nuoc_xuat_xu" phải là chuỗi (mã ISO-2 hoặc tên nước, ví dụ "CN", "Trung Quốc").' };
+  }
+  const exactNfc = raw.trim().normalize('NFC').toLowerCase().replace(/\s+/g, ' ');
+  if ((exactNfc === 'mỹ' || exactNfc === 'nước mỹ') && ENTRY_HOA_KY) {
+    return { hopLe: true, giaTri: ENTRY_HOA_KY };
+  }
+  const k = boDau(raw).toLowerCase().replace(/\s+/g, ' ').trim();
+  const entry = BAN_DO_NUOC_XUAT_XU.get(k);
+  if (!entry) {
+    return {
+      hopLe: false,
+      loi: `Không nhận diện được "nuoc_xuat_xu": "${raw}". Hỗ trợ mã ISO-2 (CN, KR, JP, TH, SG, AU, GB, EU, US, TW...) hoặc tên nước tiếng Việt.`,
+    };
+  }
+  return { hopLe: true, giaTri: entry };
+}
+
+/** Tổng hợp FTA hiệu lực & PSR áp dụng theo mã HS và nước xuất xứ. */
+export function taoXuatXuFtaTheoNuoc(ftaRaw, nx, maHs, taiNgay, store) {
+  const ftaHieuLuc = taiNgay ? locXuatXuFtaTaiNgay(ftaRaw, taiNgay, store) : ftaRaw;
+  const refDay = taiNgay || ftaHieuLuc?.phien_ban || null;
+  const doiTacSet = new Set(nx.doi_tac || []);
+  const matchingFtas = (Array.isArray(ftaHieuLuc?.hiep_dinh) ? ftaHieuLuc.hiep_dinh : []).filter((f) => {
+    if (!Array.isArray(f.doi_tac) || !f.doi_tac.some((dt) => doiTacSet.has(dt))) return false;
+    if (!taiNgay && f.het_hieu_luc_tu) {
+      return Boolean(refDay && refDay < f.het_hieu_luc_tu);
+    }
+    return true;
+  });
+
+  const psrList = traPsrTheoMaHs(ftaHieuLuc, maHs, taiNgay ? { taiNgay } : {});
+  const psrByFta = new Map();
+  for (const r of psrList) {
+    if (!psrByFta.has(r.ma_fta)) psrByFta.set(r.ma_fta, []);
+    psrByFta.get(r.ma_fta).push({
+      ma_hs: r.ma_hs,
+      cap_khop: r.cap_khop,
+      tieu_chi: r.tieu_chi,
+      cong_thuc: r.cong_thuc,
+      mo_ta_hang: r.mo_ta_hang || null,
+      phien_ban_hs: r.phien_ban_hs || null,
+      so_hieu_nguon: r.so_hieu_nguon || null,
+      ghi_chu: r.ghi_chu || null,
+    });
+  }
+
+  return {
+    chuan_fta: 'fta-psr@2',
+    nuoc_xuat_xu: nx.ten_nuoc,
+    ...(taiNgay ? { tai_ngay: taiNgay } : {}),
+    tong_hiep_dinh: matchingFtas.length,
+    hiep_dinh: matchingFtas.map((f) => ({
+      id: f.id,
+      ma_fta: f.ma_fta,
+      ten_hiep_dinh: f.ten_hiep_dinh,
+      mau_co: f.mau_co,
+      tu_chung_nhan: f.tu_chung_nhan,
+      de_minimis_mac_dinh: f.de_minimis_mac_dinh ?? null,
+      van_ban: f.van_ban || [],
+      psr_ap_dung: psrByFta.get(f.ma_fta) || [],
+      ...(f.ghi_chu_phap_ly ? { ghi_chu_phap_ly: f.ghi_chu_phap_ly } : {}),
+    })),
+  };
+}
