@@ -1,0 +1,33 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 21692/CHQ-CNTT
+so_hieu_khac:
+  - 21692/CHQ-CNTT/2026
+loai: CONG_VAN
+ten: Về việc triển khai kế hoạch làm sạch dữ liệu doanh nghiệp trên Hệ thống Đăng ký và quản lý người sử dụng (VNACCS)
+co_quan: CHQ
+ngay_ban_hanh: '2026-09-15'
+tinh_trang: CHUA_XAC_MINH
+nhanh:
+  - hai-quan/thu-tuc
+  - hai-quan/so-tay-nghiep-vu
+nguon:
+  - url: >-
+      https://luatvietnam.vn/doanh-nghiep/cong-van-21692-chq-cntt-2026-cua-cuc-hai-quan-trien-khai-ke-hoach-lam-sach-du-lieu-doanh-nghiep-458705-d6.html
+    truy_cap: '2026-12-13'
+xac_minh:
+  muc: CHUA_XAC_MINH
+  pham_vi: >-
+    Phát hiện qua yêu cầu tra cứu #1046 và radar B3 (luatvietnam.vn id 458705): Cục Hải quan ban hành ngày 15-09-2026
+    triển khai làm sạch dữ liệu người sử dụng VNACCS trên https://dksd.customs.gov.vn/client/external từ 25-09-2026.
+    Ngày 13-12-2026 cổng customs.gov.vn chặn CAPTCHA (BI_CHAN_CAPTCHA), chưa tải được bản gốc PDF bậc A để đối chiếu
+    toàn văn.
+  hieu_luc_da_doi_chieu: false
+  ngay: '2026-12-13'
+  boi: antigravity@ozvietnam
+  chan:
+    ma: THIEU_PDF_A
+    ngay: '2026-12-13'
+    viec_tiep: >-
+      Tìm PDF ký số gốc trên customs.gov.vn / mof.gov.vn khi cổng mở truy cập hoặc tra cứu trực tiếp, đối chiếu trích
+      yếu và nội dung rồi mới nâng mức NGUON_A.
+ghi_chu: 'Liên quan #1046 & kiểm kê V9 (#1129). Không dùng làm căn cứ pháp lý trước khi đối chiếu PDF bậc A.'

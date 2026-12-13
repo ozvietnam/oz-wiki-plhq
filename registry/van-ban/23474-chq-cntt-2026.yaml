@@ -1,0 +1,34 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 23474/CHQ-CNTT
+so_hieu_khac:
+  - 23474/CHQ-CNTT/2026
+loai: CONG_VAN
+ten: >-
+  Về việc tiếp tục triển khai làm sạch dữ liệu doanh nghiệp trên Hệ thống Đăng ký và quản lý người sử dụng (thời hạn
+  trước 31/12/2026)
+co_quan: CHQ
+ngay_ban_hanh: '2026-10-26'
+tinh_trang: CHUA_XAC_MINH
+nhanh:
+  - hai-quan/thu-tuc
+  - hai-quan/so-tay-nghiep-vu
+nguon:
+  - url: >-
+      https://luatvietnam.vn/doanh-nghiep/cong-van-23474-chq-cntt-2026-cua-cuc-hai-quan-ve-trien-khai-lam-sach-du-lieu-doanh-nghiep-452790-d6.html
+    truy_cap: '2026-12-13'
+xac_minh:
+  muc: CHUA_XAC_MINH
+  pham_vi: >-
+    Phát hiện qua yêu cầu tra cứu #1049 và radar B3 (luatvietnam.vn id 452790): Cục Hải quan ban hành ngày 26-10-2026
+    đôn đốc hoàn thành làm sạch dữ liệu trước 31-12-2026, cảnh báo khóa tài khoản khai báo từ 01-01-2027 nếu chưa hoàn
+    thành. Ngày 13-12-2026 customs.gov.vn chặn CAPTCHA, chưa tải được bản gốc PDF bậc A.
+  hieu_luc_da_doi_chieu: false
+  ngay: '2026-12-13'
+  boi: antigravity@ozvietnam
+  chan:
+    ma: THIEU_PDF_A
+    ngay: '2026-12-13'
+    viec_tiep: >-
+      Tìm PDF ký số gốc trên customs.gov.vn / mof.gov.vn khi cổng mở truy cập hoặc tra cứu trực tiếp, đối chiếu trích
+      yếu và nội dung rồi mới nâng mức NGUON_A.
+ghi_chu: 'Liên quan #1049 & kiểm kê V9 (#1129). Không dùng làm căn cứ pháp lý trước khi đối chiếu PDF bậc A.'

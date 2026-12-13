@@ -1,0 +1,33 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 2378/QLVH
+so_hieu_khac:
+  - 2378/QLVH/2026
+  - 2378/QLVH-CNTT
+loai: CONG_VAN
+ten: Về việc hướng dẫn doanh nghiệp tra cứu tình trạng làm sạch dữ liệu hải quan trên hệ thống VNACCS
+co_quan: CHQ
+ngay_ban_hanh: '2026-12-08'
+tinh_trang: CHUA_XAC_MINH
+nhanh:
+  - hai-quan/thu-tuc
+  - hai-quan/so-tay-nghiep-vu
+nguon:
+  - url: >-
+      https://thuvienphapluat.vn/ma-so-thue/bai-viet/cong-van-2378qlvh-2026-huong-dan-tra-cuu-tinh-trang-lam-sach-du-lieu-hai-quan-238564.html
+    truy_cap: '2026-12-13'
+xac_minh:
+  muc: CHUA_XAC_MINH
+  pham_vi: >-
+    Phát hiện qua yêu cầu tra cứu #1051 và đối chiếu chỉ mục ngày 13-12-2026: Ban CNTT & Thống kê Hải quan (Cục Hải
+    quan) ban hành ngày 08-12-2026 hướng dẫn tra cứu trạng thái làm sạch dữ liệu trước mốc 31-12-2026. Chưa tải được bản
+    gốc PDF bậc A từ cổng chính thức do customs.gov.vn chặn CAPTCHA.
+  hieu_luc_da_doi_chieu: false
+  ngay: '2026-12-13'
+  boi: antigravity@ozvietnam
+  chan:
+    ma: THIEU_PDF_A
+    ngay: '2026-12-13'
+    viec_tiep: >-
+      Tìm PDF ký số gốc trên customs.gov.vn / mof.gov.vn khi cổng mở truy cập hoặc tra cứu trực tiếp, đối chiếu trích
+      yếu và nội dung rồi mới nâng mức NGUON_A.
+ghi_chu: 'Liên quan #1051 & kiểm kê V9 (#1129). Không dùng làm căn cứ pháp lý trước khi đối chiếu PDF bậc A.'
