@@ -1,0 +1,37 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 98/2026/VBHN-NĐ-BXD
+loai: VAN_BAN_HOP_NHAT
+ten: >-
+  Văn bản hợp nhất Nghị định quy định về Danh mục hàng hóa nguy hiểm, vận chuyển hàng hóa nguy hiểm bằng phương tiện
+  thủy nội địa
+co_quan: BXD
+ngay_ban_hanh: '2026-09-30'
+hieu_luc_tu: '2026-09-30'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bxd
+  - hai-quan/kiem-tra-giam-sat
+quan_he:
+  hop_nhat:
+    - 34/2024/NĐ-CP
+    - 161/2024/NĐ-CP
+    - 105/2025/NĐ-CP
+nguon:
+  - url: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-98-2026-vbhn-nd-bxd-470638.htm
+    truy_cap: '2026-12-13'
+  - url: https://congbaocdn.chinhphu.vn/180507251028987904/2026/10/5/470638-1791200496_v1_1791201304_signed.pdf
+    truy_cap: '2026-12-13'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=219701
+    truy_cap: '2026-12-13'
+toan_van: raw/download/congbaocdn.chinhphu.vn/98-2026-vbhn-nd-bxd.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: >-
+    Đối chiếu toàn văn PDF Công báo số 535-VBHN (congbaocdn.chinhphu.vn, chữ ký số VPCP 05-10-2026) và
+    vanban.chinhphu.vn (docid=219701): ký xác thực 30-09-2026, hợp nhất NĐ 34/2024/NĐ-CP, NĐ 161/2024/NĐ-CP và NĐ
+    105/2025/NĐ-CP; có điều chỉnh bao bì hàng nguy hiểm nhập khẩu & vận chuyển trong khu vực biên giới, cửa khẩu cảng,
+    địa bàn hoạt động hải quan.
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-13'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Đáp ứng thẻ [miss] #1103.'
