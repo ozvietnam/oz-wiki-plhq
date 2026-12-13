@@ -1,6 +1,6 @@
 # Cây văn bản pháp luật XNK — 2026-12-13
 
-3550 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3551 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -3875,7 +3875,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Danh mục thuộc Bộ Khoa học và Công nghệ `kiem-tra-chuyen-nganh/bkhcn`
 
-35 văn bản, 28 chưa hết hiệu lực.
+36 văn bản, 29 chưa hết hiệu lực.
 
 - 🔵 [415/2026/NĐ-CP](../registry/van-ban/415-2026-nd-cp.yaml) — Quy định xử phạt vi phạm hành chính trong lĩnh vực khoa học và công nghệ
 - 🟢 [23/2026/VBHN-TT-BKHCN](../registry/van-ban/23-2026-vbhn-tt-bkhcn.yaml) — Quy định về đo lường đối với phương tiện đo nhóm 2
@@ -3908,6 +3908,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - ⚫ [18/2016/QĐ-TTg](../registry/van-ban/18-2016-qd-ttg.yaml) — Quy định các trường hợp cho phép nhập khẩu hàng hóa thuộc Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu _(hết hiệu lực 2026-01-08)_
 - 🟡 [08/2014/NĐ-CP](../registry/van-ban/08-2014-nd-cp.yaml) — Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Khoa học và công nghệ
 - 🟡 [28/2013/TT-BKHCN](../registry/van-ban/28-2013-tt-bkhcn.yaml) — Quy định kiểm tra nhà nước về đo lường
+- 🟢 [22/2013/TT-BKHCN](../registry/van-ban/22-2013-tt-bkhcn.yaml) — Quy định về quản lý đo lường trong kinh doanh vàng và quản lý chất lượng vàng trang sức, mỹ nghệ lưu thông trên thị trường
 - 🟡 [23/2013/TT-BKHCN](../registry/van-ban/23-2013-tt-bkhcn.yaml) — Quy định về đo lường đối với phương tiện đo nhóm 2
 - 🟡 [42/2009/QH12](../registry/van-ban/42-2009-qh12.yaml) — Luật Tần số vô tuyến điện
 - ⚫ [01/2009/TT-BKHCN](../registry/van-ban/01-2009-tt-bkhcn.yaml) — Danh mục sản phẩm, hàng hoá có khả năng gây mất an toàn thuộc trách nhiệm quản lý của Bộ KH&CN _(hết hiệu lực 2026-07-01)_

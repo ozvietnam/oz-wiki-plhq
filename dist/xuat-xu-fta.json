@@ -2011,7 +2011,7 @@
       "van": "2a531ca99ef860773dd806bcc9e7ee42ed142b854ad87048461fba8f88992e3d"
     }
   ],
-  "tong_dong_psr": 22942,
+  "tong_dong_psr": 22944,
   "psr_theo_ma": {
     "10": [
       {
@@ -10232,6 +10232,22 @@
       }
     ],
     "71": [
+      {
+        "id": "psr:acfta:71",
+        "van": "cc39403ee57ba7668f46f502683588c5821d01bcf7752f45fe808ce9ccaa3944",
+        "ma_fta": "ACFTA",
+        "ma_hs": "71",
+        "cap_ma": 2,
+        "nut_bieu": "bieu:71",
+        "tieu_chi": "RVC_HOAC_CTH",
+        "cong_thuc": "RVC(40) hoặc CTH",
+        "mo_ta_hang": "Ngọc trai tự nhiên hoặc nuôi cấy, đá quý hoặc đá bán quý, kim loại quý, kim loại được dát phủ kim loại quý, và các sản phẩm của chúng; đồ trang sức làm bằng chất liệu khác; tiền kim loại (trừ phân nhóm tại Phụ lục I)",
+        "phien_ban_hs": "HS_2017",
+        "so_hieu_nguon": "12/2019/TT-BCT",
+        "hieu_luc_tu": "2019-09-12",
+        "het_hieu_luc_tu": null,
+        "ghi_chu": "Khoản 1b Điều 7 Thông tư 12/2019/TT-BCT"
+      },
       {
         "id": "psr:ahkfta:71",
         "van": "87542edc4a75f23d866288b87accb5fa4e2b8318e36c07b31c44612ff5d88a70",
@@ -216935,6 +216951,22 @@
         "hieu_luc_tu": "2025-08-22",
         "het_hieu_luc_tu": null,
         "ghi_chu": "Phụ lục I Quy tắc cụ thể mặt hàng Thông tư 44/2025/TT-BCT (Nghị định thư thứ 2 sửa đổi AANZFTA)"
+      },
+      {
+        "id": "psr:acfta:710121",
+        "van": "6bb7912897110566984855158c21fff45144068c9f60567a40a8c6d726df087f",
+        "ma_fta": "ACFTA",
+        "ma_hs": "710121",
+        "cap_ma": 6,
+        "nut_bieu": "bieu:710121",
+        "tieu_chi": "WO",
+        "cong_thuc": "WO",
+        "mo_ta_hang": "Chưa được gia công",
+        "phien_ban_hs": "HS_2017",
+        "so_hieu_nguon": "12/2019/TT-BCT",
+        "hieu_luc_tu": "2019-09-12",
+        "het_hieu_luc_tu": null,
+        "ghi_chu": "Phụ lục I Thông tư 12/2019/TT-BCT"
       },
       {
         "id": "psr:ahkfta:710121",

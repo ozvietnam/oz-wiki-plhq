@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-13).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 6986,
+ "tong": 6989,
  "chunks": [
   {
    "chunk_id": "dong-bo-quan-diem-phan-loai#1",
@@ -68715,7 +68715,7 @@
    "loai_trang": "sources",
    "tieu_de": "TT 12/2019/TT-BCT — quy tắc xuất xứ ACFTA (ASEAN–Trung Quốc, C/O form E) — BỘ QUY TẮC ĐANG ÁP DỤNG",
    "muc": "Summary",
-   "noi_dung": "**Thông tư 12/2019/TT-BCT** (30/07/2019, hiệu lực **12/09/2019**) — **bộ quy tắc xuất xứ ACFTA đang áp dụng hôm nay** cho C/O form E (ASEAN–Trung Quốc): 4 chương 34 điều + 4 phụ lục — Phụ lục I là **quy tắc cụ thể theo mặt hàng** (CTKM/RVC) — nguồn trích dẫn cho K-check Form E. Được sửa bởi TT 10/2022/TT-BCT; thay QĐ 12/2007/QĐ-BTM + TT 36/2010/TT-BCT.",
+   "noi_dung": "**Thông tư 12/2019/TT-BCT** (30/07/2019, hiệu lực **12/09/2019**) — **bộ quy tắc xuất xứ ACFTA đang áp dụng** cho C/O mẫu E (ASEAN–Trung Quốc): 4 chương, 34 điều và 4 phụ lục — trích nguyên văn từ bản Word gốc của Bộ Công Thương (`raw/download/moit.gov.vn/12-2019-tt-bct.docx` và `12-2019-tt-bct-phu-luc-1.docx`). Được sửa đổi, bổ sung một phần bởi `10/2022/TT-BCT`; thay thế `12/2007/QĐ-BTM` và `36/2010/TT-BCT`.\n\n- **Quy tắc chung Chương 71 (kim loại quý, đồ trang sức, ngọc trai, đá quý — gồm `7113.11` trang sức bạc):** theo điểm b khoản 1 Điều 7 Thông tư `12/2019/TT-BCT`, áp dụng tiêu chí **RVC(40) hoặc CTH** (trừ phân nhóm `7101.21` ngọc trai nuôi cấy chưa được gia công quy định riêng **`WO`** tại Phụ lục I; các dòng PSR đã nạp vào `danh-muc/psr/acfta.csv`).\n- **Quy tắc De Minimis (Điều 12):** hàng hóa không thuộc Chương 50–63 được áp dụng ngưỡng không quá **10% trị giá FOB** đối với nguyên liệu không có xuất xứ không đạt tiêu chí chuyển đổi mã số hàng hóa.",
    "tags": [
     "thong-tu",
     "bct",
@@ -68724,7 +68724,7 @@
     "xuat-xu",
     "con-hieu-luc"
    ],
-   "confidence": "medium",
+   "confidence": "high",
    "van_ban_lien_quan": [
     {
      "so_hieu": "12/2019/TT-BCT",
@@ -68785,7 +68785,7 @@
     "xuat-xu",
     "con-hieu-luc"
    ],
-   "confidence": "medium",
+   "confidence": "high",
    "van_ban_lien_quan": [
     {
      "so_hieu": "49/2025/TT-BCT",
@@ -68816,8 +68816,8 @@
    "duong_dan": "wiki/sources/12-2019-tt-bct.md",
    "loai_trang": "sources",
    "tieu_de": "TT 12/2019/TT-BCT — quy tắc xuất xứ ACFTA (ASEAN–Trung Quốc, C/O form E) — BỘ QUY TẮC ĐANG ÁP DỤNG",
-   "muc": "Việc còn thiếu",
-   "noi_dung": "Toàn văn + Phụ lục I chưa tải vào raw (PDF gốc trên cổng MOIT) — điểm mù; trích quy tắc cụ thể mặt hàng cần tải trước.",
+   "muc": "Dữ liệu đã đối chiếu trong kho",
+   "noi_dung": "- Sổ đăng ký `NGUON_A`: `registry/van-ban/12-2019-tt-bct.yaml` và `data/dieu-khoan-day-du/12-2019-tt-bct.dieu.jsonl`.\n- Bảng PSR ACFTA: `danh-muc/psr/acfta.csv` (đã đối chiếu quy tắc chung Chương 71 tại Điều 7 và ngoại lệ `7101.21` từ `raw/download/moit.gov.vn/12-2019-tt-bct-phu-luc-1.docx`).",
    "tags": [
     "thong-tu",
     "bct",
@@ -68826,7 +68826,7 @@
     "xuat-xu",
     "con-hieu-luc"
    ],
-   "confidence": "medium",
+   "confidence": "high",
    "van_ban_lien_quan": [],
    "canh_bao_hieu_luc": false
   },
@@ -118988,6 +118988,119 @@
    ],
    "confidence": "high",
    "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "22-2013-tt-bkhcn#1",
+   "slug": "22-2013-tt-bkhcn",
+   "duong_dan": "wiki/sources/22-2013-tt-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 22/2013/TT-BKHCN — Quản lý đo lường trong kinh doanh vàng và chất lượng vàng trang sức, mỹ nghệ",
+   "muc": "Summary",
+   "noi_dung": "**Thông tư 22/2013/TT-BKHCN** ngày **26/09/2013** của Bộ Khoa học và Công nghệ (hiệu lực từ **01/06/2014** theo Điều 19; đăng Công báo số `773 + 774` ngày `08/11/2013`) quy định quản lý đo lường trong kinh doanh vàng và quản lý chất lượng **vàng trang sức, mỹ nghệ** lưu thông trên thị trường (gồm tổ chức, cá nhân **nhập khẩu, xuất khẩu**, sản xuất, mua, bán theo khoản 1 Điều 2).\n\n- **Phạm vi tách bạch mặt hàng (chống nhầm nhóm HS 71.13):** Thông tư này chỉ điều chỉnh **vàng trang sức, mỹ nghệ** (và sản phẩm có bọc/phủ/mạ vàng từ ngưỡng quy định tại điểm c khoản 2 Điều 7) — **không áp dụng cho đồ trang sức bằng bạc thuần (`7113.11`)**.\n- **Nghĩa vụ khi nhập khẩu & lưu thông vàng trang sức, mỹ nghệ:** Tự công bố tiêu chuẩn áp dụng (Điều 7), bảo đảm phân hạng độ tinh khiết và hàm lượng vàng theo **Bảng 3 Điều 6** (`24K` = `999‰` đến `8K` = `333‰`), ghi nhãn hàng hóa và ký hiệu (`G.P`, `G.F`, `C`, `P`), và đáp ứng yêu cầu cân đo kiểm định tại **Điều 4** (khoản 1 và khoản 3 Điều 4 đã được sửa đổi, bổ sung bởi Điều 1 [[sources/04-2026-tt-bkhcn]] có hiệu lực từ `15/04/2026`).",
+   "tags": [
+    "thong-tu",
+    "bkhcn",
+    "chat-luong",
+    "do-luong",
+    "trang-suc-vang",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "22/2013/TT-BKHCN",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2014-06-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2013-tt-bkhcn-9230.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "22-2013-tt-bkhcn#2",
+   "slug": "22-2013-tt-bkhcn",
+   "duong_dan": "wiki/sources/22-2013-tt-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 22/2013/TT-BKHCN — Quản lý đo lường trong kinh doanh vàng và chất lượng vàng trang sức, mỹ nghệ",
+   "muc": "Metadata",
+   "noi_dung": "| Thuộc tính | Giá trị theo sổ đăng ký & Công báo số `773 + 774` (`22-2013-tt-bkhcn.pdf`) |\n|---|---|\n| **Số hiệu** | `22/2013/TT-BKHCN` |\n| **Loại văn bản** | Thông tư (`THONG_TU`) |\n| **Cơ quan ban hành** | Bộ Khoa học và Công nghệ (`BKHCN`) — Thứ trưởng Trần Việt Thanh ký ngày `26/09/2013` |\n| **Ngày ban hành** | `2013-09-26` |\n| **Hiệu lực từ** | `2014-06-01` (Điều 19) |\n| **Tình trạng hiện hành** | `CON_HIEU_LUC` (khoản 1, 3 Điều 4 được sửa đổi bởi `04/2026/TT-BKHCN`) |\n| **Mức xác minh** | `NGUON_A` (`hieu_luc_da_doi_chieu: true`) — `raw/download/congbao.chinhphu.vn/22-2013-tt-bkhcn.pdf` |\n| **Tệp điều khoản nguồn A** | `data/dieu-khoan-day-du/22-2013-tt-bkhcn.dieu.jsonl` |",
+   "tags": [
+    "thong-tu",
+    "bkhcn",
+    "chat-luong",
+    "do-luong",
+    "trang-suc-vang",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "22/2013/TT-BKHCN",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2014-06-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2013-tt-bkhcn-9230.htm"
+    },
+    {
+     "so_hieu": "04/2026/TT-BKHCN",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-04-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217125"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "22-2013-tt-bkhcn#3",
+   "slug": "22-2013-tt-bkhcn",
+   "duong_dan": "wiki/sources/22-2013-tt-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 22/2013/TT-BKHCN — Quản lý đo lường trong kinh doanh vàng và chất lượng vàng trang sức, mỹ nghệ",
+   "muc": "Văn bản liên quan",
+   "noi_dung": "- [[sources/04-2026-tt-bkhcn]] — Thông tư `04/2026/TT-BKHCN` (hiệu lực `15/04/2026`), Điều 1 sửa đổi khoản 1 và khoản 3 Điều 4 Thông tư `22/2013/TT-BKHCN`.",
+   "tags": [
+    "thong-tu",
+    "bkhcn",
+    "chat-luong",
+    "do-luong",
+    "trang-suc-vang",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "04/2026/TT-BKHCN",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-04-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217125"
+    },
+    {
+     "so_hieu": "22/2013/TT-BKHCN",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2014-06-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2013-tt-bkhcn-9230.htm"
+    }
+   ],
    "canh_bao_hieu_luc": false
   },
   {

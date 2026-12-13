@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-13).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 826,
+ "tong": 827,
  "trang": [
   {
    "slug": "dong-bo-quan-diem-phan-loai",
@@ -16655,7 +16655,7 @@
    "loai_trang": "sources",
    "tieu_de": "TT 12/2019/TT-BCT — quy tắc xuất xứ ACFTA (ASEAN–Trung Quốc, C/O form E) — BỘ QUY TẮC ĐANG ÁP DỤNG",
    "created": "2026-10-21",
-   "updated": "2026-10-21",
+   "updated": "2026-12-13",
    "tags": [
     "thong-tu",
     "bct",
@@ -16664,7 +16664,7 @@
     "xuat-xu",
     "con-hieu-luc"
    ],
-   "confidence": "medium",
+   "confidence": "high",
    "so_chunks": 3,
    "van_ban_lien_quan": [
     {
@@ -30289,6 +30289,47 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?docid=213376&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "22-2013-tt-bkhcn",
+   "duong_dan": "wiki/sources/22-2013-tt-bkhcn.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 22/2013/TT-BKHCN — Quản lý đo lường trong kinh doanh vàng và chất lượng vàng trang sức, mỹ nghệ",
+   "created": "2026-12-13",
+   "updated": "2026-12-13",
+   "tags": [
+    "thong-tu",
+    "bkhcn",
+    "chat-luong",
+    "do-luong",
+    "trang-suc-vang",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 3,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "22/2013/TT-BKHCN",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2014-06-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-22-2013-tt-bkhcn-9230.htm"
+    },
+    {
+     "so_hieu": "04/2026/TT-BKHCN",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-04-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=217125"
     }
    ],
    "canh_bao_hieu_luc": false
