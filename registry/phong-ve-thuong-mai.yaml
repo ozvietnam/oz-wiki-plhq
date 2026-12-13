@@ -66,9 +66,11 @@ vu_viec:
     chuoi_quyet_dinh:
       - so_hieu: 2531/QĐ-BCT
         vai_tro: RA_SOAT_CUOI_KY
+      - so_hieu: 3316/QĐ-BCT
+        vai_tro: RA_SOAT_HANG_NAM
     ghi_chu_phap_ly: >-
       Gia hạn thêm 05 năm biện pháp CBPG đối với nhôm thanh đùn ép xuất xứ Trung Quốc từ 03/10/2024 đến hết 02/10/2029 theo QĐ 2531/QĐ-BCT;
-      giữ hiệu lực các Quyết định miễn trừ còn thời hạn (Điều 2).
+      giữ hiệu lực các Quyết định miễn trừ còn thời hạn (Điều 2). Ngày 10/12/2026, QĐ 3316/QĐ-BCT quyết định không rà soát theo đề nghị của Guangdong Golden Aluminum Co., Ltd. (thuế suất giữ nguyên).
   - ma_vu_viec: ER01.AD08
     loai_bien_phap: CHONG_BAN_PHA_GIA
     ten_mat_hang: Sản phẩm thép các-bon cán nguội (ép nguội) dạng cuộn hoặc tấm
@@ -649,6 +651,30 @@ vu_viec:
       <= 3,5 mm (C <= 1,2%, Cr >= 10,5%) xuất xứ Trung Quốc, Indonesia và Đài Loan; loại trừ sản phẩm dày > 3,5 mm, thép ghép lớp
       (clad/laminated) và sản phẩm đã phủ/mạ/tráng lớp kim loại khác (Mục 2.1.a Thông báo). Lưu ý khả năng áp thuế CBPG tạm thời và hiệu lực
       trở về trước 90 ngày nếu lượng nhập khẩu tăng đột biến (Mục 4 & Mục 5 Thông báo).
+  - ma_vu_viec: AD26
+    loai_bien_phap: CHONG_BAN_PHA_GIA
+    ten_mat_hang: Một số sản phẩm polyethylene terephthalate (PET) (hạt nhựa PET, chỉ số độ nhớt từ 78 ml/g trở lên, mật độ 1,3–1,4 g/cm3)
+    trang_thai: DANG_DIEU_TRA
+    xuat_xu_bi_ap:
+      - CN
+    ma_hs:
+      - '39076100'
+    dai_thue_suat_phan_tram:
+      toi_thieu: null
+      toi_da: null
+      ghi_chu: >-
+        Đang trong giai đoạn điều tra theo QĐ 3334/QĐ-BCT ngày 11/12/2026 (biên độ bán phá giá cáo buộc của Bên yêu cầu tại Mục 2.3 Thông
+        báo kèm theo là 30,8% — chưa có quyết định áp thuế CBPG tạm thời hay chính thức tính đến ngày 13/12/2026).
+    hieu_luc_tu: '2026-12-11'
+    het_hieu_luc_tu: null
+    mien_tru_co_ban: false
+    chuoi_quyet_dinh:
+      - so_hieu: 3334/QĐ-BCT
+        vai_tro: KHOI_XUONG
+    ghi_chu_phap_ly: >-
+      Khởi xướng điều tra áp dụng biện pháp CBPG mới từ ngày 11/12/2026 theo QĐ 3334/QĐ-BCT đối với hạt nhựa PET (dạng nguyên sinh và tái chế,
+      chỉ số độ nhớt >= 78 ml/g, mật độ 1,3–1,4 g/cm3) xuất xứ Trung Quốc thuộc mã HS 3907.61.00. Lưu ý khả năng áp thuế CBPG tạm thời và
+      hiệu lực trở về trước 90 ngày nếu lượng nhập khẩu tăng đột biến (Mục 4 & Mục 5 Thông báo).
   - ma_vu_viec: ER02.AD01
     loai_bien_phap: CHONG_BAN_PHA_GIA
     ten_mat_hang: Một số sản phẩm thép không gỉ cán nguội ở dạng cuộn hoặc dạng tấm

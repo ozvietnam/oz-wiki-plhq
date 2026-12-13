@@ -1,0 +1,43 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 88/2026/TT-BXD
+loai: THONG_TU
+ten: Ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng
+co_quan: BXD
+ngay_ban_hanh: '2026-12-09'
+hieu_luc_tu: '2027-02-01'
+tinh_trang: CHUA_CO_HIEU_LUC
+nhanh:
+  - quan-ly-ngoai-thuong/giay-phep
+quan_he:
+  huong_dan:
+    - so_hieu: 05/2017/QH14
+      pham_vi: Luật Quản lý ngoại thương
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/88-bxd.signed.pdf
+    truy_cap: '2026-12-13'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220567
+    truy_cap: '2026-12-13'
+toan_van: raw/download/datafiles.chinhphu.vn/88-2026-tt-bxd.pdf
+danh_muc_hs:
+  tep: danh-muc/88-2026-tt-bxd.csv
+  phien_ban_ahtn: AHTN_2022
+  nguon: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/88-bxd.signed.pdf
+  trich_boi: antigravity@ozvietnam
+  ngay: '2026-12-13'
+  da_doi_chieu: true
+  ghi_chu: 'Phụ lục (PDF trang 1–8): 17 dòng thuộc 2 lĩnh vực Hàng không dân dụng (nhóm 9014, 8526, 8411) và Hàng hải (nhóm 8906.90, 8501, 8544, 8408).'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (88-bxd.signed.pdf, 9 trang, SHA-256 59d575a32fb246dcae2f6926e7b59683f74d5569883aaa7d1a23f5d81332daf7) và vanban.chinhphu.vn (docid=220567): Thứ trưởng Nguyễn Xuân Sang ký ngày 09-12-2026; Điều 2 khoản 1 quy định có hiệu lực thi hành từ ngày 01-02-2027 (chưa có hiệu lực tính đến 13-12-2026); hướng dẫn Luật 05/2017/QH14 và NĐ 259/2025/NĐ-CP về kiểm soát thương mại chiến lược (NĐ 259/2025/NĐ-CP chưa có trong sổ).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-13'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Ban hành kèm theo Thông tư này Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng.
+      trang_pdf: 1
+      sha256_pdf: 59d575a32fb246dcae2f6926e7b59683f74d5569883aaa7d1a23f5d81332daf7
+    - dieu: 2
+      noi_dung: Điều 2. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành từ ngày 01 tháng 02 năm 2027. 2. Trong quá trình thực hiện Thông tư này, nếu phát sinh vướng mắc trong việc xác định hàng hóa thuộc Danh mục, thương nhân, cơ quan, tổ chức có liên quan gửi hồ sơ, tài liệu kỹ thuật liên quan về Bộ Xây dựng để xem xét, xử lý theo thẩm quyền hoặc phối hợp với cơ quan có liên quan xử lý theo quy định./.
+      trang_pdf: 1
+      sha256_pdf: 59d575a32fb246dcae2f6926e7b59683f74d5569883aaa7d1a23f5d81332daf7
