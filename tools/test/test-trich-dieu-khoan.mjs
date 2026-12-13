@@ -592,4 +592,29 @@ test('docMotTep loại bỏ khối metadata vietlaw và INCLUDEPICTURE ở tệp
   assert.ok(!outDoc.raw.includes('Tên văn bản :'), 'Không được còn metadata vietlaw trong .doc');
 });
 
+test('phanTichCacKhoiDieu chống rò quote OCR mở đầu, bắt Điều N+1 sai dấu OCR và dừng trước Nơi nhận / Phụ lục', () => {
+  const blocks = phanTichCacKhoiDieu([
+    [
+      '“nh chuyển: Căn cứ Luật Quản lý thuế ngày 13 tháng 06 năm 2019;',
+      'Chương I',
+      'QUY ĐỊNH CHUNG',
+      'Diéu 1. Pham vi diéu chinh quy định chi tiết về thủ tục khai thuế và hoàn thuế đối với hàng hóa xuất khẩu, nhập khẩu.',
+      'Dieu 2. Đối tượng áp dụng bao gồm người nộp thuế, cơ quan hải quan và tổ chức có liên quan.',
+      'Điệu 3, Hướng dẫn thời hạn nộp thuế đối với hàng hóa phải phân tích giám định trước khi thông quan.',
+      '_Điều 4. Trình tự tiếp nhận hồ sơ hoàn thuế điện tử qua hệ thống xử lý dữ liệu của cơ quan hải quan.',
+      'Nơi nhận:',
+      '- Bộ Tài chính;',
+      'Phụ lục I',
+      'Mẫu số 01: Quyết định kiểm tra tại trụ sở',
+      'Điều 1. Gia hạn thời hạn kiểm tra theo Quyết định số 01 không được lọt vào quy phạm chính.',
+    ].join('\n'),
+  ]);
+  assert.deepEqual(
+    blocks.map((b) => b.dieu),
+    [1, 2, 3, 4],
+    'Phải trích đủ Điều 1..4 dù rò dấu mở ngoặc & lỗi dấu OCR, và phải dừng trước Nơi nhận / Phụ lục',
+  );
+  assert.ok(!blocks.some((b) => b.segments.some((s) => s.text.includes('Gia hạn thời hạn kiểm tra'))));
+});
+
 console.log(`\nHoàn tất: ${passed}/${total} bài kiểm thử tools/trich-dieu-khoan.mjs PASS.`);

@@ -49,7 +49,7 @@ function writeMinimalRegistry(root, docs) {
   writeFileSync(join(regDir, 'cay-xnk.yaml'), '- id: chua-phan-loai\n  ten: Chưa phân loại\n', 'utf8');
   writeFileSync(
     join(regDir, 'co-quan.yaml'),
-    '- ky_hieu: BTC\n  ten: Bộ Tài chính\n  tinh_trang: HOAT_DONG\n- ky_hieu: BYT\n  ten: Bộ Y tế\n  tinh_trang: HOAT_DONG\n',
+    '- ky_hieu: BTC\n  ten: Bộ Tài chính\n  tinh_trang: HOAT_DONG\n- ky_hieu: BYT\n  ten: Bộ Y tế\n  tinh_trang: HOAT_DONG\n- ky_hieu: BCT\n  ten: Bộ Công Thương\n  tinh_trang: HOAT_DONG\n',
     'utf8',
   );
   writeFileSync(
@@ -224,8 +224,12 @@ try {
           so_hieu: '41/2026/TT-BCT',
           loai: 'THONG_TU',
           ten: 'Vỏ HTML không có PDF',
+          co_quan: 'BCT',
+          ngay_ban_hanh: '2026-01-01',
           tinh_trang: 'CON_HIEU_LUC',
+          nhanh: ['chua-phan-loai'],
           nguon: [{ url: 'https://congbao.chinhphu.vn/van-ban/41-2026.htm' }],
+          xac_minh: { muc: 'NGUON_A' },
         },
       },
       {
@@ -234,8 +238,12 @@ try {
           so_hieu: '42/2026/TT-BCT',
           loai: 'THONG_TU',
           ten: 'PDF bản scan',
+          co_quan: 'BCT',
+          ngay_ban_hanh: '2026-01-01',
           tinh_trang: 'CON_HIEU_LUC',
+          nhanh: ['chua-phan-loai'],
           nguon: [{ url: 'https://datafiles.chinhphu.vn/42-2026.pdf' }],
+          xac_minh: { muc: 'NGUON_A' },
         },
       },
       {
@@ -244,8 +252,12 @@ try {
           so_hieu: '43/2026/TT-BCT',
           loai: 'THONG_TU',
           ten: 'PDF vượt dung lượng',
+          co_quan: 'BCT',
+          ngay_ban_hanh: '2026-01-01',
           tinh_trang: 'CON_HIEU_LUC',
+          nhanh: ['chua-phan-loai'],
           nguon: [{ url: 'https://datafiles.chinhphu.vn/43-2026.pdf' }],
+          xac_minh: { muc: 'NGUON_A' },
         },
       },
       {
@@ -254,8 +266,12 @@ try {
           so_hieu: '44/2026/TT-BCT',
           loai: 'THONG_TU',
           ten: 'Lỗi HTTP 404',
+          co_quan: 'BCT',
+          ngay_ban_hanh: '2026-01-01',
           tinh_trang: 'CON_HIEU_LUC',
+          nhanh: ['chua-phan-loai'],
           nguon: [{ url: 'https://datafiles.chinhphu.vn/44-2026.pdf' }],
+          xac_minh: { muc: 'NGUON_A' },
         },
       },
     ]);
@@ -271,6 +287,7 @@ try {
       root: tmp,
       limit: 10,
       maxFileMb: 0.01, // 10 KB để kiểm tra QUA_DUNG_LUONG không cần tạo tệp 26 MB
+      ngayHienTai: '2026-12-13',
       _chayNap: async ({ slug, file, root }) => {
         const yamlAbs = join(root, file);
         const obj = yaml.load(readFileSync(yamlAbs, 'utf8'), { schema: yaml.CORE_SCHEMA });
@@ -289,7 +306,7 @@ try {
           mkdirSync(d, { recursive: true });
           const pdfRel = 'raw/download/datafiles.chinhphu.vn/doc-pdf-scan.pdf';
           writeFileSync(join(root, pdfRel), '%PDF-1.4\nscan', 'utf8');
-          writeFileSync(join(root, `${pdfRel}.nguon.json`), '{"loai_tep_raw":"PDF_BAN_SCAN_CAN_OCR"}', 'utf8');
+          writeFileSync(join(root, `${pdfRel}.nguon.json`), '{"loai_tep_raw":"PDF_BAN_SCAN_CAN_OCR","co_lop_chu":false}', 'utf8');
           obj.toan_van = pdfRel;
           writeFileSync(yamlAbs, yaml.dump(obj, { lineWidth: -1 }), 'utf8');
           return;
@@ -314,26 +331,76 @@ try {
     });
 
     const reasons = new Map(res.bo_qua_can_thu_cong.map((x) => [x.slug, x.ly_do]));
-    const yamlsUnchanged = Object.entries(origBytes).every(([slug, buf]) =>
-      readFileSync(join(tmp, `registry/van-ban/${slug}.yaml`)).equals(buf),
-    );
-    const rawClean = !existsSync(join(tmp, 'raw/download/congbao.chinhphu.vn/doc-vo-html.html'))
+    const voHtmlUnchanged = readFileSync(join(tmp, 'registry/van-ban/doc-vo-html.yaml')).equals(origBytes['doc-vo-html']);
+    const quaLonUnchanged = readFileSync(join(tmp, 'registry/van-ban/doc-qua-lon.yaml')).equals(origBytes['doc-qua-lon']);
+    const http404Doc = yaml.load(readFileSync(join(tmp, 'registry/van-ban/doc-http-loi.yaml'), 'utf8'), { schema: yaml.CORE_SCHEMA });
+    const scanDocAfter = yaml.load(readFileSync(join(tmp, 'registry/van-ban/doc-pdf-scan.yaml'), 'utf8'), { schema: yaml.CORE_SCHEMA });
+    const rawCleanForErrors = !existsSync(join(tmp, 'raw/download/congbao.chinhphu.vn/doc-vo-html.html'))
       && !existsSync(join(tmp, 'raw/download/congbao.chinhphu.vn/doc-vo-html.html.nguon.json'))
-      && !existsSync(join(tmp, 'raw/download/datafiles.chinhphu.vn/doc-pdf-scan.pdf'))
       && !existsSync(join(tmp, 'raw/download/datafiles.chinhphu.vn/doc-qua-lon.pdf'))
       && !existsSync(join(tmp, 'raw/download/datafiles.chinhphu.vn/partial.tmp'));
+    const scanPdfKept = existsSync(join(tmp, 'raw/download/datafiles.chinhphu.vn/doc-pdf-scan.pdf'))
+      && scanDocAfter.toan_van === 'raw/download/datafiles.chinhphu.vn/doc-pdf-scan.pdf'
+      && res.da_xu_ly.some((x) => x.slug === 'doc-pdf-scan' && x.hanh_dong === 'tai_pdf_scan_cho_ocr');
+    const discNextNight = timUngVienTuTai({ root: tmp, limit: 10, so: napSo(tmp) });
 
     t(
-      'rollback safety: VO_HTML, PDF scan, QUA_DUNG_LUONG, HTTP_LOI đều hoàn tác YAML + xóa tệp raw mới và ghi bo_qua_can_thu_cong',
-      res.da_xu_ly.length === 0
-        && res.that_bai.length === 0
+      'V4 safety: VO_HTML/QUA_DUNG_LUONG hoàn tác; HTTP 404 ghi THIEU_PDF_A; PDF scan giữ gốc vào hàng OCR; đêm sau không kẹt đầu hàng',
+      res.that_bai.length === 0
         && reasons.get('doc-vo-html') === 'VO_HTML_KHONG_PDF'
-        && reasons.get('doc-pdf-scan') === 'PDF_BAN_SCAN_CAN_OCR'
         && reasons.get('doc-qua-lon') === 'QUA_DUNG_LUONG'
-        && reasons.get('doc-http-loi') === 'HTTP_LOI'
-        && yamlsUnchanged
-        && rawClean,
-      JSON.stringify({ reasons: [...reasons.entries()], yamlsUnchanged, rawClean }),
+        && voHtmlUnchanged
+        && quaLonUnchanged
+        && rawCleanForErrors
+        && http404Doc?.xac_minh?.chan?.ma === 'THIEU_PDF_A'
+        && res.da_ghi_chan.some((c) => c.slug === 'doc-http-loi' && c.ma === 'THIEU_PDF_A')
+        && scanPdfKept
+        && !discNextNight.can_tai_toan_van.some((x) => x.slug === 'doc-http-loi' || x.slug === 'doc-pdf-scan')
+        && !discNextNight.can_trich_dieu_khoan.some((x) => x.slug === 'doc-pdf-scan'),
+      JSON.stringify({ reasons: [...reasons.entries()], da_ghi_chan: res.da_ghi_chan, da_xu_ly: res.da_xu_ly }),
+    );
+
+    // Kiểm tra thêm ca HTTP tạm thời (503/timeout): 2 đêm đầu chưa ghi chan, đêm thứ 3 ghi THIEU_PDF_A
+    const tmpNet = makeTmp('tu-tai-net-retry-');
+    writeMinimalRegistry(tmpNet, [
+      {
+        slug: 'doc-timeout',
+        data: {
+          so_hieu: '45/2026/TT-BCT',
+          loai: 'THONG_TU',
+          ten: 'Lỗi mạng tạm thời',
+          co_quan: 'BCT',
+          ngay_ban_hanh: '2026-01-01',
+          tinh_trang: 'CON_HIEU_LUC',
+          nhanh: ['chua-phan-loai'],
+          nguon: [{ url: 'https://congbao.chinhphu.vn/45-2026.pdf' }],
+          xac_minh: { muc: 'NGUON_A', hieu_luc_da_doi_chieu: true, ngay: '2026-12-01' },
+        },
+      },
+    ]);
+    const resDem1 = await chayTuTaiToanVan({
+      root: tmpNet,
+      limit: 5,
+      ngayHienTai: '2026-12-13',
+      loiTamThoiTruoc: {},
+      _chayNap: async () => { throw new Error('HTTP 503 Service Unavailable'); },
+    });
+    const resDem3 = await chayTuTaiToanVan({
+      root: tmpNet,
+      limit: 5,
+      ngayHienTai: '2026-12-13',
+      loiTamThoiTruoc: { 'doc-timeout': 2 },
+      _chayNap: async () => { throw new Error('HTTP 503 Service Unavailable'); },
+    });
+    const docTimeoutSau3 = yaml.load(readFileSync(join(tmpNet, 'registry/van-ban/doc-timeout.yaml'), 'utf8'), { schema: yaml.CORE_SCHEMA });
+    t(
+      'V4 lỗi mạng tạm thời: đêm 1 chưa ghi mã chặn (HTTP_TAM_THOI), đêm 3 ghi THIEU_PDF_A hợp lệ',
+      resDem1.da_ghi_chan.length === 0
+        && resDem1.bo_qua_can_thu_cong[0]?.ly_do === 'HTTP_TAM_THOI'
+        && resDem1.loi_tam_thoi_moi['doc-timeout'] === 1
+        && resDem3.da_ghi_chan[0]?.ma === 'THIEU_PDF_A'
+        && docTimeoutSau3?.xac_minh?.chan?.ma === 'THIEU_PDF_A',
+      JSON.stringify({ resDem1, resDem3 }),
     );
   }
 
@@ -650,6 +717,7 @@ try {
           co_quan: 'BYT',
           ngay_ban_hanh: '2026-05-28',
           tinh_trang: 'CON_HIEU_LUC',
+          nhanh: ['chua-phan-loai'],
           nguon: [{ url: 'https://datafiles.chinhphu.vn/18-vbhn-byt.pdf' }],
           xac_minh: { muc: 'NGUON_A' },
         },
@@ -671,14 +739,18 @@ try {
       _kiemTraPdf: () => ({ trang_thai: 'PDF_CO_TOAN_VAN', co_lop_chu: true, co_dieu_khoan: true }),
       docPdf: () => 'BỘ Y TẾ\nCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM\nSố: 18/VBHN-BYT\nVĂN BẢN HỢP NHẤT về quản lý mỹ phẩm. Điều 1. Phạm vi điều chỉnh. ' + 'x'.repeat(220),
     });
+    const doc1537After = yaml.load(readFileSync(join(tmpMismatch, 'registry/van-ban/1537-qd-byt-2026.yaml'), 'utf8'), { schema: yaml.CORE_SCHEMA });
     t(
-      'Regression PDF lệch số hiệu: rollback YAML, xóa PDF tải nhầm và ghi PDF_KHONG_KHOP_VAN_BAN',
+      'V4 PDF lệch số hiệu: xóa PDF tải nhầm, bỏ toan_van và ghi xac_minh.chan.ma = SO_HIEU_LECH',
       resMismatch.da_xu_ly.length === 0
-        && resMismatch.bo_qua_can_thu_cong.length === 1
-        && resMismatch.bo_qua_can_thu_cong[0].ly_do === 'PDF_KHONG_KHOP_VAN_BAN'
-        && readFileSync(join(tmpMismatch, 'registry/van-ban/1537-qd-byt-2026.yaml'), 'utf8') === yaml1537Before
-        && !existsSync(join(tmpMismatch, 'raw/download/datafiles.chinhphu.vn/1537-qd-byt.pdf')),
-      JSON.stringify(resMismatch.bo_qua_can_thu_cong),
+        && resMismatch.da_ghi_chan.length === 1
+        && resMismatch.da_ghi_chan[0].ma === 'SO_HIEU_LECH'
+        && resMismatch.da_ghi_chan[0].ly_do === 'PDF_KHONG_KHOP_VAN_BAN'
+        && doc1537After?.xac_minh?.chan?.ma === 'SO_HIEU_LECH'
+        && !doc1537After?.toan_van
+        && !existsSync(join(tmpMismatch, 'raw/download/datafiles.chinhphu.vn/1537-qd-byt.pdf'))
+        && !yaml1537Before.includes('SO_HIEU_LECH'),
+      JSON.stringify(resMismatch),
     );
 
     // Lỗi kiemTra sổ (vd hieu_luc_da_doi_chieu: true kèm chan + toan_van) -> tự rollback và ghi KIEM_TRA_SO_LOI
