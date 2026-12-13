@@ -88,6 +88,14 @@ jobs:
             gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$BRANCH" --title "$PR_TITLE" --body-file /tmp/nap-radar.md || echo "::warning::Không tạo được PR cho ${BRANCH} (commit đã được đẩy)"
           fi
           gh workflow run kiem-tra.yml --ref "$BRANCH" || echo "::warning::Không kích hoạt được workflow kiem-tra.yml"
+      - name: Cập nhật Sức khoẻ vận hành (radar-va-hieu-luc)
+        if: ${{ always() && github.event.inputs.dry_run != 'true' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -f /tmp/radar.json ]; then
+            node tools/suc-khoe.mjs --loai radar-va-hieu-luc --tu-json /tmp/radar.json --cap-nhat-issue --in-actions --exit-on-loi
+          fi
 
   canh-hieu-luc:
     runs-on: ubuntu-latest

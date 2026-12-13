@@ -21,8 +21,14 @@ jobs:
       - run: npm ci
       - run: npm test
       - name: Kéo nhu cầu từ hs-code-api
-        # Lỗi mạng không chặn báo cáo — dùng bản nhu-cau/ đã commit lần trước.
-        run: node tools/nhu-cau.mjs || echo "::warning::Không tải được bản đo hs-code-api — dùng nhu-cau/ cũ"
+        # Lỗi mạng không chặn báo cáo — dùng bản nhu-cau/ đã commit lần trước nhưng ghi nhận để báo sức khoẻ.
+        run: |
+          if node tools/nhu-cau.mjs; then
+            echo "NHU_CAU_OK=true" >> "$GITHUB_ENV"
+          else
+            echo "::warning::Không tải được bản đo hs-code-api — dùng nhu-cau/ cũ"
+            echo "NHU_CAU_OK=false" >> "$GITHUB_ENV"
+          fi
       - name: Dựng báo cáo
         run: |
           node tools/dung.mjs
@@ -54,3 +60,22 @@ jobs:
           TITLE="Báo cáo điểm mù (tự động)"
           NUM=$(gh issue list --state open --label "luong:diem-mu" --search "in:title \"$TITLE\"" --json number --jq '.[0].number')
           if [ -n "$NUM" ]; then gh issue edit "$NUM" --body-file bao-cao/diem-mu.md; else gh issue create --title "$TITLE" --label "luong:diem-mu" --body-file bao-cao/diem-mu.md; fi
+      - name: Cập nhật Sức khoẻ vận hành (bao-cao-tuan)
+        if: ${{ always() }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node -e '
+            const fs = require("fs");
+            const dm = fs.existsSync("bao-cao/diem-mu.json") ? JSON.parse(fs.readFileSync("bao-cao/diem-mu.json", "utf8")) : {};
+            const cao = Array.isArray(dm.diem) ? dm.diem.filter((x) => x.muc === "Cao").length : 0;
+            const nhuCauOk = process.env.NHU_CAU_OK !== "false";
+            fs.writeFileSync("/tmp/bao-cao-tuan.json", JSON.stringify({
+              thoi_gian: new Date().toISOString(),
+              nhu_cau_ok: nhuCauOk,
+              nhu_cau_loi: nhuCauOk ? null : "Không kéo được bản đo nhu-cau từ hs-code-api",
+              tong_diem_mu: dm.tong || 0,
+              cao
+            }));
+          '
+          node tools/suc-khoe.mjs --loai bao-cao-tuan --tu-json /tmp/bao-cao-tuan.json --cap-nhat-issue --in-actions --exit-on-loi

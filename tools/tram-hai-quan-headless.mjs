@@ -949,6 +949,7 @@ export function docThamSoCli(argv) {
     timeoutMs: TIMEOUT_HEADLESS_MS,
     json: false,
     markdown: null,
+    canhBaoActions: false,
     batBuocPlaywright: false,
     khongChanMang: false,
     root: ROOT,
@@ -958,6 +959,7 @@ export function docThamSoCli(argv) {
   for (let i = 0; i < argv.length; i += 1) {
     const a = argv[i];
     if (a === '--json') opts.json = true;
+    else if (a === '--canh-bao-actions') opts.canhBaoActions = true;
     else if (a === '--bat-buoc-playwright') opts.batBuocPlaywright = true;
     else if (a === '--khong-chan-mang') opts.khongChanMang = true;
     else if (a === '--help' || a === '-h') opts.help = true;
@@ -987,11 +989,26 @@ export function docThamSoCli(argv) {
   return opts;
 }
 
+export function taoDongCanhBaoTram(kq) {
+  const trangThai = kq?.trang_thai || 'UNKNOWN';
+  if (trangThai === 'OK') return null;
+  const ds = [...(kq?.loi_tram || []), ...(kq?.canh_bao_tram || [])]
+    .map((x) => `${x?.ma || x?.tram || 'tram'}: ${x?.loi || ''}`.trim())
+    .filter(Boolean);
+  const lyDo = ds.length ? ds.join('; ') : `Trạng thái ${trangThai}`;
+  return {
+    trang_thai: trangThai,
+    ly_do: lyDo,
+    log: `[tram-hai-quan-headless] trang_thai=${trangThai} (${lyDo})`,
+    actionsWarning: `::warning::Trạm Hải quan headless trả trạng thái ${trangThai} — ${lyDo}`,
+  };
+}
+
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   const opts = docThamSoCli(process.argv.slice(2));
   if (opts.help) {
     console.log(
-      'Cách dùng: node tools/tram-hai-quan-headless.mjs [--url <url>] [--bo-qua-json <file>] [--da-bao-json <file>] [--delay-ms 1500] [--json] [--markdown <file|->] [--bat-buoc-playwright] [--khong-chan-mang] [--root <dir>]'
+      'Cách dùng: node tools/tram-hai-quan-headless.mjs [--url <url>] [--bo-qua-json <file>] [--da-bao-json <file>] [--delay-ms 1500] [--json] [--markdown <file|->] [--canh-bao-actions] [--bat-buoc-playwright] [--khong-chan-mang] [--root <dir>]'
     );
     process.exit(0);
   }
@@ -1006,10 +1023,13 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       timeoutMs: opts.timeoutMs,
     });
 
-    if (kq.trang_thai === 'THIEU_PLAYWRIGHT') {
-      console.error(`[tram-hai-quan-headless] ${kq.canh_bao_tram[0]?.loi || 'Thiếu gói playwright'}`);
-    } else if (kq.trang_thai === 'BI_CHAN_CAPTCHA') {
-      console.error(`[tram-hai-quan-headless] ${kq.loi_tram[0]?.loi || 'Bị chặn bởi CAPTCHA — dừng ngay'}`);
+    const canhBao = taoDongCanhBaoTram(kq);
+    if (canhBao) {
+      console.error(canhBao.log);
+      if (opts.canhBaoActions) {
+        if (opts.json) console.error(canhBao.actionsWarning);
+        else console.log(canhBao.actionsWarning);
+      }
     }
 
     if (opts.markdown) {
