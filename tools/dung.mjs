@@ -13,6 +13,8 @@
 //   dist/xuat-xu-fta.json     — sổ đăng ký pháp lý xuất xứ & FTA (fta-psr@1, LUAT)
 //   dist/pvtm.json            — sổ đăng ký lá chắn phòng vệ thương mại (pvtm@1, LUAT)
 //   dist/thu-tuc.json         — đồ thị thủ tục chuyên ngành, cổng NSW, SLA & miễn giảm (thu-tuc@1, LUAT)
+//   dist/bien-gioi-van-chuyen.json — cửa khẩu nhập 31/2026, biên giới & vận chuyển hải quan (bien-gioi-van-chuyen@1, LUAT)
+//   dist/shtt-bien-gioi.json  — bảo hộ SHTT biên giới & ghi nhãn hàng hóa NĐ 37/2026 (shtt-bien-gioi@1, LUAT)
 import { writeFileSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -24,6 +26,8 @@ import { dungChinhSachMoTa } from './lib/chinh-sach-mo-ta.mjs';
 import { dungXuatXuFta } from './lib/xuat-xu-fta.mjs';
 import { dungPhongVeThuongMai } from './lib/phong-ve-thuong-mai.mjs';
 import { dungThuTucChuyenNganh } from './lib/thu-tuc-chuyen-nganh.mjs';
+import { dungBienGioiVanChuyen } from './lib/bien-gioi-van-chuyen.mjs';
+import { dungShttBienGioi } from './lib/shtt-bien-gioi.mjs';
 import { dungThucThePlhq } from './lib/thuc-the-plhq.mjs';
 import { dungDoThiPlhq } from './lib/do-thi-plhq.mjs';
 import { LOP_DU_LIEU, tinhVanTay, dungManifest } from './lib/van-tay.mjs';
@@ -205,6 +209,12 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const thuTuc = dungThuTucChuyenNganh(so, inRoot, today);
   writeFileSync(join(outRoot, 'dist', 'thu-tuc.json'), JSON.stringify(thuTuc, null, 2) + '\n');
   console.log(`dist/thu-tuc.json (${thuTuc.tong_thu_tuc} thủ tục, chuẩn ${thuTuc.chuan_thu_tuc})`);
+  const bienGioi = dungBienGioiVanChuyen(so, inRoot, today);
+  writeFileSync(join(outRoot, 'dist', 'bien-gioi-van-chuyen.json'), JSON.stringify(bienGioi, null, 2) + '\n');
+  console.log(`dist/bien-gioi-van-chuyen.json (${bienGioi.thong_ke.so_dong_hs_31_2026} mã cửa khẩu, ${bienGioi.thong_ke.so_che_do_van_chuyen} chế độ, chuẩn ${bienGioi.chuan_bien_gioi})`);
+  const shtt = dungShttBienGioi(so, inRoot, today);
+  writeFileSync(join(outRoot, 'dist', 'shtt-bien-gioi.json'), JSON.stringify(shtt, null, 2) + '\n');
+  console.log(`dist/shtt-bien-gioi.json (${shtt.thong_ke.so_quy_trinh_shtt} quy trình SHTT, chuẩn ${shtt.chuan_shtt_bien_gioi})`);
   const thucThe = dungThucThePlhq(so, inRoot, today, {
     dieuKhoanDist: dieuKhoan,
     thuTucDist: thuTuc,
@@ -264,6 +274,8 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       { ten: 'xuat-xu-fta.json', lop_du_lieu: LOP_DU_LIEU.LUAT },
       { ten: 'pvtm.json', lop_du_lieu: LOP_DU_LIEU.LUAT },
       { ten: 'thu-tuc.json', lop_du_lieu: LOP_DU_LIEU.LUAT },
+      { ten: 'bien-gioi-van-chuyen.json', lop_du_lieu: LOP_DU_LIEU.LUAT },
+      { ten: 'shtt-bien-gioi.json', lop_du_lieu: LOP_DU_LIEU.LUAT },
       { ten: 'thuc-the.json', lop_du_lieu: LOP_DU_LIEU.RUT_TU_LUAT },
       {
         ten: 'do-thi-plhq.json',

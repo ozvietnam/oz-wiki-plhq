@@ -1030,7 +1030,7 @@ function taoThongTinLuocDo(store) {
       can_kiem_cas: true,
       thu_tuc_chuyen_nganh: 'thu-tuc@1',
       bang_thay_doi: 'bang-thay-doi@1',
-      giao_thuc_he_sinh_thai: 'hs-code-api (ho-so-ma@1) <-> oz-wiki-plhq (1.8.0) <-> ozplugin',
+      giao_thuc_he_sinh_thai: 'hs-code-api (ho-so-ma@1) <-> oz-wiki-plhq (1.9.0) <-> ozplugin',
       tai_nguyen_quy_trinh: 'plhq://huong-dan/quy-trinh-agent',
     },
     ranh_gioi_hs_code_api: CHI_DAN_RANH_GIOI_HS,

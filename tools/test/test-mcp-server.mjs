@@ -710,7 +710,7 @@ try {
       && metaJson.tinh_nang_ozplugin?.nhom_chinh_sach_thuan_du_lieu === true
       && metaJson.tinh_nang_ozplugin?.can_kiem_cas === true
       && metaJson.tinh_nang_ozplugin?.bang_thay_doi === 'bang-thay-doi@1'
-      && metaJson.tinh_nang_ozplugin?.giao_thuc_he_sinh_thai === 'hs-code-api (ho-so-ma@1) <-> oz-wiki-plhq (1.8.0) <-> ozplugin'
+      && metaJson.tinh_nang_ozplugin?.giao_thuc_he_sinh_thai === 'hs-code-api (ho-so-ma@1) <-> oz-wiki-plhq (1.9.0) <-> ozplugin'
       && metaJson.tinh_nang_ozplugin?.tai_nguyen_quy_trinh === 'plhq://huong-dan/quy-trinh-agent'
       && metaJson.ghi_nguon === GHI_NGUON_CC_BY
       && String(metaJson.ranh_gioi_hs_code_api || '').includes('hs-code-api'),

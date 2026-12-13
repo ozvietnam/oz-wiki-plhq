@@ -8,6 +8,24 @@ hieu_luc_tu: '2025-07-01'
 tinh_trang: CON_HIEU_LUC
 nhanh:
   - hai-quan/luat-khung
+  - hai-quan/thu-tuc
+  - thue/luat-thue
+  - thue/mien-giam-hoan
+  - thue/thue-noi-dia-khau-nk
+quan_he:
+  sua_doi:
+    - so_hieu: 54/2014/QH13
+      tu_ngay: '2025-07-01'
+      pham_vi: Sửa đổi, bổ sung Điều 42 và chế độ ưu tiên Luật Hải quan (Điều 3)
+      can_cu: Điều 3 Luật 90/2025/QH15
+    - so_hieu: 48/2024/QH15
+      tu_ngay: '2025-07-01'
+      pham_vi: Sửa đổi, bổ sung điểm a khoản 1 Điều 9 Luật Thuế GTGT về xuất khẩu tại chỗ và DNCX (Điều 4)
+      can_cu: Điều 4 Luật 90/2025/QH15
+    - so_hieu: 107/2016/QH13
+      tu_ngay: '2025-07-01'
+      pham_vi: Sửa đổi, bổ sung khoản 21 và bãi bỏ khoản 18 Điều 16 Luật Thuế XK, thuế NK về miễn thuế khoa học công nghệ, đổi mới sáng tạo (Điều 5)
+      can_cu: Điều 5 Luật 90/2025/QH15
 nguon:
   - url: https://vanban.chinhphu.vn/?pageid=27160&docid=214558
     truy_cap: '2026-11-15'

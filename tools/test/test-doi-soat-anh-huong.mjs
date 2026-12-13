@@ -32,7 +32,7 @@ const makeTmp = (p) => {
 };
 
 const sampleBtd = {
-  luoc_do_phien_ban: '1.8.0',
+  luoc_do_phien_ban: '1.9.0',
   chuan_thay_doi: 'bang-thay-doi@1',
   tu_phien_ban: '2027-05-01',
   den_phien_ban: '2027-05-02',
