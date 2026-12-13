@@ -109,7 +109,7 @@ Downstream không chỉ đọc `tinh_trang` văn bản mà phải xử lý **4 t
 
 ---
 
-## 5. Giao thức 3 bước `hs-code-api` (`ho-so-ma@1`) ↔ `oz-wiki-plhq` (`1.7.0`) ↔ `ozplugin`
+## 5. Giao thức 3 bước `hs-code-api` (`ho-so-ma@1`) ↔ `oz-wiki-plhq` (`1.8.0`) ↔ `ozplugin`
 
 Quy trình này được công bố chính thức tại MCP resource `plhq://huong-dan/quy-trinh-agent` và xác nhận cờ năng lực qua `plhq://meta/luoc-do` (`tinh_nang_ozplugin.giao_thuc_he_sinh_thai`):
 
@@ -119,7 +119,7 @@ sequenceDiagram
   participant U as Người khai / Hệ thống XNK
   participant OZ as ozplugin (Cổng MCP / LLM)
   participant HS as hs-code-api (ho-so-ma@1)
-  participant PLHQ as oz-wiki-plhq (MCP 1.7.0)
+  participant PLHQ as oz-wiki-plhq (MCP 1.8.0)
 
   U->>OZ: Yêu cầu tra cứu hàng hoá + ngày tờ khai (tai_ngay)
   OZ->>HS: Bước 1 — Xác định mã HS 8 số, GIR, biểu thuế, thuế suất

@@ -596,12 +596,17 @@ export function dungBangThayDoi({ prevSnapshot = null, curSnapshot, today = homN
     for (const maHs of dsMaHs) {
       ghiNhanHs(maHs, { lyDo: 'PVTM_DOI', pvtmId: pvId });
     }
+    const dsVanBan = [...new Set([
+      ...(Array.isArray(cu?.van_ban) ? cu.van_ban : (cu?.so_hieu ? [cu.so_hieu] : [])),
+      ...(Array.isArray(moi?.van_ban) ? moi.van_ban : (moi?.so_hieu ? [moi.so_hieu] : [])),
+    ])].sort();
     pvtmThayDoi.push({
       id: pvId,
       ma_vu_viec: ref.ma_vu_viec,
       loai_bien_dong: loaiBienDong,
       trang_thai_cu: cu?.trang_thai || null,
       trang_thai_moi: moi?.trang_thai || null,
+      van_ban: dsVanBan,
       ma_hs: dsMaHs,
       van_cu: cu?.van || null,
       van_moi: moi?.van || null,
@@ -617,10 +622,15 @@ export function dungBangThayDoi({ prevSnapshot = null, curSnapshot, today = homN
     const moi = curFtaMap.get(ftaId);
     if (cu && moi && cu.van === moi.van) continue;
     const ref = moi || cu;
+    const dsVanBanFta = [...new Set([
+      ...(Array.isArray(cu?.van_ban) ? cu.van_ban : (cu?.so_hieu ? [cu.so_hieu] : [])),
+      ...(Array.isArray(moi?.van_ban) ? moi.van_ban : (moi?.so_hieu ? [moi.so_hieu] : [])),
+    ])].sort();
     ftaThayDoi.push({
       id: ftaId,
       ma_fta: ref.ma_fta,
       loai_bien_dong: !cu ? 'FTA_MOI' : !moi ? 'FTA_GO_BO' : 'FTA_CAP_NHAT',
+      van_ban: dsVanBanFta,
       van_cu: cu?.van || null,
       van_moi: moi?.van || null,
     });
@@ -726,7 +736,7 @@ export function locBangThayDoi(bangThayDoi, { ma_hs, so_hieu, loai_bien_dong, li
     .slice(0, lim);
 
   const pvtmThayDoi = (bangThayDoi?.pvtm_thay_doi || [])
-    .filter((x) => !keySoHieu && khopHsTrongMang(x.ma_hs) && (!loaiLoc || loaiLoc === 'PVTM_DOI' || loaiLoc === x.loai_bien_dong))
+    .filter((x) => (!keySoHieu || khopSoHieuTrongMang(x.van_ban)) && khopHsTrongMang(x.ma_hs) && (!loaiLoc || loaiLoc === 'PVTM_DOI' || loaiLoc === x.loai_bien_dong))
     .slice(0, lim);
 
   const ftaThayDoi = (bangThayDoi?.fta_thay_doi || [])
@@ -734,6 +744,7 @@ export function locBangThayDoi(bangThayDoi, { ma_hs, so_hieu, loai_bien_dong, li
     .slice(0, lim);
 
   return {
+    phien_ban: bangThayDoi?.phien_ban || bangThayDoi?.den_phien_ban || null,
     chuan_thay_doi: bangThayDoi?.chuan_thay_doi || CHUAN_THAY_DOI,
     luoc_do_phien_ban: bangThayDoi?.luoc_do_phien_ban || LUOC_DO_PHIEN_BAN,
     che_do_so_sanh: bangThayDoi?.che_do_so_sanh || null,
@@ -745,6 +756,17 @@ export function locBangThayDoi(bangThayDoi, { ma_hs, so_hieu, loai_bien_dong, li
       ...(so_hieu ? { so_hieu } : {}),
       ...(loaiLoc ? { loai_bien_dong: loaiLoc } : {}),
       limit: lim,
+    },
+    thong_ke: {
+      van_ban_moi: vanBanMoi.length,
+      van_ban_go_bo: vanBanGoBo.length,
+      doi_tinh_trang: doiTinhTrang.length,
+      canh_quan_he_moi: canhQuanHeMoi.length,
+      dieu_khoan_bi_sua: dieuKhoanBiSua.length,
+      pvtm_thay_doi: pvtmThayDoi.length,
+      fta_thay_doi: ftaThayDoi.length,
+      thu_tuc_anh_huong: thuTucAnhHuong.length,
+      ma_hs_anh_huong: maHsAnhHuong.length,
     },
     van_ban_moi: vanBanMoi,
     van_ban_go_bo: vanBanGoBo,
@@ -766,19 +788,61 @@ export function dinhDangMarkdownBangThayDoi(btd) {
   const lines = [
     `# Bảng thay đổi pháp luật (\`${btd?.chuan_thay_doi || CHUAN_THAY_DOI}\`)`,
     '',
-    `- **Mốc so sánh:** \`${btd?.tu_phien_ban || 'Chưa có bản trước'}\` → \`${btd?.den_phien_ban || btd?.phien_ban}\` (\`${btd?.che_do_so_sanh}\`)`,
-    `- **Có biến động:** \`${Boolean(btd?.co_thay_doi)}\` | VB mới: **${tk.van_ban_moi || 0}** | Đổi tình trạng: **${tk.doi_tinh_trang || 0}** | Cạnh mới: **${tk.canh_quan_he_moi || 0}** | Điều sửa: **${tk.dieu_khoan_bi_sua || 0}** | Mã HS bị ảnh hưởng: **${tk.ma_hs_anh_huong || 0}** | Thủ tục ảnh hưởng: **${tk.thu_tuc_anh_huong || 0}**`,
+    `- **Mốc so sánh:** \`${btd?.tu_phien_ban || 'Chưa có bản trước'}\` → \`${btd?.den_phien_ban || btd?.phien_ban || 'hiện hành'}\` (\`${btd?.che_do_so_sanh || 'TRUC_TIEP'}\`)`,
+    `- **Có biến động:** \`${Boolean(btd?.co_thay_doi)}\` | VB mới: **${tk.van_ban_moi || 0}** | Gỡ bỏ: **${tk.van_ban_go_bo || 0}** | Đổi tình trạng: **${tk.doi_tinh_trang || 0}** | Cạnh mới: **${tk.canh_quan_he_moi || 0}** | Điều sửa: **${tk.dieu_khoan_bi_sua || 0}** | PVTM: **${tk.pvtm_thay_doi || 0}** | FTA: **${tk.fta_thay_doi || 0}** | Thủ tục: **${tk.thu_tuc_anh_huong || 0}** | Mã HS: **${tk.ma_hs_anh_huong || 0}**`,
   ];
+  if (btd?.van_ban_moi?.length) {
+    lines.push('', '## Văn bản mới');
+    for (const v of btd.van_ban_moi.slice(0, 20)) {
+      lines.push(`- **${v.so_hieu}** [${v.tinh_trang || '?'}] (hiệu lực: \`${v.hieu_luc_tu || '—'}\`, HS: ${(v.ma_hs_lien_quan || []).length})`);
+    }
+  }
+  if (btd?.van_ban_go_bo?.length) {
+    lines.push('', '## Văn bản gỡ bỏ khỏi bản chụp');
+    for (const v of btd.van_ban_go_bo.slice(0, 20)) {
+      lines.push(`- **${v.so_hieu}** (HS từng liên quan: ${(v.ma_hs_anh_huong || []).length})`);
+    }
+  }
   if (btd?.doi_tinh_trang?.length) {
     lines.push('', '## Văn bản đổi tình trạng');
     for (const d of btd.doi_tinh_trang.slice(0, 20)) {
-      lines.push(`- **${d.so_hieu}**: \`${d.trang_thai_cu}\` → \`${d.trang_thai_moi}\` (mốc \`${d.ngay_moc}\`, HS: ${d.ma_hs_anh_huong.length})`);
+      lines.push(`- **${d.so_hieu}**: \`${d.trang_thai_cu}\` → \`${d.trang_thai_moi}\` (mốc \`${d.ngay_moc}\`, HS: ${(d.ma_hs_anh_huong || []).length})`);
+    }
+  }
+  if (btd?.canh_quan_he_moi?.length) {
+    lines.push('', '## Cạnh quan hệ mới');
+    for (const c of btd.canh_quan_he_moi.slice(0, 20)) {
+      lines.push(`- **${c.tu}** —[${c.loai_quan_he}]→ **${c.den}** (HS: ${(c.ma_hs_anh_huong || []).length})`);
+    }
+  }
+  if (btd?.dieu_khoan_bi_sua?.length) {
+    lines.push('', '## Điều khoản thay đổi');
+    for (const dk of btd.dieu_khoan_bi_sua.slice(0, 20)) {
+      lines.push(`- \`${dk.id}\` (${dk.so_hieu} · \`${dk.loai_bien_dong}\` · \`${dk.trang_thai_dieu || 'NGUYEN_BAN'}\`)`);
+    }
+  }
+  if (btd?.pvtm_thay_doi?.length) {
+    lines.push('', '## Biến động Phòng vệ thương mại');
+    for (const p of btd.pvtm_thay_doi.slice(0, 20)) {
+      lines.push(`- **${p.ma_vu_viec || p.id}** (\`${p.loai_bien_dong}\`: \`${p.trang_thai_cu || '—'}\` → \`${p.trang_thai_moi || '—'}\`)`);
+    }
+  }
+  if (btd?.fta_thay_doi?.length) {
+    lines.push('', '## Biến động Hiệp định FTA');
+    for (const f of btd.fta_thay_doi.slice(0, 20)) {
+      lines.push(`- **${f.ma_fta || f.id}** (\`${f.loai_bien_dong}\`)`);
+    }
+  }
+  if (btd?.thu_tuc_anh_huong?.length) {
+    lines.push('', '## Thủ tục chuyên ngành chịu ảnh hưởng');
+    for (const tt of btd.thu_tuc_anh_huong.slice(0, 20)) {
+      lines.push(`- \`${tt.id}\` — ${tt.ten_thu_tuc || ''} (${(tt.ly_do || []).join(', ')})`);
     }
   }
   if (btd?.ma_hs_anh_huong?.length) {
     lines.push('', '## Mã HS bị ảnh hưởng');
     for (const h of btd.ma_hs_anh_huong.slice(0, 20)) {
-      lines.push(`- \`${h.ma_hs}\` (${h.ly_do.join(', ')}): ${h.van_ban.join(', ')}`);
+      lines.push(`- \`${h.ma_hs}\` (${(h.ly_do || []).join(', ')}): ${(h.van_ban || []).join(', ')}`);
     }
   }
   return lines.join('\n') + '\n';

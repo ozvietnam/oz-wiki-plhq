@@ -585,19 +585,6 @@ export async function chayCli(argv = process.argv.slice(2)) {
         ...(flags.loai ? { loai_bien_dong: flags.loai } : {}),
         ...(limitNum !== undefined ? { limit: limitNum } : {}),
       });
-      if (res && !res.loi && !res.thong_ke) {
-        res.thong_ke = {
-          van_ban_moi: (res.van_ban_moi || []).length,
-          van_ban_go_bo: (res.van_ban_go_bo || []).length,
-          doi_tinh_trang: (res.doi_tinh_trang || []).length,
-          canh_quan_he_moi: (res.canh_quan_he_moi || []).length,
-          dieu_khoan_bi_sua: (res.dieu_khoan_bi_sua || []).length,
-          pvtm_thay_doi: (res.pvtm_thay_doi || []).length,
-          fta_thay_doi: (res.fta_thay_doi || []).length,
-          thu_tuc_anh_huong: (res.thu_tuc_anh_huong || []).length,
-          ma_hs_anh_huong: (res.ma_hs_anh_huong || []).length,
-        };
-      }
       if (flags.json) {
         process.stdout.write(`${JSON.stringify(res, null, 2)}\n`);
       } else {

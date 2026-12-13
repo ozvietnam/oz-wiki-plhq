@@ -1129,20 +1129,20 @@ export function taoMayChuMcp({ store: initialStore, distDir, root } = {}) {
       return bangThayDoiCache;
     }
     const dDir = store?.dist_dir || distDir || null;
-    if (dDir && existsSync(join(dDir, 'bang-thay-doi.json'))) {
+    if (store?.nguon_du_lieu !== 'in_memory' && dDir && existsSync(join(dDir, 'bang-thay-doi.json'))) {
       try {
         bangThayDoiCache = JSON.parse(readFileSync(join(dDir, 'bang-thay-doi.json'), 'utf8'));
         return bangThayDoiCache;
       } catch { /* fallback dựng trực tiếp từ bản chụp hiện có */ }
     }
     const rDir = store?.root || root || null;
-    if (rDir && existsSync(join(rDir, 'dist', 'bang-thay-doi.json'))) {
+    if (store?.nguon_du_lieu !== 'in_memory' && rDir && existsSync(join(rDir, 'dist', 'bang-thay-doi.json'))) {
       try {
         bangThayDoiCache = JSON.parse(readFileSync(join(rDir, 'dist', 'bang-thay-doi.json'), 'utf8'));
         return bangThayDoiCache;
-      } catch { /* fallback dựng từ registry/ */ }
+      } catch { /* fallback dựng từ in_memory */ }
     }
-    const snapDir = dDir || (rDir ? join(rDir, 'dist') : null);
+    const snapDir = store?.nguon_du_lieu === 'in_memory' ? null : (dDir || (rDir ? join(rDir, 'dist') : null));
     const curSnap = (snapDir ? docBanChupDist(snapDir) : null) || {
       registry: store?.registry || { van_ban: store?.vanBan || [] },
       dieuKhoan: store?.dieuKhoan || null,
@@ -1318,21 +1318,7 @@ export function taoMayChuMcp({ store: initialStore, distDir, root } = {}) {
           ...(lim.giaTri !== undefined ? { limit: lim.giaTri } : {}),
         });
         if (res?.loi) return taoLoiCongCu(name, res.loi);
-        const mdInput = {
-          ...res,
-          thong_ke: {
-            van_ban_moi: res.van_ban_moi?.length || 0,
-            van_ban_go_bo: res.van_ban_go_bo?.length || 0,
-            doi_tinh_trang: res.doi_tinh_trang?.length || 0,
-            canh_quan_he_moi: res.canh_quan_he_moi?.length || 0,
-            dieu_khoan_bi_sua: res.dieu_khoan_bi_sua?.length || 0,
-            pvtm_thay_doi: res.pvtm_thay_doi?.length || 0,
-            fta_thay_doi: res.fta_thay_doi?.length || 0,
-            thu_tuc_anh_huong: res.thu_tuc_anh_huong?.length || 0,
-            ma_hs_anh_huong: res.ma_hs_anh_huong?.length || 0,
-          },
-        };
-        return taoPhanHoiCongCu(dinhDangMarkdownBangThayDoi(mdInput), res, false);
+        return taoPhanHoiCongCu(dinhDangMarkdownBangThayDoi(res), res, false);
       }
 
       default:

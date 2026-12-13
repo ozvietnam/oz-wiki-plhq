@@ -99,6 +99,39 @@ async function guiHttpCoRetry(url, init, { fetchFn = fetch, maxRetry = 2, backof
   return { ok: false, loi: lastErr?.message || 'Loi gui HTTP' };
 }
 
+function docDanhSachWebhookTuEnv() {
+  const ds = {
+    ozplugin: process.env.OZPLUGIN_WEBHOOK_URL || '',
+    erp_xnk: process.env.ERP_XNK_WEBHOOK_URL || '',
+    content: process.env.CONTENT_WEBHOOK_URL || '',
+  };
+  const extraRaw = String(process.env.PLHQ_WEBHOOK_URLS || '').trim();
+  if (!extraRaw) return ds;
+  try {
+    const parsed = JSON.parse(extraRaw);
+    if (Array.isArray(parsed)) {
+      parsed.forEach((u, i) => {
+        if (u) ds[`plhq_webhook_${i + 1}`] = String(u);
+      });
+      return ds;
+    }
+    if (parsed && typeof parsed === 'object') {
+      for (const [k, v] of Object.entries(parsed)) {
+        if (v) ds[k] = String(v);
+      }
+      return ds;
+    }
+  } catch { /* đọc dạng danh sách phân tách bằng dấu phẩy hoặc khoảng trắng */ }
+  extraRaw
+    .split(/[,\s]+/)
+    .map((s) => s.trim())
+    .filter(Boolean)
+    .forEach((u, i) => {
+      ds[`plhq_webhook_${i + 1}`] = u;
+    });
+  return ds;
+}
+
 /** Phát sự kiện tới các hệ thống tiêu thụ đã cấu hình URL/Token; bỏ qua êm nếu chưa cấu hình. */
 export async function phatSuKienThayDoi({
   bangThayDoi = null,
@@ -108,13 +141,9 @@ export async function phatSuKienThayDoi({
   bangThayDoiUrl = process.env.BANG_THAY_DOI_URL || null,
   bangThayDoiSha256 = process.env.BANG_THAY_DOI_SHA256 || null,
   hsCodeApiToken = process.env.HS_CODE_API_DISPATCH_TOKEN || '',
-  hsCodeApiRepo = 'ozvietnam/hs-code-api',
-  webhooks = {
-    ozplugin: process.env.OZPLUGIN_WEBHOOK_URL || '',
-    erp_xnk: process.env.ERP_XNK_WEBHOOK_URL || '',
-    content: process.env.CONTENT_WEBHOOK_URL || '',
-  },
-  hmacSecret = process.env.OZ_WEBHOOK_HMAC_SECRET || '',
+  hsCodeApiRepo = process.env.HS_CODE_API_REPO || 'ozvietnam/hs-code-api',
+  webhooks = docDanhSachWebhookTuEnv(),
+  hmacSecret = process.env.PLHQ_WEBHOOK_SECRET || process.env.OZ_WEBHOOK_HMAC_SECRET || '',
   dryRun = false,
   fetchFn = fetch,
 } = {}) {

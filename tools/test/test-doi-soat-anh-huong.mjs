@@ -128,8 +128,41 @@ try {
   } catch (e) {
     piiErr2 = e;
   }
-  t('4. Q2-Đ5 Tường lửa 0-PII: ném lỗi VI_PHAM_BAO_MAT_DU_LIEU_KHACH khi có mst / ten_khach_hang',
-    piiErr?.code === 'VI_PHAM_BAO_MAT_DU_LIEU_KHACH' && piiErr2?.code === 'VI_PHAM_BAO_MAT_DU_LIEU_KHACH');
+  let piiErr3 = null;
+  try {
+    doiSoatDanhSachLoHang(sampleBtd, [{ ref_id: 'PO-11', ma_hs: '851762', nested: [{ partnerEntityId: 'C-01' }] }]);
+  } catch (e) {
+    piiErr3 = e;
+  }
+  t('4. Q2-Đ5 Tường lửa 0-PII: ném lỗi VI_PHAM_BAO_MAT_DU_LIEU_KHACH khi có mst / ten_khach_hang / lồng sâu',
+    piiErr?.code === 'VI_PHAM_BAO_MAT_DU_LIEU_KHACH'
+    && piiErr2?.code === 'VI_PHAM_BAO_MAT_DU_LIEU_KHACH'
+    && piiErr3?.code === 'VI_PHAM_BAO_MAT_DU_LIEU_KHACH');
+
+  // 4b. Tương thích biến môi trường workflow PLHQ_WEBHOOK_URLS + PLHQ_WEBHOOK_SECRET + HS_CODE_API_REPO
+  const savedEnv = {
+    PLHQ_WEBHOOK_URLS: process.env.PLHQ_WEBHOOK_URLS,
+    PLHQ_WEBHOOK_SECRET: process.env.PLHQ_WEBHOOK_SECRET,
+    HS_CODE_API_REPO: process.env.HS_CODE_API_REPO,
+    HS_CODE_API_DISPATCH_TOKEN: process.env.HS_CODE_API_DISPATCH_TOKEN,
+  };
+  process.env.PLHQ_WEBHOOK_URLS = 'https://example.invalid/w1,https://example.invalid/w2';
+  process.env.PLHQ_WEBHOOK_SECRET = 'wf-secret';
+  process.env.HS_CODE_API_REPO = 'ozvietnam/hs-code-api';
+  process.env.HS_CODE_API_DISPATCH_TOKEN = 'wf-token';
+  let envEmitRes;
+  try {
+    envEmitRes = await phatSuKienThayDoi({ bangThayDoi: sampleBtd, fetchFn: mockFetch });
+  } finally {
+    for (const [k, v] of Object.entries(savedEnv)) {
+      if (v === undefined) delete process.env[k];
+      else process.env[k] = v;
+    }
+  }
+  t('4b. Đọc đúng biến env workflow PLHQ_WEBHOOK_URLS + PLHQ_WEBHOOK_SECRET + HS_CODE_API_REPO',
+    envEmitRes.ket_qua.some((x) => x.dich === 'plhq_webhook_1' && x.ok === true && x.da_ky_hmac === true)
+    && envEmitRes.ket_qua.some((x) => x.dich === 'plhq_webhook_2' && x.ok === true && x.da_ky_hmac === true)
+    && envEmitRes.ket_qua.some((x) => x.dich === 'hs-code-api' && x.ok === true));
 
   // 5. Trích tập đồng bộ cho hs-code-api + CLI thật
   const hsSync = trichTapDongBoHsCodeApi(sampleBtd);

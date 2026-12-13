@@ -922,12 +922,21 @@ try {
     method: 'tools/call',
     params: { name: 'plhq_tra_hieu_luc', arguments: { so_hieu: '99/2026/TT-BTC' } },
   });
+  const forcedInMemServer = taoMayChuMcp({ root: ROOT, distDir: join(ROOT, 'khong-ton-tai-12345') });
+  const forcedInMemBtd = await forcedInMemServer.xuLyYeuCau({
+    jsonrpc: '2.0',
+    id: 52,
+    method: 'resources/read',
+    params: { uri: 'plhq://bao-cao/bang-thay-doi' },
+  });
+  const forcedInMemBtdJson = JSON.parse(forcedInMemBtd?.result?.contents?.[0]?.text || '{}');
   t(
-    'Fallback in_memory: đọc trực tiếp registry/ khi thiếu distDir',
+    'Fallback in_memory: đọc trực tiếp registry/ khi thiếu distDir & không đọc nhầm dist/ trên root',
     inMemMetaJson.nguon_du_lieu === 'in_memory'
       && inMemMetaJson.thong_ke?.so_van_ban === 1
       && inMemLookup?.result?.structuredContent?.tim_thay === true
-      && inMemLookup.result.structuredContent.tinh_trang === 'CON_HIEU_LUC',
+      && inMemLookup.result.structuredContent.tinh_trang === 'CON_HIEU_LUC'
+      && forcedInMemBtdJson.che_do_so_sanh === 'KHOI_TAO_KHONG_CO_BAN_TRUOC',
   );
 
   // 7. E2E spawn thật tiến trình con `node tools/mcp-server.mjs` — FRAMING 1: Newline-delimited JSON
