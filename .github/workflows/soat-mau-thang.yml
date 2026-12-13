@@ -1,0 +1,38 @@
+name: soat-mau-thang
+# Ngày 1 hằng tháng lúc 08:00 giờ VN (01:00 UTC):
+#   Rút tất định 20 văn bản đã đối chiếu hiệu lực để người làm nghiệp vụ soát mẫu nguồn gốc (V13).
+on:
+  schedule:
+    - cron: '0 1 1 * *'
+  workflow_dispatch:
+    inputs:
+      thang:
+        description: 'Tháng YYYY-MM (để trống = tháng hiện tại theo giờ VN)'
+        type: string
+        required: false
+        default: ''
+permissions:
+  contents: read
+  issues: write
+jobs:
+  soat-mau:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Rút 20 văn bản mẫu & mở thẻ danh sách kiểm
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INPUT_THANG: ${{ github.event.inputs.thang }}
+        run: |
+          set -euo pipefail
+          THANG="$INPUT_THANG"
+          if [ -z "$THANG" ]; then
+            THANG="$(TZ=Asia/Ho_Chi_Minh date +%Y-%m)"
+          fi
+          node tools/lay-mau-soat.mjs --thang "$THANG" --so-luong 20 --mo-the --markdown /tmp/soat-mau.md
+          cat /tmp/soat-mau.md >> "$GITHUB_STEP_SUMMARY"
