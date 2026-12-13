@@ -5575,26 +5575,19 @@
         {
           "url": "https://vbpl.vn/tw/Pages/vbpq-toanvan.aspx?ItemID=129488",
           "truy_cap": "2026-11-12"
-        },
-        {
-          "url": "https://vanban.chinhphu.vn/default.aspx?docid=204776&pageid=27160",
-          "truy_cap": "2026-11-12"
-        },
-        {
-          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/01/28-byt.signed.pdf",
-          "truy_cap": "2026-11-12"
-        },
-        {
-          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2021-tt-byt-36369/39067.htm",
-          "truy_cap": "2026-11-12"
         }
       ],
       "xac_minh": {
         "muc": "NGUON_A",
-        "pham_vi": "Đã đối chiếu tên, ngày ban hành (05/04/2018), ngày hiệu lực (21/05/2018, thay thế Thông tư 40/2016/TT-BYT ngày 04/11/2016) trên CSDL Quốc gia về VBPL (vbpl.vn ItemID=129488) và tình trạng hết hiệu lực từ ngày 02/02/2022 theo khoản 2 Điều 4 Thông tư 28/2021/TT-BYT ngày 20/12/2021 trên Cổng TTĐT Chính phủ (vanban.chinhphu.vn, datafiles.chinhphu.vn, congbao.chinhphu.vn).",
+        "pham_vi": "Đã đối chiếu tên, ngày ban hành (05/04/2018), ngày hiệu lực (21/05/2018, thay thế Thông tư 40/2016/TT-BYT ngày 04/11/2016) trên CSDL Quốc gia về VBPL (vbpl.vn ItemID=129488) và tình trạng hết hiệu lực từ ngày 02/02/2022 theo khoản 2 Điều 4 Thông tư 28/2021/TT-BYT ngày 20/12/2021 trên Cổng TTĐT Chính phủ (vanban.chinhphu.vn docid=204776, congbao 39067).",
         "hieu_luc_da_doi_chieu": true,
         "ngay": "2026-11-12",
-        "boi": "tho-bo-ba-01@ozvietnam"
+        "boi": "tho-bo-ba-01@ozvietnam",
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-13",
+          "viec_tiep": "Đã gỡ URL PDF của văn bản thay thế 28/2021/TT-BYT khỏi nguon[]; chờ bổ sung PDF gốc bậc A của 05/2018/TT-BYT (đã hết hiệu lực từ 02/02/2022)."
+        }
       },
       "ghi_chu": "Hết hiệu lực từ ngày 02/02/2022 theo khoản 2 Điều 4 Thông tư 28/2021/TT-BYT ngày 20/12/2021 của Bộ trưởng Bộ Y tế ban hành Danh mục thực phẩm, phụ gia thực phẩm và dụng cụ, vật liệu bao gói, chứa đựng thực phẩm đã được xác định mã số hàng hóa theo Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam phục vụ cho kiểm tra nhà nước về an toàn thực phẩm đối với thực phẩm nhập khẩu (nguồn A: https://vanban.chinhphu.vn/default.aspx?docid=204776&pageid=27160, https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/01/28-byt.signed.pdf). Khi có hiệu lực từ ngày 21/05/2018, Thông tư 05/2018/TT-BYT thay thế Thông tư 40/2016/TT-BYT ngày 04/11/2016 (chưa nạp vào sổ).\n",
       "slug": "05-2018-tt-byt",
@@ -6885,6 +6878,10 @@
         "boi": "tho-bo-ba-01@ozvietnam"
       },
       "ghi_chu": "Bị TT 86/2026/TT-BTC bãi bỏ toàn bộ từ 01-07-2026 (đầu việc #275-1).",
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/06-2021-tt-btc.pdf",
+        "raw/ocr/06-2021-tt-btc.ocr.txt"
+      ],
       "slug": "06-2021-tt-btc",
       "van": "2a9fbb0d41fd0ca8d35389bee341bdd7d25686498dfb4e9ec6dcfc531f4ebfaf",
       "bac_nguon_cao_nhat": "A",
@@ -9292,10 +9289,6 @@
         {
           "url": "https://vbpl.vn/tw/Pages/vbpq-toanvan.aspx?ItemID=174944",
           "truy_cap": "2026-11-12"
-        },
-        {
-          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/02/tt-125.pdf",
-          "truy_cap": "2026-11-12"
         }
       ],
       "xac_minh": {
@@ -9303,7 +9296,12 @@
         "pham_vi": "Đã đối chiếu tên, ngày ban hành (26/03/2019), ngày hiệu lực (10/05/2019, thay thế Thông tư 14/2012/TT-BCA ngày 20/03/2012) và tình trạng hết hiệu lực từ ngày 01/02/2024 (bị bãi bỏ toàn bộ bởi khoản 17 Điều 1 Thông tư 60/2023/TT-BCA ngày 10/11/2023; danh mục mới ban hành tại Quyết định 6266/QĐ-BCA ngày 13/09/2023 và tiếp nối bởi Thông tư 125/2026/TT-BCA) trên CSDL Quốc gia về VBPL (vbpl.vn ItemID=147972, ItemID=174944) và Cổng TTĐT Chính phủ.",
         "hieu_luc_da_doi_chieu": true,
         "ngay": "2026-11-12",
-        "boi": "tho-bo-ba-01@ozvietnam"
+        "boi": "tho-bo-ba-01@ozvietnam",
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-13",
+          "viec_tiep": "Đã gỡ URL PDF của văn bản thay thế 125/2026/TT-BCA khỏi nguon[]; vbpl.vn ItemID=147972 trả HTTP 403 cho script tải tự động, chờ bổ sung PDF bậc A khi cổng Bộ Công an phát hành."
+        }
       },
       "ghi_chu": "Hết hiệu lực từ ngày 01/02/2024; bị bãi bỏ toàn bộ theo khoản 17 Điều 1 Thông tư 60/2023/TT-BCA ngày 10/11/2023 của Bộ trưởng Bộ Công an bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Công an ban hành hoặc liên tịch ban hành (nguồn A: https://vbpl.vn/tw/Pages/vbpq-toanvan.aspx?ItemID=174944). Danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý của Bộ Công an được ban hành thay thế tại Quyết định 6266/QĐ-BCA ngày 13/09/2023 (đã có trong sổ). Khi có hiệu lực từ ngày 10/05/2019, Thông tư 08/2019/TT-BCA thay thế Thông tư 14/2012/TT-BCA ngày 20/03/2012 (chưa nạp vào sổ).\n",
       "slug": "08-2019-tt-bca",
@@ -10354,7 +10352,10 @@
         "boi": "tho-bo-ba-01@ozvietnam"
       },
       "ghi_chu": "Quy định quyền xuất khẩu, quyền nhập khẩu, quyền phân phối và cấp Giấy phép kinh doanh, Giấy phép lập cơ sở bán lẻ của tổ chức kinh tế có vốn đầu tư nước ngoài (FDI) tại Việt Nam; thay thế Nghị định 23/2007/NĐ-CP từ 15-01-2018 và hết hiệu lực từ 18-10-2026 khi bị thay thế bởi Nghị định 342/2026/NĐ-CP.",
-      "toan_van": "chua_co",
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/09-2018-nd-cp.pdf",
+        "raw/ocr/09-2018-nd-cp.ocr.txt"
+      ],
       "slug": "09-2018-nd-cp",
       "van": "249cec12e8dd54e01689e7b6c71296b5285f3bbae52ac3594cd87beeed818cb4",
       "bac_nguon_cao_nhat": "A",
@@ -20715,7 +20716,12 @@
         "pham_vi": "Đối chiếu Điều 3 khoản 2 Thông tư 06/2018/TT-BNNPTNT ngày 21/06/2018 của Bộ Nông nghiệp và Phát triển nông thôn (bãi bỏ Quyết định số 1121/QĐ-BNN-KHCN ngày 14/04/2008 về VietGAP chè búp tươi) trên Công báo Chính phủ (docid/slug 26826) và vanban.chinhphu.vn (docid=194563), kèm PDF ký số datafiles tháng 08/2018.",
         "hieu_luc_da_doi_chieu": true,
         "ngay": "2026-12-06",
-        "boi": "tho-cursor-01@ozvietnam"
+        "boi": "tho-cursor-01@ozvietnam",
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-13",
+          "viec_tiep": "Liên kết 06-bnnptnt.signed.pdf là văn bản bãi bỏ (TT 06/2018/TT-BNNPTNT), không phải PDF gốc của QĐ 1121/QĐ-BNN-KHCN (đã hết hiệu lực); chờ PDF gốc 1121/QĐ-BNN-KHCN."
+        }
       },
       "ghi_chu": "Quyết định số 1121/QĐ-BNN-KHCN ngày 14/04/2008 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành Quy trình thực hành sản xuất nông nghiệp tốt cho chè búp tươi an toàn tại Việt Nam (VietGAP). Đã hết hiệu lực toàn bộ từ ngày 06/08/2018; bị bãi bỏ bởi khoản 2 Điều 3 Thông tư 06/2018/TT-BNNPTNT ngày 21/06/2018 của Bộ Nông nghiệp và Phát triển nông thôn (nguồn A: https://congbao.chinhphu.vn/van-ban/thong-tu-so-06-2018-tt-bnnptnt-26826.htm).\n",
       "slug": "1121-qd-bnn-khcn-2008",
@@ -33944,6 +33950,7 @@
         "boi": "tho-bo-ba-01@ozvietnam"
       },
       "ghi_chu": "Bị bãi bỏ toàn bộ kể từ ngày 04-03-2022 theo khoản 2 Điều 10 Thông tư 01/2022/TT-BNNPTNT (được nhắc trong wiki/sources/01-2022-tt-bnnptnt.md).",
+      "toan_van": "raw/download/datafiles.chinhphu.vn/13-2020-tt-bnnptnt.pdf",
       "slug": "13-2020-tt-bnnptnt",
       "van": "bc3bd77bdc79c91229ca4b4afe1b093348adf92cd42c08e917c7bb6b95ab579d",
       "bac_nguon_cao_nhat": "A",
@@ -39724,6 +39731,7 @@
         "boi": "ong-w15-nap-gap@ozvietnam"
       },
       "ghi_chu": "Đã hết hiệu lực toàn bộ từ 01-03-2022 (thay thế bởi Nghị định 10/2022/NĐ-CP ngày 15-01-2022 về lệ phí trước bạ).",
+      "toan_van": "raw/download/datafiles.chinhphu.vn/140-2016-nd-cp.pdf",
       "slug": "140-2016-nd-cp",
       "van": "a7e833a8a1215eae714e81b9cda707e68f729a07d572c776eeccc0696a0d92d1",
       "bac_nguon_cao_nhat": "A",
@@ -42715,7 +42723,12 @@
         "pham_vi": "Đối chiếu khoản 3 Điều 2 Thông tư 121/2025/TT-BTC ngày 18-12-2025 trên Công báo (ID 468755, raw/download/congbaocdn.chinhphu.vn/121-2025-tt-btc.pdf): quy định tạm thời năm 2001 và phần sửa đổi tại Điều 1 Quyết định 19/2002/QĐ-TCHQ đã hết hiệu lực toàn bộ (bãi bỏ chính thức tại khoản 3 Điều 2 TT 121/2025/TT-BTC từ 01-02-2026).",
         "hieu_luc_da_doi_chieu": true,
         "ngay": "2026-11-15",
-        "boi": "tho-bo-ba-01@ozvietnam"
+        "boi": "tho-bo-ba-01@ozvietnam",
+        "chan": {
+          "ma": "SO_HIEU_LECH",
+          "ngay": "2026-12-13",
+          "viec_tiep": "PDF tải từ https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/29/121signed-1769648656491392901604.pdf không khớp số hiệu/tiêu đề (SO_HIEU_TRANG_DAU_LECH:121/2025/TT-BTC); soát lại nguồn."
+        }
       },
       "ghi_chu": "Quy định tạm thời về địa điểm làm thủ tục hải quan và hàng hóa chuyển cửa khẩu năm 2001; hết hiệu lực toàn bộ.",
       "slug": "1495-2001-qd-tchq",
@@ -105516,7 +105529,12 @@
         "pham_vi": "Đã đối chiếu trên Cổng Thông tin điện tử Bộ Công Thương (moit.gov.vn) và Cổng Thông tin điện tử Chính phủ (vanban.chinhphu.vn): Theo Điều 4 Luật Ban hành VBQPPL 2015 (có hiệu lực từ 01-07-2016), Bộ trưởng Bộ Công Thương không ban hành văn bản QPPL dưới hình thức Quyết định có năm trong số hiệu (/2018/QĐ-BCT), và theo Điều 4, Điều 20 Luật Phí và lệ phí 2015, thẩm quyền quy định mức thu, nộp, quản lý và sử dụng phí kiểm tra chuyên ngành thuộc Bộ trưởng Bộ Tài chính (bằng Thông tư). Không tồn tại Quyết định số 326/2018/QĐ-BCT trên Công báo hay CSDL Quốc gia vbpl.vn; quyết định của Bộ Công Thương ban hành đúng ngày 28-12-2018 trên moit.gov.vn là Quyết định số 5113/QĐ-BCT phê duyệt danh mục thủ tục hành chính thuộc chức năng quản lý của Bộ Công Thương năm 2018 (và Quyết định số 3263/QĐ-BCT ngày 07-09-2018 phê duyệt lộ trình tiêu chuẩn, quy chuẩn kỹ thuật ngành Công Thương). Giữ bản ghi với so_hieu_khac để bắt truy vấn khách tra nhầm số hiệu 326/2018/QĐ-BCT và điều hướng đúng sang danh mục TTHC/kiểm tra chuyên ngành của Bộ Công Thương.",
         "hieu_luc_da_doi_chieu": true,
         "ngay": "2026-11-14",
-        "boi": "tho-bo-ba-01@ozvietnam"
+        "boi": "tho-bo-ba-01@ozvietnam",
+        "chan": {
+          "ma": "SO_HIEU_LECH",
+          "ngay": "2026-12-13",
+          "viec_tiep": "Bản ghi giữ bí danh 326/2018/QĐ-BCT (truy vấn gõ nhầm); không tồn tại văn bản QPPL 326/2018/QĐ-BCT (văn bản thực tế trên moit.gov.vn là 5113/QĐ-BCT). Giữ bí danh không tự tải."
+        }
       },
       "ghi_chu": "Bản ghi giữ để bắt truy vấn khách tra nhầm số hiệu 326/2018/QĐ-BCT (issue miss đợt 6/11): theo Luật Ban hành VBQPPL 2015 và Luật Phí và lệ phí 2015, Bộ Công Thương không ban hành Quyết định QPPL quy định biểu phí kiểm tra chuyên ngành; văn bản thực tế của BCT ký ngày 28-12-2018 trên moit.gov.vn là Quyết định 5113/QĐ-BCT phê duyệt danh mục TTHC thuộc chức năng quản lý của BCT.",
       "toan_van": "chua_co",
