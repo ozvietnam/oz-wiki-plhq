@@ -1,0 +1,31 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 25275/CHQ-GSQL
+so_hieu_khac:
+  - 25275/CHQ-GSQL/2026
+loai: CONG_VAN
+ten: Về việc vướng mắc thủ tục cấp Giấy chứng nhận xuất xứ hàng hóa (C/O) đối với hàng gửi kho ngoại quan
+co_quan: CHQ
+ngay_ban_hanh: '2026-12-10'
+tinh_trang: CHUA_XAC_MINH
+nhanh:
+  - xuat-xu-fta/quy-tac-xuat-xu
+  - hai-quan/kiem-tra-giam-sat
+  - hai-quan/so-tay-nghiep-vu
+nguon:
+  - url: https://luatvietnam.vn/
+    truy_cap: '2026-12-13'
+xac_minh:
+  muc: CHUA_XAC_MINH
+  pham_vi: >-
+    Phát hiện qua radar B3 ngày 13-12-2026 (chỉ mục thông tin văn bản ngày 10-12-2026 về kiến nghị hướng dẫn thống nhất
+    dừng cấp C/O đối với hàng gửi kho ngoại quan). Chưa tải được PDF bậc A do customs.gov.vn chặn CAPTCHA.
+  hieu_luc_da_doi_chieu: false
+  ngay: '2026-12-13'
+  boi: antigravity@ozvietnam
+  chan:
+    ma: THIEU_PDF_A
+    ngay: '2026-12-13'
+    viec_tiep: >-
+      Tìm PDF ký số gốc trên customs.gov.vn / mof.gov.vn khi cổng mở truy cập hoặc tra cứu trực tiếp, đối chiếu trích
+      yếu và nội dung rồi mới nâng mức NGUON_A.
+ghi_chu: Kiểm kê V9 (#1129). Không dùng làm căn cứ pháp lý trước khi đối chiếu PDF bậc A.

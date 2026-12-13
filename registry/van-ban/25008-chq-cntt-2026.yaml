@@ -1,0 +1,34 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 25008/CHQ-CNTT
+so_hieu_khac:
+  - 25008/CHQ-CNTT/2026
+loai: CONG_VAN
+ten: >-
+  Về việc tiếp tục đôn đốc triển khai làm sạch dữ liệu doanh nghiệp trên Hệ thống Đăng ký và quản lý người sử dụng trước
+  ngày 31/12/2026
+co_quan: CHQ
+ngay_ban_hanh: '2026-12-04'
+tinh_trang: CHUA_XAC_MINH
+nhanh:
+  - hai-quan/thu-tuc
+  - hai-quan/so-tay-nghiep-vu
+nguon:
+  - url: >-
+      https://thuvienphapluat.vn/ma-so-thue/bai-viet/cong-van-31584hqkv2-cntt-doanh-nghiep-chua-lam-sach-du-lieu-bi-khoa-tai-khoan-khai-bao-hai-quan-tu-238579.html
+    truy_cap: '2026-12-13'
+xac_minh:
+  muc: CHUA_XAC_MINH
+  pham_vi: >-
+    Phát hiện qua radar B3 ngày 13-12-2026 (nêu trong thông báo triển khai của Hải quan khu vực): Cục Hải quan ban hành
+    ngày 04-12-2026 đôn đốc làm sạch dữ liệu tài khoản khai báo trước hạn chót 31-12-2026. Do customs.gov.vn chặn
+    CAPTCHA nên chưa tải được PDF bậc A.
+  hieu_luc_da_doi_chieu: false
+  ngay: '2026-12-13'
+  boi: antigravity@ozvietnam
+  chan:
+    ma: THIEU_PDF_A
+    ngay: '2026-12-13'
+    viec_tiep: >-
+      Tìm PDF ký số gốc trên customs.gov.vn / mof.gov.vn khi cổng mở truy cập hoặc tra cứu trực tiếp, đối chiếu trích
+      yếu và nội dung rồi mới nâng mức NGUON_A.
+ghi_chu: Kiểm kê V9 (#1129). Không dùng làm căn cứ pháp lý trước khi đối chiếu PDF bậc A.

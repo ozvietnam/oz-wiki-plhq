@@ -1,0 +1,31 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 17929/CHQ-GSQL
+so_hieu_khac:
+  - 17929/CHQ-GSQL/2026
+loai: CONG_VAN
+ten: Về việc hướng dẫn thủ tục hải quan đối với hàng hóa xuất nhập khẩu tại chỗ
+co_quan: CHQ
+ngay_ban_hanh: '2026-06-25'
+tinh_trang: CHUA_XAC_MINH
+nhanh:
+  - hai-quan/thu-tuc
+  - hai-quan/so-tay-nghiep-vu
+nguon:
+  - url: >-
+      https://thuvienphapluat.vn/cong-van/Xuat-nhap-khau/Cong-van-17929-CHQ-GSQL-2026-huong-dan-thu-tuc-hai-quan-712041.aspx
+    truy_cap: '2026-12-13'
+xac_minh:
+  muc: CHUA_XAC_MINH
+  pham_vi: >-
+    Phát hiện qua radar B3 ngày 13-12-2026 (thuvienphapluat.vn id 712041): Công văn ngày 25-06-2026 hướng dẫn thủ tục
+    hải quan xuất nhập khẩu tại chỗ. Chưa tải được PDF bậc A do customs.gov.vn chặn CAPTCHA.
+  hieu_luc_da_doi_chieu: false
+  ngay: '2026-12-13'
+  boi: antigravity@ozvietnam
+  chan:
+    ma: THIEU_PDF_A
+    ngay: '2026-12-13'
+    viec_tiep: >-
+      Tìm PDF ký số gốc trên customs.gov.vn / mof.gov.vn khi cổng mở truy cập hoặc tra cứu trực tiếp, đối chiếu trích
+      yếu và nội dung rồi mới nâng mức NGUON_A.
+ghi_chu: Kiểm kê V9 (#1129). Không dùng làm căn cứ pháp lý trước khi đối chiếu PDF bậc A.
