@@ -241,10 +241,13 @@ try {
   // 7. Bộ lọc locBangThayDoi
   const fHs = locBangThayDoi(diffRes, { ma_hs: '85176200' });
   const fBad = locBangThayDoi(diffRes, { ma_hs: 'khong-hop-le' });
-  t('6. locBangThayDoi: khớp tiền tố mã HS (85176200 <-> 851762) và chặn mã HS lỗi',
+  const revDiff = dungBangThayDoi({ prevSnapshot: nextSnap, curSnapshot: cur0, today: '2027-04-06' });
+  const fGoBo = locBangThayDoi(revDiff, { ma_hs: '851762', loai_bien_dong: 'VAN_BAN_GO_BO' });
+  t('6. locBangThayDoi: khớp tiền tố mã HS (85176200 <-> 851762), lọc van_ban_go_bo và chặn mã HS lỗi',
     !fHs.loi
     && fHs.ma_hs_anh_huong.some((x) => x.ma_hs === '851762')
     && fHs.doi_tinh_trang.some((x) => x.so_hieu === '11/2018/TT-BTTTT')
+    && fGoBo.van_ban_go_bo.some((x) => x.so_hieu === '63/2026/TT-BKHCN')
     && Boolean(fBad.loi)
     && dinhDangMarkdownBangThayDoi(diffRes).includes('bang-thay-doi@1'));
 

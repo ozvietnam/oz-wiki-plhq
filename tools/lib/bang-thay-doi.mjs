@@ -695,7 +695,7 @@ export function locBangThayDoi(bangThayDoi, { ma_hs, so_hieu, loai_bien_dong, li
     .slice(0, lim);
 
   const vanBanGoBo = (bangThayDoi?.van_ban_go_bo || [])
-    .filter((x) => (!keySoHieu || khoa(x.so_hieu) === keySoHieu) && khopHsTrongMang(x.ma_hs_lien_quan) && (!loaiLoc || loaiLoc === 'VAN_BAN_GO_BO'))
+    .filter((x) => (!keySoHieu || khoa(x.so_hieu) === keySoHieu) && khopHsTrongMang(x.ma_hs_anh_huong) && (!loaiLoc || loaiLoc === 'VAN_BAN_GO_BO'))
     .slice(0, lim);
 
   const doiTinhTrang = (bangThayDoi?.doi_tinh_trang || [])
