@@ -1,0 +1,285 @@
+# Sổ tri thức Biên giới, Cửa khẩu & Vận chuyển hải quan — phục vụ `oz-freight-api` và `ho-so-tuan-thu@1`
+# Mọi số hiệu và id_dieu đều đối chiếu nguyên văn nguồn bậc A trong registry/van-ban/ và data/dieu-khoan-day-du/.
+# TUYỆT ĐỐI không chứa mã số khách hàng, dữ liệu cước nội bộ hay quy tắc tính thuế suất của hs-code-api.
+chuan_bien_gioi: bien-gioi-van-chuyen@1
+
+cua_khau_nhap_bat_buoc:
+  van_ban_chinh: 31/2026/QĐ-TTg
+  thay_the_van_ban: 23/2019/QĐ-TTg
+  hieu_luc_tu: '2026-08-14'
+  tep_danh_muc_hs: danh-muc/31-2026-qd-ttg.csv
+  can_cu_phap_ly:
+    - so_hieu: 31/2026/QĐ-TTg
+      id_dieu: vb:31-2026-qd-ttg:d:1
+      vai_tro: PHAM_VI_DANH_MUC
+    - so_hieu: 54/2014/QH13
+      id_dieu: vb:54-2014-qh13:d:22
+      vai_tro: DIA_DIEM_LAM_THU_TUC
+    - so_hieu: 08/2015/NĐ-CP
+      id_dieu: vb:08-2015-nd-cp:d:4
+      vai_tro: QUY_DINH_CHI_TIET_DIA_DIEM
+    - so_hieu: 167/2025/NĐ-CP
+      id_dieu: vb:167-2025-nd-cp:d:1:k:1
+      vai_tro: SUA_DOI_BUU_CHINH_CPN
+
+  dinh_nghia_cua_khau_theo_phuong_thuc:
+    - phuong_thuc: DUONG_BIEN
+      cua_khau_nhap_cho_phep: Cảng biển nơi hàng hóa được dỡ xuống hoặc cảng biển ghi trên vận đơn nơi hàng hóa được vận chuyển đến (và trường hợp đặc thù ICD Phước Long - TP.HCM theo khoản 4 Điều 4).
+      cam_cua_khau_phu_loi_mo: false
+      id_dieu: vb:31-2026-qd-ttg:d:4
+    - phuong_thuc: DUONG_HANG_KHONG
+      cua_khau_nhap_cho_phep: Cảng hàng không nơi hàng hóa được dỡ xuống hoặc cảng hàng không ghi trên vận đơn nơi hàng hóa được vận chuyển đến.
+      cam_cua_khau_phu_loi_mo: false
+      id_dieu: vb:31-2026-qd-ttg:d:4
+    - phuong_thuc: DUONG_SAT
+      cua_khau_nhap_cho_phep: Ga đường sắt liên vận quốc tế ở biên giới.
+      cam_cua_khau_phu_loi_mo: true
+      id_dieu: vb:31-2026-qd-ttg:d:4
+    - phuong_thuc: DUONG_BO
+      cua_khau_nhap_cho_phep: Cửa khẩu quốc tế hoặc cửa khẩu chính nơi hàng hóa nhập khẩu đi vào lãnh thổ Việt Nam (KHÔNG làm thủ tục qua cửa khẩu phụ, lối mở biên giới).
+      cam_cua_khau_phu_loi_mo: true
+      id_dieu: vb:31-2026-qd-ttg:d:4
+    - phuong_thuc: DUONG_THUY_NOI_DIA
+      cua_khau_nhap_cho_phep: Cửa khẩu quốc tế hoặc cửa khẩu chính đường sông nơi hàng hóa nhập khẩu đi vào lãnh thổ Việt Nam (KHÔNG làm thủ tục qua cửa khẩu phụ, lối mở biên giới).
+      cam_cua_khau_phu_loi_mo: true
+      id_dieu: vb:31-2026-qd-ttg:d:4
+    - phuong_thuc: BUU_CHINH_CHUYEN_PHAT_NHANH
+      cua_khau_nhap_cho_phep: Chi cục Hải quan khu vực quản lý địa điểm tập kết, kiểm tra, giám sát tập trung đối với hàng bưu chính, hàng chuyển phát nhanh.
+      cam_cua_khau_phu_loi_mo: false
+      id_dieu: vb:167-2025-nd-cp:d:1:k:1
+
+  quy_tac_van_don_hon_hop:
+    mo_ta: Trường hợp lô hàng nhập khẩu có nhiều chủng loại (vừa có hàng thuộc Danh mục 31/2026/QĐ-TTg vừa có hàng ngoài Danh mục) đi chung vận đơn thì toàn bộ lô hàng phải làm thủ tục hải quan tại hải quan cửa khẩu nhập theo Điều 4.
+    id_dieu: vb:31-2026-qd-ttg:d:3
+
+  nhom_khong_in_ma_hs:
+    - nhom: '11'
+      ten_nhom: Hàng hóa nhập khẩu thuộc Danh mục có ảnh hưởng đến quốc phòng, an ninh do Chính phủ ban hành
+      co_quan_ban_hanh: CP
+      id_dieu: vb:31-2026-qd-ttg:d:3
+    - nhom: '12'
+      ten_nhom: Hàng hóa nhập khẩu từ các quốc gia, vùng lãnh thổ có cảnh báo về nguy cơ dịch bệnh theo thông báo của Bộ Nông nghiệp và Môi trường
+      co_quan_ban_hanh: BNNMT
+      id_dieu: vb:31-2026-qd-ttg:d:3
+
+  truong_hop_mien_cua_khau_bat_buoc:
+    - ma_ngoai_le: CK31_NHA_MAY_CONG_TRINH
+      diem: 'a'
+      ten: Thiết bị, máy móc, vật tư nhập khẩu xây dựng nhà máy, công trình
+      dia_diem_thay_the: Hải quan nơi có nhà máy, công trình hoặc kho của nhà máy, công trình
+      muc_dich_ap_dung: [TAO_TAI_SAN_CO_DINH, SAN_XUAT_NOI_BO]
+      loai_hinh_goi_y: [A12]
+      id_dieu: vb:31-2026-qd-ttg:d:3
+    - ma_ngoai_le: CK31_GIA_CONG_SXXK_CHE_XUAT
+      diem: 'b'
+      ten: Hàng hóa nhập khẩu phục vụ gia công, sản xuất tiêu dùng trong nước, sản xuất xuất khẩu và chế xuất
+      dia_diem_thay_the: Hải quan nơi có trụ sở chính/chi nhánh/cơ sở sản xuất hoặc Hải quan quản lý gia công, sản xuất nơi có cơ sở sản xuất hoặc cửa khẩu nhập
+      muc_dich_ap_dung: [GIA_CONG_SXXK_XUAT_KHAU, SAN_XUAT_NOI_BO]
+      loai_hinh_goi_y: [E21, E31, E11, E15]
+      id_dieu: vb:31-2026-qd-ttg:d:3
+    - ma_ngoai_le: CK31_KHU_PHI_THUE_QUAN_KHO_NGOAI_QUAN
+      diem: 'c'
+      ten: Hàng đưa từ nước ngoài vào khu phi thuế quan, kho ngoại quan (trừ hàng gửi kho ngoại quan xuất đi nước khác cần mã số TNTX BCT phải gửi tại tỉnh/TP có cửa khẩu nhập hoặc xuất)
+      dia_diem_thay_the: Hải quan quản lý khu phi thuế quan, kho ngoại quan
+      muc_dich_ap_dung: [KHO_NGOAI_QUAN_QUA_CANH]
+      loai_hinh_goi_y: [C11, C21]
+      id_dieu: vb:31-2026-qd-ttg:d:3
+    - ma_ngoai_le: CK31_CUA_HANG_MIEN_THUE
+      diem: 'd'
+      ten: Hàng hóa nhập khẩu bán tại cửa hàng miễn thuế
+      dia_diem_thay_the: Hải quan quản lý cửa hàng miễn thuế theo khoản 1 Điều 47 Luật Hải quan
+      muc_dich_ap_dung: [CUA_HANG_MIEN_THUE]
+      id_dieu: vb:31-2026-qd-ttg:d:3
+    - ma_ngoai_le: CK31_CUU_TRO_KHAN_CAP
+      diem: 'đ'
+      ten: Hàng hóa phục vụ yêu cầu cứu trợ khẩn cấp
+      dia_diem_thay_the: Hải quan nơi xảy ra thiên tai, dịch bệnh hoặc có yêu cầu cứu trợ khẩn cấp
+      muc_dich_ap_dung: [VIEN_TRO_NHAN_DAO]
+      loai_hinh_goi_y: [H11]
+      id_dieu: vb:31-2026-qd-ttg:d:3
+    - ma_ngoai_le: CK31_AN_NINH_QUOC_PHONG
+      diem: 'e'
+      ten: Hàng hóa chuyên dùng nhập khẩu phục vụ an ninh, quốc phòng theo khoản 2 Điều 50 Luật Hải quan
+      dia_diem_thay_the: Hải quan theo đề nghị của người khai hải quan
+      muc_dich_ap_dung: [AN_NINH_QUOC_PHONG]
+      id_dieu: vb:31-2026-qd-ttg:d:3
+    - ma_ngoai_le: CK31_KHO_XANG_DAU_DU_DIEU_KIEN
+      diem: 'g'
+      ten: Xăng các loại nhập khẩu từ nước ngoài hoặc từ kho ngoại quan nhập khẩu vào nội địa của thương nhân có kho xăng dầu đủ điều kiện kiểm tra, giám sát hải quan
+      dia_diem_thay_the: Hải quan nơi thương nhân có kho xăng dầu đáp ứng điều kiện kiểm tra, giám sát hải quan
+      muc_dich_ap_dung: [KHO_XANG_DAU_DU_DIEU_KIEN]
+      ma_hs_ap_dung: ['2710']
+      id_dieu: vb:31-2026-qd-ttg:d:3
+    - ma_ngoai_le: CK31_DONG_CHUNG_CONTAINER_CFS
+      diem: 'h'
+      ten: Hàng hóa nhập khẩu đóng chung container đưa về địa điểm thu gom hàng lẻ (CFS)
+      dia_diem_thay_the: Hải quan quản lý địa điểm thu gom hàng lẻ (CFS)
+      muc_dich_ap_dung: [DONG_CHUNG_CFS]
+      id_dieu: vb:31-2026-qd-ttg:d:3
+    - ma_ngoai_le: CK31_CHUYEN_PHAT_NHANH_BUU_CHINH
+      diem: 'i'
+      ten: Hàng hóa gửi qua dịch vụ bưu chính, chuyển phát nhanh
+      dia_diem_thay_the: Hải quan khu vực quản lý địa điểm tập kết, kiểm tra, giám sát tập trung hàng bưu chính, chuyển phát nhanh
+      muc_dich_ap_dung: [BUU_CHINH_TMDT]
+      phuong_thuc_van_tai: [BUU_CHINH_CHUYEN_PHAT_NHANH]
+      loai_hinh_goi_y: [H11]
+      id_dieu: vb:167-2025-nd-cp:d:1:k:1
+    - ma_ngoai_le: CK31_ICD_MY_DINH_LONG_BIEN
+      diem: 'k'
+      ten: Hàng hóa làm thủ tục nhập khẩu tại cảng cạn ICD Mỹ Đình, cảng cạn Long Biên (TP. Hà Nội) theo quy định của Thủ tướng Chính phủ
+      dia_diem_thay_the: Hải quan quản lý cảng cạn ICD Mỹ Đình hoặc ICD Long Biên (TP. Hà Nội)
+      muc_dich_ap_dung: [ICD_MY_DINH_LONG_BIEN]
+      id_dieu: vb:31-2026-qd-ttg:d:3
+    - ma_ngoai_le: CK31_TRUONG_HOP_KHAC_THU_TUONG
+      diem: 'l'
+      ten: Các trường hợp khác theo Quyết định của Thủ tướng Chính phủ
+      dia_diem_thay_the: Theo quyết định cụ thể của Thủ tướng Chính phủ
+      muc_dich_ap_dung: [KHAC_QUYET_DINH_TTG]
+      id_dieu: vb:31-2026-qd-ttg:d:3
+
+thuong_mai_bien_gioi_va_cua_khau_phu:
+  van_ban_khung:
+    - so_hieu: 14/2018/NĐ-CP
+      id_dieu: vb:14-2018-nd-cp:d:6
+      noi_dung_chinh: UBND tỉnh biên giới công bố danh mục cửa khẩu phụ, lối mở biên giới được phép mua bán, trao đổi sau khi thống nhất với bộ ngành bảo đảm lực lượng KTCN.
+    - so_hieu: 122/2024/NĐ-CP
+      id_dieu: vb:122-2024-nd-cp:d:1:k:2
+      noi_dung_chinh: Thương nhân mua bán qua biên giới thanh toán qua ngân hàng hoặc bù trừ; thanh toán tiền mặt chỉ áp dụng cho cư dân biên giới; hàng phải đáp ứng tiêu chuẩn, truy xuất nguồn gốc nước nhập khẩu (Điều 4a).
+    - so_hieu: 122/2024/NĐ-CP
+      id_dieu: vb:122-2024-nd-cp:d:2
+      noi_dung_chinh: Lộ trình từ 01/01/2029 cư dân biên giới phải có mặt trực tiếp; từ 01/01/2030 chỉ thông quan tại cửa khẩu/lối mở đã hoàn thành thủ tục mở nâng cấp và có thỏa thuận song phương.
+    - so_hieu: 33/2025/TT-BCT
+      id_dieu: vb:33-2025-tt-bct:d:1
+      noi_dung_chinh: Danh mục hàng hóa được phép mua bán, trao đổi qua cửa khẩu phụ, lối mở biên giới ngoài khu kinh tế cửa khẩu (sửa Phụ lục I Thông tư 01/2018/TT-BCT).
+  nhom_chuong_duoc_phep_cua_khau_phu:
+    - '07'
+    - '08'
+    - '10'
+    - '11'
+    - '12'
+    - '25'
+    - '26'
+    - '27'
+    - '39'
+    - '40'
+    - '41'
+    - '44'
+    - '50'
+    - '51'
+    - '52'
+    - '53'
+    - '54'
+    - '55'
+    - '56'
+    - '58'
+    - '59'
+    - '60'
+    - '72'
+    - '73'
+    - '74'
+    - '75'
+    - '76'
+    - '78'
+    - '79'
+    - '80'
+  quy_tac_ma_hs_33_2025:
+    - { chuong: '07', loai_pham_vi: CHI_GOM, tien_to_cho_phep: ['0714'], mo_ta: 'Chỉ áp dụng cho sắn (0714)' }
+    - { chuong: '08', loai_pham_vi: CHI_GOM, tien_to_cho_phep: ['0801'], mo_ta: 'Chỉ áp dụng cho hạt điều (0801)' }
+    - { chuong: '10', loai_pham_vi: CHI_GOM, tien_to_cho_phep: ['1005'], mo_ta: 'Chỉ áp dụng cho ngô (1005)' }
+    - { chuong: '11', loai_pham_vi: TOAN_BO, mo_ta: 'Toàn bộ Chương 11' }
+    - { chuong: '12', loai_pham_vi: CHI_GOM, tien_to_cho_phep: ['1201', '1212'], mo_ta: 'Chỉ áp dụng cho đậu tương (1201) và nhóm 1212' }
+    - { chuong: '25', loai_pham_vi: TRU_NHOM, tien_to_loai_tru: ['2501'], mo_ta: 'Toàn bộ Chương 25, trừ nhóm 2501' }
+    - { chuong: '26', loai_pham_vi: TRU_NHOM, tien_to_loai_tru: ['2618', '2619', '2620', '2621'], mo_ta: 'Toàn bộ Chương 26, trừ 2618, 2619, 2620, 2621' }
+    - { chuong: '27', loai_pham_vi: CHI_GOM, tien_to_cho_phep: ['2701', '2704'], mo_ta: 'Chỉ áp dụng cho than đá (2701) và than cốc (2704)' }
+    - { chuong: '39', loai_pham_vi: TRU_KHOANG, khoang_loai_tru: [['3915', '3926']], mo_ta: 'Toàn bộ Chương 39, trừ nhóm 3915–3926' }
+    - { chuong: '40', loai_pham_vi: TRU_KHOANG, khoang_loai_tru: [['4004', '4004'], ['4010', '4017']], mo_ta: 'Toàn bộ Chương 40, trừ 4004 và nhóm 4010–4017' }
+    - { chuong: '41', loai_pham_vi: TRU_KHOANG, khoang_loai_tru: [['4101', '4103']], mo_ta: 'Toàn bộ Chương 41, trừ nhóm 4101–4103' }
+    - { chuong: '44', loai_pham_vi: TRU_KHOANG, khoang_loai_tru: [['4403', '4403'], ['4407', '4407'], ['4414', '4420']], mo_ta: 'Toàn bộ Chương 44, trừ nhóm 4403, 4407, 4414–4420' }
+    - { chuong: '50', loai_pham_vi: TOAN_BO, mo_ta: 'Toàn bộ Chương 50' }
+    - { chuong: '51', loai_pham_vi: TRU_NHOM, tien_to_loai_tru: ['5103'], mo_ta: 'Toàn bộ Chương 51, trừ nhóm 5103' }
+    - { chuong: '52', loai_pham_vi: TRU_NHOM, tien_to_loai_tru: ['5202'], mo_ta: 'Toàn bộ Chương 52, trừ nhóm 5202' }
+    - { chuong: '53', loai_pham_vi: TOAN_BO, mo_ta: 'Toàn bộ Chương 53' }
+    - { chuong: '54', loai_pham_vi: TOAN_BO, mo_ta: 'Toàn bộ Chương 54' }
+    - { chuong: '55', loai_pham_vi: TOAN_BO, mo_ta: 'Toàn bộ Chương 55' }
+    - { chuong: '56', loai_pham_vi: TOAN_BO, mo_ta: 'Toàn bộ Chương 56' }
+    - { chuong: '58', loai_pham_vi: TRU_NHOM, tien_to_loai_tru: ['5805', '5811'], mo_ta: 'Toàn bộ Chương 58, trừ nhóm 5805, 5811' }
+    - { chuong: '59', loai_pham_vi: TOAN_BO, mo_ta: 'Toàn bộ Chương 59' }
+    - { chuong: '60', loai_pham_vi: TOAN_BO, mo_ta: 'Toàn bộ Chương 60' }
+    - { chuong: '72', loai_pham_vi: CHI_GOM, tien_to_cho_phep: ['7201', '7202'], mo_ta: 'Chỉ áp dụng cho gang thỏi (7201) và hợp kim fero (7202)' }
+    - { chuong: '73', loai_pham_vi: TRU_KHOANG, khoang_loai_tru: [['7321', '7326']], mo_ta: 'Toàn bộ Chương 73, trừ nhóm 7321–7326' }
+    - { chuong: '74', loai_pham_vi: TRU_NHOM, tien_to_loai_tru: ['7404', '7418'], mo_ta: 'Toàn bộ Chương 74, trừ 7404 và nhóm 7418' }
+    - { chuong: '75', loai_pham_vi: TRU_NHOM, tien_to_loai_tru: ['7503'], mo_ta: 'Toàn bộ Chương 75, trừ 7503' }
+    - { chuong: '76', loai_pham_vi: TRU_NHOM, tien_to_loai_tru: ['7602', '7615', '7616'], mo_ta: 'Toàn bộ Chương 76, trừ 7602 và nhóm 7615, 7616' }
+    - { chuong: '78', loai_pham_vi: TRU_NHOM, tien_to_loai_tru: ['7802', '7806'], mo_ta: 'Toàn bộ Chương 78, trừ 7802 và nhóm 7806' }
+    - { chuong: '79', loai_pham_vi: TRU_NHOM, tien_to_loai_tru: ['7902', '7907'], mo_ta: 'Toàn bộ Chương 79, trừ 7902 và nhóm 7907' }
+    - { chuong: '80', loai_pham_vi: TRU_NHOM, tien_to_loai_tru: ['8002', '8007'], mo_ta: 'Toàn bộ Chương 80, trừ 8002 và nhóm 8007' }
+  bat_buoc_kiem_dich_attp: Hàng hóa mua bán, trao đổi qua biên giới và chợ biên giới vẫn phải thực hiện đầy đủ kiểm dịch y tế, động vật, thực vật, thủy sản, chất lượng và ATTP (Điều 8 và Điều 19 Nghị định 14/2018/NĐ-CP).
+
+che_do_van_chuyen_hai_quan:
+  - ma_che_do: VAN_CHUYEN_CHIU_GIAM_SAT_HAI_QUAN
+    ten: Vận chuyển hàng hóa chịu sự giám sát hải quan theo hình thức vận chuyển độc lập (OLA) / chuyển cửa khẩu
+    van_ban_ap_dung:
+      - so_hieu: 54/2014/QH13
+        id_dieu: vb:54-2014-qh13:d:64
+      - so_hieu: 54/2014/QH13
+        id_dieu: vb:54-2014-qh13:d:65
+      - so_hieu: 38/2015/TT-BTC
+        id_dieu: vb:38-2015-tt-btc:d:50
+      - so_hieu: 121/2025/TT-BTC
+        id_dieu: vb:121-2025-tt-btc:d:1:k:20
+      - so_hieu: 121/2025/TT-BTC
+        id_dieu: vb:121-2025-tt-btc:d:1:k:21
+    dieu_kien_tuyen_va_niemphong: Hàng chịu giám sát phải vận chuyển đúng tuyến đường, đúng cửa khẩu, đúng thời hạn đã đăng ký; bảo quản nguyên trạng hàng hóa và niêm phong hải quan/định vị GPS.
+    ho_so_bat_buoc:
+      - Tờ khai vận chuyển độc lập (OLA) trên hệ thống xử lý dữ liệu điện tử hải quan theo mẫu số 07 Phụ lục II Thông tư 121/2025/TT-BTC; bổ sung Bản kê chi tiết hàng hóa theo mẫu số 09 (và mẫu số 09b nếu thay đổi phương tiện/chặng vận chuyển), hoặc 03 bản chính Bản kê theo mẫu 21a/BKVC/GSQL Phụ lục V khi Hệ thống gặp sự cố
+      - Chứng từ vận tải (vận đơn / không vận đơn) khi vận chuyển đường biển, đường hàng không, đường sắt
+      - Giấy phép quá cảnh hoặc thông báo kết quả KTCN (nếu thuộc diện phải có theo quy định)
+    luu_y_van_hanh: Hàng thuộc Danh mục 31/2026/QĐ-TTg không được dùng thủ tục chuyển cửa khẩu về nội địa để né cửa khẩu nhập bắt buộc, trừ 11 trường hợp ngoại lệ tại khoản 3 Điều 3 QĐ 31/2026/QĐ-TTg.
+
+  - ma_che_do: QUA_CANH
+    ten: Hàng hóa quá cảnh lãnh thổ Việt Nam
+    van_ban_ap_dung:
+      - so_hieu: 05/2017/QH14
+        id_dieu: vb:05-2017-qh14:d:45
+      - so_hieu: 05/2017/QH14
+        id_dieu: vb:05-2017-qh14:d:46
+      - so_hieu: 05/2017/QH14
+        id_dieu: vb:05-2017-qh14:d:47
+      - so_hieu: 08/2015/NĐ-CP
+        id_dieu: vb:08-2015-nd-cp:d:43
+      - so_hieu: 292/2026/NĐ-CP
+        id_dieu: vb:292-2026-nd-cp:d:25
+      - so_hieu: 292/2026/NĐ-CP
+        id_dieu: vb:292-2026-nd-cp:d:26
+      - so_hieu: 167/2025/NĐ-CP
+        id_dieu: vb:167-2025-nd-cp:d:1:k:23
+      - so_hieu: 121/2025/TT-BTC
+        id_dieu: vb:121-2025-tt-btc:d:1:k:22
+    thoi_han_toi_da_ngay: 30
+    gia_han_duoc_phep: true
+    dieu_kien_tuyen_va_niemphong: Chỉ được quá cảnh qua cửa khẩu quốc tế và đúng tuyến đường vận chuyển quá cảnh; làm thủ tục tại hải quan cửa khẩu nhập đầu tiên và cửa khẩu xuất cuối cùng (hàng quá cảnh đường bộ qua đất liền khai tờ khai vận chuyển độc lập).
+    yeu_cau_giay_phep_dac_thu:
+      - Vũ khí, vật liệu nổ, tiền chất thuốc nổ, công cụ hỗ trợ — Thủ tướng xem xét quyết định (Bộ Công Thương trình hoặc cấp phép theo khoản 1 Điều 26 NĐ 292/2026/NĐ-CP).
+      - Hàng thuộc Danh mục cấm XK/NK, tạm ngừng XK/NK, cấm kinh doanh — Bộ trưởng Bộ Công Thương cấp Giấy phép quá cảnh.
+    ho_so_bat_buoc:
+      - Tờ khai vận chuyển độc lập (mẫu số 07) và các Bản kê hàng quá cảnh theo mẫu số 09, mẫu số 10, mẫu số 11 Phụ lục II Thông tư 121/2025/TT-BTC (hoặc bản kê hàng quá cảnh nếu quá cảnh không qua lãnh thổ đất liền)
+      - Bản chụp chứng từ vận tải (đường biển, hàng không, đường sắt)
+      - Bản chính Giấy phép quá cảnh và kết quả kiểm tra chuyên ngành (nếu thuộc diện quản lý)
+    luu_y_van_hanh: Thời gian quá cảnh tối đa 30 ngày kể từ ngày hoàn thành thủ tục tại cửa khẩu nhập (trừ trường hợp lưu kho hoặc hư hỏng, tổn thất được gia hạn — giải quyết gia hạn trong 07 ngày làm việc từ khi đủ hồ sơ theo Điều 27 NĐ 292/2026/NĐ-CP). Hàng quá cảnh muốn tiêu thụ nội địa phải tuân thủ đầy đủ quy định quản lý XNK như nhập khẩu kinh doanh.
+
+  - ma_che_do: TRUNG_CHUYEN
+    ten: Hàng hóa trung chuyển tại cảng biển Việt Nam
+    van_ban_ap_dung:
+      - so_hieu: 08/2015/NĐ-CP
+        id_dieu: vb:08-2015-nd-cp:d:44
+      - so_hieu: 167/2025/NĐ-CP
+        id_dieu: vb:167-2025-nd-cp:d:1:k:24
+      - so_hieu: 121/2025/TT-BTC
+        id_dieu: vb:121-2025-tt-btc:d:1:k:23
+    thoi_han_toi_da_ngay: 30
+    gia_han_duoc_phep: true
+    dieu_kien_tuyen_va_niemphong: Chỉ áp dụng cho hàng vận chuyển bằng đường biển từ nước ngoài vào bến cảng thuộc cảng biển Việt Nam rồi đưa ra nước ngoài (tại cùng bến cảng hoặc chuyển sang bến/cảng biển khác); giữ nguyên trạng, nguyên niêm phong hải quan hoặc niêm phong hãng tàu trong suốt quá trình lưu giữ và vận chuyển giữa các cảng.
+    ho_so_bat_buoc:
+      - Tờ khai hải quan / tờ khai vận chuyển độc lập (nếu vận chuyển giữa các cảng biển hoặc giữa các bến cảng) hoặc chứng từ thay thế tờ khai
+      - Vận đơn đường biển / bản khai hàng hóa nhập khẩu
+    luu_y_van_hanh: Thời hạn lưu giữ hàng trung chuyển tại cảng biển không quá 30 ngày kể từ ngày hoàn thành thủ tục hải quan tại cửa khẩu nhập (chỉ gia hạn tương ứng khi hư hỏng, tổn thất và được hải quan chấp thuận). Miễn ghi nhãn hàng hóa theo điểm b khoản 2 Điều 35 Nghị định 37/2026/NĐ-CP.

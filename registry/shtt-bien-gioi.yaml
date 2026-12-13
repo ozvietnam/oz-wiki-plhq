@@ -1,0 +1,133 @@
+# Sổ tri thức Bảo hộ Sở hữu trí tuệ tại biên giới & Ghi nhãn hàng hóa — phục vụ `oz-shtt` và `ho-so-tuan-thu@1`
+# Mọi con số thời hạn, tiền bảo đảm và id_dieu đều đối chiếu nguyên văn nguồn bậc A (Luật 54/2014/QH13, Luật SHTT 50/2005/QH11 & 07/2022/QH15, TT 13/2015, 13/2020, 06/2026/TT-BTC, NĐ 37/2026/NĐ-CP, NĐ 99/2013, NĐ 46/2024, NĐ 98/2020).
+chuan_shtt_bien_gioi: shtt-bien-gioi@1
+
+giam_sat_va_tam_dung_thong_quan_shtt:
+  van_ban_khung:
+    - so_hieu: 54/2014/QH13
+      id_dieu: vb:54-2014-qh13:d:73
+      vai_tro: NGUYEN_TAC_KIEM_TRA_GIAM_SAT_SHTT
+    - so_hieu: 50/2005/QH11
+      id_dieu: vb:50-2005-qh11:d:216
+      vai_tro: BIEN_PHAP_KIEM_SOAT_SHTT_XNK
+    - so_hieu: 07/2022/QH15
+      id_dieu: vb:07-2022-qh15:d:1:k:80
+      vai_tro: SUA_DOI_LUAT_SHTT
+    - so_hieu: 13/2015/TT-BTC
+      id_dieu: vb:13-2015-tt-btc:d:6
+      vai_tro: HO_SO_GIAM_SAT_VA_TAM_DUNG
+    - so_hieu: 13/2020/TT-BTC
+      id_dieu: vb:13-2020-tt-btc:d:1:k:7
+      vai_tro: SUA_DOI_THU_TUC_DIEN_TU_SHTT
+    - so_hieu: 06/2026/TT-BTC
+      id_dieu: vb:06-2026-tt-btc:d:1:k:4
+      vai_tro: CHU_DONG_TAM_DUNG_VA_TMDT_BIEN_GIOI
+
+  quy_trinh_nghiep_vu:
+    - ma_quy_trinh: NOP_DON_KIEM_TRA_GIAM_SAT_SHTT
+      ten: Nộp đơn đề nghị kiểm tra, giám sát hàng hóa XNK liên quan đến quyền SHTT
+      co_quan_tiep_nhan: Cục Hải quan (nộp điện tử qua Hệ thống xử lý dữ liệu điện tử hải quan theo TT 06/2026/TT-BTC)
+      thoi_han_xu_ly_don_ngay_lam_viec: 20
+      thoi_han_hieu_luc_don_nam: 2
+      gia_han_toi_da_nam: 2
+      id_dieu: vb:06-2026-tt-btc:d:1:k:3
+      can_cu_bo_sung: vb:54-2014-qh13:d:74
+      ho_so_chinh:
+        - Đơn đề nghị kiểm tra, giám sát và văn bản ủy quyền (nếu ủy quyền nộp đơn)
+        - Bản sao văn bằng bảo hộ SHCN / giấy chứng nhận đăng ký hợp đồng chuyển giao / quyền tác giả, quyền liên quan đang còn hiệu lực tại Việt Nam
+        - Mô tả chi tiết hàng hóa xâm phạm, ảnh chụp và đặc điểm phân biệt hàng thật — hàng xâm phạm quyền SHTT
+        - Danh sách người XNK hợp pháp và danh sách đối tượng có khả năng XNK hàng hóa xâm phạm (nếu có)
+
+    - ma_quy_trinh: TAM_DUNG_LAM_THU_TUC_HAI_QUAN_THEO_YEU_CAU
+      ten: Tạm dừng làm thủ tục hải quan đối với lô hàng có dấu hiệu xâm phạm SHTT theo yêu cầu chủ thể quyền
+      co_quan_tiep_nhan: Hải quan nơi đăng ký tờ khai / nơi làm thủ tục lô hàng
+      thoi_han_tiep_nhan_gio_lam_viec: 2
+      thoi_han_phan_hoi_sau_thong_bao_ngay_lam_viec: 3
+      thoi_han_tam_dung_ban_dau_ngay_lam_viec: 10
+      thoi_han_tam_dung_toi_da_sau_gia_han_ngay_lam_viec: 20
+      id_dieu: vb:54-2014-qh13:d:76
+      can_cu_bo_sung: vb:13-2015-tt-btc:d:10
+      khoan_bao_dam:
+        ty_le_phan_tram_gia_tri_lo_hang: 20
+        toi_thieu_vnd_neu_khong_xac_dinh_gia_tri: 20000000
+        hinh_thuc_thay_the: Chứng thư bảo lãnh của ngân hàng hoặc tổ chức tín dụng khác (nộp thay hoặc song song khoản tiền đảm bảo theo khoản 2 Điều 217 Luật SHTT và Điều 9 TT 13/2015/TT-BTC)
+        thoi_han_hoan_tra_sau_hoan_thanh_thu_tuc_ngay_lam_viec: 10
+        id_dieu: vb:50-2005-qh11:d:217
+      ho_so_chinh:
+        - Đơn đề nghị tạm dừng làm thủ tục hải quan (mẫu 02-SHTT)
+        - Tài liệu chứng minh chủ thể quyền SHTT và đặc điểm nhận diện hàng xâm phạm
+        - Khoản tiền bảo đảm 20% giá trị lô hàng (tối thiểu 20.000.000 VNĐ) hoặc chứng thư bảo lãnh tổ chức tín dụng
+
+    - ma_quy_trinh: CHU_DONG_TAM_DUNG_VA_TMDT_BIEN_GIOI
+      ten: Cơ quan hải quan chủ động tạm dừng thông quan hàng giả mạo SHTT & kiểm soát giao dịch TMĐT xuyên biên giới
+      co_quan_thuc_hien: Đội trưởng Hải quan nơi đăng ký tờ khai
+      thoi_han_thong_bao_cho_chu_the_quyen_gio_lam_viec: 8
+      id_dieu: vb:06-2026-tt-btc:d:1:k:4
+      can_cu_tmdt: vb:06-2026-tt-btc:d:1:k:6
+      mo_ta: Khi phân tích cơ sở dữ liệu SHTT hoặc kiểm tra thực tế có căn cứ rõ ràng nghi ngờ hàng hóa là hàng giả mạo nhãn hiệu, chỉ dẫn địa lý hoặc hàng hóa sao chép lậu (kể cả hàng giao dịch qua thương mại điện tử theo Điều 14a TT 06/2026/TT-BTC), Đội trưởng Hải quan ra Quyết định tạm dừng (Mẫu số 10 Phụ lục II) và thông báo cho chủ thể quyền trong vòng 08 giờ làm việc để phối hợp xử lý.
+
+  che_tai_vi_pham_shtt:
+    - so_hieu: 99/2013/NĐ-CP
+      id_dieu: vb:99-2013-nd-cp:d:2
+      noi_dung: Xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp (mức phạt tiền tối đa với tổ chức 500.000.000 VNĐ, cá nhân 250.000.000 VNĐ; Điều 12 xử phạt hành vi nhập khẩu, quá cảnh, buôn bán hàng giả mạo nhãn hiệu, chỉ dẫn địa lý).
+    - so_hieu: 46/2024/NĐ-CP
+      id_dieu: vb:46-2024-nd-cp:d:1:k:19
+      noi_dung: Sửa đổi, bổ sung Nghị định 99/2013/NĐ-CP về thẩm quyền tiếp nhận đơn yêu cầu xử lý xâm phạm SHCN và biện pháp khắc phục hậu quả.
+    - so_hieu: 98/2020/NĐ-CP
+      id_dieu: vb:98-2020-nd-cp:d:3
+      noi_dung: Chế tài xử phạt hoạt động thương mại, sản xuất, buôn bán hàng giả (là căn cứ tham chiếu khái niệm hàng giả tại Điều 1 khoản 1 Thông tư 06/2026/TT-BTC).
+
+ghi_nhan_hang_hoa_nhap_khau_va_xuat_xu:
+  van_ban_hien_hanh: 37/2026/NĐ-CP
+  hieu_luc_tu: '2026-01-23'
+  thay_the_van_ban:
+    - 43/2017/NĐ-CP
+    - 111/2021/NĐ-CP
+  nhan_goc_khi_thong_quan:
+    bat_buoc_nhan_vat_ly: true
+    id_dieu: vb:37-2026-nd-cp:d:42:k:2
+    noi_dung_toi_thieu_khi_thong_quan:
+      - Tên hàng hóa (bằng tiếng nước ngoài hoặc tiếng Việt)
+      - Xuất xứ hàng hóa (hoặc nơi thực hiện công đoạn cuối cùng hoàn thiện hàng hóa; viết tắt tên nước theo TCVN 7217-1)
+      - Tên đầy đủ/viết tắt và địa chỉ tổ chức, cá nhân sản xuất hoặc chịu trách nhiệm về hàng hóa ở nước ngoài (nếu chưa đủ trên nhãn gốc thì phải thể hiện đầy đủ trong chứng từ kèm theo lô hàng)
+  nhan_phu_tieng_viet_truoc_luu_thong:
+    bat_buoc_truoc_luu_thong: true
+    giu_nguyen_nhan_goc: true
+    id_dieu: vb:37-2026-nd-cp:d:39:k:3
+    can_cu_bo_sung: vb:37-2026-nd-cp:d:40
+    co_kich_thuoc_chu_toi_thieu_mm: 0.9
+    noi_dung_bat_buoc_luu_thong:
+      - Tên hàng hóa bằng tiếng Việt
+      - Tên và địa chỉ của tổ chức, cá nhân chịu trách nhiệm về hàng hóa tại Việt Nam
+      - Xuất xứ hàng hóa (không được viết tắt tên nước bằng tiếng Việt khi lưu thông)
+      - Nội dung bắt buộc khác theo tính chất nhóm hàng tại Phụ lục I NĐ 37/2026/NĐ-CP
+    tmdt_va_nhan_dien_tu: Cho phép nhãn phụ thể hiện dưới dạng nhãn điện tử theo Chương IV nhưng phải giữ nguyên nhãn gốc vật lý và chỉ dẫn rõ; kinh doanh trên sàn TMĐT phải công khai thông tin nhãn hàng hóa và lưu trữ chứng từ nhãn tối thiểu 05 năm (khoản 5, 6 Điều 41 NĐ 37/2026/NĐ-CP).
+  truong_hop_mien_ghi_nhan_hoac_mien_nhan_phu:
+    - ma_mien: M35_LOAI_TRU_GHI_NHAN_CHUYEN_CHE
+      ten: Hàng hóa tạm nhập tái xuất, quá cảnh, chuyển khẩu, trung chuyển, gửi kho ngoại quan để xuất khẩu sang nước thứ ba; hành lý/tài sản di chuyển; quà biếu miễn thuế; thực phẩm tươi sống hoặc nguyên liệu/vật liệu xây dựng không bao bì bán trực tiếp
+      muc_dich_ap_dung: [KHO_NGOAI_QUAN_QUA_CANH, HANH_LY_QUA_BIEU_CA_NHAN, TAM_NHAP_TAI_XUAT_HOI_CHO]
+      id_dieu: vb:37-2026-nd-cp:d:35:k:2
+    - ma_mien: M40A_LINH_KIEN_BAO_HANH
+      ten: Linh kiện nhập khẩu để thay thế linh kiện bị hỏng trong dịch vụ bảo hành, không bán ra thị trường
+      muc_dich_ap_dung: [BAO_HANH_SUA_CHUA]
+      loai_hinh_goi_y: [A12]
+      id_dieu: vb:37-2026-nd-cp:d:40
+    - ma_mien: M40B_NGUYEN_LIEU_SAN_XUAT_GIA_CONG
+      ten: Nguyên liệu, phụ gia thực phẩm, chất hỗ trợ chế biến thực phẩm, linh kiện nhập khẩu để sản xuất nội bộ / gia công / SXXK, không bán ra thị trường
+      muc_dich_ap_dung: [SAN_XUAT_NOI_BO, GIA_CONG_SXXK_XUAT_KHAU]
+      loai_hinh_goi_y: [E21, E31, E11, E15, A12]
+      id_dieu: vb:37-2026-nd-cp:d:40
+    - ma_mien: M40C_HANG_MAU_THU_NGHIEM_HOI_CHO
+      ten: Hàng mẫu thử nghiệm, chứng nhận, giám định, nghiên cứu, quảng cáo, trưng bày hội chợ triển lãm, mẫu đối chứng không tiêu thụ trên thị trường
+      muc_dich_ap_dung: [MAU_THU_NGHIEM_NGHIEN_CUU, TAM_NHAP_TAI_XUAT_HOI_CHO]
+      loai_hinh_goi_y: [G13, H11]
+      id_dieu: vb:37-2026-nd-cp:d:40
+    - ma_mien: M40D_THIET_BI_HO_TRO_MAY_MOC_SAN_XUAT
+      ten: Thiết bị hỗ trợ cho máy móc phục vụ hoạt động sản xuất của doanh nghiệp, không đưa ra thị trường
+      muc_dich_ap_dung: [TAO_TAI_SAN_CO_DINH, SAN_XUAT_NOI_BO]
+      loai_hinh_goi_y: [A12]
+      id_dieu: vb:37-2026-nd-cp:d:40
+  chuyen_tiep_nhan_cu:
+    thoi_han_nam: 2
+    chi_tiet: Bao bì và nhãn in đúng quy định NĐ 43/2017/NĐ-CP và NĐ 111/2021/NĐ-CP đã sản xuất, in ấn trước 23/01/2026 được tiếp tục sử dụng không quá 02 năm kể từ 23/01/2026 (đến hết 22/01/2028) theo khoản 4 Điều 98 NĐ 37/2026/NĐ-CP.
+    id_dieu: vb:37-2026-nd-cp:d:98:k:4

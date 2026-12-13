@@ -12,6 +12,8 @@ import { kiemTraSuaDoiDieu } from './lib/sua-doi-dieu.mjs';
 import { docXuatXuFta, kiemTraXuatXuFta } from './lib/xuat-xu-fta.mjs';
 import { docPhongVeThuongMai, kiemTraPhongVeThuongMai } from './lib/phong-ve-thuong-mai.mjs';
 import { docThuTucChuyenNganh, kiemTraThuTucChuyenNganh } from './lib/thu-tuc-chuyen-nganh.mjs';
+import { docBienGioiVanChuyen, kiemTraBienGioiVanChuyen } from './lib/bien-gioi-van-chuyen.mjs';
+import { docShttBienGioi, kiemTraShttBienGioi } from './lib/shtt-bien-gioi.mjs';
 import { kiemTraLoaiHinhHaiQuan } from './lib/thuc-the-plhq.mjs';
 import { kiemTraKhoDreamDeXuat } from './lib/ngu-mo-plhq.mjs';
 
@@ -33,6 +35,7 @@ export function kiemTra(so, opts = {}) {
   const checkFta = opts.kiemFta ?? opts.kiemXuatXuFta ?? (opts.root !== undefined);
   const checkPvtm = opts.kiemPvtm ?? opts.kiemPhongVeThuongMai ?? (opts.root !== undefined);
   const checkThuTuc = opts.kiemThuTuc ?? opts.kiemThuTucChuyenNganh ?? (opts.root !== undefined);
+  const checkBienGioiShtt = opts.kiemBienGioiShtt ?? (opts.root !== undefined);
   const checkLoaiHinh = opts.kiemLoaiHinh ?? (opts.root !== undefined);
   const checkDream = opts.kiemDream ?? (opts.root !== undefined);
   const loi = [];
@@ -309,6 +312,27 @@ export function kiemTra(so, opts = {}) {
         for (const msg of kiemTraThuTucChuyenNganh(thuTucDoc, so, root)) L(tepThuTuc, msg);
       } catch (e) {
         L(tepThuTuc, `không đọc được: ${e.message.split('\n')[0]}`);
+      }
+    }
+  }
+
+  if (checkBienGioiShtt) {
+    const tepBg = 'registry/bien-gioi-van-chuyen.yaml';
+    if (existsSync(join(root, tepBg))) {
+      try {
+        const bgDoc = docBienGioiVanChuyen(root);
+        for (const msg of kiemTraBienGioiVanChuyen(bgDoc, so, root)) L(tepBg, msg);
+      } catch (e) {
+        L(tepBg, `không đọc được: ${e.message.split('\n')[0]}`);
+      }
+    }
+    const tepShtt = 'registry/shtt-bien-gioi.yaml';
+    if (existsSync(join(root, tepShtt))) {
+      try {
+        const shttDoc = docShttBienGioi(root);
+        for (const msg of kiemTraShttBienGioi(shttDoc, so, root)) L(tepShtt, msg);
+      } catch (e) {
+        L(tepShtt, `không đọc được: ${e.message.split('\n')[0]}`);
       }
     }
   }

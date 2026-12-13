@@ -2113,7 +2113,7 @@ function trichCoQuanVaLoaiTuCauHoi(normText, store) {
   if (/(?:^|\s)(?:cac|theo|nhung|la|o|cua|va|hay|hoac|voi)?\s*quyet\s+dinh(?:\s+[a-z0-9]+){0,3}\s+nao\b|\bquyet\s+dinh(?:\s+[a-z0-9]+){0,2}\s+nao\s+cua\s+thu\s+tuong\b/i.test(normText)) {
     mentionedDocTypes.add('QUYET_DINH');
   }
-  if (/quy\s+chuan(?:\s+ky\s+thuat)?(?:\s+quoc\s+gia)?(?:\s+nao|\s+cua\b)/i.test(normText)) {
+  if (/\b(?:qcvn|hop\s+quy|quy\s+chuan\s+ky\s+thuat|quy\s+chuan\s+quoc\s+gia)\b|quy\s+chuan(?:\s+[a-z0-9]+){0,2}\s+(?:nao|cua)\b/i.test(normText)) {
     mentionedDocTypes.add('TIEU_CHUAN');
   }
 
@@ -2394,11 +2394,14 @@ export function phanLoaiChuDeDanSuNoiDia(qInfo) {
  */
 export function laYeuCauMienGiamHoanThueXnk(normText, requireExplicitMien = false) {
   const s = String(normText || '');
+  const hasSurplusScrap = !requireExplicitMien
+    && /\b(?:phe\s+lieu[\s,]+phe\s+pham|nguyen\s+lieu[\s,]+vat\s+tu\s+du\s+thua|vat\s+tu\s+du\s+thua)\b/.test(s);
   const hasPhrase = requireExplicitMien
     ? /\bmien\s+thue\b/.test(s)
-    : /\b(?:mien\s+thue|hoan\s+thue|khong\s+thu\s+thue|mien\s+giam\s+thue|giam\s+thue)\b/.test(s);
+    : (hasSurplusScrap || /\b(?:mien\s+thue|hoan\s+thue|khong\s+thu\s+thue|mien\s+giam\s+thue|giam\s+thue|danh\s+muc\s+mien\s+thue|dinh\s+muc\s+mien\s+thue|khong\s+chiu\s+thue\s+(?:xnk|nk|xk|nhap\s+khau|xuat\s+khau))\b/.test(s));
   if (!hasPhrase) return false;
-  const hasExplicitXnkDuty = /\b(?:mien|hoan|giam|khong\s+thu)\s+thue\s+(?:xnk|nk|xk|nhap\s+khau|xuat\s+khau)\b/.test(s);
+  const hasExplicitXnkDuty = hasSurplusScrap
+    || /\b(?:mien|hoan|giam|khong\s+thu|khong\s+chiu)\s+thue(?:\s+xuat\s+khau[\s,]*)?(?:\s+thue)?\s+(?:xnk|nk|xk|nhap\s+khau|xuat\s+khau)\b/.test(s);
   return hasExplicitXnkDuty || !/\b(?:gtgt|gia\s+tri\s+gia\s+tang|vat)\b/.test(s);
 }
 
@@ -2571,7 +2574,7 @@ function lamMoiVanBanLienQuan(refs, store, opts = {}) {
     } else if (tinhTrang === 'CHUA_CO_HIEU_LUC') {
       if (khopTrucTiep && !taiNgay && activePredecessors.length === 0) {
         prio = 3;
-      } else if (!taiNgay && allowFutureYearSet?.has(k) && activePredecessors.length === 0) {
+      } else if (!taiNgay && allowFutureYearSet?.has(k)) {
         prio = 2;
       } else {
         prio = 1;
@@ -2682,7 +2685,7 @@ function lamMoiVanBanLienQuan(refs, store, opts = {}) {
     const qNorm = qInfo?.norm || '';
     const hasPenaltyIntent = /\b(?:phat|xu\s+phat|vi\s+pham|che\s+tai|hinh\s+su|toi|truy\s+cuu|buon\s+lau|tich\s+thu|khac\s+phuc\s+hau\s+qua|xam\s+pham|gian\s+lan|gia\s+mao|tuoc\s+quyen|dinh\s+chi|hoan\s+thu|cuong\s+che|truy\s+thu)\b/.test(qNorm);
     const hasTaxExemptionIntent = laYeuCauMienGiamHoanThueXnk(qNorm, false);
-    const hasFtaOrOriginIntent = mentionedFtas.size >= 1 || /\b(?:xuat\s+xu|c\/o|uu\s+dai\s+thue\s+quan|hiep\s+dinh|tu\s+chung\s+nhan|quy\s+tac\s+mat\s+hang|psr|rvc|ctc)\b/.test(qNorm);
+    const hasFtaOrOriginIntent = mentionedFtas.size >= 1 || /\b(?:xuat\s+xu|c\/o|uu\s+dai\s+thue\s+quan|hiep\s+dinh|tu\s+chung\s+nhan|quy\s+tac\s+mat\s+hang|psr|rvc|ctc|cth|ctsh|de\s+minimis|cong\s+gop|rex|eur1)\b/.test(qNorm);
     const hasKiemDichIntent = /\bkiem\s+dich\b/.test(qNorm);
     const hasReorgIntent = /\b(?:bo\s+may|chuc\s+nang\s+nhiem\s+vu|co\s+cau\s+to\s+chuc|sap\s+nhap|hop\s+nhat\s+bo|to\s+chuc\s+lai|cuc\s+hai\s+quan|tong\s+cuc)\b/.test(qNorm);
     const hasTreatyIntent = /\b(?:dieu\s+uoc\s+quoc\s+te|thoa\s+thuan\s+quoc\s+te|cong\s+uoc)\b/.test(qNorm);
@@ -2711,6 +2714,7 @@ function lamMoiVanBanLienQuan(refs, store, opts = {}) {
         const coveredAgencies = new Set();
         const coveredActiveAgencies = new Set();
         const coveredDocTypes = new Set();
+        const coveredSubDocTypes = new Set();
         const coveredFtas = new Set();
         let coveredTaxExemptionDecree = false;
         const selectedKeys = new Set();
@@ -2788,6 +2792,7 @@ function lamMoiVanBanLienQuan(refs, store, opts = {}) {
             const sb = String(n).trim();
             if (!sb) continue;
             subBranchCounts.set(sb, (subBranchCounts.get(sb) || 0) + 1);
+            if (d?.loai) coveredSubDocTypes.add(`${sb}::${d.loai}`);
             const mb = sb.split('/')[0];
             if (mb && !seenMainForDoc.has(mb)) {
               seenMainForDoc.add(mb);
@@ -2892,6 +2897,7 @@ function lamMoiVanBanLienQuan(refs, store, opts = {}) {
               if (sb === 'dieu-uoc-quoc-te' || sb.startsWith('dieu-uoc-quoc-te/')) return hasTreatyIntent;
               if (sb === 'quan-ly-ngoai-thuong/bien-gioi') return hasBorderTradeIntent;
               if (sb === 'hai-quan/so-tay-nghiep-vu') return mentionedDocTypes.has('QUYET_DINH');
+              if (sb === 'xuat-xu-fta' || sb.startsWith('xuat-xu-fta/')) return hasFtaOrOriginIntent;
               return true;
             });
             const mainBranches = [...new Set(subBranches.map((b) => b.split('/')[0]).filter(Boolean))];
@@ -2957,6 +2963,11 @@ function lamMoiVanBanLienQuan(refs, store, opts = {}) {
                 }
               }
             }
+            const isUncoveredSubDecreeParent = Boolean(
+              d?.loai === 'NGHI_DINH'
+              && isGuidanceParentOfSelected
+              && (!coveredDocTypes.has('NGHI_DINH') || domainSubBranches.some((sb) => !coveredSubDocTypes.has(`${sb}::NGHI_DINH`))),
+            );
 
             const isPurePenaltyDoc = mainBranches.length > 0 && mainBranches.every((mb) => mb === 'xu-phat');
             const isPenalMismatch = isPurePenaltyDoc && !hasPenaltyIntent;
@@ -2995,7 +3006,7 @@ function lamMoiVanBanLienQuan(refs, store, opts = {}) {
               && !isSuppressedDomain
               && !isVbhnDup,
             );
-            const isNormativeAct = d?.loai === 'LUAT' || d?.loai === 'NGHI_DINH' || d?.loai === 'THONG_TU';
+            const isNormativeAct = d?.loai === 'LUAT' || d?.loai === 'NGHI_DINH' || d?.loai === 'THONG_TU' || d?.loai === 'TIEU_CHUAN';
             const isSpecializedClauseDomain = domainSubBranches.some((sb) =>
               (sb.startsWith('kiem-tra-chuyen-nganh/') && (sb !== 'kiem-tra-chuyen-nganh/kiem-dich' || hasKiemDichIntent))
               || sb === 'thue/mien-giam-hoan'
@@ -3022,11 +3033,24 @@ function lamMoiVanBanLienQuan(refs, store, opts = {}) {
               hasTaxExemptionIntent
               && subBranches.includes('thue/mien-giam-hoan')
               && d?.loai === 'NGHI_DINH'
-              && !coveredTaxExemptionDecree
+              && (!coveredTaxExemptionDecree || (isDirectAmendOrSuccession && famCount < 2))
               && !isVbhnDup
               && (entry.tinh_trang === 'CON_HIEU_LUC' || entry.tinh_trang === 'HET_HIEU_LUC_MOT_PHAN')
-              && ((bmSt && bmSt.score >= 42 && (bmSt.matchedUnigrams?.size || 0) >= 2)
-                || (aggSt && aggSt.aggScore >= 58 && aggSt.uniCount >= 3)),
+              && ((bmSt && bmSt.score >= ((!coveredTaxExemptionDecree && hasNewMainBranch) ? 28 : 42) && (bmSt.matchedUnigrams?.size || 0) >= 2)
+                || (aggSt && aggSt.aggScore >= 52 && aggSt.uniCount >= 3)),
+            );
+            const isUncoveredExemptionLaw = Boolean(
+              hasTaxExemptionIntent
+              && subBranches.includes('thue/mien-giam-hoan')
+              && d?.loai === 'LUAT'
+              && !coveredDocTypes.has('LUAT')
+              && !isPenalMismatch
+              && !isOffTreatyRatify
+              && !isVbhnDup
+              && (entry.tinh_trang === 'CON_HIEU_LUC' || entry.tinh_trang === 'HET_HIEU_LUC_MOT_PHAN')
+              && bmSt
+              && bmNorm >= 0.28
+              && bmSt.idfCov >= 0.20,
             );
             const isFtaCrossAgency = Boolean(
               mainBranches.includes('xuat-xu-fta')
@@ -3043,11 +3067,32 @@ function lamMoiVanBanLienQuan(refs, store, opts = {}) {
               isDirectAmendOrSuccession && isClauseBranchSat && bmSt && bmNorm >= 0.24 && bmSt.idfCov >= 0.20,
             );
 
+            const isSubstantiveGuidanceDispatch = Boolean(
+              d?.loai === 'CONG_VAN'
+              && !laTbTchq(d)
+              && (d.quan_he?.huong_dan?.length || 0) >= 1
+              && !coveredAgencies.has(d.co_quan)
+              && bmSt
+              && bmNorm >= 0.36
+              && bmSt.idfCov >= 0.22,
+            );
+            const isKiemDichPartner = Boolean(
+              d?.loai === 'THONG_TU'
+              && subBranches.includes('kiem-tra-chuyen-nganh/kiem-dich')
+              && (subBranchCounts.get('kiem-tra-chuyen-nganh/kiem-dich') || 0) === 1
+              && bmSt
+              && bmNorm >= 0.38
+              && bmSt.idfCov >= 0.22,
+            );
             // Giảm trọng số tài liệu lặp lại cùng phân nhánh / bão hòa nhánh chính / khác FTA / bộ máy / công văn dư.
             let baseFactor = 1.0;
             const isGuidanceAnchor = Boolean(
               isGuidanceParentOfSelected
-              && (minMainCount <= 1 || (minMainCount <= 2 && hasNewSubBranch && ((bmSt && bmNorm >= 0.30 && bmSt.idfCov >= 0.22) || relNorm >= 0.35))),
+              && (minMainCount <= 1
+                || (minMainCount <= 2 && ((bmSt && bmNorm >= 0.28 && bmSt.idfCov >= 0.20) || relNorm >= 0.30))
+                || (((d?.loai === 'LUAT' && !coveredDocTypes.has('LUAT')) || isUncoveredSubDecreeParent)
+                  && minMainCount <= 3
+                  && ((bmSt && bmNorm >= 0.22 && bmSt.idfCov >= 0.18) || relNorm >= 0.24))),
             );
             const isUncoveredLawPeak = Boolean(
               d?.loai === 'LUAT'
@@ -3058,9 +3103,11 @@ function lamMoiVanBanLienQuan(refs, store, opts = {}) {
               (isDirectAmendOrSuccession && (minMainCount <= 1 || isClauseAmendKeep))
               || isGuidanceAnchor
               || isUncoveredLawPeak
+              || isUncoveredExemptionLaw
               || isLawAmend
               || isTaxExemptionAlign
               || isFtaCrossAgency
+              || isKiemDichPartner
             ) || hasUncoveredMatchingFta || hasStrongUncoveredClause || isExemptFutureYear;
             if (!exemptSubPenalty) {
               if (!hasNewSubBranch && subBranches.length > 0 && newUniFrac < 0.04 && newBiFrac < 0.04) {
@@ -3079,16 +3126,17 @@ function lamMoiVanBanLienQuan(refs, store, opts = {}) {
               && !isHighBm25Peak
               && !isLawAmend
               && !isTaxExemptionAlign
+              && !isUncoveredExemptionLaw
               && !isFtaCrossAgency
             ) {
               if (minMainCount >= 3) {
-                if ((isClauseAmendKeep && famCount < 2) || (isClauseBranchSat && hasNewSubBranch && d?.loai === 'NGHI_DINH' && bmSt && bmSt.score >= 65 && bmSt.idfCov >= 0.28 && newUniFrac >= 0.04 && !isSuppressedDomain)) {
+                if ((isClauseAmendKeep && famCount < 2) || isKiemDichPartner || (isUncoveredSubDecreeParent && bmSt && bmNorm >= 0.26 && bmSt.idfCov >= 0.20) || (isClauseBranchSat && hasNewSubBranch && d?.loai === 'NGHI_DINH' && bmSt && bmSt.score >= 65 && bmSt.idfCov >= 0.28 && newUniFrac >= 0.04 && !isSuppressedDomain)) {
                   baseFactor *= 0.80;
                 } else {
                   baseFactor *= hasNewSubBranch ? 0.42 : 0.25;
                 }
               } else if (minMainCount === 2) {
-                if (isClauseAmendKeep || (isClauseBranchSat && (isDirectAmendOrSuccession || hasNewSubBranch))) {
+                if (isClauseAmendKeep || isKiemDichPartner || (isUncoveredSubDecreeParent && bmSt && bmNorm >= 0.32 && bmSt.idfCov >= 0.22) || (isClauseBranchSat && (isDirectAmendOrSuccession || hasNewSubBranch))) {
                   baseFactor *= 0.88;
                 } else {
                   baseFactor *= hasNewSubBranch ? 0.54 : 0.38;
@@ -3103,7 +3151,7 @@ function lamMoiVanBanLienQuan(refs, store, opts = {}) {
               baseFactor *= 0.48;
             }
             if (d?.loai === 'CONG_VAN' && !entry.khop_so_hieu_truc_tiep && !mentionedDocTypes.has('CONG_VAN')) {
-              baseFactor *= minMainCount >= 1 ? 0.32 : 0.50;
+              baseFactor *= isSubstantiveGuidanceDispatch ? 0.85 : (minMainCount >= 1 ? 0.32 : 0.50);
             }
             if (
               (d?.loai === 'THONG_TU' || d?.loai === 'QUYET_DINH' || d?.loai === 'CONG_VAN')
@@ -3119,6 +3167,21 @@ function lamMoiVanBanLienQuan(refs, store, opts = {}) {
             ) {
               baseFactor *= 0.48;
             }
+            if (
+              d?.loai === 'THONG_TU'
+              && d?.co_quan
+              && (agencyCounts.get(d.co_quan) || 0) >= 3
+              && !hasNewMainBranch
+              && !hasUncoveredMatchingFta
+              && !entry.khop_so_hieu_truc_tiep
+            ) {
+              baseFactor *= 0.35;
+            }
+            const isThirdPureTariffDoc = subBranches.length === 1
+              && subBranches[0] === 'thue/bieu-thue'
+              && (subBranchCounts.get('thue/bieu-thue') || 0) >= 2
+              && !entry.khop_so_hieu_truc_tiep;
+            if (isThirdPureTariffDoc) baseFactor *= 0.45;
 
             if (isPenalMismatch) {
               baseFactor *= 0.22;
@@ -3130,6 +3193,7 @@ function lamMoiVanBanLienQuan(refs, store, opts = {}) {
             } else if (
               mentionedFtas.size >= 1
               && !hasUncoveredMatchingFta
+              && !isDirectAmendOrSuccession
               && mainBranches.includes('xuat-xu-fta')
               && docFtas
               && docFtas.size >= 1
@@ -3176,6 +3240,12 @@ function lamMoiVanBanLienQuan(refs, store, opts = {}) {
                 if (minMainCount >= 3 && !isClauseBranchSat && !isLawAmend && newUniFrac < 0.08) amendBonus *= 0.35;
               }
             }
+            if (isThirdPureTariffDoc) amendBonus = 0;
+            if (d?.loai === 'THONG_TU' && d?.co_quan && !hasNewMainBranch && !entry.khop_so_hieu_truc_tiep) {
+              const agCnt = agencyCounts.get(d.co_quan) || 0;
+              if (agCnt >= 3) amendBonus = 0;
+              else if (agCnt === 2 && !coveredDocTypes.has('NGHI_DINH')) amendBonus *= 0.65;
+            }
 
             const guidanceParentBonus = (
               isGuidanceParentOfSelected
@@ -3183,10 +3253,13 @@ function lamMoiVanBanLienQuan(refs, store, opts = {}) {
               && !isOffFta
               && !isOffTreatyRatify
               && (entry.tinh_trang === 'CON_HIEU_LUC' || entry.tinh_trang === 'HET_HIEU_LUC_MOT_PHAN')
-              && (minMainCount <= 1 || (minMainCount <= 2 && hasNewSubBranch))
-              && ((bmSt && bmNorm >= 0.18 && bmSt.idfCov >= 0.18) || relNorm >= 0.24)
+              && (minMainCount <= 1
+                || (minMainCount <= 2 && ((bmSt && bmNorm >= 0.24 && bmSt.idfCov >= 0.18) || relNorm >= 0.24))
+                || (((d?.loai === 'LUAT' && !coveredDocTypes.has('LUAT')) || isUncoveredSubDecreeParent)
+                  && minMainCount <= 3
+                  && ((bmSt && bmNorm >= 0.22 && bmSt.idfCov >= 0.18) || relNorm >= 0.24)))
             )
-              ? 0.28 * Math.max(bmNorm, relNorm, 0.45)
+              ? (isUncoveredSubDecreeParent ? 0.44 : 0.28) * Math.max(bmNorm, relNorm, 0.45)
               : 0;
 
             const agencyUncovered = Boolean(
@@ -3274,22 +3347,21 @@ function lamMoiVanBanLienQuan(refs, store, opts = {}) {
               ? 0.26 * clauseGate + Math.min(0.18, 0.42 * newBiFrac)
               : 0;
 
-            const taxExemptionAlignBonus = isTaxExemptionAlign
-              ? 0.46 * Math.max(effBmNorm, relNorm, 0.48)
+            const taxExemptionAlignBonus = (isTaxExemptionAlign || isUncoveredExemptionLaw)
+              ? ((!coveredTaxExemptionDecree && hasNewMainBranch) ? 0.54 : (isUncoveredExemptionLaw ? 0.42 : 0.46)) * Math.max(effBmNorm, relNorm, 0.50)
               : 0;
 
             const directBm25PeakBonus = isHighBm25Peak ? 0.52 * bmNorm : 0;
 
-            const futureYearBonus = (
-              isExemptFutureYear
-              && ((bmSt && bmNorm >= 0.18 && bmSt.idfCov >= 0.16) || relNorm >= 0.22)
-            )
-              ? 0.76 * Math.max(bmNorm, relNorm, 0.45)
+            const futureYearBonus = (isExemptFutureYear && (entry._rel > 0 || (bmSt && bmSt.score > 0)))
+              ? 0.98 * Math.max(bmNorm, relNorm, 0.52)
               : 0;
 
             const termScale = (isPenalMismatch || isOffFta)
               ? 0.20
-              : ((d?.loai === 'CONG_VAN' && !entry.khop_so_hieu_truc_tiep && !mentionedDocTypes.has('CONG_VAN')) ? 0.42 : 1.0);
+              : ((d?.loai === 'CONG_VAN' && !entry.khop_so_hieu_truc_tiep && !mentionedDocTypes.has('CONG_VAN'))
+                ? (isSubstantiveGuidanceDispatch ? 0.85 : 0.42)
+                : 1.0);
             const totalGain =
               baseFactor * (0.64 * relNorm + 0.36 * bmNorm)
               + termScale * clauseGate * (0.95 * newUniFrac + 0.65 * newBiFrac)
@@ -4985,13 +5057,30 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
     }
   }
 
-  // Lọc tuyến 2 (văn bản sắp có hiệu lực CHUA_CO_HIEU_LUC đạt độ khớp cao)
+  // Lọc tuyến 2 (văn bản sắp có hiệu lực CHUA_CO_HIEU_LUC đạt độ khớp cao; dùng ngưỡng không bị thổi phồng bởi bản ghi ghim số hiệu)
   const maxActiveScore = Math.max(maxWikiScore, maxDkScore);
-  const sapCoHieuLuc = sapCoHieuLucPool
-    .filter((item) => item.diem_phu_hop >= Math.max(70, Math.round(maxActiveScore * 0.6)))
-    .sort((a, b) => b.diem_phu_hop - a.diem_phu_hop)
-    .slice(0, Math.min(4, maxItems))
-    .map(({ _bm25Stat, own_so_hieu, ...rest }) => rest);
+  const maxUnpinnedWiki = wikiKetQua.reduce((mx, c) => {
+    const kOwn = khoa(ownDocForSlug(c.slug)?.so_hieu);
+    return (kOwn && pinnedSet.has(kOwn)) ? mx : Math.max(mx, c.diem_phu_hop || 0);
+  }, 0);
+  const maxUnpinnedDk = dkCandidates.reduce((mx, c) => {
+    const kDk = khoa(c.so_hieu);
+    return (kDk && pinnedSet.has(kDk)) ? mx : Math.max(mx, c.diem_phu_hop || 0);
+  }, 0);
+  const refUpcomingScore = Math.max(maxUnpinnedWiki, maxUnpinnedDk) || Math.min(maxActiveScore, 360);
+  const sapDocCounts = new Map();
+  const sapCoHieuLuc = [];
+  for (const item of [...sapCoHieuLucPool]
+    .filter((it) => it.diem_phu_hop >= Math.max(70, Math.round(refUpcomingScore * 0.56)))
+    .sort((a, b) => b.diem_phu_hop - a.diem_phu_hop)) {
+    const key = khoa(item.own_so_hieu || item.so_hieu || item.van_ban_lien_quan?.[0]?.so_hieu || item.slug);
+    const cnt = sapDocCounts.get(key) || 0;
+    if (key && cnt >= 2) continue;
+    if (key) sapDocCounts.set(key, cnt + 1);
+    const { _bm25Stat, own_so_hieu, ...rest } = item;
+    sapCoHieuLuc.push(rest);
+    if (sapCoHieuLuc.length >= Math.min(4, maxItems)) break;
+  }
   for (const sc of sapCoHieuLuc) {
     for (const ref of sc.van_ban_lien_quan || []) {
       rawRefs.push(ref);

@@ -1,4 +1,4 @@
-// Kiểm thử đơn vị & tích hợp (lược đồ 1.8.0):
+// Kiểm thử đơn vị & tích hợp (lược đồ 1.9.0):
 // id chuẩn, vân tay SHA-256, lớp dữ liệu lop-kho@1, bang-thay-doi@1 và dist/manifest.json.
 import { createHash } from 'node:crypto';
 import { mkdtempSync, readFileSync, existsSync, rmSync } from 'node:fs';
@@ -74,6 +74,8 @@ try {
     'xuat-xu-fta.json',
     'pvtm.json',
     'thu-tuc.json',
+    'bien-gioi-van-chuyen.json',
+    'shtt-bien-gioi.json',
     'thuc-the.json',
     'do-thi-plhq.json',
     'bang-thay-doi.json',
@@ -90,17 +92,19 @@ try {
     }
   }
 
-  t('manifest.json: chuan_lop_du_lieu = lop-kho@1, đủ 14 tệp khớp SHA-256 + bytes thật trên đĩa',
+  t('manifest.json: chuan_lop_du_lieu = lop-kho@1, đủ 16 tệp khớp SHA-256 + bytes thật trên đĩa',
     manifest.luoc_do_phien_ban === LUOC_DO_PHIEN_BAN
     && manifest.chuan_lop_du_lieu === 'lop-kho@1'
-    && manifest.tong_tep === 14
-    && Object.keys(manifest.tep || {}).length === 14
+    && manifest.tong_tep === 16
+    && Object.keys(manifest.tep || {}).length === 16
     && shaMatchAll
     && manifest.tep['hs-index-theo-ma.json']?.truong_lan?.tien_le_tb_tchq === 'TIEN_LE'
     && manifest.tep['dieu-khoan.json']?.truong_lan?.tom_tat_nhap === 'BO_TRO'
     && manifest.tep['xuat-xu-fta.json']?.lop_du_lieu === 'LUAT'
     && manifest.tep['pvtm.json']?.lop_du_lieu === 'LUAT'
     && manifest.tep['thu-tuc.json']?.lop_du_lieu === 'LUAT'
+    && manifest.tep['bien-gioi-van-chuyen.json']?.lop_du_lieu === 'LUAT'
+    && manifest.tep['shtt-bien-gioi.json']?.lop_du_lieu === 'LUAT'
     && manifest.tep['thuc-the.json']?.lop_du_lieu === 'RUT_TU_LUAT'
     && manifest.tep['do-thi-plhq.json']?.lop_du_lieu === 'RUT_TU_LUAT'
     && manifest.tep['bang-thay-doi.json']?.lop_du_lieu === 'LUAT');
