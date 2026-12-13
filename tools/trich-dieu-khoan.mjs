@@ -28,8 +28,10 @@ const RE_PHAN_LINE = /^\s*PHẦN\s+(?:THỨ\s+[A-ZĐÀ-Ỹ]+|[IVXLCDM]+)(?:\s*$|
 const RE_CHUONG_LINE = /^\s*Chương\s+([IVXLCDM]+|\d+)(?:\s*$|\s+[A-ZĐÀ-Ỹ]|\s*[:.–-])/u;
 const RE_MUC_LINE = /^\s*(?:Tiểu\s+mục|Mục)\s+(\d+|[IVXLCDM]+)(?:\s*$|\s*[:.–-]|\s+[A-ZĐÀ-Ỹ])/u;
 const RE_DIEU_LINE = /^\s*[ĐÐ]iều\s+(\d+)([a-zđ])?(?:\s*[.:–-](?:(\d{1,3})(?=\s|$|\p{L}|\(|\[)|(?=\s|$|\p{L}))|\s*$)/iu;
+const RE_DIEU_OCR_SEQUENTIAL = /^\s*[_“"«'*\-.\s]*[ĐÐD][iìíỉĩị]?[eêéèẻẽẹếềểễệ]u\s+(\d+)([a-zđ])?(?:\s*[.:–-](?:(\d{1,3})(?=\s|$|\p{L}|\(|\[)|(?=\s|$|\p{L}))|\s*,\s+(?=\p{Lu}))/iu;
 const RE_MUC_LUC_DOTS = /(?:\.{3,}|…+|(?:\.\s+){3,})\s*\d+\s*$/;
 const RE_CUOI_VAN_BAN = /^\s*(?:N[oơ]i nhận\s*:|TM\.\s*(?:CH[IÍ]NH PH[UỦ]|ỦY BAN|QUỐC HỘI)(?![\p{L}\p{N}_])|KT\.\s*(?:THỦ TƯỚNG|BỘ TRƯỞNG|CHỦ TỊCH)(?![\p{L}\p{N}_])|TL\.\s*BỘ TRƯỞNG(?![\p{L}\p{N}_])|PHỤ LỤC(?:\s+[IVXLCD\d]+)?\s*(?:[:.–-]\s*.*)?$)/iu;
+const RE_DAU_KY_KET_THUC = /^\s*(?:N[oơ]i nhận\s*:|TM\.\s*(?:CH[IÍ]NH PH[UỦ]|ỦY BAN|QUỐC HỘI)(?![\p{L}\p{N}_])|KT\.\s*(?:THỦ TƯỚNG|BỘ TRƯỞNG|CHỦ TỊCH)(?![\p{L}\p{N}_])|TL\.\s*BỘ TRƯỞNG(?![\p{L}\p{N}_]))/iu;
 const RE_THAM_CHIEU_NOI_TIEP = /\b(?:tại|theo|của|trong|với|và|hoặc|các|như|khoản\s+\d+|điểm\s+[a-zđ])\s*$/iu;
 const RE_MO_TRICH_DAN = /như sau\s*:\s*$/iu;
 
@@ -427,7 +429,7 @@ export function phanTichCacKhoiDieu(pages) {
         continue;
       }
 
-      if (blocks.length >= 1 && RE_CUOI_VAN_BAN.test(trimmed)) {
+      if ((blocks.length >= 1 && RE_CUOI_VAN_BAN.test(trimmed)) || RE_DAU_KY_KET_THUC.test(trimmed)) {
         dongKhoi();
         daKetThucPhanQuyPham = true;
         break;
@@ -436,6 +438,13 @@ export function phanTichCacKhoiDieu(pages) {
       const prevNonEmptyLine = recentNonEmptyLines[recentNonEmptyLines.length - 1] || '';
       const isTocLine = RE_MUC_LUC_DOTS.test(trimmed);
       const isWrappedRef = RE_THAM_CHIEU_NOI_TIEP.test(prevNonEmptyLine);
+
+      // Mở chương/phần đầu tiên ngoài trích dẫn "như sau:" → xả quoteDepth rò rỉ từ lỗi OCR phần mở đầu.
+      if (blocks.length === 0 && !cur && quoteDepth > 0 && !RE_MO_TRICH_DAN.test(prevNonEmptyLine)) {
+        if (RE_CHUONG_LINE.test(trimmed) || RE_PHAN_LINE.test(trimmed) || /^\s*[ĐÐ]iều\s+1\b/iu.test(trimmed)) {
+          quoteDepth = 0;
+        }
+      }
 
       // Đóng ngay Điều đang mở khi gặp tiêu đề cấp trên (PHẦN / Chương / Mục) ngoài ngoặc kép để tránh dính đuôi Điều trước.
       if (quoteDepth === 0 && !isTocLine && !isWrappedRef) {
@@ -468,18 +477,21 @@ export function phanTichCacKhoiDieu(pages) {
         }
       }
 
-      const m = line.match(RE_DIEU_LINE);
+      const currentActiveDieu = Math.max(maxDieuSeen, cur && !cur.skip ? cur.dieu : 0);
+      const mChuan = line.match(RE_DIEU_LINE);
+      const mOcr = !mChuan && !RE_MO_TRICH_DAN.test(prevNonEmptyLine) ? line.match(RE_DIEU_OCR_SEQUENTIAL) : null;
+      const m = mChuan || (mOcr && Number(mOcr[1]) === currentActiveDieu + 1 ? mOcr : null);
       if (m) {
         const dieuNum = Number(m[1]);
         const suffix = m[2] || '';
         const footnoteSuffix = m[3] || '';
         const isToc = isTocLine;
         const isWrappedCitation = isWrappedRef;
-        const currentActiveDieu = Math.max(maxDieuSeen, cur && !cur.skip ? cur.dieu : 0);
         const isSequentialNext = dieuNum === currentActiveDieu + 1;
         const isFootnoteAllowed = !footnoteSuffix || isSequentialNext;
         const isFirstMainDieuAfterPreamble = currentActiveDieu === 0 && dieuNum === 1 && quoteDepth === 0 && !/^[“"«]/u.test(trimmed);
-        const isQuotedBlock = !isFirstMainDieuAfterPreamble && (
+        const isOcrSequential = Boolean(!mChuan && mOcr && isSequentialNext);
+        const isQuotedBlock = !isFirstMainDieuAfterPreamble && !isOcrSequential && (
           (RE_MO_TRICH_DAN.test(prevNonEmptyLine) && !isSequentialNext)
           || (quoteDepth > 0 && !isSequentialNext)
         );
