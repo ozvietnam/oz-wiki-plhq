@@ -1,19 +1,19 @@
-# Mẫu tích hợp Hệ sinh thái XNK OZ (`1.7.0` · `lop-kho@1`)
+# Mẫu tích hợp Hệ sinh thái XNK OZ (`1.8.0` · `lop-kho@1` · `bang-thay-doi@1`)
 
-> **Tài liệu chuẩn cắm ghép cho `hs-code-api/scripts/sync-plhq.mjs`, `ozplugin` và các repo XNK mới** (C/O & xuất xứ FTA, tờ khai hải quan, logistics/`oz-freight-api`, `erp-xnk`, `ozsource`). Tài liệu này cụ thể hoá hợp đồng kỹ thuật của lược đồ `1.7.0` (sau Wave 30 `#770`, Wave 31 `#772`, Wave 32 `#771`) — đảm bảo **0% trùng lặp** miền sự thật và **0% trộn lớp tin cậy**.
+> **Tài liệu chuẩn cắm ghép cho `hs-code-api/scripts/sync-plhq.mjs`, `erp-xnk`, `content-factory`, `ozplugin` và các repo XNK mới.** Tài liệu này cụ thể hoá hợp đồng kỹ thuật của lược đồ `1.8.0` (sau Q1 `1.7.0` và Q2 `bang-thay-doi@1` + CloudEvents 1.0 ký HMAC-SHA256) — đảm bảo **0% trùng lặp** miền sự thật, **0% dữ liệu khách hàng (0-PII)** và **0% trộn lớp tin cậy**.
 
 ---
 
 ## 1. Kiểm tra toàn vẹn & phiên bản (`dist/manifest.json`)
 
-Mỗi lần dựng (`npm run dung`) và phát hành GitHub Release `dist-YYYY-MM-DD`, kho xuất **8 tệp dữ liệu JSON** kèm **`dist/manifest.json`** và **`SHA256SUMS`**.
+Mỗi lần dựng (`npm run dung`) và phát hành GitHub Release `dist-YYYY-MM-DD`, kho xuất **14 tệp dữ liệu JSON** (bao gồm `bang-thay-doi.json`) kèm **`dist/manifest.json`** và **`SHA256SUMS`**.
 
 - **URL phát hành ổn định (khuyến nghị cho downstream):**
   - Bất biến theo bản chụp: `https://github.com/ozvietnam/oz-wiki-plhq/releases/download/dist-YYYY-MM-DD/<tep>`
   - Mới nhất đã phát hành: `https://github.com/ozvietnam/oz-wiki-plhq/releases/latest/download/<tep>`
   - Nhánh `main` (chỉ dùng cho đồng bộ tức thời): `https://raw.githubusercontent.com/ozvietnam/oz-wiki-plhq/main/dist/<tep>`
 - **Quy tắc bắt buộc khi nạp bản chụp:**
-  1. Tải `dist/manifest.json` trước, kiểm tra `chuan_lop_du_lieu === "lop-kho@1"` và **major** của `luoc_do_phien_ban` (`"1.7.0"` → chấp nhận `1.x`, **từ chối ngay** nếu khác major `1`).
+  1. Tải `dist/manifest.json` trước, kiểm tra `chuan_lop_du_lieu === "lop-kho@1"` và **major** của `luoc_do_phien_ban` (`"1.8.0"` → chấp nhận `1.x`, **từ chối ngay** nếu khác major `1`).
   2. Đối chiếu `sha256` (64 hex thường) và `bytes` của từng tệp trong `manifest.tep[ten]` trước khi nạp vào kho tiêu thụ.
   3. **Đồng bộ gia tăng (incremental sync):** so `manifest.tep[ten].sha256` với bản chụp cục bộ đã lưu; tệp nào trùng `sha256` thì bỏ qua không tải/không lập chỉ mục lại.
 
@@ -145,10 +145,16 @@ sequenceDiagram
 
 ---
 
+## 4. Nhận sự kiện CloudEvents 1.0 ký HMAC-SHA256 (`plhq-thay-doi@1`) & đối soát 0-PII (Quý 2/2027)
+
+- **Xác thực Webhook (header `X-OZ-Signature-256` & `X-PLHQ-Event: plhq-thay-doi@1`):** Kiểm tra chữ ký bằng `xacThucChuKyWebhook(rawBody, signatureHeader, secret)` từ `tools/phat-su-kien-thay-doi.mjs`, sau đó mới tải `data.bang_thay_doi_url` và đối chiếu `data.bang_thay_doi_sha256`.
+- **Đối soát danh sách mã HS (`hs-code-api`) & lô hàng không PII (`erp-xnk`):** Gọi `npm run doi-soat:anh-huong -- --hs-code-api` hoặc `--lo-hang <file.json>` (bắt buộc không chứa `mst`, `ten_khach_hang`, `partnerEntityId`, `so_to_khai`, `email`, `sdt`, `dia_chi` — ném `VI_PHAM_BAO_MAT_DU_LIEU_KHACH` nếu vi phạm).
+- **Quét bài viết SEO/HTML/wiki quá hạn SLA `7` ngày (`content-factory` / WordPress):** Gọi `npm run quet:bai-viet -- --tu-json <posts.json> --strict-sla` để gắn nhãn `CHUA_CAP_NHAT_LUAT` và gợi ý văn bản thay thế.
+
 ## Xem thêm
 
 - [Tích hợp gói dữ liệu `dist/` (`docs/tich-hop.md`)](tich-hop.md)
-- [Lược đồ sổ đăng ký & lịch sử `1.0.0 → 1.7.0` (`docs/luoc-do-so-dang-ky.md`)](luoc-do-so-dang-ky.md)
+- [Lược đồ sổ đăng ký & lịch sử `1.0.0 → 1.8.0` (`docs/luoc-do-so-dang-ky.md`)](luoc-do-so-dang-ky.md)
 - [Cổng MCP & CLI tra cứu (`docs/mcp-server.md`)](mcp-server.md)
 - [Sơ đồ kiến trúc & ranh giới hệ thống (`docs/SO-DO-HE-THONG.md`)](SO-DO-HE-THONG.md)
 - [Tầm nhìn & trạng thái thực thi Wave 30–33 (`docs/TAM-NHIN-VA-KE-HOACH-HE-SINH-THAI.md`)](TAM-NHIN-VA-KE-HOACH-HE-SINH-THAI.md)

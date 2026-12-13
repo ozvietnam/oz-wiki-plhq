@@ -7,8 +7,11 @@
 //   cas "<query>" [--phu-luc I]
 //   chinh-sach <ma_hs>
 //   sap-het-hieu-luc [--ngay 60]
-import { resolve } from 'node:path';
+//   thay-doi [<ma_hs>] [--so-hieu <sh>] [--loai <loai>]
+import { existsSync, readFileSync } from 'node:fs';
+import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { docBanChupDist, dungBangThayDoi, locBangThayDoi, dinhDangMarkdownBangThayDoi } from './lib/bang-thay-doi.mjs';
 import {
   GHI_NGUON_CC_BY,
   MIEN_TRU_PHAP_LY,
@@ -45,6 +48,7 @@ function inTroGiup() {
     '  cas "<query>" [--phu-luc I..IV]       Tra hóa chất theo mã CAS, tên, mã hóa chất, công thức',
     '  chinh-sach <ma_hs>                    Tra văn bản chính sách/KTCN theo mã HS đã biết',
     '  sap-het-hieu-luc [--ngay 60]          Liệt kê văn bản sắp hết hiệu lực trong <= N ngày',
+    '  thay-doi [<ma_hs>]                    Tra biến động pháp luật & bán kính ảnh hưởng (bang-thay-doi@1)',
     '',
     'Cờ dùng chung:',
     '  --tai-ngay <YYYY-MM-DD>               Đối chiếu hiệu lực & lịch sử sửa đổi tại ngày cụ thể (vd ngày tờ khai)',
@@ -78,6 +82,7 @@ export function phanTichThamSoCli(argv) {
     taiNgay: undefined,
     chuThe: undefined,
     soHieu: undefined,
+    loai: undefined,
     dist: undefined,
     root: undefined,
   };
@@ -123,6 +128,8 @@ export function phanTichThamSoCli(argv) {
         '--tai-ngay': 'taiNgay',
         '--chu-the': 'chuThe',
         '--so-hieu': 'soHieu',
+        '--loai': 'loai',
+        '--loai-bien-dong': 'loai',
         '--dist': 'dist',
         '--root': 'root',
       };
@@ -555,6 +562,48 @@ export async function chayCli(argv = process.argv.slice(2)) {
       }
       xuatKetQua(res, flags.json, fmtSapHetHieuLuc);
       return 0;
+    }
+
+    case 'thay-doi': {
+      const distDir = store?.dist_dir || (flags.dist ? resolve(process.cwd(), flags.dist) : join(store?.root || process.cwd(), 'dist'));
+      const btdPath = join(distDir, 'bang-thay-doi.json');
+      let btd = null;
+      if (existsSync(btdPath)) {
+        btd = JSON.parse(readFileSync(btdPath, 'utf8'));
+      } else {
+        const curSnap = docBanChupDist(distDir);
+        if (curSnap) btd = dungBangThayDoi({ prevSnapshot: null, curSnapshot: curSnap });
+      }
+      if (!btd) {
+        process.stderr.write('Không tìm thấy dist/bang-thay-doi.json hoặc bản chụp dist/ hợp lệ (hãy chạy npm run dung).\n');
+        return 1;
+      }
+      const maHs = rest[0] || undefined;
+      const res = locBangThayDoi(btd, {
+        ...(maHs ? { ma_hs: maHs } : {}),
+        ...(flags.soHieu ? { so_hieu: flags.soHieu } : {}),
+        ...(flags.loai ? { loai_bien_dong: flags.loai } : {}),
+        ...(limitNum !== undefined ? { limit: limitNum } : {}),
+      });
+      if (res && !res.loi && !res.thong_ke) {
+        res.thong_ke = {
+          van_ban_moi: (res.van_ban_moi || []).length,
+          van_ban_go_bo: (res.van_ban_go_bo || []).length,
+          doi_tinh_trang: (res.doi_tinh_trang || []).length,
+          canh_quan_he_moi: (res.canh_quan_he_moi || []).length,
+          dieu_khoan_bi_sua: (res.dieu_khoan_bi_sua || []).length,
+          pvtm_thay_doi: (res.pvtm_thay_doi || []).length,
+          fta_thay_doi: (res.fta_thay_doi || []).length,
+          thu_tuc_anh_huong: (res.thu_tuc_anh_huong || []).length,
+          ma_hs_anh_huong: (res.ma_hs_anh_huong || []).length,
+        };
+      }
+      if (flags.json) {
+        process.stdout.write(`${JSON.stringify(res, null, 2)}\n`);
+      } else {
+        process.stdout.write(res?.loi ? `Lỗi: ${res.loi}\n` : `${dinhDangMarkdownBangThayDoi(res)}\n`);
+      }
+      return res?.loi ? 1 : 0;
     }
 
     default:

@@ -109,13 +109,11 @@ jobs:
           # main có thể vừa có commit mới trong lúc chạy — kéo về rồi đẩy (tệp sinh tự động sẽ được dựng lại ở lần chạy sau).
           for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
           echo "::error::Không đẩy được commit dựng lại"; exit 1
-      - name: Báo hs-code-api đồng bộ
+      - name: Phát sự kiện thay đổi & báo hs-code-api đồng bộ (Q2-2 CloudEvents HMAC)
         env:
-          TOKEN: ${{ secrets.HS_CODE_API_DISPATCH_TOKEN }}
+          HS_CODE_API_DISPATCH_TOKEN: ${{ secrets.HS_CODE_API_DISPATCH_TOKEN }}
+          HS_CODE_API_REPO: ozvietnam/hs-code-api
+          PLHQ_WEBHOOK_URLS: ${{ secrets.PLHQ_WEBHOOK_URLS }}
+          PLHQ_WEBHOOK_SECRET: ${{ secrets.PLHQ_WEBHOOK_SECRET }}
         run: |
-          if [ -z "$TOKEN" ]; then echo "::notice::Chưa có HS_CODE_API_DISPATCH_TOKEN — hs-code-api sẽ đồng bộ theo lịch hằng ngày."; exit 0; fi
-          PAYLOAD=$(node -e "console.log(JSON.stringify({event_type:'plhq-updated',client_payload:{sha:process.env.GITHUB_SHA,release_tag:process.env.RELEASE_TAG||null,manifest_url:process.env.MANIFEST_URL||null,bang_thay_doi_url:process.env.BANG_THAY_DOI_URL||null,bang_thay_doi_sha256:process.env.BANG_THAY_DOI_SHA256||null}}))")
-          curl -fsS -X POST -H "Authorization: Bearer $TOKEN" -H "Accept: application/vnd.github+json" \
-            https://api.github.com/repos/ozvietnam/hs-code-api/dispatches \
-            -d "$PAYLOAD"
-          echo "Đã báo hs-code-api đồng bộ (sha $GITHUB_SHA, tag ${RELEASE_TAG:-none})"
+          node tools/phat-su-kien-thay-doi.mjs --bang-thay-doi dist/bang-thay-doi.json
