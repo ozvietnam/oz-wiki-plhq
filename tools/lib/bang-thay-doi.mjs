@@ -189,6 +189,50 @@ function taoBanDoCanhQuanHe(reg) {
   return map;
 }
 
+function gomDieuKhoanTheoId(dieuKhoanJson) {
+  const vbSet = new Set();
+  const vbOrder = [];
+  const buckets = new Map();
+  for (const vb of dieuKhoanJson?.nguyen_van_nguon_a || []) {
+    const vbKey = khoa(vb.so_hieu);
+    if (!vbSet.has(vbKey)) {
+      vbSet.add(vbKey);
+      vbOrder.push(vbKey);
+    }
+    for (const dk of vb.dieu_khoan || []) {
+      if (!dk?.id) continue;
+      if (!buckets.has(dk.id)) buckets.set(dk.id, []);
+      buckets.get(dk.id).push({ so_hieu: vb.so_hieu, ...dk });
+    }
+  }
+  const byId = new Map();
+  for (const [id, items] of buckets.entries()) {
+    const sorted = [...items].sort((a, b) =>
+      `${a.trang_thai_dieu || 'NGUYEN_BAN'}:${a.van || ''}`.localeCompare(`${b.trang_thai_dieu || 'NGUYEN_BAN'}:${b.van || ''}`));
+    const trangThaiKhac = [...new Set(sorted.map((x) => x.trang_thai_dieu || 'NGUYEN_BAN'))]
+      .filter((s) => s !== 'NGUYEN_BAN');
+    const lichSu = [];
+    const seenLs = new Set();
+    for (const it of sorted) {
+      for (const h of Array.isArray(it.lich_su_tac_dong) ? it.lich_su_tac_dong : []) {
+        const key = JSON.stringify(h);
+        if (!seenLs.has(key)) { seenLs.add(key); lichSu.push(h); }
+      }
+    }
+    byId.set(id, {
+      id,
+      so_hieu: sorted[0].so_hieu,
+      dieu: sorted.find((x) => x.dieu !== undefined && x.dieu !== null)?.dieu ?? null,
+      trang_thai_dieu: trangThaiKhac.length ? trangThaiKhac.sort().join('+') : 'NGUYEN_BAN',
+      van: sorted.length === 1
+        ? (sorted[0].van || null)
+        : tinhVanTay(sorted.map((x) => ({ trang_thai_dieu: x.trang_thai_dieu || 'NGUYEN_BAN', van: x.van || null }))),
+      lich_su_tac_dong: lichSu,
+    });
+  }
+  return { vbSet, vbOrder, byId };
+}
+
 /** Kiểm tra bảo mật & ranh giới nội bộ của bảng thay đổi (Q2-Đ5). */
 export function kiemTraBangThayDoi(doc) {
   const loi = [];
@@ -422,81 +466,76 @@ export function dungBangThayDoi({ prevSnapshot = null, curSnapshot, today = homN
   }
   canhQuanHeMoi.sort((a, b) => `${a.loai_quan_he}:${a.tu}:${a.den}`.localeCompare(`${b.loai_quan_he}:${b.tu}:${b.den}`));
 
-  const prevDkDocs = new Map();
-  const prevClauseMap = new Map();
-  for (const vb of prevSnapshot.dieuKhoan?.nguyen_van_nguon_a || []) {
-    prevDkDocs.set(khoa(vb.so_hieu), vb);
-    for (const dk of vb.dieu_khoan || []) {
-      if (dk?.id) prevClauseMap.set(dk.id, { so_hieu: vb.so_hieu, ...dk });
-    }
-  }
-  const curClauseMap = new Map();
+  const prevGrouped = gomDieuKhoanTheoId(prevSnapshot.dieuKhoan);
+  const curGrouped = gomDieuKhoanTheoId(curSnapshot.dieuKhoan);
+
   const dieuKhoanBiSua = [];
   let soVbBoSungDieuKhoan = 0;
-
-  for (const vb of curSnapshot.dieuKhoan?.nguyen_van_nguon_a || []) {
-    const vbKey = khoa(vb.so_hieu);
-    const laVbCu = prevVbMap.has(vbKey);
-    const daCoDkTruoc = prevDkDocs.has(vbKey);
-    if (laVbCu && !daCoDkTruoc) {
+  for (const vbKey of curGrouped.vbOrder) {
+    if (prevVbMap.has(vbKey) && !prevGrouped.vbSet.has(vbKey)) {
       soVbBoSungDieuKhoan += 1;
     }
-    for (const dk of vb.dieu_khoan || []) {
-      if (!dk?.id) continue;
-      curClauseMap.set(dk.id, { so_hieu: vb.so_hieu, ...dk });
-      const prevDk = prevClauseMap.get(dk.id);
-      let loaiBienDong = null;
-      if (prevDk) {
-        if ((prevDk.trang_thai_dieu || 'NGUYEN_BAN') !== (dk.trang_thai_dieu || 'NGUYEN_BAN')) {
-          loaiBienDong = 'TRANG_THAI_DIEU_DOI';
-        } else if (prevDk.van !== dk.van) {
-          loaiBienDong = 'NOI_DUNG_DOI';
-        }
-      } else if (daCoDkTruoc) {
-        loaiBienDong = 'DIEU_MOI';
-      } else if (laVbCu && dk.trang_thai_dieu && dk.trang_thai_dieu !== 'NGUYEN_BAN') {
-        loaiBienDong = 'TRANG_THAI_DIEU_DOI';
-      }
-      if (!loaiBienDong) continue;
-
-      const hist = Array.isArray(dk.lich_su_tac_dong) ? dk.lich_su_tac_dong : [];
-      const tacDongMoi = hist.length ? hist[hist.length - 1] : null;
-      const hsList = tapMaHsCuaCacVanBan([vb.so_hieu, tacDongMoi?.so_hieu_nguon].filter(Boolean), idx);
-      const ttSet = new Set([
-        ...(idx.dieuIdToThuTuc.get(dk.id) || []),
-        ...tapThuTucCuaCacVanBan([vb.so_hieu], idx),
-      ]);
-      const ttList = [...ttSet].sort();
-      for (const maHs of hsList) {
-        ghiNhanHs(maHs, { lyDo: 'SUA_DOI_DIEU', soHieu: vb.so_hieu });
-        for (const ttId of ttList) ghiNhanHs(maHs, { lyDo: 'SUA_DOI_DIEU', thuTucId: ttId });
-      }
-      for (const ttId of ttList) {
-        ghiNhanTt(ttId, { lyDo: 'SUA_DOI_DIEU', soHieu: vb.so_hieu, maHsList: hsList });
-      }
-      dieuKhoanBiSua.push({
-        id: dk.id,
-        so_hieu: vb.so_hieu,
-        dieu: dk.dieu ?? null,
-        loai_bien_dong: loaiBienDong,
-        trang_thai_dieu_cu: prevDk?.trang_thai_dieu || null,
-        trang_thai_dieu: dk.trang_thai_dieu || 'NGUYEN_BAN',
-        van_ban_tac_dong: tacDongMoi?.so_hieu_nguon || null,
-        van_cu: prevDk?.van || null,
-        van_moi: dk.van || null,
-        ma_hs_anh_huong: hsList,
-        thu_tuc_anh_huong: ttList,
-      });
-    }
   }
-  for (const [id, prevDk] of prevClauseMap.entries()) {
-    if (curClauseMap.has(id)) continue;
+
+  for (const dk of curGrouped.byId.values()) {
+    const vbKey = khoa(dk.so_hieu);
+    const laVbCu = prevVbMap.has(vbKey);
+    const daCoDkTruoc = prevGrouped.vbSet.has(vbKey);
+    const prevDk = prevGrouped.byId.get(dk.id);
+    let loaiBienDong = null;
+    if (prevDk) {
+      if (prevDk.trang_thai_dieu !== dk.trang_thai_dieu) {
+        loaiBienDong = 'TRANG_THAI_DIEU_DOI';
+      } else if (prevDk.van !== dk.van) {
+        loaiBienDong = 'NOI_DUNG_DOI';
+      }
+    } else if (daCoDkTruoc) {
+      loaiBienDong = 'DIEU_MOI';
+    } else if (laVbCu && dk.trang_thai_dieu !== 'NGUYEN_BAN') {
+      loaiBienDong = 'TRANG_THAI_DIEU_DOI';
+    }
+    if (!loaiBienDong) continue;
+
+    const hist = Array.isArray(dk.lich_su_tac_dong) ? dk.lich_su_tac_dong : [];
+    const tacDongMoi = hist.length ? hist[hist.length - 1] : null;
+    const hsList = tapMaHsCuaCacVanBan([dk.so_hieu, tacDongMoi?.so_hieu_nguon].filter(Boolean), idx);
+    const ttSet = new Set([
+      ...(idx.dieuIdToThuTuc.get(dk.id) || []),
+      ...tapThuTucCuaCacVanBan([dk.so_hieu], idx),
+    ]);
+    const ttList = [...ttSet].sort();
+    for (const maHs of hsList) {
+      ghiNhanHs(maHs, { lyDo: 'SUA_DOI_DIEU', soHieu: dk.so_hieu });
+      for (const ttId of ttList) ghiNhanHs(maHs, { lyDo: 'SUA_DOI_DIEU', thuTucId: ttId });
+    }
+    for (const ttId of ttList) {
+      ghiNhanTt(ttId, { lyDo: 'SUA_DOI_DIEU', soHieu: dk.so_hieu, maHsList: hsList });
+    }
+    dieuKhoanBiSua.push({
+      id: dk.id,
+      so_hieu: dk.so_hieu,
+      dieu: dk.dieu ?? null,
+      loai_bien_dong: loaiBienDong,
+      trang_thai_dieu_cu: prevDk?.trang_thai_dieu || null,
+      trang_thai_dieu: dk.trang_thai_dieu || 'NGUYEN_BAN',
+      van_ban_tac_dong: tacDongMoi?.so_hieu_nguon || null,
+      van_cu: prevDk?.van || null,
+      van_moi: dk.van || null,
+      ma_hs_anh_huong: hsList,
+      thu_tuc_anh_huong: ttList,
+    });
+  }
+  for (const [id, prevDk] of prevGrouped.byId.entries()) {
+    if (curGrouped.byId.has(id)) continue;
     const hsList = tapMaHsCuaCacVanBan([prevDk.so_hieu], idx);
     const ttList = [...new Set([
       ...(idx.dieuIdToThuTuc.get(id) || []),
       ...tapThuTucCuaCacVanBan([prevDk.so_hieu], idx),
     ])].sort();
-    for (const maHs of hsList) ghiNhanHs(maHs, { lyDo: 'DIEU_GO_BO', soHieu: prevDk.so_hieu });
+    for (const maHs of hsList) {
+      ghiNhanHs(maHs, { lyDo: 'DIEU_GO_BO', soHieu: prevDk.so_hieu });
+      for (const ttId of ttList) ghiNhanHs(maHs, { lyDo: 'DIEU_GO_BO', thuTucId: ttId });
+    }
     for (const ttId of ttList) ghiNhanTt(ttId, { lyDo: 'DIEU_GO_BO', soHieu: prevDk.so_hieu, maHsList: hsList });
     dieuKhoanBiSua.push({
       id,
@@ -655,8 +694,19 @@ export function locBangThayDoi(bangThayDoi, { ma_hs, so_hieu, loai_bien_dong, li
     .filter((x) => (!keySoHieu || khoa(x.so_hieu) === keySoHieu) && khopHsTrongMang(x.ma_hs_lien_quan) && (!loaiLoc || loaiLoc === 'VAN_BAN_MOI'))
     .slice(0, lim);
 
+  const vanBanGoBo = (bangThayDoi?.van_ban_go_bo || [])
+    .filter((x) => (!keySoHieu || khoa(x.so_hieu) === keySoHieu) && khopHsTrongMang(x.ma_hs_lien_quan) && (!loaiLoc || loaiLoc === 'VAN_BAN_GO_BO'))
+    .slice(0, lim);
+
   const doiTinhTrang = (bangThayDoi?.doi_tinh_trang || [])
-    .filter((x) => (!keySoHieu || khoa(x.so_hieu) === keySoHieu || khopSoHieuTrongMang(x.thay_the_boi)) && khopHsTrongMang(x.ma_hs_anh_huong) && (!loaiLoc || loaiLoc === 'DOI_TINH_TRANG'))
+    .filter((x) => (
+      !keySoHieu
+      || khoa(x.so_hieu) === keySoHieu
+      || khopSoHieuTrongMang(x.thay_the_boi)
+      || khopSoHieuTrongMang(x.bai_bo_boi)
+      || khopSoHieuTrongMang(x.sua_doi_boi)
+      || khopSoHieuTrongMang(x.tam_ngung_boi)
+    ) && khopHsTrongMang(x.ma_hs_anh_huong) && (!loaiLoc || loaiLoc === 'DOI_TINH_TRANG'))
     .slice(0, lim);
 
   const canhQuanHeMoi = (bangThayDoi?.canh_quan_he_moi || [])
@@ -679,6 +729,10 @@ export function locBangThayDoi(bangThayDoi, { ma_hs, so_hieu, loai_bien_dong, li
     .filter((x) => !keySoHieu && khopHsTrongMang(x.ma_hs) && (!loaiLoc || loaiLoc === 'PVTM_DOI' || loaiLoc === x.loai_bien_dong))
     .slice(0, lim);
 
+  const ftaThayDoi = (bangThayDoi?.fta_thay_doi || [])
+    .filter((x) => (!keySoHieu || khopSoHieuTrongMang(x.van_ban)) && (!maChuan || khopHsTrongMang(x.ma_hs_anh_huong)) && (!loaiLoc || loaiLoc === 'FTA_DOI' || loaiLoc === x.loai_bien_dong))
+    .slice(0, lim);
+
   return {
     chuan_thay_doi: bangThayDoi?.chuan_thay_doi || CHUAN_THAY_DOI,
     luoc_do_phien_ban: bangThayDoi?.luoc_do_phien_ban || LUOC_DO_PHIEN_BAN,
@@ -693,12 +747,14 @@ export function locBangThayDoi(bangThayDoi, { ma_hs, so_hieu, loai_bien_dong, li
       limit: lim,
     },
     van_ban_moi: vanBanMoi,
+    van_ban_go_bo: vanBanGoBo,
     doi_tinh_trang: doiTinhTrang,
     canh_quan_he_moi: canhQuanHeMoi,
     dieu_khoan_bi_sua: dieuKhoanBiSua,
     ma_hs_anh_huong: maHsAnhHuong,
     thu_tuc_anh_huong: thuTucAnhHuong,
     pvtm_thay_doi: pvtmThayDoi,
+    fta_thay_doi: ftaThayDoi,
     ghi_nguon: bangThayDoi?.ghi_nguon_chuan || '',
     mien_tru: bangThayDoi?.mien_tru || '',
   };

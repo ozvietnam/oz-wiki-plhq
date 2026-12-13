@@ -315,6 +315,17 @@ try {
     && manifestOut.tep['bang-thay-doi.json']?.sha256 === shaActual
     && btdCli.van_ban_moi.some((v) => v.so_hieu === '88/2027/TT-BTC')
     && existsSync(join(outDistDir, 'dist', 'bang-thay-doi.json')));
+
+  // 10. Hồi quy PR #1134: so sánh bản chụp có nhiều đoạn trùng dk.id & so sánh dist/ thật với chính nó -> 0 giả dương
+  const realDistSnap = docBanChupDist(join(ROOT, 'dist'));
+  if (realDistSnap) {
+    const realSelf = dungBangThayDoi({ prevSnapshot: realDistSnap, curSnapshot: realDistSnap });
+    t('9. Hồi quy trùng dk.id trên dist/ thật: so sánh dist với chính nó -> co_thay_doi=false, 0 điều giả',
+      realSelf.co_thay_doi === false
+      && realSelf.dieu_khoan_bi_sua.length === 0
+      && realSelf.thu_tuc_anh_huong.length === 0
+      && realSelf.ma_hs_anh_huong.length === 0);
+  }
 } finally {
   for (const d of tmpDirs) {
     try { rmSync(d, { recursive: true, force: true }); } catch {}
