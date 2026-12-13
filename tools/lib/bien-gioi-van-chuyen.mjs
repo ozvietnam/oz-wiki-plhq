@@ -197,6 +197,7 @@ export function dungBienGioiVanChuyen(so, root = ROOT, today = homNay()) {
       noi_dung_chinh: v.noi_dung_chinh || '',
     })),
     nhom_chuong_duoc_phep_cua_khau_phu: tmb.nhom_chuong_duoc_phep_cua_khau_phu || [],
+    quy_tac_ma_hs_33_2025: tmb.quy_tac_ma_hs_33_2025 || [],
     bat_buoc_kiem_dich_attp: tmb.bat_buoc_kiem_dich_attp || '',
   };
 
@@ -233,6 +234,44 @@ export function dungBienGioiVanChuyen(so, root = ROOT, today = homNay()) {
     ...payloadKhongVan,
     van: tinhVanTay(payloadKhongVan),
   };
+}
+
+const MA_LOAI_HINH_CHUNG = new Set(['A11', 'A12', 'H11']);
+
+function kiemTraMaHsCuaKhauPhu332025(maSo, tmb) {
+  const chuongHs = maSo.length >= 2 ? maSo.slice(0, 2) : null;
+  if (!chuongHs) return { duocPhep: false, moTaQuyTac: null };
+  const quyTacList = Array.isArray(tmb?.quy_tac_ma_hs_33_2025) ? tmb.quy_tac_ma_hs_33_2025 : [];
+  if (!quyTacList.length) {
+    const ok = (tmb?.nhom_chuong_duoc_phep_cua_khau_phu || []).includes(chuongHs);
+    return { duocPhep: ok, moTaQuyTac: null };
+  }
+  const rule = quyTacList.find((r) => r?.chuong === chuongHs);
+  if (!rule) return { duocPhep: false, moTaQuyTac: null };
+
+  if (rule.loai_pham_vi === 'TOAN_BO') {
+    return { duocPhep: true, moTaQuyTac: rule.mo_ta || null };
+  }
+  if (maSo.length < 4) {
+    return {
+      duocPhep: false,
+      moTaQuyTac: rule.mo_ta || `Chương ${chuongHs} chỉ áp dụng có điều kiện — cần đủ mã HS 4–8 số để đối chiếu.`,
+    };
+  }
+  const nhom4 = maSo.slice(0, 4);
+  if (rule.loai_pham_vi === 'CHI_GOM') {
+    const ok = (rule.tien_to_cho_phep || []).some((p) => maSo.startsWith(String(p)));
+    return { duocPhep: ok, moTaQuyTac: rule.mo_ta || null };
+  }
+  if (rule.loai_pham_vi === 'TRU_NHOM') {
+    const excluded = (rule.tien_to_loai_tru || []).some((p) => maSo.startsWith(String(p)));
+    return { duocPhep: !excluded, moTaQuyTac: rule.mo_ta || null };
+  }
+  if (rule.loai_pham_vi === 'TRU_KHOANG') {
+    const excluded = (rule.khoang_loai_tru || []).some(([a, b]) => nhom4 >= String(a) && nhom4 <= String(b));
+    return { duocPhep: !excluded, moTaQuyTac: rule.mo_ta || null };
+  }
+  return { duocPhep: false, moTaQuyTac: rule.mo_ta || null };
 }
 
 /**
@@ -272,18 +311,25 @@ export function traBienGioiTheoHsVaPhuongThuc(bienGioiDist, opts = {}) {
 
   const tatCaNgoaiLe = ck.truong_hop_mien_cua_khau_bat_buoc || [];
   const ngoaiLeKhop = tatCaNgoaiLe.filter((ex) => {
-    if (loaiHinh && Array.isArray(ex.loai_hinh_goi_y) && ex.loai_hinh_goi_y.includes(loaiHinh)) return true;
-    if (mucDich && Array.isArray(ex.muc_dich_ap_dung) && ex.muc_dich_ap_dung.includes(mucDich)) return true;
-    if (phuongThuc && Array.isArray(ex.phuong_thuc_van_tai) && ex.phuong_thuc_van_tai.includes(phuongThuc)) return true;
+    if (Array.isArray(ex.ma_hs_ap_dung) && ex.ma_hs_ap_dung.length > 0) {
+      if (!ex.ma_hs_ap_dung.some((p) => maSo.startsWith(String(p)))) return false;
+    }
+    if (phuongThuc && Array.isArray(ex.phuong_thuc_van_tai) && ex.phuong_thuc_van_tai.includes(phuongThuc)) {
+      return true;
+    }
+    if (mucDich) {
+      return Array.isArray(ex.muc_dich_ap_dung) && ex.muc_dich_ap_dung.includes(mucDich);
+    }
+    if (loaiHinh && !MA_LOAI_HINH_CHUNG.has(loaiHinh) && Array.isArray(ex.loai_hinh_goi_y) && ex.loai_hinh_goi_y.includes(loaiHinh)) {
+      return true;
+    }
     return false;
   });
 
   const thuocPhuLuc = dongKhop.length > 0;
   const chuongHs = maSo.length >= 2 ? maSo.slice(0, 2) : null;
   const tmb = bienGioiDist?.thuong_mai_bien_gioi_va_cua_khau_phu || {};
-  const chuongDuocCuaKhauPhu = chuongHs
-    ? (tmb.nhom_chuong_duoc_phep_cua_khau_phu || []).includes(chuongHs)
-    : false;
+  const { duocPhep: duocCuaKhauPhu, moTaQuyTac: moTaQuyTac33 } = kiemTraMaHsCuaKhauPhu332025(maSo, tmb);
 
   const duocMienChuyenCuaKhau = thuocPhuLuc && ngoaiLeKhop.length > 0;
   let canhBaoCuaKhauPhu = null;
@@ -293,13 +339,16 @@ export function traBienGioiTheoHsVaPhuongThuc(bienGioiDist, opts = {}) {
     } else {
       canhBaoCuaKhauPhu = `Hàng thuộc Phụ lục QĐ 31/2026/QĐ-TTg: phải làm thủ tục tại hải quan cửa khẩu nhập${quyTacPt ? ` (${quyTacPt.cua_khau_nhap_cho_phep})` : ''}, không chuyển cửa khẩu về nội địa trừ trường hợp thuộc khoản 3 Điều 3.`;
     }
-  } else if ((phuongThuc === 'DUONG_BO' || phuongThuc === 'DUONG_THUY_NOI_DIA') && chuongHs && !chuongDuocCuaKhauPhu) {
-    canhBaoCuaKhauPhu = `Chương HS ${chuongHs} KHÔNG thuộc danh mục hàng hóa mua bán qua cửa khẩu phụ/lối mở biên giới (Phụ lục I TT 33/2025/TT-BCT) — chỉ đi qua cửa khẩu quốc tế hoặc cửa khẩu chính theo NĐ 14/2018/NĐ-CP.`;
+  } else if ((phuongThuc === 'DUONG_BO' || phuongThuc === 'DUONG_THUY_NOI_DIA') && chuongHs && !duocCuaKhauPhu) {
+    const chiTietQuyTac = moTaQuyTac33 ? ` (${moTaQuyTac33})` : '';
+    canhBaoCuaKhauPhu = `Mã HS ${maSo || chuongHs} KHÔNG thuộc danh mục hàng hóa mua bán qua cửa khẩu phụ/lối mở biên giới theo Phụ lục Thông tư 33/2025/TT-BCT${chiTietQuyTac} — chỉ đi qua cửa khẩu quốc tế hoặc cửa khẩu chính theo Nghị định 14/2018/NĐ-CP.`;
   }
 
   let cheDoGoiY = 'VAN_CHUYEN_CHIU_GIAM_SAT_HAI_QUAN';
-  if (mucDich === 'KHO_NGOAI_QUAN_QUA_CANH' || loaiHinh === 'C11' || loaiHinh === 'C21') {
-    cheDoGoiY = 'VAN_CHUYEN_CHIU_GIAM_SAT_HAI_QUAN';
+  if (mucDich === 'TRUNG_CHUYEN' && (!phuongThuc || phuongThuc === 'DUONG_BIEN')) {
+    cheDoGoiY = 'TRUNG_CHUYEN';
+  } else if (mucDich === 'QUA_CANH' || mucDich === 'KHO_NGOAI_QUAN_QUA_CANH' || loaiHinh === 'C21') {
+    cheDoGoiY = 'QUA_CANH';
   }
   const cdObj = (bienGioiDist?.che_do_van_chuyen_hai_quan || []).find((c) => c.ma_che_do === cheDoGoiY) || null;
 
@@ -313,7 +362,7 @@ export function traBienGioiTheoHsVaPhuongThuc(bienGioiDist, opts = {}) {
     cua_khau_cho_phep: quyTacPt?.cua_khau_nhap_cho_phep || null,
     quy_tac_van_don_hon_hop: ck.quy_tac_van_don_hon_hop?.mo_ta || null,
     canh_bao_cua_khau_phu: canhBaoCuaKhauPhu,
-    duoc_phep_cua_khau_phu_33_2025: Boolean(chuongDuocCuaKhauPhu && !thuocPhuLuc),
+    duoc_phep_cua_khau_phu_33_2025: Boolean(duocCuaKhauPhu && !thuocPhuLuc),
     ngoai_le_mien_cua_khau_khop: ngoaiLeKhop,
     ngoai_le_tham_khao_khac: tatCaNgoaiLe.filter((x) => !ngoaiLeKhop.includes(x)).slice(0, 5),
     che_do_van_chuyen_goi_y: cdObj

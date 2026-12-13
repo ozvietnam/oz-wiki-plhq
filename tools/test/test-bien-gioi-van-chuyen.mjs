@@ -65,14 +65,44 @@ t('5. Điện tử 8517 không thuộc danh mục cửa khẩu phụ TT 33/2025/
   && kq8517Bo.duoc_phep_cua_khau_phu_33_2025 === false
   && String(kq8517Bo.canh_bao_cua_khau_phu || '').includes('33/2025/TT-BCT'));
 
+const kq0801Bo = traBienGioiTheoHsVaPhuongThuc(bg, {
+  ma_hs: '08013200',
+  phuong_thuc_van_tai: 'DUONG_BO',
+});
 const kq0808Bo = traBienGioiTheoHsVaPhuongThuc(bg, {
   ma_hs: '08081000',
   phuong_thuc_van_tai: 'DUONG_BO',
 });
-t('6. Nông sản chương 08 ngoài 31/2026 và thuộc Phụ lục I TT 33/2025/TT-BCT được phép qua cửa khẩu phụ',
-  kq0808Bo.thuoc_phu_luc_31_2026 === false
-  && kq0808Bo.duoc_phep_cua_khau_phu_33_2025 === true
-  && kq0808Bo.canh_bao_cua_khau_phu === null);
+t('6. Phụ lục TT 33/2025/TT-BCT: hạt điều 08013200 được qua cửa khẩu phụ; táo 08081000 (ngoài 0801) bị chặn',
+  kq0801Bo.thuoc_phu_luc_31_2026 === false
+  && kq0801Bo.duoc_phep_cua_khau_phu_33_2025 === true
+  && kq0801Bo.canh_bao_cua_khau_phu === null
+  && kq0808Bo.thuoc_phu_luc_31_2026 === false
+  && kq0808Bo.duoc_phep_cua_khau_phu_33_2025 === false
+  && String(kq0808Bo.canh_bao_cua_khau_phu || '').includes('0801'));
+
+const kqQuaCanhH11 = traBienGioiTheoHsVaPhuongThuc(bg, {
+  ma_hs: '87032391',
+  phuong_thuc_van_tai: 'DUONG_BO',
+  loai_hinh_to_khai: 'H11',
+  muc_dich_nhap: 'QUA_BIEU_QUA_TANG_TAI_SAN_DI_CHUYEN',
+});
+const kqCheDoQc = traBienGioiTheoHsVaPhuongThuc(bg, {
+  ma_hs: '84151010',
+  phuong_thuc_van_tai: 'DUONG_BO',
+  loai_hinh_to_khai: 'C21',
+  muc_dich_nhap: 'QUA_CANH',
+});
+const kqCheDoTc = traBienGioiTheoHsVaPhuongThuc(bg, {
+  ma_hs: '85176299',
+  phuong_thuc_van_tai: 'DUONG_BIEN',
+  muc_dich_nhap: 'TRUNG_CHUYEN',
+});
+t('6b. Đủ 11 ngoại lệ 31/2026, không miễn oan H11 quà biếu, và chọn đúng chế độ QUA_CANH / TRUNG_CHUYEN',
+  bg.cua_khau_nhap_bat_buoc.truong_hop_mien_cua_khau_bat_buoc.length === 11
+  && kqQuaCanhH11.duoc_mien_cua_khau_bat_buoc === false
+  && kqCheDoQc.che_do_van_chuyen_goi_y?.ma_che_do === 'QUA_CANH'
+  && kqCheDoTc.che_do_van_chuyen_goi_y?.ma_che_do === 'TRUNG_CHUYEN');
 
 const loiGia = kiemTraBienGioiVanChuyen({ chuan_bien_gioi: 'sai' }, so, ROOT);
 t('7. kiemTraBienGioiVanChuyen từ chối dữ liệu thiếu trường hoặc sai chuẩn', loiGia.length >= 3);

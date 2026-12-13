@@ -185,6 +185,8 @@ export function dungShttBienGioi(so, root = ROOT, today = homNay()) {
 /**
  * Tra cứu nghĩa vụ nhãn gốc, nhãn phụ tiếng Việt và rủi ro kiểm soát SHTT tại biên giới cho một lô hàng.
  */
+const MA_LOAI_HINH_CHUNG = new Set(['A11', 'A12', 'H11']);
+
 export function traQuyDinhShttVaNhan(shttDist, opts = {}) {
   const mucDich = opts.muc_dich_nhap ? String(opts.muc_dich_nhap).trim().toUpperCase() : null;
   const loaiHinh = opts.loai_hinh_to_khai ? String(opts.loai_hinh_to_khai).trim().toUpperCase() : null;
@@ -195,8 +197,12 @@ export function traQuyDinhShttVaNhan(shttDist, opts = {}) {
 
   const danhSachMien = gn.truong_hop_mien_ghi_nhan_hoac_mien_nhan_phu || [];
   const mienKhop = danhSachMien.filter((m) => {
-    if (mucDich && Array.isArray(m.muc_dich_ap_dung) && m.muc_dich_ap_dung.includes(mucDich)) return true;
-    if (loaiHinh && Array.isArray(m.loai_hinh_goi_y) && m.loai_hinh_goi_y.includes(loaiHinh)) return true;
+    if (mucDich) {
+      return Array.isArray(m.muc_dich_ap_dung) && m.muc_dich_ap_dung.includes(mucDich);
+    }
+    if (loaiHinh && !MA_LOAI_HINH_CHUNG.has(loaiHinh) && Array.isArray(m.loai_hinh_goi_y) && m.loai_hinh_goi_y.includes(loaiHinh)) {
+      return true;
+    }
     return false;
   });
 

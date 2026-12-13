@@ -67,6 +67,15 @@ const kqTmdt = traQuyDinhShttVaNhan(shtt, {
 t('5. Hàng chuyển phát nhanh / TMĐT bật kiểm soát SHTT Điều 14a TT 06/2026/TT-BTC',
   kqTmdt.khuyen_cao_kiem_tra_shtt.ap_dung_kiem_soat_tmdt_dieu_14a === true);
 
+const kqA12KinhDoanh = traQuyDinhShttVaNhan(shtt, {
+  ma_hs: '84151010',
+  muc_dich_nhap: 'KINH_DOANH_TIEU_THU',
+  loai_hinh_to_khai: 'A12',
+});
+t('5b. Không miễn oan nhãn phụ khi loại hình A12 nhưng mục đích là KINH_DOANH_TIEU_THU',
+  kqA12KinhDoanh.bat_buoc_nhan_phu_tieng_viet_luu_thong === true
+  && kqA12KinhDoanh.mien_nhan_phu_khop.length === 0);
+
 const loiGia = kiemTraShttBienGioi({ chuan_shtt_bien_gioi: 'sai' }, so, ROOT);
 t('6. kiemTraShttBienGioi bắt đúng dữ liệu sai chuẩn', loiGia.length >= 3);
 

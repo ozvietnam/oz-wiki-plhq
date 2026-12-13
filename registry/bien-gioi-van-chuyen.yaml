@@ -84,12 +84,37 @@ cua_khau_nhap_bat_buoc:
       muc_dich_ap_dung: [KHO_NGOAI_QUAN_QUA_CANH]
       loai_hinh_goi_y: [C11, C21]
       id_dieu: vb:31-2026-qd-ttg:d:3
+    - ma_ngoai_le: CK31_CUA_HANG_MIEN_THUE
+      diem: 'd'
+      ten: Hàng hóa nhập khẩu bán tại cửa hàng miễn thuế
+      dia_diem_thay_the: Hải quan quản lý cửa hàng miễn thuế theo khoản 1 Điều 47 Luật Hải quan
+      muc_dich_ap_dung: [CUA_HANG_MIEN_THUE]
+      id_dieu: vb:31-2026-qd-ttg:d:3
     - ma_ngoai_le: CK31_CUU_TRO_KHAN_CAP
       diem: 'đ'
       ten: Hàng hóa phục vụ yêu cầu cứu trợ khẩn cấp
       dia_diem_thay_the: Hải quan nơi xảy ra thiên tai, dịch bệnh hoặc có yêu cầu cứu trợ khẩn cấp
       muc_dich_ap_dung: [VIEN_TRO_NHAN_DAO]
       loai_hinh_goi_y: [H11]
+      id_dieu: vb:31-2026-qd-ttg:d:3
+    - ma_ngoai_le: CK31_AN_NINH_QUOC_PHONG
+      diem: 'e'
+      ten: Hàng hóa chuyên dùng nhập khẩu phục vụ an ninh, quốc phòng theo khoản 2 Điều 50 Luật Hải quan
+      dia_diem_thay_the: Hải quan theo đề nghị của người khai hải quan
+      muc_dich_ap_dung: [AN_NINH_QUOC_PHONG]
+      id_dieu: vb:31-2026-qd-ttg:d:3
+    - ma_ngoai_le: CK31_KHO_XANG_DAU_DU_DIEU_KIEN
+      diem: 'g'
+      ten: Xăng các loại nhập khẩu từ nước ngoài hoặc từ kho ngoại quan nhập khẩu vào nội địa của thương nhân có kho xăng dầu đủ điều kiện kiểm tra, giám sát hải quan
+      dia_diem_thay_the: Hải quan nơi thương nhân có kho xăng dầu đáp ứng điều kiện kiểm tra, giám sát hải quan
+      muc_dich_ap_dung: [KHO_XANG_DAU_DU_DIEU_KIEN]
+      ma_hs_ap_dung: ['2710']
+      id_dieu: vb:31-2026-qd-ttg:d:3
+    - ma_ngoai_le: CK31_DONG_CHUNG_CONTAINER_CFS
+      diem: 'h'
+      ten: Hàng hóa nhập khẩu đóng chung container đưa về địa điểm thu gom hàng lẻ (CFS)
+      dia_diem_thay_the: Hải quan quản lý địa điểm thu gom hàng lẻ (CFS)
+      muc_dich_ap_dung: [DONG_CHUNG_CFS]
       id_dieu: vb:31-2026-qd-ttg:d:3
     - ma_ngoai_le: CK31_CHUYEN_PHAT_NHANH_BUU_CHINH
       diem: 'i'
@@ -99,6 +124,18 @@ cua_khau_nhap_bat_buoc:
       phuong_thuc_van_tai: [BUU_CHINH_CHUYEN_PHAT_NHANH]
       loai_hinh_goi_y: [H11]
       id_dieu: vb:167-2025-nd-cp:d:1:k:1
+    - ma_ngoai_le: CK31_ICD_MY_DINH_LONG_BIEN
+      diem: 'k'
+      ten: Hàng hóa làm thủ tục nhập khẩu tại cảng cạn ICD Mỹ Đình, cảng cạn Long Biên (TP. Hà Nội) theo quy định của Thủ tướng Chính phủ
+      dia_diem_thay_the: Hải quan quản lý cảng cạn ICD Mỹ Đình hoặc ICD Long Biên (TP. Hà Nội)
+      muc_dich_ap_dung: [ICD_MY_DINH_LONG_BIEN]
+      id_dieu: vb:31-2026-qd-ttg:d:3
+    - ma_ngoai_le: CK31_TRUONG_HOP_KHAC_THU_TUONG
+      diem: 'l'
+      ten: Các trường hợp khác theo Quyết định của Thủ tướng Chính phủ
+      dia_diem_thay_the: Theo quyết định cụ thể của Thủ tướng Chính phủ
+      muc_dich_ap_dung: [KHAC_QUYET_DINH_TTG]
+      id_dieu: vb:31-2026-qd-ttg:d:3
 
 thuong_mai_bien_gioi_va_cua_khau_phu:
   van_ban_khung:
@@ -145,6 +182,37 @@ thuong_mai_bien_gioi_va_cua_khau_phu:
     - '78'
     - '79'
     - '80'
+  quy_tac_ma_hs_33_2025:
+    - { chuong: '07', loai_pham_vi: CHI_GOM, tien_to_cho_phep: ['0714'], mo_ta: 'Chỉ áp dụng cho sắn (0714)' }
+    - { chuong: '08', loai_pham_vi: CHI_GOM, tien_to_cho_phep: ['0801'], mo_ta: 'Chỉ áp dụng cho hạt điều (0801)' }
+    - { chuong: '10', loai_pham_vi: CHI_GOM, tien_to_cho_phep: ['1005'], mo_ta: 'Chỉ áp dụng cho ngô (1005)' }
+    - { chuong: '11', loai_pham_vi: TOAN_BO, mo_ta: 'Toàn bộ Chương 11' }
+    - { chuong: '12', loai_pham_vi: CHI_GOM, tien_to_cho_phep: ['1201', '1212'], mo_ta: 'Chỉ áp dụng cho đậu tương (1201) và nhóm 1212' }
+    - { chuong: '25', loai_pham_vi: TRU_NHOM, tien_to_loai_tru: ['2501'], mo_ta: 'Toàn bộ Chương 25, trừ nhóm 2501' }
+    - { chuong: '26', loai_pham_vi: TRU_NHOM, tien_to_loai_tru: ['2618', '2619', '2620', '2621'], mo_ta: 'Toàn bộ Chương 26, trừ 2618, 2619, 2620, 2621' }
+    - { chuong: '27', loai_pham_vi: CHI_GOM, tien_to_cho_phep: ['2701', '2704'], mo_ta: 'Chỉ áp dụng cho than đá (2701) và than cốc (2704)' }
+    - { chuong: '39', loai_pham_vi: TRU_KHOANG, khoang_loai_tru: [['3915', '3926']], mo_ta: 'Toàn bộ Chương 39, trừ nhóm 3915–3926' }
+    - { chuong: '40', loai_pham_vi: TRU_KHOANG, khoang_loai_tru: [['4004', '4004'], ['4010', '4017']], mo_ta: 'Toàn bộ Chương 40, trừ 4004 và nhóm 4010–4017' }
+    - { chuong: '41', loai_pham_vi: TRU_KHOANG, khoang_loai_tru: [['4101', '4103']], mo_ta: 'Toàn bộ Chương 41, trừ nhóm 4101–4103' }
+    - { chuong: '44', loai_pham_vi: TRU_KHOANG, khoang_loai_tru: [['4403', '4403'], ['4407', '4407'], ['4414', '4420']], mo_ta: 'Toàn bộ Chương 44, trừ nhóm 4403, 4407, 4414–4420' }
+    - { chuong: '50', loai_pham_vi: TOAN_BO, mo_ta: 'Toàn bộ Chương 50' }
+    - { chuong: '51', loai_pham_vi: TRU_NHOM, tien_to_loai_tru: ['5103'], mo_ta: 'Toàn bộ Chương 51, trừ nhóm 5103' }
+    - { chuong: '52', loai_pham_vi: TRU_NHOM, tien_to_loai_tru: ['5202'], mo_ta: 'Toàn bộ Chương 52, trừ nhóm 5202' }
+    - { chuong: '53', loai_pham_vi: TOAN_BO, mo_ta: 'Toàn bộ Chương 53' }
+    - { chuong: '54', loai_pham_vi: TOAN_BO, mo_ta: 'Toàn bộ Chương 54' }
+    - { chuong: '55', loai_pham_vi: TOAN_BO, mo_ta: 'Toàn bộ Chương 55' }
+    - { chuong: '56', loai_pham_vi: TOAN_BO, mo_ta: 'Toàn bộ Chương 56' }
+    - { chuong: '58', loai_pham_vi: TRU_NHOM, tien_to_loai_tru: ['5805', '5811'], mo_ta: 'Toàn bộ Chương 58, trừ nhóm 5805, 5811' }
+    - { chuong: '59', loai_pham_vi: TOAN_BO, mo_ta: 'Toàn bộ Chương 59' }
+    - { chuong: '60', loai_pham_vi: TOAN_BO, mo_ta: 'Toàn bộ Chương 60' }
+    - { chuong: '72', loai_pham_vi: CHI_GOM, tien_to_cho_phep: ['7201', '7202'], mo_ta: 'Chỉ áp dụng cho gang thỏi (7201) và hợp kim fero (7202)' }
+    - { chuong: '73', loai_pham_vi: TRU_KHOANG, khoang_loai_tru: [['7321', '7326']], mo_ta: 'Toàn bộ Chương 73, trừ nhóm 7321–7326' }
+    - { chuong: '74', loai_pham_vi: TRU_NHOM, tien_to_loai_tru: ['7404', '7418'], mo_ta: 'Toàn bộ Chương 74, trừ 7404 và nhóm 7418' }
+    - { chuong: '75', loai_pham_vi: TRU_NHOM, tien_to_loai_tru: ['7503'], mo_ta: 'Toàn bộ Chương 75, trừ 7503' }
+    - { chuong: '76', loai_pham_vi: TRU_NHOM, tien_to_loai_tru: ['7602', '7615', '7616'], mo_ta: 'Toàn bộ Chương 76, trừ 7602 và nhóm 7615, 7616' }
+    - { chuong: '78', loai_pham_vi: TRU_NHOM, tien_to_loai_tru: ['7802', '7806'], mo_ta: 'Toàn bộ Chương 78, trừ 7802 và nhóm 7806' }
+    - { chuong: '79', loai_pham_vi: TRU_NHOM, tien_to_loai_tru: ['7902', '7907'], mo_ta: 'Toàn bộ Chương 79, trừ 7902 và nhóm 7907' }
+    - { chuong: '80', loai_pham_vi: TRU_NHOM, tien_to_loai_tru: ['8002', '8007'], mo_ta: 'Toàn bộ Chương 80, trừ 8002 và nhóm 8007' }
   bat_buoc_kiem_dich_attp: Hàng hóa mua bán, trao đổi qua biên giới và chợ biên giới vẫn phải thực hiện đầy đủ kiểm dịch y tế, động vật, thực vật, thủy sản, chất lượng và ATTP (Điều 8 và Điều 19 Nghị định 14/2018/NĐ-CP).
 
 che_do_van_chuyen_hai_quan:
@@ -163,7 +231,7 @@ che_do_van_chuyen_hai_quan:
         id_dieu: vb:121-2025-tt-btc:d:1:k:21
     dieu_kien_tuyen_va_niemphong: Hàng chịu giám sát phải vận chuyển đúng tuyến đường, đúng cửa khẩu, đúng thời hạn đã đăng ký; bảo quản nguyên trạng hàng hóa và niêm phong hải quan/định vị GPS.
     ho_so_bat_buoc:
-      - Tờ khai vận chuyển độc lập (OLA) trên hệ thống xử lý dữ liệu điện tử hải quan kèm bảng kê theo mẫu 09, 10, 11 Phụ lục II Thông tư 121/2025/TT-BTC
+      - Tờ khai vận chuyển độc lập (OLA) trên hệ thống xử lý dữ liệu điện tử hải quan theo mẫu số 07 Phụ lục II Thông tư 121/2025/TT-BTC; bổ sung Bản kê chi tiết hàng hóa theo mẫu số 09 (và mẫu số 09b nếu thay đổi phương tiện/chặng vận chuyển), hoặc 03 bản chính Bản kê theo mẫu 21a/BKVC/GSQL Phụ lục V khi Hệ thống gặp sự cố
       - Chứng từ vận tải (vận đơn / không vận đơn) khi vận chuyển đường biển, đường hàng không, đường sắt
       - Giấy phép quá cảnh hoặc thông báo kết quả KTCN (nếu thuộc diện phải có theo quy định)
     luu_y_van_hanh: Hàng thuộc Danh mục 31/2026/QĐ-TTg không được dùng thủ tục chuyển cửa khẩu về nội địa để né cửa khẩu nhập bắt buộc, trừ 11 trường hợp ngoại lệ tại khoản 3 Điều 3 QĐ 31/2026/QĐ-TTg.
@@ -194,7 +262,7 @@ che_do_van_chuyen_hai_quan:
       - Vũ khí, vật liệu nổ, tiền chất thuốc nổ, công cụ hỗ trợ — Thủ tướng xem xét quyết định (Bộ Công Thương trình hoặc cấp phép theo khoản 1 Điều 26 NĐ 292/2026/NĐ-CP).
       - Hàng thuộc Danh mục cấm XK/NK, tạm ngừng XK/NK, cấm kinh doanh — Bộ trưởng Bộ Công Thương cấp Giấy phép quá cảnh.
     ho_so_bat_buoc:
-      - Tờ khai vận chuyển độc lập hoặc bản kê hàng quá cảnh (nếu quá cảnh không qua lãnh thổ đất liền)
+      - Tờ khai vận chuyển độc lập (mẫu số 07) và các Bản kê hàng quá cảnh theo mẫu số 09, mẫu số 10, mẫu số 11 Phụ lục II Thông tư 121/2025/TT-BTC (hoặc bản kê hàng quá cảnh nếu quá cảnh không qua lãnh thổ đất liền)
       - Bản chụp chứng từ vận tải (đường biển, hàng không, đường sắt)
       - Bản chính Giấy phép quá cảnh và kết quả kiểm tra chuyên ngành (nếu thuộc diện quản lý)
     luu_y_van_hanh: Thời gian quá cảnh tối đa 30 ngày kể từ ngày hoàn thành thủ tục tại cửa khẩu nhập (trừ trường hợp lưu kho hoặc hư hỏng, tổn thất được gia hạn — giải quyết gia hạn trong 07 ngày làm việc từ khi đủ hồ sơ theo Điều 27 NĐ 292/2026/NĐ-CP). Hàng quá cảnh muốn tiêu thụ nội địa phải tuân thủ đầy đủ quy định quản lý XNK như nhập khẩu kinh doanh.
