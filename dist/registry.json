@@ -3,7 +3,7 @@
   "luoc_do_phien_ban": "1.7.0",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
-  "tong": 3534,
+  "tong": 3544,
   "van_ban": [
     {
       "id": "vb:01-2009-tt-bkhcn",
@@ -23689,6 +23689,46 @@
       "slug": "1169-tb-tchq-2020",
       "van": "f22458784aa3ab2595d9946c094307161b4c4258dc3ed7f595e18388ae60816d",
       "bac_nguon_cao_nhat": "C",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:11696-chq-gsql-2026",
+      "so_hieu": "11696/CHQ-GSQL",
+      "so_hieu_khac": [
+        "11696/CHQ-GSQL/2026"
+      ],
+      "loai": "CONG_VAN",
+      "ten": "Về việc thủ tục hải quan và xác định trị giá hải quan đối với hàng hóa đặt gia công chuyển tiếp ở nước ngoài",
+      "co_quan": "CHQ",
+      "ngay_ban_hanh": "2026-02-11",
+      "tinh_trang": "CHUA_XAC_MINH",
+      "nhanh": [
+        "hai-quan/thu-tuc",
+        "hai-quan/tri-gia",
+        "hai-quan/so-tay-nghiep-vu"
+      ],
+      "nguon": [
+        {
+          "url": "https://vbpl.ts24.com.vn/",
+          "truy_cap": "2026-12-13"
+        }
+      ],
+      "xac_minh": {
+        "muc": "CHUA_XAC_MINH",
+        "pham_vi": "Phát hiện qua radar B3 ngày 13-12-2026 (vbpl.ts24.com.vn): Công văn ngày 11-02-2026 về thủ tục hải quan và xác định trị giá hải quan hàng đặt gia công ở nước ngoài / chuyển tiếp. Chưa tải được PDF bậc A do customs.gov.vn chặn CAPTCHA.",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-13",
+        "boi": "antigravity@ozvietnam",
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-13",
+          "viec_tiep": "Tìm PDF ký số gốc trên customs.gov.vn / mof.gov.vn khi cổng mở truy cập hoặc tra cứu trực tiếp, đối chiếu trích yếu và nội dung rồi mới nâng mức NGUON_A."
+        }
+      },
+      "ghi_chu": "Kiểm kê V9 (#1129). Không dùng làm căn cứ pháp lý trước khi đối chiếu PDF bậc A.",
+      "slug": "11696-chq-gsql-2026",
+      "van": "a100d8e43b7411194beccce3edc76c50224a9a09257cf5c162296cf3d6caebdd",
+      "bac_nguon_cao_nhat": "B",
       "quan_he_nguoc": {}
     },
     {
@@ -55210,6 +55250,45 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:17929-chq-gsql-2026",
+      "so_hieu": "17929/CHQ-GSQL",
+      "so_hieu_khac": [
+        "17929/CHQ-GSQL/2026"
+      ],
+      "loai": "CONG_VAN",
+      "ten": "Về việc hướng dẫn thủ tục hải quan đối với hàng hóa xuất nhập khẩu tại chỗ",
+      "co_quan": "CHQ",
+      "ngay_ban_hanh": "2026-06-25",
+      "tinh_trang": "CHUA_XAC_MINH",
+      "nhanh": [
+        "hai-quan/thu-tuc",
+        "hai-quan/so-tay-nghiep-vu"
+      ],
+      "nguon": [
+        {
+          "url": "https://thuvienphapluat.vn/cong-van/Xuat-nhap-khau/Cong-van-17929-CHQ-GSQL-2026-huong-dan-thu-tuc-hai-quan-712041.aspx",
+          "truy_cap": "2026-12-13"
+        }
+      ],
+      "xac_minh": {
+        "muc": "CHUA_XAC_MINH",
+        "pham_vi": "Phát hiện qua radar B3 ngày 13-12-2026 (thuvienphapluat.vn id 712041): Công văn ngày 25-06-2026 hướng dẫn thủ tục hải quan xuất nhập khẩu tại chỗ. Chưa tải được PDF bậc A do customs.gov.vn chặn CAPTCHA.",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-13",
+        "boi": "antigravity@ozvietnam",
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-13",
+          "viec_tiep": "Tìm PDF ký số gốc trên customs.gov.vn / mof.gov.vn khi cổng mở truy cập hoặc tra cứu trực tiếp, đối chiếu trích yếu và nội dung rồi mới nâng mức NGUON_A."
+        }
+      },
+      "ghi_chu": "Kiểm kê V9 (#1129). Không dùng làm căn cứ pháp lý trước khi đối chiếu PDF bậc A.",
+      "slug": "17929-chq-gsql-2026",
+      "van": "6679ba07439ea958be7bc657b48af044ecf2a22030c80723fcf560af55efd9d2",
+      "bac_nguon_cao_nhat": "B",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:1793-tb-tchq-2018",
       "so_hieu": "1793/TB-TCHQ/2018",
       "loai": "THONG_BAO",
@@ -73705,6 +73784,45 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:21692-chq-cntt-2026",
+      "so_hieu": "21692/CHQ-CNTT",
+      "so_hieu_khac": [
+        "21692/CHQ-CNTT/2026"
+      ],
+      "loai": "CONG_VAN",
+      "ten": "Về việc triển khai kế hoạch làm sạch dữ liệu doanh nghiệp trên Hệ thống Đăng ký và quản lý người sử dụng (VNACCS)",
+      "co_quan": "CHQ",
+      "ngay_ban_hanh": "2026-09-15",
+      "tinh_trang": "CHUA_XAC_MINH",
+      "nhanh": [
+        "hai-quan/thu-tuc",
+        "hai-quan/so-tay-nghiep-vu"
+      ],
+      "nguon": [
+        {
+          "url": "https://luatvietnam.vn/doanh-nghiep/cong-van-21692-chq-cntt-2026-cua-cuc-hai-quan-trien-khai-ke-hoach-lam-sach-du-lieu-doanh-nghiep-458705-d6.html",
+          "truy_cap": "2026-12-13"
+        }
+      ],
+      "xac_minh": {
+        "muc": "CHUA_XAC_MINH",
+        "pham_vi": "Phát hiện qua yêu cầu tra cứu #1046 và radar B3 (luatvietnam.vn id 458705): Cục Hải quan ban hành ngày 15-09-2026 triển khai làm sạch dữ liệu người sử dụng VNACCS trên https://dksd.customs.gov.vn/client/external từ 25-09-2026. Ngày 13-12-2026 cổng customs.gov.vn chặn CAPTCHA (BI_CHAN_CAPTCHA), chưa tải được bản gốc PDF bậc A để đối chiếu toàn văn.",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-13",
+        "boi": "antigravity@ozvietnam",
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-13",
+          "viec_tiep": "Tìm PDF ký số gốc trên customs.gov.vn / mof.gov.vn khi cổng mở truy cập hoặc tra cứu trực tiếp, đối chiếu trích yếu và nội dung rồi mới nâng mức NGUON_A."
+        }
+      },
+      "ghi_chu": "Liên quan #1046 & kiểm kê V9 (#1129). Không dùng làm căn cứ pháp lý trước khi đối chiếu PDF bậc A.",
+      "slug": "21692-chq-cntt-2026",
+      "van": "275023b273ef0edcaeac226588b1699ae53e1f35365fdf8d29168b128eefa1cc",
+      "bac_nguon_cao_nhat": "B",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:217-2013-tt-btc",
       "so_hieu": "217/2013/TT-BTC",
       "loai": "THONG_TU",
@@ -76381,6 +76499,46 @@
       "slug": "22341-tb-chq-2026",
       "van": "6a04245fc3f5469aebc32dec398bbe38fc9aa60d95dcd4f8b70bd3bd9cc3a1dc",
       "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:22350-chq-gsql-2026",
+      "so_hieu": "22350/CHQ-GSQL",
+      "so_hieu_khac": [
+        "22350/CHQ-GSQL/2026"
+      ],
+      "loai": "CONG_VAN",
+      "ten": "Về việc hướng dẫn khai nhiều tờ khai cùng loại hình cho cùng một lô hàng nhập khẩu",
+      "co_quan": "CHQ",
+      "ngay_ban_hanh": "2026-09-29",
+      "tinh_trang": "CHUA_XAC_MINH",
+      "nhanh": [
+        "hai-quan/thu-tuc",
+        "hai-quan/loai-hinh",
+        "hai-quan/so-tay-nghiep-vu"
+      ],
+      "nguon": [
+        {
+          "url": "https://thuvienphapluat.vn/cong-van/Xuat-nhap-khau/Cong-van-22350-CHQ-GSQL-2026-huong-dan-khai-to-khai-cung-loai-hinh-cung-lo-hang-nhap-khau-727180.aspx",
+          "truy_cap": "2026-12-13"
+        }
+      ],
+      "xac_minh": {
+        "muc": "CHUA_XAC_MINH",
+        "pham_vi": "Phát hiện qua radar B3 ngày 13-12-2026 (thuvienphapluat.vn id 727180): Công văn ngày 29-09-2026 hướng dẫn khai nhiều tờ khai cùng loại hình cho cùng lô hàng nhập khẩu. Chưa tải được PDF bậc A do customs.gov.vn chặn CAPTCHA.",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-13",
+        "boi": "antigravity@ozvietnam",
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-13",
+          "viec_tiep": "Tìm PDF ký số gốc trên customs.gov.vn / mof.gov.vn khi cổng mở truy cập hoặc tra cứu trực tiếp, đối chiếu trích yếu và nội dung rồi mới nâng mức NGUON_A."
+        }
+      },
+      "ghi_chu": "Kiểm kê V9 (#1129). Không dùng làm căn cứ pháp lý trước khi đối chiếu PDF bậc A.",
+      "slug": "22350-chq-gsql-2026",
+      "van": "db501e5d721124808989bb50757a24df8172a14ccb4da96a5d4ff042c6370801",
+      "bac_nguon_cao_nhat": "B",
       "quan_he_nguoc": {}
     },
     {
@@ -80512,6 +80670,45 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:23474-chq-cntt-2026",
+      "so_hieu": "23474/CHQ-CNTT",
+      "so_hieu_khac": [
+        "23474/CHQ-CNTT/2026"
+      ],
+      "loai": "CONG_VAN",
+      "ten": "Về việc tiếp tục triển khai làm sạch dữ liệu doanh nghiệp trên Hệ thống Đăng ký và quản lý người sử dụng (thời hạn trước 31/12/2026)",
+      "co_quan": "CHQ",
+      "ngay_ban_hanh": "2026-10-26",
+      "tinh_trang": "CHUA_XAC_MINH",
+      "nhanh": [
+        "hai-quan/thu-tuc",
+        "hai-quan/so-tay-nghiep-vu"
+      ],
+      "nguon": [
+        {
+          "url": "https://luatvietnam.vn/doanh-nghiep/cong-van-23474-chq-cntt-2026-cua-cuc-hai-quan-ve-trien-khai-lam-sach-du-lieu-doanh-nghiep-452790-d6.html",
+          "truy_cap": "2026-12-13"
+        }
+      ],
+      "xac_minh": {
+        "muc": "CHUA_XAC_MINH",
+        "pham_vi": "Phát hiện qua yêu cầu tra cứu #1049 và radar B3 (luatvietnam.vn id 452790): Cục Hải quan ban hành ngày 26-10-2026 đôn đốc hoàn thành làm sạch dữ liệu trước 31-12-2026, cảnh báo khóa tài khoản khai báo từ 01-01-2027 nếu chưa hoàn thành. Ngày 13-12-2026 customs.gov.vn chặn CAPTCHA, chưa tải được bản gốc PDF bậc A.",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-13",
+        "boi": "antigravity@ozvietnam",
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-13",
+          "viec_tiep": "Tìm PDF ký số gốc trên customs.gov.vn / mof.gov.vn khi cổng mở truy cập hoặc tra cứu trực tiếp, đối chiếu trích yếu và nội dung rồi mới nâng mức NGUON_A."
+        }
+      },
+      "ghi_chu": "Liên quan #1049 & kiểm kê V9 (#1129). Không dùng làm căn cứ pháp lý trước khi đối chiếu PDF bậc A.",
+      "slug": "23474-chq-cntt-2026",
+      "van": "4bdadbc1e12aeffd0b37fd3568e9689a4c0c585a167c05ca7aefa059f7c566e7",
+      "bac_nguon_cao_nhat": "B",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:2348-tb-tchq-2018",
       "so_hieu": "2348/TB-TCHQ/2018",
       "loai": "THONG_BAO",
@@ -81266,6 +81463,46 @@
       "slug": "2373-tb-tchq-2024",
       "van": "3fb6e9acd2448e1ba15d45e7ce2e6c36850178e9c72eb13deab5127dd8abccb8",
       "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:2378-qlvh-2026",
+      "so_hieu": "2378/QLVH",
+      "so_hieu_khac": [
+        "2378/QLVH/2026",
+        "2378/QLVH-CNTT"
+      ],
+      "loai": "CONG_VAN",
+      "ten": "Về việc hướng dẫn doanh nghiệp tra cứu tình trạng làm sạch dữ liệu hải quan trên hệ thống VNACCS",
+      "co_quan": "CHQ",
+      "ngay_ban_hanh": "2026-12-08",
+      "tinh_trang": "CHUA_XAC_MINH",
+      "nhanh": [
+        "hai-quan/thu-tuc",
+        "hai-quan/so-tay-nghiep-vu"
+      ],
+      "nguon": [
+        {
+          "url": "https://thuvienphapluat.vn/ma-so-thue/bai-viet/cong-van-2378qlvh-2026-huong-dan-tra-cuu-tinh-trang-lam-sach-du-lieu-hai-quan-238564.html",
+          "truy_cap": "2026-12-13"
+        }
+      ],
+      "xac_minh": {
+        "muc": "CHUA_XAC_MINH",
+        "pham_vi": "Phát hiện qua yêu cầu tra cứu #1051 và đối chiếu chỉ mục ngày 13-12-2026: Ban CNTT & Thống kê Hải quan (Cục Hải quan) ban hành ngày 08-12-2026 hướng dẫn tra cứu trạng thái làm sạch dữ liệu trước mốc 31-12-2026. Chưa tải được bản gốc PDF bậc A từ cổng chính thức do customs.gov.vn chặn CAPTCHA.",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-13",
+        "boi": "antigravity@ozvietnam",
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-13",
+          "viec_tiep": "Tìm PDF ký số gốc trên customs.gov.vn / mof.gov.vn khi cổng mở truy cập hoặc tra cứu trực tiếp, đối chiếu trích yếu và nội dung rồi mới nâng mức NGUON_A."
+        }
+      },
+      "ghi_chu": "Liên quan #1051 & kiểm kê V9 (#1129). Không dùng làm căn cứ pháp lý trước khi đối chiếu PDF bậc A.",
+      "slug": "2378-qlvh-2026",
+      "van": "c3466a5b8503239cdf455e1d6826a961cb4fffec5bb98c817eb4663ced94e92a",
+      "bac_nguon_cao_nhat": "B",
       "quan_he_nguoc": {}
     },
     {
@@ -82891,6 +83128,45 @@
       "slug": "24035-tb-chq-2026",
       "van": "a08236126d9f5c9507b44242d7946e4c3b3f14e8ed4ecd62658ac32eaccb973b",
       "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:24049-chq-gsql-2026",
+      "so_hieu": "24049/CHQ-GSQL",
+      "so_hieu_khac": [
+        "24049/CHQ-GSQL/2026"
+      ],
+      "loai": "CONG_VAN",
+      "ten": "Về việc kiến nghị đơn giản hóa thủ tục, quy trình kiểm tra hàng hóa trước khi xuất khẩu",
+      "co_quan": "CHQ",
+      "ngay_ban_hanh": "2026-11-10",
+      "tinh_trang": "CHUA_XAC_MINH",
+      "nhanh": [
+        "hai-quan/kiem-tra-giam-sat",
+        "hai-quan/so-tay-nghiep-vu"
+      ],
+      "nguon": [
+        {
+          "url": "https://luatvietnam.vn/xuat-nhap-khau/cong-van-24049-chq-gsql-2026-cua-cuc-hai-quan-ve-kien-nghi-don-gian-hoa-thu-tuc-kiem-tra-hang-xuat-khau-455518-d6.html",
+          "truy_cap": "2026-12-13"
+        }
+      ],
+      "xac_minh": {
+        "muc": "CHUA_XAC_MINH",
+        "pham_vi": "Phát hiện qua radar B3 ngày 13-12-2026 (luatvietnam.vn id 455518): Công văn ngày 10-11-2026 trả lời kiến nghị đơn giản hóa thủ tục kiểm tra hàng hóa trước khi xuất khẩu và áp dụng quản lý rủi ro. Chưa tải được PDF bậc A do customs.gov.vn chặn CAPTCHA.",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-13",
+        "boi": "antigravity@ozvietnam",
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-13",
+          "viec_tiep": "Tìm PDF ký số gốc trên customs.gov.vn / mof.gov.vn khi cổng mở truy cập hoặc tra cứu trực tiếp, đối chiếu trích yếu và nội dung rồi mới nâng mức NGUON_A."
+        }
+      },
+      "ghi_chu": "Kiểm kê V9 (#1129). Không dùng làm căn cứ pháp lý trước khi đối chiếu PDF bậc A.",
+      "slug": "24049-chq-gsql-2026",
+      "van": "190ca2c6e775ad0efb0c5f914518d8fe5c776bfb8696cb1195995c714ec4e061",
+      "bac_nguon_cao_nhat": "B",
       "quan_he_nguoc": {}
     },
     {
@@ -85505,6 +85781,45 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:25008-chq-cntt-2026",
+      "so_hieu": "25008/CHQ-CNTT",
+      "so_hieu_khac": [
+        "25008/CHQ-CNTT/2026"
+      ],
+      "loai": "CONG_VAN",
+      "ten": "Về việc tiếp tục đôn đốc triển khai làm sạch dữ liệu doanh nghiệp trên Hệ thống Đăng ký và quản lý người sử dụng trước ngày 31/12/2026",
+      "co_quan": "CHQ",
+      "ngay_ban_hanh": "2026-12-04",
+      "tinh_trang": "CHUA_XAC_MINH",
+      "nhanh": [
+        "hai-quan/thu-tuc",
+        "hai-quan/so-tay-nghiep-vu"
+      ],
+      "nguon": [
+        {
+          "url": "https://thuvienphapluat.vn/ma-so-thue/bai-viet/cong-van-31584hqkv2-cntt-doanh-nghiep-chua-lam-sach-du-lieu-bi-khoa-tai-khoan-khai-bao-hai-quan-tu-238579.html",
+          "truy_cap": "2026-12-13"
+        }
+      ],
+      "xac_minh": {
+        "muc": "CHUA_XAC_MINH",
+        "pham_vi": "Phát hiện qua radar B3 ngày 13-12-2026 (nêu trong thông báo triển khai của Hải quan khu vực): Cục Hải quan ban hành ngày 04-12-2026 đôn đốc làm sạch dữ liệu tài khoản khai báo trước hạn chót 31-12-2026. Do customs.gov.vn chặn CAPTCHA nên chưa tải được PDF bậc A.",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-13",
+        "boi": "antigravity@ozvietnam",
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-13",
+          "viec_tiep": "Tìm PDF ký số gốc trên customs.gov.vn / mof.gov.vn khi cổng mở truy cập hoặc tra cứu trực tiếp, đối chiếu trích yếu và nội dung rồi mới nâng mức NGUON_A."
+        }
+      },
+      "ghi_chu": "Kiểm kê V9 (#1129). Không dùng làm căn cứ pháp lý trước khi đối chiếu PDF bậc A.",
+      "slug": "25008-chq-cntt-2026",
+      "van": "f7ff02accd8a12262adedf910d1def4eb5132cc260691948625857ffe63ea248",
+      "bac_nguon_cao_nhat": "B",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:2501-tb-tchq-2018",
       "so_hieu": "2501/TB-TCHQ/2018",
       "loai": "THONG_BAO",
@@ -86210,6 +86525,85 @@
       "slug": "2524-tb-tchq-2023",
       "van": "14d0720966e49a74ea85743e4cea23f5b729e325072db03268d4120adc3f700d",
       "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:25274-chq-gsql-2026",
+      "so_hieu": "25274/CHQ-GSQL",
+      "so_hieu_khac": [
+        "25274/CHQ-GSQL/2026"
+      ],
+      "loai": "CONG_VAN",
+      "ten": "Về việc kiến nghị thủ tục cấp Giấy chứng nhận xuất xứ hàng hóa (C/O)",
+      "co_quan": "CHQ",
+      "ngay_ban_hanh": "2026-12-10",
+      "tinh_trang": "CHUA_XAC_MINH",
+      "nhanh": [
+        "xuat-xu-fta/quy-tac-xuat-xu",
+        "hai-quan/so-tay-nghiep-vu"
+      ],
+      "nguon": [
+        {
+          "url": "https://luatvietnam.vn/xuat-nhap-khau/cong-van-25274-chq-gsql-2026-cua-cuc-hai-quan-ve-kien-nghi-thu-tuc-cap-c-o-460036-d6.html",
+          "truy_cap": "2026-12-13"
+        }
+      ],
+      "xac_minh": {
+        "muc": "CHUA_XAC_MINH",
+        "pham_vi": "Phát hiện qua radar B3 ngày 13-12-2026 (luatvietnam.vn id 460036): Công văn Cục Giám sát quản lý về hải quan (Cục Hải quan) ngày 10-12-2026 về kiến nghị thủ tục cấp C/O. Chưa tải được PDF bậc A do customs.gov.vn chặn CAPTCHA.",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-13",
+        "boi": "antigravity@ozvietnam",
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-13",
+          "viec_tiep": "Tìm PDF ký số gốc trên customs.gov.vn / mof.gov.vn khi cổng mở truy cập hoặc tra cứu trực tiếp, đối chiếu trích yếu và nội dung rồi mới nâng mức NGUON_A."
+        }
+      },
+      "ghi_chu": "Kiểm kê V9 (#1129). Không dùng làm căn cứ pháp lý trước khi đối chiếu PDF bậc A.",
+      "slug": "25274-chq-gsql-2026",
+      "van": "3fe7a7aacb6f6665cba9e3a9d94b1a4c0d2eeaa6c80a22892fe344b1177dcdf9",
+      "bac_nguon_cao_nhat": "B",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:25275-chq-gsql-2026",
+      "so_hieu": "25275/CHQ-GSQL",
+      "so_hieu_khac": [
+        "25275/CHQ-GSQL/2026"
+      ],
+      "loai": "CONG_VAN",
+      "ten": "Về việc vướng mắc thủ tục cấp Giấy chứng nhận xuất xứ hàng hóa (C/O) đối với hàng gửi kho ngoại quan",
+      "co_quan": "CHQ",
+      "ngay_ban_hanh": "2026-12-10",
+      "tinh_trang": "CHUA_XAC_MINH",
+      "nhanh": [
+        "xuat-xu-fta/quy-tac-xuat-xu",
+        "hai-quan/kiem-tra-giam-sat",
+        "hai-quan/so-tay-nghiep-vu"
+      ],
+      "nguon": [
+        {
+          "url": "https://luatvietnam.vn/",
+          "truy_cap": "2026-12-13"
+        }
+      ],
+      "xac_minh": {
+        "muc": "CHUA_XAC_MINH",
+        "pham_vi": "Phát hiện qua radar B3 ngày 13-12-2026 (chỉ mục thông tin văn bản ngày 10-12-2026 về kiến nghị hướng dẫn thống nhất dừng cấp C/O đối với hàng gửi kho ngoại quan). Chưa tải được PDF bậc A do customs.gov.vn chặn CAPTCHA.",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-13",
+        "boi": "antigravity@ozvietnam",
+        "chan": {
+          "ma": "THIEU_PDF_A",
+          "ngay": "2026-12-13",
+          "viec_tiep": "Tìm PDF ký số gốc trên customs.gov.vn / mof.gov.vn khi cổng mở truy cập hoặc tra cứu trực tiếp, đối chiếu trích yếu và nội dung rồi mới nâng mức NGUON_A."
+        }
+      },
+      "ghi_chu": "Kiểm kê V9 (#1129). Không dùng làm căn cứ pháp lý trước khi đối chiếu PDF bậc A.",
+      "slug": "25275-chq-gsql-2026",
+      "van": "613d6750c2bfac1f0b597e63257ad7c2e37c8c663dffee3fa58bc89d10a4d96f",
+      "bac_nguon_cao_nhat": "B",
       "quan_he_nguoc": {}
     },
     {

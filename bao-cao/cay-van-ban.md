@@ -1,6 +1,6 @@
 # Cây văn bản pháp luật XNK — 2026-12-13
 
-3534 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3544 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -33,19 +33,24 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 
 ### Thủ tục hải quan, khai báo, hồ sơ `hai-quan/thu-tuc`
 
-115 văn bản, 83 chưa hết hiệu lực.
+122 văn bản, 90 chưa hết hiệu lực.
 
+- ❔ [2378/QLVH](../registry/van-ban/2378-qlvh-2026.yaml) — Về việc hướng dẫn doanh nghiệp tra cứu tình trạng làm sạch dữ liệu hải quan trên hệ thống VNACCS
 - ❔ [25181/CHQ-GSQL](../registry/van-ban/25181-chq-gsql-2026.yaml) — Về thủ tục hải quan đối với hàng hóa vận chuyển chịu sự giám sát hải quan (khai 01 tờ khai vận chuyển độc lập cho toàn bộ chặng có thay đổi phương thức vận chuyển, phương tiện vận tải tại cảng trung chuyển)
 - 🔵 [437/2026/NĐ-CP](../registry/van-ban/437-2026-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 46/2020/NĐ-CP ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan
+- ❔ [25008/CHQ-CNTT](../registry/van-ban/25008-chq-cntt-2026.yaml) — Về việc tiếp tục đôn đốc triển khai làm sạch dữ liệu doanh nghiệp trên Hệ thống Đăng ký và quản lý người sử dụng trước ngày 31/12/2026
 - 🔵 [417/2026/NĐ-CP](../registry/van-ban/417-2026-nd-cp.yaml) — Quy định về quản lý hải quan đối với hàng hóa xuất khẩu, nhập khẩu qua nền tảng thương mại điện tử
 - 🟢 [3318/QĐ-BTC](../registry/van-ban/3318-qd-btc-2026.yaml) — Công bố danh mục 133 thủ tục hành chính trong lĩnh vực hải quan thực hiện không phụ thuộc vào địa giới hành chính
 - 🟢 [353/NQ-CP](../registry/van-ban/353-nq-cp-2026.yaml) — Phiên họp Chính phủ thường kỳ tháng 10 năm 2026
+- ❔ [23474/CHQ-CNTT](../registry/van-ban/23474-chq-cntt-2026.yaml) — Về việc tiếp tục triển khai làm sạch dữ liệu doanh nghiệp trên Hệ thống Đăng ký và quản lý người sử dụng (thời hạn trước 31/12/2026)
 - 🔵 [154/2026/TT-BTC](../registry/van-ban/154-2026-tt-btc.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 80/2019/TT-BTC ngày 15 tháng 11 năm 2019 của Bộ trưởng Bộ Tài chính hướng dẫn thủ tục hải quan, quản lý thuế, phí và lệ phí đối với hàng hóa xuất khẩu, nhập khẩu theo Nghị định số 14/2018/NĐ-CP ngày 23 tháng 01 năm 2018 của Chính phủ quy định chi tiết về hoạt động thương mại biên giới
 - 🟢 [54/2026/VBHN-TT-BTC](../registry/van-ban/54-2026-vbhn-tt-btc.yaml) — Hợp nhất Thông tư quy định thủ tục hải quan đối với thư, gói, kiện hàng hóa xuất khẩu, nhập khẩu gửi qua dịch vụ bưu chính của doanh nghiệp được chỉ định
 - 🟢 [22660/TB-CHQ/2026](../registry/van-ban/22660-tb-chq-2026.yaml) — Thông báo việc phát hành ấn chỉ bán thu tiền
 - 🟢 [106/2026/VBHN-TT-BXD](../registry/van-ban/106-2026-vbhn-tt-bxd.yaml) — Thông tư quy định về trình tự, thủ tục xác nhận việc trình kháng nghị hàng hải
 - 🟢 [120/2026/VBHN-NĐ-BXD](../registry/van-ban/120-2026-vbhn-nd-bxd.yaml) — Văn bản hợp nhất Nghị định quy định chi tiết một số điều của Bộ luật Hàng hải Việt Nam về quản lý hoạt động hàng hải
 - 🟢 [142/2026/TT-BTC](../registry/van-ban/142-2026-tt-btc.yaml) — Sửa đổi, bổ sung một số điều của các Thông tư quy định thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu, quá cảnh gửi qua dịch vụ bưu chính của doanh nghiệp được chỉ định và dịch vụ chuyển phát nhanh quốc tế
+- ❔ [22350/CHQ-GSQL](../registry/van-ban/22350-chq-gsql-2026.yaml) — Về việc hướng dẫn khai nhiều tờ khai cùng loại hình cho cùng một lô hàng nhập khẩu
+- ❔ [21692/CHQ-CNTT](../registry/van-ban/21692-chq-cntt-2026.yaml) — Về việc triển khai kế hoạch làm sạch dữ liệu doanh nghiệp trên Hệ thống Đăng ký và quản lý người sử dụng (VNACCS)
 - 🟢 [127/2026/TT-BTC](../registry/van-ban/127-2026-tt-btc.yaml) — Quy định về chỉ tiêu thông tin, mẫu chứng từ khai báo khi làm thủ tục xuất cảnh, nhập cảnh, quá cảnh đối với phương tiện vận tải qua cửa khẩu, cảng hàng không quốc tế
 - 🟢 [20245/TB-CHQ/2026](../registry/van-ban/20245-tb-chq-2026.yaml) — Thông báo việc phát hành ấn chỉ bán thu tiền
 - 🟢 [2017/QĐ-BTC](../registry/van-ban/2017-qd-btc.yaml) — Công bố thủ tục hành chính được sửa đổi, bổ sung trong lĩnh vực hải quan
@@ -58,6 +63,7 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 - 🟢 [84/2026/TT-BTC](../registry/van-ban/84-2026-tt-btc.yaml) — Quy định về hoàn thuế giá trị gia tăng đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mua tại Việt Nam mang theo khi xuất cảnh
 - 🟢 [91/2026/TT-BTC](../registry/van-ban/91-2026-tt-btc.yaml) — Quy định một số điều của Luật Quản lý thuế và Nghị định số 254/2026/NĐ-CP của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế số 108/2025/QH15 về hóa đơn điện tử, chứng từ điện tử
 - 🟢 [31/2026/QĐ-TTg](../registry/van-ban/31-2026-qd-ttg.yaml) — Ban hành Danh mục hàng hóa nhập khẩu phải làm thủ tục hải quan tại cửa khẩu nhập
+- ❔ [17929/CHQ-GSQL](../registry/van-ban/17929-chq-gsql-2026.yaml) — Về việc hướng dẫn thủ tục hải quan đối với hàng hóa xuất nhập khẩu tại chỗ
 - 🟢 [16107/CHQ-NVTHQ](../registry/van-ban/16107-chq-nvthq-2026.yaml) — Về việc phân loại hàng hóa thiết bị ghi hình hệ thống phẫu thuật nội soi (Chú giải 1(h) Chương 90 và nhóm 85.25)
 - 🟢 [15029/CHQ-GSQL](../registry/van-ban/15029-chq-gsql-2026.yaml) — Về việc thực hiện thủ tục hải quan đối với người nhập cảnh mang theo vàng trang sức
 - 🟢 [39/2026/TT-BTC](../registry/van-ban/39-2026-tt-btc.yaml) — Quy định mức thu, chế độ thu, nộp phí, lệ phí áp dụng tại cảng, bến thủy nội địa
@@ -66,6 +72,7 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 - 🟢 [13251/CHQ-NVTHQ](../registry/van-ban/13251-chq-nvthq-2026.yaml) — Về việc chính sách thuế nhập khẩu và thủ tục hải quan đối với loại hình gia công lại
 - 🟢 [344/2026/QĐ-BTC](../registry/van-ban/344-2026-qd-btc.yaml) — Về việc công bố thủ tục hành chính mới ban hành, được sửa đổi, bổ sung và bãi bỏ trong lĩnh vực hải quan thuộc phạm vi chức năng quản lý nhà nước của Bộ Tài chính
 - 🟢 [12232/CHQ-NVTHQ](../registry/van-ban/12232-chq-nvthq-2026.yaml) — Về việc thực hiện Nghị định số 56/2026/NĐ-CP ngày 12/02/2026 (Biểu thuế nhập khẩu ưu đãi đặc biệt của Việt Nam thực hiện Bản Thỏa thuận thúc đẩy thương mại song phương Việt Nam - Campuchia giai đoạn 2025-2026)
+- ❔ [11696/CHQ-GSQL](../registry/van-ban/11696-chq-gsql-2026.yaml) — Về việc thủ tục hải quan và xác định trị giá hải quan đối với hàng hóa đặt gia công chuyển tiếp ở nước ngoài
 - 🟢 [8881/CHQ-GSQL](../registry/van-ban/8881-chq-gsql-2026.yaml) — Về việc kiểm dịch, kiểm tra nhà nước về an toàn thực phẩm đối với các lô hàng là sản phẩm động vật, thủy sản nhập khẩu làm thực phẩm
 - 🟢 [8882/CHQ-GSQL](../registry/van-ban/8882-chq-gsql-2026.yaml) — Về việc kiểm tra an toàn thực phẩm đối với dụng cụ, bao bì chứa đựng, tiếp xúc trực tiếp với thực phẩm
 - 🟢 [8883/CHQ-GSQL](../registry/van-ban/8883-chq-gsql-2026.yaml) — Về việc thông quan thực phẩm nhập khẩu (triển khai Công điện số 08/CĐ-TTg ngày 03/02/2026 của Thủ tướng Chính phủ)
@@ -153,12 +160,14 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 
 ### Kiểm tra, giám sát, kiểm soát hải quan `hai-quan/kiem-tra-giam-sat`
 
-77 văn bản, 61 chưa hết hiệu lực.
+79 văn bản, 63 chưa hết hiệu lực.
 
+- ❔ [25275/CHQ-GSQL](../registry/van-ban/25275-chq-gsql-2026.yaml) — Về việc vướng mắc thủ tục cấp Giấy chứng nhận xuất xứ hàng hóa (C/O) đối với hàng gửi kho ngoại quan
 - ❔ [25181/CHQ-GSQL](../registry/van-ban/25181-chq-gsql-2026.yaml) — Về thủ tục hải quan đối với hàng hóa vận chuyển chịu sự giám sát hải quan (khai 01 tờ khai vận chuyển độc lập cho toàn bộ chặng có thay đổi phương thức vận chuyển, phương tiện vận tải tại cảng trung chuyển)
 - 🔵 [437/2026/NĐ-CP](../registry/van-ban/437-2026-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 46/2020/NĐ-CP ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan
 - 🟢 [24259/CHQ-GSQL](../registry/van-ban/24259-chq-gsql-2026.yaml) — Về việc xử lý khó khăn, vướng mắc và kiến nghị của cộng đồng doanh nghiệp
 - 🔵 [1828/QĐ-CHQ](../registry/van-ban/1828-qd-chq-2026.yaml) — Về việc ban hành Quy trình kiểm tra xuất xứ hàng hóa xuất khẩu, nhập khẩu sau khi hàng hóa đã được thông quan
+- ❔ [24049/CHQ-GSQL](../registry/van-ban/24049-chq-gsql-2026.yaml) — Về việc kiến nghị đơn giản hóa thủ tục, quy trình kiểm tra hàng hóa trước khi xuất khẩu
 - 🟢 [23970/CHQ-NVTHQ](../registry/van-ban/23970-chq-nvthq-2026.yaml) — Tháo gỡ khó khăn và bảo đảm cạnh tranh công bằng cho ngành kết cấu thép Việt Nam
 - 🟢 [166/2026/TT-BTC](../registry/van-ban/166-2026-tt-btc.yaml) — Bãi bỏ một số thông tư liên tịch do Bộ trưởng Bộ Tài chính liên tịch ban hành liên quan đến lĩnh vực tài chính
 - 🟢 [66/2026/TT-BKHCN](../registry/van-ban/66-2026-tt-bkhcn.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 11/2015/TT-BKHCN ngày 26 tháng 6 năm 2015 của Bộ trưởng Bộ Khoa học và Công nghệ
@@ -235,9 +244,10 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 
 ### Trị giá hải quan `hai-quan/tri-gia`
 
-18 văn bản, 13 chưa hết hiệu lực.
+19 văn bản, 14 chưa hết hiệu lực.
 
 - 🟢 [128/2026/NĐ-CP](../registry/van-ban/128-2026-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 85/2024/NĐ-CP ngày 10 tháng 7 năm 2024 của Chính phủ quy định chi tiết một số điều của Luật Giá số 16/2023/QH15 được sửa đổi, bổ sung bởi Luật số 44/2024/QH15, Luật số 61/2024/QH15, Luật số 95/2025/QH15 và Luật số 140/2025/QH15
+- ❔ [11696/CHQ-GSQL](../registry/van-ban/11696-chq-gsql-2026.yaml) — Về việc thủ tục hải quan và xác định trị giá hải quan đối với hàng hóa đặt gia công chuyển tiếp ở nước ngoài
 - 🟡 [85/2024/NĐ-CP](../registry/van-ban/85-2024-nd-cp.yaml) — Quy định chi tiết một số điều của Luật Giá
 - 🟢 [30/2024/TT-BTC](../registry/van-ban/30-2024-tt-btc.yaml) — Ban hành các chuẩn mực thẩm định giá Việt Nam về quy tắc đạo đức nghề nghiệp thẩm định giá, phạm vi công việc thẩm định giá, cơ sở giá trị thẩm định giá, hồ sơ thẩm định giá
 - 🟢 [16/2023/QH15](../registry/van-ban/16-2023-qh15.yaml) — Luật Giá
@@ -258,8 +268,9 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 
 ### Mã loại hình xuất nhập khẩu `hai-quan/loai-hinh`
 
-2 văn bản, 2 chưa hết hiệu lực.
+3 văn bản, 3 chưa hết hiệu lực.
 
+- ❔ [22350/CHQ-GSQL](../registry/van-ban/22350-chq-gsql-2026.yaml) — Về việc hướng dẫn khai nhiều tờ khai cùng loại hình cho cùng một lô hàng nhập khẩu
 - 🟢 [6156/TCHQ-GSQL](../registry/van-ban/6156-tchq-gsql-2023.yaml) — Về việc thủ tục hải quan đối với hàng hóa gửi qua dịch vụ chuyển phát nhanh
 - 🟢 [1357/QĐ-TCHQ](../registry/van-ban/1357-qd-tchq-2021.yaml) — Về việc ban hành Bảng mã loại hình xuất khẩu, nhập khẩu và hướng dẫn sử dụng
 
@@ -284,20 +295,29 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 
 _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung (không phải văn bản quy phạm nhưng thực tế áp dụng)._
 
-56 văn bản, 45 chưa hết hiệu lực.
+66 văn bản, 55 chưa hết hiệu lực.
 
+- ❔ [25274/CHQ-GSQL](../registry/van-ban/25274-chq-gsql-2026.yaml) — Về việc kiến nghị thủ tục cấp Giấy chứng nhận xuất xứ hàng hóa (C/O)
+- ❔ [25275/CHQ-GSQL](../registry/van-ban/25275-chq-gsql-2026.yaml) — Về việc vướng mắc thủ tục cấp Giấy chứng nhận xuất xứ hàng hóa (C/O) đối với hàng gửi kho ngoại quan
+- ❔ [2378/QLVH](../registry/van-ban/2378-qlvh-2026.yaml) — Về việc hướng dẫn doanh nghiệp tra cứu tình trạng làm sạch dữ liệu hải quan trên hệ thống VNACCS
 - ❔ [25181/CHQ-GSQL](../registry/van-ban/25181-chq-gsql-2026.yaml) — Về thủ tục hải quan đối với hàng hóa vận chuyển chịu sự giám sát hải quan (khai 01 tờ khai vận chuyển độc lập cho toàn bộ chặng có thay đổi phương thức vận chuyển, phương tiện vận tải tại cảng trung chuyển)
+- ❔ [25008/CHQ-CNTT](../registry/van-ban/25008-chq-cntt-2026.yaml) — Về việc tiếp tục đôn đốc triển khai làm sạch dữ liệu doanh nghiệp trên Hệ thống Đăng ký và quản lý người sử dụng trước ngày 31/12/2026
 - 🟢 [24259/CHQ-GSQL](../registry/van-ban/24259-chq-gsql-2026.yaml) — Về việc xử lý khó khăn, vướng mắc và kiến nghị của cộng đồng doanh nghiệp
 - 🟢 [1813/2026/QĐ-CHQ](../registry/van-ban/1813-2026-qd-chq.yaml) — Về việc ban hành Quy định về định dạng thông điệp dữ liệu tờ khai hàng hóa xuất khẩu, nhập khẩu gửi qua dịch vụ bưu chính của doanh nghiệp được chỉ định, dịch vụ chuyển phát nhanh quốc tế
 - 🔵 [1828/QĐ-CHQ](../registry/van-ban/1828-qd-chq-2026.yaml) — Về việc ban hành Quy trình kiểm tra xuất xứ hàng hóa xuất khẩu, nhập khẩu sau khi hàng hóa đã được thông quan
 - 🟢 [24137/CHQ-NVTHQ](../registry/van-ban/24137-chq-nvthq-2026.yaml) — Về chính sách thuế nhập khẩu đối với mặt hàng hạt dưa lưới dùng làm giống
+- ❔ [24049/CHQ-GSQL](../registry/van-ban/24049-chq-gsql-2026.yaml) — Về việc kiến nghị đơn giản hóa thủ tục, quy trình kiểm tra hàng hóa trước khi xuất khẩu
+- ❔ [23474/CHQ-CNTT](../registry/van-ban/23474-chq-cntt-2026.yaml) — Về việc tiếp tục triển khai làm sạch dữ liệu doanh nghiệp trên Hệ thống Đăng ký và quản lý người sử dụng (thời hạn trước 31/12/2026)
 - 🟢 [22660/TB-CHQ/2026](../registry/van-ban/22660-tb-chq-2026.yaml) — Thông báo việc phát hành ấn chỉ bán thu tiền
 - 🟢 [22446/CHQ-NVTHQ](../registry/van-ban/22446-chq-nvthq-2026.yaml) — Về việc áp dụng mức thuế (kéo dài thời hạn áp dụng thuế nhập khẩu ưu đãi, thuế bảo vệ môi trường, thuế giá trị gia tăng đối với mặt hàng xăng, dầu, nguyên liệu sản xuất xăng, dầu và nhiên liệu bay theo Nghị quyết số 43/2026/NQ-CP)
+- ❔ [22350/CHQ-GSQL](../registry/van-ban/22350-chq-gsql-2026.yaml) — Về việc hướng dẫn khai nhiều tờ khai cùng loại hình cho cùng một lô hàng nhập khẩu
+- ❔ [21692/CHQ-CNTT](../registry/van-ban/21692-chq-cntt-2026.yaml) — Về việc triển khai kế hoạch làm sạch dữ liệu doanh nghiệp trên Hệ thống Đăng ký và quản lý người sử dụng (VNACCS)
 - 🟢 [21582/TB-CHQ/2026](../registry/van-ban/21582-tb-chq-2026.yaml) — Thông báo về việc triển khai thực hiện Nghị định số 286/2026/NĐ-CP ngày 17/7/2026 của Chính phủ
 - 🟢 [20245/TB-CHQ/2026](../registry/van-ban/20245-tb-chq-2026.yaml) — Thông báo việc phát hành ấn chỉ bán thu tiền
 - 🟢 [1336/QĐ-CHQ](../registry/van-ban/1336-qd-chq-2026.yaml) — Về việc công bố công khai điều chỉnh dự toán chi ngân sách nhà nước năm 2026 của Cục Hải quan
 - 🟢 [18837/CHQ-GSQL](../registry/van-ban/18837-chq-gsql-2026.yaml) — Về việc triển khai các giải pháp tạo thuận lợi thông quan đối với hàng hóa nông sản xuất khẩu
 - 🟢 [18689/TB-CHQ/2026](../registry/van-ban/18689-tb-chq-2026.yaml) — Thông báo việc phát hành ấn chỉ bán thu tiền
+- ❔ [17929/CHQ-GSQL](../registry/van-ban/17929-chq-gsql-2026.yaml) — Về việc hướng dẫn thủ tục hải quan đối với hàng hóa xuất nhập khẩu tại chỗ
 - 🟢 [17640/CHQ-GSQL](../registry/van-ban/17640-chq-gsql-2026.yaml) — Về công tác giám định đối với hàng hóa xuất khẩu, nhập khẩu, quá cảnh có dấu hiệu hàng giả, hàng xâm phạm quyền sở hữu trí tuệ
 - 🟢 [738/NVTHQ-PL](../registry/van-ban/738-nvthq-pl-2026.yaml) — Về việc cập nhật Nghị định Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi theo Nghị quyết số 25/2026/NQ-CP ngày 30/4/2026 của Chính phủ
 - 🟢 [15289/CHQ-NVTHQ](../registry/van-ban/15289-chq-nvthq-2026.yaml) — Về việc áp dụng mức thuế bảo vệ môi trường, thuế giá trị gia tăng, thuế tiêu thụ đặc biệt đối với xăng, dầu và nhiên liệu bay theo Nghị quyết số 19/2026/QH16
@@ -305,6 +325,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - ⚫ [14487/CHQ-NVTHQ](../registry/van-ban/14487-chq-nvthq-2026.yaml) — Về việc áp dụng mức thuế bảo vệ môi trường, thuế giá trị gia tăng, thuế tiêu thụ đặc biệt đối với xăng, dầu và nhiên liệu bay theo Quyết định số 482/QĐ-TTg _(hết hiệu lực 2026-04-16)_
 - 🟢 [13582/TB-CHQ/2026](../registry/van-ban/13582-tb-chq-2026.yaml) — Thông báo việc phát hành Tem điện tử rượu nhập khẩu
 - 🟢 [12232/CHQ-NVTHQ](../registry/van-ban/12232-chq-nvthq-2026.yaml) — Về việc thực hiện Nghị định số 56/2026/NĐ-CP ngày 12/02/2026 (Biểu thuế nhập khẩu ưu đãi đặc biệt của Việt Nam thực hiện Bản Thỏa thuận thúc đẩy thương mại song phương Việt Nam - Campuchia giai đoạn 2025-2026)
+- ❔ [11696/CHQ-GSQL](../registry/van-ban/11696-chq-gsql-2026.yaml) — Về việc thủ tục hải quan và xác định trị giá hải quan đối với hàng hóa đặt gia công chuyển tiếp ở nước ngoài
 - 🟢 [8883/CHQ-GSQL](../registry/van-ban/8883-chq-gsql-2026.yaml) — Về việc thông quan thực phẩm nhập khẩu (triển khai Công điện số 08/CĐ-TTg ngày 03/02/2026 của Thủ tướng Chính phủ)
 - 🟢 [117/QĐ-CHQ](../registry/van-ban/117-qd-chq-2026.yaml) — Ban hành Quy trình Xác định trước mã số; Kiểm tra tên hàng, mô tả hàng hóa, mã số, mức thuế, đơn vị tính của hàng hóa xuất khẩu, nhập khẩu trong thông quan; Thống nhất công tác phân loại hàng hóa, áp dụng mức thuế đối với hàng hóa xuất khẩu, nhập khẩu
 - 🟢 [581/CHQ-NVTHQ](../registry/van-ban/581-chq-nvthq-2026.yaml) — Về việc triển khai thực hiện Thông tư số 121/2025/TT-BTC ngày 18/12/2025 (hướng dẫn thủ tục xác nhận hoàn thành nghĩa vụ nộp thuế theo khoản 61 Điều 1 sửa đổi Điều 140 Thông tư số 38/2015/TT-BTC)
@@ -3178,8 +3199,10 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 
 ### Quy tắc xuất xứ, chứng nhận và kiểm tra xuất xứ `xuat-xu-fta/quy-tac-xuat-xu`
 
-51 văn bản, 42 chưa hết hiệu lực.
+53 văn bản, 44 chưa hết hiệu lực.
 
+- ❔ [25274/CHQ-GSQL](../registry/van-ban/25274-chq-gsql-2026.yaml) — Về việc kiến nghị thủ tục cấp Giấy chứng nhận xuất xứ hàng hóa (C/O)
+- ❔ [25275/CHQ-GSQL](../registry/van-ban/25275-chq-gsql-2026.yaml) — Về việc vướng mắc thủ tục cấp Giấy chứng nhận xuất xứ hàng hóa (C/O) đối với hàng gửi kho ngoại quan
 - 🔵 [1828/QĐ-CHQ](../registry/van-ban/1828-qd-chq-2026.yaml) — Về việc ban hành Quy trình kiểm tra xuất xứ hàng hóa xuất khẩu, nhập khẩu sau khi hàng hóa đã được thông quan
 - 🟢 [384/2026/NĐ-CP](../registry/van-ban/384-2026-nd-cp.yaml) — Quy định xác định xuất xứ Việt Nam đối với hàng hóa sản xuất và lưu thông trong nước
 - 🟢 [124/2026/TT-BTC](../registry/van-ban/124-2026-tt-btc.yaml) — Bổ sung khoản 10 Điều 15 Thông tư số 33/2023/TT-BTC quy định về xác định xuất xứ hàng hoá xuất khẩu, nhập khẩu
