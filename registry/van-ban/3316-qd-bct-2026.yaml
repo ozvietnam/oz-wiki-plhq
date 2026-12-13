@@ -1,0 +1,38 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 3316/QĐ-BCT
+loai: QUYET_DINH
+ten: Không rà soát việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm nhôm có xuất xứ từ Cộng hòa nhân dân Trung Hoa
+co_quan: BCT
+ngay_ban_hanh: '2026-12-10'
+hieu_luc_tu: '2026-12-10'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - phong-ve-thuong-mai/chong-ban-pha-gia
+quan_he:
+  huong_dan:
+    - so_hieu: 05/2017/QH14
+      pham_vi: Luật Quản lý ngoại thương
+    - so_hieu: 86/2025/NĐ-CP
+      pham_vi: Nghị định quy định chi tiết một số điều của Luật Quản lý ngoại thương về các biện pháp phòng vệ thương mại
+nguon:
+  - url: https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD%203316%20QD-BCT%20khong%20ra%20soat%2010_12_2026.pdf
+    truy_cap: '2026-12-13'
+  - url: https://pvtm.gov.vn/default.aspx?page=news-detail&do=detail&category_id=91b07cf1-3658-4f39-b688-73b9e8ff8a05&id=ce7b224a-1f3a-44ee-8bdf-bc3349ad784e
+    truy_cap: '2026-12-13'
+toan_van:
+  - raw/download/pvtm.gov.vn/3316-qd-bct-2026.pdf
+  - raw/ocr/3316-qd-bct-2026.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu PDF gốc trên Cục Phòng vệ thương mại (pvtm.gov.vn, 2 trang, SHA-256 31f4686b4c3577abb5021b479cab2298c25ecae14508ec3c5f9dc855b5f8f4e3) qua raw/ocr/3316-qd-bct-2026.ocr.txt: Quyết định 3316/QĐ-BCT ngày 10-12-2026 không rà soát việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm nhôm quy định tại Quyết định 2531/QĐ-BCT ngày 23-09-2024 (vụ việc ER01.AD05) theo đề nghị của Công ty Guangdong Golden Aluminum Co., Ltd.; Điều 2 quy định có hiệu lực kể từ ngày ban hành (10-12-2026).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-13'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Không rà soát việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm nhôm được quy định cụ thể tại Quyết định số 2531/QD-BCT ngày 23 tháng 9 năm 2024 theo đề nghị của Công ty Guangdong Golden Aluminum Co., Ltd.
+      trang_pdf: 1
+    - dieu: 2
+      noi_dung: Điều 2. Quyết định này có hiệu lực kế từ ngày ban hành. "Điều 3. Chánh Văn phòng Bộ, Cục trưởng Cục Phòng vệ thương mại và Công ty Guangdong Golden Aluminum Co., Ltd chịu trách nhiệm thi hành Quyết định nh”
+      trang_pdf: 2
+ghi_chu: 'Radar 2026-12-11 (#1118): Giữ nguyên biện pháp CBPG nhôm Trung Quốc theo QĐ 2531/QĐ-BCT (ER01.AD05), không rà soát cho Guangdong Golden Aluminum Co., Ltd.'
