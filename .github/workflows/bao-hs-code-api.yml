@@ -46,7 +46,7 @@ jobs:
               echo none
             fi
           }
-          CANDIDATES=(
+          CORE_CANDIDATES=(
             dist/registry.json
             dist/hs-index.json
             dist/hs-index-theo-ma.json
@@ -60,20 +60,23 @@ jobs:
             dist/thu-tuc.json
             dist/thuc-the.json
             dist/do-thi-plhq.json
-            dist/manifest.json
           )
-          FILES=()
-          BASENAMES=()
           changed=false
-          for f in "${CANDIDATES[@]}"; do
+          for f in "${CORE_CANDIDATES[@]}"; do
             [ -f "$f" ] || continue
-            FILES+=("$f")
-            BASENAMES+=("${f#dist/}")
             truoc=$(cu "$f")
             sau=$(sha256sum "$f" | cut -d' ' -f1)
             if [ "$truoc" != "$sau" ]; then
               changed=true
             fi
+          done
+          ALL_CANDIDATES=("${CORE_CANDIDATES[@]}" dist/bang-thay-doi.json dist/manifest.json)
+          FILES=()
+          BASENAMES=()
+          for f in "${ALL_CANDIDATES[@]}"; do
+            [ -f "$f" ] || continue
+            FILES+=("$f")
+            BASENAMES+=("${f#dist/}")
           done
           if [ "${#FILES[@]}" -eq 0 ]; then
             echo "Không có tệp dist nào tồn tại — không tạo release"; exit 0
@@ -85,9 +88,16 @@ jobs:
           tag="dist-$(date +%F)"
           n=1
           while gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; do n=$((n+1)); tag="dist-$(date +%F).$n"; done
-          ghi_chu="Bản chụp dist sau ${GITHUB_SHA::7} — kiểm tra bằng SHA256SUMS. URL thẻ là bất biến; bản cũ không bị xoá (docs/tich-hop.md)."
+          ghi_chu="Bản chụp dist sau ${GITHUB_SHA::7} — gồm bảng thay đổi bang-thay-doi.json (1.8.0) và SHA256SUMS. URL thẻ là bất biến (docs/tich-hop.md)."
           gh release create "$tag" "${FILES[@]}" dist/SHA256SUMS \
             --repo "$GITHUB_REPOSITORY" --title "$tag" --notes "$ghi_chu"
+          btd_sha=$([ -f dist/bang-thay-doi.json ] && sha256sum dist/bang-thay-doi.json | cut -d' ' -f1 || echo "")
+          {
+            echo "RELEASE_TAG=${tag}"
+            echo "BANG_THAY_DOI_URL=https://github.com/${GITHUB_REPOSITORY}/releases/download/${tag}/bang-thay-doi.json"
+            echo "MANIFEST_URL=https://github.com/${GITHUB_REPOSITORY}/releases/download/${tag}/manifest.json"
+            echo "BANG_THAY_DOI_SHA256=${btd_sha}"
+          } >> "$GITHUB_ENV"
           echo "Đã tạo release $tag (${#FILES[@]} tệp + SHA256SUMS)"
       - name: Commit nếu có thay đổi
         run: |
@@ -104,7 +114,8 @@ jobs:
           TOKEN: ${{ secrets.HS_CODE_API_DISPATCH_TOKEN }}
         run: |
           if [ -z "$TOKEN" ]; then echo "::notice::Chưa có HS_CODE_API_DISPATCH_TOKEN — hs-code-api sẽ đồng bộ theo lịch hằng ngày."; exit 0; fi
+          PAYLOAD=$(node -e "console.log(JSON.stringify({event_type:'plhq-updated',client_payload:{sha:process.env.GITHUB_SHA,release_tag:process.env.RELEASE_TAG||null,manifest_url:process.env.MANIFEST_URL||null,bang_thay_doi_url:process.env.BANG_THAY_DOI_URL||null,bang_thay_doi_sha256:process.env.BANG_THAY_DOI_SHA256||null}}))")
           curl -fsS -X POST -H "Authorization: Bearer $TOKEN" -H "Accept: application/vnd.github+json" \
             https://api.github.com/repos/ozvietnam/hs-code-api/dispatches \
-            -d "{\"event_type\":\"plhq-updated\",\"client_payload\":{\"sha\":\"$GITHUB_SHA\"}}"
-          echo "Đã báo hs-code-api đồng bộ (sha $GITHUB_SHA)"
+            -d "$PAYLOAD"
+          echo "Đã báo hs-code-api đồng bộ (sha $GITHUB_SHA, tag ${RELEASE_TAG:-none})"

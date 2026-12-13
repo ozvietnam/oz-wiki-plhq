@@ -27,6 +27,7 @@ import { dungThuTucChuyenNganh } from './lib/thu-tuc-chuyen-nganh.mjs';
 import { dungThucThePlhq } from './lib/thuc-the-plhq.mjs';
 import { dungDoThiPlhq } from './lib/do-thi-plhq.mjs';
 import { LOP_DU_LIEU, tinhVanTay, dungManifest } from './lib/van-tay.mjs';
+import { docBanChupDist, dungBangThayDoi } from './lib/bang-thay-doi.mjs';
 
 const BIEU_TUONG = {
   CON_HIEU_LUC: '🟢', HET_HIEU_LUC: '⚫', HET_HIEU_LUC_MOT_PHAN: '🟡', TAM_NGUNG_HIEU_LUC: '⏸️',
@@ -144,11 +145,14 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   };
   const inRoot = argVal('--root') || ROOT;
   const outRoot = argVal('--out') || inRoot;
+  const prevDistDir = argVal('--prev-dist') || join(inRoot, 'dist');
+  const prevSnapshot = docBanChupDist(prevDistDir);
   const today = homNay();
   const so = napSo(inRoot);
   mkdirSync(join(outRoot, 'dist'), { recursive: true });
   mkdirSync(join(outRoot, 'bao-cao'), { recursive: true });
-  writeFileSync(join(outRoot, 'dist', 'registry.json'), JSON.stringify(dungJson(so, today), null, 2) + '\n');
+  const regJsonObj = dungJson(so, today);
+  writeFileSync(join(outRoot, 'dist', 'registry.json'), JSON.stringify(regJsonObj, null, 2) + '\n');
   writeFileSync(join(outRoot, 'bao-cao', 'cay-van-ban.md'), veCay(so, today) + '\n');
   writeFileSync(join(outRoot, 'bao-cao', 'quan-he.md'), veQuanHe(so, today) + '\n');
   const cm = dungChiMuc(so, inRoot, today);
@@ -212,6 +216,20 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const doThi = dungDoThiPlhq(so, inRoot, today, { dieuKhoan, thuTuc, xuatXuFta, pvtm, wikiIndex, cmMa });
   writeFileSync(join(outRoot, 'dist', 'do-thi-plhq.json'), JSON.stringify(doThi, null, 1) + '\n');
   console.log(`dist/do-thi-plhq.json (${doThi.thong_ke.tong_dinh} đỉnh, ${doThi.thong_ke.tong_canh} cạnh, chuẩn ${doThi.chuan_do_thi})`);
+  const bangThayDoi = dungBangThayDoi({
+    prevSnapshot,
+    curSnapshot: {
+      registry: regJsonObj,
+      dieuKhoan,
+      hsIndexTheoMa: cmMa,
+      thuTuc,
+      pvtm,
+      xuatXuFta,
+    },
+    today,
+  });
+  writeFileSync(join(outRoot, 'dist', 'bang-thay-doi.json'), JSON.stringify(bangThayDoi, null, 2) + '\n');
+  console.log(`dist/bang-thay-doi.json (${bangThayDoi.che_do_so_sanh}, HS ảnh hưởng: ${bangThayDoi.thong_ke.ma_hs_anh_huong}, chuẩn ${bangThayDoi.chuan_thay_doi})`);
   const manifest = dungManifest({
     distDir: join(outRoot, 'dist'),
     phienBan: today,
@@ -256,6 +274,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
           BAC_3_BO_TRO: LOP_DU_LIEU.BO_TRO,
         },
       },
+      { ten: 'bang-thay-doi.json', lop_du_lieu: LOP_DU_LIEU.LUAT },
     ],
   });
   writeFileSync(join(outRoot, 'dist', 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');

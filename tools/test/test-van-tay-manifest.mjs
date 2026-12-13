@@ -1,5 +1,5 @@
-// Kiểm thử đơn vị & tích hợp cho Wave 30 (lược đồ 1.7.0):
-// id chuẩn, vân tay SHA-256, lớp dữ liệu lop-kho@1 và dist/manifest.json.
+// Kiểm thử đơn vị & tích hợp (lược đồ 1.8.0):
+// id chuẩn, vân tay SHA-256, lớp dữ liệu lop-kho@1, bang-thay-doi@1 và dist/manifest.json.
 import { createHash } from 'node:crypto';
 import { mkdtempSync, readFileSync, existsSync, rmSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -76,6 +76,7 @@ try {
     'thu-tuc.json',
     'thuc-the.json',
     'do-thi-plhq.json',
+    'bang-thay-doi.json',
   ];
 
   let shaMatchAll = true;
@@ -89,11 +90,11 @@ try {
     }
   }
 
-  t('manifest.json: chuan_lop_du_lieu = lop-kho@1, đủ 13 tệp khớp SHA-256 + bytes thật trên đĩa',
+  t('manifest.json: chuan_lop_du_lieu = lop-kho@1, đủ 14 tệp khớp SHA-256 + bytes thật trên đĩa',
     manifest.luoc_do_phien_ban === LUOC_DO_PHIEN_BAN
     && manifest.chuan_lop_du_lieu === 'lop-kho@1'
-    && manifest.tong_tep === 13
-    && Object.keys(manifest.tep || {}).length === 13
+    && manifest.tong_tep === 14
+    && Object.keys(manifest.tep || {}).length === 14
     && shaMatchAll
     && manifest.tep['hs-index-theo-ma.json']?.truong_lan?.tien_le_tb_tchq === 'TIEN_LE'
     && manifest.tep['dieu-khoan.json']?.truong_lan?.tom_tat_nhap === 'BO_TRO'
@@ -101,7 +102,16 @@ try {
     && manifest.tep['pvtm.json']?.lop_du_lieu === 'LUAT'
     && manifest.tep['thu-tuc.json']?.lop_du_lieu === 'LUAT'
     && manifest.tep['thuc-the.json']?.lop_du_lieu === 'RUT_TU_LUAT'
-    && manifest.tep['do-thi-plhq.json']?.lop_du_lieu === 'RUT_TU_LUAT');
+    && manifest.tep['do-thi-plhq.json']?.lop_du_lieu === 'RUT_TU_LUAT'
+    && manifest.tep['bang-thay-doi.json']?.lop_du_lieu === 'LUAT');
+
+  const btd = JSON.parse(readFileSync(join(distDir, 'bang-thay-doi.json'), 'utf8'));
+  t('bang-thay-doi.json: chuan_thay_doi = bang-thay-doi@1, lop_du_lieu = LUAT, đủ van SHA-256',
+    btd.chuan_thay_doi === 'bang-thay-doi@1'
+    && btd.luoc_do_phien_ban === LUOC_DO_PHIEN_BAN
+    && btd.lop_du_lieu === 'LUAT'
+    && HEX64.test(btd.van)
+    && Array.isArray(btd.ma_hs_anh_huong));
 
   const fta = JSON.parse(readFileSync(join(distDir, 'xuat-xu-fta.json'), 'utf8'));
   t('xuat-xu-fta.json: chuan_fta = fta-psr@1|2, lop_du_lieu = LUAT, id fta:<ma> + van SHA-256',
