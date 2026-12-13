@@ -11,6 +11,7 @@ import { chuanHoaTaiNgay } from './lib/hieu-luc-theo-ngay.mjs';
 import { dungPhongVeThuongMai, locPvtmTheoHsVaNgay } from './lib/phong-ve-thuong-mai.mjs';
 import { dungThuTucChuyenNganh, locThuTucTheoSoHieuVaNgay } from './lib/thu-tuc-chuyen-nganh.mjs';
 import { dungXuatXuFta, locXuatXuFtaTaiNgay, traPsrTheoMaHs } from './lib/xuat-xu-fta.mjs';
+import { docBanChupDist, dungBangThayDoi, locBangThayDoi, dinhDangMarkdownBangThayDoi } from './lib/bang-thay-doi.mjs';
 import {
   GHI_NGUON_CC_BY,
   MIEN_TRU_PHAP_LY,
@@ -459,10 +460,40 @@ export function TAO_DANH_SACH_CONG_CU() {
       },
       annotations: { ...ro },
     },
+    {
+      name: 'plhq_tra_thay_doi',
+      description:
+        'Tra cứu bảng thay đổi pháp luật kỳ phát hành gần nhất (bang-thay-doi@1) và bán kính ảnh hưởng tới mã HS (4/6/8 số), số hiệu văn bản (kể cả văn bản thay thế/bãi bỏ/sửa đổi), điều khoản bị sửa và thủ tục chuyên ngành.',
+      inputSchema: {
+        type: 'object',
+        properties: {
+          ma_hs: {
+            type: 'string',
+            description: 'Mã HS cần lọc theo tiền tố 4/6/8 chữ số (ví dụ: "8517", "71131190").',
+          },
+          so_hieu: {
+            type: 'string',
+            description: 'Số hiệu văn bản liên quan (ví dụ: "37/2026/NĐ-CP", "63/2026/TT-BKHCN").',
+          },
+          loai_bien_dong: {
+            type: 'string',
+            description: 'Lọc loại biến động: VAN_BAN_MOI, VAN_BAN_GO_BO, DOI_TINH_TRANG, CANH_QUAN_HE_MOI, SUA_DOI_DIEU, DIEU_GO_BO, PVTM_DOI, FTA_DOI.',
+          },
+          limit: {
+            type: 'integer',
+            minimum: 1,
+            maximum: 100,
+            description: 'Số mục tối đa mỗi nhóm (mặc định 25, tối đa 100).',
+          },
+        },
+        required: [],
+      },
+      annotations: { ...ro },
+    },
   ];
 }
 
-/** Danh sách 2 tài nguyên MCP chỉ đọc. */
+/** Danh sách 4 tài nguyên MCP chỉ đọc. */
 export function TAO_DANH_SACH_TAI_NGUYEN() {
   return [
     {
@@ -477,6 +508,13 @@ export function TAO_DANH_SACH_TAI_NGUYEN() {
       name: 'Văn bản sắp hết hiệu lực trong 60 ngày tới',
       description:
         'Danh sách văn bản có ngày hết hiệu lực trong vòng <= 60 ngày, phục vụ rà soát kịp thời văn bản thay thế.',
+      mimeType: 'application/json',
+    },
+    {
+      uri: 'plhq://bao-cao/bang-thay-doi',
+      name: 'Bảng thay đổi pháp luật & bán kính ảnh hưởng (bang-thay-doi@1)',
+      description:
+        'Toàn văn bảng biến động giữa hai kỳ phát hành (văn bản mới, đổi tình trạng, sửa điều khoản, mã HS & thủ tục chịu ảnh hưởng).',
       mimeType: 'application/json',
     },
     {
@@ -1005,6 +1043,7 @@ export function taoMayChuMcp({ store: initialStore, distDir, root } = {}) {
   let pvtmCache = undefined;
   let thuTucCache = undefined;
   let xuatXuFtaCache = undefined;
+  let bangThayDoiCache = undefined;
   const layKho = () => {
     if (!storePromise) {
       const opts = {};
@@ -1082,6 +1121,38 @@ export function taoMayChuMcp({ store: initialStore, distDir, root } = {}) {
     }
     xuatXuFtaCache = { hiep_dinh: [], psr_theo_ma: {} };
     return xuatXuFtaCache;
+  };
+  const layBangThayDoi = (store) => {
+    if (bangThayDoiCache !== undefined) return bangThayDoiCache;
+    if (store?.bangThayDoi && typeof store.bangThayDoi === 'object') {
+      bangThayDoiCache = store.bangThayDoi;
+      return bangThayDoiCache;
+    }
+    const dDir = store?.dist_dir || distDir || null;
+    if (store?.nguon_du_lieu !== 'in_memory' && dDir && existsSync(join(dDir, 'bang-thay-doi.json'))) {
+      try {
+        bangThayDoiCache = JSON.parse(readFileSync(join(dDir, 'bang-thay-doi.json'), 'utf8'));
+        return bangThayDoiCache;
+      } catch { /* fallback dựng trực tiếp từ bản chụp hiện có */ }
+    }
+    const rDir = store?.root || root || null;
+    if (store?.nguon_du_lieu !== 'in_memory' && rDir && existsSync(join(rDir, 'dist', 'bang-thay-doi.json'))) {
+      try {
+        bangThayDoiCache = JSON.parse(readFileSync(join(rDir, 'dist', 'bang-thay-doi.json'), 'utf8'));
+        return bangThayDoiCache;
+      } catch { /* fallback dựng từ in_memory */ }
+    }
+    const snapDir = store?.nguon_du_lieu === 'in_memory' ? null : (dDir || (rDir ? join(rDir, 'dist') : null));
+    const curSnap = (snapDir ? docBanChupDist(snapDir) : null) || {
+      registry: store?.registry || { van_ban: store?.vanBan || [] },
+      dieuKhoan: store?.dieuKhoan || null,
+      hsIndexTheoMa: store?.hsIndexTheoMa || null,
+      thuTuc: layThuTuc(store),
+      pvtm: layPvtm(store),
+      xuatXuFta: layXuatXuFta(store),
+    };
+    bangThayDoiCache = dungBangThayDoi({ prevSnapshot: null, curSnapshot: curSnap });
+    return bangThayDoiCache;
   };
 
   async function goiCongCu(name, args) {
@@ -1236,6 +1307,20 @@ export function taoMayChuMcp({ store: initialStore, distDir, root } = {}) {
         return taoPhanHoiCongCu(dinhDangSapHetHieuLuc(res), res, Boolean(res?.loi));
       }
 
+      case 'plhq_tra_thay_doi': {
+        const lim = chuanSoNguyenDuong(args.limit, 'limit');
+        if (!lim.hopLe) return taoLoiCongCu(name, lim.loi);
+        const btd = layBangThayDoi(store);
+        const res = locBangThayDoi(btd, {
+          ...(args.ma_hs !== undefined ? { ma_hs: String(args.ma_hs) } : {}),
+          ...(args.so_hieu !== undefined ? { so_hieu: String(args.so_hieu) } : {}),
+          ...(args.loai_bien_dong !== undefined ? { loai_bien_dong: String(args.loai_bien_dong) } : {}),
+          ...(lim.giaTri !== undefined ? { limit: lim.giaTri } : {}),
+        });
+        if (res?.loi) return taoLoiCongCu(name, res.loi);
+        return taoPhanHoiCongCu(dinhDangMarkdownBangThayDoi(res), res, false);
+      }
+
       default:
         return null;
     }
@@ -1261,6 +1346,23 @@ export function taoMayChuMcp({ store: initialStore, distDir, root } = {}) {
         ...ds,
         ghi_nguon: ds?.ghi_nguon || GHI_NGUON_CC_BY,
         mien_tru: ds?.mien_tru || MIEN_TRU_PHAP_LY,
+      };
+      return {
+        contents: [
+          {
+            uri,
+            mimeType: 'application/json',
+            text: JSON.stringify(payload, null, 2),
+          },
+        ],
+      };
+    }
+    if (uri === 'plhq://bao-cao/bang-thay-doi') {
+      const btd = layBangThayDoi(store);
+      const payload = {
+        ...btd,
+        ghi_nguon: btd?.ghi_nguon_chuan || GHI_NGUON_CC_BY,
+        mien_tru: btd?.mien_tru || MIEN_TRU_PHAP_LY,
       };
       return {
         contents: [
@@ -1301,6 +1403,9 @@ export function taoMayChuMcp({ store: initialStore, distDir, root } = {}) {
         '   - **Bước 1 (`hs-code-api`):** Xác định mã HS 8 số, mô tả biểu thuế, thuế suất ưu đãi/FTA và hồ sơ mã chuẩn (`ho-so-ma@1`).',
         '   - **Bước 2 (`oz-wiki-plhq`):** Truyền `ma_hs` đã chốt và `tai_ngay` vào `plhq_chinh_sach_theo_hs(ma_hs, tai_ngay)` → đọc nhóm thuần dữ liệu `nhom_theo_trang_thai` (`dang_ap_dung`, `cat_giam`, `het_hieu_luc_hoac_sap_co_hieu_luc`), kiểm tra `canh_bao_ma` và `can_kiem_cas` → nếu `can_kiem_cas: true` thì gọi `plhq_tra_cas`; gọi `plhq_tra_dieu_khoan` (`chi_nguyen_van: true`) hoặc lần theo `dieu_khoan_lien_quan` để lấy nguyên văn `NGUYEN_VAN_NGUON_A`.',
         '   - **Bước 3 (LLM / `ozplugin`):** Tổng hợp câu trả lời thuần dữ liệu từ 2 nguồn (0% suy diễn điều luật ngoài kho), trích dẫn bắt buộc kèm `id` điều khoản/nút biểu, `nguon_bac_a` và vân tay `van` (SHA-256).',
+        '',
+        '8. **Theo dõi biến động pháp luật & bán kính ảnh hưởng (`bang-thay-doi@1`):**',
+        '   - Đọc `plhq://bao-cao/bang-thay-doi` hoặc gọi `plhq_tra_thay_doi` (`ma_hs`, `so_hieu`, `loai_bien_dong`) để kiểm tra các văn bản/điều khoản vừa đổi và danh sách thủ tục/mã HS chịu tác động trong kỳ phát hành mới nhất (tuyệt đối 0% dữ liệu khách hàng PII).',
         '',
         `> ${GHI_NGUON_CC_BY}`,
         `> ${MIEN_TRU_PHAP_LY}`,

@@ -1,14 +1,14 @@
 # Dùng sổ đăng ký và gói tri thức trong ứng dụng khác
 
-Kho này xuất bộ dữ liệu máy `dist/` (phiên bản lược đồ `1.7.0`, tương thích ngược `1.x`, dựng bằng `npm run dung`, tự cập nhật sau mỗi lần gộp PR và mỗi thứ Hai). Ứng dụng khác chỉ **đọc** các tệp này; muốn sửa dữ liệu thì mở PR vào `registry/`, `danh-muc/`, `data/sua-doi-dieu/`, `wiki/` hoặc `data/doc-hieu/` — không sửa bản chụp ở phía ứng dụng.
+Kho này xuất bộ dữ liệu máy `dist/` (phiên bản lược đồ `1.8.0`, tương thích ngược `1.x`, dựng bằng `npm run dung`, tự cập nhật sau mỗi lần gộp PR và mỗi thứ Hai). Ứng dụng khác chỉ **đọc** các tệp này; muốn sửa dữ liệu thì mở PR vào `registry/`, `danh-muc/`, `data/sua-doi-dieu/`, `wiki/` hoặc `data/doc-hieu/` — không sửa bản chụp ở phía ứng dụng.
 
-> Ranh giới dữ liệu giữa `oz-wiki-plhq`, `hs-code-api` và Cổng MCP (`ozplugin`): xem **[SO-DO-HE-THONG.md](SO-DO-HE-THONG.md)**, tầm nhìn chuỗi dự án tại **[TAM-NHIN-VA-KE-HOACH-HE-SINH-THAI.md](TAM-NHIN-VA-KE-HOACH-HE-SINH-THAI.md)** và **mẫu tích hợp copy-paste chuẩn `1.7.0` / `lop-kho@1` cho `sync-plhq.mjs` & repo XNK mới** tại **[mau-tich-hop-he-sinh-thai.md](mau-tich-hop-he-sinh-thai.md)**. Kho này **không** xuất `chu-giai-chuong.json` hay `chu-giai-hs.json` ra `dist/` (GIR và chú giải HS thuộc `hs-code-api`).
+> Ranh giới dữ liệu giữa `oz-wiki-plhq`, `hs-code-api` và Cổng MCP (`ozplugin`): xem **[SO-DO-HE-THONG.md](SO-DO-HE-THONG.md)**, tầm nhìn chuỗi dự án tại **[TAM-NHIN-VA-KE-HOACH-HE-SINH-THAI.md](TAM-NHIN-VA-KE-HOACH-HE-SINH-THAI.md)** và **mẫu tích hợp copy-paste chuẩn `1.8.0` / `lop-kho@1` / `bang-thay-doi@1` cho `sync-plhq.mjs`, webhook CloudEvents & repo XNK mới** tại **[mau-tich-hop-he-sinh-thai.md](mau-tich-hop-he-sinh-thai.md)**. Kho này **không** xuất `chu-giai-chuong.json` hay `chu-giai-hs.json` ra `dist/` (GIR và chú giải HS thuộc `hs-code-api`).
 
 URL ổn định trên nhánh `main`: `https://raw.githubusercontent.com/ozvietnam/oz-wiki-plhq/main/dist/registry.json` (tương tự cho các tệp `dist/*.json` khác — bot dựng lại ngay sau mỗi lần gộp).
 
 ## Phát hành ổn định (bản chụp gắn thẻ)
 
-Ngoài URL `main`, mỗi lần **bất kỳ** tệp nào trong gói `dist/` **đổi** so với `HEAD`, workflow `dung-lai-va-bao-hs-code-api` (`.github/workflows/bao-hs-code-api.yml`) tạo một GitHub Release gắn thẻ `dist-YYYY-MM-DD` (hậu tố `.N` nếu trùng ngày), đính kèm đủ bộ **13 tệp dữ liệu máy** (`1.7.0`, do `npm run dung` xuất đồng bộ) cùng **`dist/manifest.json`** và bản băm:
+Ngoài URL `main`, mỗi lần **bất kỳ** tệp nào trong 13 tệp nội dung lõi của gói `dist/` **đổi** so với `HEAD`, workflow `dung-lai-va-bao-hs-code-api` (`.github/workflows/bao-hs-code-api.yml`) tạo một GitHub Release gắn thẻ `dist-YYYY-MM-DD` (hậu tố `.N` nếu trùng ngày), đính kèm đủ bộ **14 tệp dữ liệu máy** (`1.8.0`, do `npm run dung` xuất đồng bộ) cùng **`dist/manifest.json`** (tổng cộng `15` tệp JSON) và bản băm `SHA256SUMS`:
 
 - `registry.json`
 - `hs-index.json`
@@ -23,7 +23,8 @@ Ngoài URL `main`, mỗi lần **bất kỳ** tệp nào trong gói `dist/` **đ
 - `thu-tuc.json` *(Thủ tục chuyên ngành, mã TTHC cổng NSW, SLA & miễn giảm — `thu-tuc@1`, `lop_du_lieu: "LUAT"`)*
 - `thuc-the.json` *(Thực thể pháp lý ghim tọa độ byte & 40 mã loại hình VNACCS — `thuc-the-plhq@1`, `lop_du_lieu: "RUT_TU_LUAT"`)*
 - `do-thi-plhq.json` *(Đồ thị thuộc tính lưỡng thời gian 3 bậc chứng cứ ADR-0002 — `do-thi-plhq@1`, `lop_du_lieu: "RUT_TU_LUAT"`)*
-- `manifest.json` *(Bản kê `1.7.0`: `chuan_lop_du_lieu: "lop-kho@1"`, `bieu_thue_doi_chieu`, `sha256`, `bytes`, `lop_du_lieu` & `truong_lan` cho đủ 13 tệp — dùng để kiểm toàn vẹn & đồng bộ gia tăng)*
+- `bang-thay-doi.json` *(Bảng biến động pháp luật giữa 2 bản chụp & bán kính ảnh hưởng tới mã HS, thủ tục, điều khoản — `bang-thay-doi@1`, `lop_du_lieu: "LUAT"`, mở từ `1.8.0`)*
+- `manifest.json` *(Bản kê `1.8.0`: `chuan_lop_du_lieu: "lop-kho@1"`, `bieu_thue_doi_chieu`, `sha256`, `bytes`, `lop_du_lieu` & `truong_lan` cho đủ 14 tệp dữ liệu — dùng để kiểm toàn vẹn & đồng bộ gia tăng)*
 - `SHA256SUMS`
 
 Ba loại URL, hợp đồng như sau:
@@ -43,8 +44,8 @@ dẫn dữ liệu kho, kèm ngày `phien_ban` của bản đang dùng):
 
 ## Cấu trúc
 
-Tất cả **13 tệp** máy trong `dist/` (`registry.json`, `hs-index.json`, `hs-index-theo-ma.json`, `wiki-index.json`, `wiki-chunks.json`, `dieu-khoan.json`, `cas-index.json`, `chinh-sach-mo-ta.json`, `xuat-xu-fta.json`, `pvtm.json`, `thu-tuc.json`, `thuc-the.json`, `do-thi-plhq.json` — đều do `tools/dung.mjs` ghi đồng bộ cùng `dist/manifest.json`) mang `luoc_do_phien_ban` — số semver chung của
-**cấu trúc** (hiện tại `1.7.0` trong `tools/lib/registry.mjs`; riêng `phien_ban` là ngày dựng) và nhãn `lop_du_lieu` chuẩn `lop-kho@1` (`LUAT`, `BO_TRO`, `TIEN_LE`, `KY_THUAT`, `RUT_TU_LUAT`). Bên đọc
+Tất cả **14 tệp dữ liệu** máy trong `dist/` (`registry.json`, `hs-index.json`, `hs-index-theo-ma.json`, `wiki-index.json`, `wiki-chunks.json`, `dieu-khoan.json`, `cas-index.json`, `chinh-sach-mo-ta.json`, `xuat-xu-fta.json`, `pvtm.json`, `thu-tuc.json`, `thuc-the.json`, `do-thi-plhq.json`, `bang-thay-doi.json` — đều do `tools/dung.mjs` ghi đồng bộ cùng `dist/manifest.json`) mang `luoc_do_phien_ban` — số semver chung của
+**cấu trúc** (hiện tại `1.8.0` trong `tools/lib/registry.mjs`; riêng `phien_ban` là ngày dựng) và nhãn `lop_du_lieu` chuẩn `lop-kho@1` (`LUAT`, `BO_TRO`, `TIEN_LE`, `KY_THUAT`, `RUT_TU_LUAT`). Bên đọc
 so **major**: lệch major thì từ chối bản chụp và báo lỗi, thay vì trả sai tình trạng hiệu lực. Lịch sử
 lược đồ: [docs/luoc-do-so-dang-ky.md](luoc-do-so-dang-ky.md#lịch-sử-lược-đồ-tệp-máy) · Mẫu tích hợp chi tiết: [docs/mau-tich-hop-he-sinh-thai.md](mau-tich-hop-he-sinh-thai.md).
 
@@ -180,17 +181,18 @@ Dựng từ `danh-muc/chinh-sach-mo-ta.yaml` bằng `dungChinhSachMoTa(so, root,
 ## Ứng dụng đang dùng
 
 - **[hs-code-api](https://github.com/ozvietnam/hs-code-api)** — `scripts/sync-plhq.mjs` chụp `dist/registry.json` vào
-  `data/plhq-registry.json` (xem mẫu nâng cấp lên `dist/manifest.json` & `1.7.0` tại [docs/mau-tich-hop-he-sinh-thai.md](mau-tich-hop-he-sinh-thai.md)); `/api/tax` trả `legalBasisRegistry` (hiệu lực từng văn bản mà cột chính sách
+  `data/plhq-registry.json` (xem mẫu nâng cấp lên `dist/manifest.json` & `1.8.0` tại [docs/mau-tich-hop-he-sinh-thai.md](mau-tich-hop-he-sinh-thai.md)); `/api/tax` trả `legalBasisRegistry` (hiệu lực từng văn bản mà cột chính sách
   của mã HS dẫn) và đưa văn bản hết hiệu lực/tạm ngưng vào `policyBasisReview`. `scripts/bench-plhq.mjs` đo
   độ phủ trên toàn biểu thuế và in danh sách văn bản cần kho này đối chiếu trước (theo số mã HS chịu ảnh hưởng).
-- **Cổng MCP `ozplugin` ("Cổng OZ") & MCP/CLI cục bộ** — tiêu thụ trọn gói `dist/` `1.7.0` (**13 tệp JSON** + `dist/manifest.json`) hoặc kết nối trực tiếp MCP server (`6 tools + 3 resources`, gồm `plhq://huong-dan/quy-trinh-agent`, giao thức 3 bước với `ho-so-ma@1`, hỗ trợ `tai_ngay`, `nhom_theo_trang_thai`, `can_kiem_cas`, `dieu_khoan_lien_quan`, đồ thị sửa đổi cấp Điều `trang_thai_dieu` & 2 tuyến `sap_co_hieu_luc`), phối hợp với `hs-code-api` cho phân loại HS, biểu thuế và tiền lệ (xem [docs/yeu-cau/ozplugin.md](yeu-cau/ozplugin.md), [docs/mcp-server.md](mcp-server.md) và [docs/SO-DO-HE-THONG.md](SO-DO-HE-THONG.md)). Chất lượng truy hồi sống và độ phủ được kiểm định kỳ bằng `eval:qa`, `eval:retrieval` (**60 câu**), `eval:holdout --strict` (**48 ca holdout mù**) và `eval:hard-200 --strict-safety` (**200 ca khó**).
-- **Cổng tra cứu web công khai V2 (`site/` trên GitHub Pages)** — dựng tĩnh `0` CDN bằng `npm run dung:web` (`.github/workflows/trang-web.yml`) với **5 tab**, **8 tệp** `site/data/*.json` + mảnh `data/dk/*.json`, hỗ trợ badge sửa đổi cấp Điều, nút nhảy `#dk=` và bộ lọc ngày tờ khai `tai_ngay` ở Tab 1 & Tab 3.
+- **Cổng MCP `ozplugin` ("Cổng OZ") & MCP/CLI cục bộ** — tiêu thụ trọn gói `dist/` `1.8.0` (**14 tệp dữ liệu JSON** + `dist/manifest.json`) hoặc kết nối trực tiếp MCP server (`7 tools + 4 resources`, gồm `plhq_tra_thay_doi`, `plhq://bao-cao/bang-thay-doi`, `plhq://huong-dan/quy-trinh-agent`, giao thức 3 bước với `ho-so-ma@1`, hỗ trợ `tai_ngay`, `nhom_theo_trang_thai`, `can_kiem_cas`, `dieu_khoan_lien_quan`, đồ thị sửa đổi cấp Điều `trang_thai_dieu` & 2 tuyến `sap_co_hieu_luc`), phối hợp với `hs-code-api` cho phân loại HS, biểu thuế và tiền lệ (xem [docs/yeu-cau/ozplugin.md](yeu-cau/ozplugin.md), [docs/mcp-server.md](mcp-server.md) và [docs/SO-DO-HE-THONG.md](SO-DO-HE-THONG.md)). Chất lượng truy hồi sống và độ phủ được kiểm định kỳ bằng `eval:qa`, `eval:retrieval` (**60 câu**), `eval:holdout --strict` (**76 ca holdout mù**) và `eval:hard-200 --strict-safety` (**200 ca khó**).
+- **Cổng tra cứu web công khai V2.1 (`site/` trên GitHub Pages)** — dựng tĩnh `0` CDN bằng `npm run dung:web` (`.github/workflows/trang-web.yml`) với **6 tab**, **9 tệp** `site/data/*.json` + mảnh `data/dk/*.json`, hỗ trợ badge sửa đổi cấp Điều, nút nhảy `#dk=`, `#sodo=` và bộ lọc ngày tờ khai `tai_ngay`.
+- **Quý 2/2027 — Phát cảnh báo `plhq-thay-doi@1` (CloudEvents 1.0 ký HMAC-SHA256) & Đối soát `0-PII`:** Workflow phát hành gọi `tools/phat-su-kien-thay-doi.mjs`; phía `erp-xnk` / `hs-code-api` gọi `tools/doi-soat-anh-huong.mjs` (0-PII) và `content-factory` gọi `tools/quet-bai-viet-loi-thoi.mjs` (`CHUA_CAP_NHAT_LUAT`, SLA `≤ 7` ngày).
 
 ### Cầu nối tự động hai chiều
 
 | Chiều | Cơ chế | Khi nào |
 |---|---|---|
-| Kho này → hs-code-api | Workflow `plhq-sync` bên hs-code-api tải `dist/registry.json`, đo lại, chạy test, commit (thay đổi lớn → PR cho người duyệt) | Mỗi ngày 08:17 giờ VN; ngay sau mỗi lần gộp vào main nếu kho này có secret `HS_CODE_API_DISPATCH_TOKEN` (workflow `dung-lai-va-bao-hs-code-api`, cũng là bước bot dựng lại `dist/` + `bao-cao/`) |
+| Kho này → hs-code-api & hệ sinh thái | Workflow `plhq-sync` bên `hs-code-api` tải `dist/manifest.json` + `dist/*.json` (bao gồm `dist/bang-thay-doi.json`); `tools/phat-su-kien-thay-doi.mjs` gửi `repository_dispatch` (`plhq-updated`) và CloudEvents 1.0 `plhq-thay-doi@1` ký HMAC-SHA256 | Mỗi ngày 08:17 giờ VN; ngay sau mỗi lần gộp vào `main` nếu kho này có secret `HS_CODE_API_DISPATCH_TOKEN` / `PLHQ_WEBHOOK_URLS` (workflow `dung-lai-va-bao-hs-code-api`) |
 | hs-code-api → kho này | `node tools/nhu-cau.mjs` kéo `data/plhq-bench-latest.json` (repo công khai) vào `nhu-cau/hs-code-api.json`; `tools/diem-mu.mjs` sinh việc `HS_API_*` xếp theo số mã HS | Mỗi thứ Hai trong workflow `bao-cao-tuan` |
 | **Hàng thật** (hs-code-api → kho này) | `node tools/nhu-cau.mjs` kéo `GET https://hs-kb.uythacnhapkhau.com/api/demand` (mục `ktcn2026`) vào `nhu-cau/hang-that.json`: mã HS của món hàng thật đi qua phiếu hồ sơ khai báo mà chưa bảng danh mục KTCN 2026 nào phủ. `tools/diem-mu.mjs` sinh việc `HANG_THAT_CHUA_DOI_CHIEU_KTCN` (mức theo ưu tiên của hs-code-api). Chỉ có mức ưu tiên, không số lượng / tên hàng / khách. Trích xong bảng phủ mã → việc tự biến mất; đối chiếu xong mà **không thuộc diện** → ghi 1 dòng vào `doi-chieu/hang-that.csv` (ma_hs,ket_luan,can_cu,ngay,ghi_chu) để việc tự đóng | Mỗi thứ Hai trong workflow `bao-cao-tuan` |
 | **Văn bản biểu thuế** (hs-code-api → kho này) | `node tools/nhu-cau.mjs` kéo `data/bieu-thue/van-ban-bieu-thue.json` (hs-code-api trích từ tệp Excel biểu thuế XNK của Tổng cục bằng skill `bieu-thue-xnk`: sheet "Hệ thống văn bản" + cột chính sách mặt hàng) vào `nhu-cau/bieu-thue-van-ban.json`. `tools/diem-mu.mjs` sinh `BIEU_THUE_CHUA_CO` (biểu nêu, sổ chưa có; Cao nếu là văn bản hiện hành của một biểu/danh mục) và `BIEU_THUE_HIEN_HANH_DA_HET` (biểu còn coi là hiện hành nhưng sổ ghi hết/tạm ngưng — cần ghi văn bản thay để hs-code-api dẫn người khai sang văn bản đúng). Chỉ số hiệu, vai trò, tên biểu/danh mục, số mã HS — **nội dung và hiệu lực văn bản là việc của kho này** (CEO OZ 12/10/2026) | Mỗi thứ Hai trong workflow `bao-cao-tuan`; hs-code-api cập nhật tệp mỗi khi có biểu thuế mới |

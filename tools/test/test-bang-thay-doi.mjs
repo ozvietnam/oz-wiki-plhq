@@ -243,11 +243,18 @@ try {
   const fBad = locBangThayDoi(diffRes, { ma_hs: 'khong-hop-le' });
   const revDiff = dungBangThayDoi({ prevSnapshot: nextSnap, curSnapshot: cur0, today: '2027-04-06' });
   const fGoBo = locBangThayDoi(revDiff, { ma_hs: '851762', loai_bien_dong: 'VAN_BAN_GO_BO' });
-  t('6. locBangThayDoi: khớp tiền tố mã HS (85176200 <-> 851762), lọc van_ban_go_bo và chặn mã HS lỗi',
+  const fVbMoi = locBangThayDoi(diffRes, { loai_bien_dong: 'VAN_BAN_MOI' });
+  const fPvtm = locBangThayDoi(diffRes, { loai_bien_dong: 'PVTM_DOI' });
+  const mdVbMoi = dinhDangMarkdownBangThayDoi(fVbMoi);
+  const mdPvtm = dinhDangMarkdownBangThayDoi(fPvtm);
+  t('6. locBangThayDoi: khớp tiền tố mã HS (85176200 <-> 851762), lọc van_ban_go_bo, chặn mã HS lỗi & Markdown đủ các nhóm',
     !fHs.loi
     && fHs.ma_hs_anh_huong.some((x) => x.ma_hs === '851762')
     && fHs.doi_tinh_trang.some((x) => x.so_hieu === '11/2018/TT-BTTTT')
     && fGoBo.van_ban_go_bo.some((x) => x.so_hieu === '63/2026/TT-BKHCN')
+    && fVbMoi.thong_ke?.van_ban_moi === 1
+    && mdVbMoi.includes('63/2026/TT-BKHCN')
+    && mdPvtm.includes('ER01.AD05')
     && Boolean(fBad.loi)
     && dinhDangMarkdownBangThayDoi(diffRes).includes('bang-thay-doi@1'));
 

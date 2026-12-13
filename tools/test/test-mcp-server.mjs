@@ -117,10 +117,11 @@ try {
     'plhq_tra_cas',
     'plhq_chinh_sach_theo_hs',
     'plhq_sap_het_hieu_luc',
+    'plhq_tra_thay_doi',
   ];
   t(
-    'TAO_DANH_SACH_CONG_CU: đủ 6 công cụ với readOnlyHint=true',
-    toolsList.length === 6
+    'TAO_DANH_SACH_CONG_CU: đủ 7 công cụ với readOnlyHint=true',
+    toolsList.length === 7
       && expectedTools.every((name) => toolsList.some((x) => x.name === name))
       && toolsList.every((x) => x.annotations?.readOnlyHint === true && x.inputSchema?.type === 'object'),
     JSON.stringify(toolsList.map((x) => x.name)),
@@ -128,10 +129,11 @@ try {
 
   const resList = TAO_DANH_SACH_TAI_NGUYEN();
   t(
-    'TAO_DANH_SACH_TAI_NGUYEN: đủ 3 resource chuẩn',
-    resList.length === 3
+    'TAO_DANH_SACH_TAI_NGUYEN: đủ 4 resource chuẩn',
+    resList.length === 4
       && resList.some((r) => r.uri === 'plhq://meta/luoc-do' && r.mimeType === 'application/json')
       && resList.some((r) => r.uri === 'plhq://bao-cao/sap-het-hieu-luc' && r.mimeType === 'application/json')
+      && resList.some((r) => r.uri === 'plhq://bao-cao/bang-thay-doi' && r.mimeType === 'application/json')
       && resList.some((r) => r.uri === 'plhq://huong-dan/quy-trinh-agent' && r.mimeType === 'text/markdown'),
   );
 
@@ -179,10 +181,10 @@ try {
   t('ping: trả {} với đúng id', pingRes?.id === 'p-1' && JSON.stringify(pingRes?.result) === '{}');
 
   const toolsRpc = await server.xuLyYeuCau({ jsonrpc: '2.0', id: 3, method: 'tools/list' });
-  t('tools/list: trả đúng 6 công cụ', toolsRpc?.result?.tools?.length === 6);
+  t('tools/list: trả đúng 7 công cụ', toolsRpc?.result?.tools?.length === 7);
 
   const resRpc = await server.xuLyYeuCau({ jsonrpc: '2.0', id: 4, method: 'resources/list' });
-  t('resources/list: trả đúng 3 tài nguyên', resRpc?.result?.resources?.length === 3);
+  t('resources/list: trả đúng 4 tài nguyên', resRpc?.result?.resources?.length === 4);
 
   // 3. Cả 6 tools/call trên kho dữ liệu thật
   // 3a. plhq_tra_hieu_luc (chính xác + so_hieu_khac + không thấy + thiếu tham số)
@@ -743,10 +745,45 @@ try {
       && guideText.includes('NGUYEN_VAN_NGUON_A')
       && guideText.includes('sap_co_hieu_luc')
       && guideText.includes('hs-code-api')
+      && guideText.includes('bang-thay-doi@1')
+      && guideText.includes('plhq_tra_thay_doi')
       && guideText.includes('ho-so-ma@1')
       && guideText.includes('plhq_chinh_sach_theo_hs')
       && guideText.includes('ozplugin')
       && guideText.includes('CC BY 4.0'),
+  );
+
+  const rThayDoiRes = await server.xuLyYeuCau({
+    jsonrpc: '2.0',
+    id: 3201,
+    method: 'resources/read',
+    params: { uri: 'plhq://bao-cao/bang-thay-doi' },
+  });
+  const btdResJson = JSON.parse(rThayDoiRes?.result?.contents?.[0]?.text || '{}');
+  t(
+    'resources/read plhq://bao-cao/bang-thay-doi: trả JSON bang-thay-doi@1 + CC BY',
+    rThayDoiRes?.result?.contents?.[0]?.mimeType === 'application/json'
+      && btdResJson.chuan_thay_doi === 'bang-thay-doi@1'
+      && Boolean(btdResJson.ghi_nguon),
+  );
+
+  const rThayDoiTool = await server.xuLyYeuCau({
+    jsonrpc: '2.0',
+    id: 3202,
+    method: 'tools/call',
+    params: { name: 'plhq_tra_thay_doi', arguments: { ma_hs: '8517', limit: 10 } },
+  });
+  const rThayDoiBad = await server.xuLyYeuCau({
+    jsonrpc: '2.0',
+    id: 3203,
+    method: 'tools/call',
+    params: { name: 'plhq_tra_thay_doi', arguments: { ma_hs: 'khong-hop-le' } },
+  });
+  t(
+    'tools/call plhq_tra_thay_doi: trả structuredContent chuẩn bang-thay-doi@1 & từ chối ma_hs sai',
+    !rThayDoiTool?.result?.isError
+      && rThayDoiTool?.result?.structuredContent?.chuan_thay_doi === 'bang-thay-doi@1'
+      && rThayDoiBad?.result?.isError === true,
   );
 
   // 4b. CLI fmtChinhSach qua `node tools/tra-cuu.mjs chinh-sach`
@@ -768,6 +805,17 @@ try {
       && cliJson.nut_bieu === 'bieu:2504'
       && Array.isArray(cliJson.dieu_khoan_lien_quan)
       && cliJson.dieu_khoan_lien_quan.some((d) => d.id === 'vb:41-2019-tt-bct:d:5'),
+  );
+
+  const cliBtdJson = JSON.parse(
+    execFileSync(process.execPath, [join(ROOT, 'tools', 'tra-cuu.mjs'), 'thay-doi', '8517', '--json'], {
+      cwd: ROOT,
+      encoding: 'utf8',
+    }),
+  );
+  t(
+    'CLI tra-cuu.mjs thay-doi 8517 --json: trả bang-thay-doi@1 đúng bo_loc.ma_hs',
+    cliBtdJson.chuan_thay_doi === 'bang-thay-doi@1' && cliBtdJson.bo_loc?.ma_hs === '8517',
   );
 
   const rOos = await server.xuLyYeuCau({
@@ -836,7 +884,7 @@ try {
   ]);
   t(
     'taoMayChuMcp({ store }) + JSON-RPC batch: bỏ notification và trả 2 phản hồi',
-    Array.isArray(batchRes) && batchRes.length === 2 && batchRes[0].id === 'b1' && batchRes[1].result?.tools?.length === 6,
+    Array.isArray(batchRes) && batchRes.length === 2 && batchRes[0].id === 'b1' && batchRes[1].result?.tools?.length === 7,
   );
 
   // 6. Fallback in_memory trên mock root (không có dist/)
@@ -874,12 +922,21 @@ try {
     method: 'tools/call',
     params: { name: 'plhq_tra_hieu_luc', arguments: { so_hieu: '99/2026/TT-BTC' } },
   });
+  const forcedInMemServer = taoMayChuMcp({ root: ROOT, distDir: join(ROOT, 'khong-ton-tai-12345') });
+  const forcedInMemBtd = await forcedInMemServer.xuLyYeuCau({
+    jsonrpc: '2.0',
+    id: 52,
+    method: 'resources/read',
+    params: { uri: 'plhq://bao-cao/bang-thay-doi' },
+  });
+  const forcedInMemBtdJson = JSON.parse(forcedInMemBtd?.result?.contents?.[0]?.text || '{}');
   t(
-    'Fallback in_memory: đọc trực tiếp registry/ khi thiếu distDir',
+    'Fallback in_memory: đọc trực tiếp registry/ khi thiếu distDir & không đọc nhầm dist/ trên root',
     inMemMetaJson.nguon_du_lieu === 'in_memory'
       && inMemMetaJson.thong_ke?.so_van_ban === 1
       && inMemLookup?.result?.structuredContent?.tim_thay === true
-      && inMemLookup.result.structuredContent.tinh_trang === 'CON_HIEU_LUC',
+      && inMemLookup.result.structuredContent.tinh_trang === 'CON_HIEU_LUC'
+      && forcedInMemBtdJson.che_do_so_sanh === 'KHOI_TAO_KHONG_CO_BAN_TRUOC',
   );
 
   // 7. E2E spawn thật tiến trình con `node tools/mcp-server.mjs` — FRAMING 1: Newline-delimited JSON
@@ -915,7 +972,7 @@ try {
       && !nlOutStr.includes('Content-Length:')
       && nlMsgs.length === 7
       && nlMsgs[0].id === 101 && nlMsgs[0].result?.protocolVersion === '2024-11-05'
-      && nlMsgs[1].id === 102 && nlMsgs[1].result?.tools?.length === 6
+      && nlMsgs[1].id === 102 && nlMsgs[1].result?.tools?.length === 7
       && nlMsgs[2].id === 103 && nlMsgs[2].result?.structuredContent?.tinh_trang === 'CON_HIEU_LUC'
       && nlMsgs[3].id === 104 && nlMsgs[3].result?.structuredContent?.chuyen_huong?.he_thong === 'hs-code-api'
       && nlMsgs[4].id === 105 && nlMsgs[4].result?.contents?.[0]?.uri === 'plhq://meta/luoc-do'
