@@ -1,5 +1,5 @@
 {
- "phien_ban": "2026-12-10",
+ "phien_ban": "2026-12-13",
  "luoc_do_phien_ban": "1.7.0",
  "lop_du_lieu": "LUAT",
  "lop_du_lieu_khoi": {
@@ -11,8 +11,8 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "luoc_do": "docs/luoc-do-danh-muc-hs.md",
  "cach_tra": "Khoá là nhóm mã HS trong bảng (4, 6 hoặc 8 số). Tra mã 8 số: ghép mọi khoá là tiền tố của mã (độ dài 4, 6) và khoá trùng 8 số. Cạnh giữ nguyên dieu_kien — \"trừ loại…\" là trừ diện, không phải diện áp. canh_bao_ma = nhóm mã không có trong biểu thuế đối chiếu — tra ra các khoá này thì dừng và đối chiếu lại văn bản gốc, đừng kết luận diện áp. tien_le_tb_tchq = mật độ thông báo phân loại của Tổng cục (bậc C, tham khảo).",
- "tong_nhom_ma": 5673,
- "tong_canh": 11275,
+ "tong_nhom_ma": 5678,
+ "tong_canh": 11292,
  "bieu_thue_doi_chieu": {
   "nguon": "https://raw.githubusercontent.com/ozvietnam/hs-code-api/main/data/tax.json",
   "phien_ban": "2026-12-05",
@@ -34951,6 +34951,42 @@
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:890110",
     "van": "bf1f6a6d03438aab5460da9444c890febfab0a5ae12af667b82d9bf65e4aa74a"
+   }
+  ],
+  "890690": [
+   {
+    "so_hieu": "88/2026/TT-BXD",
+    "slug": "88-2026-tt-bxd",
+    "ten": "Ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+    "tinh_trang": "CHUA_CO_HIEU_LUC",
+    "hieu_luc_tu": "2027-02-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "GIAY_PHEP",
+    "muc_rui_ro": null,
+    "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 8A001.a, 8A001.b.2)",
+    "nhom": "II.1",
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:890690",
+    "van": "6a2bd849daeeff3c8987a13cf1b97728d3a049fc6be6f3bd66faf65cf534090b"
+   },
+   {
+    "so_hieu": "88/2026/TT-BXD",
+    "slug": "88-2026-tt-bxd",
+    "ten": "Ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+    "tinh_trang": "CHUA_CO_HIEU_LUC",
+    "hieu_luc_tu": "2027-02-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "GIAY_PHEP",
+    "muc_rui_ro": null,
+    "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 8A002.a.1)",
+    "nhom": "II.2.1",
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:890690",
+    "van": "6bf7930d5e402e026876a09890448057c25198ddf3fb1cce394e3dfe2b136e7d"
    }
   ],
   "890790": [
@@ -136749,6 +136785,42 @@
     "phu_luc": "Phụ lục I",
     "nut_bieu": "bieu:84081090",
     "van": "81b9591ad34f895894f9adb8e36448b4d2f293ae0b74126853fbe454db2a729e"
+   },
+   {
+    "so_hieu": "88/2026/TT-BXD",
+    "slug": "88-2026-tt-bxd",
+    "ten": "Ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+    "tinh_trang": "CHUA_CO_HIEU_LUC",
+    "hieu_luc_tu": "2027-02-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "GIAY_PHEP",
+    "muc_rui_ro": null,
+    "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu ML9.b.1, 8A620.d)",
+    "nhom": "II.3",
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:84081090",
+    "van": "8d6d9fd52f961b40a4e03d99d11a97735f60440cf331e20f18c5e5a7aee4e1d1"
+   }
+  ],
+  "84111200": [
+   {
+    "so_hieu": "88/2026/TT-BXD",
+    "slug": "88-2026-tt-bxd",
+    "ten": "Ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+    "tinh_trang": "CHUA_CO_HIEU_LUC",
+    "hieu_luc_tu": "2027-02-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "GIAY_PHEP",
+    "muc_rui_ro": null,
+    "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 9A001)",
+    "nhom": "I.7",
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:84111200",
+    "van": "4d670d8720c055a2a01b124f42299f09e4d53505e6a58ea0660da546e87e64d6"
    }
   ],
   "84131910": [
@@ -143128,6 +143200,25 @@
     "van": "f32011131cf5413f8ab2b549f7e2f4da2086f6c36369dfe325a7bb0679224975"
    }
   ],
+  "85013225": [
+   {
+    "so_hieu": "88/2026/TT-BXD",
+    "slug": "88-2026-tt-bxd",
+    "ten": "Ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+    "tinh_trang": "CHUA_CO_HIEU_LUC",
+    "hieu_luc_tu": "2027-02-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "GIAY_PHEP",
+    "muc_rui_ro": null,
+    "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 8A002.a.2)",
+    "nhom": "II.2.2",
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85013225",
+    "van": "bff292f2cc053f488424dc1a1fa9c256e21799d6d1621e9b59b5e9538800ea58"
+   }
+  ],
   "85013232": [
    {
     "so_hieu": "1182/QĐ-BCT",
@@ -143145,6 +143236,23 @@
     "phu_luc": "Phụ lục 1",
     "nut_bieu": "bieu:85013232",
     "van": "c06e52d4425726d84792a92e93794e7a95128d8ba588f0f59a717c97349e5e40"
+   },
+   {
+    "so_hieu": "88/2026/TT-BXD",
+    "slug": "88-2026-tt-bxd",
+    "ten": "Ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+    "tinh_trang": "CHUA_CO_HIEU_LUC",
+    "hieu_luc_tu": "2027-02-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "GIAY_PHEP",
+    "muc_rui_ro": null,
+    "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 8A002.a.2)",
+    "nhom": "II.2.2",
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85013232",
+    "van": "de8f64c03e79bd09de041b00fb1827fc7b959f945a9611002358edeac8927d2b"
    }
   ],
   "85013292": [
@@ -143202,6 +143310,25 @@
     "van": "0f3023583cc67b4e66eaff8e5de0502ed095c9cfdddc0d5ccafda5281e4e888c"
    }
   ],
+  "85013390": [
+   {
+    "so_hieu": "88/2026/TT-BXD",
+    "slug": "88-2026-tt-bxd",
+    "ten": "Ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+    "tinh_trang": "CHUA_CO_HIEU_LUC",
+    "hieu_luc_tu": "2027-02-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "GIAY_PHEP",
+    "muc_rui_ro": null,
+    "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 8A002.a.2)",
+    "nhom": "II.2.2",
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85013390",
+    "van": "2a514b58991481a5cb343d045f85fe278d574427eba1de7032b8f99bd9aa0a98"
+   }
+  ],
   "85013400": [
    {
     "so_hieu": "1182/QĐ-BCT",
@@ -143236,6 +143363,23 @@
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:85013400",
     "van": "509b9f6b96294723c4a3cafca07a9896889f37e86a9aa35a4a00c38b7f5d45d5"
+   },
+   {
+    "so_hieu": "88/2026/TT-BXD",
+    "slug": "88-2026-tt-bxd",
+    "ten": "Ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+    "tinh_trang": "CHUA_CO_HIEU_LUC",
+    "hieu_luc_tu": "2027-02-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "GIAY_PHEP",
+    "muc_rui_ro": null,
+    "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 8A002.a.2)",
+    "nhom": "II.2.2",
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85013400",
+    "van": "459b47b39dbbf6ca91f5a4ba4a1c26a3f7d47a371431c983945c1ffbb2326435"
    }
   ],
   "85014019": [
@@ -150051,6 +150195,23 @@
     "phu_luc": "Phụ lục II",
     "nut_bieu": "bieu:85261010",
     "van": "f8f8f78c7e5f8bdf3b92e011aa81062bb77ad594a2988eb4dd1773c6729ae0b2"
+   },
+   {
+    "so_hieu": "88/2026/TT-BXD",
+    "slug": "88-2026-tt-bxd",
+    "ten": "Ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+    "tinh_trang": "CHUA_CO_HIEU_LUC",
+    "hieu_luc_tu": "2027-02-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "GIAY_PHEP",
+    "muc_rui_ro": null,
+    "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 7A006, 7A106)",
+    "nhom": "I.6",
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85261010",
+    "van": "a0fe5ab2cb5d3aec9c3d25b932b83dd592e9523ee98f8adc10264ccca7aa807c"
    }
   ],
   "85261090": [
@@ -150327,6 +150488,23 @@
     "phu_luc": "Phụ lục II",
     "nut_bieu": "bieu:85269110",
     "van": "dd24a65b5916f1889f8d81b24492e404315527d2c27c645cb0f9498e7b0b55dd"
+   },
+   {
+    "so_hieu": "88/2026/TT-BXD",
+    "slug": "88-2026-tt-bxd",
+    "ten": "Ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+    "tinh_trang": "CHUA_CO_HIEU_LUC",
+    "hieu_luc_tu": "2027-02-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "GIAY_PHEP",
+    "muc_rui_ro": null,
+    "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 7A005, 7A105)",
+    "nhom": "I.5",
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85269110",
+    "van": "bc155ebe68673dea7d1941ff37b1a53e66eefc35e9871a8bdfd09684ad05112f"
    }
   ],
   "85269190": [
@@ -154050,6 +154228,23 @@
     "phu_luc": "Phụ lục",
     "nut_bieu": "bieu:85447090",
     "van": "db8da7bf938c4c6eb200da3f72425cb3aa7b97a57704eae47ba3f9a02a37cb5e"
+   },
+   {
+    "so_hieu": "88/2026/TT-BXD",
+    "slug": "88-2026-tt-bxd",
+    "ten": "Ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+    "tinh_trang": "CHUA_CO_HIEU_LUC",
+    "hieu_luc_tu": "2027-02-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "GIAY_PHEP",
+    "muc_rui_ro": null,
+    "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 8A002.a.3)",
+    "nhom": "II.2.3",
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:85447090",
+    "van": "7d01809a36f844bbd6a5f19bdb2f4ed4528fcbc2d9ad827a099167eca1c9f5c2"
    }
   ],
   "86011000": [
@@ -155543,6 +155738,110 @@
     "phu_luc": "Phụ lục I",
     "nut_bieu": "bieu:90141000",
     "van": "25ca8db48bc0fb706785c18d5e9544dbf8ef8451ea200a1ec01d69ee87d8b6c0"
+   }
+  ],
+  "90142000": [
+   {
+    "so_hieu": "88/2026/TT-BXD",
+    "slug": "88-2026-tt-bxd",
+    "ten": "Ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+    "tinh_trang": "CHUA_CO_HIEU_LUC",
+    "hieu_luc_tu": "2027-02-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "GIAY_PHEP",
+    "muc_rui_ro": null,
+    "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 7A001, 7A101)",
+    "nhom": "I.1.1",
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:90142000",
+    "van": "02c62c8b958c88777e43ca0298631f834f7529e21b88ec3105bbfb9015e68a70"
+   },
+   {
+    "so_hieu": "88/2026/TT-BXD",
+    "slug": "88-2026-tt-bxd",
+    "ten": "Ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+    "tinh_trang": "CHUA_CO_HIEU_LUC",
+    "hieu_luc_tu": "2027-02-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "GIAY_PHEP",
+    "muc_rui_ro": null,
+    "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 7A001)",
+    "nhom": "I.1.2",
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:90142000",
+    "van": "a87beca02bd45fea67c4233f592490b8a9307fa822b037286e085c0f3acbff4a"
+   },
+   {
+    "so_hieu": "88/2026/TT-BXD",
+    "slug": "88-2026-tt-bxd",
+    "ten": "Ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+    "tinh_trang": "CHUA_CO_HIEU_LUC",
+    "hieu_luc_tu": "2027-02-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "GIAY_PHEP",
+    "muc_rui_ro": null,
+    "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 7A002, 7A102)",
+    "nhom": "I.2",
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:90142000",
+    "van": "801c3c69008b1531cba3123940a8e583282d6b023247f1fffc484e1a22077e97"
+   },
+   {
+    "so_hieu": "88/2026/TT-BXD",
+    "slug": "88-2026-tt-bxd",
+    "ten": "Ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+    "tinh_trang": "CHUA_CO_HIEU_LUC",
+    "hieu_luc_tu": "2027-02-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "GIAY_PHEP",
+    "muc_rui_ro": null,
+    "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 7A003)",
+    "nhom": "I.3",
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:90142000",
+    "van": "1835f36166d7aec0be200377ea2fe761486f077fe088f9794c03530650f47867"
+   },
+   {
+    "so_hieu": "88/2026/TT-BXD",
+    "slug": "88-2026-tt-bxd",
+    "ten": "Ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+    "tinh_trang": "CHUA_CO_HIEU_LUC",
+    "hieu_luc_tu": "2027-02-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "GIAY_PHEP",
+    "muc_rui_ro": null,
+    "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 7A004, 7A104)",
+    "nhom": "I.4",
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:90142000",
+    "van": "21e3741fe4124e091c33e7635f11f60e8dbd499b727a3658fc0123dfc2795e0a"
+   },
+   {
+    "so_hieu": "88/2026/TT-BXD",
+    "slug": "88-2026-tt-bxd",
+    "ten": "Ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+    "tinh_trang": "CHUA_CO_HIEU_LUC",
+    "hieu_luc_tu": "2027-02-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "GIAY_PHEP",
+    "muc_rui_ro": null,
+    "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 7A005, 7A105)",
+    "nhom": "I.5",
+    "phu_luc": "Phụ lục",
+    "nut_bieu": "bieu:90142000",
+    "van": "b8152c22ceeabe0a0addf881106d848cda9af227baa7a6d0e86e8597ccd25859"
    }
   ],
   "90148011": [

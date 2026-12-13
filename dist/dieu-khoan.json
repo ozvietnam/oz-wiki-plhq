@@ -1,5 +1,5 @@
 {
- "phien_ban": "2026-12-10",
+ "phien_ban": "2026-12-13",
  "luoc_do_phien_ban": "1.7.0",
  "lop_du_lieu": "LUAT",
  "lop_du_lieu_khoi": {
@@ -10,15 +10,15 @@
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "canh_bao_tang_nhap": "Tầng TOM_TAT_NHAP được trích tự động bởi LLM (da_soat: false) — CHỈ dùng để định vị điều khoản, KHÔNG trích dẫn nguyên văn hay làm căn cứ pháp lý; chỉ dùng NGUYEN_VAN_NGUON_A để trích dẫn căn cứ.",
  "thong_ke": {
-  "so_van_ban_nguon_a": 764,
-  "so_dieu_khoan_nguon_a": 21705,
+  "so_van_ban_nguon_a": 770,
+  "so_dieu_khoan_nguon_a": 21735,
   "so_van_ban_tom_tat_nhap": 88,
   "so_dieu_khoan_tom_tat_nhap": 3684,
   "so_tep_doc_hieu": 91,
-  "so_tep_dieu_khoan_day_du": 757,
-  "so_tep_sua_doi_dieu": 179,
-  "so_tac_dong_dieu": 2425,
-  "so_dieu_co_lich_su_sua_doi": 1274,
+  "so_tep_dieu_khoan_day_du": 763,
+  "so_tep_sua_doi_dieu": 180,
+  "so_tac_dong_dieu": 2454,
+  "so_dieu_co_lich_su_sua_doi": 1288,
   "so_dong_loi": 0,
   "so_dong_rac_da_loc": 0
  },
@@ -67823,6 +67823,56 @@
      "trang_pdf": 2,
      "sha256_pdf": "dca1ab6a924613f3d5e288a581d2869343785a7ebf4704a0f9e031c1491584e3",
      "van": "926ce1daad1432116c3a00007ce50f1185b7c57e2bf2fd8cea5f00aaa5b11431",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "124/2026/VBHN-TT-BNNMT",
+   "slug": "124-2026-vbhn-tt-bnnmt",
+   "ten": "Ban hành Quy chuẩn kỹ thuật Quốc gia về Kiểm dịch và Bảo vệ thực vật",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": null,
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/124-vbhn-bnnmt.signed.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:124-2026-vbhn-tt-bnnmt:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Ban hành kèm theo Thông tư này các Quy chuẩn kỹ thuật quốc gia về lĩnh vực Kiểm dịch và Bảo vệ thực vật: 1.2 (được bãi bỏ) 2.3 (được bãi bỏ) 3. Quy chuẩn Kỹ thuật quốc gia về Quy trình kiểm dịch côn trùng có ích nhập khẩu trong khu cách ly kiểm dịch thực vật Ký hiệu: QCVN 01-16 : 2010/BNNPTNT. 4. Quy chuẩn Kỹ thuật quốc gia về Quy trình điều tra theo dõi sinh vật gây hại trên giống cây có múi nhập khẩu trong khu cách ly kiểm dịch thực vật Ký hiệu: QCVN 01-17 : 2010/BNNPTNT. 5.4 (được bãi bỏ) 6. Quy chuẩn Kỹ thuật quốc gia về Qui trình kỹ thuật xông hơi khử trùng Ký hiệu: QCVN 01-19 : 2010/BNNPTNT. Căn cứ Nghị định số 105/2022/NĐ-CP ngày 22 tháng 12 năm 2022 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nông nghiệp và Phát triển nông thôn; Theo đề nghị của Vụ trưởng Vụ Pháp chế, Vụ trưởng Vụ Tổ chức cán bộ, Cục trưởng Cục Bảo vệ thực vật, Cục trưởng Cục Trồng trọt, Cục trưởng Cục Chất lượng, Chế biến và Phát triển thị trường; Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành Thông tư bãi bỏ các thông tư do Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành.” Thông tư số 12/2025/TT-BNNMT có căn cứ ban hành như sau: “Căn cứ Luật Tổ chức Chính phủ ngày 18 tháng 2 năm 2025; Căn cứ Luật Tổ chức Chính quyền địa phương ngày 16 tháng 6 năm 2025; Căn cứ Nghị quyết số 190/2025/QH15 ngày 19 tháng 02 năm 2025 của Quốc hội quy định về xử lý một số vấn đề liên quan đến sắp xếp tổ chức bộ máy nhà nước; Căn cứ Nghị định số 131/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của Chính phủ quy định phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước của Bộ Nông nghiệp và Môi trường; Căn cứ Nghị định số 136/2025/NĐ-CP ngày 12 tháng 6 năm 2025 của Chính phủ quy định phân quyền, phân cấp trong lĩnh vực nông nghiệp và môi trường; Căn cứ Nghị định số 35/2025/NĐ-CP ngày 25 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nông nghiệp và Môi trường; Theo đề nghị của Cục trưởng Cục Trồng trọt và Bảo vệ thực vật; Bộ trưởng Bộ Nông nghiệp và Môi trường ban hành Thông tư quy định phân cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực trồng trọt và bảo vệ thực vật.” 2 Khoản này được bãi bỏ theo quy định tại khoản 2 Điều 2 Thông tư số 15/2023/TTBNNPTNT, có hiệu lực kể từ ngày 05 tháng 02 năm 2024. 3 Khoản này được bãi bỏ theo quy định tại khoản 2 Điều 2 Thông tư số 15/2023/TTBNNPTNT, có hiệu lực kể từ ngày 05 tháng 02 năm 2024. 4 Khoản này được bãi bỏ theo quy định tại khoản 2 Điều 2 Thông tư số 15/2023/TTBNNPTNT, có hiệu lực kể từ ngày 05 tháng 02 năm 2024. 7. Quy chuẩn Kỹ thuật quốc gia về Quy trình xây dựng danh mục dịch hại thuộc diện điều chỉnh Ký hiệu: QCVN 01-20 : 2010/BNNPTNT. 8. Quy chuẩn Kỹ thuật quốc gia về Phương pháp kiểm tra củ, quả xuất nhập khẩu và quá cảnh Ký hiệu: QCVN 01-21 : 2010/BNNPTNT. 9. Quy chuẩn kỹ thuật quốc gia về Phương pháp kiểm tra cây xuất nhập khẩu và quá cảnh Ký hiệu: QCVN 01-22 : 2010/BNNPTNT. 10. Quy chuẩn Kỹ thuật quốc gia về Phương pháp kiểm tra các loại hạt xuất nhập khẩu và quá cảnh Ký hiệu: QCVN 01-23 : 2010/BNNPTNT.",
+     "trang_pdf": 2,
+     "trang_dau": 2,
+     "trang_cuoi": 3,
+     "sha256_pdf": "089f52f3d0ab750d39bb76e45f860c64243a25b1c031ebff1b7073dbf36ff7b1",
+     "van": "538ce53c43b32c7b5df02d356c24b1dd185f4c9233cdb4a7aed156a4838752ab",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:124-2026-vbhn-tt-bnnmt:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Thông tư này có hiệu lực sau 6 tháng, kể từ ngày ký ban hành.5 Khoản 1, điểm a khoản 2 Điều 3 Thông tư số 15/2023/TT-BNNPTNT, có hiệu lực kể từ ngày 05 tháng 02 năm 2024 quy định như sau: “Điều 3. Điều khoản thi hành 1. Thông tư này có hiệu lực từ ngày 05 tháng 02 năm 2024. 2. Quy định chuyển tiếp: a) Thuốc bảo vệ thực vật đang thực hiện khảo nghiệm theo quy chuẩn kỹ thuật quốc gia quy định tại khoản 1 Điều 1 Thông tư số 55/2009/TT-BNNPTNT ngày 28/8/2009 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành quy chuẩn kỹ thuật quốc gia về bảo vệ và kiểm dịch thực vật; khoản 1, 2 Điều 1 Thông tư số 26/2010/TT-BNNPTNT ngày 27/4/2010 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành quy chuẩn kỹ thuật quốc gia về bảo vệ và kiểm dịch thực vật; khoản 1, 2 và 3 Điều 1 Thông tư số 71/2010/TT-BNNPTNT ngày 10/12/2010 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành quy chuẩn kỹ thuật quốc gia về bảo vệ và kiểm dịch thực vật; khoản 8, 9, 10, 11 và 12 Điều 1 Thông tư số 32/2013/TT-BNNPTNT ngày 14/6/2013 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành quy chuẩn kỹ thuật quốc gia về kiểm dịch và bảo vệ thực vật; khoản 2, 6, 12, 13, 16 và 20 Điều 1 Thông tư số 16/2014/TTBNNPTNT ngày 05/6/2014 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành quy chuẩn kỹ thuật quốc gia về kiểm dịch và bảo vệ thực vật trước ngày Thông tư này có hiệu lực thi hành thì tiếp tục thực hiện theo quy chuẩn kỹ thuật quốc gia quy định tại khoản 1 Điều 1 Thông tư số 55/2009/TT-BNNPTNT ngày 28/8/2009; khoản 1, 2 Điều 1 Thông tư số 26/2010/TT-BNNPTNT ngày 27/4/2010; khoản 1, 2 và 3 Điều 1 Thông tư số 71/2010/TT-BNNPTNT ngày 10/12/2010; khoản 8, 9, 10, 11 và 12 Điều 1 Thông tư số 32/2013/TT-BNNPTNT ngày 14/6/2013; khoản 2, 6, 12, 13, 16 và 20 Điều 1 Thông tư số 16/2014/TT-BNNPTNT ngày 05/6/2014. Kết quả khảo nghiệm thuốc bảo vệ thực vật thực hiện theo quy chuẩn kỹ thuật quốc gia này được sử dụng để đề nghị cấp Giấy chứng nhận đăng ký thuốc bảo vệ thực vật theo quy định.” Điều 30 Thông tư số 12/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025 quy định như sau: “Điều 30. Hiệu lực thi hành Thông tư này có hiệu lực kể từ ngày 01 tháng 7 năm 2025. 5",
+     "trang_pdf": 3,
+     "trang_dau": 3,
+     "trang_cuoi": 3,
+     "sha256_pdf": "089f52f3d0ab750d39bb76e45f860c64243a25b1c031ebff1b7073dbf36ff7b1",
+     "van": "ffe8974c9792649fe1de89b510adcb087a5ada28fcc31e7ba58cf1535c6e2014",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:124-2026-vbhn-tt-bnnmt:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Chánh Văn phòng Bộ, Vụ trưởng Vụ Khoa học và Công nghệ 6, Cục trưởng Cục Trồng trọt và Bảo vệ thực vật 7, Thủ trưởng các đơn vị và cá nhân có liên quan chịu trách nhiệm tổ chức thực hiện. Trong quá trình thực hiện, nếu có vấn đề vướng mắc, đề nghị các cơ quan, tổ chức, cá nhân kịp thời phản ánh về Bộ Nông nghiệp và Môi trường8 để Bộ nghiên cứu, sửa đổi, bổ sung./. QCVN 01-14 : 2010/BNNPTNT 9 (được bãi bỏ) QCVN 01-15 : 2010/BNNPTNT 10 (được bãi bỏ) Trong thời gian các quy định của Thông tư này có hiệu lực, quy định về thẩm quyền, trách nhiệm quản lý nhà nước, trình tự, thủ tục trong Thông tư này khác với các văn bản quy phạm pháp luật có liên quan thì thực hiện theo quy định tại Thông tư này.” 6 Cụm từ “Vụ Khoa học, Công nghệ và Môi trường” được thay thế bởi cụm từ “Vụ Khoa học và Công nghệ” theo quy định tại Điều 29 Thông tư số 12/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025. 7 Cụm từ “Cục Bảo vệ thực vật” được thay thế bởi cụm từ “Cục Trồng trọt và Bảo vệ thực vật” theo quy định tại Điều 29 Thông tư số 12/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025. 8 Cụm từ “Bộ Nông nghiệp và Phát triển nông thôn” được thay thế bởi cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại Điều 29 Thông tư số 12/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025. 9 QCVN này được bãi bỏ theo quy định tại khoản 2 Điều 2 Thông tư số 15/2023/TTBNNPTNT, có hiệu lực kể từ ngày 05 tháng 02 năm 2024. 10 QCVN này được bãi bỏ theo quy định tại khoản 2 Điều 2 Thông tư số 15/2023/TTBNNPTNT, có hiệu lực kể từ ngày 05 tháng 02 năm 2024. CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM QCVN 01-16 : 2010/BNNPTNT QUY CHUẨN KỸ THUẬT QUỐC GIA VỀ QUY TRÌNH KIỂM DỊCH CÔN TRÙNG CÓ ÍCH NHẬP KHẨU TRONG KHU CÁCH LY KIỂM DỊCH THỰC VẬT National technical regulation on phytosanitary procedure for imported beneficial insects in isolated quarantine area. Lời nói đầu QCVN 01-16 : 2010/BNNPTNT do Ban soạn thảo Quy chuẩn kỹ thuật quốc gia về kiểm dịch thực vật biên soạn. Cục Trồng trọt và Bảo vệ thực vật 11 trình duyệt, Bộ Nông nghiệp và Môi trường 12 ban hành tại Thông tư số 26/2010/TT-BNNPTNT ngày 27 tháng 4 năm 2010. Cụm từ “Cục Bảo vệ thực vật” được thay thế bởi cụm từ “Cục Trồng trọt và Bảo vệ thực vật” theo quy định tại Điều 29 Thông tư số 12/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025. 12 Cụm từ “Bộ Nông nghiệp và Phát triển nông thôn” được thay thế bởi cụm từ “Bộ Nông nghiệp và Môi trường” theo quy định tại Điều 29 Thông tư số 12/2025/TT-BNNMT, có hiệu lực kể từ ngày 01 tháng 7 năm 2025. 11 QUY CHUẨN KỸ THUẬT QUỐC GIA VỀ QUY TRÌNH KIỂM DỊCH CÔN TRÙNG CÓ ÍCH NHẬP KHẨU TRONG KHU CÁCH LY KIỂM DỊCH THỰC VẬT National technical regulation on phytosanitary procedure for imported beneficial insects in isolated quarantine area I. QUY ĐỊNH CHUNG 1.1. Phạm vi áp dụng Quy chuẩn này quy định việc kiểm tra côn trùng có ích do các tổ chức, cá nhân nhập khẩu phục vụ công tác bảo vệ và kiểm dịch thực vật trên phạm vi cả nước. 1.2. Giải thích từ ngữ Quy chuẩn này sử dụng các thuật ngữ và định nghĩa nêu trong TCVN 3937 : 2007 và các thuật ngữ và định nghĩa sau: 1.2.1. Côn trùng có ích Là những loài côn trùng có tác dụng điều hòa số lượng của sinh vật gây hại đối với tài nguyên thực vật hoặc sử dụng vào mục đích có lợi cho con người. 1.2.2. Chuyên tính Là loài côn trùng có ích chỉ phát triển trên một loài hoặc một dòng ký chủ (đơn thực). 1.2.3. Giấy phép kiểm dịch thực vật nhập khẩu Là văn bản pháp lý cho phép nhập khẩu một lô vật thể phù hợp với các yêu cầu về kiểm dịch thực vật theo qui định. 1.2.4. Khu cách ly kiểm dịch thực vật Là nơi gieo trồng thực vật, bảo quản sản phẩm thực vật hoặc nhân nuôi côn trùng có ích cách ly hoàn toàn với môi trường bên ngoài trong thời gian kiểm dịch. 1.2.5. Ký chủ Là sinh vật bị các sinh vật khác sử dụng làm thức ăn và nơi ở. 1.2.6. Lô hàng Số lượng của một loại hàng hóa có thể xác định bằng sự đồng nhất về thành phần, nguồn gốc ... tạo nên một phần của chuyến hàng. 1.2.7. Nhập khẩu côn trùng có ích Là du nhập loài côn trùng có ích vào trong nước nhằm đem lại lợi ích cho con người. 1.2.8. Tác nhân gây bệnh Là vi sinh vật ký sinh gây bệnh cho côn trùng. 1.2.9. Vòng đời Là thời gian phát triển cá thể của một loài côn trùng tính từ lúc trứng hay ấu trùng được đẻ ra cho đến lúc trưởng thành bắt đầu sinh sản để tạo ra thế hệ tiếp theo. 1.3. Tài liệu viện dẫn - Nghị định số 02/2007/NĐ-CP ngày 05/01/2007 của Chính phủ về Kiểm dịch thực vật. - Tiêu chuẩn Việt Nam TCVN 3937:2007: Kiểm dịch thực vật-Thuật ngữ và định nghĩa. II. QUY ĐỊNH KỸ THUẬT 2.1. Yêu cầu về khu cách ly kiểm dịch thực vật 2.1.1. Khu cách ly Đảm bảo không để côn trùng có ích lọt ra khỏi nơi lưu giữ để nuôi và kiểm tra. Yêu cầu cách ly phụ thuộc vào đặc điểm của côn trùng có ích. 2.1.2. Phòng nuôi, giữ Phòng nuôi, giữ côn trùng cần lắp đặt hệ thống cửa đôi màu đen và bố trí các bẫy ánh sáng phù hợp ở giữa ngăn cửa đôi. Cánh cửa, cửa sổ, hệ thống thông gió và hệ thống thoát nước phải được thiết kế chống côn trùng thoát ra. 2.2. Yêu cầu về độ thuần Côn trùng có ích nhập khẩu phải đảm bảo thuần khiết, không bị lẫn tạp, không có ký sinh bậc hai, không mang tác nhân gây bệnh. 2.3. Yêu cầu về khả năng chuyên tính Côn trùng có ích nhập khẩu phải đảm bảo chỉ phát triển trên một loài hoặc một dòng ký chủ (đơn thực). III. PHƯƠNG PHÁP VÀ TRÌNH TỰ KIỂM TRA 3.1. Kiểm tra độ thuần - Kiểm tra tất cả các côn trùng có ích nhập khẩu và loại bỏ các cá thể khác loại lẫn vào. - Kiểm tra thường xuyên các lồng nuôi, khi phát hiện côn trùng bị chết hoặc có hiện tượng bất thường thì tiến hành các phương pháp kiểm tra chuyên sâu cần thiết để xác định nguyên nhân. 3.2. Kiểm tra khả năng chuyên tính của côn trùng có ích nhập khẩu 3.2.1. Các loài côn trùng ăn thực vật Nuôi côn trùng với từng loại thức ăn riêng rẽ (bắt đầu từ loài thực vật mà côn trùng có ích được dự định sử dụng để phòng trừ đến các loài có họ hàng gần với loài thực vật đó, các cây trồng có giá trị kinh tế khác). Nếu côn trùng lựa chọn loại thức ăn nào thì tiếp tục nuôi côn trùng với loại thức ăn đó cho tới khi côn trùng hoàn thành vòng đời hoặc bị chết. 3.2.2. Các loài côn trùng bắt mồi, ký sinh và ký sinh giết vật chủ 3.2.2.1. Côn trùng bắt mồi Nuôi côn trùng bắt mồi với từng loại con mồi riêng rẽ (bắt đầu từ loài dịch hại mà loài côn trùng bắt mồi được dự định sử dụng để phòng trừ cho đến các loài có họ hàng gần với loài dịch hại đó, các côn trùng có ích bản địa). Nếu côn trùng bắt mồi lựa chọn loại con mồi nào thì tiếp tục nuôi bằng loại con mồi đó cho tới khi chúng hoàn thành vòng đời hoặc bị chết. 3.2.2.2. Ký sinh và ký sinh giết vật chủ Thả ký sinh hoặc ký sinh giết vật chủ vào các lồng có ký chủ (bắt đầu từ loài dịch hại mà loài ký sinh hoặc ký sinh giết vật chủ được dự định sử dụng để phòng trừ cho đến các loài có họ hàng gần với loài dịch hại đó, các côn trùng có ích bản địa). Nếu ký sinh hoặc ký sinh giết vật chủ lựa chọn ký chủ nào thì tiếp tục nuôi bằng loại ký chủ đó cho tới khi chúng hoàn thành vòng đời hoặc bị chết. 3.2.3. Thời gian kiểm tra Tiến hành kiểm tra côn trùng có ích cho đến khi chúng hoàn thành một vòng đời. IV. BÁO CÁO VÀ CÔNG BỐ KẾT QUẢ KIỂM TRA Kết quả theo dõi côn trùng có ích nhập khẩu trong khu cách ly kiểm dịch thực vật. Nếu côn trùng có ích nhập khẩu thuần khiết, chuyên tính, không mang ký sinh hoặc ký sinh bậc hai, không mang tác nhân gây bệnh thì cấp giấy chứng nhận kiểm dịch thực vật sau nhập khẩu cho lô hàng.",
+     "trang_pdf": 4,
+     "trang_dau": 4,
+     "trang_cuoi": 8,
+     "sha256_pdf": "089f52f3d0ab750d39bb76e45f860c64243a25b1c031ebff1b7073dbf36ff7b1",
+     "van": "8107b174d12b3937d6da9136fa1cc007eef06bf7c38799fbb3b3d89118c32328",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -170166,6 +170216,38 @@
    ]
   },
   {
+   "so_hieu": "3316/QĐ-BCT",
+   "slug": "3316-qd-bct-2026",
+   "ten": "Không rà soát việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm nhôm có xuất xứ từ Cộng hòa nhân dân Trung Hoa",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2026-12-10",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD%203316%20QD-BCT%20khong%20ra%20soat%2010_12_2026.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:3316-qd-bct-2026:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Không rà soát việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm nhôm được quy định cụ thể tại Quyết định số 2531/QD-BCT ngày 23 tháng 9 năm 2024 theo đề nghị của Công ty Guangdong Golden Aluminum Co., Ltd.",
+     "trang_pdf": 1,
+     "van": "824a44260e2695b1a5d339fc38724223619efd8f73ba510aa5c1d84cedf8d641",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:3316-qd-bct-2026:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Quyết định này có hiệu lực kế từ ngày ban hành. \"Điều 3. Chánh Văn phòng Bộ, Cục trưởng Cục Phòng vệ thương mại và Công ty Guangdong Golden Aluminum Co., Ltd chịu trách nhiệm thi hành Quyết định nh”",
+     "trang_pdf": 2,
+     "van": "9a3916ba1e4254fa524a929c8161320e3ff66fff8ebfd29de33e1d2354e18f5c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "3318/QĐ-BTC",
    "slug": "3318-qd-btc-2026",
    "ten": "Công bố danh mục 133 thủ tục hành chính trong lĩnh vực hải quan thực hiện không phụ thuộc vào địa giới hành chính",
@@ -170201,6 +170283,56 @@
      "noi_dung": "Điều 3. Chanh Van phong BO, Cục trưởng Cục Công nghệ thông tin và chuyển đổi số, Thủ trưởng các đơn vị thuộc Bộ và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này. l2",
      "trang_pdf": 1,
      "van": "71335eeab8878b5f07ad2989c7de2779c2a384f7159e8bd00ca14b6cccbab7e6",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "3334/QĐ-BCT",
+   "slug": "3334-qd-bct-2026",
+   "ten": "Điều tra áp dụng biện pháp chống bán phá giá đối với một số sản phẩm polyethylene terephthalate (PET) có xuất xứ từ Cộng hòa nhân dân Trung Hoa",
+   "tinh_trang": "CON_HIEU_LUC",
+   "hieu_luc_tu": "2026-12-11",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD%203334_BCT_%20dieu%20tra%20CBPG%20hat%20PET_11_12_2026.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:3334-qd-bct-2026:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Điều tra áp dụng biện pháp chống bán phá giá đối với một số sản phẩm polyethylene terephthalate (PET) có xuất xứ từ Cộng hòa nhân dân Trung Hoa được phân loại theo các mã HS 3907.61.00 (mã vụ việc: AD26) với nội dung chỉ tiết nêu tại Thông báo kèm theo Quyết định này.",
+     "trang_pdf": 1,
+     "van": "7a434e90d563bc82edee16461a9a812953bdac78de5d659d687581a65fd1f124",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:3334-qd-bct-2026:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Trình tự, thủ tục điều tra thực hiện theo quy định pháp luật về phòng vệ thương mại của Việt Nam.",
+     "trang_pdf": 1,
+     "van": "0686b052f14cb0c2d46b4face728fc432daf11db57f6d314f7c6f0b6821398c4",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:3334-qd-bct-2026:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Quyết định này có hiệu lực thi hành kể từ ngày ban hành. 2",
+     "sha256_pdf": "4289a843c6ca59048facc90996bb2380bb5c89e592e5db6ebffd2708b351ac52",
+     "van": "5d6ad6312e698143eff07492c8331bffe12de3d1710c57886ff698c89c8b3847",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:3334-qd-bct-2026:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Chánh Văn phòng Bộ, Cục trưởng Cục Phòng vệ thương mại và Thủ trưởng các đơn vị, các bên liên quan chịu trách nhiệm thi hành Quyết định này./. xi",
+     "trang_pdf": 2,
+     "van": "1cc25f47e3bad8aa638c1ec229d7f97b8e763e14f94ad77c8c39709809331275",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }
@@ -194204,7 +194336,7 @@
    "so_hieu": "396/2026/NĐ-CP",
    "slug": "396-2026-nd-cp",
    "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 06/2022/NĐ-CP ngày 07 tháng 01 năm 2022 của Chính phủ quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn, được sửa đổi, bổ sung bởi Nghị định số 119/2025/NĐ-CP, Nghị định số 83/2026/NĐ-CP và Nghị định số 112/2026/NĐ-CP",
-   "tinh_trang": "CHUA_CO_HIEU_LUC",
+   "tinh_trang": "CON_HIEU_LUC",
    "hieu_luc_tu": "2026-12-12",
    "het_hieu_luc_tu": null,
    "hieu_luc_da_doi_chieu": true,
@@ -203445,6 +203577,175 @@
    ]
   },
   {
+   "so_hieu": "437/2026/NĐ-CP",
+   "slug": "437-2026-nd-cp",
+   "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 46/2020/NĐ-CP ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan",
+   "tinh_trang": "CHUA_CO_HIEU_LUC",
+   "hieu_luc_tu": "2027-03-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/437_2026_ndcp_08122026-signed.signed.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:437-2026-nd-cp:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Bồ sung khoản 8 Điều 6 “8, Việc khai thác, kết nối, chia sẻ, tái sử dụng dữ liệu có liên quan đến Nghị định này giữa Hệ thống ACTS, các cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành và các hệ thống thông tin có liên quan được thực hiện theo quy định của pháp luật và điều ước quốc tế mà Việt Nam là thành viên, bảo đảm phù hợp với chức năng, thiết kế và khả năng kỹ thuật của các hệ thống thông tin”.",
+     "trang_pdf": 1,
+     "van": "3df47b53fcb145e470fcc1e5ab6cc3201e76be7cc3ca7b58befd28e8facade40",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:437-2026-nd-cp:d:2:k:2",
+     "dieu": 2,
+     "noi_dung": "2. Sửa đổi, bỗ sung thông tin đăng ký tài khoản người sử dụng: a) Đối với các chỉ tiêu thông tin liên quan đến tài khoản người dùng cá nhân của doanh nghiệp trên Hệ thống ACTS (bao gồm họ tên, số điện thoại, địa chỉ, mã bưu điện, tên quốc gia, mật khẩu, địa chỉ thư điện tử): Người sử dụng đăng nhập vào cổng thông tin điện tử hải quan, thực hiện cập nhật thông tin sửa đổi, bổ sung thông qua Hệ thống ACTS. b) Đôi với yêu câu sửa đôi, bô sung các chỉ tiêu thông tin khác liên quan đên người sử dụng: Người sử dụng gửi hồ sơ đến Cục Hải quan thông qua một : trong các cách thức sau: qua Công dịch vụ công quốc gia, qua Hệ thống cung cấp dịch vụ công trực tuyến, gửi trực tiếp hoặc qua dịch vụ bưu chính. Hồ sơ bao gồm: 01 ban chính văn bản dé nghị sửa đổi, bỗ sung thông tin người sử dụng theo mau do Bộ Tài chính ban hành; 01 bản chụp tài liệu chứng minh nội dung thay đổi thông tin trong trường hợp cơ quan hải quan không khai thác được thông tin hoặc thông tin khai thác được không đầy đủ, không chính xác. Trong thời gian 03 ngày làm việc kể từ ngày nhận được đề nghị sửa đổi, b6 sung, cơ quan hải quan kiểm tra nội dung yêu cầu sửa đổi, bổ sung thông tin của người sử dụng, chủ động khai thác, sử dụng thông tin đã có trong cơ sở dữ liệu quốc gia về dân cư, cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp để xác minh thông tin và phản hồi kết quả cho người sử dụng qua hệ thống tương ứng hoặc bằng văn bản: Trường hợp không khai thác được thông tin hoặc thông tin khai thác được không đầy đủ, không chính xác thì cơ quan hải quan yêu cầu doanh nghiệp nộp bản chụp tài liệu chứng minh nội dung thay đổi thông tin để giải quyết thủ tục hành chính. Trường hợp hồ sơ chưa đầy đủ, chưa chính xác theo quy định, cơ quan hải quan gửi yêu cầu bổ sung, hoàn thiện hồ sơ tới người sử dụng. Người sử dụng có trách nhiệm bổ sung, hoàn thiện hồ sơ trong thời hạn 05 ngày làm việc kể từ ngày nhận được yêu cầu của cơ quan hải quan. Trường hợp thông tin cung cấp đầy đủ, phù hợp, cơ quan hải quan chấp nhận yêu cầu sửa đổi, bổ sung của người sử dụng và cập nhật thông qua Hệ thống ACTS. Trường hợp từ chối thông tin sửa đổi, bổ sung của người sử dụng, cơ quan hải quan thông báo rõ lý do từ chôi tới người sử dụng.",
+     "khoan": 2,
+     "sha256_pdf": "3f0a46dee8bfdd0a9a7e3757ff5a684bb8f31a1a1d1c56e4ea282151551c8659",
+     "van": "c647ddcfcf3b2b0ab3d324b1b0b0b7dd09f3b0e7d51fe1c037da62de6a3aaf84",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:437-2026-nd-cp:d:2:k:3",
+     "dieu": 2,
+     "noi_dung": "3. Hủy hiệu lực tài khoản người sử dụng: Người sử dụng gửi Đề nghị hủy tài khoản người sử dụng theo mẫu do Bộ Tài chính ban hành đến Cục Hải quan thông qua một trong các cách thức sau: qua Cổng dịch vụ công quốc gia, qua Hệ thống cung cấp dịch vụ công trực tuyến, gửi trực tiếp hoặc qua dịch vụ bưu chính. Trong thời gian 03 ngày làm việc kể từ khi nhận được dé nghị hủy, cơ quan hải quan kiểm tra nội dung theo đề nghị của người sử dụng, chủ động khai thác, sử dụng thông tin đã có trong cơ sở dữ liệu quốc gia về dân cư, cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp dé xác minh thông tin và phản hồi kết quả cho người sử dụng qua hệ thống tương ứng hoặc bằng văn bản: Trường hợp hồ sơ chưa đầy đủ, chưa chính xác theo quy định, cơ quan hải quan gửi yêu cầu bé sung, hoàn thiện hồ sơ tới người sử dụng. Người sử dụng có trách nhiệm bổ sung, hoàn thiện hồ sơ trong thời hạn 05 ngày làm việc ké từ ngày nhận được yêu cầu của cơ quan hải quan. Trường hợp thông tin cung cấp đầy đủ, phù hợp, cơ quan hải quan chấp nhận yêu cầu hủy hiệu lực tài khoản người sử dụng và cập nhật lên Hệ thống ACTS. Trường hợp từ chối thông tin đề nghị của người sử dụng, cơ quan hải quan thông báo rõ lý do từ chôi tới người sử dụng”.",
+     "khoan": 3,
+     "sha256_pdf": "3f0a46dee8bfdd0a9a7e3757ff5a684bb8f31a1a1d1c56e4ea282151551c8659",
+     "van": "949b6445b275926275b78e34a7494419dba869aafe96fc10c51cf10df1f80265",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:437-2026-nd-cp:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Sửa đổi, bồ sung một số khoản, điểm của Điều 34 1. Sửa đổi, bỗổ sung khoản 1 như sau: “1. Trách nhiệm của doanh nghiệp Doanh nghiệp đối chiếu với các điều kiện quy định tại Điều 32 Nghị định này, gửi hồ sơ đến Cục Hải quan thông qua một trong các cách thức sau: qua Cổng dịch vụ công quốc gia, qua Hệ thống cung cấp dịch vụ công trực tuyến, gửi trực tiếp hoặc qua dịch vụ bưu chính, hồ sơ bao gồm: a) Văn bản đề nghị theo mẫu do Bộ Tài chính ban hành: 01 bản chính; b) Báo cáo tài chính đã được kiểm toán trong 02 năm tài chính liên tục, gần nhất: 01 bản chụp; c) Báo cáo kiểm toán trong 02 năm tài chính liên tục, gần nhất: 01 bản chụp”. 2. Sửa đôi, bô sung điêm a khoản 2 như sau: “a) Kiểm tra hồ sơ đề nghị công nhận doanh nghiệp quá cảnh được ưu tiên Trên cơ sở hồ sơ do doanh nghiệp nộp, thông tin khai thác từ Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp và thông tin thu thập được, Cục Hải quan kiểm tra tính đầy đủ, hợp pháp, hợp lệ của hồ sơ; đối chiêu thông tin, kiểm tra niêm phong đặc biệt (đối với trường hợp doanh nghiệp sử dụng niêm phong đặc biệt) do doanh nghiệp cung cấp với các điều kiện áp dụng chế độ ưu tiên quy định tại Điều 32 Nghị định này. Trường hợp doanh nghiệp không đáp ứng các điều kiện để được áp dụng chế độ ưu tiên theo quy định, trong thời hạn 03 ngày làm việc ké từ ngày nhận đủ hồ sơ đề nghị, Cục Hải quan có văn bản trả lời doanh nghiệp, nêu rõ lý do không đáp ứng. Trường hợp doanh nghiệp đáp ứng các điều kiện áp dụng chế độ ưu tiên theo quy định, trong thời hạn 03 ngày làm việc ké từ ngày nhận đủ hồ sơ đề nghị, Cục Hải quan có văn bản thông báo về kế hoạch kiểm tra thực tế cho doanh nghiệp. Cục Hải quan thực hiện kiểm tra thực tế tại doanh nghiệp sau 10 ngày làm việc ké từ ngày gửi văn bản thông báo cho doanh nghiệp”.",
+     "sha256_pdf": "3f0a46dee8bfdd0a9a7e3757ff5a684bb8f31a1a1d1c56e4ea282151551c8659",
+     "van": "abe8fb4588cefa88335a0d811d776fc001545a2b67eb5c02ed1fa746fb0f18eb",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:437-2026-nd-cp:d:4",
+     "dieu": 4,
+     "noi_dung": "Điều 4. Sửa déi, bỗ sung khoản 3 Điều 35 “3. Trách nhiệm của doanh nghiệp quá cảnh được ưu tiên: a) Thông báo cho Cục Hải quan theo mẫu do Bộ Tài chính ban hành về các điều kiện mà doanh nghiệp không còn đáp ứng theo quy định tại Điều 32 Nghị định này thông qua một trong các cách thức sau: qua Công dịch vu công quốc gia, qua Hệ thống cung cấp dịch vụ công trực tuyến, gửi trực tiếp hoặc qua dịch vụ bưu chính. b) Thông báo cho Cục Hải quan theo mẫu do Bộ Tài chính ban hành và gửi các chứng từ chứng minh đã khắc phục các điều kiện không đáp ứng chế độ ưu tiên, trong thời hạn quy định tại điểm a khoản 2 Điều này thông qua một trong các cách thức sau: qua Công dịch vụ công quốc gia, qua Hệ thống cung cấp dịch vụ công trực tuyên, gửi trực tiếp hoặc qua dịch vụ bưu chính. c) Gửi đơn theo mẫu do Bộ Tài chính ban hành cho Cục Hải quan trong trường hợp đề nghị từ bỏ chế độ ưu tiên thông qua một trong các cách thức sau: qua Cong dịch vụ công quốc gia, qua Hệ thống cung cấp dịch vụ công trực tuyến, gửi trực tiếp hoặc qua dịch vụ bưu chính. d) Thông báo và gửi chứng từ chứng minh đã thực hiện xong quyết định xử phạt vi phạm hành chính của cơ quan hải quan quy định tại điểm b khoản 1 Điều này cho Cục Hải quan trong thời hạn quy định tại điểm b khoản 2 Điều này thông qua một trong các cách thức sau: qua Cổng dịch vụ công quốc gia, qua Hệ thống cung cấp dịch vụ công trực tuyến, gửi trực tiếp hoặc qua dịch vụ bưu chính”.",
+     "sha256_pdf": "3f0a46dee8bfdd0a9a7e3757ff5a684bb8f31a1a1d1c56e4ea282151551c8659",
+     "van": "b365cea6afda1b89a62df8ab84f40f53c4d411cfd05fb48d73ebd3fcbd9ca4b2",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:437-2026-nd-cp:d:5:k:2",
+     "dieu": 5,
+     "noi_dung": "2. Thay thé cum từ “Chi cục Hải quan” tại khoản 4 Điều 6 bằng cụm từ sa? “Hải quan cửa khau/ngoai cửa khâu”; tại điểm b, điểm c, điểm d khoản 3 Điều 17 bang cụm từ “Hải quan noi hàng hóa quá cảnh”; tại điêm b, điêm d khoản 4 Điêu 17 bang cụm từ “Hải quan điêm đích”;",
+     "khoan": 2,
+     "sha256_pdf": "3f0a46dee8bfdd0a9a7e3757ff5a684bb8f31a1a1d1c56e4ea282151551c8659",
+     "van": "e4d19cc3d9743cfd087945607682c5ea71bb21bc3fff6fc8e5efade67fc4ff8a",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:437-2026-nd-cp:d:5:k:3",
+     "dieu": 5,
+     "noi_dung": "3. Thay thé cum từ “Chi cục Hải quan cửa khẩu” tại điểm a, điểm b, điểm c, điểm d, điểm đ khoản 1 Điều 7, khoản 4, khoản 5 Điều 8, khoản 3, khoản 4 Điều 9, điểm c khoản 1 Điều 11, điểm a khoản 2, khoản 3, khoản 4 Điều 12, điểm a khoản 2, khoản 3, khoản 4 Điều 13 bằng cụm từ “Hải quan cửa khẩu”; 2 s.3",
+     "khoan": 3,
+     "sha256_pdf": "3f0a46dee8bfdd0a9a7e3757ff5a684bb8f31a1a1d1c56e4ea282151551c8659",
+     "van": "6ad8948b6323684630849a34709a418ab93260358da741c87a30d5121b5f49fd",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:437-2026-nd-cp:d:5:k:4",
+     "dieu": 5,
+     "noi_dung": "4. Thay thế cụm từ “Chỉ cục Hải quan ngoài cửa khâu tại điểm a, diém b khoản | Điêu 7, khoản 3, khoản 4 Điêu 8, khoản 4, khoản 5 Điêu 12 bang cum từ “Hải quan ngoài cửa khâu”;",
+     "khoan": 4,
+     "sha256_pdf": "3f0a46dee8bfdd0a9a7e3757ff5a684bb8f31a1a1d1c56e4ea282151551c8659",
+     "van": "f70e2c2bcff17c93ffc3f7d8df0186b5e9f5bb74427932fa1398e012c84f037c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:437-2026-nd-cp:d:5:k:5",
+     "dieu": 5,
+     "noi_dung": "5. Thay thé cum từ “Chi cục Hải quan quá cảnh” tại khoản 4, điểm b khoản 4 Điêu 8, khoản 4 Điêu 9, khoản 4 Điêu 12, điểm a khoản 2, khoản 3, khoản 4 Điêu 13, khoản 3 Điêu 17 băng cụm từ “Hải quan nơi hàng hóa quá cảnh”;",
+     "khoan": 5,
+     "sha256_pdf": "3f0a46dee8bfdd0a9a7e3757ff5a684bb8f31a1a1d1c56e4ea282151551c8659",
+     "van": "726a7777881c70cb41b31764a5c323f74db78189f6083b76a5e6ce20eba85ffa",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:437-2026-nd-cp:d:5:k:6",
+     "dieu": 5,
+     "noi_dung": "6. Thay thế cụm từ “Chi cục Hải quan điểm di” tại khoản 3, điểm b khoản 4, khoản 5 Điêu 8, khoan 3 Điêu 9, điêm a, điêm b khoản 1, khoản 3 Điêu 10, khoản 3, diém a, điêm b, điêm c khoản 3 Điêu 11 băng cụm từ “Hải quan điểm đi”;",
+     "khoan": 6,
+     "sha256_pdf": "3f0a46dee8bfdd0a9a7e3757ff5a684bb8f31a1a1d1c56e4ea282151551c8659",
+     "van": "07163aa933a04c04cb3fb1fc615452f8969c11570f200dff1416c6d21f05dca1",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:437-2026-nd-cp:d:5:k:7",
+     "dieu": 5,
+     "noi_dung": "7. Thay thế cụm từ “Chi cục Hải quan điểm đích” tại điểm a khoản 2, khoản 3, khoản 5 Điêu 12 bang cum từ “Hải quan diém đích”;",
+     "khoan": 7,
+     "sha256_pdf": "3f0a46dee8bfdd0a9a7e3757ff5a684bb8f31a1a1d1c56e4ea282151551c8659",
+     "van": "b6dadb2c5ea8f9f90f95fce30ce36ee15928c7e3f6ce0b118966f52e8137b641",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:437-2026-nd-cp:d:5:k:8",
+     "dieu": 5,
+     "noi_dung": "8. Thay thế cụm từ “Tổng cục trưởng Tổng cục Hải quan” tại điểm b khoản 2 Điêu 34, diém a khoản 2, khoản 4, khoản 5 Điêu 35 bang cụm từ “Cục trưởng Cục Hải quan”;",
+     "khoan": 8,
+     "sha256_pdf": "3f0a46dee8bfdd0a9a7e3757ff5a684bb8f31a1a1d1c56e4ea282151551c8659",
+     "van": "69292017a85b9b7d5bf5c92cf8e009f0282399fa9c93fa7b525064171ccb6b6c",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:437-2026-nd-cp:d:5:k:9",
+     "dieu": 5,
+     "noi_dung": "9. Thay thế cụm từ “Chi cục trưởng Chi cục Hải quan” tại khoản 4 Điều 6, điểm a khoản 1, diém a khoản 2 Điêu 27, điểm b khoản 5 Điêu 32, diém b khoản 1, điểm c khoản 2 Điêu 35 băng cụm từ “Truong Hải quan cửa khâu/ngoài cửa khâu”; : 10. Thay thế cụm từ “Chi cục trưởng” tại điểm Cc khoan 3, diém b khoan 4 Diéu 8, diém b khoan 3 Điêu 12, diém b khoản 3 Điêu 13, diém d khoản 3, diém d khoản 4 Điêu 17 băng cụm từ “Trưởng”;",
+     "khoan": 9,
+     "sha256_pdf": "3f0a46dee8bfdd0a9a7e3757ff5a684bb8f31a1a1d1c56e4ea282151551c8659",
+     "van": "56a661a68ea26ba9a8729aa09329f9857171cb13f46a739182dc1a8e714fdecf",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:437-2026-nd-cp:d:5:k:11",
+     "dieu": 5,
+     "noi_dung": "11. Thay thế cụm từ “Bộ Giao thông vận tải” tại khoản 2 Điều 39 bằng cụm từ “Bộ Xây dựng”.",
+     "khoan": 11,
+     "sha256_pdf": "3f0a46dee8bfdd0a9a7e3757ff5a684bb8f31a1a1d1c56e4ea282151551c8659",
+     "van": "1418ffae5f945264904e83f12bdbe41a9ebd197da84160c053e3e4ed7ba928e8",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:437-2026-nd-cp:d:6",
+     "dieu": 6,
+     "noi_dung": "Điều 6. Điều khoản thi hành Nghị định này có hiệu lực thi hành từ ngày 01 tháng 03 năm 2027.",
+     "trang_pdf": 6,
+     "van": "4d18092f8be5ca45fec3efcfc41613a2acee1423457985f46a82f780497d51c4",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:437-2026-nd-cp:d:7",
+     "dieu": 7,
+     "noi_dung": "Điều 7. Điều khoản chuyén tiếp Đối với hồ sơ đăng ký, sửa đổi, bổ sung, hủy hiệu lực tài khoản người sử dụng Hệ thống ACTS; hồ sơ công nhận doanh nghiệp quá cảnh được ưu tiên đã được cơ quan hải quan tiếp nhận trước thời điểm Nghị định này có hiệu lực nhưng chưa được giải quyết xong thì tổ chức, cá nhân được sử dụng hồ sơ đã nộp và kết quả các bước đã hoàn thành để thực hiện tiếp các bước trong quy trình thủ tục hành chính tương ứng và đảm bảo thời hạn xử lý hồ sơ theo quy định tại Nghị định này. Ni nhận: S TM. CHÍNH PHỦ - Ban Bí thư Trung ương Đảng; ” ˆ - Ủy ban Thường vụ Quốc hội; _— ET. THU TUONG - Thủ tướng, các Phó Thủ tướng Chính phủ; - Các bộ, cơ quan ngang bộ; - HĐND, UBND các tỉnh, thành phố; - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Chủ tịch nước; - Hội đồng Dân tộc và các Ủy ban của Quốc hội; - Văn phòng Quốc hội, - Tòa án nhân dân tối cao; - Viện kiểm sát nhân dân tối cao; - Kiểm toán nhà nước; - Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam; - Cơ quan trung ương của các tổ chức chính trị - xã hội; - VPCP: BTCN, các PCN, Trợ lý TTg, các Vụ, Cục, Công báo; - Lưu: VT, KTTH (2b). 45",
+     "sha256_pdf": "3f0a46dee8bfdd0a9a7e3757ff5a684bb8f31a1a1d1c56e4ea282151551c8659",
+     "van": "75eb2a0bdc69ad57ec77af6558d26c3d70363c48f82aab4312d24b3dac267bc3",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "438/TCHQ-TXNK",
    "slug": "438-tchq-txnk-2025",
    "ten": "Về việc thực hiện Quyết định 143/QĐ-BCT của Bộ Công Thương (áp dụng biện pháp chống bán phá giá chính thức đối với một số sản phẩm cáp thép dự ứng lực có xuất xứ từ Ma-lai-xi-a, Vương quốc Thái Lan và Cộng hòa nhân dân Trung Hoa)",
@@ -205902,8 +206203,66 @@
      "noi_dung": "Điều 6. Quy định về hàng hóa quá cảnh thông qua Hệ thống ACTS 1. Hàng hóa quá cảnh thông qua Hệ thống ACTS xuất phát từ Việt Nam, quá cảnh qua các nước thành viên ASEAN khác phải tuân thủ chính sách quản lý đôi với hàng hóa quá cảnh của nước quá cảnh. 2. Hàng hóa quá cảnh thông qua Hệ thống ACTS qua các nước thành viên ASEAN khác và nhập khẩu vào Việt Nam phải tuân thủ chính sách quan lý đối với hàng hóa quá cảnh của các nước thành viên khác và chính sách quản lý đối với hàng hóa nhập khẩu của pháp luật có liên quan của Việt Nam. 3. Hàng hóa quá cảnh thông qua Hệ thống ACTS qua Việt Nam phải tuân thú chính sách quan lý đối với hàng hóa quá cảnh theo quy định của pháp luật có liên quan. 4. Chi cục trưởng Chi cục hải quan căn cứ kết quả phân luồng của Hệ thống ACTS và các thông tin liên quan đến hàng hóa quá cảnh (nêu có) dé quyết định kiểm tra hồ sơ hải quan và/hoặc kiểm tra thực tế hàng hóa. Việc kiểm tra thực tế hàng hóa được thực hiện bằng máy móc, thiết bị kỹ thuật, trường hợp Chi cục hải quan chưa được trang bị máy móc, thiết bị kỹ thuật hoặc việc kiểm tra bằng máy móc, thiết bị kỹ thuật chưa đủ cơ sở xác định được thực tế hàng hóa hoặc hàng hóa có dau hiệu vi phạm pháp luật thì công chức hải quan trực tiếp thực hiện kiểm tra thực tế. 5. Việc thu phí, lệ phí tại Việt Nam đối với hàng hóa quá cảnh thông qua Hệ thống ACTS thực hiện theo quy định của pháp luật về phí, lệ phí. 6. Hàng hóa quá cảnh thông qua Hệ thống ACTS qua lãnh thổ Việt Nam chuyển tiêu thụ nội địa tại Việt Nam thì thực hiện thủ tục chuyển tiêu thụ nội địa theo quy định hiện hành của pháp luật về hải quan. 7. Thời hạn thực hiện thủ tục hải quan đối với hàng hóa quá cảnh thông qua Hệ thống ACTS thực hiện theo quy định tại Điều 23 Luật Hải quan.",
      "sha256_pdf": "93c6847ae0ddd8f257dc677a3b754ce384c7f2e98afcbd6d5656d4d6e6583091",
      "van": "747a1d560fe6c4f1144e4e6c90222403bc41953c1534e86e5bab32813b761ea6",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "BO_SUNG",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:1",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:6",
+       "van_dieu_nguon": "3df47b53fcb145e470fcc1e5ab6cc3201e76be7cc3ca7b58befd28e8facade40",
+       "dieu_nguon": 1,
+       "khoan_nguon": null,
+       "khoan_dich": "8",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 1 437/2026/NĐ-CP",
+       "trich_yeu": "Điều 1. Bồ sung khoản 8 Điều 6",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      },
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:2",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:6",
+       "van_dieu_nguon": "e4d19cc3d9743cfd087945607682c5ea71bb21bc3fff6fc8e5efade67fc4ff8a",
+       "dieu_nguon": 5,
+       "khoan_nguon": 2,
+       "khoan_dich": "4",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 2 437/2026/NĐ-CP",
+       "trich_yeu": "2. Thay thé cum từ “Chi cục Hải quan” tại khoản 4 Điều 6 bằng cụm từ sa? “Hải quan cửa khau/ngoai cửa khâu”; tại điểm b, điểm c, điểm d khoản 3 Điều 17 bang cụm từ “Hải quan noi hà",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      },
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:9",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:6",
+       "van_dieu_nguon": "56a661a68ea26ba9a8729aa09329f9857171cb13f46a739182dc1a8e714fdecf",
+       "dieu_nguon": 5,
+       "khoan_nguon": 9,
+       "khoan_dich": "4",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 9 437/2026/NĐ-CP",
+       "trich_yeu": "9. Thay thế cụm từ “Chi cục trưởng Chi cục Hải quan” tại khoản 4 Điều 6, điểm a khoản 1, diém a khoản 2 Điêu 27, điểm b khoản 5 Điêu 32, diém b khoản 1, điểm c khoản 2 Điêu 35 băng",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:46-2020-nd-cp:d:7",
@@ -205911,8 +206270,28 @@
      "noi_dung": "Điều 7. Địa điểm thực hiện thủ tục hải quan 1. Thủ tục hải quan đối với hàng hóa quá cảnh thông qua Hệ thống ACTS được thực hiện tại: a) Chi cục hải quan cửa khâu nhập đầu tiên, Chi cục hải quan ngoài cửa khẩu đối với hàng hóa quá cảnh qua các nước thành viên ASEAN và nhập khẩu vào Việt Nam. Trường hợp hàng hóa quá cảnh qua các nước thành viên ASEAN và nhập khâu vào Việt Nam thuộc danh mục hàng hóa nhập khẩu phải làm thủ tục tại cửa khẩu nhập theo quy định của Thủ tướng Chính phủ, thủ tục hải quan đối với hàng hóa quá cảnh thông qua Hệ thống ACTS kết thúc tại Chỉ cục hải quan cửa khẩu nhập đầu tiên; b) Chỉ cục hải quan ngoài cửa khẩu, Chi cục hải quan cửa khẩu xuất đối với hàng hóa xuất phát từ Việt Nam quá cảnh qua các nước thành viên ASEAN khác; c) Chỉ cục hải quan cửa khẩu nhập đầu tiên đối với hàng hóa quá cảnh từ các nước ngoài ASEAN qua lãnh thé Việt Nam đến các nước thành viên ASEAN; d) Chi cục hải quan cửa khẩu nhập đầu tiên và Chi cục hải quan cửa khẩu xuất cuối cùng đối với hàng hóa quá cảnh từ các nước thành viên ASEAN qua lãnh thô Việt Nam đến các nước thành viên ASEAN khác; đ) Chi cục hải quan cửa khẩu nhập đầu tiên đối với hàng hóa quá cảnh từ các nước thành viên ASEAN qua lãnh thé Việt Nam để tiếp tục vận chuyên đến các nước ngoài ASEAN. Thủ tục quá cảnh hàng hóa thông qua Hệ thông ACTS kết thúc tại cửa khâu nhập. Thủ tục hải quan để vận chuyển tiếp hàng hóa quá cảnh đến các nước ngoài ASEAN được thực hiện thủ tục hải quan đối với hàng hóa quá cảnh theo quy định của pháp luật hiện hành của Việt Nam. 2. Hàng hóa quá cảnh thông qua Hệ thống ACTS chỉ được đưa từ Việt Nam đến các nước thành viên ASEAN hoặc đưa từ các nước thành viên ASEAN vào Việt Nam qua các cửa khâu quôc tế: Cầu Treo (Hà Tĩnh), Lao Bảo (Quảng Trị), Mộc Bài (Tây Ninh). Chương II",
      "sha256_pdf": "93c6847ae0ddd8f257dc677a3b754ce384c7f2e98afcbd6d5656d4d6e6583091",
      "van": "84fe16a561b405987bb783d5d4fc8b12d6f6cfbedc4d6814c3ad9255bae275f9",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:3",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:7",
+       "van_dieu_nguon": "6ad8948b6323684630849a34709a418ab93260358da741c87a30d5121b5f49fd",
+       "dieu_nguon": 5,
+       "khoan_nguon": 3,
+       "khoan_dich": "1",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 3 437/2026/NĐ-CP",
+       "trich_yeu": "3. Thay thé cum từ “Chi cục Hải quan cửa khẩu” tại điểm a, điểm b, điểm c, điểm d, điểm đ khoản 1 Điều 7, khoản 4, khoản 5 Điều 8, khoản 3, khoản 4 Điều 9, điểm c khoản 1 Điều 11, ",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:46-2020-nd-cp:d:8",
@@ -205920,8 +206299,66 @@
      "noi_dung": "Điều 8. Thủ tục hải quan đối với hàng hóa xuất phát từ Việt Nam quá cảnh qua các nước thành viên ASEAN khác 1. Hồ sơ hải quan: a) Tờ khai quá cảnh hải quan theo các chỉ tiêu thông tin do Bộ Tài chính ban hành; b) Giấy phép quá cảnh hàng hóa hoặc chứng từ tương đương trong trường hợp pháp luật của các nước thành viên ASEAN trong hành trình quá cảnh quy định phải có giấy phép quá cảnh hàng hóa hoặc chứng từ tương đương: 01 bán chụp; c) Thư bảo lãnh hoặc chứng từ đặt cọc tiền thuế: 01 bán chính. Đối với bảo lãnh nhiều hành trình, người khai hải quan nộp bản chính khi đăng ký tờ khai quá cảnh hải quan lân đầu có sử dụng bảo lãnh đó; d) Tờ khai xuất khẩu đã hoàn thành thủ tục xuất khẩu: 01 bản chụp. 2. Trách nhiệm của người khai hải quan: Ngoài nghĩa vụ quy định tại khoản 2 Điều 5 Nghị định này, người khai hải quan thực hiện các trách nhiệm sau: a) Khai đầy đủ thông tin tờ khai hải quan quá cảnh và gửi kèm các chứng từ thuộc hồ sơ hải quan quy định tại điểm b, điểm c, điểm d khoản 1 Điều này khi đăng ký tờ khai quá cảnh hải quan thông qua Hệ thống ACTS. ‘Truong hợp Hệ thống ACTS chưa có chức năng đính kèm chứng từ thuộc hồ sơ hải quan thì người khai hai quan nộp ban giấy cho cơ quan hai quan; b) Xuất trình hàng hóa để cơ quan hải quan thực hiện niêm phong hoặc lập biên bản chứng nhận đối với trường hợp hàng hóa không thể niêm phong được; c) Xuất trình hồ sơ, hàng hóa để kiểm tra hd sơ, kiểm tra thực tế hàng hóa theo yêu câu của cơ quan hải quan; d) Khai bổ sung tờ khai quá cảnh hải quan theo quy định tại Điều 10 Nghị định này; đ) Trường hợp xảy ra bất thường trong hành trình quá cảnh theo quy định tại khoản 15 Điêu 3 Nghị định này, người khai hải quan áp dụng các biện",
      "sha256_pdf": "93c6847ae0ddd8f257dc677a3b754ce384c7f2e98afcbd6d5656d4d6e6583091",
      "van": "65b5776f8e279e4456a1719e801ef5acc8e0fa809b84fd9165ae8733a505de1e",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:3",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:8",
+       "van_dieu_nguon": "6ad8948b6323684630849a34709a418ab93260358da741c87a30d5121b5f49fd",
+       "dieu_nguon": 5,
+       "khoan_nguon": 3,
+       "khoan_dich": "4, 5",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 3 437/2026/NĐ-CP",
+       "trich_yeu": "3. Thay thé cum từ “Chi cục Hải quan cửa khẩu” tại điểm a, điểm b, điểm c, điểm d, điểm đ khoản 1 Điều 7, khoản 4, khoản 5 Điều 8, khoản 3, khoản 4 Điều 9, điểm c khoản 1 Điều 11, ",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      },
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:5",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:8",
+       "van_dieu_nguon": "726a7777881c70cb41b31764a5c323f74db78189f6083b76a5e6ce20eba85ffa",
+       "dieu_nguon": 5,
+       "khoan_nguon": 5,
+       "khoan_dich": "4",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 5 437/2026/NĐ-CP",
+       "trich_yeu": "5. Thay thé cum từ “Chi cục Hải quan quá cảnh” tại khoản 4, điểm b khoản 4 Điêu 8, khoản 4 Điêu 9, khoản 4 Điêu 12, điểm a khoản 2, khoản 3, khoản 4 Điêu 13, khoản 3 Điêu 17 băng c",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      },
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:6",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:8",
+       "van_dieu_nguon": "07163aa933a04c04cb3fb1fc615452f8969c11570f200dff1416c6d21f05dca1",
+       "dieu_nguon": 5,
+       "khoan_nguon": 6,
+       "khoan_dich": "3, 4, 5",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 6 437/2026/NĐ-CP",
+       "trich_yeu": "6. Thay thế cụm từ “Chi cục Hải quan điểm di” tại khoản 3, điểm b khoản 4, khoản 5 Điêu 8, khoan 3 Điêu 9, điêm a, điêm b khoản 1, khoản 3 Điêu 10, khoản 3, diém a, điêm b, điêm c ",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:46-2020-nd-cp:d:9",
@@ -205929,8 +206366,66 @@
      "noi_dung": "Điều 9. Thủ tục hải quan đối với hàng hóa quá ‹ cảnh thông qua Hệ thống ACTS từ các nước ngoài ASEAN qua lãnh thé Việt Nam đến các nước thành viên ASEAN 1. Hồ sơ hải quan: a) Tờ khai quá cảnh hải quan theo các chỉ tiêu thông tin do Bộ Tài chính ban hành; b) Giấy phép quá cảnh hàng hóa trong trường hợp pháp luật Việt Nam quy định phải có giây phép quá cảnh hàng hóa: 01 bản chính; c) Thông báo kết quả. kiểm dịch của cơ quan kiểm dịch đạt yêu cầu theo quy định của pháp luật về kiểm dịch hoặc chứng từ kiểm dịch do cơ quan kiểm dich nước ngoài phát hành và được pháp luật về kiểm dịch công nhận đối với trường hợp hàng hóa quá cảnh phải kiểm dịch: 01 bản chính; d) Giấy phép quá cảnh hàng hóa hoặc chứng từ tương đương trong trường hợp pháp luật của các nước thành viên ASEAN trong hành trình qua cảnh có quy định phải có giấy phép quá cảnh hàng hóa hoặc chứng từ tương đương: 01 bản chụp; đ) Thư bảo lãnh hoặc chứng từ đặt cọc tiền thuế: 01 bản chính. Đối với bảo lãnh nhiều hành trình, người khai hải quan nộp bản chính khi đăng ký tờ khai quá cảnh hai quan lần đầu có sử dụng bảo lãnh đó. 2. Trách nhiệm của người khai hải quan: Thực hiện theo quy định tại khoản 2 Điều 8 Nghị định này. _ 3. Trách nhiệm của Chi cục hai quan cửa khâu nhập (Chi cục hải quan diém đi): Thực hiện theo quy định tại khoản 3 Điêu 8 Nghị định này. 4. Trách nhiệm của Chi cục hải quan cửa khẩu xuất (Chỉ cục hải quan quá cảnh): Thực hiện theo quy định tại khoản 4 Điêu 8 Nghị định này. 10",
      "sha256_pdf": "93c6847ae0ddd8f257dc677a3b754ce384c7f2e98afcbd6d5656d4d6e6583091",
      "van": "62889b775fc1f83a595b5298354125e6da656e250c80256febb28cfc34b3df57",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:3",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:9",
+       "van_dieu_nguon": "6ad8948b6323684630849a34709a418ab93260358da741c87a30d5121b5f49fd",
+       "dieu_nguon": 5,
+       "khoan_nguon": 3,
+       "khoan_dich": "3, 4",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 3 437/2026/NĐ-CP",
+       "trich_yeu": "3. Thay thé cum từ “Chi cục Hải quan cửa khẩu” tại điểm a, điểm b, điểm c, điểm d, điểm đ khoản 1 Điều 7, khoản 4, khoản 5 Điều 8, khoản 3, khoản 4 Điều 9, điểm c khoản 1 Điều 11, ",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      },
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:5",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:9",
+       "van_dieu_nguon": "726a7777881c70cb41b31764a5c323f74db78189f6083b76a5e6ce20eba85ffa",
+       "dieu_nguon": 5,
+       "khoan_nguon": 5,
+       "khoan_dich": "4",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 5 437/2026/NĐ-CP",
+       "trich_yeu": "5. Thay thé cum từ “Chi cục Hải quan quá cảnh” tại khoản 4, điểm b khoản 4 Điêu 8, khoản 4 Điêu 9, khoản 4 Điêu 12, điểm a khoản 2, khoản 3, khoản 4 Điêu 13, khoản 3 Điêu 17 băng c",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      },
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:6",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:9",
+       "van_dieu_nguon": "07163aa933a04c04cb3fb1fc615452f8969c11570f200dff1416c6d21f05dca1",
+       "dieu_nguon": 5,
+       "khoan_nguon": 6,
+       "khoan_dich": "3",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 6 437/2026/NĐ-CP",
+       "trich_yeu": "6. Thay thế cụm từ “Chi cục Hải quan điểm di” tại khoản 3, điểm b khoản 4, khoản 5 Điêu 8, khoan 3 Điêu 9, điêm a, điêm b khoản 1, khoản 3 Điêu 10, khoản 3, diém a, điêm b, điêm c ",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:46-2020-nd-cp:d:10",
@@ -205938,8 +206433,28 @@
      "noi_dung": "Điều 10. Khai bỗ sung tờ khai quá cảnh hải quan __ 1. Các trường hợp khai bổ sung tờ khai quá cảnh hải quan thông qua Hệ thông ACTS: a) Người khai hải quan tự phát hiện sai sót trước thời điểm Chi cục hải quan điểm đi thông báo kiểm tra hồ sơ hải quan, kiểm tra thực tế hàng hóa hoặc trước thời điểm phê duyệt hàng hóa được vận chuyển quá cảnh thông qua Hệ thống ACTS; b) Chi cục hải quan điểm đi kiểm tra, phát hiện sai sót và yêu cầu khai bé sung trước thời điểm phê duyệt hàng hóa được vận chuyển quá cảnh thông qua Hệ thống ACTS. 2. Trách nhiệm của người khai hải quan: Khai bổ sung thông tin của tờ khai quá cảnh hai ¡quan và nộp các chứng từ liên quan đến việc khai bổ sung thông qua Hệ thống ACTS. Trường hợp Hệ thống ACTS chưa có chức năng đính kèm chứng từ liên quan đến việc khai bé sung thì người khai hải quan nộp ban giấy cho cơ quan hải quan. 3. Trách nhiệm của Chi cục hải quan điểm đi: Tiếp nhận thông tin hồ sơ khai bộ sung; kiểm tra hồ sơ khai bé sung, thông báo kết quả kiêm tra hồ sơ khai bổ sung cho người khai hải quan thông qua Hệ thống ACTS trong thời hạn 02 giờ làm việc kể từ khi tiếp nhận đủ thông tin hoặc hỗ sơ (nếu có).",
      "sha256_pdf": "93c6847ae0ddd8f257dc677a3b754ce384c7f2e98afcbd6d5656d4d6e6583091",
      "van": "496f00bf7fa2f075d1c4f65cf468fc24ad32e5ed51db051dc5268abc39ceafa6",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:6",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:10",
+       "van_dieu_nguon": "07163aa933a04c04cb3fb1fc615452f8969c11570f200dff1416c6d21f05dca1",
+       "dieu_nguon": 5,
+       "khoan_nguon": 6,
+       "khoan_dich": "1, 3",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 6 437/2026/NĐ-CP",
+       "trich_yeu": "6. Thay thế cụm từ “Chi cục Hải quan điểm di” tại khoản 3, điểm b khoản 4, khoản 5 Điêu 8, khoan 3 Điêu 9, điêm a, điêm b khoản 1, khoản 3 Điêu 10, khoản 3, diém a, điêm b, điêm c ",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:46-2020-nd-cp:d:11",
@@ -205947,8 +206462,47 @@
      "noi_dung": "Điều 11. Hủy tờ khai quá cảnh hải quan 1. Các trường hợp hủy tờ khai quá cảnh hải quan thông qua Hệ thống ACTS: a) Quá thời hạn 15 ngày kể từ ngày tờ khai quá cảnh hải quan được cấp số ARN nhưng không xuất trình hàng hóa để cơ quan hải quan thực hiện niêm phong hoặc lập Biên bản chứng nhận (uường hợp hàng hóa không thé niêm phong được) hoặc không đưa hàng đến cửa khẩu xuất; b) Quá thời hạn 15 ngày | kế từ ngày thông tin của tờ khai quá cảnh hải quan được Hệ thống ACTS chấp nhận, cap so ARN nhưng chưa được cơ quan hải quan phê duyệt hàng hóa vận chuyển quá cảnh thông qua Hệ thống ACTS do Hệ thông ACTS có sự cố; c) Trường hợp Chỉ cục hải quan cửa khẩu xuất dừng làm thủ tục quá cảnh thông qua Hệ thống ACTS theo quy định tại điểm b khoản 4 Điều 8 Nghị định này; d) Khai nhiều tờ khai quá cảnh hải quan cho cùng một lô hàng; khai sai các thông tin trong tờ khai quá cảnh hải quan và người khai hải quan đề nghị hủy tờ khai. 2. Trách nhiệm của người khai hải quan: Gửi đề nghị hủy tờ khai quá cảnh hải quan thông qua Hệ thống ACTS cho cơ quan hải quan điểm đi. 11 3. Trách nhiệm Chỉ cục hải quan điểm đi: a) Trong thời hạn 08 giờ làm việc, kể từ khi nhận được đề nghị hủy của người khai hải quan, Chỉ cục hải quan điểm đi kiểm tra lý do, điều kiện và thông tin đề nghị hủy thông qua Hệ thống ACTS, thực hiện hủy và phản hồi kết quả cho người khai hải quan thông qua Hệ thống ACTS; b) Hết thời hạn 15 ngày theo quy định tại điểm a, điểm b khoản 1 Điều này mà người khai hải quan không đề nghị hủy, Chi cục hải quan điểm đi thực hiện hủy tờ khai quá cảnh hải quan và thông báo kết quả xử lý cho người khai hải quan thông qua Hệ thống ACTS;",
      "sha256_pdf": "93c6847ae0ddd8f257dc677a3b754ce384c7f2e98afcbd6d5656d4d6e6583091",
      "van": "8e6a8d51ce866f4f081c23db7ef72ec5f76b64e53507f327b9898a5209e2369a",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:3",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:11",
+       "van_dieu_nguon": "6ad8948b6323684630849a34709a418ab93260358da741c87a30d5121b5f49fd",
+       "dieu_nguon": 5,
+       "khoan_nguon": 3,
+       "khoan_dich": "1",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 3 437/2026/NĐ-CP",
+       "trich_yeu": "3. Thay thé cum từ “Chi cục Hải quan cửa khẩu” tại điểm a, điểm b, điểm c, điểm d, điểm đ khoản 1 Điều 7, khoản 4, khoản 5 Điều 8, khoản 3, khoản 4 Điều 9, điểm c khoản 1 Điều 11, ",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      },
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:6",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:11",
+       "van_dieu_nguon": "07163aa933a04c04cb3fb1fc615452f8969c11570f200dff1416c6d21f05dca1",
+       "dieu_nguon": 5,
+       "khoan_nguon": 6,
+       "khoan_dich": "3",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 6 437/2026/NĐ-CP",
+       "trich_yeu": "6. Thay thế cụm từ “Chi cục Hải quan điểm di” tại khoản 3, điểm b khoản 4, khoản 5 Điêu 8, khoan 3 Điêu 9, điêm a, điêm b khoản 1, khoản 3 Điêu 10, khoản 3, diém a, điêm b, điêm c ",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:46-2020-nd-cp:d:12",
@@ -205956,8 +206510,66 @@
      "noi_dung": "Điều 12. Thủ tục hải quan, đối với hàng hóa quá cảnh qua các nước thành viên ASEAN và nhập khấu vào Việt Nam hoặc hàng hóa quá cảnh từ các nước thành viên ASEAN qua lãnh thé Việt Nam đến các nước ngoài ASEAN 1. Hồ sơ hải quan: Chứng từ TAD (trường hợp Hệ thống ACTS gặp sự cố thì TAD phải có xác nhận của cơ quan hải quan các nước ASEAN tham gia hành trình vận chuyền hàng hóa quá cảnh). 2. Trách nhiệm của người khai hải quan: a) Xuất trình hàng hóa kèm TAD quy định tại khoản 1 Điều này cho Chi cục hải quan cửa khẩu nhập và Chi cục hải quan điểm đích để kiểm tra theo yêu cầu của cơ quan hải quan. Gửi “thông báo hàng đến” cho hải quan điểm đích thông qua Hệ thống ACTS trước khi dỡ hàng hóa. Trường hợp doanh nghiệp quá cảnh được ưu tiên, thực hiện gửi “thông báo hàng đến” ngay khi hàng đến trụ sở của doanh nghiệp hoặc địa điểm doanh nghiệp đăng ký; b) Trường hợp ,xây ra bất thường trong hành trình quá cảnh theo quy định tại khoản 15 Điều 3 “Nghị định này, người khai hai quan áp dụng các biện pháp cần thiết dé hạn chế ngăn ngừa thiệt hại xảy ra và thông báo cho cơ quan hai quan theo số điện thoại đường day nóng trên Cổng thông tin điện tử của Tổng cục Hải quan. Trường hợp không thể thông báo ngay với cơ quan hải quan thì tùy theo địa bàn thích hợp, người khai hải quan thông báo ngay với chính quyền địa phương hoặc cơ quan công an hoặc bộ đội biên phòng nơi bất thường xay ra để thực hiện xác nhận bất thường theo tình hình thực tế, ký tên, đóng dấu trên TAD và thông báo cho cơ quan hai quan dé xử lý theo quy định; c) Lưu giữ TAD đã được cơ quan hải quan điểm đích xác nhận; 12 đ) Thực hiện thủ tục nhập khẩu hàng hóa hoặc thủ tục quá cảnh hàng hóa theo quy định hiện hành của pháp luật Việt Nam. 3. Trách nhiệm của Chi cục hải quan cửa khẩu nhập (Chi cục hải quan",
      "sha256_pdf": "93c6847ae0ddd8f257dc677a3b754ce384c7f2e98afcbd6d5656d4d6e6583091",
      "van": "62055ec398869b39df3ba6736402cad1b13c12d8fb761f180ed52e83288d7bea",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:3",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:12",
+       "van_dieu_nguon": "6ad8948b6323684630849a34709a418ab93260358da741c87a30d5121b5f49fd",
+       "dieu_nguon": 5,
+       "khoan_nguon": 3,
+       "khoan_dich": "2, 3, 4",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 3 437/2026/NĐ-CP",
+       "trich_yeu": "3. Thay thé cum từ “Chi cục Hải quan cửa khẩu” tại điểm a, điểm b, điểm c, điểm d, điểm đ khoản 1 Điều 7, khoản 4, khoản 5 Điều 8, khoản 3, khoản 4 Điều 9, điểm c khoản 1 Điều 11, ",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      },
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:5",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:12",
+       "van_dieu_nguon": "726a7777881c70cb41b31764a5c323f74db78189f6083b76a5e6ce20eba85ffa",
+       "dieu_nguon": 5,
+       "khoan_nguon": 5,
+       "khoan_dich": "4",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 5 437/2026/NĐ-CP",
+       "trich_yeu": "5. Thay thé cum từ “Chi cục Hải quan quá cảnh” tại khoản 4, điểm b khoản 4 Điêu 8, khoản 4 Điêu 9, khoản 4 Điêu 12, điểm a khoản 2, khoản 3, khoản 4 Điêu 13, khoản 3 Điêu 17 băng c",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      },
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:7",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:12",
+       "van_dieu_nguon": "b6dadb2c5ea8f9f90f95fce30ce36ee15928c7e3f6ce0b118966f52e8137b641",
+       "dieu_nguon": 5,
+       "khoan_nguon": 7,
+       "khoan_dich": "2, 3, 5",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 7 437/2026/NĐ-CP",
+       "trich_yeu": "7. Thay thế cụm từ “Chi cục Hải quan điểm đích” tại điểm a khoản 2, khoản 3, khoản 5 Điêu 12 bang cum từ “Hải quan diém đích”;",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:46-2020-nd-cp:d:13",
@@ -205965,8 +206577,47 @@
      "noi_dung": "Điều 13. Thủ tục hải quan đối với hàng hóa quá cảnh từ các nước thành viên ASEAN qua lãnh thé Việt Nam đến các nước thành viên ASEAN khác 1. Hồ sơ hải quan: a) Chứng từ TAD (trường hợp Hệ thống ACTS gặp sự cố thì phải có xác nhận của cơ quan hải quan các nước ASEAN tham gia hành trình vận chuyên hàng hóa quá cảnh); b) Giấy phép quá cảnh hàng hóa trong trường hợp pháp luật Việt Nam quy định phải có giây phép quá cảnh hàng hóa: 01 bản chính; 14 c) Thông bao két qua kiểm dịch của co quan kiểm dịch đạt yêu cầu theo quy định của pháp luật về kiểm dịch hoặc chứng từ kiểm địch do cơ quan kiểm dịch nước ngoài phát hành và được pháp luật về kiểm dịch công nhận đối với trường hợp hàng hóa quá cảnh phải kiểm dịch: 01 bản chính. 2. Trách nhiệm của người khai hải quan: a) Xuất trình hồ sơ hải quan quy định tại khoản 1 Điều này và hàng hóa cho Chi cục hải quan cửa khẩu nhập, cửa khẩu xuất (Chi cục hải quan quá cảnh) dé kiểm tra theo yêu cầu của cơ quan hải quan; b) Trường hợp xảy ra bất thường trong hành trình quá cảnh quy định theo tại khoản 15 Điều 3 Nghị định này, người khai hải quan áp dụng các biện pháp cần thiết dé hạn chế ngăn ngừa thiệt hại xảy ra và thông báo cho cơ quan hải quan theo số điện thoại đường dây nóng trên Cổng thông tin điện tử của Tổng cục Hải quan. Trường hợp không thể thông báo ngay với cơ quan hải quan thì tùy theo địa bàn thích hợp, người khai hải quan thông báo ngay với chính quyên địa phương hoặc cơ quan công an hoặc bộ đội biên phòng nơi bất thường xảy ra để thực hiện xác nhận bat thường theo tình hình thực tế, ký tên, đóng dấu trên TAD và thông báo cho cơ quan hải quan để xử lý theo quy định. 3. Trách nhiệm của Chi cục hải quan cửa khâu nhập (Chi cục hải quan quá cảnh): a) Tiếp nhận hồ sơ quy định tại khoản 1 Điều này; kiểm tra nguyên trạng",
      "sha256_pdf": "93c6847ae0ddd8f257dc677a3b754ce384c7f2e98afcbd6d5656d4d6e6583091",
      "van": "52c36ebf516c79b3c9a8a56bbd4533b6e306fdedc42da397829b6a7708330562",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:3",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:13",
+       "van_dieu_nguon": "6ad8948b6323684630849a34709a418ab93260358da741c87a30d5121b5f49fd",
+       "dieu_nguon": 5,
+       "khoan_nguon": 3,
+       "khoan_dich": "2, 3, 4",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 3 437/2026/NĐ-CP",
+       "trich_yeu": "3. Thay thé cum từ “Chi cục Hải quan cửa khẩu” tại điểm a, điểm b, điểm c, điểm d, điểm đ khoản 1 Điều 7, khoản 4, khoản 5 Điều 8, khoản 3, khoản 4 Điều 9, điểm c khoản 1 Điều 11, ",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      },
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:5",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:13",
+       "van_dieu_nguon": "726a7777881c70cb41b31764a5c323f74db78189f6083b76a5e6ce20eba85ffa",
+       "dieu_nguon": 5,
+       "khoan_nguon": 5,
+       "khoan_dich": "2, 3, 4",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 5 437/2026/NĐ-CP",
+       "trich_yeu": "5. Thay thé cum từ “Chi cục Hải quan quá cảnh” tại khoản 4, điểm b khoản 4 Điêu 8, khoản 4 Điêu 9, khoản 4 Điêu 12, điểm a khoản 2, khoản 3, khoản 4 Điêu 13, khoản 3 Điêu 17 băng c",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:46-2020-nd-cp:d:14",
@@ -206001,8 +206652,66 @@
      "noi_dung": "Điều 17. Thủ tục dự phòng trong trường hợp Hệ thống ACTS không hoạt động (thủ tục quá cảnh hàng hóa ACTS dự phòng) 1. Thủ tục quá cảnh hàng hóa thông qua Hệ thống ACTS được áp dụng thủ tục quá cảnh hàng hóa ACTS dự phòng trong các trường hợp sau: a) Hệ thống điện tử tại một trong các cơ quan hải quan trong hành trình quá cảnh không hoạt động; b) Hệ thống khai báo điện tử của người khai hải quan không hoạt động; c) Toàn bộ hay một phần Hệ thống ACTS kết nối điện tử giữa cơ quan hải quan và người khai hải quan không hoạt động. Người khai hải quan có thể lựa chọn thực hiện thủ tục quá cảnh hàng hóa theo quy định của pháp luật hiện hành tại nước đi hoặc chờ Hệ thống ACTS hoạt động trở lại để tiếp tục thực hiện thủ tục quá cảnh hàng hóa thông qua Hệ thống ACTS. Người khai hải quan cần liên hệ bộ phận hỗ trợ Hệ thống ACTS tại cơ quan hải quan mà hoạt động quá cảnh đang diễn ra dé được tư van. 2. Cơ quan hải quan điểm đi chỉ được áp dụng thủ tục quá cảnh hàng hóa ACTS dự phòng khi TAD đã được phê duyệt thông qua Hệ thống ACTS và TAD đã được in ra từ Hệ thống ACTS. 18 3. Thủ tục quá cảnh hàng hóa ACTS dự phòng tại Chi cục hải quan quá cảnh: a) Người khai hải quan xuất trình hàng hóa kèm theo TAD và hồ sơ liên quan cho Chi cục hải quan quá cảnh; b) Chi cục hải quan kiểm tra nguyên ' trạng hàng hóa; kiểm tra niêm phong hải quan hoặc niêm phong đặc biệt đôi với trường hợp hàng hóa quá cảnh của doanh nghiệp quá cảnh được ưu tiên; đối chiếu số niêm phong trên TAD với số niêm phong trên phương tiện vận tải, container chứa hàng hóa quá cảnh;",
      "sha256_pdf": "93c6847ae0ddd8f257dc677a3b754ce384c7f2e98afcbd6d5656d4d6e6583091",
      "van": "5188da6a15aa065f6acb3c9622cfaa23af33fcdfd2318f72c1ac9131d1e4837f",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:2",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:17",
+       "van_dieu_nguon": "e4d19cc3d9743cfd087945607682c5ea71bb21bc3fff6fc8e5efade67fc4ff8a",
+       "dieu_nguon": 5,
+       "khoan_nguon": 2,
+       "khoan_dich": "3",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 2 437/2026/NĐ-CP",
+       "trich_yeu": "2. Thay thé cum từ “Chi cục Hải quan” tại khoản 4 Điều 6 bằng cụm từ sa? “Hải quan cửa khau/ngoai cửa khâu”; tại điểm b, điểm c, điểm d khoản 3 Điều 17 bang cụm từ “Hải quan noi hà",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      },
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:2",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:17",
+       "van_dieu_nguon": "e4d19cc3d9743cfd087945607682c5ea71bb21bc3fff6fc8e5efade67fc4ff8a",
+       "dieu_nguon": 5,
+       "khoan_nguon": 2,
+       "khoan_dich": "4",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 2 437/2026/NĐ-CP",
+       "trich_yeu": "2. Thay thé cum từ “Chi cục Hải quan” tại khoản 4 Điều 6 bằng cụm từ sa? “Hải quan cửa khau/ngoai cửa khâu”; tại điểm b, điểm c, điểm d khoản 3 Điều 17 bang cụm từ “Hải quan noi hà",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      },
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:5",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:17",
+       "van_dieu_nguon": "726a7777881c70cb41b31764a5c323f74db78189f6083b76a5e6ce20eba85ffa",
+       "dieu_nguon": 5,
+       "khoan_nguon": 5,
+       "khoan_dich": "3",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 5 437/2026/NĐ-CP",
+       "trich_yeu": "5. Thay thé cum từ “Chi cục Hải quan quá cảnh” tại khoản 4, điểm b khoản 4 Điêu 8, khoản 4 Điêu 9, khoản 4 Điêu 12, điểm a khoản 2, khoản 3, khoản 4 Điêu 13, khoản 3 Điêu 17 băng c",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:46-2020-nd-cp:d:18",
@@ -206091,8 +206800,28 @@
      "noi_dung": "Điều 27. Giám báo lãnh nhiều hành trình 1. Số tiền bảo lãnh được giảm còn 50% khoản tham chiếu nếu người khai hải quan đáp ứng các điều kiện sau: a) Trong thời hạn 02 năm liên tục tính đến thời điểm người khai hải quan nộp văn bản đề nghị giảm bảo lãnh: không bị xử lý vi phạm về các hành vi trốn thuế, gian lận thuế; buôn lậu và vận chuyển trái phép hàng hóa qua biên giới và không có các hành vi vi phạm hành chính có hình thức, mức xử phạt vượt thâm quyền Chi cục trưởng Chi cục hải quan và các chức danh tương đương; b) Không nợ quá hạn tiền thuế, tiền chậm nộp, tiền phạt tại thời điểm đề nghị giảm bảo lãnh. 2. Số tiền bảo lãnh được giảm còn 25% khoản tham chiếu nếu người khai hải quan đáp ứng các điều kiện sau: a) Trong thời hạn 03 năm liên tục tính đến thời điểm người khai hải quan nộp văn bản đề nghị giảm bảo lãnh, không bị xử lý vi phạm về các hành vi trên thuế, gian lận thuế; buôn lậu và vận chuyên trái phép hàng hóa qua biên giới và không có các hành vi vi phạm hành chính có hình thức, mức xử phạt vượt thâm quyền Chi cục trưởng Chỉ cục hải quan và các chức danh tương đương; b) Không nợ quá hạn tiền thuế, tiền chậm nộp, tiền phạt tại thời điểm đề nghị giảm bảo lãnh. 3. Thời gian giảm bảo lãnh là 02 năm, kể từ ngày cơ quan hải quan ban hành thông báo giảm bảo lãnh. Trong thời gian giảm bảo lãnh mà người khai hải quan vi phạm một trong các điều kiện quy định tại khoản 1, khoản 2 Điều này thì không được tiếp tục áp dụng giảm bảo lãnh. 4. Thủ tục giảm bảo lãnh: a) Người khai hải quan có yêu cầu được giảm bảo lãnh đối chiếu với các quy định tại khoản 1, khoản 2 Điều này, có văn bản đề nghị giảm bảo lãnh theo mẫu do Bộ Tài chính ban hành gửi cơ quan hai quan nơi đăng ký tờ khai quá cảnh hải quan lần đầu có sử dụng bảo lãnh thông qua Hệ thống ACTS;",
      "sha256_pdf": "93c6847ae0ddd8f257dc677a3b754ce384c7f2e98afcbd6d5656d4d6e6583091",
      "van": "a6215743fcaf1d704a50a080c74bc3edc06906071a47383644c96d4a0e8bc136",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:9",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:27",
+       "van_dieu_nguon": "56a661a68ea26ba9a8729aa09329f9857171cb13f46a739182dc1a8e714fdecf",
+       "dieu_nguon": 5,
+       "khoan_nguon": 9,
+       "khoan_dich": "1, 2",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 9 437/2026/NĐ-CP",
+       "trich_yeu": "9. Thay thế cụm từ “Chi cục trưởng Chi cục Hải quan” tại khoản 4 Điều 6, điểm a khoản 1, diém a khoản 2 Điêu 27, điểm b khoản 5 Điêu 32, diém b khoản 1, điểm c khoản 2 Điêu 35 băng",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:46-2020-nd-cp:d:28",
@@ -206136,8 +206865,28 @@
      "noi_dung": "Điều 32. Điều kiện áp dụng chế độ ưu tiên Doanh nghiệp quá cảnh được áp dụng, chế độ ưu tiên khi thực hiện quá cảnh hàng hóa thông qua Hệ thống ACTS nếu đáp ứng đủ các điều kiện sau: 1. Điều kiện về trụ sở của doanh nghiệp: Doanh nghiệp quá cảnh là doanh nghiệp Việt Nam có trụ sở tại Việt Nam hoặc chỉ nhánh, văn phòng đại diện của doanh nghiệp quá cảnh nước ngoài được cơ quan có thẩm quyền của Việt Nam cấp giấy phép thành lập và có trụ sở tại Việt Nam. 2. Điều kiện về mức độ sử dụng thủ tục quá cảnh thông qua Hệ thống ACTS: Doanh nghiệp thực hiện thủ tục quá cảnh hàng hóa thông qua Hệ thống ACTS phải đảm bảo lượng tờ khai quá cảnh hải quan thông qua Hệ thông ACTS tối thiểu bằng 60% tổng số tờ khai quá cảnh qua các nước ASEAN mà doanh nghiệp thực hiện trong 01 năm tính đến thời điểm doanh nghiệp đề nghị công nhận doanh nghiệp quá cảnh được ưu tiên. 3. Điều kiện về chấp hành tốt pháp luật kiểm toán: Báo cáo tài chính hàng năm phải được kiểm toán bởi công ty kiểm toán đủ điều kiện kinh doanh dịch vụ kiểm. toán theo quy định của pháp luật về kiểm toán độc lập. Ý kiến kiểm toán về báo cáo tài chính nêu trong báo cáo kiểm toán phải là ý kiến chấp nhận toàn phần theo chuẩn mực kiểm toán Việt Nam. 4. Điều kiện về lưu giữ hồ sơ hải quan, số sách, chứng từ kế toán và các chứng từ khác liên quan đên hàng hóa quá cảnh: Hồ sơ hải quan, số sách, chứng từ kế toán và các chứng từ khác liên quan đến hàng hóa quá cảnh phải được doanh nghiệp lưu giữ theo quy định của pháp luật về hải quan. 5. Điều kiện tuân thủ pháp luật về hái quan, pháp luật về thuế: a) Tính đến thời điểm doanh nghiệp nộp hồ sơ dé nghị công nhận doanh nghiệp quá cảnh được ưu tiên, doanh nghiệp không nợ quá hạn tiền thuế, tiền chậm nộp, tiền phạt.",
      "sha256_pdf": "93c6847ae0ddd8f257dc677a3b754ce384c7f2e98afcbd6d5656d4d6e6583091",
      "van": "ceea7cf94e0144bee694f92dfa0e4d51c6c31b146c34d678da24ec51b23375a8",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:9",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:32",
+       "van_dieu_nguon": "56a661a68ea26ba9a8729aa09329f9857171cb13f46a739182dc1a8e714fdecf",
+       "dieu_nguon": 5,
+       "khoan_nguon": 9,
+       "khoan_dich": "5",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 9 437/2026/NĐ-CP",
+       "trich_yeu": "9. Thay thế cụm từ “Chi cục trưởng Chi cục Hải quan” tại khoản 4 Điều 6, điểm a khoản 1, diém a khoản 2 Điêu 27, điểm b khoản 5 Điêu 32, diém b khoản 1, điểm c khoản 2 Điêu 35 băng",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:46-2020-nd-cp:d:33",
@@ -206154,8 +206903,47 @@
      "noi_dung": "Điều 34. Thủ tục công nhận doanh nghiệp quá cảnh được ưu tiên 1. Trách nhiệm của doanh nghiệp Doanh nghiệp đối chiếu với các điều kiện quy định tại Điều 32 Nghị định này, gửi hồ sơ trực tiếp hoặc qua dịch vụ bưu chính đến Tông cục Hải quan dé đề nghị công nhận doanh nghiệp quá cảnh được ưu tiên, hồ sơ bao gồm: a) Văn bản đề nghị theo mẫu do Bộ Tài chính ban hành: 01 bản chính; b) Giấy chứng nhận đăng ký doanh nghiệp (trường hợp doanh nghiệp Việt Nam), giấy phép thành lập (đối với chi nhánh, văn phòng đại diện của doanh nghiệp nước ngoài): 01 bản chụp; __©) Báo cáo tài chính đã được kiểm toán trong 02 năm tài chính liên tục, gan nhât: 01 ban chụp; d) Báo cáo kiểm toán trong 02 năm tài chính liên tục, gần nhất: 01 bản chụp. 2. Trách nhiệm của Tổng cục Hải quan: a) Kiểm tra hồ sơ công nhận doanh nghiệp quá cảnh được ưu tiên để đảm bảo tính đầy. đủ, hợp pháp, hợp lệ của hồ sơ do doanh nghiệp nộp; đối chiếu thông tin, kiểm tra niêm phong đặc biệt (đối với trường hợp doanh nghiệp sử dụng niêm phong đặc biệt) do doanh nghiệp cung cap, thông tin thu thập được với điều kiện áp dụng chế độ ưu tiên quy định tại Điêu 32 Nghị định này. Trường hợp doanh nghiệp không đáp ứng các điều kiện để được áp dụng chế độ ưu tiên theo quy định, trong thời bạn 03 ngày làm việc kế từ ngày nhận đủ hồ sơ đề nghị, Tông cục Hải quan có văn ban trả lời doanh nghiệp, nêu rõ lý do không đáp ứng. 35 Trường hợp doanh nghiệp đáp ứng các điều kiện áp dụng chế độ ưu tiên theo quy định, trong thời hạn 03 ngày làm việc kế từ ngày nhận đủ hồ sơ đề nghị, Tổng cục Hải quan có văn bản thông báo về kế hoạch kiêm tra thực tế cho doanh nghiệp. Tổng cục Hải quan thực hiện kiểm tra thực tế tại doanh nghiệp sau 10 ngày làm việc kế từ ngày gửi văn bản thông báo cho doanh nghiệp;",
      "sha256_pdf": "93c6847ae0ddd8f257dc677a3b754ce384c7f2e98afcbd6d5656d4d6e6583091",
      "van": "f156520b4be1a52169f765726c96c36f90610befb805b9edf9ee9080b8ff98f6",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:3",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:34",
+       "van_dieu_nguon": "abe8fb4588cefa88335a0d811d776fc001545a2b67eb5c02ed1fa746fb0f18eb",
+       "dieu_nguon": 3,
+       "khoan_nguon": null,
+       "khoan_dich": "điểm cua",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 3 437/2026/NĐ-CP",
+       "trich_yeu": "Điều 3. Sửa đổi, bồ sung một số khoản, điểm của Điều 34 1. Sửa đổi, bỗổ sung khoản 1 như sau:",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      },
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:8",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:34",
+       "van_dieu_nguon": "69292017a85b9b7d5bf5c92cf8e009f0282399fa9c93fa7b525064171ccb6b6c",
+       "dieu_nguon": 5,
+       "khoan_nguon": 8,
+       "khoan_dich": "2",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 8 437/2026/NĐ-CP",
+       "trich_yeu": "8. Thay thế cụm từ “Tổng cục trưởng Tổng cục Hải quan” tại điểm b khoản 2 Điêu 34, diém a khoản 2, khoản 4, khoản 5 Điêu 35 bang cụm từ “Cục trưởng Cục Hải quan”;",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:46-2020-nd-cp:d:35",
@@ -206163,8 +206951,66 @@
      "noi_dung": "Điều 35. Thủ tục đình chỉ, thu hồi quyết định công nhận doanh nghiệp quá cảnh được ưu tiên 1. Doanh nghiệp quá cảnh được ưu tiên bị đình chỉ quyết định công nhận doanh nghiệp được ưu tiên một trong các trường hợp sau: a) Không còn đáp ứng một trong các điều kiện quy định tại Điều 32 Nghị định này và hết thời hạn 30 ngày ké từ ngày doanh nghiệp hoặc cơ quan hải quan thông báo doanh nghiệp không còn đáp ứng điều kiện được ưu tiên theo quy định tại Điều 32 Nghị định này, doanh nghiệp không có biện pháp khắc phục hoặc không khắc phục được. b) Doanh nghiệp vi phạm quy định của pháp luật về hải quan tới mức bị xử lý vi phạm về hành vi vi phạm hành chính trong lĩnh vực hải quan có hình thức, mức xử phạt từ thâm quyền Chi cục trưởng Chi cục hải quan và chức danh tương đương trở xuống. 36 -2. Doanh nghiệp quá cảnh được ưu tiên bị thu hồi quyết định công nhận doanh nghiệp quá cảnh được ưu tiên một trong các trường hợp: a) Doanh nghiệp bị đình chỉ quyết định công nhận doanh nghiệp quá cảnh được ưu tiên theo quy định tại điểm a khoản 1 Điều này và hệt thời hạn 30 ngày kế từ ngày Tổng cục trưởng Tổng cục Hải quan ban hành quyết định đình chỉ, doanh nghiệp không có biện pháp khắc phục hoặc không khắc phục được. b) Doanh nghiệp không thực hiện xong quyết định xử lý vi phạm của cơ quan hải quan trong thời hạn 60 ngày, kế từ ngày cơ quan hải quan ban hành quyết định xử phạt vi phạm hành chính quy định tại điểm b khoản 1 Điều này. c) Doanh nghiệp vi phạm các quy định của pháp luật về thuế, hải quan tới mức bị xử lý vi phạm về một trong các hành vi: Trén thuế, gian lận thuế và vận chuyển trái phép hang hóa qua biên giới; Các hành vì vi phạm hành chính trong lĩnh vực hai quan có hình thức, mức xử vượt thâm quyền Chỉ cục trưởng Chỉ cục hải quan và chức danh tương đương.",
      "sha256_pdf": "93c6847ae0ddd8f257dc677a3b754ce384c7f2e98afcbd6d5656d4d6e6583091",
      "van": "837522ff839cd9b031513d91a2fdb201293a4dff1ce90b857634f489f34acb13",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "SUA_DOI",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:4",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:35",
+       "van_dieu_nguon": "b365cea6afda1b89a62df8ab84f40f53c4d411cfd05fb48d73ebd3fcbd9ca4b2",
+       "dieu_nguon": 4,
+       "khoan_nguon": null,
+       "khoan_dich": "3",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 4 437/2026/NĐ-CP",
+       "trich_yeu": "Điều 4. Sửa déi, bỗ sung khoản 3 Điều 35",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      },
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:8",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:35",
+       "van_dieu_nguon": "69292017a85b9b7d5bf5c92cf8e009f0282399fa9c93fa7b525064171ccb6b6c",
+       "dieu_nguon": 5,
+       "khoan_nguon": 8,
+       "khoan_dich": "2, 4, 5",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 8 437/2026/NĐ-CP",
+       "trich_yeu": "8. Thay thế cụm từ “Tổng cục trưởng Tổng cục Hải quan” tại điểm b khoản 2 Điêu 34, diém a khoản 2, khoản 4, khoản 5 Điêu 35 bang cụm từ “Cục trưởng Cục Hải quan”;",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      },
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:9",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:35",
+       "van_dieu_nguon": "56a661a68ea26ba9a8729aa09329f9857171cb13f46a739182dc1a8e714fdecf",
+       "dieu_nguon": 5,
+       "khoan_nguon": 9,
+       "khoan_dich": "1, 2",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 9 437/2026/NĐ-CP",
+       "trich_yeu": "9. Thay thế cụm từ “Chi cục trưởng Chi cục Hải quan” tại khoản 4 Điều 6, điểm a khoản 1, diém a khoản 2 Điêu 27, điểm b khoản 5 Điêu 32, diém b khoản 1, điểm c khoản 2 Điêu 35 băng",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     },
     {
      "id": "vb:46-2020-nd-cp:d:36",
@@ -206199,8 +207045,28 @@
      "noi_dung": "Điều 39. Tổ chức thực hiện và trách nhiệm thi hành 1. Bộ Tài chính: a) Chủ trì, phối hợp với các bộ, ngành liên quan tổ chức thực hiện các quy định tại Nghị định này; b) Chủ tr, phối hợp với các bộ, ngành liên quan xây dựng, hướng dẫn, ban hành cụ thể về các yêu cau kỹ thuật, phat triên, triển khai, quản lý, vận hành hệ thống công nghệ thông tin cho hoạt động quá cảnh ACTS. 2. Bộ Giao thông vận tải quy định cụ thể tuyến đường được vận chuyển hàng hóa quá cảnh Hải quan ASEAN. 3. Bộ Công Thương chủ trì, phối hợp với các bộ liên quan cung cấp Danh mục hàng hóa cắm quá cảnh, hạn chế quá cảnh, hàng hóa quá cảnh phải có giấy phép quá cảnh cho Bộ Tài chính để Bộ Tài chính (Tổng cục Hải quan) gửi Ban Thư ký ASEAN ngay sau khi Nghị định này có hiệu lực. Trường hợp Danh mục hàng hóa cắm quá cảnh, hạn chế quá cảnh và hàng hóa quá cảnh phải có giấy phép quá cảnh được sửa đổi, bố sung thì việc cung cấp Danh mục sửa đổi, bổ sung cho Ban Thư ký ASEAN thực hiện ngay sau khi cơ quan có thâm quyền ban hành Danh mục. 39 4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này./.",
      "sha256_pdf": "93c6847ae0ddd8f257dc677a3b754ce384c7f2e98afcbd6d5656d4d6e6583091",
      "van": "07d0b98ef9c9a3644b824f8f34eb9b85c58318d0c388ac472eecb6d07dcdde5a",
-     "trang_thai_dieu": "NGUYEN_BAN",
-     "lich_su_tac_dong": []
+     "trang_thai_dieu": "DA_SUA_DOI",
+     "lich_su_tac_dong": [
+      {
+       "loai": "THAY_THE_CUM_TU",
+       "van_ban_nguon": "437/2026/NĐ-CP",
+       "slug_nguon": "437-2026-nd-cp",
+       "slug_dich": "46-2020-nd-cp",
+       "id_dieu_nguon": "vb:437-2026-nd-cp:d:5:k:11",
+       "id_dieu_dich": "vb:46-2020-nd-cp:d:39",
+       "van_dieu_nguon": "1418ffae5f945264904e83f12bdbe41a9ebd197da84160c053e3e4ed7ba928e8",
+       "dieu_nguon": 5,
+       "khoan_nguon": 11,
+       "khoan_dich": "2",
+       "phu_luc_dich": null,
+       "tu_ngay": "2027-03-01",
+       "trang_pdf": null,
+       "can_cu": "Điều 5 khoản 11 437/2026/NĐ-CP",
+       "trich_yeu": "11. Thay thế cụm từ “Bộ Giao thông vận tải” tại khoản 2 Điều 39 bằng cụm từ “Bộ Xây dựng”.",
+       "trich_dan_thay_the": null,
+       "vi_tri_trich_dan": null
+      }
+     ]
     }
    ]
   },
@@ -267461,6 +268327,52 @@
    ]
   },
   {
+   "so_hieu": "87/2026/TT-BXD",
+   "slug": "87-2026-tt-bxd",
+   "ten": "Ban hành Sửa đổi 1:2026 QCVN 23:2025/BXD - Quy chuẩn kỹ thuật quốc gia về phương tiện giao thông đường sắt trong kiểm tra định kỳ, hoán cải, nhập khẩu đã qua sử dụng và Sửa đổi 1:2026 QCVN 25:2025/BXD - Quy chuẩn kỹ thuật quốc gia về toa xe, phương tiện chuyên dùng không tự hành trong kiểm tra sản xuất lắp ráp và nhập khẩu mới",
+   "tinh_trang": "CHUA_CO_HIEU_LUC",
+   "hieu_luc_tu": "2027-02-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/87-bxd.signed.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:87-2026-tt-bxd:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Ban hành kèm theo Thông tư này 1. Sửa đổi 1:2026 QCVN 23:2025/BXD - Quy chuẩn kỹ thuật quốc gia về phương tiện giao thông đường sắt trong kiểm tra định kỳ, hoán cải, nhập khẩu đã qua sử dụng. 2. Sửa đổi 1:2026 QCVN 25:2025/BXD - Quy chuẩn kỹ thuật quốc gia về toa xe, phương tiện chuyên dùng không tự hành trong kiểm tra sản xuất lắp ráp và nhập khẩu mới.",
+     "trang_pdf": 1,
+     "sha256_pdf": "f237b46313c3d1bdf312c2cb4029ac6e4ab778daa016d6c0804cda099080299f",
+     "van": "42d7c6586fb241c25c5998a3459af1417c5f127ca6401feadd7ca14de3ad8bfe",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:87-2026-tt-bxd:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Hiệu lực thi hành Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 02 năm 2027.",
+     "trang_pdf": 2,
+     "sha256_pdf": "f237b46313c3d1bdf312c2cb4029ac6e4ab778daa016d6c0804cda099080299f",
+     "van": "fa69ad7d013f797eb593ab9cddd44a967affad014a1cf906844405683a57db9f",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:87-2026-tt-bxd:d:3",
+     "dieu": 3,
+     "noi_dung": "Điều 3. Điều khoản chuyển tiếp Hồ sơ đề nghị kiểm tra, chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường hợp lệ đã được Tổ chức kiểm tra tiếp nhận trước ngày Thông tư này có hiệu lực thi hành mà chưa hoàn thành việc kiểm tra, chứng nhận thì tiếp tục áp dụng QCVN 23:2025/BXD, QCVN 25:2025/BXD ban hành kèm theo Thông tư số 44/2025/TT-BXD ngày 09 tháng 12 năm 2025 của Bộ trưởng Bộ Xây dựng ban hành các Quy chuẩn kỹ thuật quốc gia về đường sắt./.",
+     "trang_pdf": 2,
+     "trang_dau": 2,
+     "trang_cuoi": 2,
+     "sha256_pdf": "f237b46313c3d1bdf312c2cb4029ac6e4ab778daa016d6c0804cda099080299f",
+     "van": "7f958b74a7633ccc3bf40937869f5d15631fe9fabee49953ba52661402371be5",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
    "so_hieu": "88/2015/QH13",
    "slug": "88-2015-qh13",
    "ten": "Luật Kế toán",
@@ -268135,6 +269047,40 @@
      "noi_dung": "Điều 74. Quy định chỉ tiết 1. Chính phủ, Bộ Tài chính có trách nhiệm quy định chỉ tiết các điều, khoản được giao trong Luật. 2. Căn cứ những nguyên tắc cơ bản của Luật này, Chính phủ quy định cụ thể nội dung công tác kế toán đối với văn phòng đại diện của doanh nghiệp nước ngoài hoạt động tại Việt Nam, hộ kinh doanh và tô hợp tác. Luật này đã được Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá XIII, kỳ họp thứ 10 thông qua ngày 20 tháng 11 năm 2015. Nguyễn Sinh Hùng",
      "sha256_pdf": "d4005d70aa86c04ebc6409cd8a357e702a77a2df192ea08213928c17cd721efb",
      "van": "94cbbee66d4aab6b486bd545c535d37ffafe68738f05a48b54561f4c077dfdc5",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    }
+   ]
+  },
+  {
+   "so_hieu": "88/2026/TT-BXD",
+   "slug": "88-2026-tt-bxd",
+   "ten": "Ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+   "tinh_trang": "CHUA_CO_HIEU_LUC",
+   "hieu_luc_tu": "2027-02-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/88-bxd.signed.pdf",
+   "tang_tin_cay": "NGUYEN_VAN_NGUON_A",
+   "lop_du_lieu": "LUAT",
+   "dieu_khoan": [
+    {
+     "id": "vb:88-2026-tt-bxd:d:1",
+     "dieu": 1,
+     "noi_dung": "Điều 1. Ban hành kèm theo Thông tư này Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng.",
+     "trang_pdf": 1,
+     "sha256_pdf": "59d575a32fb246dcae2f6926e7b59683f74d5569883aaa7d1a23f5d81332daf7",
+     "van": "8e845c168a819f6dccd4671ff5b16c834bd1fdc99cb61e9f2f5e3be63e26cfc1",
+     "trang_thai_dieu": "NGUYEN_BAN",
+     "lich_su_tac_dong": []
+    },
+    {
+     "id": "vb:88-2026-tt-bxd:d:2",
+     "dieu": 2,
+     "noi_dung": "Điều 2. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành từ ngày 01 tháng 02 năm 2027. 2. Trong quá trình thực hiện Thông tư này, nếu phát sinh vướng mắc trong việc xác định hàng hóa thuộc Danh mục, thương nhân, cơ quan, tổ chức có liên quan gửi hồ sơ, tài liệu kỹ thuật liên quan về Bộ Xây dựng để xem xét, xử lý theo thẩm quyền hoặc phối hợp với cơ quan có liên quan xử lý theo quy định./.",
+     "trang_pdf": 1,
+     "sha256_pdf": "59d575a32fb246dcae2f6926e7b59683f74d5569883aaa7d1a23f5d81332daf7",
+     "van": "008bdce6f606ca40651a1cd6e56dabffecab292bdf29851e6da02fce90fca1bc",
      "trang_thai_dieu": "NGUYEN_BAN",
      "lich_su_tac_dong": []
     }

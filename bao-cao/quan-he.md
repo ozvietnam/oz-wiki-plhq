@@ -1,4 +1,4 @@
-# Quan hệ cũ – mới giữa các văn bản — 2026-12-10
+# Quan hệ cũ – mới giữa các văn bản — 2026-12-13
 
 Mũi tên đi từ văn bản MỚI tới văn bản bị tác động. Sinh tự động bằng `node tools/dung.mjs`.
 
@@ -126,6 +126,8 @@ flowchart LR
   n_23_2008_QH12["23/2008/QH12<br/>hết hiệu lực"]
   n_42_2005_QH11["42/2005/QH11<br/>hết hiệu lực"]
   n_29_2001_QH10["29/2001/QH10<br/>hết hiệu lực"]
+  n_437_2026_N__CP["437/2026/NĐ-CP<br/>chưa có hiệu lực"]
+  n_46_2020_N__CP["46/2020/NĐ-CP<br/>còn hiệu lực"]
   n_51_VBHN_BGTVT["51/VBHN-BGTVT<br/>còn hiệu lực"]
   n_54_2026_VBHN_TT_BTC["54/2026/VBHN-TT-BTC<br/>còn hiệu lực"]
   n_142_2026_TT_BTC["142/2026/TT-BTC<br/>còn hiệu lực"]
@@ -214,6 +216,7 @@ flowchart LR
   n_39_2018_TT_BTC -->|sửa đổi từ 2018-06-05| n_38_2015_TT_BTC
   n_42_2005_QH11 -->|sửa đổi từ 2006-01-01| n_29_2001_QH10
   n_42_2019_QH14 -->|sửa đổi từ 2019-11-01| n_50_2005_QH11
+  n_437_2026_N__CP -->|sửa đổi Bổ sung khoản 8 Điều 6; sửa đổi, bổ sung Điều 22, khoản 1 và điểm a khoản 2 Điều 34, khoản 3 Điều 35; thay thế một số cụm từ về tên gọi cơ quan hải quan và Bộ Xây dựng từ 2027-03-01| n_46_2020_N__CP
   n_46_2024_N__CP -->|sửa đổi từ 2024-07-01| n_99_2013_N__CP
   n_51_VBHN_BGTVT -->|hợp nhất| n_29_2017_N__CP
   n_51_VBHN_BGTVT -->|hợp nhất| n_147_2018_N__CP
@@ -341,6 +344,7 @@ flowchart LR
   n_41_2018_TT_BGTVT["41/2018/TT-BGTVT<br/>hết hiệu lực"]
   n_120_2024_N__CP["120/2024/NĐ-CP<br/>còn hiệu lực"]
   n_123_2026_VBHN_TT_BNNMT["123/2026/VBHN-TT-BNNMT<br/>còn hiệu lực"]
+  n_124_2026_VBHN_TT_BNNMT["124/2026/VBHN-TT-BNNMT<br/>còn hiệu lực"]
   n_127_2026_VBHN_N__BXD["127/2026/VBHN-NĐ-BXD<br/>còn hiệu lực"]
   n_60_2023_N__CP["60/2023/NĐ-CP<br/>còn hiệu lực"]
   n_129_2024_N__CP["129/2024/NĐ-CP<br/>còn hiệu lực"]
@@ -438,7 +442,7 @@ flowchart LR
   n_74_2018_N__CP["74/2018/NĐ-CP<br/>hết hiệu lực"]
   n_154_2018_N__CP["154/2018/NĐ-CP<br/>hết hiệu lực một phần"]
   n_13_2022_N__CP["13/2022/NĐ-CP<br/>hết hiệu lực"]
-  n_396_2026_N__CP["396/2026/NĐ-CP<br/>chưa có hiệu lực"]
+  n_396_2026_N__CP["396/2026/NĐ-CP<br/>còn hiệu lực"]
   n_41_2016_TT_BTTTT["41/2016/TT-BTTTT<br/>hết hiệu lực"]
   n_41_2026_TT_BXD["41/2026/TT-BXD<br/>còn hiệu lực"]
   n_10_2024_TT_BXD["10/2024/TT-BXD<br/>hết hiệu lực"]
@@ -553,6 +557,8 @@ flowchart LR
   n_120_2024_N__CP -->|sửa đổi từ 2024-11-15| n_102_2020_N__CP
   n_123_2026_VBHN_TT_BNNMT -->|hợp nhất Bãi bỏ khoản 1 Điều 1 TT 55/2009/TT-BNNPTNT (hiệu lực từ 05-02-2024) từ 2026-12-07| n_15_2023_TT_BNNPTNT
   n_123_2026_VBHN_TT_BNNMT -->|hợp nhất Quy định phân cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực trồng trọt và bảo vệ thực vật (hiệu lực từ 01-07-2025) từ 2026-12-07| n_12_2025_TT_BNNMT
+  n_124_2026_VBHN_TT_BNNMT -->|hợp nhất Bãi bỏ khoản 1, 2 và 5 Điều 1 TT 26/2010/TT-BNNPTNT (hiệu lực từ 05-02-2024) từ 2026-12-10| n_15_2023_TT_BNNPTNT
+  n_124_2026_VBHN_TT_BNNMT -->|hợp nhất Quy định phân cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực trồng trọt và bảo vệ thực vật (hiệu lực từ 01-07-2025) từ 2026-12-10| n_12_2025_TT_BNNMT
   n_127_2026_VBHN_N__BXD -->|hợp nhất Nghị định gốc về kiểm tra, chứng nhận CLATKT và BVMT ô tô nhập khẩu và linh kiện nhập khẩu theo các điều ước quốc tế (HL 01-10-2023) từ 2026-10-02| n_60_2023_N__CP
   n_129_2024_N__CP -->|sửa đổi từ 2024-11-30| n_91_2016_N__CP
   n_129_2024_N__CP -->|sửa đổi từ 2024-11-30| n_155_2018_N__CP
@@ -835,7 +841,7 @@ flowchart LR
   n_119_2025_N__CP["119/2025/NĐ-CP<br/>còn hiệu lực"]
   n_83_2026_N__CP["83/2026/NĐ-CP<br/>còn hiệu lực"]
   n_112_2026_N__CP["112/2026/NĐ-CP<br/>còn hiệu lực"]
-  n_396_2026_N__CP["396/2026/NĐ-CP<br/>chưa có hiệu lực"]
+  n_396_2026_N__CP["396/2026/NĐ-CP<br/>còn hiệu lực"]
   n_04_2014_TT_BCT["04/2014/TT-BCT<br/>hết hiệu lực"]
   n_11_2017_TT_BCT["11/2017/TT-BCT<br/>hết hiệu lực"]
   n_49_2015_TT_BCT["49/2015/TT-BCT<br/>hết hiệu lực"]

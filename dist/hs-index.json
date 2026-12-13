@@ -1,5 +1,5 @@
 {
- "phien_ban": "2026-12-10",
+ "phien_ban": "2026-12-13",
  "luoc_do_phien_ban": "1.7.0",
  "lop_du_lieu": "LUAT",
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
@@ -157725,6 +157725,212 @@
      "dieu_kien": "Mặt hàng ĐÃ ĐƯỢC CẮT GIẢM kiểm tra chuyên ngành theo QĐ 765/QĐ-BCT (2019) — không phải nghĩa vụ kiểm tra; mã theo biểu thuế 2018",
      "nut_bieu": "bieu:96190099",
      "van": "f8e0eaa55594faa03e5e28e5228b20a6b9e066e06846b5bbccd7ad3edc025f6c"
+    }
+   ]
+  },
+  {
+   "so_hieu": "88/2026/TT-BXD",
+   "slug": "88-2026-tt-bxd",
+   "ten": "Ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+   "tinh_trang": "CHUA_CO_HIEU_LUC",
+   "hieu_luc_tu": "2027-02-01",
+   "het_hieu_luc_tu": null,
+   "hieu_luc_da_doi_chieu": true,
+   "bang": {
+    "tep": "danh-muc/88-2026-tt-bxd.csv",
+    "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/88-bxd.signed.pdf",
+    "trich_boi": "antigravity@ozvietnam",
+    "ngay": "2026-12-13",
+    "da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022"
+   },
+   "dong": [
+    {
+     "ma_hs": "90142000",
+     "mo_ta": "Gia tốc kế tuyến tính (hàng không dân dụng)",
+     "nhom": "I.1.1",
+     "phu_luc": "Phụ lục",
+     "loai_tac_dong": "GIAY_PHEP",
+     "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 7A001, 7A101)",
+     "trang": "1",
+     "nut_bieu": "bieu:90142000",
+     "van": "c5d3bff23b6ca1dd5a5dce7218575d1f926a90f83506c8145b8930a4e9b61a94"
+    },
+    {
+     "ma_hs": "90142000",
+     "mo_ta": "Gia tốc kế góc hoặc gia tốc kế quay (trên 100 g, hàng không dân dụng)",
+     "nhom": "I.1.2",
+     "phu_luc": "Phụ lục",
+     "loai_tac_dong": "GIAY_PHEP",
+     "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 7A001)",
+     "trang": "2",
+     "nut_bieu": "bieu:90142000",
+     "van": "393e3a407acc7759268f6a5fc0bcb04f60e97e0e768dbf8ee9eb50a379870f12"
+    },
+    {
+     "ma_hs": "90142000",
+     "mo_ta": "Con quay hồi chuyển hoặc cảm biến tốc độ góc (hàng không dân dụng)",
+     "nhom": "I.2",
+     "phu_luc": "Phụ lục",
+     "loai_tac_dong": "GIAY_PHEP",
+     "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 7A002, 7A102)",
+     "trang": "2",
+     "nut_bieu": "bieu:90142000",
+     "van": "cde21eaa80f911b25fbe28f85e761b7e6a4a187b1c4b45874e261773a6e27f41"
+    },
+    {
+     "ma_hs": "90142000",
+     "mo_ta": "Thiết bị hoặc hệ thống đo quán tính thiết kế cho tàu bay không cần tham chiếu hỗ trợ vị trí",
+     "nhom": "I.3",
+     "phu_luc": "Phụ lục",
+     "loai_tac_dong": "GIAY_PHEP",
+     "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 7A003)",
+     "trang": "3",
+     "nut_bieu": "bieu:90142000",
+     "van": "f97fd344bbc466f7767600f512a7ef9d35f6f83b8278b9739930c2167b6234ee"
+    },
+    {
+     "ma_hs": "90142000",
+     "mo_ta": "Máy theo dõi sao (Star trackers) có độ chính xác cao và linh kiện sử dụng trong lĩnh vực hàng không",
+     "nhom": "I.4",
+     "phu_luc": "Phụ lục",
+     "loai_tac_dong": "GIAY_PHEP",
+     "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 7A004, 7A104)",
+     "trang": "4",
+     "nut_bieu": "bieu:90142000",
+     "van": "201b3158b3f3fb09f9aa6391735f7e3d8bccfd39b5144d95ec1d89459dace3b0"
+    },
+    {
+     "ma_hs": "90142000",
+     "mo_ta": "Thiết bị nhận tín hiệu từ Hệ thống Dẫn đường vệ tinh toàn cầu (GNSS) sử dụng trong lĩnh vực hàng không",
+     "nhom": "I.5",
+     "phu_luc": "Phụ lục",
+     "loai_tac_dong": "GIAY_PHEP",
+     "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 7A005, 7A105)",
+     "trang": "4",
+     "nut_bieu": "bieu:90142000",
+     "van": "c65ea3548b151aaf2e2fa0b94107b82bd3c3a377614db74e55ee43a887894f80"
+    },
+    {
+     "ma_hs": "85269110",
+     "mo_ta": "Thiết bị nhận tín hiệu GNSS - Thiết bị dẫn đường bằng sóng vô tuyến dùng trên tàu bay dân dụng",
+     "nhom": "I.5",
+     "phu_luc": "Phụ lục",
+     "loai_tac_dong": "GIAY_PHEP",
+     "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 7A005, 7A105)",
+     "trang": "4",
+     "nut_bieu": "bieu:85269110",
+     "van": "33ac453f5fd0b82cd9cdeef4c01d2f09012c5a6e9cbbda651e2211f51860ca13"
+    },
+    {
+     "ma_hs": "85261010",
+     "mo_ta": "Máy đo độ cao trên không hoạt động ngoài dải tần 4,2–4,4 GHz dùng trong lĩnh vực hàng không",
+     "nhom": "I.6",
+     "phu_luc": "Phụ lục",
+     "loai_tac_dong": "GIAY_PHEP",
+     "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 7A006, 7A106)",
+     "trang": "5",
+     "nut_bieu": "bieu:85261010",
+     "van": "bca715257471e03261b3cf026c041262c5273c4256593f380625c8c1bcf77e5a"
+    },
+    {
+     "ma_hs": "84111200",
+     "mo_ta": "Động cơ tua-bin khí hàng không thiết kế để cung cấp năng lượng cho tàu bay bay ở tốc độ Mach 1 trở lên trong hơn 30 phút",
+     "nhom": "I.7",
+     "phu_luc": "Phụ lục",
+     "loai_tac_dong": "GIAY_PHEP",
+     "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 9A001)",
+     "trang": "6",
+     "nut_bieu": "bieu:84111200",
+     "van": "88246ef8d63ed9936d9eaa1a63e9a3beca948fb27eb9f911fe86acc6df69bd89"
+    },
+    {
+     "ma_hs": "890690",
+     "mo_ta": "Phương tiện lặn có người lái (có dây nối hoặc không kết nối dây) thiết kế hoạt động ở độ sâu trên 1.000 m",
+     "nhom": "II.1",
+     "phu_luc": "Phụ lục",
+     "loai_tac_dong": "GIAY_PHEP",
+     "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 8A001.a, 8A001.b.2)",
+     "trang": "7",
+     "nut_bieu": "bieu:890690",
+     "van": "2e7a58bf2a97fea10005cbf2de6d32a84096dbb584f5a1f80dcea352adc2e4f9"
+    },
+    {
+     "ma_hs": "890690",
+     "mo_ta": "Vỏ chịu áp lực đường kính khoang trong lớn nhất > 1,5 m thiết kế cho phương tiện lặn hoạt động ở độ sâu > 1.000 m",
+     "nhom": "II.2.1",
+     "phu_luc": "Phụ lục",
+     "loai_tac_dong": "GIAY_PHEP",
+     "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 8A002.a.1)",
+     "trang": "7",
+     "nut_bieu": "bieu:890690",
+     "van": "21b79280770d867c0d95f601f4d789f18911c9150cc85855cb61b5d588a0b0e6"
+    },
+    {
+     "ma_hs": "85013225",
+     "mo_ta": "Thiết bị đẩy điện dòng một chiều và động cơ chuyên dụng cho phương tiện lặn hoạt động ở độ sâu > 1.000 m",
+     "nhom": "II.2.2",
+     "phu_luc": "Phụ lục",
+     "loai_tac_dong": "GIAY_PHEP",
+     "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 8A002.a.2)",
+     "trang": "7",
+     "nut_bieu": "bieu:85013225",
+     "van": "bb06fddc8692e96b65aed5652786562cec1374b2ea9eb33d1a9f2e6f0190bf90"
+    },
+    {
+     "ma_hs": "85013232",
+     "mo_ta": "Thiết bị đẩy điện dòng một chiều và động cơ chuyên dụng cho phương tiện lặn hoạt động ở độ sâu > 1.000 m",
+     "nhom": "II.2.2",
+     "phu_luc": "Phụ lục",
+     "loai_tac_dong": "GIAY_PHEP",
+     "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 8A002.a.2)",
+     "trang": "7",
+     "nut_bieu": "bieu:85013232",
+     "van": "b97905c66a2fa89cbee5662458316b95191c3fb9fdfe6578e8b6f7d300094784"
+    },
+    {
+     "ma_hs": "85013390",
+     "mo_ta": "Thiết bị đẩy điện dòng một chiều và động cơ chuyên dụng cho phương tiện lặn hoạt động ở độ sâu > 1.000 m",
+     "nhom": "II.2.2",
+     "phu_luc": "Phụ lục",
+     "loai_tac_dong": "GIAY_PHEP",
+     "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 8A002.a.2)",
+     "trang": "7",
+     "nut_bieu": "bieu:85013390",
+     "van": "7473c1132e963a319deab5c227fd5fbe819502cf1ab6083ad8afc2634257c641"
+    },
+    {
+     "ma_hs": "85013400",
+     "mo_ta": "Thiết bị đẩy điện dòng một chiều và động cơ chuyên dụng cho phương tiện lặn hoạt động ở độ sâu > 1.000 m",
+     "nhom": "II.2.2",
+     "phu_luc": "Phụ lục",
+     "loai_tac_dong": "GIAY_PHEP",
+     "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 8A002.a.2)",
+     "trang": "7",
+     "nut_bieu": "bieu:85013400",
+     "van": "96a75027995d50c2d129506ddc9a81c1036a1683bd74d47baca49f404882b85f"
+    },
+    {
+     "ma_hs": "85447090",
+     "mo_ta": "Cáp Umbilical (điều khiển, sợi quang, nguồn, phần tử chịu lực tổng hợp) cho phương tiện lặn hoạt động > 1.000 m",
+     "nhom": "II.2.3",
+     "phu_luc": "Phụ lục",
+     "loai_tac_dong": "GIAY_PHEP",
+     "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu 8A002.a.3)",
+     "trang": "7",
+     "nut_bieu": "bieu:85447090",
+     "van": "0fcfa37d70320537da401ac578e85009922998fa103941d3c96876264108573b"
+    },
+    {
+     "ma_hs": "84081090",
+     "mo_ta": "Động cơ điêzen công suất >= 1.500 mã lực (1.119 kW), tốc độ quay >= 700 vòng/phút thiết kế đặc biệt cho tàu ngầm",
+     "nhom": "II.3",
+     "phu_luc": "Phụ lục",
+     "loai_tac_dong": "GIAY_PHEP",
+     "dieu_kien": "kiểm soát thương mại chiến lược theo NĐ 259/2025/NĐ-CP (tham chiếu ML9.b.1, 8A620.d)",
+     "trang": "8",
+     "nut_bieu": "bieu:84081090",
+     "van": "222fefb7b03ff35024ec5d8e5d99da5508f16de2e379ec57ef42e3c7c45814a5"
     }
    ]
   }

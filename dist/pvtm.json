@@ -2,11 +2,11 @@
   "luoc_do_phien_ban": "1.7.0",
   "chuan_pvtm": "pvtm@1",
   "lop_du_lieu": "LUAT",
-  "phien_ban": "2026-12-10",
+  "phien_ban": "2026-12-13",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
-  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-10).",
+  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-13).",
   "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A (Bộ Công Thương / Cục Phòng vệ thương mại) trước khi áp dụng.",
-  "tong_vu_viec": 24,
+  "tong_vu_viec": 25,
   "vu_viec": [
     {
       "id": "pvtm:er01.ad04",
@@ -81,7 +81,7 @@
     },
     {
       "id": "pvtm:er01.ad05",
-      "van": "2efd7060b2e9a41bc44137cc42a730ee86f0f044a0758a32747fb98749d05366",
+      "van": "b811034a94b62c3e35c2103281fdff2d1095d6dad167b83381754377599d6775",
       "ma_vu_viec": "ER01.AD05",
       "loai_bien_phap": "CHONG_BAN_PHA_GIA",
       "ten_mat_hang": "Sản phẩm nhôm hợp kim hoặc không hợp kim ở dạng thanh, que và hình đã được đùn ép",
@@ -121,9 +121,19 @@
           "hieu_luc_tu": "2024-10-03",
           "het_hieu_luc_tu": "2029-10-03",
           "nguon_a": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD%202531%20ket%20qua%20ra%20soat%20ER01_AD05.pdf"
+        },
+        {
+          "id": "vb:3316-qd-bct-2026",
+          "so_hieu": "3316/QĐ-BCT",
+          "slug": "3316-qd-bct-2026",
+          "tinh_trang": "CON_HIEU_LUC",
+          "vai_tro": "RA_SOAT_HANG_NAM",
+          "hieu_luc_tu": "2026-12-10",
+          "het_hieu_luc_tu": null,
+          "nguon_a": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD%203316%20QD-BCT%20khong%20ra%20soat%2010_12_2026.pdf"
         }
       ],
-      "ghi_chu_phap_ly": "Gia hạn thêm 05 năm biện pháp CBPG đối với nhôm thanh đùn ép xuất xứ Trung Quốc từ 03/10/2024 đến hết 02/10/2029 theo QĐ 2531/QĐ-BCT; giữ hiệu lực các Quyết định miễn trừ còn thời hạn (Điều 2)."
+      "ghi_chu_phap_ly": "Gia hạn thêm 05 năm biện pháp CBPG đối với nhôm thanh đùn ép xuất xứ Trung Quốc từ 03/10/2024 đến hết 02/10/2029 theo QĐ 2531/QĐ-BCT; giữ hiệu lực các Quyết định miễn trừ còn thời hạn (Điều 2). Ngày 10/12/2026, QĐ 3316/QĐ-BCT quyết định không rà soát theo đề nghị của Guangdong Golden Aluminum Co., Ltd. (thuế suất giữ nguyên)."
     },
     {
       "id": "pvtm:er01.ad08",
@@ -1225,6 +1235,44 @@
         }
       ],
       "ghi_chu_phap_ly": "Khởi xướng điều tra áp dụng biện pháp CBPG mới từ ngày 06/11/2026 theo QĐ 2948/QĐ-BCT đối với 9 mã HS thép không gỉ cán nguội độ dày <= 3,5 mm (C <= 1,2%, Cr >= 10,5%) xuất xứ Trung Quốc, Indonesia và Đài Loan; loại trừ sản phẩm dày > 3,5 mm, thép ghép lớp (clad/laminated) và sản phẩm đã phủ/mạ/tráng lớp kim loại khác (Mục 2.1.a Thông báo). Lưu ý khả năng áp thuế CBPG tạm thời và hiệu lực trở về trước 90 ngày nếu lượng nhập khẩu tăng đột biến (Mục 4 & Mục 5 Thông báo)."
+    },
+    {
+      "id": "pvtm:ad26",
+      "van": "ab2c0f2710bf3eda4cebcb16657c80fef20cd15a627b3ae206e0e4d5274a7097",
+      "ma_vu_viec": "AD26",
+      "loai_bien_phap": "CHONG_BAN_PHA_GIA",
+      "ten_mat_hang": "Một số sản phẩm polyethylene terephthalate (PET) (hạt nhựa PET, chỉ số độ nhớt từ 78 ml/g trở lên, mật độ 1,3–1,4 g/cm3)",
+      "trang_thai": "DANG_DIEU_TRA",
+      "xuat_xu_bi_ap": [
+        "CN"
+      ],
+      "ma_hs": [
+        "39076100"
+      ],
+      "nut_bieu": [
+        "bieu:39076100"
+      ],
+      "dai_thue_suat_phan_tram": {
+        "toi_thieu": null,
+        "toi_da": null,
+        "ghi_chu": "Đang trong giai đoạn điều tra theo QĐ 3334/QĐ-BCT ngày 11/12/2026 (biên độ bán phá giá cáo buộc của Bên yêu cầu tại Mục 2.3 Thông báo kèm theo là 30,8% — chưa có quyết định áp thuế CBPG tạm thời hay chính thức tính đến ngày 13/12/2026)."
+      },
+      "hieu_luc_tu": "2026-12-11",
+      "het_hieu_luc_tu": null,
+      "mien_tru_co_ban": false,
+      "chuoi_quyet_dinh": [
+        {
+          "id": "vb:3334-qd-bct-2026",
+          "so_hieu": "3334/QĐ-BCT",
+          "slug": "3334-qd-bct-2026",
+          "tinh_trang": "CON_HIEU_LUC",
+          "vai_tro": "KHOI_XUONG",
+          "hieu_luc_tu": "2026-12-11",
+          "het_hieu_luc_tu": null,
+          "nguon_a": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD%203334_BCT_%20dieu%20tra%20CBPG%20hat%20PET_11_12_2026.pdf"
+        }
+      ],
+      "ghi_chu_phap_ly": "Khởi xướng điều tra áp dụng biện pháp CBPG mới từ ngày 11/12/2026 theo QĐ 3334/QĐ-BCT đối với hạt nhựa PET (dạng nguyên sinh và tái chế, chỉ số độ nhớt >= 78 ml/g, mật độ 1,3–1,4 g/cm3) xuất xứ Trung Quốc thuộc mã HS 3907.61.00. Lưu ý khả năng áp thuế CBPG tạm thời và hiệu lực trở về trước 90 ngày nếu lượng nhập khẩu tăng đột biến (Mục 4 & Mục 5 Thông báo)."
     },
     {
       "id": "pvtm:er02.ad01",

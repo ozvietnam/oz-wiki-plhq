@@ -1,9 +1,9 @@
 {
-  "phien_ban": "2026-12-10",
+  "phien_ban": "2026-12-13",
   "luoc_do_phien_ban": "1.7.0",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
-  "tong": 3527,
+  "tong": 3533,
   "van_ban": [
     {
       "id": "vb:01-2009-tt-bkhcn",
@@ -5380,9 +5380,27 @@
             "so_hieu": "05/2017/QH14"
           },
           {
+            "tu": "3316/QĐ-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "05/2017/QH14",
+            "pham_vi": "Luật Quản lý ngoại thương"
+          },
+          {
+            "tu": "3334/QĐ-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "05/2017/QH14",
+            "pham_vi": "Luật Quản lý ngoại thương"
+          },
+          {
             "tu": "342/2026/NĐ-CP",
             "quan_he": "huong_dan",
             "so_hieu": "05/2017/QH14"
+          },
+          {
+            "tu": "437/2026/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "05/2017/QH14",
+            "pham_vi": "Luật Quản lý ngoại thương"
           },
           {
             "tu": "460/QĐ-BCT",
@@ -5398,6 +5416,12 @@
             "tu": "662/QĐ-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "05/2017/QH14"
+          },
+          {
+            "tu": "88/2026/TT-BXD",
+            "quan_he": "huong_dan",
+            "so_hieu": "05/2017/QH14",
+            "pham_vi": "Luật Quản lý ngoại thương"
           },
           {
             "tu": "914/QĐ-BCT",
@@ -26864,6 +26888,13 @@
             "so_hieu": "12/2025/TT-BNNMT",
             "tu_ngay": "2026-12-07",
             "pham_vi": "Quy định phân cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực trồng trọt và bảo vệ thực vật (hiệu lực từ 01-07-2025)"
+          },
+          {
+            "tu": "124/2026/VBHN-TT-BNNMT",
+            "quan_he": "hop_nhat",
+            "so_hieu": "12/2025/TT-BNNMT",
+            "tu_ngay": "2026-12-10",
+            "pham_vi": "Quy định phân cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực trồng trọt và bảo vệ thực vật (hiệu lực từ 01-07-2025)"
           }
         ]
       }
@@ -30331,6 +30362,79 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:124-2026-vbhn-tt-bnnmt",
+      "so_hieu": "124/2026/VBHN-TT-BNNMT",
+      "so_hieu_khac": [
+        "124/VBHN-BNNMT",
+        "124/2026/VBHN-BNNMT"
+      ],
+      "loai": "VAN_BAN_HOP_NHAT",
+      "ten": "Ban hành Quy chuẩn kỹ thuật Quốc gia về Kiểm dịch và Bảo vệ thực vật",
+      "co_quan": "BNNMT",
+      "ngay_ban_hanh": "2026-12-10",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/kiem-dich",
+        "kiem-tra-chuyen-nganh/bnnmt"
+      ],
+      "quan_he": {
+        "hop_nhat": [
+          {
+            "so_hieu": "15/2023/TT-BNNPTNT",
+            "tu_ngay": "2026-12-10",
+            "pham_vi": "Bãi bỏ khoản 1, 2 và 5 Điều 1 TT 26/2010/TT-BNNPTNT (hiệu lực từ 05-02-2024)"
+          },
+          {
+            "so_hieu": "12/2025/TT-BNNMT",
+            "tu_ngay": "2026-12-10",
+            "pham_vi": "Quy định phân cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực trồng trọt và bảo vệ thực vật (hiệu lực từ 01-07-2025)"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/124-vbhn-bnnmt.signed.pdf",
+          "truy_cap": "2026-12-13"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220570",
+          "truy_cap": "2026-12-13"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/124-2026-vbhn-tt-bnnmt.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (124-vbhn-bnnmt.signed.pdf, 75 trang, SHA-256 089f52f3d0ab750d39bb76e45f860c64243a25b1c031ebff1b7073dbf36ff7b1) và vanban.chinhphu.vn (docid=220570): ban hành ngày 10-12-2026 (ký số 11-12-2026); hợp nhất Thông tư 26/2010/TT-BNNPTNT (chưa có trong sổ) với TT 15/2023/TT-BNNPTNT và TT 12/2025/TT-BNNMT, gồm QCVN 01-16:2010, QCVN 01-17:2010 (kiểm dịch côn trùng có ích và giống cây có múi nhập khẩu), QCVN 01-19:2010 và các QCVN xông hơi/kiểm dịch thực vật. Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-13",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Ban hành kèm theo Thông tư này các Quy chuẩn kỹ thuật quốc gia về lĩnh vực Kiểm dịch và Bảo vệ thực vật: 1.2 (được bãi bỏ) 2.3 (được bãi bỏ) 3. Quy chuẩn Kỹ thuật quốc gia về Quy trình kiểm dịch côn trùng có ích nhập khẩu trong khu cách ly kiểm dịch thực vật Ký hiệu: QCVN 01-16 : 2010/BNNPTNT.",
+            "trang_pdf": 2,
+            "sha256_pdf": "089f52f3d0ab750d39bb76e45f860c64243a25b1c031ebff1b7073dbf36ff7b1"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Thông tư này có hiệu lực sau 6 tháng, kể từ ngày ký ban hành.5 Khoản 1, điểm a khoản 2 Điều 3 Thông tư số 15/2023/TT-BNNPTNT, có hiệu lực kể từ ngày 05 tháng 02 năm 2024 quy định như sau: “Điều 3. Điều khoản thi hành 1. Thông tư này có hiệu lực từ ngày 05 tháng 02 năm 2024.",
+            "trang_pdf": 3,
+            "sha256_pdf": "089f52f3d0ab750d39bb76e45f860c64243a25b1c031ebff1b7073dbf36ff7b1"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Chánh Văn phòng Bộ, Vụ trưởng Vụ Khoa học và Công nghệ 6, Cục trưởng Cục Trồng trọt và Bảo vệ thực vật 7, Thủ trưởng các đơn vị và cá nhân có liên quan chịu trách nhiệm tổ chức thực hiện. Trong quá trình thực hiện, nếu có vấn đề vướng mắc, đề nghị các cơ quan, tổ chức, cá nhân kịp thời phản ánh về Bộ Nông nghiệp và Môi trường8 để Bộ nghiên cứu, sửa đổi, bổ sung./.",
+            "trang_pdf": 4,
+            "sha256_pdf": "089f52f3d0ab750d39bb76e45f860c64243a25b1c031ebff1b7073dbf36ff7b1"
+          }
+        ]
+      },
+      "slug": "124-2026-vbhn-tt-bnnmt",
+      "van": "edc66ff7ec6a6695cf73cf665f1f6a576bb74409120d4ed7bd98fec6a714be84",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:124-tb-chq-2025",
@@ -43709,6 +43813,13 @@
             "so_hieu": "15/2023/TT-BNNPTNT",
             "tu_ngay": "2026-12-07",
             "pham_vi": "Bãi bỏ khoản 1 Điều 1 TT 55/2009/TT-BNNPTNT (hiệu lực từ 05-02-2024)"
+          },
+          {
+            "tu": "124/2026/VBHN-TT-BNNMT",
+            "quan_he": "hop_nhat",
+            "so_hieu": "15/2023/TT-BNNPTNT",
+            "tu_ngay": "2026-12-10",
+            "pham_vi": "Bãi bỏ khoản 1, 2 và 5 Điều 1 TT 26/2010/TT-BNNPTNT (hiệu lực từ 05-02-2024)"
           }
         ]
       }
@@ -75401,6 +75512,12 @@
             "tu": "78/2026/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "22/2026/NĐ-CP"
+          },
+          {
+            "tu": "87/2026/TT-BXD",
+            "quan_he": "huong_dan",
+            "so_hieu": "22/2026/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết Luật Tiêu chuẩn và quy chuẩn kỹ thuật"
           }
         ]
       }
@@ -107667,6 +107784,69 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:3316-qd-bct-2026",
+      "so_hieu": "3316/QĐ-BCT",
+      "loai": "QUYET_DINH",
+      "ten": "Không rà soát việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm nhôm có xuất xứ từ Cộng hòa nhân dân Trung Hoa",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2026-12-10",
+      "hieu_luc_tu": "2026-12-10",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "phong-ve-thuong-mai/chong-ban-pha-gia"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "05/2017/QH14",
+            "pham_vi": "Luật Quản lý ngoại thương"
+          },
+          {
+            "so_hieu": "86/2025/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết một số điều của Luật Quản lý ngoại thương về các biện pháp phòng vệ thương mại"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD%203316%20QD-BCT%20khong%20ra%20soat%2010_12_2026.pdf",
+          "truy_cap": "2026-12-13"
+        },
+        {
+          "url": "https://pvtm.gov.vn/default.aspx?page=news-detail&do=detail&category_id=91b07cf1-3658-4f39-b688-73b9e8ff8a05&id=ce7b224a-1f3a-44ee-8bdf-bc3349ad784e",
+          "truy_cap": "2026-12-13"
+        }
+      ],
+      "toan_van": [
+        "raw/download/pvtm.gov.vn/3316-qd-bct-2026.pdf",
+        "raw/ocr/3316-qd-bct-2026.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu PDF gốc trên Cục Phòng vệ thương mại (pvtm.gov.vn, 2 trang, SHA-256 31f4686b4c3577abb5021b479cab2298c25ecae14508ec3c5f9dc855b5f8f4e3) qua raw/ocr/3316-qd-bct-2026.ocr.txt: Quyết định 3316/QĐ-BCT ngày 10-12-2026 không rà soát việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm nhôm quy định tại Quyết định 2531/QĐ-BCT ngày 23-09-2024 (vụ việc ER01.AD05) theo đề nghị của Công ty Guangdong Golden Aluminum Co., Ltd.; Điều 2 quy định có hiệu lực kể từ ngày ban hành (10-12-2026).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-13",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Không rà soát việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm nhôm được quy định cụ thể tại Quyết định số 2531/QD-BCT ngày 23 tháng 9 năm 2024 theo đề nghị của Công ty Guangdong Golden Aluminum Co., Ltd.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Quyết định này có hiệu lực kế từ ngày ban hành. \"Điều 3. Chánh Văn phòng Bộ, Cục trưởng Cục Phòng vệ thương mại và Công ty Guangdong Golden Aluminum Co., Ltd chịu trách nhiệm thi hành Quyết định nh”",
+            "trang_pdf": 2
+          }
+        ]
+      },
+      "ghi_chu": "Radar 2026-12-11 (#1118): Giữ nguyên biện pháp CBPG nhôm Trung Quốc theo QĐ 2531/QĐ-BCT (ER01.AD05), không rà soát cho Guangdong Golden Aluminum Co., Ltd.",
+      "slug": "3316-qd-bct-2026",
+      "van": "82ae91a53258790be05ceb644f7bb1197df70fa0022395db5ae4dff8bf448749",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:3318-qd-btc-2026",
       "so_hieu": "3318/QĐ-BTC",
       "loai": "QUYET_DINH",
@@ -107965,6 +108145,79 @@
       "toan_van": "raw/download/files.customs.gov.vn/333-nvthq-qlt-2025.pdf",
       "slug": "333-nvthq-qlt-2025",
       "van": "f2d571f07a7c4dc59557a5e84eb7270283d0a65999c207182f26153679b5b22e",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:3334-qd-bct-2026",
+      "so_hieu": "3334/QĐ-BCT",
+      "loai": "QUYET_DINH",
+      "ten": "Điều tra áp dụng biện pháp chống bán phá giá đối với một số sản phẩm polyethylene terephthalate (PET) có xuất xứ từ Cộng hòa nhân dân Trung Hoa",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2026-12-11",
+      "hieu_luc_tu": "2026-12-11",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "phong-ve-thuong-mai/chong-ban-pha-gia"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "05/2017/QH14",
+            "pham_vi": "Luật Quản lý ngoại thương"
+          },
+          {
+            "so_hieu": "86/2025/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết một số điều của Luật Quản lý ngoại thương về các biện pháp phòng vệ thương mại"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD%203334_BCT_%20dieu%20tra%20CBPG%20hat%20PET_11_12_2026.pdf",
+          "truy_cap": "2026-12-13"
+        },
+        {
+          "url": "https://pvtm.gov.vn/default.aspx?page=news-detail&do=detail&category_id=91b07cf1-3658-4f39-b688-73b9e8ff8a05&id=23d123cb-dec2-405b-b5c5-a32bf06d486d",
+          "truy_cap": "2026-12-13"
+        }
+      ],
+      "toan_van": [
+        "raw/download/pvtm.gov.vn/3334-qd-bct-2026.pdf",
+        "raw/ocr/3334-qd-bct-2026.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu PDF gốc trên Cục Phòng vệ thương mại (pvtm.gov.vn, 8 trang gồm Quyết định 4 điều và Thông báo kèm theo, SHA-256 28d77cdc388517f1f953cc572b8bdc5be475fce8976af202ba480eae926ad6d2) qua raw/ocr/3334-qd-bct-2026.ocr.txt: Quyết định 3334/QĐ-BCT ngày 11-12-2026 khởi xướng điều tra áp dụng biện pháp chống bán phá giá (mã vụ việc AD26) đối với hạt nhựa PET (nguyên sinh và tái chế, chỉ số độ nhớt >= 78 ml/g, mật độ 1,3–1,4 g/cm3) xuất xứ Trung Quốc thuộc mã HS 3907.61.00; Điều 3 quy định có hiệu lực thi hành kể từ ngày ban hành (11-12-2026). Đang trong giai đoạn điều tra.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-13",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Điều tra áp dụng biện pháp chống bán phá giá đối với một số sản phẩm polyethylene terephthalate (PET) có xuất xứ từ Cộng hòa nhân dân Trung Hoa được phân loại theo các mã HS 3907.61.00 (mã vụ việc: AD26) với nội dung chỉ tiết nêu tại Thông báo kèm theo Quyết định này.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Trình tự, thủ tục điều tra thực hiện theo quy định pháp luật về phòng vệ thương mại của Việt Nam.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Quyết định này có hiệu lực thi hành kể từ ngày ban hành.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Chánh Văn phòng Bộ, Cục trưởng Cục Phòng vệ thương mại và Thủ trưởng các đơn vị, các bên liên quan chịu trách nhiệm thi hành Quyết định này./. xi",
+            "trang_pdf": 2
+          }
+        ]
+      },
+      "ghi_chu": "Radar 2026-12-11 (#1118): Khởi xướng điều tra CBPG hạt nhựa PET xuất xứ Trung Quốc (mã vụ việc AD26, mã HS 3907.61.00; biên độ cáo buộc 30,8%).",
+      "slug": "3334-qd-bct-2026",
+      "van": "012e4cd6d6d47e884f02473f8aac5d95575cf8e83495a124c142f4314e09bcba",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -122921,7 +123174,7 @@
       "co_quan": "CP",
       "ngay_ban_hanh": "2026-10-26",
       "hieu_luc_tu": "2026-12-12",
-      "tinh_trang": "CHUA_CO_HIEU_LUC",
+      "tinh_trang": "CON_HIEU_LUC",
       "nhanh": [
         "kiem-tra-chuyen-nganh/bnnmt"
       ],
@@ -123011,7 +123264,7 @@
       },
       "ghi_chu": "Phân cấp thủ tục đăng ký, điều chỉnh, hủy dự án và cấp tín chỉ các-bon trong nước về Chủ tịch UBND cấp tỉnh; tách phần tín chỉ các-bon rừng dẫn chiếu sang NĐ 180/2026/NĐ-CP (chưa lập mục riêng trong sổ). Hiệu lực từ 12-12-2026 (sắp có hiệu lực sau 5 ngày kể từ 07-12-2026).",
       "slug": "396-2026-nd-cp",
-      "van": "c6875500bfe93e82c14ad0cceb7a1e12462547e51addbed9b94f761692729123",
+      "van": "4d63cc6933dbd1e424dcbf7f0d403e434a7906ed614e1a75c3d52c8515113d54",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
         "duoc_hop_nhat_boi": [
@@ -132188,6 +132441,101 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:437-2026-nd-cp",
+      "so_hieu": "437/2026/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 46/2020/NĐ-CP ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2026-12-08",
+      "hieu_luc_tu": "2027-03-01",
+      "tinh_trang": "CHUA_CO_HIEU_LUC",
+      "nhanh": [
+        "hai-quan/thu-tuc",
+        "hai-quan/kiem-tra-giam-sat"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "54/2014/QH13",
+            "pham_vi": "Luật Hải quan"
+          },
+          {
+            "so_hieu": "05/2017/QH14",
+            "pham_vi": "Luật Quản lý ngoại thương"
+          }
+        ],
+        "sua_doi": [
+          {
+            "so_hieu": "46/2020/NĐ-CP",
+            "tu_ngay": "2027-03-01",
+            "pham_vi": "Bổ sung khoản 8 Điều 6; sửa đổi, bổ sung Điều 22, khoản 1 và điểm a khoản 2 Điều 34, khoản 3 Điều 35; thay thế một số cụm từ về tên gọi cơ quan hải quan và Bộ Xây dựng"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/437_2026_ndcp_08122026-signed.signed.pdf",
+          "truy_cap": "2026-12-13"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220551",
+          "truy_cap": "2026-12-13"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/437-2026-nd-cp.pdf",
+        "raw/ocr/437-2026-nd-cp.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (437_2026_ndcp_08122026-signed.signed.pdf, 7 trang, SHA-256 4255fd832d0e9ab21559209a7ed56294c9788fd1f0ad788e32d7ba7ef7cb20fd) qua raw/ocr/437-2026-nd-cp.ocr.txt và vanban.chinhphu.vn (docid=220551): ban hành ngày 08-12-2026; Điều 6 quy định có hiệu lực thi hành từ ngày 01-03-2027 (chưa có hiệu lực tính đến 13-12-2026).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-13",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Bồ sung khoản 8 Điều 6 “8, Việc khai thác, kết nối, chia sẻ, tái sử dụng dữ liệu có liên quan đến Nghị định này giữa Hệ thống ACTS, các cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành và các hệ thống thông tin có liên quan được thực hiện theo quy định của pháp luật và điều ước quốc tế mà Việt Nam là thành viên, bảo đảm phù hợp với chức năng, thiết kế và khả năng kỹ thuật của các hệ thống thông tin”.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Sửa đỗi, bỗ sung Điều 22 “Điều 22. Đăng ký, sửa doi, bo sung, hủy hiệu lực tài khoản người sử dụng Hệ thống ACTS 1. Dang ký tài khoản người sử dụng: a) Doanh nghiệp gửi hồ sơ đến Cục Hải quan thông qua một trong các cách thức sau: qua Công dịch vụ công quốc gia, qua Hệ thống cung câp dịch vu công trực tuyến, gửi trực tiếp hoặc qua dịch vụ bưu chính, hồ sơ bao gồm:",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Sửa đổi, bồ sung một số khoản, điểm của Điều 34 1. Sửa đổi, bỗổ sung khoản 1 như sau: “1. Trách nhiệm của doanh nghiệp Doanh nghiệp đối chiếu với các điều kiện quy định tại Điều 32 Nghị định này, gửi hồ sơ đến Cục Hải quan thông qua một trong các cách thức sau: qua Cổng dịch vụ công quốc gia, qua Hệ thống cung cấp dịch vụ công trực tuyến, gửi trực tiếp hoặc qua dịch vụ bưu chính, hồ sơ bao gồm:",
+            "trang_pdf": 4
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Sửa déi, bỗ sung khoản 3 Điều 35 “3. Trách nhiệm của doanh nghiệp quá cảnh được ưu tiên: a) Thông báo cho Cục Hải quan theo mẫu do Bộ Tài chính ban hành về các điều kiện mà doanh nghiệp không còn đáp ứng theo quy định tại Điều 32 Nghị định này thông qua một trong các cách thức sau: qua Công dịch vu công quốc gia, qua Hệ thống cung cấp dịch vụ công trực tuyến, gửi trực tiếp hoặc qua dịch vụ bưu chính.",
+            "trang_pdf": 5
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "2h Thay thé cụm từ “Tổng cục Hải quan” tại khoản 2 Điều 12, khoản 2 Điều 13, khoản 2 Điêu 16, khoản 1 Điêu 18, khoản 2 Điêu 34, khoản 4, khoản 5 Điêu 35, khoản 2 Điêu 37, khoản 3 Điêu 39 băng cụm từ “Cục Hải quan”. 2. Thay thé cum từ “Chi cục Hải quan” tại khoản 4 Điều 6 bằng cụm từ sa?",
+            "trang_pdf": 6
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Điều khoản thi hành Nghị định này có hiệu lực thi hành từ ngày 01 tháng 03 năm 2027.",
+            "trang_pdf": 6
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Điều khoản chuyén tiếp Đối với hồ sơ đăng ký, sửa đổi, bổ sung, hủy hiệu lực tài khoản người sử dụng Hệ thống ACTS;",
+            "trang_pdf": 7
+          }
+        ]
+      },
+      "slug": "437-2026-nd-cp",
+      "van": "b357c7b3ca69ea0bfd55aee149c05a6c3d01e346c7ac6a16e3c292edc4387a8d",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:4375-tb-tchq-2022",
       "so_hieu": "4375/TB-TCHQ/2022",
       "loai": "THONG_BAO",
@@ -135117,7 +135465,17 @@
       "slug": "46-2020-nd-cp",
       "van": "c4626ec1c955eea30a53fc07a022fe83fa4ed70b7b23416f4653a4b5e6e9de15",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "437/2026/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "46/2020/NĐ-CP",
+            "tu_ngay": "2027-03-01",
+            "pham_vi": "Bổ sung khoản 8 Điều 6; sửa đổi, bổ sung Điều 22, khoản 1 và điểm a khoản 2 Điều 34, khoản 3 Điều 35; thay thế một số cụm từ về tên gọi cơ quan hải quan và Bộ Xây dựng"
+          }
+        ]
+      }
     },
     {
       "id": "vb:46-2024-nd-cp",
@@ -136064,14 +136422,17 @@
     {
       "id": "vb:4661-tb-tchq-2020",
       "so_hieu": "4661/TB-TCHQ/2020",
+      "so_hieu_khac": [
+        "4661/TB-TCHQ"
+      ],
       "loai": "THONG_BAO",
       "loai_phan_loai": "KIEM_TRA_XAC_DINH_LAI",
       "loai_phan_loai_can_cu": "proxy_ket_qua_phan_loai_title",
       "loai_phan_loai_ngay": "2026-10-14",
       "ten": "Phân loại mã HS theo tracuuhs.com (1806.90.90)",
       "co_quan": "TCHQ",
-      "ngay_ban_hanh": "2020-01-01",
-      "hieu_luc_tu": "2020-01-01",
+      "ngay_ban_hanh": "2020-07-13",
+      "hieu_luc_tu": "2020-07-13",
       "tinh_trang": "CHUA_XAC_MINH",
       "nhanh": [
         "phan-loai-hs"
@@ -136092,7 +136453,7 @@
       ],
       "toan_van": "chua_co",
       "slug": "4661-tb-tchq-2020",
-      "van": "d4d1d70e2a240190a1e7ff9c321a0ed01f2b83fe0f9233000a3bae8d6aabad54",
+      "van": "cf94a569c601893f7414e48351ba7a51deb4122593ad185147fe79f9479e124e",
       "bac_nguon_cao_nhat": "C",
       "quan_he_nguoc": {}
     },
@@ -146567,6 +146928,12 @@
             "so_hieu": "54/2014/QH13",
             "tu_ngay": "2027-03-01",
             "pham_vi": "Quy định chi tiết quản lý hải quan đối với hàng hóa XNK qua nền tảng thương mại điện tử"
+          },
+          {
+            "tu": "437/2026/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "54/2014/QH13",
+            "pham_vi": "Luật Hải quan"
           },
           {
             "tu": "45/2016/NĐ-CP",
@@ -161851,6 +162218,12 @@
             "so_hieu": "68/2006/QH11"
           },
           {
+            "tu": "87/2026/TT-BXD",
+            "quan_he": "huong_dan",
+            "so_hieu": "68/2006/QH11",
+            "pham_vi": "Luật Tiêu chuẩn và quy chuẩn kỹ thuật"
+          },
+          {
             "tu": "93/2025/TT-BNNMT",
             "quan_he": "huong_dan",
             "so_hieu": "68/2006/QH11",
@@ -163870,6 +164243,12 @@
             "tu": "74/2026/TT-BNNMT",
             "quan_he": "huong_dan",
             "so_hieu": "70/2025/QH15"
+          },
+          {
+            "tu": "87/2026/TT-BXD",
+            "quan_he": "huong_dan",
+            "so_hieu": "70/2025/QH15",
+            "pham_vi": "Luật sửa đổi Luật Tiêu chuẩn và quy chuẩn kỹ thuật"
           },
           {
             "tu": "93/2025/TT-BNNMT",
@@ -176158,6 +176537,18 @@
             "tu": "2948/QĐ-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "86/2025/NĐ-CP"
+          },
+          {
+            "tu": "3316/QĐ-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "86/2025/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết một số điều của Luật Quản lý ngoại thương về các biện pháp phòng vệ thương mại"
+          },
+          {
+            "tu": "3334/QĐ-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "86/2025/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết một số điều của Luật Quản lý ngoại thương về các biện pháp phòng vệ thương mại"
           }
         ]
       }
@@ -176545,6 +176936,89 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:87-2026-tt-bxd",
+      "so_hieu": "87/2026/TT-BXD",
+      "loai": "THONG_TU",
+      "ten": "Ban hành Sửa đổi 1:2026 QCVN 23:2025/BXD - Quy chuẩn kỹ thuật quốc gia về phương tiện giao thông đường sắt trong kiểm tra định kỳ, hoán cải, nhập khẩu đã qua sử dụng và Sửa đổi 1:2026 QCVN 25:2025/BXD - Quy chuẩn kỹ thuật quốc gia về toa xe, phương tiện chuyên dùng không tự hành trong kiểm tra sản xuất lắp ráp và nhập khẩu mới",
+      "co_quan": "BXD",
+      "ngay_ban_hanh": "2026-12-03",
+      "hieu_luc_tu": "2027-02-01",
+      "tinh_trang": "CHUA_CO_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bxd"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "68/2006/QH11",
+            "pham_vi": "Luật Tiêu chuẩn và quy chuẩn kỹ thuật"
+          },
+          {
+            "so_hieu": "70/2025/QH15",
+            "pham_vi": "Luật sửa đổi Luật Tiêu chuẩn và quy chuẩn kỹ thuật"
+          },
+          {
+            "so_hieu": "95/2025/QH15",
+            "pham_vi": "Luật Đường sắt"
+          },
+          {
+            "so_hieu": "22/2026/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết Luật Tiêu chuẩn và quy chuẩn kỹ thuật"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/87-bxd.signed.pdf",
+          "truy_cap": "2026-12-13"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220566",
+          "truy_cap": "2026-12-13"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/87-bxd-pl1.pdf",
+          "truy_cap": "2026-12-13"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/87-bxd-pl2.pdf",
+          "truy_cap": "2026-12-13"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/87-2026-tt-bxd.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF phần lời bậc A có lớp chữ trên datafiles.chinhphu.vn (87-bxd.signed.pdf, 2 trang, SHA-256 f237b46313c3d1bdf312c2cb4029ac6e4ab778daa016d6c0804cda099080299f) và vanban.chinhphu.vn (docid=220566): Thứ trưởng Bùi Xuân Dũng ký ngày 03-12-2026; Điều 2 quy định có hiệu lực thi hành từ ngày 01-02-2027 (chưa có hiệu lực tính đến 13-12-2026); Điều 3 quy định chuyển tiếp tiếp tục áp dụng QCVN 23:2025/BXD, QCVN 25:2025/BXD ban hành kèm TT 44/2025/TT-BXD (chưa có trong sổ) cho hồ sơ đã tiếp nhận trước ngày hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-13",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Ban hành kèm theo Thông tư này 1. Sửa đổi 1:2026 QCVN 23:2025/BXD - Quy chuẩn kỹ thuật quốc gia về phương tiện giao thông đường sắt trong kiểm tra định kỳ, hoán cải, nhập khẩu đã qua sử dụng. 2. Sửa đổi 1:2026 QCVN 25:2025/BXD - Quy chuẩn kỹ thuật quốc gia về toa xe, phương tiện chuyên dùng không tự hành trong kiểm tra sản xuất lắp ráp và nhập khẩu mới.",
+            "trang_pdf": 1,
+            "sha256_pdf": "f237b46313c3d1bdf312c2cb4029ac6e4ab778daa016d6c0804cda099080299f"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Hiệu lực thi hành Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 02 năm 2027.",
+            "trang_pdf": 2,
+            "sha256_pdf": "f237b46313c3d1bdf312c2cb4029ac6e4ab778daa016d6c0804cda099080299f"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Điều khoản chuyển tiếp Hồ sơ đề nghị kiểm tra, chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường hợp lệ đã được Tổ chức kiểm tra tiếp nhận trước ngày Thông tư này có hiệu lực thi hành mà chưa hoàn thành việc kiểm tra, chứng nhận thì tiếp tục áp dụng QCVN 23:2025/BXD, QCVN 25:2025/BXD ban hành kèm theo Thông tư số 44/2025/TT-BXD ngày 09 tháng 12 năm 2025 của Bộ trưởng Bộ Xây dựng ban hành các Quy chuẩn kỹ thuật quốc gia về đường",
+            "trang_pdf": 2,
+            "sha256_pdf": "f237b46313c3d1bdf312c2cb4029ac6e4ab778daa016d6c0804cda099080299f"
+          }
+        ]
+      },
+      "slug": "87-2026-tt-bxd",
+      "van": "c65455af3711ff03940d18d78ddf861d74dcfc82cefe1ee289592f80864f1115",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:87-tb-tchq-2024",
       "so_hieu": "87/TB-TCHQ/2024",
       "loai": "THONG_BAO",
@@ -176715,6 +177189,72 @@
       ],
       "slug": "88-2015-qh13",
       "van": "3d52253c9d2b60a4c09fe19e1a5a81dace5ce256d8c240849f79f2dcd26c015d",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:88-2026-tt-bxd",
+      "so_hieu": "88/2026/TT-BXD",
+      "loai": "THONG_TU",
+      "ten": "Ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng",
+      "co_quan": "BXD",
+      "ngay_ban_hanh": "2026-12-09",
+      "hieu_luc_tu": "2027-02-01",
+      "tinh_trang": "CHUA_CO_HIEU_LUC",
+      "nhanh": [
+        "quan-ly-ngoai-thuong/giay-phep"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "05/2017/QH14",
+            "pham_vi": "Luật Quản lý ngoại thương"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/88-bxd.signed.pdf",
+          "truy_cap": "2026-12-13"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220567",
+          "truy_cap": "2026-12-13"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/88-2026-tt-bxd.pdf",
+      "danh_muc_hs": {
+        "tep": "danh-muc/88-2026-tt-bxd.csv",
+        "phien_ban_ahtn": "AHTN_2022",
+        "nguon": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/88-bxd.signed.pdf",
+        "trich_boi": "antigravity@ozvietnam",
+        "ngay": "2026-12-13",
+        "da_doi_chieu": true,
+        "ghi_chu": "Phụ lục (PDF trang 1–8): 17 dòng thuộc 2 lĩnh vực Hàng không dân dụng (nhóm 9014, 8526, 8411) và Hàng hải (nhóm 8906.90, 8501, 8544, 8408)."
+      },
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (88-bxd.signed.pdf, 9 trang, SHA-256 59d575a32fb246dcae2f6926e7b59683f74d5569883aaa7d1a23f5d81332daf7) và vanban.chinhphu.vn (docid=220567): Thứ trưởng Nguyễn Xuân Sang ký ngày 09-12-2026; Điều 2 khoản 1 quy định có hiệu lực thi hành từ ngày 01-02-2027 (chưa có hiệu lực tính đến 13-12-2026); hướng dẫn Luật 05/2017/QH14 và NĐ 259/2025/NĐ-CP về kiểm soát thương mại chiến lược (NĐ 259/2025/NĐ-CP chưa có trong sổ).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-13",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Ban hành kèm theo Thông tư này Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng.",
+            "trang_pdf": 1,
+            "sha256_pdf": "59d575a32fb246dcae2f6926e7b59683f74d5569883aaa7d1a23f5d81332daf7"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành từ ngày 01 tháng 02 năm 2027. 2. Trong quá trình thực hiện Thông tư này, nếu phát sinh vướng mắc trong việc xác định hàng hóa thuộc Danh mục, thương nhân, cơ quan, tổ chức có liên quan gửi hồ sơ, tài liệu kỹ thuật liên quan về Bộ Xây dựng để xem xét, xử lý theo thẩm quyền hoặc phối hợp với cơ quan có liên quan xử lý theo quy định./.",
+            "trang_pdf": 1,
+            "sha256_pdf": "59d575a32fb246dcae2f6926e7b59683f74d5569883aaa7d1a23f5d81332daf7"
+          }
+        ]
+      },
+      "slug": "88-2026-tt-bxd",
+      "van": "ab44ade0617a462ba09b3740d7b87828a6c0881276b41248b7c7e68db4d1b220",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -180754,6 +181294,12 @@
             "tu": "128/2026/NĐ-CP",
             "quan_he": "huong_dan",
             "so_hieu": "95/2025/QH15"
+          },
+          {
+            "tu": "87/2026/TT-BXD",
+            "quan_he": "huong_dan",
+            "so_hieu": "95/2025/QH15",
+            "pham_vi": "Luật Đường sắt"
           }
         ]
       }

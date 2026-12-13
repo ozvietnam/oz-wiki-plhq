@@ -1,24 +1,24 @@
 {
- "phien_ban": "2026-12-10",
+ "phien_ban": "2026-12-13",
  "luoc_do_phien_ban": "1.7.0",
  "chuan_thuc_the": "thuc-the-plhq@1",
  "lop_du_lieu": "RUT_TU_LUAT",
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
- "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-10).",
+ "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-13).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "thong_ke": {
-  "tong_thuc_the": 5282,
+  "tong_thuc_the": 5299,
   "so_chu_the_tuan_thu": 8,
-  "tong_diem_neo_dieu_khoan": 7450,
-  "so_dieu_khoan_nguon_a_da_quet": 21705,
+  "tong_diem_neo_dieu_khoan": 7474,
+  "so_dieu_khoan_nguon_a_da_quet": 21735,
   "theo_nhom": {
    "LOAI_HINH_HAI_QUAN": 40,
-   "QUY_CHUAN_TIEU_CHUAN": 113,
+   "QUY_CHUAN_TIEU_CHUAN": 125,
    "CHUNG_TU_BIEU_MAU": 1406,
    "THU_TUC_CHUYEN_NGANH": 27,
-   "THOI_HAN_LUAT_DINH": 2387,
+   "THOI_HAN_LUAT_DINH": 2391,
    "CO_QUAN_THAM_QUYEN": 27,
-   "BIEN_PHAP_PVTM": 24,
+   "BIEN_PHAP_PVTM": 25,
    "HOA_CHAT_CAS": 1258
   }
  },
@@ -2735,6 +2735,261 @@
    "van": "ecc1162dcdbced983e31ac44c47c078f8e9b039e358ab3d1d02c6ea49bf74137"
   },
   {
+   "id": "qc:qcvn-01-14-2010-bnnptnt",
+   "nhom": "QUY_CHUAN_TIEU_CHUAN",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "QCVN 01-14:2010/BNNPTNT",
+   "ten": "Quy chuẩn kỹ thuật quốc gia QCVN 01-14:2010/BNNPTNT",
+   "tu_khoa_dong_nghia": [
+    "QCVN 01-14 : 2010/BNNPTNT",
+    "QCVN 01-14:2010/BNNPTNT"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "124/2026/vbhn-tt-bnnmt",
+    "qc:qcvn-01-14-2010-bnnptnt",
+    "qcvn 01-14 : 2010/bnnptnt",
+    "qcvn 01-14:2010/bnnptnt",
+    "qcvn-01-14-2010-bnnptnt",
+    "quy chuẩn kỹ thuật quốc gia qcvn 01-14:2010/bnnptnt"
+   ],
+   "khoa_khong_dau": [
+    "124/2026/vbhn-tt-bnnmt",
+    "qc:qcvn-01-14-2010-bnnptnt",
+    "qcvn 01-14 : 2010/bnnptnt",
+    "qcvn 01-14:2010/bnnptnt",
+    "qcvn-01-14-2010-bnnptnt",
+    "quy chuan ky thuat quoc gia qcvn 01-14:2010/bnnptnt"
+   ],
+   "van_ban_can_cu": [
+    "124/2026/VBHN-TT-BNNMT"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:124-2026-vbhn-tt-bnnmt:d:3",
+     "so_hieu": "124/2026/VBHN-TT-BNNMT",
+     "vi_tri": [
+      375,
+      400
+     ],
+     "khop_nguyen_van": "QCVN 01-14 : 2010/BNNPTNT",
+     "van_tay": "f3e68ad584105c1a70a196f484575210382df2c35df0f9bb804df7ace1a20074"
+    }
+   ],
+   "thuoc_tinh": {
+    "phan_loai": "QCVN",
+    "so_lan_xuat_hien_dieu_khoan": 1
+   },
+   "van": "70806d8ce5d7af8b4ee0ac5e42a36032b53cf78ef3c1f03f9a71c543c16b1935"
+  },
+  {
+   "id": "qc:qcvn-01-15-2010-bnnptnt",
+   "nhom": "QUY_CHUAN_TIEU_CHUAN",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "QCVN 01-15:2010/BNNPTNT",
+   "ten": "Quy chuẩn kỹ thuật quốc gia QCVN 01-15:2010/BNNPTNT",
+   "tu_khoa_dong_nghia": [
+    "QCVN 01-15 : 2010/BNNPTNT",
+    "QCVN 01-15:2010/BNNPTNT"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "124/2026/vbhn-tt-bnnmt",
+    "qc:qcvn-01-15-2010-bnnptnt",
+    "qcvn 01-15 : 2010/bnnptnt",
+    "qcvn 01-15:2010/bnnptnt",
+    "qcvn-01-15-2010-bnnptnt",
+    "quy chuẩn kỹ thuật quốc gia qcvn 01-15:2010/bnnptnt"
+   ],
+   "khoa_khong_dau": [
+    "124/2026/vbhn-tt-bnnmt",
+    "qc:qcvn-01-15-2010-bnnptnt",
+    "qcvn 01-15 : 2010/bnnptnt",
+    "qcvn 01-15:2010/bnnptnt",
+    "qcvn-01-15-2010-bnnptnt",
+    "quy chuan ky thuat quoc gia qcvn 01-15:2010/bnnptnt"
+   ],
+   "van_ban_can_cu": [
+    "124/2026/VBHN-TT-BNNMT"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:124-2026-vbhn-tt-bnnmt:d:3",
+     "so_hieu": "124/2026/VBHN-TT-BNNMT",
+     "vi_tri": [
+      417,
+      442
+     ],
+     "khop_nguyen_van": "QCVN 01-15 : 2010/BNNPTNT",
+     "van_tay": "9ab0331947a0e15154af77fdd087780a085b930757a6494ad0526b56d3209666"
+    }
+   ],
+   "thuoc_tinh": {
+    "phan_loai": "QCVN",
+    "so_lan_xuat_hien_dieu_khoan": 1
+   },
+   "van": "7e3a0cd3ebe7b2e3becc02c82d8e78ceb3638f7d827f39c844241f2ce55f0eda"
+  },
+  {
+   "id": "qc:qcvn-01-16-2010-bnnptnt",
+   "nhom": "QUY_CHUAN_TIEU_CHUAN",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "QCVN 01-16:2010/BNNPTNT",
+   "ten": "Quy chuẩn kỹ thuật quốc gia QCVN 01-16:2010/BNNPTNT",
+   "tu_khoa_dong_nghia": [
+    "QCVN 01-16 : 2010/BNNPTNT",
+    "QCVN 01-16:2010/BNNPTNT"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "124/2026/vbhn-tt-bnnmt",
+    "qc:qcvn-01-16-2010-bnnptnt",
+    "qcvn 01-16 : 2010/bnnptnt",
+    "qcvn 01-16:2010/bnnptnt",
+    "qcvn-01-16-2010-bnnptnt",
+    "quy chuẩn kỹ thuật quốc gia qcvn 01-16:2010/bnnptnt"
+   ],
+   "khoa_khong_dau": [
+    "124/2026/vbhn-tt-bnnmt",
+    "qc:qcvn-01-16-2010-bnnptnt",
+    "qcvn 01-16 : 2010/bnnptnt",
+    "qcvn 01-16:2010/bnnptnt",
+    "qcvn-01-16-2010-bnnptnt",
+    "quy chuan ky thuat quoc gia qcvn 01-16:2010/bnnptnt"
+   ],
+   "van_ban_can_cu": [
+    "124/2026/VBHN-TT-BNNMT"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:124-2026-vbhn-tt-bnnmt:d:1",
+     "so_hieu": "124/2026/VBHN-TT-BNNMT",
+     "vi_tri": [
+      276,
+      301
+     ],
+     "khop_nguyen_van": "QCVN 01-16 : 2010/BNNPTNT",
+     "van_tay": "8f312288292f689efda2d0e509f708eff3e2fd84cec13dca54fafc475b913576"
+    },
+    {
+     "id_dieu": "vb:124-2026-vbhn-tt-bnnmt:d:3",
+     "so_hieu": "124/2026/VBHN-TT-BNNMT",
+     "vi_tri": [
+      1608,
+      1633
+     ],
+     "khop_nguyen_van": "QCVN 01-16 : 2010/BNNPTNT",
+     "van_tay": "8f312288292f689efda2d0e509f708eff3e2fd84cec13dca54fafc475b913576"
+    },
+    {
+     "id_dieu": "vb:124-2026-vbhn-tt-bnnmt:d:3",
+     "so_hieu": "124/2026/VBHN-TT-BNNMT",
+     "vi_tri": [
+      1879,
+      1904
+     ],
+     "khop_nguyen_van": "QCVN 01-16 : 2010/BNNPTNT",
+     "van_tay": "8f312288292f689efda2d0e509f708eff3e2fd84cec13dca54fafc475b913576"
+    }
+   ],
+   "thuoc_tinh": {
+    "phan_loai": "QCVN",
+    "so_lan_xuat_hien_dieu_khoan": 3
+   },
+   "van": "d6eaa82d828f3b9a6dd7fd453104ed1dadc1ad6e8e6c05cee36d5ea02371581b"
+  },
+  {
+   "id": "qc:qcvn-01-17-2010-bnnptnt",
+   "nhom": "QUY_CHUAN_TIEU_CHUAN",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "QCVN 01-17:2010/BNNPTNT",
+   "ten": "Quy chuẩn kỹ thuật quốc gia QCVN 01-17:2010/BNNPTNT",
+   "tu_khoa_dong_nghia": [
+    "QCVN 01-17 : 2010/BNNPTNT",
+    "QCVN 01-17:2010/BNNPTNT"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "124/2026/vbhn-tt-bnnmt",
+    "qc:qcvn-01-17-2010-bnnptnt",
+    "qcvn 01-17 : 2010/bnnptnt",
+    "qcvn 01-17:2010/bnnptnt",
+    "qcvn-01-17-2010-bnnptnt",
+    "quy chuẩn kỹ thuật quốc gia qcvn 01-17:2010/bnnptnt"
+   ],
+   "khoa_khong_dau": [
+    "124/2026/vbhn-tt-bnnmt",
+    "qc:qcvn-01-17-2010-bnnptnt",
+    "qcvn 01-17 : 2010/bnnptnt",
+    "qcvn 01-17:2010/bnnptnt",
+    "qcvn-01-17-2010-bnnptnt",
+    "quy chuan ky thuat quoc gia qcvn 01-17:2010/bnnptnt"
+   ],
+   "van_ban_can_cu": [
+    "124/2026/VBHN-TT-BNNMT"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:124-2026-vbhn-tt-bnnmt:d:1",
+     "so_hieu": "124/2026/VBHN-TT-BNNMT",
+     "vi_tri": [
+      460,
+      485
+     ],
+     "khop_nguyen_van": "QCVN 01-17 : 2010/BNNPTNT",
+     "van_tay": "218b4e7cda85950aede7525589559d4aad9fb6dde6aeb3fb1c69bba4c67cdddd"
+    }
+   ],
+   "thuoc_tinh": {
+    "phan_loai": "QCVN",
+    "so_lan_xuat_hien_dieu_khoan": 1
+   },
+   "van": "04227b92be4d35d2af29847e74b3bdcfed6b4468b34f957d6df2cfde854ff6e4"
+  },
+  {
+   "id": "qc:qcvn-01-19-2010-bnnptnt",
+   "nhom": "QUY_CHUAN_TIEU_CHUAN",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "QCVN 01-19:2010/BNNPTNT",
+   "ten": "Quy chuẩn kỹ thuật quốc gia QCVN 01-19:2010/BNNPTNT",
+   "tu_khoa_dong_nghia": [
+    "QCVN 01-19 : 2010/BNNPTNT",
+    "QCVN 01-19:2010/BNNPTNT"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "124/2026/vbhn-tt-bnnmt",
+    "qc:qcvn-01-19-2010-bnnptnt",
+    "qcvn 01-19 : 2010/bnnptnt",
+    "qcvn 01-19:2010/bnnptnt",
+    "qcvn-01-19-2010-bnnptnt",
+    "quy chuẩn kỹ thuật quốc gia qcvn 01-19:2010/bnnptnt"
+   ],
+   "khoa_khong_dau": [
+    "124/2026/vbhn-tt-bnnmt",
+    "qc:qcvn-01-19-2010-bnnptnt",
+    "qcvn 01-19 : 2010/bnnptnt",
+    "qcvn 01-19:2010/bnnptnt",
+    "qcvn-01-19-2010-bnnptnt",
+    "quy chuan ky thuat quoc gia qcvn 01-19:2010/bnnptnt"
+   ],
+   "van_ban_can_cu": [
+    "124/2026/VBHN-TT-BNNMT"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:124-2026-vbhn-tt-bnnmt:d:1",
+     "so_hieu": "124/2026/VBHN-TT-BNNMT",
+     "vi_tri": [
+      586,
+      611
+     ],
+     "khop_nguyen_van": "QCVN 01-19 : 2010/BNNPTNT",
+     "van_tay": "ffc935f0f6ba5a0b945c9fbad9c56ea6dec6b51f3c87ca896b4fee31e4658bdb"
+    }
+   ],
+   "thuoc_tinh": {
+    "phan_loai": "QCVN",
+    "so_lan_xuat_hien_dieu_khoan": 1
+   },
+   "van": "fed68035f205c01efd8cf105b9488d77903ab4a23ff490b40d1cc7e5cf8b0c30"
+  },
+  {
    "id": "qc:qcvn-01-192-2020-bnnptnt",
    "nhom": "QUY_CHUAN_TIEU_CHUAN",
    "lop_du_lieu": "RUT_TU_LUAT",
@@ -2899,6 +3154,53 @@
     "so_lan_xuat_hien_dieu_khoan": 4
    },
    "van": "dee1cfce326e6c13a0383322dafff20277b502d628a7414d9331295a9eb5a032"
+  },
+  {
+   "id": "qc:qcvn-01-20-2010-bnnptnt",
+   "nhom": "QUY_CHUAN_TIEU_CHUAN",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "QCVN 01-20:2010/BNNPTNT",
+   "ten": "Quy chuẩn kỹ thuật quốc gia QCVN 01-20:2010/BNNPTNT",
+   "tu_khoa_dong_nghia": [
+    "QCVN 01-20 : 2010/BNNPTNT",
+    "QCVN 01-20:2010/BNNPTNT"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "124/2026/vbhn-tt-bnnmt",
+    "qc:qcvn-01-20-2010-bnnptnt",
+    "qcvn 01-20 : 2010/bnnptnt",
+    "qcvn 01-20:2010/bnnptnt",
+    "qcvn-01-20-2010-bnnptnt",
+    "quy chuẩn kỹ thuật quốc gia qcvn 01-20:2010/bnnptnt"
+   ],
+   "khoa_khong_dau": [
+    "124/2026/vbhn-tt-bnnmt",
+    "qc:qcvn-01-20-2010-bnnptnt",
+    "qcvn 01-20 : 2010/bnnptnt",
+    "qcvn 01-20:2010/bnnptnt",
+    "qcvn-01-20-2010-bnnptnt",
+    "quy chuan ky thuat quoc gia qcvn 01-20:2010/bnnptnt"
+   ],
+   "van_ban_can_cu": [
+    "124/2026/VBHN-TT-BNNMT"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:124-2026-vbhn-tt-bnnmt:d:1",
+     "so_hieu": "124/2026/VBHN-TT-BNNMT",
+     "vi_tri": [
+      2707,
+      2732
+     ],
+     "khop_nguyen_van": "QCVN 01-20 : 2010/BNNPTNT",
+     "van_tay": "e18dbc36999d83a57d7f994f30a666356a9f7f8c476e9718032cdd3646f53641"
+    }
+   ],
+   "thuoc_tinh": {
+    "phan_loai": "QCVN",
+    "so_lan_xuat_hien_dieu_khoan": 1
+   },
+   "van": "f285ec579d37b15cb203d060be4956d70b9a8df6886e169753358335d8c1b5f4"
   },
   {
    "id": "qc:qcvn-01-2012-bct",
@@ -3311,6 +3613,147 @@
     "so_lan_xuat_hien_dieu_khoan": 1
    },
    "van": "693e80205f8de5faea9b30d3338e7185474cd766fe4332a2d75df4b4dea29159"
+  },
+  {
+   "id": "qc:qcvn-01-21-2010-bnnptnt",
+   "nhom": "QUY_CHUAN_TIEU_CHUAN",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "QCVN 01-21:2010/BNNPTNT",
+   "ten": "Quy chuẩn kỹ thuật quốc gia QCVN 01-21:2010/BNNPTNT",
+   "tu_khoa_dong_nghia": [
+    "QCVN 01-21 : 2010/BNNPTNT",
+    "QCVN 01-21:2010/BNNPTNT"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "124/2026/vbhn-tt-bnnmt",
+    "qc:qcvn-01-21-2010-bnnptnt",
+    "qcvn 01-21 : 2010/bnnptnt",
+    "qcvn 01-21:2010/bnnptnt",
+    "qcvn-01-21-2010-bnnptnt",
+    "quy chuẩn kỹ thuật quốc gia qcvn 01-21:2010/bnnptnt"
+   ],
+   "khoa_khong_dau": [
+    "124/2026/vbhn-tt-bnnmt",
+    "qc:qcvn-01-21-2010-bnnptnt",
+    "qcvn 01-21 : 2010/bnnptnt",
+    "qcvn 01-21:2010/bnnptnt",
+    "qcvn-01-21-2010-bnnptnt",
+    "quy chuan ky thuat quoc gia qcvn 01-21:2010/bnnptnt"
+   ],
+   "van_ban_can_cu": [
+    "124/2026/VBHN-TT-BNNMT"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:124-2026-vbhn-tt-bnnmt:d:1",
+     "so_hieu": "124/2026/VBHN-TT-BNNMT",
+     "vi_tri": [
+      2833,
+      2858
+     ],
+     "khop_nguyen_van": "QCVN 01-21 : 2010/BNNPTNT",
+     "van_tay": "e4a4464a7f8851ebd246ed8e1bf9ea2e49620b3a1b624c2269847f5733f56f08"
+    }
+   ],
+   "thuoc_tinh": {
+    "phan_loai": "QCVN",
+    "so_lan_xuat_hien_dieu_khoan": 1
+   },
+   "van": "bf72d4309a00131a33372fd9ae1e9a945dd0d767718923043a6bd47b119ed1dc"
+  },
+  {
+   "id": "qc:qcvn-01-22-2010-bnnptnt",
+   "nhom": "QUY_CHUAN_TIEU_CHUAN",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "QCVN 01-22:2010/BNNPTNT",
+   "ten": "Quy chuẩn kỹ thuật quốc gia QCVN 01-22:2010/BNNPTNT",
+   "tu_khoa_dong_nghia": [
+    "QCVN 01-22 : 2010/BNNPTNT",
+    "QCVN 01-22:2010/BNNPTNT"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "124/2026/vbhn-tt-bnnmt",
+    "qc:qcvn-01-22-2010-bnnptnt",
+    "qcvn 01-22 : 2010/bnnptnt",
+    "qcvn 01-22:2010/bnnptnt",
+    "qcvn-01-22-2010-bnnptnt",
+    "quy chuẩn kỹ thuật quốc gia qcvn 01-22:2010/bnnptnt"
+   ],
+   "khoa_khong_dau": [
+    "124/2026/vbhn-tt-bnnmt",
+    "qc:qcvn-01-22-2010-bnnptnt",
+    "qcvn 01-22 : 2010/bnnptnt",
+    "qcvn 01-22:2010/bnnptnt",
+    "qcvn-01-22-2010-bnnptnt",
+    "quy chuan ky thuat quoc gia qcvn 01-22:2010/bnnptnt"
+   ],
+   "van_ban_can_cu": [
+    "124/2026/VBHN-TT-BNNMT"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:124-2026-vbhn-tt-bnnmt:d:1",
+     "so_hieu": "124/2026/VBHN-TT-BNNMT",
+     "vi_tri": [
+      2955,
+      2980
+     ],
+     "khop_nguyen_van": "QCVN 01-22 : 2010/BNNPTNT",
+     "van_tay": "af7fbc16bd104f364e6595ef755bf753b92b03cf5d54d3af0508acdec035719a"
+    }
+   ],
+   "thuoc_tinh": {
+    "phan_loai": "QCVN",
+    "so_lan_xuat_hien_dieu_khoan": 1
+   },
+   "van": "78689b2c5bac88d0f1241734b7f781bbcf33c6b80ae32ee6ec6feddac4403c55"
+  },
+  {
+   "id": "qc:qcvn-01-23-2010-bnnptnt",
+   "nhom": "QUY_CHUAN_TIEU_CHUAN",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "QCVN 01-23:2010/BNNPTNT",
+   "ten": "Quy chuẩn kỹ thuật quốc gia QCVN 01-23:2010/BNNPTNT",
+   "tu_khoa_dong_nghia": [
+    "QCVN 01-23 : 2010/BNNPTNT",
+    "QCVN 01-23:2010/BNNPTNT"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "124/2026/vbhn-tt-bnnmt",
+    "qc:qcvn-01-23-2010-bnnptnt",
+    "qcvn 01-23 : 2010/bnnptnt",
+    "qcvn 01-23:2010/bnnptnt",
+    "qcvn-01-23-2010-bnnptnt",
+    "quy chuẩn kỹ thuật quốc gia qcvn 01-23:2010/bnnptnt"
+   ],
+   "khoa_khong_dau": [
+    "124/2026/vbhn-tt-bnnmt",
+    "qc:qcvn-01-23-2010-bnnptnt",
+    "qcvn 01-23 : 2010/bnnptnt",
+    "qcvn 01-23:2010/bnnptnt",
+    "qcvn-01-23-2010-bnnptnt",
+    "quy chuan ky thuat quoc gia qcvn 01-23:2010/bnnptnt"
+   ],
+   "van_ban_can_cu": [
+    "124/2026/VBHN-TT-BNNMT"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:124-2026-vbhn-tt-bnnmt:d:1",
+     "so_hieu": "124/2026/VBHN-TT-BNNMT",
+     "vi_tri": [
+      3087,
+      3112
+     ],
+     "khop_nguyen_van": "QCVN 01-23 : 2010/BNNPTNT",
+     "van_tay": "34e3c3635cef2c5b7beabde9c3003b4307c53931a48e0a52741b49d9a9dee6a6"
+    }
+   ],
+   "thuoc_tinh": {
+    "phan_loai": "QCVN",
+    "so_lan_xuat_hien_dieu_khoan": 1
+   },
+   "van": "58d7c0f2ac795736ef1796266327a3973c115c1cfa466e7b66a40c15c54f64f6"
   },
   {
    "id": "qc:qcvn-01-29-2010-bnnptnt",
@@ -7131,6 +7574,60 @@
    "van": "92f4cb9ee87131dc2bb4d70c4c78bb15a2fa1cbd2442f78ffc1bcaa9f390bf01"
   },
   {
+   "id": "qc:qcvn-23-2025-bxd",
+   "nhom": "QUY_CHUAN_TIEU_CHUAN",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "QCVN 23:2025/BXD",
+   "ten": "QCVN 23:2025/BXD — Ban hành Sửa đổi 1:2026 QCVN 23:2025/BXD - Quy chuẩn kỹ thuật quốc gia về phương tiện giao thông đường sắt trong kiểm tra định kỳ, hoán cải, nhập khẩu đã qua sử dụng và Sửa đổi 1:2026 QCVN 25:2025/BXD - Quy chuẩn kỹ thuật quốc gia về toa xe, phương tiện chuyên dùng không tự hành trong kiểm tra sản xuất lắp ráp và nhập khẩu mới",
+   "tu_khoa_dong_nghia": [
+    "QCVN 23:2025/BXD"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "87/2026/tt-bxd",
+    "qc:qcvn-23-2025-bxd",
+    "qcvn 23:2025/bxd",
+    "qcvn 23:2025/bxd — ban hành sửa đổi 1:2026 qcvn 23:2025/bxd - quy chuẩn kỹ thuật quốc gia về phương tiện giao thông đường sắt trong kiểm tra định kỳ, hoán cải, nhập khẩu đã qua sử dụng và sửa đổi 1:2026 qcvn 25:2025/bxd - quy chuẩn kỹ thuật quốc gia về toa xe, phương tiện chuyên dùng không tự hành trong kiểm tra sản xuất lắp ráp và nhập khẩu mới",
+    "qcvn-23-2025-bxd"
+   ],
+   "khoa_khong_dau": [
+    "87/2026/tt-bxd",
+    "qc:qcvn-23-2025-bxd",
+    "qcvn 23:2025/bxd",
+    "qcvn 23:2025/bxd — ban hanh sua doi 1:2026 qcvn 23:2025/bxd - quy chuan ky thuat quoc gia ve phuong tien giao thong duong sat trong kiem tra dinh ky, hoan cai, nhap khau da qua su dung va sua doi 1:2026 qcvn 25:2025/bxd - quy chuan ky thuat quoc gia ve toa xe, phuong tien chuyen dung khong tu hanh trong kiem tra san xuat lap rap va nhap khau moi",
+    "qcvn-23-2025-bxd"
+   ],
+   "van_ban_can_cu": [
+    "87/2026/TT-BXD"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:87-2026-tt-bxd:d:1",
+     "so_hieu": "87/2026/TT-BXD",
+     "vi_tri": [
+      57,
+      73
+     ],
+     "khop_nguyen_van": "QCVN 23:2025/BXD",
+     "van_tay": "b7332639ed01eb077c604345963d41874482a590e3b3d55cc68113a4177438fe"
+    },
+    {
+     "id_dieu": "vb:87-2026-tt-bxd:d:3",
+     "so_hieu": "87/2026/TT-BXD",
+     "vi_tri": [
+      268,
+      284
+     ],
+     "khop_nguyen_van": "QCVN 23:2025/BXD",
+     "van_tay": "b7332639ed01eb077c604345963d41874482a590e3b3d55cc68113a4177438fe"
+    }
+   ],
+   "thuoc_tinh": {
+    "phan_loai": "QCVN",
+    "so_lan_xuat_hien_dieu_khoan": 2
+   },
+   "van": "dcaadb6f8c70299cf51008254b9d382222ae34e61b3f72e99009d401af309411"
+  },
+  {
    "id": "qc:qcvn-25-2025-bkhcn",
    "nhom": "QUY_CHUAN_TIEU_CHUAN",
    "lop_du_lieu": "RUT_TU_LUAT",
@@ -7173,6 +7670,60 @@
     "so_lan_xuat_hien_dieu_khoan": 1
    },
    "van": "966d44fdda9f1de5f744f86cc9ae9250b344f7b6f16f7db3e57dee55874ff600"
+  },
+  {
+   "id": "qc:qcvn-25-2025-bxd",
+   "nhom": "QUY_CHUAN_TIEU_CHUAN",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "QCVN 25:2025/BXD",
+   "ten": "QCVN 25:2025/BXD — Ban hành Sửa đổi 1:2026 QCVN 23:2025/BXD - Quy chuẩn kỹ thuật quốc gia về phương tiện giao thông đường sắt trong kiểm tra định kỳ, hoán cải, nhập khẩu đã qua sử dụng và Sửa đổi 1:2026 QCVN 25:2025/BXD - Quy chuẩn kỹ thuật quốc gia về toa xe, phương tiện chuyên dùng không tự hành trong kiểm tra sản xuất lắp ráp và nhập khẩu mới",
+   "tu_khoa_dong_nghia": [
+    "QCVN 25:2025/BXD"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "87/2026/tt-bxd",
+    "qc:qcvn-25-2025-bxd",
+    "qcvn 25:2025/bxd",
+    "qcvn 25:2025/bxd — ban hành sửa đổi 1:2026 qcvn 23:2025/bxd - quy chuẩn kỹ thuật quốc gia về phương tiện giao thông đường sắt trong kiểm tra định kỳ, hoán cải, nhập khẩu đã qua sử dụng và sửa đổi 1:2026 qcvn 25:2025/bxd - quy chuẩn kỹ thuật quốc gia về toa xe, phương tiện chuyên dùng không tự hành trong kiểm tra sản xuất lắp ráp và nhập khẩu mới",
+    "qcvn-25-2025-bxd"
+   ],
+   "khoa_khong_dau": [
+    "87/2026/tt-bxd",
+    "qc:qcvn-25-2025-bxd",
+    "qcvn 25:2025/bxd",
+    "qcvn 25:2025/bxd — ban hanh sua doi 1:2026 qcvn 23:2025/bxd - quy chuan ky thuat quoc gia ve phuong tien giao thong duong sat trong kiem tra dinh ky, hoan cai, nhap khau da qua su dung va sua doi 1:2026 qcvn 25:2025/bxd - quy chuan ky thuat quoc gia ve toa xe, phuong tien chuyen dung khong tu hanh trong kiem tra san xuat lap rap va nhap khau moi",
+    "qcvn-25-2025-bxd"
+   ],
+   "van_ban_can_cu": [
+    "87/2026/TT-BXD"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:87-2026-tt-bxd:d:1",
+     "so_hieu": "87/2026/TT-BXD",
+     "vi_tri": [
+      218,
+      234
+     ],
+     "khop_nguyen_van": "QCVN 25:2025/BXD",
+     "van_tay": "8bd25c57ab8c66a48ce05c6dd13c9eb95b4bcf6f61235399b43f6ff26f59b26e"
+    },
+    {
+     "id_dieu": "vb:87-2026-tt-bxd:d:3",
+     "so_hieu": "87/2026/TT-BXD",
+     "vi_tri": [
+      286,
+      302
+     ],
+     "khop_nguyen_van": "QCVN 25:2025/BXD",
+     "van_tay": "8bd25c57ab8c66a48ce05c6dd13c9eb95b4bcf6f61235399b43f6ff26f59b26e"
+    }
+   ],
+   "thuoc_tinh": {
+    "phan_loai": "QCVN",
+    "so_lan_xuat_hien_dieu_khoan": 2
+   },
+   "van": "7f48a4bc1e0ace87afe6b102e7c4a19b78fb5ae06cb2e3bd82b6d8d510042968"
   },
   {
    "id": "qc:qcvn-28-2026-bct",
@@ -7586,6 +8137,63 @@
     "so_lan_xuat_hien_dieu_khoan": 1
    },
    "van": "73543c29506567acf0eed96964ac95689fec5d5755659b61833b1fa7e54f5cf5"
+  },
+  {
+   "id": "tc:tcvn-3937-2007",
+   "nhom": "QUY_CHUAN_TIEU_CHUAN",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "TCVN 3937:2007",
+   "ten": "Tiêu chuẩn quốc gia TCVN 3937:2007",
+   "tu_khoa_dong_nghia": [
+    "TCVN 3937 : 2007",
+    "TCVN 3937:2007"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "124/2026/vbhn-tt-bnnmt",
+    "tc:tcvn-3937-2007",
+    "tcvn 3937 : 2007",
+    "tcvn 3937:2007",
+    "tcvn-3937-2007",
+    "tiêu chuẩn quốc gia tcvn 3937:2007"
+   ],
+   "khoa_khong_dau": [
+    "124/2026/vbhn-tt-bnnmt",
+    "tc:tcvn-3937-2007",
+    "tcvn 3937 : 2007",
+    "tcvn 3937:2007",
+    "tcvn-3937-2007",
+    "tieu chuan quoc gia tcvn 3937:2007"
+   ],
+   "van_ban_can_cu": [
+    "124/2026/VBHN-TT-BNNMT"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:124-2026-vbhn-tt-bnnmt:d:3",
+     "so_hieu": "124/2026/VBHN-TT-BNNMT",
+     "vi_tri": [
+      3045,
+      3061
+     ],
+     "khop_nguyen_van": "TCVN 3937 : 2007",
+     "van_tay": "5adf5437b71d296fe02bed365df21dd3c320aeafba0d4fd37e1f21848c8dd1c3"
+    },
+    {
+     "id_dieu": "vb:124-2026-vbhn-tt-bnnmt:d:3",
+     "so_hieu": "124/2026/VBHN-TT-BNNMT",
+     "vi_tri": [
+      4453,
+      4467
+     ],
+     "khop_nguyen_van": "TCVN 3937:2007",
+     "van_tay": "e98ec5e7c3ccad747cb97a52a5cb76d048cd35bdce30d6b0f53de1e8c636586a"
+    }
+   ],
+   "thuoc_tinh": {
+    "phan_loai": "TCVN",
+    "so_lan_xuat_hien_dieu_khoan": 2
+   },
+   "van": "c64cc1b1da3c93c59d133c785a2a364781176f5329957a561f8482206388bb58"
   },
   {
    "id": "tc:tcvn-4851-1989",
@@ -34148,6 +34756,7 @@
    "khoa_chinh_xac_nfc": [
     "07/2022/nđ-cp",
     "108/2026/vbhn-tt-bnnmt",
+    "124/2026/vbhn-tt-bnnmt",
     "14/2024/tt-bnnptnt",
     "15/2021/tt-bnnptnt",
     "19/vbhn-bnnptnt/2024",
@@ -34171,6 +34780,7 @@
    "khoa_khong_dau": [
     "07/2022/nd-cp",
     "108/2026/vbhn-tt-bnnmt",
+    "124/2026/vbhn-tt-bnnmt",
     "14/2024/tt-bnnptnt",
     "15/2021/tt-bnnptnt",
     "19/vbhn-bnnptnt/2024",
@@ -34194,6 +34804,7 @@
    "van_ban_can_cu": [
     "07/2022/NĐ-CP",
     "108/2026/VBHN-TT-BNNMT",
+    "124/2026/VBHN-TT-BNNMT",
     "14/2024/TT-BNNPTNT",
     "15/2021/TT-BNNPTNT",
     "19/VBHN-BNNPTNT/2024",
@@ -34236,6 +34847,36 @@
      ],
      "khop_nguyen_van": "Giấy chứng nhận kiểm dịch thực vật",
      "van_tay": "45d188956611a5d821d38dd7b6d92d25d2b057a02e0cf61be6e4eb014a7aed21"
+    },
+    {
+     "id_dieu": "vb:124-2026-vbhn-tt-bnnmt:d:3",
+     "so_hieu": "124/2026/VBHN-TT-BNNMT",
+     "vi_tri": [
+      1782,
+      1795
+     ],
+     "khop_nguyen_van": "phytosanitary",
+     "van_tay": "cf20f64947b4745b8d6a58a8a48a02d8eefc45462aae0d21950d521608307817"
+    },
+    {
+     "id_dieu": "vb:124-2026-vbhn-tt-bnnmt:d:3",
+     "so_hieu": "124/2026/VBHN-TT-BNNMT",
+     "vi_tri": [
+      2683,
+      2696
+     ],
+     "khop_nguyen_van": "phytosanitary",
+     "van_tay": "cf20f64947b4745b8d6a58a8a48a02d8eefc45462aae0d21950d521608307817"
+    },
+    {
+     "id_dieu": "vb:124-2026-vbhn-tt-bnnmt:d:3",
+     "so_hieu": "124/2026/VBHN-TT-BNNMT",
+     "vi_tri": [
+      7337,
+      7371
+     ],
+     "khop_nguyen_van": "giấy chứng nhận kiểm dịch thực vật",
+     "van_tay": "38b375bd205b45426aba9896598b12ca02026e0139cb29bd89c07d1eeb024eb5"
     },
     {
      "id_dieu": "vb:14-2024-tt-bnnptnt:d:4",
@@ -34821,7 +35462,7 @@
    "thuoc_tinh": {
     "loai_chung_tu": "CHUNG_NHAN_KIEM_DICH"
    },
-   "van": "a2b821679ef2dac121a928fc4946f89fc1ba177720da301574dd812b3246c166"
+   "van": "383a3378507ef95607e0ebf3485b6e527f95441c683498c434f33ac551034588"
   },
   {
    "id": "ct:mau-so:01-2022-tt-bnnptnt:01",
@@ -196088,6 +196729,210 @@
    "van": "5fa9ff53ea5af48dc53cf9ae745248588fb61a89c28ceee770b9983bfc05672e"
   },
   {
+   "id": "th:vb:437-2026-nd-cp:d:2:k:2:1840",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "05_NGAY_LAM_VIEC",
+   "ten": "trong thời hạn 05 ngày làm việc kể từ ngày nhận được yêu cầu của cơ quan hải quan (437/2026/NĐ-CP, Điều 2 khoản 2)",
+   "tu_khoa_dong_nghia": [
+    "trong thời hạn 05 ngày làm việc kể từ ngày nhận được yêu cầu của cơ quan hải quan",
+    "5 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "05_ngay_lam_viec",
+    "437/2026/nđ-cp",
+    "5 ngày làm việc",
+    "th:vb:437-2026-nd-cp:d:2:k:2:1840",
+    "trong thời hạn 05 ngày làm việc kể từ ngày nhận được yêu cầu của cơ quan hải quan",
+    "trong thời hạn 05 ngày làm việc kể từ ngày nhận được yêu cầu của cơ quan hải quan (437/2026/nđ-cp, điều 2 khoản 2)",
+    "vb:437-2026-nd-cp:d:2:k:2:1840"
+   ],
+   "khoa_khong_dau": [
+    "05_ngay_lam_viec",
+    "437/2026/nd-cp",
+    "5 ngay lam viec",
+    "th:vb:437-2026-nd-cp:d:2:k:2:1840",
+    "trong thoi han 05 ngay lam viec ke tu ngay nhan duoc yeu cau cua co quan hai quan",
+    "trong thoi han 05 ngay lam viec ke tu ngay nhan duoc yeu cau cua co quan hai quan (437/2026/nd-cp, dieu 2 khoan 2)",
+    "vb:437-2026-nd-cp:d:2:k:2:1840"
+   ],
+   "van_ban_can_cu": [
+    "437/2026/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:437-2026-nd-cp:d:2:k:2",
+     "so_hieu": "437/2026/NĐ-CP",
+     "vi_tri": [
+      1840,
+      1921
+     ],
+     "khop_nguyen_van": "trong thời hạn 05 ngày làm việc kể từ ngày nhận được yêu cầu của cơ quan hải quan",
+     "van_tay": "20c3aa9a4ec739a2badcf69f38eb6c4cc3e059df6c93e203396f48f84346ed0c"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 5,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:437-2026-nd-cp:d:2:k:2",
+    "dieu": "2"
+   },
+   "van": "3853173f7b7de7755d2eefecaf4e9ce20a9b01a75073fa0561096daaaa0f1a6b"
+  },
+  {
+   "id": "th:vb:437-2026-nd-cp:d:2:k:3:861",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "05_NGAY_LAM_VIEC",
+   "ten": "trong thời hạn 05 ngày làm việc (437/2026/NĐ-CP, Điều 2 khoản 3)",
+   "tu_khoa_dong_nghia": [
+    "trong thời hạn 05 ngày làm việc",
+    "5 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "05_ngay_lam_viec",
+    "437/2026/nđ-cp",
+    "5 ngày làm việc",
+    "th:vb:437-2026-nd-cp:d:2:k:3:861",
+    "trong thời hạn 05 ngày làm việc",
+    "trong thời hạn 05 ngày làm việc (437/2026/nđ-cp, điều 2 khoản 3)",
+    "vb:437-2026-nd-cp:d:2:k:3:861"
+   ],
+   "khoa_khong_dau": [
+    "05_ngay_lam_viec",
+    "437/2026/nd-cp",
+    "5 ngay lam viec",
+    "th:vb:437-2026-nd-cp:d:2:k:3:861",
+    "trong thoi han 05 ngay lam viec",
+    "trong thoi han 05 ngay lam viec (437/2026/nd-cp, dieu 2 khoan 3)",
+    "vb:437-2026-nd-cp:d:2:k:3:861"
+   ],
+   "van_ban_can_cu": [
+    "437/2026/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:437-2026-nd-cp:d:2:k:3",
+     "so_hieu": "437/2026/NĐ-CP",
+     "vi_tri": [
+      861,
+      892
+     ],
+     "khop_nguyen_van": "trong thời hạn 05 ngày làm việc",
+     "van_tay": "7662b5d72f89084cfa90a7f84ee03009bbd7b4a63b2d4d89c29891a92403aa5f"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 5,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:437-2026-nd-cp:d:2:k:3",
+    "dieu": "2"
+   },
+   "van": "7921b8af550254e50cc48209a8856c56bc5cf17a8e6067c9f1ef8e606205a5ce"
+  },
+  {
+   "id": "th:vb:437-2026-nd-cp:d:3:1274",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "03_NGAY_LAM_VIEC",
+   "ten": "trong thời hạn 03 ngày làm việc (437/2026/NĐ-CP, Điều 3)",
+   "tu_khoa_dong_nghia": [
+    "trong thời hạn 03 ngày làm việc",
+    "3 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "03_ngay_lam_viec",
+    "3 ngày làm việc",
+    "437/2026/nđ-cp",
+    "th:vb:437-2026-nd-cp:d:3:1274",
+    "trong thời hạn 03 ngày làm việc",
+    "trong thời hạn 03 ngày làm việc (437/2026/nđ-cp, điều 3)",
+    "vb:437-2026-nd-cp:d:3:1274"
+   ],
+   "khoa_khong_dau": [
+    "03_ngay_lam_viec",
+    "3 ngay lam viec",
+    "437/2026/nd-cp",
+    "th:vb:437-2026-nd-cp:d:3:1274",
+    "trong thoi han 03 ngay lam viec",
+    "trong thoi han 03 ngay lam viec (437/2026/nd-cp, dieu 3)",
+    "vb:437-2026-nd-cp:d:3:1274"
+   ],
+   "van_ban_can_cu": [
+    "437/2026/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:437-2026-nd-cp:d:3",
+     "so_hieu": "437/2026/NĐ-CP",
+     "vi_tri": [
+      1274,
+      1305
+     ],
+     "khop_nguyen_van": "trong thời hạn 03 ngày làm việc",
+     "van_tay": "43a74959396b5875c8acf932ff6e40b1d36ac4add24ec00807e3793cafdef75b"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 3,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:437-2026-nd-cp:d:3",
+    "dieu": "3"
+   },
+   "van": "0671cd8db9c978fe6af950a86a067a50647f67eeaba58fc9a7588fe6d7db8168"
+  },
+  {
+   "id": "th:vb:437-2026-nd-cp:d:3:1498",
+   "nhom": "THOI_HAN_LUAT_DINH",
+   "lop_du_lieu": "RUT_TU_LUAT",
+   "ma": "03_NGAY_LAM_VIEC",
+   "ten": "trong thời hạn 03 ngày làm việc (437/2026/NĐ-CP, Điều 3)",
+   "tu_khoa_dong_nghia": [
+    "trong thời hạn 03 ngày làm việc",
+    "3 ngày làm việc"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "03_ngay_lam_viec",
+    "3 ngày làm việc",
+    "437/2026/nđ-cp",
+    "th:vb:437-2026-nd-cp:d:3:1498",
+    "trong thời hạn 03 ngày làm việc",
+    "trong thời hạn 03 ngày làm việc (437/2026/nđ-cp, điều 3)",
+    "vb:437-2026-nd-cp:d:3:1498"
+   ],
+   "khoa_khong_dau": [
+    "03_ngay_lam_viec",
+    "3 ngay lam viec",
+    "437/2026/nd-cp",
+    "th:vb:437-2026-nd-cp:d:3:1498",
+    "trong thoi han 03 ngay lam viec",
+    "trong thoi han 03 ngay lam viec (437/2026/nd-cp, dieu 3)",
+    "vb:437-2026-nd-cp:d:3:1498"
+   ],
+   "van_ban_can_cu": [
+    "437/2026/NĐ-CP"
+   ],
+   "diem_neo_dieu_khoan": [
+    {
+     "id_dieu": "vb:437-2026-nd-cp:d:3",
+     "so_hieu": "437/2026/NĐ-CP",
+     "vi_tri": [
+      1498,
+      1529
+     ],
+     "khop_nguyen_van": "trong thời hạn 03 ngày làm việc",
+     "van_tay": "43a74959396b5875c8acf932ff6e40b1d36ac4add24ec00807e3793cafdef75b"
+    }
+   ],
+   "thuoc_tinh": {
+    "so_luong": 3,
+    "don_vi": "NGAY_LAM_VIEC",
+    "id_dieu": "vb:437-2026-nd-cp:d:3",
+    "dieu": "3"
+   },
+   "van": "8cbd81d97ca3edbcfe0776444f16d5868bbbac73bf6db16f77adeaeab6bf9072"
+  },
+  {
    "id": "th:vb:44-2024-qh15:d:1:k:35:1168",
    "nhom": "THOI_HAN_LUAT_DINH",
    "lop_du_lieu": "RUT_TU_LUAT",
@@ -235207,6 +236052,53 @@
    "van": "542cf823e5375ea0ed27e80942b3be1975699e3889d5bbfe99147683561c8d6f"
   },
   {
+   "id": "pvtm:ad26",
+   "nhom": "BIEN_PHAP_PVTM",
+   "lop_du_lieu": "LUAT",
+   "ma": "AD26",
+   "ten": "AD26 — Một số sản phẩm polyethylene terephthalate (PET) (hạt nhựa PET, chỉ số độ nhớt từ 78 ml/g trở lên, mật độ 1,3–1,4 g/cm3)",
+   "tu_khoa_dong_nghia": [
+    "AD26",
+    "Một số sản phẩm polyethylene terephthalate (PET) (hạt nhựa PET, chỉ số độ nhớt từ 78 ml/g trở lên, mật độ 1,3–1,4 g/cm3)",
+    "biện pháp chống bán phá giá Một số sản phẩm polyethylene terephthalate (PET) (hạt nhựa PET, chỉ số độ nhớt từ 78 ml/g trở lên, mật độ 1,3–1,4 g/cm3)"
+   ],
+   "khoa_chinh_xac_nfc": [
+    "3334/qđ-bct",
+    "ad26",
+    "ad26 — một số sản phẩm polyethylene terephthalate (pet) (hạt nhựa pet, chỉ số độ nhớt từ 78 ml/g trở lên, mật độ 1,3–1,4 g/cm3)",
+    "biện pháp chống bán phá giá một số sản phẩm polyethylene terephthalate (pet) (hạt nhựa pet, chỉ số độ nhớt từ 78 ml/g trở lên, mật độ 1,3–1,4 g/cm3)",
+    "một số sản phẩm polyethylene terephthalate (pet) (hạt nhựa pet, chỉ số độ nhớt từ 78 ml/g trở lên, mật độ 1,3–1,4 g/cm3)",
+    "pvtm:ad26"
+   ],
+   "khoa_khong_dau": [
+    "3334/qd-bct",
+    "ad26",
+    "ad26 — mot so san pham polyethylene terephthalate (pet) (hat nhua pet, chi so do nhot tu 78 ml/g tro len, mat do 1,3–1,4 g/cm3)",
+    "bien phap chong ban pha gia mot so san pham polyethylene terephthalate (pet) (hat nhua pet, chi so do nhot tu 78 ml/g tro len, mat do 1,3–1,4 g/cm3)",
+    "mot so san pham polyethylene terephthalate (pet) (hat nhua pet, chi so do nhot tu 78 ml/g tro len, mat do 1,3–1,4 g/cm3)",
+    "pvtm:ad26"
+   ],
+   "van_ban_can_cu": [
+    "3334/QĐ-BCT"
+   ],
+   "diem_neo_dieu_khoan": [],
+   "thuoc_tinh": {
+    "loai_bien_phap": "CHONG_BAN_PHA_GIA",
+    "trang_thai": "DANG_DIEU_TRA",
+    "xuat_xu_bi_ap": [
+     "CN"
+    ],
+    "nut_bieu": [
+     "bieu:39076100"
+    ],
+    "hieu_luc_tu": "2026-12-11",
+    "het_hieu_luc_tu": null,
+    "mien_tru_co_ban": false,
+    "ghi_chu_phap_ly": "Khởi xướng điều tra áp dụng biện pháp CBPG mới từ ngày 11/12/2026 theo QĐ 3334/QĐ-BCT đối với hạt nhựa PET (dạng nguyên sinh và tái chế, chỉ số độ nhớt >= 78 ml/g, mật độ 1,3–1,4 g/cm3) xuất xứ Trung Quốc thuộc mã HS 3907.61.00. Lưu ý khả năng áp thuế CBPG tạm thời và hiệu lực trở về trước 90 ngày nếu lượng nhập khẩu tăng đột biến (Mục 4 & Mục 5 Thông báo)."
+   },
+   "van": "748aa6358810b6e31e8c6a8b6d51f185f8636e7ed90ea6ffb9e6b2ec316c7d6d"
+  },
+  {
    "id": "pvtm:er01.ad04",
    "nhom": "BIEN_PHAP_PVTM",
    "lop_du_lieu": "LUAT",
@@ -235287,6 +236179,7 @@
    ],
    "khoa_chinh_xac_nfc": [
     "2531/qđ-bct",
+    "3316/qđ-bct",
     "ad05",
     "biện pháp chống bán phá giá sản phẩm nhôm hợp kim hoặc không hợp kim ở dạng thanh, que và hình đã được đùn ép",
     "er01.ad05",
@@ -235296,6 +236189,7 @@
    ],
    "khoa_khong_dau": [
     "2531/qd-bct",
+    "3316/qd-bct",
     "ad05",
     "bien phap chong ban pha gia san pham nhom hop kim hoac khong hop kim o dang thanh, que va hinh da duoc dun ep",
     "er01.ad05",
@@ -235304,7 +236198,8 @@
     "san pham nhom hop kim hoac khong hop kim o dang thanh, que va hinh da duoc dun ep"
    ],
    "van_ban_can_cu": [
-    "2531/QĐ-BCT"
+    "2531/QĐ-BCT",
+    "3316/QĐ-BCT"
    ],
    "diem_neo_dieu_khoan": [],
    "thuoc_tinh": {
@@ -235323,9 +236218,9 @@
     "hieu_luc_tu": "2024-10-03",
     "het_hieu_luc_tu": "2029-10-03",
     "mien_tru_co_ban": true,
-    "ghi_chu_phap_ly": "Gia hạn thêm 05 năm biện pháp CBPG đối với nhôm thanh đùn ép xuất xứ Trung Quốc từ 03/10/2024 đến hết 02/10/2029 theo QĐ 2531/QĐ-BCT; giữ hiệu lực các Quyết định miễn trừ còn thời hạn (Điều 2)."
+    "ghi_chu_phap_ly": "Gia hạn thêm 05 năm biện pháp CBPG đối với nhôm thanh đùn ép xuất xứ Trung Quốc từ 03/10/2024 đến hết 02/10/2029 theo QĐ 2531/QĐ-BCT; giữ hiệu lực các Quyết định miễn trừ còn thời hạn (Điều 2). Ngày 10/12/2026, QĐ 3316/QĐ-BCT quyết định không rà soát theo đề nghị của Guangdong Golden Aluminum Co., Ltd. (thuế suất giữ nguyên)."
    },
-   "van": "d895b2a06dbdb94e09cca83f976d3010ab81f62940d300a09de1d32de05ff3c1"
+   "van": "23ec9275203a3d61cf36a642168710f537f8d65348088c98a227c84b2f06bd39"
   },
   {
    "id": "pvtm:er01.ad07",

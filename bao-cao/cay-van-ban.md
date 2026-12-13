@@ -1,6 +1,6 @@
-# Cây văn bản pháp luật XNK — 2026-12-10
+# Cây văn bản pháp luật XNK — 2026-12-13
 
-3527 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3533 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -33,8 +33,9 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 
 ### Thủ tục hải quan, khai báo, hồ sơ `hai-quan/thu-tuc`
 
-113 văn bản, 81 chưa hết hiệu lực.
+114 văn bản, 82 chưa hết hiệu lực.
 
+- 🔵 [437/2026/NĐ-CP](../registry/van-ban/437-2026-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 46/2020/NĐ-CP ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan
 - 🔵 [417/2026/NĐ-CP](../registry/van-ban/417-2026-nd-cp.yaml) — Quy định về quản lý hải quan đối với hàng hóa xuất khẩu, nhập khẩu qua nền tảng thương mại điện tử
 - 🟢 [3318/QĐ-BTC](../registry/van-ban/3318-qd-btc-2026.yaml) — Công bố danh mục 133 thủ tục hành chính trong lĩnh vực hải quan thực hiện không phụ thuộc vào địa giới hành chính
 - 🟢 [353/NQ-CP](../registry/van-ban/353-nq-cp-2026.yaml) — Phiên họp Chính phủ thường kỳ tháng 10 năm 2026
@@ -151,8 +152,9 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 
 ### Kiểm tra, giám sát, kiểm soát hải quan `hai-quan/kiem-tra-giam-sat`
 
-75 văn bản, 59 chưa hết hiệu lực.
+76 văn bản, 60 chưa hết hiệu lực.
 
+- 🔵 [437/2026/NĐ-CP](../registry/van-ban/437-2026-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 46/2020/NĐ-CP ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan
 - 🟢 [24259/CHQ-GSQL](../registry/van-ban/24259-chq-gsql-2026.yaml) — Về việc xử lý khó khăn, vướng mắc và kiến nghị của cộng đồng doanh nghiệp
 - 🔵 [1828/QĐ-CHQ](../registry/van-ban/1828-qd-chq-2026.yaml) — Về việc ban hành Quy trình kiểm tra xuất xứ hàng hóa xuất khẩu, nhập khẩu sau khi hàng hóa đã được thông quan
 - 🟢 [23970/CHQ-NVTHQ](../registry/van-ban/23970-chq-nvthq-2026.yaml) — Tháo gỡ khó khăn và bảo đảm cạnh tranh công bằng cho ngành kết cấu thép Việt Nam
@@ -1659,6 +1661,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [6268/TB-TCHQ/2020](../registry/van-ban/6268-tb-tchq-2020.yaml) — Phân loại mã HS theo tracuuhs.com (3209.90.00)
 - 🟢 [6240/TB-TCHQ/2020](../registry/van-ban/6240-tb-tchq-2020.yaml) — Phân loại mã HS theo tracuuhs.com (3812.39.00)
 - 🟢 [6257/TB-TCHQ/2020](../registry/van-ban/6257-tb-tchq-2020.yaml) — Phân loại mã HS theo tracuuhs.com (2202.99.50)
+- ❔ [4661/TB-TCHQ/2020](../registry/van-ban/4661-tb-tchq-2020.yaml) — Phân loại mã HS theo tracuuhs.com (1806.90.90)
 - 🟢 [2033/TB-TCHQ/2020](../registry/van-ban/2033-tb-tchq-2020.yaml) — Phân loại mã HS theo tracuuhs.com (7212.40.12)
 - 🟢 [1909/TB-TCHQ/2020](../registry/van-ban/1909-tb-tchq-2020.yaml) — Phân loại mã HS theo tracuuhs.com (3824.99.99)
 - 🟢 [1925/TB-TCHQ/2020](../registry/van-ban/1925-tb-tchq-2020.yaml) — Phân loại mã HS theo tracuuhs.com (3812.39.00)
@@ -1909,7 +1912,6 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - ❔ [257/TB-TCHQ/2020](../registry/van-ban/257-tb-tchq-2020.yaml) — Phân loại mã HS theo tracuuhs.com (6815.10.99)
 - ❔ [26/TB-TCHQ/2020](../registry/van-ban/26-tb-tchq-2020.yaml) — Phân loại mã HS theo tracuuhs.com (3824.99.70)
 - ❔ [326/TB-TCHQ/2020](../registry/van-ban/326-tb-tchq-2020.yaml) — Phân loại mã HS theo tracuuhs.com (2932.19.00)
-- ❔ [4661/TB-TCHQ/2020](../registry/van-ban/4661-tb-tchq-2020.yaml) — Phân loại mã HS theo tracuuhs.com (1806.90.90)
 - ❔ [562/TB-TCHQ/2020](../registry/van-ban/562-tb-tchq-2020.yaml) — Phân loại mã HS theo tracuuhs.com (7116.20.00)
 - ❔ [6260/TB-TCHQ/2020](../registry/van-ban/6260-tb-tchq-2020.yaml) — Phân loại mã HS theo tracuuhs.com (2202.99.50)
 - ❔ [6269/TB-TCHQ/2020](../registry/van-ban/6269-tb-tchq-2020.yaml) — Phân loại mã HS theo tracuuhs.com (3208.90.90)
@@ -3350,8 +3352,9 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 
 ### Giấy phép, hạn ngạch, hàng cấm, tạm ngừng `quan-ly-ngoai-thuong/giay-phep`
 
-74 văn bản, 58 chưa hết hiệu lực.
+75 văn bản, 59 chưa hết hiệu lực.
 
+- 🔵 [88/2026/TT-BXD](../registry/van-ban/88-2026-tt-bxd.yaml) — Ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng
 - 🟢 [140/VBHN-TT-BCT](../registry/van-ban/140-vbhn-tt-bct-2026.yaml) — Quy định tỷ lệ hao hụt xăng dầu trong hoạt động kinh doanh xăng dầu
 - 🔵 [64/2026/TT-BNNMT](../registry/van-ban/64-2026-tt-bnnmt.yaml) — Quy định về quản lý giống cây trồng lâm nghiệp và các biện pháp lâm sinh
 - 🟢 [4502/QĐ-BKHCN](../registry/van-ban/4502-qd-bkhcn-2026.yaml) — Công bố thủ tục hành chính mới về cấp giấy phép xuất khẩu, tạm nhập tái xuất, chuyển khẩu trong lĩnh vực quản lý nhà nước của Bộ Khoa học và Công nghệ
@@ -3531,8 +3534,9 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Kiểm dịch động vật, thực vật, thuỷ sản, y tế `kiem-tra-chuyen-nganh/kiem-dich`
 
-48 văn bản, 38 chưa hết hiệu lực.
+49 văn bản, 39 chưa hết hiệu lực.
 
+- 🟢 [124/2026/VBHN-TT-BNNMT](../registry/van-ban/124-2026-vbhn-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật Quốc gia về Kiểm dịch và Bảo vệ thực vật
 - 🟢 [123/2026/VBHN-TT-BNNMT](../registry/van-ban/123-2026-vbhn-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về bảo vệ và kiểm dịch thực vật
 - 🟢 [114/2026/VBHN-TT-BNNMT](../registry/van-ban/114-2026-vbhn-tt-bnnmt.yaml) — Văn bản hợp nhất Quy chuẩn kỹ thuật quốc gia về Kiểm dịch và Bảo vệ thực vật
 - 🟢 [115/2026/VBHN-TT-BNNMT](../registry/van-ban/115-2026-vbhn-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật Quốc gia về Kiểm dịch và Bảo vệ thực vật
@@ -3752,8 +3756,9 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Danh mục thuộc Bộ Nông nghiệp và Môi trường `kiem-tra-chuyen-nganh/bnnmt`
 
-80 văn bản, 56 chưa hết hiệu lực.
+81 văn bản, 57 chưa hết hiệu lực.
 
+- 🟢 [124/2026/VBHN-TT-BNNMT](../registry/van-ban/124-2026-vbhn-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật Quốc gia về Kiểm dịch và Bảo vệ thực vật
 - 🟢 [123/2026/VBHN-TT-BNNMT](../registry/van-ban/123-2026-vbhn-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về bảo vệ và kiểm dịch thực vật
 - 🔵 [74/2026/TT-BNNMT](../registry/van-ban/74-2026-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về giám sát một số thông số chất lượng không khí bằng công nghệ viễn thám
 - 🔵 [64/2026/TT-BNNMT](../registry/van-ban/64-2026-tt-bnnmt.yaml) — Quy định về quản lý giống cây trồng lâm nghiệp và các biện pháp lâm sinh
@@ -3764,7 +3769,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🟢 [412/2026/NĐ-CP](../registry/van-ban/412-2026-nd-cp.yaml) — Quy định về xử phạt vi phạm hành chính trong lĩnh vực bảo vệ môi trường
 - 🟢 [112/2026/VBHN-NĐ-BNNMT](../registry/van-ban/112-2026-vbhn-nd-bnnmt.yaml) — Văn bản hợp nhất Nghị định quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn
 - 🔵 [49/2026/TT-BNNMT](../registry/van-ban/49-2026-tt-bnnmt.yaml) — Quy định về kiểm soát giết mổ và kiểm tra vệ sinh thú y
-- 🔵 [396/2026/NĐ-CP](../registry/van-ban/396-2026-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 06/2022/NĐ-CP ngày 07 tháng 01 năm 2022 của Chính phủ quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn, được sửa đổi, bổ sung bởi Nghị định số 119/2025/NĐ-CP, Nghị định số 83/2026/NĐ-CP và Nghị định số 112/2026/NĐ-CP
+- 🟢 [396/2026/NĐ-CP](../registry/van-ban/396-2026-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 06/2022/NĐ-CP ngày 07 tháng 01 năm 2022 của Chính phủ quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn, được sửa đổi, bổ sung bởi Nghị định số 119/2025/NĐ-CP, Nghị định số 83/2026/NĐ-CP và Nghị định số 112/2026/NĐ-CP
 - 🟢 [44/2026/TT-BNNMT](../registry/van-ban/44-2026-tt-bnnmt.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 27/2026/TT-BNNMT ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường ban hành Danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao thuộc trách nhiệm quản lý của Bộ Nông nghiệp và Môi trường
 - 🟢 [91/2026/VBHN-TT-BNNMT](../registry/van-ban/91-2026-vbhn-tt-bnnmt.yaml) — Hợp nhất Thông tư ban hành Danh mục loài cây trồng biến đổi gen được phép khảo nghiệm đánh giá rủi ro đối với đa dạng sinh học và môi trường cho mục đích làm giống cây trồng ở Việt Nam
 - 🟢 [27/2026/TT-BNNMT](../registry/van-ban/27-2026-tt-bnnmt.yaml) — Ban hành Danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao thuộc trách nhiệm quản lý của Bộ Nông nghiệp và Môi trường
@@ -3876,8 +3881,9 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Danh mục thuộc Bộ Xây dựng (vật liệu xây dựng, phương tiện giao thông) `kiem-tra-chuyen-nganh/bxd`
 
-17 văn bản, 11 chưa hết hiệu lực.
+18 văn bản, 12 chưa hết hiệu lực.
 
+- 🔵 [87/2026/TT-BXD](../registry/van-ban/87-2026-tt-bxd.yaml) — Ban hành Sửa đổi 1:2026 QCVN 23:2025/BXD - Quy chuẩn kỹ thuật quốc gia về phương tiện giao thông đường sắt trong kiểm tra định kỳ, hoán cải, nhập khẩu đã qua sử dụng và Sửa đổi 1:2026 QCVN 25:2025/BXD - Quy chuẩn kỹ thuật quốc gia về toa xe, phương tiện chuyên dùng không tự hành trong kiểm tra sản xuất lắp ráp và nhập khẩu mới
 - 🟢 [81/2026/TT-BXD](../registry/van-ban/81-2026-tt-bxd.yaml) — Quy định việc dán nhãn năng lượng đối với vật liệu xây dựng thuộc phạm vi quản lý của Bộ Xây dựng
 - 🟢 [127/2026/VBHN-NĐ-BXD](../registry/van-ban/127-2026-vbhn-nd-bxd.yaml) — Nghị định quy định về việc kiểm tra, chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường ô tô nhập khẩu và linh kiện nhập khẩu theo các điều ước quốc tế mà Việt Nam là thành viên
 - 🟢 [80/2026/VBHN-TT-BXD](../registry/van-ban/80-2026-vbhn-tt-bxd.yaml) — Thông tư quy định về trình tự, thủ tục chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường xe cơ giới, xe máy chuyên dùng, phụ tùng xe cơ giới trong nhập khẩu
@@ -3958,8 +3964,10 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Chống bán phá giá, chống trợ cấp, tự vệ `phong-ve-thuong-mai/chong-ban-pha-gia`
 
-43 văn bản, 24 chưa hết hiệu lực.
+45 văn bản, 26 chưa hết hiệu lực.
 
+- 🟢 [3334/QĐ-BCT](../registry/van-ban/3334-qd-bct-2026.yaml) — Điều tra áp dụng biện pháp chống bán phá giá đối với một số sản phẩm polyethylene terephthalate (PET) có xuất xứ từ Cộng hòa nhân dân Trung Hoa
+- 🟢 [3316/QĐ-BCT](../registry/van-ban/3316-qd-bct-2026.yaml) — Không rà soát việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm nhôm có xuất xứ từ Cộng hòa nhân dân Trung Hoa
 - 🟢 [2948/QĐ-BCT](../registry/van-ban/2948-qd-bct-2026.yaml) — Điều tra áp dụng biện pháp chống bán phá giá đối với một số sản phẩm thép không gỉ cán nguội có xuất xứ từ Cộng hòa nhân dân Trung Hoa, Cộng hòa In-đô-nê-xi-a và Đài Loan (Trung Quốc)
 - 🟢 [2927/QĐ-BCT](../registry/van-ban/2927-qd-bct-2026.yaml) — Về kết quả rà soát lần thứ nhất việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm cáp thép dự ứng lực có xuất xứ từ Ma-lai-xi-a, Vương quốc Thái Lan và Cộng hòa nhân dân Trung Hoa _(hết hiệu lực 2030-01-29)_
 - 🟢 [2652/QĐ-BCT](../registry/van-ban/2652-qd-bct-2026.yaml) — Về kết quả rà soát cuối kỳ việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm sợi dài làm từ polyester có xuất xứ từ Cộng hòa Nhân dân Trung Hoa, Cộng hòa Ấn Độ, Cộng hòa In-đô-nê-xi-a và Ma-lai-xi-a
