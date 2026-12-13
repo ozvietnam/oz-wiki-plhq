@@ -70,9 +70,27 @@ jobs:
             ARGS+=(--dry-run)
           fi
           ARGS+=(--json --markdown /tmp/tu-tai.md)
-          node tools/tu-tai-toan-van.mjs "${ARGS[@]}" > /tmp/tu-tai.json
-          cat /tmp/tu-tai.md >> "$GITHUB_STEP_SUMMARY"
-          node tools/ngu-mo-plhq.mjs --markdown /tmp/ngu-mo.md >/dev/null && cat /tmp/ngu-mo.md >> "$GITHUB_STEP_SUMMARY"
+          TU_TAI_EXIT=0
+          node tools/tu-tai-toan-van.mjs "${ARGS[@]}" > /tmp/tu-tai.json || TU_TAI_EXIT=$?
+          echo "TU_TAI_EXIT=${TU_TAI_EXIT}" >> "$GITHUB_ENV"
+          [ -f /tmp/tu-tai.md ] && cat /tmp/tu-tai.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Chạy Ngủ mơ Pha 1 & cập nhật thẻ cuốn chiếu (tự động)
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          node tools/ngu-mo-plhq.mjs --json-out /tmp/ngu-mo.json --markdown /tmp/ngu-mo.md >/dev/null
+          cat /tmp/ngu-mo.md >> "$GITHUB_STEP_SUMMARY"
+          if [ "${{ github.event.inputs.dry_run }}" != "true" ] && [ -f /tmp/ngu-mo.md ]; then
+            TITLE="Báo cáo ngủ mơ Pha 1 (tự động)"
+            NUM=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --label "luong:diem-mu" --search "in:title \"${TITLE}\"" --json number --jq '.[0].number // empty' || true)
+            if [ -n "$NUM" ]; then
+              gh issue edit "$NUM" --repo "$GITHUB_REPOSITORY" --body-file /tmp/ngu-mo.md || echo "::warning::Không cập nhật được issue Ngủ mơ #${NUM}"
+            else
+              gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --label "luong:diem-mu" --body-file /tmp/ngu-mo.md || echo "::warning::Không tạo được issue Ngủ mơ"
+            fi
+          fi
       - name: Kiểm cổng & mở/cập nhật PR khi có thay đổi
         if: ${{ github.event.inputs.dry_run != 'true' }}
         env:
@@ -104,3 +122,20 @@ jobs:
             gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$BRANCH" --title "$TITLE" --body-file /tmp/tu-tai.md || echo "::warning::Không tạo được PR cho ${BRANCH} (commit đã được đẩy)"
           fi
           gh workflow run kiem-tra.yml --ref "$BRANCH" || echo "::warning::Không kích hoạt được workflow kiem-tra.yml"
+      - name: Cập nhật Sức khoẻ vận hành (tu-tai-toan-van & ngu-mo)
+        if: ${{ always() && github.event.inputs.dry_run != 'true' }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          FAIL=0
+          if [ -f /tmp/tu-tai.json ]; then
+            node tools/suc-khoe.mjs --loai tu-tai-toan-van --tu-json /tmp/tu-tai.json --cap-nhat-issue --in-actions --exit-on-loi || FAIL=1
+          fi
+          if [ -f /tmp/ngu-mo.json ]; then
+            node tools/suc-khoe.mjs --loai ngu-mo --tu-json /tmp/ngu-mo.json --cap-nhat-issue --in-actions --exit-on-loi || FAIL=1
+          fi
+          if [ "${TU_TAI_EXIT:-0}" -ne 0 ]; then
+            echo "::warning::tu-tai-toan-van.mjs kết thúc với mã lỗi ${TU_TAI_EXIT}"
+            FAIL=1
+          fi
+          exit "$FAIL"

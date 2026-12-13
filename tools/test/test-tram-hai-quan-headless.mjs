@@ -14,6 +14,7 @@ import {
   docThamSoCli,
   gopMucHaiQuanHeadless,
   phatHienChanCaptcha,
+  taoDongCanhBaoTram,
   trichMucTuDomHaiQuan,
   trichMucTuJsonHaiQuan,
 } from '../tram-hai-quan-headless.mjs';
@@ -335,6 +336,29 @@ export async function chayTestTramHaiQuanHeadless() {
         parsedCli.batBuocPlaywright === true &&
         parsedCli.json === true &&
         parsedCli.markdown === '/tmp/hq.md'
+    );
+
+    // 6. Test V1: LOI_TRAM và KHONG_CO_DU_LIEU dù chạy kèm --khong-chan-mang vẫn để lại tín hiệu cảnh báo rõ
+    const cbLoi = taoDongCanhBaoTram({
+      trang_thai: 'LOI_TRAM',
+      loi_tram: [{ ma: 'LOI_DIEU_HUONG', loi: 'net::ERR_CONNECTION_TIMED_OUT' }],
+      canh_bao_tram: [],
+    });
+    const cbEmpty = taoDongCanhBaoTram({
+      trang_thai: 'KHONG_CO_DU_LIEU',
+      loi_tram: [],
+      canh_bao_tram: [{ ma: 'KHONG_CO_MUC_VAN_BAN', loi: '0 mục XHR/DOM' }],
+    });
+    const cbOk = taoDongCanhBaoTram({ trang_thai: 'OK', loi_tram: [], canh_bao_tram: [] });
+    t(
+      'V1: taoDongCanhBaoTram lộ rõ trạng thái & phát ::warning:: cho LOI_TRAM và KHONG_CO_DU_LIEU, im khi OK',
+      cbLoi?.trang_thai === 'LOI_TRAM'
+      && cbLoi.log.includes('trang_thai=LOI_TRAM')
+      && cbLoi.actionsWarning.startsWith('::warning::')
+      && cbEmpty?.trang_thai === 'KHONG_CO_DU_LIEU'
+      && cbEmpty.log.includes('trang_thai=KHONG_CO_DU_LIEU')
+      && cbEmpty.actionsWarning.startsWith('::warning::')
+      && cbOk === null,
     );
   } finally {
     for (const d of tmpDirs) {

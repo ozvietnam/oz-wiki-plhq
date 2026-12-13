@@ -1,19 +1,22 @@
 #!/usr/bin/env node
 // CLI chạy Quy trình "Dream Data" Ngủ mơ an toàn (`ngu-mo-plhq@1`):
-//   node tools/ngu-mo-plhq.mjs [--json] [--markdown <path>] [--strict] [--root <dir>]
-import { writeFileSync } from 'node:fs';
-import { resolve } from 'node:path';
+//   node tools/ngu-mo-plhq.mjs [--json] [--json-out <path>] [--markdown <path>] [--strict] [--root <dir>]
+import { mkdirSync, writeFileSync } from 'node:fs';
+import { dirname, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { homNay, napSo, ROOT } from './lib/registry.mjs';
 import { chayNguMoTatDinh, kiemTraKhoDreamDeXuat } from './lib/ngu-mo-plhq.mjs';
 
 function parseArgs(argv) {
-  const out = { json: false, strict: false, markdownPath: null, root: ROOT };
+  const out = { json: false, jsonOutPath: null, strict: false, markdownPath: null, root: ROOT };
   for (let i = 0; i < argv.length; i += 1) {
     const a = argv[i];
     if (a === '--json') out.json = true;
     else if (a === '--strict') out.strict = true;
+    else if (a === '--json-out' && argv[i + 1]) out.jsonOutPath = resolve(argv[++i]);
+    else if (a.startsWith('--json-out=')) out.jsonOutPath = resolve(a.slice('--json-out='.length));
     else if (a === '--markdown' && argv[i + 1]) out.markdownPath = resolve(argv[++i]);
+    else if (a.startsWith('--markdown=')) out.markdownPath = resolve(a.slice('--markdown='.length));
     else if (a === '--root' && argv[i + 1]) out.root = resolve(argv[++i]);
   }
   return out;
@@ -48,12 +51,21 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const kqKhoDream = kiemTraKhoDreamDeXuat(so, args.root);
   const md = xuatMarkdownBaoCaoNguMo(kqTatDinh, kqKhoDream);
 
+  const payload = { tat_dinh: kqTatDinh, kho_dream_de_xuat: kqKhoDream };
+
   if (args.markdownPath) {
+    mkdirSync(dirname(args.markdownPath), { recursive: true });
     writeFileSync(args.markdownPath, `${md}\n`, 'utf8');
   }
+  if (args.jsonOutPath) {
+    mkdirSync(dirname(args.jsonOutPath), { recursive: true });
+    writeFileSync(args.jsonOutPath, `${JSON.stringify(payload, null, 2)}\n`, 'utf8');
+  }
   if (args.json) {
-    console.log(JSON.stringify({ tat_dinh: kqTatDinh, kho_dream_de_xuat: kqKhoDream }, null, 2));
-  } else {
+    console.log(JSON.stringify(payload, null, 2));
+  } else if (!args.jsonOutPath && !args.markdownPath) {
+    console.log(md);
+  } else if (!args.jsonOutPath) {
     console.log(md);
   }
 
