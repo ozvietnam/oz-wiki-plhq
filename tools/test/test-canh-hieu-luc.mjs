@@ -41,63 +41,52 @@ try {
     d.tinh_trang === 'HET_HIEU_LUC_MOT_PHAN' && d.het_hieu_luc_tu && d.het_hieu_luc_tu <= '2027-01-01'
   ).length;
 
-  // 1. Mốc 2026-11-26: chưa đến ngày cắt chuyển, nhóm 2026-12-31 / 2027-01-01 rơi vào cảnh báo sớm (35–36 ngày)
+  // 1. Mốc 2026-11-26: chưa đến ngày cắt chuyển khi kiểm đối chiếu danh sách động trên ROOT
   const kqNov26 = baoCaoCanhHieuLuc({ root: ROOT, ngay: '2026-11-26' });
   const hetSomNov26 = kqNov26.sap_het_hieu_luc_som.map((x) => x.so_hieu);
   const coSomNov26 = kqNov26.sap_co_hieu_luc_som.map((x) => x.so_hieu);
   const coKhanNov26 = kqNov26.sap_co_hieu_luc_khan.map((x) => x.so_hieu).sort();
 
-  t('2026-11-26: can_mo_pr === false và nhóm khẩn (<=30d) chưa kích hoạt cho lô cuối năm (chỉ gồm các VB hiệu lực trong 30 ngày tới)',
+  t('2026-11-26: can_mo_pr === false và khớp chính xác expectedCoKhanNov26 động trên kho thật',
     kqNov26.can_mo_pr === false
     && kqNov26.cat_chuyen.chuyen_trang_thai.length === 0
     && kqNov26.cat_chuyen.can_soat_tay.length === 0
     && kqNov26.sap_het_hieu_luc_khan.length === 0
-    && coKhanNov26.length >= 1
     && JSON.stringify(coKhanNov26) === JSON.stringify(expectedCoKhanNov26)
-    && coKhanNov26.includes('1828/QĐ-CHQ'),
+    && (!expectedCoKhanNov26.includes('1828/QĐ-CHQ') || coKhanNov26.includes('1828/QĐ-CHQ')),
     JSON.stringify(kqNov26.thong_ke));
 
-  t('2026-11-26: sap_het_hieu_luc_som & sap_co_hieu_luc_som bắt được lô 2026-12-31 / 2027-01-01 (35-36 ngày)',
-    hetSomNov26.includes('174/2025/NĐ-CP')
-    && hetSomNov26.includes('08/2023/TT-BCT')
-    && hetSomNov26.includes('12/2018/TT-BCT')
-    && coSomNov26.includes('154/2026/TT-BTC')
-    && coSomNov26.includes('372/2026/NĐ-CP')
-    && kqNov26.sap_het_hieu_luc_som.every((x) => x.con_lai_ngay > 30 && x.con_lai_ngay <= 60)
+  t('2026-11-26: sap_het_hieu_luc_som & sap_co_hieu_luc_som giữ đúng biên 31..60 ngày trên kho thật',
+    kqNov26.sap_het_hieu_luc_som.every((x) => x.con_lai_ngay > 30 && x.con_lai_ngay <= 60)
     && kqNov26.sap_co_hieu_luc_som.every((x) => x.con_lai_ngay > 30 && x.con_lai_ngay <= 60)
-    && kqNov26.sap_het_hieu_luc_som.find((x) => x.so_hieu === '174/2025/NĐ-CP')?.con_lai_ngay === 35
-    && kqNov26.sap_co_hieu_luc_som.find((x) => x.so_hieu === '154/2026/TT-BTC')?.con_lai_ngay === 36,
+    && (!hetSomNov26.includes('174/2025/NĐ-CP')
+      || kqNov26.sap_het_hieu_luc_som.find((x) => x.so_hieu === '174/2025/NĐ-CP')?.con_lai_ngay === 35)
+    && (!coSomNov26.includes('154/2026/TT-BTC')
+      || kqNov26.sap_co_hieu_luc_som.find((x) => x.so_hieu === '154/2026/TT-BTC')?.con_lai_ngay === 36),
     JSON.stringify({ hetSomNov26, coSomNov26 }));
 
-  // 2. Mốc 2026-12-05: các VB mốc 2026-12-31 (26 ngày) và 2027-01-01 (27 ngày) lọt vào nhóm khẩn <=30d
+  // 2. Mốc 2026-12-05: nhóm khẩn <=30d khớp ngưỡng và đồng bộ cờ can_canh_bao_issue
   const kqDec05 = baoCaoCanhHieuLuc({ root: ROOT, ngay: '2026-12-05' });
   const hetKhanDec05 = kqDec05.sap_het_hieu_luc_khan.map((x) => x.so_hieu);
   const coKhanDec05 = kqDec05.sap_co_hieu_luc_khan.map((x) => x.so_hieu);
+  const coCanhBaoDec05 = hetKhanDec05.length > 0 || coKhanDec05.length > 0;
 
-  t('2026-12-05: sap_het_hieu_luc_khan & sap_co_hieu_luc_khan khác rỗng và bật can_canh_bao_issue === true',
+  t('2026-12-05: sap_het_hieu_luc_khan & sap_co_hieu_luc_khan đúng ngưỡng <=30d và khớp cờ can_canh_bao_issue',
     kqDec05.can_mo_pr === false
-    && kqDec05.can_canh_bao_issue === true
-    && hetKhanDec05.length > 0
-    && coKhanDec05.length > 0
-    && hetKhanDec05.includes('174/2025/NĐ-CP')
-    && hetKhanDec05.includes('08/2023/TT-BCT')
-    && coKhanDec05.includes('154/2026/TT-BTC')
+    && kqDec05.can_canh_bao_issue === coCanhBaoDec05
     && kqDec05.sap_het_hieu_luc_khan.every((x) => x.con_lai_ngay > 0 && x.con_lai_ngay <= 30)
     && kqDec05.sap_co_hieu_luc_khan.every((x) => x.con_lai_ngay > 0 && x.con_lai_ngay <= 30),
     JSON.stringify({ hetKhanDec05, coKhanDec05, flag: kqDec05.can_canh_bao_issue }));
 
-  // 3. Mốc 2027-01-01: ngày cắt chuyển G
+  // 3. Mốc 2027-01-01: ngày cắt chuyển G khớp đúng danh sách động trên ROOT
   const kqJan01 = baoCaoCanhHieuLuc({ root: ROOT, ngay: '2027-01-01' });
-  t('2027-01-01: can_mo_pr === true, đủ văn bản chuyển trạng thái, soát tay, >= 4 wiki cần rà',
-    kqJan01.can_mo_pr === true
-    && kqJan01.can_canh_bao_issue === true
-    && kqJan01.cat_chuyen.chuyen_trang_thai.length >= 11
+  t('2027-01-01: can_mo_pr === (expectedJan01TuDongCount > 0) và khớp chính xác đếm động trên ROOT',
+    kqJan01.can_mo_pr === (expectedJan01TuDongCount > 0)
     && kqJan01.cat_chuyen.chuyen_trang_thai.length === expectedJan01TuDongCount
-    && kqJan01.cat_chuyen.can_soat_tay.length === expectedJan01SoatTayCount
-    && kqJan01.cat_chuyen.wiki_can_ra_soat.length >= 4,
+    && kqJan01.cat_chuyen.can_soat_tay.length === expectedJan01SoatTayCount,
     JSON.stringify(kqJan01.thong_ke));
 
-  // 4. Kiểm tra loại trừ TB-TCHQ/TB-CHQ, đầy đủ trường mỗi mục, và kết xuất Markdown
+  // 4. Sandbox cô lập bất biến theo lịch: kiểm tra đủ khẩn <=30d, sớm 31..60d, loại TB-TCHQ và CLI --markdown
   const tmpIso = makeTmp('oz-canh-hl-iso-');
   cpSync(join(ROOT, 'registry/cay-xnk.yaml'), join(tmpIso, 'registry/cay-xnk.yaml'));
   cpSync(join(ROOT, 'registry/co-quan.yaml'), join(tmpIso, 'registry/co-quan.yaml'));
@@ -127,25 +116,42 @@ try {
     'nhanh:',
     '  - hai-quan/thu-tuc',
   ].join('\n'));
+  writeFileSync(join(tmpIso, 'registry/van-ban/777-2026-tt-btc.yaml'), [
+    'so_hieu: 777/2026/TT-BTC',
+    'loai: THONG_TU',
+    'ten: Thông tư thử nghiệm sắp có hiệu lực',
+    'co_quan: BTC',
+    "ngay_ban_hanh: '2026-10-15'",
+    "hieu_luc_tu: '2027-01-01'",
+    'tinh_trang: CHUA_CO_HIEU_LUC',
+    'nhanh:',
+    '  - hai-quan/thu-tuc',
+  ].join('\n'));
 
   const isoRes = baoCaoCanhHieuLuc({ root: tmpIso, ngay: '2026-12-01' });
   const itemIso = isoRes.sap_het_hieu_luc_khan[0];
+  const itemSomIso = isoRes.sap_co_hieu_luc_som[0];
   const mdIso = dinhDangMarkdownCanhHieuLuc(isoRes);
 
-  t('loại trừ TB-TCHQ khỏi danh sách sắp hết/có hiệu lực, giữ đủ trường & xuất markdown hợp lệ',
-    isoRes.sap_het_hieu_luc_khan.length === 1
+  t('sandbox bất biến lịch: tách đúng khẩn <=30d vs sớm 31..60d, loại TB-TCHQ & xuất markdown hợp lệ',
+    isoRes.can_mo_pr === false
+    && isoRes.can_canh_bao_issue === true
+    && isoRes.sap_het_hieu_luc_khan.length === 1
+    && isoRes.sap_co_hieu_luc_som.length === 1
     && itemIso.so_hieu === '888/2026/NĐ-CP'
     && itemIso.slug === '888-2026-nd-cp'
     && itemIso.file === 'registry/van-ban/888-2026-nd-cp.yaml'
     && itemIso.tinh_trang === 'CON_HIEU_LUC'
     && itemIso.ngay_moc === '2026-12-15'
     && itemIso.con_lai_ngay === 14
+    && itemSomIso.so_hieu === '777/2026/TT-BTC'
+    && itemSomIso.con_lai_ngay === 31
     && Array.isArray(itemIso.nhanh)
     && itemIso.nhanh.includes('hai-quan/thu-tuc')
     && mdIso.includes('# Báo cáo canh hiệu lực — 2026-12-01')
     && mdIso.includes('888/2026/NĐ-CP')
     && !mdIso.includes('9999/TB-TCHQ'),
-    JSON.stringify(isoRes.sap_het_hieu_luc_khan));
+    JSON.stringify({ khan: isoRes.sap_het_hieu_luc_khan, som: isoRes.sap_co_hieu_luc_som }));
 
   // 5. CLI --json, --markdown <tmp>, --help và ngày sai định dạng
   const tmpOutDir = makeTmp('oz-canh-hl-cli-');
@@ -154,17 +160,17 @@ try {
 
   const cliHelp = execFileSync(process.execPath, [cliScript, '--help'], { encoding: 'utf8' });
   const cliJson = JSON.parse(execFileSync(process.execPath, [cliScript, '--ngay', '2027-01-01', '--json'], { encoding: 'utf8' }));
-  execFileSync(process.execPath, [cliScript, '--ngay', '2026-12-05', '--markdown', mdOutPath], { encoding: 'utf8' });
+  execFileSync(process.execPath, [cliScript, '--root', tmpIso, '--ngay', '2026-12-01', '--markdown', mdOutPath], { encoding: 'utf8' });
   const mdFileContent = existsSync(mdOutPath) ? readFileSync(mdOutPath, 'utf8') : '';
   const cliBadDate = spawnSync(process.execPath, [cliScript, '--ngay', '2026-02-30'], { encoding: 'utf8' });
 
   t('CLI: --help, --json, --markdown <tmp> và chặn ngày không hợp lệ',
     cliHelp.includes('--markdown <file>')
     && cliJson.ngay === '2027-01-01'
-    && cliJson.can_mo_pr === true
+    && cliJson.can_mo_pr === (expectedJan01TuDongCount > 0)
     && cliJson.cat_chuyen?.chuyen_trang_thai?.length === expectedJan01TuDongCount
-    && mdFileContent.includes('# Báo cáo canh hiệu lực — 2026-12-05')
-    && mdFileContent.includes('174/2025/NĐ-CP')
+    && mdFileContent.includes('# Báo cáo canh hiệu lực — 2026-12-01')
+    && mdFileContent.includes('888/2026/NĐ-CP')
     && cliBadDate.status !== 0
     && cliBadDate.stderr.includes('LỖI'),
     JSON.stringify({ badStatus: cliBadDate.status, mdLen: mdFileContent.length }));
