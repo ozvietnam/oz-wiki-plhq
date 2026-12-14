@@ -1,0 +1,380 @@
+{
+  "luoc_do_phien_ban": "1.10.0",
+  "chuan_ktstq_aeo": "ktstq-aeo@1",
+  "ngay_dung": "2026-12-14",
+  "lop_du_lieu": "LUAT",
+  "lop_du_lieu_khoi": {
+    "kiem_tra_sau_thong_quan_va_luu_ho_so": "LUAT",
+    "doanh_nghiep_uu_tien_aeo": "LUAT",
+    "quy_trinh_nghiep_vu_tham_khao": "BO_TRO"
+  },
+  "doi_tac_tieu_thu": [
+    "erp-xnk",
+    "ozplugin",
+    "oz-wiki-plhq"
+  ],
+  "ghi_nguon": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
+  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
+  "thong_ke": {
+    "so_van_ban_ktstq": 11,
+    "so_nhom_chung_tu_5_nam": 6,
+    "so_van_ban_aeo": 11
+  },
+  "kiem_tra_sau_thong_quan_va_luu_ho_so": {
+    "thoi_hieu_ktstq_va_luu_ho_so_nam": 5,
+    "van_ban_khung": [
+      {
+        "so_hieu": "54/2014/QH13",
+        "ten": "Luật Hải quan",
+        "tinh_trang": "CON_HIEU_LUC",
+        "hieu_luc_tu": "2015-01-01",
+        "het_hieu_luc_tu": null,
+        "nguon_bac_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/08/54_haiquan.signed.pdf",
+        "id_dieu": "vb:54-2014-qh13:d:78",
+        "vai_tro": "CAC_TRUONG_HOP_KTSTQ"
+      },
+      {
+        "so_hieu": "54/2014/QH13",
+        "ten": "Luật Hải quan",
+        "tinh_trang": "CON_HIEU_LUC",
+        "hieu_luc_tu": "2015-01-01",
+        "het_hieu_luc_tu": null,
+        "nguon_bac_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/08/54_haiquan.signed.pdf",
+        "id_dieu": "vb:54-2014-qh13:d:18",
+        "vai_tro": "QUYEN_NGHIA_VU_VA_THONG_NHAT_HO_SO_LUU"
+      },
+      {
+        "so_hieu": "167/2025/NĐ-CP",
+        "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 08/2015/NĐ-CP quy định chi tiết và biện pháp thi hành Luật Hải quan về thủ tục hải quan, kiểm tra, giám sát, kiểm soát hải quan",
+        "tinh_trang": "CON_HIEU_LUC",
+        "hieu_luc_tu": "2025-08-15",
+        "het_hieu_luc_tu": null,
+        "nguon_bac_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/167nd.signed.pdf",
+        "id_dieu": "vb:167-2025-nd-cp:d:1:k:51",
+        "vai_tro": "KTSTQ_TAI_TRU_SO_HAI_QUAN_VA_DOANH_NGHIEP"
+      },
+      {
+        "so_hieu": "08/2015/NĐ-CP",
+        "ten": "Quy định chi tiết và biện pháp thi hành Luật Hải quan về thủ tục hải quan, kiểm tra, giám sát, kiểm soát hải quan",
+        "tinh_trang": "CON_HIEU_LUC",
+        "hieu_luc_tu": "2015-03-15",
+        "het_hieu_luc_tu": "2025-08-15",
+        "nguon_bac_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2015/01/08-nd.signed.pdf",
+        "id_dieu": "vb:08-2015-nd-cp:d:97",
+        "vai_tro": "KTSTQ_TAI_TRU_SO_TRUOC_15_08_2025"
+      },
+      {
+        "so_hieu": "121/2025/TT-BTC",
+        "ten": "Sửa đổi, bổ sung một số điều của các Thông tư quy định về thủ tục hải quan, kiểm tra, giám sát hải quan, thuế xuất khẩu, thuế nhập khẩu và quản lý thuế đối với hàng hóa xuất khẩu, nhập khẩu",
+        "tinh_trang": "CON_HIEU_LUC",
+        "hieu_luc_tu": "2026-02-01",
+        "het_hieu_luc_tu": null,
+        "nguon_bac_a": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/29/121signed-1769648656491392901604.pdf",
+        "id_dieu": "vb:121-2025-tt-btc:d:1:k:5",
+        "vai_tro": "LUU_GIU_HO_SO_HAI_QUAN_DIEU_16A"
+      },
+      {
+        "so_hieu": "38/2015/TT-BTC",
+        "ten": "Quy định về thủ tục hải quan; kiểm tra, giám sát hải quan; thuế xuất khẩu, thuế nhập khẩu và quản lý thuế đối với hàng hoá xuất khẩu, nhập khẩu",
+        "tinh_trang": "CON_HIEU_LUC",
+        "hieu_luc_tu": "2015-04-01",
+        "het_hieu_luc_tu": null,
+        "nguon_bac_a": "https://congbaocdn.chinhphu.vn/180507251028987904/2015/3/26/38-2015-tt-btc.pdf",
+        "id_dieu": "vb:38-2015-tt-btc:d:142",
+        "vai_tro": "TRINH_TU_KTSTQ_GOC"
+      },
+      {
+        "so_hieu": "39/2018/TT-BTC",
+        "ten": "Sửa đổi, bổ sung một số điều tại Thông tư 38/2015/TT-BTC",
+        "tinh_trang": "CON_HIEU_LUC",
+        "hieu_luc_tu": "2018-06-05",
+        "het_hieu_luc_tu": "2026-02-01",
+        "nguon_bac_a": "https://vanban.chinhphu.vn/?docid=193970&pageid=27160",
+        "id_dieu": "vb:39-2018-tt-btc:d:1:k:73",
+        "vai_tro": "SUA_DOI_KTSTQ_TRUOC_01_02_2026"
+      },
+      {
+        "so_hieu": "108/2025/QH15",
+        "ten": "Luật Quản lý thuế",
+        "tinh_trang": "CON_HIEU_LUC",
+        "hieu_luc_tu": "2026-07-01",
+        "het_hieu_luc_tu": null,
+        "nguon_bac_a": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/24/108signed-17692413914281416017170.pdf",
+        "id_dieu": "vb:108-2025-qh15:d:25",
+        "vai_tro": "AN_DINH_THUE_HAI_QUAN_TU_01_07_2026"
+      },
+      {
+        "so_hieu": "38/2019/QH14",
+        "ten": "Luật Quản lý thuế",
+        "tinh_trang": "HET_HIEU_LUC",
+        "hieu_luc_tu": "2020-07-01",
+        "het_hieu_luc_tu": "2026-07-01",
+        "nguon_bac_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/07/38.signed.pdf",
+        "id_dieu": null,
+        "vai_tro": "LUAT_QUAN_LY_THUE_TRUOC_01_07_2026"
+      },
+      {
+        "so_hieu": "169/2026/NĐ-CP",
+        "ten": "Quy định xử phạt vi phạm hành chính trong lĩnh vực hải quan",
+        "tinh_trang": "CON_HIEU_LUC",
+        "hieu_luc_tu": "2026-07-01",
+        "het_hieu_luc_tu": null,
+        "nguon_bac_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/169-ndcp.signed.pdf",
+        "id_dieu": "vb:169-2026-nd-cp:d:10:k:2",
+        "vai_tro": "XU_PHAT_VPHC_HAI_QUAN_TU_01_07_2026"
+      },
+      {
+        "so_hieu": "128/2020/NĐ-CP",
+        "ten": "Quy định xử phạt vi phạm hành chính trong lĩnh vực hải quan",
+        "tinh_trang": "HET_HIEU_LUC",
+        "hieu_luc_tu": "2020-12-10",
+        "het_hieu_luc_tu": "2026-07-01",
+        "nguon_bac_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/10/128.signed.pdf",
+        "id_dieu": null,
+        "vai_tro": "XU_PHAT_VPHC_HAI_QUAN_TRUOC_01_07_2026"
+      }
+    ],
+    "nhom_chung_tu_luu_5_nam": [
+      {
+        "ma_nhom": "CHUNG_TU_TO_KHAI_VA_THUONG_MAI",
+        "ten": "Hồ sơ gốc tờ khai hải quan & chứng từ thương mại (tờ khai, hợp đồng ngoại thương/phụ lục, hóa đơn thương mại, vận đơn, chứng từ thanh toán)",
+        "bat_buoc_mac_dinh": true,
+        "id_dieu_hien_hanh": "vb:121-2025-tt-btc:d:1:k:5",
+        "can_cu_bo_sung": "vb:54-2014-qh13:d:18"
+      },
+      {
+        "ma_nhom": "GIAY_PHEP_VA_KTCN",
+        "ten": "Giấy phép XNK, phiếu theo dõi trừ lùi, giấy đăng ký KTCN đưa hàng về bảo quản, biên bản lấy mẫu và giấy chứng nhận kiểm tra chuyên ngành",
+        "bat_buoc_khi": "co_thu_tuc_chuyen_nganh",
+        "id_dieu_hien_hanh": "vb:121-2025-tt-btc:d:1:k:5"
+      },
+      {
+        "ma_nhom": "CHUNG_TU_XUAT_XU_FTA",
+        "ten": "Giấy chứng nhận xuất xứ (C/O), chứng từ tự chứng nhận xuất xứ (REX/C/O mẫu ưu đãi), chứng từ chứng minh vận tải thẳng không qua nước thứ ba",
+        "bat_buoc_khi": "co_fta_hoac_pvtm",
+        "id_dieu_hien_hanh": "vb:121-2025-tt-btc:d:1:k:5",
+        "can_cu_bo_sung": "vb:54-2014-qh13:d:79"
+      },
+      {
+        "ma_nhom": "GIA_CONG_SXXK_QUYET_TOAN",
+        "ten": "Thông báo cơ sở sản xuất/gia công lại, hợp đồng gia công, sổ định mức thực tế và báo cáo quyết toán nguyên liệu – vật tư – thành phẩm",
+        "bat_buoc_khi": "gia_cong_sxxk",
+        "id_dieu_hien_hanh": "vb:121-2025-tt-btc:d:1:k:5"
+      },
+      {
+        "ma_nhom": "MIEN_GIAM_HOAN_THUE_CHUYEN_NGANH",
+        "ten": "Tài liệu chứng minh mục đích sử dụng thuộc đối tượng miễn giảm KTCN/thuế, hồ sơ sửa đổi bổ sung, kết quả phân tích phân loại (nếu có)",
+        "bat_buoc_khi": "co_mien_giam",
+        "id_dieu_hien_hanh": "vb:121-2025-tt-btc:d:1:k:5"
+      },
+      {
+        "ma_nhom": "NGUON_GOC_SHTT_VA_NHAN_PHU",
+        "ten": "Tài liệu chứng minh nguồn gốc hàng hóa chính hãng (nhập khẩu song song) và mẫu nhãn gốc/nhãn phụ tiếng Việt lưu thông",
+        "bat_buoc_khi": "nhap_khau_kinh_doanh",
+        "id_dieu_hien_hanh": "vb:54-2014-qh13:d:18"
+      }
+    ],
+    "quy_trinh_ktstq": [
+      {
+        "ma_quy_trinh": "KTSTQ_TAI_TRU_SO_CO_QUAN_HAI_QUAN",
+        "ten": "Kiểm tra sau thông quan tại trụ sở cơ quan hải quan",
+        "thoi_han_kiem_tra_toi_da_ngay_lam_viec": 5,
+        "thoi_han_gui_quyet_dinh_ngay_lam_viec": 3,
+        "gui_truoc_kiem_tra_toi_thieu_ngay_lam_viec": 5,
+        "id_dieu_luat": "vb:54-2014-qh13:d:79",
+        "id_dieu_nd_tu_2025_08_15": "vb:167-2025-nd-cp:d:1:k:51",
+        "id_dieu_nd_truoc_2025_08_15": "vb:08-2015-nd-cp:d:97",
+        "id_dieu_tt_tu_2026_02_01": "vb:121-2025-tt-btc:d:1:k:63",
+        "id_dieu_tt_truoc_2026_02_01": "vb:39-2018-tt-btc:d:1:k:73",
+        "mo_ta": "Chi cục Hải quan khu vực / Đội Hải quan kiểm tra hồ sơ hải quan thuộc diện rủi ro hoặc dấu hiệu vi phạm; nếu hàng hóa khối lượng lớn, phức tạp hoặc có rủi ro thuế thì chuyển Chi cục trưởng ban hành quyết định KTSTQ tại trụ sở doanh nghiệp."
+      },
+      {
+        "ma_quy_trinh": "KTSTQ_TAI_TRU_SO_NGUOI_KHAI_HAI_QUAN",
+        "ten": "Kiểm tra sau thông quan tại trụ sở người khai hải quan",
+        "thoi_han_kiem_tra_toi_da_ngay_lam_viec": 10,
+        "gia_han_toi_da_ngay_lam_viec": 10,
+        "thoi_han_lap_bien_ban_sau_ket_thuc_ngay_lam_viec": 5,
+        "id_dieu_luat": "vb:54-2014-qh13:d:80",
+        "can_cu_quyen_nghia_vu_dn": "vb:54-2014-qh13:d:82",
+        "id_dieu_nd_tu_2025_08_15": "vb:167-2025-nd-cp:d:1:k:52",
+        "id_dieu_nd_truoc_2025_08_15": "vb:08-2015-nd-cp:d:98",
+        "id_dieu_tt_tu_2026_02_01": "vb:121-2025-tt-btc:d:1:k:64",
+        "id_dieu_tt_truoc_2026_02_01": "vb:39-2018-tt-btc:d:1:k:74",
+        "id_dieu_ket_luan_nd": "vb:167-2025-nd-cp:d:1:k:54",
+        "mo_ta": "Cơ quan hải quan đối chiếu tờ khai với sổ kế toán, chứng từ kế toán, báo cáo tài chính và thực tế hàng hóa; quyết định kiểm tra phải gửi chậm nhất 05 ngày làm việc trước ngày kiểm tra (trừ trường hợp có dấu hiệu vi phạm)."
+      }
+    ],
+    "moc_tu_khai_bo_sung_va_che_tai": {
+      "khai_bo_sung_truoc_ktstq": {
+        "cua_so_khong_bi_xu_phat_ngay_ke_tu_thong_quan": 60,
+        "id_dieu_tt_tu_2026_02_01": "vb:121-2025-tt-btc:d:1:k:8",
+        "id_dieu_tt_truoc_2026_02_01": "vb:38-2015-tt-btc:d:20",
+        "id_dieu_khong_xu_phat_tu_2026_07_01": "vb:169-2026-nd-cp:d:7:k:2",
+        "mo_ta": "Người khai hải quan tự phát hiện sai sót và khai bổ sung trong thời hạn 60 ngày kể từ ngày thông quan (và trước thời điểm quyết định KTSTQ, thanh tra, kiểm tra) thì không bị xử phạt VPHC về khai thiếu thuế theo Điều 7 khoản 2 NĐ 169/2026/NĐ-CP."
+      },
+      "an_dinh_thue_tai_ngay": {
+        "van_ban_tu_2026_07_01": "108/2025/QH15",
+        "id_dieu_tu_2026_07_01": "vb:108-2025-qh15:d:25",
+        "van_ban_truoc_2026_07_01": "38/2019/QH14",
+        "id_dieu_tt_goc": "vb:38-2015-tt-btc:d:48",
+        "mo_ta": "Cơ quan hải quan thực hiện ấn định thuế khi hồ sơ khai hải quan không đầy đủ, không chính xác hoặc quá thời hạn không giải trình được căn cứ hợp pháp."
+      },
+      "thang_xu_phat_tu_2026_07_01": {
+        "van_ban": "169/2026/NĐ-CP",
+        "thoi_hieu_xu_phat_thue_id": "vb:169-2026-nd-cp:d:5:k:1",
+        "thoi_hieu_vi_pham_khac_2_nam_id": "vb:169-2026-nd-cp:d:5:k:2",
+        "tu_khai_trong_60_ngay_mien_phat_id": "vb:169-2026-nd-cp:d:7:k:2",
+        "tu_khai_sau_60_ngay_truoc_ktstq_phat_10_phan_tram_id": "vb:169-2026-nd-cp:d:10:k:2",
+        "bi_phat_hien_khi_ktstq_phat_20_phan_tram_id": "vb:169-2026-nd-cp:d:10:k:3",
+        "tu_khai_thu_tuc_qua_han_id": "vb:169-2026-nd-cp:d:9:k:6",
+        "khong_xuat_trinh_hang_luu_giu_ktstq_id": "vb:169-2026-nd-cp:d:12:k:3",
+        "muc_phat_khong_xuat_trinh_hang_ktstq_vnd": "4.000.000 - 10.000.000 VNĐ"
+      },
+      "thang_xu_phat_truoc_2026_07_01": {
+        "van_ban": "128/2020/NĐ-CP",
+        "van_ban_sua_doi": "102/2021/NĐ-CP",
+        "mo_ta": "Tờ khai mở trước 01/07/2026 đối chiếu khung xử phạt vi phạm hành chính hải quan và mức phạt khai thiếu thuế/khai bổ sung tại NĐ 128/2020/NĐ-CP (sửa đổi bởi NĐ 102/2021/NĐ-CP)."
+      }
+    }
+  },
+  "doanh_nghiep_uu_tien_aeo": {
+    "thoi_han_cong_nhan_nam": 3,
+    "thoi_han_gia_han_nam": 3,
+    "van_ban_khung": [
+      {
+        "so_hieu": "54/2014/QH13",
+        "ten": "Luật Hải quan",
+        "tinh_trang": "CON_HIEU_LUC",
+        "hieu_luc_tu": "2015-01-01",
+        "het_hieu_luc_tu": null,
+        "nguon_bac_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/08/54_haiquan.signed.pdf",
+        "id_dieu": "vb:54-2014-qh13:d:42",
+        "vai_tro": "DIEU_KIEN_AP_DUNG_CHE_DO_UU_TIEN"
+      },
+      {
+        "so_hieu": "90/2025/QH15",
+        "ten": "Luật sửa đổi, bổ sung một số điều của Luật Đấu thầu, Luật Đầu tư theo phương thức đối tác công tư, Luật Hải quan, Luật Thuế giá trị gia tăng, Luật Thuế xuất khẩu, thuế nhập khẩu, Luật Đầu tư, Luật Đầu tư công, Luật Quản lý, sử dụng tài sản công",
+        "tinh_trang": "CON_HIEU_LUC",
+        "hieu_luc_tu": "2025-07-01",
+        "het_hieu_luc_tu": null,
+        "nguon_bac_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/90qh.signed.pdf",
+        "id_dieu": "vb:90-2025-qh15:d:3",
+        "vai_tro": "UU_TIEN_DAC_THU_BAN_DAN_AI_CONG_NGHE_SO"
+      },
+      {
+        "so_hieu": "54/2014/QH13",
+        "ten": "Luật Hải quan",
+        "tinh_trang": "CON_HIEU_LUC",
+        "hieu_luc_tu": "2015-01-01",
+        "het_hieu_luc_tu": null,
+        "nguon_bac_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/08/54_haiquan.signed.pdf",
+        "id_dieu": "vb:54-2014-qh13:d:43",
+        "vai_tro": "CHE_DO_DAC_QUYEN_DOANH_NGHIEP_UU_TIEN"
+      },
+      {
+        "so_hieu": "54/2014/QH13",
+        "ten": "Luật Hải quan",
+        "tinh_trang": "CON_HIEU_LUC",
+        "hieu_luc_tu": "2015-01-01",
+        "het_hieu_luc_tu": null,
+        "nguon_bac_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/08/54_haiquan.signed.pdf",
+        "id_dieu": "vb:54-2014-qh13:d:45",
+        "vai_tro": "TRACH_NHIEM_BAO_CAO_VA_TU_KIEM_TRA_AEO"
+      },
+      {
+        "so_hieu": "167/2025/NĐ-CP",
+        "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 08/2015/NĐ-CP quy định chi tiết và biện pháp thi hành Luật Hải quan về thủ tục hải quan, kiểm tra, giám sát, kiểm soát hải quan",
+        "tinh_trang": "CON_HIEU_LUC",
+        "hieu_luc_tu": "2025-07-01",
+        "het_hieu_luc_tu": null,
+        "nguon_bac_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/167nd.signed.pdf",
+        "id_dieu": "vb:167-2025-nd-cp:d:1:k:5",
+        "vai_tro": "DIEU_KIEN_AEO_SUA_DOI_TU_01_07_2025"
+      },
+      {
+        "so_hieu": "167/2025/NĐ-CP",
+        "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 08/2015/NĐ-CP quy định chi tiết và biện pháp thi hành Luật Hải quan về thủ tục hải quan, kiểm tra, giám sát, kiểm soát hải quan",
+        "tinh_trang": "CON_HIEU_LUC",
+        "hieu_luc_tu": "2025-07-01",
+        "het_hieu_luc_tu": null,
+        "nguon_bac_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/167nd.signed.pdf",
+        "id_dieu": "vb:167-2025-nd-cp:d:1:k:6",
+        "vai_tro": "HO_SO_CONG_NHAN_GIA_HAN_TAM_DINH_CHI_AEO"
+      },
+      {
+        "so_hieu": "167/2025/NĐ-CP",
+        "ten": "Sửa đổi, bổ sung một số điều của Nghị định số 08/2015/NĐ-CP quy định chi tiết và biện pháp thi hành Luật Hải quan về thủ tục hải quan, kiểm tra, giám sát, kiểm soát hải quan",
+        "tinh_trang": "CON_HIEU_LUC",
+        "hieu_luc_tu": "2025-08-15",
+        "het_hieu_luc_tu": null,
+        "nguon_bac_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/167nd.signed.pdf",
+        "id_dieu": "vb:167-2025-nd-cp:d:1:k:7",
+        "vai_tro": "QUAN_LY_DOANH_NGHIEP_UU_TIEN"
+      },
+      {
+        "so_hieu": "08/2015/NĐ-CP",
+        "ten": "Quy định chi tiết và biện pháp thi hành Luật Hải quan về thủ tục hải quan, kiểm tra, giám sát, kiểm soát hải quan",
+        "tinh_trang": "CON_HIEU_LUC",
+        "hieu_luc_tu": "2015-03-15",
+        "het_hieu_luc_tu": "2025-07-01",
+        "nguon_bac_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2015/01/08-nd.signed.pdf",
+        "id_dieu": "vb:08-2015-nd-cp:d:11",
+        "vai_tro": "CONG_NHAN_AEO_TRUOC_01_07_2025"
+      },
+      {
+        "so_hieu": "121/2025/TT-BTC",
+        "ten": "Sửa đổi, bổ sung một số điều của các Thông tư quy định về thủ tục hải quan, kiểm tra, giám sát hải quan, thuế xuất khẩu, thuế nhập khẩu và quản lý thuế đối với hàng hóa xuất khẩu, nhập khẩu",
+        "tinh_trang": "CON_HIEU_LUC",
+        "hieu_luc_tu": "2026-02-01",
+        "het_hieu_luc_tu": null,
+        "nguon_bac_a": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/29/121signed-1769648656491392901604.pdf",
+        "id_dieu": "vb:121-2025-tt-btc:d:2",
+        "vai_tro": "BAI_BO_TT72_VA_TT07_TU_01_02_2026_VA_MAU_BIEU_AEO"
+      },
+      {
+        "so_hieu": "72/2015/TT-BTC",
+        "ten": "Quy định áp dụng chế độ ưu tiên trong việc thực hiện thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa xuất khẩu, nhập khẩu của doanh nghiệp",
+        "tinh_trang": "HET_HIEU_LUC",
+        "hieu_luc_tu": "2015-06-27",
+        "het_hieu_luc_tu": "2026-02-01",
+        "nguon_bac_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2015/05/72-tt.signed.pdf",
+        "id_dieu": null,
+        "vai_tro": "THONG_TU_AEO_TRUOC_01_02_2026"
+      },
+      {
+        "so_hieu": "07/2019/TT-BTC",
+        "ten": "Sửa đổi, bổ sung một số điều của Thông tư số 72/2015/TT-BTC ngày 12 tháng 5 năm 2015 của Bộ trưởng Bộ Tài chính quy định áp dụng chế độ ưu tiên trong việc thực hiện thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa xuất khẩu, nhập khẩu của doanh nghiệp",
+        "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+        "hieu_luc_tu": "2019-03-28",
+        "het_hieu_luc_tu": "2026-02-01",
+        "nguon_bac_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2019/03/296-btc.signed.pdf",
+        "id_dieu": null,
+        "vai_tro": "SUA_DOI_TT72_TRUOC_01_02_2026"
+      }
+    ],
+    "dac_quyen_noi_bat": [
+      "Miễn kiểm tra chứng từ liên quan thuộc hồ sơ hải quan và miễn kiểm tra thực tế hàng hóa trong quá trình làm thủ tục hải quan (trừ trường hợp có dấu hiệu vi phạm hoặc kiểm tra ngẫu nhiên đánh giá tuân thủ theo Điều 43 Luật 54/2014/QH13).",
+      "Được làm thủ tục hải quan bằng tờ khai hải quan chưa hoàn chỉnh hoặc chứng từ thay thế tờ khai hải quan, và được đưa hàng về bảo quản (Điều 32 TT 38/2015/TT-BTC, Điều 43 Luật 54/2014/QH13).",
+      "Được ưu tiên về thủ tục thuế (hoàn thuế trước, kiểm tra sau) và miễn kiểm tra sau thông quan tại trụ sở cơ quan hải quan (trừ trường hợp có dấu hiệu vi phạm theo khoản 1 Điều 78 Luật Hải quan).",
+      "Doanh nghiệp thực hiện dự án công nghệ cao, bán dẫn, trung tâm dữ liệu trí tuệ nhân tạo được xét công nhận AEO không phụ thuộc điều kiện 02 năm kim ngạch theo Luật 90/2025/QH15 (từ 01/07/2025)."
+    ]
+  },
+  "quy_trinh_nghiep_vu_tham_khao": {
+    "so_hieu": "2123/QĐ-CHQ",
+    "hieu_luc_tu": "2026-02-01",
+    "pham_vi": "Quyết định nội bộ của Cục Hải quan (NGUON_B ký gốc dấu đỏ 46 trang) ban hành Quy trình KTSTQ (Điều 10: đề xuất kiểm tra trong thời hạn tối đa 05 năm từ ngày đăng ký tờ khai) và quản lý chế độ ưu tiên AEO (Điều 14, 18, 21, 24).",
+    "dieu_khoan_tham_khao": [
+      "vb:2123-qd-chq-2025:d:10",
+      "vb:2123-qd-chq-2025:d:14",
+      "vb:2123-qd-chq-2025:d:18",
+      "vb:2123-qd-chq-2025:d:21",
+      "vb:2123-qd-chq-2025:d:24"
+    ],
+    "ten": "Ban hành Quy trình Kiểm tra sau thông quan và quản lý chế độ ưu tiên",
+    "tinh_trang": "CON_HIEU_LUC",
+    "het_hieu_luc_tu": null,
+    "nguon_bac_a": null,
+    "lop_du_lieu": "BO_TRO"
+  },
+  "van": "66657b587f68cb809fc651b5a12393d4a8680b9cb5a8f052b13634769c15e841"
+}

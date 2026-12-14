@@ -1,6 +1,6 @@
 {
   "phien_ban": "2026-12-14",
-  "luoc_do_phien_ban": "1.9.0",
+  "luoc_do_phien_ban": "1.10.0",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
   "tong": 3551,
@@ -78100,6 +78100,13 @@
         "boi": "claude-code@ozvietnam"
       },
       "ghi_chu": "Bị 31/2026/QĐ-TTg thay thế từ 2026-08-14. Điều 5 khoản 1 QĐ 31/2026: hàng thuộc danh mục cũ nhưng không thuộc danh mục mới, đã đăng ký tờ khai trước 14-08-2026, tiếp tục làm thủ tục tại hải quan cửa khẩu. Biểu thuế hs-code-api còn dẫn văn bản này ở nhiều mã — cần chuyển sang 31/2026/QĐ-TTg. Nhập từ hs-code-api data/legal-docs.json (văn bản được dẫn trong cột chính sách của biểu thuế, 749 mã HS). Tiêu đề đã đối chiếu (vanban.chinhphu.vn).",
+      "tu_khoa": [
+        "danh mục hàng hóa nhập khẩu phải làm thủ tục hải quan tại cửa khẩu nhập",
+        "làm thủ tục tại cửa khẩu nhập",
+        "chi cục hải quan ngoài cửa khẩu",
+        "kiểm tra sau thông quan tờ khai trước 14/08/2026",
+        "quyết định 23/2019 của Thủ tướng Chính phủ"
+      ],
       "toan_van": "raw/download/datafiles.chinhphu.vn/23-2019-qd-ttg.pdf",
       "slug": "23-2019-qd-ttg",
       "van": "e019eeb7f9b42e869ee97963767469bb20b83beab9fe2f22b94c8ffdce5ae5ef",
@@ -184937,6 +184944,12 @@
         ]
       },
       "ghi_chu": "Quy chuẩn kỹ thuật quốc gia về xăng, nhiên liệu điêzen và nhiên liệu sinh học — ký hiệu chính thức QCVN 01:2022/BKHCN (kèm TT 16/2022/TT-BKHCN, hiệu lực 01-02-2023) và Sửa đổi 01:2026 QCVN 01:2022/BKHCN (kèm TT 19/2026/TT-BKHCN, hiệu lực 30-04-2026).",
+      "tu_khoa": [
+        "xăng khoáng RON 95",
+        "xăng không chì trị số octan RON 90 92 95 97",
+        "chứng nhận hợp quy chất lượng nhiên liệu xăng dầu nhập khẩu",
+        "quy chuẩn kỹ thuật quốc gia về xăng nhiên liệu điêzen nhiên liệu sinh học BKHCN"
+      ],
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/qcvn-1-2023-bkhcn.pdf",
         "raw/ocr/qcvn-1-2023-bkhcn.ocr.txt"

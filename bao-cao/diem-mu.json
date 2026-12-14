@@ -1,6 +1,6 @@
 {
   "ngay": "2026-12-14",
-  "tong": 3089,
+  "tong": 3090,
   "diem": [
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
@@ -25776,6 +25776,15 @@
       "muc_tieu": "99899/TB-TCHQ/2023",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "WIKI_DAN_VB_HET_HIEU_LUC",
+      "muc": "Vừa",
+      "tieuDe": "wiki/concepts/kiem-tra-sau-thong-quan-va-aeo.md: dẫn 72/2015/TT-BTC đã hết hiệu lực",
+      "muc_tieu": "72/2015/TT-BTC",
+      "viec": "Dòng 41 của wiki/concepts/kiem-tra-sau-thong-quan-va-aeo.md dẫn 72/2015/TT-BTC (HET_HIEU_LUC từ 2026-02-01). Cập nhật sang văn bản thay thế hoặc ghi rõ ngữ cảnh lịch sử.",
+      "luong": "doc-hieu",
       "trongSo": 0
     },
     {

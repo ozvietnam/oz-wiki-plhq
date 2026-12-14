@@ -1,6 +1,6 @@
 # Báo cáo điểm mù — 2026-12-14
 
-Tổng 3089 điểm: **11 cao**, 19 vừa, 3059 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3090 điểm: **11 cao**, 20 vừa, 3059 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
@@ -9,6 +9,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 | Sắp hết hiệu lực (≤60 ngày) | Cao | 11 | `hieu-luc` |
 | Sắp có hiệu lực (≤60 ngày) | Vừa | 17 | `doc-hieu` |
 | Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A | Vừa | 2 | `truy-vet-nguon` |
+| Trang wiki dẫn văn bản đã hết hiệu lực | Vừa | 1 | `doc-hieu` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
 | TB-TCHQ cá biệt chưa đối chiếu nguồn A | Thấp | 1367 | `tb-tchq` |
 | Mã HS AHTN cũ đã ánh xạ sang biểu thuế EN2022 | Thấp | 201 | `danh-muc-hs` |
@@ -56,6 +57,10 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 
 - [ ] **CH-08: câu hỏi nghiệp vụ chưa đạt DAT_NGUON_A (tiêu chí (a): chưa NGUON_A: 117/QĐ-CHQ (NGUON_B, chưa đối chiếu HL))** — Hoàn thiện CH-08 ("Khi nào được xác định trước mã số? Hồ sơ, thời hạn?") trong eval/cau-hoi-nghiep-vu.yaml: Bổ sung/xác minh nguồn A cho chưa NGUON_A: 117/QĐ-CHQ (NGUON_B, chưa đối chiếu HL).
 - [ ] **CH-21: câu hỏi nghiệp vụ chưa đạt DAT_NGUON_A (tiêu chí (a): chưa NGUON_A: 2123/QĐ-CHQ (NGUON_B, chưa đối chiếu HL))** — Hoàn thiện CH-21 ("Các trường hợp kiểm tra sau thông quan và quy trình kiểm tra tại trụ sở cơ quan ") trong eval/cau-hoi-nghiep-vu.yaml: Bổ sung/xác minh nguồn A cho chưa NGUON_A: 2123/QĐ-CHQ (NGUON_B, chưa đối chiếu HL).
+
+## Trang wiki dẫn văn bản đã hết hiệu lực (1)
+
+- [ ] **wiki/concepts/kiem-tra-sau-thong-quan-va-aeo.md: dẫn 72/2015/TT-BTC đã hết hiệu lực** — Dòng 41 của wiki/concepts/kiem-tra-sau-thong-quan-va-aeo.md dẫn 72/2015/TT-BTC (HET_HIEU_LUC từ 2026-02-01). Cập nhật sang văn bản thay thế hoặc ghi rõ ngữ cảnh lịch sử.
 
 ## TB-TCHQ cá biệt chưa có nguồn chính thống (1367)
 

@@ -1,11 +1,11 @@
 {
  "phien_ban": "2026-12-14",
- "luoc_do_phien_ban": "1.9.0",
+ "luoc_do_phien_ban": "1.10.0",
  "lop_du_lieu": "BO_TRO",
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-14).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 7054,
+ "tong": 7066,
  "chunks": [
   {
    "chunk_id": "dong-bo-quan-diem-phan-loai#1",
@@ -11843,6 +11843,555 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "kiem-tra-sau-thong-quan-va-aeo#1",
+   "slug": "kiem-tra-sau-thong-quan-va-aeo",
+   "duong_dan": "wiki/concepts/kiem-tra-sau-thong-quan-va-aeo.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Kiểm tra sau thông quan (5 năm), lưu hồ sơ hải quan & Doanh nghiệp ưu tiên (AEO)",
+   "muc": "Định nghĩa & Phạm vi",
+   "noi_dung": "**Kiểm tra sau thông quan (`KTSTQ`)** là hoạt động kiểm tra hồ sơ hải quan, sổ kế toán, chứng từ kế toán, báo cáo tài chính và thực tế hàng hóa trong thời hạn **05 năm kể từ ngày đăng ký tờ khai hải quan** (Điều 77–82 [[sources/54-2014-qh13|Luật Hải quan 54/2014/QH13]]). Song song với đó, người khai hải quan có nghĩa vụ **lưu giữ đầy đủ hồ sơ hải quan tối thiểu 05 năm** kể từ ngày đăng ký tờ khai (Điều 18 `54/2014/QH13` và Điều 16a `38/2015/TT-BTC`, sửa đổi bởi khoản 5 Điều 1 [[sources/121-2025-tt-btc|TT 121/2025/TT-BTC]] từ `01/02/2026`).\n\n> Trang này hệ thống hóa 4 trụ thực thi (`ktstq-aeo@1`): (1) 6 nhóm chứng từ lưu 5 năm, (2) 2 quy trình KTSTQ, (3) cửa sổ tự khai bổ sung 60 ngày & thang phạt lưỡng thời `2026-07-01`, và (4) chế độ **Doanh nghiệp ưu tiên (`AEO`)**.",
+   "tags": [
+    "ktstq",
+    "aeo",
+    "luu-ho-so-5-nam",
+    "khai-bo-sung",
+    "hai-quan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "54/2014/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=175358&pageid=27160"
+    },
+    {
+     "so_hieu": "38/2015/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-04-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "86/2026/TT-BTC"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2015-tt-btc-9949.htm"
+    },
+    {
+     "so_hieu": "121/2025/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-02-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "86/2026/TT-BTC"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-121-2025-tt-btc-468755.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "kiem-tra-sau-thong-quan-va-aeo#2",
+   "slug": "kiem-tra-sau-thong-quan-va-aeo",
+   "duong_dan": "wiki/concepts/kiem-tra-sau-thong-quan-va-aeo.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Kiểm tra sau thông quan (5 năm), lưu hồ sơ hải quan & Doanh nghiệp ưu tiên (AEO)",
+   "muc": "1. Lưu giữ hồ sơ hải quan 5 năm (6 nhóm chứng từ)",
+   "noi_dung": "1. **Hồ sơ gốc tờ khai & thương mại (`CHUNG_TU_TO_KHAI_VA_THUONG_MAI`):** Tờ khai hải quan, hợp đồng ngoại thương/phụ lục, hóa đơn thương mại, vận đơn, chứng từ thanh toán (`54/2014/QH13` Đ.18; `121/2025/TT-BTC` Đ.1 k.5).\n2. **Giấy phép & kiểm tra chuyên ngành (`GIAY_PHEP_VA_KTCN`):** Giấy phép XNK, phiếu theo dõi trừ lùi, giấy đăng ký KTCN đưa hàng về bảo quản, biên bản lấy mẫu, thông báo kết quả KTCN.\n3. **Chứng từ xuất xứ FTA & phòng vệ thương mại (`CHUNG_TU_XUAT_XU_FTA`):** C/O ưu đãi, chứng từ tự chứng nhận xuất xứ, chứng từ vận tải thẳng qua nước thứ ba (nếu có).\n4. **Hồ sơ gia công / SXXK & quyết toán (`GIA_CONG_SXXK_QUYET_TOAN`):** Thông báo cơ sở sản xuất/gia công lại, hợp đồng gia công, định mức thực tế và báo cáo quyết toán nguyên liệu – vật tư – thành phẩm.\n5. **Miễn, giảm, hoàn thuế & phân tích phân loại (`MIEN_GIAM_HOAN_THUE_CHUYEN_NGANH`):** Chứng từ chứng minh mục đích sử dụng miễn/giảm KTCN hoặc miễn thuế, hồ sơ khai bổ sung, thông báo KQPTPL.\n6. **Nguồn gốc SHTT & nhãn phụ tiếng Việt (`NGUON_GOC_SHTT_VA_NHAN_PHU`):** Chứng từ nguồn gốc hàng chính hãng (nhập khẩu song song) và mẫu nhãn gốc/nhãn phụ tiếng Việt trước khi lưu thông.",
+   "tags": [
+    "ktstq",
+    "aeo",
+    "luu-ho-so-5-nam",
+    "khai-bo-sung",
+    "hai-quan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "54/2014/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=175358&pageid=27160"
+    },
+    {
+     "so_hieu": "121/2025/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-02-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "86/2026/TT-BTC"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-121-2025-tt-btc-468755.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "kiem-tra-sau-thong-quan-va-aeo#3",
+   "slug": "kiem-tra-sau-thong-quan-va-aeo",
+   "duong_dan": "wiki/concepts/kiem-tra-sau-thong-quan-va-aeo.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Kiểm tra sau thông quan (5 năm), lưu hồ sơ hải quan & Doanh nghiệp ưu tiên (AEO)",
+   "muc": "2. Hai quy trình KTSTQ & Mốc hiệu lực lưỡng thời",
+   "noi_dung": "| Quy trình KTSTQ | Thời hạn tối đa | Văn bản gốc (`>= 2025-08-15` / `>= 2026-02-01`) | Văn bản lịch sử trước mốc |\n|---|---|---|---|\n| **Tại trụ sở cơ quan hải quan** (`KTSTQ_TAI_TRU_SO_CO_QUAN_HAI_QUAN`) | Tối đa **05 ngày làm việc**; gửi quyết định trong 03 ngày làm việc & trước tối thiểu 05 ngày làm việc (Luật `54/2014/QH13` Đ.79) | [[sources/167-2025-nd-cp|167/2025/NĐ-CP]] Đ.1 k.51; [[sources/121-2025-tt-btc|121/2025/TT-BTC]] Đ.1 k.63 | [[sources/08-2015-nd-cp|08/2015/NĐ-CP]] Đ.97; [[sources/39-2018-tt-btc|39/2018/TT-BTC]] Đ.1 k.73 |\n| **Tại trụ sở người khai hải quan** (`KTSTQ_TAI_TRU_SO_NGUOI_KHAI_HAI_QUAN`) | Tối đa **10 ngày làm việc** (+ gia hạn tối đa **10 ngày**); lập biên bản trong 05 ngày làm việc (Luật `54/2014/QH13` Đ.80, Đ.82) | [[sources/167-2025-nd-cp|167/2025/NĐ-CP]] Đ.1 k.52, k.54; [[sources/121-2025-tt-btc|121/2025/TT-BTC]] Đ.1 k.64 | [[sources/08-2015-nd-cp|08/2015/NĐ-CP]] Đ.98; [[sources/39-2018-tt-btc|39/2018/TT-BTC]] Đ.1 k.74 |\n\n- Quy trình nội bộ ngành Hải quan tham khảo (`BO_TRO`): [[sources/2123-qd-chq-2025|2123/QĐ-CHQ]] (hiệu lực `01/02/2026`, Điều 10 quy định đề xuất KTSTQ trong thời hạn tối đa 05 năm).",
+   "tags": [
+    "ktstq",
+    "aeo",
+    "luu-ho-so-5-nam",
+    "khai-bo-sung",
+    "hai-quan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "54/2014/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=175358&pageid=27160"
+    },
+    {
+     "so_hieu": "167/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-08-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214375"
+    },
+    {
+     "so_hieu": "121/2025/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-02-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "86/2026/TT-BTC"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-121-2025-tt-btc-468755.htm"
+    },
+    {
+     "so_hieu": "08/2015/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-03-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?docid=178689&pageid=27160"
+    },
+    {
+     "so_hieu": "39/2018/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-06-05",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "86/2026/TT-BTC"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=193970&pageid=27160"
+    },
+    {
+     "so_hieu": "2123/QĐ-CHQ",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-02-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": false,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": null
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "kiem-tra-sau-thong-quan-va-aeo#4",
+   "slug": "kiem-tra-sau-thong-quan-va-aeo",
+   "duong_dan": "wiki/concepts/kiem-tra-sau-thong-quan-va-aeo.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Kiểm tra sau thông quan (5 năm), lưu hồ sơ hải quan & Doanh nghiệp ưu tiên (AEO)",
+   "muc": "3. Cửa sổ tự khai bổ sung 60 ngày, ấn định thuế & chế tài (Mốc `01/07/2026`)",
+   "noi_dung": "- **Cửa sổ 60 ngày miễn phạt:** Người khai tự phát hiện sai sót và khai bổ sung trong thời hạn **60 ngày kể từ ngày thông quan** (và trước thời điểm quyết định KTSTQ/thanh tra/kiểm tra) theo khoản 8 Điều 1 `121/2025/TT-BTC` (trước `01/02/2026`: Điều 20 [[sources/38-2015-tt-btc|38/2015/TT-BTC]]) thì **không bị xử phạt VPHC** về khai thiếu thuế theo Điều 7 khoản 2 [[sources/169-2026-nd-cp|169/2026/NĐ-CP]].\n- **Quá 60 ngày hoặc bị phát hiện khi KTSTQ (từ `01/07/2026`):** Tự khai bổ sung sau 60 ngày trước quyết định KTSTQ bị phạt **`10%`** tiền thuế thiếu (Điều 10 khoản 2 `169/2026/NĐ-CP`); cơ quan hải quan phát hiện khi thông quan/KTSTQ bị phạt **`20%`** (Điều 10 khoản 3); không xuất trình hàng hóa/hồ sơ lưu giữ khi KTSTQ bị phạt **`4.000.000 – 10.000.000 VNĐ`** (Điều 12 khoản 3). Với tờ khai lịch sử trước `01/07/2026`, đối chiếu [[sources/128-2020-nd-cp|128/2020/NĐ-CP]] (**đã hết hiệu lực từ `01/07/2026`**, bị thay thế bởi `169/2026/NĐ-CP`) và [[sources/102-2021-nd-cp|102/2021/NĐ-CP]].\n- **Ấn định thuế hải quan:** Từ `01/07/2026` căn cứ Điều 24, Điều 25 [[sources/108-2025-qh15|Luật Quản lý thuế 108/2025/QH15]] (với tờ khai lịch sử trước `01/07/2026`: [[sources/38-2019-qh14|38/2019/QH14]], **đã hết hiệu lực từ `01/07/2026`**, bị thay thế bởi `108/2025/QH15`).",
+   "tags": [
+    "ktstq",
+    "aeo",
+    "luu-ho-so-5-nam",
+    "khai-bo-sung",
+    "hai-quan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "121/2025/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-02-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "86/2026/TT-BTC"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-121-2025-tt-btc-468755.htm"
+    },
+    {
+     "so_hieu": "38/2015/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-04-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "86/2026/TT-BTC"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2015-tt-btc-9949.htm"
+    },
+    {
+     "so_hieu": "169/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3244&aid=217408&cid=5277"
+    },
+    {
+     "so_hieu": "128/2020/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-12-10",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "169/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=201401&pageid=27160"
+    },
+    {
+     "so_hieu": "102/2021/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2022-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-102-2021-nd-cp-34839.htm"
+    },
+    {
+     "so_hieu": "108/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=216541"
+    },
+    {
+     "so_hieu": "38/2019/QH14",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "108/2025/QH15"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=197312&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "kiem-tra-sau-thong-quan-va-aeo#5",
+   "slug": "kiem-tra-sau-thong-quan-va-aeo",
+   "duong_dan": "wiki/concepts/kiem-tra-sau-thong-quan-va-aeo.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Kiểm tra sau thông quan (5 năm), lưu hồ sơ hải quan & Doanh nghiệp ưu tiên (AEO)",
+   "muc": "4. Doanh nghiệp ưu tiên (`AEO`) & Ưu đãi công nghệ cao, bán dẫn, AI",
+   "noi_dung": "- **Khung pháp lý:** Điều 42, 43, 45 Luật `54/2014/QH13`; sửa đổi Điều 10, 11 `08/2015/NĐ-CP` (điều kiện, công nhận, gia hạn, tạm đình chỉ AEO) bởi khoản 5, khoản 6 Điều 1 `167/2025/NĐ-CP` hiệu lực từ **`01/07/2025`** (khoản 7 sửa Điều 12 về quản lý AEO hiệu lực từ **`15/08/2025`**; trước `01/07/2025` áp dụng `08/2015/NĐ-CP` Đ.9–11); từ `01/02/2026`, Điều 2 khoản 1 điểm b `121/2025/TT-BTC` **bãi bỏ toàn bộ** `72/2015/TT-BTC` và [[sources/07-2019-tt-btc|07/2019/TT-BTC]] (**đã hết hiệu lực** từ `01/02/2026`), đồng thời khoản 67 điểm d Điều 1 `121/2025/TT-BTC` bổ sung Phụ lục XI mẫu biểu AEO (còn khoản 65 Điều 1 `121/2025/TT-BTC` sửa Điều 144 `38/2015/TT-BTC` về sửa đổi, gia hạn, tạm dừng quyết định KTSTQ).\n- **Thời hạn & Đặc quyền cốt lõi:** Công nhận **03 năm**; trước khi hết hạn **03 tháng**, Cục Hải quan đánh giá duy trì điều kiện và Cục trưởng Cục Hải quan ban hành quyết định **gia hạn 03 năm** (khoản 6 Điều 1 `167/2025/NĐ-CP` sửa khoản 5 Điều 11 `08/2015/NĐ-CP`; không còn cơ chế tự động gia hạn). Được miễn kiểm tra chứng từ/thực tế hàng hóa trong thông quan (trừ dấu hiệu vi phạm hoặc kiểm tra ngẫu nhiên), làm thủ tục bằng tờ khai chưa hoàn chỉnh, hoàn thuế trước kiểm sau, và **miễn KTSTQ tại trụ sở cơ quan hải quan** (trừ trường hợp có dấu hiệu vi phạm).\n- **Ưu đãi đặc thù từ `01/07/2025` (Điều 3 [[sources/90-2025-qh15|Luật 90/2025/QH15]]):** Doanh nghiệp thực hiện dự án công nghệ cao, bán dẫn, trung tâm dữ liệu trí tuệ nhân tạo được xét công nhận AEO **không phụ thuộc điều kiện 02 năm kinh nghiệm kim ngạch XNK**.",
+   "tags": [
+    "ktstq",
+    "aeo",
+    "luu-ho-so-5-nam",
+    "khai-bo-sung",
+    "hai-quan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "54/2014/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=175358&pageid=27160"
+    },
+    {
+     "so_hieu": "08/2015/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-03-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?docid=178689&pageid=27160"
+    },
+    {
+     "so_hieu": "167/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-08-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214375"
+    },
+    {
+     "so_hieu": "121/2025/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-02-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "86/2026/TT-BTC"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-121-2025-tt-btc-468755.htm"
+    },
+    {
+     "so_hieu": "72/2015/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2015-06-27",
+     "het_hieu_luc_tu": "2026-02-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=180058"
+    },
+    {
+     "so_hieu": "07/2019/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2019-03-28",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=196349"
+    },
+    {
+     "so_hieu": "38/2015/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-04-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "86/2026/TT-BTC"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2015-tt-btc-9949.htm"
+    },
+    {
+     "so_hieu": "90/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214558"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "kiem-tra-sau-thong-quan-va-aeo#6",
+   "slug": "kiem-tra-sau-thong-quan-va-aeo",
+   "duong_dan": "wiki/concepts/kiem-tra-sau-thong-quan-va-aeo.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Kiểm tra sau thông quan (5 năm), lưu hồ sơ hải quan & Doanh nghiệp ưu tiên (AEO)",
+   "muc": "Key sources",
+   "noi_dung": "- [[sources/54-2014-qh13]] — Luật Hải quan `54/2014/QH13` (Điều 18, 42–45, 77–82).\n- [[sources/167-2025-nd-cp]] — Nghị định `167/2025/NĐ-CP` sửa đổi `08/2015/NĐ-CP` (hiệu lực `15/08/2025`).\n- [[sources/121-2025-tt-btc]] — Thông tư `121/2025/TT-BTC` sửa đổi `38/2015/TT-BTC`, bãi bỏ `72/2015/TT-BTC` & `07/2019/TT-BTC` (hiệu lực `01/02/2026`).\n- [[sources/169-2026-nd-cp]] — Nghị định `169/2026/NĐ-CP` xử phạt VPHC hải quan (hiệu lực `01/07/2026`, thay `128/2020/NĐ-CP`).\n- [[sources/108-2025-qh15]] — Luật Quản lý thuế `108/2025/QH15` (hiệu lực `01/07/2026`, thay `38/2019/QH14`).\n- [[sources/90-2025-qh15]] — Luật `90/2025/QH15` Điều 3 (ưu tiên AEO bán dẫn, AI, công nghệ cao từ `01/07/2025`).",
+   "tags": [
+    "ktstq",
+    "aeo",
+    "luu-ho-so-5-nam",
+    "khai-bo-sung",
+    "hai-quan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "54/2014/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=175358&pageid=27160"
+    },
+    {
+     "so_hieu": "167/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-08-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214375"
+    },
+    {
+     "so_hieu": "08/2015/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-03-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?docid=178689&pageid=27160"
+    },
+    {
+     "so_hieu": "121/2025/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-02-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "86/2026/TT-BTC"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-121-2025-tt-btc-468755.htm"
+    },
+    {
+     "so_hieu": "38/2015/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-04-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "86/2026/TT-BTC"
+     ],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2015-tt-btc-9949.htm"
+    },
+    {
+     "so_hieu": "72/2015/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2015-06-27",
+     "het_hieu_luc_tu": "2026-02-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=180058"
+    },
+    {
+     "so_hieu": "07/2019/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2019-03-28",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=196349"
+    },
+    {
+     "so_hieu": "169/2026/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3244&aid=217408&cid=5277"
+    },
+    {
+     "so_hieu": "128/2020/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-12-10",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "169/2026/NĐ-CP"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=201401&pageid=27160"
+    },
+    {
+     "so_hieu": "108/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=216541"
+    },
+    {
+     "so_hieu": "38/2019/QH14",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2020-07-01",
+     "het_hieu_luc_tu": "2026-07-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "108/2025/QH15"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=197312&pageid=27160"
+    },
+    {
+     "so_hieu": "90/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214558"
+    }
+   ],
+   "canh_bao_hieu_luc": true
+  },
+  {
+   "chunk_id": "kiem-tra-sau-thong-quan-va-aeo#7",
+   "slug": "kiem-tra-sau-thong-quan-va-aeo",
+   "duong_dan": "wiki/concepts/kiem-tra-sau-thong-quan-va-aeo.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Kiểm tra sau thông quan (5 năm), lưu hồ sơ hải quan & Doanh nghiệp ưu tiên (AEO)",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/thu-tuc-hai-quan-xnk]] — Thủ tục khai báo, kiểm tra và giải phóng hàng khâu thông quan.\n- [[concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan]] — Cây quyết định xử phạt 10% / 20% / 1–3 lần và phả hệ 20 năm.\n- [[concepts/doc-tinh-trang-hieu-luc]] — Nguyên tắc đối chiếu lưỡng thời theo ngày tờ khai (`tai_ngay`).",
+   "tags": [
+    "ktstq",
+    "aeo",
+    "luu-ho-so-5-nam",
+    "khai-bo-sung",
+    "hai-quan"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "kim-cuong-tho#1",
    "slug": "kim-cuong-tho",
    "duong_dan": "wiki/concepts/kim-cuong-tho.md",
@@ -17430,7 +17979,7 @@
    "loai_trang": "concepts",
    "tieu_de": "Thủ tục hải quan hàng xuất nhập khẩu",
    "muc": "Related concepts",
-   "noi_dung": "- [[concepts/phan-loai-ma-hs]] — mã HS gắn với mô tả hàng và biểu thuế.\n- [[concepts/thue-gtgt-hang-nhap-khau]] — thuế nội địa khâu nhập khẩu.\n- [[concepts/doc-tinh-trang-hieu-luc]] — đọc `sua_doi` / `thay_the` / ngày hết hiệu lực một cửa.\n- [[concepts/mo-ta-hang-hoa-khai-bao]] — ô mô tả hàng hóa (chỉ tiêu 1.78).\n- [[concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan]] — chế tài khai sai, khai bổ sung và ngưỡng miễn phạt (`169/2026/NĐ-CP`).",
+   "noi_dung": "- [[concepts/phan-loai-ma-hs]] — mã HS gắn với mô tả hàng và biểu thuế.\n- [[concepts/thue-gtgt-hang-nhap-khau]] — thuế nội địa khâu nhập khẩu.\n- [[concepts/doc-tinh-trang-hieu-luc]] — đọc `sua_doi` / `thay_the` / ngày hết hiệu lực một cửa.\n- [[concepts/mo-ta-hang-hoa-khai-bao]] — ô mô tả hàng hóa (chỉ tiêu 1.78).\n- [[concepts/xu-phat-khai-sai-va-khai-bo-sung-hai-quan]] — chế tài khai sai, khai bổ sung và ngưỡng miễn phạt (`169/2026/NĐ-CP`).\n- [[concepts/kiem-tra-sau-thong-quan-va-aeo]] — hậu kiểm 5 năm, lưu giữ hồ sơ hải quan và chế độ Doanh nghiệp ưu tiên (`AEO`).",
    "tags": [
     "hai-quan",
     "thu-tuc"
@@ -17846,7 +18395,7 @@
    "loai_trang": "concepts",
    "tieu_de": "Thủ tục hải quan tại cửa khẩu nhập (QĐ 31/2026/QĐ-TTg)",
    "muc": "Key sources",
-   "noi_dung": "- [[sources/54-2014-qh13]] — Luật Hải quan `54/2014/QH13` (`CON_HIEU_LUC`, `NGUON_A`): Điều 22 (địa điểm làm thủ tục), Điều 47, Điều 50.\n- [[sources/08-2015-nd-cp]] — Nghị định `08/2015/NĐ-CP` (`CON_HIEU_LUC`, `NGUON_A`): Điều 4 về địa điểm làm thủ tục hải quan.\n- [[sources/167-2025-nd-cp]] — Nghị định `167/2025/NĐ-CP` (`CON_HIEU_LUC`, `NGUON_A`): khoản 1 Điều 1 sửa đổi, bổ sung khoản 1 và khoản 3 Điều 4 `08/2015/NĐ-CP`.\n- [[sources/31-2026-qd-ttg]] — Quyết định `31/2026/QĐ-TTg` (`CON_HIEU_LUC`, `NGUON_A`): toàn văn PDF Công báo số 393 tại `raw/download/congbaocdn.chinhphu.vn/31-2026-qd-ttg.pdf` và bảng mã trích xuất `danh-muc/31-2026-qd-ttg.csv`.\n- `registry/van-ban/23-2019-qd-ttg.yaml` (`23/2019/QĐ-TTg`, `HET_HIEU_LUC` từ `2026-08-14`, `NGUON_A`, bị thay thế bởi `31/2026/QĐ-TTg`).",
+   "noi_dung": "- [[sources/54-2014-qh13]] — Luật Hải quan `54/2014/QH13` (`CON_HIEU_LUC`, `NGUON_A`): Điều 22 (địa điểm làm thủ tục), Điều 47, Điều 50.\n- [[sources/08-2015-nd-cp]] — Nghị định `08/2015/NĐ-CP` (`CON_HIEU_LUC`, `NGUON_A`): Điều 4 về địa điểm làm thủ tục hải quan.\n- [[sources/167-2025-nd-cp]] — Nghị định `167/2025/NĐ-CP` (`CON_HIEU_LUC`, `NGUON_A`): khoản 1 Điều 1 sửa đổi, bổ sung khoản 1 và khoản 3 Điều 4 `08/2015/NĐ-CP`.\n- [[sources/31-2026-qd-ttg]] — Quyết định `31/2026/QĐ-TTg` (`CON_HIEU_LUC`, `NGUON_A`): toàn văn PDF Công báo số 393 tại `raw/download/congbaocdn.chinhphu.vn/31-2026-qd-ttg.pdf` và bảng mã trích xuất `danh-muc/31-2026-qd-ttg.csv`.\n- [[sources/23-2019-qd-ttg]] — Quyết định `23/2019/QĐ-TTg` (`HET_HIEU_LUC` từ `2026-08-14`, `NGUON_A`, áp dụng cho tờ khai đăng ký từ `01/09/2019` đến trước `14/08/2026`).",
    "tags": [
     "hai-quan",
     "thu-tuc",
@@ -20837,7 +21386,7 @@
    "loai_trang": "concepts",
    "tieu_de": "Xử phạt khai sai, khai bổ sung hải quan hàng xuất nhập khẩu và phả hệ 20 năm (2006–2026)",
    "muc": "Related concepts",
-   "noi_dung": "- [[concepts/thu-tuc-hai-quan-xnk]] — Thủ tục khai hải quan và khai bổ sung tờ khai.\n- [[concepts/doc-tinh-trang-hieu-luc]] — Quy tắc đọc trạng thái thay thế & hồi tố có lợi khi chuyển giao nghị định.",
+   "noi_dung": "- [[concepts/thu-tuc-hai-quan-xnk]] — Thủ tục khai hải quan và khai bổ sung tờ khai.\n- [[concepts/kiem-tra-sau-thong-quan-va-aeo]] — Kiểm tra sau thông quan 5 năm, checklist lưu hồ sơ và chế độ Doanh nghiệp ưu tiên AEO.\n- [[concepts/doc-tinh-trang-hieu-luc]] — Quy tắc đọc trạng thái thay thế & hồi tố có lợi khi chuyển giao nghị định.",
    "tags": [
     "xu-phat-hai-quan",
     "khai-sai",
@@ -123865,6 +124414,329 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "chunk_id": "23-2019-qd-ttg#1",
+   "slug": "23-2019-qd-ttg",
+   "duong_dan": "wiki/sources/23-2019-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "QĐ 23/2019/QĐ-TTg — Danh mục hàng hóa nhập khẩu phải làm thủ tục hải quan tại cửa khẩu nhập (giai đoạn 2019–2026)",
+   "muc": "Summary",
+   "noi_dung": "**Quyết định `23/2019/QĐ-TTg`** do Thủ tướng Chính phủ ban hành ngày **27/06/2019**, có hiệu lực từ ngày **01/09/2019**, thay thế Quyết định `15/2017/QĐ-TTg` và là văn bản **còn hiệu lực (`CON_HIEU_LUC`) trong suốt giai đoạn `01/09/2019 – 13/08/2026`** đối với Danh mục hàng hóa nhập khẩu phải làm thủ tục hải quan tại cửa khẩu nhập (bắt buộc làm thủ tục tại Chi cục Hải quan cửa khẩu nhập, không làm ở chi cục hải quan ngoài cửa khẩu trừ các trường hợp tại Điều 5).\n\nKể từ ngày **`14/08/2026`**, Quyết định `23/2019/QĐ-TTg` **`HET_HIEU_LUC`** vì bị thay thế toàn bộ bởi **[[sources/31-2026-qd-ttg|Quyết định 31/2026/QĐ-TTg]]** (khoản 1 Điều 5 `31/2026/QĐ-TTg`). Khi **kiểm tra sau thông quan (`KTSTQ`)** hoặc đối soát tờ khai đăng ký trước `14/08/2026` (ví dụ năm 2024–2025 hoặc nửa đầu 2026), vẫn tra cứu hiệu lực tại ngày (`tai_ngay`) theo **`23/2019/QĐ-TTg`**.",
+   "tags": [
+    "quyet-dinh",
+    "ttg",
+    "thu-tuc-hai-quan",
+    "cua-khau-nhap",
+    "chi-cuc-hai-quan-ngoai-cua-khau",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "23/2019/QĐ-TTg",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2019-09-01",
+     "het_hieu_luc_tu": "2026-08-14",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "31/2026/QĐ-TTg"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?docid=197288&pageid=27160"
+    },
+    {
+     "so_hieu": "15/2017/QĐ-TTg",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2017-07-01",
+     "het_hieu_luc_tu": "2019-09-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "23/2019/QĐ-TTg"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/05/15.signed.pdf"
+    },
+    {
+     "so_hieu": "31/2026/QĐ-TTg",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-08-14",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-31-2026-qd-ttg-469911.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "23-2019-qd-ttg#2",
+   "slug": "23-2019-qd-ttg",
+   "duong_dan": "wiki/sources/23-2019-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "QĐ 23/2019/QĐ-TTg — Danh mục hàng hóa nhập khẩu phải làm thủ tục hải quan tại cửa khẩu nhập (giai đoạn 2019–2026)",
+   "muc": "Tình trạng hiệu lực & Phân nhánh lưỡng thời",
+   "noi_dung": "| Mốc thời gian | Trạng thái `23/2019/QĐ-TTg` | Ghi chú áp dụng |\n|---|---|---|\n| `27/06/2019` | Ban hành | Quy định Danh mục hàng hóa nhập khẩu phải làm thủ tục hải quan tại cửa khẩu nhập |\n| `01/09/2019 – 13/08/2026` | `CON_HIEU_LUC` | Thay thế `15/2017/QĐ-TTg` (Điều 6 khoản 1). Mọi tờ khai đăng ký trong giai đoạn này đối chiếu nghĩa vụ làm thủ tục tại cửa khẩu nhập / chi cục hải quan ngoài cửa khẩu theo `23/2019/QĐ-TTg` |\n| `14/08/2026` trở đi | `HET_HIEU_LUC` | Bị thay thế toàn bộ bởi [[sources/31-2026-qd-ttg|31/2026/QĐ-TTg]] (riêng tờ khai đăng ký trước `14/08/2026` tiếp tục hoàn thành thủ tục tại cửa khẩu theo điều khoản chuyển tiếp) |",
+   "tags": [
+    "quyet-dinh",
+    "ttg",
+    "thu-tuc-hai-quan",
+    "cua-khau-nhap",
+    "chi-cuc-hai-quan-ngoai-cua-khau",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "23/2019/QĐ-TTg",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2019-09-01",
+     "het_hieu_luc_tu": "2026-08-14",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "31/2026/QĐ-TTg"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?docid=197288&pageid=27160"
+    },
+    {
+     "so_hieu": "15/2017/QĐ-TTg",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2017-07-01",
+     "het_hieu_luc_tu": "2019-09-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "23/2019/QĐ-TTg"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/05/15.signed.pdf"
+    },
+    {
+     "so_hieu": "31/2026/QĐ-TTg",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-08-14",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-31-2026-qd-ttg-469911.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "23-2019-qd-ttg#3",
+   "slug": "23-2019-qd-ttg",
+   "duong_dan": "wiki/sources/23-2019-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "QĐ 23/2019/QĐ-TTg — Danh mục hàng hóa nhập khẩu phải làm thủ tục hải quan tại cửa khẩu nhập (giai đoạn 2019–2026)",
+   "muc": "Tóm tắt nội dung 6 Điều & Phụ lục Danh mục (theo PDF ký số `23.signed.pdf`)",
+   "noi_dung": "1. **Điều 1 (Phạm vi điều chỉnh):** Quy định Danh mục hàng hóa nhập khẩu đưa từ nước ngoài vào lãnh thổ Việt Nam theo khoản 2 Điều 28 Luật Thương mại (`36/2005/QH11`) phải làm thủ tục hải quan tại cửa khẩu nhập.\n2. **Điều 2 (Đối tượng áp dụng):** Tổ chức, cá nhân nhập khẩu hàng hóa thuộc Danh mục; cơ quan hải quan, công chức hải quan và tổ chức, cá nhân có liên quan.\n3. **Điều 3 (Danh mục & Vận đơn hỗn hợp):** Hàng hóa nhập khẩu nhiều chủng loại (gồm hàng thuộc Danh mục và hàng không thuộc Danh mục) đi **chung vận đơn** phải làm thủ tục hải quan tại **cửa khẩu nhập** quy định tại Điều 4.\n4. **Điều 4 (Xác định cửa khẩu nhập):**\n   - Đường biển, đường hàng không: cảng biển, cảng hàng không nơi hàng hóa được dỡ xuống hoặc ghi trên vận đơn.\n   - Đường sắt: ga đường sắt liên vận quốc tế ở biên giới.\n   - Đường bộ, đường sông: cửa khẩu quốc tế, cửa khẩu chính nơi hàng hóa đi vào lãnh thổ Việt Nam.\n   - Hàng thuộc diện chỉ định cửa khẩu nhập khẩu thực hiện theo Luật Quản lý ngoại thương (`05/2017/QH14`).\n5. **Điều 5 (10 trường hợp được lựa chọn làm thủ tục tại Chi cục Hải quan ngoài cửa khẩu nhập):** Thiết bị máy móc xây dựng nhà máy/công trình (k.1); hàng gia công, SXXK, chế xuất, sản xuất tiêu dùng trong nước (k.2); hàng đưa vào khu phi thuế quan, kho ngoại quan (k.3); hàng cửa hàng miễn thuế (k.4); hàng tạm nhập & bưu chính/chuyển phát nhanh theo Nghị định hướng dẫn `08/2015/NĐ-CP` / `59/2018/NĐ-CP` (k.5); hàng cứu trợ khẩn cấp (k.6); hàng chuyên dùng an ninh quốc phòng (k.7); xăng nhập từ nước ngoài hoặc kho ngoại quan về nội địa nơi có kho xăng dầu (k.8); hàng đóng chung container đưa về địa điểm thu gom hàng lẻ CFS (k.9); trường hợp khác theo Quyết định Thủ tướng (k.10).\n6. **Điều 6 (Hiệu lực & ICD Phước Long / ICD Mỹ Đình):** Có hiệu lực từ `01/09/2019`, thay thế `15/2017/QĐ-TTg`; vận đơn ghi cảng đích ICD Phước Long hoặc ICD Mỹ Đình thực hiện theo hướng dẫn chuyển tiếp.\n7. **Phụ lục Danh mục hàng hóa:** Gồm các nhóm thuốc lá (`2401`, `2402`, `2403`), rượu bia (`2203`–`2208`), xe ô tô chở người dưới 16 chỗ ngồi (`8702`, `8703`), xe mô tô hai bánh/ba bánh dung tích xi lanh trên 125cc (`8711.20`–`8711.50`), máy bay (`8802.20.10`–`8802.40.10`), du thuyền (`8901.10`), xăng động cơ không pha chì (`2710.12.21`–`2710.12.29`), xăng máy bay (`2710.12.31`, `2710.12.39`), điều hòa không khí công suất từ 90.000 BTU trở xuống (`8415`), bài lá (`9504.40.00`), giấy vàng mã (`4823.90.92`), tiền chất thuốc nổ theo Danh mục Bộ Công Thương (Mục `11.1`: `3102.30.00`, `2904.20.90`, `2834.29.90`, `2834.21.00`, `2829.11.00`, `2829.19.00`, `2829.90.90`) và vật liệu nổ công nghiệp (Mục `11.2`: `3603.00.10`, `3603.00.20`, `3603.00.90`, `3602.00.00`), hàng hóa có ảnh hưởng đến quốc phòng, an ninh theo Danh mục Chính phủ ban hành (Mục `12`), hàng từ quốc gia/vùng lãnh thổ có cảnh báo nguy cơ dịch bệnh (Mục `13`) và hàng hóa thuộc diện phòng vệ thương mại / chống lẩn tránh PVTM theo quyết định của Bộ trưởng Bộ Công Thương (Mục `14`).",
+   "tags": [
+    "quyet-dinh",
+    "ttg",
+    "thu-tuc-hai-quan",
+    "cua-khau-nhap",
+    "chi-cuc-hai-quan-ngoai-cua-khau",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "36/2005/QH11",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2006-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=14765"
+    },
+    {
+     "so_hieu": "05/2017/QH14",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=190308&pageid=27160"
+    },
+    {
+     "so_hieu": "08/2015/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-03-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?docid=178689&pageid=27160"
+    },
+    {
+     "so_hieu": "59/2018/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2018-06-05",
+     "het_hieu_luc_tu": "2025-08-15",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "167/2025/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=193550&pageid=27160"
+    },
+    {
+     "so_hieu": "15/2017/QĐ-TTg",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2017-07-01",
+     "het_hieu_luc_tu": "2019-09-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "23/2019/QĐ-TTg"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/05/15.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "23-2019-qd-ttg#4",
+   "slug": "23-2019-qd-ttg",
+   "duong_dan": "wiki/sources/23-2019-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "QĐ 23/2019/QĐ-TTg — Danh mục hàng hóa nhập khẩu phải làm thủ tục hải quan tại cửa khẩu nhập (giai đoạn 2019–2026)",
+   "muc": "Căn cứ & Văn bản liên quan",
+   "noi_dung": "- [[sources/54-2014-qh13]] — Luật Hải quan `54/2014/QH13`\n- [[sources/08-2015-nd-cp]] — Nghị định `08/2015/NĐ-CP` và [[sources/59-2018-nd-cp]] — Nghị định `59/2018/NĐ-CP`\n- [[sources/36-2005-qh11]] — Luật Thương mại `36/2005/QH11`\n- [[sources/05-2017-qh14]] — Luật Quản lý ngoại thương `05/2017/QH14`\n- [[sources/31-2026-qd-ttg]] — Quyết định `31/2026/QĐ-TTg` (thay thế `23/2019/QĐ-TTg` từ `14/08/2026`)\n- `15/2017/QĐ-TTg` (văn bản tiền thân trước `01/09/2019`)",
+   "tags": [
+    "quyet-dinh",
+    "ttg",
+    "thu-tuc-hai-quan",
+    "cua-khau-nhap",
+    "chi-cuc-hai-quan-ngoai-cua-khau",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "54/2014/QH13",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=175358&pageid=27160"
+    },
+    {
+     "so_hieu": "08/2015/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2015-03-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?docid=178689&pageid=27160"
+    },
+    {
+     "so_hieu": "59/2018/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2018-06-05",
+     "het_hieu_luc_tu": "2025-08-15",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "167/2025/NĐ-CP"
+     ],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=193550&pageid=27160"
+    },
+    {
+     "so_hieu": "36/2005/QH11",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2006-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=14765"
+    },
+    {
+     "so_hieu": "05/2017/QH14",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2018-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?docid=190308&pageid=27160"
+    },
+    {
+     "so_hieu": "31/2026/QĐ-TTg",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-08-14",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-31-2026-qd-ttg-469911.htm"
+    },
+    {
+     "so_hieu": "23/2019/QĐ-TTg",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2019-09-01",
+     "het_hieu_luc_tu": "2026-08-14",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "31/2026/QĐ-TTg"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/default.aspx?docid=197288&pageid=27160"
+    },
+    {
+     "so_hieu": "15/2017/QĐ-TTg",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2017-07-01",
+     "het_hieu_luc_tu": "2019-09-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "23/2019/QĐ-TTg"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/05/15.signed.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "chunk_id": "23-2019-qd-ttg#5",
+   "slug": "23-2019-qd-ttg",
+   "duong_dan": "wiki/sources/23-2019-qd-ttg.md",
+   "loai_trang": "sources",
+   "tieu_de": "QĐ 23/2019/QĐ-TTg — Danh mục hàng hóa nhập khẩu phải làm thủ tục hải quan tại cửa khẩu nhập (giai đoạn 2019–2026)",
+   "muc": "Related concepts",
+   "noi_dung": "- [[concepts/thu-tuc-tai-cua-khau-nhap]] — Khung pháp lý thủ tục tại cửa khẩu nhập & đối chiếu chuyển giao sang `31/2026/QĐ-TTg`\n- [[concepts/kiem-tra-sau-thong-quan-va-aeo]] — Kiểm tra sau thông quan 5 năm theo mốc ngày đăng ký tờ khai\n- [[concepts/doc-tinh-trang-hieu-luc]] — Đối chiếu văn bản tiền nhiệm `CON_HIEU_LUC` tại `tai_ngay` quá khứ",
+   "tags": [
+    "quyet-dinh",
+    "ttg",
+    "thu-tuc-hai-quan",
+    "cua-khau-nhap",
+    "chi-cuc-hai-quan-ngoai-cua-khau",
+    "het-hieu-luc"
+   ],
+   "confidence": "high",
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "31/2026/QĐ-TTg",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-08-14",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/quyet-dinh-so-31-2026-qd-ttg-469911.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "chunk_id": "23-2021-tt-bct#1",
    "slug": "23-2021-tt-bct",
    "duong_dan": "wiki/sources/23-2021-tt-bct.md",
@@ -219261,7 +220133,7 @@
    "loai_trang": "sources",
    "tieu_de": "QCVN 1:2023/BKHCN (QCVN 01:2022/BKHCN & Sửa đổi 01:2026) — Quy chuẩn kỹ thuật quốc gia về xăng, điêzen và nhiên liệu sinh học",
    "muc": "Nội dung trọng tâm cho XNK, Hải quan và Kiểm tra chuyên ngành > 2. Chỉ tiêu kỹ thuật cốt lõi theo từng nhóm nhiên liệu (Mục 2)",
-   "noi_dung": "- **Xăng không chì, Xăng E5 (4–5% etanol thể tích), Xăng E10 (9–10% etanol thể tích) — Bảng 1, 2, 3:**\n  - Phân 4 mức chất lượng (**Mức 2, 3, 4, 5**): hàm lượng lưu huỳnh tối đa giảm từ **500 mg/kg** (Mức 2) → **150 mg/kg** (Mức 3) → **50 mg/kg** (Mức 4) → **10 mg/kg** (Mức 5); hàm lượng benzen tối đa **2,5%** thể tích (Mức 2, 3) và **1,0%** thể tích (Mức 4, 5); hàm lượng chì tối đa **0,005 g/L**; tổng kim loại (Fe, Mn) tối đa **5 mg/L**.\n  - Hàm lượng olefin của xăng Mức 5: tối đa **30%** thể tích trong thời hạn **68 tháng** kể từ ngày ban hành Thông tư `16-2022-tt-bkhcn`, sau thời hạn đó bắt buộc tối đa **18%** thể tích (Mục 2.1.4).\n  - Hợp chất oxygenat pha xăng (Bảng 9): cấm phát hiện (`KPH`) metanol, aceton và `sec-butyl acetat + n-butyl acetat`; giới hạn MTBE tối đa **10,0%** thể tích; hàm lượng oxy tối đa **2,7%** (xăng không chì), **3,7%** khối lượng (E5/E10 theo bản gốc; riêng **Sửa đổi 01:2026** theo `19-2026-tt-bkhcn` điều chỉnh giới hạn hàm lượng oxy `≤ 4,0%` khối lượng cho xăng E10 tại Bảng 3 áp dụng từ **01/01/2027**).\n- **Nhiên liệu điêzen (DO) và điêzen B5 (4–5% FAME thể tích) — Bảng 4, 5:**\n  - Lưu huỳnh tối đa **500 / 350 / 50 / 10 mg/kg** tương ứng Mức 2 / 3 / 4 / 5; trị số xêtan tối thiểu **46 / 48 / 50 / 50**; điểm chớp cháy cốc kín tối thiểu **55 °C**; độ nhớt động học ở 40 °C từ **2,0 đến 4,5 mm²/s**; hàm lượng nước tối đa **200 mg/kg**; điểm đông đặc mùa hè (tháng 5–10) **+12 °C**, mùa đông (tháng 11–4) **+3 °C**; PAH (Mức 3–5) tối đa **11%** khối lượng; tạp chất dạng hạt tối đa **10 mg/L**.\n- **Nhiên liệu sinh học gốc — Bảng 6, 7, 8:**\n  - Etanol không biến tính: etanol ≥ **99,0%** thể tích; etanol biến tính: etanol ≥ **92,1%** thể tích (pha xăng/naphta biến tính 1,96%–5,0%); cả hai giới hạn metanol ≤ **0,5%** thể tích, nước ≤ **1,0%** thể tích.\n  - Điêzen sinh học gốc B100: FAME ≥ **96,5%** khối lượng, lưu huỳnh ≤ **0,005%** khối lượng, xêtan ≥ **48**, độ ổn định oxy hóa tại 110 °C ≥ **6 giờ**.",
+   "noi_dung": "- **Xăng không chì (xăng khoáng RON 90/92/95/97), Xăng E5 (4–5% etanol thể tích), Xăng E10 (9–10% etanol thể tích) — Bảng 1, Bảng 2, Bảng 3:**\n  - **Trị số octan (RON), không nhỏ hơn** (phương pháp thử `TCVN 2703` / `ASTM D 2699`):\n    - **Bảng 1 — Xăng không chì** (Mục 2.1.1): Mức 2 tối thiểu **`90 / 92 / 95`**; Mức 3, Mức 4, Mức 5 tối thiểu **`92 / 95 / 97`**. Theo đó mặt hàng **xăng khoáng RON 95** nhập khẩu phải đáp ứng đầy đủ chỉ tiêu Mức 2–5 của Bảng 1 và thực hiện chứng nhận hợp quy / kiểm tra nhà nước về chất lượng nhiên liệu trước thông quan/lưu thông theo quy chuẩn của Bộ KH&CN (đồng thời khai nộp thuế suất thuế nhập khẩu ưu đãi MFN đối với mặt hàng xăng dầu theo Nghị định biểu thuế XNK hiện hành).\n    - **Bảng 2 — Xăng E5** (Mục 2.1.2): Mức 2 tối thiểu **`92 / 95`**; Mức 3, Mức 4, Mức 5 tối thiểu **`92 / 95 / 97`**.\n    - **Bảng 3 — Xăng E10** (Mục 2.1.3): Mức 2 tối thiểu **`92 / 95`**; Mức 3, Mức 4, Mức 5 tối thiểu **`92 / 95 / 97`**.\n  - Phân 4 mức chất lượng (**Mức 2, 3, 4, 5**): hàm lượng lưu huỳnh tối đa giảm từ **500 mg/kg** (Mức 2) → **150 mg/kg** (Mức 3) → **50 mg/kg** (Mức 4) → **10 mg/kg** (Mức 5); hàm lượng benzen tối đa **2,5%** thể tích (Mức 2, 3) và **1,0%** thể tích (Mức 4, 5); hàm lượng chì tối đa **0,005 g/L**; tổng kim loại (Fe, Mn) tối đa **5 mg/L**.\n  - Hàm lượng olefin của xăng Mức 5: tối đa **30%** thể tích trong thời hạn **68 tháng** kể từ ngày ban hành Thông tư `16-2022-tt-bkhcn`, sau thời hạn đó bắt buộc tối đa **18%** thể tích (Mục 2.1.4).\n  - Hợp chất oxygenat pha xăng (Bảng 9): cấm phát hiện (`KPH`) metanol, aceton và `sec-butyl acetat + n-butyl acetat`; giới hạn MTBE tối đa **10,0%** thể tích; hàm lượng oxy tối đa **2,7%** (xăng không chì), **3,7%** khối lượng (E5/E10 theo bản gốc; riêng **Sửa đổi 01:2026** theo `19-2026-tt-bkhcn` điều chỉnh giới hạn hàm lượng oxy `≤ 4,0%` khối lượng cho xăng E10 tại Bảng 3 áp dụng từ **01/01/2027**).\n- **Nhiên liệu điêzen (DO) và điêzen B5 (4–5% FAME thể tích) — Bảng 4, 5:**\n  - Lưu huỳnh tối đa **500 / 350 / 50 / 10 mg/kg** tương ứng Mức 2 / 3 / 4 / 5; trị số xêtan tối thiểu **46 / 48 / 50 / 50**; điểm chớp cháy cốc kín tối thiểu **55 °C**; độ nhớt động học ở 40 °C từ **2,0 đến 4,5 mm²/s**; hàm lượng nước tối đa **200 mg/kg**; điểm đông đặc mùa hè (tháng 5–10) **+12 °C**, mùa đông (tháng 11–4) **+3 °C**; PAH (Mức 3–5) tối đa **11%** khối lượng; tạp chất dạng hạt tối đa **10 mg/L**.\n- **Nhiên liệu sinh học gốc — Bảng 6, 7, 8:**\n  - Etanol không biến tính: etanol ≥ **99,0%** thể tích; etanol biến tính: etanol ≥ **92,1%** thể tích (pha xăng/naphta biến tính 1,96%–5,0%); cả hai giới hạn metanol ≤ **0,5%** thể tích, nước ≤ **1,0%** thể tích.\n  - Điêzen sinh học gốc B100: FAME ≥ **96,5%** khối lượng, lưu huỳnh ≤ **0,005%** khối lượng, xêtan ≥ **48**, độ ổn định oxy hóa tại 110 °C ≥ **6 giờ**.",
    "tags": [
     "quy-chuan-ky-thuat",
     "bkhcn",
