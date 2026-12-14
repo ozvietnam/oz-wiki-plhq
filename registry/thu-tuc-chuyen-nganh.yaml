@@ -933,6 +933,17 @@ thu_tuc:
         chung_tu_chung_minh:
           - "Bản công bố mục đích sử dụng hóa chất trên Cơ sở dữ liệu chuyên ngành hóa chất"
           - "Cam kết không bán thương mại ra thị trường"
+      - loai_mien: MIEN_KHAI_BAO_THEO_KHOAN_7_DIEU_6
+        dieu_kien: "Miễn trừ khai báo hóa chất nhập khẩu theo khoản 7 Điều 6 Nghị định 26/2026/NĐ-CP đối với: (a,b) hóa chất cần kiểm soát đặc biệt hoặc hóa chất cấm đã được cấp Giấy phép nhập khẩu; (c) nhập khẩu dưới 10 kg hóa chất thuộc khoản 1 Điều 6; (d) nhập khẩu dưới 01 kg hóa chất mới để thử nghiệm, đánh giá đặc tính hóa lý; (đ) nhập khẩu hỗn hợp chất không thuộc Chương 28 và Chương 29 có chứa hóa chất thuộc Chương 28 và Chương 29."
+        id_dieu: vb:26-2026-nd-cp:d:6
+        so_hieu: 26/2026/NĐ-CP
+        dieu: '6'
+        muc_dich_ap_dung: [KINH_DOANH_TIEU_THU, SAN_XUAT_NOI_BO, GIA_CONG_SXXK, NGHIEN_CUU_THU_NGHIEM_MAU]
+        loai_hinh_goi_y: [A11, A12, E21, E31, H11]
+        chung_tu_chung_minh:
+          - "Vận đơn / hóa đơn thể hiện khối lượng < 10 kg (hoặc < 01 kg đối với hóa chất mới thử nghiệm)"
+          - "Tài liệu kỹ thuật / SDS chứng minh mã HS hỗn hợp chất không thuộc Chương 28 và Chương 29"
+          - "Giấy phép nhập khẩu hóa chất cần kiểm soát đặc biệt hoặc hóa chất cấm còn hiệu lực (nếu thuộc điểm a, b)"
     danh_muc_ap_dung:
       - danh-muc/24-2026-nd-cp-cas.csv
     so_hieu_danh_muc:
@@ -997,6 +1008,15 @@ thu_tuc:
         loai_hinh_goi_y: [A11, A12, E21, E31, H11]
         chung_tu_chung_minh:
           - "Phiếu an toàn hóa chất (SDS) / bảng thành phần hỗn hợp chứng minh nồng độ nhóm 1 < 1% hoặc nhóm 2 < 5%"
+      - loai_mien: MIEN_TRU_THANH_PHAM_KHOAN_6_DIEU_21
+        dieu_kien: "Miễn cấp Giấy chứng nhận đủ điều kiện (hóa chất có điều kiện) và Giấy phép xuất khẩu, nhập khẩu (hóa chất cần kiểm soát đặc biệt) khi chứa trong các sản phẩm tại khoản 6 Điều 21 Nghị định 26/2026/NĐ-CP: dược phẩm, thực phẩm, mỹ phẩm, chế phẩm diệt khuẩn/diệt côn trùng; thức ăn chăn nuôi/thủy sản, thuốc thú y, BVTV, phân bón; chất phóng xạ, vật liệu xây dựng, sơn, mực in; keo dán/chất tẩy rửa gia dụng; xăng dầu, condensate, naphta chế biến xăng dầu; pin, ắc quy, thiết bị y tế, thiết bị thí nghiệm."
+        id_dieu: vb:26-2026-nd-cp:d:21
+        so_hieu: 26/2026/NĐ-CP
+        dieu: '21'
+        muc_dich_ap_dung: [KINH_DOANH_TIEU_THU, SAN_XUAT_NOI_BO, GIA_CONG_SXXK, NGHIEN_CUU_THU_NGHIEM_MAU]
+        loai_hinh_goi_y: [A11, A12, E21, E31]
+        chung_tu_chung_minh:
+          - "Hợp đồng, hóa đơn, catalogue hoặc tài liệu kỹ thuật xác nhận hàng nhập khẩu là thành phẩm thuộc điểm a–e khoản 6 Điều 21 Nghị định 26/2026/NĐ-CP"
     danh_muc_ap_dung:
       - danh-muc/24-2026-nd-cp-cas.csv
       - danh-muc/33-2024-nd-cp.csv

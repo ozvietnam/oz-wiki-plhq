@@ -7,6 +7,7 @@ import { join } from 'node:path';
 import { ROOT, napSo, LUOC_DO_PHIEN_BAN } from '../lib/registry.mjs';
 import { LOP_DU_LIEU, tinhVanTay, idDieuKhoan } from '../lib/van-tay.mjs';
 import { docDieuKhoanDayDu } from '../lib/dieu-khoan-dist.mjs';
+import { dungChiMuc } from '../lib/danh-muc.mjs';
 import { kiemTra } from '../kiem-tra.mjs';
 import { taoMayChuMcp } from '../mcp-server.mjs';
 import {
@@ -527,6 +528,34 @@ await (async () => {
       && invalidPurposeErrs.some((e) => e.includes('muc_dich_ap_dung'))
       && invalidLoaiHinhErrs.some((e) => e.includes('loai_hinh_goi_y'))
       && emptyProofErrs.some((e) => e.includes('chung_tu_chung_minh')));
+
+    // Ca 18 (Kiểm toán chéo 2026-12-14): NĐ 24 Điều 3 (Phụ lục III), NĐ 26 Điều 6/21 đầy đủ, TT 41/2026/TT-BXD (26209990 PL II + PL III CONG_BO_HOP_QUY)
+    const chiMuc = dungChiMuc(so, ROOT);
+    const dmTt41 = chiMuc.van_ban.find((v) => v.so_hieu === '41/2026/TT-BXD')?.dong || [];
+    const row2620 = dmTt41.find((d) => d.ma_hs === '26209990' && d.phu_luc === 'Phụ lục II');
+    const row7307 = dmTt41.find((d) => d.ma_hs === '73071900' && d.phu_luc === 'Phụ lục III');
+    const pl3Rows = dmTt41.filter((d) => d.phu_luc === 'Phụ lục III');
+    const nd26Clauses = fullBySlug.get('26-2026-nd-cp') || [];
+    const nd26D6 = nd26Clauses.find((c) => c.dieu === 6);
+    const nd26D21 = nd26Clauses.find((c) => c.dieu === 21);
+    const nd24Clauses = fullBySlug.get('24-2026-nd-cp') || [];
+    const nd24D3 = nd24Clauses.find((c) => c.dieu === 3);
+    const ttKhaiBaoHc = built.thu_tuc.find((x) => x.ma_thu_tuc === 'BCT-KHAI-BAO-HOA-CHAT-NSW');
+    const ttGpHcDb = built.thu_tuc.find((x) => x.ma_thu_tuc === 'BCT-GIAY-PHEP-HOA-CHAT-DAC-BIET-TIEN-CHAT-CWC');
+    t('18. Kiểm toán đối chiếu PDF NĐ 24, NĐ 26, TT 41/2026/TT-BXD: 26209990 PL II, 77 dòng PL III CONG_BO_HOP_QUY, Điều 6/21 NĐ 26 & Điều 3 NĐ 24',
+      Boolean(row2620)
+      && row2620.loai_tac_dong === 'KIEM_TRA_CHAT_LUONG'
+      && row2620.muc_rui_ro === 'CAO'
+      && pl3Rows.length === 77
+      && pl3Rows.every((d) => d.loai_tac_dong === 'CONG_BO_HOP_QUY' && d.muc_rui_ro === 'TRUNG_BINH')
+      && row7307?.loai_tac_dong === 'CONG_BO_HOP_QUY'
+      && nd26D6?.noi_dung.includes('7. Các trường hợp miễn trừ khai báo')
+      && nd26D6?.noi_dung.includes('không thuộc các chương 28 và chương 29')
+      && nd26D21?.noi_dung.includes('6. Miễn trừ cấp Giấy chứng nhận sản xuất, kinh doanh')
+      && nd26D21?.noi_dung.includes('sơn, mực in')
+      && nd24D3?.noi_dung.includes('Danh mục hoá chất cần kiểm soát đặc biệt (Phụ lục III)')
+      && ttKhaiBaoHc?.truong_hop_mien_giam.some((m) => m.loai_mien === 'MIEN_KHAI_BAO_THEO_KHOAN_7_DIEU_6')
+      && ttGpHcDb?.truong_hop_mien_giam.some((m) => m.loai_mien === 'MIEN_TRU_THANH_PHAM_KHOAN_6_DIEU_21'));
   } finally {
     for (const d of tmpDirs) {
       try { rmSync(d, { recursive: true, force: true }); } catch {}
