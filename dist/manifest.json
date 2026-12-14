@@ -13,18 +13,18 @@
   "tong_tep": 16,
   "tep": {
     "registry.json": {
-      "sha256": "72157a194d885a7f7d35f412750e592d2cd3235edd0d3fe9e3f052ba54c28070",
-      "bytes": 10639621,
+      "sha256": "066de0342a844c82e24bbd497eedfc9a5b520467d19937a335feb63a7461d044",
+      "bytes": 10641404,
       "lop_du_lieu": "LUAT"
     },
     "hs-index.json": {
-      "sha256": "a0c4ae1d6f1d53bac19fda545a6aa39a6a739cede53e1ac5167fd8f0f6fd4438",
-      "bytes": 8396508,
+      "sha256": "e02be4109f001634c2fe9c259536bb9a54af32ccbee981c3ffb61a468e5a7f81",
+      "bytes": 8396669,
       "lop_du_lieu": "LUAT"
     },
     "hs-index-theo-ma.json": {
-      "sha256": "38e21c005a6842fa228741f8a35d3557e400ee4ee4baf9e33eec11e0247b52f3",
-      "bytes": 9619569,
+      "sha256": "0f906f1efed4b5fd791c5934f304fd7d17bfdaf36f60cba1bd6eae46fbbe0916",
+      "bytes": 9619933,
       "lop_du_lieu": "LUAT",
       "truong_lan": {
         "ma": "LUAT",
@@ -44,8 +44,8 @@
       "lop_du_lieu": "BO_TRO"
     },
     "dieu-khoan.json": {
-      "sha256": "9cc00dcea5b01081a88e513fcb1e19666bb1b550ed5f438b190e90c6ec711c42",
-      "bytes": 41980754,
+      "sha256": "b1b592a0a6557503c58c3fb5c2066d89761f46548f2839381800322eade4d5fd",
+      "bytes": 41985990,
       "lop_du_lieu": "LUAT",
       "truong_lan": {
         "nguyen_van_nguon_a": "LUAT",
@@ -73,8 +73,8 @@
       "lop_du_lieu": "LUAT"
     },
     "thu-tuc.json": {
-      "sha256": "08ad4898efdddffa37ed1ba91a71825ed88daa843468591714f0cfcdcda73f11",
-      "bytes": 155342,
+      "sha256": "3b897c4883ee8ab08df131d3db23b492088c5c5e09eee8c208010d197ee559d4",
+      "bytes": 158342,
       "lop_du_lieu": "LUAT"
     },
     "bien-gioi-van-chuyen.json": {
@@ -93,8 +93,8 @@
       "lop_du_lieu": "RUT_TU_LUAT"
     },
     "do-thi-plhq.json": {
-      "sha256": "4a045391ec52cbdf5e5eccf18f8cb59c432bd9384fb9a535d39940faa94db4d5",
-      "bytes": 15318964,
+      "sha256": "34d89f07a556a5aa8385060d653091b0aa7f2959d1a5232edb31662da702285f",
+      "bytes": 15319952,
       "lop_du_lieu": "RUT_TU_LUAT",
       "truong_lan": {
         "BAC_1_CONG_BO": "LUAT",
@@ -103,8 +103,8 @@
       }
     },
     "bang-thay-doi.json": {
-      "sha256": "151dc65ddec3fa635f5ff4ebae0df3cc57a296c0a98762766edebd8c28f42f74",
-      "bytes": 1158,
+      "sha256": "67ab8ced2d32e6fc09d307748d33546ad644e67d62f87188639e59ed30abec06",
+      "bytes": 49530,
       "lop_du_lieu": "LUAT"
     }
   }

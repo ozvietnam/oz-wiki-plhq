@@ -1823,7 +1823,7 @@
     },
     {
       "id": "tt:bct-khai-bao-hoa-chat-nsw",
-      "van": "c8b611147d716165429d97c080c17b3f3fa0c6ba472d30bd52d55f359520cedf",
+      "van": "e6002e600fd3d2d360fc7167c58f881a4de30e62e36529ed18756d09a4c01ffd",
       "ma_thu_tuc": "BCT-KHAI-BAO-HOA-CHAT-NSW",
       "ten_thu_tuc": "Khai báo hóa chất nhập khẩu qua Cổng thông tin một cửa quốc gia",
       "bo_quan_ly": "BCT",
@@ -1884,7 +1884,7 @@
           "id_dieu": "vb:26-2026-nd-cp:d:6",
           "so_hieu": "26/2026/NĐ-CP",
           "dieu": "6",
-          "van_dieu": "56f65a3af6f7bdef0892444fc0dbbcec36ec65183800ebf458290527a8fa7ef7",
+          "van_dieu": "92605949bd0fb799d16143a90fbe1612183da88f077897963e229346b112c99e",
           "tom_tat_thanh_phan": "Thông tin khai báo hóa chất nhập khẩu trên Cổng thông tin một cửa quốc gia, hóa đơn thương mại gốc kèm bản dịch tiếng Việt xác thực (hoặc giấy báo hàng về cảng đối với hàng phi thương mại) và Phiếu an toàn hóa chất (SDS)."
         },
         {
@@ -1944,6 +1944,31 @@
             "Bản công bố mục đích sử dụng hóa chất trên Cơ sở dữ liệu chuyên ngành hóa chất",
             "Cam kết không bán thương mại ra thị trường"
           ]
+        },
+        {
+          "loai_mien": "MIEN_KHAI_BAO_THEO_KHOAN_7_DIEU_6",
+          "dieu_kien": "Miễn trừ khai báo hóa chất nhập khẩu theo khoản 7 Điều 6 Nghị định 26/2026/NĐ-CP đối với: (a,b) hóa chất cần kiểm soát đặc biệt hoặc hóa chất cấm đã được cấp Giấy phép nhập khẩu; (c) nhập khẩu dưới 10 kg hóa chất thuộc khoản 1 Điều 6; (d) nhập khẩu dưới 01 kg hóa chất mới để thử nghiệm, đánh giá đặc tính hóa lý; (đ) nhập khẩu hỗn hợp chất không thuộc Chương 28 và Chương 29 có chứa hóa chất thuộc Chương 28 và Chương 29.",
+          "id_dieu": "vb:26-2026-nd-cp:d:6",
+          "so_hieu": "26/2026/NĐ-CP",
+          "dieu": "6",
+          "muc_dich_ap_dung": [
+            "KINH_DOANH_TIEU_THU",
+            "SAN_XUAT_NOI_BO",
+            "GIA_CONG_SXXK",
+            "NGHIEN_CUU_THU_NGHIEM_MAU"
+          ],
+          "loai_hinh_goi_y": [
+            "A11",
+            "A12",
+            "E21",
+            "E31",
+            "H11"
+          ],
+          "chung_tu_chung_minh": [
+            "Vận đơn / hóa đơn thể hiện khối lượng < 10 kg (hoặc < 01 kg đối với hóa chất mới thử nghiệm)",
+            "Tài liệu kỹ thuật / SDS chứng minh mã HS hỗn hợp chất không thuộc Chương 28 và Chương 29",
+            "Giấy phép nhập khẩu hóa chất cần kiểm soát đặc biệt hoặc hóa chất cấm còn hiệu lực (nếu thuộc điểm a, b)"
+          ]
         }
       ],
       "danh_muc_ap_dung": [
@@ -1961,7 +1986,7 @@
     },
     {
       "id": "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc",
-      "van": "938b9efa2f272b5b5cc566dbe05308c87f4b038f78595205a7260d90d2abaf0d",
+      "van": "3692be9179fea25525cf298d70b14c47705ba9d4f18a8ea342866c6555991be7",
       "ma_thu_tuc": "BCT-GIAY-PHEP-HOA-CHAT-DAC-BIET-TIEN-CHAT-CWC",
       "ten_thu_tuc": "Cấp Giấy phép xuất khẩu, nhập khẩu hóa chất cần kiểm soát đặc biệt, tiền chất công nghiệp, tiền chất thuốc nổ và hóa chất Bảng CWC",
       "bo_quan_ly": "BCT",
@@ -2100,6 +2125,28 @@
           ],
           "chung_tu_chung_minh": [
             "Phiếu an toàn hóa chất (SDS) / bảng thành phần hỗn hợp chứng minh nồng độ nhóm 1 < 1% hoặc nhóm 2 < 5%"
+          ]
+        },
+        {
+          "loai_mien": "MIEN_TRU_THANH_PHAM_KHOAN_6_DIEU_21",
+          "dieu_kien": "Miễn cấp Giấy chứng nhận đủ điều kiện (hóa chất có điều kiện) và Giấy phép xuất khẩu, nhập khẩu (hóa chất cần kiểm soát đặc biệt) khi chứa trong các sản phẩm tại khoản 6 Điều 21 Nghị định 26/2026/NĐ-CP: dược phẩm, thực phẩm, mỹ phẩm, chế phẩm diệt khuẩn/diệt côn trùng; thức ăn chăn nuôi/thủy sản, thuốc thú y, BVTV, phân bón; chất phóng xạ, vật liệu xây dựng, sơn, mực in; keo dán/chất tẩy rửa gia dụng; xăng dầu, condensate, naphta chế biến xăng dầu; pin, ắc quy, thiết bị y tế, thiết bị thí nghiệm.",
+          "id_dieu": "vb:26-2026-nd-cp:d:21",
+          "so_hieu": "26/2026/NĐ-CP",
+          "dieu": "21",
+          "muc_dich_ap_dung": [
+            "KINH_DOANH_TIEU_THU",
+            "SAN_XUAT_NOI_BO",
+            "GIA_CONG_SXXK",
+            "NGHIEN_CUU_THU_NGHIEM_MAU"
+          ],
+          "loai_hinh_goi_y": [
+            "A11",
+            "A12",
+            "E21",
+            "E31"
+          ],
+          "chung_tu_chung_minh": [
+            "Hợp đồng, hóa đơn, catalogue hoặc tài liệu kỹ thuật xác nhận hàng nhập khẩu là thành phẩm thuộc điểm a–e khoản 6 Điều 21 Nghị định 26/2026/NĐ-CP"
           ]
         }
       ],

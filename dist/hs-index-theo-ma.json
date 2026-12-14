@@ -11,8 +11,8 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "luoc_do": "docs/luoc-do-danh-muc-hs.md",
  "cach_tra": "Khoá là nhóm mã HS trong bảng (4, 6 hoặc 8 số). Tra mã 8 số: ghép mọi khoá là tiền tố của mã (độ dài 4, 6) và khoá trùng 8 số. Cạnh giữ nguyên dieu_kien — \"trừ loại…\" là trừ diện, không phải diện áp. canh_bao_ma = nhóm mã không có trong biểu thuế đối chiếu — tra ra các khoá này thì dừng và đối chiếu lại văn bản gốc, đừng kết luận diện áp. tien_le_tb_tchq = mật độ thông báo phân loại của Tổng cục (bậc C, tham khảo).",
- "tong_nhom_ma": 5678,
- "tong_canh": 11292,
+ "tong_nhom_ma": 5679,
+ "tong_canh": 11293,
  "bieu_thue_doi_chieu": {
   "nguon": "https://raw.githubusercontent.com/ozvietnam/hs-code-api/main/data/tax.json",
   "phien_ban": "2026-12-13",
@@ -58457,13 +58457,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "1",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:25232910",
-    "van": "581826556b32f004e34ee08402f269813215cf1a6ab8083049f0d36a62ec9c51"
+    "van": "ec181b1a3bee5706ee923874737bebd78d9a8dc56d97de8b67b216993084d16e"
    }
   ],
   "25232990": [
@@ -58493,13 +58493,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "1",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:25232990",
-    "van": "06ffd9a8f6455ab8ca478fddade9dc5d53d8e630ca2ccdcae6cd9c90e74fd07a"
+    "van": "8603f28ebd71761ff1840c31febcbceb9878ad7c5e2d38fd9c7442d4acd82d64"
    }
   ],
   "25233000": [
@@ -59296,6 +59296,25 @@
     "phu_luc": "Phụ lục I",
     "nut_bieu": "bieu:26209100",
     "van": "d16a0865fa5e275f1348d9a3fe12979dd7af44224807f59d67e260d9ab1b74ee"
+   }
+  ],
+  "26209990": [
+   {
+    "so_hieu": "41/2026/TT-BXD",
+    "slug": "41-2026-tt-bxd",
+    "ten": "Quản lý chất lượng sản phẩm, hàng hoá vật liệu xây dựng",
+    "tinh_trang": "CON_HIEU_LUC",
+    "hieu_luc_tu": "2026-07-01",
+    "het_hieu_luc_tu": null,
+    "hieu_luc_da_doi_chieu": true,
+    "phien_ban_ahtn": "AHTN_2022",
+    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "muc_rui_ro": "CAO",
+    "dieu_kien": "nhập khẩu thực hiện theo quy định bảo vệ môi trường",
+    "nhom": "3",
+    "phu_luc": "Phụ lục II",
+    "nut_bieu": "bieu:26209990",
+    "van": "780b6212b6641997fe0e158f5f485a388cddfd701dd868e61add106e1833c3f7"
    }
   ],
   "26219090": [
@@ -77842,13 +77861,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "2",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:32091090",
-    "van": "d3f0359ffbe71798ccf7a610ec95735c4adb493a85be4099911c57eb07be923d"
+    "van": "c4c5343912e5b4a0f6cdf4045a0a7d666eb5606d4ec514ee4ff354bf1c6acde0"
    }
   ],
   "32100020": [
@@ -84114,13 +84133,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "3",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:39172100",
-    "van": "e0ccd2f70fbfa9613da011c6cac246bd469eaf7ed9edf6809a9b814350672218"
+    "van": "45c2036a7fb562301778a3da7894c8ab03b966f9412038ac5d9cab41ff11bee5"
    }
   ],
   "39172200": [
@@ -84133,13 +84152,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "3",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:39172200",
-    "van": "5604eaf35b852788de7ee5f0acf2a3280a160499c0f4b75ed6d59075f81ae223"
+    "van": "283e769ba3e70d78a536a687b3969469fb607911dab06baf2aa635d677fa43ce"
    }
   ],
   "39172300": [
@@ -84152,13 +84171,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "3",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:39172300",
-    "van": "4ee5d65ff2cc55fb6fb8cac2d8d86a3fd60f36e0ee02f3d8eaabeda218ec1b8f"
+    "van": "30d84030eeaebe945e2e04cc1a9d7bd92751396e1b33c3c596d943e93a48732c"
    }
   ],
   "39172925": [
@@ -84171,13 +84190,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "3",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:39172925",
-    "van": "af3ab72896135584f48a30725ac7f1c53531535807a14e206c3595c7598e9783"
+    "van": "9b09703ce6890b59370f7d89a8c2a41b141e2b0c526c485628bd6dcf8a17a091"
    }
   ],
   "39174000": [
@@ -84190,13 +84209,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "3",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:39174000",
-    "van": "8a990f1ab32c4a78bf5ccc90158e25d0c20c6038578532f0d2baf56d3cf2edda"
+    "van": "a6d14e7761db3a8e8f2163547ff5ac9415197398c0095985b1ccdcbd5ac669d1"
    }
   ],
   "39231090": [
@@ -91874,13 +91893,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44101100",
-    "van": "6ea41e7a13abea7a4423baff93aba2c65c824c5c1f89ab33faf3b6aaa1ffce39"
+    "van": "f695f795cd7c3da772a8d681e2fbe64d09d5e07cdb940e536822979b78f6bd94"
    }
   ],
   "44101200": [
@@ -91910,13 +91929,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44101200",
-    "van": "336807e4ed2c2ede146af1adac52dc49eddf16ee116dad2e4ae305af9ff7bd95"
+    "van": "ca487e3ecd4b93d16376cb9367babfe5ab88ea3359e50482e4e3efd29ed8b8ab"
    }
   ],
   "44101900": [
@@ -91946,13 +91965,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44101900",
-    "van": "921eaf7ec69da19d12dcc0ff387b6425a3a550a2ba9522af1579b8c6cde4e97b"
+    "van": "db0ddd009b7d1a053b1696e13802dfbfac53e546b1e1b0adf4e35878b3b51ac3"
    }
   ],
   "44109000": [
@@ -91965,13 +91984,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44109000",
-    "van": "599a66905731d3772d5dec0f12e9b250f7e7aa50ef8464aacadcfc6075867a15"
+    "van": "97d5c0b1452ebee1e5ed7511a3d32ba7c37dab3bd92abdd4d2ae37998e00e303"
    }
   ],
   "44111200": [
@@ -92018,13 +92037,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44111200",
-    "van": "d403c16fad92d7511627f987459f75e68c0b077e4ecef3425e27321bff053307"
+    "van": "c3a5689567b5eef3327566e29848fb35e6a2ba915a69a784586a49858e589c3c"
    }
   ],
   "44111300": [
@@ -92071,13 +92090,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44111300",
-    "van": "58faca98c0a65dd839fe507d4b21ba10c81168c1ba6bc71949844da041308410"
+    "van": "830cb4fbbb689e0a15742dd4d588d67ef15f4bc8a7b517ae24a54553af609216"
    }
   ],
   "44111400": [
@@ -92124,13 +92143,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44111400",
-    "van": "d17a20d9a7516ab6084954c7e7121efe480625c2d4911499093822e30a3fc3ec"
+    "van": "ed0fbf2822266623ae73996133086293b9627d36e06cd2b9d95cc237ebc9bcf5"
    }
   ],
   "44119200": [
@@ -92177,13 +92196,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44119200",
-    "van": "8157aad6b3ae909afdd80b468a5c50eda1e1af29b7f9d0ac82bc8843a23d2c13"
+    "van": "66d0736a70320f06dce94171a4aa2937fbd71ffe918897ffc0723c6f565fdbff"
    }
   ],
   "44119300": [
@@ -92230,13 +92249,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44119300",
-    "van": "212022590f3974883af81ed872b42ac869a5a585a56973de3ac50a63b2be886c"
+    "van": "1b545a8772ccbd94edd574b75021195b3418a064479b3a339d20488798ec505b"
    }
   ],
   "44119400": [
@@ -92283,13 +92302,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44119400",
-    "van": "96862276405c5491cdfab5cd046e84e1838ef30ab36a22f09025fe7f9f430299"
+    "van": "ae9a6285d5a5faafc74a412d5822027915835c6839a9a7b8ac70a30769f57318"
    }
   ],
   "44121000": [
@@ -92302,13 +92321,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44121000",
-    "van": "9e8fcf3e95d23b060b7ecfda415cf2787ad64036e3b87c806159be5cce25d366"
+    "van": "afdc50ce047bec3a012a83300b1b589ed5e3b8477f2de135b7c972e5246ab874"
    }
   ],
   "44123100": [
@@ -92338,13 +92357,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44123100",
-    "van": "460fcd14c709bb6bf6ece5bcc08c62d4e4ae6d04e352b3d5b98ae6cdd38e11ac"
+    "van": "8f7be15a47fc387d3acc379d94c5b7d373346a2c3511fb90c0e6809b21ea6039"
    }
   ],
   "44123300": [
@@ -92374,13 +92393,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44123300",
-    "van": "6f15e18ba7765c67f9f0c536b3d63c2186da3cdf0a6cc47cf51ba1b988d0f2b1"
+    "van": "472b101778e6359f7e6af55ea4deffad7a787cd42eb9e8bdf60478c823676584"
    }
   ],
   "44123400": [
@@ -92410,13 +92429,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44123400",
-    "van": "4eb0cf1a2f2f3d76c74c7aaae9bc5b44e6a35ad783f3baaa2bdabc1a4d0c68ad"
+    "van": "a9a97c35fb112e8f117ee8d7102da43bebc6f4ab8cd784c346bb07e25c66587e"
    }
   ],
   "44123900": [
@@ -92446,13 +92465,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44123900",
-    "van": "94075ab73ef986695caf387f96ba22bf6d0e7bbde4e12a2c47afc6e6aa6f3d63"
+    "van": "40ecef3160fae091518963cfe2f0d164c4d09b0822fb1fdeda55a44697d08634"
    }
   ],
   "44124110": [
@@ -92482,13 +92501,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44124110",
-    "van": "7077671bdce68a5b3bb0c3e3e68cd67619a8454b1dc029ba3f559581761ff3a1"
+    "van": "1d2f175494f8893f3b9f00fba0f7134b621e451aa5674f135ce52bbdb1957a77"
    }
   ],
   "44124190": [
@@ -92518,13 +92537,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44124190",
-    "van": "e2850e256c1f43a3e68571b7f0d4346ca0f240d24634efc68924ec793ad9f654"
+    "van": "ad7faa4ef886c1c937964135353a4c5ab4883caaa8efafa7839615701f8677a4"
    }
   ],
   "44124200": [
@@ -92573,13 +92592,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44124900",
-    "van": "26fb0cc0a471f51256bd6aefcd5af70b232b07047547b61afba9cd3422bad0ec"
+    "van": "f39d22eaf623c5273d8bfe5b87ce2422287a7cdd95cce8bd7fd17acff44d9638"
    }
   ],
   "44125100": [
@@ -92609,13 +92628,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44125100",
-    "van": "091c2e44ee4ea685362f3aa779c2a67a0aa155769587edd8df8787207c069024"
+    "van": "7d4e7f7729cb7908c8fcaff84d3369b3347ab243f77c508ea9e020a6bc3c403c"
    }
   ],
   "44125200": [
@@ -92645,13 +92664,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44125200",
-    "van": "4e8eb9cc7ec4695a543603a05f8e1acad37db17123455fd27a47c0904fc42105"
+    "van": "fc683689731d89dda9ed4a65182f83cb266de224fb69c735aa263b1eec3eae9b"
    }
   ],
   "44125900": [
@@ -92681,13 +92700,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44125900",
-    "van": "cfc75e467a29fa514c1b6dfd9c118a414aa299e88f6d93c8fa6f8f9f78e7fc86"
+    "van": "0cfff6a481fa2877132a1b49d6be8c1ac64e670a11733c95ff141c46eb1bb361"
    }
   ],
   "44129110": [
@@ -92717,13 +92736,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44129110",
-    "van": "558392c61b443be10852e66fdae4ceaa86c2032f9b7a9da48cb201ef87188d27"
+    "van": "9c910bc99c9dc8d54f05176801b4e31d659afa25879a2e29fbf5c49cae1495c9"
    }
   ],
   "44129190": [
@@ -92753,13 +92772,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44129190",
-    "van": "aa631da2e978e4c8f646411a7729eb8532746b9f9c88c1cf718414ba6f05c28e"
+    "van": "a7ac510e99a1a1f6f0b516154e8a519d9df4864cf5b2ac6b1d11fab73d4f47a9"
    }
   ],
   "44129200": [
@@ -92789,13 +92808,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44129200",
-    "van": "88b87929d7c3945039b7a6cec0a2a864ce572db906f1b20d7eaf021741ca3b91"
+    "van": "d8ca49c6c68b9ca7f6e6de88107a9e1b1243bfce27738f25dbc8591f5dd55269"
    }
   ],
   "44129900": [
@@ -92808,13 +92827,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44129900",
-    "van": "b29ad8a6e42eddfe64cda64a806d806b5adf235554a91816d164a29977fdcae6"
+    "van": "a2acf4cecfbfccf550d96c9c73cfabec5d1564a094b1937631bb5108fc7e340f"
    }
   ],
   "44129990": [
@@ -93167,13 +93186,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44187500",
-    "van": "bf61c93fe5aa18424ccde5ea0f22d4a2279487acfd529ca940c1b21134702be2"
+    "van": "55d5e0bc76e2fb768a9a87c6909a0fab308aef6b847663de1c8276e251f7d1b9"
    }
   ],
   "44187900": [
@@ -93203,13 +93222,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44187900",
-    "van": "c5e7bc587d2eef3d14b6ffc960f4069af801e7acbc79891cb196fd757649dd53"
+    "van": "1e67ddab631e9aba093d116bf21cd0869148598c86a45793c3a8323fd7162dce"
    }
   ],
   "44188110": [
@@ -93239,13 +93258,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44188110",
-    "van": "85947df06b7419965c6eccacd13cc3737fc673754d3e54ceefc392e7af4afc41"
+    "van": "effa805f0b2996cb02d5a6cbcbd4b4d17e212aeb6094f2f7a22e38a810f3eccd"
    }
   ],
   "44188190": [
@@ -93275,13 +93294,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44188190",
-    "van": "dae3949701e43ebe2892056339c871416222631255ecccdd776972f45adc72fa"
+    "van": "4d74604ab041bbb5cd2b5ae8bc308abb2b7f7159da4e6751c34ecb0af134317c"
    }
   ],
   "44188200": [
@@ -93311,13 +93330,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44188200",
-    "van": "61e49dc84c3c795e71672215a82b835f56e7498d544e97fc4bfb4fe3232c1a47"
+    "van": "1b74724ae284c3e4c9208735c152416d2830cc28e7d44576b6216ddaa3813611"
    }
   ],
   "44188300": [
@@ -93366,13 +93385,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44188900",
-    "van": "166bb2168989145a08dc95e8c135e012111b05064e6a2ba734e6a305862143f9"
+    "van": "cc8c706343083e62f6c7313cdf20fb2e2a2538c57cfc096b3573ea4b38fe89d3"
    }
   ],
   "44189200": [
@@ -93421,13 +93440,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "4",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:44189900",
-    "van": "73aec0e10061c9af6311119a95af59f4f16665d83fd540decd5396996183e9ea"
+    "van": "f82ccac158876288ac2deef1a558d7b83e9c7f23e9ec1475d829d2c415da561d"
    }
   ],
   "44192000": [
@@ -126106,13 +126125,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "5",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:68022100",
-    "van": "56c01def54353cf067310b74d973715d7778f8987075e71319fa93dcb151590c"
+    "van": "9947c972699bb833cc10ba2f83c97423f70778ff4bbe13dcb5e3c13201214ffb"
    }
   ],
   "68022300": [
@@ -126125,13 +126144,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "5",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:68022300",
-    "van": "da83d065f37958646e2dd8e1d1bf606296d96584b1157dee6d1e483e960e4909"
+    "van": "9279d02a899bfe248cfe3da445b4bcade7abf2189d08e58f26250283c1f59d9e"
    }
   ],
   "68022910": [
@@ -126144,13 +126163,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "5",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:68022910",
-    "van": "d96de5f521c992285b58df0c700371a6449f4b0dc9c92c1b8e3f8f524bff9ee4"
+    "van": "bc3fe47599073090c112a0d80010af6a902edc5eff8c6eff203472176c0f0a2c"
    }
   ],
   "68022990": [
@@ -126163,13 +126182,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "5",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:68022990",
-    "van": "325c64ebc76febb42da342cddb465d209e7078fbd01891a93215cedc52a538f0"
+    "van": "a102f1d61e9e40345b3f3a5b9f442fdb77e4df747b8af57aa6e9345a4244636b"
    }
   ],
   "68029110": [
@@ -126182,13 +126201,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "5",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:68029110",
-    "van": "4b37bf24cb3ea2a14791add668a1d8ebea9f089562c9a03344d9bbd6a8e3480f"
+    "van": "802eefff507a95b7ef65d5d96870173ab91f2ac8d52ab2f7cb5056bfefd9ef55"
    }
   ],
   "68029190": [
@@ -126201,13 +126220,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "5",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:68029190",
-    "van": "0b0813fa494e64dcdab2b246084a533ab9508d4571ae22a82b7fd4104cf1c29b"
+    "van": "9a5966c85a2ed1996c322559b4f794eae4f2f05f17a7f284c0d7e6fd1ee070b8"
    }
   ],
   "68029290": [
@@ -126220,13 +126239,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "5",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:68029290",
-    "van": "ffb5092ffc4f4cd6735ada9ea79904acfa4992a1be73c4ca148caf2297cb4fd9"
+    "van": "980ce2555e66200eb8adbf70b044113539f41de5974692b1fc580f17463bd921"
    }
   ],
   "68029310": [
@@ -126239,13 +126258,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "5",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:68029310",
-    "van": "337bbde9d1435c7a687a88a00a93c2340341d0125cdd9f14c5bf2b6c09e4a0ef"
+    "van": "259bacb553934730f43286531eb02bf9bfba4777c9645d78a967582ca64aefd4"
    }
   ],
   "68029900": [
@@ -126258,13 +126277,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "5",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:68029900",
-    "van": "75dbeaf0e2b917dce1247eb8f8e66dde7ccfc0aeac21547f0fd490845f2d265e"
+    "van": "7cacaae5c5bf04296296081de63ffad32b7b53599a59611b44546301e64ffacd"
    }
   ],
   "68091100": [
@@ -126334,13 +126353,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "5",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:68101910",
-    "van": "9e5719d185fce7ff32e0d613ec4c047908ec62e8d9e652b7dd28ee592c8f6363"
+    "van": "51baedba95148f211265cd12bb264d0e3b4af2c672f562aa2f5a77113759c0dd"
    }
   ],
   "68101990": [
@@ -126353,13 +126372,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "5",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:68101990",
-    "van": "ab59863f2757f2b58137e83a678845e17eae807db18ec05c08b978397968884d"
+    "van": "c090292934898d1587a15428528c5011104c9d47d506f9750197300dae11a190"
    }
   ],
   "68109190": [
@@ -126372,13 +126391,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "8",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:68109190",
-    "van": "238f2d7b2ddbf2d82be4bda3632db45088fe9e80b6bc1dd0d11b4196a8e6716e"
+    "van": "9301f53578ebee6eb39d5450014d6490bb244ede598ad8e7e606109983ebce2a"
    }
   ],
   "68109900": [
@@ -126391,13 +126410,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "7",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:68109900",
-    "van": "5358fc3225fda06342388e23c678d81e4cc2d8e8fc6a84e3df58c45c7443b0b6"
+    "van": "621fe48fb376b04769b3d427ca0789b43c59a7ce6dd29b303e41c7c514b4e4cb"
    },
    {
     "so_hieu": "41/2026/TT-BXD",
@@ -126408,13 +126427,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "10",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:68109900",
-    "van": "09776b5dd587f240d1311d7ad4c4972b1b14e972e80307953dd81ca708b41783"
+    "van": "6b5320f5c0aab0092ef01c53328dc774ab853765e88c83e85b4fbc74d8de7314"
    }
   ],
   "68114010": [
@@ -126427,13 +126446,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "9",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:68114010",
-    "van": "a55fd911d8dad9e747cfd2341bd0187df8a2500b26716ea79df3052dda13a4ca"
+    "van": "436606aa770e84ad0b1d84d7ba446ffbb73d969b4cc27057d1fcdfd625ede463"
    }
   ],
   "68118220": [
@@ -126446,13 +126465,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "10",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:68118220",
-    "van": "f0a9ac260ccb94e8ad76e59b9b9a9f107a77d4eaafb957de162d38713e3ea535"
+    "van": "e41749f85b8f8b23f998fcff7d9f7cdae6512d18896f433c4d23d47ba48a4132"
    }
   ],
   "69051000": [
@@ -126465,13 +126484,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "10",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:69051000",
-    "van": "1251bdc97ae647933e7fa03dabe2d0343b21f63e09ab1c8b2a41814181da08ef"
+    "van": "071d4c9702ff87702f3ff562f4d121f3bcf7ee618d6323257c6720e4a864f717"
    }
   ],
   "69072121": [
@@ -126577,13 +126596,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "6",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:69072191",
-    "van": "8e5a087c2a113ec2859789cf6279f44613f08a9bedac61acbabf2fa9d84c391b"
+    "van": "502e696c50a16c172fff9d8f9ccbef72e555528b6b8a871b6b7071bf0f1e0bbe"
    }
   ],
   "69072192": [
@@ -126613,13 +126632,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "6",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:69072192",
-    "van": "f1260796f55e84697e7ebc662489ac26fcc51382ce15e75daf296701c10fafd6"
+    "van": "566111805532251a2d0e6bff7d4d4cd2a5d926e539a6c35b0f15fa857aa9d455"
    }
   ],
   "69072193": [
@@ -126649,13 +126668,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "6",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:69072193",
-    "van": "d0c598ab1e120d5a1159a4b4198f424bc4a63f3014fd0b1dcce4ec13a8a89968"
+    "van": "7a395d98c23fe0278106893a0fd7d5e11a5344fcce1910ae81441254b1aae715"
    }
   ],
   "69072194": [
@@ -126685,13 +126704,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "6",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:69072194",
-    "van": "3b29b9368ef04788adad16bd06d5ff599224ba5047557b45c486d9beb6a1fb8e"
+    "van": "c29d618de4cc500b8b10449c26d1da043660541fa9ea5c0d777dc7dda1f775d5"
    }
   ],
   "69072291": [
@@ -126704,13 +126723,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "6",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:69072291",
-    "van": "8adf7d3bd99b4f75d15af9d6199b42ed736f938c47468a357779aa4d24761a97"
+    "van": "6e4c75a0b2621ce80d9fc81c7e014416e4887bb6b3b774d5f2d3cd566a9d0204"
    }
   ],
   "69072292": [
@@ -126723,13 +126742,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "6",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:69072292",
-    "van": "9a259b9d2445fbf110b1c5753e156f22f18e538bf7ac3a492719d72989265302"
+    "van": "a6a70c1647a6fe6221906dd908e503afd4cbef277d54a54d038cf438290a7f42"
    }
   ],
   "69072293": [
@@ -126742,13 +126761,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "6",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:69072293",
-    "van": "73825d9dfdf4d8aa2886a60bb76c3e742cddf032649f8c7d23e99d5b81ca914d"
+    "van": "091cc631d3e1a66db696642f0b1b20910e8d7621a3b98c68797d4bf824d39392"
    }
   ],
   "69072294": [
@@ -126761,13 +126780,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "6",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:69072294",
-    "van": "7689839f926f99ea9fd1195dbdcdcca14278d442aad0c4e745ef17cd87a6f7f5"
+    "van": "d032a2d9097c8e7154a3393d1e50407467ba110aaab64a1e8c0123d4ea83bd8c"
    }
   ],
   "69072391": [
@@ -126780,13 +126799,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "6",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:69072391",
-    "van": "711b4f57f73705acf7a377ef7024181b775f458d66065ae012f13c20ba4010b2"
+    "van": "a21dae7a3ccdc85986b5a1bc526e821d7a489e8c64c88b242209d02fd651bc98"
    }
   ],
   "69072392": [
@@ -126799,13 +126818,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "6",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:69072392",
-    "van": "367123bbc063f747e5d6509378446c1ae7f56595f4fc4e44a49ef10be974c7f8"
+    "van": "579320164357c31b93c7783a6b065f4217dc9d3ca163b35d317d3354e992b559"
    }
   ],
   "69072393": [
@@ -126835,13 +126854,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "6",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:69072393",
-    "van": "8c49231d7ec650c6cb261bf0158c4e444c311aa93edf657a55f98afa239fc1d4"
+    "van": "d6e1d6de1fdd916efcbac989d2eded051649e36d626221032e0d8f9d858474dc"
    }
   ],
   "69072394": [
@@ -126854,13 +126873,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "6",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:69072394",
-    "van": "4cc6b943c9d75eb855358686e879ec5df3c275d090039453acb3e83fef7d4a04"
+    "van": "ad79dd013bf3129dc6164628648863f523a4ddf18fb5769ad62c38aa0fa73d5c"
    }
   ],
   "69101000": [
@@ -126873,13 +126892,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "11",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:69101000",
-    "van": "6cb27f83f94a4c71ea2de98986b70cd2fb949e1ad676f90bcc533f754483f45e"
+    "van": "eae5a5e7edb755078b17bfb67e800a3edc8ea44435e51d155afacd4f9de290d7"
    }
   ],
   "69109000": [
@@ -126892,13 +126911,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "11",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:69109000",
-    "van": "9c9580879a0b4ea816c806c4c21b96c8ce0ab0a798e0a455b9fe3381d48ae7c4"
+    "van": "c210c955a9b30c0b6a724c766f68783ea35db229dab114958e596e0520fa6eb6"
    }
   ],
   "69120000": [
@@ -134665,13 +134684,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "3",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:73030011",
-    "van": "7ea84f7ce6dd0e09975b6d381dc3f07412d4f0ba9ce86b93e60acf4faaeb494e"
+    "van": "fdae18fe5c5042e592c7844c345f98a3619f5e9fdbf12ac46059b4afe2e99951"
    }
   ],
   "73030019": [
@@ -134684,13 +134703,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "3",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:73030019",
-    "van": "321ffadf3f942e4dfa90c747a4579bb0f937382a64b9485cf8d22f4441f371b5"
+    "van": "8910cc2ebfff0f544f189a317e0feab9d63aedf9353cc8c445f679e9c7111ff9"
    }
   ],
   "73043920": [
@@ -134908,13 +134927,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "3",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:73071900",
-    "van": "5cbbe0e27306dc6e415a425a9cd78a8becda4c93140580ba8b12b71821c52e2a"
+    "van": "4099223a9ca7db22a81e7d27299b8b0df7665fa37a9616845174b2829db9842e"
    }
   ],
   "73082011": [
@@ -135335,13 +135354,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "11",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:73241090",
-    "van": "4e28ab01e2c18f0ae14b80cc30f5243f7b2bc25ab04f01b48fd6b2b6bdecee29"
+    "van": "7437d9732a56955eb64259c758a451ab429641db0680a5b229281b4a38d810d8"
    }
   ],
   "73249010": [
@@ -135354,13 +135373,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "11",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:73249010",
-    "van": "c55e2a66e8f77be6bbcb5e855e046d3a5198bd5a8d0e8eea7c660bd13405ccda"
+    "van": "48e83610d8390888e07f5ddd89ebb9cb8e008254fd4f4d2cd8f515a08283329e"
    }
   ],
   "73249099": [
@@ -135373,13 +135392,13 @@
     "het_hieu_luc_tu": null,
     "hieu_luc_da_doi_chieu": true,
     "phien_ban_ahtn": "AHTN_2022",
-    "loai_tac_dong": "KIEM_TRA_CHAT_LUONG",
+    "loai_tac_dong": "CONG_BO_HOP_QUY",
     "muc_rui_ro": "TRUNG_BINH",
     "dieu_kien": null,
     "nhom": "11",
     "phu_luc": "Phụ lục III",
     "nut_bieu": "bieu:73249099",
-    "van": "23dfdb58fbe3553304d37ffa76e050c5077f1ebc9bd38843985bdd5988c0917c"
+    "van": "d84220e5928103ad8337bc444957811b91134f09432ea59c3244a65381be23e4"
    }
   ],
   "74040000": [

@@ -7,29 +7,2303 @@
   "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-14).",
   "mien_tru": "Thông tin pháp luật dùng để tra cứu tham khảo, không phải tư vấn pháp lý.",
   "che_do_so_sanh": "SO_SANH_BAN_CHUP",
-  "tu_phien_ban": "2026-12-13",
+  "tu_phien_ban": "2026-12-14",
   "den_phien_ban": "2026-12-14",
-  "co_thay_doi": false,
+  "co_thay_doi": true,
   "thong_ke": {
     "van_ban_moi": 0,
     "van_ban_go_bo": 0,
     "doi_tinh_trang": 0,
     "canh_quan_he_moi": 0,
-    "dieu_khoan_bi_sua": 0,
+    "dieu_khoan_bi_sua": 6,
     "so_van_ban_bo_sung_dieu_khoan_nguon_a": 0,
     "pvtm_thay_doi": 0,
     "fta_thay_doi": 0,
-    "thu_tuc_anh_huong": 0,
-    "ma_hs_anh_huong": 0
+    "thu_tuc_anh_huong": 2,
+    "ma_hs_anh_huong": 167
   },
   "van_ban_moi": [],
   "van_ban_go_bo": [],
   "doi_tinh_trang": [],
   "canh_quan_he_moi": [],
-  "dieu_khoan_bi_sua": [],
+  "dieu_khoan_bi_sua": [
+    {
+      "id": "vb:24-2026-nd-cp:d:2",
+      "so_hieu": "24/2026/NĐ-CP",
+      "dieu": 2,
+      "loai_bien_dong": "NOI_DUNG_DOI",
+      "trang_thai_dieu_cu": "NGUYEN_BAN",
+      "trang_thai_dieu": "NGUYEN_BAN",
+      "van_ban_tac_dong": null,
+      "van_cu": "5aeba94dd010f19c6e2b7e42a3bffdbad6ef188cca3052aa428ff2ab63b0d4e0",
+      "van_moi": "927a989eea6fde1d99ddb63bcb2cc3747650cfdf95cdd7f512c0a48d6da490b4",
+      "ma_hs_anh_huong": [],
+      "thu_tuc_anh_huong": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc",
+        "tt:bct-khai-bao-hoa-chat-nsw"
+      ]
+    },
+    {
+      "id": "vb:24-2026-nd-cp:d:3",
+      "so_hieu": "24/2026/NĐ-CP",
+      "dieu": 3,
+      "loai_bien_dong": "NOI_DUNG_DOI",
+      "trang_thai_dieu_cu": "NGUYEN_BAN",
+      "trang_thai_dieu": "NGUYEN_BAN",
+      "van_ban_tac_dong": null,
+      "van_cu": "bf30cdb2d677ca603d90db73bdc5276fcbbb20ab70ce75095d0f46e86204827c",
+      "van_moi": "dbe83f62459e20bb41ece70b3cbc16fc7fd22ff1f5785d57a56edf12a865ed0a",
+      "ma_hs_anh_huong": [],
+      "thu_tuc_anh_huong": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc",
+        "tt:bct-khai-bao-hoa-chat-nsw"
+      ]
+    },
+    {
+      "id": "vb:24-2026-nd-cp:d:4",
+      "so_hieu": "24/2026/NĐ-CP",
+      "dieu": 4,
+      "loai_bien_dong": "NOI_DUNG_DOI",
+      "trang_thai_dieu_cu": "NGUYEN_BAN",
+      "trang_thai_dieu": "NGUYEN_BAN",
+      "van_ban_tac_dong": null,
+      "van_cu": "5f757e5cdf570010d4391f686a6fa4e1040f613c7c414afa545ca1ecc80c3aaf",
+      "van_moi": "2e26c581d8623aa946af8f453ebf171f9dfcc74bb03a78804654c7ecb6267da7",
+      "ma_hs_anh_huong": [],
+      "thu_tuc_anh_huong": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc",
+        "tt:bct-khai-bao-hoa-chat-nsw"
+      ]
+    },
+    {
+      "id": "vb:24-2026-nd-cp:d:5",
+      "so_hieu": "24/2026/NĐ-CP",
+      "dieu": 5,
+      "loai_bien_dong": "NOI_DUNG_DOI",
+      "trang_thai_dieu_cu": "NGUYEN_BAN",
+      "trang_thai_dieu": "NGUYEN_BAN",
+      "van_ban_tac_dong": null,
+      "van_cu": "18cf9c5c851c2a73a7ce8fef8e1983cf2d3f7ee2c0bd1ff0d71b452a308bd293",
+      "van_moi": "86bd75146a85429b78dec8bfe75add36acb60909f56b2a3d70e9438b2b0c32c3",
+      "ma_hs_anh_huong": [],
+      "thu_tuc_anh_huong": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc",
+        "tt:bct-khai-bao-hoa-chat-nsw"
+      ]
+    },
+    {
+      "id": "vb:26-2026-nd-cp:d:21",
+      "so_hieu": "26/2026/NĐ-CP",
+      "dieu": 21,
+      "loai_bien_dong": "NOI_DUNG_DOI",
+      "trang_thai_dieu_cu": "NGUYEN_BAN",
+      "trang_thai_dieu": "NGUYEN_BAN",
+      "van_ban_tac_dong": null,
+      "van_cu": "5e081120b4592eca6f161c215e341e07c82e11b904ac97b1de4cdf353ddc8e96",
+      "van_moi": "9a421a2d31216faf12bd1588c1be7ed56e97c758e43757e096d2f9b18764013a",
+      "ma_hs_anh_huong": [],
+      "thu_tuc_anh_huong": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc",
+        "tt:bct-khai-bao-hoa-chat-nsw"
+      ]
+    },
+    {
+      "id": "vb:26-2026-nd-cp:d:6",
+      "so_hieu": "26/2026/NĐ-CP",
+      "dieu": 6,
+      "loai_bien_dong": "NOI_DUNG_DOI",
+      "trang_thai_dieu_cu": "NGUYEN_BAN",
+      "trang_thai_dieu": "NGUYEN_BAN",
+      "van_ban_tac_dong": null,
+      "van_cu": "56f65a3af6f7bdef0892444fc0dbbcec36ec65183800ebf458290527a8fa7ef7",
+      "van_moi": "92605949bd0fb799d16143a90fbe1612183da88f077897963e229346b112c99e",
+      "ma_hs_anh_huong": [],
+      "thu_tuc_anh_huong": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc",
+        "tt:bct-khai-bao-hoa-chat-nsw"
+      ]
+    }
+  ],
   "pvtm_thay_doi": [],
   "fta_thay_doi": [],
-  "thu_tuc_anh_huong": [],
-  "ma_hs_anh_huong": [],
-  "van": "f6baedf1b8f7b8d14e62b8e025f4c8594f515f85a09f4e14d0670008f5487895"
+  "thu_tuc_anh_huong": [
+    {
+      "id": "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc",
+      "ma_thu_tuc": "BCT-GIAY-PHEP-HOA-CHAT-DAC-BIET-TIEN-CHAT-CWC",
+      "ten_thu_tuc": "Cấp Giấy phép xuất khẩu, nhập khẩu hóa chất cần kiểm soát đặc biệt, tiền chất công nghiệp, tiền chất thuốc nổ và hóa chất Bảng CWC",
+      "bo_quan_ly": "BCT",
+      "ly_do": [
+        "SUA_DOI_DIEU",
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [
+        "01/2026/TT-BCT",
+        "24/2026/NĐ-CP",
+        "26/2026/NĐ-CP",
+        "28/2026/NĐ-CP",
+        "33/2024/NĐ-CP",
+        "42/2024/QH15",
+        "69/2025/QH15"
+      ],
+      "ma_hs_lien_quan": [
+        "28061000",
+        "28070010",
+        "28070090",
+        "281112",
+        "281211",
+        "281212",
+        "281213",
+        "281214",
+        "281215",
+        "281216",
+        "281217",
+        "28121700",
+        "281219",
+        "28416100",
+        "285310",
+        "29023000",
+        "290359",
+        "29038900",
+        "29042090",
+        "290491",
+        "290519",
+        "29053900",
+        "29091100",
+        "29122100",
+        "29141100",
+        "29141200",
+        "29142990",
+        "29143100",
+        "29143900",
+        "29147900",
+        "29151100",
+        "29151200",
+        "29152100",
+        "29152400",
+        "29153990",
+        "29159090",
+        "29163400",
+        "29181200",
+        "291817",
+        "29183000",
+        "29189900",
+        "292021",
+        "292022",
+        "292023",
+        "292024",
+        "29211100",
+        "292119",
+        "29211900",
+        "292215",
+        "292217",
+        "292219",
+        "29224300",
+        "29241990",
+        "29242300",
+        "29242990",
+        "29252900",
+        "29264000",
+        "29269000",
+        "292990",
+        "293070",
+        "293090",
+        "293141",
+        "293142",
+        "293143",
+        "293149",
+        "293151",
+        "293152",
+        "293153",
+        "293159",
+        "293190",
+        "29322090",
+        "29329100",
+        "29329200",
+        "29329300",
+        "29329400",
+        "29329900",
+        "29333200",
+        "293335",
+        "29333600",
+        "293339",
+        "29333990",
+        "29394100",
+        "29394200",
+        "29394400",
+        "29394900",
+        "29396100",
+        "29396200",
+        "29396300",
+        "293980",
+        "300249"
+      ]
+    },
+    {
+      "id": "tt:bct-khai-bao-hoa-chat-nsw",
+      "ma_thu_tuc": "BCT-KHAI-BAO-HOA-CHAT-NSW",
+      "ten_thu_tuc": "Khai báo hóa chất nhập khẩu qua Cổng thông tin một cửa quốc gia",
+      "bo_quan_ly": "BCT",
+      "ly_do": [
+        "SUA_DOI_DIEU",
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [
+        "01/2026/TT-BCT",
+        "24/2026/NĐ-CP",
+        "26/2026/NĐ-CP",
+        "69/2025/QH15"
+      ],
+      "ma_hs_lien_quan": []
+    }
+  ],
+  "ma_hs_anh_huong": [
+    {
+      "ma_hs": "25232910",
+      "nut_bieu": "bieu:25232910",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "34/2025/TT-BCT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "25232990",
+      "nut_bieu": "bieu:25232990",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "34/2025/TT-BCT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "26209990",
+      "nut_bieu": "bieu:26209990",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "28061000",
+      "nut_bieu": "bieu:28061000",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "28070010",
+      "nut_bieu": "bieu:28070010",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "28070090",
+      "nut_bieu": "bieu:28070090",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "281112",
+      "nut_bieu": "bieu:281112",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "281211",
+      "nut_bieu": "bieu:281211",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "281212",
+      "nut_bieu": "bieu:281212",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "281213",
+      "nut_bieu": "bieu:281213",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "281214",
+      "nut_bieu": "bieu:281214",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "281215",
+      "nut_bieu": "bieu:281215",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "281216",
+      "nut_bieu": "bieu:281216",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "281217",
+      "nut_bieu": "bieu:281217",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "28121700",
+      "nut_bieu": "bieu:28121700",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "281219",
+      "nut_bieu": "bieu:281219",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "28416100",
+      "nut_bieu": "bieu:28416100",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "285310",
+      "nut_bieu": "bieu:285310",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29023000",
+      "nut_bieu": "bieu:29023000",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "290359",
+      "nut_bieu": "bieu:290359",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29038900",
+      "nut_bieu": "bieu:29038900",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29042090",
+      "nut_bieu": "bieu:29042090",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "290491",
+      "nut_bieu": "bieu:290491",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "290519",
+      "nut_bieu": "bieu:290519",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29053900",
+      "nut_bieu": "bieu:29053900",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29091100",
+      "nut_bieu": "bieu:29091100",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29122100",
+      "nut_bieu": "bieu:29122100",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29141100",
+      "nut_bieu": "bieu:29141100",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29141200",
+      "nut_bieu": "bieu:29141200",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29142990",
+      "nut_bieu": "bieu:29142990",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29143100",
+      "nut_bieu": "bieu:29143100",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29143900",
+      "nut_bieu": "bieu:29143900",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29147900",
+      "nut_bieu": "bieu:29147900",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29151100",
+      "nut_bieu": "bieu:29151100",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29151200",
+      "nut_bieu": "bieu:29151200",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29152100",
+      "nut_bieu": "bieu:29152100",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29152400",
+      "nut_bieu": "bieu:29152400",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29153990",
+      "nut_bieu": "bieu:29153990",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29159090",
+      "nut_bieu": "bieu:29159090",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29163400",
+      "nut_bieu": "bieu:29163400",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29181200",
+      "nut_bieu": "bieu:29181200",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "291817",
+      "nut_bieu": "bieu:291817",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29183000",
+      "nut_bieu": "bieu:29183000",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29189900",
+      "nut_bieu": "bieu:29189900",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "292021",
+      "nut_bieu": "bieu:292021",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "292022",
+      "nut_bieu": "bieu:292022",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "292023",
+      "nut_bieu": "bieu:292023",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "292024",
+      "nut_bieu": "bieu:292024",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29211100",
+      "nut_bieu": "bieu:29211100",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "292119",
+      "nut_bieu": "bieu:292119",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29211900",
+      "nut_bieu": "bieu:29211900",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "292215",
+      "nut_bieu": "bieu:292215",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "292217",
+      "nut_bieu": "bieu:292217",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "292219",
+      "nut_bieu": "bieu:292219",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29224300",
+      "nut_bieu": "bieu:29224300",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29241990",
+      "nut_bieu": "bieu:29241990",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29242300",
+      "nut_bieu": "bieu:29242300",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29242990",
+      "nut_bieu": "bieu:29242990",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29252900",
+      "nut_bieu": "bieu:29252900",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29264000",
+      "nut_bieu": "bieu:29264000",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29269000",
+      "nut_bieu": "bieu:29269000",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "292990",
+      "nut_bieu": "bieu:292990",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "293070",
+      "nut_bieu": "bieu:293070",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "293090",
+      "nut_bieu": "bieu:293090",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "293141",
+      "nut_bieu": "bieu:293141",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "293142",
+      "nut_bieu": "bieu:293142",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "293143",
+      "nut_bieu": "bieu:293143",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "293149",
+      "nut_bieu": "bieu:293149",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "293151",
+      "nut_bieu": "bieu:293151",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "293152",
+      "nut_bieu": "bieu:293152",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "293153",
+      "nut_bieu": "bieu:293153",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "293159",
+      "nut_bieu": "bieu:293159",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "293190",
+      "nut_bieu": "bieu:293190",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29322090",
+      "nut_bieu": "bieu:29322090",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29329100",
+      "nut_bieu": "bieu:29329100",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29329200",
+      "nut_bieu": "bieu:29329200",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29329300",
+      "nut_bieu": "bieu:29329300",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29329400",
+      "nut_bieu": "bieu:29329400",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29329900",
+      "nut_bieu": "bieu:29329900",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29333200",
+      "nut_bieu": "bieu:29333200",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "293335",
+      "nut_bieu": "bieu:293335",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29333600",
+      "nut_bieu": "bieu:29333600",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "293339",
+      "nut_bieu": "bieu:293339",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29333990",
+      "nut_bieu": "bieu:29333990",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29394100",
+      "nut_bieu": "bieu:29394100",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29394200",
+      "nut_bieu": "bieu:29394200",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29394400",
+      "nut_bieu": "bieu:29394400",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29394900",
+      "nut_bieu": "bieu:29394900",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29396100",
+      "nut_bieu": "bieu:29396100",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29396200",
+      "nut_bieu": "bieu:29396200",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "29396300",
+      "nut_bieu": "bieu:29396300",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "293980",
+      "nut_bieu": "bieu:293980",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "300249",
+      "nut_bieu": "bieu:300249",
+      "ly_do": [
+        "THU_TUC_CAP_NHAT"
+      ],
+      "van_ban": [],
+      "thu_tuc_ids": [
+        "tt:bct-giay-phep-hoa-chat-dac-biet-tien-chat-cwc"
+      ],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "32091090",
+      "nut_bieu": "bieu:32091090",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "33/2026/TT-BCT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "39172100",
+      "nut_bieu": "bieu:39172100",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "39172200",
+      "nut_bieu": "bieu:39172200",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "39172300",
+      "nut_bieu": "bieu:39172300",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "39172925",
+      "nut_bieu": "bieu:39172925",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "39174000",
+      "nut_bieu": "bieu:39174000",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44101100",
+      "nut_bieu": "bieu:44101100",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44101200",
+      "nut_bieu": "bieu:44101200",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44101900",
+      "nut_bieu": "bieu:44101900",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44109000",
+      "nut_bieu": "bieu:44109000",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44111200",
+      "nut_bieu": "bieu:44111200",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "121/QĐ-BCT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44111300",
+      "nut_bieu": "bieu:44111300",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "121/QĐ-BCT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44111400",
+      "nut_bieu": "bieu:44111400",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "121/QĐ-BCT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44119200",
+      "nut_bieu": "bieu:44119200",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "121/QĐ-BCT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44119300",
+      "nut_bieu": "bieu:44119300",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "121/QĐ-BCT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44119400",
+      "nut_bieu": "bieu:44119400",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "121/QĐ-BCT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44121000",
+      "nut_bieu": "bieu:44121000",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44123100",
+      "nut_bieu": "bieu:44123100",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44123300",
+      "nut_bieu": "bieu:44123300",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44123400",
+      "nut_bieu": "bieu:44123400",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44123900",
+      "nut_bieu": "bieu:44123900",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44124110",
+      "nut_bieu": "bieu:44124110",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44124190",
+      "nut_bieu": "bieu:44124190",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44124900",
+      "nut_bieu": "bieu:44124900",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44125100",
+      "nut_bieu": "bieu:44125100",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44125200",
+      "nut_bieu": "bieu:44125200",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44125900",
+      "nut_bieu": "bieu:44125900",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44129110",
+      "nut_bieu": "bieu:44129110",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44129190",
+      "nut_bieu": "bieu:44129190",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44129200",
+      "nut_bieu": "bieu:44129200",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44129900",
+      "nut_bieu": "bieu:44129900",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44187500",
+      "nut_bieu": "bieu:44187500",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44187900",
+      "nut_bieu": "bieu:44187900",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44188110",
+      "nut_bieu": "bieu:44188110",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44188190",
+      "nut_bieu": "bieu:44188190",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44188200",
+      "nut_bieu": "bieu:44188200",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44188900",
+      "nut_bieu": "bieu:44188900",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "44189900",
+      "nut_bieu": "bieu:44189900",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "01/2024/TT-BNNPTNT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "68022100",
+      "nut_bieu": "bieu:68022100",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "68022300",
+      "nut_bieu": "bieu:68022300",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "68022910",
+      "nut_bieu": "bieu:68022910",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "68022990",
+      "nut_bieu": "bieu:68022990",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "68029110",
+      "nut_bieu": "bieu:68029110",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "68029190",
+      "nut_bieu": "bieu:68029190",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "68029290",
+      "nut_bieu": "bieu:68029290",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "68029310",
+      "nut_bieu": "bieu:68029310",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "68029900",
+      "nut_bieu": "bieu:68029900",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "68101910",
+      "nut_bieu": "bieu:68101910",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "68101990",
+      "nut_bieu": "bieu:68101990",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "68109190",
+      "nut_bieu": "bieu:68109190",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "68109900",
+      "nut_bieu": "bieu:68109900",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "68114010",
+      "nut_bieu": "bieu:68114010",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "68118220",
+      "nut_bieu": "bieu:68118220",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "69051000",
+      "nut_bieu": "bieu:69051000",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "69072191",
+      "nut_bieu": "bieu:69072191",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "2174/QĐ-BCT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "69072192",
+      "nut_bieu": "bieu:69072192",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "2174/QĐ-BCT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "69072193",
+      "nut_bieu": "bieu:69072193",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "2174/QĐ-BCT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "69072194",
+      "nut_bieu": "bieu:69072194",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "2174/QĐ-BCT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "69072291",
+      "nut_bieu": "bieu:69072291",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "69072292",
+      "nut_bieu": "bieu:69072292",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "69072293",
+      "nut_bieu": "bieu:69072293",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "69072294",
+      "nut_bieu": "bieu:69072294",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "69072391",
+      "nut_bieu": "bieu:69072391",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "69072392",
+      "nut_bieu": "bieu:69072392",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "69072393",
+      "nut_bieu": "bieu:69072393",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "34/2025/TT-BCT",
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "69072394",
+      "nut_bieu": "bieu:69072394",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "69101000",
+      "nut_bieu": "bieu:69101000",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "69109000",
+      "nut_bieu": "bieu:69109000",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "73030011",
+      "nut_bieu": "bieu:73030011",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "73030019",
+      "nut_bieu": "bieu:73030019",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "73071900",
+      "nut_bieu": "bieu:73071900",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "73241090",
+      "nut_bieu": "bieu:73241090",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "73249010",
+      "nut_bieu": "bieu:73249010",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    },
+    {
+      "ma_hs": "73249099",
+      "nut_bieu": "bieu:73249099",
+      "ly_do": [
+        "DANH_MUC_HS_DOI"
+      ],
+      "van_ban": [
+        "41/2026/TT-BXD"
+      ],
+      "thu_tuc_ids": [],
+      "pvtm_ids": []
+    }
+  ],
+  "van": "05e4f065dd706d5d6a82a1dfc5ed2044559c8ff7941cb0a04e913062ddaa0666"
 }
