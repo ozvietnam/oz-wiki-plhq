@@ -130,12 +130,13 @@ try {
 
   const resList = TAO_DANH_SACH_TAI_NGUYEN();
   t(
-    'TAO_DANH_SACH_TAI_NGUYEN: đủ 5 resource chuẩn',
-    resList.length === 5
+    'TAO_DANH_SACH_TAI_NGUYEN: đủ 6 resource chuẩn',
+    resList.length === 6
       && resList.some((r) => r.uri === 'plhq://meta/luoc-do' && r.mimeType === 'application/json')
       && resList.some((r) => r.uri === 'plhq://bao-cao/sap-het-hieu-luc' && r.mimeType === 'application/json')
       && resList.some((r) => r.uri === 'plhq://bao-cao/bang-thay-doi' && r.mimeType === 'application/json')
       && resList.some((r) => r.uri === 'plhq://danh-muc/bien-gioi-shtt' && r.mimeType === 'application/json')
+      && resList.some((r) => r.uri === 'plhq://danh-muc/ktstq-aeo' && r.mimeType === 'application/json')
       && resList.some((r) => r.uri === 'plhq://huong-dan/quy-trinh-agent' && r.mimeType === 'text/markdown'),
   );
 
@@ -186,7 +187,7 @@ try {
   t('tools/list: trả đúng 8 công cụ', toolsRpc?.result?.tools?.length === 8);
 
   const resRpc = await server.xuLyYeuCau({ jsonrpc: '2.0', id: 4, method: 'resources/list' });
-  t('resources/list: trả đúng 5 tài nguyên', resRpc?.result?.resources?.length === 5);
+  t('resources/list: trả đúng 6 tài nguyên', resRpc?.result?.resources?.length === 6);
 
   // 3. Cả 6 tools/call trên kho dữ liệu thật
   // 3a. plhq_tra_hieu_luc (chính xác + so_hieu_khac + không thấy + thiếu tham số)
@@ -712,7 +713,9 @@ try {
       && metaJson.tinh_nang_ozplugin?.nhom_chinh_sach_thuan_du_lieu === true
       && metaJson.tinh_nang_ozplugin?.can_kiem_cas === true
       && metaJson.tinh_nang_ozplugin?.bang_thay_doi === 'bang-thay-doi@1'
-      && metaJson.tinh_nang_ozplugin?.giao_thuc_he_sinh_thai === 'hs-code-api (ho-so-ma@1) <-> oz-wiki-plhq (1.9.0) <-> ozplugin'
+      && metaJson.tinh_nang_ozplugin?.ktstq_aeo === 'ktstq-aeo@1'
+      && metaJson.tinh_nang_ozplugin?.chuyen_tiep_hs_2028 === 'hs-2028-migration@1'
+      && metaJson.tinh_nang_ozplugin?.giao_thuc_he_sinh_thai === 'hs-code-api (ho-so-ma@1) <-> oz-wiki-plhq (1.10.0) <-> ozplugin'
       && metaJson.tinh_nang_ozplugin?.tai_nguyen_quy_trinh === 'plhq://huong-dan/quy-trinh-agent'
       && metaJson.ghi_nguon === GHI_NGUON_CC_BY
       && String(metaJson.ranh_gioi_hs_code_api || '').includes('hs-code-api'),

@@ -1,0 +1,330 @@
+# 24 kịch bản chuẩn Quý 4/2027 — Sẵn sàng HS 2028, KTSTQ 5 năm, lưu giữ hồ sơ, tự khai bổ sung & AEO (1.10.0)
+# Bảo đảm 0% PII khách hàng & 0% chồng lấn phạm vi hs-code-api.
+phien_ban: 1
+chuan_ktstq_aeo: ktstq-aeo@1
+chuan_hs_2028: hs-2028-migration@1
+
+kich_ban:
+  # === NHÓM A: Thời hiệu KTSTQ & Lưu giữ hồ sơ 5 năm (4 ca) ===
+  - id: Q4-01
+    nhom: thoi_hieu_luu_ho_so_5_nam
+    mo_ta: Tờ khai mở ngày 2023-05-10 kiểm tra ngày 2027-12-01 vẫn còn trong thời hiệu 5 năm (đến 2028-05-10)
+    loai_test: ktstq_aeo
+    dau_vao:
+      tai_ngay: '2023-05-10'
+      ngay_kiem_tra: '2027-12-01'
+      muc_dich_nhap: KINH_DOANH_TIEU_THU
+      la_doanh_nghiep_aeo: false
+    ky_vong:
+      thoi_hieu_luu_ho_so_nam: 5
+      het_han_luu_ho_so_5_nam: '2028-05-10'
+      con_trong_thoi_hieu_ktstq_5_nam: true
+      nhom_chung_tu_phai_co: [CHUNG_TU_TO_KHAI_VA_THUONG_MAI, NGUON_GOC_SHTT_VA_NHAN_PHU]
+
+  - id: Q4-02
+    nhom: thoi_hieu_luu_ho_so_5_nam
+    mo_ta: Tờ khai mở ngày 2021-03-15 kiểm tra ngày 2027-06-01 đã quá thời hiệu KTSTQ 5 năm (hết từ 2026-03-15)
+    loai_test: ktstq_aeo
+    dau_vao:
+      tai_ngay: '2021-03-15'
+      ngay_kiem_tra: '2027-06-01'
+      muc_dich_nhap: KINH_DOANH_TIEU_THU
+    ky_vong:
+      het_han_luu_ho_so_5_nam: '2026-03-15'
+      con_trong_thoi_hieu_ktstq_5_nam: false
+      trang_thai_thoi_hieu_chua: 'ĐÃ QUA MỐC 5 NĂM'
+
+  - id: Q4-03
+    nhom: thoi_hieu_luu_ho_so_5_nam
+    mo_ta: Tờ khai ngày nhuận 2024-02-29 cộng 5 năm tính tròn tới 2029-02-28 (không tràn sang tháng 3)
+    loai_test: ktstq_aeo
+    dau_vao:
+      tai_ngay: '2024-02-29'
+      ngay_kiem_tra: '2028-03-01'
+    ky_vong:
+      het_han_luu_ho_so_5_nam: '2029-02-28'
+      con_trong_thoi_hieu_ktstq_5_nam: true
+
+  - id: Q4-04
+    nhom: thoi_hieu_luu_ho_so_5_nam
+    mo_ta: Hồ sơ gia công / SXXK (loại hình E21) bắt buộc nhóm GIA_CONG_SXXK_QUYET_TOAN cùng C/O FTA & KTCN
+    loai_test: ktstq_aeo
+    dau_vao:
+      tai_ngay: '2026-09-10'
+      ngay_kiem_tra: '2027-06-01'
+      loai_hinh_to_khai: E21
+      co_thu_tuc_chuyen_nganh: true
+      co_fta: true
+      co_mien_giam: true
+    ky_vong:
+      con_trong_thoi_hieu_ktstq_5_nam: true
+      nhom_chung_tu_phai_co: [CHUNG_TU_TO_KHAI_VA_THUONG_MAI, GIAY_PHEP_VA_KTCN, CHUNG_TU_XUAT_XU_FTA, GIA_CONG_SXXK_QUYET_TOAN, MIEN_GIAM_HOAN_THUE_CHUYEN_NGANH]
+
+  # === NHÓM B: Phân nhánh lưỡng thời tai_ngay cho KTSTQ, Khai bổ sung & Chế tài (6 ca) ===
+  - id: Q4-05
+    nhom: luong_thoi_ktstq
+    mo_ta: Tờ khai 2024-10-01 (trước 15/08/2025) dùng 08/2015/NĐ-CP, 39/2018/TT-BTC, 38/2019/QH14 & 128/2020/NĐ-CP; chưa có 2123/QĐ-CHQ
+    loai_test: ktstq_aeo
+    dau_vao:
+      tai_ngay: '2024-10-01'
+      ngay_kiem_tra: '2026-12-14'
+    ky_vong:
+      vb_ktstq_phai_co: ['54/2014/QH13', '08/2015/NĐ-CP', '38/2015/TT-BTC', '39/2018/TT-BTC', '128/2020/NĐ-CP']
+      vb_ktstq_cam_co: ['167/2025/NĐ-CP', '121/2025/TT-BTC', '169/2026/NĐ-CP']
+      can_cu_an_dinh_thue: '38/2019/QH14'
+      van_ban_xu_phat: '128/2020/NĐ-CP'
+      co_quy_trinh_2123_chq: false
+
+  - id: Q4-06
+    nhom: luong_thoi_ktstq
+    mo_ta: Tờ khai 2025-11-15 (từ 15/08/2025 đến trước 01/02/2026) chuyển sang 167/2025/NĐ-CP, vẫn giữ 39/2018/TT-BTC & 128/2020/NĐ-CP
+    loai_test: ktstq_aeo
+    dau_vao:
+      tai_ngay: '2025-11-15'
+      ngay_kiem_tra: '2026-12-14'
+    ky_vong:
+      vb_ktstq_phai_co: ['167/2025/NĐ-CP', '39/2018/TT-BTC', '128/2020/NĐ-CP']
+      vb_ktstq_cam_co: ['08/2015/NĐ-CP', '121/2025/TT-BTC', '169/2026/NĐ-CP']
+      van_ban_xu_phat: '128/2020/NĐ-CP'
+      co_quy_trinh_2123_chq: false
+
+  - id: Q4-07
+    nhom: luong_thoi_ktstq
+    mo_ta: Tờ khai 2026-04-15 (từ 01/02/2026 đến trước 01/07/2026) dùng 121/2025/TT-BTC, có BO_TRO 2123/QĐ-CHQ, xử phạt vẫn 128/2020/NĐ-CP
+    loai_test: ktstq_aeo
+    dau_vao:
+      tai_ngay: '2026-04-15'
+      ngay_kiem_tra: '2026-12-14'
+    ky_vong:
+      vb_ktstq_phai_co: ['167/2025/NĐ-CP', '121/2025/TT-BTC', '128/2020/NĐ-CP']
+      can_cu_khai_bo_sung: 'vb:121-2025-tt-btc:d:1:k:8'
+      van_ban_xu_phat: '128/2020/NĐ-CP'
+      co_quy_trinh_2123_chq: true
+
+  - id: Q4-08
+    nhom: luong_thoi_ktstq
+    mo_ta: Tờ khai 2027-03-20 (từ 01/07/2026 trở đi) dùng 108/2025/QH15 & 169/2026/NĐ-CP với đầy đủ cửa sổ 60 ngày miễn phạt / 10% / 20%
+    loai_test: ktstq_aeo
+    dau_vao:
+      tai_ngay: '2027-03-20'
+      ngay_kiem_tra: '2027-10-01'
+    ky_vong:
+      vb_ktstq_phai_co: ['108/2025/QH15', '169/2026/NĐ-CP', '121/2025/TT-BTC']
+      vb_ktstq_cam_co: ['38/2019/QH14', '128/2020/NĐ-CP']
+      cua_so_khong_phat_ngay: 60
+      can_cu_an_dinh_thue: '108/2025/QH15'
+      van_ban_xu_phat: '169/2026/NĐ-CP'
+      khong_xuat_trinh_id: 'vb:169-2026-nd-cp:d:12:k:3'
+
+  - id: Q4-09
+    nhom: luong_thoi_ktstq
+    mo_ta: Hỏi đáp hoiPhapLuat về tự khai bổ sung trong 60 ngày & kiểm tra sau thông quan hiện hành trả đúng khung_ktstq_aeo
+    loai_test: hoi_phap_luat
+    dau_vao:
+      cau_hoi: Doanh nghiệp tự khai bổ sung sau thông quan trong 60 ngày khi bị kiểm tra sau thông quan có bị xử phạt theo Nghị định 169/2026/NĐ-CP không và phải lưu hồ sơ mấy năm?
+      tai_ngay: '2027-04-01'
+    ky_vong:
+      co_khung_ktstq_aeo: true
+      van_ban_xu_phat: '169/2026/NĐ-CP'
+
+  - id: Q4-10
+    nhom: luong_thoi_ktstq
+    mo_ta: Hỏi đáp hoiPhapLuat tại mốc lịch sử 2024-09-01 về kiểm tra sau thông quan trỏ đúng 128/2020/NĐ-CP
+    loai_test: hoi_phap_luat
+    dau_vao:
+      cau_hoi: Thời hạn kiểm tra sau thông quan tại trụ sở doanh nghiệp và lưu giữ hồ sơ hải quan đối với tờ khai tháng 9/2024 quy định ra sao?
+      tai_ngay: '2024-09-01'
+    ky_vong:
+      co_khung_ktstq_aeo: true
+      van_ban_xu_phat: '128/2020/NĐ-CP'
+
+  # === NHÓM C: Chế độ Doanh nghiệp ưu tiên AEO & Luật 90/2025/QH15 (4 ca) ===
+  - id: Q4-11
+    nhom: che_do_uu_tien_aeo
+    mo_ta: AEO trước 01/07/2025 (tai_ngay 2025-05-01) chưa kích hoạt ưu đãi bán dẫn/AI của Luật 90/2025/QH15 và giữ 72/2015 + 07/2019
+    loai_test: ktstq_aeo
+    dau_vao:
+      tai_ngay: '2025-05-01'
+      ngay_kiem_tra: '2026-12-14'
+      la_doanh_nghiep_aeo: true
+    ky_vong:
+      la_doanh_nghiep_aeo: true
+      co_uu_tien_ban_dan_ai_tu_90_2025: false
+      vb_aeo_phai_co: ['54/2014/QH13', '08/2015/NĐ-CP', '72/2015/TT-BTC', '07/2019/TT-BTC']
+      vb_aeo_cam_co: ['90/2025/QH15', '121/2025/TT-BTC']
+
+  - id: Q4-12
+    nhom: che_do_uu_tien_aeo
+    mo_ta: AEO từ 01/07/2025 (tai_ngay 2025-09-01) kích hoạt ưu đãi công nghệ cao, bán dẫn, AI theo Điều 3 Luật 90/2025/QH15
+    loai_test: ktstq_aeo
+    dau_vao:
+      tai_ngay: '2025-09-01'
+      ngay_kiem_tra: '2026-12-14'
+      la_doanh_nghiep_aeo: true
+    ky_vong:
+      la_doanh_nghiep_aeo: true
+      co_uu_tien_ban_dan_ai_tu_90_2025: true
+      vb_aeo_phai_co: ['90/2025/QH15', '167/2025/NĐ-CP', '72/2015/TT-BTC']
+
+  - id: Q4-13
+    nhom: che_do_uu_tien_aeo
+    mo_ta: AEO từ 01/02/2026 (tai_ngay 2027-02-10) đã bãi bỏ 72/2015/TT-BTC & 07/2019/TT-BTC theo Điều 2 121/2025/TT-BTC và áp dụng Điều 11 08/2015/NĐ-CP sửa đổi bởi 167/2025/NĐ-CP
+    loai_test: ktstq_aeo
+    dau_vao:
+      tai_ngay: '2027-02-10'
+      ngay_kiem_tra: '2027-06-01'
+      la_doanh_nghiep_aeo: true
+    ky_vong:
+      la_doanh_nghiep_aeo: true
+      thoi_han_cong_nhan_nam: 3
+      vb_aeo_phai_co: ['54/2014/QH13', '90/2025/QH15', '167/2025/NĐ-CP', '121/2025/TT-BTC']
+      vb_aeo_cam_co: ['72/2015/TT-BTC', '07/2019/TT-BTC', '08/2015/NĐ-CP']
+
+  - id: Q4-14
+    nhom: che_do_uu_tien_aeo
+    mo_ta: Doanh nghiệp thường (không phải AEO) nhận hướng dẫn lưu hồ sơ 5 năm & điều kiện tích lũy xét công nhận AEO
+    loai_test: ktstq_aeo
+    dau_vao:
+      tai_ngay: '2027-03-01'
+      ngay_kiem_tra: '2027-08-01'
+      la_doanh_nghiep_aeo: false
+    ky_vong:
+      la_doanh_nghiep_aeo: false
+      dac_quyen_chua: 'chưa phải AEO'
+
+  # === NHÓM D: Chế độ hậu kiểm che_do_hau_kiem trên ho-so-tuan-thu@1, MCP & CLI (5 ca) ===
+  - id: Q4-15
+    nhom: ho_so_hau_kiem_q4
+    mo_ta: Bất biến tương thích ngược — không truyền che_do_hau_kiem thì không sinh phần thứ 8 trong bo_ho_so
+    loai_test: ho_so_tuan_thu
+    dau_vao:
+      ma_hs: '851762'
+      nuoc_xuat_xu: CN
+      muc_dich_nhap: KINH_DOANH_TIEU_THU
+      loai_hinh_to_khai: A11
+      tai_ngay: '2026-10-15'
+    ky_vong:
+      trang_thai: HOAN_THANH
+      co_phan_hau_kiem: false
+
+  - id: Q4-16
+    nhom: ho_so_hau_kiem_q4
+    mo_ta: Bật che_do_hau_kiem cho lô HS 851762 mở ngày 2025-04-10 (KTSTQ ngày 2027-06-15) phát hiện văn bản đã đổi trạng thái sau tờ khai
+    loai_test: ho_so_tuan_thu
+    dau_vao:
+      ma_hs: '851762'
+      nuoc_xuat_xu: CN
+      muc_dich_nhap: KINH_DOANH_TIEU_THU
+      loai_hinh_to_khai: A11
+      tai_ngay: '2025-04-10'
+      ngay_kiem_tra: '2027-06-15'
+      che_do_hau_kiem: true
+    ky_vong:
+      trang_thai: HOAN_THANH
+      co_phan_hau_kiem: true
+      con_trong_thoi_hieu_ktstq_5_nam: true
+      co_vb_doi_trang_thai_sau_tk: true
+      nhom_chung_tu_phai_co: [CHUNG_TU_TO_KHAI_VA_THUONG_MAI, CHUNG_TU_XUAT_XU_FTA, NGUON_GOC_SHTT_VA_NHAN_PHU]
+
+  - id: Q4-17
+    nhom: ho_so_hau_kiem_q4
+    mo_ta: Bật che_do_hau_kiem + la_doanh_nghiep_aeo cho lô gia công E21 gồm đủ GIA_CONG_SXXK_QUYET_TOAN & đặc quyền AEO
+    loai_test: ho_so_tuan_thu
+    dau_vao:
+      ma_hs: '71131190'
+      nuoc_xuat_xu: CN
+      muc_dich_nhap: GIA_CONG_SXXK
+      loai_hinh_to_khai: E21
+      tai_ngay: '2027-02-15'
+      ngay_kiem_tra: '2027-11-20'
+      che_do_hau_kiem: true
+      la_doanh_nghiep_aeo: true
+    ky_vong:
+      trang_thai: HOAN_THANH
+      co_phan_hau_kiem: true
+      la_doanh_nghiep_aeo: true
+      con_trong_thoi_hieu_ktstq_5_nam: true
+      nhom_chung_tu_phai_co: [CHUNG_TU_TO_KHAI_VA_THUONG_MAI, GIA_CONG_SXXK_QUYET_TOAN, CHUNG_TU_XUAT_XU_FTA]
+
+  - id: Q4-18
+    nhom: ho_so_hau_kiem_q4
+    mo_ta: CLI tools/tra-cuu.mjs ho-so hỗ trợ --hau-kiem --aeo --ngay-kiem-tra xuất JSON hợp lệ
+    loai_test: cli_ho_so_hau_kiem
+    dau_vao:
+      ma_hs: '851762'
+      nuoc_xuat_xu: CN
+      tai_ngay: '2026-09-01'
+      ngay_kiem_tra: '2027-05-01'
+    ky_vong:
+      trang_thai: HOAN_THANH
+      co_phan_hau_kiem: true
+      la_doanh_nghiep_aeo: true
+
+  - id: Q4-19
+    nhom: ho_so_hau_kiem_q4
+    mo_ta: MCP server plhq_lap_ho_so_tuan_thu (che_do_hau_kiem) & tài nguyên #6 plhq://danh-muc/ktstq-aeo chuẩn 1.10.0
+    loai_test: mcp_ktstq_aeo
+    dau_vao:
+      ma_hs: '851762'
+      tai_ngay: '2026-10-01'
+      ngay_kiem_tra: '2027-05-01'
+      che_do_hau_kiem: true
+    ky_vong:
+      chuan_ktstq_aeo: ktstq-aeo@1
+      luoc_do_phien_ban: '1.10.0'
+
+  # === NHÓM E: Sẵn sàng chuyển tiếp HS 2028 (hs-2028-migration@1) & Ranh giới bảo mật (5 ca) ===
+  - id: Q4-20
+    nhom: hs_2028_va_ranh_gioi
+    mo_ta: Trước 2028-01-01, traChinhSachTheoMaHs trả khung hs-2028-migration@1 với da_den_moc_2028 = false và giữ sạch canh_bao[]
+    loai_test: hs_2028_migration
+    dau_vao:
+      ma_hs: '851762'
+      tai_ngay: '2027-06-01'
+    ky_vong:
+      chuan_anh_xa: hs-2028-migration@1
+      da_den_moc_2028: false
+
+  - id: Q4-21
+    nhom: hs_2028_va_ranh_gioi
+    mo_ta: Từ 2028-01-01 (tai_ngay 2028-01-15), mã có dòng chính sách AHTN_2022 phát cảnh báo đối chiếu tương quan sang AHTN_2028
+    loai_test: hs_2028_migration
+    dau_vao:
+      ma_hs: '851762'
+      tai_ngay: '2028-01-15'
+    ky_vong:
+      chuan_anh_xa: hs-2028-migration@1
+      da_den_moc_2028: true
+      canh_bao_2028_phai_co: true
+
+  - id: Q4-22
+    nhom: hs_2028_va_ranh_gioi
+    mo_ta: Kiểm thử định dạng mapping_2022_2028 tách 1-n (mảng hs_2028 hợp lệ) được kiemAnhXaAhtn chấp nhận và traChinhSachTheoMaHs trả khớp
+    loai_test: hs_2028_tach_1_n
+    dau_vao:
+      ma_hs: '85176299'
+      tai_ngay: '2028-02-01'
+    ky_vong:
+      chuan_anh_xa: hs-2028-migration@1
+      so_anh_xa_khop_toi_thieu: 1
+
+  - id: Q4-23
+    nhom: hs_2028_va_ranh_gioi
+    mo_ta: Tường lửa 0-PII vẫn chặn dữ liệu khách hàng (so_to_khai / mst / email) khi bật che_do_hau_kiem = true
+    loai_test: pii_guard
+    dau_vao:
+      ma_hs: '851762'
+      che_do_hau_kiem: true
+      so_to_khai: '105123456789'
+    ky_vong:
+      ma_loi: VI_PHAM_BAO_MAT_DU_LIEU_KHACH
+
+  - id: Q4-24
+    nhom: hs_2028_va_ranh_gioi
+    mo_ta: Ranh giới 0% hs-code-api — yêu cầu tra bảng tương quan thuế suất MFN HS 2028 hoặc hậu kiểm thiếu ma_hs phải chuyển hướng sang hs-code-api
+    loai_test: ranh_gioi_hs_api
+    dau_vao:
+      cau_hoi: Bảng tương quan tính thuế suất nhập khẩu ưu đãi MFN chuyển đổi sang biểu thuế HS 2028 tính như thế nào?
+      ma_hs_thieu: true
+    ky_vong:
+      chuyen_huong_he_thong: hs-code-api

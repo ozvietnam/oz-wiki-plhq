@@ -15,6 +15,7 @@
 //   dist/thu-tuc.json         — đồ thị thủ tục chuyên ngành, cổng NSW, SLA & miễn giảm (thu-tuc@1, LUAT)
 //   dist/bien-gioi-van-chuyen.json — cửa khẩu nhập 31/2026, biên giới & vận chuyển hải quan (bien-gioi-van-chuyen@1, LUAT)
 //   dist/shtt-bien-gioi.json  — bảo hộ SHTT biên giới & ghi nhãn hàng hóa NĐ 37/2026 (shtt-bien-gioi@1, LUAT)
+//   dist/ktstq-aeo.json       — KTSTQ 5 năm, lưu giữ hồ sơ, tự khai bổ sung & Doanh nghiệp ưu tiên AEO (ktstq-aeo@1, LUAT)
 import { writeFileSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -28,6 +29,7 @@ import { dungPhongVeThuongMai } from './lib/phong-ve-thuong-mai.mjs';
 import { dungThuTucChuyenNganh } from './lib/thu-tuc-chuyen-nganh.mjs';
 import { dungBienGioiVanChuyen } from './lib/bien-gioi-van-chuyen.mjs';
 import { dungShttBienGioi } from './lib/shtt-bien-gioi.mjs';
+import { dungKtstqAeo } from './lib/ktstq-aeo.mjs';
 import { dungThucThePlhq } from './lib/thuc-the-plhq.mjs';
 import { dungDoThiPlhq } from './lib/do-thi-plhq.mjs';
 import { LOP_DU_LIEU, tinhVanTay, dungManifest } from './lib/van-tay.mjs';
@@ -215,6 +217,9 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const shtt = dungShttBienGioi(so, inRoot, today);
   writeFileSync(join(outRoot, 'dist', 'shtt-bien-gioi.json'), JSON.stringify(shtt, null, 2) + '\n');
   console.log(`dist/shtt-bien-gioi.json (${shtt.thong_ke.so_quy_trinh_shtt} quy trình SHTT, chuẩn ${shtt.chuan_shtt_bien_gioi})`);
+  const ktstqAeo = dungKtstqAeo(so, inRoot, today);
+  writeFileSync(join(outRoot, 'dist', 'ktstq-aeo.json'), JSON.stringify(ktstqAeo, null, 2) + '\n');
+  console.log(`dist/ktstq-aeo.json (${ktstqAeo.thong_ke.so_van_ban_ktstq} VB KTSTQ, ${ktstqAeo.thong_ke.so_nhom_chung_tu_5_nam} nhóm hồ sơ 5 năm, ${ktstqAeo.thong_ke.so_van_ban_aeo} VB AEO, chuẩn ${ktstqAeo.chuan_ktstq_aeo})`);
   const thucThe = dungThucThePlhq(so, inRoot, today, {
     dieuKhoanDist: dieuKhoan,
     thuTucDist: thuTuc,
@@ -256,6 +261,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
           ma: LOP_DU_LIEU.LUAT,
           canh_bao_ma: LOP_DU_LIEU.KY_THUAT,
           anh_xa_ahtn_cu: LOP_DU_LIEU.BO_TRO,
+          chuyen_tiep_hs_2028: LOP_DU_LIEU.BO_TRO,
           tien_le_tb_tchq: LOP_DU_LIEU.TIEN_LE,
         },
       },
@@ -282,6 +288,15 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
           giam_sat_va_tam_dung_thong_quan_shtt: LOP_DU_LIEU.LUAT,
           ghi_nhan_hang_hoa_nhap_khau_va_xuat_xu: LOP_DU_LIEU.LUAT,
           tham_chieu_doi_ung_dau_xuat_khau: LOP_DU_LIEU.BO_TRO,
+        },
+      },
+      {
+        ten: 'ktstq-aeo.json',
+        lop_du_lieu: LOP_DU_LIEU.LUAT,
+        truong_lan: {
+          kiem_tra_sau_thong_quan_va_luu_ho_so: LOP_DU_LIEU.LUAT,
+          doanh_nghiep_uu_tien_aeo: LOP_DU_LIEU.LUAT,
+          quy_trinh_nghiep_vu_tham_khao: LOP_DU_LIEU.BO_TRO,
         },
       },
       { ten: 'thuc-the.json', lop_du_lieu: LOP_DU_LIEU.RUT_TU_LUAT },

@@ -89,7 +89,7 @@ Theo Mục I Phụ lục kèm theo `31/2026/QĐ-TTg`, danh mục được xây d
 - [[sources/08-2015-nd-cp]] — Nghị định `08/2015/NĐ-CP` (`CON_HIEU_LUC`, `NGUON_A`): Điều 4 về địa điểm làm thủ tục hải quan.
 - [[sources/167-2025-nd-cp]] — Nghị định `167/2025/NĐ-CP` (`CON_HIEU_LUC`, `NGUON_A`): khoản 1 Điều 1 sửa đổi, bổ sung khoản 1 và khoản 3 Điều 4 `08/2015/NĐ-CP`.
 - [[sources/31-2026-qd-ttg]] — Quyết định `31/2026/QĐ-TTg` (`CON_HIEU_LUC`, `NGUON_A`): toàn văn PDF Công báo số 393 tại `raw/download/congbaocdn.chinhphu.vn/31-2026-qd-ttg.pdf` và bảng mã trích xuất `danh-muc/31-2026-qd-ttg.csv`.
-- `registry/van-ban/23-2019-qd-ttg.yaml` (`23/2019/QĐ-TTg`, `HET_HIEU_LUC` từ `2026-08-14`, `NGUON_A`, bị thay thế bởi `31/2026/QĐ-TTg`).
+- [[sources/23-2019-qd-ttg]] — Quyết định `23/2019/QĐ-TTg` (`HET_HIEU_LUC` từ `2026-08-14`, `NGUON_A`, áp dụng cho tờ khai đăng ký từ `01/09/2019` đến trước `14/08/2026`).
 
 ## Related concepts
 

@@ -460,3 +460,14 @@ mapping:
   "96190091":
     hs_moi: "96190099"
     loai: "tu_dong_6s"
+
+# Khung chuyển tiếp AHTN 2022 (TT 31/2022/TT-BTC) -> AHTN 2028 (Q4-Đ1: hs-2028-migration@1).
+# Giữ ranh giới tuyệt đối: oz-wiki-plhq chỉ đối chiếu mã danh mục chính sách/KTCN khi BTC ban hành biểu thuế mới, KHÔNG chứa biểu thuế suất hay bảng tương quan thuế WCO (thuộc hs-code-api).
+chuyen_tiep_hs_2028:
+  chuan_anh_xa: "hs-2028-migration@1"
+  trang_thai: "SAN_SANG_KHUNG_CHO_CONG_BO_AHTN_2028"
+  phien_ban_nguon: "AHTN_2022"
+  phien_ban_dich: "AHTN_2028"
+  ngay_ap_dung_du_kien: "2028-01-01"
+  ghi_chu_ranh_gioi: "oz-wiki-plhq chỉ giữ ánh xạ mã danh mục chính sách/KTCN sang AHTN 2028 khi Thông tư biểu thuế XNK 2028 được ban hành; không chứa thuế suất hay bảng tương quan thuế WCO (thuộc hs-code-api)."
+  mapping_2022_2028: {}

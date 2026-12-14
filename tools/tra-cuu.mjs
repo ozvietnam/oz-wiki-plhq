@@ -53,6 +53,7 @@ function inTroGiup() {
     '  thay-doi [<ma_hs>]                    Tra biến động pháp luật & bán kính ảnh hưởng (bang-thay-doi@1)',
     '  ho-so [<ma_hs>] [tùy chọn]            Lập trọn bộ hồ sơ tuân thủ 7 phần theo lô hàng (ho-so-tuan-thu@1)',
     '     --nuoc <CN|KR|...> --muc-dich <...> --loai-hinh <A11|E21...> --van-tai <DUONG_BIEN|...> --cas "<ds>"',
+    '     --hau-kiem [--aeo] [--ngay-kiem-tra <YYYY-MM-DD>]  Bật phần thứ 8: hậu kiểm KTSTQ 5 năm & AEO',
     '',
     'Cờ dùng chung:',
     '  --tai-ngay <YYYY-MM-DD>               Đối chiếu hiệu lực & lịch sử sửa đổi tại ngày cụ thể (vd ngày tờ khai)',
@@ -74,6 +75,9 @@ export function phanTichThamSoCli(argv) {
     json: false,
     help: false,
     nguyenVan: false,
+    hauKiem: false,
+    aeo: false,
+    ngayKiemTra: undefined,
     limit: undefined,
     dieu: undefined,
     khoan: undefined,
@@ -119,6 +123,14 @@ export function phanTichThamSoCli(argv) {
       flags.nguyenVan = true;
       continue;
     }
+    if (raw === '--hau-kiem' || raw === '--che-do-hau-kiem') {
+      flags.hauKiem = true;
+      continue;
+    }
+    if (raw === '--aeo' || raw === '--la-doanh-nghiep-aeo') {
+      flags.aeo = true;
+      continue;
+    }
     if (raw.startsWith('--')) {
       const eqIdx = raw.indexOf('=');
       const name = eqIdx === -1 ? raw : raw.slice(0, eqIdx);
@@ -135,6 +147,7 @@ export function phanTichThamSoCli(argv) {
         '--trong-so-ngay': 'ngay',
         '--hom-nay': 'homNay',
         '--tai-ngay': 'taiNgay',
+        '--ngay-kiem-tra': 'ngayKiemTra',
         '--chu-the': 'chuThe',
         '--so-hieu': 'soHieu',
         '--loai': 'loai',
@@ -623,6 +636,9 @@ export async function chayCli(argv = process.argv.slice(2)) {
             ...(flags.vanTai ? { phuong_thuc_van_tai: flags.vanTai } : {}),
             ...(flags.cas ? { ma_cas_hoac_thanh_phan: flags.cas } : {}),
             ...(flags.taiNgay !== undefined ? { tai_ngay: flags.taiNgay } : {}),
+            ...(flags.hauKiem ? { che_do_hau_kiem: true } : {}),
+            ...(flags.aeo ? { la_doanh_nghiep_aeo: true } : {}),
+            ...(flags.ngayKiemTra !== undefined ? { ngay_kiem_tra: flags.ngayKiemTra } : {}),
             ...(limitNum !== undefined ? { limit: limitNum } : {}),
           },
           { store, distDir: store?.dist_dir },
