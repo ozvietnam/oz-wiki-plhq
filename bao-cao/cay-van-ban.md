@@ -1,4 +1,4 @@
-# Cây văn bản pháp luật XNK — 2026-12-13
+# Cây văn bản pháp luật XNK — 2026-12-14
 
 3551 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 

@@ -1,4 +1,4 @@
-# Báo cáo điểm mù — 2026-12-13
+# Báo cáo điểm mù — 2026-12-14
 
 Tổng 3104 điểm: **11 cao**, 34 vừa, 3059 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
@@ -350,3 +350,22 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **Chờ mở chặn 6266/QĐ-BCA (THIEU_BAI_TUONG_MINH) — 19 mã HS** — Đã ghi xac_minh.chan: THIEU_BAI_TUONG_MINH (2026-11-26). Việc tiếp: Đã có PDF bậc A của 6266/QĐ-BCA và 4814/QĐ-BCA; cổng vanban.bocongan.gov.vn để trống trạng thái 6266 và thiếu PDF bậc A của 8378/QĐ-BCA để xác nhận tường minh Điều 2 thay thế 6266.. Không săn lại cùng URL chết — chạy node tools/san-hieu-luc.mjs để xem hàng đợi còn làm được.
 - [ ] **Chờ mở chặn 2284/QĐ-BKHCN (THIEU_PDF_A) — 19 mã HS** — Đã ghi xac_minh.chan: THIEU_PDF_A (2026-11-26). Việc tiếp: Đã có bản đánh máy lại trên vntr.moit.gov.vn; đã rà soát lại ngày 26-11-2026 trên mst.gov.vn, vbpl.vn, congbao.chinhphu.vn, vanban.chinhphu.vn (chưa đăng tải) và most.gov.vn (timeout). Chờ bản gốc ký số của BKHCN và nguồn A xác nhận tình trạng hiệu lực (danh mục nhóm 2 đã được TT 03/2024/TT-BKHCN cập nhật).. Không săn lại cùng URL chết — chạy node tools/san-hieu-luc.mjs để xem hàng đợi còn làm được.
 - [ ] **Chờ mở chặn 9981/QĐ-BCA (THIEU_PDF_A) — 12 mã HS** — Đã ghi xac_minh.chan: THIEU_PDF_A (2026-11-26). Việc tiếp: Đã rà soát lại ngày 26-11-2026 trên vanban.bocongan.gov.vn (API law-document/directive-document), vbpl.vn, congbao.chinhphu.vn và vanban.chinhphu.vn: đều không công bố QĐ 9981/QĐ-BCA; link customs cũ đã 404. Giữ nguyên tình trạng CHUA_XAC_MINH chờ bản gốc bậc A (không tự chốt từ nguồn thứ cấp hoặc TT 125/2026/TT-BCA).. Không săn lại cùng URL chết — chạy node tools/san-hieu-luc.mjs để xem hàng đợi còn làm được.
+
+## Độ trễ văn bản mới vào sổ (90 ngày gần nhất tính đến 2026-12-14)
+
+- **Số văn bản đo được** (loại trừ `TB-TCHQ`): **100** · **Trung vị**: **10 ngày** · **Mức 90%**: **57 ngày** · **Trung bình**: 21.2 ngày
+
+| Nhóm nguồn | Số văn bản | Trung vị | Mức 90% | Trung bình |
+|---|---:|---:|---:|---:|
+| Chính phủ / Công báo | 60 | 10 ngày | 69 ngày | 21.3 ngày |
+| Bộ Công Thương / Cục PVTM | 20 | 8 ngày | 26 ngày | 12.8 ngày |
+| Cục Hải quan (CHQ) | 18 | 21 ngày | 75 ngày | 28.2 ngày |
+| Bộ / Ngành khác | 2 | 10 ngày | 70 ngày | 40 ngày |
+
+### Văn bản trễ cao nhất trong cửa sổ 90 ngày
+
+- **21692/CHQ-CNTT** (`Cục Hải quan (CHQ)`): ban hành `2026-09-15` → vào sổ `2026-12-13` (**89 ngày**)
+- **79/2026/VBHN-NĐ-BXD** (`Chính phủ / Công báo`): ban hành `2026-09-15` → vào sổ `2026-12-10` (**86 ngày**)
+- **80/2026/VBHN-TT-BXD** (`Chính phủ / Công báo`): ban hành `2026-09-16` → vào sổ `2026-12-10` (**85 ngày**)
+- **2551/QĐ-BTC** (`Chính phủ / Công báo`): ban hành `2026-09-15` → vào sổ `2026-12-05` (**81 ngày**)
+- **22350/CHQ-GSQL** (`Cục Hải quan (CHQ)`): ban hành `2026-09-29` → vào sổ `2026-12-13` (**75 ngày**)
