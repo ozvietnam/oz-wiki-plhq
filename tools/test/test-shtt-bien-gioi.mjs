@@ -8,6 +8,8 @@ import {
   dungShttBienGioi,
   traQuyDinhShttVaNhan,
 } from '../lib/shtt-bien-gioi.mjs';
+import { taoKhoTraCuu, hoiPhapLuat } from '../lib/tra-cuu-plhq.mjs';
+import { taoMayChuMcp } from '../mcp-server.mjs';
 
 let pass = 0;
 let fail = 0;
@@ -78,6 +80,60 @@ t('5b. Không miễn oan nhãn phụ khi loại hình A12 nhưng mục đích l�
 
 const loiGia = kiemTraShttBienGioi({ chuan_shtt_bien_gioi: 'sai' }, so, ROOT);
 t('6. kiemTraShttBienGioi bắt đúng dữ liệu sai chuẩn', loiGia.length >= 3);
+
+// Ca 7-10: Tích hợp shtt-bien-gioi@1 vào hoiPhapLuat & plhq_hoi_phap_luat, lọc nhiễu khác lĩnh vực & wiki CNIPA-GACC
+const store = await taoKhoTraCuu({ root: ROOT });
+const qShttCoSoHieu = 'Nhập khẩu laptop mang nhãn hiệu đã được bảo hộ tại Việt Nam (nhập khẩu song song hoặc hàng nhái nhãn hiệu) cần giấy tờ gì cho hải quan và nếu không có giấy ủy quyền thì hải quan xử lý tạm dừng thông quan, xử phạt thế nào theo Thông tư 06/2026/TT-BTC và Luật SHTT?';
+const qShttKhongSoHieu = 'Nhập khẩu laptop mang nhãn hiệu đã được bảo hộ tại Việt Nam (nhập khẩu song song hoặc hàng nhái nhãn hiệu) cần giấy tờ gì cho hải quan và nếu không có giấy ủy quyền thì hải quan xử lý tạm dừng thông quan, xử phạt thế nào?';
+const resCoSo = hoiPhapLuat(store, qShttCoSoHieu);
+const resKhongSo = hoiPhapLuat(store, qShttKhongSoHieu, { nhanh: 'hai-quan/kiem-tra-giam-sat' });
+const resTruocTt06 = hoiPhapLuat(store, qShttKhongSoHieu, { tai_ngay: '2025-06-01' });
+const resPhiShtt = hoiPhapLuat(store, 'Kiểm tra chất lượng thép xây dựng và gắn nhãn phụ tiếng Việt hàng nhập khẩu theo Nghị định 37/2026/NĐ-CP');
+
+const khongLotNhieu = (res) => {
+  const nhieuSet = new Set(['41/2026/NĐ-CP', '80/2026/VBHN-TT-BXD', '41/2026/TT-BXD']);
+  const dkaNhieu = (res.dieu_khoan_nguon_a || []).some((d) => nhieuSet.has(d.so_hieu));
+  const vbNhieu = (res.van_ban_lien_quan || []).some((v) => nhieuSet.has(v.so_hieu));
+  return !dkaNhieu && !vbNhieu;
+};
+
+t('7. hoiPhapLuat gắn khung_shtt_bien_gioi & lọc sạch điều khoản/VB nhiễu (41/2026/NĐ-CP, 80/2026/VBHN-TT-BXD) khi có số hiệu',
+  resCoSo.khung_shtt_bien_gioi?.chuan_shtt_bien_gioi === 'shtt-bien-gioi@1'
+  && resCoSo.khung_shtt_bien_gioi?.quy_trinh_nghiep_vu?.length === 3
+  && resCoSo.khung_shtt_bien_gioi?.che_tai_vi_pham_shtt?.some((c) => c.so_hieu === '99/2013/NĐ-CP' && c.noi_dung.includes('500.000.000'))
+  && (resCoSo.dieu_khoan_nguon_a || []).some((d) => d.so_hieu === '06/2026/TT-BTC')
+  && khongLotNhieu(resCoSo)
+  && (resCoSo.ket_qua || []).some((w) => w.slug === 'bao-ho-so-huu-tri-tue-tai-bien-gioi'));
+
+t('8. Truy vấn SHTT không nêu số hiệu vẫn kích hoạt 06/2026/TT-BTC, chế tài 99/2013 Đ.12, sạch nhiễu & có phân biệt song song + CNIPA-GACC',
+  resKhongSo.khung_shtt_bien_gioi?.chuan_shtt_bien_gioi === 'shtt-bien-gioi@1'
+  && (resKhongSo.dieu_khoan_nguon_a || []).some((d) => d.so_hieu === '06/2026/TT-BTC' && d.dieu === 1 && Number(d.khoan) === 4)
+  && (resKhongSo.dieu_khoan_nguon_a || []).some((d) => d.so_hieu === '99/2013/NĐ-CP' && d.dieu === 12)
+  && khongLotNhieu(resKhongSo)
+  && Boolean(resKhongSo.khung_shtt_bien_gioi?.phan_biet_nhap_khau_song_song_va_hang_gia_mao?.nhap_khau_song_song_va_thieu_uy_quyen?.noi_dung)
+  && resKhongSo.khung_shtt_bien_gioi?.tham_chieu_doi_ung_dau_xuat_khau?.lop_du_lieu === 'BO_TRO'
+  && resKhongSo.khung_shtt_bien_gioi?.tham_chieu_doi_ung_dau_xuat_khau?.danh_sach?.some((x) => x.so_van_ban_tham_chieu === '国知发保字〔2026〕30号'));
+
+t('9. Tôn trọng tai_ngay (2025-06-01 loại 06/2026/TT-BTC & CNIPA-GACC 2026 khỏi khung SHTT) & truy vấn ngoài SHTT không gắn khung',
+  resTruocTt06.khung_shtt_bien_gioi?.quy_trinh_nghiep_vu?.every((p) => !String(p.id_dieu).startsWith('vb:06-2026-tt-btc:'))
+  && resTruocTt06.khung_shtt_bien_gioi?.quy_trinh_nghiep_vu?.length >= 1
+  && !resTruocTt06.khung_shtt_bien_gioi?.tham_chieu_doi_ung_dau_xuat_khau
+  && !resPhiShtt.khung_shtt_bien_gioi);
+
+const mcp = taoMayChuMcp({ store });
+const mcpRes = await mcp.xuLyYeuCau({
+  jsonrpc: '2.0',
+  id: 1,
+  method: 'tools/call',
+  params: { name: 'plhq_hoi_phap_luat', arguments: { cau_hoi: qShttCoSoHieu } },
+});
+const mcpText = mcpRes?.result?.content?.find((c) => c.type === 'text')?.text || '';
+t('10. MCP plhq_hoi_phap_luat xuất mục Khung giám sát SHTT biên giới (shtt-bien-gioi@1) + lưu ý CNIPA-GACC',
+  !mcpRes?.result?.isError
+  && mcpText.includes('Khung giám sát, tạm dừng thông quan & chế tài SHTT biên giới (shtt-bien-gioi@1)')
+  && mcpText.includes('20% giá trị lô hàng')
+  && mcpText.includes('500.000.000 VNĐ')
+  && mcpText.includes('国知发保字〔2026〕30号'));
 
 console.log(`\nTổng test-shtt-bien-gioi: ${pass} passed, ${fail} failed`);
 process.exit(fail > 0 ? 1 : 0);

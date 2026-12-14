@@ -275,7 +275,15 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       { ten: 'pvtm.json', lop_du_lieu: LOP_DU_LIEU.LUAT },
       { ten: 'thu-tuc.json', lop_du_lieu: LOP_DU_LIEU.LUAT },
       { ten: 'bien-gioi-van-chuyen.json', lop_du_lieu: LOP_DU_LIEU.LUAT },
-      { ten: 'shtt-bien-gioi.json', lop_du_lieu: LOP_DU_LIEU.LUAT },
+      {
+        ten: 'shtt-bien-gioi.json',
+        lop_du_lieu: LOP_DU_LIEU.LUAT,
+        truong_lan: {
+          giam_sat_va_tam_dung_thong_quan_shtt: LOP_DU_LIEU.LUAT,
+          ghi_nhan_hang_hoa_nhap_khau_va_xuat_xu: LOP_DU_LIEU.LUAT,
+          tham_chieu_doi_ung_dau_xuat_khau: LOP_DU_LIEU.BO_TRO,
+        },
+      },
       { ten: 'thuc-the.json', lop_du_lieu: LOP_DU_LIEU.RUT_TU_LUAT },
       {
         ten: 'do-thi-plhq.json',

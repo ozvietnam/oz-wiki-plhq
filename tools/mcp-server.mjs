@@ -680,6 +680,39 @@ function dinhDangHoiPhapLuat(res) {
     }
   }
 
+  const khungShtt = res?.khung_shtt_bien_gioi;
+  if (khungShtt) {
+    lines.push('', `### Khung giám sát, tạm dừng thông quan & chế tài SHTT biên giới (${khungShtt.chuan_shtt_bien_gioi || 'shtt-bien-gioi@1'})`);
+    for (const p of khungShtt.quy_trinh_nghiep_vu || []) {
+      const stats = [];
+      if (p.thoi_han_xu_ly_don_ngay_lam_viec != null) stats.push(`xử lý đơn ${p.thoi_han_xu_ly_don_ngay_lam_viec} ngày làm việc`);
+      if (p.thoi_han_tiep_nhan_gio_lam_viec != null) stats.push(`tiếp nhận ${p.thoi_han_tiep_nhan_gio_lam_viec} giờ làm việc`);
+      if (p.thoi_han_tam_dung_ban_dau_ngay_lam_viec != null) stats.push(`tạm dừng ${p.thoi_han_tam_dung_ban_dau_ngay_lam_viec}–${p.thoi_han_tam_dung_toi_da_sau_gia_han_ngay_lam_viec || p.thoi_han_tam_dung_ban_dau_ngay_lam_viec} ngày làm việc`);
+      if (p.khoan_bao_dam) stats.push(`bảo đảm ${p.khoan_bao_dam.ty_le_phan_tram_gia_tri_lo_hang}% giá trị lô hàng (tối thiểu ${Number(p.khoan_bao_dam.toi_thieu_vnd_neu_khong_xac_dinh_gia_tri || 0).toLocaleString('en-US')} VNĐ)`);
+      if (p.thoi_han_thong_bao_cho_chu_the_quyen_gio_lam_viec != null) stats.push(`thông báo chủ thể quyền trong ${p.thoi_han_thong_bao_cho_chu_the_quyen_gio_lam_viec} giờ làm việc`);
+      const detail = stats.length ? ` — ${stats.join('; ')}` : '';
+      lines.push(`- **${p.ten}** (\`${p.id_dieu}\`)${detail}`);
+      if (p.mo_ta) lines.push(`  ${p.mo_ta}`);
+      if (Array.isArray(p.ho_so_chinh) && p.ho_so_chinh.length) {
+        lines.push(`  Hồ sơ chính: ${p.ho_so_chinh.join('; ')}`);
+      }
+    }
+    for (const ct of khungShtt.che_tai_vi_pham_shtt || []) {
+      lines.push(`- **Chế tài [${ct.so_hieu}]** (\`${ct.id_dieu}\`): ${ct.noi_dung}`);
+    }
+    const pb = khungShtt.phan_biet_nhap_khau_song_song_va_hang_gia_mao;
+    if (pb?.nhap_khau_song_song_va_thieu_uy_quyen) {
+      lines.push(`- **Nhập khẩu song song / thiếu ủy quyền** (\`${pb.nhap_khau_song_song_va_thieu_uy_quyen.id_dieu}\`): ${pb.nhap_khau_song_song_va_thieu_uy_quyen.noi_dung}`);
+    }
+    if (pb?.hang_nhai_gia_mao_nhan_hieu) {
+      lines.push(`- **Hàng nhái / giả mạo nhãn hiệu** (\`${pb.hang_nhai_gia_mao_nhan_hieu.id_dieu}\`, \`${pb.hang_nhai_gia_mao_nhan_hieu.can_cu_xu_phat}\`): ${pb.hang_nhai_gia_mao_nhan_hieu.noi_dung}`);
+    }
+    const dsDauXk = khungShtt.tham_chieu_doi_ung_dau_xuat_khau?.danh_sach || [];
+    for (const tc of dsDauXk) {
+      lines.push(`- **[BO_TRO — tham chiếu đầu xuất khẩu ${tc.quoc_gia_iso2 || ''}, không phải VBQPPL Việt Nam] ${tc.so_van_ban_tham_chieu}** (${tc.ngay_cong_bo || ''}): ${tc.tom_tat_van_hanh}`);
+    }
+  }
+
   if (dieuKhoanA.length) {
     lines.push('', '### Điều khoản nguyên văn nguồn A (`NGUYEN_VAN_NGUON_A`)');
     for (const dk of dieuKhoanA) {
