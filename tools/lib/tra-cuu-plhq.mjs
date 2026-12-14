@@ -1029,6 +1029,23 @@ export async function taoKhoTraCuu({ distDir, root = ROOT } = {}) {
         shtt = docJsonAnToan(join(inDist, 'shtt-bien-gioi.json'));
       } catch { shtt = null; }
     }
+    if (!distDir && existsSync(join(baseRoot, 'registry', 'shtt-bien-gioi.yaml'))) {
+      let cached = _fallbackDoThiThucTheCache.get(baseRoot);
+      if (!cached || !cached.shtt) {
+        try {
+          const so = cached?.so || napSo(baseRoot);
+          const today = loaded['registry.json']?.phien_ban || homNay();
+          const builtShtt = dungShttBienGioi(so, baseRoot, today);
+          if (cached) {
+            cached = { ...cached, so, shtt: builtShtt };
+            _fallbackDoThiThucTheCache.set(baseRoot, cached);
+          } else {
+            shtt = builtShtt;
+          }
+        } catch { /* giữ nguyên shtt từ dist nếu lỗi */ }
+      }
+      if (cached?.shtt) shtt = cached.shtt;
+    }
     // Trên nhánh PR/CI (khi `dist/` chưa dựng lại tệp mới và người gọi không ép `--dist` tối giản),
     // tự động dựng bổ sung `dieuKhoan` (nếu có bản sửa đổi điều mới), `thucThe`, `doThi` & `shtt` trong RAM từ `baseRoot` (có cache theo tiến trình).
     if ((!thucThe || !doThi || !shtt) && !distDir && existsSync(join(baseRoot, 'registry', 'loai-hinh-hai-quan.yaml'))) {
@@ -1058,7 +1075,7 @@ export async function taoKhoTraCuu({ distDir, root = ROOT } = {}) {
           const builtShtt = existsSync(join(baseRoot, 'registry', 'shtt-bien-gioi.yaml'))
             ? dungShttBienGioi(so, baseRoot, today)
             : null;
-          cached = { dieuKhoan: freshDk, thucThe: builtThucThe, doThi: builtDoThi, shtt: builtShtt };
+          cached = { so, dieuKhoan: freshDk, thucThe: builtThucThe, doThi: builtDoThi, shtt: builtShtt };
           _fallbackDoThiThucTheCache.set(baseRoot, cached);
         } catch {
           cached = { dieuKhoan: null, thucThe: null, doThi: null, shtt: null };
@@ -4160,7 +4177,26 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
     const quyTrinh = (gsRaw.quy_trinh_nghiep_vu || []).filter((p) => laDieuKienKhoaShtt(p?.id_dieu));
     const cheTai = (gsRaw.che_tai_vi_pham_shtt || []).filter((c) => activeDoc(c?.so_hieu));
     if (vanBanKhung.length > 0 || quyTrinh.length > 0 || cheTai.length > 0) {
-      const pbSongSong = gsRaw.phan_biet_nhap_khau_song_song_va_hang_gia_mao || null;
+      const pbRaw = gsRaw.phan_biet_nhap_khau_song_song_va_hang_gia_mao;
+      let pbSongSong = null;
+      if (pbRaw && typeof pbRaw === 'object') {
+        const filteredPb = {};
+        if (pbRaw.nhap_khau_song_song_va_thieu_uy_quyen && laDieuKienKhoaShtt(pbRaw.nhap_khau_song_song_va_thieu_uy_quyen.id_dieu)) {
+          const itemSs = { ...pbRaw.nhap_khau_song_song_va_thieu_uy_quyen };
+          if (itemSs.can_cu_tiep_tuc_thong_quan && !laDieuKienKhoaShtt(itemSs.can_cu_tiep_tuc_thong_quan)) {
+            delete itemSs.can_cu_tiep_tuc_thong_quan;
+          }
+          filteredPb.nhap_khau_song_song_va_thieu_uy_quyen = itemSs;
+        }
+        if (pbRaw.hang_nhai_gia_mao_nhan_hieu && laDieuKienKhoaShtt(pbRaw.hang_nhai_gia_mao_nhan_hieu.id_dieu)) {
+          const itemGm = { ...pbRaw.hang_nhai_gia_mao_nhan_hieu };
+          if (itemGm.can_cu_xu_phat && !laDieuKienKhoaShtt(itemGm.can_cu_xu_phat)) {
+            delete itemGm.can_cu_xu_phat;
+          }
+          filteredPb.hang_nhai_gia_mao_nhan_hieu = itemGm;
+        }
+        if (Object.keys(filteredPb).length > 0) pbSongSong = filteredPb;
+      }
       const tcDauXk = store.shtt.tham_chieu_doi_ung_dau_xuat_khau;
       const includeTcDauXk = Boolean(tcDauXk && (!taiNgay || taiNgay >= '2026-10-14'));
       khungShttBienGioi = {

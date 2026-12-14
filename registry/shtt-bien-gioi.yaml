@@ -79,8 +79,8 @@ giam_sat_va_tam_dung_thong_quan_shtt:
   phan_biet_nhap_khau_song_song_va_hang_gia_mao:
     nhap_khau_song_song_va_thieu_uy_quyen:
       id_dieu: vb:50-2005-qh11:d:125
-      can_cu_tiep_tuc_thong_quan: vb:06-2026-tt-btc:d:1:k:3
-      noi_dung: Nhập khẩu hàng hóa chính hãng do chính chủ sở hữu nhãn hiệu hoặc người được phép đưa ra thị trường nước ngoài (nhập khẩu song song theo khoản 2 Điều 125 Luật SHTT 50/2005/QH11) không phải hành vi xâm phạm quyền đối với nhãn hiệu; trường hợp chủ thể quyền đã đăng ký danh sách người nhập khẩu hợp pháp mà lô hàng thiếu giấy ủy quyền, doanh nghiệp xuất trình hợp đồng, hóa đơn thương mại và chứng từ truy xuất nguồn gốc chính hãng để giải trình và tiếp tục thông quan.
+      can_cu_tiep_tuc_thong_quan: vb:06-2026-tt-btc:d:1:k:5
+      noi_dung: Nhập khẩu hàng hóa chính hãng do chính chủ sở hữu nhãn hiệu hoặc người được phép đưa ra thị trường nước ngoài (nhập khẩu song song theo khoản 2 Điều 125 Luật SHTT 50/2005/QH11) không phải hành vi xâm phạm quyền đối với nhãn hiệu. Khi chủ thể quyền đã nộp đơn kiểm tra giám sát hải quan mà lô hàng thiếu giấy ủy quyền và bị nghi vấn hoặc tạm dừng, nếu kết quả kiểm tra của cơ quan hải quan (đối chiếu hợp đồng, hóa đơn thương mại, chứng từ truy xuất nguồn gốc hàng chính hãng) xác định không có vi phạm thì Chi cục/Đội trưởng Hải quan quyết định tiếp tục làm thủ tục hải quan theo Điều 11 Thông tư 13/2015/TT-BTC (được sửa đổi, bổ sung tại khoản 5 Điều 1 Thông tư 06/2026/TT-BTC).
     hang_nhai_gia_mao_nhan_hieu:
       id_dieu: vb:06-2026-tt-btc:d:1:k:4
       can_cu_xu_phat: vb:99-2013-nd-cp:d:12

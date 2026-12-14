@@ -111,12 +111,15 @@ t('8. Truy vấn SHTT không nêu số hiệu vẫn kích hoạt 06/2026/TT-BTC,
   && (resKhongSo.dieu_khoan_nguon_a || []).some((d) => d.so_hieu === '99/2013/NĐ-CP' && d.dieu === 12)
   && khongLotNhieu(resKhongSo)
   && Boolean(resKhongSo.khung_shtt_bien_gioi?.phan_biet_nhap_khau_song_song_va_hang_gia_mao?.nhap_khau_song_song_va_thieu_uy_quyen?.noi_dung)
+  && resKhongSo.khung_shtt_bien_gioi?.phan_biet_nhap_khau_song_song_va_hang_gia_mao?.nhap_khau_song_song_va_thieu_uy_quyen?.can_cu_tiep_tuc_thong_quan === 'vb:06-2026-tt-btc:d:1:k:5'
   && resKhongSo.khung_shtt_bien_gioi?.tham_chieu_doi_ung_dau_xuat_khau?.lop_du_lieu === 'BO_TRO'
   && resKhongSo.khung_shtt_bien_gioi?.tham_chieu_doi_ung_dau_xuat_khau?.danh_sach?.some((x) => x.so_van_ban_tham_chieu === '国知发保字〔2026〕30号'));
 
-t('9. Tôn trọng tai_ngay (2025-06-01 loại 06/2026/TT-BTC & CNIPA-GACC 2026 khỏi khung SHTT) & truy vấn ngoài SHTT không gắn khung',
+t('9. Tôn trọng tai_ngay (2025-06-01 loại 06/2026/TT-BTC & CNIPA-GACC 2026 khỏi mọi khối SHTT) & truy vấn ngoài SHTT không gắn khung',
   resTruocTt06.khung_shtt_bien_gioi?.quy_trinh_nghiep_vu?.every((p) => !String(p.id_dieu).startsWith('vb:06-2026-tt-btc:'))
   && resTruocTt06.khung_shtt_bien_gioi?.quy_trinh_nghiep_vu?.length >= 1
+  && !resTruocTt06.khung_shtt_bien_gioi?.phan_biet_nhap_khau_song_song_va_hang_gia_mao?.hang_nhai_gia_mao_nhan_hieu
+  && !resTruocTt06.khung_shtt_bien_gioi?.phan_biet_nhap_khau_song_song_va_hang_gia_mao?.nhap_khau_song_song_va_thieu_uy_quyen?.can_cu_tiep_tuc_thong_quan
   && !resTruocTt06.khung_shtt_bien_gioi?.tham_chieu_doi_ung_dau_xuat_khau
   && !resPhiShtt.khung_shtt_bien_gioi);
 
