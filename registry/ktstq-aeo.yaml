@@ -156,24 +156,24 @@ doanh_nghiep_uu_tien_aeo:
       hieu_luc_tu: '2015-01-01'
     - so_hieu: 167/2025/NĐ-CP
       id_dieu: vb:167-2025-nd-cp:d:1:k:5
-      vai_tro: DIEU_KIEN_AEO_SUA_DOI_TU_15_08_2025
-      hieu_luc_tu: '2025-08-15'
+      vai_tro: DIEU_KIEN_AEO_SUA_DOI_TU_01_07_2025
+      hieu_luc_tu: '2025-07-01'
     - so_hieu: 167/2025/NĐ-CP
       id_dieu: vb:167-2025-nd-cp:d:1:k:6
       vai_tro: HO_SO_CONG_NHAN_GIA_HAN_TAM_DINH_CHI_AEO
-      hieu_luc_tu: '2025-08-15'
+      hieu_luc_tu: '2025-07-01'
     - so_hieu: 167/2025/NĐ-CP
       id_dieu: vb:167-2025-nd-cp:d:1:k:7
       vai_tro: QUAN_LY_DOANH_NGHIEP_UU_TIEN
       hieu_luc_tu: '2025-08-15'
     - so_hieu: 08/2015/NĐ-CP
       id_dieu: vb:08-2015-nd-cp:d:11
-      vai_tro: CONG_NHAN_AEO_TRUOC_15_08_2025
+      vai_tro: CONG_NHAN_AEO_TRUOC_01_07_2025
       hieu_luc_tu: '2015-03-15'
-      het_hieu_luc_tu: '2025-08-15'
+      het_hieu_luc_tu: '2025-07-01'
     - so_hieu: 121/2025/TT-BTC
-      id_dieu: vb:121-2025-tt-btc:d:1:k:65
-      vai_tro: QUY_TRINH_GIA_HAN_TAM_DINH_CHI_TU_01_02_2026
+      id_dieu: vb:121-2025-tt-btc:d:2
+      vai_tro: BAI_BO_TT72_VA_TT07_TU_01_02_2026_VA_MAU_BIEU_AEO
       hieu_luc_tu: '2026-02-01'
     - so_hieu: 72/2015/TT-BTC
       vai_tro: THONG_TU_AEO_TRUOC_01_02_2026
@@ -181,7 +181,7 @@ doanh_nghiep_uu_tien_aeo:
       het_hieu_luc_tu: '2026-02-01'
     - so_hieu: 07/2019/TT-BTC
       vai_tro: SUA_DOI_TT72_TRUOC_01_02_2026
-      hieu_luc_tu: '2019-03-15'
+      hieu_luc_tu: '2019-03-28'
       het_hieu_luc_tu: '2026-02-01'
 
   dac_quyen_noi_bat:

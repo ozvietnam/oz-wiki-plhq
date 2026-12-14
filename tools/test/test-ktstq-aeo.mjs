@@ -31,12 +31,24 @@ const loiYaml = kiemTraKtstqAeo(ktstqRaw, so, ROOT);
 t('Q4-Đ2.0: registry/ktstq-aeo.yaml đạt 0 lỗi kiemTraKtstqAeo trước sổ thật', loiYaml.length === 0, JSON.stringify(loiYaml));
 
 const ktstqBuilt = dungKtstqAeo(so, ROOT, '2026-12-14');
+const aeoTt07 = (ktstqBuilt.doanh_nghiep_uu_tien_aeo?.van_ban_khung || []).find((x) => x.so_hieu === '07/2019/TT-BTC');
+const aeoTt121 = (ktstqBuilt.doanh_nghiep_uu_tien_aeo?.van_ban_khung || []).find((x) => x.so_hieu === '121/2025/TT-BTC');
+const aeoMidJuly = traQuyDinhKtstqVaAeo({ tai_ngay: '2025-07-15', la_doanh_nghiep_aeo: true }, ktstqBuilt);
+const midJulyIds = new Set((aeoMidJuly.can_cu_phap_ly_tai_ngay?.van_ban_aeo || []).map((x) => x.id_dieu));
 t('Q4-Đ2.1: dungKtstqAeo sinh gói hợp lệ 1.10.0 kèm vân tay SHA-256 & 2 lớp LUAT/BO_TRO',
   ktstqBuilt.luoc_do_phien_ban === '1.10.0'
   && LUOC_DO_PHIEN_BAN === '1.10.0'
   && HEX64.test(ktstqBuilt.van || '')
   && ktstqBuilt.lop_du_lieu_khoi?.kiem_tra_sau_thong_quan_va_luu_ho_so === 'LUAT'
-  && ktstqBuilt.lop_du_lieu_khoi?.quy_trinh_nghiep_vu_tham_khao === 'BO_TRO');
+  && ktstqBuilt.lop_du_lieu_khoi?.quy_trinh_nghiep_vu_tham_khao === 'BO_TRO'
+  && aeoTt07?.hieu_luc_tu === '2019-03-28'
+  && aeoTt121?.id_dieu === 'vb:121-2025-tt-btc:d:2');
+
+t('Q4-Đ2.2: Lưỡng thời biên 2025-07-15 — 167/2025 Đ.1 k.5, k.6 đã hiệu lực từ 01/07/2025 (bỏ 08/2015 Đ.11), k.7 chờ 15/08/2025',
+  midJulyIds.has('vb:167-2025-nd-cp:d:1:k:5')
+  && midJulyIds.has('vb:167-2025-nd-cp:d:1:k:6')
+  && !midJulyIds.has('vb:08-2015-nd-cp:d:11')
+  && !midJulyIds.has('vb:167-2025-nd-cp:d:1:k:7'));
 
 const store = await taoKhoTraCuu({ root: ROOT });
 const server = taoMayChuMcp({ store });
