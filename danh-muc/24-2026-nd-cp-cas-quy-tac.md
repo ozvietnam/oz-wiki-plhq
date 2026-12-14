@@ -106,7 +106,7 @@ Theo kết quả đối chứng ở thẻ OZV-1594 và thực thi dọn ở th�
 
 - **PL I (nguồn Công báo số 77): 39 dòng (STT 1–39, gồm 38 dòng có CAS + 1 dòng không-CAS) — HOÀN TẤT** (lượt OZV-1663; đã dọn bỏ 35 dòng nạp tạm lượt OZV-1579).
 - **PL II mục 1 (nguồn Công báo số 77): 793 dòng (STT 1–786, gồm 790 dòng có CAS + 3 dòng không-CAS) — HOÀN TẤT** (lượt OZV-1594).
-- **PL III nhóm 1–2 (nguồn Công báo số 77): 269 dòng (gồm 268 dòng có CAS + 1 dòng không-CAS) — HOÀN TẤT** (lượt OZV-1584).
+- **PL III nhóm 1–2 (nguồn Công báo số 77): 269 dòng (gồm 269 dòng có CAS + 0 dòng không-CAS) — HOÀN TẤT** (lượt OZV-1584; tổng toàn bảng: 1.363 dòng có CAS + 14 dòng không-CAS = 1.377 dòng).
 - **PL IV Bảng A (nguồn Công báo số 77): 276 dòng (STT 1–271, gồm 266 dòng có CAS + 10 dòng không-CAS) — HOÀN TẤT** (lượt OZV-1584).
 - Bảng B PL IV (phân loại GHS) và các phần thân Nghị định 1–12: không thuộc phạm vi bảng CAS.
 
@@ -115,5 +115,5 @@ Theo kết quả đối chứng ở thẻ OZV-1594 và thực thi dọn ở th�
 - **7429-90-5 (Bột nhôm / Aluminium powder):** CÓ — **PL II mục 1, STT 21** (bản Công báo số 77).
 - **103-79-7 (Phenylacetone / P2P):** CÓ — **PL III nhóm 1, mục A** (tiền chất công nghiệp).
 - **7732-18-5 (Nước):** KHÔNG có trong cả 4 phụ lục (đúng kỳ vọng — chất không thuộc danh mục).
-- **64742-94-5 (Solvent naphtha):** **KHÔNG có trong toàn văn 4 phụ lục NĐ 24/2026/NĐ-CP** (0/1.362 dòng CAS toàn bảng Công báo số 77).
+- **64742-94-5 (Solvent naphtha):** **KHÔNG có trong toàn văn 4 phụ lục NĐ 24/2026/NĐ-CP** (0/1.363 dòng CAS toàn bảng Công báo số 77; gồm cả 3 mã lỗi in gốc Công báo số 77 đã khóa trong `CAS_LOI_IN_NGUON_A`).
 - **1330-20-7 (Xylene / Xylen):** CÓ — **PL I STT 39** (`Xylene` / `Xylen`, `C8H10`, hoá chất cơ bản thuộc lĩnh vực công nghiệp hoá chất trọng điểm); **KHÔNG có trong PL II, PL III, PL IV**.
