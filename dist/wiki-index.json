@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-14).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 832,
+ "tong": 839,
  "trang": [
   {
    "slug": "dong-bo-quan-diem-phan-loai",
@@ -23555,6 +23555,58 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "149-2025-qh15",
+   "duong_dan": "wiki/sources/149-2025-qh15.md",
+   "loai_trang": "sources",
+   "tieu_de": "149/2025/QH15 — Luật sửa đổi, bổ sung một số điều của Luật Thuế giá trị gia tăng",
+   "created": "2026-12-14",
+   "updated": "2026-12-14",
+   "tags": [
+    "luat",
+    "qh",
+    "thue-gtgt",
+    "thue-xnk",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "149/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat149.signed.pdf"
+    },
+    {
+     "so_hieu": "48/2024/QH15",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [
+      "149/2025/QH15"
+     ],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat48.pdf"
+    },
+    {
+     "so_hieu": "90/2025/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214558"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "15-2010-tt-bct",
    "duong_dan": "wiki/sources/15-2010-tt-bct.md",
    "loai_trang": "sources",
@@ -28301,6 +28353,36 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "19-2023-qh15",
+   "duong_dan": "wiki/sources/19-2023-qh15.md",
+   "loai_trang": "sources",
+   "tieu_de": "19/2023/QH15 — Luật Bảo vệ quyền lợi người tiêu dùng (trách nhiệm hàng hóa khuyết tật & TMĐT)",
+   "created": "2026-12-14",
+   "updated": "2026-12-14",
+   "tags": [
+    "luat",
+    "qh",
+    "quan-ly-ngoai-thuong",
+    "nhan-hang-hoa",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "19/2023/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/7/luat19_2023.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "19-2024-tt-byt",
    "duong_dan": "wiki/sources/19-2024-tt-byt.md",
    "loai_trang": "sources",
@@ -28932,6 +29014,36 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "193-2025-nd-cp",
+   "duong_dan": "wiki/sources/193-2025-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "193/2025/NĐ-CP — Quy định chi tiết Luật Địa chất và khoáng sản (danh mục & quản lý khoáng sản)",
+   "created": "2026-12-14",
+   "updated": "2026-12-14",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "quan-ly-ngoai-thuong",
+    "khoang-san",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "193/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-02",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/7/45461/57487-1-2025929-930193-2025-nd-cp.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "195-2013-nd-cp",
    "duong_dan": "wiki/sources/195-2013-nd-cp.md",
    "loai_trang": "sources",
@@ -29385,6 +29497,36 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2019-tt-bct-30427.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "20-2023-qh15",
+   "duong_dan": "wiki/sources/20-2023-qh15.md",
+   "loai_trang": "sources",
+   "tieu_de": "20/2023/QH15 — Luật Giao dịch điện tử (giá trị pháp lý chứng từ, hợp đồng & chữ ký điện tử)",
+   "created": "2026-12-14",
+   "updated": "2026-12-14",
+   "tags": [
+    "luat",
+    "qh",
+    "hai-quan-dien-tu",
+    "chung-tu-so",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "20/2023/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/8/luat20-2023-qh15..pdf"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -38343,6 +38485,36 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=214390"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "320-2025-nd-cp",
+   "duong_dan": "wiki/sources/320-2025-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "320/2025/NĐ-CP — Quy định chi tiết Luật Thuế thu nhập doanh nghiệp (chứng từ thanh toán 05 triệu đ)",
+   "created": "2026-12-14",
+   "updated": "2026-12-14",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "thue-tndn",
+    "chung-tu-thanh-toan",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "320/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-12-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-320-2025-nd-cp-46841.htm"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -47638,6 +47810,46 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "55-2024-nd-cp",
+   "duong_dan": "wiki/sources/55-2024-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "55/2024/NĐ-CP — Nghị định quy định chi tiết Luật Bảo vệ quyền lợi người tiêu dùng 19/2023/QH15",
+   "created": "2026-12-14",
+   "updated": "2026-12-14",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "quan-ly-ngoai-thuong",
+    "thu-hoi-san-pham",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "55/2024/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/5/41942/50266-1-2024687-68855-2024-nd-cp.pdf"
+    },
+    {
+     "so_hieu": "19/2023/QH15",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2024-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/7/luat19_2023.pdf"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "55-2024-qh15",
    "duong_dan": "wiki/sources/55-2024-qh15.md",
    "loai_trang": "sources",
@@ -47843,6 +48055,56 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?docid=219685&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "56-2023-nd-cp",
+   "duong_dan": "wiki/sources/56-2023-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "56/2023/NĐ-CP — Sửa đổi NĐ 96/2016 (ANTT), NĐ 99/2016 (con dấu) và NĐ 137/2020 (pháo)",
+   "created": "2026-12-14",
+   "updated": "2026-12-14",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "bca",
+    "giay-phep",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 6,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "56/2023/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2023-08-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/7/56-cp.signed.pdf"
+    },
+    {
+     "so_hieu": "96/2016/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2016-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/08/96-nd.signed.pdf"
+    },
+    {
+     "so_hieu": "137/2020/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2021-01-11",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-137-2020-nd-cp-32573/33527.htm"
     }
    ],
    "canh_bao_hieu_luc": false

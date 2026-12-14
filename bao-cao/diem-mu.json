@@ -1,6 +1,6 @@
 {
   "ngay": "2026-12-14",
-  "tong": 3104,
+  "tong": 3089,
   "diem": [
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
@@ -3189,15 +3189,6 @@
       "trongSo": 0
     },
     {
-      "ma": "DAN_CHIEU_VB_HET_HIEU_LUC",
-      "muc": "Vừa",
-      "tieuDe": "1310/TCHQ-TXNK còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (59/2018/NĐ-CP)",
-      "muc_tieu": "1310/TCHQ-TXNK",
-      "viec": "Đối chiếu hiệu lực áp dụng của 1310/TCHQ-TXNK: quan_he.huong_dan đang dẫn 59/2018/NĐ-CP (thay/bãi bởi 167/2025/NĐ-CP). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/1310-tchq-txnk-2023.yaml.",
-      "luong": "hieu-luc",
-      "trongSo": 0
-    },
-    {
       "ma": "CO_QUAN_DA_SAP_NHAP",
       "muc": "Thấp",
       "tieuDe": "1310/TCHQ-TXNK (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ",
@@ -3366,15 +3357,6 @@
       "muc_tieu": "1325/TB-TCHQ/2018",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "DAN_CHIEU_VB_HET_HIEU_LUC",
-      "muc": "Vừa",
-      "tieuDe": "13251/CHQ-NVTHQ còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (69/2018/NĐ-CP)",
-      "muc_tieu": "13251/CHQ-NVTHQ",
-      "viec": "Đối chiếu hiệu lực áp dụng của 13251/CHQ-NVTHQ: quan_he.huong_dan đang dẫn 69/2018/NĐ-CP (thay/bãi bởi 292/2026/NĐ-CP). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/13251-chq-nvthq-2026.yaml.",
-      "luong": "hieu-luc",
       "trongSo": 0
     },
     {
@@ -3711,24 +3693,6 @@
       "trongSo": 0
     },
     {
-      "ma": "DAN_CHIEU_VB_HET_HIEU_LUC",
-      "muc": "Vừa",
-      "tieuDe": "1391/CHQ-NVTHQ còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (59/2018/NĐ-CP)",
-      "muc_tieu": "1391/CHQ-NVTHQ",
-      "viec": "Đối chiếu hiệu lực áp dụng của 1391/CHQ-NVTHQ: quan_he.huong_dan đang dẫn 59/2018/NĐ-CP (thay/bãi bởi 167/2025/NĐ-CP). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/1391-chq-nvthq-2025.yaml.",
-      "luong": "hieu-luc",
-      "trongSo": 0
-    },
-    {
-      "ma": "DAN_CHIEU_VB_HET_HIEU_LUC",
-      "muc": "Vừa",
-      "tieuDe": "1392/CHQ-NVTHQ còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (14/2015/TT-BTC, 17/2021/TT-BTC)",
-      "muc_tieu": "1392/CHQ-NVTHQ",
-      "viec": "Đối chiếu hiệu lực áp dụng của 1392/CHQ-NVTHQ: quan_he.huong_dan đang dẫn 14/2015/TT-BTC (thay/bãi bởi 85/2026/TT-BTC); 17/2021/TT-BTC (thay/bãi bởi 85/2026/TT-BTC). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/1392-chq-nvthq-2025.yaml.",
-      "luong": "hieu-luc",
-      "trongSo": 0
-    },
-    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "14/TB-TCHQ/2021: TB-TCHQ chưa có nguồn chính thống",
@@ -3906,15 +3870,6 @@
       "muc_tieu": "1462/TB-TCHQ/2018",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
-      "muc": "Vừa",
-      "tieuDe": "149/2025/QH15: văn bản nền tảng chưa có trang wiki/sources/149-2025-qh15.md",
-      "muc_tieu": "149/2025/QH15",
-      "viec": "Đã có toàn văn (raw/download/datafiles.chinhphu.vn/149-2025-qh15.pdf,raw/ocr/149-2025-qh15.ocr.txt) nhưng chưa có wiki/sources/149-2025-qh15.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
-      "luong": "doc-hieu",
       "trongSo": 0
     },
     {
@@ -5250,15 +5205,6 @@
       "trongSo": 0
     },
     {
-      "ma": "DAN_CHIEU_VB_HET_HIEU_LUC",
-      "muc": "Vừa",
-      "tieuDe": "18/2024/TT-BCT còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (69/2018/NĐ-CP)",
-      "muc_tieu": "18/2024/TT-BCT",
-      "viec": "Đối chiếu hiệu lực áp dụng của 18/2024/TT-BCT: quan_he.huong_dan đang dẫn 69/2018/NĐ-CP (thay/bãi bởi 292/2026/NĐ-CP). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/18-2024-tt-bct.yaml.",
-      "luong": "hieu-luc",
-      "trongSo": 0
-    },
-    {
       "ma": "CO_QUAN_DA_SAP_NHAP",
       "muc": "Thấp",
       "tieuDe": "18/2024/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT",
@@ -6114,15 +6060,6 @@
       "trongSo": 0
     },
     {
-      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
-      "muc": "Vừa",
-      "tieuDe": "19/2023/QH15: văn bản nền tảng chưa có trang wiki/sources/19-2023-qh15.md",
-      "muc_tieu": "19/2023/QH15",
-      "viec": "Đã có toàn văn (raw/download/datafiles.chinhphu.vn/19-2023-qh15.pdf) nhưng chưa có wiki/sources/19-2023-qh15.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
-      "luong": "doc-hieu",
-      "trongSo": 0
-    },
-    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "1900/TB-TCHQ/2018: TB-TCHQ chưa có nguồn chính thống",
@@ -6609,15 +6546,6 @@
       "trongSo": 0
     },
     {
-      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
-      "muc": "Vừa",
-      "tieuDe": "193/2025/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/193-2025-nd-cp.md",
-      "muc_tieu": "193/2025/NĐ-CP",
-      "viec": "Đã có toàn văn (raw/download/congbaocdn.chinhphu.vn/193-2025-nd-cp.pdf,raw/download/congbaocdn.chinhphu.vn/57490-1-2025931-932193-2025-nd-cp.pdf,raw/download/congbaocdn.chinhphu.vn/57493-1-2025933-934193-2025-nd-cp.pdf) nhưng chưa có wiki/sources/193-2025-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
-      "luong": "doc-hieu",
-      "trongSo": 0
-    },
-    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "1930/TB-TCHQ/2020: TB-TCHQ chưa có nguồn chính thống",
@@ -6705,15 +6633,6 @@
       "muc_tieu": "1952/TB-TCHQ/2020",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "DAN_CHIEU_VB_HET_HIEU_LUC",
-      "muc": "Vừa",
-      "tieuDe": "19525/CHQ-NVTHQ còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (14/2015/TT-BTC, 17/2021/TT-BTC)",
-      "muc_tieu": "19525/CHQ-NVTHQ",
-      "viec": "Đối chiếu hiệu lực áp dụng của 19525/CHQ-NVTHQ: quan_he.huong_dan đang dẫn 14/2015/TT-BTC (thay/bãi bởi 85/2026/TT-BTC); 17/2021/TT-BTC (thay/bãi bởi 85/2026/TT-BTC). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/19525-chq-nvthq-2026.yaml.",
-      "luong": "hieu-luc",
       "trongSo": 0
     },
     {
@@ -7344,24 +7263,6 @@
       "muc_tieu": "1995/TB-TCHQ/2019",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "DAN_CHIEU_VB_HET_HIEU_LUC",
-      "muc": "Vừa",
-      "tieuDe": "20/2022/TT-BCT còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (14/2017/QH14)",
-      "muc_tieu": "20/2022/TT-BCT",
-      "viec": "Đối chiếu hiệu lực áp dụng của 20/2022/TT-BCT: quan_he.huong_dan đang dẫn 14/2017/QH14 (HET_HIEU_LUC). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/20-2022-tt-bct.yaml.",
-      "luong": "hieu-luc",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
-      "muc": "Vừa",
-      "tieuDe": "20/2023/QH15: văn bản nền tảng chưa có trang wiki/sources/20-2023-qh15.md",
-      "muc_tieu": "20/2023/QH15",
-      "viec": "Đã có toàn văn (raw/download/datafiles.chinhphu.vn/20-2023-qh15.pdf) nhưng chưa có wiki/sources/20-2023-qh15.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
-      "luong": "doc-hieu",
       "trongSo": 0
     },
     {
@@ -12852,15 +12753,6 @@
       "muc_tieu": "3195/TB-TCHQ/2019",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
-      "muc": "Vừa",
-      "tieuDe": "320/2025/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/320-2025-nd-cp.md",
-      "muc_tieu": "320/2025/NĐ-CP",
-      "viec": "Đã có toàn văn (raw/download/congbaocdn.chinhphu.vn/320-2025-nd-cp.pdf) nhưng chưa có wiki/sources/320-2025-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
-      "luong": "doc-hieu",
       "trongSo": 0
     },
     {
@@ -19047,15 +18939,6 @@
       "trongSo": 0
     },
     {
-      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
-      "muc": "Vừa",
-      "tieuDe": "55/2024/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/55-2024-nd-cp.md",
-      "muc_tieu": "55/2024/NĐ-CP",
-      "viec": "Đã có toàn văn (raw/download/congbaocdn.chinhphu.vn/55-2024-nd-cp.pdf) nhưng chưa có wiki/sources/55-2024-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
-      "luong": "doc-hieu",
-      "trongSo": 0
-    },
-    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "552/TB-TCHQ/2019: TB-TCHQ chưa có nguồn chính thống",
@@ -19269,15 +19152,6 @@
       "muc_tieu": "5586/TB-TCHQ/2021",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
-      "muc": "Vừa",
-      "tieuDe": "56/2023/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/56-2023-nd-cp.md",
-      "muc_tieu": "56/2023/NĐ-CP",
-      "viec": "Đã có toàn văn (raw/download/datafiles.chinhphu.vn/56-2023-nd-cp.pdf,raw/ocr/56-2023-nd-cp.ocr.txt) nhưng chưa có wiki/sources/56-2023-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
-      "luong": "doc-hieu",
       "trongSo": 0
     },
     {
@@ -25371,15 +25245,6 @@
       "muc_tieu": "898/TB-TCHQ/2019",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "DAN_CHIEU_VB_HET_HIEU_LUC",
-      "muc": "Vừa",
-      "tieuDe": "8997/CHQ-NVTHQ còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (14/2015/TT-BTC, 17/2021/TT-BTC)",
-      "muc_tieu": "8997/CHQ-NVTHQ",
-      "viec": "Đối chiếu hiệu lực áp dụng của 8997/CHQ-NVTHQ: quan_he.huong_dan đang dẫn 14/2015/TT-BTC (thay/bãi bởi 85/2026/TT-BTC); 17/2021/TT-BTC (thay/bãi bởi 85/2026/TT-BTC). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/8997-chq-nvthq-2026.yaml.",
-      "luong": "hieu-luc",
       "trongSo": 0
     },
     {
