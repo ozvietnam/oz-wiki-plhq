@@ -101,6 +101,17 @@ export function kiemTraShttBienGioi(doc, so, root = ROOT) {
     for (const [i, ct] of (gs.che_tai_vi_pham_shtt || []).entries()) {
       checkVbVaDieu(ct?.so_hieu, ct?.id_dieu, `che_tai_vi_pham_shtt[${i}]`);
     }
+    const pb = gs.phan_biet_nhap_khau_song_song_va_hang_gia_mao;
+    if (pb && typeof pb === 'object') {
+      for (const [kPb, itemPb] of Object.entries(pb)) {
+        if (!itemPb || typeof itemPb !== 'object') continue;
+        for (const fId of ['id_dieu', 'can_cu_tiep_tuc_thong_quan', 'can_cu_xu_phat']) {
+          if (itemPb[fId] && !clauseIds.has(itemPb[fId])) {
+            loi.push(`phan_biet_nhap_khau_song_song_va_hang_gia_mao.${kPb}.${fId} "${itemPb[fId]}" không tồn tại`);
+          }
+        }
+      }
+    }
   }
 
   const gn = doc.ghi_nhan_hang_hoa_nhap_khau_va_xuat_xu;
@@ -147,6 +158,9 @@ export function dungShttBienGioi(so, root = ROOT, today = homNay()) {
       id_dieu: c.id_dieu || null,
       noi_dung: c.noi_dung || '',
     })),
+    ...(gs.phan_biet_nhap_khau_song_song_va_hang_gia_mao
+      ? { phan_biet_nhap_khau_song_song_va_hang_gia_mao: gs.phan_biet_nhap_khau_song_song_va_hang_gia_mao }
+      : {}),
   };
 
   const ghiNhan = {
@@ -159,11 +173,20 @@ export function dungShttBienGioi(so, root = ROOT, today = homNay()) {
     chuyen_tiep_nhan_cu: gn.chuyen_tiep_nhan_cu || null,
   };
 
+  const thamChieuDoiUng = raw.tham_chieu_doi_ung_dau_xuat_khau
+    ? { ...raw.tham_chieu_doi_ung_dau_xuat_khau, lop_du_lieu: LOP_DU_LIEU.BO_TRO }
+    : null;
+
   const payloadKhongVan = {
     luoc_do_phien_ban: LUOC_DO_PHIEN_BAN,
     chuan_shtt_bien_gioi: CHUAN_SHTT_BIEN_GIOI,
     ngay_dung: today,
     lop_du_lieu: LOP_DU_LIEU.LUAT,
+    lop_du_lieu_khoi: {
+      giam_sat_va_tam_dung_thong_quan_shtt: LOP_DU_LIEU.LUAT,
+      ghi_nhan_hang_hoa_nhap_khau_va_xuat_xu: LOP_DU_LIEU.LUAT,
+      ...(thamChieuDoiUng ? { tham_chieu_doi_ung_dau_xuat_khau: LOP_DU_LIEU.BO_TRO } : {}),
+    },
     doi_tac_tieu_thu: ['oz-shtt', 'erp-xnk', 'ozplugin'],
     ghi_nguon: GIAY_PHEP,
     mien_tru: MIEN_TRU,
@@ -174,6 +197,7 @@ export function dungShttBienGioi(so, root = ROOT, today = homNay()) {
     },
     giam_sat_va_tam_dung_thong_quan_shtt: giamSat,
     ghi_nhan_hang_hoa_nhap_khau_va_xuat_xu: ghiNhan,
+    ...(thamChieuDoiUng ? { tham_chieu_doi_ung_dau_xuat_khau: thamChieuDoiUng } : {}),
   };
 
   return {

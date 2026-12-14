@@ -76,6 +76,15 @@ giam_sat_va_tam_dung_thong_quan_shtt:
     - so_hieu: 98/2020/NĐ-CP
       id_dieu: vb:98-2020-nd-cp:d:3
       noi_dung: Chế tài xử phạt hoạt động thương mại, sản xuất, buôn bán hàng giả (là căn cứ tham chiếu khái niệm hàng giả tại Điều 1 khoản 1 Thông tư 06/2026/TT-BTC).
+  phan_biet_nhap_khau_song_song_va_hang_gia_mao:
+    nhap_khau_song_song_va_thieu_uy_quyen:
+      id_dieu: vb:50-2005-qh11:d:125
+      can_cu_tiep_tuc_thong_quan: vb:06-2026-tt-btc:d:1:k:5
+      noi_dung: Nhập khẩu hàng hóa chính hãng do chính chủ sở hữu nhãn hiệu hoặc người được phép đưa ra thị trường nước ngoài (nhập khẩu song song theo khoản 2 Điều 125 Luật SHTT 50/2005/QH11) không phải hành vi xâm phạm quyền đối với nhãn hiệu. Khi chủ thể quyền đã nộp đơn kiểm tra giám sát hải quan mà lô hàng thiếu giấy ủy quyền và bị nghi vấn hoặc tạm dừng, nếu kết quả kiểm tra của cơ quan hải quan (đối chiếu hợp đồng, hóa đơn thương mại, chứng từ truy xuất nguồn gốc hàng chính hãng) xác định không có vi phạm thì Chi cục/Đội trưởng Hải quan quyết định tiếp tục làm thủ tục hải quan theo Điều 11 Thông tư 13/2015/TT-BTC (được sửa đổi, bổ sung tại khoản 5 Điều 1 Thông tư 06/2026/TT-BTC).
+    hang_nhai_gia_mao_nhan_hieu:
+      id_dieu: vb:06-2026-tt-btc:d:1:k:4
+      can_cu_xu_phat: vb:99-2013-nd-cp:d:12
+      noi_dung: Hàng hóa gắn dấu hiệu trùng hoặc tương tự khó phân biệt với nhãn hiệu đang được bảo hộ mà không được phép của chủ sở hữu nhãn hiệu bị Đội trưởng Hải quan chủ động tạm dừng thông quan (thông báo trong 08 giờ làm việc theo Điều 10a TT 06/2026/TT-BTC) và xử phạt theo Điều 2, Điều 12 NĐ 99/2013/NĐ-CP (sửa đổi bởi NĐ 46/2024/NĐ-CP).
 
 ghi_nhan_hang_hoa_nhap_khau_va_xuat_xu:
   van_ban_hien_hanh: 37/2026/NĐ-CP
@@ -131,3 +140,14 @@ ghi_nhan_hang_hoa_nhap_khau_va_xuat_xu:
     thoi_han_nam: 2
     chi_tiet: Bao bì và nhãn in đúng quy định NĐ 43/2017/NĐ-CP và NĐ 111/2021/NĐ-CP đã sản xuất, in ấn trước 23/01/2026 được tiếp tục sử dụng không quá 02 năm kể từ 23/01/2026 (đến hết 22/01/2028) theo khoản 4 Điều 98 NĐ 37/2026/NĐ-CP.
     id_dieu: vb:37-2026-nd-cp:d:98:k:4
+
+tham_chieu_doi_ung_dau_xuat_khau:
+  lop_du_lieu: BO_TRO
+  ghi_chu_ranh_gioi: Tham chiếu thực tiễn phối hợp cửa khẩu nước xuất khẩu phục vụ cảnh báo rủi ro chuỗi cung ứng, không phải VBQPPL Việt Nam.
+  danh_sach:
+    - quoc_gia_iso2: CN
+      co_quan: Cục Sở hữu trí tuệ Quốc gia Trung Quốc (CNIPA) & Tổng cục Hải quan Trung Quốc (GACC)
+      so_van_ban_tham_chieu: '国知发保字〔2026〕30号'
+      ten: Ý kiến về tăng cường bảo hộ phối hợp sở hữu trí tuệ (国家知识产权局、海关总署关于强化知识产权协同保护的意见)
+      ngay_cong_bo: '2026-10-14'
+      tom_tat_van_hanh: CNIPA và GACC liên thông định kỳ dữ liệu đăng ký nhãn hiệu/sáng chế, nhãn hiệu nổi tiếng và hồ sơ đăng ký bảo hộ hải quan phục vụ kiểm hóa xuất nhập khẩu tại cửa khẩu Trung Quốc; doanh nghiệp nhập khẩu tuyến Trung–Việt cần rà soát quyền nhãn hiệu và ủy quyền xuất khẩu của nhà cung cấp ngay từ khâu xuất hàng.
