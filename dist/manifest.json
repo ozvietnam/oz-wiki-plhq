@@ -83,9 +83,14 @@
       "lop_du_lieu": "LUAT"
     },
     "shtt-bien-gioi.json": {
-      "sha256": "76f35d5751fdc1638a14f7913413a62f5f915ffe5adf4fe0595816106e34024c",
-      "bytes": 16046,
-      "lop_du_lieu": "LUAT"
+      "sha256": "15fa6c7912a487adaafc4b015e5ea946221565e1b8dd9c7fb2acdad6c4c582ed",
+      "bytes": 19163,
+      "lop_du_lieu": "LUAT",
+      "truong_lan": {
+        "giam_sat_va_tam_dung_thong_quan_shtt": "LUAT",
+        "ghi_nhan_hang_hoa_nhap_khau_va_xuat_xu": "LUAT",
+        "tham_chieu_doi_ung_dau_xuat_khau": "BO_TRO"
+      }
     },
     "thuc-the.json": {
       "sha256": "39cd0477572024be994c6171b3c503cfb90445034f508e651c47b8c3bfef3602",
@@ -103,8 +108,8 @@
       }
     },
     "bang-thay-doi.json": {
-      "sha256": "67ab8ced2d32e6fc09d307748d33546ad644e67d62f87188639e59ed30abec06",
-      "bytes": 49530,
+      "sha256": "ce2d339c2d4ceb93fe6cc12b04bf00bbbace40c3e8507428cee9787ba355a5b9",
+      "bytes": 1158,
       "lop_du_lieu": "LUAT"
     }
   }
