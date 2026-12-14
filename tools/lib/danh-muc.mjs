@@ -67,7 +67,9 @@ export function demLa(bt, maHs) {
   return n;
 }
 
-/** Đọc bảng ánh xạ mã AHTN cũ → EN2022 (registry/phien-ban-bieu-thue-mapping.yaml). null nếu chưa có. */
+const NGAY_YMD = /^\d{4}-\d{2}-\d{2}$/;
+
+/** Đọc bảng ánh xạ mã AHTN cũ → EN2022 & khung chuyển tiếp AHTN 2028 (registry/phien-ban-bieu-thue-mapping.yaml). null nếu chưa có. */
 export function docAnhXaAhtn(root = ROOT) {
   const p = join(root, 'registry', 'phien-ban-bieu-thue-mapping.yaml');
   if (!existsSync(p)) return null;
@@ -86,15 +88,37 @@ export function docAnhXaAhtn(root = ROOT) {
         mapping[maCu] = v;
       }
     }
+    let chuyenTiep2028 = null;
+    if (raw.chuyen_tiep_hs_2028 && typeof raw.chuyen_tiep_hs_2028 === 'object' && !Array.isArray(raw.chuyen_tiep_hs_2028)) {
+      const ct = raw.chuyen_tiep_hs_2028;
+      const map28 = {};
+      for (const [k, v] of Object.entries(ct.mapping_2022_2028 || {})) {
+        const ma22 = String(k).trim();
+        if (v && typeof v === 'object' && !Array.isArray(v)) {
+          const rawTarget = v.hs_2028;
+          const hs2028 = Array.isArray(rawTarget)
+            ? rawTarget.map((x) => String(x).trim())
+            : (rawTarget != null ? String(rawTarget).trim() : rawTarget);
+          map28[ma22] = { ...v, ...(hs2028 !== undefined ? { hs_2028: hs2028 } : {}) };
+        } else {
+          map28[ma22] = v;
+        }
+      }
+      chuyenTiep2028 = {
+        ...ct,
+        mapping_2022_2028: map28,
+      };
+    }
     return {
       thong_tin: raw.thong_tin && typeof raw.thong_tin === 'object' && !Array.isArray(raw.thong_tin) ? raw.thong_tin : {},
       phan_loai: raw.phan_loai && typeof raw.phan_loai === 'object' && !Array.isArray(raw.phan_loai) ? raw.phan_loai : {},
       mapping,
+      ...(chuyenTiep2028 ? { chuyen_tiep_hs_2028: chuyenTiep2028 } : {}),
     };
   } catch { return null; }
 }
 
-/** Kiểm tra lược đồ ánh xạ AHTN cũ → EN2022 và (tuỳ chọn) tồn tại hs_moi trong biểu thuế đối chiếu. */
+/** Kiểm tra lược đồ ánh xạ AHTN cũ → EN2022, khung chuyển tiếp HS 2028 và (tuỳ chọn) tồn tại hs_moi trong biểu thuế đối chiếu. */
 export function kiemAnhXaAhtn(anhXa, bt = null) {
   const loi = [];
   const mapping = anhXa?.mapping && typeof anhXa.mapping === 'object' && !Array.isArray(anhXa.mapping) ? anhXa.mapping : {};
@@ -111,6 +135,37 @@ export function kiemAnhXaAhtn(anhXa, bt = null) {
     }
     if (typeof info?.loai !== 'string' || !info.loai.trim()) {
       loi.push(`mapping["${maCu}"] thiếu loai (phải là chuỗi không rỗng)`);
+    }
+  }
+  const ct28 = anhXa?.chuyen_tiep_hs_2028;
+  if (ct28 != null) {
+    if (typeof ct28 !== 'object' || Array.isArray(ct28)) {
+      loi.push('chuyen_tiep_hs_2028 phải là object hợp lệ');
+    } else {
+      if (ct28.chuan_anh_xa !== 'hs-2028-migration@1') {
+        loi.push('chuyen_tiep_hs_2028.chuan_anh_xa phải là "hs-2028-migration@1"');
+      }
+      if (!NGAY_YMD.test(String(ct28.ngay_ap_dung_du_kien || ''))) {
+        loi.push('chuyen_tiep_hs_2028.ngay_ap_dung_du_kien phải có định dạng YYYY-MM-DD');
+      }
+      const m28 = ct28.mapping_2022_2028;
+      if (!m28 || typeof m28 !== 'object' || Array.isArray(m28)) {
+        loi.push('chuyen_tiep_hs_2028.mapping_2022_2028 phải là object');
+      } else {
+        for (const [ma22Raw, val] of Object.entries(m28)) {
+          const ma22 = String(ma22Raw);
+          if (!MA_HS.test(ma22)) {
+            loi.push(`chuyen_tiep_hs_2028.mapping_2022_2028["${ma22}"] khóa không phải mã HS 4/6/8 chữ số`);
+          }
+          const targets = Array.isArray(val?.hs_2028) ? val.hs_2028 : [val?.hs_2028];
+          if (!targets.length || targets.some((x) => typeof x !== 'string' || !MA_HS.test(x))) {
+            loi.push(`chuyen_tiep_hs_2028.mapping_2022_2028["${ma22}"] hs_2028 phải là mã HS 4/6/8 chữ số (hoặc mảng không rỗng)`);
+          }
+          if (typeof val?.loai !== 'string' || !val.loai.trim()) {
+            loi.push(`chuyen_tiep_hs_2028.mapping_2022_2028["${ma22}"] thiếu loai (vd: chuyen_1_1, tach_1_n, gop_n_1)`);
+          }
+        }
+      }
     }
   }
   return loi;
@@ -358,6 +413,7 @@ export function dungChiMucTheoMa(chiMuc, { bt = null, tienLe8 = null, tienLe4 = 
       ma: LOP_DU_LIEU.LUAT,
       canh_bao_ma: LOP_DU_LIEU.KY_THUAT,
       anh_xa_ahtn_cu: LOP_DU_LIEU.BO_TRO,
+      ...(anhXaAhtn?.chuyen_tiep_hs_2028 ? { chuyen_tiep_hs_2028: LOP_DU_LIEU.BO_TRO } : {}),
       tien_le_tb_tchq: LOP_DU_LIEU.TIEN_LE,
     },
     giay_phep: chiMuc.giay_phep,
@@ -402,6 +458,21 @@ export function dungChiMucTheoMa(chiMuc, { bt = null, tienLe8 = null, tienLe4 = 
         mapping: anhXaMap,
       };
     }
+  }
+  if (anhXaAhtn?.chuyen_tiep_hs_2028) {
+    const ct28 = anhXaAhtn.chuyen_tiep_hs_2028;
+    const m28 = ct28.mapping_2022_2028 && typeof ct28.mapping_2022_2028 === 'object' ? ct28.mapping_2022_2028 : {};
+    out.chuyen_tiep_hs_2028 = {
+      lop_du_lieu: LOP_DU_LIEU.BO_TRO,
+      chuan_anh_xa: ct28.chuan_anh_xa || 'hs-2028-migration@1',
+      trang_thai: ct28.trang_thai || 'SAN_SANG_KHUNG_CHO_CONG_BO_AHTN_2028',
+      phien_ban_nguon: ct28.phien_ban_nguon || 'AHTN_2022',
+      phien_ban_dich: ct28.phien_ban_dich || 'AHTN_2028',
+      ngay_ap_dung_du_kien: ct28.ngay_ap_dung_du_kien || '2028-01-01',
+      tong_anh_xa_2028: Object.keys(m28).length,
+      ghi_chu_ranh_gioi: ct28.ghi_chu_ranh_gioi || null,
+      mapping_2022_2028: m28,
+    };
   }
   if (tienLe8 || tienLe4) {
     out.tien_le_tb_tchq = {

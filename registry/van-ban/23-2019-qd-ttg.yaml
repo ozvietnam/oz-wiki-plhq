@@ -29,4 +29,10 @@ xac_minh:
   ngay: '2026-10-04'
   boi: claude-code@ozvietnam
 ghi_chu: 'Bị 31/2026/QĐ-TTg thay thế từ 2026-08-14. Điều 5 khoản 1 QĐ 31/2026: hàng thuộc danh mục cũ nhưng không thuộc danh mục mới, đã đăng ký tờ khai trước 14-08-2026, tiếp tục làm thủ tục tại hải quan cửa khẩu. Biểu thuế hs-code-api còn dẫn văn bản này ở nhiều mã — cần chuyển sang 31/2026/QĐ-TTg. Nhập từ hs-code-api data/legal-docs.json (văn bản được dẫn trong cột chính sách của biểu thuế, 749 mã HS). Tiêu đề đã đối chiếu (vanban.chinhphu.vn).'
+tu_khoa:
+  - danh mục hàng hóa nhập khẩu phải làm thủ tục hải quan tại cửa khẩu nhập
+  - làm thủ tục tại cửa khẩu nhập
+  - chi cục hải quan ngoài cửa khẩu
+  - kiểm tra sau thông quan tờ khai trước 14/08/2026
+  - quyết định 23/2019 của Thủ tướng Chính phủ
 toan_van: raw/download/datafiles.chinhphu.vn/23-2019-qd-ttg.pdf

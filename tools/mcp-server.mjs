@@ -13,6 +13,7 @@ import { dungThuTucChuyenNganh, locThuTucTheoSoHieuVaNgay } from './lib/thu-tuc-
 import { dungXuatXuFta, chuanHoaNuocXuatXu, taoXuatXuFtaTheoNuoc } from './lib/xuat-xu-fta.mjs';
 import { dungBienGioiVanChuyen } from './lib/bien-gioi-van-chuyen.mjs';
 import { dungShttBienGioi } from './lib/shtt-bien-gioi.mjs';
+import { dungKtstqAeo } from './lib/ktstq-aeo.mjs';
 import { CHUAN_HO_SO_TUAN_THU, lapHoSoTuanThu, dinhDangHoSoTuanThuMarkdown } from './lib/ho-so-tuan-thu.mjs';
 import { docBanChupDist, dungBangThayDoi, locBangThayDoi, dinhDangMarkdownBangThayDoi } from './lib/bang-thay-doi.mjs';
 import {
@@ -426,6 +427,18 @@ export function TAO_DANH_SACH_CONG_CU() {
             type: 'boolean',
             description: 'Bật lưu ý kiểm tra SHTT cho kênh thương mại điện tử qua biên giới (Điều 14a).',
           },
+          che_do_hau_kiem: {
+            type: 'boolean',
+            description: 'Bật chế độ hậu kiểm 5 năm (KTSTQ): checklist lưu hồ sơ, cửa sổ khai bổ sung 60 ngày, thang phạt NĐ 169/2026 & NĐ 128/2020, rà văn bản đổi trạng thái sau tờ khai.',
+          },
+          la_doanh_nghiep_aeo: {
+            type: 'boolean',
+            description: 'Đánh dấu doanh nghiệp ưu tiên AEO khi bật che_do_hau_kiem.',
+          },
+          ngay_kiem_tra: {
+            type: 'string',
+            description: 'Ngày thực hiện kiểm tra hậu kiểm YYYY-MM-DD (tùy chọn, mặc định hôm nay).',
+          },
           limit: {
             type: 'integer',
             minimum: 1,
@@ -440,7 +453,7 @@ export function TAO_DANH_SACH_CONG_CU() {
   ];
 }
 
-/** Danh sách 5 tài nguyên MCP chỉ đọc. */
+/** Danh sách 6 tài nguyên MCP chỉ đọc. */
 export function TAO_DANH_SACH_TAI_NGUYEN() {
   return [
     {
@@ -469,6 +482,13 @@ export function TAO_DANH_SACH_TAI_NGUYEN() {
       name: 'Chuyên đề cửa khẩu bắt buộc, vận chuyển & SHTT/nhãn tại biên giới',
       description:
         'Gói chuẩn bien-gioi-van-chuyen@1 (QĐ 31/2026/QĐ-TTg, TT 33/2025/TT-BCT, OLA/quá cảnh) và shtt-bien-gioi@1 (SHTT biên giới & nhãn phụ tiếng Việt NĐ 37/2026/NĐ-CP).',
+      mimeType: 'application/json',
+    },
+    {
+      uri: 'plhq://danh-muc/ktstq-aeo',
+      name: 'Chuyên đề Kiểm tra sau thông quan 5 năm & Doanh nghiệp ưu tiên AEO (ktstq-aeo@1)',
+      description:
+        'Gói chuẩn ktstq-aeo@1: 6 nhóm chứng từ lưu 5 năm, 2 quy trình KTSTQ, cửa sổ khai bổ sung 60 ngày, thang chế tài NĐ 169/2026 & NĐ 128/2020, chế độ ưu tiên AEO (Luật 54/2014 & Luật 90/2025).',
       mimeType: 'application/json',
     },
     {
@@ -713,6 +733,21 @@ function dinhDangHoiPhapLuat(res) {
     }
   }
 
+  const khungKtstq = res?.khung_ktstq_aeo;
+  if (khungKtstq) {
+    lines.push('', `### Khung Kiểm tra sau thông quan 5 năm & AEO (${khungKtstq.chuan_ktstq_aeo || 'ktstq-aeo@1'})`);
+    lines.push(`- Thời hiệu: **${khungKtstq.trang_thai_thoi_hieu}**`);
+    lines.push(`- Nhóm chứng từ lưu 5 năm (${(khungKtstq.checklist_chung_tu_luu_5_nam || []).length} nhóm): ${(khungKtstq.checklist_chung_tu_luu_5_nam || []).map((n) => n.ma_nhom).join(', ')}`);
+    const tkb = khungKtstq.tu_khai_bo_sung_va_an_dinh_thue;
+    if (tkb) {
+      lines.push(`- Tự khai bổ sung miễn phạt trong **${tkb.cua_so_khai_bo_sung_khong_phat_ngay} ngày** (\`${tkb.can_cu_khai_bo_sung}\`), ấn định thuế theo \`${tkb.can_cu_an_dinh_thue}\`, xử phạt theo **${tkb.thang_che_tai_tai_ngay?.van_ban || '?'}**.`);
+    }
+    const aeoInfo = khungKtstq.che_do_doanh_nghiep_uu_tien_aeo;
+    if (aeoInfo?.la_doanh_nghiep_aeo && Array.isArray(aeoInfo.dac_quyen)) {
+      lines.push(`- Chế độ ưu tiên AEO (hạn ${aeoInfo.thoi_han_cong_nhan_nam} năm): ${aeoInfo.dac_quyen[0] || ''}`);
+    }
+  }
+
   if (dieuKhoanA.length) {
     lines.push('', '### Điều khoản nguyên văn nguồn A (`NGUYEN_VAN_NGUON_A`)');
     for (const dk of dieuKhoanA) {
@@ -927,6 +962,9 @@ function dinhDangChinhSachHs(res) {
       }
     }
   }
+  if (res?.canh_bao_chuyen_tiep_hs_2028 && (res.canh_bao_chuyen_tiep_hs_2028.da_den_moc_2028 || (res.canh_bao_chuyen_tiep_hs_2028.anh_xa_2028_khop?.length || 0) > 0)) {
+    lines.push(`- 🔄 Chuyển tiếp HS 2028 (\`${res.canh_bao_chuyen_tiep_hs_2028.chuan_anh_xa}\`): ${res.canh_bao_chuyen_tiep_hs_2028.thong_diep}`);
+  }
   if (Array.isArray(res?.dieu_khoan_lien_quan) && res.dieu_khoan_lien_quan.length > 0) {
     lines.push('### Điều khoản liên quan (NGUYEN_VAN_NGUON_A)');
     for (const dk of res.dieu_khoan_lien_quan) {
@@ -1018,9 +1056,11 @@ function taoThongTinLuocDo(store) {
       thu_tuc_chuyen_nganh: 'thu-tuc@1',
       bien_gioi_van_chuyen: 'bien-gioi-van-chuyen@1',
       shtt_bien_gioi: 'shtt-bien-gioi@1',
+      ktstq_aeo: 'ktstq-aeo@1',
+      chuyen_tiep_hs_2028: 'hs-2028-migration@1',
       ho_so_tuan_thu: CHUAN_HO_SO_TUAN_THU,
       bang_thay_doi: 'bang-thay-doi@1',
-      giao_thuc_he_sinh_thai: 'hs-code-api (ho-so-ma@1) <-> oz-wiki-plhq (1.9.0) <-> ozplugin',
+      giao_thuc_he_sinh_thai: 'hs-code-api (ho-so-ma@1) <-> oz-wiki-plhq (1.10.0) <-> ozplugin',
       tai_nguyen_quy_trinh: 'plhq://huong-dan/quy-trinh-agent',
     },
     ranh_gioi_hs_code_api: CHI_DAN_RANH_GIOI_HS,
@@ -1035,6 +1075,7 @@ export function taoMayChuMcp({ store: initialStore, distDir, root } = {}) {
   let xuatXuFtaCache = undefined;
   let bienGioiCache = undefined;
   let shttCache = undefined;
+  let ktstqAeoCache = undefined;
   let bangThayDoiCache = undefined;
   const layKho = () => {
     if (!storePromise) {
@@ -1191,6 +1232,29 @@ export function taoMayChuMcp({ store: initialStore, distDir, root } = {}) {
     }
     shttCache = { giam_sat_va_tam_dung_thong_quan_shtt: {}, ghi_nhan_hang_hoa_nhap_khau_va_xuat_xu: {} };
     return shttCache;
+  };
+  const layKtstqAeo = (store) => {
+    if (ktstqAeoCache !== undefined) return ktstqAeoCache;
+    if (store?.ktstqAeo && typeof store.ktstqAeo === 'object') {
+      ktstqAeoCache = store.ktstqAeo;
+      return ktstqAeoCache;
+    }
+    const dDir = store?.dist_dir || distDir || null;
+    if (store?.nguon_du_lieu !== 'in_memory' && dDir && existsSync(join(dDir, 'ktstq-aeo.json'))) {
+      try {
+        ktstqAeoCache = JSON.parse(readFileSync(join(dDir, 'ktstq-aeo.json'), 'utf8'));
+        return ktstqAeoCache;
+      } catch { /* fallback sang in-memory */ }
+    }
+    const rDir = store?.root || root || null;
+    if (rDir && existsSync(join(rDir, 'registry', 'ktstq-aeo.yaml'))) {
+      try {
+        ktstqAeoCache = dungKtstqAeo(napSo(rDir), rDir);
+        return ktstqAeoCache;
+      } catch { /* bỏ qua nếu kho giả lập thiếu phụ thuộc */ }
+    }
+    ktstqAeoCache = { kiem_tra_sau_thong_quan_va_luu_ho_so: {}, doanh_nghiep_uu_tien_aeo: {} };
+    return ktstqAeoCache;
   };
 
   async function goiCongCu(name, args) {
@@ -1369,6 +1433,7 @@ export function taoMayChuMcp({ store: initialStore, distDir, root } = {}) {
             xuatXuFta: layXuatXuFta(store),
             bienGioi: layBienGioi(store),
             shtt: layShtt(store),
+            ktstqAeo: args?.che_do_hau_kiem ? layKtstqAeo(store) : undefined,
             bangThayDoi: layBangThayDoi(store),
           });
           return taoPhanHoiCongCu(
@@ -1451,6 +1516,22 @@ export function taoMayChuMcp({ store: initialStore, distDir, root } = {}) {
         ],
       };
     }
+    if (uri === 'plhq://danh-muc/ktstq-aeo') {
+      const payload = {
+        ...layKtstqAeo(store),
+        ghi_nguon: GHI_NGUON_CC_BY,
+        mien_tru: MIEN_TRU_PHAP_LY,
+      };
+      return {
+        contents: [
+          {
+            uri,
+            mimeType: 'application/json',
+            text: JSON.stringify(payload, null, 2),
+          },
+        ],
+      };
+    }
     if (uri === 'plhq://huong-dan/quy-trinh-agent') {
       const md = [
         '# Quy trình chuẩn cho AI Agent & ozplugin (`oz-wiki-plhq`)',
@@ -1486,6 +1567,10 @@ export function taoMayChuMcp({ store: initialStore, distDir, root } = {}) {
         '',
         '9. **Lập trọn bộ hồ sơ tuân thủ theo lô hàng (`ho-so-tuan-thu@1`):**',
         '   - Gọi `plhq_lap_ho_so_tuan_thu` với `ma_hs` đã chốt, `nuoc_xuat_xu`, `muc_dich_nhap`, `loai_hinh_to_khai`, `phuong_thuc_van_tai`, `ma_cas_hoac_thanh_phan` và `tai_ngay` để nhận 7 phần hồ sơ (KTCN + CAS + miễn giảm + FTA/PSR + PVTM + cửa khẩu QĐ 31/TT 33 + SHTT/nhãn phụ + chế tài/biến động). Đọc thêm `plhq://danh-muc/bien-gioi-shtt` khi cần toàn bảng cửa khẩu & SHTT biên giới.',
+        '',
+        '10. **Hậu kiểm KTSTQ 5 năm, AEO (`ktstq-aeo@1`) & Sẵn sàng HS 2028 (`hs-2028-migration@1`):**',
+        '   - Bật `che_do_hau_kiem: true` (và `la_doanh_nghiep_aeo: true` nếu là Doanh nghiệp ưu tiên) trên `plhq_lap_ho_so_tuan_thu`, hoặc đọc `plhq://danh-muc/ktstq-aeo`, để nhận checklist 6 nhóm chứng từ lưu 5 năm, cửa sổ tự khai bổ sung 60 ngày miễn phạt (`169/2026/NĐ-CP` / `128/2020/NĐ-CP`) và danh sách văn bản đã đổi trạng thái sau ngày mở tờ khai.',
+        '   - Kiểm tra `canh_bao_chuyen_tiep_hs_2028` trong `plhq_chinh_sach_theo_hs` khi đối chiếu danh mục áp dụng từ mốc 2028.',
         '',
         `> ${GHI_NGUON_CC_BY}`,
         `> ${MIEN_TRU_PHAP_LY}`,

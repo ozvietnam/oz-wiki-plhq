@@ -1,4 +1,4 @@
-// Test bộ tạo dữ liệu máy MCP (1.5.0): wiki-dist, dieu-khoan-dist, cas-index, anh_xa_ahtn_cu, chinh-sach-mo-ta và CLI tools/dung.mjs.
+// Test bộ tạo dữ liệu máy MCP (1.10.0): wiki-dist, dieu-khoan-dist, cas-index, anh_xa_ahtn_cu, chuyen_tiep_hs_2028, ktstq-aeo, chinh-sach-mo-ta và CLI tools/dung.mjs.
 // Mọi kiểm thử chỉ ghi vào tmpdir() hoặc kiểm trong RAM — không chạm WORK/dist/ hay WORK/bao-cao/.
 import { mkdtempSync, mkdirSync, writeFileSync, cpSync, readFileSync, existsSync, rmSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
@@ -60,7 +60,7 @@ function soGia(vanBan, { wiki = {}, docHieu = {}, danhMuc = {}, extra = {} } = {
 
 try {
   // 1. Phiên bản lược đồ
-  t(`lược đồ: LUOC_DO_PHIEN_BAN = ${LUOC_DO_PHIEN_BAN}`, LUOC_DO_PHIEN_BAN === '1.9.0');
+  t(`lược đồ: LUOC_DO_PHIEN_BAN = ${LUOC_DO_PHIEN_BAN}`, LUOC_DO_PHIEN_BAN === '1.10.0');
 
   // 2. Regex + frontmatter + tachChunks
   const hitsRe = 'Theo 28/2026/TT-BCT, 08/2015/NĐ-CP, 1182/QĐ-BCT và 54/2014/QH13.'.match(RE_SO_HIEU_WIKI) || [];
@@ -424,6 +424,7 @@ try {
     'thu-tuc.json',
     'bien-gioi-van-chuyen.json',
     'shtt-bien-gioi.json',
+    'ktstq-aeo.json',
     'bang-thay-doi.json',
     'manifest.json',
   ];
@@ -438,7 +439,7 @@ try {
   const dkOutFile = allPresent ? JSON.parse(readFileSync(join(tmpOut, 'dist', 'dieu-khoan.json'), 'utf8')) : null;
   const noBoundaryLeak = !existsSync(join(tmpOut, 'dist', 'chu-giai-hs.json'))
     && !existsSync(join(tmpOut, 'dist', 'chu-giai-chuong.json'));
-  t(`CLI tools/dung.mjs --out tmpdir: xuất đủ 16 tệp dist/*.json + manifest (luoc_do_phien_ban = ${LUOC_DO_PHIEN_BAN}), không sinh chu-giai-hs/chuong`,
+  t(`CLI tools/dung.mjs --out tmpdir: xuất đủ 17 tệp dist/*.json + manifest (luoc_do_phien_ban = ${LUOC_DO_PHIEN_BAN}), không sinh chu-giai-hs/chuong`,
     allPresent && allSchemaOk && noBoundaryLeak && dungJson(napSo(rWiki)).luoc_do_phien_ban === LUOC_DO_PHIEN_BAN
     && dungStdout.includes('dist/chinh-sach-mo-ta.json')
     && dungStdout.includes('dist/xuat-xu-fta.json')
@@ -446,11 +447,13 @@ try {
     && dungStdout.includes('dist/thu-tuc.json')
     && dungStdout.includes('dist/bien-gioi-van-chuyen.json')
     && dungStdout.includes('dist/shtt-bien-gioi.json')
+    && dungStdout.includes('dist/ktstq-aeo.json')
     && dungStdout.includes('dist/bang-thay-doi.json')
     && dungStdout.includes('dist/manifest.json')
     && manifestOut?.luoc_do_phien_ban === LUOC_DO_PHIEN_BAN
-    && manifestOut?.tong_tep === 16
+    && manifestOut?.tong_tep === 17
     && hsTheoMaOut?.anh_xa_ahtn_cu?.tong_duoc_anh_xa >= 100
+    && hsTheoMaOut?.chuyen_tiep_hs_2028?.chuan_anh_xa === 'hs-2028-migration@1'
     && csOutFile?.tong_quy_tac === 14
     && Object.keys(csOutFile?.tu_dien_viet_tat || {}).length === 25
     && dkOutFile?.thong_ke?.so_dong_rac_da_loc >= 0,

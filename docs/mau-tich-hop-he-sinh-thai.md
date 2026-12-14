@@ -1,19 +1,19 @@
-# Mẫu tích hợp Hệ sinh thái XNK OZ (`1.9.0` · `lop-kho@1` · `ho-so-tuan-thu@1` · `bang-thay-doi@1`)
+# Mẫu tích hợp Hệ sinh thái XNK OZ (`1.10.0` · `lop-kho@1` · `ktstq-aeo@1` · `hs-2028-migration@1` · `ho-so-tuan-thu@1` · `bang-thay-doi@1`)
 
-> **Tài liệu chuẩn cắm ghép cho `hs-code-api/scripts/sync-plhq.mjs`, `erp-xnk`, `content-factory`, `ozplugin` và các repo XNK mới.** Tài liệu này cụ thể hoá hợp đồng kỹ thuật của lược đồ `1.9.0` (sau Q1 `1.7.0`, Q2 `bang-thay-doi@1` + CloudEvents 1.0 HMAC-SHA256 và Q3 `ho-so-tuan-thu@1` + chuyên đề biên giới & SHTT) — đảm bảo **0% trùng lặp** miền sự thật, **0% dữ liệu khách hàng (0-PII)** và **0% trộn lớp tin cậy**.
+> **Tài liệu chuẩn cắm ghép cho `hs-code-api/scripts/sync-plhq.mjs`, `erp-xnk`, `content-factory`, `ozplugin` và các repo XNK mới.** Tài liệu này cụ thể hoá hợp đồng kỹ thuật của lược đồ `1.10.0` (Q1 `1.7.0`, Q2 `bang-thay-doi@1` + CloudEvents 1.0 HMAC-SHA256, Q3 `ho-so-tuan-thu@1` + chuyên đề biên giới/SHTT, và Q4 `ktstq-aeo@1` + `hs-2028-migration@1` + `che_do_hau_kiem`) — đảm bảo **0% trùng lặp** miền sự thật, **0% dữ liệu khách hàng (0-PII)** và **0% trộn lớp tin cậy**.
 
 ---
 
 ## 1. Kiểm tra toàn vẹn & phiên bản (`dist/manifest.json`)
 
-Mỗi lần dựng (`npm run dung`) và phát hành GitHub Release `dist-YYYY-MM-DD`, kho xuất **16 tệp dữ liệu JSON** (bao gồm `bien-gioi-van-chuyen.json`, `shtt-bien-gioi.json`, `bang-thay-doi.json`) kèm **`dist/manifest.json`** và **`SHA256SUMS`**.
+Mỗi lần dựng (`npm run dung`) và phát hành GitHub Release `dist-YYYY-MM-DD`, kho xuất **17 tệp dữ liệu JSON** (bao gồm `ktstq-aeo.json`, `bien-gioi-van-chuyen.json`, `shtt-bien-gioi.json`, `bang-thay-doi.json`) kèm **`dist/manifest.json`** và **`SHA256SUMS`**.
 
 - **URL phát hành ổn định (khuyến nghị cho downstream):**
   - Bất biến theo bản chụp: `https://github.com/ozvietnam/oz-wiki-plhq/releases/download/dist-YYYY-MM-DD/<tep>`
   - Mới nhất đã phát hành: `https://github.com/ozvietnam/oz-wiki-plhq/releases/latest/download/<tep>`
   - Nhánh `main` (chỉ dùng cho đồng bộ tức thời): `https://raw.githubusercontent.com/ozvietnam/oz-wiki-plhq/main/dist/<tep>`
 - **Quy tắc bắt buộc khi nạp bản chụp:**
-  1. Tải `dist/manifest.json` trước, kiểm tra `chuan_lop_du_lieu === "lop-kho@1"` và **major** của `luoc_do_phien_ban` (`"1.9.0"` → chấp nhận `1.x`, **từ chối ngay** nếu khác major `1`).
+  1. Tải `dist/manifest.json` trước, kiểm tra `chuan_lop_du_lieu === "lop-kho@1"` và **major** của `luoc_do_phien_ban` (`"1.10.0"` → chấp nhận `1.x`, **từ chối ngay** nếu khác major `1`).
   2. Đối chiếu `sha256` (64 hex thường) và `bytes` của từng tệp trong `manifest.tep[ten]` trước khi nạp vào kho tiêu thụ.
   3. **Đồng bộ gia tăng (incremental sync):** so `manifest.tep[ten].sha256` với bản chụp cục bộ đã lưu; tệp nào trùng `sha256` thì bỏ qua không tải/không lập chỉ mục lại.
 
@@ -109,7 +109,7 @@ Downstream không chỉ đọc `tinh_trang` văn bản mà phải xử lý **4 t
 
 ---
 
-## 5. Giao thức 3 bước `hs-code-api` (`ho-so-ma@1`) ↔ `oz-wiki-plhq` (`1.9.0`) ↔ `ozplugin`
+## 5. Giao thức 3 bước `hs-code-api` (`ho-so-ma@1`) ↔ `oz-wiki-plhq` (`1.10.0`) ↔ `ozplugin`
 
 Quy trình này được công bố chính thức tại MCP resource `plhq://huong-dan/quy-trinh-agent` và xác nhận cờ năng lực qua `plhq://meta/luoc-do` (`tinh_nang_ozplugin.giao_thuc_he_sinh_thai`):
 
@@ -119,7 +119,7 @@ sequenceDiagram
   participant U as Người khai / Hệ thống XNK
   participant OZ as ozplugin (Cổng MCP / LLM)
   participant HS as hs-code-api (ho-so-ma@1)
-  participant PLHQ as oz-wiki-plhq (MCP 1.9.0)
+  participant PLHQ as oz-wiki-plhq (MCP 1.10.0)
 
   U->>OZ: Yêu cầu tra cứu hàng hoá + ngày tờ khai (tai_ngay)
   OZ->>HS: Bước 1 — Xác định mã HS 8 số, GIR, biểu thuế, thuế suất
@@ -157,10 +157,16 @@ sequenceDiagram
 - **Đầu vào sạch (0-PII):** chỉ truyền `{ ma_hs, nuoc_xuat_xu, muc_dich_nhap, loai_hinh_to_khai, phuong_thuc_van_tai, tai_ngay, ma_cas_hoac_thanh_phan }`. Tường lửa từ chối ngay (`VI_PHAM_BAO_MAT_DU_LIEU_KHACH`) nếu có `mst`, `ten_khach_hang`, `partnerEntityId`, `so_to_khai`, `email` và từ chối (`VI_PHAM_RANH_GIOI_HS_CODE_API`) nếu truyền `thue_suat` / `phan_loai_gir`; thiếu `ma_hs` trả `trang_thai: "CHUYEN_HUONG_HS_CODE_API"`.
 - **Tài nguyên biên giới & SHTT:** `plhq://danh-muc/bien-gioi-shtt` (`bien-gioi-van-chuyen@1` + `shtt-bien-gioi@1`).
 
+## 7. Hậu kiểm KTSTQ 5 năm, AEO (`ktstq-aeo@1`) & Sẵn sàng HS 2028 (`hs-2028-migration@1` · Quý 4/2027)
+
+- **Gói `dist/ktstq-aeo.json` & tài nguyên MCP #6 `plhq://danh-muc/ktstq-aeo`:** cung cấp 6 nhóm chứng từ lưu hồ sơ 5 năm, 2 quy trình KTSTQ (`54/2014/QH13`, `167/2025/NĐ-CP` vs `08/2015/NĐ-CP`, `121/2025/TT-BTC` vs `39/2018/TT-BTC`), cửa sổ tự khai bổ sung 60 ngày miễn phạt + thang `10%/20%` lưỡng thời `2026-07-01` (`169/2026/NĐ-CP` vs `128/2020/NĐ-CP`), và chế độ Doanh nghiệp ưu tiên AEO (`90/2025/QH15`). Quy trình nội bộ `2123/QĐ-CHQ` được tách riêng ở làn `BO_TRO`.
+- **Chế độ hậu kiểm trên `ho-so-tuan-thu@1`:** truyền `che_do_hau_kiem: true` (và tùy chọn `la_doanh_nghiep_aeo: true`, `ngay_kiem_tra`) vào `plhq_lap_ho_so_tuan_thu` hoặc `node tools/tra-cuu.mjs ho-so ... --hau-kiem [--aeo]` để mở phần thứ 8 đối soát thời hiệu 5 năm + văn bản đổi trạng thái sau tờ khai.
+- **Sẵn sàng HS 2028 (`hs-2028-migration@1`):** `chuyen_tiep_hs_2028` trong `hs-index-theo-ma.json` (`BO_TRO`) & `canh_bao_chuyen_tiep_hs_2028` trên `plhq_chinh_sach_theo_hs` cảnh báo các dòng chính sách AHTN cũ khi bước sang `2028-01-01` (không chứa bảng thuế suất WCO của `hs-code-api`).
+
 ## Xem thêm
 
 - [Tích hợp gói dữ liệu `dist/` (`docs/tich-hop.md`)](tich-hop.md)
-- [Lược đồ sổ đăng ký & lịch sử `1.0.0 → 1.9.0` (`docs/luoc-do-so-dang-ky.md`)](luoc-do-so-dang-ky.md)
+- [Lược đồ sổ đăng ký & lịch sử `1.0.0 → 1.10.0` (`docs/luoc-do-so-dang-ky.md`)](luoc-do-so-dang-ky.md)
 - [Cổng MCP & CLI tra cứu (`docs/mcp-server.md`)](mcp-server.md)
 - [Sơ đồ kiến trúc & ranh giới hệ thống (`docs/SO-DO-HE-THONG.md`)](SO-DO-HE-THONG.md)
 - [Tầm nhìn & trạng thái thực thi Wave 30–33 (`docs/TAM-NHIN-VA-KE-HOACH-HE-SINH-THAI.md`)](TAM-NHIN-VA-KE-HOACH-HE-SINH-THAI.md)

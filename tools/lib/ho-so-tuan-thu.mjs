@@ -9,8 +9,9 @@ import { kiemTraKhongChuaDuLieuKhach } from './doi-soat-anh-huong.mjs';
 import { MUC_DICH_NHAP_KHAU, dungThuTucChuyenNganh, locThuTucTheoSoHieuVaNgay } from './thu-tuc-chuyen-nganh.mjs';
 import { chuanHoaNuocXuatXu, dungXuatXuFta, taoXuatXuFtaTheoNuoc, traPsrTheoMaHs } from './xuat-xu-fta.mjs';
 import { dungPhongVeThuongMai, locPvtmTheoHsVaNgay } from './phong-ve-thuong-mai.mjs';
-import { PHUONG_THUC_CHUAN, dungBienGioiVanChuyen, traBienGioiTheoHsVaPhuongThuc } from './bien-gioi-van-chuyen.mjs';
+import { dungBienGioiVanChuyen, traBienGioiTheoHsVaPhuongThuc, PHUONG_THUC_CHUAN } from './bien-gioi-van-chuyen.mjs';
 import { dungShttBienGioi, traQuyDinhShttVaNhan } from './shtt-bien-gioi.mjs';
+import { dungKtstqAeo, traQuyDinhKtstqVaAeo } from './ktstq-aeo.mjs';
 import { docBanChupDist, dungBangThayDoi, locBangThayDoi } from './bang-thay-doi.mjs';
 import {
   GHI_NGUON_CC_BY,
@@ -114,6 +115,7 @@ function napCacNguonPhuTro(store, taiNgay, overrides = {}) {
   const xuatXuFta = layNguon('xuatXuFta', 'xuat-xu-fta.json', dungXuatXuFta);
   const bienGioi = layNguon('bienGioi', 'bien-gioi-van-chuyen.json', dungBienGioiVanChuyen);
   const shtt = layNguon('shtt', 'shtt-bien-gioi.json', dungShttBienGioi);
+  const ktstqAeo = overrides.cheDoHauKiem ? layNguon('ktstqAeo', 'ktstq-aeo.json', dungKtstqAeo) : null;
 
   let bangThayDoi = overrides.bangThayDoi || (distDir ? docJsonNeuCo(join(distDir, 'bang-thay-doi.json')) : null);
   if (!bangThayDoi && distDir) {
@@ -126,7 +128,7 @@ function napCacNguonPhuTro(store, taiNgay, overrides = {}) {
     bangThayDoi = { chuan_thay_doi: 'bang-thay-doi@1', bien_dong: [], canh_bao_het_hieu_luc: [] };
   }
 
-  return { thuTuc, pvtm, xuatXuFta, bienGioi, shtt, bangThayDoi };
+  return { thuTuc, pvtm, xuatXuFta, bienGioi, shtt, ktstqAeo, bangThayDoi };
 }
 
 function chuanHoaMaHsDauVao(raw) {
@@ -327,8 +329,52 @@ export function lapHoSoTuanThu(input = {}, opts = {}) {
     };
   }
 
+  if (input?.che_do_hau_kiem !== undefined && typeof input.che_do_hau_kiem !== 'boolean') {
+    return {
+      chuan_ho_so: CHUAN_HO_SO_TUAN_THU,
+      phien_ban_luoc_do: LUOC_DO_PHIEN_BAN,
+      lop_du_lieu: LOP_DU_LIEU.LUAT,
+      trang_thai: 'LOI_THAM_SO',
+      loi: 'Tham số "che_do_hau_kiem" phải là boolean.',
+      ghi_nguon: GHI_NGUON_CC_BY,
+      mien_tru: MIEN_TRU_PHAP_LY,
+    };
+  }
+  if (input?.la_doanh_nghiep_aeo !== undefined && typeof input.la_doanh_nghiep_aeo !== 'boolean') {
+    return {
+      chuan_ho_so: CHUAN_HO_SO_TUAN_THU,
+      phien_ban_luoc_do: LUOC_DO_PHIEN_BAN,
+      lop_du_lieu: LOP_DU_LIEU.LUAT,
+      trang_thai: 'LOI_THAM_SO',
+      loi: 'Tham số "la_doanh_nghiep_aeo" phải là boolean.',
+      ghi_nguon: GHI_NGUON_CC_BY,
+      mien_tru: MIEN_TRU_PHAP_LY,
+    };
+  }
+  let ngayKiemTra = null;
+  if (input?.ngay_kiem_tra !== undefined && input?.ngay_kiem_tra !== null && input?.ngay_kiem_tra !== '') {
+    const nkt = chuanHoaTaiNgay(input.ngay_kiem_tra);
+    if (!nkt.hopLe) {
+      return {
+        chuan_ho_so: CHUAN_HO_SO_TUAN_THU,
+        phien_ban_luoc_do: LUOC_DO_PHIEN_BAN,
+        lop_du_lieu: LOP_DU_LIEU.LUAT,
+        trang_thai: 'LOI_THAM_SO',
+        loi: `Tham số "ngay_kiem_tra" không hợp lệ: ${nkt.loi}`,
+        ghi_nguon: GHI_NGUON_CC_BY,
+        mien_tru: MIEN_TRU_PHAP_LY,
+      };
+    }
+    ngayKiemTra = nkt.giaTri;
+  }
+  const cheDoHauKiem = input?.che_do_hau_kiem === true;
+  const laDoanhNghiepAeo = input?.la_doanh_nghiep_aeo === true;
+
   const store = opts.store;
-  const { thuTuc, pvtm, xuatXuFta, bienGioi, shtt, bangThayDoi } = napCacNguonPhuTro(store, taiNgay, opts);
+  const { thuTuc, pvtm, xuatXuFta, bienGioi, shtt, ktstqAeo, bangThayDoi } = napCacNguonPhuTro(store, taiNgay, {
+    ...opts,
+    cheDoHauKiem: cheDoHauKiem,
+  });
 
   // Phần 2: Kiểm tra chuyên ngành + Hóa chất CAS
   const limitCs = Number.isFinite(Number(input?.limit)) && Number(input.limit) > 0 ? Number(input.limit) : 50;
@@ -526,6 +572,57 @@ export function lapHoSoTuanThu(input = {}, opts = {}) {
     );
   }
 
+  let hauKiemRes = null;
+  if (cheDoHauKiem) {
+    const ngayKtMoc = ngayKiemTra || homNay();
+    const qdKtstq = traQuyDinhKtstqVaAeo(
+      {
+        tai_ngay: taiNgay || ngayKtMoc,
+        ngay_kiem_tra: ngayKtMoc,
+        muc_dich_nhap: mucDichRaw,
+        loai_hinh_to_khai: loaiHinh,
+        co_thu_tuc_chuyen_nganh: thuTucKhop.length > 0,
+        co_fta: (xuatXuFtaRes?.tong_hiep_dinh || 0) > 0,
+        co_pvtm: pvtmKhop.length > 0,
+        co_mien_giam: mienGiamKhop.length > 0,
+        la_doanh_nghiep_aeo: laDoanhNghiepAeo,
+      },
+      ktstqAeo || {},
+    );
+    const vanBanDoiTrangThaiSauToKhai = [];
+    if (store?.byKhoa) {
+      const seenVb = new Set();
+      for (const sh of soHieuLienQuanSet) {
+        if (seenVb.has(sh)) continue;
+        seenVb.add(sh);
+        const hlTaiNgay = taiNgay ? traHieuLuc(store, sh, { tai_ngay: taiNgay }) : null;
+        const hlKiem = traHieuLuc(store, sh, { tai_ngay: ngayKtMoc });
+        if (!hlKiem?.tim_thay) continue;
+        const ttLucMo = hlTaiNgay?.tim_thay ? hlTaiNgay.tinh_trang_tai_ngay : null;
+        const ttLucKiem = hlKiem.tinh_trang_tai_ngay || hlKiem.tinh_trang;
+        const thayBoi = hlKiem.chuoi_quan_he?.thay_the_boi_chuoi?.map((s) => s.van_ban_moi).filter(Boolean) || [];
+        if ((ttLucMo && ttLucMo !== ttLucKiem) || ttLucKiem === 'HET_HIEU_LUC') {
+          vanBanDoiTrangThaiSauToKhai.push({
+            so_hieu: hlKiem.so_hieu || sh,
+            tinh_trang_luc_to_khai: ttLucMo,
+            tinh_trang_luc_hau_kiem: ttLucKiem,
+            het_hieu_luc_tu: hlKiem.het_hieu_luc_tu || null,
+            bi_thay_the_boi: thayBoi,
+          });
+        }
+      }
+    }
+    hauKiemRes = {
+      ...qdKtstq,
+      ngay_to_khai: taiNgay || ngayKtMoc,
+      ngay_kiem_tra: ngayKtMoc,
+      van_ban_chinh_sach_doi_trang_thai_sau_to_khai: vanBanDoiTrangThaiSauToKhai,
+    };
+    hanhDongUuTien.push(
+      `Hậu kiểm KTSTQ (5 năm): ${qdKtstq.trang_thai_thoi_hieu}${laDoanhNghiepAeo ? ' Doanh nghiệp ưu tiên AEO được miễn KTSTQ tại trụ sở cơ quan hải quan (trừ dấu hiệu vi phạm).' : ' Rà soát tự khai bổ sung trong 60 ngày kể từ ngày thông quan để được miễn phạt.'}`,
+    );
+  }
+
   const payloadKhongVan = {
     chuan_ho_so: CHUAN_HO_SO_TUAN_THU,
     phien_ban_luoc_do: LUOC_DO_PHIEN_BAN,
@@ -541,6 +638,7 @@ export function lapHoSoTuanThu(input = {}, opts = {}) {
       phuong_thuc_van_tai: phuongThuc,
       ma_cas_da_kiem: dsCas,
       ten_hang_chuan_da_phan_loai: input?.ten_hang_chuan_da_phan_loai ? String(input.ten_hang_chuan_da_phan_loai).trim() : null,
+      ...(cheDoHauKiem ? { che_do_hau_kiem: true, la_doanh_nghiep_aeo: laDoanhNghiepAeo } : {}),
     },
     ranh_gioi: RANH_GIOI_HS_DA_BIET,
     bo_ho_so: {
@@ -554,6 +652,10 @@ export function lapHoSoTuanThu(input = {}, opts = {}) {
         so_hiep_dinh_fta: xuatXuFtaRes?.tong_hiep_dinh || 0,
         bat_buoc_nhan_phu_tieng_viet: Boolean(shttRes?.bat_buoc_nhan_phu_tieng_viet_luu_thong),
         so_bien_dong_gan_day: thayDoiHs?.ket_qua?.length || 0,
+        ...(hauKiemRes ? {
+          con_trong_thoi_hieu_ktstq_5_nam: hauKiemRes.con_trong_thoi_hieu_ktstq_5_nam,
+          het_han_luu_ho_so_5_nam: hauKiemRes.het_han_luu_ho_so_5_nam,
+        } : {}),
         hanh_dong_uu_tien: hanhDongUuTien,
       },
       kiem_tra_chuyen_nganh_va_hoa_chat: {
@@ -586,6 +688,7 @@ export function lapHoSoTuanThu(input = {}, opts = {}) {
         sap_het_hieu_luc_30_ngay: sapHetLienQuan,
         bien_dong_tu_bang_thay_doi: thayDoiHs?.ket_qua || [],
       },
+      ...(hauKiemRes ? { hau_kiem_sau_thong_quan_va_luu_ho_so: hauKiemRes } : {}),
     },
     ghi_nguon: GHI_NGUON_CC_BY,
     mien_tru: MIEN_TRU_PHAP_LY,
@@ -649,6 +752,14 @@ export function dinhDangHoSoTuanThuMarkdown(res) {
     lines.push(
       `### 5. SHTT & Ghi nhãn tiếng Việt`,
       `- Nhãn gốc thông quan: ${shtt.bat_buoc_nhan_goc_thong_quan ? 'Bắt buộc' : 'Được miễn'} · Nhãn phụ tiếng Việt: ${shtt.bat_buoc_nhan_phu_tieng_viet_luu_thong ? 'Bắt buộc trước lưu thông' : 'Thuộc diện miễn'}`,
+    );
+  }
+  const hk = res.bo_ho_so?.hau_kiem_sau_thong_quan_va_luu_ho_so;
+  if (hk) {
+    lines.push(
+      `### 6. Hậu kiểm sau thông quan (KTSTQ 5 năm) & AEO`,
+      `- Thời hiệu: ${hk.trang_thai_thoi_hieu} · Doanh nghiệp ưu tiên AEO: ${hk.che_do_doanh_nghiep_uu_tien_aeo?.la_doanh_nghiep_aeo ? 'Có' : 'Không'}`,
+      `- Nhóm chứng từ lưu 5 năm (${(hk.checklist_chung_tu_luu_5_nam || []).length} nhóm): ${(hk.checklist_chung_tu_luu_5_nam || []).map((n) => n.ma_nhom).join(', ')}`,
     );
   }
   lines.push(`- **Vân tay SHA-256:** \`${res.van}\``, `---\n${res.ghi_nguon}\n${res.mien_tru}`);

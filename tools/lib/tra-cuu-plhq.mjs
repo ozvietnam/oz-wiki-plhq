@@ -16,7 +16,7 @@ import {
   homNay,
 } from './registry.mjs';
 import { dungJson } from '../dung.mjs';
-import { dungChiMuc, dungChiMucTheoMa, docBieuThue } from './danh-muc.mjs';
+import { dungChiMuc, dungChiMucTheoMa, docBieuThue, docAnhXaAhtn } from './danh-muc.mjs';
 import { dungWikiDist, RE_SO_HIEU_WIKI } from './wiki-dist.mjs';
 import { dungDieuKhoan, dungCasIndex } from './dieu-khoan-dist.mjs';
 import { taoChiMucBm25, chuanBiTruyVanBm25, truyVanBm25 } from './bm25-vi.mjs';
@@ -29,6 +29,7 @@ import {
 import { dungThucThePlhq } from './thuc-the-plhq.mjs';
 import { dungDoThiPlhq } from './do-thi-plhq.mjs';
 import { dungShttBienGioi } from './shtt-bien-gioi.mjs';
+import { dungKtstqAeo, traQuyDinhKtstqVaAeo } from './ktstq-aeo.mjs';
 import { taoChiMucThucThe3Tang, timThucThe3Tang } from './tim-kiem-3-tang.mjs';
 import { taoBoTruyHoiHippoPpr, chayHippoPprHaiHuong } from './hippo-ppr-plhq.mjs';
 import { idDieuKhoan, tinhVanTay } from './van-tay.mjs';
@@ -525,13 +526,14 @@ function docDuLieuInMemory(baseRoot, today) {
     } catch { return null; }
   })();
 
-  const hsIndexTheoMa = dungChiMucTheoMa(cm, { bt: docBieuThue(baseRoot), tienLe8, tienLe4 });
+  const hsIndexTheoMa = dungChiMucTheoMa(cm, { bt: docBieuThue(baseRoot), tienLe8, tienLe4, anhXaAhtn: docAnhXaAhtn(baseRoot) });
   const { index: wikiIndex, chunks: wikiChunks } = dungWikiDist(so, baseRoot, today);
   const dieuKhoan = dungDieuKhoan(so, baseRoot, today);
   const casIndex = dungCasIndex(so, baseRoot, today);
   let thucThe = null;
   let doThi = null;
   let shtt = null;
+  let ktstqAeo = null;
   if (existsSync(join(baseRoot, 'registry', 'loai-hinh-hai-quan.yaml'))) {
     try {
       thucThe = dungThucThePlhq(so, baseRoot, today, { dieuKhoanDist: dieuKhoan, casDist: casIndex });
@@ -548,8 +550,15 @@ function docDuLieuInMemory(baseRoot, today) {
       shtt = null;
     }
   }
+  if (existsSync(join(baseRoot, 'registry', 'ktstq-aeo.yaml'))) {
+    try {
+      ktstqAeo = dungKtstqAeo(so, baseRoot, today);
+    } catch {
+      ktstqAeo = null;
+    }
+  }
 
-  return { registry, hsIndexTheoMa, wikiIndex, wikiChunks, dieuKhoan, casIndex, thucThe, doThi, shtt };
+  return { registry, hsIndexTheoMa, wikiIndex, wikiChunks, dieuKhoan, casIndex, thucThe, doThi, shtt, ktstqAeo };
 }
 
 function chonBanGhi(ds, k) {
@@ -1014,6 +1023,7 @@ export async function taoKhoTraCuu({ distDir, root = ROOT } = {}) {
     let thucThe = null;
     let doThi = null;
     let shtt = null;
+    let ktstqAeo = null;
     if (existsSync(join(inDist, 'thuc-the.json'))) {
       try {
         thucThe = docJsonAnToan(join(inDist, 'thuc-the.json'));
@@ -1028,6 +1038,11 @@ export async function taoKhoTraCuu({ distDir, root = ROOT } = {}) {
       try {
         shtt = docJsonAnToan(join(inDist, 'shtt-bien-gioi.json'));
       } catch { shtt = null; }
+    }
+    if (existsSync(join(inDist, 'ktstq-aeo.json'))) {
+      try {
+        ktstqAeo = docJsonAnToan(join(inDist, 'ktstq-aeo.json'));
+      } catch { ktstqAeo = null; }
     }
     if (!distDir && existsSync(join(baseRoot, 'registry', 'shtt-bien-gioi.yaml'))) {
       let cached = _fallbackDoThiThucTheCache.get(baseRoot);
@@ -1046,9 +1061,26 @@ export async function taoKhoTraCuu({ distDir, root = ROOT } = {}) {
       }
       if (cached?.shtt) shtt = cached.shtt;
     }
+    if (!distDir && existsSync(join(baseRoot, 'registry', 'ktstq-aeo.yaml'))) {
+      let cached = _fallbackDoThiThucTheCache.get(baseRoot);
+      if (!cached || !cached.ktstqAeo) {
+        try {
+          const so = cached?.so || napSo(baseRoot);
+          const today = loaded['registry.json']?.phien_ban || homNay();
+          const builtKtstq = dungKtstqAeo(so, baseRoot, today);
+          if (cached) {
+            cached = { ...cached, so, ktstqAeo: builtKtstq };
+            _fallbackDoThiThucTheCache.set(baseRoot, cached);
+          } else {
+            ktstqAeo = builtKtstq;
+          }
+        } catch { /* giữ nguyên ktstqAeo từ dist nếu lỗi */ }
+      }
+      if (cached?.ktstqAeo) ktstqAeo = cached.ktstqAeo;
+    }
     // Trên nhánh PR/CI (khi `dist/` chưa dựng lại tệp mới và người gọi không ép `--dist` tối giản),
-    // tự động dựng bổ sung `dieuKhoan` (nếu có bản sửa đổi điều mới), `thucThe`, `doThi` & `shtt` trong RAM từ `baseRoot` (có cache theo tiến trình).
-    if ((!thucThe || !doThi || !shtt) && !distDir && existsSync(join(baseRoot, 'registry', 'loai-hinh-hai-quan.yaml'))) {
+    // tự động dựng bổ sung `dieuKhoan` (nếu có bản sửa đổi điều mới), `thucThe`, `doThi`, `shtt` & `ktstqAeo` trong RAM từ `baseRoot` (có cache theo tiến trình).
+    if ((!thucThe || !doThi || !shtt || !ktstqAeo) && !distDir && existsSync(join(baseRoot, 'registry', 'loai-hinh-hai-quan.yaml'))) {
       let cached = _fallbackDoThiThucTheCache.get(baseRoot);
       if (!cached) {
         try {
@@ -1075,16 +1107,20 @@ export async function taoKhoTraCuu({ distDir, root = ROOT } = {}) {
           const builtShtt = existsSync(join(baseRoot, 'registry', 'shtt-bien-gioi.yaml'))
             ? dungShttBienGioi(so, baseRoot, today)
             : null;
-          cached = { so, dieuKhoan: freshDk, thucThe: builtThucThe, doThi: builtDoThi, shtt: builtShtt };
+          const builtKtstq = existsSync(join(baseRoot, 'registry', 'ktstq-aeo.yaml'))
+            ? dungKtstqAeo(so, baseRoot, today)
+            : null;
+          cached = { so, dieuKhoan: freshDk, thucThe: builtThucThe, doThi: builtDoThi, shtt: builtShtt, ktstqAeo: builtKtstq };
           _fallbackDoThiThucTheCache.set(baseRoot, cached);
         } catch {
-          cached = { dieuKhoan: null, thucThe: null, doThi: null, shtt: null };
+          cached = { dieuKhoan: null, thucThe: null, doThi: null, shtt: null, ktstqAeo: null };
         }
       }
       if (cached.dieuKhoan) loaded['dieu-khoan.json'] = cached.dieuKhoan;
       if (!thucThe) thucThe = cached.thucThe;
       if (!doThi) doThi = cached.doThi;
       if (!shtt) shtt = cached.shtt;
+      if (!ktstqAeo) ktstqAeo = cached.ktstqAeo;
     }
     data = {
       registry: loaded['registry.json'],
@@ -1096,6 +1132,7 @@ export async function taoKhoTraCuu({ distDir, root = ROOT } = {}) {
       thucThe,
       doThi,
       shtt,
+      ktstqAeo,
     };
     nguonDuLieu = 'dist';
   } else {
@@ -5884,6 +5921,28 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
 
   const phaHeLichSu = [...phaHeLichSuMap.values()];
   const mienBiChan = [...mienBiChanSet];
+  const K_QD2123_CHQ = khoa('2123/QĐ-CHQ');
+  const K_TT72_AEO = khoa('72/2015/TT-BTC');
+  const K_TT07_AEO = khoa('07/2019/TT-BTC');
+  const laHoiKtstqAeo = Boolean(
+    store.ktstqAeo
+    && (
+      /\b(?:kiem\s+tra\s+sau\s+thong\s+quan|ktstq|hau\s+kiem|luu\s+(?:giu\s+)?ho\s+so(?:\s+hai\s+quan)?\s+5\s+nam|khai\s+bo\s+sung(?:\s+sau\s+thong\s+quan)?|60\s+ngay|an\s+dinh\s+thue(?:\s+hai\s+quan)?|doanh\s+nghiep\s+uu\s+tien|che\s+do\s+uu\s+tien|\baeo\b)\b/.test(qInfo.norm)
+      || chuTheChuan === 'DN_UU_TIEN_AEO'
+      || pinnedSet.has(K_QD2123_CHQ)
+      || pinnedSet.has(K_TT72_AEO)
+      || pinnedSet.has(K_TT07_AEO)
+    )
+  );
+  const khungKtstqAeo = laHoiKtstqAeo
+    ? traQuyDinhKtstqVaAeo(
+        {
+          ...(taiNgay ? { tai_ngay: taiNgay } : {}),
+          la_doanh_nghiep_aeo: chuTheChuan === 'DN_UU_TIEN_AEO' || /\b(?:doanh\s+nghiep\s+uu\s+tien|\baeo\b)\b/.test(qInfo.norm),
+        },
+        store.ktstqAeo,
+      )
+    : null;
   const goiBangChungQuyetDinh = dongGoiBangChungQuyetDinhMcp({
     store,
     normGraph,
@@ -5921,6 +5980,7 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
     dieu_khoan_tom_tat_nhap: topDieuKhoanNhap,
     van_ban_lien_quan: vanBanLienQuan,
     ...(khungShttBienGioi ? { khung_shtt_bien_gioi: khungShttBienGioi } : {}),
+    ...(khungKtstqAeo ? { khung_ktstq_aeo: khungKtstqAeo } : {}),
     pha_he_lich_su: phaHeLichSu,
     mien_bi_chan: mienBiChan,
     goi_bang_chung_quyet_dinh: goiBangChungQuyetDinh,
@@ -6301,6 +6361,58 @@ export function traChinhSachTheoMaHs(store, maHs, { limit = 25, tai_ngay } = {})
   const tl8 = store.hsIndexTheoMa?.tien_le_tb_tchq?.theo_ma_8?.[maChuan] || null;
   const tl4 = maChuan.length >= 4 ? store.hsIndexTheoMa?.tien_le_tb_tchq?.theo_nhom_4?.[maChuan.slice(0, 4)] || null : null;
 
+  const ct28Raw = store.hsIndexTheoMa?.chuyen_tiep_hs_2028
+    || (store.root ? docAnhXaAhtn(store.root)?.chuyen_tiep_hs_2028 : null)
+    || null;
+  let canhBaoChuyenTiepHs2028 = null;
+  if (ct28Raw) {
+    const ngayApDung2028 = ct28Raw.ngay_ap_dung_du_kien || '2028-01-01';
+    const ngayMoc2028 = taiNgay || store.phien_ban || homNay();
+    const daDenMoc2028 = Boolean(ngayMoc2028 >= ngayApDung2028);
+    const m28 = ct28Raw.mapping_2022_2028 && typeof ct28Raw.mapping_2022_2028 === 'object' ? ct28Raw.mapping_2022_2028 : {};
+    const anhXa2028Khop = [];
+    for (const prefixLen of [8, 6, 4]) {
+      if (maChuan.length < prefixLen) continue;
+      const k22 = maChuan.slice(0, prefixLen);
+      if (Object.hasOwn(m28, k22)) {
+        anhXa2028Khop.push({ ma_2022: k22, ...m28[k22] });
+      }
+    }
+    const phienBanAhtnDangAp = [
+      ...new Set(
+        (nhomTheoTrangThai.dang_ap_dung || [])
+          .map((x) => {
+            const edgeOrig = (maMap[x.khoa_hs] || []).find((e) => e.so_hieu === x.so_hieu);
+            return edgeOrig?.phien_ban_ahtn || null;
+          })
+          .filter(Boolean),
+      ),
+    ];
+    const soDongCu = (nhomTheoTrangThai.dang_ap_dung || []).filter((x) => {
+      const edgeOrig = (maMap[x.khoa_hs] || []).find((e) => e.so_hieu === x.so_hieu);
+      const pb = edgeOrig?.phien_ban_ahtn;
+      return pb === 'AHTN_2017' || pb === 'AHTN_2022';
+    }).length;
+    const thongDiep28 = anhXa2028Khop.length > 0
+      ? `Mã HS ${maChuan} có ${anhXa2028Khop.length} quy tắc ánh xạ sang AHTN 2028 (tham chiếu danh mục chính sách).`
+      : daDenMoc2028 && soDongCu > 0
+        ? `Đã qua mốc dự kiến AHTN 2028 (${ngayApDung2028}): có ${soDongCu} dòng chính sách vẫn khai theo ${phienBanAhtnDangAp.join('/') || 'AHTN cũ'} — kiểm tra tương quan sang AHTN 2028 trước khi áp.`
+        : `Khung chuyển tiếp ${ct28Raw.chuan_anh_xa || 'hs-2028-migration@1'} sẵn sàng (mốc dự kiến ${ngayApDung2028}; hiện vẫn tra theo AHTN 2022).`;
+    if ((daDenMoc2028 && soDongCu > 0) || anhXa2028Khop.length > 0) {
+      canhBao.push(`Chuyển tiếp AHTN 2028 (${ct28Raw.chuan_anh_xa || 'hs-2028-migration@1'}): ${thongDiep28}`);
+    }
+    canhBaoChuyenTiepHs2028 = {
+      chuan_anh_xa: ct28Raw.chuan_anh_xa || 'hs-2028-migration@1',
+      trang_thai: ct28Raw.trang_thai || 'SAN_SANG_KHUNG_CHO_CONG_BO_AHTN_2028',
+      ngay_ap_dung_du_kien: ngayApDung2028,
+      da_den_moc_2028: daDenMoc2028,
+      so_dong_chinh_sach_ahtn_cu: soDongCu,
+      phien_ban_ahtn_dang_ap: phienBanAhtnDangAp,
+      anh_xa_2028_khop: anhXa2028Khop,
+      thong_diep: thongDiep28,
+    };
+  }
+
   return {
     ma_hs: maChuan,
     nut_bieu: `bieu:${maChuan}`,
@@ -6316,6 +6428,7 @@ export function traChinhSachTheoMaHs(store, maHs, { limit = 25, tai_ngay } = {})
     canh_bao_ma: ngoaiBieuThue,
     canh_bao_ngoai_bieu_thue: ngoaiBieuThue,
     canh_bao: canhBao,
+    ...(canhBaoChuyenTiepHs2028 ? { canh_bao_chuyen_tiep_hs_2028: canhBaoChuyenTiepHs2028 } : {}),
     mat_do_tb_tchq_tham_khao: tl8 || tl4
       ? {
           ma_8: tl8,

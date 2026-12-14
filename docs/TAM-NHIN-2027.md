@@ -108,3 +108,14 @@ Mọi kết nối đi qua **gói dữ liệu phát hành** hiện có, không kh
 1. Năm 2027 **dừng thêm động cơ tra cứu mới**, dồn sức cho giác quan, công văn và kết nối sản phẩm?
 2. Có bố trí **một máy chạy từ Việt Nam** để vào Cổng Hải quan, và **một người nghiệp vụ soát mẫu hằng tháng**?
 3. Thứ tự nối sản phẩm ở Quý 2: đề xuất `erp-xnk` và `ozplugin` trước, website và nội dung sau.
+
+---
+
+## 9. Kết quả nghiệm thu thực tế cả Năm 2027 (Cập nhật 14/12/2026 — Lược đồ `1.10.0`)
+
+| Quý / Mốc | Mục tiêu đề ra | Trạng thái nghiệm thu thực tế |
+|---|---|---|
+| **Quý 1/2027** (`1.7.0`) | Vá 3 lỗi im lặng `#1113/#1114/#1115`, mở Cổng Hải quan, `lop-kho@1` & `manifest.json` | **Đạt 100%** — Radar 5/5 nguồn hoạt động (`06:30 VN`), tự tải `07:00 VN` + `quet-hieu-luc-thi-hanh`, chuẩn `lop-kho@1` + vân tay `van` SHA-256 |
+| **Quý 2/2027** (`1.8.0`) | Luật đổi, 24h sau biết ai ảnh hưởng (`bang-thay-doi@1`) & CloudEvents HMAC | **Đạt 100%** — `dist/bang-thay-doi.json`, `plhq_tra_thay_doi`, đối soát lô hàng `0-PII`, quét bài viết SLA `<= 7` ngày (`0` vi phạm trên wiki) |
+| **Quý 3/2027** (`1.9.0`) | Bộ hồ sơ tuân thủ theo lô hàng (`ho-so-tuan-thu@1`), biên giới `31/2026`, SHTT `37/2026` | **Đạt 100%** — 7 phần tuân thủ (`30/30` ca vàng Q3), `thu-tuc@1`, `bien-gioi-van-chuyen@1`, `shtt-bien-gioi@1`, `eval-hard-200` lên `196/200` |
+| **Quý 4/2027** (`1.10.0`) | Dọn tồn đọng (`PR #1141`), KTSTQ 5 năm & AEO (`ktstq-aeo@1`), HS 2028 (`hs-2028-migration@1`), `eval-hard-200 >= 195/200` | **Đạt 100% (vượt đích)** — Khép `8/8` `DAN_CHIEU_VB_HET_HIEU_LUC` & `7/7` văn bản nền; **17 tệp** `dist/` + `6` tài nguyên MCP; `che_do_hau_kiem` + `24` kịch bản Q4; **`eval-hard-200 = 198/200 (99%)`**, **`0/0/0` lỗi an toàn** |

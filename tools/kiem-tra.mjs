@@ -14,6 +14,7 @@ import { docPhongVeThuongMai, kiemTraPhongVeThuongMai } from './lib/phong-ve-thu
 import { docThuTucChuyenNganh, kiemTraThuTucChuyenNganh } from './lib/thu-tuc-chuyen-nganh.mjs';
 import { docBienGioiVanChuyen, kiemTraBienGioiVanChuyen } from './lib/bien-gioi-van-chuyen.mjs';
 import { docShttBienGioi, kiemTraShttBienGioi } from './lib/shtt-bien-gioi.mjs';
+import { docKtstqAeo, kiemTraKtstqAeo } from './lib/ktstq-aeo.mjs';
 import { kiemTraLoaiHinhHaiQuan } from './lib/thuc-the-plhq.mjs';
 import { kiemTraKhoDreamDeXuat } from './lib/ngu-mo-plhq.mjs';
 
@@ -36,6 +37,7 @@ export function kiemTra(so, opts = {}) {
   const checkPvtm = opts.kiemPvtm ?? opts.kiemPhongVeThuongMai ?? (opts.root !== undefined);
   const checkThuTuc = opts.kiemThuTuc ?? opts.kiemThuTucChuyenNganh ?? (opts.root !== undefined);
   const checkBienGioiShtt = opts.kiemBienGioiShtt ?? (opts.root !== undefined);
+  const checkKtstqAeo = opts.kiemKtstqAeo ?? (opts.root !== undefined);
   const checkLoaiHinh = opts.kiemLoaiHinh ?? (opts.root !== undefined);
   const checkDream = opts.kiemDream ?? (opts.root !== undefined);
   const loi = [];
@@ -337,6 +339,18 @@ export function kiemTra(so, opts = {}) {
     }
   }
 
+  if (checkKtstqAeo) {
+    const tepKtstq = 'registry/ktstq-aeo.yaml';
+    if (existsSync(join(root, tepKtstq))) {
+      try {
+        const ktstqDoc = docKtstqAeo(root);
+        for (const msg of kiemTraKtstqAeo(ktstqDoc, so, root)) L(tepKtstq, msg);
+      } catch (e) {
+        L(tepKtstq, `không đọc được: ${e.message.split('\n')[0]}`);
+      }
+    }
+  }
+
   if (checkLoaiHinh) {
     const tepLh = 'registry/loai-hinh-hai-quan.yaml';
     if (existsSync(join(root, tepLh))) {
@@ -366,7 +380,7 @@ export function kiemTra(so, opts = {}) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
-  const r = kiemTra(napSo(), { root: ROOT, kiemChinhSachMoTa: true, kiemAnhXaAhtn: true, kiemSuaDoiDieu: true, kiemFta: true, kiemPvtm: true, kiemThuTuc: true, kiemLoaiHinh: true, kiemDream: true });
+  const r = kiemTra(napSo(), { root: ROOT, kiemChinhSachMoTa: true, kiemAnhXaAhtn: true, kiemSuaDoiDieu: true, kiemFta: true, kiemPvtm: true, kiemThuTuc: true, kiemBienGioiShtt: true, kiemKtstqAeo: true, kiemLoaiHinh: true, kiemDream: true });
   if (process.argv.includes('--json')) console.log(JSON.stringify(r, null, 2));
   else {
     for (const w of r.canhBao) console.log(`CẢNH BÁO ${w.file}: ${w.msg}`);

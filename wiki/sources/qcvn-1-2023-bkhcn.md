@@ -77,7 +77,11 @@ Quy chuẩn hiện **đang còn hiệu lực (`CON_HIEU_LUC`)** và đã đượ
 
 ### 2. Chỉ tiêu kỹ thuật cốt lõi theo từng nhóm nhiên liệu (Mục 2)
 
-- **Xăng không chì, Xăng E5 (4–5% etanol thể tích), Xăng E10 (9–10% etanol thể tích) — Bảng 1, 2, 3:**
+- **Xăng không chì (xăng khoáng RON 90/92/95/97), Xăng E5 (4–5% etanol thể tích), Xăng E10 (9–10% etanol thể tích) — Bảng 1, Bảng 2, Bảng 3:**
+  - **Trị số octan (RON), không nhỏ hơn** (phương pháp thử `TCVN 2703` / `ASTM D 2699`):
+    - **Bảng 1 — Xăng không chì** (Mục 2.1.1): Mức 2 tối thiểu **`90 / 92 / 95`**; Mức 3, Mức 4, Mức 5 tối thiểu **`92 / 95 / 97`**. Theo đó mặt hàng **xăng khoáng RON 95** nhập khẩu phải đáp ứng đầy đủ chỉ tiêu Mức 2–5 của Bảng 1 và thực hiện chứng nhận hợp quy / kiểm tra nhà nước về chất lượng nhiên liệu trước thông quan/lưu thông theo quy chuẩn của Bộ KH&CN (đồng thời khai nộp thuế suất thuế nhập khẩu ưu đãi MFN đối với mặt hàng xăng dầu theo Nghị định biểu thuế XNK hiện hành).
+    - **Bảng 2 — Xăng E5** (Mục 2.1.2): Mức 2 tối thiểu **`92 / 95`**; Mức 3, Mức 4, Mức 5 tối thiểu **`92 / 95 / 97`**.
+    - **Bảng 3 — Xăng E10** (Mục 2.1.3): Mức 2 tối thiểu **`92 / 95`**; Mức 3, Mức 4, Mức 5 tối thiểu **`92 / 95 / 97`**.
   - Phân 4 mức chất lượng (**Mức 2, 3, 4, 5**): hàm lượng lưu huỳnh tối đa giảm từ **500 mg/kg** (Mức 2) → **150 mg/kg** (Mức 3) → **50 mg/kg** (Mức 4) → **10 mg/kg** (Mức 5); hàm lượng benzen tối đa **2,5%** thể tích (Mức 2, 3) và **1,0%** thể tích (Mức 4, 5); hàm lượng chì tối đa **0,005 g/L**; tổng kim loại (Fe, Mn) tối đa **5 mg/L**.
   - Hàm lượng olefin của xăng Mức 5: tối đa **30%** thể tích trong thời hạn **68 tháng** kể từ ngày ban hành Thông tư `16-2022-tt-bkhcn`, sau thời hạn đó bắt buộc tối đa **18%** thể tích (Mục 2.1.4).
   - Hợp chất oxygenat pha xăng (Bảng 9): cấm phát hiện (`KPH`) metanol, aceton và `sec-butyl acetat + n-butyl acetat`; giới hạn MTBE tối đa **10,0%** thể tích; hàm lượng oxy tối đa **2,7%** (xăng không chì), **3,7%** khối lượng (E5/E10 theo bản gốc; riêng **Sửa đổi 01:2026** theo `19-2026-tt-bkhcn` điều chỉnh giới hạn hàm lượng oxy `≤ 4,0%` khối lượng cho xăng E10 tại Bảng 3 áp dụng từ **01/01/2027**).

@@ -83,4 +83,5 @@ Khi doanh nghiệp **khai sai hàng hóa trên tờ khai hải quan hàng nhập
 ## Related concepts
 
 - [[concepts/thu-tuc-hai-quan-xnk]] — Thủ tục khai hải quan và khai bổ sung tờ khai.
+- [[concepts/kiem-tra-sau-thong-quan-va-aeo]] — Kiểm tra sau thông quan 5 năm, checklist lưu hồ sơ và chế độ Doanh nghiệp ưu tiên AEO.
 - [[concepts/doc-tinh-trang-hieu-luc]] — Quy tắc đọc trạng thái thay thế & hồi tố có lợi khi chuyển giao nghị định.
