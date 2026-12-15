@@ -102,6 +102,14 @@ try {
   forcePreTransition('registry/van-ban/154-2026-tt-btc.yaml', 'CHUA_CO_HIEU_LUC');
   forcePreTransition('registry/van-ban/08-2023-tt-bct.yaml', 'HET_HIEU_LUC_MOT_PHAN');
   forcePreTransition('registry/van-ban/12-2018-tt-bct.yaml', 'HET_HIEU_LUC_MOT_PHAN');
+  forcePreTransition('registry/van-ban/417-2026-nd-cp.yaml', 'CHUA_CO_HIEU_LUC');
+  forcePreTransition('registry/van-ban/11-2026-qh16.yaml', 'CHUA_CO_HIEU_LUC');
+  mkdirSync(join(tmpRepo, 'wiki/summary'), { recursive: true });
+  writeFileSync(
+    join(tmpRepo, 'wiki/summary/test-ra-soat.md'),
+    '# Tóm tắt thử nghiệm\n\nÁp dụng 174/2025/NĐ-CP và 154/2026/TT-BTC.\n',
+    'utf8',
+  );
   const tmpExpectedTongTuDong = napSo(tmpRepo).vanBan.filter((d) =>
     (d.tinh_trang === 'CON_HIEU_LUC' && d.het_hieu_luc_tu && d.het_hieu_luc_tu <= '2027-01-01')
     || (d.tinh_trang === 'CHUA_CO_HIEU_LUC' && d.hieu_luc_tu && d.hieu_luc_tu <= '2027-01-01')
@@ -121,9 +129,14 @@ try {
   });
   const lapLai = phanTichChuyenHieuLuc({ root: tmpRepo, ngay: '2027-01-01' });
 
-  t('--ghi trên tmpdir(): cập nhật đúng toàn bộ YAML đến hạn, giữ nguyên HET_HIEU_LUC_MOT_PHAN, kiemTra(2027-01-01) đạt 0 lỗi 0 cảnh báo & idempotent',
+  t('--ghi trên tmpdir(): cập nhật đúng toàn bộ YAML đến hạn, giữ nguyên HET_HIEU_LUC_MOT_PHAN, ghi nhận wiki_can_ra_soat, không chạm 2027-03-01, kiemTra(2027-01-01) đạt 0 lỗi 0 cảnh báo & idempotent',
     applied.ghi === true
     && applied.da_ghi.length === tmpExpectedTongTuDong
+    && applied.wiki_can_ra_soat.length > 0
+    && applied.wiki_can_ra_soat.some((w) => w.file === 'wiki/summary/test-ra-soat.md')
+    && applied.can_soat_tay.some((x) => x.so_hieu === '08/2023/TT-BCT')
+    && applied.can_soat_tay.some((x) => x.so_hieu === '12/2018/TT-BCT')
+    && !applied.chuyen_trang_thai.some((x) => x.so_hieu === '417/2026/NĐ-CP' || x.so_hieu === '11/2026/QH16')
     && tt174.tinh_trang === 'HET_HIEU_LUC'
     && tt154.tinh_trang === 'CON_HIEU_LUC'
     && tt08.tinh_trang === 'HET_HIEU_LUC_MOT_PHAN'
@@ -133,9 +146,33 @@ try {
     && lapLai.chuyen_trang_thai.length === 0,
     JSON.stringify({
       daGhi: applied.da_ghi.length,
+      wikiCanRaSoat: applied.wiki_can_ra_soat,
+      canSoatTay: applied.can_soat_tay.map((x) => x.so_hieu),
       loi: ktSauChuyen.loi,
       canhBao: ktSauChuyen.canhBao,
       lapLai: lapLai.chuyen_trang_thai.length,
+    }));
+
+  const appliedThang3 = apDungChuyenHieuLuc({ root: tmpRepo, ngay: '2027-03-01', ghi: true });
+  const tt417 = yaml.load(readFileSync(join(tmpRepo, 'registry/van-ban/417-2026-nd-cp.yaml'), 'utf8'), { schema: yaml.CORE_SCHEMA });
+  const tt11 = yaml.load(readFileSync(join(tmpRepo, 'registry/van-ban/11-2026-qh16.yaml'), 'utf8'), { schema: yaml.CORE_SCHEMA });
+  const ktThang3 = kiemTra(napSo(tmpRepo), {
+    today: '2027-03-01',
+    root: ROOT,
+    kiemChinhSachMoTa: false,
+    kiemAnhXaAhtn: false,
+  });
+  t('--ghi 2027-03-01 trên tmpRepo: chuyển 417/2026/NĐ-CP & 11/2026/QH16 sang CON_HIEU_LUC và kiemTra(2027-03-01) đạt 0 lỗi 0 cảnh báo',
+    appliedThang3.ghi === true
+    && tt417.tinh_trang === 'CON_HIEU_LUC'
+    && tt11.tinh_trang === 'CON_HIEU_LUC'
+    && ktThang3.loi.length === 0
+    && ktThang3.canhBao.length === 0,
+    JSON.stringify({
+      tt417: tt417.tinh_trang,
+      tt11: tt11.tinh_trang,
+      loi: ktThang3.loi,
+      canhBao: ktThang3.canhBao,
     }));
 
   // 3. Test thêm edge case CHUA_CO_HIEU_LUC vừa chạm hieu_luc_tu vừa chạm het_hieu_luc_tu -> thẳng HET_HIEU_LUC

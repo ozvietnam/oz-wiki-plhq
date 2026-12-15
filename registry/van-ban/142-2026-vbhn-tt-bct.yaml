@@ -22,6 +22,10 @@ quan_he:
     - so_hieu: 36/2019/TT-BCT
       tu_ngay: '2026-07-01'
       can_cu: Điều 18 khoản 2 điểm b Thông tư 34/2026/TT-BCT (VBHN 142/2026/VBHN-TT-BCT)
+    - so_hieu: 38/2025/TT-BCT
+      pham_vi: Điều 10
+      tu_ngay: '2026-07-01'
+      can_cu: Điều 18 khoản 2 điểm c Thông tư 34/2026/TT-BCT (VBHN 142/2026/VBHN-TT-BCT)
 nguon:
   - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220614
     truy_cap: '2026-12-15'
@@ -30,7 +34,7 @@ nguon:
 toan_van: raw/download/datafiles.chinhphu.vn/142-2026-vbhn-tt-bct.pdf
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đã đọc toàn văn PDF ký số bậc A trên datafiles.chinhphu.vn (142-vbhn-bct.signed.pdf, 36 trang có lớp chữ, SHA-256 164d24dbe45f360085ab6a56471edc37d6ae679080c574348109974ecf07c472) và đối chiếu thẻ vanban.chinhphu.vn (docid=220614): Thứ trưởng Nguyễn Việt Sơn ký xác thực ngày 12-12-2026, hợp nhất Thông tư 34/2026/TT-BCT ngày 30-06-2026 (có hiệu lực từ 01-07-2026) và Quyết định 3324/QĐ-BCT ngày 11-12-2026 đính chính Thông tư 34/2026/TT-BCT (chưa mở mục riêng); Điều 18 khoản 2 bãi bỏ 36/2019/TT-BCT (cùng 46/2015/TT-BCT, Điều 10 38/2025/TT-BCT chưa có trong sổ); đang còn hiệu lực.'
+  pham_vi: 'Đã đọc toàn văn PDF ký số bậc A trên datafiles.chinhphu.vn (142-vbhn-bct.signed.pdf, 36 trang có lớp chữ, SHA-256 164d24dbe45f360085ab6a56471edc37d6ae679080c574348109974ecf07c472) và đối chiếu thẻ vanban.chinhphu.vn (docid=220614): Thứ trưởng Nguyễn Việt Sơn ký xác thực ngày 12-12-2026, hợp nhất Thông tư 34/2026/TT-BCT ngày 30-06-2026 (có hiệu lực từ 01-07-2026) và Quyết định 3324/QĐ-BCT ngày 11-12-2026 đính chính Thông tư 34/2026/TT-BCT (chưa mở mục riêng); Điều 18 khoản 2 bãi bỏ 36/2019/TT-BCT và Điều 10 38/2025/TT-BCT (cả hai đều có trong sổ; riêng 46/2015/TT-BCT chưa mở mục riêng trong sổ); đang còn hiệu lực.'
   hieu_luc_da_doi_chieu: true
   ngay: '2026-12-15'
   boi: antigravity@ozvietnam
