@@ -1,0 +1,41 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 142/2026/VBHN-TT-BCT
+so_hieu_khac:
+  - 142/VBHN-BCT
+loai: VAN_BAN_HOP_NHAT
+ten: Thông tư quy định về quản lý chất lượng sản phẩm, hàng hóa thuộc trách nhiệm quản lý nhà nước của Bộ Công Thương
+co_quan: BCT
+ngay_ban_hanh: '2026-12-12'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bct
+  - kiem-tra-chuyen-nganh/khung-chat-luong
+quan_he:
+  huong_dan:
+    - so_hieu: 05/2007/QH12
+      pham_vi: Luật Chất lượng sản phẩm, hàng hóa
+    - so_hieu: 78/2025/QH15
+      pham_vi: Luật sửa đổi, bổ sung một số điều của Luật Chất lượng sản phẩm, hàng hóa
+    - so_hieu: 37/2026/NĐ-CP
+      pham_vi: Quy định chi tiết và biện pháp tổ chức, hướng dẫn thi hành Luật Chất lượng sản phẩm, hàng hóa
+  bai_bo:
+    - so_hieu: 36/2019/TT-BCT
+      tu_ngay: '2026-07-01'
+      can_cu: Điều 18 khoản 2 điểm b Thông tư 34/2026/TT-BCT (VBHN 142/2026/VBHN-TT-BCT)
+    - so_hieu: 38/2025/TT-BCT
+      pham_vi: Điều 10
+      tu_ngay: '2026-07-01'
+      can_cu: Điều 18 khoản 2 điểm c Thông tư 34/2026/TT-BCT (VBHN 142/2026/VBHN-TT-BCT)
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220614
+    truy_cap: '2026-12-15'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/142-vbhn-bct.signed.pdf
+    truy_cap: '2026-12-15'
+toan_van: raw/download/datafiles.chinhphu.vn/142-2026-vbhn-tt-bct.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đọc toàn văn PDF ký số bậc A trên datafiles.chinhphu.vn (142-vbhn-bct.signed.pdf, 36 trang có lớp chữ, SHA-256 164d24dbe45f360085ab6a56471edc37d6ae679080c574348109974ecf07c472) và đối chiếu thẻ vanban.chinhphu.vn (docid=220614): Thứ trưởng Nguyễn Việt Sơn ký xác thực ngày 12-12-2026, hợp nhất Thông tư 34/2026/TT-BCT ngày 30-06-2026 (có hiệu lực từ 01-07-2026) và Quyết định 3324/QĐ-BCT ngày 11-12-2026 đính chính Thông tư 34/2026/TT-BCT (chưa mở mục riêng); Điều 18 khoản 2 bãi bỏ 36/2019/TT-BCT và Điều 10 38/2025/TT-BCT (cả hai đều có trong sổ; riêng 46/2015/TT-BCT chưa mở mục riêng trong sổ); đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-15'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Đáp ứng nhu cầu tra cứu thực tế (#1144) và Radar (#1154). Hợp nhất Thông tư 34/2026/TT-BCT (hiệu lực 01/07/2026) và Quyết định đính chính 3324/QĐ-BCT (11/12/2026) về quản lý chất lượng sản phẩm, hàng hóa của Bộ Công Thương.'

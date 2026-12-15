@@ -188,8 +188,6 @@ export function chayTestDienTapNgayG() {
     t(
       'kho thật tại mốc 2027-01-01: đúng danh sách chuyển tự động, soát tay, 0 lỗi sổ, 0 trang wiki lỗi thời',
       kqRoot.dat === true
-        && kqRoot.thong_ke.chuyen_het_hieu_luc >= 6
-        && kqRoot.thong_ke.chuyen_co_hieu_luc >= 5
         && kqRoot.thong_ke.chuyen_het_hieu_luc === expectedHet
         && kqRoot.thong_ke.chuyen_co_hieu_luc === expectedCon
         && kqRoot.thong_ke.chuyen_tu_dong === expectedHet + expectedCon

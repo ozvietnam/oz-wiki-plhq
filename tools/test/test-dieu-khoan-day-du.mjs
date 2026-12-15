@@ -582,7 +582,87 @@ try {
     assert.deepEqual(kq.loi, []);
   });
 
-  console.log(`\n${passed}/9 test điều khoản đầy đủ đạt.`);
+  // 10. Tiêu đề Điều N tuần tự thiếu dấu chấm/hai chấm (như Điều 13 VBHN) không nuốt nhầm "Điều N+1 Nghị định này."
+  await test('chayTrichDieuKhoanDayDu tách đúng Điều N tuần tự không dấu chấm và bỏ qua tham chiếu gãy dòng', () => {
+    const tmp = makeTmp();
+    mkdirSync(join(tmp, 'raw'), { recursive: true });
+    const fakePdfRel = 'raw/142-nodot-test.pdf';
+    writeFileSync(join(tmp, fakePdfRel), 'fake-nodot-content', 'utf8');
+    const shaPdf = createHash('sha256').update('fake-nodot-content').digest('hex');
+
+    const rawPdfText = [
+      'Điều 1. Phạm vi điều chỉnh',
+      '1. Thông tư này quy định chi tiết quản lý chất lượng sản phẩm, hàng hóa.',
+      'Điều 2 Trách nhiệm của cơ quan chuyên môn',
+      '1. Tổ chức thực hiện kiểm tra chuyên ngành theo đúng quy định tại',
+      'Điều 3 Nghị định này.',
+      '2. Phối hợp công bố danh mục hàng hóa thuộc diện kiểm tra chuyên ngành.',
+      'Điều 3. Hiệu lực thi hành',
+      '1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2027.',
+      '',
+    ].join('\n');
+
+    writeMinimalRegistry(tmp, [
+      {
+        slug: '142-nodot-test',
+        data: {
+          so_hieu: '142/2026/VBHN-TT-TEST',
+          loai: 'VAN_BAN_HOP_NHAT',
+          ten: 'Thử nghiệm Điều thiếu dấu chấm câu',
+          ngay_ban_hanh: '2026-12-12',
+          hieu_luc_tu: '2026-07-01',
+          tinh_trang: 'CON_HIEU_LUC',
+          nhanh: ['kiem-tra-chuyen-nganh/bct'],
+          nguon: [{ url: 'https://vbpl.vn/test-nodot', truy_cap: '2026-12-15' }],
+          toan_van: fakePdfRel,
+          xac_minh: {
+            muc: 'NGUON_A',
+            pham_vi: 'test',
+            hieu_luc_da_doi_chieu: true,
+            ngay: '2026-12-15',
+            boi: 'test',
+            dieu_khoan: [
+              {
+                dieu: 1,
+                noi_dung: 'Điều 1. Phạm vi điều chỉnh 1. Thông tư này quy định chi tiết quản lý chất lượng sản phẩm, hàng hóa.',
+                trang_pdf: 1,
+                sha256_pdf: shaPdf,
+              },
+            ],
+          },
+        },
+      },
+    ]);
+
+    const resTrich = chayTrichDieuKhoanDayDu({
+      root: tmp,
+      write: true,
+      slugs: ['142-nodot-test'],
+      coPdftotext: true,
+      docPdf: () => rawPdfText,
+    });
+    assert.equal(resTrich.da_trich, 1);
+
+    const rows = readFileSync(join(tmp, 'data/dieu-khoan-day-du/142-nodot-test.dieu.jsonl'), 'utf8')
+      .trim()
+      .split('\n')
+      .map((l) => JSON.parse(l));
+    assert.deepEqual([...new Set(rows.map((r) => r.dieu))], [1, 2, 3]);
+    const dieu2 = rows.find((r) => r.dieu === 2);
+    const dieu3 = rows.find((r) => r.dieu === 3);
+    assert.ok(dieu2.noi_dung.includes('Trách nhiệm của cơ quan chuyên môn'));
+    assert.ok(dieu2.noi_dung.includes('Phối hợp công bố danh mục hàng hóa'));
+    assert.ok(dieu3.noi_dung.startsWith('Điều 3. Hiệu lực thi hành'));
+
+    const kq = kiemTraDieuKhoan(napSo(tmp), {
+      root: tmp,
+      coPdftotext: true,
+      docPdf: () => rawPdfText,
+    });
+    assert.deepEqual(kq.loi, []);
+  });
+
+  console.log(`\n${passed}/10 test điều khoản đầy đủ đạt.`);
 } finally {
   for (const d of tmpDirs) {
     rmSync(d, { recursive: true, force: true });
