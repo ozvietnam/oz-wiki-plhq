@@ -1,4 +1,4 @@
-# Quan hệ cũ – mới giữa các văn bản — 2026-12-14
+# Quan hệ cũ – mới giữa các văn bản — 2026-12-15
 
 Mũi tên đi từ văn bản MỚI tới văn bản bị tác động. Sinh tự động bằng `node tools/dung.mjs`.
 
@@ -364,6 +364,8 @@ flowchart LR
   n_30_2014_TT_BNNPTNT["30/2014/TT-BNNPTNT<br/>hết hiệu lực"]
   n_140_VBHN_TT_BCT["140/VBHN-TT-BCT<br/>còn hiệu lực"]
   n_68_2026_TT_BCT["68/2026/TT-BCT<br/>còn hiệu lực"]
+  n_142_2026_VBHN_TT_BCT["142/2026/VBHN-TT-BCT<br/>còn hiệu lực"]
+  n_36_2019_TT_BCT["36/2019/TT-BCT<br/>hết hiệu lực"]
   n_146_2025_QH15["146/2025/QH15<br/>còn hiệu lực"]
   n_72_2020_QH14["72/2020/QH14<br/>hết hiệu lực một phần"]
   n_41_2013_QH13["41/2013/QH13<br/>hết hiệu lực một phần"]
@@ -578,6 +580,8 @@ flowchart LR
   n_139_2026_VBHN_TT_BCT -->|hợp nhất| n_74_2026_TT_BCT
   n_14_2024_TT_BNNPTNT -->|thay thế từ 2024-12-15| n_30_2014_TT_BNNPTNT
   n_140_VBHN_TT_BCT -->|hợp nhất| n_68_2026_TT_BCT
+  n_142_2026_VBHN_TT_BCT -->|bãi bỏ từ 2026-07-01| n_36_2019_TT_BCT
+  n_142_2026_VBHN_TT_BCT -->|bãi bỏ Điều 10 từ 2026-07-01| n_38_2025_TT_BCT
   n_146_2025_QH15 -->|sửa đổi| n_72_2020_QH14
   n_146_2025_QH15 -->|sửa đổi| n_41_2013_QH13
   n_146_2025_QH15 -->|sửa đổi| n_79_2015_QH13

@@ -1,6 +1,6 @@
 {
-  "ngay": "2026-12-14",
-  "tong": 3090,
+  "ngay": "2026-12-15",
+  "tong": 3089,
   "diem": [
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
@@ -5445,15 +5445,6 @@
       "muc_tieu": "1823/TB-TCHQ/2018",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "SAP_CO_HIEU_LUC",
-      "muc": "Vừa",
-      "tieuDe": "1828/QĐ-CHQ có hiệu lực ngày 2026-12-15",
-      "muc_tieu": "1828/QĐ-CHQ",
-      "viec": "Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.",
-      "luong": "doc-hieu",
       "trongSo": 0
     },
     {
@@ -16923,6 +16914,15 @@
       "trongSo": 0
     },
     {
+      "ma": "SAP_CO_HIEU_LUC",
+      "muc": "Vừa",
+      "tieuDe": "439/2026/NĐ-CP có hiệu lực ngày 2027-02-01",
+      "muc_tieu": "439/2026/NĐ-CP",
+      "viec": "Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.",
+      "luong": "doc-hieu",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "447/TB-TCHQ/2019: TB-TCHQ chưa có nguồn chính thống",
@@ -17478,15 +17478,6 @@
       "muc_tieu": "4847/TB-TCHQ/2018",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "SAP_CO_HIEU_LUC",
-      "muc": "Vừa",
-      "tieuDe": "49/2026/TT-BNNMT có hiệu lực ngày 2026-12-15",
-      "muc_tieu": "49/2026/TT-BNNMT",
-      "viec": "Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.",
-      "luong": "doc-hieu",
       "trongSo": 0
     },
     {

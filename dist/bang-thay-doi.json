@@ -1,35 +1,138 @@
 {
-  "phien_ban": "2026-12-14",
+  "phien_ban": "2026-12-15",
   "luoc_do_phien_ban": "1.10.0",
   "chuan_thay_doi": "bang-thay-doi@1",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
-  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-14).",
+  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-15).",
   "mien_tru": "Thông tin pháp luật dùng để tra cứu tham khảo, không phải tư vấn pháp lý.",
   "che_do_so_sanh": "SO_SANH_BAN_CHUP",
   "tu_phien_ban": "2026-12-14",
-  "den_phien_ban": "2026-12-14",
-  "co_thay_doi": false,
+  "den_phien_ban": "2026-12-15",
+  "co_thay_doi": true,
   "thong_ke": {
-    "van_ban_moi": 0,
+    "van_ban_moi": 2,
     "van_ban_go_bo": 0,
-    "doi_tinh_trang": 0,
-    "canh_quan_he_moi": 0,
-    "dieu_khoan_bi_sua": 0,
+    "doi_tinh_trang": 2,
+    "canh_quan_he_moi": 2,
+    "dieu_khoan_bi_sua": 1,
     "so_van_ban_bo_sung_dieu_khoan_nguon_a": 0,
     "pvtm_thay_doi": 0,
     "fta_thay_doi": 0,
     "thu_tuc_anh_huong": 0,
     "ma_hs_anh_huong": 0
   },
-  "van_ban_moi": [],
+  "van_ban_moi": [
+    {
+      "id": "vb:142-2026-vbhn-tt-bct",
+      "slug": "142-2026-vbhn-tt-bct",
+      "so_hieu": "142/2026/VBHN-TT-BCT",
+      "loai": "VAN_BAN_HOP_NHAT",
+      "ten": "Thông tư quy định về quản lý chất lượng sản phẩm, hàng hóa thuộc trách nhiệm quản lý nhà nước của Bộ Công Thương",
+      "hieu_luc_tu": null,
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bct",
+        "kiem-tra-chuyen-nganh/khung-chat-luong"
+      ],
+      "van": "8a437b9d89ccc37a3bf50e3ed6f80ef882fb45ab17e08f46b63d21e5dbeb3484",
+      "ma_hs_lien_quan": [],
+      "thu_tuc_anh_huong": []
+    },
+    {
+      "id": "vb:439-2026-nd-cp",
+      "slug": "439-2026-nd-cp",
+      "so_hieu": "439/2026/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định việc thành lập và hoạt động kho, bãi, địa điểm tập kết, kiểm tra, giám sát hàng hóa xuất khẩu, nhập khẩu",
+      "hieu_luc_tu": "2027-02-01",
+      "tinh_trang": "CHUA_CO_HIEU_LUC",
+      "nhanh": [
+        "hai-quan/kiem-tra-giam-sat",
+        "hai-quan/thu-tuc"
+      ],
+      "van": "09360cfdada9a44d22d869825907c8d4ed869d990c8ae27bcaafc2eb10c612fc",
+      "ma_hs_lien_quan": [],
+      "thu_tuc_anh_huong": []
+    }
+  ],
   "van_ban_go_bo": [],
-  "doi_tinh_trang": [],
-  "canh_quan_he_moi": [],
-  "dieu_khoan_bi_sua": [],
+  "doi_tinh_trang": [
+    {
+      "id": "vb:1828-qd-chq-2026",
+      "slug": "1828-qd-chq-2026",
+      "so_hieu": "1828/QĐ-CHQ",
+      "ten": "Về việc ban hành Quy trình kiểm tra xuất xứ hàng hóa xuất khẩu, nhập khẩu sau khi hàng hóa đã được thông quan",
+      "trang_thai_cu": "CHUA_CO_HIEU_LUC",
+      "trang_thai_moi": "CON_HIEU_LUC",
+      "ngay_moc": "2026-12-15",
+      "thay_the_boi": [],
+      "bai_bo_boi": [],
+      "sua_doi_boi": [],
+      "tam_ngung_boi": [],
+      "van_cu": "4e54d30dde87144214f27ac2ac944cde2655b9afe816cf778ce36c07a887993b",
+      "van_moi": "eda480ec252f1d8278ae9c379853f561c2560b3462a62055521ddd70c45b3c40",
+      "ma_hs_anh_huong": [],
+      "thu_tuc_anh_huong": []
+    },
+    {
+      "id": "vb:49-2026-tt-bnnmt",
+      "slug": "49-2026-tt-bnnmt",
+      "so_hieu": "49/2026/TT-BNNMT",
+      "ten": "Quy định về kiểm soát giết mổ và kiểm tra vệ sinh thú y",
+      "trang_thai_cu": "CHUA_CO_HIEU_LUC",
+      "trang_thai_moi": "CON_HIEU_LUC",
+      "ngay_moc": "2026-12-15",
+      "thay_the_boi": [],
+      "bai_bo_boi": [],
+      "sua_doi_boi": [],
+      "tam_ngung_boi": [],
+      "van_cu": "3cf311bc00e7969c7039bad8f71889a8f78f3667564b92f8068cacb7a12ebe0b",
+      "van_moi": "78be38dd970206d47c6c2d5ef34101505dca6311f3a850f6019322433be9e912",
+      "ma_hs_anh_huong": [],
+      "thu_tuc_anh_huong": []
+    }
+  ],
+  "canh_quan_he_moi": [
+    {
+      "loai_quan_he": "bai_bo",
+      "tu": "142/2026/VBHN-TT-BCT",
+      "den": "36/2019/TT-BCT",
+      "pham_vi": null,
+      "tu_ngay": "2026-07-01",
+      "can_cu": "Điều 18 khoản 2 điểm b Thông tư 34/2026/TT-BCT (VBHN 142/2026/VBHN-TT-BCT)",
+      "ma_hs_anh_huong": [],
+      "thu_tuc_anh_huong": []
+    },
+    {
+      "loai_quan_he": "bai_bo",
+      "tu": "142/2026/VBHN-TT-BCT",
+      "den": "38/2025/TT-BCT",
+      "pham_vi": "Điều 10",
+      "tu_ngay": "2026-07-01",
+      "can_cu": "Điều 18 khoản 2 điểm c Thông tư 34/2026/TT-BCT (VBHN 142/2026/VBHN-TT-BCT)",
+      "ma_hs_anh_huong": [],
+      "thu_tuc_anh_huong": []
+    }
+  ],
+  "dieu_khoan_bi_sua": [
+    {
+      "id": "vb:38-2025-tt-bct:d:10",
+      "so_hieu": "38/2025/TT-BCT",
+      "dieu": 10,
+      "loai_bien_dong": "TRANG_THAI_DIEU_DOI",
+      "trang_thai_dieu_cu": "NGUYEN_BAN",
+      "trang_thai_dieu": "DA_BAI_BO",
+      "van_ban_tac_dong": null,
+      "van_cu": "c80c3c0490069f3c205e6bd8b8a9300d76d6e8c3d48c34e7bd84dc5701da10cf",
+      "van_moi": "c80c3c0490069f3c205e6bd8b8a9300d76d6e8c3d48c34e7bd84dc5701da10cf",
+      "ma_hs_anh_huong": [],
+      "thu_tuc_anh_huong": []
+    }
+  ],
   "pvtm_thay_doi": [],
   "fta_thay_doi": [],
   "thu_tuc_anh_huong": [],
   "ma_hs_anh_huong": [],
-  "van": "452cbe5cb974790dcabb6d099c4ca631ec4a6f9304db7cab88389858727df599"
+  "van": "91e865f7be1bb16fd2b1ea357edff9a4f22dca28b2e53876f39baa9fdd7162f8"
 }

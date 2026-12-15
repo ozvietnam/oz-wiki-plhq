@@ -1,9 +1,9 @@
 {
-  "phien_ban": "2026-12-14",
+  "phien_ban": "2026-12-15",
   "luoc_do_phien_ban": "1.10.0",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
-  "tong": 3551,
+  "tong": 3553,
   "van_ban": [
     {
       "id": "vb:01-2009-tt-bkhcn",
@@ -4596,6 +4596,12 @@
             "tu": "14/2026/TT-BKHCN",
             "quan_he": "huong_dan",
             "so_hieu": "05/2007/QH12"
+          },
+          {
+            "tu": "142/2026/VBHN-TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "05/2007/QH12",
+            "pham_vi": "Luật Chất lượng sản phẩm, hàng hóa"
           },
           {
             "tu": "20/2022/TT-BCT",
@@ -40431,6 +40437,74 @@
       }
     },
     {
+      "id": "vb:142-2026-vbhn-tt-bct",
+      "so_hieu": "142/2026/VBHN-TT-BCT",
+      "so_hieu_khac": [
+        "142/VBHN-BCT"
+      ],
+      "loai": "VAN_BAN_HOP_NHAT",
+      "ten": "Thông tư quy định về quản lý chất lượng sản phẩm, hàng hóa thuộc trách nhiệm quản lý nhà nước của Bộ Công Thương",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2026-12-12",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bct",
+        "kiem-tra-chuyen-nganh/khung-chat-luong"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "05/2007/QH12",
+            "pham_vi": "Luật Chất lượng sản phẩm, hàng hóa"
+          },
+          {
+            "so_hieu": "78/2025/QH15",
+            "pham_vi": "Luật sửa đổi, bổ sung một số điều của Luật Chất lượng sản phẩm, hàng hóa"
+          },
+          {
+            "so_hieu": "37/2026/NĐ-CP",
+            "pham_vi": "Quy định chi tiết và biện pháp tổ chức, hướng dẫn thi hành Luật Chất lượng sản phẩm, hàng hóa"
+          }
+        ],
+        "bai_bo": [
+          {
+            "so_hieu": "36/2019/TT-BCT",
+            "tu_ngay": "2026-07-01",
+            "can_cu": "Điều 18 khoản 2 điểm b Thông tư 34/2026/TT-BCT (VBHN 142/2026/VBHN-TT-BCT)"
+          },
+          {
+            "so_hieu": "38/2025/TT-BCT",
+            "pham_vi": "Điều 10",
+            "tu_ngay": "2026-07-01",
+            "can_cu": "Điều 18 khoản 2 điểm c Thông tư 34/2026/TT-BCT (VBHN 142/2026/VBHN-TT-BCT)"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220614",
+          "truy_cap": "2026-12-15"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/142-vbhn-bct.signed.pdf",
+          "truy_cap": "2026-12-15"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/142-2026-vbhn-tt-bct.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF ký số bậc A trên datafiles.chinhphu.vn (142-vbhn-bct.signed.pdf, 36 trang có lớp chữ, SHA-256 164d24dbe45f360085ab6a56471edc37d6ae679080c574348109974ecf07c472) và đối chiếu thẻ vanban.chinhphu.vn (docid=220614): Thứ trưởng Nguyễn Việt Sơn ký xác thực ngày 12-12-2026, hợp nhất Thông tư 34/2026/TT-BCT ngày 30-06-2026 (có hiệu lực từ 01-07-2026) và Quyết định 3324/QĐ-BCT ngày 11-12-2026 đính chính Thông tư 34/2026/TT-BCT (chưa mở mục riêng); Điều 18 khoản 2 bãi bỏ 36/2019/TT-BCT và Điều 10 38/2025/TT-BCT (cả hai đều có trong sổ; riêng 46/2015/TT-BCT chưa mở mục riêng trong sổ); đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-15",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#1144) và Radar (#1154). Hợp nhất Thông tư 34/2026/TT-BCT (hiệu lực 01/07/2026) và Quyết định đính chính 3324/QĐ-BCT (11/12/2026) về quản lý chất lượng sản phẩm, hàng hóa của Bộ Công Thương.",
+      "slug": "142-2026-vbhn-tt-bct",
+      "van": "8a437b9d89ccc37a3bf50e3ed6f80ef882fb45ab17e08f46b63d21e5dbeb3484",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:1420-tb-tchq-2022",
       "so_hieu": "1420/TB-TCHQ/2022",
       "loai": "THONG_BAO",
@@ -58717,7 +58791,7 @@
       "co_quan": "CHQ",
       "ngay_ban_hanh": "2026-11-12",
       "hieu_luc_tu": "2026-12-15",
-      "tinh_trang": "CHUA_CO_HIEU_LUC",
+      "tinh_trang": "CON_HIEU_LUC",
       "nhanh": [
         "xuat-xu-fta/quy-tac-xuat-xu",
         "hai-quan/kiem-tra-giam-sat",
@@ -58786,7 +58860,7 @@
         "raw/ocr/1828-qd-chq-2026.ocr.txt"
       ],
       "slug": "1828-qd-chq-2026",
-      "van": "4e54d30dde87144214f27ac2ac944cde2655b9afe816cf778ce36c07a887993b",
+      "van": "eda480ec252f1d8278ae9c379853f561c2560b3462a62055521ddd70c45b3c40",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -115319,7 +115393,17 @@
       "slug": "36-2019-tt-bct",
       "van": "a0c37c814ad293ace5aaaa2cea25ba21f963e70548a65cfd296f74ef78a7b71a",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "bi_bai_bo_boi": [
+          {
+            "tu": "142/2026/VBHN-TT-BCT",
+            "quan_he": "bai_bo",
+            "so_hieu": "36/2019/TT-BCT",
+            "tu_ngay": "2026-07-01",
+            "can_cu": "Điều 18 khoản 2 điểm b Thông tư 34/2026/TT-BCT (VBHN 142/2026/VBHN-TT-BCT)"
+          }
+        ]
+      }
     },
     {
       "id": "vb:36-2024-qh15",
@@ -118128,6 +118212,12 @@
             "so_hieu": "37/2026/NĐ-CP"
           },
           {
+            "tu": "142/2026/VBHN-TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "37/2026/NĐ-CP",
+            "pham_vi": "Quy định chi tiết và biện pháp tổ chức, hướng dẫn thi hành Luật Chất lượng sản phẩm, hàng hóa"
+          },
+          {
             "tu": "16/2026/TT-BNV",
             "quan_he": "huong_dan",
             "so_hieu": "37/2026/NĐ-CP"
@@ -120695,6 +120785,14 @@
             "pham_vi": "Điều 7",
             "tu_ngay": "2026-01-17",
             "can_cu": "khoản 3 Điều 12 Thông tư 01/2026/TT-BCT"
+          },
+          {
+            "tu": "142/2026/VBHN-TT-BCT",
+            "quan_he": "bai_bo",
+            "so_hieu": "38/2025/TT-BCT",
+            "pham_vi": "Điều 10",
+            "tu_ngay": "2026-07-01",
+            "can_cu": "Điều 18 khoản 2 điểm c Thông tư 34/2026/TT-BCT (VBHN 142/2026/VBHN-TT-BCT)"
           },
           {
             "tu": "26/2026/TT-BCT",
@@ -133502,6 +133600,58 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:439-2026-nd-cp",
+      "so_hieu": "439/2026/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định việc thành lập và hoạt động kho, bãi, địa điểm tập kết, kiểm tra, giám sát hàng hóa xuất khẩu, nhập khẩu",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2026-12-11",
+      "hieu_luc_tu": "2027-02-01",
+      "tinh_trang": "CHUA_CO_HIEU_LUC",
+      "nhanh": [
+        "hai-quan/kiem-tra-giam-sat",
+        "hai-quan/thu-tuc"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "54/2014/QH13",
+            "pham_vi": "Luật Hải quan (sửa đổi bởi Luật 90/2025/QH15)"
+          },
+          {
+            "so_hieu": "90/2025/QH15",
+            "pham_vi": "Luật sửa đổi Luật Hải quan và các luật liên quan"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220580",
+          "truy_cap": "2026-12-15"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/439_2026_ndcp_11122026-signed.signed.pdf",
+          "truy_cap": "2026-12-15"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/439-2026-nd-cp.pdf",
+        "raw/ocr/439-2026-nd-cp.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF ký số bậc A (15 trang ảnh quét, SHA-256 45d253dc4776cc84df91d2b548089573a34b9fd87c879cfe5fdccdfd99bad4cc, bản OCR tại raw/ocr/439-2026-nd-cp.ocr.txt) và thẻ vanban.chinhphu.vn (docid=220580): Phó Thủ tướng Nguyễn Văn Thắng ký thay Thủ tướng (TM. Chính phủ) ban hành ngày 11-12-2026; Điều 11 khoản 1 quy định có hiệu lực thi hành từ ngày 01-02-2027 và khoản 2 bãi bỏ Nghị định 68/2016/NĐ-CP & 67/2020/NĐ-CP (các văn bản bị bãi bỏ chưa mở mục riêng trong sổ). Tại ngày đối chiếu (15-12-2026) văn bản chưa có hiệu lực (CHUA_CO_HIEU_LUC).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-15",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Radar văn bản mới (#1154). Quy định điều kiện, thủ tục thành lập, mở rộng, thu hẹp, tạm dừng, chấm dứt hoạt động kho ngoại quan, CFS và địa điểm tập kết, kiểm tra, giám sát hàng hóa XNK; hiệu lực từ 01/02/2027.",
+      "slug": "439-2026-nd-cp",
+      "van": "09360cfdada9a44d22d869825907c8d4ed869d990c8ae27bcaafc2eb10c612fc",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:44-2001-tt-bkhcnmt",
       "so_hieu": "44/2001/TT-BKHCNMT",
       "loai": "THONG_TU",
@@ -140597,7 +140747,7 @@
       "co_quan": "BNNMT",
       "ngay_ban_hanh": "2026-10-31",
       "hieu_luc_tu": "2026-12-15",
-      "tinh_trang": "CHUA_CO_HIEU_LUC",
+      "tinh_trang": "CON_HIEU_LUC",
       "nhanh": [
         "kiem-tra-chuyen-nganh/kiem-dich",
         "kiem-tra-chuyen-nganh/bnnmt"
@@ -140689,7 +140839,7 @@
       },
       "ghi_chu": "Đóng issue",
       "slug": "49-2026-tt-bnnmt",
-      "van": "3cf311bc00e7969c7039bad8f71889a8f78f3667564b92f8068cacb7a12ebe0b",
+      "van": "78be38dd970206d47c6c2d5ef34101505dca6311f3a850f6019322433be9e912",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -147731,6 +147881,12 @@
             "quan_he": "huong_dan",
             "so_hieu": "54/2014/QH13",
             "pham_vi": "Luật Hải quan"
+          },
+          {
+            "tu": "439/2026/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "54/2014/QH13",
+            "pham_vi": "Luật Hải quan (sửa đổi bởi Luật 90/2025/QH15)"
           },
           {
             "tu": "45/2016/NĐ-CP",
@@ -172794,6 +172950,12 @@
             "so_hieu": "78/2025/QH15"
           },
           {
+            "tu": "142/2026/VBHN-TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "78/2025/QH15",
+            "pham_vi": "Luật sửa đổi, bổ sung một số điều của Luật Chất lượng sản phẩm, hàng hóa"
+          },
+          {
             "tu": "31/2026/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "78/2025/QH15"
@@ -179499,6 +179661,12 @@
             "tu": "182/2025/NĐ-CP",
             "quan_he": "huong_dan",
             "so_hieu": "90/2025/QH15"
+          },
+          {
+            "tu": "439/2026/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "90/2025/QH15",
+            "pham_vi": "Luật sửa đổi Luật Hải quan và các luật liên quan"
           }
         ]
       }

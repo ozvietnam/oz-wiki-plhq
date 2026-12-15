@@ -1,9 +1,9 @@
 {
- "phien_ban": "2026-12-14",
+ "phien_ban": "2026-12-15",
  "luoc_do_phien_ban": "1.10.0",
  "lop_du_lieu": "BO_TRO",
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
- "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-14).",
+ "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-15).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
  "tong": 841,
  "trang": [
@@ -1760,7 +1760,7 @@
     },
     {
      "so_hieu": "1828/QĐ-CHQ",
-     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "tinh_trang": "CON_HIEU_LUC",
      "hieu_luc_tu": "2026-12-15",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
@@ -1770,7 +1770,7 @@
     },
     {
      "so_hieu": "49/2026/TT-BNNMT",
-     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "tinh_trang": "CON_HIEU_LUC",
      "hieu_luc_tu": "2026-12-15",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
@@ -24363,6 +24363,7 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [
       "01/2026/TT-BCT",
+      "142/2026/VBHN-TT-BCT",
       "26/2026/TT-BCT",
       "48/2026/TT-BCT"
      ],
@@ -28144,7 +28145,7 @@
    "van_ban_lien_quan": [
     {
      "so_hieu": "1828/QĐ-CHQ",
-     "tinh_trang": "CHUA_CO_HIEU_LUC",
+     "tinh_trang": "CON_HIEU_LUC",
      "hieu_luc_tu": "2026-12-15",
      "het_hieu_luc_tu": null,
      "hieu_luc_da_doi_chieu": true,
@@ -29675,7 +29676,9 @@
      "het_hieu_luc_tu": "2026-07-01",
      "hieu_luc_da_doi_chieu": true,
      "bi_thay_the_boi": [],
-     "bi_bai_bo_boi": [],
+     "bi_bai_bo_boi": [
+      "142/2026/VBHN-TT-BCT"
+     ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-36-2019-tt-bct-30427.htm"
     }
    ],
@@ -32336,6 +32339,7 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [
       "01/2026/TT-BCT",
+      "142/2026/VBHN-TT-BCT",
       "26/2026/TT-BCT",
       "48/2026/TT-BCT"
      ],
@@ -42801,6 +42805,7 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [
       "01/2026/TT-BCT",
+      "142/2026/VBHN-TT-BCT",
       "26/2026/TT-BCT",
       "48/2026/TT-BCT"
      ],
@@ -44887,6 +44892,7 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [
       "01/2026/TT-BCT",
+      "142/2026/VBHN-TT-BCT",
       "26/2026/TT-BCT",
       "48/2026/TT-BCT"
      ],
