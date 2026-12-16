@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:48-2026-vbhn-bct",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "48/2026/VBHN-BCT",
+  "nhanh": [
+    "xuat-xu-fta/quy-tac-xuat-xu"
+  ],
+  "tom_tat_de_xuat": "Văn bản quy định về việc cấp Giấy chứng nhận xuất xứ hàng hóa (C/O) và chấp thuận cho thương nhân tự chứng nhận xuất xứ hàng hóa xuất khẩu. Đối tượng áp dụng bao gồm Cục Xuất nhập khẩu, Ủy ban nhân dân cấp tỉnh và các thương nhân, tổ chức, cá nhân liên quan. Điều kiện thực hiện yêu cầu bảo đảm về nhân lực và đào tạo tập huấn kiến thức về xuất xứ hàng hóa cho người có thẩm quyền ký.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về nội dung quy định cấp C/O, chấp thuận thương nhân tự chứng nhận, đối tượng áp dụng và điều kiện nhân lực/đào tạo. Không chứa từ ngữ thuộc phạm vi phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:24:28.856Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "48/2026/VBHN-BCT",
+      "id_dieu": "vb:48-2026-vbhn-bct:d:1",
+      "vi_tri": [
+        27,
+        231
+      ],
+      "trich_nguyen_van": "Thông tư này quy định việc cấp Giấy chứng nhận xuất xứ hàng hóa (sau đây gọi là C/O) và chấp thuận bằng văn bản cho thương nhân tự chứng nhận xuất xứ hàng hóa xuất khẩu (sau đây gọi là Văn bản chấp thuận)",
+      "van_tay": "4767e2baaa18c9e8cd696ef2beaa6a7a9ab015f42c8ddaebd3303d659c74a3fd"
+    },
+    {
+      "so_hieu": "48/2026/VBHN-BCT",
+      "id_dieu": "vb:48-2026-vbhn-bct:d:2",
+      "vi_tri": [
+        8,
+        262
+      ],
+      "trich_nguyen_van": "Đối tượng áp dụng 1. Cục Xuất nhập khẩu (Bộ Công Thương). 2. Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương (sau đây gọi là Ủy ban nhân dân cấp tỉnh). 3. Thương nhân, tổ chức, cá nhân có liên quan đến nhiệm vụ quản lý nhà nước về xuất xứ hàng hóa.",
+      "van_tay": "1052861856c9147e0e6386fb063db3f340952d87795f1e9449b850545c5e3374"
+    },
+    {
+      "so_hieu": "48/2026/VBHN-BCT",
+      "id_dieu": "vb:48-2026-vbhn-bct:d:5",
+      "vi_tri": [
+        8,
+        278
+      ],
+      "trich_nguyen_van": "Điều kiện cấp C/O và Văn bản chấp thuận 1. Bảo đảm đội ngũ nhân lực để thực hiện việc cấp và tổ chức triển khai việc cấp các loại C/O và Văn bản chấp thuận. 2. Được đào tạo, tập huấn kiến thức về xuất xứ hàng hóa đối với người có thẩm quyền ký C/O và Văn bản chấp thuận.",
+      "van_tay": "d3c068bd2ef8775e4cfa20106066334458172d6229a8ac28a6da249ed1636f8d"
+    }
+  ]
+}

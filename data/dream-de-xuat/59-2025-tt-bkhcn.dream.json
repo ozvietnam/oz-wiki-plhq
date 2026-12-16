@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:59-2025-tt-bkhcn",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "59/2025/TT-BKHCN",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bkhcn"
+  ],
+  "tom_tat_de_xuat": "Thông tư quy định về vận chuyển an toàn vật liệu phóng xạ và kiểm soát hàng hóa nhập khẩu có dấu hiệu chứa chất phóng xạ hoặc nhiễm phóng xạ. Đối tượng áp dụng bao gồm các tổ chức, cá nhân tiến hành công việc bức xạ, sử dụng sắt thép phế liệu hoặc tham gia vận chuyển và tiếp nhận vật liệu phóng xạ. Văn bản có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2026.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về đối tượng áp dụng, nội dung vận chuyển và kiểm soát hàng hóa, cũng như thời điểm có hiệu lực thi hành. Không chứa các thuật ngữ phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:26:11.131Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "59/2025/TT-BKHCN",
+      "id_dieu": "vb:59-2025-tt-bkhcn:d:1",
+      "vi_tri": [
+        837,
+        1026
+      ],
+      "trich_nguyen_van": "3. Vận chuyển an toàn vật liệu phóng xạ theo quy định tại khoản 9 Điều 15; kiểm soát hàng hóa nhập khẩu có dấu hiệu chứa chất phóng xạ hoặc nhiễm phóng xạ theo quy định tại khoản 3 Điều 17;",
+      "van_tay": "cab4d925d97fe5fe64b47219355772817af694243835c5c1289db1ad5f1e0908"
+    },
+    {
+      "so_hieu": "59/2025/TT-BKHCN",
+      "id_dieu": "vb:59-2025-tt-bkhcn:d:2",
+      "vi_tri": [
+        0,
+        278
+      ],
+      "trich_nguyen_van": "Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với tổ chức, cá nhân tiến hành công việc bức xạ; tổ chức, cá nhân sử dụng sắt, thép phế liệu làm nguyên liệu sản xuất; tổ chức, cá nhân tham gia thiết kế, chế tạo, thử nghiệm, đóng gói, vận chuyển và tiếp nhận vật liệu phóng xạ",
+      "van_tay": "e5107dbda052e58d1efa6ab66c5888de715c2a2d96ee7be6246ea46d8de8c46a"
+    },
+    {
+      "so_hieu": "59/2025/TT-BKHCN",
+      "id_dieu": "vb:59-2025-tt-bkhcn:d:113",
+      "vi_tri": [
+        28,
+        97
+      ],
+      "trich_nguyen_van": "1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2026.",
+      "van_tay": "c8979ba3d7020244cb1a45dc302c5f1c4546ef1c0ac6f3193c127c0701e6b2e3"
+    }
+  ]
+}

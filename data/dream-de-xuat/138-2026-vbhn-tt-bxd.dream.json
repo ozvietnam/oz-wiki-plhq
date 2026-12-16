@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:138-2026-vbhn-tt-bxd",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "138/2026/VBHN-TT-BXD",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh"
+  ],
+  "tom_tat_de_xuat": "Văn bản ban hành Quy chuẩn kỹ thuật quốc gia QCVN 16:2023/BXD áp dụng đối với sản phẩm, hàng hóa vật liệu xây dựng và có hiệu lực thi hành từ ngày 01/01/2024. Các tổ chức, cá nhân nhập khẩu hàng hóa đã được cấp Giấy chứng nhận hợp quy theo quy chuẩn QCVN 16:2019/BXD và còn hiệu lực thì được tiếp tục sử dụng cho đến khi hết hạn.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về số hiệu quy chuẩn (QCVN 16:2023/BXD), ngày hiệu lực (01/01/2024) và điều khoản chuyển tiếp cho giấy chứng nhận hợp quy cũ. Không chứa nội dung bịa đặt hay vi phạm các từ khóa phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:22:46.167Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "138/2026/VBHN-TT-BXD",
+      "id_dieu": "vb:138-2026-vbhn-tt-bxd:d:1",
+      "vi_tri": [
+        0,
+        143
+      ],
+      "trich_nguyen_van": "Điều 1. Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật QCVN 16:2023/BXD Quy chuẩn kỹ thuật quốc gia về sản phẩm, hàng hóa vật liệu xây dựng.",
+      "van_tay": "2e8618703c9b8a622ca1850b3b52d9ca6ac0cb11b93a743bc11b65bf5c183653"
+    },
+    {
+      "so_hieu": "138/2026/VBHN-TT-BXD",
+      "id_dieu": "vb:138-2026-vbhn-tt-bxd:d:2",
+      "vi_tri": [
+        0,
+        97
+      ],
+      "trich_nguyen_van": "Điều 2. Quy chuẩn kỹ thuật QCVN 16:2023/BXD có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2024.",
+      "van_tay": "2c7f9b9f2ea2cb82c3abbc415024896b8a8c8573adbdbebda8934b96294b30c2"
+    },
+    {
+      "so_hieu": "138/2026/VBHN-TT-BXD",
+      "id_dieu": "vb:138-2026-vbhn-tt-bxd:d:4",
+      "vi_tri": [
+        34,
+        330
+      ],
+      "trich_nguyen_van": "Đối với các tổ chức, cá nhân sản xuất, nhập khẩu hàng hóa vật liệu xây dựng đã được cấp Giấy chứng nhận hợp quy phù hợp Quy chuẩn kỹ thuật QCVN16:2019/BXD và Giấy chứng nhận còn hiệu lực thì được phép sử dụng Giấy chứng nhận hợp quy và dấu hợp quy cho đến khi hết hiệu lực của Giấy chứng nhận đó.",
+      "van_tay": "800b5bf356936453c18abcf880a24effd2645e08c0225e9eb8dd8976828f089a"
+    }
+  ]
+}

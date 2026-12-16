@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:93-2025-tt-bnnmt",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "93/2025/TT-BNNMT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bnnmt"
+  ],
+  "tom_tat_de_xuat": "Thông tư ban hành 05 Quy chuẩn kỹ thuật quốc gia quy định về chất lượng hạt giống lúa (thuần, lai hai dòng, lai ba dòng) và hạt giống ngô (lai, thụ phấn tự do). Văn bản này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2026.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với nội dung quy định về 05 Quy chuẩn kỹ thuật quốc gia (QCVN) cho hạt giống lúa và ngô trong đoạn trích nguyên văn, đồng thời chính xác về ngày hiệu lực thi hành là 01/7/2026. Không có mâu thuẫn số liệu hay vi phạm các từ khóa phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:25:28.061Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "93/2025/TT-BNNMT",
+      "id_dieu": "vb:93-2025-tt-bnnmt:d:1",
+      "vi_tri": [
+        8,
+        584
+      ],
+      "trich_nguyen_van": "Ban hành kèm theo Thông tư này 05 Quy chuẩn kỹ thuật quốc gia về chất lượng hạt giống lúa và hạt giống ngô, bao gồm: 1. QCVN 101:2025/BNNMT - Quy chuẩn kỹ thuật quốc gia về chất lượng hạt giống lúa thuần; 2. QCVN 102:2025/BNNMT - Quy chuẩn kỹ thuật quốc gia về chất lượng hạt giống lúa lai hai dòng; 3. QCVN 103:2025/BNNMT - Quy chuẩn kỹ thuật quốc gia về chất lượng hạt giống lúa lai ba dòng; 4. QCVN 104:2025/BNNMT - Quy chuẩn kỹ thuật quốc gia về chất lượng hạt giống ngô lai. 5. QCVN 105:2025/BNNMT - Quy chuẩn kỹ thuật quốc gia về chất lượng hạt giống ngô thụ phấn tự do.",
+      "van_tay": "2805ae2bba8c99c2821aea3db77afa59451bb7d37adc02972f199e91f91ed4e1"
+    },
+    {
+      "so_hieu": "93/2025/TT-BNNMT",
+      "id_dieu": "vb:93-2025-tt-bnnmt:d:2",
+      "vi_tri": [
+        29,
+        94
+      ],
+      "trich_nguyen_van": "Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2026.",
+      "van_tay": "5af48fbd7ab89768b020c62de80c9c5660c0b96f15f0ee889d19fb90a8585871"
+    }
+  ]
+}

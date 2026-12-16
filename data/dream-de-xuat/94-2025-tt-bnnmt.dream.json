@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:94-2025-tt-bnnmt",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "94/2025/TT-BNNMT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bnnmt"
+  ],
+  "tom_tat_de_xuat": "Thông tư này áp dụng đối với các tổ chức, cá nhân trong và ngoài nước có liên quan đến hoạt động chăn nuôi trên lãnh thổ Việt Nam. Văn bản quy định chi tiết trình tự, thủ tục nhập khẩu đực giống, tinh, phôi giống gia súc thông qua việc nộp hồ sơ hoặc thông báo bằng văn bản gửi Cục Chăn nuôi và Thú y theo các hình thức trực tiếp, qua mạng hoặc bưu chính.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về đối tượng áp dụng, hình thức nộp hồ sơ và quy trình xử lý hồ sơ nhập khẩu giống gia súc. Không có mâu thuẫn nội dung hay vi phạm ranh giới phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:28:18.350Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "94/2025/TT-BNNMT",
+      "id_dieu": "vb:94-2025-tt-bnnmt:d:2",
+      "vi_tri": [
+        0,
+        162
+      ],
+      "trich_nguyen_van": "Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với tổ chức, cá nhân Việt Nam và tổ chức, cá nhân nước ngoài có liên quan đến chăn nuôi trên lãnh thổ Việt Nam.",
+      "van_tay": "5879f5c03e645cab47c964f61ef3308be3f709cc5b485be8f4da9bb486685179"
+    },
+    {
+      "so_hieu": "94/2025/TT-BNNMT",
+      "id_dieu": "vb:94-2025-tt-bnnmt:d:3",
+      "vi_tri": [
+        0,
+        123
+      ],
+      "trich_nguyen_van": "Điều 3. Quy định chung về nộp hồ sơ Hồ sơ nộp bằng hình thức trực tiếp hoặc qua môi trường mạng hoặc qua dịch vụ bưu chính.",
+      "van_tay": "f6f7b84d0e1431647d7e34332d1cb3f45187118481c8af5841ec726014c4c26f"
+    },
+    {
+      "so_hieu": "94/2025/TT-BNNMT",
+      "id_dieu": "vb:94-2025-tt-bnnmt:d:8:k:2",
+      "vi_tri": [
+        25,
+        239
+      ],
+      "trich_nguyen_van": "Tổ chức, cá nhân nhập khẩu đực giống, tinh, phôi giống gia súc nộp 01 bộ hồ sơ đến Cục Chăn nuôi và Thú y. Cục Chăn nuôi và Thú y trả lời ngay tính đầy đủ của hồ sơ đối với trường hợp tổ chức, cá nhân nộp trực tiếp",
+      "van_tay": "360edd3173d1db6bb65cddf2b4b739a2868072395f54e91141b937e9b0b4d6be"
+    }
+  ]
+}

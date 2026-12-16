@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:04-vbhn-bnnmt-2026",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "04/VBHN-BNNMT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bnnmt"
+  ],
+  "tom_tat_de_xuat": "Văn bản quy định về hồ sơ lâm sản hợp pháp, quản lý, truy xuất nguồn gốc lâm sản và đánh dấu mẫu vật động thực vật nguy cấp, quý, hiếm hoặc thuộc Phụ lục CITES. Đối tượng áp dụng bao gồm các tổ chức, cá nhân, hộ kinh doanh, hộ gia đình và cộng đồng dân cư có hoạt động liên quan. Thông tư có hiệu lực thi hành từ ngày 01/07/2025, riêng quy định về phân loại doanh nghiệp có hiệu lực từ ngày 16/05/2026.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn về đối tượng áp dụng, hiệu lực thi hành và nội dung quản lý động thực vật CITES; không chứa từ ngữ thuộc phạm vi phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:16:07.864Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "04/VBHN-BNNMT",
+      "id_dieu": "vb:04-vbhn-bnnmt-2026:d:1",
+      "vi_tri": [
+        274,
+        429
+      ],
+      "trich_nguyen_van": "động vật, thực vật thuộc Phụ lục Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp (sau đây viết tắt là CITES), trừ loài thủy sản.",
+      "van_tay": "50cce9e7373330dcb4107e92f05d0b3227ecc81f833deef004bd0120303a055c"
+    },
+    {
+      "so_hieu": "04/VBHN-BNNMT",
+      "id_dieu": "vb:04-vbhn-bnnmt-2026:d:2",
+      "vi_tri": [
+        26,
+        191
+      ],
+      "trich_nguyen_van": "Thông tư này áp dụng đối với tổ chức, cá nhân, hộ kinh doanh, hộ gia đình, cộng đồng dân cư có hoạt động liên quan đến các nội dung quy định tại Điều 1 Thông tư này.",
+      "van_tay": "504e131cb07f4c2cbfdf3182c990890885639482fad2022136e030a791be0015"
+    },
+    {
+      "so_hieu": "04/VBHN-BNNMT",
+      "id_dieu": "vb:04-vbhn-bnnmt-2026:d:33",
+      "vi_tri": [
+        30,
+        239
+      ],
+      "trich_nguyen_van": "Thông tư này có hiệu lực kể từ ngày 01 tháng 7 năm 2025, trừ trường hợp quy định tại khoản 2 Điều này. 2. Quy định Phân loại doanh nghiệp tại Chương III Thông tư này có hiệu lực kể từ ngày 16 tháng 5 năm 2026.",
+      "van_tay": "f637e8fc933cf50fd084adc30e89768fb63f5803c48ff4b5472cf1dc6dcfda8d"
+    }
+  ]
+}

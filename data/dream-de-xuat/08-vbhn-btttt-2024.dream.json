@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:08-vbhn-btttt-2024",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "08/VBHN-BTTTT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bct"
+  ],
+  "tom_tat_de_xuat": "Thông tư quy định chi tiết về việc cấp, quản lý và cách thức ghi mã số sách tiêu chuẩn quốc tế (ISBN). Theo đó, các nhà xuất bản bắt buộc phải ghi mã số ISBN trên sách và các tài liệu dạng sách như bản đồ, sách điện tử; việc cấp mã số này do Cục Xuất bản, In và Phát hành thực hiện kèm theo xác nhận đăng ký xuất bản cho từng tên sách.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về nội dung quy định cấp, quản lý và cách thức ghi mã số ISBN của Thông tư 08/VBHN-BTTTT.",
+    "thoi_diem_tao": "2026-12-16T21:36:22.182Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "08/VBHN-BTTTT",
+      "id_dieu": "vb:08-vbhn-btttt-2024:d:1",
+      "vi_tri": [
+        51,
+        273
+      ],
+      "trich_nguyen_van": "Thông tư này quy định chi tiết và hướng dẫn việc cấp, quản lý, yêu cầu kỹ thuật, vị trí, kích thước, màu sắc, cách thức ghi mã số sách tiêu chuẩn quốc tế International Standard Books Number (sau đây gọi tắt là mã số ISBN).",
+      "van_tay": "43eaf82cb3cd80ce5872343855fc1428f71f6b595179bb3d5bfd41fe80be337a"
+    },
+    {
+      "so_hieu": "08/VBHN-BTTTT",
+      "id_dieu": "vb:08-vbhn-btttt-2024:d:4",
+      "vi_tri": [
+        38,
+        178
+      ],
+      "trich_nguyen_van": "Nhà xuất bản phải ghi mã số ISBN trên sách và tài liệu dạng sách, bao gồm cả bản đồ, sách điện tử, sách chữ nổi (sau đây gọi chung là sách).",
+      "van_tay": "4ec6f6c5612cfb82aeaba9f5a9b9917fe11c930ec24ee0b800d59178a7afbcd8"
+    },
+    {
+      "so_hieu": "08/VBHN-BTTTT",
+      "id_dieu": "vb:08-vbhn-btttt-2024:d:10",
+      "vi_tri": [
+        34,
+        132
+      ],
+      "trich_nguyen_van": "Cục Xuất bản, In và Phát hành cấp mã số ISBN kèm theo xác nhận đăng ký xuất bản cho từng tên sách.",
+      "van_tay": "bf5f5002f8b7622d7477866a18c3c568ee8ffa696e4eb2942b14d15d30a91309"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:14-2026-vbhn-qd-bkhcn",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "14/2026/VBHN-QĐ-BKHCN",
+  "nhanh": [
+    "quan-ly-ngoai-thuong/hang-da-qua-su-dung",
+    "kiem-tra-chuyen-nganh/bkhcn"
+  ],
+  "tom_tat_de_xuat": "Quyết định này quy định về tiêu chí, hồ sơ, trình tự, thủ tục nhập khẩu và giám định máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng thuộc Chương 84 và 85 phục vụ sản xuất tại Việt Nam. Đối tượng áp dụng bao gồm các tổ chức, doanh nghiệp nhập khẩu và các tổ chức giám định liên quan. Trong trường hợp thiết bị vượt quá tuổi quy định, doanh nghiệp vẫn có thể được xem xét cho phép nhập khẩu nếu công suất hoặc hiệu suất còn lại đạt từ 85% trở lên.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với các đoạn trích: nội dung về đối tượng (Chương 84, 85), chủ thể áp dụng (doanh nghiệp nhập khẩu, tổ chức giám định) và điều kiện ngoại lệ (hiệu suất còn lại từ 85% trở lên) đều khớp chính xác với văn bản gốc.",
+    "thoi_diem_tao": "2026-12-16T21:24:12.562Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "14/2026/VBHN-QĐ-BKHCN",
+      "id_dieu": "vb:14-2026-vbhn-qd-bkhcn:d:1:k:1",
+      "vi_tri": [
+        30,
+        300
+      ],
+      "trich_nguyen_van": "Quyết định này quy định tiêu chí, hồ sơ, trình tự, thủ tục nhập khẩu và hoạt động giám định đối với máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng có mã hàng hóa (mã số HS) thuộc Chương 84 và Chương 85 quy định tại Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam",
+      "van_tay": "1060d02f37701deee778212f9e7a2b7801556c6c511ac4582739c490ae178499"
+    },
+    {
+      "so_hieu": "14/2026/VBHN-QĐ-BKHCN",
+      "id_dieu": "vb:14-2026-vbhn-qd-bkhcn:d:2",
+      "vi_tri": [
+        26,
+        315
+      ],
+      "trich_nguyen_van": "Quyết định này áp dụng đối với: 1. Tổ chức, doanh nghiệp (sau đây viết chung là doanh nghiệp) nhập khẩu máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng. 2. Tổ chức giám định thực hiện giám định máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng theo quy định tại Quyết định này.",
+      "van_tay": "f507cf649a72e1b183f50e8cfdbf5c5bbb72acd277686a5c7494a66466868afa"
+    },
+    {
+      "so_hieu": "14/2026/VBHN-QĐ-BKHCN",
+      "id_dieu": "vb:14-2026-vbhn-qd-bkhcn:d:9:k:1",
+      "vi_tri": [
+        413,
+        480
+      ],
+      "trich_nguyen_van": "hoặc hiệu suất còn lại của máy móc, thiết bị vẫn đạt từ 85% trở lên",
+      "van_tay": "f3330175e44b52fc27f9c3f009871520763e3e387bb1fabb4dbd6580b7098de8"
+    }
+  ]
+}

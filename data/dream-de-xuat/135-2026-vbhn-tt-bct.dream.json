@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:135-2026-vbhn-tt-bct",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "135/2026/VBHN-TT-BCT",
+  "nhanh": [
+    "quan-ly-ngoai-thuong/giay-phep"
+  ],
+  "tom_tat_de_xuat": "Thông tư này quy định về việc tiếp nhận, quản lý, kiểm tra và quyết toán tạm ứng cho Quỹ bình ổn giá xăng dầu từ nguồn ngân sách nhà nước. Đối tượng áp dụng bao gồm thương nhân đầu mối kinh doanh xăng dầu và các ngân hàng thương mại nơi mở tài khoản phong tỏa. Hồ sơ rút tiền từ tài khoản phong tỏa yêu cầu phải có Quyết định phê duyệt của Bộ Công Thương và bảng xác định số tiền chi sử dụng của kỳ điều hành.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về phạm vi điều chỉnh, đối tượng áp dụng và thành phần hồ sơ rút tiền. Không có mâu thuẫn nội dung hay bịa đặt số liệu.",
+    "thoi_diem_tao": "2026-12-16T21:17:46.875Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "135/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:135-2026-vbhn-tt-bct:d:1",
+      "vi_tri": [
+        0,
+        274
+      ],
+      "trich_nguyen_van": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định việc tiếp nhận, quản lý, kiểm tra, giám sát, kiểm toán, quyết toán: tạm ứng, chỉ sử dụng Quỹ bình ôn giá xăng dầu tạm ứng từ nguồn ngân sách nhà nước, trích lập Quỹ bình ổn giá xăng dầu và hoàn trả tạm ứng ngân sách nhà nước.",
+      "van_tay": "8a9a59fdfe77288eee5b1dd7d22d037617ddad5fe4f255f80ba11966de16d8cc"
+    },
+    {
+      "so_hieu": "135/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:135-2026-vbhn-tt-bct:d:2",
+      "vi_tri": [
+        0,
+        305
+      ],
+      "trich_nguyen_van": "Điều 2. Đối tượng áp dụng 1. Thương nhân đầu mối kinh doanh xăng dầu (sau đây viết tắt là thương nhân). 2. Ngân hàng thương mại nơi thương nhân mở tài khoản phong tỏa dé tiếp nhận nguồn ngân sách nhà nước tạm ứng cho Quỹ bình én giá xăng dầu, chi sử dụng, trích lập và hoàn trả tạm ứng ngân sách nhà nước.",
+      "van_tay": "1def79ac144fdac4a95d37764ae56ddf40abfe59ee763838e62ff1dd7a283b84"
+    },
+    {
+      "so_hieu": "135/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:135-2026-vbhn-tt-bct:d:7",
+      "vi_tri": [
+        639,
+        939
+      ],
+      "trich_nguyen_van": "2. Hồ sơ thực hiện rút tiền từ tài khoản phong tỏa bao gồm: a) Quyết định phê duyệt số tiền tạm ứng/số tiền tam ứng bổ sung của Bộ Công Thương cho Quỹ bình ôn giá xăng dầu tại các thương nhân đầu mối kinh doanh xăng dâu; b) Bảng xác định số tiền chi sử dụng Quỹ bình ồn giá xăng dau của kỳ điều hành;",
+      "van_tay": "63f5018f3cceed236e01cb20b8b7ff74e5dbbd8960b70630b4b104b903d929ab"
+    }
+  ]
+}

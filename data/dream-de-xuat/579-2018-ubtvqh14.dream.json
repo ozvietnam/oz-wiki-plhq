@@ -1,0 +1,43 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:579-2018-ubtvqh14",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "579/2018/UBTVQH14",
+  "nhanh": [
+    "thue/thue-noi-dia-khau-nk",
+    "thue/thue-noi-dia-khau-nk/thue-bvmt",
+    "thue/bieu-thue"
+  ],
+  "tom_tat_de_xuat": "Văn bản quy định chi tiết mức thuế bảo vệ môi trường áp dụng cho các nhóm hàng hóa như xăng, dầu, mỡ nhờn, than đá, túi ni lông và một số loại thuốc bảo vệ thực vật hạn chế sử dụng. Nghị quyết này chính thức có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2019.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với nội dung quy định mức thuế cho xăng, dầu, mỡ nhờn và thời điểm có hiệu lực 01/01/2019; không chứa từ ngữ thuộc phạm vi phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:23:56.824Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "579/2018/UBTVQH14",
+      "id_dieu": "vb:579-2018-ubtvqh14:d:1",
+      "vi_tri": [
+        39,
+        277
+      ],
+      "trich_nguyen_van": "Mức thuế bảo vệ môi trường được quy định cụ thể như sau: TT | Hàng hóa | Đơn vị tính | Mức thuế (đồng/đơn vị hàng hóa) I | Xăng, dầu, mỡ nhờn 1 | Xăng, trừ etanol | lít | 4.000 2 | Nhiên liệu bay | lít | 3.000 3 | Dầu diesel | lít | 2.000",
+      "van_tay": "df849277256619c65aa75053301bc64a661a562d74c39a817d7cbf0f8853a340"
+    },
+    {
+      "so_hieu": "579/2018/UBTVQH14",
+      "id_dieu": "vb:579-2018-ubtvqh14:d:2",
+      "vi_tri": [
+        29,
+        94
+      ],
+      "trich_nguyen_van": "Nghị quyết này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2019.",
+      "van_tay": "85cbb01a4a69e520688fbefe2bea6433a7f171e70a64d07e7bf7531ddc2f3b0b"
+    }
+  ]
+}

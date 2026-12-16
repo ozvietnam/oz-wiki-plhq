@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:51-vbhn-bgtvt-2023",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "51/VBHN-BGTVT",
+  "nhanh": [
+    "hai-quan/thu-tuc"
+  ],
+  "tom_tat_de_xuat": "Văn bản quy định về điều kiện đối với các cơ sở đào tạo, huấn luyện và tổ chức tuyển dụng, cung ứng thuyền viên hàng hải. Thủ tục cấp Giấy chứng nhận do Cục Hàng hải Việt Nam thực hiện thông qua việc tiếp nhận hồ sơ trực tiếp, qua bưu chính hoặc dịch vụ công trực tuyến.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguồn: nội dung quy định về điều kiện cơ sở đào tạo, huấn luyện và tuyển dụng thuyền viên hàng hải cũng như thủ tục tiếp nhận hồ sơ (trực tiếp, bưu chính, trực tuyến) đều khớp với văn bản gốc.",
+    "thoi_diem_tao": "2026-12-16T21:20:27.611Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "51/VBHN-BGTVT",
+      "id_dieu": "vb:51-vbhn-bgtvt-2023:d:1",
+      "vi_tri": [
+        27,
+        365
+      ],
+      "trich_nguyen_van": "Nghị định này quy định về điều kiện cơ sở đào tạo, huấn luyện và tổ chức tuyển dụng, cung ứng thuyền viên hàng hải, bao gồm: Điều kiện của cơ sở đào tạo, huấn luyện, cấp Giấy chứng nhận cơ sở đủ điều kiện tổ chức hoạt động đào tạo, huấn luyện thuyền viên hàng hải và cấp Giấy xác nhận phù hợp về tuyển dụng, cung ứng thuyền viên hàng hải.",
+      "van_tay": "157457043492d85d6b401ab0a18ab7c31cdbc2abe718222af82f6e859568a0d1"
+    },
+    {
+      "so_hieu": "51/VBHN-BGTVT",
+      "id_dieu": "vb:51-vbhn-bgtvt-2023:d:7",
+      "vi_tri": [
+        121,
+        269
+      ],
+      "trich_nguyen_van": "Cơ sở đào tạo, huấn luyện gửi 01 bộ hồ sơ trực tiếp hoặc qua hệ thống bưu chính hoặc qua hệ thống dịch vụ công trực tuyến đến Cục Hàng hải Việt Nam.",
+      "van_tay": "d374709b003db5c00eebbb9e102721bbb62025c1d8ecc91853e8ad17579d3463"
+    }
+  ]
+}

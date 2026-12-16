@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:20-2026-tt-btc",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "20/2026/TT-BTC",
+  "nhanh": [
+    "thue/luat-thue"
+  ],
+  "tom_tat_de_xuat": "Thông tư này quy định về hồ sơ các khoản chi được tính vào chi phí được trừ, hồ sơ hưởng ưu đãi thuế thu nhập doanh nghiệp và áp dụng cho các tổ chức, cá nhân có liên quan. Đồng thời, văn bản hướng dẫn phương pháp xác định số thuế thu nhập doanh nghiệp phải nộp của nhà thầu và nhà thầu phụ nước ngoài căn cứ theo doanh thu tính thuế và tỷ lệ phần trăm tương ứng.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực phản ánh nội dung quy định về hồ sơ chi phí được trừ, đối tượng áp dụng và phương pháp xác định thuế TNDN của nhà thầu nước ngoài trong các đoạn trích nguyên văn. Văn bản đề cập đến 'Thông tư' (không ghi rõ số hiệu cụ thể) phù hợp với ngữ cảnh là văn bản hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp, không vi phạm quy tắc về mã HS hay nội dung bịa đặt.",
+    "thoi_diem_tao": "2026-12-16T21:23:46.385Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "20/2026/TT-BTC",
+      "id_dieu": "vb:20-2026-tt-btc:d:1",
+      "vi_tri": [
+        57,
+        189
+      ],
+      "trich_nguyen_van": "Hồ sơ của khoản chi được tính vào chi phí được trừ quy định tại điểm b và điểm c khoản | Điêu 9 của Luật Thuê thu nhập doanh nghiệp.",
+      "van_tay": "f1123872b2dfaf198fc72fa57c3347562b5acfbf63f80182d9f2ca8315270720"
+    },
+    {
+      "so_hieu": "20/2026/TT-BTC",
+      "id_dieu": "vb:20-2026-tt-btc:d:2",
+      "vi_tri": [
+        0,
+        151
+      ],
+      "trich_nguyen_van": "Điều 2. Đối tượng áp dụng _ Thông tư này áp dung đối với các tổ chức, cá nhân có liên quan đến phạm vi điêu chỉnh quy định tại Điêu 1 của Thông tư này.",
+      "van_tay": "55979d60d84a04cd2342deea6e0668c050c051ed53773738bb9213c689582869"
+    },
+    {
+      "so_hieu": "20/2026/TT-BTC",
+      "id_dieu": "vb:20-2026-tt-btc:d:7:k:3",
+      "vi_tri": [
+        65,
+        257
+      ],
+      "trich_nguyen_van": "Số thuế thu nhập doanh nghiệp phải nộp của nhà thầu nước ngoài, nhà thâu phụ nước ngoài được xác định căn cứ theo doanh thu tính thuê và tỷ lệ % trên doanh thu tính thuê thu nhập doanh nghiệp.",
+      "van_tay": "aec2b1f9cfeee0e83a3ea3e01ac41a20f824680f984ccd87cabb0f6cac212966"
+    }
+  ]
+}

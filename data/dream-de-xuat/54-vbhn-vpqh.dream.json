@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:54-vbhn-vpqh",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "54/VBHN-VPQH",
+  "nhanh": [
+    "hai-quan/luat-khung"
+  ],
+  "tom_tat_de_xuat": "Văn bản quy định về quản lý nhà nước đối với hàng hóa và phương tiện vận tải xuất nhập khẩu, quá cảnh trong lãnh thổ hải quan. Hàng hóa được thông quan sau khi hoàn thành thủ tục hải quan, hoặc thông qua bảo lãnh của tổ chức tín dụng đối với số thuế chưa nộp đủ trong thời hạn quy định.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với nội dung quy định về đối tượng quản lý và điều kiện thông quan (bao gồm bảo lãnh thuế) được nêu trong các đoạn trích nguyên văn, không chứa từ ngữ thuộc phạm vi phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:22:32.800Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "54/VBHN-VPQH",
+      "id_dieu": "vb:54-vbhn-vpqh:d:1",
+      "vi_tri": [
+        27,
+        287
+      ],
+      "trich_nguyen_van": "Luật này quy định quản lý nhà nước về hải quan đối với hàng hóa được xuất khẩu, nhập khẩu, quá cảnh, phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh của tổ chức, cá nhân trong nước và nước ngoài trong lãnh thổ hải quan; về tổ chức và hoạt động của Hải quan.",
+      "van_tay": "b12fe8f881461d8e68faacaf1bcd8b1f155bd42f4d9757f1a2749687367c2662"
+    },
+    {
+      "so_hieu": "54/VBHN-VPQH",
+      "id_dieu": "vb:54-vbhn-vpqh:d:37",
+      "vi_tri": [
+        100,
+        319
+      ],
+      "trich_nguyen_van": "Trường hợp người khai hải quan đã hoàn thành thủ tục hải quan nhưng chưa nộp, nộp chưa đủ số thuế phải nộp trong thời hạn quy định thì hàng hóa được thông quan khi được tổ chức tín dụng bảo lãnh về số tiền thuế phải nộp",
+      "van_tay": "701dad326f34248fa456083ad6542dc9585ff0276f75da9e68d336ba3efec68b"
+    }
+  ]
+}

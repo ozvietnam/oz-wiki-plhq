@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:121-2026-vbhn-tt-bct",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "121/2026/VBHN-TT-BCT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bct"
+  ],
+  "tom_tat_de_xuat": "Văn bản ban hành Quy chuẩn kỹ thuật quốc gia về an toàn chai LPG composite với ký hiệu QCVN 16:2022/BCT. Thông tư và Quy chuẩn kỹ thuật này có hiệu lực thi hành kể từ ngày 01 tháng 11 năm 2023.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về ký hiệu QCVN 16:2022/BCT và ngày hiệu lực 01/11/2023. Không chứa nội dung bịa đặt hay vi phạm quy tắc phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:30:44.623Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "121/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:121-2026-vbhn-tt-bct:d:1",
+      "vi_tri": [
+        8,
+        123
+      ],
+      "trich_nguyen_van": "Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về an toàn chai LPG composite. Ký hiệu: QCVN 16:2022/BCT",
+      "van_tay": "19054434b73a6f981673bca4004c9f84c73584fafb2be88cc5bf518a4544131f"
+    },
+    {
+      "so_hieu": "121/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:121-2026-vbhn-tt-bct:d:2",
+      "vi_tri": [
+        9,
+        136
+      ],
+      "trich_nguyen_van": "Thông tư và Quy chuẩn kỹ thuật quốc gia về an toàn chai LPG composite này có hiệu lực thi hành kể từ ngày 01 tháng 11 năm 2023.",
+      "van_tay": "21dc472d06393234d270cbc1713f501548308ea67b715265aff650b7f6b46061"
+    }
+  ]
+}

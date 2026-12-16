@@ -1,0 +1,42 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:123-2026-vbhn-tt-bnnmt",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "123/2026/VBHN-TT-BNNMT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/kiem-dich",
+    "kiem-tra-chuyen-nganh/bnnmt"
+  ],
+  "tom_tat_de_xuat": "Văn bản ban hành Quy chuẩn Kỹ thuật quốc gia về xử lý vật liệu đóng gói bằng gỗ trong thương mại quốc tế (QCVN 01-2:2009/BNNPTNT) thuộc lĩnh vực Bảo vệ và Kiểm dịch thực vật. Thông tư này có hiệu lực thi hành sau 6 tháng kể từ ngày ký ban hành.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với nội dung Điều 1 và Điều 2 của văn bản gốc, không chứa các thuật ngữ phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:25:13.753Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "123/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:123-2026-vbhn-tt-bnnmt:d:1",
+      "vi_tri": [
+        0,
+        256
+      ],
+      "trich_nguyen_van": "Điều 1. Ban hành kèm theo Thông tư này 02 Quy chuẩn kỹ thuật quốc gia về lĩnh vực Bảo vệ và Kiểm dịch thực vật: 1.2 (được bãi bỏ) 2. Quy chuẩn Kỹ thuật quốc gia về xử lý vật liệu đóng gói bằng gỗ trong thương mại quốc tế. Ký hiệu: QCVN 01-2 : 2009/BNNPTNT.",
+      "van_tay": "f158443b45a5b1d67252c684b66a25041da901d795cfe489498469e2b8fe51ce"
+    },
+    {
+      "so_hieu": "123/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:123-2026-vbhn-tt-bnnmt:d:2",
+      "vi_tri": [
+        0,
+        69
+      ],
+      "trich_nguyen_van": "Điều 2. Thông tư này có hiệu lực sau 6 tháng, kể từ ngày ký ban hành.",
+      "van_tay": "6c6fa47cc240036a744b82187682e491d634ea4db76d9ad09a1e2d655f6c6605"
+    }
+  ]
+}

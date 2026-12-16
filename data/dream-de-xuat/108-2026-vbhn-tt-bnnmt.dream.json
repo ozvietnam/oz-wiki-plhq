@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:108-2026-vbhn-tt-bnnmt",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "108/2026/VBHN-TT-BNNMT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/kiem-dich"
+  ],
+  "tom_tat_de_xuat": "Thông tư quy định về kiểm dịch thực vật nội địa trên phạm vi toàn quốc, áp dụng cho các tổ chức, cá nhân trong và ngoài nước có hoạt động liên quan. Đối với các lô vật thể vận chuyển từ vùng nhiễm, chủ vật thể thực hiện nộp 01 bộ hồ sơ đăng ký theo mẫu quy định cho cơ quan kiểm dịch thực vật nơi gần nhất.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn về phạm vi điều chỉnh, đối tượng áp dụng và quy trình nộp hồ sơ đăng ký kiểm dịch thực vật nội địa.",
+    "thoi_diem_tao": "2026-12-16T21:33:21.886Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "108/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:108-2026-vbhn-tt-bnnmt:d:1",
+      "vi_tri": [
+        0,
+        115
+      ],
+      "trich_nguyen_van": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định các nội dung về kiểm dịch thực vật nội địa trên phạm vi toàn quốc.",
+      "van_tay": "a386081f78dab151a5c10df6b29bd9e234f594c1a3785a151f83cc3864af8198"
+    },
+    {
+      "so_hieu": "108/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:108-2026-vbhn-tt-bnnmt:d:2",
+      "vi_tri": [
+        0,
+        180
+      ],
+      "trich_nguyen_van": "Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với tổ chức, cá nhân trong nước và tổ chức cá nhân nước ngoài có hoạt động liên quan đến kiểm dịch thực vật nội địa tại Việt Nam.",
+      "van_tay": "c4647290624ec926af4cf4f5c50706f8eb797f156cd1d6d525089dcce22ecb70"
+    },
+    {
+      "so_hieu": "108/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:108-2026-vbhn-tt-bnnmt:d:8",
+      "vi_tri": [
+        131,
+        384
+      ],
+      "trich_nguyen_van": "1. Hồ sơ đăng ký kiểm dịch thực vật Giấy đăng ký kiểm dịch thực vật theo mẫu quy định tại Phụ lục II ban hành kèm theo Thông tư này. 2. Đăng ký kiểm dịch thực vật Chủ vật thể nộp trực tiếp 01 bộ hồ sơ đăng ký cho cơ quan kiểm dịch thực vật nơi gần nhất.",
+      "van_tay": "475c5412edfb6f711895b420a72b475efc6d5d1432d075e7a4351d205bf54266"
+    }
+  ]
+}

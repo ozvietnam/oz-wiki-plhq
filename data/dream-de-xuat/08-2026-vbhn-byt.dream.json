@@ -1,0 +1,31 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:08-2026-vbhn-byt",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "08/2026/VBHN-BYT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/byt"
+  ],
+  "tom_tat_de_xuat": "Văn bản quy định về quản lý thiết bị y tế, bao gồm các hoạt động phân loại, sản xuất, lưu hành, xuất nhập khẩu, quản lý giá và sử dụng tại các cơ sở y tế. Thiết bị y tế được định nghĩa là các loại thiết bị, vật tư cấy ghép, dụng cụ, vật liệu, thuốc thử, chất hiệu chuẩn in vitro và phần mềm phục vụ cho con người. Đối với thiết bị y tế loại A và B, cơ sở có trách nhiệm nộp hồ sơ công bố tiêu chuẩn áp dụng về Sở Y tế trước khi đưa sản phẩm lưu thông trên thị trường.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với nội dung quy định về phạm vi điều chỉnh, định nghĩa thiết bị y tế và trách nhiệm nộp hồ sơ công bố cho loại A, B trong các đoạn trích nguồn.",
+    "thoi_diem_tao": "2026-12-16T21:25:42.290Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "08/2026/VBHN-BYT",
+      "id_dieu": "vb:08-2026-vbhn-byt:d:1",
+      "vi_tri": [
+        0,
+        343
+      ],
+      "trich_nguyen_van": "Điều 1. Phạm vi điều chỉnh 1. Nghị định này quy định về việc quản lý thiết bị y tế5 bao gồm: phân loại thiết bị y tế6; sản xuất, nghiên cứu lâm sàng, lưu hành, mua bán, xuất khẩu, nhập khẩu, cung cấp dịch vụ thiết bị y tế7; thông tin, quảng cáo thiết bị y tế8; quản lý giá thiết bị y tế9 và quản lý, sử dụng thiết bị y tế10 tại các cơ sở y tế.",
+      "van_tay": "73283cc4158b0ed2e4827c409fcb2de0ec1f690566a3f9b974b35b7192302499"
+    }
+  ]
+}
