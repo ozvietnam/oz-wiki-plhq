@@ -671,6 +671,21 @@ function lamGiauBanGhiTacDong(t, docNguon, fullClauses, so) {
   const quoteRes = (recNguon && (t.loai === 'SUA_DOI' || t.loai === 'BO_SUNG'))
     ? rutTrichDanThayThe(recNguon.noi_dung, recNguon.khoan == null ? t.khoan_nguon : null)
     : null;
+  let fallbackQuote = null;
+  if (
+    !quoteRes
+    && recNguon
+    && typeof t.trich_dan_thay_the === 'string'
+    && t.trich_dan_thay_the.length >= 15
+    && Array.isArray(t.vi_tri_trich_dan)
+    && t.vi_tri_trich_dan.length === 2
+  ) {
+    const [fs, fe] = t.vi_tri_trich_dan;
+    if (Number.isInteger(fs) && Number.isInteger(fe) && recNguon.noi_dung.slice(fs, fe) === t.trich_dan_thay_the) {
+      fallbackQuote = { trich_dan_thay_the: t.trich_dan_thay_the, vi_tri_trich_dan: [fs, fe] };
+    }
+  }
+  const finalQuote = quoteRes || fallbackQuote;
 
   return {
     van_ban_dich: docDich?.so_hieu || t.van_ban_dich,
@@ -678,6 +693,7 @@ function lamGiauBanGhiTacDong(t, docNguon, fullClauses, so) {
     dieu_dich: t.dieu_dich ?? null,
     id_dieu_dich: idDieuDich,
     khoan_dich: t.khoan_dich ?? null,
+    ...(t.diem_dich !== undefined ? { diem_dich: t.diem_dich } : {}),
     phu_luc_dich: t.phu_luc_dich ?? null,
     loai: t.loai,
     dieu_nguon: t.dieu_nguon,
@@ -688,8 +704,8 @@ function lamGiauBanGhiTacDong(t, docNguon, fullClauses, so) {
     trang_pdf: t.trang_pdf ?? recNguon?.trang_pdf ?? null,
     can_cu: t.can_cu,
     trich_yeu: t.trich_yeu || '',
-    trich_dan_thay_the: quoteRes ? quoteRes.trich_dan_thay_the : null,
-    vi_tri_trich_dan: quoteRes ? quoteRes.vi_tri_trich_dan : null,
+    trich_dan_thay_the: finalQuote ? finalQuote.trich_dan_thay_the : null,
+    vi_tri_trich_dan: finalQuote ? finalQuote.vi_tri_trich_dan : null,
   };
 }
 

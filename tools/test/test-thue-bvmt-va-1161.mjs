@@ -179,7 +179,7 @@ try {
   // -------------------------------------------------------------------------
   // 3. Kiểm MCP plhq_hoi_phap_luat chế độ 'gon' (< 20.000 ký tự) vs 'day_du'
   // -------------------------------------------------------------------------
-  const srv = taoMayChuMcp({ root: ROOT, taiKho: async () => realStore });
+  const srv = taoMayChuMcp({ root: ROOT, store: realStore });
   const q169 = 'Nghị định 169/2026/NĐ-CP xử phạt vi phạm hành chính hải quan và kiểm tra sau thông quan tự khai bổ sung 60 ngày';
   const rMcpDefault = await srv.xuLyYeuCau({
     jsonrpc: '2.0',

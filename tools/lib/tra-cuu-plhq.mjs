@@ -5379,20 +5379,40 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
   const chuDeThieuLabel = (() => {
     const oovSet = new Set(oovHighIdfTerms);
     const rareSet = new Set(queryUltraRareWords.map((w) => boDau(w).toLowerCase()));
+    const TU_NOI_CUM_CHU_DE = new Set([
+      'cua', 'cho', 'voi', 'doi', 've', 'va', 'hoac', 'la', 'duoc', 'bi', 'theo', 'tai',
+      'trong', 'ngoai', 'nhu', 'sau', 'cac', 'nhung', 'mot', 'hai', 'khi', 'neu', 'ma',
+      'thi', 'de', 'den', 'tu', 'tren', 'duoi', 'ap', 'dung', 'muc', 'nam', 'the', 'nao',
+    ]);
     const rawTokens = String(cauHoi || '').normalize('NFC').toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean);
     const phrases = [];
     let cur = [];
-    for (const tok of rawTokens) {
+    let curStart = -1;
+    const flushCur = () => {
+      if (!cur.length) return;
+      const expanded = [...cur];
+      for (let k = curStart - 1; k >= Math.max(0, curStart - 2) && expanded.length < 4; k -= 1) {
+        const prev = rawTokens[k];
+        const prevAsc = boDau(prev).toLowerCase();
+        if (!/^[\p{L}]{2,}$/u.test(prev) || TU_NGHI_VAN_CHUNG.has(prev) || TU_NOI_CUM_CHU_DE.has(prevAsc)) break;
+        expanded.unshift(prev);
+      }
+      phrases.push(expanded.join(' '));
+      cur = [];
+      curStart = -1;
+    };
+    for (let idx = 0; idx < rawTokens.length; idx += 1) {
+      const tok = rawTokens[idx];
       const asc = boDau(tok).toLowerCase();
       if (tok.length >= 2 && !TU_NGHI_VAN_CHUNG.has(tok) && (oovSet.has(asc) || rareSet.has(asc))) {
+        if (curStart === -1) curStart = idx;
         cur.push(tok);
-        if (cur.length >= 4) { phrases.push(cur.join(' ')); cur = []; }
-      } else if (cur.length > 0) {
-        phrases.push(cur.join(' '));
-        cur = [];
+        if (cur.length >= 4) flushCur();
+      } else {
+        flushCur();
       }
     }
-    if (cur.length > 0) phrases.push(cur.join(' '));
+    flushCur();
     const unique = [...new Set(phrases.length ? phrases : [...queryUltraRareWords, ...oovHighIdfTerms])].filter(Boolean);
     return unique.slice(0, 5).join(', ') || (qInfo.accentedSpecificTokens || qInfo.specificTokens || []).slice(0, 4).join(', ');
   })();

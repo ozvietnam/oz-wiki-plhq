@@ -67,6 +67,23 @@ Theo **khoản 3 Điều 2 Nghị định `67/2011/NĐ-CP`** (sửa bởi **Đi�
 - Nếu sau khi đã khai báo/cam kết không chịu thuế mà sử dụng sai mục đích (trao đổi, tiêu dùng nội bộ, tặng cho, hoặc bán lại cho bên khác không dùng trực tiếp để đóng gói sản phẩm như cam kết), phải kê khai nộp thuế BVMT và bị xử lý theo pháp luật quản lý thuế.
 - **Tham chiếu công văn hướng dẫn (nguồn bậc B, chờ đối chiếu bản gốc `.gov.vn`):** Công văn `1199/BTC-CST` ngày `23/01/2013` của Bộ Tài chính (hướng dẫn túi ni lông đa lớp và bán trực tiếp để đóng gói sản phẩm) và Công văn `716/TCT-CS` ngày `06/03/2013` của Tổng cục Thuế (hướng dẫn bao bì đóng gói sẵn).
 
+### 3b. Các trường hợp không chịu thuế và hoàn thuế khác ở khâu XNK (gia công xuất khẩu, xuất khẩu, tạm nhập tái xuất, quá cảnh)
+
+Ngoài ngoại lệ bao bì đóng gói sẵn hàng hóa, **Điều 4 Luật `57/2010/QH12`**, **khoản 2 Điều 2 Thông tư `152/2011/TT-BTC`** (với điểm 2.4 được sửa đổi, bổ sung bởi **Điều 2 Thông tư `159/2012/TT-BTC`**) và **điểm 2.4 khoản 2 Điều 7 Thông tư `152/2011/TT-BTC`** (bổ sung tại **Điều 5 Thông tư `159/2012/TT-BTC`**) quy định các trường hợp **không thuộc diện chịu thuế BVMT** gắn với hoạt động XNK:
+1. **Quá cảnh, chuyển khẩu (kể cả đưa vào kho ngoại quan):** Hàng hóa vận chuyển từ nước xuất khẩu đến nước nhập khẩu qua cửa khẩu, biên giới Việt Nam nhưng không làm thủ tục nhập khẩu vào Việt Nam và không làm thủ tục xuất khẩu ra khỏi Việt Nam, hoặc quá cảnh theo Hiệp định ký kết giữa Chính phủ Việt Nam và Chính phủ nước ngoài (**điểm a khoản 2 Điều 4 Luật `57/2010/QH12`**; **điểm 2.1, 2.2 khoản 2 Điều 2 Thông tư `152/2011/TT-BTC`**).
+2. **Tạm nhập khẩu, tái xuất khẩu trong thời hạn pháp luật quy định** (**điểm b khoản 2 Điều 4 Luật `57/2010/QH12`**; **điểm 2.3 khoản 2 Điều 2 Thông tư `152/2011/TT-BTC`**).
+3. **Hàng hóa xuất khẩu & nguyên liệu, vật tư nhập khẩu để gia công xuất khẩu (`điểm 2.4 khoản 2 Điều 2 TT 152/2011/TT-BTC`, sửa bởi `Điều 2 TT 159/2012/TT-BTC`):**
+   > *"2.4. Hàng hóa xuất khẩu ra nước ngoài (bao gồm cả hàng hóa xuất khẩu được gia công từ nguyên liệu, vật tư nhập khẩu) do cơ sở sản xuất (bao gồm cả gia công) trực tiếp xuất khẩu hoặc ủy thác cho cơ sở kinh doanh xuất khẩu để xuất khẩu thì cơ quan hải quan không thu thuế bảo vệ môi trường đối với hàng hóa xuất khẩu và nguyên liệu, vật tư nhập khẩu để gia công sau đó xuất khẩu ra nước ngoài khi nhập khẩu. Trường hợp hàng hóa thuộc đối tượng chịu thuế bảo vệ môi trường được tổ chức, hộ gia đình, cá nhân mua để xuất khẩu thì cơ sở sản xuất hàng hóa phải kê khai, nộp thuế bảo vệ môi trường khi bán hàng hoá."*
+   - **Lưu ý ranh giới khu phi thuế quan & XNK tại chỗ (`Điều 5 Thông tư 159/2012/TT-BTC`, bổ sung điểm 2.4 khoản 2 Điều 7 `152/2011/TT-BTC`):** Hàng hóa thuộc diện chịu thuế được sản xuất trong nước hoặc trong khu phi thuế quan bán ra giữa nội địa và khu phi thuế quan, trong nội bộ khu phi thuế quan, giữa các khu phi thuế quan với nhau và xuất nhập khẩu tại chỗ (trong lãnh thổ Việt Nam) vẫn phải kê khai, nộp thuế BVMT ở cơ sở sản xuất (trừ bao bì để đóng gói sản phẩm theo tiết a2, a3 điểm a Điều 1 `159/2012/TT-BTC`); hàng hóa chỉ được xác định là xuất khẩu, nhập khẩu khi đi qua biên giới Việt Nam.
+
+**Các trường hợp được hoàn thuế BVMT đã nộp (`Điều 11 Luật 57/2010/QH12` & `Điều 8 Thông tư 152/2011/TT-BTC`):**
+1. Hàng hóa nhập khẩu còn lưu kho, lưu bãi tại cửa khẩu, đang chịu sự giám sát của cơ quan Hải quan được tái xuất khẩu ra nước ngoài;
+2. Hàng hóa nhập khẩu để giao, bán cho nước ngoài thông qua đại lý tại Việt Nam; xăng, dầu bán cho phương tiện vận tải của hãng nước ngoài trên tuyến đường qua cảng Việt Nam hoặc phương tiện vận tải của Việt Nam trên tuyến đường vận tải quốc tế;
+3. Hàng hóa tạm nhập khẩu để tái xuất khẩu theo phương thức kinh doanh hàng tạm nhập, tái xuất (hoàn lại tương ứng với số hàng thực tế tái xuất);
+4. Hàng hóa nhập khẩu do người nhập khẩu tái xuất khẩu ra nước ngoài (kể cả trường hợp trả lại hàng);
+5. Hàng hóa tạm nhập khẩu để tham gia hội chợ, triển lãm, giới thiệu sản phẩm khi tái xuất khẩu ra nước ngoài.
+- Việc hoàn thuế chỉ thực hiện đối với **hàng hóa thực tế xuất khẩu**; hồ sơ, trình tự, thẩm quyền giải quyết hoàn thuế BVMT thực hiện như giải quyết hoàn thuế nhập khẩu theo pháp luật về thuế xuất khẩu, thuế nhập khẩu (**Điều 8 Thông tư `152/2011/TT-BTC`**).
+
 ### 4. Hiệu lực của Văn bản hợp nhất (`29/VBHN-BTC` và `32/VBHN-BTC`)
 
 - Văn bản hợp nhất (VBHN) **không thay thế và không làm thay đổi hiệu lực của các Thông tư gốc và Thông tư sửa đổi được hợp nhất**; khi dẫn căn cứ pháp lý chính thức trên hồ sơ/tờ khai hải quan vẫn phải căn cứ đúng `152/2011/TT-BTC` và các Thông tư sửa đổi hiện hành (`159/2012/TT-BTC`, `106/2018/TT-BTC`).
