@@ -15,6 +15,7 @@ import yaml from 'js-yaml';
 import { kiemTra } from './kiem-tra.mjs';
 import { LOAI, ROOT, bacNguon, homNay, khoa, napSo, slugTuSoHieu } from './lib/registry.mjs';
 import {
+  chuanHoaDaBao,
   daCoTrongSo,
   docRssCongBao,
   docTrangVanBanChinhPhu,
@@ -971,6 +972,19 @@ function gopUngVienRadarVaNhuCau(radarList, nhuCauList) {
   return ketQua;
 }
 
+function khopBoQuaSoLoaiTru(soHieu, ngay, url, boQuaNorm) {
+  if (!boQuaNorm) return false;
+  const cleanUrl = String(url || '').trim().replace(/\/+$/, '');
+  if (cleanUrl && boQuaNorm.urls.has(cleanUrl)) return true;
+  if (!soHieu) return false;
+  const k = khoa(soHieu);
+  if (k && boQuaNorm.soHieuKhoa.has(k)) return true;
+  for (const vk of sinhBienTheKhoaSoHieu(soHieu, ngay)) {
+    if (boQuaNorm.soHieuKhoa.has(vk)) return true;
+  }
+  return false;
+}
+
 /**
  * Chạy luồng dựng stub YAML tự động từ danh sách văn bản mới của Radar và/hoặc thẻ nhu cầu (`nhu-cau`).
  */
@@ -979,6 +993,8 @@ export async function chayNapStubRadar({
   tuRadarPath = null,
   issuesNhuCau = null,
   tuNhuCauJsonPath = null,
+  boQua = undefined,
+  boQuaJson = undefined,
   root = ROOT,
   limit = MAC_DINH_LIMIT_STUB,
   dryRun = false,
@@ -990,6 +1006,24 @@ export async function chayNapStubRadar({
 } = {}) {
   const coTruyenNhuCau = Array.isArray(issuesNhuCau) || Boolean(tuNhuCauJsonPath);
   const ungVienRadar = docDanhSachUngVienRadar(tuRadarPath, items, coTruyenNhuCau);
+
+  let boQuaData = null;
+  if (boQua === null || boQua === false || boQuaJson === null || boQuaJson === false) {
+    boQuaData = null;
+  } else if (boQua !== undefined) {
+    boQuaData = boQua;
+  } else if (typeof boQuaJson === 'string' && boQuaJson) {
+    if (!existsSync(boQuaJson)) {
+      throw new Error(`Không tìm thấy tệp --bo-qua-json: ${boQuaJson}`);
+    }
+    boQuaData = JSON.parse(readFileSync(boQuaJson, 'utf8'));
+  } else {
+    const macDinhBoQua = resolve(root, 'data/radar-bo-qua.json');
+    if (existsSync(macDinhBoQua)) {
+      boQuaData = JSON.parse(readFileSync(macDinhBoQua, 'utf8'));
+    }
+  }
+  const boQuaNorm = chuanHoaDaBao(boQuaData);
 
   let so = napSo(root);
   const rawIssuesNhuCau = docDanhSachIssuesNhuCau(tuNhuCauJsonPath, issuesNhuCau);
@@ -1043,6 +1077,17 @@ export async function chayNapStubRadar({
         nguon_ung_vien: nguonUngVien,
         ...metaIssue,
         ly_do: 'THIEU_HOAC_SAI_SO_HIEU',
+      });
+      continue;
+    }
+
+    if (khopBoQuaSoLoaiTru(soHieu, rawNgay, rawUrl, boQuaNorm)) {
+      bo_qua.push({
+        so_hieu: soHieu,
+        url: rawUrl,
+        nguon_ung_vien: nguonUngVien,
+        ...metaIssue,
+        ly_do: 'DA_BO_QUA_SO_LOAI_TRU',
       });
       continue;
     }
@@ -1431,6 +1476,7 @@ export function docThamSoCli(argv) {
   const opts = {
     tuRadarPath: null,
     tuNhuCauJsonPath: null,
+    boQuaJson: undefined,
     limit: MAC_DINH_LIMIT_STUB,
     dryRun: false,
     khongLayPdfUrl: false,
@@ -1452,6 +1498,8 @@ export function docThamSoCli(argv) {
     else if (a.startsWith('--tu-radar=')) opts.tuRadarPath = a.slice('--tu-radar='.length);
     else if (a === '--tu-nhu-cau-json') opts.tuNhuCauJsonPath = argv[++i] ?? null;
     else if (a.startsWith('--tu-nhu-cau-json=')) opts.tuNhuCauJsonPath = a.slice('--tu-nhu-cau-json='.length);
+    else if (a === '--bo-qua-json') opts.boQuaJson = argv[++i] ?? null;
+    else if (a.startsWith('--bo-qua-json=')) opts.boQuaJson = a.slice('--bo-qua-json='.length);
     else if (a === '--limit') opts.limit = Number(argv[++i]);
     else if (a.startsWith('--limit=')) opts.limit = Number(a.slice('--limit='.length));
     else if (a === '--markdown') opts.markdown = argv[++i] ?? '-';
@@ -1475,6 +1523,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     const kq = await chayNapStubRadar({
       tuRadarPath: opts.tuRadarPath,
       tuNhuCauJsonPath: opts.tuNhuCauJsonPath,
+      boQuaJson: opts.boQuaJson,
       root: opts.root,
       limit: opts.limit,
       dryRun: opts.dryRun,

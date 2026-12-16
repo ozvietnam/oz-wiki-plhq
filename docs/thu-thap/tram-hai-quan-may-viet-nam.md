@@ -10,7 +10,7 @@ Khi chạy `chayTramHaiQuanHeadless` từ hạ tầng mạng tại Việt Nam (`
 - Từ Việt Nam qua `curl`: trả HTTP `200` (`13.973` byte) nhưng chỉ là vỏ SPA rỗng (`<div id="main"></div>`).
 - Từ Việt Nam qua Chromium headless: Cổng Hải quan trả trang kiểm tra **CAPTCHA** -> `tram-hai-quan-headless.mjs` tự động dừng ngay lập tức và trả `trang_thai: BI_CHAN_CAPTCHA` (mẫu thô = `0`).
 
-Theo [đặc tả Q1/2027](../superpowers/specs/2026-12-11-quy-1-2027-va-giac-quan-design.md):
+Theo [đặc tả Q1/2027](../luu-tru/superpowers/specs/2026-12-11-quy-1-2027-va-giac-quan-design.md):
 - Mục **V7** quy định trạm tự động cào `B1` trên máy Việt Nam chỉ kích hoạt khi `V6` kết luận `B1` khả thi và **không bị CAPTCHA**.
 - Vì hiến pháp hệ thống và quy tắc kho nghiêm cấm mọi hình thức giải, đợi hoặc vượt CAPTCHA, phương án `B1` **không kích hoạt cào tự động**, chuyển hẳn sang **`B3 + B4`** ([khao-sat-dau-moi-bac-b-cong-van.md](./khao-sat-dau-moi-bac-b-cong-van.md)).
 

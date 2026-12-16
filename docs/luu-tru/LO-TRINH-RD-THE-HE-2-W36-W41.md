@@ -7,7 +7,7 @@
 
 ## 1. Chẩn đoán thực chứng tại vạch xuất phát (26/11/2026)
 
-Trước khi đặt bút thiết kế, dưới đây là số liệu kiểm toán thực tế vừa đo trực tiếp trên nhánh `main` của [oz-wiki-plhq](../bao-cao/diem-mu.md) (`9ee7f01`) và [ozplugin](https://github.com/ozvietnam/ozplugin/blob/main/apps/gateway/src/main.ts) (`e40f1dd`):
+Trước khi đặt bút thiết kế, dưới đây là số liệu kiểm toán thực tế vừa đo trực tiếp trên nhánh `main` của [oz-wiki-plhq](../../bao-cao/diem-mu.md) (`9ee7f01`) và [ozplugin](https://github.com/ozvietnam/ozplugin/blob/main/apps/gateway/src/main.ts) (`e40f1dd`):
 
 | Chỉ số nền tảng hiện có | Con số thực đo | Điểm nghẽn / Mỏ vàng chưa khai mở |
 | :--- | :--- | :--- |
@@ -78,14 +78,14 @@ flowchart TB
 - **Hạng mục kỹ thuật:**
   1. **Nâng `eval:holdout` từ `46/48 → 48/48 (100%)` và `eval:qa` từ `58/60 → 60/60 (100% DAT_NGUON_A)`:**
      - Sửa ca `HO-15` (`bay_van_ban_cu` đang đẩy `39/2015/TT-BTC` lên top 1 khi hỏi trị giá hải quan có sửa đổi tại `60/2019/TT-BTC`) và ca `HO-40` (`ngoai_pham_vi_oos` câu bảo hộ lao động nội địa chạm nhầm `ppe-nhap-khau` với độ tin cậy `CAO`).
-     - Bổ sung nguồn bậc A cho 2 câu `MOT_PHAN` của `eval:qa` và sửa cảnh báo dẫn chiếu lịch sử `8378/QĐ-BCA` tại [55-2024-qh15.md](../wiki/sources/55-2024-qh15.md).
+     - Bổ sung nguồn bậc A cho 2 câu `MOT_PHAN` của `eval:qa` và sửa cảnh báo dẫn chiếu lịch sử `8378/QĐ-BCA` tại [55-2024-qh15.md](../../wiki/sources/55-2024-qh15.md).
   2. **Quét dứt điểm đuôi điểm mù văn bản QPPL:**
-     - Đối chiếu bậc A cho **17 văn bản** chưa chốt hiệu lực và rà soát kế thừa pháp lý cho **23 văn bản** thuộc Bộ/Tổng cục cũ sau sáp nhập (`BNNPTNT → BNNMT`, `BTTTT → BKHCN`, `TCHQ → CHQ`) trong [diem-mu.md](../bao-cao/diem-mu.md).
+     - Đối chiếu bậc A cho **17 văn bản** chưa chốt hiệu lực và rà soát kế thừa pháp lý cho **23 văn bản** thuộc Bộ/Tổng cục cũ sau sáp nhập (`BNNPTNT → BNNMT`, `BTTTT → BKHCN`, `TCHQ → CHQ`) trong [diem-mu.md](../../bao-cao/diem-mu.md).
   3. **Công cụ Diễn tập Chuyển giao Năm mới (`tools/dien-tap-ngay-g.mjs`):**
      - Tạo bản chụp tạm trong thư mục nháp, chạy thật `chuyen-hieu-luc.mjs --ngay 2027-01-01` (8 văn bản hết hạn `31/12/2026` + 4 văn bản có hiệu lực `01/01/2027`), dựng `dist/` giả lập ngày `2027-01-01` và chạy toàn bộ `eval:retrieval` + `eval:qa` để bắt trước 35 ngày mọi trang wiki bị gãy tham chiếu.
   4. **Nối vòng phản hồi nhu cầu khách hàng (`ozplugin` `#571/#574/#575` ↔ `oz-wiki-plhq`) & Trạm Hải quan Headless:**
      - Rebase & hoàn thiện cụm PR Tầng 2 bên `ozplugin` (`tim_van_ban` trên `.gov.vn` + tự sinh thẻ `[BỔ SUNG SỔ]` nhãn `nhu-cau`).
-     - Mở rộng [nap-stub-radar.mjs](../tools/nap-stub-radar.mjs) đọc luôn các Issue nhãn `nhu-cau`, đồng thời thêm workflow Playwright nhẹ chạy định kỳ cho `customs.gov.vn` để bóc `CV-CHQ` & `TB-CHQ` vượt vỏ SPA.
+     - Mở rộng [nap-stub-radar.mjs](../../tools/nap-stub-radar.mjs) đọc luôn các Issue nhãn `nhu-cau`, đồng thời thêm workflow Playwright nhẹ chạy định kỳ cho `customs.gov.vn` để bóc `CV-CHQ` & `TB-CHQ` vượt vỏ SPA.
 
 ---
 

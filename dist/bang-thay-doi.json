@@ -9,12 +9,12 @@
   "che_do_so_sanh": "SO_SANH_BAN_CHUP",
   "tu_phien_ban": "2026-12-16",
   "den_phien_ban": "2026-12-16",
-  "co_thay_doi": true,
+  "co_thay_doi": false,
   "thong_ke": {
-    "van_ban_moi": 11,
+    "van_ban_moi": 0,
     "van_ban_go_bo": 0,
     "doi_tinh_trang": 0,
-    "canh_quan_he_moi": 5,
+    "canh_quan_he_moi": 0,
     "dieu_khoan_bi_sua": 0,
     "so_van_ban_bo_sung_dieu_khoan_nguon_a": 0,
     "pvtm_thay_doi": 0,
@@ -22,243 +22,14 @@
     "thu_tuc_anh_huong": 0,
     "ma_hs_anh_huong": 0
   },
-  "van_ban_moi": [
-    {
-      "id": "vb:106-2018-tt-btc",
-      "slug": "106-2018-tt-btc",
-      "so_hieu": "106/2018/TT-BTC",
-      "loai": "THONG_TU",
-      "ten": "Sửa đổi, bổ sung khoản 2 Điều 5 Thông tư số 152/2011/TT-BTC ngày 11 tháng 11 năm 2011 hướng dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08 tháng 8 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật thuế bảo vệ môi trường",
-      "hieu_luc_tu": "2019-01-01",
-      "tinh_trang": "CON_HIEU_LUC",
-      "nhanh": [
-        "thue/thue-noi-dia-khau-nk",
-        "thue/thue-noi-dia-khau-nk/thue-bvmt"
-      ],
-      "van": "2ae933402c35ab7e7000c61ac8bdf6ad38a9158b228e11f056fc67b83cc0aa2c",
-      "ma_hs_lien_quan": [],
-      "thu_tuc_anh_huong": []
-    },
-    {
-      "id": "vb:1199-btc-cst-2013",
-      "slug": "1199-btc-cst-2013",
-      "so_hieu": "1199/BTC-CST",
-      "loai": "CONG_VAN",
-      "ten": "Về việc chính sách thuế bảo vệ môi trường đối với túi ni lông",
-      "hieu_luc_tu": null,
-      "tinh_trang": "CHUA_XAC_MINH",
-      "nhanh": [
-        "thue/thue-noi-dia-khau-nk",
-        "thue/thue-noi-dia-khau-nk/thue-bvmt"
-      ],
-      "van": "507dbe656e134374f4c36bee10867f6080ed9bb9738ea9197984cad3bc524e82",
-      "ma_hs_lien_quan": [],
-      "thu_tuc_anh_huong": []
-    },
-    {
-      "id": "vb:152-2011-tt-btc",
-      "slug": "152-2011-tt-btc",
-      "so_hieu": "152/2011/TT-BTC",
-      "loai": "THONG_TU",
-      "ten": "Hướng dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08 tháng 8 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế bảo vệ môi trường",
-      "hieu_luc_tu": "2012-01-01",
-      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
-      "nhanh": [
-        "thue/thue-noi-dia-khau-nk",
-        "thue/thue-noi-dia-khau-nk/thue-bvmt"
-      ],
-      "van": "9cd89a35d0b123139fdbc1392f1c78ba0d529583fdb4afe596f215358a6bd2a0",
-      "ma_hs_lien_quan": [],
-      "thu_tuc_anh_huong": []
-    },
-    {
-      "id": "vb:159-2012-tt-btc",
-      "slug": "159-2012-tt-btc",
-      "so_hieu": "159/2012/TT-BTC",
-      "loai": "THONG_TU",
-      "ten": "Sửa đổi, bổ sung Thông tư số 152/2011/TT-BTC ngày 11/11/2011 hướng dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08/8/2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế bảo vệ môi trường",
-      "hieu_luc_tu": "2012-11-15",
-      "tinh_trang": "CON_HIEU_LUC",
-      "nhanh": [
-        "thue/thue-noi-dia-khau-nk",
-        "thue/thue-noi-dia-khau-nk/thue-bvmt"
-      ],
-      "van": "b1b52cf6da19b386c371b3e277aaceaa2af839c33b821ccfcfbd8f7b98c33216",
-      "ma_hs_lien_quan": [],
-      "thu_tuc_anh_huong": []
-    },
-    {
-      "id": "vb:32-vbhn-btc-2019",
-      "slug": "32-vbhn-btc-2019",
-      "so_hieu": "32/VBHN-BTC",
-      "loai": "VAN_BAN_HOP_NHAT",
-      "ten": "Văn bản hợp nhất Thông tư hướng dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08 tháng 8 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật thuế Bảo vệ môi trường",
-      "hieu_luc_tu": null,
-      "tinh_trang": "CON_HIEU_LUC",
-      "nhanh": [
-        "thue/thue-noi-dia-khau-nk",
-        "thue/thue-noi-dia-khau-nk/thue-bvmt"
-      ],
-      "van": "02a2c618557d1430a601946ff7d3a5c19a0fd658bd8c8f7edd4bbec513646e08",
-      "ma_hs_lien_quan": [],
-      "thu_tuc_anh_huong": []
-    },
-    {
-      "id": "vb:57-2010-qh12",
-      "slug": "57-2010-qh12",
-      "so_hieu": "57/2010/QH12",
-      "loai": "LUAT",
-      "ten": "Luật Thuế bảo vệ môi trường",
-      "hieu_luc_tu": "2012-01-01",
-      "tinh_trang": "CON_HIEU_LUC",
-      "nhanh": [
-        "thue/thue-noi-dia-khau-nk",
-        "thue/thue-noi-dia-khau-nk/thue-bvmt"
-      ],
-      "van": "54eb67eae9ee4411bd3bceeba9a40c1a3ac16744dd547b5e7c16de95b41fb803",
-      "ma_hs_lien_quan": [],
-      "thu_tuc_anh_huong": []
-    },
-    {
-      "id": "vb:579-2018-ubtvqh14",
-      "slug": "579-2018-ubtvqh14",
-      "so_hieu": "579/2018/UBTVQH14",
-      "loai": "NGHI_QUYET",
-      "ten": "Nghị quyết về Biểu thuế bảo vệ môi trường",
-      "hieu_luc_tu": "2019-01-01",
-      "tinh_trang": "CON_HIEU_LUC",
-      "nhanh": [
-        "thue/thue-noi-dia-khau-nk",
-        "thue/thue-noi-dia-khau-nk/thue-bvmt",
-        "thue/bieu-thue"
-      ],
-      "van": "c98d46ad9b718a70d9141a7f7765117199c8521b3b668db4a7cc17fac040bb21",
-      "ma_hs_lien_quan": [],
-      "thu_tuc_anh_huong": []
-    },
-    {
-      "id": "vb:60-2015-tt-btc",
-      "slug": "60-2015-tt-btc",
-      "so_hieu": "60/2015/TT-BTC",
-      "loai": "THONG_TU",
-      "ten": "Sửa đổi, bổ sung khoản 2 Điều 5 Thông tư số 152/2011/TT-BTC ngày 11/11/2011 hướng dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08/8/2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật thuế bảo vệ môi trường",
-      "hieu_luc_tu": "2015-05-01",
-      "tinh_trang": "HET_HIEU_LUC",
-      "nhanh": [
-        "thue/thue-noi-dia-khau-nk",
-        "thue/thue-noi-dia-khau-nk/thue-bvmt"
-      ],
-      "van": "0f8fe75c9dc3244dfbe4543defad294ff66200907b7e1a265cf58a51cf203f5a",
-      "ma_hs_lien_quan": [],
-      "thu_tuc_anh_huong": []
-    },
-    {
-      "id": "vb:67-2011-nd-cp",
-      "slug": "67-2011-nd-cp",
-      "so_hieu": "67/2011/NĐ-CP",
-      "loai": "NGHI_DINH",
-      "ten": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế bảo vệ môi trường",
-      "hieu_luc_tu": "2012-01-01",
-      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
-      "nhanh": [
-        "thue/thue-noi-dia-khau-nk",
-        "thue/thue-noi-dia-khau-nk/thue-bvmt"
-      ],
-      "van": "9a54ff7eec56899efd54958df5275252122fd258ab648d51295ba61e1ef14c61",
-      "ma_hs_lien_quan": [],
-      "thu_tuc_anh_huong": []
-    },
-    {
-      "id": "vb:69-2012-nd-cp",
-      "slug": "69-2012-nd-cp",
-      "so_hieu": "69/2012/NĐ-CP",
-      "loai": "NGHI_DINH",
-      "ten": "Sửa đổi, bổ sung Khoản 3 Điều 2 Nghị định số 67/2011/NĐ-CP ngày 08 tháng 8 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế bảo vệ môi trường",
-      "hieu_luc_tu": "2012-11-15",
-      "tinh_trang": "CON_HIEU_LUC",
-      "nhanh": [
-        "thue/thue-noi-dia-khau-nk",
-        "thue/thue-noi-dia-khau-nk/thue-bvmt"
-      ],
-      "van": "9775f1e3891678c47f41ed1f4f236c851b5f213c0ceb77a7a37051a2bc14182a",
-      "ma_hs_lien_quan": [],
-      "thu_tuc_anh_huong": []
-    },
-    {
-      "id": "vb:716-tct-cs-2013",
-      "slug": "716-tct-cs-2013",
-      "so_hieu": "716/TCT-CS",
-      "loai": "CONG_VAN",
-      "ten": "Về việc giải đáp vướng mắc chính sách thuế bảo vệ môi trường đối với bao bì đóng gói sẵn hàng hóa",
-      "hieu_luc_tu": null,
-      "tinh_trang": "CHUA_XAC_MINH",
-      "nhanh": [
-        "thue/thue-noi-dia-khau-nk",
-        "thue/thue-noi-dia-khau-nk/thue-bvmt"
-      ],
-      "van": "b1b6a4a2cd06450d05ca13a66af98020d2ed198763380ae919a0f71177e3d50b",
-      "ma_hs_lien_quan": [],
-      "thu_tuc_anh_huong": []
-    }
-  ],
+  "van_ban_moi": [],
   "van_ban_go_bo": [],
   "doi_tinh_trang": [],
-  "canh_quan_he_moi": [
-    {
-      "loai_quan_he": "sua_doi",
-      "tu": "106/2018/TT-BTC",
-      "den": "152/2011/TT-BTC",
-      "pham_vi": "Khoản 2 Điều 5 (đã được sửa đổi, bổ sung tại Điều 1 Thông tư 60/2015/TT-BTC)",
-      "tu_ngay": "2019-01-01",
-      "can_cu": "Điều 1 Thông tư 106/2018/TT-BTC",
-      "ma_hs_anh_huong": [],
-      "thu_tuc_anh_huong": []
-    },
-    {
-      "loai_quan_he": "sua_doi",
-      "tu": "159/2012/TT-BTC",
-      "den": "152/2011/TT-BTC",
-      "pham_vi": "Khoản 4 Điều 1; điểm 2.4 khoản 2 Điều 2; bổ sung điểm 1.4 khoản 1 Điều 5; bổ sung điểm 2.2 và điểm 2.4 khoản 2 Điều 7",
-      "tu_ngay": "2012-11-15",
-      "can_cu": "Điều 1, 2, 3, 4, 5 Thông tư 159/2012/TT-BTC",
-      "ma_hs_anh_huong": [],
-      "thu_tuc_anh_huong": []
-    },
-    {
-      "loai_quan_he": "sua_doi",
-      "tu": "60/2015/TT-BTC",
-      "den": "152/2011/TT-BTC",
-      "pham_vi": "Khoản 2 Điều 5",
-      "tu_ngay": "2015-05-01",
-      "can_cu": "Điều 1 Thông tư 60/2015/TT-BTC",
-      "ma_hs_anh_huong": [],
-      "thu_tuc_anh_huong": []
-    },
-    {
-      "loai_quan_he": "sua_doi",
-      "tu": "69/2012/NĐ-CP",
-      "den": "67/2011/NĐ-CP",
-      "pham_vi": "Khoản 3 Điều 2",
-      "tu_ngay": "2012-11-15",
-      "can_cu": "Điều 1 Nghị định 69/2012/NĐ-CP",
-      "ma_hs_anh_huong": [],
-      "thu_tuc_anh_huong": []
-    },
-    {
-      "loai_quan_he": "thay_the",
-      "tu": "106/2018/TT-BTC",
-      "den": "60/2015/TT-BTC",
-      "pham_vi": null,
-      "tu_ngay": "2019-01-01",
-      "can_cu": "Điều 2 khoản 2 Thông tư 106/2018/TT-BTC",
-      "ma_hs_anh_huong": [],
-      "thu_tuc_anh_huong": []
-    }
-  ],
+  "canh_quan_he_moi": [],
   "dieu_khoan_bi_sua": [],
   "pvtm_thay_doi": [],
   "fta_thay_doi": [],
   "thu_tuc_anh_huong": [],
   "ma_hs_anh_huong": [],
-  "van": "02407e8483a56b006b6a17c0a64f7b7828066d4bceb07fc44de56c4d394c3837"
+  "van": "de0d6c500c2e181611eb699b99c970133e314e7152be9162e72b48e5bb173016"
 }

@@ -1,0 +1,192 @@
+// Cổng kiểm offline (CI-safe) cho kho vector nhị phân bit(768) (`data/embed-bit768/plhq-bit768.{bin,meta.json}`),
+// tốc độ Hamming SWAR < 15ms, bao phủ 100% điểm neo SHA-256, nhúng gia tăng `--gia-tang`, và hằng rào sau 3 cổng an toàn.
+import { existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { napSo, ROOT } from '../lib/registry.mjs';
+import { dungDieuKhoan, docDieuKhoanDayDu } from '../lib/dieu-khoan-dist.mjs';
+import { dungThuTucChuyenNganh } from '../lib/thu-tuc-chuyen-nganh.mjs';
+import { dungXuatXuFta } from '../lib/xuat-xu-fta.mjs';
+import { dungPhongVeThuongMai } from '../lib/phong-ve-thuong-mai.mjs';
+import { napSuaDoiDieu } from '../lib/sua-doi-dieu.mjs';
+import { quetLechVanTayDieuKhoan } from '../lib/ngu-mo-plhq.mjs';
+import { idDieuKhoan, tinhVanTay } from '../lib/van-tay.mjs';
+import {
+  BIT768_SCHEMA_VERSION,
+  SO_BIT,
+  SO_BYTE_MOI_DOAN,
+  hopNhatRrfSauCongAnToan,
+  napChiMucBit768TuKho,
+  truyVanHammingBit768,
+} from '../lib/adapters/embed-bit768-adapter.mjs';
+import { chayNhungBit768, taoVectorMock768 } from '../nhung-bit768.mjs';
+
+let pass = 0;
+let fail = 0;
+function check(label, cond, detail = '') {
+  if (cond) {
+    console.log(`PASS ${label}`);
+    pass += 1;
+  } else {
+    console.error(`FAIL ${label}${detail ? ` — ${detail}` : ''}`);
+    fail += 1;
+  }
+}
+
+// 1. Tồn tại tệp plhq-bit768.bin & plhq-bit768.meta.json, đúng kích thước N * 96, N >= 9500, không trùng ID
+const embedDir = join(ROOT, 'data', 'embed-bit768');
+const binPath = join(embedDir, 'plhq-bit768.bin');
+const metaPath = join(embedDir, 'plhq-bit768.meta.json');
+check('1a. Tồn tại plhq-bit768.bin & plhq-bit768.meta.json', existsSync(binPath) && existsSync(metaPath));
+
+const index = napChiMucBit768TuKho(ROOT);
+const uniqIds = new Set(index.ids);
+const noRawFloatsInItems = index.items.every((it) => it && !('embedding' in it) && !('vector' in it));
+check(
+  `1b. Kho bit768 hợp lệ: N=${index.N} (>=9500), byteLength=${index.byteLength} (=${index.N}*96), 0 trùng ID, mean=768, không lưu float thô`,
+  index.schema === BIT768_SCHEMA_VERSION
+    && index.N >= 9500
+    && index.byteLength === index.N * SO_BYTE_MOI_DOAN
+    && uniqIds.size === index.N
+    && index.mean instanceof Float64Array
+    && index.mean.length === SO_BIT
+    && noRawFloatsInItems,
+  JSON.stringify({ N: index.N, bytes: index.byteLength, uniq: uniqIds.size }),
+);
+
+// 2. Bao phủ 100% điểm neo điều khoản trong quetLechVanTayDieuKhoan và khớp SHA-256
+const so = napSo(ROOT);
+const dk = dungDieuKhoan(so, ROOT);
+const tt = dungThuTucChuyenNganh(so, ROOT);
+const fta = dungXuatXuFta(so, ROOT);
+const pvtm = dungPhongVeThuongMai(so, ROOT);
+const sdd = napSuaDoiDieu(ROOT);
+const quetRes = quetLechVanTayDieuKhoan(so, ROOT, undefined, { dieuKhoan: dk, thuTuc: tt, xuatXuFta: fta, pvtm, suaDoiDieu: sdd });
+
+const byId = new Map();
+const byCapDieu = new Map();
+for (const vb of dk.nguyen_van_nguon_a || []) {
+  for (const c of vb.dieu_khoan || []) {
+    const id = c.id || idDieuKhoan(vb.slug, c.dieu, c.khoan, c.diem);
+    const rec = { ...c, id };
+    byId.set(id, rec);
+    const cap = idDieuKhoan(vb.slug, c.dieu);
+    if (!byCapDieu.has(cap)) byCapDieu.set(cap, []);
+    byCapDieu.get(cap).push(rec);
+  }
+}
+const { fullBySlug } = docDieuKhoanDayDu(ROOT);
+for (const [slug, clauses] of fullBySlug.entries()) {
+  for (const c of clauses || []) {
+    const id = idDieuKhoan(slug, c.dieu, c.khoan ?? null, c.diem ?? null);
+    byId.set(id, { ...c, id, van: tinhVanTay(c.noi_dung || '') });
+  }
+}
+
+const refIds = [];
+for (const t of tt?.thu_tuc || []) {
+  for (const hs of t.ho_so_bat_buoc || []) if (hs.id_dieu) refIds.push(hs.id_dieu);
+  if (t.thoi_han_giai_quyet?.id_dieu) refIds.push(t.thoi_han_giai_quyet.id_dieu);
+  for (const mg of t.truong_hop_mien_giam || []) if (mg.id_dieu) refIds.push(mg.id_dieu);
+}
+for (const qt of fta?.quy_tac_tham_dinh_co || []) {
+  for (const cc of qt.can_cu_dieu_khoan || []) if (cc.id_dieu) refIds.push(cc.id_dieu);
+}
+for (const vv of pvtm?.vu_viec || []) {
+  for (const qd of vv.quyet_dinh_hien_hanh || []) if (qd.id_dieu) refIds.push(qd.id_dieu);
+}
+for (const rec of sdd?.banGhi || []) {
+  for (const td of rec.tac_dong || []) if (td.id_dieu_nguon && td.van_dieu_nguon) refIds.push(td.id_dieu_nguon);
+}
+
+const metaById = new Map(index.items.map((it) => [it.id, it]));
+let missingAnchor = 0;
+let shaMismatch = 0;
+for (const idDieu of new Set(refIds)) {
+  const metaIt = metaById.get(idDieu);
+  if (!metaIt) { missingAnchor += 1; continue; }
+  const hit = byId.get(idDieu) || (byCapDieu.get(idDieu)?.[0] ?? null);
+  if (hit) {
+    const actualSha = hit.van || tinhVanTay(hit.noi_dung || '');
+    if (metaIt.sha256 !== actualSha) shaMismatch += 1;
+  }
+}
+check(
+  `2. Bao phủ 100% điểm neo quetLechVanTayDieuKhoan (${refIds.length} lượt / ${new Set(refIds).size} id_dieu) & 0 lệch SHA-256`,
+  quetRes.tong_diem_kiem >= 2656 && quetRes.so_lech_van_tay === 0 && missingAnchor === 0 && shaMismatch === 0,
+  JSON.stringify({ tongDiemKiem: quetRes.tong_diem_kiem, lech: quetRes.so_lech_van_tay, missingAnchor, shaMismatch }),
+);
+
+// 3. Tốc độ truyVanHammingBit768 quét toàn kho N mục < 15 ms
+const qVec = taoVectorMock768('khai sai hàng hóa nhập khẩu bị phạt bao nhiêu tiền');
+truyVanHammingBit768(index, qVec, { topK: 20, meanVec: index.mean }); // làm nóng JIT
+const t0 = performance.now();
+const hits = truyVanHammingBit768(index, qVec, { topK: 20, meanVec: index.mean });
+const scanMs = Number((performance.now() - t0).toFixed(3));
+check(
+  `3. truyVanHammingBit768 quét toàn kho ${index.N} mục < 15ms (thực đo: ${scanMs}ms)`,
+  scanMs < 15 && hits.length === 20 && hits[0].hamming <= hits[19].hamming,
+  JSON.stringify({ scanMs, top1: hits[0] }),
+);
+
+// 4. Kiểm tra nhúng gia tăng (--gia-tang): chỉ gọi API lại cho mục đổi sha256
+const tmpDir = mkdtempSync(join(tmpdir(), 'oz-bit768-inc-'));
+try {
+  const sampleItems = [
+    { id: 'vb:a:d:1', loai: 'dieu_khoan', so_hieu: '1/2026/NĐ-CP', nguon: 'a', sha256: tinhVanTay('Điều 1'), text: 'search_document: Điều 1' },
+    { id: 'vb:b:d:2', loai: 'dieu_khoan', so_hieu: '2/2026/NĐ-CP', nguon: 'b', sha256: tinhVanTay('Điều 2'), text: 'search_document: Điều 2' },
+    { id: 'chunk#1', loai: 'wiki_chunk', so_hieu: '3/2026/NĐ-CP', nguon: 'wiki/a.md', sha256: tinhVanTay('Đoạn 3'), text: 'search_document: Đoạn 3' },
+  ];
+  let embedCallTexts = [];
+  const spyEmbed = async (batch) => {
+    embedCallTexts.push(...batch);
+    return batch.map((t) => taoVectorMock768(t));
+  };
+  const r1 = await chayNhungBit768({ outDir: tmpDir, itemsOverride: sampleItems, embedFn: spyEmbed, quiet: true });
+  const r2 = await chayNhungBit768({ outDir: tmpDir, itemsOverride: sampleItems, giaTang: true, embedFn: spyEmbed, quiet: true });
+  embedCallTexts = [];
+  const updatedItems = [
+    sampleItems[0],
+    { ...sampleItems[1], sha256: tinhVanTay('Điều 2 đã sửa đổi'), text: 'search_document: Điều 2 đã sửa đổi' },
+    sampleItems[2],
+  ];
+  const r3 = await chayNhungBit768({ outDir: tmpDir, itemsOverride: updatedItems, giaTang: true, embedFn: spyEmbed, quiet: true });
+  check(
+    '4. Nhúng gia tăng (--gia-tang): skip 0-call khi không đổi và chỉ gọi API đúng 1 mục khi đổi sha256',
+    r1.api_calls_items === 3
+      && r2.skipped === true && r2.api_calls_items === 0
+      && r3.skipped === false && r3.api_calls_items === 1
+      && embedCallTexts.length === 1 && embedCallTexts[0].includes('Điều 2 đã sửa đổi'),
+    JSON.stringify({ r1: r1.api_calls_items, r2: r2.skipped, r3: r3.api_calls_items, embedCallTexts }),
+  );
+} finally {
+  rmSync(tmpDir, { recursive: true, force: true });
+}
+
+// 5. Hằng rào hopNhatRrfSauCongAnToan không bao giờ để lọt ID ngoài allowedIdSet (expiredTop1=0, hsBoundaryLeak=0)
+const allowedIdSet = new Set(['vb:169-2026-nd-cp:d:10:k:2', 'xu-phat-khai-sai-va-khai-bo-sung-hai-quan#1']);
+const bitHitsDirty = [
+  { id: 'vb:128-2020-nd-cp:d:8', hamming: 12 }, // HET_HIEU_LUC
+  { id: 'hs-boundary-gir-1-apply', hamming: 18 }, // HS boundary
+  { id: 'vb:169-2026-nd-cp:d:10:k:2', hamming: 42 },
+];
+const fused = hopNhatRrfSauCongAnToan(['xu-phat-khai-sai-va-khai-bo-sung-hai-quan#1', 'vb:128-2020-nd-cp:d:8'], bitHitsDirty, { allowedIdSet });
+const leakedCount = fused.filter((x) => !allowedIdSet.has(x.id)).length;
+check(
+  '5. Hằng rào hopNhatRrfSauCongAnToan chặn 100% ID ngoài allowedIdSet (expiredTop1=0, hsBoundaryLeak=0)',
+  leakedCount === 0 && fused.length === 2 && fused.every((x) => allowedIdSet.has(x.id)),
+  JSON.stringify(fused),
+);
+
+// 6. Kiểm an ninh: 0 IP nội bộ / đường dẫn cá nhân cứng trong script, adapter, meta
+const toolSrc = readFileSync(join(ROOT, 'tools', 'nhung-bit768.mjs'), 'utf8');
+const adapterSrc = readFileSync(join(ROOT, 'tools', 'lib', 'adapters', 'embed-bit768-adapter.mjs'), 'utf8');
+const metaRaw = readFileSync(metaPath, 'utf8');
+const reLeak = /\b192\.168\.\d{1,3}\.\d{1,3}\b|OZ_9ROUTER_API_KEY\s*=\s*['"][^'"]+['"]|\/Users\/ozvietnamdesktop/u;
+check(
+  '6. An ninh: 0 IP 192.168.*, 0 khóa API cứng, 0 đường dẫn /Users/ozvietnamdesktop trong mã nguồn & meta',
+  !reLeak.test(toolSrc) && !reLeak.test(adapterSrc) && !reLeak.test(metaRaw),
+);
+
+console.log(`\nHoàn tất test-nhung-bit768: PASS=${pass}, FAIL=${fail}`);
+if (fail > 0) process.exit(1);

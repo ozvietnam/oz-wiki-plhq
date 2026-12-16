@@ -169,4 +169,5 @@ sequenceDiagram
 - [Lược đồ sổ đăng ký & lịch sử `1.0.0 → 1.10.0` (`docs/luoc-do-so-dang-ky.md`)](luoc-do-so-dang-ky.md)
 - [Cổng MCP & CLI tra cứu (`docs/mcp-server.md`)](mcp-server.md)
 - [Sơ đồ kiến trúc & ranh giới hệ thống (`docs/SO-DO-HE-THONG.md`)](SO-DO-HE-THONG.md)
-- [Tầm nhìn & trạng thái thực thi Wave 30–33 (`docs/TAM-NHIN-VA-KE-HOACH-HE-SINH-THAI.md`)](TAM-NHIN-VA-KE-HOACH-HE-SINH-THAI.md)
+- [Lộ trình hiện hành (`docs/LO-TRINH-HIEN-HANH.md`)](LO-TRINH-HIEN-HANH.md)
+- [Tầm nhìn & trạng thái thực thi Wave 30–33 (lưu trữ)](luu-tru/TAM-NHIN-VA-KE-HOACH-HE-SINH-THAI.md)

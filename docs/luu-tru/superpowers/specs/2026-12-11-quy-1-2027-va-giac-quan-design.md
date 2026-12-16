@@ -18,7 +18,7 @@ Bằng chứng đo ngày 11/12/2026:
 | 3 | "Ngủ mơ" không để lại đầu ra | Chỉ ghi vào bản tóm tắt lần chạy. Xem #1115 |
 | 4 | Tầng công văn rất mỏng | 57 công văn trong 3.527 văn bản. Công văn 25181/CHQ-GSQL (08/12/2026) phải nạp tay (#1112) |
 | 5 | Không đo được độ trễ | Chưa có số "văn bản ban hành bao lâu thì vào sổ" |
-| 6 | 11 văn bản hết hiệu lực trong 60 ngày tới | [`bao-cao/diem-mu.md`](../../../bao-cao/diem-mu.md), phần lớn rơi vào 31/12/2026 |
+| 6 | 11 văn bản hết hiệu lực trong 60 ngày tới | [`bao-cao/diem-mu.md`](../../../../bao-cao/diem-mu.md), phần lớn rơi vào 31/12/2026 |
 
 ## 2. Đích cuối quý (31/03/2027)
 
