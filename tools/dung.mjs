@@ -317,5 +317,9 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   });
   writeFileSync(join(outRoot, 'dist', 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
   console.log(`dist/manifest.json (${manifest.tong_tep} tệp · ${manifest.chuan_lop_du_lieu})`);
-  console.log(`dist/registry.json · bao-cao/cay-van-ban.md · bao-cao/quan-he.md (${so.vanBan.length} văn bản)`);
+  console.log(
+    chiDist
+      ? `dist/registry.json (${so.vanBan.length} văn bản · --chi-dist)`
+      : `dist/registry.json · bao-cao/cay-van-ban.md · bao-cao/quan-he.md (${so.vanBan.length} văn bản)`,
+  );
 }

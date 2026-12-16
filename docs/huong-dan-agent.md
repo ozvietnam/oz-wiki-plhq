@@ -29,10 +29,7 @@ Agent phải làm việc như một người đóng góp cẩn thận: có ngu�
 - **Không đưa thông tin khách hàng, tờ khai, hợp đồng, giá** vào kho.
 - Chạy `npm test` (và `npm run eval:retrieval`, `npm run eval:holdout -- --strict` khi đụng công cụ tra cứu/sửa đổi cấp Điều) trước khi mở PR. Đỏ thì sửa, không bỏ qua test.
 - Khi thêm văn bản sửa đổi/bổ sung/bãi bỏ từng Điều khoản, cập nhật đồng bộ `data/sua-doi-dieu/<slug>.json` (bắt buộc kèm `tu_ngay: YYYY-MM-DD`) và chạy `node tools/kiem-tra.mjs` để kiểm chứng đồ thị cấp Điều.
-- **Không commit `dist/` và `bao-cao/`.** Đó là tệp sinh tự động; bot dựng lại ngay sau khi PR được gộp
-  (workflow `dung-lai-va-bao-hs-code-api`). Commit chúng làm mọi PR mở song song xung đột với nhau. Chạy
-  `node tools/dung.mjs && node tools/diem-mu.mjs` để tự xem kết quả thì được, nhưng trước khi commit:
-  `git checkout -- dist bao-cao`.
+- **Không commit `dist/` và `bao-cao/`.** `dist/` đã đưa vào `.gitignore` và phát hành qua GitHub Releases; `bao-cao/` do bot dựng lại sau khi PR được gộp (workflow `dung-lai-va-bao-hs-code-api`). Chạy `node tools/dung.mjs && node tools/diem-mu.mjs` để tự xem kết quả thì được, nhưng trước khi commit: `git checkout -- bao-cao`.
 - **Bảng mã HS** (`luong:danh-muc-hs`): theo [lược đồ](luoc-do-danh-muc-hs.md) — một PR một văn bản, trích từ lớp chữ
   của bản có phụ lục (thường là Công báo), không gõ lại, không đoán mã.
 - **Ưu tiên việc có ảnh hưởng thật:** nhóm `HS_API_*` trong báo cáo điểm mù được xếp theo số mã HS mà
