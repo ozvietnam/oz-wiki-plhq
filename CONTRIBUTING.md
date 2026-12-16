@@ -19,7 +19,7 @@ node tools/them-van-ban.mjs "28/2026/TT-BCT" --url "https://..."   # thêm văn 
 node tools/nap.mjs "<url toàn văn>" --so-hieu "28/2026/TT-BCT" --ghi # tải toàn văn
 npm test                                                           # phải xanh
 npm run diem-mu && npm run dung                                    # xem báo cáo (tuỳ chọn)
-git checkout -- dist bao-cao                                       # tệp sinh tự động: bot dựng lại sau khi gộp
+git checkout -- bao-cao                                            # tệp sinh tự động (dist/ đã gitignore)
 ```
 
 Lược đồ tệp văn bản: [docs/luoc-do-so-dang-ky.md](docs/luoc-do-so-dang-ky.md). Luồng việc:

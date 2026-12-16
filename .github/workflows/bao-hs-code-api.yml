@@ -1,18 +1,13 @@
 name: dung-lai-va-bao-hs-code-api
-# Sau mỗi lần gộp vào main:
-#   1. dựng lại tệp sinh tự động (dist/registry.json, bao-cao/*) từ registry/ + wiki/ + nhu-cau/ và commit nếu đổi
-#      → PR không cần (và không nên) commit dist/ hay bao-cao/: đó là nguyên nhân chính khiến các PR xung đột nhau;
-#   2. bất kỳ tệp dist nào (registry.json, hs-index*.json, wiki-*.json, dieu-khoan.json, cas-index.json, chinh-sach-mo-ta.json, xuat-xu-fta.json, pvtm.json, thu-tuc.json, manifest.json)
-#      đổi so với HEAD → tạo GitHub Release gắn thẻ dist-YYYY-MM-DD (hậu tố .N nếu trùng ngày),
-#      đính kèm toàn bộ các tệp dist hiện có + SHA256SUMS — bản chụp bất biến cho bên dùng (docs/tich-hop.md);
-#   3. báo hs-code-api đồng bộ ngay (repository_dispatch "plhq-updated" → workflow plhq-sync bên đó).
-#      Không có token thì bỏ qua — hs-code-api vẫn tự đồng bộ mỗi ngày lúc 08:17 giờ VN.
-# Token: secret HS_CODE_API_DISPATCH_TOKEN = fine-grained PAT, repo ozvietnam/hs-code-api, quyền Contents: Read and write.
+# Sau mỗi lần gộp vào main (C2 #1164 — không commit dist/ vào main):
+#   1. tải bản chụp Release gần nhất làm mốc so sánh, dựng dist/ + bao-cao/* từ registry/ + wiki/ + nhu-cau/ và chạy npm test;
+#   2. bất kỳ tệp lõi nào trong dist/ đổi SHA-256 so với Release gần nhất → tạo GitHub Release gắn thẻ dist-YYYY-MM-DD (hậu tố .N),
+#      kiểm toàn vẹn đủ manifest.json + registry.json + SHA256SUMS trước khi phát hành (docs/tich-hop.md);
+#   3. chỉ commit bao-cao/ nếu đổi (không git add dist lên main) và báo hs-code-api + webhook khi có Release mới.
 on:
   push:
     branches: [main]
     paths-ignore:
-      - 'dist/**'
       - 'bao-cao/**'
   workflow_dispatch:
 permissions:
@@ -30,21 +25,44 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
-      - run: npm test
+      - name: Tải bản phát hành dist gần nhất (làm mốc so sánh)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p /tmp/prev-dist
+          LATEST_TAG=$(gh release view --repo "$GITHUB_REPOSITORY" --json tagName --jq '.tagName // ""' 2>/dev/null || true)
+          if [ -n "$LATEST_TAG" ]; then
+            gh release download "$LATEST_TAG" --repo "$GITHUB_REPOSITORY" --dir /tmp/prev-dist \
+              --pattern "registry.json" --pattern "dieu-khoan.json" --pattern "hs-index-theo-ma.json" \
+              --pattern "thu-tuc.json" --pattern "pvtm.json" --pattern "xuat-xu-fta.json" \
+              --pattern "manifest.json" --pattern "SHA256SUMS" || true
+          fi
+          echo "PREV_RELEASE_TAG=${LATEST_TAG}" >> "$GITHUB_ENV"
       - name: Dựng lại dist + báo cáo
         run: |
-          npm run dung
+          if [ -f /tmp/prev-dist/registry.json ]; then
+            node tools/dung.mjs --prev-dist /tmp/prev-dist
+          else
+            npm run dung
+          fi
           node tools/diem-mu.mjs
+      - name: Kiểm thử trên bản dựng dist mới nhất
+        run: npm test
       - name: Tạo Release nếu dist đổi
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
+          set -euo pipefail
           cu() {
-            if git cat-file -e "HEAD:$1" 2>/dev/null; then
-              git show "HEAD:$1" | sha256sum | cut -d' ' -f1
-            else
-              echo none
+            if [ -f /tmp/prev-dist/SHA256SUMS ]; then
+              local h
+              h=$(awk -v f="${1#dist/}" '$2 == f || $2 == "*" f { print $1; exit }' /tmp/prev-dist/SHA256SUMS || true)
+              if [ -n "$h" ]; then
+                echo "$h"
+                return
+              fi
             fi
+            echo none
           }
           CORE_CANDIDATES=(
             dist/registry.json
@@ -84,8 +102,29 @@ jobs:
           if [ "${#FILES[@]}" -eq 0 ]; then
             echo "Không có tệp dist nào tồn tại — không tạo release"; exit 0
           fi
+          if [ ! -f dist/manifest.json ] || [ ! -f dist/registry.json ]; then
+            echo "::error::Thiếu dist/manifest.json hoặc dist/registry.json — dừng phát hành"; exit 1
+          fi
+          node -e '
+            const fs = require("fs");
+            const crypto = require("crypto");
+            const m = JSON.parse(fs.readFileSync("dist/manifest.json", "utf8"));
+            const entries = Object.entries(m.tep || {});
+            if (!entries.length) throw new Error("manifest.tep rỗng");
+            for (const [name, meta] of entries) {
+              const p = "dist/" + name;
+              if (!fs.existsSync(p)) throw new Error("Thiếu tệp trong manifest: " + p);
+              const buf = fs.readFileSync(p);
+              const sha = crypto.createHash("sha256").update(buf).digest("hex");
+              if (meta.sha256 !== sha || meta.bytes !== buf.length) {
+                throw new Error("Lệch SHA-256/bytes trong manifest ở " + name);
+              }
+            }
+          '
           if [ "$changed" = false ]; then
-            echo "dist không đổi so với HEAD — không tạo release"; exit 0
+            echo "RELEASE_CREATED=false" >> "$GITHUB_ENV"
+            echo "dist không đổi so với ${PREV_RELEASE_TAG:-HEAD} — không tạo release"
+            exit 0
           fi
           (cd dist && sha256sum "${BASENAMES[@]}" > SHA256SUMS)
           tag="dist-$(date +%F)"
@@ -96,23 +135,25 @@ jobs:
             --repo "$GITHUB_REPOSITORY" --title "$tag" --notes "$ghi_chu"
           btd_sha=$([ -f dist/bang-thay-doi.json ] && sha256sum dist/bang-thay-doi.json | cut -d' ' -f1 || echo "")
           {
+            echo "RELEASE_CREATED=true"
             echo "RELEASE_TAG=${tag}"
             echo "BANG_THAY_DOI_URL=https://github.com/${GITHUB_REPOSITORY}/releases/download/${tag}/bang-thay-doi.json"
             echo "MANIFEST_URL=https://github.com/${GITHUB_REPOSITORY}/releases/download/${tag}/manifest.json"
             echo "BANG_THAY_DOI_SHA256=${btd_sha}"
           } >> "$GITHUB_ENV"
           echo "Đã tạo release $tag (${#FILES[@]} tệp + SHA256SUMS)"
-      - name: Commit nếu có thay đổi
+      - name: Commit báo cáo nếu có thay đổi (không commit dist)
         run: |
           git config user.name "kb-bot"
           git config user.email "kb-bot@users.noreply.github.com"
-          git add dist bao-cao
-          if git diff --cached --quiet; then echo "Tệp sinh tự động đã khớp"; exit 0; fi
-          git commit -q -m "chore(dung): dựng lại dist + bao-cao sau $(git log -1 --format=%h HEAD)"
-          # main có thể vừa có commit mới trong lúc chạy — kéo về rồi đẩy (tệp sinh tự động sẽ được dựng lại ở lần chạy sau).
+          git add bao-cao
+          if git diff --cached --quiet; then echo "Báo cáo đã khớp"; exit 0; fi
+          git commit -q -m "chore(bao-cao): dựng lại bao-cao sau $(git log -1 --format=%h HEAD)"
+          # main có thể vừa có commit mới trong lúc chạy — kéo về rồi đẩy (bao-cao sẽ được dựng lại ở lần chạy sau).
           for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
-          echo "::error::Không đẩy được commit dựng lại"; exit 1
+          echo "::error::Không đẩy được commit báo cáo"; exit 1
       - name: Phát sự kiện thay đổi & báo hs-code-api đồng bộ (Q2-2 CloudEvents HMAC)
+        if: ${{ env.RELEASE_CREATED == 'true' }}
         env:
           HS_CODE_API_DISPATCH_TOKEN: ${{ secrets.HS_CODE_API_DISPATCH_TOKEN }}
           HS_CODE_API_REPO: ozvietnam/hs-code-api

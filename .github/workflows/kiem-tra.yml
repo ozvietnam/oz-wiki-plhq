@@ -65,7 +65,9 @@ jobs:
           '
           { echo '## Kiểm nguyên văn điều khoản'; tail -1 kiem-tra-dieu-khoan.txt; } >> "$GITHUB_STEP_SUMMARY"
       - name: Kiểm sổ + công cụ + wiki
-        run: npm test
+        run: |
+          node tools/dung.mjs --chi-dist
+          npm test
       - name: Báo cáo điểm mù (không chặn)
         run: |
           node tools/diem-mu.mjs --stdout > diem-mu.md
