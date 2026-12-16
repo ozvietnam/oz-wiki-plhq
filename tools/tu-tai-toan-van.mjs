@@ -24,6 +24,7 @@ import { kiemTra } from './kiem-tra.mjs';
 import { kiemTraDieuKhoan } from './kiem-tra-dieu-khoan.mjs';
 import { kiemTraPdfCoLopChu } from './lib/kiem-tra-raw.mjs';
 import { quetHieuLucThiHanh } from './lib/quet-hieu-luc-thi-hanh.mjs';
+import { docKetQuaDaXong, ghiDongKetQua, xuatDanhSachVaoJsonl } from './lib/ket-qua-jsonl.mjs';
 import { bacNguon, boDau, homNay, khoa, napSo, ROOT } from './lib/registry.mjs';
 import { laTbTchq, layDanhSachToanVan, uuTienNguonDoc } from './trich-dieu-khoan.mjs';
 import { chayTrichDieuKhoanDayDu } from './trich-dieu-khoan-day-du.mjs';
@@ -299,6 +300,7 @@ export function timUngVienTuTai({
   coPdftotext = null,
   docPdf = null,
   choPhepTaiHetHieuLuc = false,
+  doneIds = null,
 } = {}) {
   const registry = so || napSo(root);
   const slugFilter = slug ? String(slug).trim() : null;
@@ -310,6 +312,7 @@ export function timUngVienTuTai({
   for (const d of registry.vanBan || []) {
     if (slugFilter && d._slug !== slugFilter) continue;
     if (laTbTchqHoacThongBaoHq(d)) continue;
+    if (doneIds instanceof Set && doneIds.has(`vb:${d._slug}`)) continue;
 
     const allTv = layDanhSachToanVan(d, root).filter((f) => !f.isWiki);
     const hasExistingTv = Boolean(d.toan_van && d.toan_van !== 'chua_co' && allTv.some((f) => f.exists));
@@ -399,7 +402,9 @@ export function timUngVienTuTai({
     deduped.push(item);
   }
 
-  const maxCount = Number.isInteger(limit) && limit > 0 ? limit : MAC_DINH_LIMIT;
+  const maxCount = limit === 0
+    ? deduped.length
+    : (Number.isInteger(limit) && limit > 0 ? limit : MAC_DINH_LIMIT);
   const duocChon = slugFilter ? deduped : deduped.slice(0, maxCount);
 
   tamHoanHetHieuLuc.sort((a, b) => a.slug.localeCompare(b.slug));
@@ -564,6 +569,9 @@ export async function chayTuTaiToanVan({
   maxFileMb = MAC_DINH_MAX_FILE_MB,
   dryRun = false,
   choPhepTaiHetHieuLuc = false,
+  ketQuaPath = process.env.OZ_GPU_KET_QUA || null,
+  xuatVaoPath = null,
+  stopSignal = null,
   ngayHienTai = homNay(),
   loiTamThoiTruoc = {},
   coPdftotext = null,
@@ -579,6 +587,31 @@ export async function chayTuTaiToanVan({
   const soRegistry = napSo(root);
   const pdfToolReady = typeof docPdf === 'function' ? true : coPdftotext;
   const unzipToolReady = typeof docDocx === 'function' ? true : coUnzip;
+  const resolvedKetQua = ketQuaPath ? resolve(root, ketQuaPath) : null;
+  const resolvedXuatVao = xuatVaoPath ? resolve(root, xuatVaoPath) : null;
+  const doneIds = docKetQuaDaXong(resolvedKetQua);
+
+  if (resolvedXuatVao && !existsSync(resolvedXuatVao)) {
+    const initDisc = timUngVienTuTai({
+      root,
+      limit,
+      slug,
+      so: soRegistry,
+      coPdftotext: pdfToolReady,
+      docPdf,
+      choPhepTaiHetHieuLuc,
+    });
+    xuatDanhSachVaoJsonl(
+      resolvedXuatVao,
+      initDisc.duoc_chon.map((u) => ({
+        id: `vb:${u.slug}`,
+        slug: u.slug,
+        so_hieu: u.so_hieu,
+        nhom: u.nhom,
+      })),
+    );
+  }
+
   const discovery = timUngVienTuTai({
     root,
     limit,
@@ -587,6 +620,7 @@ export async function chayTuTaiToanVan({
     coPdftotext: pdfToolReady,
     docPdf,
     choPhepTaiHetHieuLuc,
+    doneIds,
   });
   const maxBytes = maxFileMb * 1024 * 1024;
 
@@ -610,6 +644,7 @@ export async function chayTuTaiToanVan({
     const chayNap = _chayNap || macDinhChayNap;
 
     for (const item of discovery.duoc_chon) {
+      if (stopSignal?.aborted) break;
       const doc = item._doc;
       const snap = taoSnapshotVanBan(root, doc);
       const yamlPath = join(root, doc._file);
@@ -1010,7 +1045,7 @@ export async function chayTuTaiToanVan({
           root,
         });
 
-        da_xu_ly.push({
+        const okEntry = {
           slug: doc._slug,
           so_hieu: currentDoc.so_hieu || null,
           file: doc._file,
@@ -1022,7 +1057,16 @@ export async function chayTuTaiToanVan({
           toan_van: currentDoc.toan_van || null,
           so_dieu_khoan: soDieuKhoan,
           tac_dong_day_chuyen,
-        });
+        };
+        da_xu_ly.push(okEntry);
+        ghiDongKetQua(resolvedKetQua, {
+          id: `vb:${doc._slug}`,
+          slug: doc._slug,
+          so_hieu: okEntry.so_hieu,
+          hanh_dong: okEntry.hanh_dong,
+          so_dieu_khoan: soDieuKhoan,
+          luc: new Date().toISOString(),
+        }, doneIds);
       } catch (err) {
         snap.restore();
         that_bai.push({
@@ -1054,6 +1098,7 @@ export async function chayTuTaiToanVan({
       da_ghi_chan: da_ghi_chan.length,
       bo_qua_can_thu_cong: bo_qua_can_thu_cong.length,
       that_bai: that_bai.length,
+      da_ngat_an_toan: Boolean(stopSignal?.aborted),
     },
     ung_vien: discovery.duoc_chon.map(thuGonUngVien),
     tam_hoan_het_hieu_luc: discovery.tam_hoan_het_hieu_luc || [],
@@ -1207,6 +1252,8 @@ export function docThamSoCli(argv) {
     maxFileMb: MAC_DINH_MAX_FILE_MB,
     dryRun: false,
     choPhepTaiHetHieuLuc: false,
+    ketQuaPath: process.env.OZ_GPU_KET_QUA || null,
+    xuatVaoPath: null,
     json: false,
     markdown: null,
     root: ROOT,
@@ -1223,6 +1270,10 @@ export function docThamSoCli(argv) {
     else if (a.startsWith('--max-file-mb=')) opts.maxFileMb = Number(a.slice('--max-file-mb='.length));
     else if (a === '--dry-run') opts.dryRun = true;
     else if (a === '--cho-phep-tai-het-hieu-luc') opts.choPhepTaiHetHieuLuc = true;
+    else if (a === '--ket-qua' && argv[i + 1]) opts.ketQuaPath = argv[++i].trim();
+    else if (a.startsWith('--ket-qua=')) opts.ketQuaPath = a.slice('--ket-qua='.length).trim();
+    else if (a === '--xuat-vao' && argv[i + 1]) opts.xuatVaoPath = argv[++i].trim();
+    else if (a.startsWith('--xuat-vao=')) opts.xuatVaoPath = a.slice('--xuat-vao='.length).trim();
     else if (a === '--json') opts.json = true;
     else if (a === '--markdown' && argv[i + 1]) opts.markdown = argv[++i];
     else if (a.startsWith('--markdown=')) opts.markdown = a.slice('--markdown='.length);
@@ -1259,17 +1310,24 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const opts = docThamSoCli(process.argv.slice(2));
   if (opts.help) {
     console.log(
-      'Cách dùng: node tools/tu-tai-toan-van.mjs [--limit 5] [--slug <slug>] [--max-file-mb 25] [--cho-phep-tai-het-hieu-luc] [--dry-run] [--json] [--markdown <file>] [--root <dir>] [--help]',
+      'Cách dùng: node tools/tu-tai-toan-van.mjs [--limit 5|0] [--slug <slug>] [--max-file-mb 25] [--cho-phep-tai-het-hieu-luc] [--ket-qua <file.jsonl>] [--xuat-vao <file.jsonl>] [--dry-run] [--json] [--markdown <file>] [--root <dir>] [--help]',
     );
     process.exit(0);
   }
-  if (!Number.isInteger(opts.limit) || opts.limit < 1) {
+  if (!Number.isInteger(opts.limit) || opts.limit < 0) {
     console.error(`--limit không hợp lệ: ${opts.limit}`);
     process.exit(2);
   }
   if (!Number.isFinite(opts.maxFileMb) || opts.maxFileMb <= 0) {
     console.error(`--max-file-mb không hợp lệ: ${opts.maxFileMb}`);
     process.exit(2);
+  }
+
+  const stopController = new AbortController();
+  for (const sig of ['SIGTERM', 'SIGINT']) {
+    process.on(sig, () => {
+      if (!stopController.signal.aborted) stopController.abort();
+    });
   }
 
   try {
@@ -1280,6 +1338,9 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       maxFileMb: opts.maxFileMb,
       dryRun: opts.dryRun,
       choPhepTaiHetHieuLuc: opts.choPhepTaiHetHieuLuc,
+      ketQuaPath: opts.ketQuaPath,
+      xuatVaoPath: opts.xuatVaoPath,
+      stopSignal: stopController.signal,
     });
 
     if (opts.markdown) {
@@ -1298,7 +1359,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       inBaoCaoText(res);
     }
 
-    process.exit(res.that_bai.length > 0 ? 1 : 0);
+    process.exit(res.that_bai.length > 0 && !stopController.signal.aborted ? 1 : 0);
   } catch (err) {
     console.error(`LỖI: ${err?.message || err}`);
     process.exit(1);

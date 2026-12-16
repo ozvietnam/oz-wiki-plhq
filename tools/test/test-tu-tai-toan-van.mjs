@@ -18,6 +18,7 @@ import { napSo, ROOT } from '../lib/registry.mjs';
 import {
   chayTuTaiToanVan,
   dinhDangMarkdownTuTai,
+  docThamSoCli,
   timUngVienTuTai,
 } from '../tu-tai-toan-van.mjs';
 import { chayTrichDieuKhoanDayDu } from '../trich-dieu-khoan-day-du.mjs';
@@ -972,6 +973,121 @@ try {
         && resWithSlug.can_tai_toan_van.some((x) => x.slug === '91-2015-tt-btc')
         && resWithFlag.can_tai_toan_van.some((x) => x.slug === '91-2015-tt-btc'),
       JSON.stringify({ napCalledFor, tk: resDefault.thong_ke, boQua: resDefault.bo_qua_can_thu_cong, daXuLy: resDefault.da_xu_ly }),
+    );
+
+    // 6. Điểm dừng JSONL (--ket-qua & --xuat-vao) cho chạy tiếp không trùng lặp trên gpu-viec
+    const kqPath = join(tmpA3, 'tu-tai-ket-qua.jsonl');
+    const vaoPath = join(tmpA3, 'tu-tai-vao.jsonl');
+    writeFileSync(kqPath, `${JSON.stringify({ id: 'vb:90-2015-tt-btc', slug: '90-2015-tt-btc' })}\n{"id":"vb:dang-do`, 'utf8');
+    const resKq = await chayTuTaiToanVan({
+      root: tmpA3,
+      limit: 10,
+      ketQuaPath: kqPath,
+      xuatVaoPath: vaoPath,
+      choPhepTaiHetHieuLuc: true,
+      _chayNap: async ({ file, root }) => {
+        const dir = join(root, 'raw/download/datafiles.chinhphu.vn');
+        mkdirSync(dir, { recursive: true });
+        writeFileSync(join(dir, '91-2015-tt-btc.txt'), 'Điều 1. Quy định chung văn bản 91/2015/TT-BTC về thủ tục.\nĐiều 2. Hiệu lực thi hành từ ngày 01 tháng 01 năm 2016.', 'utf8');
+        const abs = join(root, file);
+        const obj = yaml.load(readFileSync(abs, 'utf8'), { schema: yaml.CORE_SCHEMA });
+        obj.toan_van = 'raw/download/datafiles.chinhphu.vn/91-2015-tt-btc.txt';
+        writeFileSync(abs, yaml.dump(obj, { lineWidth: -1 }), 'utf8');
+      },
+      _kiemTraDieuKhoan: async () => ({ ok: true, loi: [] }),
+      _kiemTraRegistry: async () => ({ loi: [] }),
+    });
+    const kqLines = readFileSync(kqPath, 'utf8').trim().split('\n').filter(Boolean);
+    const validIds = [];
+    for (const l of kqLines) {
+      try { const o = JSON.parse(l); if (o?.id) validIds.push(o.id); } catch {}
+    }
+    const resKqSecond = await chayTuTaiToanVan({
+      root: tmpA3,
+      limit: 10,
+      ketQuaPath: kqPath,
+      choPhepTaiHetHieuLuc: true,
+      _chayNap: async () => { throw new Error('Không được chạy lại văn bản đã ghi ket-qua.jsonl'); },
+    });
+    t(
+      'Điểm dừng JSONL (--ket-qua): bỏ qua mục đã xong, chịu dòng viết dở, 0 trùng id khi chạy tiếp',
+      resKq.da_xu_ly.length === 1
+        && resKq.da_xu_ly[0].slug === '91-2015-tt-btc'
+        && existsSync(vaoPath)
+        && validIds.includes('vb:91-2015-tt-btc')
+        && new Set(validIds).size === validIds.length
+        && resKqSecond.da_xu_ly.length === 0,
+      JSON.stringify({ kq1: resKq.da_xu_ly, boQua: resKq.bo_qua_can_thu_cong, thatBai: resKq.that_bai, kq2: resKqSecond.da_xu_ly, validIds }),
+    );
+
+    // 7. Ngắt stopSignal giữa lô & --limit 0 lấy toàn bộ rồi resume tiếp tục nốt
+    const tmpA3Stop = mkdtempSync(join(tmpdir(), 'a3-stop-'));
+    tmpDirs.push(tmpA3Stop);
+    const vbListStop = Array.from({ length: 6 }, (_, idx) => ({
+      slug: `9${idx + 2}-2026-tt-btc`,
+      data: {
+        so_hieu: `9${idx + 2}/2026/TT-BTC`,
+        loai: 'THONG_TU',
+        ten: `Thông tư thử ngắt ${idx + 2}`,
+        co_quan: 'BTC',
+        ngay_ban_hanh: '2026-08-01',
+        tinh_trang: 'CON_HIEU_LUC',
+        nhanh: ['chua-phan-loai'],
+        nguon: [{ url: `https://datafiles.chinhphu.vn/9${idx + 2}-2026.pdf` }],
+        xac_minh: { muc: 'NGUON_A' },
+      },
+    }));
+    writeMinimalRegistry(tmpA3Stop, vbListStop);
+    const cliLim0 = docThamSoCli(['--limit', '0', '--ket-qua', 'kq.jsonl', '--xuat-vao', 'vao.jsonl']);
+    const candLim0 = timUngVienTuTai({ root: tmpA3Stop, limit: 0 });
+    const kqStopPath = join(tmpA3Stop, 'kq-stop.jsonl');
+    const abortA3 = new AbortController();
+    const ranSlugs1 = [];
+    const rStop1 = await chayTuTaiToanVan({
+      root: tmpA3Stop,
+      limit: 0,
+      ketQuaPath: kqStopPath,
+      stopSignal: abortA3.signal,
+      _chayNap: async ({ slug, file, root }) => {
+        ranSlugs1.push(slug);
+        const dir = join(root, 'raw/download/datafiles.chinhphu.vn');
+        mkdirSync(dir, { recursive: true });
+        writeFileSync(join(dir, `${slug}.txt`), `Điều 1. Quy định ${slug}.\nĐiều 2. Hiệu lực từ ngày 01 tháng 09 năm 2026.`, 'utf8');
+        const abs = join(root, file);
+        const obj = yaml.load(readFileSync(abs, 'utf8'), { schema: yaml.CORE_SCHEMA });
+        obj.toan_van = `raw/download/datafiles.chinhphu.vn/${slug}.txt`;
+        writeFileSync(abs, yaml.dump(obj, { lineWidth: -1 }), 'utf8');
+        if (ranSlugs1.length === 2) abortA3.abort();
+      },
+      _kiemTraDieuKhoan: async () => ({ ok: true, loi: [] }),
+      _kiemTraRegistry: async () => ({ loi: [] }),
+    });
+    const ranSlugs2 = [];
+    const rStop2 = await chayTuTaiToanVan({
+      root: tmpA3Stop,
+      limit: 0,
+      ketQuaPath: kqStopPath,
+      _chayNap: async ({ slug, file, root }) => {
+        if (ranSlugs1.includes(slug)) throw new Error(`Không được chạy lại ${slug}`);
+        ranSlugs2.push(slug);
+        const dir = join(root, 'raw/download/datafiles.chinhphu.vn');
+        mkdirSync(dir, { recursive: true });
+        writeFileSync(join(dir, `${slug}.txt`), `Điều 1. Quy định ${slug}.\nĐiều 2. Hiệu lực từ ngày 01 tháng 09 năm 2026.`, 'utf8');
+        const abs = join(root, file);
+        const obj = yaml.load(readFileSync(abs, 'utf8'), { schema: yaml.CORE_SCHEMA });
+        obj.toan_van = `raw/download/datafiles.chinhphu.vn/${slug}.txt`;
+        writeFileSync(abs, yaml.dump(obj, { lineWidth: -1 }), 'utf8');
+      },
+      _kiemTraDieuKhoan: async () => ({ ok: true, loi: [] }),
+      _kiemTraRegistry: async () => ({ loi: [] }),
+    });
+    const stopIds = readFileSync(kqStopPath, 'utf8').trim().split('\n').map((l) => JSON.parse(l).id);
+    t(
+      'Ngắt stopSignal giữa lô + --limit 0 lấy vượt 5 mục mặc định và resume chạy nốt 0 trùng id',
+      cliLim0.limit === 0 && candLim0.duoc_chon.length === 6
+        && rStop1.thong_ke.da_ngat_an_toan === true && rStop1.da_xu_ly.length === 2
+        && rStop2.da_xu_ly.length === 4 && stopIds.length === 6 && new Set(stopIds).size === 6,
+      JSON.stringify({ cliLim0, candCount: candLim0.duoc_chon.length, ranSlugs1, ranSlugs2, stopIds }),
     );
   }
 } finally {

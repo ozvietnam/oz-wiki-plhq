@@ -1,5 +1,5 @@
 // Kiểm thử đơn vị & tích hợp cho Chặng 4 — Quy trình "Dream Data" Ngủ mơ an toàn (`ngu-mo-plhq@1`).
-import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import yaml from 'js-yaml';
@@ -15,8 +15,12 @@ import {
 } from '../lib/ngu-mo-plhq.mjs';
 import {
   chayNguMoPha2,
+  chonUngVienNguMoPha2,
   docCauHinh9Router,
+  docCauHinhKetNoiPha2,
+  docThamSoCli,
   ghimBangChungBangByte,
+  suyRaKieuEndpoint,
   timToaDoTrongNoiDung,
 } from '../chay-ngu-mo-pha-2.mjs';
 
@@ -329,6 +333,278 @@ try {
       resSameFam.that_bai.some((x) => x.ly_do.startsWith('TRUNG_HO_MO_HINH'))
       && resHsForbidden.tu_choi.some((x) => x.ly_do === 'VI_PHAM_RANH_GIOI_HS_CODE_API'),
       JSON.stringify({ resSameFam: resSameFam.that_bai, resHsForbidden: resHsForbidden.tu_choi }));
+
+    // 14. Chế độ Ollama native (--viet-url / --soat-url không cần API key), 429 retry, --ket-qua & --xuat-vao (0 trùng id)
+    const tmpOl = mkdtempSync(join(tmpdir(), 'ngu-mo-ollama-'));
+    try {
+      mkdirSync(join(tmpOl, 'registry', 'van-ban'), { recursive: true });
+      mkdirSync(join(tmpOl, 'data', 'dieu-khoan-day-du'), { recursive: true });
+      mkdirSync(join(tmpOl, 'wiki', 'concepts'), { recursive: true });
+      mkdirSync(join(tmpOl, 'wiki', 'sources'), { recursive: true });
+      writeFileSync(join(tmpOl, 'registry', 'co-quan.yaml'), '- ma: BTC\n  ten: Bộ Tài chính\n', 'utf8');
+      writeFileSync(join(tmpOl, 'registry', 'nguon-uy-tin.yaml'), 'A:\n  - ten_mien: congbao.chinhphu.vn\n', 'utf8');
+      writeFileSync(join(tmpOl, 'registry', 'cay-xnk.yaml'), '- id: hai-quan\n  ten: Hải quan\n  con:\n    - id: thu-tuc\n      ten: Thủ tục\n', 'utf8');
+      writeFileSync(
+        join(tmpOl, 'registry', 'van-ban', '88-2026-tt-btc.yaml'),
+        'so_hieu: "88/2026/TT-BTC"\nloai: THONG_TU\nten: "Quy trình khai điện tử"\nco_quan: BTC\nngay_ban_hanh: "2026-08-01"\ntinh_trang: CON_HIEU_LUC\nnhanh:\n  - hai-quan/thu-tuc\nnguon:\n  - url: https://congbao.chinhphu.vn/88-2026.pdf\nxac_minh:\n  muc: NGUON_A\n',
+        'utf8',
+      );
+      const cl88 = 'Điều 1. Người khai hải quan thực hiện khai điện tử trước khi hàng hóa đến cửa khẩu nhập theo quy định hiện hành.';
+      writeFileSync(
+        join(tmpOl, 'data', 'dieu-khoan-day-du', '88-2026-tt-btc.dieu.jsonl'),
+        `${JSON.stringify({ dieu: 1, khoan: null, diem: null, noi_dung: cl88 })}\n`,
+        'utf8',
+      );
+      const kqOlPath = join(tmpOl, 'batch-kq.jsonl');
+      const vaoOlPath = join(tmpOl, 'batch-vao.jsonl');
+      writeFileSync(kqOlPath, '{"id":"dream:da-xong-truoc"}\n{"id":"half-line', 'utf8');
+
+      let ollamaCalls = 0;
+      let saw429 = false;
+      const mockOllamaFetch = async (url, init) => {
+        ollamaCalls += 1;
+        const body = JSON.parse(init.body);
+        if (url.startsWith('http://127.0.0.1:11439/api/chat')) {
+          if (!saw429) {
+            saw429 = true;
+            return new Response(JSON.stringify({ error: 'busy' }), {
+              status: 429,
+              headers: { 'Retry-After': '0' },
+            });
+          }
+          return new Response(JSON.stringify({
+            model: 'gemma4:31b',
+            message: {
+              content: JSON.stringify({
+                loai_de_xuat: 'HO_SO_WIKI_MOI',
+                tom_tat_de_xuat: 'Quy định người khai hải quan thực hiện khai điện tử trước khi hàng đến cửa khẩu nhập.',
+                trich_dan: [{ id_dieu: 'vb:88-2026-tt-btc:d:1', trich_nguyen_van: cl88 }],
+              }),
+            },
+          }), { status: 200 });
+        }
+        if (url.startsWith('http://127.0.0.1:11435/api/chat') && body.model === 'qwen3.5:9b') {
+          return new Response(JSON.stringify({
+            model: 'qwen3.5:9b',
+            message: { content: JSON.stringify({ ket_qua_soat_cheo: 'DAT', nhan_xet_soat_cheo: 'Đạt.' }) },
+          }), { status: 200 });
+        }
+        throw new Error(`Unexpected endpoint: ${url}`);
+      };
+
+      const rOl1 = await chayNguMoPha2({
+        root: tmpOl,
+        limit: 0,
+        vietUrl: 'http://127.0.0.1:11439',
+        soatUrl: 'http://127.0.0.1:11435',
+        modelViet: 'gemma4:31b',
+        modelSoat: 'qwen3.5:9b',
+        ketQuaPath: kqOlPath,
+        xuatVaoPath: vaoOlPath,
+        today: '2026-12-16',
+        fetchImpl: mockOllamaFetch,
+      });
+      const rOl2 = await chayNguMoPha2({
+        root: tmpOl,
+        limit: 0,
+        vietUrl: 'http://127.0.0.1:11439',
+        soatUrl: 'http://127.0.0.1:11435',
+        modelViet: 'gemma4:31b',
+        modelSoat: 'qwen3.5:9b',
+        ketQuaPath: kqOlPath,
+        xuatVaoPath: vaoOlPath,
+        today: '2026-12-16',
+        fetchImpl: async () => { throw new Error('Không được gọi lại khi id đã nằm trong ket-qua.jsonl'); },
+      });
+      const kqLines = readFileSync(kqOlPath, 'utf8').trim().split('\n');
+      const validIds = [];
+      for (const line of kqLines) {
+        try { const o = JSON.parse(line); if (o?.id) validIds.push(o.id); } catch {}
+      }
+      const tdOl = chayNguMoTatDinh(napSo(tmpOl), tmpOl, '2026-12-16');
+      check('14. chayNguMoPha2 chạy Ollama native (gemma4:31b -> qwen3.5:9b), 429 Retry-After, --ket-qua & --xuat-vao 0 trùng',
+        saw429
+        && rOl1.da_luu.length === 1
+        && rOl1.da_luu[0].model_viet === 'gemma4:31b'
+        && rOl1.da_luu[0].model_soat === 'qwen3.5:9b'
+        && existsSync(vaoOlPath)
+        && validIds.includes('dream:88-2026-tt-btc')
+        && new Set(validIds).size === validIds.length
+        && rOl2.thong_ke.ung_vien === 0
+        && tdOl.van_ban_mo_coi.tong_quy_pham_chua_co_wiki === 1
+        && tdOl.van_ban_mo_coi.da_co_dream_pha_2 === 1
+        && tdOl.van_ban_mo_coi.con_lai_pha_2 === 0,
+        JSON.stringify({ rOl1, rOl2, validIds, tdOl: tdOl.van_ban_mo_coi }));
+    } finally {
+      rmSync(tmpOl, { recursive: true, force: true });
+    }
+
+    // 15. Kiểm chứng Retry-After rỗng/null dùng backoff 20_000ms, /v1 endpoint, OZ_GPU_* env, loại TB-TCHQ & ngắt stopSignal giữa lô
+    const tmpSig = mkdtempSync(join(tmpdir(), 'ngu-mo-sig-'));
+    const savedEnv = {
+      OZ_GPU_URL: process.env.OZ_GPU_URL,
+      OZ_GPU_MODEL: process.env.OZ_GPU_MODEL,
+      OZ_GPU_LUONG: process.env.OZ_GPU_LUONG,
+      OZ_GPU_KET_QUA: process.env.OZ_GPU_KET_QUA,
+      OZ_GPU_SOAT_URL: process.env.OZ_GPU_SOAT_URL,
+    };
+    try {
+      const cfgOlRoot = docCauHinhKetNoiPha2({
+        env: { OZ_GPU_URL: 'http://127.0.0.1:11434', OZ_GPU_SOAT_URL: 'http://127.0.0.1:11435' },
+        envPath: join(tmpSig, 'no.env'),
+      });
+      const cfgV1NoKey = docCauHinhKetNoiPha2({
+        env: { OZ_GPU_URL: 'http://127.0.0.1:11434/v1' },
+        envPath: join(tmpSig, 'no.env'),
+      });
+      process.env.OZ_GPU_MODEL = 'gemma4:31b';
+      process.env.OZ_GPU_LUONG = '2';
+      process.env.OZ_GPU_KET_QUA = 'ket-qua.jsonl';
+      const cliEnvOpts = docThamSoCli([]);
+
+      mkdirSync(join(tmpSig, 'registry', 'van-ban'), { recursive: true });
+      mkdirSync(join(tmpSig, 'data', 'dieu-khoan-day-du'), { recursive: true });
+      mkdirSync(join(tmpSig, 'wiki', 'concepts'), { recursive: true });
+      mkdirSync(join(tmpSig, 'wiki', 'sources'), { recursive: true });
+      writeFileSync(join(tmpSig, 'registry', 'co-quan.yaml'), '- ma: BTC\n  ten: Bộ Tài chính\n- ma: TCHQ\n  ten: Tổng cục Hải quan\n', 'utf8');
+      writeFileSync(join(tmpSig, 'registry', 'nguon-uy-tin.yaml'), 'A:\n  - ten_mien: congbao.chinhphu.vn\n', 'utf8');
+      writeFileSync(join(tmpSig, 'registry', 'cay-xnk.yaml'), '- id: hai-quan\n  ten: Hải quan\n  con:\n    - id: thu-tuc\n      ten: Thủ tục\n', 'utf8');
+      const clSig1 = 'Điều 1. Doanh nghiệp xuất nhập khẩu nộp hồ sơ khai báo trước khi hàng đến cửa khẩu.';
+      const clSig2 = 'Điều 1. Người khai hải quan lưu giữ chứng từ điện tử trong thời hạn năm năm theo quy định.';
+      const clTb = 'Điều 1. Thông báo kết quả phân loại áp dụng riêng cho một mẫu hàng kiểm tra.';
+      writeFileSync(
+        join(tmpSig, 'registry', 'van-ban', '89-2026-tt-btc.yaml'),
+        'so_hieu: "89/2026/TT-BTC"\nloai: THONG_TU\nten: "Quy trình một"\nco_quan: BTC\nngay_ban_hanh: "2026-08-01"\ntinh_trang: CON_HIEU_LUC\nnhanh:\n  - hai-quan/thu-tuc\nnguon:\n  - url: https://congbao.chinhphu.vn/89-2026.pdf\nxac_minh:\n  muc: NGUON_A\n',
+        'utf8',
+      );
+      writeFileSync(
+        join(tmpSig, 'registry', 'van-ban', '90-2026-tt-btc.yaml'),
+        'so_hieu: "90/2026/TT-BTC"\nloai: THONG_TU\nten: "Quy trình hai"\nco_quan: BTC\nngay_ban_hanh: "2026-08-02"\ntinh_trang: CON_HIEU_LUC\nnhanh:\n  - hai-quan/thu-tuc\nnguon:\n  - url: https://congbao.chinhphu.vn/90-2026.pdf\nxac_minh:\n  muc: NGUON_A\n',
+        'utf8',
+      );
+      writeFileSync(
+        join(tmpSig, 'registry', 'van-ban', '1234-tb-tchq.yaml'),
+        'so_hieu: "1234/TB-TCHQ"\nloai: THONG_BAO\nten: "Thông báo kết quả phân loại"\nco_quan: TCHQ\nngay_ban_hanh: "2026-08-03"\ntinh_trang: CON_HIEU_LUC\nnhanh:\n  - hai-quan/thu-tuc\nnguon:\n  - url: https://congbao.chinhphu.vn/1234-tb.pdf\nxac_minh:\n  muc: NGUON_A\n',
+        'utf8',
+      );
+      writeFileSync(join(tmpSig, 'data', 'dieu-khoan-day-du', '89-2026-tt-btc.dieu.jsonl'), `${JSON.stringify({ dieu: 1, khoan: null, diem: null, noi_dung: clSig1 })}\n`, 'utf8');
+      writeFileSync(join(tmpSig, 'data', 'dieu-khoan-day-du', '90-2026-tt-btc.dieu.jsonl'), `${JSON.stringify({ dieu: 1, khoan: null, diem: null, noi_dung: clSig2 })}\n`, 'utf8');
+      writeFileSync(join(tmpSig, 'data', 'dieu-khoan-day-du', '1234-tb-tchq.dieu.jsonl'), `${JSON.stringify({ dieu: 1, khoan: null, diem: null, noi_dung: clTb })}\n`, 'utf8');
+
+      const candsSig = chonUngVienNguMoPha2(napSo(tmpSig), tmpSig, { limit: 0, resume: true, today: '2026-12-16' });
+      const waitsObserved = [];
+      let noHeader429Count = 0;
+      const stopCtrl = new AbortController();
+      const kqSigPath = join(tmpSig, 'sig-kq.jsonl');
+      const vaoSigPath = join(tmpSig, 'sig-vao.jsonl');
+
+      const rSig1 = await chayNguMoPha2({
+        root: tmpSig,
+        limit: 0,
+        concurrency: 1,
+        vietUrl: 'http://127.0.0.1:11439',
+        soatUrl: 'http://127.0.0.1:11435',
+        modelViet: 'gemma4:31b',
+        modelSoat: 'qwen3.5:9b',
+        ketQuaPath: kqSigPath,
+        xuatVaoPath: vaoSigPath,
+        today: '2026-12-16',
+        stopSignal: stopCtrl.signal,
+        sleepImpl: async (ms) => { waitsObserved.push(ms); },
+        fetchImpl: async (url, init) => {
+          const body = JSON.parse(init.body);
+          if (url.includes(':11439/') && noHeader429Count === 0) {
+            noHeader429Count += 1;
+            return new Response(JSON.stringify({ error: 'busy' }), { status: 429 });
+          }
+          if (url.includes(':11439/')) {
+            const isDoc89 = body.messages.some((m) => m.content.includes('89/2026/TT-BTC'));
+            return new Response(JSON.stringify({
+              model: 'gemma4:31b',
+              message: {
+                content: JSON.stringify({
+                  loai_de_xuat: 'HO_SO_WIKI_MOI',
+                  tom_tat_de_xuat: isDoc89
+                    ? 'Doanh nghiệp xuất nhập khẩu nộp hồ sơ khai báo trước khi hàng đến cửa khẩu.'
+                    : 'Người khai hải quan lưu giữ chứng từ điện tử trong thời hạn năm năm.',
+                  trich_dan: [{
+                    id_dieu: isDoc89 ? 'vb:89-2026-tt-btc:d:1' : 'vb:90-2026-tt-btc:d:1',
+                    trich_nguyen_van: isDoc89 ? clSig1 : clSig2,
+                  }],
+                }),
+              },
+            }), { status: 200 });
+          }
+          stopCtrl.abort();
+          return new Response(JSON.stringify({
+            model: 'qwen3.5:9b',
+            message: { content: JSON.stringify({ ket_qua_soat_cheo: 'DAT', nhan_xet_soat_cheo: 'Đạt.' }) },
+          }), { status: 200 });
+        },
+      });
+
+      const firstDoneSlug = rSig1.da_luu[0]?.slug;
+      const expectedSecondSlug = firstDoneSlug === '89-2026-tt-btc' ? '90-2026-tt-btc' : '89-2026-tt-btc';
+      const rSig2 = await chayNguMoPha2({
+        root: tmpSig,
+        limit: 0,
+        concurrency: 1,
+        vietUrl: 'http://127.0.0.1:11439',
+        soatUrl: 'http://127.0.0.1:11435',
+        modelViet: 'gemma4:31b',
+        modelSoat: 'qwen3.5:9b',
+        ketQuaPath: kqSigPath,
+        xuatVaoPath: vaoSigPath,
+        today: '2026-12-16',
+        fetchImpl: async (url, init) => {
+          const body = JSON.parse(init.body);
+          const firstSoHieu = firstDoneSlug === '89-2026-tt-btc' ? '89/2026/TT-BTC' : '90/2026/TT-BTC';
+          if (body.messages.some((m) => m.content.includes(firstSoHieu))) {
+            throw new Error(`Không được gọi lại văn bản ${firstSoHieu} sau khi đã lưu ket-qua.jsonl`);
+          }
+          if (url.includes(':11439/')) {
+            const isDoc89 = expectedSecondSlug === '89-2026-tt-btc';
+            return new Response(JSON.stringify({
+              model: 'gemma4:31b',
+              message: {
+                content: JSON.stringify({
+                  loai_de_xuat: 'HO_SO_WIKI_MOI',
+                  tom_tat_de_xuat: isDoc89
+                    ? 'Doanh nghiệp xuất nhập khẩu nộp hồ sơ khai báo trước khi hàng đến cửa khẩu.'
+                    : 'Người khai hải quan lưu giữ chứng từ điện tử trong thời hạn năm năm.',
+                  trich_dan: [{
+                    id_dieu: isDoc89 ? 'vb:89-2026-tt-btc:d:1' : 'vb:90-2026-tt-btc:d:1',
+                    trich_nguyen_van: isDoc89 ? clSig1 : clSig2,
+                  }],
+                }),
+              },
+            }), { status: 200 });
+          }
+          return new Response(JSON.stringify({
+            model: 'qwen3.5:9b',
+            message: { content: JSON.stringify({ ket_qua_soat_cheo: 'DAT', nhan_xet_soat_cheo: 'Đạt.' }) },
+          }), { status: 200 });
+        },
+      });
+
+      const sigIds = readFileSync(kqSigPath, 'utf8').trim().split('\n').map((l) => JSON.parse(l).id);
+      check('15. 429 thiếu Retry-After chờ 20s, /v1 là openai, OZ_GPU_* CLI, bỏ TB-TCHQ & stopSignal resume 0 trùng',
+        waitsObserved.length === 1 && waitsObserved[0] === 20_000
+        && cfgOlRoot.viet.proto === 'ollama' && cfgOlRoot.soat.proto === 'ollama'
+        && cfgV1NoKey.viet.proto === 'openai' && suyRaKieuEndpoint('http://127.0.0.1:11434/v1', '') === 'openai'
+        && cliEnvOpts.modelViet === 'gemma4:31b' && cliEnvOpts.concurrency === 2 && cliEnvOpts.ketQuaPath === 'ket-qua.jsonl'
+        && candsSig.ungVien.length === 2 && !candsSig.ungVien.some((u) => u.doc._slug === '1234-tb-tchq')
+        && rSig1.thong_ke.da_ngat_an_toan === true && rSig1.da_luu.length === 1
+        && rSig2.da_luu.length === 1 && rSig2.da_luu[0].slug === expectedSecondSlug
+        && sigIds.length === 2 && new Set(sigIds).size === 2,
+        JSON.stringify({ waitsObserved, cfgOlRoot, cfgV1NoKey, cliEnvOpts, sigIds, rSig1: rSig1.thong_ke, rSig2: rSig2.thong_ke }));
+    } finally {
+      for (const [k, v] of Object.entries(savedEnv)) {
+        if (v === undefined) delete process.env[k];
+        else process.env[k] = v;
+      }
+      rmSync(tmpSig, { recursive: true, force: true });
+    }
   } finally {
     rmSync(tmpP2, { recursive: true, force: true });
   }
