@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:23-2026-vbhn-tt-bkhcn",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "23/2026/VBHN-TT-BKHCN",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bkhcn"
+  ],
+  "tom_tat_de_xuat": "Văn bản quy định về quản lý đo lường đối với phương tiện đo nhóm 2, bao gồm danh mục phương tiện đo, biện pháp kiểm soát về đo lường, chu kỳ kiểm định, phê duyệt mẫu và kiểm định phương tiện đo. Đối tượng áp dụng bao gồm các tổ chức, cá nhân sản xuất, nhập khẩu, kinh doanh, sử dụng phương tiện đo, cũng như các tổ chức kiểm định, thử nghiệm và cơ quan nhà nước có liên quan.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemini-3.5-flash-lite",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về nội dung quy định và đối tượng áp dụng của văn bản.",
+    "thoi_diem_tao": "2026-12-16T15:27:09.733Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "23/2026/VBHN-TT-BKHCN",
+      "id_dieu": "vb:23-2026-vbhn-tt-bkhcn:d:1",
+      "vi_tri": [
+        30,
+        272
+      ],
+      "trich_nguyen_van": "Thông tư này quy định về đo lường đối với phương tiện đo nhóm 2 (sau đây gọi tắt là phương tiện đo) bao gồm: Danh mục phương tiện đo, biện pháp kiểm soát về đo lường và chu kỳ kiểm định phương tiện đo; phê duyệt mẫu; kiểm định phương tiện đo.",
+      "van_tay": "48a48da7945bb1294d14f3d44dada5f97e657d11d382ba613fafec9259c96526"
+    },
+    {
+      "so_hieu": "23/2026/VBHN-TT-BKHCN",
+      "id_dieu": "vb:23-2026-vbhn-tt-bkhcn:d:2",
+      "vi_tri": [
+        29,
+        261
+      ],
+      "trich_nguyen_van": "Tổ chức, cá nhân (sau đây gọi tắt là cơ sở) sản xuất, nhập khẩu, kinh doanh, sử dụng phương tiện đo. 2. Tổ chức kiểm định, thử nghiệm phương tiện đo được chỉ định. 3. Cơ quan nhà nước về đo lường, tổ chức, cá nhân khác có liên quan.",
+      "van_tay": "6eb3a3aa3d2d8ca7fc3caa0811790e36bb2c5196f605d1e229d618b6624ff518"
+    }
+  ]
+}

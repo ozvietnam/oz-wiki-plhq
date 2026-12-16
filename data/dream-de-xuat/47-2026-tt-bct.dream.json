@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:47-2026-tt-bct",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "47/2026/TT-BCT",
+  "nhanh": [
+    "quan-ly-ngoai-thuong"
+  ],
+  "tom_tat_de_xuat": "Thông tư này quy định chi tiết về hoạt động mua bán hàng hóa qua Sở giao dịch hàng hóa, bao gồm chế độ báo cáo và kết nối dữ liệu. Báo cáo được gửi đến Bộ Công Thương thông qua Nền tảng quản lý thương mại và thị trường. Thông tư có hiệu lực thi hành kể từ ngày 15 tháng 9 năm 2026.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "@cf/zai-org/glm-4.7-flash",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về nội dung quy định, cơ chế báo cáo và thời điểm có hiệu lực. Không phát hiện mâu thuẫn số liệu hay nội dung bịa đặt.",
+    "thoi_diem_tao": "2026-12-16T15:29:08.579Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "47/2026/TT-BCT",
+      "id_dieu": "vb:47-2026-tt-bct:d:1",
+      "vi_tri": [
+        51,
+        306
+      ],
+      "trich_nguyen_van": "Thông tư này quy định chi tiết khoản 4 Điều 6 và khoản 2 Điều 17 Nghị định số 302/2026/NĐ-CP ngày 01 tháng 8 năm 2026 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Thương mại về hoạt động mua bán hàng hóa qua Sở giao dịch hàng hóa",
+      "van_tay": "d5cade3d71f246a20c5cc5ceffc2cb42c879b587f98946b106bb590079320b38"
+    },
+    {
+      "so_hieu": "47/2026/TT-BCT",
+      "id_dieu": "vb:47-2026-tt-bct:d:7",
+      "vi_tri": [
+        186,
+        273
+      ],
+      "trich_nguyen_van": "Báo cáo được gửi đến Bộ Công Thương thông qua Nền tảng quản lý thương mại và thị trường",
+      "van_tay": "4c12d94bf81a133d87c0a744cd4d23ddfcffd99e7ba681e8c8ff8de862a0902d"
+    },
+    {
+      "so_hieu": "47/2026/TT-BCT",
+      "id_dieu": "vb:47-2026-tt-bct:d:12",
+      "vi_tri": [
+        30,
+        94
+      ],
+      "trich_nguyen_van": "Thông tư này có hiệu lực thi hành kể từ ngày 15 tháng 9 năm 2026",
+      "van_tay": "1abadfeef584e77be5da3f7195ea87c3f9ea1019bc71a9d97758f0b40caf5297"
+    }
+  ]
+}

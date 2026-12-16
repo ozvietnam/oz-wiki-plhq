@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:120-2026-vbhn-nd-nhnn",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "120/2026/VBHN-NĐ-NHNN",
+  "nhanh": [
+    "bo-may"
+  ],
+  "tom_tat_de_xuat": "Nghị định quy định chi tiết một số điều của Luật Phòng, chống rửa tiền về nguyên tắc, tiêu chí đánh giá rủi ro quốc gia, nhận biết khách hàng và xác định chủ sở hữu hưởng lợi. Đối tượng áp dụng bao gồm các tổ chức tài chính, tổ chức và cá nhân kinh doanh ngành, nghề phi tài chính có liên quan cùng các cơ quan nhà nước có thẩm quyền. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 12 năm 2026.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemini-3.5-flash-lite",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn về nội dung quy định và đối tượng áp dụng. Tuy nhiên, số hiệu văn bản '120/2026/VBHN-NĐ-NHNN' là không chính xác vì Luật Phòng, chống rửa tiền được ban hành bởi Quốc hội (số 13/2019/QH14) và Nghị định chi tiết thường có số hiệu do Chính phủ ban hành (ví dụ: Nghị định 83/2019/NĐ-CP), không phải do Ngân hàng Nhà nước (NHNN) ban hành với ký hi",
+    "thoi_diem_tao": "2026-12-16T15:28:28.687Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "120/2026/VBHN-NĐ-NHNN",
+      "id_dieu": "vb:120-2026-vbhn-nd-nhnn:d:1",
+      "vi_tri": [
+        27,
+        245
+      ],
+      "trich_nguyen_van": "Nghị định này quy định chi tiết một số điều, khoản của Luật Phòng, chống rửa tiền về nguyên tắc, tiêu chí, phương pháp đánh giá rủi ro quốc gia về rửa tiền; nhận biết khách hàng; tiêu chí xác định chủ sở hữu hưởng lợi;",
+      "van_tay": "b3624194e8db071b33daaf0afd3d3a40bf0c1213594aa59fb0a86f1826c162a6"
+    },
+    {
+      "so_hieu": "120/2026/VBHN-NĐ-NHNN",
+      "id_dieu": "vb:120-2026-vbhn-nd-nhnn:d:2",
+      "vi_tri": [
+        26,
+        306
+      ],
+      "trich_nguyen_van": "1. Tổ chức tài chính. 2. Tổ chức, cá nhân kinh doanh ngành, nghề phi tài chính có liên quan. 3. Tổ chức, cá nhân Việt Nam, tổ chức nước ngoài, người nước ngoài, tổ chức quốc tế có giao dịch với tổ chức tài chính, tổ chức, cá nhân kinh doanh ngành, nghề phi tài chính có liên quan.",
+      "van_tay": "de46954e786212b2f295f8f3b04c288900c461b4282dfa1a63bbdeb1f86765b5"
+    }
+  ]
+}

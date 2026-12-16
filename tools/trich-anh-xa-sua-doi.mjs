@@ -9,6 +9,7 @@ import { boDau, chuanCanh, khoa, napSo, ROOT } from './lib/registry.mjs';
 import { docDieuKhoanDayDu } from './lib/dieu-khoan-dist.mjs';
 import {
   chuanHoaMaDieu,
+  kiemTraSuaDoiDieu,
   napSuaDoiDieu,
   rutTrichDanThayThe,
   timViTriCatDieuGopOcr,
@@ -176,14 +177,23 @@ function laMucThuTucCuoi(ascii) {
   return /^(?:hieu\s+luc\s+thi\s+hanh|dieu\s+khoan\s+thi\s+hanh|trach\s+nhiem\s+thi\s+hanh|to\s+chuc\s+thuc\s+hien|quy\s+dinh\s+chuyen\s+tiep|dieu\s+khoan\s+chuyen\s+tiep)\b/.test(ascii);
 }
 
-function nhanDienLoaiTacDong(asciiSeg) {
+function nhanDienLoaiTacDong(asciiSeg, fullAscii = '') {
   if (/\btam\s+ngung\b/.test(asciiSeg)) return 'TAM_NGUNG';
   if (/\bthay\s+the\s+(?:cac\s+)?(?:tu,\s*)?cum\s+tu\b/.test(asciiSeg) || (/\bcum\s+tu\b/.test(asciiSeg) && /\b(?:bang|boi|thanh)\s+(?:cum\s+tu\s+)?/.test(asciiSeg))) {
     return 'THAY_THE_CUM_TU';
   }
-  const coBaiBo = /\bbai\s+bo\b|\bhet\s+hieu\s+luc\b/.test(asciiSeg);
+  if (
+    /\bdinh\s+chinh\b/.test(asciiSeg)
+    || (/\btai\b[^:]{0,200}\bda\s+in\s+la\b/.test(asciiSeg) && /\bs\s*ua\s+l\s*ai\s+la\b/.test(fullAscii || asciiSeg))
+  ) {
+    return 'SUA_DOI';
+  }
+  const coBaiBo = /\bbai\s+bo\b|\bhet\s+hieu\s+luc\b|\bco\s+hieu\s+luc\s+den\s+ngay\b/.test(asciiSeg);
   const coSuaDoi = /\bsua\s+doi\b|\bthay\s+the\b|\bkeo\s+dai\s+thoi\s+han\b/.test(asciiSeg);
   const coBoSung = /\bbo\s+sung\b/.test(asciiSeg);
+  if (coBaiBo && /\b(?:thong\s+tu|nghi\s+dinh|quyet\s+dinh|luat)\s+nay\s+bai\s+bo\s*:/.test(asciiSeg)) {
+    return 'BAI_BO';
+  }
   if (coBaiBo && !coSuaDoi && !coBoSung) return 'BAI_BO';
   if (coBoSung && !coSuaDoi && !coBaiBo) return 'BO_SUNG';
   if (coSuaDoi) return 'SUA_DOI';
@@ -237,6 +247,23 @@ function tachDieuVaKhoan(asciiSeg, selfDieu, hasKhoan) {
       khoan_dich: khoanDich,
       phu_luc_dich: null,
     });
+
+    // Hỗ trợ liệt kê nhiều Điều liên tiếp sau một chữ "Điều", vd: "Điều 8, 9, 11, 12, 13 và 15 Mục I..."
+    const afterTail = body.slice(prevEnd);
+    const listMatch = afterTail.match(/^((?:\s*(?:,|va)\s*\d+[a-z]?)+)(?=\s+(?:muc|chuong|phan|cua|luat|bo|nghi|thong|quyet|phap|ngay|het|co\s+hieu\s+luc)\b|$)/i);
+    if (listMatch) {
+      for (const em of listMatch[1].matchAll(/\b(\d+[a-z]?)\b/g)) {
+        const extraCode = chuanHoaMaDieu(em[1]);
+        if (extraCode && extraCode !== dieuCode) {
+          out.push({
+            dieu_dich: extraCode,
+            khoan_dich: khoanDich,
+            phu_luc_dich: null,
+          });
+        }
+      }
+      prevEnd += listMatch[0].length;
+    }
   }
   return out;
 }
@@ -352,18 +379,51 @@ function moRongTieuMuc(clauses, targets, docNguon = null) {
           });
         }
       } else {
-        expanded.push({ rec, rawSlice: nfc, subMode: false, inheritedTarget: parentTarget, subKhoan: null });
+        // Nếu bản ghi đã có `rec.khoan != null` nhưng OCR giữ phần tiêu đề `Điều N ... như sau: <khoan>. ...` ở đầu
+        let effectiveSlice = nfc;
+        if (rec.khoan != null) {
+          const reDieuWrap = new RegExp(`^(?:Điều|Điêu|Dieu)\\s+${rec.dieu}[a-z]?\\s*\\..*?\\bnhư\\s+sau\\s*:\\s*(?=${rec.khoan}\\.\\s)`, 'i');
+          const mWrap = effectiveSlice.match(reDieuWrap);
+          if (mWrap && mWrap[0].length < 650) {
+            effectiveSlice = effectiveSlice.slice(mWrap[0].length).trim();
+          }
+        }
+        expanded.push({ rec, rawSlice: effectiveSlice, subMode: false, inheritedTarget: parentTarget, subKhoan: null });
+        // Case C: Điều hiệu lực thi hành có nhiều khoản 1. ... 2. Các quy định tại Điều ... / Thông tư này bãi bỏ ...
+        if (rec.khoan == null && laMucThuTucCuoi(ascii.replace(/^dieu\s+\d+[a-z]?\.\s*/, '')) && /\s2\.\s+/.test(nfc)) {
+          const effParts = nfc.split(/(?=(?<!(?:Điều|Điêu|Dieu)\s)\b\d{1,2}\.\s+(?:Các\s+quy\s+định|Thông\s+tư|Nghị\s+định|Quyết\s+định|Bãi\s+bỏ|Bãi|Thay|Sửa|Hết|Quy\s+định))/i);
+          for (const ep of effParts.slice(1)) {
+            const trimmedEp = ep.trim();
+            const km = trimmedEp.match(/^(\d{1,2})\.\s+/);
+            if (km && Number(km[1]) >= 2 && !/bãi\s+bỏ\s*:\s*a\)/i.test(trimmedEp)) {
+              expanded.push({
+                rec,
+                rawSlice: trimmedEp,
+                subMode: true,
+                inheritedTarget: parentTarget,
+                subKhoan: Number(km[1]),
+              });
+            }
+          }
+        }
       }
 
       // Case B: Chứa liệt kê điểm sửa đổi/bãi bỏ `a) ... b) ...` (chỉ mở rộng khi điều/khoản cha không thuộc văn bản ngoại lai)
-      if (/\b(?:mot\s+so\s+dieu\s+cua|bai\s+bo\s+mot\s+(?:phan|so)(?:\s+cac\s+van\s+ban|\s+quy\s+dinh)?|(?:cac\s+van\s+ban|thong\s+tu|nghi\s+dinh)\s+sau\s+day\s+het\s+hieu\s+luc)\b/.test(ascii.slice(0, 600))) {
-        const idxStart = Math.max(0, ascii.search(/\bnhu\s+sau\s*:|\bbai\s+bo\s+mot\s+(?:phan|so)\b|\bhet\s+hieu\s+luc\b/));
+      const asciiWin = ascii.slice(0, 1600);
+      if (/\b(?:mot\s+so\s+dieu\s+cua|bai\s+bo\s+mot\s+(?:phan|so)(?:\s+cac\s+van\s+ban|\s+quy\s+dinh)?|(?:cac\s+van\s+ban|thong\s+tu|nghi\s+dinh)\s+sau\s+day\s+het\s+hieu\s+luc)\b/.test(asciiWin) || /\bbai\s+bo\s*:/.test(asciiWin)) {
+        const mStart = asciiWin.match(/\bnhu\s+sau\s*:|\bbai\s+bo\s*:|\bbai\s+bo\s+mot\s+(?:phan|so)\b|\bhet\s+hieu\s+luc\b/);
+        const idxStart = mStart ? mStart.index : 0;
+        const prefixBeforeTail = nfc.slice(0, idxStart);
+        const mKhoanMatches = [...prefixBeforeTail.matchAll(/(?:^|\.\s+)(\d{1,2})\.\s+[^.]*$/g)];
+        const inferredSubKhoan = (rec.khoan == null && mKhoanMatches.length > 0)
+          ? Number(mKhoanMatches[mKhoanMatches.length - 1][1])
+          : null;
         const tail = nfc.slice(idxStart);
         const subParts = tail.split(/(?=(?:^|[;\s])[a-zđ]\)\s+(?:Điều|Khoản|Điểm|Sửa|Bổ|Bỗ|Bãi|Thay|khoản|điểm|Bãi bỏ))/i);
         for (const sp of subParts.slice(1)) {
           const cleanSp = sp.trim().replace(/^[a-zđ]\)\s+/i, '');
           if (cleanSp.length >= 12) {
-            expanded.push({ rec, rawSlice: cleanSp, subMode: true, inheritedTarget: parentTarget, subKhoan: null });
+            expanded.push({ rec, rawSlice: cleanSp, subMode: true, inheritedTarget: parentTarget, subKhoan: inferredSubKhoan });
           }
         }
       }
@@ -564,8 +624,11 @@ export function trichTacDongVanBan(docNguon, clauses, rawTargets, yamlClauses = 
     if (!clauseTarget) continue;
 
     const safeParentNfc = String(rec.noi_dung || '').slice(0, timViTriCatDieuGopOcr(String(rec.noi_dung || '')));
+    const parentAsciiWin = suaOcrPhoBien(chuanLead(safeParentNfc).toLowerCase()).slice(0, 1600);
+    const fullSliceAscii = suaOcrPhoBien(chuanLead(rawSlice).toLowerCase());
     const implicitBaiBo = subMode && (
-      /\b(?:bai\s+bo\s+mot\s+(?:phan|so)|het\s+hieu\s+luc)\b/.test(suaOcrPhoBien(chuanLead(safeParentNfc).toLowerCase()).slice(0, 600))
+      /\bbai\s+bo\s*:/.test(parentAsciiWin)
+      || /\b(?:bai\s+bo\s+mot\s+(?:phan|so)|het\s+hieu\s+luc)\b/.test(parentAsciiWin)
       || (clauseTarget.loai_qh === 'bai_bo' && suaDoiTargets.length === 0)
     );
 
@@ -577,7 +640,7 @@ export function trichTacDongVanBan(docNguon, clauses, rawTargets, yamlClauses = 
       const startsWithVerb = /^(?:sua\s+doi|bo\s+sung|thay\s+the|bai\s+bo|tam\s+ngung)\b/.test(seg.trim());
       const loai = (implicitBaiBo && !startsWithVerb)
         ? 'BAI_BO'
-        : (nhanDienLoaiTacDong(seg) || (implicitBaiBo ? 'BAI_BO' : null));
+        : (nhanDienLoaiTacDong(seg, fullSliceAscii) || (implicitBaiBo ? 'BAI_BO' : null));
       if (!loai) continue;
       // Tìm Điều đích trên chuỗi đã bỏ ngoặc kép để không bốc nhầm "Điều X" nằm trong cụm từ thay thế
       const segUnquoted = segments.length === 1 ? strippedUnquoted : seg;
@@ -797,6 +860,18 @@ export function chayTrichAnhXaSuaDoi(root = ROOT, { dryRun = false, reextractSlu
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
+  if (process.argv.includes('--kiem')) {
+    const so = napSo(ROOT);
+    const kt = kiemTraSuaDoiDieu(so, ROOT);
+    console.log(
+      `Kiểm tra đồ thị sửa đổi cấp Điều: ${kt.soTep} tệp · ${kt.soTacDong} tác động · ${kt.loi.length} lỗi`,
+    );
+    if (kt.loi.length > 0) {
+      for (const e of kt.loi.slice(0, 20)) console.error(`  - [${e.file}] ${e.msg}`);
+      process.exit(1);
+    }
+    process.exit(0);
+  }
   const dryRun = process.argv.includes('--dry-run');
   const res = chayTrichAnhXaSuaDoi(ROOT, { dryRun });
   console.log(

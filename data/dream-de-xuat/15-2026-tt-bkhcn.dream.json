@@ -1,0 +1,42 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:15-2026-tt-bkhcn",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "15/2026/TT-BKHCN",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/khung-chat-luong",
+    "kiem-tra-chuyen-nganh/bkhcn"
+  ],
+  "tom_tat_de_xuat": "Thông tư này quy định chi tiết việc xây dựng, thẩm định và ban hành quy chuẩn kỹ thuật bao gồm lập kế hoạch, trình tự xây dựng, bố cục quy chuẩn. Đối tượng áp dụng là các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân các cấp và các tổ chức, cá nhân có liên quan.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemini-3.5-flash-lite",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về phạm vi điều chỉnh và đối tượng áp dụng của Thông tư 15/2026/TT-BKHCN. Không có mâu thuẫn nội dung hay vi phạm quy tắc phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T15:29:14.656Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "15/2026/TT-BKHCN",
+      "id_dieu": "vb:15-2026-tt-bkhcn:d:1",
+      "vi_tri": [
+        0,
+        393
+      ],
+      "trich_nguyen_van": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định chi tiết xây dựng, thẩm định và ban hành quy chuẩn kỹ thuật, bao gồm các hoạt động: 1. Lập và phê duyệt kế hoạch xây dựng quy chuẩn kỹ thuật; 2. Xây dựng, thẩm định và ban hành quy chuẩn kỹ thuật; 3. Trình bày và thể hiện nội dung quy chuẩn kỹ thuật; 4. Tổ chức kiểm tra, giám sát việc triển khai xây dựng, ban hành, áp dụng quy chuẩn kỹ thuật.",
+      "van_tay": "e4df615511552c322199a08db7264618638f42ac7525ec324e39d3868ad06c04"
+    },
+    {
+      "so_hieu": "15/2026/TT-BKHCN",
+      "id_dieu": "vb:15-2026-tt-bkhcn:d:2",
+      "vi_tri": [
+        0,
+        249
+      ],
+      "trich_nguyen_van": "Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân tỉnh, thành phố và các cơ quan, tổ chức, cá nhân có liên quan đến hoạt động xây dựng, thẩm định và ban hành quy chuẩn kỹ thuật.",
+      "van_tay": "0e2a717d32faf13e2be664deb9d8987a4a5b1de7002da58b7cc42918d2f693ea"
+    }
+  ]
+}

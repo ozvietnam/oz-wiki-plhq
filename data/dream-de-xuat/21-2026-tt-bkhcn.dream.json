@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:21-2026-tt-bkhcn",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "21/2026/TT-BKHCN",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bkhcn"
+  ],
+  "tom_tat_de_xuat": "Thông tư số 21/2026/TT-BKHCN quy định việc sửa đổi, bổ sung một số điều của các Thông tư nhằm phân cấp, cắt giảm, đơn giản hóa thủ tục hành chính trong lĩnh vực viễn thông thuộc phạm vi quản lý nhà nước của Bộ Khoa học và Công nghệ. Văn bản này điều chỉnh thẩm quyền giải quyết các thủ tục hành chính, quy trình đăng ký thỏa thuận kết nối mẫu, công bố chất lượng dịch vụ viễn thông và kiểm định thiết bị viễn thông, đài vô tuyến điện.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemini-3.5-flash-lite",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực phản ánh nội dung sửa đổi, bổ sung thẩm quyền và quy trình hành chính trong lĩnh vực viễn thông theo các đoạn trích nguồn; không chứa mâu thuẫn số liệu hay từ ngữ thuộc phạm vi phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T15:31:15.119Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "21/2026/TT-BKHCN",
+      "id_dieu": "vb:21-2026-tt-bkhcn:d:2",
+      "vi_tri": [
+        218,
+        531
+      ],
+      "trich_nguyen_van": "Trong thời hạn 30 ngày, ke từ ngày doanh nghiệp viễn thông được xác định là doanh nghiệp viễn thông nắm giữ phương tiện thiết yếu, doanh nghiệp phải xây dựng, gửi 01 bộ hồ sơ đăng ký Thỏa thuận kết nối mẫu theo hình thức trực tiếp tại Bộ phận Một cửa hoặc thông qua hệ thống bưu chính đến Ủy ban nhân dân cấp tỉnh",
+      "van_tay": "fe3d9dde15707affadb823517a2606b9c759ffc4db844c9ad48d9afeb354f4fd"
+    },
+    {
+      "so_hieu": "21/2026/TT-BKHCN",
+      "id_dieu": "vb:21-2026-tt-bkhcn:d:4",
+      "vi_tri": [
+        413,
+        691
+      ],
+      "trich_nguyen_van": "Doanh nghiệp viễn thông nộp hồ sơ công bố chất lượng dịch vụ viễn thông trực tiếp tại Bộ phận Một cửa hoặc thông qua hệ thống bưu chính đến Ủy ban nhân dân cấp tỉnh nơi doanh nghiệp đặt trụ sở chính hoặc trực tuyến tại Công dịch vụ công quốc gia hoặc ứng dụng định danh quốc gia",
+      "van_tay": "eeb874abde30dd8ffec605b594ec675a47a84c117dbed2ae6eb2a183601003a9"
+    },
+    {
+      "so_hieu": "21/2026/TT-BKHCN",
+      "id_dieu": "vb:21-2026-tt-bkhcn:d:5:k:2",
+      "vi_tri": [
+        135,
+        377
+      ],
+      "trich_nguyen_van": "Bộ trưởng Bộ Khoa học và Công nghệ phân cấp cho Cục Viễn thông thực hiện: 1. Cấp, gia hạn, cấp lại, sửa đôi, bổ sung giấy phép cung cấp dịch vụ viễn thông có hạ tầng mạng, loại mạng viễn thông công cộng không sử dụng băng tân số vô tuyến điện",
+      "van_tay": "76462c22caaba8832cbff97f542adf820ec83e427e6798cc0849093f6d113016"
+    }
+  ]
+}

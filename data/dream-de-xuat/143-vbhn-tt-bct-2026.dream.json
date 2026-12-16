@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:143-vbhn-tt-bct-2026",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "143/VBHN-TT-BCT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bct"
+  ],
+  "tom_tat_de_xuat": "Văn bản ban hành Quy chuẩn kỹ thuật quốc gia QCVN 11:2012/BCT về mức rủi ro chấp nhận được trong đánh giá định lượng rủi ro cho các hoạt động dầu khí, xăng dầu, hóa chất và nhiệt điện. Quy định này áp dụng đối với các cơ quan, tổ chức, cá nhân có liên quan và có hiệu lực thi hành kể từ ngày 14 tháng 02 năm 2013.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemini-3.5-flash-lite",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với nội dung Điều 1 và Điều 2 của văn bản gốc, không bịa đặt số liệu hay mâu thuẫn. Không chứa các từ khóa thuộc phạm vi phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T15:25:24.708Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "143/VBHN-TT-BCT",
+      "id_dieu": "vb:143-vbhn-tt-bct-2026:d:1",
+      "vi_tri": [
+        0,
+        218
+      ],
+      "trich_nguyen_van": "Điều 1. Ban hành kèm theo Thông tu này “Quy chuẩn kỹ thuật quốc gia về mức rủi ro chấp nhận được trong đánh giá định lượng rủi ro cho các hoạt động dau khí, xăng dau, hóa chat và nhiệt điện”. Ký hiệu: QCVN 11:2012/BCT.",
+      "van_tay": "7a87995bb4bec99f8bad8517c2c68f30e445a5ecae2dcef4a050d1aee702ddd5"
+    },
+    {
+      "so_hieu": "143/VBHN-TT-BCT",
+      "id_dieu": "vb:143-vbhn-tt-bct-2026:d:2",
+      "vi_tri": [
+        0,
+        68
+      ],
+      "trich_nguyen_van": "Điều 2. Thông tư này có hiệu lực thi hành ngày 14 tháng 02 năm 2013.",
+      "van_tay": "218fbb986d49e527b11cec0b4964a62a9c8176aa63e35f7d86a14c4992542340"
+    }
+  ]
+}

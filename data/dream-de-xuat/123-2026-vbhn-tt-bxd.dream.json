@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:123-2026-vbhn-tt-bxd",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "123/2026/VBHN-TT-BXD",
+  "nhanh": [
+    "hai-quan/kiem-tra-giam-sat"
+  ],
+  "tom_tat_de_xuat": "Văn bản quy định việc áp dụng Sửa đổi, bổ sung năm 2002 của Công ước SOLAS 74 và Bộ luật ISPS, bao gồm phạm vi điều chỉnh đối với tàu biển hoạt động tuyến quốc tế, cảng biển, bến cảng, cầu cảng. Đồng thời, quy định trách nhiệm tổ chức thực hiện của Cục Hàng hải Việt Nam, yêu cầu điều kiện hệ thống an ninh tàu biển và thủ tục cấp Giấy chứng nhận phù hợp của cảng biển.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemini-3.5-flash-lite",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguồn: nội dung về phạm vi điều chỉnh (áp dụng Sửa đổi 2002 của SOLAS 74 và Bộ luật ISPS), đối tượng áp dụng (tàu biển tuyến quốc tế, cảng biển...) và yêu cầu hệ thống an ninh đều khớp với văn bản gốc. Không chứa từ ngữ thuộc phạm vi phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T15:31:27.506Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "123/2026/VBHN-TT-BXD",
+      "id_dieu": "vb:123-2026-vbhn-tt-bxd:d:1",
+      "vi_tri": [
+        0,
+        363
+      ],
+      "trich_nguyen_van": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định việc áp dụng Sửa đổi, bổ sung năm 2002 của Công ước quốc tế về an toàn sinh mạng con người trên biển năm 1974 (sau đây gọi tắt là Công ước SOLAS 74) ban hành kèm theo Bộ luật quốc tế về an ninh tàu biển và cảng biển (sau đây gọi tắt là Bộ luật ISPS), thủ tục cấp các giấy chứng nhận theo quy định của Bộ luật ISPS.",
+      "van_tay": "be9e40bbcd16472b22979f3daf154ea8e17420b3378a24b00c9a91d641654012"
+    },
+    {
+      "so_hieu": "123/2026/VBHN-TT-BXD",
+      "id_dieu": "vb:123-2026-vbhn-tt-bxd:d:4:k:5",
+      "vi_tri": [
+        0,
+        87
+      ],
+      "trich_nguyen_van": "5. Yêu cầu điều kiện: hệ thống an ninh tàu biển phải thoả mãn yêu cầu của Bộ luật ISPS.",
+      "van_tay": "379cda00e74276df47702e9b762b476cff7152781d1b6bfcdeda44d2c960d98e"
+    }
+  ]
+}

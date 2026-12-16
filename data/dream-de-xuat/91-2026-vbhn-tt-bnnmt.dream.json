@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:91-2026-vbhn-tt-bnnmt",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "91/2026/VBHN-TT-BNNMT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bnnmt"
+  ],
+  "tom_tat_de_xuat": "Văn bản ban hành Danh mục loài cây trồng biến đổi gen được phép khảo nghiệm đánh giá rủi ro đối với đa dạng sinh học và môi trường cho mục đích làm giống cây trồng ở Việt Nam, bao gồm cây ngô, cây bông vải và cây đậu tương. Thông tư này có hiệu lực thi hành sau 45 ngày kể từ ngày ký ban hành.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemini-3.5-flash-lite",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn về danh mục loài cây trồng (ngô, bông vải, đậu tương) và thời điểm có hiệu lực thi hành (45 ngày kể từ ngày ký). Không phát hiện mâu thuẫn nội dung hoặc vi phạm quy tắc phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T15:30:49.436Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "91/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:91-2026-vbhn-tt-bnnmt:d:1",
+      "vi_tri": [
+        0,
+        286
+      ],
+      "trich_nguyen_van": "Điều 1. Ban hành Danh mục loài cây trồng biến đổi gen được phép khảo nghiệm đánh giá rủi ro đối với đa dạng sinh học và môi trường cho mục đích làm giống cây trồng ở Việt Nam, gồm: 1. Cây ngô (Zea mays L.); 2. Cây bông vải (Gossypium spp.); 3. Cây đậu tương [Glycline max (L.) Merrill].",
+      "van_tay": "c47a9045f1aafe053e6f9eeedde1e6032f654af5ce3d8f0b6269872a68e5be9f"
+    },
+    {
+      "so_hieu": "91/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:91-2026-vbhn-tt-bnnmt:d:2",
+      "vi_tri": [
+        0,
+        79
+      ],
+      "trich_nguyen_van": "Điều 2. Thông tư này có hiệu lực thi hành sau 45 ngày, kể từ ngày ký ban hành3.",
+      "van_tay": "cd37e2a26caad83bbf2b8f78e81edc3d68b38309f5ef2277ca0db67bb2426602"
+    }
+  ]
+}

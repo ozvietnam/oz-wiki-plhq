@@ -900,6 +900,80 @@ try {
       dryCli.stderr,
     );
   }
+
+  // 5. Chốt chặn A3: Tạm hoãn tải PDF mới cho văn bản HET_HIEU_LUC (trừ khi --cho-phep-tai-het-hieu-luc hoặc --slug),
+  // nhưng vẫn trích điều khoản bình thường cho HET_HIEU_LUC đã có file trên đĩa.
+  {
+    const tmpA3 = makeTmp('tu-tai-a3-het-hieu-luc-');
+    mkdirSync(join(tmpA3, 'raw/download/mof.gov.vn'), { recursive: true });
+    const txtHetHlRel = 'raw/download/mof.gov.vn/90-2015-tt-btc.txt';
+    writeFileSync(
+      join(tmpA3, txtHetHlRel),
+      [
+        'Điều 1. Phạm vi điều chỉnh',
+        'Thông tư này quy định thủ tục hải quan đối với hàng hóa xuất nhập khẩu đã hết hiệu lực nhưng đã lưu sẵn toàn văn trên đĩa.',
+        '',
+        'Điều 2. Hiệu lực thi hành',
+        'Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2016.',
+      ].join('\n'),
+      'utf8',
+    );
+    writeMinimalRegistry(tmpA3, [
+      {
+        slug: '90-2015-tt-btc',
+        data: {
+          so_hieu: '90/2015/TT-BTC',
+          loai: 'THONG_TU',
+          ten: 'Thông tư hết hiệu lực đã có file trên đĩa',
+          co_quan: 'BTC',
+          ngay_ban_hanh: '2015-06-01',
+          tinh_trang: 'HET_HIEU_LUC',
+          het_hieu_luc_tu: '2020-01-01',
+          nhanh: ['chua-phan-loai'],
+          toan_van: txtHetHlRel,
+          nguon: [{ url: 'https://congbao.chinhphu.vn/90-2015.pdf' }],
+          xac_minh: { muc: 'NGUON_A' },
+        },
+      },
+      {
+        slug: '91-2015-tt-btc',
+        data: {
+          so_hieu: '91/2015/TT-BTC',
+          loai: 'THONG_TU',
+          ten: 'Thông tư hết hiệu lực chưa tải PDF',
+          co_quan: 'BTC',
+          ngay_ban_hanh: '2015-06-01',
+          tinh_trang: 'HET_HIEU_LUC',
+          het_hieu_luc_tu: '2020-01-01',
+          nhanh: ['chua-phan-loai'],
+          nguon: [{ url: 'https://datafiles.chinhphu.vn/91-2015.pdf' }],
+          xac_minh: { muc: 'NGUON_A' },
+        },
+      },
+    ]);
+
+    let napCalledFor = [];
+    const resDefault = await chayTuTaiToanVan({
+      root: tmpA3,
+      limit: 10,
+      _chayNap: async ({ slug }) => {
+        napCalledFor.push(slug);
+      },
+    });
+    const resWithSlug = timUngVienTuTai({ root: tmpA3, slug: '91-2015-tt-btc', limit: 10 });
+    const resWithFlag = timUngVienTuTai({ root: tmpA3, choPhepTaiHetHieuLuc: true, limit: 10 });
+
+    t(
+      'Chốt chặn A3: tạm hoãn tải PDF mới cho HET_HIEU_LUC (TAM_HOAN_PDF_HET_HIEU_LUC_CHO_C1), vẫn trích file đã có trên đĩa; mở khóa khi có --slug hoặc --cho-phep-tai-het-hieu-luc',
+      napCalledFor.length === 0
+        && resDefault.thong_ke.tam_hoan_het_hieu_luc === 1
+        && resDefault.bo_qua_can_thu_cong.some((b) => b.slug === '91-2015-tt-btc' && b.ly_do === 'TAM_HOAN_PDF_HET_HIEU_LUC_CHO_C1')
+        && resDefault.da_xu_ly.some((d) => d.slug === '90-2015-tt-btc' && d.hanh_dong === 'trich_dieu_khoan')
+        && resWithSlug.can_tai_toan_van.some((x) => x.slug === '91-2015-tt-btc')
+        && resWithFlag.can_tai_toan_van.some((x) => x.slug === '91-2015-tt-btc'),
+      JSON.stringify({ napCalledFor, tk: resDefault.thong_ke, boQua: resDefault.bo_qua_can_thu_cong, daXuLy: resDefault.da_xu_ly }),
+    );
+  }
 } finally {
   for (const d of tmpDirs) rmSync(d, { recursive: true, force: true });
 }

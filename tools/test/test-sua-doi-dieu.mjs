@@ -128,5 +128,19 @@ check(
   JSON.stringify(resD104.nguyen_van_nguon_a[0]?.trang_thai_dieu),
 );
 
+// 6. Kiểm tra 3 ca A2 mới trích: 02/2026/TT-BNNMT (BAI_BO Điều 5 01/2022), 1317/QĐ-BTC (đính chính 58/2012), 81/2019/TT-BTC (BAI_BO Điều 8..15 38/2015)
+const td02 = napReal.theoDich.get('01/2022/TT-BNNPTNT::5') || [];
+const td1317 = napReal.theoDich.get('58/2012/TT-BTC::11') || [];
+const td81D8 = napReal.theoDich.get('38/2015/TT-BTC::8') || [];
+const td81D15 = napReal.theoDich.get('38/2015/TT-BTC::15') || [];
+check(
+  'A2 mới bóc: 02/2026 bãi bỏ Điều 5 01/2022; 1317/QĐ-BTC đính chính Điều 11 58/2012 kèm trich_dan_thay_the; 81/2019 bãi bỏ Điều 8..15 38/2015',
+  td02.some((e) => e.van_ban_nguon === '02/2026/TT-BNNMT' && e.loai === 'BAI_BO')
+  && td1317.some((e) => e.van_ban_nguon === '1317/QĐ-BTC' && e.loai === 'SUA_DOI' && typeof e.trich_dan_thay_the === 'string' && e.trich_dan_thay_the.includes('cơ quan thuế quản lý trực tiếp'))
+  && td81D8.some((e) => e.van_ban_nguon === '81/2019/TT-BTC' && e.loai === 'BAI_BO' && e.tu_ngay === '2021-01-01')
+  && td81D15.some((e) => e.van_ban_nguon === '81/2019/TT-BTC' && e.loai === 'BAI_BO' && e.tu_ngay === '2021-01-01'),
+  JSON.stringify({ td02: td02.length, td1317: td1317.length, td81D8: td81D8.length, td81D15: td81D15.length }),
+);
+
 assert.equal(fail, 0, `Có ${fail} kiểm thử thất bại`);
 console.log(`\nHoàn tất test-sua-doi-dieu: ${pass} đạt, ${fail} lỗi.`);

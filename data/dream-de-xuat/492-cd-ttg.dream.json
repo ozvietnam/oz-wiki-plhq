@@ -1,0 +1,42 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:492-cd-ttg",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "492/CĐ-TTg",
+  "nhanh": [
+    "quan-ly-ngoai-thuong/bien-gioi",
+    "hai-quan/thu-tuc"
+  ],
+  "tom_tat_de_xuat": "Văn bản quy định các giải pháp cấp bách nhằm giảm ùn ứ và thúc đẩy xuất khẩu nông sản tại các cửa khẩu biên giới phía Bắc. Đối tượng áp dụng bao gồm các cơ quan quản lý, doanh nghiệp xuất nhập khẩu nông sản với thị trường Trung Quốc, tập trung vào việc đơn giản hóa thủ tục thông quan, điều tiết phương tiện, thúc đẩy xuất khẩu chính ngạch và hoàn thiện hạ tầng logistics.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemini-3.5-flash-lite",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về nội dung giải pháp trước mắt và lâu dài của Công điện 492/CĐ-TTg, không chứa thông tin bịa đặt hay vi phạm quy tắc phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T15:30:31.103Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "492/CĐ-TTg",
+      "id_dieu": "vb:492-cd-ttg:d:1",
+      "vi_tri": [
+        0,
+        201
+      ],
+      "trich_nguyen_van": "Giải pháp trước mắt: rà soát quy định xuất nhập khẩu nông sản Việt Nam - Trung Quốc, đơn giản hóa thủ tục, tăng thời gian và hiệu suất thông quan, điều tiết phương tiện lên cửa khẩu biên giới phía Bắc.",
+      "van_tay": "c357c30f64d15fbf33ea2804e24637941fe344d64d2f27d31c57701a50aa41f6"
+    },
+    {
+      "so_hieu": "492/CĐ-TTg",
+      "id_dieu": "vb:492-cd-ttg:d:2",
+      "vi_tri": [
+        0,
+        217
+      ],
+      "trich_nguyen_van": "Giải pháp lâu dài: thúc đẩy xuất khẩu nông sản chính ngạch, đa dạng hóa phương thức vận tải, đàm phán tháo gỡ rào cản kỹ thuật, truy xuất nguồn gốc, chỉ dẫn địa lý và hoàn thiện hạ tầng logistics thương mại biên giới.",
+      "van_tay": "b9797b3033f958d55fc71b3866aeda2aa5ca4e91aecfa173ebea6434005528aa"
+    }
+  ]
+}

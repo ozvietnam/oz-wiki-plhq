@@ -1,0 +1,42 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:48-2025-tt-byt",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "48/2025/TT-BYT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/an-toan-thuc-pham",
+    "kiem-tra-chuyen-nganh/byt"
+  ],
+  "tom_tat_de_xuat": "Thông tư số 48/2025/TT-BYT quy định việc phân cấp thực hiện một số nhiệm vụ và giải quyết thủ tục hành chính trong lĩnh vực an toàn thực phẩm thuộc thẩm quyền của Bộ Y tế cho Cục An toàn thực phẩm. Theo đó, Cục An toàn thực phẩm được phân cấp thực hiện các nhiệm vụ quản lý nhà nước đối với thực phẩm nhập khẩu, cấp giấy tiếp nhận đăng ký bản công bố sản phẩm nhập khẩu và giấy xác nhận nội dung quảng cáo đối với thực phẩm bảo vệ sức khỏe.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemini-3.5-flash-lite",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với nội dung quy định về phân cấp nhiệm vụ cho Cục An toàn thực phẩm trong lĩnh vực an toàn thực phẩm, bao gồm việc cấp giấy tiếp nhận đăng ký bản công bố sản phẩm nhập khẩu đối với thực phẩm bảo vệ sức khỏe, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A. Không có mâu thuẫn nội dung hay vi phạm ranh giới phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T15:27:25.991Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "48/2025/TT-BYT",
+      "id_dieu": "vb:48-2025-tt-byt:d:1",
+      "vi_tri": [
+        0,
+        187
+      ],
+      "trich_nguyen_van": "Điều 1. Phạm vi điều chỉnh Thông tư quy định việc phân cấp thực hiện một số nhiệm vụ và giải quyết một số thủ tục hành chính trong lĩnh vực an toàn thực phẩm thuộc thẩm quyền của Bộ Y tế.",
+      "van_tay": "d1170f2a34554440c1df65d37fa2621435cae16f9e8e08aba1fdcea7c67653d8"
+    },
+    {
+      "so_hieu": "48/2025/TT-BYT",
+      "id_dieu": "vb:48-2025-tt-byt:d:2:k:2",
+      "vi_tri": [
+        0,
+        382
+      ],
+      "trich_nguyen_van": "2. Cấp giấy tiếp nhận đăng ký bản công bố sản phẩm nhập khẩu đối với thực phẩm bảo vệ sức khỏe, phụ gia thực phẩm hỗn hợp có công dụng mới, phụ gia thực phẩm không thuộc trong danh mục phụ gia được phép sử dụng trong thực phẩm hoặc không đúng đối tượng sử dụng do Bộ Y tế quy định (Mã thủ tục hành chính 1.001411) theo quy định tại khoản 1 Điều 7; Điều 8 Nghị định số 15/2018/NĐ-CP.",
+      "van_tay": "4d8a46d2f3cc00838d0e870dc59ff0de99091ae7e9502c0aa66b00a5ba4af8ed"
+    }
+  ]
+}
