@@ -1,0 +1,25 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 66.13/2026/NQ-CP
+loai: NGHI_QUYET
+ten: Quy định về công bố, đăng ký sản phẩm thực phẩm
+co_quan: CP
+ngay_ban_hanh: '2026-01-27'
+hieu_luc_tu: '2026-01-27'
+tinh_trang: TAM_NGUNG_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/an-toan-thuc-pham
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=216799
+    truy_cap: '2026-12-16'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/66.13-nqcp.signed.pdf
+    truy_cap: '2026-12-16'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/66-13-2026-nq-cp.pdf
+  - raw/ocr/66-13-2026-nq-cp.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF ký số bậc A trên datafiles.chinhphu.vn (66.13-nqcp.signed.pdf, 37 trang, SHA-256 74b9c62a70b2773f2f81875631b7600fccd38330f10a0543d313bf421ab81b50, OCR tại raw/ocr/66-13-2026-nq-cp.ocr.txt) và thẻ vanban.chinhphu.vn (docid=216799): Phó Thủ tướng Lê Thành Long ký ngày 27-01-2026; Điều 14 khoản 1 quy định có hiệu lực từ ngày ký 27-01-2026 đến khi có văn bản thay thế Luật ATTP nhưng không quá 28-02-2027. Đối chiếu thêm với Nghị quyết 09/2026/NQ-CP (tạm ngưng đến hết 15-04-2026) và Nghị quyết 15/2026/NQ-CP ngày 06-04-2026 (Điều 1 khoản 2 tạm ngưng hiệu lực áp dụng Nghị quyết 66.13/2026/NQ-CP cho đến khi Luật An toàn thực phẩm sửa đổi và Nghị định hướng dẫn có hiệu lực thi hành): tình trạng hiện tại là TAM_NGUNG_HIEU_LUC.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-16'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Đáp ứng nhu cầu tra cứu thực tế (#1152). Lưu ý NQ 66.13/2026/NQ-CP hiện đang tạm ngưng hiệu lực áp dụng theo khoản 2 Điều 1 NQ 15/2026/NQ-CP (cùng NĐ 46/2026/NĐ-CP); trong thời gian tạm ngưng tiếp tục áp dụng NĐ 15/2018/NĐ-CP.'

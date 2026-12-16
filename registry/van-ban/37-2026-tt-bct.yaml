@@ -1,0 +1,50 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 37/2026/TT-BCT
+loai: THONG_TU
+ten: Ban hành “Sửa đổi 01:2026 QCVN 01:2017/BCT Quy chuẩn kỹ thuật quốc gia về mức giới hạn hàm lượng Formaldehyt và các Amin thơm chuyển hóa từ thuốc nhuộm Azo trong sản phẩm dệt may”; “Sửa đổi 01:2026 QCVN 02A:2020/BCT Quy chuẩn kỹ thuật quốc gia về hàm lượng thủy ngân trong đèn huỳnh quang”; “Sửa đổi 01:2026 QCVN 08:2020/BCT Quy chuẩn kỹ thuật quốc gia về giới hạn hàm lượng chì trong sơn”
+co_quan: BCT
+ngay_ban_hanh: '2026-06-30'
+hieu_luc_tu: '2026-07-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bct
+quan_he:
+  huong_dan:
+    - so_hieu: 68/2006/QH11
+      pham_vi: Luật Tiêu chuẩn và quy chuẩn kỹ thuật
+      tu_ngay: '2026-07-01'
+    - so_hieu: 05/2007/QH12
+      pham_vi: Luật Chất lượng sản phẩm, hàng hóa
+      tu_ngay: '2026-07-01'
+    - so_hieu: 70/2025/QH15
+      pham_vi: Luật sửa đổi, bổ sung Luật Tiêu chuẩn và quy chuẩn kỹ thuật
+      tu_ngay: '2026-07-01'
+    - so_hieu: 78/2025/QH15
+      pham_vi: Luật sửa đổi, bổ sung Luật Chất lượng sản phẩm, hàng hóa
+      tu_ngay: '2026-07-01'
+    - so_hieu: 22/2026/NĐ-CP
+      pham_vi: Nghị định hướng dẫn Luật Tiêu chuẩn và quy chuẩn kỹ thuật
+      tu_ngay: '2026-07-01'
+    - so_hieu: 37/2026/NĐ-CP
+      pham_vi: Nghị định hướng dẫn Luật Chất lượng sản phẩm, hàng hóa
+      tu_ngay: '2026-07-01'
+  sua_doi:
+    - so_hieu: 21/2017/TT-BCT
+      pham_vi: Ban hành Sửa đổi 01:2026 QCVN 01:2017/BCT về mức giới hạn Formaldehyt và Amin thơm trong sản phẩm dệt may
+      tu_ngay: '2026-07-01'
+      can_cu: Điều 1 và Điều 4 Thông tư 37/2026/TT-BCT
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=218714
+    truy_cap: '2026-12-16'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/37-bct.signed.pdf
+    truy_cap: '2026-12-16'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/37-2026-tt-bct.pdf
+  - raw/ocr/37-2026-tt-bct.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF ký số bậc A trên datafiles.chinhphu.vn (37-bct.signed.pdf, 20 trang, SHA-256 2f2405a875e93509aedc855aabdd9e5563f5d6e58c925f9278cc86fd993b040c, OCR tại raw/ocr/37-2026-tt-bct.ocr.txt) và thẻ vanban.chinhphu.vn (docid=218714): Thứ trưởng Trương Thanh Hoài ký ngày 30-06-2026; Điều 4 quy định có hiệu lực thi hành kể từ ngày 01-07-2026; sửa đổi QCVN 01:2017/BCT (TT 21/2017/TT-BCT, đã có trong sổ), QCVN 02A:2020/BCT (TT 45/2020/TT-BCT, chưa có trong sổ) và QCVN 08:2020/BCT (TT 51/2020/TT-BCT, chưa có trong sổ); đã được đính chính kỹ thuật bởi QĐ 3352/QĐ-BCT ngày 11-12-2026. Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-16'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Nạp đồng bộ cùng QĐ 3352/QĐ-BCT (#1158/#1148) do 3352/QĐ-BCT đính chính trực tiếp TT 36/2026/TT-BCT và TT 37/2026/TT-BCT.'

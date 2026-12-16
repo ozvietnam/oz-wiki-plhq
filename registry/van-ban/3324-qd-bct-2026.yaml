@@ -1,0 +1,36 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 3324/QĐ-BCT
+loai: QUYET_DINH
+ten: Đính chính Thông tư số 34/2026/TT-BCT ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Công Thương quy định về quản lý chất lượng sản phẩm, hàng hóa thuộc trách nhiệm quản lý nhà nước của Bộ Công Thương
+co_quan: BCT
+ngay_ban_hanh: '2026-12-11'
+hieu_luc_tu: '2026-12-11'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bct
+  - kiem-tra-chuyen-nganh/khung-chat-luong
+quan_he:
+  huong_dan:
+    - so_hieu: 05/2007/QH12
+      pham_vi: Luật Chất lượng sản phẩm, hàng hóa
+    - so_hieu: 78/2025/QH15
+      pham_vi: Luật sửa đổi, bổ sung một số điều của Luật Chất lượng sản phẩm, hàng hóa
+    - so_hieu: 37/2026/NĐ-CP
+      pham_vi: Nghị định quy định chi tiết một số điều và biện pháp để tổ chức, thi hành Luật Chất lượng sản phẩm, hàng hóa
+    - so_hieu: 351/2026/NĐ-CP
+      pham_vi: Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/dinh-chinh-tt-34-bct.signed.pdf
+    truy_cap: '2026-12-16'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=218711
+    truy_cap: '2026-12-16'
+  - url: https://phapluat.gov.vn/legal-documents/e2471480-f6a2-11f1-8038-e9cace9f9fc3
+    truy_cap: '2026-12-16'
+toan_van: raw/download/datafiles.chinhphu.vn/3324-qd-bct-2026.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đọc toàn văn PDF ký số bậc A trên datafiles.chinhphu.vn (dinh-chinh-tt-34-bct.signed.pdf gắn kèm docid=218711, 3 trang có lớp chữ, SHA-256 0105e96e33d92fd66866f24c2cb849e22641129b45862407af8aa55a012574ec) và đối chiếu thẻ Cổng Pháp luật Quốc gia (phapluat.gov.vn): Thứ trưởng Nguyễn Việt Sơn ký ngày 11-12-2026 (ký số VP Bộ Công Thương 09:32:34 +07:00, Cục TTTT Chính phủ 14:50:25 +07:00); đính chính lỗi kỹ thuật trình bày tại Điều 10, 12, 16, 17 và Mẫu 02, 06, 07, 08 Phụ lục Thông tư 34/2026/TT-BCT (TT 34/2026/TT-BCT chưa mở mục riêng trong sổ, nhưng đã có VBHN 142/2026/VBHN-TT-BCT hợp nhất TT 34/2026 và QĐ 3324/QĐ-BCT). Điều 2 quy định hiệu lực kể từ ngày ký 11-12-2026 và là bộ phận không thể tách rời của TT 34/2026/TT-BCT. Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-16'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Đáp ứng nhu cầu tra cứu thực tế (#1147). Đính chính kỹ thuật TT 34/2026/TT-BCT, đã được hợp nhất vào 142/2026/VBHN-TT-BCT.'

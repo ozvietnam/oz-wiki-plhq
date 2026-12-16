@@ -1,0 +1,39 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 43/2018/TT-BCT
+loai: THONG_TU
+ten: Quy định về quản lý an toàn thực phẩm thuộc trách nhiệm của Bộ Công Thương
+co_quan: BCT
+ngay_ban_hanh: '2018-11-15'
+hieu_luc_tu: '2019-01-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/an-toan-thuc-pham
+  - kiem-tra-chuyen-nganh/bct
+quan_he:
+  huong_dan:
+    - so_hieu: 55/2010/QH12
+      pham_vi: Luật An toàn thực phẩm
+      tu_ngay: '2019-01-01'
+    - so_hieu: 15/2018/NĐ-CP
+      pham_vi: Nghị định quy định chi tiết thi hành một số điều của Luật An toàn thực phẩm
+      tu_ngay: '2019-01-01'
+    - so_hieu: 98/2017/NĐ-CP
+      pham_vi: Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương
+      tu_ngay: '2019-01-01'
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=195511
+    truy_cap: '2026-12-16'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/12/43-bct.signed.pdf
+    truy_cap: '2026-12-16'
+  - url: https://congbao.chinhphu.vn/van-ban-dang-cong-bao/bo-cong-thuong-c3/trang-57.htm
+    truy_cap: '2026-12-16'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/43-2018-tt-bct.pdf
+  - raw/ocr/43-2018-tt-bct.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF ký số bậc A trên datafiles.chinhphu.vn (43-bct.signed.pdf, 40 trang, SHA-256 8ad31f9b9f6e8f3adaa40cc28c92d76f22ae8d8952927c417810db23a8ed50dd, OCR tại raw/ocr/43-2018-tt-bct.ocr.txt) và thẻ vanban.chinhphu.vn (docid=195511): Bộ trưởng Trần Tuấn Anh ký ngày 15-11-2018; Điều 22 khoản 1 quy định có hiệu lực thi hành từ ngày 01-01-2019 (bãi bỏ TT 58/2014/TT-BCT, Chương II/IV/V TT 40/2013/TT-BCT và TT 28/2013/TT-BCT — các thông tư cũ này chưa mở mục riêng trong sổ). Đã được sửa đổi, bổ sung một số điều bởi TT 13/2020/TT-BCT (chưa có trong sổ) và Điều 16 TT 38/2025/TT-BCT (hiệu lực 01-07-2025, đã có trong sổ, hợp nhất tại 52/VBHN-BCT); hiện vẫn còn hiệu lực và chưa có văn bản thay thế.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-16'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Đáp ứng nhu cầu tra cứu thực tế (#1150). Quy định cấp/thu hồi GCN cơ sở đủ điều kiện ATTP và cơ quan kiểm tra nhà nước ATTP đối với thực phẩm nhập khẩu thuộc Bộ Công Thương; đã được sửa đổi bởi TT 13/2020/TT-BCT và Điều 16 TT 38/2025/TT-BCT.'
