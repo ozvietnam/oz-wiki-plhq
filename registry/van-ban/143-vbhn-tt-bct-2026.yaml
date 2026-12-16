@@ -1,0 +1,34 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 143/VBHN-TT-BCT
+so_hieu_khac:
+  - 143/VBHN-BCT
+loai: VAN_BAN_HOP_NHAT
+ten: Ban hành Quy chuẩn kỹ thuật quốc gia về mức rủi ro chấp nhận được trong đánh giá định lượng rủi ro cho các hoạt động dầu khí, xăng dầu, hóa chất và nhiệt điện
+co_quan: BCT
+ngay_ban_hanh: '2026-12-14'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bct
+quan_he:
+  huong_dan:
+    - so_hieu: 68/2006/QH11
+      pham_vi: Luật Tiêu chuẩn và quy chuẩn kỹ thuật
+    - so_hieu: 70/2025/QH15
+      pham_vi: Luật sửa đổi, bổ sung một số điều của Luật Tiêu chuẩn và quy chuẩn kỹ thuật
+    - so_hieu: 22/2026/NĐ-CP
+      pham_vi: Nghị định quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Tiêu chuẩn và Quy chuẩn kỹ thuật
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220635
+    truy_cap: '2026-12-16'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/143-vbhn-bct.signed.pdf
+    truy_cap: '2026-12-16'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/143-vbhn-tt-bct-2026.pdf
+  - raw/ocr/143-vbhn-tt-bct-2026.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF ký số bậc A trên datafiles.chinhphu.vn (143-vbhn-bct.signed.pdf, 13 trang, SHA-256 b504954a01be7d19d30d1c8e3ca643378f03f96563b2e7c78cd8b657d3a179e4, OCR tại raw/ocr/143-vbhn-tt-bct-2026.ocr.txt) và thẻ vanban.chinhphu.vn (docid=220635): Thứ trưởng Trương Thanh Hoài ký xác thực ngày 14-12-2026 (Cục TTTT Chính phủ ký số 15-12-2026); hợp nhất Thông tư 50/2012/TT-BCT ngày 28-12-2012 (hiệu lực từ 14-02-2013, QCVN 11:2012/BCT) và Thông tư 80/2026/TT-BCT ngày 30-11-2026 ban hành Sửa đổi 01:2026 QCVN 11:2012/BCT (có hiệu lực từ 01-07-2027) — cả hai thông tư này chưa mở mục riêng trong sổ nên không khai cạnh hop_nhat. Quy chuẩn hiện hành theo phần gốc 50/2012/TT-BCT.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-16'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Radar #1158 (thay thế stub bot PR #1159). VBHN QCVN 11:2012/BCT về mức rủi ro chấp nhận được trong đánh giá định lượng rủi ro cho hoạt động dầu khí, xăng dầu, hóa chất và nhiệt điện.'
