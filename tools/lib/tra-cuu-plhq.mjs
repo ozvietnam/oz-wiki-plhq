@@ -5320,7 +5320,7 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
   // Kiểm tra cổng ngoài phạm vi thống kê (OOS Gate) bằng BM25 + độ phủ IDF + bigram đồng xuất hiện + biên miền PLHQ
   const { laChuDeThuanDanSuNoiDia, laChuDeDanSuNoiDia } = phanLoaiChuDeDanSuNoiDia(qInfo);
   const coNeoMienXnk =
-    /\b(?:hai\s+quan|xuat\s+khau|nhap\s+khau|xnk|thong\s+quan|to\s+khai|ma\s+hs|hs\s+code|xuat\s+xu|c\/o|tri\s+gia|chong\s+ban\s+pha\s+gia|tu\s+ve|chong\s+tro\s+cap|thue\s+tro\s+cap|dncx|kcx|che\s+xuat|gia\s+cong|sxxk|tntx|tam\s+nhap|tai\s+xuat|qua\s+canh|ngoai\s+quan|cua\s+khau|cang\s+bien|van\s+don|ktcn|kiem\s+tra\s+chuyen\s+nganh|kiem\s+dich|hop\s+quy|qcvn|tcvn|nhan\s+phu|hoa\s+chat|tien\s+chat|cas|buon\s+lau|bien\s+gioi|ngoai\s+thuong|bieu\s+thue|ptpl|xac\s+dinh\s+truoc|sau\s+thong\s+quan|ktstq|thiet\s+bi\s+y\s+te|an\s+toan\s+buc\s+xa|mat\s+ma\s+dan\s+su)\b/.test(qInfo.norm);
+    /\b(?:hai\s+quan|xuat\s+khau|nhap\s+khau|xnk|thong\s+quan|to\s+khai|ma\s+hs|hs\s+code|xuat\s+xu|c\/o|tri\s+gia|chong\s+ban\s+pha\s+gia|tu\s+ve|chong\s+tro\s+cap|thue\s+tro\s+cap|thue\s+(?:bao\s+ve\s+moi\s+truong|bvmt|tieu\s+thu\s+dac\s+biet|ttdb|gtgt\s+khau\s+nhap\s+khau|xuat\s+nhap\s+khau)|tui\s+ni\s*long|mang\s+nhua\s+(?:don|da\s+lop)|dncx|kcx|che\s+xuat|gia\s+cong|sxxk|tntx|tam\s+nhap|tai\s+xuat|qua\s+canh|ngoai\s+quan|cua\s+khau|cang\s+bien|van\s+don|ktcn|kiem\s+tra\s+chuyen\s+nganh|kiem\s+dich|hop\s+quy|qcvn|tcvn|nhan\s+phu|hoa\s+chat|tien\s+chat|cas|buon\s+lau|bien\s+gioi|ngoai\s+thuong|bieu\s+thue|ptpl|xac\s+dinh\s+truoc|sau\s+thong\s+quan|ktstq|thiet\s+bi\s+y\s+te|an\s+toan\s+buc\s+xa|mat\s+ma\s+dan\s+su)\b/.test(qInfo.norm);
 
   const hasStrongEntityAnchor = !laChuDeDanSuNoiDia && thucTheChacChan.some(
     (e) => e.nhom === 'QUY_CHUAN_TIEU_CHUAN' || e.nhom === 'LOAI_HINH_HAI_QUAN' || e.nhom === 'BIEN_PHAP_PVTM' || e.nhom === 'THU_TUC_CHUYEN_NGANH',
@@ -5338,124 +5338,149 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
   const isOosScope = (!hasHardAnchor && bm25.N >= 50 && laChuDeDanSuNoiDia && !coNeoMienXnk)
     || (!hasHardDocAnchor && bm25.N >= 50 && laChuDeThuanDanSuNoiDia);
 
-  if ((!hasHardAnchor && qInfo.expandedGroups.length === 0 && bm25.N >= 50) || isOosScope) {
-    const topEvalCandidates = [
-      ...wikiKetQua.slice(0, 6),
-      ...dkSelected.slice(0, 6),
-      ...sapCoHieuLucPool.slice(0, 4),
-    ];
-    let bestIdfCov = 0;
-    let bestBigramCov = 0;
-    let bestBm25Raw = 0;
-    let bestAccCov = qInfo.hasDiacritics ? 0 : 1;
-    const rawCoreQueryWords = (qInfo.accentedCoreTokens || []).filter((w) => w.length >= 2 && w !== boDau(w));
-    const accDfMap = store._bm25Cache?.accDf;
-    const ultraRareCeil = Math.max(2, Math.floor(bm25.N * 0.00035));
-    const TU_NGHI_VAN_CHUNG = new Set(['gì', 'nào', 'sao', 'đâu', 'mấy', 'ai']);
-    const queryUltraRareWords = (qInfo.hasDiacritics && accDfMap)
-      ? rawCoreQueryWords.filter((w) => w.length >= 3 && !TU_NGHI_VAN_CHUNG.has(w) && (accDfMap.get(w) || 0) <= ultraRareCeil)
-      : [];
-    let anyCoherentUltraRareDoc = queryUltraRareWords.length === 0;
+  const topEvalCandidates = [
+    ...wikiKetQua.slice(0, 6),
+    ...dkSelected.slice(0, 6),
+    ...sapCoHieuLucPool.slice(0, 4),
+  ];
+  let bestIdfCov = 0;
+  let bestBigramCov = 0;
+  let bestBm25Raw = 0;
+  let bestAccCov = qInfo.hasDiacritics ? 0 : 1;
+  const rawCoreQueryWords = (qInfo.accentedCoreTokens || []).filter((w) => w.length >= 2 && w !== boDau(w));
+  const accDfMap = store._bm25Cache?.accDf;
+  const ultraRareCeil = Math.max(2, Math.floor(bm25.N * 0.00035));
+  const TU_NGHI_VAN_CHUNG = new Set(['gì', 'nào', 'sao', 'đâu', 'mấy', 'ai']);
+  const queryUltraRareWords = (qInfo.hasDiacritics && accDfMap && bm25.N >= 50)
+    ? rawCoreQueryWords.filter((w) => w.length >= 3 && !TU_NGHI_VAN_CHUNG.has(w) && (accDfMap.get(w) || 0) <= ultraRareCeil)
+    : [];
+  let anyCoherentUltraRareDoc = queryUltraRareWords.length === 0;
+  for (const c of topEvalCandidates) {
+    const st = c?._bm25Stat;
+    if (st) {
+      if (st.idfCov > bestIdfCov) bestIdfCov = st.idfCov;
+      if (st.bigramIdfCov > bestBigramCov) bestBigramCov = st.bigramIdfCov;
+      if (st.score > bestBm25Raw) bestBm25Raw = st.score;
+    }
+    if (qInfo.hasDiacritics && rawCoreQueryWords.length > 0) {
+      const hayRaw = `${c.tieu_de || ''} ${c.ten_van_ban || ''} ${c.muc || ''} ${c.noi_dung || ''}`.normalize('NFC').toLowerCase();
+      const hayWordSet = new Set(hayRaw.split(/[^\p{L}\p{N}]+/u).filter(Boolean));
+      const hitAccWords = rawCoreQueryWords.filter((w) => hayWordSet.has(w));
+      const cov = hitAccWords.length / rawCoreQueryWords.length;
+      if (cov > bestAccCov) bestAccCov = cov;
+      if (!anyCoherentUltraRareDoc && cov >= 0.5 && queryUltraRareWords.every((uw) => hayWordSet.has(uw))) {
+        anyCoherentUltraRareDoc = true;
+      }
+    }
+  }
+  const oovHighIdfTerms = qSpec.unigramTerms.filter((t) => !t.inCorpus && t.term.length >= 2).map((t) => t.term);
+  const oovHighIdfCount = oovHighIdfTerms.length;
+  const missedAccOov = queryUltraRareWords.length > 0 && !anyCoherentUltraRareDoc;
+  const chuDeThieuLabel = (() => {
+    const oovSet = new Set(oovHighIdfTerms);
+    const rareSet = new Set(queryUltraRareWords.map((w) => boDau(w).toLowerCase()));
+    const rawTokens = String(cauHoi || '').normalize('NFC').toLowerCase().split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+    const phrases = [];
+    let cur = [];
+    for (const tok of rawTokens) {
+      const asc = boDau(tok).toLowerCase();
+      if (tok.length >= 2 && !TU_NGHI_VAN_CHUNG.has(tok) && (oovSet.has(asc) || rareSet.has(asc))) {
+        cur.push(tok);
+        if (cur.length >= 4) { phrases.push(cur.join(' ')); cur = []; }
+      } else if (cur.length > 0) {
+        phrases.push(cur.join(' '));
+        cur = [];
+      }
+    }
+    if (cur.length > 0) phrases.push(cur.join(' '));
+    const unique = [...new Set(phrases.length ? phrases : [...queryUltraRareWords, ...oovHighIdfTerms])].filter(Boolean);
+    return unique.slice(0, 5).join(', ') || (qInfo.accentedSpecificTokens || qInfo.specificTokens || []).slice(0, 4).join(', ');
+  })();
+
+  const top1Cand = wikiKetQua[0] || dkSelected[0] || null;
+  const top1Doc = top1Cand
+    ? (top1Cand.slug ? store.bySlug.get(top1Cand.slug) : chonBanGhi(store.byKhoa.get(khoa(top1Cand.so_hieu)), khoa(top1Cand.so_hieu)))
+    : null;
+  const isPureBoMayDoc = Boolean(
+    top1Doc && Array.isArray(top1Doc.nhanh) && top1Doc.nhanh.length > 0
+    && top1Doc.nhanh.every((n) => n === 'bo-may' || String(n).startsWith('bo-may/')),
+  );
+  const asksStateAgencyStructure = /\b(?:bo\s+tai\s+chinh|bo\s+cong\s+thuong|bo\s+y\s+te|bo\s+xay\s+dung|bo\s+nong\s+nghiep|tong\s+cuc|chi\s+cuc|cuc\s+hai\s+quan|chinh\s+phu|co\s+cau\s+to\s+chuc)\b/.test(qInfo.norm);
+  const onlyInternalBoMayMatch = !coNeoMienXnk && isPureBoMayDoc && !asksStateAgencyStructure;
+  let hasMultiDocUnionSupport = false;
+  if (
+    bm25.N >= 50
+    && bestBigramCov < 0.25
+    && !laChuDeDanSuNoiDia
+    && !onlyInternalBoMayMatch
+    && !missedAccOov
+    && coNeoMienXnk
+    && (oovHighIdfCount === 0 || (oovHighIdfCount === 1 && qSpec.unigramTerms.length >= 12))
+  ) {
+    const seenDocStats = new Map();
+    const pushCandStat = (key, st) => {
+      if (!key || !st || st.score < 45) return;
+      const cur = seenDocStats.get(key);
+      if (!cur || st.score > cur.score) seenDocStats.set(key, st);
+    };
     for (const c of topEvalCandidates) {
-      const st = c?._bm25Stat;
-      if (st) {
-        if (st.idfCov > bestIdfCov) bestIdfCov = st.idfCov;
-        if (st.bigramIdfCov > bestBigramCov) bestBigramCov = st.bigramIdfCov;
-        if (st.score > bestBm25Raw) bestBm25Raw = st.score;
-      }
-      if (qInfo.hasDiacritics && rawCoreQueryWords.length > 0) {
-        const hayRaw = `${c.tieu_de || ''} ${c.ten_van_ban || ''} ${c.muc || ''} ${c.noi_dung || ''}`.normalize('NFC').toLowerCase();
-        const hayWordSet = new Set(hayRaw.split(/[^\p{L}\p{N}]+/u).filter(Boolean));
-        const hitAccWords = rawCoreQueryWords.filter((w) => hayWordSet.has(w));
-        const cov = hitAccWords.length / rawCoreQueryWords.length;
-        if (cov > bestAccCov) bestAccCov = cov;
-        if (!anyCoherentUltraRareDoc && cov >= 0.5 && queryUltraRareWords.every((uw) => hayWordSet.has(uw))) {
-          anyCoherentUltraRareDoc = true;
-        }
-      }
+      const key = c?.so_hieu ? khoa(c.so_hieu) : c?.slug;
+      pushCandStat(key, c?._bm25Stat);
     }
-    const oovHighIdfCount = qSpec.unigramTerms.filter((t) => !t.inCorpus && t.term.length >= 2).length;
-    const missedAccOov = queryUltraRareWords.length > 0 && !anyCoherentUltraRareDoc;
-    const top1Cand = wikiKetQua[0] || dkSelected[0] || null;
-    const top1Doc = top1Cand
-      ? (top1Cand.slug ? store.bySlug.get(top1Cand.slug) : chonBanGhi(store.byKhoa.get(khoa(top1Cand.so_hieu)), khoa(top1Cand.so_hieu)))
-      : null;
-    const isPureBoMayDoc = Boolean(
-      top1Doc && Array.isArray(top1Doc.nhanh) && top1Doc.nhanh.length > 0
-      && top1Doc.nhanh.every((n) => n === 'bo-may' || String(n).startsWith('bo-may/')),
-    );
-    const asksStateAgencyStructure = /\b(?:bo\s+tai\s+chinh|bo\s+cong\s+thuong|bo\s+y\s+te|bo\s+xay\s+dung|bo\s+nong\s+nghiep|tong\s+cuc|chi\s+cuc|cuc\s+hai\s+quan|chinh\s+phu|co\s+cau\s+to\s+chuc)\b/.test(qInfo.norm);
-    const onlyInternalBoMayMatch = !coNeoMienXnk && isPureBoMayDoc && !asksStateAgencyStructure;
-    let hasMultiDocUnionSupport = false;
-    if (
-      !laChuDeDanSuNoiDia
-      && !onlyInternalBoMayMatch
-      && !missedAccOov
-      && coNeoMienXnk
-      && (oovHighIdfCount === 0 || (oovHighIdfCount === 1 && qSpec.unigramTerms.length >= 12))
-    ) {
-      const seenDocStats = new Map();
-      const pushCandStat = (key, st) => {
-        if (!key || !st || st.score < 45) return;
-        const cur = seenDocStats.get(key);
-        if (!cur || st.score > cur.score) seenDocStats.set(key, st);
-      };
-      for (const c of topEvalCandidates) {
-        const key = c?.so_hieu ? khoa(c.so_hieu) : c?.slug;
-        pushCandStat(key, c?._bm25Stat);
-      }
-      for (const [bIdx, st] of bm25Scores.entries()) {
-        if (st.score < 50) continue;
-        const meta = docMetaByIdx[bIdx];
-        const key = meta?.so_hieu ? khoa(meta.so_hieu) : meta?.slug;
-        pushCandStat(key, st);
-      }
-      const candStats = [...seenDocStats.values()].sort((a, b) => b.score - a.score);
-      if (candStats.length >= 2 && bestBm25Raw >= 110) {
-        const covUni = new Set();
-        const covTerm = new Set();
-        const inCorpUnis = qSpec.unigramTerms.filter((t) => t.inCorpus);
-        const inCorpBis = qSpec.bigramTerms.filter((t) => t.inCorpus);
-        const totUIdf = inCorpUnis.reduce((s, t) => s + t.idf, 0) || 1;
-        const totBIdf = inCorpBis.reduce((s, t) => s + t.idf, 0) || 1;
-        const poolU = candStats.slice(0, 18);
-        const usedU = new Set();
-        for (let step = 0; step < 3 && poolU.length > step; step += 1) {
-          let bestIdxU = -1;
-          let bestGainU = -1;
-          for (let j = 0; j < poolU.length; j += 1) {
-            if (usedU.has(j)) continue;
-            const st = poolU[j];
-            if (step === 0) {
-              bestIdxU = j;
-              break;
-            }
-            let gainU = 0;
-            for (const t of inCorpUnis) {
-              if (!covUni.has(t.term) && st.matchedUnigrams.has(t.term)) gainU += t.idf;
-            }
-            for (const bt of inCorpBis) {
-              if (!covTerm.has(bt.term) && st.matchedTerms.has(bt.term)) gainU += bt.idf * 1.3;
-            }
-            if (gainU > bestGainU) {
-              bestGainU = gainU;
-              bestIdxU = j;
-            }
+    for (const [bIdx, st] of bm25Scores.entries()) {
+      if (st.score < 50) continue;
+      const meta = docMetaByIdx[bIdx];
+      const key = meta?.so_hieu ? khoa(meta.so_hieu) : meta?.slug;
+      pushCandStat(key, st);
+    }
+    const candStats = [...seenDocStats.values()].sort((a, b) => b.score - a.score);
+    if (candStats.length >= 2 && bestBm25Raw >= 110) {
+      const covUni = new Set();
+      const covTerm = new Set();
+      const inCorpUnis = qSpec.unigramTerms.filter((t) => t.inCorpus);
+      const inCorpBis = qSpec.bigramTerms.filter((t) => t.inCorpus);
+      const totUIdf = inCorpUnis.reduce((s, t) => s + t.idf, 0) || 1;
+      const totBIdf = inCorpBis.reduce((s, t) => s + t.idf, 0) || 1;
+      const poolU = candStats.slice(0, 18);
+      const usedU = new Set();
+      for (let step = 0; step < 3 && poolU.length > step; step += 1) {
+        let bestIdxU = -1;
+        let bestGainU = -1;
+        for (let j = 0; j < poolU.length; j += 1) {
+          if (usedU.has(j)) continue;
+          const st = poolU[j];
+          if (step === 0) {
+            bestIdxU = j;
+            break;
           }
-          if (bestIdxU === -1) break;
-          usedU.add(bestIdxU);
-          for (const u of poolU[bestIdxU].matchedUnigrams) covUni.add(u);
-          for (const m of poolU[bestIdxU].matchedTerms) covTerm.add(m);
+          let gainU = 0;
+          for (const t of inCorpUnis) {
+            if (!covUni.has(t.term) && st.matchedUnigrams.has(t.term)) gainU += t.idf;
+          }
+          for (const bt of inCorpBis) {
+            if (!covTerm.has(bt.term) && st.matchedTerms.has(bt.term)) gainU += bt.idf * 1.3;
+          }
+          if (gainU > bestGainU) {
+            bestGainU = gainU;
+            bestIdxU = j;
+          }
         }
-        const union3Idf = inCorpUnis.filter((t) => covUni.has(t.term)).reduce((s, t) => s + t.idf, 0) / totUIdf;
-        const union3Bigram = inCorpBis.length > 0
-          ? inCorpBis.filter((t) => covTerm.has(t.term)).reduce((s, t) => s + t.idf, 0) / totBIdf
-          : 0;
-        if (union3Idf >= 0.60 && union3Bigram >= 0.22 && bestBigramCov >= 0.16) {
-          hasMultiDocUnionSupport = true;
-        }
+        if (bestIdxU === -1) break;
+        usedU.add(bestIdxU);
+        for (const u of poolU[bestIdxU].matchedUnigrams) covUni.add(u);
+        for (const m of poolU[bestIdxU].matchedTerms) covTerm.add(m);
+      }
+      const union3Idf = inCorpUnis.filter((t) => covUni.has(t.term)).reduce((s, t) => s + t.idf, 0) / totUIdf;
+      const union3Bigram = inCorpBis.length > 0
+        ? inCorpBis.filter((t) => covTerm.has(t.term)).reduce((s, t) => s + t.idf, 0) / totBIdf
+        : 0;
+      if (union3Idf >= 0.60 && union3Bigram >= 0.22 && bestBigramCov >= 0.16) {
+        hasMultiDocUnionSupport = true;
       }
     }
+  }
+
+  if ((!hasHardAnchor && qInfo.expandedGroups.length === 0 && bm25.N >= 50) || isOosScope) {
     const isOosStat =
       qInfo.expandedGroups.length === 0
       && !hasStrongEntityAnchor
@@ -5470,6 +5495,43 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
         || onlyInternalBoMayMatch);
 
     if (isOosStat || isOosScope) {
+      const coNeoNghiepVuXnkRoRang =
+        bestBm25Raw >= 48
+        || /\b(?:thue|to\s+khai|hai\s+quan|kiem\s+tra\s+chuyen\s+nganh|ktcn|kiem\s+dich|giay\s+phep|xuat\s+xu|c\/o|tri\s+gia|gia\s+cong|sxxk|dncx|kcx|ngoai\s+quan|sau\s+thong\s+quan|ktstq|chong\s+ban\s+pha\s+gia|tu\s+ve|chong\s+tro\s+cap|hoa\s+chat|tien\s+chat|nhan\s+phu|nhan\s+hang\s+hoa|han\s+ngach|xu\s+phat|vi\s+pham\s+hanh\s+chinh)\b/.test(qInfo.norm);
+      const laChuDeThieuTrongKhoXnk = Boolean(
+        isOosStat && !isOosScope && coNeoMienXnk && !laChuDeDanSuNoiDia && coNeoNghiepVuXnkRoRang,
+      );
+      if (laChuDeThieuTrongKhoXnk) {
+        const nhanChuDe = chuDeThieuLabel || String(cauHoi || '').slice(0, 80);
+        return {
+          cau_hoi: String(cauHoi || ''),
+          nhanh: nhanh || null,
+          chuyen_huong: null,
+          ngoai_pham_vi: false,
+          tong: 0,
+          ket_qua: [],
+          sap_co_hieu_luc: [],
+          trang_wiki_lien_quan: [],
+          dieu_khoan_nguon_a: [],
+          dieu_khoan_tom_tat_nhap: [],
+          van_ban_lien_quan: [],
+          canh_bao: [
+            `Kho chưa có văn bản về chủ đề "${nhanChuDe}" — cần tra nguồn bậc A và bổ sung vào sổ đăng ký.`,
+          ],
+          do_tin_cay_tra_loi: 'KHONG_TIM_THAY',
+          pham_vi_du_lieu: PHAM_VI_DU_LIEU_PLHQ,
+          goi_y_du_phong: {
+            can_tra_nguon_truc_tiep: true,
+            cong_cu_de_xuat: 'tim_van_ban_lop_2',
+            can_mo_the_bo_sung_so: true,
+            chu_de_thieu: nhanChuDe,
+            url_nguon_bac_a_goi_y: [],
+            ly_do: `Kho chưa có văn bản về chủ đề "${nhanChuDe}" — mở thẻ [BỔ SUNG SỔ] và chuyển sang tim_van_ban lớp (ii) tìm nguồn .gov.vn.`,
+          },
+          ghi_nguon: GHI_NGUON_CC_BY,
+          mien_tru: MIEN_TRU_PHAP_LY,
+        };
+      }
       return {
         cau_hoi: String(cauHoi || ''),
         nhanh: nhanh || null,
@@ -5882,11 +5944,30 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
     return d && !kiemVanBanChuaCoToanVan(d, store);
   });
   const coHieuLucHienHanh = vanBanLienQuan.some((v) => v.tinh_trang !== 'HET_HIEU_LUC');
+  const daDuPhuDaVanBanXnk = Boolean(
+    oovHighIdfCount === 0
+    && !missedAccOov
+    && coNeoMienXnk
+    && maxWikiScore >= 140
+    && maxDkScore >= 250
+    && bestIdfCov >= 0.45,
+  );
+  const thieuTuKhoaHoacLechChuDe = Boolean(
+    bm25.N >= 50
+    && !coPinnedCoTriThuc
+    && !hasStrongEntityAnchor
+    && (
+      oovHighIdfCount >= 1
+      || (bestBigramCov < 0.25 && !hasMultiDocUnionSupport && !daDuPhuDaVanBanXnk)
+    ),
+  );
 
   let doTinCay = 'KHONG_TIM_THAY';
   if (soHieuThieuTrongSo.length > 0 && soHieuHits.length === 0) {
     doTinCay = 'KHONG_TIM_THAY';
   } else if (coPinnedThieuToanVan && !coPinnedCoTriThuc) {
+    doTinCay = (wikiKetQua.length > 0 || topDieuKhoan.length > 0 || topDieuKhoanNhap.length > 0) ? 'TRUNG_BINH' : 'THAP';
+  } else if (thieuTuKhoaHoacLechChuDe) {
     doTinCay = (wikiKetQua.length > 0 || topDieuKhoan.length > 0 || topDieuKhoanNhap.length > 0) ? 'TRUNG_BINH' : 'THAP';
   } else if (maxWikiScore >= 110 || maxDkScore >= 100 || (coPinnedCoTriThuc && (wikiKetQua.length > 0 || topDieuKhoan.length > 0))) {
     doTinCay = 'CAO';
@@ -5905,17 +5986,24 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
     if (urlsBacAGoiY.length >= 5) break;
   }
 
-  const canDuPhong = doTinCay === 'THAP' || doTinCay === 'KHONG_TIM_THAY' || coPinnedThieuToanVan;
+  const canDuPhong = doTinCay === 'THAP' || doTinCay === 'KHONG_TIM_THAY' || coPinnedThieuToanVan || thieuTuKhoaHoacLechChuDe;
+  if (thieuTuKhoaHoacLechChuDe && chuDeThieuLabel && (doTinCay === 'THAP' || doTinCay === 'KHONG_TIM_THAY')) {
+    const msg = `Kho chưa có văn bản khớp trực tiếp về chủ đề "${chuDeThieuLabel}" — độ tin cậy ${doTinCay}.`;
+    if (!canhBaoList.includes(msg)) canhBaoList.push(msg);
+  }
   const goiYDuPhong = canDuPhong
     ? {
         can_tra_nguon_truc_tiep: true,
         cong_cu_de_xuat: 'tim_van_ban_lop_2',
-        can_mo_the_bo_sung_so: doTinCay === 'KHONG_TIM_THAY' || soHieuThieuTrongSo.length > 0 || coPinnedThieuToanVan,
+        can_mo_the_bo_sung_so: doTinCay === 'KHONG_TIM_THAY' || soHieuThieuTrongSo.length > 0 || coPinnedThieuToanVan || thieuTuKhoaHoacLechChuDe,
+        ...(thieuTuKhoaHoacLechChuDe && chuDeThieuLabel ? { chu_de_thieu: chuDeThieuLabel } : {}),
         url_nguon_bac_a_goi_y: urlsBacAGoiY,
         ly_do:
           doTinCay === 'KHONG_TIM_THAY'
             ? 'Không tìm thấy văn bản/điều khoản khớp trong kho oz-wiki-plhq — chuyển sang tim_van_ban lớp (ii) tìm nguồn .gov.vn và mở thẻ [BỔ SUNG SỔ], tuyệt đối không suy diễn.'
-            : 'Văn bản đã nhận diện trong sổ nhưng chưa đủ điều khoản/wiki chi tiết (hoặc độ khớp thấp) — cần tra trực tiếp URL nguồn bậc A qua tim_van_ban lớp (ii).',
+            : (thieuTuKhoaHoacLechChuDe && chuDeThieuLabel
+                ? `Câu hỏi có từ khóa chuyên biệt chưa phủ đủ trong kho ("${chuDeThieuLabel}") — cần tra trực tiếp nguồn bậc A qua tim_van_ban lớp (ii) và cân nhắc [BỔ SUNG SỔ].`
+                : 'Văn bản đã nhận diện trong sổ nhưng chưa đủ điều khoản/wiki chi tiết (hoặc độ khớp thấp) — cần tra trực tiếp URL nguồn bậc A qua tim_van_ban lớp (ii).'),
       }
     : null;
 

@@ -25,6 +25,62 @@ export const TEP_HANG_THAT = join('nhu-cau', 'hang-that.json');
 // nội dung và hiệu lực văn bản là việc của kho này (CEO OZ 12/10/2026). tools/diem-mu.mjs sinh việc BIEU_THUE_*.
 export const URL_VAN_BAN_BIEU_THUE = 'https://raw.githubusercontent.com/ozvietnam/hs-code-api/main/data/bieu-thue/van-ban-bieu-thue.json';
 export const TEP_VAN_BAN_BIEU_THUE = join('nhu-cau', 'bieu-thue-van-ban.json');
+export const TEP_CHU_DE_THIEU = join('nhu-cau', 'chu-de-thieu.json');
+
+/** Chuẩn hóa & rút gọn danh sách chủ đề thiếu từ Cổng MCP / phản hồi khách để tools/diem-mu.mjs phát CHU_DE_KHACH_HOI_CHUA_CO. */
+export function rutGonChuDeThieu(d, nguon = null) {
+  const rawList = Array.isArray(d)
+    ? d
+    : (Array.isArray(d?.chuDe) ? d.chuDe : (Array.isArray(d?.chu_de_thieu) ? d.chu_de_thieu : (Array.isArray(d?.topics) ? d.topics : null)));
+  if (!rawList) throw new Error('dữ liệu chủ đề thiếu không có danh sách chuDe[]/chu_de_thieu[]');
+  const byKey = new Map();
+  for (const item of rawList) {
+    if (!item || typeof item !== 'object') continue;
+    const chuDe = String(item.chu_de ?? item.chuDe ?? item.topic ?? item.ten ?? '').replace(/\s+/g, ' ').trim();
+    const rawKw = item.tu_khoa ?? item.tuKhoa ?? item.keywords ?? [];
+    const kwList = (Array.isArray(rawKw) ? rawKw : String(rawKw).split(/[,;|]/))
+      .map((k) => String(k || '').replace(/\s+/g, ' ').trim())
+      .filter(Boolean);
+    const uniqueKw = [];
+    const seenKw = new Set();
+    for (const k of kwList) {
+      const norm = k.toLowerCase();
+      if (!seenKw.has(norm)) {
+        seenKw.add(norm);
+        uniqueKw.push(k.slice(0, 80));
+      }
+    }
+    if (!chuDe && !uniqueKw.length) continue;
+    const finalChuDe = (chuDe || uniqueKw.join(', ')).slice(0, 140);
+    const cauHoiMau = String(item.cau_hoi_mau ?? item.cauHoiMau ?? item.sample_question ?? item.cau_hoi ?? '')
+      .replace(/\s+/g, ' ')
+      .trim()
+      .slice(0, 240);
+    const soLuot = Math.max(1, Number(item.so_luot ?? item.soLuot ?? item.count ?? item.luot ?? 1) || 1);
+    const key = finalChuDe.toLowerCase();
+    const cur = byKey.get(key);
+    if (cur) {
+      cur.so_luot += soLuot;
+      for (const k of uniqueKw) {
+        if (!cur.tu_khoa.some((x) => x.toLowerCase() === k.toLowerCase())) cur.tu_khoa.push(k);
+      }
+      if (!cur.cau_hoi_mau && cauHoiMau) cur.cau_hoi_mau = cauHoiMau;
+    } else {
+      byKey.set(key, {
+        chu_de: finalChuDe,
+        tu_khoa: uniqueKw.slice(0, 10),
+        cau_hoi_mau: cauHoiMau || null,
+        so_luot: soLuot,
+      });
+    }
+  }
+  return {
+    _comment: 'Chụp danh sách chủ đề thiếu bằng node tools/nhu-cau.mjs — KHÔNG sửa tay. tools/diem-mu.mjs đọc tệp này.',
+    nguon: nguon || d?.nguon || null,
+    ngay: String(d?.ngay || d?.generatedAt || '').slice(0, 10) || null,
+    chuDe: [...byKey.values()].sort((a, b) => b.so_luot - a.so_luot),
+  };
+}
 
 /** Giữ phần kho cần từ danh sách văn bản biểu thuế: không chép tình trạng do hs-code-api đối chiếu (sổ tự đối chiếu lại). */
 export function rutGonVanBanBieuThue(d, nguon = URL_VAN_BAN_BIEU_THUE) {
@@ -137,5 +193,17 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     }
   } catch (e) {
     console.warn(`::warning::Không cập nhật được biểu thuế (${e.message}) — giữ ${TEP_BIEU_THUE} cũ`);
+  }
+
+  const m = process.argv.indexOf('--chu-de');
+  const fromCd = m >= 0 ? process.argv[m + 1] : null;
+  if (fromCd) {
+    try {
+      const cd = rutGonChuDeThieu(JSON.parse(readFileSync(fromCd, 'utf8')), fromCd);
+      writeFileSync(join(ROOT, TEP_CHU_DE_THIEU), JSON.stringify(cd, null, 1) + '\n');
+      console.log(`${cd.chuDe.length} chủ đề thiếu → ${TEP_CHU_DE_THIEU}`);
+    } catch (e) {
+      console.warn(`::warning::Không cập nhật được chủ đề thiếu (${e.message}) — giữ ${TEP_CHU_DE_THIEU} cũ`);
+    }
   }
 }
