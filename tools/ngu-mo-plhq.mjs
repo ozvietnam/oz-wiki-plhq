@@ -29,7 +29,7 @@ export function xuatMarkdownBaoCaoNguMo(kqTatDinh, kqKhoDream) {
     `- **Thời gian chạy tất định (` + '`0 token LLM`' + `):** \`${kqTatDinh.thoi_gian_ms}ms\``,
     `- **Điểm neo điều khoản kiểm vân tay SHA-256:** \`${kqTatDinh.kiem_van_tay.tong_diem_kiem}\` (lệch vân tay: \`${kqTatDinh.kiem_van_tay.so_lech_van_tay}\`, cảnh báo biến động điều: \`${kqTatDinh.kiem_van_tay.so_canh_bao_bien_dong}\`)`,
     `- **Văn bản nguồn A có sửa đổi/bãi bỏ chờ bóc cạnh cấp điều:** \`${kqTatDinh.thieu_sua_doi_dieu.tong}\``,
-    `- **Văn bản còn hiệu lực chưa có hồ sơ Wiki:** \`${kqTatDinh.van_ban_mo_coi.tong_con_hieu_luc_chua_co_wiki}\` (\`${kqTatDinh.van_ban_mo_coi.so_nhanh_uu_tien_co_nguon_a}\` nhánh ưu tiên có nguồn A / danh mục HS)`,
+    `- **Văn bản còn hiệu lực chưa có hồ sơ Wiki:** \`${kqTatDinh.van_ban_mo_coi.tong_con_hieu_luc_chua_co_wiki}\` (\`${kqTatDinh.van_ban_mo_coi.so_nhanh_uu_tien_co_nguon_a}\` nhánh ưu tiên có nguồn A / danh mục HS; gồm \`${kqTatDinh.van_ban_mo_coi.tong_quy_pham_chua_co_wiki}\` quy phạm/hướng dẫn — \`${kqTatDinh.van_ban_mo_coi.tong_quy_pham_co_nguon_a}\` có điều khoản A, đã Dream \`${kqTatDinh.van_ban_mo_coi.da_co_dream_pha_2}\`, còn \`${kqTatDinh.van_ban_mo_coi.con_lai_pha_2}\` — và \`${kqTatDinh.van_ban_mo_coi.tong_tb_tchq_chua_co_wiki}\` TB-TCHQ)`,
     `- **Khu cách ly đề xuất Dream (\`data/dream-de-xuat/\`):** \`${kqKhoDream.soTep}\` tệp (lỗi cổng kiểm byte/PROV-O: \`${kqKhoDream.loi.length}\`)`,
     '',
   ];

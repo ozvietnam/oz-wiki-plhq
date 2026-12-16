@@ -1,5 +1,5 @@
 // Kiểm thử đơn vị & tích hợp cho Chặng 4 — Quy trình "Dream Data" Ngủ mơ an toàn (`ngu-mo-plhq@1`).
-import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import yaml from 'js-yaml';
@@ -329,6 +329,111 @@ try {
       resSameFam.that_bai.some((x) => x.ly_do.startsWith('TRUNG_HO_MO_HINH'))
       && resHsForbidden.tu_choi.some((x) => x.ly_do === 'VI_PHAM_RANH_GIOI_HS_CODE_API'),
       JSON.stringify({ resSameFam: resSameFam.that_bai, resHsForbidden: resHsForbidden.tu_choi }));
+
+    // 14. Chế độ Ollama native (--viet-url / --soat-url không cần API key), 429 retry, --ket-qua & --xuat-vao (0 trùng id)
+    const tmpOl = mkdtempSync(join(tmpdir(), 'ngu-mo-ollama-'));
+    try {
+      mkdirSync(join(tmpOl, 'registry', 'van-ban'), { recursive: true });
+      mkdirSync(join(tmpOl, 'data', 'dieu-khoan-day-du'), { recursive: true });
+      mkdirSync(join(tmpOl, 'wiki', 'concepts'), { recursive: true });
+      mkdirSync(join(tmpOl, 'wiki', 'sources'), { recursive: true });
+      writeFileSync(join(tmpOl, 'registry', 'co-quan.yaml'), '- ma: BTC\n  ten: Bộ Tài chính\n', 'utf8');
+      writeFileSync(join(tmpOl, 'registry', 'nguon-uy-tin.yaml'), 'A:\n  - ten_mien: congbao.chinhphu.vn\n', 'utf8');
+      writeFileSync(join(tmpOl, 'registry', 'cay-xnk.yaml'), '- id: hai-quan\n  ten: Hải quan\n  con:\n    - id: thu-tuc\n      ten: Thủ tục\n', 'utf8');
+      writeFileSync(
+        join(tmpOl, 'registry', 'van-ban', '88-2026-tt-btc.yaml'),
+        'so_hieu: "88/2026/TT-BTC"\nloai: THONG_TU\nten: "Quy trình khai điện tử"\nco_quan: BTC\nngay_ban_hanh: "2026-08-01"\ntinh_trang: CON_HIEU_LUC\nnhanh:\n  - hai-quan/thu-tuc\nnguon:\n  - url: https://congbao.chinhphu.vn/88-2026.pdf\nxac_minh:\n  muc: NGUON_A\n',
+        'utf8',
+      );
+      const cl88 = 'Điều 1. Người khai hải quan thực hiện khai điện tử trước khi hàng hóa đến cửa khẩu nhập theo quy định hiện hành.';
+      writeFileSync(
+        join(tmpOl, 'data', 'dieu-khoan-day-du', '88-2026-tt-btc.dieu.jsonl'),
+        `${JSON.stringify({ dieu: 1, khoan: null, diem: null, noi_dung: cl88 })}\n`,
+        'utf8',
+      );
+      const kqOlPath = join(tmpOl, 'batch-kq.jsonl');
+      const vaoOlPath = join(tmpOl, 'batch-vao.jsonl');
+      writeFileSync(kqOlPath, '{"id":"dream:da-xong-truoc"}\n{"id":"half-line', 'utf8');
+
+      let ollamaCalls = 0;
+      let saw429 = false;
+      const mockOllamaFetch = async (url, init) => {
+        ollamaCalls += 1;
+        const body = JSON.parse(init.body);
+        if (url.startsWith('http://127.0.0.1:11439/api/chat')) {
+          if (!saw429) {
+            saw429 = true;
+            return new Response(JSON.stringify({ error: 'busy' }), {
+              status: 429,
+              headers: { 'Retry-After': '0' },
+            });
+          }
+          return new Response(JSON.stringify({
+            model: 'gemma4:31b',
+            message: {
+              content: JSON.stringify({
+                loai_de_xuat: 'HO_SO_WIKI_MOI',
+                tom_tat_de_xuat: 'Quy định người khai hải quan thực hiện khai điện tử trước khi hàng đến cửa khẩu nhập.',
+                trich_dan: [{ id_dieu: 'vb:88-2026-tt-btc:d:1', trich_nguyen_van: cl88 }],
+              }),
+            },
+          }), { status: 200 });
+        }
+        if (url.startsWith('http://127.0.0.1:11435/api/chat') && body.model === 'qwen3.5:9b') {
+          return new Response(JSON.stringify({
+            model: 'qwen3.5:9b',
+            message: { content: JSON.stringify({ ket_qua_soat_cheo: 'DAT', nhan_xet_soat_cheo: 'Đạt.' }) },
+          }), { status: 200 });
+        }
+        throw new Error(`Unexpected endpoint: ${url}`);
+      };
+
+      const rOl1 = await chayNguMoPha2({
+        root: tmpOl,
+        limit: 0,
+        vietUrl: 'http://127.0.0.1:11439',
+        soatUrl: 'http://127.0.0.1:11435',
+        modelViet: 'gemma4:31b',
+        modelSoat: 'qwen3.5:9b',
+        ketQuaPath: kqOlPath,
+        xuatVaoPath: vaoOlPath,
+        today: '2026-12-16',
+        fetchImpl: mockOllamaFetch,
+      });
+      const rOl2 = await chayNguMoPha2({
+        root: tmpOl,
+        limit: 0,
+        vietUrl: 'http://127.0.0.1:11439',
+        soatUrl: 'http://127.0.0.1:11435',
+        modelViet: 'gemma4:31b',
+        modelSoat: 'qwen3.5:9b',
+        ketQuaPath: kqOlPath,
+        xuatVaoPath: vaoOlPath,
+        today: '2026-12-16',
+        fetchImpl: async () => { throw new Error('Không được gọi lại khi id đã nằm trong ket-qua.jsonl'); },
+      });
+      const kqLines = readFileSync(kqOlPath, 'utf8').trim().split('\n');
+      const validIds = [];
+      for (const line of kqLines) {
+        try { const o = JSON.parse(line); if (o?.id) validIds.push(o.id); } catch {}
+      }
+      const tdOl = chayNguMoTatDinh(napSo(tmpOl), tmpOl, '2026-12-16');
+      check('14. chayNguMoPha2 chạy Ollama native (gemma4:31b -> qwen3.5:9b), 429 Retry-After, --ket-qua & --xuat-vao 0 trùng',
+        saw429
+        && rOl1.da_luu.length === 1
+        && rOl1.da_luu[0].model_viet === 'gemma4:31b'
+        && rOl1.da_luu[0].model_soat === 'qwen3.5:9b'
+        && existsSync(vaoOlPath)
+        && validIds.includes('dream:88-2026-tt-btc')
+        && new Set(validIds).size === validIds.length
+        && rOl2.thong_ke.ung_vien === 0
+        && tdOl.van_ban_mo_coi.tong_quy_pham_chua_co_wiki === 1
+        && tdOl.van_ban_mo_coi.da_co_dream_pha_2 === 1
+        && tdOl.van_ban_mo_coi.con_lai_pha_2 === 0,
+        JSON.stringify({ rOl1, rOl2, validIds, tdOl: tdOl.van_ban_mo_coi }));
+    } finally {
+      rmSync(tmpOl, { recursive: true, force: true });
+    }
   } finally {
     rmSync(tmpP2, { recursive: true, force: true });
   }

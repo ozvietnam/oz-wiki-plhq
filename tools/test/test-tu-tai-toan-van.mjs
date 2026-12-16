@@ -973,6 +973,51 @@ try {
         && resWithFlag.can_tai_toan_van.some((x) => x.slug === '91-2015-tt-btc'),
       JSON.stringify({ napCalledFor, tk: resDefault.thong_ke, boQua: resDefault.bo_qua_can_thu_cong, daXuLy: resDefault.da_xu_ly }),
     );
+
+    // 6. Điểm dừng JSONL (--ket-qua & --xuat-vao) cho chạy tiếp không trùng lặp trên gpu-viec
+    const kqPath = join(tmpA3, 'tu-tai-ket-qua.jsonl');
+    const vaoPath = join(tmpA3, 'tu-tai-vao.jsonl');
+    writeFileSync(kqPath, `${JSON.stringify({ id: 'vb:90-2015-tt-btc', slug: '90-2015-tt-btc' })}\n{"id":"vb:dang-do`, 'utf8');
+    const resKq = await chayTuTaiToanVan({
+      root: tmpA3,
+      limit: 10,
+      ketQuaPath: kqPath,
+      xuatVaoPath: vaoPath,
+      choPhepTaiHetHieuLuc: true,
+      _chayNap: async ({ file, root }) => {
+        const dir = join(root, 'raw/download/datafiles.chinhphu.vn');
+        mkdirSync(dir, { recursive: true });
+        writeFileSync(join(dir, '91-2015-tt-btc.txt'), 'Điều 1. Quy định chung văn bản 91/2015/TT-BTC về thủ tục.\nĐiều 2. Hiệu lực thi hành từ ngày 01 tháng 01 năm 2016.', 'utf8');
+        const abs = join(root, file);
+        const obj = yaml.load(readFileSync(abs, 'utf8'), { schema: yaml.CORE_SCHEMA });
+        obj.toan_van = 'raw/download/datafiles.chinhphu.vn/91-2015-tt-btc.txt';
+        writeFileSync(abs, yaml.dump(obj, { lineWidth: -1 }), 'utf8');
+      },
+      _kiemTraDieuKhoan: async () => ({ ok: true, loi: [] }),
+      _kiemTraRegistry: async () => ({ loi: [] }),
+    });
+    const kqLines = readFileSync(kqPath, 'utf8').trim().split('\n').filter(Boolean);
+    const validIds = [];
+    for (const l of kqLines) {
+      try { const o = JSON.parse(l); if (o?.id) validIds.push(o.id); } catch {}
+    }
+    const resKqSecond = await chayTuTaiToanVan({
+      root: tmpA3,
+      limit: 10,
+      ketQuaPath: kqPath,
+      choPhepTaiHetHieuLuc: true,
+      _chayNap: async () => { throw new Error('Không được chạy lại văn bản đã ghi ket-qua.jsonl'); },
+    });
+    t(
+      'Điểm dừng JSONL (--ket-qua): bỏ qua mục đã xong, chịu dòng viết dở, 0 trùng id khi chạy tiếp',
+      resKq.da_xu_ly.length === 1
+        && resKq.da_xu_ly[0].slug === '91-2015-tt-btc'
+        && existsSync(vaoPath)
+        && validIds.includes('vb:91-2015-tt-btc')
+        && new Set(validIds).size === validIds.length
+        && resKqSecond.da_xu_ly.length === 0,
+      JSON.stringify({ kq1: resKq.da_xu_ly, boQua: resKq.bo_qua_can_thu_cong, thatBai: resKq.that_bai, kq2: resKqSecond.da_xu_ly, validIds }),
+    );
   }
 } finally {
   for (const d of tmpDirs) rmSync(d, { recursive: true, force: true });

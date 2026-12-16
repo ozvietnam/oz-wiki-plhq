@@ -16,6 +16,7 @@ import { dungXuatXuFta } from './xuat-xu-fta.mjs';
 import { dungPhongVeThuongMai } from './phong-ve-thuong-mai.mjs';
 import { dungWikiDist } from './wiki-dist.mjs';
 import { idDieuKhoan, LOP_DU_LIEU, tinhVanTay } from './van-tay.mjs';
+import { laTbTchq } from '../trich-dieu-khoan.mjs';
 
 export const CHUAN_NGU_MO = 'ngu-mo-plhq@1';
 export const CHUAN_NGU_MO_V2 = 'ngu-mo-plhq@2';
@@ -254,9 +255,20 @@ export function chayNguMoTatDinh(so, root = ROOT, today = homNay(), bundles = {}
     }
   }
 
+  const dreamDir = join(root, 'data', 'dream-de-xuat');
+  const dreamSlugs = new Set(
+    existsSync(dreamDir)
+      ? readdirSync(dreamDir).filter((f) => f.endsWith('.dream.json')).map((f) => f.replace(/\.dream\.json$/, ''))
+      : [],
+  );
+
   const thieuSuaDoiDieu = [];
   const cumMoCoiTheoNhanh = new Map();
   let tongVanBanMoCoiConHl = 0;
+  let tongTbTchqMoCoiConHl = 0;
+  let tongQuyPhamMoCoiConHl = 0;
+  let tongQuyPhamCoNguonA = 0;
+  let daCoDreamPha2 = 0;
 
   for (const d of so.vanBan || []) {
     const k = khoa(d.so_hieu);
@@ -272,8 +284,18 @@ export function chayNguMoTatDinh(so, root = ROOT, today = homNay(), bundles = {}
 
     if (d.tinh_trang === 'CON_HIEU_LUC' && !wikiMentionedKhoa.has(k)) {
       tongVanBanMoCoiConHl += 1;
-      // Ưu tiên cao cho văn bản nguồn A đã có điều khoản nguyên văn hoặc có bảng danh_muc_hs
+      const isTb = laTbTchq(d) || (d.loai === 'THONG_BAO' && /TB-(?:TCHQ|CHQ)/i.test(String(d.so_hieu || '')));
       const coDieuNguonA = dkSlugs.has(d._slug);
+      if (isTb) {
+        tongTbTchqMoCoiConHl += 1;
+      } else {
+        tongQuyPhamMoCoiConHl += 1;
+        if (coDieuNguonA) {
+          tongQuyPhamCoNguonA += 1;
+          if (dreamSlugs.has(d._slug)) daCoDreamPha2 += 1;
+        }
+      }
+      // Ưu tiên cao cho văn bản nguồn A đã có điều khoản nguyên văn hoặc có bảng danh_muc_hs
       const coDanhMucHs = Boolean(d.danh_muc_hs);
       if (coDieuNguonA || coDanhMucHs) {
         const nhanhChinh = (d.nhanh && d.nhanh[0]) ? d.nhanh[0] : 'chua-phan-loai';
@@ -313,6 +335,11 @@ export function chayNguMoTatDinh(so, root = ROOT, today = homNay(), bundles = {}
     },
     van_ban_mo_coi: {
       tong_con_hieu_luc_chua_co_wiki: tongVanBanMoCoiConHl,
+      tong_tb_tchq_chua_co_wiki: tongTbTchqMoCoiConHl,
+      tong_quy_pham_chua_co_wiki: tongQuyPhamMoCoiConHl,
+      tong_quy_pham_co_nguon_a: tongQuyPhamCoNguonA,
+      da_co_dream_pha_2: daCoDreamPha2,
+      con_lai_pha_2: Math.max(0, tongQuyPhamCoNguonA - daCoDreamPha2),
       so_nhanh_uu_tien_co_nguon_a: goiViecTongHop.length,
       goi_viec_tong_hop: goiViecTongHop.slice(0, 20),
     },
