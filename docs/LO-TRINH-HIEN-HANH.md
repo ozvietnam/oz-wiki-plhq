@@ -28,7 +28,7 @@
 
 ### Mũi 3 — Dọn kho `raw/` & `dist/` (`C1–C2`)
 - **C1 (Tách nhị phân `raw/`):** Đề xuất phương án đưa **3.836** tệp PDF/OCR (`~3,1 GB`) ra kho tệp ngoài Git, trong sổ giữ `SHA-256` và đường dẫn truy xuất (chỉ thực hiện viết lại lịch sử khi có phê duyệt riêng).
-- **C2 (Giảm phình lịch sử từ `dist/`):** Chuyển **17+1** tệp `dist/` (`~125 MB`) sang cơ chế dựng sạch tại CI và GitHub Release (`bao-hs-code-api.yml`) thay vì commit lặp lại sau mỗi PR.
+- **C2 (Giảm phình lịch sử từ `dist/` — ĐÃ XONG):** Chuyển **17+1** tệp `dist/` (`~125 MB`) sang `.gitignore` + dựng sạch tại CI và phát hành qua GitHub Release (`bao-hs-code-api.yml`, `releases/latest/download/`), ngừng commit `dist/` lên `main` sau khi `hs-code-api #3164` & `ozplugin` xác nhận sẵn sàng.
 
 ### Mũi 4 — Tự động hoá vận hành, Trạm IP Việt Nam & Sạch tài liệu (`C3–C5`)
 - **C3 (Sửa lỗi đỏ giả Radar `#1125` & Trạm IP Việt Nam):** Phản ánh trung thực `da_xu_ly` từ `nap-stub-radar.mjs` (`--nap-json` / `da_xu_ly_thuc_te`), phân tách cảnh báo trạm nhạy IP nước ngoài (`pvtm`, `customs`) khi các trạm chính (`>= 3` trạm) hoạt động bình thường và đã xử lý hết mục mới; bổ sung công cụ chạy trạm IP Việt Nam [`tools/chay-radar-tram-nha.mjs`](../tools/chay-radar-tram-nha.mjs) (chế độ an toàn, không vượt CAPTCHA) và chặn lặp 3 thẻ `[miss]` thiếu nguồn A công khai trong [`data/radar-bo-qua.json`](../data/radar-bo-qua.json).

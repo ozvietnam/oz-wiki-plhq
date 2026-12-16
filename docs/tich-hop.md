@@ -4,11 +4,11 @@ Kho này xuất bộ dữ liệu máy `dist/` (phiên bản lược đồ `1.10.
 
 > Ranh giới dữ liệu giữa `oz-wiki-plhq`, `hs-code-api` và Cổng MCP (`ozplugin`): xem **[SO-DO-HE-THONG.md](SO-DO-HE-THONG.md)**, lộ trình hiện hành tại **[LO-TRINH-HIEN-HANH.md](LO-TRINH-HIEN-HANH.md)** (lưu trữ tầm nhìn Wave 30–33 tại **[luu-tru/TAM-NHIN-VA-KE-HOACH-HE-SINH-THAI.md](luu-tru/TAM-NHIN-VA-KE-HOACH-HE-SINH-THAI.md)**) và **mẫu tích hợp copy-paste chuẩn `1.10.0` / `lop-kho@1` / `ktstq-aeo@1` / `hs-2028-migration@1` / `ho-so-tuan-thu@1` / `bang-thay-doi@1` cho `sync-plhq.mjs`, webhook CloudEvents & repo XNK mới** tại **[mau-tich-hop-he-sinh-thai.md](mau-tich-hop-he-sinh-thai.md)**. Kho này **không** xuất `chu-giai-chuong.json` hay `chu-giai-hs.json` ra `dist/` (GIR và chú giải HS thuộc `hs-code-api`).
 
-URL ổn định trên nhánh `main`: `https://raw.githubusercontent.com/ozvietnam/oz-wiki-plhq/main/dist/registry.json` (tương tự cho các tệp `dist/*.json` khác — bot dựng lại ngay sau mỗi lần gộp).
+> Kể từ mốc **C2 (`#1164`)**, bộ `dist/` không còn được `kb-bot` commit lên nhánh `main` để tránh phình lịch sử git (`125 MB`/lượt); ứng dụng ngoài tải bản chụp sạch từ **GitHub Releases** (`releases/latest/download/` hoặc URL gắn thẻ bất biến). Muốn dựng lại tại máy cho MCP hoặc tra cứu cục bộ, chạy `npm run dung`.
 
 ## Phát hành ổn định (bản chụp gắn thẻ)
 
-Ngoài URL `main`, mỗi lần **bất kỳ** tệp nào trong các tệp nội dung lõi của gói `dist/` **đổi** so với `HEAD`, workflow `dung-lai-va-bao-hs-code-api` (`.github/workflows/bao-hs-code-api.yml`) tạo một GitHub Release gắn thẻ `dist-YYYY-MM-DD` (hậu tố `.N` nếu trùng ngày), đính kèm đủ bộ **17 tệp dữ liệu máy** (`1.10.0`, do `npm run dung` xuất đồng bộ) cùng **`dist/manifest.json`** (tổng cộng `18` tệp JSON) và bản băm `SHA256SUMS`:
+Mỗi lần **bất kỳ** tệp nào trong các tệp nội dung lõi của gói `dist/` **đổi SHA-256** so với bản phát hành gần nhất, workflow `dung-lai-va-bao-hs-code-api` (`.github/workflows/bao-hs-code-api.yml`) dựng mới ở CI (`tools/dung.mjs --prev-dist`), kiểm toàn vẹn đủ `manifest.json` + `registry.json` rồi tạo một GitHub Release gắn thẻ `dist-YYYY-MM-DD` (hậu tố `.N` nếu trùng ngày), đính kèm đủ bộ **17 tệp dữ liệu máy** (`1.10.0`, do `npm run dung` xuất đồng bộ) cùng **`dist/manifest.json`** (tổng cộng `18` tệp JSON) và bản băm `SHA256SUMS`:
 
 - `registry.json`
 - `hs-index.json`
@@ -30,13 +30,12 @@ Ngoài URL `main`, mỗi lần **bất kỳ** tệp nào trong các tệp nội 
 - `manifest.json` *(Bản kê `1.10.0`: `chuan_lop_du_lieu: "lop-kho@1"`, `bieu_thue_doi_chieu`, `sha256`, `bytes`, `lop_du_lieu` & `truong_lan` cho đủ 17 tệp dữ liệu — dùng để kiểm toàn vẹn & đồng bộ gia tăng)*
 - `SHA256SUMS`
 
-Ba loại URL, hợp đồng như sau:
+Hai loại URL phát hành qua GitHub Releases:
 
 | URL | Đổi hay không |
 |---|---|
 | `…/releases/download/dist-YYYY-MM-DD[.N]/<tep>.json` | **Bất biến** — bản cũ không bị xoá, quay lại được khi bản mới lỗi |
-| `…/releases/latest/download/<tep>.json` | Đổi trỏ theo **mỗi** lần phát hành — cho bên muốn luôn bản mới nhưng không phụ thuộc `main` |
-| `raw.githubusercontent.com/…/main/dist/<tep>.json` | Luôn khớp nguồn trên `main` — giữ cho bên đang dùng, không xoá |
+| `…/releases/latest/download/<tep>.json` | Đổi trỏ theo **mỗi** lần phát hành — cho `hs-code-api`, `ozplugin` luôn nhận bản mới nhất đã qua kiểm toàn vẹn |
 
 Không tạo release nếu các tệp `dist/*.json` được theo dõi không đổi. Kiểm tải về bằng `SHA256SUMS` đính kèm; kiểm cấu trúc bằng `luoc_do_phien_ban` (so major — xem [Cấu trúc](#cấu-trúc) bên dưới).
 

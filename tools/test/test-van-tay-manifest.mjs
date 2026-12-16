@@ -1,12 +1,13 @@
 // Kiểm thử đơn vị & tích hợp (lược đồ 1.10.0):
 // id chuẩn, vân tay SHA-256, lớp dữ liệu lop-kho@1, bang-thay-doi@1 và dist/manifest.json.
 import { createHash } from 'node:crypto';
-import { mkdtempSync, readFileSync, existsSync, rmSync } from 'node:fs';
+import { mkdtempSync, readFileSync, existsSync, rmSync, unlinkSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { ROOT, LUOC_DO_PHIEN_BAN } from '../lib/registry.mjs';
 import { LOP_DU_LIEU, tinhVanTay, idDieuKhoan, nutBieuHs, idCas } from '../lib/van-tay.mjs';
+import { damBaoDistSanSang, kiemTraDistSanSang } from '../dam-bao-dist.mjs';
 
 let pass = 0;
 let fail = 0;
@@ -198,6 +199,27 @@ try {
     && cs.lop_du_lieu === 'BO_TRO'
     && !existsSync(join(distDir, 'chu-giai-hs.json'))
     && !existsSync(join(distDir, 'chu-giai-chuong.json')));
+
+  // 5. Tích hợp C2 (#1164): tools/dung.mjs --chi-dist + tools/dam-bao-dist.mjs
+  const tmpChi = mkdtempSync(join(tmpdir(), 'kb-c2-dist-'));
+  tmpDirs.push(tmpChi);
+  execFileSync('node', [join(ROOT, 'tools', 'dung.mjs'), '--root', ROOT, '--out', tmpChi, '--chi-dist'], {
+    cwd: ROOT,
+    encoding: 'utf8',
+  });
+  const readyBefore = kiemTraDistSanSang(tmpChi);
+  unlinkSync(join(tmpChi, 'dist', 'ktstq-aeo.json'));
+  const readyWhenMissing = kiemTraDistSanSang(tmpChi);
+  const resDamBao = damBaoDistSanSang({ root: ROOT, outRoot: tmpChi });
+  const readyAfter = kiemTraDistSanSang(tmpChi);
+  t('C2 (#1164): --chi-dist không sinh bao-cao/ & damBaoDistSanSang tự dựng lại khi thiếu tệp dist/',
+    readyBefore === true
+    && !existsSync(join(tmpChi, 'bao-cao', 'cay-van-ban.md'))
+    && !existsSync(join(tmpChi, 'bao-cao', 'quan-he.md'))
+    && readyWhenMissing === false
+    && resDamBao.da_dung_lai === true
+    && readyAfter === true,
+    JSON.stringify({ readyBefore, readyWhenMissing, resDamBao, readyAfter }));
 } finally {
   for (const d of tmpDirs) {
     try { rmSync(d, { recursive: true, force: true }); } catch {}

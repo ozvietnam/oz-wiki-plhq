@@ -11,7 +11,7 @@ Mỗi lần dựng (`npm run dung`) và phát hành GitHub Release `dist-YYYY-MM
 - **URL phát hành ổn định (khuyến nghị cho downstream):**
   - Bất biến theo bản chụp: `https://github.com/ozvietnam/oz-wiki-plhq/releases/download/dist-YYYY-MM-DD/<tep>`
   - Mới nhất đã phát hành: `https://github.com/ozvietnam/oz-wiki-plhq/releases/latest/download/<tep>`
-  - Nhánh `main` (chỉ dùng cho đồng bộ tức thời): `https://raw.githubusercontent.com/ozvietnam/oz-wiki-plhq/main/dist/<tep>`
+  - Dựng cục bộ tại máy: `npm run dung` (từ mốc C2 `#1164`, `dist/` bị `.gitignore` và phát hành qua GitHub Releases, không commit lên `main`)
 - **Quy tắc bắt buộc khi nạp bản chụp:**
   1. Tải `dist/manifest.json` trước, kiểm tra `chuan_lop_du_lieu === "lop-kho@1"` và **major** của `luoc_do_phien_ban` (`"1.10.0"` → chấp nhận `1.x`, **từ chối ngay** nếu khác major `1`).
   2. Đối chiếu `sha256` (64 hex thường) và `bytes` của từng tệp trong `manifest.tep[ten]` trước khi nạp vào kho tiêu thụ.

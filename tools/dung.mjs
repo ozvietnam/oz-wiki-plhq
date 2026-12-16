@@ -152,15 +152,18 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const inRoot = argVal('--root') || ROOT;
   const outRoot = argVal('--out') || inRoot;
   const prevDistDir = argVal('--prev-dist') || join(inRoot, 'dist');
+  const chiDist = process.argv.includes('--chi-dist');
   const prevSnapshot = docBanChupDist(prevDistDir);
   const today = homNay();
   const so = napSo(inRoot);
   mkdirSync(join(outRoot, 'dist'), { recursive: true });
-  mkdirSync(join(outRoot, 'bao-cao'), { recursive: true });
   const regJsonObj = dungJson(so, today);
   writeFileSync(join(outRoot, 'dist', 'registry.json'), JSON.stringify(regJsonObj, null, 2) + '\n');
-  writeFileSync(join(outRoot, 'bao-cao', 'cay-van-ban.md'), veCay(so, today) + '\n');
-  writeFileSync(join(outRoot, 'bao-cao', 'quan-he.md'), veQuanHe(so, today) + '\n');
+  if (!chiDist) {
+    mkdirSync(join(outRoot, 'bao-cao'), { recursive: true });
+    writeFileSync(join(outRoot, 'bao-cao', 'cay-van-ban.md'), veCay(so, today) + '\n');
+    writeFileSync(join(outRoot, 'bao-cao', 'quan-he.md'), veQuanHe(so, today) + '\n');
+  }
   const cm = dungChiMuc(so, inRoot, today);
   writeFileSync(join(outRoot, 'dist', 'hs-index.json'), JSON.stringify(cm, null, 1) + '\n');
   console.log(`dist/hs-index.json (${cm.van_ban.length} bảng, ${cm.van_ban.reduce((n, v) => n + v.dong.length, 0)} dòng)`);
