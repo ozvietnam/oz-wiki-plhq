@@ -55,6 +55,7 @@ _This catalog is updated by /lumi-ingest and /lumi-init._
 - [[concepts/mo-ta-hang-hoa-khai-bao]] — Ô mô tả hàng hóa trên tờ khai: chỉ tiêu 1.78 (TT 121/2025) + ví dụ mô tả sơ sài (CV 755/2020)
 - [[concepts/phan-loai-ma-hs]] — Quy trình phân loại và danh mục mã HS
 - [[concepts/thue-gtgt-hang-nhap-khau]] — Chính sách GTGT 8%/10% khâu nhập (NĐ 174/2025)
+- [[concepts/thue-bao-ve-moi-truong-hang-nhap-khau]] — Thuế BVMT khâu nhập (57/2010/QH12, NQ 579/2018, 69/2012, 152/2011, 159/2012, 106/2018: túi ni lông 50.000 đ/kg, túi đa lớp & bao bì đóng gói sẵn)
 - [[concepts/thue-chong-ban-pha-gia-thep]] — Khung PVTM NĐ 86/2025/NĐ-CP và 7 quyết định thép còn hiệu lực (kèm điểm mù PDF scan)
 - [[concepts/nhan-hang-hoa-nhap-khau]] — Nhãn hàng hóa nhập khẩu và nhãn phụ tiếng Việt (NĐ 37/2026/NĐ-CP)
 - [[concepts/thuoc-theo-luat-duoc-2016]] — Thuốc theo Luật Dược 2016: định nghĩa, phân loại, hệ quả HS
@@ -122,6 +123,7 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[concepts/thiet-bi-pccc]]
 - [[concepts/thu-tuc-hai-quan-xnk]]
 - [[concepts/thu-tuc-tai-cua-khau-nhap]]
+- [[concepts/thue-bao-ve-moi-truong-hang-nhap-khau]]
 - [[concepts/thue-chong-ban-pha-gia-thep]]
 - [[concepts/thue-gtgt-hang-nhap-khau]]
 - [[concepts/thuoc-bvtv-nhap-khau]]
@@ -247,6 +249,7 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/105-2016-qh13]]
 - [[sources/105-2025-nd-cp]]
 - [[sources/106-2017-nd-cp]]
+- [[sources/106-2018-tt-btc]]
 - [[sources/107-2016-qh13]]
 - [[sources/108-2016-nd-cp]]
 - [[sources/108-2025-nd-cp]]
@@ -411,6 +414,7 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/15-2026-nq-cp]]
 - [[sources/15-2026-tt-bct]]
 - [[sources/15029-chq-gsql-2026]]
+- [[sources/152-2011-tt-btc]]
 - [[sources/15289-chq-nvthq-2026]]
 - [[sources/1536-qd-byt-2026]]
 - [[sources/154-2018-nd-cp]]
@@ -420,6 +424,7 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/155-vbhn-vpqh-2025]]
 - [[sources/156-2020-nd-cp]]
 - [[sources/1586-txnk-tghq-2018]]
+- [[sources/159-2012-tt-btc]]
 - [[sources/15987-chq-nvthq-2026]]
 - [[sources/16-2015-tt-btttt]]
 - [[sources/16-2021-tt-bnnptnt]]
@@ -774,7 +779,9 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/56-2025-tt-bkhcn]]
 - [[sources/56-2026-nd-cp]]
 - [[sources/56-2026-tt-byt]]
+- [[sources/57-2010-qh12]]
 - [[sources/57-2018-tt-bct]]
+- [[sources/579-2018-ubtvqh14]]
 - [[sources/58-2015-ttlt-bct-bkhcn]]
 - [[sources/58-2017-nd-cp]]
 - [[sources/581-chq-nvthq-2026]]
@@ -796,12 +803,14 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/65-2023-nd-cp]]
 - [[sources/66-2025-qh15]]
 - [[sources/66-2026-tt-bkhcn]]
+- [[sources/67-2011-nd-cp]]
 - [[sources/67-2013-nd-cp]]
 - [[sources/67-2026-tt-bct]]
 - [[sources/67-2026-vbhn-bnnmt]]
 - [[sources/68-2006-qh11]]
 - [[sources/68-2026-tt-bct]]
 - [[sources/68-2026-tt-bnnmt]]
+- [[sources/69-2012-nd-cp]]
 - [[sources/69-2022-nd-cp]]
 - [[sources/69-2025-qh15]]
 - [[sources/69-2025-tt-btc]]

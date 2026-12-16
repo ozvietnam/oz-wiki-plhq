@@ -1,0 +1,24 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 716/TCT-CS
+loai: CONG_VAN
+ten: Về việc giải đáp vướng mắc chính sách thuế bảo vệ môi trường đối với bao bì đóng gói sẵn hàng hóa
+co_quan: BTC
+ngay_ban_hanh: '2013-03-06'
+tinh_trang: CHUA_XAC_MINH
+nhanh:
+  - thue/thue-noi-dia-khau-nk
+  - thue/thue-noi-dia-khau-nk/thue-bvmt
+quan_he:
+  huong_dan:
+    - 152/2011/TT-BTC
+    - 159/2012/TT-BTC
+nguon:
+  - url: https://thuvienphapluat.vn/cong-van/Thue-Phi-Le-Phi/Cong-van-716-TCT-CS-giai-dap-vuong-mac-thue-bao-ve-moi-truong-176607.aspx
+    truy_cap: '2026-12-16'
+xac_minh:
+  muc: NGUON_B
+  pham_vi: 'Ghi nhận qua nguồn thứ cấp bậc B (thuvienphapluat.vn ID 176607) và Issue #1160: công văn của Tổng cục Thuế (Bộ Tài chính) ngày 06-03-2013 giải đáp vướng mắc thuế BVMT đối với bao bì đóng gói sẵn hàng hóa; chưa tải được toàn văn từ tên miền bậc A nên giữ mức NGUON_B và hieu_luc_da_doi_chieu: false.'
+  hieu_luc_da_doi_chieu: false
+  ngay: '2026-12-16'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Tổng cục Thuế (Bộ Tài chính) ban hành; công văn hướng dẫn bao bì đóng gói sẵn thuế BVMT (#1160) — chờ tìm bản gốc .gov.vn.'

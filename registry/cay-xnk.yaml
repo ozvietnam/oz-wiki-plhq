@@ -41,6 +41,16 @@
       ten: Miễn, giảm, hoàn thuế
     - id: thue-noi-dia-khau-nk
       ten: Thuế GTGT, TTĐB, BVMT ở khâu nhập khẩu (gồm giảm GTGT)
+      con:
+        - id: thue-gtgt
+          ten: Thuế giá trị gia tăng (GTGT) ở khâu nhập khẩu
+          can_co: [LUAT, NGHI_DINH]
+        - id: thue-ttdb
+          ten: Thuế tiêu thụ đặc biệt (TTĐB) ở khâu nhập khẩu
+          can_co: [LUAT, NGHI_DINH]
+        - id: thue-bvmt
+          ten: Thuế bảo vệ môi trường (BVMT) ở khâu nhập khẩu
+          can_co: [LUAT, NGHI_DINH, THONG_TU]
 
 - id: phan-loai-hs
   ten: Phân loại hàng hoá (mã HS)
