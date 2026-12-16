@@ -249,6 +249,7 @@ flowchart LR
   n_76_VBHN_VPQH -->|hợp nhất| n_105_2016_QH13
   n_76_VBHN_VPQH -->|hợp nhất| n_28_2018_QH14
   n_76_VBHN_VPQH -->|hợp nhất| n_44_2024_QH15
+  n_81_2019_TT_BTC -->|bãi bỏ Điều 8, 9, 11, 12, 13 và 15 Mục I Chương II từ 2021-01-01| n_38_2015_TT_BTC
   n_81_2019_TT_BTC -->|bãi bỏ Quyết định ban hành quy định quản lý rủi ro trong hoạt động nghiệp vụ hải quan từ 2021-01-01| n_464_Q__BTC
   n_81_2019_TT_BTC -->|bãi bỏ Bộ tiêu chí quản lý rủi ro trong hoạt động nghiệp vụ hải quan từ 2021-01-01| n_465_Q__BTC
   n_83_2026_TT_BTC -->|bãi bỏ toàn bộ từ 2026-07-01| n_12_2015_TT_BTC
