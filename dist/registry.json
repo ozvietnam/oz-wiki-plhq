@@ -1,9 +1,9 @@
 {
-  "phien_ban": "2026-12-15",
+  "phien_ban": "2026-12-16",
   "luoc_do_phien_ban": "1.10.0",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
-  "tong": 3553,
+  "tong": 3561,
   "van_ban": [
     {
       "id": "vb:01-2009-tt-bkhcn",
@@ -4624,6 +4624,18 @@
             "so_hieu": "05/2007/QH12"
           },
           {
+            "tu": "3324/QĐ-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "05/2007/QH12",
+            "pham_vi": "Luật Chất lượng sản phẩm, hàng hóa"
+          },
+          {
+            "tu": "3352/QĐ-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "05/2007/QH12",
+            "pham_vi": "Luật Chất lượng sản phẩm, hàng hóa"
+          },
+          {
             "tu": "36/2019/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "05/2007/QH12"
@@ -4639,6 +4651,13 @@
             "tu": "37/2026/NĐ-CP",
             "quan_he": "huong_dan",
             "so_hieu": "05/2007/QH12"
+          },
+          {
+            "tu": "37/2026/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "05/2007/QH12",
+            "pham_vi": "Luật Chất lượng sản phẩm, hàng hóa",
+            "tu_ngay": "2026-07-01"
           },
           {
             "tu": "48/2013/TT-BNNPTNT",
@@ -11110,7 +11129,18 @@
       ],
       "quan_he": {
         "tam_ngung": [
-          "46/2026/NĐ-CP"
+          {
+            "so_hieu": "46/2026/NĐ-CP",
+            "pham_vi": "Tạm ngưng hiệu lực áp dụng đến hết ngày 15-04-2026",
+            "tu_ngay": "2026-02-04",
+            "can_cu": "Điều 1 khoản 1 Nghị quyết 09/2026/NQ-CP"
+          },
+          {
+            "so_hieu": "66.13/2026/NQ-CP",
+            "pham_vi": "Tạm ngưng hiệu lực áp dụng đến hết ngày 15-04-2026",
+            "tu_ngay": "2026-02-04",
+            "can_cu": "Điều 1 khoản 1 Nghị quyết 09/2026/NQ-CP"
+          }
         ]
       },
       "nguon": [
@@ -11125,7 +11155,7 @@
       ],
       "xac_minh": {
         "muc": "NGUON_A",
-        "pham_vi": "số hiệu, trích yếu, ngày ban hành 04-02-2026 và ngày có hiệu lực 04-02-2026 trên vanban.chinhphu.vn (docid=216891); đối chiếu toàn văn PDF ký số (raw/download/datafiles.chinhphu.vn/09-2026-nq-cp.pdf, wiki/sources/09-2026-nq-cp.md) tạm ngưng hiệu lực NĐ 46/2026/NĐ-CP",
+        "pham_vi": "số hiệu, trích yếu, ngày ban hành 04-02-2026 và ngày có hiệu lực 04-02-2026 trên vanban.chinhphu.vn (docid=216891); đối chiếu toàn văn PDF ký số (raw/download/datafiles.chinhphu.vn/09-2026-nq-cp.pdf, wiki/sources/09-2026-nq-cp.md) tạm ngưng hiệu lực NĐ 46/2026/NĐ-CP và NQ 66.13/2026/NQ-CP đến hết ngày 15-04-2026.",
         "hieu_luc_da_doi_chieu": true,
         "ngay": "2026-11-14",
         "boi": "tho-bo-ba-01@ozvietnam",
@@ -11147,13 +11177,13 @@
           }
         ]
       },
-      "ghi_chu": "Trích yếu cổng Chính phủ cũng tạm ngưng Nghị quyết 66.13/2026/NQ-CP. Nghị quyết này chưa có trong sổ, nên chưa ghi quan hệ. Chưa đọc điều khoản để chốt còn hiệu lực tới đâu.",
+      "ghi_chu": "Tạm ngưng hiệu lực NĐ 46/2026/NĐ-CP và NQ 66.13/2026/NQ-CP đến hết 15-04-2026; sau đó tiếp tục được thay thế bởi NQ 15/2026/NQ-CP (Điều 5).",
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/09-2026-nq-cp.pdf",
         "raw/ocr/09-2026-nq-cp.ocr.txt"
       ],
       "slug": "09-2026-nq-cp",
-      "van": "be888342f11ffbbc6f074cb89c8ae779c03d43a363211f5fca1f1dccbde1bb79",
+      "van": "60444c5d0e2576fd34d9128fe57cbf2999d62dcff60919d6ce8c59819702ab3a",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -35211,6 +35241,64 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:131-2025-qh15",
+      "so_hieu": "131/2025/QH15",
+      "loai": "LUAT",
+      "ten": "Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ",
+      "co_quan": "QH",
+      "ngay_ban_hanh": "2025-12-10",
+      "hieu_luc_tu": "2026-04-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "hai-quan/kiem-tra-giam-sat",
+        "hai-quan/thu-tuc"
+      ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "50/2005/QH11",
+            "pham_vi": "Sửa đổi, bổ sung nhiều điều của Luật Sở hữu trí tuệ (Điều 1 khoản 1–71, gồm Điều 211 xử phạt hành vi nhập khẩu hàng hóa giả mạo về SHTT)",
+            "tu_ngay": "2026-04-01",
+            "can_cu": "Điều 1 và Điều 2 Luật số 131/2025/QH15"
+          }
+        ],
+        "bai_bo": [
+          {
+            "so_hieu": "50/2005/QH11",
+            "pham_vi": "Các điều 52, 101, 102, 103, 104, 105, 106 và 149",
+            "tu_ngay": "2026-04-01",
+            "can_cu": "Điều 1 khoản 72 và Điều 2 Luật số 131/2025/QH15"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216511",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat131-2025.pdf",
+          "truy_cap": "2026-12-16"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/131-2025-qh15.pdf",
+        "raw/ocr/131-2025-qh15.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (luat131-2025.pdf, 25 trang, SHA-256 d257d413c14a66be0bb19e8962d29c8ebe4c3d3d04a48544d59a229158a3694a, OCR tại raw/ocr/131-2025-qh15.ocr.txt) và thẻ vanban.chinhphu.vn (docid=216511): Quốc hội khóa XV thông qua ngày 10-12-2025 (Chủ tịch Quốc hội Trần Thanh Mẫn ký chứng thực); Điều 2 quy định có hiệu lực thi hành từ ngày 01-04-2026. Sửa đổi, bổ sung và bãi bỏ một số điều của Luật Sở hữu trí tuệ 50/2005/QH11 (đã sửa đổi bởi 36/2009/QH12, 42/2019/QH14, 07/2022/QH15, 93/2025/QH15); đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-16",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#1143). Liên quan XNK: sửa đổi quy định xử lý hành vi nhập khẩu hàng hóa giả mạo về SHTT (Điều 211) và thực thi quyền SHTT.",
+      "slug": "131-2025-qh15",
+      "van": "3fb938c8bd883ffda03eef7204b9e0809b02eb21b4bc4b6ebd6342c3c76f3628",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:131-tb-chq-2025",
       "so_hieu": "131/TB-CHQ/2025",
       "so_hieu_khac": [
@@ -41255,6 +41343,63 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:143-vbhn-tt-bct-2026",
+      "so_hieu": "143/VBHN-TT-BCT",
+      "so_hieu_khac": [
+        "143/VBHN-BCT"
+      ],
+      "loai": "VAN_BAN_HOP_NHAT",
+      "ten": "Ban hành Quy chuẩn kỹ thuật quốc gia về mức rủi ro chấp nhận được trong đánh giá định lượng rủi ro cho các hoạt động dầu khí, xăng dầu, hóa chất và nhiệt điện",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2026-12-14",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bct"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "68/2006/QH11",
+            "pham_vi": "Luật Tiêu chuẩn và quy chuẩn kỹ thuật"
+          },
+          {
+            "so_hieu": "70/2025/QH15",
+            "pham_vi": "Luật sửa đổi, bổ sung một số điều của Luật Tiêu chuẩn và quy chuẩn kỹ thuật"
+          },
+          {
+            "so_hieu": "22/2026/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Tiêu chuẩn và Quy chuẩn kỹ thuật"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220635",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/143-vbhn-bct.signed.pdf",
+          "truy_cap": "2026-12-16"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/143-vbhn-tt-bct-2026.pdf",
+        "raw/ocr/143-vbhn-tt-bct-2026.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF ký số bậc A trên datafiles.chinhphu.vn (143-vbhn-bct.signed.pdf, 13 trang, SHA-256 b504954a01be7d19d30d1c8e3ca643378f03f96563b2e7c78cd8b657d3a179e4, OCR tại raw/ocr/143-vbhn-tt-bct-2026.ocr.txt) và thẻ vanban.chinhphu.vn (docid=220635): Thứ trưởng Trương Thanh Hoài ký xác thực ngày 14-12-2026 (Cục TTTT Chính phủ ký số 15-12-2026); hợp nhất Thông tư 50/2012/TT-BCT ngày 28-12-2012 (hiệu lực từ 14-02-2013, QCVN 11:2012/BCT) và Thông tư 80/2026/TT-BCT ngày 30-11-2026 ban hành Sửa đổi 01:2026 QCVN 11:2012/BCT (có hiệu lực từ 01-07-2027) — cả hai thông tư này chưa mở mục riêng trong sổ nên không khai cạnh hop_nhat. Quy chuẩn hiện hành theo phần gốc 50/2012/TT-BCT.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-16",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Radar #1158 (thay thế stub bot PR #1159). VBHN QCVN 11:2012/BCT về mức rủi ro chấp nhận được trong đánh giá định lượng rủi ro cho hoạt động dầu khí, xăng dầu, hóa chất và nhiệt điện.",
+      "slug": "143-vbhn-tt-bct-2026",
+      "van": "dbcb97f0201722c5f3d3390816a4838335eb0733079b0fbd909c93ab7f19df59",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:14313-tb-chq-2025",
       "so_hieu": "14313/TB-CHQ/2025",
       "so_hieu_khac": [
@@ -43539,6 +43684,13 @@
             "so_hieu": "15/2018/NĐ-CP"
           },
           {
+            "tu": "43/2018/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "15/2018/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết thi hành một số điều của Luật An toàn thực phẩm",
+            "tu_ngay": "2019-01-01"
+          },
+          {
             "tu": "48/2025/TT-BYT",
             "quan_he": "huong_dan",
             "so_hieu": "15/2018/NĐ-CP",
@@ -44272,7 +44424,18 @@
       ],
       "quan_he": {
         "tam_ngung": [
-          "46/2026/NĐ-CP"
+          {
+            "so_hieu": "46/2026/NĐ-CP",
+            "pham_vi": "Tạm ngưng hiệu lực áp dụng cho đến khi Luật An toàn thực phẩm (sửa đổi) và Nghị định hướng dẫn có hiệu lực thi hành",
+            "tu_ngay": "2026-04-06",
+            "can_cu": "Điều 1 khoản 1 Nghị quyết 15/2026/NQ-CP"
+          },
+          {
+            "so_hieu": "66.13/2026/NQ-CP",
+            "pham_vi": "Tạm ngưng hiệu lực áp dụng cho đến khi Luật An toàn thực phẩm (sửa đổi) và Nghị định hướng dẫn có hiệu lực thi hành",
+            "tu_ngay": "2026-04-06",
+            "can_cu": "Điều 1 khoản 2 Nghị quyết 15/2026/NQ-CP"
+          }
         ]
       },
       "nguon": [
@@ -44287,7 +44450,7 @@
       ],
       "xac_minh": {
         "muc": "NGUON_A",
-        "pham_vi": "số hiệu, trích yếu, ngày ban hành 06-04-2026 và ngày có hiệu lực 06-04-2026 trên vanban.chinhphu.vn (docid=217667); đối chiếu toàn văn PDF ký số (raw/download/datafiles.chinhphu.vn/15-2026-nq-cp.pdf, wiki/sources/15-2026-nq-cp.md) tiếp tục tạm ngưng hiệu lực NĐ 46/2026/NĐ-CP",
+        "pham_vi": "số hiệu, trích yếu, ngày ban hành 06-04-2026 và ngày có hiệu lực 06-04-2026 trên vanban.chinhphu.vn (docid=217667); đối chiếu toàn văn PDF ký số (raw/download/datafiles.chinhphu.vn/15-2026-nq-cp.pdf, wiki/sources/15-2026-nq-cp.md) tiếp tục tạm ngưng hiệu lực NĐ 46/2026/NĐ-CP (khoản 1 Điều 1) và NQ 66.13/2026/NQ-CP (khoản 2 Điều 1) thay thế NQ 09/2026/NQ-CP.",
         "hieu_luc_da_doi_chieu": true,
         "ngay": "2026-11-14",
         "boi": "tho-bo-ba-01@ozvietnam",
@@ -44319,13 +44482,13 @@
           }
         ]
       },
-      "ghi_chu": "Trích yếu cổng Chính phủ cũng tạm ngưng Nghị quyết 66.13/2026/NQ-CP. Nghị quyết này chưa có trong sổ, nên chưa ghi quan hệ. Người ký trên thẻ: Lê Thành Long. Chưa đọc điều khoản.",
+      "ghi_chu": "Tạm ngưng hiệu lực NĐ 46/2026/NĐ-CP và NQ 66.13/2026/NQ-CP (khoản 1, 2 Điều 1) cho đến khi Luật ATTP (sửa đổi) và NĐ hướng dẫn có hiệu lực; thay thế NQ 09/2026/NQ-CP (Điều 5).",
       "toan_van": [
         "raw/download/datafiles.chinhphu.vn/15-2026-nq-cp.pdf",
         "raw/ocr/15-2026-nq-cp.ocr.txt"
       ],
       "slug": "15-2026-nq-cp",
-      "van": "d7c97e6bd04e02bb7d384768c364b56aed76b3127308e5f098bcacb6ef4ae8fb",
+      "van": "e392398dbac17758bf10bc45567b0f2bb44e4610ab0dd28ef51ddd7f65783646",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -49139,8 +49302,14 @@
     {
       "id": "vb:16238-tb-chq-2025",
       "so_hieu": "16238/TB-CHQ/2025",
+      "so_hieu_khac": [
+        "16238/TB-CHQ"
+      ],
       "loai": "THONG_BAO",
-      "ten": "Phân loại mã HS theo tracuuhs.com (3919.90.92)",
+      "loai_phan_loai": "XAC_DINH_TRUOC",
+      "loai_phan_loai_can_cu": "title_xac_dinh_truoc",
+      "loai_phan_loai_ngay": "2026-12-16",
+      "ten": "Thông báo về kết quả xác định trước mã số (Nhãn nhựa tự dính đã in kích thước 26*12mm, PLASTIC LABEL, mã số 3919.90.92)",
       "co_quan": "CHQ",
       "ngay_ban_hanh": "2025-07-25",
       "hieu_luc_tu": "2025-07-25",
@@ -49150,10 +49319,10 @@
       ],
       "xac_minh": {
         "muc": "NGUON_A",
-        "pham_vi": "Đã đối chiếu nguồn bậc A từ Cổng Thông tin điện tử Hải quan (customs.gov.vn, dòng stt=1339 trong data/customs/processed/all-1990-2026.csv): số hiệu 16238/TB-CHQ, cơ quan ban hành Cục Hải quan (CHQ), ban hành ngày 25/07/2025 (2025-07-25), tệp đính kèm gốc trên files.customs.gov.vn; đang còn hiệu lực.",
+        "pham_vi": "Đã đối chiếu toàn văn PDF ký số bậc A trên Cổng Thông tin điện tử Hải quan (files.customs.gov.vn/CustomsCMS/TONG_CUC/2025/7/26/VB_16238.pdf, id=100819, 4 trang, SHA-256 bc1b1bdcae80fb429d6044a7582a2e2c8ef1be653c305c9a3d52748b8d63e64b, OCR tại raw/ocr/16238-tb-chq-2025.ocr.txt): Thông báo số 16238/TB-CHQ ngày 25-07-2025 của Cục Hải quan xác định trước mã số đối với mặt hàng nhãn nhựa tự dính dạng chiếc phẳng, dạng cuộn, đã in kích thước 26*12mm (PLASTIC LABEL) thuộc nhóm 39.19, mã số 3919.90.92; có hiệu lực từ ngày ban hành; đang còn hiệu lực.",
         "hieu_luc_da_doi_chieu": true,
-        "ngay": "2026-11-15",
-        "boi": "paperclip-agent@ozvietnam"
+        "ngay": "2026-12-16",
+        "boi": "antigravity@ozvietnam"
       },
       "nguon": [
         {
@@ -49169,9 +49338,12 @@
           "truy_cap": "2026-11-15"
         }
       ],
-      "toan_van": "chua_co",
+      "toan_van": [
+        "raw/download/files.customs.gov.vn/16238-tb-chq-2025.pdf",
+        "raw/ocr/16238-tb-chq-2025.ocr.txt"
+      ],
       "slug": "16238-tb-chq-2025",
-      "van": "425d547b926c00091aea53cc282572e96bfac59f201dc0b5d7a576aaf5069898",
+      "van": "365e02c8c7bbad169ee79ef212cb2398825f437d68c7194dd06a8fac96c72305",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -53623,6 +53795,64 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:176-2026-tt-btc",
+      "so_hieu": "176/2026/TT-BTC",
+      "loai": "THONG_TU",
+      "ten": "Ban hành các chỉ tiêu thông tin để thực hiện thủ tục hải quan theo quy định tại Nghị định số 417/2026/NĐ-CP ngày 20 tháng 11 năm 2026 của Chính phủ quy định về quản lý hải quan đối với hàng hóa xuất khẩu, nhập khẩu qua nền tảng thương mại điện tử",
+      "co_quan": "BTC",
+      "ngay_ban_hanh": "2026-12-10",
+      "hieu_luc_tu": "2027-03-01",
+      "tinh_trang": "CHUA_CO_HIEU_LUC",
+      "nhanh": [
+        "hai-quan/thu-tuc"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "54/2014/QH13",
+            "tu_ngay": "2027-03-01",
+            "pham_vi": "Luật Hải quan"
+          },
+          {
+            "so_hieu": "90/2025/QH15",
+            "tu_ngay": "2027-03-01",
+            "pham_vi": "Luật sửa đổi, bổ sung một số điều của các luật trong đó có Luật Hải quan"
+          },
+          {
+            "so_hieu": "417/2026/NĐ-CP",
+            "tu_ngay": "2027-03-01",
+            "pham_vi": "Quy định các chỉ tiêu thông tin để thực hiện thủ tục hải quan đối với hàng hóa XNK qua nền tảng thương mại điện tử"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220636",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/176-btc.signed.pdf",
+          "truy_cap": "2026-12-16"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/176-2026-tt-btc.pdf",
+        "raw/ocr/176-2026-tt-btc.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF ký số bậc A trên datafiles.chinhphu.vn (176-btc.signed.pdf, 41 trang, SHA-256 3c13bf44a2d0134907c04253e78ad692792325a73f513a09a9a19659574b89ca, OCR tại raw/ocr/176-2026-tt-btc.ocr.txt) và thẻ vanban.chinhphu.vn (docid=220636): Thứ trưởng Nguyễn Đức Chi ký ngày 10-12-2026 (ký số Bộ Tài chính 14-12-2026, Cục TTTT Chính phủ 15-12-2026); Điều 2 khoản 1 quy định có hiệu lực thi hành kể từ ngày 01-03-2027 (đồng bộ với Nghị định 417/2026/NĐ-CP); tình trạng hiện tại là CHUA_CO_HIEU_LUC.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-16",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Radar #1158 (thay thế stub bot PR #1159). Ban hành 15 nhóm chỉ tiêu thông tin và mẫu bảng kê tiền thuế/phí cho thủ tục hải quan hàng hóa XNK qua nền tảng TMĐT theo NĐ 417/2026/NĐ-CP; hiệu lực từ 01/03/2027.",
+      "slug": "176-2026-tt-btc",
+      "van": "34fd3550e830a4eff343ea9ebf97d46cb48a3c4ce92b69b430950da2d0c6d8c4",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:176-tb-tchq-2021",
@@ -70865,7 +71095,18 @@
       "slug": "21-2017-tt-bct",
       "van": "d8975aeb8391235416804829574f748a497bfcc3b588b9460ef65c50d246bc06",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "37/2026/TT-BCT",
+            "quan_he": "sua_doi",
+            "so_hieu": "21/2017/TT-BCT",
+            "pham_vi": "Ban hành Sửa đổi 01:2026 QCVN 01:2017/BCT về mức giới hạn Formaldehyt và Amin thơm trong sản phẩm dệt may",
+            "tu_ngay": "2026-07-01",
+            "can_cu": "Điều 1 và Điều 4 Thông tư 37/2026/TT-BCT"
+          }
+        ]
+      }
     },
     {
       "id": "vb:21-2017-tt-bnnptnt",
@@ -74962,6 +75203,7 @@
         "giao-thang-nuoc-thu-ba",
         "thue"
       ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/219-2013-tt-btc.pdf",
       "slug": "219-2013-tt-btc",
       "van": "c17517a20067c0c8f34600573e0a982414fcfd1b7c3c06f78edbff8ed679718c",
       "bac_nguon_cao_nhat": "A",
@@ -75882,6 +76124,12 @@
             "so_hieu": "22/2026/NĐ-CP"
           },
           {
+            "tu": "143/VBHN-TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "22/2026/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Tiêu chuẩn và Quy chuẩn kỹ thuật"
+          },
+          {
             "tu": "15/2026/TT-BKHCN",
             "quan_he": "huong_dan",
             "so_hieu": "22/2026/NĐ-CP",
@@ -75889,11 +76137,24 @@
             "tu_ngay": "2026-01-16"
           },
           {
+            "tu": "3352/QĐ-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "22/2026/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết thi hành Luật Tiêu chuẩn và quy chuẩn kỹ thuật"
+          },
+          {
             "tu": "36/2026/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "22/2026/NĐ-CP",
             "pham_vi": "Nghị định hướng dẫn Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
             "tu_ngay": "2026-01-16"
+          },
+          {
+            "tu": "37/2026/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "22/2026/NĐ-CP",
+            "pham_vi": "Nghị định hướng dẫn Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2026-07-01"
           },
           {
             "tu": "68/2026/TT-BNNMT",
@@ -108706,6 +108967,67 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:3324-qd-bct-2026",
+      "so_hieu": "3324/QĐ-BCT",
+      "loai": "QUYET_DINH",
+      "ten": "Đính chính Thông tư số 34/2026/TT-BCT ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Công Thương quy định về quản lý chất lượng sản phẩm, hàng hóa thuộc trách nhiệm quản lý nhà nước của Bộ Công Thương",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2026-12-11",
+      "hieu_luc_tu": "2026-12-11",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bct",
+        "kiem-tra-chuyen-nganh/khung-chat-luong"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "05/2007/QH12",
+            "pham_vi": "Luật Chất lượng sản phẩm, hàng hóa"
+          },
+          {
+            "so_hieu": "78/2025/QH15",
+            "pham_vi": "Luật sửa đổi, bổ sung một số điều của Luật Chất lượng sản phẩm, hàng hóa"
+          },
+          {
+            "so_hieu": "37/2026/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết một số điều và biện pháp để tổ chức, thi hành Luật Chất lượng sản phẩm, hàng hóa"
+          },
+          {
+            "so_hieu": "351/2026/NĐ-CP",
+            "pham_vi": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/dinh-chinh-tt-34-bct.signed.pdf",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218711",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://phapluat.gov.vn/legal-documents/e2471480-f6a2-11f1-8038-e9cace9f9fc3",
+          "truy_cap": "2026-12-16"
+        }
+      ],
+      "toan_van": "raw/download/datafiles.chinhphu.vn/3324-qd-bct-2026.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF ký số bậc A trên datafiles.chinhphu.vn (dinh-chinh-tt-34-bct.signed.pdf gắn kèm docid=218711, 3 trang có lớp chữ, SHA-256 0105e96e33d92fd66866f24c2cb849e22641129b45862407af8aa55a012574ec) và đối chiếu thẻ Cổng Pháp luật Quốc gia (phapluat.gov.vn): Thứ trưởng Nguyễn Việt Sơn ký ngày 11-12-2026 (ký số VP Bộ Công Thương 09:32:34 +07:00, Cục TTTT Chính phủ 14:50:25 +07:00); đính chính lỗi kỹ thuật trình bày tại Điều 10, 12, 16, 17 và Mẫu 02, 06, 07, 08 Phụ lục Thông tư 34/2026/TT-BCT (TT 34/2026/TT-BCT chưa mở mục riêng trong sổ, nhưng đã có VBHN 142/2026/VBHN-TT-BCT hợp nhất TT 34/2026 và QĐ 3324/QĐ-BCT). Điều 2 quy định hiệu lực kể từ ngày ký 11-12-2026 và là bộ phận không thể tách rời của TT 34/2026/TT-BCT. Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-16",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#1147). Đính chính kỹ thuật TT 34/2026/TT-BCT, đã được hợp nhất vào 142/2026/VBHN-TT-BCT.",
+      "slug": "3324-qd-bct-2026",
+      "van": "8dc8fd45d4fd84999b89ab3ff1b22fb818026116c8ba53c0a34374a581534667",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
       "id": "vb:3326-tb-tchq-2018",
       "so_hieu": "3326/TB-TCHQ/2018",
       "loai": "THONG_BAO",
@@ -109504,6 +109826,92 @@
       "slug": "3350-tb-tchq-2019",
       "van": "c874213e06a55432e98947ffd97359050373338d7a3a4fa3bc7e8992ba4b1562",
       "bac_nguon_cao_nhat": "C",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:3352-qd-bct-2026",
+      "so_hieu": "3352/QĐ-BCT",
+      "loai": "QUYET_DINH",
+      "ten": "Đính chính Thông tư số 36/2026/TT-BCT ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Công Thương ban hành “Sửa đổi 01:2026 QCVN 03:2012/BCT Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng để sản xuất thuốc nổ ANFO”; “Sửa đổi 01:2026 QCVN 05:2015/BCT Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng để sản xuất thuốc nổ nhũ tương” và “Sửa đổi 01:2026 QCVN 04A:2020/BCT Quy chuẩn kỹ thuật quốc gia về chất lượng tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp” và Thông tư số 37/2026/TT-BCT ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Công Thương ban hành “Sửa đổi 01:2026 QCVN 01: 2017/BCT Quy chuẩn kỹ thuật quốc gia về mức giới hạn hàm lượng Formaldehyt và các Amin thơm chuyển hóa từ thuốc nhuộm Azo trong sản phẩm dệt may”; “Sửa đổi 01:2026 QCVN 02A: 2020/BCT Quy chuẩn kỹ thuật quốc gia về hàm lượng thủy ngân trong đèn huỳnh quang”; “Sửa đổi 01:2026 QCVN 08: 2020/BCT Quy chuẩn kỹ thuật quốc gia về giới hạn hàm lượng chì trong sơn”",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2026-12-11",
+      "hieu_luc_tu": "2026-12-11",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bct"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "68/2006/QH11",
+            "pham_vi": "Luật Tiêu chuẩn và quy chuẩn kỹ thuật"
+          },
+          {
+            "so_hieu": "05/2007/QH12",
+            "pham_vi": "Luật Chất lượng sản phẩm, hàng hóa"
+          },
+          {
+            "so_hieu": "69/2025/QH15",
+            "pham_vi": "Luật Hóa chất"
+          },
+          {
+            "so_hieu": "42/2024/QH15",
+            "pham_vi": "Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ"
+          },
+          {
+            "so_hieu": "22/2026/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết thi hành Luật Tiêu chuẩn và quy chuẩn kỹ thuật"
+          },
+          {
+            "so_hieu": "37/2026/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết thi hành Luật Chất lượng sản phẩm, hàng hóa"
+          }
+        ],
+        "sua_doi": [
+          {
+            "so_hieu": "36/2026/TT-BCT",
+            "pham_vi": "Đính chính lỗi kỹ thuật tại Mục III và Mục V Sửa đổi 01:2026 QCVN 04A:2020/BCT (Phụ lục III)",
+            "tu_ngay": "2026-12-11",
+            "can_cu": "Điều 1 khoản 1 và Điều 2 Quyết định 3352/QĐ-BCT"
+          },
+          {
+            "so_hieu": "37/2026/TT-BCT",
+            "pham_vi": "Đính chính lỗi kỹ thuật tại Mục III và Mục VII Sửa đổi 01:2026 QCVN 08:2020/BCT (Phụ lục III)",
+            "tu_ngay": "2026-12-11",
+            "can_cu": "Điều 1 khoản 2 và Điều 2 Quyết định 3352/QĐ-BCT"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/quyet-dinh-dinh-chinh-thong-tu-so-36-2026-tt-bct-ngay-30-thang-6-nam-2026-cua-bo-truong-bo-cong-thuong-ban-hanh-sua-doi-.html",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://moit.gov.vn/upload/2005517/20261215/Du_thao_Quyet_dinh_dinh_chinh_TT_36__TT37__trinh_ky__eb8db.pdf",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/dinh-chinh-tt-36-37-bct.signed.pdf",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218714",
+          "truy_cap": "2026-12-16"
+        }
+      ],
+      "toan_van": "raw/download/moit.gov.vn/3352-qd-bct-2026.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn và kiểm tra trực quan từng trang PNG của PDF bậc A trên cổng Bộ Công Thương (moit.gov.vn, 3 trang có lớp chữ, SHA-256 add613dfd1bf15eee0f0e71117ca0c820d141333587e17f11cd8ab0a190bd488) đồng thời đối chiếu bản ký số đăng kèm trên datafiles.chinhphu.vn (dinh-chinh-tt-36-37-bct.signed.pdf, docid=218714): dù tên tệp tải trên moit.gov.vn còn chữ \"Du_thao_..._trinh_ky\", nội dung thực tế trong PDF là bản chính thức mang số 3352/QĐ-BCT ngày 11-12-2026, có dấu đỏ Bộ Công Thương và chữ ký số Văn phòng Bộ Công Thương ngày 11-12-2026 18:09:51 +07:00 của Thứ trưởng Trương Thanh Hoài (không phải dự thảo). Điều 2 quy định hiệu lực kể từ ngày ký 11-12-2026 và là một phần không tách rời của TT 36/2026/TT-BCT và TT 37/2026/TT-BCT. Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-16",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Radar #1158 và đóng nhu cầu #1148 (thay thế stub bot PR #1159). Quyết định chính thức đã ký số và đóng dấu đỏ (tên file trên MOIT đặt nhầm \"Du_thao\").",
+      "slug": "3352-qd-bct-2026",
+      "van": "c752307354fdc928717db24583174a878930184928be01f7fd9f7cce944fe634",
+      "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
     {
@@ -112823,7 +113231,16 @@
       "slug": "351-2026-nd-cp",
       "van": "84c872cef387f720b2021b5ea8f3ee123ee706fa69a1328ea7f64497128ea7e4",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "3324/QĐ-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "351/2026/NĐ-CP",
+            "pham_vi": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương"
+          }
+        ]
+      }
     },
     {
       "id": "vb:351-tb-chq-2025",
@@ -115683,7 +116100,18 @@
       "slug": "36-2026-tt-bct",
       "van": "067eacfaa5da3969f528d388cb1af81b0d5fdbcf3b105d188f77c2856f83c846",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "3352/QĐ-BCT",
+            "quan_he": "sua_doi",
+            "so_hieu": "36/2026/TT-BCT",
+            "pham_vi": "Đính chính lỗi kỹ thuật tại Mục III và Mục V Sửa đổi 01:2026 QCVN 04A:2020/BCT (Phụ lục III)",
+            "tu_ngay": "2026-12-11",
+            "can_cu": "Điều 1 khoản 1 và Điều 2 Quyết định 3352/QĐ-BCT"
+          }
+        ]
+      }
     },
     {
       "id": "vb:36-2026-tt-bkhcn",
@@ -118238,6 +118666,18 @@
             "so_hieu": "37/2026/NĐ-CP"
           },
           {
+            "tu": "3324/QĐ-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "37/2026/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết một số điều và biện pháp để tổ chức, thi hành Luật Chất lượng sản phẩm, hàng hóa"
+          },
+          {
+            "tu": "3352/QĐ-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "37/2026/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết thi hành Luật Chất lượng sản phẩm, hàng hóa"
+          },
+          {
             "tu": "36/2026/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "37/2026/NĐ-CP",
@@ -118248,6 +118688,13 @@
             "tu": "36/2026/TT-BKHCN",
             "quan_he": "huong_dan",
             "so_hieu": "37/2026/NĐ-CP"
+          },
+          {
+            "tu": "37/2026/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "37/2026/NĐ-CP",
+            "pham_vi": "Nghị định hướng dẫn Luật Chất lượng sản phẩm, hàng hóa",
+            "tu_ngay": "2026-07-01"
           },
           {
             "tu": "41/2026/TT-BXD",
@@ -118288,6 +118735,98 @@
             "tu": "78/2026/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "37/2026/NĐ-CP"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vb:37-2026-tt-bct",
+      "so_hieu": "37/2026/TT-BCT",
+      "loai": "THONG_TU",
+      "ten": "Ban hành “Sửa đổi 01:2026 QCVN 01:2017/BCT Quy chuẩn kỹ thuật quốc gia về mức giới hạn hàm lượng Formaldehyt và các Amin thơm chuyển hóa từ thuốc nhuộm Azo trong sản phẩm dệt may”; “Sửa đổi 01:2026 QCVN 02A:2020/BCT Quy chuẩn kỹ thuật quốc gia về hàm lượng thủy ngân trong đèn huỳnh quang”; “Sửa đổi 01:2026 QCVN 08:2020/BCT Quy chuẩn kỹ thuật quốc gia về giới hạn hàm lượng chì trong sơn”",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2026-06-30",
+      "hieu_luc_tu": "2026-07-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/bct"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "68/2006/QH11",
+            "pham_vi": "Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2026-07-01"
+          },
+          {
+            "so_hieu": "05/2007/QH12",
+            "pham_vi": "Luật Chất lượng sản phẩm, hàng hóa",
+            "tu_ngay": "2026-07-01"
+          },
+          {
+            "so_hieu": "70/2025/QH15",
+            "pham_vi": "Luật sửa đổi, bổ sung Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2026-07-01"
+          },
+          {
+            "so_hieu": "78/2025/QH15",
+            "pham_vi": "Luật sửa đổi, bổ sung Luật Chất lượng sản phẩm, hàng hóa",
+            "tu_ngay": "2026-07-01"
+          },
+          {
+            "so_hieu": "22/2026/NĐ-CP",
+            "pham_vi": "Nghị định hướng dẫn Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2026-07-01"
+          },
+          {
+            "so_hieu": "37/2026/NĐ-CP",
+            "pham_vi": "Nghị định hướng dẫn Luật Chất lượng sản phẩm, hàng hóa",
+            "tu_ngay": "2026-07-01"
+          }
+        ],
+        "sua_doi": [
+          {
+            "so_hieu": "21/2017/TT-BCT",
+            "pham_vi": "Ban hành Sửa đổi 01:2026 QCVN 01:2017/BCT về mức giới hạn Formaldehyt và Amin thơm trong sản phẩm dệt may",
+            "tu_ngay": "2026-07-01",
+            "can_cu": "Điều 1 và Điều 4 Thông tư 37/2026/TT-BCT"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=218714",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/37-bct.signed.pdf",
+          "truy_cap": "2026-12-16"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/37-2026-tt-bct.pdf",
+        "raw/ocr/37-2026-tt-bct.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF ký số bậc A trên datafiles.chinhphu.vn (37-bct.signed.pdf, 20 trang, SHA-256 2f2405a875e93509aedc855aabdd9e5563f5d6e58c925f9278cc86fd993b040c, OCR tại raw/ocr/37-2026-tt-bct.ocr.txt) và thẻ vanban.chinhphu.vn (docid=218714): Thứ trưởng Trương Thanh Hoài ký ngày 30-06-2026; Điều 4 quy định có hiệu lực thi hành kể từ ngày 01-07-2026; sửa đổi QCVN 01:2017/BCT (TT 21/2017/TT-BCT, đã có trong sổ), QCVN 02A:2020/BCT (TT 45/2020/TT-BCT, chưa có trong sổ) và QCVN 08:2020/BCT (TT 51/2020/TT-BCT, chưa có trong sổ); đã được đính chính kỹ thuật bởi QĐ 3352/QĐ-BCT ngày 11-12-2026. Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-16",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Nạp đồng bộ cùng QĐ 3352/QĐ-BCT (#1158/#1148) do 3352/QĐ-BCT đính chính trực tiếp TT 36/2026/TT-BCT và TT 37/2026/TT-BCT.",
+      "slug": "37-2026-tt-bct",
+      "van": "f85e2347f4f7aaf6ffde5dab5a0e5df4a6e15be7c211cf2b5dd4e7f2fdc3f3b2",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "3352/QĐ-BCT",
+            "quan_he": "sua_doi",
+            "so_hieu": "37/2026/TT-BCT",
+            "pham_vi": "Đính chính lỗi kỹ thuật tại Mục III và Mục VII Sửa đổi 01:2026 QCVN 08:2020/BCT (Phụ lục III)",
+            "tu_ngay": "2026-12-11",
+            "can_cu": "Điều 1 khoản 2 và Điều 2 Quyết định 3352/QĐ-BCT"
           }
         ]
       }
@@ -129527,7 +130066,17 @@
       "slug": "417-2026-nd-cp",
       "van": "144daebcc82c1933e92b292d28d8660578aec46c1eddcdfd3c7405849f681956",
       "bac_nguon_cao_nhat": "A",
-      "quan_he_nguoc": {}
+      "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "176/2026/TT-BTC",
+            "quan_he": "huong_dan",
+            "so_hieu": "417/2026/NĐ-CP",
+            "tu_ngay": "2027-03-01",
+            "pham_vi": "Quy định các chỉ tiêu thông tin để thực hiện thủ tục hải quan đối với hàng hóa XNK qua nền tảng thương mại điện tử"
+          }
+        ]
+      }
     },
     {
       "id": "vb:4170-tb-tchq-2019",
@@ -131183,6 +131732,12 @@
       "quan_he_nguoc": {
         "duoc_huong_dan_boi": [
           {
+            "tu": "3352/QĐ-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "42/2024/QH15",
+            "pham_vi": "Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ"
+          },
+          {
             "tu": "78/2026/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "42/2024/QH15"
@@ -132355,6 +132910,69 @@
           }
         ]
       }
+    },
+    {
+      "id": "vb:43-2018-tt-bct",
+      "so_hieu": "43/2018/TT-BCT",
+      "loai": "THONG_TU",
+      "ten": "Quy định về quản lý an toàn thực phẩm thuộc trách nhiệm của Bộ Công Thương",
+      "co_quan": "BCT",
+      "ngay_ban_hanh": "2018-11-15",
+      "hieu_luc_tu": "2019-01-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/an-toan-thuc-pham",
+        "kiem-tra-chuyen-nganh/bct"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          {
+            "so_hieu": "55/2010/QH12",
+            "pham_vi": "Luật An toàn thực phẩm",
+            "tu_ngay": "2019-01-01"
+          },
+          {
+            "so_hieu": "15/2018/NĐ-CP",
+            "pham_vi": "Nghị định quy định chi tiết thi hành một số điều của Luật An toàn thực phẩm",
+            "tu_ngay": "2019-01-01"
+          },
+          {
+            "so_hieu": "98/2017/NĐ-CP",
+            "pham_vi": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương",
+            "tu_ngay": "2019-01-01"
+          }
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=195511",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/12/43-bct.signed.pdf",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban-dang-cong-bao/bo-cong-thuong-c3/trang-57.htm",
+          "truy_cap": "2026-12-16"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/43-2018-tt-bct.pdf",
+        "raw/ocr/43-2018-tt-bct.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF ký số bậc A trên datafiles.chinhphu.vn (43-bct.signed.pdf, 40 trang, SHA-256 8ad31f9b9f6e8f3adaa40cc28c92d76f22ae8d8952927c417810db23a8ed50dd, OCR tại raw/ocr/43-2018-tt-bct.ocr.txt) và thẻ vanban.chinhphu.vn (docid=195511): Bộ trưởng Trần Tuấn Anh ký ngày 15-11-2018; Điều 22 khoản 1 quy định có hiệu lực thi hành từ ngày 01-01-2019 (bãi bỏ TT 58/2014/TT-BCT, Chương II/IV/V TT 40/2013/TT-BCT và TT 28/2013/TT-BCT — các thông tư cũ này chưa mở mục riêng trong sổ). Phần căn cứ ban hành viện dẫn NĐ 98/2017/NĐ-CP (nay đã hết hiệu lực, qua NĐ 96/2022/NĐ-CP và NĐ 40/2025/NĐ-CP đến NĐ 351/2026/NĐ-CP); Thông tư vẫn tiếp tục có hiệu lực độc lập và đã được sửa đổi, bổ sung một số điều bởi TT 13/2020/TT-BCT (chưa có trong sổ) và Điều 16 TT 38/2025/TT-BCT (hiệu lực 01-07-2025, đã có trong sổ, hợp nhất tại 52/VBHN-BCT).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-16",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#1150). Quy định cấp/thu hồi GCN cơ sở đủ điều kiện ATTP và cơ quan kiểm tra nhà nước ATTP đối với thực phẩm nhập khẩu thuộc Bộ Công Thương; đã được sửa đổi bởi TT 13/2020/TT-BCT và Điều 16 TT 38/2025/TT-BCT.",
+      "slug": "43-2018-tt-bct",
+      "van": "9f5f0f8d9252e0a65de6a1c11a76af6cefe6a98aee0cccaf5d135caa9d2cd054",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
     },
     {
       "id": "vb:43-2022-qh15",
@@ -136540,12 +137158,18 @@
           {
             "tu": "09/2026/NQ-CP",
             "quan_he": "tam_ngung",
-            "so_hieu": "46/2026/NĐ-CP"
+            "so_hieu": "46/2026/NĐ-CP",
+            "pham_vi": "Tạm ngưng hiệu lực áp dụng đến hết ngày 15-04-2026",
+            "tu_ngay": "2026-02-04",
+            "can_cu": "Điều 1 khoản 1 Nghị quyết 09/2026/NQ-CP"
           },
           {
             "tu": "15/2026/NQ-CP",
             "quan_he": "tam_ngung",
-            "so_hieu": "46/2026/NĐ-CP"
+            "so_hieu": "46/2026/NĐ-CP",
+            "pham_vi": "Tạm ngưng hiệu lực áp dụng cho đến khi Luật An toàn thực phẩm (sửa đổi) và Nghị định hướng dẫn có hiệu lực thi hành",
+            "tu_ngay": "2026-04-06",
+            "can_cu": "Điều 1 khoản 1 Nghị quyết 15/2026/NQ-CP"
           }
         ],
         "duoc_huong_dan_boi": [
@@ -142072,6 +142696,14 @@
             "can_cu": "Điều 1"
           },
           {
+            "tu": "131/2025/QH15",
+            "quan_he": "sua_doi",
+            "so_hieu": "50/2005/QH11",
+            "pham_vi": "Sửa đổi, bổ sung nhiều điều của Luật Sở hữu trí tuệ (Điều 1 khoản 1–71, gồm Điều 211 xử phạt hành vi nhập khẩu hàng hóa giả mạo về SHTT)",
+            "tu_ngay": "2026-04-01",
+            "can_cu": "Điều 1 và Điều 2 Luật số 131/2025/QH15"
+          },
+          {
             "tu": "36/2009/QH12",
             "quan_he": "sua_doi",
             "so_hieu": "50/2005/QH11",
@@ -142090,6 +142722,16 @@
             "tu_ngay": "2025-10-01",
             "pham_vi": "Sửa đổi, bổ sung điểm b khoản 1 Điều 86, khoản 1 và khoản 3 Điều 135, điểm b khoản 2 Điều 164, câu mở đầu và điểm a khoản 1 cùng khoản 3 Điều 191; bỏ cụm từ \", Điều 86a\" tại khoản 3 Điều 60, khoản 4 Điều 65 và khoản 2 Điều 71; bãi bỏ các Điều 86a, 133a, khoản 2 Điều 135, Điều 136a, khoản 6 Điều 139, khoản 3 và khoản 4 Điều 164, khoản 2 Điều 191, Điều 191a, Điều 191b, khoản 4 Điều 194 của Luật Sở hữu trí tuệ số 50/2005/QH11",
             "can_cu": "Khoản 7 Điều 71 Luật 93/2025/QH15"
+          }
+        ],
+        "bi_bai_bo_boi": [
+          {
+            "tu": "131/2025/QH15",
+            "quan_he": "bai_bo",
+            "so_hieu": "50/2005/QH11",
+            "pham_vi": "Các điều 52, 101, 102, 103, 104, 105, 106 và 149",
+            "tu_ngay": "2026-04-01",
+            "can_cu": "Điều 1 khoản 72 và Điều 2 Luật số 131/2025/QH15"
           }
         ],
         "duoc_hop_nhat_boi": [
@@ -147820,6 +148462,13 @@
             "so_hieu": "54/2014/QH13"
           },
           {
+            "tu": "176/2026/TT-BTC",
+            "quan_he": "huong_dan",
+            "so_hieu": "54/2014/QH13",
+            "tu_ngay": "2027-03-01",
+            "pham_vi": "Luật Hải quan"
+          },
+          {
             "tu": "17640/CHQ-GSQL",
             "quan_he": "huong_dan",
             "so_hieu": "54/2014/QH13"
@@ -149006,6 +149655,13 @@
             "tu": "32/2022/TT-BNNPTNT",
             "quan_he": "huong_dan",
             "so_hieu": "55/2010/QH12"
+          },
+          {
+            "tu": "43/2018/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "55/2010/QH12",
+            "pham_vi": "Luật An toàn thực phẩm",
+            "tu_ngay": "2019-01-01"
           },
           {
             "tu": "48/2012/TT-BNNPTNT",
@@ -161146,6 +161802,64 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:66-13-2026-nq-cp",
+      "so_hieu": "66.13/2026/NQ-CP",
+      "loai": "NGHI_QUYET",
+      "ten": "Quy định về công bố, đăng ký sản phẩm thực phẩm",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2026-01-27",
+      "hieu_luc_tu": "2026-01-27",
+      "tinh_trang": "TAM_NGUNG_HIEU_LUC",
+      "nhanh": [
+        "kiem-tra-chuyen-nganh/an-toan-thuc-pham"
+      ],
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=216799",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/66.13-nqcp.signed.pdf",
+          "truy_cap": "2026-12-16"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/66-13-2026-nq-cp.pdf",
+        "raw/ocr/66-13-2026-nq-cp.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF ký số bậc A trên datafiles.chinhphu.vn (66.13-nqcp.signed.pdf, 37 trang, SHA-256 74b9c62a70b2773f2f81875631b7600fccd38330f10a0543d313bf421ab81b50, OCR tại raw/ocr/66-13-2026-nq-cp.ocr.txt) và thẻ vanban.chinhphu.vn (docid=216799): Phó Thủ tướng Lê Thành Long ký ngày 27-01-2026; Điều 14 khoản 1 quy định có hiệu lực từ ngày ký 27-01-2026 đến khi có văn bản thay thế Luật ATTP nhưng không quá 28-02-2027. Đối chiếu thêm với Nghị quyết 09/2026/NQ-CP (tạm ngưng đến hết 15-04-2026) và Nghị quyết 15/2026/NQ-CP ngày 06-04-2026 (Điều 1 khoản 2 tạm ngưng hiệu lực áp dụng Nghị quyết 66.13/2026/NQ-CP cho đến khi Luật An toàn thực phẩm sửa đổi và Nghị định hướng dẫn có hiệu lực thi hành): tình trạng hiện tại là TAM_NGUNG_HIEU_LUC.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-16",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Đáp ứng nhu cầu tra cứu thực tế (#1152). Lưu ý NQ 66.13/2026/NQ-CP hiện đang tạm ngưng hiệu lực áp dụng theo khoản 2 Điều 1 NQ 15/2026/NQ-CP (cùng NĐ 46/2026/NĐ-CP); trong thời gian tạm ngưng tiếp tục áp dụng NĐ 15/2018/NĐ-CP.",
+      "slug": "66-13-2026-nq-cp",
+      "van": "cff5485ca9a0c3b30c0836bc2ae124b21c395cb29d51aa845d0d3c31d76ff614",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_tam_ngung_boi": [
+          {
+            "tu": "09/2026/NQ-CP",
+            "quan_he": "tam_ngung",
+            "so_hieu": "66.13/2026/NQ-CP",
+            "pham_vi": "Tạm ngưng hiệu lực áp dụng đến hết ngày 15-04-2026",
+            "tu_ngay": "2026-02-04",
+            "can_cu": "Điều 1 khoản 1 Nghị quyết 09/2026/NQ-CP"
+          },
+          {
+            "tu": "15/2026/NQ-CP",
+            "quan_he": "tam_ngung",
+            "so_hieu": "66.13/2026/NQ-CP",
+            "pham_vi": "Tạm ngưng hiệu lực áp dụng cho đến khi Luật An toàn thực phẩm (sửa đổi) và Nghị định hướng dẫn có hiệu lực thi hành",
+            "tu_ngay": "2026-04-06",
+            "can_cu": "Điều 1 khoản 2 Nghị quyết 15/2026/NQ-CP"
+          }
+        ]
+      }
+    },
+    {
       "id": "vb:66-2025-qh15",
       "so_hieu": "66/2025/QH15",
       "loai": "LUAT",
@@ -163165,6 +163879,12 @@
             "so_hieu": "68/2006/QH11"
           },
           {
+            "tu": "143/VBHN-TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "68/2006/QH11",
+            "pham_vi": "Luật Tiêu chuẩn và quy chuẩn kỹ thuật"
+          },
+          {
             "tu": "15/2026/TT-BKHCN",
             "quan_he": "huong_dan",
             "so_hieu": "68/2006/QH11",
@@ -163182,11 +163902,24 @@
             "so_hieu": "68/2006/QH11"
           },
           {
+            "tu": "3352/QĐ-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "68/2006/QH11",
+            "pham_vi": "Luật Tiêu chuẩn và quy chuẩn kỹ thuật"
+          },
+          {
             "tu": "36/2026/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "68/2006/QH11",
             "pham_vi": "Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
             "tu_ngay": "2007-01-01"
+          },
+          {
+            "tu": "37/2026/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "68/2006/QH11",
+            "pham_vi": "Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2026-07-01"
           },
           {
             "tu": "44/2025/TT-BNNMT",
@@ -164273,6 +165006,12 @@
             "tu": "26/2026/NĐ-CP",
             "quan_he": "huong_dan",
             "so_hieu": "69/2025/QH15"
+          },
+          {
+            "tu": "3352/QĐ-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "69/2025/QH15",
+            "pham_vi": "Luật Hóa chất"
           }
         ]
       }
@@ -165212,6 +165951,12 @@
             "so_hieu": "70/2025/QH15"
           },
           {
+            "tu": "143/VBHN-TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "70/2025/QH15",
+            "pham_vi": "Luật sửa đổi, bổ sung một số điều của Luật Tiêu chuẩn và quy chuẩn kỹ thuật"
+          },
+          {
             "tu": "15/2026/TT-BKHCN",
             "quan_he": "huong_dan",
             "so_hieu": "70/2025/QH15",
@@ -165224,6 +165969,13 @@
             "so_hieu": "70/2025/QH15",
             "pham_vi": "Luật sửa đổi, bổ sung Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
             "tu_ngay": "2026-01-01"
+          },
+          {
+            "tu": "37/2026/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "70/2025/QH15",
+            "pham_vi": "Luật sửa đổi, bổ sung Luật Tiêu chuẩn và quy chuẩn kỹ thuật",
+            "tu_ngay": "2026-07-01"
           },
           {
             "tu": "44/2025/TT-BNNMT",
@@ -172961,11 +173713,24 @@
             "so_hieu": "78/2025/QH15"
           },
           {
+            "tu": "3324/QĐ-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "78/2025/QH15",
+            "pham_vi": "Luật sửa đổi, bổ sung một số điều của Luật Chất lượng sản phẩm, hàng hóa"
+          },
+          {
             "tu": "36/2026/TT-BCT",
             "quan_he": "huong_dan",
             "so_hieu": "78/2025/QH15",
             "pham_vi": "Luật sửa đổi, bổ sung Luật Chất lượng sản phẩm, hàng hóa",
             "tu_ngay": "2026-01-01"
+          },
+          {
+            "tu": "37/2026/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "78/2025/QH15",
+            "pham_vi": "Luật sửa đổi, bổ sung Luật Chất lượng sản phẩm, hàng hóa",
+            "tu_ngay": "2026-07-01"
           },
           {
             "tu": "93/2025/TT-BNNMT",
@@ -179653,6 +180418,13 @@
             "so_hieu": "90/2025/QH15"
           },
           {
+            "tu": "176/2026/TT-BTC",
+            "quan_he": "huong_dan",
+            "so_hieu": "90/2025/QH15",
+            "tu_ngay": "2027-03-01",
+            "pham_vi": "Luật sửa đổi, bổ sung một số điều của các luật trong đó có Luật Hải quan"
+          },
+          {
             "tu": "181/2025/NĐ-CP",
             "quan_he": "huong_dan",
             "so_hieu": "90/2025/QH15"
@@ -183597,6 +184369,15 @@
       "van": "2999fa88ace07bdab7b4ecd570c77434833937efe743ad2d634a020463deb6c2",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "43/2018/TT-BCT",
+            "quan_he": "huong_dan",
+            "so_hieu": "98/2017/NĐ-CP",
+            "pham_vi": "Nghị định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương",
+            "tu_ngay": "2019-01-01"
+          }
+        ],
         "bi_thay_the_boi": [
           {
             "tu": "96/2022/NĐ-CP",

@@ -1,6 +1,6 @@
-# Báo cáo điểm mù — 2026-12-15
+# Báo cáo điểm mù — 2026-12-16
 
-Tổng 3089 điểm: **11 cao**, 19 vừa, 3059 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3090 điểm: **11 cao**, 20 vừa, 3059 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
@@ -9,6 +9,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 | Sắp hết hiệu lực (≤60 ngày) | Cao | 11 | `hieu-luc` |
 | Sắp có hiệu lực (≤60 ngày) | Vừa | 16 | `doc-hieu` |
 | Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A | Vừa | 2 | `truy-vet-nguon` |
+| Văn bản nền tảng (có toàn văn) chưa có trang wiki/sources/ | Vừa | 1 | `doc-hieu` |
 | Trang wiki dẫn văn bản đã hết hiệu lực | Vừa | 1 | `doc-hieu` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
 | TB-TCHQ cá biệt chưa đối chiếu nguồn A | Thấp | 1367 | `tb-tchq` |
@@ -56,6 +57,10 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 
 - [ ] **CH-08: câu hỏi nghiệp vụ chưa đạt DAT_NGUON_A (tiêu chí (a): chưa NGUON_A: 117/QĐ-CHQ (NGUON_B, chưa đối chiếu HL))** — Hoàn thiện CH-08 ("Khi nào được xác định trước mã số? Hồ sơ, thời hạn?") trong eval/cau-hoi-nghiep-vu.yaml: Bổ sung/xác minh nguồn A cho chưa NGUON_A: 117/QĐ-CHQ (NGUON_B, chưa đối chiếu HL).
 - [ ] **CH-21: câu hỏi nghiệp vụ chưa đạt DAT_NGUON_A (tiêu chí (a): chưa NGUON_A: 2123/QĐ-CHQ (NGUON_B, chưa đối chiếu HL))** — Hoàn thiện CH-21 ("Các trường hợp kiểm tra sau thông quan và quy trình kiểm tra tại trụ sở cơ quan ") trong eval/cau-hoi-nghiep-vu.yaml: Bổ sung/xác minh nguồn A cho chưa NGUON_A: 2123/QĐ-CHQ (NGUON_B, chưa đối chiếu HL).
+
+## Văn bản nền tảng (có toàn văn) chưa có trang wiki/sources/ (1)
+
+- [ ] **131/2025/QH15: văn bản nền tảng chưa có trang wiki/sources/131-2025-qh15.md** — Đã có toàn văn (raw/download/datafiles.chinhphu.vn/131-2025-qh15.pdf,raw/ocr/131-2025-qh15.ocr.txt) nhưng chưa có wiki/sources/131-2025-qh15.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.
 
 ## Trang wiki dẫn văn bản đã hết hiệu lực (1)
 

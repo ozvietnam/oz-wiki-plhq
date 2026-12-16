@@ -1,5 +1,5 @@
 {
-  "phien_ban": "2026-12-15",
+  "phien_ban": "2026-12-16",
   "luoc_do_phien_ban": "1.10.0",
   "chuan_lop_du_lieu": "lop-kho@1",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
@@ -13,17 +13,17 @@
   "tong_tep": 17,
   "tep": {
     "registry.json": {
-      "sha256": "f2cf767bd8976931141678da9d434aa6901ed01f943100858deac08766e22eec",
-      "bytes": 10653553,
+      "sha256": "ade8ed96962a5c6c34aba9d9206e4d9af82c6ae796b9dbba6e97ce0bf4a57972",
+      "bytes": 10693675,
       "lop_du_lieu": "LUAT"
     },
     "hs-index.json": {
-      "sha256": "741c97aaa0c72d6a65bd33482a590d88d1b31dae3a45814865db2c3f077846be",
+      "sha256": "2a0e39088d7cba17d7027455f12ca1a4336470250bc1c37740e3a6aa73f55346",
       "bytes": 8396670,
       "lop_du_lieu": "LUAT"
     },
     "hs-index-theo-ma.json": {
-      "sha256": "746bfa3ba7e881e65b615c8d8b981ca4b8c1cadb0d03d89c66a48f503597c215",
+      "sha256": "af32df3edc38ae67863b7bd68ba05725506263043a213a79f63e6dde6057bf85",
       "bytes": 9620534,
       "lop_du_lieu": "LUAT",
       "truong_lan": {
@@ -35,18 +35,18 @@
       }
     },
     "wiki-index.json": {
-      "sha256": "2838da168660bd4ae7e014e2607c8e31cf755ef4244266529c4d92d25864c464",
-      "bytes": 1693136,
+      "sha256": "3f1ab97012cb327fb489a5a17a705c91af226c8899095d764720c46c03777e96",
+      "bytes": 1693696,
       "lop_du_lieu": "BO_TRO"
     },
     "wiki-chunks.json": {
-      "sha256": "9f341034fee63c7ca8026baf26912d1817cf0231fbf00fe70c6b71965911a1c8",
-      "bytes": 13037317,
+      "sha256": "bab498515e91d0762212c2c23bf78e77b253829736383f50c66399f012e9aa10",
+      "bytes": 13038549,
       "lop_du_lieu": "BO_TRO"
     },
     "dieu-khoan.json": {
-      "sha256": "53d5d8f4563d3965de96647e8d3c4db5d0a9ccfdfa7a0c0a0f86ef19195a5476",
-      "bytes": 42093380,
+      "sha256": "02684d4aeb6b85a5738679c2cc1a41aa371f837f48a43dd2af44d3f3c42e133a",
+      "bytes": 42459102,
       "lop_du_lieu": "LUAT",
       "truong_lan": {
         "nguyen_van_nguon_a": "LUAT",
@@ -54,37 +54,37 @@
       }
     },
     "cas-index.json": {
-      "sha256": "851871058c3be232311e925c6685bf764de5966d56657e50cbb2d0d82788e86f",
+      "sha256": "311f8cf3105aef30803e7fd723e8b06417a887f867f154e2f79cf7f290372f4f",
       "bytes": 1236944,
       "lop_du_lieu": "LUAT"
     },
     "chinh-sach-mo-ta.json": {
-      "sha256": "27e6f04914d186370266c23334f852b448130592a05c05df28c985aac8ceecf3",
+      "sha256": "49179b0fe469bb62eeae58c2d7e6d37b31aaadb55ce0d091987982a760ab0409",
       "bytes": 49545,
       "lop_du_lieu": "BO_TRO"
     },
     "xuat-xu-fta.json": {
-      "sha256": "86023d044bb10dd66907cbee6208f173b514d0912baed5e8082209707ea2e521",
+      "sha256": "9342449c81c7975b791e60525dd84a196d2990153497e5e709606af0f73fed4c",
       "bytes": 18101914,
       "lop_du_lieu": "LUAT"
     },
     "pvtm.json": {
-      "sha256": "12121e103149ace3f3a987c0932148d3d105820079795add9327fb411ccdfea6",
+      "sha256": "9339579a4e690d5d17fa18a83a3b125cbef2bc5ed789ee8f66ef92d8e5eb4e41",
       "bytes": 61555,
       "lop_du_lieu": "LUAT"
     },
     "thu-tuc.json": {
-      "sha256": "47d1de6c1bf0599be35dd431753d3ab7ce408cc912e848371977a6b4f0a2a25d",
+      "sha256": "c42cb5d19ce6771e69b44f6a0fe2b21e5225132953bbea4578db8d9771055d64",
       "bytes": 158343,
       "lop_du_lieu": "LUAT"
     },
     "bien-gioi-van-chuyen.json": {
-      "sha256": "6a471141d05ec64b646560a68b8b94ae1e57122a58414a6b7074dfb61c2ec775",
+      "sha256": "05bdb0e8f08d7e65f29a0b6a5f08fbb49098fa83b423bfa54354f9d9f2365012",
       "bytes": 51296,
       "lop_du_lieu": "LUAT"
     },
     "shtt-bien-gioi.json": {
-      "sha256": "75ed9d2f14992dc140b354175e489282936f13d253a44c5121794753dd3851c6",
+      "sha256": "3b83a30a6301d79831988b818dabca2ed140c9d7c7436ddb5365d9aeda7a0dd6",
       "bytes": 19164,
       "lop_du_lieu": "LUAT",
       "truong_lan": {
@@ -94,7 +94,7 @@
       }
     },
     "ktstq-aeo.json": {
-      "sha256": "7ac5dbf0f796df4de66be1d5312e4ba53eedcbe3538dbefa9327d48ab74ae96e",
+      "sha256": "9ccc7a91a3daddcbb73cf70ea2a54ec216737cf7673ed4b3be9bc51bbddf5584",
       "bytes": 21154,
       "lop_du_lieu": "LUAT",
       "truong_lan": {
@@ -104,13 +104,13 @@
       }
     },
     "thuc-the.json": {
-      "sha256": "3820680a0df3086a0385f1efee6ead9dd283aa2b25cb337c1e55d9cd4c6ddeb7",
-      "bytes": 8854640,
+      "sha256": "105b9ed92a4f631b1d37c7ecc0bb9fecd302db17f0bb5a08b1b5d42eb5d8dee4",
+      "bytes": 8932926,
       "lop_du_lieu": "RUT_TU_LUAT"
     },
     "do-thi-plhq.json": {
-      "sha256": "4300353b665c50da4a99eec175b7544dc9f10949f167f73f51a4a5e84004774e",
-      "bytes": 15384651,
+      "sha256": "f5bbfd3ef732753f452cbb8f8cebf5026d31c18e984554f5d2123f9a5acd8d0b",
+      "bytes": 15530045,
       "lop_du_lieu": "RUT_TU_LUAT",
       "truong_lan": {
         "BAC_1_CONG_BO": "LUAT",
@@ -119,8 +119,8 @@
       }
     },
     "bang-thay-doi.json": {
-      "sha256": "5ee63ea2936a6c6c063bb6904f4e43c35883d94674f2c196ea4bc93fe0a438c8",
-      "bytes": 4959,
+      "sha256": "a646c861ebdad8733fe3ea4a2f8e671295790cdc0156f5d2b9028df8f37fab27",
+      "bytes": 28482,
       "lop_du_lieu": "LUAT"
     }
   }

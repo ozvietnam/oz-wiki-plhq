@@ -1,4 +1,4 @@
-# Quan hệ cũ – mới giữa các văn bản — 2026-12-15
+# Quan hệ cũ – mới giữa các văn bản — 2026-12-16
 
 Mũi tên đi từ văn bản MỚI tới văn bản bị tác động. Sinh tự động bằng `node tools/dung.mjs`.
 
@@ -81,6 +81,7 @@ flowchart LR
   n_131_2013_N__CP["131/2013/NĐ-CP<br/>còn hiệu lực"]
   n_47_2009_N__CP["47/2009/NĐ-CP<br/>hết hiệu lực"]
   n_109_2011_N__CP["109/2011/NĐ-CP<br/>hết hiệu lực"]
+  n_131_2025_QH15["131/2025/QH15<br/>còn hiệu lực"]
   n_147_2018_N__CP["147/2018/NĐ-CP<br/>hết hiệu lực một phần"]
   n_29_2017_N__CP["29/2017/NĐ-CP<br/>hết hiệu lực một phần"]
   n_70_2016_N__CP["70/2016/NĐ-CP<br/>hết hiệu lực một phần"]
@@ -173,6 +174,8 @@ flowchart LR
   n_13_2020_TT_BTC -->|sửa đổi từ 2020-04-20| n_13_2015_TT_BTC
   n_131_2013_N__CP -->|thay thế từ 2013-12-15| n_47_2009_N__CP
   n_131_2013_N__CP -->|thay thế từ 2013-12-15| n_109_2011_N__CP
+  n_131_2025_QH15 -->|sửa đổi Sửa đổi, bổ sung nhiều điều của Luật Sở hữu trí tuệ (Điều 1 khoản 1–71, gồm Điều 211 xử phạt hành vi nhập khẩu hàng hóa giả mạo về SHTT) từ 2026-04-01| n_50_2005_QH11
+  n_131_2025_QH15 -->|bãi bỏ Các điều 52, 101, 102, 103, 104, 105, 106 và 149 từ 2026-04-01| n_50_2005_QH11
   n_147_2018_N__CP -->|sửa đổi sửa đổi, bổ sung một số điều về điều kiện cơ sở đào tạo, huấn luyện và tuyển dụng thuyền viên từ 2018-10-24| n_29_2017_N__CP
   n_147_2018_N__CP -->|sửa đổi sửa đổi, bổ sung một số điều về điều kiện cung cấp dịch vụ bảo đảm an toàn hàng hải từ 2018-10-24| n_70_2016_N__CP
   n_147_2018_N__CP -->|sửa đổi sửa đổi, bổ sung một số điều về điều kiện kinh doanh khai thác cảng biển từ 2018-10-24| n_37_2017_N__CP
@@ -317,6 +320,7 @@ flowchart LR
   n_03_2021_TT_BYT["03/2021/TT-BYT<br/>hết hiệu lực"]
   n_09_2026_NQ_CP["09/2026/NQ-CP<br/>còn hiệu lực"]
   n_46_2026_N__CP["46/2026/NĐ-CP<br/>tạm ngưng"]
+  n_66_13_2026_NQ_CP["66.13/2026/NQ-CP<br/>tạm ngưng"]
   n_09_VBHN_BTTTT["09/VBHN-BTTTT<br/>còn hiệu lực"]
   n_22_2018_TT_BTTTT["22/2018/TT-BTTTT<br/>hết hiệu lực một phần"]
   n_09_VBHN_BYT["09/VBHN-BYT<br/>còn hiệu lực"]
@@ -440,6 +444,9 @@ flowchart LR
   n_12_2025_TT_BYT["12/2025/TT-BYT<br/>hết hiệu lực"]
   n_33_2026_TT_BCT["33/2026/TT-BCT<br/>còn hiệu lực"]
   n_41_2023_TT_BCT["41/2023/TT-BCT<br/>hết hiệu lực"]
+  n_3352_Q__BCT["3352/QĐ-BCT<br/>còn hiệu lực"]
+  n_36_2026_TT_BCT["36/2026/TT-BCT<br/>còn hiệu lực"]
+  n_37_2026_TT_BCT["37/2026/TT-BCT<br/>còn hiệu lực"]
   n_36_2026_TT_BKHCN["36/2026/TT-BKHCN<br/>còn hiệu lực"]
   n_10_2020_TT_BTTTT["10/2020/TT-BTTTT<br/>hết hiệu lực"]
   n_58_2015_TTLT_BCT_BKHCN["58/2015/TTLT-BCT-BKHCN<br/>hết hiệu lực"]
@@ -451,6 +458,7 @@ flowchart LR
   n_74_2018_N__CP["74/2018/NĐ-CP<br/>hết hiệu lực"]
   n_154_2018_N__CP["154/2018/NĐ-CP<br/>hết hiệu lực một phần"]
   n_13_2022_N__CP["13/2022/NĐ-CP<br/>hết hiệu lực"]
+  n_21_2017_TT_BCT["21/2017/TT-BCT<br/>còn hiệu lực"]
   n_396_2026_N__CP["396/2026/NĐ-CP<br/>còn hiệu lực"]
   n_41_2016_TT_BTTTT["41/2016/TT-BTTTT<br/>hết hiệu lực"]
   n_41_2026_TT_BXD["41/2026/TT-BXD<br/>còn hiệu lực"]
@@ -534,7 +542,8 @@ flowchart LR
   n_09_2024_TT_BYT -->|bãi bỏ từ 2024-07-26| n_06_2018_TT_BYT
   n_09_2024_TT_BYT -->|bãi bỏ từ 2024-07-26| n_48_2018_TT_BYT
   n_09_2024_TT_BYT -->|bãi bỏ từ 2024-07-26| n_03_2021_TT_BYT
-  n_09_2026_NQ_CP -->|tạm ngưng| n_46_2026_N__CP
+  n_09_2026_NQ_CP -->|tạm ngưng Tạm ngưng hiệu lực áp dụng đến hết ngày 15-04-2026 từ 2026-02-04| n_46_2026_N__CP
+  n_09_2026_NQ_CP -->|tạm ngưng Tạm ngưng hiệu lực áp dụng đến hết ngày 15-04-2026 từ 2026-02-04| n_66_13_2026_NQ_CP
   n_09_VBHN_BTTTT -->|hợp nhất| n_22_2018_TT_BTTTT
   n_09_VBHN_BTTTT -->|hợp nhất| n_11_2024_TT_BTTTT
   n_09_VBHN_BYT -->|hợp nhất| n_06_2011_TT_BYT
@@ -589,7 +598,8 @@ flowchart LR
   n_15_2021_TT_BNNPTNT -->|sửa đổi từ 2022-01-21| n_05_2015_TT_BNNPTNT
   n_15_2021_TT_BNNPTNT -->|sửa đổi từ 2022-01-21| n_33_2014_TT_BNNPTNT
   n_15_2024_TT_BYT -->|thay thế từ 2024-11-02| n_28_2021_TT_BYT
-  n_15_2026_NQ_CP -->|tạm ngưng| n_46_2026_N__CP
+  n_15_2026_NQ_CP -->|tạm ngưng Tạm ngưng hiệu lực áp dụng cho đến khi Luật An toàn thực phẩm (sửa đổi) và Nghị định hướng dẫn có hiệu lực thi hành từ 2026-04-06| n_46_2026_N__CP
+  n_15_2026_NQ_CP -->|tạm ngưng Tạm ngưng hiệu lực áp dụng cho đến khi Luật An toàn thực phẩm (sửa đổi) và Nghị định hướng dẫn có hiệu lực thi hành từ 2026-04-06| n_66_13_2026_NQ_CP
   n_1536_Q__BYT -->|sửa đổi từ 2026-05-28| n_7866_Q__BYT
   n_155_2018_N__CP -->|sửa đổi| n_15_2018_N__CP
   n_155_2018_N__CP -->|sửa đổi| n_06_2011_TT_BYT
@@ -660,6 +670,8 @@ flowchart LR
   n_33_2024_N__CP -->|bãi bỏ bãi bỏ một số hóa chất thuộc Phụ lục I và Phụ lục V NĐ 113/2017/NĐ-CP được sửa đổi, bổ sung bởi NĐ 82/2022/NĐ-CP từ 2024-05-19| n_82_2022_N__CP
   n_33_2024_N__CP -->|bãi bỏ Điều 6 và Điều 7 NĐ 17/2020/NĐ-CP (sửa đổi, bãi bỏ quy định NĐ 38/2014/NĐ-CP và NĐ 77/2016/NĐ-CP về hóa chất Công ước CWC) từ 2024-05-19| n_17_2020_N__CP
   n_33_2026_TT_BCT -->|thay thế| n_41_2023_TT_BCT
+  n_3352_Q__BCT -->|sửa đổi Đính chính lỗi kỹ thuật tại Mục III và Mục V Sửa đổi 01:2026 QCVN 04A:2020/BCT (Phụ lục III) từ 2026-12-11| n_36_2026_TT_BCT
+  n_3352_Q__BCT -->|sửa đổi Đính chính lỗi kỹ thuật tại Mục III và Mục VII Sửa đổi 01:2026 QCVN 08:2020/BCT (Phụ lục III) từ 2026-12-11| n_37_2026_TT_BCT
   n_34_2018_TT_BNNPTNT -->|sửa đổi từ 2019-01-01| n_33_2014_TT_BNNPTNT
   n_34_2018_TT_BNNPTNT -->|sửa đổi từ 2019-01-01| n_20_2017_TT_BNNPTNT
   n_34_2025_TT_BYT -->|sửa đổi từ 2025-08-18| n_06_2011_TT_BYT
@@ -677,6 +689,7 @@ flowchart LR
   n_37_2026_N__CP -->|bãi bỏ từ 2026-07-01| n_13_2022_N__CP
   n_37_2026_N__CP -->|bãi bỏ từ 2026-01-23| n_43_2017_N__CP
   n_37_2026_N__CP -->|bãi bỏ từ 2026-01-23| n_111_2021_N__CP
+  n_37_2026_TT_BCT -->|sửa đổi Ban hành Sửa đổi 01:2026 QCVN 01:2017/BCT về mức giới hạn Formaldehyt và Amin thơm trong sản phẩm dệt may từ 2026-07-01| n_21_2017_TT_BCT
   n_396_2026_N__CP -->|sửa đổi khoản 2 Điều 18, các khoản 6, 7, 8, 9 và bổ sung khoản 10 Điều 20, thay thế Mẫu số 01, 04A, 04G, 05, 06, 07A Phụ lục V từ 2026-12-12| n_06_2022_N__CP
   n_396_2026_N__CP -->|bãi bỏ khoản 3 Điều 20a; Mẫu số 11, Mẫu số 12 Phụ lục V từ 2026-12-12| n_06_2022_N__CP
   n_41_2016_TT_BTTTT -->|sửa đổi từ 2017-03-01| n_16_2015_TT_BTTTT
