@@ -116,7 +116,7 @@ Các bước triển khai đi từ chắc lõi dữ liệu đến mở rộng li
 ### Wave 33 — Vận hành nền 12 luồng & Mở rộng cho Mảnh ghép mới
 - **Mục tiêu:** Duy trì nhịp cập nhật văn bản 2026–2027 (trọng tâm mốc cắt chuyển `31/12/2026 → 01/01/2027`), đồng bộ nâng cấp `hs-code-api` và chuẩn hoá khuôn cho các repo kế tiếp trong hệ sinh thái.
 - **Hạng mục chính:**
-  - Vận hành đều 12 luồng trong [docs/luong-cong-viec.md](luong-cong-viec.md): nạp kịp thời VBQPPL mới, phụ lục KTCN mới (`Luồng 10`), giữ đồ thị `data/sua-doi-dieu/` và `xac_minh.dieu_khoan` đạt chuẩn bậc A.
+  - Vận hành đều 12 luồng trong [docs/luong-cong-viec.md](../luong-cong-viec.md): nạp kịp thời VBQPPL mới, phụ lục KTCN mới (`Luồng 10`), giữ đồ thị `data/sua-doi-dieu/` và `xac_minh.dieu_khoan` đạt chuẩn bậc A.
   - Hỗ trợ PR nâng `scripts/sync-plhq.mjs` bên `hs-code-api` lên chuẩn `1.7.0` (đọc qua Release bất biến + `dist/manifest.json`, giữ `quan_he`, `xac_minh.chan`, `trang_thai_dieu`, `lich_su_tac_dong`, `anh_xa_ahtn_cu`).
   - Đóng gói mẫu hợp đồng dữ liệu ("cắm vào hệ sinh thái") để các mảnh ghép XNK tiếp theo (FTA/Xuất xứ, Freight, Rà soát tờ khai) tái sử dụng ngay chuẩn `khoa()`, `van`, `tai_ngay` và `lop_du_lieu`.
 
@@ -124,7 +124,7 @@ Các bước triển khai đi từ chắc lõi dữ liệu đến mở rộng li
 
 ## Phần 5 — Trạng thái thực thi Làn sóng 30–33 & Kết quả đo lường
 
-> **Mẫu tích hợp thực chiến (`1.7.0` / `lop-kho@1`):** Xem hướng dẫn copy-paste cho `hs-code-api/scripts/sync-plhq.mjs`, `ozplugin` và các repo XNK mới tại **[docs/mau-tich-hop-he-sinh-thai.md](mau-tich-hop-he-sinh-thai.md)**.
+> **Mẫu tích hợp thực chiến (`1.7.0` / `lop-kho@1`):** Xem hướng dẫn copy-paste cho `hs-code-api/scripts/sync-plhq.mjs`, `ozplugin` và các repo XNK mới tại **[docs/mau-tich-hop-he-sinh-thai.md](../mau-tich-hop-he-sinh-thai.md)**.
 
 | Làn sóng | PR / Issue tham chiếu | Trạng thái | Kết quả triển khai cốt lõi |
 |---|---|---|---|

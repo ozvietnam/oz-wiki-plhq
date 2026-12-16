@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // CLI cập nhật bảng Sức khoẻ vận hành (V2/V3) từ JSON đầu ra của 5 việc theo lịch.
 //   node tools/suc-khoe.mjs --loai <radar-va-hieu-luc|tram-hai-quan|tu-tai-toan-van|ngu-mo|bao-cao-tuan>
-//                           [--tu-json <file>] [--body-cu <file>] [--ghi-markdown <file>]
+//                           [--tu-json <file>] [--nap-json <file>] [--body-cu <file>] [--ghi-markdown <file>]
 //                           [--cap-nhat-issue] [--repo <owner/repo>] [--tieu-de <title>]
 //                           [--in-actions] [--exit-on-loi] [--json]
 import { execFileSync } from 'node:child_process';
@@ -32,6 +32,7 @@ export function docThamSoCli(argv) {
   const opts = {
     loai: null,
     tuJson: null,
+    napJson: null,
     bodyCu: null,
     ghiMarkdown: null,
     capNhatIssue: false,
@@ -50,6 +51,8 @@ export function docThamSoCli(argv) {
     else if (a.startsWith('--loai=')) opts.loai = a.slice('--loai='.length);
     else if (a === '--tu-json' && argv[i + 1]) opts.tuJson = argv[++i];
     else if (a.startsWith('--tu-json=')) opts.tuJson = a.slice('--tu-json='.length);
+    else if (a === '--nap-json' && argv[i + 1]) opts.napJson = argv[++i];
+    else if (a.startsWith('--nap-json=')) opts.napJson = a.slice('--nap-json='.length);
     else if (a === '--body-cu' && argv[i + 1]) opts.bodyCu = argv[++i];
     else if (a.startsWith('--body-cu=')) opts.bodyCu = a.slice('--body-cu='.length);
     else if (a === '--ghi-markdown' && argv[i + 1]) opts.ghiMarkdown = argv[++i];
@@ -123,7 +126,7 @@ function capNhatLenGithubIssue({ repo, tieuDe, issueHienTai, markdownPath }) {
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   const opts = docThamSoCli(process.argv.slice(2));
   if (opts.help || !opts.loai) {
-    console.log('Cách dùng: node tools/suc-khoe.mjs --loai <viec> [--tu-json <file>] [--body-cu <file>] [--ghi-markdown <file>] [--cap-nhat-issue] [--in-actions] [--exit-on-loi] [--json]');
+    console.log('Cách dùng: node tools/suc-khoe.mjs --loai <viec> [--tu-json <file>] [--nap-json <file>] [--body-cu <file>] [--ghi-markdown <file>] [--cap-nhat-issue] [--in-actions] [--exit-on-loi] [--json]');
     process.exit(opts.help ? 0 : 2);
   }
 
@@ -156,6 +159,18 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     rawInput = { ...rawInput, nhu_cau_ok: false, nhu_cau_loi: opts.loiNhuCau };
   }
 
+  let napData = null;
+  if (opts.napJson && existsSync(opts.napJson)) {
+    const napTxt = readFileSync(opts.napJson, 'utf8').trim();
+    if (napTxt) {
+      try {
+        napData = JSON.parse(napTxt);
+      } catch (err) {
+        console.warn(`::warning::Không đọc được --nap-json (${opts.napJson}): ${err.message}`);
+      }
+    }
+  }
+
   let bodyCu = '';
   let issueHienTai = null;
   if (opts.bodyCu && existsSync(opts.bodyCu)) {
@@ -183,7 +198,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
           soLanCanhBaoTruoc: soLanTruoc,
         }),
       }
-    : converter(rawInput, { soLanCanhBaoTruoc: soLanTruoc });
+    : converter(rawInput, { soLanCanhBaoTruoc: soLanTruoc, napData });
   const bangMoi = capNhatBangSucKhoe(bangCu, banGhiMoi);
   const markdown = taoNoiDungTheSucKhoe(bangMoi, { luc });
 

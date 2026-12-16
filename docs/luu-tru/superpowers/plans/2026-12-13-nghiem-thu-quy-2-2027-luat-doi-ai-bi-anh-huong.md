@@ -30,5 +30,5 @@
 
 ## 3. Tài liệu đồng bộ & bước tiếp theo sang Quý 3/2027
 
-- Đã cập nhật đồng bộ kiến trúc `1.8.0` trên [README.md](../../../README.md), [docs/SO-DO-HE-THONG.md](../../SO-DO-HE-THONG.md), [docs/mcp-server.md](../../mcp-server.md), [docs/tich-hop.md](../../tich-hop.md), [docs/mau-tich-hop-he-sinh-thai.md](../../mau-tich-hop-he-sinh-thai.md) và [docs/luoc-do-so-dang-ky.md](../../luoc-do-so-dang-ky.md).
+- Đã cập nhật đồng bộ kiến trúc `1.8.0` trên [README.md](../../../../README.md), [docs/SO-DO-HE-THONG.md](../../../SO-DO-HE-THONG.md), [docs/mcp-server.md](../../../mcp-server.md), [docs/tich-hop.md](../../../tich-hop.md), [docs/mau-tich-hop-he-sinh-thai.md](../../../mau-tich-hop-he-sinh-thai.md) và [docs/luoc-do-so-dang-ky.md](../../../luoc-do-so-dang-ky.md).
 - Đã hoàn tất đặc tả thiết kế Quý 3/2027 ("Bộ hồ sơ tuân thủ theo lô hàng" — `ho-so-tuan-thu@1`): [2026-12-13-quy-3-2027-bo-ho-so-tuan-thu-theo-lo-hang-design.md](../specs/2026-12-13-quy-3-2027-bo-ho-so-tuan-thu-theo-lo-hang-design.md).

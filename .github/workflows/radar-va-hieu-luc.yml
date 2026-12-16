@@ -94,7 +94,23 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if [ -f /tmp/radar.json ]; then
-            node tools/suc-khoe.mjs --loai radar-va-hieu-luc --tu-json /tmp/radar.json --cap-nhat-issue --in-actions --exit-on-loi
+            NAP_ARG=""
+            if [ -f /tmp/nap-radar.json ]; then
+              NAP_ARG="--nap-json /tmp/nap-radar.json"
+            fi
+            node -e '
+              const fs = require("fs");
+              const radar = JSON.parse(fs.readFileSync("/tmp/radar.json", "utf8"));
+              if (fs.existsSync("/tmp/nap-radar.json")) {
+                const nap = JSON.parse(fs.readFileSync("/tmp/nap-radar.json", "utf8"));
+                const boQuaHopLe = new Set(["DA_CO_TRONG_SO", "DA_CO_TEP_SLUG", "SO_HIEU_CHI_VIEN_DAN", "DA_BO_QUA_SO_LOAI_TRU", "THIEU_HOAC_SAI_SO_HIEU", "THIEU_NGAY_BAN_HANH", "NGUON_KHONG_PHAI_BAC_A_VN"]);
+                const daTao = (nap.da_tao || []).filter((x) => x && x.nguon_ung_vien !== "nhu_cau").length;
+                const boQua = (nap.bo_qua || []).filter((x) => x && x.nguon_ung_vien !== "nhu_cau" && boQuaHopLe.has(String(x.ly_do || ""))).length;
+                radar.da_xu_ly_thuc_te = daTao + boQua;
+              }
+              fs.writeFileSync("/tmp/radar-suc-khoe.json", JSON.stringify(radar));
+            '
+            node tools/suc-khoe.mjs --loai radar-va-hieu-luc --tu-json /tmp/radar-suc-khoe.json $NAP_ARG --cap-nhat-issue --in-actions --exit-on-loi
           fi
 
   canh-hieu-luc:
