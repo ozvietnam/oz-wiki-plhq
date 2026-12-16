@@ -45,10 +45,15 @@ function laTbTchqDoc(doc) {
 function nguSleep(ms, signal = null) {
   if (ms <= 0) return Promise.resolve();
   return new Promise((resolveSleep) => {
-    const t = setTimeout(resolveSleep, ms);
+    let onAbort = null;
+    const t = setTimeout(() => {
+      if (signal && onAbort) signal.removeEventListener('abort', onAbort);
+      resolveSleep();
+    }, ms);
     if (signal) {
       if (signal.aborted) { clearTimeout(t); resolveSleep(); return; }
-      signal.addEventListener('abort', () => { clearTimeout(t); resolveSleep(); }, { once: true });
+      onAbort = () => { clearTimeout(t); resolveSleep(); };
+      signal.addEventListener('abort', onAbort, { once: true });
     }
   });
 }
@@ -88,10 +93,10 @@ export function docCauHinh9Router({ env = process.env, envPath = null, batBuoc =
   return { baseUrl, apiKey, keyName };
 }
 
-function suyRaKieuEndpoint(baseUrl, apiKey, explicitProto = null) {
+export function suyRaKieuEndpoint(baseUrl, apiKey, explicitProto = null) {
   if (explicitProto === 'ollama' || explicitProto === 'openai') return explicitProto;
-  if (!apiKey) return 'ollama';
   if (/\/v1$/i.test(String(baseUrl || '').trim())) return 'openai';
+  if (!apiKey) return 'ollama';
   return 'openai';
 }
 
@@ -105,11 +110,15 @@ export function docCauHinhKetNoiPha2({
   soatKieu = null,
 } = {}) {
   const r9 = config9Router || docCauHinh9Router({ env, envPath, batBuoc: false });
-  const rawVietUrl = String(vietUrl || env.OZ_GPU_URL || r9.baseUrl || '').trim().replace(/\/+$/, '');
-  const vietKey = rawVietUrl === r9.baseUrl ? r9.apiKey : String(env.OZ_GPU_API_KEY || (rawVietUrl === r9.baseUrl ? r9.apiKey : '')).trim();
-  const vietProto = suyRaKieuEndpoint(rawVietUrl, vietKey, vietKieu || (env.OZ_GPU_URL && !vietUrl ? 'ollama' : null));
+  const rawVietUrl = String(
+    vietUrl || (config9Router ? config9Router.baseUrl : env.OZ_GPU_URL || r9.baseUrl) || env.OZ_GPU_URL || '',
+  ).trim().replace(/\/+$/, '');
+  const vietKey = rawVietUrl === r9.baseUrl ? r9.apiKey : String(env.OZ_GPU_API_KEY || '').trim();
+  const vietProto = suyRaKieuEndpoint(rawVietUrl, vietKey, vietKieu);
 
-  const rawSoatUrl = String(soatUrl || env.OZ_GPU_SOAT_URL || r9.baseUrl || rawVietUrl).trim().replace(/\/+$/, '');
+  const rawSoatUrl = String(
+    soatUrl || (config9Router ? config9Router.baseUrl : env.OZ_GPU_SOAT_URL || r9.baseUrl) || env.OZ_GPU_SOAT_URL || rawVietUrl,
+  ).trim().replace(/\/+$/, '');
   const soatKey = rawSoatUrl === r9.baseUrl ? r9.apiKey : String(env.OZ_GPU_SOAT_API_KEY || '').trim();
   const soatProto = suyRaKieuEndpoint(rawSoatUrl, soatKey, soatKieu);
 
@@ -293,6 +302,7 @@ async function goi9RouterChat({
   temperature = 0.2,
   timeoutMs = 90000,
   fetchImpl = globalThis.fetch,
+  sleepImpl = nguSleep,
   stopSignal = null,
   retryMaxWaitMs = MAC_DINH_RETRY_MAX_WAIT_MS,
 }) {
@@ -351,7 +361,7 @@ async function goi9RouterChat({
       if (stopSignal?.aborted) throw new Error('DA_NHAN_LENH_DUNG');
       errAttempts += 1;
       if (errAttempts < 3) {
-        await nguSleep(2000 * errAttempts, stopSignal);
+        await sleepImpl(2000 * errAttempts, stopSignal);
         continue;
       }
       throw err;
@@ -361,12 +371,20 @@ async function goi9RouterChat({
     }
 
     if ((res.status === 429 || res.status === 503) && waitedMs < retryMaxWaitMs) {
-      const retryAfterSec = Number(res.headers?.get?.('Retry-After'));
+      const rawRetry = res.headers?.get?.('Retry-After');
+      const trimmedRetry = rawRetry === null || rawRetry === undefined ? '' : String(rawRetry).trim();
+      let retryAfterSec = trimmedRetry !== '' ? Number(trimmedRetry) : NaN;
+      if (!Number.isFinite(retryAfterSec) && trimmedRetry !== '') {
+        const retryDateMs = Date.parse(trimmedRetry);
+        if (Number.isFinite(retryDateMs)) {
+          retryAfterSec = Math.max(0, Math.ceil((retryDateMs - Date.now()) / 1000));
+        }
+      }
       const waitMs = Number.isFinite(retryAfterSec) && retryAfterSec >= 0
         ? Math.min(retryAfterSec * 1000, 60_000)
         : 20_000;
       waitedMs += Math.max(waitMs, 1000);
-      await nguSleep(waitMs, stopSignal);
+      await sleepImpl(waitMs, stopSignal);
       continue;
     }
 
@@ -399,7 +417,7 @@ async function goi9RouterChat({
     if (!res.ok) {
       if (res.status >= 500 && errAttempts < 2) {
         errAttempts += 1;
-        await nguSleep(2000 * errAttempts, stopSignal);
+        await sleepImpl(2000 * errAttempts, stopSignal);
         continue;
       }
       throw new Error(`${isOllama ? 'Ollama' : '9Router'} HTTP ${res.status} (${model}): ${data?.error?.message || data?.error || text.slice(0, 200)}`);
@@ -611,6 +629,7 @@ async function goiModelVietVoiDuPhong({
   modelViet,
   prompt,
   fetchImpl,
+  sleepImpl = nguSleep,
   allowFallback = true,
   stopSignal = null,
 }) {
@@ -634,6 +653,7 @@ async function goiModelVietVoiDuPhong({
         temperature: 0.2,
         timeoutMs,
         fetchImpl,
+        sleepImpl,
         stopSignal,
       });
       const parsed = bocJsonTuPhanHoi(res.content) || bocJsonTuPhanHoi(res.reasoning);
@@ -657,6 +677,7 @@ async function xuLyMotVanBanPha2(item, {
   modelViet,
   modelSoat,
   fetchImpl,
+  sleepImpl = nguSleep,
   allowFallback = true,
   stopSignal = null,
 }) {
@@ -675,6 +696,7 @@ async function xuLyMotVanBanPha2(item, {
         modelViet,
         prompt: dungPromptViet(doc, selectedClauses, gopY),
         fetchImpl,
+        sleepImpl,
         allowFallback,
         stopSignal,
       });
@@ -723,6 +745,7 @@ async function xuLyMotVanBanPha2(item, {
       temperature: 0.1,
       timeoutMs: 90000,
       fetchImpl,
+      sleepImpl,
       stopSignal,
     });
 
@@ -814,6 +837,11 @@ async function xuLyMotVanBanPha2(item, {
   return { status: 'tu_choi', record: lastReject };
 }
 
+function docLuongMacDinh() {
+  const envConc = Number(process.env.OZ_GPU_LUONG);
+  return Number.isInteger(envConc) && envConc >= 1 ? envConc : MAC_DINH_CONCURRENCY;
+}
+
 /**
  * Chạy Ngủ mơ Pha 2 cho danh sách ứng viên đã lọc.
  */
@@ -823,7 +851,7 @@ export async function chayNguMoPha2({
   resume = false,
   slug = null,
   nhanh = false,
-  concurrency = MAC_DINH_CONCURRENCY,
+  concurrency = docLuongMacDinh(),
   modelViet = process.env.OZ_GPU_MODEL || MAC_DINH_MODEL_VIET,
   modelSoat = MAC_DINH_MODEL_SOAT,
   vietUrl = null,
@@ -836,6 +864,7 @@ export async function chayNguMoPha2({
   today = homNay(),
   config9Router = null,
   fetchImpl = globalThis.fetch,
+  sleepImpl = nguSleep,
   stopSignal = null,
 } = {}) {
   const resolvedKetQua = ketQuaPath ? resolve(root, ketQuaPath) : null;
@@ -844,7 +873,7 @@ export async function chayNguMoPha2({
   const effectiveResume = resume || Boolean(resolvedKetQua);
 
   const so = napSo(root);
-  if (resolvedXuatVao) {
+  if (resolvedXuatVao && !existsSync(resolvedXuatVao)) {
     const allInit = chonUngVienNguMoPha2(so, root, { limit, resume: effectiveResume, slug, nhanh, today });
     xuatDanhSachVaoJsonl(
       resolvedXuatVao,
@@ -912,6 +941,7 @@ export async function chayNguMoPha2({
           modelViet,
           modelSoat,
           fetchImpl,
+          sleepImpl,
           allowFallback,
           stopSignal,
         });

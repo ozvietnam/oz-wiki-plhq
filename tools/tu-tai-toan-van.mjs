@@ -402,7 +402,9 @@ export function timUngVienTuTai({
     deduped.push(item);
   }
 
-  const maxCount = Number.isInteger(limit) && limit > 0 ? limit : MAC_DINH_LIMIT;
+  const maxCount = limit === 0
+    ? deduped.length
+    : (Number.isInteger(limit) && limit > 0 ? limit : MAC_DINH_LIMIT);
   const duocChon = slugFilter ? deduped : deduped.slice(0, maxCount);
 
   tamHoanHetHieuLuc.sort((a, b) => a.slug.localeCompare(b.slug));
@@ -1096,6 +1098,7 @@ export async function chayTuTaiToanVan({
       da_ghi_chan: da_ghi_chan.length,
       bo_qua_can_thu_cong: bo_qua_can_thu_cong.length,
       that_bai: that_bai.length,
+      da_ngat_an_toan: Boolean(stopSignal?.aborted),
     },
     ung_vien: discovery.duoc_chon.map(thuGonUngVien),
     tam_hoan_het_hieu_luc: discovery.tam_hoan_het_hieu_luc || [],
@@ -1307,11 +1310,11 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const opts = docThamSoCli(process.argv.slice(2));
   if (opts.help) {
     console.log(
-      'Cách dùng: node tools/tu-tai-toan-van.mjs [--limit 5] [--slug <slug>] [--max-file-mb 25] [--cho-phep-tai-het-hieu-luc] [--dry-run] [--json] [--markdown <file>] [--root <dir>] [--help]',
+      'Cách dùng: node tools/tu-tai-toan-van.mjs [--limit 5|0] [--slug <slug>] [--max-file-mb 25] [--cho-phep-tai-het-hieu-luc] [--ket-qua <file.jsonl>] [--xuat-vao <file.jsonl>] [--dry-run] [--json] [--markdown <file>] [--root <dir>] [--help]',
     );
     process.exit(0);
   }
-  if (!Number.isInteger(opts.limit) || opts.limit < 1) {
+  if (!Number.isInteger(opts.limit) || opts.limit < 0) {
     console.error(`--limit không hợp lệ: ${opts.limit}`);
     process.exit(2);
   }
@@ -1356,7 +1359,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       inBaoCaoText(res);
     }
 
-    process.exit(res.that_bai.length > 0 ? 1 : 0);
+    process.exit(res.that_bai.length > 0 && !stopController.signal.aborted ? 1 : 0);
   } catch (err) {
     console.error(`LỖI: ${err?.message || err}`);
     process.exit(1);
