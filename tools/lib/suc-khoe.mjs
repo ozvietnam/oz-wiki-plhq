@@ -53,6 +53,37 @@ function chuanLyDo(lyDo) {
   return out;
 }
 
+export const TRAM_PHU_THUOC_IP_VN = Object.freeze(['pvtm', 'customs']);
+
+const LY_DO_BO_QUA_DA_XU_LY = new Set([
+  'DA_CO_TRONG_SO',
+  'DA_CO_TEP_SLUG',
+  'SO_HIEU_CHI_VIEN_DAN',
+  'DA_BO_QUA_SO_LOAI_TRU',
+  'THIEU_HOAC_SAI_SO_HIEU',
+  'THIEU_NGAY_BAN_HANH',
+  'NGUON_KHONG_PHAI_BAC_A_VN',
+]);
+
+export function laTramPhuThuocIpVn(tram) {
+  return TRAM_PHU_THUOC_IP_VN.includes(String(tram || '').trim().toLowerCase());
+}
+
+/**
+ * Tính số lượng văn bản radar đã được xử lý thực tế từ đầu ra của `tools/nap-stub-radar.mjs`.
+ */
+export function tinhDaXuLyTuNap(napData = null) {
+  if (!napData || typeof napData !== 'object') return 0;
+  if (Array.isArray(napData.da_tao) || Array.isArray(napData.bo_qua)) {
+    const daTao = (napData.da_tao || []).filter((x) => x?.nguon_ung_vien !== 'nhu_cau').length;
+    const boQuaHopLe = (napData.bo_qua || []).filter(
+      (x) => x?.nguon_ung_vien !== 'nhu_cau' && LY_DO_BO_QUA_DA_XU_LY.has(String(x?.ly_do || '')),
+    ).length;
+    return daTao + boQuaHopLe;
+  }
+  return chuanSo(napData?.thong_ke?.da_tao ?? 0);
+}
+
 /**
  * Hàm chuẩn duy nhất tính trạng thái sức khoẻ vận hành (`OK` | `CANH_BAO` | `LOI`).
  */
@@ -62,6 +93,8 @@ export function tinhTrangThaiSucKhoe({
   daXuLy = 0,
   lyDo = [],
   soLanCanhBaoTruoc = 0,
+  epLoiNgay = false,
+  khongTichLuyLoi = false,
 } = {}) {
   const cv = chuanSo(conViec);
   const dxl = chuanSo(daXuLy);
@@ -70,6 +103,14 @@ export function tinhTrangThaiSucKhoe({
 
   if (khongLamKhiConViec && !reasons.some((r) => /xử lý 0|da_xu_ly/i.test(r))) {
     reasons.push(`Còn ${cv} việc chờ nhưng xử lý 0`);
+  }
+
+  if (epLoiNgay) {
+    return {
+      trang_thai: 'LOI',
+      so_lan_canh_bao_lien_tiep: chuanSo(soLanCanhBaoTruoc) + 1,
+      ly_do: reasons.length ? reasons : ['Phát hiện lỗi nghiêm trọng khi chạy'],
+    };
   }
 
   const coVanDe = Boolean(loiNguon) || khongLamKhiConViec || reasons.length > 0;
@@ -81,6 +122,14 @@ export function tinhTrangThaiSucKhoe({
     };
   }
 
+  if (khongTichLuyLoi) {
+    return {
+      trang_thai: 'CANH_BAO',
+      so_lan_canh_bao_lien_tiep: 1,
+      ly_do: reasons.length ? reasons : ['Cảnh báo trạm phụ thuộc IP Việt Nam'],
+    };
+  }
+
   const lienTiep = chuanSo(soLanCanhBaoTruoc) + 1;
   return {
     trang_thai: lienTiep >= 3 ? 'LOI' : 'CANH_BAO',
@@ -89,8 +138,27 @@ export function tinhTrangThaiSucKhoe({
   };
 }
 
-function taoBanGhi({ viec, luc, loiNguon = false, conViec = 0, daXuLy = 0, moi = 0, lyDo = [], soLanCanhBaoTruoc = 0 }) {
-  const kq = tinhTrangThaiSucKhoe({ loiNguon, conViec, daXuLy, lyDo, soLanCanhBaoTruoc });
+function taoBanGhi({
+  viec,
+  luc,
+  loiNguon = false,
+  conViec = 0,
+  daXuLy = 0,
+  moi = 0,
+  lyDo = [],
+  soLanCanhBaoTruoc = 0,
+  epLoiNgay = false,
+  khongTichLuyLoi = false,
+}) {
+  const kq = tinhTrangThaiSucKhoe({
+    loiNguon,
+    conViec,
+    daXuLy,
+    lyDo,
+    soLanCanhBaoTruoc,
+    epLoiNgay,
+    khongTichLuyLoi,
+  });
   return {
     viec,
     luc: luc || new Date().toISOString(),
@@ -103,28 +171,65 @@ function taoBanGhi({ viec, luc, loiNguon = false, conViec = 0, daXuLy = 0, moi =
   };
 }
 
-export function banGhiTuRadar(raw = {}, { luc = null, soLanCanhBaoTruoc = 0 } = {}) {
+export function banGhiTuRadar(raw = {}, { luc = null, soLanCanhBaoTruoc = 0, napData = null } = {}) {
+  const loiTram = Array.isArray(raw?.loi_tram) ? raw.loi_tram : [];
+  const canhBaoTram = Array.isArray(raw?.canh_bao_tram) ? raw.canh_bao_tram : [];
+  const tramThanhCong = Array.isArray(raw?.tram_thanh_cong) ? raw.tram_thanh_cong : [];
+  const isOffline = Boolean(raw?.che_do?.startsWith('offline'));
+  const tatCaTramChet = !isOffline && Array.isArray(raw?.tram_thanh_cong) && tramThanhCong.length === 0;
+
   const lyDo = [];
-  for (const e of raw?.loi_tram || []) {
+  for (const e of loiTram) {
     lyDo.push(`${e?.tram || 'tram'}: ${e?.loi || 'lỗi trạm'}`);
   }
-  for (const c of raw?.canh_bao_tram || []) {
+  for (const c of canhBaoTram) {
     lyDo.push(`${c?.tram || 'tram'}: ${c?.loi || 'cảnh báo trạm'}`);
   }
-  if (!raw?.che_do?.startsWith('offline') && Array.isArray(raw?.tram_thanh_cong) && raw.tram_thanh_cong.length === 0) {
+  if (tatCaTramChet) {
     lyDo.push('Không có trạm radar nào kết nối thành công');
   }
+
   const moi = chuanSo(raw?.thong_ke?.moi ?? raw?.moi?.length ?? 0);
-  const loiNguon = lyDo.length > 0;
+  let daXuLy = 0;
+  if (raw?.da_xu_ly_thuc_te != null) {
+    daXuLy = chuanSo(raw.da_xu_ly_thuc_te);
+  } else if (napData && typeof napData === 'object') {
+    const tuNap = tinhDaXuLyTuNap(napData);
+    const tuIssue = raw?.so_issue_da_mo != null ? chuanSo(raw.so_issue_da_mo) : 0;
+    daXuLy = Math.max(tuNap, tuIssue);
+  } else if (raw?.da_xu_ly != null) {
+    daXuLy = chuanSo(raw.da_xu_ly);
+  } else {
+    daXuLy = lyDo.length === 0 ? moi : 0;
+  }
+
+  if (moi > 0 && daXuLy > 0 && daXuLy < moi) {
+    lyDo.push(`Chỉ xử lý ${daXuLy}/${moi} văn bản mới`);
+  }
+
+  const chuaXuLyKhiCoMoi = moi > 0 && daXuLy === 0;
+  const epLoiNgay = tatCaTramChet || chuaXuLyKhiCoMoi;
+  const cacTramCoVanDe = [...loiTram, ...canhBaoTram];
+  const chiLoiTramIpVn =
+    cacTramCoVanDe.length > 0 && cacTramCoVanDe.every((x) => laTramPhuThuocIpVn(x?.tram));
+  const khongTichLuyLoi =
+    !epLoiNgay &&
+    !isOffline &&
+    tramThanhCong.length >= 3 &&
+    chiLoiTramIpVn &&
+    (moi === 0 || daXuLy >= moi);
+
   return taoBanGhi({
     viec: 'radar-va-hieu-luc',
     luc: luc || raw?.thoi_gian,
-    loiNguon,
+    loiNguon: lyDo.length > 0,
     conViec: moi,
-    daXuLy: loiNguon ? 0 : moi,
+    daXuLy,
     moi,
     lyDo,
     soLanCanhBaoTruoc,
+    epLoiNgay,
+    khongTichLuyLoi,
   });
 }
 

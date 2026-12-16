@@ -17,7 +17,7 @@
 
 ## 2. Phương án kiến trúc được chọn (`B3 + B4`)
 
-Do `V6` xác nhận phương án `B1` (`headless` trên máy Việt Nam) bị `customs.gov.vn` chặn CAPTCHA ngay lượt đầu, dự án **chốt phương án `B3 + B4`** theo [đặc tả Q1/2027](../superpowers/specs/2026-12-11-quy-1-2027-va-giac-quan-design.md):
+Do `V6` xác nhận phương án `B1` (`headless` trên máy Việt Nam) bị `customs.gov.vn` chặn CAPTCHA ngay lượt đầu, dự án **chốt phương án `B3 + B4`** theo [đặc tả Q1/2027](../luu-tru/superpowers/specs/2026-12-11-quy-1-2027-va-giac-quan-design.md):
 
 1. **`B3` (Đa nguồn Bậc A + Radar gợi ý Bậc B sạch phép)**:
    - Radar tự động quét `vanban.chinhphu.vn`, `congbao.chinhphu.vn`, `mof.gov.vn` (Bậc A) và chỉ dùng tìm kiếm chỉ mục công khai (hoặc Bậc B tôn trọng `robots.txt`) để phát hiện **số hiệu công văn CHQ mới** trong phạm vi thủ tục hải quan, mã loại hình, trị giá, xuất xứ, kiểm tra chuyên ngành (`CHQ-GSQL`, `CHQ-TXNK`, `CHQ-CNTT`).

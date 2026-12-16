@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 // Unit & CLI tests (100% offline) cho Hợp đồng sức khoẻ vận hành (V2/V3).
 import { spawnSync } from 'node:child_process';
-import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join, resolve } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import {
   BAN_GHI_MAC_DINH,
@@ -18,6 +18,8 @@ import {
   taoNoiDungTheSucKhoe,
   tinhTrangThaiSucKhoe,
 } from '../lib/suc-khoe.mjs';
+import { chayNapStubRadar } from '../nap-stub-radar.mjs';
+import { chayRadarTramNha } from '../chay-radar-tram-nha.mjs';
 import { ROOT } from '../lib/registry.mjs';
 
 let pass = 0;
@@ -244,6 +246,223 @@ export async function chayTestSucKhoe() {
     } finally {
       rmSync(tmp, { recursive: true, force: true });
     }
+  }
+
+  // 10. C3: Radar lỗi trạm phụ thuộc IP VN (pvtm/customs) nhưng >= 3 trạm chính OK và da_xu_ly >= moi -> CANH_BAO nhẹ (không tích lũy LOI)
+  {
+    const rec = banGhiTuRadar({
+      thoi_gian: '2026-12-16T00:00:00Z',
+      tram_thanh_cong: ['congbao', 'vanban_chinhphu', 'moit_vbpl'],
+      loi_tram: [
+        { tram: 'pvtm', loi: 'HTTP 503 Service Unavailable' },
+        { tram: 'customs', loi: 'fetch failed' },
+      ],
+      canh_bao_tram: [],
+      thong_ke: { moi: 3 },
+      da_xu_ly_thuc_te: 3,
+    }, { luc: '2026-12-16T00:00:00Z', soLanCanhBaoTruoc: 4 });
+    check(
+      '10. C3: >=3 trạm chính OK, lỗi pvtm/customs & da_xu_ly=3/3 -> CANH_BAO nhẹ (không tích lũy LOI)',
+      rec.trang_thai === 'CANH_BAO' && rec.so_lan_canh_bao_lien_tiep === 1 && rec.da_xu_ly === 3 && rec.con_viec === 3,
+      JSON.stringify(rec),
+    );
+  }
+
+  // 11. C3: Chống xanh giả — tất cả trạm chính chết HOẶC moi > 0 mà da_xu_ly = 0 -> báo LOI ngay
+  {
+    const recDead = banGhiTuRadar({
+      tram_thanh_cong: [],
+      loi_tram: [{ tram: 'congbao', loi: 'timeout' }],
+      thong_ke: { moi: 0 },
+    }, { soLanCanhBaoTruoc: 0 });
+    const recZeroDone = banGhiTuRadar({
+      tram_thanh_cong: ['congbao', 'vanban_chinhphu', 'moit_vbpl'],
+      loi_tram: [{ tram: 'pvtm', loi: 'HTTP 503' }],
+      thong_ke: { moi: 3 },
+      da_xu_ly_thuc_te: 0,
+    }, { soLanCanhBaoTruoc: 0 });
+    const recCoreFail3 = banGhiTuRadar({
+      tram_thanh_cong: ['vanban_chinhphu', 'moit_vbpl', 'pvtm'],
+      loi_tram: [{ tram: 'congbao', loi: 'HTTP 500' }],
+      thong_ke: { moi: 0 },
+    }, { soLanCanhBaoTruoc: 2 });
+    check(
+      '11. C3 chống xanh giả: tram_thanh_cong=[] -> LOI ngay; moi>0 & da_xu_ly=0 -> LOI ngay; lỗi trạm chính lần 3 -> LOI',
+      recDead.trang_thai === 'LOI' && recZeroDone.trang_thai === 'LOI' && recZeroDone.ly_do.some((x) => x.includes('xử lý 0')) && recCoreFail3.trang_thai === 'LOI',
+      JSON.stringify({ recDead, recZeroDone, recCoreFail3 }),
+    );
+  }
+
+  // 12. C3 CLI --nap-json: truyền /tmp/nap-radar.json cứu thẻ đang LOI 4 lần về CANH_BAO nhẹ & exit 0
+  {
+    const tmp = mkdtempSync(join(tmpdir(), 'suc-khoe-nap-'));
+    try {
+      const radarPath = join(tmp, 'radar.json');
+      const napPath = join(tmp, 'nap-radar.json');
+      const oldMdPath = join(tmp, 'body-cu.md');
+      writeFileSync(radarPath, JSON.stringify({
+        thoi_gian: '2026-12-16T00:00:00Z',
+        tram_thanh_cong: ['congbao', 'vanban_chinhphu', 'moit_vbpl'],
+        loi_tram: [{ tram: 'pvtm', loi: 'HTTP 503' }, { tram: 'customs', loi: 'fetch failed' }],
+        canh_bao_tram: [],
+        thong_ke: { moi: 3 },
+      }), 'utf8');
+      writeFileSync(napPath, JSON.stringify({
+        da_tao: [
+          { so_hieu: '10/2026/TT-BTC', nguon_ung_vien: 'radar' },
+          { so_hieu: '11/2026/TT-BTC', nguon_ung_vien: 'radar' },
+        ],
+        bo_qua: [
+          { so_hieu: '12/2026/TT-BTC', nguon_ung_vien: 'radar', ly_do: 'SO_HIEU_CHI_VIEN_DAN' },
+        ],
+      }), 'utf8');
+      const oldBang = capNhatBangSucKhoe(null, {
+        viec: 'radar-va-hieu-luc',
+        luc: '2026-12-15T23:37:32.554Z',
+        trang_thai: 'LOI',
+        con_viec: 3,
+        da_xu_ly: 0,
+        moi: 3,
+        ly_do: ['pvtm: HTTP 503', 'Còn 3 việc chờ nhưng xử lý 0'],
+        so_lan_canh_bao_lien_tiep: 4,
+      });
+      writeFileSync(oldMdPath, taoNoiDungTheSucKhoe(oldBang), 'utf8');
+
+      const res = spawnSync(
+        'node',
+        [
+          join(ROOT, 'tools', 'suc-khoe.mjs'),
+          '--loai', 'radar-va-hieu-luc',
+          '--tu-json', radarPath,
+          '--nap-json', napPath,
+          '--body-cu', oldMdPath,
+          '--exit-on-loi',
+          '--json',
+        ],
+        { encoding: 'utf8' },
+      );
+      const outJson = JSON.parse(res.stdout);
+      check(
+        '12. C3 CLI --nap-json phản ánh da_xu_ly=3, hạ từ LOI (4 lần) về CANH_BAO (1 lần) và exit 0',
+        res.status === 0 && outJson.ban_ghi?.trang_thai === 'CANH_BAO' && outJson.ban_ghi?.da_xu_ly === 3 && outJson.ban_ghi?.so_lan_canh_bao_lien_tiep === 1,
+        res.stderr || res.stdout,
+      );
+    } finally {
+      rmSync(tmp, { recursive: true, force: true });
+    }
+  }
+
+  // 13. C3: data/radar-bo-qua.json chặn 3 thẻ [miss] (1751/TB-TCHQ, 624/TCHQ-TXNK, 821/TB-TCHQ) trong nap-stub-radar.mjs
+  {
+    const boQuaFile = JSON.parse(readFileSync(join(ROOT, 'data', 'radar-bo-qua.json'), 'utf8'));
+    const has3Miss = ['1751/TB-TCHQ', '624/TCHQ-TXNK', '821/TB-TCHQ'].every((sh) =>
+      (boQuaFile.muc || []).some((m) => m.so_hieu === sh && String(m.ly_do || '').includes('chua_co_nguon_a_cong_khai')),
+    );
+    let fetchCalled = false;
+    const kqSkip = await chayNapStubRadar({
+      items: [],
+      issuesNhuCau: [
+        { number: 1146, title: '[miss] 1751/TB-TCHQ — khách tra 1 lần, sổ chưa có', body: 'found: false' },
+        { number: 1151, title: '[miss] 624/TCHQ-TXNK — khách tra 1 lần, sổ chưa có', body: 'found: false' },
+        { number: 1153, title: '[miss] 821/TB-TCHQ — khách tra 1 lần, sổ chưa có', body: 'found: false' },
+      ],
+      root: ROOT,
+      dryRun: true,
+      fetchFn: async () => {
+        fetchCalled = true;
+        throw new Error('Không được gọi mạng cho mục đã nằm trong radar-bo-qua.json');
+      },
+    });
+    check(
+      '13. C3: data/radar-bo-qua.json chặn lặp 3 thẻ [miss] (chua_co_nguon_a_cong_khai) mà 0 gọi mạng',
+      has3Miss && !fetchCalled && kqSkip.da_tao.length === 0 && kqSkip.bo_qua.length === 3 && kqSkip.bo_qua.every((b) => b.ly_do === 'DA_BO_QUA_SO_LOAI_TRU'),
+      JSON.stringify({ has3Miss, fetchCalled, kqSkip }),
+    );
+  }
+
+  // 14. C3: tools/chay-radar-tram-nha.mjs kiểm tra THIEU_PLAYWRIGHT, CAPTCHA và chạy offline customs + pvtm
+  {
+    const errPw = new Error("Cannot find package 'playwright'");
+    errPw.code = 'ERR_MODULE_NOT_FOUND';
+    const rMissing = await chayRadarTramNha({
+      root: ROOT,
+      playwrightLoader: async () => { throw errPw; },
+      fetchFn: async () => ({ ok: true, status: 200, text: async () => '<html></html>' }),
+      browserCandidates: [],
+    });
+    const rOk = await chayRadarTramNha({
+      root: ROOT,
+      boQua: null,
+      thuThapTrangFn: async () => ({
+        status: 200,
+        html: '<html><body><table><tr><td>24500/CHQ-NVTHQ</td><td>Hướng dẫn thủ tục hải quan nhập khẩu</td><td>15/12/2026</td><td><a href="/index.jsp?pageId=3&id=108001&cid=1294">Chi tiết</a></td></tr></table></body></html>',
+      }),
+      fetchFn: async () => ({
+        ok: true,
+        status: 200,
+        text: async () => '<div class="news__body"><h3 class="news__title"><a href="https://pvtm.gov.vn/default.aspx?page=news-detail&do=detail&id=test-1">Bộ Công Thương ban hành Quyết định số 3200/QĐ-BCT áp dụng thuế chống bán phá giá thép</a></h3></div>',
+      }),
+    });
+    const rCaptcha = await chayRadarTramNha({
+      root: ROOT,
+      thuThapTrangFn: async () => ({
+        status: 403,
+        title: 'Just a moment...',
+        html: '<div class="cf-turnstile"></div>',
+      }),
+      fetchFn: async () => ({ ok: true, status: 200, text: async () => '<html></html>' }),
+    });
+    check(
+      '14. C3: chay-radar-tram-nha.mjs xử lý đúng THIEU_PLAYWRIGHT, chế độ OK (customs+pvtm) và dừng ngay khi BI_CHAN_CAPTCHA',
+      rMissing.trang_thai === 'THIEU_PLAYWRIGHT'
+      && String(rMissing.huong_dan_playwright || '').includes('THIEU_PLAYWRIGHT')
+      && rOk.trang_thai === 'OK'
+      && rOk.tram_thanh_cong.includes('customs_headless')
+      && rOk.tram_thanh_cong.includes('pvtm')
+      && rOk.thong_ke.moi >= 2
+      && rCaptcha.trang_thai === 'BI_CHAN_CAPTCHA',
+      JSON.stringify({ rMissing: rMissing.trang_thai, rOk: rOk.thong_ke, rCaptcha: rCaptcha.trang_thai }),
+    );
+  }
+
+  // 15. C5: 0 liên kết Markdown nội bộ bị gãy giữa README.md, AGENTS.md, GEMINI.md, docs/**/*.md & kiểm kích thước AGENTS.md <= 6 KB
+  {
+    const walkMd = (dir) => {
+      const out = [];
+      for (const entry of readdirSync(dir, { withFileTypes: true })) {
+        const p = join(dir, entry.name);
+        if (entry.isDirectory()) out.push(...walkMd(p));
+        else if (entry.name.endsWith('.md')) out.push(p);
+      }
+      return out;
+    };
+    const mdFiles = [
+      join(ROOT, 'README.md'),
+      join(ROOT, 'AGENTS.md'),
+      join(ROOT, 'GEMINI.md'),
+      ...walkMd(join(ROOT, 'docs')),
+    ];
+    const brokenLinks = [];
+    for (const f of mdFiles) {
+      const txt = readFileSync(f, 'utf8').replace(/```[\s\S]*?```/g, '');
+      for (const m of txt.matchAll(/\[[^\]]*\]\(([^)]+)\)/g)) {
+        let target = m[1].trim().split('#')[0];
+        if (!target || /^(?:https?:|mailto:)/i.test(target)) continue;
+        if (target.startsWith('<') && target.endsWith('>')) target = target.slice(1, -1);
+        const resolved = resolve(dirname(f), target);
+        if (!existsSync(resolved)) {
+          brokenLinks.push(`${f} -> ${m[1]}`);
+        }
+      }
+    }
+    const agentsBytes = statSync(join(ROOT, 'AGENTS.md')).size;
+    const hasLoTrinh = existsSync(join(ROOT, 'docs', 'LO-TRINH-HIEN-HANH.md'));
+    const hasArchiveIdx = existsSync(join(ROOT, 'docs', 'luu-tru', 'README.md'));
+    check(
+      '15. C5: 0 liên kết Markdown nội bộ bị gãy (README, AGENTS, GEMINI, docs/**), AGENTS.md <= 6 KB, có LO-TRINH-HIEN-HANH.md & luu-tru/README.md',
+      brokenLinks.length === 0 && agentsBytes <= 6144 && hasLoTrinh && hasArchiveIdx,
+      `broken=${JSON.stringify(brokenLinks)} agentsBytes=${agentsBytes} hasLoTrinh=${hasLoTrinh} hasArchiveIdx=${hasArchiveIdx}`,
+    );
   }
 
   return { pass, fail };

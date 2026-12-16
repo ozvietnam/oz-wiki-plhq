@@ -1,7 +1,7 @@
 # Thiết kế — Quý 2/2027 "Luật đổi, ai bị ảnh hưởng"
 
 > **Trạng thái:** Bản thiết kế đầu quý (bước tiếp nối sau nghiệm thu Quý 1/2027).
-> **Ngày:** `2026-12-13` · **Tài liệu nguồn:** Mục 4 & Mục 5 [`docs/TAM-NHIN-2027.md`](../../TAM-NHIN-2027.md), ranh giới kiến trúc [`docs/SO-DO-HE-THONG.md`](../../SO-DO-HE-THONG.md).
+> **Ngày:** `2026-12-13` · **Tài liệu nguồn:** Mục 4 & Mục 5 [`docs/TAM-NHIN-2027.md`](../../TAM-NHIN-2027.md), ranh giới kiến trúc [`docs/SO-DO-HE-THONG.md`](../../../SO-DO-HE-THONG.md).
 > **Phạm vi:** Chỉ Quý 2/2027 — thiết lập đường ống phát hành sự kiện thay đổi pháp luật (`bang-thay-doi@1`) và hợp đồng tiêu thụ một chiều tới các sản phẩm OZ trong `≤ 24 giờ`.
 
 ---
