@@ -12,6 +12,7 @@ related_concepts:
   - thu-tuc-hai-quan-xnk
   - phan-loai-ma-hs
   - doc-tinh-trang-hieu-luc
+  - thue-bao-ve-moi-truong-hang-nhap-khau
 confidence: high
 tags: [thue, gtgt, sap-het-hieu-luc]
 ---
@@ -45,6 +46,7 @@ Chính sách giảm thuế GTGT xuống `8%` được áp dụng thống nhất 
 ## Related concepts
 
 - [[concepts/thu-tuc-hai-quan-xnk]] — thuế GTGT khâu nhập khẩu được kê khai, tính và thu cùng quy trình thông quan tờ khai hải quan.
+- [[concepts/thue-bao-ve-moi-truong-hang-nhap-khau]] — thuế BVMT (nếu có) được cộng vào trị giá tính thuế GTGT hàng nhập khẩu theo khoản 2 Điều 5 `181/2025/NĐ-CP`.
 - [[concepts/phan-loai-ma-hs]] — mã HS tại Phụ lục I, II của `174/2025/NĐ-CP` (có hiệu lực đến hết `31/12/2026`) dùng để xác định hàng hóa thuộc diện loại trừ giảm thuế.
 - [[concepts/doc-tinh-trang-hieu-luc]] — nguyên tắc đọc trường `het_hieu_luc_tu: 2026-12-31` và cảnh báo chuyển giao năm.
 

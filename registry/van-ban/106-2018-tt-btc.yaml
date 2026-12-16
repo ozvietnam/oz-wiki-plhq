@@ -1,0 +1,50 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 106/2018/TT-BTC
+loai: THONG_TU
+ten: Sửa đổi, bổ sung khoản 2 Điều 5 Thông tư số 152/2011/TT-BTC ngày 11 tháng 11 năm 2011 hướng dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08 tháng 8 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật thuế bảo vệ môi trường
+co_quan: BTC
+ngay_ban_hanh: '2018-11-15'
+hieu_luc_tu: '2019-01-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - thue/thue-noi-dia-khau-nk
+  - thue/thue-noi-dia-khau-nk/thue-bvmt
+quan_he:
+  sua_doi:
+    - so_hieu: 152/2011/TT-BTC
+      pham_vi: Khoản 2 Điều 5 (đã được sửa đổi, bổ sung tại Điều 1 Thông tư 60/2015/TT-BTC)
+      tu_ngay: '2019-01-01'
+      can_cu: Điều 1 Thông tư 106/2018/TT-BTC
+  thay_the:
+    - so_hieu: 60/2015/TT-BTC
+      tu_ngay: '2019-01-01'
+      can_cu: Điều 2 khoản 2 Thông tư 106/2018/TT-BTC
+  huong_dan:
+    - 579/2018/UBTVQH14
+    - 57/2010/QH12
+    - 67/2011/NĐ-CP
+    - 69/2012/NĐ-CP
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=195597
+    truy_cap: '2026-12-16'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/12/106-btc.signed.pdf
+    truy_cap: '2026-12-16'
+  - url: https://phapluat.gov.vn/legal-documents/136150
+    truy_cap: '2026-12-16'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/106-2018-tt-btc.pdf
+  - raw/ocr/106-2018-tt-btc.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=195597), phapluat.gov.vn (136150) và bản OCR toàn văn PDF ký số (106-btc.signed.pdf, 2 trang): ban hành ngày 15-11-2018; khoản 1 Điều 2 hiệu lực từ 01-01-2019; khoản 2 Điều 2 thay thế Thông tư 60/2015/TT-BTC; Điều 1 sửa đổi khoản 2 Điều 5 Thông tư 152/2011/TT-BTC dẫn chiếu Biểu mức thuế BVMT tại Nghị quyết 579/2018/UBTVQH14. Đang còn hiệu lực (hợp nhất tại 32/VBHN-BTC).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-16'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Sửa đối, bỗ sung khoản 2 Điều 5 (đã được sửa đổi, bỗ sung tại Điều 1 Thông tư số 60/2015/TT-BTC ngày 27 tháng 4 năm 2015) như sau:'
+      trang_pdf: 1
+    - dieu: 2
+      noi_dung: Điều 2. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kế từ ngày 01 tháng 01 năm 2019.
+      trang_pdf: 1
+ghi_chu: Cập nhật căn cứ mức thuế tuyệt đối BVMT theo NQ 579/2018/UBTVQH14 (túi ni lông 50.000 đ/kg), thay thế TT 60/2015/TT-BTC (#1160).

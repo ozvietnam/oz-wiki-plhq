@@ -1,0 +1,44 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 60/2015/TT-BTC
+loai: THONG_TU
+ten: Sửa đổi, bổ sung khoản 2 Điều 5 Thông tư số 152/2011/TT-BTC ngày 11/11/2011 hướng dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08/8/2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật thuế bảo vệ môi trường
+co_quan: BTC
+ngay_ban_hanh: '2015-04-27'
+hieu_luc_tu: '2015-05-01'
+het_hieu_luc_tu: '2019-01-01'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - thue/thue-noi-dia-khau-nk
+  - thue/thue-noi-dia-khau-nk/thue-bvmt
+quan_he:
+  sua_doi:
+    - so_hieu: 152/2011/TT-BTC
+      pham_vi: Khoản 2 Điều 5
+      tu_ngay: '2015-05-01'
+      can_cu: Điều 1 Thông tư 60/2015/TT-BTC
+  huong_dan:
+    - 57/2010/QH12
+    - 67/2011/NĐ-CP
+    - 69/2012/NĐ-CP
+nguon:
+  - url: https://congbao.chinhphu.vn/van-ban/thong-tu-so-60-2015-tt-btc-11353.htm
+    truy_cap: '2026-12-16'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2015/4/11353/7063-1-2015551-552-602015tt-btcpdf
+    truy_cap: '2026-12-16'
+toan_van: raw/download/congbaocdn.chinhphu.vn/60-2015-tt-btc.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đọc toàn văn PDF Công báo số 551+552 ngày 18-05-2015 (congbao.chinhphu.vn 11353.htm): ban hành ngày 27-04-2015, hiệu lực từ ngày 01-05-2015 (ngày hiệu lực NQ 888a/2015/UBTVQH13). Đã bị thay thế toàn bộ từ ngày 01-01-2019 theo khoản 2 Điều 2 Thông tư 106/2018/TT-BTC.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-16'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Sửa đổi, bổ sung khoản 2 Điều 5 như sau: Mức thuế tuyệt đối làm căn cứ tính thuế bảo vệ môi trường đối với từng hàng hóa là mức thuế được quy định tại Biểu mức thuế bảo vệ môi trường ban hành kèm theo Nghị quyết số 1269/2011/UBTVQH12 ngày 14 tháng 7 năm 2011 và Nghị quyết số 888a/2015/UBTVQH13 ngày 10 tháng 3 năm 2015 của Ủy ban thường vụ Quốc hội sửa đổi, bổ sung Nghị quyết số 1269/2011/UBTVQH12 về biểu thuế bảo vệ môi trường.'
+      trang_pdf: 1
+      sha256_pdf: 5bed2412ae6a6df448e25d9b6861c7612b4bd004d41d7d717bf71d98239e2031
+    - dieu: 2
+      noi_dung: Điều 2. Hiệu lực thi hành Thông tư này có hiệu lực thi hành kể từ ngày Nghị quyết số 888a/2015/ UBTVQH13 ngày 10 tháng 3 năm 2015 của Ủy ban thường vụ Quốc hội có hiệu lực thi hành. Trong quá trình thực hiện, nếu có vướng mắc đề nghị các tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính để được nghiên cứu, giải quyết./.
+      trang_pdf: 2
+      sha256_pdf: 5bed2412ae6a6df448e25d9b6861c7612b4bd004d41d7d717bf71d98239e2031
+ghi_chu: Đã hết hiệu lực từ 01/01/2019 (bị thay thế bởi TT 106/2018/TT-BTC) (#1160).

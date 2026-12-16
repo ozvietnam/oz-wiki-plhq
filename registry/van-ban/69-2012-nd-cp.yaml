@@ -1,0 +1,41 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 69/2012/NĐ-CP
+loai: NGHI_DINH
+ten: Sửa đổi, bổ sung Khoản 3 Điều 2 Nghị định số 67/2011/NĐ-CP ngày 08 tháng 8 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế bảo vệ môi trường
+co_quan: CP
+ngay_ban_hanh: '2012-09-14'
+hieu_luc_tu: '2012-11-15'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - thue/thue-noi-dia-khau-nk
+  - thue/thue-noi-dia-khau-nk/thue-bvmt
+quan_he:
+  sua_doi:
+    - so_hieu: 67/2011/NĐ-CP
+      pham_vi: Khoản 3 Điều 2
+      tu_ngay: '2012-11-15'
+      can_cu: Điều 1 Nghị định 69/2012/NĐ-CP
+  huong_dan:
+    - 57/2010/QH12
+nguon:
+  - url: https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-69-2012-nd-cp-1091.htm
+    truy_cap: '2026-12-16'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2012/9/1091/11649-1-2012605-606-692012nd-cppdf
+    truy_cap: '2026-12-16'
+toan_van: raw/download/congbaocdn.chinhphu.vn/69-2012-nd-cp.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đọc toàn văn PDF Công báo số 605+606 ngày 27-09-2012 (congbao.chinhphu.vn 1091.htm): ban hành ngày 14-09-2012; khoản 1 Điều 2 hiệu lực từ ngày 15-11-2012; Điều 1 sửa đổi, bổ sung khoản 3 Điều 2 Nghị định 67/2011/NĐ-CP định nghĩa túi ni lông thuộc diện chịu thuế làm từ màng nhựa đơn HDPE, LDPE hoặc LLDPE và các trường hợp loại trừ bao bì đóng gói sẵn hàng hóa, túi thân thiện môi trường. Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-16'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Sửa đổi, bổ sung Khoản 3 Điều 2 Nghị định số 67/2011/NĐ-CP ngày 08 tháng 8 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế bảo vệ môi trường như sau: “3.'
+      trang_pdf: 1
+      sha256_pdf: ce6e28ca3de1f40ce7f1c881322336efca042c8d753cfd521154392a7f87c5d4
+    - dieu: 2
+      noi_dung: Điều 2. Hiệu lực và hướng dẫn thi hành 1. Nghị định này có hiệu lực thi hành kể từ ngày 15 tháng 11 năm 2012. 2. Bộ Tài chính hướng dẫn thi hành Nghị định này. 3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.
+      trang_pdf: 2
+      sha256_pdf: ce6e28ca3de1f40ce7f1c881322336efca042c8d753cfd521154392a7f87c5d4
+ghi_chu: Nghị định sửa đổi định nghĩa túi ni lông chịu thuế BVMT và ngoại lệ bao bì đóng gói sẵn (#1160).
