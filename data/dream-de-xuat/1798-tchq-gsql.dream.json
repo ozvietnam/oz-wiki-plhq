@@ -1,0 +1,43 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:1798-tchq-gsql",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "1798/TCHQ-GSQL",
+  "nhanh": [
+    "quan-ly-ngoai-thuong/giay-phep",
+    "kiem-tra-chuyen-nganh/bnnmt",
+    "hai-quan/thu-tuc"
+  ],
+  "tom_tat_de_xuat": "Văn bản quy định về việc quản lý cấp giấy phép xuất khẩu, nhập khẩu đối với các chất HFC. Theo đó, hoạt động này thực hiện theo Thông tư 05/2020/TT-BCT đến hết ngày 31/12/2023 và chuyển sang thực hiện theo Nghị định 06/2022/NĐ-CP kể từ ngày 01/01/2024.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về quy định quản lý cấp giấy phép xuất khẩu, nhập khẩu chất HFC và mốc thời gian chuyển đổi văn bản pháp luật.",
+    "thoi_diem_tao": "2026-12-16T21:26:20.915Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "1798/TCHQ-GSQL",
+      "id_dieu": "vb:1798-tchq-gsql:d:1",
+      "vi_tri": [
+        61,
+        197
+      ],
+      "trich_nguyen_van": "tiếp tục quản lý cấp giấy phép xuất khẩu, nhập khẩu các chất HFC theo Thông tư 05/2020/TT-BCT của Bộ Công Thương đến hết ngày 31-12-2023",
+      "van_tay": "f95e0017d5b404fb216cc34af7f38c1b612ffc1f50e3fb12b9520672e195c69b"
+    },
+    {
+      "so_hieu": "1798/TCHQ-GSQL",
+      "id_dieu": "vb:1798-tchq-gsql:d:1",
+      "vi_tri": [
+        199,
+        257
+      ],
+      "trich_nguyen_van": "từ ngày 01-01-2024 thực hiện theo Nghị định 06/2022/NĐ-CP.",
+      "van_tay": "129cb2decda293ca31da04be99d2cf04cdc59e6bdeb477c37070606df55892cb"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:02-2026-tt-bct",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "02/2026/TT-BCT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bct",
+    "quan-ly-ngoai-thuong/giay-phep"
+  ],
+  "tom_tat_de_xuat": "Thông tư này quy định các biện pháp thi hành Luật Hóa chất và Nghị định số 25/2026/NĐ-CP về phát triển ngành công nghiệp hóa chất, an toàn và an ninh hóa chất. Văn bản hướng dẫn chi tiết về biểu mẫu cấp chứng chỉ tư vấn chuyên ngành hóa chất và có hiệu lực thi hành từ tháng 4 năm 2026.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về mục đích, nội dung quy định biểu mẫu và thời điểm có hiệu lực của Thông tư.",
+    "thoi_diem_tao": "2026-12-16T21:35:12.078Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "02/2026/TT-BCT",
+      "id_dieu": "vb:02-2026-tt-bct:d:1",
+      "vi_tri": [
+        27,
+        294
+      ],
+      "trich_nguyen_van": "Thông tư này quy định một số biện pháp thi hành Luật Hóa chất và.Nghị định sô 25/2026/NĐ-CP của Chính phủ quy định chi tiết và biện pháp dé tổ chức, hướng dẫn thi hành một số điều của Luật Hóa chất về phát triển ngành công nghiệp hóa chất và an toàn, an ninh hóa chất",
+      "van_tay": "4ac546800fb7493fd48edde0e31e47afb1111dff8a5e92e11f6fa745e8205c0b"
+    },
+    {
+      "so_hieu": "02/2026/TT-BCT",
+      "id_dieu": "vb:02-2026-tt-bct:d:3",
+      "vi_tri": [
+        655,
+        817
+      ],
+      "trich_nguyen_van": "Các biểu mẫu sử dụng trong cấp, cấp lại, cấp điều chỉnh, thu hồi chứng chỉ tư vấn chuyên ngành hóa chất được quy định tại Phụ lục I ban hành kèm theo Thông tư này",
+      "van_tay": "a2b9d2bb99401eb2f4827d2459fc068948d0f92272d990005e344b91cf06ff27"
+    },
+    {
+      "so_hieu": "02/2026/TT-BCT",
+      "id_dieu": "vb:02-2026-tt-bct:d:6",
+      "vi_tri": [
+        29,
+        90
+      ],
+      "trich_nguyen_van": "Thông tư này có hiệu lực thi hành từ ngày? thángØ 4 năm 2026.",
+      "van_tay": "1fda8ed6db7200d8aaf979226f6d568f9bc877eb3519a19f78d2a9854ae5c8eb"
+    }
+  ]
+}

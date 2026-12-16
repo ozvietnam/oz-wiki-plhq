@@ -1,0 +1,42 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:131-2025-qh15",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "131/2025/QH15",
+  "nhanh": [
+    "hai-quan/kiem-tra-giam-sat",
+    "hai-quan/thu-tuc"
+  ],
+  "tom_tat_de_xuat": "Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ quy định về quyền sở hữu trí tuệ đối với các đối tượng vật lý và phi vật lý, bao gồm cả trường hợp đối tượng được tạo ra có sử dụng hệ thống trí tuệ nhân tạo. Đồng thời, văn bản phân cấp cho Chính phủ và Bộ trưởng Bộ Khoa học và Công nghệ quy định chi tiết về hồ sơ, trình tự, thủ tục đăng ký hợp đồng sử dụng và chuyển nhượng quyền sở hữu công nghiệp.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực phản ánh nội dung quy định về quyền sở hữu trí tuệ đối với đối tượng tạo ra bằng AI và phân cấp cho Chính phủ/Bộ Khoa học Công nghệ quy định chi tiết hồ sơ, trình tự thủ tục đăng ký hợp đồng sử dụng và chuyển nhượng quyền sở hữu công nghiệp, phù hợp với các đoạn trích nguyên văn.",
+    "thoi_diem_tao": "2026-12-16T21:20:13.977Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "131/2025/QH15",
+      "id_dieu": "vb:131-2025-qh15:d:1:k:2",
+      "vi_tri": [
+        54,
+        299
+      ],
+      "trich_nguyen_van": "Can cứ vào quy định của Luật nay, Chính phủ quy định việc phát sinh, xác lập quyền sở hữu trí tuệ theo quy định tại các khoản 1, 2, 3 và 4 Điều này trong trường hợp đối tượng quyền sở hữu trí tuệ được tạo ra có sử dụng hệ thống trí tuệ nhân tao.",
+      "van_tay": "643ef68e7cb23e96bb40b6719f07eb3dc8ae75845607c1bf87df1b69aac00ff1"
+    },
+    {
+      "so_hieu": "131/2025/QH15",
+      "id_dieu": "vb:131-2025-qh15:d:1:k:53",
+      "vi_tri": [
+        119,
+        299
+      ],
+      "trich_nguyen_van": "Chính phủ quy định về hồ sơ đăng ký hợp đồng sử dụng đối tượng sở hữu công nghiệp, trình tự, thủ tục tiếp nhận và xử lý hồ sơ đăng ký hợp đồng sử dụng đối tượng sở hữu công nghiệp.",
+      "van_tay": "5cbffbc0053801db1f6305135e6b511569fe381e0f7a0f1d02e14697fc0fb5fc"
+    }
+  ]
+}

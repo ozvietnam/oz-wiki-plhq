@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:07-vbhn-btttt-2024",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "07/VBHN-BTTTT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bct"
+  ],
+  "tom_tat_de_xuat": "Thông tư này quy định chi tiết và hướng dẫn thi hành một số điều, khoản của Nghị định số 60/2014/NĐ-CP về hoạt động in. Văn bản cũng quy định về việc thành lập các tổ chức liên ngành nhằm phối hợp phòng, chống các hành vi vi phạm pháp luật trong lĩnh vực này.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A và không chứa nội dung bịa đặt hay vi phạm quy tắc phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:36:10.377Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "07/VBHN-BTTTT",
+      "id_dieu": "vb:07-vbhn-btttt-2024:d:1",
+      "vi_tri": [
+        27,
+        184
+      ],
+      "trich_nguyen_van": "Thông tư này quy định chi tiết và hướng dẫn thi hành một số điều, khoản của Nghị định số 60/2014/NĐ-CP ngày 19 tháng 6 năm 2014 của Chính phủ về hoạt động in",
+      "van_tay": "77d05c5a71cf19587536d44b34ccd2b5adb4ec093054cebe324e3a22de3f4fae"
+    },
+    {
+      "so_hieu": "07/VBHN-BTTTT",
+      "id_dieu": "vb:07-vbhn-btttt-2024:d:5",
+      "vi_tri": [
+        172,
+        312
+      ],
+      "trich_nguyen_van": "Tổ chức liên ngành là tổ chức phối hợp hoạt động của các cơ quan liên quan để phòng, chống các hành vi vi phạm pháp luật trong hoạt động in.",
+      "van_tay": "03c81a0d0c3bf66ad6591858b6ce8eb059820ff61caa5348c01fb8692b628d70"
+    }
+  ]
+}

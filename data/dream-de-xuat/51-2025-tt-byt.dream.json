@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:51-2025-tt-byt",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "51/2025/TT-BYT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/byt"
+  ],
+  "tom_tat_de_xuat": "Thông tư này ban hành Quy chuẩn kỹ thuật quốc gia đối với thuốc lá điếu (QCVN 16-1:2025/BYT) và có hiệu lực thi hành kể từ ngày 14 tháng 02 năm 2026. Các sản phẩm thuốc lá điếu sản xuất trước ngày Quy chuẩn có hiệu lực được tiếp tục nhập khẩu, kinh doanh và lưu thông cho đến hết hạn sử dụng theo lộ trình quy định.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn về nội dung ban hành, hiệu lực thi hành và điều khoản chuyển tiếp của Quy chuẩn QCVN 16-1:2025/BYT. Không có mâu thuẫn số liệu hay bịa đặt thông tin.",
+    "thoi_diem_tao": "2026-12-16T21:28:51.433Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "51/2025/TT-BYT",
+      "id_dieu": "vb:51-2025-tt-byt:d:1",
+      "vi_tri": [
+        0,
+        147
+      ],
+      "trich_nguyen_van": "Điều 1. Ban hành Quy chuẩn kỹ thuật quốc gia Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia đối với thuốc lá điếu (QCVN 16-1:2025/BYT).",
+      "van_tay": "0e2e19e9260204a3df6a5d7cf497ecb5040db459ef3a050c3436713ea6821d4f"
+    },
+    {
+      "so_hieu": "51/2025/TT-BYT",
+      "id_dieu": "vb:51-2025-tt-byt:d:2",
+      "vi_tri": [
+        0,
+        95
+      ],
+      "trich_nguyen_van": "Điều 2. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 14 tháng 02 năm 2026.",
+      "van_tay": "b16f96b717e525f5e38e8f6f06e2f61f5ba2280726d032f02a083c8d7aeab8a5"
+    },
+    {
+      "so_hieu": "51/2025/TT-BYT",
+      "id_dieu": "vb:51-2025-tt-byt:d:4",
+      "vi_tri": [
+        0,
+        265
+      ],
+      "trich_nguyen_van": "Điều 4. Điều khoản chuyển tiếp 1. Sản phẩm thuốc lá điếu đã được sản xuất trước ngày Quy chuẩn này có hiệu lực thi hành, tổ chức, cá nhân được tiếp tục nhập khẩu, kinh doanh, lưu thông đến hết hạn sử dụng của sản phẩm theo Lộ trình quy định tại Điều 3 Thông tư này.",
+      "van_tay": "e66d6e76c801ed15be37e0ca25aaf4f6cf9f95ed20f319394b03d93a9792d882"
+    }
+  ]
+}

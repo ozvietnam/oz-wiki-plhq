@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:79-2026-vbhn-nd-bxd",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "79/2026/VBHN-NĐ-BXD",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bxd"
+  ],
+  "tom_tat_de_xuat": "Nghị định quy định về danh mục, việc vận chuyển hàng hóa nguy hiểm, cấp giấy phép vận chuyển và chứng nhận tập huấn cho người lái xe hoặc người áp tải bằng phương tiện giao thông cơ giới đường bộ. Đối tượng áp dụng bao gồm các tổ chức, cá nhân Việt Nam và nước ngoài thực hiện vận chuyển hàng hóa nguy hiểm trên lãnh thổ Việt Nam. Hồ sơ đề nghị cấp giấy phép vận chuyển cho hàng hóa nguy hiểm loại 5 và loại 8 yêu cầu các giấy tờ như giấy đề nghị, bảng kê phương tiện, danh sách lái xe/người áp tải, phương án vận chuyển và chứng nhận tập huấn.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về nội dung quy định, đối tượng áp dụng và hồ sơ đề nghị cấp giấy phép cho hàng hóa nguy hiểm loại 5, 8. Không có mâu thuẫn nội dung hay vi phạm ranh giới phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:21:14.523Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "79/2026/VBHN-NĐ-BXD",
+      "id_dieu": "vb:79-2026-vbhn-nd-bxd:d:1",
+      "vi_tri": [
+        30,
+        371
+      ],
+      "trich_nguyen_van": "Nghị định này quy định Danh mục hàng hóa nguy hiểm, việc vận chuyển hàng hóa nguy hiểm, cấp giấy phép vận chuyển hàng hóa nguy hiểm bằng phương tiện giao thông cơ giới đường bộ, cấp giấy chứng nhận hoàn thành chương trình tập huấn cho người lái xe hoặc người áp tải vận chuyển hàng hóa nguy hiểm bằng phương tiện giao thông cơ giới đường bộ.",
+      "van_tay": "ab31ecfd04717f966411f9f8fb7dcd34647e3c1d8f7237e8aa864d57b1ba5b2e"
+    },
+    {
+      "so_hieu": "79/2026/VBHN-NĐ-BXD",
+      "id_dieu": "vb:79-2026-vbhn-nd-bxd:d:2",
+      "vi_tri": [
+        26,
+        240
+      ],
+      "trich_nguyen_van": "Nghị định này áp dụng với tổ chức, cá nhân Việt Nam và nước ngoài liên quan đến việc vận chuyển hàng hoá nguy hiểm bằng phương tiện giao thông cơ giới đường bộ trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam.",
+      "van_tay": "83c2766fb2555a070071cf512e6a82626d3e9decd0a06898cef15a062f8e03f4"
+    },
+    {
+      "so_hieu": "79/2026/VBHN-NĐ-BXD",
+      "id_dieu": "vb:79-2026-vbhn-nd-bxd:d:15:k:1",
+      "vi_tri": [
+        79,
+        420
+      ],
+      "trich_nguyen_van": "Hồ sơ đề nghị cấp Giấy phép vận chuyển hàng hóa nguy hiểm loại 5, loại 8 bao gồm: a) Giấy đề nghị cấp Giấy phép vận chuyển hàng hóa nguy hiểm theo mẫu quy định tại Phụ lục IV kèm theo Nghị định này; b) Bản sao hoặc bản sao điện tử hoặc bản chính Bảng kê danh sách phương tiện tham gia vận chuyển bảo đảm còn thời hạn kiểm định theo quy định;",
+      "van_tay": "ee1c46cb4bc7a4a15134a76cae822a43b378a824129d12e9f57501a7f6aaa4b8"
+    }
+  ]
+}

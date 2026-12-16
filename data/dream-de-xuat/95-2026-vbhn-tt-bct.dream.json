@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:95-2026-vbhn-tt-bct",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "95/2026/VBHN-TT-BCT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bct"
+  ],
+  "tom_tat_de_xuat": "Văn bản ban hành Quy chuẩn kỹ thuật quốc gia QCVN 12 - 11:2022/BCT về an toàn sản phẩm vật liệu nổ công nghiệp - mồi nổ tăng cường. Quy chuẩn quy định việc sử dụng dấu hợp quy phải tuân thủ theo Thông tư số 14/2026/TT-BKHCN và có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2023.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với nội dung các đoạn trích: đúng tên văn bản (QCVN 12 - 11:2022/BCT), đúng cơ sở pháp lý về dấu hợp quy (Thông tư 14/2026/TT-BKHCN) và đúng ngày hiệu lực (01/07/2023). Không chứa từ ngữ thuộc phạm vi phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:32:39.048Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "95/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:95-2026-vbhn-tt-bct:d:1",
+      "vi_tri": [
+        0,
+        163
+      ],
+      "trich_nguyen_van": "Điều 1. Ban hành kèm theo Thông tư này Quy chuân kỹ thuật quốc gia về an toàn sản phâm vật liệu nô công nghiệp - mỗi né tăng cường. Ký hiệu: QCVN 12 - 11:2022/BCT.",
+      "van_tay": "9df21e099e5f89e57c4491004f24b1ee2cfd3317df5eaaa4f83c05d3992da5f4"
+    },
+    {
+      "so_hieu": "95/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:95-2026-vbhn-tt-bct:d:3:k:10",
+      "vi_tri": [
+        0,
+        140
+      ],
+      "trich_nguyen_van": "10. Sử dung dấu hợp quy? Dấu hợp quy và sử dụng dấu hợp quy phải tuân thủ theo quy định tại khoản 2 Điều 4 của Thông tu số 14/2026/TT-BKHCN.",
+      "van_tay": "7d0a6c604a4540f074b2e6c2cc0539f18888873582e2ee18708782a5ec6aea34"
+    },
+    {
+      "so_hieu": "95/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:95-2026-vbhn-tt-bct:d:3:k:12",
+      "vi_tri": [
+        0,
+        103
+      ],
+      "trich_nguyen_van": "12. Hiệu lực thi hành 12.1. Quy chuẩn kỹ thuật này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2023.",
+      "van_tay": "bc272a10d50c4fe16cd9b91a0c96246e31c3d94b94ec0c09149ac4397f9504a0"
+    }
+  ]
+}

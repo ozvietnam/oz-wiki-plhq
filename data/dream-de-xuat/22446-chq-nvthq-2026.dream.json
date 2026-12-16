@@ -1,0 +1,53 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:22446-chq-nvthq-2026",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "22446/CHQ-NVTHQ",
+  "nhanh": [
+    "thue/bieu-thue",
+    "thue/thue-noi-dia-khau-nk",
+    "hai-quan/so-tay-nghiep-vu"
+  ],
+  "tom_tat_de_xuat": "Văn bản quy định kéo dài thời hạn áp dụng thuế nhập khẩu ưu đãi, thuế bảo vệ môi trường và thuế giá trị gia tăng đối với xăng, dầu, nguyên liệu sản xuất xăng, dầu và nhiên liệu bay đến hết ngày 31 tháng 12 năm 2026. Quy định này có hiệu lực thi hành từ ngày 01 tháng 10 năm 2026 đến hết ngày 31 tháng 12 năm 2026.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực phản ánh nội dung của các đoạn trích nguyên văn: việc kéo dài thời hạn áp dụng thuế đến hết ngày 31/12/2026 và hiệu lực từ 01/10/2026. Không có mâu thuẫn số liệu hay bịa đặt nội dung.",
+    "thoi_diem_tao": "2026-12-16T21:22:05.788Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "22446/CHQ-NVTHQ",
+      "id_dieu": "vb:22446-chq-nvthq-2026:d:1",
+      "vi_tri": [
+        105,
+        300
+      ],
+      "trich_nguyen_van": "Kéo dài thời hạn áp dụng Nghị quyết số 25/2026/NQ-CP ngày 30 tháng 4 năm 2026 của Chính phủ và Nghị định sô 72/2026/NĐ-CP ngày 09 tháng 3 năm 2026 của Chính phủ đên het ngày 31 tháng 12 năm 2026.",
+      "van_tay": "6e032c9787f02d5c0f071ed36de5198b1b86151d91449660bf924fae3f09884b"
+    },
+    {
+      "so_hieu": "22446/CHQ-NVTHQ",
+      "id_dieu": "vb:22446-chq-nvthq-2026:d:2",
+      "vi_tri": [
+        152,
+        390
+      ],
+      "trich_nguyen_van": "Kéo dài thời hạn áp dụng Nghị quy ết só 19/2026/QH16 ngày 12 tháng 4 năm 2026 của Quốc hội đến hết ngày 31 tháng 12 năm 2026 đối với thuế bảo vệ môi trường và thué giá tri gia tăng quy định tại Điều 1 và Điều 2 Nghị quyết số 19/2026/QH16.",
+      "van_tay": "6368cb57764531e42da3807fff850eb1272161c085fbd667df42945ee385565a"
+    },
+    {
+      "so_hieu": "22446/CHQ-NVTHQ",
+      "id_dieu": "vb:22446-chq-nvthq-2026:d:3",
+      "vi_tri": [
+        33,
+        132
+      ],
+      "trich_nguyen_van": "Nghị quyết này có hiệu lực thi hành từ ngày 01 tháng 10 năm 2026 đên hệt ngày 31 tháng 12 năm 2026.",
+      "van_tay": "308541c31c53e986a976d1c83b50e126c8cff1da45117a4f81b1bd6bf7183934"
+    }
+  ]
+}

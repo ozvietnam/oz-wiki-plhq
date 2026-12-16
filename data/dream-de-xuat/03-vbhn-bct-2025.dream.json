@@ -1,0 +1,52 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:03-vbhn-bct-2025",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "03/VBHN-BCT",
+  "nhanh": [
+    "quan-ly-ngoai-thuong",
+    "xu-phat"
+  ],
+  "tom_tat_de_xuat": "Văn bản quy định về xử phạt vi phạm hành chính trong hoạt động thương mại, sản xuất, buôn bán hàng giả, hàng cấm, bảo vệ quyền lợi người tiêu dùng và các hành vi vi phạm về xuất khẩu, nhập khẩu hàng hóa. Đối tượng bị xử phạt bao gồm cá nhân, tổ chức Việt Nam hoặc cá nhân, tổ chức nước ngoài thực hiện hành vi vi phạm trên lãnh thổ Việt Nam.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với nội dung các đoạn trích: đề cập đúng phạm vi điều chỉnh (thương mại, hàng giả, bảo vệ quyền lợi người tiêu dùng), đối tượng bị xử phạt (cá nhân/tổ chức Việt Nam và nước ngoài trên lãnh thổ Việt Nam) cũng như bao gồm hành vi vi phạm về xuất khẩu, nhập khẩu. Không chứa từ ngữ thuộc phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:23:32.782Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "03/VBHN-BCT",
+      "id_dieu": "vb:03-vbhn-bct-2025:d:1",
+      "vi_tri": [
+        30,
+        329
+      ],
+      "trich_nguyen_van": "Nghị định này quy định về hành vi vi phạm hành chính, hình thức xử phat, mức xử phạt, biện pháp khắc phục hậu quả, thẩm quyền lập biên bản vi phạm hành chính, thâm quyên xử phạt vi phạm hành chính trong hoạt động thương mại, sản xuât, buôn bán hàng giả, hàng câm và bảo vệ quyên lợi người tiêu dùng.",
+      "van_tay": "035080ba6d158e3a4543791a4554e8a56c1db598ef101ce1726922bdbdc97c52"
+    },
+    {
+      "so_hieu": "03/VBHN-BCT",
+      "id_dieu": "vb:03-vbhn-bct-2025:d:2",
+      "vi_tri": [
+        43,
+        189
+      ],
+      "trich_nguyen_van": "Cá nhân, tổ chức Việt Nam hoặc cá nhân, tổ chức nước ngoài thực hiện hành vi vi phạm hành chính quy định tại Nghị định này trên lãnh thô Việt Nam.",
+      "van_tay": "7b95f9a6364514029520f1724ca6524ef20e11205c8ef2ec0d7cd5c724def1e4"
+    },
+    {
+      "so_hieu": "03/VBHN-BCT",
+      "id_dieu": "vb:03-vbhn-bct-2025:d:1",
+      "vi_tri": [
+        1213,
+        1320
+      ],
+      "trich_nguyen_van": "h) Hành vi vi phạm về xuất khâu, nhập khẩu hàng hóa và dịch vụ liên quan đến xuất khẩu, nhập khẩu hàng hóa;",
+      "van_tay": "efa8499d1fd515da301143fe854790691d520dc801e54fc9379f717c5dd32fcb"
+    }
+  ]
+}

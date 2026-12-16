@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:05-2026-tt-byt",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "05/2026/TT-BYT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/byt"
+  ],
+  "tom_tat_de_xuat": "Thông tư này quy định về danh mục hóa chất không được sử dụng và danh mục hóa chất nguy hiểm cần công bố thông tin đối với các chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế. Theo đó, tổ chức, cá nhân sản xuất, nhập khẩu chế phẩm có chứa hóa chất nguy hiểm thuộc Phụ lục II có trách nhiệm thực hiện công bố thông tin theo quy định của Luật Hóa chất và Nghị định hướng dẫn.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về nội dung quy định của Thông tư 05/2026/TT-BYT, danh mục hóa chất và trách nhiệm công bố thông tin. Không có mâu thuẫn nội dung hay vi phạm ranh giới phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:19:59.317Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "05/2026/TT-BYT",
+      "id_dieu": "vb:05-2026-tt-byt:d:1",
+      "vi_tri": [
+        27,
+        302
+      ],
+      "trich_nguyen_van": "Thông tư này quy định chi tiết và hướng dẫn khoản 4 Điều 15 và khoản 2 Điều 31 của Luật Hóa chất, bao gồm Danh mục hóa chất không được sử dụng và Danh mục hóa chất nguy hiểm cần công bố thông tin trong chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế.",
+      "van_tay": "4c4004513dc9637bbf27f67e6641112121eeb8c97b63810aae70010d9b85975a"
+    },
+    {
+      "so_hieu": "05/2026/TT-BYT",
+      "id_dieu": "vb:05-2026-tt-byt:d:3",
+      "vi_tri": [
+        8,
+        391
+      ],
+      "trich_nguyen_van": "Ban hành kèm theo Thông tư này Danh mục 1. Hóa chất không được sử dụng trong chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế quy định tại Phụ lục I ban hành kèm theo Thông tư này. 2. Hóa chất nguy hiểm cần công bố thông tin trong chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế quy định tại Phụ lục II ban hành kèm theo Thông tư này.",
+      "van_tay": "9ed3f4d64ace046972866476a16b5f0c6e4badc2a38d6b140764c6ca8cc67971"
+    },
+    {
+      "so_hieu": "05/2026/TT-BYT",
+      "id_dieu": "vb:05-2026-tt-byt:d:6",
+      "vi_tri": [
+        744,
+        1079
+      ],
+      "trich_nguyen_van": "Tổ chức, cá nhân sản xuất, nhập khẩu chế phẩm diệt côn trùng, diệt khuẩn dùng trong lĩnh vực gia dụng và y tế có chứa hóa chất nguy hiểm thuộc danh mục tại Phụ lục II ban hành kèm theo Thông tư này có trách nhiệm thực hiện công bố thông tin theo quy định tại Điều 32 Luật Hóa chất số 69/2025/QH15 và Điều 29 Nghị định số 26/2026/NĐ-CP.",
+      "van_tay": "f1f75073c9493e2ef76b0fbaf2120019e2b54f5e1fc10daa8eb02ebfeeb2c997"
+    }
+  ]
+}

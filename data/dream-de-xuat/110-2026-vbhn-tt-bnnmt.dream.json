@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:110-2026-vbhn-tt-bnnmt",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "110/2026/VBHN-TT-BNNMT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/kiem-dich"
+  ],
+  "tom_tat_de_xuat": "Thông tư quy định quy trình phân tích nguy cơ dịch hại đối với các vật thể thuộc diện kiểm dịch thực vật phải phân tích nguy cơ trước khi nhập khẩu vào Việt Nam. Quy trình này bao gồm ba giai đoạn: khởi đầu, đánh giá và quản lý nguy cơ dịch hại. Các biện pháp quản lý để giảm thiểu nguy cơ có thể bao gồm cấm nhập khẩu, yêu cầu Giấy phép kiểm dịch thực vật nhập khẩu, hoặc thực hiện kiểm tra và xử lý tại nước xuất khẩu và cửa khẩu.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về nội dung quy trình phân tích nguy cơ dịch hại và các biện pháp quản lý; không chứa từ ngữ thuộc phạm vi phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:32:08.441Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "110/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:110-2026-vbhn-tt-bnnmt:d:1",
+      "vi_tri": [
+        51,
+        267
+      ],
+      "trich_nguyen_van": "Thông tư này quy định về quy trình phân tích nguy cơ dịch hại đối với vật thể thuộc diện kiểm dịch thực vật phải phân tích nguy cơ trước khi nhập khẩu vào Việt Nam (sau đây gọi tắt là vật thể phải phân tích nguy cơ).",
+      "van_tay": "0ea64fac528546ce1c5397fadabaaf3fc18d0fbcc1e63894dbd3d50af1226b37"
+    },
+    {
+      "so_hieu": "110/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:110-2026-vbhn-tt-bnnmt:d:3",
+      "vi_tri": [
+        412,
+        583
+      ],
+      "trich_nguyen_van": "Quy trình Phân tích nguy cơ dịch hại phải bao gồm ba giai đoạn a) Khởi đầu quá trình phân tích nguy cơ dịch hại; b) Đánh giá nguy cơ dịch hại; c) Quản lý nguy cơ dịch hại.",
+      "van_tay": "bb0a96085dc3412d455b921b7469bd5cfd553f87916d603e1e94f39053b7c228"
+    },
+    {
+      "so_hieu": "110/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:110-2026-vbhn-tt-bnnmt:d:9",
+      "vi_tri": [
+        543,
+        845
+      ],
+      "trich_nguyen_van": "Các biện pháp quản lý để giảm thiểu nguy cơ dịch hại gồm: a) Cấm nhập khẩu vật thể phải phân tích nguy cơ từ những quốc gia hoặc vùng cụ thể; b) Yêu cầu phải có Giấy phép kiểm dịch thực vật nhập khẩu; c) Kiểm tra tại nước xuất khẩu; d) Yêu cầu các biện pháp xử lý kiểm dịch thực vật tại nước xuất khẩu;",
+      "van_tay": "f39acafec02b4577654c074aafe396cc15b9f0ca2a6164a90360b5749e8ece2b"
+    }
+  ]
+}

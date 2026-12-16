@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:09-vbhn-byt-2025",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "09/VBHN-BYT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/byt"
+  ],
+  "tom_tat_de_xuat": "Thông tư này quy định việc quản lý mỹ phẩm sản xuất trong nước và nhập khẩu lưu thông tại Việt Nam, bao gồm các nội dung về công bố sản phẩm, ghi nhãn, quảng cáo và xuất nhập khẩu. Để được lưu thông trên thị trường, tổ chức, cá nhân phải được cơ quan quản lý nhà nước có thẩm quyền cấp số tiếp nhận Phiếu công bố sản phẩm mỹ phẩm và chịu trách nhiệm về tính an toàn, hiệu quả, chất lượng sản phẩm.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về phạm vi quản lý (sản xuất trong nước và nhập khẩu), các nội dung cụ thể (công bố, ghi nhãn, quảng cáo, xuất nhập khẩu) và điều kiện lưu thông (cấp số tiếp nhận Phiếu công bố, chịu trách nhiệm an toàn/hiệu quả/chất lượng). Không có mâu thuẫn nội dung hay vi phạm quy tắc phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:30:33.908Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "09/VBHN-BYT",
+      "id_dieu": "vb:09-vbhn-byt-2025:d:1",
+      "vi_tri": [
+        51,
+        347
+      ],
+      "trich_nguyen_van": "Thông tư này quy định việc quản lý các sản phẩm mỹ phẩm sản xuất trong nước, mỹ phẩm nhập khẩu để lưu thông trong phạm vi lãnh thổ Việt Nam, bao gồm: công bố sản phẩm mỹ phẩm; hồ sơ thông tin sản phẩm; yêu cầu về an toàn sản phẩm; ghi nhãn mỹ phẩm; quảng cáo mỹ phẩm; xuất khẩu, nhập khẩu mỹ phẩm",
+      "van_tay": "623b18e4e996ec42d4a5fa2f2748c102a0652deb0801b0527c9650301f83fbd4"
+    },
+    {
+      "so_hieu": "09/VBHN-BYT",
+      "id_dieu": "vb:09-vbhn-byt-2025:d:3",
+      "vi_tri": [
+        53,
+        348
+      ],
+      "trich_nguyen_van": "Các tổ chức, cá nhân chịu trách nhiệm đưa sản phẩm mỹ phẩm ra thị trường chỉ được phép đưa mỹ phẩm ra lưu thông khi đã được cơ quan quản lý nhà nước có thẩm quyền cấp số tiếp nhận Phiếu công bố sản phẩm mỹ phẩm và phải hoàn toàn chịu trách nhiệm về tính an toàn, hiệu quả và chất lượng sản phẩm.",
+      "van_tay": "48e9bafaee296b1bcff8645801b3c43b14a222f02df57277d9d00ba48f0b2736"
+    }
+  ]
+}

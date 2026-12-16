@@ -1,0 +1,42 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:438-tchq-txnk-2025",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "438/TCHQ-TXNK",
+  "nhanh": [
+    "phong-ve-thuong-mai/chong-ban-pha-gia",
+    "hai-quan/so-tay-nghiep-vu"
+  ],
+  "tom_tat_de_xuat": "Áp dụng thuế chống bán phá giá chính thức đối với sản phẩm cáp thép dự ứng lực có xuất xứ từ Ma-lai-xi-a, Vương quốc Thái Lan và Cộng hòa nhân dân Trung Hoa (mã vụ việc AD17). Quyết định này có hiệu lực thi hành sau 15 ngày kể từ ngày ban hành.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về việc áp dụng thuế chống bán phá giá đối với sản phẩm cáp thép dự ứng lực từ ba quốc gia nêu trên và mã vụ việc AD17; đồng thời tuân thủ quy tắc không chứa từ thuộc phạm vi phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:26:45.271Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "438/TCHQ-TXNK",
+      "id_dieu": "vb:438-tchq-txnk-2025:d:1",
+      "vi_tri": [
+        0,
+        293
+      ],
+      "trich_nguyen_van": "Điều 1. Áp dụng thuế chống bán phá giá chính thức đối với sản phẩm cáp thép dự ứng lực được phân loại theo các mã HS 7312.10.91 và 7312.10.99 từ Ma- lai-xi-a, Vương quốc Thái Lan và Cộng hòa nhân dân Trung Hoa (mã vụ việc: AD17) với nội dung chỉ tiết nêu tại Thông báo kèm theo Quyết định này.",
+      "van_tay": "4247731b7d2e1d51dc5a3bd5ed1b3fd2186fbf96269faaf76796893259c64a00"
+    },
+    {
+      "so_hieu": "438/TCHQ-TXNK",
+      "id_dieu": "vb:438-tchq-txnk-2025:d:2",
+      "vi_tri": [
+        0,
+        67
+      ],
+      "trich_nguyen_van": "Điều 2. Quyết định này có hiệu lực sau 15 ngày kể từ ngày ban hành.",
+      "van_tay": "e81cba992c755f3d88175f211a2d3c0f8f5f3213df7debf31b7b7a184ced6c23"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:910-2026-sps-bnnmt",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "910/2026/SPS-BNNMT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/kiem-dich"
+  ],
+  "tom_tat_de_xuat": "Quy định này áp dụng đối với công tác quản lý đăng ký hồ sơ của các doanh nghiệp xuất khẩu thực phẩm nước ngoài (hoặc đại lý) và doanh nghiệp nhập khẩu thực phẩm tại Trung Quốc. Doanh nghiệp có thể nộp đơn đăng ký qua Hệ thống 1 cửa thương mại quốc tế hoặc Dịch vụ hành chính công Hải quan, với thời gian tiếp nhận và chấp thuận trong vòng 3 ngày làm việc nếu hồ sơ hợp lệ.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về đối tượng áp dụng, thời gian xử lý và kênh nộp đơn; không chứa nội dung bịa đặt hay vi phạm quy tắc phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:34:03.072Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "910/2026/SPS-BNNMT",
+      "id_dieu": "vb:910-2026-sps-bnnmt:d:2",
+      "vi_tri": [
+        8,
+        271
+      ],
+      "trich_nguyen_van": "Quy định này áp dụng đối với công tác quản lý đăng ký hồ sơ của: a) Doanh nghiệp xuất khẩu thực phẩm ở nước ngoài xuất khẩu thực phẩm vào lãnh thổ Trung Quốc hoặc đại lý của doanh nghiệp xuất khẩu đó. b) Doanh nghiệp nhập khẩu thực phẩm trong lãnh thổ Trung Quốc.",
+      "van_tay": "d39a0301bce2da4020667dea7e48084b63e98fff3336ac2c57130511368c2e1b"
+    },
+    {
+      "so_hieu": "910/2026/SPS-BNNMT",
+      "id_dieu": "vb:910-2026-sps-bnnmt:d:6",
+      "vi_tri": [
+        8,
+        194
+      ],
+      "trich_nguyen_van": "Nếu tờ khai đăng ký hồ sơ được điền đầy đủ, các tài liệu kèm theo hợp lệ và đầy đủ, cơ quan Hải quan phải tiếp nhận và chấp thuận đăng ký trong vòng 3 ngày làm việc kể từ ngày tiếp nhận.",
+      "van_tay": "a3349d6090df23df74842f72d3674ce798e7dc66f8b22c4d6e5b80099cf9993e"
+    },
+    {
+      "so_hieu": "910/2026/SPS-BNNMT",
+      "id_dieu": "vb:910-2026-sps-bnnmt:d:9",
+      "vi_tri": [
+        8,
+        194
+      ],
+      "trich_nguyen_van": "Doanh nghiệp xuất nhập khẩu có thể nộp đơn xin đăng ký, thay đổi, hủy bỏ hồ sơ tới cơ quan Hải quan thông qua \"Hệ thống 1 cửa thương mại quốc tế” hoặc \"Dịch vụ hành chính công Hải quan\".",
+      "van_tay": "d4ab306ea220ef95e364ea3fb2c792d19381d520abdc84d6f0fbaf1ca0ec7e6b"
+    }
+  ]
+}

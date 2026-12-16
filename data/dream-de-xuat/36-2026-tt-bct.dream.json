@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:36-2026-tt-bct",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "36/2026/TT-BCT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bct"
+  ],
+  "tom_tat_de_xuat": "Thông tư này ban hành nội dung sửa đổi cho các Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng để sản xuất thuốc nổ ANFO, thuốc nổ nhũ tương và chất lượng tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp. Văn bản có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2026.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về nội dung sửa đổi các Quy chuẩn kỹ thuật quốc gia liên quan đến amôni nitrat và tiền chất thuốc nổ, cũng như ngày hiệu lực thi hành. Không có mâu thuẫn số liệu hay bịa đặt nội dung.",
+    "thoi_diem_tao": "2026-12-16T21:33:50.949Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "36/2026/TT-BCT",
+      "id_dieu": "vb:36-2026-tt-bct:d:1",
+      "vi_tri": [
+        0,
+        373
+      ],
+      "trich_nguyen_van": "Điều 1. Sửa đối 01:2026 QCVN 03:2012/BCT Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng dé sản xuất thuốc nỗ ANFO Ban hành Sửa đổi 01:2026 QCVN 03:2012/BCT Quy chuẩn kỹ thuật quốc gia về Amôni nitrat dùng để sản xuất thuốc nỗ ANFO được ban hành kèm theo Thông tư số 12/2012/TT-BCT ngày 12 tháng 6 năm 2012 của Bộ trưởng Bộ Công Thương tại Phụ lục I kèm theo Thông tư này.",
+      "van_tay": "c50a528d9abddf006ca19d9b522f7f83beab3a798f5cebbb11a47a4a60f85092"
+    },
+    {
+      "so_hieu": "36/2026/TT-BCT",
+      "id_dieu": "vb:36-2026-tt-bct:d:3",
+      "vi_tri": [
+        0,
+        437
+      ],
+      "trich_nguyen_van": "Điều 3. Sửa đổi 01:2026 QCVN 04A:2020/BCT Quy chuẩn kỹ thuật quốc gia về chất lượng tiền chất thuốc nỗ sử dụng dé sản xuat vật liệu nỗ công nghiệp Ban hành Sửa đổi 01:2026 QCVN 04A:2020/BCT Quy chuẩn kỹ thuật quốc gia về chất lượng tiền chất thuốc nỗ sử dụng dé sản xuất vật liệu nô công nghiệp được ban hành kèm theo Thông tư số 47/2020/TT-BCT ngày 21 tháng 12 năm 2020 của Bộ trưởng Bộ Công Thương tại Phụ lục II kèm theo Thông tư này.",
+      "van_tay": "9a8e64a186ee76a8534637d359b615549b4ce9df7f1c43263639dd175b95ed38"
+    },
+    {
+      "so_hieu": "36/2026/TT-BCT",
+      "id_dieu": "vb:36-2026-tt-bct:d:4",
+      "vi_tri": [
+        0,
+        91
+      ],
+      "trich_nguyen_van": "Điều 4. Hiệu lực thi hành Thông tư này có hiệu lực thi hành ké từ ngày 01 tháng 7 năm 2026.",
+      "van_tay": "a8c27d143dcf8b81f3ba8484d8f1f7ac4a216464807b9f977245359549de22ee"
+    }
+  ]
+}

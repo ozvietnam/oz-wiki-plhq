@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:115-2026-vbhn-tt-bnnmt",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "115/2026/VBHN-TT-BNNMT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/kiem-dich"
+  ],
+  "tom_tat_de_xuat": "Văn bản ban hành các Quy chuẩn kỹ thuật quốc gia về lĩnh vực Kiểm dịch và Bảo vệ thực vật. Thông tư này có hiệu lực thi hành kể từ ngày 16 tháng 06 năm 2013 và giao Cục trưởng Cục Trồng trọt và Bảo vệ thực vật cùng các cơ quan, tổ chức, cá nhân liên quan chịu trách nhiệm tổ chức thực hiện.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn về nội dung ban hành quy chuẩn, ngày hiệu lực và trách nhiệm tổ chức thực hiện; không chứa từ ngữ thuộc phạm vi phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:30:08.560Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "115/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:115-2026-vbhn-tt-bnnmt:d:1",
+      "vi_tri": [
+        0,
+        111
+      ],
+      "trich_nguyen_van": "Điều 1. Ban hành kèm theo Thông tư này các Quy chuẩn kỹ thuật quốc gia về lĩnh vực Kiểm dịch và Bảo vệ thực vật",
+      "van_tay": "2d3b69a5efe60b8a032b3574b8a4b93a67e1cb80b9d3745ff44742a69dd842a4"
+    },
+    {
+      "so_hieu": "115/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:115-2026-vbhn-tt-bnnmt:d:2",
+      "vi_tri": [
+        0,
+        67
+      ],
+      "trich_nguyen_van": "Điều 2. Thông tư này có hiệu lực kể từ ngày 16 tháng 06 năm 2013.11",
+      "van_tay": "58f724f5d4534a249c5d748623021641a90010751f80033531ef088280e8ee16"
+    },
+    {
+      "so_hieu": "115/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:115-2026-vbhn-tt-bnnmt:d:3",
+      "vi_tri": [
+        0,
+        148
+      ],
+      "trich_nguyen_van": "Điều 3. Cục trưởng Cục Trồng trọt và Bảo vệ thực vật 12, Thủ trưởng các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm tổ chức thực hiện.",
+      "van_tay": "a222f6f411ac4a7a981aa12585860d62e98f4b37473c826606ebc3855dc94b14"
+    }
+  ]
+}

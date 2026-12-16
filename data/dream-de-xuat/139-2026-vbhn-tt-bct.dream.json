@@ -1,0 +1,52 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:139-2026-vbhn-tt-bct",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "139/2026/VBHN-TT-BCT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bct",
+    "kiem-tra-chuyen-nganh/an-toan-thuc-pham"
+  ],
+  "tom_tat_de_xuat": "Thông tư ban hành Quy chuẩn kỹ thuật quốc gia QCVN 29:2026/BCT đối với sản phẩm dầu thực vật tinh chế, có hiệu lực thi hành từ ngày 01 tháng 12 năm 2026. Các tổ chức, cá nhân nhập khẩu sản phẩm đã tự công bố trước ngày hiệu lực được tiếp tục hoạt động cho đến khi hoàn thành công bố sản phẩm phù hợp với quy chuẩn mới trong thời hạn 12 tháng.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn về ký hiệu QCVN 29:2026/BCT, ngày hiệu lực 01/12/2026 và quy định chuyển tiếp cho sản phẩm đã tự công bố trước đó. Không chứa từ ngữ liên quan đến phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:29:53.360Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "139/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:139-2026-vbhn-tt-bct:d:1",
+      "vi_tri": [
+        0,
+        118
+      ],
+      "trich_nguyen_van": "Điều 1. Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về dầu thực vật tinh chế. Ký hiệu: QCVN 29:2026/BCT",
+      "van_tay": "99f5a6d513084aac2f253768673eb9d710b7068d78ad86b619d48bc514d26375"
+    },
+    {
+      "so_hieu": "139/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:139-2026-vbhn-tt-bct:d:2",
+      "vi_tri": [
+        0,
+        93
+      ],
+      "trich_nguyen_van": "Điều 2. Hiệu lực thi hành2 Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 12 năm 2026.",
+      "van_tay": "68bfb14502361e43fb501210c9e3ed497fa71f9c9fd913a2250dfd6550ff748e"
+    },
+    {
+      "so_hieu": "139/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:139-2026-vbhn-tt-bct:d:3",
+      "vi_tri": [
+        35,
+        316
+      ],
+      "trich_nguyen_van": "Đối với các sản phẩm dầu thực vật tinh chế đã tự công bố sản phẩm trước thời điểm Thông tư này có hiệu lực thi hành, tổ chức, cá nhân được tiếp tục sản xuất, kinh doanh, nhập khẩu sản phẩm cho đến khi hoàn thành công bố sản phẩm phù hợp với các quy định tại Quy chuẩn kỹ thuật này.",
+      "van_tay": "57ae44702556476e49f64e341816d95cfdf5f641ced7a597f54d37f9db8823db"
+    }
+  ]
+}

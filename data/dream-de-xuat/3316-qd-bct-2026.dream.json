@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:3316-qd-bct-2026",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "3316/QĐ-BCT",
+  "nhanh": [
+    "phong-ve-thuong-mai/chong-ban-pha-gia"
+  ],
+  "tom_tat_de_xuat": "Quyết định không rà soát việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm nhôm quy định tại Quyết định số 2531/QD-BCT theo đề nghị của Công ty Guangdong Golden Aluminum Co., Ltd. Quyết định này có hiệu lực thi hành kể từ ngày ban hành.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với nội dung gốc, không chứa từ khóa phân loại HS và số liệu phù hợp.",
+    "thoi_diem_tao": "2026-12-16T21:21:53.096Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "3316/QĐ-BCT",
+      "id_dieu": "vb:3316-qd-bct-2026:d:1",
+      "vi_tri": [
+        8,
+        228
+      ],
+      "trich_nguyen_van": "Không rà soát việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm nhôm được quy định cụ thể tại Quyết định số 2531/QD-BCT ngày 23 tháng 9 năm 2024 theo đề nghị của Công ty Guangdong Golden Aluminum Co., Ltd.",
+      "van_tay": "14702dc84a9359907e5dc038811d685c073e535109dd1e9c6125b1feb238a974"
+    },
+    {
+      "so_hieu": "3316/QĐ-BCT",
+      "id_dieu": "vb:3316-qd-bct-2026:d:2",
+      "vi_tri": [
+        8,
+        55
+      ],
+      "trich_nguyen_van": "Quyết định này có hiệu lực kế từ ngày ban hành.",
+      "van_tay": "af71e884cf70424a50099ec94d7a8f91386f77ce09a4f18ba35e3cbef62901bd"
+    }
+  ]
+}

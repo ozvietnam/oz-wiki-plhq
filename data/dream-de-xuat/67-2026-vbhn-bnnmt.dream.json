@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:67-2026-vbhn-bnnmt",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "67/2026/VBHN-BNNMT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/kiem-dich"
+  ],
+  "tom_tat_de_xuat": "Thông tư này quy định về danh mục động vật, sản phẩm động vật trên cạn thuộc diện phải kiểm dịch, miễn kiểm dịch hoặc phải phân tích nguy cơ trước khi nhập khẩu vào Việt Nam. Thủ tục đăng ký kiểm dịch sản phẩm động vật nhập khẩu được thực hiện thông qua Cổng thông tin một cửa quốc gia, Cổng dịch vụ công hoặc các hình thức gửi hồ sơ khác đến Cục Chăn nuôi và Thú y. Văn bản có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2026.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn về danh mục kiểm dịch, thủ tục đăng ký qua các kênh được nêu (Cổng thông tin một cửa quốc gia, Cổng dịch vụ công...) và ngày hiệu lực 01/01/2026. Không chứa từ ngữ thuộc phạm vi phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:35:59.388Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "67/2026/VBHN-BNNMT",
+      "id_dieu": "vb:67-2026-vbhn-bnnmt:d:1",
+      "vi_tri": [
+        472,
+        584
+      ],
+      "trich_nguyen_van": "Danh mục động vật, sản phẩm động vật trên cạn thuộc diện phải phân tích nguy cơ trước khi nhập khẩu vào Việt Nam",
+      "van_tay": "1a84f18f40762362b83758fe455adf231890935dfc3446721ffda3548cc4b871"
+    },
+    {
+      "so_hieu": "67/2026/VBHN-BNNMT",
+      "id_dieu": "vb:67-2026-vbhn-bnnmt:d:12",
+      "vi_tri": [
+        99,
+        416
+      ],
+      "trich_nguyen_van": "Trước khi nhập khẩu sản phẩm động vật, chủ hàng gửi 01 bộ hồ sơ đăng ký kiểm dịch theo khoản 2 Điều 10 Thông tư này đến Cục Chăn nuôi và Thú y theo một trong các hình thức: qua Cổng thông tin một cửa quốc gia hoặc Cổng dịch vụ công hoặc qua dịch vụ bưu chính công ích hoặc gửi qua thư điện tử, fax hoặc gửi trực tiếp.",
+      "van_tay": "fc2764ff8a695f1e2d0e0dfb75b22fe017d8886ab155d519b0825139c3dc8854"
+    },
+    {
+      "so_hieu": "67/2026/VBHN-BNNMT",
+      "id_dieu": "vb:67-2026-vbhn-bnnmt:d:30",
+      "vi_tri": [
+        30,
+        96
+      ],
+      "trich_nguyen_van": "Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2026.",
+      "van_tay": "1de230b51ef594a282bdcd74ab8713884d9dcb4d384485d39bf0728055b8fa00"
+    }
+  ]
+}

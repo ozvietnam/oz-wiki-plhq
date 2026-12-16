@@ -1,0 +1,42 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:3324-qd-bct-2026",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "3324/QĐ-BCT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bct",
+    "kiem-tra-chuyen-nganh/khung-chat-luong"
+  ],
+  "tom_tat_de_xuat": "Văn bản thực hiện đính chính các lỗi kỹ thuật trình bày tại một số điều và mẫu phụ lục của Thông tư số 34/2026/TT-BCT quy định về quản lý chất lượng sản phẩm, hàng hóa thuộc trách nhiệm quản lý nhà nước của Bộ Công Thương. Quyết định này có hiệu lực kể từ ngày ký và là bộ phận không thể tách rời của Thông tư số 34/2026/TT-BCT.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về nội dung đính chính lỗi kỹ thuật trình bày và hiệu lực của Quyết định 3324/QĐ-BCT đối với Thông tư số 34/2026/TT-BCT. Không có mâu thuẫn nội dung hay vi phạm quy tắc phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:15:43.244Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "3324/QĐ-BCT",
+      "id_dieu": "vb:3324-qd-bct-2026:d:1:k:1",
+      "vi_tri": [
+        0,
+        318
+      ],
+      "trich_nguyen_van": "Điều 1. Đính chính lỗi kỹ thuật trình bày tại Điều 10, Điều 12, Điều 16, Điều 17, Mẫu số 02, Mẫu số 06, Mẫu số 07, Mẫu số 08 Phụ lục Thông tư số 34/2026/TT-BCT ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Công Thương quy định về quản lý chất lượng sản phẩm, hàng hóa thuộc trách nhiệm quản lý nhà nước của Bộ Công Thương.",
+      "van_tay": "313fdbffd9a7cbf5d77408f2d3eb79856b2b006f59485bf2dd056425a0b54d34"
+    },
+    {
+      "so_hieu": "3324/QĐ-BCT",
+      "id_dieu": "vb:3324-qd-bct-2026:d:2",
+      "vi_tri": [
+        0,
+        275
+      ],
+      "trich_nguyen_van": "Điều 2. Quyết định này có hiệu lực kể từ ngày ký và là một bộ phận không thể tách rời của Thông tư số 34/2026/TT-BCT ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Công Thương quy định về quản lý chất lượng sản phẩm, hàng hóa thuộc trách nhiệm quản lý nhà nước của Bộ Công Thương.",
+      "van_tay": "2320ebb86284e57ec9c29e7f6e435a2864875ef7e0955415d3a7b390ed334e3d"
+    }
+  ]
+}

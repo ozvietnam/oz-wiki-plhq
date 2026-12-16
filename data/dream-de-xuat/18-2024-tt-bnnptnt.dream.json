@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:18-2024-tt-bnnptnt",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "18/2024/TT-BNNPTNT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bnnmt"
+  ],
+  "tom_tat_de_xuat": "Thông tư ban hành Danh mục thuốc thú y được phép lưu hành và Danh mục thuốc thú y cấm sử dụng tại Việt Nam. Văn bản có hiệu lực thi hành kể từ ngày 03 tháng 04 năm 2025 và thay thế cho Thông tư số 10/2016/TT-BNNPTNT.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với nội dung các điều khoản về danh mục thuốc thú y, ngày hiệu lực và văn bản thay thế được trích dẫn trong nguồn gốc.",
+    "thoi_diem_tao": "2026-12-16T21:31:09.262Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "18/2024/TT-BNNPTNT",
+      "id_dieu": "vb:18-2024-tt-bnnptnt:d:1",
+      "vi_tri": [
+        0,
+        171
+      ],
+      "trich_nguyen_van": "Điều 1. Ban hành kèm theo Thông tư này: 1. Danh mục thuốc thú y được phép lưu hành tại Việt Nam (Phụ lục ]). 2. Danh mục thuốc thú y cắm sử dụng tại Việt Nam (Phụ lục II).",
+      "van_tay": "b2ea20bff0ee203b98428695e7a54706a001afdbdfddd87279cf53301c327023"
+    },
+    {
+      "so_hieu": "18/2024/TT-BNNPTNT",
+      "id_dieu": "vb:18-2024-tt-bnnptnt:d:3",
+      "vi_tri": [
+        0,
+        230
+      ],
+      "trich_nguyen_van": "Điều 3. Điều khoản thi hành 1. Thông tư này có hiệu lực thi hành ké từ ngay/3 tháng 04 năm 2025. 2. Thông tư này thay thế Thông tư số 10/2016/TT-BNNPTNT ngày 01 tháng 6 năm 2016 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn",
+      "van_tay": "c8685360aaa31b272d4bd37d0642c9f522f599e3180ec009f6d946a431571f6c"
+    }
+  ]
+}

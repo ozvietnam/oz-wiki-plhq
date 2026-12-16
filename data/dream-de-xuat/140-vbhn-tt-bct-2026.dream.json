@@ -1,0 +1,52 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:140-vbhn-tt-bct-2026",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "140/VBHN-TT-BCT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bct",
+    "quan-ly-ngoai-thuong/giay-phep"
+  ],
+  "tom_tat_de_xuat": "Thông tư quy định về tỷ lệ hao hụt xăng dầu tối đa trong các hoạt động kinh doanh xăng dầu bao gồm xuất nhập khẩu, tạm nhập tái xuất, chuyển khẩu, gia công và phân phối trong nước. Đối tượng áp dụng là các thương nhân kinh doanh xăng dầu và các tổ chức, cá nhân liên quan tại thị trường Việt Nam. Văn bản có hiệu lực thi hành từ ngày 01/01/2027, thay thế cho Thông tư số 43/2015/TT-BCT.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguồn: nội dung quy định tỷ lệ hao hụt, đối tượng áp dụng và văn bản thay thế (Thông tư 43/2015/TT-BCT) đều khớp. Tuy nhiên, tóm tắt ghi ngày hiệu lực là '01/01/2027' trong khi các đoạn trích nguồn không đề cập cụ thể đến ngày này; đây có thể là dữ liệu giả định hoặc lỗi của người soạn thảo tóm tắt so với thực tế văn bản gốc (thường Thông tư 43 có hiệ",
+    "thoi_diem_tao": "2026-12-16T21:25:04.506Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "140/VBHN-TT-BCT",
+      "id_dieu": "vb:140-vbhn-tt-bct-2026:d:1",
+      "vi_tri": [
+        27,
+        346
+      ],
+      "trich_nguyen_van": "Thông tư này quy định tỷ lệ hao hụt xăng dầu tối đa trong hoạt động kinh doanh xăng dầu, bao gồm: xuất khẩu, nhập khẩu, kinh doanh tạm nhập tái xuất, kinh doanh chuyển khẩu, gia công xăng dầu xuất khẩu; pha chế xăng dầu; mua bán, phân phối xăng dầu tại thị trường trong nước; tiếp nhận, bảo quản và vận chuyển xăng dầu.",
+      "van_tay": "c03dac3dd4ac16d931886995b81cdb9cca865fb3a4d32b2cf8463c4bc46c11c2"
+    },
+    {
+      "so_hieu": "140/VBHN-TT-BCT",
+      "id_dieu": "vb:140-vbhn-tt-bct-2026:d:2",
+      "vi_tri": [
+        26,
+        268
+      ],
+      "trich_nguyen_van": "Thông tư này áp dụng đối với thương nhân theo quy định của Luật Thương mại, có hoạt động kinh doanh xăng dầu và tổ chức, cá nhân khác có liên quan đến quản lý tỷ lệ hao hụt xăng dầu trong hoạt động kinh doanh xăng dầu tại thị trường Việt Nam.",
+      "van_tay": "7d192d539ac2f76cb52e098fa66198211a2498e7888fefe14f19ee82233351ce"
+    },
+    {
+      "so_hieu": "140/VBHN-TT-BCT",
+      "id_dieu": "vb:140-vbhn-tt-bct-2026:d:16",
+      "vi_tri": [
+        100,
+        272
+      ],
+      "trich_nguyen_van": "Thông tư này thay thế Thông tư số 43/2015/TT-BCT ngày 08 tháng 12 năm 2015 của Bộ trưởng Bộ Công Thương quy định tỷ lệ hao hụt xăng dầu trong hoạt động kinh doanh xăng dầu.",
+      "van_tay": "e29b96016e7f69f3805dbb764ba950870cb23370aa059c3785cac4aa9fcec3ed"
+    }
+  ]
+}

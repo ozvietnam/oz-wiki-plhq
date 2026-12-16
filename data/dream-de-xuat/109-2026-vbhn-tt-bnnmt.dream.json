@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:109-2026-vbhn-tt-bnnmt",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "109/2026/VBHN-TT-BNNMT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/kiem-dich"
+  ],
+  "tom_tat_de_xuat": "Văn bản quy định danh mục các vật thể thuộc diện kiểm dịch thực vật bao gồm thực vật, sản phẩm thực vật, nấm và một số sinh vật phục vụ nghiên cứu. Một số nhóm vật thể như vật liệu làm giống, quả tươi, củ tươi phải thực hiện phân tích nguy cơ dịch hại trước khi nhập khẩu vào Việt Nam. Thông tư này có hiệu lực thi hành kể từ ngày 15 tháng 12 năm 2024.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với nội dung các đoạn trích: liệt kê đúng danh mục vật thể (thực vật, sản phẩm thực vật, nấm), nêu đúng yêu cầu phân tích nguy cơ dịch hại cho một số nhóm vật thể cụ thể và ghi chính xác ngày hiệu lực thi hành theo Điều 5. Không có mâu thuẫn số liệu hay từ ngữ thuộc phạm vi phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:32:52.484Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "109/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:109-2026-vbhn-tt-bnnmt:d:1",
+      "vi_tri": [
+        0,
+        257
+      ],
+      "trich_nguyen_van": "Điều 1. Danh mục vật thể thuộc diện kiểm dịch thực vật 1. Thực vật: Cây và các bộ phận của cây. 2. Sản phẩm thực vật: a) Các loại củ, quả, hạt, hoa, lá, thân, cành, gốc, rễ, vỏ cây; b) Các loại tấm, cám, khô dầu, sắn lát, sợi tự nhiên dạng thô, xơ thực vật;",
+      "van_tay": "9fd7c752af42254cb4e10003d4816a6c67980c06f826a2382d2f81ae62d065af"
+    },
+    {
+      "so_hieu": "109/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:109-2026-vbhn-tt-bnnmt:d:2",
+      "vi_tri": [
+        8,
+        122
+      ],
+      "trich_nguyen_van": "Danh mục vật thể thuộc diện kiểm dịch thực vật phải phân tích nguy cơ dịch hại trước khi nhập khẩu vào Việt Nam 1.",
+      "van_tay": "02dae3e73188c35c758fc069e36df3d05ed54fa4ef703da188bca86a9a692b0c"
+    },
+    {
+      "so_hieu": "109/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:109-2026-vbhn-tt-bnnmt:d:5",
+      "vi_tri": [
+        0,
+        97
+      ],
+      "trich_nguyen_van": "Điều 5. Điều khoản thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 15 tháng 12 năm 2024.",
+      "van_tay": "d052f2e9f1f7436172d81382a6de4f24853ad26ced092e9393a1152a2743723d"
+    }
+  ]
+}

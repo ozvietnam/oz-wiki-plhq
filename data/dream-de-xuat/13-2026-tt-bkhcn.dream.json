@@ -1,0 +1,42 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:13-2026-tt-bkhcn",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "13/2026/TT-BKHCN",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/khung-chat-luong",
+    "kiem-tra-chuyen-nganh/bkhcn"
+  ],
+  "tom_tat_de_xuat": "Thông tư này quy định chi tiết về quy trình lập kế hoạch, xây dựng, thẩm định, công bố và phát hành tiêu chuẩn quốc gia (TCVN) cũng như tiêu chuẩn cơ sở (TCCS). Đối tượng áp dụng bao gồm các cơ quan nhà nước, tổ chức và cá nhân liên quan đến việc xây dựng và áp dụng các tiêu chuẩn quốc gia, quốc tế, khu vực và nước ngoài tại Việt Nam.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với nội dung của hai đoạn trích nguyên văn từ nguồn bậc A về quy định chi tiết xây dựng và áp dụng tiêu chuẩn quốc gia (TCVN), tiêu chuẩn cơ sở (TCCS) cũng như các loại tiêu chuẩn khác; không chứa thông tin bịa đặt hay vi phạm phạm vi phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:22:59.848Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "13/2026/TT-BKHCN",
+      "id_dieu": "vb:13-2026-tt-bkhcn:d:1",
+      "vi_tri": [
+        27,
+        282
+      ],
+      "trich_nguyen_van": "Thông tư này quy định chi tiết lập, phê duyệt kế hoạch, xây dựng, thẩm định, công bố, xuất bản, phát hành tiêu chuẩn quốc gia (TCVN); áp dụng TCVN, tiêu chuẩn quốc tế, tiêu chuẩn khu vực và tiêu chuẩn nước ngoài; xây dựng, công bố tiêu chuẩn cơ sở (TCCS).",
+      "van_tay": "5c890d8ad0294f18297a575759efee3736474150e18c5ecdb601f4f59a60f6e1"
+    },
+    {
+      "so_hieu": "13/2026/TT-BKHCN",
+      "id_dieu": "vb:13-2026-tt-bkhcn:d:2",
+      "vi_tri": [
+        26,
+        312
+      ],
+      "trich_nguyen_van": "Thông tư này áp dụng đối với cơ quan nhà nước, tổ chức, cá nhân liên quan trong quá trình lập, phê duyệt kế hoạch, xây dựng, thẩm định, công bố, xuất bản, phát hành TCVN; áp dụng TCVN, tiêu chuẩn quốc tế, tiêu chuẩn khu vực và tiêu chuẩn nước ngoài; xây dựng, công bố TCCS tại Việt Nam.",
+      "van_tay": "edbd3662e2eb4faba1cdc351f6bb6bf71d091671865c846cadbb2ff723a07df1"
+    }
+  ]
+}

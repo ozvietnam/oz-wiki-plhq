@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:3352-qd-bct-2026",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "3352/QĐ-BCT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bct"
+  ],
+  "tom_tat_de_xuat": "Quyết định này thực hiện đính chính các lỗi kỹ thuật tại Thông tư số 36/2026/TT-BCT và Thông tư số 37/2026/TT-BCT của Bộ Công Thương. Nội dung đính chính tập trung vào Sửa đổi 01:2026 QCVN 04A:2020/BCT về tiền chất thuốc nổ và Sửa đổi 01:2026 QCVN 08:2020/BCT về giới hạn hàm lượng chì trong sơn. Quyết định có hiệu lực thi hành kể từ ngày ký.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực phản ánh nội dung đính chính các lỗi kỹ thuật tại Thông tư 36/2026/TT-BCT và 37/2026/TT-BCT, cũng như hiệu lực thi hành kể từ ngày ký, phù hợp với các đoạn trích nguyên văn. Không có mâu thuẫn về số liệu hay nội dung, đồng thời không chứa thuật ngữ phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:19:29.586Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "3352/QĐ-BCT",
+      "id_dieu": "vb:3352-qd-bct-2026:d:1:k:1",
+      "vi_tri": [
+        0,
+        199
+      ],
+      "trich_nguyen_van": "Điều 1. Đính chính lỗi kỹ thuật tại Thông tư số 36/2026/TT-BCT ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Công Thương và Thông tư số 37/2026/TTBCT ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Công Thương",
+      "van_tay": "a83a2c5b88ce0c6b0332554bf534d22410f1168641991277dda6a63964395e11"
+    },
+    {
+      "so_hieu": "3352/QĐ-BCT",
+      "id_dieu": "vb:3352-qd-bct-2026:d:1:k:2",
+      "vi_tri": [
+        0,
+        203
+      ],
+      "trich_nguyen_van": "2. Đính chính một số lỗi kỹ thuật tại Sửa đổi 01:2026 QCVN 08:2020/BCT Quy chuẩn kỹ thuật quốc gia về giới hạn hàm lượng chì trong sơn ban hành kèm theo Thông tư số 37/2026/TT-BCT tại Phụ lục III như sau",
+      "van_tay": "27b0ffc664f3ef690225a776eef72be6fcae2da7f50b6329670e03bdf8e34be0"
+    },
+    {
+      "so_hieu": "3352/QĐ-BCT",
+      "id_dieu": "vb:3352-qd-bct-2026:d:2",
+      "vi_tri": [
+        0,
+        58
+      ],
+      "trich_nguyen_van": "Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày ký.",
+      "van_tay": "734d6d0500c2252cdbf935adac767e1388642eeb831292be28358231cdf2f2b2"
+    }
+  ]
+}

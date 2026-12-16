@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:44-2025-tt-bnnmt",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "44/2025/TT-BNNMT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bnnmt"
+  ],
+  "tom_tat_de_xuat": "Thông tư này ban hành Quy chuẩn kỹ thuật quốc gia về ngưỡng chất thải nguy hại (QCVN 07:2025/BNNMT). Văn bản có hiệu lực thi hành kể từ ngày 09 tháng 02 năm 2026.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn về nội dung ban hành và hiệu lực thi hành của Thông tư 44/2025/TT-BNNMT.",
+    "thoi_diem_tao": "2026-12-16T21:30:19.273Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "44/2025/TT-BNNMT",
+      "id_dieu": "vb:44-2025-tt-bnnmt:d:1",
+      "vi_tri": [
+        0,
+        117
+      ],
+      "trich_nguyen_van": "Điều 1. Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về ngưỡng chất thải nguy hại (QCVN 07:2025/BNNMT).",
+      "van_tay": "b5b383a8086eb71cc2c1015328c6a206611e8a07d4aa8e13850df4c4116fa326"
+    },
+    {
+      "so_hieu": "44/2025/TT-BNNMT",
+      "id_dieu": "vb:44-2025-tt-bnnmt:d:2",
+      "vi_tri": [
+        0,
+        95
+      ],
+      "trich_nguyen_van": "Điều 2. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 09 tháng 02 năm 2026.",
+      "van_tay": "9484133285fd446dca98c64ccf330657e77dd83852f4b3e523117b3a54495658"
+    }
+  ]
+}

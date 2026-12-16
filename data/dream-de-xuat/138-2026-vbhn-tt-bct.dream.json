@@ -1,0 +1,52 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:138-2026-vbhn-tt-bct",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "138/2026/VBHN-TT-BCT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bct",
+    "kiem-tra-chuyen-nganh/an-toan-thuc-pham"
+  ],
+  "tom_tat_de_xuat": "Thông tư ban hành Quy chuẩn kỹ thuật quốc gia QCVN 28:2026/BCT áp dụng đối với các sản phẩm sữa dạng lỏng, có hiệu lực thi hành từ ngày 01/12/2026. Các tổ chức, cá nhân nhập khẩu sản phẩm đã tự công bố trước ngày hiệu lực được tiếp tục hoạt động cho đến khi hoàn thành công bố sản phẩm phù hợp với quy chuẩn mới.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về tên gọi quy chuẩn (QCVN 28:2026/BCT), đối tượng áp dụng (sữa dạng lỏng), ngày hiệu lực (01/12/2026) và quy định chuyển tiếp cho sản phẩm đã tự công bố trước đó. Không có mâu thuẫn nội dung hay vi phạm ranh giới phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:27:16.875Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "138/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:138-2026-vbhn-tt-bct:d:1",
+      "vi_tri": [
+        0,
+        128
+      ],
+      "trich_nguyen_van": "Điều 1. Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia đối với các sản phẩm sữa dạng lỏng. Ký hiệu: QCVN 28:2026/BCT",
+      "van_tay": "ee79b417c715d4c156fd36180c5b8b3f16576114a5fcd91da6b9735a43f8f0ce"
+    },
+    {
+      "so_hieu": "138/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:138-2026-vbhn-tt-bct:d:2",
+      "vi_tri": [
+        0,
+        94
+      ],
+      "trich_nguyen_van": "Điều 2. Hiệu lực thi hành23 Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 12 năm 2026.",
+      "van_tay": "ee523e57892fdd3779d7381537dc2cf72eae3cd6c8c5f4f9f446911596027a37"
+    },
+    {
+      "so_hieu": "138/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:138-2026-vbhn-tt-bct:d:3",
+      "vi_tri": [
+        0,
+        273
+      ],
+      "trich_nguyen_van": "Đối với các sản phẩm sữa dạng lỏng đã tự công bố sản phẩm trước thời điểm Thông tư này có hiệu lực thi hành, tổ chức, cá nhân được tiếp tục sản xuất, kinh doanh, nhập khẩu sản phẩm cho đến khi hoàn thành công bố sản phẩm phù hợp với các quy định tại Quy chuẩn kỹ thuật này.",
+      "van_tay": "70b5de02978ecf4388d53b6c62a7d155defb8708e5f783e0255a71f9a412b94d"
+    }
+  ]
+}

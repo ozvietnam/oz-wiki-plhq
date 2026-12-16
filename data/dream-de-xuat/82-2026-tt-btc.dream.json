@@ -1,0 +1,52 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:82-2026-tt-btc",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "82/2026/TT-BTC",
+  "nhanh": [
+    "hai-quan/kiem-tra-giam-sat",
+    "thue/mien-giam-hoan"
+  ],
+  "tom_tat_de_xuat": "Thông tư này quy định về tiêu chuẩn địa điểm, quản lý hoạt động kinh doanh hàng miễn thuế và việc kết nối dữ liệu, hình ảnh camera giám sát. Đối tượng áp dụng bao gồm doanh nghiệp kinh doanh hàng miễn thuế, cơ quan hải quan và các tổ chức, cá nhân liên quan. Trong trường hợp chấm dứt hoạt động, doanh nghiệp có trách nhiệm xử lý hàng tồn đọng tại địa điểm kinh doanh theo quy định của pháp luật.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn về phạm vi điều chỉnh, đối tượng áp dụng và quy định xử lý hàng tồn đọng khi chấm dứt hoạt động; không chứa nội dung bịa đặt hay từ ngữ thuộc phạm vi phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:17:01.360Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "82/2026/TT-BTC",
+      "id_dieu": "vb:82-2026-tt-btc:d:1",
+      "vi_tri": [
+        0,
+        228
+      ],
+      "trich_nguyen_van": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định tiêu chuẩn địa điểm kinh doanh hàng miễn thuế và quản lý đôi với hoạt động kinh doanh hàng miền thuê; việc kêt nôi dữ liệu, hình ảnh camera giám sát hàng hóa kinh doanh miền thuê.",
+      "van_tay": "32435093500a47c6c5821727e15141ea4464fe495c033ed49667bd3255291e09"
+    },
+    {
+      "so_hieu": "82/2026/TT-BTC",
+      "id_dieu": "vb:82-2026-tt-btc:d:2",
+      "vi_tri": [
+        0,
+        152
+      ],
+      "trich_nguyen_van": "Điều 2. Đối tượng áp dụng 1. Doanh nghiệp kinh doanh hàng miễn thuế. 2. Cơ quan hải quan, công chức hải quan. 3. Các tổ chức, cá nhân khác có liên quan.",
+      "van_tay": "ddf27b7c20767c23ba9af60d09960404fc4deda8a72dec7add42053c905985cb"
+    },
+    {
+      "so_hieu": "82/2026/TT-BTC",
+      "id_dieu": "vb:82-2026-tt-btc:d:7",
+      "vi_tri": [
+        0,
+        228
+      ],
+      "trich_nguyen_van": "Điều 7. Cham dứt hoạt động kinh doanh hàng miễn thuế 1. Khi không có nhu cầu hoạt động kinh doanh hàng miễn thuế, doanh nghiệp thực hiện: a) Xử lý hàng tồn đọng tại địa điểm kinh doanh hàng miễn thuế theo quy định của pháp luật.",
+      "van_tay": "3070c61fa98043ce39916de5155d7eba7c450c79f80a0e02b282d81378645d30"
+    }
+  ]
+}

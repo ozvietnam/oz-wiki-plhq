@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:07-vbhn-btc-2025",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "07/VBHN-BTC",
+  "nhanh": [
+    "thue/bieu-thue"
+  ],
+  "tom_tat_de_xuat": "Văn bản ban hành Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi cùng danh mục hàng hóa chịu thuế tuyệt đối, thuế hỗn hợp và thuế nhập khẩu ngoài hạn ngạch thuế quan. Đối tượng áp dụng bao gồm người nộp thuế, cơ quan hải quan và các tổ chức, cá nhân có quyền và nghĩa vụ liên quan đến hàng hóa xuất nhập khẩu.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguồn gốc A về đối tượng áp dụng và nội dung ban hành biểu thuế mà không vi phạm quy tắc phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:29:41.640Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "07/VBHN-BTC",
+      "id_dieu": "vb:07-vbhn-btc-2025:d:2",
+      "vi_tri": [
+        26,
+        225
+      ],
+      "trich_nguyen_van": "1. Người nộp thuế theo quy định của Luật Thuế xuất khẩu, thuế nhập khẩu. 2. Cơ quan hải quan, công chức hải quan. 3. Tô chức, cá nhân có quyên và nghĩa vụ liên quan đên hàng hoá xuât khâu, nhập khâu.",
+      "van_tay": "f1a0ad16c90d853d1ac191daddc9543829f0e1b3c69a43c5ee372ac2dae28537"
+    },
+    {
+      "so_hieu": "07/VBHN-BTC",
+      "id_dieu": "vb:07-vbhn-btc-2025:d:3",
+      "vi_tri": [
+        8,
+        226
+      ],
+      "trich_nguyen_van": "Ban hành Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi theo Danh mục mặt hàng chịu thuế, Danh mục hàng hoá và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan Ban hành kèm theo Nghị định này",
+      "van_tay": "ba770f48b71fc006accf6a58c72d803259187843299adf18cf9cd29efe5ccfbd"
+    }
+  ]
+}

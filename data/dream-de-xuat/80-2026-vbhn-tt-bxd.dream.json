@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:80-2026-vbhn-tt-bxd",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "80/2026/VBHN-TT-BXD",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bxd"
+  ],
+  "tom_tat_de_xuat": "Thông tư quy định trình tự, thủ tục chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường đối với xe cơ giới, xe máy chuyên dùng và phụ tùng xe cơ giới nhập khẩu. Cơ quan chứng nhận sẽ cấp Chứng chỉ chất lượng thông qua Cổng thông tin một cửa quốc gia hoặc bản giấy trong thời hạn không quá 04 ngày làm việc kể từ ngày kết thúc kiểm tra và hồ sơ được đánh giá đầy đủ, hợp lệ.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về nội dung quy định trình tự, thủ tục chứng nhận và thời hạn cấp chứng chỉ. Không có mâu thuẫn số liệu hay bịa đặt nội dung.",
+    "thoi_diem_tao": "2026-12-16T21:17:32.268Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "80/2026/VBHN-TT-BXD",
+      "id_dieu": "vb:80-2026-vbhn-tt-bxd:d:1",
+      "vi_tri": [
+        30,
+        201
+      ],
+      "trich_nguyen_van": "Thông tư này quy định về trình tự, thủ tục chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường xe cơ giới, xe máy chuyên dùng, phụ tùng xe cơ giới trong nhập khẩu.",
+      "van_tay": "2f7faa3a3060868d6035ceade807f685bfecf9cde97712d601cdf3725b41e2db"
+    },
+    {
+      "so_hieu": "80/2026/VBHN-TT-BXD",
+      "id_dieu": "vb:80-2026-vbhn-tt-bxd:d:4:k:4",
+      "vi_tri": [
+        28,
+        288
+      ],
+      "trich_nguyen_van": "Trong thời hạn không quá 04 ngày làm việc, kể từ ngày kết thúc kiểm tra và hồ sơ được đánh giá đầy đủ, hợp lệ theo quy định của Thông tư này, cơ quan chứng nhận cấp Chứng chỉ chất lượng trên Cổng thông tin một cửa quốc gia (đối với hồ sơ điện tử) hoặc bản giấy",
+      "van_tay": "3faaf20e22076823dbf09c01b0d6a34527d6a2acf017c1f0544dac1665d89d6f"
+    }
+  ]
+}

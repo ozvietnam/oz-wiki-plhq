@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:18-2026-vbhn-qd-byt",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "18/2026/VBHN-QĐ-BYT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/byt"
+  ],
+  "tom_tat_de_xuat": "Văn bản quy định việc triển khai áp dụng các nguyên tắc, tiêu chuẩn “Thực hành tốt sản xuất mỹ phẩm” của Hiệp hội các nước Đông Nam Á (CGMP-ASEAN) tại các cơ sở sản xuất mỹ phẩm ở Việt Nam. Quyết định này ban hành kèm theo bản hướng dẫn triển khai thực hiện và có hiệu lực thi hành sau 15 ngày kể từ ngày đăng Công báo.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về nội dung điều 1 (triển khai áp dụng CGMP-ASEAN), điều 2 (ban hành hướng dẫn kèm theo) và điều 3 (hiệu lực sau 15 ngày). Không có mâu thuẫn số liệu hay bịa đặt nội dung. Văn bản đề cập đến tiêu chuẩn sản xuất mỹ phẩm, không chứa các thuật ngữ thuộc phạm vi phân loại HS như 'áp mã HS', 'quy tắc GIR', 'thuế suất MFN'.",
+    "thoi_diem_tao": "2026-12-16T21:16:22.046Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "18/2026/VBHN-QĐ-BYT",
+      "id_dieu": "vb:18-2026-vbhn-qd-byt:d:1",
+      "vi_tri": [
+        0,
+        175
+      ],
+      "trich_nguyen_van": "Điều 1. Triển khai áp dụng các nguyên tắc, tiêu chuẩn “Thực hành tốt sản xuất mỹ phẩm” của Hiệp hội các nước Đông Nam Á (CGMP-ASEAN) tại các cơ sở sản xuất mỹ phẩm ở Việt Nam.",
+      "van_tay": "cbe43df70978dff51a0f4a563bc8de7cbef60538bc2bc73762138c01b86dd880"
+    },
+    {
+      "so_hieu": "18/2026/VBHN-QĐ-BYT",
+      "id_dieu": "vb:18-2026-vbhn-qd-byt:d:2",
+      "vi_tri": [
+        0,
+        142
+      ],
+      "trich_nguyen_van": "Điều 2. Ban hành kèm theo Quyết định này bản hướng dẫn triển khai thực hiện “Thực hành tốt sản xuất mỹ phẩm” của Hiệp Hội các nước Đông Nam Á.",
+      "van_tay": "4f957bf090303e4515e196514afa49aedc7bef41036d4a4414a98fa7a29b1b15"
+    },
+    {
+      "so_hieu": "18/2026/VBHN-QĐ-BYT",
+      "id_dieu": "vb:18-2026-vbhn-qd-byt:d:3",
+      "vi_tri": [
+        0,
+        73
+      ],
+      "trich_nguyen_van": "Điều 3. Quyết định này có hiệu lực sau 15 ngày, kể từ ngày đăng Công báo.",
+      "van_tay": "4718c48b29de1e748d11cc913e192816a326481b0ac435f39a9e4858ef7ca80e"
+    }
+  ]
+}

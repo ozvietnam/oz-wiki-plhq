@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:155-vbhn-vpqh-2025",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "155/VBHN-VPQH",
+  "nhanh": [
+    "hai-quan/kiem-tra-giam-sat"
+  ],
+  "tom_tat_de_xuat": "Văn bản quy định về phạm vi điều chỉnh đối với quyền tác giả, quyền liên quan, quyền sở hữu công nghiệp, quyền đối với giống cây trồng và việc bảo hộ các quyền này. Đối tượng áp dụng bao gồm tổ chức, cá nhân Việt Nam và tổ chức, cá nhân nước ngoài đáp ứng các điều kiện quy định tại Luật và các điều ước quốc tế mà Việt Nam là thành viên.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với nội dung các đoạn trích nguyên văn về phạm vi điều chỉnh và đối tượng áp dụng của Luật Sở hữu trí tuệ.",
+    "thoi_diem_tao": "2026-12-16T21:25:55.188Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "155/VBHN-VPQH",
+      "id_dieu": "vb:155-vbhn-vpqh-2025:d:1",
+      "vi_tri": [
+        0,
+        182
+      ],
+      "trich_nguyen_van": "Điều 1. Phạm vi điều chỉnh Luật này quy định về quyền tác giả, quyền liên quan đến quyền tác giả, quyền sở hữu công nghiệp, quyền đối với giống cây trồng và việc bảo hộ các quyền đó.",
+      "van_tay": "53bfe6a1d9b9aed87a3afd1bb33850ccaacfd2abbf705bb4bfddd85c585def96"
+    },
+    {
+      "so_hieu": "155/VBHN-VPQH",
+      "id_dieu": "vb:155-vbhn-vpqh-2025:d:2",
+      "vi_tri": [
+        0,
+        222
+      ],
+      "trich_nguyen_van": "Điều 2. Đối tượng áp dụng Luật này áp dụng đối với tổ chức, cá nhân Việt Nam; tổ chức, cá nhân nước ngoài đáp ứng các điều kiện quy định tại Luật này và điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.",
+      "van_tay": "c548e4bf29d5c07d261bfbaa3f692cc33c3a7cf8b18fa079b05f01c1f6d7c8d6"
+    }
+  ]
+}

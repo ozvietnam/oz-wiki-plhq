@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:100-2026-vbhn-tt-bnnmt",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "100/2026/VBHN-TT-BNNMT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/kiem-dich"
+  ],
+  "tom_tat_de_xuat": "Văn bản ban hành Danh mục đối tượng kiểm dịch thực vật của nước Cộng hòa xã hội chủ nghĩa Việt Nam, có hiệu lực thi hành kể từ ngày 29 tháng 9 năm 2023. Danh mục này phân loại các đối tượng kiểm dịch, bao gồm Nhóm I là những sinh vật gây hại có nguy cơ gây thiệt hại nghiêm trọng đối với thực vật và chưa có trên lãnh thổ Việt Nam.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn về hiệu lực thi hành (29/9/2023) và định nghĩa Nhóm I; không chứa nội dung bịa đặt hay vi phạm quy tắc phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:34:33.863Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "100/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:100-2026-vbhn-tt-bnnmt:d:1",
+      "vi_tri": [
+        0,
+        121
+      ],
+      "trich_nguyen_van": "Điều 1. Ban hành kèm theo Thông tư này Danh mục đối tượng kiểm dịch thực vật của nước Cộng hòa xã hội chủ nghĩa Việt Nam.",
+      "van_tay": "ac7dcec65f8726b06f440e257b3e2b01dd509a79503308991b7b0626517d9c04"
+    },
+    {
+      "so_hieu": "100/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:100-2026-vbhn-tt-bnnmt:d:2",
+      "vi_tri": [
+        0,
+        95
+      ],
+      "trich_nguyen_van": "Điều 2. Hiệu lực thi hành2 1. Thông tư này có hiệu lực thi hành kể từ ngày 29 tháng 9 năm 2023.",
+      "van_tay": "f81a2db21bdb70cc6d32fd6c4dcc0c946c1334b4749a40c2e8cfaae1de7fca8b"
+    },
+    {
+      "so_hieu": "100/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:100-2026-vbhn-tt-bnnmt:d:3",
+      "vi_tri": [
+        1184,
+        1332
+      ],
+      "trich_nguyen_van": "Nhóm I: Những sinh vật gây hại có nguy cơ gây thiệt hại nghiêm trọng đối với thực vật, chưa có trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+      "van_tay": "d46bc97037862754c6ebb58225a53012290419e834b809c4958972ac19c9f064"
+    }
+  ]
+}

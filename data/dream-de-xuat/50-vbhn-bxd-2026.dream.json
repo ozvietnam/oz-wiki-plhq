@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:50-vbhn-bxd-2026",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "50/VBHN-BXD",
+  "nhanh": [
+    "bo-may"
+  ],
+  "tom_tat_de_xuat": "Nghị định quy định về hoạt động thoát nước và xử lý nước thải tại các đô thị, khu công nghiệp, khu kinh tế, khu chế xuất, khu công nghệ cao và khu dân cư nông thôn tập trung. Văn bản xác định quyền và nghĩa vụ của các tổ chức, cá nhân liên quan, đồng thời áp dụng nguyên tắc người gây ô nhiễm phải trả tiền xử lý ô nhiễm.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về phạm vi điều chỉnh (đô thị, khu công nghiệp, nông thôn tập trung) và nguyên tắc 'người gây ô nhiễm phải trả tiền xử lý ô nhiễm'. Không có mâu thuẫn nội dung hay vi phạm quy tắc phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T21:22:19.304Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "50/VBHN-BXD",
+      "id_dieu": "vb:50-vbhn-bxd-2026:d:1",
+      "vi_tri": [
+        51,
+        403
+      ],
+      "trich_nguyen_van": "Nghị định này quy định về hoạt động thoát nước và xử lý nước thải tại các đô thị, các khu công nghiệp, khu kinh tế, khu chế xuất, khu công nghệ cao (sau đây gọi tắt là khu công nghiệp), khu dân cư nông thôn tập trung; quyền và nghĩa vụ của tổ chức, cá nhân và hộ gia đình có hoạt động liên quan đến thoát nước và xử lý nước thải trên lãnh thổ Việt Nam.",
+      "van_tay": "94202f3853bd45e5df5123da3c6eea7438850268f85e3c6078e31da4e5dba836"
+    },
+    {
+      "so_hieu": "50/VBHN-BXD",
+      "id_dieu": "vb:50-vbhn-bxd-2026:d:3",
+      "vi_tri": [
+        296,
+        463
+      ],
+      "trich_nguyen_van": "Người gây ô nhiễm phải trả tiền xử lý ô nhiễm; nguồn thu từ dịch vụ thoát nước và xử lý nước thải phải đáp ứng từng bước và tiến tới bù đắp chi phí dịch vụ thoát nước.",
+      "van_tay": "9f37d35a8051d2b2ae5199959ca8064a7560c6e8ef59f78530d64daff4932ab5"
+    }
+  ]
+}
