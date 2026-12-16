@@ -1,0 +1,37 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 131/2025/QH15
+loai: LUAT
+ten: Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ
+co_quan: QH
+ngay_ban_hanh: '2025-12-10'
+hieu_luc_tu: '2026-04-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - hai-quan/kiem-tra-giam-sat
+  - hai-quan/thu-tuc
+quan_he:
+  sua_doi:
+    - so_hieu: 50/2005/QH11
+      pham_vi: Sửa đổi, bổ sung nhiều điều của Luật Sở hữu trí tuệ (Điều 1 khoản 1–71, gồm Điều 211 xử phạt hành vi nhập khẩu hàng hóa giả mạo về SHTT)
+      tu_ngay: '2026-04-01'
+      can_cu: Điều 1 và Điều 2 Luật số 131/2025/QH15
+  bai_bo:
+    - so_hieu: 50/2005/QH11
+      pham_vi: Các điều 52, 101, 102, 103, 104, 105, 106 và 149
+      tu_ngay: '2026-04-01'
+      can_cu: Điều 1 khoản 72 và Điều 2 Luật số 131/2025/QH15
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=216511
+    truy_cap: '2026-12-16'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat131-2025.pdf
+    truy_cap: '2026-12-16'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/131-2025-qh15.pdf
+  - raw/ocr/131-2025-qh15.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF bậc A trên datafiles.chinhphu.vn (luat131-2025.pdf, 25 trang, SHA-256 d257d413c14a66be0bb19e8962d29c8ebe4c3d3d04a48544d59a229158a3694a, OCR tại raw/ocr/131-2025-qh15.ocr.txt) và thẻ vanban.chinhphu.vn (docid=216511): Quốc hội khóa XV thông qua ngày 10-12-2025 (Chủ tịch Quốc hội Trần Thanh Mẫn ký chứng thực); Điều 2 quy định có hiệu lực thi hành từ ngày 01-04-2026. Sửa đổi, bổ sung và bãi bỏ một số điều của Luật Sở hữu trí tuệ 50/2005/QH11 (đã sửa đổi bởi 36/2009/QH12, 42/2019/QH14, 07/2022/QH15, 93/2025/QH15); đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-16'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Đáp ứng nhu cầu tra cứu thực tế (#1143). Liên quan XNK: sửa đổi quy định xử lý hành vi nhập khẩu hàng hóa giả mạo về SHTT (Điều 211) và thực thi quyền SHTT.'
