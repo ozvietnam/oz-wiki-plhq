@@ -1,5 +1,8 @@
 // Đầu nối Rút-Cắm Nhúng Nhị Phân `bit(768)` (`96 byte/đoạn`) & Quét Hamming `SWAR popcnt32` (< 0.5 ms)
 // Thuần Node.js 22+ (0 thư viện C++ ngoài), chỉ đặt SAU 3 cổng chặn cứng (HS boundary, OOS, tai_ngay).
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+
 export const BIT768_SCHEMA_VERSION = 'bit768-plhq@1.0.0', SO_BIT = 768, SO_TU_U64 = 12, SO_TU_U32 = 24, SO_BYTE_MOI_DOAN = 96;
 
 export function popcnt32(v) {
@@ -10,8 +13,7 @@ export function popcnt32(v) {
 }
 
 export function tinhTamTrungBinh768(vectorsFloat) {
-  const n = vectorsFloat.length;
-  const mean = new Float64Array(SO_BIT);
+  const n = vectorsFloat.length, mean = new Float64Array(SO_BIT);
   for (let i = 0; i < n; i += 1) {
     const v = vectorsFloat[i];
     if (!v || v.length < SO_BIT) throw new Error(`Vector thứ ${i} thiếu đủ ${SO_BIT} chiều`);
@@ -26,9 +28,7 @@ export function dongGoiMotVectorBit768(vecFloat, meanVec = null, outU32 = new Ui
   for (let w = 0; w < SO_TU_U32; w += 1) {
     let word = 0;
     const dimBase = w * 32;
-    for (let b = 0; b < 32; b += 1) {
-      if ((vecFloat[dimBase + b] - (meanVec ? meanVec[dimBase + b] : 0)) > 0) word |= (1 << b);
-    }
+    for (let b = 0; b < 32; b += 1) if ((vecFloat[dimBase + b] - (meanVec ? meanVec[dimBase + b] : 0)) > 0) word |= (1 << b);
     outU32[baseOffset + w] = word >>> 0;
   }
   return outU32;
@@ -36,31 +36,20 @@ export function dongGoiMotVectorBit768(vecFloat, meanVec = null, outU32 = new Ui
 
 export function luongTuHoaRaBitQ768(vectorsFloat, meanVec = null) {
   const center = meanVec || tinhTamTrungBinh768(vectorsFloat);
-  const n = vectorsFloat.length;
-  const db64 = new BigUint64Array(n * SO_TU_U64);
+  const n = vectorsFloat.length, db64 = new BigUint64Array(n * SO_TU_U64);
   const u32View = new Uint32Array(db64.buffer, db64.byteOffset, n * SO_TU_U32);
   for (let i = 0; i < n; i += 1) dongGoiMotVectorBit768(vectorsFloat[i], center, u32View, i * SO_TU_U32);
   return { db64, u32View, mean: center, byteLength: db64.byteLength };
 }
 
 export function taoChiMucBit768(bufOrDb64, ids = []) {
-  let alignedBuf;
-  let byteOffset = 0;
-  let byteLength = 0;
+  let alignedBuf, byteOffset = 0, byteLength = 0;
   if (bufOrDb64 instanceof BigUint64Array) {
-    alignedBuf = bufOrDb64.buffer;
-    byteOffset = bufOrDb64.byteOffset;
-    byteLength = bufOrDb64.byteLength;
+    alignedBuf = bufOrDb64.buffer; byteOffset = bufOrDb64.byteOffset; byteLength = bufOrDb64.byteLength;
   } else if (Buffer.isBuffer(bufOrDb64) || bufOrDb64 instanceof Uint8Array) {
     byteLength = bufOrDb64.byteLength;
-    if (bufOrDb64.byteOffset % 8 === 0) {
-      alignedBuf = bufOrDb64.buffer;
-      byteOffset = bufOrDb64.byteOffset;
-    } else {
-      const copy = new Uint8Array(byteLength);
-      copy.set(bufOrDb64);
-      alignedBuf = copy.buffer;
-    }
+    if (bufOrDb64.byteOffset % 8 === 0) { alignedBuf = bufOrDb64.buffer; byteOffset = bufOrDb64.byteOffset; }
+    else { const copy = new Uint8Array(byteLength); copy.set(bufOrDb64); alignedBuf = copy.buffer; }
   } else throw new TypeError('Dữ liệu bit(768) phải là BigUint64Array hoặc Buffer/Uint8Array');
   if (byteLength % SO_BYTE_MOI_DOAN !== 0) throw new Error(`Byte (${byteLength}) không chia hết cho ${SO_BYTE_MOI_DOAN}`);
   const N = byteLength / SO_BYTE_MOI_DOAN;
@@ -68,16 +57,27 @@ export function taoChiMucBit768(bufOrDb64, ids = []) {
   return { schema: BIT768_SCHEMA_VERSION, N, ids, db64: new BigUint64Array(alignedBuf, byteOffset, N * SO_TU_U64), u32: new Uint32Array(alignedBuf, byteOffset, N * SO_TU_U32), byteLength };
 }
 
+export function napChiMucBit768TuKho(root, { binPath, metaPath } = {}) {
+  const dir = join(root, 'data', 'embed-bit768');
+  const meta = JSON.parse(readFileSync(metaPath || join(dir, 'plhq-bit768.meta.json'), 'utf8'));
+  const bin = readFileSync(binPath || join(dir, 'plhq-bit768.bin'));
+  const items = Array.isArray(meta?.items) ? meta.items : [];
+  const N = items.length;
+  if (meta?.schema !== BIT768_SCHEMA_VERSION) throw new Error(`Schema bit768 không khớp: ${meta?.schema}`);
+  if (N * SO_BYTE_MOI_DOAN !== bin.byteLength || (meta.tong_muc != null && meta.tong_muc !== N)) throw new Error(`Kích thước bit768 lệch chuẩn: N=${N}, byteLength=${bin.byteLength}`);
+  const ids = items.map((x) => x.id);
+  const idx = taoChiMucBit768(bin, ids);
+  const mean = Array.isArray(meta.mean) && meta.mean.length >= SO_BIT ? Float64Array.from(meta.mean) : null;
+  return { ...idx, meta, items, mean, idToIdx: new Map(ids.map((id, i) => [id, i])) };
+}
+
 export function truyVanHammingBit768(index, queryU32OrVec, { topK = 50, allowedIdxMask = null, meanVec = null } = {}) {
   const { N, u32, ids } = index;
   if (N === 0 || topK <= 0) return [];
   if (allowedIdxMask && allowedIdxMask.length !== N) throw new Error(`allowedIdxMask (${allowedIdxMask.length}) lệch N (${N})`);
   const kMax = Math.min(topK, N);
-  const qU32 = queryU32OrVec instanceof Uint32Array && queryU32OrVec.length === SO_TU_U32
-    ? queryU32OrVec
-    : dongGoiMotVectorBit768(queryU32OrVec, meanVec);
-  const topIdx = new Int32Array(kMax).fill(-1);
-  const topDist = new Int32Array(kMax).fill(SO_BIT + 1);
+  const qU32 = queryU32OrVec instanceof Uint32Array && queryU32OrVec.length === SO_TU_U32 ? queryU32OrVec : dongGoiMotVectorBit768(queryU32OrVec, meanVec);
+  const topIdx = new Int32Array(kMax).fill(-1), topDist = new Int32Array(kMax).fill(SO_BIT + 1);
   let count = 0;
   for (let i = 0; i < N; i += 1) {
     if (allowedIdxMask && !allowedIdxMask[i]) continue;
@@ -91,13 +91,10 @@ export function truyVanHammingBit768(index, queryU32OrVec, { topK = 50, allowedI
       let pos = count < kMax ? count : kMax - 1;
       if (count < kMax) count += 1;
       while (pos > 0 && dist < topDist[pos - 1]) { topDist[pos] = topDist[pos - 1]; topIdx[pos] = topIdx[pos - 1]; pos -= 1; }
-      topDist[pos] = dist;
-      topIdx[pos] = i;
+      topDist[pos] = dist; topIdx[pos] = i;
     }
   }
-  return Array.from({ length: count }, (_, j) => ({
-    idx: topIdx[j], id: ids[topIdx[j]] ?? topIdx[j], hamming: topDist[j], similarity: Number((1 - topDist[j] / SO_BIT).toFixed(6)),
-  }));
+  return Array.from({ length: count }, (_, j) => ({ idx: topIdx[j], id: ids[topIdx[j]] ?? topIdx[j], hamming: topDist[j], similarity: Number((1 - topDist[j] / SO_BIT).toFixed(6)) }));
 }
 
 export function hopNhatRrfSauCongAnToan(baseIds, bitHits, { kRrf = 60, weightBit = 0.25, allowedIdSet = null } = {}) {
@@ -116,12 +113,13 @@ export function hopNhatRrfSauCongAnToan(baseIds, bitHits, { kRrf = 60, weightBit
   return [...scores.entries()].sort((a, b) => b[1] - a[1] || String(a[0]).localeCompare(String(b[0]))).map(([id, s]) => ({ id, rrfScore: Number(s.toFixed(8)) }));
 }
 
-export async function nhungNgoaiTuyenQuaGpu({ texts, model = 'BAAI/bge-m3', endpoint = process.env.OZ_GPU_EMBED_URL, timeoutMs = 60_000, fetchImpl = globalThis.fetch }) {
+export async function nhungNgoaiTuyenQuaGpu({ texts, model = 'BAAI/bge-m3', endpoint = process.env.OZ_GPU_EMBED_URL || process.env.OZ_9ROUTER_BASE_URL, apiKey = process.env.OZ_9ROUTER_API_KEY, timeoutMs = 60_000, fetchImpl = globalThis.fetch }) {
   if (!Array.isArray(texts) || texts.length === 0) return [];
-  if (!endpoint || typeof endpoint !== 'string') throw new Error('Thiếu biến môi trường OZ_GPU_EMBED_URL trỏ tới trạm GPU nội bộ');
-  const res = await fetchImpl(`${endpoint.trim().replace(/\/+$/, '')}/v1/embeddings`, {
-    method: 'POST', headers: { 'content-type': 'application/json' }, signal: AbortSignal.timeout(timeoutMs), body: JSON.stringify({ model, input: texts }),
-  });
+  if (!endpoint || typeof endpoint !== 'string') throw new Error('Thiếu biến môi trường OZ_GPU_EMBED_URL hoặc OZ_9ROUTER_BASE_URL');
+  const base = endpoint.trim().replace(/\/+$/, '');
+  const url = base.endsWith('/v1') ? `${base}/embeddings` : `${base}/v1/embeddings`;
+  const headers = { 'content-type': 'application/json', ...(apiKey ? { authorization: `Bearer ${apiKey}` } : {}) };
+  const res = await fetchImpl(url, { method: 'POST', headers, signal: AbortSignal.timeout(timeoutMs), body: JSON.stringify({ model, input: texts }) });
   if (!res.ok) throw new Error(`Trạm GPU Embed trả mã lỗi HTTP ${res.status}`);
   return [...((await res.json())?.data || [])].sort((a, b) => (a.index ?? 0) - (b.index ?? 0)).map((item) => item.embedding);
 }
