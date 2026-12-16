@@ -360,6 +360,140 @@ export async function chayTestTramHaiQuanHeadless() {
       && cbEmpty.actionsWarning.startsWith('::warning::')
       && cbOk === null,
     );
+
+    // 7. #1125: page.content() ném lỗi navigating and changing the content lần đầu -> chờ ổn định + thử lại -> OK
+    const { tmpRepo: tmpRepoNav } = taoRepoTam();
+    let contentCalls = 0;
+    const waitLoadCalls = [];
+    const navRetrySleeps = [];
+    const kqNavRetry = await chayTramHaiQuanHeadless({
+      urls: [NGUON_HAI_QUAN_VB_MOI],
+      root: tmpRepoNav,
+      sleepFn: async (ms) => {
+        navRetrySleeps.push(ms);
+      },
+      playwrightLoader: async () => ({
+        chromium: {
+          launch: async () => ({
+            newContext: async () => ({
+              newPage: async () => ({
+                on: () => {},
+                goto: async () => ({ status: () => 200 }),
+                url: () => NGUON_HAI_QUAN_VB_MOI,
+                title: async () => 'Hải Quan Việt Nam',
+                waitForLoadState: async (state, opts) => {
+                  waitLoadCalls.push({ state, opts });
+                },
+                content: async () => {
+                  contentCalls += 1;
+                  if (contentCalls === 1) {
+                    throw new Error(
+                      'page.content: Unable to retrieve content because the page is navigating and changing the content.'
+                    );
+                  }
+                  return sampleRenderedDom;
+                },
+              }),
+              close: async () => {},
+            }),
+            close: async () => {},
+          }),
+        },
+      }),
+    });
+
+    t(
+      '#1125: page.content() lỗi đang điều hướng lần 1 -> chờ + đọc lại lần 2 -> trang_thai OK, trích đủ văn bản (0 LOI_DIEU_HUONG)',
+      kqNavRetry.trang_thai === 'OK' &&
+        kqNavRetry.loi_tram.length === 0 &&
+        contentCalls === 2 &&
+        waitLoadCalls.length === 1 &&
+        waitLoadCalls[0].state === 'domcontentloaded' &&
+        navRetrySleeps.includes(600) &&
+        kqNavRetry.thong_ke.moi === 2 &&
+        kqNavRetry.moi.some((x) => x.soHieu === '24500/CHQ-NVTHQ') &&
+        kqNavRetry.moi.some((x) => x.soHieu === '3120/QĐ-CHQ'),
+      JSON.stringify({ kqNavRetry, contentCalls, waitLoadCalls, navRetrySleeps })
+    );
+
+    // 8. #1125 biên an toàn: mock không có waitForLoadState vẫn chịu lỗi Execution context was destroyed ở title(), và dừng sau tối đa 3 lần thử
+    let titleCalls = 0;
+    const noWaitSleeps = [];
+    const kqNoWaitHelper = await chayTramHaiQuanHeadless({
+      urls: [NGUON_HAI_QUAN_VB_MOI],
+      root: tmpRepo,
+      sleepFn: async (ms) => {
+        noWaitSleeps.push(ms);
+      },
+      playwrightLoader: async () => ({
+        chromium: {
+          launch: async () => ({
+            newContext: async () => ({
+              newPage: async () => ({
+                on: () => {},
+                goto: async () => ({ status: () => 200 }),
+                url: () => NGUON_HAI_QUAN_VB_MOI,
+                title: async () => {
+                  titleCalls += 1;
+                  if (titleCalls === 1) {
+                    throw new Error('Execution context was destroyed, most likely because of a navigation.');
+                  }
+                  return 'Hải Quan Việt Nam';
+                },
+                content: async () => sampleRenderedDom,
+              }),
+              close: async () => {},
+            }),
+            close: async () => {},
+          }),
+        },
+      }),
+    });
+
+    let fail3Calls = 0;
+    const fail3Sleeps = [];
+    const kqFail3 = await chayTramHaiQuanHeadless({
+      urls: [NGUON_HAI_QUAN_VB_MOI],
+      root: tmpRepo,
+      sleepFn: async (ms) => {
+        fail3Sleeps.push(ms);
+      },
+      playwrightLoader: async () => ({
+        chromium: {
+          launch: async () => ({
+            newContext: async () => ({
+              newPage: async () => ({
+                on: () => {},
+                goto: async () => ({ status: () => 200 }),
+                url: () => NGUON_HAI_QUAN_VB_MOI,
+                title: async () => 'Hải Quan Việt Nam',
+                content: async () => {
+                  fail3Calls += 1;
+                  throw new Error(
+                    'page.content: Unable to retrieve content because the page is navigating and changing the content.'
+                  );
+                },
+              }),
+              close: async () => {},
+            }),
+            close: async () => {},
+          }),
+        },
+      }),
+    });
+
+    t(
+      '#1125 biên an toàn: mock thiếu waitForLoadState vẫn hồi phục ở page.title() và dừng đúng sau 3 lần thử khi lỗi kéo dài',
+      kqNoWaitHelper.trang_thai === 'OK' &&
+        titleCalls === 2 &&
+        noWaitSleeps.length === 1 &&
+        noWaitSleeps[0] === 600 &&
+        kqFail3.trang_thai === 'LOI_TRAM' &&
+        fail3Calls === 3 &&
+        fail3Sleeps.length === 2 &&
+        kqFail3.loi_tram[0]?.ma === 'LOI_DIEU_HUONG',
+      JSON.stringify({ kqNoWaitHelper, titleCalls, kqFail3, fail3Calls, fail3Sleeps })
+    );
   } finally {
     for (const d of tmpDirs) {
       rmSync(d, { recursive: true, force: true });

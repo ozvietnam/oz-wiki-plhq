@@ -323,7 +323,8 @@ async function goi9RouterChat({
         { role: 'user', content: prompt },
       ],
       stream: false,
-      options: { num_predict: maxTokens, temperature },
+      format: 'json',
+      options: { num_predict: Math.max(Number(maxTokens) || 0, 4096), temperature },
     }
     : {
       model,

@@ -571,6 +571,46 @@ function laLoiThieuPlaywright(err) {
   );
 }
 
+const RE_LOI_DANG_DIEU_HUONG = /navigating and changing the content|Execution context was destroyed/i;
+
+/**
+ * Đọc `title` và `html` an toàn khi trang SPA tự điều hướng giữa chừng (#1125):
+ * thử tối đa 3 lần, chờ `domcontentloaded` + ngủ ngắn rồi đọc lại thay vì rơi ngay vào `LOI_DIEU_HUONG`.
+ */
+export async function docNoiDungTrangAnToan(
+  page,
+  timeoutMs = TIMEOUT_HEADLESS_MS,
+  sleepFn = (ms) => new Promise((r) => setTimeout(r, ms))
+) {
+  const waitTimeout = Math.min(Number(timeoutMs) || TIMEOUT_HEADLESS_MS, 5000);
+  for (let attempt = 1; attempt <= 3; attempt += 1) {
+    try {
+      let title = '';
+      try {
+        title = await page.title();
+      } catch (titleErr) {
+        if (RE_LOI_DANG_DIEU_HUONG.test(String(titleErr?.message || titleErr || ''))) {
+          throw titleErr;
+        }
+      }
+      const html = await page.content();
+      return { title: String(title || ''), html: String(html || '') };
+    } catch (err) {
+      const msg = String(err?.message || err || '');
+      if (attempt < 3 && RE_LOI_DANG_DIEU_HUONG.test(msg)) {
+        try {
+          await page.waitForLoadState?.('domcontentloaded', { timeout: waitTimeout });
+        } catch {
+          /* bỏ qua nếu chờ domcontentloaded thất bại hoặc mock không có hàm này */
+        }
+        await sleepFn(600);
+        continue;
+      }
+      throw err;
+    }
+  }
+}
+
 async function thuThapVoiPlaywright(
   urls,
   { playwrightMod, delayMs, timeoutMs, sleepFn }
@@ -629,9 +669,8 @@ async function thuThapVoiPlaywright(
           }
 
           const status = navRes ? navRes.status() : 200;
+          const { title, html } = await docNoiDungTrangAnToan(page, timeoutMs, sleepFn);
           const finalUrl = page.url() || targetUrl;
-          const title = await page.title().catch(() => '');
-          const html = await page.content();
 
           const ktCaptcha = phatHienChanCaptcha({ html, title, url: finalUrl, status });
           if (ktCaptcha.biChan) {
