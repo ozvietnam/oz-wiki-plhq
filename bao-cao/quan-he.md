@@ -1002,6 +1002,9 @@ flowchart LR
   n_209_2013_N__CP["209/2013/NĐ-CP<br/>hết hiệu lực"]
   n_102_2021_N__CP["102/2021/NĐ-CP<br/>còn hiệu lực"]
   n_128_2020_N__CP["128/2020/NĐ-CP<br/>hết hiệu lực"]
+  n_106_2018_TT_BTC["106/2018/TT-BTC<br/>còn hiệu lực"]
+  n_60_2015_TT_BTC["60/2015/TT-BTC<br/>hết hiệu lực"]
+  n_152_2011_TT_BTC["152/2011/TT-BTC<br/>hết hiệu lực một phần"]
   n_107_2016_QH13["107/2016/QH13<br/>còn hiệu lực"]
   n_45_2005_QH11["45/2005/QH11<br/>hết hiệu lực"]
   n_108_2025_N__CP["108/2025/NĐ-CP<br/>còn hiệu lực"]
@@ -1051,6 +1054,7 @@ flowchart LR
   n_48_2024_QH15["48/2024/QH15<br/>hết hiệu lực một phần"]
   n_15_2023_Q__TTg["15/2023/QĐ-TTg<br/>còn hiệu lực"]
   n_45_2017_Q__TTg["45/2017/QĐ-TTg<br/>hết hiệu lực"]
+  n_159_2012_TT_BTC["159/2012/TT-BTC<br/>còn hiệu lực"]
   n_18_2021_N__CP["18/2021/NĐ-CP<br/>còn hiệu lực"]
   n_134_2016_N__CP["134/2016/NĐ-CP<br/>còn hiệu lực"]
   n_182_2025_N__CP["182/2025/NĐ-CP<br/>còn hiệu lực"]
@@ -1071,6 +1075,7 @@ flowchart LR
   n_89_2026_TT_BTC["89/2026/TT-BTC<br/>còn hiệu lực"]
   n_26_2015_TT_BTC["26/2015/TT-BTC<br/>hết hiệu lực"]
   n_57_2020_N__CP["57/2020/NĐ-CP<br/>hết hiệu lực"]
+  n_32_VBHN_BTC["32/VBHN-BTC<br/>còn hiệu lực"]
   n_320_2025_N__CP["320/2025/NĐ-CP<br/>còn hiệu lực"]
   n_346_2025_N__CP["346/2025/NĐ-CP<br/>còn hiệu lực"]
   n_53_2020_N__CP["53/2020/NĐ-CP<br/>hết hiệu lực"]
@@ -1087,6 +1092,8 @@ flowchart LR
   n_71_2014_QH13["71/2014/QH13<br/>còn hiệu lực"]
   n_66_2025_QH15["66/2025/QH15<br/>còn hiệu lực"]
   n_03_2022_QH15["03/2022/QH15<br/>hết hiệu lực một phần"]
+  n_69_2012_N__CP["69/2012/NĐ-CP<br/>còn hiệu lực"]
+  n_67_2011_N__CP["67/2011/NĐ-CP<br/>hết hiệu lực một phần"]
   n_69_2025_TT_BTC["69/2025/TT-BTC<br/>còn hiệu lực"]
   n_73_2025_N__CP["73/2025/NĐ-CP<br/>còn hiệu lực"]
   n_84_2026_TT_BTC["84/2026/TT-BTC<br/>còn hiệu lực"]
@@ -1103,6 +1110,8 @@ flowchart LR
   n_07_VBHN_BTC -->|hợp nhất| n_21_2025_N__CP
   n_100_2016_N__CP -->|sửa đổi sửa đổi, bổ sung một số điều về thuế GTGT (Điều 1) từ 2016-07-01| n_209_2013_N__CP
   n_102_2021_N__CP -->|sửa đổi sửa đổi, bổ sung một số điều của Nghị định 128/2020/NĐ-CP quy định xử phạt vi phạm hành chính trong lĩnh vực hải quan (bổ sung Điều 2a và Điều 33a; sửa đổi, bổ sung một số điểm, khoản của các Điều 4, 5, 26, 28, 29, 30, 31, 32, 33, 34 và 36) từ 2022-01-01| n_128_2020_N__CP
+  n_106_2018_TT_BTC -->|thay thế từ 2019-01-01| n_60_2015_TT_BTC
+  n_106_2018_TT_BTC -->|sửa đổi Khoản 2 Điều 5 (đã được sửa đổi, bổ sung tại Điều 1 Thông tư 60/2015/TT-BTC) từ 2019-01-01| n_152_2011_TT_BTC
   n_107_2016_QH13 -->|thay thế từ 2016-09-01| n_45_2005_QH11
   n_108_2025_N__CP -->|sửa đổi Phụ lục I - Biểu thuế xuất khẩu theo Danh mục mặt hàng chịu thuế (mặt hàng clanhke xi măng nhóm 25.23) từ 2025-05-19| n_26_2023_N__CP
   n_108_2025_QH15 -->|thay thế từ 2026-07-01| n_38_2019_QH14
@@ -1134,6 +1143,7 @@ flowchart LR
   n_149_2025_QH15 -->|sửa đổi Sửa đổi, bổ sung khoản 1 và khoản 25 Điều 5; khoản 5 Điều 9 Luật Thuế giá trị gia tăng từ 2026-01-01| n_48_2024_QH15
   n_149_2025_QH15 -->|bãi bỏ Bãi bỏ khoản 3 Điều 12 và điểm c khoản 9 Điều 15 Luật Thuế giá trị gia tăng từ 2026-01-01| n_48_2024_QH15
   n_15_2023_Q__TTg -->|bãi bỏ toàn bộ từ 2023-07-15| n_45_2017_Q__TTg
+  n_159_2012_TT_BTC -->|sửa đổi Khoản 4 Điều 1; điểm 2.4 khoản 2 Điều 2; bổ sung điểm 1.4 khoản 1 Điều 5; bổ sung điểm 2.2 và điểm 2.4 khoản 2 Điều 7 từ 2012-11-15| n_152_2011_TT_BTC
   n_18_2021_N__CP -->|sửa đổi từ 2021-04-25| n_134_2016_N__CP
   n_182_2025_N__CP -->|sửa đổi từ 2025-07-01| n_134_2016_N__CP
   n_199_2025_N__CP -->|sửa đổi bổ sung điểm c.3.6, c.3.7 và bãi bỏ điểm a.7 khoản 3 Điều 8; bãi bỏ điểm 1 phần Chú giải mặt hàng Chương 72 Mục I Phụ lục II; sửa đổi mức thuế suất thuế xuất khẩu tại Phụ lục I (nhóm 28.04) và thuế suất thuế nhập khẩu ưu đãi tại Phụ lục II (nhóm 39.01, 39.02, 72.09) từ 2025-07-08| n_26_2023_N__CP
@@ -1149,6 +1159,10 @@ flowchart LR
   n_2551_Q__BTC -->|sửa đổi Đính chính lỗi kỹ thuật ký hiệu mẫu 01/XSBHĐC và 01/BK-XSBHĐC thành 01/XSBHDCMG-CNKD và 01/BK-XSBHDCMG tại khoản 5 Điều 99 Thông tư 89/2026/TT-BTC từ 2026-09-15| n_89_2026_TT_BTC
   n_26_2015_TT_BTC -->|sửa đổi từ 2015-01-01| n_219_2013_TT_BTC
   n_26_2023_N__CP -->|bãi bỏ toàn bộ từ 2023-07-15| n_57_2020_N__CP
+  n_32_VBHN_BTC -->|hợp nhất| n_152_2011_TT_BTC
+  n_32_VBHN_BTC -->|hợp nhất| n_159_2012_TT_BTC
+  n_32_VBHN_BTC -->|hợp nhất| n_60_2015_TT_BTC
+  n_32_VBHN_BTC -->|hợp nhất| n_106_2018_TT_BTC
   n_320_2025_N__CP -->|thay thế toàn bộ từ 2025-12-15| n_218_2013_N__CP
   n_320_2025_N__CP -->|thay thế toàn bộ phần quy định về thuế TNDN từ 2025-12-15| n_12_2015_N__CP
   n_346_2025_N__CP -->|thay thế toàn bộ từ 2026-01-01| n_53_2020_N__CP
@@ -1160,7 +1174,9 @@ flowchart LR
   n_48_2024_QH15 -->|thay thế từ 2025-07-01| n_13_2008_QH12
   n_48_2024_QH15 -->|bãi bỏ Các quy định sửa đổi, bổ sung Luật Thuế giá trị gia tăng tại Điều 3 Luật 71/2014/QH13 từ 2025-07-01| n_71_2014_QH13
   n_56_2024_QH15 -->|sửa đổi từ 2025-01-01| n_38_2019_QH14
+  n_60_2015_TT_BTC -->|sửa đổi Khoản 2 Điều 5 từ 2015-05-01| n_152_2011_TT_BTC
   n_66_2025_QH15 -->|thay thế Điều 8 (sửa đổi, bổ sung một số điều của Luật Thuế tiêu thụ đặc biệt) từ 2026-01-01| n_03_2022_QH15
+  n_69_2012_N__CP -->|sửa đổi Khoản 3 Điều 2 từ 2012-11-15| n_67_2011_N__CP
   n_69_2025_TT_BTC -->|thay thế| n_219_2013_TT_BTC
   n_69_2025_TT_BTC -->|bãi bỏ Điều 1 từ 2025-07-01| n_26_2015_TT_BTC
   n_72_2026_N__CP -->|sửa đổi thuế suất NK ưu đãi một số mặt hàng xăng, dầu từ 2026-03-09| n_26_2023_N__CP

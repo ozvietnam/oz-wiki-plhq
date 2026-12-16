@@ -1,6 +1,6 @@
 # Cây văn bản pháp luật XNK — 2026-12-16
 
-3561 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3572 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -454,7 +454,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 
 ### Biểu thuế XK, NK ưu đãi và biểu thuế FTA `thue/bieu-thue`
 
-75 văn bản, 47 chưa hết hiệu lực.
+76 văn bản, 48 chưa hết hiệu lực.
 
 - 🟢 [421/2026/NĐ-CP](../registry/van-ban/421-2026-nd-cp.yaml) — Thay thế Phụ lục II ban hành kèm theo Nghị định số 181/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ quy định chi tiết thi hành một số điều của Luật Thuế giá trị gia tăng được sửa đổi, bổ sung bởi Nghị định số 359/2025/NĐ-CP và Nghị định số 144/2026/NĐ-CP
 - 🟢 [22446/CHQ-NVTHQ](../registry/van-ban/22446-chq-nvthq-2026.yaml) — Về việc áp dụng mức thuế (kéo dài thời hạn áp dụng thuế nhập khẩu ưu đãi, thuế bảo vệ môi trường, thuế giá trị gia tăng đối với mặt hàng xăng, dầu, nguyên liệu sản xuất xăng, dầu và nhiên liệu bay theo Nghị quyết số 43/2026/NQ-CP)
@@ -511,6 +511,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [13/2019/TT-BCT](../registry/van-ban/13-2019-tt-bct.yaml) — Quy tắc mặt hàng cụ thể AKFTA
 - ⚫ [57/2019/NĐ-CP](../registry/van-ban/57-2019-nd-cp.yaml) — Biểu thuế xuất khẩu ưu đãi, Biểu thuế nhập khẩu ưu đãi đặc biệt để thực hiện Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương giai đoạn 2019 - 2022 _(hết hiệu lực 2022-12-30)_
 - 🟢 [03/2019/TT-BCT](../registry/van-ban/03-2019-tt-bct.yaml) — Quy định Quy tắc xuất xứ hàng hóa trong Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương
+- 🟢 [579/2018/UBTVQH14](../registry/van-ban/579-2018-ubtvqh14.yaml) — Nghị quyết về Biểu thuế bảo vệ môi trường
 - 🟢 [11/2018/TT-BCT](../registry/van-ban/11-2018-tt-bct.yaml) — Sửa đổi, bổ sung Thông tư số 21/2016/TT-BCT ngày 20 tháng 9 năm 2016 của Bộ trưởng Bộ Công Thương quy định thực hiện Quy tắc xuất xứ hàng hóa trong Hiệp định Thương mại tự do giữa Việt Nam và Liên minh Kinh tế Á Âu
 - ⚫ [153/2017/NĐ-CP](../registry/van-ban/153-2017-nd-cp.yaml) — Biểu thuế nhập khẩu ưu đãi đặc biệt của Việt Nam để thực hiện Hiệp định Thương mại hàng hóa ASEAN - Trung Quốc giai đoạn 2018 - 2022 _(hết hiệu lực 2022-12-30)_
 - ⚫ [154/2017/NĐ-CP](../registry/van-ban/154-2017-nd-cp.yaml) — Biểu thuế nhập khẩu ưu đãi đặc biệt của Việt Nam để thực hiện Hiệp định Thương mại tự do giữa Việt Nam và Chi Lê giai đoạn 2018 - 2022 _(hết hiệu lực 2022-12-30)_
@@ -618,7 +619,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 
 ### Thuế GTGT, TTĐB, BVMT ở khâu nhập khẩu (gồm giảm GTGT) `thue/thue-noi-dia-khau-nk`
 
-62 văn bản, 47 chưa hết hiệu lực.
+73 văn bản, 57 chưa hết hiệu lực.
 
 - 🟢 [421/2026/NĐ-CP](../registry/van-ban/421-2026-nd-cp.yaml) — Thay thế Phụ lục II ban hành kèm theo Nghị định số 181/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ quy định chi tiết thi hành một số điều của Luật Thuế giá trị gia tăng được sửa đổi, bổ sung bởi Nghị định số 359/2025/NĐ-CP và Nghị định số 144/2026/NĐ-CP
 - 🟢 [353/NQ-CP](../registry/van-ban/353-nq-cp-2026.yaml) — Phiên họp Chính phủ thường kỳ tháng 10 năm 2026
@@ -668,20 +669,64 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟡 [03/2022/QH15](../registry/van-ban/03-2022-qh15.yaml) — Luật sửa đổi, bổ sung một số điều của Luật Đầu tư công, Luật Đầu tư theo phương thức đối tác công tư, Luật Đầu tư, Luật Nhà ở, Luật Đấu thầu, Luật Điện lực, Luật Doanh nghiệp, Luật Thuế tiêu thụ đặc biệt và Luật Thi hành án dân sự
 - ⚫ [43/2022/QH15](../registry/van-ban/43-2022-qh15.yaml) — Về chính sách tài khóa, tiền tệ hỗ trợ Chương trình phục hồi và phát triển kinh tế - xã hội _(hết hiệu lực 2024-01-01)_
 - 🟢 [23/2021/TT-BTC](../registry/van-ban/23-2021-tt-btc.yaml) — Hướng dẫn việc in, phát hành, quản lý và sử dụng tem điện tử rượu và tem điện tử thuốc lá
+- 🟢 [32/VBHN-BTC](../registry/van-ban/32-vbhn-btc-2019.yaml) — Văn bản hợp nhất Thông tư hướng dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08 tháng 8 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật thuế Bảo vệ môi trường
 - ⚫ [20/2019/NĐ-CP](../registry/van-ban/20-2019-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 140/2016/NĐ-CP ngày 10 tháng 10 năm 2016 của Chính phủ về lệ phí trước bạ _(hết hiệu lực 2022-03-01)_
+- 🟢 [106/2018/TT-BTC](../registry/van-ban/106-2018-tt-btc.yaml) — Sửa đổi, bổ sung khoản 2 Điều 5 Thông tư số 152/2011/TT-BTC ngày 11 tháng 11 năm 2011 hướng dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08 tháng 8 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật thuế bảo vệ môi trường
+- 🟢 [579/2018/UBTVQH14](../registry/van-ban/579-2018-ubtvqh14.yaml) — Nghị quyết về Biểu thuế bảo vệ môi trường
 - 🟡 [25/2018/TT-BTC](../registry/van-ban/25-2018-tt-btc.yaml) — Hướng dẫn Nghị định số 146/2017/NĐ-CP ngày 15 tháng 12 năm 2017 của Chính phủ và sửa đổi, bổ sung một số điều của Thông tư số 78/2014/TT-BTC ngày 18 tháng 6 năm 2014 của Bộ Tài chính, Thông tư số 111/2013/TT-BTC ngày 15 tháng 8 năm 2013 của Bộ Tài chính
 - 🟡 [146/2017/NĐ-CP](../registry/van-ban/146-2017-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 100/2016/NĐ-CP ngày 01 tháng 7 năm 2016 và Nghị định số 12/2015/NĐ-CP ngày 12 tháng 02 năm 2015 của Chính phủ
 - ⚫ [304/2016/TT-BTC](../registry/van-ban/304-2016-tt-btc.yaml) — Ban hành Bảng giá tính lệ phí trước bạ đối với ô tô, xe máy _(hết hiệu lực 2019-04-10)_
 - ⚫ [140/2016/NĐ-CP](../registry/van-ban/140-2016-nd-cp.yaml) — Về lệ phí trước bạ _(hết hiệu lực 2022-03-01)_
 - 🟡 [100/2016/NĐ-CP](../registry/van-ban/100-2016-nd-cp.yaml) — Quy định chi tiết và hướng dẫn thi hành một số điều của Luật sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, Luật thuế tiêu thụ đặc biệt và Luật quản lý thuế
+- ⚫ [60/2015/TT-BTC](../registry/van-ban/60-2015-tt-btc.yaml) — Sửa đổi, bổ sung khoản 2 Điều 5 Thông tư số 152/2011/TT-BTC ngày 11/11/2011 hướng dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08/8/2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật thuế bảo vệ môi trường _(hết hiệu lực 2019-01-01)_
 - ⚫ [12/2015/NĐ-CP](../registry/van-ban/12-2015-nd-cp.yaml) — Quy định chi tiết thi hành Luật sửa đổi, bổ sung một số điều của các Luật về thuế và sửa đổi, bổ sung một số điều của các Nghị định về thuế _(hết hiệu lực 2025-12-15)_
 - 🟢 [71/2014/QH13](../registry/van-ban/71-2014-qh13.yaml) — Luật sửa đổi, bổ sung một số điều của các Luật về thuế
 - ⚫ [103/2014/TT-BTC](../registry/van-ban/103-2014-tt-btc.yaml) — Hướng dẫn thực hiện nghĩa vụ thuế áp dụng đối với tổ chức, cá nhân nước ngoài kinh doanh tại Việt Nam hoặc có thu nhập tại Việt Nam _(hết hiệu lực 2026-07-01)_
 - ⚫ [209/2013/NĐ-CP](../registry/van-ban/209-2013-nd-cp.yaml) — Quy định chi tiết và hướng dẫn thi hành một số điều Luật thuế giá trị gia tăng _(hết hiệu lực 2025-07-01)_
 - ⚫ [111/2013/TT-BTC](../registry/van-ban/111-2013-tt-btc.yaml) — Hướng dẫn thực hiện Luật Thuế thu nhập cá nhân, Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập cá nhân và Nghị định số 65/2013/NĐ-CP của Chính phủ quy định chi tiết một số điều của Luật Thuế thu nhập cá nhân và Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập cá nhân _(hết hiệu lực 2026-07-01)_
+- ❔ [716/TCT-CS](../registry/van-ban/716-tct-cs-2013.yaml) — Về việc giải đáp vướng mắc chính sách thuế bảo vệ môi trường đối với bao bì đóng gói sẵn hàng hóa
+- ❔ [1199/BTC-CST](../registry/van-ban/1199-btc-cst-2013.yaml) — Về việc chính sách thuế bảo vệ môi trường đối với túi ni lông
+- 🟢 [159/2012/TT-BTC](../registry/van-ban/159-2012-tt-btc.yaml) — Sửa đổi, bổ sung Thông tư số 152/2011/TT-BTC ngày 11/11/2011 hướng dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08/8/2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế bảo vệ môi trường
+- 🟢 [69/2012/NĐ-CP](../registry/van-ban/69-2012-nd-cp.yaml) — Sửa đổi, bổ sung Khoản 3 Điều 2 Nghị định số 67/2011/NĐ-CP ngày 08 tháng 8 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế bảo vệ môi trường
 - 🟢 [178/2011/TT-BTC](../registry/van-ban/178-2011-tt-btc.yaml) — Hướng dẫn về việc tạo, phát hành, sử dụng và quản lý Biên lai thu thuế, lệ phí hải quan đối với hàng hóa xuất khẩu, nhập khẩu của các Doanh nghiệp kinh doanh dịch vụ chuyển phát nhanh đường hàng không quốc tế
+- 🟡 [152/2011/TT-BTC](../registry/van-ban/152-2011-tt-btc.yaml) — Hướng dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08 tháng 8 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế bảo vệ môi trường
+- 🟡 [67/2011/NĐ-CP](../registry/van-ban/67-2011-nd-cp.yaml) — Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế bảo vệ môi trường
 - ⚫ [78/2010/QĐ-TTg](../registry/van-ban/78-2010-qd-ttg.yaml) — Về mức giá trị hàng hóa nhập khẩu gửi qua dịch vụ chuyển phát nhanh được miễn thuế _(hết hiệu lực 2025-02-18)_
+- 🟢 [57/2010/QH12](../registry/van-ban/57-2010-qh12.yaml) — Luật Thuế bảo vệ môi trường
 - ⚫ [27/2008/QH12](../registry/van-ban/27-2008-qh12.yaml) — Luật Thuế tiêu thụ đặc biệt _(hết hiệu lực 2026-01-01)_
+
+#### Thuế giá trị gia tăng (GTGT) ở khâu nhập khẩu `thue/thue-noi-dia-khau-nk/thue-gtgt`
+
+3 văn bản, 3 chưa hết hiệu lực.
+
+- 🟢 [149/2025/QH15](../registry/van-ban/149-2025-qh15.yaml) — Luật sửa đổi, bổ sung một số điều của Luật Thuế giá trị gia tăng
+- 🟢 [181/2025/NĐ-CP](../registry/van-ban/181-2025-nd-cp.yaml) — Quy định chi tiết thi hành một số điều của Luật Thuế giá trị gia tăng
+- 🟢 [174/2025/NĐ-CP](../registry/van-ban/174-2025-nd-cp.yaml) — Quy định chính sách giảm thuế giá trị gia tăng theo Nghị quyết số 204/2025/QH15 ngày 17 tháng 6 năm 2025 của Quốc hội _(hết hiệu lực 2026-12-31)_
+
+#### Thuế tiêu thụ đặc biệt (TTĐB) ở khâu nhập khẩu `thue/thue-noi-dia-khau-nk/thue-ttdb`
+
+3 văn bản, 3 chưa hết hiệu lực.
+
+- 🟢 [66/2025/QH15](../registry/van-ban/66-2025-qh15.yaml) — Luật Thuế tiêu thụ đặc biệt
+- 🟡 [03/2022/QH15](../registry/van-ban/03-2022-qh15.yaml) — Luật sửa đổi, bổ sung một số điều của Luật Đầu tư công, Luật Đầu tư theo phương thức đối tác công tư, Luật Đầu tư, Luật Nhà ở, Luật Đấu thầu, Luật Điện lực, Luật Doanh nghiệp, Luật Thuế tiêu thụ đặc biệt và Luật Thi hành án dân sự
+- 🟡 [100/2016/NĐ-CP](../registry/van-ban/100-2016-nd-cp.yaml) — Quy định chi tiết và hướng dẫn thi hành một số điều của Luật sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, Luật thuế tiêu thụ đặc biệt và Luật quản lý thuế
+
+#### Thuế bảo vệ môi trường (BVMT) ở khâu nhập khẩu `thue/thue-noi-dia-khau-nk/thue-bvmt`
+
+12 văn bản, 11 chưa hết hiệu lực.
+
+- 🟢 [109/2025/UBTVQH15](../registry/van-ban/109-2025-ubtvqh15.yaml) — Thuế bảo vệ môi trường
+- 🟢 [32/VBHN-BTC](../registry/van-ban/32-vbhn-btc-2019.yaml) — Văn bản hợp nhất Thông tư hướng dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08 tháng 8 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật thuế Bảo vệ môi trường
+- 🟢 [106/2018/TT-BTC](../registry/van-ban/106-2018-tt-btc.yaml) — Sửa đổi, bổ sung khoản 2 Điều 5 Thông tư số 152/2011/TT-BTC ngày 11 tháng 11 năm 2011 hướng dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08 tháng 8 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật thuế bảo vệ môi trường
+- 🟢 [579/2018/UBTVQH14](../registry/van-ban/579-2018-ubtvqh14.yaml) — Nghị quyết về Biểu thuế bảo vệ môi trường
+- ⚫ [60/2015/TT-BTC](../registry/van-ban/60-2015-tt-btc.yaml) — Sửa đổi, bổ sung khoản 2 Điều 5 Thông tư số 152/2011/TT-BTC ngày 11/11/2011 hướng dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08/8/2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật thuế bảo vệ môi trường _(hết hiệu lực 2019-01-01)_
+- ❔ [716/TCT-CS](../registry/van-ban/716-tct-cs-2013.yaml) — Về việc giải đáp vướng mắc chính sách thuế bảo vệ môi trường đối với bao bì đóng gói sẵn hàng hóa
+- ❔ [1199/BTC-CST](../registry/van-ban/1199-btc-cst-2013.yaml) — Về việc chính sách thuế bảo vệ môi trường đối với túi ni lông
+- 🟢 [159/2012/TT-BTC](../registry/van-ban/159-2012-tt-btc.yaml) — Sửa đổi, bổ sung Thông tư số 152/2011/TT-BTC ngày 11/11/2011 hướng dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08/8/2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế bảo vệ môi trường
+- 🟢 [69/2012/NĐ-CP](../registry/van-ban/69-2012-nd-cp.yaml) — Sửa đổi, bổ sung Khoản 3 Điều 2 Nghị định số 67/2011/NĐ-CP ngày 08 tháng 8 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế bảo vệ môi trường
+- 🟡 [152/2011/TT-BTC](../registry/van-ban/152-2011-tt-btc.yaml) — Hướng dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08 tháng 8 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế bảo vệ môi trường
+- 🟡 [67/2011/NĐ-CP](../registry/van-ban/67-2011-nd-cp.yaml) — Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế bảo vệ môi trường
+- 🟢 [57/2010/QH12](../registry/van-ban/57-2010-qh12.yaml) — Luật Thuế bảo vệ môi trường
 
 ## Phân loại hàng hoá (mã HS) `phan-loai-hs`
 

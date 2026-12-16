@@ -3,7 +3,7 @@
   "luoc_do_phien_ban": "1.10.0",
   "lop_du_lieu": "LUAT",
   "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
-  "tong": 3561,
+  "tong": 3572,
   "van_ban": [
     {
       "id": "vb:01-2009-tt-bkhcn",
@@ -2800,7 +2800,8 @@
       "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
       "nhanh": [
         "thue/luat-thue",
-        "thue/thue-noi-dia-khau-nk"
+        "thue/thue-noi-dia-khau-nk",
+        "thue/thue-noi-dia-khau-nk/thue-ttdb"
       ],
       "nguon": [
         {
@@ -12440,7 +12441,8 @@
       "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
       "nhanh": [
         "thue/luat-thue",
-        "thue/thue-noi-dia-khau-nk"
+        "thue/thue-noi-dia-khau-nk",
+        "thue/thue-noi-dia-khau-nk/thue-ttdb"
       ],
       "quan_he": {
         "sua_doi": [
@@ -15950,6 +15952,93 @@
       }
     },
     {
+      "id": "vb:106-2018-tt-btc",
+      "so_hieu": "106/2018/TT-BTC",
+      "loai": "THONG_TU",
+      "ten": "Sửa đổi, bổ sung khoản 2 Điều 5 Thông tư số 152/2011/TT-BTC ngày 11 tháng 11 năm 2011 hướng dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08 tháng 8 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật thuế bảo vệ môi trường",
+      "co_quan": "BTC",
+      "ngay_ban_hanh": "2018-11-15",
+      "hieu_luc_tu": "2019-01-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "thue/thue-noi-dia-khau-nk",
+        "thue/thue-noi-dia-khau-nk/thue-bvmt"
+      ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "152/2011/TT-BTC",
+            "pham_vi": "Khoản 2 Điều 5 (đã được sửa đổi, bổ sung tại Điều 1 Thông tư 60/2015/TT-BTC)",
+            "tu_ngay": "2019-01-01",
+            "can_cu": "Điều 1 Thông tư 106/2018/TT-BTC"
+          }
+        ],
+        "thay_the": [
+          {
+            "so_hieu": "60/2015/TT-BTC",
+            "tu_ngay": "2019-01-01",
+            "can_cu": "Điều 2 khoản 2 Thông tư 106/2018/TT-BTC"
+          }
+        ],
+        "huong_dan": [
+          "579/2018/UBTVQH14",
+          "57/2010/QH12",
+          "67/2011/NĐ-CP",
+          "69/2012/NĐ-CP"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=195597",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/12/106-btc.signed.pdf",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://phapluat.gov.vn/legal-documents/136150",
+          "truy_cap": "2026-12-16"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/106-2018-tt-btc.pdf",
+        "raw/ocr/106-2018-tt-btc.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu thẻ vanban.chinhphu.vn (docid=195597), phapluat.gov.vn (136150) và bản OCR toàn văn PDF ký số (106-btc.signed.pdf, 2 trang): ban hành ngày 15-11-2018; khoản 1 Điều 2 hiệu lực từ 01-01-2019; khoản 2 Điều 2 thay thế Thông tư 60/2015/TT-BTC; Điều 1 sửa đổi khoản 2 Điều 5 Thông tư 152/2011/TT-BTC dẫn chiếu Biểu mức thuế BVMT tại Nghị quyết 579/2018/UBTVQH14. Đang còn hiệu lực (hợp nhất tại 32/VBHN-BTC).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-16",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Sửa đổi, bổ sung khoản 2 Điều 5 (đã được sửa đổi, bổ sung tại Điều 1 Thông tư số 60/2015/TT-BTC ngày 27 tháng 4 năm 2015) như sau: Mức thuế tuyệt đối làm căn cứ tính thuế bảo vệ môi trường đối với từng hàng hóa thuộc đối tượng chịu thuế bảo vệ môi trường là mức thuế được quy định tại Biểu mức thuế bảo vệ môi trường ban hành kèm theo Nghị quyết số 579/2018/UBTVQH14 ngày 26 tháng 9 năm 2018 của Ủy ban thường vụ Quốc hội về Biểu thuế bảo vệ môi trường.",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2019.",
+            "trang_pdf": 1
+          }
+        ]
+      },
+      "ghi_chu": "Cập nhật căn cứ mức thuế tuyệt đối BVMT theo NQ 579/2018/UBTVQH14 (túi ni lông 50.000 đ/kg), thay thế TT 60/2015/TT-BTC (#1160).",
+      "slug": "106-2018-tt-btc",
+      "van": "2ae933402c35ab7e7000c61ac8bdf6ad38a9158b228e11f056fc67b83cc0aa2c",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "duoc_hop_nhat_boi": [
+          {
+            "tu": "32/VBHN-BTC",
+            "quan_he": "hop_nhat",
+            "so_hieu": "106/2018/TT-BTC"
+          }
+        ]
+      }
+    },
+    {
       "id": "vb:106-2026-vbhn-tt-bxd",
       "so_hieu": "106/2026/VBHN-TT-BXD",
       "so_hieu_khac": [
@@ -17139,7 +17228,8 @@
       "hieu_luc_tu": "2026-01-01",
       "tinh_trang": "CON_HIEU_LUC",
       "nhanh": [
-        "thue/bieu-thue"
+        "thue/bieu-thue",
+        "thue/thue-noi-dia-khau-nk/thue-bvmt"
       ],
       "xac_minh": {
         "muc": "NGUON_A",
@@ -26230,6 +26320,43 @@
       "slug": "1197-tb-tchq-2020",
       "van": "eedec14b249a494d827a4590de29840a78669440efd64f63d558808c21103e58",
       "bac_nguon_cao_nhat": "C",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:1199-btc-cst-2013",
+      "so_hieu": "1199/BTC-CST",
+      "loai": "CONG_VAN",
+      "ten": "Về việc chính sách thuế bảo vệ môi trường đối với túi ni lông",
+      "co_quan": "BTC",
+      "ngay_ban_hanh": "2013-01-23",
+      "tinh_trang": "CHUA_XAC_MINH",
+      "nhanh": [
+        "thue/thue-noi-dia-khau-nk",
+        "thue/thue-noi-dia-khau-nk/thue-bvmt"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "152/2011/TT-BTC",
+          "159/2012/TT-BTC"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://thuvienphapluat.vn/cong-van/Thue-Phi-Le-Phi/Cong-van-1199-BTC-CST-thue-bao-ve-moi-truong-doi-voi-tui-ni-long-166897.aspx",
+          "truy_cap": "2026-12-16"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_B",
+        "pham_vi": "Ghi nhận qua nguồn thứ cấp bậc B (thuvienphapluat.vn ID 166897) và Issue #1160: công văn hướng dẫn ngày 23-01-2013 của Bộ Tài chính về thuế BVMT đối với túi ni lông đa lớp và bao bì bán trực tiếp để đóng gói sản phẩm; chưa tải được toàn văn từ tên miền bậc A nên giữ mức NGUON_B và hieu_luc_da_doi_chieu: false.",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-16",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Công văn hướng dẫn nghiệp vụ thuế BVMT túi ni lông (#1160) — chờ tìm bản gốc trên mof.gov.vn/customs.gov.vn.",
+      "slug": "1199-btc-cst-2013",
+      "van": "507dbe656e134374f4c36bee10867f6080ed9bb9738ea9197984cad3bc524e82",
+      "bac_nguon_cao_nhat": "B",
       "quan_he_nguoc": {}
     },
     {
@@ -42864,7 +42991,8 @@
       "hieu_luc_tu": "2026-01-01",
       "tinh_trang": "CON_HIEU_LUC",
       "nhanh": [
-        "thue/thue-noi-dia-khau-nk"
+        "thue/thue-noi-dia-khau-nk",
+        "thue/thue-noi-dia-khau-nk/thue-gtgt"
       ],
       "quan_he": {
         "sua_doi": [
@@ -45353,6 +45481,161 @@
       "van": "4accf29661312641c35fafba195280790dc7cecc4f7af5d6f0db9cddad4e4831",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:152-2011-tt-btc",
+      "so_hieu": "152/2011/TT-BTC",
+      "loai": "THONG_TU",
+      "ten": "Hướng dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08 tháng 8 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế bảo vệ môi trường",
+      "co_quan": "BTC",
+      "ngay_ban_hanh": "2011-11-11",
+      "hieu_luc_tu": "2012-01-01",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+      "nhanh": [
+        "thue/thue-noi-dia-khau-nk",
+        "thue/thue-noi-dia-khau-nk/thue-bvmt"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "57/2010/QH12",
+          "67/2011/NĐ-CP"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=153952",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-152-2011-tt-btc-11351.htm",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2011/11/11351/8700-1-2011619-620-1522011tt-btcpdf",
+          "truy_cap": "2026-12-16"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/152-2011-tt-btc.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF Công báo số 619+620 ngày 12-12-2011 (congbao.chinhphu.vn 11351.htm, vanban.chinhphu.vn docid=153952): ban hành ngày 11-11-2011, hiệu lực từ 01-01-2012; được sửa đổi, bổ sung một số điều bởi Thông tư 159/2012/TT-BTC (từ 15-11-2012), Thông tư 60/2015/TT-BTC (đã bị thay bởi 106/2018/TT-BTC) và Thông tư 106/2018/TT-BTC (khoản 2 Điều 5, từ 01-01-2019); đã được hợp nhất tại 32/VBHN-BTC ngày 17-06-2019. Các phần không bị sửa đổi vẫn còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-16",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Đối tượng chịu thuế Đối tượng chịu thuế quy định tại Điều 3 của Luật Thuế bảo vệ môi trường và Điều 2 Nghị định số 67/2011/NĐ-CP ngày 08/8/2011 của Chính phủ được hướng dẫn cụ thể như sau: 1. Xăng, dầu, mỡ nhờn, bao gồm: 1.1. Xăng, trừ etanol; 1.2. Nhiên liệu bay; 1.3. Dầu diezel;",
+            "trang_pdf": 1,
+            "sha256_pdf": "20994a8d2cda43d3b67ffd17a751633ac8c860418c449cc876c52b9e9567ffff"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng không chịu thuế 1. Hàng hóa không quy định tại Điều 3 Luật Thuế bảo vệ môi trường và hướng dẫn tại Điều 2 Nghị định số 67/2011/NĐ-CP, Điều 1 Thông tư này thuộc đối tượng không chịu thuế bảo vệ môi trường.",
+            "trang_pdf": 2,
+            "sha256_pdf": "20994a8d2cda43d3b67ffd17a751633ac8c860418c449cc876c52b9e9567ffff"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Người nộp thuế 1. Người nộp thuế bảo vệ môi trường là tổ chức, hộ gia đình, cá nhân sản xuất, nhập khẩu hàng hóa thuộc đối tượng chịu thuế quy định tại Điều 1 của Thông tư này.",
+            "trang_pdf": 3,
+            "sha256_pdf": "20994a8d2cda43d3b67ffd17a751633ac8c860418c449cc876c52b9e9567ffff"
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Phương pháp tính thuế Thuế bảo vệ môi trường phải nộp được tính theo công thức sau: Thuế bảo vệ môi trường phải nộp = Số lượng đơn vị hàng hóa tính thuế x Mức thuế tuyệt đối trên một đơn vị hàng hóa",
+            "trang_pdf": 4,
+            "sha256_pdf": "20994a8d2cda43d3b67ffd17a751633ac8c860418c449cc876c52b9e9567ffff"
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Căn cứ tính thuế Căn cứ tính thuế bảo vệ môi trường là số lượng hàng hóa tính thuế và mức thuế tuyệt đối 1. Số lượng hàng hóa tính thuế được quy định như sau: 1.1. Đối với hàng hóa sản xuất trong nước, số lượng hàng hóa tính thuế là số lượng hàng hóa sản xuất bán ra, trao đổi, tiêu dùng nội bộ, tặng cho, khuyến mại, quảng cáo. 1.2. Đối với hàng hóa nhập khẩu, số lượng hàng hóa tính thuế là số lượng hàng hóa nhập khẩu.",
+            "trang_pdf": 4,
+            "sha256_pdf": "20994a8d2cda43d3b67ffd17a751633ac8c860418c449cc876c52b9e9567ffff"
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Thời điểm tính thuế 1. Đối với hàng hóa sản xuất bán ra, trao đổi, tặng cho, khuyến mại, quảng cáo, thời điểm tính thuế là thời điểm chuyển giao quyền sở hữu hoặc quyền sử dụng hàng hóa. 2. Đối với hàng hóa sản xuất đưa vào tiêu dùng nội bộ, thời điểm tính thuế là thời điểm đưa hàng hóa vào sử dụng.",
+            "trang_pdf": 5,
+            "sha256_pdf": "20994a8d2cda43d3b67ffd17a751633ac8c860418c449cc876c52b9e9567ffff"
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Khai thuế, nộp thuế 1. Việc khai thuế, nộp thuế được thực hiện theo quy định của Luật Thuế bảo vệ môi trường, Luật Quản lý thuế và các văn bản hướng dẫn thi hành Luật Quản lý thuế cụ thể như sau: 1.1. Hồ sơ khai thuế bảo vệ môi trường là tờ khai theo mẫu số 01/TBVMT ban hành kèm theo Thông tư này và các tài liệu liên quan đến việc khai thuế, tính thuế.",
+            "trang_pdf": 5,
+            "sha256_pdf": "20994a8d2cda43d3b67ffd17a751633ac8c860418c449cc876c52b9e9567ffff"
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Hoàn thuế Người nộp thuế bảo vệ môi trường được hoàn thuế bảo vệ môi trường đã nộp trong một số trường hợp sau: 1. Hàng hóa nhập khẩu còn lưu kho, lưu bãi tại cửa khẩu và đang chịu sự giám sát của cơ quan Hải quan được tái xuất khẩu ra nước ngoài.",
+            "trang_pdf": 9,
+            "sha256_pdf": "20994a8d2cda43d3b67ffd17a751633ac8c860418c449cc876c52b9e9567ffff"
+          },
+          {
+            "dieu": 9,
+            "noi_dung": "Điều 9. Phân bổ số thu ngân sách nhà nước Việc phân bổ ngân sách nhà nước đối với khoản thu từ thuế bảo vệ môi trường thực hiện theo quy định của cơ quan nhà nước có thẩm quyền.",
+            "trang_pdf": 9,
+            "sha256_pdf": "20994a8d2cda43d3b67ffd17a751633ac8c860418c449cc876c52b9e9567ffff"
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành từ ngày 01/01/2012. Bãi bỏ Thông tư số 06/2001/TT-BTC ngày 17 tháng 01 năm 2001 của Bộ Tài Chính hướng dẫn thực hiện Nghị định số 78/2000/NĐ-CP ngày 26/12/2000 của Chính phủ về phí xăng",
+            "trang_pdf": 9,
+            "sha256_pdf": "20994a8d2cda43d3b67ffd17a751633ac8c860418c449cc876c52b9e9567ffff"
+          }
+        ]
+      },
+      "ghi_chu": "Thông tư hướng dẫn gốc về Thuế BVMT (#1160); đã sửa đổi, bổ sung tại TT 159/2012/TT-BTC và TT 106/2018/TT-BTC (hợp nhất tại 32/VBHN-BTC).",
+      "slug": "152-2011-tt-btc",
+      "van": "9cd89a35d0b123139fdbc1392f1c78ba0d529583fdb4afe596f215358a6bd2a0",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_sua_doi_boi": [
+          {
+            "tu": "106/2018/TT-BTC",
+            "quan_he": "sua_doi",
+            "so_hieu": "152/2011/TT-BTC",
+            "pham_vi": "Khoản 2 Điều 5 (đã được sửa đổi, bổ sung tại Điều 1 Thông tư 60/2015/TT-BTC)",
+            "tu_ngay": "2019-01-01",
+            "can_cu": "Điều 1 Thông tư 106/2018/TT-BTC"
+          },
+          {
+            "tu": "159/2012/TT-BTC",
+            "quan_he": "sua_doi",
+            "so_hieu": "152/2011/TT-BTC",
+            "pham_vi": "Khoản 4 Điều 1; điểm 2.4 khoản 2 Điều 2; bổ sung điểm 1.4 khoản 1 Điều 5; bổ sung điểm 2.2 và điểm 2.4 khoản 2 Điều 7",
+            "tu_ngay": "2012-11-15",
+            "can_cu": "Điều 1, 2, 3, 4, 5 Thông tư 159/2012/TT-BTC"
+          },
+          {
+            "tu": "60/2015/TT-BTC",
+            "quan_he": "sua_doi",
+            "so_hieu": "152/2011/TT-BTC",
+            "pham_vi": "Khoản 2 Điều 5",
+            "tu_ngay": "2015-05-01",
+            "can_cu": "Điều 1 Thông tư 60/2015/TT-BTC"
+          }
+        ],
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "1199/BTC-CST",
+            "quan_he": "huong_dan",
+            "so_hieu": "152/2011/TT-BTC"
+          },
+          {
+            "tu": "716/TCT-CS",
+            "quan_he": "huong_dan",
+            "so_hieu": "152/2011/TT-BTC"
+          }
+        ],
+        "duoc_hop_nhat_boi": [
+          {
+            "tu": "32/VBHN-BTC",
+            "quan_he": "hop_nhat",
+            "so_hieu": "152/2011/TT-BTC"
+          }
+        ]
+      }
     },
     {
       "id": "vb:15289-chq-nvthq-2026",
@@ -48008,6 +48291,119 @@
       "van": "470261f12db89e9f85ad8540aa13d360c7bd37a392b10bb52f9ae907fdb04080",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:159-2012-tt-btc",
+      "so_hieu": "159/2012/TT-BTC",
+      "loai": "THONG_TU",
+      "ten": "Sửa đổi, bổ sung Thông tư số 152/2011/TT-BTC ngày 11/11/2011 hướng dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08/8/2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế bảo vệ môi trường",
+      "co_quan": "BTC",
+      "ngay_ban_hanh": "2012-09-28",
+      "hieu_luc_tu": "2012-11-15",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "thue/thue-noi-dia-khau-nk",
+        "thue/thue-noi-dia-khau-nk/thue-bvmt"
+      ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "152/2011/TT-BTC",
+            "pham_vi": "Khoản 4 Điều 1; điểm 2.4 khoản 2 Điều 2; bổ sung điểm 1.4 khoản 1 Điều 5; bổ sung điểm 2.2 và điểm 2.4 khoản 2 Điều 7",
+            "tu_ngay": "2012-11-15",
+            "can_cu": "Điều 1, 2, 3, 4, 5 Thông tư 159/2012/TT-BTC"
+          }
+        ],
+        "huong_dan": [
+          "67/2011/NĐ-CP",
+          "69/2012/NĐ-CP"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-159-2012-tt-btc-17051.htm",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=165501",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2012/9/17051/11836-1-2012645-646-1592012tt-btcpdf",
+          "truy_cap": "2026-12-16"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/159-2012-tt-btc.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF Công báo số 645+646 ngày 04-11-2012 (congbao.chinhphu.vn 17051.htm, vanban.chinhphu.vn docid=165501): ban hành ngày 28-09-2012, hiệu lực từ ngày 15-11-2012. Điều 1 làm rõ túi ni lông chịu thuế (HDPE, LDPE, LLDPE), bao bì đóng gói sẵn hàng hóa (a1-a4), hồ sơ cam kết, hợp đồng mua bán trực tiếp và Bảng kê mẫu số 03/TBVMT (b1-b2); Điều 3 bổ sung điểm 1.4 khoản 1 Điều 5 TT 152/2011/TT-BTC về túi ni lông đa lớp tính thuế theo tỷ lệ % trọng lượng màng nhựa đơn HDPE, LDPE, LLDPE. Đang còn hiệu lực (hợp nhất tại 32/VBHN-BTC).",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-16",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Sửa đổi, bổ sung khoản 4 Điều 1 như sau: “4. Túi ni lông thuộc diện chịu thuế (túi nhựa) là loại túi, bao bì nhựa mỏng có hình dạng túi (có miệng túi, có đáy túi, có thành túi và có thể đựng sản phẩm trong đó) được làm từ màng nhựa đơn HDPE (high density polyethylene resin), LDPE (Low density polyethylen) hoặc LLDPE (Linear low density polyethylen resin), trừ bao bì đóng gói sẵn hàng hóa và túi ni lông đáp ứng tiêu chí thân thiện với môi",
+            "trang_pdf": 1,
+            "sha256_pdf": "fcc1146d5b1645c551b32254b3d66a385742024160acb4aec77b7cb32d6ab0d8"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Sửa đổi, bổ sung điểm 2.4 khoản 2 Điều 2 như sau: “2.4. Hàng hóa xuất khẩu ra nước ngoài (bao gồm cả hàng hóa xuất khẩu được gia công từ nguyên liệu, vật tư nhập khẩu) do cơ sở sản xuất (bao gồm cả gia công) trực tiếp xuất khẩu hoặc ủy thác cho cơ sở kinh doanh xuất khẩu để xuất khẩu thì cơ quan hải quan không thu thuế bảo vệ môi trường đối với hàng hóa xuất khẩu và nguyên liệu, vật tư nhập khẩu để gia công sau đó xuất khẩu ra nước ngoài",
+            "trang_pdf": 5,
+            "sha256_pdf": "fcc1146d5b1645c551b32254b3d66a385742024160acb4aec77b7cb32d6ab0d8"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Bổ sung thêm điểm 1.4 vào khoản 1 Điều 5 như sau: “1.4. Đối với túi ni lông đa lớp được sản xuất hoặc gia công từ màng nhựa đơn HDPE, LDPE, LLDPE và các loại màng nhựa khác (PP, PA,...) hoặc các chất khác như nhôm, giấy… thì thuế bảo vệ môi trường được xác định theo tỷ lệ % trọng lượng màng nhựa đơn HDPE, LDPE, LLDPE có trong túi ni lông đa lớp.",
+            "trang_pdf": 5,
+            "sha256_pdf": "fcc1146d5b1645c551b32254b3d66a385742024160acb4aec77b7cb32d6ab0d8"
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Bổ sung vào cuối điểm 2.2 khoản 2 Điều 7 như sau: “- Trường hợp xăng, dầu, mỡ nhờn nhập khẩu về sử dụng cho mục đích khác không phải để bán; dầu nhờn, mỡ nhờn được đóng gói riêng khi nhập khẩu kèm với vật tư, phụ tùng cho máy bay hoặc kèm với máy móc, thiết bị thì người nộp thuế kê khai, nộp thuế bảo vệ môi trường với cơ quan hải quan.",
+            "trang_pdf": 6,
+            "sha256_pdf": "fcc1146d5b1645c551b32254b3d66a385742024160acb4aec77b7cb32d6ab0d8"
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Bổ sung thêm điểm 2.4 vào khoản 2 Điều 7 như sau: “2.4. Hàng hóa thuộc đối tượng chịu thuế bảo vệ môi trường được sản xuất trong nước hoặc trong khu phi thuế quan và bán ra giữa trong nước và khu phi thuế quan, trong khu phi thuế quan, giữa các khu phi thuế quan với nhau và xuất nhập khẩu tại chỗ (trong lãnh thổ Việt Nam) (trừ bao bì được sản xuất để đóng gói sản phẩm theo quy định tại tiết a2 và a3 điểm a Điều 1 Thông tư này) thì cơ sở",
+            "trang_pdf": 6,
+            "sha256_pdf": "fcc1146d5b1645c551b32254b3d66a385742024160acb4aec77b7cb32d6ab0d8"
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 15 tháng 11 năm 2012. 2. Trong quá trình thực hiện, nếu có vướng mắc đề nghị các tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính để được nghiên cứu, giải quyết./.",
+            "trang_pdf": 6,
+            "sha256_pdf": "fcc1146d5b1645c551b32254b3d66a385742024160acb4aec77b7cb32d6ab0d8"
+          }
+        ]
+      },
+      "ghi_chu": "Quy định trực tiếp về túi ni lông đa lớp (điểm 1.4 khoản 1 Điều 5 TT 152/2011/TT-BTC), bao bì đóng gói sẵn và Mẫu 03/TBVMT (#1160, #1161).",
+      "slug": "159-2012-tt-btc",
+      "van": "b1b52cf6da19b386c371b3e277aaceaa2af839c33b821ccfcfbd8f7b98c33216",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "1199/BTC-CST",
+            "quan_he": "huong_dan",
+            "so_hieu": "159/2012/TT-BTC"
+          },
+          {
+            "tu": "716/TCT-CS",
+            "quan_he": "huong_dan",
+            "so_hieu": "159/2012/TT-BTC"
+          }
+        ],
+        "duoc_hop_nhat_boi": [
+          {
+            "tu": "32/VBHN-BTC",
+            "quan_he": "hop_nhat",
+            "so_hieu": "159/2012/TT-BTC"
+          }
+        ]
+      }
     },
     {
       "id": "vb:159-2017-nd-cp",
@@ -53058,7 +53454,8 @@
       "het_hieu_luc_tu": "2026-12-31",
       "tinh_trang": "CON_HIEU_LUC",
       "nhanh": [
-        "thue/thue-noi-dia-khau-nk"
+        "thue/thue-noi-dia-khau-nk",
+        "thue/thue-noi-dia-khau-nk/thue-gtgt"
       ],
       "quan_he": {
         "huong_dan": [
@@ -57893,7 +58290,8 @@
       "tinh_trang": "CON_HIEU_LUC",
       "nhanh": [
         "thue/bieu-thue",
-        "thue/thue-noi-dia-khau-nk"
+        "thue/thue-noi-dia-khau-nk",
+        "thue/thue-noi-dia-khau-nk/thue-gtgt"
       ],
       "quan_he": {
         "huong_dan": [
@@ -104918,6 +105316,119 @@
       "toan_van": "raw/download/vbpl-bientap-gateway.moj.gov.vn/32-2026-tt-byt.pdf",
       "slug": "32-2026-tt-byt",
       "van": "a3a37dc5d2b1b142d90f8774dc3b6fc92f609ecce22f64392ff8a90be5cd2da7",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:32-vbhn-btc-2019",
+      "so_hieu": "32/VBHN-BTC",
+      "so_hieu_khac": [
+        "32/2019/VBHN-BTC"
+      ],
+      "loai": "VAN_BAN_HOP_NHAT",
+      "ten": "Văn bản hợp nhất Thông tư hướng dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08 tháng 8 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật thuế Bảo vệ môi trường",
+      "co_quan": "BTC",
+      "ngay_ban_hanh": "2019-06-17",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "thue/thue-noi-dia-khau-nk",
+        "thue/thue-noi-dia-khau-nk/thue-bvmt"
+      ],
+      "quan_he": {
+        "hop_nhat": [
+          "152/2011/TT-BTC",
+          "159/2012/TT-BTC",
+          "60/2015/TT-BTC",
+          "106/2018/TT-BTC"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-32-vbhn-btc-29124/27049.htm",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2019/6/29124/27049-1-2019511-51232-vbhn-btc.pdf",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://vbpq.mof.gov.vn/Detail?contentType=LegalDocument_VBHN&id=20820&tab=0",
+          "truy_cap": "2026-12-16"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/32-vbhn-btc.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu toàn văn PDF Công báo số 511+512 ngày 27-06-2019 (congbao.chinhphu.vn 29124/27049.htm) và CSDL VBPL Bộ Tài chính (vbpq.mof.gov.vn id=20820 & id=70231): Bộ Tài chính ký xác thực ngày 17-06-2019, hợp nhất 04 Thông tư (152/2011/TT-BTC, 159/2012/TT-BTC, 60/2015/TT-BTC, 106/2018/TT-BTC). Trên văn bản ghi rõ \"Văn bản hợp nhất này không thay thế 04 Thông tư trên\". Soát 29/VBHN-BTC (02-10-2015, hợp nhất đến TT 60/2015): không có trên vbpq.mof.gov.vn/congbao và đã được thay thế trong thực hành tra cứu hợp nhất bởi 32/VBHN-BTC sau khi có TT 106/2018/TT-BTC.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-16",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Đối tượng chịu thuế Đối tượng chịu thuế quy định tại Điều 3 của Luật thuế Bảo vệ môi trường và Điều 2 Nghị định số 67/2011/NĐ-CP ngày 08/8/2011 của Chính phủ được hướng dẫn cụ thể như sau: 1. Xăng, dầu, mỡ nhờn, bao gồm: 1.1. Xăng, trừ etanol; 1.2. Nhiên liệu bay; 1.3. Dầu diezel; 1.4. Dầu hỏa; 1.5. Dầu mazut; 1.6. Dầu nhờn; 1.7. Mỡ nhờn.",
+            "trang_pdf": 4,
+            "sha256_pdf": "29510165a7f022fec38833ee6f5282630335f8a6eeef51b28c7d03100a7ec9ac"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng không chịu thuế 1. Hàng hóa không quy định tại Điều 3 Luật thuế Bảo vệ môi trường và hướng dẫn tại Điều 2 Nghị định số 67/2011/NĐ-CP, Điều 1 Thông tư này thuộc đối tượng không chịu thuế bảo vệ môi trường.",
+            "trang_pdf": 10,
+            "sha256_pdf": "29510165a7f022fec38833ee6f5282630335f8a6eeef51b28c7d03100a7ec9ac"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Người nộp thuế 1. Người nộp thuế bảo vệ môi trường là tổ chức, hộ gia đình, cá nhân sản xuất, nhập khẩu hàng hóa thuộc đối tượng chịu thuế quy định tại Điều 1 của Thông tư này.",
+            "trang_pdf": 11,
+            "sha256_pdf": "29510165a7f022fec38833ee6f5282630335f8a6eeef51b28c7d03100a7ec9ac"
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Phương pháp tính thuế Thuế bảo vệ môi trường phải nộp được tính theo công thức sau: Thuế bảo vệ môi trường phải nộp = Số lượng đơn vị hàng hóa tính thuế x Mức thuế tuyệt đối trên một đơn vị hàng hóa",
+            "trang_pdf": 12,
+            "sha256_pdf": "29510165a7f022fec38833ee6f5282630335f8a6eeef51b28c7d03100a7ec9ac"
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Căn cứ tính thuế Căn cứ tính thuế bảo vệ môi trường là số lượng hàng hóa tính thuế và mức thuế tuyệt đối 1. Số lượng hàng hóa tính thuế được quy định như sau: 1.1. Đối với hàng hóa sản xuất trong nước, số lượng hàng hóa tính thuế là số lượng hàng hóa sản xuất bán ra, trao đổi, tiêu dùng nội bộ, tặng cho, khuyến mại, quảng cáo. 1.2. Đối với hàng hóa nhập khẩu, số lượng hàng hóa tính thuế là số lượng hàng hóa nhập khẩu.",
+            "trang_pdf": 12,
+            "sha256_pdf": "29510165a7f022fec38833ee6f5282630335f8a6eeef51b28c7d03100a7ec9ac"
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Thời điểm tính thuế 1. Đối với hàng hóa sản xuất bán ra, trao đổi, tặng cho, khuyến mại, quảng cáo, thời điểm tính thuế là thời điểm chuyển giao quyền sở hữu hoặc quyền sử dụng hàng hóa. 2. Đối với hàng hóa sản xuất đưa vào tiêu dùng nội bộ, thời điểm tính thuế là thời điểm đưa hàng hóa vào sử dụng.",
+            "trang_pdf": 14,
+            "sha256_pdf": "29510165a7f022fec38833ee6f5282630335f8a6eeef51b28c7d03100a7ec9ac"
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Khai thuế, nộp thuế 1. Việc khai thuế, nộp thuế được thực hiện theo quy định của Luật thuế bảo vệ môi trường, Luật Quản lý thuế và các văn bản hướng dẫn thi hành Luật Quản lý thuế cụ thể như sau: 1.1. Hồ sơ khai thuế bảo vệ môi trường là tờ khai theo mẫu số 01/TBVMT ban hành kèm theo Thông tư này và các tài liệu liên quan đến việc khai thuế, tính thuế.",
+            "trang_pdf": 14,
+            "sha256_pdf": "29510165a7f022fec38833ee6f5282630335f8a6eeef51b28c7d03100a7ec9ac"
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Hoàn thuế Người nộp thuế bảo vệ môi trường được hoàn thuế bảo vệ môi trường đã nộp trong một số trường hợp sau: 1. Hàng hóa nhập khẩu còn lưu kho, lưu bãi tại cửa khẩu và đang chịu sự giám sát của cơ quan Hải quan được tái xuất khẩu ra nước ngoài.",
+            "trang_pdf": 19,
+            "sha256_pdf": "29510165a7f022fec38833ee6f5282630335f8a6eeef51b28c7d03100a7ec9ac"
+          },
+          {
+            "dieu": 9,
+            "noi_dung": "Điều 9. Phân bổ số thu ngân sách nhà nước Việc phân bổ ngân sách nhà nước đối với khoản thu từ thuế bảo vệ môi trường thực hiện theo quy định của cơ quan nhà nước có thẩm quyền.",
+            "trang_pdf": 20,
+            "sha256_pdf": "29510165a7f022fec38833ee6f5282630335f8a6eeef51b28c7d03100a7ec9ac"
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Hiệu lực thi hành10 1. Thông tư này có hiệu lực thi hành từ ngày 01/01/2012. Bãi bỏ Thông tư số 06/2001/TT-BTC ngày 17 tháng 01 năm 2001 của Bộ Tài Chính hướng dẫn thực hiện Nghị định số 78/2000/NĐ-CP ngày 26/12/2000 của Chính phủ về phí xăng dầu, Thông tư số 63/2001/TT-BTC ngày 09/8/2001, Thông tư số 70/2002/TT-BTC ngày 19/8/2002 hướng dẫn bổ sung, sửa đổi Thông tư số 06/2001/TT-BTC nêu trên và nội dung quy định về quản lý thuế về phí",
+            "trang_pdf": 20,
+            "sha256_pdf": "29510165a7f022fec38833ee6f5282630335f8a6eeef51b28c7d03100a7ec9ac"
+          }
+        ]
+      },
+      "ghi_chu": "Văn bản hợp nhất mới nhất của cụm Thông tư hướng dẫn Thuế BVMT (#1160); không làm thay đổi hiệu lực độc lập của 152/2011, 159/2012, 106/2018/TT-BTC.",
+      "slug": "32-vbhn-btc-2019",
+      "van": "02a2c618557d1430a601946ff7d3a5c19a0fd658bd8c8f7edd4bbec513646e08",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
     },
@@ -152174,6 +152685,133 @@
       "quan_he_nguoc": {}
     },
     {
+      "id": "vb:57-2010-qh12",
+      "so_hieu": "57/2010/QH12",
+      "loai": "LUAT",
+      "ten": "Luật Thuế bảo vệ môi trường",
+      "co_quan": "QH",
+      "ngay_ban_hanh": "2010-11-15",
+      "hieu_luc_tu": "2012-01-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "thue/thue-noi-dia-khau-nk",
+        "thue/thue-noi-dia-khau-nk/thue-bvmt"
+      ],
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/luat-so-57-2010-qh12-3964/5059.htm",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2010/11/3964/5059-1-2011165-166-572010qh12pdf",
+          "truy_cap": "2026-12-16"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/57-2010-qh12.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF Công báo số 165+166 ngày 01-04-2011 có lớp chữ (congbao.chinhphu.vn 3964/5059.htm, 57-2010-qh12.pdf): Quốc hội khóa XII thông qua ngày 15-11-2010; Điều 12 quy định hiệu lực thi hành từ ngày 01-01-2012; Điều 3 quy định đối tượng chịu thuế (xăng dầu mỡ nhờn, than đá, dung dịch HCFC, túi ni lông thuộc diện chịu thuế, thuốc bảo vệ thực vật hạn chế sử dụng); Điều 8 quy định khung thuế (túi ni lông khung 30.000-50.000 đ/kg); Điều 9-10 quy định thời điểm tính thuế và khai nộp thuế hàng nhập khẩu tại khâu hải quan. Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-16",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Luật này quy định về đối tượng chịu thuế, đối tượng không chịu thuế, người nộp thuế, căn cứ tính thuế, khai thuế, tính thuế, nộp thuế và hoàn thuế bảo vệ môi trường.",
+            "trang_pdf": 1,
+            "sha256_pdf": "442081d4d6d46d3d815047497aafefb4537d47e13a5a342540c7693fd6f77d56"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Giải thích từ ngữ Trong Luật này, các từ ngữ dưới đây được hiểu như sau: 1. Thuế bảo vệ môi trường là loại thuế gián thu, thu vào sản phẩm, hàng hóa (sau đây gọi chung là hàng hóa) khi sử dụng gây tác động xấu đến môi trường. 2. Mức thuế tuyệt đối là mức thuế được quy định bằng số tiền tính trên một đơn vị hàng hóa chịu thuế.",
+            "trang_pdf": 1,
+            "sha256_pdf": "442081d4d6d46d3d815047497aafefb4537d47e13a5a342540c7693fd6f77d56"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Đối tượng chịu thuế 1. Xăng, dầu, mỡ nhờn, bao gồm: a) Xăng, trừ etanol;",
+            "trang_pdf": 1,
+            "sha256_pdf": "442081d4d6d46d3d815047497aafefb4537d47e13a5a342540c7693fd6f77d56"
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Người nộp thuế 1. Người nộp thuế bảo vệ môi trường là tổ chức, hộ gia đình, cá nhân sản xuất, nhập khẩu hàng hóa thuộc đối tượng chịu thuế quy định tại Điều 3 của Luật này.",
+            "trang_pdf": 3,
+            "sha256_pdf": "442081d4d6d46d3d815047497aafefb4537d47e13a5a342540c7693fd6f77d56"
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Căn cứ tính thuế 1. Căn cứ tính thuế bảo vệ môi trường là số lượng hàng hóa tính thuế và mức thuế tuyệt đối. 2. Số lượng hàng hóa tính thuế được quy định như sau: a) Đối với hàng hóa sản xuất trong nước, số lượng hàng hóa tính thuế là số lượng hàng hóa sản xuất bán ra, trao đổi, tiêu dùng nội bộ, tặng cho; b) Đối với hàng hóa nhập khẩu, số lượng hàng hóa tính thuế là số lượng hàng hóa nhập khẩu.",
+            "trang_pdf": 3,
+            "sha256_pdf": "442081d4d6d46d3d815047497aafefb4537d47e13a5a342540c7693fd6f77d56"
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Phương pháp tính thuế Số thuế bảo vệ môi trường phải nộp bằng số lượng đơn vị hàng hóa chịu thuế nhân với mức thuế tuyệt đối quy định trên một đơn vị hàng hóa.",
+            "trang_pdf": 3,
+            "sha256_pdf": "442081d4d6d46d3d815047497aafefb4537d47e13a5a342540c7693fd6f77d56"
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Biểu khung thuế 1. Mức thuế tuyệt đối được quy định theo Biểu khung thuế dưới đây: Số thứ tự Hàng hóa Đơn vị tính Mức thuế (đồng/1 đơn vị hàng hóa) I Xăng, dầu, mỡ nhờn 1 Xăng, trừ etanol lít 1.000 - 4.000 2 Nhiên liệu bay lít 1.000 - 3.000 3 Dầu diezel lít 500 - 2.000 4 Dầu hỏa lít 300 - 2.000 5 Dầu mazut lít 300 - 2.000 6 Dầu nhờn lít 300 - 2.000 7 Mỡ nhờn kg 300 - 2.000 II Than đá 1 Than nâu tấn 10.000 - 30.000 2",
+            "trang_pdf": 4,
+            "sha256_pdf": "442081d4d6d46d3d815047497aafefb4537d47e13a5a342540c7693fd6f77d56"
+          },
+          {
+            "dieu": 9,
+            "noi_dung": "Điều 9. Thời điểm tính thuế 1. Đối với hàng hóa sản xuất bán ra, trao đổi, tặng cho, thời điểm tính thuế là thời điểm chuyển giao quyền sở hữu hoặc quyền sử dụng hàng hóa. 2. Đối với hàng hóa sản xuất đưa vào tiêu dùng nội bộ, thời điểm tính thuế là thời điểm đưa hàng hóa vào sử dụng. 3. Đối với hàng hóa nhập khẩu, thời điểm tính thuế là thời điểm đăng ký tờ khai hải quan.",
+            "trang_pdf": 5,
+            "sha256_pdf": "442081d4d6d46d3d815047497aafefb4537d47e13a5a342540c7693fd6f77d56"
+          },
+          {
+            "dieu": 10,
+            "noi_dung": "Điều 10. Khai thuế, tính thuế, nộp thuế 1. Việc khai thuế, tính thuế, nộp thuế bảo vệ môi trường đối với hàng hóa sản xuất bán ra, trao đổi, tiêu dùng nội bộ, tặng cho được thực hiện theo tháng và theo quy định của pháp luật về quản lý thuế. 2. Việc khai thuế, tính thuế, nộp thuế bảo vệ môi trường đối với hàng hóa nhập khẩu được thực hiện cùng thời điểm với khai thuế và nộp thuế nhập khẩu.",
+            "trang_pdf": 5,
+            "sha256_pdf": "442081d4d6d46d3d815047497aafefb4537d47e13a5a342540c7693fd6f77d56"
+          },
+          {
+            "dieu": 12,
+            "noi_dung": "Điều 12. Hiệu lực thi hành 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2012. 2. Các quy định về thu phí xăng, dầu tại Pháp lệnh về phí và lệ phí số 38/2001/ PL-UBTVQH10 hết hiệu lực thi hành từ ngày Luật này có hiệu lực.",
+            "trang_pdf": 6,
+            "sha256_pdf": "442081d4d6d46d3d815047497aafefb4537d47e13a5a342540c7693fd6f77d56"
+          }
+        ]
+      },
+      "ghi_chu": "Luật gốc về Thuế bảo vệ môi trường (#1160). Mức thuế cụ thể áp dụng hiện hành theo Nghị quyết 579/2018/UBTVQH14 (túi ni lông 50.000 đ/kg) và riêng xăng, dầu, mỡ nhờn năm 2026 theo Nghị quyết 109/2025/UBTVQH15.",
+      "slug": "57-2010-qh12",
+      "van": "54eb67eae9ee4411bd3bceeba9a40c1a3ac16744dd547b5e7c16de95b41fb803",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "106/2018/TT-BTC",
+            "quan_he": "huong_dan",
+            "so_hieu": "57/2010/QH12"
+          },
+          {
+            "tu": "152/2011/TT-BTC",
+            "quan_he": "huong_dan",
+            "so_hieu": "57/2010/QH12"
+          },
+          {
+            "tu": "60/2015/TT-BTC",
+            "quan_he": "huong_dan",
+            "so_hieu": "57/2010/QH12"
+          },
+          {
+            "tu": "67/2011/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "57/2010/QH12"
+          },
+          {
+            "tu": "69/2012/NĐ-CP",
+            "quan_he": "huong_dan",
+            "so_hieu": "57/2010/QH12"
+          }
+        ]
+      }
+    },
+    {
       "id": "vb:57-2018-tt-bct",
       "so_hieu": "57/2018/TT-BCT",
       "loai": "THONG_TU",
@@ -153201,6 +153839,71 @@
       "van": "cb663572b18777fb328510b036e21d54af34ddcf14ca961567fcab77aa258380",
       "bac_nguon_cao_nhat": "A",
       "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:579-2018-ubtvqh14",
+      "so_hieu": "579/2018/UBTVQH14",
+      "loai": "NGHI_QUYET",
+      "ten": "Nghị quyết về Biểu thuế bảo vệ môi trường",
+      "co_quan": "UBTVQH",
+      "ngay_ban_hanh": "2018-09-26",
+      "hieu_luc_tu": "2019-01-01",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "thue/thue-noi-dia-khau-nk",
+        "thue/thue-noi-dia-khau-nk/thue-bvmt",
+        "thue/bieu-thue"
+      ],
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=195114",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/10/579.signed.pdf",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://phapluat.gov.vn/legal-documents/136577",
+          "truy_cap": "2026-12-16"
+        }
+      ],
+      "toan_van": [
+        "raw/download/datafiles.chinhphu.vn/579-2018-ubtvqh14.pdf",
+        "raw/ocr/579-2018-ubtvqh14.ocr.txt"
+      ],
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đối chiếu thẻ vanban.chinhphu.vn (docid=195114), phapluat.gov.vn (136577) và bản OCR toàn văn PDF ký số (579.signed.pdf, 3 trang): UBTVQH ban hành ngày 26-09-2018; khoản 1 Điều 2 có hiệu lực từ ngày 01-01-2019. Khoản 1 Điều 1 mục IV quy định mức thuế BVMT đối với túi ni lông thuộc diện chịu thuế là 50.000 đồng/kg. Kiểm đối chiếu Nghị quyết 109/2025/UBTVQH15 (hiệu lực 01-01-2026 đến 31-12-2026): Điều 1 Nghị quyết 109/2025/UBTVQH15 chỉ giảm mức thuế BVMT đối với nhóm xăng, dầu, mỡ nhờn, không điều chỉnh túi ni lông và các nhóm II, III, V-VIII của Nghị quyết 579/2018/UBTVQH14; do đó mức 50.000 đồng/kg với túi ni lông vẫn còn hiệu lực áp dụng năm 2026.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-16",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Biểu thuế bảo vệ môi trường 1. Mức thuế bảo vệ môi trường được quy định cụ thể như sau: TT | Hàng hóa | Đơn vị tính | Mức thuế (đồng/đơn vị hàng hóa) I | Xăng, dầu, mỡ nhờn 1 | Xăng, trừ etanol | lít | 4.000 2 | Nhiên liệu bay | lít | 3.000 3 | Dầu diesel | lít | 2.000 4 | Dầu hỏa | lít | 1.000",
+            "trang_pdf": 1
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Hiệu lực thi hành 1. Nghị quyết này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2019. 2. Nghị quyết số 1269/2011/UBTVQH12 ngày 14 tháng 7 năm 2011 của Ủy ban Thường vụ Quốc hội về Biểu thuế bảo vệ môi trường đã được sửa đổi, bổ sung theo Nghị quyết số 888a/2015/UBTVQH13 ngày 10 tháng 3 năm 2015 hết hiệu lực thi hành kể từ ngày Nghị quyết này có hiệu lực thi hành./.",
+            "trang_pdf": 2
+          }
+        ]
+      },
+      "ghi_chu": "Biểu thuế BVMT gốc còn hiệu lực đối với than đá, HCFC, túi ni lông (50.000 đ/kg) và thuốc hạn chế sử dụng (#1160). Nhóm I (xăng, dầu, mỡ nhờn) năm 2026 áp dụng mức giảm theo NQ 109/2025/UBTVQH15.",
+      "slug": "579-2018-ubtvqh14",
+      "van": "c98d46ad9b718a70d9141a7f7765117199c8521b3b668db4a7cc17fac040bb21",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "106/2018/TT-BTC",
+            "quan_he": "huong_dan",
+            "so_hieu": "579/2018/UBTVQH14"
+          }
+        ]
+      }
     },
     {
       "id": "vb:579-tb-tchq-2018",
@@ -155667,6 +156370,90 @@
             "quan_he": "sua_doi",
             "so_hieu": "60/2014/NĐ-CP",
             "tu_ngay": "2018-05-01"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vb:60-2015-tt-btc",
+      "so_hieu": "60/2015/TT-BTC",
+      "loai": "THONG_TU",
+      "ten": "Sửa đổi, bổ sung khoản 2 Điều 5 Thông tư số 152/2011/TT-BTC ngày 11/11/2011 hướng dẫn thi hành Nghị định số 67/2011/NĐ-CP ngày 08/8/2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật thuế bảo vệ môi trường",
+      "co_quan": "BTC",
+      "ngay_ban_hanh": "2015-04-27",
+      "hieu_luc_tu": "2015-05-01",
+      "het_hieu_luc_tu": "2019-01-01",
+      "tinh_trang": "HET_HIEU_LUC",
+      "nhanh": [
+        "thue/thue-noi-dia-khau-nk",
+        "thue/thue-noi-dia-khau-nk/thue-bvmt"
+      ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "152/2011/TT-BTC",
+            "pham_vi": "Khoản 2 Điều 5",
+            "tu_ngay": "2015-05-01",
+            "can_cu": "Điều 1 Thông tư 60/2015/TT-BTC"
+          }
+        ],
+        "huong_dan": [
+          "57/2010/QH12",
+          "67/2011/NĐ-CP",
+          "69/2012/NĐ-CP"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-60-2015-tt-btc-11353.htm",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2015/4/11353/7063-1-2015551-552-602015tt-btcpdf",
+          "truy_cap": "2026-12-16"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/60-2015-tt-btc.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF Công báo số 551+552 ngày 18-05-2015 (congbao.chinhphu.vn 11353.htm): ban hành ngày 27-04-2015, hiệu lực từ ngày 01-05-2015 (ngày hiệu lực NQ 888a/2015/UBTVQH13). Đã bị thay thế toàn bộ từ ngày 01-01-2019 theo khoản 2 Điều 2 Thông tư 106/2018/TT-BTC.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-16",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Sửa đổi, bổ sung khoản 2 Điều 5 như sau: Mức thuế tuyệt đối làm căn cứ tính thuế bảo vệ môi trường đối với từng hàng hóa là mức thuế được quy định tại Biểu mức thuế bảo vệ môi trường ban hành kèm theo Nghị quyết số 1269/2011/UBTVQH12 ngày 14 tháng 7 năm 2011 và Nghị quyết số 888a/2015/UBTVQH13 ngày 10 tháng 3 năm 2015 của Ủy ban thường vụ Quốc hội sửa đổi, bổ sung Nghị quyết số 1269/2011/UBTVQH12 về biểu thuế bảo vệ môi trường.",
+            "trang_pdf": 1,
+            "sha256_pdf": "5bed2412ae6a6df448e25d9b6861c7612b4bd004d41d7d717bf71d98239e2031"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Hiệu lực thi hành Thông tư này có hiệu lực thi hành kể từ ngày Nghị quyết số 888a/2015/ UBTVQH13 ngày 10 tháng 3 năm 2015 của Ủy ban thường vụ Quốc hội có hiệu lực thi hành. Trong quá trình thực hiện, nếu có vướng mắc đề nghị các tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính để được nghiên cứu, giải quyết./.",
+            "trang_pdf": 2,
+            "sha256_pdf": "5bed2412ae6a6df448e25d9b6861c7612b4bd004d41d7d717bf71d98239e2031"
+          }
+        ]
+      },
+      "ghi_chu": "Đã hết hiệu lực từ 01/01/2019 (bị thay thế bởi TT 106/2018/TT-BTC) (#1160).",
+      "slug": "60-2015-tt-btc",
+      "van": "0f8fe75c9dc3244dfbe4543defad294ff66200907b7e1a265cf58a51cf203f5a",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "bi_thay_the_boi": [
+          {
+            "tu": "106/2018/TT-BTC",
+            "quan_he": "thay_the",
+            "so_hieu": "60/2015/TT-BTC",
+            "tu_ngay": "2019-01-01",
+            "can_cu": "Điều 2 khoản 2 Thông tư 106/2018/TT-BTC"
+          }
+        ],
+        "duoc_hop_nhat_boi": [
+          {
+            "tu": "32/VBHN-BTC",
+            "quan_he": "hop_nhat",
+            "so_hieu": "60/2015/TT-BTC"
           }
         ]
       }
@@ -161869,7 +162656,8 @@
       "hieu_luc_tu": "2026-01-01",
       "tinh_trang": "CON_HIEU_LUC",
       "nhanh": [
-        "thue/bieu-thue"
+        "thue/bieu-thue",
+        "thue/thue-noi-dia-khau-nk/thue-ttdb"
       ],
       "quan_he": {
         "thay_the": [
@@ -162655,6 +163443,135 @@
       "van": "8ddfd5f1bf63d3c01a90c58ababe3135d22369af59725439ba7c9bed80960524",
       "bac_nguon_cao_nhat": "C",
       "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:67-2011-nd-cp",
+      "so_hieu": "67/2011/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế bảo vệ môi trường",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2011-08-08",
+      "hieu_luc_tu": "2012-01-01",
+      "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+      "nhanh": [
+        "thue/thue-noi-dia-khau-nk",
+        "thue/thue-noi-dia-khau-nk/thue-bvmt"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "57/2010/QH12"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://vanban.chinhphu.vn/?pageid=27160&docid=151226",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-67-2011-nd-cp-3965.htm",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2011/8/3965/7563-1-2011457-458-672011nd-cppdf",
+          "truy_cap": "2026-12-16"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/67-2011-nd-cp.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF Công báo số 457+458 ngày 18-08-2011 (congbao.chinhphu.vn 3965.htm, vanban.chinhphu.vn docid=151226): Chính phủ ban hành ngày 08-08-2011; Điều 7 hiệu lực từ 01-01-2012. Khoản 3 Điều 2 về túi ni lông thuộc diện chịu thuế và bao bì đóng gói sẵn đã được sửa đổi, bổ sung bởi Điều 1 Nghị định 69/2012/NĐ-CP từ 15-11-2012; các phần còn lại đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-16",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Phạm vi điều chỉnh Nghị định này quy định về đối tượng chịu thuế, căn cứ tính thuế, khai thuế, tính thuế, nộp thuế và hoàn thuế bảo vệ môi trường.",
+            "trang_pdf": 1,
+            "sha256_pdf": "d4601a88ec3f64d0ff788e5b801aedaa507f7123263cd5cffb390a2ff270d37d"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Đối tượng chịu thuế Đối tượng chịu thuế thực hiện theo quy định tại Điều 3 của Luật Thuế bảo vệ môi trường. 1. Đối với xăng, dầu, mỡ nhờn quy định tại Khoản 1 Điều 3 của Luật Thuế bảo vệ môi trường là các loại xăng, dầu, mỡ nhờn gốc hóa thạch. Đối với nhiên liệu hỗn hợp chứa nhiên liệu sinh học và xăng, dầu, mỡ nhờn gốc hóa thạch, chỉ tính thu thuế bảo vệ môi trường đối với phần xăng, dầu, mỡ nhờn gốc hóa thạch.",
+            "trang_pdf": 1,
+            "sha256_pdf": "d4601a88ec3f64d0ff788e5b801aedaa507f7123263cd5cffb390a2ff270d37d"
+          },
+          {
+            "dieu": 3,
+            "noi_dung": "Điều 3. Số lượng hàng hóa tính thuế Số lượng hàng hóa tính thuế được thực hiện theo quy định tại Điều 6 Luật Thuế bảo vệ môi trường. Trường hợp nhiên liệu hỗn hợp chứa xăng, dầu, mỡ nhờn gốc hóa thạch và nhiên liệu sinh học thì số lượng hàng hóa tính thuế chỉ tính cho số lượng xăng, dầu, mỡ nhờn gốc hóa thạch trong nhiên liệu hỗn hợp.",
+            "trang_pdf": 2,
+            "sha256_pdf": "d4601a88ec3f64d0ff788e5b801aedaa507f7123263cd5cffb390a2ff270d37d"
+          },
+          {
+            "dieu": 4,
+            "noi_dung": "Điều 4. Mức thuế Mức thuế cụ thể đối với từng hàng hóa chịu thuế thực hiện theo Biểu thuế bảo vệ môi trường do Ủy ban Thường vụ Quốc hội ban hành.",
+            "trang_pdf": 2,
+            "sha256_pdf": "d4601a88ec3f64d0ff788e5b801aedaa507f7123263cd5cffb390a2ff270d37d"
+          },
+          {
+            "dieu": 5,
+            "noi_dung": "Điều 5. Khai thuế, tính thuế và nộp thuế Khai thuế, tính thuế và nộp thuế thực hiện theo quy định tại Điều 10 Luật Thuế bảo vệ môi trường và pháp luật về quản lý thuế. 1. Đối với hàng hóa sản xuất bán ra, trao đổi, tiêu dùng nội bộ, tặng cho thực hiện khai thuế, tính thuế và nộp thuế theo tháng. Đối với hàng hóa nhập khẩu, hàng hóa nhập khẩu ủy thác thực hiện khai thuế, tính thuế và nộp thuế theo từng lần phát sinh.",
+            "trang_pdf": 2,
+            "sha256_pdf": "d4601a88ec3f64d0ff788e5b801aedaa507f7123263cd5cffb390a2ff270d37d"
+          },
+          {
+            "dieu": 6,
+            "noi_dung": "Điều 6. Hoàn thuế Hoàn thuế bảo vệ môi trường được thực hiện theo quy định tại Điều 11 Luật Thuế bảo vệ môi trường. Đối với xăng dầu, quy định tại Khoản 2 Điều 11 Luật Thuế bảo vệ môi trường, người nộp thuế được hoàn số thuế bảo vệ môi trường đã nộp tương ứng lượng xăng dầu đã cung ứng. Người nộp thuế chịu trách nhiệm trước pháp luật về tính chính xác về số liệu kê khai hoàn thuế.",
+            "trang_pdf": 3,
+            "sha256_pdf": "d4601a88ec3f64d0ff788e5b801aedaa507f7123263cd5cffb390a2ff270d37d"
+          },
+          {
+            "dieu": 7,
+            "noi_dung": "Điều 7. Hiệu lực và hướng dẫn thi hành 1. Nghị định này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2012. 2. Quy định về thu phí xăng, dầu tại Nghị định số 78/2000/NĐ-CP ngày 26 tháng 12 năm 2000 của Chính phủ về phí xăng dầu và Quyết định số 03/2009/QĐ-TTg ngày 09 tháng 01 năm 2009 của Thủ tướng Chính phủ về điều chỉnh mức thu phí xăng, dầu hết hiệu lực thi hành kể từ ngày Nghị định này có hiệu lực thi hành.",
+            "trang_pdf": 3,
+            "sha256_pdf": "d4601a88ec3f64d0ff788e5b801aedaa507f7123263cd5cffb390a2ff270d37d"
+          },
+          {
+            "dieu": 8,
+            "noi_dung": "Điều 8. Trách nhiệm thi hành Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Quyết định này./.",
+            "trang_pdf": 3,
+            "sha256_pdf": "d4601a88ec3f64d0ff788e5b801aedaa507f7123263cd5cffb390a2ff270d37d"
+          }
+        ]
+      },
+      "ghi_chu": "Nghị định quy định chi tiết Luật Thuế bảo vệ môi trường 57/2010/QH12 (#1160); khoản 3 Điều 2 đã sửa đổi bởi NĐ 69/2012/NĐ-CP.",
+      "slug": "67-2011-nd-cp",
+      "van": "9a54ff7eec56899efd54958df5275252122fd258ab648d51295ba61e1ef14c61",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "106/2018/TT-BTC",
+            "quan_he": "huong_dan",
+            "so_hieu": "67/2011/NĐ-CP"
+          },
+          {
+            "tu": "152/2011/TT-BTC",
+            "quan_he": "huong_dan",
+            "so_hieu": "67/2011/NĐ-CP"
+          },
+          {
+            "tu": "159/2012/TT-BTC",
+            "quan_he": "huong_dan",
+            "so_hieu": "67/2011/NĐ-CP"
+          },
+          {
+            "tu": "60/2015/TT-BTC",
+            "quan_he": "huong_dan",
+            "so_hieu": "67/2011/NĐ-CP"
+          }
+        ],
+        "bi_sua_doi_boi": [
+          {
+            "tu": "69/2012/NĐ-CP",
+            "quan_he": "sua_doi",
+            "so_hieu": "67/2011/NĐ-CP",
+            "pham_vi": "Khoản 3 Điều 2",
+            "tu_ngay": "2012-11-15",
+            "can_cu": "Điều 1 Nghị định 69/2012/NĐ-CP"
+          }
+        ]
+      }
     },
     {
       "id": "vb:67-2013-nd-cp",
@@ -164662,6 +165579,88 @@
       "van": "6b564780ee1f1c5817eb4d6c1934d2131eeddf3f8a5d610d4d21784b3db8db1c",
       "bac_nguon_cao_nhat": "C",
       "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:69-2012-nd-cp",
+      "so_hieu": "69/2012/NĐ-CP",
+      "loai": "NGHI_DINH",
+      "ten": "Sửa đổi, bổ sung Khoản 3 Điều 2 Nghị định số 67/2011/NĐ-CP ngày 08 tháng 8 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế bảo vệ môi trường",
+      "co_quan": "CP",
+      "ngay_ban_hanh": "2012-09-14",
+      "hieu_luc_tu": "2012-11-15",
+      "tinh_trang": "CON_HIEU_LUC",
+      "nhanh": [
+        "thue/thue-noi-dia-khau-nk",
+        "thue/thue-noi-dia-khau-nk/thue-bvmt"
+      ],
+      "quan_he": {
+        "sua_doi": [
+          {
+            "so_hieu": "67/2011/NĐ-CP",
+            "pham_vi": "Khoản 3 Điều 2",
+            "tu_ngay": "2012-11-15",
+            "can_cu": "Điều 1 Nghị định 69/2012/NĐ-CP"
+          }
+        ],
+        "huong_dan": [
+          "57/2010/QH12"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-69-2012-nd-cp-1091.htm",
+          "truy_cap": "2026-12-16"
+        },
+        {
+          "url": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2012/9/1091/11649-1-2012605-606-692012nd-cppdf",
+          "truy_cap": "2026-12-16"
+        }
+      ],
+      "toan_van": "raw/download/congbaocdn.chinhphu.vn/69-2012-nd-cp.pdf",
+      "xac_minh": {
+        "muc": "NGUON_A",
+        "pham_vi": "Đã đọc toàn văn PDF Công báo số 605+606 ngày 27-09-2012 (congbao.chinhphu.vn 1091.htm): ban hành ngày 14-09-2012; khoản 1 Điều 2 hiệu lực từ ngày 15-11-2012; Điều 1 sửa đổi, bổ sung khoản 3 Điều 2 Nghị định 67/2011/NĐ-CP định nghĩa túi ni lông thuộc diện chịu thuế làm từ màng nhựa đơn HDPE, LDPE hoặc LLDPE và các trường hợp loại trừ bao bì đóng gói sẵn hàng hóa, túi thân thiện môi trường. Đang còn hiệu lực.",
+        "hieu_luc_da_doi_chieu": true,
+        "ngay": "2026-12-16",
+        "boi": "antigravity@ozvietnam",
+        "dieu_khoan": [
+          {
+            "dieu": 1,
+            "noi_dung": "Điều 1. Sửa đổi, bổ sung Khoản 3 Điều 2 Nghị định số 67/2011/NĐ-CP ngày 08 tháng 8 năm 2011 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế bảo vệ môi trường như sau: “3.",
+            "trang_pdf": 1,
+            "sha256_pdf": "ce6e28ca3de1f40ce7f1c881322336efca042c8d753cfd521154392a7f87c5d4"
+          },
+          {
+            "dieu": 2,
+            "noi_dung": "Điều 2. Hiệu lực và hướng dẫn thi hành 1. Nghị định này có hiệu lực thi hành kể từ ngày 15 tháng 11 năm 2012. 2. Bộ Tài chính hướng dẫn thi hành Nghị định này. 3. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này./.",
+            "trang_pdf": 2,
+            "sha256_pdf": "ce6e28ca3de1f40ce7f1c881322336efca042c8d753cfd521154392a7f87c5d4"
+          }
+        ]
+      },
+      "ghi_chu": "Nghị định sửa đổi định nghĩa túi ni lông chịu thuế BVMT và ngoại lệ bao bì đóng gói sẵn (#1160).",
+      "slug": "69-2012-nd-cp",
+      "van": "9775f1e3891678c47f41ed1f4f236c851b5f213c0ceb77a7a37051a2bc14182a",
+      "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {
+        "duoc_huong_dan_boi": [
+          {
+            "tu": "106/2018/TT-BTC",
+            "quan_he": "huong_dan",
+            "so_hieu": "69/2012/NĐ-CP"
+          },
+          {
+            "tu": "159/2012/TT-BTC",
+            "quan_he": "huong_dan",
+            "so_hieu": "69/2012/NĐ-CP"
+          },
+          {
+            "tu": "60/2015/TT-BTC",
+            "quan_he": "huong_dan",
+            "so_hieu": "69/2012/NĐ-CP"
+          }
+        ]
+      }
     },
     {
       "id": "vb:69-2018-nd-cp",
@@ -168079,6 +169078,43 @@
       "slug": "716-tb-tchq-2023",
       "van": "51a3c534446ae72780decaaca99f87034da78e0511b3aad329d943a69508962a",
       "bac_nguon_cao_nhat": "A",
+      "quan_he_nguoc": {}
+    },
+    {
+      "id": "vb:716-tct-cs-2013",
+      "so_hieu": "716/TCT-CS",
+      "loai": "CONG_VAN",
+      "ten": "Về việc giải đáp vướng mắc chính sách thuế bảo vệ môi trường đối với bao bì đóng gói sẵn hàng hóa",
+      "co_quan": "BTC",
+      "ngay_ban_hanh": "2013-03-06",
+      "tinh_trang": "CHUA_XAC_MINH",
+      "nhanh": [
+        "thue/thue-noi-dia-khau-nk",
+        "thue/thue-noi-dia-khau-nk/thue-bvmt"
+      ],
+      "quan_he": {
+        "huong_dan": [
+          "152/2011/TT-BTC",
+          "159/2012/TT-BTC"
+        ]
+      },
+      "nguon": [
+        {
+          "url": "https://thuvienphapluat.vn/cong-van/Thue-Phi-Le-Phi/Cong-van-716-TCT-CS-giai-dap-vuong-mac-thue-bao-ve-moi-truong-176607.aspx",
+          "truy_cap": "2026-12-16"
+        }
+      ],
+      "xac_minh": {
+        "muc": "NGUON_B",
+        "pham_vi": "Ghi nhận qua nguồn thứ cấp bậc B (thuvienphapluat.vn ID 176607) và Issue #1160: công văn của Tổng cục Thuế (Bộ Tài chính) ngày 06-03-2013 giải đáp vướng mắc thuế BVMT đối với bao bì đóng gói sẵn hàng hóa; chưa tải được toàn văn từ tên miền bậc A nên giữ mức NGUON_B và hieu_luc_da_doi_chieu: false.",
+        "hieu_luc_da_doi_chieu": false,
+        "ngay": "2026-12-16",
+        "boi": "antigravity@ozvietnam"
+      },
+      "ghi_chu": "Tổng cục Thuế (Bộ Tài chính) ban hành; công văn hướng dẫn bao bì đóng gói sẵn thuế BVMT (#1160) — chờ tìm bản gốc .gov.vn.",
+      "slug": "716-tct-cs-2013",
+      "van": "b1b6a4a2cd06450d05ca13a66af98020d2ed198763380ae919a0f71177e3d50b",
+      "bac_nguon_cao_nhat": "B",
       "quan_he_nguoc": {}
     },
     {

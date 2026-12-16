@@ -1,6 +1,6 @@
 {
   "ngay": "2026-12-16",
-  "tong": 3090,
+  "tong": 3096,
   "diem": [
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
@@ -2484,6 +2484,33 @@
       "muc_tieu": "1197/TB-TCHQ/2020",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "KHONG_NGUON_A",
+      "muc": "Thấp",
+      "tieuDe": "1199/BTC-CST: chưa có nguồn chính thống",
+      "muc_tieu": "1199/BTC-CST",
+      "viec": "Tìm trang văn bản trên congbao.chinhphu.vn / vanban.chinhphu.vn / vbpl.vn, thêm vào nguon, ghi truy_cap.",
+      "luong": "truy-vet-nguon",
+      "trongSo": 0
+    },
+    {
+      "ma": "HIEU_LUC_CHUA_DOI_CHIEU",
+      "muc": "Thấp",
+      "tieuDe": "1199/BTC-CST: tình trạng \"CHUA_XAC_MINH\" chưa đối chiếu nguồn A",
+      "muc_tieu": "1199/BTC-CST",
+      "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
+      "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
+      "ma": "KHONG_TOAN_VAN",
+      "muc": "Thấp",
+      "tieuDe": "1199/BTC-CST: chưa có toàn văn trong raw/",
+      "muc_tieu": "1199/BTC-CST",
+      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"1199/BTC-CST\" --ghi",
+      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {
@@ -23238,6 +23265,33 @@
       "muc_tieu": "716/TB-TCHQ/2019",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "KHONG_NGUON_A",
+      "muc": "Thấp",
+      "tieuDe": "716/TCT-CS: chưa có nguồn chính thống",
+      "muc_tieu": "716/TCT-CS",
+      "viec": "Tìm trang văn bản trên congbao.chinhphu.vn / vanban.chinhphu.vn / vbpl.vn, thêm vào nguon, ghi truy_cap.",
+      "luong": "truy-vet-nguon",
+      "trongSo": 0
+    },
+    {
+      "ma": "HIEU_LUC_CHUA_DOI_CHIEU",
+      "muc": "Thấp",
+      "tieuDe": "716/TCT-CS: tình trạng \"CHUA_XAC_MINH\" chưa đối chiếu nguồn A",
+      "muc_tieu": "716/TCT-CS",
+      "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
+      "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
+      "ma": "KHONG_TOAN_VAN",
+      "muc": "Thấp",
+      "tieuDe": "716/TCT-CS: chưa có toàn văn trong raw/",
+      "muc_tieu": "716/TCT-CS",
+      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"716/TCT-CS\" --ghi",
+      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {

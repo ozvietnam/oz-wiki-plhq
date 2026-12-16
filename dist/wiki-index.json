@@ -5,7 +5,7 @@
  "giay_phep": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
  "ghi_nguon_chuan": "Nguồn: oz-wiki-plhq — https://github.com/ozvietnam/oz-wiki-plhq (CC BY 4.0, bản 2026-12-16).",
  "mien_tru": "Tham khảo, không phải tư vấn pháp lý. Xem và đối chiếu văn bản gốc nguồn bậc A trước khi áp dụng.",
- "tong": 841,
+ "tong": 849,
  "trang": [
   {
    "slug": "dong-bo-quan-diem-phan-loai",
@@ -6237,6 +6237,128 @@
      ],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/default.aspx?docid=197288&pageid=27160"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "thue-bao-ve-moi-truong-hang-nhap-khau",
+   "duong_dan": "wiki/concepts/thue-bao-ve-moi-truong-hang-nhap-khau.md",
+   "loai_trang": "concepts",
+   "tieu_de": "Thuế bảo vệ môi trường hàng nhập khẩu (túi ni lông, màng nhựa đa lớp & nhiên liệu)",
+   "created": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": [
+    "thue",
+    "thue-bvmt",
+    "tui-ni-long",
+    "mang-nhua-da-lop",
+    "bao-bi-dong-goi-san"
+   ],
+   "confidence": "high",
+   "so_chunks": 10,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "57/2010/QH12",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2012-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/luat-so-57-2010-qh12-3964/5059.htm"
+    },
+    {
+     "so_hieu": "67/2011/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2012-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=151226"
+    },
+    {
+     "so_hieu": "69/2012/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2012-11-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-69-2012-nd-cp-1091.htm"
+    },
+    {
+     "so_hieu": "152/2011/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2012-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=153952"
+    },
+    {
+     "so_hieu": "159/2012/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2012-11-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-159-2012-tt-btc-17051.htm"
+    },
+    {
+     "so_hieu": "106/2018/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=195597"
+    },
+    {
+     "so_hieu": "19/2026/QH16",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-04-16",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://www.customs.gov.vn/index.jsp?pageId=3&id=103261&cid=1294"
+    },
+    {
+     "so_hieu": "43/2026/NQ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2026-10-01",
+     "het_hieu_luc_tu": "2026-12-31",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=219739"
+    },
+    {
+     "so_hieu": "60/2015/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2015-05-01",
+     "het_hieu_luc_tu": "2019-01-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "106/2018/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-60-2015-tt-btc-11353.htm"
+    },
+    {
+     "so_hieu": "181/2025/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2025-07-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-181-2025-nd-cp-45379.htm"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -14014,6 +14136,67 @@
       "26/2026/TT-BCT"
      ],
      "nguon_a": "https://moit.gov.vn/van-ban-phap-luat/van-ban-dieu-hanh/-thong-tu-quy-dinh-chi-tiet-mot-so-dieu-cua-cac-nghi-dinh-li.html"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "106-2018-tt-btc",
+   "duong_dan": "wiki/sources/106-2018-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 106/2018/TT-BTC — Cập nhật mức thuế BVMT theo NQ 579/2018/UBTVQH14",
+   "created": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "thue-bvmt",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "106/2018/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=195597"
+    },
+    {
+     "so_hieu": "152/2011/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2012-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=153952"
+    },
+    {
+     "so_hieu": "159/2012/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2012-11-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-159-2012-tt-btc-17051.htm"
+    },
+    {
+     "so_hieu": "60/2015/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2015-05-01",
+     "het_hieu_luc_tu": "2019-01-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "106/2018/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-60-2015-tt-btc-11353.htm"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -24492,6 +24675,77 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "152-2011-tt-btc",
+   "duong_dan": "wiki/sources/152-2011-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 152/2011/TT-BTC — Hướng dẫn thi hành NĐ 67/2011/NĐ-CP về Thuế bảo vệ môi trường",
+   "created": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "thue-bvmt",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "152/2011/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2012-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=153952"
+    },
+    {
+     "so_hieu": "67/2011/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2012-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=151226"
+    },
+    {
+     "so_hieu": "159/2012/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2012-11-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-159-2012-tt-btc-17051.htm"
+    },
+    {
+     "so_hieu": "60/2015/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC",
+     "hieu_luc_tu": "2015-05-01",
+     "het_hieu_luc_tu": "2019-01-01",
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [
+      "106/2018/TT-BTC"
+     ],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-60-2015-tt-btc-11353.htm"
+    },
+    {
+     "so_hieu": "106/2018/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2019-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=195597"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "15289-chq-nvthq-2026",
    "duong_dan": "wiki/sources/15289-chq-nvthq-2026.md",
    "loai_trang": "sources",
@@ -25168,6 +25422,47 @@
       "86/2026/TT-BTC"
      ],
      "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-38-2015-tt-btc-9949.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "159-2012-tt-btc",
+   "duong_dan": "wiki/sources/159-2012-tt-btc.md",
+   "loai_trang": "sources",
+   "tieu_de": "TT 159/2012/TT-BTC — Sửa đổi TT 152/2011/TT-BTC (túi ni lông đa lớp & bao bì đóng gói sẵn)",
+   "created": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": [
+    "thong-tu",
+    "btc",
+    "thue-bvmt",
+    "tui-ni-long",
+    "mang-nhua-da-lop",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "159/2012/TT-BTC",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2012-11-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/thong-tu-so-159-2012-tt-btc-17051.htm"
+    },
+    {
+     "so_hieu": "152/2011/TT-BTC",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2012-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=153952"
     }
    ],
    "canh_bao_hieu_luc": false
@@ -48567,6 +48862,36 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "57-2010-qh12",
+   "duong_dan": "wiki/sources/57-2010-qh12.md",
+   "loai_trang": "sources",
+   "tieu_de": "Luật 57/2010/QH12 — Luật Thuế bảo vệ môi trường",
+   "created": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": [
+    "luat",
+    "qh",
+    "thue-bvmt",
+    "thue-noi-dia-khau-nk",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "57/2010/QH12",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2012-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/luat-so-57-2010-qh12-3964/5059.htm"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "57-2018-tt-bct",
    "duong_dan": "wiki/sources/57-2018-tt-bct.md",
    "loai_trang": "sources",
@@ -48622,6 +48947,26 @@
      "nguon_a": "https://chinhphu.vn/?pageid=27160&docid=218236"
     }
    ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "579-2018-ubtvqh14",
+   "duong_dan": "wiki/sources/579-2018-ubtvqh14.md",
+   "loai_trang": "sources",
+   "tieu_de": "NQ 579/2018/UBTVQH14 — Biểu thuế bảo vệ môi trường (túi ni lông 50.000 đ/kg)",
+   "created": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": [
+    "nghi-quyet",
+    "ubtvqh",
+    "thue-bvmt",
+    "bieu-thue",
+    "tui-ni-long",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [],
    "canh_bao_hieu_luc": false
   },
   {
@@ -49949,6 +50294,35 @@
    "canh_bao_hieu_luc": false
   },
   {
+   "slug": "67-2011-nd-cp",
+   "duong_dan": "wiki/sources/67-2011-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 67/2011/NĐ-CP — Quy định chi tiết Luật Thuế bảo vệ môi trường",
+   "created": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "thue-bvmt",
+    "het-hieu-luc-mot-phan"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "67/2011/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2012-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=151226"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
    "slug": "67-2013-nd-cp",
    "duong_dan": "wiki/sources/67-2013-nd-cp.md",
    "loai_trang": "sources",
@@ -50313,6 +50687,46 @@
      "bi_thay_the_boi": [],
      "bi_bai_bo_boi": [],
      "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=216688"
+    }
+   ],
+   "canh_bao_hieu_luc": false
+  },
+  {
+   "slug": "69-2012-nd-cp",
+   "duong_dan": "wiki/sources/69-2012-nd-cp.md",
+   "loai_trang": "sources",
+   "tieu_de": "NĐ 69/2012/NĐ-CP — Sửa đổi khoản 3 Điều 2 NĐ 67/2011/NĐ-CP về túi ni lông chịu thuế BVMT",
+   "created": "2026-12-16",
+   "updated": "2026-12-16",
+   "tags": [
+    "nghi-dinh",
+    "cp",
+    "thue-bvmt",
+    "tui-ni-long",
+    "con-hieu-luc"
+   ],
+   "confidence": "high",
+   "so_chunks": 7,
+   "van_ban_lien_quan": [
+    {
+     "so_hieu": "69/2012/NĐ-CP",
+     "tinh_trang": "CON_HIEU_LUC",
+     "hieu_luc_tu": "2012-11-15",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-69-2012-nd-cp-1091.htm"
+    },
+    {
+     "so_hieu": "67/2011/NĐ-CP",
+     "tinh_trang": "HET_HIEU_LUC_MOT_PHAN",
+     "hieu_luc_tu": "2012-01-01",
+     "het_hieu_luc_tu": null,
+     "hieu_luc_da_doi_chieu": true,
+     "bi_thay_the_boi": [],
+     "bi_bai_bo_boi": [],
+     "nguon_a": "https://vanban.chinhphu.vn/?pageid=27160&docid=151226"
     }
    ],
    "canh_bao_hieu_luc": false
