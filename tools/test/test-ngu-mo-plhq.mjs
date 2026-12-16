@@ -224,8 +224,10 @@ try {
     writeFileSync(join(tmpP2, 'data', 'dieu-khoan-day-du', '99-2026-tt-btc.dieu.jsonl'),
       `${JSON.stringify({ dieu: 1, khoan: null, noi_dung: clause1, sha256_pdf: 'a'.repeat(64) })}\n`, 'utf8');
 
+    const openaiReqBodies = [];
     const mockFetchOk = async (_url, init) => {
       const body = JSON.parse(init.body);
+      openaiReqBodies.push(body);
       if (body.model === 'oz-lon') {
         return new Response(JSON.stringify({
           model: 'gemini/gemini-3.6-flash',
@@ -361,9 +363,11 @@ try {
 
       let ollamaCalls = 0;
       let saw429 = false;
+      const ollamaReqBodies = [];
       const mockOllamaFetch = async (url, init) => {
         ollamaCalls += 1;
         const body = JSON.parse(init.body);
+        ollamaReqBodies.push({ url, body });
         if (url.startsWith('http://127.0.0.1:11439/api/chat')) {
           if (!saw429) {
             saw429 = true;
@@ -375,6 +379,7 @@ try {
           return new Response(JSON.stringify({
             model: 'gemma4:31b',
             message: {
+              thinking: 'Suy luận chọn điều khoản và dựng JSON.',
               content: JSON.stringify({
                 loai_de_xuat: 'HO_SO_WIKI_MOI',
                 tom_tat_de_xuat: 'Quy định người khai hải quan thực hiện khai điện tử trước khi hàng đến cửa khẩu nhập.',
@@ -435,6 +440,14 @@ try {
         && tdOl.van_ban_mo_coi.da_co_dream_pha_2 === 1
         && tdOl.van_ban_mo_coi.con_lai_pha_2 === 0,
         JSON.stringify({ rOl1, rOl2, validIds, tdOl: tdOl.van_ban_mo_coi }));
+
+      check('14b. Request Ollama /api/chat (gemma4:31b & qwen3.5:9b) bắt buộc truyền format: json và options.num_predict >= 4096 (không ảnh hưởng OpenAI)',
+        ollamaReqBodies.length >= 2
+        && ollamaReqBodies.every((req) => req.url.endsWith('/api/chat') && req.body.format === 'json' && req.body.options?.num_predict >= 4096)
+        && openaiReqBodies.length >= 2
+        && openaiReqBodies.every((b) => b.format === undefined && b.options === undefined)
+        && openaiReqBodies.some((b) => b.model === 'oz-lon' && b.max_tokens === 2048),
+        JSON.stringify({ ollamaReqBodies: ollamaReqBodies.map((r) => ({ url: r.url, format: r.body.format, options: r.body.options })), openaiReqBodies: openaiReqBodies.map((b) => ({ model: b.model, max_tokens: b.max_tokens, format: b.format })) }));
     } finally {
       rmSync(tmpOl, { recursive: true, force: true });
     }
