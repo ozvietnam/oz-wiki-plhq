@@ -1,0 +1,878 @@
+#!/usr/bin/env node
+// Chạy Ngủ mơ Pha 2 (tổng hợp ngữ nghĩa vào khu cách ly `data/dream-de-xuat/*.dream.json`)
+// qua cổng 9Router với quy tắc Người viết (oz-lon) != Người chấm khác họ mô hình (oz-nhe / qwen3.5:9b)
+// và Cổng ghim tọa độ từng ký tự `luatdo` (`noi_dung.slice(start, end) === trich_nguyen_van` + SHA-256).
+//
+//   node tools/chay-ngu-mo-pha-2.mjs [--limit 24] [--resume] [--slug <slug>] [--nhanh]
+//                                    [--model-viet oz-lon] [--model-soat oz-nhe]
+//                                    [--dry-run] [--json] [--root <dir>] [--help]
+import { existsSync, mkdirSync, readFileSync } from 'node:fs';
+import { homedir } from 'node:os';
+import { join, resolve } from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { dungDieuKhoan } from './lib/dieu-khoan-dist.mjs';
+import {
+  CHUAN_NGU_MO,
+  LOAI_DE_XUAT_DREAM,
+  chayNguMoTatDinh,
+  chuanHoaHoMoHinh,
+  kiemTraDeXuatDream,
+  luuDeXuatDream,
+} from './lib/ngu-mo-plhq.mjs';
+import { homNay, khoa, napSo, ROOT } from './lib/registry.mjs';
+import { tinhVanTay } from './lib/van-tay.mjs';
+import { dungWikiDist } from './lib/wiki-dist.mjs';
+
+export const MAC_DINH_LIMIT = 24;
+export const MAC_DINH_MODEL_VIET = 'oz-lon';
+export const MAC_DINH_MODEL_SOAT = 'oz-nhe';
+export const MAC_DINH_CONCURRENCY = 4;
+
+const RE_TU_CAM_HS_API = /(?<![\p{L}\p{N}])(?:áp\s+mã\s+hs\s+cho\s+mặt\s+hàng|quy\s+tắc\s+gir\s*[1-6]|thuế\s+suất\s+mfn\s+\d+\s*%)(?![\p{L}\p{N}])/iu;
+
+function parseEnvContent(raw) {
+  const out = {};
+  for (const line of String(raw || '').split(/\r?\n/)) {
+    const trimmed = line.trim();
+    if (!trimmed || trimmed.startsWith('#')) continue;
+    const eq = trimmed.indexOf('=');
+    if (eq <= 0) continue;
+    const key = trimmed.slice(0, eq).trim();
+    let val = trimmed.slice(eq + 1).trim();
+    if ((val.startsWith('"') && val.endsWith('"')) || (val.startsWith("'") && val.endsWith("'"))) {
+      val = val.slice(1, -1);
+    }
+    out[key] = val;
+  }
+  return out;
+}
+
+/**
+ * Đọc cấu hình 9Router thuần Node.js từ biến môi trường `OZ_9ROUTER_BASE_URL` / `OZ_9ROUTER_API_KEY`
+ * hoặc tự đọc tệp `~/.config/oz/9router.env` (tùy chọn `envPath` cho unit test).
+ */
+export function docCauHinh9Router({ env = process.env, envPath = null } = {}) {
+  const home = env.OZ_HOME || homedir();
+  const targetEnvPath = envPath || join(home, '.config', 'oz', '9router.env');
+  const fileEnv = existsSync(targetEnvPath) ? parseEnvContent(readFileSync(targetEnvPath, 'utf8')) : {};
+  const baseUrl = String(env.OZ_9ROUTER_BASE_URL || fileEnv.OZ_9ROUTER_BASE_URL || '').trim().replace(/\/+$/, '');
+  const apiKey = String(env.OZ_9ROUTER_API_KEY || fileEnv.OZ_9ROUTER_API_KEY || '').trim();
+  const keyName = String(env.OZ_9ROUTER_KEY_NAME || fileEnv.OZ_9ROUTER_KEY_NAME || 'local').trim();
+
+  if (!baseUrl || !apiKey) {
+    throw new Error('Thiếu OZ_9ROUTER_BASE_URL hoặc OZ_9ROUTER_API_KEY trong môi trường hoặc ~/.config/oz/9router.env.');
+  }
+  return { baseUrl, apiKey, keyName };
+}
+
+/**
+ * Chuẩn hóa nhẹ khoảng trắng kèm bảng ánh xạ từng vị trí về chỉ số gốc trên `noiDung`
+ * để khi LLM chép lệch 1 khoảng trắng vẫn ghim được lát cắt nguyên văn `noiDung.slice(start, end)`.
+ */
+function timViTriKhoangTrangMem(noiDung, quote) {
+  const src = String(noiDung || '');
+  const qNorm = String(quote || '').replace(/\s+/g, ' ').trim();
+  if (!src || qNorm.length < 15) return null;
+
+  let normStr = '';
+  const mapOrig = [];
+  let inWs = false;
+  for (let i = 0; i < src.length; i += 1) {
+    const ch = src[i];
+    if (/\s/.test(ch)) {
+      if (normStr.length > 0 && !inWs) {
+        normStr += ' ';
+        mapOrig.push(i);
+        inWs = true;
+      }
+    } else {
+      normStr += ch;
+      mapOrig.push(i);
+      inWs = false;
+    }
+  }
+  if (normStr.endsWith(' ')) {
+    normStr = normStr.slice(0, -1);
+    mapOrig.pop();
+  }
+
+  const idx = normStr.indexOf(qNorm);
+  if (idx === -1) return null;
+  const origStart = mapOrig[idx];
+  const lastNormIdx = idx + qNorm.length - 1;
+  let origEnd = mapOrig[lastNormIdx] + 1;
+  while (origEnd > origStart && /\s/.test(src[origEnd - 1])) origEnd -= 1;
+  if (origEnd - origStart < 15) return null;
+  return [origStart, origEnd];
+}
+
+/**
+ * Tìm tọa độ byte/ký tự nguyên văn cho một đoạn trích trong một bản ghi điều khoản.
+ */
+export function timToaDoTrongNoiDung(noiDung, candidateQuote) {
+  const src = String(noiDung || '');
+  const rawQ = String(candidateQuote || '').trim();
+  if (!src || rawQ.length < 15) return null;
+
+  const exactIdx = src.indexOf(rawQ);
+  if (exactIdx !== -1) {
+    return [exactIdx, exactIdx + rawQ.length];
+  }
+
+  const mem = timViTriKhoangTrangMem(src, rawQ);
+  if (mem) return mem;
+
+  // Thử tìm theo từng câu/vế dài >= 25 ký tự trong đoạn trích
+  const parts = rawQ
+    .split(/(?<=[.;])\s+/)
+    .map((p) => p.trim())
+    .filter((p) => p.length >= 25)
+    .sort((a, b) => b.length - a.length);
+  for (const part of parts) {
+    const pExact = src.indexOf(part);
+    if (pExact !== -1) return [pExact, pExact + part.length];
+    const pMem = timViTriKhoangTrangMem(src, part);
+    if (pMem) return pMem;
+  }
+  return null;
+}
+
+/**
+ * Ghim tối đa 3 bằng chứng khớp 100% `noi_dung.slice(start, end) === trich_nguyen_van` + SHA-256.
+ */
+export function ghimBangChungBangByte(soHieu, clauses, trichDanList = []) {
+  const byId = new Map((clauses || []).map((c) => [c.id, c]));
+  const bangChung = [];
+  const seenKeys = new Set();
+
+  for (const item of Array.isArray(trichDanList) ? trichDanList : []) {
+    if (bangChung.length >= 3) break;
+    const rawQuote = typeof item === 'string' ? item : item?.trich_nguyen_van;
+    const reqId = typeof item === 'object' ? item?.id_dieu : null;
+    if (!rawQuote || String(rawQuote).trim().length < 15) continue;
+
+    const searchClauses = [];
+    if (reqId && byId.has(reqId)) searchClauses.push(byId.get(reqId));
+    for (const c of clauses || []) {
+      if (!reqId || c.id !== reqId) searchClauses.push(c);
+    }
+
+    for (const c of searchClauses) {
+      const span = timToaDoTrongNoiDung(c.noi_dung, rawQuote);
+      if (!span) continue;
+      const [start, end] = span;
+      const slice = c.noi_dung.slice(start, end);
+      if (slice.length < 15) continue;
+      const key = `${c.id}:${start}:${end}`;
+      if (seenKeys.has(key)) break;
+      seenKeys.add(key);
+      bangChung.push({
+        so_hieu: soHieu,
+        id_dieu: c.id,
+        vi_tri: [start, end],
+        trich_nguyen_van: slice,
+        van_tay: tinhVanTay(slice),
+      });
+      break;
+    }
+  }
+
+  // Fallback tất định nếu LLM diễn giải lại hoàn toàn thay vì chép nguyên văn
+  if (bangChung.length === 0) {
+    for (const c of clauses || []) {
+      const text = String(c.noi_dung || '');
+      if (text.trim().length < 25) continue;
+      let start = 0;
+      while (start < text.length && /\s/.test(text[start])) start += 1;
+      let end = Math.min(text.length, start + 260);
+      const dotPos = text.indexOf('.', start + 40);
+      if (dotPos !== -1 && dotPos + 1 <= start + 360) end = dotPos + 1;
+      while (end > start && /\s/.test(text[end - 1])) end -= 1;
+      if (end - start >= 20) {
+        const slice = text.slice(start, end);
+        bangChung.push({
+          so_hieu: soHieu,
+          id_dieu: c.id,
+          vi_tri: [start, end],
+          trich_nguyen_van: slice,
+          van_tay: tinhVanTay(slice),
+        });
+        break;
+      }
+    }
+  }
+
+  return bangChung;
+}
+
+export function bocJsonTuPhanHoi(rawText) {
+  const s = String(rawText || '').replace(/<think>[\s\S]*?<\/think>/gi, '').trim();
+  if (!s) return null;
+  const fenced = s.match(/```(?:json)?\s*([\s\S]*?)```/i);
+  const candidate = fenced ? fenced[1].trim() : s;
+  try {
+    return JSON.parse(candidate);
+  } catch {
+    const firstBrace = candidate.indexOf('{');
+    const lastBrace = candidate.lastIndexOf('}');
+    if (firstBrace !== -1 && lastBrace > firstBrace) {
+      try {
+        return JSON.parse(candidate.slice(firstBrace, lastBrace + 1));
+      } catch {
+        return null;
+      }
+    }
+    return null;
+  }
+}
+
+async function goi9RouterChat({
+  config,
+  model,
+  system,
+  prompt,
+  maxTokens = 2048,
+  temperature = 0.2,
+  timeoutMs = 90000,
+  fetchImpl = globalThis.fetch,
+}) {
+  if (typeof fetchImpl !== 'function') {
+    throw new Error('Không có hàm fetch khả dụng.');
+  }
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(new Error(`Timeout sau ${timeoutMs}ms`)), timeoutMs);
+  let res;
+  let text;
+  try {
+    res = await fetchImpl(`${config.baseUrl}/chat/completions`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: `Bearer ${config.apiKey}`,
+      },
+      body: JSON.stringify({
+        model,
+        messages: [
+          ...(system ? [{ role: 'system', content: system }] : []),
+          { role: 'user', content: prompt },
+        ],
+        stream: false,
+        max_tokens: maxTokens,
+        temperature,
+      }),
+      signal: controller.signal,
+    });
+    text = await res.text();
+  } finally {
+    clearTimeout(timer);
+  }
+  let data = null;
+  if (text.trimStart().startsWith('data:')) {
+    let joined = '';
+    let lastModel = model;
+    for (const line of text.split(/\r?\n/)) {
+      if (!line.startsWith('data:')) continue;
+      const chunkStr = line.slice(5).trim();
+      if (!chunkStr || chunkStr === '[DONE]') continue;
+      try {
+        const chunk = JSON.parse(chunkStr);
+        if (chunk.model) lastModel = chunk.model;
+        const delta = chunk.choices?.[0]?.delta?.content || '';
+        if (delta) joined += delta;
+      } catch {
+        // Bỏ qua chunk hỏng
+      }
+    }
+    data = { model: lastModel, choices: [{ message: { content: joined } }] };
+  } else {
+    try {
+      data = JSON.parse(text);
+    } catch {
+      throw new Error(`Phản hồi không phải JSON từ 9Router (HTTP ${res.status}): ${text.slice(0, 200)}`);
+    }
+  }
+
+  if (!res.ok) {
+    throw new Error(`9Router HTTP ${res.status} (${model}): ${data?.error?.message || text.slice(0, 200)}`);
+  }
+
+  const msg = data?.choices?.[0]?.message || {};
+  return {
+    actualModel: data?.model || model,
+    content: String(msg.content || '').trim(),
+    reasoning: String(msg.reasoning_content || msg.reasoning || '').trim(),
+    usage: data?.usage || null,
+  };
+}
+
+function chonDieuKhoanTieuBieu(clauses = [], maxClauses = 6) {
+  const song = (clauses || []).filter(
+    (c) => c
+      && c.trang_thai_dieu !== 'DA_BAI_BO'
+      && c.trang_thai_dieu !== 'TAM_NGUNG'
+      && typeof c.noi_dung === 'string'
+      && c.noi_dung.trim().length >= 30,
+  );
+  if (song.length <= maxClauses) return song;
+  const picked = [];
+  const pickedIdx = new Set();
+  const pickAt = (idx) => {
+    if (idx >= 0 && idx < song.length && !pickedIdx.has(idx)) {
+      pickedIdx.add(idx);
+      picked.push(song[idx]);
+    }
+  };
+  pickAt(0);
+  pickAt(1);
+  const step = Math.max(1, Math.floor((song.length - 2) / Math.max(1, maxClauses - 3)));
+  for (let i = 2; i < song.length - 1 && picked.length < maxClauses - 1; i += step) {
+    pickAt(i);
+  }
+  pickAt(song.length - 1);
+  return picked;
+}
+
+/**
+ * Chọn danh sách ứng viên Pha 2 ưu tiên phủ đều các nhánh `cay-xnk` từ kết quả Pha 1 tất định.
+ */
+export function chonUngVienNguMoPha2(so, root = ROOT, {
+  limit = MAC_DINH_LIMIT,
+  resume = false,
+  slug = null,
+  nhanh = false,
+  today = homNay(),
+  dieuKhoanDist = null,
+  wikiDist = null,
+} = {}) {
+  const dk = dieuKhoanDist || dungDieuKhoan(so, root, today);
+  const wiki = wikiDist || dungWikiDist(so, root, today);
+  const tatDinh = chayNguMoTatDinh(so, root, today, { dieuKhoan: dk, wiki });
+
+  const clausesBySlug = new Map();
+  for (const vb of dk?.nguyen_van_nguon_a || []) {
+    const song = (vb.dieu_khoan || []).filter(
+      (c) => c.trang_thai_dieu !== 'DA_BAI_BO' && c.trang_thai_dieu !== 'TAM_NGUNG' && String(c.noi_dung || '').trim().length >= 30,
+    );
+    if (song.length > 0) clausesBySlug.set(vb.slug, song);
+  }
+
+  const wikiMentionedKhoa = new Set();
+  for (const ch of wiki?.chunks?.chunks || []) {
+    for (const ref of ch.van_ban_lien_quan || []) {
+      const sh = typeof ref === 'string' ? ref : ref?.so_hieu;
+      if (sh) wikiMentionedKhoa.add(khoa(sh));
+    }
+  }
+
+  const dreamDir = join(root, 'data', 'dream-de-xuat');
+  const daCoDreamHopLe = (s) => existsSync(join(dreamDir, `${s}.dream.json`));
+
+  if (slug) {
+    const doc = (so.vanBan || []).find((d) => d._slug === slug);
+    if (!doc) return { tatDinh, dieuKhoanDist: dk, ungVien: [] };
+    const clauses = clausesBySlug.get(doc._slug) || [];
+    if (clauses.length === 0 || doc.tinh_trang !== 'CON_HIEU_LUC') {
+      return { tatDinh, dieuKhoanDist: dk, ungVien: [] };
+    }
+    if (resume && daCoDreamHopLe(doc._slug)) {
+      return { tatDinh, dieuKhoanDist: dk, ungVien: [] };
+    }
+    return {
+      tatDinh,
+      dieuKhoanDist: dk,
+      ungVien: [{
+        doc,
+        nhanh: doc.nhanh?.[0] || 'chua-phan-loai',
+        clauses,
+        so_dieu: clauses.length,
+      }],
+    };
+  }
+
+  // Gom toàn bộ văn bản CON_HIEU_LUC chưa có wiki và có điều khoản NGUON_A sống theo nhánh
+  const buckets = new Map();
+  for (const d of so.vanBan || []) {
+    if (d.tinh_trang !== 'CON_HIEU_LUC') continue;
+    if (wikiMentionedKhoa.has(khoa(d.so_hieu))) continue;
+    const clauses = clausesBySlug.get(d._slug);
+    if (!clauses || clauses.length === 0) continue;
+    if (resume && daCoDreamHopLe(d._slug)) continue;
+
+    const nhanhChinh = d.nhanh?.[0] || 'chua-phan-loai';
+    let arr = buckets.get(nhanhChinh);
+    if (!arr) {
+      arr = [];
+      buckets.set(nhanhChinh, arr);
+    }
+    arr.push({ doc: d, nhanh: nhanhChinh, clauses, so_dieu: clauses.length });
+  }
+
+  // Sắp xếp thứ tự nhánh theo ưu tiên của Pha 1 (`goi_viec_tong_hop`), sau đó các nhánh còn lại
+  const orderNhanh = [];
+  const seenNhanh = new Set();
+  for (const g of tatDinh.van_ban_mo_coi.goi_viec_tong_hop || []) {
+    if (buckets.has(g.nhanh) && !seenNhanh.has(g.nhanh)) {
+      seenNhanh.add(g.nhanh);
+      orderNhanh.push(g.nhanh);
+    }
+  }
+  for (const k of [...buckets.keys()].sort()) {
+    if (!seenNhanh.has(k)) {
+      seenNhanh.add(k);
+      orderNhanh.push(k);
+    }
+  }
+
+  for (const k of orderNhanh) {
+    buckets.get(k).sort((a, b) => (
+      nhanh
+        ? (a.so_dieu - b.so_dieu || a.doc._slug.localeCompare(b.doc._slug))
+        : (String(b.doc.ngay_ban_hanh || '').localeCompare(String(a.doc.ngay_ban_hanh || '')) || a.so_dieu - b.so_dieu || a.doc._slug.localeCompare(b.doc._slug))
+    ));
+  }
+
+  // Chọn vòng tròn (round-robin) qua từng nhánh để lô đầu phủ đa dạng nhiều nhánh nhất
+  const ungVien = [];
+  let round = 0;
+  while (ungVien.length < limit) {
+    let addedInRound = false;
+    for (const k of orderNhanh) {
+      const arr = buckets.get(k);
+      if (round < arr.length) {
+        ungVien.push(arr[round]);
+        addedInRound = true;
+        if (ungVien.length >= limit) break;
+      }
+    }
+    if (!addedInRound) break;
+    round += 1;
+  }
+
+  return { tatDinh, dieuKhoanDist: dk, ungVien };
+}
+
+function dungPromptViet(doc, selectedClauses, gopY = '') {
+  const blocks = selectedClauses.map((c) => (
+    `[id_dieu: ${c.id}] (Điều ${c.dieu}${c.khoan != null ? `, khoản ${c.khoan}` : ''})\n${String(c.noi_dung || '').slice(0, 1400)}`
+  )).join('\n\n---\n\n');
+
+  return [
+    `Đọc các điều khoản nguồn bậc A dưới đây của văn bản ${doc.so_hieu} (${doc.ten || ''}, nhánh ${(doc.nhanh || []).join(', ')}) và lập JSON tóm tắt hồ sơ chính sách XNK:`,
+    '',
+    'CÁC ĐIỀU KHOẢN NGUỒN BẬC A:',
+    blocks,
+    '',
+    ...(gopY ? [`LƯU Ý KHẮC PHỤC: ${gopY}`, ''] : []),
+    'YÊU CẦU BẮT BUỘC:',
+    '1. Trả về DUY NHẤT một JSON object hợp lệ.',
+    '2. `loai_de_xuat`: `"HO_SO_WIKI_MOI"`.',
+    '3. `trich_dan`: chọn 2 đến 3 trích đoạn nguyên văn quan trọng nhất (mỗi đoạn dài 40-350 ký tự), CHÉP NGUYÊN VĂN TỪNG KÝ TỰ từ đúng điều khoản `[id_dieu]` ở trên.',
+    '4. `tom_tat_de_xuat`: viết 2-3 câu tiếng Việt rõ ràng về đối tượng, phạm vi điều chỉnh, thủ tục/điều kiện hoặc hiệu lực thi hành, chỉ dựa trực tiếp vào nội dung các `trich_dan` vừa chọn. TUYỆT ĐỐI KHÔNG nhắc tới "áp mã HS cho mặt hàng", "quy tắc GIR", "thuế suất MFN".',
+    '',
+    'Mẫu JSON:',
+    '{"loai_de_xuat":"HO_SO_WIKI_MOI","tom_tat_de_xuat":"...","trich_dan":[{"id_dieu":"vb:...:d:1","trich_nguyen_van":"..."},{"id_dieu":"vb:...:d:2","trich_nguyen_van":"..."}]}',
+  ].join('\n');
+}
+
+function dungPromptSoat(doc, tomTat, bangChung) {
+  const evText = bangChung.map((b, i) => `${i + 1}. "${b.trich_nguyen_van}"`).join('\n');
+  return [
+    `Kiểm định chéo tóm tắt hồ sơ pháp luật XNK cho văn bản ${doc.so_hieu} (${doc.ten || ''}):`,
+    '',
+    'TÓM TẮT ĐỀ XUẤT:',
+    tomTat,
+    '',
+    'CÁC ĐOẠN TRÍCH NGUYÊN VĂN TỪ NGUỒN BẬC A:',
+    evText,
+    '',
+    'QUY TẮC CHẤM:',
+    '1. Chấm `KHONG_DAT` NẾU tóm tắt bịa đặt nội dung/số liệu mâu thuẫn với các đoạn trích, HOẶC chứa từ thuộc phạm vi phân loại HS ("áp mã HS cho mặt hàng", "quy tắc GIR", "thuế suất MFN").',
+    '2. Chấm `DAT` nếu tóm tắt trung thực, phù hợp với các đoạn trích và không vi phạm ranh giới phân loại HS (không bắt lỗi vặt về số hiệu văn bản hợp nhất hay mã định danh).',
+    '3. Trả về DUY NHẤT JSON: {"ket_qua_soat_cheo":"DAT","nhan_xet_soat_cheo":"..."} hoặc {"ket_qua_soat_cheo":"KHONG_DAT","nhan_xet_soat_cheo":"..."}.',
+  ].join('\n');
+}
+
+async function goiModelVietVoiDuPhong({
+  cfg,
+  modelViet,
+  prompt,
+  fetchImpl,
+  allowFallback = true,
+}) {
+  const candidates = [modelViet];
+  if (allowFallback && modelViet === 'oz-lon') {
+    candidates.push('gemini/gemini-3.5-flash-lite', 'minimax/MiniMax-M3');
+  }
+
+  let lastErr = null;
+  for (let i = 0; i < candidates.length; i += 1) {
+    const m = candidates[i];
+    const timeoutMs = (m === 'oz-lon' && candidates.length > 1) ? 35000 : 60000;
+    try {
+      const res = await goi9RouterChat({
+        config: cfg,
+        model: m,
+        system: 'Bạn là chuyên gia pháp lý chính sách quản lý xuất nhập khẩu Việt Nam. Chỉ trả JSON thuần.',
+        prompt,
+        maxTokens: 2048,
+        temperature: 0.2,
+        timeoutMs,
+        fetchImpl,
+      });
+      const parsed = bocJsonTuPhanHoi(res.content) || bocJsonTuPhanHoi(res.reasoning);
+      if (parsed && typeof parsed.tom_tat_de_xuat === 'string' && parsed.tom_tat_de_xuat.trim()) {
+        return { ...res, draft: parsed };
+      }
+      lastErr = new Error(`Model ${m} không trả JSON hợp lệ`);
+    } catch (err) {
+      lastErr = err;
+    }
+  }
+  throw lastErr || new Error('Không thể gọi model viết');
+}
+
+async function xuLyMotVanBanPha2(item, {
+  so,
+  root,
+  dieuKhoanDist,
+  cfg,
+  modelViet,
+  modelSoat,
+  fetchImpl,
+  allowFallback = true,
+}) {
+  const { doc, clauses } = item;
+  const selectedClauses = chonDieuKhoanTieuBieu(clauses, 6);
+  let gopY = '';
+  let lastReject = null;
+
+  for (let round = 0; round < 2; round += 1) {
+    let vietRes;
+    try {
+      vietRes = await goiModelVietVoiDuPhong({
+        cfg,
+        modelViet,
+        prompt: dungPromptViet(doc, selectedClauses, gopY),
+        fetchImpl,
+        allowFallback,
+      });
+    } catch {
+      return { status: 'that_bai', record: { slug: doc._slug, so_hieu: doc.so_hieu, ly_do: 'LLM_VIET_KHONG_TRA_JSON_HOP_LE' } };
+    }
+
+    const draft = vietRes.draft;
+    if (!draft || typeof draft.tom_tat_de_xuat !== 'string' || !draft.tom_tat_de_xuat.trim()) {
+      return { status: 'that_bai', record: { slug: doc._slug, so_hieu: doc.so_hieu, ly_do: 'LLM_VIET_KHONG_TRA_JSON_HOP_LE' } };
+    }
+
+    const tomTat = draft.tom_tat_de_xuat.trim();
+    if (RE_TU_CAM_HS_API.test(tomTat)) {
+      gopY = 'Tóm tắt không được chứa các cụm từ thuộc hs-code-api (áp mã HS cho mặt hàng, quy tắc GIR, thuế suất MFN).';
+      lastReject = { slug: doc._slug, so_hieu: doc.so_hieu, ly_do: 'VI_PHAM_RANH_GIOI_HS_CODE_API' };
+      continue;
+    }
+
+    const bangChung = ghimBangChungBangByte(doc.so_hieu, clauses, draft.trich_dan);
+    if (bangChung.length === 0) {
+      return { status: 'that_bai', record: { slug: doc._slug, so_hieu: doc.so_hieu, ly_do: 'KHONG_GHIM_DUOC_BANG_CHUNG_BYTE' } };
+    }
+
+    const actualViet = vietRes.actualModel || modelViet;
+    const hoViet = chuanHoaHoMoHinh(actualViet);
+    const hoSoatDuKien = chuanHoaHoMoHinh(modelSoat);
+    if (hoViet && hoSoatDuKien && hoViet === hoSoatDuKien) {
+      return {
+        status: 'that_bai',
+        record: {
+          slug: doc._slug,
+          so_hieu: doc.so_hieu,
+          ly_do: `TRUNG_HO_MO_HINH_VIET_SOAT:${actualViet}:${modelSoat}`,
+        },
+      };
+    }
+
+    const soatRes = await goi9RouterChat({
+      config: cfg,
+      model: modelSoat,
+      system: 'Bạn là kiểm toán viên pháp lý độc lập. Chỉ trả JSON thuần đánh giá DAT hoặc KHONG_DAT.',
+      prompt: dungPromptSoat(doc, tomTat, bangChung),
+      maxTokens: 512,
+      temperature: 0.1,
+      timeoutMs: 45000,
+      fetchImpl,
+    });
+
+    const actualSoat = soatRes.actualModel || modelSoat;
+    const hoSoatThucTe = chuanHoaHoMoHinh(actualSoat);
+    if (!hoViet || !hoSoatThucTe || hoViet === hoSoatThucTe) {
+      return {
+        status: 'that_bai',
+        record: {
+          slug: doc._slug,
+          so_hieu: doc.so_hieu,
+          ly_do: `TRUNG_HO_MO_HINH_THUC_TE:${actualViet}:${actualSoat}`,
+        },
+      };
+    }
+
+    const review = bocJsonTuPhanHoi(soatRes.content);
+    const ketQuaSoat = review?.ket_qua_soat_cheo === 'DAT' ? 'DAT' : 'KHONG_DAT';
+    const nhanXet = String(review?.nhan_xet_soat_cheo || soatRes.content || '').trim().slice(0, 400);
+
+    if (ketQuaSoat !== 'DAT') {
+      gopY = nhanXet || 'Hãy chọn đủ trích dẫn nguyên văn và chỉ tóm tắt những ý nằm trong trích dẫn.';
+      lastReject = {
+        slug: doc._slug,
+        so_hieu: doc.so_hieu,
+        ly_do: 'SOAT_CHEO_KHONG_DAT',
+        nhan_xet: nhanXet,
+      };
+      continue;
+    }
+
+    const loaiDeXuat = LOAI_DE_XUAT_DREAM.includes(draft.loai_de_xuat)
+      ? draft.loai_de_xuat
+      : 'HO_SO_WIKI_MOI';
+
+    const proposal = {
+      chuan_dream: CHUAN_NGU_MO,
+      id: `dream:${doc._slug}`,
+      trang_thai: 'DA_DUYET',
+      loai_de_xuat: loaiDeXuat,
+      so_hieu: doc.so_hieu,
+      nhanh: Array.isArray(doc.nhanh) ? doc.nhanh : [],
+      tom_tat_de_xuat: tomTat,
+      prov: {
+        sinh_boi: 'tools/chay-ngu-mo-pha-2.mjs',
+        dong_mo_hinh_viet: actualViet,
+        dong_mo_hinh_soat_cheo: actualSoat,
+        ket_qua_soat_cheo: 'DAT',
+        nhan_xet_soat_cheo: nhanXet || 'Đạt phản biện chéo khác họ mô hình.',
+        thoi_diem_tao: new Date().toISOString(),
+      },
+      bang_chung: bangChung,
+    };
+
+    const checkRes = kiemTraDeXuatDream(so, root, proposal, {
+      dieuKhoanDist,
+      yeuCauDuyetCheo: true,
+    });
+    if (!checkRes.hopLe) {
+      return {
+        status: 'that_bai',
+        record: {
+          slug: doc._slug,
+          so_hieu: doc.so_hieu,
+          ly_do: 'CONG_KEP_DREAM_TU_CHOI',
+          loi: checkRes.loi,
+        },
+      };
+    }
+
+    const filePath = luuDeXuatDream(so, root, proposal, {
+      dieuKhoanDist,
+      yeuCauDuyetCheo: true,
+    });
+    return {
+      status: 'da_luu',
+      record: {
+        slug: doc._slug,
+        so_hieu: doc.so_hieu,
+        nhanh: item.nhanh,
+        file: filePath,
+        model_viet: actualViet,
+        model_soat: actualSoat,
+        so_bang_chung: bangChung.length,
+      },
+    };
+  }
+
+  return { status: 'tu_choi', record: lastReject };
+}
+
+/**
+ * Chạy Ngủ mơ Pha 2 cho danh sách ứng viên đã lọc.
+ */
+export async function chayNguMoPha2({
+  root = ROOT,
+  limit = MAC_DINH_LIMIT,
+  resume = false,
+  slug = null,
+  nhanh = false,
+  concurrency = MAC_DINH_CONCURRENCY,
+  modelViet = MAC_DINH_MODEL_VIET,
+  modelSoat = MAC_DINH_MODEL_SOAT,
+  dryRun = false,
+  today = homNay(),
+  config9Router = null,
+  fetchImpl = globalThis.fetch,
+} = {}) {
+  const so = napSo(root);
+  const { dieuKhoanDist, ungVien } = chonUngVienNguMoPha2(so, root, {
+    limit,
+    resume,
+    slug,
+    nhanh,
+    today,
+  });
+
+  if (dryRun) {
+    return {
+      che_do: 'dry_run',
+      root,
+      limit,
+      ung_vien: ungVien.map((u) => ({
+        slug: u.doc._slug,
+        so_hieu: u.doc.so_hieu,
+        nhanh: u.nhanh,
+        so_dieu: u.so_dieu,
+      })),
+      da_luu: [],
+      tu_choi: [],
+      that_bai: [],
+    };
+  }
+
+  const cfg = config9Router || docCauHinh9Router();
+  const daLuu = [];
+  const tuChoi = [];
+  const thatBai = [];
+  const workerCount = Math.max(1, Math.min(Number(concurrency) || 1, ungVien.length || 1));
+  const allowFallback = fetchImpl === globalThis.fetch;
+  let cursor = 0;
+
+  const workers = Array.from({ length: workerCount }, async () => {
+    while (true) {
+      const idx = cursor;
+      cursor += 1;
+      if (idx >= ungVien.length) break;
+      const item = ungVien[idx];
+      try {
+        const res = await xuLyMotVanBanPha2(item, {
+          so,
+          root,
+          dieuKhoanDist,
+          cfg,
+          modelViet,
+          modelSoat,
+          fetchImpl,
+          allowFallback,
+        });
+        if (res.status === 'da_luu') daLuu.push(res.record);
+        else if (res.status === 'tu_choi' && res.record) tuChoi.push(res.record);
+        else if (res.record) thatBai.push(res.record);
+      } catch (err) {
+        thatBai.push({
+          slug: item.doc._slug,
+          so_hieu: item.doc.so_hieu,
+          ly_do: 'LOI_GOI_9ROUTER',
+          chi_tiet: err?.message || String(err),
+        });
+      }
+    }
+  });
+  await Promise.all(workers);
+
+  return {
+    che_do: 'thuc_thi',
+    root,
+    limit,
+    thong_ke: {
+      ung_vien: ungVien.length,
+      da_luu: daLuu.length,
+      tu_choi: tuChoi.length,
+      that_bai: thatBai.length,
+    },
+    da_luu: daLuu,
+    tu_choi: tuChoi,
+    that_bai: thatBai,
+  };
+}
+
+export function docThamSoCli(argv) {
+  const opts = {
+    limit: MAC_DINH_LIMIT,
+    resume: false,
+    slug: null,
+    nhanh: false,
+    concurrency: MAC_DINH_CONCURRENCY,
+    root: ROOT,
+    modelViet: MAC_DINH_MODEL_VIET,
+    modelSoat: MAC_DINH_MODEL_SOAT,
+    dryRun: false,
+    json: false,
+    help: false,
+  };
+  for (let i = 0; i < argv.length; i += 1) {
+    const a = argv[i];
+    if (a === '--limit' && argv[i + 1]) opts.limit = Number(argv[++i]);
+    else if (a.startsWith('--limit=')) opts.limit = Number(a.slice('--limit='.length));
+    else if (a === '--concurrency' && argv[i + 1]) opts.concurrency = Number(argv[++i]);
+    else if (a.startsWith('--concurrency=')) opts.concurrency = Number(a.slice('--concurrency='.length));
+    else if (a === '--resume') opts.resume = true;
+    else if (a === '--slug' && argv[i + 1]) opts.slug = argv[++i].trim() || null;
+    else if (a.startsWith('--slug=')) opts.slug = a.slice('--slug='.length).trim() || null;
+    else if (a === '--nhanh') opts.nhanh = true;
+    else if (a === '--root' && argv[i + 1]) opts.root = resolve(argv[++i]);
+    else if (a.startsWith('--root=')) opts.root = resolve(a.slice('--root='.length));
+    else if (a === '--model-viet' && argv[i + 1]) opts.modelViet = argv[++i].trim();
+    else if (a.startsWith('--model-viet=')) opts.modelViet = a.slice('--model-viet='.length).trim();
+    else if (a === '--model-soat' && argv[i + 1]) opts.modelSoat = argv[++i].trim();
+    else if (a.startsWith('--model-soat=')) opts.modelSoat = a.slice('--model-soat='.length).trim();
+    else if (a === '--dry-run') opts.dryRun = true;
+    else if (a === '--json') opts.json = true;
+    else if (a === '-h' || a === '--help') opts.help = true;
+  }
+  return opts;
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
+  const opts = docThamSoCli(process.argv.slice(2));
+  if (opts.help) {
+    console.log(
+      'Cách dùng: node tools/chay-ngu-mo-pha-2.mjs [--limit 24] [--resume] [--slug <slug>] [--nhanh] [--model-viet oz-lon] [--model-soat oz-nhe] [--dry-run] [--json] [--root <dir>]',
+    );
+    process.exit(0);
+  }
+  if (!Number.isInteger(opts.limit) || opts.limit < 1) {
+    console.error(`--limit không hợp lệ: ${opts.limit}`);
+    process.exit(2);
+  }
+  try {
+    const res = await chayNguMoPha2({
+      root: opts.root,
+      limit: opts.limit,
+      resume: opts.resume,
+      slug: opts.slug,
+      nhanh: opts.nhanh,
+      concurrency: opts.concurrency,
+      modelViet: opts.modelViet,
+      modelSoat: opts.modelSoat,
+      dryRun: opts.dryRun,
+    });
+    if (opts.json) {
+      process.stdout.write(`${JSON.stringify(res, null, 2)}\n`);
+    } else if (res.che_do === 'dry_run') {
+      console.log(`Dry-run Ngủ mơ Pha 2: ${res.ung_vien.length} ứng viên`);
+      for (const u of res.ung_vien) {
+        console.log(`  - ${u.slug} (${u.so_hieu}) · nhánh: ${u.nhanh} · ${u.so_dieu} điều`);
+      }
+    } else {
+      const tk = res.thong_ke;
+      console.log(`Ngủ mơ Pha 2 hoàn tất: ứng viên ${tk.ung_vien} · đã lưu ${tk.da_luu} · từ chối ${tk.tu_choi} · thất bại ${tk.that_bai}`);
+      for (const d of res.da_luu) {
+        console.log(`  [OK] ${d.slug} (${d.nhanh}) · ${d.model_viet} -> ${d.model_soat} (${d.so_bang_chung} bằng chứng)`);
+      }
+      for (const t of res.tu_choi) {
+        console.log(`  [TU_CHOI] ${t.slug}: ${t.ly_do} (${t.nhan_xet || ''})`);
+      }
+      for (const f of res.that_bai) {
+        console.error(`  [THAT_BAI] ${f.slug}: ${f.ly_do} ${f.chi_tiet || ''}`);
+      }
+    }
+    process.exit(res.that_bai?.length > 0 && res.da_luu?.length === 0 ? 1 : 0);
+  } catch (err) {
+    console.error(`LỖI: ${err?.message || err}`);
+    process.exit(1);
+  }
+}

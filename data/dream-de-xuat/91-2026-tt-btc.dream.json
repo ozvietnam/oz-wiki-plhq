@@ -1,0 +1,42 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:91-2026-tt-btc",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "91/2026/TT-BTC",
+  "nhanh": [
+    "thue/luat-thue",
+    "hai-quan/thu-tuc"
+  ],
+  "tom_tat_de_xuat": "Văn bản quy định chi tiết về việc đăng ký sử dụng, định dạng, ủy nhiệm, xử lý hóa đơn điện tử và chứng từ điện tử; đồng thời xác định các tiêu chí cụ thể về chủ thể, tài chính, nhân sự và kỹ thuật đối với tổ chức cung cấp dịch vụ nhận, truyền, lưu trữ dữ liệu hóa đơn điện tử, chứng từ điện tử.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemini-3.5-flash-lite",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực phản ánh đầy đủ nội dung quy định về đăng ký sử dụng, định dạng, ủy nhiệm, xử lý hóa đơn điện tử và các tiêu chí đối với tổ chức cung cấp dịch vụ (chủ thể, hoạt động CNTT) được trích dẫn từ nguồn gốc.",
+    "thoi_diem_tao": "2026-12-16T15:29:33.744Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "91/2026/TT-BTC",
+      "id_dieu": "vb:91-2026-tt-btc:d:1:k:1",
+      "vi_tri": [
+        30,
+        304
+      ],
+      "trich_nguyen_van": "Quy định chỉ tiết khoản 4, khoản 7 Điều 26, khoản 3, khoản 5 Điều 27 Luật Quản lý thuế, bao gồm: a) Dang ký sử dụng hóa đơn điện tử; định dang hóa đơn điện tử; ủy nhiệm lập hóa đơn điện tử; xử lý hóa đơn điện tử đã lập; ký hiệu mẫu, ký hiệu và mẫu hóa đơn điện tử tham khảo;",
+      "van_tay": "b0c9b3ca943d67f4b3bcaa28e58b0d360a01f50aa967930b905b8052a6ba2e51"
+    },
+    {
+      "so_hieu": "91/2026/TT-BTC",
+      "id_dieu": "vb:91-2026-tt-btc:d:12:k:2",
+      "vi_tri": [
+        0,
+        246
+      ],
+      "trich_nguyen_van": "2. Tiêu chí đối với tổ chức cung cấp dịch vụ nhận, truyền, lưu trữ dữ liệu hóa đơn điện tử, chứng từ điện tử: a) Về chủ thê: a.1) Là tổ chức được thành lập theo pháp luật Việt Nam, có tối thiểu 05 năm hoạt động trong lĩnh vực công nghệ thông tin;",
+      "van_tay": "6bad0f0b93b301cc36b552b3bdebadc841d8ac28f8f6d365f720ad88bc20dbf4"
+    }
+  ]
+}

@@ -1,7 +1,8 @@
 // Kiểm thử đơn vị & tích hợp cho Chặng 4 — Quy trình "Dream Data" Ngủ mơ an toàn (`ngu-mo-plhq@1`).
-import { mkdtempSync, rmSync } from 'node:fs';
+import { mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import yaml from 'js-yaml';
 import { napSo, ROOT } from '../lib/registry.mjs';
 import { dungDieuKhoan } from '../lib/dieu-khoan-dist.mjs';
 import { tinhVanTay } from '../lib/van-tay.mjs';
@@ -12,6 +13,12 @@ import {
   luuDeXuatDream,
   kiemTraKhoDreamDeXuat,
 } from '../lib/ngu-mo-plhq.mjs';
+import {
+  chayNguMoPha2,
+  docCauHinh9Router,
+  ghimBangChungBangByte,
+  timToaDoTrongNoiDung,
+} from '../chay-ngu-mo-pha-2.mjs';
 
 let pass = 0;
 let fail = 0;
@@ -169,6 +176,162 @@ try {
     saved.endsWith('ho-so-mau-kiem-dinh.dream.json') && checkDir.soTep === 1 && checkDir.hopLe === true);
 } finally {
   rmSync(tmpRoot, { recursive: true, force: true });
+}
+
+// 7. Unit tests 100% offline cho tools/chay-ngu-mo-pha-2.mjs (mock fetchImpl + env tạm)
+{
+  const srcText = 'Điều 1. Phạm vi điều chỉnh.\nThông tư   này quy định\tchi tiết kiểm dịch động vật nhập khẩu vào Việt Nam.';
+  const span = timToaDoTrongNoiDung(srcText, 'Thông tư này quy định chi tiết kiểm dịch động vật nhập khẩu vào Việt Nam.');
+  const bc = ghimBangChungBangByte('99/2026/TT-BNNMT', [{ id: 'vb:99-2026-tt-bnnmt:d:1', noi_dung: srcText }], [
+    { id_dieu: 'vb:99-2026-tt-bnnmt:d:1', trich_nguyen_van: 'Thông tư này quy định chi tiết kiểm dịch động vật nhập khẩu vào Việt Nam.' },
+  ]);
+  check('9. ghimBangChungBangByte chuẩn hóa khoảng trắng để tìm nhưng chỉ lưu lát cắt nguyên văn khớp SHA-256',
+    Array.isArray(span)
+    && bc.length === 1
+    && srcText.slice(bc[0].vi_tri[0], bc[0].vi_tri[1]) === bc[0].trich_nguyen_van
+    && bc[0].trich_nguyen_van.includes('Thông tư   này')
+    && bc[0].van_tay === tinhVanTay(bc[0].trich_nguyen_van));
+
+  const tmpP2 = mkdtempSync(join(tmpdir(), 'dream-pha2-'));
+  try {
+    const envTmp = join(tmpP2, '9router.env');
+    writeFileSync(envTmp, 'OZ_9ROUTER_BASE_URL=http://mock-router.local/v1\nOZ_9ROUTER_API_KEY=mock-key-only\n', 'utf8');
+    const cfgLoaded = docCauHinh9Router({ env: {}, envPath: envTmp });
+    check('10. docCauHinh9Router đọc được cấu hình từ tệp env thuần Node.js',
+      cfgLoaded.baseUrl === 'http://mock-router.local/v1' && cfgLoaded.apiKey === 'mock-key-only');
+
+    mkdirSync(join(tmpP2, 'registry', 'van-ban'), { recursive: true });
+    mkdirSync(join(tmpP2, 'data', 'dieu-khoan-day-du'), { recursive: true });
+    writeFileSync(join(tmpP2, 'registry', 'cay-xnk.yaml'), '- id: kiem-tra-chuyen-nganh\n  ten: KTCN\n', 'utf8');
+    writeFileSync(join(tmpP2, 'registry', 'co-quan.yaml'), '- ky_hieu: BTC\n  ten: Bộ Tài chính\n  tinh_trang: HOAT_DONG\n', 'utf8');
+    writeFileSync(join(tmpP2, 'registry', 'nguon-uy-tin.yaml'), 'A:\n  - ten_mien: chinhphu.vn\n', 'utf8');
+    writeFileSync(join(tmpP2, 'registry', 'van-ban', '99-2026-tt-btc.yaml'), yaml.dump({
+      so_hieu: '99/2026/TT-BTC',
+      loai: 'THONG_TU',
+      ten: 'Thông tư quy định hồ sơ kiểm tra hải quan mẫu',
+      co_quan: 'BTC',
+      ngay_ban_hanh: '2026-05-01',
+      hieu_luc_tu: '2026-06-01',
+      tinh_trang: 'CON_HIEU_LUC',
+      nhanh: ['kiem-tra-chuyen-nganh'],
+      xac_minh: { muc: 'NGUON_A', hieu_luc_da_doi_chieu: true, ngay: '2026-06-01' },
+    }), 'utf8');
+    const clause1 = 'Điều 1. Phạm vi điều chỉnh. Thông tư này quy định thủ tục nộp hồ sơ kiểm tra chuyên ngành qua Cổng thông tin một cửa quốc gia.';
+    writeFileSync(join(tmpP2, 'data', 'dieu-khoan-day-du', '99-2026-tt-btc.dieu.jsonl'),
+      `${JSON.stringify({ dieu: 1, khoan: null, noi_dung: clause1, sha256_pdf: 'a'.repeat(64) })}\n`, 'utf8');
+
+    const mockFetchOk = async (_url, init) => {
+      const body = JSON.parse(init.body);
+      if (body.model === 'oz-lon') {
+        return new Response(JSON.stringify({
+          model: 'gemini/gemini-3.6-flash',
+          choices: [{
+            message: {
+              content: JSON.stringify({
+                loai_de_xuat: 'HO_SO_WIKI_MOI',
+                tom_tat_de_xuat: 'Thông tư 99/2026/TT-BTC quy định nộp hồ sơ kiểm tra chuyên ngành qua Cổng thông tin một cửa quốc gia.',
+                trich_dan: [{
+                  id_dieu: 'vb:99-2026-tt-btc:d:1',
+                  trich_nguyen_van: 'Thông tư này quy định thủ tục nộp hồ sơ kiểm tra chuyên ngành qua Cổng thông tin một cửa quốc gia.',
+                }],
+              }),
+            },
+          }],
+        }), { status: 200 });
+      }
+      return new Response(JSON.stringify({
+        model: 'gpu-5060/qwen3.5:9b',
+        choices: [{
+          message: {
+            content: JSON.stringify({
+              ket_qua_soat_cheo: 'DAT',
+              nhan_xet_soat_cheo: 'Khớp nội dung nguyên văn và đúng ranh giới chính sách quản lý.',
+            }),
+          },
+        }],
+      }), { status: 200 });
+    };
+
+    const resP2 = await chayNguMoPha2({
+      root: tmpP2,
+      limit: 5,
+      today: '2026-12-16',
+      config9Router: cfgLoaded,
+      fetchImpl: mockFetchOk,
+    });
+    const soTmp = napSo(tmpP2);
+    const ktKho = kiemTraKhoDreamDeXuat(soTmp, tmpP2, { yeuCauDuyetCheo: true });
+    const savedObj = JSON.parse(readFileSync(join(tmpP2, 'data', 'dream-de-xuat', '99-2026-tt-btc.dream.json'), 'utf8'));
+    check('11. chayNguMoPha2 chạy offline qua mock fetchImpl, lưu .dream.json vượt Cổng 1 + Cổng 2',
+      resP2.da_luu.length === 1
+      && resP2.that_bai.length === 0
+      && ktKho.soTep === 1
+      && ktKho.hopLe === true
+      && savedObj.trang_thai === 'DA_DUYET'
+      && savedObj.prov.ket_qua_soat_cheo === 'DAT',
+      JSON.stringify({ resP2, ktKho }));
+
+    const resResume = await chayNguMoPha2({
+      root: tmpP2,
+      limit: 5,
+      resume: true,
+      today: '2026-12-16',
+      config9Router: cfgLoaded,
+      fetchImpl: async () => { throw new Error('Không được gọi lại khi --resume'); },
+    });
+    check('12. chayNguMoPha2 --resume bỏ qua văn bản đã có tệp dream hợp lệ',
+      resResume.thong_ke.ung_vien === 0 && resResume.da_luu.length === 0);
+
+    // Kiểm tra chặn trùng họ mô hình & chặn từ cấm hs-code-api
+    const resSameFam = await chayNguMoPha2({
+      root: tmpP2,
+      slug: '99-2026-tt-btc',
+      today: '2026-12-16',
+      config9Router: cfgLoaded,
+      fetchImpl: async (_url, init) => {
+        const body = JSON.parse(init.body);
+        if (body.model === 'oz-lon') {
+          return new Response(JSON.stringify({
+            model: 'qwen3:8b',
+            choices: [{
+              message: {
+                content: JSON.stringify({
+                  loai_de_xuat: 'HO_SO_WIKI_MOI',
+                  tom_tat_de_xuat: 'Tóm tắt hợp lệ.',
+                  trich_dan: [{ id_dieu: 'vb:99-2026-tt-btc:d:1', trich_nguyen_van: clause1 }],
+                }),
+              },
+            }],
+          }), { status: 200 });
+        }
+        return new Response(JSON.stringify({ model: 'qwen3.5:9b', choices: [{ message: { content: '{}' } }] }), { status: 200 });
+      },
+    });
+    const resHsForbidden = await chayNguMoPha2({
+      root: tmpP2,
+      slug: '99-2026-tt-btc',
+      today: '2026-12-16',
+      config9Router: cfgLoaded,
+      fetchImpl: async () => new Response(JSON.stringify({
+        model: 'gemini/gemini-3.6-flash',
+        choices: [{
+          message: {
+            content: JSON.stringify({
+              loai_de_xuat: 'HO_SO_WIKI_MOI',
+              tom_tat_de_xuat: 'Đề xuất áp mã HS cho mặt hàng này theo quy tắc GIR 1.',
+              trich_dan: [{ id_dieu: 'vb:99-2026-tt-btc:d:1', trich_nguyen_van: clause1 }],
+            }),
+          },
+        }],
+      }), { status: 200 }),
+    });
+    check('13. chayNguMoPha2 chặn trùng họ mô hình và chặn vi phạm ranh giới hs-code-api',
+      resSameFam.that_bai.some((x) => x.ly_do.startsWith('TRUNG_HO_MO_HINH'))
+      && resHsForbidden.tu_choi.some((x) => x.ly_do === 'VI_PHAM_RANH_GIOI_HS_CODE_API'),
+      JSON.stringify({ resSameFam: resSameFam.that_bai, resHsForbidden: resHsForbidden.tu_choi }));
+  } finally {
+    rmSync(tmpP2, { recursive: true, force: true });
+  }
 }
 
 console.log(`\nKết quả test-ngu-mo-plhq: PASS=${pass}, FAIL=${fail}`);

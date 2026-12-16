@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:3334-qd-bct-2026",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "3334/QĐ-BCT",
+  "nhanh": [
+    "phong-ve-thuong-mai/chong-ban-pha-gia"
+  ],
+  "tom_tat_de_xuat": "Bộ Công Thương quyết định tiến hành điều tra áp dụng biện pháp chống bán phá giá đối với một số sản phẩm polyethylene terephthalate (PET) có xuất xứ từ Cộng hòa nhân dân Trung Hoa với mã vụ việc AD26. Toàn bộ trình tự và thủ tục điều tra được thực hiện tuân thủ theo các quy định pháp luật về phòng vệ thương mại của Việt Nam.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemini-3.5-flash-lite",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với nội dung Điều 1 và Điều 2 của văn bản gốc, không bịa đặt số liệu hay vi phạm quy tắc phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T15:28:40.202Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "3334/QĐ-BCT",
+      "id_dieu": "vb:3334-qd-bct-2026:d:1",
+      "vi_tri": [
+        0,
+        276
+      ],
+      "trich_nguyen_van": "Điều 1. Điều tra áp dụng biện pháp chống bán phá giá đối với một số sản phẩm polyethylene terephthalate (PET) có xuất xứ từ Cộng hòa nhân dân Trung Hoa được phân loại theo các mã HS 3907.61.00 (mã vụ việc: AD26) với nội dung chỉ tiết nêu tại Thông báo kèm theo Quyết định này.",
+      "van_tay": "7a434e90d563bc82edee16461a9a812953bdac78de5d659d687581a65fd1f124"
+    },
+    {
+      "so_hieu": "3334/QĐ-BCT",
+      "id_dieu": "vb:3334-qd-bct-2026:d:2",
+      "vi_tri": [
+        0,
+        105
+      ],
+      "trich_nguyen_van": "Điều 2. Trình tự, thủ tục điều tra thực hiện theo quy định pháp luật về phòng vệ thương mại của Việt Nam.",
+      "van_tay": "0686b052f14cb0c2d46b4face728fc432daf11db57f6d314f7c6f0b6821398c4"
+    }
+  ]
+}

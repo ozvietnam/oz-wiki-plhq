@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:21-vbhn-btc-2020",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "21/VBHN-BTC",
+  "nhanh": [
+    "hai-quan/tri-gia"
+  ],
+  "tom_tat_de_xuat": "Văn bản này quy định về trị giá hải quan đối với hàng hóa xuất khẩu, nhập khẩu, áp dụng cho các tổ chức, cá nhân xuất nhập khẩu và cơ quan, công chức hải quan. Người khai hải quan có trách nhiệm tự kê khai, tự xác định trị giá hải quan theo quy định pháp luật và chịu trách nhiệm trước pháp luật về tính chính xác, trung thực của nội dung kê khai.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemini-3.5-flash-lite",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về phạm vi điều chỉnh, đối tượng áp dụng và trách nhiệm kê khai; không chứa từ ngữ thuộc phạm vi phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T15:30:08.194Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "21/VBHN-BTC",
+      "id_dieu": "vb:21-vbhn-btc-2020:d:1",
+      "vi_tri": [
+        0,
+        301
+      ],
+      "trich_nguyen_van": "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng 1. Phạm vi điều chỉnh: Thông tư này quy định về trị giá hải quan đối với hàng hóa xuất khẩu, nhập khẩu. 2. Đối tượng áp dụng: Tổ chức, cá nhân xuất khẩu, nhập khẩu hàng hóa, cơ quan hải quan, công chức hải quan và các tổ chức, cá nhân khác có liên quan.",
+      "van_tay": "f8008f3bb975aed3832eef545f4e10aa3002c48c8cb9ad800359084b795f009e"
+    },
+    {
+      "so_hieu": "21/VBHN-BTC",
+      "id_dieu": "vb:21-vbhn-btc-2020:d:3",
+      "vi_tri": [
+        604,
+        731
+      ],
+      "trich_nguyen_van": "chịu trách nhiệm trước pháp luật về tính chính xác, tính trung thực của các nội dung tự kê khai và tự xác định trị giá hải quan",
+      "van_tay": "1d3ec233eea1b9d75e57b9095cd5a659ea80c95ddeba178d8fdd1941ebd23784"
+    }
+  ]
+}

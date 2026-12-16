@@ -1,0 +1,31 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:25-vbhn-bkhcn-2026",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "25/VBHN-BKHCN",
+  "nhanh": [
+    "hai-quan/kiem-tra-giam-sat"
+  ],
+  "tom_tat_de_xuat": "Văn bản quy định về xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp, bao gồm mức phạt tiền tối đa đối với cá nhân và tổ chức, các hình thức xử phạt chính, phạt bổ sung cũng như biện pháp khắc phục hậu quả. Đồng thời, văn bản cũng quy định cụ thể các hành vi vi phạm liên quan đến sản xuất, nhập khẩu, buôn bán hàng hóa giả mạo nhãn hiệu hoặc chỉ dẫn địa lý.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemini-3.5-flash-lite",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với đoạn trích nguồn, không bịa đặt số liệu (mức phạt 500 triệu đồng cho tổ chức) và không chứa từ ngữ thuộc phạm vi phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T15:26:56.300Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "25/VBHN-BKHCN",
+      "id_dieu": "vb:25-vbhn-bkhcn-2026:d:2",
+      "vi_tri": [
+        810,
+        867
+      ],
+      "trich_nguyen_van": "Mức phạt tiền tối đa đối với tổ chức là 500.000.000 đồng.",
+      "van_tay": "3690e5eaaaa157c7cb333fe60566796e3b5721edb5bb1edbb972f1f42006653b"
+    }
+  ]
+}

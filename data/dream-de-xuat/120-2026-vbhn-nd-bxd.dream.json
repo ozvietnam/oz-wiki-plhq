@@ -1,0 +1,42 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:120-2026-vbhn-nd-bxd",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "120/2026/VBHN-NĐ-BXD",
+  "nhanh": [
+    "hai-quan/mot-cua",
+    "hai-quan/thu-tuc"
+  ],
+  "tom_tat_de_xuat": "Văn bản này quy định chi tiết một số điều và biện pháp thi hành của Bộ luật Hàng hải Việt Nam về quản lý hoạt động hàng hải, bao gồm đầu tư xây dựng, khai thác cảng biển, luồng hàng hải, công trình hàng hải và quản lý hoạt động tàu thuyền. Đối tượng áp dụng bao gồm tổ chức, cá nhân, tàu thuyền Việt Nam và nước ngoài, cùng các cơ quan quản lý nhà nước chuyên ngành liên quan đến hoạt động hàng hải tại vùng nước cảng biển và vùng biển Việt Nam.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemini-3.5-flash-lite",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về nội dung và đối tượng áp dụng của văn bản, không chứa thông tin bịa đặt hay vi phạm quy tắc phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T15:29:27.634Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "120/2026/VBHN-NĐ-BXD",
+      "id_dieu": "vb:120-2026-vbhn-nd-bxd:d:1",
+      "vi_tri": [
+        31,
+        399
+      ],
+      "trich_nguyen_van": "Nghị định này quy định chi tiết một số điều và biện pháp thi hành của Bộ luật Hàng hải Việt Nam về quản lý hoạt động hàng hải, bao gồm: đầu tư xây dựng, khai thác cảng biển, luồng hàng hải, công trình hàng hải, báo hiệu hàng hải, thông báo hàng hải, hoạt động của hoa tiêu hàng hải và quản lý hoạt động của tàu thuyền tại vùng nước cảng biển, trong vùng biển Việt Nam.",
+      "van_tay": "4712b18e073b03ef117ed9eaaf7416900917831b2001c35133b757d05f8cf3cc"
+    },
+    {
+      "so_hieu": "120/2026/VBHN-NĐ-BXD",
+      "id_dieu": "vb:120-2026-vbhn-nd-bxd:d:2",
+      "vi_tri": [
+        26,
+        307
+      ],
+      "trich_nguyen_van": "Nghị định này áp dụng đối với tổ chức, cá nhân, tàu thuyền Việt Nam và nước ngoài, các cơ quan quản lý nhà nước chuyên ngành có liên quan đến đầu tư xây dựng, quản lý khai thác cảng biển, luồng hàng hải và quản lý hoạt động hàng hải tại vùng nước cảng biển, vùng biển của Việt Nam.",
+      "van_tay": "043cd72f4bb55d4ee8f335b3ebd0421ab85c93ca5b9576930ded4fda411fd5a8"
+    }
+  ]
+}

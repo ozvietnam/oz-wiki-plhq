@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:76-vbhn-vpqh",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "76-VBHN/VPQH",
+  "nhanh": [
+    "hai-quan/luat-khung"
+  ],
+  "tom_tat_de_xuat": "Văn bản này quy định về chính sách của Nhà nước về dược và phát triển công nghiệp dược, hành nghề dược, kinh doanh dược, cùng với các hoạt động đăng ký, lưu hành, thu hồi thuốc và nguyên liệu làm thuốc. Đồng thời, luật áp dụng đối với các cơ quan, tổ chức, cá nhân trong nước và nước ngoài có liên quan đến hoạt động dược tại Việt Nam.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemini-3.5-flash-lite",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn về phạm vi điều chỉnh và định nghĩa thuốc trong Luật Dược.",
+    "thoi_diem_tao": "2026-12-16T15:28:03.655Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "76-VBHN/VPQH",
+      "id_dieu": "vb:76-vbhn-vpqh:d:1",
+      "vi_tri": [
+        51,
+        337
+      ],
+      "trich_nguyen_van": "Luật này quy định về chính sách của Nhà nước về dược và phát triển công nghiệp dược; hành nghề dược; kinh doanh dược; đăng ký, lưu hành, thu hồi thuốc và nguyên liệu làm thuốc; dược liệu và thuốc cổ truyền; đơn thuốc và sử dụng thuốc; thông tin thuốc, cảnh giác dược và quảng cáo thuốc;",
+      "van_tay": "c9f6f181420a3aaeaec2a7f82d3669f7fcf3bc49a309b8114a737e4fb0e26a4c"
+    },
+    {
+      "so_hieu": "76-VBHN/VPQH",
+      "id_dieu": "vb:76-vbhn-vpqh:d:2",
+      "vi_tri": [
+        127,
+        397
+      ],
+      "trich_nguyen_van": "Thuốc là chế phẩm có chứa dược chất hoặc dược liệu dùng cho người nhằm mục đích phòng bệnh, chẩn đoán bệnh, chữa bệnh, điều trị bệnh, giảm nhẹ bệnh, điều chỉnh chức năng sinh lý cơ thể người bao gồm thuốc hóa dược, thuốc dược liệu, thuốc cổ truyền, vắc xin và sinh phẩm.",
+      "van_tay": "8a704fb973d9c1f408d0bc20dc013b67786154831e1f365d1155b022efea83c9"
+    }
+  ]
+}

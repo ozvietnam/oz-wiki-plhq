@@ -1,0 +1,42 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:32-vbhn-btc-2019",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "32/VBHN-BTC",
+  "nhanh": [
+    "thue/thue-noi-dia-khau-nk",
+    "thue/thue-noi-dia-khau-nk/thue-bvmt"
+  ],
+  "tom_tat_de_xuat": "Văn bản hướng dẫn thi hành thuế bảo vệ môi trường đối với các mặt hàng chịu thuế như xăng dầu gốc hóa thạch và than đá. Đồng thời, quy định rõ ràng về các tổ chức, hộ gia đình và cá nhân là người nộp thuế trong hoạt động sản xuất, nhập khẩu hoặc nhận ủy thác nhập khẩu hàng hóa.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemini-3.5-flash-lite",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực phản ánh nội dung về đối tượng chịu thuế (xăng dầu gốc hóa thạch, than đá) và người nộp thuế theo các đoạn trích nguồn, không chứa từ ngữ thuộc phạm vi phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T15:29:43.605Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "32/VBHN-BTC",
+      "id_dieu": "vb:32-vbhn-btc-2019:d:1:k:1",
+      "vi_tri": [
+        349,
+        567
+      ],
+      "trich_nguyen_van": "Xăng, dầu, mỡ nhờn quy định tại khoản này là các loại xăng, dầu, mỡ nhờn (sau đây gọi chung là xăng dầu) gốc hóa thạch xuất bán tại Việt Nam, không bao gồm chế phẩm sinh học (như etanol, dầu thực phẩm, mỡ động vật...).",
+      "van_tay": "1d2d2acadd08a12b3d94f4deaac32624cc1680550e6ac5e617f58a8a1f9e8a54"
+    },
+    {
+      "so_hieu": "32/VBHN-BTC",
+      "id_dieu": "vb:32-vbhn-btc-2019:d:3",
+      "vi_tri": [
+        26,
+        184
+      ],
+      "trich_nguyen_van": "Người nộp thuế bảo vệ môi trường là tổ chức, hộ gia đình, cá nhân sản xuất, nhập khẩu hàng hóa thuộc đối tượng chịu thuế quy định tại Điều 1 của Thông tư này.",
+      "van_tay": "eaaa6609e6f45728792f81f523065f3071e3de69be7020d070175151f272d50a"
+    }
+  ]
+}

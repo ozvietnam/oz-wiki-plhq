@@ -180,8 +180,9 @@ export function rutTrichDanThayThe(noiDung, khoanNguon = null) {
   const sub = noiDung.slice(spanStart, spanEnd);
   if (sub.length < 20) return null;
 
-  const reLead = /(?:như\s+sau|nhu\s+sau|(?:bổ|bo)\s+sung[^:“”"«»\n]{0,80})\s*:\s*/giu;
-  const leadMatch = reLead.exec(sub);
+  const reSuaLai = /(?:nay,?\s+)?s\s*(?:ửa|ua)\s+l\s*(?:ại|ai)\s+l\s*(?:à|a)\s*:\s*/iu;
+  const reLead = /(?:như\s+sau|nhu\s+sau|(?:bổ|bo)\s+sung[^:“”"«»\n]{0,80})\s*:\s*/iu;
+  const leadMatch = reSuaLai.exec(sub) || reLead.exec(sub);
   if (!leadMatch) return null;
 
   const afterLead = leadMatch.index + leadMatch[0].length;

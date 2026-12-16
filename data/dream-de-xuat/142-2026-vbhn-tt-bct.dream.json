@@ -1,0 +1,52 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:142-2026-vbhn-tt-bct",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "142/2026/VBHN-TT-BCT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bct",
+    "kiem-tra-chuyen-nganh/khung-chat-luong"
+  ],
+  "tom_tat_de_xuat": "Thông tư này quy định về phạm vi điều chỉnh và đối tượng áp dụng trong quản lý chất lượng sản phẩm, hàng hóa thuộc trách nhiệm quản lý nhà nước của Bộ Công Thương. Đồng thời, văn bản xác định các nội dung quản lý nhà nước về chất lượng sản phẩm, hàng hóa bao gồm từ việc xây dựng danh mục, truy xuất nguồn gốc đến kiểm tra chất lượng và đánh giá sự phù hợp. Thông tư chính thức có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2026.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemini-3.5-flash-lite",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn về phạm vi điều chỉnh, nội dung quản lý và ngày hiệu lực; không chứa từ ngữ thuộc phạm vi phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T15:26:53.412Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "142/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:142-2026-vbhn-tt-bct:d:1",
+      "vi_tri": [
+        0,
+        183
+      ],
+      "trich_nguyen_van": "Điều 1. Phạm vi điều chỉnh và Đối tượng áp dụng 1. Phạm vi điều chỉnh Thông tư quy định về quản lý chất lượng sản phẩm, hàng hóa thuộc trách nhiệm quản lý nhà nước của Bộ Công Thương.",
+      "van_tay": "67eb800f813e2c459f1799bfc1219504e560280938498fda4df2ec7b8983530a"
+    },
+    {
+      "so_hieu": "142/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:142-2026-vbhn-tt-bct:d:2",
+      "vi_tri": [
+        0,
+        229
+      ],
+      "trich_nguyen_van": "Điều 2. Nội dung về quản lý chất lượng sản phẩm, hàng hóa Quản lý chất lượng sản phẩm, hàng hóa của Bộ Công Thương bao gồm các hoạt động sau: 1. Xây dựng Danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao.",
+      "van_tay": "5cc4d001c7148a1b20a4e6072e28d1f8ff0ad63b87af2cae8615eacbddca3b1c"
+    },
+    {
+      "so_hieu": "142/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:142-2026-vbhn-tt-bct:d:18",
+      "vi_tri": [
+        31,
+        96
+      ],
+      "trich_nguyen_van": "Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2026.",
+      "van_tay": "5af48fbd7ab89768b020c62de80c9c5660c0b96f15f0ee889d19fb90a8585871"
+    }
+  ]
+}

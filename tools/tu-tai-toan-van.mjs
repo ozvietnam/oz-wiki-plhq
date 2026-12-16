@@ -298,12 +298,14 @@ export function timUngVienTuTai({
   kiemTraPdf = true,
   coPdftotext = null,
   docPdf = null,
+  choPhepTaiHetHieuLuc = false,
 } = {}) {
   const registry = so || napSo(root);
   const slugFilter = slug ? String(slug).trim() : null;
 
   const canTai = [];
   const canTrich = [];
+  const tamHoanHetHieuLuc = [];
 
   for (const d of registry.vanBan || []) {
     if (slugFilter && d._slug !== slugFilter) continue;
@@ -316,6 +318,20 @@ export function timUngVienTuTai({
       if (CHAN_BO_QUA_TU_TAI.has(d.xac_minh?.chan?.ma)) continue;
       const urlInfo = chonUrlBacA(d, registry.nguon);
       if (urlInfo) {
+        if (d.tinh_trang === 'HET_HIEU_LUC' && !choPhepTaiHetHieuLuc && !slugFilter) {
+          tamHoanHetHieuLuc.push({
+            nhom: 'can_tai_toan_van',
+            slug: d._slug,
+            so_hieu: d.so_hieu || null,
+            loai: d.loai || null,
+            tinh_trang: d.tinh_trang || null,
+            file: d._file,
+            muc_xac_minh: d.xac_minh?.muc || null,
+            url: urlInfo.bestUrl,
+            ly_do: 'TAM_HOAN_PDF_HET_HIEU_LUC_CHO_C1',
+          });
+          continue;
+        }
         canTai.push({
           nhom: 'can_tai_toan_van',
           slug: d._slug,
@@ -386,10 +402,13 @@ export function timUngVienTuTai({
   const maxCount = Number.isInteger(limit) && limit > 0 ? limit : MAC_DINH_LIMIT;
   const duocChon = slugFilter ? deduped : deduped.slice(0, maxCount);
 
+  tamHoanHetHieuLuc.sort((a, b) => a.slug.localeCompare(b.slug));
+
   return {
     tong_van_ban: (registry.vanBan || []).length,
     can_tai_toan_van: canTai,
     can_trich_dieu_khoan: canTrich,
+    tam_hoan_het_hieu_luc: tamHoanHetHieuLuc,
     duoc_chon: duocChon,
     limit: maxCount,
     slug: slugFilter,
@@ -544,6 +563,7 @@ export async function chayTuTaiToanVan({
   slug = null,
   maxFileMb = MAC_DINH_MAX_FILE_MB,
   dryRun = false,
+  choPhepTaiHetHieuLuc = false,
   ngayHienTai = homNay(),
   loiTamThoiTruoc = {},
   coPdftotext = null,
@@ -559,7 +579,15 @@ export async function chayTuTaiToanVan({
   const soRegistry = napSo(root);
   const pdfToolReady = typeof docPdf === 'function' ? true : coPdftotext;
   const unzipToolReady = typeof docDocx === 'function' ? true : coUnzip;
-  const discovery = timUngVienTuTai({ root, limit, slug, so: soRegistry, coPdftotext: pdfToolReady, docPdf });
+  const discovery = timUngVienTuTai({
+    root,
+    limit,
+    slug,
+    so: soRegistry,
+    coPdftotext: pdfToolReady,
+    docPdf,
+    choPhepTaiHetHieuLuc,
+  });
   const maxBytes = maxFileMb * 1024 * 1024;
 
   const da_xu_ly = [];
@@ -569,6 +597,16 @@ export async function chayTuTaiToanVan({
   const loi_tam_thoi_moi = {};
 
   if (!dryRun) {
+    for (const h of discovery.tam_hoan_het_hieu_luc || []) {
+      bo_qua_can_thu_cong.push({
+        slug: h.slug,
+        so_hieu: h.so_hieu || null,
+        file: h.file,
+        url: h.url,
+        tinh_trang: h.tinh_trang,
+        ly_do: h.ly_do || 'TAM_HOAN_PDF_HET_HIEU_LUC_CHO_C1',
+      });
+    }
     const chayNap = _chayNap || macDinhChayNap;
 
     for (const item of discovery.duoc_chon) {
@@ -1010,6 +1048,7 @@ export async function chayTuTaiToanVan({
       tong_van_ban: discovery.tong_van_ban,
       ung_vien_tai_toan_van: discovery.can_tai_toan_van.length,
       ung_vien_trich_dieu_khoan: discovery.can_trich_dieu_khoan.length,
+      tam_hoan_het_hieu_luc: (discovery.tam_hoan_het_hieu_luc || []).length,
       du_kien_xu_ly: discovery.duoc_chon.length,
       da_xu_ly: da_xu_ly.length,
       da_ghi_chan: da_ghi_chan.length,
@@ -1017,6 +1056,7 @@ export async function chayTuTaiToanVan({
       that_bai: that_bai.length,
     },
     ung_vien: discovery.duoc_chon.map(thuGonUngVien),
+    tam_hoan_het_hieu_luc: discovery.tam_hoan_het_hieu_luc || [],
     da_xu_ly,
     da_ghi_chan,
     bo_qua_can_thu_cong,
@@ -1042,6 +1082,9 @@ export function dinhDangMarkdownTuTai(result) {
     `- **Chế độ**: ${cheDoLabel} (\`--limit ${result?.limit ?? MAC_DINH_LIMIT}\`, \`--max-file-mb ${result?.max_file_mb ?? MAC_DINH_MAX_FILE_MB}\`${result?.slug ? `, \`--slug ${result.slug}\`` : ''})`,
     `- **Ứng viên Nhóm 1 (cần tải toàn văn bậc A)**: ${tk.ung_vien_tai_toan_van ?? 0}`,
     `- **Ứng viên Nhóm 2 (cần trích điều khoản đầy đủ)**: ${tk.ung_vien_trich_dieu_khoan ?? 0}`,
+    ...(tk.tam_hoan_het_hieu_luc > 0
+      ? [`- **Tạm hoãn tải PDF hết hiệu lực (chờ C1)**: ${tk.tam_hoan_het_hieu_luc}`]
+      : []),
     `- **Dự kiến xử lý lượt này**: ${tk.du_kien_xu_ly ?? ungVien.length}`,
   ];
 
@@ -1163,6 +1206,7 @@ export function docThamSoCli(argv) {
     slug: null,
     maxFileMb: MAC_DINH_MAX_FILE_MB,
     dryRun: false,
+    choPhepTaiHetHieuLuc: false,
     json: false,
     markdown: null,
     root: ROOT,
@@ -1178,6 +1222,7 @@ export function docThamSoCli(argv) {
     else if (a === '--max-file-mb' && argv[i + 1]) opts.maxFileMb = Number(argv[++i]);
     else if (a.startsWith('--max-file-mb=')) opts.maxFileMb = Number(a.slice('--max-file-mb='.length));
     else if (a === '--dry-run') opts.dryRun = true;
+    else if (a === '--cho-phep-tai-het-hieu-luc') opts.choPhepTaiHetHieuLuc = true;
     else if (a === '--json') opts.json = true;
     else if (a === '--markdown' && argv[i + 1]) opts.markdown = argv[++i];
     else if (a.startsWith('--markdown=')) opts.markdown = a.slice('--markdown='.length);
@@ -1214,7 +1259,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const opts = docThamSoCli(process.argv.slice(2));
   if (opts.help) {
     console.log(
-      'Cách dùng: node tools/tu-tai-toan-van.mjs [--limit 5] [--slug <slug>] [--max-file-mb 25] [--dry-run] [--json] [--markdown <file>] [--root <dir>] [--help]',
+      'Cách dùng: node tools/tu-tai-toan-van.mjs [--limit 5] [--slug <slug>] [--max-file-mb 25] [--cho-phep-tai-het-hieu-luc] [--dry-run] [--json] [--markdown <file>] [--root <dir>] [--help]',
     );
     process.exit(0);
   }
@@ -1234,6 +1279,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       slug: opts.slug,
       maxFileMb: opts.maxFileMb,
       dryRun: opts.dryRun,
+      choPhepTaiHetHieuLuc: opts.choPhepTaiHetHieuLuc,
     });
 
     if (opts.markdown) {

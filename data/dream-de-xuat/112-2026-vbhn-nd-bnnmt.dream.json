@@ -1,0 +1,42 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:112-2026-vbhn-nd-bnnmt",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "112/2026/VBHN-NĐ-BNNMT",
+  "nhanh": [
+    "quan-ly-ngoai-thuong/giay-phep",
+    "kiem-tra-chuyen-nganh/bnnmt"
+  ],
+  "tom_tat_de_xuat": "Nghị định này quy định chi tiết về giảm nhẹ phát thải khí nhà kính, bảo vệ tầng ô-dôn và tổ chức, phát triển thị trường các-bon. Đối tượng áp dụng bao gồm các tổ chức, cá nhân liên quan đến hoạt động phát thải, giảm nhẹ, hấp thụ khí nhà kính, thị trường các-bon, cũng như việc sản xuất, nhập khẩu, xuất khẩu, tiêu thụ và xử lý các chất làm suy giảm tầng ô-dôn.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemini-3.5-flash-lite",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguồn về phạm vi điều chỉnh và nội dung tổ chức thị trường carbon; không chứa từ ngữ thuộc phạm vi phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T15:27:41.826Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "112/2026/VBHN-NĐ-BNNMT",
+      "id_dieu": "vb:112-2026-vbhn-nd-bnnmt:d:1",
+      "vi_tri": [
+        0,
+        234
+      ],
+      "trich_nguyen_van": "Điều 1. Phạm vi điều chỉnh Nghị định này quy định chi tiết một số điều của Luật Bảo vệ môi trường, bao gồm Điều 91 về giảm nhẹ phát thải khí nhà kính, Điều 92 về bảo vệ tầng ô-dôn, Điều 139 về tổ chức và phát triển thị trường các-bon.",
+      "van_tay": "b0729c501905bfe9f6cd9b469b9fa714775851140838884f24380eb67cdb34a8"
+    },
+    {
+      "so_hieu": "112/2026/VBHN-NĐ-BNNMT",
+      "id_dieu": "vb:112-2026-vbhn-nd-bnnmt:d:2",
+      "vi_tri": [
+        169,
+        285
+      ],
+      "trich_nguyen_van": "tổ chức và phát triển thị trường các-bon, thực hiện các cơ chế trao đổi, bù trừ tín chỉ các-bon trong nước, quốc tế;",
+      "van_tay": "166efdd137bf352a3f51c196442781ed628bcf777672f715a68f732f022c0fa2"
+    }
+  ]
+}

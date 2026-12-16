@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:73-2026-vbhn-tt-bct",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "73/2026/VBHN-TT-BCT",
+  "nhanh": [
+    "phan-loai-hs"
+  ],
+  "tom_tat_de_xuat": "Văn bản này quy định về việc sửa đổi, bổ sung một số điều của các thông tư liên quan đến hoạt động quản lý nhà nước của Bộ Công Thương trong lĩnh vực xuất nhập khẩu. Đồng thời, văn bản cũng quy định rõ các điều khoản chuyển tiếp đối với hồ sơ thủ tục hành chính, văn bản phê duyệt đã được tiếp nhận trước ngày thông tư có hiệu lực, cũng như xử lý đối với các lô hàng phế liệu và hàng hóa đã qua sử dụng.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemini-3.5-flash-lite",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với các đoạn trích nguyên văn về điều khoản chuyển tiếp và xử lý hàng hóa, không chứa từ ngữ thuộc phạm vi phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T15:28:53.776Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "73/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:73-2026-vbhn-tt-bct:d:3",
+      "vi_tri": [
+        167,
+        382
+      ],
+      "trich_nguyen_van": "Trường hợp đã tiếp nhận hồ sơ đối với các thủ tục hành chính quy định tại Điều 2 của Thông tư này trước ngày Thông tư này có hiệu lực thì tiếp tục thực hiện theo quy định của pháp luật tại thời điểm tiếp nhận hồ sơ.",
+      "van_tay": "59def90a5173cb0ba6a7ecfa7d8381c9a393e9b3aa0950fa9cf498b1ba0f3195"
+    },
+    {
+      "so_hieu": "73/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:73-2026-vbhn-tt-bct:d:3",
+      "vi_tri": [
+        1010,
+        1276
+      ],
+      "trich_nguyen_van": "Đối với những lô hàng phế liệu, hàng hóa đã qua sử dụng đã làm thủ tục hải quan tạm nhập, chuyển khẩu trước ngày Thông tư này có hiệu lực, được tiêp tục thực hiện tái xuất, chuyển khẩu theo quy định pháp luật tại thời điểm làm thủ tục hải quan tạm nhập, chuyền khẩu.",
+      "van_tay": "a6fce7557d0f51abfadcccfb4cd937a66532377d68bdde25c129e9d1d3562bf0"
+    }
+  ]
+}

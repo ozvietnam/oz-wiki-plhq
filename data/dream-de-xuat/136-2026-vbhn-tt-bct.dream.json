@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:136-2026-vbhn-tt-bct",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "136/2026/VBHN-TT-BCT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh"
+  ],
+  "tom_tat_de_xuat": "Văn bản ban hành Quy chuẩn kỹ thuật quốc gia đối với sản phẩm khăn giấy và giấy vệ sinh với ký hiệu QCVN 09:2015/BCT. Quy chuẩn này quy định các yêu cầu kỹ thuật và tổ chức thực hiện đối với các cơ quan, tổ chức, cá nhân có liên quan trong quá trình sản xuất, kinh doanh và quản lý sản phẩm.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemini-3.5-flash-lite",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với nội dung quy định về ký hiệu QCVN 09:2015/BCT và trách nhiệm tổ chức thực hiện của Cục trưởng Cục Công nghiệp nêu trong các đoạn trích, không chứa thông tin sai lệch hay vi phạm phân loại HS.",
+    "thoi_diem_tao": "2026-12-16T15:28:43.695Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "136/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:136-2026-vbhn-tt-bct:d:1",
+      "vi_tri": [
+        0,
+        137
+      ],
+      "trich_nguyen_van": "Điều 1. Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia đối với sản phẩm khăn giấy và giấy vệ sinh. Ký hiệu: QCVN 09:2015/BCT.",
+      "van_tay": "b2450601912363c0efc2f415d7ae95140299ca3ec9d1ab3b8707d50ef4985954"
+    },
+    {
+      "so_hieu": "136/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:136-2026-vbhn-tt-bct:d:4",
+      "vi_tri": [
+        0,
+        136
+      ],
+      "trich_nguyen_van": "Điều 4. Tổ chức thực hiện 1. Cục trưởng Cục Công nghiệp có trách nhiệm tổ chức hướng dẫn, phổ biến và triển khai thực hiện Thông tư này.",
+      "van_tay": "167cac888df9faafe7a418b3d7e07ee76130e6bd6ca3df514efb32fd31dd6f59"
+    }
+  ]
+}

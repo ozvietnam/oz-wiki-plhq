@@ -1,0 +1,52 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:116-2026-vbhn-tt-bnnmt",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "116/2026/VBHN-TT-BNNMT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bnnmt",
+    "kiem-tra-chuyen-nganh/khung-chat-luong"
+  ],
+  "tom_tat_de_xuat": "Văn bản quy định việc lưu mẫu, kiểm định ruộng giống và kiểm tra chất lượng vật liệu nhân giống nhập khẩu, áp dụng cho tổ chức, cá nhân trong và ngoài nước. Đối với nhập khẩu, kiểm tra áp dụng cho các loài cây trồng chính thuộc nhóm 2 sản phẩm hàng hóa. Khi lưu mẫu, tổ chức, cá nhân phải nộp mẫu và tờ khai kỹ thuật theo quy định để tổ chức khảo nghiệm.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "@cf/zai-org/glm-4.7-flash",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về phạm vi điều chỉnh, đối tượng kiểm tra (nhóm 2 sản phẩm hàng hóa) và quy trình lưu mẫu giống cây trồng nhập khẩu. Không có nội dung bịa đặt hay mâu thuẫn.",
+    "thoi_diem_tao": "2026-12-16T15:26:09.243Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "116/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:116-2026-vbhn-tt-bnnmt:d:1",
+      "vi_tri": [
+        0,
+        327
+      ],
+      "trich_nguyen_van": "Điều 1. Phạm vi điều chỉnh Thông tư này quy định việc lưu mẫu giống cây trồng khi đăng ký cấp Quyết định công nhận lưu hành, đăng ký cấp Quyết định công nhận lưu hành đặc cách giống cây trồng; kiểm định ruộng giống, lấy mẫu vật liệu nhân giống cây trồng; kiểm tra nhà nước về chất lượng vật liệu nhân giống cây trồng nhập khẩu.",
+      "van_tay": "368f5fbfbc8ad759e6a6f75921bb6a28ecdd126200c0df25c65b6423fcedcd2d"
+    },
+    {
+      "so_hieu": "116/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:116-2026-vbhn-tt-bnnmt:d:7",
+      "vi_tri": [
+        0,
+        279
+      ],
+      "trich_nguyen_van": "Điều 7. Đối tượng kiểm tra Giống cây trồng nhập khẩu thuộc loài cây trồng chính thuộc Danh mục sản phẩm hàng hóa nhóm 2 do Bộ trưởng Bộ Nông nghiệp và Môi trường7 ban hành phục vụ sản xuất, mua bán, trừ trường hợp quy định tại các điểm a, b, c, d khoản 3 Điều 29 Luật Trồng trọt.",
+      "van_tay": "b1992992b974323608a8555347dcfeb0f69d8afbd04590f701e87022ef8339f0"
+    },
+    {
+      "so_hieu": "116/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:116-2026-vbhn-tt-bnnmt:d:3",
+      "vi_tri": [
+        0,
+        469
+      ],
+      "trich_nguyen_van": "Điều 3. Lưu mẫu giống cây trồng nhân giống bằng phương pháp hữu tính 1. Trước khi khảo nghiệm để đăng ký công nhận lưu hành hoặc đăng ký công nhận lưu hành đặc cách giống cây trồng, tổ chức, cá nhân nộp mẫu lưu, Tờ khai kỹ thuật mẫu giống cây trồng quy định tại Phụ lục I, khối lượng mẫu lưu theo quy định tại Phụ lục II ban hành kèm theo Thông tư này cho tổ chức khảo nghiệm tính khác biệt, tính đồng nhất, tính ổn định được công nhận (sau đây gọi là tổ chức lưu mẫu).",
+      "van_tay": "fc0788722aa78dd66b7d5df9e3ddacfb474bd8a64af725c0c2ac45a319289992"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:19-2026-vbhn-tt-byt",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "19/2026/VBHN-TT-BYT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/byt"
+  ],
+  "tom_tat_de_xuat": "Văn bản này quy định về các loại thuốc generic chứa dược chất hoặc có dạng bào chế phải báo cáo số liệu nghiên cứu tương đương sinh học khi đăng ký lưu hành tại Việt Nam. Đồng thời, quy định chi tiết về thành phần hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học và tài liệu chứng minh nguồn gốc, xuất xứ thuốc đối chứng dùng trong nghiên cứu.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemini-3.5-flash-lite",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn từ nguồn bậc A về phạm vi điều chỉnh và thành phần hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học của thuốc generic.",
+    "thoi_diem_tao": "2026-12-16T15:30:56.431Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "19/2026/VBHN-TT-BYT",
+      "id_dieu": "vb:19-2026-vbhn-tt-byt:d:1",
+      "vi_tri": [
+        0,
+        276
+      ],
+      "trich_nguyen_van": "Điều 1. Phạm vi điều chỉnh 1. Thông tư này quy định: a) Các thuốc generic chứa dược chất hoặc có dạng bào chế phải báo cáo số liệu nghiên cứu tương đương sinh học khi đăng ký lưu hành tại Việt Nam; b) Hồ sơ về báo cáo số liệu nghiên cứu tương đương sinh học của thuốc generic.",
+      "van_tay": "897ccb488909579597a34186de4c35e948ec595295a5949abcda6d9c0c30b0d9"
+    },
+    {
+      "so_hieu": "19/2026/VBHN-TT-BYT",
+      "id_dieu": "vb:19-2026-vbhn-tt-byt:d:8",
+      "vi_tri": [
+        0,
+        408
+      ],
+      "trich_nguyen_van": "Điều 8. Hồ sơ báo cáo số liệu nghiên cứu tương đương sinh học trong trường hợp thuốc đang xem xét thử tương đương sinh học với thuốc đối chứng. 1. Thành phần của hồ sơ gồm các tài liệu sau: a) Báo cáo số liệu nghiên cứu tương đương sinh học (in vivo) của thuốc theo mẫu báo cáo số liệu nghiên cứu tương đương sinh học ASEAN phiên bản hiện hành hoặc mẫu báo cáo số liệu nghiên cứu tương đương sinh học của ICH",
+      "van_tay": "84b08d09b5374b244610475d550131ea7a257a2d3d19e7a0d922223c21472ad9"
+    }
+  ]
+}
