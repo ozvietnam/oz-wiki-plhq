@@ -103,7 +103,7 @@ export const DANH_SACH_PHIEU_68_TRO_DI = [
     luong: 1,
     uocPhut: 30,
     chiDem: true,
-    scriptLenh: 'node repo/tools/chay-ngu-mo-pha-2.mjs --limit 0 --resume --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/chay-ngu-mo-pha-2.mjs --tong-hop "$OZ_GPU_KET_QUA"',
+    scriptLenh: 'node repo/tools/chay-ngu-mo-pha-2.mjs --limit 0 --resume --model-soat qwen4:35b-a3b --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/chay-ngu-mo-pha-2.mjs --tong-hop "$OZ_GPU_KET_QUA"',
     docKetQua: 'Tư lệnh oz-wiki-plhq thu hoạch 10 tệp .dream.json tại /home/oz/gpu-viec/oz-wiki-plhq/a1-ngu-mo-pha-2-con-10vb-v2/repo/data/dream-de-xuat/ khi đạt 0 trùng & npm test xanh rồi mở PR.',
     boThiMat: 'Mười văn bản quy phạm còn hiệu lực vẫn thiếu hồ sơ tóm tắt có trích dẫn chuẩn khiến người dùng không tra nhanh được điều khoản gốc.',
     moTaCeo: 'Hoàn thiện hồ sơ tóm tắt có dẫn chứng nguyên văn cho 10 văn bản quy phạm còn hiệu lực bị sót từ lô trước.',
@@ -114,8 +114,8 @@ export const DANH_SACH_PHIEU_68_TRO_DI = [
     moHinh: 'gemma4:31b',
     luong: 1,
     uocPhut: 45,
-    chiDem: true,
-    scriptLenh: 'node repo/tools/chay-ngu-mo-pha-2.mjs --limit 0 --resume --mo-rong-wiki --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/chay-ngu-mo-pha-2.mjs --tong-hop "$OZ_GPU_KET_QUA"',
+    chiDem: false,
+    scriptLenh: 'node repo/tools/chay-ngu-mo-pha-2.mjs --limit 0 --resume --mo-rong-wiki --model-soat qwen4:35b-a3b --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/chay-ngu-mo-pha-2.mjs --tong-hop "$OZ_GPU_KET_QUA"',
     docKetQua: 'Tư lệnh oz-wiki-plhq thu hoạch ~19 tệp .dream.json tại /home/oz/gpu-viec/oz-wiki-plhq/a1-ngu-mo-pha-2-mo-rong-72g-v2/repo/data/dream-de-xuat/ khi qua cổng kiểm byte & PROV-O rồi mở PR.',
     boThiMat: 'Các văn bản sắp có hiệu lực hoặc còn hiệu lực một phần chưa có hồ sơ dẫn hướng, dễ hụt thông tin chuyển tiếp cho doanh nghiệp.',
     moTaCeo: 'Lập trước hồ sơ tóm tắt cho 19 văn bản sắp có hiệu lực và văn bản còn hiệu lực một phần để phục vụ tra cứu.',
@@ -126,7 +126,7 @@ export const DANH_SACH_PHIEU_68_TRO_DI = [
     moHinh: 'gemma4:31b',
     luong: 1,
     uocPhut: 55,
-    chiDem: true,
+    chiDem: false,
     scriptLenh: 'node repo/tools/kiem-wiki-nguon-a-gpu.mjs --limit 0 --resume --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/kiem-wiki-nguon-a-gpu.mjs --tong-hop "$OZ_GPU_KET_QUA"',
     docKetQua: 'Tư lệnh oz-wiki-plhq thu hoạch /home/oz/gpu-viec/oz-wiki-plhq/kiem-wiki-nguon-a-72g-v2/ket-qua.jsonl; đạt 6/6 bẫy để đối chiếu đồng thuận hai vòng độc lập trước khi mở PR sửa wiki.',
     boThiMat: 'Chỉ rà một vòng có nguy cơ bỏ lọt câu chữ lệch nghĩa hoặc nhận định sai thời điểm áp dụng quy chuẩn mới.',
@@ -164,11 +164,11 @@ export function kiemTraPhieuGpuViec(phieu) {
   const thuMuc = String(phieu.thuMuc || '').trim();
   const vao = String(phieu.vao || '').trim();
   const ketQua = String(phieu.ketQua || '').trim();
-  if (!thuMuc.startsWith(`${GOC_THU_MUC_GPU}/`)) {
-    loi.push(`5. --thu-muc phải nằm dưới "${GOC_THU_MUC_GPU}/<ten>".`);
+  if (thuMuc && !thuMuc.startsWith(`${GOC_THU_MUC_GPU}/`)) {
+    loi.push(`5. --thu-muc phải để trống (".131 tự tạo") hoặc nằm dưới "${GOC_THU_MUC_GPU}/<ten>".`);
   }
-  if (!vao || !vao.endsWith('/vao.jsonl')) {
-    loi.push('3. --vao bắt buộc là đường dẫn tệp vao.jsonl.');
+  if (!vao || (vao !== 'vao.jsonl' && !vao.endsWith('/vao.jsonl'))) {
+    loi.push('3. --vao bắt buộc là vao.jsonl (tương đối hoặc tuyệt đối).');
   }
   if (!ketQua || !ketQua.endsWith('.jsonl')) {
     loi.push('4. --ket-qua bắt buộc có đuôi .jsonl.');
@@ -215,8 +215,8 @@ export function kiemTraPhieuGpuViec(phieu) {
   } else if (!allowedModels.has(phieu.moHinh)) {
     loi.push(`9. Mô hình "${phieu.moHinh}" không thuộc danh sách cho phép của làn ${lan}.`);
   }
-  if (lan === '72g' && !phieu.chiDem) {
-    loi.push('9. Việc dài/nặng trên làn 72g mặc định cần gắn --chi-dem (23:00–06:00).');
+  if (lan === '72g' && Number(phieu.uocPhut) > 60 && !phieu.chiDem) {
+    loi.push('9. Việc dài (>60p) trên làn 72g bắt buộc gắn --chi-dem (23:00–06:00).');
   }
   if (!Number.isInteger(phieu.luong) || phieu.luong < 1) {
     loi.push('9. --luong phải là số nguyên >= 1.');
@@ -228,14 +228,15 @@ export function kiemTraPhieuGpuViec(phieu) {
   return { hopLe: loi.length === 0, loi };
 }
 
-/** Dựng payload JSON gửi POST `/api/dang-ky` trên `.131:18620`. */
-export function taoPayloadDangKyGpu(phieu) {
+/** Dựng payload JSON gửi POST `/api/dang-ky` trên `.131:18620` (bỏ trống thuMuc để .131 tự tạo chỗ chuẩn, vao tương đối). */
+export function taoPayloadDangKyGpu(phieu, { thuMuc = '' } = {}) {
+  const dir = String(thuMuc || '').trim();
   return {
     ten: phieu.ten,
     chu: phieu.chu,
     lenh: phieu.lenh,
-    thuMuc: phieu.thuMuc,
-    vao: phieu.vao,
+    thuMuc: dir,
+    vao: dir ? phieu.vao : 'vao.jsonl',
     ketQua: phieu.ketQua,
     moHinh: phieu.moHinh,
     luong: phieu.luong,
