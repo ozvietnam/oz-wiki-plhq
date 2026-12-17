@@ -1082,6 +1082,7 @@ flowchart LR
   n_89_2026_TT_BTC["89/2026/TT-BTC<br/>còn hiệu lực"]
   n_26_2015_TT_BTC["26/2015/TT-BTC<br/>hết hiệu lực"]
   n_57_2020_N__CP["57/2020/NĐ-CP<br/>hết hiệu lực"]
+  n_125_2017_N__CP["125/2017/NĐ-CP<br/>hết hiệu lực"]
   n_32_VBHN_BTC["32/VBHN-BTC<br/>còn hiệu lực"]
   n_320_2025_N__CP["320/2025/NĐ-CP<br/>còn hiệu lực"]
   n_346_2025_N__CP["346/2025/NĐ-CP<br/>còn hiệu lực"]
@@ -1166,6 +1167,7 @@ flowchart LR
   n_2551_Q__BTC -->|sửa đổi Đính chính lỗi kỹ thuật ký hiệu mẫu 01/XSBHĐC và 01/BK-XSBHĐC thành 01/XSBHDCMG-CNKD và 01/BK-XSBHDCMG tại khoản 5 Điều 99 Thông tư 89/2026/TT-BTC từ 2026-09-15| n_89_2026_TT_BTC
   n_26_2015_TT_BTC -->|sửa đổi từ 2015-01-01| n_219_2013_TT_BTC
   n_26_2023_N__CP -->|bãi bỏ toàn bộ từ 2023-07-15| n_57_2020_N__CP
+  n_26_2023_N__CP -->|bãi bỏ toàn bộ từ 2023-07-15| n_125_2017_N__CP
   n_32_VBHN_BTC -->|hợp nhất| n_152_2011_TT_BTC
   n_32_VBHN_BTC -->|hợp nhất| n_159_2012_TT_BTC
   n_32_VBHN_BTC -->|hợp nhất| n_60_2015_TT_BTC
@@ -1181,6 +1183,7 @@ flowchart LR
   n_48_2024_QH15 -->|thay thế từ 2025-07-01| n_13_2008_QH12
   n_48_2024_QH15 -->|bãi bỏ Các quy định sửa đổi, bổ sung Luật Thuế giá trị gia tăng tại Điều 3 Luật 71/2014/QH13 từ 2025-07-01| n_71_2014_QH13
   n_56_2024_QH15 -->|sửa đổi từ 2025-01-01| n_38_2019_QH14
+  n_57_2020_N__CP -->|sửa đổi một số điều từ 2020-07-10| n_125_2017_N__CP
   n_60_2015_TT_BTC -->|sửa đổi Khoản 2 Điều 5 từ 2015-05-01| n_152_2011_TT_BTC
   n_66_2025_QH15 -->|thay thế Điều 8 (sửa đổi, bổ sung một số điều của Luật Thuế tiêu thụ đặc biệt) từ 2026-01-01| n_03_2022_QH15
   n_69_2012_N__CP -->|sửa đổi Khoản 3 Điều 2 từ 2012-11-15| n_67_2011_N__CP
