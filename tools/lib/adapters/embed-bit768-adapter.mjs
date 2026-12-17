@@ -113,13 +113,16 @@ export function hopNhatRrfSauCongAnToan(baseIds, bitHits, { kRrf = 60, weightBit
   return [...scores.entries()].sort((a, b) => b[1] - a[1] || String(a[0]).localeCompare(String(b[0]))).map(([id, s]) => ({ id, rrfScore: Number(s.toFixed(8)) }));
 }
 
-export async function nhungNgoaiTuyenQuaGpu({ texts, model = 'BAAI/bge-m3', endpoint = process.env.OZ_GPU_EMBED_URL || process.env.OZ_9ROUTER_BASE_URL, apiKey = process.env.OZ_9ROUTER_API_KEY, timeoutMs = 60_000, fetchImpl = globalThis.fetch }) {
+export async function nhungNgoaiTuyenQuaGpu({ texts, model = 'BAAI/bge-m3', endpoint = process.env.OZ_GPU_EMBED_URL || process.env.OZ_GPU_URL || process.env.OZ_9ROUTER_BASE_URL, apiKey = process.env.OZ_9ROUTER_API_KEY, timeoutMs = 60_000, fetchImpl = globalThis.fetch }) {
   if (!Array.isArray(texts) || texts.length === 0) return [];
-  if (!endpoint || typeof endpoint !== 'string') throw new Error('Thiếu biến môi trường OZ_GPU_EMBED_URL hoặc OZ_9ROUTER_BASE_URL');
+  if (!endpoint || typeof endpoint !== 'string') throw new Error('Thiếu biến môi trường OZ_GPU_EMBED_URL, OZ_GPU_URL hoặc OZ_9ROUTER_BASE_URL');
   const base = endpoint.trim().replace(/\/+$/, '');
   const url = base.endsWith('/v1') ? `${base}/embeddings` : `${base}/v1/embeddings`;
   const headers = { 'content-type': 'application/json', ...(apiKey ? { authorization: `Bearer ${apiKey}` } : {}) };
   const res = await fetchImpl(url, { method: 'POST', headers, signal: AbortSignal.timeout(timeoutMs), body: JSON.stringify({ model, input: texts }) });
-  if (!res.ok) throw new Error(`Trạm GPU Embed trả mã lỗi HTTP ${res.status}`);
+  if (!res.ok) {
+    const h = res.headers?.get?.('retry-after'), sec = h && String(h).trim() ? Number(h) : NaN;
+    throw Object.assign(new Error(`Trạm GPU Embed trả mã lỗi HTTP ${res.status}`), { status: res.status, ...(Number.isFinite(sec) && sec >= 0 ? { retryAfterMs: sec * 1000 } : {}) });
+  }
   return [...((await res.json())?.data || [])].sort((a, b) => (a.index ?? 0) - (b.index ?? 0)).map((item) => item.embedding);
 }

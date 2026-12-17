@@ -1,6 +1,6 @@
 // Cổng kiểm offline (CI-safe) cho kho vector nhị phân bit(768) (`data/embed-bit768/plhq-bit768.{bin,meta.json}`),
 // tốc độ Hamming SWAR < 15ms, bao phủ 100% điểm neo SHA-256, nhúng gia tăng `--gia-tang`, và hằng rào sau 3 cổng an toàn.
-import { existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { napSo, ROOT } from '../lib/registry.mjs';
@@ -17,9 +17,10 @@ import {
   SO_BYTE_MOI_DOAN,
   hopNhatRrfSauCongAnToan,
   napChiMucBit768TuKho,
+  nhungNgoaiTuyenQuaGpu,
   truyVanHammingBit768,
 } from '../lib/adapters/embed-bit768-adapter.mjs';
-import { chayNhungBit768, taoVectorMock768 } from '../nhung-bit768.mjs';
+import { chayNhungBit768, docCauHinh9Router, nhungTheoLoAnToan, taoVectorMock768, tongHopKetQuaNhung } from '../nhung-bit768.mjs';
 
 let pass = 0;
 let fail = 0;
@@ -187,6 +188,142 @@ check(
   '6. An ninh: 0 IP 192.168.*, 0 khóa API cứng, 0 đường dẫn /Users/ozvietnamdesktop trong mã nguồn & meta',
   !reLeak.test(toolSrc) && !reLeak.test(adapterSrc) && !reLeak.test(metaRaw),
 );
+
+// 7. Hỗ trợ OZ_GPU_URL, 429/503 Retry-After, tương thích tiền tố gpu-5060/ & ghi --vao/--ket-qua/--tong-hop
+const tmp7 = mkdtempSync(join(tmpdir(), 'test-bit768-7-'));
+try {
+  const cfgGpu = docCauHinh9Router({ env: { OZ_GPU_URL: 'http://127.0.0.1:11437' }, envFilePath: join(tmp7, 'missing.env') });
+  let embedAttempt = 0;
+  const sleeps7 = [];
+  const vecs7 = await nhungTheoLoAnToan(['text a'], {
+    model: 'nomic-embed-text-v2-moe:latest',
+    endpoint: 'http://127.0.0.1:11437',
+    minIntervalMs: 0,
+    sleepImpl: async (ms) => { sleeps7.push(ms); },
+    embedFn: async () => {
+      embedAttempt += 1;
+      if (embedAttempt === 1) {
+        await nhungNgoaiTuyenQuaGpu({
+          texts: ['text a'],
+          model: 'nomic-embed-text-v2-moe:latest',
+          endpoint: 'http://127.0.0.1:11437',
+          fetchImpl: async () => new Response('busy', { status: 429, headers: { 'Retry-After': '3' } }),
+        });
+      }
+      return [taoVectorMock768('text a')];
+    },
+  });
+  const vao7 = join(tmp7, 'vao.jsonl');
+  const kq7 = join(tmp7, 'ket-qua.jsonl');
+  const it7 = [{ id: 'x:1', loai: 'dieu_khoan', sha256: tinhVanTay('x:1'), text: 'x:1' }];
+  await chayNhungBit768({ outDir: tmp7, model: 'gpu-5060/nomic-embed-text-v2-moe:latest', itemsOverride: it7, embedFn: async (b) => b.map(taoVectorMock768), quiet: true });
+  const rAlias = await chayNhungBit768({
+    outDir: tmp7,
+    model: 'nomic-embed-text-v2-moe:latest',
+    giaTang: true,
+    itemsOverride: it7,
+    ketQuaPath: kq7,
+    xuatVaoPath: vao7,
+    embedFn: async () => { throw new Error('Không được gọi lại khi sha256 không đổi'); },
+    quiet: true,
+  });
+  const sum7 = tongHopKetQuaNhung(kq7);
+  check(
+    '7. OZ_GPU_URL + 429 Retry-After + tương thích tên mô hình & --vao/--ket-qua/--tong-hop',
+    cfgGpu.baseUrl === 'http://127.0.0.1:11437'
+      && vecs7.length === 1 && sleeps7[0] === 3000
+      && rAlias.skipped === true && sum7.dat === true && sum7.skip === 1,
+    JSON.stringify({ cfgGpu, sleeps7, rAlias, sum7 }),
+  );
+
+  // 8. 429 thiếu/rỗng Retry-After chờ 20s (tối đa 30p > 12 lần) & SIGTERM ngắt giữa chừng -> resume 0 trùng + nguyên tử .bin/.meta
+  let attempt8 = 0;
+  const sleeps8 = [];
+  const vecs8 = await nhungTheoLoAnToan(['text b'], {
+    model: 'nomic-embed-text-v2-moe:latest',
+    endpoint: 'http://127.0.0.1:11437',
+    minIntervalMs: 0,
+    maxRetries: 2,
+    sleepImpl: async (ms) => { sleeps8.push(ms); },
+    embedFn: async () => {
+      attempt8 += 1;
+      if (attempt8 <= 14) {
+        await nhungNgoaiTuyenQuaGpu({
+          texts: ['text b'],
+          model: 'nomic-embed-text-v2-moe:latest',
+          endpoint: 'http://127.0.0.1:11437',
+          fetchImpl: async () => new Response('busy', {
+            status: attempt8 % 2 === 1 ? 429 : 503,
+            headers: attempt8 % 2 === 1 ? {} : { 'Retry-After': '' },
+          }),
+        });
+      }
+      return [taoVectorMock768('text b')];
+    },
+  });
+
+  const tmp8 = join(tmp7, 'resume-sub');
+  const kq8 = join(tmp8, 'ket-qua.jsonl');
+  const vao8 = join(tmp8, 'vao.jsonl');
+  const it8 = [
+    { id: 'r:1', loai: 'dieu_khoan', sha256: tinhVanTay('r:1'), text: 'r:1' },
+    { id: 'r:2', loai: 'dieu_khoan', sha256: tinhVanTay('r:2'), text: 'r:2' },
+    { id: 'r:3', loai: 'dieu_khoan', sha256: tinhVanTay('r:3'), text: 'r:3' },
+  ];
+  const stop8 = new AbortController();
+  const seenCallsRun1 = [];
+  const seenCallsRun2 = [];
+  const r8a = await chayNhungBit768({
+    outDir: tmp8,
+    itemsOverride: it8,
+    batchSize: 1,
+    minIntervalMs: 0,
+    ketQuaPath: kq8,
+    xuatVaoPath: vao8,
+    stopSignal: stop8.signal,
+    sleepImpl: async () => {},
+    embedFn: async (batch) => {
+      seenCallsRun1.push(...batch);
+      if (seenCallsRun1.length === 1) stop8.abort();
+      return batch.map(taoVectorMock768);
+    },
+    quiet: true,
+  });
+  const binExistsMid = existsSync(join(tmp8, 'plhq-bit768.bin'));
+  const r8b = await chayNhungBit768({
+    outDir: tmp8,
+    itemsOverride: it8,
+    batchSize: 1,
+    minIntervalMs: 0,
+    ketQuaPath: kq8,
+    xuatVaoPath: vao8,
+    sleepImpl: async () => {},
+    embedFn: async (batch) => {
+      seenCallsRun2.push(...batch);
+      return batch.map(taoVectorMock768);
+    },
+    quiet: true,
+  });
+  const sum8 = tongHopKetQuaNhung(kq8);
+  const idx8 = napChiMucBit768TuKho(tmp7, {
+    binPath: join(tmp8, 'plhq-bit768.bin'),
+    metaPath: join(tmp8, 'plhq-bit768.meta.json'),
+  });
+  check(
+    '8. 429/503 thiếu Retry-After chờ >= 20s (> 12 lần) & SIGTERM ngắt giữa chừng -> resume 0 trùng, nguyên tử .bin/.meta',
+    vecs8.length === 1
+      && sleeps8.length === 14 && sleeps8.every((ms) => ms === 20_000)
+      && r8a.da_ngat_an_toan === true && !binExistsMid
+      && r8b.da_ngat_an_toan === false
+      && seenCallsRun1.length === 1 && seenCallsRun2.length === 2
+      && !seenCallsRun2.includes('r:1')
+      && sum8.trung_lap === 0 && sum8.tong_dong_duy_nhat === 3 && sum8.dat === true
+      && idx8.N === 3,
+    JSON.stringify({ sleeps8Len: sleeps8.length, s0: sleeps8[0], r8a, r8b, seenCallsRun1, seenCallsRun2, sum8 }),
+  );
+} finally {
+  rmSync(tmp7, { recursive: true, force: true });
+}
 
 console.log(`\nHoàn tất test-nhung-bit768: PASS=${pass}, FAIL=${fail}`);
 if (fail > 0) process.exit(1);

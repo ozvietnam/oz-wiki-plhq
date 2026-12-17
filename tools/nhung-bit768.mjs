@@ -4,7 +4,7 @@
 // Chạy gia tăng: node tools/nhung-bit768.mjs --gia-tang
 // Kiểm tra recall: node tools/nhung-bit768.mjs --kiem-tra-recall
 // Test offline:  node tools/nhung-bit768.mjs --mock --out-dir /tmp/test-bit768
-import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { appendFileSync, existsSync, mkdirSync, readFileSync, readdirSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -18,6 +18,7 @@ import { napSuaDoiDieu } from './lib/sua-doi-dieu.mjs';
 import { dungThucThePlhq } from './lib/thuc-the-plhq.mjs';
 import { dungWikiDist } from './lib/wiki-dist.mjs';
 import { idDieuKhoan, tinhVanTay } from './lib/van-tay.mjs';
+import { docKetQuaDaXong, ghiDongKetQua, xuatDanhSachVaoJsonl } from './lib/ket-qua-jsonl.mjs';
 import {
   BIT768_SCHEMA_VERSION,
   SO_BIT,
@@ -31,11 +32,11 @@ import {
   truyVanHammingBit768,
 } from './lib/adapters/embed-bit768-adapter.mjs';
 
-export const DEFAULT_EMBED_MODEL = 'gpu-5060/nomic-embed-text-v2-moe:latest';
+export const DEFAULT_EMBED_MODEL = 'nomic-embed-text-v2-moe:latest';
 const MAX_EMBED_CHARS = 4000;
 
 export function docCauHinh9Router({ env = process.env, envFilePath = join(homedir(), '.config', 'oz', '9router.env') } = {}) {
-  let baseUrl = env.OZ_9ROUTER_BASE_URL || env.OZ_GPU_EMBED_URL || '';
+  let baseUrl = env.OZ_GPU_EMBED_URL || env.OZ_GPU_URL || env.OZ_9ROUTER_BASE_URL || '';
   let apiKey = env.OZ_9ROUTER_API_KEY || '';
   if ((!baseUrl || !apiKey) && envFilePath && existsSync(envFilePath)) {
     const raw = readFileSync(envFilePath, 'utf8');
@@ -192,25 +193,32 @@ export async function nhungTheoLoAnToan(texts, {
   endpoint,
   apiKey,
   batchSize = 64,
-  maxRetries = 6,
+  maxRetries = 12,
+  retryMaxWaitMs = 1_800_000,
   minIntervalMs = null,
   mock = false,
   embedFn = null,
   onProgress = null,
+  onBatchDone = null,
+  sleepImpl = (ms) => new Promise((r) => setTimeout(r, ms)),
+  stopSignal = null,
 } = {}) {
   const out = [];
   const totalBatches = Math.ceil(texts.length / batchSize);
   const paceMs = minIntervalMs ?? ((!mock && !embedFn) ? 1100 : 0);
   let lastReqAt = 0;
   for (let start = 0, batchIdx = 0; start < texts.length; start += batchSize, batchIdx += 1) {
+    if (stopSignal?.aborted) throw new Error('DA_NHAN_LENH_DUNG');
     const batch = texts.slice(start, start + batchSize);
     let vecs = null;
-    let lastErr = null;
-    for (let attempt = 0; attempt <= maxRetries; attempt += 1) {
+    let waitedBatchMs = 0;
+    let errAttempts = 0;
+    while (true) {
+      if (stopSignal?.aborted) throw new Error('DA_NHAN_LENH_DUNG');
       try {
         if (paceMs > 0) {
           const wait = paceMs - (Date.now() - lastReqAt);
-          if (wait > 0) await new Promise((r) => setTimeout(r, wait));
+          if (wait > 0) await sleepImpl(wait);
           lastReqAt = Date.now();
         }
         if (embedFn) {
@@ -225,19 +233,47 @@ export async function nhungTheoLoAnToan(texts, {
         }
         break;
       } catch (err) {
-        lastErr = err;
-        if (attempt < maxRetries) {
-          const isRateLimit = /\b429\b/.test(String(err?.message || ''));
-          const backoffMs = isRateLimit ? Math.min(60_000, 10_000 * (attempt + 1)) : 500 * (2 ** attempt);
-          await new Promise((r) => setTimeout(r, backoffMs));
+        if (stopSignal?.aborted || err?.message === 'DA_NHAN_LENH_DUNG') {
+          throw new Error('DA_NHAN_LENH_DUNG');
         }
+        const msg = String(err?.message || '');
+        const isBusy = err?.status === 429 || err?.status === 503 || /\b(?:429|503)\b/.test(msg);
+        if (isBusy) {
+          if (waitedBatchMs >= retryMaxWaitMs) throw err;
+          const retryMs = Number.isFinite(err?.retryAfterMs) ? err.retryAfterMs : 20_000;
+          const backoffMs = Math.min(retryMaxWaitMs - waitedBatchMs, Math.max(500, retryMs));
+          waitedBatchMs += backoffMs;
+          await sleepImpl(backoffMs);
+          continue;
+        }
+        errAttempts += 1;
+        if (errAttempts > maxRetries) throw err;
+        await sleepImpl(500 * (2 ** (errAttempts - 1)));
       }
     }
-    if (!vecs) throw lastErr;
     for (const v of vecs) out.push(v);
+    if (onBatchDone) onBatchDone({ start, end: start + batch.length, vecs, batchIdx: batchIdx + 1, totalBatches });
     if (onProgress) onProgress({ batchIdx: batchIdx + 1, totalBatches, done: out.length, total: texts.length });
   }
   return out;
+}
+
+function docPartialVecs(partialPath) {
+  const map = new Map();
+  if (!partialPath || !existsSync(partialPath)) return map;
+  for (const line of readFileSync(partialPath, 'utf8').split(/\r?\n/)) {
+    const t = line.trim();
+    if (!t) continue;
+    try {
+      const obj = JSON.parse(t);
+      if (obj?.id && obj?.sha256 && Array.isArray(obj.vec) && obj.vec.length >= SO_BIT) {
+        map.set(obj.id, { sha256: obj.sha256, vec: obj.vec });
+      }
+    } catch {
+      // Bỏ qua dòng viết dở khi bị SIGTERM
+    }
+  }
+  return map;
 }
 
 export async function chayNhungBit768({
@@ -251,17 +287,35 @@ export async function chayNhungBit768({
   embedFn = null,
   endpoint = '',
   apiKey = '',
+  ketQuaPath = process.env.OZ_GPU_KET_QUA || null,
+  xuatVaoPath = null,
   quiet = false,
+  stopSignal = null,
+  sleepImpl = (ms) => new Promise((r) => setTimeout(r, ms)),
+  maxRetries = 12,
+  retryMaxWaitMs = 1_800_000,
+  minIntervalMs = null,
 } = {}) {
   const t0 = performance.now();
   const cfg = (!mock && !embedFn) ? docCauHinh9Router() : { baseUrl: '', apiKey: '' };
   const resolvedEndpoint = endpoint || cfg.baseUrl;
   const resolvedApiKey = apiKey || cfg.apiKey;
   if (!mock && !embedFn && !resolvedEndpoint) {
-    throw new Error('Thiếu OZ_9ROUTER_BASE_URL / OZ_GPU_EMBED_URL để nhúng qua GPU.');
+    throw new Error('Thiếu OZ_GPU_URL / OZ_GPU_EMBED_URL / OZ_9ROUTER_BASE_URL để nhúng qua GPU.');
   }
 
   const items = itemsOverride || thuThapMucNhungBit768(root);
+  const resolvedKetQua = ketQuaPath ? resolve(root, ketQuaPath) : null;
+  const resolvedXuatVao = xuatVaoPath ? resolve(root, xuatVaoPath) : null;
+  const doneIds = docKetQuaDaXong(resolvedKetQua);
+  const partialPath = join(outDir, '.partial-vecs.jsonl');
+  const partialMap = docPartialVecs(partialPath);
+  if (resolvedXuatVao && !existsSync(resolvedXuatVao)) {
+    xuatDanhSachVaoJsonl(
+      resolvedXuatVao,
+      items.map((x) => ({ id: x.id, loai: x.loai, sha256: x.sha256 })),
+    );
+  }
   const metaPath = join(outDir, 'plhq-bit768.meta.json');
   const binPath = join(outDir, 'plhq-bit768.bin');
 
@@ -271,9 +325,11 @@ export async function chayNhungBit768({
     try {
       const prevMeta = JSON.parse(readFileSync(metaPath, 'utf8'));
       const prevBin = readFileSync(binPath);
+      const prevModelBase = String(prevMeta?.model || '').replace(/^gpu-5060\//, '');
+      const curModelBase = String(model || '').replace(/^gpu-5060\//, '');
       if (
         prevMeta?.schema === BIT768_SCHEMA_VERSION
-        && prevMeta?.model === model
+        && prevModelBase === curModelBase
         && Array.isArray(prevMeta.mean) && prevMeta.mean.length === SO_BIT
         && Array.isArray(prevMeta.items)
         && prevMeta.items.length * SO_BYTE_MOI_DOAN === prevBin.byteLength
@@ -289,6 +345,10 @@ export async function chayNhungBit768({
         const identical = prevMeta.items.length === items.length
           && items.every((it, idx) => prevMeta.items[idx]?.id === it.id && prevMeta.items[idx]?.sha256 === it.sha256);
         if (identical) {
+          if (resolvedKetQua) {
+            for (const it of items) ghiDongKetQua(resolvedKetQua, { id: it.id, status: 'skip', sha256: it.sha256 }, doneIds);
+          }
+          rmSync(partialPath, { force: true });
           return {
             skipped: true,
             tong_muc: items.length,
@@ -310,66 +370,138 @@ export async function chayNhungBit768({
   let meanRounded;
   let apiCalledItems = 0;
 
-  if (prevMap && prevMean) {
-    const needIdx = [];
-    const needTexts = [];
-    items.forEach((it, idx) => {
-      const hit = prevMap.get(it.id);
-      if (!hit || hit.sha256 !== it.sha256) {
-        needIdx.push(idx);
-        needTexts.push(it.text);
+  const luuBatchTam = (batchIdxList, vecs) => {
+    if (resolvedKetQua || stopSignal) {
+      mkdirSync(outDir, { recursive: true });
+      const cacheLines = [];
+      for (let j = 0; j < batchIdxList.length; j += 1) {
+        const it = items[batchIdxList[j]];
+        const v = Array.from(vecs[j]);
+        cacheLines.push(JSON.stringify({ id: it.id, sha256: it.sha256, vec: v }));
+        partialMap.set(it.id, { sha256: it.sha256, vec: v });
       }
-    });
-    apiCalledItems = needTexts.length;
-    const newVecs = needTexts.length > 0
-      ? await nhungTheoLoAnToan(needTexts, {
-        model,
-        endpoint: resolvedEndpoint,
-        apiKey: resolvedApiKey,
-        batchSize,
-        mock,
-        embedFn,
-      })
-      : [];
-    binOut = Buffer.allocUnsafe(items.length * SO_BYTE_MOI_DOAN);
-    const needPosMap = new Map(needIdx.map((itemIdx, pos) => [itemIdx, pos]));
-    const tmpU32 = new Uint32Array(SO_TU_U32);
-    for (let i = 0; i < items.length; i += 1) {
-      const targetOff = i * SO_BYTE_MOI_DOAN;
-      if (needPosMap.has(i)) {
-        const vec = newVecs[needPosMap.get(i)];
-        dongGoiMotVectorBit768(vec, prevMean, tmpU32, 0);
-        Buffer.from(tmpU32.buffer, tmpU32.byteOffset, SO_BYTE_MOI_DOAN).copy(binOut, targetOff);
-      } else {
-        prevMap.get(items[i].id).slice.copy(binOut, targetOff);
+      if (cacheLines.length > 0) appendFileSync(partialPath, `${cacheLines.join('\n')}\n`, 'utf8');
+    }
+    if (resolvedKetQua) {
+      for (const itemIdx of batchIdxList) {
+        const it = items[itemIdx];
+        ghiDongKetQua(resolvedKetQua, { id: it.id, status: 'xong', sha256: it.sha256 }, doneIds);
       }
     }
-    meanRounded = Array.from(prevMean, (x) => Number(x.toFixed(6)));
-  } else {
-    const texts = items.map((x) => x.text);
-    apiCalledItems = texts.length;
-    const vecs = await nhungTheoLoAnToan(texts, {
-      model,
-      endpoint: resolvedEndpoint,
-      apiKey: resolvedApiKey,
-      batchSize,
-      mock,
-      embedFn,
-      onProgress: quiet ? null : ({ batchIdx, totalBatches, done, total }) => {
-        if (batchIdx === 1 || batchIdx % 25 === 0 || batchIdx === totalBatches) {
-          console.log(`  [nhung-bit768] batch ${batchIdx}/${totalBatches} (${done}/${total})`);
+  };
+
+  try {
+    if (prevMap && prevMean) {
+      const needIdx = [];
+      const todoIdx = [];
+      const todoTexts = [];
+      items.forEach((it, idx) => {
+        const hit = prevMap.get(it.id);
+        if (!hit || hit.sha256 !== it.sha256) {
+          needIdx.push(idx);
+          const cached = partialMap.get(it.id);
+          if (!(doneIds.has(it.id) && cached && cached.sha256 === it.sha256)) {
+            todoIdx.push(idx);
+            todoTexts.push(it.text);
+          }
+        } else if (resolvedKetQua) {
+          ghiDongKetQua(resolvedKetQua, { id: it.id, status: 'skip', sha256: it.sha256 }, doneIds);
         }
-      },
-    });
-    const rawMean = tinhTamTrungBinh768(vecs);
-    meanRounded = Array.from(rawMean, (x) => Number(x.toFixed(6)));
-    const packed = luongTuHoaRaBitQ768(vecs, Float64Array.from(meanRounded));
-    binOut = Buffer.from(packed.db64.buffer, packed.db64.byteOffset, packed.byteLength);
+      });
+      apiCalledItems = todoTexts.length;
+      const newVecs = todoTexts.length > 0
+        ? await nhungTheoLoAnToan(todoTexts, {
+          model,
+          endpoint: resolvedEndpoint,
+          apiKey: resolvedApiKey,
+          batchSize,
+          maxRetries,
+          retryMaxWaitMs,
+          minIntervalMs,
+          mock,
+          embedFn,
+          stopSignal,
+          sleepImpl,
+          onBatchDone: ({ start, end, vecs }) => luuBatchTam(todoIdx.slice(start, end), vecs),
+        })
+        : [];
+      const vecByItemIdx = new Map();
+      for (const idx of needIdx) {
+        const c = partialMap.get(items[idx].id);
+        if (c && c.sha256 === items[idx].sha256) vecByItemIdx.set(idx, c.vec);
+      }
+      todoIdx.forEach((itemIdx, pos) => { vecByItemIdx.set(itemIdx, newVecs[pos]); });
+
+      binOut = Buffer.allocUnsafe(items.length * SO_BYTE_MOI_DOAN);
+      const tmpU32 = new Uint32Array(SO_TU_U32);
+      for (let i = 0; i < items.length; i += 1) {
+        const targetOff = i * SO_BYTE_MOI_DOAN;
+        if (vecByItemIdx.has(i)) {
+          dongGoiMotVectorBit768(vecByItemIdx.get(i), prevMean, tmpU32, 0);
+          Buffer.from(tmpU32.buffer, tmpU32.byteOffset, SO_BYTE_MOI_DOAN).copy(binOut, targetOff);
+        } else {
+          prevMap.get(items[i].id).slice.copy(binOut, targetOff);
+        }
+      }
+      meanRounded = Array.from(prevMean, (x) => Number(x.toFixed(6)));
+    } else {
+      const todoIdx = [];
+      const todoTexts = [];
+      items.forEach((it, idx) => {
+        const cached = partialMap.get(it.id);
+        if (!(doneIds.has(it.id) && cached && cached.sha256 === it.sha256)) {
+          todoIdx.push(idx);
+          todoTexts.push(it.text);
+        }
+      });
+      apiCalledItems = todoTexts.length;
+      const computedVecs = todoTexts.length > 0
+        ? await nhungTheoLoAnToan(todoTexts, {
+          model,
+          endpoint: resolvedEndpoint,
+          apiKey: resolvedApiKey,
+          batchSize,
+          maxRetries,
+          retryMaxWaitMs,
+          minIntervalMs,
+          mock,
+          embedFn,
+          stopSignal,
+          sleepImpl,
+          onBatchDone: ({ start, end, vecs }) => luuBatchTam(todoIdx.slice(start, end), vecs),
+          onProgress: quiet ? null : ({ batchIdx, totalBatches, done, total }) => {
+            if (batchIdx === 1 || batchIdx % 25 === 0 || batchIdx === totalBatches) {
+              console.log(`  [nhung-bit768] batch ${batchIdx}/${totalBatches} (${done}/${total})`);
+            }
+          },
+        })
+        : [];
+      const allVecs = new Array(items.length);
+      items.forEach((it, idx) => {
+        const c = partialMap.get(it.id);
+        if (c && c.sha256 === it.sha256) allVecs[idx] = c.vec;
+      });
+      todoIdx.forEach((itemIdx, pos) => { allVecs[itemIdx] = computedVecs[pos]; });
+      const rawMean = tinhTamTrungBinh768(allVecs);
+      meanRounded = Array.from(rawMean, (x) => Number(x.toFixed(6)));
+      const packed = luongTuHoaRaBitQ768(allVecs, Float64Array.from(meanRounded));
+      binOut = Buffer.from(packed.db64.buffer, packed.db64.byteOffset, packed.byteLength);
+    }
+  } catch (err) {
+    if (err?.message === 'DA_NHAN_LENH_DUNG' || stopSignal?.aborted) {
+      return {
+        skipped: false,
+        da_ngat_an_toan: true,
+        tong_muc: items.length,
+        da_xong_tam: doneIds.size,
+        api_calls_items: apiCalledItems,
+        ms: Number((performance.now() - t0).toFixed(1)),
+      };
+    }
+    throw err;
   }
 
   mkdirSync(outDir, { recursive: true });
-  writeFileSync(binPath, binOut);
-
   const countDk = items.filter((x) => x.loai === 'dieu_khoan').length;
   const countWiki = items.filter((x) => x.loai === 'wiki_chunk').length;
   const metaOut = {
@@ -383,10 +515,17 @@ export async function chayNhungBit768({
     mean: meanRounded,
     items: items.map(({ text: _omit, ...rest }) => rest),
   };
-  writeFileSync(metaPath, `${JSON.stringify(metaOut)}\n`, 'utf8');
+  const binTmp = `${binPath}.tmp.${process.pid}`;
+  const metaTmp = `${metaPath}.tmp.${process.pid}`;
+  writeFileSync(binTmp, binOut);
+  writeFileSync(metaTmp, `${JSON.stringify(metaOut)}\n`, 'utf8');
+  renameSync(binTmp, binPath);
+  renameSync(metaTmp, metaPath);
+  rmSync(partialPath, { force: true });
 
   return {
     skipped: false,
+    da_ngat_an_toan: false,
     tong_muc: items.length,
     dieu_khoan: countDk,
     wiki_chunk: countWiki,
@@ -464,15 +603,73 @@ export async function kiemTraRecallBit768({
   };
 }
 
+export function tongHopKetQuaNhung(ketQuaPath) {
+  if (!ketQuaPath || !existsSync(ketQuaPath)) {
+    throw new Error(`Không tìm thấy tệp kết quả: ${ketQuaPath}`);
+  }
+  const seen = new Set();
+  let trungLap = 0;
+  let xong = 0;
+  let skip = 0;
+  let loi = 0;
+  for (const line of readFileSync(ketQuaPath, 'utf8').split(/\r?\n/)) {
+    const t = line.trim();
+    if (!t) continue;
+    try {
+      const obj = JSON.parse(t);
+      if (!obj?.id) continue;
+      if (seen.has(obj.id)) trungLap += 1;
+      else {
+        seen.add(obj.id);
+        if (obj.status === 'skip') skip += 1;
+        else if (obj.status === 'loi') loi += 1;
+        else xong += 1;
+      }
+    } catch {
+      // Bỏ qua dòng viết dở
+    }
+  }
+  return {
+    tong_dong_duy_nhat: seen.size,
+    trung_lap: trungLap,
+    xong,
+    skip,
+    loi,
+    dat: trungLap === 0 && loi === 0 && seen.size > 0,
+  };
+}
+
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
-  const argv = process.argv.slice(2);
+  const argv = [];
+  for (const raw of process.argv.slice(2)) {
+    if (raw.startsWith('--') && raw.includes('=')) {
+      const idx = raw.indexOf('=');
+      argv.push(raw.slice(0, idx), raw.slice(idx + 1));
+    } else {
+      argv.push(raw);
+    }
+  }
+  if (argv.includes('-h') || argv.includes('--help')) {
+    console.log(
+      'Cách dùng: node tools/nhung-bit768.mjs [--url <url>] [--model nomic-embed-text-v2-moe:latest] [--gia-tang] [--vao <file.jsonl>] [--ket-qua <file.jsonl>] [--tong-hop <file.jsonl>] [--kiem-tra-recall] [--batch-size 64] [--out-dir <dir>] [--root <dir>] [--mock]',
+    );
+    process.exit(0);
+  }
   const argVal = (flag) => {
     const idx = argv.indexOf(flag);
     return idx !== -1 && argv[idx + 1] ? argv[idx + 1] : null;
   };
   const root = argVal('--root') ? resolve(argVal('--root')) : ROOT;
+  if (argVal('--tong-hop')) {
+    const sum = tongHopKetQuaNhung(resolve(root, argVal('--tong-hop')));
+    console.log(JSON.stringify(sum, null, 2));
+    process.exit(sum.dat ? 0 : 1);
+  }
   const outDir = argVal('--out-dir') ? resolve(argVal('--out-dir')) : join(root, 'data', 'embed-bit768');
-  const model = argVal('--model') || process.env.OZ_EMBED_MODEL || DEFAULT_EMBED_MODEL;
+  const model = argVal('--model') || process.env.OZ_GPU_MODEL || process.env.OZ_EMBED_MODEL || DEFAULT_EMBED_MODEL;
+  const endpoint = argVal('--url') || argVal('--endpoint') || process.env.OZ_GPU_URL || '';
+  const ketQuaPath = argVal('--ket-qua') || process.env.OZ_GPU_KET_QUA || null;
+  const xuatVaoPath = argVal('--vao') || argVal('--xuat-vao') || null;
   const batchSize = Number(argVal('--batch-size')) || 64;
   const giaTang = argv.includes('--gia-tang');
   const mock = argv.includes('--mock');
@@ -481,7 +678,24 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     const res = await kiemTraRecallBit768({ root, model });
     console.log(JSON.stringify(res, null, 2));
   } else {
-    const res = await chayNhungBit768({ root, outDir, model, batchSize, giaTang, mock });
+    const stopController = new AbortController();
+    for (const sig of ['SIGTERM', 'SIGINT']) {
+      process.on(sig, () => {
+        if (!stopController.signal.aborted) stopController.abort();
+      });
+    }
+    const res = await chayNhungBit768({
+      root,
+      outDir,
+      model,
+      batchSize,
+      giaTang,
+      mock,
+      endpoint,
+      ketQuaPath,
+      xuatVaoPath,
+      stopSignal: stopController.signal,
+    });
     console.log(JSON.stringify(res, null, 2));
   }
 }

@@ -330,6 +330,7 @@ export async function goi9RouterChat({
       options: {
         num_predict: Math.max(Number(maxTokens) || 0, 4096),
         temperature,
+        ...(/qwen/i.test(String(model || '')) ? { repeat_penalty: 1.1 } : {}),
         ...(Number.isInteger(numCtx) && numCtx > 0 ? { num_ctx: numCtx } : {}),
       },
     }
@@ -740,22 +741,23 @@ async function xuLyMotVanBanPha2(item, {
     }
 
     const actualViet = vietRes.actualModel || modelViet;
+    const modelSoatThuc = (modelSoat === MAC_DINH_MODEL_SOAT && soatConn?.proto === 'ollama') ? 'qwen3.5:9b' : modelSoat;
     const hoViet = chuanHoaHoMoHinh(actualViet);
-    const hoSoatDuKien = chuanHoaHoMoHinh(modelSoat);
+    const hoSoatDuKien = chuanHoaHoMoHinh(modelSoatThuc);
     if (hoViet && hoSoatDuKien && hoViet === hoSoatDuKien) {
       return {
         status: 'that_bai',
         record: {
           slug: doc._slug,
           so_hieu: doc.so_hieu,
-          ly_do: `TRUNG_HO_MO_HINH_VIET_SOAT:${actualViet}:${modelSoat}`,
+          ly_do: `TRUNG_HO_MO_HINH_VIET_SOAT:${actualViet}:${modelSoatThuc}`,
         },
       };
     }
 
     const soatRes = await goi9RouterChat({
       config: soatConn,
-      model: modelSoat,
+      model: modelSoatThuc,
       system: 'Bạn là kiểm toán viên pháp lý độc lập. Chỉ trả JSON thuần đánh giá DAT hoặc KHONG_DAT.',
       prompt: dungPromptSoat(doc, tomTat, bangChung),
       maxTokens: 512,
@@ -766,7 +768,7 @@ async function xuLyMotVanBanPha2(item, {
       stopSignal,
     });
 
-    const actualSoat = soatRes.actualModel || modelSoat;
+    const actualSoat = soatRes.actualModel || modelSoatThuc;
     const hoSoatThucTe = chuanHoaHoMoHinh(actualSoat);
     if (!hoViet || !hoSoatThucTe || hoViet === hoSoatThucTe) {
       return {
@@ -871,7 +873,7 @@ export async function chayNguMoPha2({
   moRongWiki = false,
   concurrency = docLuongMacDinh(),
   modelViet = process.env.OZ_GPU_MODEL || MAC_DINH_MODEL_VIET,
-  modelSoat = MAC_DINH_MODEL_SOAT,
+  modelSoat = process.env.OZ_GPU_SOAT_MODEL || MAC_DINH_MODEL_SOAT,
   vietUrl = null,
   vietKieu = null,
   soatUrl = null,
@@ -1032,13 +1034,14 @@ export function docThamSoCli(argv) {
     concurrency: Number.isInteger(envConc) && envConc >= 1 ? envConc : MAC_DINH_CONCURRENCY,
     root: ROOT,
     modelViet: process.env.OZ_GPU_MODEL || MAC_DINH_MODEL_VIET,
-    modelSoat: MAC_DINH_MODEL_SOAT,
+    modelSoat: process.env.OZ_GPU_SOAT_MODEL || MAC_DINH_MODEL_SOAT,
     vietUrl: null,
     vietKieu: null,
     soatUrl: null,
     soatKieu: null,
     ketQuaPath: process.env.OZ_GPU_KET_QUA || null,
     xuatVaoPath: null,
+    tongHopPath: null,
     dryRun: false,
     json: false,
     help: false,
@@ -1070,8 +1073,11 @@ export function docThamSoCli(argv) {
     else if (a.startsWith('--soat-kieu=')) opts.soatKieu = a.slice('--soat-kieu='.length).trim();
     else if (a === '--ket-qua' && argv[i + 1]) opts.ketQuaPath = argv[++i].trim();
     else if (a.startsWith('--ket-qua=')) opts.ketQuaPath = a.slice('--ket-qua='.length).trim();
-    else if (a === '--xuat-vao' && argv[i + 1]) opts.xuatVaoPath = argv[++i].trim();
+    else if ((a === '--xuat-vao' || a === '--vao') && argv[i + 1]) opts.xuatVaoPath = argv[++i].trim();
     else if (a.startsWith('--xuat-vao=')) opts.xuatVaoPath = a.slice('--xuat-vao='.length).trim();
+    else if (a.startsWith('--vao=')) opts.xuatVaoPath = a.slice('--vao='.length).trim();
+    else if (a === '--tong-hop' && argv[i + 1]) opts.tongHopPath = argv[++i].trim();
+    else if (a.startsWith('--tong-hop=')) opts.tongHopPath = a.slice('--tong-hop='.length).trim();
     else if (a === '--dry-run') opts.dryRun = true;
     else if (a === '--json') opts.json = true;
     else if (a === '-h' || a === '--help') opts.help = true;
@@ -1079,13 +1085,53 @@ export function docThamSoCli(argv) {
   return opts;
 }
 
+export function tongHopKetQuaPha2(ketQuaPath) {
+  if (!ketQuaPath || !existsSync(ketQuaPath)) {
+    throw new Error(`Không tìm thấy tệp kết quả: ${ketQuaPath}`);
+  }
+  const seen = new Set();
+  const rows = [];
+  let trungLap = 0;
+  for (const line of readFileSync(ketQuaPath, 'utf8').split(/\r?\n/)) {
+    const t = line.trim();
+    if (!t) continue;
+    try {
+      const obj = JSON.parse(t);
+      if (!obj?.id) continue;
+      if (seen.has(obj.id)) trungLap += 1;
+      else {
+        seen.add(obj.id);
+        rows.push(obj);
+      }
+    } catch {
+      // Bỏ qua dòng viết dở
+    }
+  }
+  const daLuu = rows.filter((r) => r.status === 'da_luu').length;
+  const tuChoi = rows.filter((r) => r.status === 'tu_choi').length;
+  const thatBai = rows.filter((r) => r.status === 'that_bai').length;
+  return {
+    tong_dong_duy_nhat: rows.length,
+    trung_lap: trungLap,
+    da_luu: daLuu,
+    tu_choi: tuChoi,
+    that_bai: thatBai,
+    dat: trungLap === 0 && thatBai === 0 && daLuu > 0,
+  };
+}
+
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   const opts = docThamSoCli(process.argv.slice(2));
   if (opts.help) {
     console.log(
-      'Cách dùng: node tools/chay-ngu-mo-pha-2.mjs [--limit 24|0] [--resume] [--slug <slug>] [--nhanh] [--mo-rong-wiki] [--viet-url <url>] [--soat-url <url>] [--model-viet oz-lon] [--model-soat oz-nhe] [--ket-qua <file.jsonl>] [--xuat-vao <file.jsonl>] [--dry-run] [--json] [--root <dir>]',
+      'Cách dùng: node tools/chay-ngu-mo-pha-2.mjs [--limit 24|0] [--resume] [--slug <slug>] [--nhanh] [--mo-rong-wiki] [--viet-url <url>] [--soat-url <url>] [--model-viet oz-lon] [--model-soat oz-nhe] [--ket-qua <file.jsonl>] [--vao <file.jsonl>] [--tong-hop <file.jsonl>] [--dry-run] [--json] [--root <dir>]',
     );
     process.exit(0);
+  }
+  if (opts.tongHopPath) {
+    const sum = tongHopKetQuaPha2(resolve(opts.root, opts.tongHopPath));
+    console.log(JSON.stringify(sum, null, 2));
+    process.exit(sum.dat ? 0 : 1);
   }
   if (!Number.isInteger(opts.limit) || opts.limit < 0) {
     console.error(`--limit không hợp lệ: ${opts.limit}`);
