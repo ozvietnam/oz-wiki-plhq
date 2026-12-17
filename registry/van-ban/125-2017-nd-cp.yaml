@@ -1,0 +1,41 @@
+# Sổ đăng ký văn bản — xem docs/luoc-do-so-dang-ky.md
+so_hieu: 125/2017/NĐ-CP
+loai: NGHI_DINH
+ten: Sửa đổi, bổ sung một số điều của Nghị định số 122/2016/NĐ-CP ngày 01 tháng 9 năm 2016 của Chính phủ về Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan
+co_quan: CP
+ngay_ban_hanh: '2017-11-16'
+hieu_luc_tu: '2018-01-01'
+het_hieu_luc_tu: '2023-07-15'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - thue/bieu-thue
+  - thue/bieu-thue-xnk
+quan_he:
+  huong_dan:
+    - 107/2016/QH13
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=192060
+    truy_cap: '2026-12-17'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/11/nd-125.signed.pdf
+    truy_cap: '2026-12-17'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/125-2017-nd-cp.pdf
+  - raw/ocr/125-2017-nd-cp.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: Đã đối chiếu tên, ngày ban hành (16/11/2017), hiệu lực (01/01/2018; riêng khoản 3 Điều 2 về thuế suất 0% linh kiện ô tô 98.49 áp dụng từ 16/11/2017 đến 31/12/2022) và hết hiệu lực toàn bộ từ 15/07/2023 (bị thay thế/bãi bỏ bởi khoản 2 Điều 12 Nghị định 26/2023/NĐ-CP) trên Cổng TTĐT Chính phủ (vanban.chinhphu.vn docid=192060, nd-125.signed.pdf).
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-17'
+  boi: agy-mac@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Sửa đỗi, bỗ sung một số điều của Nghị định số 122/2016/NĐ-CP ngày 01 tháng 9 năm 2016 của Chính phủ về Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập: khẩu ngoài hạn ngạch thuế quan (sau đây gọi tắt là Nghị định số 122/2016/NĐ-CP) 1. Điều 3 được sửa đổi, bd sung như sau:'
+      trang_pdf: 1
+    - dieu: 2
+      noi_dung: Điều 2. Hiệu lực thi hành 1. Nghị định này có hiệu lực thị hành từ ngày 01 tháng 01 năm 2018. 2. Bãi bỏ khoản 2 Điều 4 Nghị định số 122/2016/NĐ-CP và các Phụ lục ban hành kèm theo Nghị định số 122/2016/NĐ-CP. 3. Thuế suất thuế nhập khẩu ưu đãi đối với linh kiện ô tô nhập khẩu thuộc nhóm 98.49 quy định tại Điêu 7a Nghị định này được áp dụng từ ngày ky ban hành Nghị định này đên ngày 31 tháng 12 năm 2022.
+      trang_pdf: 10
+    - dieu: 3
+      noi_dung: Điều 3. Tổ chức thực hiện Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc trung ương chịu trách nhiệm thi hành Nghị định này./
+      trang_pdf: 11
+ghi_chu: |
+  Nạp từ thẻ nhu-cau #1186. Đã hết hiệu lực toàn bộ từ 15/07/2023 theo khoản 2 Điều 12 Nghị định 26/2023/NĐ-CP; trước đó bị sửa đổi, bổ sung một số điều bởi Nghị định 57/2020/NĐ-CP. Nghị định 122/2016/NĐ-CP chưa nạp vào sổ nên không khai báo trong quan_he.

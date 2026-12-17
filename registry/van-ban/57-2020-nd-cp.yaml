@@ -10,6 +10,12 @@ tinh_trang: HET_HIEU_LUC
 nhanh:
   - thue/bieu-thue
   - thue/bieu-thue-xnk
+quan_he:
+  sua_doi:
+    - so_hieu: 125/2017/NĐ-CP
+      pham_vi: một số điều
+      tu_ngay: '2020-07-10'
+      can_cu: Điều 2 Nghị định 57/2020/NĐ-CP
 nguon:
   - url: https://vanban.chinhphu.vn/?pageid=27160&docid=200088
     truy_cap: '2026-11-12'
@@ -24,4 +30,4 @@ xac_minh:
   ngay: '2026-11-12'
   boi: tho-bo-ba-01@ozvietnam
 ghi_chu: |
-  Hết hiệu lực từ ngày 15/07/2023; bị bãi bỏ toàn bộ bởi Nghị định 26/2023/NĐ-CP ngày 31/05/2023 của Chính phủ về Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan (khoản 2 Điều 8 Nghị định 26/2023/NĐ-CP bãi bỏ Nghị định 122/2016/NĐ-CP, Nghị định 125/2017/NĐ-CP, Nghị định 57/2020/NĐ-CP, Nghị định 101/2021/NĐ-CP và Nghị định 51/2022/NĐ-CP; nguồn A: https://vanban.chinhphu.vn/default.aspx?docid=208020&pageid=27160). Nghị định 122/2016/NĐ-CP và Nghị định 125/2017/NĐ-CP chưa nạp vào sổ nên không khai báo trong quan_he.
+  Hết hiệu lực từ ngày 15/07/2023; bị bãi bỏ toàn bộ bởi Nghị định 26/2023/NĐ-CP ngày 31/05/2023 của Chính phủ về Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan (khoản 2 Điều 12 Nghị định 26/2023/NĐ-CP thay thế/bãi bỏ Nghị định 122/2016/NĐ-CP, Nghị định 125/2017/NĐ-CP, Nghị định 57/2020/NĐ-CP, Nghị định 101/2021/NĐ-CP và Nghị định 51/2022/NĐ-CP; nguồn A: https://vanban.chinhphu.vn/default.aspx?docid=208020&pageid=27160). Nghị định 122/2016/NĐ-CP chưa nạp vào sổ nên không khai báo trong quan_he.
