@@ -27,8 +27,6 @@ quan_he:
       pham_vi: Nghị định quy định chi tiết Luật Tiêu chuẩn và quy chuẩn kỹ thuật
     - so_hieu: 37/2026/NĐ-CP
       pham_vi: Nghị định quy định chi tiết Luật Chất lượng sản phẩm, hàng hóa
-    - so_hieu: 41/2026/TT-BXD
-      pham_vi: QCVN 16:2026/BXD Mục 2.3 dẫn chiếu Phụ lục II, III và khoản 3 Điều 3 Thông tư 41/2026/TT-BXD để xác định danh mục và mã HS
 nguon:
   - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/89-bxd.signed.pdf
     truy_cap: '2026-12-16'
@@ -42,7 +40,7 @@ toan_van:
 danh_muc_khong_ma_hs: 'QCVN 16:2026/BXD (tệp kèm 89-bxd-kem.pdf, Mục 2.3 trang 10) quy định chỉ tiêu kỹ thuật và phương pháp thử cho Bảng 1 (9 nhóm rủi ro cao) và Bảng 2 (11 nhóm rủi ro trung bình), không in cột mã HS riêng mà dẫn chiếu Phụ lục II, III và khoản 3 Điều 3 Thông tư 41/2026/TT-BXD.'
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (89-bxd.signed.pdf, 3 trang, 3 Điều, Thứ trưởng Nguyễn Văn Sinh ký ngày 14-12-2026, SHA-256 520b56b81ba8dfd8fd9418e5df9ffe5986cbc77797fcd9ca24c5088005111528; kèm 89-bxd-kem.pdf QCVN 16:2026/BXD, 80 trang, SHA-256 0bbadf2c4a8f41f16985cebab47aec0dff9a8cc708c51afb52c9c87eee7b5809) và vanban.chinhphu.vn (docid=220689): Điều 2 khoản 1 quy định có hiệu lực thi hành từ ngày 01-07-2027 (chưa có hiệu lực tính đến 17-12-2026); Điều 2 khoản 2 bãi bỏ Thông tư 04/2023/TT-BXD (QCVN 16:2023/BXD, đang hợp nhất tại 138/2026/VBHN-TT-BXD) từ ngày 01-07-2027; Điều 3 khoản 4 lùi thời điểm bắt buộc áp dụng các yêu cầu kỹ thuật mới tại STTs 4, 5, 6 Bảng 1 và Phụ lục C, D, E (tro xỉ nhiệt điện, xỉ thép, thạch cao phốt pho làm vật liệu san lấp) đến ngày 01-07-2028; Mục 2.3 QCVN dẫn chiếu Luật 135/2025/QH15, Nghị định 209/2026/NĐ-CP (chưa có trong sổ) và Phụ lục II, III Thông tư 41/2026/TT-BXD để xác định danh mục kèm mã HS.'
+  pham_vi: 'Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (89-bxd.signed.pdf, 3 trang, 3 Điều, Thứ trưởng Nguyễn Văn Sinh ký ngày 14-12-2026, SHA-256 520b56b81ba8dfd8fd9418e5df9ffe5986cbc77797fcd9ca24c5088005111528; kèm 89-bxd-kem.pdf QCVN 16:2026/BXD, 80 trang, Phụ lục A–T, SHA-256 0bbadf2c4a8f41f16985cebab47aec0dff9a8cc708c51afb52c9c87eee7b5809) và vanban.chinhphu.vn (docid=220689): Điều 2 khoản 1 quy định có hiệu lực thi hành từ ngày 01-07-2027 (chưa có hiệu lực tính đến 17-12-2026); Điều 2 khoản 2 bãi bỏ Thông tư 04/2023/TT-BXD (QCVN 16:2023/BXD, đang hợp nhất tại 138/2026/VBHN-TT-BXD) từ ngày 01-07-2027; Điều 3 khoản 4 lùi thời điểm bắt buộc áp dụng các yêu cầu kỹ thuật mới tại STT 4, 5, 6 Bảng 1 và Phụ lục C, D, E (tro xỉ nhiệt điện, xỉ thép, thạch cao phốt pho làm vật liệu san lấp) đến ngày 01-07-2028; phần Căn cứ ban hành Thông tư (tr. 1) viện dẫn Luật 135/2025/QH15 và Nghị định 209/2026/NĐ-CP (chưa có trong sổ), còn Mục 2.3 QCVN (tr. 10) dẫn chiếu Phụ lục II, Phụ lục III và khoản 3 Điều 3 Thông tư 41/2026/TT-BXD để xác định danh mục kèm mã HS.'
   hieu_luc_da_doi_chieu: true
   ngay: '2026-12-17'
   boi: antigravity@ozvietnam
