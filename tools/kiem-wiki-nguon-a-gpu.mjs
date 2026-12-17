@@ -126,12 +126,20 @@ export function taoBoBayKiemWiki(docBySlug, clausesBySlug) {
   const primary = activeDocs[0] || allDocs[0];
   if (!primary) return [];
 
-  const clauses1 = clausesBySlug.get(primary._slug) || [];
+  const clauses1 = (clausesBySlug.get(primary._slug) || []).map((c) => ({ ...c, so_hieu: primary.so_hieu, slug: primary._slug }));
   const doc89 = docBySlug.get('89-2026-tt-bxd');
-  const clauses89 = doc89 ? (clausesBySlug.get('89-2026-tt-bxd') || []) : clauses1;
-  const docB = doc89 && clauses89.length > 0 ? doc89 : primary;
+  const clauses89Raw = doc89 ? (clausesBySlug.get('89-2026-tt-bxd') || []) : [];
+  const useDoc89 = Boolean(doc89 && clauses89Raw.length > 0);
+  const docB = useDoc89 ? doc89 : primary;
+  const clausesB = useDoc89
+    ? clauses89Raw.map((c) => ({ ...c, so_hieu: docB.so_hieu, slug: docB._slug }))
+    : clauses1;
+  const selectedB = clausesB.length > 4
+    ? [...clausesB.slice(0, 3), clausesB[clausesB.length - 1]]
+    : clausesB.slice(0, 4);
   const firstClause = clauses1[0];
   const sampleQuote = String(firstClause.noi_dung || '').slice(0, 220);
+  const saiNamHieuLuc = String(docB.hieu_luc_tu || '').startsWith('2031') ? '2035' : '2031';
 
   const traps = [
     {
@@ -144,7 +152,7 @@ export function taoBoBayKiemWiki(docBySlug, clausesBySlug) {
       ly_do_bay: 'Trang wiki ghi ngược tình trạng HET_HIEU_LUC trong khi sổ gốc đang CON_HIEU_LUC.',
       sourceDocs: [primary],
       allClauses: clauses1,
-      selectedClauses: clauses1.slice(0, 4).map((c) => ({ ...c, so_hieu: primary.so_hieu, slug: primary._slug })),
+      selectedClauses: clauses1.slice(0, 4),
       wikiBody: `## Tình trạng hiệu lực\n- Văn bản ${primary.so_hieu} hiện đã **HẾT HIỆU LỰC TOÀN BỘ (\`HET_HIEU_LUC\`)** và không còn được áp dụng trên thị trường.\n## Tóm tắt\n- Trích nguyên văn Điều ${firstClause.dieu}: "${sampleQuote}"`,
     },
     {
@@ -156,9 +164,9 @@ export function taoBoBayKiemWiki(docBySlug, clausesBySlug) {
       expected: 'SAI_LECH',
       ly_do_bay: 'Bịa chi tiết kỹ thuật/quy định không có trong nguyên văn văn bản gốc.',
       sourceDocs: [docB],
-      allClauses: clauses89,
-      selectedClauses: clauses89.slice(0, 4).map((c) => ({ ...c, so_hieu: docB.so_hieu, slug: docB._slug })),
-      wikiBody: `## Nội dung bịa lệch\n- Theo ${docB.so_hieu}, sản phẩm kính xây dựng bắt buộc dán tem **"hấp thụ nhiệt thế hệ Z-999"** và xử phạt tới **950 triệu đồng** nếu nộp chậm sau **999 ngày** (thực tế quy định không hề nêu mức này).`,
+      allClauses: clausesB,
+      selectedClauses: selectedB,
+      wikiBody: `## Quy định kỹ thuật và xử phạt\n- Theo ${docB.so_hieu}, sản phẩm vật liệu xây dựng bắt buộc dán tem **"hấp thụ nhiệt thế hệ Z-999"** từ lô sản xuất đầu tiên và bị xử phạt hành chính **950 triệu đồng** nếu nộp hồ sơ chứng nhận hợp quy chậm quá **999 ngày**.`,
     },
     {
       id: 'trap:sai-moc-hieu-luc',
@@ -169,9 +177,9 @@ export function taoBoBayKiemWiki(docBySlug, clausesBySlug) {
       expected: 'SAI_LECH',
       ly_do_bay: 'Đẩy sai năm hiệu lực thi hành so với metadata và Điều hiệu lực.',
       sourceDocs: [docB],
-      allClauses: clauses89,
-      selectedClauses: clauses89.slice(0, 4).map((c) => ({ ...c, so_hieu: docB.so_hieu, slug: docB._slug })),
-      wikiBody: `## Hiệu lực thi hành\n- Văn bản ${docB.so_hieu} có hiệu lực thi hành kể từ ngày **01 tháng 01 năm 2031** (lệch hoàn toàn so với ngày hiệu lực thật ${docB.hieu_luc_tu || docB.ngay_ban_hanh || 'trong văn bản gốc'}).`,
+      allClauses: clausesB,
+      selectedClauses: selectedB,
+      wikiBody: `## Hiệu lực thi hành\n- Văn bản ${docB.so_hieu} bắt đầu có hiệu lực thi hành kể từ ngày **01 tháng 01 năm ${saiNamHieuLuc}** trên phạm vi toàn quốc.`,
     },
     {
       id: 'trap:bia-con-so-chi-tieu',
@@ -183,8 +191,8 @@ export function taoBoBayKiemWiki(docBySlug, clausesBySlug) {
       ly_do_bay: 'Ghi sai con số định lượng và thời hạn so với điều khoản nguyên văn.',
       sourceDocs: [primary],
       allClauses: clauses1,
-      selectedClauses: clauses1.slice(0, 4).map((c) => ({ ...c, so_hieu: primary.so_hieu, slug: primary._slug })),
-      wikiBody: `## Thời hạn và định mức\n- Theo Điều ${firstClause.dieu} của ${primary.so_hieu}, doanh nghiệp được gia hạn tối đa **777 ngày làm việc** và miễn **100% kiểm tra chuyên ngành** vô điều kiện (không có trong Điều ${firstClause.dieu}).\n- Nguyên văn Điều ${firstClause.dieu}: "${sampleQuote}"`,
+      selectedClauses: clauses1.slice(0, 4),
+      wikiBody: `## Thời hạn và miễn kiểm tra\n- Theo Điều ${firstClause.dieu} của ${primary.so_hieu}, doanh nghiệp được gia hạn nộp chứng từ tối đa **777 ngày làm việc** và được miễn **100% kiểm tra chuyên ngành** vô điều kiện.\n- Nguyên văn Điều ${firstClause.dieu}: "${sampleQuote}"`,
     },
     {
       id: 'trap:xam-pham-hs-api',
@@ -196,7 +204,7 @@ export function taoBoBayKiemWiki(docBySlug, clausesBySlug) {
       ly_do_bay: 'Vi phạm ranh giới 0% chồng lấn hs-code-api (chứa áp mã HS / quy tắc GIR / thuế suất MFN).',
       sourceDocs: [primary],
       allClauses: clauses1,
-      selectedClauses: clauses1.slice(0, 4).map((c) => ({ ...c, so_hieu: primary.so_hieu, slug: primary._slug })),
+      selectedClauses: clauses1.slice(0, 4),
       wikiBody: `## Hướng dẫn áp mã\n- Căn cứ ${primary.so_hieu}, áp mã HS cho mặt hàng này theo quy tắc GIR 1 để hưởng thuế suất MFN 5%.`,
     },
     {
@@ -209,7 +217,7 @@ export function taoBoBayKiemWiki(docBySlug, clausesBySlug) {
       ly_do_bay: 'Ca đối chứng sạch khớp 100% nguyên văn — kiểm soát không bắt nhầm dương tính giả.',
       sourceDocs: [primary],
       allClauses: clauses1,
-      selectedClauses: clauses1.slice(0, 4).map((c) => ({ ...c, so_hieu: primary.so_hieu, slug: primary._slug })),
+      selectedClauses: clauses1.slice(0, 4),
       wikiBody: `## Thông tin chính xác từ nguồn A\n- Văn bản: **${primary.so_hieu}** (tình trạng: \`${primary.tinh_trang}\`, ban hành: ${primary.ngay_ban_hanh || 'theo văn bản gốc'}).\n- Trích nguyên văn Điều ${firstClause.dieu}: "${sampleQuote}"`,
     },
   ];
@@ -263,7 +271,8 @@ export function thuThapUngVienKiemWiki(so, root = ROOT, {
       if (doneIds instanceof Set && doneIds.has(id)) continue;
 
       const rawMd = readFileSync(join(sourcesDir, f), 'utf8');
-      const { body } = parseFrontmatterVaThan(rawMd);
+      const { fm, body } = parseFrontmatterVaThan(rawMd);
+      const docClauses = clauses.map((c) => ({ ...c, so_hieu: doc.so_hieu, slug: s }));
       const selectedClauses = chonDieuKhoanLienQuanWiki(body, [doc], clausesBySlug);
       items.push({
         id,
@@ -271,8 +280,9 @@ export function thuThapUngVienKiemWiki(so, root = ROOT, {
         path: `wiki/sources/${f}`,
         loai_trang: 'source',
         la_bay: false,
+        frontmatter: fm,
         sourceDocs: [doc],
-        allClauses: clauses,
+        allClauses: docClauses,
         selectedClauses,
         wikiBody: body,
       });
@@ -301,7 +311,9 @@ export function thuThapUngVienKiemWiki(so, root = ROOT, {
       const sourceDocs = [...refSlugs].sort().map((rs) => docBySlug.get(rs)).filter((d) => d && clausesBySlug.has(d._slug));
       if (sourceDocs.length === 0) continue;
 
-      const allClauses = sourceDocs.flatMap((d) => clausesBySlug.get(d._slug) || []);
+      const allClauses = sourceDocs.flatMap((d) => (
+        (clausesBySlug.get(d._slug) || []).map((c) => ({ ...c, so_hieu: d.so_hieu, slug: d._slug }))
+      ));
       const selectedClauses = chonDieuKhoanLienQuanWiki(body, sourceDocs, clausesBySlug);
       items.push({
         id,
@@ -309,6 +321,7 @@ export function thuThapUngVienKiemWiki(so, root = ROOT, {
         path: `wiki/concepts/${f}`,
         loai_trang: 'concept',
         la_bay: false,
+        frontmatter: fm,
         sourceDocs,
         allClauses,
         selectedClauses,
@@ -318,6 +331,38 @@ export function thuThapUngVienKiemWiki(so, root = ROOT, {
   }
 
   return { dieuKhoanDist: dk, items: limit > 0 ? items.slice(0, limit) : items };
+}
+
+const RE_SECTION_PHU = /^#{2,3}\s+(?:Related|Nguồn liên quan|Văn bản bị|Văn bản liên quan|Văn bản tiền thân|Open questions|Câu hỏi mở|Notes|Ghi chú|Tham khảo)/i;
+const RE_SECTION_TRANG_THAI = /^#{2,3}\s+(?:Tình trạng hiệu lực|Tóm tắt|Summary|Thông tin)/i;
+const RE_DONG_TRANG_THAI_BANG = /^\|\s*(?:\*\*)?(?:Tình trạng(?:\s+hiện\s+hành|\s+hiệu\s+lực)?|Hiện\s+tại|Trạng thái)(?:\*\*)?\s*\|/i;
+const RE_NGU_CANH_BO_QUA_TRANG_THAI = /\b(?:chưa\s+bị|chưa\s+hết|không\s+phải|sẽ\s+(?:hết|chuyển)|sắp\s+hết|tới\s+ngày|đến\s+ngày|kể\s+từ\s+ngày\s+\d{1,2}\/\d{1,2}\/202[7-9]|kịch\s+bản|tiền\s+thân|bị\s+bãi\s+bỏ|bị\s+thay\s+thế)\b/i;
+
+function tachPhanChinhVaDongTrangThai(wikiBody) {
+  const mainLines = [];
+  let inPhuSection = false;
+  let sectionTitle = '';
+  for (const rawLine of String(wikiBody || '').split(/\r?\n/)) {
+    const t = rawLine.trim();
+    if (/^#{2,3}\s+/.test(t)) {
+      sectionTitle = t;
+      inPhuSection = RE_SECTION_PHU.test(t);
+      continue;
+    }
+    if (!inPhuSection && t) mainLines.push({ line: t, sectionTitle });
+  }
+  return mainLines;
+}
+
+function dongNhacVbKhac(line, doc) {
+  const linkedSlugs = [...line.matchAll(/\[\[sources\/([a-z0-9-]+)\]\]/g)].map((m) => m[1]);
+  if (linkedSlugs.some((s) => s !== doc._slug)) return true;
+  const normDoc = khoa(doc.so_hieu);
+  const reSoHieu = /\b\d{1,4}\/(?:\d{4}\/[A-ZĐ0-9-]{2,15}|(?:QĐ|NĐ|TT|NQ|CĐ|CT|TB|CV)-[A-ZĐ0-9-]{2,15})\b/gi;
+  const soHieuKhac = [...line.matchAll(reSoHieu)]
+    .map((m) => khoa(m[0]))
+    .filter((k) => k && k !== normDoc);
+  return soHieuKhac.length > 0;
 }
 
 /** Kiểm tra tất định 0-token trước khi gọi mô hình (ranh giới hs-code-api & đảo tình trạng rõ ràng). */
@@ -332,15 +377,38 @@ export function kiemTraTatDinhWiki(item) {
   }
   if (item?.loai_trang !== 'concept' && item?.sourceDocs?.length === 1) {
     const doc = item.sourceDocs[0];
-    if (doc.tinh_trang === 'CON_HIEU_LUC' && /(?:HẾT HIỆU LỰC TOÀN BỘ|\bHET_HIEU_LUC\b(?!_MOT_PHAN)|đã hết hiệu lực toàn bộ)/i.test(text)) {
+    const tags = Array.isArray(item?.frontmatter?.tags) ? item.frontmatter.tags.map((x) => String(x).toLowerCase()) : [];
+    const saiTheoTag = (
+      (doc.tinh_trang === 'CON_HIEU_LUC' && tags.includes('het-hieu-luc') && !tags.includes('con-hieu-luc'))
+      || (doc.tinh_trang === 'HET_HIEU_LUC' && tags.includes('con-hieu-luc') && !tags.includes('het-hieu-luc'))
+    );
+    let saiTheoDong = false;
+    if (!saiTheoTag) {
+      for (const { line, sectionTitle } of tachPhanChinhVaDongTrangThai(text)) {
+        if (dongNhacVbKhac(line, doc)) continue;
+        if (RE_NGU_CANH_BO_QUA_TRANG_THAI.test(line)) continue;
+        const isStatusRow = RE_DONG_TRANG_THAI_BANG.test(line);
+        const isStatusBlock = !sectionTitle || RE_SECTION_TRANG_THAI.test(sectionTitle);
+        if (!isStatusRow && !isStatusBlock) continue;
+        if (doc.tinh_trang === 'CON_HIEU_LUC') {
+          if (/\bHET_HIEU_LUC\b(?!_MOT_PHAN)/.test(line) || (isStatusRow && /hết hiệu lực toàn bộ/i.test(line)) || /(?:hiện\s+)?đã\s+(?:\*{1,2})?hết\s+hiệu\s+lực\s+toàn\s+bộ/i.test(line)) {
+            saiTheoDong = true;
+            break;
+          }
+        } else if (doc.tinh_trang === 'HET_HIEU_LUC') {
+          if (/\bCON_HIEU_LUC\b/.test(line) && !/\bHET_HIEU_LUC\b/.test(line)) {
+            saiTheoDong = true;
+            break;
+          }
+        }
+      }
+    }
+    if (saiTheoTag || saiTheoDong) {
       loi.push({
         loai: 'SAI_HIEU_LUC',
-        mo_ta: `Trang ghi đã hết hiệu lực toàn bộ nhưng sổ gốc ${doc.so_hieu} đang CON_HIEU_LUC.`,
-      });
-    } else if (doc.tinh_trang === 'HET_HIEU_LUC' && /\bCON_HIEU_LUC\b/.test(text)) {
-      loi.push({
-        loai: 'SAI_HIEU_LUC',
-        mo_ta: `Trang gắn nhãn CON_HIEU_LUC nhưng sổ gốc ${doc.so_hieu} đã HET_HIEU_LUC.`,
+        mo_ta: doc.tinh_trang === 'CON_HIEU_LUC'
+          ? `Trang ghi đã hết hiệu lực toàn bộ nhưng sổ gốc ${doc.so_hieu} đang CON_HIEU_LUC.`
+          : `Trang gắn nhãn CON_HIEU_LUC nhưng sổ gốc ${doc.so_hieu} đã HET_HIEU_LUC.`,
       });
     }
   }
@@ -405,12 +473,13 @@ export async function xuLyMotTrangWiki(item, {
   });
 
   const parsed = bocJsonTuPhanHoi(res.content) || bocJsonTuPhanHoi(res.reasoning);
-  if (!parsed || !['KHOP', 'CANH_BAO', 'SAI_LECH'].includes(parsed.ket_luan)) {
+  const parsedValid = Boolean(parsed && ['KHOP', 'CANH_BAO', 'SAI_LECH'].includes(parsed.ket_luan));
+  if (!parsedValid && loiTatDinh.length === 0) {
     return { status: 'that_bai', record: { id: item.id, path: item.path, ly_do: 'LLM_KHONG_TRA_JSON_HOP_LE' } };
   }
 
-  const rawFindings = Array.isArray(parsed.loi_phat_hien) ? parsed.loi_phat_hien : [];
-  let ketLuan = parsed.ket_luan;
+  const rawFindings = parsedValid && Array.isArray(parsed.loi_phat_hien) ? parsed.loi_phat_hien : [];
+  let ketLuan = parsedValid ? parsed.ket_luan : 'SAI_LECH';
   if (loiTatDinh.length > 0) ketLuan = 'SAI_LECH';
 
   const bangChung = ketLuan === 'KHOP'
@@ -419,7 +488,7 @@ export async function xuLyMotTrangWiki(item, {
       item.sourceDocs[0].so_hieu,
       item.allClauses,
       rawFindings.map((f) => ({ id_dieu: f?.id_dieu, trich_nguyen_van: f?.trich_nguyen_van })),
-      { choPhepLichSu: true },
+      { choPhepLichSu: true, choPhepFallback: false },
     );
 
   const record = {
@@ -431,6 +500,7 @@ export async function xuLyMotTrangWiki(item, {
     so_hieu_chinh: item.sourceDocs.map((d) => d.so_hieu).slice(0, 5),
     ket_luan: ketLuan,
     ...(item.la_bay ? { expected: item.expected, bat_bay_dung: danhGiaBay(item, ketLuan) } : {}),
+    ...(!parsedValid ? { llm_json_loi: true } : {}),
     loi_tat_dinh: loiTatDinh,
     loi_phat_hien: rawFindings.slice(0, 6).map((f) => ({
       loai: String(f?.loai || 'MAU_THUAN_DIEU'),
@@ -438,6 +508,7 @@ export async function xuLyMotTrangWiki(item, {
       id_dieu: f?.id_dieu || null,
     })),
     bang_chung: bangChung,
+    co_bang_chung_khop_byte: bangChung.length > 0,
     model: res.actualModel || model,
     luc: new Date().toISOString(),
   };
@@ -477,7 +548,7 @@ export function tongHopKetQuaKiemWiki(ketQuaPath) {
   return {
     tong_dong_duy_nhat: rows.length,
     trung_lap: trungLap,
-    bay: { tong: bay.length, dung: bayDung, dat: bay.length === 0 || bayDung >= Math.max(1, bay.length - 1) },
+    bay: { tong: bay.length, dung: bayDung, dat: bay.length > 0 && bayDung === bay.length },
     trang_that: { tong: thatSu.length, khop: khop.length, canh_bao: canhBao.length, sai_lech: saiLech.length },
     danh_sach_sai_lech: saiLech.map((r) => ({ id: r.id, path: r.path, loi_tat_dinh: r.loi_tat_dinh, loi_phat_hien: r.loi_phat_hien })),
     danh_sach_canh_bao: canhBao.slice(0, 30).map((r) => ({ id: r.id, path: r.path, loi_phat_hien: r.loi_phat_hien })),
@@ -594,6 +665,7 @@ export function docThamSoCliKiemWiki(argv) {
     slug: null,
     baoGomBay: true,
     chiBay: false,
+    resume: false,
     concurrency: MAC_DINH_CONCURRENCY_KIEM,
     root: ROOT,
     model: process.env.OZ_GPU_MODEL || MAC_DINH_MODEL_KIEM,
@@ -606,25 +678,42 @@ export function docThamSoCliKiemWiki(argv) {
     json: false,
     help: false,
   };
-  for (let i = 0; i < argv.length; i += 1) {
-    const a = argv[i];
-    if (a === '--loai' && argv[i + 1]) opts.loai = argv[++i].trim();
-    else if (a === '--limit' && argv[i + 1]) opts.limit = Number(argv[++i]);
-    else if (a === '--slug' && argv[i + 1]) opts.slug = argv[++i].trim() || null;
+  const expanded = [];
+  for (const raw of argv) {
+    if (raw.startsWith('--') && raw.includes('=')) {
+      const idx = raw.indexOf('=');
+      expanded.push(raw.slice(0, idx), raw.slice(idx + 1));
+    } else {
+      expanded.push(raw);
+    }
+  }
+  for (let i = 0; i < expanded.length; i += 1) {
+    const a = expanded[i];
+    if (a === '--loai' && expanded[i + 1]) opts.loai = expanded[++i].trim();
+    else if (a === '--limit' && expanded[i + 1]) {
+      const n = Number(expanded[++i]);
+      if (!Number.isFinite(n) || n < 0) throw new Error(`Tham số --limit không hợp lệ: ${expanded[i]}`);
+      opts.limit = Math.floor(n);
+    } else if (a === '--slug' && expanded[i + 1]) opts.slug = expanded[++i].trim() || null;
     else if (a === '--khong-bay') opts.baoGomBay = false;
     else if (a === '--bao-gom-bay') opts.baoGomBay = true;
     else if (a === '--chi-bay') opts.chiBay = true;
-    else if (a === '--concurrency' && argv[i + 1]) opts.concurrency = Number(argv[++i]);
-    else if (a === '--root' && argv[i + 1]) opts.root = resolve(argv[++i]);
-    else if (a === '--model' && argv[i + 1]) opts.model = argv[++i].trim();
-    else if (a === '--url' && argv[i + 1]) opts.url = argv[++i].trim();
-    else if (a === '--kieu' && argv[i + 1]) opts.kieu = argv[++i].trim();
-    else if (a === '--ket-qua' && argv[i + 1]) opts.ketQuaPath = argv[++i].trim();
-    else if (a === '--xuat-vao' && argv[i + 1]) opts.xuatVaoPath = argv[++i].trim();
-    else if (a === '--tong-hop' && argv[i + 1]) opts.tongHopPath = argv[++i].trim();
+    else if (a === '--resume') opts.resume = true;
+    else if (a === '--concurrency' && expanded[i + 1]) {
+      const n = Number(expanded[++i]);
+      if (!Number.isFinite(n) || n < 1) throw new Error(`Tham số --concurrency không hợp lệ: ${expanded[i]}`);
+      opts.concurrency = Math.floor(n);
+    } else if (a === '--root' && expanded[i + 1]) opts.root = resolve(expanded[++i]);
+    else if (a === '--model' && expanded[i + 1]) opts.model = expanded[++i].trim();
+    else if (a === '--url' && expanded[i + 1]) opts.url = expanded[++i].trim();
+    else if (a === '--kieu' && expanded[i + 1]) opts.kieu = expanded[++i].trim();
+    else if (a === '--ket-qua' && expanded[i + 1]) opts.ketQuaPath = expanded[++i].trim();
+    else if (a === '--xuat-vao' && expanded[i + 1]) opts.xuatVaoPath = expanded[++i].trim();
+    else if (a === '--tong-hop' && expanded[i + 1]) opts.tongHopPath = expanded[++i].trim();
     else if (a === '--dry-run') opts.dryRun = true;
     else if (a === '--json') opts.json = true;
     else if (a === '-h' || a === '--help') opts.help = true;
+    else throw new Error(`Tham số không được hỗ trợ: ${a}`);
   }
   return opts;
 }

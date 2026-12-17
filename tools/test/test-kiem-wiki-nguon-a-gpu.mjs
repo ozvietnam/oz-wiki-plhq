@@ -1,6 +1,7 @@
 // Kiểm thử đơn vị & tích hợp cho `tools/kiem-wiki-nguon-a-gpu.mjs`
 // (bộ bẫy hiệu chuẩn, kiểm tất định 0-token, ghim bằng chứng byte, chạy tiếp không trùng `id`, chế độ sparse-checkout).
-import { cpSync, existsSync, mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { existsSync, mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { napSo, ROOT } from '../lib/registry.mjs';
@@ -13,6 +14,7 @@ import {
   parseFrontmatterVaThan,
   thuThapUngVienKiemWiki,
   tongHopKetQuaKiemWiki,
+  xuLyMotTrangWiki,
 } from '../kiem-wiki-nguon-a-gpu.mjs';
 
 let pass = 0;
@@ -67,6 +69,18 @@ check(
   && detBadHs.some((x) => x.loai === 'XAM_PHAM_HS_API')
   && detBadHs.some((x) => x.loai === 'SAI_HIEU_LUC'),
   JSON.stringify(detBadHs),
+);
+
+// 3b. Kiểm tất định trên toàn kho 726 trang thật = 0 dương tính giả + bộ bẫy không tự khai đáp án
+const realOnly = realCands.items.filter((x) => !x.la_bay);
+const realDetHits = realOnly.map((x) => ({ path: x.path, loi: kiemTraTatDinhWiki(x) })).filter((x) => x.loi.length > 0);
+const trapLeak = realCands.items
+  .filter((x) => x.la_bay)
+  .some((t) => /nội dung bịa lệch|thực tế quy định không hề|lệch hoàn toàn so với ngày|không có trong Điều/i.test(t.wikiBody));
+check(
+  '3b. Toàn kho 726 trang thật đạt 0 dương tính giả tất định và 6 ca bẫy không tự lộ đáp án',
+  realDetHits.length === 0 && !trapLeak,
+  `realDetHits=${JSON.stringify(realDetHits)} trapLeak=${trapLeak}`,
 );
 
 // 4. Kiểm tích hợp trên kho cô lập (mô phỏng sparse-checkout không có raw/ và dist/):
@@ -197,8 +211,135 @@ try {
     && summary.bay.tong === 6 && summary.bay.dung === 6 && summary.bay.dat === true
     && summary.trang_that.sai_lech === 1 && summary.trang_that.khop === 1
     && saiLechRow?.bang_chung?.[0]?.trich_nguyen_van === cl1
+    && saiLechRow?.bang_chung?.[0]?.so_hieu === '89/2026/TT-BXD'
     && cliOpts.chiBay === true && cliOpts.loai === 'sources' && cliOpts.limit === 10,
     JSON.stringify({ run1: run1.thong_ke, run2: run2.thong_ke, summary }),
+  );
+
+  // 5. Concept đa nguồn giữ đúng số hiệu văn bản thứ 2, không fallback bừa khi trích bịa, giữ lỗi tất định khi LLM hỏng JSON
+  const docA = { _slug: '01-2026-nd-cp', so_hieu: '01/2026/NĐ-CP', tinh_trang: 'CON_HIEU_LUC' };
+  const docB = { _slug: '02-2026-tt-btc', so_hieu: '02/2026/TT-BTC', tinh_trang: 'CON_HIEU_LUC' };
+  const clA = 'Điều 1. Quy định chung về thủ tục hành chính liên quan đến hàng hóa xuất nhập khẩu tại cửa khẩu.';
+  const clB = 'Điều 5. Doanh nghiệp nộp hồ sơ hoàn thuế trong thời hạn ba mươi ngày kể từ ngày thông quan hàng hóa.';
+  const multiConceptItem = {
+    id: 'wiki:concepts/da-nguon-test',
+    slug: 'da-nguon-test',
+    path: 'wiki/concepts/da-nguon-test.md',
+    loai_trang: 'concept',
+    la_bay: false,
+    sourceDocs: [docA, docB],
+    allClauses: [
+      { id: 'vb:01-2026-nd-cp:d:1', dieu: 1, noi_dung: clA, so_hieu: docA.so_hieu, slug: docA._slug },
+      { id: 'vb:02-2026-tt-btc:d:5', dieu: 5, noi_dung: clB, so_hieu: docB.so_hieu, slug: docB._slug },
+    ],
+    selectedClauses: [
+      { id: 'vb:01-2026-nd-cp:d:1', dieu: 1, noi_dung: clA, so_hieu: docA.so_hieu, slug: docA._slug },
+      { id: 'vb:02-2026-tt-btc:d:5', dieu: 5, noi_dung: clB, so_hieu: docB.so_hieu, slug: docB._slug },
+    ],
+    wikiBody: 'Thời hạn nộp hồ sơ hoàn thuế là 90 ngày.',
+  };
+  const cfgMock = { proto: 'ollama', baseUrl: 'http://127.0.0.1:11437', apiKey: '' };
+  const resMulti = await xuLyMotTrangWiki(multiConceptItem, {
+    cfg: cfgMock,
+    model: 'qwen3.5:9b',
+    sleepImpl: async () => {},
+    fetchImpl: async () => new Response(JSON.stringify({
+      model: 'qwen3.5:9b',
+      message: {
+        content: JSON.stringify({
+          ket_luan: 'SAI_LECH',
+          loi_phat_hien: [{
+            loai: 'SAI_SO_LIEU',
+            mo_ta: 'Ghi sai thời hạn 30 ngày thành 90 ngày.',
+            id_dieu: 'vb:02-2026-tt-btc:d:5',
+            trich_nguyen_van: clB,
+          }],
+        }),
+      },
+    }), { status: 200 }),
+  });
+  const resNoQuote = await xuLyMotTrangWiki(multiConceptItem, {
+    cfg: cfgMock,
+    model: 'qwen3.5:9b',
+    sleepImpl: async () => {},
+    fetchImpl: async () => new Response(JSON.stringify({
+      model: 'qwen3.5:9b',
+      message: {
+        content: JSON.stringify({
+          ket_luan: 'SAI_LECH',
+          loi_phat_hien: [{
+            loai: 'SAI_SO_LIEU',
+            mo_ta: 'Trích dẫn không tồn tại.',
+            id_dieu: 'vb:02-2026-tt-btc:d:5',
+            trich_nguyen_van: 'Đoạn văn bản bịa không hề xuất hiện trong điều khoản gốc nào hết',
+          }],
+        }),
+      },
+    }), { status: 200 }),
+  });
+  const resBadJsonDet = await xuLyMotTrangWiki({
+    ...multiConceptItem,
+    id: 'wiki:sources/hs-bad-json',
+    loai_trang: 'source',
+    sourceDocs: [docA],
+    wikiBody: 'Hướng dẫn áp mã HS cho mặt hàng này theo quy tắc GIR 1.',
+  }, {
+    cfg: cfgMock,
+    model: 'qwen3.5:9b',
+    sleepImpl: async () => {},
+    fetchImpl: async () => new Response(JSON.stringify({
+      model: 'qwen3.5:9b',
+      message: { content: 'NOT JSON' },
+    }), { status: 200 }),
+  });
+  check(
+    '5. Concept đa nguồn giữ đúng số hiệu văn bản thứ 2, tắt fallback bịa & bảo toàn lỗi tất định khi LLM trả JSON hỏng',
+    resMulti.status === 'xong'
+    && resMulti.record.bang_chung?.[0]?.so_hieu === '02/2026/TT-BTC'
+    && resMulti.record.bang_chung?.[0]?.id_dieu === 'vb:02-2026-tt-btc:d:5'
+    && resNoQuote.status === 'xong'
+    && resNoQuote.record.bang_chung.length === 0
+    && resNoQuote.record.co_bang_chung_khop_byte === false
+    && resBadJsonDet.status === 'xong'
+    && resBadJsonDet.record.ket_luan === 'SAI_LECH'
+    && resBadJsonDet.record.llm_json_loi === true
+    && resBadJsonDet.record.loi_tat_dinh?.some((l) => l.loai === 'XAM_PHAM_HS_API'),
+    JSON.stringify({ resMulti: resMulti.record, resNoQuote: resNoQuote.record, resBadJsonDet: resBadJsonDet.record }),
+  );
+
+  // 6. Kiểm tra âm tính --tong-hop (rớt 1/6 bẫy, 0 bẫy, trùng id) + CLI --flag=val, --resume & từ chối tham số lạ
+  const kq5Of6 = join(tmp, 'ket-qua-5of6.jsonl');
+  const kq0Trap = join(tmp, 'ket-qua-0trap.jsonl');
+  const kqDup = join(tmp, 'ket-qua-dup.jsonl');
+  const trapLines = rows.filter((r) => r.la_bay).map((r, i) => ({ ...r, bat_bay_dung: i !== 0 }));
+  writeFileSync(kq5Of6, `${trapLines.map((x) => JSON.stringify(x)).join('\n')}\n`, 'utf8');
+  writeFileSync(kq0Trap, `${JSON.stringify({ id: 'wiki:sources/89-2026-tt-bxd', la_bay: false, ket_luan: 'KHOP' })}\n`, 'utf8');
+  writeFileSync(kqDup, `${rows.filter((r) => r.la_bay).concat([rows[0]]).map((x) => JSON.stringify(x)).join('\n')}\n`, 'utf8');
+
+  const s5 = tongHopKetQuaKiemWiki(kq5Of6);
+  const s0 = tongHopKetQuaKiemWiki(kq0Trap);
+  const sDup = tongHopKetQuaKiemWiki(kqDup);
+  let exit5 = 0;
+  try {
+    execFileSync(process.execPath, [join(ROOT, 'tools', 'kiem-wiki-nguon-a-gpu.mjs'), '--tong-hop', kq5Of6], { stdio: 'pipe' });
+  } catch (e) {
+    exit5 = e.status;
+  }
+  const cliEq = docThamSoCliKiemWiki(['--url=http://127.0.0.1:11437', '--limit=15', '--resume']);
+  let badFlagThrew = false;
+  try {
+    docThamSoCliKiemWiki(['--luong-khong-ton-tai']);
+  } catch {
+    badFlagThrew = true;
+  }
+  check(
+    '6. --tong-hop chấm chặt 6/6 bẫy (5/6 & 0 bẫy trả dat=false + exit 1), bắt trùng id và hỗ trợ --flag=val/--resume',
+    s5.bay.dung === 5 && s5.bay.dat === false && exit5 === 1
+    && s0.bay.tong === 0 && s0.bay.dat === false
+    && sDup.trung_lap === 1
+    && cliEq.url === 'http://127.0.0.1:11437' && cliEq.limit === 15 && cliEq.resume === true
+    && badFlagThrew === true,
+    JSON.stringify({ s5: s5.bay, s0: s0.bay, sDup: sDup.trung_lap, exit5, cliEq, badFlagThrew }),
   );
 } finally {
   rmSync(tmp, { recursive: true, force: true });

@@ -207,7 +207,7 @@ export function timToaDoTrongNoiDung(noiDung, candidateQuote) {
 /**
  * Ghim tối đa 3 bằng chứng khớp 100% `noi_dung.slice(start, end) === trich_nguyen_van` + SHA-256.
  */
-export function ghimBangChungBangByte(soHieu, clauses, trichDanList = [], { choPhepLichSu = false } = {}) {
+export function ghimBangChungBangByte(soHieu, clauses, trichDanList = [], { choPhepLichSu = false, choPhepFallback = true } = {}) {
   const byId = new Map((clauses || []).map((c) => [c.id, c]));
   const bangChung = [];
   const seenKeys = new Set();
@@ -234,7 +234,7 @@ export function ghimBangChungBangByte(soHieu, clauses, trichDanList = [], { choP
       if (seenKeys.has(key)) break;
       seenKeys.add(key);
       bangChung.push({
-        so_hieu: soHieu,
+        so_hieu: c.so_hieu || soHieu,
         id_dieu: c.id,
         vi_tri: [start, end],
         trich_nguyen_van: slice,
@@ -246,7 +246,7 @@ export function ghimBangChungBangByte(soHieu, clauses, trichDanList = [], { choP
   }
 
   // Fallback tất định nếu LLM diễn giải lại hoàn toàn thay vì chép nguyên văn
-  if (bangChung.length === 0) {
+  if (choPhepFallback && bangChung.length === 0) {
     for (const c of clauses || []) {
       const text = String(c.noi_dung || '');
       if (text.trim().length < 25) continue;
@@ -259,7 +259,7 @@ export function ghimBangChungBangByte(soHieu, clauses, trichDanList = [], { choP
       if (end - start >= 20) {
         const slice = text.slice(start, end);
         bangChung.push({
-          so_hieu: soHieu,
+          so_hieu: c.so_hieu || soHieu,
           id_dieu: c.id,
           vi_tri: [start, end],
           trich_nguyen_van: slice,
