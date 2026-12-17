@@ -101,10 +101,11 @@ export function suyRaKieuEndpoint(baseUrl, apiKey, explicitProto = null) {
 }
 
 function chonModelSoatOllama(baseUrl, hoViet) {
+  const isQwen = hoViet === 'alibaba-qwen' || hoViet === 'qwen';
   if (/:11439(?:\/|$)/.test(String(baseUrl || ''))) {
-    return hoViet === 'qwen' ? 'gemma4:31b' : 'qwen4:35b-a3b';
+    return isQwen ? 'gemma4:31b' : 'qwen4:35b-a3b';
   }
-  return hoViet === 'qwen' ? 'phi4:14b' : 'qwen3.5:9b';
+  return isQwen ? 'phi4:14b' : 'qwen3.5:9b';
 }
 
 export function docCauHinhKetNoiPha2({
