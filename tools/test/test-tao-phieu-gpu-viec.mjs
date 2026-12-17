@@ -28,9 +28,13 @@ function check(name, cond, detail = '') {
 const ketQuaKiem = DANH_SACH_PHIEU_68_TRO_DI.map((p) => ({ ten: p.ten, ...kiemTraPhieuGpuViec(p) }));
 const uniqueTen = new Set(DANH_SACH_PHIEU_68_TRO_DI.map((p) => p.ten));
 const cli0 = dungLenhCliGpuViec(DANH_SACH_PHIEU_68_TRO_DI[0]);
-const pay72 = taoPayloadDangKyGpu(DANH_SACH_PHIEU_68_TRO_DI.find((p) => p.lan === '72g'));
+const phieuDem = DANH_SACH_PHIEU_68_TRO_DI.find((p) => p.chiDem);
+const payDem = taoPayloadDangKyGpu(phieuDem);
+const payMoRong = taoPayloadDangKyGpu(DANH_SACH_PHIEU_68_TRO_DI.find((p) => p.ten === 'a1-ngu-mo-pha-2-mo-rong-72g-v2'));
+const payKiem72 = taoPayloadDangKyGpu(DANH_SACH_PHIEU_68_TRO_DI.find((p) => p.ten === 'kiem-wiki-nguon-a-72g-v2'));
+const kiemPayDem = kiemTraPhieuGpuViec({ ...phieuDem, thuMuc: payDem.thuMuc, vao: payDem.vao });
 check(
-  '1. 5 phiếu chuẩn #68+ đạt 10/10 điều kiện, không trùng tên và xuất đúng payload/CLI',
+  '1. 5 phiếu chuẩn #68+ đạt 10/10 điều kiện, không trùng tên và xuất đúng payload/CLI cho .131',
   DANH_SACH_PHIEU_68_TRO_DI.length === 5
     && uniqueTen.size === 5
     && ketQuaKiem.every((x) => x.hopLe)
@@ -39,8 +43,14 @@ check(
     && cli0.includes('\\$OZ_GPU_KET_QUA')
     && cli0.includes('--bo-thi-mat')
     && cli0.includes('--vao')
-    && pay72.khungGio === 'dem',
-  JSON.stringify(ketQuaKiem.filter((x) => !x.hopLe)),
+    && payDem.khungGio === 'dem'
+    && payMoRong.khungGio === ''
+    && payKiem72.khungGio === ''
+    && payDem.thuMuc === ''
+    && payDem.vao === 'vao.jsonl'
+    && payMoRong.lenh.includes('--model-soat qwen4:35b-a3b')
+    && kiemPayDem.hopLe,
+  JSON.stringify({ errors: ketQuaKiem.filter((x) => !x.hopLe), payDemThuMuc: payDem.thuMuc, payDemVao: payDem.vao, kiemPayDem }),
 );
 
 // 2. Âm tính: chặn mọi lỗi từng gặp ở đợt 17/12 (#49/#51/thiếu --vao/IP cứng)
@@ -52,7 +62,7 @@ const badVao = kiemTraPhieuGpuViec({ ...phieuMau, vao: '', lenh: phieuMau.lenh.r
 const badNoScore = kiemTraPhieuGpuViec({ ...phieuMau, lenh: phieuMau.lenh.split('&&')[0].trim() });
 const badCone = kiemTraPhieuGpuViec({ ...phieuMau, lenh: phieuMau.lenh.replace('--no-cone ', '') });
 const badModel = kiemTraPhieuGpuViec({ ...phieuMau, lan: '16g', moHinh: 'gemma4:31b' });
-const bad72Dem = kiemTraPhieuGpuViec({ ...DANH_SACH_PHIEU_68_TRO_DI[2], chiDem: false });
+const bad72Dem = kiemTraPhieuGpuViec({ ...DANH_SACH_PHIEU_68_TRO_DI[4], uocPhut: 90, chiDem: false });
 check(
   '2. Cổng kiểm chặn chuẩn xác mọi sai phạm (lộ card/mô hình/16g/gpu ở --mo-ta-ceo, --bo-thi-mat né nghiệp vụ, thiếu --vao/--tong-hop/--no-cone/sai làn)',
   !badMoTa.hopLe && badMoTa.loi.some((x) => x.includes('--mo-ta-ceo'))

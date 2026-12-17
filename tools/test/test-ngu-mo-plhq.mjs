@@ -699,6 +699,60 @@ try {
         && cliVao.tongHopPath === 'ket-qua.jsonl'
         && sum17.dat === true && sum17.da_luu === 1,
         JSON.stringify({ seenQwenOpts, seenGemmaOpts, cliVao, sum17 }));
+
+      // 18. Khi OZ_GPU_URL=:11439 (làn 72g), soat ưu tiên cổng cục bộ (không rò 9Router) & tự chọn qwen4:35b-a3b hợp lệ trên 72g
+      const r9LeakPath = join(tmpSig, 'r9-leak.env');
+      writeFileSync(r9LeakPath, 'OZ_9ROUTER_BASE_URL=http://192.168.1.125:20128/v1\nOZ_9ROUTER_API_KEY=k-test\n', 'utf8');
+      const cfgGpuLocal = docCauHinhKetNoiPha2({
+        env: { OZ_GPU_URL: 'http://127.0.0.1:11439' },
+        envPath: r9LeakPath,
+      });
+      const seenModels72g = [];
+      rmSync(join(tmpSig, 'data', 'dream-de-xuat'), { recursive: true, force: true });
+      const r72Soat = await chayNguMoPha2({
+        root: tmpSig,
+        limit: 1,
+        concurrency: 1,
+        vietUrl: 'http://127.0.0.1:11439',
+        soatUrl: 'http://127.0.0.1:11439',
+        modelViet: 'gemma4:31b',
+        modelSoat: 'oz-nhe',
+        ketQuaPath: join(tmpSig, 'kq-72g.jsonl'),
+        today: '2026-12-16',
+        sleepImpl: async () => {},
+        fetchImpl: async (_u, init) => {
+          const body = JSON.parse(init.body);
+          seenModels72g.push(body.model);
+          if (body.model === 'gemma4:31b') {
+            const isDoc89 = body.messages.some((m) => m.content.includes('89/2026/TT-BTC'));
+            return new Response(JSON.stringify({
+              model: 'gemma4:31b',
+              message: {
+                content: JSON.stringify({
+                  loai_de_xuat: 'HO_SO_WIKI_MOI',
+                  tom_tat_de_xuat: isDoc89
+                    ? 'Doanh nghiệp xuất nhập khẩu nộp hồ sơ khai báo trước khi hàng đến cửa khẩu.'
+                    : 'Người khai hải quan lưu giữ chứng từ điện tử trong thời hạn năm năm.',
+                  trich_dan: [{
+                    id_dieu: isDoc89 ? 'vb:89-2026-tt-btc:d:1' : 'vb:90-2026-tt-btc:d:1',
+                    trich_nguyen_van: isDoc89 ? clSig1 : clSig2,
+                  }],
+                }),
+              },
+            }), { status: 200 });
+          }
+          return new Response(JSON.stringify({
+            model: body.model,
+            message: { content: JSON.stringify({ ket_qua_soat_cheo: 'DAT', nhan_xet_soat_cheo: 'Đạt trên 72g.' }) },
+          }), { status: 200 });
+        },
+      });
+      check('18. Làn 72g (:11439) giữ soat cục bộ khi có OZ_GPU_URL và tự map oz-nhe -> qwen4:35b-a3b (tránh 403 qwen3.5:9b)',
+        cfgGpuLocal.soat.baseUrl === 'http://127.0.0.1:11439'
+        && seenModels72g.includes('qwen4:35b-a3b')
+        && !seenModels72g.includes('qwen3.5:9b')
+        && r72Soat.da_luu.length === 1,
+        JSON.stringify({ cfgGpuLocalSoat: cfgGpuLocal.soat, seenModels72g, daLuu: r72Soat.da_luu.length }));
     } finally {
       for (const [k, v] of Object.entries(savedEnv)) {
         if (v === undefined) delete process.env[k];

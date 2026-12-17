@@ -100,6 +100,13 @@ export function suyRaKieuEndpoint(baseUrl, apiKey, explicitProto = null) {
   return 'openai';
 }
 
+function chonModelSoatOllama(baseUrl, hoViet) {
+  if (/:11439(?:\/|$)/.test(String(baseUrl || ''))) {
+    return hoViet === 'qwen' ? 'gemma4:31b' : 'qwen4:35b-a3b';
+  }
+  return hoViet === 'qwen' ? 'phi4:14b' : 'qwen3.5:9b';
+}
+
 export function docCauHinhKetNoiPha2({
   env = process.env,
   envPath = null,
@@ -117,7 +124,7 @@ export function docCauHinhKetNoiPha2({
   const vietProto = suyRaKieuEndpoint(rawVietUrl, vietKey, vietKieu);
 
   const rawSoatUrl = String(
-    soatUrl || (config9Router ? config9Router.baseUrl : env.OZ_GPU_SOAT_URL || r9.baseUrl) || env.OZ_GPU_SOAT_URL || rawVietUrl,
+    soatUrl || (config9Router ? config9Router.baseUrl : env.OZ_GPU_SOAT_URL || (env.OZ_GPU_URL ? rawVietUrl : r9.baseUrl)) || env.OZ_GPU_SOAT_URL || rawVietUrl,
   ).trim().replace(/\/+$/, '');
   const soatKey = rawSoatUrl === r9.baseUrl ? r9.apiKey : String(env.OZ_GPU_SOAT_API_KEY || '').trim();
   const soatProto = suyRaKieuEndpoint(rawSoatUrl, soatKey, soatKieu);
@@ -741,8 +748,10 @@ async function xuLyMotVanBanPha2(item, {
     }
 
     const actualViet = vietRes.actualModel || modelViet;
-    const modelSoatThuc = (modelSoat === MAC_DINH_MODEL_SOAT && soatConn?.proto === 'ollama') ? 'qwen3.5:9b' : modelSoat;
     const hoViet = chuanHoaHoMoHinh(actualViet);
+    const modelSoatThuc = (modelSoat === MAC_DINH_MODEL_SOAT && soatConn?.proto === 'ollama')
+      ? chonModelSoatOllama(soatConn.baseUrl, hoViet)
+      : modelSoat;
     const hoSoatDuKien = chuanHoaHoMoHinh(modelSoatThuc);
     if (hoViet && hoSoatDuKien && hoViet === hoSoatDuKien) {
       return {
