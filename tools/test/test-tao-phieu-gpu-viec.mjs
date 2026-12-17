@@ -1,7 +1,8 @@
 // Kiểm thử đơn vị cho `tools/tao-phieu-gpu-viec.mjs` (10 điều kiện chuẩn phiếu `#68+`)
 // và giới hạn kích thước `docs/roadmap.md` (`<= 80 dòng / 8 KB`) + `docs/activeContext.md` (`<= 60 dòng / 6 KB`).
 import { execFileSync } from 'node:child_process';
-import { existsSync, readFileSync, statSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { ROOT } from '../lib/registry.mjs';
 import {
@@ -49,18 +50,20 @@ const badMoTaGpu = kiemTraPhieuGpuViec({ ...phieuMau, moTaCeo: 'Chạy 16g trên
 const badBoThiMat = kiemTraPhieuGpuViec({ ...phieuMau, boThiMat: 'Không dữ liệu khách hàng, chỉ đọc công khai' });
 const badVao = kiemTraPhieuGpuViec({ ...phieuMau, vao: '', lenh: phieuMau.lenh.replace('--vao "$PWD/vao.jsonl"', '') });
 const badNoScore = kiemTraPhieuGpuViec({ ...phieuMau, lenh: phieuMau.lenh.split('&&')[0].trim() });
+const badCone = kiemTraPhieuGpuViec({ ...phieuMau, lenh: phieuMau.lenh.replace('--no-cone ', '') });
 const badModel = kiemTraPhieuGpuViec({ ...phieuMau, lan: '16g', moHinh: 'gemma4:31b' });
 const bad72Dem = kiemTraPhieuGpuViec({ ...DANH_SACH_PHIEU_68_TRO_DI[2], chiDem: false });
 check(
-  '2. Cổng kiểm chặn chuẩn xác mọi sai phạm (lộ card/mô hình/16g/gpu ở --mo-ta-ceo, --bo-thi-mat né nghiệp vụ, thiếu --vao/--tong-hop/sai làn)',
+  '2. Cổng kiểm chặn chuẩn xác mọi sai phạm (lộ card/mô hình/16g/gpu ở --mo-ta-ceo, --bo-thi-mat né nghiệp vụ, thiếu --vao/--tong-hop/--no-cone/sai làn)',
   !badMoTa.hopLe && badMoTa.loi.some((x) => x.includes('--mo-ta-ceo'))
     && !badMoTaGpu.hopLe && badMoTaGpu.loi.some((x) => x.includes('--mo-ta-ceo'))
     && !badBoThiMat.hopLe && badBoThiMat.loi.some((x) => x.includes('--bo-thi-mat'))
     && !badVao.hopLe && badVao.loi.some((x) => x.includes('--vao'))
     && !badNoScore.hopLe && badNoScore.loi.some((x) => x.includes('--tong-hop'))
+    && !badCone.hopLe && badCone.loi.some((x) => x.includes('--no-cone'))
     && !badModel.hopLe && badModel.loi.some((x) => x.includes('làn 16g'))
     && !bad72Dem.hopLe && bad72Dem.loi.some((x) => x.includes('--chi-dem')),
-  JSON.stringify({ badMoTa, badBoThiMat, badVao, badNoScore, badModel, bad72Dem }),
+  JSON.stringify({ badMoTa, badBoThiMat, badVao, badNoScore, badCone, badModel, bad72Dem }),
 );
 
 // 3. Kiểm tra CLI trực tiếp exits 0 & không rò rỉ dữ liệu nhạy cảm
@@ -83,6 +86,51 @@ check(
     && has5Tiers && acRaw.includes('tao-phieu-gpu-viec.mjs'),
   JSON.stringify({ rmLines, rmBytes: statSync(rmPath).size, acLines, acBytes: statSync(acPath).size, has5Tiers }),
 );
+
+// 5. Mô phỏng thật sparse-checkout từ bản cone lỗi -> tự sửa bằng --no-cone giữ tools/ & bỏ raw/dist/bao-cao
+const tmpGit = mkdtempSync(join(tmpdir(), 'sparse-nocone-'));
+try {
+  const srcRepo = join(tmpGit, 'src');
+  const dstRepo = join(tmpGit, 'dst');
+  mkdirSync(join(srcRepo, 'tools'), { recursive: true });
+  mkdirSync(join(srcRepo, 'raw'), { recursive: true });
+  mkdirSync(join(srcRepo, 'dist'), { recursive: true });
+  mkdirSync(join(srcRepo, 'bao-cao'), { recursive: true });
+  writeFileSync(join(srcRepo, 'package.json'), '{"name":"t"}\n', 'utf8');
+  writeFileSync(join(srcRepo, 'tools', 'kiem-wiki-nguon-a-gpu.mjs'), '// ok\n', 'utf8');
+  writeFileSync(join(srcRepo, 'raw', 'x.bin'), 'x', 'utf8');
+  writeFileSync(join(srcRepo, 'dist', 'd.json'), '{}', 'utf8');
+  writeFileSync(join(srcRepo, 'bao-cao', 'b.md'), '# b\n', 'utf8');
+  execFileSync('git', ['-C', srcRepo, 'init', '-q']);
+  execFileSync('git', ['-C', srcRepo, 'config', 'user.email', 'test@oz.local']);
+  execFileSync('git', ['-C', srcRepo, 'config', 'user.name', 'Test']);
+  execFileSync('git', ['-C', srcRepo, 'add', '.']);
+  execFileSync('git', ['-C', srcRepo, 'commit', '-q', '-m', 'init']);
+  execFileSync('git', ['clone', '--depth', '1', '--no-local', '--sparse', srcRepo, dstRepo], { stdio: 'pipe' });
+  try {
+    execFileSync('git', ['-C', dstRepo, 'sparse-checkout', 'set', '/*', '!raw/', '!dist/', '!bao-cao/'], { stdio: 'pipe' });
+  } catch {
+    // Git phiên bản mới từ chối !... ở chế độ cone
+  }
+  const missingBefore = !existsSync(join(dstRepo, 'tools', 'kiem-wiki-nguon-a-gpu.mjs'));
+  execFileSync('git', ['-C', dstRepo, 'sparse-checkout', 'set', '--no-cone', '/*', '!/raw/', '!/dist/', '!/bao-cao/'], { stdio: 'pipe' });
+  check(
+    '5. sparse-checkout --no-cone tự phục hồi tools/ và loại sạch raw/, dist/, bao-cao/',
+    missingBefore
+      && existsSync(join(dstRepo, 'package.json'))
+      && existsSync(join(dstRepo, 'tools', 'kiem-wiki-nguon-a-gpu.mjs'))
+      && !existsSync(join(dstRepo, 'raw'))
+      && !existsSync(join(dstRepo, 'dist'))
+      && !existsSync(join(dstRepo, 'bao-cao')),
+    JSON.stringify({
+      missingBefore,
+      hasTools: existsSync(join(dstRepo, 'tools', 'kiem-wiki-nguon-a-gpu.mjs')),
+      hasRaw: existsSync(join(dstRepo, 'raw')),
+    }),
+  );
+} finally {
+  rmSync(tmpGit, { recursive: true, force: true });
+}
 
 console.log(`\nKết quả test-tao-phieu-gpu-viec: PASS=${pass}, FAIL=${fail}`);
 if (fail > 0) process.exit(1);

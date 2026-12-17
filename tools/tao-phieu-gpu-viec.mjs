@@ -35,7 +35,7 @@ const RE_TU_CAM_MO_TA_CEO = /(?:\b(?:card|gb|vram|5060|rtx|16g|72g|gpu|gemma|qwe
 const RE_NE_TRA_LOI_BO_THI_MAT = /(?:không\s+(?:có\s+)?dữ\s+liệu\s+khách|khong\s+du\s+lieu\s+khach|zero\s*pii|chỉ\s+đọc\s+công\s+khai|không\s+chạm)/iu;
 const RE_CONG_OLLAMA_THANG_VA_IP = /(?:192\.168\.\d+\.\d+|(?:localhost|127\.0\.0\.1):(?:11434|11436|1234))/;
 
-const CLONE_TINH_GON = '[ -d repo/.git ] || (git clone --depth 1 --filter=blob:none --sparse https://github.com/ozvietnam/oz-wiki-plhq.git repo && git -C repo sparse-checkout set "/*" "!raw/" "!dist/" "!bao-cao/"); [ -d repo/node_modules ] || npm --prefix repo ci --omit=dev --ignore-scripts;';
+const CLONE_TINH_GON = '[ -d repo/.git ] || git clone --depth 1 --filter=blob:none --sparse https://github.com/ozvietnam/oz-wiki-plhq.git repo; [ -d repo/tools ] || git -C repo sparse-checkout set --no-cone "/*" "!/raw/" "!/dist/" "!/bao-cao/"; [ -d repo/node_modules ] || npm --prefix repo ci --omit=dev --ignore-scripts;';
 
 function taoPhieu({
   ten,
@@ -184,6 +184,9 @@ export function kiemTraPhieuGpuViec(phieu) {
   }
   if (!lenh.includes('--tong-hop')) {
     loi.push('6. --lenh bắt buộc kèm bước tự chấm cuối lệnh (--tong-hop).');
+  }
+  if (lenh.includes('sparse-checkout') && (!lenh.includes('--no-cone') || !lenh.includes('!/raw/'))) {
+    loi.push('6. --lenh dùng sparse-checkout bắt buộc có --no-cone và "!/raw/" (chống chế độ cone làm rỗng repo/tools/).');
   }
   if (RE_CONG_OLLAMA_THANG_VA_IP.test(lenh)) {
     loi.push('6. --lenh không được gắn cứng IP nội bộ hoặc gọi thẳng cổng 11434/11436/1234.');
