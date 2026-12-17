@@ -352,11 +352,13 @@ export async function chayTestSucKhoe() {
     }
   }
 
-  // 13. C3: data/radar-bo-qua.json chặn 3 thẻ [miss] (1751/TB-TCHQ, 624/TCHQ-TXNK, 821/TB-TCHQ) trong nap-stub-radar.mjs
+  // 13. C3: data/radar-bo-qua.json chặn lặp thẻ [miss] (thiếu nguồn A / ngoài phạm vi #1146,#1151,#1153,#1187,#1188,#1189) trong nap-stub-radar.mjs
   {
     const boQuaFile = JSON.parse(readFileSync(join(ROOT, 'data', 'radar-bo-qua.json'), 'utf8'));
-    const has3Miss = ['1751/TB-TCHQ', '624/TCHQ-TXNK', '821/TB-TCHQ'].every((sh) =>
+    const hasMissBoQua = ['1751/TB-TCHQ', '624/TCHQ-TXNK', '821/TB-TCHQ', '9381/CHQ-NVTHQ'].every((sh) =>
       (boQuaFile.muc || []).some((m) => m.so_hieu === sh && String(m.ly_do || '').includes('chua_co_nguon_a_cong_khai')),
+    ) && ['14/2017/QĐ-TTg', '46/2022/QH15'].every((sh) =>
+      (boQuaFile.muc || []).some((m) => m.so_hieu === sh && String(m.ly_do || '').includes('ngoài phạm vi PLHQ')),
     );
     let fetchCalled = false;
     const kqSkip = await chayNapStubRadar({
@@ -365,6 +367,9 @@ export async function chayTestSucKhoe() {
         { number: 1146, title: '[miss] 1751/TB-TCHQ — khách tra 1 lần, sổ chưa có', body: 'found: false' },
         { number: 1151, title: '[miss] 624/TCHQ-TXNK — khách tra 1 lần, sổ chưa có', body: 'found: false' },
         { number: 1153, title: '[miss] 821/TB-TCHQ — khách tra 1 lần, sổ chưa có', body: 'found: false' },
+        { number: 1187, title: '[miss] 14/2017/QĐ-TTg — khách tra 1 lần, sổ chưa có', body: 'found: false' },
+        { number: 1188, title: '[miss] 46/2022/QH15 — khách tra 1 lần, sổ chưa có', body: 'found: false' },
+        { number: 1189, title: '[miss] 9381/CHQ-NVTHQ — khách tra 1 lần, sổ chưa có', body: 'found: false' },
       ],
       root: ROOT,
       dryRun: true,
@@ -374,9 +379,9 @@ export async function chayTestSucKhoe() {
       },
     });
     check(
-      '13. C3: data/radar-bo-qua.json chặn lặp 3 thẻ [miss] (chua_co_nguon_a_cong_khai) mà 0 gọi mạng',
-      has3Miss && !fetchCalled && kqSkip.da_tao.length === 0 && kqSkip.bo_qua.length === 3 && kqSkip.bo_qua.every((b) => b.ly_do === 'DA_BO_QUA_SO_LOAI_TRU'),
-      JSON.stringify({ has3Miss, fetchCalled, kqSkip }),
+      '13. C3: data/radar-bo-qua.json chặn lặp 6 thẻ [miss] (#1146,#1151,#1153,#1187,#1188,#1189) mà 0 gọi mạng',
+      hasMissBoQua && !fetchCalled && kqSkip.da_tao.length === 0 && kqSkip.bo_qua.length === 6 && kqSkip.bo_qua.every((b) => b.ly_do === 'DA_BO_QUA_SO_LOAI_TRU'),
+      JSON.stringify({ hasMissBoQua, fetchCalled, kqSkip }),
     );
   }
 
