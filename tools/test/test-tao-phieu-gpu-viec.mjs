@@ -1,0 +1,84 @@
+// Kiểm thử đơn vị cho `tools/tao-phieu-gpu-viec.mjs` (10 điều kiện chuẩn phiếu `#68+`)
+// và giới hạn kích thước `docs/roadmap.md` (`<= 80 dòng / 8 KB`) + `docs/activeContext.md` (`<= 60 dòng / 6 KB`).
+import { execFileSync } from 'node:child_process';
+import { existsSync, readFileSync, statSync } from 'node:fs';
+import { join } from 'node:path';
+import { ROOT } from '../lib/registry.mjs';
+import {
+  DANH_SACH_PHIEU_68_TRO_DI,
+  dungLenhCliGpuViec,
+  kiemTraPhieuGpuViec,
+  taoPayloadDangKyGpu,
+} from '../tao-phieu-gpu-viec.mjs';
+
+let pass = 0;
+let fail = 0;
+function check(name, cond, detail = '') {
+  if (cond) {
+    pass += 1;
+    console.log(`PASS ${name}`);
+  } else {
+    fail += 1;
+    console.error(`FAIL ${name}${detail ? ` — ${detail}` : ''}`);
+  }
+}
+
+// 1. Toàn bộ 5 phiếu chuẩn `#68+` đạt đủ 10/10 điều kiện, không trùng tên, CLI sinh đủ cờ
+const ketQuaKiem = DANH_SACH_PHIEU_68_TRO_DI.map((p) => ({ ten: p.ten, ...kiemTraPhieuGpuViec(p) }));
+const uniqueTen = new Set(DANH_SACH_PHIEU_68_TRO_DI.map((p) => p.ten));
+const cli0 = dungLenhCliGpuViec(DANH_SACH_PHIEU_68_TRO_DI[0]);
+const pay72 = taoPayloadDangKyGpu(DANH_SACH_PHIEU_68_TRO_DI.find((p) => p.lan === '72g'));
+check(
+  '1. 5 phiếu chuẩn #68+ đạt 10/10 điều kiện, không trùng tên và xuất đúng payload/CLI',
+  DANH_SACH_PHIEU_68_TRO_DI.length === 5
+    && uniqueTen.size === 5
+    && ketQuaKiem.every((x) => x.hopLe)
+    && cli0.includes('--mo-ta-ceo')
+    && cli0.includes('--bo-thi-mat')
+    && cli0.includes('--vao')
+    && pay72.khungGio === 'dem',
+  JSON.stringify(ketQuaKiem.filter((x) => !x.hopLe)),
+);
+
+// 2. Âm tính: chặn mọi lỗi từng gặp ở đợt 17/12 (#49/#51/thiếu --vao/IP cứng)
+const phieuMau = DANH_SACH_PHIEU_68_TRO_DI[0];
+const badMoTa = kiemTraPhieuGpuViec({ ...phieuMau, moTaCeo: 'Kiểm tra 726 bài wiki (card 16 GB, qwen3.5:9b)' });
+const badBoThiMat = kiemTraPhieuGpuViec({ ...phieuMau, boThiMat: 'Không dữ liệu khách hàng, chỉ đọc công khai' });
+const badVao = kiemTraPhieuGpuViec({ ...phieuMau, vao: '', lenh: phieuMau.lenh.replace('--vao "$PWD/vao.jsonl"', '') });
+const badNoScore = kiemTraPhieuGpuViec({ ...phieuMau, lenh: phieuMau.lenh.split('&&')[0].trim() });
+const badModel = kiemTraPhieuGpuViec({ ...phieuMau, lan: '16g', moHinh: 'gemma4:31b' });
+const bad72Dem = kiemTraPhieuGpuViec({ ...DANH_SACH_PHIEU_68_TRO_DI[2], chiDem: false });
+check(
+  '2. Cổng kiểm chặn chuẩn xác mọi sai phạm (lộ card/mô hình ở --mo-ta-ceo, --bo-thi-mat né nghiệp vụ, thiếu --vao/--tong-hop/sai làn)',
+  !badMoTa.hopLe && badMoTa.loi.some((x) => x.includes('--mo-ta-ceo'))
+    && !badBoThiMat.hopLe && badBoThiMat.loi.some((x) => x.includes('--bo-thi-mat'))
+    && !badVao.hopLe && badVao.loi.some((x) => x.includes('--vao'))
+    && !badNoScore.hopLe && badNoScore.loi.some((x) => x.includes('--tong-hop'))
+    && !badModel.hopLe && badModel.loi.some((x) => x.includes('làn 16g'))
+    && !bad72Dem.hopLe && bad72Dem.loi.some((x) => x.includes('--chi-dem')),
+  JSON.stringify({ badMoTa, badBoThiMat, badVao, badNoScore, badModel, bad72Dem }),
+);
+
+// 3. Kiểm tra CLI trực tiếp exits 0 & không rò rỉ dữ liệu nhạy cảm
+const cliOut = execFileSync(process.execPath, [join(ROOT, 'tools', 'tao-phieu-gpu-viec.mjs')], { encoding: 'utf8' });
+check('3. CLI node tools/tao-phieu-gpu-viec.mjs chạy thành công (exit 0)', cliOut.includes('[OK] kiem-wiki-nguon-a-16g-v2'));
+
+// 4. Kiểm tra ngân sách dòng/byte cho docs/roadmap.md (<= 80 dòng, <= 8 KB) & docs/activeContext.md (<= 60 dòng, <= 6 KB)
+const rmPath = join(ROOT, 'docs', 'roadmap.md');
+const acPath = join(ROOT, 'docs', 'activeContext.md');
+const rmRaw = readFileSync(rmPath, 'utf8');
+const acRaw = readFileSync(acPath, 'utf8');
+const rmLines = rmRaw.trimEnd().split(/\r?\n/).length;
+const acLines = acRaw.trimEnd().split(/\r?\n/).length;
+const has5Tiers = [1, 2, 3, 4, 5].every((n) => rmRaw.includes(`**${n}.`) || rmRaw.includes(`Tầng ${n}`) || rmRaw.includes(`| **${n}.`));
+check(
+  `4. docs/roadmap.md (${rmLines}d/${statSync(rmPath).size}B <= 80d/8KB) đủ 5 tầng & docs/activeContext.md (${acLines}d/${statSync(acPath).size}B <= 60d/6KB)`,
+  existsSync(rmPath) && existsSync(acPath)
+    && rmLines <= 80 && statSync(rmPath).size <= 8192
+    && acLines <= 60 && statSync(acPath).size <= 6144
+    && has5Tiers && acRaw.includes('tao-phieu-gpu-viec.mjs'),
+  JSON.stringify({ rmLines, rmBytes: statSync(rmPath).size, acLines, acBytes: statSync(acPath).size, has5Tiers }),
+);
+
+console.log(`\nKết quả test-tao-phieu-gpu-viec: PASS=${pass}, FAIL=${fail}`);
+if (fail > 0) process.exit(1);

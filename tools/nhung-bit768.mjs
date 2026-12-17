@@ -18,6 +18,7 @@ import { napSuaDoiDieu } from './lib/sua-doi-dieu.mjs';
 import { dungThucThePlhq } from './lib/thuc-the-plhq.mjs';
 import { dungWikiDist } from './lib/wiki-dist.mjs';
 import { idDieuKhoan, tinhVanTay } from './lib/van-tay.mjs';
+import { docKetQuaDaXong, ghiDongKetQua, xuatDanhSachVaoJsonl } from './lib/ket-qua-jsonl.mjs';
 import {
   BIT768_SCHEMA_VERSION,
   SO_BIT,
@@ -31,11 +32,11 @@ import {
   truyVanHammingBit768,
 } from './lib/adapters/embed-bit768-adapter.mjs';
 
-export const DEFAULT_EMBED_MODEL = 'gpu-5060/nomic-embed-text-v2-moe:latest';
+export const DEFAULT_EMBED_MODEL = 'nomic-embed-text-v2-moe:latest';
 const MAX_EMBED_CHARS = 4000;
 
 export function docCauHinh9Router({ env = process.env, envFilePath = join(homedir(), '.config', 'oz', '9router.env') } = {}) {
-  let baseUrl = env.OZ_9ROUTER_BASE_URL || env.OZ_GPU_EMBED_URL || '';
+  let baseUrl = env.OZ_GPU_EMBED_URL || env.OZ_GPU_URL || env.OZ_9ROUTER_BASE_URL || '';
   let apiKey = env.OZ_9ROUTER_API_KEY || '';
   if ((!baseUrl || !apiKey) && envFilePath && existsSync(envFilePath)) {
     const raw = readFileSync(envFilePath, 'utf8');
@@ -192,25 +193,31 @@ export async function nhungTheoLoAnToan(texts, {
   endpoint,
   apiKey,
   batchSize = 64,
-  maxRetries = 6,
+  maxRetries = 12,
+  retryMaxWaitMs = 1_800_000,
   minIntervalMs = null,
   mock = false,
   embedFn = null,
   onProgress = null,
+  sleepImpl = (ms) => new Promise((r) => setTimeout(r, ms)),
+  stopSignal = null,
 } = {}) {
   const out = [];
   const totalBatches = Math.ceil(texts.length / batchSize);
   const paceMs = minIntervalMs ?? ((!mock && !embedFn) ? 1100 : 0);
   let lastReqAt = 0;
+  let waitedTotalMs = 0;
   for (let start = 0, batchIdx = 0; start < texts.length; start += batchSize, batchIdx += 1) {
+    if (stopSignal?.aborted) throw new Error('DA_NHAN_LENH_DUNG');
     const batch = texts.slice(start, start + batchSize);
     let vecs = null;
     let lastErr = null;
     for (let attempt = 0; attempt <= maxRetries; attempt += 1) {
+      if (stopSignal?.aborted) throw new Error('DA_NHAN_LENH_DUNG');
       try {
         if (paceMs > 0) {
           const wait = paceMs - (Date.now() - lastReqAt);
-          if (wait > 0) await new Promise((r) => setTimeout(r, wait));
+          if (wait > 0) await sleepImpl(wait);
           lastReqAt = Date.now();
         }
         if (embedFn) {
@@ -226,10 +233,15 @@ export async function nhungTheoLoAnToan(texts, {
         break;
       } catch (err) {
         lastErr = err;
-        if (attempt < maxRetries) {
-          const isRateLimit = /\b429\b/.test(String(err?.message || ''));
-          const backoffMs = isRateLimit ? Math.min(60_000, 10_000 * (attempt + 1)) : 500 * (2 ** attempt);
-          await new Promise((r) => setTimeout(r, backoffMs));
+        const msg = String(err?.message || '');
+        const isBusy = err?.status === 429 || err?.status === 503 || /\b(?:429|503)\b/.test(msg);
+        if (attempt < maxRetries && waitedTotalMs < retryMaxWaitMs) {
+          const retryMs = Number.isFinite(err?.retryAfterMs)
+            ? err.retryAfterMs
+            : (isBusy ? 20_000 : 500 * (2 ** attempt));
+          const backoffMs = Math.min(retryMaxWaitMs - waitedTotalMs, Math.max(500, retryMs));
+          waitedTotalMs += backoffMs;
+          await sleepImpl(backoffMs);
         }
       }
     }
@@ -251,6 +263,8 @@ export async function chayNhungBit768({
   embedFn = null,
   endpoint = '',
   apiKey = '',
+  ketQuaPath = process.env.OZ_GPU_KET_QUA || null,
+  xuatVaoPath = null,
   quiet = false,
 } = {}) {
   const t0 = performance.now();
@@ -258,10 +272,19 @@ export async function chayNhungBit768({
   const resolvedEndpoint = endpoint || cfg.baseUrl;
   const resolvedApiKey = apiKey || cfg.apiKey;
   if (!mock && !embedFn && !resolvedEndpoint) {
-    throw new Error('Thiếu OZ_9ROUTER_BASE_URL / OZ_GPU_EMBED_URL để nhúng qua GPU.');
+    throw new Error('Thiếu OZ_GPU_URL / OZ_GPU_EMBED_URL / OZ_9ROUTER_BASE_URL để nhúng qua GPU.');
   }
 
   const items = itemsOverride || thuThapMucNhungBit768(root);
+  const resolvedKetQua = ketQuaPath ? resolve(root, ketQuaPath) : null;
+  const resolvedXuatVao = xuatVaoPath ? resolve(root, xuatVaoPath) : null;
+  const doneIds = docKetQuaDaXong(resolvedKetQua);
+  if (resolvedXuatVao && !existsSync(resolvedXuatVao)) {
+    xuatDanhSachVaoJsonl(
+      resolvedXuatVao,
+      items.map((x) => ({ id: x.id, loai: x.loai, sha256: x.sha256 })),
+    );
+  }
   const metaPath = join(outDir, 'plhq-bit768.meta.json');
   const binPath = join(outDir, 'plhq-bit768.bin');
 
@@ -271,9 +294,11 @@ export async function chayNhungBit768({
     try {
       const prevMeta = JSON.parse(readFileSync(metaPath, 'utf8'));
       const prevBin = readFileSync(binPath);
+      const prevModelBase = String(prevMeta?.model || '').replace(/^gpu-5060\//, '');
+      const curModelBase = String(model || '').replace(/^gpu-5060\//, '');
       if (
         prevMeta?.schema === BIT768_SCHEMA_VERSION
-        && prevMeta?.model === model
+        && prevModelBase === curModelBase
         && Array.isArray(prevMeta.mean) && prevMeta.mean.length === SO_BIT
         && Array.isArray(prevMeta.items)
         && prevMeta.items.length * SO_BYTE_MOI_DOAN === prevBin.byteLength
@@ -289,6 +314,9 @@ export async function chayNhungBit768({
         const identical = prevMeta.items.length === items.length
           && items.every((it, idx) => prevMeta.items[idx]?.id === it.id && prevMeta.items[idx]?.sha256 === it.sha256);
         if (identical) {
+          if (resolvedKetQua) {
+            for (const it of items) ghiDongKetQua(resolvedKetQua, { id: it.id, status: 'skip', sha256: it.sha256 }, doneIds);
+          }
           return {
             skipped: true,
             tong_muc: items.length,
@@ -369,6 +397,11 @@ export async function chayNhungBit768({
 
   mkdirSync(outDir, { recursive: true });
   writeFileSync(binPath, binOut);
+  if (resolvedKetQua) {
+    for (const it of items) {
+      ghiDongKetQua(resolvedKetQua, { id: it.id, status: 'xong', sha256: it.sha256 }, doneIds);
+    }
+  }
 
   const countDk = items.filter((x) => x.loai === 'dieu_khoan').length;
   const countWiki = items.filter((x) => x.loai === 'wiki_chunk').length;
@@ -464,15 +497,73 @@ export async function kiemTraRecallBit768({
   };
 }
 
+export function tongHopKetQuaNhung(ketQuaPath) {
+  if (!ketQuaPath || !existsSync(ketQuaPath)) {
+    throw new Error(`Không tìm thấy tệp kết quả: ${ketQuaPath}`);
+  }
+  const seen = new Set();
+  let trungLap = 0;
+  let xong = 0;
+  let skip = 0;
+  let loi = 0;
+  for (const line of readFileSync(ketQuaPath, 'utf8').split(/\r?\n/)) {
+    const t = line.trim();
+    if (!t) continue;
+    try {
+      const obj = JSON.parse(t);
+      if (!obj?.id) continue;
+      if (seen.has(obj.id)) trungLap += 1;
+      else {
+        seen.add(obj.id);
+        if (obj.status === 'skip') skip += 1;
+        else if (obj.status === 'loi') loi += 1;
+        else xong += 1;
+      }
+    } catch {
+      // Bỏ qua dòng viết dở
+    }
+  }
+  return {
+    tong_dong_duy_nhat: seen.size,
+    trung_lap: trungLap,
+    xong,
+    skip,
+    loi,
+    dat: trungLap === 0 && loi === 0 && seen.size > 0,
+  };
+}
+
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
-  const argv = process.argv.slice(2);
+  const argv = [];
+  for (const raw of process.argv.slice(2)) {
+    if (raw.startsWith('--') && raw.includes('=')) {
+      const idx = raw.indexOf('=');
+      argv.push(raw.slice(0, idx), raw.slice(idx + 1));
+    } else {
+      argv.push(raw);
+    }
+  }
+  if (argv.includes('-h') || argv.includes('--help')) {
+    console.log(
+      'Cách dùng: node tools/nhung-bit768.mjs [--url <url>] [--model nomic-embed-text-v2-moe:latest] [--gia-tang] [--vao <file.jsonl>] [--ket-qua <file.jsonl>] [--tong-hop <file.jsonl>] [--kiem-tra-recall] [--batch-size 64] [--out-dir <dir>] [--root <dir>] [--mock]',
+    );
+    process.exit(0);
+  }
   const argVal = (flag) => {
     const idx = argv.indexOf(flag);
     return idx !== -1 && argv[idx + 1] ? argv[idx + 1] : null;
   };
   const root = argVal('--root') ? resolve(argVal('--root')) : ROOT;
+  if (argVal('--tong-hop')) {
+    const sum = tongHopKetQuaNhung(resolve(root, argVal('--tong-hop')));
+    console.log(JSON.stringify(sum, null, 2));
+    process.exit(sum.dat ? 0 : 1);
+  }
   const outDir = argVal('--out-dir') ? resolve(argVal('--out-dir')) : join(root, 'data', 'embed-bit768');
-  const model = argVal('--model') || process.env.OZ_EMBED_MODEL || DEFAULT_EMBED_MODEL;
+  const model = argVal('--model') || process.env.OZ_GPU_MODEL || process.env.OZ_EMBED_MODEL || DEFAULT_EMBED_MODEL;
+  const endpoint = argVal('--url') || argVal('--endpoint') || process.env.OZ_GPU_URL || '';
+  const ketQuaPath = argVal('--ket-qua') || process.env.OZ_GPU_KET_QUA || null;
+  const xuatVaoPath = argVal('--vao') || argVal('--xuat-vao') || null;
   const batchSize = Number(argVal('--batch-size')) || 64;
   const giaTang = argv.includes('--gia-tang');
   const mock = argv.includes('--mock');
@@ -481,7 +572,17 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     const res = await kiemTraRecallBit768({ root, model });
     console.log(JSON.stringify(res, null, 2));
   } else {
-    const res = await chayNhungBit768({ root, outDir, model, batchSize, giaTang, mock });
+    const res = await chayNhungBit768({
+      root,
+      outDir,
+      model,
+      batchSize,
+      giaTang,
+      mock,
+      endpoint,
+      ketQuaPath,
+      xuatVaoPath,
+    });
     console.log(JSON.stringify(res, null, 2));
   }
 }

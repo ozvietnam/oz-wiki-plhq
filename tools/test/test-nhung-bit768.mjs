@@ -1,6 +1,6 @@
 // Cổng kiểm offline (CI-safe) cho kho vector nhị phân bit(768) (`data/embed-bit768/plhq-bit768.{bin,meta.json}`),
 // tốc độ Hamming SWAR < 15ms, bao phủ 100% điểm neo SHA-256, nhúng gia tăng `--gia-tang`, và hằng rào sau 3 cổng an toàn.
-import { existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { napSo, ROOT } from '../lib/registry.mjs';
@@ -17,9 +17,10 @@ import {
   SO_BYTE_MOI_DOAN,
   hopNhatRrfSauCongAnToan,
   napChiMucBit768TuKho,
+  nhungNgoaiTuyenQuaGpu,
   truyVanHammingBit768,
 } from '../lib/adapters/embed-bit768-adapter.mjs';
-import { chayNhungBit768, taoVectorMock768 } from '../nhung-bit768.mjs';
+import { chayNhungBit768, docCauHinh9Router, nhungTheoLoAnToan, taoVectorMock768, tongHopKetQuaNhung } from '../nhung-bit768.mjs';
 
 let pass = 0;
 let fail = 0;
@@ -187,6 +188,56 @@ check(
   '6. An ninh: 0 IP 192.168.*, 0 khóa API cứng, 0 đường dẫn /Users/ozvietnamdesktop trong mã nguồn & meta',
   !reLeak.test(toolSrc) && !reLeak.test(adapterSrc) && !reLeak.test(metaRaw),
 );
+
+// 7. Hỗ trợ OZ_GPU_URL, 429/503 Retry-After, tương thích tiền tố gpu-5060/ & ghi --vao/--ket-qua/--tong-hop
+const tmp7 = mkdtempSync(join(tmpdir(), 'test-bit768-7-'));
+try {
+  const cfgGpu = docCauHinh9Router({ env: { OZ_GPU_URL: 'http://127.0.0.1:11437' }, envFilePath: join(tmp7, 'missing.env') });
+  let embedAttempt = 0;
+  const sleeps7 = [];
+  const vecs7 = await nhungTheoLoAnToan(['text a'], {
+    model: 'nomic-embed-text-v2-moe:latest',
+    endpoint: 'http://127.0.0.1:11437',
+    minIntervalMs: 0,
+    sleepImpl: async (ms) => { sleeps7.push(ms); },
+    embedFn: async () => {
+      embedAttempt += 1;
+      if (embedAttempt === 1) {
+        await nhungNgoaiTuyenQuaGpu({
+          texts: ['text a'],
+          model: 'nomic-embed-text-v2-moe:latest',
+          endpoint: 'http://127.0.0.1:11437',
+          fetchImpl: async () => new Response('busy', { status: 429, headers: { 'Retry-After': '3' } }),
+        });
+      }
+      return [taoVectorMock768('text a')];
+    },
+  });
+  const vao7 = join(tmp7, 'vao.jsonl');
+  const kq7 = join(tmp7, 'ket-qua.jsonl');
+  const it7 = [{ id: 'x:1', loai: 'dieu_khoan', sha256: tinhVanTay('x:1'), text: 'x:1' }];
+  await chayNhungBit768({ outDir: tmp7, model: 'gpu-5060/nomic-embed-text-v2-moe:latest', itemsOverride: it7, embedFn: async (b) => b.map(taoVectorMock768), quiet: true });
+  const rAlias = await chayNhungBit768({
+    outDir: tmp7,
+    model: 'nomic-embed-text-v2-moe:latest',
+    giaTang: true,
+    itemsOverride: it7,
+    ketQuaPath: kq7,
+    xuatVaoPath: vao7,
+    embedFn: async () => { throw new Error('Không được gọi lại khi sha256 không đổi'); },
+    quiet: true,
+  });
+  const sum7 = tongHopKetQuaNhung(kq7);
+  check(
+    '7. OZ_GPU_URL + 429 Retry-After + tương thích tên mô hình & --vao/--ket-qua/--tong-hop',
+    cfgGpu.baseUrl === 'http://127.0.0.1:11437'
+      && vecs7.length === 1 && sleeps7[0] === 3000
+      && rAlias.skipped === true && sum7.dat === true && sum7.skip === 1,
+    JSON.stringify({ cfgGpu, sleeps7, rAlias, sum7 }),
+  );
+} finally {
+  rmSync(tmp7, { recursive: true, force: true });
+}
 
 console.log(`\nHoàn tất test-nhung-bit768: PASS=${pass}, FAIL=${fail}`);
 if (fail > 0) process.exit(1);

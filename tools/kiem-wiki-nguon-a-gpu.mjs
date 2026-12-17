@@ -27,6 +27,10 @@ import {
 
 export const MAC_DINH_MODEL_KIEM = 'qwen3.5:9b';
 export const MAC_DINH_CONCURRENCY_KIEM = 1;
+const docLuongKiem = () => {
+  const n = Number(process.env.OZ_GPU_LUONG);
+  return Number.isInteger(n) && n >= 1 ? n : MAC_DINH_CONCURRENCY_KIEM;
+};
 const MAX_WIKI_CHARS = 3800;
 const MAX_CLAUSE_CHARS = 8200;
 const MAX_CLAUSES_PER_PAGE = 12;
@@ -563,7 +567,7 @@ export async function chayKiemWikiNguonAGpu({
   slug = null,
   baoGomBay = true,
   chiBay = false,
-  concurrency = MAC_DINH_CONCURRENCY_KIEM,
+  concurrency = docLuongKiem(),
   model = process.env.OZ_GPU_MODEL || MAC_DINH_MODEL_KIEM,
   url = null,
   kieu = null,
@@ -666,7 +670,7 @@ export function docThamSoCliKiemWiki(argv) {
     baoGomBay: true,
     chiBay: false,
     resume: false,
-    concurrency: MAC_DINH_CONCURRENCY_KIEM,
+    concurrency: docLuongKiem(),
     root: ROOT,
     model: process.env.OZ_GPU_MODEL || MAC_DINH_MODEL_KIEM,
     url: process.env.OZ_GPU_URL || null,
@@ -708,7 +712,7 @@ export function docThamSoCliKiemWiki(argv) {
     else if (a === '--url' && expanded[i + 1]) opts.url = expanded[++i].trim();
     else if (a === '--kieu' && expanded[i + 1]) opts.kieu = expanded[++i].trim();
     else if (a === '--ket-qua' && expanded[i + 1]) opts.ketQuaPath = expanded[++i].trim();
-    else if (a === '--xuat-vao' && expanded[i + 1]) opts.xuatVaoPath = expanded[++i].trim();
+    else if ((a === '--xuat-vao' || a === '--vao') && expanded[i + 1]) opts.xuatVaoPath = expanded[++i].trim();
     else if (a === '--tong-hop' && expanded[i + 1]) opts.tongHopPath = expanded[++i].trim();
     else if (a === '--dry-run') opts.dryRun = true;
     else if (a === '--json') opts.json = true;
@@ -722,7 +726,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const opts = docThamSoCliKiemWiki(process.argv.slice(2));
   if (opts.help) {
     console.log(
-      'Cách dùng: node tools/kiem-wiki-nguon-a-gpu.mjs [--url <url>] [--model qwen3.5:9b] [--loai all|sources|concepts] [--limit 0] [--slug <slug>] [--chi-bay|--khong-bay] [--ket-qua <file.jsonl>] [--xuat-vao <file.jsonl>] [--tong-hop <file.jsonl>] [--dry-run] [--json] [--root <dir>]',
+      'Cách dùng: node tools/kiem-wiki-nguon-a-gpu.mjs [--url <url>] [--model qwen3.5:9b] [--loai all|sources|concepts] [--limit 0] [--slug <slug>] [--chi-bay|--khong-bay] [--resume] [--ket-qua <file.jsonl>] [--vao <file.jsonl>] [--tong-hop <file.jsonl>] [--dry-run] [--json] [--root <dir>]',
     );
     process.exit(0);
   }

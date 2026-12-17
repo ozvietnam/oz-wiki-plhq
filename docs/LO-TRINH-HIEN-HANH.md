@@ -1,6 +1,6 @@
 # Lộ trình hiện hành — `oz-wiki-plhq`
 
-> **Ngày chốt hiện trạng:** `16/12/2026` · **Theo dõi tổng lực:** Issue `#1164` · **Lịch sử kế hoạch & nghiệm thu trước đây:** [`docs/luu-tru/README.md`](luu-tru/README.md)
+> **Ngày chốt hiện trạng:** `17/12/2026` · **Theo dõi tổng lực:** Issue `#1164` · **Kế hoạch 5 tầng nguồn lực:** [`docs/roadmap.md`](roadmap.md) · **Ngữ cảnh đang mở:** [`docs/activeContext.md`](activeContext.md) · **Lịch sử kế hoạch & nghiệm thu trước đây:** [`docs/luu-tru/README.md`](luu-tru/README.md)
 
 ## 1. Hiện trạng nền tảng (`16/12/2026`)
 

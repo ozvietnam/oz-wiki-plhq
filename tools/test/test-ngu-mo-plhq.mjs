@@ -20,8 +20,10 @@ import {
   docCauHinhKetNoiPha2,
   docThamSoCli,
   ghimBangChungBangByte,
+  goi9RouterChat,
   suyRaKieuEndpoint,
   timToaDoTrongNoiDung,
+  tongHopKetQuaPha2,
 } from '../chay-ngu-mo-pha-2.mjs';
 
 let pass = 0;
@@ -660,6 +662,43 @@ try {
         && rMoRong.da_luu.length === 1
         && saved91.bang_chung?.[0]?.cho_phep_lich_su === true,
         JSON.stringify({ cliMoRong, rMoRong: rMoRong.thong_ke, saved91: saved91?.bang_chung }));
+
+      // 17. Ollama qwen gửi repeat_penalty: 1.1, gemma giữ num_predict >= 4096, --vao/--tong-hop hoạt động đúng
+      let seenQwenOpts = null;
+      let seenGemmaOpts = null;
+      await goi9RouterChat({
+        config: { proto: 'ollama', baseUrl: 'http://127.0.0.1:11437', apiKey: '' },
+        model: 'qwen3.5:9b',
+        prompt: 'test',
+        sleepImpl: async () => {},
+        fetchImpl: async (_u, init) => {
+          seenQwenOpts = JSON.parse(init.body).options;
+          return new Response(JSON.stringify({ model: 'qwen3.5:9b', message: { content: '{}' } }), { status: 200 });
+        },
+      });
+      await goi9RouterChat({
+        config: { proto: 'ollama', baseUrl: 'http://127.0.0.1:11439', apiKey: '' },
+        model: 'gemma4:31b',
+        prompt: 'test',
+        sleepImpl: async () => {},
+        fetchImpl: async (_u, init) => {
+          seenGemmaOpts = JSON.parse(init.body).options;
+          return new Response(JSON.stringify({ model: 'gemma4:31b', message: { content: '{}' } }), { status: 200 });
+        },
+      });
+      const cliVao = docThamSoCli(['--vao=vao.jsonl', '--tong-hop=ket-qua.jsonl']);
+      const kq17 = join(tmpSig, 'ket-qua-p2-17.jsonl');
+      writeFileSync(kq17, `${JSON.stringify({ id: 'a', status: 'da_luu' })}\n`, 'utf8');
+      const sum17 = tongHopKetQuaPha2(kq17);
+      check('17. Ollama qwen nhận repeat_penalty: 1.1, gemma >= 4096 token & CLI hỗ trợ --vao / --tong-hop',
+        seenQwenOpts?.repeat_penalty === 1.1
+        && seenQwenOpts?.num_predict >= 4096
+        && seenGemmaOpts?.repeat_penalty === undefined
+        && seenGemmaOpts?.num_predict >= 4096
+        && cliVao.xuatVaoPath === 'vao.jsonl'
+        && cliVao.tongHopPath === 'ket-qua.jsonl'
+        && sum17.dat === true && sum17.da_luu === 1,
+        JSON.stringify({ seenQwenOpts, seenGemmaOpts, cliVao, sum17 }));
     } finally {
       for (const [k, v] of Object.entries(savedEnv)) {
         if (v === undefined) delete process.env[k];
