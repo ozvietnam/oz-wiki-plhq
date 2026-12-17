@@ -3,7 +3,7 @@ id: 138-2026-vbhn-tt-bxd
 title: "138/2026/VBHN-TT-BXD — Hợp nhất Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về sản phẩm, hàng hóa vật liệu xây dựng (QCVN 16:2023/BXD)"
 type: source
 created: "2026-11-22"
-updated: "2026-11-22"
+updated: "2026-12-17"
 authors:
   - Bộ Xây dựng
 year: 2026
@@ -62,6 +62,7 @@ Trong công tác [[concepts/kiem-tra-chat-luong-bxd]] và [[concepts/ktcl-bxd-vl
 ## Quan hệ với văn bản khác
 
 - **Văn bản thành phần:** Thông tư `04-2023-tt-bxd` (`QCVN 16:2023/BXD`) và Thông tư [[sources/41-2026-tt-bxd]] (thay thế [[sources/10-2024-tt-bxd]]).
+- **Lộ trình thay thế từ `01/07/2027`:** Thông tư [[sources/89-2026-tt-bxd]] (ban hành `QCVN 16:2026/BXD`, có hiệu lực từ **01/07/2027**) bãi bỏ Thông tư `04-2023-tt-bxd` (`Điều 2 khoản 2`).
 - **Khung luật và nghị định nền:** Luật Chất lượng sản phẩm, hàng hóa [[sources/05-2007-qh12]] (sửa đổi bởi [[sources/78-2025-qh15]]), Luật Tiêu chuẩn và Quy chuẩn kỹ thuật [[sources/68-2006-qh11]] (sửa đổi bởi [[sources/70-2025-qh15]]), Luật Xây dựng `135-2025-qh15`; Nghị định [[sources/33-2025-nd-cp]], Nghị định [[sources/37-2026-nd-cp]], Nghị định [[sources/22-2026-nd-cp]], Nghị định `209-2026-nd-cp` và `207-2026-nd-cp` (trước đó căn cứ `127/2007/NĐ-CP`, `78-2018-nd-cp`, `52-2022-nd-cp`).
 - **Liên kết khái niệm:** [[concepts/vat-lieu-xay-dung-nhap-khau]], [[concepts/kiem-tra-chat-luong-bxd]], [[concepts/ktcl-bxd-vlxd-2026]], [[concepts/kiem-tra-chuyen-nganh]].
 
