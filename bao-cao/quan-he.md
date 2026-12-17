@@ -1,4 +1,4 @@
-# Quan hệ cũ – mới giữa các văn bản — 2026-12-16
+# Quan hệ cũ – mới giữa các văn bản — 2026-12-17
 
 Mũi tên đi từ văn bản MỚI tới văn bản bị tác động. Sinh tự động bằng `node tools/dung.mjs`.
 
@@ -364,6 +364,9 @@ flowchart LR
   n_138_2026_VBHN_TT_BCT["138/2026/VBHN-TT-BCT<br/>còn hiệu lực"]
   n_09_2026_TT_BCT["09/2026/TT-BCT<br/>còn hiệu lực"]
   n_74_2026_TT_BCT["74/2026/TT-BCT<br/>còn hiệu lực"]
+  n_138_2026_VBHN_TT_BXD["138/2026/VBHN-TT-BXD<br/>còn hiệu lực"]
+  n_04_2023_TT_BXD["04/2023/TT-BXD<br/>hết hiệu lực một phần"]
+  n_41_2026_TT_BXD["41/2026/TT-BXD<br/>còn hiệu lực"]
   n_139_2026_VBHN_TT_BCT["139/2026/VBHN-TT-BCT<br/>còn hiệu lực"]
   n_10_2026_TT_BCT["10/2026/TT-BCT<br/>còn hiệu lực"]
   n_30_2014_TT_BNNPTNT["30/2014/TT-BNNPTNT<br/>hết hiệu lực"]
@@ -462,7 +465,6 @@ flowchart LR
   n_21_2017_TT_BCT["21/2017/TT-BCT<br/>còn hiệu lực"]
   n_396_2026_N__CP["396/2026/NĐ-CP<br/>còn hiệu lực"]
   n_41_2016_TT_BTTTT["41/2016/TT-BTTTT<br/>hết hiệu lực"]
-  n_41_2026_TT_BXD["41/2026/TT-BXD<br/>còn hiệu lực"]
   n_10_2024_TT_BXD["10/2024/TT-BXD<br/>hết hiệu lực"]
   n_44_2024_QH15["44/2024/QH15<br/>còn hiệu lực"]
   n_44_2026_TT_BNNMT["44/2026/TT-BNNMT<br/>còn hiệu lực"]
@@ -495,6 +497,7 @@ flowchart LR
   n_105_2025_N__CP["105/2025/NĐ-CP<br/>hết hiệu lực một phần"]
   n_80_2026_VBHN_TT_BXD["80/2026/VBHN-TT-BXD<br/>còn hiệu lực"]
   n_6266_Q__BCA["6266/QĐ-BCA<br/>chưa xác minh"]
+  n_89_2026_TT_BXD["89/2026/TT-BXD<br/>chưa có hiệu lực"]
   n_90_2026_N__CP["90/2026/NĐ-CP<br/>còn hiệu lực"]
   n_98_2026_VBHN_N__BXD["98/2026/VBHN-NĐ-BXD<br/>còn hiệu lực"]
   n_34_2024_N__CP["34/2024/NĐ-CP<br/>còn hiệu lực"]
@@ -586,6 +589,8 @@ flowchart LR
   n_129_2024_N__CP -->|sửa đổi từ 2024-11-30| n_155_2018_N__CP
   n_138_2026_VBHN_TT_BCT -->|hợp nhất| n_09_2026_TT_BCT
   n_138_2026_VBHN_TT_BCT -->|hợp nhất| n_74_2026_TT_BCT
+  n_138_2026_VBHN_TT_BXD -->|hợp nhất| n_04_2023_TT_BXD
+  n_138_2026_VBHN_TT_BXD -->|hợp nhất| n_41_2026_TT_BXD
   n_139_2026_VBHN_TT_BCT -->|hợp nhất| n_10_2026_TT_BCT
   n_139_2026_VBHN_TT_BCT -->|hợp nhất| n_74_2026_TT_BCT
   n_14_2024_TT_BNNPTNT -->|thay thế từ 2024-12-15| n_30_2014_TT_BNNPTNT
@@ -725,6 +730,7 @@ flowchart LR
   n_80_2026_VBHN_TT_BXD -->|hợp nhất Thông tư sửa đổi, bổ sung một số điều cắt giảm, đơn giản hóa TTHC lĩnh vực đăng kiểm thuộc Bộ Xây dựng (HL 31-12-2025) từ 2026-09-16| n_71_2025_TT_BXD
   n_82_2022_N__CP -->|sửa đổi từ 2022-12-22| n_113_2017_N__CP
   n_8378_Q__BCA -->|thay thế từ 2025-10-14| n_6266_Q__BCA
+  n_89_2026_TT_BXD -->|bãi bỏ toàn bộ từ 2027-07-01| n_04_2023_TT_BXD
   n_90_2024_N__CP -->|sửa đổi Bổ sung 14 chất vào Danh mục II và 01 chất vào Danh mục III tại Phụ lục ban hành kèm theo Nghị định 57/2022/NĐ-CP từ 2024-07-17| n_57_2022_N__CP
   n_90_2026_N__CP -->|thay thế từ 2026-05-15| n_117_2020_N__CP
   n_96_2023_N__CP -->|sửa đổi sửa đổi tên Chương IV; sửa đổi, bổ sung các Điều 12, 13, 14, 15, 16, 17, 18, 19, 20, 30 và bổ sung Điều 32a (riêng khoản 19 Điều 147 sửa đổi, bổ sung Điều 30 áp dụng từ 01/01/2026) từ 2024-01-01| n_98_2021_N__CP

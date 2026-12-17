@@ -1,6 +1,6 @@
-# Cây văn bản pháp luật XNK — 2026-12-16
+# Cây văn bản pháp luật XNK — 2026-12-17
 
-3572 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3574 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -3991,8 +3991,9 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Danh mục thuộc Bộ Xây dựng (vật liệu xây dựng, phương tiện giao thông) `kiem-tra-chuyen-nganh/bxd`
 
-19 văn bản, 13 chưa hết hiệu lực.
+21 văn bản, 15 chưa hết hiệu lực.
 
+- 🔵 [89/2026/TT-BXD](../registry/van-ban/89-2026-tt-bxd.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về sản phẩm, hàng hóa vật liệu xây dựng
 - 🔵 [87/2026/TT-BXD](../registry/van-ban/87-2026-tt-bxd.yaml) — Ban hành Sửa đổi 1:2026 QCVN 23:2025/BXD - Quy chuẩn kỹ thuật quốc gia về phương tiện giao thông đường sắt trong kiểm tra định kỳ, hoán cải, nhập khẩu đã qua sử dụng và Sửa đổi 1:2026 QCVN 25:2025/BXD - Quy chuẩn kỹ thuật quốc gia về toa xe, phương tiện chuyên dùng không tự hành trong kiểm tra sản xuất lắp ráp và nhập khẩu mới
 - 🟢 [81/2026/TT-BXD](../registry/van-ban/81-2026-tt-bxd.yaml) — Quy định việc dán nhãn năng lượng đối với vật liệu xây dựng thuộc phạm vi quản lý của Bộ Xây dựng
 - 🟢 [127/2026/VBHN-NĐ-BXD](../registry/van-ban/127-2026-vbhn-nd-bxd.yaml) — Nghị định quy định về việc kiểm tra, chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường ô tô nhập khẩu và linh kiện nhập khẩu theo các điều ước quốc tế mà Việt Nam là thành viên
@@ -4008,6 +4009,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🟢 [95/2025/QH15](../registry/van-ban/95-2025-qh15.yaml) — Luật Đường sắt
 - ⚫ [62/2024/TT-BGTVT](../registry/van-ban/62-2024-tt-bgtvt.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 12/2022/TT-BGTVT ngày 30/6/2022 của Bộ trưởng Bộ Giao thông vận tải quy định danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý nhà nước của Bộ Giao thông vận tải _(hết hiệu lực 2026-07-01)_
 - ⚫ [10/2024/TT-BXD](../registry/van-ban/10-2024-tt-bxd.yaml) — Quản lý chất lượng sản phẩm, hàng hóa vật liệu xây dựng _(hết hiệu lực 2026-07-01)_
+- 🟡 [04/2023/TT-BXD](../registry/van-ban/04-2023-tt-bxd.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về sản phẩm, hàng hóa vật liệu xây dựng _(hết hiệu lực 2027-07-01)_
 - ⚫ [12/2022/TT-BGTVT](../registry/van-ban/12-2022-tt-bgtvt.yaml) — Quy định Danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý nhà nước của Bộ Giao thông vận tải _(hết hiệu lực 2026-07-01)_
 - ⚫ [05/2019/TT-BXD](../registry/van-ban/05-2019-tt-bxd.yaml) — Sửa đổi, bổ sung Phụ lục của Thông tư số 05/2018/TT-BXD ngày 29 tháng 6 năm 2018 của Bộ Xây dựng về hướng dẫn xuất khẩu khoáng sản làm vật liệu xây dựng _(hết hiệu lực 2021-08-15)_
 - ⚫ [41/2018/TT-BGTVT](../registry/van-ban/41-2018-tt-bgtvt.yaml) — Quy định Danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý nhà nước của Bộ Giao thông vận tải _(hết hiệu lực 2022-08-15)_

@@ -1,4 +1,4 @@
-# Báo cáo điểm mù — 2026-12-16
+# Báo cáo điểm mù — 2026-12-17
 
 Tổng 3096 điểm: **11 cao**, 20 vừa, 3065 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
