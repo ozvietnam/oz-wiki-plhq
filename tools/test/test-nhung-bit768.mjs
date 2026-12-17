@@ -321,6 +321,33 @@ try {
       && idx8.N === 3,
     JSON.stringify({ sleeps8Len: sleeps8.length, s0: sleeps8[0], r8a, r8b, seenCallsRun1, seenCallsRun2, sum8 }),
   );
+
+  // 9. --dry-run / dryRun: xuất vao.jsonl không cần OZ_GPU_URL hay gọi embed API
+  const vao9 = join(tmp8, 'vao-dry.jsonl');
+  const savedGpuUrl = process.env.OZ_GPU_URL;
+  delete process.env.OZ_GPU_URL;
+  let r9;
+  try {
+    r9 = await chayNhungBit768({
+      outDir: tmp8,
+      itemsOverride: it8,
+      xuatVaoPath: vao9,
+      dryRun: true,
+      sleepImpl: async () => {},
+      embedFn: async () => { throw new Error('Không được gọi embed khi dryRun'); },
+      quiet: true,
+    });
+  } finally {
+    if (savedGpuUrl !== undefined) process.env.OZ_GPU_URL = savedGpuUrl;
+  }
+  const vao9Raw = readFileSync(vao9, 'utf8');
+  const vao9Lines = vao9Raw.trim().split(/\r?\n/).filter(Boolean);
+  check(
+    '9. dryRun xuất vao.jsonl đầy đủ không cần endpoint/GPU & sạch không sinh chuỗi giả 10/12 số',
+    r9.che_do === 'dry_run' && r9.tong_muc === 3 && vao9Lines.length === 3
+      && !/(?<!\d)(?:\+?84|0)(?:3|5|7|8|9)\d{8}(?!\d)|(?<!\d)0\d{11}(?!\d)/.test(vao9Raw),
+    JSON.stringify({ r9, vao9LinesLen: vao9Lines.length }),
+  );
 } finally {
   rmSync(tmp7, { recursive: true, force: true });
 }

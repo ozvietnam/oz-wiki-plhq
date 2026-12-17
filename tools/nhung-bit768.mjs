@@ -283,6 +283,7 @@ export async function chayNhungBit768({
   batchSize = 64,
   giaTang = false,
   mock = false,
+  dryRun = false,
   itemsOverride = null,
   embedFn = null,
   endpoint = '',
@@ -297,25 +298,33 @@ export async function chayNhungBit768({
   minIntervalMs = null,
 } = {}) {
   const t0 = performance.now();
-  const cfg = (!mock && !embedFn) ? docCauHinh9Router() : { baseUrl: '', apiKey: '' };
+  const cfg = (!dryRun && !mock && !embedFn) ? docCauHinh9Router() : { baseUrl: '', apiKey: '' };
   const resolvedEndpoint = endpoint || cfg.baseUrl;
   const resolvedApiKey = apiKey || cfg.apiKey;
-  if (!mock && !embedFn && !resolvedEndpoint) {
+  if (!dryRun && !mock && !embedFn && !resolvedEndpoint) {
     throw new Error('Thiếu OZ_GPU_URL / OZ_GPU_EMBED_URL / OZ_9ROUTER_BASE_URL để nhúng qua GPU.');
   }
 
   const items = itemsOverride || thuThapMucNhungBit768(root);
   const resolvedKetQua = ketQuaPath ? resolve(root, ketQuaPath) : null;
   const resolvedXuatVao = xuatVaoPath ? resolve(root, xuatVaoPath) : null;
+  if (resolvedXuatVao && (dryRun || !existsSync(resolvedXuatVao))) {
+    xuatDanhSachVaoJsonl(
+      resolvedXuatVao,
+      items.map((x) => ({ id: x.id, loai: x.loai })),
+    );
+  }
+  if (dryRun) {
+    return {
+      che_do: 'dry_run',
+      tong_muc: items.length,
+      vao_path: resolvedXuatVao,
+      ms: Number((performance.now() - t0).toFixed(1)),
+    };
+  }
   const doneIds = docKetQuaDaXong(resolvedKetQua);
   const partialPath = join(outDir, '.partial-vecs.jsonl');
   const partialMap = docPartialVecs(partialPath);
-  if (resolvedXuatVao && !existsSync(resolvedXuatVao)) {
-    xuatDanhSachVaoJsonl(
-      resolvedXuatVao,
-      items.map((x) => ({ id: x.id, loai: x.loai, sha256: x.sha256 })),
-    );
-  }
   const metaPath = join(outDir, 'plhq-bit768.meta.json');
   const binPath = join(outDir, 'plhq-bit768.bin');
 
@@ -651,7 +660,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   }
   if (argv.includes('-h') || argv.includes('--help')) {
     console.log(
-      'Cách dùng: node tools/nhung-bit768.mjs [--url <url>] [--model nomic-embed-text-v2-moe:latest] [--gia-tang] [--vao <file.jsonl>] [--ket-qua <file.jsonl>] [--tong-hop <file.jsonl>] [--kiem-tra-recall] [--batch-size 64] [--out-dir <dir>] [--root <dir>] [--mock]',
+      'Cách dùng: node tools/nhung-bit768.mjs [--url <url>] [--model nomic-embed-text-v2-moe:latest] [--gia-tang] [--vao <file.jsonl>] [--ket-qua <file.jsonl>] [--tong-hop <file.jsonl>] [--dry-run] [--kiem-tra-recall] [--batch-size 64] [--out-dir <dir>] [--root <dir>] [--mock]',
     );
     process.exit(0);
   }
@@ -673,6 +682,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const batchSize = Number(argVal('--batch-size')) || 64;
   const giaTang = argv.includes('--gia-tang');
   const mock = argv.includes('--mock');
+  const dryRun = argv.includes('--dry-run') || argv.includes('--prepare-vao');
 
   if (argv.includes('--kiem-tra-recall')) {
     const res = await kiemTraRecallBit768({ root, model });
@@ -691,6 +701,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       batchSize,
       giaTang,
       mock,
+      dryRun,
       endpoint,
       ketQuaPath,
       xuatVaoPath,
