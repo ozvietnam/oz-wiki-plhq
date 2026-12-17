@@ -611,6 +611,55 @@ try {
         && rSig2.da_luu.length === 1 && rSig2.da_luu[0].slug === expectedSecondSlug
         && sigIds.length === 2 && new Set(sigIds).size === 2,
         JSON.stringify({ waitsObserved, cfgOlRoot, cfgV1NoKey, cliEnvOpts, sigIds, rSig1: rSig1.thong_ke, rSig2: rSig2.thong_ke }));
+
+      // 16. --mo-rong-wiki mở khoá HET_HIEU_LUC_MOT_PHAN + CHUA_CO_HIEU_LUC & gắn cho_phep_lich_su
+      writeFileSync(
+        join(tmpSig, 'registry', 'van-ban', '91-2026-tt-btc.yaml'),
+        'so_hieu: "91/2026/TT-BTC"\nloai: THONG_TU\nten: "Thông tư sắp có hiệu lực"\nco_quan: BTC\nngay_ban_hanh: "2026-12-01"\nhieu_luc_tu: "2027-07-01"\ntinh_trang: CHUA_CO_HIEU_LUC\nnhanh:\n  - hai-quan/thu-tuc\nnguon:\n  - url: https://congbao.chinhphu.vn/91.pdf\nxac_minh:\n  muc: NGUON_A\n',
+        'utf8',
+      );
+      const cl91 = 'Điều 1. Thông tư này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2027 theo lộ trình áp dụng mới.';
+      writeFileSync(
+        join(tmpSig, 'data', 'dieu-khoan-day-du', '91-2026-tt-btc.dieu.jsonl'),
+        `${JSON.stringify({ dieu: 1, noi_dung: cl91 })}\n`,
+        'utf8',
+      );
+      const cliMoRong = docThamSoCli(['--mo-rong-wiki']);
+      const rMoRong = await chayNguMoPha2({
+        root: tmpSig,
+        limit: 0,
+        moRongWiki: true,
+        slug: '91-2026-tt-btc',
+        vietUrl: 'http://127.0.0.1:11439',
+        soatUrl: 'http://127.0.0.1:11435',
+        modelViet: 'gemma4:31b',
+        modelSoat: 'qwen3.5:9b',
+        today: '2026-12-17',
+        fetchImpl: async (url) => {
+          if (url.includes(':11439/')) {
+            return new Response(JSON.stringify({
+              model: 'gemma4:31b',
+              message: {
+                content: JSON.stringify({
+                  loai_de_xuat: 'HO_SO_WIKI_MOI',
+                  tom_tat_de_xuat: 'Thông tư 91/2026/TT-BTC quy định lộ trình hiệu lực thi hành từ ngày 01/07/2027.',
+                  trich_dan: [{ id_dieu: 'vb:91-2026-tt-btc:d:1', trich_nguyen_van: cl91 }],
+                }),
+              },
+            }), { status: 200 });
+          }
+          return new Response(JSON.stringify({
+            model: 'qwen3.5:9b',
+            message: { content: JSON.stringify({ ket_qua_soat_cheo: 'DAT', nhan_xet_soat_cheo: 'Đạt.' }) },
+          }), { status: 200 });
+        },
+      });
+      const saved91 = JSON.parse(readFileSync(join(tmpSig, 'data', 'dream-de-xuat', '91-2026-tt-btc.dream.json'), 'utf8'));
+      check('16. --mo-rong-wiki chấp nhận văn bản sắp có hiệu lực với cờ cho_phep_lich_su qua trọn Cổng kép',
+        cliMoRong.moRongWiki === true
+        && rMoRong.da_luu.length === 1
+        && saved91.bang_chung?.[0]?.cho_phep_lich_su === true,
+        JSON.stringify({ cliMoRong, rMoRong: rMoRong.thong_ke, saved91: saved91?.bang_chung }));
     } finally {
       for (const [k, v] of Object.entries(savedEnv)) {
         if (v === undefined) delete process.env[k];
