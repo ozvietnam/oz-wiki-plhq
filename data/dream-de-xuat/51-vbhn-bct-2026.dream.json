@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:51-vbhn-bct-2026",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "51/VBHN-BCT",
+  "nhanh": [
+    "quan-ly-ngoai-thuong/giay-phep"
+  ],
+  "tom_tat_de_xuat": "Thông tư này áp dụng đối với thương nhân Việt Nam kinh doanh xăng dầu tại thị trường Việt Nam. Theo đó, thương nhân đầu mối sản xuất xăng dầu phải đăng ký kế hoạch sản xuất, nhập khẩu nguyên liệu và tiêu thụ sản phẩm với Bộ Công Thương; đồng thời việc nhập khẩu nguyên liệu và xuất khẩu xăng dầu phải thực hiện theo kế hoạch được Bộ Công Thương xác nhận.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực, phù hợp với các đoạn trích nguyên văn (bỏ qua lỗi chính tả trong bản gốc như 'sản xuât', 'xăng dâu' vẫn giữ ý nghĩa đúng) và không chứa từ ngữ vi phạm phân loại HS.",
+    "thoi_diem_tao": "2026-12-17T20:42:27.597Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "51/VBHN-BCT",
+      "id_dieu": "vb:51-vbhn-bct-2026:d:1",
+      "vi_tri": [
+        436,
+        530
+      ],
+      "trich_nguyen_van": "Thông tư này áp dụng đối với thương nhân Việt Nam kinh doanh xăng dầu tại thị trường Việt Nam.",
+      "van_tay": "172e2b3084b8b94be8acef1ce9abbfafa0faf7155e39067166286e2997aa3e2f"
+    },
+    {
+      "so_hieu": "51/VBHN-BCT",
+      "id_dieu": "vb:51-vbhn-bct-2026:d:15",
+      "vi_tri": [
+        77,
+        248
+      ],
+      "trich_nguyen_van": "Thương nhân đầu mối sản xuất xăng dầu?! phải đăng ký kế hoạch sản xuât xăng dâu, nhập khâu nguyên liệu dé sản xuất xăng dâu, tiêu thụ sản phâm xăng dâu với Bộ Công Thuong.",
+      "van_tay": "94ecdcb85ec1d9212b2cb61d718f96f0a2d085ffc52409b381bf333be16733c2"
+    },
+    {
+      "so_hieu": "51/VBHN-BCT",
+      "id_dieu": "vb:51-vbhn-bct-2026:d:15",
+      "vi_tri": [
+        252,
+        416
+      ],
+      "trich_nguyen_van": "Việc nhập khẩu nguyên liệu để sản xuất xăng dầu, việc xuất khẩu xăng dầu do thương nhân sản xuất ra thực hiện theo kế hoạch đăng ký và được Bộ Công Thương xác nhận.",
+      "van_tay": "8510070f5fc4bb817de8fa8e854a73fe3be132ba27f77d116177594d86c355e2"
+    }
+  ]
+}

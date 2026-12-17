@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:108-2026-vbhn-tt-bct",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "108/2026/VBHN-TT-BCT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bct"
+  ],
+  "tom_tat_de_xuat": "Văn bản ban hành Quy chuẩn kỹ thuật quốc gia QCVN 12-23:2024/BCT về an toàn sản phẩm vật liệu nổ công nghiệp - thuốc nổ Amonit AD1. Theo đó, tổ chức, cá nhân thực hiện đăng ký và nộp hồ sơ công bố hợp quy theo quy định tại Thông tư số 14/2026/TT-BKHCN và Quy chuẩn này. Thông tư có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với các đoạn trích: đúng tên văn bản (QCVN 12-23:2024/BCT), nội dung về đăng ký công bố hợp quy theo Thông tư số 14/2026/TT-BKHCN, và ngày hiệu lực thay thế TT 19/2015. Không chứa từ ngữ phân loại HS.",
+    "thoi_diem_tao": "2026-12-17T20:40:55.699Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "108/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:108-2026-vbhn-tt-bct:d:1",
+      "vi_tri": [
+        8,
+        200
+      ],
+      "trich_nguyen_van": "Ban hành Quy chuẩn kỹ thuật quốc gia Ban hành kèm theo Thông tư này Quy chuân kỹ thuật quốc gia về an toàn sản phẩm vật liệu nỗ công nghiệp - thuốc nô Amonit ADI. Ký hiệu: QCVN 12-23:2024/BCT.",
+      "van_tay": "785b17c7afa57466ef4da38bb8eee9b9eccbed0cf8c373297bc5116265ed54ec"
+    },
+    {
+      "so_hieu": "108/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:108-2026-vbhn-tt-bct:d:3:k:8",
+      "vi_tri": [
+        578,
+        823
+      ],
+      "trich_nguyen_van": "nhận hồ sơ công bố hợp quy của tổ chức, cá nhân đăng ký công bố hợp quy theo quy định tại các Điều 11, 12, 13 và 14 Thông tư số 14/2026/TT-BKHCN, kiểm tra, đôn đốc về thực hiện các thủ tục công bố hợp quy theo quy định tại Quy chuẩn kỹ thuật này",
+      "van_tay": "14d65685b330bfcd1b77b28f61ba8f7c4b4abc8a45d78c6d75726e9e02e8d433"
+    },
+    {
+      "so_hieu": "108/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:108-2026-vbhn-tt-bct:d:1",
+      "vi_tri": [
+        228,
+        434
+      ],
+      "trich_nguyen_van": "Thông tư này có hiệu lực từ ngày 01 tháng 7 năm 2025 và thay thế Thông tư số 19/2015/TT-BCT ngày 22 tháng 6 năm 2015 của Bộ trưởng Bộ Công Thương ban hành quy chuẩn kỹ thuật quốc gia về thuốc nỗ Amonit ADI.",
+      "van_tay": "1542c55e2d3e4f89e2115dff49444ff263912d5064990aa5cc7d465ede47d3f1"
+    }
+  ]
+}

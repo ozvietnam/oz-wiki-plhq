@@ -1,0 +1,52 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:109-2025-ubtvqh15",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "109/2025/UBTVQH15",
+  "nhanh": [
+    "thue/bieu-thue",
+    "thue/thue-noi-dia-khau-nk/thue-bvmt"
+  ],
+  "tom_tat_de_xuat": "Văn bản quy định mức thuế bảo vệ môi trường đối với các mặt hàng xăng, dầu, mỡ nhờn áp dụng từ ngày 01 tháng 01 năm 2026 đến hết ngày 31 tháng 12 năm 2026. Nghị quyết này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026 và tạm thời thay thế mức thuế quy định tại Nghị quyết số 579/2018/UBTVQH14 trong giai đoạn nêu trên.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với các đoạn trích: (1) Phạm vi áp dụng thời gian 01/01/2026 - 31/12/2026 khớp; (2) Mức thuế đối với xăng, dầu, mỡ nhờn được liệt kê chi tiết và phù hợp văn bản gốc; (3) Hiệu lực thi hành từ 01/01/2026 đúng quy định. Không có nội dung bịa đặt hay mâu thuẫn số liệu.",
+    "thoi_diem_tao": "2026-12-17T20:43:02.069Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "109/2025/UBTVQH15",
+      "id_dieu": "vb:109-2025-ubtvqh15:d:1",
+      "vi_tri": [
+        65,
+        407
+      ],
+      "trich_nguyen_van": "Mức thuế bảo vệ môi trường đối với xăng, dầu, mỡ nhờn từ ngày 01 tháng 01 năm 2026 đên hết ngày 31 tháng 12 năm 2026 được quy định như sau: B K Số TT Hàng hóa vinh hight héa) 1 Xăng, trừ etanol lít 2.000 2 __ | Nhiên liệu bay lít 1.500 3 | Dau diesel lit 1.000 4 |Dầuhỏa lit 600 5 | Dau mazut lit 1.000 6 |Dầunhờn lit 1.000 7 |Mỡnhờn kg 1.000",
+      "van_tay": "15297364005b6b791075566840200cf60efd3d16f66a89e7fd188f719bf4e1aa"
+    },
+    {
+      "so_hieu": "109/2025/UBTVQH15",
+      "id_dieu": "vb:109-2025-ubtvqh15:d:2",
+      "vi_tri": [
+        31,
+        96
+      ],
+      "trich_nguyen_van": "Nghị quyết này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026.",
+      "van_tay": "f702a130c4c87d259599d9617a2705ab1a84fe9b097cbff578f136ec827f0696"
+    },
+    {
+      "so_hieu": "109/2025/UBTVQH15",
+      "id_dieu": "vb:109-2025-ubtvqh15:d:2",
+      "vi_tri": [
+        310,
+        597
+      ],
+      "trich_nguyen_van": "Không áp dụng mức thuế bảo vệ môi trường đối với xăng, dầu, mỡ nhờn quy định tại Mục I khoản 1 Điều 1 của Nghị quyết số 579/2018/UBTVQH14 ngày 26 tháng 9 năm 2018 của Ủy ban Thường vụ Quốc hội về Biểu thuế bảo vệ môi trường từ ngày 01 tháng 01 năm 2026 đến hết ngày 31 tháng 12 năm 2026.",
+      "van_tay": "226b403903f1e0bb5dda55fe5ba30b304fbd1b3aa38277783239b27d697c25e6"
+    }
+  ]
+}
