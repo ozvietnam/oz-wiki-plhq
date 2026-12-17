@@ -34,6 +34,8 @@ check(
     && uniqueTen.size === 5
     && ketQuaKiem.every((x) => x.hopLe)
     && cli0.includes('--mo-ta-ceo')
+    && cli0.includes('\\$PWD/vao.jsonl')
+    && cli0.includes('\\$OZ_GPU_KET_QUA')
     && cli0.includes('--bo-thi-mat')
     && cli0.includes('--vao')
     && pay72.khungGio === 'dem',
@@ -43,14 +45,16 @@ check(
 // 2. Âm tính: chặn mọi lỗi từng gặp ở đợt 17/12 (#49/#51/thiếu --vao/IP cứng)
 const phieuMau = DANH_SACH_PHIEU_68_TRO_DI[0];
 const badMoTa = kiemTraPhieuGpuViec({ ...phieuMau, moTaCeo: 'Kiểm tra 726 bài wiki (card 16 GB, qwen3.5:9b)' });
+const badMoTaGpu = kiemTraPhieuGpuViec({ ...phieuMau, moTaCeo: 'Chạy 16g trên gpu để đối chiếu dữ liệu .json cho nhanh' });
 const badBoThiMat = kiemTraPhieuGpuViec({ ...phieuMau, boThiMat: 'Không dữ liệu khách hàng, chỉ đọc công khai' });
 const badVao = kiemTraPhieuGpuViec({ ...phieuMau, vao: '', lenh: phieuMau.lenh.replace('--vao "$PWD/vao.jsonl"', '') });
 const badNoScore = kiemTraPhieuGpuViec({ ...phieuMau, lenh: phieuMau.lenh.split('&&')[0].trim() });
 const badModel = kiemTraPhieuGpuViec({ ...phieuMau, lan: '16g', moHinh: 'gemma4:31b' });
 const bad72Dem = kiemTraPhieuGpuViec({ ...DANH_SACH_PHIEU_68_TRO_DI[2], chiDem: false });
 check(
-  '2. Cổng kiểm chặn chuẩn xác mọi sai phạm (lộ card/mô hình ở --mo-ta-ceo, --bo-thi-mat né nghiệp vụ, thiếu --vao/--tong-hop/sai làn)',
+  '2. Cổng kiểm chặn chuẩn xác mọi sai phạm (lộ card/mô hình/16g/gpu ở --mo-ta-ceo, --bo-thi-mat né nghiệp vụ, thiếu --vao/--tong-hop/sai làn)',
   !badMoTa.hopLe && badMoTa.loi.some((x) => x.includes('--mo-ta-ceo'))
+    && !badMoTaGpu.hopLe && badMoTaGpu.loi.some((x) => x.includes('--mo-ta-ceo'))
     && !badBoThiMat.hopLe && badBoThiMat.loi.some((x) => x.includes('--bo-thi-mat'))
     && !badVao.hopLe && badVao.loi.some((x) => x.includes('--vao'))
     && !badNoScore.hopLe && badNoScore.loi.some((x) => x.includes('--tong-hop'))

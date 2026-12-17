@@ -31,7 +31,7 @@ export const MO_HINH_THEO_LAN = {
   ]),
 };
 
-const RE_TU_CAM_MO_TA_CEO = /(?:\b(?:card|gb|vram|5060|rtx|gemma|qwen|bge|nomic|ollama|9router|jsonl|node|git|npm|cal|sha-256|adr-\d+|plhq-\d+|pr)\b|\.mjs\b|--[a-z-]+|\d+b\b)/i;
+const RE_TU_CAM_MO_TA_CEO = /(?:\b(?:card|gb|vram|5060|rtx|16g|72g|gpu|gemma|qwen|bge|nomic|ollama|9router|jsonl|node|git|npm|cal|sha-256|adr-\d+|plhq-\d+|pr)\b|\.(?:mjs|jsonl?|md)\b|--[a-z-]+|\d+b\b)/i;
 const RE_NE_TRA_LOI_BO_THI_MAT = /(?:không\s+(?:có\s+)?dữ\s+liệu\s+khách|khong\s+du\s+lieu\s+khach|zero\s*pii|chỉ\s+đọc\s+công\s+khai|không\s+chạm)/iu;
 const RE_CONG_OLLAMA_THANG_VA_IP = /(?:192\.168\.\d+\.\d+|(?:localhost|127\.0\.0\.1):(?:11434|11436|1234))/;
 
@@ -244,9 +244,9 @@ export function taoPayloadDangKyGpu(phieu) {
   };
 }
 
-/** Sinh câu lệnh CLI `gpu-viec dang-ky` chuẩn 10 trường. */
+/** Sinh câu lệnh CLI `gpu-viec dang-ky` chuẩn 10 trường (thoát `$` để không bị shell nội suy sớm). */
 export function dungLenhCliGpuViec(phieu) {
-  const esc = (s) => String(s).replace(/\\/g, '\\\\').replace(/"/g, '\\"');
+  const esc = (s) => String(s).replace(/\\/g, '\\\\').replace(/"/g, '\\"').replace(/\$/g, '\\$');
   const lines = [
     'gpu-viec dang-ky \\',
     `  --ten "${esc(phieu.ten)}" \\`,

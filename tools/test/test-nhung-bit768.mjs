@@ -235,6 +235,92 @@ try {
       && rAlias.skipped === true && sum7.dat === true && sum7.skip === 1,
     JSON.stringify({ cfgGpu, sleeps7, rAlias, sum7 }),
   );
+
+  // 8. 429 thiếu/rỗng Retry-After chờ 20s (tối đa 30p > 12 lần) & SIGTERM ngắt giữa chừng -> resume 0 trùng + nguyên tử .bin/.meta
+  let attempt8 = 0;
+  const sleeps8 = [];
+  const vecs8 = await nhungTheoLoAnToan(['text b'], {
+    model: 'nomic-embed-text-v2-moe:latest',
+    endpoint: 'http://127.0.0.1:11437',
+    minIntervalMs: 0,
+    maxRetries: 2,
+    sleepImpl: async (ms) => { sleeps8.push(ms); },
+    embedFn: async () => {
+      attempt8 += 1;
+      if (attempt8 <= 14) {
+        await nhungNgoaiTuyenQuaGpu({
+          texts: ['text b'],
+          model: 'nomic-embed-text-v2-moe:latest',
+          endpoint: 'http://127.0.0.1:11437',
+          fetchImpl: async () => new Response('busy', {
+            status: attempt8 % 2 === 1 ? 429 : 503,
+            headers: attempt8 % 2 === 1 ? {} : { 'Retry-After': '' },
+          }),
+        });
+      }
+      return [taoVectorMock768('text b')];
+    },
+  });
+
+  const tmp8 = join(tmp7, 'resume-sub');
+  const kq8 = join(tmp8, 'ket-qua.jsonl');
+  const vao8 = join(tmp8, 'vao.jsonl');
+  const it8 = [
+    { id: 'r:1', loai: 'dieu_khoan', sha256: tinhVanTay('r:1'), text: 'r:1' },
+    { id: 'r:2', loai: 'dieu_khoan', sha256: tinhVanTay('r:2'), text: 'r:2' },
+    { id: 'r:3', loai: 'dieu_khoan', sha256: tinhVanTay('r:3'), text: 'r:3' },
+  ];
+  const stop8 = new AbortController();
+  const seenCallsRun1 = [];
+  const seenCallsRun2 = [];
+  const r8a = await chayNhungBit768({
+    outDir: tmp8,
+    itemsOverride: it8,
+    batchSize: 1,
+    minIntervalMs: 0,
+    ketQuaPath: kq8,
+    xuatVaoPath: vao8,
+    stopSignal: stop8.signal,
+    sleepImpl: async () => {},
+    embedFn: async (batch) => {
+      seenCallsRun1.push(...batch);
+      if (seenCallsRun1.length === 1) stop8.abort();
+      return batch.map(taoVectorMock768);
+    },
+    quiet: true,
+  });
+  const binExistsMid = existsSync(join(tmp8, 'plhq-bit768.bin'));
+  const r8b = await chayNhungBit768({
+    outDir: tmp8,
+    itemsOverride: it8,
+    batchSize: 1,
+    minIntervalMs: 0,
+    ketQuaPath: kq8,
+    xuatVaoPath: vao8,
+    sleepImpl: async () => {},
+    embedFn: async (batch) => {
+      seenCallsRun2.push(...batch);
+      return batch.map(taoVectorMock768);
+    },
+    quiet: true,
+  });
+  const sum8 = tongHopKetQuaNhung(kq8);
+  const idx8 = napChiMucBit768TuKho(tmp7, {
+    binPath: join(tmp8, 'plhq-bit768.bin'),
+    metaPath: join(tmp8, 'plhq-bit768.meta.json'),
+  });
+  check(
+    '8. 429/503 thiếu Retry-After chờ >= 20s (> 12 lần) & SIGTERM ngắt giữa chừng -> resume 0 trùng, nguyên tử .bin/.meta',
+    vecs8.length === 1
+      && sleeps8.length === 14 && sleeps8.every((ms) => ms === 20_000)
+      && r8a.da_ngat_an_toan === true && !binExistsMid
+      && r8b.da_ngat_an_toan === false
+      && seenCallsRun1.length === 1 && seenCallsRun2.length === 2
+      && !seenCallsRun2.includes('r:1')
+      && sum8.trung_lap === 0 && sum8.tong_dong_duy_nhat === 3 && sum8.dat === true
+      && idx8.N === 3,
+    JSON.stringify({ sleeps8Len: sleeps8.length, s0: sleeps8[0], r8a, r8b, seenCallsRun1, seenCallsRun2, sum8 }),
+  );
 } finally {
   rmSync(tmp7, { recursive: true, force: true });
 }

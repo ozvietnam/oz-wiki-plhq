@@ -121,7 +121,7 @@ export async function nhungNgoaiTuyenQuaGpu({ texts, model = 'BAAI/bge-m3', endp
   const headers = { 'content-type': 'application/json', ...(apiKey ? { authorization: `Bearer ${apiKey}` } : {}) };
   const res = await fetchImpl(url, { method: 'POST', headers, signal: AbortSignal.timeout(timeoutMs), body: JSON.stringify({ model, input: texts }) });
   if (!res.ok) {
-    const sec = Number(res.headers?.get?.('retry-after'));
+    const h = res.headers?.get?.('retry-after'), sec = h && String(h).trim() ? Number(h) : NaN;
     throw Object.assign(new Error(`Trạm GPU Embed trả mã lỗi HTTP ${res.status}`), { status: res.status, ...(Number.isFinite(sec) && sec >= 0 ? { retryAfterMs: sec * 1000 } : {}) });
   }
   return [...((await res.json())?.data || [])].sort((a, b) => (a.index ?? 0) - (b.index ?? 0)).map((item) => item.embedding);

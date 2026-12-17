@@ -1116,7 +1116,7 @@ export function tongHopKetQuaPha2(ketQuaPath) {
     da_luu: daLuu,
     tu_choi: tuChoi,
     that_bai: thatBai,
-    dat: trungLap === 0 && rows.length > 0 && thatBai === 0 && (daLuu > 0 || tuChoi === 0),
+    dat: trungLap === 0 && thatBai === 0 && daLuu > 0,
   };
 }
 
