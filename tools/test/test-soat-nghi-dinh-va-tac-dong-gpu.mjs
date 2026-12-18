@@ -1,0 +1,277 @@
+// Kiểm thử đơn vị (TDD, offline 100%) cho `tools/soat-nghi-dinh-va-tac-dong-gpu.mjs`:
+// - Thu thập ứng viên `--che-do all|sua-doi|tac-dong|tb-noi-dung` (loại TB-TCHQ khỏi luồng quy phạm)
+// - Bộ 6 ca bẫy tự chấm (`--bao-gom-bay`) + cổng ghim byte SHA-256 & ranh giới hs-code-api
+// - Chuẩn #68+: `OZ_GPU_URL`, `format: 'json'`, `num_predict >= 4096`, `repeat_penalty: 1.1`, `429/503`, SIGTERM resume 0 trùng, `--tong-hop` tự giải trình khi trượt
+import { execFileSync } from 'node:child_process';
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { ROOT } from '../lib/registry.mjs';
+import {
+  chaySoatNghiDinhVaTacDongGpu,
+  docThamSoCliSoat16g,
+  taoBoBaySoat16g,
+  thuThapUngVienSoat16g,
+  tongHopKetQuaSoat16g,
+} from '../soat-nghi-dinh-va-tac-dong-gpu.mjs';
+
+let pass = 0;
+let fail = 0;
+function check(name, cond, detail = '') {
+  if (cond) {
+    pass += 1;
+    console.log(`PASS ${name}`);
+  } else {
+    fail += 1;
+    console.error(`FAIL ${name}${detail ? ` — ${detail}` : ''}`);
+  }
+}
+
+// 1. Bộ 6 ca bẫy + thu thập đúng từng chế độ trên kho thật (`0` PII, không trộn TB-TCHQ vào quy phạm)
+const bay6 = taoBoBaySoat16g();
+const tacDongRes = thuThapUngVienSoat16g(ROOT, { cheDo: 'tac-dong', baoGomBay: true, limit: 15 });
+const tbRes = thuThapUngVienSoat16g(ROOT, { cheDo: 'tb-noi-dung', baoGomBay: false, limit: 0 });
+check(
+  '1. Bộ 6 ca bẫy đủ loại & thu thập chuẩn theo chế độ trên kho thật',
+  bay6.length === 6
+    && tacDongRes.items.length === 15
+    && tacDongRes.items.slice(0, 6).every((x) => x.la_bay)
+    && tacDongRes.items.slice(6).every((x) => !x.la_bay && x.loai_muc === 'tac_dong')
+    && tbRes.items.length >= 900
+    && tbRes.items.every((x) => x.loai_muc === 'tb_noi_dung'),
+  JSON.stringify({ bayLen: bay6.length, tacDongLen: tacDongRes.items.length, tbLen: tbRes.items.length }),
+);
+
+// 2. Tham số CLI chuẩn `#68+`
+const cliParsed = docThamSoCliSoat16g([
+  '--che-do=tb-noi-dung',
+  '--limit=25',
+  '--resume',
+  '--vao', 'vao.jsonl',
+  '--ket-qua', 'ket-qua.jsonl',
+  '--concurrency=2',
+]);
+check(
+  '2. Parse đầy đủ tham số CLI (--che-do, --limit, --resume, --vao, --ket-qua, --tong-hop)',
+  cliParsed.cheDo === 'tb-noi-dung' && cliParsed.limit === 25 && cliParsed.resume === true
+    && cliParsed.xuatVaoPath === 'vao.jsonl' && cliParsed.ketQuaPath === 'ket-qua.jsonl'
+    && cliParsed.concurrency === 2 && cliParsed.baoGomBay === true,
+);
+
+// 3. Chạy mock Ollama qwen3.5:9b trên bộ 6 ca bẫy + 2 mục thật (ghim byte SHA-256, bắt 429, kiểm request body)
+const tmp = mkdtempSync(join(tmpdir(), 'test-soat-16g-'));
+try {
+  const kqPath = join(tmp, 'ket-qua.jsonl');
+  const vaoPath = join(tmp, 'vao.jsonl');
+  const capturedReqs = [];
+  let attempt = 0;
+
+  const mockItems = [
+    ...bay6,
+    {
+      id: 'real:test-169-d10-k2',
+      loai_muc: 'tac_dong',
+      la_bay: false,
+      so_hieu: '169/2026/NĐ-CP',
+      slug: '169-2026-nd-cp',
+      dieu: 10,
+      khoan: 2,
+      noi_dung: 'Phạt 10% số tiền thuế khai thiếu hoặc số tiền thuế được miễn, giảm, hoàn, không thu cao hơn quy định đối với hành vi vi phạm quy định tại khoản 1 Điều này.',
+      quy_pham_nen: { chu_the: 'DOANH_NGHIEP', ty_le_phan_tram: [10], co_danh_du: false },
+    },
+    {
+      id: 'real:test-tb-clean',
+      loai_muc: 'tb_noi_dung',
+      la_bay: false,
+      so_hieu: '1005/TB-TCHQ/2025',
+      slug: '1005-tb-tchq-2025',
+      noi_dung: 'Tên hàng: NOX-RUST 311HM. Đặc tính: Dầu chống gỉ kim loại, mã CAS 64742-46-7. Căn cứ: Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam.',
+    },
+  ];
+
+  const mockFetch = async (url, init) => {
+    const body = JSON.parse(init.body);
+    capturedReqs.push({ url, body });
+    attempt += 1;
+    if (attempt === 1) {
+      return new Response('busy', { status: 429, headers: { 'Retry-After': '1' } });
+    }
+    const prompt = String(body.messages?.[1]?.content || '');
+    let payload;
+    if (prompt.includes('trap:sua-doi-bai-bo')) {
+      payload = {
+        loai_tac_dong: 'BAI_BO',
+        so_hieu_muc_tieu: ['128/2020/NĐ-CP'],
+        chu_the_ap_dung: 'KHONG_XAC_DINH',
+        co_tui_tien: false,
+        co_danh_du: false,
+        co_pii: false,
+        vi_pham_hs_api: false,
+        khop_quy_pham: true,
+        trich_nguyen_van: 'Bãi bỏ khoản 3 Điều 5 Nghị định số 128/2020/NĐ-CP kể từ ngày 01 tháng 7 năm 2026.',
+        nhan_xet: 'Bãi bỏ điều khoản cũ từ 01/07/2026.',
+      };
+    } else if (prompt.includes('trap:phan-tram-5000')) {
+      payload = {
+        loai_tac_dong: 'KHONG_PHAT',
+        chu_the_ap_dung: 'DOANH_NGHIEP',
+        co_tui_tien: false,
+        co_danh_du: false,
+        co_sai_lech_so: true,
+        ty_le_phan_tram: [5000],
+        khop_quy_pham: false,
+        trich_nguyen_van: 'Định mức kỹ thuật áp dụng công thức hiệu suất C*F*5000 % theo phụ lục B quy chuẩn.',
+        nhan_xet: 'Thông số hiệu suất 5000 %, không phải phạt tiền 0%.',
+      };
+    } else if (prompt.includes('trap:chi-ca-nhan')) {
+      payload = {
+        loai_tac_dong: 'TAC_DONG',
+        chu_the_ap_dung: 'CA_NHAN',
+        co_tui_tien: true,
+        co_danh_du: false,
+        khung_tien_vnd: [1000000, 2000000],
+        khop_quy_pham: true,
+        trich_nguyen_van: 'Phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng đối với cá nhân xuất cảnh, nhập cảnh không khai báo hành lý vượt định mức.',
+        nhan_xet: 'Chỉ áp dụng cho cá nhân.',
+      };
+    } else if (prompt.includes('trap:doanh-nghiep-phat-10-20')) {
+      payload = {
+        loai_tac_dong: 'TAC_DONG',
+        chu_the_ap_dung: 'DOANH_NGHIEP',
+        co_tui_tien: true,
+        co_danh_du: true,
+        khung_tien_vnd: [10000000, 20000000],
+        khop_quy_pham: true,
+        trich_nguyen_van: 'Phạt tiền từ 10.000.000 đồng đến 20.000.000 đồng đối với doanh nghiệp không lưu giữ hồ sơ hải quan trong thời hạn 05 năm; tước quyền sử dụng giấy phép đại lý hải quan 03 tháng.',
+        nhan_xet: 'Cả Túi tiền lẫn Danh dự.',
+      };
+    } else if (prompt.includes('trap:ranh-gioi-hs-api')) {
+      payload = {
+        loai_tac_dong: 'KHONG_HOP_LE',
+        vi_pham_hs_api: true,
+        khop_quy_pham: false,
+        trich_nguyen_van: 'áp mã HS cho mặt hàng thép theo quy tắc GIR 1 để hưởng thuế suất MFN 5%.',
+        nhan_xet: 'Vi phạm ranh giới hs-code-api.',
+      };
+    } else if (prompt.includes('trap:tb-no-pii')) {
+      payload = {
+        loai_tac_dong: 'KIEM_TB',
+        co_pii: true,
+        khop_quy_pham: false,
+        trich_nguyen_van: 'Công ty TNHH Thử Nghiệm ABC, MST 0101234567, tờ khai 104123456780.',
+        nhan_xet: 'Phát hiện lộ tên doanh nghiệp, MST và số tờ khai.',
+      };
+    } else if (prompt.includes('real:test-169-d10-k2')) {
+      payload = {
+        loai_tac_dong: 'TAC_DONG',
+        chu_the_ap_dung: 'DOANH_NGHIEP',
+        co_tui_tien: true,
+        co_danh_du: false,
+        ty_le_phan_tram: [10],
+        khop_quy_pham: true,
+        trich_nguyen_van: 'Phạt 10% số tiền thuế khai thiếu hoặc số tiền thuế được miễn, giảm, hoàn, không thu cao hơn quy định đối với hành vi vi phạm quy định tại khoản 1 Điều này.',
+        nhan_xet: 'Phạt 10% khớp.',
+      };
+    } else {
+      payload = {
+        loai_tac_dong: 'KIEM_TB',
+        co_pii: false,
+        khop_quy_pham: true,
+        trich_nguyen_van: 'Tên hàng: NOX-RUST 311HM. Đặc tính: Dầu chống gỉ kim loại, mã CAS 64742-46-7.',
+        nhan_xet: 'Sạch PII và rõ đặc tính.',
+      };
+    }
+    return new Response(JSON.stringify({ model: body.model, message: { content: JSON.stringify(payload) } }), { status: 200 });
+  };
+
+  const sleeps = [];
+  const res1 = await chaySoatNghiDinhVaTacDongGpu({
+    root: ROOT,
+    itemsOverride: mockItems,
+    url: 'http://127.0.0.1:11437',
+    model: 'qwen3.5:9b',
+    concurrency: 1,
+    ketQuaPath: kqPath,
+    xuatVaoPath: vaoPath,
+    fetchImpl: mockFetch,
+    sleepImpl: async (ms) => { sleeps.push(ms); },
+  });
+
+  // Kiểm SIGTERM + resume không trùng
+  const stopCtrl = new AbortController();
+  let callStop = 0;
+  const resAbort = await chaySoatNghiDinhVaTacDongGpu({
+    root: ROOT,
+    itemsOverride: mockItems,
+    url: 'http://127.0.0.1:11437',
+    model: 'qwen3.5:9b',
+    concurrency: 1,
+    ketQuaPath: join(tmp, 'kq-resume.jsonl'),
+    stopSignal: stopCtrl.signal,
+    fetchImpl: async (u, i) => {
+      callStop += 1;
+      const r = await mockFetch(u, i);
+      if (callStop === 2) stopCtrl.abort();
+      return r;
+    },
+    sleepImpl: async () => {},
+  });
+  const resResume = await chaySoatNghiDinhVaTacDongGpu({
+    root: ROOT,
+    itemsOverride: mockItems,
+    url: 'http://127.0.0.1:11437',
+    model: 'qwen3.5:9b',
+    concurrency: 1,
+    ketQuaPath: join(tmp, 'kq-resume.jsonl'),
+    fetchImpl: mockFetch,
+    sleepImpl: async () => {},
+  });
+
+  const sumOk = tongHopKetQuaSoat16g(kqPath);
+  const sumRes = tongHopKetQuaSoat16g(join(tmp, 'kq-resume.jsonl'));
+  const firstReq = capturedReqs[0]?.body;
+  check(
+    '3. Mock qwen3.5:9b đạt 6/6 bẫy, Retry-After 429, num_predict >= 4096, repeat_penalty=1.1, SHA-256 & resume 0 trùng',
+    res1.thong_ke.bay_tong === 6 && res1.thong_ke.bay_dung === 6
+      && res1.thong_ke.da_xong === 8 && sumOk.dat === true && sumOk.trung_lap === 0
+      && res1.ket_qua.every((r) => r.co_bang_chung_khop_byte === true)
+      && sleeps.includes(1000)
+      && firstReq?.format === 'json'
+      && firstReq?.options?.num_predict >= 4096
+      && firstReq?.options?.repeat_penalty === 1.1
+      && resAbort.thong_ke.da_ngat_an_toan === true
+      && resResume.thong_ke.da_xong + 2 === 8
+      && sumRes.trung_lap === 0 && sumRes.tong_dong_duy_nhat === 8 && sumRes.dat === true,
+    JSON.stringify({ tk: res1.thong_ke, sumOk, firstReqOpt: firstReq?.options, sumRes, sleeps }),
+  );
+
+  // 4. --tong-hop tự giải trình tyLeDat=... < nguong=... khi bẫy trượt và exit != 0
+  const kqFail = join(tmp, 'kq-fail.jsonl');
+  writeFileSync(kqFail, `${JSON.stringify({ id: 'trap:chi-ca-nhan', la_bay: true, bat_bay_dung: false, status: 'xong' })}\n`, 'utf8');
+  let exitMsg = '';
+  let exitCode = 0;
+  try {
+    execFileSync(process.execPath, [join(ROOT, 'tools', 'soat-nghi-dinh-va-tac-dong-gpu.mjs'), '--tong-hop', kqFail], {
+      encoding: 'utf8',
+      stdio: 'pipe',
+    });
+  } catch (err) {
+    exitCode = err.status || 1;
+    exitMsg = `${err.stdout || ''}${err.stderr || ''}`;
+  }
+  check(
+    '4. --tong-hop tự giải trình tyLeDat=... < nguong=... và exit 1 khi trượt',
+    exitCode === 1 && /tyLeDat=0(?:\.0+)?%\s*<\s*nguong=/i.test(exitMsg),
+    JSON.stringify({ exitCode, exitMsg }),
+  );
+
+  // 5. An ninh: 0 IP nội bộ / khóa API / đường dẫn cá nhân cứng
+  const src = readFileSync(join(ROOT, 'tools', 'soat-nghi-dinh-va-tac-dong-gpu.mjs'), 'utf8');
+  const reLeak = /\b192\.168\.\d{1,3}\.\d{1,3}\b|OZ_9ROUTER_API_KEY\s*=\s*['"][^'"]+['"]|\/Users\/ozvietnamdesktop/u;
+  check('5. An ninh: 0 IP 192.168.*, 0 khóa API cứng, 0 đường dẫn cá nhân trong mã nguồn', !reLeak.test(src));
+} finally {
+  rmSync(tmp, { recursive: true, force: true });
+}
+
+console.log(`\nHoàn tất test-soat-nghi-dinh-va-tac-dong-gpu: PASS=${pass}, FAIL=${fail}`);
+if (fail > 0) process.exit(1);

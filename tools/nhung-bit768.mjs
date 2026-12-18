@@ -103,7 +103,7 @@ function xayBanDoDieuNguonALocal(dieuKhoanDist, root) {
   return { byId, byCapDieu };
 }
 
-export function thuThapMucNhungBit768(root = ROOT, today = homNay()) {
+export function thuThapMucNhungBit768(root = ROOT, today = homNay(), { khongTienTo = false } = {}) {
   const so = napSo(root);
   const dieuKhoan = dungDieuKhoan(so, root, today);
   const thuTuc = dungThuTucChuyenNganh(so, root, today);
@@ -159,13 +159,14 @@ export function thuThapMucNhungBit768(root = ROOT, today = homNay()) {
     seenIds.add(idDieu);
     const sha256 = hit.van || tinhVanTay(hit.noi_dung || '');
     const header = `${hit.so_hieu || hit.slug} Điều ${hit.dieu}${hit.khoan != null ? ` Khoản ${hit.khoan}` : ''}${hit.diem != null ? ` Điểm ${hit.diem}` : ''}`;
+    const docPrefix = khongTienTo ? '' : 'search_document: ';
     items.push({
       id: idDieu,
       loai: 'dieu_khoan',
       so_hieu: hit.so_hieu || hit.slug || null,
       nguon: hit.slug ? `data/dieu-khoan-day-du/${hit.slug}` : null,
       sha256,
-      text: catNoiDungNhung(`search_document: ${header}\n${hit.noi_dung}`),
+      text: catNoiDungNhung(`${docPrefix}${header}\n${hit.noi_dung}`),
     });
   }
 
@@ -175,13 +176,14 @@ export function thuThapMucNhungBit768(root = ROOT, today = homNay()) {
     seenIds.add(id);
     const soHieu = (c.van_ban_lien_quan || []).map((v) => v?.so_hieu).filter(Boolean).slice(0, 4).join(', ') || null;
     const sha256 = tinhVanTay(`${c.tieu_de || ''}\n${c.muc || ''}\n${c.noi_dung || ''}`);
+    const docPrefix = khongTienTo ? '' : 'search_document: ';
     items.push({
       id,
       loai: 'wiki_chunk',
       so_hieu: soHieu,
       nguon: c.duong_dan || null,
       sha256,
-      text: catNoiDungNhung(`search_document: ${c.tieu_de || c.slug}${c.muc ? ` — ${c.muc}` : ''}\n${c.noi_dung || ''}`),
+      text: catNoiDungNhung(`${docPrefix}${c.tieu_de || c.slug}${c.muc ? ` — ${c.muc}` : ''}\n${c.noi_dung || ''}`),
     });
   }
 
@@ -284,6 +286,7 @@ export async function chayNhungBit768({
   giaTang = false,
   mock = false,
   dryRun = false,
+  khongTienTo = false,
   itemsOverride = null,
   embedFn = null,
   endpoint = '',
@@ -305,7 +308,7 @@ export async function chayNhungBit768({
     throw new Error('Thiếu OZ_GPU_URL / OZ_GPU_EMBED_URL / OZ_9ROUTER_BASE_URL để nhúng qua GPU.');
   }
 
-  const items = itemsOverride || thuThapMucNhungBit768(root);
+  const items = itemsOverride || thuThapMucNhungBit768(root, homNay(), { khongTienTo });
   const resolvedKetQua = ketQuaPath ? resolve(root, ketQuaPath) : null;
   const resolvedXuatVao = xuatVaoPath ? resolve(root, xuatVaoPath) : null;
   if (resolvedXuatVao && (dryRun || !existsSync(resolvedXuatVao))) {
@@ -551,11 +554,17 @@ export async function kiemTraRecallBit768({
   evalPath = join(ROOT, 'eval', 'cau-hoi-nghiep-vu.yaml'),
   limitQueries = 60,
   model = DEFAULT_EMBED_MODEL,
+  outDir = null,
+  khongTienTo = false,
+  embedFn = null,
 } = {}) {
-  const idx = napChiMucBit768TuKho(root);
+  const idx = napChiMucBit768TuKho(root, outDir ? {
+    binPath: join(outDir, 'plhq-bit768.bin'),
+    metaPath: join(outDir, 'plhq-bit768.meta.json'),
+  } : {});
   const so = napSo(root);
-  const cfg = docCauHinh9Router();
-  if (!cfg.baseUrl) throw new Error('Thiếu OZ_9ROUTER_BASE_URL để kiểm tra recall trực tiếp trên GPU.');
+  const cfg = embedFn ? { baseUrl: '', apiKey: '' } : docCauHinh9Router();
+  if (!embedFn && !cfg.baseUrl) throw new Error('Thiếu OZ_9ROUTER_BASE_URL để kiểm tra recall trực tiếp trên GPU.');
   const evalDoc = yaml.load(readFileSync(evalPath, 'utf8'));
   const questions = (Array.isArray(evalDoc?.cau_hoi) ? evalDoc.cau_hoi : []).filter((q) => Array.isArray(q.van_ban_bat_buoc) && q.van_ban_bat_buoc.length > 0).slice(0, limitQueries);
 
@@ -568,8 +577,9 @@ export async function kiemTraRecallBit768({
     activeMask[i] = hasExpiredOnly ? 0 : 1;
   }
 
-  const queryTexts = questions.map((q) => `search_query: ${q.cau_hoi}`);
-  const qVecs = await nhungTheoLoAnToan(queryTexts, { model, endpoint: cfg.baseUrl, apiKey: cfg.apiKey, batchSize: 32 });
+  const queryPrefix = khongTienTo ? '' : 'search_query: ';
+  const queryTexts = questions.map((q) => `${queryPrefix}${q.cau_hoi}`);
+  const qVecs = await nhungTheoLoAnToan(queryTexts, { model, endpoint: cfg.baseUrl, apiKey: cfg.apiKey, batchSize: 32, embedFn });
 
   // Làm nóng JIT 1 lượt
   truyVanHammingBit768(idx, qVecs[0], { topK: 50, allowedIdxMask: activeMask, meanVec: idx.mean });
@@ -660,7 +670,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   }
   if (argv.includes('-h') || argv.includes('--help')) {
     console.log(
-      'Cách dùng: node tools/nhung-bit768.mjs [--url <url>] [--model nomic-embed-text-v2-moe:latest] [--gia-tang] [--vao <file.jsonl>] [--ket-qua <file.jsonl>] [--tong-hop <file.jsonl>] [--dry-run] [--kiem-tra-recall] [--batch-size 64] [--out-dir <dir>] [--root <dir>] [--mock]',
+      'Cách dùng: node tools/nhung-bit768.mjs [--url <url>] [--model nomic-embed-text-v2-moe:latest] [--gia-tang] [--khong-tien-to] [--vao <file.jsonl>] [--ket-qua <file.jsonl>] [--tong-hop <file.jsonl>] [--dry-run] [--kiem-tra-recall] [--batch-size 64] [--out-dir <dir>] [--root <dir>] [--mock]',
     );
     process.exit(0);
   }
@@ -681,11 +691,12 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const xuatVaoPath = argVal('--vao') || argVal('--xuat-vao') || null;
   const batchSize = Number(argVal('--batch-size')) || 64;
   const giaTang = argv.includes('--gia-tang');
+  const khongTienTo = argv.includes('--khong-tien-to');
   const mock = argv.includes('--mock');
   const dryRun = argv.includes('--dry-run') || argv.includes('--prepare-vao');
 
   if (argv.includes('--kiem-tra-recall')) {
-    const res = await kiemTraRecallBit768({ root, model });
+    const res = await kiemTraRecallBit768({ root, model, outDir: argVal('--out-dir') ? resolve(argVal('--out-dir')) : null, khongTienTo });
     console.log(JSON.stringify(res, null, 2));
   } else {
     const stopController = new AbortController();
@@ -700,6 +711,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       model,
       batchSize,
       giaTang,
+      khongTienTo,
       mock,
       dryRun,
       endpoint,
