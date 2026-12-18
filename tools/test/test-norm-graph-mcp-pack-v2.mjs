@@ -268,6 +268,16 @@ const unitSample = ngV21.db.prepare('SELECT unit_eid, verbatim_nfc, van_sha256 F
 const gateOk = kiemChungTrichXuatTacDong({ exact_quote: 'Phạt 10% tính trên số tiền thuế khai thiếu', claimed_numbers: [10] }, unitSample, r169);
 const gateBadQuote = kiemChungTrichXuatTacDong({ exact_quote: 'Phạt 15% tự bịa', claimed_numbers: [15] }, unitSample, r169);
 const gateBadNum = kiemChungTrichXuatTacDong({ exact_quote: 'Phạt 10% tính trên số tiền thuế khai thiếu', claimed_numbers: [30] }, unitSample, r169);
+const readTui = (nid) => {
+  const row = ngV21.db.prepare('SELECT tui_tien_json FROM legal_norms WHERE norm_id = ?').get(nid);
+  return row ? JSON.parse(row.tui_tien_json || '{}') : null;
+};
+const tt145D5K4 = readTui('norm:145-2026-vbhn-tt-bct:d5:k4');
+const tt169D10K2 = readTui('norm:169-2026-nd-cp:d10:k2');
+const tt169D10K3 = readTui('norm:169-2026-nd-cp:d10:k3');
+const tt169D10K6 = readTui('norm:169-2026-nd-cp:d10:k6');
+const tt169D15K2 = readTui('norm:169-2026-nd-cp:d15:k2');
+const hasChamNop003 = Boolean(ngV21.db.prepare("SELECT norm_id FROM legal_norms WHERE tui_tien_json LIKE '%0.03%' LIMIT 1").get());
 ngV21.close();
 
 const all11FlagsHit = Object.keys(IMPACT_FLAGS).every((k) => (repoImpact.theo_co[k] || 0) > 0);
@@ -314,17 +324,27 @@ check(
   JSON.stringify({ bytesNow, firstTui, coNhanPhapNhanChoCaNhan, tt98D70Top: tt98D70[0], invalidErr: resInvalidCt?.loi }),
 );
 
-// 9. (D10) V2.1 — CLI kiem-tac-dong-doanh-nghiep chạy sạch 0 lỗi ảo giác trên toàn kho (gồm công thức có >3 chữ số trước `%` như C*F*5000 % trong 145-2026-vbhn-tt-bct)
+// 9. (D10) V2.1 — CLI kiem-tac-dong-doanh-nghiep chạy sạch 0 lỗi ảo giác trên toàn kho + kiểm ranh giới số %, đồng, lần trên bản ghi thật
 const cliOut = chayKiemTacDongDoanhNghiep({ root: ROOT, slug: '169-2026-nd-cp', chuThe: 'DOANH_NGHIEP' });
-const cliOut145 = chayKiemTacDongDoanhNghiep({ root: ROOT, slug: '145-2026-vbhn-tt-bct', chuThe: 'DOANH_NGHIEP' });
+const tt145Pct = tt145D5K4?.ty_le_phan_tram || [];
 check(
-  '(D10) chayKiemTacDongDoanhNghiep chạy toàn kho đạt 0 lỗi ảo giác và trích đủ hồ sơ 169-2026-nd-cp',
+  '(D10) chayKiemTacDongDoanhNghiep chạy toàn kho đạt 0 lỗi ảo giác, khóa chặt ranh giới %/đồng/lần và trích đủ hồ sơ 169-2026-nd-cp',
   cliOut.kiem_chung_nguyen_van.da_kiem >= 1500
     && cliOut.kiem_chung_nguyen_van.loi_ao_giac === 0
-    && (cliOut145.ho_so_van_ban?.tru_tui_tien || []).every((x) => !(x.ty_le_phan_tram || []).includes(0))
+    && tt145Pct.length === 2
+    && tt145Pct.includes(50) && tt145Pct.includes(100) && !tt145Pct.includes(0)
+    && (tt169D10K2?.ty_le_phan_tram || []).includes(10)
+    && (tt169D10K3?.ty_le_phan_tram || []).includes(20)
+    && (tt169D10K6?.khung_tien_vnd || []).includes(500000)
+    && (tt169D10K6?.khung_tien_vnd || []).includes(2000000)
+    && (tt169D15K2?.so_lan_thue || []).includes(1)
+    && (tt169D15K2?.so_lan_thue || []).includes(3)
+    && !(tt169D15K2?.so_lan_thue || []).includes(2)
+    && hasChamNop003
     && cliOut.ho_so_van_ban?.doc_slug === '169-2026-nd-cp'
-    && (cliOut.ho_so_van_ban?.tru_tui_tien?.length || 0) >= 3,
-  JSON.stringify(cliOut.kiem_chung_nguyen_van),
+    && (cliOut.ho_so_van_ban?.tru_tui_tien?.length || 0) >= 3
+    && (cliOut.ho_so_van_ban?.tru_tui_tien?.[0]?.muc_phat_quy_doi?.ty_le_phan_tram || []).length > 0,
+  JSON.stringify({ kcnv: cliOut.kiem_chung_nguyen_van, tt145D5K4, tt169D10K2, tt169D15K2, hasChamNop003 }),
 );
 
 console.log(`\nHoàn tất test-norm-graph-mcp-pack-v2: PASS=${pass}, FAIL=${fail}`);
