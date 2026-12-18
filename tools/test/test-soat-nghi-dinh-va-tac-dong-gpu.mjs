@@ -10,8 +10,10 @@ import { ROOT } from '../lib/registry.mjs';
 import {
   chaySoatNghiDinhVaTacDongGpu,
   docThamSoCliSoat16g,
+  dungPromptSoat16g,
   taoBoBaySoat16g,
   thuThapUngVienSoat16g,
+  timViTriGhimOcrMem,
   tongHopKetQuaSoat16g,
 } from '../soat-nghi-dinh-va-tac-dong-gpu.mjs';
 
@@ -300,10 +302,67 @@ try {
     JSON.stringify({ exitCode, exitMsg, exitBayCode, exitBayMsg }),
   );
 
-  // 5. An ninh: 0 IP nội bộ / khóa API / đường dẫn cá nhân cứng
+  // 5. OCR nhẹ sai dấu, tách prompt riêng từng chế độ, retry JSON lỗi, từ chối mảng số [128,5] & --tong-hop từ cwd
+  const ocrSrc = 'Biểu mẫu sử dụng trong cấp, cấp lại, cap điều chỉnh, thu hồi chứng chỉ tư vấn chuyên ngành hóa chất từ năm 2026.';
+  const ocrSpan = timViTriGhimOcrMem(ocrSrc, 'cap điều chỉnh -> cấp điều chỉnh'.includes('->') ? 'cấp, cấp lại, cấp điều chỉnh, thu hồi chứng chỉ tư vấn...' : '');
+  const wrongNumSpan = timViTriGhimOcrMem('Phạt 10% số tiền thuế khai thiếu đối với doanh nghiệp.', 'Phạt 20% số tiền thuế khai thiếu đối với doanh nghiệp.');
+  const promptTb = dungPromptSoat16g({ id: 'tb:test', loai_muc: 'tb_noi_dung', so_hieu: '100/TB-TCHQ/2025', noi_dung: 'Tên hàng thử nghiệm đủ độ dài để kiểm prompt.' });
+  const promptSd = dungPromptSoat16g({ id: 'sd:test', loai_muc: 'sua_doi', so_hieu: '121/2025/TT-BTC', noi_dung: 'Bãi bỏ Thông tư 72/2015/TT-BTC kể từ ngày 01 tháng 02 năm 2026.' });
+
+  let retryCount = 0;
+  const retryRes = await chaySoatNghiDinhVaTacDongGpu({
+    root: ROOT,
+    itemsOverride: [
+      { id: 'ocr:retry', loai_muc: 'tb_noi_dung', la_bay: false, so_hieu: '10/TB-TCHQ/2025', slug: '10-tb', noi_dung: ocrSrc },
+      bay6[0],
+    ],
+    url: 'http://127.0.0.1:11437',
+    model: 'qwen3.5:9b',
+    concurrency: 1,
+    ketQuaPath: join(tmp, 'kq-retry.jsonl'),
+    fetchImpl: async (_u, init) => {
+      const p = String(JSON.parse(init.body).messages?.[1]?.content || '');
+      if (p.includes('ocr:retry')) {
+        retryCount += 1;
+        if (retryCount === 1) return new Response(JSON.stringify({ model: 'qwen3.5:9b', message: { content: 'BAD JSON' } }), { status: 200 });
+        return new Response(JSON.stringify({
+          model: 'qwen3.5:9b',
+          message: { content: JSON.stringify({ trich_nguyen_van: 'Biểu mẫu sử dụng trong cấp, cấp lại, cấp điều chỉnh, thu hồi chứng chỉ...', co_pii: false, co_nhieu_ocr: true, nhan_xet: 'Nhiễu OCR cap.' }) },
+        }), { status: 200 });
+      }
+      return new Response(JSON.stringify({
+        model: 'qwen3.5:9b',
+        message: { content: JSON.stringify({ trich_nguyen_van: 'Điều 45. Bãi bỏ khoản 3 Điều 5 Nghị định số 128/2020/NĐ-CP kể từ ngày 01 tháng 7 năm 2026.', loai_tac_dong: 'BAI_BO', so_hieu_muc_tieu: [128, 5] }) },
+      }), { status: 200 });
+    },
+    sleepImpl: async () => {},
+  });
+  const recOcr = retryRes.ket_qua.find((r) => r.id === 'ocr:retry');
+  const recBadTrap = retryRes.ket_qua.find((r) => r.id === 'trap:sua-doi-bai-bo');
+  const cwdOut = execFileSync(process.execPath, [join(ROOT, 'tools', 'soat-nghi-dinh-va-tac-dong-gpu.mjs'), '--tong-hop', 'ket-qua.jsonl'], {
+    cwd: tmp,
+    encoding: 'utf8',
+  });
+  check(
+    '5. Ghim OCR sai dấu về đúng byte gốc + giữ chặt chữ số, tách prompt, retry JSON & chặn so_hieu_muc_tieu [128,5]',
+    ocrSpan !== null
+      && ocrSrc.slice(ocrSpan[0], ocrSpan[1]).includes('cap điều chỉnh')
+      && wrongNumSpan === null
+      && !promptTb.includes('so_hieu_muc_tieu') && !promptTb.includes('khung_tien_vnd')
+      && promptSd.includes('["128/2020/NĐ-CP"]')
+      && retryCount === 2
+      && recOcr?.co_bang_chung_khop_byte === true
+      && recOcr?.trich_nguyen_van === ocrSrc.slice(recOcr.vi_tri[0], recOcr.vi_tri[1])
+      && recOcr?.trich_nguyen_van.includes('cap điều chỉnh')
+      && recBadTrap?.bat_bay_dung === false
+      && JSON.parse(cwdOut).dat === true,
+    JSON.stringify({ ocrSpan, wrongNumSpan, retryCount, recOcr, recBadTrap }),
+  );
+
+  // 6. An ninh: 0 IP nội bộ / khóa API / đường dẫn cá nhân cứng
   const src = readFileSync(join(ROOT, 'tools', 'soat-nghi-dinh-va-tac-dong-gpu.mjs'), 'utf8');
   const reLeak = /\b192\.168\.\d{1,3}\.\d{1,3}\b|OZ_9ROUTER_API_KEY\s*=\s*['"][^'"]+['"]|\/Users\/ozvietnamdesktop/u;
-  check('5. An ninh: 0 IP 192.168.*, 0 khóa API cứng, 0 đường dẫn cá nhân trong mã nguồn', !reLeak.test(src));
+  check('6. An ninh: 0 IP 192.168.*, 0 khóa API cứng, 0 đường dẫn cá nhân trong mã nguồn', !reLeak.test(src));
 } finally {
   rmSync(tmp, { recursive: true, force: true });
 }

@@ -35,6 +35,8 @@ const RE_TU_CAM_MO_TA_CEO = /(?:\b(?:card|gb|vram|5060|rtx|16g|72g|gpu|gemma|qwe
 const RE_NE_TRA_LOI_BO_THI_MAT = /(?:không\s+(?:có\s+)?dữ\s+liệu\s+khách|khong\s+du\s+lieu\s+khach|zero\s*pii|chỉ\s+đọc\s+công\s+khai|không\s+chạm)/iu;
 const RE_CONG_OLLAMA_THANG_VA_IP = /(?:192\.168\.\d+\.\d+|(?:localhost|127\.0\.0\.1):(?:11434|11436|1234))/;
 
+export const LOAI_VIEC_HOP_LE = new Set(['tai-san', 'kiem', 'do']);
+
 const CLONE_TINH_GON = '[ -d repo/.git ] || git clone --depth 1 --filter=blob:none --sparse https://github.com/ozvietnam/oz-wiki-plhq.git repo; [ -d repo/tools ] || git -C repo sparse-checkout set --no-cone "/*" "!/raw/" "!/dist/" "!/bao-cao/"; [ -d repo/node_modules ] || npm --prefix repo ci --omit=dev --ignore-scripts;';
 
 function taoPhieu({
@@ -44,6 +46,8 @@ function taoPhieu({
   luong = 1,
   uocPhut,
   chiDem,
+  loai = null,
+  taiSanVao = null,
   scriptLenh,
   docKetQua,
   boThiMat,
@@ -60,6 +64,8 @@ function taoPhieu({
     uocPhut,
     chiDem: Boolean(chiDem),
     khungGio: chiDem ? 'dem' : '',
+    ...(loai ? { loai } : {}),
+    ...(taiSanVao ? { taiSanVao } : {}),
     thuMuc,
     vao,
     ketQua: 'ket-qua.jsonl',
@@ -79,6 +85,7 @@ export const DANH_SACH_PHIEU_68_TRO_DI = [
     luong: 1,
     uocPhut: 60,
     chiDem: false,
+    loai: 'kiem',
     scriptLenh: 'node repo/tools/kiem-wiki-nguon-a-gpu.mjs --limit 0 --resume --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/kiem-wiki-nguon-a-gpu.mjs --tong-hop "$OZ_GPU_KET_QUA"',
     docKetQua: 'Tư lệnh oz-wiki-plhq đọc /home/oz/gpu-viec/oz-wiki-plhq/kiem-wiki-nguon-a-16g-v2/ket-qua.jsonl; đạt 6/6 ca bẫy & 0 trùng để đối chiếu với bản kiểm chéo thứ hai trước khi mở PR sửa wiki.',
     boThiMat: 'Trang tóm tắt wiki có thể giữ nhầm hiệu lực cũ, sai thời hạn hoặc sai số hiệu làm khách tra cứu hiểu nhầm quy định hải quan.',
@@ -91,6 +98,8 @@ export const DANH_SACH_PHIEU_68_TRO_DI = [
     luong: 1,
     uocPhut: 25,
     chiDem: false,
+    loai: 'tai-san',
+    taiSanVao: 'Cập nhật data/embed-bit768/plhq-bit768.bin và .meta.json qua PR vào kho oz-wiki-plhq',
     scriptLenh: 'node repo/tools/nhung-bit768.mjs --gia-tang --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/nhung-bit768.mjs --tong-hop "$OZ_GPU_KET_QUA"',
     docKetQua: 'Tư lệnh oz-wiki-plhq thu hoạch plhq-bit768.bin và plhq-bit768.meta.json tại /home/oz/gpu-viec/oz-wiki-plhq/nhung-bit768-gia-tang-16g/repo/data/embed-bit768/ khi --tong-hop đạt 0 lỗi; chạy recall eval:retrieval rồi mở PR.',
     boThiMat: 'Văn bản mới nạp và điều khoản sửa đổi không được lập chỉ mục nghĩa, làm câu hỏi thực tế của khách bị tìm sót.',
@@ -103,6 +112,8 @@ export const DANH_SACH_PHIEU_68_TRO_DI = [
     luong: 1,
     uocPhut: 30,
     chiDem: true,
+    loai: 'tai-san',
+    taiSanVao: 'Nạp 10 tệp .dream.json vào data/dream-de-xuat/ qua PR trên kho oz-wiki-plhq',
     scriptLenh: 'node repo/tools/chay-ngu-mo-pha-2.mjs --limit 0 --resume --model-soat qwen4:35b-a3b --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/chay-ngu-mo-pha-2.mjs --tong-hop "$OZ_GPU_KET_QUA"',
     docKetQua: 'Tư lệnh oz-wiki-plhq thu hoạch 10 tệp .dream.json tại /home/oz/gpu-viec/oz-wiki-plhq/a1-ngu-mo-pha-2-con-10vb-v2/repo/data/dream-de-xuat/ khi đạt 0 trùng & npm test xanh rồi mở PR.',
     boThiMat: 'Mười văn bản quy phạm còn hiệu lực vẫn thiếu hồ sơ tóm tắt có trích dẫn chuẩn khiến người dùng không tra nhanh được điều khoản gốc.',
@@ -115,6 +126,8 @@ export const DANH_SACH_PHIEU_68_TRO_DI = [
     luong: 1,
     uocPhut: 45,
     chiDem: false,
+    loai: 'tai-san',
+    taiSanVao: 'Nạp 19 tệp .dream.json vào data/dream-de-xuat/ qua PR trên kho oz-wiki-plhq',
     scriptLenh: 'node repo/tools/chay-ngu-mo-pha-2.mjs --limit 0 --resume --mo-rong-wiki --model-soat qwen4:35b-a3b --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/chay-ngu-mo-pha-2.mjs --tong-hop "$OZ_GPU_KET_QUA"',
     docKetQua: 'Tư lệnh oz-wiki-plhq thu hoạch ~19 tệp .dream.json tại /home/oz/gpu-viec/oz-wiki-plhq/a1-ngu-mo-pha-2-mo-rong-72g-v2/repo/data/dream-de-xuat/ khi qua cổng kiểm byte & PROV-O rồi mở PR.',
     boThiMat: 'Các văn bản sắp có hiệu lực hoặc còn hiệu lực một phần chưa có hồ sơ dẫn hướng, dễ hụt thông tin chuyển tiếp cho doanh nghiệp.',
@@ -127,6 +140,7 @@ export const DANH_SACH_PHIEU_68_TRO_DI = [
     luong: 1,
     uocPhut: 55,
     chiDem: false,
+    loai: 'kiem',
     scriptLenh: 'node repo/tools/kiem-wiki-nguon-a-gpu.mjs --limit 0 --resume --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/kiem-wiki-nguon-a-gpu.mjs --tong-hop "$OZ_GPU_KET_QUA"',
     docKetQua: 'Tư lệnh oz-wiki-plhq thu hoạch /home/oz/gpu-viec/oz-wiki-plhq/kiem-wiki-nguon-a-72g-v2/ket-qua.jsonl; đạt 6/6 bẫy để đối chiếu đồng thuận hai vòng độc lập trước khi mở PR sửa wiki.',
     boThiMat: 'Chỉ rà một vòng có nguy cơ bỏ lọt câu chữ lệch nghĩa hoặc nhận định sai thời điểm áp dụng quy chuẩn mới.',
@@ -142,6 +156,8 @@ export const DANH_SACH_PHIEU_16G_DEM = [
     luong: 1,
     uocPhut: 25,
     chiDem: false,
+    loai: 'tai-san',
+    taiSanVao: 'Cập nhật data/embed-bit768/plhq-bit768.bin và .meta.json qua PR vào kho oz-wiki-plhq',
     scriptLenh: 'node repo/tools/nhung-bit768.mjs --gia-tang --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/nhung-bit768.mjs --tong-hop "$OZ_GPU_KET_QUA"',
     docKetQua: 'Tư lệnh oz-wiki-plhq thu hoạch plhq-bit768.bin và plhq-bit768.meta.json tại /home/oz/gpu-viec/oz-wiki-plhq/nhung-bit768-gia-tang-16g-v2/repo/data/embed-bit768/ khi đạt 0 lỗi rồi mở PR.',
     boThiMat: 'Các văn bản vừa bổ sung tuần này không được lập chỉ mục nghĩa khiến câu hỏi thực tế của doanh nghiệp bị tìm sót.',
@@ -154,6 +170,7 @@ export const DANH_SACH_PHIEU_16G_DEM = [
     luong: 1,
     uocPhut: 60,
     chiDem: false,
+    loai: 'do',
     scriptLenh: 'node repo/tools/nhung-bit768.mjs --khong-tien-to --batch-size 32 --out-dir "$PWD/out" --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/nhung-bit768.mjs --tong-hop "$OZ_GPU_KET_QUA"',
     docKetQua: 'Tư lệnh oz-wiki-plhq đo recall tại /home/oz/gpu-viec/oz-wiki-plhq/nhung-bit768-bge-m3-16g/out/ để đánh giá nâng hạng theo docs/RADAR.md.',
     boThiMat: 'Không có số liệu đối chứng độ chính xác tìm kiếm đa ngữ nên dễ giữ mô hình kém nhạy với từ ngữ đời thường của người khai.',
@@ -166,34 +183,50 @@ export const DANH_SACH_PHIEU_16G_DEM = [
     luong: 1,
     uocPhut: 50,
     chiDem: false,
+    loai: 'do',
     scriptLenh: 'node repo/tools/nhung-bit768.mjs --khong-tien-to --batch-size 32 --out-dir "$PWD/out" --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/nhung-bit768.mjs --tong-hop "$OZ_GPU_KET_QUA"',
     docKetQua: 'Tư lệnh oz-wiki-plhq đo recall tại /home/oz/gpu-viec/oz-wiki-plhq/nhung-bit768-qwen3-16g/out/ đối chiếu cùng bộ chuẩn câu hỏi nghiệp vụ.',
     boThiMat: 'Bỏ lỡ cơ hội so sánh tốc độ và độ trúng ngữ nghĩa gọn nhẹ hơn cho bản phát hành tra cứu ngoại tuyến.',
     moTaCeo: 'Đo thử nghiệm tốc độ và độ chính xác bộ lập chỉ mục tìm kiếm gọn nhẹ trên toàn bộ kho văn bản.',
   }),
   taoPhieu({
-    ten: 'soat-sua-doi-va-tac-dong-16g',
+    ten: 'soat-sua-doi-va-tac-dong-16g-v2',
     lan: '16g',
     moHinh: 'qwen3.5:9b',
     luong: 1,
     uocPhut: 120,
     chiDem: false,
+    loai: 'kiem',
     scriptLenh: 'node repo/tools/soat-nghi-dinh-va-tac-dong-gpu.mjs --che-do quy-pham --resume --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/soat-nghi-dinh-va-tac-dong-gpu.mjs --tong-hop "$OZ_GPU_KET_QUA"',
-    docKetQua: 'Tư lệnh oz-wiki-plhq đọc /home/oz/gpu-viec/oz-wiki-plhq/soat-sua-doi-va-tac-dong-16g/ket-qua.jsonl khi đạt 6/6 bẫy để bổ sung cạnh sửa đổi và vá lỗi cắt số tiền phạt.',
+    docKetQua: 'Tư lệnh oz-wiki-plhq đọc /home/oz/gpu-viec/oz-wiki-plhq/soat-sua-doi-va-tac-dong-16g-v2/ket-qua.jsonl khi đạt 6/6 bẫy (>=95%) để bổ sung cạnh sửa đổi và vá lỗi cắt số tiền phạt.',
     boThiMat: 'Cảnh báo tiền phạt hoặc nghĩa vụ doanh nghiệp từ luật gốc dễ bị bóc sót hoặc cắt nhầm tỷ lệ phần trăm, gây rủi ro tư vấn sai cho khách hàng.',
     moTaCeo: 'Rà soát toàn bộ điều khoản xử phạt tiền, đình chỉ và sửa đổi luật để bắt sót nghĩa vụ đối với doanh nghiệp.',
   }),
   taoPhieu({
-    ten: 'soat-tb-tchq-noi-dung-16g',
+    ten: 'soat-tb-tchq-noi-dung-16g-v2',
     lan: '16g',
     moHinh: 'qwen3.5:9b',
     luong: 1,
     uocPhut: 60,
     chiDem: false,
+    loai: 'kiem',
     scriptLenh: 'node repo/tools/soat-nghi-dinh-va-tac-dong-gpu.mjs --che-do tb-noi-dung --resume --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/soat-nghi-dinh-va-tac-dong-gpu.mjs --tong-hop "$OZ_GPU_KET_QUA"',
-    docKetQua: 'Tư lệnh oz-wiki-plhq đọc /home/oz/gpu-viec/oz-wiki-plhq/soat-tb-tchq-noi-dung-16g/ket-qua.jsonl khi đạt 6/6 bẫy để lọc sạch rò rỉ tên doanh nghiệp và lỗi nhận dạng chữ trên 930 thông báo.',
+    docKetQua: 'Tư lệnh oz-wiki-plhq đọc /home/oz/gpu-viec/oz-wiki-plhq/soat-tb-tchq-noi-dung-16g-v2/ket-qua.jsonl khi đạt 6/6 bẫy (>=95%) để lọc sạch rò rỉ tên doanh nghiệp và lỗi nhận dạng chữ trên 930 thông báo.',
     boThiMat: 'Dữ liệu thông báo phân loại cũ có nguy cơ còn sót tên công ty, mã số thuế hoặc chữ lỗi ảnh quét trước khi đưa ra phục vụ tra cứu.',
     moTaCeo: 'Kiểm tra sạch thông tin doanh nghiệp và lỗi chữ ảnh quét trên gần một nghìn thông báo kết quả phân loại cũ.',
+  }),
+  taoPhieu({
+    ten: 'kiem-wiki-nguon-a-72g-bu-103',
+    lan: '72g',
+    moHinh: 'gemma4:31b',
+    luong: 1,
+    uocPhut: 45,
+    chiDem: false,
+    loai: 'kiem',
+    scriptLenh: 'node repo/tools/kiem-wiki-nguon-a-gpu.mjs --limit 0 --resume --loc-theo-vao --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/kiem-wiki-nguon-a-gpu.mjs --tong-hop "$OZ_GPU_KET_QUA" --vao "$PWD/vao.jsonl"',
+    docKetQua: 'Tư lệnh oz-wiki-plhq gộp /home/oz/gpu-viec/oz-wiki-plhq/kiem-wiki-nguon-a-72g-bu-103/ket-qua.jsonl với #93 và #91 để chốt đủ 726/726 bài đối chiếu đồng thuận hai vòng rồi mở PR sửa wiki.',
+    boThiMat: 'Còn 103 bài wiki bị rớt ở vòng hai chưa được đối chiếu độc lập, dễ sót lỗi hiệu lực hoặc sai số liệu quy định trước khi sửa kho tri thức.',
+    moTaCeo: 'Kiểm chéo bù nốt 103 bài wiki còn thiếu từ vòng trước với văn bản gốc để đủ 100 phần trăm đồng thuận.',
   }),
 ];
 
@@ -287,6 +320,13 @@ export function kiemTraPhieuGpuViec(phieu) {
   if (!Number.isInteger(phieu.uocPhut) || phieu.uocPhut < 5) {
     loi.push('9. --uoc-phut phải là số nguyên >= 5.');
   }
+  if (phieu.loai !== undefined && phieu.loai !== null) {
+    if (!LOAI_VIEC_HOP_LE.has(phieu.loai)) {
+      loi.push(`10. --loai "${phieu.loai}" không hợp lệ (chỉ tai-san|kiem|do).`);
+    } else if (phieu.loai === 'tai-san' && !String(phieu.taiSanVao || '').trim()) {
+      loi.push('10. Việc --loai tai-san bắt buộc khai --tai-san-vao.');
+    }
+  }
 
   return { hopLe: loi.length === 0, loi };
 }
@@ -305,6 +345,8 @@ export function taoPayloadDangKyGpu(phieu, { thuMuc = '' } = {}) {
     luong: phieu.luong,
     uocPhut: phieu.uocPhut,
     khungGio: phieu.chiDem ? 'dem' : '',
+    ...(phieu.loai ? { loai: phieu.loai } : {}),
+    ...(phieu.taiSanVao ? { taiSanVao: phieu.taiSanVao } : {}),
     docKetQua: phieu.docKetQua,
     boThiMat: phieu.boThiMat,
     moTaCeo: phieu.moTaCeo,
@@ -326,6 +368,8 @@ export function dungLenhCliGpuViec(phieu) {
     `  --luong ${phieu.luong} \\`,
     `  --uoc-phut ${phieu.uocPhut} \\`,
     ...(phieu.chiDem ? ['  --chi-dem \\'] : []),
+    ...(phieu.loai ? [`  --loai "${esc(phieu.loai)}" \\`] : []),
+    ...(phieu.taiSanVao ? [`  --tai-san-vao "${esc(phieu.taiSanVao)}" \\`] : []),
     `  --doc-ket-qua "${esc(phieu.docKetQua)}" \\`,
     `  --bo-thi-mat "${esc(phieu.boThiMat)}" \\`,
     `  --mo-ta-ceo "${esc(phieu.moTaCeo)}"`,
