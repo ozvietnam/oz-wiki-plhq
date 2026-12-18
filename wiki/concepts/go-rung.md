@@ -78,7 +78,7 @@ tags:
 - **Phải chứng minh nguồn gốc** (giấy phép khai thác)
 
 ### Nhập khẩu gỗ
-- **Hồ sơ gỗ nhập khẩu hợp pháp (VNTLAS):** Thực hiện theo **Điều 9 Thông tư `26/2025/TT-BNNMT`** và **Điều 7 Nghị định `102/2020/NĐ-CP`** (bảng kê lâm sản nhập khẩu theo Mẫu số 01 Phụ lục II Thông tư `26/2025/TT-BNNMT` ghi tên khoa học, nhóm loài, mã HS).
+- **Hồ sơ gỗ nhập khẩu hợp pháp (`Điều 9 khoản 1 TT 26/2025/TT-BNNMT` & `Điều 7 NĐ 102/2020/NĐ-CP` sửa đổi bởi `NĐ 120/2024/NĐ-CP`):** Khi làm thủ tục hải quan nhập khẩu gỗ, nộp **Bản chính Bảng kê gỗ nhập khẩu theo Mẫu số 01 Phụ lục I `NĐ 120/2024/NĐ-CP`** cùng tài liệu chứng minh nguồn gốc hợp pháp theo VNTLAS (phân biệt với **Mẫu số 01 Phụ lục II Thông tư `26/2025/TT-BNNMT`**, là Bảng kê lâm sản dùng trong khai thác/mua bán/vận chuyển/xác nhận nguồn gốc và xuất khẩu).
 - **Gỗ thuộc Phụ lục CITES:** Phải có bản sao Giấy phép CITES xuất khẩu/tái xuất khẩu của nước xuất khẩu và **Giấy phép CITES nhập khẩu** do **Cơ quan thẩm quyền quản lý CITES Việt Nam** cấp (`Cục Lâm nghiệp và Kiểm lâm`, Bộ NN&MT).
 - **Kiểm dịch thực vật:** Nếu là vật thể thuộc diện kiểm dịch thực vật (gỗ tròn, gỗ xẻ nguyên liệu, bao bì gỗ... theo quy định KDTV) phải làm thủ tục kiểm dịch tại cửa khẩu.
 - **Đánh dấu + đóng gói bao bì gỗ:** Tuân thủ **ISPM 15** (xử lý nhiệt HT hoặc xông hơi khử trùng và đóng dấu IPPC theo quy định).

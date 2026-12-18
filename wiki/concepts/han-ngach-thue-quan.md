@@ -50,10 +50,12 @@ Tổng cộng **15 mục cam kết** (I–XV; `49 dòng mã HS` thuộc Mục I�
 
 ## Phương thức và quy trình phân giao (`Điều 8–12 TT 48/2026/TT-BCT`)
 
-- **Ba phương thức phân giao (`Điều 10`):**
-  1. **Đấu giá** (`khoản 1 Điều 10`): Bộ Công Thương tổ chức đấu giá công khai lượng hạn ngạch cho từng mặt hàng; thương nhân trúng đấu giá được phân giao lượng hạn ngạch tương ứng.
-  2. **Xét duyệt hồ sơ** (`khoản 2 Điều 10`): Phân giao theo năng lực sản xuất, thành tích kinh doanh và hồ sơ đăng ký (mẫu **Phụ lục V**) để cấp Giấy phép nhập khẩu theo hạn ngạch thuế quan (mẫu **Phụ lục VI**).
-  3. **Kết hợp** giữa đấu giá và xét duyệt hồ sơ tùy mặt hàng và cam kết quốc tế.
+- **Các phương thức phân giao (`Điều 10`):**
+  1. **Đấu giá** (`khoản 1`): Bộ Công Thương tổ chức đấu giá công khai lượng hạn ngạch cho từng mặt hàng; thương nhân trúng đấu giá được phân giao lượng hạn ngạch tương ứng.
+  2. **Xét duyệt hồ sơ** (`khoản 2`): Phân giao dựa trên năng lực sản xuất, kết quả thực hiện hạn ngạch NK và nhu cầu sản xuất theo cam kết quốc tế (`Điều 9`), nộp hồ sơ mẫu **Phụ lục V** để được cấp Giấy phép mẫu **Phụ lục VI** (`Điều 11`).
+  3. **Đăng ký trước, thực hiện trước** (`khoản 3`): Thương nhân đăng ký tờ khai hải quan trước được hưởng hạn ngạch trước, trừ lùi vào tổng lượng hạn ngạch (tính tỷ lệ nếu tổng đăng ký cùng lúc vượt lượng còn lại).
+  4. **Chỉ định đầu mối** (`khoản 4`): Bộ Công Thương chỉ định đầu mối thực hiện nhập khẩu theo hạn ngạch trên cơ sở cam kết quốc tế.
+  5. **Các phương thức khác** (`khoản 5`): Phù hợp với cam kết quốc tế và yêu cầu quản lý nhà nước.
 - **Báo cáo định kỳ (`Điều 12`):** Thương nhân được phân giao hạn ngạch phải gửi báo cáo tình hình thực hiện nhập khẩu theo mẫu **Phụ lục VII** về Bộ Công Thương định kỳ hằng quý **trước ngày 10 của tháng đầu quý tiếp theo**.
 
 ## Key sources

@@ -107,7 +107,7 @@ Người khai có quyền đề nghị HQ xác định trước cho hàng dự k
 6. **Chế độ ưu tiên** (Điều 42-45): doanh nghiệp đủ điều kiện được miễn/giảm kiểm tra.
 7. **Kho ngoại quan** (`khoản 1 Điều 61`): lưu giữ không quá **12 tháng** kể từ ngày gửi vào kho (có lý do chính đáng được Cục trưởng Cục Hải quan đang quản lý kho ngoại quan **gia hạn một lần không quá 12 tháng**).
 8. **Địa điểm thu gom hàng lẻ** (`khoản 3 Điều 61`): lưu giữ không quá **90 ngày** (có lý do chính đáng được Chi cục trưởng **gia hạn một lần không quá 90 ngày**).
-9. **Hàng bán tại cửa hàng miễn thuế** (`điểm a khoản 2 Điều 47`): lưu giữ không quá **12 tháng** kể từ ngày hoàn thành thủ tục HQ (gia hạn một lần không quá **12 tháng**; từ `01/03/2027` Luật `11/2026/QH16` bãi Điều 47 và chuyển sang **Điều 47a** giữ cố định **24 tháng**).
+9. **Hàng bán tại cửa hàng miễn thuế** (`điểm a khoản 2 Điều 47`): lưu giữ không quá **12 tháng** kể từ ngày hoàn thành thủ tục HQ (gia hạn một lần không quá **12 tháng**; lưu ý `Điều 47a` trong `54/VBHN-VPQH` là quy định về hàng XNK tại chỗ theo Luật `90/2025/QH15`, còn từ `01/03/2027` Luật `11/2026/QH16` bãi Điều 47 và chuyển quy định thời hạn lưu giữ hàng miễn thuế không quá **24 tháng** sang **`khoản 3 Điều 61`**).
 10. **Trị giá HQ** (Điều 86): hàng NK = giá CIF tại cửa khẩu NK; hàng XK = giá FOB tại cửa khẩu XK (không gồm cước vận tải quốc tế, bảo hiểm quốc tế).
 
 ## Lưu ý đặc biệt — Luật 11/2026/QH16 sắp có hiệu lực (01/03/2027)

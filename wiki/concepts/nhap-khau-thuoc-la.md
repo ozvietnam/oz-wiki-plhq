@@ -34,24 +34,25 @@ Thủ tục nhập khẩu **thuốc lá điếu, xì gà** tại Việt Nam, the
 - Công ty TNHH MTV Thuốc lá Bắc Sơn
 - Tổng Công ty Thuốc lá Việt Nam (Vinataba)
 
-## Hàng hóa
+## Hàng hóa (6 mã HS 8 số tại Phụ lục I TT `07/2026/TT-BCT`)
 
 ### Mã HS
-- **2402.10.00**: Xì gà, xì gà xén
-- **2402.20.00**: Thuốc lá điếu (cigarettes)
-- **2402.90.00**: Thuốc lá khác
+- **2402.10.00**: Xì gà, xì gà xén hai đầu và xì gà nhỏ, có chứa lá thuốc lá
+- **2402.20.10**: Thuốc lá điếu Bi-đi (*Beedies*)
+- **2402.20.20**: Thuốc lá điếu, có chứa thành phần từ đinh hương
+- **2402.20.90**: Thuốc lá điếu chứa lá thuốc lá — loại khác
+- **2402.90.10**: Xì gà, xì gà xén hai đầu và xì gà nhỏ làm từ các nguyên liệu thay thế lá thuốc lá
+- **2402.90.20**: Thuốc lá điếu làm từ các nguyên liệu thay thế lá thuốc lá
 
-### Loại hàng
-- **Thành phẩm**: thuốc lá điếu đã đóng gói
-- **Bán thành phẩm**: thuốc lá chưa cắt
-- **Nguyên liệu**: lá thuốc lá
-- **Xì gà cao cấp**: nhập từ Cuba, Dominican, Honduras
+### Phạm vi mặt hàng (`Điều 3 TT 37/2013/TT-BCT`)
+- Chỉ áp dụng cho **sản phẩm thuốc lá dùng để hút** thuộc nhóm `24.02` (không bao gồm lá thuốc lá nguyên liệu `24.01`).
+- Không áp dụng cho nhập khẩu để kinh doanh tại cửa hàng miễn thuế hoặc hàng mẫu nghiên cứu/hội chợ trong trường hợp loại trừ tại khoản 2 Điều 1 TT `37/2013/TT-BCT`.
 
 ## Thủ tục
 
 ### Bước 1: Đăng ký nhu cầu NK
-- Nộp tại **Cục Xuất nhập khẩu** (BCT)
-- Hồ sơ: giấy phép SX, nhu cầu SX, hợp đồng
+- Chuẩn bị sản lượng được phép sản xuất/nhập khẩu hằng năm để tiêu thụ trong nước theo kê khai mẫu đơn
+- Hồ sơ kèm theo bản sao Giấy phép sản xuất sản phẩm thuốc lá, hợp đồng, hóa đơn, vận đơn (nếu có)
 
 ### Bước 2: Xin xác nhận đăng ký NK tự động (`Điều 9` TT `37/2013/TT-BCT` sửa bởi `07/2026/TT-BCT`)
 - Mẫu Đơn đăng ký NK tự động theo **Phụ lục II** (`TT 07/2026/TT-BCT`; Phụ lục I là Danh mục thuốc lá điếu, xì gà NK nhóm `24.02`)
@@ -67,18 +68,10 @@ Thủ tục nhập khẩu **thuốc lá điếu, xì gà** tại Việt Nam, the
 - Thuốc lá điếu: công bố hợp quy theo quy chuẩn quốc gia; xì gà: công bố tiêu chuẩn áp dụng (`Điều 2 TT 07/2026/TT-BCT`, bãi khoản 4 Điều 7 cũ)
 - Dán tem thuốc lá nhập khẩu, đăng ký bảo hộ nhãn hiệu và nộp thuế XK/NK, thuế TTĐB, VAT theo biểu thuế hiện hành
 
-## Thuế suất
+## Thuế & nghĩa vụ liên quan
 
-### Thuế NK
-- **Trong hạn ngạch**: 100-150% (tùy loại)
-- **Ngoài hạn ngạch**: 200-300%
-
-### Thuế TTĐB
-- **75%** (thuốc lá điếu)
-- **65%** (xì gà)
-
-### VAT
-- **10%** (tiêu thụ đặc biệt)
+- **Thuế nhập khẩu (`MFN` / `FTA`):** Áp dụng theo Biểu thuế hiện hành đối với nhóm `24.02` (không có chế độ *in-quota / out-of-quota* tại `PL IV TT 48/2026/TT-BCT`).
+- **Thuế tiêu thụ đặc biệt (TTĐB) & VAT:** Áp dụng theo Luật Thuế TTĐB và Luật Thuế GTGT hiện hành tại thời điểm nhập khẩu.
 
 ## Quy chuẩn
 - **Nhãn cảnh báo sức khỏe** (bắt buộc, 50% diện tích bao bì)

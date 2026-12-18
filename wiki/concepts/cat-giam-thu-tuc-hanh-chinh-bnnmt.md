@@ -46,7 +46,7 @@ Chủ trương **phân cấp thẩm quyền và cắt giảm, đơn giản hóa 
 | **`01/08/2026`** (khoản 3 Điều 19) | **Điều 6** — phân cấp thủ tục về hệ thống đăng ký hạn ngạch phát thải khí nhà kính và tín chỉ các-bon (`11/2026/TT-BNNMT`) |
 | **`01/09/2026`** (khoản 2 Điều 19) | **Điều 2** (bãi một phần TT `33/2014/TT-BNNPTNT`) và **Điều 3** (phân cấp kiểm tra nhà nước ATTP nhập khẩu cho cơ quan do Chủ tịch UBND cấp tỉnh chỉ định) |
 
-- **Xử lý hồ sơ dở dang (`Điều 18`):** Hồ sơ đã tiếp nhận trước ngày Thông tư có hiệu lực tiếp tục giải quyết theo quy định tại thời điểm tiếp nhận (trừ trường hợp tổ chức, cá nhân đề nghị áp dụng quy định mới); đơn vị thuộc BNNMT bàn giao hồ sơ cho **Chủ tịch UBND cấp tỉnh** theo khoản 5 Điều 19.
+- **Xử lý hồ sơ chuyển tiếp (`Điều 18`):** Hồ sơ, TTHC đã tiếp nhận trước ngày Thông tư có hiệu lực tiếp tục giải quyết theo quy định tại thời điểm tiếp nhận (`khoản 1`); riêng hồ sơ của **TTHC đã được cắt giảm (không thực hiện)** đã tiếp nhận hoặc đóng dấu bưu chính trước ngày hiệu lực thì **dừng giải quyết và hoàn trả hồ sơ** cho cá nhân, tổ chức nếu có yêu cầu (`khoản 2`); đơn vị thuộc BNNMT bàn giao hồ sơ cho **Chủ tịch UBND cấp tỉnh** đối với TTHC phân cấp theo `khoản 5 Điều 19`.
 
 ## Key sources
 
