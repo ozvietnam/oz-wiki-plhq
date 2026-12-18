@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:109-2025-nd-cp",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "109/2025/NĐ-CP",
+  "nhanh": [
+    "bo-may"
+  ],
+  "tom_tat_de_xuat": "Nghị định quy định vị trí, chức năng và nhiệm vụ của Thanh tra Chính phủ với vai trò là cơ quan ngang bộ quản lý nhà nước về công tác thanh tra, tiếp công dân, giải quyết khiếu nại, tố cáo và phòng, chống tham nhũng trên phạm vi cả nước. Văn bản quy định trách nhiệm trình các dự thảo văn bản quy phạm pháp luật và xác định đối tượng chịu trách nhiệm thi hành bao gồm Bộ trưởng, Thủ trưởng cơ quan ngang bộ và Chủ tịch UBND cấp tỉnh.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen4:35b-a3b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với các đoạn trích bậc A: nêu đúng vị trí, chức năng của Thanh tra Chính phủ là cơ quan ngang bộ của Chính phủ thực hiện quản lý nhà nước về thanh tra, tiếp công dân, giải quyết khiếu nại, tố cáo và phòng, chống tham nhũng trên phạm vi cả nước (trích 1); nêu đúng nhiệm vụ trình Chính phủ dự án luật, dự thảo nghị quyết, nghị định... (trích 2); nêu đúng đối tượng chịu trách nhiệm ",
+    "thoi_diem_tao": "2026-12-18T05:10:21.498Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "109/2025/NĐ-CP",
+      "id_dieu": "vb:109-2025-nd-cp:d:1",
+      "vi_tri": [
+        28,
+        245
+      ],
+      "trich_nguyen_van": "Thanh tra Chính phủ là cơ quan ngang bộ của Chính phủ, thực hiện chức năng quản lý nhà nước về công tác thanh tra, tiếp công dân, giải quyết khiếu nại, tố cáo và phòng, chống tham nhũng, tiêu cực trong phạm vi cả nước",
+      "van_tay": "0d06e1c21ec7fa30febe2b256d94926df1fb55b562284d19e2f4cbaabd4faa5b"
+    },
+    {
+      "so_hieu": "109/2025/NĐ-CP",
+      "id_dieu": "vb:109-2025-nd-cp:d:2:k:1",
+      "vi_tri": [
+        369,
+        679
+      ],
+      "trich_nguyen_van": "Trình Chính phủ dự án luật, dự thảo nghị quyết của Quốc hội, dự án pháp lệnh, dự thảo nghị quyết của Ủy ban Thường vụ Quốc hội, dự thảo nghị quyết, nghị định của Chính phủ, dự thảo quyết định của Thủ tướng Chính phủ về thanh tra, tiếp công dân, giải quyết khiếu nại, tố cáo và phòng, chống tham nhũng, tiêu cực",
+      "van_tay": "c04a7e691106531e05c0d772a2a75fd2fc8fd6d3566007bad9433599aed57bbe"
+    },
+    {
+      "so_hieu": "109/2025/NĐ-CP",
+      "id_dieu": "vb:109-2025-nd-cp:d:6",
+      "vi_tri": [
+        29,
+        208
+      ],
+      "trich_nguyen_van": "Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này.",
+      "van_tay": "107c8f4846ca36a8941a45c24aff3121eb949a4bcb671713180ea15b3ba9f3f3"
+    }
+  ]
+}

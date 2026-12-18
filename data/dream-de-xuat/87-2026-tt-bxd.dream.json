@@ -1,0 +1,43 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:87-2026-tt-bxd",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "87/2026/TT-BXD",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bxd"
+  ],
+  "tom_tat_de_xuat": "Thông tư 87/2026/TT-BXD ban hành nội dung sửa đổi cho QCVN 23:2025/BXD đối với phương tiện giao thông đường sắt nhập khẩu đã qua sử dụng và QCVN 25:2025/BXD đối với toa xe, phương tiện chuyên dùng không tự hành nhập khẩu mới. Văn bản này có hiệu lực thi hành kể từ ngày 01 tháng 02 năm 2027.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen4:35b-a3b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với các đoạn trích bậc A: nêu đúng hai nội dung ban hành kèm theo Thông tư (Sửa đổi 1:2026 QCVN 23:2025/BXD về phương tiện giao thông đường sắt trong kiểm tra định kỳ, hoán cải, nhập khẩu đã qua sử dụng; Sửa đổi 1:2026 QCVN 25:2025/BXD về toa xe, phương tiện chuyên dùng không tự hành trong kiểm tra sản xuất lắp ráp và nhập khẩu mới) và đúng điều khoản hiệu lực (01/02/2027). Khôn",
+    "thoi_diem_tao": "2026-12-18T05:09:47.869Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "87/2026/TT-BXD",
+      "id_dieu": "vb:87-2026-tt-bxd:d:1",
+      "vi_tri": [
+        8,
+        363
+      ],
+      "trich_nguyen_van": "Ban hành kèm theo Thông tư này 1. Sửa đổi 1:2026 QCVN 23:2025/BXD - Quy chuẩn kỹ thuật quốc gia về phương tiện giao thông đường sắt trong kiểm tra định kỳ, hoán cải, nhập khẩu đã qua sử dụng. 2. Sửa đổi 1:2026 QCVN 25:2025/BXD - Quy chuẩn kỹ thuật quốc gia về toa xe, phương tiện chuyên dùng không tự hành trong kiểm tra sản xuất lắp ráp và nhập khẩu mới.",
+      "van_tay": "a6ebc47fd4090d3dd847213a59e4bcd78eb647afb2c02fa7fb07816ca77172c3",
+      "cho_phep_lich_su": true
+    },
+    {
+      "so_hieu": "87/2026/TT-BXD",
+      "id_dieu": "vb:87-2026-tt-bxd:d:2",
+      "vi_tri": [
+        26,
+        92
+      ],
+      "trich_nguyen_van": "Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 02 năm 2027.",
+      "van_tay": "3eae9bf395386d62d6a66ac7993b78893c2353b2abde0264ad4df8bec4da5b5e",
+      "cho_phep_lich_su": true
+    }
+  ]
+}

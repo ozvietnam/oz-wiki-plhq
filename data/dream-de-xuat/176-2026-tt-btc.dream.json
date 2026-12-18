@@ -1,0 +1,43 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:176-2026-tt-btc",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "176/2026/TT-BTC",
+  "nhanh": [
+    "hai-quan/thu-tuc"
+  ],
+  "tom_tat_de_xuat": "Thông tư ban hành danh mục các chỉ tiêu thông tin để thực hiện thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu qua nền tảng thương mại điện tử theo quy định tại Nghị định số 417/2026/NĐ-CP. Văn bản này có hiệu lực thi hành kể từ ngày 01 tháng 03 năm 2027.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen4:35b-a3b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với các đoạn trích bậc A: (1) nội dung ban hành Danh mục chỉ tiêu thông tin phục vụ thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu qua nền tảng thương mại điện tử theo Nghị định số 417/2026/NĐ-CP ngày 20/11/2026 — khớp trích đoạn 1; (2) hiệu lực thi hành từ ngày 01/03/2027 — khớp trích đoạn 2. Không có nội dung, số liệu nào bị thêm vào hoặc mâu thuẫn; không chứa các từ t",
+    "thoi_diem_tao": "2026-12-18T05:09:31.805Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "176/2026/TT-BTC",
+      "id_dieu": "vb:176-2026-tt-btc:d:1",
+      "vi_tri": [
+        8,
+        285
+      ],
+      "trich_nguyen_van": "Ban hành kèm theo Thông tư này Danh mục các chỉ tiêu thôn tin để thực hiện thủ tục hải quan theo quy định tại Nghị định số 417/2026/NĐ-CP ngày 20 tháng 11 năm, 2026 của Chính phủ quy định về quản lý hải quan đối với hàng hóa xuất khẩu, nhập khẩu qua nền tảng thương mại điện tử",
+      "van_tay": "29a33197616306ca7d963979c250b5851af954acdb1a32dec45a025115d6f818",
+      "cho_phep_lich_su": true
+    },
+    {
+      "so_hieu": "176/2026/TT-BTC",
+      "id_dieu": "vb:176-2026-tt-btc:d:2",
+      "vi_tri": [
+        31,
+        97
+      ],
+      "trich_nguyen_van": "Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 03 năm 2027.",
+      "van_tay": "85f70944eeea4c5c9645f77b39bd0444821bc8b1a684793c37836753aa9425c5",
+      "cho_phep_lich_su": true
+    }
+  ]
+}

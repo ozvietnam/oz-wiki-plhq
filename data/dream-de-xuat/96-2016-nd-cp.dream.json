@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:96-2016-nd-cp",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "96/2016/NĐ-CP",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bca"
+  ],
+  "tom_tat_de_xuat": "Nghị định này quy định về điều kiện an ninh, trật tự và trách nhiệm của tổ chức, cá nhân trong các ngành nghề đầu tư kinh doanh có điều kiện tại Việt Nam. Đối với hoạt động kinh doanh thiết bị phát tín hiệu của xe ưu tiên, nghiêm cấm nhập khẩu hoặc sản xuất các thiết bị vượt tiêu chuẩn về âm thanh, ánh sáng và yêu cầu sản phẩm phải có tài liệu chứng minh nguồn gốc, xuất xứ hợp pháp.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen4:35b-a3b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với đoạn trích: (i) nêu đúng phạm vi điều chỉnh là điều kiện về an ninh, trật tự và trách nhiệm của tổ chức, cá nhân trong ngành, nghề kinh doanh có điều kiện trên lãnh thổ Việt Nam; (ii) phản ánh chính xác nội dung nghiêm cấm nhập khẩu, sản xuất thiết bị vượt quá tiêu chuẩn âm thanh, ánh sáng đối với còi, đèn tín hiệu của xe được quyền ưu tiên và yêu cầu tài liệu chứng minh ngu",
+    "thoi_diem_tao": "2026-12-18T05:13:12.182Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "96/2016/NĐ-CP",
+      "id_dieu": "vb:96-2016-nd-cp:d:1",
+      "vi_tri": [
+        0,
+        245
+      ],
+      "trich_nguyen_van": "Điều 1. Phạm vi điều chỉnh Nghị định này quy định điều kiện về an ninh, trật tự, công tác quản lý nhà nước và trách nhiệm của tổ chức, cá nhân trong hoạt động ngành, nghề đầu tư kinh doanh có điều kiện về an ninh, trật tự trên lãnh thé Việt Nam.",
+      "van_tay": "076006953cfb209a9d5fef227b0b687e4a2042ee5d53859f2596309e1682212b"
+    },
+    {
+      "so_hieu": "96/2016/NĐ-CP",
+      "id_dieu": "vb:96-2016-nd-cp:d:31",
+      "vi_tri": [
+        227,
+        556
+      ],
+      "trich_nguyen_van": "1. Không được nhập. khẩu, sản xuất các loại thiết bị vượt quá tiêu chuẩn về âm thanh, ảnh sáng đối với các thiết bị còi, đèn được quy định tại Nghị định số 109/2009/NĐ- CP ngày 01 tháng 12 năm 2009 quy định về tín hiệu của xe được quyền. ưu tiên và các sản phẩm kinh doanh phải có tài liệu chứng minh nguồn gốc, xuất xứ hợp pháp.",
+      "van_tay": "0d96fdf949a11aa6ab1c0152f58584cea3cb28c84f4b9ed377608b8b5f7ed1c6"
+    }
+  ]
+}

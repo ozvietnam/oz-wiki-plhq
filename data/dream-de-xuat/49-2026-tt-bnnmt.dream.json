@@ -1,0 +1,52 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:49-2026-tt-bnnmt",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "49/2026/TT-BNNMT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/kiem-dich",
+    "kiem-tra-chuyen-nganh/bnnmt"
+  ],
+  "tom_tat_de_xuat": "Thông tư này quy định về danh mục động vật phải kiểm soát giết mổ, kiểm tra vệ sinh thú y và giám sát an toàn thực phẩm. Trong đó, Cục Chăn nuôi và Thú y chịu trách nhiệm quản lý, sử dụng tem vệ sinh thú y đối với hoạt động kiểm soát giết mổ để xuất khẩu. Văn bản có hiệu lực thi hành kể từ ngày 15 tháng 12 năm 2026.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen4:35b-a3b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Đối chiếu 3 đoạn trích bậc A: (1) phạm vi điều chỉnh về Danh mục động vật thuộc diện phải kiểm soát giết mổ và Danh mục đối tượng thuộc diện kiểm tra vệ sinh thú y (khoản 2 Điều 74 Luật Thú y) được phản ánh đúng; (2) nội dung Cục Chăn nuôi và Thú y quản lý, sử dụng tem vệ sinh thú y trong kiểm soát giết mổ để xuất khẩu (còn cơ quan chuyên ngành địa phương lo tem cho tiêu thụ trong nước) là chính x",
+    "thoi_diem_tao": "2026-12-18T05:11:58.325Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "49/2026/TT-BNNMT",
+      "id_dieu": "vb:49-2026-tt-bnnmt:d:1",
+      "vi_tri": [
+        27,
+        258
+      ],
+      "trich_nguyen_van": "Thông tư này quy định một số nội dung, gồm: 1. Khoản 2 Điều 74 Luật Thú y về Danh mục động vật thuộc diện phải kiểm soát giết mổ, Danh mục đối tượng thuộc diện phải kiểm tra vệ sinh thú y, Danh mục đối tượng kiểm tra vệ sinh thú y.",
+      "van_tay": "983e24088bd2d60eea57d5de575db554dcaaeb982d7a97e201b2ed96a91c0a2c"
+    },
+    {
+      "so_hieu": "49/2026/TT-BNNMT",
+      "id_dieu": "vb:49-2026-tt-bnnmt:d:10:k:7",
+      "vi_tri": [
+        65,
+        288
+      ],
+      "trich_nguyen_van": "Cục Chăn nuôi và Thú y quản lý, sử dụng tem vệ sinh thú y trong kiểm soát giết mổ để xuất khẩu; cơ quan quản lý chuyên ngành thú y địa phương quản lý, sử dụng tem vệ sinh thú y trong kiểm soát giết mổ để tiêu thụ trong nước",
+      "van_tay": "27059a062b8acfc550879dc0d394f5026475d3661fb2b9514397702325cb2909"
+    },
+    {
+      "so_hieu": "49/2026/TT-BNNMT",
+      "id_dieu": "vb:49-2026-tt-bnnmt:d:18",
+      "vi_tri": [
+        30,
+        94
+      ],
+      "trich_nguyen_van": "Thông tư này có hiệu lực thi hành từ ngày 15 tháng 12 năm 2026 .",
+      "van_tay": "f32554512230d98aec03b7b085f465f62d7c2337fb5627b52e043796adce12f7"
+    }
+  ]
+}

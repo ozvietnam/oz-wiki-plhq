@@ -1,0 +1,52 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:34-2016-qd-ttg",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "34/2016/QĐ-TTg",
+  "nhanh": [
+    "hai-quan/mot-cua",
+    "hai-quan/thu-tuc"
+  ],
+  "tom_tat_de_xuat": "Quyết định này quy định về thủ tục điện tử thông qua Cơ chế một cửa quốc gia đối với tàu biển Việt Nam và nước ngoài nhập cảnh, xuất cảnh hoặc quá cảnh tại các cảng biển và cảng thủy nội địa. Đối tượng áp dụng bao gồm các tổ chức, cá nhân, tàu thuyền và cơ quan quản lý nhà nước chuyên ngành tại cảng. Việc tiếp nhận và xử lý thông tin chứng từ điện tử được thực hiện thông qua Cổng thông tin một cửa quốc gia.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen4:35b-a3b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với các đoạn trích bậc A: nêu đúng ba nhóm thủ tục (nhập cảnh, xuất cảnh tại cảng biển/cảng thủy nội địa; quá cảnh tàu biển nước ngoài), đúng đối tượng áp dụng (tổ chức, cá nhân, tàu biển/tàu thuyền, cơ quan quản lý nhà nước chuyên ngành tại cảng) và đúng địa điểm tiếp nhận, xử lý chứng từ điện tử là Cổng thông tin một cửa quốc gia. Không phát hiện nội dung hay số liệu bịa đặt, ",
+    "thoi_diem_tao": "2026-12-18T05:10:59.031Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "34/2016/QĐ-TTg",
+      "id_dieu": "vb:34-2016-qd-ttg:d:1",
+      "vi_tri": [
+        30,
+        325
+      ],
+      "trich_nguyen_van": "Quyết định này quy định thủ tục điện tử áp dụng Cơ chế một cửa quốc gia đối với: a) Thủ tục tàu biển Việt Nam và nước ngoài nhập cảnh tại cảng biển, cảng thủy nội địa; b) Thủ tục tàu biển Việt Nam và nước ngoài xuất cảnh tại cảng biển, cảng thủy nội địa; c) Thủ tục tàu biển nước ngoài quá cảnh;",
+      "van_tay": "38cdf92056e32a72c17612dbd9904c5a1c35398a3b0b0526eb9627f905190e75"
+    },
+    {
+      "so_hieu": "34/2016/QĐ-TTg",
+      "id_dieu": "vb:34-2016-qd-ttg:d:2",
+      "vi_tri": [
+        26,
+        310
+      ],
+      "trich_nguyen_van": "Đối tượng áp dụng Quyết định này là: 1. Các tổ chức, cá nhân, tàu biển Việt Nam và tàu biển nước ngoài, phương tiện thủy nội địa Việt Nam và nước ngoài. 2. Các cơ quan quản lý nhà nước chuyên ngành tại cảng biển, cảng thủy nội địa và cảng dầu khí ngoài khơi (sau đây gọi tắt là cảng).",
+      "van_tay": "8b9dd091700159714748760b5285ff333f377ec98a5f3f0c1084e42a04f0807c"
+    },
+    {
+      "so_hieu": "34/2016/QĐ-TTg",
+      "id_dieu": "vb:34-2016-qd-ttg:d:14",
+      "vi_tri": [
+        57,
+        343
+      ],
+      "trich_nguyen_van": "Địa điểm tiếp nhận, xử lý thông tin chứng từ điện tử là Cổng thông tin một cửa quốc gia. Người làm thủ tục có trách nhiệm gửi dữ liệu điện tử đến Cổng thông tin một cửa quốc gia theo quy định tại Quyết định này để cơ quan quản lý nhà nước thực hiện thủ tục cho tàu thuyền vào, rời cảng.",
+      "van_tay": "e99f8b6f2797e8200f9b78d3e2f6010e09726c7463881e71f1751a43960672e4"
+    }
+  ]
+}
