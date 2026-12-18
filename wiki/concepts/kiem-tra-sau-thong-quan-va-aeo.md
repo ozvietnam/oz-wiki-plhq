@@ -64,7 +64,7 @@ tags:
 
 - [[sources/54-2014-qh13]] — Luật Hải quan `54/2014/QH13` (Điều 18, 42–45, 77–82).
 - [[sources/167-2025-nd-cp]] — Nghị định `167/2025/NĐ-CP` sửa đổi `08/2015/NĐ-CP` (hiệu lực `15/08/2025`).
-- [[sources/121-2025-tt-btc]] — Thông tư `121/2025/TT-BTC` sửa đổi `38/2015/TT-BTC`, bãi bỏ `72/2015/TT-BTC` & `07/2019/TT-BTC` (**đã hết hiệu lực từ `01/02/2026`**).
+- [[sources/121-2025-tt-btc]] — Thông tư `121/2025/TT-BTC` sửa đổi `38/2015/TT-BTC`, bãi bỏ `72/2015/TT-BTC` & `07/2019/TT-BTC` (hiệu lực `01/02/2026`; `72/2015/TT-BTC` & `07/2019/TT-BTC` **đã hết hiệu lực từ `01/02/2026`**).
 - [[sources/169-2026-nd-cp]] — Nghị định `169/2026/NĐ-CP` xử phạt VPHC hải quan (hiệu lực `01/07/2026`, thay `128/2020/NĐ-CP`).
 - [[sources/108-2025-qh15]] — Luật Quản lý thuế `108/2025/QH15` (hiệu lực `01/07/2026`, thay `38/2019/QH14`).
 - [[sources/90-2025-qh15]] — Luật `90/2025/QH15` Điều 3 (ưu tiên AEO bán dẫn, AI, công nghệ cao từ `01/07/2025`).
