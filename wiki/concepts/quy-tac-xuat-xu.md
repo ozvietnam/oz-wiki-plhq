@@ -3,7 +3,7 @@ id: quy-tac-xuat-xu
 title: Quy tắc xuất xứ trong các FTA mà Việt Nam tham gia
 type: concept
 created: 2026-10-09
-updated: 2026-10-30
+updated: 2026-12-19
 key_sources:
   - 126-qd-ttg-2026
   - 127-qd-ttg-2026
@@ -64,4 +64,4 @@ Khi muốn hưởng thuế ưu đãi FTA, kiểm tra theo thứ tự:
 
 - Mỗi FTA có **bộ quy tắc riêng** - phải check theo FTA áp dụng.
 - **C/O Form** không thể thay thế nhau giữa các FTA.
-- Quy tắc xuất xứ có thể dùng **tích lũy** giữa các FTA nếu nguyên liệu cùng xuất xứ.
+- Tích lũy xuất xứ được thực hiện **trong phạm vi các nước thành viên của cùng một FTA** theo đúng quy tắc của FTA đó (không cộng dồn chéo giữa hai FTA độc lập trừ khi điều ước quy định riêng).

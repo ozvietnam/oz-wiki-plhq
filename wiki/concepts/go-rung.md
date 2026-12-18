@@ -3,9 +3,11 @@ id: go-rung
 title: "Gỗ rừng và sản phẩm từ gỗ"
 type: concept
 created: 2026-10-09
-updated: 2026-11-21
+updated: 2026-12-19
 key_sources:
   - 17-2023-tt-bnnptnt
+  - 26-2025-tt-bnnmt
+  - 102-2020-nd-cp
 related_concepts:
   - cites-vn
   - dong-vat-hoang-da-nguy-cap
@@ -76,10 +78,10 @@ tags:
 - **Phải chứng minh nguồn gốc** (giấy phép khai thác)
 
 ### Nhập khẩu gỗ
-- Phải có **Giấy phép NK** từ Sở NN&PTNT
-- Phải có **chứng nhận nguồn gốc** (FSC, CITES)
-- **Kiểm dịch thực vật** (nếu gỗ nguyên liệu)
-- **Đánh dấu + đóng gói** theo quy định (ISPM 15)
+- **Hồ sơ gỗ nhập khẩu hợp pháp (VNTLAS):** Thực hiện theo **Điều 9 Thông tư `26/2025/TT-BNNMT`** và **Điều 7 Nghị định `102/2020/NĐ-CP`** (bảng kê lâm sản nhập khẩu theo Mẫu số 01 Phụ lục II Thông tư `26/2025/TT-BNNMT` ghi tên khoa học, nhóm loài, mã HS).
+- **Gỗ thuộc Phụ lục CITES:** Phải có bản sao Giấy phép CITES xuất khẩu/tái xuất khẩu của nước xuất khẩu và **Giấy phép CITES nhập khẩu** do **Cơ quan thẩm quyền quản lý CITES Việt Nam** cấp (`Cục Lâm nghiệp và Kiểm lâm`, Bộ NN&MT).
+- **Kiểm dịch thực vật:** Nếu là vật thể thuộc diện kiểm dịch thực vật (gỗ tròn, gỗ xẻ nguyên liệu, bao bì gỗ... theo quy định KDTV) phải làm thủ tục kiểm dịch tại cửa khẩu.
+- **Đánh dấu + đóng gói bao bì gỗ:** Tuân thủ **ISPM 15** (xử lý nhiệt HT hoặc xông hơi khử trùng và đóng dấu IPPC theo quy định).
 
 ### Gỗ nguy cấp (CITES)
 - **Gỗ đỏ** (Dalbergia) - CITES II
@@ -93,11 +95,11 @@ tags:
 - Không có dấu → **không cho thông quan**
 
 ## Cơ quan quản lý
-- **Tổng cục Lâm nghiệp** (Bộ NN&MT)
-- **Sở NN&PTNT** các tỉnh
-- **Chi cục Kiểm lâm** (vùng)
-- **Hải quan** (cửa khẩu)
-- **Cục BVTV** (kiểm dịch thực vật)
+- **Cục Lâm nghiệp và Kiểm lâm** (Bộ Nông nghiệp và Môi trường — kế thừa chức năng Tổng cục Lâm nghiệp/Cục Lâm nghiệp & Cục Kiểm lâm cũ)
+- **Cơ quan thẩm quyền quản lý CITES Việt Nam**
+- **Sở Nông nghiệp và Môi trường (`Sở NN&MT`)** và **Chi cục Kiểm lâm / Hạt Kiểm lâm sở tại**
+- **Cục Trồng trọt và Bảo vệ thực vật** (Bộ NN&MT — kế thừa Cục Bảo vệ thực vật về kiểm dịch thực vật)
+- **Cơ quan Hải quan** (thủ tục thông quan tại cửa khẩu)
 
 ## Hình phạt vi phạm
 - **Khai thác trái phép**: 5-15 năm tù
@@ -107,12 +109,12 @@ tags:
 
 ## Key sources
 
-- [[sources/17-2023-tt-bnnptnt]] — Bảng mã HS
-- **Luật Lâm nghiệp 2017** (sửa đổi, bổ sung tại **146/2025/QH15**)
-- **NĐ 06/2019/NĐ-CP** — Quản lý thực vật rừng, động vật rừng nguy cấp, quý, hiếm và thực thi CITES
-- **NĐ 102/2020/NĐ-CP** — Hệ thống bảo đảm gỗ hợp pháp Việt Nam (VNTLAS)
-- **NĐ 35/2025/NĐ-CP** — Chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nông nghiệp và Môi trường (hiệu lực từ 01/3/2025, thay thế cho tiền thân `105/2022/NĐ-CP` của Bộ NN&PTNT cũ đã hết hiệu lực từ 01/3/2025)
-- **TT 26/2025/TT-BNNMT** — Quản lý lâm sản (hiệu lực từ 01/7/2025)
+- [[sources/17-2023-tt-bnnptnt]] — Bảng mã HS lâm sản & loài hoang dã CITES
+- [[sources/26-2025-tt-bnnmt]] — Quản lý lâm sản (hiệu lực từ `01/07/2025`, Mẫu 01 Bảng kê lâm sản & Điều 9 hồ sơ lâm sản NK)
+- [[sources/102-2020-nd-cp]] — Hệ thống bảo đảm gỗ hợp pháp Việt Nam (`VNTLAS`)
+- **Luật Lâm nghiệp 2017** (sửa đổi, bổ sung tại `146/2025/QH15`)
+- [[sources/06-2019-nd-cp]] (`06/2019/NĐ-CP`) — Quản lý thực vật rừng, động vật rừng nguy cấp, quý, hiếm và thực thi CITES
+- [[sources/35-2025-nd-cp]] (`35/2025/NĐ-CP`) — Chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nông nghiệp và Môi trường (hiệu lực từ `01/03/2025`)
 
 ## Related concepts
 
@@ -126,4 +128,4 @@ tags:
 - ISPM 15 = Tiêu chuẩn quốc tế cho bao bì gỗ
 - Bao bì gỗ không dấu IPPC = **bị trả lại hoặc tiêu hủy**
 - Gỗ nguy cấp cần **Giấy phép CITES** khi XNK
-- Từ 1/9/2026: **NĐ mới** siết chặt quản lý gỗ (theo TT 22/2026)
+- Gỗ nguyên liệu (kể cả dăm gỗ `4401.22.00`) cần kiểm tra nghĩa vụ Bảng kê lâm sản & truy xuất nguồn gốc theo [[sources/26-2025-tt-bnnmt]].

@@ -3,7 +3,7 @@ id: 17-2023-tt-bnnptnt
 title: "TT 17/2023/TT-BNNPTNT: Bảng mã HS cho thực vật, động vật hoang dã CITES"
 type: source
 created: 2026-10-09
-updated: 2026-10-09
+updated: 2026-12-19
 authors:
   - BNNPTNT
 year: 2023
@@ -76,7 +76,7 @@ related_concepts:
 ## Evidence
 
 - **PDF Công báo** (đã đọc toàn văn, 4736 dòng, 92KB)
-- Căn cứ: **NĐ 105/2022/NĐ-CP** (hướng dẫn Luật Lâm nghiệp), **Công ước CITES 1973**
+- Căn cứ: **NĐ 105/2022/NĐ-CP** (chức năng, nhiệm vụ Bộ NN&PTNT cũ — đã hết hiệu lực từ `01/03/2025`, thay thế bởi `[[sources/35-2025-nd-cp|35/2025/NĐ-CP]]` về BNNMT), **Công ước CITES 1973**
 
 ## Cầu nối hs-code-api
 
@@ -108,7 +108,7 @@ curl 'https://hs-kb.uythacnhapkhau.com/api/dataset?resource=ktcn_regime'
 
 - **VB cực kỳ quan trọng** cho DN XNK gỗ, động vật, thực vật
 - CITES I = **CẤM** buôn bán thương mại
-- CITES II = phải có **Giấy phép XNK** từ **Cơ quan quản lý CITES Việt Nam** (Sở NN&PTNT)
+- CITES II = phải có **Giấy phép XNK** từ **Cơ quan thẩm quyền quản lý CITES Việt Nam** (`Cục Lâm nghiệp và Kiểm lâm` — Bộ NN&MT)
 - CITES III = kiểm soát hợp tác
 - Hàng từ TQ - có nhiều sản phẩm từ loài hoang dã → **kiểm tra kỹ**
 - Ảnh hưởng: gỗ quý, ngà voi (cấm), da động vật, thuốc từ thực vật quý
