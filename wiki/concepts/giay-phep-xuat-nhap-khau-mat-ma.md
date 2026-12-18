@@ -42,15 +42,11 @@ Giấy phép bắt buộc khi XNK sản phẩm mật mã dân sự thuộc **Dan
 ## Decision rule
 
 ```
-NK sản phẩm có tính năng mã hóa
+XNK sản phẩm có tính năng mật mã dân sự (Điều 4 NĐ 211/2025/NĐ-CP)
   │
   ├─ Trùng mã HS + mô tả hàng hóa + đặc tính mật mã tại Phụ lục II NĐ 211/2025?
-  │    ├─ CÓ → Xin Giấy phép XNK (BCY) ← THỦ TỤC NÀY
-  │    └─ KHÔNG → Tiếp tục
-  │
-  ├─ Mã hóa mạnh (≥ 128 bit symmetric)?
-  │    ├─ CÓ → Khai báo BCY (không cần giấy phép)
-  │    └─ KHÔNG → Miễn trừ
+  │    ├─ CÓ → Xin Giấy phép XNK tại BCY (Điều 7, mẫu số 07–08 Phụ lục III)
+  │    └─ KHÔNG → Không thuộc Danh mục cấp phép XNK tại Phụ lục II (đối chiếu pháp luật hải quan khi khác biệt phân loại HS)
 ```
 
 ## Key sources

@@ -58,6 +58,5 @@ Giấy phép bắt buộc khi **kinh doanh** sản phẩm, dịch vụ mật mã
 
 ## Notes
 
-- DN chỉ KD trong phạm vi giấy phép (không được mở rộng tự ý)
-- Phải báo cáo hàng quý cho BCY về sản lượng, doanh thu
-- **Miễn trừ**: cửa hàng bán lẻ thiết bị có sẵn mã hóa (điện thoại, laptop) - chỉ cần Giấy phép XNK
+- Doanh nghiệp đề nghị **gia hạn** Giấy phép kinh doanh phải nộp kèm báo cáo hoạt động trong **02 năm gần nhất** (điểm c khoản 4 Điều 6 NĐ 211/2025/NĐ-CP).
+- Khi hoạt động xuất khẩu, nhập khẩu sản phẩm thuộc Phụ lục II cần đối chiếu đồng thời mã HS, mô tả hàng hóa và đặc tính kỹ thuật mật mã để thực hiện thủ tục tại [[concepts/giay-phep-xuat-nhap-khau-mat-ma]].
