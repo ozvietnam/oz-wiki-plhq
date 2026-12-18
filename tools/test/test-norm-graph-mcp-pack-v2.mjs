@@ -314,12 +314,14 @@ check(
   JSON.stringify({ bytesNow, firstTui, coNhanPhapNhanChoCaNhan, tt98D70Top: tt98D70[0], invalidErr: resInvalidCt?.loi }),
 );
 
-// 9. (D10) V2.1 — CLI kiem-tac-dong-doanh-nghiep chạy sạch 0 lỗi ảo giác trên toàn kho
+// 9. (D10) V2.1 — CLI kiem-tac-dong-doanh-nghiep chạy sạch 0 lỗi ảo giác trên toàn kho (gồm công thức có >3 chữ số trước `%` như C*F*5000 % trong 145-2026-vbhn-tt-bct)
 const cliOut = chayKiemTacDongDoanhNghiep({ root: ROOT, slug: '169-2026-nd-cp', chuThe: 'DOANH_NGHIEP' });
+const cliOut145 = chayKiemTacDongDoanhNghiep({ root: ROOT, slug: '145-2026-vbhn-tt-bct', chuThe: 'DOANH_NGHIEP' });
 check(
   '(D10) chayKiemTacDongDoanhNghiep chạy toàn kho đạt 0 lỗi ảo giác và trích đủ hồ sơ 169-2026-nd-cp',
   cliOut.kiem_chung_nguyen_van.da_kiem >= 1500
     && cliOut.kiem_chung_nguyen_van.loi_ao_giac === 0
+    && (cliOut145.ho_so_van_ban?.tru_tui_tien || []).every((x) => !(x.ty_le_phan_tram || []).includes(0))
     && cliOut.ho_so_van_ban?.doc_slug === '169-2026-nd-cp'
     && (cliOut.ho_so_van_ban?.tru_tui_tien?.length || 0) >= 3,
   JSON.stringify(cliOut.kiem_chung_nguyen_van),

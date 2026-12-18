@@ -522,37 +522,53 @@ try {
     && kq858KhongSoBoQua.moi.map((x) => x.soHieu).join(',') === '85/2026/TT-BYT,78/2026/TT-BCT',
     JSON.stringify({ coSo: kq858CoSoBoQua, khongSo: kq858KhongSoBoQua }));
 
-  // 7d. Hồi quy #1191: loại thuyền viên tàu cá (69/2026/TT-BNNMT) & Quỹ bình ổn giá xăng dầu (3228/QĐ-BCT) ở cả sổ bỏ qua lẫn bộ lọc thuocPhamVi
-  const kq1191KhongSoBoQua = phanTichMucRadar(
-    [
-      {
-        soHieu: '69/2026/TT-BNNMT',
-        moTa: 'Quy định về thuyền viên tàu cá, tàu phục vụ nuôi trồng thủy sản, tàu công vụ thủy sản',
-        ngay: '28/11/2026',
-        url: 'https://congbao.chinhphu.vn/van-ban/thong-tu-so-69-2026-tt-bnnmt-472061.htm',
-        tram: 'congbao',
-      },
-      {
-        soHieu: '3228/QĐ-BCT',
-        moTa: 'Quyết định về áp dụng biện pháp sử dụng Quỹ bình ổn giá xăng dầu',
-        ngay: '03/12/2026',
-        url: 'https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/quyet-dinh-ve-ap-dung-bien-phap-su-dung-quy-binh-on-gia-xang-dau.html',
-        tram: 'moit_vbpl',
-      },
-      {
-        soHieu: '49/2026/NQ-CP',
-        moTa: 'Về tháo gỡ khó khăn, vướng mắc về cửa khẩu đối với hàng hóa phục vụ các dự án đầu tư tại Lào',
-        ngay: '16/12/2026',
-        url: 'https://vanban.chinhphu.vn/?pageid=27160&docid=220693',
-        tram: 'vanban_chinhphu',
-      },
-    ],
-    { so: { theoKhoa: new Map() }, daBao: null, boQua: null },
-  );
-  t('phanTichMucRadar hồi quy #1191: chặn 69/2026/TT-BNNMT (thuyền viên tàu cá) và 3228/QĐ-BCT (Quỹ bình ổn giá xăng dầu), giữ 49/2026/NQ-CP (cửa khẩu/hàng hóa)',
-    kq1191KhongSoBoQua.ngoai_pham_vi.map((x) => x.soHieu).join(',') === '69/2026/TT-BNNMT,3228/QĐ-BCT'
-    && kq1191KhongSoBoQua.moi.map((x) => x.soHieu).join(',') === '49/2026/NQ-CP',
-    JSON.stringify(kq1191KhongSoBoQua));
+  // 7d. Hồi quy #1191: loại thuyền viên tàu cá (69/2026/TT-BNNMT) & Quỹ bình ổn giá xăng dầu (3228/QĐ-BCT) ở cả sổ bỏ qua lẫn bộ lọc thuocPhamVi; giữ văn bản XNK xăng dầu có nhắc Quỹ BOG
+  const kq1191Input = [
+    {
+      soHieu: '69/2026/TT-BNNMT',
+      moTa: 'Quy định về thuyền viên tàu cá, tàu phục vụ nuôi trồng thủy sản, tàu công vụ thủy sản',
+      ngay: '28/11/2026',
+      url: 'https://congbao.chinhphu.vn/van-ban/thong-tu-so-69-2026-tt-bnnmt-472061.htm',
+      tram: 'congbao',
+    },
+    {
+      soHieu: null,
+      moTa: 'Thông tư hướng dẫn thi, cấp chứng chỉ thuyền viên, người lái phương tiện đường thủy',
+      ngay: '01/12/2026',
+      url: 'https://congbao.chinhphu.vn/van-ban/test-thuyen-vien-472999.htm',
+      tram: 'congbao',
+    },
+    {
+      soHieu: '3228/QĐ-BCT',
+      moTa: 'Quyết định về áp dụng biện pháp sử dụng Quỹ bình ổn giá xăng dầu',
+      ngay: '03/12/2026',
+      url: 'https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/quyet-dinh-ve-ap-dung-bien-phap-su-dung-quy-binh-on-gia-xang-dau.html',
+      tram: 'moit_vbpl',
+    },
+    {
+      soHieu: '998/2026/NĐ-CP',
+      moTa: 'Nghị định sửa đổi quy định xuất khẩu, nhập khẩu xăng dầu và hạch toán Quỹ bình ổn giá xăng dầu',
+      ngay: '17/12/2026',
+      url: 'https://vanban.chinhphu.vn/?pageid=27160&docid=229999',
+      tram: 'vanban_chinhphu',
+    },
+    {
+      soHieu: '49/2026/NQ-CP',
+      moTa: 'Về tháo gỡ khó khăn, vướng mắc về cửa khẩu đối với hàng hóa phục vụ các dự án đầu tư tại Lào',
+      ngay: '16/12/2026',
+      url: 'https://vanban.chinhphu.vn/?pageid=27160&docid=220693',
+      tram: 'vanban_chinhphu',
+    },
+  ];
+  const kq1191CoSoBoQua = phanTichMucRadar(kq1191Input, { so: { theoKhoa: new Map() }, daBao: null, boQua: boQuaLedger });
+  const kq1191KhongSoBoQua = phanTichMucRadar(kq1191Input, { so: { theoKhoa: new Map() }, daBao: null, boQua: null });
+  t('phanTichMucRadar hồi quy #1191: chặn 69/2026/TT-BNNMT và 3228/QĐ-BCT ở cả sổ bỏ qua lẫn bộ lọc thuocPhamVi, không chặn oan XNK xăng dầu',
+    kq1191CoSoBoQua.bo_qua_loai_tru.map((x) => x.soHieu).join(',') === '69/2026/TT-BNNMT,3228/QĐ-BCT'
+    && kq1191CoSoBoQua.ngoai_pham_vi.length === 1
+    && kq1191CoSoBoQua.moi.map((x) => x.soHieu).join(',') === '998/2026/NĐ-CP,49/2026/NQ-CP'
+    && kq1191KhongSoBoQua.ngoai_pham_vi.map((x) => x.soHieu || 'nv').join(',') === '69/2026/TT-BNNMT,nv,3228/QĐ-BCT'
+    && kq1191KhongSoBoQua.moi.map((x) => x.soHieu).join(',') === '998/2026/NĐ-CP,49/2026/NQ-CP',
+    JSON.stringify({ coSo: kq1191CoSoBoQua, khongSo: kq1191KhongSoBoQua }));
 
   // 8. chayRadar 5 trạm: trạm phụ lỗi / customs trả SPA rỗng đều ghi cảnh báo mà không gãy
   const kqBestEffort = await chayRadar({

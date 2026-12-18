@@ -137,7 +137,6 @@ export const TU_LOAI_TUYET_DOI = new Set([
   'báo giá gói thầu',
   'kiện toàn ban chỉ đạo',
   'điều hành giá bán xăng dầu',
-  'quỹ bình ổn giá xăng dầu',
   'bản câu hỏi',
   'bản trả lời câu hỏi',
   'trả lời câu hỏi điều tra',
