@@ -296,7 +296,7 @@ function rutKhungTienRawTuDoan(txt) {
       max_raw: Math.max(...maxs),
     };
   }
-  const vndMatches = [...String(txt || '').matchAll(/(\d{1,3}(?:\.\d{3})+)\s*đồng/giu)].map((m) => Number(m[1].replace(/\./g, '')));
+  const vndMatches = [...String(txt || '').matchAll(/(?<![\d.])(\d{1,3}(?:\.\d{3})+)\s*đồng/giu)].map((m) => Number(m[1].replace(/\./g, '')));
   if (vndMatches.length >= 2) {
     return { min_raw: Math.min(...vndMatches), max_raw: Math.max(...vndMatches) };
   }
@@ -541,9 +541,9 @@ function rutHeQuaVaDieuKienTuKhoan(dk, doc, soHieu, docRule = null) {
     }
   }
 
-  const pctMatches = [...txt.matchAll(/(\d{1,3}(?:,\d+)?)\s*%/gu)].map((m) => Number(m[1].replace(',', '.')));
-  const vndMatches = [...txt.matchAll(/(\d{1,3}(?:\.\d{3})+)\s*đồng/giu)].map((m) => Number(m[1].replace(/\./g, '')));
-  const lanMatches = [...txt.matchAll(/(\d{1,2})\s*lần/giu)].map((m) => Number(m[1]));
+  const pctMatches = [...txt.matchAll(/(?<![\d.,])(\d{1,3}(?:,\d+)?)\s*%/gu)].map((m) => Number(m[1].replace(',', '.')));
+  const vndMatches = [...txt.matchAll(/(?<![\d.])(\d{1,3}(?:\.\d{3})+)\s*đồng/giu)].map((m) => Number(m[1].replace(/\./g, '')));
+  const lanMatches = [...txt.matchAll(/(?<![\d.,])(\d{1,2})\s*lần/giu)].map((m) => Number(m[1]));
   const rawRange = rutKhungTienRawTuDoan(txt);
 
   const tuiTienObj = {

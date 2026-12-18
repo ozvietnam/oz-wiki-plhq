@@ -1,0 +1,48 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 145/2026/VBHN-TT-BCT
+so_hieu_khac:
+  - 145/VBHN-BCT
+  - 145/2026/VBHN-BCT
+loai: VAN_BAN_HOP_NHAT
+ten: Ban hành Quy chuẩn kỹ thuật quốc gia về giới hạn hàm lượng chì trong sơn
+co_quan: BCT
+ngay_ban_hanh: '2026-12-15'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bct
+quan_he:
+  hop_nhat:
+    - so_hieu: 37/2026/TT-BCT
+      tu_ngay: '2026-12-15'
+      pham_vi: Ban hành Sửa đổi 01:2026 QCVN 08:2020/BCT về giới hạn hàm lượng chì trong sơn (hiệu lực từ 01-07-2026)
+    - so_hieu: 3352/QĐ-BCT
+      tu_ngay: '2026-12-15'
+      pham_vi: Đính chính lỗi kỹ thuật Sửa đổi 01:2026 QCVN 08:2020/BCT tại Mục III và Mục VII (hiệu lực từ 11-12-2026)
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220706
+    truy_cap: '2026-12-18'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/145-vbhn-bct.signed.pdf
+    truy_cap: '2026-12-18'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/145-2026-vbhn-tt-bct.pdf
+  - raw/ocr/145-2026-vbhn-tt-bct.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF ký số bậc A trên datafiles.chinhphu.vn (145-vbhn-bct.signed.pdf, 14 trang, SHA-256 46788d24deedd4e65362ac01d3dccd6b0671201a8b3be17aba0258fbcf3e4db6, OCR tại raw/ocr/145-2026-vbhn-tt-bct.ocr.txt) và vanban.chinhphu.vn (docid=220706): ban hành ngày 15-12-2026 (ký số Bộ Công Thương 15-12-2026, VPCP 17-12-2026); hợp nhất Thông tư 51/2020/TT-BCT (QCVN 08:2020/BCT về giới hạn hàm lượng chì trong sơn) với TT 37/2026/TT-BCT và QĐ 3352/QĐ-BCT; Phụ lục A cũ đã bãi bỏ, danh mục sơn áp dụng dẫn chiếu TT 33/2026/TT-BCT (danh-muc/33-2026-tt-bct.csv). Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-18'
+  boi: agy-mac@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Ban hành kèm theo Thông tu này Quy chuẩn kỹ thuật quốc gia về giới hạn hàm lượng chì trong sơn. Ký hiệu QCVN 08:2020/BCT. Điều 2.? Thông tư này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2022.
+      trang_pdf: 3
+    - dieu: 3
+      noi_dung: Điều 3. Tổ chức thực hiện 1. Cục trưởng Cục Hóa chất có trách nhiệm tô chức hướng dẫn và triển khai thực hiện Thông tư này. 2. Chánh Văn phòng Bộ; Cục trưởng Cục Hóa chất, Giám đốc Sở Công Thương các tỉnh, thành phô trực thuộc Trung ương; Thủ trưởng các cơ quan, tô chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này.
+      trang_pdf: 3
+    - dieu: 4
+      noi_dung: 'Diéu 4, Hiệu lực thi hành Thông tư này và Sửa đổi 01:2026 QCVN 01: 2017/BCT Quy chuẩn kỹ thuật quốc gia về mức giới hạn hàm lượng Formaldehyt và các Amin thơm chuyển hóa từ thuốc nhuộm Azo trong sản phẩm dệt may, Sửa đối 01:2026 QCVN 024A: 2020/BCT Quy chuẩn kỹ thuật quốc gia về hàm lượng thủy ngân trong đèn huỳnh quang, Sửa doi 01:2026 QCVN 08: 2020/BCT Quy chuân kỹ thuật quốc gia về giới hạn hàm lượng chì trong sơn có hiệu lực thi hành kế từ'
+      trang_pdf: 3
+    - dieu: 5
+      noi_dung: Điều 5. Tổ chức thực hiện 1. Cục trưởng Cục Hóa chất có trách nhiệm té chức hướng dan và triển khai thực hiện Thông tư này. 2. Cục trưởng Cục Hóa chất, Ủy ban nhân dân các tỉnh, thành phố, Thủ trưởng các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này.
+      trang_pdf: 3
+ghi_chu: 'Nạp từ radar #1191 (2026-12-17). Hợp nhất 37/2026/TT-BCT và 3352/QĐ-BCT (TT 51/2020/TT-BCT gốc chưa nạp); danh mục sơn nhóm 32.08–32.10 đã có trong danh-muc/33-2026-tt-bct.csv.'

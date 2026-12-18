@@ -1,0 +1,48 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 144/2026/VBHN-TT-BCT
+so_hieu_khac:
+  - 144/VBHN-BCT
+  - 144/2026/VBHN-BCT
+loai: VAN_BAN_HOP_NHAT
+ten: Ban hành Quy chuẩn kỹ thuật quốc gia về chất lượng tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp
+co_quan: BCT
+ngay_ban_hanh: '2026-12-15'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bct
+quan_he:
+  hop_nhat:
+    - so_hieu: 193/QĐ-BCT
+      tu_ngay: '2026-12-15'
+      pham_vi: Đính chính số quy chuẩn QCVN 04:2020/BCT thành QCVN 04A:2020/BCT (hiệu lực từ 21-01-2021)
+    - so_hieu: 36/2026/TT-BCT
+      tu_ngay: '2026-12-15'
+      pham_vi: Ban hành Sửa đổi 01:2026 QCVN 04A:2020/BCT (hiệu lực từ 01-07-2026)
+    - so_hieu: 3352/QĐ-BCT
+      tu_ngay: '2026-12-15'
+      pham_vi: Đính chính lỗi kỹ thuật Sửa đổi 01:2026 QCVN 04A:2020/BCT tại Mục III và Mục V (hiệu lực từ 11-12-2026)
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220705
+    truy_cap: '2026-12-18'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/144-vbhn-bct.signed.pdf
+    truy_cap: '2026-12-18'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/144-2026-vbhn-tt-bct.pdf
+  - raw/ocr/144-2026-vbhn-tt-bct.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF ký số bậc A trên datafiles.chinhphu.vn (144-vbhn-bct.signed.pdf, 30 trang, SHA-256 137acc4e920a3ad930dea7841ab5ad06482b368d836c4551adf5d263640b48ec, OCR tại raw/ocr/144-2026-vbhn-tt-bct.ocr.txt) và vanban.chinhphu.vn (docid=220705): ban hành ngày 15-12-2026 (ký số Bộ Công Thương 16-12-2026, VPCP 17-12-2026); hợp nhất Thông tư 47/2020/TT-BCT (QCVN 04A:2020/BCT về tiền chất thuốc nổ Natri nitrat, Natri clorat, Kali nitrat, Kali clorat, Kali perclorat) với QĐ 193/QĐ-BCT, TT 36/2026/TT-BCT và QĐ 3352/QĐ-BCT; danh mục hàng hóa thuộc diện quản lý dẫn chiếu TT 33/2026/TT-BCT. Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-18'
+  boi: agy-mac@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về chất lượng tiền chất thuốc nỗ sử dụng dé sản xuất vật liệu nỗ công nghiệp. Ký hiệu QCVN 04A:2020/BCT?.
+      trang_pdf: 3
+    - dieu: 2
+      noi_dung: Điều 2.3 Thông tư này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2022. và Luật số 78/2025/QH15; . ., Căn cứ Nghị định số 40/2025/NĐ-CP của Chính phi quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương được sửa đổi, bỗ sung bởi Nghị định số 109/2025/NĐ-CP và Nghị định số 193/2025/NĐ-CP;
+      trang_pdf: 3
+    - dieu: 3
+      noi_dung: Điều 3. Tổ chức thực hiện 1. Cục trưởng Cục Hóa chất có trách nhiệm tổ chức hướng dẫn và triển khai thực hiện Thông tư này. 2. Chánh Văn phòng Bộ; Cục trưởng Cục Hóa chất; Giám đốc Sở Công Thương các tỉnh, thành phố trực thuộc Trung ương; Thủ trưởng các cơ quan, tô chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này.
+      trang_pdf: 4
+ghi_chu: 'Nạp từ radar #1191 (2026-12-17). Hợp nhất 36/2026/TT-BCT và 3352/QĐ-BCT (cùng các văn bản gốc chưa nạp là 47/2020/TT-BCT, 193/QĐ-BCT).'
