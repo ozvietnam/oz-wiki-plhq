@@ -1,0 +1,55 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:437-2026-nd-cp",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "437/2026/NĐ-CP",
+  "nhanh": [
+    "hai-quan/thu-tuc",
+    "hai-quan/kiem-tra-giam-sat"
+  ],
+  "tom_tat_de_xuat": "Nghị định quy định về việc khai thác, kết nối và chia sẻ dữ liệu giữa Hệ thống ACTS với các cơ sở dữ liệu quốc gia và chuyên ngành. Đồng thời, văn bản hướng dẫn chi tiết quy trình sửa đổi, bổ sung thông tin tài khoản người dùng cá nhân trực tuyến và thủ tục hủy tài khoản người sử dụng thông qua Cục Hải quan.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen4:35b-a3b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt bám sát ba đoạn trích nguồn: (1) nội dung khai thác, kết nối, chia sẻ, tái sử dụng dữ liệu giữa Hệ thống ACTS với cơ sở dữ liệu quốc gia, chuyên ngành theo quy định pháp luật và điều ước quốc tế; (2) cập nhật, sửa đổi, bổ sung thông tin tài khoản người dùng cá nhân trực tuyến qua cổng thông tin điện tử hải quan/Hệ thống ACTS; (3) đề nghị hủy tài khoản gửi Cục Hải quan qua Cổng dịch vụ công",
+    "thoi_diem_tao": "2026-12-18T05:12:15.407Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "437/2026/NĐ-CP",
+      "id_dieu": "vb:437-2026-nd-cp:d:1",
+      "vi_tri": [
+        35,
+        322
+      ],
+      "trich_nguyen_van": "Việc khai thác, kết nối, chia sẻ, tái sử dụng dữ liệu có liên quan đến Nghị định này giữa Hệ thống ACTS, các cơ sở dữ liệu quốc gia, cơ sở dữ liệu chuyên ngành và các hệ thống thông tin có liên quan được thực hiện theo quy định của pháp luật và điều ước quốc tế mà Việt Nam là thành viên",
+      "van_tay": "b7b4295956af7c06be9a3771f9e90a22c1a58682f83004f0c5a0eaee6ff9254e",
+      "cho_phep_lich_su": true
+    },
+    {
+      "so_hieu": "437/2026/NĐ-CP",
+      "id_dieu": "vb:437-2026-nd-cp:d:2:k:2",
+      "vi_tri": [
+        66,
+        407
+      ],
+      "trich_nguyen_van": "Đối với các chỉ tiêu thông tin liên quan đến tài khoản người dùng cá nhân của doanh nghiệp trên Hệ thống ACTS (bao gồm họ tên, số điện thoại, địa chỉ, mã bưu điện, tên quốc gia, mật khẩu, địa chỉ thư điện tử): Người sử dụng đăng nhập vào cổng thông tin điện tử hải quan, thực hiện cập nhật thông tin sửa đổi, bổ sung thông qua Hệ thống ACTS.",
+      "van_tay": "5f0e24f8a986dca0e2c75e1dca0fda7799e3e3ae899923116982bbdadea380bc",
+      "cho_phep_lich_su": true
+    },
+    {
+      "so_hieu": "437/2026/NĐ-CP",
+      "id_dieu": "vb:437-2026-nd-cp:d:2:k:3",
+      "vi_tri": [
+        41,
+        305
+      ],
+      "trich_nguyen_van": "Người sử dụng gửi Đề nghị hủy tài khoản người sử dụng theo mẫu do Bộ Tài chính ban hành đến Cục Hải quan thông qua một trong các cách thức sau: qua Cổng dịch vụ công quốc gia, qua Hệ thống cung cấp dịch vụ công trực tuyến, gửi trực tiếp hoặc qua dịch vụ bưu chính.",
+      "van_tay": "eadba45b5d65c2ab828cfd4484331e38dac48b4e2a7199ad3165a4c7bd972d77",
+      "cho_phep_lich_su": true
+    }
+  ]
+}

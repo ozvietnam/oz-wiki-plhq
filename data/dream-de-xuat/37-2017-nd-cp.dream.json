@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:37-2017-nd-cp",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "37/2017/NĐ-CP",
+  "nhanh": [
+    "hai-quan/thu-tuc"
+  ],
+  "tom_tat_de_xuat": "Nghị định quy định điều kiện kinh doanh khai thác các loại hình cảng biển, bến cảng và khu neo đậu. Doanh nghiệp phải đảm bảo cơ sở vật chất, trang thiết bị theo quy chuẩn hoặc có hợp đồng thuê kho bãi tối thiểu 05 năm. Thủ tục cấp lại Giấy chứng nhận được Cục Hàng hải Việt Nam giải quyết trong vòng 05 ngày làm việc kể từ khi nhận đủ hồ sơ hợp lệ.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen4:35b-a3b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với các đoạn trích bậc A: (i) phạm vi điều chỉnh về điều kiện kinh doanh khai thác cảng biển, bến cảng, khu neo đậu phù hợp trích dẫn 1; (ii) điều kiện cơ sở vật chất, kho bãi, trang thiết bị theo quy chuẩn kỹ thuật quốc gia hoặc hợp đồng thuê kho bãi tối thiểu 05 năm phù hợp trích dẫn 2; (iii) thời hạn cấp lại Giấy chứng nhận là 05 ngày làm việc kể từ khi nhận đủ hồ sơ hợp lệ d",
+    "thoi_diem_tao": "2026-12-18T05:13:31.131Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "37/2017/NĐ-CP",
+      "id_dieu": "vb:37-2017-nd-cp:d:1",
+      "vi_tri": [
+        27,
+        231
+      ],
+      "trich_nguyen_van": "Nghị định này quy định về điều kiện kinh doanh khai thác cảng biển, bao gồm: Cảng biển, bến cảng, cầu cảng, bến phao, khu neo đậu, khu chuyển tải, cảng dầu khí ngoài khơi (sau đây gọi chung là cảng biển).",
+      "van_tay": "4bf6fe9e8bf4130809c09e8c6adb6e50349ed9a5a9ab215afd4fb71bc20f3cca"
+    },
+    {
+      "so_hieu": "37/2017/NĐ-CP",
+      "id_dieu": "vb:37-2017-nd-cp:d:7",
+      "vi_tri": [
+        55,
+        319
+      ],
+      "trich_nguyen_van": "Đảm bảo có đủ cơ sở vật chất, kho, bãi, trang thiết bị cần thiết phù hợp theo quy chuẩn kỹ thuật quốc gia đối với cảng biển; trường hợp cảng biển không có đủ kho, bãi, doanh nghiệp cảng phải có hợp đồng thuê kho, bãi với thời gian thuê kho, bãi tối thiểu là 05 năm",
+      "van_tay": "d1d4ead1d98251caeb62663ca7666b757cdc3c8820e90638ad6aff301ea748bd"
+    },
+    {
+      "so_hieu": "37/2017/NĐ-CP",
+      "id_dieu": "vb:37-2017-nd-cp:d:11",
+      "vi_tri": [
+        810,
+        1009
+      ],
+      "trich_nguyen_van": "Trong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ, Cục Hàng hải Việt Nam kiểm tra, cấp lại Giấy chứng nhận và gửi kết quả trực tiếp cho doanh nghiệp cảng hoặc gửi qua hệ thống bưu chính",
+      "van_tay": "a6130d3d5ed34926f515541845625c6d10992609b366948771dc0ecc6e90406b"
+    }
+  ]
+}

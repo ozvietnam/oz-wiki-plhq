@@ -1,0 +1,54 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:88-2026-tt-bxd",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "88/2026/TT-BXD",
+  "nhanh": [
+    "quan-ly-ngoai-thuong/giay-phep"
+  ],
+  "tom_tat_de_xuat": "Thông tư này ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng và có hiệu lực thi hành từ ngày 01 tháng 02 năm 2027. Trong trường hợp có vướng mắc về việc xác định hàng hóa thuộc Danh mục, thương nhân và các tổ chức liên quan gửi hồ sơ, tài liệu kỹ thuật về Bộ Xây dựng để xem xét, xử lý.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen4:35b-a3b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt bám sát ba đoạn trích nguyên văn: (i) ban hành Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng; (ii) hiệu lực thi hành từ 01/02/2027; (iii) cơ chế gửi hồ sơ, tài liệu kỹ thuật về Bộ Xây dựng khi vướng mắc xác định hàng hóa thuộc Danh mục. Không phát hiện nội dung hay số liệu bịa đặt, không suy diễn thêm nghĩa vụ pháp lý mới; không chứa từ ngữ thuộc phạ",
+    "thoi_diem_tao": "2026-12-18T05:10:03.747Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "88/2026/TT-BXD",
+      "id_dieu": "vb:88-2026-tt-bxd:d:1",
+      "vi_tri": [
+        8,
+        125
+      ],
+      "trich_nguyen_van": "Ban hành kèm theo Thông tư này Danh mục chi tiết hàng hóa lưỡng dụng thuộc lĩnh vực quản lý nhà nước của Bộ Xây dựng.",
+      "van_tay": "6dc1ca1c05883ec1d09b9d6762ad5a933bf7daaeefafebbf29db9930469a8313",
+      "cho_phep_lich_su": true
+    },
+    {
+      "so_hieu": "88/2026/TT-BXD",
+      "id_dieu": "vb:88-2026-tt-bxd:d:2",
+      "vi_tri": [
+        29,
+        92
+      ],
+      "trich_nguyen_van": "Thông tư này có hiệu lực thi hành từ ngày 01 tháng 02 năm 2027.",
+      "van_tay": "76574d53ecc2fba852e15bc3688bf525ccd3b02d5ba2690ec695740359bd32a1",
+      "cho_phep_lich_su": true
+    },
+    {
+      "so_hieu": "88/2026/TT-BXD",
+      "id_dieu": "vb:88-2026-tt-bxd:d:2",
+      "vi_tri": [
+        96,
+        335
+      ],
+      "trich_nguyen_van": "Trong quá trình thực hiện Thông tư này, nếu phát sinh vướng mắc trong việc xác định hàng hóa thuộc Danh mục, thương nhân, cơ quan, tổ chức có liên quan gửi hồ sơ, tài liệu kỹ thuật liên quan về Bộ Xây dựng để xem xét, xử lý theo thẩm quyền",
+      "van_tay": "3c2353e613bb2d5534c7c4016e83ebf9eedc20dc58db437bec1326d508d847d7",
+      "cho_phep_lich_su": true
+    }
+  ]
+}

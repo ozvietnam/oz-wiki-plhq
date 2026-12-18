@@ -1,0 +1,55 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:439-2026-nd-cp",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "439/2026/NĐ-CP",
+  "nhanh": [
+    "hai-quan/kiem-tra-giam-sat",
+    "hai-quan/thu-tuc"
+  ],
+  "tom_tat_de_xuat": "Nghị định quy định về điều kiện và thủ tục thành lập, vận hành các loại kho, bãi, địa điểm tập kết, kiểm tra, giám sát hàng hóa xuất nhập khẩu như kho ngoại quan và CFS. Đối tượng áp dụng bao gồm các doanh nghiệp kinh doanh kho bãi, cơ quan hải quan và các tổ chức, cá nhân liên quan. Quy trình thành lập yêu cầu doanh nghiệp nộp đơn đề nghị kèm sơ đồ kho bãi cho Hải quan khu vực.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen4:35b-a3b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với các đoạn trích bậc A: (1) phạm vi điều chỉnh về điều kiện, thủ tục thành lập/vận hành kho, bãi, địa điểm tập kết - kiểm tra, giám sát hàng XNK được mô tả đúng, nêu chính xác hai loại hình được trích dẫn là kho (bãi) ngoại quan và địa điểm thu gom hàng lẻ (CFS); (2) đối tượng áp dụng liệt kê đúng ba nhóm theo đoạn trích 2; (3) thủ tục thành lập (nộp đơn đề nghị theo mẫu phụ l",
+    "thoi_diem_tao": "2026-12-18T05:09:17.405Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "439/2026/NĐ-CP",
+      "id_dieu": "vb:439-2026-nd-cp:d:1",
+      "vi_tri": [
+        30,
+        348
+      ],
+      "trich_nguyen_van": "Nghị định này quy định về điều kiện, thủ tục thành lập, thu hẹp, mở rộng, tạm dừng, chấm dứt hoạt động kho, bãi, địa điểm tập kết, kiểm tra, giám sát hàng hóa xuất khẩu, nhập khẩu, bao gồm: a) Kho, bãi ngoại quan; b) Địa điểm thu gom hàng lẻ (CFS); c) Địa điểm tập kết, kiểm tra, giám sát hàng hóa xuất khẩu, nhập khâu",
+      "van_tay": "22df342d89504ff4e86ec33ce0a134da72fa3dc1f3ea4e9d90df2cf792fd0bd5",
+      "cho_phep_lich_su": true
+    },
+    {
+      "so_hieu": "439/2026/NĐ-CP",
+      "id_dieu": "vb:439-2026-nd-cp:d:2",
+      "vi_tri": [
+        8,
+        215
+      ],
+      "trich_nguyen_van": "Đối tượng áp dụng 1. Doanh nghiệp kinh doanh kho, bãi, địa điểm; doanh nghiệp thực hiện các dịch vụ tại kho, bãi, địa điểm. 2. Cơ quan hải quan, công chức hải quan. 3. Các tô chức, cá nhân khác có liên quan.",
+      "van_tay": "5a222b5ec56e53f0a83bf6e3e2381356ca800e22358da20adcb8c5a2af55ae87",
+      "cho_phep_lich_su": true
+    },
+    {
+      "so_hieu": "439/2026/NĐ-CP",
+      "id_dieu": "vb:439-2026-nd-cp:d:5:k:1",
+      "vi_tri": [
+        179,
+        317
+      ],
+      "trich_nguyen_van": "Doanh nghiệp nộp Đơn đề nghị thành lập theo mẫu tại Phụ lục ban hành kèm Nghị định này, kèm sơ đồ kho, bãi, địa điểm cho Hải quan khu vực.",
+      "van_tay": "bb5506cd6bb0364ee8301abfc06eb336a73c4677523b7bd90148755f9b0cc65e",
+      "cho_phep_lich_su": true
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:17-2012-nd-cp",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "17/2012/NĐ-CP",
+  "nhanh": [
+    "bo-may"
+  ],
+  "tom_tat_de_xuat": "Nghị định này quy định chi tiết về tổ chức nghề nghiệp, doanh nghiệp kiểm toán và hoạt động cung cấp dịch vụ kiểm toán qua biên giới. Theo đó, doanh nghiệp kiểm toán nước ngoài muốn đăng ký cung cấp dịch vụ qua biên giới tại Việt Nam phải đáp ứng các điều kiện về pháp lý tại nước sở tại và các yêu cầu về quản lý hành nghề.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen4:35b-a3b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với đoạn trích: (i) Điều 1 nêu phạm vi điều chỉnh gồm tổ chức nghề nghiệp về kiểm toán, doanh nghiệp kiểm toán, cung cấp dịch vụ kiểm toán qua biên giới, đơn vị được kiểm toán, báo cáo kiểm toán và lưu trữ/tiêu hủy hồ sơ — phần 'tóm tắt đề xuất' chỉ liệt kê một số nội dung tiêu biểu nhưng không mâu thuẫn hay thêm nội dung ngoài văn bản; (ii) ý về điều kiện đối với doanh nghiệp k",
+    "thoi_diem_tao": "2026-12-18T05:12:53.680Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "17/2012/NĐ-CP",
+      "id_dieu": "vb:17-2012-nd-cp:d:1",
+      "vi_tri": [
+        0,
+        312
+      ],
+      "trich_nguyen_van": "Điều 1. Phạm vi điều chỉnh Nghị định này quy định chi tiết và hướng dẫn thi hành một số điều của Luật Kiểm toán độc lập về Tổ chức nghề nghiệp về kiểm toán; doanh nghiệp kiểm toán; cung cấp dịch vụ kiểm toán qua biên giới; đơn vị được kiểm toán; báo cáo kiểm toán và lưu trữ, sử dụng và tiêu hủy hồ sơ kiểm toán.",
+      "van_tay": "d9cc461ff5875c72e0e40eb41c8ff3f5b44aabb28cd954c08072cb3d711ca360"
+    },
+    {
+      "so_hieu": "17/2012/NĐ-CP",
+      "id_dieu": "vb:17-2012-nd-cp:d:11:k:1",
+      "vi_tri": [
+        60,
+        320
+      ],
+      "trich_nguyen_van": "1. Doanh nghiệp kiểm toán nước ngoài có đủ các điều kiện sau đây được đăng ký cung cấp dịch vụ kiểm toán qua biên giới: a) Được phép cung cấp dịch vụ kiểm toán độc lập theo quy định của pháp luật của nước nơi doanh nghiệp kiểm toán nước ngoài đặt trụ sở chính;",
+      "van_tay": "a6956765c92b98283b06904e14bfcfb5b7a6975cc978a13485791789d3304874"
+    }
+  ]
+}

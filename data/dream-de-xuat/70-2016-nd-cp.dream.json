@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:70-2016-nd-cp",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "70/2016/NĐ-CP",
+  "nhanh": [
+    "hai-quan/thu-tuc"
+  ],
+  "tom_tat_de_xuat": "Nghị định này quy định về điều kiện cung cấp các dịch vụ bảo đảm an toàn hàng hải, áp dụng đối với tổ chức và cá nhân Việt Nam cũng như nước ngoài liên quan. Văn bản cũng quy định chi tiết về thành phần hồ sơ đề nghị giao tuyến dẫn tàu, bao gồm văn bản đề nghị, danh sách hoa tiêu và bản kê khai phương tiện đưa đón hoa tiêu.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen4:35b-a3b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với các đoạn trích bậc A: (i) phạm vi điều chỉnh về điều kiện cung cấp dịch vụ bảo đảm an toàn hàng hải phù hợp trích dẫn 1; (ii) đối tượng áp dụng gồm tổ chức, cá nhân Việt Nam và nước ngoài liên quan phù hợp trích dẫn 2; (iii) thành phần hồ sơ đề nghị giao tuyến dẫn tàu (văn bản đề nghị theo Mẫu số 01, danh sách hoa tiêu kèm Giấy chứng nhận khả năng chuyên môn/vùng hoạt động, ",
+    "thoi_diem_tao": "2026-12-18T05:14:24.146Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "70/2016/NĐ-CP",
+      "id_dieu": "vb:70-2016-nd-cp:d:1",
+      "vi_tri": [
+        30,
+        585
+      ],
+      "trich_nguyen_van": "Nghị định này quy định về điều kiện cung cấp dịch vụ bảo đảm an toàn hàng hải, bao gồm: a) Thiết lập, vận hành, duy trì, bảo trì báo hiệu hàng hải, luồng hàng hải và tuyến hàng hải; b) Thông báo hàng hải; c) Khảo sát phục vụ Thông báo hàng hải; d) Điều tiết bảo đảm an toàn hàng hải; đ) Khảo sát, xây dựng và phát hành hải đồ vùng nước cảng biển, luồng hàng hải và tuyến hàng hải; xây dựng và phát hành tài liệu, ấn phẩm an toàn hàng hải; e) Thông tin điện tử hàng hải; g) Hoa tiêu hàng hải; h) Thanh thải chướng ngại vật; i) Nhập khẩu pháo hiệu hàng hải.",
+      "van_tay": "1b91c8d2fb8f6ac00f1717f48edc1d6b0e548fa0873a8b847146dccc00e8c88c"
+    },
+    {
+      "so_hieu": "70/2016/NĐ-CP",
+      "id_dieu": "vb:70-2016-nd-cp:d:2",
+      "vi_tri": [
+        26,
+        173
+      ],
+      "trich_nguyen_van": "Nghị định này áp dụng đối với tổ chức, cá nhân Việt Nam và tổ chức, cá nhân nước ngoài liên quan đến dịch vụ bảo đảm an toàn hàng hải tại Việt Nam.",
+      "van_tay": "b876cc390c1a95b302006312171c67feda6ebcdccf040dbdf51bb0ba7a0b0f2c"
+    },
+    {
+      "so_hieu": "70/2016/NĐ-CP",
+      "id_dieu": "vb:70-2016-nd-cp:d:19",
+      "vi_tri": [
+        39,
+        446
+      ],
+      "trich_nguyen_van": "Hồ sơ đề nghị giao tuyến dẫn tàu bao gồm: a) Văn bản đề nghị theo Mẫu số 01 quy định tại Phụ lục ban hành kèm theo Nghị định này; b) Danh sách hoa tiêu kèm theo bản sao Giấy chứng nhận khả năng chuyên môn hoa tiêu hàng hải và bản sao Giấy chứng nhận vùng hoạt động hoa tiêu hàng hải của từng hoa tiêu; c) Bản kê khai phương tiện đưa, đón hoa tiêu kèm theo bản sao Giấy chứng nhận đăng ký của phương tiện đó.",
+      "van_tay": "1e546d62ca099ae3be0932ec590aa8b7cb70ef15e75981efa736aa13563a3d71"
+    }
+  ]
+}

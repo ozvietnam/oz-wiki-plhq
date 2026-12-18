@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:29-2017-nd-cp",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "29/2017/NĐ-CP",
+  "nhanh": [
+    "hai-quan/thu-tuc"
+  ],
+  "tom_tat_de_xuat": "Nghị định quy định về điều kiện đối với các cơ sở đào tạo, huấn luyện và tổ chức tuyển dụng, cung ứng thuyền viên hàng hải tại Việt Nam. Nội dung tập trung vào việc cấp Giấy chứng nhận đủ điều kiện tổ chức hoạt động đào tạo, huấn luyện và cấp Giấy xác nhận phù hợp về tuyển dụng, cung ứng thuyền viên hàng hải.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen4:35b-a3b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với các đoạn trích bậc A: phản ánh đúng phạm vi điều chỉnh (điều kiện cơ sở đào tạo, huấn luyện và tổ chức tuyển dụng, cung ứng thuyền viên hàng hải) và đúng hai nội dung cốt lõi được nêu trong Điều 1 (cấp Giấy chứng nhận cơ sở đủ điều kiện tổ chức hoạt động đào tạo, huấn luyện; cấp Giấy xác nhận phù hợp về tuyển dụng, cung ứng thuyền viên hàng hải). Không có chi tiết, số liệu h",
+    "thoi_diem_tao": "2026-12-18T05:13:48.050Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "29/2017/NĐ-CP",
+      "id_dieu": "vb:29-2017-nd-cp:d:1",
+      "vi_tri": [
+        27,
+        365
+      ],
+      "trich_nguyen_van": "Nghị định này quy định về điều kiện cơ sở đào tạo, huấn luyện và tổ chức tuyển dụng, cung ứng thuyền viên hàng hải, bao gồm: Điều kiện của cơ sở đào tạo, huấn luyện, cấp Giấy chứng nhận cơ sở đủ điều kiện tổ chức hoạt động đào tạo, huấn luyện thuyền viên hàng hải và cấp Giấy xác nhận phù hợp về tuyển dụng, cung ứng thuyền viên hàng hải.",
+      "van_tay": "157457043492d85d6b401ab0a18ab7c31cdbc2abe718222af82f6e859568a0d1"
+    },
+    {
+      "so_hieu": "29/2017/NĐ-CP",
+      "id_dieu": "vb:29-2017-nd-cp:d:2",
+      "vi_tri": [
+        26,
+        274
+      ],
+      "trich_nguyen_van": "Nghị định này áp dụng đối với các cơ sở đào tạo, huấn luyện thuyền viên hàng hải; tổ chức tuyển dụng, cung ứng thuyền viên hàng hải và các tổ chức, cá nhân liên quan đến đào tạo, huấn luyện, tuyển dụng và cung ứng thuyền viên hàng hải tại Việt Nam.",
+      "van_tay": "fd93fca2de38dbf3dd1b469b87f28565175e4e60d610bae44cc78daba16d3174"
+    }
+  ]
+}

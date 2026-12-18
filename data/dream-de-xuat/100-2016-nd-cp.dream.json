@@ -1,0 +1,53 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:100-2016-nd-cp",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "100/2016/NĐ-CP",
+  "nhanh": [
+    "thue/luat-thue",
+    "thue/thue-noi-dia-khau-nk",
+    "thue/thue-noi-dia-khau-nk/thue-ttdb"
+  ],
+  "tom_tat_de_xuat": "Văn bản quy định chi tiết về đối tượng không chịu thuế giá trị gia tăng, bao gồm định nghĩa về sản phẩm sơ chế thông thường và các điều kiện hoàn thuế giá trị gia tăng đối với dự án đầu tư. Nghị định có hiệu lực thi hành chủ yếu từ ngày 01 tháng 7 năm 2016.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen4:35b-a3b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt bám sát các đoạn trích nguyên văn: (i) nội dung về đối tượng không chịu thuế GTTT và định nghĩa 'sơ chế thông thường' (làm sạch, phơi, sấy khô, bóc vỏ, tách hạt, cắt, ướp muối, bảo quản lạnh...) phù hợp trích dẫn 1; (ii) điều kiện hoàn thuế GTGT cho cơ sở kinh doanh mới thành lập từ dự án đầu tư đang trong giai đoạn đầu tư phù hợp trích dẫn 2; (iii) mốc hiệu lực 'chủ yếu từ 01/7/2016' là c",
+    "thoi_diem_tao": "2026-12-18T05:10:41.119Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "100/2016/NĐ-CP",
+      "id_dieu": "vb:100-2016-nd-cp:d:1:k:1",
+      "vi_tri": [
+        706,
+        1102
+      ],
+      "trich_nguyen_van": "Đối với các sản phẩm quy định tại khoản 1 Điều 5 Luật thuế giá trị gia tăng đã được sửa đổi, bổ sung tại khoản 1 Điều 1 Luật sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng, Luật thuế tiêu thụ đặc biệt và Luật quản lý thuế qua sơ chế thông thường là sản phẩm mới được làm sạch, phơi, sấy khô, bóc vỏ, tách hạt, cắt, ướp muối, bảo quản lạnh và các hình thức bảo quản thông thường khác.",
+      "van_tay": "d4fa80d9844d92f4ca2c0e8d8776b15d5dec82650cf3a93de8cc8c944f0bffda"
+    },
+    {
+      "so_hieu": "100/2016/NĐ-CP",
+      "id_dieu": "vb:100-2016-nd-cp:d:1:k:6",
+      "vi_tri": [
+        428,
+        793
+      ],
+      "trich_nguyen_van": "Cơ sở kinh doanh mới thành lập từ dự án đầu tư đã đăng ký kinh doanh, đăng ký nộp thuế giá trị gia tăng theo phương pháp khấu trừ, hoặc dự án tìm kiếm thăm dò và phát triển mỏ dầu khí đang trong giai đoạn đầu tư, chưa đi vào hoạt động, nếu thời gian đầu tư từ 01 năm trở lên thì được hoàn thuế giá trị gia tăng của hàng hóa, dịch vụ sử dụng cho đầu tư theo từng năm",
+      "van_tay": "9cd0e1169f06dc29c0518642e1a788b2a2ab193f491b349f43f609fb7ee17b71"
+    },
+    {
+      "so_hieu": "100/2016/NĐ-CP",
+      "id_dieu": "vb:100-2016-nd-cp:d:5",
+      "vi_tri": [
+        44,
+        228
+      ],
+      "trich_nguyen_van": "Nghị định này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2016, trừ quy định tại khoản 2 Điều này. 2. Khoản 2 Điều 3 của Nghị định này có hiệu lực thi hành từ ngày 01 tháng 9 năm 2016.",
+      "van_tay": "c9a5cdc7e67af2aa6a5aa4705f7eb9e1b837fecb12be705be54917607b874822"
+    }
+  ]
+}

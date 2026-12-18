@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:05-2017-nd-cp",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "05/2017/NĐ-CP",
+  "nhanh": [
+    "hai-quan/thu-tuc"
+  ],
+  "tom_tat_de_xuat": "Nghị định quy định về việc xử lý các tài sản chìm đắm bao gồm tàu thuyền, hàng hóa hoặc vật thể khác tại các tuyến đường thủy nội địa, vùng nước cảng biển và vùng biển Việt Nam. Hoạt động xử lý bao gồm các bước từ tiếp nhận thông tin, xác định vị trí, trục vớt cho đến chuyển giao, bảo quản, bán hoặc tiêu hủy tài sản.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen4:35b-a3b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với các đoạn trích bậc A: nêu đúng phạm vi điều chỉnh (Điều 1: xử lý tài sản chìm đắm trên tuyến đường thủy nội địa, vùng nước cảng biển và vùng biển Việt Nam), đúng phạm vi tài sản chìm đắm (tàu thuyền, hàng hóa hoặc vật thể khác) và đúng chuỗi hoạt động xử lý được liệt kê tại khoản 3 (tiếp nhận thông tin, xác định vị trí, thông báo/xác định chủ sở hữu, trục vớt, chuyển giao, b",
+    "thoi_diem_tao": "2026-12-18T05:14:06.304Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "05/2017/NĐ-CP",
+      "id_dieu": "vb:05-2017-nd-cp:d:1",
+      "vi_tri": [
+        0,
+        149
+      ],
+      "trich_nguyen_van": "Điều 1. Phạm vi điều chỉnh Nghị định này quy định về xử lý tài sản chìm đắm trên tuyến đường thủy nội địa, vùng nước cảng biển và vùng biển Việt Nam.",
+      "van_tay": "4a004932a5454015c75af3b9f3c97ff16118a85a9493259e351afd808845a57c"
+    },
+    {
+      "so_hieu": "05/2017/NĐ-CP",
+      "id_dieu": "vb:05-2017-nd-cp:d:3",
+      "vi_tri": [
+        86,
+        294
+      ],
+      "trich_nguyen_van": "1. Tài sản chìm đắm bao gồm: Tàu thuyền, hàng hóa hoặc các vật thể khác chìm đắm hoặc trôi nổi trên các tuyến đường thủy nội địa, vùng nước cảng biển, vùng biển Việt Nam hoặc bị trôi dạt vào bờ biển Việt Nam.",
+      "van_tay": "2da3a34eaca224201827524c0b83490fc13a480ec1230d6c97379926bfbd8d89"
+    },
+    {
+      "so_hieu": "05/2017/NĐ-CP",
+      "id_dieu": "vb:05-2017-nd-cp:d:3",
+      "vi_tri": [
+        535,
+        754
+      ],
+      "trich_nguyen_van": "3. Xử lý tài sản chìm đắm bao gồm các hoạt động: Tiếp nhận thông tin, xác định vị trí tài sản chìm đắm, thông báo, xác định chủ sở hữu tài sản, trục vớt, chuyển giao, tiếp nhận, bảo quản, bán, tiêu hủy tài sản chìm đắm.",
+      "van_tay": "886d0afd081782e504621450c5b2eff2397a45db0fa1724e185df2cc738a67e6"
+    }
+  ]
+}
