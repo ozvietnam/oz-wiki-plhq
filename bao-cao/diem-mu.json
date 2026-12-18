@@ -1,7 +1,34 @@
 {
   "ngay": "2026-12-18",
-  "tong": 3096,
+  "tong": 3099,
   "diem": [
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 22/2023/TT-BNNPTNT",
+      "muc_tieu": "22/2023/TT-BNNPTNT",
+      "viec": "Tạo registry/van-ban/ cho 22/2023/TT-BNNPTNT (được nhắc bởi 125/2026/VBHN-TT-BNNMT (hop_nhat)). Dùng: node tools/them-van-ban.mjs \"22/2023/TT-BNNPTNT\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 63/2026/TT-BNNMT",
+      "muc_tieu": "63/2026/TT-BNNMT",
+      "viec": "Tạo registry/van-ban/ cho 63/2026/TT-BNNMT (được nhắc bởi 125/2026/VBHN-TT-BNNMT (hop_nhat)). Dùng: node tools/them-van-ban.mjs \"63/2026/TT-BNNMT\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VAN_BAN",
+      "muc": "Cao",
+      "tieuDe": "Chưa có trong sổ: 193/QĐ-BCT",
+      "muc_tieu": "193/QĐ-BCT",
+      "viec": "Tạo registry/van-ban/ cho 193/QĐ-BCT (được nhắc bởi 144/2026/VBHN-TT-BCT (hop_nhat)). Dùng: node tools/them-van-ban.mjs \"193/QĐ-BCT\"",
+      "luong": "he-thong-hoa",
+      "trongSo": 0
+    },
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
       "muc": "Thấp",

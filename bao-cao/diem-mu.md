@@ -1,12 +1,13 @@
 # Báo cáo điểm mù — 2026-12-18
 
-Tổng 3096 điểm: **11 cao**, 20 vừa, 3065 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3099 điểm: **14 cao**, 20 vừa, 3065 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
 | Nhóm | Mức | Số điểm | Luồng việc |
 |---|---|---|---|
 | Sắp hết hiệu lực (≤60 ngày) | Cao | 11 | `hieu-luc` |
+| Được nhắc nhưng chưa có trong sổ | Cao | 3 | `he-thong-hoa` |
 | Sắp có hiệu lực (≤60 ngày) | Vừa | 16 | `doc-hieu` |
 | Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A | Vừa | 2 | `truy-vet-nguon` |
 | Văn bản nền tảng (có toàn văn) chưa có trang wiki/sources/ | Vừa | 1 | `doc-hieu` |
@@ -34,6 +35,12 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **43/2026/NQ-CP hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 43/2026/NQ-CP.
 - [ ] **51/2019/NĐ-CP hết hiệu lực ngày 2027-01-05** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 51/2019/NĐ-CP.
 - [ ] **72/2026/NĐ-CP hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 72/2026/NĐ-CP.
+
+## Được nhắc nhưng chưa có trong sổ (3)
+
+- [ ] **Chưa có trong sổ: 22/2023/TT-BNNPTNT** — Tạo registry/van-ban/ cho 22/2023/TT-BNNPTNT (được nhắc bởi 125/2026/VBHN-TT-BNNMT (hop_nhat)). Dùng: node tools/them-van-ban.mjs "22/2023/TT-BNNPTNT"
+- [ ] **Chưa có trong sổ: 63/2026/TT-BNNMT** — Tạo registry/van-ban/ cho 63/2026/TT-BNNMT (được nhắc bởi 125/2026/VBHN-TT-BNNMT (hop_nhat)). Dùng: node tools/them-van-ban.mjs "63/2026/TT-BNNMT"
+- [ ] **Chưa có trong sổ: 193/QĐ-BCT** — Tạo registry/van-ban/ cho 193/QĐ-BCT (được nhắc bởi 144/2026/VBHN-TT-BCT (hop_nhat)). Dùng: node tools/them-van-ban.mjs "193/QĐ-BCT"
 
 ## Sắp có hiệu lực (≤60 ngày) (16)
 

@@ -1,6 +1,6 @@
 # Cây văn bản pháp luật XNK — 2026-12-18
 
-3575 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3579 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -33,8 +33,9 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 
 ### Thủ tục hải quan, khai báo, hồ sơ `hai-quan/thu-tuc`
 
-129 văn bản, 97 chưa hết hiệu lực.
+130 văn bản, 98 chưa hết hiệu lực.
 
+- 🟢 [49/2026/NQ-CP](../registry/van-ban/49-2026-nq-cp.yaml) — Về tháo gỡ khó khăn, vướng mắc về cửa khẩu đối với hàng hóa phục vụ các dự án đầu tư và hàng hóa là sản phẩm đầu ra của các dự án đầu tư của nhà đầu tư Việt Nam tại Lào _(hết hiệu lực 2031-12-16)_
 - 🔵 [439/2026/NĐ-CP](../registry/van-ban/439-2026-nd-cp.yaml) — Quy định việc thành lập và hoạt động kho, bãi, địa điểm tập kết, kiểm tra, giám sát hàng hóa xuất khẩu, nhập khẩu
 - 🔵 [176/2026/TT-BTC](../registry/van-ban/176-2026-tt-btc.yaml) — Ban hành các chỉ tiêu thông tin để thực hiện thủ tục hải quan theo quy định tại Nghị định số 417/2026/NĐ-CP ngày 20 tháng 11 năm 2026 của Chính phủ quy định về quản lý hải quan đối với hàng hóa xuất khẩu, nhập khẩu qua nền tảng thương mại điện tử
 - ❔ [2378/QLVH](../registry/van-ban/2378-qlvh-2026.yaml) — Về việc hướng dẫn doanh nghiệp tra cứu tình trạng làm sạch dữ liệu hải quan trên hệ thống VNACCS
@@ -167,8 +168,9 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 
 ### Kiểm tra, giám sát, kiểm soát hải quan `hai-quan/kiem-tra-giam-sat`
 
-83 văn bản, 67 chưa hết hiệu lực.
+84 văn bản, 68 chưa hết hiệu lực.
 
+- 🟢 [49/2026/NQ-CP](../registry/van-ban/49-2026-nq-cp.yaml) — Về tháo gỡ khó khăn, vướng mắc về cửa khẩu đối với hàng hóa phục vụ các dự án đầu tư và hàng hóa là sản phẩm đầu ra của các dự án đầu tư của nhà đầu tư Việt Nam tại Lào _(hết hiệu lực 2031-12-16)_
 - 🔵 [439/2026/NĐ-CP](../registry/van-ban/439-2026-nd-cp.yaml) — Quy định việc thành lập và hoạt động kho, bãi, địa điểm tập kết, kiểm tra, giám sát hàng hóa xuất khẩu, nhập khẩu
 - ❔ [25275/CHQ-GSQL](../registry/van-ban/25275-chq-gsql-2026.yaml) — Về việc vướng mắc thủ tục cấp Giấy chứng nhận xuất xứ hàng hóa (C/O) đối với hàng gửi kho ngoại quan
 - ❔ [25181/CHQ-GSQL](../registry/van-ban/25181-chq-gsql-2026.yaml) — Về thủ tục hải quan đối với hàng hóa vận chuyển chịu sự giám sát hải quan (khai 01 tờ khai vận chuyển độc lập cho toàn bộ chặng có thay đổi phương thức vận chuyển, phương tiện vận tải tại cảng trung chuyển)
@@ -3538,8 +3540,9 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 
 ### Mua bán, trao đổi qua biên giới, cửa khẩu phụ, lối mở `quan-ly-ngoai-thuong/bien-gioi`
 
-6 văn bản, 6 chưa hết hiệu lực.
+7 văn bản, 7 chưa hết hiệu lực.
 
+- 🟢 [49/2026/NQ-CP](../registry/van-ban/49-2026-nq-cp.yaml) — Về tháo gỡ khó khăn, vướng mắc về cửa khẩu đối với hàng hóa phục vụ các dự án đầu tư và hàng hóa là sản phẩm đầu ra của các dự án đầu tư của nhà đầu tư Việt Nam tại Lào _(hết hiệu lực 2031-12-16)_
 - 🟢 [33/2025/TT-BCT](../registry/van-ban/33-2025-tt-bct.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 01/2018/TT-BCT ngày 27/02/2018 của Bộ trưởng Bộ Công Thương quy định chi tiết hàng hóa mua bán, trao đổi qua cửa khẩu phụ, lối mở biên giới của thương nhân
 - 🟢 [34/2025/TT-BCT](../registry/van-ban/34-2025-tt-bct.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 02/2018/TT-BCT ngày 27/02/2018 của Bộ trưởng Bộ Công Thương quy định chi tiết Danh mục hàng hóa mua bán, trao đổi của cư dân biên giới
 - 🟢 [122/2024/NĐ-CP](../registry/van-ban/122-2024-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 14/2018/NĐ-CP ngày 23 tháng 01 năm 2018 của Chính phủ quy định chi tiết về hoạt động thương mại biên giới
@@ -3687,8 +3690,10 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Danh mục thuộc Bộ Công Thương `kiem-tra-chuyen-nganh/bct`
 
-94 văn bản, 70 chưa hết hiệu lực.
+96 văn bản, 72 chưa hết hiệu lực.
 
+- 🟢 [144/2026/VBHN-TT-BCT](../registry/van-ban/144-2026-vbhn-tt-bct.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về chất lượng tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp
+- 🟢 [145/2026/VBHN-TT-BCT](../registry/van-ban/145-2026-vbhn-tt-bct.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về giới hạn hàm lượng chì trong sơn
 - 🟢 [143/VBHN-TT-BCT](../registry/van-ban/143-vbhn-tt-bct-2026.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về mức rủi ro chấp nhận được trong đánh giá định lượng rủi ro cho các hoạt động dầu khí, xăng dầu, hóa chất và nhiệt điện
 - 🟢 [142/2026/VBHN-TT-BCT](../registry/van-ban/142-2026-vbhn-tt-bct.yaml) — Thông tư quy định về quản lý chất lượng sản phẩm, hàng hóa thuộc trách nhiệm quản lý nhà nước của Bộ Công Thương
 - 🟢 [3324/QĐ-BCT](../registry/van-ban/3324-qd-bct-2026.yaml) — Đính chính Thông tư số 34/2026/TT-BCT ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Công Thương quy định về quản lý chất lượng sản phẩm, hàng hóa thuộc trách nhiệm quản lý nhà nước của Bộ Công Thương
@@ -3864,8 +3869,9 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Danh mục thuộc Bộ Nông nghiệp và Môi trường `kiem-tra-chuyen-nganh/bnnmt`
 
-82 văn bản, 58 chưa hết hiệu lực.
+83 văn bản, 59 chưa hết hiệu lực.
 
+- 🟢 [125/2026/VBHN-TT-BNNMT](../registry/van-ban/125-2026-vbhn-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về keo dán gỗ
 - 🟢 [124/2026/VBHN-TT-BNNMT](../registry/van-ban/124-2026-vbhn-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật Quốc gia về Kiểm dịch và Bảo vệ thực vật
 - 🟢 [123/2026/VBHN-TT-BNNMT](../registry/van-ban/123-2026-vbhn-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về bảo vệ và kiểm dịch thực vật
 - 🔵 [74/2026/TT-BNNMT](../registry/van-ban/74-2026-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về giám sát một số thông số chất lượng không khí bằng công nghệ viễn thám

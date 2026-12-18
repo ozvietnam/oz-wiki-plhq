@@ -357,6 +357,9 @@ flowchart LR
   n_120_2024_N__CP["120/2024/NĐ-CP<br/>còn hiệu lực"]
   n_123_2026_VBHN_TT_BNNMT["123/2026/VBHN-TT-BNNMT<br/>còn hiệu lực"]
   n_124_2026_VBHN_TT_BNNMT["124/2026/VBHN-TT-BNNMT<br/>còn hiệu lực"]
+  n_125_2026_VBHN_TT_BNNMT["125/2026/VBHN-TT-BNNMT<br/>còn hiệu lực"]
+  n_22_2023_TT_BNNPTNT["22/2023/TT-BNNPTNT<br/>chưa có trong sổ"]
+  n_63_2026_TT_BNNMT["63/2026/TT-BNNMT<br/>chưa có trong sổ"]
   n_127_2026_VBHN_N__BXD["127/2026/VBHN-NĐ-BXD<br/>còn hiệu lực"]
   n_60_2023_N__CP["60/2023/NĐ-CP<br/>còn hiệu lực"]
   n_129_2024_N__CP["129/2024/NĐ-CP<br/>còn hiệu lực"]
@@ -374,6 +377,12 @@ flowchart LR
   n_68_2026_TT_BCT["68/2026/TT-BCT<br/>còn hiệu lực"]
   n_142_2026_VBHN_TT_BCT["142/2026/VBHN-TT-BCT<br/>còn hiệu lực"]
   n_36_2019_TT_BCT["36/2019/TT-BCT<br/>hết hiệu lực"]
+  n_144_2026_VBHN_TT_BCT["144/2026/VBHN-TT-BCT<br/>còn hiệu lực"]
+  n_193_Q__BCT["193/QĐ-BCT<br/>chưa có trong sổ"]
+  n_36_2026_TT_BCT["36/2026/TT-BCT<br/>còn hiệu lực"]
+  n_3352_Q__BCT["3352/QĐ-BCT<br/>còn hiệu lực"]
+  n_145_2026_VBHN_TT_BCT["145/2026/VBHN-TT-BCT<br/>còn hiệu lực"]
+  n_37_2026_TT_BCT["37/2026/TT-BCT<br/>còn hiệu lực"]
   n_146_2025_QH15["146/2025/QH15<br/>còn hiệu lực"]
   n_72_2020_QH14["72/2020/QH14<br/>hết hiệu lực một phần"]
   n_41_2013_QH13["41/2013/QH13<br/>hết hiệu lực một phần"]
@@ -448,9 +457,6 @@ flowchart LR
   n_12_2025_TT_BYT["12/2025/TT-BYT<br/>hết hiệu lực"]
   n_33_2026_TT_BCT["33/2026/TT-BCT<br/>còn hiệu lực"]
   n_41_2023_TT_BCT["41/2023/TT-BCT<br/>hết hiệu lực"]
-  n_3352_Q__BCT["3352/QĐ-BCT<br/>còn hiệu lực"]
-  n_36_2026_TT_BCT["36/2026/TT-BCT<br/>còn hiệu lực"]
-  n_37_2026_TT_BCT["37/2026/TT-BCT<br/>còn hiệu lực"]
   n_36_2026_TT_BKHCN["36/2026/TT-BKHCN<br/>còn hiệu lực"]
   n_10_2020_TT_BTTTT["10/2020/TT-BTTTT<br/>hết hiệu lực"]
   n_58_2015_TTLT_BCT_BKHCN["58/2015/TTLT-BCT-BKHCN<br/>hết hiệu lực"]
@@ -584,6 +590,8 @@ flowchart LR
   n_123_2026_VBHN_TT_BNNMT -->|hợp nhất Quy định phân cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực trồng trọt và bảo vệ thực vật (hiệu lực từ 01-07-2025) từ 2026-12-07| n_12_2025_TT_BNNMT
   n_124_2026_VBHN_TT_BNNMT -->|hợp nhất Bãi bỏ khoản 1, 2 và 5 Điều 1 TT 26/2010/TT-BNNPTNT (hiệu lực từ 05-02-2024) từ 2026-12-10| n_15_2023_TT_BNNPTNT
   n_124_2026_VBHN_TT_BNNMT -->|hợp nhất Quy định phân cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực trồng trọt và bảo vệ thực vật (hiệu lực từ 01-07-2025) từ 2026-12-10| n_12_2025_TT_BNNMT
+  n_125_2026_VBHN_TT_BNNMT -->|hợp nhất Sửa đổi, bổ sung một số điều của các Thông tư trong lĩnh vực lâm nghiệp (hiệu lực từ 01-02-2024) từ 2026-12-17| n_22_2023_TT_BNNPTNT
+  n_125_2026_VBHN_TT_BNNMT -->|hợp nhất Quy định chi tiết một số điều và biện pháp tổ chức thi hành Luật Lâm nghiệp; thay thế tên cơ quan/đơn vị (hiệu lực từ 15-01-2027) từ 2026-12-17| n_63_2026_TT_BNNMT
   n_127_2026_VBHN_N__BXD -->|hợp nhất Nghị định gốc về kiểm tra, chứng nhận CLATKT và BVMT ô tô nhập khẩu và linh kiện nhập khẩu theo các điều ước quốc tế (HL 01-10-2023) từ 2026-10-02| n_60_2023_N__CP
   n_129_2024_N__CP -->|sửa đổi từ 2024-11-30| n_91_2016_N__CP
   n_129_2024_N__CP -->|sửa đổi từ 2024-11-30| n_155_2018_N__CP
@@ -597,6 +605,11 @@ flowchart LR
   n_140_VBHN_TT_BCT -->|hợp nhất| n_68_2026_TT_BCT
   n_142_2026_VBHN_TT_BCT -->|bãi bỏ từ 2026-07-01| n_36_2019_TT_BCT
   n_142_2026_VBHN_TT_BCT -->|bãi bỏ Điều 10 từ 2026-07-01| n_38_2025_TT_BCT
+  n_144_2026_VBHN_TT_BCT -->|hợp nhất Đính chính số quy chuẩn QCVN 04:2020/BCT thành QCVN 04A:2020/BCT (hiệu lực từ 21-01-2021) từ 2026-12-15| n_193_Q__BCT
+  n_144_2026_VBHN_TT_BCT -->|hợp nhất Ban hành Sửa đổi 01:2026 QCVN 04A:2020/BCT (hiệu lực từ 01-07-2026) từ 2026-12-15| n_36_2026_TT_BCT
+  n_144_2026_VBHN_TT_BCT -->|hợp nhất Đính chính lỗi kỹ thuật Sửa đổi 01:2026 QCVN 04A:2020/BCT tại Mục III và Mục V (hiệu lực từ 11-12-2026) từ 2026-12-15| n_3352_Q__BCT
+  n_145_2026_VBHN_TT_BCT -->|hợp nhất Ban hành Sửa đổi 01:2026 QCVN 08:2020/BCT về giới hạn hàm lượng chì trong sơn (hiệu lực từ 01-07-2026) từ 2026-12-15| n_37_2026_TT_BCT
+  n_145_2026_VBHN_TT_BCT -->|hợp nhất Đính chính lỗi kỹ thuật Sửa đổi 01:2026 QCVN 08:2020/BCT tại Mục III và Mục VII (hiệu lực từ 11-12-2026) từ 2026-12-15| n_3352_Q__BCT
   n_146_2025_QH15 -->|sửa đổi| n_72_2020_QH14
   n_146_2025_QH15 -->|sửa đổi| n_41_2013_QH13
   n_146_2025_QH15 -->|sửa đổi| n_79_2015_QH13
