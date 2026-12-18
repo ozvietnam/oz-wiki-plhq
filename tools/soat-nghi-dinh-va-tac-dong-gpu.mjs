@@ -53,7 +53,7 @@ function xepKhoangCachBase(src) {
   for (let i = 0; i < s.length; i += 1) {
     const ch = s[i];
     const base = ch.normalize('NFD').replace(/\p{M}+/gu, '').replace(/[đĐ]/g, 'd').toLowerCase();
-    const cleaned = base.replace(/[^a-z0-9/%.,]+/g, ' ');
+    const cleaned = base.replace(/[^a-z0-9/%]+/g, ' ');
     for (const c of cleaned) {
       if (c === ' ') {
         if (!prevSpace && normStr.length > 0) {
@@ -75,6 +75,57 @@ function xepKhoangCachBase(src) {
   return { normStr, mapOrig };
 }
 
+function tinhDoTuongDongLevenshtein(a, b) {
+  if (a === b) return 1;
+  const maxLen = Math.max(a.length, b.length);
+  if (maxLen === 0) return 1;
+  if (maxLen > 600 || Math.abs(a.length - b.length) / maxLen > 0.35) return 0;
+  const m = a.length;
+  const n = b.length;
+  let prev = Array.from({ length: n + 1 }, (_, j) => j);
+  for (let i = 1; i <= m; i += 1) {
+    const curr = new Array(n + 1);
+    curr[0] = i;
+    const ca = a.charCodeAt(i - 1);
+    for (let j = 1; j <= n; j += 1) {
+      const cost = ca === b.charCodeAt(j - 1) ? 0 : 1;
+      curr[j] = Math.min(curr[j - 1] + 1, prev[j] + 1, prev[j - 1] + cost);
+    }
+    prev = curr;
+  }
+  return 1 - prev[n] / maxLen;
+}
+
+function timTatCaViTriTu(normSrc, phrase) {
+  const hits = [];
+  let from = 0;
+  while (from <= normSrc.length - phrase.length) {
+    const idx = normSrc.indexOf(phrase, from);
+    if (idx === -1) break;
+    from = idx + 1;
+    const leftOk = idx === 0 || normSrc[idx - 1] === ' ';
+    const rightPos = idx + phrase.length;
+    const rightOk = rightPos === normSrc.length || normSrc[rightPos] === ' ';
+    if (leftOk && rightOk) hits.push(idx);
+  }
+  return hits;
+}
+
+function trichLatCatAnToan(src, mapOrig, normStartIdx, normEndInclusiveIdx, expectedNums) {
+  const origStart = mapOrig[normStartIdx];
+  let origEnd = mapOrig[normEndInclusiveIdx] + 1;
+  // Mở rộng qua toàn bộ dấu ghép Unicode (\p{M}) ngay sau ký tự gốc cuối cùng (tránh cắt đôi ký tự NFD).
+  while (origEnd < src.length && /\p{M}/u.test(src[origEnd])) origEnd += 1;
+  while (origEnd > origStart && /\s/.test(src[origEnd - 1])) origEnd -= 1;
+  // Không cắt giữa một chuỗi chữ số (vd. "10" cắt vào "100%").
+  if (origStart > 0 && /\d/.test(src[origStart]) && /\d/.test(src[origStart - 1])) return null;
+  if (origEnd < src.length && /\d/.test(src[origEnd - 1]) && /\d/.test(src[origEnd])) return null;
+  const slice = src.slice(origStart, origEnd);
+  if (slice.length < 20) return null;
+  if (chuanHoaSoTrongChuoi(slice) !== expectedNums) return null;
+  return [origStart, origEnd, slice];
+}
+
 /**
  * Định vị đoạn nguyên văn trong nguồn khi mô hình chỉ chỉnh nhẹ dấu/lỗi OCR hoặc bỏ dấu câu,
  * luôn trả về đúng lát cắt byte nguyên bản (`src.slice(start, end)`) và bắt buộc khớp 100% chuỗi chữ số.
@@ -94,20 +145,37 @@ export function timViTriGhimOcrMem(noiDung, candidateQuote) {
     let from = 0;
     while (from <= normSrc.length - normQ.length) {
       const idx = normSrc.indexOf(normQ, from);
-      if (idx === -1) return null;
+      if (idx === -1) break;
       from = idx + 1;
-      const origStart = mapOrig[idx];
-      let origEnd = mapOrig[idx + normQ.length - 1] + 1;
-      // Mở rộng qua toàn bộ dấu ghép Unicode (\p{M}) ngay sau ký tự gốc cuối cùng (tránh cắt đôi ký tự NFD).
-      while (origEnd < src.length && /\p{M}/u.test(src[origEnd])) origEnd += 1;
-      while (origEnd > origStart && /\s/.test(src[origEnd - 1])) origEnd -= 1;
-      // Không cắt giữa một chuỗi chữ số (vd. "10" cắt vào "100%").
-      if (origStart > 0 && /\d/.test(src[origStart]) && /\d/.test(src[origStart - 1])) continue;
-      if (origEnd < src.length && /\d/.test(src[origEnd - 1]) && /\d/.test(src[origEnd])) continue;
-      const slice = src.slice(origStart, origEnd);
-      if (slice.length < 20) continue;
-      if (chuanHoaSoTrongChuoi(slice) !== expectedNums) continue;
-      return [origStart, origEnd];
+      const hit = trichLatCatAnToan(src, mapOrig, idx, idx + normQ.length - 1, expectedNums);
+      if (hit) return [hit[0], hit[1]];
+    }
+
+    // Neo cụm từ đầu + cuối để chịu được 1 vài lỗi đổi chữ cái OCR (vd. "fang vat" <-> "tang vật", "thé" <-> "thổ")
+    // khi độ dài nằm trong cửa sổ hợp lý, khớp 100% chuỗi chữ số và độ giống Levenshtein đạt ngưỡng cao.
+    const wordsQ = normQ.split(' ').filter(Boolean);
+    for (const [k, minSim] of [[3, 0.85], [2, 0.9]]) {
+      if (wordsQ.length < Math.max(6, k * 2 + 1)) continue;
+      const head = wordsQ.slice(0, k).join(' ');
+      const tail = wordsQ.slice(-k).join(' ');
+      const headHits = timTatCaViTriTu(normSrc, head);
+      const tailHits = timTatCaViTriTu(normSrc, tail);
+      if (!headHits.length || !tailHits.length) continue;
+      let best = null;
+      for (const sIdx of headHits) {
+        for (const eIdx of tailHits) {
+          const endNorm = eIdx + tail.length - 1;
+          const spanNormLen = endNorm - sIdx + 1;
+          if (spanNormLen < 20 || spanNormLen < normQ.length * 0.72 || spanNormLen > normQ.length * 1.38) continue;
+          const hit = trichLatCatAnToan(src, mapOrig, sIdx, endNorm, expectedNums);
+          if (!hit) continue;
+          const sim = tinhDoTuongDongLevenshtein(xepKhoangCachBase(hit[2]).normStr, normQ);
+          if (sim >= minSim && (!best || sim > best.sim)) {
+            best = { sim, span: [hit[0], hit[1]] };
+          }
+        }
+      }
+      if (best) return best.span;
     }
     return null;
   };

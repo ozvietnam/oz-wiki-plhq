@@ -364,11 +364,19 @@ try {
     },
     sleepImpl: async () => {},
   });
+  const punctSrc = 'Mức phạt tiền tối đa trong lĩnh vực thương mại, bảo vệ quyền. lợi người tiêu dùng là 100.000.000 đông đối với cá nhân và 209.000.000 đồng đôi với tổ chức.';
+  const punctSpan = timViTriGhimOcrMem(punctSrc, 'Mức phạt tiền tối đa trong lĩnh vực thương mại, bảo vệ quyền lợi người tiêu dùng là 100.000.000 đồng đối với cá nhân và 209.000.000 đồng đối với tổ chức.');
+  const anchorOcrSrc = 'Điều 5. Xác định giá trị fang vat, phương, tiện vi phạm hành chính làm căn cứ xác định khung tiền phạt, thầm quyền xứ phạt 1. Việc xác định...';
+  const anchorOcrSpan = timViTriGhimOcrMem(anchorOcrSrc, 'Điều 5. Xác định giá trị tang vật, phương tiện vi phạm hành chính làm căn cứ xác định khung tiền phạt.');
+  const anchorRejectSpan = timViTriGhimOcrMem(anchorOcrSrc, 'Điều 5. Hoàn toàn bịa đặt không liên quan gì cả tới khung tiền phạt.');
   check(
-    '5. Ghim OCR đúng byte gốc, bảo toàn dấu ghép NFD cuối, chặn cắt giữa số, tách prompt sạch "..." & ngắt SIGTERM không ghi loi',
+    '5. Ghim OCR dấu câu/nhiễu (fang vat/quyền. lợi), bảo toàn NFD, chặn cắt số & từ chối lệch số/bịa, prompt sạch, SIGTERM không ghi loi',
     ocrSpan !== null
       && ocrSrc.slice(ocrSpan[0], ocrSpan[1]).includes('cap điều chỉnh')
       && nfdSpan !== null && nfdSrc.slice(nfdSpan[0], nfdSpan[1]) === 'Quy định này áp dụng với hàng hóa gia\u0301'
+      && punctSpan !== null && punctSrc.slice(punctSpan[0], punctSpan[1]).includes('209.000.000')
+      && anchorOcrSpan !== null && anchorOcrSrc.slice(anchorOcrSpan[0], anchorOcrSpan[1]).includes('fang vat, phương, tiện')
+      && anchorRejectSpan === null
       && midNumSpan === null
       && wrongNumSpan === null
       && !promptTb.includes('so_hieu_muc_tieu') && !promptTb.includes('khung_tien_vnd')
@@ -381,7 +389,7 @@ try {
       && recBadTrap?.bat_bay_dung === false
       && abortCalls === 1 && abortRes.thong_ke.that_bai === 0 && !existsSync(abortKqPath)
       && JSON.parse(cwdOut).dat === true,
-    JSON.stringify({ ocrSpan, nfdSpan, midNumSpan, wrongNumSpan, retryCount, abortCalls, abortRes, recOcr, recBadTrap }),
+    JSON.stringify({ ocrSpan, nfdSpan, punctSpan, anchorOcrSpan, anchorRejectSpan, midNumSpan, wrongNumSpan, retryCount, abortCalls, abortRes, recOcr, recBadTrap }),
   );
 
   // 6. An ninh: 0 IP nội bộ / khóa API / đường dẫn cá nhân cứng
