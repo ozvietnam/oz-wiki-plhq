@@ -90,15 +90,26 @@ export function timViTriGhimOcrMem(noiDung, candidateQuote) {
     if (pieceClean.length < 20) return null;
     const { normStr: normQ } = xepKhoangCachBase(pieceClean);
     if (normQ.length < 20) return null;
-    const idx = normSrc.indexOf(normQ);
-    if (idx === -1) return null;
-    const origStart = mapOrig[idx];
-    let origEnd = mapOrig[idx + normQ.length - 1] + 1;
-    while (origEnd > origStart && /\s/.test(src[origEnd - 1])) origEnd -= 1;
-    const slice = src.slice(origStart, origEnd);
-    if (slice.length < 20) return null;
-    if (chuanHoaSoTrongChuoi(slice) !== chuanHoaSoTrongChuoi(pieceClean)) return null;
-    return [origStart, origEnd];
+    const expectedNums = chuanHoaSoTrongChuoi(pieceClean);
+    let from = 0;
+    while (from <= normSrc.length - normQ.length) {
+      const idx = normSrc.indexOf(normQ, from);
+      if (idx === -1) return null;
+      from = idx + 1;
+      const origStart = mapOrig[idx];
+      let origEnd = mapOrig[idx + normQ.length - 1] + 1;
+      // Mở rộng qua toàn bộ dấu ghép Unicode (\p{M}) ngay sau ký tự gốc cuối cùng (tránh cắt đôi ký tự NFD).
+      while (origEnd < src.length && /\p{M}/u.test(src[origEnd])) origEnd += 1;
+      while (origEnd > origStart && /\s/.test(src[origEnd - 1])) origEnd -= 1;
+      // Không cắt giữa một chuỗi chữ số (vd. "10" cắt vào "100%").
+      if (origStart > 0 && /\d/.test(src[origStart]) && /\d/.test(src[origStart - 1])) continue;
+      if (origEnd < src.length && /\d/.test(src[origEnd - 1]) && /\d/.test(src[origEnd])) continue;
+      const slice = src.slice(origStart, origEnd);
+      if (slice.length < 20) continue;
+      if (chuanHoaSoTrongChuoi(slice) !== expectedNums) continue;
+      return [origStart, origEnd];
+    }
+    return null;
   };
 
   const fullHit = tryMatch(cleanQ);
@@ -283,7 +294,7 @@ export function thuThapUngVienSoat16g(root = ROOT, {
             j.dac_tinh ? `Đặc tính: ${String(j.dac_tinh).slice(0, 900)}` : '',
             j.ly_do ? `Căn cứ: ${String(j.ly_do).slice(0, 700)}` : '',
             j.don_vi_de_nghi ? `Đơn vị: ${j.don_vi_de_nghi}` : '',
-          ].filter(Boolean).join('. ');
+          ].filter(Boolean).join('. ').normalize('NFC');
           if (text.length < 30) continue;
           items.push({
             id, loai_muc: 'tb_noi_dung', la_bay: false,
@@ -306,7 +317,7 @@ function dungPromptSuaDoi16g(item) {
     'YÊU CẦU (CHỈ TRẢ 1 JSON OBJECT HỢP LỆ):',
     '1. BẮT BUỘC đặt `"trich_nguyen_van"` ở ĐẦU JSON: sao chép Y NGUYÊN từng ký tự (25–200 ký tự liên tục) từ NỘI DUNG NGUỒN ở trên, GIỮ NGUYÊN cả lỗi dấu/gõ OCR nếu có, KHÔNG thêm "...".',
     '2. `so_hieu_muc_tieu`: MẢNG CHUỖI số hiệu văn bản đầy đủ có dấu `/` bị sửa đổi/bổ sung/bãi bỏ/thay thế, ví dụ `["128/2020/NĐ-CP", "38/2015/TT-BTC"]`. TUYỆT ĐỐI KHÔNG ghi số Điều/Khoản hay số nguyên rời kiểu `[128, 5]`; nếu không nêu văn bản khác thì để `[]`.',
-    '3. Mẫu chuẩn: {"trich_nguyen_van":"Bãi bỏ khoản 3 Điều 5 Nghị định số 128/2020/NĐ-CP kể từ ngày 01 tháng 7 năm 2026.","loai_tac_dong":"SUA_DOI|BO_SUNG|BAI_BO|THAY_THE|KHONG_PHAT|KHONG_HOP_LE","so_hieu_muc_tieu":["128/2020/NĐ-CP"],"vi_pham_hs_api":false,"nhan_xet":"..."}',
+    '3. Mẫu chuẩn: {"trich_nguyen_van":"Bãi bỏ khoản 3 Điều 5 Nghị định số 128/2020/NĐ-CP kể từ ngày 01 tháng 7 năm 2026.","loai_tac_dong":"SUA_DOI|BO_SUNG|BAI_BO|THAY_THE|KHONG_PHAT|KHONG_HOP_LE","so_hieu_muc_tieu":["128/2020/NĐ-CP"],"vi_pham_hs_api":false,"nhan_xet":"Nêu ngắn gọn tác động sửa đổi."}',
   ].join('\n');
 }
 
@@ -319,7 +330,7 @@ function dungPromptTacDong16g(item) {
     'YÊU CẦU (CHỈ TRẢ 1 JSON OBJECT HỢP LỆ):',
     '1. BẮT BUỘC đặt `"trich_nguyen_van"` ở ĐẦU JSON: sao chép Y NGUYÊN từng ký tự (25–200 ký tự liên tục) từ NỘI DUNG NGUỒN ở trên, GIỮ NGUYÊN cả lỗi dấu/gõ OCR nếu có, KHÔNG thêm "...".',
     '2. Phân biệt rõ: `co_tui_tien` = true CHỈ khi có phạt tiền/truy thu/nộp tiền/tịch thu/ký quỹ/áp thuế (`false` nếu chỉ là định mức/hiệu suất kỹ thuật %, đặt `co_sai_lech_so: true` nếu % hoặc số gây hiểu nhầm tiền phạt); `co_danh_du` = true nếu tước giấy phép/đình chỉ/thu hồi AEO/công khai/hình sự; `vi_pham_hs_api` = true nếu có cụm áp mã HS / quy tắc GIR / thuế suất MFN.',
-    '3. Mẫu chuẩn: {"trich_nguyen_van":"Phạt tiền từ 10.000.000 đồng đến 20.000.000 đồng...","loai_tac_dong":"TAC_DONG|KHONG_PHAT|KHONG_HOP_LE","chu_the_ap_dung":"DOANH_NGHIEP|CA_NHAN|HO_KINH_DOANH|CO_QUAN_HAI_QUAN|KHONG_XAC_DINH","co_tui_tien":true,"co_danh_du":false,"ty_le_phan_tram":[],"khung_tien_vnd":[10000000,20000000],"co_sai_lech_so":false,"vi_pham_hs_api":false,"nhan_xet":"..."}',
+    '3. Mẫu chuẩn: {"trich_nguyen_van":"Phạt tiền từ 10.000.000 đồng đến 20.000.000 đồng đối với hành vi vi phạm.","loai_tac_dong":"TAC_DONG|KHONG_PHAT|KHONG_HOP_LE","chu_the_ap_dung":"DOANH_NGHIEP|CA_NHAN|HO_KINH_DOANH|CO_QUAN_HAI_QUAN|KHONG_XAC_DINH","co_tui_tien":true,"co_danh_du":false,"ty_le_phan_tram":[],"khung_tien_vnd":[10000000,20000000],"co_sai_lech_so":false,"vi_pham_hs_api":false,"nhan_xet":"Nêu ngắn gọn mức phạt."}',
   ].join('\n');
 }
 
@@ -332,7 +343,7 @@ function dungPromptTbNoiDung16g(item) {
     'YÊU CẦU (CHỈ TRẢ 1 JSON OBJECT HỢP LỆ):',
     '1. BẮT BUỘC đặt `"trich_nguyen_van"` ở ĐẦU JSON: sao chép Y NGUYÊN từng ký tự (25–200 ký tự liên tục) từ NỘI DUNG NGUỒN ở trên (giữ nguyên lỗi gõ/OCR nếu có, KHÔNG thêm "...").',
     '2. `co_pii` = true nếu lộ tên công ty/doanh nghiệp cụ thể, mã số thuế 10–13 số, số tờ khai hải quan, SĐT hoặc email; `co_nhieu_ocr` = true nếu chữ bị sai/rác do nhận dạng ảnh quét.',
-    '3. Mẫu chuẩn: {"trich_nguyen_van":"Tên hàng: ... Đặc tính: ...","co_pii":false,"co_nhieu_ocr":false,"nhan_xet":"..."}',
+    '3. Mẫu chuẩn: {"trich_nguyen_van":"Tên hàng: Khớp nối trục bằng thép. Đặc tính: Dùng cho máy bơm công nghiệp.","co_pii":false,"co_nhieu_ocr":false,"nhan_xet":"Nêu ngắn gọn rà soát PII và OCR."}',
   ].join('\n');
 }
 
@@ -348,7 +359,7 @@ async function xuLyMotMuc(item, { cfg, model, fetchImpl, sleepImpl, stopSignal }
   let lastQuoteLen = 0;
 
   for (let attempt = 0; attempt < 2; attempt += 1) {
-    if (stopSignal?.aborted) break;
+    if (stopSignal?.aborted) throw new Error('DA_NHAN_LENH_DUNG');
     const res = await goi9RouterChat({
       config: cfg.viet,
       model,
@@ -425,6 +436,7 @@ async function xuLyMotMuc(item, { cfg, model, fetchImpl, sleepImpl, stopSignal }
     };
   }
 
+  if (stopSignal?.aborted) throw new Error('DA_NHAN_LENH_DUNG');
   return {
     status: 'loi',
     record: {

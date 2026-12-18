@@ -3,7 +3,7 @@
 // - Bộ 6 ca bẫy tự chấm (`--bao-gom-bay`) + cổng ghim byte SHA-256 & ranh giới hs-code-api
 // - Chuẩn #68+: `OZ_GPU_URL`, `format: 'json'`, `num_predict >= 4096`, `repeat_penalty: 1.1`, `429/503`, SIGTERM resume 0 trùng, `--tong-hop` tự giải trình khi trượt
 import { execFileSync } from 'node:child_process';
-import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { ROOT } from '../lib/registry.mjs';
@@ -343,20 +343,45 @@ try {
     cwd: tmp,
     encoding: 'utf8',
   });
+  const nfdSrc = 'Quy định này áp dụng với hàng hóa gia\u0301 cao trong khu vực.';
+  const nfdSpan = timViTriGhimOcrMem(nfdSrc, 'Quy định này áp dụng với hàng hóa giá');
+  const midNumSpan = timViTriGhimOcrMem('Hành vi vi phạm quy định phạt 100% giá trị lô hàng.', 'Hành vi vi phạm quy định phạt 10');
+  const abortStopCtrl = new AbortController();
+  let abortCalls = 0;
+  const abortKqPath = join(tmp, 'kq-abort.jsonl');
+  const abortRes = await chaySoatNghiDinhVaTacDongGpu({
+    root: tmp,
+    itemsOverride: [{ id: 'ocr:abort', loai_muc: 'tb_noi_dung', slug: 'abort', so_hieu: '999/TB-TCHQ', noi_dung: ocrSrc }],
+    url: 'http://127.0.0.1:11437',
+    model: 'qwen3.5:9b',
+    concurrency: 1,
+    ketQuaPath: abortKqPath,
+    stopSignal: abortStopCtrl.signal,
+    fetchImpl: async () => {
+      abortCalls += 1;
+      abortStopCtrl.abort();
+      return new Response(JSON.stringify({ model: 'qwen3.5:9b', message: { content: 'BAD JSON' } }), { status: 200 });
+    },
+    sleepImpl: async () => {},
+  });
   check(
-    '5. Ghim OCR sai dấu về đúng byte gốc + giữ chặt chữ số, tách prompt, retry JSON & chặn so_hieu_muc_tieu [128,5]',
+    '5. Ghim OCR đúng byte gốc, bảo toàn dấu ghép NFD cuối, chặn cắt giữa số, tách prompt sạch "..." & ngắt SIGTERM không ghi loi',
     ocrSpan !== null
       && ocrSrc.slice(ocrSpan[0], ocrSpan[1]).includes('cap điều chỉnh')
+      && nfdSpan !== null && nfdSrc.slice(nfdSpan[0], nfdSpan[1]) === 'Quy định này áp dụng với hàng hóa gia\u0301'
+      && midNumSpan === null
       && wrongNumSpan === null
       && !promptTb.includes('so_hieu_muc_tieu') && !promptTb.includes('khung_tien_vnd')
-      && promptSd.includes('["128/2020/NĐ-CP"]')
+      && !promptTb.slice(promptTb.indexOf('3. Mẫu chuẩn:')).includes('...')
+      && promptSd.includes('["128/2020/NĐ-CP"]') && !promptSd.slice(promptSd.indexOf('3. Mẫu chuẩn:')).includes('...')
       && retryCount === 2
       && recOcr?.co_bang_chung_khop_byte === true
       && recOcr?.trich_nguyen_van === ocrSrc.slice(recOcr.vi_tri[0], recOcr.vi_tri[1])
       && recOcr?.trich_nguyen_van.includes('cap điều chỉnh')
       && recBadTrap?.bat_bay_dung === false
+      && abortCalls === 1 && abortRes.thong_ke.that_bai === 0 && !existsSync(abortKqPath)
       && JSON.parse(cwdOut).dat === true,
-    JSON.stringify({ ocrSpan, wrongNumSpan, retryCount, recOcr, recBadTrap }),
+    JSON.stringify({ ocrSpan, nfdSpan, midNumSpan, wrongNumSpan, retryCount, abortCalls, abortRes, recOcr, recBadTrap }),
   );
 
   // 6. An ninh: 0 IP nội bộ / khóa API / đường dẫn cá nhân cứng

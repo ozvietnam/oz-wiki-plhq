@@ -551,7 +551,10 @@ export function tongHopKetQuaKiemWiki(ketQuaPath, { vaoPath = null } = {}) {
 
   let vaoTong = null;
   let thieuSoVoiVao = 0;
-  if (vaoPath && existsSync(vaoPath)) {
+  if (vaoPath) {
+    if (!existsSync(vaoPath)) {
+      throw new Error(`Không tìm thấy tệp đầu vào: ${vaoPath}`);
+    }
     const vaoIds = [...docKetQuaDaXong(vaoPath)];
     vaoTong = vaoIds.length;
     thieuSoVoiVao = vaoIds.filter((id) => !seen.has(id)).length;
@@ -590,9 +593,18 @@ export async function chayKiemWikiNguonAGpu({
   sleepImpl = nguSleep,
   stopSignal = null,
 } = {}) {
-  const resolvedKetQua = ketQuaPath ? resolve(root, ketQuaPath) : null;
-  const resolvedXuatVao = xuatVaoPath ? resolve(root, xuatVaoPath) : null;
+  const pickInputPath = (p) => {
+    if (!p) return null;
+    const fromCwd = resolve(process.cwd(), p);
+    return existsSync(fromCwd) ? fromCwd : resolve(root, p);
+  };
+  const resolvedKetQua = pickInputPath(ketQuaPath);
+  const resolvedXuatVao = pickInputPath(xuatVaoPath);
   const doneIds = docKetQuaDaXong(resolvedKetQua);
+
+  if (locTheoVao && (!resolvedXuatVao || !existsSync(resolvedXuatVao))) {
+    throw new Error(`Thiếu tệp --vao hợp lệ khi bật --loc-theo-vao: ${xuatVaoPath || '(trống)'}`);
+  }
 
   const so = napSo(root);
   if (resolvedXuatVao && !existsSync(resolvedXuatVao)) {
@@ -608,13 +620,14 @@ export async function chayKiemWikiNguonAGpu({
     baoGomBay,
     chiBay,
     slug,
-    limit,
+    limit: locTheoVao ? 0 : limit,
     doneIds,
     today,
   });
-  if (locTheoVao && resolvedXuatVao && existsSync(resolvedXuatVao)) {
+  if (locTheoVao) {
     const allowedIds = docKetQuaDaXong(resolvedXuatVao);
     items = items.filter((x) => allowedIds.has(x.id));
+    if (limit > 0) items = items.slice(0, limit);
   }
 
   if (dryRun) {

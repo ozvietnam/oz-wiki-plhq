@@ -378,14 +378,40 @@ try {
   const subVaoPlus = join(tmp, 'sub-vao-plus.jsonl');
   writeFileSync(subVaoPlus, `${[...subIds, 'wiki:concepts/vlxd-test'].map((id) => JSON.stringify({ id })).join('\n')}\n`, 'utf8');
   const subSumMissing = tongHopKetQuaKiemWiki(subKq, { vaoPath: subVaoPlus });
+  let missingVaoThrew = false;
+  try {
+    tongHopKetQuaKiemWiki(subKq, { vaoPath: join(tmp, 'khong-ton-tai.jsonl') });
+  } catch {
+    missingVaoThrew = true;
+  }
+  let locMissingThrew = false;
+  try {
+    await chayKiemWikiNguonAGpu({
+      root: tmp,
+      xuatVaoPath: join(tmp, 'khong-ton-tai.jsonl'),
+      locTheoVao: true,
+      dryRun: true,
+    });
+  } catch {
+    locMissingThrew = true;
+  }
+  const locLimitRes = await chayKiemWikiNguonAGpu({
+    root: tmp,
+    xuatVaoPath: subVao,
+    locTheoVao: true,
+    limit: 2,
+    dryRun: true,
+  });
   check(
-    '7. --loc-theo-vao lọc đúng 7/8 mục, retry JSON lỗi thành công & --tong-hop bắt thiếu so với vao.jsonl',
+    '7. --loc-theo-vao lọc đúng 7/8 mục, retry JSON lỗi, khóa --vao thiếu & áp --limit sau lọc',
     subRes.thong_ke.ung_vien === 7
     && subRes.thong_ke.da_xong === 7
     && badSourceCalls === 2
     && subSum.bay.dat === true && subSum.thieu_so_voi_vao === 0
-    && subSumMissing.thieu_so_voi_vao === 1 && subSumMissing.bay.dat === false,
-    JSON.stringify({ tk: subRes.thong_ke, badSourceCalls, subSum: subSum.bay, miss: subSumMissing.thieu_so_voi_vao }),
+    && subSumMissing.thieu_so_voi_vao === 1 && subSumMissing.bay.dat === false
+    && missingVaoThrew && locMissingThrew
+    && locLimitRes.tong_ung_vien === 2,
+    JSON.stringify({ tk: subRes.thong_ke, badSourceCalls, subSum: subSum.bay, miss: subSumMissing.thieu_so_voi_vao, missingVaoThrew, locMissingThrew, locLimitRes }),
   );
 } finally {
   rmSync(tmp, { recursive: true, force: true });
