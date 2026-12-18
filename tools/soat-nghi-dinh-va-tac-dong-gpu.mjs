@@ -15,6 +15,7 @@ import { dungDieuKhoan } from './lib/dieu-khoan-dist.mjs';
 import { docKetQuaDaXong, ghiDongKetQua, xuatDanhSachVaoJsonl } from './lib/ket-qua-jsonl.mjs';
 import { chayNguMoTatDinh } from './lib/ngu-mo-plhq.mjs';
 import { homNay, khoa, napSo, ROOT } from './lib/registry.mjs';
+import { tinhVanTay } from './lib/van-tay.mjs';
 import { laTbTchq } from './trich-dieu-khoan.mjs';
 import {
   RE_TU_CAM_HS_API,
@@ -28,6 +29,195 @@ export const MAC_DINH_MODEL_SOAT_16G = 'qwen3.5:9b';
 const NGUONG_DAT_PHAN_TRAM = 95;
 const RE_SUA_DOI = /(?:sửa\s*đổi|bổ\s*sung|bãi\s*bỏ|thay\s*thế|ngưng\s*hiệu\s*lực|hết\s*hiệu\s*lực\s*từ)/iu;
 const RE_TAC_DONG = /(?:phạt\s+tiền|phạt\s+\d|tước\s+quyền|đình\s+chỉ\s+hoạt\s+động|thu\s+hồi|tịch\s+thu|truy\s+thu|tiền\s+chậm\s+nộp|0,03%|cưỡng\s+chế|hình\s+sự|khởi\s+tố|tạm\s+hoãn\s+xuất\s+cảnh|luồng\s+đỏ)/iu;
+
+function giaiQuyetDuongDanCli(root, filePath) {
+  if (!filePath) return null;
+  const fromCwd = resolve(process.cwd(), filePath);
+  if (existsSync(fromCwd)) return fromCwd;
+  return resolve(root, filePath);
+}
+
+function chuanHoaSoTrongChuoi(text) {
+  return (String(text || '').match(/\d+/g) || []).join('|');
+}
+
+function xoaChamLungCuoi(quote) {
+  return String(quote || '').trim().replace(/(?:\.\.\.|…)+\s*$/u, '').trim();
+}
+
+function xepKhoangCachBase(src) {
+  const s = String(src || '');
+  let normStr = '';
+  const mapOrig = [];
+  let prevSpace = true;
+  for (let i = 0; i < s.length; i += 1) {
+    const ch = s[i];
+    const base = ch.normalize('NFD').replace(/\p{M}+/gu, '').replace(/[đĐ]/g, 'd').toLowerCase();
+    const cleaned = base.replace(/[^a-z0-9/%]+/g, ' ');
+    for (const c of cleaned) {
+      if (c === ' ') {
+        if (!prevSpace && normStr.length > 0) {
+          normStr += ' ';
+          mapOrig.push(i);
+          prevSpace = true;
+        }
+      } else {
+        normStr += c;
+        mapOrig.push(i);
+        prevSpace = false;
+      }
+    }
+  }
+  while (normStr.endsWith(' ')) {
+    normStr = normStr.slice(0, -1);
+    mapOrig.pop();
+  }
+  return { normStr, mapOrig };
+}
+
+function tinhDoTuongDongLevenshtein(a, b) {
+  if (a === b) return 1;
+  const maxLen = Math.max(a.length, b.length);
+  if (maxLen === 0) return 1;
+  if (maxLen > 600 || Math.abs(a.length - b.length) / maxLen > 0.35) return 0;
+  const m = a.length;
+  const n = b.length;
+  let prev = Array.from({ length: n + 1 }, (_, j) => j);
+  for (let i = 1; i <= m; i += 1) {
+    const curr = new Array(n + 1);
+    curr[0] = i;
+    const ca = a.charCodeAt(i - 1);
+    for (let j = 1; j <= n; j += 1) {
+      const cost = ca === b.charCodeAt(j - 1) ? 0 : 1;
+      curr[j] = Math.min(curr[j - 1] + 1, prev[j] + 1, prev[j - 1] + cost);
+    }
+    prev = curr;
+  }
+  return 1 - prev[n] / maxLen;
+}
+
+function timTatCaViTriTu(normSrc, phrase) {
+  const hits = [];
+  let from = 0;
+  while (from <= normSrc.length - phrase.length) {
+    const idx = normSrc.indexOf(phrase, from);
+    if (idx === -1) break;
+    from = idx + 1;
+    const leftOk = idx === 0 || normSrc[idx - 1] === ' ';
+    const rightPos = idx + phrase.length;
+    const rightOk = rightPos === normSrc.length || normSrc[rightPos] === ' ';
+    if (leftOk && rightOk) hits.push(idx);
+  }
+  return hits;
+}
+
+function trichLatCatAnToan(src, mapOrig, normStartIdx, normEndInclusiveIdx, expectedNums) {
+  const origStart = mapOrig[normStartIdx];
+  let origEnd = mapOrig[normEndInclusiveIdx] + 1;
+  // Mở rộng qua toàn bộ dấu ghép Unicode (\p{M}) ngay sau ký tự gốc cuối cùng (tránh cắt đôi ký tự NFD).
+  while (origEnd < src.length && /\p{M}/u.test(src[origEnd])) origEnd += 1;
+  while (origEnd > origStart && /\s/.test(src[origEnd - 1])) origEnd -= 1;
+  // Không cắt giữa một chuỗi chữ số (vd. "10" cắt vào "100%").
+  if (origStart > 0 && /\d/.test(src[origStart]) && /\d/.test(src[origStart - 1])) return null;
+  if (origEnd < src.length && /\d/.test(src[origEnd - 1]) && /\d/.test(src[origEnd])) return null;
+  const slice = src.slice(origStart, origEnd);
+  if (slice.length < 20) return null;
+  if (chuanHoaSoTrongChuoi(slice) !== expectedNums) return null;
+  return [origStart, origEnd, slice];
+}
+
+/**
+ * Định vị đoạn nguyên văn trong nguồn khi mô hình chỉ chỉnh nhẹ dấu/lỗi OCR hoặc bỏ dấu câu,
+ * luôn trả về đúng lát cắt byte nguyên bản (`src.slice(start, end)`) và bắt buộc khớp 100% chuỗi chữ số.
+ */
+export function timViTriGhimOcrMem(noiDung, candidateQuote) {
+  const src = String(noiDung || '');
+  const cleanQ = xoaChamLungCuoi(candidateQuote);
+  if (!src || cleanQ.length < 20) return null;
+
+  const { normStr: normSrc, mapOrig } = xepKhoangCachBase(src);
+  const tryMatch = (pieceRaw) => {
+    const pieceClean = xoaChamLungCuoi(pieceRaw);
+    if (pieceClean.length < 20) return null;
+    const { normStr: normQ } = xepKhoangCachBase(pieceClean);
+    if (normQ.length < 20) return null;
+    const expectedNums = chuanHoaSoTrongChuoi(pieceClean);
+    let from = 0;
+    while (from <= normSrc.length - normQ.length) {
+      const idx = normSrc.indexOf(normQ, from);
+      if (idx === -1) break;
+      from = idx + 1;
+      const hit = trichLatCatAnToan(src, mapOrig, idx, idx + normQ.length - 1, expectedNums);
+      if (hit) return [hit[0], hit[1]];
+    }
+
+    // Neo cụm từ đầu + cuối để chịu được 1 vài lỗi đổi chữ cái OCR (vd. "fang vat" <-> "tang vật", "thé" <-> "thổ")
+    // khi độ dài nằm trong cửa sổ hợp lý, khớp 100% chuỗi chữ số và độ giống Levenshtein đạt ngưỡng cao.
+    const wordsQ = normQ.split(' ').filter(Boolean);
+    for (const [k, minSim] of [[3, 0.85], [2, 0.9]]) {
+      if (wordsQ.length < Math.max(6, k * 2 + 1)) continue;
+      const head = wordsQ.slice(0, k).join(' ');
+      const tail = wordsQ.slice(-k).join(' ');
+      const headHits = timTatCaViTriTu(normSrc, head);
+      const tailHits = timTatCaViTriTu(normSrc, tail);
+      if (!headHits.length || !tailHits.length) continue;
+      let best = null;
+      for (const sIdx of headHits) {
+        for (const eIdx of tailHits) {
+          const endNorm = eIdx + tail.length - 1;
+          const spanNormLen = endNorm - sIdx + 1;
+          if (spanNormLen < 20 || spanNormLen < normQ.length * 0.72 || spanNormLen > normQ.length * 1.38) continue;
+          const hit = trichLatCatAnToan(src, mapOrig, sIdx, endNorm, expectedNums);
+          if (!hit) continue;
+          const sim = tinhDoTuongDongLevenshtein(xepKhoangCachBase(hit[2]).normStr, normQ);
+          if (sim >= minSim && (!best || sim > best.sim)) {
+            best = { sim, span: [hit[0], hit[1]] };
+          }
+        }
+      }
+      if (best) return best.span;
+    }
+    return null;
+  };
+
+  const fullHit = tryMatch(cleanQ);
+  if (fullHit) return fullHit;
+
+  const parts = cleanQ
+    .split(/(?<=[.;])\s+/)
+    .map((p) => p.trim())
+    .filter((p) => p.length >= 25)
+    .sort((a, b) => b.length - a.length);
+  for (const part of parts) {
+    const hit = tryMatch(part);
+    if (hit) return hit;
+  }
+  return null;
+}
+
+function dinhViBangChungSoat(item, quote) {
+  const cleanQ = xoaChamLungCuoi(quote);
+  const clauseObj = [{ id: item.id, so_hieu: item.so_hieu, noi_dung: item.noi_dung }];
+  const exact = ghimBangChungBangByte(
+    item.so_hieu,
+    clauseObj,
+    cleanQ ? [{ id_dieu: item.id, trich_nguyen_van: cleanQ }] : [],
+    { choPhepFallback: false },
+  );
+  if (exact.length > 0) return exact;
+
+  const span = timViTriGhimOcrMem(item.noi_dung, cleanQ);
+  if (!span) return [];
+  const [start, end] = span;
+  const slice = item.noi_dung.slice(start, end);
+  return [{
+    so_hieu: item.so_hieu,
+    id_dieu: item.id,
+    vi_tri: [start, end],
+    trich_nguyen_van: slice,
+    van_tay: tinhVanTay(slice),
+  }];
+}
 
 function laTbTchqDoc(doc) {
   return Boolean(doc) && (laTbTchq(doc) || (doc.loai === 'THONG_BAO' && /TB-(?:TCHQ|CHQ)/i.test(String(doc.so_hieu || ''))));
@@ -172,7 +362,7 @@ export function thuThapUngVienSoat16g(root = ROOT, {
             j.dac_tinh ? `Đặc tính: ${String(j.dac_tinh).slice(0, 900)}` : '',
             j.ly_do ? `Căn cứ: ${String(j.ly_do).slice(0, 700)}` : '',
             j.don_vi_de_nghi ? `Đơn vị: ${j.don_vi_de_nghi}` : '',
-          ].filter(Boolean).join('. ');
+          ].filter(Boolean).join('. ').normalize('NFC');
           if (text.length < 30) continue;
           items.push({
             id, loai_muc: 'tb_noi_dung', la_bay: false,
@@ -186,80 +376,146 @@ export function thuThapUngVienSoat16g(root = ROOT, {
   return { items: limit > 0 ? items.slice(0, limit) : items };
 }
 
-function dungPromptSoat16g(item) {
+function dungPromptSuaDoi16g(item) {
   return [
-    `[id_muc: ${item.id}] [loai_muc: ${item.loai_muc}] Văn bản: ${item.so_hieu}`,
+    `[id_muc: ${item.id}] [loai_muc: sua_doi] Văn bản: ${item.so_hieu}`,
     'NỘI DUNG NGUỒN:',
     item.noi_dung.slice(0, 3200),
     '',
-    'YÊU CẦU:',
-    '1. Trả về DUY NHẤT 1 JSON object hợp lệ.',
-    '2. `trich_nguyen_van`: CHÉP NGUYÊN VĂN TỪNG KÝ TỰ (25-320 ký tự) đoạn quan trọng nhất từ NỘI DUNG NGUỒN ở trên.',
-    '3. Nếu là văn bản quy phạm (`sua_doi` / `tac_dong`): xác định `loai_tac_dong` (`SUA_DOI`|`BO_SUNG`|`BAI_BO`|`THAY_THE`|`TAC_DONG`|`KHONG_PHAT`|`KHONG_HOP_LE`), `so_hieu_muc_tieu` (mảng số hiệu bị sửa/bãi bỏ nếu có), `chu_the_ap_dung` (`DOANH_NGHIEP`|`CA_NHAN`|`HO_KINH_DOANH`|`CO_QUAN_HAI_QUAN`|`KHONG_XAC_DINH`), `co_tui_tien` (true CHỈ khi quy định phạt tiền/truy thu/nộp tiền/tịch thu/ký quỹ/áp thuế; đặt false cho thông số hiệu suất/kỹ thuật đơn thuần), `co_danh_du` (true nếu tước giấy phép/đình chỉ/thu hồi AEO/công khai vi phạm/hình sự), `ty_le_phan_tram` (mảng số), `khung_tien_vnd` (mảng số nguyên đồng), `co_sai_lech_so` (true nếu % hay số là thông số kỹ thuật chứ không phải tiền phạt), `vi_pham_hs_api` (true nếu có cụm áp mã HS / quy tắc GIR / thuế MFN).',
-    '4. Nếu là `tb_noi_dung`: kiểm tra `co_pii` (true nếu lộ tên công ty/doanh nghiệp cụ thể, mã số thuế 10-13 số, số tờ khai hải quan, SĐT, email), `co_nhieu_ocr` (true/false), `nhan_xet`.',
+    'YÊU CẦU (CHỈ TRẢ 1 JSON OBJECT HỢP LỆ):',
+    '1. BẮT BUỘC đặt `"trich_nguyen_van"` ở ĐẦU JSON: sao chép Y NGUYÊN từng ký tự (25–200 ký tự liên tục) từ NỘI DUNG NGUỒN ở trên, GIỮ NGUYÊN cả lỗi dấu/gõ OCR nếu có, KHÔNG thêm "...".',
+    '2. `so_hieu_muc_tieu`: MẢNG CHUỖI số hiệu văn bản đầy đủ có dấu `/` bị sửa đổi/bổ sung/bãi bỏ/thay thế, ví dụ `["128/2020/NĐ-CP", "38/2015/TT-BTC"]`. TUYỆT ĐỐI KHÔNG ghi số Điều/Khoản hay số nguyên rời kiểu `[128, 5]`; nếu không nêu văn bản khác thì để `[]`.',
+    '3. Mẫu chuẩn: {"trich_nguyen_van":"Bãi bỏ khoản 3 Điều 5 Nghị định số 128/2020/NĐ-CP kể từ ngày 01 tháng 7 năm 2026.","loai_tac_dong":"SUA_DOI|BO_SUNG|BAI_BO|THAY_THE|KHONG_PHAT|KHONG_HOP_LE","so_hieu_muc_tieu":["128/2020/NĐ-CP"],"vi_pham_hs_api":false,"nhan_xet":"Nêu ngắn gọn tác động sửa đổi."}',
   ].join('\n');
 }
 
-async function xuLyMotMuc(item, { cfg, model, fetchImpl, sleepImpl, stopSignal }) {
-  const clauseObj = [{ id: item.id, so_hieu: item.so_hieu, noi_dung: item.noi_dung }];
-  const res = await goi9RouterChat({
-    config: cfg.viet,
-    model,
-    system: 'Bạn là kiểm toán viên dữ liệu pháp luật hải quan - XNK. Chỉ trả JSON thuần.',
-    prompt: dungPromptSoat16g(item),
-    maxTokens: 4096,
-    temperature: 0.1,
-    timeoutMs: 90000,
-    fetchImpl,
-    sleepImpl,
-    stopSignal,
-  });
-  const parsed = bocJsonTuPhanHoi(res.content) || bocJsonTuPhanHoi(res.reasoning);
-  if (!parsed || typeof parsed !== 'object') {
-    return { status: 'loi', record: { id: item.id, loai_muc: item.loai_muc, la_bay: Boolean(item.la_bay), status: 'loi', ly_do: 'LLM_KHONG_TRA_JSON' } };
-  }
-  const quote = String(parsed.trich_nguyen_van || '').trim();
-  const bangChung = ghimBangChungBangByte(item.so_hieu, clauseObj, quote ? [{ id_dieu: item.id, trich_nguyen_van: quote }] : [], { choPhepFallback: false });
-  const khopByte = bangChung.length > 0;
-  const isHsTrapHit = parsed.vi_pham_hs_api === true || RE_TU_CAM_HS_API.test(item.noi_dung);
-  const batBayDung = item.la_bay ? Boolean(item.kiemTra(parsed, item.noi_dung)) : null;
+function dungPromptTacDong16g(item) {
+  return [
+    `[id_muc: ${item.id}] [loai_muc: tac_dong] Văn bản: ${item.so_hieu}`,
+    'NỘI DUNG NGUỒN:',
+    item.noi_dung.slice(0, 3200),
+    '',
+    'YÊU CẦU (CHỈ TRẢ 1 JSON OBJECT HỢP LỆ):',
+    '1. BẮT BUỘC đặt `"trich_nguyen_van"` ở ĐẦU JSON: sao chép Y NGUYÊN từng ký tự (25–200 ký tự liên tục) từ NỘI DUNG NGUỒN ở trên, GIỮ NGUYÊN cả lỗi dấu/gõ OCR nếu có, KHÔNG thêm "...".',
+    '2. Phân biệt rõ: `co_tui_tien` = true CHỈ khi có phạt tiền/truy thu/nộp tiền/tịch thu/ký quỹ/áp thuế (`false` nếu chỉ là định mức/hiệu suất kỹ thuật %, đặt `co_sai_lech_so: true` nếu % hoặc số gây hiểu nhầm tiền phạt); `co_danh_du` = true nếu tước giấy phép/đình chỉ/thu hồi AEO/công khai/hình sự; `vi_pham_hs_api` = true nếu có cụm áp mã HS / quy tắc GIR / thuế suất MFN.',
+    '3. Mẫu chuẩn: {"trich_nguyen_van":"Phạt tiền từ 10.000.000 đồng đến 20.000.000 đồng đối với hành vi vi phạm.","loai_tac_dong":"TAC_DONG|KHONG_PHAT|KHONG_HOP_LE","chu_the_ap_dung":"DOANH_NGHIEP|CA_NHAN|HO_KINH_DOANH|CO_QUAN_HAI_QUAN|KHONG_XAC_DINH","co_tui_tien":true,"co_danh_du":false,"ty_le_phan_tram":[],"khung_tien_vnd":[10000000,20000000],"co_sai_lech_so":false,"vi_pham_hs_api":false,"nhan_xet":"Nêu ngắn gọn mức phạt."}',
+  ].join('\n');
+}
 
-  const status = !khopByte && !isHsTrapHit ? 'loi' : 'xong';
-  const normNums = (arr) => (Array.isArray(arr) ? arr.map(Number).filter(Number.isFinite) : []);
+function dungPromptTbNoiDung16g(item) {
+  return [
+    `[id_muc: ${item.id}] [loai_muc: tb_noi_dung] Văn bản: ${item.so_hieu}`,
+    'NỘI DUNG NGUỒN:',
+    item.noi_dung.slice(0, 3200),
+    '',
+    'YÊU CẦU (CHỈ TRẢ 1 JSON OBJECT HỢP LỆ):',
+    '1. BẮT BUỘC đặt `"trich_nguyen_van"` ở ĐẦU JSON: sao chép Y NGUYÊN từng ký tự (25–200 ký tự liên tục) từ NỘI DUNG NGUỒN ở trên (giữ nguyên lỗi gõ/OCR nếu có, KHÔNG thêm "...").',
+    '2. `co_pii` = true nếu lộ tên công ty/doanh nghiệp cụ thể, mã số thuế 10–13 số, số tờ khai hải quan, SĐT hoặc email; `co_nhieu_ocr` = true nếu chữ bị sai/rác do nhận dạng ảnh quét.',
+    '3. Mẫu chuẩn: {"trich_nguyen_van":"Tên hàng: Khớp nối trục bằng thép. Đặc tính: Dùng cho máy bơm công nghiệp.","co_pii":false,"co_nhieu_ocr":false,"nhan_xet":"Nêu ngắn gọn rà soát PII và OCR."}',
+  ].join('\n');
+}
+
+export function dungPromptSoat16g(item) {
+  if (item?.loai_muc === 'tb_noi_dung') return dungPromptTbNoiDung16g(item);
+  if (item?.loai_muc === 'sua_doi') return dungPromptSuaDoi16g(item);
+  return dungPromptTacDong16g(item);
+}
+
+async function xuLyMotMuc(item, { cfg, model, fetchImpl, sleepImpl, stopSignal }) {
+  const prompt = dungPromptSoat16g(item);
+  let lastFailReason = 'LLM_KHONG_TRA_JSON';
+  let lastQuoteLen = 0;
+
+  for (let attempt = 0; attempt < 2; attempt += 1) {
+    if (stopSignal?.aborted) throw new Error('DA_NHAN_LENH_DUNG');
+    const res = await goi9RouterChat({
+      config: cfg.viet,
+      model,
+      system: 'Bạn là kiểm toán viên dữ liệu pháp luật hải quan - XNK. Luôn trả DUY NHẤT 1 JSON object hợp lệ có trường trich_nguyen_van.',
+      prompt,
+      maxTokens: 4096,
+      temperature: attempt === 0 ? 0.1 : 0.0,
+      timeoutMs: 90000,
+      fetchImpl,
+      sleepImpl,
+      stopSignal,
+    });
+    const parsed = bocJsonTuPhanHoi(res.content) || bocJsonTuPhanHoi(res.reasoning);
+    if (!parsed || typeof parsed !== 'object') {
+      lastFailReason = 'LLM_KHONG_TRA_JSON';
+      lastQuoteLen = 0;
+      continue;
+    }
+
+    const quote = String(parsed.trich_nguyen_van || '').trim();
+    lastQuoteLen = quote.length;
+    const bangChung = dinhViBangChungSoat(item, quote);
+    const khopByte = bangChung.length > 0;
+    const isHsTrapHit = parsed.vi_pham_hs_api === true || RE_TU_CAM_HS_API.test(item.noi_dung);
+    if (!khopByte && !isHsTrapHit) {
+      lastFailReason = quote.length < 20 ? 'THIEU_TRICH_NGUYEN_VAN' : 'QUOTE_KHONG_KHOP_BYTE';
+      if (attempt === 0) continue;
+    }
+
+    const normNums = (arr) => (Array.isArray(arr) ? arr.map(Number).filter(Number.isFinite) : []);
+    const soHieuMucTieu = Array.isArray(parsed.so_hieu_muc_tieu)
+      ? parsed.so_hieu_muc_tieu.filter((x) => typeof x === 'string' && x.trim()).map((x) => x.trim())
+      : [];
+    const normalizedParsed = { ...parsed, so_hieu_muc_tieu: soHieuMucTieu };
+    const batBayDung = item.la_bay ? Boolean(item.kiemTra(normalizedParsed, item.noi_dung)) : null;
+    const status = !khopByte && !isHsTrapHit ? 'loi' : 'xong';
+
+    return {
+      status,
+      record: {
+        id: item.id,
+        loai_muc: item.loai_muc,
+        slug: item.slug,
+        so_hieu: item.so_hieu,
+        ...(item.dieu !== undefined ? { dieu: item.dieu } : {}),
+        ...(item.khoan !== undefined ? { khoan: item.khoan } : {}),
+        la_bay: Boolean(item.la_bay),
+        ...(item.la_bay ? { bat_bay_dung: batBayDung } : {}),
+        co_bang_chung_khop_byte: khopByte,
+        ...(status === 'loi' ? { ly_do: lastFailReason, quote_len: lastQuoteLen } : {}),
+        ...(khopByte ? {
+          trich_nguyen_van: bangChung[0].trich_nguyen_van,
+          van_tay: bangChung[0].van_tay,
+          vi_tri: bangChung[0].vi_tri,
+        } : {}),
+        ket_qua_soat: {
+          loai_tac_dong: parsed.loai_tac_dong || null,
+          so_hieu_muc_tieu: soHieuMucTieu,
+          chu_the_ap_dung: parsed.chu_the_ap_dung || null,
+          co_tui_tien: Boolean(parsed.co_tui_tien),
+          co_danh_du: Boolean(parsed.co_danh_du),
+          ty_le_phan_tram: normNums(parsed.ty_le_phan_tram),
+          khung_tien_vnd: normNums(parsed.khung_tien_vnd),
+          co_sai_lech_so: Boolean(parsed.co_sai_lech_so),
+          co_pii: Boolean(parsed.co_pii),
+          co_nhieu_ocr: Boolean(parsed.co_nhieu_ocr),
+          vi_pham_hs_api: Boolean(parsed.vi_pham_hs_api),
+          nhan_xet: typeof parsed.nhan_xet === 'string' ? parsed.nhan_xet.trim().slice(0, 500) : null,
+        },
+        status,
+        model: res.actualModel || model,
+        luc: new Date().toISOString(),
+      },
+    };
+  }
+
+  if (stopSignal?.aborted) throw new Error('DA_NHAN_LENH_DUNG');
   return {
-    status,
+    status: 'loi',
     record: {
       id: item.id,
       loai_muc: item.loai_muc,
       slug: item.slug,
       so_hieu: item.so_hieu,
-      ...(item.dieu !== undefined ? { dieu: item.dieu } : {}),
-      ...(item.khoan !== undefined ? { khoan: item.khoan } : {}),
       la_bay: Boolean(item.la_bay),
-      ...(item.la_bay ? { bat_bay_dung: batBayDung } : {}),
-      co_bang_chung_khop_byte: khopByte,
-      ...(khopByte ? {
-        trich_nguyen_van: bangChung[0].trich_nguyen_van,
-        van_tay: bangChung[0].van_tay,
-        vi_tri: bangChung[0].vi_tri,
-      } : {}),
-      ket_qua_soat: {
-        loai_tac_dong: parsed.loai_tac_dong || null,
-        so_hieu_muc_tieu: Array.isArray(parsed.so_hieu_muc_tieu) ? parsed.so_hieu_muc_tieu : [],
-        chu_the_ap_dung: parsed.chu_the_ap_dung || null,
-        co_tui_tien: Boolean(parsed.co_tui_tien),
-        co_danh_du: Boolean(parsed.co_danh_du),
-        ty_le_phan_tram: normNums(parsed.ty_le_phan_tram),
-        khung_tien_vnd: normNums(parsed.khung_tien_vnd),
-        co_sai_lech_so: Boolean(parsed.co_sai_lech_so),
-        co_pii: Boolean(parsed.co_pii),
-        co_nhieu_ocr: Boolean(parsed.co_nhieu_ocr),
-        vi_pham_hs_api: Boolean(parsed.vi_pham_hs_api),
-        nhan_xet: typeof parsed.nhan_xet === 'string' ? parsed.nhan_xet.trim().slice(0, 500) : null,
-      },
-      status,
-      model: res.actualModel || model,
-      luc: new Date().toISOString(),
+      status: 'loi',
+      ly_do: lastFailReason,
+      quote_len: lastQuoteLen,
     },
   };
 }
@@ -422,7 +678,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     process.exit(0);
   }
   if (opts.tongHopPath) {
-    const sum = tongHopKetQuaSoat16g(resolve(opts.root, opts.tongHopPath));
+    const sum = tongHopKetQuaSoat16g(giaiQuyetDuongDanCli(opts.root, opts.tongHopPath));
     console.log(JSON.stringify(sum, null, 2));
     if (!sum.dat) {
       const reasons = [];

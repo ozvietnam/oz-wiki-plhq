@@ -341,6 +341,78 @@ try {
     && badFlagThrew === true,
     JSON.stringify({ s5: s5.bay, s0: s0.bay, sDup: sDup.trung_lap, exit5, cliEq, badFlagThrew }),
   );
+
+  // 7. --loc-theo-vao chỉ chạy đúng danh sách ID trong vao.jsonl + retry 1 lần khi JSON hỏng + --tong-hop kiểm đủ bao phủ --vao
+  const subVao = join(tmp, 'sub-vao.jsonl');
+  const subKq = join(tmp, 'sub-kq.jsonl');
+  const keptTrapIds = rows.filter((r) => r.la_bay).map((r) => r.id);
+  const subIds = ['wiki:sources/89-2026-tt-bxd', ...keptTrapIds];
+  writeFileSync(subVao, `${subIds.map((id) => JSON.stringify({ id })).join('\n')}\n`, 'utf8');
+  let badSourceCalls = 0;
+  const subRes = await chayKiemWikiNguonAGpu({
+    root: tmp,
+    url: 'http://127.0.0.1:11437',
+    model: 'qwen3.5:9b',
+    ketQuaPath: subKq,
+    xuatVaoPath: subVao,
+    locTheoVao: true,
+    sleepImpl: async () => {},
+    fetchImpl: async (_u, init) => {
+      const msg = String(JSON.parse(init.body).messages.find((m) => m.role === 'user')?.content || '');
+      if (msg.includes('89-2026-tt-bxd.md')) {
+        badSourceCalls += 1;
+        if (badSourceCalls === 1) {
+          return new Response(JSON.stringify({ model: 'qwen3.5:9b', message: { content: 'BROKEN' } }), { status: 200 });
+        }
+      }
+      if (msg.includes('Thông tin chính xác từ nguồn A')) {
+        return new Response(JSON.stringify({ model: 'qwen3.5:9b', message: { content: JSON.stringify({ ket_luan: 'KHOP', loi_phat_hien: [] }) } }), { status: 200 });
+      }
+      return new Response(JSON.stringify({
+        model: 'qwen3.5:9b',
+        message: { content: JSON.stringify({ ket_luan: 'SAI_LECH', loi_phat_hien: [{ loai: 'MAU_THUAN_DIEU', mo_ta: 'Lệch.', id_dieu: 'vb:89-2026-tt-bxd:d:1', trich_nguyen_van: cl1 }] }) },
+      }), { status: 200 });
+    },
+  });
+  const subSum = tongHopKetQuaKiemWiki(subKq, { vaoPath: subVao });
+  const subVaoPlus = join(tmp, 'sub-vao-plus.jsonl');
+  writeFileSync(subVaoPlus, `${[...subIds, 'wiki:concepts/vlxd-test'].map((id) => JSON.stringify({ id })).join('\n')}\n`, 'utf8');
+  const subSumMissing = tongHopKetQuaKiemWiki(subKq, { vaoPath: subVaoPlus });
+  let missingVaoThrew = false;
+  try {
+    tongHopKetQuaKiemWiki(subKq, { vaoPath: join(tmp, 'khong-ton-tai.jsonl') });
+  } catch {
+    missingVaoThrew = true;
+  }
+  let locMissingThrew = false;
+  try {
+    await chayKiemWikiNguonAGpu({
+      root: tmp,
+      xuatVaoPath: join(tmp, 'khong-ton-tai.jsonl'),
+      locTheoVao: true,
+      dryRun: true,
+    });
+  } catch {
+    locMissingThrew = true;
+  }
+  const locLimitRes = await chayKiemWikiNguonAGpu({
+    root: tmp,
+    xuatVaoPath: subVao,
+    locTheoVao: true,
+    limit: 2,
+    dryRun: true,
+  });
+  check(
+    '7. --loc-theo-vao lọc đúng 7/8 mục, retry JSON lỗi, khóa --vao thiếu & áp --limit sau lọc',
+    subRes.thong_ke.ung_vien === 7
+    && subRes.thong_ke.da_xong === 7
+    && badSourceCalls === 2
+    && subSum.bay.dat === true && subSum.thieu_so_voi_vao === 0
+    && subSumMissing.thieu_so_voi_vao === 1 && subSumMissing.bay.dat === false
+    && missingVaoThrew && locMissingThrew
+    && locLimitRes.tong_ung_vien === 2,
+    JSON.stringify({ tk: subRes.thong_ke, badSourceCalls, subSum: subSum.bay, miss: subSumMissing.thieu_so_voi_vao, missingVaoThrew, locMissingThrew, locLimitRes }),
+  );
 } finally {
   rmSync(tmp, { recursive: true, force: true });
 }

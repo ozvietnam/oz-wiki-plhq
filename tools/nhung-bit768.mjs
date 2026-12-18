@@ -680,7 +680,9 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   };
   const root = argVal('--root') ? resolve(argVal('--root')) : ROOT;
   if (argVal('--tong-hop')) {
-    const sum = tongHopKetQuaNhung(resolve(root, argVal('--tong-hop')));
+    const p = argVal('--tong-hop');
+    const resolvedTongHop = existsSync(resolve(process.cwd(), p)) ? resolve(process.cwd(), p) : resolve(root, p);
+    const sum = tongHopKetQuaNhung(resolvedTongHop);
     console.log(JSON.stringify(sum, null, 2));
     process.exit(sum.dat ? 0 : 1);
   }

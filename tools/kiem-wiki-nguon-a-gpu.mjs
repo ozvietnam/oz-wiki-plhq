@@ -520,7 +520,7 @@ export async function xuLyMotTrangWiki(item, {
 }
 
 /** Tổng hợp và chấm điểm tệp `ket-qua.jsonl` (bộ bẫy + lệch wiki). */
-export function tongHopKetQuaKiemWiki(ketQuaPath) {
+export function tongHopKetQuaKiemWiki(ketQuaPath, { vaoPath = null } = {}) {
   if (!ketQuaPath || !existsSync(ketQuaPath)) {
     throw new Error(`Không tìm thấy tệp kết quả: ${ketQuaPath}`);
   }
@@ -549,10 +549,22 @@ export function tongHopKetQuaKiemWiki(ketQuaPath) {
   const canhBao = thatSu.filter((r) => r.ket_luan === 'CANH_BAO');
   const khop = thatSu.filter((r) => r.ket_luan === 'KHOP');
 
+  let vaoTong = null;
+  let thieuSoVoiVao = 0;
+  if (vaoPath) {
+    if (!existsSync(vaoPath)) {
+      throw new Error(`Không tìm thấy tệp đầu vào: ${vaoPath}`);
+    }
+    const vaoIds = [...docKetQuaDaXong(vaoPath)];
+    vaoTong = vaoIds.length;
+    thieuSoVoiVao = vaoIds.filter((id) => !seen.has(id)).length;
+  }
+
   return {
     tong_dong_duy_nhat: rows.length,
     trung_lap: trungLap,
-    bay: { tong: bay.length, dung: bayDung, dat: bay.length > 0 && bayDung === bay.length },
+    ...(vaoTong !== null ? { vao_tong: vaoTong, thieu_so_voi_vao: thieuSoVoiVao } : {}),
+    bay: { tong: bay.length, dung: bayDung, dat: bay.length > 0 && bayDung === bay.length && thieuSoVoiVao === 0 },
     trang_that: { tong: thatSu.length, khop: khop.length, canh_bao: canhBao.length, sai_lech: saiLech.length },
     danh_sach_sai_lech: saiLech.map((r) => ({ id: r.id, path: r.path, loi_tat_dinh: r.loi_tat_dinh, loi_phat_hien: r.loi_phat_hien })),
     danh_sach_canh_bao: canhBao.slice(0, 30).map((r) => ({ id: r.id, path: r.path, loi_phat_hien: r.loi_phat_hien })),
@@ -567,6 +579,7 @@ export async function chayKiemWikiNguonAGpu({
   slug = null,
   baoGomBay = true,
   chiBay = false,
+  locTheoVao = false,
   concurrency = docLuongKiem(),
   model = process.env.OZ_GPU_MODEL || MAC_DINH_MODEL_KIEM,
   url = null,
@@ -580,9 +593,18 @@ export async function chayKiemWikiNguonAGpu({
   sleepImpl = nguSleep,
   stopSignal = null,
 } = {}) {
-  const resolvedKetQua = ketQuaPath ? resolve(root, ketQuaPath) : null;
-  const resolvedXuatVao = xuatVaoPath ? resolve(root, xuatVaoPath) : null;
+  const pickInputPath = (p) => {
+    if (!p) return null;
+    const fromCwd = resolve(process.cwd(), p);
+    return existsSync(fromCwd) ? fromCwd : resolve(root, p);
+  };
+  const resolvedKetQua = pickInputPath(ketQuaPath);
+  const resolvedXuatVao = pickInputPath(xuatVaoPath);
   const doneIds = docKetQuaDaXong(resolvedKetQua);
+
+  if (locTheoVao && (!resolvedXuatVao || !existsSync(resolvedXuatVao))) {
+    throw new Error(`Thiếu tệp --vao hợp lệ khi bật --loc-theo-vao: ${xuatVaoPath || '(trống)'}`);
+  }
 
   const so = napSo(root);
   if (resolvedXuatVao && !existsSync(resolvedXuatVao)) {
@@ -593,15 +615,20 @@ export async function chayKiemWikiNguonAGpu({
     );
   }
 
-  const { items } = thuThapUngVienKiemWiki(so, root, {
+  let { items } = thuThapUngVienKiemWiki(so, root, {
     loai,
     baoGomBay,
     chiBay,
     slug,
-    limit,
+    limit: locTheoVao ? 0 : limit,
     doneIds,
     today,
   });
+  if (locTheoVao) {
+    const allowedIds = docKetQuaDaXong(resolvedXuatVao);
+    items = items.filter((x) => allowedIds.has(x.id));
+    if (limit > 0) items = items.slice(0, limit);
+  }
 
   if (dryRun) {
     return {
@@ -627,18 +654,24 @@ export async function chayKiemWikiNguonAGpu({
       cursor += 1;
       if (idx >= items.length) break;
       const item = items[idx];
-      try {
-        const res = await xuLyMotTrangWiki(item, { cfg, model, fetchImpl, sleepImpl, stopSignal });
-        if (res.status === 'xong') {
-          xong.push(res.record);
-          ghiDongKetQua(resolvedKetQua, res.record, doneIds);
-        } else {
-          thatBai.push(res.record);
+      let hoanThanh = false;
+      let lastErrRec = null;
+      for (let lan = 0; lan < 2 && !stopSignal?.aborted; lan += 1) {
+        try {
+          const res = await xuLyMotTrangWiki(item, { cfg, model, fetchImpl, sleepImpl, stopSignal });
+          if (res.status === 'xong') {
+            xong.push(res.record);
+            ghiDongKetQua(resolvedKetQua, res.record, doneIds);
+            hoanThanh = true;
+            break;
+          }
+          lastErrRec = res.record;
+        } catch (err) {
+          if (stopSignal?.aborted || err?.message === 'DA_NHAN_LENH_DUNG') break;
+          lastErrRec = { id: item.id, path: item.path, ly_do: 'LOI_KET_NOI_GPU', chi_tiet: err?.message || String(err) };
         }
-      } catch (err) {
-        if (stopSignal?.aborted || err?.message === 'DA_NHAN_LENH_DUNG') break;
-        thatBai.push({ id: item.id, path: item.path, ly_do: 'LOI_KET_NOI_GPU', chi_tiet: err?.message || String(err) });
       }
+      if (!hoanThanh && lastErrRec && !stopSignal?.aborted) thatBai.push(lastErrRec);
     }
   }));
 
@@ -677,6 +710,7 @@ export function docThamSoCliKiemWiki(argv) {
     kieu: null,
     ketQuaPath: process.env.OZ_GPU_KET_QUA || null,
     xuatVaoPath: null,
+    locTheoVao: false,
     tongHopPath: null,
     dryRun: false,
     json: false,
@@ -713,6 +747,7 @@ export function docThamSoCliKiemWiki(argv) {
     else if (a === '--kieu' && expanded[i + 1]) opts.kieu = expanded[++i].trim();
     else if (a === '--ket-qua' && expanded[i + 1]) opts.ketQuaPath = expanded[++i].trim();
     else if ((a === '--xuat-vao' || a === '--vao') && expanded[i + 1]) opts.xuatVaoPath = expanded[++i].trim();
+    else if (a === '--loc-theo-vao') opts.locTheoVao = true;
     else if (a === '--tong-hop' && expanded[i + 1]) opts.tongHopPath = expanded[++i].trim();
     else if (a === '--dry-run') opts.dryRun = true;
     else if (a === '--json') opts.json = true;
@@ -731,7 +766,10 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     process.exit(0);
   }
   if (opts.tongHopPath) {
-    const summary = tongHopKetQuaKiemWiki(resolve(opts.root, opts.tongHopPath));
+    const pickPath = (p) => (existsSync(resolve(process.cwd(), p)) ? resolve(process.cwd(), p) : resolve(opts.root, p));
+    const summary = tongHopKetQuaKiemWiki(pickPath(opts.tongHopPath), {
+      vaoPath: opts.xuatVaoPath ? pickPath(opts.xuatVaoPath) : null,
+    });
     console.log(JSON.stringify(summary, null, 2));
     process.exit(summary.trung_lap > 0 || !summary.bay.dat ? 1 : 0);
   }
@@ -754,6 +792,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     kieu: opts.kieu,
     ketQuaPath: opts.ketQuaPath,
     xuatVaoPath: opts.xuatVaoPath,
+    locTheoVao: opts.locTheoVao,
     dryRun: opts.dryRun,
     stopSignal: stopController.signal,
   });
