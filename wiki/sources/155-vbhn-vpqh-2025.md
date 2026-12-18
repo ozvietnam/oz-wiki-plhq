@@ -8,7 +8,7 @@ ngay_ban_hanh: "2025-09-09"
 hieu_luc_tu: "2025-09-09"
 tinh_trang: CON_HIEU_LUC
 created: "2026-11-22"
-updated: "2026-11-22"
+updated: "2026-12-18"
 authors:
   - "Văn phòng Quốc hội"
 year: 2025
@@ -99,6 +99,7 @@ Văn bản hợp nhất số `155/VBHN-VPQH` do Văn phòng Quốc hội xác th
 ## Quan hệ hiệu lực
 
 - **Hợp nhất từ 05 Luật:** [[sources/50-2005-qh11]], [[sources/36-2009-qh12]], [[sources/42-2019-qh14]], [[sources/07-2022-qh15]], [[sources/93-2025-qh15]].
+- **Sửa đổi sau mốc hợp nhất:** Từ `01/04/2026`, Luật SHTT được sửa đổi, bổ sung thêm 71 khoản và bãi bỏ 08 điều bởi [[sources/131-2025-qh15]] (nên đọc kết hợp khi tra cứu hiện hành).
 - **Liên kết pháp luật hải quan:** [[sources/54-vbhn-vpqh]] (Luật Hải quan hợp nhất về thẩm quyền tạm dừng làm thủ tục hải quan đối với hàng hóa có dấu hiệu xâm phạm SHTT).
 
 ---

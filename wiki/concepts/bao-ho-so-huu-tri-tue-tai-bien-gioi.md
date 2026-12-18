@@ -3,11 +3,12 @@ id: bao-ho-so-huu-tri-tue-tai-bien-gioi
 title: Bảo hộ quyền sở hữu trí tuệ tại biên giới và kiểm soát hàng giả XNK
 type: concept
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-18
 key_sources:
   - 54-2014-qh13
   - 50-2005-qh11
   - 07-2022-qh15
+  - 131-2025-qh15
   - 13-2015-tt-btc
   - 13-2020-tt-btc
   - 06-2026-tt-btc
@@ -30,7 +31,7 @@ tags:
 
 ## Definition
 
-**Bảo hộ quyền sở hữu trí tuệ (SHTT) tại biên giới** là cơ chế kiểm tra, giám sát và tạm dừng làm thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu có dấu hiệu xâm phạm quyền SHTT hoặc là hàng giả mạo nhãn hiệu, chỉ dẫn địa lý, sao chép lậu. Hệ thống pháp lý hiện hành gồm Điều 73–76 Luật Hải quan [[sources/54-2014-qh13|54/2014/QH13]], Điều 216–218 Luật SHTT [[sources/50-2005-qh11|50/2005/QH11]] (sửa đổi tại [[sources/07-2022-qh15|07/2022/QH15]]), Thông tư [[sources/13-2015-tt-btc|13/2015/TT-BTC]] được sửa đổi bởi [[sources/13-2020-tt-btc|13/2020/TT-BTC]] và [[sources/06-2026-tt-btc|06/2026/TT-BTC]] (hiệu lực `01/03/2026`). Đây là trụ cột tri thức pháp lý cho hệ thống `oz-shtt` và hồ sơ tuân thủ lô hàng (`ho-so-tuan-thu@1`).
+**Bảo hộ quyền sở hữu trí tuệ (SHTT) tại biên giới** là cơ chế kiểm tra, giám sát và tạm dừng làm thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu có dấu hiệu xâm phạm quyền SHTT hoặc là hàng giả mạo nhãn hiệu, chỉ dẫn địa lý, sao chép lậu. Hệ thống pháp lý hiện hành gồm Điều 73–76 Luật Hải quan [[sources/54-2014-qh13|54/2014/QH13]], Điều 216–218 Luật SHTT [[sources/50-2005-qh11|50/2005/QH11]] (sửa đổi tại [[sources/07-2022-qh15|07/2022/QH15]] và [[sources/131-2025-qh15|131/2025/QH15]]), Thông tư [[sources/13-2015-tt-btc|13/2015/TT-BTC]] được sửa đổi bởi [[sources/13-2020-tt-btc|13/2020/TT-BTC]] và [[sources/06-2026-tt-btc|06/2026/TT-BTC]] (hiệu lực `01/03/2026`). Đây là trụ cột tri thức pháp lý cho hệ thống `oz-shtt` và hồ sơ tuân thủ lô hàng (`ho-so-tuan-thu@1`).
 
 ## Ba cơ chế kiểm soát SHTT qua biên giới
 
@@ -54,7 +55,7 @@ tags:
 ## Key sources
 
 - [[sources/54-2014-qh13]] — Luật Hải quan (Điều 73–76).
-- [[sources/50-2005-qh11]] & [[sources/07-2022-qh15]] — Luật Sở hữu trí tuệ (Điều 216–218).
+- [[sources/50-2005-qh11]], [[sources/07-2022-qh15]] & [[sources/131-2025-qh15]] — Luật Sở hữu trí tuệ (Điều 211, 216–218, trách nhiệm nền tảng số Điều 198b và tiêu hủy hàng giả mạo Điều 202 từ `01/04/2026`).
 - [[sources/13-2015-tt-btc]], [[sources/13-2020-tt-btc]], [[sources/06-2026-tt-btc]] — Quy trình giám sát, tạm dừng chủ động Điều 10a và TMĐT Điều 14a.
 - [[sources/99-2013-nd-cp]], [[sources/46-2024-nd-cp]], [[sources/98-2020-nd-cp]] — Chế tài xử phạt vi phạm SHTT và hàng giả.
 - [[sources/37-2026-nd-cp]] — Quy định hiện hành về nhãn hàng hóa và nhãn phụ tiếng Việt.
