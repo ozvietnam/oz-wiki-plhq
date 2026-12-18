@@ -134,6 +134,69 @@ export const DANH_SACH_PHIEU_68_TRO_DI = [
   }),
 ];
 
+export const DANH_SACH_PHIEU_16G_DEM = [
+  taoPhieu({
+    ten: 'nhung-bit768-gia-tang-16g-v2',
+    lan: '16g',
+    moHinh: 'nomic-embed-text-v2-moe:latest',
+    luong: 1,
+    uocPhut: 25,
+    chiDem: false,
+    scriptLenh: 'node repo/tools/nhung-bit768.mjs --gia-tang --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/nhung-bit768.mjs --tong-hop "$OZ_GPU_KET_QUA"',
+    docKetQua: 'Tư lệnh oz-wiki-plhq thu hoạch plhq-bit768.bin và plhq-bit768.meta.json tại /home/oz/gpu-viec/oz-wiki-plhq/nhung-bit768-gia-tang-16g-v2/repo/data/embed-bit768/ khi đạt 0 lỗi rồi mở PR.',
+    boThiMat: 'Các văn bản vừa bổ sung tuần này không được lập chỉ mục nghĩa khiến câu hỏi thực tế của doanh nghiệp bị tìm sót.',
+    moTaCeo: 'Cập nhật bộ tìm kiếm theo ý nghĩa cho các văn bản quy phạm và điều khoản mới vừa bổ sung vào kho.',
+  }),
+  taoPhieu({
+    ten: 'nhung-bit768-bge-m3-16g',
+    lan: '16g',
+    moHinh: 'bge-m3:latest',
+    luong: 1,
+    uocPhut: 60,
+    chiDem: false,
+    scriptLenh: 'node repo/tools/nhung-bit768.mjs --khong-tien-to --batch-size 32 --out-dir "$PWD/out" --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/nhung-bit768.mjs --tong-hop "$OZ_GPU_KET_QUA"',
+    docKetQua: 'Tư lệnh oz-wiki-plhq đo recall tại /home/oz/gpu-viec/oz-wiki-plhq/nhung-bit768-bge-m3-16g/out/ để đánh giá nâng hạng theo docs/RADAR.md.',
+    boThiMat: 'Không có số liệu đối chứng độ chính xác tìm kiếm đa ngữ nên dễ giữ mô hình kém nhạy với từ ngữ đời thường của người khai.',
+    moTaCeo: 'Thử nghiệm lập chỉ mục tìm kiếm đa ngữ bộ luật hải quan bằng phương án mới để so sánh độ chính xác.',
+  }),
+  taoPhieu({
+    ten: 'nhung-bit768-qwen3-16g',
+    lan: '16g',
+    moHinh: 'qwen3-embedding:0.6b',
+    luong: 1,
+    uocPhut: 50,
+    chiDem: false,
+    scriptLenh: 'node repo/tools/nhung-bit768.mjs --khong-tien-to --batch-size 32 --out-dir "$PWD/out" --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/nhung-bit768.mjs --tong-hop "$OZ_GPU_KET_QUA"',
+    docKetQua: 'Tư lệnh oz-wiki-plhq đo recall tại /home/oz/gpu-viec/oz-wiki-plhq/nhung-bit768-qwen3-16g/out/ đối chiếu cùng bộ chuẩn câu hỏi nghiệp vụ.',
+    boThiMat: 'Bỏ lỡ cơ hội so sánh tốc độ và độ trúng ngữ nghĩa gọn nhẹ hơn cho bản phát hành tra cứu ngoại tuyến.',
+    moTaCeo: 'Đo thử nghiệm tốc độ và độ chính xác bộ lập chỉ mục tìm kiếm gọn nhẹ trên toàn bộ kho văn bản.',
+  }),
+  taoPhieu({
+    ten: 'soat-sua-doi-va-tac-dong-16g',
+    lan: '16g',
+    moHinh: 'qwen3.5:9b',
+    luong: 1,
+    uocPhut: 120,
+    chiDem: false,
+    scriptLenh: 'node repo/tools/soat-nghi-dinh-va-tac-dong-gpu.mjs --che-do quy-pham --resume --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/soat-nghi-dinh-va-tac-dong-gpu.mjs --tong-hop "$OZ_GPU_KET_QUA"',
+    docKetQua: 'Tư lệnh oz-wiki-plhq đọc /home/oz/gpu-viec/oz-wiki-plhq/soat-sua-doi-va-tac-dong-16g/ket-qua.jsonl khi đạt 6/6 bẫy để bổ sung cạnh sửa đổi và vá lỗi cắt số tiền phạt.',
+    boThiMat: 'Cảnh báo tiền phạt hoặc nghĩa vụ doanh nghiệp từ luật gốc dễ bị bóc sót hoặc cắt nhầm tỷ lệ phần trăm, gây rủi ro tư vấn sai cho khách hàng.',
+    moTaCeo: 'Rà soát toàn bộ điều khoản xử phạt tiền, đình chỉ và sửa đổi luật để bắt sót nghĩa vụ đối với doanh nghiệp.',
+  }),
+  taoPhieu({
+    ten: 'soat-tb-tchq-noi-dung-16g',
+    lan: '16g',
+    moHinh: 'qwen3.5:9b',
+    luong: 1,
+    uocPhut: 60,
+    chiDem: false,
+    scriptLenh: 'node repo/tools/soat-nghi-dinh-va-tac-dong-gpu.mjs --che-do tb-noi-dung --resume --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/soat-nghi-dinh-va-tac-dong-gpu.mjs --tong-hop "$OZ_GPU_KET_QUA"',
+    docKetQua: 'Tư lệnh oz-wiki-plhq đọc /home/oz/gpu-viec/oz-wiki-plhq/soat-tb-tchq-noi-dung-16g/ket-qua.jsonl khi đạt 6/6 bẫy để lọc sạch rò rỉ tên doanh nghiệp và lỗi nhận dạng chữ trên 930 thông báo.',
+    boThiMat: 'Dữ liệu thông báo phân loại cũ có nguy cơ còn sót tên công ty, mã số thuế hoặc chữ lỗi ảnh quét trước khi đưa ra phục vụ tra cứu.',
+    moTaCeo: 'Kiểm tra sạch thông tin doanh nghiệp và lỗi chữ ảnh quét trên gần một nghìn thông báo kết quả phân loại cũ.',
+  }),
+];
+
 /** Kiểm tra một phiếu đăng ký việc GPU theo đủ 10 điều kiện bắt buộc `#68+`. */
 export function kiemTraPhieuGpuViec(phieu) {
   const loi = [];
@@ -274,9 +337,14 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const args = process.argv.slice(2);
   const slugIdx = args.indexOf('--slug');
   const slugFilter = slugIdx !== -1 && args[slugIdx + 1] ? args[slugIdx + 1].trim() : null;
+  const sourceList = args.includes('--bo-sung-16g')
+    ? DANH_SACH_PHIEU_16G_DEM
+    : args.includes('--tat-ca')
+      ? [...DANH_SACH_PHIEU_68_TRO_DI, ...DANH_SACH_PHIEU_16G_DEM]
+      : DANH_SACH_PHIEU_68_TRO_DI;
   const list = slugFilter
-    ? DANH_SACH_PHIEU_68_TRO_DI.filter((p) => p.ten === slugFilter)
-    : DANH_SACH_PHIEU_68_TRO_DI;
+    ? sourceList.filter((p) => p.ten === slugFilter)
+    : sourceList;
 
   const checked = list.map((p) => ({
     phieu: p,

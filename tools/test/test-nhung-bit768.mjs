@@ -20,7 +20,7 @@ import {
   nhungNgoaiTuyenQuaGpu,
   truyVanHammingBit768,
 } from '../lib/adapters/embed-bit768-adapter.mjs';
-import { chayNhungBit768, docCauHinh9Router, nhungTheoLoAnToan, taoVectorMock768, tongHopKetQuaNhung } from '../nhung-bit768.mjs';
+import { chayNhungBit768, docCauHinh9Router, kiemTraRecallBit768, nhungTheoLoAnToan, taoVectorMock768, thuThapMucNhungBit768, tongHopKetQuaNhung } from '../nhung-bit768.mjs';
 
 let pass = 0;
 let fail = 0;
@@ -347,6 +347,32 @@ try {
     r9.che_do === 'dry_run' && r9.tong_muc === 3 && vao9Lines.length === 3
       && !/(?<!\d)(?:\+?84|0)(?:3|5|7|8|9)\d{8}(?!\d)|(?<!\d)0\d{11}(?!\d)/.test(vao9Raw),
     JSON.stringify({ r9, vao9LinesLen: vao9Lines.length }),
+  );
+
+  // 10. --khong-tien-to (bge-m3 / qwen3-embedding) bỏ tiền tố search_document: & kiemTraRecallBit768 hỗ trợ outDir/khongTienTo
+  const itemsPrefix = thuThapMucNhungBit768(ROOT, undefined, { khongTienTo: false });
+  const itemsNoPrefix = thuThapMucNhungBit768(ROOT, undefined, { khongTienTo: true });
+  const seenRecallQueries = [];
+  const recallOut10 = await kiemTraRecallBit768({
+    root: ROOT,
+    outDir: embedDir,
+    limitQueries: 2,
+    model: 'bge-m3:latest',
+    khongTienTo: true,
+    embedFn: async (batch) => {
+      seenRecallQueries.push(...batch);
+      return batch.map(taoVectorMock768);
+    },
+  });
+  check(
+    '10. khongTienTo bỏ search_document:/search_query: & kiemTraRecallBit768 hỗ trợ outDir/embedFn',
+    itemsPrefix[0]?.text.startsWith('search_document: ')
+      && itemsNoPrefix.length === itemsPrefix.length
+      && !itemsNoPrefix[0]?.text.startsWith('search_document: ')
+      && seenRecallQueries.length === 2
+      && seenRecallQueries.every((q) => !q.startsWith('search_query: '))
+      && recallOut10.tong_cau === 2,
+    JSON.stringify({ p0: itemsPrefix[0]?.text.slice(0, 30), np0: itemsNoPrefix[0]?.text.slice(0, 30), seenRecallQueries, recallOut10 }),
   );
 } finally {
   rmSync(tmp7, { recursive: true, force: true });

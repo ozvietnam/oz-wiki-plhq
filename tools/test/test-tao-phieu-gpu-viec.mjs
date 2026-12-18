@@ -6,6 +6,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { ROOT } from '../lib/registry.mjs';
 import {
+  DANH_SACH_PHIEU_16G_DEM,
   DANH_SACH_PHIEU_68_TRO_DI,
   dungLenhCliGpuViec,
   kiemTraPhieuGpuViec,
@@ -79,6 +80,17 @@ check(
 // 3. Kiểm tra CLI trực tiếp exits 0 & không rò rỉ dữ liệu nhạy cảm
 const cliOut = execFileSync(process.execPath, [join(ROOT, 'tools', 'tao-phieu-gpu-viec.mjs')], { encoding: 'utf8' });
 check('3. CLI node tools/tao-phieu-gpu-viec.mjs chạy thành công (exit 0)', cliOut.includes('[OK] kiem-wiki-nguon-a-16g-v2'));
+
+const kt16g = DANH_SACH_PHIEU_16G_DEM.map((p) => ({ ten: p.ten, ...kiemTraPhieuGpuViec(p) }));
+const cli16gOut = execFileSync(process.execPath, [join(ROOT, 'tools', 'tao-phieu-gpu-viec.mjs'), '--bo-sung-16g'], { encoding: 'utf8' });
+check(
+  `3b. 5 phiếu bổ sung 16g (${kt16g.length}) đạt 10/10 điều kiện chuẩn #68+ & --bo-sung-16g exit 0`,
+  DANH_SACH_PHIEU_16G_DEM.length === 5
+    && kt16g.every((x) => x.hopLe)
+    && cli16gOut.includes('[OK] soat-sua-doi-va-tac-dong-16g')
+    && cli16gOut.includes('[OK] soat-tb-tchq-noi-dung-16g'),
+  JSON.stringify(kt16g.filter((x) => !x.hopLe)),
+);
 
 // 4. Kiểm tra ngân sách dòng/byte cho docs/roadmap.md (<= 80 dòng, <= 8 KB) & docs/activeContext.md (<= 60 dòng, <= 6 KB)
 const rmPath = join(ROOT, 'docs', 'roadmap.md');
