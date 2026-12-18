@@ -1,0 +1,52 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:124-2026-vbhn-tt-bnnmt",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "124/2026/VBHN-TT-BNNMT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/kiem-dich",
+    "kiem-tra-chuyen-nganh/bnnmt"
+  ],
+  "tom_tat_de_xuat": "Văn bản ban hành các Quy chuẩn kỹ thuật quốc gia về Kiểm dịch và Bảo vệ thực vật, bao gồm quy trình kiểm dịch côn trùng có ích nhập khẩu (QCVN 01-16:2010), điều tra sinh vật gây hại trên giống cây có múi nhập khẩu (QCVN 01-17:2010) và quy trình xông hơi khử trùng (QCVN 01-19:2010). Thông tư này có hiệu lực thi hành sau 6 tháng kể từ ngày ký ban hành.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với các đoạn trích: nội dung về 3 quy chuẩn (QCVN 01-16, QCVN 01-17, QCVN 01-19) và thời điểm có hiệu lực sau 6 tháng đều khớp nguyên văn. Không chứa từ ngữ thuộc phạm vi phân loại HS.",
+    "thoi_diem_tao": "2026-12-17T20:41:26.754Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "124/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:124-2026-vbhn-tt-bnnmt:d:1",
+      "vi_tri": [
+        152,
+        302
+      ],
+      "trich_nguyen_van": "Quy chuẩn Kỹ thuật quốc gia về Quy trình kiểm dịch côn trùng có ích nhập khẩu trong khu cách ly kiểm dịch thực vật Ký hiệu: QCVN 01-16 : 2010/BNNPTNT.",
+      "van_tay": "c87e148446e8bbf2731cc81df5b4e8ec346801a75a7627bab443a4f1e021cf04"
+    },
+    {
+      "so_hieu": "124/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:124-2026-vbhn-tt-bnnmt:d:1",
+      "vi_tri": [
+        306,
+        486
+      ],
+      "trich_nguyen_van": "Quy chuẩn Kỹ thuật quốc gia về Quy trình điều tra theo dõi sinh vật gây hại trên giống cây có múi nhập khẩu trong khu cách ly kiểm dịch thực vật Ký hiệu: QCVN 01-17 : 2010/BNNPTNT.",
+      "van_tay": "2d9943a5482fdc256c61c7d68cada74bb13887c81e941ac92133694fd2445475"
+    },
+    {
+      "so_hieu": "124/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:124-2026-vbhn-tt-bnnmt:d:2",
+      "vi_tri": [
+        0,
+        69
+      ],
+      "trich_nguyen_van": "Điều 2. Thông tư này có hiệu lực sau 6 tháng, kể từ ngày ký ban hành.",
+      "van_tay": "6c6fa47cc240036a744b82187682e491d634ea4db76d9ad09a1e2d655f6c6605"
+    }
+  ]
+}

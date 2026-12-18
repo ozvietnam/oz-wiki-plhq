@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:04-vbhn-bkhcn-2024",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "04/VBHN-BKHCN",
+  "nhanh": [
+    "hai-quan/kiem-tra-giam-sat"
+  ],
+  "tom_tat_de_xuat": "Văn bản quy định chi tiết và hướng dẫn thi hành việc xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp. Nội dung bao gồm quy định về biện pháp ngăn chặn tạm giữ tên miền đối với hành vi cạnh tranh không lành mạnh và xác định hành vi xâm phạm quyền sở hữu công nghiệp trong trường hợp tái sử dụng, sửa chữa hoặc tái chế sản phẩm, bao bì.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với các đoạn trích: (1) Xác định đúng tên văn bản là Thông tư 06/2024/TT-BKHCN sửa đổi Thông tư 11/2015 để hướng dẫn Nghị định 99; (2) Nội dung về biện pháp tạm giữ tên miền trong hành vi cạnh tranh không lành mạnh khớp với đoạn trích nguyên văn; (3) Quy định về việc tái sử dụng, sửa chữa, tái chế sản phẩm mang nhãn hiệu bị coi là xâm phạm quyền sở hữu công nghiệp cũng phù hợp. ",
+    "thoi_diem_tao": "2026-12-17T20:41:48.831Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "04/VBHN-BKHCN",
+      "id_dieu": "vb:04-vbhn-bkhcn-2024:d:1",
+      "vi_tri": [
+        51,
+        381
+      ],
+      "trich_nguyen_van": "Thông tư số 06/2024/TT-BKHCN sửa đổi, bỗ sung một số điều của Thông tư số 11/2015/TT-BKHCN ngày 26 tháng 6 năm 2015 của Bộ trưởng Bộ Khoa học và Công nghệ quy định chi tiết và hướng dẫn thi hành Nghị định số 99/2013/NĐ-CP ngày 29 tháng 8 năm 2013 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp",
+      "van_tay": "071dca8d6109c82739a4358ea52f38f0616b5c2aad4b912955776b3edb42d8c8"
+    },
+    {
+      "so_hieu": "04/VBHN-BKHCN",
+      "id_dieu": "vb:04-vbhn-bkhcn-2024:d:4",
+      "vi_tri": [
+        73,
+        356
+      ],
+      "trich_nguyen_van": "Người có thẩm quyền xử phạt vi phạm hành chính xem xét, áp dụng biện pháp ngăn chặn và bảo đảm xử lý vi phạm hành chính là tạm giữ tên miền khi nhận được các tài liệu hợp lệ của chủ thể kiến nghị xử lý hành vi cạnh tranh không lành mạnh liên quan đến việc chiếm hữu, sử dụng tên miền",
+      "van_tay": "9a6e45eb4f6fe97d1e82c9ee2734aedb47a32a1c0a89e7cf883d0349949ee674"
+    },
+    {
+      "so_hieu": "04/VBHN-BKHCN",
+      "id_dieu": "vb:04-vbhn-bkhcn-2024:d:20",
+      "vi_tri": [
+        66,
+        358
+      ],
+      "trich_nguyen_van": "Trường hợp tổ chức, cá nhân tái sử dụng, sửa chữa, tái chế sản phẩm, bao bì sản phẩm mang nhãn hiệu, tên thương mại, chỉ dẫn địa lý đã được chủ thể quyền đưa ra thị trường để tạo ra sản phẩm khác cũng bị coi là hành vi xâm phạm quyền sở hữu công nghiệp hoặc hành vi cạnh tranh không lành mạnh",
+      "van_tay": "b0f773819161ae4b13bc5069d642ab932f730836b53d74c3e43c1cf37510041b"
+    }
+  ]
+}

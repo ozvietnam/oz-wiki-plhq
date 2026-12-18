@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:37-2026-tt-bct",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "37/2026/TT-BCT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bct"
+  ],
+  "tom_tat_de_xuat": "Thông tư này ban hành nội dung sửa đổi cho ba Quy chuẩn kỹ thuật quốc gia (QCVN) liên quan đến mức giới hạn hàm lượng Formaldehyt và Amin thơm trong sản phẩm dệt may, hàm lượng thủy ngân trong đèn huỳnh quang và giới hạn hàm lượng chì trong sơn. Các quy định sửa đổi này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2026.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen3.5:9b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực phản ánh đầy đủ nội dung sửa đổi ba QCVN (Formaldehyt, Thủy ngân, Chì) và ngày hiệu lực 01/7/2026 như trong các đoạn trích nguyên văn. Không có mâu thuẫn số liệu hay từ ngữ thuộc phạm vi phân loại HS.",
+    "thoi_diem_tao": "2026-12-17T20:43:45.113Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "37/2026/TT-BCT",
+      "id_dieu": "vb:37-2026-tt-bct:d:1",
+      "vi_tri": [
+        0,
+        498
+      ],
+      "trich_nguyen_van": "Điều 1. Sửa đối 01:2026 QCVN 01: 2017/BCT Quy chuẩn kỹ thuật quốc gia về mức giới hạn hàm lượng Formaldehyt và các Amin thơm chuyền hóa từ thuốc nhuộm Azo trong sản phẩm dệt may Ban hành Sửa đổi 01:2026 QCVN 01: 2017/BCT Quy chuẩn kỹ thuật quốc gia về mức giới hạn hàm lượng Formaldehyt và các Amin thơm chuyền hóa từ thuốc nhuộm Azo trong sản phẩm dệt may được ban hành kèm theo Thông tư số 21/2017/TT-BCT ngày 23 tháng 10 năm 2017 của Bộ trưởng Bộ Công Thương tại Phụ lục I kèm theo Thông tư này.",
+      "van_tay": "f28c1bd87dc4488b9291a38dccc6d776d4475d8d025bad1366b57017a2ebf0d6"
+    },
+    {
+      "so_hieu": "37/2026/TT-BCT",
+      "id_dieu": "vb:37-2026-tt-bct:d:4",
+      "vi_tri": [
+        0,
+        472
+      ],
+      "trich_nguyen_van": "Điều 4. Hiệu lực thi hành Thông tư này và Sửa đổi 01:2026 QCVN 01: 2017/BCT Quy chuẩn kỹ thuật quốc gia về mức giới hạn hàm lượng Formaldehyt và các Amin thơm chuyển hóa từ thuốc nhuộm Azo trong sản phẩm dệt may, Sửa đổi 01:2026 QCVN 02A: 2020/BCT Quy chuẩn kỹ thuật quốc gia về hàm lượng thủy ngân trong đèn huỳnh quang, Sửa đổi 01:2026 QCVN 08: 2020/BCT Quy chuẩn kỹ thuật quốc gia về giới hạn hàm lượng chì trong sơn có hiệu lực thi hành ké từ ngày 01 tháng 7 năm 2026.",
+      "van_tay": "ee45bb549e1e074310013ac6a2571434ca30dac70a9cb9e231f4bcb4f2637ac9"
+    }
+  ]
+}
