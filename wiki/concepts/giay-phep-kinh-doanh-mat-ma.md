@@ -3,7 +3,7 @@ id: giay-phep-kinh-doanh-mat-ma
 title: "Giấy phép kinh doanh sản phẩm, dịch vụ mật mã dân sự"
 type: concept
 created: 2026-10-09
-updated: 2026-10-09
+updated: 2026-12-19
 key_sources:
   - 211-2025-nd-cp
 related_concepts:
@@ -28,29 +28,24 @@ Giấy phép bắt buộc khi **kinh doanh** sản phẩm, dịch vụ mật mã
 - Người đại diện không có án tích về an ninh, CNTT
 - Địa điểm kinh doanh hợp pháp
 
-### Nhân sự
-- Có nhân viên kỹ thuật có chứng chỉ mật mã (BCY cấp)
-- Ít nhất 1 nhân viên có chứng chỉ chuyên gia
+### Nhân sự & hệ thống phục vụ khách hàng (Điều 5 NĐ 211/2025/NĐ-CP)
+- Đáp ứng đủ điều kiện quy định tại khoản 2 Điều 31 Luật An toàn thông tin mạng.
+- **Tối thiểu 02 cán bộ kỹ thuật** có bằng tốt nghiệp đại học trở lên thuộc một trong các ngành: điện tử - viễn thông, công nghệ thông tin, toán học, an toàn thông tin.
+- **Cán bộ quản lý, điều hành** có bằng tốt nghiệp đại học thuộc một trong các ngành trên hoặc bằng đại học chuyên ngành khác kèm chứng chỉ đào tạo về an toàn thông tin.
+- Có **hệ thống phục vụ khách hàng và bảo đảm kỹ thuật** phù hợp phạm vi, đối tượng cung cấp, quy mô số lượng sản phẩm theo **mẫu số 04 Phụ lục III** NĐ 211/2025/NĐ-CP.
 
-### Cơ sở vật chất
-- Kho bảo quản riêng (nếu có sản phẩm mã hóa mạnh)
-- Thiết bị phân phối đạt chuẩn
+## Quy trình (Điều 6 NĐ 211/2025/NĐ-CP)
 
-## Quy trình
+1. **Chuẩn bị hồ sơ đề nghị cấp mới** gồm: Đơn đề nghị theo **mẫu số 01 Phụ lục III** NĐ 211/2025/NĐ-CP; bản sao GCN ĐKDN/ĐKĐT (BCY tự tra CSDL Quốc gia); văn bằng, chứng chỉ đội ngũ quản lý - kỹ thuật; phương án kỹ thuật (**mẫu số 03 Phụ lục III**); phương án kinh doanh (**mẫu số 04 Phụ lục III**); phương án bảo mật và ATTT mạng (**mẫu số 05 Phụ lục III**).
+2. **Nộp 01 bộ hồ sơ tại BCY** (trực tiếp, bưu chính hoặc dịch vụ công trực tuyến `dichvucong.gov.vn` có ký số).
+3. **Kiểm tra hợp lệ & thẩm định:** trong **03 ngày làm việc** BCY kiểm tra tính hợp lệ (doanh nghiệp có **05 ngày làm việc** hoàn thiện nếu thiếu); trong **20 ngày** kể từ ngày nhận đủ hồ sơ hợp lệ, BCY thẩm định và cấp mới Giấy phép theo **mẫu số 06 Phụ lục III** (sửa đổi/gia hạn: **10 ngày làm việc**; cấp lại do mất/hỏng: **04 ngày làm việc**).
 
-1. **Chuẩn bị hồ sơ** (theo Phụ lục II NĐ 211/2025)
-2. **Nộp tại BCY** (Cục QL Mật mã dân sự)
-3. **Thẩm định** trong 30 ngày làm việc
-4. **Cấp giấy phép** (hiệu lực 5 năm)
-5. **Đăng ký trên Cổng thông tin BCY**
+## Phân biệt với Giấy phép XNK mật mã dân sự
 
-## Phân biệt với các giấy phép khác
-
-| Loại giấy phép | Mục đích | Thời hạn |
-|----------------|----------|----------|
-| **Kinh doanh** | Cho DN hoạt động KD mật mã | 5 năm |
-| **XNK** | Cho từng lô hàng NK/XK | đến hết năm |
-| **Sử dụng** | Cho tổ chức dùng mật mã nội bộ | 3 năm |
+| Loại giấy phép | Căn cứ NĐ 211/2025/NĐ-CP | Mục đích & hồ sơ chính |
+|---|---|---|
+| **Kinh doanh** | Điều 5, Điều 6 (mẫu 01–06 Phụ lục III) | Cho doanh nghiệp kinh doanh sản phẩm, dịch vụ mật mã dân sự |
+| **XNK** | Điều 4, Điều 7 (mẫu 07–08 Phụ lục III) | Cho từng lần/hoạt động xuất khẩu, nhập khẩu sản phẩm mật mã dân sự thuộc Phụ lục II |
 
 ## Key sources
 

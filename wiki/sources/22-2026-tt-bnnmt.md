@@ -29,7 +29,7 @@ related_concepts:
 
 ## Summary
 
-**Thông tư 22/2026/TT-BNNMT** ngày 19/5/2026, hiệu lực từ **01/9/2026** - Sửa đổi, bổ sung một số **Thông tư liên quan phân cấp, cắt giảm, đơn giản hóa thủ tục hành chính** thuộc phạm vi quản lý nhà nước của **Bộ Nông nghiệp và Môi trường (BNNMT)**.
+**Thông tư 22/2026/TT-BNNMT** ngày 19/5/2026, có hiệu lực từ **19/5/2026** (khoản 1 Điều 19; kèm các mốc chuyển tiếp riêng: phân cấp UBND cấp tỉnh tại khoản 4 Điều 19 từ **01/7/2026**, Điều 6 từ **01/8/2026**, Điều 2 và Điều 3 từ **01/9/2026**) - Sửa đổi, bổ sung một số **Thông tư liên quan phân cấp, cắt giảm, đơn giản hóa thủ tục hành chính** thuộc phạm vi quản lý nhà nước của **Bộ Nông nghiệp và Môi trường (BNNMT)**.
 
 **Cấu trúc:** 19 Điều (tổng hợp) - không có DM riêng.
 
@@ -108,5 +108,5 @@ curl 'https://hs-kb.uythacnhapkhau.com/api/dataset?resource=ktcn_regime'
 - **VB cắt giảm TTHC** - mục đích chính là giảm gánh nặng cho DN
 - Phân cấp cho Sở NN&PTNT địa phương
 - Ảnh hưởng đến: NK nông lâm thủy sản, kiểm dịch, ATTP
-- Hiệu lực từ 01/9/2026 - DN cần nắm rõ để thủ tục nhanh hơn
+- Hiệu lực chung từ 19/5/2026 (khoản 1 Điều 19); lưu ý các mốc riêng: 01/7/2026 (phân cấp UBND cấp tỉnh), 01/8/2026 (Điều 6 khí nhà kính), 01/9/2026 (Điều 2, Điều 3 ATTP/KDTV) - DN cần theo dõi đúng mốc từng lĩnh vực
 - Cơ quan: Văn phòng BNNMT + các Cục chuyên ngành
