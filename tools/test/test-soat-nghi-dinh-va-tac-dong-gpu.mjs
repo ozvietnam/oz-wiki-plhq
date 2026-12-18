@@ -369,14 +369,18 @@ try {
   const anchorOcrSrc = 'Điều 5. Xác định giá trị fang vat, phương, tiện vi phạm hành chính làm căn cứ xác định khung tiền phạt, thầm quyền xứ phạt 1. Việc xác định...';
   const anchorOcrSpan = timViTriGhimOcrMem(anchorOcrSrc, 'Điều 5. Xác định giá trị tang vật, phương tiện vi phạm hành chính làm căn cứ xác định khung tiền phạt.');
   const anchorRejectSpan = timViTriGhimOcrMem(anchorOcrSrc, 'Điều 5. Hoàn toàn bịa đặt không liên quan gì cả tới khung tiền phạt.');
+  const decimalRejectSpan = timViTriGhimOcrMem('Phạt tiền đối với hành vi vi phạm là 1,5% giá trị hàng hóa xuất khẩu.', 'Phạt tiền đối với hành vi vi phạm là 15% giá trị hàng hóa xuất khẩu.');
+  const splitNumRejectSpan = timViTriGhimOcrMem('Áp dụng theo quy định tại Điều 1, 2 của Nghị định này đối với doanh nghiệp.', 'Áp dụng theo quy định tại Điều 12 của Nghị định này đối với doanh nghiệp.');
+  const mergePctRejectSpan = timViTriGhimOcrMem('Phạt tiền đối với hành vi vi phạm là 10% và 5% giá trị lô hàng xuất khẩu.', 'Phạt tiền đối với hành vi vi phạm là 105% giá trị lô hàng xuất khẩu.');
   check(
-    '5. Ghim OCR dấu câu/nhiễu (fang vat/quyền. lợi), bảo toàn NFD, chặn cắt số & từ chối lệch số/bịa, prompt sạch, SIGTERM không ghi loi',
+    '5. Ghim OCR dấu câu/nhiễu (fang vat/quyền. lợi), bảo toàn NFD, chặn cắt/gộp/lệch số thập phân, prompt sạch, SIGTERM không ghi loi',
     ocrSpan !== null
       && ocrSrc.slice(ocrSpan[0], ocrSpan[1]).includes('cap điều chỉnh')
       && nfdSpan !== null && nfdSrc.slice(nfdSpan[0], nfdSpan[1]) === 'Quy định này áp dụng với hàng hóa gia\u0301'
       && punctSpan !== null && punctSrc.slice(punctSpan[0], punctSpan[1]).includes('209.000.000')
       && anchorOcrSpan !== null && anchorOcrSrc.slice(anchorOcrSpan[0], anchorOcrSpan[1]).includes('fang vat, phương, tiện')
       && anchorRejectSpan === null
+      && decimalRejectSpan === null && splitNumRejectSpan === null && mergePctRejectSpan === null
       && midNumSpan === null
       && wrongNumSpan === null
       && !promptTb.includes('so_hieu_muc_tieu') && !promptTb.includes('khung_tien_vnd')

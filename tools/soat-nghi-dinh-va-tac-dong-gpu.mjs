@@ -38,7 +38,7 @@ function giaiQuyetDuongDanCli(root, filePath) {
 }
 
 function chuanHoaSoTrongChuoi(text) {
-  return String(text || '').replace(/[^\d]+/g, '');
+  return (String(text || '').match(/\d+/g) || []).join('|');
 }
 
 function xoaChamLungCuoi(quote) {
