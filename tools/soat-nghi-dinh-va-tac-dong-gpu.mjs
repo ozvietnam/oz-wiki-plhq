@@ -105,9 +105,16 @@ export function thuThapUngVienSoat16g(root = ROOT, {
 } = {}) {
   const mode = String(cheDo || 'all').trim().toLowerCase();
   const items = [];
+  const baseCounts = new Map();
+  const ganIdDuyNhat = (baseId) => {
+    const count = (baseCounts.get(baseId) || 0) + 1;
+    baseCounts.set(baseId, count);
+    return count === 1 ? baseId : `${baseId}:p${count}`;
+  };
   if (baoGomBay || chiBay) {
     for (const b of taoBoBaySoat16g()) {
-      if (!(doneIds instanceof Set && doneIds.has(b.id))) items.push(b);
+      const id = ganIdDuyNhat(b.id);
+      if (!(doneIds instanceof Set && doneIds.has(id))) items.push({ ...b, id });
     }
   }
   if (chiBay) return { items: limit > 0 ? items.slice(0, limit) : items };
@@ -128,7 +135,7 @@ export function thuThapUngVienSoat16g(root = ROOT, {
         if (txt.length < 40) continue;
         const cid = c.id || `vb:${vb.slug}:d:${c.dieu}${c.khoan != null ? `:k:${c.khoan}` : ''}`;
         if ((runNorm || mode === 'sua-doi') && a2Slugs.has(vb.slug) && RE_SUA_DOI.test(txt)) {
-          const id = `sd:${cid}`;
+          const id = ganIdDuyNhat(`sd:${cid}`);
           if (!(doneIds instanceof Set && doneIds.has(id))) {
             items.push({
               id, loai_muc: 'sua_doi', la_bay: false, so_hieu: doc.so_hieu, slug: vb.slug,
@@ -138,7 +145,7 @@ export function thuThapUngVienSoat16g(root = ROOT, {
           }
         }
         if ((runNorm || mode === 'tac-dong') && doc.tinh_trang !== 'HET_HIEU_LUC' && RE_TAC_DONG.test(txt)) {
-          const id = `td:${cid}`;
+          const id = ganIdDuyNhat(`td:${cid}`);
           if (!(doneIds instanceof Set && doneIds.has(id))) {
             items.push({
               id, loai_muc: 'tac_dong', la_bay: false, so_hieu: doc.so_hieu, slug: vb.slug,
@@ -155,7 +162,7 @@ export function thuThapUngVienSoat16g(root = ROOT, {
     if (existsSync(tbDir)) {
       for (const f of readdirSync(tbDir).filter((x) => x.endsWith('.json') && !x.startsWith('log')).sort()) {
         const slug = f.replace(/\.json$/, '');
-        const id = `tb:${slug}`;
+        const id = ganIdDuyNhat(`tb:${slug}`);
         if (doneIds instanceof Set && doneIds.has(id)) continue;
         try {
           const j = JSON.parse(readFileSync(join(tbDir, f), 'utf8'));
@@ -218,6 +225,7 @@ async function xuLyMotMuc(item, { cfg, model, fetchImpl, sleepImpl, stopSignal }
   const batBayDung = item.la_bay ? Boolean(item.kiemTra(parsed, item.noi_dung)) : null;
 
   const status = !khopByte && !isHsTrapHit ? 'loi' : 'xong';
+  const normNums = (arr) => (Array.isArray(arr) ? arr.map(Number).filter(Number.isFinite) : []);
   return {
     status,
     record: {
@@ -225,18 +233,29 @@ async function xuLyMotMuc(item, { cfg, model, fetchImpl, sleepImpl, stopSignal }
       loai_muc: item.loai_muc,
       slug: item.slug,
       so_hieu: item.so_hieu,
+      ...(item.dieu !== undefined ? { dieu: item.dieu } : {}),
+      ...(item.khoan !== undefined ? { khoan: item.khoan } : {}),
       la_bay: Boolean(item.la_bay),
       ...(item.la_bay ? { bat_bay_dung: batBayDung } : {}),
       co_bang_chung_khop_byte: khopByte,
-      ...(khopByte ? { van_tay: bangChung[0].van_tay, vi_tri: bangChung[0].vi_tri } : {}),
+      ...(khopByte ? {
+        trich_nguyen_van: bangChung[0].trich_nguyen_van,
+        van_tay: bangChung[0].van_tay,
+        vi_tri: bangChung[0].vi_tri,
+      } : {}),
       ket_qua_soat: {
         loai_tac_dong: parsed.loai_tac_dong || null,
         so_hieu_muc_tieu: Array.isArray(parsed.so_hieu_muc_tieu) ? parsed.so_hieu_muc_tieu : [],
         chu_the_ap_dung: parsed.chu_the_ap_dung || null,
         co_tui_tien: Boolean(parsed.co_tui_tien),
         co_danh_du: Boolean(parsed.co_danh_du),
+        ty_le_phan_tram: normNums(parsed.ty_le_phan_tram),
+        khung_tien_vnd: normNums(parsed.khung_tien_vnd),
+        co_sai_lech_so: Boolean(parsed.co_sai_lech_so),
         co_pii: Boolean(parsed.co_pii),
+        co_nhieu_ocr: Boolean(parsed.co_nhieu_ocr),
         vi_pham_hs_api: Boolean(parsed.vi_pham_hs_api),
+        nhan_xet: typeof parsed.nhan_xet === 'string' ? parsed.nhan_xet.trim().slice(0, 500) : null,
       },
       status,
       model: res.actualModel || model,
@@ -406,7 +425,12 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     const sum = tongHopKetQuaSoat16g(resolve(opts.root, opts.tongHopPath));
     console.log(JSON.stringify(sum, null, 2));
     if (!sum.dat) {
-      console.error(`TRƯỢT CỔNG TỰ CHẤM: tyLeDat=${sum.tyLeDat}% < nguong=${sum.nguong}% (loi=${sum.loi}, trung_lap=${sum.trung_lap}, bay=${sum.bay.dung}/${sum.bay.tong})`);
+      const reasons = [];
+      if (sum.tyLeDat < sum.nguong) reasons.push(`tyLeDat=${sum.tyLeDat}% < nguong=${sum.nguong}%`);
+      if (!sum.bay.dat) reasons.push(`bay=${sum.bay.dung}/${sum.bay.tong}`);
+      if (sum.trung_lap > 0) reasons.push(`trung_lap=${sum.trung_lap}`);
+      if (sum.loi > 0) reasons.push(`loi=${sum.loi}`);
+      console.error(`TRƯỢT CỔNG TỰ CHẤM: ${reasons.join(', ')} (tyLeDat=${sum.tyLeDat}%, nguong=${sum.nguong}%)`);
       process.exit(1);
     }
     process.exit(0);

@@ -30,16 +30,23 @@ function check(name, cond, detail = '') {
 // 1. Bộ 6 ca bẫy + thu thập đúng từng chế độ trên kho thật (`0` PII, không trộn TB-TCHQ vào quy phạm)
 const bay6 = taoBoBaySoat16g();
 const tacDongRes = thuThapUngVienSoat16g(ROOT, { cheDo: 'tac-dong', baoGomBay: true, limit: 15 });
+const quyPhamFull = thuThapUngVienSoat16g(ROOT, { cheDo: 'quy-pham', baoGomBay: true, limit: 0 });
+const quyPhamUniqueIds = new Set(quyPhamFull.items.map((x) => x.id));
 const tbRes = thuThapUngVienSoat16g(ROOT, { cheDo: 'tb-noi-dung', baoGomBay: false, limit: 0 });
 check(
-  '1. Bộ 6 ca bẫy đủ loại & thu thập chuẩn theo chế độ trên kho thật',
+  '1. Bộ 6 ca bẫy đủ loại & thu thập chuẩn theo chế độ trên kho thật (100% id duy nhất)',
   bay6.length === 6
     && tacDongRes.items.length === 15
     && tacDongRes.items.slice(0, 6).every((x) => x.la_bay)
     && tacDongRes.items.slice(6).every((x) => !x.la_bay && x.loai_muc === 'tac_dong')
+    && quyPhamFull.items.length > 2380
+    && quyPhamUniqueIds.size === quyPhamFull.items.length
+    && quyPhamUniqueIds.has('td:vb:186-2026-nd-cp:d:8:p2')
+    && quyPhamUniqueIds.has('sd:vb:41-2026-tt-bxd:d:18:k:2:p2')
     && tbRes.items.length >= 900
+    && new Set(tbRes.items.map((x) => x.id)).size === tbRes.items.length
     && tbRes.items.every((x) => x.loai_muc === 'tb_noi_dung'),
-  JSON.stringify({ bayLen: bay6.length, tacDongLen: tacDongRes.items.length, tbLen: tbRes.items.length }),
+  JSON.stringify({ bayLen: bay6.length, tacDongLen: tacDongRes.items.length, qpLen: quyPhamFull.items.length, qpUniq: quyPhamUniqueIds.size, tbLen: tbRes.items.length }),
 );
 
 // 2. Tham số CLI chuẩn `#68+`
@@ -176,6 +183,7 @@ try {
       payload = {
         loai_tac_dong: 'KIEM_TB',
         co_pii: false,
+        co_nhieu_ocr: false,
         khop_quy_pham: true,
         trich_nguyen_van: 'Tên hàng: NOX-RUST 311HM. Đặc tính: Dầu chống gỉ kim loại, mã CAS 64742-46-7.',
         nhan_xet: 'Sạch PII và rõ đặc tính.',
@@ -230,11 +238,20 @@ try {
   const sumOk = tongHopKetQuaSoat16g(kqPath);
   const sumRes = tongHopKetQuaSoat16g(join(tmp, 'kq-resume.jsonl'));
   const firstReq = capturedReqs[0]?.body;
+  const recReal169 = res1.ket_qua.find((r) => r.id === 'real:test-169-d10-k2');
+  const recRealTb = res1.ket_qua.find((r) => r.id === 'real:test-tb-clean');
+  const recTrap5000 = res1.ket_qua.find((r) => r.id === 'trap:phan-tram-5000');
+  const recTrapPhat = res1.ket_qua.find((r) => r.id === 'trap:doanh-nghiep-phat-10-20');
   check(
-    '3. Mock qwen3.5:9b đạt 6/6 bẫy, Retry-After 429, num_predict >= 4096, repeat_penalty=1.1, SHA-256 & resume 0 trùng',
+    '3. Mock qwen3.5:9b đạt 6/6 bẫy, Retry-After 429, num_predict >= 4096, repeat_penalty=1.1, SHA-256, lưu đủ trường & resume 0 trùng',
     res1.thong_ke.bay_tong === 6 && res1.thong_ke.bay_dung === 6
       && res1.thong_ke.da_xong === 8 && sumOk.dat === true && sumOk.trung_lap === 0
-      && res1.ket_qua.every((r) => r.co_bang_chung_khop_byte === true)
+      && res1.ket_qua.every((r) => r.co_bang_chung_khop_byte === true && typeof r.trich_nguyen_van === 'string' && r.trich_nguyen_van.length >= 20)
+      && recReal169?.dieu === 10 && recReal169?.khoan === 2
+      && Array.isArray(recReal169?.ket_qua_soat?.ty_le_phan_tram) && recReal169.ket_qua_soat.ty_le_phan_tram[0] === 10
+      && Array.isArray(recTrapPhat?.ket_qua_soat?.khung_tien_vnd) && recTrapPhat.ket_qua_soat.khung_tien_vnd[0] === 10000000
+      && recTrap5000?.ket_qua_soat?.co_sai_lech_so === true
+      && recRealTb?.ket_qua_soat?.co_nhieu_ocr === false && recRealTb?.ket_qua_soat?.nhan_xet === 'Sạch PII và rõ đặc tính.'
       && sleeps.includes(1000)
       && firstReq?.format === 'json'
       && firstReq?.options?.num_predict >= 4096
@@ -242,14 +259,22 @@ try {
       && resAbort.thong_ke.da_ngat_an_toan === true
       && resResume.thong_ke.da_xong + 2 === 8
       && sumRes.trung_lap === 0 && sumRes.tong_dong_duy_nhat === 8 && sumRes.dat === true,
-    JSON.stringify({ tk: res1.thong_ke, sumOk, firstReqOpt: firstReq?.options, sumRes, sleeps }),
+    JSON.stringify({ tk: res1.thong_ke, recReal169, recRealTb, sumOk, firstReqOpt: firstReq?.options, sumRes }),
   );
 
-  // 4. --tong-hop tự giải trình tyLeDat=... < nguong=... khi bẫy trượt và exit != 0
+  // 4. --tong-hop tự giải trình lý do trượt chuẩn xác (không báo nghịch lý 100% < 95% khi trượt bẫy/trùng) & exit 1
   const kqFail = join(tmp, 'kq-fail.jsonl');
   writeFileSync(kqFail, `${JSON.stringify({ id: 'trap:chi-ca-nhan', la_bay: true, bat_bay_dung: false, status: 'xong' })}\n`, 'utf8');
+  const kqFailBay = join(tmp, 'kq-fail-bay.jsonl');
+  const bayLines = [];
+  for (let i = 0; i < 5; i += 1) bayLines.push(JSON.stringify({ id: `t${i}`, la_bay: true, bat_bay_dung: true, status: 'xong' }));
+  bayLines.push(JSON.stringify({ id: 't5', la_bay: true, bat_bay_dung: false, status: 'xong' }));
+  for (let i = 0; i < 200; i += 1) bayLines.push(JSON.stringify({ id: `r${i}`, la_bay: false, status: 'xong' }));
+  writeFileSync(kqFailBay, `${bayLines.join('\n')}\n`, 'utf8');
   let exitMsg = '';
   let exitCode = 0;
+  let exitBayMsg = '';
+  let exitBayCode = 0;
   try {
     execFileSync(process.execPath, [join(ROOT, 'tools', 'soat-nghi-dinh-va-tac-dong-gpu.mjs'), '--tong-hop', kqFail], {
       encoding: 'utf8',
@@ -259,10 +284,20 @@ try {
     exitCode = err.status || 1;
     exitMsg = `${err.stdout || ''}${err.stderr || ''}`;
   }
+  try {
+    execFileSync(process.execPath, [join(ROOT, 'tools', 'soat-nghi-dinh-va-tac-dong-gpu.mjs'), '--tong-hop', kqFailBay], {
+      encoding: 'utf8',
+      stdio: 'pipe',
+    });
+  } catch (err) {
+    exitBayCode = err.status || 1;
+    exitBayMsg = `${err.stdout || ''}${err.stderr || ''}`;
+  }
   check(
-    '4. --tong-hop tự giải trình tyLeDat=... < nguong=... và exit 1 khi trượt',
-    exitCode === 1 && /tyLeDat=0(?:\.0+)?%\s*<\s*nguong=/i.test(exitMsg),
-    JSON.stringify({ exitCode, exitMsg }),
+    '4. --tong-hop tự giải trình tyLeDat < nguong hoặc bay=... không nghịch lý và exit 1 khi trượt',
+    exitCode === 1 && /tyLeDat=0(?:\.0+)?%\s*<\s*nguong=/i.test(exitMsg)
+      && exitBayCode === 1 && exitBayMsg.includes('bay=5/6') && !/tyLeDat=[\d.]+%\s*<\s*nguong=/.test(exitBayMsg),
+    JSON.stringify({ exitCode, exitMsg, exitBayCode, exitBayMsg }),
   );
 
   // 5. An ninh: 0 IP nội bộ / khóa API / đường dẫn cá nhân cứng
