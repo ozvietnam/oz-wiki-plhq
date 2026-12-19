@@ -1,0 +1,48 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 63/2026/TT-BNNMT
+loai: THONG_TU
+ten: Quy định chi tiết một số điều và biện pháp tổ chức thi hành Luật Lâm nghiệp
+co_quan: BNNMT
+ngay_ban_hanh: '2026-11-28'
+hieu_luc_tu: '2027-01-15'
+tinh_trang: CHUA_CO_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bnnmt
+quan_he:
+  huong_dan:
+    - so_hieu: 16/2023/QH15
+      pham_vi: Luật sửa đổi, bổ sung một số điều của Luật Lâm nghiệp (số 16/2017/QH14)
+    - so_hieu: 146/2025/QH15
+      pham_vi: Luật sửa đổi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường (bao gồm Luật Lâm nghiệp)
+  bai_bo:
+    - so_hieu: 22/2023/TT-BNNPTNT
+      pham_vi: Bãi bỏ toàn bộ Thông tư 22/2023/TT-BNNPTNT kể từ ngày 15-01-2027
+      tu_ngay: '2027-01-15'
+      can_cu: Điểm b khoản 2 Điều 21 Thông tư 63/2026/TT-BNNMT
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220463
+    truy_cap: '2026-12-19'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/63-bnnmt.signed.pdf
+    truy_cap: '2026-12-19'
+toan_van: raw/download/datafiles.chinhphu.vn/63-2026-tt-bnnmt.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF lớp chữ ký số bậc A trên datafiles.chinhphu.vn (63-bnnmt.signed.pdf, 41 trang phần lời văn, chữ ký số VPCP 03-12-2026, SHA-256 102366f437c5a9c95f54e178f9209f2e1a58faeb85f2e25aa52c0980409456ff) và vanban.chinhphu.vn (docid=220463): ban hành ngày 28-11-2026 bởi Thứ trưởng BNNMT Nguyễn Quốc Trị; Điều 21 khoản 1 quy định có hiệu lực từ ngày 15-01-2027; khoản 2 bãi bỏ 08/2017/TT-BNNPTNT, 22/2023/TT-BNNPTNT, 16/2025/TT-BNNMT và 84/2025/TT-BNNMT (chưa nạp các TT 08/2017, 16/2025, 84/2025 vào sổ); khoản 3 thay thế cụm từ tên cơ quan mới tại Thông tư 16/2022/TT-BNNPTNT về keo dán gỗ (hợp nhất trong 125/2026/VBHN-TT-BNNMT). Hiện ở trạng thái CHUA_CO_HIEU_LUC cho tới 15-01-2027.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-19'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh 1. Quy định chi tiết một số điều của Luật Lâm nghiệp số 16/2017/QH14, được sửa đổi, bổ sung bởi Luật số 16/2023/QH15, Luật số 31/2024/QH15 và Luật số 146/2025/QH15 (sau đây gọi chung là Luật Lâm nghiệp), bao gồm: Điều 6, Điều 21, Điều 27, Điều 28, Điều 33, Điều 34 và Điều 35. 2. Quy định biện pháp tổ chức thi hành Luật Lâm nghiệp về nâng cao năng lực chuyên môn, nghiệp vụ cho kiểm lâm và lực lượng chuyên trách bảo vệ rừng.'
+      trang_pdf: 1
+      sha256_pdf: 102366f437c5a9c95f54e178f9209f2e1a58faeb85f2e25aa52c0980409456ff
+    - dieu: 2
+      noi_dung: Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với cơ quan nhà nước, tổ chức, cá nhân, hộ gia đình, cộng đồng dân cư có hoạt động liên quan đến các nội dung quy định tại Điều 1 Thông tư này.
+      trang_pdf: 1
+      sha256_pdf: 102366f437c5a9c95f54e178f9209f2e1a58faeb85f2e25aa52c0980409456ff
+    - dieu: 21
+      khoan: 1
+      noi_dung: 1. Thông tư này có hiệu lực từ ngày 15 tháng 01 năm 2027.
+      trang_pdf: 38
+      sha256_pdf: 102366f437c5a9c95f54e178f9209f2e1a58faeb85f2e25aa52c0980409456ff
+ghi_chu: 'Đóng điểm mù THIEU_VAN_BAN được nhắc bởi 125/2026/VBHN-TT-BNNMT. Lưu ý ngày hiệu lực 15-01-2027.'
