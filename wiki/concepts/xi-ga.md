@@ -3,7 +3,7 @@ id: xi-ga
 title: "Xì gà (Cigars)"
 type: concept
 created: 2026-10-09
-updated: 2026-10-09
+updated: 2026-12-19
 key_sources:
   - 07-2026-tt-bct
 related_concepts:
@@ -45,20 +45,16 @@ tags:
 - Được BCT xác nhận
 
 ### Thủ tục
-1. **Giấy phép NK** từ BCT
-2. **Kiểm tra ATTP** (BYT)
-3. **Hạn ngạch thuế quan** (PL IV TT 48/2026)
-4. **Tem phụ thuộc** chống giả
-5. **Phân phối qua đại lý** được cấp phép
+1. **Đăng ký nhập khẩu tự động** tại Cơ quan cấp phép / UBND cấp tỉnh nơi có trụ sở chính (mẫu **Phụ lục II** TT `07/2026/TT-BCT` sửa đổi `37/2013/TT-BCT`)
+2. **Công bố tiêu chuẩn áp dụng** đối với xì gà nhập khẩu (`Điều 2` TT `07/2026/TT-BCT`)
+3. **Bảo hộ nhãn hiệu & dán tem** thuốc lá nhập khẩu theo quy định Bộ Tài chính (`Điều 7` TT `37/2013/TT-BCT`)
+4. **Thông quan & nộp thuế:** Không áp dụng hạn ngạch thuế quan `PL IV TT 48/2026/TT-BCT` (chỉ áp cho lá thuốc lá nguyên liệu `2401`); tra cứu Biểu thuế hiện hành (`NĐ 26/2023/NĐ-CP` / FTA), thuế TTĐB và VAT
+5. **Phân phối** qua hệ thống thương nhân được cấp phép theo pháp luật kinh doanh thuốc lá
 
-## Thuế
+## Thuế & nghĩa vụ liên quan
 
-| Loại thuế | Thuế suất |
-|-----------|-----------|
-| **NK in-quota** | 100-150% |
-| **NK out-of-quota** | 200-300% |
-| **TTĐB** | 65% |
-| **VAT** | 10% |
+- **Thuế nhập khẩu (MFN / ưu đãi đặc biệt FTA):** Tra theo Biểu thuế hiện hành gắn mã HS `2402.10.00` (không có chế độ in-quota / out-of-quota tại `PL IV TT 48/2026/TT-BCT`).
+- **Thuế TTĐB & VAT:** Áp dụng theo Luật Thuế tiêu thụ đặc biệt và Luật Thuế GTGT hiện hành từng thời kỳ.
 
 ## Quy định đặc biệt
 

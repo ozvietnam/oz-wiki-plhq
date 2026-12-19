@@ -3,7 +3,7 @@ id: kim-cuong-tho
 title: "Kim cương thô - XK/NK theo Quy chế KP"
 type: concept
 created: 2026-10-09
-updated: 2026-10-09
+updated: 2026-12-19
 key_sources:
   - 48-2026-tt-bct
 related_concepts: []
@@ -27,33 +27,29 @@ tags:
 - Kim cương thô vi phạm nghị quyết LHQ
 
 ### PL III: XK/NK theo Quy chế KP
-- Kim cương thô có giấy chứng nhận KP
-- Phải qua Cục Quản lý thị trường (BCT)
-- Khai báo đầy đủ nguồn gốc
+- Kim cương thô hợp pháp theo tiêu chuẩn KP (mã HS `7102.10.00`, `7102.21.00`, `7102.31.00`)
+- Chỉ được XK/NK với **thành viên của Quy chế Chứng nhận KP** (theo danh sách Bộ Công Thương công bố trên Cổng TTĐT BCT — `khoản 1 Điều 13` [[sources/48-2026-tt-bct]])
+- Do **Ủy ban nhân dân cấp tỉnh** xác nhận nhập khẩu và cấp/cấp lại/sửa đổi Giấy chứng nhận KP xuất khẩu (`Điều 13–16`)
 
 ## Quy chế Kimberley Process (KP)
 
 ### Mục đích
-- Ngăn chặn "kim cương xung đột" (blood diamonds)
-- Đảm bảo nguồn gốc hợp pháp
-- Quản lý chuỗi cung ứng
+- Ngăn chặn "kim cương xung đột" (kim cương thô dùng tài trợ xung đột vũ trang theo định nghĩa khoản 3 Điều 3 TT `48/2026/TT-BCT`)
+- Đảm bảo nguồn gốc hợp pháp qua chuỗi chứng nhận quốc tế
 
-### Giấy chứng nhận KP
-- Cấp bởi cơ quan có thẩm quyền (VN: Cục QLTT)
-- Bao gồm: trọng lượng, nguồn gốc, mô tả
-- Có giá trị quốc tế
+### Giấy chứng nhận KP (`Phụ lục VIII` TT `48/2026/TT-BCT`)
+- Tại Việt Nam: do **Ủy ban nhân dân cấp tỉnh** cấp đối với kim cương thô xuất khẩu (`khoản 2 Điều 13` & `Điều 15`)
+- Mẫu song ngữ Việt/Anh kê khai trực tuyến theo Phụ lục VIII
 
-## Thủ tục NK
+## Thủ tục xác nhận NK (`Điều 14` TT `48/2026/TT-BCT`)
 
-1. **Đăng ký** với Cục Quản lý thị trường
-2. **Xuất trình** giấy chứng nhận KP gốc
-3. **Kiểm tra** thực tế hàng hóa
-4. **Cấp giấy phép** NK có thời hạn
-5. **Báo cáo** sau khi thông quan
+1. Trong thời hạn **05 ngày làm việc** kể từ ngày thông quan hàng hóa, nộp hồ sơ trực tuyến/qua bưu chính/trực tiếp tại **Ủy ban nhân dân cấp tỉnh**
+2. Hồ sơ gồm: Bản kê khai trực tuyến đề nghị xác nhận NK KP; **01 bản gốc Giấy chứng nhận KP** do nước xuất khẩu cấp; **01 bản điện tử tờ khai HQ nhập khẩu đã thông quan**
+3. Chịu sự kiểm tra, hậu kiểm và lưu giữ chứng từ theo quy định của **Ủy ban nhân dân cấp tỉnh** và **Bộ Công Thương (Cục Xuất nhập khẩu)** (`Điều 17`)
 
-## Thủ tục XK
-- Tương tự NK nhưng ngược lại
-- Cần giấy chứng nhận KP Việt Nam (Điều 15)
+## Thủ tục cấp Giấy chứng nhận KP khi XK (`Điều 15–16` TT `48/2026/TT-BCT`)
+- Nộp hồ sơ tới **Ủy ban nhân dân cấp tỉnh** gồm: Bản kê khai trực tuyến theo `Phụ lục VIII`, hóa đơn thương mại (`01` bản điện tử), phiếu đóng gói (`01` bản điện tử), hợp đồng & định mức gia công đã đăng ký HQ nếu có (`01` bản điện tử)
+- Sửa đổi, bổ sung hoặc cấp lại khi mất/thất lạc/hư hỏng: thực hiện tại **UBND cấp tỉnh nơi đã cấp Giấy chứng nhận KP** (`Điều 16`)
 
 ## Quy chuẩn liên quan
 - **Nghị quyết LHQ** về kim cương xung đột

@@ -47,7 +47,7 @@ raw_paths:
 
 ## Cấu trúc
 
-Văn bản hợp nhất gồm **9 Điều** (`Điều 3` và `Điều 9` đã bãi bỏ) và **8 Phụ lục** (`Phụ lục I` đến `Phụ lục VIII`):
+Văn bản hợp nhất gồm **9 Điều** nội dung quy định (`Điều 3`, `Điều 5` và `Điều 9` đã bãi bỏ hoặc thay thế), phần **Điều khoản chuyển tiếp (`Điều 21` trích hợp nhất từ [[sources/48-2026-tt-bct]])** và **8 Phụ lục** (`Phụ lục I` đến `Phụ lục VIII`):
 
 - **Điều 1**: Bổ sung Danh mục HS thóc, gạo xuất khẩu quy định tại `30-2018-TT-BCT` (`Phụ lục I`, đã được thay thế bởi `PL III` của `08/2023/TT-BCT`).
 - **Điều 2**: Bổ sung Danh mục HS tinh dầu xá xị tạm nhập, tái xuất tại `10-2011-TT-BCT` (`Phụ lục II`).
@@ -58,6 +58,7 @@ Văn bản hợp nhất gồm **9 Điều** (`Điều 3` và `Điều 9` đã b�
 - **Điều 7**: Bổ sung Danh mục HS than xuất khẩu quy định tại `15-2013-TT-BCT` (`Phụ lục VIII`).
 - **Điều 8**: Nguyên tắc áp dụng danh mục (nếu chỉ liệt kê HS 4 số thì áp dụng toàn bộ HS 8 số thuộc nhóm đó).
 - **Điều 9**: *(Đã bãi bỏ)*; kèm điều khoản thi hành trích từ `23/2021/TT-BCT`, `08/2023/TT-BCT` và [[sources/48-2026-tt-bct]].
+- **Điều 21 *(hợp nhất điều khoản chuyển tiếp từ [[sources/48-2026-tt-bct]])***: Các Giấy phép đã cấp trước `05/09/2026` theo `12/2018/TT-BCT` tiếp tục thực hiện đến hết thời hạn ghi trên giấy phép; hồ sơ TTHC đã tiếp nhận trước ngày hiệu lực xử lý theo văn bản tại thời điểm tiếp nhận; **Danh mục thiết bị y tế đã qua sử dụng cấm nhập khẩu** (tại Phụ lục I `12/2018/TT-BCT` sửa đổi bởi Phụ lục I `08/2023/TT-BCT`) **tiếp tục thực hiện đến hết ngày `31/12/2026`**.
 
 ## Nội dung
 

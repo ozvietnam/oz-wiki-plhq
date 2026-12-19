@@ -3,7 +3,7 @@ id: 54-vbhn-vpqh
 title: "Văn bản hợp nhất 54/VBHN-VPQH — Luật Hải quan (hợp nhất 23/03/2026)"
 type: source
 created: 2026-10-09
-updated: 2026-10-09
+updated: 2026-12-19
 authors:
   - Văn phòng Quốc hội
   - Quốc hội
@@ -33,16 +33,16 @@ Quản lý nhà nước về hải quan đối với:
 
 | Chương | Nội dung | Số Điều |
 |---|---|---|
-| I | Những quy định chung | 1-15 |
-| II | Tổ chức Hải quan Việt Nam | 16 (Ch.III trong VBHN) |
-| III | **Thủ tục hải quan, chế độ kiểm tra, giám sát** | 16-86 |
-| IV | Thuế và các khoản thu khác | 83-86 |
-| V | Phòng chống buôn lậu | 87-92 |
-| VI | Thông tin hải quan và thống kê | 93-98 |
+| I | Những quy định chung | 1-11 |
+| II | **Nhiệm vụ, tổ chức của Hải quan** | 12-15 |
+| III | **Thủ tục hải quan, chế độ kiểm tra, giám sát** | 16-82 |
+| IV | Tổ chức thu thuế và các khoản thu khác đối với hàng hóa XK, NK | 83-86 |
+| V | Phòng, chống buôn lậu, vận chuyển trái phép hàng hóa qua biên giới | 87-92 |
+| VI | Thông tin hải quan và thống kê hàng hóa XK, NK | 93-98 |
 | VII | Quản lý nhà nước về hải quan | 99-100 |
 | VIII | Điều khoản thi hành | 101-104 |
 
-**Tổng: 8 chương, 104 điều** (8 chương, ~115 điều khi tính điều chuyển tiếp/sửa đổi).
+**Tổng: 8 chương, 104 điều** (đã rà soát đầy đủ `Điều 1–104` trên bản hợp nhất ngày `23/03/2026`).
 
 ## Quy trình khai báo hải quan — những điều người khai CẦN BIẾT
 
@@ -54,11 +54,11 @@ Bao gồm: chủ hàng, chủ PVT, người điều khiển PVT, **đại lý HQ
 
 Gồm: tờ khai hải quan (TK) hoặc chứng từ thay thế + chứng từ liên quan (hợp đồng, hóa đơn, vận đơn, C/O, giấy phép, kết quả KTCL...).
 
-### 3. Thời hạn nộp tờ khai (Điều 25)
+### 3. Thời hạn nộp tờ khai và giá trị tờ khai (Điều 25)
 
 - **Hàng XK**: nộp sau khi tập kết, **chậm nhất 4 giờ trước** khi PVT xuất cảnh (chuyển phát nhanh: 2 giờ).
 - **Hàng NK**: nộp trước ngày hàng đến cửa khẩu HOẶC **trong 30 ngày** kể từ ngày hàng đến cửa khẩu.
-- **TK có giá trị 15 ngày** kể từ ngày đăng ký.
+- **TK có giá trị 15 ngày** kể từ ngày đăng ký (khoản 2 Điều 25).
 
 ### 4. Thời hạn HQ xử lý (Điều 23)
 
@@ -87,10 +87,10 @@ Gồm: tờ khai hải quan (TK) hoặc chứng từ thay thế + chứng từ l
 
 Người khai có quyền đề nghị HQ xác định trước cho hàng dự kiến XK/NK.
 
-### 9. Khai bổ sung (Điều 29)
+### 9. Khai bổ sung (khoản 4 Điều 29)
 
-- Hàng đang làm thủ tục: khai bổ sung trước khi HQ thông báo kiểm tra.
-- Hàng đã thông quan: trong **60 ngày** kể từ ngày thông quan, trừ một số trường hợp.
+- Hàng đang làm thủ tục: khai bổ sung trước khi HQ thông báo việc kiểm tra trực tiếp hồ sơ HQ.
+- Hàng đã thông quan: trong **60 ngày** kể từ ngày thông quan và trước thời điểm HQ quyết định kiểm tra sau thông quan, thanh tra (trừ nội dung liên quan giấy phép, KTCN).
 
 ### 10. Kiểm tra sau thông quan (Điều 77-82)
 
@@ -105,9 +105,9 @@ Người khai có quyền đề nghị HQ xác định trước cho hàng dự k
 4. **Niêm phong HQ** (Điều 4.15): dùng công cụ kỹ thuật để bảo đảm tính nguyên trạng hàng hóa.
 5. **Quản lý rủi ro** (Điều 17): HQ quyết định mức kiểm tra dựa trên phân loại rủi ro.
 6. **Chế độ ưu tiên** (Điều 42-45): doanh nghiệp đủ điều kiện được miễn/giảm kiểm tra.
-7. **Kho ngoại quan** (Điều 61): lưu giữ hàng không quá **24 tháng**.
-8. **Địa điểm thu gom hàng lẻ** (Điều 61): lưu giữ hàng không quá **180 ngày**.
-9. **Hàng miễn thuế** (Điều 47a): lưu giữ tại cửa hàng miễn thuế không quá **24 tháng** kể từ ngày hoàn thành thủ tục HQ.
+7. **Kho ngoại quan** (`khoản 1 Điều 61`): lưu giữ không quá **12 tháng** kể từ ngày gửi vào kho (có lý do chính đáng được Cục trưởng Cục Hải quan đang quản lý kho ngoại quan **gia hạn một lần không quá 12 tháng**).
+8. **Địa điểm thu gom hàng lẻ** (`khoản 3 Điều 61`): lưu giữ không quá **90 ngày** (có lý do chính đáng được Chi cục trưởng **gia hạn một lần không quá 90 ngày**).
+9. **Hàng bán tại cửa hàng miễn thuế** (`điểm a khoản 2 Điều 47`): lưu giữ không quá **12 tháng** kể từ ngày hoàn thành thủ tục HQ (gia hạn một lần không quá **12 tháng**; lưu ý `Điều 47a` trong `54/VBHN-VPQH` là quy định về hàng XNK tại chỗ theo Luật `90/2025/QH15`, còn từ `01/03/2027` Luật `11/2026/QH16` bãi Điều 47 và chuyển quy định thời hạn lưu giữ hàng miễn thuế không quá **24 tháng** sang **`khoản 3 Điều 61`**).
 10. **Trị giá HQ** (Điều 86): hàng NK = giá CIF tại cửa khẩu NK; hàng XK = giá FOB tại cửa khẩu XK (không gồm cước vận tải quốc tế, bảo hiểm quốc tế).
 
 ## Lưu ý đặc biệt — Luật 11/2026/QH16 sắp có hiệu lực (01/03/2027)

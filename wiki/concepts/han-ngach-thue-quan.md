@@ -3,103 +3,74 @@ id: han-ngach-thue-quan
 title: "Hạn ngạch thuế quan nhập khẩu"
 type: concept
 created: 2026-10-09
-updated: 2026-10-09
+updated: 2026-12-19
 key_sources:
   - 48-2026-tt-bct
+  - 292-2026-nd-cp
+  - 107-2016-qh13
 related_concepts:
   - hang-cu-cam-nhap-khau
+  - xuat-xu-fta
 confidence: high
 tags:
   - bct
   - han-ngach
   - thue-quan
-  - sua
-  - lua-mi
+  - trung-gia-cam
   - duong
   - thuoc-la
-  - vang
+  - muoi
+  - lua-gao
 ---
 
 ## Definition
 
-**Hạn ngạch thuế quan (Tariff Quota)** - lượng hàng hóa NK tối đa được hưởng **thuế suất ưu đãi đặc biệt (in-quota)**, vượt hạn ngạch áp dụng thuế suất **ngoài hạn ngạch (out-of-quota)** cao hơn. Quản lý theo PL IV TT 48/2026/TT-BCT.
+**Hạn ngạch thuế quan nhập khẩu (Tariff Quota)** là cơ chế quản lý nhập khẩu quy định lượng hàng hóa tối đa được hưởng **thuế suất ưu đãi / ưu đãi đặc biệt trong hạn ngạch (in-quota)**; phần nhập khẩu vượt hạn ngạch áp dụng **thuế suất ngoài hạn ngạch (out-of-quota)** theo quy định của Chính phủ ([[sources/107-2016-qh13]] Điều 7 và khoản 1 Điều 11; Luật Quản lý ngoại thương `05/2017/QH14`; [[sources/292-2026-nd-cp]]).
 
-## 5 nhóm hàng hóa áp dụng
+Danh mục hàng hóa quản lý theo hạn ngạch thuế quan nhập khẩu và quy trình phân giao do Bộ Công Thương ban hành tại **Chương III (`Điều 7–12`) và Phụ lục IV `[[sources/48-2026-tt-bct]]`** (có hiệu lực từ `05/09/2026`, thay thế `12/2018/TT-BCT`).
 
-### 1. Sữa và sản phẩm sữa (Ch.04 - 30 mã)
-- 0401 (sữa tươi, sữa cream)
-- 0402 (sữa bột, sữa đặc)
-- 0403 (buttermilk, yogurt)
-- 0404 (whey)
-- 0405 (bơ)
-- 0406 (pho mát)
+## Các nhóm hàng hóa áp dụng theo Phụ lục IV `48/2026/TT-BCT`
 
-### 2. Lúa mì, ngô (Ch.10 - 17 mã)
-- 1001 (lúa mì)
-- 1003 (yến mạch)
-- 1005 (ngô)
-- 1006 (gạo)
-- 1008 (kiều mạch)
+Tổng cộng **15 mục cam kết** (I–XV; `49 dòng mã HS` thuộc Mục I–XIII tại `danh-muc/48-2026-tt-bct.csv` và 2 mục Nghị định thư công nghiệp ô tô XIV–XV):
 
-### 3. Đường (Ch.17 - 10 mã)
-- 1701 (đường mía/đường củ cải)
-- 1702 (đường khác, mật ong nhân tạo)
-- 1703 (mật mía)
-- 1704 (kẹo)
+### 1. Bốn nhóm hàng hóa hạn ngạch thuế quan cốt lõi (WTO & đa số FTA)
 
-### 4. Thuốc lá (Ch.24 - 20 mã)
-- 2401 (thuốc lá sợi)
-- 2402 (xì gà, thuốc lá điếu)
-- 2403 (thuốc lá khác)
+- **Trứng chim và trứng gia cầm (`0407`)**: Nguyên vỏ, sống, đã bảo quản hoặc đã làm chín *(trừ trứng đã thụ tinh để ấp mã `0407.11`, `0407.19`)*.
+- **Đường mía hoặc đường củ cải và đường sucroza tinh khiết (`1701`)**: Áp dụng theo WTO, CPTPP, EVFTA, UKVFTA, AANZFTA, ACFTA, VN–Lào *(trừ `1701.12.00`)* và VIFTA (`1701.99.10`).
+- **Lá thuốc lá chưa chế biến; phế liệu lá thuốc lá (`2401`)**: Áp dụng theo WTO, CPTPP, EVFTA, UKVFTA, VN–EAEU *(trừ `2401.10.40`, `2401.10.50`)*, AANZFTA, ACFTA, VCFTA (`2401.20`), VN–Lào và VN–Campuchia *(trừ phế liệu `2401.30`)*. *(Lưu ý: thuốc lá điếu và xì gà mã `2402` không thuộc hạn ngạch thuế quan mà quản lý theo cơ chế thương mại nhà nước tại [[sources/07-2026-tt-bct]].)*
+- **Muối và natri clorua tinh khiết (`2501`)**: Muối thực phẩm, muối biến tính, natri clorua tinh khiết, nước biển (áp dụng qua WTO, CPTPP, EVFTA, UKVFTA, VIFTA, AANZFTA, ACFTA, AJFTA, VCFTA, VJEPA).
 
-### 5. Vàng (Ch.71 - 15 mã)
-- 7108 (vàng chưa gia công)
-- 7109 (vàng bán thành phẩm)
-- 7110 (vàng dạng bán thô)
-- 7112 (phế liệu vàng)
-- 7118 (tiền vàng)
+### 2. Các nhóm mặt hàng hạn ngạch thuế quan theo cam kết FTA / song phương riêng
 
-## Cơ chế
+- **Thóc và gạo lứt (`1006.10`, `1006.20`)**:
+  - Theo **Hiệp định Thương mại song phương Việt Nam – Lào** (Mục XII, hiệu lực đến hết `31/12/2030`): `1006.10.90`, `1006.20.10`, `1006.20.90`.
+  - Theo **Bản Thỏa thuận thúc đẩy thương mại Việt Nam – Campuchia** (Mục XIII, hiệu lực đến hết `31/12/2026`): `1006.10.10`, `1006.10.90`, `1006.20.10`, `1006.20.90`.
+- **Ô tô đã qua sử dụng (`8702`, `8703`, `8704`)**: Chỉ áp dụng trong cam kết **CPTPP** (Mục II Phụ lục IV) đối với hàng hóa đã qua sử dụng.
+- **Linh kiện/phụ tùng hỗ trợ sản xuất phương tiện vận tải có động cơ**: Theo Nghị định thư Việt Nam – Nga (Mục XIV Phụ lục IV) và Nghị định thư Việt Nam – Bê-la-rút (Mục XV Phụ lục IV) — hiệu lực đến hết `31/12/2026` (không in bảng mã HS trực tiếp trong Phụ lục IV).
 
-### In-quota (trong hạn ngạch)
-- Thuế suất ưu đãi: 0% hoặc thấp
-- Áp dụng khi đăng ký đạt hạn ngạch
+## Phương thức và quy trình phân giao (`Điều 8–12 TT 48/2026/TT-BCT`)
 
-### Out-of-quota (ngoài hạn ngạch)
-- Thuế suất cao hơn 2-3 lần
-- Áp dụng khi vượt hạn ngạch
-
-### Thời hạn
-- Hạn ngạch thường theo năm (01/01 - 31/12)
-- Một số theo quý
-
-## Thủ tục phân giao
-
-1. **Đăng ký** với Cục Xuất nhập khẩu (BCT)
-2. **Xét duyệt** theo tiêu chí ưu tiên
-3. **Cấp giấy phép** (PL VI)
-4. **NK** trong thời hạn hiệu lực
-5. **Báo cáo** tình hình sử dụng (PL VII)
-
-## Phương thức phân giao
-- Đấu giá (cho sữa, đường)
-- Xét duyệt hồ sơ (cho lúa mì, thuốc lá)
-- Cấp trực tiếp (cho vàng)
+- **Các phương thức phân giao (`Điều 10`):**
+  1. **Đấu giá** (`khoản 1`): Bộ Công Thương tổ chức đấu giá công khai lượng hạn ngạch cho từng mặt hàng; thương nhân trúng đấu giá được phân giao lượng hạn ngạch tương ứng.
+  2. **Xét duyệt hồ sơ** (`khoản 2`): Phân giao dựa trên năng lực sản xuất, kết quả thực hiện hạn ngạch NK và nhu cầu sản xuất theo cam kết quốc tế (`Điều 9`), nộp hồ sơ mẫu **Phụ lục V** để được cấp Giấy phép mẫu **Phụ lục VI** (`Điều 11`).
+  3. **Đăng ký trước, thực hiện trước** (`khoản 3`): Thương nhân đăng ký tờ khai hải quan trước được hưởng hạn ngạch trước, trừ lùi vào tổng lượng hạn ngạch (tính tỷ lệ nếu tổng đăng ký cùng lúc vượt lượng còn lại).
+  4. **Chỉ định đầu mối** (`khoản 4`): Bộ Công Thương chỉ định đầu mối thực hiện nhập khẩu theo hạn ngạch trên cơ sở cam kết quốc tế.
+  5. **Các phương thức khác** (`khoản 5`): Phù hợp với cam kết quốc tế và yêu cầu quản lý nhà nước.
+- **Báo cáo định kỳ (`Điều 12`):** Thương nhân được phân giao hạn ngạch phải gửi báo cáo tình hình thực hiện nhập khẩu theo mẫu **Phụ lục VII** về Bộ Công Thương định kỳ hằng quý **trước ngày 10 của tháng đầu quý tiếp theo**.
 
 ## Key sources
 
-- [[sources/48-2026-tt-bct]] — VB chính
-- **Luật Quản lý ngoại thương 2017**
-- **NĐ 292/2026/NĐ-CP**
+- [[sources/48-2026-tt-bct]] — Thông tư `48/2026/TT-BCT` (Điều 7–12 & Phụ lục IV–VII)
+- [[sources/292-2026-nd-cp]] — Nghị định `292/2026/NĐ-CP` quy định chi tiết Luật Quản lý ngoại thương
+- [[sources/107-2016-qh13]] — Luật Thuế xuất khẩu, thuế nhập khẩu (`Điều 7` hạn ngạch thuế quan)
+- **Luật Quản lý ngoại thương** `05/2017/QH14`
 
 ## Related concepts
 
-- [[concepts/hang-cu-cam-nhap-khau]] — chế độ khác
+- [[concepts/hang-cu-cam-nhap-khau]] — Danh mục cấm nhập khẩu quy định cùng Thông tư `48/2026/TT-BCT` (Phụ lục I)
+- [[concepts/xuat-xu-fta]] — Lưu ý điều kiện C/O hợp lệ để hưởng hạn ngạch thuế quan theo từng FTA
 
 ## Notes
 
-- Hạn ngạch được phân giao đầu năm
-- Công khai trên Cổng thông tin BCT
-- Hết hạn ngạch → áp thuế suất ngoài hạn ngạch
-- Có thể chuyển nhượng giấy phép (tùy nhóm hàng)
-- Vàng: đăng ký với NHNN, NK qua ngân hàng thương mại
+- Hạn ngạch thuế quan **không phải là lệnh cấm nhập khẩu** — vượt lượng phân giao vẫn có thể nhập khẩu theo thuế suất ngoài hạn ngạch nếu mặt hàng không bị cấm hoặc tạm ngừng theo quy định khác.
+- Hàng hóa nhập khẩu thuộc diện áp dụng **hạn ngạch thuế quan** phải nộp chứng từ chứng nhận xuất xứ cho cơ quan hải quan khi được yêu cầu theo điểm c khoản 1 Điều 26 [[sources/31-2018-nd-cp]].

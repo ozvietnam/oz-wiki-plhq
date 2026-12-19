@@ -3,12 +3,15 @@ id: xuat-xu-fta
 title: "Xuất xứ hàng hoá và Hiệp định thương mại tự do (FTA)"
 type: concept
 created: 2026-10-12
-updated: 2026-10-12
+updated: 2026-12-19
 key_sources:
-  - 39-2018-tt-btc
-  - 121-2025-tt-btc
+  - 31-2018-nd-cp
+  - 05-2018-tt-bct
+  - 33-2023-tt-btc
+  - 40-2025-tt-bct
 related_concepts:
   - co-quan-dau-moi-fta
+  - quy-tac-xuat-xu
   - cptpp
   - evfta
   - rcep
@@ -18,101 +21,61 @@ tags: [fta, xuat-xu, hiep-dinh, thuong-mai, mfn, acfta, evfta, cptpp, rcep, ukvf
 
 ## Định nghĩa
 
-**Xuất xứ hàng hoá (Certificate of Origin - C/O)** là chứng nhận hàng hoá được sản xuất tại quốc gia nào. Khi NK vào VN, hàng có **C/O hợp lệ** theo FTA được hưởng thuế ưu đãi (0% thay vì MFN).
+**Xuất xứ hàng hoá** là nước, nhóm nước hoặc vùng lãnh thổ nơi sản xuất ra toàn bộ hàng hóa hoặc nơi thực hiện công đoạn chế biến cơ bản cuối cùng ([[sources/31-2018-nd-cp]] khoản 1 Điều 3). Khi nhập khẩu vào Việt Nam, hàng hóa đáp ứng quy tắc xuất xứ và có **chứng từ chứng nhận xuất xứ hợp lệ** (C/O hoặc chứng từ tự chứng nhận xuất xứ) theo FTA được hưởng **thuế suất nhập khẩu ưu đãi đặc biệt** ([[sources/107-2016-qh13]] khoản 3 Điều 5) thay cho thuế suất ưu đãi MFN.
 
-**Hiệp định thương mại tự do (FTA)** là hiệp định giữa 2+ quốc gia về giảm/xoá thuế quan cho hàng hoá có xuất xứ từ các nước thành viên. VN đang tham gia 17+ FTA.
+**Hiệp định thương mại tự do (FTA)** là điều ước quốc tế song phương hoặc đa phương về xóa bỏ/cắt giảm thuế quan và thuận lợi hóa thương mại cho hàng hóa có xuất xứ từ các nước thành viên.
 
-## Các FTA VN đang tham gia (chính)
+## Phân nhóm quy tắc xuất xứ (`31/2018/NĐ-CP`)
 
-| FTA | Ký hiệu | Có hiệu lực | Mức thuế ưu đãi | Đặc điểm |
-|---|---|---|---|---|
-| **ATIGA** | ASEAN | 2010 | 0% (ASEAN) | Nội khối ASEAN |
-| **ACFTA** | ASEAN - Trung Quốc | 2010 | 0% (90% dòng) | Lớn nhất theo kim ngạch |
-| **AKFTA** | ASEAN - Hàn Quốc | 2010 | 0% (90% dòng) | |
-| **AANZFTA** | ASEAN - Úc/NZ | 2010 | 0% | |
-| **AIFTA** | ASEAN - Ấn Độ | 2010 | 0% (80% dòng) | |
-| **VJEPA** | VN - Nhật | 2009 | 0% (90% dòng) | |
-| **VCFTA** | VN - Chile | 2014 | 0% (90% dòng) | Song phương Chile |
-| **VKFTA** | VN - Hàn Quốc | 2015 | 0% (90% dòng) | |
-| **CPTPP** | 11 nước | 2019 | 0% (95% dòng) | Quy tắc xuất xứ nghiêm ngặt |
-| **EVFTA** | VN - EU | 2020 | 0% (70% dòng ngay) | Yêu cầu bền vững |
-| **UKVFTA** | VN - UK | 2021 | 0% (65% dòng) | Tương tự EVFTA |
-| **RCEP** | 15 nước | 2022 | 0% (80% dòng) | Lớn nhất thế giới |
-| **AJCEP** | VN - Nhật (cũ) | 2008 | (cũ) | Đã có VJEPA |
-| **VN-EAEU** | VN - Liên minh Kinh tế Á-Âu | 2016 | (mới) | Một số dòng |
+1. **Quy tắc xuất xứ ưu đãi (`Điều 4–5`):** Áp dụng theo Điều ước quốc tế (FTA) mà Việt Nam ký kết/gia nhập (theo từng Thông tư hướng dẫn của Bộ Công Thương) hoặc theo chế độ GSP/ưu đãi đơn phương của nước nhập khẩu.
+2. **Quy tắc xuất xứ không ưu đãi (`Điều 6–12`):** Hướng dẫn tại [[sources/05-2018-tt-bct]], dùng trong trường hợp MFN, phòng vệ thương mại (chống bán phá giá, chống trợ cấp, tự vệ), hạn ngạch thuế quan, thống kê thương mại (`C/O mẫu B`).
+3. **Tiêu chí xác định phổ biến:**
+   - **Xuất xứ thuần túy (`WO`):** Sản xuất/khai thác 100% tại một nước/lãnh thổ thành viên (`Điều 7`).
+   - **Chuyển đổi mã số hàng hóa (`CTC` / `CC` / `CTH` / `CTSH`):** Nguyên liệu không có xuất xứ chuyển sang mã HS khác ở cấp 2/4/6 số (có ngưỡng linh hoạt *De Minimis* `15%` theo `Điều 11`).
+   - **Hàm lượng giá trị khu vực / trong nước (`RVC` / `LVC`)** hoặc **công đoạn gia công cụ thể (`SP`)** hoặc kết hợp các tiêu chí; loại trừ 8 nhóm công đoạn gia công đơn giản (`Điều 9`) và 8 yếu tố gián tiếp (`Điều 12`).
 
-## Quy tắc xuất xứ (Rules of Origin - RoO)
+## Chứng nhận xuất xứ & Thẩm quyền cấp (`40/2025/TT-BCT` & `33/2023/TT-BTC`)
 
-Để hưởng thuế ưu đãi, hàng phải đáp ứng quy tắc xuất xứ theo FTA. Có 3 tiêu chí chính:
+### 1. Cấp C/O và văn bản chấp thuận tự chứng nhận tại Việt Nam (`40/2025/TT-BCT`)
 
-### 1. Wholly obtained (sản xuất hoàn toàn)
-- Hàng hoá được sản xuất 100% tại 1 nước thành viên (nông sản, khoáng sản).
+- **Cơ quan có thẩm quyền hiện hành (hiệu lực từ `01/07/2025` theo [[sources/40-2025-tt-bct]]):** Thực hiện phân quyền theo khoản 6 Điều 28 Nghị định `146/2025/NĐ-CP` (được hợp nhất trong `48/VBHN-BCT`):
+  - **Cục Xuất nhập khẩu (Bộ Công Thương)**; và
+  - **Tổ chức được UBND cấp tỉnh giao nhiệm vụ** đáp ứng đủ điều kiện nhân lực, tập huấn, tài khoản thu phí và hạ tầng tại `Điều 5`.
+- **Khai báo và thời hạn giải quyết (`Điều 13, 15, 16 [[sources/31-2018-nd-cp]]`):**
+  - Thương nhân đăng ký hồ sơ thương nhân (cập nhật định kỳ 2 năm/lần) và khai đề nghị cấp C/O điện tử trên **`www.ecosys.gov.vn`**.
+  - Thời hạn giải quyết qua hồ sơ điện tử: xét duyệt trong **06 giờ làm việc** + trả C/O bản giấy trong **02 giờ làm việc** (trực tiếp hồ sơ giấy: **08 giờ làm việc**; bưu điện: **24 giờ làm việc**).
+  - Cho phép **C/O cấp sau** trong tối đa **01 năm** kể từ ngày giao hàng (`Điều 17`), **cấp lại C/O** trong **04 giờ làm việc** (`Điều 18`), **Giấy chứng nhận hàng không thay đổi xuất xứ (`CNM`)** & **C/O giáp lưng** qua kho ngoại quan (`Điều 19–20`).
 
-### 2. Substantial transformation (chuyển đổi cơ bản)
-- **CTH (Change in Tariff Heading)**: mã HS thay đổi ở 1 cấp (Ch.XX → Ch.YY) qua sản xuất tại FTA zone.
-- **RVC (Regional Value Content)**: tỷ lệ giá trị khu vực đạt tối thiểu (40-55% tuỳ FTA).
-- **SP (Specific Process)**: sản xuất qua 1 quy trình cụ thể (dệt may: dệt → may → hoàn thiện).
+### 2. Các loại chứng từ xuất xứ phổ biến khi nhập khẩu (`Điều 11 TT 33/2023/TT-BTC`)
 
-### 3. Combination (kết hợp)
-- Kết hợp nhiều tiêu chí (VD: CTH ở cấp 4 + RVC ≥ 45%).
+- **C/O truyền thống / điện tử (e-C/O):** Mẫu D (ATIGA), Mẫu E (ACFTA), Mẫu AK (AKFTA), Mẫu AJ (AJCEP), Mẫu VJ (VJEPA), Mẫu AI (AIFTA), Mẫu AANZ (AANZFTA), Mẫu VC (VCFTA), Mẫu VK (VKFTA), Mẫu EAV (VN–EAEU), Mẫu RCEP, Mẫu EUR.1 (EVFTA / UKVFTA), Mẫu CPTPP...
+- **Chứng từ tự chứng nhận xuất xứ:** Nhà xuất khẩu đủ điều kiện khai mã định danh trên chứng từ thương mại (ví dụ mã **REX** theo EVFTA, mã **EORI** theo UKVFTA, mã **CE** theo ATIGA hoặc RCEP theo khoản 1 Điều 11 `33/2023/TT-BTC`).
 
-## C/O - Chứng nhận xuất xứ
+## Kiểm tra xuất xứ khi làm thủ tục hải quan (`33/2023/TT-BTC`)
 
-| Loại | Ai cấp | Phạm vi | Lệ phí |
-|---|---|---|---|
-| **Form D** (ATIGA) | Cơ quan có thẩm quyền ASEAN | Hàng ASEAN | Miễn |
-| **Form E** (ACFTA) | VCCI (Việt Nam) | Hàng VN - Trung Quốc | 30K/lần |
-| **Form AK** (AKFTA) | VCCI | Hàng VN - Hàn Quốc | 30K/lần |
-| **Form VJ** (VJEPA) | VCCI | Hàng VN - Nhật | 30K/lần |
-| **Form VC** (VCFTA) | VCCI | Hàng VN - Chile | 30K/lần |
-| **Form VK** (VKFTA) | VCCI | Hàng VN - Hàn Quốc | 30K/lần |
-| **Form CPTPP** | VCCI | Hàng CPTPP | 50K/lần |
-| **Form EVFTA** | VCCI | Hàng VN - EU | 100K/lần |
-| **Form RCEP** | VCCI | Hàng RCEP | 50K/lần |
-| **Form UKVFTA** | VCCI | Hàng VN - UK | 50K/lần |
-| **Form AJ** (AJCEP) | (cũ) | Hàng VN - Nhật | Đã thay bằng VJ |
-
-**C/O điện tử (e-C/O)** từ 2025: một số C/O đã chuyển sang điện tử (Form D, E, AK).
-
-## Quy trình xin C/O
-
-1. **Xác định FTA phù hợp**: tuỳ thị trường XK, mặt hàng. Có thể dùng công cụ tra cứu FTA tại https://fta.moit.gov.vn.
-2. **Kiểm tra quy tắc xuất xứ** của FTA đó: xem mã HS có trong danh mục được hưởng ưu đãi không, đáp ứng RoO không.
-3. **Chuẩn bị hồ sơ**: hợp đồng, invoice, B/L, bảng kê nguyên liệu.
-4. **Nộp tại VCCI** (hoặc cơ quan cấp C/O): trực tiếp hoặc online.
-5. **Nhận C/O** trong 1-3 ngày làm việc.
-6. **Nộp C/O** khi NK (bản gốc hoặc e-C/O).
-
-## Lưu ý quan trọng
-
-- **C/O phải khớp tờ khai**: tên hàng, mã HS, số lượng, xuất xứ, ngày cấp.
-- **Hiệu lực C/O**: 12 tháng kể từ ngày cấp.
-- **Backdating**: một số FTA cho phép cấp trước ngày XK (Form D: trước 3 ngày; Form E: trước ngày XK).
-- **Mẫu C/O sai** = mất ưu đãi thuế + có thể bị phạt.
-- **Mục 1.78 PL II TT 39/2018** (sửa bởi TT 121/2025): mô tả hàng trên C/O phải đủ chi tiết (hàm lượng, tính chất lý hóa, quy cách đóng gói, nhà sản xuất).
+- **04 trường hợp bắt buộc nộp chứng từ xuất xứ hàng nhập khẩu (`Điều 26 [[sources/31-2018-nd-cp]]`):** (a) hưởng ưu đãi thuế quan/phi thuế quan; (b) hàng có nguy cơ gây hại an toàn xã hội, sức khỏe cộng đồng, vệ sinh môi trường; (c) hàng thuộc diện áp dụng thuế chống bán phá giá, chống trợ cấp, tự vệ, hạn ngạch thuế quan, hạn chế số lượng; (d) hàng hóa phải tuân thủ chế độ quản lý nhập khẩu đặc thù.
+- **Thủ tục hải quan kiểm tra xuất xứ:** Hiện hành áp dụng **Thông tư `33/2023/TT-BTC`** (có hiệu lực từ `15/07/2023`, thay thế Thông tư `38/2018/TT-BTC`, sửa đổi bổ sung khoản 10 Điều 15 bởi `124/2026/TT-BTC`).
+- **Phân biệt với mô tả hàng hóa trên tờ khai:** Chỉ tiêu mô tả hàng hóa khi khai tờ khai hải quan thực hiện theo **Mục 1.78 Phụ lục II TT `39/2018/TT-BTC`** sửa đổi bởi **[[sources/121-2025-tt-btc]]** — xem [[concepts/mo-ta-hang-hoa-khai-bao]]; còn nội dung khai và đối chiếu chứng từ xuất xứ với hóa đơn, vận tải đơn, tiêu chí xuất xứ thuộc phạm vi `33/2023/TT-BTC`.
+- **Xác định trước xuất xứ (`Điều 27` NĐ `31/2018/NĐ-CP` & `Điều 3` TT `33/2023/TT-BTC`):** Thương nhân có thể đề nghị cơ quan hải quan xác định trước xuất xứ trước khi nhập khẩu.
+- **Lưu trữ hồ sơ (`Điều 30` NĐ `31/2018/NĐ-CP`):** Tối thiểu **05 năm** kể từ ngày cấp C/O hoặc ngày đăng ký tờ khai hải quan.
 
 ## Key sources
 
-- [[sources/39-2018-tt-btc]] — TT C/O
-- [[sources/121-2025-tt-btc]] — Sửa TT 39/2018 (mục 1.78 PL II)
-- **122/2024/NĐ-CP** — NĐ quản lý xuất xứ hàng hoá (thay thế 31/2015) — chưa có wiki source
-- **33/2024/NĐ-CP** — NĐ quy tắc xuất xứ ưu đãi — chưa có wiki source
-- **31/2020/TT-BCT** — Quy tắc xuất xứ đặc thù BCT — chưa có wiki source
+- [[sources/31-2018-nd-cp]] — Nghị định khung quy định chi tiết Luật Quản lý ngoại thương về xuất xứ hàng hóa (`CON_HIEU_LUC`)
+- [[sources/05-2018-tt-bct]] — Quy tắc xuất xứ không ưu đãi, `C/O` mẫu B, `CNM` và mẫu kê khai (`CON_HIEU_LUC`, sửa đổi bởi `31/2018/TT-BCT`)
+- [[sources/33-2023-tt-btc]] (sổ `registry/van-ban/33-2023-tt-btc.yaml`) — Thông tư BTC quy định xác định xuất xứ hàng hóa XK, NK (thay thế `38/2018/TT-BTC`)
+- [[sources/40-2025-tt-bct]] — Thông tư BCT về cấp C/O và văn bản chấp thuận tự chứng nhận xuất xứ sau phân cấp từ `01/07/2025`
+- [[sources/143-2026-nd-cp]] — Biểu thuế ưu đãi đặc biệt CEPA Việt Nam – UAE giai đoạn 2026–2027 (ví dụ văn bản FTA mới)
 
 ## Related concepts
 
 - [[concepts/co-quan-dau-moi-fta]] — Bảng phân công cơ quan đầu mối FTA
-- [[concepts/cptpp]] — CPTPP (các quy tắc riêng)
-- [[concepts/evfta]] — EVFTA (các quy tắc riêng)
-- [[concepts/rcep]] — RCEP
-- **ACFTA** (ASEAN - Trung Quốc) — concept ACFTA chưa có wiki
-- **VCFTA / VKFTA** (VN - Chile / Hàn Quốc) — concept chưa có wiki
+- [[concepts/quy-tac-xuat-xu]] — Quy tắc xuất xứ trong các FTA chính (EVFTA, CPTPP, RCEP)
+- [[concepts/cptpp]] — Hiệp định CPTPP
+- [[concepts/evfta]] — Hiệp định EVFTA
+- [[concepts/rcep]] — Hiệp định RCEP
 
 ## Notes
 
-- FTA ưu đãi lớn nhất cho hàng TQ về VN: **ACFTA Form E** — 0% (từ 15% MFN) cho 90% dòng thuế.
-- Hàng NK từ TQ có thể chọn: **MFN** (chính sách chung) hoặc **ACFTA** (Form E). DN thường chọn ACFTA nếu đáp ứng RoO.
-- Nếu C/O Form E không có, hàng áp **MFN**: thuế NK cao hơn nhiều (VD giày 50% MFN vs 0% ACFTA).
-- Trường hợp **chuyển tải**: nếu hàng transit qua nước thứ 3, C/O có thể bị nghi ngờ. Cần khai báo trong C/O mục "transshipment".
-- Trường hợp **gia công**: hàng gia công tại FTA zone có RoO đặc thù (tỷ lệ gia công tối thiểu).
-- Tranh chấp xuất xứ: kiện lên **Bộ Công Thương** (VCCI là cơ quan cấp C/O nhưng giải trình kỹ thuật thuộc BCT).
+- Quy định về chứng từ xuất xứ và biểu thuế ưu đãi đặc biệt phải đối chiếu theo đúng **Thông tư xuất xứ và Nghị định Biểu thuế riêng của từng FTA** đang áp dụng tại thời điểm đăng ký tờ khai hải quan.
+- Lưu ý tránh nhầm lẫn: `39/2018/TT-BTC` + `121/2025/TT-BTC` điều chỉnh thủ tục hải quan chung, còn **xác định xuất xứ hải quan** hiện hành là **`33/2023/TT-BTC`** (thay `38/2018/TT-BTC`).
