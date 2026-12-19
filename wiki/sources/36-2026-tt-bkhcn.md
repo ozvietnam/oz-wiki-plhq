@@ -3,7 +3,7 @@ id: 36-2026-tt-bkhcn
 title: "TT 36/2026/TT-BKHCN: KTCL Bộ Khoa học Công nghệ"
 type: source
 created: 2026-10-09
-updated: 2026-12-07
+updated: 2026-12-19
 authors:
   - BKHCN
 year: 2026
@@ -57,7 +57,10 @@ related_concepts:
 - **Điều 4**: Danh mục rủi ro trung bình (Phụ lục II) và yêu cầu thử nghiệm phục vụ tự đánh giá hoặc chứng nhận hợp quy
 - **Điều 5**: Nguyên tắc quản lý (đáp ứng đồng thời nhiều QCVN nhưng không đánh giá trùng lặp; ngoại lệ lĩnh vực năng lượng nguyên tử tại khoản 5)
 - **Điều 6**: Hiệu lực thi hành từ **01/07/2026**; bãi bỏ 06 văn bản tại khoản 2
-- **Điều 7**: Điều khoản chuyển tiếp (GCN hợp quy/Thông báo tiếp nhận CBHQ cấp trước 01/07/2026 tiếp tục có giá trị đến hết thời hạn)
+- **Điều 7**: Điều khoản chuyển tiếp (03 khoản):
+  - *Khoản 1:* GCN hợp quy / Thông báo tiếp nhận bản công bố hợp quy cấp trước `01/07/2026` tiếp tục có giá trị sử dụng đến hết thời hạn ghi trên giấy; việc giám sát duy trì thực hiện theo quy định tại thời điểm cấp.
+  - *Khoản 2:* Hồ sơ đăng ký chứng nhận hợp quy đã tiếp nhận trước ngày `01/07/2026` nhưng chưa giải quyết xong, và sản phẩm/hàng hóa đã đăng ký kiểm tra nhà nước về chất lượng hàng hóa nhập khẩu trước `01/07/2026`, tiếp tục giải quyết theo quy định của pháp luật tại thời điểm tiếp nhận hồ sơ.
+  - *Khoản 3:* Các tổ chức đánh giá sự phù hợp đã được chỉ định (thuộc BKHCN và BTTTT trước đây) có quyết định chỉ định còn hiệu lực được tiếp tục thực hiện theo các phụ lục rủi ro cao/trung bình đến hết thời hạn hiệu lực của quyết định chỉ định.
 - **Điều 8**: Tổ chức thực hiện (Ủy ban Tiêu chuẩn Đo lường Chất lượng Quốc gia kiểm tra NK xăng, điêzen, nhiên liệu sinh học, LPG; cơ quan chuyên môn về KH&CN thuộc UBND cấp tỉnh kiểm tra NK các hàng hóa rủi ro cao còn lại ở Phụ lục I)
 
 ## Evidence
