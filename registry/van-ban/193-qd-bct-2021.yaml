@@ -8,12 +8,6 @@ hieu_luc_tu: '2021-01-21'
 tinh_trang: CON_HIEU_LUC
 nhanh:
   - kiem-tra-chuyen-nganh/bct
-quan_he:
-  huong_dan:
-    - so_hieu: 68/2006/QH11
-      pham_vi: Luật Tiêu chuẩn và quy chuẩn kỹ thuật
-    - so_hieu: 05/2007/QH12
-      pham_vi: Luật Chất lượng sản phẩm, hàng hóa
 nguon:
   - url: https://vanban.chinhphu.vn/?pageid=27160&docid=202542
     truy_cap: '2026-12-19'
@@ -22,7 +16,7 @@ nguon:
 toan_van: raw/download/datafiles.chinhphu.vn/193-qd-bct-2021.pdf
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=202542) và đọc trực quan toàn bộ 3 trang PDF scan có chữ ký số Văn phòng Chính phủ ngày 25-01-2021 và dấu đỏ Bộ trưởng Bộ Công Thương Trần Tuấn Anh (193bct.signed.pdf, SHA-256 87a69759bcbe13db2877d1270f67530f91cf2a6e2009d3b4c4ae625932c4b1da): ban hành ngày 21-01-2021; Điều 2 quy định có hiệu lực kể từ ngày ký (21-01-2021) và là một phần không tách rời của 06 QCVN kèm các Thông tư 45–50/2020/TT-BCT (đính chính ký hiệu QCVN 02A..07A:2020/BCT, trong đó có QCVN 04A:2020/BCT về tiền chất thuốc nổ được hợp nhất tại 144/2026/VBHN-TT-BCT). Đang còn hiệu lực.'
+  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=202542) và đọc trực quan toàn bộ 3 trang PDF scan đen trắng có chữ ký số Văn phòng Chính phủ ngày 25-01-2021 và dấu, chữ ký Bộ trưởng Bộ Công Thương Trần Tuấn Anh (193bct.signed.pdf, SHA-256 87a69759bcbe13db2877d1270f67530f91cf2a6e2009d3b4c4ae625932c4b1da): ban hành ngày 21-01-2021; Điều 2 quy định có hiệu lực kể từ ngày ký (21-01-2021) và là một phần không tách rời của 06 QCVN kèm các Thông tư 45–50/2020/TT-BCT (đính chính ký hiệu QCVN 02A..07A:2020/BCT, trong đó có QCVN 04A:2020/BCT về tiền chất thuốc nổ được hợp nhất tại 144/2026/VBHN-TT-BCT). Đang còn hiệu lực.'
   hieu_luc_da_doi_chieu: true
   ngay: '2026-12-19'
   boi: antigravity@ozvietnam
