@@ -272,6 +272,23 @@ t('riêng tư (#163): KHÔNG chém nhầm "điện thoại thông minh" hay OCR 
     const ls = lamSachQuyenRiengTu(s);
     return ls === s;
   })());
+t('riêng tư (#163): KHÔNG chém cụm nhóm 84.71 "đơn vị nhập và một đơn vị xuất" & KHÔNG cắt tại "địa chỉ IP"',
+  (() => {
+    const ly8471 = 'thuộc nhóm 84.71 “... có ít nhất một đơn vị xử lý trung tâm, một đơn vị nhập và một đơn vị xuất, kết hợp hoặc không kết hợp với nhau”, mã số 8471.41.90 “- - - Loại khác” tại Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam';
+    const kq = trichLyDo(ly8471);
+    const dt = trichDacTinh('Tóm tắt mô tả và đặc tính hàng hóa: Thiết bị định tuyến chuyển đổi địa chỉ IP và MAC dùng trong mạng LAN.');
+    return kq && kq.ma_ket_luan_8_so === '84714190' && kq.ly_do.includes('một đơn vị nhập và một đơn vị xuất')
+      && dt && dt.includes('địa chỉ IP và MAC');
+  })());
+t('riêng tư (#163): khớp và ẩn danh đúng ABC S.A., Philips B.V., ABC Sp. z o.o.',
+  (() => {
+    const a = 'ABC S.A.';
+    const b = 'ABC S.A. (Spain) và Philips B.V., Netherlands, Sp. z o.o.';
+    return coDauHieuCaNhan(a) === 'ten_dn'
+      && coDauHieuCaNhan('Philips B.V., Netherlands') === 'ten_dn'
+      && !coDauHieuCaNhan(lamSachQuyenRiengTu(a))
+      && !coDauHieuCaNhan(lamSachQuyenRiengTu(b));
+  })());
 
 // ------------------------------------------------------------------ 6. đọc số hiệu trong PDF
 t('PDF: đọc được số hiệu trong văn bản', giaiMaSoHieuTrongVanBan('Số: 1005 /TB-TCHQ')[0] === 1005);
