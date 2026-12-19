@@ -1,6 +1,6 @@
 {
   "ngay": "2026-12-19",
-  "tong": 3128,
+  "tong": 3132,
   "diem": [
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
@@ -12801,15 +12801,6 @@
       "trongSo": 0
     },
     {
-      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
-      "muc": "Vừa",
-      "tieuDe": "32/2026/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/32-2026-nd-cp.md",
-      "muc_tieu": "32/2026/NĐ-CP",
-      "viec": "Đã có toàn văn (raw/ocr/32-2026-nd-cp.ocr.txt,raw/download/datafiles.chinhphu.vn/32-2026-nd-cp.pdf) nhưng chưa có wiki/sources/32-2026-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
-      "luong": "doc-hieu",
-      "trongSo": 0
-    },
-    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "3207/TB-TCHQ/2018: TB-TCHQ chưa có nguồn chính thống",
@@ -17199,15 +17190,6 @@
       "muc_tieu": "458/TB-TCHQ/2019",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
-      "muc": "Vừa",
-      "tieuDe": "46/2022/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/46-2022-nd-cp.md",
-      "muc_tieu": "46/2022/NĐ-CP",
-      "viec": "Đã có toàn văn (raw/ocr/46-2022-nd-cp.ocr.txt,raw/download/datafiles.chinhphu.vn/46-2022-nd-cp.pdf) nhưng chưa có wiki/sources/46-2022-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
-      "luong": "doc-hieu",
       "trongSo": 0
     },
     {
@@ -25988,6 +25970,42 @@
     {
       "ma": "WIKI_NHAC_CHUA_DANG_KY",
       "muc": "Vừa",
+      "tieuDe": "Wiki nhắc 100/2017/NĐ-CP nhưng sổ chưa có",
+      "muc_tieu": "100/2017/NĐ-CP",
+      "viec": "Thêm vào sổ (wiki/sources/13-2020-nd-cp.md).",
+      "luong": "lien-ket-cheo",
+      "trongSo": 0
+    },
+    {
+      "ma": "WIKI_NHAC_CHUA_DANG_KY",
+      "muc": "Vừa",
+      "tieuDe": "Wiki nhắc 123/2018/NĐ-CP nhưng sổ chưa có",
+      "muc_tieu": "123/2018/NĐ-CP",
+      "viec": "Thêm vào sổ (wiki/sources/13-2020-nd-cp.md).",
+      "luong": "lien-ket-cheo",
+      "trongSo": 0
+    },
+    {
+      "ma": "WIKI_NHAC_CHUA_DANG_KY",
+      "muc": "Vừa",
+      "tieuDe": "Wiki nhắc 66/2016/NĐ-CP nhưng sổ chưa có",
+      "muc_tieu": "66/2016/NĐ-CP",
+      "viec": "Thêm vào sổ (wiki/sources/13-2020-nd-cp.md, wiki/sources/32-2026-nd-cp.md).",
+      "luong": "lien-ket-cheo",
+      "trongSo": 0
+    },
+    {
+      "ma": "WIKI_NHAC_CHUA_DANG_KY",
+      "muc": "Vừa",
+      "tieuDe": "Wiki nhắc 35/2016/NĐ-CP nhưng sổ chưa có",
+      "muc_tieu": "35/2016/NĐ-CP",
+      "viec": "Thêm vào sổ (wiki/sources/13-2020-nd-cp.md, wiki/sources/32-2026-nd-cp.md).",
+      "luong": "lien-ket-cheo",
+      "trongSo": 0
+    },
+    {
+      "ma": "WIKI_NHAC_CHUA_DANG_KY",
+      "muc": "Vừa",
       "tieuDe": "Wiki nhắc 63/2025/QH15 nhưng sổ chưa có",
       "muc_tieu": "63/2025/QH15",
       "viec": "Thêm vào sổ (wiki/sources/211-2025-nd-cp.md).",
@@ -26108,6 +26126,24 @@
       "tieuDe": "Wiki nhắc 11/2012/TT-BTTTT nhưng sổ chưa có",
       "muc_tieu": "11/2012/TT-BTTTT",
       "viec": "Thêm vào sổ (wiki/sources/31-2015-tt-btttt.md).",
+      "luong": "lien-ket-cheo",
+      "trongSo": 0
+    },
+    {
+      "ma": "WIKI_NHAC_CHUA_DANG_KY",
+      "muc": "Vừa",
+      "tieuDe": "Wiki nhắc 131/2025/NĐ-CP nhưng sổ chưa có",
+      "muc_tieu": "131/2025/NĐ-CP",
+      "viec": "Thêm vào sổ (wiki/sources/32-2026-nd-cp.md).",
+      "luong": "lien-ket-cheo",
+      "trongSo": 0
+    },
+    {
+      "ma": "WIKI_NHAC_CHUA_DANG_KY",
+      "muc": "Vừa",
+      "tieuDe": "Wiki nhắc 136/2025/NĐ-CP nhưng sổ chưa có",
+      "muc_tieu": "136/2025/NĐ-CP",
+      "viec": "Thêm vào sổ (wiki/sources/32-2026-nd-cp.md).",
       "luong": "lien-ket-cheo",
       "trongSo": 0
     },

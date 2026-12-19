@@ -1,6 +1,6 @@
 # Báo cáo điểm mù — 2026-12-19
 
-Tổng 3128 điểm: **14 cao**, 49 vừa, 3065 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3132 điểm: **14 cao**, 53 vừa, 3065 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
@@ -8,9 +8,8 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 |---|---|---|---|
 | Sắp hết hiệu lực (≤60 ngày) | Cao | 13 | `hieu-luc` |
 | Văn bản hướng dẫn mất gốc | Cao | 1 | `hieu-luc` |
-| Wiki nhắc văn bản chưa đăng ký | Vừa | 27 | `lien-ket-cheo` |
+| Wiki nhắc văn bản chưa đăng ký | Vừa | 33 | `lien-ket-cheo` |
 | Sắp có hiệu lực (≤60 ngày) | Vừa | 18 | `doc-hieu` |
-| Văn bản nền tảng (có toàn văn) chưa có trang wiki/sources/ | Vừa | 2 | `doc-hieu` |
 | Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A | Vừa | 2 | `truy-vet-nguon` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
 | TB-TCHQ cá biệt chưa đối chiếu nguồn A | Thấp | 1367 | `tb-tchq` |
@@ -42,7 +41,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 
 - [ ] **05/2019/TT-BKHCN hướng dẫn văn bản đã hết hiệu lực (43/2017/NĐ-CP)** — Kiểm tra văn bản này còn được áp dụng không (thường hết hiệu lực theo văn bản gốc), hoặc đã có văn bản hướng dẫn mới.
 
-## Wiki nhắc văn bản chưa đăng ký (27)
+## Wiki nhắc văn bản chưa đăng ký (33)
 
 - [ ] **Wiki nhắc 38/2018/TT-BNNPTNT nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/cat-giam-thu-tuc-hanh-chinh-bnnmt.md, wiki/sources/22-2026-tt-bnnmt.md).
 - [ ] **Wiki nhắc 09/2025/TT-BNNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/cat-giam-thu-tuc-hanh-chinh-bnnmt.md, wiki/sources/22-2026-tt-bnnmt.md).
@@ -55,6 +54,10 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **Wiki nhắc 30/2016/TT-BGTVT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/106-2026-vbhn-tt-bxd.md).
 - [ ] **Wiki nhắc 07/2018/TT-BGTVT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/106-2026-vbhn-tt-bxd.md).
 - [ ] **Wiki nhắc 41/2005/QĐ-BGTVT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/106-2026-vbhn-tt-bxd.md).
+- [ ] **Wiki nhắc 100/2017/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/13-2020-nd-cp.md).
+- [ ] **Wiki nhắc 123/2018/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/13-2020-nd-cp.md).
+- [ ] **Wiki nhắc 66/2016/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/13-2020-nd-cp.md, wiki/sources/32-2026-nd-cp.md).
+- [ ] **Wiki nhắc 35/2016/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/13-2020-nd-cp.md, wiki/sources/32-2026-nd-cp.md).
 - [ ] **Wiki nhắc 63/2025/QH15 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/211-2025-nd-cp.md).
 - [ ] **Wiki nhắc 86/2015/QH13 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/211-2025-nd-cp.md).
 - [ ] **Wiki nhắc 57/2024/QH14 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/211-2025-nd-cp.md).
@@ -69,6 +72,8 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **Wiki nhắc 24/2022/TT-BNNPTNT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
 - [ ] **Wiki nhắc 09/2026/TT-BNNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
 - [ ] **Wiki nhắc 11/2012/TT-BTTTT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/31-2015-tt-btttt.md).
+- [ ] **Wiki nhắc 131/2025/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/32-2026-nd-cp.md).
+- [ ] **Wiki nhắc 136/2025/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/32-2026-nd-cp.md).
 - [ ] **Wiki nhắc 18/2014/TT-NHNN nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/38-2018-tt-nhnn.md).
 - [ ] **Wiki nhắc 15/2017/TT-NHNN nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/38-2018-tt-nhnn.md).
 
@@ -92,11 +97,6 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **71/2026/TT-BCT có hiệu lực ngày 2027-01-08** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **87/2026/TT-BXD có hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **88/2026/TT-BXD có hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
-
-## Văn bản nền tảng (có toàn văn) chưa có trang wiki/sources/ (2)
-
-- [ ] **32/2026/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/32-2026-nd-cp.md** — Đã có toàn văn (raw/ocr/32-2026-nd-cp.ocr.txt,raw/download/datafiles.chinhphu.vn/32-2026-nd-cp.pdf) nhưng chưa có wiki/sources/32-2026-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.
-- [ ] **46/2022/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/46-2022-nd-cp.md** — Đã có toàn văn (raw/ocr/46-2022-nd-cp.ocr.txt,raw/download/datafiles.chinhphu.vn/46-2022-nd-cp.pdf) nhưng chưa có wiki/sources/46-2022-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.
 
 ## Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A (2)
 
