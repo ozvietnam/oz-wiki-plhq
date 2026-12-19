@@ -717,6 +717,7 @@ flowchart LR
   n_396_2026_N__CP -->|bãi bỏ khoản 3 Điều 20a; Mẫu số 11, Mẫu số 12 Phụ lục V từ 2026-12-12| n_06_2022_N__CP
   n_41_2016_TT_BTTTT -->|sửa đổi từ 2017-03-01| n_16_2015_TT_BTTTT
   n_41_2026_TT_BXD -->|bãi bỏ toàn bộ từ 2026-07-01| n_10_2024_TT_BXD
+  n_41_2026_TT_BXD -->|bãi bỏ mục 1.4.3 Phần 1, Phần 3, Phần 4, Phần 5 của QCVN 16:2023/BXD; thay thế tên sản phẩm, hàng hóa và mã HS tại Bảng 1 QCVN 16:2023/BXD từ 2026-07-01| n_04_2023_TT_BXD
   n_44_2024_QH15 -->|sửa đổi Điều 2 (giải thích từ ngữ), Điều 11 (chứng chỉ hành nghề), khoản 4, 5, 9, điểm a và c khoản 18, điểm d và đ khoản 32, khoản 33, 39, 43 Điều 1 từ 2025-07-01| n_105_2016_QH13
   n_44_2026_TT_BNNMT -->|sửa đổi từ 2026-10-09| n_27_2026_TT_BNNMT
   n_46_2026_N__CP -->|thay thế| n_15_2018_N__CP
