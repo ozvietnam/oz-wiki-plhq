@@ -248,8 +248,10 @@ const NHAN = [
   'Công dụng theo thiết kế', 'Thông số kỹ thuật', 'Cơ chế hoạt động, cách thức sử dụng', 'Cơ chế hoạt động',
   'Quy trình sản xuất', 'Tóm tắt mô tả và đặc tính hàng hóa',
   'Tóm tắt mô tả hàng hóa được xác định trước mã số',
-  'Đơn vị nhập khẩu', 'Đơn vị xuất khẩu', 'Đơn vị xuất khẩu/nhập khẩu', 'Số, ngày tờ khai',
-  'Kết quả phân loại', 'Kết quả xác định trước mã số', 'Nơi nhận', 'Ghi chú', 'Thông tin khác',
+  'Đơn vị nhập khẩu', 'Đơn vị xuất khẩu', 'Đơn vị xuất khẩu/nhập khẩu',
+  'Đơn vị xuất/nhập khẩu', 'Đơn vị xuất, nhập khẩu',
+  'Số, ngày tờ khai', 'Tờ khai số', 'Số tờ khai', 'Địa chỉ:',
+  'Kết quả phân loại', 'Kết quả xác định trước mã số', 'Nơi nhận', 'Mới nhận', 'Ghi chú', 'Thông tin khác',
 ];
 // Dấu hiệu nằm TRONG câu — chỉ dùng để tìm, KHÔNG dùng làm ranh giới cắt giá trị
 // ("… xác định trước mã số, thông tin mặt hàng …" không phải nhãn mới).
@@ -368,7 +370,7 @@ export function trichMaKetLuan8So(text) {
  * Trả về cả mã 8 số đã bóc (tiện cho phần kiểm).
  */
 export function trichLyDo(text) {
-  const t = String(text ?? '');
+  const t = String(text ?? '').normalize('NFC');
   const re = new RegExp(`${reNhanCham('thuộc nhóm').source}[ \\t]*(\\d{2})[.\\s]*(\\d{2})`, 'gi');
   const ds = [...fold1(t).matchAll(re)];
   let moc = null;
@@ -387,11 +389,19 @@ export function trichLyDo(text) {
     moc = dsMa[dsMa.length - 1];
   }
   const sau = t.slice(moc.index, moc.index + 2000);
-  const het = sau.search(/Việt Nam/i);
-  let ket = het >= 0 ? sau.slice(0, het + 'Việt Nam'.length) : sau.slice(0, 600);
-  const ma = trichMaKetLuan8So(ket);
+  // Cắt trước phần kết hành chính / nơi nhận có tên doanh nghiệp & địa chỉ
+  const ranhGioiCuoi = fold1(sau).search(
+    /(?:thong\s*bao\s*nay\s*co\s*hieu\s*luc|tong\s*cuc\s*truong[\s\S]{0,60}?thong\s*bao|kt\s*[.,]?\s*tong\s*cuc|noi\s*nha[nm]\s*[:;]|moi\s*nha[nm]\s*[:;]|dia\s*chi\s*:(?!\s*l\s*o\s*e\s*3\b)|\bmst\s*:)/i,
+  );
+  const sauSach = ranhGioiCuoi > 0 ? sau.slice(0, ranhGioiCuoi) : sau;
+  const fSach = fold1(sauSach);
+  const mDanhMuc = fSach.match(/danh\s+m[ua]c[\s\S]{0,60}?vi[e]t[\s.]*na[mf]n?/i);
+  const mVn = mDanhMuc || fSach.match(/vi[e]t[\s.]*na[mf]n?/i) || fSach.match(/c[u]a\s+ch[i]nh\s+ph[u]\b/i);
+  let ket = mVn ? sauSach.slice(0, mVn.index + mVn[0].length) : sauSach.slice(0, 900);
+  const lyDoSach = lamSachQuyenRiengTu(gonChu(ket).replace(/[.\s/]*$/, ''));
+  const ma = trichMaKetLuan8So(lyDoSach);
   if (!ma) return null;
-  return { ly_do: gonChu(ket).replace(/[.\s]*$/, ''), ma_ket_luan_8_so: ma };
+  return { ly_do: lyDoSach, ma_ket_luan_8_so: ma };
 }
 
 /** Đơn vị đề nghị (cơ quan, không phải doanh nghiệp): "Theo đề nghị của Cục trưởng Cục Thuế XNK". */
@@ -414,9 +424,10 @@ export function coDauHieuCaNhan(text) {
   const t = String(text ?? '');
   if (/\bMST\b\s*[:.]?\s*\d{6,13}/i.test(t)) return 'mst';
   if (/mã\s*s\s*ố\s*th\s*u\s*ế\s*[:.]?\s*\d{6,13}/i.test(t)) return 'mst';
-  if (/\b\d{10}\s*\/\s*[A-Z]\d{2}\b/.test(t)) return 'so_to_khai';
+  if (/\b\d[\d\s]{8,14}\s*\/\s*[A-Z]\d{2}\b/.test(t)) return 'so_to_khai';
   if (/\b(?:Công\s*ty|Cty|TNHH|Doanh\s*nghiệp|Hợp\s*doanh|Liên\s*doanh)\b/i.test(t)) return 'ten_dn';
-  if (/\b(?:Co\.,?\s*Ltd|Inc|GmbH|S\.?A\.?|B\.?V\.?|Corp(?:oration)?|Limited|Pte\s+Ltd)\b/i.test(t)) return 'ten_dn';
+  if (/\b(?:Co[,.\s]*Ltd|Inc|GmbH|Corp(?:oration)?|Limited|Pte\s+Ltd)\b/i.test(t)) return 'ten_dn';
+  if (/\b(?:S\.A\.|B\.V\.|Sp\.?\s*z\.?\s*o\.?\s*o\.?)(?=$|[\s,;.)\]”"'])/i.test(t)) return 'ten_dn';
   return null;
 }
 
@@ -426,24 +437,29 @@ export function coDauHieuCaNhan(text) {
  * (không bịa thêm nội dung).
  */
 export function lamSachQuyenRiengTu(text) {
-  let s = String(text ?? '');
+  let s = String(text ?? '').normalize('NFC');
   // MST / mã số thuế
-  s = s.replace(/\b(MST)\s*[:.]?\s*\d{6,13}/gi, '$1: ##MST##');
-  s = s.replace(/m\s*ã\s*s\s*ố\s*th\s*u\s*ế\s*[:.]?\s*\d{6,13}/gi, 'mã số thuế: ##MST##');
-  // số, ngày tờ khai hải quan
-  s = s.replace(/\b\d{9,13}\s*\/\s*[A-Z]\d{2}\b/g, '##TOKHAI##');
-  // "Đơn vị nhập khẩu: …" / "Đơn vị xuất khẩu: …" — cả câu
-  s = s.replace(/Đ\s*ơ\s*n\s*v\s*i\s*[^:]{0,20}?:[^;.\n]{0,400}/gi, ' ');
-  // "Nơi nhận: …" tới hết — danh sách người nhận chứa DN/địa chỉ
-  s = s.replace(/N\s*ơ\s*i\s*nh\s*ậ\s*n\s*:[\s\S]{0,900}/gi, ' ');
-  // địa chỉ trong ngoặc sau tên DN: "(Đ/c: …)"
-  s = s.replace(/\(\s*Đ\s*\/\s*c\s*:\s*[^)]*\)/gi, ' ');
+  s = s.replace(/\b(MST)\s*[:.]?\s*\d{6,13}(?:-\d{3})?/gi, '$1: ##MST##');
+  s = s.replace(/m\s*ã\s*s\s*ố\s*th\s*u\s*ế\s*[:.]?\s*\d{6,13}(?:-\d{3})?/gi, 'mã số thuế: ##MST##');
+  // số, ngày tờ khai hải quan (kể cả OCR tách khoảng trắng giữa dãy số)
+  s = s.replace(/\b\d[\d\s]{8,14}\s*\/\s*[A-Z]\d{2}\b/g, '##TOKHAI##');
+  s = s.replace(/(?:T\s*[ờo]\s*k\s*h\s*a\s*i\s*s\s*[ốồ]|Số,\s*ngày\s*tờ\s*khai[^:]*)\s*[:.]?\s*[^;\n]{0,220}?(?=(?:\s*\d\.\s*|\s*$))/gi, ' ');
+  // "Đơn vị nhập khẩu: …" / "Đơn vị xuất/ nhập khẩu ##DN##; …" (bắt buộc "khẩu" để không chém "đơn vị nhập/xuất" của nhóm 84.71)
+  s = s.replace(/(?:\b\d\.\s*)?Đ\s*[ơo]\s*n\s*v\s*[iị]\s*(?:xu[ấa]t\s*[\/,-]?\s*nh[ậa]p|nh[ậa]p|xu[ấa]t)\s*k\s*h\s*[ẩa]\s*[uv][\s\S]{0,450}?(?=(?:[,;\s.]*\b[345]\.\s|\n|$))/gi, ' ');
+  // phần kết hành chính / "Nơi nhận: …" / "Mới nhận: …" chứa DN & địa chỉ
+  s = s.replace(/Thông\s*báo\s*này\s*có\s*hiệu\s*lực[\s\S]{0,900}/gi, ' ');
+  s = s.replace(/(?:N\s*[ơoớ]\s*i|M\s*[ớo]\s*i)\s*nh\s*[ậa]\s*[nm]\s*[:.]?[\s\S]{0,900}/gi, ' ');
+  // địa chỉ trong ngoặc sau tên DN hoặc nhãn Đ/c:, Địa chỉ: (chừa trụ sở TCHQ Lô E3 trong chữ ký số)
+  s = s.replace(/\(\s*(?:Đ\s*\/\s*c|Đ\s*[iị]a\s*ch\s*[iỉ])\s*[:.]\s*[^)]*\)/gi, ' ');
+  s = s.replace(/(?:Đ\s*[iị]a\s*ch\s*[iỉ]|Đ\s*\/\s*c)\s*[:.](?!\s*L\s*[oô]\s*[EÈ]\s*3\b)\s*[^;.\n]{0,260}/gi, ' ');
   // tên doanh nghiệp Việt + Anh
-  s = s.replace(/\b(?:Công\s*ty|Cty|TNHH|Doanh\s*nghiệp|Hợp\s*doanh|Liên\s*doanh|Công\s*ty\s*TNHH\s*\S+|Công\s*ty\s*Cổ\s*phần\s*[^,;.\n]{0,60})[^,;.\n]{0,80}/gi, '##DN##');
-  s = s.replace(/\b(?:Co\.,?\s*Ltd|Inc|GmbH|S\.?A\.?|B\.?V\.?|Corp(?:oration)?|Limited|Pte\s+Ltd)\b\.?/gi, '##DN##');
-  // số điện thoại / email / mã số thuế còn sót
+  s = s.replace(/(?:\bCh[iỉ]\s*nh[aá]nh\s+)?\b(?:Công\s*ty|Cty|TNHH|Doanh\s*nghiệp|Hợp\s*doanh|Liên\s*doanh|Công\s*ty\s*TNHH\s*\S+|Công\s*ty\s*Cổ\s*phần\s*[^,;.\n]{0,60})[^,;.\n]{0,80}/gi, '##DN##');
+  s = s.replace(/\b(?:Co[,.\s]*Ltd|Inc|GmbH|Corp(?:oration)?|Limited|Pte\s+Ltd)\b\.?/gi, '##DN##');
+  s = s.replace(/\b(?:S\.A\.|B\.V\.|Sp\.?\s*z\.?\s*o\.?\s*o\.?)(?=$|[\s,;.)\]”"'])/gi, '##DN##');
+  // số điện thoại / email / fax (bắt buộc có dấu ':' hoặc dãy số điện thoại thật, tránh cắt nhầm chữ "điện thoại" mô tả hàng)
   s = s.replace(/[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}/g, '##EMAIL##');
-  s = s.replace(/(?:Điện\s*thoại|ĐT|Email|Fax)\s*[:.]?\s*[^\s,;]{4,}/gi, '$1: ##DT##');
+  s = s.replace(/\b(Điện\s*thoại|ĐT|Email|Fax)\s*[:.]\s*(?:[\w.+-]+@[\w.-]+|[+\d().\-\/]{6,}|[^\s,;]{4,})/gi, '$1: ##DT##');
+  s = s.replace(/\b(Điện\s*thoại|ĐT|Fax)\s+([+\d().\-]{7,})/gi, '$1: ##DT##');
   s = s.replace(/\s{2,}/g, ' ').trim();
   return s;
 }
