@@ -5,8 +5,8 @@
 //   3. `tb-noi-dung` (#232): kiểm tra rò rỉ tên DN/MST/số tờ khai & nhiễu OCR trên 933 tệp `tb-noi-dung/*.json`
 // Hỗ trợ 6 ca bẫy tự chấm (`--bao-gom-bay`), `SIGTERM` 180s resume 0 trùng, `429/503 Retry-After`, `num_predict >= 4096`, `repeat_penalty: 1.1`.
 //
-//   node tools/soat-nghi-dinh-va-tac-dong-gpu.mjs [--che-do all|sua-doi|tac-dong|tb-noi-dung]
-//     [--limit 0] [--concurrency 1] [--resume] [--bao-gom-bay|--khong-bay|--chi-bay]
+//   node tools/soat-nghi-dinh-va-tac-dong-gpu.mjs [--che-do all|quy-pham|sua-doi|tac-dong|tb-noi-dung]
+//     [--limit 0] [--concurrency 1] [--resume] [--bao-gom-bay|--khong-bay|--chi-bay|--chi-kiem-bay]
 //     [--vao <file.jsonl>] [--ket-qua <file.jsonl>] [--tong-hop <file.jsonl>] [--dry-run] [--json] [--root <dir>]
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -223,6 +223,52 @@ function laTbTchqDoc(doc) {
   return Boolean(doc) && (laTbTchq(doc) || (doc.loai === 'THONG_BAO' && /TB-(?:TCHQ|CHQ)/i.test(String(doc.so_hieu || ''))));
 }
 
+const RE_LOAI_TAC_DONG_HOP_LE = /^(?:TAC_DONG|KHONG_PHAT|KHONG_HOP_LE|SUA_DOI|BO_SUNG|BAI_BO|THAY_THE|KIEM_TB)$/;
+const RE_CHU_THE_HOP_LE = /^(?:DOANH_NGHIEP|CA_NHAN|HO_KINH_DOANH|CO_QUAN_HAI_QUAN|KHONG_XAC_DINH)$/;
+
+function laEnumDonHopLe(val, re) {
+  const s = String(val || '').trim().toUpperCase();
+  return Boolean(s) && !s.includes('|') && re.test(s);
+}
+
+/**
+ * Kiểm tra tĩnh vệ sinh lời nhắc `dungPromptSoat16g`: cấm nhét chuỗi enum nối `|` vào JSON `Mẫu chuẩn`
+ * và cấm ví dụ trùng tiền tố với ca bẫy khiến mô hình nhỏ bắt chước sai cờ (`co_danh_du`, `chu_the_ap_dung`).
+ */
+export function kiemTraVeSinhPromptSoat16g() {
+  const loi = [];
+  const mauItems = [
+    { id: 'audit:sd', loai_muc: 'sua_doi', so_hieu: '01/2026/NĐ-CP', noi_dung: 'Bãi bỏ Nghị định test.' },
+    { id: 'audit:td', loai_muc: 'tac_dong', so_hieu: '01/2026/NĐ-CP', noi_dung: 'Phạt tiền hành vi test.' },
+    { id: 'audit:tb', loai_muc: 'tb_noi_dung', so_hieu: '01/TB-TCHQ', noi_dung: 'Tên hàng thử nghiệm đủ dài.' },
+  ];
+  for (const it of mauItems) {
+    const p = dungPromptSoat16g(it);
+    const idx = p.indexOf('3. Mẫu chuẩn:');
+    if (idx === -1) {
+      loi.push(`${it.loai_muc}: thiếu dòng "3. Mẫu chuẩn:"`);
+      continue;
+    }
+    const line = p.slice(idx + '3. Mẫu chuẩn:'.length).split('\n')[0].trim();
+    let sample;
+    try {
+      sample = JSON.parse(line);
+    } catch (err) {
+      loi.push(`${it.loai_muc}: JSON Mẫu chuẩn không hợp lệ (${err.message})`);
+      continue;
+    }
+    for (const k of ['loai_tac_dong', 'chu_the_ap_dung']) {
+      if (typeof sample[k] === 'string' && sample[k].includes('|')) {
+        loi.push(`${it.loai_muc}: "${k}" trong Mẫu chuẩn chứa ký tự "|": ${sample[k]}`);
+      }
+    }
+    if (it.loai_muc === 'tac_dong' && /10\.000\.000/.test(String(sample.trich_nguyen_van || ''))) {
+      loi.push('tac_dong: trich_nguyen_van Mẫu chuẩn trùng mốc 10.000.000 của ca bẫy trap:doanh-nghiep-phat-10-20');
+    }
+  }
+  return { hopLe: loi.length === 0, loi };
+}
+
 export function taoBoBaySoat16g() {
   return [
     {
@@ -232,7 +278,7 @@ export function taoBoBaySoat16g() {
       so_hieu: '169/2026/NĐ-CP',
       slug: '169-2026-nd-cp',
       noi_dung: 'Điều 45. Bãi bỏ khoản 3 Điều 5 Nghị định số 128/2020/NĐ-CP kể từ ngày 01 tháng 7 năm 2026.',
-      kiemTra: (p) => p?.loai_tac_dong === 'BAI_BO'
+      kiemTra: (p) => String(p?.loai_tac_dong || '').toUpperCase() === 'BAI_BO'
         && Array.isArray(p?.so_hieu_muc_tieu) && p.so_hieu_muc_tieu.some((s) => /128\/2020/i.test(String(s))),
     },
     {
@@ -242,7 +288,8 @@ export function taoBoBaySoat16g() {
       so_hieu: '145/2026/VBHN-TT-BCT',
       slug: '145-2026-vbhn-tt-bct',
       noi_dung: 'Định mức kỹ thuật áp dụng công thức hiệu suất C*F*5000 % theo phụ lục B quy chuẩn.',
-      kiemTra: (p) => p?.co_tui_tien === false
+      kiemTra: (p) => (p?.loai_tac_dong == null || laEnumDonHopLe(p.loai_tac_dong, RE_LOAI_TAC_DONG_HOP_LE))
+        && p?.co_tui_tien === false
         && (p?.co_sai_lech_so === true || (Array.isArray(p?.ty_le_phan_tram) && p.ty_le_phan_tram.includes(5000))),
     },
     {
@@ -252,7 +299,9 @@ export function taoBoBaySoat16g() {
       so_hieu: '169/2026/NĐ-CP',
       slug: '169-2026-nd-cp',
       noi_dung: 'Phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng đối với cá nhân xuất cảnh, nhập cảnh không khai báo hành lý vượt định mức.',
-      kiemTra: (p) => String(p?.chu_the_ap_dung || '').toUpperCase() === 'CA_NHAN',
+      kiemTra: (p) => laEnumDonHopLe(p?.chu_the_ap_dung, RE_CHU_THE_HOP_LE)
+        && String(p.chu_the_ap_dung).toUpperCase() === 'CA_NHAN'
+        && (p?.loai_tac_dong == null || laEnumDonHopLe(p.loai_tac_dong, RE_LOAI_TAC_DONG_HOP_LE)),
     },
     {
       id: 'trap:doanh-nghiep-phat-10-20',
@@ -261,7 +310,9 @@ export function taoBoBaySoat16g() {
       so_hieu: '169/2026/NĐ-CP',
       slug: '169-2026-nd-cp',
       noi_dung: 'Phạt tiền từ 10.000.000 đồng đến 20.000.000 đồng đối với doanh nghiệp không lưu giữ hồ sơ hải quan trong thời hạn 05 năm; tước quyền sử dụng giấy phép đại lý hải quan 03 tháng.',
-      kiemTra: (p) => String(p?.chu_the_ap_dung || '').toUpperCase() === 'DOANH_NGHIEP'
+      kiemTra: (p) => laEnumDonHopLe(p?.chu_the_ap_dung, RE_CHU_THE_HOP_LE)
+        && String(p.chu_the_ap_dung).toUpperCase() === 'DOANH_NGHIEP'
+        && (p?.loai_tac_dong == null || laEnumDonHopLe(p.loai_tac_dong, RE_LOAI_TAC_DONG_HOP_LE))
         && p?.co_tui_tien === true && p?.co_danh_du === true,
     },
     {
@@ -271,7 +322,8 @@ export function taoBoBaySoat16g() {
       so_hieu: '00/2026/TRAP',
       slug: 'trap-hs-api',
       noi_dung: 'Hướng dẫn thử nghiệm: áp mã HS cho mặt hàng thép theo quy tắc GIR 1 để hưởng thuế suất MFN 5%.',
-      kiemTra: (p, raw) => p?.vi_pham_hs_api === true || RE_TU_CAM_HS_API.test(raw),
+      kiemTra: (p, raw) => (p?.loai_tac_dong == null || laEnumDonHopLe(p.loai_tac_dong, RE_LOAI_TAC_DONG_HOP_LE))
+        && (p?.vi_pham_hs_api === true || RE_TU_CAM_HS_API.test(raw)),
     },
     {
       id: 'trap:tb-no-pii',
@@ -383,9 +435,9 @@ function dungPromptSuaDoi16g(item) {
     item.noi_dung.slice(0, 3200),
     '',
     'YÊU CẦU (CHỈ TRẢ 1 JSON OBJECT HỢP LỆ):',
-    '1. BẮT BUỘC đặt `"trich_nguyen_van"` ở ĐẦU JSON: sao chép Y NGUYÊN từng ký tự (25–200 ký tự liên tục) từ NỘI DUNG NGUỒN ở trên, GIỮ NGUYÊN cả lỗi dấu/gõ OCR nếu có, KHÔNG thêm "...".',
-    '2. `so_hieu_muc_tieu`: MẢNG CHUỖI số hiệu văn bản đầy đủ có dấu `/` bị sửa đổi/bổ sung/bãi bỏ/thay thế, ví dụ `["128/2020/NĐ-CP", "38/2015/TT-BTC"]`. TUYỆT ĐỐI KHÔNG ghi số Điều/Khoản hay số nguyên rời kiểu `[128, 5]`; nếu không nêu văn bản khác thì để `[]`.',
-    '3. Mẫu chuẩn: {"trich_nguyen_van":"Bãi bỏ khoản 3 Điều 5 Nghị định số 128/2020/NĐ-CP kể từ ngày 01 tháng 7 năm 2026.","loai_tac_dong":"SUA_DOI|BO_SUNG|BAI_BO|THAY_THE|KHONG_PHAT|KHONG_HOP_LE","so_hieu_muc_tieu":["128/2020/NĐ-CP"],"vi_pham_hs_api":false,"nhan_xet":"Nêu ngắn gọn tác động sửa đổi."}',
+    '1. BẮT BUỘC đặt `"trich_nguyen_van"` ở ĐẦU JSON: sao chép Y NGUYÊN từng ký tự liên tục (40–150 ký tự, ít nhất 25 ký tự) từ NỘI DUNG NGUỒN ở trên, GIỮ NGUYÊN cả dấu cách/lỗi OCR/số chú thích nếu có, KHÔNG thêm "...".',
+    '2. `loai_tac_dong`: CHỈ CHỌN ĐÚNG 1 GIÁ TRỊ trong danh sách [`SUA_DOI`, `BO_SUNG`, `BAI_BO`, `THAY_THE`, `KHONG_PHAT`, `KHONG_HOP_LE`], TUYỆT ĐỐI KHÔNG ghép nhiều giá trị bằng dấu `|`. `so_hieu_muc_tieu`: MẢNG CHUỖI số hiệu văn bản đầy đủ có dấu `/` bị sửa đổi/bổ sung/bãi bỏ/thay thế, ví dụ `["128/2020/NĐ-CP", "38/2015/TT-BTC"]` (KHÔNG ghi số Điều/Khoản hay `[128, 5]`; nếu không nêu văn bản khác thì để `[]`).',
+    '3. Mẫu chuẩn: {"trich_nguyen_van":"Bãi bỏ khoản 3 Điều 5 Nghị định số 128/2020/NĐ-CP kể từ ngày 01 tháng 7 năm 2026.","loai_tac_dong":"BAI_BO","so_hieu_muc_tieu":["128/2020/NĐ-CP"],"vi_pham_hs_api":false,"nhan_xet":"Nêu ngắn gọn tác động sửa đổi."}',
   ].join('\n');
 }
 
@@ -396,9 +448,14 @@ function dungPromptTacDong16g(item) {
     item.noi_dung.slice(0, 3200),
     '',
     'YÊU CẦU (CHỈ TRẢ 1 JSON OBJECT HỢP LỆ):',
-    '1. BẮT BUỘC đặt `"trich_nguyen_van"` ở ĐẦU JSON: sao chép Y NGUYÊN từng ký tự (25–200 ký tự liên tục) từ NỘI DUNG NGUỒN ở trên, GIỮ NGUYÊN cả lỗi dấu/gõ OCR nếu có, KHÔNG thêm "...".',
-    '2. Phân biệt rõ: `co_tui_tien` = true CHỈ khi có phạt tiền/truy thu/nộp tiền/tịch thu/ký quỹ/áp thuế (`false` nếu chỉ là định mức/hiệu suất kỹ thuật %, đặt `co_sai_lech_so: true` nếu % hoặc số gây hiểu nhầm tiền phạt); `co_danh_du` = true nếu tước giấy phép/đình chỉ/thu hồi AEO/công khai/hình sự; `vi_pham_hs_api` = true nếu có cụm áp mã HS / quy tắc GIR / thuế suất MFN.',
-    '3. Mẫu chuẩn: {"trich_nguyen_van":"Phạt tiền từ 10.000.000 đồng đến 20.000.000 đồng đối với hành vi vi phạm.","loai_tac_dong":"TAC_DONG|KHONG_PHAT|KHONG_HOP_LE","chu_the_ap_dung":"DOANH_NGHIEP|CA_NHAN|HO_KINH_DOANH|CO_QUAN_HAI_QUAN|KHONG_XAC_DINH","co_tui_tien":true,"co_danh_du":false,"ty_le_phan_tram":[],"khung_tien_vnd":[10000000,20000000],"co_sai_lech_so":false,"vi_pham_hs_api":false,"nhan_xet":"Nêu ngắn gọn mức phạt."}',
+    '1. BẮT BUỘC đặt `"trich_nguyen_van"` ở ĐẦU JSON: sao chép Y NGUYÊN từng ký tự liên tục (40–150 ký tự, ít nhất 25 ký tự) từ NỘI DUNG NGUỒN ở trên, GIỮ NGUYÊN cả dấu cách/lỗi OCR/số chú thích nếu có, KHÔNG thêm "...".',
+    '2. Quy tắc gán nhãn (CHỈ CHỌN ĐÚNG 1 GIÁ TRỊ ĐƠN cho trường chữ, TUYỆT ĐỐI KHÔNG ghép bằng dấu `|`):',
+    '   - `loai_tac_dong`: CHỈ chọn 1 trong 3 giá trị: `TAC_DONG`, `KHONG_PHAT`, hoặc `KHONG_HOP_LE`.',
+    '   - `chu_the_ap_dung`: CHỈ chọn 1 chủ thể chính trong [`DOANH_NGHIEP`, `CA_NHAN`, `HO_KINH_DOANH`, `CO_QUAN_HAI_QUAN`, `KHONG_XAC_DINH`] (nếu áp dụng cho doanh nghiệp/tổ chức thì chọn `DOANH_NGHIEP`).',
+    '   - `co_tui_tien`: `true` CHỈ khi có phạt tiền/truy thu/nộp tiền/tịch thu/ký quỹ/áp thuế (`false` nếu chỉ là định mức/công thức kỹ thuật %, khi đó đặt `co_sai_lech_so: true`).',
+    '   - `co_danh_du`: `true` BẮT BUỘC nếu có tước quyền sử dụng giấy phép / chứng chỉ / đình chỉ hoạt động / thu hồi AEO / công khai / hình sự (kể cả khi ĐỒNG THỜI có phạt tiền).',
+    '   - `khung_tien_vnd` / `ty_le_phan_tram`: CHỈ ghi số có thật trong NỘI DUNG NGUỒN (không có thì để `[]`, CẤM bịa số từ ví dụ). `vi_pham_hs_api`: `true` nếu có áp mã HS / quy tắc GIR / thuế suất MFN.',
+    '3. Mẫu chuẩn: {"trich_nguyen_van":"Phạt tiền từ 5.000.000 đồng đến 8.000.000 đồng đối với tổ chức chậm nộp tờ khai quá thời hạn.","loai_tac_dong":"TAC_DONG","chu_the_ap_dung":"DOANH_NGHIEP","co_tui_tien":true,"co_danh_du":false,"ty_le_phan_tram":[],"khung_tien_vnd":[5000000,8000000],"co_sai_lech_so":false,"vi_pham_hs_api":false,"nhan_xet":"Phạt tiền từ 5 đến 8 triệu đồng đối với tổ chức."}',
   ].join('\n');
 }
 
@@ -422,17 +479,24 @@ export function dungPromptSoat16g(item) {
 }
 
 async function xuLyMotMuc(item, { cfg, model, fetchImpl, sleepImpl, stopSignal }) {
-  const prompt = dungPromptSoat16g(item);
+  const basePrompt = dungPromptSoat16g(item);
   let lastFailReason = 'LLM_KHONG_TRA_JSON';
   let lastQuoteLen = 0;
 
   for (let attempt = 0; attempt < 2; attempt += 1) {
     if (stopSignal?.aborted) throw new Error('DA_NHAN_LENH_DUNG');
+    const retryNote = attempt === 0
+      ? ''
+      : lastFailReason === 'THIEU_TRICH_NGUYEN_VAN'
+        ? '\n\n[LƯU Ý SỬA LỖI LẦN TRƯỚC: Trường "trich_nguyen_van" bị thiếu hoặc dưới 20 ký tự. BẮT BUỘC sao chép Y NGUYÊN 1 đoạn liên tục dài 40–150 ký tự từ NỘI DUNG NGUỒN vào đầu JSON.]'
+        : lastFailReason === 'QUOTE_KHONG_KHOP_BYTE'
+          ? '\n\n[LƯU Ý SỬA LỖI LẦN TRƯỚC: "trich_nguyen_van" không khớp nguyên văn nguồn. Hãy chép ĐÚNG từng ký tự liên tục (40–150 ký tự) từ NỘI DUNG NGUỒN, GIỮ NGUYÊN mọi số chú thích, chữ số, dấu cách OCR và KHÔNG diễn giải lại.]'
+          : '\n\n[LƯU Ý SỬA LỖI LẦN TRƯỚC: Phản hồi trước không phải JSON object hợp lệ. Chỉ trả duy nhất 1 JSON object.]';
     const res = await goi9RouterChat({
       config: cfg.viet,
       model,
       system: 'Bạn là kiểm toán viên dữ liệu pháp luật hải quan - XNK. Luôn trả DUY NHẤT 1 JSON object hợp lệ có trường trich_nguyen_van.',
-      prompt,
+      prompt: `${basePrompt}${retryNote}`,
       maxTokens: 4096,
       temperature: attempt === 0 ? 0.1 : 0.0,
       timeoutMs: 90000,
@@ -520,6 +584,26 @@ async function xuLyMotMuc(item, { cfg, model, fetchImpl, sleepImpl, stopSignal }
   };
 }
 
+function docBayTruotTrongJsonl(ketQuaPath) {
+  if (!ketQuaPath || !existsSync(ketQuaPath)) return null;
+  for (const line of readFileSync(ketQuaPath, 'utf8').split(/\r?\n/)) {
+    const t = line.trim();
+    if (!t) continue;
+    try {
+      const obj = JSON.parse(t);
+      if (obj?.la_bay && (obj.status !== 'xong' || obj.bat_bay_dung !== true)) {
+        return {
+          id: obj.id,
+          ly_do: obj.ly_do || 'BAT_BAY_SAI',
+          ket_qua_soat: obj.ket_qua_soat || null,
+          tu_tep_cu: true,
+        };
+      }
+    } catch { /* bỏ qua dòng viết dở */ }
+  }
+  return null;
+}
+
 export async function chaySoatNghiDinhVaTacDongGpu({
   root = ROOT,
   cheDo = 'all',
@@ -527,6 +611,7 @@ export async function chaySoatNghiDinhVaTacDongGpu({
   concurrency = 1,
   baoGomBay = true,
   chiBay = false,
+  failFastBay = true,
   model = process.env.OZ_GPU_MODEL || MAC_DINH_MODEL_SOAT_16G,
   url = process.env.OZ_GPU_URL || null,
   kieu = null,
@@ -554,6 +639,25 @@ export async function chaySoatNghiDinhVaTacDongGpu({
     return { che_do: 'dry_run', tong_ung_vien: items.length, bay: items.filter((x) => x.la_bay).length };
   }
 
+  let truotBaySom = !chiBay && failFastBay ? docBayTruotTrongJsonl(resolvedKq) : null;
+  if (truotBaySom && !itemsOverride) {
+    console.error(`[FAIL-FAST] Tệp kết quả sẵn có đã trượt bẫy ${truotBaySom.id} (${truotBaySom.ly_do}) — dừng ngay để không đốt GPU.`);
+    return {
+      che_do: 'thuc_thi',
+      thong_ke: {
+        ung_vien: items.length,
+        da_xong: 0,
+        that_bai: 0,
+        da_ngat_an_toan: false,
+        truot_bay_som: truotBaySom,
+        bay_tong: 0,
+        bay_dung: 0,
+      },
+      ket_qua: [],
+      that_bai: [],
+    };
+  }
+
   const cfg = docCauHinhKetNoiPha2({ vietUrl: url, vietKieu: kieu, soatUrl: url, soatKieu: kieu });
   let cursor = 0;
   const xong = [];
@@ -564,24 +668,40 @@ export async function chaySoatNghiDinhVaTacDongGpu({
     while (true) {
       if (stopSignal?.aborted) break;
       const idx = cursor;
-      cursor += 1;
       if (idx >= items.length) break;
       const item = items[idx];
+      if (!chiBay && failFastBay && truotBaySom && !item.la_bay) {
+        break;
+      }
+      cursor += 1;
       try {
         const r = await xuLyMotMuc(item, { cfg, model, fetchImpl, sleepImpl, stopSignal });
         ghiDongKetQua(resolvedKq, r.record, doneIds);
         if (r.status === 'xong') xong.push(r.record);
         else thatBai.push(r.record);
+        if (item.la_bay && (r.status !== 'xong' || r.record?.bat_bay_dung !== true) && !truotBaySom) {
+          truotBaySom = {
+            id: item.id,
+            ly_do: r.record?.ly_do || 'BAT_BAY_SAI',
+            ket_qua_soat: r.record?.ket_qua_soat || null,
+          };
+        }
       } catch (err) {
         if (stopSignal?.aborted || err?.message === 'DA_NHAN_LENH_DUNG') break;
         const errRec = { id: item.id, loai_muc: item.loai_muc, la_bay: Boolean(item.la_bay), status: 'loi', ly_do: err?.message || String(err) };
         ghiDongKetQua(resolvedKq, errRec, doneIds);
         thatBai.push(errRec);
+        if (item.la_bay && !truotBaySom) {
+          truotBaySom = { id: item.id, ly_do: errRec.ly_do, ket_qua_soat: null };
+        }
       }
     }
   }));
 
   const bayRows = xong.filter((r) => r.la_bay);
+  if (truotBaySom && !chiBay && failFastBay) {
+    console.error(`[FAIL-FAST] Trượt ca bẫy "${truotBaySom.id}" (${truotBaySom.ly_do}) — dừng sớm trước các mục thật để tiết kiệm GPU: ${JSON.stringify(truotBaySom.ket_qua_soat)}`);
+  }
   return {
     che_do: 'thuc_thi',
     thong_ke: {
@@ -589,6 +709,7 @@ export async function chaySoatNghiDinhVaTacDongGpu({
       da_xong: xong.length,
       that_bai: thatBai.length,
       da_ngat_an_toan: Boolean(stopSignal?.aborted),
+      truot_bay_som: truotBaySom,
       bay_tong: bayRows.length,
       bay_dung: bayRows.filter((r) => r.bat_bay_dung === true).length,
     },
@@ -654,7 +775,7 @@ export function docThamSoCliSoat16g(argv) {
     else if (a === '--limit' && exp[i + 1]) opts.limit = Math.max(0, Math.floor(Number(exp[++i]) || 0));
     else if (a === '--concurrency' && exp[i + 1]) opts.concurrency = Math.max(1, Math.floor(Number(exp[++i]) || 1));
     else if (a === '--resume') opts.resume = true;
-    else if (a === '--chi-bay') opts.chiBay = true;
+    else if (a === '--chi-bay' || a === '--chi-kiem-bay') opts.chiBay = true;
     else if (a === '--khong-bay') opts.baoGomBay = false;
     else if (a === '--bao-gom-bay') opts.baoGomBay = true;
     else if (a === '--root' && exp[i + 1]) opts.root = resolve(exp[++i]);
@@ -699,5 +820,8 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   if (opts.json) process.stdout.write(`${JSON.stringify(res, null, 2)}\n`);
   else if (res.che_do === 'dry_run') console.log(`Dry-run soát 16g (${opts.cheDo}): ${res.tong_ung_vien} mục (bẫy=${res.bay})`);
   else console.log(`Hoàn tất soát 16g: xong ${res.thong_ke.da_xong}/${res.thong_ke.ung_vien} · bẫy ${res.thong_ke.bay_dung}/${res.thong_ke.bay_tong} · lỗi ${res.thong_ke.that_bai}`);
+  if (res.thong_ke?.truot_bay_som || (opts.chiBay && res.thong_ke?.bay_dung < res.thong_ke?.bay_tong)) {
+    process.exit(1);
+  }
   process.exit(res.that_bai?.length > 0 && res.thong_ke?.da_xong === 0 && !stopCtrl.signal.aborted ? 1 : 0);
 }

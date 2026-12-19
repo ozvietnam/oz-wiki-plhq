@@ -8,6 +8,7 @@
 //   node tools/tao-phieu-gpu-viec.mjs [--kiem-tra] [--cli] [--json] [--slug <ten>]
 import { pathToFileURL } from 'node:url';
 import { resolve } from 'node:path';
+import { kiemTraVeSinhPromptSoat16g } from './soat-nghi-dinh-va-tac-dong-gpu.mjs';
 
 export const CHU_SO_HUU = 'oz-wiki-plhq';
 export const GOC_THU_MUC_GPU = `/home/oz/gpu-viec/${CHU_SO_HUU}`;
@@ -190,7 +191,7 @@ export const DANH_SACH_PHIEU_16G_DEM = [
     moTaCeo: 'Đo thử nghiệm tốc độ và độ chính xác bộ lập chỉ mục tìm kiếm gọn nhẹ trên toàn bộ kho văn bản.',
   }),
   taoPhieu({
-    ten: 'soat-sua-doi-va-tac-dong-16g-v2',
+    ten: 'soat-sua-doi-va-tac-dong-16g-v3',
     lan: '16g',
     moHinh: 'qwen3.5:9b',
     luong: 1,
@@ -198,12 +199,12 @@ export const DANH_SACH_PHIEU_16G_DEM = [
     chiDem: false,
     loai: 'kiem',
     scriptLenh: 'node repo/tools/soat-nghi-dinh-va-tac-dong-gpu.mjs --che-do quy-pham --resume --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/soat-nghi-dinh-va-tac-dong-gpu.mjs --tong-hop "$OZ_GPU_KET_QUA"',
-    docKetQua: 'Tư lệnh oz-wiki-plhq đọc /home/oz/gpu-viec/oz-wiki-plhq/soat-sua-doi-va-tac-dong-16g-v2/ket-qua.jsonl khi đạt 6/6 bẫy (>=95%) để bổ sung cạnh sửa đổi và vá lỗi cắt số tiền phạt.',
+    docKetQua: 'Tư lệnh oz-wiki-plhq đọc /home/oz/gpu-viec/oz-wiki-plhq/soat-sua-doi-va-tac-dong-16g-v3/ket-qua.jsonl khi đạt 6/6 bẫy (>=95%) để bổ sung cạnh sửa đổi và vá lỗi cắt số tiền phạt.',
     boThiMat: 'Cảnh báo tiền phạt hoặc nghĩa vụ doanh nghiệp từ luật gốc dễ bị bóc sót hoặc cắt nhầm tỷ lệ phần trăm, gây rủi ro tư vấn sai cho khách hàng.',
     moTaCeo: 'Rà soát toàn bộ điều khoản xử phạt tiền, đình chỉ và sửa đổi luật để bắt sót nghĩa vụ đối với doanh nghiệp.',
   }),
   taoPhieu({
-    ten: 'soat-tb-tchq-noi-dung-16g-v2',
+    ten: 'soat-tb-tchq-noi-dung-16g-v3',
     lan: '16g',
     moHinh: 'qwen3.5:9b',
     luong: 1,
@@ -211,7 +212,7 @@ export const DANH_SACH_PHIEU_16G_DEM = [
     chiDem: false,
     loai: 'kiem',
     scriptLenh: 'node repo/tools/soat-nghi-dinh-va-tac-dong-gpu.mjs --che-do tb-noi-dung --resume --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/soat-nghi-dinh-va-tac-dong-gpu.mjs --tong-hop "$OZ_GPU_KET_QUA"',
-    docKetQua: 'Tư lệnh oz-wiki-plhq đọc /home/oz/gpu-viec/oz-wiki-plhq/soat-tb-tchq-noi-dung-16g-v2/ket-qua.jsonl khi đạt 6/6 bẫy (>=95%) để lọc sạch rò rỉ tên doanh nghiệp và lỗi nhận dạng chữ trên 930 thông báo.',
+    docKetQua: 'Tư lệnh oz-wiki-plhq đọc /home/oz/gpu-viec/oz-wiki-plhq/soat-tb-tchq-noi-dung-16g-v3/ket-qua.jsonl khi đạt 6/6 bẫy (>=95%) để lọc sạch rò rỉ tên doanh nghiệp và lỗi nhận dạng chữ trên 930 thông báo.',
     boThiMat: 'Dữ liệu thông báo phân loại cũ có nguy cơ còn sót tên công ty, mã số thuế hoặc chữ lỗi ảnh quét trước khi đưa ra phục vụ tra cứu.',
     moTaCeo: 'Kiểm tra sạch thông tin doanh nghiệp và lỗi chữ ảnh quét trên gần một nghìn thông báo kết quả phân loại cũ.',
   }),
@@ -286,6 +287,15 @@ export function kiemTraPhieuGpuViec(phieu) {
   }
   if (RE_CONG_OLLAMA_THANG_VA_IP.test(lenh)) {
     loi.push('6. --lenh không được gắn cứng IP nội bộ hoặc gọi thẳng cổng 11434/11436/1234.');
+  }
+  if (lenh.includes('soat-nghi-dinh-va-tac-dong-gpu.mjs')) {
+    if (lenh.includes('--khong-bay')) {
+      loi.push('6. --lenh soát 16g bị cấm tắt bẫy tự chấm (--khong-bay).');
+    }
+    const ktPrompt = kiemTraVeSinhPromptSoat16g();
+    if (!ktPrompt.hopLe) {
+      loi.push(`6. Prompt soát 16g không đạt vệ sinh tĩnh (${ktPrompt.loi.join('; ')}).`);
+    }
   }
 
   // 7. --doc-ket-qua

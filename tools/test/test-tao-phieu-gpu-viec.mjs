@@ -83,22 +83,26 @@ check('3. CLI node tools/tao-phieu-gpu-viec.mjs chạy thành công (exit 0)', c
 
 const kt16g = DANH_SACH_PHIEU_16G_DEM.map((p) => ({ ten: p.ten, ...kiemTraPhieuGpuViec(p) }));
 const cli16gOut = execFileSync(process.execPath, [join(ROOT, 'tools', 'tao-phieu-gpu-viec.mjs'), '--bo-sung-16g'], { encoding: 'utf8' });
-const cliKiem = dungLenhCliGpuViec(DANH_SACH_PHIEU_16G_DEM.find((p) => p.ten === 'soat-tb-tchq-noi-dung-16g-v2'));
+const cliKiem = dungLenhCliGpuViec(DANH_SACH_PHIEU_16G_DEM.find((p) => p.ten === 'soat-tb-tchq-noi-dung-16g-v3'));
 const cliTaiSan = dungLenhCliGpuViec(DANH_SACH_PHIEU_68_TRO_DI.find((p) => p.loai === 'tai-san'));
 const badLoai = kiemTraPhieuGpuViec({ ...phieuMau, loai: 'khong-hop-le' });
 const badTaiSan = kiemTraPhieuGpuViec({ ...phieuMau, loai: 'tai-san', taiSanVao: '' });
+const badNoBay = kiemTraPhieuGpuViec({
+  ...DANH_SACH_PHIEU_16G_DEM.find((p) => p.ten === 'soat-sua-doi-va-tac-dong-16g-v3'),
+  lenh: 'node repo/tools/soat-nghi-dinh-va-tac-dong-gpu.mjs --khong-bay --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/soat-nghi-dinh-va-tac-dong-gpu.mjs --tong-hop "$OZ_GPU_KET_QUA"',
+});
 check(
-  `3b. ${kt16g.length} phiếu bổ sung đạt 10/10 điều kiện chuẩn #68+, hỗ trợ --loai/--tai-san-vao & --bo-sung-16g exit 0`,
+  `3b. ${kt16g.length} phiếu bổ sung đạt 10/10 điều kiện chuẩn #68+, hỗ trợ --loai/--tai-san-vao, chặn --khong-bay & --bo-sung-16g exit 0`,
   DANH_SACH_PHIEU_16G_DEM.length === 6
     && kt16g.every((x) => x.hopLe)
-    && cli16gOut.includes('[OK] soat-sua-doi-va-tac-dong-16g-v2')
-    && cli16gOut.includes('[OK] soat-tb-tchq-noi-dung-16g-v2')
+    && cli16gOut.includes('[OK] soat-sua-doi-va-tac-dong-16g-v3')
+    && cli16gOut.includes('[OK] soat-tb-tchq-noi-dung-16g-v3')
     && cli16gOut.includes('[OK] kiem-wiki-nguon-a-72g-bu-103')
     && cliKiem.includes('--loai "kiem"')
     && cliTaiSan.includes('--loai "tai-san"')
     && cliTaiSan.includes('--tai-san-vao')
-    && !badLoai.hopLe && !badTaiSan.hopLe,
-  JSON.stringify({ err: kt16g.filter((x) => !x.hopLe), badLoai, badTaiSan }),
+    && !badLoai.hopLe && !badTaiSan.hopLe && !badNoBay.hopLe,
+  JSON.stringify({ err: kt16g.filter((x) => !x.hopLe), badLoai, badTaiSan, badNoBay }),
 );
 
 // 4. Kiểm tra ngân sách dòng/byte cho docs/roadmap.md (<= 80 dòng, <= 8 KB) & docs/activeContext.md (<= 60 dòng, <= 6 KB)

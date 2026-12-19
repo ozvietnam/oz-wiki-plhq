@@ -87,3 +87,8 @@ Sau đợt Công báo + PVTM, phần còn lại của `HS_API_UU_TIEN_DOI_CHIEU`
 | `CHO_CONG_BO_A` | Biết số hiệu kết quả nhưng cổng A chưa đăng | Theo dõi pvtm/moit tin vụ việc; không probe URL đoán |
 
 **Bẫy đã gặp (04-10-2026):** QĐ CBPG `2105`/`3546` (trav không có file; TVXNK = C); QĐ BCA `6266`/`9981` (không Công báo; customs hay 404); nhóm 2 BKHCN `2711`/`366`/`367` (NĐ 37/TT 36 không bãi tường minh QĐ); `45/2024/TT-BCT` (Công báo không có — có `45/2024/TT-BTC`).
+
+### Kỷ luật phiếu GPU `.131` & Chống trượt lặp bẫy (`16g`/`72g`)
+
+- **Cấm nhét chuỗi enum nối `|` vào JSON `Mẫu chuẩn` trong prompt:** Đặt giá trị đơn cụ thể (không trùng nội dung ca bẫy) và liệt kê giá trị hợp lệ ở phần quy tắc; `tools/tao-phieu-gpu-viec.mjs` tự chạy `kiemTraVeSinhPromptSoat16g()` và chặn `--khong-bay` trước khi xuất phiếu.
+- **Bắt buộc cổng `fail-fast` + `--chi-kiem-bay`:** `tools/soat-nghi-dinh-va-tac-dong-gpu.mjs` chạy 6 ca bẫy đầu tiên rồi dừng ngay (`exit 1`) nếu có bẫy trượt — cấm đốt giờ GPU trên mục thật khi chưa vượt qua ca bẫy; trước khi đăng lại việc `16g` trên `.131` phải chạy `--chi-kiem-bay` đạt `6/6`.

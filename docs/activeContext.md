@@ -1,12 +1,12 @@
 # Ngữ cảnh hoạt động hiện tại — `oz-wiki-plhq`
 
-- **Cập nhật:** `17/12/2026` · **Nhánh gốc:** `main` (sạch `0` PR tồn) · **Sổ đăng ký:** `3.574` văn bản (`803` nguồn A / `23.236` điều khoản, `86/96` quy phạm nguồn A đã có `.dream.json`, `726` trang wiki nguồn A, `11.730` vector `bit768`).
+- **Cập nhật:** `19/12/2026` · **Nhánh gốc:** `main` (đã gộp `#1202`, `#1204`, `#1205`) · **Sổ đăng ký:** `3.583` văn bản (`810` tệp điều khoản, `0` `THIEU_VAN_BAN`).
 - **Tài liệu chuẩn song hành:** [LO-TRINH-HIEN-HANH.md](LO-TRINH-HIEN-HANH.md) · [roadmap.md](roadmap.md) (5 tầng nguồn lực) · [SO-DO-HE-THONG.md](SO-DO-HE-THONG.md).
 
 ## Trạng thái hàng đợi GPU `.131` (hiện hành)
 
-- **Giữ nguyên tối 17/12 (cấm `huy`):** `#19` (`a1-ngu-mo-pha-2-con-10vb`, `72g` đêm), `#49` (`kiem-wiki-nguon-a-16g`, `16g`), `#50` (`a1-ngu-mo-pha-2-mo-rong-72g`, `72g`), `#51` (`kiem-wiki-nguon-a-72g`, `72g`) — cả 4 đang `CHO_CHAY`, chờ chạy xong để thu hoạch mở PR.
-- **Chuẩn bắt buộc từ phiếu `#68+`:** mọi phiếu mới phải qua `node tools/tao-phieu-gpu-viec.mjs` (`--mo-ta-ceo` đời thường `0` tên card/mô hình/file, `--bo-thi-mat` nêu hậu quả nghiệp vụ thật, đủ `--vao` & `--ket-qua`, cổng tự chấm `--tong-hop`, thử ngắt `180s`, `429/503 Retry-After`, `repeat_penalty: 1.1` cho `qwen`, `num_predict >= 4096` cho Ollama).
+- **Đã nâng cấp chống lặp 3 lần (`soat-nghi-dinh-va-tac-dong-gpu.mjs`):** xóa chuỗi `|` trong `Mẫu chuẩn`, tách ví dụ tránh bẫy `co_danh_du`, thêm phản hồi sửa trích dẫn OCR/chú thích khi retry, thêm `--chi-kiem-bay` + cổng `fail-fast` dừng ngay nếu trượt bẫy đầu và tự kiểm qua `tools/tao-phieu-gpu-viec.mjs` (`soat-*-16g-v3`).
+- **Chuẩn bắt buộc từ phiếu `#68+`:** mọi phiếu mới phải qua `node tools/tao-phieu-gpu-viec.mjs` (`--mo-ta-ceo` đời thường `0` tên card/mô hình/file, `--bo-thi-mat` nêu hậu quả nghiệp vụ thật, đủ `--vao` & `--ket-qua`, cổng tự chấm `--tong-hop`, chạy `--chi-kiem-bay` đạt `6/6` trước khi mở lô `16g`).
 
 ## Việc đang mở & bước tiếp theo ngay khi có kết quả
 
