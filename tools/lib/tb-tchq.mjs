@@ -451,7 +451,7 @@ export function lamSachQuyenRiengTu(text) {
   s = s.replace(/(?:N\s*[ơoớ]\s*i|M\s*[ớo]\s*i)\s*nh\s*[ậa]\s*[nm]\s*[:.]?[\s\S]{0,900}/gi, ' ');
   // địa chỉ trong ngoặc sau tên DN hoặc nhãn Đ/c:, Địa chỉ: (chừa trụ sở TCHQ Lô E3 trong chữ ký số)
   s = s.replace(/\(\s*(?:Đ\s*\/\s*c|Đ\s*[iị]a\s*ch\s*[iỉ])\s*[:.]\s*[^)]*\)/gi, ' ');
-  s = s.replace(/(?:Đ\s*[iị]a\s*ch\s*[iỉ]|Đ\s*\/\s*c)\s*[:.]\s*(?!L\s*[oô]\s*[EÈ]\s*3\b)[^;.\n]{0,260}/gi, ' ');
+  s = s.replace(/(?:Đ\s*[iị]a\s*ch\s*[iỉ]|Đ\s*\/\s*c)\s*[:.](?!\s*L\s*[oô]\s*[EÈ]\s*3\b)\s*[^;.\n]{0,260}/gi, ' ');
   // tên doanh nghiệp Việt + Anh
   s = s.replace(/(?:\bCh[iỉ]\s*nh[aá]nh\s+)?\b(?:Công\s*ty|Cty|TNHH|Doanh\s*nghiệp|Hợp\s*doanh|Liên\s*doanh|Công\s*ty\s*TNHH\s*\S+|Công\s*ty\s*Cổ\s*phần\s*[^,;.\n]{0,60})[^,;.\n]{0,80}/gi, '##DN##');
   s = s.replace(/\b(?:Co[,.\s]*Ltd|Inc|GmbH|Corp(?:oration)?|Limited|Pte\s+Ltd)\b\.?/gi, '##DN##');
