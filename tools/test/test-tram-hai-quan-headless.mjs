@@ -494,6 +494,94 @@ export async function chayTestTramHaiQuanHeadless() {
         kqFail3.loi_tram[0]?.ma === 'LOI_DIEU_HUONG',
       JSON.stringify({ kqNoWaitHelper, titleCalls, kqFail3, fail3Calls, fail3Sleeps })
     );
+
+    // 9. #1231: XHR chữ HOA thực tế từ customs.gov.vn + URL tiếng Việt có dấu + ô tìm kiếm #mainCaptcha không chặn sai
+    const liveUppercasePayload = JSON.stringify([
+      {
+        MA: '107268',
+        SO_HIEU: '25616/TB-CHQ',
+        NOI_DUNG_TOM_TAT: 'Thông báo phát hành ấn chỉ bán thu tiền',
+        NGAY_BAN_HANH: '17/12/2026',
+        NGUOI_KY: 'null',
+        DUONG_DAN_FILE_DINH_KEM: '/CustomsCMS/TONG_CUC/2026/12/18/VB_25616.pdf,/CustomsCMS/TONG_CUC/2026/12/18/phụ lục 01.pdf',
+      },
+      {
+        MA: '107269',
+        SO_HIEU: '2029/QĐ-CHQ',
+        NOI_DUNG_TOM_TAT: 'Quyết định kiểm tra sau thông quan hàng hóa xuất nhập khẩu',
+        NGAY_BAN_HANH: 'null',
+        DUONG_DAN_FILE_DINH_KEM: 'null',
+      },
+    ]);
+    const liveJsonParsed = trichMucTuJsonHaiQuan(liveUppercasePayload);
+    const loadedFormWithTable = phatHienChanCaptcha({
+      status: 200,
+      title: 'Hải Quan Việt Nam',
+      url: NGUON_HAI_QUAN_VB_MOI,
+      html: '<div id="main"><div id="mainCaptcha"><img src="x"></div><input id="check-input" placeholder="Captcha"><table id="tbl-lich"><tbody><tr><td>2029/QĐ-CHQ</td></tr></tbody></table></div>',
+    });
+    const blockedCaptchaWithoutTable = phatHienChanCaptcha({
+      status: 200,
+      title: 'Hải Quan Việt Nam',
+      url: NGUON_HAI_QUAN_VB_MOI,
+      html: '<div id="main"><div id="mainCaptcha"><img src="x"></div><input id="check-input" placeholder="Captcha"></div>',
+    });
+    let usedWaitUntilDomContentLoaded = false;
+    let calledWaitForSelector = false;
+    const kqLiveSchema = await chayTramHaiQuanHeadless({
+      urls: [NGUON_HAI_QUAN_VB_MOI],
+      root: tmpRepo,
+      playwrightLoader: async () => ({
+        chromium: {
+          launch: async () => ({
+            newContext: async () => ({
+              newPage: async () => {
+                let onRes = null;
+                return {
+                  on: (evt, fn) => { if (evt === 'response') onRes = fn; },
+                  goto: async (_u, opts) => {
+                    usedWaitUntilDomContentLoaded = opts?.waitUntil === 'domcontentloaded';
+                    return { status: () => 200 };
+                  },
+                  waitForSelector: async (sel) => {
+                    calledWaitForSelector = sel.includes('#tbl-lich');
+                    if (onRes) {
+                      await onRes({
+                        url: () => 'https://www.customs.gov.vn/bridge?url=/customs/api/lay_van_ban',
+                        status: () => 200,
+                        headers: () => ({ 'content-type': 'application/json' }),
+                        text: async () => liveUppercasePayload,
+                      });
+                    }
+                  },
+                  url: () => NGUON_HAI_QUAN_VB_MOI,
+                  title: async () => 'Hải Quan Việt Nam',
+                  content: async () => '<div id="main"><div id="mainCaptcha"></div><table id="tbl-lich"><tbody><tr><td>2029/QĐ-CHQ</td></tr></tbody></table></div>',
+                };
+              },
+              close: async () => {},
+            }),
+            close: async () => {},
+          }),
+        },
+      }),
+    });
+    t(
+      '#1231: trichMucTuJsonHaiQuan đọc chuẩn SO_HIEU/MA/DUONG_DAN_FILE_DINH_KEM chữ HOA, bỏ "null", chờ #tbl-lich và không báo giả #mainCaptcha khi bảng đã tải',
+      liveJsonParsed.length === 2
+        && liveJsonParsed[0].soHieu === '25616/TB-CHQ'
+        && liveJsonParsed[0].url === 'https://www.customs.gov.vn/index.jsp?pageId=3&id=107268&cid=1294'
+        && liveJsonParsed[0].pdfUrl === 'https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2026/12/18/VB_25616.pdf'
+        && liveJsonParsed[1].ngay === ''
+        && !('pdfUrl' in liveJsonParsed[1])
+        && loadedFormWithTable.biChan === false
+        && blockedCaptchaWithoutTable.biChan === true
+        && usedWaitUntilDomContentLoaded === true
+        && calledWaitForSelector === true
+        && kqLiveSchema.trang_thai === 'OK'
+        && kqLiveSchema.moi.some((x) => x.soHieu === '2029/QĐ-CHQ'),
+      JSON.stringify({ liveJsonParsed, loadedFormWithTable, blockedCaptchaWithoutTable, kqLiveSchema }),
+    );
   } finally {
     for (const d of tmpDirs) {
       rmSync(d, { recursive: true, force: true });
