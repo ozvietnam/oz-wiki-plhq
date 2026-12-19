@@ -15,7 +15,7 @@ import { laDieuRac, timVanBanTheoSlug } from './lib/dieu-khoan-dist.mjs';
 
 const MUC = { CAO: 'Cao', VUA: 'Vừa', THAP: 'Thấp' };
 // Số hiệu văn bản trong chữ: 28/2026/TT-BCT, 08/2015/NĐ-CP, 1182/QĐ-BCT, 54/2014/QH13
-const RE_SO_HIEU = /\b\d{1,4}\/(?:\d{4}\/)?(?:TT|NĐ|ND|QĐ|QD|NQ|TTLT|CT)-[A-ZĐa-z]+(?:-[A-ZĐ]+)?\b|\b\d{1,3}\/\d{4}\/QH\d{2}\b/g;
+export const RE_SO_HIEU = /\b\d{1,4}\/(?:\d{4}\/)?(?:TT|NĐ|ND|QĐ|QD|NQ|TTLT|CT)-[A-ZĐa-z]+(?:-[A-ZĐ]+)?\b|\b\d{1,3}\/\d{4}\/QH\d{2}\b/g;
 const NHANH_COT_LOI_WIKI = new Set(['hai-quan', 'thue', 'xuat-xu-fta', 'quan-ly-ngoai-thuong', 'kiem-tra-chuyen-nganh', 'xu-phat']);
 const RE_LICH_SU_WIKI = /hết hiệu lực|bị thay|bị bãi bỏ|bãi bỏ bởi|thay thế bởi|tiền thân|trước đây|lịch sử|tạm ngưng|không còn áp dụng/i;
 const RE_CHUYEN_TIEP_HD = /chuyển tiếp|hiệu lực độc lập|giữ hiệu lực|tiếp tục có hiệu lực|tiếp tục áp dụng/i;
