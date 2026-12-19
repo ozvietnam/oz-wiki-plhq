@@ -3,7 +3,7 @@ id: 20-2017-tt-bnnptnt
 title: "20/2017/TT-BNNPTNT — Hướng dẫn thực hiện Nghị định 39-2017-nd-cp về quản lý thức ăn chăn nuôi, thủy sản"
 type: source
 created: "2026-11-22"
-updated: "2026-11-22"
+updated: "2026-12-19"
 authors:
   - Bộ Nông nghiệp và Phát triển nông thôn
 year: 2017
@@ -24,10 +24,10 @@ raw_paths:
 
 ## Tình trạng hiệu lực
 
-- **Tình trạng hiện hành:** Hết hiệu lực một phần (`HET_HIEU_LUC_MOT_PHAN`).
-  - Có hiệu lực thi hành kể từ ngày **25/12/2017** theo khoản 1 Điều 12 (bổ sung thông tin còn trống ở thẻ YAML căn cứ toàn văn Điều 12 PDF Công báo).
-  - Đã được sửa đổi, bổ sung một số điều từ ngày **01/01/2019** bởi Thông tư `34/2018/TT-BNNPTNT`; trong sổ hiện không ghi nhận cạnh thay thế hoặc bãi bỏ toàn bộ riêng đối với Thông tư này.
-  - **Lưu ý chuyển tiếp pháp luật chuyên ngành:** Về sau, lĩnh vực thức ăn chăn nuôi và thủy sản chịu sự điều chỉnh tiếp nối của Luật Chăn nuôi, Nghị định `13-2020-nd-cp`, Thông tư `21-2019-tt-bnnptnt`, Nghị định hướng dẫn Luật Thủy sản (`26-2019-nd-cp`) và các thông tư chuyên ngành mới hơn (`19/VBHN-BNNPTNT` năm 2022 về giống/thức ăn thủy sản, `29-2024-tt-bnnptnt`).
+- **Tình trạng hiện hành:** Đã hết hiệu lực toàn bộ (`HET_HIEU_LUC`) kể từ ngày **05/03/2020** do bị bãi bỏ theo điểm l khoản 3 Điều 33 Nghị định `13-2020-nd-cp`.
+  - Có hiệu lực thi hành kể từ ngày **25/12/2017** theo khoản 1 Điều 12.
+  - Trước khi hết hiệu lực, Thông tư đã được sửa đổi, bổ sung một số điều từ ngày **01/01/2019** bởi Thông tư `34/2018/TT-BNNPTNT` và hết hiệu lực toàn bộ khi Nghị định `13-2020-nd-cp` có hiệu lực thi hành từ **05/03/2020**.
+  - **Lưu ý chuyển tiếp pháp luật chuyên ngành:** Về sau, lĩnh vực thức ăn chăn nuôi và thủy sản chịu sự điều chỉnh tiếp nối của Luật Chăn nuôi `32-2018-qh14`, Nghị định `13-2020-nd-cp` (sửa bởi `46-2022-nd-cp`, `32-2026-nd-cp`), Thông tư `21-2019-tt-bnnptnt`, Nghị định hướng dẫn Luật Thủy sản (`26-2019-nd-cp`) và các thông tư chuyên ngành mới hơn (`19/VBHN-BNNPTNT` năm 2022 về giống/thức ăn thủy sản, `29-2024-tt-bnnptnt`).
 - **Văn bản tiền nhiệm bị thay thế / bãi bỏ (khoản 2, 3 Điều 12):**
   - Thay thế các thông tư: `66-2011-tt-bnnptnt`, `81-2011-tt-bnnptnt`, `50-2014-tt-bnnptnt`, `29-2015-tt-bnnptnt`.
   - Bãi bỏ Điều 25, 26, 34, 35 của Thông tư `04-2015-tt-bnnptnt`.
