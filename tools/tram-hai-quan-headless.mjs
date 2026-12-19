@@ -66,9 +66,17 @@ function chuanHoaUrl(url) {
   return s.replace(/\/+$/, '');
 }
 
+function docChuoiJsonSach(rawVal) {
+  if (rawVal === undefined || rawVal === null) return '';
+  const s = String(rawVal).trim();
+  if (!s || /^(?:null|undefined)$/i.test(s)) return '';
+  return s;
+}
+
 function giaiQuyetUrlHaiQuan(rawHref, { baseUrl = BASE_HAI_QUAN, filesBaseUrl = FILES_HAI_QUAN } = {}) {
-  const clean = giaiMaHtmlEntities(String(rawHref || '')).trim();
-  if (!clean || /^(?:#|javascript:|mailto:|data:)/i.test(clean)) return '';
+  const cleanRaw = giaiMaHtmlEntities(docChuoiJsonSach(rawHref));
+  if (!cleanRaw || /^(?:#|javascript:|mailto:|data:)/i.test(cleanRaw)) return '';
+  const clean = !/%[0-9a-f]{2}/i.test(cleanRaw) && /[\s\u0080-\uffff]/.test(cleanRaw) ? encodeURI(cleanRaw) : cleanRaw;
   if (/^https?:\/\//i.test(clean)) return clean;
 
   // Đường dẫn tệp đính kèm của CustomsCMS nằm trên files.customs.gov.vn
@@ -107,14 +115,21 @@ function trichUrlPdfDauTien(rawVal, urlOpts) {
     return '';
   }
 
-  const s = String(rawVal).trim();
-  if (!s || s === 'null' || s === '[]') return '';
+  const s = docChuoiJsonSach(rawVal);
+  if (!s || s === '[]') return '';
   if (s.startsWith('[') || s.startsWith('{')) {
     try {
       return trichUrlPdfDauTien(JSON.parse(s), urlOpts);
     } catch {
       /* xử lý như chuỗi thường */
     }
+  }
+  if (s.includes(',')) {
+    for (const part of s.split(',')) {
+      const found = trichUrlPdfDauTien(part, urlOpts);
+      if (found) return found;
+    }
+    return '';
   }
 
   const resolved = giaiQuyetUrlHaiQuan(s, urlOpts);
@@ -157,8 +172,20 @@ export function phatHienChanCaptcha({ html = '', title = '', url = '', status = 
     };
   }
 
+  // Trên trang danh sách công khai customs.gov.vn đã render sẵn bảng dữ liệu (#tbl-lich),
+  // ô tìm kiếm và modal nhận tin phụ có sẵn <div id="mainCaptcha"> / <div id="mainCaptcha2"> không phải tường chặn truy cập.
+  const daTaiBangVanBanHaiQuan =
+    status === 200 &&
+    /<table\b[^>]*id=["'](?:tbl-lich|tbl-lich1)["'][^>]*>(?:(?!<\/table>)[\s\S])*?<td\b/i.test(rawHtml);
+  const htmlDeKiem = daTaiBangVanBanHaiQuan
+    ? rawHtml
+        .replace(/<div\b[^>]*id=["']mainCaptcha2?["'][^>]*>/gi, '')
+        .replace(/<input\b[^>]*id=["']check-input2?["'][^>]*>/gi, '')
+        .replace(/<i\b[^>]*id=["']check_captcha_(?:true|false)["'][^>]*>/gi, '')
+    : rawHtml;
+
   for (const re of RE_CAPTCHA_HTML) {
-    if (re.test(rawHtml)) {
+    if (re.test(htmlDeKiem)) {
       return {
         biChan: true,
         ma: 'BI_CHAN_CAPTCHA',
@@ -180,12 +207,16 @@ function timMangBanGhiTrongJson(node, depth = 0) {
           typeof x === 'object' &&
           ('so_hieu' in x ||
             'soHieu' in x ||
+            'SO_HIEU' in x ||
             'so_van_ban' in x ||
             'soVanBan' in x ||
+            'SO_VAN_BAN' in x ||
             'ky_hieu' in x ||
             'trich_yeu' in x ||
             'noi_dung_tom_tat' in x ||
+            'NOI_DUNG_TOM_TAT' in x ||
             'ten_van_ban' in x ||
+            'DUONG_DAN_FILE_DINH_KEM' in x ||
             'url_chi_tiet' in x)
       )
     ) {
@@ -255,30 +286,34 @@ export function trichMucTuJsonHaiQuan(
 
   for (const it of records) {
     if (!it || typeof it !== 'object') continue;
-    const rawSo =
-      it.so_hieu ?? it.soHieu ?? it.so_van_ban ?? it.soVanBan ?? it.ky_hieu ?? it.so_ky_hieu ?? it.code ?? '';
-    const rawMoTa =
+    const rawSo = docChuoiJsonSach(
+      it.so_hieu ?? it.soHieu ?? it.SO_HIEU ?? it.so_van_ban ?? it.soVanBan ?? it.SO_VAN_BAN ?? it.ky_hieu ?? it.so_ky_hieu ?? it.code
+    );
+    const rawMoTa = docChuoiJsonSach(
       it.trich_yeu ??
-      it.noi_dung_tom_tat ??
-      it.ten_van_ban ??
-      it.tieu_de ??
-      it.mo_ta ??
-      it.moTa ??
-      it.ten ??
-      it.title ??
-      it.summary ??
-      '';
-    const rawNgay =
+        it.noi_dung_tom_tat ??
+        it.NOI_DUNG_TOM_TAT ??
+        it.ten_van_ban ??
+        it.TEN_VAN_BAN ??
+        it.tieu_de ??
+        it.mo_ta ??
+        it.moTa ??
+        it.ten ??
+        it.title ??
+        it.summary
+    );
+    const rawNgay = docChuoiJsonSach(
       it.ngay_ban_hanh ??
-      it.ngayBanHanh ??
-      it.ngay_ky ??
-      it.ngay_phat_hanh ??
-      it.ngay ??
-      it.issued_date ??
-      '';
-    const rawUrl = it.url_chi_tiet ?? it.url ?? it.link ?? it.detail_url ?? '';
-    const rawId = it.id ?? it.van_ban_id ?? it.doc_id ?? it.ID ?? null;
-    const cid = it.cid ?? it.category_id ?? defaultCid;
+        it.NGAY_BAN_HANH ??
+        it.ngayBanHanh ??
+        it.ngay_ky ??
+        it.ngay_phat_hanh ??
+        it.ngay ??
+        it.issued_date
+    );
+    const rawUrl = docChuoiJsonSach(it.url_chi_tiet ?? it.URL_CHI_TIET ?? it.url ?? it.link ?? it.detail_url);
+    const rawId = docChuoiJsonSach(it.id ?? it.van_ban_id ?? it.doc_id ?? it.ID ?? it.MA) || null;
+    const cid = docChuoiJsonSach(it.cid ?? it.category_id ?? it.CID) || defaultCid;
 
     const pdfUrl =
       trichUrlPdfDauTien(
@@ -286,6 +321,8 @@ export function trichMucTuJsonHaiQuan(
           it.pdf_url ??
           it.pdfUrl ??
           it.file_dinh_kem ??
+          it.duong_dan_file_dinh_kem ??
+          it.DUONG_DAN_FILE_DINH_KEM ??
           it.duong_dan_file ??
           it.tep_dinh_kem ??
           it.file_url ??
@@ -659,13 +696,23 @@ async function thuThapVoiPlaywright(
         try {
           let navRes = null;
           try {
+            // Tránh kẹt tới 120s+ vào các script bên thứ 3 chết/chậm (cdn.polyfill.io, f-emc.ngsp.gov.vn) khi dùng networkidle.
             navRes = await page.goto(targetUrl, {
-              waitUntil: 'networkidle',
+              waitUntil: 'domcontentloaded',
               timeout: timeoutMs,
             });
           } catch (navErr) {
-            // Nếu trang giữ long-polling làm quá hạn networkidle nhưng DOM đã sẵn sàng, đọc tiếp an toàn
+            // Nếu trang giữ long-polling làm quá hạn nhưng DOM đã sẵn sàng, đọc tiếp an toàn
             if (!/Timeout/i.test(String(navErr?.message || ''))) throw navErr;
+          }
+
+          if (typeof page.waitForSelector === 'function') {
+            await page
+              .waitForSelector(
+                '#tbl-lich tbody tr, #tbl-lich1 tbody tr, table.dataTable tbody tr',
+                { timeout: Math.min(timeoutMs, 15000) }
+              )
+              .catch(() => {});
           }
 
           const status = navRes ? navRes.status() : 200;
