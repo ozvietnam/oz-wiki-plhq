@@ -39,8 +39,8 @@
       "noiDau": "tools/ocr-raw.mjs dùng Tesseract CPU làm vỡ 100% bảng phụ lục mã HS/CAS nhiều cột, sai dấu tiếng Việt tại vùng bị con dấu đỏ Bộ/TCHQ đè lên, mất tọa độ bbox và không dùng chung được cho chứng từ chữ Hán của oz-shtt.",
       "nhuCau": "Đầu nối OCR Việt-Trung giữ nguyên cây Chương -> Mục -> Điều -> Khoản -> Bảng phụ lục, lọc con dấu đỏ HSV, gắn trang_pdf + bbox + NFC slice(start,end) + SHA-256 qua OZ_GPU_OCR_URL",
       "trangThai": "THU",
-      "dangDung": "pdftoppm 250 DPI + Tesseract vie+eng CPU (tools/ocr-raw.mjs) + FSM tách cây xuyên trang & đối chiếu 2 luồng Poppler layout/-raw (tools/trich-dieu-khoan.mjs)",
-      "dangThu": "pypdfium2 (Apache-2.0) + Lọc dấu đỏ HSV (V<85) + PaddleOCR 3.0 (PP-StructureV3 + PP-OCRv5, Apache-2.0) + Docling (MIT) + leo thang Qwen3-VL-8B-Instruct (Apache-2.0); ứng viên nâng cấp Tầng 1 từ ORD-03 (95/100): PaddleOCR-VL-1.8 (0.9B) & Granite-Docling-V2 (Apache-2.0/MIT)",
+      "dangDung": "pdftoppm 250 DPI + Tesseract vie+eng CPU (tools/ocr-raw.mjs) + FSM tách cây xuyên trang & giải mã bảng OTSL/HTML/xuyên trang + kiểm ô CAS mod-10/HS thuần Node 22+ (tools/lib/bang-bieu-ocr.mjs, Kit oz-deep-research PR #115)",
+      "dangThu": "pypdfium2 (Apache-2.0) + pdfplumber (MIT) + Lọc dấu đỏ HSV (V<85) + PaddleOCR-VL-1.8 (Apache-2.0, 0.9B, OmniDocBench 97.44, MPDocBench 87.80) + leo thang Qwen3-VL-8B-Instruct (Apache-2.0); giữ Granite-Docling-V2 (Apache-2.0) để đối chứng OTSL bảng đa ngữ",
       "daBo": [
         "PyMuPDF / fitz (bị chặn tự động do giấy phép lây nhiễm AGPL-3.0)",
         "opendatalab/MinerU (dính MinerU Open Source License NOASSERTION có điều khoản ngưỡng thương mại riêng)",
@@ -54,9 +54,9 @@
         "Cổng kiểm npm run kiem-tra:dieu-khoan trên các Nghị định/Thông tư scan có bảng phụ lục (tham chiếu ORD-03 ozvietnam/oz-deep-research#26)"
       ],
       "reviewCycleDays": 60,
-      "lastReviewedAt": "2026-12-08",
-      "xemLaiNgay": "2027-02-06",
-      "dieuKienXemLai": "Khi có mô hình VLM/OCR Apache-2.0 hoặc MIT đọc bảng phụ lục tiếng Việt + chữ Hán chính xác hơn >= 30% lỗi ký tự hoặc nhanh hơn >= 2x trên RTX PRO 5000"
+      "lastReviewedAt": "2026-12-19",
+      "xemLaiNgay": "2027-02-17",
+      "dieuKienXemLai": "Khi đánh giá PaddleOCR-VL-1.8 (Apache-2.0, 0.9B) + lọc dấu đỏ HSV trên mẫu PDF scan có bảng phụ lục & #232 TB-TCHQ qua scoreTableCellExtractionF1 (đặt ngưỡng cải thiện >= 30% lỗi ký tự hoặc Cell F1)"
     },
     {
       "id": "oz-wiki-plhq:zero-dep-csr-ppr-bit768-engine",
