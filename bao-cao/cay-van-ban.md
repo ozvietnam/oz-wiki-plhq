@@ -1,6 +1,6 @@
 # Cây văn bản pháp luật XNK — 2026-12-19
 
-3579 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3582 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -3690,7 +3690,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Danh mục thuộc Bộ Công Thương `kiem-tra-chuyen-nganh/bct`
 
-96 văn bản, 72 chưa hết hiệu lực.
+97 văn bản, 73 chưa hết hiệu lực.
 
 - 🟢 [144/2026/VBHN-TT-BCT](../registry/van-ban/144-2026-vbhn-tt-bct.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về chất lượng tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp
 - 🟢 [145/2026/VBHN-TT-BCT](../registry/van-ban/145-2026-vbhn-tt-bct.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về giới hạn hàm lượng chì trong sơn
@@ -3749,6 +3749,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🟢 [23/2021/TT-BCT](../registry/van-ban/23-2021-tt-bct.yaml) — Quy định về danh mục chủng loại, tiêu chuẩn chất lượng khoáng sản xuất khẩu do Bộ Công Thương quản lý
 - 🟡 [1182/QĐ-BCT](../registry/van-ban/1182-qd-bct-2021.yaml) — Về việc ban hành Danh mục các mặt hàng nhập khẩu (kèm theo mã HS) thực hiện kiểm tra chuyên ngành thuộc trách nhiệm quản lý của Bộ Công Thương
 - 🟢 [73/2021/QH14](../registry/van-ban/73-2021-qh14.yaml) — Luật Phòng, chống ma túy
+- 🟢 [193/QĐ-BCT](../registry/van-ban/193-qd-bct-2021.yaml) — Đính chính các Quy chuẩn kỹ thuật quốc gia ban hành kèm theo Thông tư số 45/2020/TT-BCT, Thông tư số 46/2020/TT-BCT, Thông tư số 47/2020/TT-BCT, Thông tư số 48/2020/TT-BCT, Thông tư số 49/2020/TT-BCT, Thông tư số 50/2020/TT-BCT
 - ⚫ [10/2020/TT-BTTTT](../registry/van-ban/10-2020-tt-btttt.yaml) — Sửa đổi, bổ sung một số nội dung của Thông tư số 30/2011/TT-BTTTT ngày 31 tháng 10 năm 2011 của Bộ trưởng Bộ Thông tin và Truyền thông quy định về chứng nhận hợp quy và công bố hợp quy đối với sản phẩm, hàng hóa chuyên ngành công nghệ thông tin và truyền thông _(hết hiệu lực 2026-07-01)_
 - 🟡 [17/2020/NĐ-CP](../registry/van-ban/17-2020-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của các Nghị định liên quan đến điều kiện đầu tư kinh doanh thuộc lĩnh vực quản lý nhà nước của Bộ Công Thương
 - ⚫ [36/2019/TT-BCT](../registry/van-ban/36-2019-tt-bct.yaml) — Quy định quản lý chất lượng sản phẩm, hàng hóa thuộc trách nhiệm quản lý của Bộ Công Thương _(hết hiệu lực 2026-07-01)_
@@ -3869,12 +3870,13 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Danh mục thuộc Bộ Nông nghiệp và Môi trường `kiem-tra-chuyen-nganh/bnnmt`
 
-83 văn bản, 59 chưa hết hiệu lực.
+85 văn bản, 61 chưa hết hiệu lực.
 
 - 🟢 [125/2026/VBHN-TT-BNNMT](../registry/van-ban/125-2026-vbhn-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về keo dán gỗ
 - 🟢 [124/2026/VBHN-TT-BNNMT](../registry/van-ban/124-2026-vbhn-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật Quốc gia về Kiểm dịch và Bảo vệ thực vật
 - 🟢 [123/2026/VBHN-TT-BNNMT](../registry/van-ban/123-2026-vbhn-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về bảo vệ và kiểm dịch thực vật
 - 🔵 [74/2026/TT-BNNMT](../registry/van-ban/74-2026-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về giám sát một số thông số chất lượng không khí bằng công nghệ viễn thám
+- 🔵 [63/2026/TT-BNNMT](../registry/van-ban/63-2026-tt-bnnmt.yaml) — Quy định chi tiết một số điều và biện pháp tổ chức thi hành Luật Lâm nghiệp
 - 🔵 [64/2026/TT-BNNMT](../registry/van-ban/64-2026-tt-bnnmt.yaml) — Quy định về quản lý giống cây trồng lâm nghiệp và các biện pháp lâm sinh
 - 🔵 [68/2026/TT-BNNMT](../registry/van-ban/68-2026-tt-bnnmt.yaml) — Bãi bỏ một số quy định của Thông tư số 48/2012/TT-BNNPTNT ngày 26 tháng 9 năm 2012 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về chứng nhận sản phẩm thủy sản, trồng trọt, chăn nuôi được sản xuất, sơ chế phù hợp với Quy trình thực hành sản xuất nông nghiệp tốt được sửa đổi, bổ sung bởi Thông tư số 06/2018/TT-BNNPTNT
 - 🔵 [70/2026/TT-BNNMT](../registry/van-ban/70-2026-tt-bnnmt.yaml) — Quy định việc cập nhật, khai thác và quản lý cơ sở dữ liệu chuyên ngành thủy sản
@@ -3909,6 +3911,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - ⚫ [04/2024/TT-BNNPTNT](../registry/van-ban/04-2024-tt-bnnptnt.yaml) — Sửa đổi, bổ sung một số điều của các Thông tư quy định về kiểm dịch động vật, sản phẩm động vật trên cạn _(hết hiệu lực 2026-01-01)_
 - 🟢 [15/2023/TT-BNNPTNT](../registry/van-ban/15-2023-tt-bnnptnt.yaml) — Bãi bỏ các thông tư do Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành
 - 🟢 [17/2023/TT-BNNPTNT](../registry/van-ban/17-2023-tt-bnnptnt.yaml) — Ban hành Bảng mã HS đối với hàng hóa là thực vật rừng, động vật rừng nguy cấp, quý, hiếm và động vật, thực vật thuộc các Phụ lục Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp
+- 🟡 [22/2023/TT-BNNPTNT](../registry/van-ban/22-2023-tt-bnnptnt.yaml) — Sửa đổi, bổ sung một số điều của các Thông tư trong lĩnh vực lâm nghiệp _(hết hiệu lực 2027-01-15)_
 - 🟢 [04/2023/TT-BNNPTNT](../registry/van-ban/04-2023-tt-bnnptnt.yaml) — Ban hành Danh mục đối tượng kiểm dịch thực vật của nước Cộng hòa xã hội chủ nghĩa Việt Nam
 - 🟢 [1798/TCHQ-GSQL](../registry/van-ban/1798-tchq-gsql.yaml) — V/v quản lý hoạt động xuất khẩu, nhập khẩu các chất HFC
 - 🟡 [02/VBHN-BNNPTNT](../registry/van-ban/02-vbhn-bnnptnt-2023.yaml) — Thông tư quy định về kiểm tra, chứng nhận an toàn thực phẩm thủy sản xuất khẩu

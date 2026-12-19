@@ -358,8 +358,8 @@ flowchart LR
   n_123_2026_VBHN_TT_BNNMT["123/2026/VBHN-TT-BNNMT<br/>còn hiệu lực"]
   n_124_2026_VBHN_TT_BNNMT["124/2026/VBHN-TT-BNNMT<br/>còn hiệu lực"]
   n_125_2026_VBHN_TT_BNNMT["125/2026/VBHN-TT-BNNMT<br/>còn hiệu lực"]
-  n_22_2023_TT_BNNPTNT["22/2023/TT-BNNPTNT<br/>chưa có trong sổ"]
-  n_63_2026_TT_BNNMT["63/2026/TT-BNNMT<br/>chưa có trong sổ"]
+  n_22_2023_TT_BNNPTNT["22/2023/TT-BNNPTNT<br/>hết hiệu lực một phần"]
+  n_63_2026_TT_BNNMT["63/2026/TT-BNNMT<br/>chưa có hiệu lực"]
   n_127_2026_VBHN_N__BXD["127/2026/VBHN-NĐ-BXD<br/>còn hiệu lực"]
   n_60_2023_N__CP["60/2023/NĐ-CP<br/>còn hiệu lực"]
   n_129_2024_N__CP["129/2024/NĐ-CP<br/>còn hiệu lực"]
@@ -378,7 +378,7 @@ flowchart LR
   n_142_2026_VBHN_TT_BCT["142/2026/VBHN-TT-BCT<br/>còn hiệu lực"]
   n_36_2019_TT_BCT["36/2019/TT-BCT<br/>hết hiệu lực"]
   n_144_2026_VBHN_TT_BCT["144/2026/VBHN-TT-BCT<br/>còn hiệu lực"]
-  n_193_Q__BCT["193/QĐ-BCT<br/>chưa có trong sổ"]
+  n_193_Q__BCT["193/QĐ-BCT<br/>còn hiệu lực"]
   n_36_2026_TT_BCT["36/2026/TT-BCT<br/>còn hiệu lực"]
   n_3352_Q__BCT["3352/QĐ-BCT<br/>còn hiệu lực"]
   n_145_2026_VBHN_TT_BCT["145/2026/VBHN-TT-BCT<br/>còn hiệu lực"]
@@ -427,6 +427,8 @@ flowchart LR
   n_28_2025_TT_BYT["28/2025/TT-BYT<br/>còn hiệu lực"]
   n_45_2026_TT_BYT["45/2026/TT-BYT<br/>chưa có hiệu lực"]
   n_16_2015_TT_BTTTT["16/2015/TT-BTTTT<br/>hết hiệu lực"]
+  n_26_2022_TT_BNNPTNT["26/2022/TT-BNNPTNT<br/>hết hiệu lực"]
+  n_29_2019_TT_BNN["29/2019/TT-BNN<br/>hết hiệu lực"]
   n_22_2026_N__CP["22/2026/NĐ-CP<br/>còn hiệu lực"]
   n_127_2007_N__CP["127/2007/NĐ-CP<br/>hết hiệu lực"]
   n_2393_Q__BYT["2393/QĐ-BYT<br/>còn hiệu lực"]
@@ -435,8 +437,6 @@ flowchart LR
   n_05_2022_TT_BYT["05/2022/TT-BYT<br/>còn hiệu lực"]
   n_59_2025_TT_BYT["59/2025/TT-BYT<br/>hết hiệu lực"]
   n_20_2017_TT_BNNPTNT["20/2017/TT-BNNPTNT<br/>hết hiệu lực một phần"]
-  n_26_2022_TT_BNNPTNT["26/2022/TT-BNNPTNT<br/>hết hiệu lực"]
-  n_29_2019_TT_BNN["29/2019/TT-BNN<br/>hết hiệu lực"]
   n_26_2026_N__CP["26/2026/NĐ-CP<br/>còn hiệu lực"]
   n_82_2022_N__CP["82/2022/NĐ-CP<br/>hết hiệu lực"]
   n_33_2024_N__CP["33/2024/NĐ-CP<br/>hết hiệu lực một phần"]
@@ -657,6 +657,8 @@ flowchart LR
   n_20_2026_VBHN_TT_BYT -->|hợp nhất| n_28_2025_TT_BYT
   n_20_2026_VBHN_TT_BYT -->|hợp nhất| n_45_2026_TT_BYT
   n_22_2018_TT_BTTTT -->|thay thế Toàn bộ Thông tư số 16/2015/TT-BTTTT ngày 17/6/2015 quy định chi tiết thi hành Nghị định số 187/2013/NĐ-CP về xuất khẩu, nhập khẩu hàng hóa trong lĩnh vực in, phát hành xuất bản phẩm (cùng Thông tư sửa đổi, bổ sung số 41/2016/TT-BTTTT ngày 26/12/2016) từ 2019-02-12| n_16_2015_TT_BTTTT
+  n_22_2023_TT_BNNPTNT -->|sửa đổi Điều 2 sửa đổi, bổ sung một số điều và Phụ lục III Thông tư 26/2022/TT-BNNPTNT về quản lý, truy xuất nguồn gốc lâm sản (đã hết hiệu lực từ 01-07-2025 theo điểm c khoản 3 Điều 33 Thông tư 26/2025/TT-BNNMT) từ 2024-02-01| n_26_2022_TT_BNNPTNT
+  n_22_2023_TT_BNNPTNT -->|sửa đổi Điều 12 sửa đổi, bổ sung một số điều Thông tư 29/2019/TT-BNN quy định xử lý động vật rừng là tang vật, vật chứng (đã hết hiệu lực từ 01-07-2025 theo điểm c khoản 3 Điều 33 Thông tư 26/2025/TT-BNNMT) từ 2024-02-01| n_29_2019_TT_BNN
   n_22_2026_N__CP -->|thay thế toàn bộ từ 2026-01-16| n_127_2007_N__CP
   n_2393_Q__BYT -->|sửa đổi từ 2025-08-18| n_7866_Q__BYT
   n_24_2023_QH15 -->|sửa đổi Thay cụm từ “giấy phép thiết lập mạng viễn thông” bằng cụm từ “giấy phép cung cấp dịch vụ viễn thông có hạ tầng mạng” tại điểm b khoản 1 Điều 18a, điểm b khoản 3 Điều 20 và điểm a khoản 2 Điều 24 Luật Tần số vô tuyến điện từ 2024-07-01| n_42_2009_QH12
@@ -726,6 +728,7 @@ flowchart LR
   n_56_2026_TT_BYT -->|thay thế từ 2027-01-15| n_03_2024_TT_BYT
   n_57_2022_N__CP -->|thay thế từ 2022-08-25| n_73_2018_N__CP
   n_62_2024_TT_BGTVT -->|sửa đổi khoản 2–3 Điều 3; Điều 6–7; thay Phụ lục I–II từ 2025-02-15| n_12_2022_TT_BGTVT
+  n_63_2026_TT_BNNMT -->|bãi bỏ Bãi bỏ toàn bộ Thông tư 22/2023/TT-BNNPTNT kể từ ngày 15-01-2027 từ 2027-01-15| n_22_2023_TT_BNNPTNT
   n_67_2026_VBHN_BNNMT -->|hợp nhất Thông tư gốc quy định về kiểm dịch động vật, sản phẩm động vật trên cạn (ban hành và có hiệu lực từ ngày 01-01-2026; khoản 2 Điều 30 thay thế Thông tư 25/2016/TT-BNNPTNT và các Thông tư sửa đổi 35/2018/TT-BNNPTNT, 09/2022/TT-BNNPTNT, 04/2024/TT-BNNPTNT, 28/2025/TT-BNNMT) từ 2026-06-12| n_01_2026_TT_BNNMT
   n_67_2026_VBHN_BNNMT -->|hợp nhất Thông tư sửa đổi, bổ sung một số Thông tư liên quan phân cấp, cắt giảm, đơn giản hóa thủ tục hành chính thuộc phạm vi quản lý nhà nước của Bộ Nông nghiệp và Môi trường (ban hành và có hiệu lực từ ngày 19-05-2026; Điều 15 sửa đổi, bổ sung một số điều của Thông tư 01/2026/TT-BNNMT) từ 2026-06-12| n_22_2026_TT_BNNMT
   n_68_2026_TT_BNNMT -->|bãi bỏ khoản 1 Điều 4, Phụ lục IXA và một số cụm từ về thủy sản tại căn cứ ban hành, tên Thông tư, Điều 1, khoản 2/3/5 Điều 2, điểm a khoản 1 Điều 6, khoản 1 Điều 16, điểm b khoản 4 Điều 17, Phụ lục I, II, III, VII từ 2027-01-15| n_48_2012_TT_BNNPTNT

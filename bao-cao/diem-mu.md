@@ -1,15 +1,14 @@
 # Báo cáo điểm mù — 2026-12-19
 
-Tổng 3116 điểm: **14 cao**, 37 vừa, 3065 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3115 điểm: **12 cao**, 38 vừa, 3065 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
 | Nhóm | Mức | Số điểm | Luồng việc |
 |---|---|---|---|
-| Sắp hết hiệu lực (≤60 ngày) | Cao | 11 | `hieu-luc` |
-| Được nhắc nhưng chưa có trong sổ | Cao | 3 | `he-thong-hoa` |
+| Sắp hết hiệu lực (≤60 ngày) | Cao | 12 | `hieu-luc` |
 | Wiki nhắc văn bản chưa đăng ký | Vừa | 19 | `lien-ket-cheo` |
-| Sắp có hiệu lực (≤60 ngày) | Vừa | 16 | `doc-hieu` |
+| Sắp có hiệu lực (≤60 ngày) | Vừa | 17 | `doc-hieu` |
 | Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A | Vừa | 2 | `truy-vet-nguon` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
 | TB-TCHQ cá biệt chưa đối chiếu nguồn A | Thấp | 1367 | `tb-tchq` |
@@ -21,7 +20,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 | HS_API đã chặn săn — chờ nguồn A / số hiệu đúng (không săn lặp) | Thấp | 3 | `hieu-luc` |
 | Chưa có toàn văn | Thấp | 2 | `nap-lam-sach` |
 
-## Sắp hết hiệu lực (≤60 ngày) (11)
+## Sắp hết hiệu lực (≤60 ngày) (12)
 
 - [ ] **03/2024/TT-BYT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 03/2024/TT-BYT.
 - [ ] **08/2023/TT-BCT hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 08/2023/TT-BCT.
@@ -30,16 +29,11 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **173/2018/TT-BQP hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 173/2018/TT-BQP.
 - [ ] **174/2025/NĐ-CP hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 174/2025/NĐ-CP.
 - [ ] **204/2025/QH15 hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 204/2025/QH15.
+- [ ] **22/2023/TT-BNNPTNT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 22/2023/TT-BNNPTNT.
 - [ ] **24/2018/TT-BNNPTNT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 24/2018/TT-BNNPTNT.
 - [ ] **43/2026/NQ-CP hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 43/2026/NQ-CP.
 - [ ] **51/2019/NĐ-CP hết hiệu lực ngày 2027-01-05** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 51/2019/NĐ-CP.
 - [ ] **72/2026/NĐ-CP hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 72/2026/NĐ-CP.
-
-## Được nhắc nhưng chưa có trong sổ (3)
-
-- [ ] **Chưa có trong sổ: 22/2023/TT-BNNPTNT** — Tạo registry/van-ban/ cho 22/2023/TT-BNNPTNT (được nhắc bởi 125/2026/VBHN-TT-BNNMT (hop_nhat)). Dùng: node tools/them-van-ban.mjs "22/2023/TT-BNNPTNT"
-- [ ] **Chưa có trong sổ: 63/2026/TT-BNNMT** — Tạo registry/van-ban/ cho 63/2026/TT-BNNMT (được nhắc bởi 125/2026/VBHN-TT-BNNMT (hop_nhat)). Dùng: node tools/them-van-ban.mjs "63/2026/TT-BNNMT"
-- [ ] **Chưa có trong sổ: 193/QĐ-BCT** — Tạo registry/van-ban/ cho 193/QĐ-BCT (được nhắc bởi 144/2026/VBHN-TT-BCT (hop_nhat)). Dùng: node tools/them-van-ban.mjs "193/QĐ-BCT"
 
 ## Wiki nhắc văn bản chưa đăng ký (19)
 
@@ -63,7 +57,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **Wiki nhắc 18/2014/TT-NHNN nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/38-2018-tt-nhnn.md).
 - [ ] **Wiki nhắc 15/2017/TT-NHNN nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/38-2018-tt-nhnn.md).
 
-## Sắp có hiệu lực (≤60 ngày) (16)
+## Sắp có hiệu lực (≤60 ngày) (17)
 
 - [ ] **154/2026/TT-BTC có hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **372/2026/NĐ-CP có hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
@@ -75,6 +69,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **59/2026/TT-BYT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **60/2026/TT-BYT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **63/2026/TT-BKHCN có hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
+- [ ] **63/2026/TT-BNNMT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **64/2026/TT-BNNMT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **68/2026/TT-BNNMT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **70/2026/TT-BNNMT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
