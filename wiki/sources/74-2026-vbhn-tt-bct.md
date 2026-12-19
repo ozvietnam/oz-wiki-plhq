@@ -54,7 +54,7 @@ Văn bản hợp nhất gồm **9 Điều** nội dung quy định (`Điều 3`,
 - **Điều 3**: *(Đã bãi bỏ bởi `điểm a khoản 3 Điều 20` [[sources/48-2026-tt-bct]])*.
 - **Điều 4**: Bổ sung Danh mục HS xăng, dầu quy định tại [[sources/38-2014-tt-bct]] (`Phụ lục IV`).
 - **Điều 5**: *(Đã bãi bỏ bởi `23/2021/TT-BCT`)*.
-- **Điều 6**: Bổ sung Danh mục HS nguyên liệu thuốc lá, giấy cuốn điếu và máy móc thiết bị chuyên ngành thuốc lá tại `57-2018-TT-BCT` (`Phụ lục VI` đã bị `43-2023-TT-BCT` bãi bỏ; `Phụ lục VII` đã thay thế bởi `PL V` của `08/2023/TT-BCT`).
+- **Điều 6**: Bổ sung Danh mục HS nguyên liệu thuốc lá, giấy cuốn điếu và máy móc thiết bị chuyên ngành thuốc lá tại `57-2018-TT-BCT` (`Phụ lục VI` đã được thay thế bởi `PL IV` của `08/2023/TT-BCT` rồi bị `43/2023/TT-BCT` bãi bỏ từ `12/02/2024`; `Phụ lục VII` đã thay thế bởi `PL V` của `08/2023/TT-BCT`).
 - **Điều 7**: Bổ sung Danh mục HS than xuất khẩu quy định tại `15-2013-TT-BCT` (`Phụ lục VIII`).
 - **Điều 8**: Nguyên tắc áp dụng danh mục (nếu chỉ liệt kê HS 4 số thì áp dụng toàn bộ HS 8 số thuộc nhóm đó).
 - **Điều 9**: *(Đã bãi bỏ)*; kèm điều khoản thi hành trích từ `23/2021/TT-BCT`, `08/2023/TT-BCT` và [[sources/48-2026-tt-bct]].
@@ -63,9 +63,9 @@ Văn bản hợp nhất gồm **9 Điều** nội dung quy định (`Điều 3`,
 ## Nội dung
 
 - **Phụ lục II (Tinh dầu xá xị TNTX)**: Mã hàng `3301.29.90`.
-- **Phụ lục IV (Xăng, dầu gắn với Thông tư 38/2014/TT-BCT — đã đối chiếu trang PDF gốc)**: Dầu mỏ thô/condensate (`2709.00.10`, `2709.00.20`, `2709.00.90`); xăng động cơ có pha chì và không pha chì từ `2710.12.11`–`2710.12.13`, `2710.12.21` (RON 97+ chưa pha chế) đến `2710.12.27` (RON khác chưa pha chế), `2710.12.29`; xăng máy bay, naphtha/reformate (`2710.12.80`), diesel (`2710.19.71`, `2710.19.72`), dầu nhiên liệu (`2710.19.79`), nhiên liệu phản lực/kerosine (`2710.19.81`–`83`) và dầu chứa diesel sinh học (`2710.20.00`).
-- **Phụ lục V (Khoáng sản xuất khẩu — đã đối chiếu trang PDF gốc)**: Bao gồm các chỉ tiêu kỹ thuật đi kèm HS như `Al(OH)3` hàm lượng `Al2O3 >= 64%` (`2818.30.00`), tinh quặng/sản phẩm titan (`2614.00.90.10` với `83% <= TiO2 <= 87%`; `2823.00.00.30` với `TiO2 > 87%`) cùng nhóm đá vôi, dolomit, caolanh, fenspat, quặng sắt/crom/mangan/đồng/niken.
-- **Phụ lục VII & VIII**: Máy móc, thiết bị chuyên ngành thuốc lá (`8478.10.10`, `8478.90.00`, `8422.40.00`, `8423.20.10`...) và Than xuất khẩu (`2701.11.00`, `2701.12`, ...).
+- **Phụ lục IV (Xăng, dầu gắn với Thông tư 38/2014/TT-BCT — đã đối chiếu trang PDF gốc)**: Dầu mỏ thô/condensate (`2709.00.10`, `2709.00.20`, `2709.00.90`); xăng động cơ có pha chì và không pha chì từ `2710.12.11`–`2710.12.13`, `2710.12.21`–`.26` (`RON 97+` và `RON 90` đến dưới `97`), `2710.12.27`–`.29` (`RON khác`: chưa pha chế, pha chế với ethanol, loại khác); xăng máy bay, naphtha/reformate (`2710.12.80`), diesel (`2710.19.71`, `2710.19.72`), dầu nhiên liệu (`2710.19.79`), nhiên liệu phản lực/kerosine (`2710.19.81`–`83`) và dầu chứa diesel sinh học (`2710.20.00`).
+- **Phụ lục V (Khoáng sản xuất khẩu — in tại trang 10–12 bản hợp nhất; lưu ý Điều 5 căn cứ đã bị `23/2021/TT-BCT` bãi bỏ từ `01/02/2022`):** Bao gồm các chỉ tiêu kỹ thuật đi kèm HS như `Al(OH)3` hàm lượng `Al2O3 >= 64%` (`2818.30.00`), tinh quặng/sản phẩm titan (`2614.00.90.10` với `83% <= TiO2 <= 87%`; `2823.00.00.30` với `TiO2 > 87%`) cùng nhóm đá vôi, dolomit, tinh quặng fluorit, bột barit... *(cần áp dụng theo quy định hiện hành của `23/2021/TT-BCT`)*.
+- **Phụ lục VII & VIII**: Máy móc, thiết bị chuyên ngành thuốc lá (`8478.10.10`, `8478.90.00`, `8422.40.00`, `8423.20.10` tại trang 14–16 PDF) và Than xuất khẩu chỉ gồm **`2701.11.00`** (*Than cục các loại; Than cám 1, 2; Than cám 3* tại trang 17 PDF).
 
 ## Căn cứ pháp lý
 

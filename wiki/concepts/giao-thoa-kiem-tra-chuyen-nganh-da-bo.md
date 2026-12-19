@@ -47,7 +47,7 @@ tags:
 ## Bốn vùng giao thoa điển hình
 
 1. **Thực phẩm, thủy sản, nông sản & lâm sản (`BYT` + `BNNMT` + `CHQ` + Ghi nhãn):**
-   - Sản phẩm động vật trên cạn, thủy sản làm thực phẩm vừa phải **kiểm dịch** vừa phải **kiểm tra nhà nước về ATTP** theo Nghị định [[sources/15-2018-nd-cp]] (tiếp tục áp dụng trong thời gian Nghị định [[sources/46-2026-nd-cp]] bị tạm ngưng theo Nghị quyết [[sources/09-2026-nq-cp]]), cùng hướng dẫn tháo gỡ vướng mắc cửa khẩu tại Công văn [[sources/8881-chq-gsql-2026|8881/CHQ-GSQL]] và chuẩn nhãn hàng hóa [[sources/37-2026-nd-cp]].
+   - Sản phẩm động vật trên cạn, thủy sản làm thực phẩm vừa phải **kiểm dịch** vừa phải **kiểm tra nhà nước về ATTP** theo Nghị định [[sources/15-2018-nd-cp]] (tiếp tục áp dụng trong thời gian Nghị định [[sources/46-2026-nd-cp]] bị tạm ngưng theo Nghị quyết [[sources/09-2026-nq-cp]] đến hết `15/04/2026` — yêu cầu các Bộ bảo đảm điều kiện thực hiện trước `16/04/2026` — và được tiếp tục tạm ngưng theo Nghị quyết [[sources/15-2026-nq-cp]]), cùng hướng dẫn tháo gỡ vướng mắc cửa khẩu tại Công văn [[sources/8881-chq-gsql-2026|8881/CHQ-GSQL]] và chuẩn nhãn hàng hóa [[sources/37-2026-nd-cp]].
    - Gỗ tròn, gỗ xẻ nhập khẩu vừa phải **kiểm dịch thực vật** theo Thông tư [[sources/33-2014-tt-bnnptnt]] (và sửa đổi bổ sung danh mục tại [[sources/14-2024-tt-bnnptnt]]) vừa phải chứng minh nguồn gốc **gỗ hợp pháp VNTLAS** theo Nghị định [[sources/102-2020-nd-cp]] (sửa đổi bởi [[sources/120-2024-nd-cp]]).
 2. **Hóa chất lưỡng dụng vs Tiền chất công nghiệp vs Tiền chất thuốc nổ (`BCT` + `BCA` + `BQP`):**
    - Luật Hóa chất [[sources/69-2025-qh15]] cùng bộ 3 Nghị định [[sources/24-2026-nd-cp]], [[sources/25-2026-nd-cp]], [[sources/26-2026-nd-cp]] quy định danh mục hóa chất cấm, hóa chất kiểm soát đặc biệt, khai báo hóa chất nhập khẩu qua NSW.
@@ -59,7 +59,7 @@ tags:
 
 ## Key sources
 
-- [[sources/15-2018-nd-cp]], [[sources/09-2026-nq-cp]], [[sources/8881-chq-gsql-2026]], [[sources/37-2026-nd-cp]] — Giao thoa ATTP, kiểm dịch và ghi nhãn.
+- [[sources/15-2018-nd-cp]], [[sources/09-2026-nq-cp]], [[sources/15-2026-nq-cp]], [[sources/8881-chq-gsql-2026]], [[sources/37-2026-nd-cp]] — Giao thoa ATTP, kiểm dịch và ghi nhãn.
 - [[sources/33-2014-tt-bnnptnt]], [[sources/14-2024-tt-bnnptnt]], [[sources/102-2020-nd-cp]], [[sources/120-2024-nd-cp]] — Kiểm dịch thực vật và hệ thống bảo đảm gỗ hợp pháp VNTLAS.
 - [[sources/69-2025-qh15]], [[sources/24-2026-nd-cp]], [[sources/25-2026-nd-cp]], [[sources/26-2026-nd-cp]], [[sources/42-2024-qh15]] — Hóa chất, tiền chất và vật liệu nổ.
 - [[sources/qcvn-1-2023-bkhcn]], [[sources/36-2026-tt-bkhcn]], [[sources/72-2026-nd-cp]] — Quy chuẩn kỹ thuật và thuế xăng dầu / nhiên liệu sinh học.

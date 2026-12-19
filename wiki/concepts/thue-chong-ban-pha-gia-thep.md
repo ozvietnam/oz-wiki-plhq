@@ -55,8 +55,8 @@ Từ toàn văn có lớp chữ của `3765/QĐ-BCT` (Mục 5 Thông báo kèm t
 
 ### 4. Điểm mù tài liệu cần ghi nhận trung thực
 
-- **PDF PVTM là bản scan ảnh chưa trích điều khoản chi tiết:** Ngoại trừ `3765/QĐ-BCT` (`pdftotext` đọc được `9.599` ký tự lớp chữ), toàn bộ 06/07 quyết định thép còn hiệu lực còn lại (`143/QĐ-BCT`, `1959/QĐ-BCT`, `2310/QĐ-BCT`, `2822/QĐ-BCT`, `3011/QĐ-BCT`, `3176/QĐ-BCT`), cùng `915/QĐ-BCT` và các quyết định lịch sử đã hết hiệu lực (`691/QĐ-BCT`, `693/QĐ-BCT`, `1975/QĐ-BCT`) trong `raw/` đều là bản **PDF scan ảnh** (`pdftotext` trả về `0` ký tự với các tệp từ `pvtm.gov.vn`/`moit.gov.vn` và chỉ `116` ký tự với `1975/QĐ-BCT`), nên hiện **chưa trích xuất** đầy đủ `xac_minh.dieu_khoan` hay bảng phụ lục `danh-muc/*.csv`, và đã có trang tóm tắt nguồn trong `wiki/sources/`.
-- **Toàn văn `86/2025/NĐ-CP` chưa bóc tách điều khoản:** Hồ sơ `registry/van-ban/86-2025-nd-cp.yaml` đã đối chiếu `NGUON_A` về hiệu lực, nhưng tệp `raw/download/congbao.chinhphu.vn/86-2025-nd-cp.html` mới là trang thông tin Công báo (chưa nạp toàn văn PDF/DOC để trích điều khoản). Vì điểm mù này, câu hỏi `CH-16` hiện đạt tiêu chí (a) và (b) nhưng **chưa đạt tiêu chí (c)** trên `eval:qa`.
+- **Tiến độ bóc tách nguồn OCR & danh mục HS đối với các quyết định thép:** Các quyết định còn hiệu lực (`143/QĐ-BCT`, `1959/QĐ-BCT`, `2310/QĐ-BCT`, `2822/QĐ-BCT`, `3011/QĐ-BCT`, `3176/QĐ-BCT`, `3765/QĐ-BCT`) và `915/QĐ-BCT` đều đã có toàn văn OCR (`raw/ocr/*.ocr.txt`), `xac_minh.dieu_khoan` trong sổ đăng ký và trang tóm tắt trong `wiki/sources/`; riêng `06` quyết định có danh mục hàng hóa áp thuế/điều tra (`143`, `1959`, `2310`, `2822`, `3176`, `3765`) đã tách bảng `danh-muc/*.csv` (`3011` và `915` là quyết định chấm dứt / không gia hạn nên không lập CSV danh mục). Chỉ các quyết định lịch sử đã hết hiệu lực (`691/QĐ-BCT`, `693/QĐ-BCT`, `1975/QĐ-BCT`) vẫn là PDF bản scan chưa OCR hoặc chưa trích `xac_minh.dieu_khoan` / `danh-muc/*.csv`.
+- **Trạng thái nguồn `86/2025/NĐ-CP`:** Hồ sơ `registry/van-ban/86-2025-nd-cp.yaml` đã gắn tệp PDF Công báo (`raw/download/congbaocdn.chinhphu.vn/56081-1-2025671-67286-2025-nd-cp.pdf`) và đã trích `xac_minh.dieu_khoan`, dù chưa xuất tệp `raw/ocr/86-2025-nd-cp.ocr.txt`. Vì giai đoạn đầu chưa có toàn văn bóc tách đầy đủ, câu hỏi `CH-16` từng ghi nhận đạt tiêu chí (a) và (b) nhưng chưa đạt tiêu chí (c) trên `eval:qa` (cần chạy đo lại nếu cập nhật kịch bản đánh giá).
 
 ## Key sources
 
@@ -83,4 +83,4 @@ Từ toàn văn có lớp chữ của `3765/QĐ-BCT` (Mục 5 Thông báo kèm t
 
 ## Notes
 
-- Không phải tư vấn pháp lý. Do 6/7 quyết định thép còn hiệu lực và nhiều quyết định PVTM liên quan là PDF bản scan chưa OCR/bóc điều khoản chi tiết, luôn mở văn bản gốc trên `pvtm.gov.vn`/`moit.gov.vn` và tra biểu thuế trên `hs-code-api` (`/api/tax`) tại ngày đăng ký tờ khai để kiểm tra phạm vi loại trừ kỹ thuật, miễn trừ và mức thuế suất áp dụng theo từng nhà sản xuất/xuất khẩu.
+- Không phải tư vấn pháp lý. Do nhiều quyết định PVTM cũ có trang phụ lục/bảng thuế là PDF scan, luôn đối chiếu thêm văn bản gốc trên `pvtm.gov.vn`/`moit.gov.vn` và tra biểu thuế trên `hs-code-api` (`/api/tax`) tại ngày đăng ký tờ khai để kiểm tra phạm vi loại trừ kỹ thuật, miễn trừ và mức thuế suất áp dụng theo từng nhà sản xuất/xuất khẩu.

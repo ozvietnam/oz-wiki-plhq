@@ -95,7 +95,7 @@ Người khai có quyền đề nghị HQ xác định trước cho hàng dự k
 ### 10. Kiểm tra sau thông quan (Điều 77-82)
 
 - Tối đa **5 năm** kể từ ngày đăng ký TK đến ngày ban hành QĐ kiểm tra.
-- Thời hạn kiểm tra: tối đa **20 ngày** kể từ ngày công bố QĐ (có thể gia hạn 1 lần, tối đa 20 ngày).
+- Thời hạn kiểm tra: tại trụ sở cơ quan hải quan tối đa **05 ngày làm việc** (`khoản 1 Điều 79`); tại trụ sở người khai hải quan tối đa **10 ngày làm việc** kể từ ngày bắt đầu tiến hành kiểm tra, trường hợp phạm vi lớn, nội dung phức tạp có thể gia hạn 1 lần không quá **10 ngày làm việc** (`điểm a khoản 2 Điều 80`).
 
 ## 10 lưu ý quan trọng cho người khai hải quan
 
@@ -131,11 +131,11 @@ Người khai có quyền đề nghị HQ xác định trước cho hàng dự k
 
 - [[sources/54-2014-qh13]] — Luật gốc
 - [[sources/11-2026-qh16]] — Luật sửa đổi mới nhất (hiệu lực 01/03/2027)
-- [[sources/15-2018-nd-cp]] — NĐ hướng dẫn Luật HQ (còn hiệu lực)
+- [[sources/08-2015-nd-cp]] — NĐ hướng dẫn Luật HQ (còn hiệu lực, đã sửa đổi bởi `59/2018/NĐ-CP` và `167/2025/NĐ-CP`)
 
 ## Open questions
 
-- Sau 01/03/2027, NĐ 15/2018/NĐ-CP hướng dẫn kho bảo thuế có còn hiệu lực không? (Kho bảo thuế bị bãi bỏ)
+- Sau 01/03/2027, quy định về kho bảo thuế tại Chương V NĐ 08/2015/NĐ-CP (`Điều 74–87`, đã sửa đổi bởi `59/2018/NĐ-CP`) sẽ được sửa đổi/bãi bỏ theo lộ trình nào khi Luật `11/2026/QH16` bãi bỏ kho bảo thuế?
 - Tái cấu trúc tổ chức HQ (Cục/Khu vực/Cửa khẩu) khi nào có văn bản hướng dẫn chi tiết?
 
 ## Notes
