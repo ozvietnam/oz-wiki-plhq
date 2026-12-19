@@ -3,7 +3,7 @@ id: phu-gia-thuc-pham-ins
 title: "Phụ gia thực phẩm theo mã INS"
 type: concept
 created: 2026-10-09
-updated: 2026-11-21
+updated: 2026-12-19
 key_sources:
   - 15-2024-tt-byt
 related_concepts:
@@ -56,7 +56,10 @@ INS là hệ thống đánh số quốc tế phụ gia thực phẩm do **JECFA*
    - Phụ gia thực phẩm hỗn hợp có từ 02 chất trở lên có tên trong Danh mục: xác định mã HS theo 6 quy tắc tổng quát ban hành kèm `31/2022/TT-BTC` (Điều 3 khoản 5 `15/2024/TT-BYT`).
    - Trường hợp có sự khác biệt trong phân loại HS: thực hiện theo pháp luật về hải quan (Điều 3 khoản 1 `15/2024/TT-BYT`).
    - Hàng có tên trong Danh mục nhưng không nhằm mục đích làm thực phẩm, phụ gia thực phẩm, chất hỗ trợ chế biến thực phẩm thì không thuộc đối tượng kiểm tra nhà nước về ATTP (Điều 3 khoản 4 điểm b `15/2024/TT-BYT`).
-2. **Kiểm tra nhà nước về ATTP nhập khẩu** theo Điều 3 khoản 3 điểm a `15/2024/TT-BYT`, Điều 40 Luật ATTP `55/2010/QH12` và Điều 16 Nghị định `15/2018/NĐ-CP` (hiện vẫn áp dụng do `46/2026/NĐ-CP` đang `TAM_NGUNG_HIEU_LUC` theo `09/2026/NQ-CP` và `15/2026/NQ-CP`; trường hợp miễn thực hiện theo Điều 13 `15/2018/NĐ-CP` trừ khi có cảnh báo).
+2. **Kiểm tra nhà nước về ATTP nhập khẩu & Cơ chế đối với hàng ngoài Danh mục**:
+   - *Hàng thuộc Danh mục (`Điều 3 khoản 3 điểm a` `15/2024/TT-BYT`):* thực hiện theo Điều 40 Luật ATTP `55/2010/QH12` và Điều 16 Nghị định `15/2018/NĐ-CP` (hiện vẫn áp dụng do `46/2026/NĐ-CP` đang `TAM_NGUNG_HIEU_LUC` theo `09/2026/NQ-CP` và `15/2026/NQ-CP`; trường hợp miễn thực hiện theo Điều 13 `15/2018/NĐ-CP` trừ khi có cảnh báo).
+   - *Hàng chưa liệt kê trong Danh mục (`Điều 3 khoản 2` `15/2024/TT-BYT`):* xác định mã hàng hóa thực hiện theo pháp luật về hải quan; **sau khi thông quan, tổ chức/cá nhân XNK phải có văn bản gửi về Bộ Y tế (Cục An toàn thực phẩm)** để làm cơ sở phối hợp Bộ Tài chính xem xét thống nhất, cập nhật và ban hành Danh mục bổ sung.
+   - *Áp dụng kiểm tra chặt đối với hàng ngoài Danh mục (`Điều 3 khoản 3 điểm b` `15/2024/TT-BYT`):* trường hợp hàng hóa không thuộc Danh mục nhưng không đạt yêu cầu trong các lần thanh tra, kiểm tra (nếu có) hoặc có cảnh báo của Bộ Y tế, BNN&PTNT, BCT, UBND cấp tỉnh, cơ quan có thẩm quyền nước ngoài hoặc của nhà sản xuất thì **áp dụng phương thức kiểm tra chặt** theo điểm b, điểm c khoản 3 Điều 17 NĐ `15/2018/NĐ-CP` (cơ quan thuộc Bộ Y tế thông báo cho cơ quan hải quan thời điểm áp dụng/dừng áp dụng).
 3. **Quy chuẩn kỹ thuật & nhãn/MSDS**: đáp ứng QCVN tương ứng (nếu có), ghi rõ tên phụ gia, mã INS và cung cấp tài liệu kỹ thuật/MSDS khi làm thủ tục.
 
 ## Quy chuẩn áp dụng tham khảo
