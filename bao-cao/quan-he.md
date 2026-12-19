@@ -487,6 +487,7 @@ flowchart LR
   n_56_2026_TT_BYT["56/2026/TT-BYT<br/>chưa có hiệu lực"]
   n_03_2024_TT_BYT["03/2024/TT-BYT<br/>còn hiệu lực"]
   n_73_2018_N__CP["73/2018/NĐ-CP<br/>hết hiệu lực"]
+  n_65_2026_TT_BNNMT["65/2026/TT-BNNMT<br/>chưa có hiệu lực"]
   n_67_2026_VBHN_BNNMT["67/2026/VBHN-BNNMT<br/>còn hiệu lực"]
   n_22_2026_TT_BNNMT["22/2026/TT-BNNMT<br/>còn hiệu lực"]
   n_68_2026_TT_BNNMT["68/2026/TT-BNNMT<br/>chưa có hiệu lực"]
@@ -729,6 +730,7 @@ flowchart LR
   n_57_2022_N__CP -->|thay thế từ 2022-08-25| n_73_2018_N__CP
   n_62_2024_TT_BGTVT -->|sửa đổi khoản 2–3 Điều 3; Điều 6–7; thay Phụ lục I–II từ 2025-02-15| n_12_2022_TT_BGTVT
   n_63_2026_TT_BNNMT -->|bãi bỏ Bãi bỏ toàn bộ Thông tư 22/2023/TT-BNNPTNT kể từ ngày 15-01-2027 từ 2027-01-15| n_22_2023_TT_BNNPTNT
+  n_65_2026_TT_BNNMT -->|thay thế Thay thế toàn bộ Thông tư 26/2025/TT-BNNMT quy định về quản lý lâm sản; xử lý lâm sản, thủy sản là tài sản được xác lập quyền sở hữu toàn dân từ 2027-01-15| n_26_2025_TT_BNNMT
   n_67_2026_VBHN_BNNMT -->|hợp nhất Thông tư gốc quy định về kiểm dịch động vật, sản phẩm động vật trên cạn (ban hành và có hiệu lực từ ngày 01-01-2026; khoản 2 Điều 30 thay thế Thông tư 25/2016/TT-BNNPTNT và các Thông tư sửa đổi 35/2018/TT-BNNPTNT, 09/2022/TT-BNNPTNT, 04/2024/TT-BNNPTNT, 28/2025/TT-BNNMT) từ 2026-06-12| n_01_2026_TT_BNNMT
   n_67_2026_VBHN_BNNMT -->|hợp nhất Thông tư sửa đổi, bổ sung một số Thông tư liên quan phân cấp, cắt giảm, đơn giản hóa thủ tục hành chính thuộc phạm vi quản lý nhà nước của Bộ Nông nghiệp và Môi trường (ban hành và có hiệu lực từ ngày 19-05-2026; Điều 15 sửa đổi, bổ sung một số điều của Thông tư 01/2026/TT-BNNMT) từ 2026-06-12| n_22_2026_TT_BNNMT
   n_68_2026_TT_BNNMT -->|bãi bỏ khoản 1 Điều 4, Phụ lục IXA và một số cụm từ về thủy sản tại căn cứ ban hành, tên Thông tư, Điều 1, khoản 2/3/5 Điều 2, điểm a khoản 1 Điều 6, khoản 1 Điều 16, điểm b khoản 4 Điều 17, Phụ lục I, II, III, VII từ 2027-01-15| n_48_2012_TT_BNNPTNT
