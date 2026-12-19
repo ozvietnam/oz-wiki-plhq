@@ -1089,6 +1089,56 @@ try {
         && rStop2.da_xu_ly.length === 4 && stopIds.length === 6 && new Set(stopIds).size === 6,
       JSON.stringify({ cliLim0, candCount: candLim0.duoc_chon.length, ranSlugs1, ranSlugs2, stopIds }),
     );
+
+    // 8. #1125: Văn bản KHONG_CO_CAU_TRUC_DIEU không làm cạn suất --limit của văn bản có cấu trúc Điều N phía sau
+    const tmpNoStruct = mkdtempSync(join(tmpdir(), 'a3-nostruct-'));
+    tmpDirs.push(tmpNoStruct);
+    mkdirSync(join(tmpNoStruct, 'raw/ocr'), { recursive: true });
+    writeFileSync(join(tmpNoStruct, 'raw/ocr/00-cong-van.ocr.txt'), 'Công văn hướng dẫn chung không có điều khoản.\n', 'utf8');
+    writeFileSync(join(tmpNoStruct, 'raw/ocr/99-thong-tu.ocr.txt'), 'Điều 1. Phạm vi điều chỉnh của thông tư mới.\nĐiều 2. Hiệu lực thi hành từ ngày 01 tháng 01 năm 2027.\n', 'utf8');
+    writeMinimalRegistry(tmpNoStruct, [
+      {
+        slug: '00-cong-van',
+        data: {
+          so_hieu: '01/CHQ-NVTHQ',
+          loai: 'THONG_TU',
+          ten: 'Văn bản không có Điều',
+          co_quan: 'CHQ',
+          ngay_ban_hanh: '2026-08-01',
+          tinh_trang: 'CON_HIEU_LUC',
+          nhanh: ['chua-phan-loai'],
+          toan_van: 'raw/ocr/00-cong-van.ocr.txt',
+          xac_minh: { muc: 'NGUON_A' },
+        },
+      },
+      {
+        slug: '99-thong-tu',
+        data: {
+          so_hieu: '99/2026/TT-BTC',
+          loai: 'THONG_TU',
+          ten: 'Thông tư có đủ Điều',
+          co_quan: 'BTC',
+          ngay_ban_hanh: '2026-12-01',
+          tinh_trang: 'CHUA_CO_HIEU_LUC',
+          hieu_luc_tu: '2027-01-01',
+          nhanh: ['chua-phan-loai'],
+          toan_van: 'raw/ocr/99-thong-tu.ocr.txt',
+          xac_minh: { muc: 'NGUON_A' },
+        },
+      },
+    ]);
+    const rNoStruct = await chayTuTaiToanVan({
+      root: tmpNoStruct,
+      limit: 1,
+      _kiemTraDieuKhoan: async () => ({ ok: true, loi: [] }),
+      _kiemTraRegistry: async () => ({ loi: [] }),
+    });
+    t(
+      '#1125: bỏ qua KHONG_CO_CAU_TRUC_DIEU không nuốt mất suất --limit 1 và vẫn trích 99-thong-tu',
+      rNoStruct.thong_ke.khong_cau_truc_dieu === 1
+        && rNoStruct.da_xu_ly.some((d) => d.slug === '99-thong-tu' && d.so_dieu_khoan >= 2),
+      JSON.stringify({ tk: rNoStruct.thong_ke, daXuLy: rNoStruct.da_xu_ly, boQua: rNoStruct.bo_qua_can_thu_cong }),
+    );
   }
 } finally {
   for (const d of tmpDirs) rmSync(d, { recursive: true, force: true });
