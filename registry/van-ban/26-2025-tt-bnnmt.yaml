@@ -7,6 +7,7 @@ ten: Quy định về quản lý lâm sản; xử lý lâm sản, thủy sản l
 co_quan: BNNMT
 ngay_ban_hanh: '2025-06-24'
 hieu_luc_tu: '2025-07-01'
+het_hieu_luc_tu: '2027-01-15'
 tinh_trang: CON_HIEU_LUC
 nhanh:
   - kiem-tra-chuyen-nganh/bnnmt
@@ -26,9 +27,9 @@ nguon:
     truy_cap: '2026-11-22'
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'thẻ vanban.chinhphu.vn (docid=214350) và trang nguồn wiki/sources/26-2025-tt-bnnmt.md: ban hành 24-06-2025, có hiệu lực từ 01-07-2025 theo khoản 1 Điều 33 (Chương III phân loại doanh nghiệp có hiệu lực từ 16-05-2026 theo khoản 2 Điều 33); khoản 3 Điều 33 thay thế TT 26/2022/TT-BNNPTNT và bãi bỏ TT 29/2019/TT-BNN; đối chiếu còn hiệu lực'
+  pham_vi: 'thẻ vanban.chinhphu.vn (docid=214350) và trang nguồn wiki/sources/26-2025-tt-bnnmt.md: ban hành 24-06-2025, có hiệu lực từ 01-07-2025 theo khoản 1 Điều 33 (Chương III phân loại doanh nghiệp có hiệu lực từ 16-05-2026 theo khoản 2 Điều 33); khoản 3 Điều 33 thay thế TT 26/2022/TT-BNNPTNT và bãi bỏ TT 29/2019/TT-BNN; đối chiếu còn hiệu lực đến hết 14-01-2027 và hết hiệu lực toàn bộ từ 15-01-2027 theo khoản 2 Điều 29 Thông tư 65/2026/TT-BNNMT'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-11-14'
+  ngay: '2026-12-19'
   boi: tho-bo-ba-01@ozvietnam
   dieu_khoan:
     - dieu: 1
@@ -71,5 +72,5 @@ xac_minh:
       noi_dung: Điều 33. Hiệu lực thi hành 1. Thông tư này có hiệu lực kể từ ngày 01 tháng 7 năm 2025, trừ trường hợp quy định tại khoản 2 Điều này. 2. Quy định Phân loại doanh nghiệp tại Chương III Thông tư này có hiệu
       trang_pdf: 39
       sha256_pdf: c0bd787c67adcd1bc724f97f2b255699850500c3428a01d019934a1f77c2b6d7
-ghi_chu: 'Hiện hành cho truy xuất nguồn gốc lâm sản NK — Mẫu 01 Phụ lục II là Bảng kê lâm sản (tầng 2 #247, xem trang nguồn). Định nghĩa Điều 3.6: dăm gỗ thuộc GỖ NGUYÊN LIỆU. Điều 9.1: hồ sơ gỗ NK theo Điều 7 NĐ 102/2020 (sửa 2024). Có VBHN 04/VBHN-BNNMT 2026 — nạp khi có nhu cầu.'
+ghi_chu: 'Hiện hành cho truy xuất nguồn gốc lâm sản NK đến hết 14-01-2027 (hết hiệu lực từ 15-01-2027 khi Thông tư 65/2026/TT-BNNMT có hiệu lực theo khoản 2 Điều 29) — Mẫu 01 Phụ lục II là Bảng kê lâm sản (tầng 2 #247, xem trang nguồn). Định nghĩa Điều 3.6: dăm gỗ thuộc GỖ NGUYÊN LIỆU. Điều 9.1: hồ sơ gỗ NK theo Điều 7 NĐ 102/2020 (sửa 2024). Có VBHN 04/VBHN-BNNMT 2026 — nạp khi có nhu cầu.'
 toan_van: raw/download/datafiles.chinhphu.vn/26-2025-tt-bnnmt.pdf

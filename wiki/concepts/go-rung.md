@@ -78,7 +78,7 @@ tags:
 - **Phải chứng minh nguồn gốc** (giấy phép khai thác)
 
 ### Nhập khẩu gỗ
-- **Hồ sơ gỗ nhập khẩu hợp pháp (`Điều 9 khoản 1 TT 26/2025/TT-BNNMT` & `Điều 7 NĐ 102/2020/NĐ-CP` sửa đổi bởi `NĐ 120/2024/NĐ-CP`):** Khi làm thủ tục hải quan nhập khẩu gỗ, nộp **Bản chính Bảng kê gỗ nhập khẩu theo Mẫu số 01 Phụ lục I `NĐ 120/2024/NĐ-CP`** cùng tài liệu chứng minh nguồn gốc hợp pháp theo VNTLAS (phân biệt với **Mẫu số 01 Phụ lục II Thông tư `26/2025/TT-BNNMT`**, là Bảng kê lâm sản dùng trong khai thác/mua bán/vận chuyển/xác nhận nguồn gốc và xuất khẩu).
+- **Hồ sơ gỗ nhập khẩu hợp pháp (`Điều 9 khoản 1 TT 26/2025/TT-BNNMT` đến hết `14/01/2027`, chuyển sang `Điều 10 khoản 1` [[sources/65-2026-tt-bnnmt|TT 65/2026/TT-BNNMT]] từ `15/01/2027` & `Điều 7 NĐ 102/2020/NĐ-CP` sửa đổi bởi `NĐ 120/2024/NĐ-CP`):** Khi làm thủ tục hải quan nhập khẩu gỗ, nộp **Bản chính Bảng kê gỗ nhập khẩu theo Mẫu số 01 Phụ lục I `NĐ 120/2024/NĐ-CP`** cùng tài liệu chứng minh nguồn gốc hợp pháp theo VNTLAS (phân biệt với **Mẫu số 01 Phụ lục II Thông tư `26/2025/TT-BNNMT`**, là Bảng kê lâm sản dùng trong khai thác/mua bán/vận chuyển/xác nhận nguồn gốc và xuất khẩu).
 - **Gỗ thuộc Phụ lục CITES:** Phải có bản sao Giấy phép CITES xuất khẩu/tái xuất khẩu của nước xuất khẩu và **Giấy phép CITES nhập khẩu** do **Cơ quan thẩm quyền quản lý CITES Việt Nam** cấp (`Cục Lâm nghiệp và Kiểm lâm`, Bộ NN&MT).
 - **Kiểm dịch thực vật:** Nếu là vật thể thuộc diện kiểm dịch thực vật (gỗ tròn, gỗ xẻ nguyên liệu, bao bì gỗ... theo quy định KDTV) phải làm thủ tục kiểm dịch tại cửa khẩu.
 - **Đánh dấu + đóng gói bao bì gỗ:** Tuân thủ **ISPM 15** (xử lý nhiệt HT hoặc xông hơi khử trùng và đóng dấu IPPC theo quy định).
@@ -110,7 +110,8 @@ tags:
 ## Key sources
 
 - [[sources/17-2023-tt-bnnptnt]] — Bảng mã HS lâm sản & loài hoang dã CITES
-- [[sources/26-2025-tt-bnnmt]] — Quản lý lâm sản (hiệu lực từ `01/07/2025`, Mẫu 01 Bảng kê lâm sản & Điều 9 hồ sơ lâm sản NK)
+- [[sources/26-2025-tt-bnnmt]] — Quản lý lâm sản (hiệu lực từ `01/07/2025` đến hết `14/01/2027`, Mẫu 01 Bảng kê lâm sản & Điều 9 hồ sơ lâm sản NK)
+- [[sources/65-2026-tt-bnnmt]] — Quản lý lâm sản & xử lý lâm sản, thủy sản SHTD (thay thế toàn bộ `26/2025/TT-BNNMT` từ **`15/01/2027`**, Điều 10 NK / Điều 13 XK / Bảng kê lâm sản điện tử)
 - [[sources/102-2020-nd-cp]] — Hệ thống bảo đảm gỗ hợp pháp Việt Nam (`VNTLAS`)
 - **Luật Lâm nghiệp 2017** (sửa đổi, bổ sung tại `146/2025/QH15`)
 - [[sources/06-2019-nd-cp]] (`06/2019/NĐ-CP`) — Quản lý thực vật rừng, động vật rừng nguy cấp, quý, hiếm và thực thi CITES
@@ -128,4 +129,4 @@ tags:
 - ISPM 15 = Tiêu chuẩn quốc tế cho bao bì gỗ
 - Bao bì gỗ không dấu IPPC = **bị trả lại hoặc tiêu hủy**
 - Gỗ nguy cấp cần **Giấy phép CITES** khi XNK
-- Gỗ nguyên liệu (kể cả dăm gỗ `4401.22.00`) cần kiểm tra nghĩa vụ Bảng kê lâm sản & truy xuất nguồn gốc theo [[sources/26-2025-tt-bnnmt]].
+- Gỗ nguyên liệu (kể cả dăm gỗ `4401.22.00`) cần kiểm tra nghĩa vụ Bảng kê lâm sản & truy xuất nguồn gốc theo [[sources/26-2025-tt-bnnmt]] (chuyển sang [[sources/65-2026-tt-bnnmt]] từ `15/01/2027`).
