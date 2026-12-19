@@ -173,14 +173,14 @@ export function phatHienChanCaptcha({ html = '', title = '', url = '', status = 
   }
 
   // Trên trang danh sách công khai customs.gov.vn đã render sẵn bảng dữ liệu (#tbl-lich),
-  // ô tìm kiếm phụ có sẵn <div id="mainCaptcha"> và <input id="check-input" placeholder="Captcha"> không phải tường chặn truy cập.
+  // ô tìm kiếm và modal nhận tin phụ có sẵn <div id="mainCaptcha"> / <div id="mainCaptcha2"> không phải tường chặn truy cập.
   const daTaiBangVanBanHaiQuan =
     status === 200 &&
-    /<table\b[^>]*id=["'](?:tbl-lich|tbl-lich1)["'][^>]*>[\s\S]*?<td\b/i.test(rawHtml);
+    /<table\b[^>]*id=["'](?:tbl-lich|tbl-lich1)["'][^>]*>(?:(?!<\/table>)[\s\S])*?<td\b/i.test(rawHtml);
   const htmlDeKiem = daTaiBangVanBanHaiQuan
     ? rawHtml
-        .replace(/<div\b[^>]*id=["']mainCaptcha["'][^>]*>[\s\S]*?<\/div>/gi, '')
-        .replace(/<input\b[^>]*id=["']check-input["'][^>]*>/gi, '')
+        .replace(/<div\b[^>]*id=["']mainCaptcha2?["'][^>]*>/gi, '')
+        .replace(/<input\b[^>]*id=["']check-input2?["'][^>]*>/gi, '')
         .replace(/<i\b[^>]*id=["']check_captcha_(?:true|false)["'][^>]*>/gi, '')
     : rawHtml;
 

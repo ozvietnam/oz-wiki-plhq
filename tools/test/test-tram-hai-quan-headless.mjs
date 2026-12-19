@@ -518,13 +518,25 @@ export async function chayTestTramHaiQuanHeadless() {
       status: 200,
       title: 'Hải Quan Việt Nam',
       url: NGUON_HAI_QUAN_VB_MOI,
-      html: '<div id="main"><div id="mainCaptcha"><img src="x"></div><input id="check-input" placeholder="Captcha"><table id="tbl-lich"><tbody><tr><td>2029/QĐ-CHQ</td></tr></tbody></table></div>',
+      html: '<div id="main"><div class="col-xs-2" id="mainCaptcha2"></div><input id="check-input2" placeholder="Captcha"><div id="mainCaptcha"><img src="x"></div><input id="check-input" placeholder="Captcha"><table id="tbl-lich"><tbody><tr><td>2029/QĐ-CHQ</td></tr></tbody></table></div>',
     });
     const blockedCaptchaWithoutTable = phatHienChanCaptcha({
       status: 200,
       title: 'Hải Quan Việt Nam',
       url: NGUON_HAI_QUAN_VB_MOI,
       html: '<div id="main"><div id="mainCaptcha"><img src="x"></div><input id="check-input" placeholder="Captcha"></div>',
+    });
+    const blockedEmptyTableWithOtherTable = phatHienChanCaptcha({
+      status: 200,
+      title: 'Hải Quan Việt Nam',
+      url: NGUON_HAI_QUAN_VB_MOI,
+      html: '<div id="main"><div id="mainCaptcha2"></div><table id="tbl-lich"><tbody></tbody></table><footer><table><tr><td>footer</td></tr></table></footer></div>',
+    });
+    const blockedNestedTurnstile = phatHienChanCaptcha({
+      status: 200,
+      title: 'Hải Quan Việt Nam',
+      url: NGUON_HAI_QUAN_VB_MOI,
+      html: '<div id="main"><div id="mainCaptcha"><div class="cf-turnstile"></div></div><table id="tbl-lich"><tbody><tr><td>2029/QĐ-CHQ</td></tr></tbody></table></div>',
     });
     let usedWaitUntilDomContentLoaded = false;
     let calledWaitForSelector = false;
@@ -576,11 +588,13 @@ export async function chayTestTramHaiQuanHeadless() {
         && !('pdfUrl' in liveJsonParsed[1])
         && loadedFormWithTable.biChan === false
         && blockedCaptchaWithoutTable.biChan === true
+        && blockedEmptyTableWithOtherTable.biChan === true
+        && blockedNestedTurnstile.biChan === true
         && usedWaitUntilDomContentLoaded === true
         && calledWaitForSelector === true
         && kqLiveSchema.trang_thai === 'OK'
         && kqLiveSchema.moi.some((x) => x.soHieu === '2029/QĐ-CHQ'),
-      JSON.stringify({ liveJsonParsed, loadedFormWithTable, blockedCaptchaWithoutTable, kqLiveSchema }),
+      JSON.stringify({ liveJsonParsed, loadedFormWithTable, blockedCaptchaWithoutTable, blockedEmptyTableWithOtherTable, blockedNestedTurnstile, kqLiveSchema }),
     );
   } finally {
     for (const d of tmpDirs) {
