@@ -1,0 +1,34 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 22/2023/TT-BNNPTNT
+loai: THONG_TU
+ten: Sửa đổi, bổ sung một số điều của các Thông tư trong lĩnh vực lâm nghiệp
+co_quan: BNNPTNT
+ngay_ban_hanh: '2023-12-15'
+hieu_luc_tu: '2024-02-01'
+het_hieu_luc_tu: '2027-01-15'
+tinh_trang: HET_HIEU_LUC_MOT_PHAN
+nhanh:
+  - kiem-tra-chuyen-nganh/bnnmt
+quan_he:
+  sua_doi:
+    - so_hieu: 26/2022/TT-BNNPTNT
+      pham_vi: Điều 2 sửa đổi, bổ sung một số điều và Phụ lục III Thông tư 26/2022/TT-BNNPTNT về quản lý, truy xuất nguồn gốc lâm sản (đã hết hiệu lực từ 01-07-2025 theo điểm c khoản 3 Điều 33 Thông tư 26/2025/TT-BNNMT)
+      tu_ngay: '2024-02-01'
+      can_cu: Điều 2 và Điều 14 Thông tư 22/2023/TT-BNNPTNT
+    - so_hieu: 29/2019/TT-BNN
+      pham_vi: Điều 12 sửa đổi, bổ sung một số điều Thông tư 29/2019/TT-BNN quy định xử lý động vật rừng là tang vật, vật chứng (đã hết hiệu lực từ 01-07-2025 theo điểm c khoản 3 Điều 33 Thông tư 26/2025/TT-BNNMT)
+      tu_ngay: '2024-02-01'
+      can_cu: Điều 12 và Điều 14 Thông tư 22/2023/TT-BNNPTNT
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=209433
+    truy_cap: '2026-12-19'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/22-bnnptnt.signed.pdf
+    truy_cap: '2026-12-19'
+toan_van: raw/download/datafiles.chinhphu.vn/22-2023-tt-bnnptnt.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=209433) và đọc trực quan toàn bộ 34 trang PDF scan đen trắng có chữ ký số Văn phòng Chính phủ ngày 05-01-2024 và dấu, chữ ký Thứ trưởng Bộ NN&PTNT Nguyễn Quốc Trị (22-bnnptnt.signed.pdf, SHA-256 616e435420958bf2ba4fba2447b055e76a123df602ce8ca136ab84f2ff2de7cf): ban hành 15-12-2023; Điều 14 khoản 1 quy định có hiệu lực từ 01-02-2024; sửa đổi 13 Thông tư lâm nghiệp (trong đó Điều 2 sửa 26/2022/TT-BNNPTNT, Điều 12 sửa 29/2019/TT-BNN, Điều 9 sửa Điều 4 và Mục 4.3 QCVN 03-01:2022/BNNPTNT tại TT 16/2022/TT-BNNPTNT về keo dán gỗ được hợp nhất trong 125/2026/VBHN-TT-BNNMT). Hiện đang hết hiệu lực một phần: Điều 2 và Điều 12 hết hiệu lực từ 01-07-2025 và Điều 13 hết hiệu lực từ 16-05-2026 theo khoản 2 và điểm c khoản 3 Điều 33 Thông tư 26/2025/TT-BNNMT; Điều 3 hết hiệu lực từ 01-01-2026 theo điểm a khoản 2 Điều 22 Thông tư 84/2025/TT-BNNMT (hợp nhất tại 04/VBHN-BNNMT). Theo điểm b khoản 2 Điều 21 Thông tư 63/2026/TT-BNNMT (hiệu lực từ 15-01-2027), Thông tư 22/2023/TT-BNNPTNT hết hiệu lực toàn bộ kể từ ngày 15-01-2027.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-19'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Đóng điểm mù THIEU_VAN_BAN được nhắc bởi 125/2026/VBHN-TT-BNNMT. Hết hiệu lực một phần (Điều 2, 12 từ 01-07-2025; Điều 3 từ 01-01-2026; Điều 13 từ 16-05-2026) và hết hiệu lực toàn bộ từ 15-01-2027 theo 63/2026/TT-BNNMT.'

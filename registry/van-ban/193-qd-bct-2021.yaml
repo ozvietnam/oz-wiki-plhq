@@ -1,0 +1,23 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 193/QĐ-BCT
+loai: QUYET_DINH
+ten: Đính chính các Quy chuẩn kỹ thuật quốc gia ban hành kèm theo Thông tư số 45/2020/TT-BCT, Thông tư số 46/2020/TT-BCT, Thông tư số 47/2020/TT-BCT, Thông tư số 48/2020/TT-BCT, Thông tư số 49/2020/TT-BCT, Thông tư số 50/2020/TT-BCT
+co_quan: BCT
+ngay_ban_hanh: '2021-01-21'
+hieu_luc_tu: '2021-01-21'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bct
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=202542
+    truy_cap: '2026-12-19'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2021/01/193bct.signed.pdf
+    truy_cap: '2026-12-19'
+toan_van: raw/download/datafiles.chinhphu.vn/193-qd-bct-2021.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=202542) và đọc trực quan toàn bộ 3 trang PDF scan đen trắng có chữ ký số Văn phòng Chính phủ ngày 25-01-2021 và dấu, chữ ký Bộ trưởng Bộ Công Thương Trần Tuấn Anh (193bct.signed.pdf, SHA-256 87a69759bcbe13db2877d1270f67530f91cf2a6e2009d3b4c4ae625932c4b1da): ban hành ngày 21-01-2021; Điều 2 quy định có hiệu lực kể từ ngày ký (21-01-2021) và là một phần không tách rời của 06 QCVN kèm các Thông tư 45–50/2020/TT-BCT (đính chính ký hiệu QCVN 02A..07A:2020/BCT, trong đó có QCVN 04A:2020/BCT về tiền chất thuốc nổ được hợp nhất tại 144/2026/VBHN-TT-BCT). Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-19'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Đóng điểm mù THIEU_VAN_BAN được nhắc bởi 144/2026/VBHN-TT-BCT.'
