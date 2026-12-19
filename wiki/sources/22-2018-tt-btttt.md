@@ -51,21 +51,22 @@ Thông tư này đang ở trạng thái **`HET_HIEU_LUC_MOT_PHAN`**: đã đư�
 |---|---|
 | Điều 1 | Ban hành kèm theo Thông tư 02 danh mục hàng hóa theo mã số HS và hình thức quản lý: Phụ lục 01 (nhập khẩu lĩnh vực in) và Phụ lục 02 (nhập khẩu, xuất khẩu lĩnh vực phát hành xuất bản phẩm) |
 | Điều 2 | Hiệu lực từ `12/02/2019`; thay thế `16/2015/TT-BTTTT` và `41/2016/TT-BTTTT`; trách nhiệm thi hành (Cục Xuất bản, In và Phát hành) |
-| Phụ lục 01 | Danh mục **18 dòng mã HS** (chủ yếu nhóm `8443` — máy in offset, flexo, ống đồng, letterpress, máy in kỹ thuật số, máy photocopy tích hợp in và bộ phận) thuộc diện quản lý chuyên ngành in khi **nhập khẩu** |
-| Phụ lục 02 | Danh mục **15 dòng mã HS** (nhóm `4901`, `4903`, `4905`, `4910`, `4911`) quản lý nhập khẩu xuất bản phẩm; đối với xuất khẩu chỉ áp dụng theo quy định chuyên ngành tương ứng |
+| Phụ lục 01 | Danh mục **18 dòng mã HS** (đều thuộc nhóm `8443` — máy in offset, letterpress, flexo, ống đồng, máy in kết hợp nhiều chức năng, máy in kỹ thuật số và máy photocopy) thuộc diện quản lý chuyên ngành in khi **nhập khẩu** |
+| Phụ lục 02 | Danh mục **15 dòng mã HS** (nhóm `4901`, `4903`, `4905`, `4910`, `4911`) quản lý nhập khẩu xuất bản phẩm; đối với xuất khẩu, xuất bản phẩm hợp pháp không cần giấy phép XK của BTTTT (Mục II.1), trừ nội dung vi phạm Khoản 1 Điều 10 Luật Xuất bản bị cấm xuất khẩu (Mục II.2) |
 
 ## Quy định quản lý theo từng Phụ lục
 
 ### 1. Lĩnh vực in (Phụ lục 01)
-- Tập trung vào các thiết bị chế bản và máy in thuộc nhóm **`8443`** (`8443.11.00`, `8443.12.00`, `8443.13.00`, `8443.14.00`, `8443.15.00`, `8443.16.00`, `8443.17.00`, `8443.19.00`, máy in công nghiệp kỹ thuật số...).
-- **Hình thức quản lý:** Chỉ áp dụng chế độ **cấp Giấy phép nhập khẩu** đối với các mã hàng HS **8 chữ số** quy định cụ thể tại Danh mục; hàng hóa xuất khẩu trong lĩnh vực in không yêu cầu giấy phép theo Phụ lục này.
+- Tập trung vào các loại máy in và máy photocopy thuộc nhóm **`8443`** (`8443.11.00`, `8443.12.00`, `8443.13.00`, `8443.14.00`, `8443.15.00`, `8443.16.00`, `8443.17.00`, `8443.31.11/.21/.31/.91/.99`, `8443.32.21/.31`, `8443.39.10/.20/.30/.40`; **không** bao gồm bộ phận thuộc nhóm `8443.9x` hay mã ngoài Phụ lục 01).
+- **Hình thức quản lý tại văn bản gốc `22/2018/TT-BTTTT`:** Chỉ áp dụng chế độ **cấp Giấy phép nhập khẩu** đối với các mã hàng HS **8 chữ số** quy định cụ thể tại Danh mục; hàng hóa xuất khẩu trong lĩnh vực in không yêu cầu giấy phép theo Phụ lục này. *(Lưu ý hiệu lực sau này: `khoản 1 Điều 1` và toàn bộ `Phụ lục 01` đã bị bãi bỏ từ `30/11/2023` theo `khoản 4 Điều 2` Thông tư `18/2023/TT-BTTTT` và được thay thế bằng cơ chế **khai báo nhập khẩu** đối với thiết bị in tại `khoản 1a Điều 1` do [[sources/11-2024-tt-btttt]] bổ sung, hợp nhất trong `09/VBHN-BTTTT`).*
 
 ### 2. Lĩnh vực phát hành xuất bản phẩm (Phụ lục 02)
 - Gồm 15 mã HS thuộc các nhóm sách in (`4901`), tranh ảnh/sách cho trẻ em (`4903`), bản đồ/hải đồ (`4905`), lịch (`4910`), ấn phẩm in khác (`4911`).
 - **Hình thức quản lý phân theo mục đích nhập khẩu:**
   - **Nhập khẩu để kinh doanh:** Thực hiện thủ tục cấp **Văn bản xác nhận đăng ký nhập khẩu** xuất bản phẩm để kinh doanh theo Điều 39 Luật Xuất bản (số 19/2012 của Quốc hội khóa XIII).
   - **Nhập khẩu không nhằm mục đích kinh doanh:** Thực hiện thủ tục cấp **Giấy phép nhập khẩu** xuất bản phẩm không kinh doanh theo Điều 41 Luật Xuất bản.
-  - **Ngoại lệ đáng chú ý:** Mã hàng **`4911.10.10`** (*Catalog mô tả hàng hóa, sản phẩm hoặc tài liệu thương mại tương tự*) được **miễn cả Văn bản xác nhận đăng ký nhập khẩu và Giấy phép nhập khẩu**.
+  - **Ngoại lệ đáng chú ý:** Mã hàng **`4911.10.10`** (*Catalog chỉ liệt kê tên sách và tên các ấn phẩm về giáo dục, kỹ thuật, khoa học, lịch sử hoặc văn hóa*) được **miễn cả Văn bản xác nhận đăng ký nhập khẩu và Giấy phép nhập khẩu**. Ngược lại, các ấn phẩm quảng cáo thương mại, catalog thương mại và ấn phẩm tương tự (`4911.10.90`, trừ tài liệu khoa học-kỹ thuật như hướng dẫn sử dụng hàng hóa, thiết bị, sản phẩm) **vẫn thuộc diện** cấp Văn bản xác nhận đăng ký nhập khẩu / Giấy phép nhập khẩu.
+- **Xuất khẩu (Mục II Phụ lục 02):** Hàng hóa đã được xuất bản và lưu hành hợp pháp tại Việt Nam được xuất khẩu theo Điều 43 Luật Xuất bản và **không phải có giấy phép xuất khẩu** của Bộ TTTT; hàng hóa vi phạm Khoản 1 Điều 10 Luật Xuất bản **bị cấm xuất khẩu dưới mọi hình thức**.
 
 ## Căn cứ pháp lý & văn bản liên quan
 
@@ -89,7 +90,7 @@ Thông tư này đang ở trạng thái **`HET_HIEU_LUC_MOT_PHAN`**: đã đư�
 
 ## Open questions
 
-- Phần bảng mã HS chi tiết đã được cập nhật mã HS tương ứng Danh mục hàng hóa XNK năm 2022 thông qua `11/2024/TT-BTTTT`; khi tra cứu thực tế phải đọc kết hợp `09/VBHN-BTTTT` (chưa có trang wiki riêng) và [[sources/11-2024-tt-btttt]].
+- Lưu ý về hợp nhất và cập nhật hiệu lực: `khoản 1 Điều 1` và `Phụ lục 01` gốc đã bị `18/2023/TT-BTTTT` bãi bỏ từ `30/11/2023`; phần bảng mã HS lĩnh vực in (`khoản 1a Điều 1`) và cập nhật mã HS 2022 cho Phụ lục 02 đã được sửa đổi qua [[sources/11-2024-tt-btttt]] (hiệu lực `07/11/2024`) và hợp nhất tại `09/VBHN-BTTTT` (`wiki/sources/09-vbhn-btttt-2024.md`) — khi tra cứu áp dụng hiện hành phải đọc kết hợp `09/VBHN-BTTTT` và [[sources/11-2024-tt-btttt]].
 
 ## Notes
 
