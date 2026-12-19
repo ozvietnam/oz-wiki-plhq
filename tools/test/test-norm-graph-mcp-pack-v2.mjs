@@ -347,5 +347,35 @@ check(
   JSON.stringify({ kcnv: cliOut.kiem_chung_nguyen_van, tt145D5K4, tt169D10K2, tt169D15K2, hasChamNop003 }),
 );
 
+// 10. (D11) Hồi quy từ kết quả soát 16g #141: bắt phạt 02 lần (169/2026 Đ19.5), OCR "1. 000. 000 đồng" (03/VBHN Đ9) và khóa không gán nhầm TT_01 / min=0 cho điều thẩm quyền (169/2026 Đ29..32, 102/2021 Đ4.11)
+const ngFix = taoBoChiMucDoThiQuyPham();
+ngFix.napTuKho({ so, dieuKhoanDist: dk });
+const n169D19K5 = ngFix.db.prepare("SELECT impact_flags, tui_tien_json FROM legal_norms WHERE norm_id = 'norm:169-2026-nd-cp:d19:k5'").get();
+const n169D30K2 = ngFix.db.prepare("SELECT impact_flags, tui_tien_json FROM legal_norms WHERE norm_id = 'norm:169-2026-nd-cp:d30:k2'").get();
+const n169D29 = ngFix.db.prepare("SELECT impact_flags, tui_tien_json FROM legal_norms WHERE norm_id = 'norm:169-2026-nd-cp:d29'").get();
+const tt169D29 = n169D29 ? JSON.parse(n169D29.tui_tien_json) : null;
+const n102D4K11 = ngFix.db.prepare("SELECT impact_flags, tui_tien_json FROM legal_norms WHERE norm_id = 'norm:102-2021-nd-cp:d4:k11'").get();
+const n03D9 = ngFix.db.prepare("SELECT impact_flags, tui_tien_json FROM legal_norms WHERE norm_id = 'norm:03-vbhn-bct-2025:d9'").get();
+const tt03 = n03D9 ? JSON.parse(n03D9.tui_tien_json) : null;
+const ocrMoneyVer = kiemChungTrichXuatTacDong({
+  exact_quote: 'Phat tiền từ 1. 000. 000 đồng đến 3.000.000 đồng',
+  claimed_numbers: [1000000, 3000000],
+}, {
+  verbatim_nfc: 'a) Phat tiền từ 1. 000. 000 đồng đến 3.000.000 đồng trong trường hợp hàng giả...',
+  van_sha256: tinhVanTay('a) Phat tiền từ 1. 000. 000 đồng đến 3.000.000 đồng trong trường hợp hàng giả...'),
+  unit_eid: 'vb:03-vbhn-bct-2025:d9',
+}, null);
+ngFix.close();
+check(
+  '(D11) Bắt đúng phạt 02 lần (169/2026 Đ19.5), OCR 1. 000. 000 đồng (03/VBHN Đ9) và khóa điều thẩm quyền 169/2026 Đ29..30, 102/2021 Đ4.11',
+  Boolean((n169D19K5?.impact_flags || 0) & IMPACT_FLAGS.TT_01_PHAT_TIEN_TO_CHUC)
+    && ((n169D30K2?.impact_flags || 0) & IMPACT_FLAGS.TT_01_PHAT_TIEN_TO_CHUC) === 0
+    && tt169D29?.min_raw === 50000000
+    && ((n102D4K11?.impact_flags || 0) & IMPACT_FLAGS.TT_01_PHAT_TIEN_TO_CHUC) === 0
+    && (tt03?.khung_tien_vnd || []).includes(1000000)
+    && ocrMoneyVer.ok === true,
+  JSON.stringify({ n169D19K5, n169D30K2, tt169D29, n102D4K11, tt03Khung: tt03?.khung_tien_vnd?.slice(0, 4), ocrMoneyVer }),
+);
+
 console.log(`\nHoàn tất test-norm-graph-mcp-pack-v2: PASS=${pass}, FAIL=${fail}`);
 if (fail > 0) process.exit(1);
