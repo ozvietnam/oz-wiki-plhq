@@ -460,6 +460,7 @@ export async function xuLyMotTrangWiki(item, {
   model,
   maxTokens = 8192,
   timeoutMs = 180_000,
+  think = null,
   retryHint = null,
   fetchImpl = globalThis.fetch,
   sleepImpl = nguSleep,
@@ -474,6 +475,7 @@ export async function xuLyMotTrangWiki(item, {
     maxTokens,
     temperature: 0.1,
     numCtx: 16384,
+    think,
     timeoutMs,
     fetchImpl,
     sleepImpl,
@@ -599,6 +601,7 @@ export async function chayKiemWikiNguonAGpu({
   model = process.env.OZ_GPU_MODEL || MAC_DINH_MODEL_KIEM,
   url = null,
   kieu = null,
+  think = null,
   ketQuaPath = process.env.OZ_GPU_KET_QUA || null,
   xuatVaoPath = null,
   dryRun = false,
@@ -674,8 +677,17 @@ export async function chayKiemWikiNguonAGpu({
       let retryHint = null;
       for (let lan = 0; lan < 3 && !stopSignal?.aborted; lan += 1) {
         if (lan > 0) await sleepImpl(1000);
+        const attemptThink = think !== null ? think : (lan >= 1 ? false : null);
         try {
-          const res = await xuLyMotTrangWiki(item, { cfg, model, retryHint, fetchImpl, sleepImpl, stopSignal });
+          const res = await xuLyMotTrangWiki(item, {
+            cfg,
+            model,
+            think: attemptThink,
+            retryHint,
+            fetchImpl,
+            sleepImpl,
+            stopSignal,
+          });
           if (res.status === 'xong') {
             xong.push(res.record);
             ghiDongKetQua(resolvedKetQua, res.record, doneIds);
@@ -732,6 +744,7 @@ export function docThamSoCliKiemWiki(argv) {
     ketQuaPath: process.env.OZ_GPU_KET_QUA || null,
     xuatVaoPath: null,
     locTheoVao: false,
+    khongNghi: false,
     tongHopPath: null,
     dryRun: false,
     json: false,
@@ -769,6 +782,7 @@ export function docThamSoCliKiemWiki(argv) {
     else if (a === '--ket-qua' && expanded[i + 1]) opts.ketQuaPath = expanded[++i].trim();
     else if ((a === '--xuat-vao' || a === '--vao') && expanded[i + 1]) opts.xuatVaoPath = expanded[++i].trim();
     else if (a === '--loc-theo-vao') opts.locTheoVao = true;
+    else if (a === '--khong-nghi' || a === '--tat-nghi') opts.khongNghi = true;
     else if (a === '--tong-hop' && expanded[i + 1]) opts.tongHopPath = expanded[++i].trim();
     else if (a === '--dry-run') opts.dryRun = true;
     else if (a === '--json') opts.json = true;
@@ -782,7 +796,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const opts = docThamSoCliKiemWiki(process.argv.slice(2));
   if (opts.help) {
     console.log(
-      'Cách dùng: node tools/kiem-wiki-nguon-a-gpu.mjs [--url <url>] [--model qwen3.5:9b] [--loai all|sources|concepts] [--limit 0] [--slug <slug>] [--chi-bay|--khong-bay] [--resume] [--ket-qua <file.jsonl>] [--vao <file.jsonl>] [--tong-hop <file.jsonl>] [--dry-run] [--json] [--root <dir>]',
+      'Cách dùng: node tools/kiem-wiki-nguon-a-gpu.mjs [--url <url>] [--model qwen3.5:9b] [--loai all|sources|concepts] [--limit 0] [--slug <slug>] [--chi-bay|--khong-bay] [--khong-nghi] [--resume] [--ket-qua <file.jsonl>] [--vao <file.jsonl>] [--tong-hop <file.jsonl>] [--dry-run] [--json] [--root <dir>]',
     );
     process.exit(0);
   }
@@ -815,6 +829,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     model: opts.model,
     url: opts.url,
     kieu: opts.kieu,
+    think: opts.khongNghi ? false : null,
     ketQuaPath: opts.ketQuaPath,
     xuatVaoPath: opts.xuatVaoPath,
     locTheoVao: opts.locTheoVao,
