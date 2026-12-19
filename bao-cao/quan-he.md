@@ -668,6 +668,7 @@ flowchart LR
   n_26_2018_TT_BNNPTNT -->|bãi bỏ Nội dung quản lý về thức ăn thủy sản tại Thông tư số 20/2017/TT-BNNPTNT ngày 10 tháng 11 năm 2017 hướng dẫn thực hiện Nghị định số 39/2017/NĐ-CP ngày 04 tháng 4 năm 2017 của Chính phủ về quản lý thức ăn chăn nuôi, thủy sản từ 2019-01-01| n_20_2017_TT_BNNPTNT
   n_26_2025_TT_BNNMT -->|thay thế từ 2025-07-01| n_26_2022_TT_BNNPTNT
   n_26_2025_TT_BNNMT -->|bãi bỏ từ 2025-07-01| n_29_2019_TT_BNN
+  n_26_2025_TT_BNNMT -->|bãi bỏ Khoản 2 Điều 33 bãi bỏ Điều 13 từ 16-05-2026; điểm c khoản 3 Điều 33 bãi bỏ Điều 2 và Điều 12 từ 01-07-2025 từ 2025-07-01| n_22_2023_TT_BNNPTNT
   n_26_2026_N__CP -->|thay thế từ 2026-01-17| n_113_2017_N__CP
   n_26_2026_N__CP -->|thay thế từ 2026-01-17| n_82_2022_N__CP
   n_26_2026_N__CP -->|bãi bỏ Điều 8 và Điều 9 từ 2026-01-17| n_17_2020_N__CP
