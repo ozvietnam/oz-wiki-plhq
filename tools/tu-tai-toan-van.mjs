@@ -386,8 +386,9 @@ export function timUngVienTuTai({
       || uuTienTinhTrang(a.tinh_trang) - uuTienTinhTrang(b.tinh_trang)
       || a.slug.localeCompare(b.slug),
   );
+  const uuTienLoaiTrich = (loai) => (loai === 'CONG_VAN' || loai === 'DIEU_UOC' ? 1 : 0);
   canTrich.sort(
-    (a, b) => (a.loai === 'CONG_VAN' ? 1 : 0) - (b.loai === 'CONG_VAN' ? 1 : 0)
+    (a, b) => uuTienLoaiTrich(a.loai) - uuTienLoaiTrich(b.loai)
       || uuTienTinhTrang(a.tinh_trang) - uuTienTinhTrang(b.tinh_trang)
       || a.slug.localeCompare(b.slug),
   );
@@ -414,6 +415,7 @@ export function timUngVienTuTai({
     can_tai_toan_van: canTai,
     can_trich_dieu_khoan: canTrich,
     tam_hoan_het_hieu_luc: tamHoanHetHieuLuc,
+    tat_ca_sap_xep: deduped,
     duoc_chon: duocChon,
     limit: maxCount,
     slug: slugFilter,
@@ -642,9 +644,13 @@ export async function chayTuTaiToanVan({
       });
     }
     const chayNap = _chayNap || macDinhChayNap;
+    const pool = discovery.tat_ca_sap_xep || discovery.duoc_chon;
+    const maxActionable = discovery.slug || limit === 0 ? pool.length : discovery.limit;
+    let actionableAttempted = 0;
 
-    for (const item of discovery.duoc_chon) {
-      if (stopSignal?.aborted) break;
+    for (const item of pool) {
+      if (stopSignal?.aborted || actionableAttempted >= maxActionable) break;
+      actionableAttempted += 1;
       const doc = item._doc;
       const snap = taoSnapshotVanBan(root, doc);
       const yamlPath = join(root, doc._file);
@@ -951,6 +957,7 @@ export async function chayTuTaiToanVan({
           if (st === 'KHONG_CO_CAU_TRUC_DIEU') {
             if (!didDownload) {
               snap.restore();
+              actionableAttempted -= 1;
               bo_qua_can_thu_cong.push({
                 slug: doc._slug,
                 so_hieu: currentDoc.so_hieu || null,
@@ -1093,6 +1100,7 @@ export async function chayTuTaiToanVan({
       ung_vien_tai_toan_van: discovery.can_tai_toan_van.length,
       ung_vien_trich_dieu_khoan: discovery.can_trich_dieu_khoan.length,
       tam_hoan_het_hieu_luc: (discovery.tam_hoan_het_hieu_luc || []).length,
+      khong_cau_truc_dieu: bo_qua_can_thu_cong.filter((b) => b.ly_do === 'KHONG_CO_CAU_TRUC_DIEU').length,
       du_kien_xu_ly: discovery.duoc_chon.length,
       da_xu_ly: da_xu_ly.length,
       da_ghi_chan: da_ghi_chan.length,
@@ -1129,6 +1137,9 @@ export function dinhDangMarkdownTuTai(result) {
     `- **Ứng viên Nhóm 2 (cần trích điều khoản đầy đủ)**: ${tk.ung_vien_trich_dieu_khoan ?? 0}`,
     ...(tk.tam_hoan_het_hieu_luc > 0
       ? [`- **Tạm hoãn tải PDF hết hiệu lực (chờ C1)**: ${tk.tam_hoan_het_hieu_luc}`]
+      : []),
+    ...(tk.khong_cau_truc_dieu > 0
+      ? [`- **Không có cấu trúc Điều N (bỏ qua trích điều khoản)**: ${tk.khong_cau_truc_dieu}`]
       : []),
     `- **Dự kiến xử lý lượt này**: ${tk.du_kien_xu_ly ?? ungVien.length}`,
   ];

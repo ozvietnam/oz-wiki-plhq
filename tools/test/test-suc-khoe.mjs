@@ -137,6 +137,44 @@ export async function chayTestSucKhoe() {
       rStuck.trang_thai === 'CANH_BAO' && rStuck.con_viec === 144 && rStuck.da_xu_ly === 0 && rProgress.trang_thai === 'OK' && rProgress.da_xu_ly === 5,
       JSON.stringify({ rStuck, rProgress }),
     );
+    const rNoStructOnly = banGhiTuTuTai({
+      thong_ke: {
+        ung_vien_tai_toan_van: 0,
+        ung_vien_trich_dieu_khoan: 44,
+        khong_cau_truc_dieu: 44,
+        tam_hoan_het_hieu_luc: 77,
+        da_xu_ly: 0,
+        da_ghi_chan: 0,
+      },
+      bo_qua_can_thu_cong: [
+        { slug: '01-2009-tt-bkhcn', ly_do: 'TAM_HOAN_PDF_HET_HIEU_LUC_CHO_C1' },
+        { slug: '19-2019-tt-btc', ly_do: 'KHONG_CO_CAU_TRUC_DIEU' },
+      ],
+      that_bai: [],
+    }, { soLanCanhBaoTruoc: 2 });
+    const rMixedReason = banGhiTuTuTai({
+      thong_ke: {
+        ung_vien_tai_toan_van: 2,
+        ung_vien_trich_dieu_khoan: 0,
+        da_xu_ly: 0,
+        da_ghi_chan: 0,
+      },
+      bo_qua_can_thu_cong: [
+        { slug: '01-2009-tt-bkhcn', ly_do: 'TAM_HOAN_PDF_HET_HIEU_LUC_CHO_C1' },
+        { slug: '99-2026-tt-btc', ly_do: 'HTTP_403' },
+      ],
+      that_bai: [],
+    });
+    check(
+      '6b. #1125: toàn bộ ứng viên còn lại KHONG_CO_CAU_TRUC_DIEU -> con_viec=0 OK (không đỏ giả); khi còn việc thật ưu tiên lý do lỗi thật',
+      rNoStructOnly.trang_thai === 'OK'
+        && rNoStructOnly.con_viec === 0
+        && rNoStructOnly.so_lan_canh_bao_lien_tiep === 0
+        && rMixedReason.trang_thai === 'CANH_BAO'
+        && rMixedReason.ly_do.some((x) => x.includes('99-2026-tt-btc: HTTP_403'))
+        && !rMixedReason.ly_do.some((x) => x.includes('TAM_HOAN_PDF_HET_HIEU_LUC_CHO_C1')),
+      JSON.stringify({ rNoStructOnly, rMixedReason }),
+    );
   }
 
   // 7. Ngủ mơ & bảng 5 dòng giữ nguyên trạng thái các việc khác khi cập nhật 1 việc

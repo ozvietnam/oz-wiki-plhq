@@ -262,7 +262,15 @@ export function banGhiTuTramHaiQuan(raw = {}, { luc = null, soLanCanhBaoTruoc = 
 
 export function banGhiTuTuTai(raw = {}, { luc = null, soLanCanhBaoTruoc = 0 } = {}) {
   const tk = raw?.thong_ke || {};
-  const conViec = chuanSo(tk.ung_vien_tai_toan_van) + chuanSo(tk.ung_vien_trich_dieu_khoan);
+  const boQuaList = Array.isArray(raw?.bo_qua_can_thu_cong) ? raw.bo_qua_can_thu_cong : [];
+  const khongCauTrucDieu = chuanSo(
+    tk.khong_cau_truc_dieu
+    ?? boQuaList.filter((b) => b?.ly_do === 'KHONG_CO_CAU_TRUC_DIEU').length,
+  );
+  const conViec = Math.max(
+    0,
+    chuanSo(tk.ung_vien_tai_toan_van) + chuanSo(tk.ung_vien_trich_dieu_khoan) - khongCauTrucDieu,
+  );
   const daXuLyThanhCong = chuanSo(tk.da_xu_ly ?? raw?.da_xu_ly?.length ?? 0);
   const daGhiChan = chuanSo(tk.da_ghi_chan ?? raw?.da_ghi_chan?.length ?? 0);
   const daXuLy = daXuLyThanhCong + daGhiChan;
@@ -272,7 +280,10 @@ export function banGhiTuTuTai(raw = {}, { luc = null, soLanCanhBaoTruoc = 0 } = 
     lyDo.push(`${f?.slug || 'van-ban'}: ${f?.ly_do || 'THAT_BAI'}`);
   }
   if (conViec > 0 && daXuLy === 0) {
-    for (const b of (raw?.bo_qua_can_thu_cong || []).slice(0, 5)) {
+    const actionableBoQua = boQuaList.filter(
+      (b) => b?.ly_do !== 'TAM_HOAN_PDF_HET_HIEU_LUC_CHO_C1' && b?.ly_do !== 'KHONG_CO_CAU_TRUC_DIEU',
+    );
+    for (const b of actionableBoQua.slice(0, 5)) {
       lyDo.push(`${b?.slug || 'van-ban'}: ${b?.ly_do || 'BO_QUA'}`);
     }
   }

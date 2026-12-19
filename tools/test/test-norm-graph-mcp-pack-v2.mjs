@@ -357,6 +357,14 @@ const tt169D29 = n169D29 ? JSON.parse(n169D29.tui_tien_json) : null;
 const n102D4K11 = ngFix.db.prepare("SELECT impact_flags, tui_tien_json FROM legal_norms WHERE norm_id = 'norm:102-2021-nd-cp:d4:k11'").get();
 const n03D9 = ngFix.db.prepare("SELECT impact_flags, tui_tien_json FROM legal_norms WHERE norm_id = 'norm:03-vbhn-bct-2025:d9'").get();
 const tt03 = n03D9 ? JSON.parse(n03D9.tui_tien_json) : null;
+const n419D35 = ngFix.db.prepare("SELECT impact_flags, loai_menh_de, tui_tien_json FROM legal_norms WHERE norm_id = 'norm:419-2026-nd-cp:d35'").get();
+const tt419D35 = n419D35 ? JSON.parse(n419D35.tui_tien_json) : null;
+const n419D45 = ngFix.db.prepare("SELECT impact_flags, loai_menh_de, tui_tien_json FROM legal_norms WHERE norm_id = 'norm:419-2026-nd-cp:d45'").get();
+const tt419D45 = n419D45 ? JSON.parse(n419D45.tui_tien_json) : null;
+const n90D81 = ngFix.db.prepare("SELECT impact_flags, loai_menh_de, tui_tien_json FROM legal_norms WHERE norm_id = 'norm:90-2026-nd-cp:d81'").get();
+const tt90D81 = n90D81 ? JSON.parse(n90D81.tui_tien_json) : null;
+const n90D84 = ngFix.db.prepare("SELECT impact_flags, loai_menh_de, tui_tien_json FROM legal_norms WHERE norm_id = 'norm:90-2026-nd-cp:d84'").get();
+const tt90D84 = n90D84 ? JSON.parse(n90D84.tui_tien_json) : null;
 const ocrMoneyVer = kiemChungTrichXuatTacDong({
   exact_quote: 'Phat tiền từ 1. 000. 000 đồng đến 3.000.000 đồng',
   claimed_numbers: [1000000, 3000000],
@@ -375,6 +383,19 @@ check(
     && (tt03?.khung_tien_vnd || []).includes(1000000)
     && ocrMoneyVer.ok === true,
   JSON.stringify({ n169D19K5, n169D30K2, tt169D29, n102D4K11, tt03Khung: tt03?.khung_tien_vnd?.slice(0, 4), ocrMoneyVer }),
+);
+check(
+  '(D12) Thu hoạch #162: bắt đủ phạt tiền liệt kê "cụ thể như sau / theo một trong các mức sau đây: a) Từ X đến Y" (419/2026 Đ35/45, 90/2026 Đ81/84) và giữ CHE_TAI dù có "cơ quan có thẩm quyền" hay "60 ngày"',
+  Boolean((n419D35?.impact_flags || 0) & IMPACT_FLAGS.TT_01_PHAT_TIEN_TO_CHUC)
+    && tt419D35?.min_raw === 120000000 && tt419D35?.max_raw === 200000000
+    && Boolean((n419D45?.impact_flags || 0) & IMPACT_FLAGS.TT_01_PHAT_TIEN_TO_CHUC)
+    && tt419D45?.min_raw === 10000000 && tt419D45?.max_raw === 60000000
+    && Boolean((n90D81?.impact_flags || 0) & IMPACT_FLAGS.TT_01_PHAT_TIEN_TO_CHUC)
+    && n90D81?.loai_menh_de === 'CHE_TAI'
+    && tt90D81?.min_raw === 1000000 && tt90D81?.max_raw === 15000000
+    && Boolean((n90D84?.impact_flags || 0) & IMPACT_FLAGS.TT_01_PHAT_TIEN_TO_CHUC)
+    && tt90D84?.min_raw === 1000000 && tt90D84?.max_raw === 5000000,
+  JSON.stringify({ n419D35, tt419D35, n419D45, tt419D45, n90D81, tt90D81, n90D84, tt90D84 }),
 );
 
 console.log(`\nHoàn tất test-norm-graph-mcp-pack-v2: PASS=${pass}, FAIL=${fail}`);
