@@ -250,6 +250,28 @@ t('riêng tư: bỏ "Nơi nhận" (có DN + địa chỉ)',
   lamSachQuyenRiengTu('Nơi nhận:\nCty Công ty CP Công nghệ Oval Việt Nam, Số 9 Lê Quang Đạo, Hà Nội;'));
 t('riêng tư: phát hiện dấu vết sót lại',
   coDauHieuCaNhan('Công ty TNHH ABC') === 'ten_dn' && coDauHieuCaNhan('MST: 0101234567') === 'mst');
+t('riêng tư (#163): chặn "2. Đơn vị xuất/ nhập khẩu... 3. Tờ khai số..." trong ten_hang & số TK tách khoảng trắng',
+  (() => {
+    const mau = `1. Tên hàng theo khai báo: Bàn mạch điện tử (Mục 1)\n2. Đơn vị xuất/ nhập khẩu: Công ty TNHH Luxshare - ICT; Địa chỉ: KCN Quế Võ, Bắc Ninh; MST: 2300999999.\n3. Tờ khai số: 10161 159375/A12 ngày 18/9/2017 tại Chi cục HQ.\n4. Tóm tắt mô tả: Bo mạch in`;
+    const th = trichTenHang(mau) || '';
+    const ls = lamSachQuyenRiengTu('Tờ khai số: 10161 159375/A12; Đơn vị xuất/ nhập khẩu: Công ty ABC, Tp. HCM.');
+    return th.includes('Bàn mạch') && !th.includes('Luxshare') && !th.includes('10161')
+      && !coDauHieuCaNhan(ls) && !ls.includes('10161');
+  })());
+t('riêng tư (#163): trichLyDo cắt sạch "Thông báo này..." / "Mới nhận:" kể cả khi OCR sai "Việt Nafn"',
+  (() => {
+    const vb = 'thuộc nhóm 70.09 “Gương thủy tinh”, mã số 7009.91.00 “- - Chưa có khung” tại Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nafn: Thông báo này có hiệu lực từ ngày ký. Tổng cục trưởng Tổng cục Hải quan thông báo để Công ty TNHH Mẫu Việt Nam biết./. Mới nhận: - Công ty cổ phần Kính ABC; Địa chỉ: 150 đường 2/9 Đà Nẵng.';
+    const kq = trichLyDo(vb);
+    return kq && kq.ma_ket_luan_8_so === '70099100'
+      && !/Thông báo này|Mới nhận|Kính ABC|Mẫu Việt Nam/i.test(kq.ly_do)
+      && !coDauHieuCaNhan(kq.ly_do);
+  })());
+t('riêng tư (#163): KHÔNG chém nhầm "điện thoại thông minh" hay OCR "không có sa"',
+  (() => {
+    const s = 'Bộ điện thoại thông minh, đồ uống không có sa khác tại Danh mục';
+    const ls = lamSachQuyenRiengTu(s);
+    return ls === s;
+  })());
 
 // ------------------------------------------------------------------ 6. đọc số hiệu trong PDF
 t('PDF: đọc được số hiệu trong văn bản', giaiMaSoHieuTrongVanBan('Số: 1005 /TB-TCHQ')[0] === 1005);
