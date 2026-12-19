@@ -131,11 +131,11 @@ Người khai có quyền đề nghị HQ xác định trước cho hàng dự k
 
 - [[sources/54-2014-qh13]] — Luật gốc
 - [[sources/11-2026-qh16]] — Luật sửa đổi mới nhất (hiệu lực 01/03/2027)
-- [[sources/08-2015-nd-cp]] — NĐ hướng dẫn Luật HQ (còn hiệu lực, đã sửa đổi bởi `59/2018/NĐ-CP` và `167/2025/NĐ-CP`)
+- [[sources/08-2015-nd-cp]] — NĐ hướng dẫn Luật HQ (còn hiệu lực, đã sửa đổi/bãi bỏ một phần bởi `167/2025/NĐ-CP` từ `15/08/2025`; văn bản sửa đổi cũ `59/2018/NĐ-CP` đã hết hiệu lực do bị `167/2025/NĐ-CP` bãi bỏ)
 
 ## Open questions
 
-- Sau 01/03/2027, quy định về kho bảo thuế tại Chương V NĐ 08/2015/NĐ-CP (`Điều 74–87`, đã sửa đổi bởi `59/2018/NĐ-CP`) sẽ được sửa đổi/bãi bỏ theo lộ trình nào khi Luật `11/2026/QH16` bãi bỏ kho bảo thuế?
+- Sau 01/03/2027, các quy định còn lại về kho bảo thuế tại Chương V NĐ 08/2015/NĐ-CP (`Điều 82–96`, trong đó Mục 3 — Kho bảo thuế là `Điều 92–96`; đã được `167/2025/NĐ-CP` sửa đổi và bãi bỏ một phần gồm `Điều 92` từ `15/08/2025`, thay cho đợt sửa đổi cũ `59/2018/NĐ-CP` đã bị bãi bỏ) sẽ được sửa đổi/bãi bỏ theo lộ trình nào khi Luật `11/2026/QH16` bãi bỏ kho bảo thuế?
 - Tái cấu trúc tổ chức HQ (Cục/Khu vực/Cửa khẩu) khi nào có văn bản hướng dẫn chi tiết?
 
 ## Notes

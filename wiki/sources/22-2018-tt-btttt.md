@@ -58,7 +58,7 @@ Thông tư này đang ở trạng thái **`HET_HIEU_LUC_MOT_PHAN`**: đã đư�
 
 ### 1. Lĩnh vực in (Phụ lục 01)
 - Tập trung vào các loại máy in và máy photocopy thuộc nhóm **`8443`** (`8443.11.00`, `8443.12.00`, `8443.13.00`, `8443.14.00`, `8443.15.00`, `8443.16.00`, `8443.17.00`, `8443.31.11/.21/.31/.91/.99`, `8443.32.21/.31`, `8443.39.10/.20/.30/.40`; **không** bao gồm bộ phận thuộc nhóm `8443.9x` hay mã ngoài Phụ lục 01).
-- **Hình thức quản lý:** Chỉ áp dụng chế độ **cấp Giấy phép nhập khẩu** đối với các mã hàng HS **8 chữ số** quy định cụ thể tại Danh mục; hàng hóa xuất khẩu trong lĩnh vực in không yêu cầu giấy phép theo Phụ lục này.
+- **Hình thức quản lý tại văn bản gốc `22/2018/TT-BTTTT`:** Chỉ áp dụng chế độ **cấp Giấy phép nhập khẩu** đối với các mã hàng HS **8 chữ số** quy định cụ thể tại Danh mục; hàng hóa xuất khẩu trong lĩnh vực in không yêu cầu giấy phép theo Phụ lục này. *(Lưu ý hiệu lực sau này: `khoản 1 Điều 1` và toàn bộ `Phụ lục 01` đã bị bãi bỏ từ `30/11/2023` theo `khoản 4 Điều 2` Thông tư `18/2023/TT-BTTTT` và được thay thế bằng cơ chế **khai báo nhập khẩu** đối với thiết bị in tại `khoản 1a Điều 1` do [[sources/11-2024-tt-btttt]] bổ sung, hợp nhất trong `09/VBHN-BTTTT`).*
 
 ### 2. Lĩnh vực phát hành xuất bản phẩm (Phụ lục 02)
 - Gồm 15 mã HS thuộc các nhóm sách in (`4901`), tranh ảnh/sách cho trẻ em (`4903`), bản đồ/hải đồ (`4905`), lịch (`4910`), ấn phẩm in khác (`4911`).
@@ -90,7 +90,7 @@ Thông tư này đang ở trạng thái **`HET_HIEU_LUC_MOT_PHAN`**: đã đư�
 
 ## Open questions
 
-- Phần bảng mã HS chi tiết đã được cập nhật mã HS tương ứng Danh mục hàng hóa XNK năm 2022 thông qua `11/2024/TT-BTTTT`; khi tra cứu thực tế phải đọc kết hợp `09/VBHN-BTTTT` (chưa có trang wiki riêng) và [[sources/11-2024-tt-btttt]].
+- Lưu ý về hợp nhất và cập nhật hiệu lực: `khoản 1 Điều 1` và `Phụ lục 01` gốc đã bị `18/2023/TT-BTTTT` bãi bỏ từ `30/11/2023`; phần bảng mã HS lĩnh vực in (`khoản 1a Điều 1`) và cập nhật mã HS 2022 cho Phụ lục 02 đã được sửa đổi qua [[sources/11-2024-tt-btttt]] (hiệu lực `07/11/2024`) và hợp nhất tại `09/VBHN-BTTTT` (`wiki/sources/09-vbhn-btttt-2024.md`) — khi tra cứu áp dụng hiện hành phải đọc kết hợp `09/VBHN-BTTTT` và [[sources/11-2024-tt-btttt]].
 
 ## Notes
 
