@@ -43,10 +43,14 @@ export function chuanHoaLoaiTacDong16g(rawLoai, kq = {}, loaiMuc = 'tac_dong', t
   if (kq.vi_pham_hs_api) return 'KHONG_HOP_LE';
 
   if (loaiMuc === 'sua_doi') {
-    if (/bãi\s*bỏ|hết\s*hiệu\s*lực/u.test(text) || raw.includes('BAI_BO')) return 'BAI_BO';
-    if (/thay\s*thế/u.test(text) || raw.includes('THAY_THE')) return 'THAY_THE';
-    if (/sửa\s*đổi/u.test(text) || raw.includes('SUA_DOI')) return 'SUA_DOI';
-    if (/bổ\s*sung/u.test(text) || raw.includes('BO_SUNG')) return 'BO_SUNG';
+    if (/bãi\s*bỏ|hết\s*hiệu\s*lực/u.test(text)) return 'BAI_BO';
+    if (/thay\s*thế/u.test(text)) return 'THAY_THE';
+    if (/sửa\s*đổi/u.test(text)) return 'SUA_DOI';
+    if (/bổ\s*sung/u.test(text)) return 'BO_SUNG';
+    if (raw.includes('SUA_DOI')) return 'SUA_DOI';
+    if (raw.includes('BO_SUNG')) return 'BO_SUNG';
+    if (raw.includes('THAY_THE')) return 'THAY_THE';
+    if (raw.includes('BAI_BO')) return 'BAI_BO';
     return 'KHONG_PHAT';
   }
 

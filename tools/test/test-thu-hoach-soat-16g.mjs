@@ -27,6 +27,8 @@ check(
   chuanHoaLoaiTacDong16g('TAC_DONG|KHONG_PHAT|KHONG_HOP_LE', { co_tui_tien: true, khung_tien_vnd: [1000000] }, 'tac_dong') === 'TAC_DONG'
     && chuanHoaLoaiTacDong16g('TAC_DONG|KHONG_PHAT|KHONG_HOP_LE', { co_tui_tien: false, co_danh_du: false }, 'tac_dong') === 'KHONG_PHAT'
     && chuanHoaLoaiTacDong16g('SUA_DOI|BO_SUNG', {}, 'sua_doi', 'Điều 5 bãi bỏ thông tư cũ') === 'BAI_BO'
+    && chuanHoaLoaiTacDong16g('SUA_DOI|BO_SUNG|BAI_BO|THAY_THE|KHONG_PHAT|KHONG_HOP_LE', {}, 'sua_doi', 'Sửa đổi, bổ sung Điều 5 Thông tư số 38/2015') === 'SUA_DOI'
+    && chuanHoaLoaiTacDong16g('SUA_DOI|BO_SUNG|BAI_BO|THAY_THE|KHONG_PHAT|KHONG_HOP_LE', {}, 'sua_doi', 'Thay thế mẫu C/O kèm theo Thông tư cũ') === 'THAY_THE'
     && chuanHoaChuThe16g('DOANH_NGHIEP|CA_NHAN|HO_KINH_DOANH|CO_QUAN_HAI_QUAN|KHONG_XAC_DINH', 'Phạt tiền đối với tổ chức không nộp hồ sơ') === 'DOANH_NGHIEP'
     && chuanHoaChuThe16g('DOANH_NGHIEP|CA_NHAN', 'Phạt tiền đối với cá nhân xuất cảnh') === 'CA_NHAN',
 );

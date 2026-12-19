@@ -286,8 +286,14 @@ export function quetQuyTacHeSoChuTheVanBan(slug, dieuKhoanList = []) {
   return truncatedCandidate;
 }
 
-function rutKhungTienRawTuDoan(txt) {
+function laKhoanThamQuyenXuPhat(lower, dieuLaThamQuyen = null, dieu = null) {
+  if (dieuLaThamQuyen && dieu != null && dieuLaThamQuyen.has(String(dieu))) return true;
+  return /(?:th[aẩ]m|tham|thim)\s*quy[eề]n|c[oó]\s+quy[eề]n\s*(?::|\bph[aạ]t\b)|m[uứ]c\s+ph[aạ]t\s+ti[eề]n\s+t[oố]i\s+đa|kh[oô]ng\s+l[aậ]p\s+bi[eê]n\s+b[aả]n/u.test(lower);
+}
+
+function rutKhungTienRawTuDoan(txt, { laThamQuyen = false } = {}) {
   const s = String(txt || '');
+  const lower = s.toLowerCase();
   const parseVnd = (tok) => Number(String(tok || '').replace(/[\s.]/g, ''));
   const ranges = [...s.matchAll(/ph[aạ]t\s+ti[eề]n[^.;\n]{0,40}?t[uừ]\s+(\d{1,3}(?:\s*\.\s*\d{3})+)\s*đồng\s+đến\s+(\d{1,3}(?:\s*\.\s*\d{3})+)\s*đồng/giu)];
   if (ranges.length > 0) {
@@ -298,12 +304,16 @@ function rutKhungTienRawTuDoan(txt) {
       max_raw: Math.max(...maxs),
     };
   }
-  const capped = [...s.matchAll(/ph[aạ]t\s+ti[eề]n[^.;\n]{0,30}(?:đến|tới|tối\s+đa)\s+(\d{1,3}(?:\s*\.\s*\d{3})+)\s*đồng/giu)]
-    .map((m) => parseVnd(m[1]))
-    .filter(Number.isFinite);
   const vndMatches = [...s.matchAll(/(?<![\d.])(\d{1,3}(?:\s*\.\s*\d{3})+)\s*đồng/giu)].map((m) => parseVnd(m[1]));
-  if (capped.length > 0 && vndMatches.length === capped.length) {
-    return { min_raw: 0, max_raw: Math.max(...capped) };
+  // Chỉ gán min_raw=0 cho "phạt tiền đến X đồng" khi trong cùng câu gắn với hành vi vi phạm, tuyệt đối không áp cho điều thẩm quyền hay câu rẽ Điều khác.
+  if (!laThamQuyen) {
+    const capped = [...s.matchAll(/ph[aạ]t\s+ti[eề]n[^.;\n]{0,30}(?:đến|tới|tối\s+đa)\s+(\d{1,3}(?:\s*\.\s*\d{3})+)\s*đồng([^.;\n]{0,80})/giu)]
+      .filter((m) => /đ[oố]i\s+v[oớ]i\s+(?:m[oộ]t\s+trong\s+c[aá]c\s+|c[aá]c\s+)?h[aà]nh\s+vi/iu.test(`${m[2]}`))
+      .map((m) => parseVnd(m[1]))
+      .filter(Number.isFinite);
+    if (capped.length > 0 && vndMatches.length === capped.length) {
+      return { min_raw: 0, max_raw: Math.max(...capped) };
+    }
   }
   if (vndMatches.length >= 2) {
     return { min_raw: Math.min(...vndMatches), max_raw: Math.max(...vndMatches) };
@@ -466,7 +476,7 @@ export function kiemChungTrichXuatTacDong(candidate, unitRow, rule = null) {
   };
 }
 
-function rutHeQuaVaDieuKienTuKhoan(dk, doc, soHieu, docRule = null) {
+function rutHeQuaVaDieuKienTuKhoan(dk, doc, soHieu, docRule = null, dieuLaThamQuyen = null) {
   const txt = String(dk?.noi_dung || '').normalize('NFC');
   const lower = txt.toLowerCase();
   const slug = doc?._slug || doc?.slug || '';
@@ -476,8 +486,9 @@ function rutHeQuaVaDieuKienTuKhoan(dk, doc, soHieu, docRule = null) {
   const danhDuMa = [];
 
   const laDieuKhaiBaoChung = /^điều\s+[1234]\.\s*(?:phạm vi điều chỉnh|đối tượng áp dụng|giải thích từ ngữ)/u.test(lower);
-  const laDieuThamQuyen = /thẩm quyền xử phạt/u.test(lower);
-  const hasDenCeiling = !laDieuThamQuyen && /ph[aạ]t\s+ti[eề]n[^.;\n]{0,30}(?:đến|tới)\s+\d{1,3}(?:\s*\.\s*\d{3})+\s*đồng/u.test(lower);
+  const laDieuThamQuyen = laKhoanThamQuyenXuPhat(lower, dieuLaThamQuyen, dk?.dieu);
+  const hasDenCeiling = !laDieuThamQuyen
+    && /ph[aạ]t\s+ti[eề]n[^.;\n]{0,30}(?:đến|tới)\s+\d{1,3}(?:\s*\.\s*\d{3})+\s*đồng[^.;\n]{0,80}đ[oố]i\s+v[oớ]i\s+(?:m[oộ]t\s+trong\s+c[aá]c\s+|c[aá]c\s+)?h[aà]nh\s+vi/u.test(lower);
   const hasQuantitativeFine = hasDenCeiling || /(ph[aạ]t\s+ti[eề]n\s+t[uừ]|ph[aạ]t(?:\s+ti[eề]n)?\s+bằng\s+(?:0?[1-9])\s+lần|ph[aạ]t\s+\d+(?:,\d+)?\s*%|ph[aạ]t\s+(?:0?[1-9])\s*lần|bằng\s+0?[1-9]\s+lần\s+số\s+tiền\s+thuế)/u.test(lower);
   const isPhatTien = !laDieuKhaiBaoChung && (hasQuantitativeFine || (/mức phạt tiền/u.test(lower) && /(\d{1,3}(?:\.\d{3})+\s*đồng|\d+\s*%|\d+\s*lần)/u.test(lower)));
   const isTruyThu = /(truy thu|tiền chậm nộp|0,03%|ấn định thuế|nộp đủ số tiền thuế thiếu|nộp đủ số tiền thuế trốn)/u.test(lower);
@@ -554,7 +565,7 @@ function rutHeQuaVaDieuKienTuKhoan(dk, doc, soHieu, docRule = null) {
   const pctMatches = [...txt.matchAll(/(?<![\d.,])(\d{1,3}(?:,\d+)?)\s*%/gu)].map((m) => Number(m[1].replace(',', '.')));
   const vndMatches = [...txt.matchAll(/(?<![\d.])(\d{1,3}(?:\s*\.\s*\d{3})+)\s*đồng/giu)].map((m) => Number(m[1].replace(/[\s.]/g, '')));
   const lanMatches = [...txt.matchAll(/(?<![\d.,])(\d{1,2})\s*lần/giu)].map((m) => Number(m[1]));
-  const rawRange = rutKhungTienRawTuDoan(txt);
+  const rawRange = rutKhungTienRawTuDoan(txt, { laThamQuyen: laDieuThamQuyen });
 
   const tuiTienObj = {
     ma: tuiTienMa,
@@ -736,6 +747,13 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
         const status = vb.tinh_trang || doc?.tinh_trang || 'CON_HIEU_LUC';
 
         const docRule = quetQuyTacHeSoChuTheVanBan(slug, vb.dieu_khoan || []);
+        const dieuLaThamQuyen = new Set();
+        for (const itemDk of vb.dieu_khoan || []) {
+          const itemLower = String(itemDk?.noi_dung || '').normalize('NFC').toLowerCase();
+          if (/(?:th[aẩ]m|tham|thim)\s*quy[eề]n/u.test(itemLower)) {
+            dieuLaThamQuyen.add(String(itemDk.dieu ?? ''));
+          }
+        }
         if (docRule) {
           insMultRule.run(
             slug,
@@ -773,7 +791,7 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
             dk.sha256_pdf || null,
           );
 
-          const parsedNorm = rutHeQuaVaDieuKienTuKhoan(dk, { ...(doc || vb), _slug: slug }, vb.so_hieu, docRule);
+          const parsedNorm = rutHeQuaVaDieuKienTuKhoan(dk, { ...(doc || vb), _slug: slug }, vb.so_hieu, docRule, dieuLaThamQuyen);
           if (parsedNorm) {
             const normId = `norm:${slug}:d${dk.dieu}${dk.khoan != null ? `:k${dk.khoan}` : ''}`;
             insNorm.run(
