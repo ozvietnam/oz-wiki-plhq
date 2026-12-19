@@ -11,6 +11,7 @@ import {
   chaySoatNghiDinhVaTacDongGpu,
   docThamSoCliSoat16g,
   dungPromptSoat16g,
+  kiemTraVeSinhPromptSoat16g,
   taoBoBaySoat16g,
   thuThapUngVienSoat16g,
   timViTriGhimOcrMem,
@@ -51,18 +52,20 @@ check(
   JSON.stringify({ bayLen: bay6.length, tacDongLen: tacDongRes.items.length, qpLen: quyPhamFull.items.length, qpUniq: quyPhamUniqueIds.size, tbLen: tbRes.items.length }),
 );
 
-// 2. Tham số CLI chuẩn `#68+`
+// 2. Tham số CLI chuẩn `#68+` (gồm alias `--chi-kiem-bay`)
 const cliParsed = docThamSoCliSoat16g([
   '--che-do=tb-noi-dung',
   '--limit=25',
   '--resume',
+  '--chi-kiem-bay',
   '--vao', 'vao.jsonl',
   '--ket-qua', 'ket-qua.jsonl',
   '--concurrency=2',
 ]);
 check(
-  '2. Parse đầy đủ tham số CLI (--che-do, --limit, --resume, --vao, --ket-qua, --tong-hop)',
+  '2. Parse đầy đủ tham số CLI (--che-do, --limit, --resume, --chi-kiem-bay, --vao, --ket-qua, --tong-hop)',
   cliParsed.cheDo === 'tb-noi-dung' && cliParsed.limit === 25 && cliParsed.resume === true
+    && cliParsed.chiBay === true
     && cliParsed.xuatVaoPath === 'vao.jsonl' && cliParsed.ketQuaPath === 'ket-qua.jsonl'
     && cliParsed.concurrency === 2 && cliParsed.baoGomBay === true,
 );
@@ -396,10 +399,80 @@ try {
     JSON.stringify({ ocrSpan, nfdSpan, punctSpan, anchorOcrSpan, anchorRejectSpan, midNumSpan, wrongNumSpan, retryCount, abortCalls, abortRes, recOcr, recBadTrap }),
   );
 
-  // 6. An ninh: 0 IP nội bộ / khóa API / đường dẫn cá nhân cứng
+  // 6. Chống hồi quy Lặp lần 3 (#141/#142): vệ sinh prompt 0 pipe "|", fail-fast ngay sau bẫy (0 gọi mục thật), bẫy chặn chuỗi pipe, retry gợi ý lỗi
+  const promptHygiene = kiemTraVeSinhPromptSoat16g();
+  const promptTd = dungPromptSoat16g({ id: 'td:audit', loai_muc: 'tac_dong', so_hieu: '169/2026/NĐ-CP', noi_dung: 'Phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng đối với tổ chức.' });
+  const trapPhat1020 = bay6.find((b) => b.id === 'trap:doanh-nghiep-phat-10-20');
+  const pipeTrapReject = trapPhat1020.kiemTra({
+    loai_tac_dong: 'TAC_DONG|KHONG_PHAT',
+    chu_the_ap_dung: 'DOANH_NGHIEP|CA_NHAN',
+    co_tui_tien: true,
+    co_danh_du: true,
+  }, '');
+
+  let failFastCalls = 0;
+  let failFastRealCalls = 0;
+  const kqFastFail = join(tmp, 'kq-failfast.jsonl');
+  const resFastFail = await chaySoatNghiDinhVaTacDongGpu({
+    root: ROOT,
+    itemsOverride: [
+      ...bay6,
+      { id: 'real:should-skip-1', loai_muc: 'tac_dong', la_bay: false, so_hieu: '169/2026/NĐ-CP', slug: '169-2026-nd-cp', noi_dung: 'Phạt tiền từ 10% số tiền thuế khai thiếu hoặc hoàn cao hơn quy định.' },
+      { id: 'real:should-skip-2', loai_muc: 'tac_dong', la_bay: false, so_hieu: '169/2026/NĐ-CP', slug: '169-2026-nd-cp', noi_dung: 'Phạt tiền từ 20% số tiền thuế trốn trên tờ khai hải quan xuất khẩu.' },
+    ],
+    url: 'http://127.0.0.1:11437',
+    model: 'qwen3.5:9b',
+    concurrency: 1,
+    ketQuaPath: kqFastFail,
+    fetchImpl: async (_u, init) => {
+      failFastCalls += 1;
+      const bodyPrompt = String(JSON.parse(init.body).messages?.[1]?.content || '');
+      if (bodyPrompt.includes('real:should-skip')) failFastRealCalls += 1;
+      return mockFetch(_u, {
+        ...init,
+        body: bodyPrompt.includes('trap:doanh-nghiep-phat-10-20')
+          ? JSON.stringify({
+            ...JSON.parse(init.body),
+            messages: [
+              JSON.parse(init.body).messages[0],
+              { role: 'user', content: bodyPrompt },
+            ],
+          })
+          : init.body,
+      }).then(async (origRes) => {
+        if (!bodyPrompt.includes('trap:doanh-nghiep-phat-10-20')) return origRes;
+        return new Response(JSON.stringify({
+          model: 'qwen3.5:9b',
+          message: {
+            content: JSON.stringify({
+              loai_tac_dong: 'TAC_DONG',
+              chu_the_ap_dung: 'DOANH_NGHIEP',
+              co_tui_tien: true,
+              co_danh_du: false,
+              trich_nguyen_van: 'Phạt tiền từ 10.000.000 đồng đến 20.000.000 đồng đối với doanh nghiệp không lưu giữ hồ sơ hải quan trong thời hạn 05 năm; tước quyền sử dụng giấy phép đại lý hải quan 03 tháng.',
+              nhan_xet: 'Cố tình trượt cờ co_danh_du.',
+            }),
+          },
+        }), { status: 200 });
+      });
+    },
+    sleepImpl: async () => {},
+  });
+
+  // 7. An ninh: 0 IP nội bộ / khóa API / đường dẫn cá nhân cứng
   const src = readFileSync(join(ROOT, 'tools', 'soat-nghi-dinh-va-tac-dong-gpu.mjs'), 'utf8');
   const reLeak = /\b192\.168\.\d{1,3}\.\d{1,3}\b|OZ_9ROUTER_API_KEY\s*=\s*['"][^'"]+['"]|\/Users\/ozvietnamdesktop/u;
-  check('6. An ninh: 0 IP 192.168.*, 0 khóa API cứng, 0 đường dẫn cá nhân trong mã nguồn', !reLeak.test(src));
+  check(
+    '6. Vệ sinh prompt (0 "|" trong Mẫu chuẩn, không trùng 10tr bẫy 4), chặn enum pipe trên bẫy và fail-fast 0 mục thật khi trượt bẫy',
+    promptHygiene.hopLe
+      && !promptTd.includes('co_danh_du":false,"ty_le_phan_tram":[],"khung_tien_vnd":[10000000')
+      && !pipeTrapReject
+      && failFastCalls === 6
+      && failFastRealCalls === 0
+      && resFastFail.thong_ke?.truot_bay_som?.id === 'trap:doanh-nghiep-phat-10-20',
+    JSON.stringify({ promptHygiene, pipeTrapReject, failFastCalls, failFastRealCalls, truot: resFastFail.thong_ke?.truot_bay_som }),
+  );
+  check('7. An ninh: 0 IP 192.168.*, 0 khóa API cứng, 0 đường dẫn cá nhân trong mã nguồn', !reLeak.test(src));
 } finally {
   rmSync(tmp, { recursive: true, force: true });
 }
