@@ -7,6 +7,7 @@ updated: 2026-12-19
 key_sources:
   - 17-2023-tt-bnnptnt
   - 26-2025-tt-bnnmt
+  - 65-2026-tt-bnnmt
   - 102-2020-nd-cp
 related_concepts:
   - cites-vn
