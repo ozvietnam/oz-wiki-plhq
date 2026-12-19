@@ -1,6 +1,6 @@
 {
   "ngay": "2026-12-19",
-  "tong": 3125,
+  "tong": 3128,
   "diem": [
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
@@ -27,6 +27,15 @@
       "muc_tieu": "04/2023/TT-BNNPTNT",
       "viec": "Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.",
       "luong": "do-tham",
+      "trongSo": 0
+    },
+    {
+      "ma": "HUONG_DAN_MO_COI",
+      "muc": "Cao",
+      "tieuDe": "05/2019/TT-BKHCN hướng dẫn văn bản đã hết hiệu lực (43/2017/NĐ-CP)",
+      "muc_tieu": "05/2019/TT-BKHCN",
+      "viec": "Kiểm tra văn bản này còn được áp dụng không (thường hết hiệu lực theo văn bản gốc), hoặc đã có văn bản hướng dẫn mới.",
+      "luong": "hieu-luc",
       "trongSo": 0
     },
     {
@@ -12792,6 +12801,15 @@
       "trongSo": 0
     },
     {
+      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
+      "muc": "Vừa",
+      "tieuDe": "32/2026/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/32-2026-nd-cp.md",
+      "muc_tieu": "32/2026/NĐ-CP",
+      "viec": "Đã có toàn văn (raw/ocr/32-2026-nd-cp.ocr.txt,raw/download/datafiles.chinhphu.vn/32-2026-nd-cp.pdf) nhưng chưa có wiki/sources/32-2026-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
+      "luong": "doc-hieu",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "3207/TB-TCHQ/2018: TB-TCHQ chưa có nguồn chính thống",
@@ -17181,6 +17199,15 @@
       "muc_tieu": "458/TB-TCHQ/2019",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
+      "muc": "Vừa",
+      "tieuDe": "46/2022/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/46-2022-nd-cp.md",
+      "muc_tieu": "46/2022/NĐ-CP",
+      "viec": "Đã có toàn văn (raw/ocr/46-2022-nd-cp.ocr.txt,raw/download/datafiles.chinhphu.vn/46-2022-nd-cp.pdf) nhưng chưa có wiki/sources/46-2022-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
+      "luong": "doc-hieu",
       "trongSo": 0
     },
     {

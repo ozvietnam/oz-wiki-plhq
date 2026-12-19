@@ -364,6 +364,9 @@ flowchart LR
   n_60_2023_N__CP["60/2023/NĐ-CP<br/>còn hiệu lực"]
   n_129_2024_N__CP["129/2024/NĐ-CP<br/>còn hiệu lực"]
   n_91_2016_N__CP["91/2016/NĐ-CP<br/>còn hiệu lực"]
+  n_13_2020_N__CP["13/2020/NĐ-CP<br/>hết hiệu lực một phần"]
+  n_39_2017_N__CP["39/2017/NĐ-CP<br/>hết hiệu lực"]
+  n_20_2017_TT_BNNPTNT["20/2017/TT-BNNPTNT<br/>hết hiệu lực"]
   n_138_2026_VBHN_TT_BCT["138/2026/VBHN-TT-BCT<br/>còn hiệu lực"]
   n_09_2026_TT_BCT["09/2026/TT-BCT<br/>còn hiệu lực"]
   n_74_2026_TT_BCT["74/2026/TT-BCT<br/>còn hiệu lực"]
@@ -387,6 +390,7 @@ flowchart LR
   n_72_2020_QH14["72/2020/QH14<br/>hết hiệu lực một phần"]
   n_41_2013_QH13["41/2013/QH13<br/>hết hiệu lực một phần"]
   n_79_2015_QH13["79/2015/QH13<br/>còn hiệu lực"]
+  n_32_2018_QH14["32/2018/QH14<br/>hết hiệu lực một phần"]
   n_15_2018_TT_BTTTT["15/2018/TT-BTTTT<br/>hết hiệu lực"]
   n_30_2011_TT_BTTTT["30/2011/TT-BTTTT<br/>hết hiệu lực"]
   n_15_2024_TT_BYT["15/2024/TT-BYT<br/>còn hiệu lực"]
@@ -395,6 +399,7 @@ flowchart LR
   n_1536_Q__BYT["1536/QĐ-BYT<br/>còn hiệu lực"]
   n_7866_Q__BYT["7866/QĐ-BYT<br/>hết hiệu lực một phần"]
   n_15_2018_N__CP["15/2018/NĐ-CP<br/>còn hiệu lực"]
+  n_43_2014_TT_BYT["43/2014/TT-BYT<br/>hết hiệu lực một phần"]
   n_16_2024_TT_BYT["16/2024/TT-BYT<br/>còn hiệu lực"]
   n_09_2018_TT_BYT["09/2018/TT-BYT<br/>hết hiệu lực"]
   n_16_2026_TT_BNV["16/2026/TT-BNV<br/>còn hiệu lực"]
@@ -423,6 +428,7 @@ flowchart LR
   n_07_2022_TT_BYT["07/2022/TT-BYT<br/>còn hiệu lực"]
   n_44_2026_TT_BYT["44/2026/TT-BYT<br/>còn hiệu lực"]
   n_19_VBHN_BNNPTNT_2024["19/VBHN-BNNPTNT/2024<br/>hết hiệu lực một phần"]
+  n_50_2014_TT_BNNPTNT["50/2014/TT-BNNPTNT<br/>hết hiệu lực"]
   n_20_2026_VBHN_TT_BYT["20/2026/VBHN-TT-BYT<br/>còn hiệu lực"]
   n_28_2025_TT_BYT["28/2025/TT-BYT<br/>còn hiệu lực"]
   n_45_2026_TT_BYT["45/2026/TT-BYT<br/>chưa có hiệu lực"]
@@ -436,7 +442,6 @@ flowchart LR
   n_24_2026_TT_BYT["24/2026/TT-BYT<br/>còn hiệu lực"]
   n_05_2022_TT_BYT["05/2022/TT-BYT<br/>còn hiệu lực"]
   n_59_2025_TT_BYT["59/2025/TT-BYT<br/>hết hiệu lực"]
-  n_20_2017_TT_BNNPTNT["20/2017/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_26_2026_N__CP["26/2026/NĐ-CP<br/>còn hiệu lực"]
   n_82_2022_N__CP["82/2022/NĐ-CP<br/>hết hiệu lực"]
   n_33_2024_N__CP["33/2024/NĐ-CP<br/>hết hiệu lực một phần"]
@@ -453,6 +458,7 @@ flowchart LR
   n_28_2026_TT_BCT["28/2026/TT-BCT<br/>còn hiệu lực"]
   n_29_2025_TT_BKHCN["29/2025/TT-BKHCN<br/>hết hiệu lực"]
   n_02_2024_TT_BTTTT["02/2024/TT-BTTTT<br/>hết hiệu lực"]
+  n_32_2026_N__CP["32/2026/NĐ-CP<br/>còn hiệu lực"]
   n_32_2026_TT_BYT["32/2026/TT-BYT<br/>còn hiệu lực"]
   n_12_2025_TT_BYT["12/2025/TT-BYT<br/>hết hiệu lực"]
   n_33_2026_TT_BCT["33/2026/TT-BCT<br/>còn hiệu lực"]
@@ -469,11 +475,13 @@ flowchart LR
   n_154_2018_N__CP["154/2018/NĐ-CP<br/>hết hiệu lực một phần"]
   n_13_2022_N__CP["13/2022/NĐ-CP<br/>hết hiệu lực"]
   n_21_2017_TT_BCT["21/2017/TT-BCT<br/>còn hiệu lực"]
+  n_08_2010_N__CP["08/2010/NĐ-CP<br/>hết hiệu lực"]
   n_396_2026_N__CP["396/2026/NĐ-CP<br/>còn hiệu lực"]
   n_41_2016_TT_BTTTT["41/2016/TT-BTTTT<br/>hết hiệu lực"]
   n_10_2024_TT_BXD["10/2024/TT-BXD<br/>hết hiệu lực"]
   n_44_2024_QH15["44/2024/QH15<br/>còn hiệu lực"]
   n_44_2026_TT_BNNMT["44/2026/TT-BNNMT<br/>còn hiệu lực"]
+  n_46_2022_N__CP["46/2022/NĐ-CP<br/>còn hiệu lực"]
   n_4814_Q__BCA["4814/QĐ-BCA<br/>còn hiệu lực"]
   n_8378_Q__BCA["8378/QĐ-BCA<br/>hết hiệu lực"]
   n_49_2026_TT_BXD["49/2026/TT-BXD<br/>còn hiệu lực"]
@@ -596,6 +604,8 @@ flowchart LR
   n_127_2026_VBHN_N__BXD -->|hợp nhất Nghị định gốc về kiểm tra, chứng nhận CLATKT và BVMT ô tô nhập khẩu và linh kiện nhập khẩu theo các điều ước quốc tế (HL 01-10-2023) từ 2026-10-02| n_60_2023_N__CP
   n_129_2024_N__CP -->|sửa đổi từ 2024-11-30| n_91_2016_N__CP
   n_129_2024_N__CP -->|sửa đổi từ 2024-11-30| n_155_2018_N__CP
+  n_13_2020_N__CP -->|thay thế từ 2020-03-05| n_39_2017_N__CP
+  n_13_2020_N__CP -->|bãi bỏ từ 2020-03-05| n_20_2017_TT_BNNPTNT
   n_138_2026_VBHN_TT_BCT -->|hợp nhất| n_09_2026_TT_BCT
   n_138_2026_VBHN_TT_BCT -->|hợp nhất| n_74_2026_TT_BCT
   n_138_2026_VBHN_TT_BXD -->|hợp nhất| n_04_2023_TT_BXD
@@ -614,6 +624,8 @@ flowchart LR
   n_146_2025_QH15 -->|sửa đổi| n_72_2020_QH14
   n_146_2025_QH15 -->|sửa đổi| n_41_2013_QH13
   n_146_2025_QH15 -->|sửa đổi| n_79_2015_QH13
+  n_146_2025_QH15 -->|sửa đổi từ 2026-01-01| n_32_2018_QH14
+  n_146_2025_QH15 -->|bãi bỏ khoản 4 Điều 15, Điều 16, Điều 34, Điều 35 và một số điểm, khoản theo khoản 18 Điều 3 từ 2026-01-01| n_32_2018_QH14
   n_15_2018_TT_BTTTT -->|sửa đổi từ 2019-01-01| n_30_2011_TT_BTTTT
   n_15_2021_TT_BNNPTNT -->|sửa đổi từ 2022-01-21| n_05_2015_TT_BNNPTNT
   n_15_2021_TT_BNNPTNT -->|sửa đổi từ 2022-01-21| n_33_2014_TT_BNNPTNT
@@ -623,6 +635,7 @@ flowchart LR
   n_1536_Q__BYT -->|sửa đổi từ 2026-05-28| n_7866_Q__BYT
   n_155_2018_N__CP -->|sửa đổi| n_15_2018_N__CP
   n_155_2018_N__CP -->|sửa đổi| n_06_2011_TT_BYT
+  n_155_2018_N__CP -->|bãi bỏ khoản 1, 3 Điều 14; khoản 1 Điều 15 từ 2018-11-12| n_43_2014_TT_BYT
   n_16_2024_TT_BYT -->|bãi bỏ từ 2024-11-15| n_09_2018_TT_BYT
   n_16_2026_TT_BNV -->|thay thế từ 2026-07-28| n_01_2021_TT_BL_TBXH
   n_16_2026_TT_BNV -->|thay thế từ 2026-07-28| n_26_2018_TT_BL_TBXH
@@ -655,6 +668,7 @@ flowchart LR
   n_19_VBHN_BNNPTNT_2024 -->|hợp nhất| n_03_2024_TT_BNNPTNT
   n_19_VBHN_BNNPTNT -->|hợp nhất| n_26_2018_TT_BNNPTNT
   n_19_VBHN_BNNPTNT -->|hợp nhất| n_01_2022_TT_BNNPTNT
+  n_20_2017_TT_BNNPTNT -->|thay thế từ 2017-12-25| n_50_2014_TT_BNNPTNT
   n_20_2026_VBHN_TT_BYT -->|hợp nhất| n_28_2025_TT_BYT
   n_20_2026_VBHN_TT_BYT -->|hợp nhất| n_45_2026_TT_BYT
   n_22_2018_TT_BTTTT -->|thay thế Toàn bộ Thông tư số 16/2015/TT-BTTTT ngày 17/6/2015 quy định chi tiết thi hành Nghị định số 187/2013/NĐ-CP về xuất khẩu, nhập khẩu hàng hóa trong lĩnh vực in, phát hành xuất bản phẩm (cùng Thông tư sửa đổi, bổ sung số 41/2016/TT-BTTTT ngày 26/12/2016) từ 2019-02-12| n_16_2015_TT_BTTTT
@@ -687,6 +701,8 @@ flowchart LR
   n_29_2020_TT_BYT -->|sửa đổi Sửa đổi, bổ sung khoản 4 Điều 4 (miễn CFS cho nước thành viên CPTPP và ASEAN, hợp pháp hóa lãnh sự/tra cứu điện tử CFS đối với mỹ phẩm nhập khẩu), Phụ lục số 01-MP và Điều 33 (hồ sơ, thủ tục cấp CFS đối với mỹ phẩm sản xuất trong nước để xuất khẩu theo Điều 11 Nghị định 69/2018/NĐ-CP) từ 2021-02-15| n_06_2011_TT_BYT
   n_29_2025_TT_BKHCN -->|thay thế từ 2025-12-31| n_02_2024_TT_BTTTT
   n_32_2022_TT_BNNPTNT -->|sửa đổi| n_48_2013_TT_BNNPTNT
+  n_32_2026_N__CP -->|sửa đổi từ 2026-01-21| n_13_2020_N__CP
+  n_32_2026_N__CP -->|bãi bỏ Điều 6–8, 15, 18a, 27; khoản 2–5 Điều 14; điểm c khoản 4 Điều 23; điểm d khoản 2 Điều 31; khoản 6, điểm a khoản 7 Điều 32a; khoản 3 Điều 32c và một số mẫu/phụ lục từ 2026-01-21| n_13_2020_N__CP
   n_32_2026_TT_BYT -->|thay thế toàn bộ Thông tư 12/2025/TT-BYT quy định việc đăng ký lưu hành thuốc, nguyên liệu làm thuốc từ 2026-10-01| n_12_2025_TT_BYT
   n_33_2024_N__CP -->|sửa đổi bổ sung trường hợp ngoại trừ đối với một số hóa chất thuộc Danh mục hóa chất hạn chế sản xuất, kinh doanh trong lĩnh vực công nghiệp tại Phụ lục II (STT 55 Asen và hợp chất của asen: ngoại trừ Arsenic trichloride mã HS 2812.10, CAS 7784-34-1; STT 79 Xyanua và hợp chất xyanua: ngoại trừ Cyanogen chloride mã HS 2853.10, CAS 506-77-4 và Hydrogen cyanide mã HS 2811.12, CAS 74-90-8) từ 2024-05-19| n_82_2022_N__CP
   n_33_2024_N__CP -->|bãi bỏ bãi bỏ một số hóa chất thuộc Danh mục hóa chất sản xuất, kinh doanh có điều kiện tại Phụ lục I (STT 263, 333, 489, 618, 720) và Danh mục hóa chất phải khai báo tại Phụ lục V (STT 137, 198, 242, 291, 374, 527, 677, 795, 922, 974, 987, 989, 990) được sửa đổi, bổ sung bởi NĐ 82/2022/NĐ-CP từ 2024-05-19| n_113_2017_N__CP
@@ -713,6 +729,7 @@ flowchart LR
   n_37_2026_N__CP -->|bãi bỏ từ 2026-01-23| n_43_2017_N__CP
   n_37_2026_N__CP -->|bãi bỏ từ 2026-01-23| n_111_2021_N__CP
   n_37_2026_TT_BCT -->|sửa đổi Ban hành Sửa đổi 01:2026 QCVN 01:2017/BCT về mức giới hạn Formaldehyt và Amin thơm trong sản phẩm dệt may từ 2026-07-01| n_21_2017_TT_BCT
+  n_39_2017_N__CP -->|thay thế từ 2017-05-20| n_08_2010_N__CP
   n_396_2026_N__CP -->|sửa đổi khoản 2 Điều 18, các khoản 6, 7, 8, 9 và bổ sung khoản 10 Điều 20, thay thế Mẫu số 01, 04A, 04G, 05, 06, 07A Phụ lục V từ 2026-12-12| n_06_2022_N__CP
   n_396_2026_N__CP -->|bãi bỏ khoản 3 Điều 20a; Mẫu số 11, Mẫu số 12 Phụ lục V từ 2026-12-12| n_06_2022_N__CP
   n_41_2016_TT_BTTTT -->|sửa đổi từ 2017-03-01| n_16_2015_TT_BTTTT
@@ -720,6 +737,8 @@ flowchart LR
   n_41_2026_TT_BXD -->|bãi bỏ mục 1.4.3 Phần 1, Phần 3, Phần 4, Phần 5 của QCVN 16:2023/BXD; thay thế tên sản phẩm, hàng hóa và mã HS tại Bảng 1 QCVN 16:2023/BXD từ 2026-07-01| n_04_2023_TT_BXD
   n_44_2024_QH15 -->|sửa đổi Điều 2 (giải thích từ ngữ), Điều 11 (chứng chỉ hành nghề), khoản 4, 5, 9, điểm a và c khoản 18, điểm d và đ khoản 32, khoản 33, 39, 43 Điều 1 từ 2025-07-01| n_105_2016_QH13
   n_44_2026_TT_BNNMT -->|sửa đổi từ 2026-10-09| n_27_2026_TT_BNNMT
+  n_46_2022_N__CP -->|sửa đổi từ 2022-07-13| n_13_2020_N__CP
+  n_46_2022_N__CP -->|bãi bỏ điểm c khoản 3 Điều 18, điểm c khoản 4 Điều 19, một số mẫu Phụ lục I và Phụ lục IX từ 2022-07-13| n_13_2020_N__CP
   n_46_2026_N__CP -->|thay thế| n_15_2018_N__CP
   n_4814_Q__BCA -->|bãi bỏ từ 2026-07-28| n_8378_Q__BCA
   n_49_2026_TT_BXD -->|bãi bỏ từ 2026-07-01| n_12_2022_TT_BGTVT
