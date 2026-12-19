@@ -6,7 +6,7 @@ loai: THONG_TU
 ten: Hướng dẫn thực hiện một số nội dung của Nghị định số 39/2017/NĐ-CP ngày 04 tháng 4 năm 2017 của Chính phủ về quản lý thức ăn chăn nuôi, thủy sản
 co_quan: BNNPTNT
 ngay_ban_hanh: '2017-11-10'
-tinh_trang: HET_HIEU_LUC_MOT_PHAN
+tinh_trang: HET_HIEU_LUC
 nhanh:
   - kiem-tra-chuyen-nganh/kiem-dich
 nguon:
@@ -18,7 +18,7 @@ nguon:
     truy_cap: '2026-11-22'
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'đối chiếu Công báo (id=25118) và cạnh ngược trong sổ: Thông tư 20/2017/TT-BNNPTNT ban hành 10-11-2017 hướng dẫn thực hiện một số nội dung của Nghị định 39/2017/NĐ-CP về quản lý thức ăn chăn nuôi, thủy sản; đã được sửa đổi, bổ sung một số điều từ ngày 01-01-2019 bởi Thông tư 34/2018/TT-BNNPTNT; đối chiếu không có cạnh thay thế hoặc bãi bỏ toàn bộ trong sổ'
+  pham_vi: 'đối chiếu Công báo (id=25118) và toàn văn NĐ 13/2020/NĐ-CP: Thông tư 20/2017/TT-BNNPTNT ban hành 10-11-2017, hiệu lực từ 25-12-2017 (khoản 1 Điều 12), thay thế TT 50/2014/TT-BNNPTNT cùng TT 66/2011, 81/2011, 29/2015 (khoản 2 Điều 12); đã được sửa đổi bởi TT 34/2018/TT-BNNPTNT (01-01-2019); hết hiệu lực toàn bộ từ 05-03-2020 theo điểm l khoản 3 Điều 33 Nghị định 13/2020/NĐ-CP'
   hieu_luc_da_doi_chieu: true
   ngay: '2026-11-14'
   boi: tho-bo-ba-01@ozvietnam
@@ -63,5 +63,14 @@ xac_minh:
       noi_dung: Điều 12. Điều khoản thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 25 tháng 12 năm 2017. 2. Thông tư này thay thế Thông tư số 66/2011/TT-BNNPTNT ngày 10/10/2011 của Bộ Nông nghiệp và Phát triển nông thôn quy định chi tiết một số điều Nghị định số 08/2010/NĐ-CP ngày 05/02/2010 của Chính phủ về quản lý thức ăn chăn nuôi, Thông tư số 81/2011/TT-BNNPTNT ngày 01/12/2011, Thông tư số 50/2014/ TT-BNNPTNT ngày 24/12/2014, Thông tư số
       trang_pdf: 8
       sha256_pdf: c923cafb44781588004d2b95f5e899918cb4e98c0d7c067b7465e36a8ca43239
-ghi_chu: Nạp tối thiểu làm đích sửa đổi cho TT 34/2018 (#237 — giải nợ mâu thuẫn nguồn).
+ghi_chu: Đã hết hiệu lực toàn bộ từ 05/03/2020 do bị bãi bỏ tại điểm l khoản 3 Điều 33 Nghị định 13/2020/NĐ-CP.
 toan_van: raw/download/congbaocdn.chinhphu.vn/20-2017-tt-bnnptnt.pdf
+hieu_luc_tu: '2017-12-25'
+het_hieu_luc_tu: '2020-03-05'
+quan_he:
+  huong_dan:
+    - 39/2017/NĐ-CP
+  thay_the:
+    - so_hieu: 50/2014/TT-BNNPTNT
+      tu_ngay: '2017-12-25'
+      can_cu: Điều 12 khoản 2 TT 20/2017/TT-BNNPTNT

@@ -1,0 +1,71 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 32/2026/NĐ-CP
+loai: NGHI_DINH
+ten: Sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực chăn nuôi và thú y
+co_quan: CP
+ngay_ban_hanh: '2026-01-21'
+hieu_luc_tu: '2026-01-21'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bnnmt
+  - kiem-tra-chuyen-nganh/kiem-dich
+quan_he:
+  sua_doi:
+    - so_hieu: 13/2020/NĐ-CP
+      tu_ngay: '2026-01-21'
+      can_cu: Chương I (Điều 1–16) NĐ 32/2026/NĐ-CP
+  bai_bo:
+    - so_hieu: 13/2020/NĐ-CP
+      pham_vi: Điều 6–8, 15, 18a, 27; khoản 2–5 Điều 14; điểm c khoản 4 Điều 23; điểm d khoản 2 Điều 31; khoản 6, điểm a khoản 7 Điều 32a; khoản 3 Điều 32c và một số mẫu/phụ lục
+      tu_ngay: '2026-01-21'
+      can_cu: Điều 17 NĐ 32/2026/NĐ-CP
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=216731
+    truy_cap: '2026-12-19'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/32-1.signed.pdf
+    truy_cap: '2026-12-19'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/32-2.pdf
+    truy_cap: '2026-12-19'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/32-3.pdf
+    truy_cap: '2026-12-19'
+toan_van:
+  - raw/ocr/32-2026-nd-cp.ocr.txt
+  - raw/download/datafiles.chinhphu.vn/32-2026-nd-cp.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'đối chiếu bản ký số phần nội dung 32-1.signed.pdf trên vanban.chinhphu.vn (docid=216731, 27 trang, SHA-256 0391ffeb355dd93c3a90fdebc1257309fac5967c4f369fce9441ce6907231cd5; 02 tệp phụ lục mẫu biểu scan 32-2.pdf 52 trang và 32-3.pdf 48 trang dẫn kèm tại nguon) và bản OCR raw/ocr/32-2026-nd-cp.ocr.txt: ban hành 21-01-2026; khoản 1 Điều 34 quy định hiệu lực từ 21-01-2026; Chương I sửa đổi/bãi bỏ một phần NĐ 13/2020/NĐ-CP; Chương II và khoản 2–4 Điều 34 đồng thời sửa/bãi bỏ các phần của NĐ 35/2016/NĐ-CP, NĐ 66/2016/NĐ-CP, NĐ 131/2025/NĐ-CP và NĐ 136/2025/NĐ-CP (chưa có trong sổ); khoản 4 Điều 35 quy định chuyển tiếp kiểm tra thức ăn chăn nuôi nhập khẩu trên NSW đến hết 31-12-2026 trước khi chuyển Chủ tịch UBND cấp tỉnh từ 01-01-2027'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-19'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Sửa đỗi, bd sung điểm a khoản 1 Điều 5 “a) Bộ Nông nghiệp và Môi trường chủ trì, phối hợp Bộ Khoa học và Công nghệ và các bộ, ngành có liên quan tổ chức điều tra, khảo sát, thu thập, lưu giữ nguồn gen giống vật nuôi mới được phát hiện;”
+      trang_pdf: 1
+    - dieu: 2
+      noi_dung: 'Điều 2. Bỗ sung Điều 8a trước Điều 9 “Điều 8a. Công bố thông tin sản phẩm thức ăn hỗn hợp hoàn chỉnh, ` thức ăn đậm đặc 1. Hồ sơ '' công bố thông tin sản phẩm thức ăn hỗn hợp hoàn chỉnh, thức ăn đậm đặc bao gồm:'
+      trang_pdf: 1
+    - dieu: 3
+      noi_dung: 'Điều 3. Bỗ sung Điều 8b vào sau Điều 8a “Điều 8b. Công bố thông tin sản phẩm thức ăn bỗ sung 1. Sản phẩm thức ăn bổ ‘sung phải được Chủ tịch Ủy ban nhân dân cấp tỉnh thâm định để công bố trên Cổng thông tin điện tử của Bộ Nông nghiệp và Môi trường. Quy định này không áp dụng đối với nguyên liệu đơn. 2. Hồ sơ đề nghị công bồ thông tin sản pham thức ăn bé sung sản xuất trong nước bao gôm:'
+      trang_pdf: 2
+    - dieu: 8
+      noi_dung: Điều 8. Sửa đổi, bỗ sung Điều 21 “Điều 21. Quần lý quy mô chăn nuôi 1. Chăn nuôi trang trại quy mô lớn được quản lý theo quy định tại Điều 23 và Điều 24 Nghị định này. 2. Chăn nuôi trang trại quy mô vừa, 'quy mô nhỏ phải đáp ứng các điều kiện quy định tại khoản 1 Điêu 55 và khoản 2 Điều 57 Luật Chăn nuôi.
+      trang_pdf: 9
+    - dieu: 13
+      noi_dung: 'Điều 13. Sửa đôi, bé sung một số khoản của Điều 32a “Điều 32a. Cấp, cấp lại, thu hồi Giấy chứng nhận đủ điều kiện sản xuất sản phẩm xử lý chất thái chăn nuôi 1. Sửa đổi, bỗ sung khoản 1 như sau: “1. Chủ tịch Ủy ban nhân dân cấp t tỉnh cấp, cấp lại, thu hồi Giấy chứng nhận đủ điều kiện sản xuất sản phẩm xử lý chất thải chăn nuôi trên địa ban.”. 2. Sửa déi, bổ sung khoản 3 như sau:'
+      trang_pdf: 11
+    - dieu: 17
+      noi_dung: Điều 17. Bãi bỏ một số nội dung sau Đãi bỏ Điều 6; Điều 7; Điều 8; khoản 2, khoản 3, khoản 4 và khoản 5 Điều 14; Điều 15; Điều 18a; điểm c khoản 4 Điều 23; Điều 27; điểm d khoản 2 Điều 31; khoản 6 và điểm a khoản 7 Điều 32a; khoản 3 Điều 32c; khoản 10 Mục I và nội dung “Nguyên liệu sử dụng trong thành phẩm phải có thời hạn sử dụng tối thiểu bằng thời hạn sử dụng của thành phẩm.
+      trang_pdf: 15
+    - dieu: 21
+      noi_dung: Điều 21. Sửa đôi, bé sung khoản 1 Điều 16 “1, Trình tự, thủ tục cấp lại Giấy. chứng nhận GMP trong trường hợp bị sai sót; thay đôi thông tin có liên quan đến tổ chức đăng ký
+      trang_pdf: 17
+    - dieu: 25
+      noi_dung: 'Điều 25. Sira déi, bố sung Điều 18 “Điều 18. Điều kiện nhập khẩu thuốc thú y Tổ chức, cá nhân nhập khẩu thuốc thú y thực hiện theo quy định tại Điều 94 của Luật Thú y, Điều 17 của Nghị định này và đáp ứng các điều kiện sau đây:'
+      trang_pdf: 20
+    - dieu: 30
+      noi_dung: 'Điều 30. Bồ sung Điều 21a vào sau Điều 21 “Điều 21a. Trình tự, thú tục cấp, cấp lại, gia hạn Chứng chỉ hành nghề thú y 1. Hồ sơ đăng ký cấp Chứng chỉ hành nghề thú y bao gồm: a) Đơn đăng ký theo Mẫu số 01.HNTY Phụ lục IB ban hành kèm theo Nghị định này;'
+      trang_pdf: 23
+    - dieu: 35
+      noi_dung: Điều 35. Điều khoán chuyển tiếp 1. Văn bản quy phạm pháp luật, văn bản hành chính của cơ quan nhà nước, người có thâm quyền ban hành trước ngày Nghị định này có hiệu lực thi hành thì tiếp tục có hiệu lực thi hành cho đến khi cơ quan nhà nước, người có thẩm quyện ban hành văn bản thay thế theo Nghị định này.
+      trang_pdf: 26
+ghi_chu: 'Phân quyền, phân cấp thủ tục nhập khẩu thức ăn chăn nuôi và thuốc thú y từ 21/01/2026 (lộ trình NSW/UBND cấp tỉnh tại Điều 35 khoản 4). Giải quyết thẻ [miss] #1223.'

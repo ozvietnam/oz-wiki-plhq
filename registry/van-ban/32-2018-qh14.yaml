@@ -1,0 +1,65 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 32/2018/QH14
+loai: LUAT
+ten: Luật Chăn nuôi
+co_quan: QH
+ngay_ban_hanh: '2018-11-19'
+hieu_luc_tu: '2020-01-01'
+tinh_trang: HET_HIEU_LUC_MOT_PHAN
+nhanh:
+  - kiem-tra-chuyen-nganh/bnnmt
+  - kiem-tra-chuyen-nganh/kiem-dich
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=206100
+    truy_cap: '2026-12-19'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/07/32.2018.qh14..pdf
+    truy_cap: '2026-12-19'
+toan_van: raw/download/datafiles.chinhphu.vn/32-2018-qh14.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'đối chiếu toàn văn PDF Công báo có lớp chữ tại vanban.chinhphu.vn (docid=206100, 45 trang, SHA-256 396c95f5adf74fef42433f39a5776c27dc45d6c5a24fd9d86910e54b76662631): thông qua ngày 19-11-2018; Điều 82 quy định hiệu lực từ 01-01-2020 và làm hết hiệu lực Pháp lệnh Giống vật nuôi 16/2004/PL-UBTVQH11 (chưa có trong sổ); đã được sửa đổi, bổ sung và bãi bỏ một số điều, khoản bởi Điều 3 Luật 146/2025/QH15 (hiệu lực từ 01-01-2026)'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-19'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh Luật này quy định về hoạt động chăn nuôi; quyền và nghĩa vụ của tổ chức, cá nhân trong hoạt động chăn nuôi; quản lý nhà nước về chăn nuôi.
+      trang_pdf: 1
+      sha256_pdf: 396c95f5adf74fef42433f39a5776c27dc45d6c5a24fd9d86910e54b76662631
+    - dieu: 2
+      noi_dung: 'Điều 2. Giải thích từ ngữ Trong Luật này, các từ ngữ dưới đây được hiểu như sau: 1. Chăn nuôi là ngành kinh tế - kỹ thuật bao gồm các hoạt động trong lĩnh vực giống vật nuôi, thức ăn chăn nuôi, điều kiện chăn nuôi, chế biến và thị trường sản phẩm chăn nuôi.'
+      trang_pdf: 1
+      sha256_pdf: 396c95f5adf74fef42433f39a5776c27dc45d6c5a24fd9d86910e54b76662631
+    - dieu: 3
+      noi_dung: Điều 3. Nguyên tắc hoạt động chăn nuôi 1. Phát triển chăn nuôi theo chuỗi giá trị, khai thác có hiệu quả tiềm năng, lợi thế các vùng đáp ứng nhu cầu trong nước và xuất khẩu. 2. Ứng dụng khoa học và công nghệ trong chăn nuôi nhằm nâng cao năng suất, chất lượng, hiệu quả, khả năng cạnh tranh của ngành chăn nuôi; bảo đảm an toàn thực phẩm, an toàn dịch bệnh, bảo vệ môi trường và ứng phó với biến đổi khí hậu.
+      trang_pdf: 4
+      sha256_pdf: 396c95f5adf74fef42433f39a5776c27dc45d6c5a24fd9d86910e54b76662631
+    - dieu: 15
+      noi_dung: Điều 15. Trao đổi nguồn gen giống vật nuôi quý, hiếm 1. Tổ chức, cá nhân được trao đổi nguồn gen giống vật nuôi quý, hiếm để phục vụ nghiên cứu, chọn, tạo dòng, giống vật nuôi mới và sản xuất, kinh doanh theo quy định của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn.
+      trang_pdf: 9
+      sha256_pdf: 396c95f5adf74fef42433f39a5776c27dc45d6c5a24fd9d86910e54b76662631
+    - dieu: 26
+      noi_dung: Điều 26. Khảo nghiệm dòng, giống vật nuôi 1. Khảo nghiệm dòng, giống vật nuôi là việc chăn nuôi và theo dõi một dòng, giống vật nuôi cụ thể trong điều kiện và thời gian nhất định để xác định tính khác biệt, tính ổn định, tính đồng nhất về năng suất, chất lượng, khả năng kháng bệnh và đánh giá tác hại của dòng, giống đó.
+      trang_pdf: 16
+      sha256_pdf: 396c95f5adf74fef42433f39a5776c27dc45d6c5a24fd9d86910e54b76662631
+    - dieu: 37
+      noi_dung: Điều 37. Khảo nghiệm thức ăn chăn nuôi 1. Khảo nghiệm thức ăn chăn nuôi là việc đánh giá chất lượng, an toàn của thức ăn chăn nuôi đối với vật nuôi và môi trường thông qua việc nuôi dưỡng thử nghiệm trên vật nuôi theo từng giai đoạn sinh trưởng hoặc chu kỳ sản xuất.
+      trang_pdf: 23
+      sha256_pdf: 396c95f5adf74fef42433f39a5776c27dc45d6c5a24fd9d86910e54b76662631
+    - dieu: 49
+      noi_dung: 'Điều 49. Quyền và nghĩa vụ của cơ sở mua bán, xuất khẩu, nhập khẩu thức ăn chăn nuôi 1. Cơ sở mua bán, xuất khẩu, nhập khẩu thức ăn chăn nuôi có quyền sau đây: a) Được hưởng chính sách của Nhà nước có liên quan đến hoạt động kinh doanh thức ăn chăn nuôi; b) Được mua bán, xuất khẩu, nhập khẩu sản phẩm thức ăn chăn nuôi theo quy định của Luật này và quy định khác của pháp luật có liên quan;'
+      trang_pdf: 31
+      sha256_pdf: 396c95f5adf74fef42433f39a5776c27dc45d6c5a24fd9d86910e54b76662631
+    - dieu: 60
+      noi_dung: 'Điều 60. Xử lý chất thải trong chăn nuôi nông hộ Chủ chăn nuôi nông hộ phải thực hiện các yêu cầu sau đây: 1. Có biện pháp xử lý phân, nước thải, khí thải chăn nuôi bảo đảm vệ sinh môi trường và không gây ảnh hưởng đến người xung quanh;'
+      trang_pdf: 36
+      sha256_pdf: 396c95f5adf74fef42433f39a5776c27dc45d6c5a24fd9d86910e54b76662631
+    - dieu: 71
+      noi_dung: 'Điều 71. Đối xử nhân đạo với vật nuôi trong giết mổ Cơ sở giết mổ vật nuôi phải thực hiện các yêu cầu sau đây: 1. Có nơi lưu giữ vật nuôi bảo đảm vệ sinh; cung cấp nước uống phù hợp với vật nuôi trong thời gian chờ giết mổ. 2. Hạn chế gây sợ hãi, đau đớn cho vật nuôi; không đánh đập, hành hạ vật nuôi. 3. Có biện pháp gây ngất vật nuôi trước khi giết mổ; không để vật nuôi chứng kiến đồng loại bị giết mổ.'
+      trang_pdf: 40
+      sha256_pdf: 396c95f5adf74fef42433f39a5776c27dc45d6c5a24fd9d86910e54b76662631
+    - dieu: 83
+      noi_dung: Điều 83. Quy định chuyển tiếp 1. Tổ chức, phòng thử nghiệm đã được chỉ định; giấy phép, giấy chứng nhận, giấy xác nhận, chứng chỉ trong chăn nuôi đã được cấp trước ngày Luật này có hiệu lực thi hành được tiếp tục sử dụng cho đến khi hết thời hạn.
+      trang_pdf: 45
+      sha256_pdf: 396c95f5adf74fef42433f39a5776c27dc45d6c5a24fd9d86910e54b76662631
+ghi_chu: 'Luật gốc điều chỉnh xuất khẩu/nhập khẩu giống vật nuôi và kiểm tra chất lượng thức ăn chăn nuôi nhập khẩu (Điều 20–21, 41–43); đã cập nhật sửa đổi tại Luật 146/2025/QH15 từ 01/01/2026. Giải quyết thẻ [miss] #1222.'

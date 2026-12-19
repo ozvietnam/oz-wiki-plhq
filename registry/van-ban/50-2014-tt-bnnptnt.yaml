@@ -1,0 +1,43 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 50/2014/TT-BNNPTNT
+loai: THONG_TU
+ten: Sửa đổi, bổ sung một số điều của Thông tư số 66/2011/TT-BNNPTNT ngày 10 tháng 10 năm 2011 quy định chi tiết một số điều Nghị định số 08/2010/NĐ-CP về quản lý thức ăn chăn nuôi
+co_quan: BNNPTNT
+ngay_ban_hanh: '2014-12-24'
+hieu_luc_tu: '2015-02-07'
+het_hieu_luc_tu: '2017-12-25'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bnnmt
+  - kiem-tra-chuyen-nganh/kiem-dich
+quan_he:
+  huong_dan:
+    - 08/2010/NĐ-CP
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=178289
+    truy_cap: '2026-12-19'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/12/50-bnnptnt.signed.pdf
+    truy_cap: '2026-12-19'
+toan_van:
+  - raw/ocr/50-2014-tt-bnnptnt.ocr.txt
+  - raw/download/datafiles.chinhphu.vn/50-2014-tt-bnnptnt.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'đối chiếu bản ký số vanban.chinhphu.vn (docid=178289, 38 trang, SHA-256 f0f9b2406546acec7569ef618c32f95cb7c90b2cd6ee03d3c7ac148b6377dbe8) và kiểm tra trực tiếp ảnh PNG trang 15 PDF gốc (vì OCR dòng 736 nhận nhầm ký tự ngày tháng thành @): Điều 3 quy định Thông tư có hiệu lực kể từ ngày 07 tháng 02 năm 2015; sửa đổi TT 66/2011/TT-BNNPTNT (chưa có trong sổ); hết hiệu lực toàn bộ từ 25-12-2017 do bị Thông tư 20/2017/TT-BNNPTNT thay thế (khoản 2 Điều 12)'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-19'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Sửa đỗi, bd sung một số điều của Thông tư số 66/2011/T- BNNPINT ngày 10 thang 10 năm 2011 quy định chỉ tiết một số điều Nghị định số 08/2010/NĐ-CP ngày 05 tháng 02 năm 2010 của Chính phủ về quản lý thức ăn chăn nuôi (sau đây gọi là Thông tư 66/2011/TT-BNNPTNT) như sau: 1. Bé sung Điều 2a:'
+      trang_pdf: 1
+    - dieu: 2
+      noi_dung: Điều 2. Điều khoản chuyền tiếp Đối với các hồ sơ đề nghị công nhận thức ăn chăn nuôi được phép lưu hành tại Việt Nam và hồ sơ đề nghị thay đổi thông tin của thức ăn chăn nuôi được Tổng cục Thủy sản hoặc Cục Chăn nuôi tiếp nhận trước thời điểm Thông tư này có hiệu lực thì giải quyết theo quy định tại Thông tư 66/2011/TT- BNNPTNT. 14
+      trang_pdf: 14
+    - dieu: 3
+      noi_dung: Điều 3. Hiệu lực thi hành Thông tư nay có hiệu lực thi hành kể từ ngày22tháng@ 2nam 2015.
+      trang_pdf: 15
+    - dieu: 4
+      noi_dung: Điều 4. Trách nhiệm tổ chức thực hiện Chánh Văn phòng Bộ, Tổng cục trưởng Tổng cục _ Thủy sản, Cục trưởng Cục Chăn nuôi, Giám đốc Sở Nông nghiệp và Phát triển nông thôn các tỉnh, thành phố trực thuộc Trung ương, Thủ trưởng các đơn vị thuộc Bộ và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./.
+      trang_pdf: 15
+ghi_chu: 'Đã hết hiệu lực toàn bộ từ 25/12/2017 do Thông tư 20/2017/TT-BNNPTNT thay thế (sau đó TT 20/2017 tiếp tục bị bãi bỏ bởi NĐ 13/2020/NĐ-CP). Giải quyết thẻ [miss] #1227.'

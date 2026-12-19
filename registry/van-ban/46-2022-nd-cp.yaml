@@ -1,0 +1,49 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 46/2022/NĐ-CP
+loai: NGHI_DINH
+ten: Sửa đổi, bổ sung một số điều của Nghị định số 13/2020/NĐ-CP ngày 21 tháng 01 năm 2020 của Chính phủ hướng dẫn chi tiết Luật Chăn nuôi
+co_quan: CP
+ngay_ban_hanh: '2022-07-13'
+hieu_luc_tu: '2022-07-13'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bnnmt
+  - kiem-tra-chuyen-nganh/kiem-dich
+quan_he:
+  sua_doi:
+    - so_hieu: 13/2020/NĐ-CP
+      tu_ngay: '2022-07-13'
+      can_cu: Điều 1 NĐ 46/2022/NĐ-CP
+  bai_bo:
+    - so_hieu: 13/2020/NĐ-CP
+      pham_vi: điểm c khoản 3 Điều 18, điểm c khoản 4 Điều 19, một số mẫu Phụ lục I và Phụ lục IX
+      tu_ngay: '2022-07-13'
+      can_cu: Điều 2 khoản 3–5 NĐ 46/2022/NĐ-CP
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=206127
+    truy_cap: '2026-12-19'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/07/46-nd.signed.pdf
+    truy_cap: '2026-12-19'
+toan_van:
+  - raw/ocr/46-2022-nd-cp.ocr.txt
+  - raw/download/datafiles.chinhphu.vn/46-2022-nd-cp.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'đối chiếu bản ký số vanban.chinhphu.vn (docid=206127, 70 trang, SHA-256 f2a001ea9be7f541f22f419c167816d2beac663110912c2f0ff2f6920f62f389) và bản OCR raw/ocr/46-2022-nd-cp.ocr.txt: ban hành 13-07-2022; khoản 1 Điều 4 quy định hiệu lực kể từ ngày ký (13-07-2022); sửa đổi, bổ sung và bãi bỏ một số điều, mẫu biểu của Nghị định 13/2020/NĐ-CP (lưu ý một số nội dung bổ sung vào NĐ 13/2020 tại Điều 18a, 32a, 32c sau đó được NĐ 32/2026/NĐ-CP sửa tiếp)'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-19'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Sửa đối, bỗ sung một số điều của Nghị định số 13/2020/NĐ-CP ngày 21 tháng 01 năm 2020 của Chính phủ hướng dẫn chỉ tiết Luật Chăn nuôi 1. Sửa đôi, bô sung một số khoản của Điều 3 như sau: a) Sửa đôi khoản 5 như sau: “5. Hệ sô đơn vị vật nuôi là hăng sô áp dụng dé quy đổi trực tiệp sô lượng vật nuôi sang đơn vị vật nuôi.” b) Sửa đổi khoản 6 như sau:'
+      trang_pdf: 1
+    - dieu: 2
+      noi_dung: Điều 2. Thay thé, bãi bỏ một số cum từ, điểm, khoản, điều, Phụ lục của Nghị định sô 13/2020/NĐ-CP ngày 21 tháng 01 năm 2020 của Chính phủ hướng dẫn chỉ tiết Luật Chăn nuôi
+      trang_pdf: 26
+    - dieu: 3
+      noi_dung: Điều 3. Quy định chuyến tiếp 1. Tổ chức, cá nhân nộp đầy đủ hồ sơ đăng ký giải quyết thủ tục hành chính về thức ăn chăn nuôi, nhập khẩu vật nuôi sống trước ngày Nghị định này có hiệu lực thi hành thì áp dụng theo quy định của Luật Chăn nuôi, các văn bản hướng dẫn chỉ tiết Luật Chăn nuôi và pháp luật có liên quan tại thời điểm nộp hồ sơ.
+      trang_pdf: 27
+    - dieu: 4
+      noi_dung: Điều 4. Hiệu lực thi hành 1. Nghị định này có hiệu lực thi hành kể từ ngày ký. 2. Khoản 10 Điều 1 Nghị định này được thực hiện khi các quy định kiểm tra nhà nước về chất lượng thức ăn chăn nuôi nhập khẩu trước thông quan tại Điều 18 Nghị số 13/2020/NĐ-CP được bãi bỏ.
+      trang_pdf: 28
+ghi_chu: 'Sửa đổi thủ tục kiểm tra chất lượng thức ăn chăn nuôi nhập khẩu và nhập khẩu vật nuôi sống tại Nghị định 13/2020/NĐ-CP. Giải quyết thẻ [miss] #1226.'
