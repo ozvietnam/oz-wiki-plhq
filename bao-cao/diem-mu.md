@@ -1,4 +1,4 @@
-# Báo cáo điểm mù — 2026-12-18
+# Báo cáo điểm mù — 2026-12-19
 
 Tổng 3116 điểm: **14 cao**, 37 vừa, 3065 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
@@ -43,10 +43,13 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 
 ## Wiki nhắc văn bản chưa đăng ký (19)
 
+- [ ] **Wiki nhắc 38/2018/TT-BNNPTNT nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/cat-giam-thu-tuc-hanh-chinh-bnnmt.md, wiki/sources/22-2026-tt-bnnmt.md).
+- [ ] **Wiki nhắc 09/2025/TT-BNNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/cat-giam-thu-tuc-hanh-chinh-bnnmt.md, wiki/sources/22-2026-tt-bnnmt.md).
+- [ ] **Wiki nhắc 20/2026/TT-BNNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/cat-giam-thu-tuc-hanh-chinh-bnnmt.md, wiki/sources/22-2026-tt-bnnmt.md).
+- [ ] **Wiki nhắc 02/2022/TT-BTNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/cat-giam-thu-tuc-hanh-chinh-bnnmt.md, wiki/sources/22-2026-tt-bnnmt.md).
 - [ ] **Wiki nhắc 63/2025/QH15 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/211-2025-nd-cp.md).
 - [ ] **Wiki nhắc 86/2015/QH13 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/211-2025-nd-cp.md).
 - [ ] **Wiki nhắc 57/2024/QH14 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/211-2025-nd-cp.md).
-- [ ] **Wiki nhắc 38/2018/TT-BNNPTNT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
 - [ ] **Wiki nhắc 01/2021/TT-BNNPTNT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
 - [ ] **Wiki nhắc 17/2016/TT-BNNPTNT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
 - [ ] **Wiki nhắc 10/2024/TT-BNNPTNT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
@@ -55,9 +58,6 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **Wiki nhắc 23/2023/TT-BTNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
 - [ ] **Wiki nhắc 66/2025/TT-BNNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
 - [ ] **Wiki nhắc 24/2022/TT-BNNPTNT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
-- [ ] **Wiki nhắc 09/2025/TT-BNNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
-- [ ] **Wiki nhắc 20/2026/TT-BNNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
-- [ ] **Wiki nhắc 02/2022/TT-BTNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
 - [ ] **Wiki nhắc 09/2026/TT-BNNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
 - [ ] **Wiki nhắc 11/2012/TT-BTTTT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/31-2015-tt-btttt.md).
 - [ ] **Wiki nhắc 18/2014/TT-NHNN nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/38-2018-tt-nhnn.md).
