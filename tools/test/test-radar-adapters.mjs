@@ -7,6 +7,8 @@ import {
   ADAPTER_SCHEMA_VERSION,
   chuanHoaVaKiemChungKetQuaOcr,
   nhanDienTaiLieuQuaGpu,
+  parseTableMarkupToGrid,
+  scoreTableCellExtractionF1,
   sha256Hex,
   taoCauHinhLocDauDoHSV,
 } from '../lib/adapters/ocr-gpu-adapter.mjs';
@@ -313,6 +315,58 @@ try {
 } finally {
   sqliteStore.close();
 }
+
+// 9. Kiểm tích hợp Kit #115 vào `ocr-gpu-adapter.mjs` (OTSL/HTML -> bang_xuyen_trang + CAS mod-10 + override PaddleOCR-VL-1.8)
+const otslBlock = 'Bảng phụ lục I trang 1';
+const htmlBlock = 'Bảng phụ lục I trang 2';
+const multiPageRawOcr = {
+  pages: [
+    {
+      page: 1,
+      text: otslBlock,
+      blocks: [{
+        kind: 'table',
+        table_id: 'PL-I',
+        text: otslBlock,
+        otsl: '<ched/>STT<ched/>Tên chất<ched/>Mã CAS<nl/><fcel/>1<fcel/>Bột nhôm<fcel/>7429-90-5<nl/>',
+      }],
+    },
+    {
+      page: 2,
+      text: htmlBlock,
+      blocks: [{
+        kind: 'table',
+        table_id: 'PL-I-p2',
+        continued_hint: true,
+        text: htmlBlock,
+        html: '<table><tr><th>STT</th><th>Tên chất</th><th>Mã CAS</th></tr><tr><td>2</td><td>Canxi clorat</td><td>10037-74-3</td></tr></table>',
+      }],
+    },
+  ],
+};
+let vlBody = null;
+const vlRes = await nhanDienTaiLieuQuaGpu({
+  pdfBytes: Buffer.from('%PDF-1.4\n%%EOF\n', 'utf8'),
+  docId: 'vb:24-2026-nd-cp',
+  endpoint: 'http://gpu-local.invalid:8090',
+  engines: { primary: 'paddleocr-vl-1.8' },
+  fetchImpl: async (_url, init) => {
+    vlBody = JSON.parse(init.body);
+    return { ok: true, status: 200, json: async () => multiPageRawOcr };
+  },
+});
+const gridF1 = scoreTableCellExtractionF1(vlRes.nodes[0].bang_json, parseTableMarkupToGrid('<table><tr><th>STT</th><th>Tên chất</th><th>Mã CAS</th></tr><tr><td>1</td><td>Bột nhôm</td><td>7429-90-5</td></tr></table>').rows);
+check('9. ocr-gpu-adapter.mjs giải mã OTSL/HTML, nối bang_xuyen_trang p1+p2, bắt CAS_MOD10_ERROR & hỗ trợ paddleocr-vl-1.8',
+  vlBody?.engines?.primary === 'paddleocr-vl-1.8'
+  && vlBody?.preprocess?.table_formats?.join(',') === 'otsl,html'
+  && vlRes.nodes[0].cau_truc_bang?.format === 'otsl'
+  && vlRes.nodes[0].kiem_dinh_bang?.tier === 'TABLE_READY'
+  && vlRes.nodes[1].kiem_dinh_bang?.tier === 'TABLE_QUARANTINE'
+  && vlRes.nodes[1].kiem_dinh_bang?.issues?.[0]?.code === 'CAS_MOD10_ERROR'
+  && vlRes.bang_xuyen_trang?.length === 1
+  && vlRes.bang_xuyen_trang?.[0]?.sourcePages?.join(',') === '1,2'
+  && vlRes.bang_xuyen_trang?.[0]?.rows?.length === 3
+  && gridF1.f1 === 1);
 
 console.log(`\nKết quả test-radar-adapters: PASS=${pass}, FAIL=${fail}`);
 if (fail > 0) process.exit(1);
