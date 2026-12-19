@@ -287,16 +287,24 @@ export function quetQuyTacHeSoChuTheVanBan(slug, dieuKhoanList = []) {
 }
 
 function rutKhungTienRawTuDoan(txt) {
-  const ranges = [...String(txt || '').matchAll(/phạt\s+tiền\s+từ\s+(\d{1,3}(?:\.\d{3})+)\s*đồng\s+đến\s+(\d{1,3}(?:\.\d{3})+)\s*đồng/giu)];
+  const s = String(txt || '');
+  const parseVnd = (tok) => Number(String(tok || '').replace(/[\s.]/g, ''));
+  const ranges = [...s.matchAll(/ph[aạ]t\s+ti[eề]n[^.;\n]{0,40}?t[uừ]\s+(\d{1,3}(?:\s*\.\s*\d{3})+)\s*đồng\s+đến\s+(\d{1,3}(?:\s*\.\s*\d{3})+)\s*đồng/giu)];
   if (ranges.length > 0) {
-    const mins = ranges.map((m) => Number(m[1].replace(/\./g, '')));
-    const maxs = ranges.map((m) => Number(m[2].replace(/\./g, '')));
+    const mins = ranges.map((m) => parseVnd(m[1]));
+    const maxs = ranges.map((m) => parseVnd(m[2]));
     return {
       min_raw: Math.min(...mins),
       max_raw: Math.max(...maxs),
     };
   }
-  const vndMatches = [...String(txt || '').matchAll(/(?<![\d.])(\d{1,3}(?:\.\d{3})+)\s*đồng/giu)].map((m) => Number(m[1].replace(/\./g, '')));
+  const capped = [...s.matchAll(/ph[aạ]t\s+ti[eề]n[^.;\n]{0,30}(?:đến|tới|tối\s+đa)\s+(\d{1,3}(?:\s*\.\s*\d{3})+)\s*đồng/giu)]
+    .map((m) => parseVnd(m[1]))
+    .filter(Number.isFinite);
+  const vndMatches = [...s.matchAll(/(?<![\d.])(\d{1,3}(?:\s*\.\s*\d{3})+)\s*đồng/giu)].map((m) => parseVnd(m[1]));
+  if (capped.length > 0 && vndMatches.length === capped.length) {
+    return { min_raw: 0, max_raw: Math.max(...capped) };
+  }
   if (vndMatches.length >= 2) {
     return { min_raw: Math.min(...vndMatches), max_raw: Math.max(...vndMatches) };
   }
@@ -395,10 +403,10 @@ export function tinhMucPhatTheoChuThe(normRow, rule, chuThe = 'DOANH_NGHIEP') {
 
 function thuThapSoTrongVanBan(text) {
   const nums = new Set();
-  for (const m of String(text || '').matchAll(/\d+(?:[.,]\d+)*/gu)) {
+  for (const m of String(text || '').matchAll(/(?<![\d.])\d{1,3}(?:\s*\.\s*\d{3})+(?![\d.])|\d+(?:[.,]\d+)*/gu)) {
     const raw = m[0];
-    if (/^\d{1,3}(?:\.\d{3})+$/.test(raw)) {
-      nums.add(Number(raw.replace(/\./g, '')));
+    if (/^\d{1,3}(?:\s*\.\s*\d{3})+$/.test(raw)) {
+      nums.add(Number(raw.replace(/[\s.]/g, '')));
     } else {
       const normalized = Number(raw.replace(',', '.'));
       if (Number.isFinite(normalized)) nums.add(normalized);
@@ -468,7 +476,9 @@ function rutHeQuaVaDieuKienTuKhoan(dk, doc, soHieu, docRule = null) {
   const danhDuMa = [];
 
   const laDieuKhaiBaoChung = /^điều\s+[1234]\.\s*(?:phạm vi điều chỉnh|đối tượng áp dụng|giải thích từ ngữ)/u.test(lower);
-  const hasQuantitativeFine = /(phạt tiền từ|phạt\s+\d+(?:,\d+)?\s*%|phạt\s+(?:0?[1-9])\s*lần|bằng\s+0?[1-9]\s+lần\s+số\s+tiền\s+thuế)/u.test(lower);
+  const laDieuThamQuyen = /thẩm quyền xử phạt/u.test(lower);
+  const hasDenCeiling = !laDieuThamQuyen && /ph[aạ]t\s+ti[eề]n[^.;\n]{0,30}(?:đến|tới)\s+\d{1,3}(?:\s*\.\s*\d{3})+\s*đồng/u.test(lower);
+  const hasQuantitativeFine = hasDenCeiling || /(ph[aạ]t\s+ti[eề]n\s+t[uừ]|ph[aạ]t(?:\s+ti[eề]n)?\s+bằng\s+(?:0?[1-9])\s+lần|ph[aạ]t\s+\d+(?:,\d+)?\s*%|ph[aạ]t\s+(?:0?[1-9])\s*lần|bằng\s+0?[1-9]\s+lần\s+số\s+tiền\s+thuế)/u.test(lower);
   const isPhatTien = !laDieuKhaiBaoChung && (hasQuantitativeFine || (/mức phạt tiền/u.test(lower) && /(\d{1,3}(?:\.\d{3})+\s*đồng|\d+\s*%|\d+\s*lần)/u.test(lower)));
   const isTruyThu = /(truy thu|tiền chậm nộp|0,03%|ấn định thuế|nộp đủ số tiền thuế thiếu|nộp đủ số tiền thuế trốn)/u.test(lower);
   const isTangVat = /(tịch thu tang vật|buộc tái xuất|buộc tiêu hủy|buộc đưa ra khỏi lãnh thổ|nộp lại số tiền bằng trị giá tang vật|nộp lại số lợi bất hợp pháp)/u.test(lower);
@@ -542,7 +552,7 @@ function rutHeQuaVaDieuKienTuKhoan(dk, doc, soHieu, docRule = null) {
   }
 
   const pctMatches = [...txt.matchAll(/(?<![\d.,])(\d{1,3}(?:,\d+)?)\s*%/gu)].map((m) => Number(m[1].replace(',', '.')));
-  const vndMatches = [...txt.matchAll(/(?<![\d.])(\d{1,3}(?:\.\d{3})+)\s*đồng/giu)].map((m) => Number(m[1].replace(/\./g, '')));
+  const vndMatches = [...txt.matchAll(/(?<![\d.])(\d{1,3}(?:\s*\.\s*\d{3})+)\s*đồng/giu)].map((m) => Number(m[1].replace(/[\s.]/g, '')));
   const lanMatches = [...txt.matchAll(/(?<![\d.,])(\d{1,2})\s*lần/giu)].map((m) => Number(m[1]));
   const rawRange = rutKhungTienRawTuDoan(txt);
 
