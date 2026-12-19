@@ -43,7 +43,7 @@ raw_paths:
   - **Điều 11:** Phân công tiếp nhận thủ tục hành chính giữa Tổng cục Thủy sản (thức ăn thủy sản) và Cục Chăn nuôi (thức ăn chăn nuôi).
 - **Chương III — Điều khoản thi hành (Điều 12–13):** Hiệu lực từ 25/12/2017, thay thế/bãi bỏ văn bản cũ và trách nhiệm thi hành.
 - **04 Phụ lục kỹ thuật:**
-  - `Phụ lục I`: Các nội dung bắt buộc phải có trong tiêu chuẩn công bố áp dụng (11 mục).
+  - `Phụ lục I`: Các nội dung bắt buộc phải có trong tiêu chuẩn công bố áp dụng (12 mục).
   - `Phụ lục II`: Các chỉ tiêu chất lượng bắt buộc phải công bố áp dụng cho **07 nhóm sản phẩm** thức ăn chăn nuôi, thủy sản (từ thức ăn hỗn hợp/đậm đặc gia súc, gia cầm, thủy sản; thức ăn động vật cảnh; premix vitamin/axit amin; premix khoáng; premix vitamin–khoáng; phụ gia/chế phẩm sinh học; đến nguyên liệu đơn và thức ăn khác).
   - `Phụ lục III`: Nội dung tối thiểu bắt buộc thể hiện trên **nhãn hàng hóa** thức ăn chăn nuôi, thủy sản cho 03 nhóm sản phẩm (lưu ý miễn ghi bắt buộc nội dung trong nước đối với hàng **chỉ nhằm mục đích xuất khẩu**, thực hiện theo yêu cầu nước nhập khẩu).
   - `Phụ lục IV`: Bảng **12 ngưỡng độ dao động cho phép (±%)** so với kết quả thử nghiệm trong kiểm tra chất lượng (từ ±2,0% cho hàm lượng 90–100% đến ±100,0% cho hàm lượng dưới 1,0 ppb; ngoài bảng áp dụng ±15%; **không áp dụng** đối với kiểm tra các chất cấm nhóm **Beta-agonist**).

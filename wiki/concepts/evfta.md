@@ -19,14 +19,14 @@ tags: [fta, evfta, eu, xuat-xu]
 
 - **Phê chuẩn**: Nghị quyết 102/2020/QH14 ngày 08-06-2020
 - **Kế hoạch thực hiện**: QĐ 1201/QĐ-TTg ngày 06-08-2020
-- **Chỉ định cơ quan đầu mối (mới)**: QĐ 126/QĐ-TTg 2026
+- **Chỉ định cơ quan đầu mối (mới)**: [[sources/126-qd-ttg-2026|QĐ 126/QĐ-TTg 2026]] (hiệu lực từ `16/01/2026`; theo `Điều 2`, các cơ quan đầu mối có trách nhiệm tổng hợp kết quả trao đổi của từng nội dung phụ trách và kiến nghị gửi **Bộ Công Thương muộn nhất 15 ngày làm việc** kể từ ngày kết thúc buổi họp)
 - **Chỉ định cơ quan đầu mối (cũ)**: QĐ 1175/QĐ-TTg 2020 (đã hết hiệu lực)
 
 ## Key features
 
 - **Xóa bỏ thuế quan**: 99% dòng thuế về 0% trong 7-10 năm
 - **Quy tắc xuất xứ**: EVO (European-Vietnam Origin) - riêng biệt
-- **Cam kết mở cửa dịch vụ, đầu tư**: ngược lại với WTO+
+- **Cam kết mở cửa dịch vụ, đầu tư**: vượt mức cam kết WTO (WTO+)
 - **SHTT**: chỉ dẫn địa lý được bảo hộ
 
 ## Related sources
