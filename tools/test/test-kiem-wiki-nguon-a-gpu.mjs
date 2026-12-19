@@ -1,6 +1,6 @@
 // Kiểm thử đơn vị & tích hợp cho `tools/kiem-wiki-nguon-a-gpu.mjs`
 // (bộ bẫy hiệu chuẩn, kiểm tất định 0-token, ghim bằng chứng byte, chạy tiếp không trùng `id`, chế độ sparse-checkout).
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { existsSync, mkdtempSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
@@ -412,6 +412,108 @@ try {
     && missingVaoThrew && locMissingThrew
     && locLimitRes.tong_ung_vien === 2,
     JSON.stringify({ tk: subRes.thong_ke, badSourceCalls, subSum: subSum.bay, miss: subSumMissing.thieu_so_voi_vao, missingVaoThrew, locMissingThrew, locLimitRes }),
+  );
+
+  // 8. Chống #143 tái diễn: 3 lượt retry + retryHint + think=false + maxTokens>=8192 + 400 fallback + chi_tiet + sourceDocs rỗng + stderr [LOI_TONG_HOP]
+  const retryVao = join(tmp, 'retry-vao.jsonl');
+  const retryKq = join(tmp, 'retry-kq.jsonl');
+  const retryKqFail = join(tmp, 'retry-kq-fail.jsonl');
+  const retryKq400 = join(tmp, 'retry-kq-400.jsonl');
+  writeFileSync(retryVao, `${JSON.stringify({ id: 'wiki:sources/89-2026-tt-bxd' })}\n`, 'utf8');
+  let retryCalls = 0;
+  let maxPredictSeen = 0;
+  let sawRetryHint = false;
+  let attempt0Think = 'unset';
+  let retryThinkFalse = false;
+  const retryRes = await chayKiemWikiNguonAGpu({
+    root: tmp,
+    url: 'http://127.0.0.1:11437',
+    model: 'qwen3.5:9b',
+    ketQuaPath: retryKq,
+    xuatVaoPath: retryVao,
+    locTheoVao: true,
+    sleepImpl: async () => {},
+    fetchImpl: async (_u, init) => {
+      retryCalls += 1;
+      const body = JSON.parse(init.body);
+      if (retryCalls === 1) attempt0Think = body.think;
+      if (retryCalls >= 2 && body.think === false) retryThinkFalse = true;
+      const predict = body?.options?.num_predict ?? body?.max_tokens ?? 0;
+      if (predict > maxPredictSeen) maxPredictSeen = predict;
+      const userMsg = String(body.messages.find((m) => m.role === 'user')?.content || '');
+      if (userMsg.includes('LƯU Ý THỬ LẠI:')) sawRetryHint = true;
+      if (retryCalls === 2) {
+        return new Response(JSON.stringify({ error: '"qwen3.5:9b" does not support thinking' }), { status: 400 });
+      }
+      if (retryCalls < 4) {
+        return new Response(JSON.stringify({ model: 'qwen3.5:9b', message: { content: `BROKEN_${retryCalls}` } }), { status: 200 });
+      }
+      return new Response(JSON.stringify({ model: 'qwen3.5:9b', message: { content: JSON.stringify({ ket_luan: 'KHOP', loi_phat_hien: [] }) } }), { status: 200 });
+    },
+  });
+  let sawCliKhongNghi = false;
+  await chayKiemWikiNguonAGpu({
+    root: tmp,
+    url: 'http://127.0.0.1:11437',
+    model: 'gemma4:31b',
+    think: false,
+    ketQuaPath: retryKq400,
+    xuatVaoPath: retryVao,
+    locTheoVao: true,
+    sleepImpl: async () => {},
+    fetchImpl: async (_u, init) => {
+      const body = JSON.parse(init.body);
+      if (body.think === false) sawCliKhongNghi = true;
+      return new Response(JSON.stringify({ model: 'gemma4:31b', message: { content: JSON.stringify({ ket_luan: 'KHOP', loi_phat_hien: [] }) } }), { status: 200 });
+    },
+  });
+  const cliKhongNghiOpts = docThamSoCliKiemWiki(['--khong-nghi']);
+  const failAllRes = await chayKiemWikiNguonAGpu({
+    root: tmp,
+    url: 'http://127.0.0.1:11437',
+    model: 'qwen3.5:9b',
+    ketQuaPath: retryKqFail,
+    xuatVaoPath: retryVao,
+    locTheoVao: true,
+    sleepImpl: async () => {},
+    fetchImpl: async () => new Response(JSON.stringify({ model: 'qwen3.5:9b', message: { content: 'NOT_JSON_TAIL_SAMPLE' } }), { status: 200 }),
+  });
+  const emptyDocRes = await xuLyMotTrangWiki({
+    id: 'wiki:concepts/empty-doc',
+    slug: 'empty-doc',
+    path: 'concepts/empty-doc.md',
+    loai_trang: 'concept',
+    la_bay: false,
+    sourceDocs: [],
+    selectedClauses: [{ id: 'vb:89-2026-tt-bxd:d:1', so_hieu: '89/2026/TT-BXD', dieu: '1', noi_dung: cl1 }],
+    allClauses: [{ id: 'vb:89-2026-tt-bxd:d:1', so_hieu: '89/2026/TT-BXD', dieu: '1', noi_dung: cl1 }],
+    wikiBody: 'Nội dung khái niệm thử nghiệm không có nguồn chính.',
+  }, {
+    cfg: { baseUrl: 'http://127.0.0.1:11437', proto: 'ollama' },
+    model: 'qwen3.5:9b',
+    sleepImpl: async () => {},
+    fetchImpl: async () => new Response(JSON.stringify({
+      model: 'qwen3.5:9b',
+      message: { content: JSON.stringify({ ket_luan: 'SAI_LECH', loi_phat_hien: [{ loai: 'SAI_SO_LIEU', mo_ta: 'Lệch.', id_dieu: 'vb:89-2026-tt-bxd:d:1', trich_nguyen_van: cl1 }] }) },
+    }), { status: 200 }),
+  });
+  const tongHopCli = spawnSync(
+    process.execPath,
+    [join(ROOT, 'tools/kiem-wiki-nguon-a-gpu.mjs'), '--root', tmp, '--tong-hop', subKq, '--vao', subVaoPlus],
+    { encoding: 'utf8' },
+  );
+  check(
+    '8. Retry 3 lượt với retryHint, think=false/400 fallback, maxTokens>=8192, chi_tiet lỗi, guard sourceDocs rỗng & stderr [LOI_TONG_HOP]',
+    retryRes.thong_ke.da_xong === 1 && retryRes.thong_ke.that_bai === 0
+    && attempt0Think === undefined && retryThinkFalse
+    && sawCliKhongNghi && cliKhongNghiOpts.khongNghi === true
+    && retryCalls === 4 && sawRetryHint && maxPredictSeen >= 8192
+    && failAllRes.thong_ke.that_bai === 1
+    && failAllRes.that_bai[0]?.ly_do === 'LLM_KHONG_TRA_JSON_HOP_LE'
+    && String(failAllRes.that_bai[0]?.chi_tiet || '').includes('mau=NOT_JSON_TAIL_SAMPLE')
+    && emptyDocRes.status === 'xong' && emptyDocRes.record.ket_luan === 'SAI_LECH'
+    && tongHopCli.status === 1 && tongHopCli.stderr.includes('[LOI_TONG_HOP]') && tongHopCli.stderr.includes('thieu_so_voi_vao=1'),
+    JSON.stringify({ retryCalls, attempt0Think, retryThinkFalse, sawCliKhongNghi, sawRetryHint, maxPredictSeen, failChiTiet: failAllRes.that_bai[0], emptyDocStatus: emptyDocRes.status, cliStatus: tongHopCli.status, cliStderr: tongHopCli.stderr }),
   );
 } finally {
   rmSync(tmp, { recursive: true, force: true });

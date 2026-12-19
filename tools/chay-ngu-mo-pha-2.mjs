@@ -311,6 +311,7 @@ export async function goi9RouterChat({
   maxTokens = 2048,
   temperature = 0.2,
   numCtx = null,
+  think = null,
   timeoutMs = 90000,
   fetchImpl = globalThis.fetch,
   sleepImpl = nguSleep,
@@ -335,6 +336,7 @@ export async function goi9RouterChat({
       ],
       stream: false,
       format: 'json',
+      ...(typeof think === 'boolean' ? { think } : {}),
       options: {
         num_predict: Math.max(Number(maxTokens) || 0, 4096),
         temperature,
@@ -351,10 +353,12 @@ export async function goi9RouterChat({
       stream: false,
       max_tokens: maxTokens,
       temperature,
+      ...(think === false ? { reasoning_effort: 'none' } : {}),
     };
 
   let waitedMs = 0;
   let errAttempts = 0;
+  let strippedThink = false;
   while (true) {
     if (stopSignal?.aborted) throw new Error('DA_NHAN_LENH_DUNG');
     const controller = new AbortController();
@@ -432,6 +436,17 @@ export async function goi9RouterChat({
     }
 
     if (!res.ok) {
+      if (
+        res.status === 400
+        && !strippedThink
+        && (reqBody.think !== undefined || reqBody.reasoning_effort !== undefined)
+        && /does not support (?:thinking|reasoning|tools)/i.test(text)
+      ) {
+        strippedThink = true;
+        delete reqBody.think;
+        delete reqBody.reasoning_effort;
+        continue;
+      }
       if (res.status >= 500 && errAttempts < 2) {
         errAttempts += 1;
         await sleepImpl(2000 * errAttempts, stopSignal);
