@@ -1,13 +1,13 @@
 # Báo cáo điểm mù — 2026-12-19
 
-Tổng 3117 điểm: **13 cao**, 39 vừa, 3065 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3121 điểm: **13 cao**, 43 vừa, 3065 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
 | Nhóm | Mức | Số điểm | Luồng việc |
 |---|---|---|---|
 | Sắp hết hiệu lực (≤60 ngày) | Cao | 13 | `hieu-luc` |
-| Wiki nhắc văn bản chưa đăng ký | Vừa | 19 | `lien-ket-cheo` |
+| Wiki nhắc văn bản chưa đăng ký | Vừa | 23 | `lien-ket-cheo` |
 | Sắp có hiệu lực (≤60 ngày) | Vừa | 18 | `doc-hieu` |
 | Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A | Vừa | 2 | `truy-vet-nguon` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
@@ -36,15 +36,19 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **51/2019/NĐ-CP hết hiệu lực ngày 2027-01-05** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 51/2019/NĐ-CP.
 - [ ] **72/2026/NĐ-CP hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 72/2026/NĐ-CP.
 
-## Wiki nhắc văn bản chưa đăng ký (19)
+## Wiki nhắc văn bản chưa đăng ký (23)
 
 - [ ] **Wiki nhắc 38/2018/TT-BNNPTNT nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/cat-giam-thu-tuc-hanh-chinh-bnnmt.md, wiki/sources/22-2026-tt-bnnmt.md).
 - [ ] **Wiki nhắc 09/2025/TT-BNNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/cat-giam-thu-tuc-hanh-chinh-bnnmt.md, wiki/sources/22-2026-tt-bnnmt.md).
 - [ ] **Wiki nhắc 20/2026/TT-BNNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/cat-giam-thu-tuc-hanh-chinh-bnnmt.md, wiki/sources/22-2026-tt-bnnmt.md).
 - [ ] **Wiki nhắc 02/2022/TT-BTNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/cat-giam-thu-tuc-hanh-chinh-bnnmt.md, wiki/sources/22-2026-tt-bnnmt.md).
+- [ ] **Wiki nhắc 30/2016/TT-BGTVT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/106-2026-vbhn-tt-bxd.md).
+- [ ] **Wiki nhắc 07/2018/TT-BGTVT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/106-2026-vbhn-tt-bxd.md).
+- [ ] **Wiki nhắc 41/2005/QĐ-BGTVT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/106-2026-vbhn-tt-bxd.md).
 - [ ] **Wiki nhắc 63/2025/QH15 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/211-2025-nd-cp.md).
 - [ ] **Wiki nhắc 86/2015/QH13 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/211-2025-nd-cp.md).
 - [ ] **Wiki nhắc 57/2024/QH14 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/211-2025-nd-cp.md).
+- [ ] **Wiki nhắc 18/2023/TT-BTTTT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2018-tt-btttt.md).
 - [ ] **Wiki nhắc 01/2021/TT-BNNPTNT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
 - [ ] **Wiki nhắc 17/2016/TT-BNNPTNT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
 - [ ] **Wiki nhắc 10/2024/TT-BNNPTNT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
