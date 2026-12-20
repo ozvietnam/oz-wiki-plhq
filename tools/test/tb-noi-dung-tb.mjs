@@ -289,6 +289,18 @@ t('riêng tư (#163): khớp và ẩn danh đúng ABC S.A., Philips B.V., ABC Sp
       && !coDauHieuCaNhan(lamSachQuyenRiengTu(a))
       && !coDauHieuCaNhan(lamSachQuyenRiengTu(b));
   })());
+t('riêng tư (#255): ẩn danh số C.O và tên NSX doanh nghiệp nhưng giữ nguyên NSX ngày/tháng',
+  (() => {
+    const co = 'Sản phẩm mẫu, số C.O: TESTCO20200001 ngày 01/01/2020.';
+    const nsxDn = 'Sữa công thức mẫu, NSX: Demo Nutri Corp HSD T3/2025, 250ml.';
+    const nsxNgay = 'Dung dịch nhỏ mắt mẫu, NSX: 06/2017; HD: 06/2019.';
+    const c1 = lamSachQuyenRiengTu(co);
+    const c2 = lamSachQuyenRiengTu(nsxDn);
+    const c3 = lamSachQuyenRiengTu(nsxNgay);
+    return c1.includes('##CO##') && !c1.includes('TESTCO20200001') && !coDauHieuCaNhan(c1)
+      && c2.includes('##DN##') && !c2.includes('Demo Nutri Corp') && c2.includes('HSD T3/2025') && !coDauHieuCaNhan(c2)
+      && c3 === nsxNgay && !coDauHieuCaNhan(c3);
+  })());
 
 // ------------------------------------------------------------------ 6. đọc số hiệu trong PDF
 t('PDF: đọc được số hiệu trong văn bản', giaiMaSoHieuTrongVanBan('Số: 1005 /TB-TCHQ')[0] === 1005);

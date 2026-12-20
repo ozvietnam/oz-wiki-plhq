@@ -19,6 +19,7 @@ function taoTapIdDieuKhoan(root) {
   for (const [slug, items] of fullBySlug.entries()) {
     for (const c of items) {
       ids.add(idDieuKhoan(slug, c.dieu, c.khoan, c.diem));
+      if (c.dieu != null) ids.add(idDieuKhoan(slug, c.dieu));
     }
   }
   return ids;
