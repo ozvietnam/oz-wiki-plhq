@@ -495,7 +495,7 @@ function rutTyLePhanTramTacDong(txt) {
   const out = [];
   for (const m of lower.matchAll(/(?<![\d.,])(\d{1,3}(?:,\d+)?)\s*%/gu)) {
     const prefix = lower.slice(Math.max(0, m.index - 55), m.index);
-    if (/(?:thuế\s+suất(?:\s+(?:tndn|\d+(?:,\d+)?%\s*(?:và|hoặc)))*|giảm\s+(?:còn\s+)?|tổn\s+thương\s+cơ\s+thể\s+(?:từ|đến|dưới)(?:\s+\d+(?:,\d+)?%\s*(?:đến(?:\s+dưới)?|tới))?)\s*$/u.test(prefix)) {
+    if (/(?:thuế\s+suất(?:\s+(?:tndn|\d+(?:,\d+)?%\s*(?:và|hoặc)))*|giảm\s+còn\s+|tổn\s+thương\s+cơ\s+thể\s+(?:từ|đến|dưới)(?:\s+\d+(?:,\d+)?%\s*(?:đến(?:\s+dưới)?|tới))?)\s*$/u.test(prefix)) {
       continue;
     }
     out.push(Number(m[1].replace(',', '.')));
@@ -519,7 +519,7 @@ function rutHeQuaVaDieuKienTuKhoan(dk, doc, soHieu, docRule = null, dieuLaThamQu
   const hasListRanges = timDaiPhatTuDenTrongDoan(txt, { laThamQuyen: laDieuThamQuyen }).length > 0;
   const hasQuantitativeFine = hasDenCeiling || hasListRanges || /(ph[aạ]t\s+ti[eề]n\s+t[uừ]|ph[aạ]t(?:\s+ti[eề]n)?\s+bằng\s+(?:0?[1-9])\s+lần|ph[aạ]t\s+\d+(?:,\d+)?\s*%|ph[aạ]t\s+(?:0?[1-9])\s*lần|bằng\s+0?[1-9]\s+lần\s+số\s+tiền\s+thuế)/u.test(lower);
   const isPhatTien = !laDieuKhaiBaoChung && (hasQuantitativeFine || (/mức phạt tiền/u.test(lower) && /(\d{1,3}(?:\.\d{3})+\s*đồng|\d+\s*%|\d+\s*lần)/u.test(lower)));
-  const isTruyThu = /(truy thu|(?<!không\s+tính\s+|không\s+thu\s+|miễn\s+)tiền\s+chậm\s+nộp|chậm\s+nộp\s+phạt|0,03%|0,05%|ấn định thuế|nộp đủ số tiền thuế thiếu|nộp đủ số tiền thuế trốn)/u.test(lower);
+  const isTruyThu = /(truy thu|(?<!không\s+tính\s+|không\s+thu\s+|miễn\s+)tiền\s+chậm\s+nộp|chậm\s+nộp\s+phạt|0,03%|0,05%(?:\/ngày)?\s*(?:tính\s+trên|trên)\s+tổng\s+số\s+tiền\s+phạt|ấn định thuế|nộp đủ số tiền thuế thiếu|nộp đủ số tiền thuế trốn)/u.test(lower);
   const isTangVat = /(tịch thu tang vật|buộc tái xuất|buộc tiêu hủy|buộc đưa ra khỏi lãnh thổ|nộp lại số tiền bằng trị giá tang vật|nộp lại số lợi bất hợp pháp)/u.test(lower);
   const isBacCo = /(từ chối|bác bỏ|không công nhận|không chấp nhận|hủy|thu hồi)[^.;\n]{0,60}(c\/o|chứng nhận xuất xứ|tự chứng nhận xuất xứ|ưu đãi thuế|thuế suất ưu đãi)/u.test(lower);
   const isPvtm = /(chống bán phá giá|chống trợ cấp|tự vệ thương mại|phòng vệ thương mại|lẩn tránh biện pháp phòng vệ)/u.test(lower);
@@ -545,7 +545,7 @@ function rutHeQuaVaDieuKienTuKhoan(dk, doc, soHieu, docRule = null, dieuLaThamQu
   if (isHinhSu) { impactFlags |= IMPACT_FLAGS.DD_05_KHOI_TO_HINH_SU_PHAP_NHAN; danhDuMa.push('DD_05_KHOI_TO_HINH_SU_PHAP_NHAN'); }
 
   const isCheTai = isPhatTien || /xử phạt|trốn thuế|khai sai/u.test(lower);
-  const isNguongMien = /không (?:bị )?xử phạt|chỉ áp dụng trong trường hợp|số tiền thuế chênh lệch từ|bằng 1\/2 mức phạt tiền/u.test(lower);
+  const isNguongMien = /không xử phạt|không\s+bị\s+xử\s+phạt[^.;\n]{0,80}không\s+tính\s+tiền\s+chậm\s+nộp|chỉ áp dụng trong trường hợp|số tiền thuế chênh lệch từ|bằng 1\/2 mức phạt tiền/u.test(lower);
   const isKhacPhuc = /khai bổ sung|trước thời điểm|trong thời hạn 60 ngày|tự phát hiện|nộp đủ số tiền thuế/u.test(lower);
   const isKtstq = /thời hiệu xử phạt|kiểm tra sau thông quan|05 năm/u.test(lower);
 

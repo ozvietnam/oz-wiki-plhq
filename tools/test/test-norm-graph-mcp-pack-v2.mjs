@@ -398,24 +398,32 @@ check(
   JSON.stringify({ n419D35, tt419D35, n419D45, tt419D45, n90D81, tt90D81, n90D84, tt90D84 }),
 );
 
-// 11. (D13) Thu hoạch #256: bắt chậm nộp phạt 0,05% (Luật XLVPHC Đ78), phân loại QUYEN_MIEN cho 108/2025 Đ36 & lọc thuế suất 15%/17% khỏi tui_tien
+// 11. (D13) Thu hoạch #256: bắt chậm nộp phạt 0,05% (Luật XLVPHC Đ78), phân loại QUYEN_MIEN cho 108/2025 Đ36 (giữ KHAC_PHUC Đ16), bảo toàn giảm 10% phạt (102/2021) & không bắn nhầm 0,05% phi phạt hay thuế suất 15%/17%
 const ng256 = taoBoChiMucDoThiQuyPham();
 ng256.napTuKho({ so, dieuKhoanDist: dk });
 const n15D78 = ng256.db.prepare("SELECT impact_flags, tui_tien_json FROM legal_norms WHERE norm_id = 'norm:15-2012-qh13:d78'").get();
 const n108D36 = ng256.db.prepare("SELECT loai_menh_de, impact_flags FROM legal_norms WHERE norm_id = 'norm:108-2025-qh15:d36'").get();
+const n108D16 = ng256.db.prepare("SELECT loai_menh_de, impact_flags FROM legal_norms WHERE norm_id = 'norm:108-2025-qh15:d16'").get();
+const n102D2K3 = ng256.db.prepare("SELECT tui_tien_json FROM legal_norms WHERE norm_id = 'norm:102-2021-nd-cp:d2:k3'").get();
+const n63D13K3 = ng256.db.prepare("SELECT impact_flags FROM legal_norms WHERE norm_id = 'norm:63-2026-tt-bnnmt:d13:k3'").get();
+const n17D14 = ng256.db.prepare("SELECT impact_flags FROM legal_norms WHERE norm_id = 'norm:17-2020-nd-cp:d14'").get();
 const n320D11K4 = ng256.db.prepare("SELECT tui_tien_json FROM legal_norms WHERE norm_id = 'norm:320-2025-nd-cp:d11:k4'").get();
 const tt320D11K4 = n320D11K4 ? JSON.parse(n320D11K4.tui_tien_json) : null;
 const n46D27 = ng256.db.prepare("SELECT tui_tien_json FROM legal_norms WHERE norm_id = 'norm:46-2020-nd-cp:d27'").get();
 const tt46D27 = n46D27 ? JSON.parse(n46D27.tui_tien_json) : null;
 ng256.close();
 check(
-  '(D13) Thu hoạch #256: bắt TT_02 cho chậm nộp phạt 0,05% (15/2012 Đ78), 108/2025 Đ36 là QUYEN_MIEN, và không hút thuế suất 15%/17% hay giảm 50% bảo lãnh vào PHAN_TRAM_THUE',
+  '(D13) Thu hoạch #256: bắt TT_02 chậm nộp phạt 0,05% (15/2012 Đ78), 108/2025 Đ36=QUYEN_MIEN (Đ16=KHAC_PHUC), giữ giảm 10% (102/2021), 0 dương tính giả 0,05% & lọc thuế suất 15%/17% / giảm còn 50%',
   Boolean((n15D78?.impact_flags || 0) & IMPACT_FLAGS.TT_02_TRUY_THU_CHAM_NOP_AN_DINH)
     && n108D36?.loai_menh_de === 'QUYEN_MIEN'
     && (n108D36?.impact_flags || 0) === 0
+    && n108D16?.loai_menh_de === 'KHAC_PHUC'
+    && (JSON.parse(n102D2K3?.tui_tien_json || '{}')?.ty_le_phan_tram || []).length >= 2
+    && !n63D13K3
+    && !n17D14
     && (tt320D11K4?.ty_le_phan_tram?.length || 0) === 0
     && !tt46D27?.ty_le_phan_tram?.includes(50),
-  JSON.stringify({ n15D78, n108D36, tt320D11K4, tt46D27 }),
+  JSON.stringify({ n15D78, n108D36, n108D16, n102D2K3, n63D13K3, n17D14, tt320D11K4, tt46D27 }),
 );
 
 console.log(`\nHoàn tất test-norm-graph-mcp-pack-v2: PASS=${pass}, FAIL=${fail}`);
