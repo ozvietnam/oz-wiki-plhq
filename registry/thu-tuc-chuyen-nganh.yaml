@@ -1270,11 +1270,11 @@ thu_tuc:
       - so_hieu: 37/2026/NĐ-CP
         vai_tro: QUY_DINH_CHINH
     ho_so_bat_buoc:
-      - id_dieu: vb:41-2026-tt-bxd:d:8
+      - id_dieu: vb:41-2026-tt-bxd:d:8:k:2
         so_hieu: 41/2026/TT-BXD
         dieu: '8'
         tom_tat_thanh_phan: "Hồ sơ kiểm tra nhà nước về chất lượng hàng hóa vật liệu xây dựng nhập khẩu thuộc nhóm rủi ro cao (Phụ lục II) nộp đến Sở Xây dựng nơi đăng ký kinh doanh, nơi có cửa khẩu nhập hoặc nơi làm thủ tục hải quan."
-      - id_dieu: vb:41-2026-tt-bxd:d:12
+      - id_dieu: vb:41-2026-tt-bxd:d:12:k:2
         so_hieu: 41/2026/TT-BXD
         dieu: '12'
         tom_tat_thanh_phan: "Hồ sơ công bố hợp quy vật liệu xây dựng (dựa trên kết quả chứng nhận hợp quy của tổ chức được Bộ Xây dựng chỉ định đối với nhóm rủi ro cao Phụ lục II; hoặc chứng nhận/tự đánh giá đối với nhóm rủi ro trung bình Phụ lục III)."
@@ -1282,13 +1282,13 @@ thu_tuc:
       so_ngay_lam_viec: null
       don_vi: THEO_LOAI_HO_SO
       mo_ta: "Thực hiện theo trình tự, thời hạn kiểm tra nhà nước về chất lượng hàng hóa nhập khẩu dẫn chiếu tại Điều 8 và thủ tục công bố hợp quy tại Điều 12 Thông tư 41/2026/TT-BXD."
-      id_dieu: vb:41-2026-tt-bxd:d:8
+      id_dieu: vb:41-2026-tt-bxd:d:8:k:2
       so_hieu: 41/2026/TT-BXD
       dieu: '8'
     truong_hop_mien_giam:
       - loai_mien: THUA_NHAN_KET_QUA_DANH_GIA_SU_PHU_HOP_NUOC_NGOAI
         dieu_kien: "Được sử dụng kết quả đánh giá sự phù hợp của tổ chức chứng nhận, tổ chức thử nghiệm nước ngoài đã được thừa nhận theo pháp luật Việt Nam hoặc điều ước quốc tế mà Việt Nam là thành viên."
-        id_dieu: vb:41-2026-tt-bxd:d:12
+        id_dieu: vb:41-2026-tt-bxd:d:12:k:3
         so_hieu: 41/2026/TT-BXD
         dieu: '12'
         muc_dich_ap_dung: [KINH_DOANH_TIEU_THU, SAN_XUAT_NOI_BO, TAO_TAI_SAN_CO_DINH]
@@ -1297,7 +1297,7 @@ thu_tuc:
           - "Chứng chỉ/Báo cáo thử nghiệm của tổ chức đánh giá sự phù hợp nước ngoài thuộc diện thừa nhận song phương/đa phương"
       - loai_mien: NHOM_RUI_RO_TRUNG_BINH_TU_DANH_GIA
         dieu_kien: "Vật liệu xây dựng nhóm rủi ro trung bình (Phụ lục III) được phép công bố hợp quy dựa trên kết quả tự đánh giá của tổ chức, cá nhân trên cơ sở kết quả thử nghiệm của phòng thử nghiệm được công nhận/chỉ định."
-        id_dieu: vb:41-2026-tt-bxd:d:12
+        id_dieu: vb:41-2026-tt-bxd:d:12:k:2
         so_hieu: 41/2026/TT-BXD
         dieu: '12'
         muc_dich_ap_dung: [KINH_DOANH_TIEU_THU, SAN_XUAT_NOI_BO]

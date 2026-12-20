@@ -3,7 +3,7 @@ id: vat-lieu-xay-dung-nhap-khau
 title: "Vật liệu xây dựng nhập khẩu phổ biến"
 type: concept
 created: 2026-10-09
-updated: 2026-10-09
+updated: 2026-12-20
 key_sources:
   - 41-2026-tt-bxd
 related_concepts:
@@ -90,6 +90,15 @@ Phân loại chi tiết các **vật liệu xây dựng (VLXD)** nhập khẩu p
 - **Nhật, Hàn**: thiết bị vệ sinh
 - **EU, Mỹ**: xi măng chuyên dụng, gỗ công nghiệp
 - **Việt Nam**: xi măng, gạch nung
+
+## Nghĩa vụ quản lý chất lượng & kiểm tra nhập khẩu (`41/2026/TT-BXD`)
+
+- **Ghi nhãn & công khai nhãn (`Điều 4`):** Thực hiện ghi nhãn hàng hóa theo Chương IV Nghị định `37/2026/NĐ-CP`; sản phẩm thuộc nhóm rủi ro trung bình và nhóm rủi ro cao bán trên sàn thương mại điện tử phải niêm yết công khai hình ảnh nhãn hàng hóa và dấu hợp quy.
+- **Công bố hợp chuẩn / hợp quy (`Điều 5`, `Điều 11`–`Điều 12`):**
+  - **Nhóm rủi ro thấp (`khoản 2 Điều 5`):** Áp dụng hệ thống quản lý chất lượng phù hợp tiêu chuẩn công bố áp dụng, ghi nhãn theo `Điều 4` và tự nguyện công bố hợp chuẩn theo hướng dẫn tại `14/2026/TT-BKHCN` và `Điều 11`.
+  - **Nhóm rủi ro trung bình & rủi ro cao (`khoản 3 Điều 5`, `Điều 12`):** **Bắt buộc công bố hợp quy** (trừ sản phẩm sản xuất, chế tạo riêng cho công trình) và tuân thủ quy định tại `37/2026/NĐ-CP`, `22/2026/NĐ-CP`, `14/2026/TT-BKHCN`.
+- **Kiểm tra nhà nước khi nhập khẩu (`khoản 2 Điều 8`):** Hàng hóa nhập khẩu thuộc nhóm rủi ro cao do **Sở Xây dựng** làm Cơ quan kiểm tra nhà nước (theo địa phương đăng ký kinh doanh, đặt cơ sở/nhà máy, có cửa khẩu nhập hoặc nơi làm thủ tục hải quan) thực hiện trình tự kiểm tra theo Điều 82–83 `37/2026/NĐ-CP`.
+- **Tổ chức đánh giá sự phù hợp & giám định (`Điều 13`):** Phải đáp ứng điều kiện kinh doanh, đăng ký lĩnh vực hoạt động theo Chương V Nghị định `22/2026/NĐ-CP` và được Bộ Xây dựng đánh giá, chỉ định theo Điều 73–75 `37/2026/NĐ-CP` khi phục vụ quản lý nhà nước.
 
 ## Key sources
 

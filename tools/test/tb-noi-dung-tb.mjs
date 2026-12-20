@@ -301,6 +301,15 @@ t('riêng tư (#255): ẩn danh số C.O và tên NSX doanh nghiệp nhưng gi�
       && c2.includes('##DN##') && !c2.includes('Demo Nutri Corp') && c2.includes('HSD T3/2025') && !coDauHieuCaNhan(c2)
       && c3 === nsxNgay && !coDauHieuCaNhan(c3);
   })());
+t('riêng tư (#309): ẩn danh trọn tên NSX trước Sp. z o.o. và mảnh ".z o.o" sót lại sau ##DN##',
+  (() => {
+    const m1 = 'Thực phẩm bảo vệ sức khỏe mẫu, nhà sx Demo Pharma Sp. z o.o. (mục 1 Tờ khai)';
+    const m2 = 'Hàng mới 100% do ##DN##.z o.o sản xuất';
+    const c1 = lamSachQuyenRiengTu(m1);
+    const c2 = lamSachQuyenRiengTu(m2);
+    return c1.includes('nhà sx ##DN##') && !c1.includes('Demo Pharma') && !coDauHieuCaNhan(c1)
+      && c2 === 'Hàng mới 100% do ##DN## sản xuất' && !coDauHieuCaNhan(c2);
+  })());
 
 // ------------------------------------------------------------------ 6. đọc số hiệu trong PDF
 t('PDF: đọc được số hiệu trong văn bản', giaiMaSoHieuTrongVanBan('Số: 1005 /TB-TCHQ')[0] === 1005);

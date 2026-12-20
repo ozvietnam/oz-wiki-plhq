@@ -1,12 +1,13 @@
 # Ngữ cảnh hoạt động hiện tại — `oz-wiki-plhq`
 
-- **Cập nhật:** `20/12/2026` · **Nhánh gốc:** `main` (thu hoạch `#254/#255/#256`) · **Sổ đăng ký:** `3.594` văn bản (`817` tệp điều khoản đầy đủ, `901` trang wiki = `832` `sources` + `69` `concepts`, `991` tệp `tb-noi-dung`, `0` `THIEU_VAN_BAN`).
+- **Cập nhật:** `20/12/2026` · **Nhánh gốc:** `main` (thu hoạch `#254/#255/#256` & `#308/#309`) · **Sổ đăng ký:** `3.594` văn bản (`817` tệp điều khoản đầy đủ, `901` trang wiki = `832` `sources` + `69` `concepts`, `991` tệp `tb-noi-dung`, `0` `THIEU_VAN_BAN`).
 - **Tài liệu chuẩn song hành:** [LO-TRINH-HIEN-HANH.md](LO-TRINH-HIEN-HANH.md) · [roadmap.md](roadmap.md) (5 tầng nguồn lực) · [SO-DO-HE-THONG.md](SO-DO-HE-THONG.md).
 
 ## Kết quả mới nhất đã thu hoạch
 
-- **Thu hoạch `#254/#255/#256` (`20/12`):** đối chiếu hết `23` mục lệch từ `#254` (`793/793` nguồn A) — vá `4` tệp OCR/cụt nguồn A (`11/2026/TT-BXD`, `42/2026/TT-BCT`, `126/2026/TT-BQP`, `3176/QĐ-BCT`) và trích lại đủ khoản cho `54/2014/QH13` (`174` mục), `54/VBHN-VPQH` (`189` mục), đính chính `4` trang wiki (`11/2026/TT-BXD`, `95/2026/VBHN-TT-BCT`, `11/2017/TT-BCT`, `10/2022/TT-BTTTT`); từ `#255` (`988/988`) ẩn danh `10` tệp `tb-noi-dung` sót số C.O / `Nhà SX:` và khóa trong `tb-tchq.mjs`; từ `#256` (`2.569/2.575 = 99,8%`) vá `norm-graph-sqlite-adapter.mjs` bắt `TT_02` chậm nộp phạt `0,05%` (`15/2012 Đ78`), phân loại `QUYEN_MIEN` (`108/2025 Đ36`) và chặn hút nhầm thuế suất `15%/17%` hay giảm bảo lãnh `50%` vào `PHAN_TRAM_THUE`; cập nhật `plhq-bit768` (`12.262` mục, `recall 60/60 = 100%`).
-- **Radar & GPU đêm `.131`:** giữ rổ đêm `72g` (`#287/#288` A1 ngủ mơ Pha 2, `#289` kiểm wiki `72g`), `16g` (`#290/#291` benchmark nhúng `bge-m3`/`qwen3-embedding`), sẵn sàng nạp lại lô `16g`/`may-5060` mở giờ sau khi gộp PR.
+- **Thu hoạch `#308/#309` (`20/12`, nền `main@8395c188`):** từ `#308` (`793/793`, `6/6` bẫy, `768` khớp) vá lỗi cắt cụt điều khoản nguồn A qua trang/chú thích cho `211/2025/NĐ-CP` (trọn `Điều 6` `7` khoản), `41/2026/TT-BXD` (trọn `Điều 5/8/12` và cập nhật neo `khoản` tại `thu-tuc-chuyen-nganh.yaml`), `19/2026/VBHN-TT-BYT` (trọn `Điều 14` mốc `01/11/2028`), và chặn nuốt phụ lục `QCVN` (`115/2026/VBHN-TT-BNNMT` giữ đủ `6` `QCVN`); cập nhật `vat-lieu-xay-dung-nhap-khau` và `giay-phep-kinh-doanh-mat-ma`; từ `#309` (`994/994`, `6/6` bẫy, `tyLeDat=100%`) khóa sạch mảnh tên NSX quanh `##DN##` trên `1897`/`2473` trong `tb-tchq.mjs` (`0` PII / `991` tệp) và rõ nhãn `##DN##`/`##MST##` cho lượt soát sau; cập nhật `plhq-bit768` (`12.272` mục, `recall 60/60 = 100%`).
+- **Thu hoạch `#254/#255/#256` (`20/12`):** sửa `4` tệp nguồn A/OCR, bóc lại `54/2014` (`174`) & `54/VBHN` (`189`), đính chính `4` trang wiki, ẩn danh `10` tệp `tb-noi-dung`, và vá `norm-graph-sqlite-adapter.mjs` (`34/4.175` dòng).
+- **Radar & GPU `.131`:** `72g` giữ rổ đêm `#287/#288` (`A1` ngủ mơ), `#289` (`kiem-wiki 72g`); `16g` đang chạy `#290/#291` (`benchmark` nhúng `bge-m3`/`qwen3-embedding`).
 - **Chuẩn phiếu GPU (`#68+`):** mọi phiếu mới phải qua `node tools/tao-phieu-gpu-viec.mjs` (`--mo-ta-ceo` đời thường `0` tên card/mô hình/file, `--bo-thi-mat` nêu hậu quả nghiệp vụ thật, đủ `--vao`, `--ket-qua`, `--tong-hop`, vượt `6/6` bẫy tự chấm trước khi mở lô `16g`).
 
 ## Việc đang mở & hướng nối tiếp
