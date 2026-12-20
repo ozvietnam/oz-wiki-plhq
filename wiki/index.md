@@ -185,6 +185,7 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/05-2017-nd-cp]]
 - [[sources/05-2017-qh14]]
 - [[sources/05-2018-tt-bct]]
+- [[sources/05-2019-tt-bkhcn]]
 - [[sources/05-2020-tt-bct]]
 - [[sources/05-2022-tt-bct]]
 - [[sources/05-2022-tt-byt]]

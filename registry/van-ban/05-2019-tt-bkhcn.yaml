@@ -21,9 +21,9 @@ nguon:
 toan_van: raw/download/congbaocdn.chinhphu.vn/05-2019-tt-bkhcn.pdf
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'đối chiếu toàn văn PDF có lớp chữ Công báo số 731+732 ngày 05-09-2019 (8 trang, SHA-256 a30b6e9cfbb26f560a85920d6c59d8f8c56e2f27dff0faba39dd05bf1f6fac57) và thẻ vanban.chinhphu.vn (docid=197737): ban hành 26-06-2019; khoản 1 Điều 15 quy định hiệu lực từ 01-01-2021; khoản 2 Điều 15 làm hết hiệu lực TT 09/2007/TT-BKHCN và TT 14/2007/TT-BKHCN (chưa có trong sổ); NĐ 43/2017/NĐ-CP đã được thay thế bởi NĐ 37/2026/NĐ-CP từ 23-01-2026 nhưng chưa có điều khoản bãi bỏ trực tiếp TT 05/2019/TT-BKHCN'
+  pham_vi: 'đối chiếu toàn văn PDF có lớp chữ Công báo số 731+732 ngày 05-09-2019 (8 trang, SHA-256 a30b6e9cfbb26f560a85920d6c59d8f8c56e2f27dff0faba39dd05bf1f6fac57) và thẻ congbao.chinhphu.vn (29582) / vanban.chinhphu.vn (docid=197737) ngày 20-12-2026: ban hành 26-06-2019; khoản 1 Điều 15 quy định hiệu lực từ 01-01-2021; khoản 2 Điều 15 làm hết hiệu lực TT 09/2007/TT-BKHCN và TT 14/2007/TT-BKHCN. NĐ 43/2017/NĐ-CP đã hết hiệu lực từ 23-01-2026 theo điểm b khoản 4 Điều 97 NĐ 37/2026/NĐ-CP (trong đó Điều 35–48 NĐ 37/2026/NĐ-CP tiếp thu nhiều quy định về vị trí, bao bì, ngôn ngữ, định lượng từ TT 05/2019/TT-BKHCN; Điều 98 khoản 3–4 chuyển tiếp nhãn/bao bì cũ đến hết 22-01-2028). Lưu ý khoản 2 Điều 57 Luật Ban hành VBQPPL 64/2025/QH15 (sửa bởi khoản 22 Điều 1 Luật 87/2025/QH15): văn bản quy định chi tiết hết hiệu lực theo văn bản được hướng dẫn trừ trường hợp được công bố tiếp tục có hiệu lực — do trang Công báo/CSDLQG Chính phủ vẫn ghi hiệu lực từ 01-01-2021 và chưa đăng quyết định bãi bỏ hoặc công bố tiếp tục riêng, giữ CON_HIEU_LUC kèm cảnh báo HUONG_DAN_MO_COI để chờ công bố chính thức từ BKHCN.'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-12-19'
+  ngay: '2026-12-20'
   boi: antigravity@ozvietnam
   dieu_khoan:
     - dieu: 1
@@ -38,8 +38,16 @@ xac_minh:
       noi_dung: 'Điều 3. Phân biệt bao bì chứa đựng hàng hóa không phải bao bì thương phẩm với bao bì thương phẩm (khoản 5 Điều 3 Nghị định số 43/2017/NĐ-CP) 1. Các loại bao bì sau đây không gọi là bao bì thương phẩm: a) Bao bì được sử dụng với mục đích để lưu giữ, vận chuyển, bảo quản hàng hóa đã có nhãn hàng hóa; b) Túi đựng hàng hóa khi mua hàng; c) Bao bì dùng để đựng hàng hóa dạng rời, hàng hóa bán lẻ.'
       trang_pdf: 2
       sha256_pdf: a30b6e9cfbb26f560a85920d6c59d8f8c56e2f27dff0faba39dd05bf1f6fac57
+    - dieu: 4
+      noi_dung: 'Điều 4. Vị trí nhãn hàng hóa (Điều 4 Nghị định số 43/2017/NĐ-CP) 1. Những nội dung bắt buộc phải ghi trên nhãn hàng hóa không cần thể hiện tập trung trên nhãn, có thể ghi trên vị trí khác của hàng hoá, bảo đảm khi quan sát có thể nhận biết được dễ dàng, đầy đủ mà không phải tháo rời các chi tiết, các phần của hàng hóa. Những nội dung bắt buộc đó là một phần của nhãn hàng hóa.'
+      trang_pdf: 3
+      sha256_pdf: a30b6e9cfbb26f560a85920d6c59d8f8c56e2f27dff0faba39dd05bf1f6fac57
     - dieu: 5
       noi_dung: 1. Ngôn ngữ trình bày trên nhãn hàng hóa không phải dịch tất cả nội dung bằng tiếng Việt ra ngôn ngữ khác. Nếu dịch ra ngôn ngữ khác thì nội dung ngôn ngữ khác phải bảo đảm cho người đọc hiểu tương ứng với nội dung tiếng Việt. 2. Những nội dung không phải nội dung bắt buộc mà thể hiện bằng ngôn ngữ khác không được làm hiểu sai lệch bản chất, công dụng của hàng hóa và không được làm hiểu sai nội dung khác của nhãn hàng hoá.
+      trang_pdf: 4
+      sha256_pdf: a30b6e9cfbb26f560a85920d6c59d8f8c56e2f27dff0faba39dd05bf1f6fac57
+    - dieu: 6
+      noi_dung: 'Điều 6. Ghi tên và địa chỉ tổ chức, cá nhân chịu trách nhiệm về hàng hóa (khoản 1, khoản 3, khoản 6 Điều 12 Nghị định số 43/2017/NĐ-CP) 1. Tên riêng của tổ chức, cá nhân và địa danh ghi trên nhãn hàng hóa không được viết tắt, từ chỉ đơn vị hành chính có thể viết tắt. Ví dụ: “xã” là X; “phường” là P; “huyện” là H; “quận” là Q; “thành phố” là TP; “tỉnh” là T.'
       trang_pdf: 4
       sha256_pdf: a30b6e9cfbb26f560a85920d6c59d8f8c56e2f27dff0faba39dd05bf1f6fac57
     - dieu: 7
@@ -50,6 +58,10 @@ xac_minh:
       noi_dung: Điều 8. Ghi thành phần trên nhãn hàng hóa (khoản 1 Điều 16 Nghị định số 43/2017/NĐ-CP) 1. Trường hợp tên của thành phần được ghi trên nhãn hàng hóa để gây sự chú ý đối với hàng hóa thì thành phần đó bắt buộc phải ghi định lượng, việc ghi định lượng không bắt buộc phải ghi kèm theo vị trí của thành phần mà có thể ghi trong các mục khác của nhãn.
       trang_pdf: 5
       sha256_pdf: a30b6e9cfbb26f560a85920d6c59d8f8c56e2f27dff0faba39dd05bf1f6fac57
+    - dieu: 9
+      noi_dung: Điều 9. Ghi thông số kỹ thuật, thông tin cảnh báo trên nhãn hàng hóa (khoản 5 Điều 17 Nghị định số 43/2017/NĐ-CP) Tổ chức, cá nhân chịu trách nhiệm về hàng hóa ghi giá trị dinh dưỡng trên nhãn hàng hóa phải bảo đảm phù hợp với tiêu chuẩn công bố áp dụng và tuân thủ quy định của pháp luật có liên quan. Nếu ghi một giá trị dinh dưỡng cụ thể thì ghi giá trị trung bình của khoảng giá trị dinh dưỡng. Giá trị trung bình để công bố dinh dưỡng là giá trị khối lượng trung bình của các giá trị đặc trưng thu được từ phép phân tích các mẫu sản phẩm đại diện cho sản phẩm cần ghi nhãn.
+      trang_pdf: 6
+      sha256_pdf: a30b6e9cfbb26f560a85920d6c59d8f8c56e2f27dff0faba39dd05bf1f6fac57
     - dieu: 10
       noi_dung: Điều 10. Ghi nhãn thực phẩm biến đổi gen trên nhãn hàng hóa (khoản 5 Phụ lục I ban hành kèm theo Nghị định số 43/2017/NĐ-CP) Điểm e khoản 5 Phụ lục I ban hành kèm theo Nghị định số 43/2017/NĐ-CP áp dụng trong trường hợp thực phẩm có chứa sinh vật biến đổi gen, sản phẩm của sinh vật biến đổi gen có ít nhất một thành phần nguyên liệu biến đổi gen lớn hơn năm phần trăm (5%) tổng nguyên liệu được sử dụng để sản xuất thực phẩm.
       trang_pdf: 6
@@ -58,12 +70,24 @@ xac_minh:
       noi_dung: Điều 11. Ghi nhãn hóa chất gia dụng (khoản 15 Phụ lục I ban hành kèm theo Nghị định số 43/2017/NĐ-CP) Điểm e khoản 15 Phụ lục I ban hành kèm theo Nghị định số 43/2017/NĐ-CP áp dụng đối với những hàng hóa là hóa chất gia dụng phải thực hiện thủ tục đăng ký lưu hành theo quy định của pháp luật chuyên ngành.
       trang_pdf: 6
       sha256_pdf: a30b6e9cfbb26f560a85920d6c59d8f8c56e2f27dff0faba39dd05bf1f6fac57
+    - dieu: 12
+      noi_dung: 'Điều 12. Ghi định lượng hàng hóa trên nhãn hàng hóa (điểm 2 khoản 1 và điểm 3 khoản 2 Phụ lục II ban hành kèm theo Nghị định số 43/2017/NĐ-CP) 1. Đơn vị đo thể tích ghi trên nhãn hàng hóa là: lít (l), mililit (ml); microlit (µl).'
+      trang_pdf: 6
+      sha256_pdf: a30b6e9cfbb26f560a85920d6c59d8f8c56e2f27dff0faba39dd05bf1f6fac57
     - dieu: 13
       noi_dung: Điều 13. Ghi ngày sản xuất, hạn sử dụng trên nhãn hàng hóa (khoản 1 Phụ lục III ban hành kèm theo Nghị định số 43/2017/NĐ-CP) Hàng hóa nhập khẩu mà thông tin ngày sản xuất và hạn sử dụng trên nhãn gốc được ghi bằng ký tự chữ thì doanh nghiệp có thể chú thích các ký tự chữ này trên nhãn phụ sản phẩm mà không cần phải ghi lại “NSX” và “HSD” theo ký tự số.
+      trang_pdf: 7
+      sha256_pdf: a30b6e9cfbb26f560a85920d6c59d8f8c56e2f27dff0faba39dd05bf1f6fac57
+    - dieu: 14
+      noi_dung: Điều 14. Ghi thành phần, thành phần định lượng của hàng hóa trên nhãn hàng hóa (điểm 1 khoản 1 Phụ lục IV ban hành kèm theo Nghị định số 43/2017/NĐ-CP) Mục 1 khoản 1 Phụ lục IV ban hành kèm theo Nghị định số 43/2017/NĐ-CP không áp dụng trong trường hợp nước được sử dụng làm dung môi để mạ băng, bảo quản sản phẩm, được bỏ đi sau khi sử dụng sản phẩm.
       trang_pdf: 7
       sha256_pdf: a30b6e9cfbb26f560a85920d6c59d8f8c56e2f27dff0faba39dd05bf1f6fac57
     - dieu: 15
       noi_dung: Điều 15. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2021. Khuyến khích tổ chức, cá nhân, doanh nghiệp áp dụng quy định của Thông tư này trước ngày có hiệu lực thi hành.
       trang_pdf: 7
       sha256_pdf: a30b6e9cfbb26f560a85920d6c59d8f8c56e2f27dff0faba39dd05bf1f6fac57
-ghi_chu: 'Hướng dẫn ghi nhãn hàng hóa (kể cả hàng nhập khẩu tại Điều 2, 3, 13); cần đối chiếu cùng Nghị định 37/2026/NĐ-CP (hiệu lực từ 23/01/2026 thay thế NĐ 43/2017/NĐ-CP). Giải quyết thẻ [miss] #1216.'
+    - dieu: 16
+      noi_dung: Điều 16. Trách nhiệm thi hành 1. Tổng cục trưởng Tổng cục Tiêu chuẩn Đo lường Chất lượng tổ chức triển khai, hướng dẫn thực hiện Thông tư này. 2. Trong quá trình thực hiện, nếu có vướng mắc phát sinh, đề nghị các cơ quan, tổ chức, cá nhân và doanh nghiệp kịp thời phản ánh bằng văn bản về Bộ Khoa học và Công nghệ để được hướng dẫn hoặc nghiên cứu sửa đổi, bổ sung cho phù hợp. 3. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và tổ chức, cá nhân, doanh nghiệp liên quan có trách nhiệm thi hành Thông tư này./.
+      trang_pdf: 8
+      sha256_pdf: a30b6e9cfbb26f560a85920d6c59d8f8c56e2f27dff0faba39dd05bf1f6fac57
+ghi_chu: 'Hướng dẫn ghi nhãn hàng hóa (kể cả hàng nhập khẩu tại Điều 2, 3, 6, 13); phần lớn nội dung cốt lõi đã được tiếp thu vào Chương IV (Điều 35–55) Nghị định 37/2026/NĐ-CP (hiệu lực từ 23/01/2026, bãi bỏ NĐ 43/2017/NĐ-CP theo điểm b khoản 4 Điều 97; chuyển tiếp nhãn/bao bì cũ đến hết 22/01/2028 theo khoản 3–4 Điều 98). Cần theo dõi công bố chính thức của Bộ KH&CN theo khoản 2 Điều 57 Luật 64/2025/QH15 (sửa bởi Luật 87/2025/QH15). Giải quyết thẻ [miss] #1216.'
