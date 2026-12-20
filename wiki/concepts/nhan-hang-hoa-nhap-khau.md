@@ -3,9 +3,10 @@ id: nhan-hang-hoa-nhap-khau
 title: Nhãn hàng hóa nhập khẩu và nhãn phụ tiếng Việt
 type: concept
 created: 2026-10-04
-updated: 2026-11-25
+updated: 2026-12-20
 key_sources:
   - 37-2026-nd-cp
+  - 05-2019-tt-bkhcn
   - 755-tchq-gsql-2020
 related_concepts:
   - muc-do-rui-ro-hang-hoa
@@ -44,6 +45,7 @@ Từ ngày **23/01/2026**, quy định về **ghi nhãn hàng hóa và nhãn ph�
 ## Key sources
 
 - `37/2026/NĐ-CP` ([[sources/37-2026-nd-cp]]) — Chương III (Điều 35–52, trọng tâm Điều 39–42 về ngôn ngữ và nhãn phụ), Chương IV (nhãn điện tử) và Điều 97–98 (hiệu lực & chuyển tiếp).
+- [[sources/05-2019-tt-bkhcn]] (`05/2019/TT-BKHCN`) — Quy định chi tiết kỹ thuật cũ hướng dẫn `43/2017/NĐ-CP` (bao bì hàng rời không phải bao bì thương phẩm, vị trí nhãn, chú thích NSX/HSD chữ `MFG`/`EXP`, nước mạ băng thủy sản). Cần lưu ý `43/2017/NĐ-CP` đã hết hiệu lực từ `23/01/2026` theo khoản 4 Điều 97 `37/2026/NĐ-CP` (chiếu theo khoản 2 Điều 57 Luật Ban hành VBQPPL 2025, hiệu lực của thông tư hướng dẫn phụ thuộc vào công bố của cơ quan ban hành; nhiều quy tắc cốt lõi đã được tiếp thu vào Điều 35–48 NĐ `37/2026/NĐ-CP`, còn nhãn cũ được chuyển tiếp tối đa đến `22/01/2028` theo Điều 98).
 - [[sources/755-tchq-gsql-2020]] — Công văn hướng dẫn xử lý vi phạm ghi nhãn, giả xuất xứ Việt Nam trong kiểm tra hải quan.
 
 ## Related concepts

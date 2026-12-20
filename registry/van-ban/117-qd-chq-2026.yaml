@@ -30,9 +30,9 @@ xac_minh:
   hieu_luc_da_doi_chieu: false
   chan:
     ma: THIEU_PDF_A
-    ngay: '2026-12-03'
-    viec_tiep: 'Đã có PDF bản ký số gốc 28 trang (nguồn thứ cấp); đã rà soát lại ngày 03-12-2026 toàn bộ 37 chuyên trang customs.gov.vn (lay_van_ban), tim-kiem-toan-van (chỉ có tin bài tóm tắt aid=215364, 215101 không đính kèm PDF), mof.gov.vn, vbpl.vn, vanban.chinhphu.vn và congbao.chinhphu.vn: quy trình nội bộ này chưa công bố toàn văn trên nguồn bậc A.'
-  ngay: '2026-12-03'
+    ngay: '2026-12-20'
+    viec_tiep: 'Đã có PDF bản ký số gốc 28 trang (nguồn thứ cấp); đã rà soát lại ngày 20-12-2026 toàn bộ customs.gov.vn (/bridge?url=/customs/api/lay_van_ban trả 404; aid=215364, 215101 không đính kèm PDF trong CSV/tìm kiếm), mof.gov.vn, vbpl.vn, vanban.chinhphu.vn và congbao.chinhphu.vn: quy trình nội bộ này chưa công bố toàn văn PDF trên nguồn bậc A.'
+  ngay: '2026-12-20'
   boi: antigravity@ozvietnam
   dieu_khoan:
     - dieu: 1
