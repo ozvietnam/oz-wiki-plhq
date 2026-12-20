@@ -14,6 +14,6 @@
 
 ## Chuỗi việc ưu tiên sắp tới
 
-1. **Cập nhật sau thu hoạch (`20/12`):** vận hành trạm Hải quan (`PR #1232`), nạp nguồn A `05/2019/TT-BKHCN`, mở rộng `tb-noi-dung` lên `992` tệp (`#232`) và xếp lô mở giờ `16g` (`6/6` bẫy) kiểm định sau bổ sung.
+1. **Cập nhật sau thu hoạch (`20/12`):** vận hành trạm Hải quan (`PR #1232`), nạp nguồn A `05/2019/TT-BKHCN`, mở rộng `tb-noi-dung` lên `991` tệp (`#232`) và xếp lô mở giờ `16g` (`6/6` bẫy) kiểm định sau bổ sung.
 2. **Rà soát hiệu lực cuối năm (`<= 60` ngày):** kiểm tra thực địa nguồn A để chuyển `tinh_trang` nhóm văn bản hết hiệu lực ngày `31/12/2026` (`08/2023/TT-BCT`, `11/2018/TT-BTTTT`, `12/2018/TT-BCT`...) và theo dõi công bố chính thức cho `05/2019`, `117/QĐ-CHQ`, `2123/QĐ-CHQ`.
 3. **Đẩy mạnh A3–A4 & C1 (Tầng 2 + Tầng 4):** tiếp tục xả nguồn A/OCR scan, đóng gói tiền lệ `TB-TCHQ`/`TB-CHQ` (`#232`) từ `data/customs/` và chuẩn bị phương án tách nhị phân `raw/` (chỉ thực hiện khi có phê duyệt riêng trước khi chạm lịch sử Git).

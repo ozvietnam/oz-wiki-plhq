@@ -32,7 +32,7 @@ tags:
 **Thông tư số 05/2019/TT-BKHCN** ngày **26/06/2019** do Bộ Khoa học và Công nghệ (BKHCN) ban hành, có hiệu lực từ **01/01/2021**, gồm **3 chương, 16 điều**, quy định chi tiết một số điều của [[sources/43-2017-nd-cp|Nghị định 43/2017/NĐ-CP]] về nhãn hàng hóa (phân biệt bao bì không phải bao bì thương phẩm, vị trí nhãn, ngôn ngữ trình bày, cách ghi tên/địa chỉ, ngày sản xuất, hạn sử dụng, thành phần, định lượng và ghi nhãn thực phẩm biến đổi gen, hóa chất gia dụng).
 
 > [!WARNING] Đối chiếu hiệu lực sau Nghị định 37/2026/NĐ-CP (`23/01/2026`) & Luật Ban hành VBQPPL 2025
-> Từ ngày **23/01/2026**, văn bản được hướng dẫn là `43/2017/NĐ-CP` đã hết hiệu lực toàn bộ theo điểm b khoản 4 Điều 97 **[[sources/37-2026-nd-cp|Nghị định 37/2026/NĐ-CP]]** (nội dung cốt lõi về bao bì, ngôn ngữ, vị trí nhãn, ghi định lượng và nhãn phụ được tiếp thu tại Chương III, Điều 35–48 Nghị định 37/2026/NĐ-CP; hàng hóa/nhãn đúng chuẩn cũ được chuyển tiếp theo khoản 3–4 Điều 98 đến hết hạn sử dụng hoặc tối đa **22/01/2028** đối với nhãn/bao bì đã in trước 23/01/2026). Theo khoản 2 Điều 57 Luật Ban hành VBQPPL năm 2025 (Luật số 64/2025 sửa đổi bởi Luật số 87/2025), văn bản quy định chi tiết hết hiệu lực theo văn bản được hướng dẫn trừ trường hợp có văn bản hành chính công bố tiếp tục có hiệu lực đăng Công báo/CSDLQG. Do Cổng Công báo và Cổng TTĐT Chính phủ (`docid=197737`, đối chiếu `20/12/2026`) vẫn hiển thị hiệu lực từ `01/01/2021` và chưa đăng thông báo bãi bỏ hoặc công bố tiếp tục riêng, sổ đăng ký giữ `CON_HIEU_LUC` kèm cảnh báo hướng dẫn mồ côi để tránh áp dụng đơn độc tách rời Nghị định 37/2026/NĐ-CP.
+> Từ ngày **23/01/2026**, văn bản được hướng dẫn là `43/2017/NĐ-CP` đã hết hiệu lực toàn bộ theo điểm b khoản 4 Điều 97 **[[sources/37-2026-nd-cp|Nghị định 37/2026/NĐ-CP]]** (nội dung cốt lõi về bao bì, ngôn ngữ, vị trí nhãn, ghi định lượng và nhãn phụ được tiếp thu tại **Chương IV — Ghi nhãn hàng hóa**, Điều 35–55 Nghị định 37/2026/NĐ-CP; hàng hóa/nhãn đúng chuẩn cũ được chuyển tiếp theo khoản 3–4 Điều 98 Chương VIII đến hết hạn sử dụng hoặc tối đa **22/01/2028** đối với nhãn/bao bì đã in trước 23/01/2026). Theo khoản 2 Điều 57 Luật Ban hành VBQPPL năm 2025 (Luật số 64/2025 sửa đổi bởi Luật số 87/2025), văn bản quy định chi tiết hết hiệu lực theo văn bản được hướng dẫn trừ trường hợp có văn bản hành chính công bố tiếp tục có hiệu lực đăng Công báo/CSDLQG. Do Cổng Công báo và Cổng TTĐT Chính phủ (`docid=197737`, đối chiếu `20/12/2026`) vẫn hiển thị hiệu lực từ `01/01/2021` và chưa đăng thông báo bãi bỏ hoặc công bố tiếp tục riêng, sổ đăng ký giữ `CON_HIEU_LUC` kèm cảnh báo hướng dẫn mồ côi để tránh áp dụng đơn độc tách rời Nghị định 37/2026/NĐ-CP.
 
 ## Tình trạng hiệu lực
 
@@ -63,7 +63,7 @@ tags:
 - **Điều 3 (Bao bì không phải bao bì thương phẩm):** Loại trừ 3 loại bao bì khỏi bao bì thương phẩm: bao bì lưu giữ/vận chuyển/bảo quản hàng đã có nhãn, túi đựng khi mua hàng, và bao bì đựng hàng rời/bán lẻ. Container, hầm tàu, xi téc chở hàng rời/lỏng/khí không bao bì không phải dán nhãn nhưng **phải có hồ sơ, tài liệu kèm theo bằng tiếng Việt** (nếu bằng tiếng khác thì doanh nghiệp nhập khẩu phải có bản dịch tiếng Việt kèm theo — tương ứng khoản 3 Điều 35 NĐ `37/2026/NĐ-CP`).
 - **Điều 4 (Vị trí nhãn hàng hóa):** Nội dung bắt buộc không nhất thiết tập trung tại một chỗ nếu quan sát dễ dàng, đầy đủ mà không phải tháo rời chi tiết (như số khung, số VIN, NSX/HSD in dưới đáy chai). Hàng vừa có bao bì ngoài vừa có bao bì trực tiếp bên trong chỉ phải ghi nhãn đầy đủ cho cả hai khi tách bán lẻ gói nhỏ bên trong; bao bì ngoài trong suốt nhìn rõ nhãn bên trong không bắt buộc ghi nhãn ngoài (tương ứng Điều 36 NĐ `37/2026/NĐ-CP`).
 - **Điều 5 (Ngôn ngữ trình bày):** Không bắt buộc dịch toàn bộ tiếng Việt ra ngôn ngữ khác; nội dung tự nguyện bằng tiếng nước ngoài không được làm hiểu sai lệch bản chất, công dụng. Tên nước/vùng lãnh thổ không phiên âm tiếng Việt có nghĩa (như Indonesia, Singapore) được giữ nguyên tên quốc tế; Russia hay Germany phải dịch là Nga, Đức.
-- **Điều 6 (Tên và địa chỉ tổ chức, cá nhân):** Tên riêng và địa danh không được viết tắt, trừ đơn vị hành chính (`X`, `P`, `H`, `Q`, `TP`, `T`). Hàng hóa nhập khẩu lưu thông tại Việt Nam ghi tên, địa chỉ nhà sản xuất và nhà nhập khẩu (từ `23/01/2026`, cần đối chiếu quy định xuất xứ/tên địa chỉ hiện hành tại Chương III NĐ `37/2026/NĐ-CP`). Hàng san chia, sang chiết chỉ thực hiện khi được nhà sản xuất gốc cho phép; hàng lắp ráp hoàn chỉnh từ nhiều linh kiện nhập khẩu/trong nước ghi tên, địa chỉ cơ sở chịu trách nhiệm lắp ráp, địa chỉ lắp ráp và xuất xứ.
+- **Điều 6 (Tên và địa chỉ tổ chức, cá nhân):** Tên riêng và địa danh không được viết tắt, trừ đơn vị hành chính (`X`, `P`, `H`, `Q`, `TP`, `T`). Hàng hóa nhập khẩu lưu thông tại Việt Nam ghi tên, địa chỉ nhà sản xuất và nhà nhập khẩu (từ `23/01/2026`, cần đối chiếu quy định tên, địa chỉ và xuất xứ hiện hành tại **Chương IV** NĐ `37/2026/NĐ-CP`). Hàng san chia, sang chiết chỉ thực hiện khi được nhà sản xuất gốc cho phép; hàng lắp ráp hoàn chỉnh từ nhiều linh kiện nhập khẩu/trong nước ghi tên, địa chỉ cơ sở chịu trách nhiệm lắp ráp, địa chỉ lắp ráp và xuất xứ.
 - **Điều 7 & Điều 13 (Ngày sản xuất, hạn sử dụng):**
   - Hàng san chia, sang chiết, nạp, đóng gói lại phải ghi đủ **3 mốc**: ngày sản xuất, ngày san chia/sang chiết/đóng gói (không viết tắt) và hạn sử dụng (tương ứng khoản 3 Điều 46 NĐ `37/2026/NĐ-CP`).
   - Hàng nhập khẩu có NSX/HSD bằng ký tự chữ trên nhãn gốc được **chú thích ký tự chữ** trên nhãn phụ mà không cần ghi lại "NSX"/"HSD" dạng số (ví dụ: `MFG 20 Jan 2020`, `EXP 20 Feb 2022` → chú thích `Jan=01, Feb=02… Dec=12`).
@@ -85,7 +85,7 @@ tags:
 | Điều 3 (container, xi téc hàng rời kèm chứng từ tiếng Việt) | Khoản 3 Điều 35 | Tiếp tục áp dụng trực tiếp theo NĐ `37/2026/NĐ-CP` |
 | Điều 4 (vị trí nhãn, bao bì ngoài & bao bì trực tiếp) | Khoản 1–2 Điều 36 | Đã được luật hóa trực tiếp vào Nghị định mới |
 | Điều 7 (3 mốc NSX, ngày san chiết, HSD) | Khoản 3 Điều 46 | Đã được luật hóa vào Nghị định mới |
-| Điều 5, 6, 8–14 (ngôn ngữ, chú thích ký tự chữ `MFG`/`EXP`, Codex `<= 0,5g/100g`, mạ băng thủy sản) | Chương III NĐ `37/2026/NĐ-CP` & Điều 98 khoản 3–4 | Dùng kết hợp để chuẩn hóa nhãn phụ/hồ sơ và hưởng chuyển tiếp nhãn/bao bì in trước `23/01/2026` đến hết `22/01/2028`; theo dõi thông báo mới của Bộ KH&CN |
+| Điều 5, 6, 8–14 (ngôn ngữ, chú thích ký tự chữ `MFG`/`EXP`, Codex `<= 0,5g/100g`, mạ băng thủy sản) | **Chương IV** NĐ `37/2026/NĐ-CP` (Điều 35–55) & Điều 98 khoản 3–4 (Chương VIII) | Dùng kết hợp để chuẩn hóa nhãn phụ/hồ sơ và hưởng chuyển tiếp nhãn/bao bì in trước `23/01/2026` đến hết `22/01/2028`; theo dõi thông báo mới của Bộ KH&CN |
 
 ## Căn cứ pháp lý
 
@@ -99,7 +99,7 @@ tags:
 
 ## Related sources
 
-- `37-2026-nd-cp` — Chương III–IV & Điều 97–98 (hiệu lực, chuyển tiếp nhãn hàng hóa)
+- `37-2026-nd-cp` — Chương IV (Điều 35–55 về ghi nhãn hàng hóa & nhãn điện tử) và Chương VIII (Điều 97–98 về hiệu lực, chuyển tiếp)
 - `43-2017-nd-cp` — Văn bản gốc được hướng dẫn (đã hết hiệu lực từ 23/01/2026)
 
 ## Open questions

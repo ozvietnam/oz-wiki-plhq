@@ -6,7 +6,7 @@
 
 | Hạng mục | Thực đo hiện tại | Tài liệu chuẩn liên quan |
 |---|---|---|
-| **Sổ đăng ký văn bản** | **3.594** tệp YAML (`registry/van-ban/`), `817` tệp điều khoản, `901` trang wiki (`832` `sources` + `69` `concepts`), `992` tệp `tb-noi-dung` (`#232`) | [`docs/luoc-do-so-dang-ky.md`](luoc-do-so-dang-ky.md) |
+| **Sổ đăng ký văn bản** | **3.594** tệp YAML (`registry/van-ban/`), `817` tệp điều khoản, `901` trang wiki (`832` `sources` + `69` `concepts`), `991` tệp `tb-noi-dung` (`#232`) | [`docs/luoc-do-so-dang-ky.md`](luoc-do-so-dang-ky.md) |
 | **Lược đồ gói dữ liệu máy (`dist/`)** | **`1.10.0`** (`17` tệp JSON + `manifest.json` chuẩn `lop-kho@1` + `SHA256SUMS` phát hành qua Releases) | [`docs/tich-hop.md`](tich-hop.md), [`docs/mau-tich-hop-he-sinh-thai.md`](mau-tich-hop-he-sinh-thai.md) |
 | **Kiến trúc & ranh giới `0%` trùng `hs-code-api`** | Phân vai tuyệt đối giữa `oz-wiki-plhq` ↔ `hs-code-api` ↔ Cổng MCP `ozplugin` | [`docs/SO-DO-HE-THONG.md`](SO-DO-HE-THONG.md) |
 | **Cổng MCP & CLI tra cứu PLHQ** | `8` tools + `6` resources JSON-RPC 2.0 thuần Node (`0` thư viện ngoài mới) | [`docs/mcp-server.md`](mcp-server.md) |
@@ -20,7 +20,7 @@
 - **A1 (Ngủ mơ Pha 2 & Kiểm wiki — `#1124`):** Đã thu hoạch các đợt kiểm GPU `#141`, `#143`, `#162`, `#163`, `#185`, `#193`, `#198` (đính chính loạt trang theo nguồn A qua `#1207`, `#1213`, `#1228`, `#1230`), nạp `11` văn bản `[miss]` (`#1229`) và xóa điểm mù văn bản nền tảng (`13/2020`, `46/2022`, `32/2026`); tiếp tục mở rộng đề xuất hồ sơ wiki (`PROV-O` + khớp `SHA-256`).
 - **A2 (Đồ thị sửa đổi cấp Điều):** Tiếp tục bóc cạnh cấp Điều và xử lý cảnh báo biến động điều từ nguồn A.
 - **A3 (Tự tải toàn văn — `#1125`):** Đã tích hợp `Kit PR #115` giải mã bảng OTSL/HTML xuyên trang & kiểm ô CAS (`#1211`); tiếp tục xả lô PDF scan quy phạm và văn bản bổ sung.
-- **A4 (Tiền lệ TB-TCHQ — `#232`):** Đã thu hoạch đợt lọc PII (`#1210`) và trích xuất bổ sung `59` tệp sạch `0%` PII (`37` `tracuuhs` + `22` `LV313`, nâng tổng lên `992` tệp / `934` `ok`); tiếp tục xả phần `.tif` và `TB-CHQ` 2025–2026 để đóng gói sang `hs-code-api`.
+- **A4 (Tiền lệ TB-TCHQ — `#232`):** Đã thu hoạch đợt lọc PII (`#1210`) và trích xuất bổ sung `58` tệp sạch `0%` PII (`37` `tracuuhs` + `21` `LV313`, nâng tổng lên `991` tệp / `933` `ok`); tiếp tục xả phần `.tif` và `TB-CHQ` 2025–2026 để đóng gói sang `hs-code-api`.
 
 ### Mũi 2 — Nhúng ngữ nghĩa ngoại tuyến `bit768` (`B`)
 - Dùng đầu nối [`tools/lib/adapters/embed-bit768-adapter.mjs`](../tools/lib/adapters/embed-bit768-adapter.mjs) nhúng điểm neo điều khoản và trang wiki (`12.272` mục) bằng `gpu-5060/nomic-embed-text-v2-moe:latest`, cập nhật gia tăng sau mỗi đợt wiki/điều khoản mới.
