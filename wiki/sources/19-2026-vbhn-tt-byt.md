@@ -40,7 +40,7 @@ tags:
 | **Văn bản gốc được hợp nhất** | `[[sources/07-2022-tt-byt]]` (`07/2022/TT-BYT` ngày `05/09/2022`, hiệu lực từ `01/11/2022`; thay thế `08-2010-tt-byt`) |
 | **Văn bản sửa đổi, bổ sung cấu thành** | `[[sources/44-2026-tt-byt]]` (`44/2026/TT-BYT` ngày `01/11/2026`, hiệu lực thi hành từ `01/11/2026`) — sửa đổi lộ trình tại `khoản 3 Điều 14` và bổ sung trách nhiệm công khai danh mục BE tại `Điều 17` |
 | **Tình trạng hiện hành** | Còn hiệu lực (`CON_HIEU_LUC`) *(văn bản hợp nhất dùng cho tra cứu thống nhất)* |
-| **Phạm vi kết cấu** | **5 Chương, 17 Điều + 7 Phụ lục (`Phụ lục I` – `Phụ lục VII`)** *(tổng `38` trang PDF gốc; `.dieu.jsonl` có `17` mục `Điều 1`–`Điều 17`)* |
+| **Phạm vi kết cấu** | **5 Chương, 17 Điều + 7 Phụ lục (`Phụ lục I` – `Phụ lục VII`)** *(tổng `38` trang PDF gốc; `.dieu.jsonl` có `86` mục điều/khoản `Điều 1`–`Điều 17`)* |
 
 ## Bảng đối chiếu điểm sửa đổi mới nhất trong VBHN (`[[sources/44-2026-tt-byt]]`)
 
@@ -82,7 +82,7 @@ tags:
 ## Nguồn gốc & Kiểm chứng tệp gốc
 
 - **PDF gốc:** `raw/download/datafiles.chinhphu.vn/19-2026-vbhn-tt-byt.pdf` — **`1,305,400` bytes**, **`38` trang**, SHA-256: `8cdb9b5f7f6761aa4c3f76306e9ada58b285e9d78a0f9a1a0b78e96e12a156a1` (bản PDF ký số có lớp chữ `pdftotext` dung lượng `123,283` bytes; không có tệp `.ocr.txt` trong `raw/ocr/`).
-- **Tệp điều khoản bóc tách:** `data/dieu-khoan-day-du/19-2026-vbhn-tt-byt.dieu.jsonl` — đã nâng cấp trích xuất lossless **86 mục** điều/khoản (bảo toàn trọn vẹn `Điều 14` gồm khoản `1`, `2`, `3` với mốc `01/11/2028` xuyên trang `15`–`17`); toàn văn `7` Phụ lục nằm ở các trang `19`–`38` của PDF gốc.
+- **Tệp điều khoản bóc tách:** `data/dieu-khoan-day-du/19-2026-vbhn-tt-byt.dieu.jsonl` — đã nâng cấp trích xuất lossless **86 mục** điều/khoản (bảo toàn trọn vẹn `Điều 14` gồm khoản `1`, `2`, `3` với mốc `01/11/2028` xuyên trang `15`–`16`); toàn văn `7` Phụ lục nằm ở các trang `19`–`38` của PDF gốc.
 - **Đối chiếu ảnh PDF gốc & lớp chữ `pdftotext`:** Đã rà toàn văn lớp chữ `pdftotext` và kiểm tra trực tiếp ảnh PNG các trang `1`, `16`, `19`; xác nhận chính xác bảng `Phụ lục I` gồm `26` hoạt chất và chữ ký xác thực ngày `16/11/2026` của Thứ trưởng Đỗ Xuân Tuyên.
 
 ## Câu hỏi mở / Điểm cần lưu ý khi tra cứu

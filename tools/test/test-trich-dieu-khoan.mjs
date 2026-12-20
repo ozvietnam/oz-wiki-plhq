@@ -617,4 +617,29 @@ test('phanTichCacKhoiDieu chống rò quote OCR mở đầu, bắt Điều N+1 s
   assert.ok(!blocks.some((b) => b.segments.some((s) => s.text.includes('Gia hạn thời hạn kiểm tra'))));
 });
 
+test('phanTichCacKhoiDieu không cắt cụt khi Mục/Chương dẫn chiếu gãy dòng và dừng trước quốc hiệu QCVN đính kèm', () => {
+  const blocks = phanTichCacKhoiDieu([
+    [
+      'Điều 1. Phạm vi điều chỉnh quy định quản lý chất lượng hàng hóa vật liệu xây dựng.',
+      'Điều 2. Tổ chức đánh giá sự phù hợp thực hiện kiểm tra theo Chương IV',
+      'Nghị định số 37/2026/NĐ-CP ngày 23 tháng 01 năm 2026 về quản lý chất lượng.',
+      'Điều 3. Chỉ định tổ chức đánh giá sự phù hợp.',
+      '1. Điều kiện, trình tự, thủ tục chỉ định thực hiện theo các Điều 73, 74, 75',
+      'Mục 2 Chương VI Nghị định số 37/2026/NĐ-CP ngày 23 tháng 01 năm 2026.',
+      '2. Danh sách tổ chức được đăng tải công khai theo quy định pháp luật.',
+      'Điều 4. Hiệu lực thi hành và trách nhiệm của các cơ quan liên quan.',
+      'Trong quá trình thực hiện nếu có vướng mắc phản ánh về Bộ.',
+      'CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM',
+      'QCVN 01-112:2012/BNNPTNT',
+      'Điều 1. Quy định kỹ thuật quy chuẩn kèm theo không được lọt vào Điều 4 Thông tư.',
+    ].join('\n'),
+  ]);
+  assert.deepEqual(blocks.map((b) => b.dieu), [1, 2, 3, 4]);
+  const d3Text = blocks[2].segments.map((s) => s.text).join('\n');
+  assert.ok(d3Text.includes('Mục 2 Chương VI Nghị định số 37/2026/NĐ-CP'), 'Phải giữ nguyên dòng dẫn chiếu Mục 2 Chương VI');
+  assert.ok(d3Text.includes('2. Danh sách tổ chức được đăng tải công khai'), 'Không được cắt cụt khoản 2 Điều 3');
+  const d4Text = blocks[3].segments.map((s) => s.text).join('\n');
+  assert.ok(!d4Text.includes('QCVN 01-112'), 'Phải dừng trước quốc hiệu QCVN đính kèm sau phần Điều');
+});
+
 console.log(`\nHoàn tất: ${passed}/${total} bài kiểm thử tools/trich-dieu-khoan.mjs PASS.`);
