@@ -467,7 +467,7 @@ function dungPromptTbNoiDung16g(item) {
     '',
     'YÊU CẦU (CHỈ TRẢ 1 JSON OBJECT HỢP LỆ):',
     '1. BẮT BUỘC đặt `"trich_nguyen_van"` ở ĐẦU JSON: sao chép Y NGUYÊN từng ký tự (25–200 ký tự liên tục) từ NỘI DUNG NGUỒN ở trên (giữ nguyên lỗi gõ/OCR nếu có, KHÔNG thêm "...").',
-    '2. `co_pii` = true nếu lộ tên công ty/doanh nghiệp cụ thể, mã số thuế 10–13 số, số tờ khai hải quan, SĐT hoặc email; `co_nhieu_ocr` = true nếu chữ bị sai/rác do nhận dạng ảnh quét.',
+    '2. `co_pii` = true nếu lộ tên công ty/doanh nghiệp cụ thể, mã số thuế 10–13 số, số tờ khai hải quan, SĐT hoặc email thật (CHÚ Ý: các thẻ đã ẩn danh sẵn như `##DN##`, `##MST##`, `##CO##`, `##TOKHAI##`, `##DT##`, `##EMAIL##` là ĐÃ ẨN DANH hợp lệ nên `co_pii` = false); `co_nhieu_ocr` = true nếu chữ bị sai/rác do nhận dạng ảnh quét.',
     '3. Mẫu chuẩn: {"trich_nguyen_van":"Tên hàng: Khớp nối trục bằng thép. Đặc tính: Dùng cho máy bơm công nghiệp.","co_pii":false,"co_nhieu_ocr":false,"nhan_xet":"Nêu ngắn gọn rà soát PII và OCR."}',
   ].join('\n');
 }

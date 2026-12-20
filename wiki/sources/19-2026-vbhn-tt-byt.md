@@ -3,7 +3,7 @@ id: 19-2026-vbhn-tt-byt
 title: "19/2026/VBHN-TT-BYT — Văn bản hợp nhất Thông tư quy định việc đăng ký lưu hành đối với thuốc generic phải báo cáo số liệu nghiên cứu tương đương sinh học"
 type: source
 created: 2026-12-03
-updated: 2026-12-03
+updated: 2026-12-20
 authors: ["Bộ Y tế"]
 year: 2026
 source_type: legal
@@ -82,7 +82,7 @@ tags:
 ## Nguồn gốc & Kiểm chứng tệp gốc
 
 - **PDF gốc:** `raw/download/datafiles.chinhphu.vn/19-2026-vbhn-tt-byt.pdf` — **`1,305,400` bytes**, **`38` trang**, SHA-256: `8cdb9b5f7f6761aa4c3f76306e9ada58b285e9d78a0f9a1a0b78e96e12a156a1` (bản PDF ký số có lớp chữ `pdftotext` dung lượng `123,283` bytes; không có tệp `.ocr.txt` trong `raw/ocr/`).
-- **Tệp điều khoản bóc tách:** `data/dieu-khoan-day-du/19-2026-vbhn-tt-byt.dieu.jsonl` — **`28,248` bytes**, **`17` mục** (`Điều 1`–`Điều 17`), SHA-256: `03126d58084ac2cbd8f46199feabc05c8a751124bb7423e83e8ffc8eb65bd21a`. *(Lưu ý kỹ thuật: mục 14 trong `.dieu.jsonl` chỉ trích đoạn đầu `Điều 14` và bị ngắt qua phần chú thích chân trang `16`; nội dung đầy đủ của `khoản 3 Điều 14` được kiểm chứng trực tiếp trên lớp chữ `pdftotext` và ảnh PNG trang `16` của PDF gốc; toàn văn `7` Phụ lục nằm ở các trang `19`–`38` của PDF gốc).*
+- **Tệp điều khoản bóc tách:** `data/dieu-khoan-day-du/19-2026-vbhn-tt-byt.dieu.jsonl` — đã nâng cấp trích xuất lossless **86 mục** điều/khoản (bảo toàn trọn vẹn `Điều 14` gồm khoản `1`, `2`, `3` với mốc `01/11/2028` xuyên trang `15`–`17`); toàn văn `7` Phụ lục nằm ở các trang `19`–`38` của PDF gốc.
 - **Đối chiếu ảnh PDF gốc & lớp chữ `pdftotext`:** Đã rà toàn văn lớp chữ `pdftotext` và kiểm tra trực tiếp ảnh PNG các trang `1`, `16`, `19`; xác nhận chính xác bảng `Phụ lục I` gồm `26` hoạt chất và chữ ký xác thực ngày `16/11/2026` của Thứ trưởng Đỗ Xuân Tuyên.
 
 ## Câu hỏi mở / Điểm cần lưu ý khi tra cứu

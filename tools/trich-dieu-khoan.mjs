@@ -33,6 +33,8 @@ const RE_DIEU_KHONG_CHAM_TUAN_TU = /^\s*[ĐÐdđ]iều\s+(\d+)([a-zđ])?\s+(?!(?
 const RE_MUC_LUC_DOTS = /(?:\.{3,}|…+|(?:\.\s+){3,})\s*\d+\s*$/;
 const RE_CUOI_VAN_BAN = /^\s*(?:N[oơ]i nhận\s*:|TM\.\s*(?:CH[IÍ]NH PH[UỦ]|ỦY BAN|QUỐC HỘI)(?![\p{L}\p{N}_])|KT\.\s*(?:THỦ TƯỚNG|BỘ TRƯỞNG|CHỦ TỊCH)(?![\p{L}\p{N}_])|TL\.\s*BỘ TRƯỞNG(?![\p{L}\p{N}_])|PHỤ LỤC(?:\s+[IVXLCD\d]+)?\s*(?:[:.–-]\s*.*)?$)/iu;
 const RE_DAU_KY_KET_THUC = /^\s*(?:N[oơ]i nhận\s*:|TM\.\s*(?:CH[IÍ]NH PH[UỦ]|ỦY BAN|QUỐC HỘI)(?![\p{L}\p{N}_])|KT\.\s*(?:THỦ TƯỚNG|BỘ TRƯỞNG|CHỦ TỊCH)(?![\p{L}\p{N}_])|TL\.\s*BỘ TRƯỞNG(?![\p{L}\p{N}_]))/iu;
+// Quốc hiệu mở đầu một quy chuẩn/văn bản đính kèm tách biệt sau khi phần Điều của Thông tư gốc đã trích đủ.
+const RE_QUOC_HIEU_DINH_KEM = /^\s*CỘNG\s+HO[ÀA]\s+XÃ\s+HỘI\s+CHỦ\s+NGHĨA\s+VIỆT\s+NAM\s*$/u;
 const RE_THAM_CHIEU_NOI_TIEP = /\b(?:tại|theo|của|trong|với|và|hoặc|các|như|khoản\s+\d+|điểm\s+[a-zđ])\s*$/iu;
 const RE_MO_TRICH_DAN = /như sau\s*:\s*$/iu;
 
@@ -430,7 +432,11 @@ export function phanTichCacKhoiDieu(pages) {
         continue;
       }
 
-      if ((blocks.length >= 1 && RE_CUOI_VAN_BAN.test(trimmed)) || RE_DAU_KY_KET_THUC.test(trimmed)) {
+      if (
+        (blocks.length >= 1 && RE_CUOI_VAN_BAN.test(trimmed))
+        || RE_DAU_KY_KET_THUC.test(trimmed)
+        || (blocks.length >= 2 && quoteDepth === 0 && RE_QUOC_HIEU_DINH_KEM.test(trimmed))
+      ) {
         dongKhoi();
         daKetThucPhanQuyPham = true;
         break;

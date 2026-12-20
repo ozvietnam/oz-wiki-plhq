@@ -3,7 +3,7 @@ id: giay-phep-kinh-doanh-mat-ma
 title: "Giấy phép kinh doanh sản phẩm, dịch vụ mật mã dân sự"
 type: concept
 created: 2026-10-09
-updated: 2026-12-19
+updated: 2026-12-20
 key_sources:
   - 211-2025-nd-cp
 related_concepts:
@@ -38,7 +38,7 @@ Giấy phép bắt buộc khi **kinh doanh** sản phẩm, dịch vụ mật mã
 
 1. **Chuẩn bị hồ sơ đề nghị cấp mới** gồm: Đơn đề nghị theo **mẫu số 01 Phụ lục III** NĐ 211/2025/NĐ-CP; bản sao GCN ĐKDN/ĐKĐT (BCY tự tra CSDL Quốc gia); văn bằng, chứng chỉ đội ngũ quản lý - kỹ thuật; phương án kỹ thuật (**mẫu số 03 Phụ lục III**); phương án kinh doanh (**mẫu số 04 Phụ lục III**); phương án bảo mật và ATTT mạng (**mẫu số 05 Phụ lục III**).
 2. **Nộp 01 bộ hồ sơ tại BCY** (trực tiếp, bưu chính hoặc dịch vụ công trực tuyến `dichvucong.gov.vn` có ký số).
-3. **Kiểm tra hợp lệ & thẩm định:** trong **03 ngày làm việc** BCY kiểm tra tính hợp lệ (doanh nghiệp có **05 ngày làm việc** hoàn thiện nếu thiếu); trong **20 ngày** kể từ ngày nhận đủ hồ sơ hợp lệ, BCY thẩm định và cấp mới Giấy phép theo **mẫu số 06 Phụ lục III** (sửa đổi/gia hạn: **10 ngày làm việc**; cấp lại do mất/hỏng: **04 ngày làm việc**).
+3. **Kiểm tra hợp lệ & thẩm định (`khoản 7 Điều 6 NĐ 211/2025/NĐ-CP`):** trong **03 ngày làm việc** BCY kiểm tra tính hợp lệ (doanh nghiệp có **05 ngày làm việc** hoàn thiện nếu thiếu); trong **20 ngày** kể từ ngày nhận đủ hồ sơ hợp lệ, BCY thẩm định và cấp mới Giấy phép theo **mẫu số 06 Phụ lục III** (sửa đổi/gia hạn: **10 ngày làm việc**; cấp lại do mất/hỏng: **04 ngày làm việc**). *(Lưu ý phân biệt với thủ tục cấp phép xuất khẩu/nhập khẩu tại `Điều 7`: kiểm tra hợp lệ **01 ngày làm việc**, cấp phép **07 ngày làm việc**).*
 
 ## Phân biệt với Giấy phép XNK mật mã dân sự
 
