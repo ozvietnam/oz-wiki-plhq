@@ -289,6 +289,18 @@ t('riêng tư (#163): khớp và ẩn danh đúng ABC S.A., Philips B.V., ABC Sp
       && !coDauHieuCaNhan(lamSachQuyenRiengTu(a))
       && !coDauHieuCaNhan(lamSachQuyenRiengTu(b));
   })());
+t('riêng tư (#255): ẩn danh số C.O và tên NSX doanh nghiệp nhưng giữ nguyên NSX ngày/tháng',
+  (() => {
+    const co = 'Chất xúc tác, số C.O: E173718069940009 ngày 23/6/2017.';
+    const nsxDn = 'Sữa Pediasure, NSX: Abbott Laboratories HSD T3/2020, 237ml.';
+    const nsxNgay = 'Dung dịch nhỏ mắt, NSX: 06/2017; HD: 06/2019.';
+    const c1 = lamSachQuyenRiengTu(co);
+    const c2 = lamSachQuyenRiengTu(nsxDn);
+    const c3 = lamSachQuyenRiengTu(nsxNgay);
+    return c1.includes('##CO##') && !c1.includes('E173718069940009') && !coDauHieuCaNhan(c1)
+      && c2.includes('##DN##') && !c2.includes('Abbott Laboratories') && c2.includes('HSD T3/2020') && !coDauHieuCaNhan(c2)
+      && c3 === nsxNgay && !coDauHieuCaNhan(c3);
+  })());
 
 // ------------------------------------------------------------------ 6. đọc số hiệu trong PDF
 t('PDF: đọc được số hiệu trong văn bản', giaiMaSoHieuTrongVanBan('Số: 1005 /TB-TCHQ')[0] === 1005);

@@ -398,5 +398,25 @@ check(
   JSON.stringify({ n419D35, tt419D35, n419D45, tt419D45, n90D81, tt90D81, n90D84, tt90D84 }),
 );
 
+// 11. (D13) Thu hoạch #256: bắt chậm nộp phạt 0,05% (Luật XLVPHC Đ78), phân loại QUYEN_MIEN cho 108/2025 Đ36 & lọc thuế suất 15%/17% khỏi tui_tien
+const ng256 = taoBoChiMucDoThiQuyPham();
+ng256.napTuKho({ so, dieuKhoanDist: dk });
+const n15D78 = ng256.db.prepare("SELECT impact_flags, tui_tien_json FROM legal_norms WHERE norm_id = 'norm:15-2012-qh13:d78'").get();
+const n108D36 = ng256.db.prepare("SELECT loai_menh_de, impact_flags FROM legal_norms WHERE norm_id = 'norm:108-2025-qh15:d36'").get();
+const n320D11K4 = ng256.db.prepare("SELECT tui_tien_json FROM legal_norms WHERE norm_id = 'norm:320-2025-nd-cp:d11:k4'").get();
+const tt320D11K4 = n320D11K4 ? JSON.parse(n320D11K4.tui_tien_json) : null;
+const n46D27 = ng256.db.prepare("SELECT tui_tien_json FROM legal_norms WHERE norm_id = 'norm:46-2020-nd-cp:d27'").get();
+const tt46D27 = n46D27 ? JSON.parse(n46D27.tui_tien_json) : null;
+ng256.close();
+check(
+  '(D13) Thu hoạch #256: bắt TT_02 cho chậm nộp phạt 0,05% (15/2012 Đ78), 108/2025 Đ36 là QUYEN_MIEN, và không hút thuế suất 15%/17% hay giảm 50% bảo lãnh vào PHAN_TRAM_THUE',
+  Boolean((n15D78?.impact_flags || 0) & IMPACT_FLAGS.TT_02_TRUY_THU_CHAM_NOP_AN_DINH)
+    && n108D36?.loai_menh_de === 'QUYEN_MIEN'
+    && (n108D36?.impact_flags || 0) === 0
+    && (tt320D11K4?.ty_le_phan_tram?.length || 0) === 0
+    && !tt46D27?.ty_le_phan_tram?.includes(50),
+  JSON.stringify({ n15D78, n108D36, tt320D11K4, tt46D27 }),
+);
+
 console.log(`\nHoàn tất test-norm-graph-mcp-pack-v2: PASS=${pass}, FAIL=${fail}`);
 if (fail > 0) process.exit(1);
