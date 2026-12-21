@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:144-2026-vbhn-tt-bct",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "144/2026/VBHN-TT-BCT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bct"
+  ],
+  "tom_tat_de_xuat": "Văn bản ban hành Quy chuẩn kỹ thuật quốc gia QCVN 04A:2020/BCT về chất lượng tiền chất thuốc nổ sử dụng để sản xuất vật liệu nổ công nghiệp. Theo đó, nội dung Sửa đổi 01:2026 QCVN 04A:2020/BCT có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2026.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen4:35b-a3b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với các đoạn trích bậc A: nêu đúng đối tượng điều chỉnh (Quy chuẩn kỹ thuật quốc gia QCVN 04A:2020/BCT về chất lượng tiền chất thuốc nổ dùng sản xuất vật liệu nổ công nghiệp) và đúng mốc hiệu lực của Sửa đổi 01:2026 QCVN 04A:2020/BCT là 01/7/2026. Không có nội dung, số liệu bịa đặt mâu thuẫn với trích nguyên văn; không chứa từ ngữ thuộc phạm vi phân loại HS (mã HS, quy tắc GIR, ",
+    "thoi_diem_tao": "2026-12-21T09:17:19.952Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "144/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:144-2026-vbhn-tt-bct:d:1",
+      "vi_tri": [
+        8,
+        172
+      ],
+      "trich_nguyen_van": "Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về chất lượng tiền chất thuốc nỗ sử dụng dé sản xuất vật liệu nỗ công nghiệp. Ký hiệu QCVN 04A:2020/BCT?.",
+      "van_tay": "0f4da87bbd989a454c9be8b9f9c3f5d49675a5d6218b8adeaaf87dd1ace4bb71"
+    },
+    {
+      "so_hieu": "144/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:144-2026-vbhn-tt-bct:d:3:k:3",
+      "vi_tri": [
+        909,
+        1097
+      ],
+      "trich_nguyen_van": "QCVN 04A:2020/BCT được sửa đổi theo quy định tại Sửa đổi 01:2026 QCVN 04A:2020/BCT tại Phụ lục III ban hành kèm theo Thông tư số 36/2026/TT-BCT, có hiệu lực kể từ ngày 01 tháng 7 năm 2026.",
+      "van_tay": "d0d35f3b0e4a44ea23a5105a85a646dee3fc1a0b063fea5ca40a7f57468fd359"
+    }
+  ]
+}

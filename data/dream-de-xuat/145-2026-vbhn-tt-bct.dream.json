@@ -1,0 +1,51 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:145-2026-vbhn-tt-bct",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "145/2026/VBHN-TT-BCT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bct"
+  ],
+  "tom_tat_de_xuat": "Văn bản ban hành Quy chuẩn kỹ thuật quốc gia QCVN 08:2020/BCT về giới hạn hàm lượng chì trong sơn. Theo đó, các loại sơn khi lưu thông trên thị trường Việt Nam bắt buộc phải thực hiện công bố hợp quy theo quy định tại Thông tư 14/2026/TT-BKHCN của Bộ Khoa học và Công nghệ.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen4:35b-a3b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với các đoạn trích bậc A: nêu đúng nội dung ban hành Quy chuẩn kỹ thuật quốc gia về giới hạn hàm lượng chì trong sơn (QCVN 08:2020/BCT), đúng nghĩa vụ bắt buộc công bố hợp quy khi đưa sơn ra lưu thông trên thị trường Việt Nam (mục 1.1) và căn cứ pháp lý dẫn chiếu Điều 13 Thông tư 14/2026/TT-BKHCN ngày 09/4/2026 của Bộ KH&CN (mục 1.2). Không bịa đặt số liệu, không thêm nội dung n",
+    "thoi_diem_tao": "2026-12-21T09:19:29.998Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "145/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:145-2026-vbhn-tt-bct:d:1",
+      "vi_tri": [
+        0,
+        129
+      ],
+      "trich_nguyen_van": "Điều 1. Ban hành kèm theo Thông tu này Quy chuẩn kỹ thuật quốc gia về giới hạn hàm lượng chì trong sơn. Ký hiệu QCVN 08:2020/BCT.",
+      "van_tay": "7edfff9fc1fe24bb300043e72d206710756b9fa0144987477379ec6bcea5e9e9"
+    },
+    {
+      "so_hieu": "145/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:145-2026-vbhn-tt-bct:d:5:k:4",
+      "vi_tri": [
+        206,
+        322
+      ],
+      "trich_nguyen_van": "1.1. Các loại sơn khi đưa ra lưu thông trên thị trường Việt Nam phải được công bố hợp quy phù hợp với Quy chuẩn này.",
+      "van_tay": "505824d706272c98b33213edca38b689c8ee618f15a51a62af6e1e4496807f63"
+    },
+    {
+      "so_hieu": "145/2026/VBHN-TT-BCT",
+      "id_dieu": "vb:145-2026-vbhn-tt-bct:d:5:k:4",
+      "vi_tri": [
+        323,
+        583
+      ],
+      "trich_nguyen_van": "1.2. Việc công bố hợp quy được thực hiện theo Điều 13 Thông tư 14/2026/TT-BKHCN ngày 09 thang 4 năm 2026 của Bộ trưởng Bộ Khoa học và Công nghệ quy định về công bố hợp chuẩn, công bố hợp quy và phương thức đánh giá sự phù hợp với tiêu chuẩn, quy chuẩn kỹ thuật",
+      "van_tay": "938aa352dc3b9a879e2623b599a30f88dbc1dc08c1da74bbcf44c1d1bd4f3bc3"
+    }
+  ]
+}

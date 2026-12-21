@@ -1,0 +1,26 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 100/2017/NĐ-CP
+loai: NGHI_DINH
+ten: Sửa đổi, bổ sung một số điều của Nghị định số 39/2017/NĐ-CP ngày 04 tháng 4 năm 2017 của Chính phủ về quản lý thức ăn chăn nuôi, thủy sản
+co_quan: CP
+ngay_ban_hanh: '2017-08-18'
+hieu_luc_tu: '2017-08-18'
+het_hieu_luc_tu: '2020-03-05'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bnnmt
+quan_he:
+  sua_doi:
+    - 39/2017/NĐ-CP
+nguon:
+  - url: https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=190809
+    truy_cap: '2026-12-21'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/08/100.signed.pdf
+    truy_cap: '2026-12-21'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: Đã đối chiếu thẻ văn bản trên cổng nguồn bậc A (https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=190809) và đối chiếu quan hệ hiệu lực từ các văn bản sửa đổi/thay thế đã nạp toàn văn trong sổ.
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-21'
+  boi: claude-code@ozvietnam
+ghi_chu: Đã hết hiệu lực toàn bộ từ 05-03-2020 theo điểm b khoản 2 Điều 33 Nghị định 13/2020/NĐ-CP.

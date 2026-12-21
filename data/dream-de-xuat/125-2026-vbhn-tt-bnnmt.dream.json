@@ -1,0 +1,41 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:125-2026-vbhn-tt-bnnmt",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "125/2026/VBHN-TT-BNNMT",
+  "nhanh": [
+    "kiem-tra-chuyen-nganh/bnnmt"
+  ],
+  "tom_tat_de_xuat": "Văn bản ban hành Quy chuẩn kỹ thuật quốc gia về keo dán gỗ với ký hiệu QCVN 03-01:2022/BNNPTNT. Thông tư này có hiệu lực thi hành kể từ ngày 25 tháng 4 năm 2023 và thay thế Thông tư số 40/2018/TT-BNNPTNT.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen4:35b-a3b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với các đoạn trích bậc A: nêu đúng nội dung Điều 1 (ban hành Quy chuẩn kỹ thuật quốc gia về keo dán gỗ, ký hiệu QCVN 03-01:2022/BNNPTNT) và Điều 2 (hiệu lực từ 25/4/2023, thay thế Thông tư 40/2018/TT-BNNPTNT ngày 27/12/2018). Không phát hiện nội dung hay số liệu bị bịa đặt, suy diễn thêm; không chứa các thuật ngữ thuộc phạm vi phân loại HS (áp mã HS cho mặt hàng, quy tắc GIR, th",
+    "thoi_diem_tao": "2026-12-21T09:18:08.758Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "125/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:125-2026-vbhn-tt-bnnmt:d:1",
+      "vi_tri": [
+        0,
+        115
+      ],
+      "trich_nguyen_van": "Điều 1. Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về keo dán gỗ. Ký hiệu: QCVN 03-01:2022/BNNPTNT.",
+      "van_tay": "eedbef973acc046b153bd4bd7709a0f8ff535f4eb6a1d3c61030b45e23104d41"
+    },
+    {
+      "so_hieu": "125/2026/VBHN-TT-BNNMT",
+      "id_dieu": "vb:125-2026-vbhn-tt-bnnmt:d:2",
+      "vi_tri": [
+        0,
+        266
+      ],
+      "trich_nguyen_van": "Điều 2. Hiệu lực thi hành2: Thông tư này có hiệu lực thi hành kể từ ngày 25 tháng 4 năm 2023 và thay thế Thông tư số 40/2018/TT-BNNPTNT ngày 27 tháng 12 năm 2018 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành Quy chuẩn kỹ thuật quốc gia về keo dán gỗ.",
+      "van_tay": "43751d2dd3112d5aa72267bea3d4b06ad2b96cab2bb0d398a32de460a5da4198"
+    }
+  ]
+}

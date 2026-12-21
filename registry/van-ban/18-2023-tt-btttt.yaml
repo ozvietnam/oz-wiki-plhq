@@ -1,0 +1,28 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 18/2023/TT-BTTTT
+loai: THONG_TU
+ten: Bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Thông tin và Truyền thông ban hành hoặc liên tịch ban hành
+co_quan: BTTTT
+ngay_ban_hanh: '2023-11-30'
+hieu_luc_tu: '2023-11-30'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - quan-ly-ngoai-thuong/giay-phep
+quan_he:
+  bai_bo:
+    - so_hieu: 22/2018/TT-BTTTT
+      pham_vi: Khoản 1 Điều 1 và Phụ lục 01
+      tu_ngay: '2023-11-30'
+      can_cu: Khoản 4 Điều 2 TT 18/2023/TT-BTTTT
+nguon:
+  - url: https://congbao.chinhphu.vn/van-ban/thong-tu-so-18-2023-tt-btttt-41008.htm
+    truy_cap: '2026-12-21'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/11/41008/48240-1-2024119-12018-2023-tt-btttt.pdf
+    truy_cap: '2026-12-21'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã tải toàn văn PDF lớp chữ nguồn bậc A (18-2023-tt-btttt.pdf) và đối chiếu cổng chính thức: khớp số hiệu, trích yếu, ngày ban hành, hiệu lực và tình trạng.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-21'
+  boi: claude-code@ozvietnam
+toan_van: raw/download/congbaocdn.chinhphu.vn/18-2023-tt-btttt.pdf

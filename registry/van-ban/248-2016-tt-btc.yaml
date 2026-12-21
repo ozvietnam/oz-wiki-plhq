@@ -1,0 +1,23 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 248/2016/TT-BTC
+loai: THONG_TU
+ten: Quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí, lệ phí áp dụng tại cảng, bến thủy nội địa
+co_quan: BTC
+ngay_ban_hanh: '2016-11-11'
+hieu_luc_tu: '2017-01-01'
+het_hieu_luc_tu: '2026-04-01'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - thue/luat-thue
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=187833
+    truy_cap: '2026-12-21'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/12/248-btc.signed.pdf
+    truy_cap: '2026-12-21'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: Đã đối chiếu thẻ văn bản trên cổng nguồn bậc A (https://vanban.chinhphu.vn/?pageid=27160&docid=187833) và đối chiếu quan hệ hiệu lực từ các văn bản sửa đổi/thay thế đã nạp toàn văn trong sổ.
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-21'
+  boi: claude-code@ozvietnam
+ghi_chu: Đã hết hiệu lực toàn bộ từ 01-04-2026 theo khoản 1 Điều 6 Thông tư 39/2026/TT-BTC.

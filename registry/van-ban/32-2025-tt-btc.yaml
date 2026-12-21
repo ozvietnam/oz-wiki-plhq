@@ -1,0 +1,26 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 32/2025/TT-BTC
+loai: THONG_TU
+ten: Hướng dẫn thực hiện một số điều của Luật Quản lý thuế ngày 13 tháng 6 năm 2019, Nghị định số 123/2020/NĐ-CP ngày 19 tháng 10 năm 2020 của Chính phủ quy định về hóa đơn, chứng từ, Nghị định số 70/2025/NĐ-CP ngày 20 tháng 3 năm 2025 sửa đổi, bổ sung một số điều của Nghị định số 123/2020/NĐ-CP
+co_quan: BTC
+ngay_ban_hanh: '2025-05-31'
+hieu_luc_tu: '2025-06-01'
+het_hieu_luc_tu: '2026-07-01'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - thue/luat-thue
+quan_he:
+  thay_the:
+    - 78/2021/TT-BTC
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=213855
+    truy_cap: '2026-12-21'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/32-btc.pdf
+    truy_cap: '2026-12-21'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: Đã đối chiếu thẻ văn bản trên cổng nguồn bậc A (https://vanban.chinhphu.vn/?pageid=27160&docid=213855) và đối chiếu quan hệ hiệu lực từ các văn bản sửa đổi/thay thế đã nạp toàn văn trong sổ.
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-21'
+  boi: claude-code@ozvietnam
+ghi_chu: Đã hết hiệu lực toàn bộ từ 01-07-2026 theo Điều 25 Thông tư 91/2026/TT-BTC.

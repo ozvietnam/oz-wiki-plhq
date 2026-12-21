@@ -1,0 +1,25 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 07/2018/TT-BGTVT
+loai: THONG_TU
+ten: Quy định về kiểm tra tàu biển
+co_quan: BGTVT
+ngay_ban_hanh: '2018-02-07'
+hieu_luc_tu: '2018-04-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - hai-quan/thu-tuc
+quan_he:
+  sua_doi:
+    - 30/2016/TT-BGTVT
+nguon:
+  - url: https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=193411
+    truy_cap: '2026-12-21'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/04/07-bgtvt.signed.pdf
+    truy_cap: '2026-12-21'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: Đã đối chiếu thẻ văn bản trên cổng nguồn bậc A (https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=193411) và đối chiếu quan hệ hiệu lực từ các văn bản sửa đổi/thay thế đã nạp toàn văn trong sổ.
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-21'
+  boi: claude-code@ozvietnam
+ghi_chu: Đã hợp nhất với Thông tư 30/2016/TT-BGTVT tại 106/2026/VBHN-TT-BXD.

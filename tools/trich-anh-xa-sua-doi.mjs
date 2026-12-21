@@ -395,7 +395,7 @@ function moRongTieuMuc(clauses, targets, docNguon = null) {
           for (const ep of effParts.slice(1)) {
             const trimmedEp = ep.trim();
             const km = trimmedEp.match(/^(\d{1,2})\.\s+/);
-            if (km && Number(km[1]) >= 2 && !/bãi\s+bỏ\s*:\s*a\)/i.test(trimmedEp)) {
+            if (km && Number(km[1]) >= 2 && !/\b(?:bãi\s+bỏ|hết\s+hiệu\s+lực)\b[^:]{0,120}:\s*a\)/i.test(trimmedEp)) {
               expanded.push({
                 rec,
                 rawSlice: trimmedEp,
@@ -410,20 +410,38 @@ function moRongTieuMuc(clauses, targets, docNguon = null) {
 
       // Case B: Chứa liệt kê điểm sửa đổi/bãi bỏ `a) ... b) ...` (chỉ mở rộng khi điều/khoản cha không thuộc văn bản ngoại lai)
       const asciiWin = ascii.slice(0, 1600);
-      if (/\b(?:mot\s+so\s+dieu\s+cua|bai\s+bo\s+mot\s+(?:phan|so)(?:\s+cac\s+van\s+ban|\s+quy\s+dinh)?|(?:cac\s+van\s+ban|thong\s+tu|nghi\s+dinh)\s+sau\s+day\s+het\s+hieu\s+luc)\b/.test(asciiWin) || /\bbai\s+bo\s*:/.test(asciiWin)) {
+      if (/\b(?:mot\s+so\s+dieu\s+cua|bai\s+bo\s+mot\s+(?:phan|so)(?:\s+(?:quy\s+dinh|cac\s+van\s+ban))?|(?:cac\s+van\s+ban|cac\s+quy\s+dinh|thong\s+tu|nghi\s+dinh)\s+sau\s+day\s+het\s+hieu\s+luc)\b/.test(asciiWin) || /\bbai\s+bo\s*:/.test(asciiWin)) {
         const mStart = asciiWin.match(/\bnhu\s+sau\s*:|\bbai\s+bo\s*:|\bbai\s+bo\s+mot\s+(?:phan|so)\b|\bhet\s+hieu\s+luc\b/);
         const idxStart = mStart ? mStart.index : 0;
-        const prefixBeforeTail = nfc.slice(0, idxStart);
-        const mKhoanMatches = [...prefixBeforeTail.matchAll(/(?:^|\.\s+)(\d{1,2})\.\s+[^.]*$/g)];
-        const inferredSubKhoan = (rec.khoan == null && mKhoanMatches.length > 0)
-          ? Number(mKhoanMatches[mKhoanMatches.length - 1][1])
-          : null;
         const tail = nfc.slice(idxStart);
-        const subParts = tail.split(/(?=(?:^|[;\s])[a-zđ]\)\s+(?:Điều|Khoản|Điểm|Sửa|Bổ|Bỗ|Bãi|Thay|khoản|điểm|Bãi bỏ))/i);
-        for (const sp of subParts.slice(1)) {
-          const cleanSp = sp.trim().replace(/^[a-zđ]\)\s+/i, '');
-          if (cleanSp.length >= 12) {
-            expanded.push({ rec, rawSlice: cleanSp, subMode: true, inheritedTarget: parentTarget, subKhoan: inferredSubKhoan });
+        const subRe = /(?:^|[;\s])([a-zđ]\)\s+(?:Điều|Khoản|Điểm|Sửa|Bổ|Bỗ|Bãi|Thay|khoản|điểm|Bãi bỏ|Chương|Mục|Phần|Phụ\s+lục|Thông\s+tư|Nghị\s+định|Quyết\s+định|Luật|Pháp\s+lệnh|Nghị\s+quyết))/gi;
+        const subStarts = [];
+        for (const sm of tail.matchAll(subRe)) {
+          const offsetInTail = sm.index + sm[0].length - sm[1].length;
+          subStarts.push(offsetInTail);
+        }
+        for (let si = 0; si < subStarts.length; si += 1) {
+          const startPos = subStarts[si];
+          const endPos = si + 1 < subStarts.length ? subStarts[si + 1] : tail.length;
+          const cleanSp = tail.slice(startPos, endPos).trim().replace(/^[a-zđ]\)\s+/i, '');
+          if (cleanSp.length < 12) continue;
+          const absPos = idxStart + startPos;
+          const khoanBefore = [...nfc.slice(0, absPos).matchAll(/(?:^|[.\s])(\d{1,2})\.\s+/g)];
+          const spSubKhoan = (rec.khoan == null && khoanBefore.length > 0)
+            ? Number(khoanBefore[khoanBefore.length - 1][1])
+            : null;
+          const soHieuTrongSp = cleanSp.includes(';')
+            ? rutDanhSachSoHieuTrongDoan(suaOcrPhoBien(chuanLead(cleanSp).toLowerCase()), khoa(docNguon?.so_hieu || ''))
+            : [];
+          if (soHieuTrongSp.length >= 2) {
+            for (const subSemi of cleanSp.split(/\s*;\s+/)) {
+              const s = subSemi.trim();
+              if (s.length >= 12) {
+                expanded.push({ rec, rawSlice: s, subMode: true, inheritedTarget: parentTarget, subKhoan: spSubKhoan });
+              }
+            }
+          } else {
+            expanded.push({ rec, rawSlice: cleanSp, subMode: true, inheritedTarget: parentTarget, subKhoan: spSubKhoan });
           }
         }
       }
@@ -520,7 +538,11 @@ export function trichTuQuanHeRegistry(docNguon, clauses, targets) {
             trich_yeu: trichYeu,
           });
         }
-      } else {
+      }
+      if (
+        dichList.length === 0
+        || (segLoai === 'BAI_BO' && /(?:,|và|\bva\b)\s*(?:các\s+)?(?:Ph[ụu]\s+l[ụu]c|PHỤ\s+LỤC|PHU\s+LUC)\s+(?:s[ốo]\s+)?(?:[IVXLCDM]+|\d+[a-zA-Z]?)\b/i.test(veOrig))
+      ) {
         for (const pl of tachPhuLucDich(veOrig)) {
           const key = `PL:${pl}|L:${segLoai}`;
           if (seenInTarget.has(key)) continue;
@@ -645,9 +667,18 @@ export function trichTacDongVanBan(docNguon, clauses, rawTargets, yamlClauses = 
       // Tìm Điều đích trên chuỗi đã bỏ ngoặc kép để không bốc nhầm "Điều X" nằm trong cụm từ thay thế
       const segUnquoted = segments.length === 1 ? strippedUnquoted : seg;
       let dichList = tachDieuVaKhoan(segUnquoted, rec.dieu, effKhoanNguon != null || subMode);
+      const leadBeforeDocDateTitle = xoaTrongNgoacKep(rawLead).replace(/(?:\b\d{1,4}\/\d{4}\/[A-ZĐ0-9-]+)\s+ngày\s+\d+[\s\S]*$/i, '').trim();
       if (dichList.length === 0) {
-        const phuLucs = tachPhuLucDich(xoaTrongNgoacKep(rawLead));
+        const phuLucs = tachPhuLucDich(leadBeforeDocDateTitle);
         dichList = phuLucs.map((pl) => ({ dieu_dich: null, khoan_dich: null, phu_luc_dich: pl }));
+      } else if (loai === 'BAI_BO') {
+        if (/(?:,|và|\bva\b)\s*(?:các\s+)?(?:Ph[ụu]\s+l[ụu]c|PHỤ\s+LỤC|PHU\s+LUC)\s+(?:s[ốo]\s+)?(?:[IVXLCDM]+|\d+[a-zA-Z]?)\b/i.test(leadBeforeDocDateTitle)) {
+          for (const pl of tachPhuLucDich(leadBeforeDocDateTitle)) {
+            if (!dichList.some((x) => x.phu_luc_dich === pl)) {
+              dichList.push({ dieu_dich: null, khoan_dich: null, phu_luc_dich: pl });
+            }
+          }
+        }
       }
       if (dichList.length === 0) continue;
 
@@ -873,7 +904,11 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     process.exit(0);
   }
   const dryRun = process.argv.includes('--dry-run');
-  const res = chayTrichAnhXaSuaDoi(ROOT, { dryRun });
+  const reIdx = process.argv.indexOf('--reextract');
+  const reextractSlugs = reIdx >= 0 && process.argv[reIdx + 1]
+    ? process.argv[reIdx + 1].split(',').map((s) => s.trim()).filter(Boolean)
+    : null;
+  const res = chayTrichAnhXaSuaDoi(ROOT, { dryRun, reextractSlugs });
   console.log(
     `${dryRun ? '[DRY-RUN] ' : ''}Đã trích & làm giàu ${res.soTacDong} tác động cấp Điều khoản (${res.soTrichDanThayThe} trích đoạn thay thế nguyên văn) trên ${res.soTepDaGhi} văn bản sửa đổi.`,
   );

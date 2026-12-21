@@ -1,0 +1,23 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 19/2019/TT-BXD
+loai: THONG_TU
+ten: Ban hành Quy chuẩn kỹ thuật quốc gia về sản phẩm, hàng hóa vật liệu xây dựng
+co_quan: BXD
+ngay_ban_hanh: '2019-12-31'
+hieu_luc_tu: '2020-07-01'
+het_hieu_luc_tu: '2024-01-01'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bxd
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=199392
+    truy_cap: '2026-12-21'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/03/19-bxd.pdf
+    truy_cap: '2026-12-21'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: Đã đối chiếu thẻ văn bản trên cổng nguồn bậc A (https://vanban.chinhphu.vn/?pageid=27160&docid=199392) và đối chiếu quan hệ hiệu lực từ các văn bản sửa đổi/thay thế đã nạp toàn văn trong sổ.
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-21'
+  boi: claude-code@ozvietnam
+ghi_chu: Đã hết hiệu lực toàn bộ từ 01-01-2024 do QCVN 16:2019/BXD bị bãi bỏ theo Điều 3 Thông tư 04/2023/TT-BXD.
