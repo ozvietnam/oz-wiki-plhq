@@ -28,7 +28,23 @@ import {
 export const MAC_DINH_MODEL_SOAT_16G = 'qwen3.5:9b';
 const NGUONG_DAT_PHAN_TRAM = 95;
 const RE_SUA_DOI = /(?:sửa\s*đổi|bổ\s*sung|bãi\s*bỏ|thay\s*thế|ngưng\s*hiệu\s*lực|hết\s*hiệu\s*lực\s*từ)/iu;
+const RE_SUA_DOI_SO_HIEU = /\b\d{1,4}\/\d{4}\/[A-ZĐÂÊÔƠƯ-]+/u;
 const RE_TAC_DONG = /(?:phạt\s+tiền|phạt\s+\d|tước\s+quyền|đình\s+chỉ\s+hoạt\s+động|thu\s+hồi|tịch\s+thu|truy\s+thu|tiền\s+chậm\s+nộp|0,03%|cưỡng\s+chế|hình\s+sự|khởi\s+tố|tạm\s+hoãn\s+xuất\s+cảnh|luồng\s+đỏ)/iu;
+const RE_CHU_THE_DN = /(?:doanh\s*nghiệp|tổ\s*chức|thương\s*nhân|người\s*khai\s*hải\s*quan|người\s*nộp\s*thuế|chủ\s*hàng)/iu;
+const RE_NGHIA_VU_DN = /(?:phải|có\s+trách\s+nhiệm|chậm\s+nhất|trong\s+thời\s+hạn|tạm\s+dừng|thu\s+hồi|đình\s+chỉ|cưỡng\s+chế|truy\s+thu|từ\s+chối|hủy\s+bỏ|nộp\s+thuế|khai\s+bổ\s+sung)/iu;
+const RE_THU_TUC_DN = /(?:giấy\s*phép|kiểm\s*tra\s*chuyên\s*ngành|chứng\s*nhận\s*xuất\s*xứ|\bC\/O\b|miễn\s*thuế|hoàn\s*thuế|hồ\s*sơ\s*hải\s*quan|tạm\s*nhập|tái\s*xuất|gia\s*công|chế\s*xuất)/iu;
+
+export function phanTichPhanDoanSoat16g(phan) {
+  if (phan == null || String(phan).trim() === '') return null;
+  const m = String(phan).trim().match(/^(\d+)\s*\/\s*(\d+)$/);
+  if (!m) throw new Error(`Tham số --phan không hợp lệ: "${phan}" (dạng chuẩn: i/n, vd 1/3).`);
+  const idx = Number(m[1]);
+  const tong = Number(m[2]);
+  if (!Number.isInteger(idx) || !Number.isInteger(tong) || tong < 1 || idx < 1 || idx > tong) {
+    throw new Error(`Tham số --phan ngoài dải hợp lệ: "${phan}".`);
+  }
+  return { idx, tong };
+}
 
 function giaiQuyetDuongDanCli(root, filePath) {
   if (!filePath) return null;
@@ -342,11 +358,14 @@ export function thuThapUngVienSoat16g(root = ROOT, {
   baoGomBay = true,
   chiBay = false,
   limit = 0,
+  phan = null,
   today = homNay(),
   doneIds = null,
 } = {}) {
   const mode = String(cheDo || 'all').trim().toLowerCase();
-  const items = [];
+  const shard = phanTichPhanDoanSoat16g(phan);
+  const bayItems = [];
+  const realItems = [];
   const baseCounts = new Map();
   const ganIdDuyNhat = (baseId) => {
     const count = (baseCounts.get(baseId) || 0) + 1;
@@ -356,13 +375,19 @@ export function thuThapUngVienSoat16g(root = ROOT, {
   if (baoGomBay || chiBay) {
     for (const b of taoBoBaySoat16g()) {
       const id = ganIdDuyNhat(b.id);
-      if (!(doneIds instanceof Set && doneIds.has(id))) items.push({ ...b, id });
+      bayItems.push({ ...b, id });
     }
   }
-  if (chiBay) return { items: limit > 0 ? items.slice(0, limit) : items };
+  if (chiBay) {
+    const filteredBay = bayItems.filter((x) => !(doneIds instanceof Set && doneIds.has(x.id)));
+    return { items: limit > 0 ? filteredBay.slice(0, limit) : filteredBay };
+  }
 
   const runNorm = mode === 'all' || mode === 'quy-pham';
-  if (runNorm || mode === 'sua-doi' || mode === 'tac-dong') {
+  const runExtraSd = mode === 'sua-doi-mo-rong';
+  const runNghiaVu = mode === 'nghia-vu-dn';
+  const runThuTuc = mode === 'thu-tuc-dn';
+  if (runNorm || mode === 'sua-doi' || mode === 'tac-dong' || runExtraSd || runNghiaVu || runThuTuc) {
     const so = napSo(root);
     const dk = dungDieuKhoan(so, root, today);
     const tatDinh = chayNguMoTatDinh(so, root, today, { dieuKhoan: dk });
@@ -376,20 +401,38 @@ export function thuThapUngVienSoat16g(root = ROOT, {
         const txt = String(c?.noi_dung || '').normalize('NFC').trim();
         if (txt.length < 40) continue;
         const cid = c.id || `vb:${vb.slug}:d:${c.dieu}${c.khoan != null ? `:k:${c.khoan}` : ''}`;
-        if ((runNorm || mode === 'sua-doi') && a2Slugs.has(vb.slug) && RE_SUA_DOI.test(txt)) {
+        const inA2Sd = a2Slugs.has(vb.slug) && RE_SUA_DOI.test(txt);
+        const isExtraSd = !inA2Sd && RE_SUA_DOI.test(txt) && RE_SUA_DOI_SO_HIEU.test(txt);
+        if ((runNorm || mode === 'sua-doi') && inA2Sd) {
           const id = ganIdDuyNhat(`sd:${cid}`);
-          if (!(doneIds instanceof Set && doneIds.has(id))) {
-            items.push({
+          realItems.push({
+            id, loai_muc: 'sua_doi', la_bay: false, so_hieu: doc.so_hieu, slug: vb.slug,
+            dieu: c.dieu, khoan: c.khoan ?? null, noi_dung: txt,
+            quan_he_cho: doc.quan_he || {},
+          });
+        } else if (runExtraSd && (inA2Sd || isExtraSd)) {
+          const id = ganIdDuyNhat(`sd:${cid}`);
+          if (isExtraSd) {
+            realItems.push({
               id, loai_muc: 'sua_doi', la_bay: false, so_hieu: doc.so_hieu, slug: vb.slug,
               dieu: c.dieu, khoan: c.khoan ?? null, noi_dung: txt,
               quan_he_cho: doc.quan_he || {},
             });
           }
         }
-        if ((runNorm || mode === 'tac-dong') && doc.tinh_trang !== 'HET_HIEU_LUC' && RE_TAC_DONG.test(txt)) {
+        const isBaseTd = doc.tinh_trang !== 'HET_HIEU_LUC' && RE_TAC_DONG.test(txt);
+        const isNghiaVu = doc.tinh_trang !== 'HET_HIEU_LUC' && !isBaseTd && RE_CHU_THE_DN.test(txt) && RE_NGHIA_VU_DN.test(txt);
+        const isThuTuc = doc.tinh_trang !== 'HET_HIEU_LUC' && !isBaseTd && !isNghiaVu && RE_THU_TUC_DN.test(txt);
+        if ((runNorm || mode === 'tac-dong') && isBaseTd) {
           const id = ganIdDuyNhat(`td:${cid}`);
-          if (!(doneIds instanceof Set && doneIds.has(id))) {
-            items.push({
+          realItems.push({
+            id, loai_muc: 'tac_dong', la_bay: false, so_hieu: doc.so_hieu, slug: vb.slug,
+            dieu: c.dieu, khoan: c.khoan ?? null, noi_dung: txt,
+          });
+        } else if ((runNghiaVu || runThuTuc) && (isBaseTd || isNghiaVu || isThuTuc)) {
+          const id = ganIdDuyNhat(`td:${cid}`);
+          if ((runNghiaVu && isNghiaVu) || (runThuTuc && isThuTuc)) {
+            realItems.push({
               id, loai_muc: 'tac_dong', la_bay: false, so_hieu: doc.so_hieu, slug: vb.slug,
               dieu: c.dieu, khoan: c.khoan ?? null, noi_dung: txt,
             });
@@ -405,7 +448,6 @@ export function thuThapUngVienSoat16g(root = ROOT, {
       for (const f of readdirSync(tbDir).filter((x) => x.endsWith('.json') && !x.startsWith('log')).sort()) {
         const slug = f.replace(/\.json$/, '');
         const id = ganIdDuyNhat(`tb:${slug}`);
-        if (doneIds instanceof Set && doneIds.has(id)) continue;
         try {
           const j = JSON.parse(readFileSync(join(tbDir, f), 'utf8'));
           const text = [
@@ -416,7 +458,7 @@ export function thuThapUngVienSoat16g(root = ROOT, {
             j.don_vi_de_nghi ? `Đơn vị: ${j.don_vi_de_nghi}` : '',
           ].filter(Boolean).join('. ').normalize('NFC');
           if (text.length < 30) continue;
-          items.push({
+          realItems.push({
             id, loai_muc: 'tb_noi_dung', la_bay: false,
             so_hieu: j.so_hieu || slug, slug, canh_bao_ocr: Boolean(j.canh_bao_ocr), noi_dung: text,
           });
@@ -424,6 +466,11 @@ export function thuThapUngVienSoat16g(root = ROOT, {
       }
     }
   }
+
+  const slicedReal = shard
+    ? realItems.slice(Math.floor(((shard.idx - 1) * realItems.length) / shard.tong), Math.floor((shard.idx * realItems.length) / shard.tong))
+    : realItems;
+  const items = [...bayItems, ...slicedReal].filter((x) => !(doneIds instanceof Set && doneIds.has(x.id)));
 
   return { items: limit > 0 ? items.slice(0, limit) : items };
 }
@@ -608,6 +655,7 @@ export async function chaySoatNghiDinhVaTacDongGpu({
   root = ROOT,
   cheDo = 'all',
   limit = 0,
+  phan = null,
   concurrency = 1,
   baoGomBay = true,
   chiBay = false,
@@ -627,7 +675,7 @@ export async function chaySoatNghiDinhVaTacDongGpu({
   const doneIds = docKetQuaDaXong(resolvedKq);
   const items = itemsOverride
     ? itemsOverride.filter((x) => !(doneIds instanceof Set && doneIds.has(x.id)))
-    : thuThapUngVienSoat16g(root, { cheDo, baoGomBay, chiBay, limit, doneIds }).items;
+    : thuThapUngVienSoat16g(root, { cheDo, baoGomBay, chiBay, limit, phan, doneIds }).items;
 
   if (xuatVaoPath) {
     const resolvedVao = resolve(root, xuatVaoPath);
@@ -758,7 +806,7 @@ export function tongHopKetQuaSoat16g(ketQuaPath, { nguong = NGUONG_DAT_PHAN_TRAM
 
 export function docThamSoCliSoat16g(argv) {
   const opts = {
-    cheDo: 'all', limit: 0, concurrency: 1, baoGomBay: true, chiBay: false, resume: false,
+    cheDo: 'all', limit: 0, phan: null, concurrency: 1, baoGomBay: true, chiBay: false, resume: false,
     root: ROOT, model: process.env.OZ_GPU_MODEL || MAC_DINH_MODEL_SOAT_16G,
     url: process.env.OZ_GPU_URL || null, kieu: null,
     ketQuaPath: process.env.OZ_GPU_KET_QUA || null, xuatVaoPath: null, tongHopPath: null,
@@ -773,6 +821,7 @@ export function docThamSoCliSoat16g(argv) {
     const a = exp[i];
     if (a === '--che-do' && exp[i + 1]) opts.cheDo = exp[++i].trim();
     else if (a === '--limit' && exp[i + 1]) opts.limit = Math.max(0, Math.floor(Number(exp[++i]) || 0));
+    else if (a === '--phan' && exp[i + 1]) opts.phan = exp[++i].trim();
     else if (a === '--concurrency' && exp[i + 1]) opts.concurrency = Math.max(1, Math.floor(Number(exp[++i]) || 1));
     else if (a === '--resume') opts.resume = true;
     else if (a === '--chi-bay' || a === '--chi-kiem-bay') opts.chiBay = true;
@@ -795,7 +844,7 @@ export function docThamSoCliSoat16g(argv) {
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   const opts = docThamSoCliSoat16g(process.argv.slice(2));
   if (opts.help) {
-    console.log('Cách dùng: node tools/soat-nghi-dinh-va-tac-dong-gpu.mjs [--che-do all|sua-doi|tac-dong|tb-noi-dung] [--limit 0] [--resume] [--vao <f>] [--ket-qua <f>] [--tong-hop <f>] [--dry-run] [--json]');
+    console.log('Cách dùng: node tools/soat-nghi-dinh-va-tac-dong-gpu.mjs [--che-do all|quy-pham|sua-doi|sua-doi-mo-rong|tac-dong|nghia-vu-dn|thu-tuc-dn|tb-noi-dung] [--phan i/n] [--limit 0] [--resume] [--vao <f>] [--ket-qua <f>] [--tong-hop <f>] [--dry-run] [--json]');
     process.exit(0);
   }
   if (opts.tongHopPath) {

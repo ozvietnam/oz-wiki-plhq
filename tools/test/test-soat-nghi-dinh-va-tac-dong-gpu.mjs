@@ -473,6 +473,43 @@ try {
     JSON.stringify({ promptHygiene, pipeTrapReject, failFastCalls, failFastRealCalls, truot: resFastFail.thong_ke?.truot_bay_som }),
   );
   check('7. An ninh: 0 IP 192.168.*, 0 khóa API cứng, 0 đường dẫn cá nhân trong mã nguồn', !reLeak.test(src));
+
+  // 8. Chế độ mở rộng (nghia-vu-dn, thu-tuc-dn, sua-doi-mo-rong) không chồng lặp nền #328 & --phan chia đều 0 sót 0 trùng
+  const nvFull = thuThapUngVienSoat16g(ROOT, { cheDo: 'nghia-vu-dn', baoGomBay: true }).items;
+  const nvP1 = thuThapUngVienSoat16g(ROOT, { cheDo: 'nghia-vu-dn', baoGomBay: true, phan: '1/3' }).items;
+  const nvP2 = thuThapUngVienSoat16g(ROOT, { cheDo: 'nghia-vu-dn', baoGomBay: true, phan: '2/3' }).items;
+  const nvP3 = thuThapUngVienSoat16g(ROOT, { cheDo: 'nghia-vu-dn', baoGomBay: true, phan: '3/3' }).items;
+  const nvRealFull = nvFull.filter((x) => !x.la_bay).map((x) => x.id);
+  const nvRealShards = [nvP1, nvP2, nvP3].flatMap((arr) => arr.filter((x) => !x.la_bay).map((x) => x.id));
+  const nvAfterResume = thuThapUngVienSoat16g(ROOT, {
+    cheDo: 'nghia-vu-dn',
+    baoGomBay: true,
+    phan: '1/3',
+    doneIds: new Set(nvP1.slice(0, 8).map((x) => x.id)),
+  }).items;
+  const ttFull = thuThapUngVienSoat16g(ROOT, { cheDo: 'thu-tuc-dn', baoGomBay: true }).items;
+  const sdExtFull = thuThapUngVienSoat16g(ROOT, { cheDo: 'sua-doi-mo-rong', baoGomBay: true }).items;
+  const qpRealSet = new Set(quyPhamFull.items.filter((x) => !x.la_bay).map((x) => x.id));
+  const nvRealSet = new Set(nvRealFull);
+  const ttRealIds = ttFull.filter((x) => !x.la_bay).map((x) => x.id);
+  const sdExtRealIds = sdExtFull.filter((x) => !x.la_bay).map((x) => x.id);
+  const zeroOverlap = nvRealFull.every((id) => !qpRealSet.has(id))
+    && ttRealIds.every((id) => !qpRealSet.has(id) && !nvRealSet.has(id))
+    && sdExtRealIds.every((id) => !qpRealSet.has(id));
+  const cliPhan = docThamSoCliSoat16g(['--che-do', 'nghia-vu-dn', '--phan', '2/3']);
+  check(
+    '8. Chế độ nghia-vu-dn/thu-tuc-dn/sua-doi-mo-rong không chồng #328 & --phan chia đều khớp 100% qua --resume',
+    nvRealFull.length > 4000
+      && ttRealIds.length > 1000
+      && sdExtRealIds.length > 1500
+      && zeroOverlap
+      && [nvP1, nvP2, nvP3].every((arr) => arr.slice(0, 6).every((x) => x.la_bay))
+      && nvRealShards.length === nvRealFull.length
+      && new Set(nvRealShards).size === nvRealFull.length
+      && nvAfterResume.length === nvP1.length - 8
+      && cliPhan.cheDo === 'nghia-vu-dn' && cliPhan.phan === '2/3',
+    JSON.stringify({ nv: nvRealFull.length, tt: ttRealIds.length, sdExt: sdExtRealIds.length, zeroOverlap, shardSum: nvRealShards.length, resumeLen: nvAfterResume.length }),
+  );
 } finally {
   rmSync(tmp, { recursive: true, force: true });
 }
