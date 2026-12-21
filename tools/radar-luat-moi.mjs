@@ -101,6 +101,15 @@ export const TU_LOAI = [
   'phiên tham vấn',
   'diễn đàn phòng vệ thương mại',
   'thư ngỏ',
+  'tạm hoãn xuất cảnh',
+  'cưỡng chế thi hành quyết định hành chính',
+  'dự toán chi ngân sách',
+  'dự toán chi nsnn',
+  'dự toán thu, chi nsnn',
+  'dự toán thu ngân sách',
+  'mời báo giá',
+  'giới thiệu chức danh',
+  'tài khoản thu nsnn',
 ];
 
 // Nhóm loại trừ cứng (nhân sự, lương, thời giờ lao động, danh hiệu vinh dự nhà nước, đấu thầu, ngân sách, bản tin thủ tục/sự kiện PVTM):
@@ -148,6 +157,15 @@ export const TU_LOAI_TUYET_DOI = new Set([
   'phiên tham vấn',
   'diễn đàn phòng vệ thương mại',
   'thư ngỏ',
+  'tạm hoãn xuất cảnh',
+  'cưỡng chế thi hành quyết định hành chính',
+  'dự toán chi ngân sách',
+  'dự toán chi nsnn',
+  'dự toán thu, chi nsnn',
+  'dự toán thu ngân sách',
+  'mời báo giá',
+  'giới thiệu chức danh',
+  'tài khoản thu nsnn',
 ]);
 
 // Từ khoá XNK / hải quan / thuế XNK tường minh: ưu tiên giữ lại trước các từ loại trừ lĩnh vực nội địa mềm

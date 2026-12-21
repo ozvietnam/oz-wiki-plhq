@@ -139,6 +139,7 @@ function trichUrlPdfDauTien(rawVal, urlOpts) {
 function chuanSoHieuHaiQuan(raw) {
   const s = lamSachChuoi(raw)
     .replace(/^\s*s[ốo]\s*:?\s*/iu, '')
+    .replace(/[.,;:]+(?=\/)/g, '')
     .replace(/\s*\/\s*/g, '/')
     .replace(/\s*-\s*/g, '-')
     .replace(/\s+/g, '')
@@ -648,6 +649,8 @@ export async function docNoiDungTrangAnToan(
   }
 }
 
+const RE_CHAN_BEN_THU_3 = /^https?:\/\/(?:[^/]*\.)?(?:cdn\.polyfill\.io|f-emc\.ngsp\.gov\.vn|googletagmanager\.com|google-analytics\.com)\//i;
+
 async function thuThapVoiPlaywright(
   urls,
   { playwrightMod, delayMs, timeoutMs, sleepFn }
@@ -668,6 +671,11 @@ async function thuThapVoiPlaywright(
     try {
       const page = await context.newPage();
       let currentJsonPayloads = [];
+
+      // Ngắt các script bên thứ 3 đã chết hoặc chặn tải trang (tránh treo DOMContentLoaded trên runner nước ngoài)
+      if (typeof page.route === 'function') {
+        await page.route(RE_CHAN_BEN_THU_3, (route) => route.abort().catch(() => {}));
+      }
 
       page.on('response', async (res) => {
         try {
@@ -710,7 +718,7 @@ async function thuThapVoiPlaywright(
             await page
               .waitForSelector(
                 '#tbl-lich tbody tr, #tbl-lich1 tbody tr, table.dataTable tbody tr',
-                { timeout: Math.min(timeoutMs, 15000) }
+                { timeout: Math.min(timeoutMs, 25000) }
               )
               .catch(() => {});
           }
