@@ -45,7 +45,7 @@ raw_paths:
 
 - **`vb:125-2026-vbhn-tt-bnnmt:d:1`** ([0, 115], `sha256:eedbef973acc046b...`):
   > "Điều 1. Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về keo dán gỗ. Ký hiệu: QCVN 03-01:2022/BNNPTNT."
-- **`vb:125-2026-vbhn-tt-bnnmt:d:4`** (`Mục 1.1.1`, [1891, 2288], `sha256:327ea57230f77e06...`):
+- **`vb:125-2026-vbhn-tt-bnnmt:d:4`** (`Mục 1.1.1`, [1891, 2287], `sha256:327ea57230f77e06...`):
   > "1.1.1 Quy chuẩn này quy định mức giới hạn, phương pháp xác định và yêu cầu quản lý đối với hàm lượng formaldehyde tự do trong keo dán gỗ có thành phần formaldehyde tự do (sau đây viết tắt là keo dán gỗ) được sản xuất trong nước, nhập khẩu và lưu thông trên thị trường Việt Nam. Danh mục keo dán gỗ thuộc sự điều chỉnh của Quy chuẩn này được quy định chi tiết tại Phụ lục A kèm theo Quy chuẩn này."
 - **`vb:125-2026-vbhn-tt-bnnmt:d:4`** (`Mục 2.1`, [4237, 4368], `sha256:a38730fb67ae14fc...`):
   > "2.1 Mức giới hạn về hàm lượng formaldehyde tự do Hàm lượng formaldehyde tự do trong keo dán gỗ không vượt quá 1,4% theo khối lượng."
