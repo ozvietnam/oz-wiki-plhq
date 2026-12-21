@@ -3,12 +3,13 @@ id: mua-ban-giao-thang-nuoc-thu-ba
 title: "Mua bán giao thẳng nước thứ ba (VN mua – VN bán – giao thẳng công trình nước ngoài) — cấu trúc hợp đồng, vận đơn, thuế GTGT, thanh toán"
 type: summary
 created: 2026-10-22
-updated: 2026-11-21
+updated: 2026-12-21
 key_sources: []
 covers:
   - 36-2005-qh11
   - 181-2025-nd-cp
-  - 123-2020-nd-cp
+  - 254-2026-nd-cp
+  - 91-2026-tt-btc
   - 88-2015-qh13
   - 108-2025-qh15
   - 252-2026-nd-cp
@@ -41,9 +42,9 @@ Hàng không về VN nhưng **luồng chứng từ đi qua VN**: HBL shipper = c
 
 ## 4. Thuế GTGT — KHÔNG chịu & hóa đơn
 
-Mua bán hàng hóa **không qua lãnh thổ VN** (giao thẳng A→B) không tiêu dùng tại Việt Nam / thuộc nhóm giao dịch ngoài lãnh thổ và chuyển khẩu không chịu thuế GTGT — căn cứ hiện hành trong sổ là **Điều 4 khoản 12 Nghị định 181/2025/NĐ-CP** (`CON_HIEU_LUC` từ `01/07/2025`, `NGUON_A`, quy định chi tiết Luật Thuế GTGT hiện hành; được sửa đổi, bổ sung một phần cùng khung pháp luật GTGT tại `90/2025/QH15`). Khi lập hóa đơn theo **Nghị định 123/2020/NĐ-CP** (`CON_HIEU_LUC`, `NGUON_A`), ghi đúng diện hàng hóa **không chịu thuế GTGT** (dòng thuế GTGT không tính thuế).
+Mua bán hàng hóa **không qua lãnh thổ VN** (giao thẳng A→B) không tiêu dùng tại Việt Nam / thuộc nhóm giao dịch ngoài lãnh thổ và chuyển khẩu không chịu thuế GTGT — căn cứ hiện hành trong sổ là **Điều 4 khoản 12 Nghị định 181/2025/NĐ-CP** (`CON_HIEU_LUC` từ `01/07/2025`, `NGUON_A`, quy định chi tiết Luật Thuế GTGT hiện hành; được sửa đổi, bổ sung một phần cùng khung pháp luật GTGT tại `90/2025/QH15`). Khi lập hóa đơn điện tử cho các giao dịch từ **`01/07/2026`** trở đi (như ca tháng `10/2026`) theo **Nghị định `254/2026/NĐ-CP`** ([[sources/254-2026-nd-cp]], `CON_HIEU_LUC` từ `01/07/2026`, thay thế **Nghị định `123/2020/NĐ-CP`** đã hết hiệu lực) và **Thông tư `91/2026/TT-BTC`** ([[sources/91-2026-tt-btc]], thay thế `78/2021/TT-BTC` và `32/2025/TT-BTC`), ghi đúng diện hàng hóa, dịch vụ **thuộc đối tượng không chịu thuế GTGT** theo điểm `5.b` và ghi chú khoản `5` Điều `10` / Phụ lục NĐ `254/2026/NĐ-CP`.
 
-- **Lưu ý lịch sử & điểm mù sổ:** `13/2008/QH12`, `219/2013/TT-BTC` và `26/2015/TT-BTC` đã hết hiệu lực toàn bộ từ `01/07/2025`; `78/2021/TT-BTC` đã hết hiệu lực toàn bộ từ `01/06/2025` — không còn áp dụng cho các giao dịch từ thời điểm trên (như ca tháng 10/2026). Luật Thuế GTGT mới hiệu lực từ `01/07/2025`, nghị định sửa đổi về hóa đơn năm 2025 và các thông tư hướng dẫn thay thế của Bộ Tài chính hiện chưa mở mục riêng trong `registry/van-ban/` (tra cứu quy định chi tiết hóa đơn/thuế suất theo văn bản hiện hành tương ứng khi thực hiện).
+- **Lưu ý lịch sử & điểm mù sổ:** `13/2008/QH12`, `219/2013/TT-BTC` và `26/2015/TT-BTC` đã hết hiệu lực toàn bộ từ `01/07/2025`; `78/2021/TT-BTC` (hết hiệu lực từ `01/06/2025`), `32/2025/TT-BTC` và `123/2020/NĐ-CP` (cùng `41-2022-nd-cp`, `70-2025-nd-cp`) đã hết hiệu lực toàn bộ từ **`01/07/2026`**, thay thế bởi [[sources/254-2026-nd-cp]] và [[sources/91-2026-tt-btc]]. Luật Thuế GTGT `48/2024/QH15` (cùng `181/2025/NĐ-CP`) là khung thuế GTGT đang còn hiệu lực đối chiếu thuế suất/đối tượng không chịu thuế.
 
 ## 5. Kê khai, kế toán & giải trình thuế
 
@@ -61,7 +62,7 @@ Vì không có tờ khai hải quan VN, bộ chứng từ mua ngoại tệ/chuy�
 
 - [ ] Hợp đồng mua (VN←A) + Hợp đồng bán (VN→B) theo quyền mua bán hàng hóa quốc tế tại Điều 27, 28 Luật Thương mại `36/2005/QH11` — điều kiện Incoterms khác nhau có chủ đích
 - [ ] HBL 2 đầu công ty VN là shipper (bên bán) / consignee (bên mua)
-- [ ] Hóa đơn không chịu thuế GTGT (Điều 4 khoản 12 Nghị định `181/2025/NĐ-CP`; Nghị định `123/2020/NĐ-CP`)
+- [ ] Hóa đơn không chịu thuế GTGT (Điều 4 khoản 12 Nghị định `181/2025/NĐ-CP`; Nghị định `254/2026/NĐ-CP` [[sources/254-2026-nd-cp]] & Thông tư `91/2026/TT-BTC` [[sources/91-2026-tt-btc]], thay thế `123/2020/NĐ-CP` từ `01/07/2026`)
 - [ ] Bộ chứng từ thanh toán quốc tế theo quy định ngoại hối về giao dịch vãng lai và yêu cầu ngân hàng phục vụ (không tờ khai HQ)
 - [ ] **Phía nước đích**: thuế nhập + ưu đãi xuất xứ + chứng từ chứng thực (vd Qatar: GCC C/O → miễn 5% CIF; CI/C/O chứng thực hợp pháp hóa) — xem dữ liệu tra_thong_tin_nhap_khau trên Cổng (dữ liệu tham chiếu, kiểm chứng agent bản địa trước khi chốt)
 - [ ] Sổ sách, chứng từ kế toán và hồ sơ giải trình thuế theo Luật Kế toán `88/2015/QH13`, Luật Quản lý thuế `108/2025/QH15` và Nghị định `252/2026/NĐ-CP`

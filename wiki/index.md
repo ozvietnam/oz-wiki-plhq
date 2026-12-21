@@ -590,6 +590,7 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/252-2026-nd-cp]]
 - [[sources/2531-qd-bct-2024]]
 - [[sources/2538-qd-tchq]]
+- [[sources/254-2026-nd-cp]]
 - [[sources/2551-qd-btc-2026]]
 - [[sources/26-2018-tt-bldtbxh]]
 - [[sources/26-2019-tt-bnnptnt]]
