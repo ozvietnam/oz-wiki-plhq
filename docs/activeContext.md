@@ -10,6 +10,7 @@
 - **Hoàn thiện `wiki/sources/125-2026-vbhn-tt-bnnmt.md` (`QCVN 03-01:2022/BNNPTNT` keo dán gỗ HS `3506`):** khép `113/113` tệp `dream-de-xuat` phi `TB` đều đã có trang `wiki/sources/`.
 - **Thu hoạch `#368` (`#1253`, `1.571/1.577 = 99,6%`, `6/6` bẫy, `0` PII):** vá `4` nhóm dương tính giả trong `norm-graph-sqlite-adapter.mjs` (`DD_04` `112 → 49`, điều khai báo chung `107/2016 Đ.1`, phủ định PVTM `16/2023 Đ.8`, tách tiêu đề Mục đuôi `108/2025 Đ.23`).
 - **Lô thông điểm mù & `#287` (`#1247`, ngoài `#1241..#1244` của `hitachi-agy`):** bổ sung `29` văn bản chéo (`WIKI_NHAC_CHUA_DANG_KY` `38 → 19`), `3` PDF nguồn A, `9` trang wiki mới & vá CWC (`#1245` `#1239` Pepton `3504`).
+- **Chuẩn phiếu GPU (`#68+`):** mọi phiếu mới phải qua `node tools/tao-phieu-gpu-viec.mjs` (`--mo-ta-ceo`, `--bo-thi-mat`, vượt `6/6` bẫy tự chấm).
 
 ## Việc đang mở & hướng nối tiếp
 
