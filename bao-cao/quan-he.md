@@ -971,6 +971,7 @@ flowchart LR
   n_03_VBHN_BCT["03/VBHN-BCT<br/>còn hiệu lực"]
   n_98_2020_N__CP["98/2020/NĐ-CP<br/>còn hiệu lực"]
   n_96_2023_N__CP["96/2023/NĐ-CP<br/>còn hiệu lực"]
+  n_24_2025_N__CP["24/2025/NĐ-CP<br/>còn hiệu lực"]
   n_04_2021_TT_BXD["04/2021/TT-BXD<br/>hết hiệu lực"]
   n_05_2019_TT_BXD["05/2019/TT-BXD<br/>hết hiệu lực"]
   n_05_2020_TT_BCT["05/2020/TT-BCT<br/>hết hiệu lực"]
@@ -1018,6 +1019,7 @@ flowchart LR
   n_22_2018_TT_BTTTT["22/2018/TT-BTTTT<br/>hết hiệu lực một phần"]
   n_25_2018_N__CP["25/2018/NĐ-CP<br/>còn hiệu lực"]
   n_60_2014_N__CP["60/2014/NĐ-CP<br/>còn hiệu lực"]
+  n_28_2022_Q__TTg["28/2022/QĐ-TTg<br/>còn hiệu lực"]
   n_292_2026_N__CP["292/2026/NĐ-CP<br/>còn hiệu lực"]
   n_69_2018_N__CP["69/2018/NĐ-CP<br/>hết hiệu lực"]
   n_146_2025_N__CP["146/2025/NĐ-CP<br/>hết hiệu lực một phần"]
@@ -1052,6 +1054,7 @@ flowchart LR
   n_02_2026_Q__TTg -->|bãi bỏ từ 2026-01-08| n_18_2016_Q__TTg
   n_03_VBHN_BCT -->|hợp nhất| n_98_2020_N__CP
   n_03_VBHN_BCT -->|hợp nhất| n_96_2023_N__CP
+  n_03_VBHN_BCT -->|hợp nhất| n_24_2025_N__CP
   n_04_2021_TT_BXD -->|thay thế toàn bộ từ 2021-08-15| n_05_2019_TT_BXD
   n_05_2020_TT_BCT -->|sửa đổi Thay thế Phụ lục I; bổ sung điểm c khoản 3 Điều 1, Điều 3a, Điều 4a, Điều 6a, khoản 3 Điều 8 và sửa đổi khoản 1 Điều 3 về hạn ngạch và thủ tục XNK các chất HCFC, HFC từ 2020-05-01| n_47_2011_TTLT_BCT_BTNMT
   n_05_2020_TT_BCT -->|bãi bỏ khoản 2 Điều 3 từ 2020-05-01| n_47_2011_TTLT_BCT_BTNMT
@@ -1085,7 +1088,9 @@ flowchart LR
   n_143_2025_QH15 -->|sửa đổi Sửa đổi, bổ sung một số điều của Luật Đường sắt (điểm c khoản 3 Điều 24 và tên Mục 2 Chương II) từ 2026-01-01| n_95_2025_QH15
   n_173_2018_TT_BQP -->|thay thế từ 2019-01-01| n_40_2017_TT_BQP
   n_18_2023_TT_BTTTT -->|bãi bỏ Khoản 1 Điều 1 và Phụ lục 01 từ 2023-11-30| n_22_2018_TT_BTTTT
+  n_24_2025_N__CP -->|sửa đổi Sửa đổi, bổ sung Điều 4, Điều 17, Điều 40, Mục 9 Chương II (Điều 46–61b về bảo vệ quyền lợi người tiêu dùng và giao dịch trên không gian mạng), Điều 62, Điều 64, Điều 78, Điều 81–88 và bổ sung/thay thế/bãi bỏ một số từ, cụm từ, điểm, khoản, điều của NĐ 98/2020/NĐ-CP (đã được sửa đổi theo NĐ 17/2022/NĐ-CP) từ 2025-02-21| n_98_2020_N__CP
   n_25_2018_N__CP -->|sửa đổi từ 2018-05-01| n_60_2014_N__CP
+  n_28_2022_Q__TTg -->|sửa đổi Bổ sung khoản 3 Điều 7, Điều 7a (thủ tục đơn giản hóa nhập khẩu dây chuyền công nghệ đã qua sử dụng đối với doanh nghiệp/dự án công nghệ cao hoặc ưu đãi đầu tư đặc biệt), khoản 4 Điều 10, khoản 7 Điều 12; sửa đổi, bổ sung điểm a khoản 2 và khoản 3 Điều 10, Điều 13, mã số HS tại Phụ lục I và ban hành Phụ lục III (Mẫu 01–05) từ 2023-03-01| n_18_2019_Q__TTg
   n_292_2026_N__CP -->|thay thế từ 2026-09-05| n_69_2018_N__CP
   n_292_2026_N__CP -->|bãi bỏ Điều 31 và Phụ lục X từ 2026-09-05| n_146_2025_N__CP
   n_2961_Q__BCT -->|sửa đổi Sửa đổi, bổ sung một số nội dung của Quyết định 1578/QĐ-BCT ngày 15-06-2021 về áp dụng thuế CBPG và thuế CTC chính thức đối với sản phẩm đường mía từ Thái Lan từ 2022-12-30| n_1578_Q__BCT
