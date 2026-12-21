@@ -1,0 +1,53 @@
+{
+  "chuan_dream": "ngu-mo-plhq@1",
+  "id": "dream:49-2026-nq-cp",
+  "trang_thai": "DA_DUYET",
+  "loai_de_xuat": "HO_SO_WIKI_MOI",
+  "so_hieu": "49/2026/NQ-CP",
+  "nhanh": [
+    "hai-quan/kiem-tra-giam-sat",
+    "hai-quan/thu-tuc",
+    "quan-ly-ngoai-thuong/bien-gioi"
+  ],
+  "tom_tat_de_xuat": "Nghị quyết quy định các giải pháp về cửa khẩu đối với hàng hóa xuất nhập khẩu, tạm nhập tái xuất phục vụ các dự án đầu tư của nhà đầu tư Việt Nam tại Lào. Đối tượng áp dụng bao gồm nhà đầu tư, nhà thầu và các tổ chức, cá nhân cung ứng hàng hóa phục vụ dự án trên cơ sở hợp đồng hoặc ủy quyền hợp pháp. Để được áp dụng, dự án phải đáp ứng các điều kiện pháp lý về đầu tư ra nước ngoài theo quy định của pháp luật Việt Nam và Lào.",
+  "prov": {
+    "sinh_boi": "tools/chay-ngu-mo-pha-2.mjs",
+    "dong_mo_hinh_viet": "gemma4:31b",
+    "dong_mo_hinh_soat_cheo": "qwen4:35b-a3b",
+    "ket_qua_soat_cheo": "DAT",
+    "nhan_xet_soat_cheo": "Tóm tắt trung thực với các đoạn trích bậc A: (i) nêu đúng phạm vi điều chỉnh về giải pháp cửa khẩu đối với hàng hóa xuất khẩu sang Lào phục vụ dự án đầu tư, nhập khẩu sản phẩm dự án về Việt Nam và hàng hóa tạm nhập - tái xuất/tạm xuất - tái nhập; (ii) nêu đúng chủ thể là nhà đầu tư Việt Nam thực hiện dự án tại Lào; (iii) nêu đúng điều kiện áp dụng là dự án phải đáp ứng điều kiện pháp lý theo pháp ",
+    "thoi_diem_tao": "2026-12-21T09:17:48.027Z"
+  },
+  "bang_chung": [
+    {
+      "so_hieu": "49/2026/NQ-CP",
+      "id_dieu": "vb:49-2026-nq-cp:d:1",
+      "vi_tri": [
+        30,
+        432
+      ],
+      "trich_nguyen_van": "Nghị quyết này quy định giải pháp về cửa khẩu đối với hàng hóa xuất khẩu sang Lào phục vụ dự án đầu tư, nhập khẩu hàng hóa là sản phẩm của dự án đầu tư của nhà đầu tư Việt Nam tại Lào về Việt Nam; hàng hóa tạm nhập, tái xuất; tạm xuất, tái nhập và hàng hóa từ nước ngoài gửi kho ngoại quan tại Việt Nam dé xuất khẩu, tái xuất sang Lào, phục vụ trực tiếp các dự án đầu tư của nhà đầu tư Việt Nam tại Lào",
+      "van_tay": "6eac257baa2f4d3ae39182df4488b8302cb4d81bc4d86ef2fdc18127be991f40"
+    },
+    {
+      "so_hieu": "49/2026/NQ-CP",
+      "id_dieu": "vb:49-2026-nq-cp:d:2",
+      "vi_tri": [
+        29,
+        80
+      ],
+      "trich_nguyen_van": "Nhà đầu tư Việt Nam thực hiện dự án đầu tư tại Lào.",
+      "van_tay": "cc53c52c9e5fce33c6b26882a1d1646d7fdc827722df3cdd4cfba063f18b410d"
+    },
+    {
+      "so_hieu": "49/2026/NQ-CP",
+      "id_dieu": "vb:49-2026-nq-cp:d:3",
+      "vi_tri": [
+        873,
+        1134
+      ],
+      "trich_nguyen_van": "Dự án phải đáp ứng các điều kiện pháp lý tương ứng với loại hình và giai đoạn thực \"hiện theo pháp luật Việt Nam về đầu tư ra nước ngoài và pháp luật Lào; có giấy chứng nhận đăng ký đầu tư ra nước ngoài hoặc giấy phép chấp thuận hoặc tài liệu pháp lý tương ứng.",
+      "van_tay": "f27c80221f23a2a377f5afe109047fe651523b496bbec6d7fe43908ac9dcc957"
+    }
+  ]
+}

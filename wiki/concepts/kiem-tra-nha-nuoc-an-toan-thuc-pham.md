@@ -15,7 +15,7 @@ tags: [attp, kiem-tra-chuyen-nganh]
 
 ## Definition
 
-Thực phẩm, phụ gia, dụng cụ và vật liệu bao gói tiếp xúc trực tiếp với thực phẩm nhập khẩu phải kiểm tra nhà nước về an toàn thực phẩm theo Luật An toàn thực phẩm (55/2010/QH12) và Nghị định 15/2018/NĐ-CP. Tại 10/2026, Nghị định 15/2018/NĐ-CP **vẫn áp dụng**: Nghị định 46/2026/NĐ-CP ban hành để thay nhưng đang bị tạm ngưng hiệu lực theo Nghị quyết 09/2026/NQ-CP và Nghị quyết 15/2026/NQ-CP.
+Thực phẩm, phụ gia, dụng cụ và vật liệu bao gói tiếp xúc trực tiếp với thực phẩm nhập khẩu phải kiểm tra nhà nước về an toàn thực phẩm theo Luật An toàn thực phẩm (55/2010/QH12) và Nghị định 15/2018/NĐ-CP. Nghị định 15/2018/NĐ-CP **đang tiếp tục áp dụng**: Nghị định 46/2026/NĐ-CP ban hành để thay nhưng đang bị tạm ngưng hiệu lực theo Nghị quyết 09/2026/NQ-CP và Nghị quyết 15/2026/NQ-CP.
 
 ## Variants
 
@@ -26,7 +26,7 @@ Thực phẩm, phụ gia, dụng cụ và vật liệu bao gói tiếp xúc tr�
 
 ## Key sources
 
-Chưa nạp toàn văn. Theo nguồn thứ cấp — cần đối chiếu. Số hiệu neo sổ: `15/2018/NĐ-CP`, `46/2026/NĐ-CP`, `09/2026/NQ-CP`, `15/2026/NQ-CP`, `28/2026/TT-BCT`, `22/2026/TT-BNNMT`.
+Đã nạp toàn văn và hồ sơ nguồn đối chiếu trong sổ: `15/2018/NĐ-CP` (PDF Công báo Chính phủ 375+376), `46/2026/NĐ-CP`, `09/2026/NQ-CP`, `15/2026/NQ-CP`, `28/2026/TT-BCT`, `22/2026/TT-BNNMT`.
 
 ## Related concepts
 

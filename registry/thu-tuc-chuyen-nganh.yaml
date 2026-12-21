@@ -1074,10 +1074,10 @@ thu_tuc:
         so_hieu: 26/2026/NĐ-CP
         dieu: '14'
         tom_tat_thanh_phan: "Hồ sơ đề nghị cấp Giấy phép xuất khẩu, nhập khẩu hóa chất cần kiểm soát đặc biệt (gồm tiền chất công nghiệp) và tài khoản công bố mục đích sử dụng trên Cơ sở dữ liệu chuyên ngành hóa chất."
-      - id_dieu: vb:33-2024-nd-cp:d:18
-        so_hieu: 33/2024/NĐ-CP
+      - id_dieu: vb:26-2026-nd-cp:d:18
+        so_hieu: 26/2026/NĐ-CP
         dieu: '18'
-        tom_tat_thanh_phan: "Hồ sơ đề nghị cấp Giấy phép XNK hóa chất Bảng CWC (Văn bản đề nghị Mẫu số 02 Phụ lục II, giấy chứng nhận ĐKDN, hợp đồng/hóa đơn/vận đơn và Phiếu an toàn hóa chất tiếng Việt)."
+        tom_tat_thanh_phan: "Hồ sơ đề nghị cấp Giấy phép nhập khẩu/xuất khẩu hóa chất cấm (gồm hóa chất Bảng 1 CWC từ 17-01-2026 sau khi Điều 18–19 NĐ 33/2024/NĐ-CP bị bãi bỏ theo khoản 4 Điều 31 NĐ 26/2026/NĐ-CP; phương án kiểm soát thất thoát, kế hoạch phòng ngừa ứng phó sự cố hóa chất và chấp thuận mục đích đặc biệt)."
       - id_dieu: vb:42-2024-qh15:d:46
         so_hieu: 42/2024/QH15
         dieu: '46'
@@ -1085,7 +1085,7 @@ thu_tuc:
     thoi_han_giai_quyet:
       so_ngay_lam_viec: 5
       don_vi: NGAY_LAM_VIEC
-      mo_ta: "05 ngày làm việc kể từ ngày nhận đủ hồ sơ đối với cấp giấy phép XNK tiền chất thuốc nổ (khoản 3 Điều 46 Luật 42/2024/QH15); hóa chất cần kiểm soát đặc biệt và hóa chất Bảng giải quyết theo Điều 14 Nghị định 26/2026/NĐ-CP và Điều 18, Điều 19 Nghị định 33/2024/NĐ-CP."
+      mo_ta: "05 ngày làm việc kể từ ngày nhận đủ hồ sơ đối với cấp giấy phép XNK tiền chất thuốc nổ (khoản 3 Điều 46 Luật 42/2024/QH15); hóa chất cần kiểm soát đặc biệt và hóa chất cấm/Bảng CWC giải quyết theo Điều 14, Điều 18 Nghị định 26/2026/NĐ-CP và Điều 3 Thông tư 01/2026/TT-BCT (thay cho Điều 18, Điều 19 NĐ 33/2024/NĐ-CP đã bị bãi bỏ từ 17-01-2026)."
       id_dieu: vb:42-2024-qh15:d:46
       so_hieu: 42/2024/QH15
       dieu: '46'

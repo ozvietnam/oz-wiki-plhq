@@ -14,11 +14,28 @@ quan_he:
       pham_vi: Luật sửa đổi, bổ sung một số điều của Luật Lâm nghiệp (số 16/2017/QH14)
     - so_hieu: 146/2025/QH15
       pham_vi: Luật sửa đổi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường (bao gồm Luật Lâm nghiệp)
+  sua_doi:
+    - so_hieu: 16/2022/TT-BNNPTNT
+      pham_vi: Thay thế cụm từ tên cơ quan mới trong lĩnh vực lâm nghiệp và kiểm lâm
+      tu_ngay: '2027-01-15'
+      can_cu: Khoản 3 Điều 21 Thông tư 63/2026/TT-BNNMT
   bai_bo:
     - so_hieu: 22/2023/TT-BNNPTNT
       pham_vi: Bãi bỏ toàn bộ Thông tư 22/2023/TT-BNNPTNT kể từ ngày 15-01-2027
       tu_ngay: '2027-01-15'
       can_cu: Điểm b khoản 2 Điều 21 Thông tư 63/2026/TT-BNNMT
+    - so_hieu: 08/2017/TT-BNNPTNT
+      pham_vi: Bãi bỏ toàn bộ Thông tư 08/2017/TT-BNNPTNT kể từ ngày 15-01-2027
+      tu_ngay: '2027-01-15'
+      can_cu: Điểm a khoản 2 Điều 21 Thông tư 63/2026/TT-BNNMT
+    - so_hieu: 16/2025/TT-BNNMT
+      pham_vi: Bãi bỏ toàn bộ Thông tư 16/2025/TT-BNNMT kể từ ngày 15-01-2027
+      tu_ngay: '2027-01-15'
+      can_cu: Điểm c khoản 2 Điều 21 Thông tư 63/2026/TT-BNNMT
+    - so_hieu: 84/2025/TT-BNNMT
+      pham_vi: Bãi bỏ toàn bộ Thông tư 84/2025/TT-BNNMT kể từ ngày 15-01-2027
+      tu_ngay: '2027-01-15'
+      can_cu: Điểm d khoản 2 Điều 21 Thông tư 63/2026/TT-BNNMT
 nguon:
   - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220463
     truy_cap: '2026-12-19'

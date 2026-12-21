@@ -4,7 +4,7 @@ loai: THONG_TU
 ten: Quy định về hoạt động tạm nhập, tái xuất; tạm xuất, tái nhập và chuyển khẩu
 co_quan: BCT
 ngay_ban_hanh: '2017-07-28'
-hieu_luc_tu: '2017-09-15'
+hieu_luc_tu: '2017-09-11'
 het_hieu_luc_tu: '2018-06-15'
 tinh_trang: HET_HIEU_LUC
 nhanh:
@@ -13,6 +13,15 @@ nhanh:
 quan_he:
   huong_dan:
     - 187/2013/NĐ-CP
+    - 77/2016/NĐ-CP
+  bai_bo:
+    - so_hieu: 05/2014/TT-BCT
+      tu_ngay: '2017-09-11'
+      can_cu: Điểm b khoản 2 Điều 20 TT 11/2017/TT-BCT
+    - so_hieu: 27/2016/TT-BCT
+      pham_vi: Điều 2
+      tu_ngay: '2017-09-11'
+      can_cu: Điểm b khoản 2 Điều 20 TT 11/2017/TT-BCT
 xac_minh:
   muc: NGUON_A
   pham_vi: 'Toàn văn 4 chương 20 điều + 12 phụ lục, 58 trang PDF có text layer, đã đọc 10/10/2026.'

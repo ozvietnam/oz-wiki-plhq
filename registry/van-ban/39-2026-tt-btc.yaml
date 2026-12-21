@@ -9,6 +9,11 @@ tinh_trang: CON_HIEU_LUC
 nhanh:
   - hai-quan/thu-tuc
   - thue/luat-thue
+quan_he:
+  thay_the:
+    - so_hieu: 248/2016/TT-BTC
+      tu_ngay: '2026-04-01'
+      can_cu: Khoản 1 Điều 6 Thông tư 39/2026/TT-BTC
 nguon:
   - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/4/39-btc.pdf
     truy_cap: '2026-12-09'

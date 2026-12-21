@@ -1054,7 +1054,11 @@ function dinhDangChinhSachHs(res) {
     }
   }
   if (Array.isArray(res?.canh_bao)) {
-    for (const cb of res.canh_bao) lines.push(`- ⚠️ ${cb}`);
+    const daInCongDung = res?.mien_tru_theo_cong_dung?.co_dau_hieu_mien ? res.mien_tru_theo_cong_dung.thong_diep_noi_bat : null;
+    for (const cb of res.canh_bao) {
+      if (daInCongDung && cb === daInCongDung) continue;
+      lines.push(`- ⚠️ ${cb}`);
+    }
   }
   if (!ds.length) {
     lines.push('Không có văn bản chính sách/KTCN khớp tiền tố mã HS này trong danh mục.');

@@ -181,15 +181,20 @@ await (async () => {
   });
   const scCs = mcpCs?.result?.structuredContent;
   const scHs = mcpHs?.result?.structuredContent;
+  const mcpText = mcpCs?.result?.content?.[0]?.text || '';
+  const banner = scCs?.mien_tru_theo_cong_dung?.thong_diep_noi_bat || '';
+  const bannerCount = banner ? mcpText.split(banner).length - 1 : 0;
   check(
-    '6. MCP plhq_chinh_sach_theo_hs & plhq_lap_ho_so_tuan_thu trả Điều 4/13 và đánh dấu nổi miễn theo cong_dung',
+    '6. MCP plhq_chinh_sach_theo_hs & plhq_lap_ho_so_tuan_thu trả Điều 4/13 và đánh dấu nổi miễn không trùng dòng',
     !mcpCs?.result?.isError
       && !mcpHs?.result?.isError
       && scCs?.dieu_khoan_lien_quan?.some((d) => d.id === 'vb:15-2018-nd-cp:d:4')
       && scCs?.dieu_khoan_lien_quan?.some((d) => d.id === 'vb:15-2018-nd-cp:d:13')
       && scCs?.mien_tru_theo_cong_dung?.co_dau_hieu_mien === true
+      && bannerCount === 1
       && scHs?.bo_ho_so?.mien_giam_va_buoc_lam?.danh_sach_mien_giam_khop?.some((m) => m.id_dieu === 'vb:15-2018-nd-cp:d:4')
       && scHs?.bo_ho_so?.mien_giam_va_buoc_lam?.danh_sach_mien_giam_khop?.some((m) => m.id_dieu === 'vb:15-2018-nd-cp:d:13'),
+    `bannerCount=${bannerCount}`,
   );
 
   assert.equal(fail, 0, `Có ${fail} kiểm tra #1239 bị trượt`);
@@ -197,15 +202,16 @@ await (async () => {
     {
       ma_hs: '35040000',
       tai_ngay: '2026-12-21',
-      cong_dung: 'gia công hàng xuất khẩu',
+      cong_dung: 'gia công hàng xuất khẩu, không bán tại thị trường trong nước',
     },
     { store },
   );
   check(
-    '7. lapHoSoTuanThu gia công xuất khẩu: suy luận GIA_CONG_SXXK & nổi bật miễn Đ.4.2 + Đ.13.7',
+    '7. lapHoSoTuanThu gia công xuất khẩu (+ không bán): suy luận GIA_CONG_SXXK & nổi bật miễn Đ.4.2 + Đ.13.7',
     hsGc.thong_tin_lo_hang?.muc_dich_nhap === 'GIA_CONG_SXXK'
       && hsGc.bo_ho_so?.mien_giam_va_buoc_lam?.danh_sach_mien_giam_khop?.some((m) => m.id_dieu === 'vb:15-2018-nd-cp:d:4' && m.noi_bat_theo_cong_dung)
       && hsGc.bo_ho_so?.mien_giam_va_buoc_lam?.danh_sach_mien_giam_khop?.some((m) => m.id_dieu === 'vb:15-2018-nd-cp:d:13' && m.noi_bat_theo_cong_dung),
+    JSON.stringify(hsGc.thong_tin_lo_hang),
   );
   assert.equal(fail, 0, `Có ${fail} kiểm tra #1239 bị trượt`);
   console.log(`\n${pass} passed, ${fail} failed`);

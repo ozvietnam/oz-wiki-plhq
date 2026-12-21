@@ -1,0 +1,25 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 45/2026/TT-BCT
+loai: THONG_TU
+ten: Ban hành các Sửa đổi Quy chuẩn kỹ thuật quốc gia về vật liệu nổ công nghiệp
+co_quan: BCT
+ngay_ban_hanh: '2026-08-28'
+hieu_luc_tu: '2026-11-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bct
+quan_he:
+  sua_doi:
+    - 24/2022/TT-BCT
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=219360
+    truy_cap: '2026-12-21'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/45-bct.signed.pdf
+    truy_cap: '2026-12-21'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: Đã đối chiếu thẻ văn bản trên cổng nguồn bậc A (https://vanban.chinhphu.vn/?pageid=27160&docid=219360) và đối chiếu quan hệ hiệu lực từ các văn bản sửa đổi/thay thế đã nạp toàn văn trong sổ.
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-21'
+  boi: claude-code@ozvietnam
+ghi_chu: Đã được đính chính theo QĐ 2312/QĐ-BCT và hợp nhất tại 95/2026/VBHN-TT-BCT, 82/2026/VBHN-TT-BCT, 108/2026/VBHN-TT-BCT.

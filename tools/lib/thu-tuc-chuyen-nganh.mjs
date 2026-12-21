@@ -821,9 +821,8 @@ export function phanTichCongDungMienAttp(congDung) {
 
   let mucDichSuyLuan = null;
   if (!banNoiDiaCoChuDich) {
-    if (coGc && !coSxnb && !coKb) mucDichSuyLuan = 'GIA_CONG_SXXK';
+    if (coGc && !coSxnb) mucDichSuyLuan = 'GIA_CONG_SXXK';
     else if (coSxnb || coKb) mucDichSuyLuan = 'SAN_XUAT_NOI_BO';
-    else if (coGc) mucDichSuyLuan = 'GIA_CONG_SXXK';
     else if (coMau) mucDichSuyLuan = 'NGHIEN_CUU_THU_NGHIEM_MAU';
   }
 
