@@ -5,7 +5,8 @@ ten: Quy định về hóa đơn, chứng từ
 co_quan: CP
 ngay_ban_hanh: '2020-10-19'
 hieu_luc_tu: '2022-07-01'
-tinh_trang: CON_HIEU_LUC
+het_hieu_luc_tu: '2026-07-01'
+tinh_trang: HET_HIEU_LUC
 nhanh:
   - thue
 nguon:
@@ -23,9 +24,9 @@ nguon:
     truy_cap: '2026-10-22'
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đã đối chiếu toàn văn nguồn bậc A từ PDF Công báo số 1011+1012 ngày 01-11-2020 (raw/download/congbaocdn.chinhphu.vn/123-2020-nd-cp.pdf, 93 trang, trang 4–95 của số Công báo, chứa toàn bộ 6 Chương / 61 Điều và phần đầu Phụ lục IA, có lớp chữ ký số bởi Văn phòng Chính phủ ngày 30-10-2020, SHA-256 62fb1da8b50cc6c581f50a2f9b74a02ff3416b6e15261bfc64c22e657491ad36), thẻ vanban.chinhphu.vn (docid=201365), toàn văn PDF ký số (123.signed_01.pdf, Thủ tướng Nguyễn Xuân Phúc ký), vbpl.vn (ItemID=146457) và trang wiki/sources/123-2020-nd-cp.md: ban hành 19-10-2020, có hiệu lực thi hành từ 01-07-2022 (khoản 1 Điều 59); đang còn hiệu lực, được hướng dẫn bởi Thông tư 78/2021/TT-BTC và sửa đổi, bổ sung một số điều bởi Nghị định 41/2022/NĐ-CP và Nghị định 70/2025/NĐ-CP (hai nghị định sửa đổi chưa nạp vào sổ).'
+  pham_vi: 'Đã đối chiếu toàn văn nguồn bậc A từ PDF Công báo số 1011+1012 ngày 01-11-2020 (raw/download/congbaocdn.chinhphu.vn/123-2020-nd-cp.pdf, 93 trang, trang 4–95 của số Công báo, chứa toàn bộ 6 Chương / 61 Điều và phần đầu Phụ lục IA, có lớp chữ ký số bởi Văn phòng Chính phủ ngày 30-10-2020, SHA-256 62fb1da8b50cc6c581f50a2f9b74a02ff3416b6e15261bfc64c22e657491ad36), thẻ vanban.chinhphu.vn (docid=201365), toàn văn PDF ký số (123.signed_01.pdf, Thủ tướng Nguyễn Xuân Phúc ký), vbpl.vn (ItemID=146457) và toàn văn Nghị định 254/2026/NĐ-CP (docid=218689, ban hành 30-06-2026): ban hành 19-10-2020, có hiệu lực thi hành từ 01-07-2022 (khoản 1 Điều 59); đã hết hiệu lực toàn bộ kể từ ngày 01-07-2026 và bị thay thế bởi Nghị định 254/2026/NĐ-CP theo khoản 1 và điểm a khoản 2 Điều 43 Nghị định 254/2026/NĐ-CP (biên lai giấy tự in/đặt in cũ được chuyển tiếp sử dụng đến hết 31-12-2026 theo khoản 2 Điều 44 NĐ 254/2026/NĐ-CP).'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-11-21'
+  ngay: '2026-12-21'
   boi: tho-bo-ba-01@ozvietnam
   dieu_khoan:
     - dieu: 1
@@ -111,7 +112,7 @@ xac_minh:
       noi_dung: '1. Bộ trưởng Bộ Tài chính có trách nhiệm chủ trì, phối hợp với Ủy ban nhân dân các tỉnh thành phố thực hiện triển khai việc kết nối thông tin từ máy tính tiền để quản lý doanh thu bán lẻ của các hộ, cá nhân kinh doanh theo quy định tại Nghị định này. 2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, căn cứ chức năng, nhiệm vụ được giao có trách nhiệm triển khai thực hiện Nghị định này. 3. Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chỉ đạo các cơ quan, đơn vị trên địa bàn phối hợp để triển khai thực hiện Nghị định này./.'
       trang_pdf: 87
       sha256_pdf: 62fb1da8b50cc6c581f50a2f9b74a02ff3416b6e15261bfc64c22e657491ad36
-ghi_chu: Hóa đơn hàng giao thẳng nước thứ ba — ghi hàng hóa không chịu thuế GTGT theo NĐ này + TT 78/2021 (#227).
+ghi_chu: Đã hết hiệu lực từ 01-07-2026 và bị thay thế bởi Nghị định 254/2026/NĐ-CP theo Điều 43 NĐ 254/2026/NĐ-CP (chuyển tiếp biên lai giấy đến hết 31-12-2026 theo khoản 2 Điều 44). Hóa đơn hàng giao thẳng nước thứ ba trước 01-07-2026 áp dụng NĐ này (#227); từ 01-07-2026 áp dụng NĐ 254/2026/NĐ-CP.
 tu_khoa:
   - giao-thang-nuoc-thu-ba
   - thue

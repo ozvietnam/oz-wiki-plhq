@@ -556,16 +556,18 @@ cau_hoi:
 
   - id: CH-35
     nhanh: thue
-    cau_hoi: Khi bán hàng hóa xuất khẩu hoặc khi cơ quan nhà nước kiểm tra hàng hóa lưu thông trên thị trường, doanh nghiệp sử dụng loại hóa đơn điện tử nào, lập hóa đơn vào thời điểm nào và cơ quan kiểm tra tra cứu ra sao theo NĐ 123/2020/NĐ-CP?
+    cau_hoi: Khi bán hàng hóa xuất khẩu hoặc khi cơ quan nhà nước kiểm tra hàng hóa lưu thông trên thị trường từ 01/07/2026, doanh nghiệp sử dụng loại hóa đơn điện tử nào, lập và lưu trữ ra sao, thời điểm lập thế nào và cơ quan kiểm tra tra cứu ra sao theo NĐ 254/2026/NĐ-CP?
     van_ban_bat_buoc:
-      - 123/2020/NĐ-CP
+      - 254/2026/NĐ-CP
       - 108/2025/QH15
     van_ban_het_hieu_luc_can_tranh:
+      - 123/2020/NĐ-CP
       - 38/2019/QH14
     trang_wiki:
+      - sources/254-2026-nd-cp
       - summary/mua-ban-giao-thang-nuoc-thu-ba
       - sources/108-2025-qh15
-    nguon_can_cu_ky_vong: Điều 4 khoản 1, Điều 6 (lưu trữ hóa đơn điện tử), Điều 8 khoản 1 điểm d (hóa đơn GTGT cho xuất khẩu hàng hóa), Điều 9 khoản 1 (thời điểm lập hóa đơn bán hàng là thời điểm chuyển giao quyền sở hữu/sử dụng) và Điều 45 khoản 1 (cơ quan kiểm tra lưu thông tra cứu hóa đơn điện tử qua Cổng thông tin điện tử thuế, không yêu cầu hóa đơn giấy) NĐ 123/2020/NĐ-CP; Luật Quản lý thuế 108/2025/QH15.
+    nguon_can_cu_ky_vong: Điều 4 khoản 1 (nguyên tắc lập HĐĐT khi bán hàng hóa), Điều 5 khoản 1–2 (bảo quản, lưu trữ HĐĐT dưới dạng thông điệp dữ liệu), Điều 6 khoản 3 điểm c & Điều 8 khoản 1 điểm d, khoản 3 (hóa đơn thương mại điện tử, hóa đơn GTGT điện tử hoặc hóa đơn bán hàng điện tử cho xuất khẩu hàng hóa), Điều 9 khoản 1 (thời điểm lập hóa đơn xuất khẩu chậm nhất không quá ngày làm việc tiếp theo kể từ ngày thông quan) và Điều 35 khoản 1 (cơ quan kiểm tra lưu thông tra cứu HĐĐT trên Hệ thống thông tin quản lý thuế, không yêu cầu hóa đơn giấy) NĐ 254/2026/NĐ-CP (thay thế NĐ 123/2020/NĐ-CP hết hiệu lực từ 01/07/2026); Luật Quản lý thuế 108/2025/QH15.
 
   - id: CH-36
     nhanh: thue/bieu-thue

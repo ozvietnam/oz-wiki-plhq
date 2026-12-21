@@ -8,9 +8,16 @@ hieu_luc_tu: '2026-07-01'
 tinh_trang: CON_HIEU_LUC
 nhanh:
   - thue/luat-thue
+  - hai-quan/thu-tuc
 quan_he:
   huong_dan:
-    - 108/2025/QH15
+    - so_hieu: 108/2025/QH15
+      pham_vi: Quy định chi tiết khoản 6 Điều 26, khoản 4 Điều 27, khoản 5 Điều 52 Luật Quản lý thuế số 108/2025/QH15 về hóa đơn điện tử, chứng từ điện tử
+      tu_ngay: '2026-07-01'
+  thay_the:
+    - so_hieu: 123/2020/NĐ-CP
+      tu_ngay: '2026-07-01'
+      can_cu: Điều 43 khoản 1 và khoản 2 điểm a Nghị định 254/2026/NĐ-CP
 nguon:
   - url: https://vanban.chinhphu.vn/?pageid=27160&docid=218689
     truy_cap: '2026-12-21'
@@ -18,10 +25,22 @@ nguon:
     truy_cap: '2026-12-21'
 xac_minh:
   muc: NGUON_A
-  pham_vi: Đã đối chiếu thẻ văn bản trên cổng nguồn bậc A (https://vanban.chinhphu.vn/?pageid=27160&docid=218689) và đối chiếu quan hệ hiệu lực từ các văn bản sửa đổi/thay thế đã nạp toàn văn trong sổ.
+  pham_vi: >-
+    Đã đối chiếu toàn văn PDF ký số bậc A (raw/download/datafiles.chinhphu.vn/254-ndcp.signed.pdf /
+    254-2026-nd-cp.pdf, 55 trang, SHA-256 d8df03ef58aa26f2f3bf7014c830fe598c7939e2fc32643e436eca24f1fe85ae;
+    OCR raw/ocr/254-2026-nd-cp.ocr.txt SHA-256 3bf8e43a0cc9417a1abbbc22356bd140429711957f5fc3200b34eea8712e4ba1)
+    và thẻ vanban.chinhphu.vn/?pageid=27160&docid=218689: ban hành ngày 30-06-2026;
+    Điều 43 khoản 1 quy định có hiệu lực thi hành từ ngày 01-07-2026; Điều 43 khoản 2 làm hết hiệu lực
+    Nghị định 123/2020/NĐ-CP, Điều 1 NĐ 41/2022/NĐ-CP và NĐ 70/2025/NĐ-CP kể từ ngày 01-07-2026
+    (hai NĐ sửa đổi 41/2022 và 70/2025 chưa mở mục riêng trong sổ). Đang còn hiệu lực.
   hieu_luc_da_doi_chieu: true
   ngay: '2026-12-21'
   boi: claude-code@ozvietnam
 toan_van:
   - raw/download/datafiles.chinhphu.vn/254-2026-nd-cp.pdf
   - raw/ocr/254-2026-nd-cp.ocr.txt
+  - wiki/sources/254-2026-nd-cp.md
+ghi_chu: >-
+  Thay thế Nghị định 123/2020/NĐ-CP (và chấm dứt hiệu lực Điều 1 NĐ 41/2022/NĐ-CP, NĐ 70/2025/NĐ-CP)
+  từ ngày 01-07-2026 theo khoản 2 Điều 43; điều khoản chuyển tiếp biên lai giấy và hủy hóa đơn đặt in
+  tại Điều 44. Được hướng dẫn chi tiết bởi Thông tư 91/2026/TT-BTC.
