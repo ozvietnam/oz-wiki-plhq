@@ -33,7 +33,7 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 
 ### Thủ tục hải quan, khai báo, hồ sơ `hai-quan/thu-tuc`
 
-135 văn bản, 100 chưa hết hiệu lực.
+136 văn bản, 101 chưa hết hiệu lực.
 
 - 🟢 [49/2026/NQ-CP](../registry/van-ban/49-2026-nq-cp.yaml) — Về tháo gỡ khó khăn, vướng mắc về cửa khẩu đối với hàng hóa phục vụ các dự án đầu tư và hàng hóa là sản phẩm đầu ra của các dự án đầu tư của nhà đầu tư Việt Nam tại Lào _(hết hiệu lực 2031-12-16)_
 - 🔵 [439/2026/NĐ-CP](../registry/van-ban/439-2026-nd-cp.yaml) — Quy định việc thành lập và hoạt động kho, bãi, địa điểm tập kết, kiểm tra, giám sát hàng hóa xuất khẩu, nhập khẩu
@@ -61,6 +61,7 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 - 🟢 [18837/CHQ-GSQL](../registry/van-ban/18837-chq-gsql-2026.yaml) — Về việc triển khai các giải pháp tạo thuận lợi thông quan đối với hàng hóa nông sản xuất khẩu
 - 🟢 [18689/TB-CHQ/2026](../registry/van-ban/18689-tb-chq-2026.yaml) — Thông báo việc phát hành ấn chỉ bán thu tiền
 - 🟢 [273/2026/NĐ-CP](../registry/van-ban/273-2026-nd-cp.yaml) — Về kinh doanh hàng miễn thuế
+- 🟢 [254/2026/NĐ-CP](../registry/van-ban/254-2026-nd-cp.yaml) — Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế số 108/2025/QH15 về hóa đơn điện tử, chứng từ điện tử
 - 🟢 [78/2026/TT-BTC](../registry/van-ban/78-2026-tt-btc.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 203/2014/TT-BTC ngày 22 tháng 12 năm 2014 của Bộ trưởng Bộ Tài chính hướng dẫn xử lý hàng hóa tồn đọng thuộc địa bàn hoạt động hải quan
 - 🟢 [83/2026/TT-BTC](../registry/van-ban/83-2026-tt-btc.yaml) — Quy định tiêu chuẩn hoạt động đại lý làm thủ tục hải quan, tiêu chuẩn nhân viên đại lý làm thủ tục hải quan; tổ chức thi, cấp chứng chỉ nghiệp vụ khai hải quan; quản lý hoạt động đại lý làm thủ tục hải quan, nhân viên đại lý làm thủ tục hải quan
 - 🟢 [84/2026/TT-BTC](../registry/van-ban/84-2026-tt-btc.yaml) — Quy định về hoàn thuế giá trị gia tăng đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mua tại Việt Nam mang theo khi xuất cảnh
@@ -387,7 +388,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 
 ## Thuế xuất khẩu, nhập khẩu và các thuế khác khâu nhập khẩu `thue`
 
-28 văn bản, 21 chưa hết hiệu lực.
+28 văn bản, 20 chưa hết hiệu lực.
 
 - 🟢 [23970/CHQ-NVTHQ](../registry/van-ban/23970-chq-nvthq-2026.yaml) — Tháo gỡ khó khăn và bảo đảm cạnh tranh công bằng cho ngành kết cấu thép Việt Nam
 - 🟢 [86/2026/TT-BTC](../registry/van-ban/86-2026-tt-btc.yaml) — Quy định về quản lý thuế đối với hàng hóa xuất khẩu, nhập khẩu
@@ -408,7 +409,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [355/TB-TCHQ/2024](../registry/van-ban/355-tb-tchq-2024.yaml) — V/v Hàng hóa nhập khẩu tái xuất (Công ty CP Dịch vụ bảo vệ Sacom Việt Nam)
 - 🟢 [102/2021/NĐ-CP](../registry/van-ban/102-2021-nd-cp.yaml) — Nghị định số 102/2021/NĐ-CP ngày 16/11/2021 của Chính phủ sửa đổi, bổ sung một số điều của các Nghị định về xử phạt vi phạm hành chính trong lĩnh vực thuế, hóa đơn; hải quan; kinh doanh bảo hiểm, kinh doanh xổ số; quản lý, sử dụng tài sản công; thực hành tiết kiệm, chống lãng phí; dự trữ quốc gia; kho bạc nhà nước; kế toán, kiểm toán độc lập
 - ⚫ [78/2021/TT-BTC](../registry/van-ban/78-2021-tt-btc.yaml) — Hướng dẫn thực hiện một số điều của Luật Quản lý thuế ngày 13 tháng 6 năm 2019, Nghị định số 123/2020/NĐ-CP ngày 19 tháng 10 năm 2020 của Chính phủ quy định về hóa đơn, chứng từ _(hết hiệu lực 2025-06-01)_
-- 🟢 [123/2020/NĐ-CP](../registry/van-ban/123-2020-nd-cp.yaml) — Quy định về hóa đơn, chứng từ
+- ⚫ [123/2020/NĐ-CP](../registry/van-ban/123-2020-nd-cp.yaml) — Quy định về hóa đơn, chứng từ _(hết hiệu lực 2026-07-01)_
 - 🟢 [1647/QĐ-TCHQ](../registry/van-ban/1647-qd-tchq-2020.yaml) — Ban hành Sổ tay nghiệp vụ kế toán thuế và thu khác, quản lý nợ thuế đối với hàng hóa xuất khẩu, nhập khẩu
 - ⚫ [53/2020/NĐ-CP](../registry/van-ban/53-2020-nd-cp.yaml) — Nghị định số 53/2020/NĐ-CP ngày 05/5/2020 của Chính phủ quy định phí bảo vệ môi trường đối với nước thải _(hết hiệu lực 2026-01-01)_
 - 🟢 [72/2018/TT-BTC](../registry/van-ban/72-2018-tt-btc.yaml) — Ban hành Hệ thống chỉ tiêu thống kê ngành Dự trữ quốc gia

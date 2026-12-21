@@ -1,6 +1,6 @@
 # Báo cáo điểm mù — 2026-12-21
 
-Tổng 3128 điểm: **17 cao**, 40 vừa, 3071 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3127 điểm: **17 cao**, 39 vừa, 3071 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
@@ -11,7 +11,6 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 | Wiki nhắc văn bản chưa đăng ký | Vừa | 19 | `lien-ket-cheo` |
 | Sắp có hiệu lực (≤60 ngày) | Vừa | 18 | `doc-hieu` |
 | Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A | Vừa | 2 | `truy-vet-nguon` |
-| Văn bản nền tảng (có toàn văn) chưa có trang wiki/sources/ | Vừa | 1 | `doc-hieu` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
 | TB-TCHQ cá biệt chưa đối chiếu nguồn A | Thấp | 1367 | `tb-tchq` |
 | Mã HS AHTN cũ đã ánh xạ sang biểu thuế EN2022 | Thấp | 201 | `danh-muc-hs` |
@@ -92,10 +91,6 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 
 - [ ] **CH-08: câu hỏi nghiệp vụ chưa đạt DAT_NGUON_A (tiêu chí (a): chưa NGUON_A: 117/QĐ-CHQ (NGUON_B, chưa đối chiếu HL))** — Hoàn thiện CH-08 ("Khi nào được xác định trước mã số? Hồ sơ, thời hạn?") trong eval/cau-hoi-nghiep-vu.yaml: Bổ sung/xác minh nguồn A cho chưa NGUON_A: 117/QĐ-CHQ (NGUON_B, chưa đối chiếu HL).
 - [ ] **CH-21: câu hỏi nghiệp vụ chưa đạt DAT_NGUON_A (tiêu chí (a): chưa NGUON_A: 2123/QĐ-CHQ (NGUON_B, chưa đối chiếu HL))** — Hoàn thiện CH-21 ("Các trường hợp kiểm tra sau thông quan và quy trình kiểm tra tại trụ sở cơ quan ") trong eval/cau-hoi-nghiep-vu.yaml: Bổ sung/xác minh nguồn A cho chưa NGUON_A: 2123/QĐ-CHQ (NGUON_B, chưa đối chiếu HL).
-
-## Văn bản nền tảng (có toàn văn) chưa có trang wiki/sources/ (1)
-
-- [ ] **254/2026/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/254-2026-nd-cp.md** — Đã có toàn văn (raw/download/datafiles.chinhphu.vn/254-2026-nd-cp.pdf,raw/ocr/254-2026-nd-cp.ocr.txt) nhưng chưa có wiki/sources/254-2026-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.
 
 ## TB-TCHQ cá biệt chưa có nguồn chính thống (1367)
 
