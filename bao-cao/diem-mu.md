@@ -1,34 +1,32 @@
 # Báo cáo điểm mù — 2026-12-21
 
-Tổng 3141 điểm: **17 cao**, 39 vừa, 3085 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3137 điểm: **14 cao**, 58 vừa, 3065 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
 | Nhóm | Mức | Số điểm | Luồng việc |
 |---|---|---|---|
-| Sắp hết hiệu lực (≤60 ngày) | Cao | 16 | `hieu-luc` |
+| Sắp hết hiệu lực (≤60 ngày) | Cao | 13 | `hieu-luc` |
 | Văn bản hướng dẫn mất gốc | Cao | 1 | `hieu-luc` |
-| Wiki nhắc văn bản chưa đăng ký | Vừa | 19 | `lien-ket-cheo` |
+| Wiki nhắc văn bản chưa đăng ký | Vừa | 38 | `lien-ket-cheo` |
 | Sắp có hiệu lực (≤60 ngày) | Vừa | 18 | `doc-hieu` |
 | Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A | Vừa | 2 | `truy-vet-nguon` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
 | TB-TCHQ cá biệt chưa đối chiếu nguồn A | Thấp | 1367 | `tb-tchq` |
 | Mã HS AHTN cũ đã ánh xạ sang biểu thuế EN2022 | Thấp | 201 | `danh-muc-hs` |
-| Văn bản của cơ quan đã sáp nhập | Thấp | 39 | `do-tham` |
 | Hiệu lực chưa đối chiếu nguồn A | Thấp | 38 | `hieu-luc` |
+| Văn bản của cơ quan đã sáp nhập | Thấp | 34 | `do-tham` |
 | Chưa có nguồn chính thống | Thấp | 34 | `truy-vet-nguon` |
 | Biểu thuế Tổng cục còn coi là hiện hành nhưng sổ ghi hết/tạm ngưng — cần văn bản thay | Thấp | 19 | `hieu-luc` |
-| Chưa có toàn văn | Thấp | 17 | `nap-lam-sach` |
 | HS_API đã chặn săn — chờ nguồn A / số hiệu đúng (không săn lặp) | Thấp | 3 | `hieu-luc` |
+| Chưa có toàn văn | Thấp | 2 | `nap-lam-sach` |
 
-## Sắp hết hiệu lực (≤60 ngày) (16)
+## Sắp hết hiệu lực (≤60 ngày) (13)
 
 - [ ] **03/2024/TT-BYT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 03/2024/TT-BYT.
-- [ ] **08/2017/TT-BNNPTNT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 08/2017/TT-BNNPTNT.
 - [ ] **08/2023/TT-BCT hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 08/2023/TT-BCT.
 - [ ] **11/2018/TT-BTTTT hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 11/2018/TT-BTTTT.
 - [ ] **12/2018/TT-BCT hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 12/2018/TT-BCT.
-- [ ] **16/2025/TT-BNNMT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 16/2025/TT-BNNMT.
 - [ ] **173/2018/TT-BQP hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 173/2018/TT-BQP.
 - [ ] **174/2025/NĐ-CP hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 174/2025/NĐ-CP.
 - [ ] **204/2025/QH15 hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 204/2025/QH15.
@@ -38,21 +36,35 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **43/2026/NQ-CP hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 43/2026/NQ-CP.
 - [ ] **51/2019/NĐ-CP hết hiệu lực ngày 2027-01-05** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 51/2019/NĐ-CP.
 - [ ] **72/2026/NĐ-CP hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 72/2026/NĐ-CP.
-- [ ] **84/2025/TT-BNNMT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 84/2025/TT-BNNMT.
 
 ## Văn bản hướng dẫn mất gốc (1)
 
 - [ ] **05/2019/TT-BKHCN hướng dẫn văn bản đã hết hiệu lực (43/2017/NĐ-CP)** — Kiểm tra văn bản này còn được áp dụng không (thường hết hiệu lực theo văn bản gốc), hoặc đã có văn bản hướng dẫn mới.
 
-## Wiki nhắc văn bản chưa đăng ký (19)
+## Wiki nhắc văn bản chưa đăng ký (38)
 
 - [ ] **Wiki nhắc 38/2018/TT-BNNPTNT nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/cat-giam-thu-tuc-hanh-chinh-bnnmt.md, wiki/sources/22-2026-tt-bnnmt.md).
 - [ ] **Wiki nhắc 09/2025/TT-BNNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/cat-giam-thu-tuc-hanh-chinh-bnnmt.md, wiki/sources/22-2026-tt-bnnmt.md).
 - [ ] **Wiki nhắc 20/2026/TT-BNNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/cat-giam-thu-tuc-hanh-chinh-bnnmt.md, wiki/sources/22-2026-tt-bnnmt.md).
 - [ ] **Wiki nhắc 02/2022/TT-BTNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/cat-giam-thu-tuc-hanh-chinh-bnnmt.md, wiki/sources/22-2026-tt-bnnmt.md).
+- [ ] **Wiki nhắc 87/2012/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/08-2015-nd-cp.md).
+- [ ] **Wiki nhắc 66/2002/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/08-2015-nd-cp.md).
+- [ ] **Wiki nhắc 65/2004/QĐ-TTg nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/08-2015-nd-cp.md).
+- [ ] **Wiki nhắc 19/2011/QĐ-TTg nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/08-2015-nd-cp.md).
+- [ ] **Wiki nhắc 30/2016/TT-BGTVT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/106-2026-vbhn-tt-bxd.md).
+- [ ] **Wiki nhắc 07/2018/TT-BGTVT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/106-2026-vbhn-tt-bxd.md).
+- [ ] **Wiki nhắc 41/2005/QĐ-BGTVT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/106-2026-vbhn-tt-bxd.md).
+- [ ] **Wiki nhắc 05/2014/TT-BCT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/11-2017-tt-bct.md).
+- [ ] **Wiki nhắc 27/2016/TT-BCT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/11-2017-tt-bct.md).
+- [ ] **Wiki nhắc 77/2016/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/11-2017-tt-bct.md).
+- [ ] **Wiki nhắc 100/2017/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/13-2020-nd-cp.md).
+- [ ] **Wiki nhắc 123/2018/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/13-2020-nd-cp.md).
+- [ ] **Wiki nhắc 66/2016/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/13-2020-nd-cp.md, wiki/sources/32-2026-nd-cp.md).
+- [ ] **Wiki nhắc 35/2016/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/13-2020-nd-cp.md, wiki/sources/32-2026-nd-cp.md).
 - [ ] **Wiki nhắc 63/2025/QH15 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/211-2025-nd-cp.md).
 - [ ] **Wiki nhắc 86/2015/QH13 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/211-2025-nd-cp.md).
 - [ ] **Wiki nhắc 57/2024/QH14 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/211-2025-nd-cp.md).
+- [ ] **Wiki nhắc 18/2023/TT-BTTTT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2018-tt-btttt.md).
 - [ ] **Wiki nhắc 01/2021/TT-BNNPTNT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
 - [ ] **Wiki nhắc 17/2016/TT-BNNPTNT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
 - [ ] **Wiki nhắc 10/2024/TT-BNNPTNT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
@@ -63,8 +75,12 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **Wiki nhắc 24/2022/TT-BNNPTNT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
 - [ ] **Wiki nhắc 09/2026/TT-BNNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
 - [ ] **Wiki nhắc 11/2012/TT-BTTTT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/31-2015-tt-btttt.md).
+- [ ] **Wiki nhắc 131/2025/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/32-2026-nd-cp.md).
+- [ ] **Wiki nhắc 136/2025/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/32-2026-nd-cp.md).
 - [ ] **Wiki nhắc 18/2014/TT-NHNN nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/38-2018-tt-nhnn.md).
 - [ ] **Wiki nhắc 15/2017/TT-NHNN nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/38-2018-tt-nhnn.md).
+- [ ] **Wiki nhắc 24/2022/TT-BCT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/95-2026-vbhn-tt-bct.md).
+- [ ] **Wiki nhắc 45/2026/TT-BCT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/95-2026-vbhn-tt-bct.md).
 
 ## Sắp có hiệu lực (≤60 ngày) (18)
 
@@ -224,48 +240,6 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **09/2024/TT-BYT: mã 33045099 (AHTN cũ) → đã ánh xạ sang 33049990 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 1390 ("Calcipotriol"). Đã ánh xạ sang hs_moi: 33049990 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
 - … và 161 điểm khác (xem bao-cao/diem-mu.json)
 
-## Văn bản của cơ quan đã sáp nhập (39)
-
-- [ ] **03/2024/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
-- [ ] **04/2023/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
-- [ ] **06/2018/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
-- [ ] **07/2018/TT-BGTVT (Bộ Giao thông vận tải) còn ghi hiệu lực — cơ quan đã sáp nhập vào BXD** — Kiểm tra BXD đã ban hành văn bản thay thế chưa.
-- [ ] **07/VBHN-BTTTT (Bộ Thông tin và Truyền thông) còn ghi hiệu lực — cơ quan đã sáp nhập vào BKHCN** — Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.
-- [ ] **08/2017/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
-- [ ] **08/VBHN-BTTTT (Bộ Thông tin và Truyền thông) còn ghi hiệu lực — cơ quan đã sáp nhập vào BKHCN** — Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.
-- [ ] **09/VBHN-BTTTT (Bộ Thông tin và Truyền thông) còn ghi hiệu lực — cơ quan đã sáp nhập vào BKHCN** — Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.
-- [ ] **10/2022/TT-BTTTT (Bộ Thông tin và Truyền thông) còn ghi hiệu lực — cơ quan đã sáp nhập vào BKHCN** — Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.
-- [ ] **11/2018/TT-BTTTT (Bộ Thông tin và Truyền thông) còn ghi hiệu lực — cơ quan đã sáp nhập vào BKHCN** — Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.
-- [ ] **11/2024/TT-BTTTT (Bộ Thông tin và Truyền thông) còn ghi hiệu lực — cơ quan đã sáp nhập vào BKHCN** — Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.
-- [ ] **1310/TCHQ-TXNK (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
-- [ ] **1340/BTNMT-KSONMT (Bộ Tài nguyên và Môi trường) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
-- [ ] **1357/QĐ-TCHQ (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
-- [ ] **139/TXNK-CST (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
-- [ ] **15/2023/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
-- [ ] **1586/TXNK-TGHQ (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
-- [ ] **16/2022/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
-- [ ] **1647/QĐ-TCHQ (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
-- [ ] **17/2023/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
-- [ ] **1798/TCHQ-GSQL (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
-- [ ] **18/2023/TT-BTTTT (Bộ Thông tin và Truyền thông) còn ghi hiệu lực — cơ quan đã sáp nhập vào BKHCN** — Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.
-- [ ] **18/2024/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
-- [ ] **185/GSQL-GQ4 (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
-- [ ] **2079/QĐ-TCHQ (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
-- [ ] **2135/TXNK-TGHQ (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
-- [ ] **24/2018/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
-- [ ] **2538/QĐ-TCHQ (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
-- [ ] **30/2016/TT-BGTVT (Bộ Giao thông vận tải) còn ghi hiệu lực — cơ quan đã sáp nhập vào BXD** — Kiểm tra BXD đã ban hành văn bản thay thế chưa.
-- [ ] **3044/TCHQ-TXNK (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
-- [ ] **3894/TCHQ-GSQL (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
-- [ ] **3982/TCHQ-GSQL (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
-- [ ] **438/TCHQ-TXNK (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
-- [ ] **51/VBHN-BGTVT (Bộ Giao thông vận tải) còn ghi hiệu lực — cơ quan đã sáp nhập vào BXD** — Kiểm tra BXD đã ban hành văn bản thay thế chưa.
-- [ ] **544/TCHQ-TXNK (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
-- [ ] **6156/TCHQ-GSQL (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
-- [ ] **778/QĐ-BNN-TT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
-- [ ] **787/TCHQ-TXNK (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
-- [ ] **969/HQHCM-TXNK (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
-
 ## Hiệu lực chưa đối chiếu nguồn A (38)
 
 - [ ] **11696/CHQ-GSQL: tình trạng "CHUA_XAC_MINH" chưa đối chiếu nguồn A** — Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.
@@ -306,6 +280,43 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **716/TCT-CS: tình trạng "CHUA_XAC_MINH" chưa đối chiếu nguồn A** — Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.
 - [ ] **760/QĐ-CHQ: tình trạng "CON_HIEU_LUC" chưa đối chiếu nguồn A** — Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.
 - [ ] **9981/QĐ-BCA: tình trạng "CHUA_XAC_MINH" chưa đối chiếu nguồn A** — Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.
+
+## Văn bản của cơ quan đã sáp nhập (34)
+
+- [ ] **03/2024/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
+- [ ] **04/2023/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
+- [ ] **06/2018/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
+- [ ] **07/VBHN-BTTTT (Bộ Thông tin và Truyền thông) còn ghi hiệu lực — cơ quan đã sáp nhập vào BKHCN** — Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.
+- [ ] **08/VBHN-BTTTT (Bộ Thông tin và Truyền thông) còn ghi hiệu lực — cơ quan đã sáp nhập vào BKHCN** — Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.
+- [ ] **09/VBHN-BTTTT (Bộ Thông tin và Truyền thông) còn ghi hiệu lực — cơ quan đã sáp nhập vào BKHCN** — Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.
+- [ ] **10/2022/TT-BTTTT (Bộ Thông tin và Truyền thông) còn ghi hiệu lực — cơ quan đã sáp nhập vào BKHCN** — Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.
+- [ ] **11/2018/TT-BTTTT (Bộ Thông tin và Truyền thông) còn ghi hiệu lực — cơ quan đã sáp nhập vào BKHCN** — Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.
+- [ ] **11/2024/TT-BTTTT (Bộ Thông tin và Truyền thông) còn ghi hiệu lực — cơ quan đã sáp nhập vào BKHCN** — Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.
+- [ ] **1310/TCHQ-TXNK (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
+- [ ] **1340/BTNMT-KSONMT (Bộ Tài nguyên và Môi trường) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
+- [ ] **1357/QĐ-TCHQ (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
+- [ ] **139/TXNK-CST (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
+- [ ] **15/2023/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
+- [ ] **1586/TXNK-TGHQ (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
+- [ ] **1647/QĐ-TCHQ (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
+- [ ] **17/2023/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
+- [ ] **1798/TCHQ-GSQL (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
+- [ ] **18/2024/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
+- [ ] **185/GSQL-GQ4 (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
+- [ ] **2079/QĐ-TCHQ (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
+- [ ] **2135/TXNK-TGHQ (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
+- [ ] **24/2018/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
+- [ ] **2538/QĐ-TCHQ (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
+- [ ] **3044/TCHQ-TXNK (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
+- [ ] **3894/TCHQ-GSQL (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
+- [ ] **3982/TCHQ-GSQL (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
+- [ ] **438/TCHQ-TXNK (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
+- [ ] **51/VBHN-BGTVT (Bộ Giao thông vận tải) còn ghi hiệu lực — cơ quan đã sáp nhập vào BXD** — Kiểm tra BXD đã ban hành văn bản thay thế chưa.
+- [ ] **544/TCHQ-TXNK (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
+- [ ] **6156/TCHQ-GSQL (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
+- [ ] **778/QĐ-BNN-TT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
+- [ ] **787/TCHQ-TXNK (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
+- [ ] **969/HQHCM-TXNK (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
 
 ## Chưa có nguồn chính thống (34)
 
@@ -366,28 +377,13 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **Biểu thuế bieu-thue@2026.04.05 còn dẫn 2491/QĐ-BCT nhưng sổ ghi HET_HIEU_LUC** — văn bản hiện hành của biểu/danh mục — Áp thuế chống bán phá giá đối với Một số sản phẩm ván sợi gỗ (TH, CN). Sổ ghi bị thay bởi 121/QĐ-BCT (đã đối chiếu nguồn A) — phần sổ đã xong; lệch còn lại nằm ở bản chụp biểu của Tổng cục, cầu nối hs-code-api báo khi sổ đổi.
 - [ ] **Biểu thuế bieu-thue@2026.04.05 còn dẫn 41/2022/TT-BCT nhưng sổ ghi HET_HIEU_LUC** — văn bản hiện hành của biểu/danh mục — Quy tắc mặt hàng cụ thể EVFTA. Sổ ghi bị bãi bỏ bởi 14/2026/TT-BCT (đã đối chiếu nguồn A) — phần sổ đã xong; lệch còn lại nằm ở bản chụp biểu của Tổng cục, cầu nối hs-code-api báo khi sổ đổi.
 
-## Chưa có toàn văn (17)
-
-- [ ] **07/2018/TT-BGTVT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "07/2018/TT-BGTVT" --ghi
-- [ ] **08/2017/TT-BNNPTNT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "08/2017/TT-BNNPTNT" --ghi
-- [ ] **1199/BTC-CST: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "1199/BTC-CST" --ghi
-- [ ] **123/2018/NĐ-CP: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "123/2018/NĐ-CP" --ghi
-- [ ] **131/2025/NĐ-CP: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "131/2025/NĐ-CP" --ghi
-- [ ] **136/2025/NĐ-CP: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "136/2025/NĐ-CP" --ghi
-- [ ] **16/2022/TT-BNNPTNT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "16/2022/TT-BNNPTNT" --ghi
-- [ ] **24/2022/TT-BCT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "24/2022/TT-BCT" --ghi
-- [ ] **254/2026/NĐ-CP: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "254/2026/NĐ-CP" --ghi
-- [ ] **27/2016/TT-BCT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "27/2016/TT-BCT" --ghi
-- [ ] **30/2016/TT-BGTVT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "30/2016/TT-BGTVT" --ghi
-- [ ] **34/2026/TT-BCT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "34/2026/TT-BCT" --ghi
-- [ ] **35/2016/NĐ-CP: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "35/2016/NĐ-CP" --ghi
-- [ ] **45/2026/TT-BCT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "45/2026/TT-BCT" --ghi
-- [ ] **66/2016/NĐ-CP: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "66/2016/NĐ-CP" --ghi
-- [ ] **716/TCT-CS: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "716/TCT-CS" --ghi
-- [ ] **77/2016/NĐ-CP: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "77/2016/NĐ-CP" --ghi
-
 ## HS_API đã chặn săn — chờ nguồn A / số hiệu đúng (không săn lặp) (3)
 
 - [ ] **Chờ mở chặn 6266/QĐ-BCA (THIEU_BAI_TUONG_MINH) — 19 mã HS** — Đã ghi xac_minh.chan: THIEU_BAI_TUONG_MINH (2026-11-26). Việc tiếp: Đã có PDF bậc A của 6266/QĐ-BCA và 4814/QĐ-BCA; cổng vanban.bocongan.gov.vn để trống trạng thái 6266 và thiếu PDF bậc A của 8378/QĐ-BCA để xác nhận tường minh Điều 2 thay thế 6266.. Không săn lại cùng URL chết — chạy node tools/san-hieu-luc.mjs để xem hàng đợi còn làm được.
 - [ ] **Chờ mở chặn 2284/QĐ-BKHCN (THIEU_PDF_A) — 19 mã HS** — Đã ghi xac_minh.chan: THIEU_PDF_A (2026-11-26). Việc tiếp: Đã có bản đánh máy lại trên vntr.moit.gov.vn; đã rà soát lại ngày 26-11-2026 trên mst.gov.vn, vbpl.vn, congbao.chinhphu.vn, vanban.chinhphu.vn (chưa đăng tải) và most.gov.vn (timeout). Chờ bản gốc ký số của BKHCN và nguồn A xác nhận tình trạng hiệu lực (danh mục nhóm 2 đã được TT 03/2024/TT-BKHCN cập nhật).. Không săn lại cùng URL chết — chạy node tools/san-hieu-luc.mjs để xem hàng đợi còn làm được.
 - [ ] **Chờ mở chặn 9981/QĐ-BCA (THIEU_PDF_A) — 12 mã HS** — Đã ghi xac_minh.chan: THIEU_PDF_A (2026-11-26). Việc tiếp: Đã rà soát lại ngày 26-11-2026 trên vanban.bocongan.gov.vn (API law-document/directive-document), vbpl.vn, congbao.chinhphu.vn và vanban.chinhphu.vn: đều không công bố QĐ 9981/QĐ-BCA; link customs cũ đã 404. Giữ nguyên tình trạng CHUA_XAC_MINH chờ bản gốc bậc A (không tự chốt từ nguồn thứ cấp hoặc TT 125/2026/TT-BCA).. Không săn lại cùng URL chết — chạy node tools/san-hieu-luc.mjs để xem hàng đợi còn làm được.
+
+## Chưa có toàn văn (2)
+
+- [ ] **1199/BTC-CST: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "1199/BTC-CST" --ghi
+- [ ] **716/TCT-CS: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "716/TCT-CS" --ghi
