@@ -1,6 +1,6 @@
 # Báo cáo điểm mù — 2026-12-21
 
-Tổng 3141 điểm: **17 cao**, 39 vừa, 3085 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3128 điểm: **17 cao**, 40 vừa, 3071 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
@@ -11,6 +11,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 | Wiki nhắc văn bản chưa đăng ký | Vừa | 19 | `lien-ket-cheo` |
 | Sắp có hiệu lực (≤60 ngày) | Vừa | 18 | `doc-hieu` |
 | Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A | Vừa | 2 | `truy-vet-nguon` |
+| Văn bản nền tảng (có toàn văn) chưa có trang wiki/sources/ | Vừa | 1 | `doc-hieu` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
 | TB-TCHQ cá biệt chưa đối chiếu nguồn A | Thấp | 1367 | `tb-tchq` |
 | Mã HS AHTN cũ đã ánh xạ sang biểu thuế EN2022 | Thấp | 201 | `danh-muc-hs` |
@@ -18,7 +19,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 | Hiệu lực chưa đối chiếu nguồn A | Thấp | 38 | `hieu-luc` |
 | Chưa có nguồn chính thống | Thấp | 34 | `truy-vet-nguon` |
 | Biểu thuế Tổng cục còn coi là hiện hành nhưng sổ ghi hết/tạm ngưng — cần văn bản thay | Thấp | 19 | `hieu-luc` |
-| Chưa có toàn văn | Thấp | 17 | `nap-lam-sach` |
+| Chưa có toàn văn | Thấp | 3 | `nap-lam-sach` |
 | HS_API đã chặn săn — chờ nguồn A / số hiệu đúng (không săn lặp) | Thấp | 3 | `hieu-luc` |
 
 ## Sắp hết hiệu lực (≤60 ngày) (16)
@@ -91,6 +92,10 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 
 - [ ] **CH-08: câu hỏi nghiệp vụ chưa đạt DAT_NGUON_A (tiêu chí (a): chưa NGUON_A: 117/QĐ-CHQ (NGUON_B, chưa đối chiếu HL))** — Hoàn thiện CH-08 ("Khi nào được xác định trước mã số? Hồ sơ, thời hạn?") trong eval/cau-hoi-nghiep-vu.yaml: Bổ sung/xác minh nguồn A cho chưa NGUON_A: 117/QĐ-CHQ (NGUON_B, chưa đối chiếu HL).
 - [ ] **CH-21: câu hỏi nghiệp vụ chưa đạt DAT_NGUON_A (tiêu chí (a): chưa NGUON_A: 2123/QĐ-CHQ (NGUON_B, chưa đối chiếu HL))** — Hoàn thiện CH-21 ("Các trường hợp kiểm tra sau thông quan và quy trình kiểm tra tại trụ sở cơ quan ") trong eval/cau-hoi-nghiep-vu.yaml: Bổ sung/xác minh nguồn A cho chưa NGUON_A: 2123/QĐ-CHQ (NGUON_B, chưa đối chiếu HL).
+
+## Văn bản nền tảng (có toàn văn) chưa có trang wiki/sources/ (1)
+
+- [ ] **254/2026/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/254-2026-nd-cp.md** — Đã có toàn văn (raw/download/datafiles.chinhphu.vn/254-2026-nd-cp.pdf,raw/ocr/254-2026-nd-cp.ocr.txt) nhưng chưa có wiki/sources/254-2026-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.
 
 ## TB-TCHQ cá biệt chưa có nguồn chính thống (1367)
 
@@ -366,25 +371,11 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **Biểu thuế bieu-thue@2026.04.05 còn dẫn 2491/QĐ-BCT nhưng sổ ghi HET_HIEU_LUC** — văn bản hiện hành của biểu/danh mục — Áp thuế chống bán phá giá đối với Một số sản phẩm ván sợi gỗ (TH, CN). Sổ ghi bị thay bởi 121/QĐ-BCT (đã đối chiếu nguồn A) — phần sổ đã xong; lệch còn lại nằm ở bản chụp biểu của Tổng cục, cầu nối hs-code-api báo khi sổ đổi.
 - [ ] **Biểu thuế bieu-thue@2026.04.05 còn dẫn 41/2022/TT-BCT nhưng sổ ghi HET_HIEU_LUC** — văn bản hiện hành của biểu/danh mục — Quy tắc mặt hàng cụ thể EVFTA. Sổ ghi bị bãi bỏ bởi 14/2026/TT-BCT (đã đối chiếu nguồn A) — phần sổ đã xong; lệch còn lại nằm ở bản chụp biểu của Tổng cục, cầu nối hs-code-api báo khi sổ đổi.
 
-## Chưa có toàn văn (17)
+## Chưa có toàn văn (3)
 
-- [ ] **07/2018/TT-BGTVT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "07/2018/TT-BGTVT" --ghi
-- [ ] **08/2017/TT-BNNPTNT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "08/2017/TT-BNNPTNT" --ghi
 - [ ] **1199/BTC-CST: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "1199/BTC-CST" --ghi
-- [ ] **123/2018/NĐ-CP: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "123/2018/NĐ-CP" --ghi
-- [ ] **131/2025/NĐ-CP: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "131/2025/NĐ-CP" --ghi
-- [ ] **136/2025/NĐ-CP: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "136/2025/NĐ-CP" --ghi
 - [ ] **16/2022/TT-BNNPTNT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "16/2022/TT-BNNPTNT" --ghi
-- [ ] **24/2022/TT-BCT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "24/2022/TT-BCT" --ghi
-- [ ] **254/2026/NĐ-CP: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "254/2026/NĐ-CP" --ghi
-- [ ] **27/2016/TT-BCT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "27/2016/TT-BCT" --ghi
-- [ ] **30/2016/TT-BGTVT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "30/2016/TT-BGTVT" --ghi
-- [ ] **34/2026/TT-BCT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "34/2026/TT-BCT" --ghi
-- [ ] **35/2016/NĐ-CP: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "35/2016/NĐ-CP" --ghi
-- [ ] **45/2026/TT-BCT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "45/2026/TT-BCT" --ghi
-- [ ] **66/2016/NĐ-CP: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "66/2016/NĐ-CP" --ghi
 - [ ] **716/TCT-CS: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "716/TCT-CS" --ghi
-- [ ] **77/2016/NĐ-CP: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "77/2016/NĐ-CP" --ghi
 
 ## HS_API đã chặn săn — chờ nguồn A / số hiệu đúng (không săn lặp) (3)
 

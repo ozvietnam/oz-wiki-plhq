@@ -1,6 +1,6 @@
 {
   "ngay": "2026-12-21",
-  "tong": 3141,
+  "tong": 3128,
   "diem": [
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
@@ -48,15 +48,6 @@
       "trongSo": 0
     },
     {
-      "ma": "KHONG_TOAN_VAN",
-      "muc": "Thấp",
-      "tieuDe": "07/2018/TT-BGTVT: chưa có toàn văn trong raw/",
-      "muc_tieu": "07/2018/TT-BGTVT",
-      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"07/2018/TT-BGTVT\" --ghi",
-      "luong": "nap-lam-sach",
-      "trongSo": 0
-    },
-    {
       "ma": "CO_QUAN_DA_SAP_NHAP",
       "muc": "Thấp",
       "tieuDe": "07/2018/TT-BGTVT (Bộ Giao thông vận tải) còn ghi hiệu lực — cơ quan đã sáp nhập vào BXD",
@@ -81,15 +72,6 @@
       "muc_tieu": "08/2017/TT-BNNPTNT",
       "viec": "Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 08/2017/TT-BNNPTNT.",
       "luong": "hieu-luc",
-      "trongSo": 0
-    },
-    {
-      "ma": "KHONG_TOAN_VAN",
-      "muc": "Thấp",
-      "tieuDe": "08/2017/TT-BNNPTNT: chưa có toàn văn trong raw/",
-      "muc_tieu": "08/2017/TT-BNNPTNT",
-      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"08/2017/TT-BNNPTNT\" --ghi",
-      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {
@@ -3045,15 +3027,6 @@
       "trongSo": 0
     },
     {
-      "ma": "KHONG_TOAN_VAN",
-      "muc": "Thấp",
-      "tieuDe": "123/2018/NĐ-CP: chưa có toàn văn trong raw/",
-      "muc_tieu": "123/2018/NĐ-CP",
-      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"123/2018/NĐ-CP\" --ghi",
-      "luong": "nap-lam-sach",
-      "trongSo": 0
-    },
-    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "1233/TB-TCHQ/2019: TB-TCHQ chưa có nguồn chính thống",
@@ -3240,15 +3213,6 @@
       "muc_tieu": "130/TB-TCHQ/2021",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "KHONG_TOAN_VAN",
-      "muc": "Thấp",
-      "tieuDe": "131/2025/NĐ-CP: chưa có toàn văn trong raw/",
-      "muc_tieu": "131/2025/NĐ-CP",
-      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"131/2025/NĐ-CP\" --ghi",
-      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {
@@ -3690,15 +3654,6 @@
       "muc_tieu": "1357/QĐ-TCHQ",
       "viec": "Kiểm tra CHQ đã ban hành văn bản thay thế chưa.",
       "luong": "do-tham",
-      "trongSo": 0
-    },
-    {
-      "ma": "KHONG_TOAN_VAN",
-      "muc": "Thấp",
-      "tieuDe": "136/2025/NĐ-CP: chưa có toàn văn trong raw/",
-      "muc_tieu": "136/2025/NĐ-CP",
-      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"136/2025/NĐ-CP\" --ghi",
-      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {
@@ -9534,15 +9489,6 @@
       "trongSo": 0
     },
     {
-      "ma": "KHONG_TOAN_VAN",
-      "muc": "Thấp",
-      "tieuDe": "24/2022/TT-BCT: chưa có toàn văn trong raw/",
-      "muc_tieu": "24/2022/TT-BCT",
-      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"24/2022/TT-BCT\" --ghi",
-      "luong": "nap-lam-sach",
-      "trongSo": 0
-    },
-    {
       "ma": "KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "24049/CHQ-GSQL: chưa có nguồn chính thống",
@@ -10020,12 +9966,12 @@
       "trongSo": 0
     },
     {
-      "ma": "KHONG_TOAN_VAN",
-      "muc": "Thấp",
-      "tieuDe": "254/2026/NĐ-CP: chưa có toàn văn trong raw/",
+      "ma": "WIKI_CHUA_CO_VB_NEN_TANG",
+      "muc": "Vừa",
+      "tieuDe": "254/2026/NĐ-CP: văn bản nền tảng chưa có trang wiki/sources/254-2026-nd-cp.md",
       "muc_tieu": "254/2026/NĐ-CP",
-      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"254/2026/NĐ-CP\" --ghi",
-      "luong": "nap-lam-sach",
+      "viec": "Đã có toàn văn (raw/download/datafiles.chinhphu.vn/254-2026-nd-cp.pdf,raw/ocr/254-2026-nd-cp.ocr.txt) nhưng chưa có wiki/sources/254-2026-nd-cp.md. Tóm tắt và nạp vào wiki/sources/ theo wiki/chuan-mau-wiki-source.md.",
+      "luong": "doc-hieu",
       "trongSo": 0
     },
     {
@@ -10197,15 +10143,6 @@
       "muc_tieu": "2636/TB-TCHQ/2018",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "KHONG_TOAN_VAN",
-      "muc": "Thấp",
-      "tieuDe": "27/2016/TT-BCT: chưa có toàn văn trong raw/",
-      "muc_tieu": "27/2016/TT-BCT",
-      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"27/2016/TT-BCT\" --ghi",
-      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {
@@ -11340,15 +11277,6 @@
       "muc_tieu": "2976/TB-TCHQ/2018",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "KHONG_TOAN_VAN",
-      "muc": "Thấp",
-      "tieuDe": "30/2016/TT-BGTVT: chưa có toàn văn trong raw/",
-      "muc_tieu": "30/2016/TT-BGTVT",
-      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"30/2016/TT-BGTVT\" --ghi",
-      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {
@@ -14340,15 +14268,6 @@
       "trongSo": 0
     },
     {
-      "ma": "KHONG_TOAN_VAN",
-      "muc": "Thấp",
-      "tieuDe": "34/2026/TT-BCT: chưa có toàn văn trong raw/",
-      "muc_tieu": "34/2026/TT-BCT",
-      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"34/2026/TT-BCT\" --ghi",
-      "luong": "nap-lam-sach",
-      "trongSo": 0
-    },
-    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "3401/TB-TCHQ/2018: TB-TCHQ chưa có nguồn chính thống",
@@ -14508,15 +14427,6 @@
       "muc_tieu": "344/CHQ-GSQL",
       "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "hieu-luc",
-      "trongSo": 0
-    },
-    {
-      "ma": "KHONG_TOAN_VAN",
-      "muc": "Thấp",
-      "tieuDe": "35/2016/NĐ-CP: chưa có toàn văn trong raw/",
-      "muc_tieu": "35/2016/NĐ-CP",
-      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"35/2016/NĐ-CP\" --ghi",
-      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {
@@ -17208,15 +17118,6 @@
       "muc_tieu": "45/2024/TT-BCT",
       "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "hieu-luc",
-      "trongSo": 0
-    },
-    {
-      "ma": "KHONG_TOAN_VAN",
-      "muc": "Thấp",
-      "tieuDe": "45/2026/TT-BCT: chưa có toàn văn trong raw/",
-      "muc_tieu": "45/2026/TT-BCT",
-      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"45/2026/TT-BCT\" --ghi",
-      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {
@@ -21873,15 +21774,6 @@
       "trongSo": 0
     },
     {
-      "ma": "KHONG_TOAN_VAN",
-      "muc": "Thấp",
-      "tieuDe": "66/2016/NĐ-CP: chưa có toàn văn trong raw/",
-      "muc_tieu": "66/2016/NĐ-CP",
-      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"66/2016/NĐ-CP\" --ghi",
-      "luong": "nap-lam-sach",
-      "trongSo": 0
-    },
-    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "6628/TB-TCHQ/2018: TB-TCHQ chưa có nguồn chính thống",
@@ -24714,15 +24606,6 @@
       "muc_tieu": "7651/TB-TCHQ/2018",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "KHONG_TOAN_VAN",
-      "muc": "Thấp",
-      "tieuDe": "77/2016/NĐ-CP: chưa có toàn văn trong raw/",
-      "muc_tieu": "77/2016/NĐ-CP",
-      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"77/2016/NĐ-CP\" --ghi",
-      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {
