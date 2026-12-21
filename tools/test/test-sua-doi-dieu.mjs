@@ -142,5 +142,25 @@ check(
   JSON.stringify({ td02: td02.length, td1317: td1317.length, td81D8: td81D8.length, td81D15: td81D15.length }),
 );
 
+// 7. Hồi quy 41/2026/NĐ-CP (tách điểm a/b Chương/Mục + Phụ lục III/II), 84/2025/TT-BNNMT (22/2023 Đ.3 + 16/2025 Đ.21-23, PL I-II, Đ.27) và 18/2023/TT-BTTTT (PL 01)
+const rec41 = napReal.theoNguon.get('41/2026/ND-CP')?.tac_dong || [];
+const rec84 = napReal.theoNguon.get('84/2025/TT-BNNMT')?.tac_dong || [];
+const rec18 = napReal.theoNguon.get('18/2023/TT-BTTTT')?.tac_dong || [];
+const res16D21 = traDieuKhoan(store, { so_hieu: '16/2025/TT-BNNMT', dieu: 21, chi_nguyen_van: true });
+check(
+  'Hồi quy tách điểm bãi bỏ & Phụ lục: 41/2026 (136 PL III + 131 PL II), 84/2025 (22/2023 Đ.3 + 16/2025 Đ.21-23, PL I-II, Đ.27), 18/2023 (PL 01)',
+  rec41.some((e) => e.slug_dich === '136-2025-nd-cp' && e.phu_luc_dich === 'Phụ lục III' && e.loai === 'BAI_BO')
+  && rec41.some((e) => e.slug_dich === '131-2025-nd-cp' && e.phu_luc_dich === 'Phụ lục II' && e.loai === 'BAI_BO')
+  && !rec41.some((e) => e.slug_dich === '136-2025-nd-cp' && e.phu_luc_dich === 'Phụ lục II')
+  && rec84.some((e) => e.slug_dich === '22-2023-tt-bnnptnt' && Number(e.dieu_dich) === 3 && e.loai === 'BAI_BO')
+  && [21, 22, 23].every((d) => rec84.some((e) => e.slug_dich === '16-2025-tt-bnnmt' && Number(e.dieu_dich) === d && e.loai === 'BAI_BO'))
+  && ['Phụ lục I', 'Phụ lục II'].every((pl) => rec84.some((e) => e.slug_dich === '16-2025-tt-bnnmt' && e.phu_luc_dich === pl && e.loai === 'BAI_BO'))
+  && rec84.some((e) => e.slug_dich === '16-2025-tt-bnnmt' && Number(e.dieu_dich) === 27 && e.loai === 'THAY_THE_CUM_TU')
+  && rec18.some((e) => e.slug_dich === '22-2018-tt-btttt' && Number(e.dieu_dich) === 1 && e.khoan_dich === '1' && e.loai === 'BAI_BO')
+  && rec18.some((e) => e.slug_dich === '22-2018-tt-btttt' && e.phu_luc_dich === 'Phụ lục 01' && e.loai === 'BAI_BO')
+  && res16D21.nguyen_van_nguon_a[0]?.trang_thai_dieu === 'DA_BAI_BO',
+  JSON.stringify({ rec41: rec41.length, rec84: rec84.length, rec18: rec18.length, d21State: res16D21.nguyen_van_nguon_a[0]?.trang_thai_dieu }),
+);
+
 assert.equal(fail, 0, `Có ${fail} kiểm thử thất bại`);
 console.log(`\nHoàn tất test-sua-doi-dieu: ${pass} đạt, ${fail} lỗi.`);

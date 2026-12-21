@@ -1,6 +1,6 @@
 # Ngữ cảnh hoạt động hiện tại — `oz-wiki-plhq`
 
-- **Cập nhật:** `21/12/2026` · **Nhánh gốc:** `main` (`#1245` đã gộp; lô liên kết chéo & thu hoạch `#287`) · **Sổ đăng ký:** `3.623` văn bản (`820` tệp điều khoản đầy đủ, `920` trang wiki = `841` `sources` + `69` `concepts`, `12.396` mục `bit768`, `113` `.dream.json`, `200` `sua-doi-dieu`, `991` tệp `tb-noi-dung`, `0` `THIEU_VAN_BAN`).
+- **Cập nhật:** `21/12/2026` · **Nhánh gốc:** `main` (`#1245` đã gộp; lô liên kết chéo & thu hoạch `#287`) · **Sổ đăng ký:** `3.623` văn bản (`820` tệp điều khoản đầy đủ, `920` trang wiki = `841` `sources` + `69` `concepts` + `10` `summary`, `12.396` mục `bit768`, `113` `.dream.json`, `200` `sua-doi-dieu`, `991` tệp `tb-noi-dung`, `0` `THIEU_VAN_BAN`).
 - **Tài liệu chuẩn song hành:** [LO-TRINH-HIEN-HANH.md](LO-TRINH-HIEN-HANH.md) · [roadmap.md](roadmap.md) (5 tầng nguồn lực) · [SO-DO-HE-THONG.md](SO-DO-HE-THONG.md).
 
 ## Kết quả mới nhất đã thu hoạch

@@ -26,7 +26,7 @@ raw_paths:
 
 ## Summary
 
-Thông tư ban hành Danh mục thuốc thú y được phép lưu hành và Danh mục thuốc thú y cấm sử dụng tại Việt Nam. Văn bản có hiệu lực thi hành kể từ ngày 03 tháng 04 năm 2025 và thay thế cho Thông tư số 10/2016/TT-BNNPTNT.
+Thông tư ban hành Danh mục thuốc thú y được phép lưu hành và Danh mục thuốc thú y cấm sử dụng tại Việt Nam. Văn bản có hiệu lực thi hành kể từ ngày 13/01/2025 (45 ngày sau ngày ký 29/11/2024) và thay thế cho Thông tư số 10/2016/TT-BNNPTNT.
 
 - **Số hiệu & cơ quan ban hành:** `18/2024/TT-BNNPTNT` (BNNPTNT) · **Ngày ban hành:** 29/11/2024
 - **Hiệu lực & tình trạng:** có hiệu lực từ 13/01/2025 · trạng thái sổ: `CON_HIEU_LUC`
