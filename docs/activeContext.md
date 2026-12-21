@@ -9,7 +9,7 @@
   - Từ `#351` (`nhung-bit768-gia-tang-16g-1221`, `12.274` mục, `0` lỗi): thu hoạch `data/embed-bit768/plhq-bit768.{bin,meta.json}` đã nhúng bổ sung `3` đoạn mới cho `910/2026/SPS-BNNMT`.
   - Từ `#352` (`soat-tb-tchq-noi-dung-16g-1221`, `994/994`, `6/6` bẫy, `987/988 = 99,9%`): xác nhận `5197-tb-tchq-2024` đạt `0` PII (mục còn lại duy nhất `3111-tb-tchq-2022` là tên hàng hóa thương mại trực tiếp `Rượu The Choya Black`, `coDauHieuCaNhan = null`).
   - Từ `#353` (`kiem-wiki-nguon-a-16g-1221`, `793/793`, `6/6` bẫy, `771` KHOP): xác nhận `910-2026-sps-bnnmt.md` khớp Nguồn A; rà `3` cảnh báo còn lại (`11-2026-tt-bxd`, `21-2017-tt-bct`, `23-2021-tt-bct`) đều đã ghi đủ mốc hiệu lực/báo cáo.
-  - **Mở rộng soát `16g` (`>= 10h` việc thật):** bổ sung chế độ `nghia-vu-dn` (`4.683` điều khoản nghĩa vụ DN chưa quét ở `#328`), `thu-tuc-dn` (`1.715` điều khoản giấy phép/C/O/miễn thuế), `sua-doi-mo-rong` (`2.278` điều khoản sửa đổi liên văn bản) kèm `--phan i/n` giữ đủ `6/6` bẫy và `--kem-recall` đo `eval:retrieval` trực tiếp trên GPU.
+  - **Mở rộng soát `16g` (`>= 10h` việc thật):** bổ sung chế độ `nghia-vu-dn` (`4.683` điều khoản nghĩa vụ DN chưa quét ở `#328`), `thu-tuc-dn` (`1.715` điều khoản giấy phép/C/O/miễn thuế), `sua-doi-mo-rong` (`2.197` điều khoản sửa đổi liên văn bản) kèm `--phan i/n` giữ đủ `6/6` bẫy và `--kem-recall` gọi `kiemTraRecallBit768` đo Hamming top-10/20/50 trực tiếp trên GPU.
 - **Chuẩn phiếu GPU (`#68+`):** mọi phiếu mới phải qua `node tools/tao-phieu-gpu-viec.mjs` (`--mo-ta-ceo`, `--bo-thi-mat`, đủ `--vao`, `--ket-qua`, `--tong-hop`, vượt `6/6` bẫy tự chấm trước khi mở lô `16g`).
 
 ## Việc đang mở & hướng nối tiếp
