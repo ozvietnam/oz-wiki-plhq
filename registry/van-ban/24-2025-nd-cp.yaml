@@ -24,7 +24,7 @@ toan_van:
   - raw/ocr/24-2025-nd-cp.ocr.txt
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đã đối chiếu toàn văn PDF ký số bậc A (24-2025-nd-cp.signed.pdf, 37 trang, Phó Thủ tướng Bùi Thanh Sơn ký ngày 21-02-2025, SHA-256 fba12e202d168f3fb7bbe95de5af3ae6baeda23116f2cc796cff044e8a89ea12): cấu trúc 4 Điều; Điều 4 khoản 1 quy định hiệu lực thi hành kể từ ngày ký ban hành (21-02-2025). Điều 1 và Điều 2 sửa đổi, bổ sung, thay thế, bãi bỏ nhiều quy định của NĐ 98/2020/NĐ-CP (đã sửa đổi theo NĐ 17/2022/NĐ-CP — NĐ 17/2022 chưa có trong sổ nên chỉ nêu tại pham_vi/ghi_chu); đã được hợp nhất vào 03/VBHN-BCT (2025).'
+  pham_vi: 'Đã đối chiếu (1) toàn văn PDF ký số bậc A (24-2025-nd-cp.signed.pdf, 37 trang, Phó Thủ tướng Bùi Thanh Sơn ký ngày 21-02-2025, SHA-256 fba12e202d168f3fb7bbe95de5af3ae6baeda23116f2cc796cff044e8a89ea12): cấu trúc 4 Điều, Điều 4 khoản 1 có hiệu lực thi hành từ ngày 21-02-2025; và (2) đối chiếu tình trạng hiệu lực hiện hành đến 2026-12-21 qua văn bản hợp nhất bậc A 03/VBHN-BCT (vanban.chinhphu.vn/?pageid=27160&docid=213491, ký 23-04-2025) và cổng chinhphu.vn/sổ đăng ký xác nhận đang CON_HIEU_LUC, chưa có văn bản ban hành sau thay thế hoặc bãi bỏ (đồng thời giữ lưu ý NĐ 17/2022/NĐ-CP chưa có trong sổ nên chỉ nêu tại pham_vi/ghi_chu).'
   hieu_luc_da_doi_chieu: true
   ngay: '2026-12-21'
   boi: antigravity@ozvietnam
@@ -45,7 +45,7 @@ xac_minh:
       noi_dung: 'Điều 4. Điều khoản thi hành 1. Nghị định này có hiệu lực thi hành ké từ ngày ký ban hành.'
       trang_pdf: 36
       sha256_pdf: 9a76634959f7c827ae3221472b35c08ccfb6a831aad807ab0616449612052276
-ghi_chu: 'Nạp từ nhu cầu khách tra (issue #1256). Sửa đổi, bổ sung NĐ 98/2020/NĐ-CP về xử phạt vi phạm hành chính trong hoạt động thương mại, sản xuất, buôn bán hàng giả, hàng cấm và bảo vệ quyền lợi người tiêu dùng (cập nhật biện pháp khắc phục hậu quả tại Điều 4, thông tin hàng hóa/giấy phép tại Điều 17, tạm nhập tái xuất tại Điều 40, Mục 9 Chương II và thương mại điện tử tại Điều 62, 64); đã hợp nhất tại 03/VBHN-BCT.'
+ghi_chu: 'Nạp từ nhu cầu khách tra (issue #1256). Sửa đổi, bổ sung NĐ 98/2020/NĐ-CP về xử phạt vi phạm hành chính trong hoạt động thương mại, sản xuất, buôn bán hàng giả, hàng cấm và bảo vệ quyền lợi người tiêu dùng (cập nhật biện pháp khắc phục hậu quả tại Điều 4, hàng hóa không rõ nguồn gốc, xuất xứ và khoáng sản không có nguồn gốc hợp pháp tại Điều 17, chế độ báo cáo tạm nhập tái xuất tại Điều 40, Mục 9 Chương II và thương mại điện tử tại Điều 62, 64); đã hợp nhất tại 03/VBHN-BCT.'
 tu_khoa:
   - xu-phat
   - hang-gia

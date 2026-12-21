@@ -72,3 +72,4 @@ Quyết định này quy định về tiêu chí, hồ sơ, trình tự, thủ t
 - [[concepts/ktcl-bkhcn-2026]]
 - [[sources/18-2019-qd-ttg|18/2019/QĐ-TTg]]
 - [[sources/02-2026-qd-ttg|02/2026/QĐ-TTg]]
+- [[sources/28-2022-qd-ttg|28/2022/QĐ-TTg]] — Quyết định sửa đổi Điều 7, 7a, 10, 12, 13, Phụ lục I và III của `18/2019/QĐ-TTg` (chưa hợp nhất trong bản VBHN này)
