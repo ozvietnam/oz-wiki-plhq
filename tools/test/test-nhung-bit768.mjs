@@ -374,6 +374,18 @@ try {
       && recallOut10.tong_cau === 2,
     JSON.stringify({ p0: itemsPrefix[0]?.text.slice(0, 30), np0: itemsNoPrefix[0]?.text.slice(0, 30), seenRecallQueries, recallOut10 }),
   );
+
+  // 11. kiemTraRecallBit768 nhận endpoint trực tiếp hoặc chế độ mock mà không cần 9router.env
+  const recallOut11 = await kiemTraRecallBit768({
+    root: ROOT,
+    outDir: embedDir,
+    limitQueries: 3,
+    model: 'bge-m3:latest',
+    khongTienTo: true,
+    endpoint: 'http://127.0.0.1:11437',
+    mock: true,
+  });
+  check('11. kiemTraRecallBit768 hỗ trợ endpoint & mock không phụ thuộc 9router.env', recallOut11.tong_cau === 3 && recallOut11.tong_muc === index.N);
 } finally {
   rmSync(tmp7, { recursive: true, force: true });
 }

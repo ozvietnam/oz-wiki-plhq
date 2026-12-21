@@ -556,6 +556,9 @@ export async function kiemTraRecallBit768({
   model = DEFAULT_EMBED_MODEL,
   outDir = null,
   khongTienTo = false,
+  endpoint = '',
+  apiKey = '',
+  mock = false,
   embedFn = null,
 } = {}) {
   const idx = napChiMucBit768TuKho(root, outDir ? {
@@ -563,8 +566,10 @@ export async function kiemTraRecallBit768({
     metaPath: join(outDir, 'plhq-bit768.meta.json'),
   } : {});
   const so = napSo(root);
-  const cfg = embedFn ? { baseUrl: '', apiKey: '' } : docCauHinh9Router();
-  if (!embedFn && !cfg.baseUrl) throw new Error('Thiếu OZ_9ROUTER_BASE_URL để kiểm tra recall trực tiếp trên GPU.');
+  const cfg = (!mock && !embedFn) ? docCauHinh9Router() : { baseUrl: '', apiKey: '' };
+  const resolvedEndpoint = endpoint || cfg.baseUrl;
+  const resolvedApiKey = apiKey || cfg.apiKey;
+  if (!mock && !embedFn && !resolvedEndpoint) throw new Error('Thiếu OZ_GPU_URL / OZ_GPU_EMBED_URL / OZ_9ROUTER_BASE_URL để kiểm tra recall trực tiếp trên GPU.');
   const evalDoc = yaml.load(readFileSync(evalPath, 'utf8'));
   const questions = (Array.isArray(evalDoc?.cau_hoi) ? evalDoc.cau_hoi : []).filter((q) => Array.isArray(q.van_ban_bat_buoc) && q.van_ban_bat_buoc.length > 0).slice(0, limitQueries);
 
@@ -579,7 +584,7 @@ export async function kiemTraRecallBit768({
 
   const queryPrefix = khongTienTo ? '' : 'search_query: ';
   const queryTexts = questions.map((q) => `${queryPrefix}${q.cau_hoi}`);
-  const qVecs = await nhungTheoLoAnToan(queryTexts, { model, endpoint: cfg.baseUrl, apiKey: cfg.apiKey, batchSize: 32, embedFn });
+  const qVecs = await nhungTheoLoAnToan(queryTexts, { model, endpoint: resolvedEndpoint, apiKey: resolvedApiKey, batchSize: 32, mock, embedFn });
 
   // Làm nóng JIT 1 lượt
   truyVanHammingBit768(idx, qVecs[0], { topK: 50, allowedIdxMask: activeMask, meanVec: idx.mean });
@@ -670,7 +675,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   }
   if (argv.includes('-h') || argv.includes('--help')) {
     console.log(
-      'Cách dùng: node tools/nhung-bit768.mjs [--url <url>] [--model nomic-embed-text-v2-moe:latest] [--gia-tang] [--khong-tien-to] [--vao <file.jsonl>] [--ket-qua <file.jsonl>] [--tong-hop <file.jsonl>] [--dry-run] [--kiem-tra-recall] [--batch-size 64] [--out-dir <dir>] [--root <dir>] [--mock]',
+      'Cách dùng: node tools/nhung-bit768.mjs [--url <url>] [--model nomic-embed-text-v2-moe:latest] [--gia-tang] [--khong-tien-to] [--vao <file.jsonl>] [--ket-qua <file.jsonl>] [--tong-hop <file.jsonl>] [--dry-run] [--kiem-tra-recall] [--kem-recall] [--batch-size 64] [--out-dir <dir>] [--root <dir>] [--mock]',
     );
     process.exit(0);
   }
@@ -698,7 +703,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const dryRun = argv.includes('--dry-run') || argv.includes('--prepare-vao');
 
   if (argv.includes('--kiem-tra-recall')) {
-    const res = await kiemTraRecallBit768({ root, model, outDir: argVal('--out-dir') ? resolve(argVal('--out-dir')) : null, khongTienTo });
+    const res = await kiemTraRecallBit768({ root, model, outDir: argVal('--out-dir') ? resolve(argVal('--out-dir')) : null, khongTienTo, endpoint, mock });
     console.log(JSON.stringify(res, null, 2));
   } else {
     const stopController = new AbortController();
@@ -721,6 +726,11 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       xuatVaoPath,
       stopSignal: stopController.signal,
     });
+    if (argv.includes('--kem-recall') && !dryRun && !res.da_ngat_an_toan) {
+      const recall = await kiemTraRecallBit768({ root, model, outDir, khongTienTo, endpoint, mock });
+      writeFileSync(join(outDir, 'recall.json'), `${JSON.stringify(recall, null, 2)}\n`, 'utf8');
+      res.recall = recall;
+    }
     console.log(JSON.stringify(res, null, 2));
   }
 }
