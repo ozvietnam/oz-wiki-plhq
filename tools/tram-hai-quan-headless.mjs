@@ -142,6 +142,7 @@ function chuanSoHieuHaiQuan(raw) {
     .replace(/\s*\/\s*/g, '/')
     .replace(/\s*-\s*/g, '-')
     .replace(/\s+/g, '')
+    .replace(/[.,;:]+(?=\/)/g, '')
     .replace(/[.,;:]+$/, '');
   if (!s || !/\d/.test(s) || !/\//.test(s)) return null;
   return soHieuTuTieuDe(s) || s;
@@ -518,9 +519,23 @@ export function gopMucHaiQuanHeadless({
   return thuTu;
 }
 
+const RE_SO_HIEU_VBQPPL_OR_BO = /^(?:\d+(?:\/\d{4})?\/(?:NĐ-CP|NQ-CP|TT-|TTLT-|QĐ-TTg|QĐ-BTC|QH\d+|UBTVQH\d+|VBHN-))/iu;
+
+function laThongBaoCaBietPiiHaiQuan(soHieu, t) {
+  const sh = String(soHieu || '').normalize('NFC').trim();
+  if (sh && RE_SO_HIEU_VBQPPL_OR_BO.test(sh)) {
+    return false;
+  }
+  return (
+    t.includes('tạm hoãn xuất cảnh') ||
+    t.includes('cưỡng chế thi hành quyết định hành chính') ||
+    t.includes('biện pháp dừng làm thủ tục hải quan')
+  );
+}
+
 function thuocPhamViHaiQuan(soHieu, moTa) {
   const t = String(moTa || '').normalize('NFC').toLowerCase();
-  if (t && TU_LOAI.some((k) => t.includes(k.normalize('NFC').toLowerCase()))) {
+  if (t && (TU_LOAI.some((k) => t.includes(k.normalize('NFC').toLowerCase())) || laThongBaoCaBietPiiHaiQuan(soHieu, t))) {
     return false;
   }
   if (thuocPhamVi(soHieu, moTa)) return true;
@@ -648,6 +663,8 @@ export async function docNoiDungTrangAnToan(
   }
 }
 
+const RE_CHAN_BEN_THU_3 = /^https?:\/\/(?:[^/]*\.)?(?:cdn\.polyfill\.io|f-emc\.ngsp\.gov\.vn|googletagmanager\.com|google-analytics\.com)\//i;
+
 async function thuThapVoiPlaywright(
   urls,
   { playwrightMod, delayMs, timeoutMs, sleepFn }
@@ -668,6 +685,11 @@ async function thuThapVoiPlaywright(
     try {
       const page = await context.newPage();
       let currentJsonPayloads = [];
+
+      // Ngắt các script bên thứ 3 đã chết hoặc chặn tải trang (tránh treo DOMContentLoaded trên runner nước ngoài)
+      if (typeof page.route === 'function') {
+        await page.route(RE_CHAN_BEN_THU_3, (route) => route.abort().catch(() => {}));
+      }
 
       page.on('response', async (res) => {
         try {
@@ -710,7 +732,7 @@ async function thuThapVoiPlaywright(
             await page
               .waitForSelector(
                 '#tbl-lich tbody tr, #tbl-lich1 tbody tr, table.dataTable tbody tr',
-                { timeout: Math.min(timeoutMs, 15000) }
+                { timeout: Math.min(timeoutMs, 25000) }
               )
               .catch(() => {});
           }
