@@ -6,7 +6,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import yaml from 'js-yaml';
-import { ROOT, khoa, bacNguon, homNay, LUOC_DO_PHIEN_BAN } from './registry.mjs';
+import { ROOT, khoa, boDau, bacNguon, homNay, LUOC_DO_PHIEN_BAN } from './registry.mjs';
 import { LOP_DU_LIEU, tinhVanTay, idDieuKhoan } from './van-tay.mjs';
 import { docDieuKhoanDayDu } from './dieu-khoan-dist.mjs';
 import { chuanHoaTaiNgay } from './hieu-luc-theo-ngay.mjs';
@@ -774,4 +774,93 @@ export function locThuTucTheoSoHieuVaNgay(thuTucDist, danhSachSoHieu, opts = {})
   }
 
   return ketQua;
+}
+
+const RE_CD_GIA_CONG_SXXK = /\b(?:gia cong(?:\s+hang)?\s+xuat khau|san xuat(?:\s+hang)?\s+xuat khau|sxxk|xuat khau\s*100%)\b/;
+const RE_CD_SAN_XUAT_NOI_BO = /\b(?:san xuat noi bo|dung noi bo|su dung noi bo|phuc vu(?:\s+cho)?(?:\s+viec)?\s+san xuat noi bo|trong nha may(?:\s+san xuat)?|nha may san xuat|nguyen lieu(?:\s+de)?\s+san xuat)\b/;
+const RE_CD_KHONG_BAN = /\b(?:khong ban(?:\s+lai)?|khong kinh doanh|khong tieu thu(?:\s+tai thi truong)?\s*(?:trong nuoc|noi dia)?|khong dua ra thi truong|khong thuong mai)\b/;
+const RE_CD_BAN_THUONG_MAI = /\b(?:ban le|ban buon|kinh doanh thuong mai|phan phoi ra thi truong|ban ra thi truong|tieu thu(?:\s+tai)?\s*(?:trong nuoc|noi dia))\b/;
+const RE_CD_MAU_THU = /\b(?:mau thu nghiem|nghien cuu khoa hoc|kiem nghiem(?:\s+mau)?)\b/;
+
+/**
+ * Nhận diện tất định trường hợp miễn tự công bố (Điều 4 khoản 2) & miễn kiểm tra nhà nước về ATTP (Điều 13 khoản 7/5 NĐ 15/2018/NĐ-CP)
+ * từ mô tả công dụng (`cong_dung` / `congDung`), tuyệt đối không suy đoán mã HS hay thuế suất.
+ */
+export function phanTichCongDungMienAttp(congDung) {
+  const congDungGoc = typeof congDung === 'string' ? congDung.trim() : '';
+  if (!congDungGoc) {
+    return {
+      cong_dung_goc: null,
+      co_dau_hieu_mien: false,
+      co_mien_tu_cong_bo_va_kt_attp: false,
+      muc_dich_suy_luan: null,
+      tu_khoa_khop: [],
+      dieu_khoan_mien_ids: [],
+      can_cu_phap_ly: [],
+      thong_diep_noi_bat: null,
+    };
+  }
+
+  const norm = boDau(congDungGoc.normalize('NFC'))
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}%]+/gu, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  const tuKhoaKhop = [];
+  const coGc = RE_CD_GIA_CONG_SXXK.test(norm);
+  if (coGc) tuKhoaKhop.push('gia công / sản xuất xuất khẩu');
+  const coSxnb = RE_CD_SAN_XUAT_NOI_BO.test(norm);
+  if (coSxnb) tuKhoaKhop.push('sản xuất nội bộ / dùng trong nhà máy');
+  const coKb = RE_CD_KHONG_BAN.test(norm);
+  if (coKb) tuKhoaKhop.push('không bán / không tiêu thụ trong nước');
+  const coMau = RE_CD_MAU_THU.test(norm);
+  if (coMau) tuKhoaKhop.push('mẫu thử nghiệm / nghiên cứu');
+
+  const banNoiDiaCoChuDich = RE_CD_BAN_THUONG_MAI.test(norm) && !coKb;
+
+  let mucDichSuyLuan = null;
+  if (!banNoiDiaCoChuDich) {
+    if (coGc && !coSxnb && !coKb) mucDichSuyLuan = 'GIA_CONG_SXXK';
+    else if (coSxnb || coKb) mucDichSuyLuan = 'SAN_XUAT_NOI_BO';
+    else if (coGc) mucDichSuyLuan = 'GIA_CONG_SXXK';
+    else if (coMau) mucDichSuyLuan = 'NGHIEN_CUU_THU_NGHIEM_MAU';
+  }
+
+  const coMienD4VaD13 = Boolean(
+    !banNoiDiaCoChuDich && (mucDichSuyLuan === 'SAN_XUAT_NOI_BO' || mucDichSuyLuan === 'GIA_CONG_SXXK'),
+  );
+  const coDauHieuMien = Boolean(mucDichSuyLuan);
+
+  const dieuKhoanMienIds = coMienD4VaD13
+    ? ['vb:15-2018-nd-cp:d:4', 'vb:15-2018-nd-cp:d:13']
+    : (coDauHieuMien ? ['vb:15-2018-nd-cp:d:13'] : []);
+
+  const canCuPhapLy = coMienD4VaD13
+    ? [
+        'Điều 4 khoản 2 Nghị định 15/2018/NĐ-CP: miễn thực hiện thủ tục tự công bố sản phẩm đối với sản phẩm, nguyên liệu sản xuất, nhập khẩu chỉ dùng để sản xuất, gia công hàng xuất khẩu hoặc phục vụ cho việc sản xuất nội bộ của tổ chức, cá nhân không tiêu thụ tại thị trường trong nước.',
+        'Điều 13 khoản 7 Nghị định 15/2018/NĐ-CP: miễn kiểm tra nhà nước về an toàn thực phẩm nhập khẩu cho cùng trường hợp trên (trừ trường hợp có cảnh báo về ATTP).',
+      ]
+    : (coDauHieuMien
+        ? [
+            'Điều 13 khoản 5 Nghị định 15/2018/NĐ-CP: miễn kiểm tra nhà nước về an toàn thực phẩm nhập khẩu đối với mẫu thử nghiệm hoặc nghiên cứu có xác nhận của tổ chức, cá nhân (trừ trường hợp có cảnh báo về ATTP).',
+          ]
+        : []);
+
+  const thongDiepNoiBat = coMienD4VaD13
+    ? '⭐ MIỄN TỰ CÔNG BỐ (Điều 4 khoản 2) & MIỄN KIỂM TRA NHÀ NƯỚC ATTP (Điều 13 khoản 7 NĐ 15/2018/NĐ-CP) — nguyên liệu/sản phẩm chỉ dùng sản xuất nội bộ hoặc sản xuất, gia công hàng xuất khẩu, không tiêu thụ tại thị trường trong nước (trừ trường hợp có cảnh báo về ATTP).'
+    : (coDauHieuMien
+        ? '⭐ MIỄN KIỂM TRA NHÀ NƯỚC ATTP (Điều 13 khoản 5 NĐ 15/2018/NĐ-CP) — mẫu thử nghiệm hoặc nghiên cứu có số lượng phù hợp và xác nhận của tổ chức, cá nhân.'
+        : null);
+
+  return {
+    cong_dung_goc: congDungGoc,
+    co_dau_hieu_mien: coDauHieuMien,
+    co_mien_tu_cong_bo_va_kt_attp: coMienD4VaD13,
+    muc_dich_suy_luan: mucDichSuyLuan,
+    tu_khoa_khop: tuKhoaKhop,
+    dieu_khoan_mien_ids: dieuKhoanMienIds,
+    can_cu_phap_ly: canCuPhapLy,
+    thong_diep_noi_bat: thongDiepNoiBat,
+  };
 }

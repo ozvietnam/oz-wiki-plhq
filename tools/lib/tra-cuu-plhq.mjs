@@ -33,6 +33,7 @@ import { dungKtstqAeo, traQuyDinhKtstqVaAeo } from './ktstq-aeo.mjs';
 import { taoChiMucThucThe3Tang, timThucThe3Tang } from './tim-kiem-3-tang.mjs';
 import { taoBoTruyHoiHippoPpr, chayHippoPprHaiHuong } from './hippo-ppr-plhq.mjs';
 import { idDieuKhoan, tinhVanTay } from './van-tay.mjs';
+import { phanTichCongDungMienAttp } from './thu-tuc-chuyen-nganh.mjs';
 import {
   chuanHoaChuTheTuanThu,
   taoBoChiMucDoThiQuyPham,
@@ -6221,7 +6222,7 @@ export function traHoaChatCas(store, query, { phu_luc, limit = 20 } = {}) {
  * Tra văn bản chính sách / KTCN / giấy phép theo mã HS ĐÃ BIẾT trên `hs-index-theo-ma.json`.
  * Không phân loại HS hay tính thuế suất (thuộc hs-code-api).
  */
-export function traChinhSachTheoMaHs(store, maHs, { limit = 25, tai_ngay } = {}) {
+export function traChinhSachTheoMaHs(store, maHs, { limit = 25, tai_ngay, cong_dung, congDung } = {}) {
   const tnCheck = chuanHoaTaiNgay(tai_ngay);
   const nhomRong = { dang_ap_dung: [], cat_giam: [], het_hieu_luc_hoac_sap_co_hieu_luc: [] };
   if (!tnCheck.hopLe) {
@@ -6392,6 +6393,82 @@ export function traChinhSachTheoMaHs(store, maHs, { limit = 25, tai_ngay } = {})
     item.dieu_khoan_ids = itemClauseIds;
   }
 
+  // Luôn kèm Điều 4 & Điều 13 (cùng Điều 18, 19, 7) Nghị định 15/2018/NĐ-CP cho mã HS thuộc diện kiểm tra ATTP;
+  // nếu `cong_dung` chứa ý sản xuất nội bộ / gia công xuất khẩu / không bán, đánh dấu nổi miễn tự công bố (Đ.4.2) & miễn kiểm tra ATTP (Đ.13.7).
+  const congDungRaw = cong_dung ?? congDung ?? null;
+  const congDungPhanTich = phanTichCongDungMienAttp(congDungRaw);
+  const SO_HIEU_ATTP_KHOA = new Set([
+    khoa('15/2018/NĐ-CP'),
+    khoa('15/2024/TT-BYT'),
+    khoa('27/2026/TT-BYT'),
+    khoa('28/2026/TT-BCT'),
+    khoa('22/2026/TT-BNNMT'),
+  ]);
+  const laMucAttp = (it) => {
+    const conHl = it.tinh_trang === 'CON_HIEU_LUC' || it.tinh_trang === 'HET_HIEU_LUC_MOT_PHAN';
+    if (!conHl) return false;
+    return it.loai_tac_dong === 'KIEM_TRA_ATTP' || SO_HIEU_ATTP_KHOA.has(khoa(it.so_hieu || ''));
+  };
+  const attpItems = ketQua.filter(laMucAttp);
+  let mienTruTheoCongDung = null;
+  if (attpItems.length > 0) {
+    const nd15Doc = chonBanGhi(store.byKhoa?.get(khoa('15/2018/NĐ-CP')), khoa('15/2018/NĐ-CP'));
+    const nd15Tt = nd15Doc
+      ? (taiNgay ? tinhTinhTrangTaiNgay(nd15Doc, taiNgay, store)?.tinh_trang_tai_ngay : nd15Doc.tinh_trang)
+      : null;
+    const nd15ConHieuLuc = nd15Tt === 'CON_HIEU_LUC' || nd15Tt === 'HET_HIEU_LUC_MOT_PHAN';
+    const byDieuNd15 = dkTheoSlug.get('15-2018-nd-cp');
+    if (nd15ConHieuLuc && byDieuNd15) {
+      const vaiTroTheoDieu = new Map([
+        ['4', 'Miễn tự công bố nếu chỉ dùng sản xuất nội bộ hoặc sản xuất, gia công hàng xuất khẩu không tiêu thụ trong nước (khoản 2 Điều 4)'],
+        ['13', 'Miễn kiểm tra nhà nước về ATTP nhập khẩu đối với nguyên liệu sản xuất nội bộ / gia công XK (khoản 7) và các trường hợp tại Điều 13'],
+        ['18', 'Hồ sơ đăng ký kiểm tra ATTP nhập khẩu theo phương thức giảm / thông thường / chặt'],
+        ['19', 'Trình tự và thời hạn kiểm tra ATTP nhập khẩu (03 ngày làm việc / 07 ngày làm việc)'],
+        ['7', 'Hồ sơ đăng ký bản công bố sản phẩm nhập khẩu (nếu thuộc diện Điều 6)'],
+      ]);
+      const dieuUuTien = ['4', '13', '18', '19', '7'];
+      const injectedIds = [];
+      for (const dKey of dieuUuTien) {
+        const clause = byDieuNd15.get(dKey);
+        if (!clause) continue;
+        const cid = clause.id || idDieuKhoan('15-2018-nd-cp', clause.dieu, clause.khoan ?? null, clause.diem ?? null);
+        injectedIds.push(cid);
+        const laNoiBat = Boolean(congDungPhanTich.co_dau_hieu_mien && (dKey === '4' || dKey === '13'));
+        const existingIdx = dieuKhoanLienQuan.findIndex((x) => x.id === cid);
+        if (existingIdx === -1) {
+          dieuKhoanLienQuan.push({
+            id: cid,
+            so_hieu: nd15Doc?.so_hieu || '15/2018/NĐ-CP',
+            slug: '15-2018-nd-cp',
+            dieu: String(clause.dieu),
+            ...(clause.khoan != null ? { khoan: clause.khoan } : {}),
+            trang_thai_dieu: clause.trang_thai_dieu || 'HIEU_LUC',
+            van: clause.van || null,
+            vai_tro_attp: vaiTroTheoDieu.get(dKey) || null,
+            ...(laNoiBat ? { noi_bat_theo_cong_dung: true } : {}),
+          });
+        } else if (laNoiBat) {
+          dieuKhoanLienQuan[existingIdx] = {
+            ...dieuKhoanLienQuan[existingIdx],
+            vai_tro_attp: vaiTroTheoDieu.get(dKey) || dieuKhoanLienQuan[existingIdx].vai_tro_attp || null,
+            noi_bat_theo_cong_dung: true,
+          };
+        }
+        seenClauseIds.add(cid);
+      }
+      for (const it of attpItems) {
+        const merged = [...new Set([...(it.dieu_khoan_ids || []), ...injectedIds])];
+        it.dieu_khoan_ids = merged;
+      }
+      if (congDungPhanTich.co_dau_hieu_mien) {
+        dieuKhoanLienQuan.sort((a, b) => (b.noi_bat_theo_cong_dung ? 1 : 0) - (a.noi_bat_theo_cong_dung ? 1 : 0));
+      }
+    }
+    if (congDungPhanTich.cong_dung_goc || congDungPhanTich.co_dau_hieu_mien) {
+      mienTruTheoCongDung = congDungPhanTich;
+    }
+  }
+
   // Phân nhóm thuần dữ liệu theo trạng thái hiệu lực & tác động cắt giảm trên ketQua
   const nhomTheoTrangThai = {
     dang_ap_dung: [],
@@ -6454,6 +6531,9 @@ export function traChinhSachTheoMaHs(store, maHs, { limit = 25, tai_ngay } = {})
   }
 
   const canhBao = [];
+  if (mienTruTheoCongDung?.co_dau_hieu_mien && mienTruTheoCongDung.thong_diep_noi_bat) {
+    canhBao.push(mienTruTheoCongDung.thong_diep_noi_bat);
+  }
   if (ngoaiBieuThue.length > 0) {
     canhBao.push(
       `Cảnh báo canh_bao_ma: khóa ${ngoaiBieuThue.join(', ')} không có trong biểu thuế đối chiếu (có thể là mã AHTN cũ hoặc trích lệch) — dừng và đối chiếu lại văn bản gốc.`,
@@ -6536,6 +6616,7 @@ export function traChinhSachTheoMaHs(store, maHs, { limit = 25, tai_ngay } = {})
     canh_bao_ma: ngoaiBieuThue,
     canh_bao_ngoai_bieu_thue: ngoaiBieuThue,
     canh_bao: canhBao,
+    ...(mienTruTheoCongDung ? { mien_tru_theo_cong_dung: mienTruTheoCongDung } : {}),
     ...(canhBaoChuyenTiepHs2028 ? { canh_bao_chuyen_tiep_hs_2028: canhBaoChuyenTiepHs2028 } : {}),
     mat_do_tb_tchq_tham_khao: tl8 || tl4
       ? {

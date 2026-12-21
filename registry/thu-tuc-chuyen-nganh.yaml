@@ -182,8 +182,8 @@ thu_tuc:
       - id_dieu: vb:15-2018-nd-cp:d:18
         so_hieu: 15/2018/NĐ-CP
         dieu: '18'
-        tom_tat_thanh_phan: "Hồ sơ đăng ký kiểm tra thực phẩm nhập khẩu (Giấy đăng ký kiểm tra Mẫu số 04 Phụ lục I, Bản tự công bố sản phẩm, danh mục hàng hóa/packing list; với kiểm tra giảm kèm 03 thông báo đạt liên tiếp hoặc chứng nhận GMP/HACCP/ISO 22000/IFS/BRC/FSSC 22000)."
-      - id_dieu: vb:15-2018-nd-cp:d:7
+        tom_tat_thanh_phan: "Hồ sơ đăng ký kiểm tra thực phẩm nhập khẩu (Giấy đăng ký kiểm tra Mẫu số 04 Phụ lục I, Bản tự công bố sản phẩm, danh mục hàng hóa/packing list; với kiểm tra giảm kèm 03 thông báo đạt liên tiếp hoặc chứng nhận GMP/HACCP/ISO 22000/IFS/BRC/FSSC 22000). Lưu ý: nguyên liệu dùng sản xuất nội bộ / gia công XK không tiêu thụ trong nước được miễn tự công bố (Điều 4 khoản 2) và miễn kiểm tra ATTP (Điều 13 khoản 7)."
+      - id_dieu: vb:15-2018-nd-cp:d:7:k:1
         so_hieu: 15/2018/NĐ-CP
         dieu: '7'
         tom_tat_thanh_phan: "Hồ sơ đăng ký bản công bố sản phẩm đối với thực phẩm bảo vệ sức khỏe, thực phẩm dinh dưỡng y học, sản phẩm dinh dưỡng cho trẻ đến 36 tháng tuổi, phụ gia thực phẩm hỗn hợp có công dụng mới (gồm CFS/CA/HC hợp pháp hóa lãnh sự và phiếu kiểm nghiệm ATTP trong 12 tháng)."
@@ -195,8 +195,17 @@ thu_tuc:
       so_hieu: 15/2018/NĐ-CP
       dieu: '19'
     truong_hop_mien_giam:
+      - loai_mien: MIEN_TU_CONG_BO_SAN_XUAT_NOI_BO_GIA_CONG
+        dieu_kien: "Sản phẩm, nguyên liệu sản xuất, nhập khẩu chỉ dùng để sản xuất, gia công hàng xuất khẩu hoặc phục vụ cho việc sản xuất nội bộ của tổ chức, cá nhân không tiêu thụ tại thị trường trong nước được miễn thực hiện thủ tục tự công bố sản phẩm (khoản 2 Điều 4 Nghị định 15/2018/NĐ-CP)."
+        id_dieu: vb:15-2018-nd-cp:d:4
+        so_hieu: 15/2018/NĐ-CP
+        dieu: '4'
+        muc_dich_ap_dung: [GIA_CONG_SXXK, SAN_XUAT_NOI_BO]
+        loai_hinh_goi_y: [E21, E31, E41]
+        chung_tu_chung_minh:
+          - "Tài liệu chứng minh chỉ phục vụ sản xuất nội bộ không bán tại thị trường trong nước hoặc hợp đồng gia công/định mức SXXK"
       - loai_mien: DA_CO_GIAY_TIEP_NHAN_DANG_KY_CONG_BO
-        dieu_kien: "Sản phẩm đã được cấp Giấy tiếp nhận đăng ký bản công bố sản phẩm được miễn kiểm tra nhà nước về ATTP nhập khẩu (trừ trường hợp có cảnh báo về ATTP)."
+        dieu_kien: "Sản phẩm đã được cấp Giấy tiếp nhận đăng ký bản công bố sản phẩm được miễn kiểm tra nhà nước về ATTP nhập khẩu theo khoản 1 Điều 13 Nghị định 15/2018/NĐ-CP (trừ trường hợp có cảnh báo về ATTP)."
         id_dieu: vb:15-2018-nd-cp:d:13
         so_hieu: 15/2018/NĐ-CP
         dieu: '13'
@@ -205,7 +214,7 @@ thu_tuc:
         chung_tu_chung_minh:
           - "Giấy tiếp nhận đăng ký bản công bố sản phẩm còn hiệu lực"
       - loai_mien: GIA_CONG_SXXK_SAN_XUAT_NOI_BO
-        dieu_kien: "Sản phẩm, nguyên liệu nhập khẩu chỉ dùng để sản xuất, gia công hàng xuất khẩu hoặc phục vụ sản xuất nội bộ của tổ chức, cá nhân không tiêu thụ tại thị trường trong nước được miễn tự công bố và miễn kiểm tra nhà nước về ATTP nhập khẩu."
+        dieu_kien: "Sản phẩm, nguyên liệu nhập khẩu chỉ dùng để sản xuất, gia công hàng xuất khẩu hoặc phục vụ cho việc sản xuất nội bộ của tổ chức, cá nhân không tiêu thụ tại thị trường trong nước được miễn kiểm tra nhà nước về ATTP nhập khẩu theo khoản 7 Điều 13 Nghị định 15/2018/NĐ-CP (cùng với miễn tự công bố tại khoản 2 Điều 4)."
         id_dieu: vb:15-2018-nd-cp:d:13
         so_hieu: 15/2018/NĐ-CP
         dieu: '13'
@@ -214,7 +223,7 @@ thu_tuc:
         chung_tu_chung_minh:
           - "Hợp đồng gia công hoặc định mức SXXK / tài liệu chứng minh phục vụ sản xuất nội bộ không bán ra thị trường"
       - loai_mien: HANH_LY_QUA_BIEU_TNTX_MAU_THU
-        dieu_kien: "Miễn kiểm tra nhà nước đối với hàng mang theo người nhập cảnh, quà biếu tặng trong định mức miễn thuế, hàng ngoại giao, quá cảnh, chuyển khẩu, tạm nhập tái xuất, kho ngoại quan, mẫu thử nghiệm/nghiên cứu, hội chợ triển lãm."
+        dieu_kien: "Miễn kiểm tra nhà nước đối với hàng mang theo người nhập cảnh, quà biếu tặng trong định mức miễn thuế, hàng ngoại giao, quá cảnh, chuyển khẩu, tạm nhập tái xuất, kho ngoại quan, mẫu thử nghiệm/nghiên cứu, hội chợ triển lãm (khoản 2–6, 8–9 Điều 13 Nghị định 15/2018/NĐ-CP)."
         id_dieu: vb:15-2018-nd-cp:d:13
         so_hieu: 15/2018/NĐ-CP
         dieu: '13'
@@ -228,7 +237,7 @@ thu_tuc:
     so_hieu_danh_muc:
       - 15/2024/TT-BYT
       - 27/2026/TT-BYT
-    ma_chuong_hs_goi_y: ['15', '17', '19', '21', '29', '38', '39', '40']
+    ma_chuong_hs_goi_y: ['09', '13', '15', '17', '19', '21', '22', '25', '27', '28', '29', '32', '33', '34', '35', '38', '39', '40']
 
   - ma_thu_tuc: BYT-NHAP-KHAU-THUOC-NGUYEN-LIEU
     ten_thu_tuc: Cấp giấy phép nhập khẩu và nộp chứng từ chuyên ngành đối với thuốc, nguyên liệu làm thuốc
@@ -478,7 +487,89 @@ thu_tuc:
       - danh-muc/01-2024-tt-bnnptnt.csv
     so_hieu_danh_muc:
       - 01/2024/TT-BNNPTNT
-    ma_chuong_hs_goi_y: ['01', '02', '04', '05', '15', '16', '41', '43', '51']
+    ma_chuong_hs_goi_y: ['01', '02', '04', '05', '15', '16', '17', '23', '35', '41', '43', '51']
+
+  - ma_thu_tuc: BNNMT-KIEM-TRA-ATTP-NHAP-KHAU
+    ten_thu_tuc: Kiểm tra nhà nước về an toàn thực phẩm đối với thực phẩm, nguyên liệu thực phẩm nhập khẩu thuộc trách nhiệm quản lý của Bộ Nông nghiệp và Môi trường
+    bo_quan_ly: BNNMT
+    co_quan_thuc_hien: Cơ quan được Chủ tịch Ủy ban nhân dân cấp tỉnh giao hoặc chỉ định (từ 01/09/2026 theo Điều 3 Thông tư 22/2026/TT-BNNMT) hoặc cơ quan kiểm tra nhà nước được Bộ Nông nghiệp và Môi trường chỉ định
+    loai_nghia_vu: ATTP
+    thoi_diem_kiem_tra: TRUOC_THONG_QUAN
+    cong_nsw:
+      co_tren_nsw: true
+      ma_tthc: null
+      ghi_chu: "Nộp hồ sơ đăng ký kiểm tra thực phẩm nhập khẩu qua Cổng thông tin một cửa quốc gia phân hệ Bộ Nông nghiệp và Phát triển nông thôn / Bộ Nông nghiệp và Môi trường theo điểm a khoản 2 Điều 19 Nghị định 15/2018/NĐ-CP và Điều 3 Thông tư 22/2026/TT-BNNMT."
+    hieu_luc_tu: '2018-02-02'
+    het_hieu_luc_tu: null
+    van_ban_chu_dao:
+      - so_hieu: 15/2018/NĐ-CP
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 01/2024/TT-BNNPTNT
+        vai_tro: DANH_MUC_HS
+      - so_hieu: 22/2026/TT-BNNMT
+        vai_tro: SUA_DOI_BO_SUNG
+    ho_so_bat_buoc:
+      - id_dieu: vb:15-2018-nd-cp:d:18
+        so_hieu: 15/2018/NĐ-CP
+        dieu: '18'
+        tom_tat_thanh_phan: "Hồ sơ đăng ký kiểm tra thực phẩm nhập khẩu (Giấy đăng ký kiểm tra Mẫu số 04 Phụ lục I, Bản tự công bố sản phẩm, danh mục hàng hóa/packing list; nếu nguồn gốc động vật/thủy sản chưa qua chế biến bao gói sẵn kèm giấy chứng nhận ATTP nước xuất khẩu bản chính). Lưu ý: nguyên liệu chỉ dùng sản xuất nội bộ / gia công XK không tiêu thụ trong nước được miễn tự công bố (Điều 4 khoản 2) và miễn kiểm tra ATTP (Điều 13 khoản 7)."
+      - id_dieu: vb:15-2018-nd-cp:d:7:k:1
+        so_hieu: 15/2018/NĐ-CP
+        dieu: '7'
+        tom_tat_thanh_phan: "Hồ sơ đăng ký bản công bố sản phẩm nếu hàng hóa thuộc diện đăng ký bản công bố tại Điều 6 (CFS/CA/HC hợp pháp hóa lãnh sự và phiếu kiểm nghiệm ATTP trong 12 tháng)."
+      - id_dieu: vb:22-2026-tt-bnnmt:d:3
+        so_hieu: 22/2026/TT-BNNMT
+        dieu: '3'
+        tom_tat_thanh_phan: "Từ ngày 01/09/2026, cơ quan kiểm tra nhà nước ATTP theo phương thức thông thường/chặt thuộc BNNMT do Chủ tịch UBND cấp tỉnh giao hoặc chỉ định (áp dụng danh mục tại Thông tư 01/2024/TT-BNNPTNT)."
+    thoi_han_giai_quyet:
+      so_ngay_lam_viec: 3
+      don_vi: NGAY_LAM_VIEC
+      mo_ta: "03 ngày làm việc kể từ ngày nhận hồ sơ đối với kiểm tra giảm và kiểm tra thông thường; 07 ngày làm việc đối với phương thức kiểm tra chặt có lấy mẫu kiểm nghiệm (Điều 19 Nghị định 15/2018/NĐ-CP)."
+      id_dieu: vb:15-2018-nd-cp:d:19
+      so_hieu: 15/2018/NĐ-CP
+      dieu: '19'
+    truong_hop_mien_giam:
+      - loai_mien: MIEN_TU_CONG_BO_SAN_XUAT_NOI_BO_GIA_CONG
+        dieu_kien: "Sản phẩm, nguyên liệu sản xuất, nhập khẩu chỉ dùng để sản xuất, gia công hàng xuất khẩu hoặc phục vụ cho việc sản xuất nội bộ của tổ chức, cá nhân không tiêu thụ tại thị trường trong nước được miễn thực hiện thủ tục tự công bố sản phẩm (khoản 2 Điều 4 Nghị định 15/2018/NĐ-CP)."
+        id_dieu: vb:15-2018-nd-cp:d:4
+        so_hieu: 15/2018/NĐ-CP
+        dieu: '4'
+        muc_dich_ap_dung: [GIA_CONG_SXXK, SAN_XUAT_NOI_BO]
+        loai_hinh_goi_y: [E21, E31, E41]
+        chung_tu_chung_minh:
+          - "Tài liệu chứng minh chỉ phục vụ sản xuất nội bộ không bán tại thị trường trong nước hoặc hợp đồng gia công/định mức SXXK"
+      - loai_mien: GIA_CONG_SXXK_SAN_XUAT_NOI_BO
+        dieu_kien: "Sản phẩm, nguyên liệu nhập khẩu chỉ dùng để sản xuất, gia công hàng xuất khẩu hoặc phục vụ cho việc sản xuất nội bộ của tổ chức, cá nhân không tiêu thụ tại thị trường trong nước được miễn kiểm tra nhà nước về ATTP nhập khẩu theo khoản 7 Điều 13 Nghị định 15/2018/NĐ-CP (cùng với miễn tự công bố tại khoản 2 Điều 4)."
+        id_dieu: vb:15-2018-nd-cp:d:13
+        so_hieu: 15/2018/NĐ-CP
+        dieu: '13'
+        muc_dich_ap_dung: [GIA_CONG_SXXK, SAN_XUAT_NOI_BO]
+        loai_hinh_goi_y: [E21, E31, E41]
+        chung_tu_chung_minh:
+          - "Hợp đồng gia công hoặc định mức SXXK / tài liệu chứng minh phục vụ sản xuất nội bộ không tiêu thụ tại thị trường trong nước"
+      - loai_mien: DA_CO_GIAY_TIEP_NHAN_DANG_KY_CONG_BO
+        dieu_kien: "Sản phẩm đã được cấp Giấy tiếp nhận đăng ký bản công bố sản phẩm được miễn kiểm tra nhà nước về ATTP nhập khẩu theo khoản 1 Điều 13 Nghị định 15/2018/NĐ-CP (trừ trường hợp có cảnh báo về ATTP)."
+        id_dieu: vb:15-2018-nd-cp:d:13
+        so_hieu: 15/2018/NĐ-CP
+        dieu: '13'
+        muc_dich_ap_dung: [KINH_DOANH_TIEU_THU]
+        loai_hinh_goi_y: [A11, A12]
+        chung_tu_chung_minh:
+          - "Giấy tiếp nhận đăng ký bản công bố sản phẩm còn hiệu lực"
+      - loai_mien: HANH_LY_QUA_BIEU_TNTX_MAU_THU
+        dieu_kien: "Miễn kiểm tra nhà nước về ATTP đối với hàng mang theo người nhập cảnh, quà biếu tặng trong định mức miễn thuế, hàng ngoại giao, quá cảnh, chuyển khẩu, tạm nhập tái xuất, kho ngoại quan, mẫu thử nghiệm/nghiên cứu, hội chợ triển lãm (khoản 2–6, 8–9 Điều 13 Nghị định 15/2018/NĐ-CP)."
+        id_dieu: vb:15-2018-nd-cp:d:13
+        so_hieu: 15/2018/NĐ-CP
+        dieu: '13'
+        muc_dich_ap_dung: [HANH_LY_CA_NHAN, QUA_BIEU_QUA_TANG_TAI_SAN_DI_CHUYEN, HOI_CHO_TRIEN_LAM_TNTX, NGHIEN_CUU_THU_NGHIEM_MAU, KHO_NGOAI_QUAN_QUA_CANH]
+        loai_hinh_goi_y: [G11, G12, C21, H11]
+        chung_tu_chung_minh:
+          - "Tờ khai tạm nhập/quá cảnh hoặc chứng từ quà biếu, mẫu thử nghiệm không tiêu thụ thương mại"
+    danh_muc_ap_dung:
+      - danh-muc/01-2024-tt-bnnptnt.csv
+    so_hieu_danh_muc:
+      - 01/2024/TT-BNNPTNT
+    ma_chuong_hs_goi_y: ['07', '08', '09', '10', '11', '12', '13', '17', '18', '19', '20', '21', '22', '23', '29', '35']
 
   - ma_thu_tuc: BNNMT-KTCL-HOP-QUY-VAT-TU-NONG-NGHIEP
     ten_thu_tuc: Kiểm tra chất lượng, chứng nhận hợp quy và cấp phép nhập khẩu vật tư nông nghiệp (thức ăn chăn nuôi, phân bón, thuốc BVTV, thuốc thú y)
@@ -1117,8 +1208,17 @@ thu_tuc:
       so_hieu: 15/2018/NĐ-CP
       dieu: '19'
     truong_hop_mien_giam:
+      - loai_mien: MIEN_TU_CONG_BO_SAN_XUAT_NOI_BO_GIA_CONG
+        dieu_kien: "Sản phẩm, nguyên liệu sản xuất, nhập khẩu chỉ dùng để sản xuất, gia công hàng xuất khẩu hoặc phục vụ cho việc sản xuất nội bộ của tổ chức, cá nhân không tiêu thụ tại thị trường trong nước được miễn thực hiện thủ tục tự công bố sản phẩm (khoản 2 Điều 4 Nghị định 15/2018/NĐ-CP)."
+        id_dieu: vb:15-2018-nd-cp:d:4
+        so_hieu: 15/2018/NĐ-CP
+        dieu: '4'
+        muc_dich_ap_dung: [GIA_CONG_SXXK, SAN_XUAT_NOI_BO]
+        loai_hinh_goi_y: [E21, E31, E41]
+        chung_tu_chung_minh:
+          - "Tài liệu chứng minh sản xuất nội bộ không bán tại thị trường trong nước hoặc hợp đồng gia công/định mức SXXK"
       - loai_mien: MIEN_KIEM_TRA_NHA_NUOC_THEO_DIEU_13_ND15
-        dieu_kien: "Miễn kiểm tra nhà nước về ATTP nhập khẩu đối với sản phẩm đã có Giấy tiếp nhận đăng ký bản công bố, nguyên liệu nhập để gia công/sản xuất xuất khẩu/sản xuất nội bộ không tiêu thụ trong nước, hàng tạm nhập tái xuất, kho ngoại quan, mẫu thử nghiệm, quà biếu trong định mức miễn thuế."
+        dieu_kien: "Miễn kiểm tra nhà nước về ATTP nhập khẩu theo Điều 13 Nghị định 15/2018/NĐ-CP đối với sản phẩm đã có Giấy tiếp nhận đăng ký bản công bố (khoản 1), nguyên liệu nhập để gia công/sản xuất xuất khẩu/sản xuất nội bộ không tiêu thụ trong nước (khoản 7), hàng tạm nhập tái xuất, kho ngoại quan (khoản 4), mẫu thử nghiệm (khoản 5), quà biếu trong định mức miễn thuế (khoản 2)."
         id_dieu: vb:15-2018-nd-cp:d:13
         so_hieu: 15/2018/NĐ-CP
         dieu: '13'
