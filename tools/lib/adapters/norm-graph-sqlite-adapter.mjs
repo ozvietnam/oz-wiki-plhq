@@ -505,7 +505,10 @@ function rutTyLePhanTramTacDong(txt) {
 
 function rutHeQuaVaDieuKienTuKhoan(dk, doc, soHieu, docRule = null, dieuLaThamQuyen = null) {
   const txt = String(dk?.noi_dung || '').normalize('NFC');
-  const lower = txt.toLowerCase();
+  // Bỏ tiêu đề chương/mục kế tiếp bị dính ở đuôi khi cắt PDF (vd. 108/2025 Điều 23 dính "Mục 7 ẤN ĐỊNH THUẾ")
+  const txtForMatch = txt
+    .replace(/\s+(?:Mục|Chương)\s+[IVXLCDM\d]+\s+[A-ZĐÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚĂĐĨŨƠƯẠẢẤẦẨẪẬẮẰẲẴẶẸẺẼẾỀỂỄỆỈỊỌỎỐỒỔỖỘỚỜỞỠỢỤỦỨỪỬỮỰỲỴÝỶỸ\s]{4,}$/u, '');
+  const lower = txtForMatch.toLowerCase();
   const slug = doc?._slug || doc?.slug || '';
 
   let impactFlags = 0;
@@ -513,22 +516,25 @@ function rutHeQuaVaDieuKienTuKhoan(dk, doc, soHieu, docRule = null, dieuLaThamQu
   const danhDuMa = [];
 
   const laDieuKhaiBaoChung = /^điều\s+[1234]\.\s*(?:phạm vi điều chỉnh|đối tượng áp dụng|giải thích từ ngữ)/u.test(lower);
+  if (laDieuKhaiBaoChung) return null;
   const laDieuThamQuyen = laKhoanThamQuyenXuPhat(lower, dieuLaThamQuyen, dk?.dieu);
   const hasDenCeiling = !laDieuThamQuyen
     && /ph[aạ]t\s+ti[eề]n[^.;\n]{0,30}(?:đến|tới)\s+\d{1,3}(?:\s*\.\s*\d{3})+\s*đồng[^.;\n]{0,80}đ[oố]i\s+v[oớ]i\s+(?:m[oộ]t\s+trong\s+c[aá]c\s+|c[aá]c\s+)?h[aà]nh\s+vi/u.test(lower);
-  const hasListRanges = timDaiPhatTuDenTrongDoan(txt, { laThamQuyen: laDieuThamQuyen }).length > 0;
+  const hasListRanges = timDaiPhatTuDenTrongDoan(txtForMatch, { laThamQuyen: laDieuThamQuyen }).length > 0;
   const hasQuantitativeFine = hasDenCeiling || hasListRanges || /(ph[aạ]t\s+ti[eề]n\s+t[uừ]|ph[aạ]t(?:\s+ti[eề]n)?\s+bằng\s+(?:0?[1-9])\s+lần|ph[aạ]t\s+\d+(?:,\d+)?\s*%|ph[aạ]t\s+(?:0?[1-9])\s*lần|bằng\s+0?[1-9]\s+lần\s+số\s+tiền\s+thuế)/u.test(lower);
-  const isPhatTien = !laDieuKhaiBaoChung && (hasQuantitativeFine || (/mức phạt tiền/u.test(lower) && /(\d{1,3}(?:\.\d{3})+\s*đồng|\d+\s*%|\d+\s*lần)/u.test(lower)));
+  const isPhatTien = hasQuantitativeFine || (/mức phạt tiền/u.test(lower) && /(\d{1,3}(?:\.\d{3})+\s*đồng|\d+\s*%|\d+\s*lần)/u.test(lower));
   const isTruyThu = /(truy thu|(?<!không\s+tính\s+|không\s+thu\s+|miễn\s+)tiền\s+chậm\s+nộp|chậm\s+nộp\s+phạt|0,03%|0,05%(?:\/ngày)?\s*(?:tính\s+trên|trên)\s+tổng\s+số\s+tiền\s+phạt|ấn định thuế|nộp đủ số tiền thuế thiếu|nộp đủ số tiền thuế trốn)/u.test(lower);
   const isTangVat = /(tịch thu tang vật|buộc tái xuất|buộc tiêu hủy|buộc đưa ra khỏi lãnh thổ|nộp lại số tiền bằng trị giá tang vật|nộp lại số lợi bất hợp pháp)/u.test(lower);
   const isBacCo = /(từ chối|bác bỏ|không công nhận|không chấp nhận|hủy|thu hồi)[^.;\n]{0,60}(c\/o|chứng nhận xuất xứ|tự chứng nhận xuất xứ|ưu đãi thuế|thuế suất ưu đãi)/u.test(lower);
-  const isPvtm = /(chống bán phá giá|chống trợ cấp|tự vệ thương mại|phòng vệ thương mại|lẩn tránh biện pháp phòng vệ)/u.test(lower);
+  const isPvtm = /(chống bán phá giá|chống trợ cấp|tự vệ thương mại|phòng vệ thương mại|lẩn tránh biện pháp phòng vệ)/u.test(lower)
+    && !/không\s+bị\s+coi\s+là\s+vi\s+phạm[^.;\n]{0,80}(?:chống bán phá giá|phòng vệ thương mại)/u.test(lower);
   const isKetThongQuan = /(tạm dừng làm thủ tục|tạm dừng thông quan|chưa giải phóng hàng|lưu kho bãi|ký quỹ|bảo lãnh tiền thuế)/u.test(lower);
 
   const isHaBac = /(mức độ tuân thủ|phân loại mức độ rủi ro|luồng đỏ|kiểm tra thực tế hàng hóa|đánh giá tuân thủ|mức 4|mức 5)/u.test(lower);
   const isThuHoiGiayPhep = /(tước quyền sử dụng giấy phép|đình chỉ hoạt động|thu hồi giấy phép|doanh nghiệp ưu tiên|đại lý làm thủ tục hải quan|kinh doanh tạm nhập,\s*tái xuất)/u.test(lower);
   const isCongKhai = /(công khai thông tin|phương tiện thông tin đại chúng|công khai[^.;\n]{0,50}(?:vi phạm|nợ thuế|người nộp thuế))/u.test(lower);
-  const isCuongChe = /(dừng làm thủ tục hải quan|ngừng sử dụng hóa đơn|phong tỏa tài khoản|tạm hoãn xuất cảnh|trích tiền từ tài khoản)/u.test(lower);
+  // Tạm dừng làm thủ tục hải quan (quyền SHTT) thuộc TT_06, không đánh đồng với biện pháp cưỡng chế thuế DD_04
+  const isCuongChe = /((?<!tạm\s+)dừng làm thủ tục hải quan|ngừng sử dụng hóa đơn|phong tỏa tài khoản|tạm hoãn xuất cảnh|trích tiền từ tài khoản)/u.test(lower);
   const isHinhSu = /(pháp nhân thương mại|truy cứu trách nhiệm hình sự|tội buôn lậu|tội vận chuyển trái phép hàng hóa|tội trốn thuế|chuyển hồ sơ[^.;\n]{0,50}cơ quan điều tra)/u.test(lower);
 
   if (isPhatTien) { impactFlags |= IMPACT_FLAGS.TT_01_PHAT_TIEN_TO_CHUC; tuiTienMa.push('TT_01_PHAT_TIEN_TO_CHUC'); }

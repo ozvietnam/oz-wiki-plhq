@@ -426,5 +426,32 @@ check(
   JSON.stringify({ n15D78, n108D36, n108D16, n102D2K3, n63D13K3, n17D14, tt320D11K4, tt46D27 }),
 );
 
+// 12. (D14) Thu hoạch #368 (nghia-vu-dn p1): không đánh đồng "tạm dừng làm thủ tục hải quan" (SHTT TT_06) với cưỡng chế DD_04, bỏ điều khai báo chung 107/2016 Đ1, bỏ "không bị coi là vi phạm" 16/2023 Đ8 và cắt tiêu đề Mục 7 ở 108/2025 Đ23
+const ng368 = taoBoChiMucDoThiQuyPham();
+ng368.napTuKho({ so, dieuKhoanDist: dk });
+const n13D2 = ng368.db.prepare("SELECT impact_flags FROM legal_norms WHERE norm_id = 'norm:13-2020-tt-btc:d2'").get();
+const n54D73 = ng368.db.prepare("SELECT impact_flags FROM legal_norms WHERE norm_id = 'norm:54-2014-qh13:d73'").get();
+const n06D1K4 = ng368.db.prepare("SELECT impact_flags FROM legal_norms WHERE norm_id = 'norm:06-2026-tt-btc:d1:k4'").get();
+const n108D49 = ng368.db.prepare("SELECT impact_flags FROM legal_norms WHERE norm_id = 'norm:108-2025-qh15:d49'").get();
+const n155D31 = ng368.db.prepare("SELECT impact_flags FROM legal_norms WHERE norm_id = 'norm:155-2016-tt-btc:d31'").get();
+const n107D1 = ng368.db.prepare("SELECT impact_flags FROM legal_norms WHERE norm_id = 'norm:107-2016-qh13:d1'").get();
+const n16D8 = ng368.db.prepare("SELECT impact_flags FROM legal_norms WHERE norm_id = 'norm:16-2023-qh15:d8'").get();
+const n108D23 = ng368.db.prepare("SELECT impact_flags FROM legal_norms WHERE norm_id = 'norm:108-2025-qh15:d23'").get();
+ng368.close();
+check(
+  '(D14) Thu hoạch #368: tách SHTT tạm dừng (TT_06) khỏi cưỡng chế thuế DD_04, giữ DD_04 cho 108/2025 Đ49 & 155/2016 Đ31, sạch 107/2016 Đ1, 16/2023 Đ8 & 108/2025 Đ23',
+  ((n13D2?.impact_flags || 0) & IMPACT_FLAGS.DD_04_CUONG_CHE_DUNG_THU_TUC_HOA_DON_XUAT_CANH) === 0
+    && ((n54D73?.impact_flags || 0) & IMPACT_FLAGS.DD_04_CUONG_CHE_DUNG_THU_TUC_HOA_DON_XUAT_CANH) === 0
+    && Boolean((n54D73?.impact_flags || 0) & IMPACT_FLAGS.TT_06_KET_THONG_QUAN_LUU_KHO_KY_QUY)
+    && ((n06D1K4?.impact_flags || 0) & IMPACT_FLAGS.DD_04_CUONG_CHE_DUNG_THU_TUC_HOA_DON_XUAT_CANH) === 0
+    && Boolean((n06D1K4?.impact_flags || 0) & IMPACT_FLAGS.TT_06_KET_THONG_QUAN_LUU_KHO_KY_QUY)
+    && Boolean((n108D49?.impact_flags || 0) & IMPACT_FLAGS.DD_04_CUONG_CHE_DUNG_THU_TUC_HOA_DON_XUAT_CANH)
+    && Boolean((n155D31?.impact_flags || 0) & IMPACT_FLAGS.DD_04_CUONG_CHE_DUNG_THU_TUC_HOA_DON_XUAT_CANH)
+    && !n107D1
+    && !n16D8
+    && (n108D23?.impact_flags || 0) === 0,
+  JSON.stringify({ n13D2, n54D73, n06D1K4, n108D49, n155D31, n107D1, n16D8, n108D23 }),
+);
+
 console.log(`\nHoàn tất test-norm-graph-mcp-pack-v2: PASS=${pass}, FAIL=${fail}`);
 if (fail > 0) process.exit(1);
