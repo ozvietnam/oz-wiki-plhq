@@ -53,6 +53,7 @@ Khi NK sản phẩm nông nghiệp → tra cứu PL I/II TT 27/2026:
 - [[sources/27-2026-tt-bnnmt]] — VB chính
 - [[sources/27-2026-tt-bnnmt-pl1]] — PL I
 - [[sources/27-2026-tt-bnnmt-pl2]] — PL II
+- [[sources/125-2026-vbhn-tt-bnnmt]] — Hợp nhất QCVN 03-01:2022/BNNPTNT keo dán gỗ (nhóm HS 3506)
 
 ## Related concepts
 

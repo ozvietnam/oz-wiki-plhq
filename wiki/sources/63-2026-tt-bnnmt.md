@@ -29,7 +29,7 @@ urls:
 | `28/11/2026` | Thứ trưởng Bộ NN&MT Nguyễn Quốc Trị ký ban hành (VPCP ký số Công báo/Cổng Chính phủ `03/12/2026`) | `docid=220463` |
 | `15/01/2027` | Có hiệu lực thi hành toàn bộ | `Điều 21 khoản 1` |
 | `15/01/2027` | Bãi bỏ toàn bộ `08/2017/TT-BNNPTNT`, `22/2023/TT-BNNPTNT`, `16/2025/TT-BNNMT` và `84/2025/TT-BNNMT` | `Điều 21 khoản 2` |
-| `15/01/2027` | Thay thế cụm từ tên gọi cơ quan mới trong `16/2022/TT-BNNPTNT` (quy chuẩn keo dán gỗ; đã hợp nhất tại `125/2026/VBHN-TT-BNNMT`) | `Điều 21 khoản 3` |
+| `15/01/2027` | Thay thế cụm từ tên gọi cơ quan mới trong `16/2022/TT-BNNPTNT` (quy chuẩn keo dán gỗ; đã hợp nhất tại [[sources/125-2026-vbhn-tt-bnnmt]]) | `Điều 21 khoản 3` |
 
 ## Cấu trúc văn bản (6 Chương, 22 Điều)
 
@@ -44,12 +44,13 @@ urls:
 
 ## Lưu ý tra cứu nghiệp vụ
 
-- **Không trực tiếp ban hành danh mục mã HS hàng hóa XNK:** `63/2026/TT-BNNMT` chủ yếu điều chỉnh quản trị rừng trong nước, nhưng tại `Điều 21 khoản 3` trực tiếp cập nhật tên cơ quan chuyên ngành trong `16/2022/TT-BNNPTNT` (`QCVN 03-01:2022/BNNPTNT` về **keo dán gỗ** — nhóm HS `3506.10.00`, `3506.91.90`, `3506.99.00`), làm cơ sở hợp nhất thành `125/2026/VBHN-TT-BNNMT`.
+- **Không trực tiếp ban hành danh mục mã HS hàng hóa XNK:** `63/2026/TT-BNNMT` chủ yếu điều chỉnh quản trị rừng trong nước, nhưng tại `Điều 21 khoản 3` trực tiếp cập nhật tên cơ quan chuyên ngành trong `16/2022/TT-BNNPTNT` (`QCVN 03-01:2022/BNNPTNT` về **keo dán gỗ** — nhóm HS `3506.10.00`, `3506.91.90`, `3506.99.00`), làm cơ sở hợp nhất thành [[sources/125-2026-vbhn-tt-bnnmt]].
 - **Mốc chuyển tiếp `15/01/2027`:** Từ ngày này các nội dung phân cấp và quy định kỹ thuật lâm nghiệp tại `16/2025/TT-BNNMT`, `84/2025/TT-BNNMT`, `22/2023/TT-BNNPTNT` và `08/2017/TT-BNNPTNT` chấm dứt hiệu lực toàn bộ (`trừ hồ sơ chuyển tiếp tại Điều 22`).
 
 ## Liên kết liên quan
 
 - [[concepts/ktcl-bnnmt-2026]]
 - [[summary/khung-kiem-tra-chuyen-nganh-2026]]
+- [[sources/125-2026-vbhn-tt-bnnmt]] (Văn bản hợp nhất Quy chuẩn kỹ thuật quốc gia về keo dán gỗ cập nhật theo Điều 21 khoản 3)
 - [[sources/146-2025-qh15]] (Luật sửa đổi 15 luật nông nghiệp và môi trường là căn cứ ban hành)
 - [[sources/16-2023-qh15]] (Luật sửa đổi, bổ sung một số điều của Luật Lâm nghiệp)
