@@ -453,5 +453,43 @@ check(
   JSON.stringify({ n13D2, n54D73, n06D1K4, n108D49, n155D31, n107D1, n16D8, n108D23 }),
 );
 
+// 13. (D15) Thu hoạch #370 & #371: lọc phủ định bác C/O (TT_04), câu thống kê/báo cáo Thủ tướng (TT_03), và ký quỹ/lưu kho bãi ngoài hải quan (TT_06)
+const ng370 = taoBoChiMucDoThiQuyPham();
+ng370.napTuKho({ so, dieuKhoanDist: dk });
+const getFlags = (normId) => ng370.db.prepare('SELECT impact_flags FROM legal_norms WHERE norm_id = ?').get(normId)?.impact_flags || 0;
+const f08D29 = getFlags('norm:08-2020-tt-bct:d29');
+const f03D23 = getFlags('norm:03-2019-tt-bct:d23');
+const f24D30 = getFlags('norm:24-2026-tt-bct:d30');
+const f24D31 = getFlags('norm:24-2026-tt-bct:d31');
+const f44D26 = getFlags('norm:44-2025-tt-bct:d26');
+const f18D12 = getFlags('norm:18-2019-qd-ttg:d12');
+const f14D12 = getFlags('norm:14-2026-vbhn-qd-bkhcn:d12');
+const f91D12K2 = getFlags('norm:91-2026-tt-btc:d12:k2');
+const f47D4 = getFlags('norm:47-2026-tt-bct:d4');
+const f34D15 = getFlags('norm:34-2024-nd-cp:d15');
+const f12D7 = getFlags('norm:12-2018-tt-bct:d7');
+const f72D71 = getFlags('norm:72-2020-qh14:d71');
+ng370.close();
+
+check(
+  '(D15) Thu hoạch #370/#371: sạch dương tính giả TT_04 phủ định (03/2019 Đ23, 24/2026 Đ30-31, 44/2025 Đ26), TT_03 thống kê (18/2019 & 14/2026 Đ12), TT_06 phi hải quan (91/2026 Đ12.2, 47/2026 Đ4, 34/2024 Đ15) & giữ dương tính thật (08/2020 Đ29, ký quỹ TNTX/phế liệu)',
+  IMPACT_FLAGS.TT_03_TANG_VAT_TICH_THU_TIEU_HUY_TAI_XUAT === 4
+    && IMPACT_FLAGS.TT_04_BAC_CO_MAT_UU_DAI_FTA === 8
+    && IMPACT_FLAGS.TT_06_KET_THONG_QUAN_LUU_KHO_KY_QUY === 32
+    && Boolean(f08D29 & IMPACT_FLAGS.TT_04_BAC_CO_MAT_UU_DAI_FTA)
+    && (f03D23 & IMPACT_FLAGS.TT_04_BAC_CO_MAT_UU_DAI_FTA) === 0
+    && (f24D30 & IMPACT_FLAGS.TT_04_BAC_CO_MAT_UU_DAI_FTA) === 0
+    && (f24D31 & IMPACT_FLAGS.TT_04_BAC_CO_MAT_UU_DAI_FTA) === 0
+    && (f44D26 & IMPACT_FLAGS.TT_04_BAC_CO_MAT_UU_DAI_FTA) === 0
+    && (f18D12 & IMPACT_FLAGS.TT_03_TANG_VAT_TICH_THU_TIEU_HUY_TAI_XUAT) === 0
+    && (f14D12 & IMPACT_FLAGS.TT_03_TANG_VAT_TICH_THU_TIEU_HUY_TAI_XUAT) === 0
+    && (f91D12K2 & IMPACT_FLAGS.TT_06_KET_THONG_QUAN_LUU_KHO_KY_QUY) === 0
+    && (f47D4 & IMPACT_FLAGS.TT_06_KET_THONG_QUAN_LUU_KHO_KY_QUY) === 0
+    && (f34D15 & IMPACT_FLAGS.TT_06_KET_THONG_QUAN_LUU_KHO_KY_QUY) === 0
+    && Boolean(f12D7 & IMPACT_FLAGS.TT_06_KET_THONG_QUAN_LUU_KHO_KY_QUY)
+    && Boolean(f72D71 & IMPACT_FLAGS.TT_06_KET_THONG_QUAN_LUU_KHO_KY_QUY),
+  JSON.stringify({ f08D29, f03D23, f24D30, f24D31, f44D26, f18D12, f14D12, f91D12K2, f47D4, f34D15, f12D7, f72D71 }),
+);
+
 console.log(`\nHoàn tất test-norm-graph-mcp-pack-v2: PASS=${pass}, FAIL=${fail}`);
 if (fail > 0) process.exit(1);

@@ -510,6 +510,69 @@ try {
       && cliPhan.cheDo === 'nghia-vu-dn' && cliPhan.phan === '2/3',
     JSON.stringify({ nv: nvRealFull.length, tt: ttRealIds.length, sdExt: sdExtRealIds.length, zeroOverlap, shardSum: nvRealShards.length, resumeLen: nvAfterResume.length }),
   );
+
+  // 9. Chế độ dieu-kien-xnk: chỉ lấy CON_HIEU_LUC / HET_HIEU_LUC_MOT_PHAN chưa phủ bởi base/nghĩa vụ/thủ tục,
+  // giữ nguyên ID chế độ cũ (kể cả hậu tố :p2), --phan 1/2 & 2/2 cân đối và hỗ trợ --chi-dem
+  const dkXnkFull = thuThapUngVienSoat16g(ROOT, { cheDo: 'dieu-kien-xnk', baoGomBay: true }).items;
+  const dkXnkP1 = thuThapUngVienSoat16g(ROOT, { cheDo: 'dieu-kien-xnk', baoGomBay: true, phan: '1/2' }).items;
+  const dkXnkP2 = thuThapUngVienSoat16g(ROOT, { cheDo: 'dieu-kien-xnk', baoGomBay: true, phan: '2/2' }).items;
+  const dkRealFull = dkXnkFull.filter((x) => !x.la_bay).map((x) => x.id);
+  const dkRealP1 = dkXnkP1.filter((x) => !x.la_bay).map((x) => x.id);
+  const dkRealP2 = dkXnkP2.filter((x) => !x.la_bay).map((x) => x.id);
+  const dkRealShards = [...dkRealP1, ...dkRealP2];
+  const ttRealSet = new Set(ttRealIds);
+  const dkZeroOverlap = dkRealFull.every((id) => !qpRealSet.has(id) && !nvRealSet.has(id) && !ttRealSet.has(id));
+  const cliDk = docThamSoCliSoat16g(['--che-do', 'dieu-kien-xnk', '--phan', '1/2', '--chi-dem']);
+
+  const mockDkRoot = join(tmp, 'mock-dk-root');
+  mkdirSync(join(mockDkRoot, 'registry', 'van-ban'), { recursive: true });
+  mkdirSync(join(mockDkRoot, 'data', 'dieu-khoan-day-du'), { recursive: true });
+  writeFileSync(join(mockDkRoot, 'registry', 'co-quan.yaml'), '- ma: BTC\n  ten: Bộ Tài chính\n', 'utf8');
+  writeFileSync(join(mockDkRoot, 'registry', 'nguon-uy-tin.yaml'), 'A:\n  - ten_mien: congbao.chinhphu.vn\n', 'utf8');
+  writeFileSync(join(mockDkRoot, 'registry', 'cay-xnk.yaml'), '- id: hai-quan\n  ten: Hải quan\n', 'utf8');
+  const writeMockDoc = (slug, soHieu, tinhTrang, clauses) => {
+    const dkYaml = clauses.map((c) => `    - dieu: ${c.dieu}\n      noi_dung: ${JSON.stringify(c.noi_dung)}`).join('\n');
+    writeFileSync(
+      join(mockDkRoot, 'registry', 'van-ban', `${slug}.yaml`),
+      `so_hieu: "${soHieu}"\nloai: THONG_TU\nten: "Mock ${soHieu}"\nco_quan: BTC\nngay_ban_hanh: "2026-01-01"\nhieu_luc_tu: "2026-02-01"\ntinh_trang: ${tinhTrang}\nnhanh:\n  - hai-quan\nnguon:\n  - url: https://congbao.chinhphu.vn/${slug}.pdf\nxac_minh:\n  muc: NGUON_A\n  dieu_khoan:\n${dkYaml}\n`,
+      'utf8',
+    );
+  };
+  writeMockDoc('01-2026-tt-btc', '01/2026/TT-BTC', 'CON_HIEU_LUC', [
+    { dieu: 1, noi_dung: 'Điều 1. Quy định điều kiện nhập khẩu máy móc cũ và kiểm tra chất lượng hàng hóa tại cửa khẩu.' },
+    { dieu: 1, noi_dung: 'Điều 1 (tiếp). Bổ sung yêu cầu kiểm tra chất lượng hàng hóa và hợp quy khi nhập khẩu.' },
+    { dieu: 2, noi_dung: 'Điều 2. Doanh nghiệp phải nộp thuế đúng thời hạn theo quy định của Luật Quản lý thuế.' },
+    { dieu: 2, noi_dung: 'Điều 2 (tiếp). Doanh nghiệp có trách nhiệm khai bổ sung hồ sơ trong thời hạn luật định.' },
+    { dieu: 6, noi_dung: 'Điều 6. Quy định điều kiện xuất khẩu gỗ và kiểm dịch thực vật đối với lô hàng xuất khẩu.' },
+    { dieu: 6, noi_dung: 'Điều 6 (tiếp). Doanh nghiệp phải nộp thuế đầy đủ trước khi thông quan hàng hóa.' },
+  ]);
+  writeMockDoc('02-2026-tt-btc', '02/2026/TT-BTC', 'HET_HIEU_LUC_MOT_PHAN', [
+    { dieu: 3, noi_dung: 'Điều 3. Áp dụng hạn ngạch thuế quan và thuế suất ưu đãi đặc biệt đối với mặt hàng đường.' },
+  ]);
+  writeMockDoc('03-2026-tt-btc', '03/2026/TT-BTC', 'HET_HIEU_LUC', [
+    { dieu: 4, noi_dung: 'Điều 4. Quy định cũ về điều kiện xuất khẩu và kiểm dịch thực vật đã hết hiệu lực.' },
+  ]);
+  writeMockDoc('04-2026-tt-btc', '04/2026/TT-BTC', 'CHUA_CO_HIEU_LUC', [
+    { dieu: 5, noi_dung: 'Điều 5. Quy định dự kiến áp dụng hợp quy và phế liệu nhập khẩu trong giai đoạn tới.' },
+  ]);
+  const mockNvIds = thuThapUngVienSoat16g(mockDkRoot, { cheDo: 'nghia-vu-dn', baoGomBay: false }).items.map((x) => x.id);
+  const mockDkIds = thuThapUngVienSoat16g(mockDkRoot, { cheDo: 'dieu-kien-xnk', baoGomBay: false }).items.map((x) => x.id);
+
+  check(
+    '9. Chế độ dieu-kien-xnk lọc đúng CON_HIEU_LUC/HET_HIEU_LUC_MOT_PHAN, 0 chồng chế độ cũ, giữ nguyên hậu tố :p2 & --phan 1/2, 2/2, --chi-dem',
+    dkRealP1.length >= 900 && dkRealP1.length <= 1300
+      && dkRealP2.length >= 900 && dkRealP2.length <= 1300
+      && dkZeroOverlap
+      && nvRealSet.has('td:vb:01-2026-tt-bnnmt:d:5:p2')
+      && ttRealSet.has('td:vb:01-2026-tt-bnnmt:d:20:p3')
+      && [dkXnkP1, dkXnkP2].every((arr) => arr.slice(0, 6).every((x) => x.la_bay))
+      && dkRealShards.length === dkRealFull.length
+      && new Set(dkRealShards).size === dkRealFull.length
+      && cliDk.cheDo === 'dieu-kien-xnk' && cliDk.phan === '1/2' && cliDk.dryRun === true
+      && JSON.stringify(mockNvIds) === JSON.stringify(['td:vb:01-2026-tt-btc:d:2', 'td:vb:01-2026-tt-btc:d:2:p2', 'td:vb:01-2026-tt-btc:d:6'])
+      && JSON.stringify(mockDkIds) === JSON.stringify(['td:vb:01-2026-tt-btc:d:1', 'td:vb:01-2026-tt-btc:d:1:p2', 'td:vb:01-2026-tt-btc:d:6:p2', 'td:vb:02-2026-tt-btc:d:3']),
+    JSON.stringify({ dkLen: dkRealFull.length, p1: dkRealP1.length, p2: dkRealP2.length, dkZeroOverlap, mockNvIds, mockDkIds }),
+  );
 } finally {
   rmSync(tmp, { recursive: true, force: true });
 }

@@ -515,6 +515,41 @@ try {
     && tongHopCli.status === 1 && tongHopCli.stderr.includes('[LOI_TONG_HOP]') && tongHopCli.stderr.includes('thieu_so_voi_vao=1'),
     JSON.stringify({ retryCalls, attempt0Think, retryThinkFalse, sawCliKhongNghi, sawRetryHint, maxPredictSeen, failChiTiet: failAllRes.that_bai[0], emptyDocStatus: emptyDocRes.status, cliStatus: tongHopCli.status, cliStderr: tongHopCli.stderr }),
   );
+
+  // 9. Phân đoạn --phan i/n cắt trang thật (giữ nguyên toàn bộ 6 bẫy ở mọi phần), lọc doneIds sau khi cắt & hỗ trợ --pham-vi / --chi-dem
+  const srcFull = thuThapUngVienKiemWiki(so, ROOT, { loai: 'sources', dieuKhoanDist: dk, baoGomBay: true });
+  const srcP1 = thuThapUngVienKiemWiki(so, ROOT, { loai: 'sources', dieuKhoanDist: dk, baoGomBay: true, phan: '1/2' });
+  const srcP2 = thuThapUngVienKiemWiki(so, ROOT, { loai: 'sources', dieuKhoanDist: dk, baoGomBay: true, phan: '2/2' });
+  const srcRealFull = srcFull.items.filter((x) => !x.la_bay).map((x) => x.id);
+  const srcRealP1 = srcP1.items.filter((x) => !x.la_bay).map((x) => x.id);
+  const srcRealP2 = srcP2.items.filter((x) => !x.la_bay).map((x) => x.id);
+  const srcRealShards = [...srcRealP1, ...srcRealP2];
+  const srcP1AfterResume = thuThapUngVienKiemWiki(so, ROOT, {
+    loai: 'sources',
+    dieuKhoanDist: dk,
+    baoGomBay: true,
+    phan: '1/2',
+    doneIds: new Set([srcP1.items[0].id, srcRealP1[0]]),
+  });
+  const cliPhanOpts = docThamSoCliKiemWiki(['--pham-vi', 'sources', '--phan', '2/2', '--chi-dem']);
+  let badPhanThrew = false;
+  try {
+    thuThapUngVienKiemWiki(so, ROOT, { loai: 'sources', dieuKhoanDist: dk, phan: '3/2' });
+  } catch {
+    badPhanThrew = true;
+  }
+  check(
+    '9. --phan i/n giữ đủ 6 bẫy ở mỗi phần, chia đều trang thật 0 sót 0 trùng, lọc doneIds sau cắt & nhận --pham-vi/--chi-dem',
+    [srcP1.items, srcP2.items].every((arr) => arr.slice(0, 6).every((x) => x.la_bay) && arr.filter((x) => x.la_bay).length === 6)
+    && Math.abs(srcRealP1.length - srcRealP2.length) <= 1
+    && srcRealShards.length === srcRealFull.length
+    && new Set(srcRealShards).size === srcRealFull.length
+    && srcP1AfterResume.items.length === srcP1.items.length - 2
+    && srcP1AfterResume.items.filter((x) => !x.la_bay).length === srcRealP1.length - 1
+    && cliPhanOpts.loai === 'sources' && cliPhanOpts.phan === '2/2' && cliPhanOpts.dryRun === true
+    && badPhanThrew === true,
+    JSON.stringify({ full: srcRealFull.length, p1: srcRealP1.length, p2: srcRealP2.length, resumeLen: srcP1AfterResume.items.length, cliPhanOpts, badPhanThrew }),
+  );
 } finally {
   rmSync(tmp, { recursive: true, force: true });
 }

@@ -33,6 +33,7 @@ const RE_TAC_DONG = /(?:phạt\s+tiền|phạt\s+\d|tước\s+quyền|đình\s+c
 const RE_CHU_THE_DN = /(?:doanh\s*nghiệp|tổ\s*chức|thương\s*nhân|người\s*khai\s*hải\s*quan|người\s*nộp\s*thuế|chủ\s*hàng)/iu;
 const RE_NGHIA_VU_DN = /(?:phải|có\s+trách\s+nhiệm|chậm\s+nhất|trong\s+thời\s+hạn|tạm\s+dừng|thu\s+hồi|đình\s+chỉ|cưỡng\s+chế|truy\s+thu|từ\s+chối|hủy\s+bỏ|nộp\s+thuế|khai\s+bổ\s+sung)/iu;
 const RE_THU_TUC_DN = /(?:giấy\s*phép|kiểm\s*tra\s*chuyên\s*ngành|chứng\s*nhận\s*xuất\s*xứ|\bC\/O\b|miễn\s*thuế|hoàn\s*thuế|hồ\s*sơ\s*hải\s*quan|tạm\s*nhập|tái\s*xuất|gia\s*công|chế\s*xuất)/iu;
+export const RE_DIEU_KIEN_XNK = /(?:điều\s*kiện\s*(?:xuất|nhập|kinh\s*doanh)|hạn\s*ngạch|cấm\s*(?:xuất|nhập)|tạm\s*ngừng\s*(?:xuất|nhập)|kiểm\s*dịch|an\s*toàn\s*thực\s*phẩm|\bATTP\b|kiểm\s*tra\s*chất\s*lượng|chất\s*lượng\s*(?:hàng|sản\s*phẩm)|hợp\s*quy|hợp\s*chuẩn|quy\s*chuẩn\s*kỹ\s*thuật|thuế\s*(?:xuất|nhập)|thuế\s*suất|ưu\s*đãi\s*đặc\s*biệt|phế\s*liệu)/iu;
 
 export function phanTichPhanDoanSoat16g(phan) {
   if (phan == null || String(phan).trim() === '') return null;
@@ -387,12 +388,14 @@ export function thuThapUngVienSoat16g(root = ROOT, {
   const runExtraSd = mode === 'sua-doi-mo-rong';
   const runNghiaVu = mode === 'nghia-vu-dn';
   const runThuTuc = mode === 'thu-tuc-dn';
-  if (runNorm || mode === 'sua-doi' || mode === 'tac-dong' || runExtraSd || runNghiaVu || runThuTuc) {
+  const runDieuKienXnk = mode === 'dieu-kien-xnk';
+  if (runNorm || mode === 'sua-doi' || mode === 'tac-dong' || runExtraSd || runNghiaVu || runThuTuc || runDieuKienXnk) {
     const so = napSo(root);
     const dk = dungDieuKhoan(so, root, today);
     const tatDinh = chayNguMoTatDinh(so, root, today, { dieuKhoan: dk });
     const a2Slugs = new Set((tatDinh?.thieu_sua_doi_dieu?.danh_sach || []).map((x) => x.slug));
     const docBySlug = new Map((so.vanBan || []).map((d) => [d._slug, d]));
+    const pendingDieuKienXnk = [];
 
     for (const vb of dk?.nguyen_van_nguon_a || []) {
       const doc = docBySlug.get(vb.slug);
@@ -423,6 +426,8 @@ export function thuThapUngVienSoat16g(root = ROOT, {
         const isBaseTd = doc.tinh_trang !== 'HET_HIEU_LUC' && RE_TAC_DONG.test(txt);
         const isNghiaVu = doc.tinh_trang !== 'HET_HIEU_LUC' && !isBaseTd && RE_CHU_THE_DN.test(txt) && RE_NGHIA_VU_DN.test(txt);
         const isThuTuc = doc.tinh_trang !== 'HET_HIEU_LUC' && !isBaseTd && !isNghiaVu && RE_THU_TUC_DN.test(txt);
+        const isConHieuLuc = doc.tinh_trang === 'CON_HIEU_LUC' || doc.tinh_trang === 'HET_HIEU_LUC_MOT_PHAN';
+        const isDieuKienXnk = isConHieuLuc && !isBaseTd && !isNghiaVu && !isThuTuc && RE_DIEU_KIEN_XNK.test(txt);
         if ((runNorm || mode === 'tac-dong') && isBaseTd) {
           const id = ganIdDuyNhat(`td:${cid}`);
           realItems.push({
@@ -437,7 +442,22 @@ export function thuThapUngVienSoat16g(root = ROOT, {
               dieu: c.dieu, khoan: c.khoan ?? null, noi_dung: txt,
             });
           }
+        } else if (runDieuKienXnk) {
+          if (isBaseTd || isNghiaVu || isThuTuc) {
+            ganIdDuyNhat(`td:${cid}`);
+          } else if (isDieuKienXnk) {
+            pendingDieuKienXnk.push({ cid, doc, vb, c, txt });
+          }
         }
+      }
+    }
+    if (runDieuKienXnk) {
+      for (const p of pendingDieuKienXnk) {
+        const id = ganIdDuyNhat(`td:${p.cid}`);
+        realItems.push({
+          id, loai_muc: 'tac_dong', la_bay: false, so_hieu: p.doc.so_hieu, slug: p.vb.slug,
+          dieu: p.c.dieu, khoan: p.c.khoan ?? null, noi_dung: p.txt,
+        });
       }
     }
   }
@@ -834,7 +854,7 @@ export function docThamSoCliSoat16g(argv) {
     else if (a === '--ket-qua' && exp[i + 1]) opts.ketQuaPath = exp[++i].trim();
     else if ((a === '--vao' || a === '--xuat-vao') && exp[i + 1]) opts.xuatVaoPath = exp[++i].trim();
     else if (a === '--tong-hop' && exp[i + 1]) opts.tongHopPath = exp[++i].trim();
-    else if (a === '--dry-run') opts.dryRun = true;
+    else if (a === '--dry-run' || a === '--chi-dem') opts.dryRun = true;
     else if (a === '--json') opts.json = true;
     else if (a === '-h' || a === '--help') opts.help = true;
   }
@@ -844,7 +864,7 @@ export function docThamSoCliSoat16g(argv) {
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   const opts = docThamSoCliSoat16g(process.argv.slice(2));
   if (opts.help) {
-    console.log('Cách dùng: node tools/soat-nghi-dinh-va-tac-dong-gpu.mjs [--che-do all|quy-pham|sua-doi|sua-doi-mo-rong|tac-dong|nghia-vu-dn|thu-tuc-dn|tb-noi-dung] [--phan i/n] [--limit 0] [--resume] [--vao <f>] [--ket-qua <f>] [--tong-hop <f>] [--dry-run] [--json]');
+    console.log('Cách dùng: node tools/soat-nghi-dinh-va-tac-dong-gpu.mjs [--che-do all|quy-pham|sua-doi|sua-doi-mo-rong|tac-dong|nghia-vu-dn|thu-tuc-dn|dieu-kien-xnk|tb-noi-dung] [--phan i/n] [--limit 0] [--resume] [--vao <f>] [--ket-qua <f>] [--tong-hop <f>] [--dry-run|--chi-dem] [--json]');
     process.exit(0);
   }
   if (opts.tongHopPath) {
