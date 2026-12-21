@@ -1,6 +1,6 @@
 # Cây văn bản pháp luật XNK — 2026-12-21
 
-3625 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3627 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -33,8 +33,9 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 
 ### Thủ tục hải quan, khai báo, hồ sơ `hai-quan/thu-tuc`
 
-136 văn bản, 101 chưa hết hiệu lực.
+138 văn bản, 103 chưa hết hiệu lực.
 
+- 🔵 [180/2026/TT-BTC](../registry/van-ban/180-2026-tt-btc.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 42/2020/TT-BTC ngày 22 tháng 5 năm 2020 của Bộ trưởng Bộ Tài chính quy định các chỉ tiêu thông tin, mẫu chứng từ để thực hiện thủ tục quá cảnh hàng hóa theo quy định tại Nghị định số 46/2020/NĐ-CP ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan
 - 🟢 [49/2026/NQ-CP](../registry/van-ban/49-2026-nq-cp.yaml) — Về tháo gỡ khó khăn, vướng mắc về cửa khẩu đối với hàng hóa phục vụ các dự án đầu tư và hàng hóa là sản phẩm đầu ra của các dự án đầu tư của nhà đầu tư Việt Nam tại Lào _(hết hiệu lực 2031-12-16)_
 - 🔵 [439/2026/NĐ-CP](../registry/van-ban/439-2026-nd-cp.yaml) — Quy định việc thành lập và hoạt động kho, bãi, địa điểm tập kết, kiểm tra, giám sát hàng hóa xuất khẩu, nhập khẩu
 - 🔵 [176/2026/TT-BTC](../registry/van-ban/176-2026-tt-btc.yaml) — Ban hành các chỉ tiêu thông tin để thực hiện thủ tục hải quan theo quy định tại Nghị định số 417/2026/NĐ-CP ngày 20 tháng 11 năm 2026 của Chính phủ quy định về quản lý hải quan đối với hàng hóa xuất khẩu, nhập khẩu qua nền tảng thương mại điện tử
@@ -116,6 +117,7 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 - ⚫ [18/2021/TT-BTC](../registry/van-ban/18-2021-tt-btc.yaml) — Quy định mức thu, nộp phí thẩm định cấp giấy phép kinh doanh sản phẩm, dịch vụ mật mã dân sự, giấy chứng nhận hợp chuẩn sản phẩm mật mã dân sự, giấy chứng nhận hợp quy sản phẩm mật mã dân sự _(hết hiệu lực 2022-01-01)_
 - ⚫ [06/2021/TT-BTC](../registry/van-ban/06-2021-tt-btc.yaml) — Hướng dẫn thi hành một số điều của Luật Quản lý thuế ngày 13 tháng 6 năm 2019 về quản lý thuế đối với hàng hóa xuất khẩu, nhập khẩu _(hết hiệu lực 2026-07-01)_
 - ⚫ [58/2020/TT-BCA](../registry/van-ban/58-2020-tt-bca.yaml) — Quy định quy trình cấp, thu hồi đăng ký, biển số phương tiện giao thông cơ giới đường bộ _(hết hiệu lực 2023-08-15)_
+- 🟢 [42/2020/TT-BTC](../registry/van-ban/42-2020-tt-btc.yaml) — Quy định các chỉ tiêu thông tin, mẫu chứng từ để thực hiện thủ tục quá cảnh hàng hóa theo quy định tại Nghị định số 46/2020/NĐ-CP ngày 09/04/2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh Hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh Hải quan
 - 🟢 [46/2020/NĐ-CP](../registry/van-ban/46-2020-nd-cp.yaml) — Nghị định số 46/2020/NĐ-CP ngày 09/4/2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh Hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh Hải quan
 - ❔ [755/TCHQ-GSQL](../registry/van-ban/755-tchq-gsql-2020.yaml) — Kiểm tra, xác định xuất xứ, chống gian lận, giả mạo xuất xứ, ghi nhãn hàng hóa, chuyển tải bất hợp pháp và thủ tục hải quan
 - ⚫ [92/2019/TT-BTC](../registry/van-ban/92-2019-tt-btc.yaml) — Sửa đổi, bổ sung một số điều tại Thông tư số 72/2014/TT-BTC ngày 30 tháng 5 năm 2014 quy định về hoàn thuế giá trị gia tăng đối với hàng hóa của người nước ngoài, người Việt Nam định cư ở nước ngoài mang theo khi xuất cảnh _(hết hiệu lực 2026-07-01)_
@@ -174,8 +176,9 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 
 ### Kiểm tra, giám sát, kiểm soát hải quan `hai-quan/kiem-tra-giam-sat`
 
-85 văn bản, 68 chưa hết hiệu lực.
+87 văn bản, 70 chưa hết hiệu lực.
 
+- 🔵 [180/2026/TT-BTC](../registry/van-ban/180-2026-tt-btc.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 42/2020/TT-BTC ngày 22 tháng 5 năm 2020 của Bộ trưởng Bộ Tài chính quy định các chỉ tiêu thông tin, mẫu chứng từ để thực hiện thủ tục quá cảnh hàng hóa theo quy định tại Nghị định số 46/2020/NĐ-CP ngày 09 tháng 4 năm 2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan
 - 🟢 [49/2026/NQ-CP](../registry/van-ban/49-2026-nq-cp.yaml) — Về tháo gỡ khó khăn, vướng mắc về cửa khẩu đối với hàng hóa phục vụ các dự án đầu tư và hàng hóa là sản phẩm đầu ra của các dự án đầu tư của nhà đầu tư Việt Nam tại Lào _(hết hiệu lực 2031-12-16)_
 - 🔵 [439/2026/NĐ-CP](../registry/van-ban/439-2026-nd-cp.yaml) — Quy định việc thành lập và hoạt động kho, bãi, địa điểm tập kết, kiểm tra, giám sát hàng hóa xuất khẩu, nhập khẩu
 - ❔ [25275/CHQ-GSQL](../registry/van-ban/25275-chq-gsql-2026.yaml) — Về việc vướng mắc thủ tục cấp Giấy chứng nhận xuất xứ hàng hóa (C/O) đối với hàng gửi kho ngoại quan
@@ -228,6 +231,7 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 - 🟢 [07/2022/QH15](../registry/van-ban/07-2022-qh15.yaml) — Luật sửa đổi, bổ sung một số điều của Luật Sở hữu trí tuệ
 - 🟢 [126/2021/NĐ-CP](../registry/van-ban/126-2021-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của các Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực sở hữu công nghiệp; tiêu chuẩn, đo lường và chất lượng sản phẩm hàng hóa; khoa học và công nghệ; chuyển giao công nghệ; năng lượng, nguyên tử
 - ⚫ [100/2020/NĐ-CP](../registry/van-ban/100-2020-nd-cp.yaml) — Về kinh doanh hàng miễn thuế _(hết hiệu lực 2026-08-21)_
+- 🟢 [42/2020/TT-BTC](../registry/van-ban/42-2020-tt-btc.yaml) — Quy định các chỉ tiêu thông tin, mẫu chứng từ để thực hiện thủ tục quá cảnh hàng hóa theo quy định tại Nghị định số 46/2020/NĐ-CP ngày 09/04/2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh Hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh Hải quan
 - 🟢 [46/2020/NĐ-CP](../registry/van-ban/46-2020-nd-cp.yaml) — Nghị định số 46/2020/NĐ-CP ngày 09/4/2020 của Chính phủ quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh Hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh Hải quan
 - 🟢 [13/2020/TT-BTC](../registry/van-ban/13-2020-tt-btc.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 13/2015/TT-BTC ngày 30 tháng 01 năm 2015 quy định về kiểm tra, giám sát, tạm dừng làm thủ tục hải quan đối với hàng hóa xuất khẩu, nhập khẩu có yêu cầu bảo vệ quyền sở hữu trí tuệ; kiểm soát hàng giả và hàng hóa xâm phạm quyền sở hữu trí tuệ
 - 🟢 [81/2019/TT-BTC](../registry/van-ban/81-2019-tt-btc.yaml) — Quy định quản lý rủi ro trong hoạt động nghiệp vụ hải quan

@@ -104,6 +104,8 @@ flowchart LR
   n_59_2018_N__CP["59/2018/NĐ-CP<br/>hết hiệu lực"]
   n_17_2023_N__CP["17/2023/NĐ-CP<br/>còn hiệu lực"]
   n_22_2018_N__CP["22/2018/NĐ-CP<br/>hết hiệu lực"]
+  n_180_2026_TT_BTC["180/2026/TT-BTC<br/>chưa có hiệu lực"]
+  n_42_2020_TT_BTC["42/2020/TT-BTC<br/>còn hiệu lực"]
   n_186_2026_N__CP["186/2026/NĐ-CP<br/>còn hiệu lực"]
   n_2079_Q__TCHQ["2079/QĐ-TCHQ<br/>còn hiệu lực"]
   n_583_Q__TCHQ["583/QĐ-TCHQ<br/>hết hiệu lực"]
@@ -208,6 +210,7 @@ flowchart LR
   n_17_2023_N__CP -->|thay thế từ 2023-04-26| n_22_2018_N__CP
   n_17_2023_N__CP -->|thay thế từ 2023-04-26| n_119_2010_N__CP
   n_17_2023_N__CP -->|bãi bỏ Phần Bảo vệ quyền trong lĩnh vực quyền tác giả, quyền liên quan từ 2023-04-26| n_105_2006_N__CP
+  n_180_2026_TT_BTC -->|sửa đổi Thay thế Phụ lục I và Phụ lục IV; sửa đổi chỉ tiêu STT 43 và 51 tại Phần II Phụ lục II; thay thế cụm từ cơ cấu tổ chức Hải quan mới tại Phụ lục V và Phụ lục VI từ 2027-03-01| n_42_2020_TT_BTC
   n_186_2026_N__CP -->|sửa đổi từ 2026-07-15| n_99_2013_N__CP
   n_2079_Q__TCHQ -->|thay thế từ 2021-07-19| n_583_Q__TCHQ
   n_21_VBHN_BTC -->|hợp nhất| n_39_2015_TT_BTC
