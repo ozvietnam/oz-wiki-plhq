@@ -597,17 +597,19 @@ export async function chayTestTramHaiQuanHeadless() {
       JSON.stringify({ liveJsonParsed, loadedFormWithTable, blockedCaptchaWithoutTable, blockedEmptyTableWithOtherTable, blockedNestedTurnstile, kqLiveSchema }),
     );
 
-    // 10. Chặn nhiễu nội bộ / PII (tạm hoãn xuất cảnh, cưỡng chế doanh nghiệp, dự toán chi NSNN, mời báo giá, chữ ký, TK thu) và chuẩn hóa dấu chấm trước "/" (3558./QĐ-BTC -> 3558/QĐ-BTC)
+    // 10. Chặn nhiễu nội bộ / PII cá biệt (không cắt nhầm VBQPPL NĐ-CP/TT-BTC/TK thu NSNN), chặn polyfill.io và chuẩn hoá "3558 . / QĐ-BTC" -> "3558/QĐ-BTC"
     let calledRouteAbort = false;
     const noiseAndDotPayload = JSON.stringify([
-      { MA: '1', SO_HIEU: '3558./QĐ-BTC', NOI_DUNG_TOM_TAT: 'Về việc công bố thủ tục hành chính trong lĩnh vực hải quan', NGAY_BAN_HANH: '10/12/2026' },
+      { MA: '1', SO_HIEU: '3558 . / QĐ-BTC', NOI_DUNG_TOM_TAT: 'Về việc công bố thủ tục hành chính trong lĩnh vực hải quan', NGAY_BAN_HANH: '10/12/2026' },
       { MA: '2', SO_HIEU: '25657/TB-CHQ', NOI_DUNG_TOM_TAT: 'Thông báo kết quả xác định trước mã số', NGAY_BAN_HANH: '21/12/2026' },
       { MA: '3', SO_HIEU: '6110/TB-CKKV2', NOI_DUNG_TOM_TAT: 'TB tạm hoãn xuất cảnh đối với cá nhân chủ sở hữu hưởng lợi', NGAY_BAN_HANH: '18/12/2026' },
       { MA: '4', SO_HIEU: '127/QĐ-HQGADĐ', NOI_DUNG_TOM_TAT: 'Cưỡng chế thi hành quyết định hành chính về quản lý thuế bằng biện pháp dừng làm thủ tục hải quan', NGAY_BAN_HANH: '15/12/2026' },
       { MA: '5', SO_HIEU: '1973/QĐ-CHQ', NOI_DUNG_TOM_TAT: 'Về việc công bố công khai điều chỉnh dự toán chi ngân sách nhà nước năm 2026 của Cục Hải quan', NGAY_BAN_HANH: '09/12/2026' },
       { MA: '6', SO_HIEU: '34549/HQKV2-VP', NOI_DUNG_TOM_TAT: 'V/v mời báo giá cung cấp dịch vụ sửa chữa thiết bị', NGAY_BAN_HANH: '17/12/2026' },
       { MA: '7', SO_HIEU: '275/TB-HQKV18', NOI_DUNG_TOM_TAT: 'V/v Giới thiệu chức danh và chữ ký cán bộ Lãnh đạo', NGAY_BAN_HANH: '16/12/2026' },
-      { MA: '8', SO_HIEU: '25336/TB-CHQ', NOI_DUNG_TOM_TAT: 'Về thông tin tài khoản thu NSNN (HQKV XV)', NGAY_BAN_HANH: '11/12/2026' },
+      { MA: '8', SO_HIEU: '127/2013/NĐ-CP', NOI_DUNG_TOM_TAT: 'Quy định xử phạt vi phạm hành chính và cưỡng chế thi hành quyết định hành chính trong lĩnh vực hải quan', NGAY_BAN_HANH: '15/10/2013' },
+      { MA: '9', SO_HIEU: '49/2025/NĐ-CP', NOI_DUNG_TOM_TAT: 'Quy định về ngưỡng áp dụng tạm hoãn xuất cảnh đối với người nộp thuế xuất nhập khẩu', NGAY_BAN_HANH: '28/02/2025' },
+      { MA: '10', SO_HIEU: '25336/TB-CHQ', NOI_DUNG_TOM_TAT: 'Về thông tin tài khoản thu NSNN (HQKV XV)', NGAY_BAN_HANH: '11/12/2026' },
     ]);
     const kqClean = await chayTramHaiQuanHeadless({
       urls: [NGUON_HAI_QUAN_VB_MOI],
@@ -638,7 +640,7 @@ export async function chayTestTramHaiQuanHeadless() {
                   },
                   url: () => NGUON_HAI_QUAN_VB_MOI,
                   title: async () => 'Hải Quan Việt Nam',
-                  content: async () => '<div id="main"><table id="tbl-lich"><tbody><tr><td>3558./QĐ-BTC</td></tr></tbody></table></div>',
+                  content: async () => '<div id="main"><table id="tbl-lich"><tbody><tr><td>3558 . / QĐ-BTC</td></tr></tbody></table></div>',
                 };
               },
               close: async () => {},
@@ -650,13 +652,16 @@ export async function chayTestTramHaiQuanHeadless() {
     });
     const cleanSoHieu = kqClean.moi.map((x) => x.soHieu);
     t(
-      '#1231 lọc nhiễu PII/dự toán/báo giá/chữ ký/TK thu, chặn polyfill.io và chuẩn hóa 3558./QĐ-BTC -> 3558/QĐ-BTC',
+      '#1231 lọc đúng PII/nội bộ cá biệt (0 cắt VBQPPL NĐ-CP/TK thu NSNN), chặn polyfill.io và chuẩn hoá "3558 . / QĐ-BTC" -> 3558/QĐ-BTC',
       calledRouteAbort === true
         && kqClean.trang_thai === 'OK'
-        && cleanSoHieu.length === 2
+        && cleanSoHieu.length === 5
         && cleanSoHieu.includes('3558/QĐ-BTC')
         && cleanSoHieu.includes('25657/TB-CHQ')
-        && kqClean.ngoai_pham_vi.length === 6,
+        && cleanSoHieu.includes('127/2013/NĐ-CP')
+        && cleanSoHieu.includes('49/2025/NĐ-CP')
+        && cleanSoHieu.includes('25336/TB-CHQ')
+        && kqClean.ngoai_pham_vi.length === 5,
       JSON.stringify({ calledRouteAbort, cleanSoHieu, ngoai: kqClean.ngoai_pham_vi.map((x) => x.soHieu) }),
     );
   } finally {

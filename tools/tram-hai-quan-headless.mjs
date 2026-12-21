@@ -139,10 +139,10 @@ function trichUrlPdfDauTien(rawVal, urlOpts) {
 function chuanSoHieuHaiQuan(raw) {
   const s = lamSachChuoi(raw)
     .replace(/^\s*s[ốo]\s*:?\s*/iu, '')
-    .replace(/[.,;:]+(?=\/)/g, '')
     .replace(/\s*\/\s*/g, '/')
     .replace(/\s*-\s*/g, '-')
     .replace(/\s+/g, '')
+    .replace(/[.,;:]+(?=\/)/g, '')
     .replace(/[.,;:]+$/, '');
   if (!s || !/\d/.test(s) || !/\//.test(s)) return null;
   return soHieuTuTieuDe(s) || s;
@@ -519,9 +519,23 @@ export function gopMucHaiQuanHeadless({
   return thuTu;
 }
 
+const RE_SO_HIEU_VBQPPL_OR_BO = /^(?:\d+(?:\/\d{4})?\/(?:NĐ-CP|NQ-CP|TT-|TTLT-|QĐ-TTg|QĐ-BTC|QH\d+|UBTVQH\d+|VBHN-))/iu;
+
+function laThongBaoCaBietPiiHaiQuan(soHieu, t) {
+  const sh = String(soHieu || '').normalize('NFC').trim();
+  if (sh && RE_SO_HIEU_VBQPPL_OR_BO.test(sh)) {
+    return false;
+  }
+  return (
+    t.includes('tạm hoãn xuất cảnh') ||
+    t.includes('cưỡng chế thi hành quyết định hành chính') ||
+    t.includes('biện pháp dừng làm thủ tục hải quan')
+  );
+}
+
 function thuocPhamViHaiQuan(soHieu, moTa) {
   const t = String(moTa || '').normalize('NFC').toLowerCase();
-  if (t && TU_LOAI.some((k) => t.includes(k.normalize('NFC').toLowerCase()))) {
+  if (t && (TU_LOAI.some((k) => t.includes(k.normalize('NFC').toLowerCase())) || laThongBaoCaBietPiiHaiQuan(soHieu, t))) {
     return false;
   }
   if (thuocPhamVi(soHieu, moTa)) return true;
