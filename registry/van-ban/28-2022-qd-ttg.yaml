@@ -1,0 +1,45 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 28/2022/QĐ-TTg
+loai: QUYET_DINH
+ten: >-
+  Quyết định số 28/2022/QĐ-TTg ngày 20/12/2022 của Thủ tướng Chính phủ sửa đổi, bổ sung một số điều của Quyết định số 18/2019/QĐ-TTg ngày 19 tháng 4 năm 2019 quy định việc nhập khẩu máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng
+co_quan: TTG
+ngay_ban_hanh: '2022-12-20'
+hieu_luc_tu: '2023-03-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - quan-ly-ngoai-thuong/hang-da-qua-su-dung
+  - kiem-tra-chuyen-nganh/bkhcn
+quan_he:
+  sua_doi:
+    - so_hieu: 18/2019/QĐ-TTg
+      pham_vi: Bổ sung khoản 3 Điều 7, Điều 7a (thủ tục đơn giản hóa nhập khẩu dây chuyền công nghệ đã qua sử dụng đối với doanh nghiệp/dự án công nghệ cao hoặc ưu đãi đầu tư đặc biệt), khoản 4 Điều 10, khoản 7 Điều 12; sửa đổi, bổ sung điểm a khoản 2 và khoản 3 Điều 10, Điều 13, mã số HS tại Phụ lục I và ban hành Phụ lục III (Mẫu 01–05)
+      tu_ngay: '2023-03-01'
+      can_cu: Điều 1 và Điều 2 khoản 1 QĐ 28/2022/QĐ-TTg
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/12/28-ttg.signed.pdf
+    truy_cap: '2026-12-21'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/28-2022-qd-ttg.pdf
+  - raw/ocr/28-2022-qd-ttg.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu (1) toàn văn PDF ký số bậc A (28-ttg.signed.pdf, 17 trang, ban hành ngày 20-12-2022, SHA-256 36f16302d1b3f21088c65ed406d76aff904ad53edc28ae2ef2f15bcc1507e819): cấu trúc 2 Điều, Điều 2 khoản 1 có hiệu lực thi hành từ ngày 01-03-2023; và (2) kiểm chứng tình trạng hiệu lực hiện hành đến 2026-12-21 qua cổng chinhphu.vn và đối chiếu trực tiếp với QĐ 02/2026/QĐ-TTg (08-01-2026, chỉ sửa Điều 9 và Phụ lục II QĐ 18/2019/QĐ-TTg) cùng 14/2026/VBHN-QĐ-BKHCN (27-08-2026, chỉ hợp nhất 18/2019 với 02/2026) xác nhận QĐ 28/2022/QĐ-TTg chưa bị sửa đổi, thay thế hay bãi bỏ và vẫn CON_HIEU_LUC.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-21'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Sửa đỗi, bỗ sung một số điều của Quyết định số 18/2019/QĐ-TTg ngày 19 tháng 4 năm 2019 của Thủ tướng Chính phủ quy định việc nhập khẩu máy móc, thiết bị, day chuyền công nghệ đã qua sử dụng 1. Bỗ sung khoản 3 Điều 7 như sau:'
+      trang_pdf: 1
+      sha256_pdf: ceddb2d4f89300e8739494b7c2a85c82486dab9044dcef5112c6231697ba8e98
+    - dieu: 2
+      noi_dung: 'Điều 2. Điều khoản thi hành 1. Quyết định này có hiệu lực thi hành từ ngày 01 tháng 3 năm 2023. 2. Trường hợp các văn bản quy phạm pháp luật được viện dẫn tại Quyết định này được sửa đôi, bỗ sung hoặc thay thé thì thực hiện theo các văn bản mới.'
+      trang_pdf: 5
+      sha256_pdf: ceddb2d4f89300e8739494b7c2a85c82486dab9044dcef5112c6231697ba8e98
+ghi_chu: 'Nạp từ nhu cầu khách tra (issue #1257). Bổ sung Điều 7a cho phép doanh nghiệp/dự án công nghệ cao hoặc ưu đãi đầu tư đặc biệt đưa dây chuyền công nghệ đã qua sử dụng về bảo quản và nộp chứng thư giám định sau (tối đa 12 tháng, gia hạn tối đa 6 tháng) khi thông quan.'
+tu_khoa:
+  - may-moc-cu
+  - day-chuyen-cong-nghe
+  - hang-da-qua-su-dung
+  - bkhcn

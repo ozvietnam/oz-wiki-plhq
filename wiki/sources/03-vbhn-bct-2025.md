@@ -39,7 +39,7 @@ raw_paths:
 
 ## Summary
 
-**Văn bản hợp nhất số 03/VBHN-BCT** ngày **23/04/2025** hợp nhất toàn diện [[sources/98-2020-nd-cp]] với 03 nghị định sửa đổi, bổ sung (`17-2022-nd-cp`, [[sources/96-2023-nd-cp]] và `24-2025-nd-cp`). Đây là khung tra cứu hợp nhất trọng yếu về **xử phạt vi phạm thương mại, buôn lậu, hàng giả, hàng cấm, hàng không rõ nguồn gốc xuất xứ** và **Mục 8 về xuất khẩu, nhập khẩu hàng hóa** (cấm XNK, tạm ngừng XNK, giấy phép/hạn ngạch thuế quan, ủy thác XNK, tạm nhập tái xuất, chuyển khẩu, quá cảnh và cửa hàng miễn thuế).
+**Văn bản hợp nhất số 03/VBHN-BCT** ngày **23/04/2025** hợp nhất toàn diện [[sources/98-2020-nd-cp]] với 03 nghị định sửa đổi, bổ sung (`17-2022-nd-cp`, [[sources/96-2023-nd-cp]] và [[sources/24-2025-nd-cp]]). Đây là khung tra cứu hợp nhất trọng yếu về **xử phạt vi phạm thương mại, buôn lậu, hàng giả, hàng cấm, hàng không rõ nguồn gốc xuất xứ** và **Mục 8 về xuất khẩu, nhập khẩu hàng hóa** (cấm XNK, tạm ngừng XNK, giấy phép/hạn ngạch thuế quan, ủy thác XNK, tạm nhập tái xuất, chuyển khẩu, quá cảnh và cửa hàng miễn thuế).
 
 ---
 
@@ -50,7 +50,7 @@ raw_paths:
 | **[[sources/98-2020-nd-cp]]** ngày 26/08/2020 | Hiệu lực từ **15/10/2020** (`CON_HIEU_LUC` theo bản sửa đổi) | Nghị định gốc |
 | **Nghị định `17-2022-nd-cp`** ngày 31/01/2022 | Hiệu lực từ **31/01/2022** | Sửa đổi, bổ sung lần 1 (điều chỉnh nhiều mức phạt, bãi bỏ/sửa một số điểm ở Mục 8) |
 | **[[sources/96-2023-nd-cp]]** ngày 30/12/2023 | Hiệu lực từ **01/01/2024** | Sửa đổi liên quan thiết bị y tế / thuật ngữ liên ngành |
-| **Nghị định `24-2025-nd-cp`** (sửa đổi năm 2025) | Có hiệu lực năm 2025 | Sửa đổi, bổ sung cập nhật nhất được tích hợp vào `03/VBHN-BCT` |
+| **[[sources/24-2025-nd-cp]]** ngày 21/02/2025 | Hiệu lực từ **21/02/2025** (`CON_HIEU_LUC`) | Sửa đổi, bổ sung cập nhật nhất được tích hợp vào `03/VBHN-BCT` |
 | **`03/VBHN-BCT`** xác thực 23/04/2025 | **`CON_HIEU_LUC`** (bản hợp nhất tra cứu) | Văn bản hợp nhất hiện hành |
 
 ---
@@ -95,6 +95,7 @@ Theo hệ thống nghị định hợp nhất 91 Điều của [[sources/98-2020
 
 - [[sources/98-2020-nd-cp]] — Nghị định gốc được hợp nhất (có trang ghi chép đầy đủ đến Điều 91, bao gồm Điều 44, 45, 84, 88).
 - [[sources/96-2023-nd-cp]] — Nghị định được tích hợp phần sửa đổi liên quan trong bản hợp nhất.
+- [[sources/24-2025-nd-cp]] — Nghị định sửa đổi, bổ sung NĐ 98/2020/NĐ-CP ngày 21/02/2025 được hợp nhất trong `03/VBHN-BCT`.
 - [[sources/05-2017-qh14]] — Luật Quản lý ngoại thương.
 - [[sources/54-2014-qh13]] — Luật Hải quan.
 
@@ -107,4 +108,4 @@ Theo hệ thống nghị định hợp nhất 91 Điều của [[sources/98-2020
 ## Notes
 
 - Tệp trên đĩa `raw/download/datafiles.chinhphu.vn/03-vbhn-bct-2025.pdf` và `raw/ocr/03-vbhn-bct-2025.ocr.txt` (3.360 dòng) chứa 60 trang đầu đến hết **khoản 5 Điều 43**; tệp phần hai (`03-vbhn-bct-kem.pdf`) chưa có bản lưu cục bộ trong `raw/`.
-- Hai nghị định sửa đổi chưa có mục riêng trong sổ đăng ký (`17-2022-nd-cp`, `24-2025-nd-cp`) được viết theo dạng slug để tránh cảnh báo `WIKI_NHAC_CHUA_DANG_KY`.
+- Nghị định sửa đổi chưa có mục riêng trong sổ đăng ký (`17-2022-nd-cp`) được viết theo dạng slug để tránh cảnh báo `WIKI_NHAC_CHUA_DANG_KY` (riêng `24/2025/NĐ-CP` đã được nạp và liên kết hai chiều tại [[sources/24-2025-nd-cp]]).
