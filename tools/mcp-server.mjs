@@ -321,6 +321,10 @@ export function TAO_DANH_SACH_CONG_CU() {
             pattern: '^\\d{4}-\\d{2}-\\d{2}$',
             description: 'Ngày đối chiếu hiệu lực YYYY-MM-DD (ví dụ ngày đăng ký tờ khai) cho các văn bản quản lý chuyên ngành.',
           },
+          cong_dung: {
+            type: 'string',
+            description: 'Mô tả công dụng thực tế / mục đích sử dụng hàng hóa (tùy chọn, không chứa PII khách hàng), ví dụ "dùng trong nhà máy sản xuất thực phẩm, không bán lại" để đánh dấu nổi miễn tự công bố (Điều 4 khoản 2) và miễn kiểm tra ATTP (Điều 13 khoản 7 NĐ 15/2018/NĐ-CP).',
+          },
           nuoc_xuat_xu: {
             type: 'string',
             description:
@@ -427,6 +431,10 @@ export function TAO_DANH_SACH_CONG_CU() {
           ten_hang_chuan_da_phan_loai: {
             type: 'string',
             description: 'Tên mô tả hàng chuẩn đã phân loại từ hs-code-api (tùy chọn, không chứa PII khách hàng).',
+          },
+          cong_dung: {
+            type: 'string',
+            description: 'Công dụng thực tế / mục đích sử dụng lô hàng (tùy chọn, không chứa PII khách hàng), tự nhận diện sản xuất nội bộ / gia công xuất khẩu / không bán để đánh dấu nổi miễn tự công bố Đ.4.2 & miễn kiểm tra ATTP Đ.13.7 NĐ 15/2018.',
           },
           can_nhac_tmdt: {
             type: 'boolean',
@@ -1039,6 +1047,12 @@ function dinhDangChinhSachHs(res) {
   if (res?.canh_bao_ma?.length) {
     lines.push(`- ⚠️ Cảnh báo mã ngoài biểu thuế đối chiếu: ${res.canh_bao_ma.join(', ')} — cần đối chiếu lại văn bản gốc, không tự kết luận diện áp.`);
   }
+  if (res?.mien_tru_theo_cong_dung?.co_dau_hieu_mien && res.mien_tru_theo_cong_dung.thong_diep_noi_bat) {
+    lines.push(`- ${res.mien_tru_theo_cong_dung.thong_diep_noi_bat}`);
+    for (const cc of res.mien_tru_theo_cong_dung.can_cu_phap_ly || []) {
+      lines.push(`  - ${cc}`);
+    }
+  }
   if (Array.isArray(res?.canh_bao)) {
     for (const cb of res.canh_bao) lines.push(`- ⚠️ ${cb}`);
   }
@@ -1562,6 +1576,7 @@ export function taoMayChuMcp({ store: initialStore, distDir, root } = {}) {
         if (!lim.hopLe) return taoLoiCongCu(name, lim.loi);
         const opts = {
           ...(tn.giaTri ? { tai_ngay: tn.giaTri } : {}),
+          ...(laChuoiKhongRong(args.cong_dung) ? { cong_dung: args.cong_dung.trim() } : {}),
           ...(lim.giaTri !== undefined ? { limit: lim.giaTri } : {}),
         };
         const res = traChinhSachTheoMaHs(store, args.ma_hs.trim(), opts);

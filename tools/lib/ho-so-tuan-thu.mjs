@@ -6,7 +6,7 @@ import { LUOC_DO_PHIEN_BAN, homNay, napSo } from './registry.mjs';
 import { LOP_DU_LIEU, tinhVanTay } from './van-tay.mjs';
 import { chuanHoaTaiNgay } from './hieu-luc-theo-ngay.mjs';
 import { kiemTraKhongChuaDuLieuKhach } from './doi-soat-anh-huong.mjs';
-import { MUC_DICH_NHAP_KHAU, dungThuTucChuyenNganh, locThuTucTheoSoHieuVaNgay } from './thu-tuc-chuyen-nganh.mjs';
+import { MUC_DICH_NHAP_KHAU, dungThuTucChuyenNganh, locThuTucTheoSoHieuVaNgay, phanTichCongDungMienAttp } from './thu-tuc-chuyen-nganh.mjs';
 import { chuanHoaNuocXuatXu, dungXuatXuFta, taoXuatXuFtaTheoNuoc, traPsrTheoMaHs } from './xuat-xu-fta.mjs';
 import { dungPhongVeThuongMai, locPvtmTheoHsVaNgay } from './phong-ve-thuong-mai.mjs';
 import { dungBienGioiVanChuyen, traBienGioiTheoHsVaPhuongThuc, PHUONG_THUC_CHUAN } from './bien-gioi-van-chuyen.mjs';
@@ -290,8 +290,22 @@ export function lapHoSoTuanThu(input = {}, opts = {}) {
     };
   }
 
-  const mucDichRaw = input?.muc_dich_nhap ? String(input.muc_dich_nhap).trim().toUpperCase() : null;
-  if (mucDichRaw && !MUC_DICH_NHAP_KHAU.includes(mucDichRaw)) {
+  const congDungRaw = input?.cong_dung ?? input?.congDung ?? null;
+  if (congDungRaw !== null && congDungRaw !== undefined && typeof congDungRaw !== 'string') {
+    return {
+      chuan_ho_so: CHUAN_HO_SO_TUAN_THU,
+      phien_ban_luoc_do: LUOC_DO_PHIEN_BAN,
+      lop_du_lieu: LOP_DU_LIEU.LUAT,
+      trang_thai: 'LOI_THAM_SO',
+      loi: 'Tham số "cong_dung" phải là chuỗi mô tả công dụng (không chứa PII khách hàng).',
+      ghi_nguon: GHI_NGUON_CC_BY,
+      mien_tru: MIEN_TRU_PHAP_LY,
+    };
+  }
+  const attpCongDung = phanTichCongDungMienAttp(congDungRaw);
+
+  const mucDichInput = input?.muc_dich_nhap ? String(input.muc_dich_nhap).trim().toUpperCase() : null;
+  if (mucDichInput && !MUC_DICH_NHAP_KHAU.includes(mucDichInput)) {
     return {
       chuan_ho_so: CHUAN_HO_SO_TUAN_THU,
       phien_ban_luoc_do: LUOC_DO_PHIEN_BAN,
@@ -302,6 +316,8 @@ export function lapHoSoTuanThu(input = {}, opts = {}) {
       mien_tru: MIEN_TRU_PHAP_LY,
     };
   }
+  const mucDichSuyLuanTuCongDung = !mucDichInput && attpCongDung.muc_dich_suy_luan ? attpCongDung.muc_dich_suy_luan : null;
+  const mucDichRaw = mucDichInput || mucDichSuyLuanTuCongDung;
 
   const loaiHinh = input?.loai_hinh_to_khai ? String(input.loai_hinh_to_khai).trim().toUpperCase() : null;
   if (loaiHinh && !/^[A-Z][0-9]{2}$/.test(loaiHinh)) {
@@ -379,12 +395,20 @@ export function lapHoSoTuanThu(input = {}, opts = {}) {
   // Phần 2: Kiểm tra chuyên ngành + Hóa chất CAS
   const limitCs = Number.isFinite(Number(input?.limit)) && Number(input.limit) > 0 ? Number(input.limit) : 50;
   const csRes = store
-    ? traChinhSachTheoMaHs(store, maHs, { ...(taiNgay ? { tai_ngay: taiNgay } : {}), limit: limitCs })
+    ? traChinhSachTheoMaHs(store, maHs, {
+        ...(taiNgay ? { tai_ngay: taiNgay } : {}),
+        ...(congDungRaw ? { cong_dung: congDungRaw } : {}),
+        limit: limitCs,
+      })
     : { ket_qua: [], nhom_theo_trang_thai: { dang_ap_dung: [], cat_giam: [], het_hieu_luc_hoac_sap_co_hieu_luc: [] } };
 
   let dangApDung = csRes?.nhom_theo_trang_thai?.dang_ap_dung || [];
   if (store && typeof csRes?.tong_truoc_gioi_han === 'number' && csRes.tong_truoc_gioi_han > (csRes.ket_qua?.length || 0)) {
-    const csFull = traChinhSachTheoMaHs(store, maHs, { ...(taiNgay ? { tai_ngay: taiNgay } : {}), limit: 1000 });
+    const csFull = traChinhSachTheoMaHs(store, maHs, {
+      ...(taiNgay ? { tai_ngay: taiNgay } : {}),
+      ...(congDungRaw ? { cong_dung: congDungRaw } : {}),
+      limit: 1000,
+    });
     dangApDung = csFull?.nhom_theo_trang_thai?.dang_ap_dung || dangApDung;
   }
 
@@ -415,6 +439,7 @@ export function lapHoSoTuanThu(input = {}, opts = {}) {
   const cumMucDich = moRongCumMucDich(mucDichRaw);
   const mienGiamKhop = [];
   const mienGiamThamKhaoKhac = [];
+  const dieuMienNoiBatSet = new Set(attpCongDung.dieu_khoan_mien_ids || []);
   for (const tt of thuTucKhop) {
     for (const m of tt.truong_hop_mien_giam || []) {
       let khop = false;
@@ -423,6 +448,12 @@ export function lapHoSoTuanThu(input = {}, opts = {}) {
       } else if (loaiHinh && !MA_LOAI_HINH_CHUNG.has(loaiHinh)) {
         khop = Array.isArray(m.loai_hinh_goi_y) && m.loai_hinh_goi_y.includes(loaiHinh);
       }
+      const noiBatCongDung = Boolean(
+        khop
+        && attpCongDung.co_dau_hieu_mien
+        && m.so_hieu === '15/2018/NĐ-CP'
+        && dieuMienNoiBatSet.has(m.id_dieu),
+      );
       const banGhi = {
         ma_thu_tuc: tt.ma_thu_tuc,
         bo_quan_ly: tt.bo_quan_ly,
@@ -435,10 +466,14 @@ export function lapHoSoTuanThu(input = {}, opts = {}) {
         muc_dich_ap_dung: m.muc_dich_ap_dung || [],
         loai_hinh_goi_y: m.loai_hinh_goi_y || [],
         chung_tu_chung_minh: m.chung_tu_chung_minh || [],
+        ...(noiBatCongDung ? { noi_bat_theo_cong_dung: true, ly_do_noi_bat: attpCongDung.thong_diep_noi_bat } : {}),
       };
       if (khop) mienGiamKhop.push(banGhi);
       else mienGiamThamKhaoKhac.push(banGhi);
     }
+  }
+  if (attpCongDung.co_dau_hieu_mien) {
+    mienGiamKhop.sort((a, b) => (b.noi_bat_theo_cong_dung ? 1 : 0) - (a.noi_bat_theo_cong_dung ? 1 : 0));
   }
   const khaNangMienGiam = thuTucKhop.length === 0
     ? 'KHONG_CO_THU_TUC_CHUYEN_NGANH'
@@ -525,6 +560,9 @@ export function lapHoSoTuanThu(input = {}, opts = {}) {
   }
 
   const hanhDongUuTien = [];
+  if (!coYeuToCam && attpCongDung.co_dau_hieu_mien && mienGiamKhop.some((m) => m.noi_bat_theo_cong_dung)) {
+    hanhDongUuTien.push(attpCongDung.thong_diep_noi_bat);
+  }
   if (coYeuToCam) {
     hanhDongUuTien.push(`DỪNG NHẬP KHẨU ngay: mã HS ${maHs} vướng văn bản CẤM NHẬP KHẨU (${vanBanCam.map((x) => x.so_hieu).join(', ')}).`);
   }
@@ -638,6 +676,7 @@ export function lapHoSoTuanThu(input = {}, opts = {}) {
       phuong_thuc_van_tai: phuongThuc,
       ma_cas_da_kiem: dsCas,
       ten_hang_chuan_da_phan_loai: input?.ten_hang_chuan_da_phan_loai ? String(input.ten_hang_chuan_da_phan_loai).trim() : null,
+      ...(attpCongDung.cong_dung_goc ? { cong_dung: attpCongDung.cong_dung_goc, muc_dich_suy_luan_tu_cong_dung: Boolean(mucDichSuyLuanTuCongDung) } : {}),
       ...(cheDoHauKiem ? { che_do_hau_kiem: true, la_doanh_nghiep_aeo: laDoanhNghiepAeo } : {}),
     },
     ranh_gioi: RANH_GIOI_HS_DA_BIET,
@@ -675,6 +714,11 @@ export function lapHoSoTuanThu(input = {}, opts = {}) {
             : null,
         danh_sach_mien_giam_khop: mienGiamKhop,
         mien_giam_tham_khao_khac: mienGiamThamKhaoKhac.slice(0, 8),
+        ...(csRes?.mien_tru_theo_cong_dung
+          ? { mien_tru_theo_cong_dung: csRes.mien_tru_theo_cong_dung }
+          : (attpCongDung.cong_dung_goc && thuTucKhop.some((t) => t.loai_nghia_vu === 'ATTP')
+              ? { mien_tru_theo_cong_dung: attpCongDung }
+              : {})),
       },
       xuat_xu_fta_va_phong_ve_thuong_mai: {
         xuat_xu_fta: xuatXuFtaRes,
