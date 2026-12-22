@@ -953,6 +953,7 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/90-2025-nd-cp]]
 - [[sources/90-2025-qh15]]
 - [[sources/90-2026-nd-cp]]
+- [[sources/90-vbhn-vpqh]]
 - [[sources/91-2016-nd-cp]]
 - [[sources/91-2026-tt-btc]]
 - [[sources/91-2026-vbhn-tt-bnnmt]]
