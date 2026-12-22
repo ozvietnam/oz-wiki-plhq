@@ -9,6 +9,12 @@ tinh_trang: HET_HIEU_LUC_MOT_PHAN
 nhanh:
   - kiem-tra-chuyen-nganh/kiem-dich
   - kiem-tra-chuyen-nganh/bnnmt
+quan_he:
+  sua_doi:
+    - so_hieu: 24/2022/TT-BNNPTNT
+      tu_ngay: '2026-04-03'
+      pham_vi: Sửa đổi, bổ sung một số điều của Thông tư 24/2022/TT-BNNPTNT về cơ sở, vùng an toàn dịch bệnh động vật
+      can_cu: Điều 1 Thông tư 20/2026/TT-BNNMT
 nguon:
   - url: https://chinhphu.vn/?pageid=27160&docid=217572
     truy_cap: '2026-12-21'
@@ -16,7 +22,7 @@ nguon:
     truy_cap: '2026-12-21'
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đối chiếu chinhphu.vn (docid=217572) và Điều 16 Thông tư 22/2026/TT-BNNMT trong sổ: ban hành 03-04-2026, hiệu lực 03-04-2026, sửa đổi bổ sung TT 24/2022/TT-BNNPTNT (chưa khai quan_he vì 24/2022/TT-BNNPTNT nằm ở lô tách riêng); đã bị bãi bỏ khoản 1 Điều 1 từ 19-05-2026 theo Điều 16 Thông tư 22/2026/TT-BNNMT.'
+  pham_vi: 'Đối chiếu chinhphu.vn (docid=217572) và Điều 16 Thông tư 22/2026/TT-BNNMT trong sổ: ban hành 03-04-2026, hiệu lực 03-04-2026, sửa đổi bổ sung TT 24/2022/TT-BNNPTNT; đã bị bãi bỏ khoản 1 Điều 1 từ 19-05-2026 theo khoản 2 Điều 16 Thông tư 22/2026/TT-BNNMT.'
   hieu_luc_da_doi_chieu: true
   ngay: '2026-12-21'
   boi: hitachi-agy@ozvietnam
