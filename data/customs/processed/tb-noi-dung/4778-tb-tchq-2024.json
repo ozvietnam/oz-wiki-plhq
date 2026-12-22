@@ -1,25 +1,25 @@
 {
   "so_hieu": "4778/TB-TCHQ/2024",
   "nhom_hs": "8003",
-  "ten_hang": "HSE-01 No Flux Wire. Í",
-  "dac_tinh": "Được sử dụng làm dây hàn (gắn vào đầu mỏ hàn), dùng đề hàn chảy. Dây hàn sẽ bị nóng, chảy khi sử dụng nhiệt độ đầu mỏ hàn từ 250 - 450°C, để hàn gắn linh kiện lên bảng mạch điện tử. 3.",
+  "ten_hang": "HSE-01 No Flux Wire.",
+  "dac_tinh": "Được sử dụng làm dây hàn (gắn vào đầu mỏ hàn), dùng để hàn chảy. Dây hàn sẽ bị nóng chảy khi sử dụng nhiệt độ đầu mỏ hàn từ 250 - 450°C, để hàn gắn linh kiện lên bảng mạch điện tử. 3.",
   "ma_ket_luan_8_so": "80030090",
-  "ly_do": "thuộc nhóm 80.03 “7hiếc ở dạng thanh, que, dạng hình và dây”, mã số 8003.00.90 “- Loại khác ” tại Danh mục hàng hóa xuât khâu, nhập khâu Việt Nam",
-  "don_vi_de_nghi": "Cục trưởng Cục Thuế xuất nhập khâu",
+  "ly_do": "thuộc nhóm 80.03 “Thiếc ở dạng thanh, que, dạng hình và dây”, mã số 8003.00.90 “- Loại khác” tại Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam",
+  "don_vi_de_nghi": "Cục trưởng Cục Thuế xuất nhập khẩu",
   "trang_thai": "ok",
   "ly_do_khong_trich": null,
   "canh_bao_ocr": true,
   "nguon": {
-    "tep": "/tmp/tb-pdf-a4/4778-tb-tchq-2024.pdf",
+    "tep": "/opt/oz-wiki-data/tb-pdf/4778-tb-tchq-2024.pdf",
     "sha256": "de8a162735b92ae0e8249926e75efff9fa73c4d355301b5139eb01c68fe46f9c",
     "bytes": 843403,
     "trang": 2,
-    "cach_lay_chu": "ocr",
-    "so_hieu_trong_pdf": null,
-    "so_hieu_khop": null,
-    "nam_trong_pdf": null,
+    "cach_lay_chu": "google_vision",
+    "so_hieu_trong_pdf": "4778",
+    "so_hieu_khop": true,
+    "nam_trong_pdf": 2024,
     "canh_bao_nam": false,
     "loi_he_thong": null
   },
-  "trich_xuat_luc": "2026-12-20T03:31:11.625Z"
+  "trich_xuat_luc": "2026-12-22T06:37:04.653Z"
 }

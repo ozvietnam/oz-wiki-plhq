@@ -1,11 +1,11 @@
 {
   "so_hieu": "1714/TB-TCHQ/2020",
   "nhom_hs": "3824",
-  "ten_hang": "Nút gọi y tá (thiết bị báo hiệu dùng cho bệnh nhân cân sự Ì l trợ giúp của y tá).",
-  "dac_tinh": "lưc: hồ sơ đè nghị xác định trước mã số, thông tin mặt hàng như sau: -",
+  "ten_hang": "Nút gọi y tá (thiết bị báo hiệu dùng cho bệnh nhân cần sự trợ giúp của y tá).",
+  "dac_tinh": "+ Thiết bị có 03 nút: nút gọi, nút hủy và nút mở rộng. Trong đó nút gọi và nút hủy tích hợp trên vỏ thiết bị, nút mở rộng tích hợp ở một đầu của dây bấm kéo dài (dây có 02 đầu, một đầu gắn vào vỏ thiết bị, đầu còn lại tích hợp nút mở rộng). Trên vỏ thiết bị, nút gọi có thiết kế màu xanh, nút hủy gọi có thiết kế màu đỏ. + Thiết kế vỏ nhựa, trên vỏ có đèn tín hiệu LED báo trạng thái, bên trong có bảng mạch điện tử, ăng ten. + Thiết bị này không có chức năng đàm thoại, không có loa và mic đàm thoại. - Thiết lập báo hiệu của bệnh nhân cần sự trợ giúp của y tá tới Trung tâm điều hành, nhằm xử lý các tình huống khẩn cấp, giúp bệnh nhân được hỗ trợ nhanh chóng, kịp thời. 3.",
   "ma_ket_luan_8_so": "85176269",
-  "ly_do": "thuộc nhóm 85.17 “Bộ điện thoại, kể cả điện thoại thông mình và điện thoại khác cho mạng di động tế bào hoặc mạng không dây khác; thiết bị khác đề truyền hoặc nhận tiêng, hình ảnh hoặc dữ liệu khác, kế cả các thiết bị viễn thông nói mạng hữu tuyến hoặc không dây (như loại sử dụng trong mạng nội bộ hoặc mạng diện rộng), trừ loại thiết bị truyền hoặc thu của nhóm 84. 43, 85.25, 85.27 hoặc 85.28”, phân nhóm “- Thiết bị khác để phát hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác, kẻ cả thiết bị thông tin hữu tuyến hoặc không dây (như loại sử dụng trong mạng nội bộ hoặc mạng điện rộng)”, phân nhóm 8517.62 “- - Máy thu, đôi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu khác, kề cả thiết bị chuyển mạch và thiết bị định tuyến ”, phân nhóm “- - - Thiết bị truyền dẫn khác ”, mã sô 8517.62.69 “- - - - Loại khác ” tại Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam",
-  "don_vi_de_nghi": "Cục trưởng Cục Thuê Xuất nhập khẩu",
+  "ly_do": "thuộc nhóm 85.17 “Bộ điện thoại, kể cả điện thoại thông minh và điện thoại khác cho mạng di động tế bào hoặc mạng không dây khác; thiết bị khác để truyền hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác, kể cả các thiết bị viễn thống nối mạng hữu tuyến hoặc không dây (như loại sử dụng trong mạng nội bộ hoặc mạng diện rộng), trừ loại thiết bị truyền hoặc thu của nhóm 84.43, 85.25, 85.27 hoặc 85.28”, phân nhóm “- Thiết bị khác để phát hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác, kể cả thiết bị thông tin hữu tuyến hoặc không dây (như loại sử dụng trong mạng nội bộ hoặc mạng diện rộng)”, phân nhóm 8517.62 - Máy thu, đổi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu khác, kể cả thiết bị chuyển mạch và thiết bị định tuyến”, phân nhóm - Thiết bị truyền dẫn khác”, mã số 8517.62.69 hàng hóa xuất khẩu, nhập khẩu Việt Nam",
+  "don_vi_de_nghi": "Cục trưởng Cục Thuế Xuất nhập khẩu",
   "trang_thai": "ok",
   "ly_do_khong_trich": null,
   "canh_bao_ocr": true,
@@ -14,12 +14,12 @@
     "sha256": "9f99b1d883c54d825d05ed7fee355c4650e6f5159b08a47df1e72ed40a45bd24",
     "bytes": 1872150,
     "trang": 4,
-    "cach_lay_chu": "ocr",
+    "cach_lay_chu": "google_vision",
     "so_hieu_trong_pdf": null,
     "so_hieu_khop": null,
-    "nam_trong_pdf": 2014,
+    "nam_trong_pdf": 2023,
     "canh_bao_nam": true,
     "loi_he_thong": null
   },
-  "trich_xuat_luc": "2026-10-28T05:07:04.023Z"
+  "trich_xuat_luc": "2026-12-22T06:36:51.410Z"
 }

@@ -207,3 +207,11 @@ node tools/tb-ocr-google.mjs --chon=ocr --out-dir=/tmp/tb-vision --ap-dung  # ch
 đối chiếu số hiệu (ví dụ 6257/2018 thực ra là PDF của TB 6260).
 
 **Giá:** Vision ~1,5 USD/1.000 trang, 1.000 trang đầu mỗi tháng miễn phí.
+
+**Lượt đầu (22/12/2026):** 939 TB từng qua Tesseract, 2.546 trang Vision, 0 lỗi tải PDF, 0 lỗi Vision.
+803 TB cùng mã, 43 TB trước không trích được nay đọc được, 58 TB khác mã, 23 TB bản mới không
+trích được, 12 TB cả hai không trích được. Đã chép 842 tệp (803 cùng mã + 30 đọc được có số hiệu
+khớp + 9 TB bản cũ sai vì PDF là văn bản khác). Giữ bản cũ, chờ soát: 58 khác mã (50 TB có mã
+Tesseract không nằm trong biểu thuế, mã Vision thì có), 14 TB mất, 13 TB đọc được nhưng chưa chứng
+minh được số hiệu hoặc năm. 12 TB nghi gắn nhầm PDF (ví dụ 7626–7651/2018 trỏ cùng tệp của TB
+7656–7659). Danh sách: [bao-cao/tb-ocr-google-vision-2026-12-22.md](../bao-cao/tb-ocr-google-vision-2026-12-22.md).
