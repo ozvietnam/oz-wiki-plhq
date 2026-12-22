@@ -17,7 +17,7 @@ nguon:
     truy_cap: '2026-12-22'
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đã đối chiếu toàn văn 44 trang PDF Công báo số 765+766 ngày 21-06-2025 có lớp chữ (SHA-256 e7279f4aff9af226967a74203fd34b599b4345ad1420935203b3e2b2f418698d) và vanban.chinhphu.vn (docid=213871): Phó Thủ tướng Nguyễn Hòa Bình ký ngày 09-06-2025; gồm 7 Chương 41 Điều; khoản 1 Điều 40 hiệu lực từ 01-07-2025 và bãi bỏ NĐ 61/2018/NĐ-CP, NĐ 107/2021/NĐ-CP (cả hai chưa nạp trong sổ nên không khai cạnh quan_he); khoản 2 Điều 1 nêu rõ KHÔNG điều chỉnh việc thực hiện TTHC theo Cơ chế một cửa quốc gia quy định tại Luật Hải quan (nằm ở NĐ 85/2019/NĐ-CP), nhưng áp dụng cho tiếp nhận TTHC cấp bộ qua Bộ phận Một cửa/Cổng DVCQG (vd Điều 45 TT 32/2026/TT-BYT). Đã được sửa đổi bởi NĐ 367/2025/NĐ-CP và NĐ 309/2026/NĐ-CP; đang còn hiệu lực.'
+  pham_vi: 'Đã đối chiếu toàn văn 44 trang PDF Công báo số 765+766 ngày 21-06-2025 có lớp chữ (SHA-256 e7279f4aff9af226967a74203fd34b599b4345ad1420935203b3e2b2f418698d) và vanban.chinhphu.vn (docid=213871): Phó Thủ tướng Nguyễn Hòa Bình ký ngày 09-06-2025; gồm 7 Chương 41 Điều; khoản 1 Điều 40 hiệu lực từ 01-07-2025 và bãi bỏ NĐ 61/2018/NĐ-CP, NĐ 107/2021/NĐ-CP (cả hai chưa nạp trong sổ nên không khai cạnh quan_he); khoản 2 Điều 1 nêu rõ KHÔNG điều chỉnh việc thực hiện TTHC theo Cơ chế một cửa quốc gia quy định tại Luật Hải quan (trước đây là NĐ 85/2019/NĐ-CP, nay là NĐ 336/2026/NĐ-CP từ 15-10-2026), nhưng áp dụng cho tiếp nhận TTHC cấp bộ qua Bộ phận Một cửa/Cổng DVCQG (vd Điều 11, 22, 45–47 TT 32/2026/TT-BYT). Đã được sửa đổi bởi NĐ 367/2025/NĐ-CP và NĐ 309/2026/NĐ-CP; đang còn hiệu lực.'
   hieu_luc_da_doi_chieu: true
   ngay: '2026-12-22'
   boi: antigravity@ozvietnam
@@ -186,5 +186,5 @@ xac_minh:
       noi_dung: Điều 41. Trách nhiệm thi hành 1. Văn phòng Chính phủ hướng dẫn, theo dõi, đôn đốc, kiểm tra việc thực hiện Nghị định này; định kỳ hàng năm hoặc đột xuất báo cáo Chính phủ, Thủ tướng Chính phủ. 2. Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.
       trang_pdf: 43
       sha256_pdf: e7279f4aff9af226967a74203fd34b599b4345ad1420935203b3e2b2f418698d
-ghi_chu: 'Cơ chế một cửa, một cửa liên thông cấp bộ/tỉnh/xã và Cổng DVCQG (được viện dẫn trong TT KTCN 32/2026/TT-BYT). Lưu ý khoản 2 Điều 1 loại trừ Cơ chế Một cửa quốc gia Luật Hải quan (NĐ 85/2019/NĐ-CP). Giải quyết thẻ [miss] #1278.'
+ghi_chu: 'Cơ chế một cửa, một cửa liên thông cấp bộ/tỉnh/xã và Cổng DVCQG (được viện dẫn trong TT KTCN 32/2026/TT-BYT). Lưu ý khoản 2 Điều 1 loại trừ Cơ chế Một cửa quốc gia Luật Hải quan (trước đây NĐ 85/2019/NĐ-CP, nay NĐ 336/2026/NĐ-CP từ 15/10/2026). Giải quyết thẻ [miss] #1278.'
 toan_van: raw/download/congbaocdn.chinhphu.vn/118-2025-nd-cp.pdf
