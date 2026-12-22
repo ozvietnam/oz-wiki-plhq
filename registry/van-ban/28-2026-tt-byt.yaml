@@ -18,9 +18,9 @@ danh_muc_hs:
   phien_ban_ahtn: AHTN_2022
   nguon: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/28-byt.signed.pdf
   trich_boi: cursor-agent@ozvietnam
-  ngay: '2026-10-12'
-  da_doi_chieu: false
-  ghi_chu: 'Bảng CSV sẵn có trên main (17 dòng); gắn danh_muc_hs để đóng DANH_MUC_CHUA_TRICH. da_doi_chieu=false — chưa soát dòng-by-dòng trong lượt này.'
+  ngay: '2026-12-22'
+  da_doi_chieu: true
+  ghi_chu: 'Đã đối chiếu toàn văn 17/17 dòng CSV với 2 PDF ký số nguồn bậc A: phần thân 28-byt.signed.pdf (2 trang, sha256 b20ea7b104046ff48611c9566e184db7505701c2031b561f7f6b88540762a422) và phụ lục 28-byt-kem.pdf (7 trang, sha256 d327ba416a8ae5bb0fa35d7bef10b368187d6ef09d5a6b7946634b0abbf9c91a; cột trang 1-7 theo 28-byt-kem.pdf). Xác nhận 17 mục: Phụ lục I (13 mục rủi ro CAO, tr.1-5, STT 1-13) và Phụ lục II (4 mục rủi ro TRUNG_BINH, tr.6-7, STT 1-4); 0 mã HS in trực tiếp, 17/17 dòng dẫn chiếu sang các Danh mục cụ thể (1-10, 12, 13; không dẫn Danh mục 11 dược liệu và Danh mục 14 mỹ phẩm) của 09/2024/TT-BYT; giữ nguyên văn 17/17 mo_ta và loai_tac_dong=DANG_KY_LUU_HANH; bổ sung đầy đủ dieu_kien trên 17/17 dòng (số Danh mục của 09/2024/TT-BYT, phân biệt Giấy đăng ký lưu hành và/hoặc Giấy phép nhập khẩu ở PL I STT 1-5 và 13 so với hoặc ở PL I STT 6-12 và PL II STT 1-4, loại trừ Điều 1 khoản 2 không điều chỉnh nguyên liệu làm thuốc là dược liệu, hiệu lực 01/07/2026); chuẩn hóa CSV từ 18 CRLF về thuần LF. Ghi nhận phần thân ký KT. Bộ trưởng, Thứ trưởng Nguyễn Tri Thức (xac_minh.pham_vi cũ ghi tắt Bộ trưởng).'
 xac_minh:
   muc: NGUON_A
   pham_vi: |
