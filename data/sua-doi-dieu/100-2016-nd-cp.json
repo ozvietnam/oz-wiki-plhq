@@ -6,8 +6,8 @@
     {
       "van_ban_dich": "209/2013/NĐ-CP",
       "slug_dich": "209-2013-nd-cp",
-      "dieu_dich": 3,
-      "id_dieu_dich": "vb:209-2013-nd-cp:d:3",
+      "dieu_dich": 1,
+      "id_dieu_dich": "vb:209-2013-nd-cp:d:1",
       "khoan_dich": null,
       "phu_luc_dich": null,
       "loai": "SUA_DOI",
@@ -18,26 +18,7 @@
       "tu_ngay": "2016-07-01",
       "trang_pdf": 1,
       "can_cu": "Điều 1 khoản 1 100/2016/NĐ-CP",
-      "trich_yeu": "1. Đoạn đầu Điều 3 và khoản 1 Điều 3 được sửa đổi, bổ sung như sau:",
-      "trich_dan_thay_the": null,
-      "vi_tri_trich_dan": null
-    },
-    {
-      "van_ban_dich": "209/2013/NĐ-CP",
-      "slug_dich": "209-2013-nd-cp",
-      "dieu_dich": 3,
-      "id_dieu_dich": "vb:209-2013-nd-cp:d:3",
-      "khoan_dich": "1",
-      "phu_luc_dich": null,
-      "loai": "SUA_DOI",
-      "dieu_nguon": 1,
-      "khoan_nguon": 1,
-      "id_dieu_nguon": "vb:100-2016-nd-cp:d:1:k:1",
-      "van_dieu_nguon": "fc9af580a6bccaf2bb86615ee3577ae95ac06db319a9f75a3580ede2085d7ce9",
-      "tu_ngay": "2016-07-01",
-      "trang_pdf": 1,
-      "can_cu": "Điều 1 khoản 1 100/2016/NĐ-CP",
-      "trich_yeu": "1. Đoạn đầu Điều 3 và khoản 1 Điều 3 được sửa đổi, bổ sung như sau:",
+      "trich_yeu": "Điều 1. Sửa đổi, bổ sung Nghị định số 209/2013/NĐ-CP ngày 18 tháng 12 năm 2013 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật thuế giá trị gia tăng đã đ",
       "trich_dan_thay_the": null,
       "vi_tri_trich_dan": null
     },
@@ -213,6 +194,25 @@
         58,
         1031
       ]
+    },
+    {
+      "van_ban_dich": "83/2013/NĐ-CP",
+      "slug_dich": "83-2013-nd-cp",
+      "dieu_dich": 38,
+      "id_dieu_dich": "vb:83-2013-nd-cp:d:38",
+      "khoan_dich": null,
+      "phu_luc_dich": null,
+      "loai": "BAI_BO",
+      "dieu_nguon": 3,
+      "khoan_nguon": 2,
+      "id_dieu_nguon": "vb:100-2016-nd-cp:d:3:k:2",
+      "van_dieu_nguon": "bf6a623f4612a20b4937058647d46c57d04ffa38f083fdaeeb5a1fa14e3c35e5",
+      "tu_ngay": "2016-07-01",
+      "trang_pdf": 9,
+      "can_cu": "Điều 3 khoản 2 100/2016/NĐ-CP",
+      "trich_yeu": "2. Bãi bỏ Điều 38 Nghị định số 83/2013/NĐ-CP.",
+      "trich_dan_thay_the": null,
+      "vi_tri_trich_dan": null
     }
   ]
 }
