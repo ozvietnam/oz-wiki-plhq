@@ -29,7 +29,7 @@ raw_paths:
 # 90/VBHN-VPQH — Văn bản hợp nhất Luật Xử lý vi phạm hành chính
 
 > [!IMPORTANT]
-> **Tính chất văn bản hợp nhất:** `90/VBHN-VPQH` do Chủ nhiệm Văn phòng Quốc hội Lê Quang Mạnh ký xác thực ngày **30/03/2026** (94 trang PDF, 223 điều trích xuất) hợp nhất Luật gốc `15/2012/QH13` và **09 luật sửa đổi, bổ sung** giai đoạn `2014–2025` (bao gồm cả Luật `88/2025/QH15` có hiệu lực `01/07/2025` và `116/2025/QH15`, `120/2025/QH15` có hiệu lực `01/07/2026`). Văn bản dùng cho **tra cứu tổng hợp**; hiệu lực pháp lý gốc vẫn căn cứ theo từng đạo luật được hợp nhất.
+> **Tính chất văn bản hợp nhất:** `90/VBHN-VPQH` do Chủ nhiệm Văn phòng Quốc hội Lê Quang Mạnh ký xác thực ngày **30/03/2026** (94 trang PDF, 223 điều trích xuất) hợp nhất Luật gốc `15/2012/QH13` và **09 luật sửa đổi, bổ sung** giai đoạn `2014–2025` (bao gồm cả Luật `88-2025-qh15` có hiệu lực `01/07/2025` và `116/2025/QH15`, `120-2025-qh15` có hiệu lực `01/07/2026`). Văn bản dùng cho **tra cứu tổng hợp**; hiệu lực pháp lý gốc vẫn căn cứ theo từng đạo luật được hợp nhất.
 
 ---
 
