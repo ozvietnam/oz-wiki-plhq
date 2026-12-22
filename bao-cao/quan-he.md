@@ -203,12 +203,15 @@ flowchart LR
   n_158_2013_N__CP["158/2013/NĐ-CP<br/>hết hiệu lực"]
   n_285_2025_N__CP["285/2025/NĐ-CP<br/>còn hiệu lực"]
   n_41_2005_Q__BGTVT["41/2005/QĐ-BGTVT<br/>hết hiệu lực"]
+  n_309_2026_N__CP["309/2026/NĐ-CP<br/>còn hiệu lực"]
+  n_118_2025_N__CP["118/2025/NĐ-CP<br/>còn hiệu lực"]
   n_31_2026_Q__TTg["31/2026/QĐ-TTg<br/>còn hiệu lực"]
   n_336_2026_N__CP["336/2026/NĐ-CP<br/>còn hiệu lực"]
   n_85_2019_N__CP["85/2019/NĐ-CP<br/>hết hiệu lực"]
   n_35_2018_QH14["35/2018/QH14<br/>còn hiệu lực"]
   n_35_2024_QH15["35/2024/QH15<br/>còn hiệu lực"]
   n_23_2008_QH12["23/2008/QH12<br/>hết hiệu lực"]
+  n_367_2025_N__CP["367/2025/NĐ-CP<br/>còn hiệu lực"]
   n_39_2026_TT_BTC["39/2026/TT-BTC<br/>còn hiệu lực"]
   n_248_2016_TT_BTC["248/2016/TT-BTC<br/>hết hiệu lực"]
   n_42_2005_QH11["42/2005/QH11<br/>hết hiệu lực"]
@@ -333,6 +336,7 @@ flowchart LR
   n_29_2025_TT_BTC -->|sửa đổi từ 2025-07-09| n_191_2015_TT_BTC
   n_29_2025_TT_BTC -->|sửa đổi sửa đổi, bổ sung Điều 4 và thay thế Mẫu số HQ 06-BKCTHH tại Phụ lục I Danh mục 2 cùng một số nội dung hướng dẫn quy định tại Thông tư 56/2019/TT-BTC từ 2025-07-09| n_56_2019_TT_BTC
   n_30_2016_TT_BGTVT -->|thay thế| n_41_2005_Q__BGTVT
+  n_309_2026_N__CP -->|sửa đổi từ 2026-08-05| n_118_2025_N__CP
   n_31_2026_Q__TTg -->|thay thế từ 2026-08-14| n_23_2019_Q__TTg
   n_336_2026_N__CP -->|thay thế từ 2026-10-15| n_85_2019_N__CP
   n_34_2025_N__CP -->|sửa đổi 45 khoản Điều 1 sửa đổi, bổ sung các Điều 1, 3, 6, 8, 10, 12–14, 16, 20, 22–24, 39–41, 44–45, 48–54, 62, 64, 67–69, 73, 75–76, 84–85, 99–100, 107, 110, 113–114; bổ sung Chương IVa (Điều 105a–105m) và thay thế, bổ sung các biểu mẫu Phụ lục I–IV (riêng 9 mẫu 42, 43, 46–51, 57 hiệu lực từ 10-04-2027) từ 2025-04-10| n_58_2017_N__CP
@@ -342,6 +346,7 @@ flowchart LR
   n_35_2018_QH14 -->|sửa đổi từ 2019-01-01| n_54_2014_QH13
   n_35_2024_QH15 -->|thay thế toàn bộ (cùng Luật 36/2024/QH15) từ 2025-01-01| n_23_2008_QH12
   n_36_2009_QH12 -->|sửa đổi từ 2010-01-01| n_50_2005_QH11
+  n_367_2025_N__CP -->|sửa đổi từ 2025-12-31| n_118_2025_N__CP
   n_39_2018_TT_BTC -->|sửa đổi từ 2018-06-05| n_38_2015_TT_BTC
   n_39_2026_TT_BTC -->|thay thế từ 2026-04-01| n_248_2016_TT_BTC
   n_42_2005_QH11 -->|sửa đổi từ 2006-01-01| n_29_2001_QH10
@@ -1162,6 +1167,8 @@ flowchart LR
   n_11_2021_TT_BNNPTNT["11/2021/TT-BNNPTNT<br/>hết hiệu lực"]
   n_16_2021_TT_BNNPTNT["16/2021/TT-BNNPTNT<br/>hết hiệu lực"]
   n_01_2022_TT_BNNPTNT["01/2022/TT-BNNPTNT<br/>hết hiệu lực một phần"]
+  n_01_2025_N__CP["01/2025/NĐ-CP<br/>hết hiệu lực"]
+  n_107_2018_N__CP["107/2018/NĐ-CP<br/>hết hiệu lực"]
   n_02_2026_Q__TTg["02/2026/QĐ-TTg<br/>còn hiệu lực"]
   n_18_2019_Q__TTg["18/2019/QĐ-TTg<br/>còn hiệu lực"]
   n_18_2016_Q__TTg["18/2016/QĐ-TTg<br/>hết hiệu lực"]
@@ -1237,6 +1244,7 @@ flowchart LR
   n_02_2018_TT_BCT["02/2018/TT-BCT<br/>còn hiệu lực"]
   n_342_2026_N__CP["342/2026/NĐ-CP<br/>còn hiệu lực"]
   n_09_2018_N__CP["09/2018/NĐ-CP<br/>hết hiệu lực"]
+  n_365_2026_N__CP["365/2026/NĐ-CP<br/>còn hiệu lực"]
   n_36_2016_TT_BCT["36/2016/TT-BCT<br/>còn hiệu lực"]
   n_36_2015_TT_BCT["36/2015/TT-BCT<br/>hết hiệu lực"]
   n_21_2017_TT_BCT["21/2017/TT-BCT<br/>còn hiệu lực"]
@@ -1262,6 +1270,7 @@ flowchart LR
   n_01_2024_TT_BNNPTNT -->|thay thế từ 2024-03-20| n_11_2021_TT_BNNPTNT
   n_01_2024_TT_BNNPTNT -->|sửa đổi mục 3.1, mục 4, mục 8, mục 9 Phụ lục từ 2024-03-20| n_16_2021_TT_BNNPTNT
   n_01_2024_TT_BNNPTNT -->|sửa đổi bãi bỏ Điều 9 và Phụ lục XXIII từ 2024-03-20| n_01_2022_TT_BNNPTNT
+  n_01_2025_N__CP -->|sửa đổi từ 2025-03-01| n_107_2018_N__CP
   n_02_2026_Q__TTg -->|sửa đổi Sửa đổi, bổ sung điểm b khoản 2, điểm c khoản 3 Điều 9 và thay thế Mẫu văn bản đề nghị cho phép nhập khẩu máy móc, thiết bị đã qua sử dụng tại Phụ lục II bằng Mẫu số 01 từ 2026-01-08| n_18_2019_Q__TTg
   n_02_2026_Q__TTg -->|bãi bỏ từ 2026-01-08| n_18_2016_Q__TTg
   n_03_VBHN_BCT -->|hợp nhất| n_98_2020_N__CP
@@ -1318,6 +1327,8 @@ flowchart LR
   n_34_2025_TT_BCT -->|sửa đổi từ 2025-07-21| n_02_2018_TT_BCT
   n_342_2026_N__CP -->|thay thế từ 2026-10-18| n_09_2018_N__CP
   n_342_2026_N__CP -->|bãi bỏ Điều 36 từ 2026-10-18| n_146_2025_N__CP
+  n_365_2026_N__CP -->|bãi bỏ toàn bộ từ 2026-10-01| n_107_2018_N__CP
+  n_365_2026_N__CP -->|bãi bỏ toàn bộ từ 2026-10-01| n_01_2025_N__CP
   n_42_2019_TT_BCT -->|sửa đổi sửa đổi, bổ sung một số điều về chế độ báo cáo định kỳ dán nhãn năng lượng (Điều 4) từ 2020-02-05| n_36_2016_TT_BCT
   n_42_2019_TT_BCT -->|sửa đổi sửa đổi, bổ sung chế độ báo cáo định kỳ tại Thông tư 36/2015/TT-BCT (Điều 10) từ 2020-02-05| n_36_2015_TT_BCT
   n_42_2019_TT_BCT -->|sửa đổi sửa đổi, bổ sung chế độ báo cáo định kỳ tại Thông tư 21/2017/TT-BCT (Điều 11) từ 2020-02-05| n_21_2017_TT_BCT
@@ -1420,6 +1431,8 @@ flowchart LR
   n_13_2025_N__CP["13/2025/NĐ-CP<br/>còn hiệu lực"]
   n_1317_Q__BTC["1317/QĐ-BTC<br/>hết hiệu lực"]
   n_58_2012_TT_BTC["58/2012/TT-BTC<br/>hết hiệu lực"]
+  n_141_2026_N__CP["141/2026/NĐ-CP<br/>còn hiệu lực"]
+  n_320_2025_N__CP["320/2025/NĐ-CP<br/>còn hiệu lực"]
   n_146_2017_N__CP["146/2017/NĐ-CP<br/>hết hiệu lực một phần"]
   n_149_2025_QH15["149/2025/QH15<br/>còn hiệu lực"]
   n_48_2024_QH15["48/2024/QH15<br/>hết hiệu lực một phần"]
@@ -1454,7 +1467,6 @@ flowchart LR
   n_32_2025_TT_BTC["32/2025/TT-BTC<br/>hết hiệu lực"]
   n_78_2021_TT_BTC["78/2021/TT-BTC<br/>hết hiệu lực"]
   n_32_VBHN_BTC["32/VBHN-BTC<br/>còn hiệu lực"]
-  n_320_2025_N__CP["320/2025/NĐ-CP<br/>còn hiệu lực"]
   n_346_2025_N__CP["346/2025/NĐ-CP<br/>còn hiệu lực"]
   n_53_2020_N__CP["53/2020/NĐ-CP<br/>hết hiệu lực"]
   n_3830_Q__BKHCN["3830/QĐ-BKHCN<br/>còn hiệu lực"]
@@ -1466,6 +1478,7 @@ flowchart LR
   n_181_2025_N__CP["181/2025/NĐ-CP<br/>còn hiệu lực"]
   n_43_2026_NQ_CP["43/2026/NQ-CP<br/>còn hiệu lực"]
   n_19_2026_QH16["19/2026/QH16<br/>còn hiệu lực"]
+  n_441_2026_N__CP["441/2026/NĐ-CP<br/>còn hiệu lực"]
   n_13_2008_QH12["13/2008/QH12<br/>hết hiệu lực"]
   n_71_2014_QH13["71/2014/QH13<br/>còn hiệu lực"]
   n_66_2025_QH15["66/2025/QH15<br/>còn hiệu lực"]
@@ -1475,6 +1488,7 @@ flowchart LR
   n_67_2011_N__CP["67/2011/NĐ-CP<br/>hết hiệu lực một phần"]
   n_69_2025_TT_BTC["69/2025/TT-BTC<br/>còn hiệu lực"]
   n_73_2025_N__CP["73/2025/NĐ-CP<br/>còn hiệu lực"]
+  n_74_2026_VBHN_N__BTC["74/2026/VBHN-NĐ-BTC<br/>còn hiệu lực"]
   n_84_2026_TT_BTC["84/2026/TT-BTC<br/>còn hiệu lực"]
   n_72_2014_TT_BTC["72/2014/TT-BTC<br/>hết hiệu lực"]
   n_92_2019_TT_BTC["92/2019/TT-BTC<br/>hết hiệu lực"]
@@ -1527,6 +1541,7 @@ flowchart LR
   n_126_2022_N__CP -->|thay thế toàn bộ từ 2022-12-30| n_156_2017_N__CP
   n_13_2025_N__CP -->|sửa đổi từ 2025-01-21| n_115_2022_N__CP
   n_1317_Q__BTC -->|sửa đổi đính chính một số nội dung kỹ thuật tại Thông tư 58/2012/TT-BTC từ 2012-06-01| n_58_2012_TT_BTC
+  n_141_2026_N__CP -->|sửa đổi Bổ sung khoản 15 Điều 4 về miễn thuế TNDN cho doanh nghiệp có tổng doanh thu năm từ 01 tỷ đồng trở xuống từ 2026-01-01| n_320_2025_N__CP
   n_144_2024_N__CP -->|sửa đổi từ 2024-12-16| n_26_2023_N__CP
   n_146_2017_N__CP -->|sửa đổi sửa đổi, bổ sung khoản 11 Điều 3 và khoản 3 Điều 10 (đã được sửa đổi, bổ sung tại Nghị định 100/2016/NĐ-CP) từ 2018-02-01| n_209_2013_N__CP
   n_146_2017_N__CP -->|sửa đổi sửa đổi, bổ sung điểm o khoản 2 Điều 9 (đã được sửa đổi, bổ sung tại khoản 7 Điều 1 Nghị định 12/2015/NĐ-CP) từ 2018-02-01| n_218_2013_N__CP
@@ -1570,6 +1585,7 @@ flowchart LR
   n_41_2022_TT_BCT -->|sửa đổi Phụ lục II tại điểm b khoản 1 Điều 4 (sửa đổi cụm từ tại cột thứ 3 của Nhóm HS 5309 đến 5311) từ 2023-02-20| n_11_2020_TT_BCT
   n_421_2026_N__CP -->|sửa đổi thay thế Phụ lục II (Danh mục sản phẩm xuất khẩu là tài nguyên, khoáng sản khai thác đã chế biến thành sản phẩm khác) đã sửa đổi, bổ sung bởi Nghị định 359/2025/NĐ-CP và Nghị định 144/2026/NĐ-CP; quy định chuyển tiếp tại Điều 3 đối với các nhóm hàng 76.01–76.06, 74.03–74.07, 74.11, 79.01–79.05, 80.01–80.03 thông quan trước ngày 26-11-2026 từ 2026-11-26| n_181_2025_N__CP
   n_43_2026_NQ_CP -->|sửa đổi Kéo dài thời hạn áp dụng Điều 1 (thuế bảo vệ môi trường) và Điều 2 (thuế giá trị gia tăng) đối với xăng, dầu và nhiên liệu bay đến hết ngày 31/12/2026 từ 2026-10-01| n_19_2026_QH16
+  n_441_2026_N__CP -->|sửa đổi Sửa đổi điểm b, bổ sung điểm d khoản 1 Điều 9 (thanh toán không dùng tiền mặt tại địa bàn khó khăn) và sửa đổi, bổ sung Điều 18, 19, 20, 23 (ưu đãi thuế TNDN công nghệ cao/chiến lược) từ 2026-12-14| n_320_2025_N__CP
   n_48_2024_QH15 -->|thay thế từ 2025-07-01| n_13_2008_QH12
   n_48_2024_QH15 -->|bãi bỏ Các quy định sửa đổi, bổ sung Luật Thuế giá trị gia tăng tại Điều 3 Luật 71/2014/QH13 từ 2025-07-01| n_71_2014_QH13
   n_56_2024_QH15 -->|sửa đổi từ 2025-01-01| n_38_2019_QH14
@@ -1583,6 +1599,9 @@ flowchart LR
   n_69_2025_TT_BTC -->|bãi bỏ Điều 1 từ 2025-07-01| n_26_2015_TT_BTC
   n_72_2026_N__CP -->|sửa đổi thuế suất NK ưu đãi một số mặt hàng xăng, dầu từ 2026-03-09| n_26_2023_N__CP
   n_73_2025_N__CP -->|sửa đổi Phụ lục II — sửa đổi mức thuế suất thuế nhập khẩu ưu đãi của một số mặt hàng tại Mục I và bổ sung mặt hàng Ethane (mã 9853.00.00, tương ứng 2711.19.00, thuế suất 0%) vào Chương 98 tại khoản 3 Mục II Phụ lục II từ 2025-03-31| n_26_2023_N__CP
+  n_74_2026_VBHN_N__BTC -->|hợp nhất| n_320_2025_N__CP
+  n_74_2026_VBHN_N__BTC -->|hợp nhất| n_141_2026_N__CP
+  n_74_2026_VBHN_N__BTC -->|hợp nhất| n_441_2026_N__CP
   n_84_2026_TT_BTC -->|thay thế từ 2026-07-01| n_72_2014_TT_BTC
   n_84_2026_TT_BTC -->|thay thế từ 2026-07-01| n_92_2019_TT_BTC
   n_86_2026_TT_BTC -->|bãi bỏ toàn bộ từ 2026-07-01| n_06_2021_TT_BTC
