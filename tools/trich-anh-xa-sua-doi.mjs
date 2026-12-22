@@ -96,7 +96,7 @@ function rutDanhSachSoHieuTrongDoan(asciiNorm, selfK = '') {
   return out;
 }
 
-function timMucTieuTrongVanBan(asciiNorm, targets, docNguon = null) {
+function timMucTieuTrongVanBan(asciiNorm, targets, docNguon = null, { dieuNguon = null, khoanNguon = null } = {}) {
   if (!targets || targets.length === 0) return null;
   const selfK = khoa(docNguon?.so_hieu || '');
 
@@ -108,15 +108,28 @@ function timMucTieuTrongVanBan(asciiNorm, targets, docNguon = null) {
     return null;
   }
 
-  // 2) Khớp tên Luật / Bộ luật / Pháp lệnh / Nghị định / Thông tư trong tiêu đề
-  for (const t of targets) {
+  // 2) Khớp tên Luật / Bộ luật / Pháp lệnh / Nghị định / Thông tư trong tiêu đề:
+  // ưu tiên tên dài hơn trước, khóa biên phải chống nuốt nhầm tiền tố tên Luật khác, và tôn trọng can_cu (nếu có khai báo).
+  const candidateTargets = (dieuNguon != null)
+    ? targets.filter((t) => targetChoPhepNguon(t, dieuNguon, khoanNguon))
+    : targets;
+  const sortedTargets = [...candidateTargets].sort(
+    (a, b) => chuanLead(b.ten || '').length - chuanLead(a.ten || '').length,
+  );
+  for (const t of sortedTargets) {
     const tenNorm = chuanLead(t.ten).toLowerCase();
     const docTitleMatch = tenNorm.match(/^((?:luat|bo luat|nghi dinh|thong tu|phap lenh)\s+[a-z0-9 ,-]+?)(?:\s+so\b|\s+nam\b|\s+quy dinh\b|\s+huong dan\b|$)/);
     if (docTitleMatch && docTitleMatch[1].trim().length >= 8) {
       const titleKey = docTitleMatch[1].trim();
-      const esc = titleKey.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-      if (new RegExp(`\\b${esc}\\b(?![a-z0-9 ,-]{0,3}\\b(?:sua doi|bo sung))`, 'i').test(asciiNorm) || asciiNorm.includes(titleKey)) {
-        return t;
+      if (!/^(?:luat|bo\s+luat|nghi\s+dinh|thong\s+tu(?:\s+lien\s+tich)?|quyet\s+dinh|phap\s+lenh|nghi\s+quyet)$/.test(titleKey)) {
+        const esc = titleKey.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        const reTitle = new RegExp(
+          `\\b${esc}\\b(?=(?:$|[.,;:()\\[\\]]|\\s+(?:so\\b|nam\\b|ngay\\b|da\\s+duoc\\b|duoc\\s+(?:sua|bo|ban)\\b|nhu\\s+sau\\b|het\\s+hieu\\b|co\\s+hieu\\b|ban\\s+hanh\\b|hien\\s+hanh\\b|hien\\s+nay\\b|tai\\s+(?:dieu|khoan|diem|phu\\s+luc)\\b|va\\s+(?:luat|bo\\s+luat|phap\\s+lenh|nghi\\s+quyet|nghi\\s+dinh|thong\\s+tu|quyet\\s+dinh)\\b|\\d+[a-z]?\\.\\s)))`,
+          'i',
+        );
+        if (reTitle.test(asciiNorm)) {
+          return t;
+        }
       }
     }
     if (tenNorm.length >= 20 && asciiNorm.includes(tenNorm.slice(0, 32))) {
@@ -156,10 +169,10 @@ function coVanBanKhacKhongThuocTargets(asciiNorm, docNguon, targets) {
   return false;
 }
 
-function coTieuDeThuocVanBanKhac(asciiNorm, targets, allowExclusion, docNguon = null) {
+function coTieuDeThuocVanBanKhac(asciiNorm, targets, allowExclusion, docNguon = null, srcCtx = {}) {
   if (coVanBanKhacKhongThuocTargets(asciiNorm, docNguon, targets)) return true;
   if (!allowExclusion) return false;
-  if (timMucTieuTrongVanBan(asciiNorm, targets, docNguon) !== null) return false;
+  if (timMucTieuTrongVanBan(asciiNorm, targets, docNguon, srcCtx) !== null) return false;
   if (/mot\s+so\s+dieu\s+cua\s+(?:luat|bo\s+luat|phap\s+lenh|nghi\s+dinh|thong\s+tu)\b/.test(asciiNorm)) {
     return true;
   }
@@ -202,11 +215,11 @@ function nhanDienLoaiTacDong(asciiSeg, fullAscii = '') {
   return null;
 }
 
-function tachDieuVaKhoan(asciiSeg, selfDieu, hasKhoan) {
+function tachDieuVaKhoan(asciiSeg, selfDieu, _hasKhoan) {
   let body = asciiSeg.replace(/\b(?:thong\s+tu|nghi\s+dinh|quyet\s+dinh|luat|phap\s+lenh|nghi\s+quyet)\s+nay\b.*$/i, (m) => (
     /\b\d{1,4}\/\d{4}\//.test(m) ? m : ''
   ));
-  if (!hasKhoan && selfDieu != null) {
+  if (selfDieu != null) {
     body = body.replace(new RegExp(`^\\s*dieu\\s+${selfDieu}[a-z]?\\.\\s+`, 'i'), ' ');
   }
 
@@ -221,14 +234,19 @@ function tachDieuVaKhoan(asciiSeg, selfDieu, hasKhoan) {
     const beforeSlice = body.slice(prevEnd, dm.index);
     prevEnd = dm.index + dm[0].length;
 
+    // Khi "bổ sung khoản X vào sau/trước khoản Y Điều Z", khoản đích tồn tại trong văn bản bị sửa là khoản Y.
+    const beforeNormalized = beforeSlice.replace(
+      /\bbo\s+sung\s+(?:cac\s+)?khoan\s+\d+[a-z]?(?:\s*(?:,|va)\s*(?:khoan\s+)?\d+[a-z]?)*\s+vao\s+(?:sau|truoc)\s+(khoan\s+\d+[a-z]?)\b/gi,
+      '$1',
+    );
     const khoanNums = [];
-    const khoanBlock = beforeSlice.match(/(?:cac\s+)?khoan\s+[0-9a-z,\sva]+$/i);
+    const khoanBlock = beforeNormalized.match(/(?:cac\s+)?khoan\s+\d+[a-z]?(?:\s*(?:,|va)\s*(?:khoan\s+)?\d+[a-z]?)*\s*$/i);
     if (khoanBlock && /\bkhoan\s+\d/.test(khoanBlock[0])) {
       for (const km of khoanBlock[0].matchAll(/\b(\d+[a-z]?)\b/g)) {
         if (!khoanNums.includes(km[1])) khoanNums.push(km[1]);
       }
     } else {
-      for (const km of beforeSlice.matchAll(/\bkhoan\s+(\d+[a-z]?)\b/g)) {
+      for (const km of beforeNormalized.matchAll(/\bkhoan\s+(\d+[a-z]?)\b/g)) {
         if (!khoanNums.includes(km[1])) khoanNums.push(km[1]);
       }
     }
@@ -302,30 +320,52 @@ export function tachPhuLucDich(rawSeg) {
 function phanTichCanCuNguon(canCu) {
   const allowed = new Map();
   if (!canCu) return allowed;
-  const cc = suaOcrPhoBien(chuanLead(canCu).toLowerCase()).replace(/\([^)]*\)/g, ' ');
-  const dieuMatches = [...cc.matchAll(/\bdieu\s+(\d+)\b/g)];
+  const cc = suaOcrPhoBien(chuanLead(canCu).toLowerCase())
+    .replace(/\([^)]*\)/g, ' ')
+    .replace(/[–—]/g, '-');
+  const dieuMatches = [...cc.matchAll(/\bdieu\s+(\d+)(?:\s*-\s*(\d+))?\b/g)];
   if (dieuMatches.length === 0) return allowed;
+
+  const bungSoKhoan = (s) => {
+    const res = [];
+    for (const seg of s.matchAll(/\bkhoan\s+([0-9,\s-]+)/g)) {
+      for (const tok of seg[1].split(/[,]/)) {
+        const rm = tok.trim().match(/^(\d+)\s*-\s*(\d+)$/);
+        if (rm) {
+          const a = Number(rm[1]);
+          const b = Number(rm[2]);
+          if (b >= a && b - a <= 50) {
+            for (let x = a; x <= b; x += 1) res.push(x);
+          }
+        } else if (/^\d+$/.test(tok.trim())) {
+          res.push(Number(tok.trim()));
+        }
+      }
+    }
+    return res;
+  };
 
   let prevEnd = 0;
   for (const dm of dieuMatches) {
-    const dNum = Number(dm[1]);
+    const dStart = Number(dm[1]);
+    const dEnd = dm[2] && Number(dm[2]) >= dStart && Number(dm[2]) - dStart <= 50 ? Number(dm[2]) : dStart;
     const before = cc.slice(prevEnd, dm.index);
     const after = cc.slice(dm.index + dm[0].length, dm.index + dm[0].length + 28);
     prevEnd = dm.index + dm[0].length;
 
-    const khoansBefore = [...before.matchAll(/\bkhoan\s+(\d+)\b/g)].map((m) => Number(m[1]));
-    const khoansAfter = khoansBefore.length === 0
-      ? [...after.matchAll(/^\s*khoan\s+(\d+)\b/g)].map((m) => Number(m[1]))
-      : [];
+    const khoansBefore = bungSoKhoan(before);
+    const khoansAfter = khoansBefore.length === 0 ? bungSoKhoan(after.match(/^\s*khoan\s+[0-9,\s-]+/)?.[0] || '') : [];
     const ks = [...khoansBefore, ...khoansAfter];
 
-    if (ks.length === 0) {
-      allowed.set(dNum, null);
-    } else if (allowed.has(dNum)) {
-      const cur = allowed.get(dNum);
-      if (cur !== null) ks.forEach((k) => cur.add(k));
-    } else {
-      allowed.set(dNum, new Set(ks));
+    for (let dNum = dStart; dNum <= dEnd; dNum += 1) {
+      if (ks.length === 0 || dEnd > dStart) {
+        allowed.set(dNum, null);
+      } else if (allowed.has(dNum)) {
+        const cur = allowed.get(dNum);
+        if (cur !== null) ks.forEach((k) => cur.add(k));
+      } else {
+        allowed.set(dNum, new Set(ks));
+      }
     }
   }
   return allowed;
@@ -356,7 +396,7 @@ function moRongTieuMuc(clauses, targets, docNguon = null) {
 
     const { rawLead } = layPhanMoDau(nfc);
     const parentLeadClean = boMenhDePhu(suaOcrPhoBien(chuanLead(xoaTrongNgoacKep(rawLead)).toLowerCase()));
-    const parentTarget = timMucTieuTrongVanBan(parentLeadClean, targets, docNguon);
+    const parentTarget = timMucTieuTrongVanBan(parentLeadClean, targets, docNguon, { dieuNguon: rec.dieu, khoanNguon: rec.khoan ?? null });
     const parentIsForeign = !parentTarget && coVanBanKhacKhongThuocTargets(parentLeadClean, docNguon, targets);
 
     if (!parentIsForeign) {
@@ -455,7 +495,7 @@ function moRongTieuMuc(clauses, targets, docNguon = null) {
       if (embDieuNum && !existingDieuNums.has(embDieuNum)) {
         const { rawLead: embRawLead } = layPhanMoDau(embTail);
         const embLeadClean = boMenhDePhu(suaOcrPhoBien(chuanLead(xoaTrongNgoacKep(embRawLead)).toLowerCase()));
-        const embTarget = timMucTieuTrongVanBan(embLeadClean, targets, docNguon);
+        const embTarget = timMucTieuTrongVanBan(embLeadClean, targets, docNguon, { dieuNguon: embDieuNum, khoanNguon: null });
         if (embTarget && !coVanBanKhacKhongThuocTargets(embLeadClean, docNguon, targets)) {
           const embCut2 = timViTriCatDieuGopOcr(embTail);
           const embSafe = embTail.slice(0, embCut2).trim();
@@ -589,10 +629,11 @@ export function trichTacDongVanBan(docNguon, clauses, rawTargets, yamlClauses = 
     const safeNfc = rawNfc.slice(0, timViTriCatDieuGopOcr(rawNfc)).trim();
     const { rawLead } = layPhanMoDau(safeNfc);
     const norm = boMenhDePhu(suaOcrPhoBien(chuanLead(xoaTrongNgoacKep(rawLead)).toLowerCase()));
-    const t = timMucTieuTrongVanBan(norm, targets, docNguon);
+    const srcCtx = { dieuNguon: rec.dieu, khoanNguon: rec.khoan ?? null };
+    const t = timMucTieuTrongVanBan(norm, targets, docNguon, srcCtx);
     if (t && !dieuContext.has(String(rec.dieu))) {
       dieuContext.set(String(rec.dieu), t);
-    } else if ((rec.khoan == null || rec.khoan === undefined) && coTieuDeThuocVanBanKhac(norm, targets, allowExclusion, docNguon)) {
+    } else if ((rec.khoan == null || rec.khoan === undefined) && coTieuDeThuocVanBanKhac(norm, targets, allowExclusion, docNguon, srcCtx)) {
       if (!dieuContext.has(String(rec.dieu))) {
         dieuContext.set(String(rec.dieu), '__SKIP_OTHER__');
       }
@@ -614,6 +655,7 @@ export function trichTacDongVanBan(docNguon, clauses, rawTargets, yamlClauses = 
     const strippedUnquoted = boMenhDePhu(unquotedLead);
     const stripped = boMenhDePhu(cleanStart);
     const effKhoanNguon = rec.khoan ?? subKhoan ?? null;
+    const srcCtx = { dieuNguon: rec.dieu, khoanNguon: effKhoanNguon };
 
     // Nếu tiểu mục nêu đích danh văn bản khác không nằm trong targets → loại bỏ tuyệt đối, không kế thừa mù inheritedTarget!
     if (coVanBanKhacKhongThuocTargets(strippedUnquoted, docNguon, targets)) {
@@ -621,9 +663,9 @@ export function trichTacDongVanBan(docNguon, clauses, rawTargets, yamlClauses = 
     }
 
     const parentCtx = dieuContext.get(String(rec.dieu));
-    let clauseTarget = timMucTieuTrongVanBan(strippedUnquoted, targets, docNguon);
+    let clauseTarget = timMucTieuTrongVanBan(strippedUnquoted, targets, docNguon, srcCtx);
     if (!clauseTarget) {
-      if (coTieuDeThuocVanBanKhac(strippedUnquoted, targets, allowExclusion, docNguon)) continue;
+      if (coTieuDeThuocVanBanKhac(strippedUnquoted, targets, allowExclusion, docNguon, srcCtx)) continue;
       if (inheritedTarget && targetChoPhepNguon(inheritedTarget, rec.dieu, effKhoanNguon)) {
         clauseTarget = inheritedTarget;
       }
