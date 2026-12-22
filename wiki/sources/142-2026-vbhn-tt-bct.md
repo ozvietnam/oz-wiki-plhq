@@ -3,7 +3,7 @@ id: 142-2026-vbhn-tt-bct
 title: 142/2026/VBHN-TT-BCT — Thông tư quy định về quản lý chất lượng sản phẩm, hàng hóa thuộc trách nhiệm quản lý nhà nước...
 type: source
 created: '2026-12-19'
-updated: '2026-12-19'
+updated: '2026-12-22'
 authors:
   - BCT
 year: 2026
@@ -26,17 +26,20 @@ raw_paths:
 
 ## Summary
 
-Thông tư này quy định về phạm vi điều chỉnh và đối tượng áp dụng trong quản lý chất lượng sản phẩm, hàng hóa thuộc trách nhiệm quản lý nhà nước của Bộ Công Thương. Đồng thời, văn bản xác định các nội dung quản lý nhà nước về chất lượng sản phẩm, hàng hóa bao gồm từ việc xây dựng danh mục, truy xuất nguồn gốc đến kiểm tra chất lượng và đánh giá sự phù hợp. Thông tư chính thức có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2026.
+Thông tư này quy định về phạm vi điều chỉnh và đối tượng áp dụng trong quản lý chất lượng sản phẩm, hàng hóa thuộc trách nhiệm quản lý nhà nước của Bộ Công Thương, bao gồm từ việc xây dựng danh mục, truy xuất nguồn gốc đến kiểm tra chất lượng và đánh giá sự phù hợp. Văn bản hợp nhất `142/2026/VBHN-TT-BCT` (xác thực ngày `12/12/2026`) hợp nhất Thông tư `34/2026/TT-BCT` (ban hành `30/06/2026`, có hiệu lực thi hành kể từ ngày **`01/07/2026`** theo Điều 18) và Quyết định đính chính `3324-qd-bct` (`11/12/2026`).
 
-- **Số hiệu & cơ quan ban hành:** `142/2026/VBHN-TT-BCT` (BCT) · **Ngày ban hành:** 12/12/2026
-- **Hiệu lực & tình trạng:** theo quy định thi hành của văn bản · trạng thái sổ: `CON_HIEU_LUC`
+- **Số hiệu & cơ quan ban hành:** `142/2026/VBHN-TT-BCT` (BCT) · **Ngày xác thực VBHN:** 12/12/2026 (hợp nhất `34/2026/TT-BCT` ngày `30/06/2026` và `3324-qd-bct` ngày `11/12/2026`)
+- **Hiệu lực & tình trạng:** `34/2026/TT-BCT` có hiệu lực từ `01/07/2026` (Điều 18) · trạng thái sổ: `CON_HIEU_LUC`
 - **Độ phủ điều khoản nguồn A:** `36` đơn vị điều/khoản trong `NGUON_A`; tổng hợp & soát chéo qua `gemini-3.5-flash-lite` ↔ `qwen3.5:9b` (`DAT`).
 
 ## Tình trạng hiệu lực
 
 | Mốc | Sự kiện |
 |---|---|
-| 12/12/2026 | Ban hành `142/2026/VBHN-TT-BCT` |
+| 30/06/2026 | Ban hành Thông tư gốc `34/2026/TT-BCT` |
+| 01/07/2026 | `34/2026/TT-BCT` có hiệu lực thi hành (Điều 18) |
+| 11/12/2026 | Quyết định `3324-qd-bct` đính chính `34/2026/TT-BCT` |
+| 12/12/2026 | Xác thực VBHN `142/2026/VBHN-TT-BCT` |
 | 19/12/2026 | Tình trạng kiểm chứng nguồn bậc A: `CON_HIEU_LUC` |
 
 ## Căn cứ nguyên văn đã xác thực (SHA-256)
@@ -50,21 +53,24 @@ Thông tư này quy định về phạm vi điều chỉnh và đối tượng �
 
 ## Cấu trúc điều khoản chính
 
-- Điều 1. Phạm vi điều chỉnh và Đối tượng áp dụng 1 *(trang PDF 2)*
-- Điều 2. Nội dung về quản lý chất lượng sản phẩm, hàng hóa Quản lý chất lượng sản phẩm, hàng hóa của Bộ Công Thương bao *(trang PDF 2)*
-- Điều 3. Trình tự, thủ tục xây dựng Danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao 1 *(trang PDF 3)*
-- Điều 4. Cơ chế phối hợp và chia sẻ dữ liệu 1 *(trang PDF 4)*
-- Điều 5. Truy xuất nguồn gốc 1 *(trang PDF 4)*
-- Điều 6. Ghi nhãn hàng hóa 1 *(trang PDF 4)*
-- Điều 7. Bảo đảm chất lượng sản phẩm, hàng hóa 1 *(trang PDF 4)*
-- Điều 8. Đánh giá an toàn đối với sản phẩm, hàng hóa mới hoặc lần đầu xuất hiện trên thị trường Việt Nam 1 *(trang PDF 5)*
-- Điều 9. Chỉ định tổ chức đánh giá sự phù hợp phục vụ quản lý nhà nước 1 *(trang PDF 6)*
-- Điều 10. Quy định về kiểm tra chất lượng sản phẩm, hàng hóa 1 *(trang PDF 8)*
-- Điều 11. Kiểm tra nhà nước về chất lượng sản phẩm, hàng hóa 1 *(trang PDF 10)*
-- Điều 12. Khảo sát chất lượng sản phẩm, hàng hóa lưu thông trên thị trường 1 *(trang PDF 11)*
-- Điều 13 Trách nhiệm của Cục Đổi mới sáng tạo, Chuyển đổi xanh và Khuyến công, Bộ Công Thương 1 *(trang PDF 12)*
-- Điều 14. Trách nhiệm của Cục Thương mại điện tử và Kinh tế số 1 *(trang PDF 12)*
-- Điều 15. Trách nhiệm của Cục Quản lý và Phát triển thị trường trong nước 1 *(trang PDF 13)*
+- Điều 1. Phạm vi điều chỉnh và Đối tượng áp dụng *(trang PDF 2)*
+- Điều 2. Nội dung về quản lý chất lượng sản phẩm, hàng hóa *(trang PDF 2)*
+- Điều 3. Trình tự, thủ tục xây dựng Danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao *(trang PDF 3)*
+- Điều 4. Cơ chế phối hợp và chia sẻ dữ liệu *(trang PDF 4)*
+- Điều 5. Truy xuất nguồn gốc *(trang PDF 4)*
+- Điều 6. Ghi nhãn hàng hóa *(trang PDF 4)*
+- Điều 7. Bảo đảm chất lượng sản phẩm, hàng hóa *(trang PDF 4)*
+- Điều 8. Đánh giá an toàn đối với sản phẩm, hàng hóa mới hoặc lần đầu xuất hiện trên thị trường Việt Nam *(trang PDF 5)*
+- Điều 9. Chỉ định tổ chức đánh giá sự phù hợp phục vụ quản lý nhà nước *(trang PDF 6)*
+- Điều 10. Quy định về kiểm tra chất lượng sản phẩm, hàng hóa *(trang PDF 8)*
+- Điều 11. Kiểm tra nhà nước về chất lượng sản phẩm, hàng hóa *(trang PDF 10)*
+- Điều 12. Khảo sát chất lượng sản phẩm, hàng hóa lưu thông trên thị trường *(trang PDF 11)*
+- Điều 13. Trách nhiệm của Cục Đổi mới sáng tạo, Chuyển đổi xanh và Khuyến công, Bộ Công Thương *(trang PDF 12)*
+- Điều 14. Trách nhiệm của Cục Thương mại điện tử và Kinh tế số *(trang PDF 12)*
+- Điều 15. Trách nhiệm của Cục Quản lý và Phát triển thị trường trong nước *(trang PDF 13)*
+- Điều 16. Trách nhiệm của các đơn vị khác thuộc Bộ *(trang PDF 14)*
+- Điều 17. Quy định chuyển tiếp *(trang PDF 14)*
+- Điều 18. Hiệu lực thi hành *(trang PDF 15)*
 
 ## Liên kết nội bộ
 

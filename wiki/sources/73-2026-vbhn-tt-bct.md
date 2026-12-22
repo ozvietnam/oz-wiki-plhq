@@ -3,7 +3,7 @@ id: 73-2026-vbhn-tt-bct
 title: "Văn bản hợp nhất 73/2026/VBHN-TT-BCT - Hợp nhất Thông tư 08/2023/TT-BCT sửa đổi Danh mục chi tiết mã HS"
 type: source
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-22
 authors:
   - "Bộ Công Thương"
 year: 2026
@@ -49,7 +49,7 @@ raw_paths:
 
 Toàn văn hợp nhất gồm **3 Điều** và hệ thống **Phụ lục I–V** (nhiều phụ lục đã được bãi bỏ/chuyển tiếp sang văn bản mới năm 2026):
 
-- **Điều 1**: Sửa đổi, bổ sung một số điều của Thông tư `12/2018/TT-BCT` (`khoản 2` và `khoản 3` đã được bãi bỏ theo [[sources/48-2026-tt-bct]] và `41-2026-TT-BCT`).
+- **Điều 1**: Sửa đổi, bổ sung một số điều của Thông tư `12/2018/TT-BCT` (`khoản 1` và `khoản 2` [ghi chú chân trang số 2 và 3 trên PDF gốc] đã được bãi bỏ theo [[sources/48-2026-tt-bct]] và `41-2026-TT-BCT`).
 - **Điều 2**: Sửa đổi, bổ sung một số điều của Thông tư `41/2019/TT-BCT` (thay thế Danh mục mã HS thóc, gạo xuất khẩu; danh mục nguyên liệu thuốc lá, giấy cuốn điếu và máy móc, thiết bị chuyên ngành thuốc lá).
 - **Điều 3**: Hiệu lực thi hành (kèm các điều khoản hiệu lực và chuyển tiếp trích từ `43-2023-TT-BCT`, `41-2026-TT-BCT` và [[sources/48-2026-tt-bct]]).
 

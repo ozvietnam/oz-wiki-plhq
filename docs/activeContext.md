@@ -1,10 +1,11 @@
 # Ngữ cảnh hoạt động hiện tại — `oz-wiki-plhq`
 
-- **Cập nhật:** `21/12/2026` · **Nhánh gốc:** `main` (`#1253`, `#1254` đã gộp) · **Sổ đăng ký:** `3.623` văn bản (`820` tệp điều khoản đầy đủ, `928` trang wiki = `842` `sources` + `69` `concepts` + `10` `summary` + `7` trang khung/chỉ mục, `12.396` mục `bit768`, `113` `.dream.json`, `200` `sua-doi-dieu`, `991` tệp `tb-noi-dung`, `0` `THIEU_VAN_BAN`).
+- **Cập nhật:** `22/12/2026` · **Nhánh gốc:** `main` (`#1259..#1262` đã gộp) · **Sổ đăng ký:** `3.627` văn bản (`838` tệp điều khoản đầy đủ, `929` trang wiki = `847` `sources` + `69` `concepts` + `10` `summary` + `3` trang khung/chỉ mục, `12.545` mục `bit768`, `113` `.dream.json`, `207` `sua-doi-dieu`, `0` `THIEU_VAN_BAN`).
 - **Tài liệu chuẩn song hành:** [LO-TRINH-HIEN-HANH.md](LO-TRINH-HIEN-HANH.md) · [roadmap.md](roadmap.md) (5 tầng nguồn lực) · [SO-DO-HE-THONG.md](SO-DO-HE-THONG.md).
 
 ## Kết quả mới nhất đã thu hoạch
 
+- **Thu hoạch `#289` (`soat-wiki-nguon-a`, `6/6` bẫy, `787` trang thật) & `#370..#373` (`nghia-vu-dn` p3 `1.595/1.609`, `thu-tuc-dn` `1.750/1.763`, `sua-doi-mo-rong` `1.143`/`1.151`, `0` lỗi `norm-graph` ở `#372/#373`):** đối chiếu chéo `289` + `16g-1221` + ảnh PDF nguồn A, bác bỏ các cảnh báo giả (`15-2021`, `115-2026`, `124-2020`, `28-2017`, `106-2026`, `143-2025`, `93-2025`, `21-2017`, `54-2014`, `62-2024`, `31-2026`, `49-2025`...) và vá chuẩn nguồn A trên `27` trang wiki (`26` `sources` + `hoa-chat-tien-chat-cas-xnk`: `01-2018`, `01-2024`, `02/03-2026` đồng bộ OCR/JSONL/dream, `09-2013`, `10-2020`, `15-2018`, `154-2018`, `22-2018`, `25-2016`, `33-2014`, `367-qd`, `89-2018`, `111-2021`, `126-2026-tt-bqp`, `320-2025`, `73/74/82/108/121/142-2026`, `23-2021`, `167-2025`/`85-2026` `k.5 Đ.29`, `126-2021`) + các YAML lệch ngày/ghi chú + PR `#1262` lọc dương tính giả `norm-graph` & mở rộng phiếu `16g`.
 - **Thu hoạch `#369` (`soat-nghia-vu-dn-p2`, `1.570/1.577 = 99,6%`, `6/6` bẫy, `0` PII, `0` nhiễu OCR, `0` cạnh sửa đổi sót):** `10` dòng lệch chỉ là con số `%`/ngày/`10` lần dịch vụ không phải tiền phạt VND nên `norm-graph` đã giữ sạch chính xác.
 - **Vá trạm Hải quan (`#1254`) & phục hồi `#1231`:** chặn script bên thứ 3 treo (`cdn.polyfill.io`), chuẩn hoá `3558./QĐ-BTC -> 3558/QĐ-BTC`, lọc nhiễu PII/dự toán cá biệt khỏi trạm Hải quan (`32 -> 13` mục sạch) không làm rớt VBQPPL, và kéo `#1231` `tram-hai-quan` về `OK (102/102, 0 cảnh báo)`.
 - **Hoàn thiện `wiki/sources/125-2026-vbhn-tt-bnnmt.md` (`QCVN 03-01:2022/BNNPTNT` keo dán gỗ HS `3506`):** khép `113/113` tệp `dream-de-xuat` phi `TB` đều đã có trang `wiki/sources/`.
@@ -15,5 +16,5 @@
 ## Việc đang mở & hướng nối tiếp
 
 1. **Rà soát & vá điểm mù còn lại:** theo dõi `16` văn bản sắp hết hiệu lực (`<= 60` ngày), nạp các văn bản Hải quan mới sạch (`3558/QĐ-BTC`, `25657/TB-CHQ`...) sau khi `#1241..#1244` (`hitachi-agy`) hạ cánh.
-2. **Việc nền GPU `.131`:** `#370..#376` (`nghia-vu-dn` p3, `thu-tuc-dn`, `sua-doi-mo-rong`, recall `bit768`) chờ cửa GPU mở giờ tiếp theo.
+2. **Việc nền GPU `.131`:** đã thu hoạch `#289`, `#370..#373`; đã nạp mới `#395..#397` (`soat-dieu-kien-xnk` 2 phần & `kiem-wiki-nguon-a` `concepts`), chuẩn bị nạp tiếp `sources` 2 phần sau PR thu hoạch wiki và vá nhánh `quan_he` từ `#372/#373`.
 3. **Đèn Đỏ chờ anh Thắng:** `#1164` (`C1` viết lại lịch sử git) và `#9` (thiết kế lại cây XNK `can-nguoi-nghe`).

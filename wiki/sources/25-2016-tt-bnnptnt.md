@@ -3,7 +3,7 @@ id: 25-2016-tt-bnnptnt
 title: TT 25/2016/TT-BNNPTNT — Quy định về kiểm dịch động vật, sản phẩm động vật trên cạn
 type: source
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-12-22
 authors:
   - Bộ Nông nghiệp và Phát triển nông thôn
 year: 2016
@@ -23,7 +23,7 @@ tags:
   - kiem-dich-dong-vat
   - thu-y
   - kiem-tra-chuyen-nganh
-  - het-hieu-luc-mot-phan
+  - het-hieu-luc
 ---
 
 # Thông tư 25/2016/TT-BNNPTNT — Quy định về kiểm dịch động vật, sản phẩm động vật trên cạn
@@ -32,7 +32,7 @@ tags:
 
 **Thông tư số 25/2016/TT-BNNPTNT** (ban hành ngày **30/06/2016**, có hiệu lực từ **15/08/2016**) là văn bản khung quy định chi tiết về **kiểm dịch động vật, sản phẩm động vật trên cạn** khi vận chuyển nội địa ra khỏi địa bàn cấp tỉnh, xuất khẩu, nhập khẩu, tạm nhập tái xuất, tạm xuất tái nhập, chuyển cửa khẩu, kho ngoại quan và quá cảnh lãnh thổ Việt Nam, cùng quy định về đánh dấu gia súc bằng thẻ tai/xăm tai.
 
-Văn bản gồm **4 Chương, 25 Điều** và **12 Phụ lục (Phụ lục I – Phụ lục XII)**. Hiện Thông tư ở trạng thái **`HET_HIEU_LUC_MOT_PHAN`** do đã được sửa đổi, bổ sung nhiều lần bởi các Thông tư số 35 (`TT-BNNPTNT` năm 2018), số 09 (`TT-BNNPTNT` năm 2022) và số 04 (`TT-BNNPTNT` năm 2024).
+Văn bản gồm **4 Chương, 25 Điều** và **12 Phụ lục (Phụ lục I – Phụ lục XII)**. Trước đó Thông tư từng được sửa đổi, bổ sung một phần bởi các Thông tư `35-2018-tt-bnnptnt`, `09-2022-tt-bnnptnt`, `04/2024/TT-BNNPTNT` và `28-2025-tt-bnnptnt`, và nay đã ở trạng thái **`HET_HIEU_LUC` toàn bộ từ ngày `01/01/2026`** do bị thay thế bởi [[sources/01-2026-tt-bnnmt|01/2026/TT-BNNMT]] (Điều 30 khoản 2 điểm a).
 
 ## Tình trạng hiệu lực
 
@@ -40,8 +40,9 @@ Văn bản gồm **4 Chương, 25 Điều** và **12 Phụ lục (Phụ lục I 
 |---|---|
 | 30/06/2016 | Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ký ban hành |
 | **15/08/2016** | **Có hiệu lực thi hành** (Điều 25.1); thay thế hàng loạt quyết định và thông tư cũ giai đoạn 2005–2011 về kiểm dịch và mẫu hồ sơ kiểm dịch động vật, sản phẩm động vật |
-| 2018 – 2024 | Bị sửa đổi, bổ sung một phần bởi các Thông tư `35-2018-tt-bnnptnt`, `09-2022-tt-bnnptnt` và `04-2024-tt-bnnptnt` (các thông tư sửa đổi này chưa có mục riêng trong sổ đăng ký) |
-| Tình trạng hiện hành | `HET_HIEU_LUC_MOT_PHAN` (`NGUON_A` từ `vanban.chinhphu.vn` `docid=185870`; cần tra cứu kèm các văn bản sửa đổi giai đoạn 2018–2024) |
+| 2018 – 2025 | Bị sửa đổi, bổ sung một phần bởi các Thông tư `35-2018-tt-bnnptnt`, `09-2022-tt-bnnptnt`, `04/2024/TT-BNNPTNT` và `28-2025-tt-bnnptnt` |
+| **01/01/2026** | **`HET_HIEU_LUC`** — bị thay thế toàn bộ bởi [[sources/01-2026-tt-bnnmt|01/2026/TT-BNNMT]] (Điều 30 khoản 2 điểm a) |
+| Tình trạng hiện hành | `HET_HIEU_LUC` (tra cứu kiểm dịch động vật trên cạn hiện hành thực hiện theo [[sources/01-2026-tt-bnnmt]]) |
 
 ## Cấu trúc văn bản (4 Chương, 25 Điều và 12 Phụ lục)
 
@@ -70,7 +71,8 @@ Văn bản gồm **4 Chương, 25 Điều** và **12 Phụ lục (Phụ lục I 
 
 - Luật Thú y `79/2015/QH13` — xem [[sources/79-2015-qh13]].
 - Văn bản bị thay thế: các Quyết định số 45, 47, 86 năm `2005`; số 15, 49, 70 năm `2006`; số 126 năm `2008` và các Thông tư số 11 năm `2009`, số 53 năm `2010`, số 57 năm `2011` của Bộ Nông nghiệp và Phát triển nông thôn.
-- Các thông tư sửa đổi, bổ sung (chưa mở mục trong sổ): `35-2018-tt-bnnptnt`, `09-2022-tt-bnnptnt`, `04-2024-tt-bnnptnt`.
+- Các thông tư sửa đổi, bổ sung trước khi hết hiệu lực: `35-2018-tt-bnnptnt`, `09-2022-tt-bnnptnt`, `04/2024/TT-BNNPTNT`, `28-2025-tt-bnnptnt`.
+- Văn bản thay thế hiện hành từ `01/01/2026`: [[sources/01-2026-tt-bnnmt|01/2026/TT-BNNMT]] (Điều 30 khoản 2 điểm a).
 
 ## Related concepts
 
@@ -80,11 +82,12 @@ Văn bản gồm **4 Chương, 25 Điều** và **12 Phụ lục (Phụ lục I 
 
 ## Related sources
 
+- [[sources/01-2026-tt-bnnmt]] — Thông tư thay thế toàn bộ từ `01/01/2026`
 - [[sources/79-2015-qh13]] — Luật Thú y 2015
 
 ## Open questions
 
-- Cần bổ sung các mục sổ đăng ký cho các thông tư sửa đổi (`35-2018-tt-bnnptnt`, `09-2022-tt-bnnptnt`, `04-2024-tt-bnnptnt`) hoặc văn bản hợp nhất hiện hành của Bộ Nông nghiệp và Môi trường (sau sáp nhập) để đối chiếu chính xác điều khoản nào của bản `2016` đã bị thay đổi.
+- Đã xác nhận `HET_HIEU_LUC` toàn bộ từ `01/01/2026` theo Điều 30 khoản 2 điểm a [[sources/01-2026-tt-bnnmt]]; trang này chỉ giữ giá trị tham chiếu lịch sử giai đoạn `2016–2025`.
 
 ## Notes
 

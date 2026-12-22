@@ -3,7 +3,7 @@ id: 82-2026-vbhn-tt-bct
 title: 82/2026/VBHN-TT-BCT — Ban hành Quy chuẩn kỹ thuật Quốc gia về thuốc nổ nhũ tương dùng cho lộ thiên
 type: source
 created: '2026-12-19'
-updated: '2026-12-19'
+updated: '2026-12-22'
 authors:
   - BCT
 year: 2026
@@ -25,17 +25,19 @@ raw_paths:
 
 ## Summary
 
-Văn bản ban hành Quy chuẩn kỹ thuật quốc gia QCVN 04:2020/BCT áp dụng đối với thuốc nổ nhũ tương dùng cho lộ thiên, có hiệu lực thi hành từ ngày 01 tháng 7 năm 2021. Quy chuẩn này quy định việc sử dụng dấu hợp quy phải tuân thủ theo quy định tại Thông tư số 14/2026/TT-BKHCN.
+Văn bản hợp nhất Quy chuẩn kỹ thuật quốc gia `QCVN 04:2020/BCT` (ban hành kèm Thông tư `34-2020-tt-bct`, có hiệu lực từ `01/07/2021`) với phần `Sửa đổi 01:2026` ban hành kèm Thông tư `45/2026/TT-BCT` (có hiệu lực từ **`01/11/2026`**, được đính chính tại `2312-qd-bct`) về thuốc nổ nhũ tương dùng cho lộ thiên. Quy chuẩn quy định việc sử dụng dấu hợp quy phải tuân thủ theo quy định tại Thông tư số `14/2026/TT-BKHCN`.
 
-- **Số hiệu & cơ quan ban hành:** `82/2026/VBHN-TT-BCT` (BCT) · **Ngày ban hành:** 14/09/2026
-- **Hiệu lực & tình trạng:** theo quy định thi hành của văn bản · trạng thái sổ: `CON_HIEU_LUC`
+- **Số hiệu & cơ quan ban hành:** `82/2026/VBHN-TT-BCT` (BCT) · **Ngày xác thực VBHN:** 14/09/2026
+- **Hiệu lực & tình trạng:** Thông tư gốc `34-2020-tt-bct` (`QCVN 04:2020/BCT`) hiệu lực từ `01/07/2021`; phần sửa đổi `45/2026/TT-BCT` hiệu lực từ **`01/11/2026`** · trạng thái sổ: `CON_HIEU_LUC`
 - **Độ phủ điều khoản nguồn A:** `12` đơn vị điều/khoản trong `NGUON_A`; tổng hợp & soát chéo qua `gemma4:31b` ↔ `qwen3.5:9b` (`DAT`).
 
 ## Tình trạng hiệu lực
 
 | Mốc | Sự kiện |
 |---|---|
-| 14/09/2026 | Ban hành `82/2026/VBHN-TT-BCT` |
+| 01/07/2021 | Thông tư gốc `34-2020-tt-bct` (`QCVN 04:2020/BCT`) có hiệu lực thi hành (Điều 2) |
+| 14/09/2026 | Xác thực `82/2026/VBHN-TT-BCT` (và đính chính `2312-qd-bct`) |
+| **01/11/2026** | Phần `Sửa đổi 01:2026` theo `45/2026/TT-BCT` có hiệu lực thi hành |
 | 19/12/2026 | Tình trạng kiểm chứng nguồn bậc A: `CON_HIEU_LUC` |
 
 ## Căn cứ nguyên văn đã xác thực (SHA-256)

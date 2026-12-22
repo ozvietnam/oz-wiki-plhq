@@ -3,7 +3,7 @@ id: 15-2018-tt-btttt
 title: "Sửa đổi, bổ sung một số nội dung của Thông tư số 30/2011/TT-BTTTT ngày 31 tháng 10 năm 2011 của Bộ trưởng Bộ Thông tin và Truyền thông quy định về chứng nhận hợp quy và công bố hợp quy đối với sản phẩm, hàng hóa chuyên ngành công nghệ thông tin và truyền thông"
 type: source
 created: 2026-10-12
-updated: 2026-10-12
+updated: 2026-12-22
 authors:
   - BTTTT
 year: 2018
@@ -11,56 +11,48 @@ source_type: legal
 importance: 3
 provenance: replayable
 confidence: medium
-tags: [btttt, kiem-tra-chuyen-nganh, khai-bao-hai-quan]
+tags: [btttt, kiem-tra-chuyen-nganh, khai-bao-hai-quan, het-hieu-luc]
 ---
 
 ## Summary
 
-**Sửa đổi, bổ sung một số nội dung của Thông tư số 30/2011/TT-BTTTT ngày 31 tháng 10 năm 2011 của Bộ trưởng Bộ Thông tin và Truyền thông quy định về chứng nhận hợp quy và công bố hợp quy đối với sản phẩm, hàng hóa chuyên ngành công nghệ thông tin và truyền thông** (15/2018/TT-BTTTT) ban hành 2018-11-15, có hiệu lực 2019-01-01.
+**Sửa đổi, bổ sung một số nội dung của Thông tư số 30/2011/TT-BTTTT ngày 31 tháng 10 năm 2011 của Bộ trưởng Bộ Thông tin và Truyền thông quy định về chứng nhận hợp quy và công bố hợp quy đối với sản phẩm, hàng hóa chuyên ngành công nghệ thông tin và truyền thông** (`15/2018/TT-BTTTT`) ban hành `2018-11-15`, có hiệu lực `2019-01-01`. Văn bản đã **`HET_HIEU_LUC`** từ ngày **`01/07/2026`** do bị thay thế bởi [[sources/36-2026-tt-bkhcn|36/2026/TT-BKHCN]] (điểm c khoản 2 Điều 6).
 
-**Cơ quan ban hành**: Bộ TT&TT
+**Cơ quan ban hành**: Bộ Thông tin và Truyền thông (`BTTTT`)
 
 ## Tình trạng hiệu lực
 
 | Mốc | Sự kiện |
 |---|---|
-| 2018-11-15 | Bộ TT&TT ban hành |
-| 2019-01-01 | Có hiệu lực |
-| Đang hiệu lực | |
+| `2018-11-15` | Bộ TT&TT ban hành |
+| `2019-01-01` | Có hiệu lực thi hành (khoản 1 Điều 3) |
+| **`2026-07-01`** | **`HET_HIEU_LUC`** — bị thay thế bởi [[sources/36-2026-tt-bkhcn|36/2026/TT-BKHCN]] (Điều 6 khoản 2 điểm c) |
 
 ## Cấu trúc
 
-- **9 điều** (theo OCR)
-- Không có mã HS in (TT về quy trình hoặc quản lý chung)
+- **4 Điều + Phụ lục** (Điều 1 gồm **16 khoản** sửa đổi, bổ sung một số điều của `30/2011/TT-BTTTT`)
+- Không có mã HS in (TT về quy trình chứng nhận và công bố hợp quy)
 
 ## Căn cứ pháp lý (theo OCR)
 
-Căn cứ Luật Viễn thông ngày 23 tháng 11 năm 2009; | Căn cứ Luật Tân số vô tuyến điện ngày 23 tháng 11 năm 2009; | Căn cứ Luật Tiêu chuẩn và Quy chuẩn kỹ thuật ngày 29 tháng 6 năm
+Căn cứ Luật Viễn thông ngày 23 tháng 11 năm 2009; Luật Tần số vô tuyến điện ngày 23 tháng 11 năm 2009; Luật Tiêu chuẩn và Quy chuẩn kỹ thuật ngày 29 tháng 6 năm 2006.
 
 ## Nội dung chính
 
-- Điều 1: Sửa đổi, _bỗ sung một số nội dung của Thông tư số
-- Điều 6: Danh mục sản phẩm, hàng hóa và hình thức quản lý
-- Điều 11: Phương thức chứng nhận hợp quy
-- Điều 15: Biện pháp công bố hợp quy
-- Điều 16: Quy trình, thủ tục công bố hợp quy
-
-## Quy trình khai báo HQ
-
-1. Xác định hàng theo phạm vi KTCL
-2. Tra mã HS theo Danh mục hàng hóa XK NK VN
-3. Nộp hồ sơ KTCL tại Bộ TT&TT
-4. Cấp Giấy chứng nhận / Phiếu công bố
-5. Khai báo HQ
-6. Thông quan
+- **Điều 1 (16 khoản)**: Sửa đổi, bổ sung một số điều của Thông tư số `30/2011/TT-BTTTT` (đơn vị đo kiểm tại Điều 5; Danh mục và hình thức quản lý tại Điều 6; miễn kiểm tra chất lượng khi nhập khẩu tại Điều 7; phương thức chứng nhận hợp quy tại Điều 11; biện pháp và thủ tục công bố hợp quy tại Điều 15–16; thay các Mẫu số 01–03 Phụ lục).
+- **Điều 2**: Tổ chức thực hiện (Cục trưởng Cục Viễn thông, cơ quan thuộc Bộ TT&TT, Giám đốc Sở TT&TT các tỉnh, thành phố).
+- **Điều 3**: Hiệu lực thi hành (`01/01/2019`) và điều khoản chuyển tiếp.
+- **Điều 4**: Trách nhiệm thi hành.
 
 ## Related concepts (chưa có wiki)
 - kiem-tra-chuyen-nganh
 
 ## Related sources
-- (Các VB liên quan trong nhánh kiem-tra-chuyen-nganh)
+- [[sources/36-2026-tt-bkhcn]] — Thông tư thay thế từ `01/07/2026`
+- `30/2011/TT-BTTTT` — Thông tư gốc được sửa đổi (nay đã hết hiệu lực)
 
 ## Notes
 - Đã đọc toàn văn qua `datafiles.chinhphu.vn` (PDF 1260KB)
-- **9 điều** (theo OCR tesseract vie 200dpi)
-- Không có mã HS in (TT về quy trình)
+- **4 Điều** (Điều 1 có 16 khoản + Phụ lục)
+- Không có mã HS in (TT về quy trình chứng nhận và công bố hợp quy)
+- Đã đối chiếu hết hiệu lực từ `01/07/2026` theo [[sources/36-2026-tt-bkhcn]]
