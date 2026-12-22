@@ -300,6 +300,28 @@ export const DANH_SACH_PHIEU_16G_MO_GIO = [
   }),
 ];
 
+const TEN_SO_THU_TU_TAM_PHAN = ['nhất', 'hai', 'ba', 'tư', 'năm', 'sáu', 'bảy', 'tám'];
+
+/** Danh sách 8 phiếu mở giờ trên làn 16g (`khungGio: ""`, `qwen3.5:9b`, 75p/phần = 10,0h) cho phần điều khoản còn hiệu lực chưa quét. */
+export const DANH_SACH_PHIEU_16G_CON_LAI = Array.from({ length: 8 }, (_, idx) => {
+  const p = idx + 1;
+  const ten = `soat-con-lai-nguon-a-p${p}-16g`;
+  const thuTu = TEN_SO_THU_TU_TAM_PHAN[idx];
+  return taoPhieu({
+    ten,
+    lan: '16g',
+    moHinh: 'qwen3.5:9b',
+    luong: 1,
+    uocPhut: 75,
+    chiDem: false,
+    loai: 'kiem',
+    scriptLenh: `node repo/tools/soat-nghi-dinh-va-tac-dong-gpu.mjs --che-do dieu-khoan-con-lai --phan ${p}/8 --resume --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/soat-nghi-dinh-va-tac-dong-gpu.mjs --tong-hop "$OZ_GPU_KET_QUA"`,
+    docKetQua: `Tư lệnh oz-wiki-plhq đọc /home/oz/gpu-viec/oz-wiki-plhq/${ten}/ket-qua.jsonl khi đạt 6/6 bẫy (>=95%) để thu hoạch đối chiếu phần ${p}/8 các điều khoản còn hiệu lực chưa quét và mở PR cập nhật.`,
+    boThiMat: `Phần ${p}/8 trong gần mười nghìn điều khoản pháp luật còn hiệu lực chưa được rà soát đối chiếu, dễ bỏ sót nghĩa vụ ngầm hoặc mức chế tài trong quy phạm chuyên ngành.`,
+    moTaCeo: `Rà soát phần thứ ${thuTu} trong tám phần điều khoản pháp luật còn hiệu lực chưa kiểm để phát hiện quy định xử phạt và nghĩa vụ mới.`,
+  });
+});
+
 /** Kiểm tra một phiếu đăng ký việc GPU theo đủ 10 điều kiện bắt buộc `#68+`. */
 export function kiemTraPhieuGpuViec(phieu) {
   const loi = [];
@@ -464,9 +486,11 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     ? DANH_SACH_PHIEU_16G_DEM
     : args.includes('--mo-gio-16g')
       ? DANH_SACH_PHIEU_16G_MO_GIO
-      : args.includes('--tat-ca')
-        ? [...DANH_SACH_PHIEU_68_TRO_DI, ...DANH_SACH_PHIEU_16G_DEM, ...DANH_SACH_PHIEU_16G_MO_GIO]
-        : DANH_SACH_PHIEU_68_TRO_DI;
+      : args.includes('--con-lai-16g')
+        ? DANH_SACH_PHIEU_16G_CON_LAI
+        : args.includes('--tat-ca')
+          ? [...DANH_SACH_PHIEU_68_TRO_DI, ...DANH_SACH_PHIEU_16G_DEM, ...DANH_SACH_PHIEU_16G_MO_GIO, ...DANH_SACH_PHIEU_16G_CON_LAI]
+          : DANH_SACH_PHIEU_68_TRO_DI;
   const list = slugFilter
     ? sourceList.filter((p) => p.ten === slugFilter)
     : sourceList;

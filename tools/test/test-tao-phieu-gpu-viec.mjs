@@ -6,6 +6,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { ROOT } from '../lib/registry.mjs';
 import {
+  DANH_SACH_PHIEU_16G_CON_LAI,
   DANH_SACH_PHIEU_16G_DEM,
   DANH_SACH_PHIEU_16G_MO_GIO,
   DANH_SACH_PHIEU_68_TRO_DI,
@@ -107,19 +108,33 @@ check(
 );
 
 const ktMoGio16g = DANH_SACH_PHIEU_16G_MO_GIO.map((p) => ({ ten: p.ten, ...kiemTraPhieuGpuViec(p), payload: taoPayloadDangKyGpu(p) }));
-const tatCaTen = new Set([...DANH_SACH_PHIEU_68_TRO_DI, ...DANH_SACH_PHIEU_16G_DEM, ...DANH_SACH_PHIEU_16G_MO_GIO].map((p) => p.ten));
+const ktConLai16g = DANH_SACH_PHIEU_16G_CON_LAI.map((p) => ({ ten: p.ten, ...kiemTraPhieuGpuViec(p), payload: taoPayloadDangKyGpu(p) }));
+const tatCaTen = new Set([
+  ...DANH_SACH_PHIEU_68_TRO_DI,
+  ...DANH_SACH_PHIEU_16G_DEM,
+  ...DANH_SACH_PHIEU_16G_MO_GIO,
+  ...DANH_SACH_PHIEU_16G_CON_LAI,
+].map((p) => p.ten));
+const cliConLaiOut = execFileSync(process.execPath, [join(ROOT, 'tools', 'tao-phieu-gpu-viec.mjs'), '--con-lai-16g'], { encoding: 'utf8' });
 const cliTatCaOut = execFileSync(process.execPath, [join(ROOT, 'tools', 'tao-phieu-gpu-viec.mjs'), '--tat-ca'], { encoding: 'utf8' });
 check(
-  `3c. ${ktMoGio16g.length} phiếu mở giờ 16g đạt 10/10 điều kiện (khungGio="", loai=kiem, qwen3.5:9b), không trùng tên & --tat-ca exit 0`,
+  `3c. ${ktMoGio16g.length} phiếu mở giờ 16g + ${ktConLai16g.length} phiếu còn lại (10,0h) đạt 10/10 điều kiện, không trùng tên & --con-lai-16g/--tat-ca exit 0`,
   DANH_SACH_PHIEU_16G_MO_GIO.length === 5
-    && tatCaTen.size === DANH_SACH_PHIEU_68_TRO_DI.length + DANH_SACH_PHIEU_16G_DEM.length + DANH_SACH_PHIEU_16G_MO_GIO.length
+    && DANH_SACH_PHIEU_16G_CON_LAI.length === 8
+    && tatCaTen.size === DANH_SACH_PHIEU_68_TRO_DI.length + DANH_SACH_PHIEU_16G_DEM.length + DANH_SACH_PHIEU_16G_MO_GIO.length + DANH_SACH_PHIEU_16G_CON_LAI.length
     && ktMoGio16g.every((x) => x.hopLe && x.payload.khungGio === '' && x.payload.moHinh === 'qwen3.5:9b' && x.payload.loai === 'kiem')
+    && ktConLai16g.every((x) => x.hopLe && x.payload.khungGio === '' && x.payload.moHinh === 'qwen3.5:9b' && x.payload.loai === 'kiem')
+    && DANH_SACH_PHIEU_16G_CON_LAI.reduce((s, p) => s + p.uocPhut, 0) === 600
+    && cliConLaiOut.includes('[OK] soat-con-lai-nguon-a-p1-16g')
+    && cliConLaiOut.includes('[OK] soat-con-lai-nguon-a-p8-16g')
+    && cliTatCaOut.includes('[OK] soat-con-lai-nguon-a-p1-16g')
+    && cliTatCaOut.includes('[OK] soat-con-lai-nguon-a-p8-16g')
     && cliTatCaOut.includes('[OK] soat-dieu-kien-xnk-p1-16g')
     && cliTatCaOut.includes('[OK] soat-dieu-kien-xnk-p2-16g')
     && cliTatCaOut.includes('[OK] kiem-wiki-nguon-a-concepts-16g-1222')
     && cliTatCaOut.includes('[OK] kiem-wiki-nguon-a-sources-p1-16g-1222')
     && cliTatCaOut.includes('[OK] kiem-wiki-nguon-a-sources-p2-16g-1222'),
-  JSON.stringify({ err: ktMoGio16g.filter((x) => !x.hopLe), uniqueCount: tatCaTen.size }),
+  JSON.stringify({ err: [...ktMoGio16g, ...ktConLai16g].filter((x) => !x.hopLe), uniqueCount: tatCaTen.size }),
 );
 
 // 4. Kiểm tra ngân sách dòng/byte cho docs/roadmap.md (<= 80 dòng, <= 8 KB) & docs/activeContext.md (<= 60 dòng, <= 6 KB)

@@ -5,6 +5,7 @@
 
 ## Kết quả mới nhất đã thu hoạch
 
+- **Thu hoạch `#398..#402` (`100%` XONG, `6/6` bẫy, `0` PII/OCR/HS):** `#398/#399` (`dieu-kien-xnk` p1/p2 `1.087` & `1.094/1.095`), `#400..#402` (`concepts` `69/69`, `sources` p1 `375/375` & p2 `376/376`). Đã đối chiếu nguồn A & bác bỏ toàn bộ `16` cảnh báo giả trên wiki cùng `7` dòng lệch/phi-XNK của `norm-graph`; mở thêm `--che-do dieu-khoan-con-lai` (`8` phần = `10,0h` mở giờ `16g`) quét nốt `10.066` điều khoản còn hiệu lực chưa kiểm.
 - **Thu hoạch `#289` (`soat-wiki-nguon-a`, `6/6` bẫy, `787` trang thật) & `#370..#373` (`nghia-vu-dn` p3 `1.595/1.609`, `thu-tuc-dn` `1.750/1.763`, `sua-doi-mo-rong` `1.143`/`1.151`, `0` lỗi `norm-graph` ở `#372/#373`):** đối chiếu chéo `289` + `16g-1221` + ảnh PDF nguồn A, bác bỏ các cảnh báo giả (`15-2021`, `115-2026`, `124-2020`, `28-2017`, `106-2026`, `143-2025`, `93-2025`, `21-2017`, `54-2014`, `62-2024`, `31-2026`, `49-2025`...) và vá chuẩn nguồn A trên `27` trang wiki (`26` `sources` + `hoa-chat-tien-chat-cas-xnk`: `01-2018`, `01-2024`, `02/03-2026` đồng bộ OCR/JSONL/dream, `09-2013`, `10-2020`, `15-2018`, `154-2018`, `22-2018`, `25-2016`, `33-2014`, `367-qd`, `89-2018`, `111-2021`, `126-2026-tt-bqp`, `320-2025`, `73/74/82/108/121/142-2026`, `23-2021`, `167-2025`/`85-2026` `k.5 Đ.29`, `126-2021`) + các YAML lệch ngày/ghi chú + PR `#1262` lọc dương tính giả `norm-graph` & mở rộng phiếu `16g`.
 - **Thu hoạch `#369` (`soat-nghia-vu-dn-p2`, `1.570/1.577 = 99,6%`, `6/6` bẫy, `0` PII, `0` nhiễu OCR, `0` cạnh sửa đổi sót):** `10` dòng lệch chỉ là con số `%`/ngày/`10` lần dịch vụ không phải tiền phạt VND nên `norm-graph` đã giữ sạch chính xác.
 - **Vá trạm Hải quan (`#1254`) & phục hồi `#1231`:** chặn script bên thứ 3 treo (`cdn.polyfill.io`), chuẩn hoá `3558./QĐ-BTC -> 3558/QĐ-BTC`, lọc nhiễu PII/dự toán cá biệt khỏi trạm Hải quan (`32 -> 13` mục sạch) không làm rớt VBQPPL, và kéo `#1231` `tram-hai-quan` về `OK (102/102, 0 cảnh báo)`.
@@ -16,5 +17,5 @@
 ## Việc đang mở & hướng nối tiếp
 
 1. **Rà soát & vá điểm mù còn lại:** theo dõi `16` văn bản sắp hết hiệu lực (`<= 60` ngày), nạp các văn bản Hải quan mới sạch (`3558/QĐ-BTC`, `25657/TB-CHQ`...) sau khi `#1241..#1244` (`hitachi-agy`) hạ cánh.
-2. **Việc nền GPU `.131`:** đã thu hoạch `#289`, `#370..#373`; đã nạp mới `#395..#397` (`soat-dieu-kien-xnk` 2 phần & `kiem-wiki-nguon-a` `concepts`), chuẩn bị nạp tiếp `sources` 2 phần sau PR thu hoạch wiki và vá nhánh `quan_he` từ `#372/#373`.
+2. **Việc nền GPU `.131`:** đã thu hoạch `#289`, `#370..#373`, `#398..#402`; nạp `8` lô `soat-con-lai-nguon-a-p1..p8-16g` (`10,0h`) lên `.131` để phủ nốt `10.066` điều khoản còn hiệu lực chưa quét, sau khi xong thu hoạch cạnh tác động/norm-graph mới.
 3. **Đèn Đỏ chờ anh Thắng:** `#1164` (`C1` viết lại lịch sử git) và `#9` (thiết kế lại cây XNK `can-nguoi-nghe`).

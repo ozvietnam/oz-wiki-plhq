@@ -573,6 +573,33 @@ try {
       && JSON.stringify(mockDkIds) === JSON.stringify(['td:vb:01-2026-tt-btc:d:1', 'td:vb:01-2026-tt-btc:d:1:p2', 'td:vb:01-2026-tt-btc:d:6:p2', 'td:vb:02-2026-tt-btc:d:3']),
     JSON.stringify({ dkLen: dkRealFull.length, p1: dkRealP1.length, p2: dkRealP2.length, dkZeroOverlap, mockNvIds, mockDkIds }),
   );
+
+  // 10. Chế độ dieu-khoan-con-lai: lấy phần điều khoản CON_HIEU_LUC/HET_HIEU_LUC_MOT_PHAN còn lại
+  // không chồng 4 chế độ trước, bảo toàn ID :p2 khi trùng cid, chia 8 phần khớp 100% tổng thật
+  writeMockDoc('05-2026-tt-btc', '05/2026/TT-BTC', 'CON_HIEU_LUC', [
+    { dieu: 7, noi_dung: 'Điều 7. Phạm vi điều chỉnh của văn bản quy định chung về phân công cơ quan phối hợp thực hiện.' },
+    { dieu: 8, noi_dung: 'Điều 8. Điều kiện xuất khẩu khoáng sản và hợp quy sản phẩm hàng hóa theo phụ lục kèm theo.' },
+    { dieu: 8, noi_dung: 'Điều 8 (tiếp). Tổ chức thực hiện việc niêm yết công khai danh mục đầu mối liên hệ địa phương.' },
+  ]);
+  const clRealFull = thuThapUngVienSoat16g(ROOT, { cheDo: 'dieu-khoan-con-lai', baoGomBay: false }).items.map((x) => x.id);
+  const dkRealSet = new Set(dkRealFull);
+  const clZeroOverlap = clRealFull.every((id) => !qpRealSet.has(id) && !nvRealSet.has(id) && !ttRealSet.has(id) && !dkRealSet.has(id));
+  const clShards = Array.from({ length: 8 }, (_, idx) => {
+    const items = thuThapUngVienSoat16g(ROOT, { cheDo: 'dieu-khoan-con-lai', baoGomBay: true, phan: `${idx + 1}/8` }).items;
+    return { bayOk: items.slice(0, 6).every((x) => x.la_bay), ids: items.filter((x) => !x.la_bay).map((x) => x.id) };
+  });
+  const clShardIds = clShards.flatMap((s) => s.ids);
+  const mockClIds = thuThapUngVienSoat16g(mockDkRoot, { cheDo: 'dieu-khoan-con-lai', baoGomBay: false }).items.map((x) => x.id);
+  check(
+    '10. Chế độ dieu-khoan-con-lai phủ nốt CON_HIEU_LUC/HET_HIEU_LUC_MOT_PHAN, 0 chồng 4 chế độ trước & chia 8 phần khớp 100%',
+    clRealFull.length >= 9000
+      && clZeroOverlap
+      && clShards.every((s) => s.bayOk && s.ids.length >= 1100 && s.ids.length <= 1400)
+      && clShardIds.length === clRealFull.length
+      && new Set(clShardIds).size === clRealFull.length
+      && JSON.stringify(mockClIds) === JSON.stringify(['td:vb:05-2026-tt-btc:d:7', 'td:vb:05-2026-tt-btc:d:8:p2']),
+    JSON.stringify({ clLen: clRealFull.length, clZeroOverlap, clShardLens: clShards.map((s) => s.ids.length), mockClIds }),
+  );
 } finally {
   rmSync(tmp, { recursive: true, force: true });
 }
