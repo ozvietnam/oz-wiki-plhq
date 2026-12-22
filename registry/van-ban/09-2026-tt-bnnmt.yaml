@@ -8,6 +8,12 @@ hieu_luc_tu: '2026-01-29'
 tinh_trang: CON_HIEU_LUC
 nhanh:
   - kiem-tra-chuyen-nganh/bnnmt
+quan_he:
+  sua_doi:
+    - so_hieu: 02/2022/TT-BTNMT
+      tu_ngay: '2026-01-29'
+      pham_vi: Sửa đổi, bổ sung một số điều của Thông tư 02/2022/TT-BTNMT quy định chi tiết thi hành Luật Bảo vệ môi trường
+      can_cu: Thông tư 09/2026/TT-BNNMT
 nguon:
   - url: https://vanban.chinhphu.vn/?pageid=27160&docid=216920&classid=1&orggroupid=4
     truy_cap: '2026-12-21'
@@ -15,7 +21,7 @@ nguon:
     truy_cap: '2026-12-21'
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đối chiếu vanban.chinhphu.vn (docid=216920) và Công báo (id=468948): ban hành 29-01-2026, hiệu lực 29-01-2026, sửa đổi bổ sung TT 02/2022/TT-BTNMT (chưa khai quan_he vì 02/2022/TT-BTNMT nằm ở lô 4 tách riêng); đang còn hiệu lực.'
+  pham_vi: 'Đối chiếu vanban.chinhphu.vn (docid=216920) và Công báo (id=468948): ban hành 29-01-2026, hiệu lực 29-01-2026, sửa đổi bổ sung TT 02/2022/TT-BTNMT; đang còn hiệu lực.'
   hieu_luc_da_doi_chieu: true
   ngay: '2026-12-21'
   boi: hitachi-agy@ozvietnam
