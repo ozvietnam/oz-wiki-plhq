@@ -8,6 +8,27 @@ hieu_luc_tu: '2015-01-01'
 tinh_trang: CON_HIEU_LUC
 nhanh:
   - hai-quan/luat-khung
+quan_he:
+  sua_doi:
+    - so_hieu: 78/2006/QH11
+      pham_vi: sửa đổi, bổ sung khoản 5 Điều 4, khoản 4 Điều 32, khoản 2 Điều 34, điểm b khoản 1 Điều 78 và điểm a khoản 2 Điều 107 Luật Quản lý thuế
+      tu_ngay: '2015-01-01'
+      can_cu: Khoản 1, 2, 3, 4, 6 Điều 101 và Điều 103 Luật 54/2014/QH13
+    - so_hieu: 15/2012/QH13
+      pham_vi: sửa đổi khoản 1 Điều 122 Luật Xử lý vi phạm hành chính
+      tu_ngay: '2015-01-01'
+      can_cu: Điều 102 và Điều 103 Luật 54/2014/QH13
+  bai_bo:
+    - so_hieu: 29/2001/QH10
+      tu_ngay: '2015-01-01'
+      can_cu: Điều 103 Luật 54/2014/QH13
+    - so_hieu: 42/2005/QH11
+      tu_ngay: '2015-01-01'
+      can_cu: Điều 103 Luật 54/2014/QH13
+    - so_hieu: 78/2006/QH11
+      pham_vi: điểm d khoản 3 Điều 77 và một số cụm từ tại điểm a khoản 1 Điều 78, điểm a khoản 2 Điều 107
+      tu_ngay: '2015-01-01'
+      can_cu: Khoản 5 Điều 101 và Điều 103 Luật 54/2014/QH13
 nguon:
   - url: https://vanban.chinhphu.vn/?docid=175358&pageid=27160
     truy_cap: '2026-10-04'

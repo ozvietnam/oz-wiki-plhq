@@ -8,6 +8,16 @@ hieu_luc_tu: '2026-08-21'
 tinh_trang: CON_HIEU_LUC
 nhanh:
   - hai-quan/thu-tuc
+quan_he:
+  thay_the:
+    - so_hieu: 100/2020/NĐ-CP
+      tu_ngay: '2026-08-21'
+      can_cu: Khoản 1 và khoản 2 Điều 22 Nghị định 273/2026/NĐ-CP
+  sua_doi:
+    - so_hieu: 181/2025/NĐ-CP
+      pham_vi: thay thế biểu mẫu tại Phụ lục III bằng Mẫu số 09/BKHH Phụ lục III
+      tu_ngay: '2026-08-21'
+      can_cu: Khoản 3 Điều 22 Nghị định 273/2026/NĐ-CP
 nguon:
   - url: https://www.customs.gov.vn/index.jsp?pageId=3&id=105119&cid=1294
     truy_cap: '2026-11-15'

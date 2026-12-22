@@ -8,6 +8,25 @@ hieu_luc_tu: '2025-06-01'
 tinh_trang: CON_HIEU_LUC
 nhanh:
   - bo-may
+quan_he:
+  sua_doi:
+    - so_hieu: 40/2025/NĐ-CP
+      pham_vi: sửa đổi cụm từ “thanh tra chuyên ngành” thành “kiểm tra chuyên ngành” tại khoản 38 Điều 2
+      tu_ngay: '2025-06-01'
+      can_cu: Khoản 8 Điều 4 và khoản 1 Điều 5 Nghị định 109/2025/NĐ-CP
+  bai_bo:
+    - so_hieu: 33/2025/NĐ-CP
+      pham_vi: cụm từ “Thanh tra,” tại khoản 29 Điều 2 và khoản 2 Điều 3
+      tu_ngay: '2025-06-01'
+      can_cu: Khoản 4 Điều 4 và khoản 1 Điều 5 Nghị định 109/2025/NĐ-CP
+    - so_hieu: 35/2025/NĐ-CP
+      pham_vi: cụm từ “, thanh tra” tại khoản 44 Điều 2 và khoản 7 Điều 3
+      tu_ngay: '2025-06-01'
+      can_cu: Khoản 5 Điều 4 và khoản 1 Điều 5 Nghị định 109/2025/NĐ-CP
+    - so_hieu: 40/2025/NĐ-CP
+      pham_vi: cụm từ “Thanh tra,” tại khoản 38 Điều 2 và khoản 7 Điều 3
+      tu_ngay: '2025-06-01'
+      can_cu: Khoản 8 Điều 4 và khoản 1 Điều 5 Nghị định 109/2025/NĐ-CP
 nguon:
   - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/5/44903/56357-1-2025715-716109-2025-nd-cp.pdf
     truy_cap: '2026-12-09'

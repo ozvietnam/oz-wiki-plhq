@@ -13,8 +13,20 @@ quan_he:
     - so_hieu: 54/2017/NĐ-CP
       tu_ngay: '2025-07-01'
       can_cu: Điều 129 khoản 2 NĐ 163/2025/NĐ-CP
-  sua_doi: []
-  bai_bo: []
+  sua_doi:
+    - so_hieu: 31/2021/NĐ-CP
+      pham_vi: bổ sung khoản 11 vào sau khoản 10 Mục IV Phần A Phụ lục II Danh mục ngành, nghề đặc biệt ưu đãi đầu tư
+      tu_ngay: '2025-07-01'
+      can_cu: Điều 128 và khoản 1 Điều 129 Nghị định 163/2025/NĐ-CP
+  bai_bo:
+    - so_hieu: 85/2024/NĐ-CP
+      pham_vi: khoản 10 Điều 27
+      tu_ngay: '2025-07-01'
+      can_cu: Điểm a khoản 2 Điều 129 Nghị định 163/2025/NĐ-CP
+    - so_hieu: 155/2018/NĐ-CP
+      pham_vi: Chương II (Điều 4, Điều 5) và khoản 4 Điều 21
+      tu_ngay: '2025-07-01'
+      can_cu: Điểm c khoản 2 Điều 129 Nghị định 163/2025/NĐ-CP
   tam_ngung: []
   huong_dan:
     - so_hieu: 105/2016/QH13

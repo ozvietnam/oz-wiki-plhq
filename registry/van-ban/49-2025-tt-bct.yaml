@@ -6,6 +6,14 @@ co_quan: BCT
 ngay_ban_hanh: '2025-09-09'
 hieu_luc_tu: '2026-05-01'
 tinh_trang: CON_HIEU_LUC
+quan_he:
+  thay_the:
+    - so_hieu: 26/2018/TT-BCT
+      tu_ngay: '2026-05-01'
+      can_cu: Điểm b khoản 3 Điều 40 Thông tư 49/2025/TT-BCT
+    - so_hieu: 13/2019/TT-BCT
+      tu_ngay: '2026-05-01'
+      can_cu: Điểm c khoản 3 Điều 40 Thông tư 49/2025/TT-BCT
 nhanh:
   - xuat-xu-fta
 nguon:

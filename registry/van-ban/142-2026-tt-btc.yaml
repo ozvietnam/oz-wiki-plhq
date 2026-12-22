@@ -6,6 +6,33 @@ co_quan: BTC
 ngay_ban_hanh: '2026-09-29'
 hieu_luc_tu: '2026-11-16'
 tinh_trang: CON_HIEU_LUC
+quan_he:
+  sua_doi:
+    - so_hieu: 49/2015/TT-BTC
+      pham_vi: sửa đổi, bổ sung Điều 4, 7, 8, 11 và thay thế cụm từ, biểu mẫu tại Điều 19, Phụ lục (Điều 1; điểm a-d, đ khoản 1 và điểm a-đ, e khoản 6 Điều 3)
+      tu_ngay: '2026-11-16'
+      can_cu: Điều 1; điểm a-d, đ khoản 1 và điểm a-đ, e khoản 6 Điều 3; khoản 1 Điều 4 Thông tư 142/2026/TT-BTC
+    - so_hieu: 191/2015/TT-BTC
+      pham_vi: sửa đổi, bổ sung một số điều về thủ tục hải quan hàng chuyển phát nhanh và thay thế cụm từ, biểu mẫu (Điều 2; khoản 2 và khoản 7 Điều 3)
+      tu_ngay: '2026-11-16'
+      can_cu: Điều 2; khoản 2 và khoản 7 Điều 3; khoản 1 Điều 4 Thông tư 142/2026/TT-BTC
+    - so_hieu: 56/2019/TT-BTC
+      pham_vi: thay thế cụm từ, biểu mẫu tại khoản 2-7 Điều 1, khoản 2-17 Điều 2, khoản 4 Điều 5 và Danh mục 1, Danh mục 2 Phụ lục (điểm a-i khoản 3; điểm a-l khoản 4; điểm a-đ khoản 6; điểm d, đ khoản 7 Điều 3)
+      tu_ngay: '2026-11-16'
+      can_cu: Điểm a-i khoản 3, điểm a-l khoản 4, điểm a-đ khoản 6, điểm d-đ khoản 7 Điều 3 và khoản 1 Điều 4 Thông tư 142/2026/TT-BTC
+    - so_hieu: 29/2025/TT-BTC
+      pham_vi: thay thế cụm từ tại khoản 1-2 Điều 1, khoản 2-5 Điều 3 và thay thế các mẫu biểu, Phụ lục I (khoản 5 và điểm a-d khoản 7 Điều 3)
+      tu_ngay: '2026-11-16'
+      can_cu: Khoản 5, điểm a-d khoản 7 Điều 3 và khoản 1 Điều 4 Thông tư 142/2026/TT-BTC
+  bai_bo:
+    - so_hieu: 49/2015/TT-BTC
+      pham_vi: Điều 9 Chương III, Điều 10 Chương IV; Mẫu số HQ 02-BKHBCN, HQ 03-BKHBCX, HQ 04-TKHBCXNT và HQ 05-BTKHBC
+      tu_ngay: '2026-11-16'
+      can_cu: Điểm e khoản 1, điểm g-h khoản 6 Điều 3 và khoản 1 Điều 4 Thông tư 142/2026/TT-BTC
+    - so_hieu: 56/2019/TT-BTC
+      pham_vi: cụm từ “01 bản chụp” tại khoản 4 Điều 1 và khoản 6 Điều 2; khoản 8, khoản 9 Điều 1; Mẫu số HQ 02-BKHBCN và HQ 03-BKHBCX Danh mục 1
+      tu_ngay: '2026-11-16'
+      can_cu: Điểm k-l khoản 3, điểm m khoản 4, điểm g khoản 6 Điều 3 và khoản 1 Điều 4 Thông tư 142/2026/TT-BTC
 nhanh:
   - hai-quan/thu-tuc
 nguon:
