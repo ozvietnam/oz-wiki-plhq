@@ -1954,5 +1954,145 @@ function docMau(overrides) {
   }
 }
 
+// --- Test 15: Hồi quy HET_HIEU_LUC_MOT_PHAN: bãi bỏ một phần hẹp (có pham_vi điều/khoản) không cướp #1 khi hỏi đích danh ---
+{
+  const root = soGia({
+    vanBan: [
+      docMau({
+        so_hieu: '330/2014/TT-TEST',
+        slug: '330-2014-tt-test',
+        loai: 'THONG_TU',
+        co_quan: 'BNNPTNT',
+        ngay_ban_hanh: '2014-10-30',
+        hieu_luc_tu: '2015-01-01',
+        tinh_trang: 'HET_HIEU_LUC_MOT_PHAN',
+        nhanh: ['kiem-tra-chuyen-nganh/kiem-dich'],
+        ten: 'Quy định trình tự, thủ tục kiểm dịch thực vật nhập khẩu vật thể thuộc diện kiểm dịch thực vật',
+      }),
+      docMau({
+        so_hieu: '220/2026/TT-TEST',
+        slug: '220-2026-tt-test',
+        loai: 'THONG_TU',
+        co_quan: 'BNNMT',
+        ngay_ban_hanh: '2026-05-19',
+        hieu_luc_tu: '2026-05-19',
+        tinh_trang: 'CON_HIEU_LUC',
+        nhanh: ['kiem-tra-chuyen-nganh/bnnmt'],
+        ten: 'Thông tư đơn giản hóa thủ tục hành chính thuộc phạm vi quản lý nhà nước',
+        quan_he: {
+          bai_bo: [
+            {
+              so_hieu: '330/2014/TT-TEST',
+              pham_vi: 'khoản 2 Điều 1, Điều 7a, Phụ lục Ia và Phụ lục IIa',
+              tu_ngay: '2026-09-01',
+            },
+          ],
+        },
+      }),
+      docMau({
+        so_hieu: '120/2018/TT-TEST',
+        slug: '120-2018-tt-test',
+        loai: 'THONG_TU',
+        co_quan: 'BCT',
+        ngay_ban_hanh: '2018-06-15',
+        hieu_luc_tu: '2018-06-15',
+        het_hieu_luc_tu: '2026-12-31',
+        tinh_trang: 'HET_HIEU_LUC_MOT_PHAN',
+        nhanh: ['quan-ly-ngoai-thuong/luat-khung'],
+        ten: 'Quy định chi tiết Luật Quản lý ngoại thương về hàng hóa tạm nhập tái xuất',
+      }),
+      docMau({
+        so_hieu: '260/2026/TT-TEST',
+        slug: '260-2026-tt-test',
+        loai: 'THONG_TU',
+        co_quan: 'BCT',
+        ngay_ban_hanh: '2026-05-20',
+        hieu_luc_tu: '2026-05-29',
+        tinh_trang: 'CON_HIEU_LUC',
+        nhanh: ['quan-ly-ngoai-thuong/giay-phep'],
+        ten: 'Sửa đổi thủ tục hành chính 8 lĩnh vực Bộ Công Thương',
+        quan_he: {
+          bai_bo: [
+            {
+              so_hieu: '120/2018/TT-TEST',
+              pham_vi: 'Khoản 3 Điều 9',
+              tu_ngay: '2026-05-29',
+            },
+          ],
+        },
+      }),
+      docMau({
+        so_hieu: '480/2026/TT-TEST',
+        slug: '480-2026-tt-test',
+        loai: 'THONG_TU',
+        co_quan: 'BCT',
+        ngay_ban_hanh: '2026-09-05',
+        hieu_luc_tu: '2026-09-05',
+        tinh_trang: 'CON_HIEU_LUC',
+        nhanh: ['quan-ly-ngoai-thuong/luat-khung'],
+        ten: 'Quy định chi tiết một số điều của Luật Quản lý ngoại thương và Nghị định hướng dẫn',
+        quan_he: {
+          bai_bo: [
+            {
+              so_hieu: '120/2018/TT-TEST',
+              tu_ngay: '2026-09-05',
+            },
+          ],
+        },
+      }),
+    ],
+    wikiSources: [
+      {
+        so_hieu: '330/2014/TT-TEST',
+        slug: '330-2014-tt-test',
+        tieu_de: '330/2014/TT-TEST kiểm dịch thực vật nhập khẩu',
+        confidence: 'high',
+        van_ban_lien_quan: [{ so_hieu: '330/2014/TT-TEST', tinh_trang: 'HET_HIEU_LUC_MOT_PHAN' }],
+        body: '## Kiểm dịch thực vật\n\nQuy định trình tự, thủ tục kiểm dịch thực vật nhập khẩu vật thể thuộc diện kiểm dịch thực vật.',
+      },
+      {
+        so_hieu: '120/2018/TT-TEST',
+        slug: '120-2018-tt-test',
+        tieu_de: '120/2018/TT-TEST tạm nhập tái xuất thực phẩm đông lạnh',
+        confidence: 'high',
+        van_ban_lien_quan: [{ so_hieu: '120/2018/TT-TEST', tinh_trang: 'HET_HIEU_LUC_MOT_PHAN' }],
+        body: '## Tạm nhập tái xuất\n\nHướng dẫn tạm nhập tái xuất thực phẩm đông lạnh theo quy định cũ.',
+      },
+      {
+        so_hieu: '480/2026/TT-TEST',
+        slug: '480-2026-tt-test',
+        tieu_de: '480/2026/TT-TEST quy định mới thay thế 120/2018/TT-TEST',
+        confidence: 'high',
+        van_ban_lien_quan: [{ so_hieu: '480/2026/TT-TEST', tinh_trang: 'CON_HIEU_LUC' }],
+        body: '## Quy định mới\n\nThay thế văn bản cũ quy định chi tiết Luật Quản lý ngoại thương.',
+      },
+    ],
+  });
+
+  try {
+    const store = await taoKhoTraCuu({ root });
+    const rPartial = hoiPhapLuat(store, 'Quy định kiểm dịch thực vật nhập khẩu theo 330/2014/TT-TEST?', { limit: 5 });
+    const top1Partial = rPartial.van_ban_lien_quan?.[0];
+    const falseRep220 = rPartial.van_ban_lien_quan?.find((v) => v.so_hieu === '220/2026/TT-TEST');
+
+    const rBulk = hoiPhapLuat(store, 'Tạm nhập tái xuất thực phẩm đông lạnh theo 120/2018/TT-TEST chuyển sang thông tư nào?', { limit: 5 });
+    const top1Bulk = rBulk.van_ban_lien_quan?.[0];
+
+    t(
+      '(15) HET_HIEU_LUC_MOT_PHAN: bãi bỏ một phần hẹp không cướp #1 khi hỏi đích danh; bãi bỏ toàn bộ (chỉ giữ chuyển tiếp) vẫn đưa VB thay thế lên #1',
+      top1Partial?.so_hieu === '330/2014/TT-TEST'
+        && !falseRep220?.thay_the_cho
+        && top1Bulk?.so_hieu === '480/2026/TT-TEST'
+        && top1Bulk?.thay_the_cho === '120/2018/TT-TEST',
+      JSON.stringify({
+        partialVbs: rPartial.van_ban_lien_quan.map((v) => [v.so_hieu, v.thay_the_cho]),
+        bulkVbs: rBulk.van_ban_lien_quan.map((v) => [v.so_hieu, v.thay_the_cho]),
+      }),
+    );
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
+}
+
 console.log(`\nKết quả test-tra-cuu-plhq: ${pass} passed, ${fail} failed`);
 process.exit(fail > 0 ? 1 : 0);

@@ -1,9 +1,11 @@
 # Ngữ cảnh hoạt động hiện tại — `oz-wiki-plhq`
 
-- **Cập nhật:** `22/12/2026` · **Nhánh gốc:** `main` (`#1272` đã gộp) · **Sổ đăng ký:** `3.628` văn bản (`839` tệp điều khoản đầy đủ, `930` trang wiki = `848` `sources` + `69` `concepts` + `10` `summary` + `3` trang khung/chỉ mục, `12.780` mục `bit768`, `113` `.dream.json`, `239` `sua-doi-dieu`, `0` `THIEU_VAN_BAN`).
+- **Cập nhật:** `22/12/2026` · **Nhánh gốc:** `main` (sau `#1273`, lô `#1274..#1288`) · **Sổ đăng ký:** `3.637` văn bản (`848` tệp điều khoản đầy đủ, `939` trang wiki = `857` `sources` + `69` `concepts` + `10` `summary` + `3` trang khung/chỉ mục, `12.872` mục `bit768`, `113` `.dream.json`, `244` `sua-doi-dieu`, `0` `THIEU_VAN_BAN`).
 - **Tài liệu chuẩn song hành:** [LO-TRINH-HIEN-HANH.md](LO-TRINH-HIEN-HANH.md) · [roadmap.md](roadmap.md) (5 tầng nguồn lực) · [SO-DO-HE-THONG.md](SO-DO-HE-THONG.md).
 
 ## Kết quả mới nhất đã thu hoạch
+
+- **Xử lý lô `15` thẻ `[miss]` (`#1274..#1288`):** đối chiếu nguồn A nạp `9` văn bản quy phạm & hợp nhất (`107/2018/NĐ-CP`, `01/2025/NĐ-CP` `#1274`, `02/2026/NĐ-CP` `#1276`, `118/2025/NĐ-CP` `#1278` + `367/2025/NĐ-CP` + `309/2026/NĐ-CP`, `141/2026/NĐ-CP` + `441/2026/NĐ-CP` + `74/2026/VBHN-NĐ-BTC` `#1287`), trích đủ `415` mục `.dieu.jsonl`, `5` tệp `sua-doi-dieu`, `9` trang wiki nguồn, nhúng gia tăng `bit768` lên `12.872` mục (`+102`), vá xếp hạng `HET_HIEU_LUC_MOT_PHAN` (`33/2014`); đưa `11` mục ngoài phạm vi / sai ký hiệu (`01/2026`, `26/2022`, `129/2025`, `219/2025`, `72/2026/VBHN-TT-BTC`, `87/102/123..126/2025/UBTVQH15`) vào `data/radar-bo-qua.json`.
 
 - **Thu hoạch `#436` (`soat-tb-tchq-noi-dung-16g-1222-v3`, `988/988 = 100%`, `6/6` bẫy, `0` lỗi):** `0` rò rỉ PII doanh nghiệp (`1` cờ `3111/TB-TCHQ` chỉ là tên rượu *The Choya Black*), `936/988` TB-TCHQ còn nhiễu OCR cũ phục vụ đối chứng trực tiếp luồng đọc lại nguồn `#232` (PR `#1267`).
 

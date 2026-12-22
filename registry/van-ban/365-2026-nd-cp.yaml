@@ -8,6 +8,16 @@ hieu_luc_tu: '2026-10-01'
 tinh_trang: CON_HIEU_LUC
 nhanh:
   - quan-ly-ngoai-thuong
+quan_he:
+  bai_bo:
+    - so_hieu: 107/2018/NĐ-CP
+      pham_vi: toàn bộ
+      tu_ngay: '2026-10-01'
+      can_cu: khoản 2 Điều 27 Nghị định 365/2026/NĐ-CP
+    - so_hieu: 01/2025/NĐ-CP
+      pham_vi: toàn bộ
+      tu_ngay: '2026-10-01'
+      can_cu: khoản 2 Điều 27 Nghị định 365/2026/NĐ-CP
 nguon:
   - url: https://thuehaiquan.tapchikinhtetaichinh.vn/bay-chinh-sach-moi-doanh-nghiep-xuat-nhap-khau-can-luu-y-tu-thang-10-168191.html
     truy_cap: '2026-11-01'
@@ -17,7 +27,7 @@ nguon:
     truy_cap: '2026-11-18'
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đã đối chiếu nguồn bậc A trên Hệ thống văn bản Chính phủ (vanban.chinhphu.vn, docid=219623) và toàn văn PDF có chữ ký số trên datafiles.chinhphu.vn (365_2026_nd-cp_23092026-signed.signed.pdf, 15.001.713 byte, gồm 22 trang nội dung 5 chương 28 điều và Phụ lục 11 mẫu biểu): số ký hiệu 365/2026/NĐ-CP, ngày ban hành 23-09-2026, người ký Phó Thủ tướng Phạm Gia Túc, trích yếu "Về kinh doanh xuất, nhập khẩu gạo" (trên trang cổng hai chữ "CP" trong ký hiệu bị gõ bằng chữ Kirin U+0421, U+0420 nhưng bản gốc PDF in đúng chữ Latin 365/2026/NĐ-CP). Theo Điều 27 (Hiệu lực thi hành, trang 21): (1) Nghị định có hiệu lực thi hành từ ngày 01-10-2026 (riêng đánh giá mức độ tín nhiệm thương nhân xuất khẩu gạo tại Điều 14 thực hiện từ ngày 01-01-2028 theo khoản 3 Điều 26); (2) bãi bỏ Nghị định 107/2018/NĐ-CP ngày 15-08-2018 của Chính phủ về kinh doanh xuất khẩu gạo và Nghị định 01/2025/NĐ-CP ngày 01-01-2025 sửa đổi, bổ sung một số điều của Nghị định 107/2018/NĐ-CP; (3) bãi bỏ khoản 2 Điều 27 Nghị định 85/2024/NĐ-CP ngày 10-07-2024 quy định chi tiết một số điều của Luật Giá (cả 3 văn bản bị bãi bỏ hiện chưa nạp trong sổ nên không khai cạnh quan_he để tránh sinh điểm mù THIEU_VAN_BAN). Đang còn hiệu lực.'
+  pham_vi: 'Đã đối chiếu nguồn bậc A trên Hệ thống văn bản Chính phủ (vanban.chinhphu.vn, docid=219623) và toàn văn PDF có chữ ký số trên datafiles.chinhphu.vn (365_2026_nd-cp_23092026-signed.signed.pdf, 15.001.713 byte, gồm 22 trang nội dung 5 chương 28 điều và Phụ lục 11 mẫu biểu): số ký hiệu 365/2026/NĐ-CP, ngày ban hành 23-09-2026, người ký Phó Thủ tướng Phạm Gia Túc, trích yếu "Về kinh doanh xuất, nhập khẩu gạo" (trên trang cổng hai chữ "CP" trong ký hiệu bị gõ bằng chữ Kirin U+0421, U+0420 nhưng bản gốc PDF in đúng chữ Latin 365/2026/NĐ-CP). Theo Điều 27 (Hiệu lực thi hành, trang 21): (1) Nghị định có hiệu lực thi hành từ ngày 01-10-2026 (riêng đánh giá mức độ tín nhiệm thương nhân xuất khẩu gạo tại Điều 14 thực hiện từ ngày 01-01-2028 theo khoản 3 Điều 26); (2) bãi bỏ Nghị định 107/2018/NĐ-CP ngày 15-08-2018 của Chính phủ về kinh doanh xuất khẩu gạo và Nghị định 01/2025/NĐ-CP ngày 01-01-2025 sửa đổi, bổ sung một số điều của Nghị định 107/2018/NĐ-CP (đã nạp cả hai và nối quan_he.bai_bo); (3) bãi bỏ khoản 2 Điều 27 Nghị định 85/2024/NĐ-CP ngày 10-07-2024 quy định chi tiết một số điều của Luật Giá (chưa nạp trong sổ nên không khai cạnh quan_he để tránh sinh điểm mù THIEU_VAN_BAN). Đang còn hiệu lực.'
   hieu_luc_da_doi_chieu: true
   ngay: '2026-11-18'
   boi: tho-bo-ba-01@ozvietnam

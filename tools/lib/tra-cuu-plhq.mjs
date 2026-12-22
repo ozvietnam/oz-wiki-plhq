@@ -2648,10 +2648,20 @@ function lamMoiVanBanLienQuan(refs, store, opts = {}) {
     const khopTrucTiep = pinnedSet.has(k) || Boolean(meta.khopTrucTiep);
     const chuaToanVan = doc ? kiemVanBanChuaCoToanVan(doc, store) : false;
 
+    const mocBaiBo = taiNgay || store?.phien_ban || homNay();
     const replacements = (includeReplacements && (tinhTrang === 'HET_HIEU_LUC' || tinhTrang === 'HET_HIEU_LUC_MOT_PHAN') && doc)
       ? (tinhTrang === 'HET_HIEU_LUC'
           ? thuThapThayThe(doc)
           : (ng.bi_bai_bo_boi || [])
+              .filter((e) => {
+                // Chỉ xem là văn bản thay thế khi bãi bỏ toàn bộ (không ghi pham_vi hẹp theo điều/khoản/phụ lục).
+                const pv = boDau(String(e?.pham_vi || '')).trim().toLowerCase();
+                if (pv && !/\btoan\s+(?:bo|van)\b/.test(pv)) return false;
+                if (e?.tu_ngay && /^\d{4}-\d{2}-\d{2}$/.test(String(e.tu_ngay)) && mocBaiBo < String(e.tu_ngay)) {
+                  return false;
+                }
+                return true;
+              })
               .map((e) => chonBanGhi(store.byKhoa.get(khoa(e?.tu)), khoa(e?.tu)))
               .filter((r) => r && layTrangThaiVb(r) === 'CON_HIEU_LUC'))
       : [];
