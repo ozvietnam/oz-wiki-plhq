@@ -72,6 +72,12 @@ function docMau(overrides) {
   };
 }
 
+let cachedLiveStore = null;
+async function layLiveStore() {
+  if (!cachedLiveStore) cachedLiveStore = await taoKhoTraCuu({ root: ROOT });
+  return cachedLiveStore;
+}
+
 // --- Test 1: Chuẩn hóa ngày zero-padding (d/m/yyyy, dd/mm/yyyy, yyyy-mm-dd) & không tính trùng bonus ---
 {
   const root = soGia({
@@ -997,7 +1003,7 @@ function docMau(overrides) {
     JSON.stringify({ chem: rChem.can_kiem_cas, casSlug: rCasSlug.can_kiem_cas, nonChem: rNonChem.can_kiem_cas }),
   );
 
-  const liveStore = await taoKhoTraCuu({ root: ROOT });
+  const liveStore = await layLiveStore();
   const live2504 = traChinhSachTheoMaHs(liveStore, '2504', { limit: 10 });
   const live2804 = traChinhSachTheoMaHs(liveStore, '28041000', { limit: 10 });
   const live8517 = traChinhSachTheoMaHs(liveStore, '8517', { limit: 10 });
@@ -1828,7 +1834,7 @@ function docMau(overrides) {
 
   // (14e) Cổng OOS siết ranh giới dân sự/BHXH/thị thực kèm ngữ cảnh XNK & lọc câu ghép từ rời rạc (bigram thấp + BM25 thấp)
   {
-    const root = await taoKhoTraCuu({ root: ROOT });
+    const root = await layLiveStore();
     const oosRes1 = hoiPhapLuat(
       root,
       'Mức đóng bảo hiểm xã hội bắt buộc và giảm trừ gia cảnh thuế thu nhập cá nhân của nhân viên khai báo hải quan làm việc tại đại lý tính theo tỷ lệ nào?',

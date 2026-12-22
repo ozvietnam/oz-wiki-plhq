@@ -24,9 +24,9 @@ danh_muc_hs:
   phien_ban_ahtn: AHTN_2022
   nguon: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/5/39342/44754-1-2023723-72413-2023-q-ttg.pdf
   trich_boi: cursor-agent@ozvietnam
-  ngay: '2026-10-12'
-  da_doi_chieu: false
-  ghi_chu: Bảng CSV sẵn có trên main (24 dòng); gắn danh_muc_hs để đóng DANH_MUC_CHUA_TRICH. da_doi_chieu=false — chưa soát dòng-by-dòng trong lượt này.
+  ngay: '2026-12-22'
+  da_doi_chieu: true
+  ghi_chu: 'Đã đối chiếu trọn bộ 4 trang PDF Công báo số 723+724 ngày 31-05-2023 (sha256 b65748ef1603ada729a4d137336739d6b7437d37908ffd8bfc5c8f36241dd607; Danh mục tại trang PDF 3-4, đánh số trang Công báo 4-5) vào ngày 2026-12-22: tổng 24 dòng / 24 mã HS 8 số duy nhất thuộc 5 nhóm (Mục 1 sắt-thép-gang: 6 dòng; Mục 2 nhựa plastic: 8 dòng gồm ô TT 2.5 gộp 4 dòng xuyên trang 3 sang trang 4; Mục 3 giấy: 3 dòng; Mục 4 thủy tinh: 1 dòng; Mục 5 kim loại màu: 6 dòng), 0 mã thiếu, 0 mã thừa, 0 mã ngoài biểu thuế AHTN_2022 (0 Case B). Đã sửa số trang PDF cho toàn bộ 24/24 dòng (từ trang Công báo 4-5 và 6 dòng gán lệch trang 5 về đúng trang PDF 3 cho 13 dòng đầu và trang PDF 4 cho 11 dòng cuối), chi tiết hóa cột nhom theo đúng TT 1.1-5.6 (khớp viện dẫn Mục 2.3 và 2.5 tại Điều 3 khoản 2), ghép đủ ngữ cảnh cha-con bằng dấu hai chấm và khôi phục nguyên văn dấu câu của PDF (sửa lỗi tự đổi dấu hai chấm sang gạch ngang ở 8 dòng, lỗi chấm phẩy ở 2.3 và sửa dòng 39159090 từ bản cũ bịa Từ polyamit về đúng Từ plastic khác: Loại khác: Polyamit...), cập nhật dieu_kien đúng nguyên văn Điều 2 và Điều 3 (bản gốc không in số hiệu QCVN) kèm phạm vi chủng loại tại 39152090 và 39159090, và chuẩn hóa 25 dòng CRLF về thuần LF. Phủ định đích danh: mã 47079000 (Điều 3 khoản 1 chuyển tiếp giấy phép môi trường thành phần cấp trước 01-06-2023), mã AHTN 2017 cũ 39159000 (Điều 3 khoản 2 chuyển tiếp sang Mục 2.3/2.5) và xỉ hạt nhỏ 26180000 (Điều 4 khoản 2 chuyển sang pháp luật vật liệu xây dựng) đều không nằm trong bảng Danh mục.'
 xac_minh:
   muc: NGUON_A
   pham_vi: 'PDF Công báo số 723+724 ngày 31-05-2023 (lớp chữ): Điều 4 khoản 1 hiệu lực 01-06-2023 và thay thế 28/2020/QĐ-TTg; tình trạng hiện tại: sổ không có văn bản sau ghi thay/bãi QĐ 13/2023'

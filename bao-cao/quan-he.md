@@ -466,9 +466,13 @@ flowchart LR
   n_06_2018_TT_BYT["06/2018/TT-BYT<br/>hết hiệu lực"]
   n_48_2018_TT_BYT["48/2018/TT-BYT<br/>hết hiệu lực"]
   n_03_2021_TT_BYT["03/2021/TT-BYT<br/>hết hiệu lực"]
+  n_09_2025_TT_BNNMT["09/2025/TT-BNNMT<br/>hết hiệu lực một phần"]
+  n_24_2022_TT_BNNPTNT["24/2022/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_09_2026_NQ_CP["09/2026/NQ-CP<br/>còn hiệu lực"]
   n_46_2026_N__CP["46/2026/NĐ-CP<br/>tạm ngưng"]
   n_66_13_2026_NQ_CP["66.13/2026/NQ-CP<br/>tạm ngưng"]
+  n_09_2026_TT_BNNMT["09/2026/TT-BNNMT<br/>còn hiệu lực"]
+  n_02_2022_TT_BTNMT["02/2022/TT-BTNMT<br/>hết hiệu lực một phần"]
   n_09_VBHN_BTTTT["09/VBHN-BTTTT<br/>còn hiệu lực"]
   n_22_2018_TT_BTTTT["22/2018/TT-BTTTT<br/>hết hiệu lực một phần"]
   n_09_VBHN_BYT["09/VBHN-BYT<br/>còn hiệu lực"]
@@ -598,6 +602,7 @@ flowchart LR
   n_44_2026_TT_BYT["44/2026/TT-BYT<br/>còn hiệu lực"]
   n_19_VBHN_BNNPTNT_2024["19/VBHN-BNNPTNT/2024<br/>hết hiệu lực một phần"]
   n_50_2014_TT_BNNPTNT["50/2014/TT-BNNPTNT<br/>hết hiệu lực"]
+  n_20_2026_TT_BNNMT["20/2026/TT-BNNMT<br/>hết hiệu lực một phần"]
   n_20_2026_VBHN_TT_BYT["20/2026/VBHN-TT-BYT<br/>còn hiệu lực"]
   n_28_2025_TT_BYT["28/2025/TT-BYT<br/>còn hiệu lực"]
   n_45_2026_TT_BYT["45/2026/TT-BYT<br/>chưa có hiệu lực"]
@@ -611,9 +616,13 @@ flowchart LR
   n_11_2026_TT_BNNMT["11/2026/TT-BNNMT<br/>còn hiệu lực"]
   n_04_2018_TT_BNNPTNT["04/2018/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_94_2025_TT_BNNMT["94/2025/TT-BNNMT<br/>còn hiệu lực"]
-  n_17_2015_TT_BTNMT["17/2015/TT-BTNMT<br/>hết hiệu lực"]
-  n_23_2023_TT_BTNMT["23/2023/TT-BTNMT<br/>còn hiệu lực"]
   n_20_2016_TT_BTNMT["20/2016/TT-BTNMT<br/>hết hiệu lực một phần"]
+  n_66_2025_TT_BNNMT["66/2025/TT-BNNMT<br/>còn hiệu lực"]
+  n_17_2015_TT_BTNMT["17/2015/TT-BTNMT<br/>hết hiệu lực"]
+  n_38_2018_TT_BNNPTNT["38/2018/TT-BNNPTNT<br/>hết hiệu lực một phần"]
+  n_01_2021_TT_BNNPTNT["01/2021/TT-BNNPTNT<br/>hết hiệu lực"]
+  n_43_2025_TT_BNNMT["43/2025/TT-BNNMT<br/>hết hiệu lực"]
+  n_23_2023_TT_BTNMT["23/2023/TT-BTNMT<br/>còn hiệu lực"]
   n_2393_Q__BYT["2393/QĐ-BYT<br/>còn hiệu lực"]
   n_24_2023_QH15["24/2023/QH15<br/>hết hiệu lực một phần"]
   n_24_2026_TT_BYT["24/2026/TT-BYT<br/>còn hiệu lực"]
@@ -764,8 +773,11 @@ flowchart LR
   n_09_2024_TT_BYT -->|bãi bỏ từ 2024-07-26| n_06_2018_TT_BYT
   n_09_2024_TT_BYT -->|bãi bỏ từ 2024-07-26| n_48_2018_TT_BYT
   n_09_2024_TT_BYT -->|bãi bỏ từ 2024-07-26| n_03_2021_TT_BYT
+  n_09_2025_TT_BNNMT -->|sửa đổi Thay thế cụm từ chỉ cơ quan chuyên ngành tại Thông tư 13/2016/TT-BNNPTNT về quản lý thuốc thú y từ 2025-07-01| n_13_2016_TT_BNNPTNT
+  n_09_2025_TT_BNNMT -->|sửa đổi Thay thế cụm từ "Cơ quan Thú y" bằng "Cơ quan cấp giấy" tại Thông tư 24/2022/TT-BNNPTNT từ 2025-07-01| n_24_2022_TT_BNNPTNT
   n_09_2026_NQ_CP -->|tạm ngưng Tạm ngưng hiệu lực áp dụng đến hết ngày 15-04-2026 từ 2026-02-04| n_46_2026_N__CP
   n_09_2026_NQ_CP -->|tạm ngưng Tạm ngưng hiệu lực áp dụng đến hết ngày 15-04-2026 từ 2026-02-04| n_66_13_2026_NQ_CP
+  n_09_2026_TT_BNNMT -->|sửa đổi Sửa đổi, bổ sung một số điều của Thông tư 02/2022/TT-BTNMT quy định chi tiết thi hành Luật Bảo vệ môi trường từ 2026-01-29| n_02_2022_TT_BTNMT
   n_09_VBHN_BTTTT -->|hợp nhất| n_22_2018_TT_BTTTT
   n_09_VBHN_BTTTT -->|hợp nhất| n_11_2024_TT_BTTTT
   n_09_VBHN_BYT -->|hợp nhất| n_06_2011_TT_BYT
@@ -901,6 +913,7 @@ flowchart LR
   n_19_VBHN_BNNPTNT -->|hợp nhất| n_26_2018_TT_BNNPTNT
   n_19_VBHN_BNNPTNT -->|hợp nhất| n_01_2022_TT_BNNPTNT
   n_20_2017_TT_BNNPTNT -->|thay thế từ 2017-12-25| n_50_2014_TT_BNNPTNT
+  n_20_2026_TT_BNNMT -->|sửa đổi Sửa đổi, bổ sung một số điều của Thông tư 24/2022/TT-BNNPTNT về cơ sở, vùng an toàn dịch bệnh động vật từ 2026-04-03| n_24_2022_TT_BNNPTNT
   n_20_2026_VBHN_TT_BYT -->|hợp nhất| n_28_2025_TT_BYT
   n_20_2026_VBHN_TT_BYT -->|hợp nhất| n_45_2026_TT_BYT
   n_22_2018_TT_BTTTT -->|thay thế Toàn bộ Thông tư số 16/2015/TT-BTTTT ngày 17/6/2015 quy định chi tiết thi hành Nghị định số 187/2013/NĐ-CP về xuất khẩu, nhập khẩu hàng hóa trong lĩnh vực in, phát hành xuất bản phẩm (cùng Thông tư sửa đổi, bổ sung số 41/2016/TT-BTTTT ngày 26/12/2016) từ 2019-02-12| n_16_2015_TT_BTTTT
@@ -915,12 +928,24 @@ flowchart LR
   n_22_2026_TT_BNNMT -->|sửa đổi sửa đổi, bổ sung khoản 2 Điều 9 (hiệu lực 19-05-2026) và Điều 11 (hiệu lực 01-07-2026) hướng dẫn Luật Chăn nuôi từ 2026-05-19| n_94_2025_TT_BNNMT
   n_22_2026_TT_BNNMT -->|sửa đổi sửa đổi, bổ sung điểm a khoản 2 Điều 3, khoản 3 Điều 8 và điểm b khoản 3 Điều 9 về quản lý thuốc thú y từ 2026-05-19| n_13_2016_TT_BNNPTNT
   n_22_2026_TT_BNNMT -->|sửa đổi sửa đổi, bổ sung điểm d khoản 1 Điều 14 và điểm b khoản 3 Điều 19 về kiểm dịch động vật, sản phẩm động vật trên cạn từ 2026-05-19| n_01_2026_TT_BNNMT
+  n_22_2026_TT_BNNMT -->|sửa đổi sửa đổi, bổ sung Điều 11 về khai thác, sử dụng cơ sở dữ liệu tài nguyên, môi trường biển và hải đảo từ 2026-05-19| n_20_2016_TT_BTNMT
+  n_22_2026_TT_BNNMT -->|sửa đổi sửa đổi, bổ sung khoản 3, khoản 4 Điều 4 và điểm a, điểm b khoản 3, khoản 4, khoản 5 Điều 7 về chăn nuôi động vật khác (phân cấp từ 01-07-2026) từ 2026-07-01| n_66_2025_TT_BNNMT
+  n_22_2026_TT_BNNMT -->|sửa đổi sửa đổi, bổ sung Điều 3, khoản 2 Điều 9, Điều 14, khoản 1 Điều 15, khoản 2 Điều 17, khoản 1 và khoản 2 Điều 19, Điều 27, khoản 1 Điều 28, tên khoản 1 Điều 30, tên Điều 36 và Mẫu số 07.DT Phụ lục XII về cơ sở, vùng an toàn dịch bệnh động vật từ 2026-07-01| n_24_2022_TT_BNNPTNT
+  n_22_2026_TT_BNNMT -->|sửa đổi thay thế Mẫu số 04 Phụ lục II bằng Mẫu số 04 Phụ lục V từ 2026-05-19| n_02_2022_TT_BTNMT
   n_22_2026_TT_BNNMT -->|bãi bỏ khoản 2 Điều 1, Điều 7a, Phụ lục Ia và Phụ lục IIa từ 2026-09-01| n_33_2014_TT_BNNPTNT
   n_22_2026_TT_BNNMT -->|bãi bỏ khoản 2 Điều 11 từ 2026-05-19| n_17_2025_TT_BNNMT
   n_22_2026_TT_BNNMT -->|bãi bỏ điểm b khoản 1 Điều 13 từ 2026-08-01| n_11_2026_TT_BNNMT
   n_22_2026_TT_BNNMT -->|bãi bỏ từ 2026-05-19| n_17_2015_TT_BTNMT
   n_22_2026_TT_BNNMT -->|bãi bỏ Điều 3 từ 2026-05-19| n_04_2018_TT_BNNPTNT
   n_22_2026_TT_BNNMT -->|bãi bỏ điểm đ khoản 1, điểm đ khoản 3, điểm h khoản 4, điểm đ khoản 5, điểm g khoản 6 và điểm đ khoản 7 Điều 3 từ 2026-05-19| n_13_2016_TT_BNNPTNT
+  n_22_2026_TT_BNNMT -->|bãi bỏ khoản 1 Điều 19 về thẩm định, chứng nhận cơ sở ATTP nông lâm thủy sản từ 2026-05-19| n_38_2018_TT_BNNPTNT
+  n_22_2026_TT_BNNMT -->|bãi bỏ từ 2026-05-19| n_01_2021_TT_BNNPTNT
+  n_22_2026_TT_BNNMT -->|bãi bỏ từ 2026-05-19| n_17_2016_TT_BNNPTNT
+  n_22_2026_TT_BNNMT -->|bãi bỏ từ 2026-05-19| n_10_2024_TT_BNNPTNT
+  n_22_2026_TT_BNNMT -->|bãi bỏ từ 2026-05-19| n_43_2025_TT_BNNMT
+  n_22_2026_TT_BNNMT -->|bãi bỏ Điều 12, Điều 13, Điều 14 từ 2026-05-19| n_20_2016_TT_BTNMT
+  n_22_2026_TT_BNNMT -->|bãi bỏ khoản 4, khoản 5, điểm b khoản 6, khoản 7, khoản 9 và khoản 10 Điều 26 từ 2026-05-19| n_09_2025_TT_BNNMT
+  n_22_2026_TT_BNNMT -->|bãi bỏ khoản 1 Điều 1 từ 2026-05-19| n_20_2026_TT_BNNMT
   n_23_2023_TT_BTNMT -->|sửa đổi| n_20_2016_TT_BTNMT
   n_2393_Q__BYT -->|sửa đổi từ 2025-08-18| n_7866_Q__BYT
   n_24_2023_QH15 -->|sửa đổi Thay cụm từ “giấy phép thiết lập mạng viễn thông” bằng cụm từ “giấy phép cung cấp dịch vụ viễn thông có hạ tầng mạng” tại điểm b khoản 1 Điều 18a, điểm b khoản 3 Điều 20 và điểm a khoản 2 Điều 24 Luật Tần số vô tuyến điện từ 2024-07-01| n_42_2009_QH12
@@ -1272,6 +1297,8 @@ flowchart LR
   n_38_2025_TT_BCT["38/2025/TT-BCT<br/>hết hiệu lực một phần"]
   n_26_2026_TT_BCT["26/2026/TT-BCT<br/>còn hiệu lực"]
   n_51_VBHN_BCT["51/VBHN-BCT<br/>còn hiệu lực"]
+  n_57_2024_QH15["57/2024/QH15<br/>hết hiệu lực một phần"]
+  n_22_2023_QH15["22/2023/QH15<br/>còn hiệu lực"]
   n_63_2026_TT_BKHCN["63/2026/TT-BKHCN<br/>chưa có hiệu lực"]
   n_80_2023_N__CP["80/2023/NĐ-CP<br/>còn hiệu lực"]
   n_83_2014_N__CP["83/2014/NĐ-CP<br/>còn hiệu lực"]
@@ -1366,6 +1393,8 @@ flowchart LR
   n_48_2026_TT_BCT -->|bãi bỏ Điều 18 từ 2026-09-05| n_26_2026_TT_BCT
   n_51_VBHN_BCT -->|hợp nhất| n_38_2014_TT_BCT
   n_51_VBHN_BCT -->|hợp nhất| n_42_2019_TT_BCT
+  n_57_2024_QH15 -->|sửa đổi Sửa đổi, bổ sung một số điều của Luật Đầu tư năm 2020 (Điều 2; phần này đã hết hiệu lực theo khoản 4 Điều 51 Luật Đầu tư số 143/2025/QH15 từ 01-03-2026 / 01-07-2026) từ 2025-01-15| n_61_2020_QH14
+  n_57_2024_QH15 -->|sửa đổi Sửa đổi, bổ sung một số điều của Luật Đấu thầu (chỉ định thầu, mua thuốc/thiết bị y tế bán lẻ tại nhà thuốc cơ sở y tế công lập, ưu đãi, đấu thầu trước — Điều 4) từ 2025-01-15| n_22_2023_QH15
   n_63_2026_TT_BKHCN -->|thay thế từ 2027-01-01| n_11_2018_TT_BTTTT
   n_67_2026_TT_BCT -->|sửa đổi từ 2026-10-20| n_19_2026_TT_BCT
   n_80_2023_N__CP -->|sửa đổi từ 2023-11-17| n_83_2014_N__CP

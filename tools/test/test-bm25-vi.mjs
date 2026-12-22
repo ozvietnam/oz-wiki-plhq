@@ -48,9 +48,44 @@ check(
   'BM25 xếp tài liệu khớp đúng ngữ nghĩa + tiêu đề ("gia công") cao hơn ("giá công" & tài liệu dài)',
   (resGc.get(0)?.score || 0) > (resGc.get(1)?.score || 0)
   && (resGc.get(0)?.score || 0) > (resGc.get(2)?.score || 0)
-  && resGc.get(0)?.idfCov === 1,
+  && resGc.get(0)?.idfCov === 1
+  && idx.postOffsets instanceof Int32Array
+  && idx.postDocIdx instanceof Int32Array
+  && idx.postTf instanceof Float64Array,
   JSON.stringify([resGc.get(0)?.score, resGc.get(1)?.score, resGc.get(2)?.score]),
 );
+
+// 2b. Chỉ mục CSR nén cho điểm giống tuyệt đối đường dẫn legacy postings Map
+{
+  const legacyIdx = {
+    N: idx.N,
+    avgdl: idx.avgdl,
+    docLens: idx.docLens,
+    df: idx.df,
+    idf: idx.idf,
+    maxIdf: idx.maxIdf,
+    k1: idx.k1,
+    b: idx.b,
+    postings: new Map(
+      [...idx.termIds.entries()].map(([term, tid]) => {
+        const pairs = [];
+        for (let p = idx.postOffsets[tid]; p < idx.postOffsets[tid + 1]; p += 1) {
+          pairs.push([idx.postDocIdx[p], idx.postTf[p]]);
+        }
+        return [term, pairs];
+      }),
+    ),
+  };
+  const legacyRes = truyVanBm25(legacyIdx, qSpecGc);
+  const exactEqual = [0, 1, 2].every(
+    (docId) => Math.abs((resGc.get(docId)?.score || 0) - (legacyRes.get(docId)?.score || 0)) < 1e-12,
+  );
+  check(
+    'BM25 CSR nén (Int32Array + Float64Array) cho điểm số khớp chính xác tuyệt đối (< 1e-12) với postings dạng mảng',
+    exactEqual && idx.df.get('gia') > 0 && idx.idf.get('gia') > 0,
+    JSON.stringify({ csr: resGc.get(0)?.score, legacy: legacyRes.get(0)?.score }),
+  );
+}
 
 // 3. Tích hợp kho thật: OOS Gate + Replacement Ranking + 2-lane
 const store = await taoKhoTraCuu({ root: ROOT });
