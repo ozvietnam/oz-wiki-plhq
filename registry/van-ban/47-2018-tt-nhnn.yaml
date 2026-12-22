@@ -23,9 +23,9 @@ danh_muc_hs:
   phien_ban_ahtn: AHTN_2017
   nguon: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2018/12/28060/25176-1-201965-6647-2018-tt-nhnn.pdf
   trich_boi: cursor-agent@ozvietnam
-  ngay: '2026-10-12'
-  da_doi_chieu: false
-  ghi_chu: Bảng CSV sẵn có trên main (4 dòng); gắn danh_muc_hs để đóng DANH_MUC_CHUA_TRICH. da_doi_chieu=false — chưa soát dòng-by-dòng trong lượt này.
+  ngay: '2026-12-22'
+  da_doi_chieu: true
+  ghi_chu: 'Đã đối chiếu trọn bộ 2 trang PDF Công báo số 65+66 ngày 18-01-2019 (sha256 13a198e81b0f6edfa370a36188485646cdd61fdb1fbc39bd2e749dd293043348; lời văn Điều 1-3 ở trang PDF 1 / trang Công báo 59; Danh mục ở trang PDF 2 / trang Công báo 60) vào ngày 2026-12-22: gồm 2 bảng (I. Hàng hóa nhập khẩu STT 1 và II. Hàng hóa xuất khẩu STT 1), mỗi bảng có 1 ô gộp 2 mã HS 8 số (7108.12.10 và 7108.12.90) tách thành tổng 4 dòng CSV / 2 mã HS 8 số duy nhất, 0 mã thiếu, 0 mã thừa, giữ nguyên phien_ban_ahtn AHTN_2017 (cả 2/2 mã đều tồn tại hợp lệ trong biểu thuế AHTN_2022, 0 Case B). Đã sửa số trang PDF cho cả 4/4 dòng từ 59 (số trang Công báo của trang 1) về đúng trang PDF 2; khôi phục nguyên văn mo_ta ghép đủ TÊN HÀNG HÓA và MÔ TẢ HÀNG HÓA kèm mệnh đề ngoại trừ cho cả 2 mã trong ô gộp (bỏ lỗi tự cắt mô tả ở 71081210 và bịa cụm Vàng ở dạng khác không có trong PDF ở 71081290); chuẩn hóa dieu_kien tách rõ chiều nhập khẩu (I.1) và xuất khẩu (II.1), bỏ viện dẫn sai Điều 6 NĐ 69/2018/NĐ-CP (căn cứ quản lý giấy phép XNK vàng nguyên liệu theo NĐ 24/2012/NĐ-CP và quy định quản lý ngoại thương; NĐ 69/2018/NĐ-CP nay đã được NĐ 292/2026/NĐ-CP thay thế từ 05-09-2026) và ghi đầy đủ mệnh đề ngoại trừ (trừ vàng dạng bột, dung dịch, vẩy hàn, muối vàng và các loại vàng trang sức dưới dạng bán thành phẩm). Bản gốc PDF không in ngưỡng hàm lượng vàng hay chú thích cuối bảng.'
 xac_minh:
   muc: NGUON_A
   pham_vi: 'PDF Công báo số 65+66 ngày 18-01-2019 (lớp chữ): Điều 2 hiệu lực 12-02-2019; lược đồ Công báo không ghi văn bản thay/bãi; vbpl.vn ItemID=133842 thẻ «Hiệu lực: Còn hiệu lực» (kiểm đến 04-10-2026)'
