@@ -13,15 +13,31 @@ nguon:
     truy_cap: '2026-07-02'
   - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/12/40996/48199-1-2024101-10217-2023-tt-bnnptnt.pdf
     truy_cap: '2026-10-04'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/12/40996/48202-1-2024103-10417-2023-tt-bnnptnt.pdf
+    truy_cap: '2026-12-22'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/12/40996/48205-1-2024105-10617-2023-tt-bnnptnt.pdf
+    truy_cap: '2026-12-22'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/12/40996/48208-1-2024107-10817-2023-tt-bnnptnt.pdf
+    truy_cap: '2026-12-22'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/12/40996/48211-1-2024109-11017-2023-tt-bnnptnt.pdf
+    truy_cap: '2026-12-22'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/12/40996/48227-1-2024111-11217-2023-tt-bnnptnt.pdf
+    truy_cap: '2026-12-22'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/12/40996/48229-1-2024113-11417-2023-tt-bnnptnt.pdf
+    truy_cap: '2026-12-22'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/12/40996/48231-1-2024115-11617-2023-tt-bnnptnt.pdf
+    truy_cap: '2026-12-22'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/12/40996/48324-1-2024117-11817-2023-tt-bnnptnt.pdf
+    truy_cap: '2026-12-22'
 trich_dan_trong_bieu_thue: 340
 danh_muc_hs:
   tep: danh-muc/17-2023-tt-bnnptnt.csv
   phien_ban_ahtn: AHTN_2022
   nguon: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/12/40996/48199-1-2024101-10217-2023-tt-bnnptnt.pdf
   trich_boi: cursor-agent@ozvietnam
-  ngay: '2026-10-12'
-  da_doi_chieu: false
-  ghi_chu: Bảng CSV sẵn có trên main (763 dòng); gắn danh_muc_hs để đóng DANH_MUC_CHUA_TRICH. da_doi_chieu=false — chưa soát dòng-by-dòng trong lượt này.
+  ngay: '2026-12-22'
+  da_doi_chieu: true
+  ghi_chu: 'Đã đối chiếu người thứ hai (2026-12-22, 5060-agy) trọn bộ 9 kỳ Công báo bậc A (101+102 đến 117+118, tổng 808 trang PDF lớp chữ điện tử, 8 trang cuối kỳ 1-8 trống, kết thúc tại trang 808 kèm Chú giải 1-3 và chữ ký Bộ NN&PTNT): K1(CB 101+102: tr.1-62, sha256 1a168b92); K2(CB 103+104: tr.63-157, sha256 ad26bffa); K3(CB 105+106: tr.158-252, sha256 3d5dec58); K4(CB 107+108: tr.253-347, sha256 7aa3890d); K5(CB 109+110: tr.348-442, sha256 bfa24b17); K6(CB 111+112: tr.443-537, sha256 03c24373); K7(CB 113+114: tr.538-632, sha256 27d36bd7); K8(CB 115+116: tr.633-727, sha256 c16a8be5); K9(CB 117+118: tr.728-808, sha256 c77b6a57). Khôi phục toàn bộ bảng từ 763 dòng / 18 mã (chỉ Chương 01 Kỳ 1) lên 1035 dòng nhóm theo (ma_hs, nhom) đại diện trọn 9117 dòng loài/nhóm loài trên 341 mã HS 8 số duy nhất (340 mã hợp lệ khớp 340/340 mã trích dẫn biểu thuế AHTN 2022 thuộc 15 Chương từ Mục I.1-I.9, Mục II.1-II.5 đến Mục III + 1 mã Case B in nguyên văn 0310.92.00 tại Kỳ 5 trang cộng dồn 356 / Công báo 109+110 trang in 10 cho Cá chình Anguilla ssp., tương ứng 0301.92.00 trong AHTN 2022). Sửa lỗi P0: đổi loai_tac_dong từ KIEM_DICH_DONG_VAT sang KHAC (bảng đối chiếu mã HS; nghĩa vụ cấm thương mại hoặc giấy phép CITES theo NĐ 06/2019/NĐ-CP và NĐ 84/2021/NĐ-CP), thống nhất phu_luc = Bảng mã HS, chuẩn hóa cột nhom theo đúng cột 4 bản gốc (17 giá trị CITES/IA/IB/IIA/IIB, bỏ STT giả), chuẩn hóa dieu_kien đồng nhất theo (Mục lớn I/II/III, nhom) giúp chỉ mục theo mã gọn đúng 1035 cạnh / 341 mã. Quy ước cột trang: số trang PDF cộng dồn 1-based xuyên 9 kỳ (1..808).'
 xac_minh:
   muc: NGUON_A
   pham_vi: |
