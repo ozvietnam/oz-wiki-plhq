@@ -1,6 +1,6 @@
 # Báo cáo điểm mù — 2026-12-22
 
-Tổng 3128 điểm: **17 cao**, 27 vừa, 3084 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3131 điểm: **17 cao**, 30 vừa, 3084 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
@@ -9,7 +9,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 | Sắp hết hiệu lực (≤60 ngày) | Cao | 16 | `hieu-luc` |
 | Văn bản hướng dẫn mất gốc | Cao | 1 | `hieu-luc` |
 | Sắp có hiệu lực (≤60 ngày) | Vừa | 18 | `doc-hieu` |
-| THIEU_VBHN | Vừa | 5 | `nap-lam-sach` |
+| THIEU_VBHN | Vừa | 8 | `nap-lam-sach` |
 | Wiki nhắc văn bản chưa đăng ký | Vừa | 2 | `lien-ket-cheo` |
 | Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A | Vừa | 2 | `truy-vet-nguon` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
@@ -66,18 +66,21 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **87/2026/TT-BXD có hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **88/2026/TT-BXD có hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 
-## THIEU_VBHN (5)
+## THIEU_VBHN (8)
 
 - [ ] **12/2018/TT-BCT đã bị sửa đổi 4 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 12/2018/TT-BCT trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 12/2018/TT-BCT.
+- [ ] **13/2016/TT-BNNPTNT đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 13/2016/TT-BNNPTNT trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 13/2016/TT-BNNPTNT.
 - [ ] **191/2015/TT-BTC đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 191/2015/TT-BTC trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 191/2015/TT-BTC.
 - [ ] **209/2013/NĐ-CP đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 209/2013/NĐ-CP trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 209/2013/NĐ-CP.
+- [ ] **24/2022/TT-BNNPTNT đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 24/2022/TT-BNNPTNT trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 24/2022/TT-BNNPTNT.
 - [ ] **37/2013/TT-BCT đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 37/2013/TT-BCT trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 37/2013/TT-BCT.
 - [ ] **57/2018/TT-BCT đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 57/2018/TT-BCT trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 57/2018/TT-BCT.
+- [ ] **61/2020/QH14 đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 61/2020/QH14 trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 61/2020/QH14.
 
 ## Wiki nhắc văn bản chưa đăng ký (2)
 
+- [ ] **Wiki nhắc 57/2024/QH14 nhưng sổ chưa có** — Thêm vào sổ (wiki/log.md, wiki/sources/211-2025-nd-cp.md, wiki/sources/57-2024-qh15.md).
 - [ ] **Wiki nhắc 45/2020/NĐ-CP nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/118-2025-nd-cp.md, wiki/sources/32-2026-tt-byt.md).
-- [ ] **Wiki nhắc 57/2024/QH14 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/211-2025-nd-cp.md).
 
 ## Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A (2)
 

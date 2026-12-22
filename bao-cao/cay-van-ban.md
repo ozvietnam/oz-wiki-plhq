@@ -1,6 +1,6 @@
 # Cây văn bản pháp luật XNK — 2026-12-22
 
-3659 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3660 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -3418,7 +3418,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 
 ## Quản lý ngoại thương `quan-ly-ngoai-thuong`
 
-35 văn bản, 30 chưa hết hiệu lực.
+36 văn bản, 31 chưa hết hiệu lực.
 
 - 🟢 [3261/QĐ-BCT](../registry/van-ban/3261-qd-bct-2026.yaml) — Quyết định Ban hành Đề án Thúc đẩy thương mại điện tử xuyên biên giới nhằm nâng cao năng lực xuất khẩu của doanh nghiệp Việt Nam đến năm 2030
 - 🔵 [71/2026/TT-BCT](../registry/van-ban/71-2026-tt-bct.yaml) — Quy định tiêu chí phân loại, phân hạng trung tâm logistics
@@ -3436,6 +3436,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [03/VBHN-BCT](../registry/van-ban/03-vbhn-bct-2025.yaml) — Quy định xử phạt vi phạm hành chính trong hoạt động thương mại, sản xuất, buôn bán hàng giả, hàng cấm và bảo vệ quyền lợi người tiêu dùng
 - 🟢 [24/2025/NĐ-CP](../registry/van-ban/24-2025-nd-cp.yaml) — Nghị định số 24/2025/NĐ-CP ngày 21/02/2025 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 98/2020/NĐ-CP ngày 26 tháng 8 năm 2020 của Chính phủ quy định xử phạt vi phạm hành chính trong hoạt động thương mại, sản xuất, buôn bán hàng giả, hàng cấm và bảo vệ quyền lợi người tiêu dùng, đã được sửa đổi, bổ sung một số điều theo Nghị định số 17/2022/NĐ-CP ngày 31 tháng 01 năm 2022 của Chính phủ
 - ⚫ [01/2025/NĐ-CP](../registry/van-ban/01-2025-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 107/2018/NĐ-CP ngày 15 tháng 8 năm 2018 của Chính phủ về kinh doanh xuất khẩu gạo _(hết hiệu lực 2026-10-01)_
+- 🟡 [57/2024/QH15](../registry/van-ban/57-2024-qh15.yaml) — Luật sửa đổi, bổ sung một số điều của Luật Quy hoạch, Luật Đầu tư, Luật Đầu tư theo phương thức đối tác công tư và Luật Đấu thầu
 - 🟡 [85/2024/NĐ-CP](../registry/van-ban/85-2024-nd-cp.yaml) — Quy định chi tiết một số điều của Luật Giá
 - 🟢 [42/2024/QH15](../registry/van-ban/42-2024-qh15.yaml) — Luật Quản lý, sử dụng vũ khí, vật liệu nổ và công cụ hỗ trợ
 - 🟢 [55/2024/NĐ-CP](../registry/van-ban/55-2024-nd-cp.yaml) — Quy định chi tiết một số điều của Luật Bảo vệ quyền lợi người tiêu dùng
@@ -3850,7 +3851,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Danh mục thuộc Bộ Y tế `kiem-tra-chuyen-nganh/byt`
 
-75 văn bản, 57 chưa hết hiệu lực.
+76 văn bản, 58 chưa hết hiệu lực.
 
 - 🟢 [20/2026/VBHN-TT-BYT](../registry/van-ban/20-2026-vbhn-tt-byt.yaml) — Quy định về Thực hành tốt sản xuất thuốc, nguyên liệu làm thuốc
 - 🔵 [56/2026/TT-BYT](../registry/van-ban/56-2026-tt-byt.yaml) — Ban hành danh mục thuốc có ít nhất 03 hãng trong nước sản xuất trên dây chuyền sản xuất thuốc đáp ứng nguyên tắc, tiêu chuẩn EU-GMP hoặc tương đương EU-GMP và đáp ứng tiêu chí kỹ thuật theo quy định của Bộ Y tế và về chất lượng, giá, khả năng cung cấp
@@ -3884,6 +3885,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🟢 [32/2025/TT-BYT](../registry/van-ban/32-2025-tt-byt.yaml) — Quy định quản lý về chất lượng thuốc cổ truyền, vị thuốc cổ truyền, dược liệu
 - 🟢 [163/2025/NĐ-CP](../registry/van-ban/163-2025-nd-cp.yaml) — Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Dược
 - ⚫ [12/2025/TT-BYT](../registry/van-ban/12-2025-tt-byt.yaml) — Quy định việc đăng ký lưu hành thuốc, nguyên liệu làm thuốc _(hết hiệu lực 2026-10-01)_
+- 🟡 [57/2024/QH15](../registry/van-ban/57-2024-qh15.yaml) — Luật sửa đổi, bổ sung một số điều của Luật Quy hoạch, Luật Đầu tư, Luật Đầu tư theo phương thức đối tác công tư và Luật Đấu thầu
 - 🟢 [44/2024/QH15](../registry/van-ban/44-2024-qh15.yaml) — Luật sửa đổi, bổ sung một số điều của Luật Dược
 - ⚫ [27/2024/TT-BYT](../registry/van-ban/27-2024-tt-byt.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 20/2017/TT-BYT ngày 10 tháng 5 năm 2017 của Bộ trưởng Bộ Y tế quy định chi tiết một số điều của Luật Dược và Nghị định số 54/2017/NĐ-CP ngày 08 tháng 5 năm 2017 của Chính phủ về thuốc và nguyên liệu làm thuốc phải kiểm soát đặc biệt _(hết hiệu lực 2026-07-16)_
 - 🟢 [3235/QĐ-BYT](../registry/van-ban/3235-qd-byt-2024.yaml) — Về việc công bố Danh mục thuốc, dược chất thuộc Danh mục chất bị cấm sử dụng trong một số ngành, lĩnh vực

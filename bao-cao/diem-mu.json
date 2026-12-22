@@ -1,6 +1,6 @@
 {
   "ngay": "2026-12-22",
-  "tong": 3128,
+  "tong": 3131,
   "diem": [
     {
       "ma": "KHONG_TOAN_VAN",
@@ -3222,6 +3222,15 @@
       "muc_tieu": "129/TB-TCHQ/2021",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VBHN",
+      "muc": "Vừa",
+      "tieuDe": "13/2016/TT-BNNPTNT đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất",
+      "muc_tieu": "13/2016/TT-BNNPTNT",
+      "viec": "Tìm văn bản hợp nhất (VBHN) của 13/2016/TT-BNNPTNT trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 13/2016/TT-BNNPTNT.",
+      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {
@@ -9585,6 +9594,15 @@
       "muc_tieu": "24/2018/TT-BNNPTNT",
       "viec": "Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.",
       "luong": "do-tham",
+      "trongSo": 0
+    },
+    {
+      "ma": "THIEU_VBHN",
+      "muc": "Vừa",
+      "tieuDe": "24/2022/TT-BNNPTNT đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất",
+      "muc_tieu": "24/2022/TT-BNNPTNT",
+      "viec": "Tìm văn bản hợp nhất (VBHN) của 24/2022/TT-BNNPTNT trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 24/2022/TT-BNNPTNT.",
+      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {
@@ -20541,6 +20559,15 @@
       "trongSo": 0
     },
     {
+      "ma": "THIEU_VBHN",
+      "muc": "Vừa",
+      "tieuDe": "61/2020/QH14 đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất",
+      "muc_tieu": "61/2020/QH14",
+      "viec": "Tìm văn bản hợp nhất (VBHN) của 61/2020/QH14 trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 61/2020/QH14.",
+      "luong": "nap-lam-sach",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "6101/TB-TCHQ/2018: TB-TCHQ chưa có nguồn chính thống",
@@ -26105,18 +26132,18 @@
     {
       "ma": "WIKI_NHAC_CHUA_DANG_KY",
       "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 45/2020/NĐ-CP nhưng sổ chưa có",
-      "muc_tieu": "45/2020/NĐ-CP",
-      "viec": "Thêm vào sổ (wiki/sources/118-2025-nd-cp.md, wiki/sources/32-2026-tt-byt.md).",
+      "tieuDe": "Wiki nhắc 57/2024/QH14 nhưng sổ chưa có",
+      "muc_tieu": "57/2024/QH14",
+      "viec": "Thêm vào sổ (wiki/log.md, wiki/sources/211-2025-nd-cp.md, wiki/sources/57-2024-qh15.md).",
       "luong": "lien-ket-cheo",
       "trongSo": 0
     },
     {
       "ma": "WIKI_NHAC_CHUA_DANG_KY",
       "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 57/2024/QH14 nhưng sổ chưa có",
-      "muc_tieu": "57/2024/QH14",
-      "viec": "Thêm vào sổ (wiki/sources/211-2025-nd-cp.md).",
+      "tieuDe": "Wiki nhắc 45/2020/NĐ-CP nhưng sổ chưa có",
+      "muc_tieu": "45/2020/NĐ-CP",
+      "viec": "Thêm vào sổ (wiki/sources/118-2025-nd-cp.md, wiki/sources/32-2026-tt-byt.md).",
       "luong": "lien-ket-cheo",
       "trongSo": 0
     },
