@@ -20,7 +20,7 @@ import {
   nhungNgoaiTuyenQuaGpu,
   truyVanHammingBit768,
 } from '../lib/adapters/embed-bit768-adapter.mjs';
-import { chayNhungBit768, docCauHinh9Router, kiemTraRecallBit768, nhungTheoLoAnToan, taoVectorMock768, thuThapMucNhungBit768, tongHopKetQuaNhung } from '../nhung-bit768.mjs';
+import { chayNhungBit768, chuanHoaTenMoHinhMeta, docCauHinh9Router, kiemTraRecallBit768, nhungTheoLoAnToan, taoVectorMock768, thuThapMucNhungBit768, tongHopKetQuaNhung } from '../nhung-bit768.mjs';
 
 let pass = 0;
 let fail = 0;
@@ -184,9 +184,13 @@ const toolSrc = readFileSync(join(ROOT, 'tools', 'nhung-bit768.mjs'), 'utf8');
 const adapterSrc = readFileSync(join(ROOT, 'tools', 'lib', 'adapters', 'embed-bit768-adapter.mjs'), 'utf8');
 const metaRaw = readFileSync(metaPath, 'utf8');
 const reLeak = /\b192\.168\.\d{1,3}\.\d{1,3}\b|OZ_9ROUTER_API_KEY\s*=\s*['"][^'"]+['"]|\/Users\/ozvietnamdesktop/u;
+const metaJson = JSON.parse(metaRaw);
 check(
-  '6. An ninh: 0 IP 192.168.*, 0 khóa API cứng, 0 đường dẫn /Users/ozvietnamdesktop trong mã nguồn & meta',
-  !reLeak.test(toolSrc) && !reLeak.test(adapterSrc) && !reLeak.test(metaRaw),
+  '6. An ninh: 0 IP 192.168.*, 0 khóa API cứng, 0 đường dẫn /Users/ozvietnamdesktop & 0 tiền tố gpu-5060/ trong meta',
+  !reLeak.test(toolSrc)
+    && !reLeak.test(adapterSrc)
+    && !reLeak.test(metaRaw)
+    && !String(metaJson?.model || '').startsWith('gpu-5060/'),
 );
 
 // 7. Hỗ trợ OZ_GPU_URL, 429/503 Retry-After, tương thích tiền tố gpu-5060/ & ghi --vao/--ket-qua/--tong-hop
@@ -228,12 +232,14 @@ try {
     quiet: true,
   });
   const sum7 = tongHopKetQuaNhung(kq7);
+  const modelClean7 = chuanHoaTenMoHinhMeta('gpu-5060/nomic-embed-text-v2-moe:latest');
   check(
     '7. OZ_GPU_URL + 429 Retry-After + tương thích tên mô hình & --vao/--ket-qua/--tong-hop',
     cfgGpu.baseUrl === 'http://127.0.0.1:11437'
       && vecs7.length === 1 && sleeps7[0] === 3000
-      && rAlias.skipped === true && sum7.dat === true && sum7.skip === 1,
-    JSON.stringify({ cfgGpu, sleeps7, rAlias, sum7 }),
+      && rAlias.skipped === true && sum7.dat === true && sum7.skip === 1
+      && modelClean7 === 'nomic-embed-text-v2-moe:latest',
+    JSON.stringify({ cfgGpu, sleeps7, rAlias, sum7, modelClean7 }),
   );
 
   // 8. 429 thiếu/rỗng Retry-After chờ 20s (tối đa 30p > 12 lần) & SIGTERM ngắt giữa chừng -> resume 0 trùng + nguyên tử .bin/.meta

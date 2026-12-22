@@ -66,6 +66,7 @@ raw_paths:
 ## Related sources
 
 - [[sources/15-2012-qh13]] — Đạo luật gốc Luật Xử lý vi phạm hành chính được hợp nhất trong `90/VBHN-VPQH`.
+- [[sources/02-2026-nd-cp]] — Nghị định xử phạt VPHC lĩnh vực phí, lệ phí (Điều 24 quy định thẩm quyền Hải quan theo Điều 37a).
 
 ---
 

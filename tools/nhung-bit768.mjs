@@ -278,6 +278,10 @@ function docPartialVecs(partialPath) {
   return map;
 }
 
+export function chuanHoaTenMoHinhMeta(model) {
+  return String(model || '').trim().replace(/^gpu-5060\//, '');
+}
+
 export async function chayNhungBit768({
   root = ROOT,
   outDir = join(ROOT, 'data', 'embed-bit768'),
@@ -337,8 +341,8 @@ export async function chayNhungBit768({
     try {
       const prevMeta = JSON.parse(readFileSync(metaPath, 'utf8'));
       const prevBin = readFileSync(binPath);
-      const prevModelBase = String(prevMeta?.model || '').replace(/^gpu-5060\//, '');
-      const curModelBase = String(model || '').replace(/^gpu-5060\//, '');
+      const prevModelBase = chuanHoaTenMoHinhMeta(prevMeta?.model);
+      const curModelBase = chuanHoaTenMoHinhMeta(model);
       if (
         prevMeta?.schema === BIT768_SCHEMA_VERSION
         && prevModelBase === curModelBase
@@ -518,7 +522,7 @@ export async function chayNhungBit768({
   const countWiki = items.filter((x) => x.loai === 'wiki_chunk').length;
   const metaOut = {
     schema: BIT768_SCHEMA_VERSION,
-    model,
+    model: chuanHoaTenMoHinhMeta(model),
     so_bit: SO_BIT,
     so_byte_moi_doan: SO_BYTE_MOI_DOAN,
     tong_muc: items.length,
