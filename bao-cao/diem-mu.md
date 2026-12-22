@@ -1,6 +1,6 @@
 # Báo cáo điểm mù — 2026-12-22
 
-Tổng 3134 điểm: **17 cao**, 45 vừa, 3072 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3133 điểm: **17 cao**, 44 vừa, 3072 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
@@ -10,7 +10,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 | Văn bản hướng dẫn mất gốc | Cao | 1 | `hieu-luc` |
 | Wiki nhắc văn bản chưa đăng ký | Vừa | 19 | `lien-ket-cheo` |
 | Sắp có hiệu lực (≤60 ngày) | Vừa | 18 | `doc-hieu` |
-| THIEU_VBHN | Vừa | 6 | `nap-lam-sach` |
+| THIEU_VBHN | Vừa | 5 | `nap-lam-sach` |
 | Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A | Vừa | 2 | `truy-vet-nguon` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
 | TB-TCHQ cá biệt chưa đối chiếu nguồn A | Thấp | 1367 | `tb-tchq` |
@@ -88,10 +88,9 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **87/2026/TT-BXD có hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **88/2026/TT-BXD có hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 
-## THIEU_VBHN (6)
+## THIEU_VBHN (5)
 
 - [ ] **12/2018/TT-BCT đã bị sửa đổi 4 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 12/2018/TT-BCT trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 12/2018/TT-BCT.
-- [ ] **15/2012/QH13 đã bị sửa đổi 4 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 15/2012/QH13 trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 15/2012/QH13.
 - [ ] **191/2015/TT-BTC đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 191/2015/TT-BTC trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 191/2015/TT-BTC.
 - [ ] **209/2013/NĐ-CP đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 209/2013/NĐ-CP trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 209/2013/NĐ-CP.
 - [ ] **37/2013/TT-BCT đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 37/2013/TT-BCT trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 37/2013/TT-BCT.

@@ -1627,6 +1627,13 @@ flowchart LR
   n_58_2005_QH11["58/2005/QH11<br/>hết hiệu lực"]
   n_90_2020_TT_BTC["90/2020/TT-BTC<br/>hết hiệu lực"]
   n_155_2016_TT_BTC["155/2016/TT-BTC<br/>hết hiệu lực"]
+  n_90_VBHN_VPQH["90/VBHN-VPQH<br/>còn hiệu lực"]
+  n_15_2012_QH13["15/2012/QH13<br/>còn hiệu lực"]
+  n_54_2014_QH13["54/2014/QH13<br/>còn hiệu lực"]
+  n_18_2017_QH14["18/2017/QH14<br/>còn hiệu lực"]
+  n_09_2022_QH15["09/2022/QH15<br/>còn hiệu lực"]
+  n_56_2024_QH15["56/2024/QH15<br/>hết hiệu lực"]
+  n_116_2025_QH15["116/2025/QH15<br/>còn hiệu lực"]
   n_02_VBHN_BNNPTNT_2022 -->|hợp nhất| n_90_2017_N__CP
   n_02_VBHN_BNNPTNT_2022 -->|hợp nhất| n_04_2020_N__CP
   n_02_VBHN_BNNPTNT_2022 -->|hợp nhất| n_14_2021_N__CP
@@ -1655,6 +1662,12 @@ flowchart LR
   n_45_2016_N__CP -->|sửa đổi sửa đổi, bổ sung một số điều (Điều 1, Điều 2) từ 2016-08-01| n_127_2013_N__CP
   n_58_2005_QH11 -->|sửa đổi từ 2006-06-01| n_09_1998_QH10
   n_90_2020_TT_BTC -->|thay thế từ 2020-12-26| n_155_2016_TT_BTC
+  n_90_VBHN_VPQH -->|hợp nhất| n_15_2012_QH13
+  n_90_VBHN_VPQH -->|hợp nhất| n_54_2014_QH13
+  n_90_VBHN_VPQH -->|hợp nhất| n_18_2017_QH14
+  n_90_VBHN_VPQH -->|hợp nhất| n_09_2022_QH15
+  n_90_VBHN_VPQH -->|hợp nhất| n_56_2024_QH15
+  n_90_VBHN_VPQH -->|hợp nhất| n_116_2025_QH15
 ```
 
 ## Xuất xứ hàng hoá và các hiệp định thương mại tự do

@@ -1,6 +1,6 @@
 {
   "ngay": "2026-12-22",
-  "tong": 3134,
+  "tong": 3133,
   "diem": [
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
@@ -3960,15 +3960,6 @@
       "muc_tieu": "149/TB-TCHQ/2019",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "THIEU_VBHN",
-      "muc": "Vừa",
-      "tieuDe": "15/2012/QH13 đã bị sửa đổi 4 lần nhưng chưa có văn bản hợp nhất",
-      "muc_tieu": "15/2012/QH13",
-      "viec": "Tìm văn bản hợp nhất (VBHN) của 15/2012/QH13 trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 15/2012/QH13.",
-      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {
