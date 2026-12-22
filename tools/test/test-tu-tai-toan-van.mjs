@@ -62,6 +62,7 @@ function writeMinimalRegistry(root, docs) {
       '  - ten_mien: datafiles.chinhphu.vn',
       '  - ten_mien: chinhphu.vn',
       '  - ten_mien: vbpl.vn',
+      '  - ten_mien: phapluat.gov.vn',
       '  - ten_mien: mof.gov.vn',
       'B:',
       '  - ten_mien: thuvienphapluat.vn',
@@ -147,6 +148,18 @@ try {
         },
       },
       {
+        slug: 'vb-chi-phapluat',
+        data: {
+          so_hieu: '16/2022/TT-BNNPTNT',
+          loai: 'THONG_TU',
+          ten: 'Chỉ có nguồn phapluat.gov.vn (chặn bot 403)',
+          tinh_trang: 'CON_HIEU_LUC',
+          nguon: [
+            { url: 'https://phapluat.gov.vn/legal-documents/156509' },
+          ],
+        },
+      },
+      {
         slug: 'vb-can-tai',
         data: {
           so_hieu: '20/2026/TT-BTC',
@@ -198,7 +211,7 @@ try {
 
     const res = timUngVienTuTai({ root: tmp, limit: 10 });
     t(
-      'timUngVienTuTai: bỏ qua TB-TCHQ/TB-CHQ, vbpl.vn, PDF scan, và đã trích; chọn đúng Nhóm 1 & Nhóm 2',
+      'timUngVienTuTai: bỏ qua TB-TCHQ/TB-CHQ, vbpl.vn, phapluat.gov.vn, PDF scan, và đã trích; chọn đúng Nhóm 1 & Nhóm 2',
       res.can_tai_toan_van.length === 1
         && res.can_tai_toan_van[0].slug === 'vb-can-tai'
         && res.can_tai_toan_van[0].url === 'https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/20.pdf'
