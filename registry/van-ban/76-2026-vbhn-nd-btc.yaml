@@ -1,0 +1,23 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 76/2026/VBHN-NĐ-BTC
+loai: VAN_BAN_HOP_NHAT
+ten: Quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan
+co_quan: BTC
+ngay_ban_hanh: '2026-12-21'
+tinh_trang: CHUA_XAC_MINH
+nhanh:
+  - hai-quan/thu-tuc
+  - hai-quan/kiem-tra-giam-sat
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/76-vbhn-btc.signed.pdf
+    bac: A
+    truy_cap: '2026-12-22'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220771
+    bac: A
+    truy_cap: '2026-12-22'
+xac_minh:
+  muc: CHUA_XAC_MINH
+  hieu_luc_da_doi_chieu: false
+  ngay: '2026-12-22'
+  boi: radar-auto-stub
+ghi_chu: 'Stub tự động từ trạm: vanban_chinhphu — chờ tu-tai-toan-van tải PDF bậc A và đối chiếu hiệu lực.'

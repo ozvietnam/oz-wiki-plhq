@@ -1,0 +1,22 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 141/2026/VBHN-TT-BXD
+loai: VAN_BAN_HOP_NHAT
+ten: Ban hành các Quy chuẩn kỹ thuật quốc gia về đường sắt
+co_quan: BXD
+ngay_ban_hanh: '2026-12-21'
+tinh_trang: CHUA_XAC_MINH
+nhanh:
+  - kiem-tra-chuyen-nganh/bxd
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/141-vbhn-bxd.signed.pdf
+    bac: A
+    truy_cap: '2026-12-22'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220777
+    bac: A
+    truy_cap: '2026-12-22'
+xac_minh:
+  muc: CHUA_XAC_MINH
+  hieu_luc_da_doi_chieu: false
+  ngay: '2026-12-22'
+  boi: radar-auto-stub
+ghi_chu: 'Stub tự động từ trạm: vanban_chinhphu — chờ tu-tai-toan-van tải PDF bậc A và đối chiếu hiệu lực.'
