@@ -148,9 +148,23 @@ function layNguonMacDinh() {
   return _cachedDefaultNguon;
 }
 
+const ANH_XA_KIRIN_SANG_LATIN = {
+  А: 'A', В: 'B', С: 'C', Е: 'E', Ё: 'E', Н: 'H', І: 'I', Ї: 'I', Ј: 'J',
+  К: 'K', М: 'M', О: 'O', Р: 'P', Ѕ: 'S', Т: 'T', У: 'Y', Х: 'X',
+  а: 'a', в: 'b', с: 'c', е: 'e', ё: 'e', н: 'h', і: 'i', ї: 'i', ј: 'j',
+  к: 'k', м: 'm', о: 'o', р: 'p', ѕ: 's', т: 't', у: 'y', х: 'x',
+};
+
+const RE_KIRIN_DONG_HINH = new RegExp(`[${Object.keys(ANH_XA_KIRIN_SANG_LATIN).join('')}]`, 'g');
+
+/** Đổi các chữ cái Kirin đồng hình (vd Р U+0420, С U+0421) sang chữ cái Latin tương ứng. */
+export function chuanHoaChuKirinSangLatin(raw) {
+  return String(raw || '').replace(RE_KIRIN_DONG_HINH, (ch) => ANH_XA_KIRIN_SANG_LATIN[ch] || ch);
+}
+
 /** Chuẩn hoá số hiệu thành dạng chuẩn tiếng Việt (`ND-` → `NĐ-`, `QD-` → `QĐ-`, `-TTG` → `-TTg`). */
 export function chuanHoaSoHieuStub(raw) {
-  const s = String(raw || '')
+  const s = chuanHoaChuKirinSangLatin(String(raw || ''))
     .normalize('NFC')
     .replace(/^\s*s[ốo]\s*:?\s*/iu, '')
     .replace(/\s*\/\s*/g, '/')
@@ -383,8 +397,7 @@ export function trichTieuDeTuHtmlChiTiet(htmlText) {
   for (const re of patterns) {
     const m = html.match(re);
     if (!m) continue;
-    const cleaned = String(m[1] || '')
-      .replace(/<[^>]+>/g, ' ')
+    const cleaned = chuanHoaChuKirinSangLatin(String(m[1] || '').replace(/<[^>]+>/g, ' '))
       .normalize('NFC')
       .replace(/\s+/g, ' ')
       .replace(/\s*[|-]\s*(?:Cổng Thông tin điện tử.*|Công báo.*|Hệ thống văn bản.*)$/iu, '')
@@ -479,7 +492,7 @@ function lamSachTokenSoHieu(raw) {
 }
 
 function trichSoHieuTuTheNhuCau(title, body) {
-  const t = String(title || '').normalize('NFC').trim();
+  const t = chuanHoaChuKirinSangLatin(String(title || '')).normalize('NFC').trim();
   // 1. Tiêu đề chuẩn [BỔ SUNG SỔ] <soHieu>... hoặc [miss] <soHieu>...
   const mThe = t.match(/^\s*\[(?:BỔ\s*SUNG\s*SỔ|BO\s*SUNG\s*SO|miss)\]\s*([^\n]+)$/iu);
   if (mThe) {
@@ -500,7 +513,7 @@ function trichSoHieuTuTheNhuCau(title, body) {
   }
 
   // 3. Cụm đặc trưng trong body của bo-sung-so.ts / sinh-issue-miss.mjs
-  const b = String(body || '').normalize('NFC');
+  const b = chuanHoaChuKirinSangLatin(String(body || '')).normalize('NFC');
   const mFoundFalse = b.match(/Số\s+hiệu\s+[`*"']*([^\s`*"',;()]+)[`*"']*\s+(?:trả|vẫn)\s+found\s*:\s*false/iu);
   if (mFoundFalse) {
     const c = chuanHoaSoHieuStub(lamSachTokenSoHieu(mFoundFalse[1]));
@@ -877,7 +890,7 @@ export function suyNhanhTuMoTa(moTa, { soHieu = '', loai = '', coQuan = '', nutH
 }
 
 function chuanTieuDeVanBan(moTa, soHieu) {
-  const s = String(moTa || '')
+  const s = chuanHoaChuKirinSangLatin(String(moTa || ''))
     .normalize('NFC')
     .replace(/\s+/g, ' ')
     .trim();
