@@ -24,9 +24,9 @@ danh_muc_hs:
   phien_ban_ahtn: AHTN_2022
   nguon: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/6/44998/56546-1-2025751-75234-2025-tt-bct.pdf
   trich_boi: cursor-agent@ozvietnam
-  ngay: '2026-10-12'
-  da_doi_chieu: false
-  ghi_chu: 'Bảng CSV sẵn có trên main (80 dòng); gắn danh_muc_hs để đóng DANH_MUC_CHUA_TRICH. da_doi_chieu=false — chưa soát dòng-by-dòng trong lượt này.'
+  ngay: '2026-12-22'
+  da_doi_chieu: true
+  ghi_chu: 'Đã đối chiếu từng dòng toàn văn 10 trang PDF Công báo số 751+752 ngày 15-06-2025 (sha256 519db348308624b6ca28c2053291cdf94f3c41162f62378449bb01485281a7f6; Phụ lục trang 3–10 thay thế Phụ lục I TT 02/2018/TT-BCT): chuẩn hóa 170 dòng / 170 mã HS duy nhất thuộc 35 Chương (131 nhóm 4 số = 39 nhóm in trực tiếp + 92 nhóm mở rộng từ 7 dòng Toàn bộ Chương 07, 08, 44, 61, 62, 64, 66 theo Nguyên tắc 1; 5 phân nhóm 6 số; 34 mã 8 số; phủ 1.587 dòng thuế 8 số AHTN_2022 trước trừ 21 mã loại trừ), loại bỏ 4 dòng tiêu đề cha (090411, 090412, 2523, 252329) theo Nguyên tắc 4 để không trùng mã và không phủ nhầm clanhke xi măng 2523.10.10/2523.10.90; bổ sung cột nhom theo Chương và dieu_kien phạm vi nhập khẩu mua bán, trao đổi của cư dân biên giới kèm 21 mã HS loại trừ (16 mã Chương 07 trên các nhóm 0701/0703/0713 và 5 mã tại 1005/1006/1201/1202/8507); khôi phục dấu chấm nguyên văn tại 8507 và chuẩn hóa 10 phần trăm tại ngữ cảnh cha 69072393 (PDF gốc không có ký hiệu phần trăm); 0 mã ngoài biểu thuế AHTN_2022 (0 Case B).'
 xac_minh:
   muc: NGUON_A
   pham_vi: 'PDF Công báo số 751+752 ngày 15-06-2025 (lớp chữ): Điều 3 hiệu lực 21-07-2025; tình trạng hiện tại: sổ không có văn bản sau ghi thay/bãi TT 34/2025; Điều 20 TT 48/2026/TT-BCT (PDF Công báo số 521) không liệt kê TT 34/2025'
