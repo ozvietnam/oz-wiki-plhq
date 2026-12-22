@@ -16,9 +16,9 @@ danh_muc_hs:
   phien_ban_ahtn: AHTN_2022
   nguon: https://congbaocdn.chinhphu.vn/180507251028987904/2026/5/15/469475-1778807343_v1_1778838173_signed.pdf
   trich_boi: zcode-glm@ozvietnam
-  ngay: '2026-11-07'
-  da_doi_chieu: false
-  ghi_chu: 'Phụ lục I (PDF trang 4-6): 28 dòng, 4 nhóm I-IV; mã 10 số in trong phụ lục (vd 2505.10.00.10) ghi ma_hs 8 số cha + dieu_kien nêu mã 10 số và chỉ tiêu kỹ thuật — lược đồ chỉ cho 4/6/8 số. Dòng "khoáng sản chuyển ra nước ngoài để phân tích, nghiên cứu" không in mã HS — không nạp. #1143-muc1: lấp cs chết 04/2021/TT-BXD.'
+  ngay: '2026-12-22'
+  da_doi_chieu: true
+  ghi_chu: 'Đã đối chiếu trọn bộ 8 trang PDF Công báo số 277 ngày 16-05-2026 (sha256 48080f0627a2fd1eda6b3735aa9adc8c9470481a1a46b1f99e16eb934300f5bd; Điều 1-5 trang 1-3, Phụ lục I trang 4-6, Mẫu số 01-02 trang 7-8 không có bảng mã HS bổ sung) vào ngày 2026-12-22: tổng 28 dòng / 19 mã HS 8 số duy nhất thuộc 4 nhóm I-IV (I: 5, II: 12, III: 5, IV: 6; phủ 19 dòng thuế AHTN_2022, 0 mã ngoài biểu thuế, 0 Case B). 12 dòng in mã 10 số trong Phụ lục I (2505.10.00.10/.20/.90, 2515.12.10.10/.90, 2515.20.00.10/.90, 2517.10.00.10/.90, 2517.49.00.10/.20/.30) đặt mã cha 8 số ở ma_hs và ghi rõ mã 10 số nguyên văn kèm quy cách, chỉ tiêu kỹ thuật ở dieu_kien (lược đồ chỉ cho 4/6/8 số). Sửa loai_tac_dong toàn bộ 28 dòng từ GIAY_PHEP sang KHAC: Thông tư quy định điều kiện xuất khẩu theo danh mục, quy cách, chỉ tiêu kỹ thuật và nguồn gốc hợp pháp (Điều 2, Điều 3), không phải thủ tục cấp giấy phép XNK (đồng bộ tiền lệ 45/2023/TT-BCT). Dòng cuối Phụ lục I trang 6 ("Khoáng sản làm vật liệu xây dựng chuyển ra nước ngoài để phân tích, nghiên cứu, thử nghiệm công nghệ") không in mã HS nên không nạp vào CSV. Lưu ý bản in Công báo trang 5 dòng 2517.49.00.30 viết dính "cacbonatcanxi", đã chuẩn hóa thành "cacbonat canxi" đồng nhất với 2 dòng trên. #1143-muc1: thay thế 04/2021/TT-BXD.'
 xac_minh:
   muc: NGUON_A
   pham_vi: 'PDF Công báo số 277 ngày 16-05-2026 (lớp chữ): Điều 5 khoản 1 hiệu lực 01-06-2026; khoản 2 hết hiệu lực TT 04/2021/TT-BXD; tình trạng hiện tại: sổ/Công báo chưa thấy văn bản thay/bãi TT 11/2026 (kiểm đến 04-10-2026)'
