@@ -27,9 +27,9 @@ danh_muc_hs:
   phien_ban_ahtn: AHTN_2022
   nguon: https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/18/469975-1784276696_v1_1784336792_signed.pdf
   trich_boi: cursor-agent@ozvietnam
-  ngay: '2026-10-12'
-  da_doi_chieu: false
-  ghi_chu: 'Phủ định đích danh #1143-muc1 (07-11-2026, đối chiếu PDF Công báo 20 trang + bao-cao/doc-chuyen-sau-12-2022-tt-bgtvt-2026-10-15.md): 171/1.315 mã 12/2022+62/2024 TT-BGTVT (cả nhóm ATKT+BVMT sau TQ trước khi đưa ra thị trường không nằm trong PL I/II 49/2026) KHÔNG thuộc bảng này — không bổ sung cho đủ theo luật cũ; các mã đó chờ cột cs BTC cập nhật (issue hs-code-api #1143 mục 2). 1.144 mã còn lại đã phủ qua mở rộng mã nhóm 4/6 số.'
+  ngay: '2026-12-22'
+  da_doi_chieu: true
+  ghi_chu: 'Đã đối chiếu trọn bộ 20 trang PDF Công báo số 409 ngày 18-07-2026 (sha256 5aa4a08ae151bf337b047ac96817bf7998ec23e2da3ad999b3e2098c50fd3f6d, PL I rủi ro cao 83 dòng + PL II rủi ro trung bình 25 dòng = 108 dòng / 71 mã HS duy nhất, 0 mã thiếu/thừa, 0 lệch trang) vào ngày 2026-12-22: sửa loai_tac_dong mục I Phụ lục II (3 dòng 94018000/94017990/94017100 Thiết bị an toàn trẻ em dùng trên ô tô) từ KIEM_TRA_CHAT_LUONG sang CONG_BO_HOP_QUY đúng nguyên văn Điều 4 khoản 2 và PL II trang 15; bổ sung đủ cột QCVN tương ứng (33 QCVN duy nhất gồm 26 /BGTVT và 7 /BXD) vào cột dieu_kien cho 106/108 dòng (riêng mục III.1 PL II 86011000/86012000 PDF để trống cột QCVN, chứng nhận theo TT 33/2025/TT-BXD) giữ nguyên đủ 16 điều kiện loại trừ sẵn có. Lộ trình hiệu lực: 01-07-2026; riêng Điều 5 khoản 1-3 (truy xuất nguồn gốc) hiệu lực từ 01-07-2029. Phủ định đích danh #1143-muc1 (07-11-2026, đối chiếu PDF Công báo 20 trang + bao-cao/doc-chuyen-sau-12-2022-tt-bgtvt-2026-10-15.md): 171/1.315 mã 12/2022+62/2024 TT-BGTVT (cả nhóm ATKT+BVMT sau TQ trước khi đưa ra thị trường không nằm trong PL I/II 49/2026) KHÔNG thuộc bảng này — không bổ sung cho đủ theo luật cũ; các mã đó chờ cột cs BTC cập nhật (issue hs-code-api #1143 mục 2). 1.144 mã còn lại đã phủ qua mở rộng mã nhóm 4/6 số.'
 xac_minh:
   muc: NGUON_A
   pham_vi: 'PDF Công báo số 409 ngày 18-07-2026 (lớp chữ): Điều 6 khoản 1 hiệu lực 01-07-2026 (khoản 2–3 Điều 5 từ 01-07-2029); khoản 3 điểm a–b bãi bỏ toàn bộ TT 12/2022 và 62/2024/TT-BGTVT; điểm c bãi một phần TT 71/2025/TT-BXD; sổ không có văn bản sau ghi thay/bãi TT 49/2026'
