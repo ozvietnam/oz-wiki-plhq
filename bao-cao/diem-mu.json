@@ -1,7 +1,16 @@
 {
   "ngay": "2026-12-22",
-  "tong": 3134,
+  "tong": 3128,
   "diem": [
+    {
+      "ma": "KHONG_TOAN_VAN",
+      "muc": "Thấp",
+      "tieuDe": "02/2022/TT-BTNMT: chưa có toàn văn trong raw/",
+      "muc_tieu": "02/2022/TT-BTNMT",
+      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"02/2022/TT-BTNMT\" --ghi",
+      "luong": "nap-lam-sach",
+      "trongSo": 0
+    },
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
       "muc": "Thấp",
@@ -117,6 +126,24 @@
       "muc_tieu": "08/VBHN-BTTTT",
       "viec": "Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.",
       "luong": "do-tham",
+      "trongSo": 0
+    },
+    {
+      "ma": "KHONG_TOAN_VAN",
+      "muc": "Thấp",
+      "tieuDe": "09/2025/TT-BNNMT: chưa có toàn văn trong raw/",
+      "muc_tieu": "09/2025/TT-BNNMT",
+      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"09/2025/TT-BNNMT\" --ghi",
+      "luong": "nap-lam-sach",
+      "trongSo": 0
+    },
+    {
+      "ma": "KHONG_TOAN_VAN",
+      "muc": "Thấp",
+      "tieuDe": "09/2026/TT-BNNMT: chưa có toàn văn trong raw/",
+      "muc_tieu": "09/2026/TT-BNNMT",
+      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"09/2026/TT-BNNMT\" --ghi",
+      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {
@@ -2268,6 +2295,15 @@
       "muc_tieu": "1173/TB-TCHQ/2020",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "KHONG_TOAN_VAN",
+      "muc": "Thấp",
+      "tieuDe": "118/2018/NĐ-CP: chưa có toàn văn trong raw/",
+      "muc_tieu": "118/2018/NĐ-CP",
+      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"118/2018/NĐ-CP\" --ghi",
+      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {
@@ -7374,6 +7410,24 @@
       "trongSo": 0
     },
     {
+      "ma": "KHONG_TOAN_VAN",
+      "muc": "Thấp",
+      "tieuDe": "20/2016/TT-BTNMT: chưa có toàn văn trong raw/",
+      "muc_tieu": "20/2016/TT-BTNMT",
+      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"20/2016/TT-BTNMT\" --ghi",
+      "luong": "nap-lam-sach",
+      "trongSo": 0
+    },
+    {
+      "ma": "KHONG_TOAN_VAN",
+      "muc": "Thấp",
+      "tieuDe": "20/2026/TT-BNNMT: chưa có toàn văn trong raw/",
+      "muc_tieu": "20/2026/TT-BNNMT",
+      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"20/2026/TT-BNNMT\" --ghi",
+      "luong": "nap-lam-sach",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "200/TB-TCHQ/2018: TB-TCHQ chưa có nguồn chính thống",
@@ -8778,6 +8832,24 @@
       "trongSo": 0
     },
     {
+      "ma": "KHONG_TOAN_VAN",
+      "muc": "Thấp",
+      "tieuDe": "23/2023/TT-BTNMT: chưa có toàn văn trong raw/",
+      "muc_tieu": "23/2023/TT-BTNMT",
+      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"23/2023/TT-BTNMT\" --ghi",
+      "luong": "nap-lam-sach",
+      "trongSo": 0
+    },
+    {
+      "ma": "CO_QUAN_DA_SAP_NHAP",
+      "muc": "Thấp",
+      "tieuDe": "23/2023/TT-BTNMT (Bộ Tài nguyên và Môi trường) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT",
+      "muc_tieu": "23/2023/TT-BTNMT",
+      "viec": "Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.",
+      "luong": "do-tham",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "230/TB-TCHQ/2021: TB-TCHQ chưa có nguồn chính thống",
@@ -9513,6 +9585,15 @@
       "muc_tieu": "24/2018/TT-BNNPTNT",
       "viec": "Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.",
       "luong": "do-tham",
+      "trongSo": 0
+    },
+    {
+      "ma": "KHONG_TOAN_VAN",
+      "muc": "Thấp",
+      "tieuDe": "24/2022/TT-BNNPTNT: chưa có toàn văn trong raw/",
+      "muc_tieu": "24/2022/TT-BNNPTNT",
+      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"24/2022/TT-BNNPTNT\" --ghi",
+      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {
@@ -15492,6 +15573,15 @@
       "trongSo": 0
     },
     {
+      "ma": "KHONG_TOAN_VAN",
+      "muc": "Thấp",
+      "tieuDe": "38/2018/TT-BNNPTNT: chưa có toàn văn trong raw/",
+      "muc_tieu": "38/2018/TT-BNNPTNT",
+      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"38/2018/TT-BNNPTNT\" --ghi",
+      "luong": "nap-lam-sach",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "3800/TB-TCHQ/2019: TB-TCHQ chưa có nguồn chính thống",
@@ -18234,6 +18324,15 @@
       "muc_tieu": "5191/TB-TCHQ/2018",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "KHONG_TOAN_VAN",
+      "muc": "Thấp",
+      "tieuDe": "52/2015/TT-BTC: chưa có toàn văn trong raw/",
+      "muc_tieu": "52/2015/TT-BTC",
+      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"52/2015/TT-BTC\" --ghi",
+      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {
@@ -21807,6 +21906,15 @@
       "muc_tieu": "658/TB-TCHQ/2022",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "KHONG_TOAN_VAN",
+      "muc": "Thấp",
+      "tieuDe": "66/2025/TT-BNNMT: chưa có toàn văn trong raw/",
+      "muc_tieu": "66/2025/TT-BNNMT",
+      "viec": "node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu \"66/2025/TT-BNNMT\" --ghi",
+      "luong": "nap-lam-sach",
       "trongSo": 0
     },
     {
@@ -25997,42 +26105,6 @@
     {
       "ma": "WIKI_NHAC_CHUA_DANG_KY",
       "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 38/2018/TT-BNNPTNT nhưng sổ chưa có",
-      "muc_tieu": "38/2018/TT-BNNPTNT",
-      "viec": "Thêm vào sổ (wiki/concepts/cat-giam-thu-tuc-hanh-chinh-bnnmt.md, wiki/sources/22-2026-tt-bnnmt.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 09/2025/TT-BNNMT nhưng sổ chưa có",
-      "muc_tieu": "09/2025/TT-BNNMT",
-      "viec": "Thêm vào sổ (wiki/concepts/cat-giam-thu-tuc-hanh-chinh-bnnmt.md, wiki/sources/22-2026-tt-bnnmt.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 20/2026/TT-BNNMT nhưng sổ chưa có",
-      "muc_tieu": "20/2026/TT-BNNMT",
-      "viec": "Thêm vào sổ (wiki/concepts/cat-giam-thu-tuc-hanh-chinh-bnnmt.md, wiki/sources/22-2026-tt-bnnmt.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 02/2022/TT-BTNMT nhưng sổ chưa có",
-      "muc_tieu": "02/2022/TT-BTNMT",
-      "viec": "Thêm vào sổ (wiki/concepts/cat-giam-thu-tuc-hanh-chinh-bnnmt.md, wiki/sources/22-2026-tt-bnnmt.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
       "tieuDe": "Wiki nhắc 45/2020/NĐ-CP nhưng sổ chưa có",
       "muc_tieu": "45/2020/NĐ-CP",
       "viec": "Thêm vào sổ (wiki/sources/118-2025-nd-cp.md, wiki/sources/32-2026-tt-byt.md).",
@@ -26042,135 +26114,9 @@
     {
       "ma": "WIKI_NHAC_CHUA_DANG_KY",
       "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 63/2025/QH15 nhưng sổ chưa có",
-      "muc_tieu": "63/2025/QH15",
-      "viec": "Thêm vào sổ (wiki/sources/211-2025-nd-cp.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 86/2015/QH13 nhưng sổ chưa có",
-      "muc_tieu": "86/2015/QH13",
-      "viec": "Thêm vào sổ (wiki/sources/211-2025-nd-cp.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
       "tieuDe": "Wiki nhắc 57/2024/QH14 nhưng sổ chưa có",
       "muc_tieu": "57/2024/QH14",
       "viec": "Thêm vào sổ (wiki/sources/211-2025-nd-cp.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 01/2021/TT-BNNPTNT nhưng sổ chưa có",
-      "muc_tieu": "01/2021/TT-BNNPTNT",
-      "viec": "Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 17/2016/TT-BNNPTNT nhưng sổ chưa có",
-      "muc_tieu": "17/2016/TT-BNNPTNT",
-      "viec": "Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 10/2024/TT-BNNPTNT nhưng sổ chưa có",
-      "muc_tieu": "10/2024/TT-BNNPTNT",
-      "viec": "Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 43/2025/TT-BNNMT nhưng sổ chưa có",
-      "muc_tieu": "43/2025/TT-BNNMT",
-      "viec": "Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 20/2016/TT-BTNMT nhưng sổ chưa có",
-      "muc_tieu": "20/2016/TT-BTNMT",
-      "viec": "Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 23/2023/TT-BTNMT nhưng sổ chưa có",
-      "muc_tieu": "23/2023/TT-BTNMT",
-      "viec": "Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 66/2025/TT-BNNMT nhưng sổ chưa có",
-      "muc_tieu": "66/2025/TT-BNNMT",
-      "viec": "Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 24/2022/TT-BNNPTNT nhưng sổ chưa có",
-      "muc_tieu": "24/2022/TT-BNNPTNT",
-      "viec": "Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 09/2026/TT-BNNMT nhưng sổ chưa có",
-      "muc_tieu": "09/2026/TT-BNNMT",
-      "viec": "Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 11/2012/TT-BTTTT nhưng sổ chưa có",
-      "muc_tieu": "11/2012/TT-BTTTT",
-      "viec": "Thêm vào sổ (wiki/sources/31-2015-tt-btttt.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 18/2014/TT-NHNN nhưng sổ chưa có",
-      "muc_tieu": "18/2014/TT-NHNN",
-      "viec": "Thêm vào sổ (wiki/sources/38-2018-tt-nhnn.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 15/2017/TT-NHNN nhưng sổ chưa có",
-      "muc_tieu": "15/2017/TT-NHNN",
-      "viec": "Thêm vào sổ (wiki/sources/38-2018-tt-nhnn.md).",
       "luong": "lien-ket-cheo",
       "trongSo": 0
     },
@@ -26926,7 +26872,7 @@
       "muc": "Thấp",
       "tieuDe": "33/2026/TT-BCT: mã 85043416 (AHTN cũ) → đã ánh xạ sang 85043411 (tu_dong_6s)",
       "muc_tieu": "33/2026/TT-BCT",
-      "viec": "danh-muc/33-2026-tt-bct.csv dòng 875 (\"Máy biến áp phòng nổ\"). Đã ánh xạ sang hs_moi: 85043411 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/33-2026-tt-bct.csv dòng 876 (\"Máy biến áp phòng nổ\"). Đã ánh xạ sang hs_moi: 85043411 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -26935,7 +26881,7 @@
       "muc": "Thấp",
       "tieuDe": "33/2026/TT-BCT: mã 85013140 (AHTN cũ) → đã ánh xạ sang 85013130 (tu_dong_6s)",
       "muc_tieu": "33/2026/TT-BCT",
-      "viec": "danh-muc/33-2026-tt-bct.csv dòng 886 (\"Động cơ điện phòng nổ\"). Đã ánh xạ sang hs_moi: 85013130 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/33-2026-tt-bct.csv dòng 887 (\"Động cơ điện phòng nổ\"). Đã ánh xạ sang hs_moi: 85013130 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -26944,7 +26890,7 @@
       "muc": "Thấp",
       "tieuDe": "33/2026/TT-BCT: mã 85013212 (AHTN cũ) → đã ánh xạ sang 85013221 (tu_dong_6s)",
       "muc_tieu": "33/2026/TT-BCT",
-      "viec": "danh-muc/33-2026-tt-bct.csv dòng 887 (\"Động cơ điện phòng nổ\"). Đã ánh xạ sang hs_moi: 85013221 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/33-2026-tt-bct.csv dòng 888 (\"Động cơ điện phòng nổ\"). Đã ánh xạ sang hs_moi: 85013221 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -26953,7 +26899,7 @@
       "muc": "Thấp",
       "tieuDe": "33/2026/TT-BCT: mã 85013292 (AHTN cũ) → đã ánh xạ sang 85013221 (tu_dong_6s)",
       "muc_tieu": "33/2026/TT-BCT",
-      "viec": "danh-muc/33-2026-tt-bct.csv dòng 888 (\"Động cơ điện phòng nổ\"). Đã ánh xạ sang hs_moi: 85013221 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/33-2026-tt-bct.csv dòng 889 (\"Động cơ điện phòng nổ\"). Đã ánh xạ sang hs_moi: 85013221 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -26962,7 +26908,7 @@
       "muc": "Thấp",
       "tieuDe": "33/2026/TT-BCT: mã 85013300 (AHTN cũ) → đã ánh xạ sang 85013310 (tu_dong_6s)",
       "muc_tieu": "33/2026/TT-BCT",
-      "viec": "danh-muc/33-2026-tt-bct.csv dòng 889 (\"Động cơ điện phòng nổ\"). Đã ánh xạ sang hs_moi: 85013310 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/33-2026-tt-bct.csv dòng 890 (\"Động cơ điện phòng nổ\"). Đã ánh xạ sang hs_moi: 85013310 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -26971,7 +26917,7 @@
       "muc": "Thấp",
       "tieuDe": "33/2026/TT-BCT: mã 85015300 (AHTN cũ) → đã ánh xạ sang 85015310 (tu_dong_6s)",
       "muc_tieu": "33/2026/TT-BCT",
-      "viec": "danh-muc/33-2026-tt-bct.csv dòng 897 (\"Động cơ điện phòng nổ\"). Đã ánh xạ sang hs_moi: 85015310 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/33-2026-tt-bct.csv dòng 898 (\"Động cơ điện phòng nổ\"). Đã ánh xạ sang hs_moi: 85015310 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -26980,7 +26926,7 @@
       "muc": "Thấp",
       "tieuDe": "33/2026/TT-BCT: mã 85352900 (AHTN cũ) → đã ánh xạ sang 85352910 (tu_dong_6s)",
       "muc_tieu": "33/2026/TT-BCT",
-      "viec": "danh-muc/33-2026-tt-bct.csv dòng 900 (\"Khởi động từ phòng nổ\"). Đã ánh xạ sang hs_moi: 85352910 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/33-2026-tt-bct.csv dòng 901 (\"Khởi động từ phòng nổ\"). Đã ánh xạ sang hs_moi: 85352910 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -26989,7 +26935,7 @@
       "muc": "Thấp",
       "tieuDe": "33/2026/TT-BCT: mã 85352900 (AHTN cũ) → đã ánh xạ sang 85352910 (tu_dong_6s)",
       "muc_tieu": "33/2026/TT-BCT",
-      "viec": "danh-muc/33-2026-tt-bct.csv dòng 903 (\"Áptômát phòng nổ\"). Đã ánh xạ sang hs_moi: 85352910 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/33-2026-tt-bct.csv dòng 904 (\"Áptômát phòng nổ\"). Đã ánh xạ sang hs_moi: 85352910 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -26998,7 +26944,7 @@
       "muc": "Thấp",
       "tieuDe": "36/2026/TT-BKHCN: mã 85076010 (AHTN cũ) → đã ánh xạ sang 85076031 (tu_dong_6s)",
       "muc_tieu": "36/2026/TT-BKHCN",
-      "viec": "danh-muc/36-2026-tt-bkhcn.csv dòng 391 (\"Pin Lithium cho thiết bị cầm tay: Pin Lithium cho máy tính x\"). Đã ánh xạ sang hs_moi: 85076031 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/36-2026-tt-bkhcn.csv dòng 392 (\"Pin Lithium cho thiết bị cầm tay: Pin Lithium cho máy tính x\"). Đã ánh xạ sang hs_moi: 85076031 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },

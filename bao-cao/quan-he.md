@@ -475,6 +475,8 @@ flowchart LR
   n_155_2018_N__CP["155/2018/NĐ-CP<br/>còn hiệu lực"]
   n_29_2020_TT_BYT["29/2020/TT-BYT<br/>còn hiệu lực"]
   n_34_2025_TT_BYT["34/2025/TT-BYT<br/>còn hiệu lực"]
+  n_10_2024_TT_BNNPTNT["10/2024/TT-BNNPTNT<br/>hết hiệu lực"]
+  n_17_2016_TT_BNNPTNT["17/2016/TT-BNNPTNT<br/>hết hiệu lực"]
   n_100_2017_N__CP["100/2017/NĐ-CP<br/>hết hiệu lực"]
   n_39_2017_N__CP["39/2017/NĐ-CP<br/>hết hiệu lực"]
   n_102_2020_N__CP["102/2020/NĐ-CP<br/>còn hiệu lực"]
@@ -550,6 +552,8 @@ flowchart LR
   n_41_2013_QH13["41/2013/QH13<br/>hết hiệu lực một phần"]
   n_79_2015_QH13["79/2015/QH13<br/>còn hiệu lực"]
   n_32_2018_QH14["32/2018/QH14<br/>hết hiệu lực một phần"]
+  n_15_2017_TT_NHNN["15/2017/TT-NHNN<br/>hết hiệu lực"]
+  n_18_2014_TT_NHNN["18/2014/TT-NHNN<br/>hết hiệu lực"]
   n_15_2018_TT_BTTTT["15/2018/TT-BTTTT<br/>hết hiệu lực"]
   n_30_2011_TT_BTTTT["30/2011/TT-BTTTT<br/>hết hiệu lực"]
   n_15_2024_TT_BYT["15/2024/TT-BYT<br/>còn hiệu lực"]
@@ -608,6 +612,8 @@ flowchart LR
   n_04_2018_TT_BNNPTNT["04/2018/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_94_2025_TT_BNNMT["94/2025/TT-BNNMT<br/>còn hiệu lực"]
   n_17_2015_TT_BTNMT["17/2015/TT-BTNMT<br/>hết hiệu lực"]
+  n_23_2023_TT_BTNMT["23/2023/TT-BTNMT<br/>còn hiệu lực"]
+  n_20_2016_TT_BTNMT["20/2016/TT-BTNMT<br/>hết hiệu lực một phần"]
   n_2393_Q__BYT["2393/QĐ-BYT<br/>còn hiệu lực"]
   n_24_2023_QH15["24/2023/QH15<br/>hết hiệu lực một phần"]
   n_24_2026_TT_BYT["24/2026/TT-BYT<br/>còn hiệu lực"]
@@ -767,6 +773,7 @@ flowchart LR
   n_09_VBHN_BYT -->|hợp nhất| n_155_2018_N__CP
   n_09_VBHN_BYT -->|hợp nhất| n_29_2020_TT_BYT
   n_09_VBHN_BYT -->|hợp nhất| n_34_2025_TT_BYT
+  n_10_2024_TT_BNNPTNT -->|sửa đổi| n_17_2016_TT_BNNPTNT
   n_100_2017_N__CP -->|sửa đổi| n_39_2017_N__CP
   n_102_2020_N__CP -->|bãi bỏ Điều 17 về hồ sơ gỗ nhập khẩu từ 2020-10-30| n_27_2018_TT_BNNPTNT
   n_105_2016_QH13 -->|thay thế từ 2017-01-01| n_34_2005_QH11
@@ -837,6 +844,7 @@ flowchart LR
   n_146_2025_QH15 -->|sửa đổi| n_79_2015_QH13
   n_146_2025_QH15 -->|sửa đổi từ 2026-01-01| n_32_2018_QH14
   n_146_2025_QH15 -->|bãi bỏ khoản 4 Điều 15, Điều 16, Điều 34, Điều 35 và một số điểm, khoản theo khoản 18 Điều 3 từ 2026-01-01| n_32_2018_QH14
+  n_15_2017_TT_NHNN -->|sửa đổi| n_18_2014_TT_NHNN
   n_15_2018_TT_BTTTT -->|sửa đổi từ 2019-01-01| n_30_2011_TT_BTTTT
   n_15_2021_TT_BNNPTNT -->|sửa đổi từ 2022-01-21| n_05_2015_TT_BNNPTNT
   n_15_2021_TT_BNNPTNT -->|sửa đổi từ 2022-01-21| n_33_2014_TT_BNNPTNT
@@ -913,6 +921,7 @@ flowchart LR
   n_22_2026_TT_BNNMT -->|bãi bỏ từ 2026-05-19| n_17_2015_TT_BTNMT
   n_22_2026_TT_BNNMT -->|bãi bỏ Điều 3 từ 2026-05-19| n_04_2018_TT_BNNPTNT
   n_22_2026_TT_BNNMT -->|bãi bỏ điểm đ khoản 1, điểm đ khoản 3, điểm h khoản 4, điểm đ khoản 5, điểm g khoản 6 và điểm đ khoản 7 Điều 3 từ 2026-05-19| n_13_2016_TT_BNNPTNT
+  n_23_2023_TT_BTNMT -->|sửa đổi| n_20_2016_TT_BTNMT
   n_2393_Q__BYT -->|sửa đổi từ 2025-08-18| n_7866_Q__BYT
   n_24_2023_QH15 -->|sửa đổi Thay cụm từ “giấy phép thiết lập mạng viễn thông” bằng cụm từ “giấy phép cung cấp dịch vụ viễn thông có hạ tầng mạng” tại điểm b khoản 1 Điều 18a, điểm b khoản 3 Điều 20 và điểm a khoản 2 Điều 24 Luật Tần số vô tuyến điện từ 2024-07-01| n_42_2009_QH12
   n_24_2026_TT_BYT -->|sửa đổi Điều 8 (lộ trình kiểm định) từ 2026-07-01| n_05_2022_TT_BYT
