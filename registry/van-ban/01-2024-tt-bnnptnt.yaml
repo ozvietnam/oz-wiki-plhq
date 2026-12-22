@@ -29,15 +29,29 @@ nguon:
     truy_cap: '2026-07-02'
   - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/2/41292/48972-1-2024329-33001-2024-tt-bnnptnt.pdf
     truy_cap: '2026-10-04'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/2/41292/48933-1-2024331-33201-2024-tt-bnnptnt.pdf
+    truy_cap: '2026-10-04'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/2/41292/48936-1-2024333-33401-2024-tt-bnnptnt.pdf
+    truy_cap: '2026-10-04'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/2/41292/48939-1-2024335-33601-2024-tt-bnnptnt.pdf
+    truy_cap: '2026-10-04'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/2/41292/48942-1-2024337-33801-2024-tt-bnnptnt.pdf
+    truy_cap: '2026-10-04'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/2/41292/48945-1-2024339-34001-2024-tt-bnnptnt.pdf
+    truy_cap: '2026-10-04'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/2/41292/48948-1-2024341-34201-2024-tt-bnnptnt.pdf
+    truy_cap: '2026-10-04'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/2/41292/48959-1-2024343-34401-2024-tt-bnnptnt.pdf
+    truy_cap: '2026-10-04'
 trich_dan_trong_bieu_thue: 1468
 danh_muc_hs:
   tep: danh-muc/01-2024-tt-bnnptnt.csv
   phien_ban_ahtn: AHTN_2022
   nguon: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/2/41292/48972-1-2024329-33001-2024-tt-bnnptnt.pdf
   trich_boi: cursor-agent@ozvietnam
-  ngay: '2026-10-12'
-  da_doi_chieu: false
-  ghi_chu: 'Bảng CSV sẵn có trên main (3692 dòng); gắn danh_muc_hs để đóng DANH_MUC_CHUA_TRICH. Đối chiếu canh_bao_ma (2026-11-26) với PDF Công báo (raw/download/congbaocdn.chinhphu.vn/01-2024-tt-bnnptnt-p2.pdf, -p4.pdf, -p5.pdf): cả 3 mã AHTN cũ đều in nguyên văn trong PDF gốc (Case B, giữ nguyên văn CSV) — 0303.49.00 (Mục 5, -p2.pdf trang PDF 18 & -p5.pdf trang PDF 89), 4412.99.90 & 4414.00.00 (Mục 21, -p4.pdf trang PDF 81 / Công báo tr.82). da_doi_chieu=false — mới đối chiếu nhóm mã canh_bao_ma, chưa soát lại toàn bộ các dòng còn lại.'
+  ngay: '2026-12-22'
+  da_doi_chieu: true
+  ghi_chu: 'Đối chiếu trọn bộ 8 kỳ Công báo điện tử bậc A (số 329+330 đến 343+344 ngày 21-02-2024, 701 trang PDF, tệp -p1.pdf đến -p8.pdf; cột trang ghi số trang PDF cộng dồn 1..701 xuyên 8 tệp): xuất 6525 dòng (2192 mã HS duy nhất, 5996 cạnh). Phủ đủ 27/27 mục Phụ lục I (3695 dòng; bổ sung 11 mục bản cũ bỏ sót do trang xoay ngang hoặc cột mã HS bên phải: Mục 2, 3, 4, 12, 14, 15, 16, 17, 18, 26, 27 cùng 6 dòng 8 số Mục 13 và 97 mã 8 số thiếu ở Mục 1, 5, 11, 25), 9/9 mục Phụ lục II (2533 dòng, 1758/1758 TT cộng 2 dòng 8 số 02050000 và 04101000 thiếu TT trên bản in; gán đúng nhom và tách đúng KD/KTATTP/KTCL thay vì gán nhầm KTCL cho động vật sống), 5/5 mục Phụ lục III (297 dòng, 171/171 TT). Phụ lục IV (-p8.pdf trang PDF 92-94 / Công báo số 343+344 tr. 93-95, trang cộng dồn 698-700) gồm 4 mục 3.1, 4, 8, 9 thay thế các mục tương ứng của Phụ lục TT 16/2021/TT-BNNPTNT chỉ có bảng tên hàng, QCVN và phương thức kiểm tra, không liệt kê mã HS. Đã loại bỏ 1326 dòng tiêu đề cha 4/6 số trên các bảng cây biểu thuế (khắc phục 824 dòng cha gây 1462 lượt khớp tràn trên 971 mã 8 số AHTN 2022 ở bản cũ, đưa lỗi khớp tràn trên bảng cây về 0) và giữ nguyên các dòng lá 4/6 số độc lập theo lược đồ. Chuẩn hóa 4 lỗi in dấu chấm trên PDF gốc: 25.01.00.50 thành 25010050 (Mục 13, -p4.pdf tr.5), 440725.29 thành 44072529 (Mục 20, -p4.pdf tr.66), 440929.00 thành 44092900 (Mục 21, -p4.pdf tr.79), 080.2 thành 0802 (Mục 16, -p4.pdf tr.35). Mọi dòng KIEM_TRA_CHAT_LUONG tại Phụ lục II và III đều gắn điều kiện hết hiệu lực từ 01-07-2026 theo khoản 3 Điều 6 TT 27/2026/TT-BNNMT; 4 dòng 8 số Phụ lục II bản in Công báo để trống cả 3 cột KD/KTCL/KTATTP (TT 784 mã 06024000, TT 1071 mã 09082200, TT 1684 mã 30041020, TT 1714 mã 38085919) gắn KHAC kèm ghi chú trung thực bản in. Giữ nguyên văn 13 mã Case B ngoài biểu thuế AHTN 2022 in nguyên văn trên PDF Công báo: 3 mã đã biết là 03034900 (-p2.pdf tr.18 và -p5.pdf tr.89), 44129990 và 44140000 (-p4.pdf tr.81); cộng 10 mã mới phát hiện ở Mục 16 (-p4.pdf tr.17-21: 28100000, 28391910, 29033990, 29121110, 34021190, 34021390, 34021990, 38021000) và Mục 18 (-p4.pdf tr.52, 54: 29313900, 29329990).'
 xac_minh:
   muc: NGUON_A
   pham_vi: 'Đối chiếu toàn văn PDF (48972-1-2024329-33001-2024-tt-bnnptnt.pdf), thẻ vanban.chinhphu.vn (docid=209723) và khoản 3 Điều 6 Thông tư 27/2026/TT-BNNMT: ban hành 02-02-2024, hiệu lực từ 20-03-2024; từ 01-07-2026 hết hiệu lực một phần do Điều 6 khoản 3 TT 27/2026/TT-BNNMT bãi bỏ các quy định về kiểm tra chất lượng đối với sản phẩm, hàng hóa tại Phụ lục II và Phụ lục III.'
