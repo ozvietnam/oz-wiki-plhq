@@ -3,7 +3,7 @@ id: 01-2024-tt-bnnptnt
 title: "TT 01/2024/TT-BNNPTNT — Bảng mã số HS danh mục hàng hóa thuộc thẩm quyền quản lý và KTCN của Bộ NN&PTNT"
 type: source
 created: 2026-11-21
-updated: 2026-11-21
+updated: 2026-12-22
 authors:
   - BNNPTNT
 year: 2024
@@ -17,7 +17,7 @@ tags:
   - kiem-tra-chuyen-nganh
   - ma-hs
   - khai-bao-hai-quan
-  - con-hieu-luc
+  - het-hieu-luc-mot-phan
 urls:
   - https://chinhphu.vn/?docid=209723&pageid=27160
   - https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/2/41292/48972-1-2024329-33001-2024-tt-bnnptnt.pdf
@@ -29,7 +29,7 @@ raw_paths:
 
 **Thông tư 01/2024/TT-BNNPTNT** do Thứ trưởng Bộ Nông nghiệp và Phát triển nông thôn Phùng Đức Tiến ký ban hành ngày **02/02/2024**, có hiệu lực thi hành từ ngày **20/03/2024**, ban hành bảng mã số HS đối với danh mục hàng hóa thuộc thẩm quyền quản lý nhà nước của Bộ Nông nghiệp và Phát triển nông thôn và danh mục hàng hóa xuất, nhập khẩu phải kiểm tra chuyên ngành trong lĩnh vực nông nghiệp và phát triển nông thôn.
 
-Văn bản gồm **4 điều và 4 Phụ lục** (Phụ lục I gồm 27 mục chuyên ngành; Phụ lục II về kiểm tra chuyên ngành trước thông quan; Phụ lục III về kiểm tra chuyên ngành sau thông quan; Phụ lục IV sửa đổi một số mục danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn), đã được trích xuất **3.721 dòng dữ liệu** tại `danh-muc/01-2024-tt-bnnptnt.csv` và được dẫn chiếu tại **1.468 mã HS** trong biểu thuế xuất nhập khẩu. **Hiện đang còn hiệu lực**.
+Văn bản gồm **4 điều và 4 Phụ lục** (Phụ lục I gồm 27 mục chuyên ngành; Phụ lục II về kiểm tra chuyên ngành trước thông quan; Phụ lục III về kiểm tra chuyên ngành sau thông quan; Phụ lục IV sửa đổi một số mục danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn), đã được trích xuất **3.721 dòng dữ liệu** tại `danh-muc/01-2024-tt-bnnptnt.csv` và được dẫn chiếu tại **1.468 mã HS** trong biểu thuế xuất nhập khẩu. Hiện Thông tư ở tình trạng **`HET_HIEU_LUC_MOT_PHAN`**: mục 18 Phụ lục I đã được sửa đổi, bổ sung bởi [[sources/18-2024-tt-bnnptnt|18/2024/TT-BNNPTNT]] (từ `13/01/2025`), và các quy định về kiểm tra chất lượng đối với sản phẩm, hàng hóa tại Phụ lục II và Phụ lục III đã bị bãi bỏ bởi [[sources/27-2026-tt-bnnmt|27/2026/TT-BNNMT]] (từ `01/07/2026`, khoản 3 Điều 6).
 
 ## Tình trạng hiệu lực
 
@@ -38,7 +38,9 @@ Văn bản gồm **4 điều và 4 Phụ lục** (Phụ lục I gồm 27 mục c
 | 02/02/2024 | Bộ Nông nghiệp và Phát triển nông thôn ban hành Thông tư 01/2024/TT-BNNPTNT |
 | 21/02/2024 | Đăng Công báo từ Số 329 + 330 đến Số 343 + 344 |
 | 20/03/2024 | **Có hiệu lực thi hành** (theo khoản 1 Điều 3); thay thế toàn bộ văn bản tiền thân đã hết hiệu lực là Thông tư 11/2021/TT-BNNPTNT |
-| Hiện tại | **Còn hiệu lực** (sau sáp nhập bộ, thẩm quyền quản lý chuyển sang Bộ Nông nghiệp và Môi trường theo cơ chế kế thừa) |
+| 13/01/2025 | [[sources/18-2024-tt-bnnptnt|18/2024/TT-BNNPTNT]] (Điều 2) sửa đổi, bổ sung thứ tự 5 phần B Danh mục bảng mã số HS đối với nguyên liệu làm thuốc thú y tại Mục 18 Phụ lục I |
+| 01/07/2026 | [[sources/27-2026-tt-bnnmt|27/2026/TT-BNNMT]] (khoản 3 Điều 6) bãi bỏ các quy định về kiểm tra chất lượng đối với sản phẩm, hàng hóa tại Phụ lục II và Phụ lục III |
+| Hiện tại | **`HET_HIEU_LUC_MOT_PHAN`** (các phần chưa bị bãi bỏ/thay thế vẫn áp dụng; ký hiệu tham chiếu kế thừa trong sổ là `01/2024/TT-BNNMT`) |
 
 ## Cấu trúc (4 điều và 4 Phụ lục)
 
@@ -151,7 +153,8 @@ Khoản 2 Điều 3 quy định thay thế, bãi bỏ các văn bản, quy đị
 - [[sources/11-2021-tt-bnnptnt]] (Thông tư tiền thân đã hết hiệu lực từ 20/03/2024, bị thay thế toàn bộ bởi TT 01/2024/TT-BNNPTNT)
 - [[sources/16-2021-tt-bnnptnt]] (Thông tư danh mục hàng hóa nhóm 2 cũ đã hết hiệu lực, từng được sửa đổi các mục 3.1, 4, 8, 9 tại Phụ lục IV TT 01/2024/TT-BNNPTNT)
 - [[sources/01-2022-tt-bnnptnt]] (Thông tư lĩnh vực thủy sản bị bãi bỏ Điều 9 và Phụ lục XXIII từ 20/03/2024)
-- [[sources/27-2026-tt-bnnmt]] (Thông tư phân loại mức độ rủi ro KTCL của Bộ Nông nghiệp và Môi trường từ năm 2026)
+- [[sources/18-2024-tt-bnnptnt]] (Thông tư sửa đổi, bổ sung mục 18 Phụ lục I TT 01/2024/TT-BNNPTNT từ 13/01/2025)
+- [[sources/27-2026-tt-bnnmt]] (Thông tư phân loại mức độ rủi ro KTCL của Bộ Nông nghiệp và Môi trường từ 01/07/2026, bãi bỏ quy định KTCL tại Phụ lục II và Phụ lục III)
 - [[sources/01-2026-tt-bnnmt]] (Thông tư quy định trong lĩnh vực nông nghiệp và môi trường sau sáp nhập)
 - [[sources/22-2026-tt-bnnmt]] (Thông tư quản lý chuyên ngành của Bộ Nông nghiệp và Môi trường)
 - 31-2022-tt-btc (Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam)

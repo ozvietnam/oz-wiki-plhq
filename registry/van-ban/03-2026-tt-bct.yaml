@@ -20,7 +20,7 @@ toan_van:
   - raw/ocr/03-2026-tt-bct.ocr.txt
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Cổng TTĐT Chính phủ (docid=216801, 03-bct.pdf ký số BCT 3 trang, đã OCR): ban hành 26-01-2026, hiệu lực 15-03-2026 đến hết 31-12-2026 (bản OCR nhận nhầm "15 tháng 2" ở Điều 5; CSDL docid=216801 xác nhận 15-03-2026), hạn ngạch thuế quan NK muối (97.020 tấn) và trứng gia cầm (75.809 tá) năm 2026.'
+  pham_vi: 'Cổng TTĐT Chính phủ (docid=216801, 03-bct.pdf ký số BCT 3 trang, đã OCR): ban hành 26-01-2026, hiệu lực 15-03-2026 đến hết 31-12-2026 (đã hiệu đính lỗi OCR ở Điều 5 khớp ảnh PDF trang 3 "15 tháng 3 năm 2026" và CSDL docid=216801), hạn ngạch thuế quan NK muối (97.020 tấn) và trứng gia cầm (75.809 tá) năm 2026.'
   hieu_luc_da_doi_chieu: true
   ngay: '2026-11-25'
   boi: antigravity@ozvietnam
@@ -38,6 +38,6 @@ xac_minh:
       noi_dung: Điều 4. Thời điểm bắt đầu phân giao hạn ngạch thuế quan nhập khẩu mặt hàng muối, trứng gia cam năm 2026 1. Thời điểm bắt đầu phân giao hạn ngạch thuế quan nhập khẩu mặt hàng muối làm nguyên liệu sản xuất thuốc và sản phẩm y tế năm 2026 là kể từ khi Thông tư này có hiệu lực thi hành.
       trang_pdf: 3
     - dieu: 5
-      noi_dung: Điều 5. Hiệu lực thi hành __ Thông tư này có hiệu lực thi hành kế từ ngay/ 5 tháng 2 năm 2026 đến hệt ngày 31 tháng 12 năm 2026./ —=>=—
+      noi_dung: Điều 5. Hiệu lực thi hành Thông tư này có hiệu lực thi hành kể từ ngày 15 tháng 3 năm 2026 đến hết ngày 31 tháng 12 năm 2026./ —=>=—
       trang_pdf: 3
 ghi_chu: 'Trinh thám đêm 24/11 nạp bù: hạn ngạch muối (nguyên liệu thuốc/Y tế) + trứng gia cầm 2026 — quota NK.'

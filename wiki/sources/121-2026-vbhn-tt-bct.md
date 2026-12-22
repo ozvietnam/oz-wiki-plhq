@@ -3,7 +3,7 @@ id: 121-2026-vbhn-tt-bct
 title: 121/2026/VBHN-TT-BCT — Văn bản hợp nhất Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về an toàn chai LPG composite...
 type: source
 created: '2026-12-19'
-updated: '2026-12-19'
+updated: '2026-12-22'
 authors:
   - BCT
 year: 2026
@@ -25,18 +25,19 @@ raw_paths:
 
 ## Summary
 
-Văn bản ban hành Quy chuẩn kỹ thuật quốc gia về an toàn chai LPG composite với ký hiệu QCVN 16:2022/BCT. Thông tư và Quy chuẩn kỹ thuật này có hiệu lực thi hành kể từ ngày 01 tháng 11 năm 2023.
+Văn bản hợp nhất Quy chuẩn kỹ thuật quốc gia về an toàn chai LPG composite với ký hiệu `QCVN 16:2022/BCT` (hợp nhất Thông tư gốc `27-2022-tt-bct` có hiệu lực thi hành kể từ ngày **`01/11/2023`**, Thông tư `46-2026-tt-bct` ban hành `Sửa đổi 01:2026` có hiệu lực từ **`15/11/2026`**, và Quyết định đính chính `2312-qd-bct` ngày `14/09/2026`).
 
-- **Số hiệu & cơ quan ban hành:** `121/2026/VBHN-TT-BCT` (BCT) · **Ngày ban hành:** 14/09/2026
-- **Hiệu lực & tình trạng:** có hiệu lực từ 14/09/2026 · trạng thái sổ: `CON_HIEU_LUC`
+- **Số hiệu & cơ quan ban hành:** `121/2026/VBHN-TT-BCT` (BCT) · **Ngày xác thực VBHN:** 14/09/2026
+- **Hiệu lực & tình trạng:** Thông tư gốc `27-2022-tt-bct` có hiệu lực từ **`01/11/2023`** (Điều 2); phần sửa đổi `46-2026-tt-bct` hiệu lực từ **`15/11/2026`** · trạng thái sổ: `CON_HIEU_LUC`
 - **Độ phủ điều khoản nguồn A:** `3` đơn vị điều/khoản trong `NGUON_A`; tổng hợp & soát chéo qua `gemma4:31b` ↔ `qwen3.5:9b` (`DAT`).
 
 ## Tình trạng hiệu lực
 
 | Mốc | Sự kiện |
 |---|---|
-| 14/09/2026 | Ban hành `121/2026/VBHN-TT-BCT` |
-| 14/09/2026 | Có hiệu lực thi hành |
+| 01/11/2023 | Thông tư gốc `27-2022-tt-bct` (`QCVN 16:2022/BCT`) có hiệu lực thi hành (Điều 2) |
+| 14/09/2026 | Bộ Công Thương ký xác thực `121/2026/VBHN-TT-BCT` (và đính chính `2312-qd-bct`) |
+| 15/11/2026 | Phần `Sửa đổi 01:2026 QCVN 16:2022/BCT` theo `46-2026-tt-bct` có hiệu lực thi hành |
 | 19/12/2026 | Tình trạng kiểm chứng nguồn bậc A: `CON_HIEU_LUC` |
 
 ## Căn cứ nguyên văn đã xác thực (SHA-256)
