@@ -1,0 +1,25 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 23/2023/TT-BTNMT
+loai: THONG_TU
+ten: Sửa đổi, bổ sung một số điều của Thông tư số 20/2016/TT-BTNMT ngày 25 tháng 8 năm 2016 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định về xây dựng, khai thác và sử dụng cơ sở dữ liệu tài nguyên, môi trường biển và hải đảo
+co_quan: BTNMT
+ngay_ban_hanh: '2023-12-28'
+hieu_luc_tu: '2024-02-15'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bnnmt
+quan_he:
+  sua_doi:
+    - 20/2016/TT-BTNMT
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=209490&classid=1&orggroupid=4
+    truy_cap: '2026-12-21'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/23-btnmt.pdf
+    truy_cap: '2026-12-21'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu vanban.chinhphu.vn (docid=209490): ban hành 28-12-2023, hiệu lực 15-02-2024, sửa đổi bổ sung một số điều của TT 20/2016/TT-BTNMT; đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-21'
+  boi: hitachi-agy@ozvietnam
+ghi_chu: 'Bổ sung sổ theo yêu cầu #1243 (lô 4 — wiki/sources/22-2026-tt-bnnmt.md nhắc).'
