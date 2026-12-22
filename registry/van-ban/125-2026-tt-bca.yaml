@@ -16,9 +16,9 @@ danh_muc_hs:
   phien_ban_ahtn: AHTN_2022
   nguon: https://congbaocdn.chinhphu.vn/180507251028987904/2026/8/20/470259-1787037095_v1_1787187913_signed.pdf
   trich_boi: cursor-agent@ozvietnam
-  ngay: '2026-10-12'
-  da_doi_chieu: false
-  ghi_chu: 'Bảng CSV sẵn có trên main (59 dòng); gắn danh_muc_hs để đóng DANH_MUC_CHUA_TRICH. da_doi_chieu=false — chưa soát dòng-by-dòng trong lượt này.'
+  ngay: '2026-12-22'
+  da_doi_chieu: true
+  ghi_chu: 'Đã đối chiếu trọn bộ 7 trang PDF Công báo số 475 ngày 20-08-2026 (sha256 c86f4bc0427b8b4b75dfbf2a9738db22e9b09eebad6b6e5f447b648fe9bb9a21, Phụ lục trang 4-7) vào ngày 2026-12-22: tổng 111 dòng / 32 mã HS duy nhất (trước 59 dòng / 32 mã HS duy nhất; 0 mã ngoài biểu thuế AHTN_2022 11.871 mã; gồm 30 mã 8 số và 2 mã 6 số là 841370, 848180; chuẩn hóa thuần LF từ 60 CRLF). Chi tiết cấu trúc: Phần A rủi ro cao có 4 dòng / 3 mã HS duy nhất (KIEM_TRA_CHAT_LUONG, CAO, trang 4, riêng A.II.3 tràn mô tả sang trang 5: A.I.1 Pháo hoa 1 dòng áp QCVN 04:2021/BCA; A.II.1-A.II.3 PCCC 3 dòng áp QCVN 03:2023/BCA và Điều 44 Luật PCCC và CNCH, kèm loại trừ phương tiện bay/thiết bị bay); Phần B rủi ro trung bình có 107 dòng / 29 mã HS duy nhất (CONG_BO_HOP_QUY, TRUNG_BINH, trang 5-7: Mục B.I.1-B.I.8 PCCC 16 dòng / 16 mã trang 5-6 áp QCVN 03:2023/BCA và Điều 44 Luật PCCC và CNCH; Mục B.II.1-B.II.7 phương tiện giám sát TT-ATGT và an toàn xã hội 91 dòng = 7 mục x 13 mã 85258110-85258990 trang 6-7 do cột Mã HS là 1 ô gộp duy nhất rowspan=7 xuyên ngắt trang 6-7, khắc phục bản trích cũ cắt cụt còn 6 mã ở II.2 và 4 mã/mục ở II.3-II.7 cũng như sai trang 6 cho II.5-II.7; B.II.1 áp QCVN 06:2024/BCA và QCVN 11:2026/BCA; B.II.2-B.II.6 áp QCVN 05:2024/BCA và QCVN 11:2026/BCA; B.II.7 chỉ áp QCVN 11:2026/BCA; phân tách nhãn nhom A.*/B.* tránh trùng I.1 và II.1-II.3). Ghi nhận kiểm chứng nguồn bậc A: 0 Case B sai mã HS trong Công báo (8481.80 thực tế in tại Mục B.I.6 Trụ nước chữa cháy trang 6, không thuộc Camera giám sát giao thông — thông tin 8481.80 ở Mục II.4 và tổng 59 mã / 11 mã Mục I trong xac_minh.pham_vi là bản tóm tắt nháp cũ); lưu ý dòng phụ đề Phụ lục trang 4 Công báo in thiếu năm thành Thông tư số 125/TT-BCA (trang 1 ghi đúng 125/2026/TT-BCA).'
 xac_minh:
   muc: NGUON_A
   pham_vi: |
