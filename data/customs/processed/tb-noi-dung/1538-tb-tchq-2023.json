@@ -2,24 +2,24 @@
   "so_hieu": "1538/TB-TCHQ/2023",
   "nhom_hs": "8428",
   "ten_hang": "Robot tự hành AGV.",
-  "dac_tinh": "Bộ phận dò đường có tính linh hoạt và chính xác cao nhờ tích hợp cảm biến giúp định hướng cho phương tiện di chuyển (gồm: 01 Cảm biến lazer: xác định vị trí cần di chuyển, điểm lấy hàng, cấp hàng, điểm sạc pin, dừng rẽ; 02 cảm biến phát hiện các vật cản, từ đó thực hiện các quyết định cảnh báo, dừng, giảm tốc độ, đảm bảo an toàn khi di chuyển; 06 cảm biến va chạm: giúp chúng có khả năng dừng lại mọi hoạt động khi gặp vật cản); Bộ điều khiển trung tâm: tủ điện được điều khiển thông qua PLC hoặc PC; Pin Lion, 105AH-48VDC, có thể sạc lại để cung, cấp năng lượng, điện cho AGV; Giao diện người dùng được cấu thành bởi nhiều bộ phận bao gồm: màn hình, đèn báo, hệ thống nút ấn (Màn hình: hiển thị tham số và thông tin về tình trạng máy, vi trí và trạng thái hoạt động của Robot AGV; Nút ấn và đèn báo: Nút ấn và đèn báo bao gồm: nút dừng khẩn cấp, nút nhấn hoàn thành công việc, đèn báo từng trạng AGV tự động nhận và trả hàng hóa thông qua việc băng tải cố định của AGV tiến sát và tiếp nối với băng tải cố định của thiết bị khác trên dây chuyền cấp và nhận hàng (dựa trên hoạt động của con lăn chủ động gắn với băng tải). AGV tự động di chuyền hàng hóa từ các vị trí cấp hàng đến các vị trí trả hàng theo yêu cầu trong nhà máy. 3.",
+  "dac_tinh": "Bộ phận dò đường có tính linh hoạt và chính xác cao nhờ tích hợp cảm biến giúp định hướng cho phương tiện di chuyển (gồm: 01 Cảm biến lazer: xác định vị trí cần di chuyển, điểm lấy hàng, cấp hàng, điểm sạc pin, dừng rẽ; 02 cảm biến phát hiện các vật cản, từ đó thực hiện các quyết định cảnh báo, dừng, giảm tốc độ, đảm bảo an toàn khi di chuyển; 06 cảm biến va chạm: giúp chúng có khả năng dừng lại mọi hoạt động khi gặp vật cản); Bộ điều khiển trung tâm: tủ điện được điều khiển thông qua PLC hoặc PC; Pin Lion, 105AH-48VDC, có thể sạc lại để cung cấp năng lượng điện cho AGV; Giao diện người dùng được cấu thành bởi nhiều bộ phận bao gồm: màn hình, đèn báo, hệ thống nút ấn (Màn hình: hiển thị tham số và thông tin về tình trạng máy, vị trí và trạng thái hoạt động của Robot AGV; Nút ấn và đèn báo: Nút ấn và đèn báo bao gồm: nút dừng khẩn cấp, nút nhấn hoàn thành công việc, đèn báo từng trạng t AGV tự động nhận và trả hàng hóa thông qua việc băng tải cố định của AGV tiến sát và tiếp nối với băng tải cố định của thiết bị khác trên dây chuyền cấp và nhận hàng (dựa trên hoạt động của con lăn chủ động gắn với băng tải). AGV tự động di chuyển hàng hóa từ các vị trí cấp hàng đến các vị trí trả hàng theo yêu cầu trong nhà máy. 3.",
   "ma_ket_luan_8_so": "84287000",
-  "ly_do": "thuộc nhóm 84.28 “Máy nâng hạ, giữ, xếp hoặc dỡ hàng khác (ví dụ, thang máy (Ij)), thang cuốn, băng tải, thùng cáp treo) \", mã số 8428.70.00 “- Rô bót công nghiệp ” tại Danh mục hàng hóa xuất khâu, nhập khẩu Việt Nam",
+  "ly_do": "thuộc nhóm 84.28 “Máy nâng hạ, giữ, xếp hoặc dỡ hàng khác (ví dụ, thang máy (lift), thang cuốn, băng tải, thùng cáp treo)”, mã số 8428.70.00 “- Rô bốt công nghiệp” tại Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam",
   "don_vi_de_nghi": "Cục trưởng Cục Thuế Xuất nhập khẩu",
   "trang_thai": "ok",
   "ly_do_khong_trich": null,
   "canh_bao_ocr": true,
   "nguon": {
-    "tep": "/tmp/tb-pdf-a4/1538-tb-tchq-2023.pdf",
+    "tep": "/opt/oz-wiki-data/tb-pdf/1538-tb-tchq-2023.pdf",
     "sha256": "b980bbf4b0e0f1d902985a06e2c45b07aebba784b00475b2c0a7a1909f514c53",
     "bytes": 2041913,
     "trang": 4,
-    "cach_lay_chu": "ocr",
+    "cach_lay_chu": "google_vision",
     "so_hieu_trong_pdf": null,
     "so_hieu_khop": null,
     "nam_trong_pdf": 2014,
     "canh_bao_nam": true,
     "loi_he_thong": null
   },
-  "trich_xuat_luc": "2026-12-20T03:32:46.420Z"
+  "trich_xuat_luc": "2026-12-22T06:36:50.504Z"
 }

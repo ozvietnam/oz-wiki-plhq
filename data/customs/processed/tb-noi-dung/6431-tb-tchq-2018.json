@@ -4,7 +4,7 @@
   "ten_hang": "Hạt lúa mạch đen (rye) đã vỡ mảnh (nghiền thô) (Tarwevlokken Afgez/WheaTflakes), hàng mới 100% (Mục 4). 2.",
   "dac_tinh": "Hạt lúa mì (wheat) còn nguyên vỏ, đã qua cán, dạng mảnh, kích thước không đồng nhất, chưa làm chín, chưa sử dụng ngay được. 5.",
   "ma_ket_luan_8_so": "11041990",
-  "ly_do": "Thuộc nhóm 11.04 “Hạ¿ ngã cốc được chế biến theo cách khác (ví đụ, xát vỏ, x4y, vỡ mảnh, nghiền vụn, cắt lát hoặc nghiền thô), trừ gạo thuộc nhóm 10. 06, mâm ngũ cốc, nguyên dạng, xay, vỡ mảnh hoặc nghiền”, phân nhóm “- Ngữ cốc xay hoặc vỡ mảnh”, phân nhóm 1104.19 “- - Của ngũ cốc khác”, mã số 1104.19.90 “- - - Loại khác” tại Danh mục hàng hóa xuất khâu, nhập khâu Việt Nam",
+  "ly_do": "Thuộc nhóm 11.04 “Hạt ngũ cốc được chế biến theo cách khác (ví dụ, xát vỏ, xay, vỡ mảnh, nghiền vụn, cắt lát hoặc nghiền thô), trừ gạo thuộc nhóm 10.06; mầm ngũ cốc, nguyên dạng, xay, vỡ mảnh hoặc nghiền”, phân nhóm “- Ngũ cốc xay hoặc vỡ mảnh”, phân nhóm 1104.19 66 - Của ngũ cốc khác”, mã số 1104.19.90 “- - - - Loại khác” tại Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam",
   "don_vi_de_nghi": "Cục trưởng Cục Thuế XNK",
   "trang_thai": "ok",
   "ly_do_khong_trich": null,
@@ -14,12 +14,12 @@
     "sha256": "29346fb473e2654d8ae6c149943322e06307b0eabedce4d55180eabe6da3da09",
     "bytes": 64771,
     "trang": 2,
-    "cach_lay_chu": "ocr",
-    "so_hieu_trong_pdf": "4",
-    "so_hieu_khop": null,
+    "cach_lay_chu": "google_vision",
+    "so_hieu_trong_pdf": "6431",
+    "so_hieu_khop": true,
     "nam_trong_pdf": 2014,
     "canh_bao_nam": true,
     "loi_he_thong": null
   },
-  "trich_xuat_luc": "2026-10-28T09:11:40.846Z"
+  "trich_xuat_luc": "2026-12-22T06:37:08.803Z"
 }

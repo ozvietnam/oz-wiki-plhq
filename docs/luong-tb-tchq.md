@@ -171,3 +171,47 @@ Tổng cục là ảnh `.tif` chứ không phải PDF → tool ghi `loi-nap.json
 **Nhịp thật đo được (28/10/2026, 40 TB):** 2 phút 33 giây (~3,8 giây/TB) — 27 TB trích
 đủ 5 trường (12 TB phải qua OCR), 13 TB hỏng link (10) hoặc không có PDF trong master
 CSV (3). Tốc độ này thay cho ước lượng 2 phút/TB trong issue #232.
+
+### Đọc lại bản scan bằng Google Cloud Vision (22/12/2026)
+
+Tesseract 150 dpi đọc nhoè bản scan: 939/992 tệp `tb-noi-dung` lấy chữ bằng OCR, 58 tệp
+`khong_trich_duoc`. `tools/tb-ocr-google.mjs` đọc lại các TB đó bằng Google Cloud Vision
+(`files:annotate`, `DOCUMENT_TEXT_DETECTION`, gợi ý tiếng Việt), rồi trích 5 trường bằng
+**đúng hàm cũ** (`trichNoiDung` nhận thêm `chuSan` — chữ đã đọc sẵn).
+
+| Công cụ | Việc |
+|---|---|
+| `tools/lib/ocr-google-vision.mjs` | gửi PDF thẳng cho Vision, tự chia lượt 5 trang; thử lại khi 429/5xx, dừng ngay khi lỗi khoá/quyền |
+| `node tools/tb-ocr-google.mjs --out-dir=<thư mục>` | chọn TB (`--chon=ocr` mặc định: TB từng qua Tesseract; `--chon=loi`: TB `khong_trich_duoc`; `--so-hieu=a,b`), tải PDF nếu thiếu, đọc bằng Vision MỘT lần rồi cất `<pdf-dir>/<slug>.vision.txt` (chạy lại không tốn tiền), trích, so với bản cũ → `so-sanh.jsonl`, `ap-dung.jsonl`, `so-sanh-tom-tat.json`. `--toi-da-trang` (mặc định 2500) là trần chi mỗi lượt |
+
+```bash
+# khoá Vision nằm NGOÀI repo (repo công khai): biến môi trường hoặc tệp chmod 600
+export GOOGLE_VISION_API_KEY_FILE=/duong/dan/khoa-vision
+node tools/tb-ocr-google.mjs --chon=ocr --out-dir=/tmp/tb-vision            # đọc + so, không đụng kho
+node tools/tb-ocr-google.mjs --chon=ocr --out-dir=/tmp/tb-vision --ap-dung  # chạy lại từ chữ đã cất, chép bản đủ điều kiện
+```
+
+**Xếp loại so với bản Tesseract:** `giong` (cùng mã) · `moi_trich_duoc` (cũ lỗi → mới đọc
+được) · `doi_ma` (cả hai đọc được, khác mã) · `mat` (cũ đọc được → mới không) · `van_loi`.
+
+**Chỉ chép vào kho khi đã chứng minh được** (`quyetApDung`, ghi từng TB ở `ap-dung.jsonl`):
+- `giong` → chép (chữ sạch hơn, mã không đổi);
+- `moi_trich_duoc` → chỉ khi số hiệu đọc trong PDF KHỚP số yêu cầu; nếu cùng tệp PDF đang gắn
+  cho TB khác (hay gặp: cùng số, khác năm) thì năm trong PDF phải đúng năm yêu cầu;
+- `mat` → chỉ khi PDF chứng minh là văn bản KHÁC (bản cũ sai, thay bằng bản "không trích
+  được" có lý do);
+- `doi_ma`, `van_loi`, còn lại → giữ bản cũ, để người hoặc mô hình mạnh soát theo luật.
+
+**Vision đọc "Số:" thành "Só:"/"Sô:"** → bộ đọc số hiệu (`giaiMaSoHieuTrongVanBan`,
+`docSoHieuPDF`) nhận biến thể chữ o khi có dấu hai chấm; trước bản sửa, các TB này lọt bước
+đối chiếu số hiệu (ví dụ 6257/2018 thực ra là PDF của TB 6260).
+
+**Giá:** Vision ~1,5 USD/1.000 trang, 1.000 trang đầu mỗi tháng miễn phí.
+
+**Lượt đầu (22/12/2026):** 939 TB từng qua Tesseract, 2.546 trang Vision, 0 lỗi tải PDF, 0 lỗi Vision.
+803 TB cùng mã, 43 TB trước không trích được nay đọc được, 58 TB khác mã, 23 TB bản mới không
+trích được, 12 TB cả hai không trích được. Đã chép 842 tệp (803 cùng mã + 30 đọc được có số hiệu
+khớp + 9 TB bản cũ sai vì PDF là văn bản khác). Giữ bản cũ, chờ soát: 58 khác mã (50 TB có mã
+Tesseract không nằm trong biểu thuế, mã Vision thì có), 14 TB mất, 13 TB đọc được nhưng chưa chứng
+minh được số hiệu hoặc năm. 12 TB nghi gắn nhầm PDF (ví dụ 7626–7651/2018 trỏ cùng tệp của TB
+7656–7659). Danh sách: [bao-cao/tb-ocr-google-vision-2026-12-22.md](../bao-cao/tb-ocr-google-vision-2026-12-22.md).

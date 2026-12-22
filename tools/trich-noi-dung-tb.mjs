@@ -90,7 +90,7 @@ export function layChuTrongPDF(tep, { minChu = 200, dpi = 150, lang = 'vie', psm
  */
 export function docSoHieuPDF(chu) {
   const nums = giaiMaSoHieuTrongVanBan(chu);
-  const viTriSo = String(chu).search(/Số\s*:?/i);
+  const viTriSo = String(chu).search(/Số\s*:?|S[oóòỏõọôồổỗộ]\s*:/i);
   const vung = viTriSo >= 0 ? String(chu).slice(viTriSo, viTriSo + 400) : String(chu).slice(0, 600);
   const nam = (vung.match(/ngày\s+(\d{1,2})\s*tháng\s*(\d{1,2})\s*năm\s*(\d{4})/i) || [])[3];
   return { nums, nam: nam ? Number(nam) : null };
@@ -142,12 +142,14 @@ export function trichTruong(chu) {
 export function trichNoiDung(tep, options = {}) {
   const {
     outDir = join(ROOT, 'data/customs/processed/tb-noi-dung'), soHieu = null, nhomHs = null,
-    minChu = 200, dpi = 150, lang = 'vie', psm = 4, ghi = true,
+    minChu = 200, dpi = 150, lang = 'vie', psm = 4, ghi = true, chuSan = null,
   } = options;
   if (!existsSync(tep)) throw new Error(`không thấy tệp PDF: ${tep}`);
   const bytes = statSync(tep).size;
   const sha256 = createHash('sha256').update(readFileSync(tep)).digest('hex');
-  const { chu, cach, trang, canh_bao_ocr, loi } = layChuTrongPDF(tep, { minChu, dpi, lang, psm });
+  // chuSan: chữ đã đọc sẵn bằng cách khác (vd Google Vision — tools/tb-ocr-google.mjs), cùng dạng
+  // kết quả của layChuTrongPDF; có thì không gọi pdftotext/Tesseract nữa.
+  const { chu, cach, trang, canh_bao_ocr, loi } = chuSan || layChuTrongPDF(tep, { minChu, dpi, lang, psm });
   const trong = docSoHieuPDF(chu);
   const req = tachSoHieu(soHieu);
   const khop = soHieuKhop(req.num, trong.nums);
