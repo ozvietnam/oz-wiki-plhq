@@ -503,6 +503,44 @@ function rutTyLePhanTramTacDong(txt) {
   return out;
 }
 
+const RE_TANG_VAT_MATCH = /(tịch thu tang vật|buộc tái xuất|buộc tiêu hủy|buộc đưa ra khỏi lãnh thổ|nộp lại số tiền bằng trị giá tang vật|nộp lại số lợi bất hợp pháp)/gu;
+const RE_BAC_CO_MATCH = /(?<![\p{L}\p{N}])(từ chối|bác bỏ|không công nhận|không chấp nhận|hủy|thu hồi)[^.;\n]{0,60}(c\/o|chứng nhận xuất xứ|tự chứng nhận xuất xứ|ưu đãi thuế|thuế suất ưu đãi)/gu;
+const RE_TIEN_TO_PHU_DINH_BAC_CO = /(?:(?:sẽ\s+)?không(?:\s+(?:được|đưọc|thể|thê|có\s+quyền|cần|phải))?|chưa(?:\s+đủ)?\s+căn\s+cứ(?:\s+[đd][ểeéê])?|không(?:\s+đủ)?\s+căn\s+cứ(?:\s+[đd][ểeéê])?|không\s+(?:phải\s+(?:là\s+)?|coi\s+là\s+|là\s+)lý\s+do(?:\s+[đd][ểeéê])?)\s*$/u;
+const RE_KET_THONG_QUAN_TRUC_TIEP = /(tạm dừng làm thủ tục|tạm dừng thông quan|chưa giải phóng hàng|bảo lãnh tiền thuế)/u;
+const RE_KET_THONG_QUAN_KY_QUY_KHO = /(lưu kho bãi|ký quỹ)/u;
+const RE_BOI_CANH_HAI_QUAN_KET_THONG_QUAN = /(tạm dừng làm thủ tục|tạm dừng thông quan|chưa giải phóng hàng|bảo lãnh tiền thuế|tạm nhập|phế liệu|cưỡng chế)/u;
+
+function kiemTraTangVatTrongDoan(lower) {
+  for (const m of lower.matchAll(RE_TANG_VAT_MATCH)) {
+    const sentStart = Math.max(
+      lower.lastIndexOf('.', m.index),
+      lower.lastIndexOf(';', m.index),
+      lower.lastIndexOf('\n', m.index),
+    ) + 1;
+    const tail = lower.slice(m.index).search(/[.;\n]/);
+    const sentEnd = tail === -1 ? lower.length : m.index + tail;
+    const sent = lower.slice(sentStart, sentEnd);
+    // Loại bỏ câu thống kê số liệu / báo cáo Thủ tướng định kỳ nhắc tới "buộc tái xuất, xử phạt"
+    if (!(/thống\s*kê\s*số\s*liệu/u.test(sent) && /báo\s*cáo/u.test(sent))) {
+      return true;
+    }
+  }
+  return false;
+}
+
+function kiemTraBacCoTrongDoan(lower) {
+  for (const m of lower.matchAll(RE_BAC_CO_MATCH)) {
+    const prefix = lower.slice(Math.max(0, m.index - 60), m.index);
+    if (!RE_TIEN_TO_PHU_DINH_BAC_CO.test(prefix)) return true;
+  }
+  return false;
+}
+
+function kiemTraKetThongQuanTrongDoan(lower) {
+  if (RE_KET_THONG_QUAN_TRUC_TIEP.test(lower)) return true;
+  return RE_KET_THONG_QUAN_KY_QUY_KHO.test(lower) && RE_BOI_CANH_HAI_QUAN_KET_THONG_QUAN.test(lower);
+}
+
 function rutHeQuaVaDieuKienTuKhoan(dk, doc, soHieu, docRule = null, dieuLaThamQuyen = null) {
   const txt = String(dk?.noi_dung || '').normalize('NFC');
   // Bỏ tiêu đề chương/mục kế tiếp bị dính ở đuôi khi cắt PDF (vd. 108/2025 Điều 23 dính "Mục 7 ẤN ĐỊNH THUẾ")
@@ -524,11 +562,11 @@ function rutHeQuaVaDieuKienTuKhoan(dk, doc, soHieu, docRule = null, dieuLaThamQu
   const hasQuantitativeFine = hasDenCeiling || hasListRanges || /(ph[aạ]t\s+ti[eề]n\s+t[uừ]|ph[aạ]t(?:\s+ti[eề]n)?\s+bằng\s+(?:0?[1-9])\s+lần|ph[aạ]t\s+\d+(?:,\d+)?\s*%|ph[aạ]t\s+(?:0?[1-9])\s*lần|bằng\s+0?[1-9]\s+lần\s+số\s+tiền\s+thuế)/u.test(lower);
   const isPhatTien = hasQuantitativeFine || (/mức phạt tiền/u.test(lower) && /(\d{1,3}(?:\.\d{3})+\s*đồng|\d+\s*%|\d+\s*lần)/u.test(lower));
   const isTruyThu = /(truy thu|(?<!không\s+tính\s+|không\s+thu\s+|miễn\s+)tiền\s+chậm\s+nộp|chậm\s+nộp\s+phạt|0,03%|0,05%(?:\/ngày)?\s*(?:tính\s+trên|trên)\s+tổng\s+số\s+tiền\s+phạt|ấn định thuế|nộp đủ số tiền thuế thiếu|nộp đủ số tiền thuế trốn)/u.test(lower);
-  const isTangVat = /(tịch thu tang vật|buộc tái xuất|buộc tiêu hủy|buộc đưa ra khỏi lãnh thổ|nộp lại số tiền bằng trị giá tang vật|nộp lại số lợi bất hợp pháp)/u.test(lower);
-  const isBacCo = /(từ chối|bác bỏ|không công nhận|không chấp nhận|hủy|thu hồi)[^.;\n]{0,60}(c\/o|chứng nhận xuất xứ|tự chứng nhận xuất xứ|ưu đãi thuế|thuế suất ưu đãi)/u.test(lower);
+  const isTangVat = kiemTraTangVatTrongDoan(lower);
+  const isBacCo = kiemTraBacCoTrongDoan(lower);
   const isPvtm = /(chống bán phá giá|chống trợ cấp|tự vệ thương mại|phòng vệ thương mại|lẩn tránh biện pháp phòng vệ)/u.test(lower)
     && !/không\s+bị\s+coi\s+là\s+vi\s+phạm[^.;\n]{0,80}(?:chống bán phá giá|phòng vệ thương mại)/u.test(lower);
-  const isKetThongQuan = /(tạm dừng làm thủ tục|tạm dừng thông quan|chưa giải phóng hàng|lưu kho bãi|ký quỹ|bảo lãnh tiền thuế)/u.test(lower);
+  const isKetThongQuan = kiemTraKetThongQuanTrongDoan(lower);
 
   const isHaBac = /(mức độ tuân thủ|phân loại mức độ rủi ro|luồng đỏ|kiểm tra thực tế hàng hóa|đánh giá tuân thủ|mức 4|mức 5)/u.test(lower);
   const isThuHoiGiayPhep = /(tước quyền sử dụng giấy phép|đình chỉ hoạt động|thu hồi giấy phép|doanh nghiệp ưu tiên|đại lý làm thủ tục hải quan|kinh doanh tạm nhập,\s*tái xuất)/u.test(lower);

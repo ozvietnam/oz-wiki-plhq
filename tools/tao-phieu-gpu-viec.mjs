@@ -231,6 +231,75 @@ export const DANH_SACH_PHIEU_16G_DEM = [
   }),
 ];
 
+/** Danh sách 5 phiếu mở giờ trên làn 16g (`khungGio: ""`, mô hình `qwen3.5:9b`) cho soát điều kiện XNK & kiểm wiki nguồn A theo phần. */
+export const DANH_SACH_PHIEU_16G_MO_GIO = [
+  taoPhieu({
+    ten: 'soat-dieu-kien-xnk-p1-16g',
+    lan: '16g',
+    moHinh: 'qwen3.5:9b',
+    luong: 1,
+    uocPhut: 70,
+    chiDem: false,
+    loai: 'kiem',
+    scriptLenh: 'node repo/tools/soat-nghi-dinh-va-tac-dong-gpu.mjs --che-do dieu-kien-xnk --phan 1/2 --resume --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/soat-nghi-dinh-va-tac-dong-gpu.mjs --tong-hop "$OZ_GPU_KET_QUA"',
+    docKetQua: 'Tư lệnh oz-wiki-plhq đọc /home/oz/gpu-viec/oz-wiki-plhq/soat-dieu-kien-xnk-p1-16g/ket-qua.jsonl khi đạt 6/6 bẫy (>=95%) để thu hoạch nửa đầu quy định điều kiện xuất nhập khẩu.',
+    boThiMat: 'Doanh nghiệp có thể bị sót điều kiện cấp phép, hạn ngạch, kiểm tra chất lượng, kiểm dịch hoặc ưu đãi thuế khi làm thủ tục thông quan.',
+    moTaCeo: 'Rà soát nửa đầu các điều khoản còn hiệu lực về điều kiện xuất nhập khẩu, hạn ngạch, kiểm dịch và thuế suất.',
+  }),
+  taoPhieu({
+    ten: 'soat-dieu-kien-xnk-p2-16g',
+    lan: '16g',
+    moHinh: 'qwen3.5:9b',
+    luong: 1,
+    uocPhut: 70,
+    chiDem: false,
+    loai: 'kiem',
+    scriptLenh: 'node repo/tools/soat-nghi-dinh-va-tac-dong-gpu.mjs --che-do dieu-kien-xnk --phan 2/2 --resume --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/soat-nghi-dinh-va-tac-dong-gpu.mjs --tong-hop "$OZ_GPU_KET_QUA"',
+    docKetQua: 'Tư lệnh oz-wiki-plhq đọc /home/oz/gpu-viec/oz-wiki-plhq/soat-dieu-kien-xnk-p2-16g/ket-qua.jsonl khi đạt 6/6 bẫy (>=95%) để gộp cùng phần một mở PR cập nhật tri thức điều kiện XNK.',
+    boThiMat: 'Nửa sau các quy định điều kiện nhập khẩu, kiểm dịch, hợp quy và thuế suất đặc biệt bị bỏ lọt khiến hồ sơ tư vấn thiếu căn cứ.',
+    moTaCeo: 'Rà soát nửa sau các điều khoản còn hiệu lực về điều kiện xuất nhập khẩu, hạn ngạch, kiểm dịch và thuế suất.',
+  }),
+  taoPhieu({
+    ten: 'kiem-wiki-nguon-a-concepts-16g-1222',
+    lan: '16g',
+    moHinh: 'qwen3.5:9b',
+    luong: 1,
+    uocPhut: 25,
+    chiDem: false,
+    loai: 'kiem',
+    scriptLenh: 'node repo/tools/kiem-wiki-nguon-a-gpu.mjs --pham-vi concepts --resume --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/kiem-wiki-nguon-a-gpu.mjs --tong-hop "$OZ_GPU_KET_QUA" --vao "$PWD/vao.jsonl"',
+    docKetQua: 'Tư lệnh oz-wiki-plhq đọc /home/oz/gpu-viec/oz-wiki-plhq/kiem-wiki-nguon-a-concepts-16g-1222/ket-qua.jsonl khi đạt 6/6 bẫy để rà sửa các trang khái niệm sai lệch qua PR.',
+    boThiMat: 'Trang khái niệm tổng hợp có thể tóm tắt sai điều kiện, thời hạn hoặc dẫn chiếu nhầm giữa nhiều văn bản làm khách áp dụng sai quy trình.',
+    moTaCeo: 'Đối chiếu toàn bộ các trang khái niệm tổng hợp với điều luật gốc bậc cao nhất để phát hiện sai lệch nội dung.',
+  }),
+  taoPhieu({
+    ten: 'kiem-wiki-nguon-a-sources-p1-16g-1222',
+    lan: '16g',
+    moHinh: 'qwen3.5:9b',
+    luong: 1,
+    uocPhut: 50,
+    chiDem: false,
+    loai: 'kiem',
+    scriptLenh: 'node repo/tools/kiem-wiki-nguon-a-gpu.mjs --pham-vi sources --phan 1/2 --resume --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/kiem-wiki-nguon-a-gpu.mjs --tong-hop "$OZ_GPU_KET_QUA" --vao "$PWD/vao.jsonl"',
+    docKetQua: 'Tư lệnh oz-wiki-plhq đọc /home/oz/gpu-viec/oz-wiki-plhq/kiem-wiki-nguon-a-sources-p1-16g-1222/ket-qua.jsonl khi đạt 6/6 bẫy để đối chiếu nửa đầu trang văn bản nguồn A.',
+    boThiMat: 'Trang tóm tắt văn bản có nguy cơ giữ nhầm tình trạng hiệu lực cũ, sai mốc ngày hoặc sai số liệu khiến khách tra cứu hiểu nhầm quy định.',
+    moTaCeo: 'Đối chiếu nửa đầu các trang tóm tắt văn bản với nguyên văn luật gốc để kiểm tra hiệu lực, thời hạn và số liệu.',
+  }),
+  taoPhieu({
+    ten: 'kiem-wiki-nguon-a-sources-p2-16g-1222',
+    lan: '16g',
+    moHinh: 'qwen3.5:9b',
+    luong: 1,
+    uocPhut: 50,
+    chiDem: false,
+    loai: 'kiem',
+    scriptLenh: 'node repo/tools/kiem-wiki-nguon-a-gpu.mjs --pham-vi sources --phan 2/2 --resume --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/kiem-wiki-nguon-a-gpu.mjs --tong-hop "$OZ_GPU_KET_QUA" --vao "$PWD/vao.jsonl"',
+    docKetQua: 'Tư lệnh oz-wiki-plhq đọc /home/oz/gpu-viec/oz-wiki-plhq/kiem-wiki-nguon-a-sources-p2-16g-1222/ket-qua.jsonl khi đạt 6/6 bẫy để gộp với phần một mở PR chuẩn hóa trang nguồn A.',
+    boThiMat: 'Nửa sau kho trang tóm tắt văn bản chưa được kiểm chéo cập nhật dễ sót mâu thuẫn điều khoản khi văn bản sửa đổi mới có hiệu lực.',
+    moTaCeo: 'Đối chiếu nửa sau các trang tóm tắt văn bản với nguyên văn luật gốc để kiểm tra hiệu lực, thời hạn và số liệu.',
+  }),
+];
+
 /** Kiểm tra một phiếu đăng ký việc GPU theo đủ 10 điều kiện bắt buộc `#68+`. */
 export function kiemTraPhieuGpuViec(phieu) {
   const loi = [];
@@ -393,9 +462,11 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const slugFilter = slugIdx !== -1 && args[slugIdx + 1] ? args[slugIdx + 1].trim() : null;
   const sourceList = args.includes('--bo-sung-16g')
     ? DANH_SACH_PHIEU_16G_DEM
-    : args.includes('--tat-ca')
-      ? [...DANH_SACH_PHIEU_68_TRO_DI, ...DANH_SACH_PHIEU_16G_DEM]
-      : DANH_SACH_PHIEU_68_TRO_DI;
+    : args.includes('--mo-gio-16g')
+      ? DANH_SACH_PHIEU_16G_MO_GIO
+      : args.includes('--tat-ca')
+        ? [...DANH_SACH_PHIEU_68_TRO_DI, ...DANH_SACH_PHIEU_16G_DEM, ...DANH_SACH_PHIEU_16G_MO_GIO]
+        : DANH_SACH_PHIEU_68_TRO_DI;
   const list = slugFilter
     ? sourceList.filter((p) => p.ten === slugFilter)
     : sourceList;

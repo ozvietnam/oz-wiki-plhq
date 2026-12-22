@@ -7,6 +7,7 @@ import { join } from 'node:path';
 import { ROOT } from '../lib/registry.mjs';
 import {
   DANH_SACH_PHIEU_16G_DEM,
+  DANH_SACH_PHIEU_16G_MO_GIO,
   DANH_SACH_PHIEU_68_TRO_DI,
   dungLenhCliGpuViec,
   kiemTraPhieuGpuViec,
@@ -103,6 +104,22 @@ check(
     && cliTaiSan.includes('--tai-san-vao')
     && !badLoai.hopLe && !badTaiSan.hopLe && !badNoBay.hopLe,
   JSON.stringify({ err: kt16g.filter((x) => !x.hopLe), badLoai, badTaiSan, badNoBay }),
+);
+
+const ktMoGio16g = DANH_SACH_PHIEU_16G_MO_GIO.map((p) => ({ ten: p.ten, ...kiemTraPhieuGpuViec(p), payload: taoPayloadDangKyGpu(p) }));
+const tatCaTen = new Set([...DANH_SACH_PHIEU_68_TRO_DI, ...DANH_SACH_PHIEU_16G_DEM, ...DANH_SACH_PHIEU_16G_MO_GIO].map((p) => p.ten));
+const cliTatCaOut = execFileSync(process.execPath, [join(ROOT, 'tools', 'tao-phieu-gpu-viec.mjs'), '--tat-ca'], { encoding: 'utf8' });
+check(
+  `3c. ${ktMoGio16g.length} phiếu mở giờ 16g đạt 10/10 điều kiện (khungGio="", loai=kiem, qwen3.5:9b), không trùng tên & --tat-ca exit 0`,
+  DANH_SACH_PHIEU_16G_MO_GIO.length === 5
+    && tatCaTen.size === DANH_SACH_PHIEU_68_TRO_DI.length + DANH_SACH_PHIEU_16G_DEM.length + DANH_SACH_PHIEU_16G_MO_GIO.length
+    && ktMoGio16g.every((x) => x.hopLe && x.payload.khungGio === '' && x.payload.moHinh === 'qwen3.5:9b' && x.payload.loai === 'kiem')
+    && cliTatCaOut.includes('[OK] soat-dieu-kien-xnk-p1-16g')
+    && cliTatCaOut.includes('[OK] soat-dieu-kien-xnk-p2-16g')
+    && cliTatCaOut.includes('[OK] kiem-wiki-nguon-a-concepts-16g-1222')
+    && cliTatCaOut.includes('[OK] kiem-wiki-nguon-a-sources-p1-16g-1222')
+    && cliTatCaOut.includes('[OK] kiem-wiki-nguon-a-sources-p2-16g-1222'),
+  JSON.stringify({ err: ktMoGio16g.filter((x) => !x.hopLe), uniqueCount: tatCaTen.size }),
 );
 
 // 4. Kiểm tra ngân sách dòng/byte cho docs/roadmap.md (<= 80 dòng, <= 8 KB) & docs/activeContext.md (<= 60 dòng, <= 6 KB)

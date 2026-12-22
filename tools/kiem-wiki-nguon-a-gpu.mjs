@@ -4,11 +4,11 @@
 // qua GPU nội bộ (`Làn 16g qwen3.5:9b` / `Làn 72g gemma4:31b`), có bộ ca bẫy tự chấm
 // (`--chi-bay` / `--bao-gom-bay`) và điểm dừng JSONL chạy tiếp an toàn (`--ket-qua`, `--xuat-vao`, `--resume`).
 //
-//   node tools/kiem-wiki-nguon-a-gpu.mjs [--url <url>] [--model qwen3.5:9b] [--loai all|sources|concepts]
-//                                         [--limit 0] [--slug <slug>] [--concurrency 1]
+//   node tools/kiem-wiki-nguon-a-gpu.mjs [--url <url>] [--model qwen3.5:9b] [--loai|--pham-vi all|sources|concepts]
+//                                         [--phan i/n] [--limit 0] [--slug <slug>] [--concurrency 1]
 //                                         [--bao-gom-bay | --khong-bay | --chi-bay]
 //                                         [--ket-qua <file.jsonl>] [--xuat-vao <file.jsonl>] [--resume]
-//                                         [--tong-hop <file.jsonl>] [--dry-run] [--json] [--root <dir>]
+//                                         [--tong-hop <file.jsonl>] [--dry-run|--chi-dem] [--json] [--root <dir>]
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -16,6 +16,7 @@ import yaml from 'js-yaml';
 import { dungDieuKhoan } from './lib/dieu-khoan-dist.mjs';
 import { docKetQuaDaXong, ghiDongKetQua, xuatDanhSachVaoJsonl } from './lib/ket-qua-jsonl.mjs';
 import { homNay, khoa, napSo, ROOT } from './lib/registry.mjs';
+import { phanTichPhanDoanSoat16g } from './soat-nghi-dinh-va-tac-dong-gpu.mjs';
 import {
   RE_TU_CAM_HS_API,
   bocJsonTuPhanHoi,
@@ -238,7 +239,9 @@ export function thuThapUngVienKiemWiki(so, root = ROOT, {
   doneIds = null,
   slug = null,
   limit = 0,
+  phan = null,
 } = {}) {
+  const shard = phanTichPhanDoanSoat16g(phan);
   const dk = dieuKhoanDist || dungDieuKhoan(so, root, today);
   const docBySlug = new Map((so.vanBan || []).map((d) => [d._slug, d]));
   const docByKhoa = new Map((so.vanBan || []).map((d) => [khoa(d.so_hieu), d]));
@@ -249,17 +252,18 @@ export function thuThapUngVienKiemWiki(so, root = ROOT, {
     if (validClauses.length > 0) clausesBySlug.set(vb.slug, validClauses);
   }
 
-  const items = [];
+  const bayItems = [];
   if ((baoGomBay || chiBay) && !slug) {
     for (const trap of taoBoBayKiemWiki(docBySlug, clausesBySlug)) {
-      if (doneIds instanceof Set && doneIds.has(trap.id)) continue;
-      items.push(trap);
+      bayItems.push(trap);
     }
   }
   if (chiBay) {
-    return { dieuKhoanDist: dk, items: limit > 0 ? items.slice(0, limit) : items };
+    const filteredBay = bayItems.filter((x) => !(doneIds instanceof Set && doneIds.has(x.id)));
+    return { dieuKhoanDist: dk, items: limit > 0 ? filteredBay.slice(0, limit) : filteredBay };
   }
 
+  const realItems = [];
   const includeSources = loai === 'all' || loai === 'sources';
   const includeConcepts = loai === 'all' || loai === 'concepts';
 
@@ -272,13 +276,12 @@ export function thuThapUngVienKiemWiki(so, root = ROOT, {
       const clauses = clausesBySlug.get(s);
       if (!doc || !clauses) continue;
       const id = `wiki:sources/${s}`;
-      if (doneIds instanceof Set && doneIds.has(id)) continue;
 
       const rawMd = readFileSync(join(sourcesDir, f), 'utf8');
       const { fm, body } = parseFrontmatterVaThan(rawMd);
       const docClauses = clauses.map((c) => ({ ...c, so_hieu: doc.so_hieu, slug: s }));
       const selectedClauses = chonDieuKhoanLienQuanWiki(body, [doc], clausesBySlug);
-      items.push({
+      realItems.push({
         id,
         slug: s,
         path: `wiki/sources/${f}`,
@@ -299,7 +302,6 @@ export function thuThapUngVienKiemWiki(so, root = ROOT, {
       const s = f.replace(/\.md$/, '');
       if (slug && s !== slug) continue;
       const id = `wiki:concepts/${s}`;
-      if (doneIds instanceof Set && doneIds.has(id)) continue;
 
       const rawMd = readFileSync(join(conceptsDir, f), 'utf8');
       const { fm, body } = parseFrontmatterVaThan(rawMd);
@@ -319,7 +321,7 @@ export function thuThapUngVienKiemWiki(so, root = ROOT, {
         (clausesBySlug.get(d._slug) || []).map((c) => ({ ...c, so_hieu: d.so_hieu, slug: d._slug }))
       ));
       const selectedClauses = chonDieuKhoanLienQuanWiki(body, sourceDocs, clausesBySlug);
-      items.push({
+      realItems.push({
         id,
         slug: s,
         path: `wiki/concepts/${f}`,
@@ -333,6 +335,13 @@ export function thuThapUngVienKiemWiki(so, root = ROOT, {
       });
     }
   }
+
+  // Chỉ cắt phân đoạn trên các trang thật trước khi ghép bẫy và lọc doneIds
+  // để mỗi phần vẫn giữ trọn bộ ca bẫy và điểm chạy tiếp --resume không lệch ranh giới.
+  const slicedReal = shard
+    ? realItems.slice(Math.floor(((shard.idx - 1) * realItems.length) / shard.tong), Math.floor((shard.idx * realItems.length) / shard.tong))
+    : realItems;
+  const items = [...bayItems, ...slicedReal].filter((x) => !(doneIds instanceof Set && doneIds.has(x.id)));
 
   return { dieuKhoanDist: dk, items: limit > 0 ? items.slice(0, limit) : items };
 }
@@ -593,6 +602,7 @@ export async function chayKiemWikiNguonAGpu({
   root = ROOT,
   loai = 'all',
   limit = 0,
+  phan = null,
   slug = null,
   baoGomBay = true,
   chiBay = false,
@@ -626,7 +636,7 @@ export async function chayKiemWikiNguonAGpu({
 
   const so = napSo(root);
   if (resolvedXuatVao && !existsSync(resolvedXuatVao)) {
-    const allInit = thuThapUngVienKiemWiki(so, root, { loai, baoGomBay, chiBay, slug, limit, today });
+    const allInit = thuThapUngVienKiemWiki(so, root, { loai, baoGomBay, chiBay, slug, limit, phan, today });
     xuatDanhSachVaoJsonl(
       resolvedXuatVao,
       allInit.items.map((x) => ({ id: x.id, path: x.path, loai_trang: x.loai_trang, la_bay: Boolean(x.la_bay) })),
@@ -639,6 +649,7 @@ export async function chayKiemWikiNguonAGpu({
     chiBay,
     slug,
     limit: locTheoVao ? 0 : limit,
+    phan,
     doneIds,
     today,
   });
@@ -732,6 +743,7 @@ export function docThamSoCliKiemWiki(argv) {
   const opts = {
     loai: 'all',
     limit: 0,
+    phan: null,
     slug: null,
     baoGomBay: true,
     chiBay: false,
@@ -761,7 +773,8 @@ export function docThamSoCliKiemWiki(argv) {
   }
   for (let i = 0; i < expanded.length; i += 1) {
     const a = expanded[i];
-    if (a === '--loai' && expanded[i + 1]) opts.loai = expanded[++i].trim();
+    if ((a === '--loai' || a === '--pham-vi') && expanded[i + 1]) opts.loai = expanded[++i].trim();
+    else if (a === '--phan' && expanded[i + 1]) opts.phan = expanded[++i].trim();
     else if (a === '--limit' && expanded[i + 1]) {
       const n = Number(expanded[++i]);
       if (!Number.isFinite(n) || n < 0) throw new Error(`Tham số --limit không hợp lệ: ${expanded[i]}`);
@@ -784,7 +797,7 @@ export function docThamSoCliKiemWiki(argv) {
     else if (a === '--loc-theo-vao') opts.locTheoVao = true;
     else if (a === '--khong-nghi' || a === '--tat-nghi') opts.khongNghi = true;
     else if (a === '--tong-hop' && expanded[i + 1]) opts.tongHopPath = expanded[++i].trim();
-    else if (a === '--dry-run') opts.dryRun = true;
+    else if (a === '--dry-run' || a === '--chi-dem') opts.dryRun = true;
     else if (a === '--json') opts.json = true;
     else if (a === '-h' || a === '--help') opts.help = true;
     else throw new Error(`Tham số không được hỗ trợ: ${a}`);
@@ -796,7 +809,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const opts = docThamSoCliKiemWiki(process.argv.slice(2));
   if (opts.help) {
     console.log(
-      'Cách dùng: node tools/kiem-wiki-nguon-a-gpu.mjs [--url <url>] [--model qwen3.5:9b] [--loai all|sources|concepts] [--limit 0] [--slug <slug>] [--chi-bay|--khong-bay] [--khong-nghi] [--resume] [--ket-qua <file.jsonl>] [--vao <file.jsonl>] [--tong-hop <file.jsonl>] [--dry-run] [--json] [--root <dir>]',
+      'Cách dùng: node tools/kiem-wiki-nguon-a-gpu.mjs [--url <url>] [--model qwen3.5:9b] [--loai|--pham-vi all|sources|concepts] [--phan i/n] [--limit 0] [--slug <slug>] [--chi-bay|--khong-bay] [--khong-nghi] [--resume] [--ket-qua <file.jsonl>] [--vao <file.jsonl>] [--tong-hop <file.jsonl>] [--dry-run|--chi-dem] [--json] [--root <dir>]',
     );
     process.exit(0);
   }
@@ -822,6 +835,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     root: opts.root,
     loai: opts.loai,
     limit: opts.limit,
+    phan: opts.phan,
     slug: opts.slug,
     baoGomBay: opts.baoGomBay,
     chiBay: opts.chiBay,
