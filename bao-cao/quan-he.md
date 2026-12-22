@@ -124,8 +124,11 @@ flowchart LR
   n_50_2005_QH11["50/2005/QH11<br/>còn hiệu lực"]
   n_54_2014_QH13["54/2014/QH13<br/>còn hiệu lực"]
   n_08_2015_N__CP["08/2015/NĐ-CP<br/>còn hiệu lực"]
+  n_154_2005_N__CP["154/2005/NĐ-CP<br/>hết hiệu lực"]
   n_87_2012_N__CP["87/2012/NĐ-CP<br/>hết hiệu lực"]
   n_66_2002_N__CP["66/2002/NĐ-CP<br/>hết hiệu lực"]
+  n_06_2003_N__CP["06/2003/NĐ-CP<br/>hết hiệu lực"]
+  n_40_2007_N__CP["40/2007/NĐ-CP<br/>hết hiệu lực"]
   n_65_2004_Q__TTg["65/2004/QĐ-TTg<br/>hết hiệu lực"]
   n_19_2011_Q__TTg["19/2011/QĐ-TTg<br/>hết hiệu lực"]
   n_105_2025_N__CP["105/2025/NĐ-CP<br/>hết hiệu lực một phần"]
@@ -252,8 +255,11 @@ flowchart LR
   n_07_2019_TT_BTC -->|bãi bỏ cụm từ “phải được thực hiện bằng máy soi” tại khoản 2 Điều 5 và khoản 5 Điều 7 từ 2019-03-28| n_72_2015_TT_BTC
   n_07_2022_QH15 -->|sửa đổi từ 2023-01-01| n_50_2005_QH11
   n_07_2022_QH15 -->|sửa đổi từ 2023-01-01| n_54_2014_QH13
+  n_08_2015_N__CP -->|thay thế từ 2015-03-15| n_154_2005_N__CP
   n_08_2015_N__CP -->|thay thế từ 2015-03-15| n_87_2012_N__CP
   n_08_2015_N__CP -->|thay thế từ 2015-03-15| n_66_2002_N__CP
+  n_08_2015_N__CP -->|thay thế từ 2015-03-15| n_06_2003_N__CP
+  n_08_2015_N__CP -->|thay thế từ 2015-03-15| n_40_2007_N__CP
   n_08_2015_N__CP -->|bãi bỏ từ 2015-03-15| n_65_2004_Q__TTg
   n_08_2015_N__CP -->|bãi bỏ từ 2015-03-15| n_19_2011_Q__TTg
   n_105_2025_N__CP -->|sửa đổi Khoản 3 Điều 14; khoản 1, khoản 3, khoản 4 Điều 23; điểm b khoản 7 và khoản 13 Điều 31 từ 2025-07-01| n_161_2024_N__CP
