@@ -6,6 +6,18 @@ co_quan: BCT
 ngay_ban_hanh: '2024-11-07'
 hieu_luc_tu: '2025-01-01'
 tinh_trang: HET_HIEU_LUC_MOT_PHAN
+quan_he:
+  bai_bo:
+    - so_hieu: 13/2018/TT-BCT
+      tu_ngay: '2025-01-01'
+      can_cu: Khoản 2 Điều 20 Thông tư 23/2024/TT-BCT
+    - so_hieu: 31/2020/TT-BCT
+      tu_ngay: '2025-01-01'
+      can_cu: Khoản 2 Điều 20 Thông tư 23/2024/TT-BCT
+    - so_hieu: 42/2019/TT-BCT
+      pham_vi: khoản 1, khoản 2, khoản 3 Điều 12
+      tu_ngay: '2025-01-01'
+      can_cu: Khoản 2 Điều 20 Thông tư 23/2024/TT-BCT
 nhanh:
   - quan-ly-ngoai-thuong/giay-phep
   - kiem-tra-chuyen-nganh/bct

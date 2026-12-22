@@ -5,12 +5,19 @@ ten: Sửa đổi, bổ sung một số điều của Thông tư số 13/2018/TT
 co_quan: BCT
 ngay_ban_hanh: '2020-11-30'
 hieu_luc_tu: '2021-01-15'
-tinh_trang: CON_HIEU_LUC
+het_hieu_luc_tu: '2025-01-01'
+tinh_trang: HET_HIEU_LUC
 nhanh:
   - quan-ly-ngoai-thuong/giay-phep
+quan_he:
+  sua_doi:
+    - so_hieu: 13/2018/TT-BCT
+      pham_vi: sửa đổi, bổ sung Điều 1, Điều 4, điểm b khoản 3 Điều 20 và thay thế Phụ lục I về quản lý, sử dụng vật liệu nổ công nghiệp, tiền chất thuốc nổ
+      tu_ngay: '2021-01-15'
+      can_cu: Điều 1 và khoản 1 Điều 2 Thông tư 31/2020/TT-BCT
 xac_minh:
   muc: NGUON_A
-  pham_vi: số hiệu, trích yếu, ngày ban hành 30-11-2020, hiệu lực 15-01-2021 và tệp 31-bct.pdf trên vanban.chinhphu.vn (docid=202350); còn hiệu lực
+  pham_vi: số hiệu, trích yếu, ngày ban hành 30-11-2020, hiệu lực 15-01-2021 và tệp 31-bct.pdf trên vanban.chinhphu.vn (docid=202350); hết hiệu lực toàn bộ từ 01-01-2025 theo khoản 2 Điều 20 Thông tư 23/2024/TT-BCT
   hieu_luc_da_doi_chieu: true
   ngay: '2026-11-15'
   boi: tho-bo-ba-01@ozvietnam

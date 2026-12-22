@@ -5,12 +5,24 @@ ten: Sửa đổi, bổ sung một số điều của Thông tư số 72/2015/TT
 co_quan: BTC
 ngay_ban_hanh: '2019-01-28'
 hieu_luc_tu: '2019-03-28'
-tinh_trang: HET_HIEU_LUC_MOT_PHAN
+het_hieu_luc_tu: '2026-02-01'
+tinh_trang: HET_HIEU_LUC
 nhanh:
   - hai-quan/thu-tuc
+quan_he:
+  sua_doi:
+    - so_hieu: 72/2015/TT-BTC
+      pham_vi: sửa đổi, bổ sung một số điều về áp dụng chế độ ưu tiên trong thực hiện thủ tục hải quan, kiểm tra, giám sát hải quan (Điều 1)
+      tu_ngay: '2019-03-28'
+      can_cu: Điều 1 và khoản 1 Điều 3 Thông tư 07/2019/TT-BTC
+  bai_bo:
+    - so_hieu: 72/2015/TT-BTC
+      pham_vi: cụm từ “phải được thực hiện bằng máy soi” tại khoản 2 Điều 5 và khoản 5 Điều 7
+      tu_ngay: '2019-03-28'
+      can_cu: Điều 2 và khoản 1 Điều 3 Thông tư 07/2019/TT-BTC
 xac_minh:
   muc: NGUON_A
-  pham_vi: số hiệu, trích yếu, ngày ban hành 28-01-2019, hiệu lực 28-03-2019 và tệp 296-btc.signed.pdf trên vanban.chinhphu.vn (docid=196349); bị bãi bỏ một phần bởi Thông tư 121/2025/TT-BTC
+  pham_vi: số hiệu, trích yếu, ngày ban hành 28-01-2019, hiệu lực 28-03-2019 và tệp 296-btc.signed.pdf trên vanban.chinhphu.vn (docid=196349); bị bãi bỏ toàn bộ bởi Thông tư 121/2025/TT-BTC từ 01-02-2026
   hieu_luc_da_doi_chieu: true
   ngay: '2026-11-15'
   boi: tho-bo-ba-01@ozvietnam

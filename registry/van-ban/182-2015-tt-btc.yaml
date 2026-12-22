@@ -9,6 +9,11 @@ het_hieu_luc_tu: '2016-09-01'
 tinh_trang: HET_HIEU_LUC
 nhanh:
   - thue/bieu-thue
+quan_he:
+  bai_bo:
+    - so_hieu: 164/2013/TT-BTC
+      tu_ngay: '2016-01-01'
+      can_cu: Điểm a khoản 2 Điều 6 Thông tư 182/2015/TT-BTC
 nguon:
   - url: https://chinhphu.vn/default.aspx?pageid=27160&docid=183099
     truy_cap: '2026-11-25'
