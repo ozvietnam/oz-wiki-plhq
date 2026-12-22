@@ -702,7 +702,7 @@ function catGonTaiRanhGioiCau(text, maxLen) {
   return `${sub.trim()}…`;
 }
 
-function dongGoiBangChungQuyetDinhMcp({
+export function dongGoiBangChungQuyetDinhMcp({
   store,
   normGraph,
   taiNgay,
@@ -914,6 +914,17 @@ function dongGoiBangChungQuyetDinhMcp({
     tomTatParts.push(`Có ${ngan3.length} quy tắc ngoại lệ / cửa khắc phục liên kết trực tiếp`);
   }
 
+  const chuDaoSoHieu = vanBanChuDao?.so_hieu || null;
+  const vbLienQuanSet = new Set((vanBanLienQuan || []).map((v) => v?.so_hieu).filter(Boolean));
+  const rankPhaHe = (item) => {
+    const thayBoi = Array.isArray(item?.bi_thay_the_boi) ? item.bi_thay_the_boi : [];
+    if (chuDaoSoHieu && thayBoi.includes(chuDaoSoHieu)) return 3;
+    if (thayBoi.some((sh) => vbLienQuanSet.has(sh))) return 2;
+    return 1;
+  };
+  const phaHeSorted = [...(Array.isArray(phaHeLichSu) ? phaHeLichSu : [])]
+    .sort((a, b) => rankPhaHe(b) - rankPhaHe(a));
+
   const pack = {
     schema: 'mcp-decision-pack-v2',
     phien_ban_goi: '2.1',
@@ -938,7 +949,7 @@ function dongGoiBangChungQuyetDinhMcp({
     ngan_2_bang_chung_nguyen_van_nguon_a: ngan2,
     ngan_3_ngoai_le_va_cua_khac_phuc: ngan3,
     ngan_4_pha_he_va_canh_bao: {
-      pha_he_thay_the: phaHeLichSu.slice(0, 6),
+      pha_he_thay_the: phaHeSorted.slice(0, 6).map((x) => ({ ...x })),
       mien_bi_chan: mienBiChan.slice(0, 6),
       canh_bao: canhBaoList.slice(0, 4).map((c) => catGonTaiRanhGioiCau(c, 220)),
     },
@@ -953,6 +964,29 @@ function dongGoiBangChungQuyetDinhMcp({
   }
   while (pack.ngan_4_pha_he_va_canh_bao.canh_bao.length > 1 && measure() > 8192) {
     pack.ngan_4_pha_he_va_canh_bao.canh_bao.pop();
+  }
+  if (measure() > 8192 && pack.ngan_4_pha_he_va_canh_bao.pha_he_thay_the.length > 0) {
+    for (const item of pack.ngan_4_pha_he_va_canh_bao.pha_he_thay_the) {
+      if (item.ten) item.ten = catGonTaiRanhGioiCau(item.ten, 120);
+    }
+  }
+  while (pack.ngan_4_pha_he_va_canh_bao.pha_he_thay_the.length > 3 && measure() > 8192) {
+    pack.ngan_4_pha_he_va_canh_bao.pha_he_thay_the.pop();
+  }
+  while (pack.ngan_1_ket_luan_hanh_dong.menh_de_ap_dung.length > 0 && measure() > 8192) {
+    pack.ngan_1_ket_luan_hanh_dong.menh_de_ap_dung.pop();
+  }
+  while (pack.ngan_1_ket_luan_hanh_dong.tac_dong_doanh_nghiep.tru_tui_tien.length > 1 && measure() > 8192) {
+    pack.ngan_1_ket_luan_hanh_dong.tac_dong_doanh_nghiep.tru_tui_tien.pop();
+  }
+  while (pack.ngan_1_ket_luan_hanh_dong.tac_dong_doanh_nghiep.tru_danh_du_sinh_mang.length > 1 && measure() > 8192) {
+    pack.ngan_1_ket_luan_hanh_dong.tac_dong_doanh_nghiep.tru_danh_du_sinh_mang.pop();
+  }
+  while (pack.ngan_4_pha_he_va_canh_bao.canh_bao.length > 0 && measure() > 8192) {
+    pack.ngan_4_pha_he_va_canh_bao.canh_bao.pop();
+  }
+  while (pack.ngan_4_pha_he_va_canh_bao.pha_he_thay_the.length > 1 && measure() > 8192) {
+    pack.ngan_4_pha_he_va_canh_bao.pha_he_thay_the.pop();
   }
   while (pack.ngan_2_bang_chung_nguyen_van_nguon_a.length > 1 && measure() > 8192) {
     const curMin2 = pack.ngan_2_bang_chung_nguyen_van_nguon_a.length;
@@ -976,18 +1010,6 @@ function dongGoiBangChungQuyetDinhMcp({
       }
       capLen -= 180;
     }
-  }
-  while (pack.ngan_1_ket_luan_hanh_dong.menh_de_ap_dung.length > 0 && measure() > 8192) {
-    pack.ngan_1_ket_luan_hanh_dong.menh_de_ap_dung.pop();
-  }
-  while (pack.ngan_1_ket_luan_hanh_dong.tac_dong_doanh_nghiep.tru_tui_tien.length > 1 && measure() > 8192) {
-    pack.ngan_1_ket_luan_hanh_dong.tac_dong_doanh_nghiep.tru_tui_tien.pop();
-  }
-  while (pack.ngan_1_ket_luan_hanh_dong.tac_dong_doanh_nghiep.tru_danh_du_sinh_mang.length > 1 && measure() > 8192) {
-    pack.ngan_1_ket_luan_hanh_dong.tac_dong_doanh_nghiep.tru_danh_du_sinh_mang.pop();
-  }
-  while (pack.ngan_4_pha_he_va_canh_bao.canh_bao.length > 0 && measure() > 8192) {
-    pack.ngan_4_pha_he_va_canh_bao.canh_bao.pop();
   }
   pack.so_byte_utf8 = measure();
   pack.so_byte_utf8 = measure();

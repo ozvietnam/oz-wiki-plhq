@@ -17,7 +17,7 @@ import {
   xacDinhPhamViApDungVanBan,
   PHAM_VI_AP_DUNG,
 } from '../lib/adapters/norm-graph-sqlite-adapter.mjs';
-import { taoKhoTraCuu, hoiPhapLuat } from '../lib/tra-cuu-plhq.mjs';
+import { dongGoiBangChungQuyetDinhMcp, taoKhoTraCuu, hoiPhapLuat } from '../lib/tra-cuu-plhq.mjs';
 import { CHUAN_NGU_MO_V2, kiemTraTrangConceptDirty } from '../lib/ngu-mo-plhq.mjs';
 import { chayKiemTacDongDoanhNghiep } from '../kiem-tac-dong-doanh-nghiep.mjs';
 
@@ -489,6 +489,56 @@ check(
     && Boolean(f12D7 & IMPACT_FLAGS.TT_06_KET_THONG_QUAN_LUU_KHO_KY_QUY)
     && Boolean(f72D71 & IMPACT_FLAGS.TT_06_KET_THONG_QUAN_LUU_KHO_KY_QUY),
   JSON.stringify({ f08D29, f03D23, f24D30, f24D31, f44D26, f18D12, f14D12, f91D12K2, f47D4, f34D15, f12D7, f72D71 }),
+);
+
+// 14. (D16) Hồi quy đóng gói <= 8192 bytes: bảo vệ Ngăn 2 (>= 2 điều khoản nguồn A) và ưu tiên phả hệ chủ đạo dù pha_he_thay_the có 6 văn bản tên dài
+const longName = (idx) => `Quy định chi tiết thi hành một số điều luật chuyên ngành hải quan, thuế, kiểm tra chuyên ngành và xử phạt vi phạm hành chính mở rộng đợt ${idx} `.padEnd(280, 'x');
+const ngPack = taoBoChiMucDoThiQuyPham();
+ngPack.napTuKho({ so, dieuKhoanDist: dk });
+const d169K2 = raw169.find((x) => x.dieu === 10 && x.khoan === 2);
+const d169K3 = raw169.find((x) => x.dieu === 10 && x.khoan === 3);
+const d169K4 = raw169.find((x) => x.dieu === 10 && x.khoan === 4);
+const packStress = dongGoiBangChungQuyetDinhMcp({
+  store,
+  normGraph: ngPack,
+  chuThe: 'DOANH_NGHIEP',
+  doTinCay: 'CAO',
+  wikiKetQua: [{ tieu_de: 'Xử phạt khai sai và khai bổ sung hải quan' }],
+  topDieuKhoan: [
+    { ...d169K2, slug: '169-2026-nd-cp', so_hieu: '169/2026/NĐ-CP', tinh_trang: 'CON_HIEU_LUC' },
+    { ...d169K3, slug: '169-2026-nd-cp', so_hieu: '169/2026/NĐ-CP', tinh_trang: 'CON_HIEU_LUC' },
+    { ...d169K4, slug: '169-2026-nd-cp', so_hieu: '169/2026/NĐ-CP', tinh_trang: 'CON_HIEU_LUC' },
+  ],
+  vanBanLienQuan: [
+    { so_hieu: '169/2026/NĐ-CP', slug: '169-2026-nd-cp', tinh_trang: 'CON_HIEU_LUC', hieu_luc_tu: '2026-07-01' },
+    { so_hieu: '121/2025/TT-BTC', slug: '121-2025-tt-btc', tinh_trang: 'CON_HIEU_LUC' },
+  ],
+  phaHeLichSu: [
+    { so_hieu: '07/2019/TT-BTC', ten: longName(1), tinh_trang: 'HET_HIEU_LUC', bi_thay_the_boi: ['121/2025/TT-BTC'] },
+    { so_hieu: '11/2020/TT-BCT', ten: longName(2), tinh_trang: 'HET_HIEU_LUC', bi_thay_the_boi: ['14/2026/TT-BCT'] },
+    { so_hieu: '128/2020/NĐ-CP', ten: 'Quy định xử phạt vi phạm hành chính trong lĩnh vực hải quan', tinh_trang: 'HET_HIEU_LUC', bi_thay_the_boi: ['169/2026/NĐ-CP'] },
+    { so_hieu: '22/2019/TT-BTC', ten: longName(4), tinh_trang: 'HET_HIEU_LUC', bi_thay_the_boi: ['83/2026/TT-BTC'] },
+    { so_hieu: '31/2020/TT-BCT', ten: longName(5), tinh_trang: 'HET_HIEU_LUC', bi_thay_the_boi: ['23/2024/TT-BCT'] },
+    { so_hieu: '49/2010/TT-BTC', ten: longName(6), tinh_trang: 'HET_HIEU_LUC', bi_thay_the_boi: ['85/2026/TT-BTC', '121/2025/TT-BTC'] },
+  ],
+  mienBiChan: ['123/2020/NĐ-CP', '125/2020/NĐ-CP'],
+  canhBaoList: ['Lưu ý 1: văn bản lịch sử', 'Lưu ý 2: cần đối chiếu thêm'],
+});
+ngPack.close();
+const stressText = (packStress.ngan_2_bang_chung_nguyen_van_nguon_a || []).map((x) => x.noi_dung).join('\n');
+check(
+  '(D16) Gói MCP <= 8192 bytes ưu tiên phả hệ chủ đạo (128/2020 lên đầu) và giữ đủ >= 2 điều khoản Ngăn 2 (10% & 20%) dù pha_he_thay_the tên dài',
+  packStress.so_byte_utf8 <= 8192
+    && Buffer.byteLength(JSON.stringify(packStress), 'utf8') === packStress.so_byte_utf8
+    && (packStress.ngan_2_bang_chung_nguyen_van_nguon_a || []).length >= 2
+    && /10%/u.test(stressText)
+    && /20%/u.test(stressText)
+    && packStress.ngan_4_pha_he_va_canh_bao?.pha_he_thay_the?.[0]?.so_hieu === '128/2020/NĐ-CP',
+  JSON.stringify({
+    bytes: packStress.so_byte_utf8,
+    n2Len: packStress.ngan_2_bang_chung_nguyen_van_nguon_a?.length,
+    phaHe: packStress.ngan_4_pha_he_va_canh_bao?.pha_he_thay_the?.map((x) => [x.so_hieu, (x.ten || '').length]),
+  }),
 );
 
 console.log(`\nHoàn tất test-norm-graph-mcp-pack-v2: PASS=${pass}, FAIL=${fail}`);
