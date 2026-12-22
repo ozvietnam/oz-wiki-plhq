@@ -1,0 +1,23 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 22/2017/TT-BTC
+loai: THONG_TU
+ten: Quy định mua lại trái phiếu Chính phủ tại thị trường trong nước
+co_quan: BTC
+ngay_ban_hanh: '2017-03-15'
+hieu_luc_tu: '2017-05-01'
+het_hieu_luc_tu: '2019-01-01'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - bo-may
+nguon:
+  - url: https://chinhphu.vn/default.aspx?pageid=27160&docid=189617
+    truy_cap: '2026-12-21'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/05/22-btc.signed.pdf
+    truy_cap: '2026-12-21'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu cổng Chính phủ (chinhphu.vn docid=189617) và tệp PDF ký số 22-btc.signed.pdf: ban hành 15-03-2017, hiệu lực 01-05-2017; đã hết hiệu lực toàn bộ từ 01-01-2019 do bị thay thế bởi Thông tư 110/2018/TT-BTC (vanban.chinhphu.vn docid=195959, chưa có trong sổ nên không khai quan_he).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-21'
+  boi: hitachi-agy@ozvietnam
+ghi_chu: 'Bổ sung sổ theo yêu cầu #1243 (lô 1). Đã hết hiệu lực toàn bộ từ 01-01-2019 (thay bởi TT 110/2018/TT-BTC).'

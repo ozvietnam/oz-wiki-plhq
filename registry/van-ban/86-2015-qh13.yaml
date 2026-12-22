@@ -1,0 +1,23 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 86/2015/QH13
+loai: LUAT
+ten: Luật An toàn thông tin mạng
+co_quan: QH
+ngay_ban_hanh: '2015-11-19'
+hieu_luc_tu: '2016-07-01'
+het_hieu_luc_tu: '2026-07-01'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bqp
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=183196
+    truy_cap: '2026-12-21'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/01/86.signed.pdf
+    truy_cap: '2026-12-21'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu vanban.chinhphu.vn (docid=183196), PDF ký số 86.signed.pdf và Điều 44 khoản 2 Luật An ninh mạng 116/2025/QH15 trong sổ: thông qua 19-11-2015, hiệu lực từ 01-07-2016; hết hiệu lực toàn bộ kể từ 01-07-2026 theo Luật An ninh mạng 116/2025/QH15.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-21'
+  boi: hitachi-agy@ozvietnam
+ghi_chu: 'Bổ sung sổ theo yêu cầu #1243 (lô 1 — wiki/sources/211-2025-nd-cp.md viện dẫn). Hết hiệu lực từ 01-07-2026 theo Luật 116/2025/QH15.'
