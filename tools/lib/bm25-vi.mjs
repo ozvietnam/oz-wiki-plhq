@@ -146,9 +146,11 @@ export function taoChiMucBm25(docs, opts = {}) {
   const b = opts.b ?? 0.75;
   const N = docs.length;
   const docLens = new Float64Array(N);
-  const df = new Map();
-  const postings = new Map();
+  const termIds = new Map();
+  const dfCounts = [];
+  const rawPostings = [];
   let totalLen = 0;
+  let totalEntries = 0;
 
   for (let i = 0; i < N; i += 1) {
     const d = docs[i] || {};
@@ -182,24 +184,46 @@ export function taoChiMucBm25(docs, opts = {}) {
     totalLen += len;
 
     for (const [term, tf] of tfMap) {
-      df.set(term, (df.get(term) || 0) + 1);
-      let list = postings.get(term);
-      if (!list) {
-        list = [];
-        postings.set(term, list);
+      let tid = termIds.get(term);
+      if (tid === undefined) {
+        tid = dfCounts.length;
+        termIds.set(term, tid);
+        dfCounts.push(0);
+        rawPostings.push([]);
       }
-      list.push([i, tf]);
+      dfCounts[tid] += 1;
+      // Nén tạm [i, tf, ...] phẳng để tránh tạo hàng triệu mảng 2 phần tử `[i, tf]` trên heap
+      rawPostings[tid].push(i, tf);
+      totalEntries += 1;
     }
   }
 
   const avgdl = N > 0 ? totalLen / N : 1;
+  const numTerms = dfCounts.length;
+  const postOffsets = new Int32Array(numTerms + 1);
+  const postDocIdx = new Int32Array(totalEntries);
+  const postTf = new Float64Array(totalEntries);
+  const df = new Map();
   const idf = new Map();
-  for (const [term, count] of df) {
-    idf.set(term, Math.log(1 + (N - count + 0.5) / (count + 0.5)));
-  }
   const maxIdf = N > 0 ? Math.log(1 + (N + 0.5) / 0.5) : 1;
 
-  return { N, avgdl, docLens, df, idf, maxIdf, postings, k1, b };
+  let cursor = 0;
+  for (const [term, tid] of termIds) {
+    const count = dfCounts[tid];
+    df.set(term, count);
+    idf.set(term, Math.log(1 + (N - count + 0.5) / (count + 0.5)));
+    postOffsets[tid] = cursor;
+    const flat = rawPostings[tid];
+    for (let k = 0; k < flat.length; k += 2) {
+      postDocIdx[cursor] = flat[k];
+      postTf[cursor] = flat[k + 1];
+      cursor += 1;
+    }
+    rawPostings[tid] = null;
+  }
+  postOffsets[numTerms] = cursor;
+
+  return { N, avgdl, docLens, df, idf, maxIdf, termIds, postOffsets, postDocIdx, postTf, k1, b };
 }
 
 /**
@@ -253,42 +277,57 @@ export function chuanBiTruyVanBm25(index, queryText, extraPhrases = []) {
  * @param {ReturnType<typeof taoChiMucBm25>} index
  * @param {ReturnType<typeof chuanBiTruyVanBm25>} qSpec
  */
+function tichLuyDiemBm25(scores, docIdx, tf, qt, wIdf, k1, b, avgdl, docLens) {
+  const normLen = 1 - b + (b * docLens[docIdx]) / avgdl;
+  const tfPart = (tf * (k1 + 1)) / (tf + k1 * normLen);
+  const contrib = wIdf * tfPart;
+
+  let st = scores.get(docIdx);
+  if (!st) {
+    st = {
+      score: 0,
+      matchedUniIdf: 0,
+      matchedBiIdf: 0,
+      matchedUnigrams: new Set(),
+      matchedTerms: new Set(),
+    };
+    scores.set(docIdx, st);
+  }
+  st.score += contrib;
+  st.matchedTerms.add(qt.term);
+  if (qt.kind === 'unigram' && !st.matchedUnigrams.has(qt.term)) {
+    st.matchedUnigrams.add(qt.term);
+    st.matchedUniIdf += qt.idf;
+  } else if (qt.kind === 'bigram') {
+    st.matchedBiIdf += qt.idf;
+  }
+}
+
 export function truyVanBm25(index, qSpec) {
   const scores = new Map();
   if (!index || index.N === 0 || !qSpec?.terms?.length) return scores;
 
-  const { k1, b, avgdl, docLens, postings } = index;
+  const { k1, b, avgdl, docLens, termIds, postOffsets, postDocIdx, postTf, postings } = index;
+  const useCsr = Boolean(termIds && postOffsets && postDocIdx && postTf);
 
   for (const qt of qSpec.terms) {
-    const list = postings.get(qt.term);
-    if (!list || !list.length) continue;
     const wIdf = qt.idf * qt.weight;
+    if (useCsr) {
+      const tid = termIds.get(qt.term);
+      if (tid === undefined) continue;
+      const start = postOffsets[tid];
+      const end = postOffsets[tid + 1];
+      for (let p = start; p < end; p += 1) {
+        tichLuyDiemBm25(scores, postDocIdx[p], postTf[p], qt, wIdf, k1, b, avgdl, docLens);
+      }
+      continue;
+    }
 
+    const list = postings?.get(qt.term);
+    if (!list || !list.length) continue;
     for (let j = 0; j < list.length; j += 1) {
       const [docIdx, tf] = list[j];
-      const normLen = 1 - b + (b * docLens[docIdx]) / avgdl;
-      const tfPart = (tf * (k1 + 1)) / (tf + k1 * normLen);
-      const contrib = wIdf * tfPart;
-
-      let st = scores.get(docIdx);
-      if (!st) {
-        st = {
-          score: 0,
-          matchedUniIdf: 0,
-          matchedBiIdf: 0,
-          matchedUnigrams: new Set(),
-          matchedTerms: new Set(),
-        };
-        scores.set(docIdx, st);
-      }
-      st.score += contrib;
-      st.matchedTerms.add(qt.term);
-      if (qt.kind === 'unigram' && !st.matchedUnigrams.has(qt.term)) {
-        st.matchedUnigrams.add(qt.term);
-        st.matchedUniIdf += qt.idf;
-      } else if (qt.kind === 'bigram') {
-        st.matchedBiIdf += qt.idf;
-      }
+      tichLuyDiemBm25(scores, docIdx, tf, qt, wIdf, k1, b, avgdl, docLens);
     }
   }
 
