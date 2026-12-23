@@ -1,0 +1,44 @@
+{
+  "so_hieu": "5684/TB-CHQ/2025",
+  "nhom_hs": null,
+  "ten_hang": "Antminer S2].",
+  "dac_tinh": "Bảng mạch (PCB - Printed Cireuit Board); Chip ASIC (Application-Specific Integrated Circuit): được thiết kế chuyên biệt đề thực hiện các tính toán cần thiết cho việc khai thác Bitcoin; Hệ 2 thông tản nhiệt, gồm: quạt (đề làm mát các chip ASIC và các thành phần khác, giúp máy hoạt động ôn định mà không bị quá nhiệt) và các tấm tản nhiệt (Heatsinks) gắn trực tiếp lên chip đề phân tán nhiệt lượng sinh ra trong quá trình khai thác; Bộ nguôn (PSU - Power Supply Unit) cung cấp nguôn điện ôn định cho máy;Vỏ máy; Bộ điều khiển (Controller): gồm Bộ vi xử lý điều khiển (quản lý hoạt động của các chip ASIC, theo dõi hiệu suất, nhiệt độ, và kết nồi với mạng lưới Bitcoin để gửi và nhận dữ liệu khai thác) và Công kết nói (Bao gồm công Ethernet đề kết nối với mạng [nternet và các công khác để quản lý và điều khiên thiết bị); Phần mềm điều khiển Firmware: Phần mềm nhúng trong máy từ khi sản xuất, đ Mục đích chính: Antminer S21 là một thiết bị phần cứng chuyên dụng, được thiết kế đặc biệt để khai thác Bitcoin, sử dụng chip ASIC (Application-Specific Integrated Circuit) tối ưu hóa cho giải thuật SHA- 256, giải thuật cơ bản được sử dụng trong quá trình khai thác Bitcoin. Với tỷ lệ băm (hashrate) cao, Antminer S21 có khả năng thực hiện hàng tỷ phép tính băm mỗi giây, giúp tăng khả năng tìm ra các khối mới trong blockchain và nhận được phân thưởng khối (block reward) bằng Bitcoin. Ngoài ra, khi tham gia vào quá trình khai thác, Antminer S21 đóng góp vào việc bảo mật mạng lưới Bitcoin bằng cách xác nhận các giao dịch và ngăn chặn các cuộc tấn công tiềm ân, chăng hạn như tấn công 51%. Đảm b",
+  "ma_ket_luan_8_so": null,
+  "ly_do": null,
+  "don_vi_de_nghi": null,
+  "trang_thai": "khong_trich_duoc",
+  "ly_do_khong_trich": "không tìm thấy mã kết luận 8 số; không tìm thấy chuỗi kết luận \"thuộc nhóm … mã số …\"",
+  "canh_bao_ocr": true,
+  "nguon": {
+    "tep": "raw/download/files.customs.gov.vn/5684-tb-chq-2025.pdf",
+    "sha256": "92ccfee520a908465fdc9c19d4a7c7121699091a39846a95b4ac7f94da665e82",
+    "bytes": 1093557,
+    "trang": 5,
+    "cach_lay_chu": "ocr",
+    "ocr": {
+      "dpi": 300,
+      "psm": 4,
+      "lang": "vie"
+    },
+    "so_hieu_trong_pdf": null,
+    "so_hieu_khop": null,
+    "nam_trong_pdf": null,
+    "canh_bao_nam": false,
+    "loi_he_thong": null
+  },
+  "trich_xuat_luc": "2026-12-23T16:27:36.272Z",
+  "doi_chieu_so": {
+    "tep_so": "registry/van-ban/5684-tb-chq-2025.yaml",
+    "so_hieu_so": "5684/TB-CHQ/2025",
+    "ngay_ban_hanh_so": "2025-05-21",
+    "ma_trong_so": [
+      "84718090"
+    ],
+    "ma_khop_so": false,
+    "sha256_khop_so": true,
+    "so_hieu_thay_o_dau": false,
+    "ngay_ky_so": null,
+    "ma_8_so_sau_chu_ma_so": [],
+    "ty_le_tu_mo_ta_so": 0.964
+  }
+}

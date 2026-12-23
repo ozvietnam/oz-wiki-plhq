@@ -1,0 +1,46 @@
+{
+  "so_hieu": "21132/TB-CHQ/2026",
+  "nhom_hs": null,
+  "ten_hang": "Bộ nguồn chuyên mạch dùng cho máy tính (Power Supply ' UniD",
+  "dac_tinh": "Bản mạch PCB vật liệu FR-4 cấu tạo 4 lớp, các linh kiện chính găn trên bản mạch bao gồm: Công nguồn (AC inlet): Kết nôi với điện áp XOâY chiều (AC) đầu vào cho sản phẩm hoạt động. Đầu nói Busbar (output): Cung cấp nguồn một chiều (DC) cho bo mạch chính của máy tính hoạt động, thông qua phương pháp bắt vít cô định và kết nối với mạch chính của máy tính. Công kết nói (Signal COn€ctor): Kết nói với bo mạch chính của máy tính đề theo dõi nhiệt độ của bộ nguôn. Đi- ốt cầu: Chuyên đôi điện áp xoay chiều thành một chiều. Cuộn lọc: Lọc nhiễu đầu vào cho sản phẩm. Cuộn cảm: Nâng áp, ồn định dòng điện hoạt động sau khi chỉnh lưu cho sản phẩm. IC Nguồn: Tạo dao động và điều khiên điện áp. IC tham chiếu: Tạo ra một điện áp tham chiều giữ mạch nguồn hoạt động ôn định, không bị sụt áp hay dâng áp đột ngột. IC điêu khiển: Điều khiên MOSFET (Transistor hiệu ứng trường) chỉnh lưu điện áp đầu ra sau khi Bộ nguồn chuyên mạch dùng cho máy tính. Thực hiện chuyên đôi từ điện áp xoay chiêu (AC) sang một chiêu (DC). 3.",
+  "ma_ket_luan_8_so": "85044019",
+  "ly_do": "thuộc nhóm 8504 “Máy biến điện (máy biến áp và máy biến dòng), máy biến đổi điện tĩnh (ví dụ, bộ chỉnh lưu) và cuộn cảm. `, phân nhóm 8Š504.40 “- Aáy biến đổi tĩnh điện ”, phân nhóm \"- - Dùng cho các máy xử lý dữ liệu tự động và các khối chức năng của chúng, và thiết bị viễn thông ”, mã số 8504.40.19 “- - - Loại khác ” tại Danh mục hàng hóa xuất khâu, nhập khâu Việt Nam",
+  "don_vi_de_nghi": null,
+  "trang_thai": "ok",
+  "ly_do_khong_trich": null,
+  "canh_bao_ocr": true,
+  "nguon": {
+    "tep": "raw/download/files.customs.gov.vn/21132-tb-chq-2026.pdf",
+    "sha256": "707bd2c6d59a0b7ee88d3990dbc116370ceb9020e99cce2fc01299ec6d0a44cf",
+    "bytes": 2527514,
+    "trang": 4,
+    "cach_lay_chu": "ocr",
+    "ocr": {
+      "dpi": 300,
+      "psm": 4,
+      "lang": "vie"
+    },
+    "so_hieu_trong_pdf": "21132",
+    "so_hieu_khop": true,
+    "nam_trong_pdf": null,
+    "canh_bao_nam": false,
+    "loi_he_thong": null
+  },
+  "trich_xuat_luc": "2026-12-23T16:27:32.431Z",
+  "doi_chieu_so": {
+    "tep_so": "registry/van-ban/21132-tb-chq-2026.yaml",
+    "so_hieu_so": "21132/TB-CHQ/2026",
+    "ngay_ban_hanh_so": "2026-08-28",
+    "ma_trong_so": [
+      "85044019"
+    ],
+    "ma_khop_so": true,
+    "sha256_khop_so": true,
+    "so_hieu_thay_o_dau": true,
+    "ngay_ky_so": "2026-08-28",
+    "ma_8_so_sau_chu_ma_so": [
+      "85044019"
+    ],
+    "ty_le_tu_mo_ta_so": 0.944
+  }
+}

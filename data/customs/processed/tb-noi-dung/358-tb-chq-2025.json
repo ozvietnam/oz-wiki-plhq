@@ -1,0 +1,46 @@
+{
+  "so_hieu": "358/TB-CHQ/2025",
+  "nhom_hs": null,
+  "ten_hang": "Thẻ cảm biến nhiệt độ và độ â âm",
+  "dac_tinh": "Vỏ nhựa, Nắp pin, Pin CR2450 (2ea), bản mạch PCB, các linh kiện điện tử lắp ráp trên bản mạch nằm trong vỏ nhựa, bao gôm (Chip, đèn LED, IC cảm biến, IC NFC, IC bộ nhớ, bộ dao động thạch anh Crystal, IC RF Microcontrollers - MCU). Trong đó: Đèn LED: Dùng đề báo trạng thái kết nối với công Gateway (Kết nói: Xanh, Chưa kết nối: Đỏ). IC cảm biến: Cảm biến nhiệt độ, độ ẩm. IC NFC: Kiểm tra trạng thái của bộ vi điều khiên thông qua giao tiếp NEC bên ngoài. IC bộ nhớ: Lưu chương trình vận hành MCU và thông tin nhiệt độ, độ âm đọc được Crystal: Tạo tần số tham chiếu để vận hành IC RF Microcontrollers - MCU). IC RF Microcontrollers - MCU: Điều khiển mạch được kết nối và xử lý dữ liệu thu được, truyền dữ liệu đã xử lý với cổng kết nối gateway bên ngoài thông qua băng tần 2.4GHz. - Thẻ cảm biến nhiệt độ và độ ẩm nhận thông tin ở môi trường thông qua IC cảm biến sau đó gửi thông tin đên công kết nôi thông qua tân sô 2.4GHz. Công được kết nói với máy chủ và hiển thị thông tin nhiệt độ và độ âm qua chương trình người dùng. 3.",
+  "ma_ket_luan_8_so": "90258000",
+  "ly_do": "thuộc nhóm 90.25 “7ÿ rrọng kê và các dụng cụ đo dạng nồi tương tự, nhiệt kế hoả kế, khí áp kế, ẩm kế, có hoặc không ghi, và tô hợp của chúng”, mã số 9025.80.00 “- Dựng cụ khác ” tại Danh mục hàng hóa xuất khẩu, nhập khâu Việt Nam",
+  "don_vi_de_nghi": "Trưởng Ban Nghiệp vụ thuế hải quan",
+  "trang_thai": "ok",
+  "ly_do_khong_trich": null,
+  "canh_bao_ocr": true,
+  "nguon": {
+    "tep": "raw/download/files.customs.gov.vn/358-tb-chq-2025.pdf",
+    "sha256": "4966bfed3711399be3546812089a04bc5ed043d5782d8e233c3b588bb0752d4c",
+    "bytes": 3127057,
+    "trang": 4,
+    "cach_lay_chu": "ocr",
+    "ocr": {
+      "dpi": 300,
+      "psm": 4,
+      "lang": "vie"
+    },
+    "so_hieu_trong_pdf": "358",
+    "so_hieu_khop": true,
+    "nam_trong_pdf": null,
+    "canh_bao_nam": false,
+    "loi_he_thong": null
+  },
+  "trich_xuat_luc": "2026-12-23T16:27:35.435Z",
+  "doi_chieu_so": {
+    "tep_so": "registry/van-ban/358-tb-chq-2025.yaml",
+    "so_hieu_so": "358/TB-CHQ/2025",
+    "ngay_ban_hanh_so": "2025-03-21",
+    "ma_trong_so": [
+      "90258000"
+    ],
+    "ma_khop_so": true,
+    "sha256_khop_so": true,
+    "so_hieu_thay_o_dau": true,
+    "ngay_ky_so": "2025-03-21",
+    "ma_8_so_sau_chu_ma_so": [
+      "90258000"
+    ],
+    "ty_le_tu_mo_ta_so": 1
+  }
+}

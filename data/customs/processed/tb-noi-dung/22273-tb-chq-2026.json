@@ -1,0 +1,46 @@
+{
+  "so_hieu": "22273/TB-CHQ/2026",
+  "nhom_hs": null,
+  "ten_hang": "Module truyền nhận tín hiệu vô tuyên không dây (LoRa Module)",
+  "dac_tinh": "Bản mạch PCB vật liệu FR-4, cấu tạo 4 lớp, các linh kiện chính gắn trên bản mạch bao gồm: + IC điều khiên (STM32L082KBU6): Vi điều khiển MCU- Microcontroller Unit. + IC Tuner (SX1276): IC thu phát tín hiệu tần số vô tuyến không dây RF (Radio Frequency), thực hiện chức năng phát và thu dữ liệu không dây theo công nghệ LoRa tại băng tần hoạt động 920 MHz. + IC RF 5/W (RF Switch): dùng để chuyển mạch hoặc định hướng tín hiệu tần số vô tuyến (RF) giữa các đường dẫn khác nhau với mức suy hao thấp: Chuyên đổi đường truyền tín hiệu giữa anten và mạch thu (Receiver) hoặc mạch phát (Transmitter); Cho phép dùng chung một antenna cho cả phát và thu. + Thạch anh (Xtal): Tạo tần số tham chiếu đảm bảo độ chính xác giúp thiết bị phát đúng kênh tần số ,quy định và thiết bị thu lọc đúng dải nền mong muốn, tránh hiện tượng lệch tần số gây mất kết nói. + Cuộn cảm: Chống nhiễu nguôn. + Cover Sh Module truyền nhận tín hiệu vô tuyến không dây, được dùng đề kết nói các thiết bị với nhau trong một hệ thống, thực hiện truyền và nhận thông tin giám sát điều khiển trạng thái hoạt động của thiết bị cần quản lý (Ví dụ: đèn đường và đèn an ninh có thể được bật và tắt bằng công nghệ LPWA (mạng không dây dải rộng, công suất thấp)). 3.",
+  "ma_ket_luan_8_so": "85176259",
+  "ly_do": "thuộc nhóm 85.17 “Bộ điện thoại, kế cả điện thoại thông mình và điện thoại khác cho mạng di động tế bào hoặc mạng không dây khác; thiết bị khác để truyền hoặc nhận tiêng, hình ảnh hoặc dữ liệu khác, kể cả các thiết bị viễn thông nói mạng hữu tuyến hoặc không dây (như loại sử dụng trong mạng nội bộ hoặc mạng diện rộng), trừ loại thiết bị truyên hoặc thu của nhóm 84.43, 85.25, 85.27 hoặc 85.28”, phân nhóm “ - Thiết bị khác đề phát hoặc nhận tiếng, hình ảnh hoặc đữ liệu khác, kê cả thiết bị thông tin hữu tuyến hoặc không dây (như loại sử dụng trong mạng nội bộ hoặc mạng điện rộng) , phân nhóm 8517.62 “- - Máy thu, đôi và truyên hoặc tái tạo âm thanh, hình ảnh hoặc số dữ liệu khác, kê cả thiết bị chuyển mạch và thiết bị định tuyến Ì „ phân nhóm “ - Thiết bị truyền dẫn khác kết hợp với thiết bị thu ”, mã số 8517.62.59 “- - - - Loại khác ” tại Danh mục hàng hóa xuất khâu, nhập khẩu Việt Nam",
+  "don_vi_de_nghi": null,
+  "trang_thai": "ok",
+  "ly_do_khong_trich": null,
+  "canh_bao_ocr": true,
+  "nguon": {
+    "tep": "raw/download/files.customs.gov.vn/22273-tb-chq-2026.pdf",
+    "sha256": "f7367c94b83bb6afc68d8513dedee34809dea6a604a9e1d4f9735b6ec17e56e9",
+    "bytes": 2761376,
+    "trang": 4,
+    "cach_lay_chu": "ocr",
+    "ocr": {
+      "dpi": 300,
+      "psm": 4,
+      "lang": "vie"
+    },
+    "so_hieu_trong_pdf": null,
+    "so_hieu_khop": null,
+    "nam_trong_pdf": 2014,
+    "canh_bao_nam": true,
+    "loi_he_thong": null
+  },
+  "trich_xuat_luc": "2026-12-23T16:27:32.933Z",
+  "doi_chieu_so": {
+    "tep_so": "registry/van-ban/22273-tb-chq-2026.yaml",
+    "so_hieu_so": "22273/TB-CHQ/2026",
+    "ngay_ban_hanh_so": "2026-09-28",
+    "ma_trong_so": [
+      "85176259"
+    ],
+    "ma_khop_so": true,
+    "sha256_khop_so": true,
+    "so_hieu_thay_o_dau": false,
+    "ngay_ky_so": "2026-09-28",
+    "ma_8_so_sau_chu_ma_so": [
+      "85176259"
+    ],
+    "ty_le_tu_mo_ta_so": 0.976
+  }
+}

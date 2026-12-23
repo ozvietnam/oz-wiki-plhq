@@ -1,0 +1,46 @@
+{
+  "so_hieu": "17694/TB-CHQ/2026",
+  "nhom_hs": null,
+  "ten_hang": "Máy chủ (server) Dell PowerEdge R770.",
+  "dac_tinh": "Máy chủ (server) Dell PowerEdge R770 dạng khung 2U được trang bị: + Bộ xử lý Intel Xeon 6507P, với mỗi CPU có 8 lõi và 16 luồng xử lý, tốc độ xung nhịp cơ bản là 3.5 Ghz và băng thông két nối nội bộ là 24GT/s; 2 tự + Bộ nhớ Ram: trên máy đã lắp 2 thanh Ram, mỗi thanh Ram có dung lượng 32 GB DDRS DIMM, tông 64GB (trên máy chủ có tới 32 khe cắm RAM DDRS DIMM, cho phép lắp nhiều thanh Ram, tổng dung lượng RAM tối đa hỗ trợ lên tới 2ZTB , tốc độ Ram lên tới 6400MT5); + Bộ điêu khiên lưu trữ: Boot Optimized Storage Subsystem (BOSS-NI DC- MHS), hỗ trợ 2 ö M.2 NVMe SSD và Internal Controller Front PERC H965¡; +Ô cứng SSD: 3 x960GB, chuẩn SATA, tốc độ 6 Gbps 2.Š inch; + Nguồn điện thay nóng: sử dụng 2 nguồn điện 1500W hoạt động dự phòng, cấp điện ôn định, có khả năng hot plug:; + Quạt làm mát hiệu năng cao; + Mạng và kết nói: Broadcom 5719 (4 công tốc độ IGbE Base-T), ỌCP 3.0 cho phép m Thiết bị Dell PowerEdge R770 là máy chủ giúp xử lý tập trung cho các ứng dụng quan trọng, dữ liệu lớn và dịch vụ quy mô lớn được thiết kế dành cho môi trường ##DN##. Xử lý công việc nặng và đa nhiệm, máy chủ được thiết kế đề chạy các tác vụ tính toán phức tạp như ảo hóa, tính toán hiệu năng cao, truy vấn dữ liệu và phân tích dữ liệu, cơ sở dữ liệu quy mô lớn. Máy chủ Dell PowerEdge R770 với bộ xử lý nhiều lõi xử lý, phù hợp với tác vụ đa luồng và máy chủ ảo. Dung lượng RAM lớn đáp ứng các công việc cần bộ nhớ cao, với nhiều tùy chọn lưu trữ NVMe, SAS để lưu trữ dữ liệu nhanh và bền, lưu trữ nhiều chương trình và dữ liệu cần thiết, hỗ trợ đa nhiệm cho phép cài đặt",
+  "ma_ket_luan_8_so": "84715090",
+  "ly_do": "thuộc nhóm 84.71 “Máy xử lý đữ liệu tự động và các khôi chức năng của chúng; đâu đọc từ tính hoặc đâu đọc quang học, máy truyền dữ liệu lên các phương tiện truyền dữ liệu dưới dạng mã hóa và máy xử lý những đữ liệu này, chưa được chỉ tiết hoặc ghỉ ở nơi khác. ”, phân nhóm 8471.50 “- Bộ xử lý trừ loại của phản nhóm 8471.41 hoặc 8471.49, có hoặc không chứa trong cùng vỏ của một hoặc hai thiết bị sau: bộ lưu trữ, bộ nhập, bộ xuát: ”, mã số 8471.50.90 - - Loại khác ” tại Danh mục hàng hóa xuất khâu, nhập khẩu Việt Nam",
+  "don_vi_de_nghi": null,
+  "trang_thai": "ok",
+  "ly_do_khong_trich": null,
+  "canh_bao_ocr": true,
+  "nguon": {
+    "tep": "raw/download/files.customs.gov.vn/17694-tb-chq-2026.pdf",
+    "sha256": "c49e81b252251eca60fa422dd9dab69860d72f3b99551752fc8334d8bf77f841",
+    "bytes": 3003328,
+    "trang": 4,
+    "cach_lay_chu": "ocr",
+    "ocr": {
+      "dpi": 300,
+      "psm": 4,
+      "lang": "vie"
+    },
+    "so_hieu_trong_pdf": null,
+    "so_hieu_khop": null,
+    "nam_trong_pdf": null,
+    "canh_bao_nam": false,
+    "loi_he_thong": null
+  },
+  "trich_xuat_luc": "2026-12-23T16:27:31.468Z",
+  "doi_chieu_so": {
+    "tep_so": "registry/van-ban/17694-tb-chq-2026.yaml",
+    "so_hieu_so": "17694/TB-CHQ/2026",
+    "ngay_ban_hanh_so": "2026-06-19",
+    "ma_trong_so": [
+      "84715090"
+    ],
+    "ma_khop_so": true,
+    "sha256_khop_so": true,
+    "so_hieu_thay_o_dau": false,
+    "ngay_ky_so": "2026-06-19",
+    "ma_8_so_sau_chu_ma_so": [
+      "84715090"
+    ],
+    "ty_le_tu_mo_ta_so": 0.944
+  }
+}
