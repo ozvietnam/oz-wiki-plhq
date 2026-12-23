@@ -3,7 +3,7 @@ id: 63-2026-tt-bnnmt
 title: "Thông tư 63/2026/TT-BNNMT — Quy định chi tiết Luật Lâm nghiệp (hiệu lực 15/01/2027)"
 type: source
 created: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-23
 authors:
   - BNNMT
 year: 2026
@@ -54,3 +54,5 @@ urls:
 - [[sources/125-2026-vbhn-tt-bnnmt]] (Văn bản hợp nhất Quy chuẩn kỹ thuật quốc gia về keo dán gỗ cập nhật theo Điều 21 khoản 3)
 - [[sources/146-2025-qh15]] (Luật sửa đổi 15 luật nông nghiệp và môi trường là căn cứ ban hành)
 - [[sources/16-2023-qh15]] (Luật sửa đổi, bổ sung một số điều của Luật Lâm nghiệp)
+- [[sources/45-2020-nd-cp]] (Nghị định thực hiện TTHC trên môi trường điện tử — Điều 4.1.b dẫn chiếu Điều 9 về nộp hồ sơ trực tuyến qua Cổng DVCQG)
+- [[sources/118-2025-nd-cp]] (Nghị định cơ chế một cửa, một cửa liên thông cấp bộ/Cổng DVCQG được viện dẫn tại Điều 4.1.b)
