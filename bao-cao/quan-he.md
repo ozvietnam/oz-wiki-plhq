@@ -807,13 +807,12 @@ flowchart LR
   n_109_2026_VBHN_TT_BNNMT -->|hợp nhất| n_14_2024_TT_BNNPTNT
   n_11_2017_TT_BCT -->|bãi bỏ từ 2017-09-11| n_05_2014_TT_BCT
   n_11_2017_TT_BCT -->|bãi bỏ Điều 2 từ 2017-09-11| n_27_2016_TT_BCT
-  n_11_2024_TT_BTTTT -->|sửa đổi Khoản 2 Điều 4; khoản 2 Điều 5; điểm a khoản 1, khoản 2 và khoản 3 Điều 6; khoản 3 Điều 8; thay thế Mẫu số 01 và Mẫu số 02 bằng Phụ lục 01 và Phụ lục 02 từ 2024-11-07| n_05_2016_TT_BTTTT
-  n_11_2024_TT_BTTTT -->|sửa đổi Khoản 2, điểm a và điểm b khoản 3 Mục I và Mục II Phụ lục I; khoản 2, khoản 3, điểm a khoản 4 Mục I Phụ lục II; thay thế Phụ lục II của Phụ lục I bằng Phụ lục 03 kèm theo TT 11/2024/TT-BTTTT từ 2024-11-07| n_22_2018_TT_BTTTT
-  n_11_2024_TT_BTTTT -->|sửa đổi Một số sản phẩm thuộc nhóm 2.1.1 (số thứ tự 01 đến 09) và nhóm 2.1.2 (số thứ tự 06 đến 11, 14, 15) tại Phụ lục số 02 (đã được sửa đổi, bổ sung bởi TT 20/2021/TT-BTTTT) từ 2024-11-07| n_09_2013_TT_BTTTT
-  n_11_2024_TT_BTTTT -->|bãi bỏ Số thứ tự 10 tại Mục II Phụ lục II từ 2024-11-07| n_22_2018_TT_BTTTT
+  n_11_2024_TT_BTTTT -->|sửa đổi Điểm d khoản 1 Điều 6 ("Năm xuất bản lần đầu;"); khoản 2 Điều 11 (cách thức thu hồi và văn bản nộp lại mã số ISBN kèm bảng thông tin) từ 2024-11-07| n_05_2016_TT_BTTTT
+  n_11_2024_TT_BTTTT -->|sửa đổi Sửa đổi tên và đoạn đầu Điều 1; bổ sung khoản 1a vào trước khoản 2 Điều 1 (Danh mục hàng hóa nhập khẩu theo mã số HS trong lĩnh vực in gồm 23 mã HS 8 số thuộc các nhóm 84.40, 84.41, 84.42, 84.43 và quy định thủ tục khai báo nhập khẩu theo khoản 6 Điều 1 NĐ 72/2022/NĐ-CP); sửa đổi, bổ sung khoản 2 Điều 1; thay thế cụm từ dẫn chiếu TT 65/2017/TT-BTC thành TT 31/2022/TT-BTC (Mục I.1) và TT 23/2014/TT-BTTTT thành TT 01/2020/TT-BTTTT được sửa đổi, bổ sung bởi TT 23/2023/TT-BTTTT (Mục I.2, I.3) tại Phụ lục số 02 từ 2024-11-07| n_22_2018_TT_BTTTT
+  n_11_2024_TT_BTTTT -->|sửa đổi Tên một số sản phẩm thuộc nhóm sản phẩm 2.1.2 (số thứ tự 06: Máy in laser; số thứ tự 08: Máy in phun; số thứ tự 09: Máy photocopy đơn và đa chức năng) tại Phụ lục số 02 Danh mục sản phẩm phần cứng, điện tử (đã được sửa đổi, bổ sung bởi TT 20/2021/TT-BTTTT) từ 2024-11-07| n_09_2013_TT_BTTTT
   n_11_2024_TT_BTTTT -->|bãi bỏ Điều 2 và Điều 6 từ 2024-11-07| n_03_2015_TT_BTTTT
   n_11_2024_TT_BTTTT -->|bãi bỏ Điều 3; các điểm h, i, k và m khoản 1 Điều 6; cụm từ "góc dưới bên phải" tại điểm a khoản 1 Điều 7; điểm c khoản 1 Điều 7 từ 2024-11-07| n_05_2016_TT_BTTTT
-  n_11_2024_TT_BTTTT -->|bãi bỏ Một số sản phẩm thuộc nhóm 2.1.2 (số thứ tự 01, 02, 03, 04, 05, 12, 13) tại Phụ lục số 02 (đã được sửa đổi, bổ sung bởi TT 20/2021/TT-BTTTT) từ 2024-11-07| n_09_2013_TT_BTTTT
+  n_11_2024_TT_BTTTT -->|bãi bỏ Một số sản phẩm thuộc nhóm sản phẩm 2.1.2 (số thứ tự 01, 02, 03, 04, 05, 12, 13) tại Phụ lục số 02 Danh mục sản phẩm phần cứng, điện tử (đã được sửa đổi, bổ sung bởi TT 20/2021/TT-BTTTT) từ 2024-11-07| n_09_2013_TT_BTTTT
   n_111_2021_N__CP -->|sửa đổi từ 2022-02-15| n_43_2017_N__CP
   n_111_2026_VBHN_TT_BNNMT -->|hợp nhất| n_15_2020_TT_BNNPTNT
   n_112_2026_N__CP -->|bãi bỏ các khoản 2, 4, 5 và 6 Điều 20a (đã được sửa đổi, bổ sung bởi NĐ 119/2025/NĐ-CP) từ 2026-05-19| n_06_2022_N__CP
