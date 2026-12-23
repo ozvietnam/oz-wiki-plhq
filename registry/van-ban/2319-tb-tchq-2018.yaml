@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: KIEM_TRA_XAC_DINH_LAI
 loai_phan_loai_can_cu: proxy_ket_qua_phan_loai_title
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (3921.13.91)
+ten: 'Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Vải dệt đã được - Tấm nhựa mềm có cấu tạo gồm 3 lớp: lớp mặt đi từ polyurethane màu nhũ bạc, mỏng, đã tạo vân giả da; lớp giữa xốp, màu xám đi từ polyurethane; lớp vải dệt thoi chủ yếu đi từ xơ staple polyeste (chiếm 36.1% khối lượng), mẫu…, mã số 3921.13.91)'
 co_quan: TCHQ
 ngay_ban_hanh: '2018-01-01'
 hieu_luc_tu: '2018-01-01'
@@ -21,4 +21,5 @@ xac_minh:
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/tchq-2319-2018
     truy_cap: '2015-01-30'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-066.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

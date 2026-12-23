@@ -171,3 +171,21 @@ Tổng cục là ảnh `.tif` chứ không phải PDF → tool ghi `loi-nap.json
 **Nhịp thật đo được (28/10/2026, 40 TB):** 2 phút 33 giây (~3,8 giây/TB) — 27 TB trích
 đủ 5 trường (12 TB phải qua OCR), 13 TB hỏng link (10) hoặc không có PDF trong master
 CSV (3). Tốc độ này thay cho ước lượng 2 phút/TB trong issue #232.
+
+## Điền tên hàng vào `ten` của thông báo mang tên giả (issue #1326)
+
+Bản ghi sinh tự động từ tracuuhs.com mang tên giả `Phân loại mã HS theo tracuuhs.com (NNNN.NN.NN)`,
+nên tra theo tên hàng không ra. Tool điền tên theo quy ước của các thông báo đã có tên:
+`<tiêu đề thông báo> (<tên hàng đã rút gọn>, mã số NNNN.NN.NN)`.
+
+```bash
+node tools/dien-ten-hang-tb.mjs                      # chỉ kiểm, không ghi, in thống kê
+node tools/dien-ten-hang-tb.mjs --ghi                # ghi vào registry/van-ban/
+node tools/dien-ten-hang-tb.mjs --con-lai            # bảng các bản còn tên giả kèm lý do
+node tools/dien-ten-hang-tb.mjs --mau 30 --seed 1326 # mẫu ngẫu nhiên có seed để soát tay
+```
+
+**Luật (không đổi):** khớp số + loại + NĂM; mã trong `ten` mới phải trùng mã sổ đã ghi (lệch → không
+điền); không tên doanh nghiệp / MST / số tờ khai / trị giá; chỉ đổi `ten` và thêm `ghi_chu` nêu nguồn
+(tên hàng là chữ máy ghép, không phải trích yếu nguyên văn). Thứ tự nguồn và lý do ghi ở đầu tệp tool.
+Chạy lại được: sau mỗi đợt nạp thêm lô / nội dung trích PDF, chạy lại để điền tiếp các bản còn lại.

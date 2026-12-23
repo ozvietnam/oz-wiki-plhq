@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: KIEM_TRA_XAC_DINH_LAI
 loai_phan_loai_can_cu: proxy_ket_qua_phan_loai_title
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (3824.99.99)
+ten: Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Chế phẩm có thành phần - Sản phẩm đã được nung chảy của canxi aluminat dùng để khử tạp chất trong ngành thép, thành phần chính gồm CaO, Al2O3, SiO2, Fe2O3, dạng khối rắn, kích thước khoảng 10-50mm, mã số 3824.99.99)
 co_quan: TCHQ
 ngay_ban_hanh: '2020-09-25'
 hieu_luc_tu: '2020-09-25'
@@ -24,4 +24,5 @@ nguon:
     truy_cap: '2026-11-15'
   - url: https://files.customs.gov.vn/van_ban_phap_luat/Lists/VanBanPhapLuat/Attachments/13520/Vanban_6308.PDF
     truy_cap: '2026-11-15'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-061.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

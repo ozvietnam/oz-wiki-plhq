@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: KIEM_TRA_XAC_DINH_LAI
 loai_phan_loai_can_cu: proxy_ket_qua_phan_loai_title
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (5602.90.00)
+ten: 'Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Da nhân tạo: PU SYNTHETIC LEATHER PU NUBUK - Phớt xuyên kim bằng polyeste, một mặt tráng phủ polyurethan, mặt còn lại được gia cố bằng lớp vải không dệt, thành phần vật liệu dệt chiếm tỷ lệ 65,4% và thành phần lớp tráng phủ chiếm tỷ lệ…, mã số 5602.90.00)'
 co_quan: TCHQ
 ngay_ban_hanh: '2019-01-01'
 hieu_luc_tu: '2019-01-01'
@@ -21,4 +21,5 @@ xac_minh:
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/tchq-3992-2019
     truy_cap: '2015-01-30'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-074.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co
