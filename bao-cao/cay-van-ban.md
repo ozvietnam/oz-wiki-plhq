@@ -1,6 +1,6 @@
 # Cây văn bản pháp luật XNK — 2026-12-23
 
-3663 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3664 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -303,7 +303,7 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 
 ### Cơ chế một cửa quốc gia, một cửa ASEAN `hai-quan/mot-cua`
 
-16 văn bản, 13 chưa hết hiệu lực.
+17 văn bản, 14 chưa hết hiệu lực.
 
 - 🟢 [120/2026/VBHN-NĐ-BXD](../registry/van-ban/120-2026-vbhn-nd-bxd.yaml) — Văn bản hợp nhất Nghị định quy định chi tiết một số điều của Bộ luật Hàng hải Việt Nam về quản lý hoạt động hàng hải
 - 🟢 [336/2026/NĐ-CP](../registry/van-ban/336-2026-nd-cp.yaml) — Quy định thực hiện thủ tục hành chính đối với hàng hóa xuất khẩu, nhập khẩu, quá cảnh; phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh theo cơ chế một cửa quốc gia, cơ chế một cửa ASEAN
@@ -314,6 +314,7 @@ _Khung pháp lý chung về hải quan và thủ tục làm hàng xuất nhập 
 - 🟢 [74/2023/NĐ-CP](../registry/van-ban/74-2023-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của các Nghị định quy định liên quan đến phân cấp giải quyết thủ tục hành chính trong lĩnh vực hàng hải
 - 🟢 [20/2023/QH15](../registry/van-ban/20-2023-qh15.yaml) — Luật Giao dịch điện tử
 - 🟡 [69/2022/NĐ-CP](../registry/van-ban/69-2022-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của các Nghị định quy định liên quan đến hoạt động kinh doanh trong lĩnh vực hàng hải
+- 🟢 [45/2020/NĐ-CP](../registry/van-ban/45-2020-nd-cp.yaml) — Về thực hiện thủ tục hành chính trên môi trường điện tử
 - ⚫ [85/2019/NĐ-CP](../registry/van-ban/85-2019-nd-cp.yaml) — Quy định thực hiện thủ tục hành chính theo cơ chế một cửa quốc gia, cơ chế một cửa ASEAN và kiểm tra chuyên ngành đối với hàng hóa xuất khẩu, nhập khẩu _(hết hiệu lực 2026-10-15)_
 - 🟢 [1254/QĐ-TTg](../registry/van-ban/1254-qd-ttg-2018.yaml) — Về việc phê duyệt Kế hoạch hành động thúc đẩy Cơ chế một cửa quốc gia, Cơ chế một cửa ASEAN, cải cách công tác kiểm tra chuyên ngành đối với hàng hóa xuất khẩu, nhập khẩu và tạo thuận lợi thương mại giai đoạn 2018 - 2020
 - 🟡 [58/2017/NĐ-CP](../registry/van-ban/58-2017-nd-cp.yaml) — Quy định chi tiết một số điều của Bộ luật Hàng hải Việt Nam về quản lý hoạt động hàng hải

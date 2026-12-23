@@ -140,6 +140,8 @@ flowchart LR
   n_101_2015_QH13["101/2015/QH13<br/>còn hiệu lực"]
   n_117_2025_QH15["117/2025/QH15<br/>còn hiệu lực"]
   n_15_2012_QH13["15/2012/QH13<br/>còn hiệu lực"]
+  n_118_2025_N__CP["118/2025/NĐ-CP<br/>còn hiệu lực"]
+  n_45_2020_N__CP["45/2020/NĐ-CP<br/>còn hiệu lực"]
   n_119_2010_N__CP["119/2010/NĐ-CP<br/>hết hiệu lực"]
   n_105_2006_N__CP["105/2006/NĐ-CP<br/>hết hiệu lực"]
   n_120_2026_VBHN_N__BXD["120/2026/VBHN-NĐ-BXD<br/>còn hiệu lực"]
@@ -207,7 +209,6 @@ flowchart LR
   n_285_2025_N__CP["285/2025/NĐ-CP<br/>còn hiệu lực"]
   n_41_2005_Q__BGTVT["41/2005/QĐ-BGTVT<br/>hết hiệu lực"]
   n_309_2026_N__CP["309/2026/NĐ-CP<br/>còn hiệu lực"]
-  n_118_2025_N__CP["118/2025/NĐ-CP<br/>còn hiệu lực"]
   n_31_2026_Q__TTg["31/2026/QĐ-TTg<br/>còn hiệu lực"]
   n_336_2026_N__CP["336/2026/NĐ-CP<br/>còn hiệu lực"]
   n_85_2019_N__CP["85/2019/NĐ-CP<br/>hết hiệu lực"]
@@ -274,6 +275,7 @@ flowchart LR
   n_11_2026_QH16 -->|sửa đổi thay thế cụm từ về chức danh hải quan tại điểm b khoản 2 Điều 35 Bộ luật Tố tụng hình sự từ 2027-03-01| n_101_2015_QH13
   n_11_2026_QH16 -->|sửa đổi thay thế cụm từ “Chi cục Hải quan khu vực” bằng cụm từ “Hải quan khu vực” tại điểm g khoản 2 Điều 11 Luật Bảo vệ bí mật nhà nước từ 2027-03-01| n_117_2025_QH15
   n_11_2026_QH16 -->|sửa đổi sửa đổi, bổ sung điểm e khoản 1 Điều 123 Luật Xử lý vi phạm hành chính từ 2027-03-01| n_15_2012_QH13
+  n_118_2025_N__CP -->|sửa đổi Sửa đổi, bổ sung, bãi bỏ một số quy định về Cổng dịch vụ công cấp bộ, cấp tỉnh tại Điều 3, 5, 8, 11, 12, 13, 16, 23, 27 từ 2025-07-01| n_45_2020_N__CP
   n_119_2010_N__CP -->|sửa đổi từ 2011-02-20| n_105_2006_N__CP
   n_120_2026_VBHN_N__BXD -->|hợp nhất| n_58_2017_N__CP
   n_120_2026_VBHN_N__BXD -->|hợp nhất| n_69_2022_N__CP
