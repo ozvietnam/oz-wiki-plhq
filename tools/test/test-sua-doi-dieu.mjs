@@ -193,5 +193,30 @@ check(
   JSON.stringify({ mockLen: mockExt57.length, realLen: real57.length }),
 );
 
+// 9. Hồi quy: dungDieuKhoan(today) không gắn DA_BAI_BO/DA_SUA_DOI cho tác động tương lai (CHUA_CO_HIEU_LUC) hoặc TAM_NGUNG_HIEU_LUC, nhưng vẫn giữ đầy đủ lich_su_tac_dong
+const dkBefore89 = dungDieuKhoan(soReal, ROOT, '2026-12-23');
+const dkAfter89 = dungDieuKhoan(soReal, ROOT, '2027-03-01');
+const d18_Before = dkBefore89.nguyen_van_nguon_a
+  .find((v) => v.slug === '18-2024-tt-bnnptnt')?.dieu_khoan
+  ?.find((c) => Number(c.dieu) === 1);
+const d18_After = dkAfter89.nguyen_van_nguon_a
+  .find((v) => v.slug === '18-2024-tt-bnnptnt')?.dieu_khoan
+  ?.find((c) => Number(c.dieu) === 1);
+const d136_Before = dkBefore89.nguyen_van_nguon_a
+  .find((v) => v.slug === '136-2025-nd-cp')?.dieu_khoan
+  ?.find((c) => Number(c.dieu) === 29);
+check(
+  'Hồi quy dungDieuKhoan(today): 18/2024 Điều 1 giữ NGUYEN_BAN trước 2027-02-15 và DA_BAI_BO từ 2027-03-01; 136/2025 Điều 29 không bị 46/2026 (TAM_NGUNG) gắn DA_BAI_BO',
+  d18_Before?.trang_thai_dieu === 'NGUYEN_BAN'
+  && (d18_Before?.lich_su_tac_dong || []).some((e) => e.van_ban_nguon === '89/2026/TT-BNNMT')
+  && d18_After?.trang_thai_dieu === 'DA_BAI_BO'
+  && d136_Before?.trang_thai_dieu === 'NGUYEN_BAN',
+  JSON.stringify({
+    before18: d18_Before?.trang_thai_dieu,
+    after18: d18_After?.trang_thai_dieu,
+    d136_29: d136_Before?.trang_thai_dieu,
+  }),
+);
+
 assert.equal(fail, 0, `Có ${fail} kiểm thử thất bại`);
 console.log(`\nHoàn tất test-sua-doi-dieu: ${pass} đạt, ${fail} lỗi.`);

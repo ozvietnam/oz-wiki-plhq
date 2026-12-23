@@ -1,0 +1,43 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 76/2026/VBHN-NĐ-BTC
+loai: VAN_BAN_HOP_NHAT
+ten: Văn bản hợp nhất Nghị định quy định thủ tục hải quan, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN để thực hiện Nghị định thư 7 về Hệ thống quá cảnh hải quan
+co_quan: BTC
+ngay_ban_hanh: '2026-12-21'
+hieu_luc_tu: '2026-12-21'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - hai-quan/thu-tuc
+  - hai-quan/kiem-tra-giam-sat
+quan_he:
+  hop_nhat:
+    - so_hieu: 46/2020/NĐ-CP
+    - so_hieu: 437/2026/NĐ-CP
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220771
+    truy_cap: '2026-12-23'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/76-vbhn-btc.signed.pdf
+    truy_cap: '2026-12-23'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/76-2026-vbhn-nd-btc.pdf
+  - raw/ocr/76-2026-vbhn-nd-btc.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF ký số bậc A (76-vbhn-btc.signed.pdf, 42 trang ảnh scan, SHA-256 3a602a7133cc1b573076428dc7cb4141d3e2fe714a635fd32f3d1eb6ce1e0e03, bản OCR 250 DPI 118.418 ký tự tại raw/ocr/76-2026-vbhn-nd-btc.ocr.txt) và vanban.chinhphu.vn (docid=220771): Bộ Tài chính (KT. Bộ trưởng, Thứ trưởng Nguyễn Đức Chi) ký xác thực ngày 21-12-2026 (VPCP ký số đăng tải 22-12-2026), hợp nhất Nghị định 46/2020/NĐ-CP (hiệu lực từ 01-06-2020) và Nghị định 437/2026/NĐ-CP (ban hành 08-12-2026, hiệu lực từ 01-03-2027); không thay thế các văn bản gốc. Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-23'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh Nghị định này quy định vẻ thủ tục, kiểm tra, giám sát hải quan đối với hàng hóa quá cảnh thông qua Hệ thống quá cảnh hải quan ASEAN (sau đây gọi là Hệ thống ACTS); chế độ ưu tiên đối với doanh nghiệp thực hiện hoạt động quá cảnh hàng hóa thông qua Hệ thống ACTS; bảo lãnh, đặt cọc và thu hồi nợ thuế hải quan đối với hàng hóa quá cảnh thông qua Hệ thống ACTS.'
+      trang_pdf: 2
+    - dieu: 2
+      noi_dung: 'Điều 2. Đối tượng áp dụng 1. Tổ chức, cá nhân thực hiện quá cảnh hang hóa thông qua Hệ thống ACTS. 2. Tổ chức, cá nhân có quyền và nghĩa vụ liên quan. 3. Cơ quan hải quan, công chức hải quan. 4. Cơ quan khác của Nhà nước trong việc phối hợp quản lý nhà nước vẻ thực hiện hoạt động quá cảnh hàng hóa thông qua Hệ thống ACTS. 5. Người bảo lãnh.'
+      trang_pdf: 2
+    - dieu: 6
+      noi_dung: 'Điều 6. Quy định về hàng hóa quá cảnh thông qua Hệ thống ACTS 1. Hàng hóa quá cảnh thông qua Hệ thống ACTS xuất phát từ Việt Nam, quá cảnh qua các nước thành viên ASEAN khác phải tuân thủ chính sách quan ly đối với hàng hóa quá cảnh của nước quá cảnh.'
+      trang_pdf: 5
+    - dieu: 38
+      noi_dung: Điều 38. Hiệu lực thi hành Nghị định này có hiệu lực thi hành từ ngày 01 tháng 6 năm 2020.
+      trang_pdf: 41
+ghi_chu: Đóng issue #1320 (hợp nhất NĐ 46/2020/NĐ-CP và NĐ 437/2026/NĐ-CP về Hệ thống ACTS).

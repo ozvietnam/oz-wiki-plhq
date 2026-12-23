@@ -1,7 +1,7 @@
 // Dựng chỉ mục điều khoản (nguyên văn nguồn A + tóm tắt nháp doc-hieu) và chỉ mục hóa chất theo mã CAS.
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROOT, bacNguon, homNay, LUOC_DO_PHIEN_BAN } from './registry.mjs';
+import { ROOT, bacNguon, homNay, khoa, LUOC_DO_PHIEN_BAN } from './registry.mjs';
 import { docCsv, kiemDanhMucCas, COT_CAS } from './danh-muc.mjs';
 import { khoaDieuDich, napSuaDoiDieu, tinhTrangThaiDieu } from './sua-doi-dieu.mjs';
 import { LOP_DU_LIEU, tinhVanTay, idDieuKhoan, nutBieuHs, idCas } from './van-tay.mjs';
@@ -261,6 +261,36 @@ export function docDieuKhoanDayDu(root = ROOT) {
   return { fullBySlug, soTep, soDongLoi };
 }
 
+/**
+ * Lọc các tác động sửa đổi/bãi bỏ đã thực sự phát sinh hiệu lực tại ngày `today`
+ * (loại trừ tác động tương lai `tu_ngay > today` hoặc từ văn bản nguồn đang `CHUA_CO_HIEU_LUC` / `TAM_NGUNG_HIEU_LUC`).
+ */
+function locTacDongHieuLucTaiNgay(lichSu, so, today) {
+  if (!Array.isArray(lichSu) || lichSu.length === 0) return [];
+  return lichSu.filter((e) => {
+    if (!e || typeof e !== 'object') return false;
+    const vbNguon = e.van_ban_nguon && so?.theoKhoa instanceof Map
+      ? (so.theoKhoa.get(khoa(e.van_ban_nguon))?.[0] || null)
+      : null;
+    if (vbNguon?.tinh_trang === 'TAM_NGUNG_HIEU_LUC') {
+      const tamNgungBoi = vbNguon.quan_he_nguoc?.bi_tam_ngung_boi;
+      const dates = Array.isArray(tamNgungBoi) ? tamNgungBoi.map((x) => x?.tu_ngay).filter(Boolean) : [];
+      if (dates.length === 0 || !today || dates.some((ngay) => String(ngay) <= today)) {
+        return false;
+      }
+    }
+    const tuNgay = e.tu_ngay || vbNguon?.hieu_luc_tu || null;
+    if (today) {
+      if (tuNgay && String(tuNgay) > today) return false;
+      if (!tuNgay && vbNguon?.ngay_ban_hanh && String(vbNguon.ngay_ban_hanh) > today) return false;
+      if (!tuNgay && !vbNguon?.hieu_luc_tu && vbNguon?.tinh_trang === 'CHUA_CO_HIEU_LUC') return false;
+    } else if (vbNguon?.tinh_trang === 'CHUA_CO_HIEU_LUC') {
+      return false;
+    }
+    return true;
+  });
+}
+
 export function dungDieuKhoan(so, root = ROOT, today = homNay()) {
   const {
     fullBySlug,
@@ -281,11 +311,12 @@ export function dungDieuKhoan(so, root = ROOT, today = homNay()) {
       const kd = khoaDieuDich(d.so_hieu, c.dieu);
       const lichSu = kd ? (suaDoi.theoDich.get(kd) || []) : [];
       if (lichSu.length > 0 && kd) dieuCoLichSu.add(kd);
+      const lichSuHieuLuc = locTacDongHieuLucTaiNgay(lichSu, so, today);
       return {
         id: idDieuKhoan(d._slug, c.dieu, c.khoan, c.diem),
         ...c,
         van: tinhVanTay(c.noi_dung || ''),
-        trang_thai_dieu: tinhTrangThaiDieu(lichSu),
+        trang_thai_dieu: tinhTrangThaiDieu(lichSuHieuLuc, { taiNgay: today }),
         lich_su_tac_dong: lichSu,
       };
     });
