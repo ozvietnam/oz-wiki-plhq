@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: KIEM_TRA_XAC_DINH_LAI
 loai_phan_loai_can_cu: proxy_ket_qua_phan_loai_title
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (2008.99.30)
+ten: 'Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Lá kim ăn liền đã chế biến, có tẩm gia vị và dầu ô liu, Tên khoa học: Codium Spp (1Kg/gói *4gói/thùng) KWANGCHEON SEASONED SHREDDED SEAWEED - Sản phẩm dạng sợi có thành phần chính là rong biển (Seasoned Seaweed ≈ 54%), dầu thực vật…, mã số 2008.99.30)'
 co_quan: TCHQ
 ngay_ban_hanh: '2019-01-01'
 hieu_luc_tu: '2019-01-01'
@@ -21,4 +21,5 @@ xac_minh:
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/tchq-5453-2019
     truy_cap: '2026-02-25'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-009.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: XAC_DINH_TRUOC
 loai_phan_loai_can_cu: title_xac_dinh_truoc
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (2008.97.90)
+ten: 'Thông báo về kết quả xác định trước mã số (Trái cây nghiền - Thành phần cấu tạo: Táo nghiền (47%), chuối nghiền (47%), nước ép cam, nho và chanh cô đặc - Cơ chế hoạt động, cách thức sử dụng: là trái cây nghiền, đóng gói kín. Dùng để ăn trực tiếp, không qua chế biến. Bảo quản ở nhiệt…, mã số 2008.97.90)'
 co_quan: TCHQ
 ngay_ban_hanh: '2022-05-13'
 hieu_luc_tu: '2022-05-13'
@@ -24,4 +24,5 @@ nguon:
     truy_cap: '2026-11-15'
   - url: https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2022/5/17/Vanban_1713.PDF
     truy_cap: '2026-11-15'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-009.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

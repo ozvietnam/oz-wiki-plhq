@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: XAC_DINH_TRUOC
 loai_phan_loai_can_cu: title_xac_dinh_truoc
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (2007.99.90)
+ten: 'Thông báo về kết quả xác định trước mã số (ASEPTIC PINK GUAVA PUREE - Thành phần, cấu tạo, công thức hóa học: 100% Puree ổi hồng tự nhiên (ở dạng nghiền), không thêm bất kỳ phụ gia hay thành phần nào khác - Cơ chế hoạt động, cách thức sử dụng: Dùng trong chế biến, sản xuất thực…, mã số 2007.99.90)'
 co_quan: TCHQ
 ngay_ban_hanh: '2024-01-10'
 hieu_luc_tu: '2024-01-10'
@@ -24,4 +24,5 @@ nguon:
     truy_cap: '2026-11-15'
   - url: https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2024/1/11/146.pdf
     truy_cap: '2026-11-15'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-009.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: KIEM_TRA_XAC_DINH_LAI
 loai_phan_loai_can_cu: proxy_ket_qua_phan_loai_title
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (1704.90.99)
+ten: Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Kẹo ribon vị trái cây tổng hợp- Ribon fruit candy - Kẹo cứng, hình tròn, gồm nhiều vị (các loại trái cây), thành phần có chứa đường, axit citric, hương liệu, chất tạo màu, nước ép quả,..., đóng gói 120g/gói, mã số 1704.90.99)
 co_quan: TCHQ
 ngay_ban_hanh: '2021-01-01'
 hieu_luc_tu: '2021-01-01'
@@ -21,4 +21,5 @@ xac_minh:
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/tchq-185-2021
     truy_cap: '2026-03-02'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-004.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co
