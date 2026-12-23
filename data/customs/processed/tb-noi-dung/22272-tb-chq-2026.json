@@ -1,0 +1,46 @@
+{
+  "so_hieu": "22272/TB-CHQ/2026",
+  "nhom_hs": null,
+  "ten_hang": "Mô-đun nguôn cho trạm sạc xe điện (EV POWER MODULE)",
+  "dac_tinh": "Bản mạch, các linh kiện gắn trên bản mạch gồm: + Linh kiện SMT: IC điều khiến, tụ điện gốm, điện trở, đèn LED, diode, nút nhấn, transitor, cuộn cảm loại dán, thạch anh. + Linh kiện A/1: Tụ điện nhôm. + Linh kiện MII: Tụ điện, cầu chì, tản nhiệt, linh kiện bán dẫn (đi- ốt, transitor), công kết nối (AC Input), dây kết nối, rơ-le, bảng mạch, cảm biến, cuộn cảm, biến áp. + Linh kiện lắp ráp: Miếng cách điện, ốc vít, quạt tản nhiệt, dây kết nói, công kết nói (DC Output), vỏ bảo vệ bằng kim loại. - Mô-đun nguồn sạc nhanh sử dụng để sạc điện cho xe “ điện tại các trạm sạc, băng phương pháp kết nôi giữa xe điện và trạm sạc. 3.",
+  "ma_ket_luan_8_so": "85044090",
+  "ly_do": "thuộc nhóm 85.04 “Máy biển điện (máy biến áp và máy biên dòng), máy biền đổi điện tĩnh (ví dụ, bộ chỉnh lưu) và cuộn cảm”, phân nhóm 854.40 “- Máy biến đồi tĩnh điện ”, mã số 8504.40.90 “- - Loại khác ” tại Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam",
+  "don_vi_de_nghi": null,
+  "trang_thai": "ok",
+  "ly_do_khong_trich": null,
+  "canh_bao_ocr": true,
+  "nguon": {
+    "tep": "raw/download/files.customs.gov.vn/22272-tb-chq-2026.pdf",
+    "sha256": "07e2b01f85db0937fa85747de2d1f895c3c6df006bb75edf1092f38062132af7",
+    "bytes": 2417087,
+    "trang": 3,
+    "cach_lay_chu": "ocr",
+    "ocr": {
+      "dpi": 300,
+      "psm": 4,
+      "lang": "vie"
+    },
+    "so_hieu_trong_pdf": null,
+    "so_hieu_khop": null,
+    "nam_trong_pdf": 2014,
+    "canh_bao_nam": true,
+    "loi_he_thong": null
+  },
+  "trich_xuat_luc": "2026-12-23T16:27:32.920Z",
+  "doi_chieu_so": {
+    "tep_so": "registry/van-ban/22272-tb-chq-2026.yaml",
+    "so_hieu_so": "22272/TB-CHQ/2026",
+    "ngay_ban_hanh_so": "2026-09-28",
+    "ma_trong_so": [
+      "85044090"
+    ],
+    "ma_khop_so": true,
+    "sha256_khop_so": true,
+    "so_hieu_thay_o_dau": false,
+    "ngay_ky_so": "2026-09-28",
+    "ma_8_so_sau_chu_ma_so": [
+      "85044090"
+    ],
+    "ty_le_tu_mo_ta_so": 0.833
+  }
+}

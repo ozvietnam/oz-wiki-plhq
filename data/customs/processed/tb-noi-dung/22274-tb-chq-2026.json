@@ -1,0 +1,46 @@
+{
+  "so_hieu": "22274/TB-CHQ/2026",
+  "nhom_hs": null,
+  "ten_hang": "Module truyền nhận tín hiệu bluetooth/wifi.",
+  "dac_tinh": "Bản mạch in (PCB) vật liệu nền sợi thủy tỉnh FR-4, cấu tạo 4 lớp mạch dẫn điện. Trên PCB đã tích hợp anten vi dải (Pattern Antenna), là loại anten được tạo trực tiếp bằng các đường mạch đồng trên bản mạch in, dùng để phát và thu tín hiệu vô tuyến WIF1/Bluetooth trong dải tần 2.4GHz. Các linh kiện điện tử chính được gắn trên bo mạch bao gồm: ° Vị xử lý trung tâm (WIF1/BLE SoC): Sử dụng vi mạch tích hợp SoC(System on Chip) mã hiệu RTL§720CM, tích hợp chức năng RF Transceiver bao gôm bộ phát và bộ thu vô tuyến WiFi/Bluetooth hoạt động trên băng tần 2.4GH¿z. Vi mạch thực hiện chức năng xử lý dữ liệu, điều ché, giải điều chế, truyền nhận tín hiệu vô tuyến RF (Radio Frequency) và điều khiễn giao tiếp với các thiết bị bên ngoài. *° Vị mạch bộ nhớ (IC Flash Memory): Chip bộ nhớ Flash mã hiệu EN25QH64A-104HIP, dung lượng 64 Megabit (8 Megabyte), dùng để lưu trữ firmware hệ thống, địa chỉ MAC Module này là sản phẩm đã có chức năng thu phát hoàn thiện, được trình bày dưới dạng module (không có vỏ), được ứng dụng dùng đề gắn trực tiếp vào thiết bị cần quản lý @í dụ như lắp vào bảng mạch điều . khiển của thiết bị điện gia dụng, thiết bị chiếu sáng...) và dùng đề truyền nhận tín hiệu giám sát, điều khiên thiết bị cần quản lý. 3.",
+  "ma_ket_luan_8_so": "85176259",
+  "ly_do": "thuộc nhóm 8517 “Bộ điện thoại, kẻ cả điện thoại thông minh và điện thoại khác cho mạng di động tế bào hoặc mạng không dây khác; thiết bị khác để truyền hoặc nhận tiêng, hình ảnh hoặc dữ liệu khác, kê cả các thiết bị viễn thông nói mạng hữu tuyến hoặc không dây (như loại sử dụng trong mạng nội bộ hoặc mạng diện rộng), trừ loại thiết bị truyễn hoặc thu của nhóm 84.43, 85.25, 85.27 hoặc 85.28. ”, phân nhóm “- Thiết bị khác để phát hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác, kẻ cả thiết bị thông tin hữu tuyến hoặc không dáy (như loại sử dụng trong mạng nội bộ hoặc mạng điện rộng) ”, phân nhóm 8Š17.62 “- - Máy thu, đổi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu khác, kề cả thiết bị chuyển mạch và thiết bị định tuyến ”, phân nhóm “- - - Thiết bị truyền dẫn khác kết hợp với thiết bị thu”, mã số 8517.62.59 “- - - - Loại khác ” tại Danh mục hàng hóa xuât khâu, nhập khâu Việt Nam",
+  "don_vi_de_nghi": null,
+  "trang_thai": "ok",
+  "ly_do_khong_trich": null,
+  "canh_bao_ocr": true,
+  "nguon": {
+    "tep": "raw/download/files.customs.gov.vn/22274-tb-chq-2026.pdf",
+    "sha256": "601e53c87d9fdd0be144320ace135910e54dca7ab96c8b0c60264bddd3d19e06",
+    "bytes": 2710001,
+    "trang": 4,
+    "cach_lay_chu": "ocr",
+    "ocr": {
+      "dpi": 300,
+      "psm": 4,
+      "lang": "vie"
+    },
+    "so_hieu_trong_pdf": null,
+    "so_hieu_khop": null,
+    "nam_trong_pdf": null,
+    "canh_bao_nam": false,
+    "loi_he_thong": null
+  },
+  "trich_xuat_luc": "2026-12-23T16:27:33.034Z",
+  "doi_chieu_so": {
+    "tep_so": "registry/van-ban/22274-tb-chq-2026.yaml",
+    "so_hieu_so": "22274/TB-CHQ/2026",
+    "ngay_ban_hanh_so": "2026-09-28",
+    "ma_trong_so": [
+      "85176259"
+    ],
+    "ma_khop_so": true,
+    "sha256_khop_so": true,
+    "so_hieu_thay_o_dau": false,
+    "ngay_ky_so": "2026-09-28",
+    "ma_8_so_sau_chu_ma_so": [
+      "85176259"
+    ],
+    "ty_le_tu_mo_ta_so": 0.976
+  }
+}

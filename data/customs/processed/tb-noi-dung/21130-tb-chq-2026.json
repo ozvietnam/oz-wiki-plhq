@@ -1,0 +1,46 @@
+{
+  "so_hieu": "21130/TB-CHQ/2026",
+  "nhom_hs": null,
+  "ten_hang": "Vision System Controller",
+  "dac_tinh": "sa) hiết bị trung tâm của hệ thống kiêm tra hình ảnh, mã ký hiệu XG-X2900 có cầu tạo gồm: Các bảng mạch in (PCB) đã g gắn các linh kiện điện tử gồm: Bộ vi xử lý song song 14 lõi, tụ điện, điện trở, các công giao tiếp kết nói, và các linh kiện khác: 2 + Các công kết nối camera: Hỗ trợ kết nôi tôi đa 4 camera (quét vùng, quét đường, laser 3D). + Các công. L/O kỹ thuật số: Được sử dụng để giao tiếp với các thiết bị ngoại vi. như cảm biến, đèn chiều sáng và bộ truyền động. + Các công giao tiếp khác: Công Ethernet, RS-232C, USB, VGA.... để hỗ trợ đầy đủ các giao thức như EtherNeuIP, PROFINET và FTP, cùng tùy chọn có thê kết nói mở rộng với các khối chức năng khác. + Khe cắm thẻ nhớ SD: Đề lưu trữ hình ảnh, dữ liệu kiểm tra và chương trình. Hỗ trợ tối đa 2 thẻ SD. + Đèn LED báo trạng thái: Hiền thị trạng thái hoạt động, lỗi và kết nói. Tất cả được tích hợp bên trong một khung vỏ Thiết bị này là thiết bị chính và quan trọng nhất trong Hệ thống đo lường và kiêm tra hình ảnh. Hệ thống này được thiết kế đê đáp ứng nhiều yêu cầu kiểm tra và đo lường trong sản xuât công nghiệp, bao g gồm: + Kiểm tra 3D trực tiếp (3D Inspection): Đánh giá hình dạng, độ cong, độ phằng của sản phẩm trên dây chuyên sản xuất. + Kiểm tra Bề mặt (Appearance Inspection): Phát hiện vết nứt, trầy xước, khuyét tật bề mặt... trên linh kiện điện tử, kim loại, nhựa. + Hướng dẫn (Guiding): Khi được kết nối với một Bộ điều khiến logic có khả năng lập trình (PLC), hỗ trợ căn chỉnh chính xác cho các thao tác của cánh tay robot hoặc máy gia công. + Kiểm tra kích thước (Dimention Inspection): Đo kho",
+  "ma_ket_luan_8_so": "90318090",
+  "ly_do": "thuộc nhóm 90.31 “Mớy, thiết bị và dụng cụ đo lường hoặc kiếm tra, chưa được ghỉ hay chỉ tiết ở nơi khác trong Chương này; máy chiếu biên dạng”, phân nhóm 9031.80 “- Dựng cụ, thiết bị và máy khác ”, mã số 9031.80.90 “- - Loại khác ” tại Danh mục hàng hóa xuất khâu, nhập khâu Việt Nam",
+  "don_vi_de_nghi": null,
+  "trang_thai": "ok",
+  "ly_do_khong_trich": null,
+  "canh_bao_ocr": true,
+  "nguon": {
+    "tep": "raw/download/files.customs.gov.vn/21130-tb-chq-2026.pdf",
+    "sha256": "98cbaed20891f163cbaff4b300338a7641aa3f62ca87f64beb6037ae0f61acb7",
+    "bytes": 3188244,
+    "trang": 5,
+    "cach_lay_chu": "ocr",
+    "ocr": {
+      "dpi": 300,
+      "psm": 4,
+      "lang": "vie"
+    },
+    "so_hieu_trong_pdf": null,
+    "so_hieu_khop": null,
+    "nam_trong_pdf": null,
+    "canh_bao_nam": false,
+    "loi_he_thong": null
+  },
+  "trich_xuat_luc": "2026-12-23T16:27:32.442Z",
+  "doi_chieu_so": {
+    "tep_so": "registry/van-ban/21130-tb-chq-2026.yaml",
+    "so_hieu_so": "21130/TB-CHQ/2026",
+    "ngay_ban_hanh_so": "2026-08-28",
+    "ma_trong_so": [
+      "90318090"
+    ],
+    "ma_khop_so": true,
+    "sha256_khop_so": true,
+    "so_hieu_thay_o_dau": false,
+    "ngay_ky_so": "2026-08-28",
+    "ma_8_so_sau_chu_ma_so": [
+      "90318090"
+    ],
+    "ty_le_tu_mo_ta_so": 1
+  }
+}

@@ -369,6 +369,19 @@ export function trichMaKetLuan8So(text) {
  * Chuỗi lý do (nhóm → phân nhóm → mã): lấy nguyên văn từ "thuộc nhóm" tới "… Việt Nam".
  * Trả về cả mã 8 số đã bóc (tiện cho phần kiểm).
  */
+/**
+ * Mốc "thuộc nhóm" ở ĐẦU DÒNG mà mã nhóm bị OCR đọc lẫn ký tự (§, $, S…) hoặc lặp chữ "nhóm".
+ * Trả { index } của mốc CUỐI CÙNG như vậy (chuỗi kết luận nằm cuối văn bản), không có thì null.
+ */
+export function mocThuocNhomChiuNhieu(text) {
+  const t = String(text ?? '');
+  // fold1 đổi mọi khoảng trắng (kể cả xuống dòng) thành dấu cách ⇒ kiểm "đầu dòng" trên chuỗi gốc
+  // (cho phép vài ký tự rác OCR ở lề trái: ". thuộc nhóm …", "' thuộc nhóm …")
+  const re = new RegExp(`${reNhanCham('thuộc nhóm').source}(?:n[ \\t]*h[ \\t]*o[ \\t]*m[ \\t]*)?[\\d§$s][\\d§$s.,]{2,6}(?=[\\s“”"'\`*])`, 'gi');
+  const ds = [...fold1(t).matchAll(re)].filter((m) => /(?:^|\n)[ \t.,'`"‘’_|:;-]{0,4}$/.test(t.slice(Math.max(0, m.index - 12), m.index)));
+  return ds.length ? { index: ds[ds.length - 1].index } : null;
+}
+
 export function trichLyDo(text) {
   const t = String(text ?? '').normalize('NFC');
   const re = new RegExp(`${reNhanCham('thuộc nhóm').source}[ \\t]*(\\d{2})[.\\s]*(\\d{2})`, 'gi');
@@ -379,7 +392,13 @@ export function trichLyDo(text) {
     // cũng có "thuộc nhóm 85.28" (ví dụ "… dùng cho hàng hóa thuộc nhóm 85.28") —
     // bắt nhầm chỗ đó sẽ cắt mất đầu chuỗi.
     const dauDong = ds.filter((m) => m.index === 0 || t[m.index - 1] === '\n');
-    moc = dauDong.length ? dauDong[0] : ds[ds.length - 1];
+    moc = dauDong.length ? dauDong[0] : null;
+    // PDF scan: OCR hay đọc sai chính mã nhóm của mốc mở đầu ("thuộc nhóm 8§.36", "thuộc nhóm nhóm 42.02")
+    // trong khi mốc sạch duy nhất lại nằm TRONG tên phân nhóm. Chưa có mốc sạch ở đầu dòng thì nhận
+    // mốc đầu dòng có mã lẫn ký tự nhiễu — mã thật vẫn do "mã số" 8 số cuối chuỗi quyết định.
+    if (!moc) moc = mocThuocNhomChiuNhieu(t) || ds[ds.length - 1];
+  } else if (mocThuocNhomChiuNhieu(t)) {
+    moc = mocThuocNhomChiuNhieu(t);
   } else {
     // OCR có khi mất hẳn đoạn "thuộc nhóm … phân nhóm …" (đọc thành "thuộc mã số …")
     // → neo vào "mã số" để vẫn giữ được phần kết luận có mã.

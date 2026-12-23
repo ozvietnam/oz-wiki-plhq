@@ -144,7 +144,7 @@ trừ việc tải PDF từ customs.gov.vn.
 | Công cụ | Việc |
 |---|---|
 | `node tools/tai-pdf-tb.mjs <số hiệu…>` | tra `pdf_url_primary` trong master CSV `data/customs/processed/all-1990-2026.csv`, tải PDF về `--out` (mặc định `/opt/oz-wiki-data/tb-pdf`), ghi log JSONL; link chết → `loi-nap.jsonl` |
-| `node tools/trich-noi-dung-tb.mjs <file.pdf>` | `pdftotext -layout` trước; không có lớp chữ thì `pdftoppm -r 150` + `tesseract -l vie --psm 4` từng trang. Rút 5 trường, bỏ tên DN/MST/tờ khai, ghi 1 JSON/TB vào `--out-dir` |
+| `node tools/trich-noi-dung-tb.mjs <file.pdf>` | `pdftotext -layout` trước; không có lớp chữ thì `pdftoppm -r <dpi>` + `tesseract -l vie --psm 4` từng trang (`--dpi` mặc định 150; đóng gói lô gửi kho tiền lệ thì chạy `--dpi 300`). Rút 5 trường, bỏ tên DN/MST/tờ khai, ghi 1 JSON/TB vào `--out-dir`. Slug có trong sổ đăng ký thì ghi thêm khối `doi_chieu_so` (mã, SHA-256, số hiệu, ngày ký số, tỉ lệ từ của mô tả sổ có trong PDF). `--bo-dem-chu <thư mục NGOÀI kho>` giữ chữ đã OCR theo SHA-256 + tham số để chạy lại không phải OCR lại |
 | `node tools/tb-chay-lo.mjs [--limit=N]` | vòng chạy hàng loạt: bỏ TB đã có nội dung, xếp theo nhu cầu thật (`nhu-cau/hang-that.json`) rồi theo số TB trong nhóm, `--limit`/`--offset`, log mỗi 10 TB, Ctrl-C dừng sau khi xong TB đang chạy |
 
 ```bash
@@ -171,6 +171,55 @@ Tổng cục là ảnh `.tif` chứ không phải PDF → tool ghi `loi-nap.json
 **Nhịp thật đo được (28/10/2026, 40 TB):** 2 phút 33 giây (~3,8 giây/TB) — 27 TB trích
 đủ 5 trường (12 TB phải qua OCR), 13 TB hỏng link (10) hoặc không có PDF trong master
 CSV (3). Tốc độ này thay cho ước lượng 2 phút/TB trong issue #232.
+
+## Đường thứ hai — đóng gói lô từ PDF gốc customs.gov.vn (hs-code-api#3306)
+
+Đường tracuuhs (mục "Các bước" ở trên) cần HTML chi tiết của tracuuhs.com. Thông báo mới của Cục
+Hải quan (TB-CHQ 2025–2026) thường chưa có ở đó nhưng **sổ đăng ký đã ghi** (kèm PDF gốc trong
+`raw/download/files.customs.gov.vn/`). Đường thứ hai đóng gói thẳng từ PDF gốc, không cần tracuuhs.
+
+```bash
+# 1. Sổ có gì mà kho tiền lệ chưa có (khớp số + NĂM) — chạy TRƯỚC khi gộp lô vào hs-code-api
+node tools/doi-chieu-so-voi-kho-tien-le.mjs --kho <hs-code-api>/data/precedents.json \
+  --ra data/customs/lo/thieu-so-voi-kho-tien-le-<ngày>.json
+
+# 2. Trích nội dung từng PDF (OCR 300 dpi; bộ đệm chữ để ngoài kho vì chữ thô còn tên doanh nghiệp)
+node tools/trich-noi-dung-tb.mjs raw/download/files.customs.gov.vn/<slug>.pdf \
+  --so-hieu "<số>/TB-CHQ/<năm>" --dpi 300 --bo-dem-chu /tmp/bo-dem-chu
+
+# 3. Đóng gói — cùng một tool, thêm --vao-noi-dung
+node tools/dong-goi-lo-tb-tchq.mjs --vao-noi-dung data/customs/processed/tb-noi-dung \
+  --danh-sach data/customs/lo/thieu-so-voi-kho-tien-le-<ngày>.json --hs-code-api <hs-code-api> \
+  --ra data/customs/lo/customs-gov-<ngày>-goi-NNN.json --bao-cao data/customs/lo/BAO-CAO-customs-gov-goi-NNN.md
+```
+
+Sau đó đi tiếp bước 3–5 như đường tracuuhs (validator bên nhận → gộp → PR). Lô mẫu:
+`data/customs/lo/customs-gov-2026-12-23-goi-001.json` (132 bản ghi, validator 0 lỗi).
+
+**Luật của đường này — hai lần đọc độc lập phải khớp, lệch là giữ lại.** OCR đọc sai chữ số là
+chuyện thường (`8§.36`, `8S504.40`), nên không trường nào của bản ghi lấy thẳng từ chữ OCR:
+
+| Trường | Lấy từ đâu | Điều kiện để vào lô |
+|---|---|---|
+| đúng văn bản | SHA-256 của PDF | khớp SHA-256 sổ ghi ở `xac_minh.pham_vi`; sổ không ghi SHA thì số hiệu + năm đọc trong PDF phải khớp |
+| `hsCode` | sổ đăng ký | sổ ghi đúng **một** mã, **bằng** mã máy đọc từ PDF, có trong Danh mục và `data/tax.json` của bên nhận |
+| `reasonVi` = `evidence.ketLuan` | chữ **Danh mục hàng hoá XNK** (`data/bieu-thue/<bản mới nhất>` của bên nhận) | chuỗi nhóm → phân nhóm → mã đọc từ PDF khớp Danh mục ≥ 0,85 cả chuỗi và từng tầng; thông báo bỏ tầng nào thì bản ghi cũng không thêm tầng đó; dài quá 1.000 ký tự thì giữ lại, không cắt |
+| `description` | ghi chú / tiêu đề sổ đăng ký | đã bỏ mệnh đề nhà sản xuất, "của Công ty …", mã số; tên nhà sản xuất sổ nêu còn sót ngoài mệnh đề thì giữ lại cả bản ghi; ≥ 60% số từ phải có trong chữ PDF; gạch có cách hai bên viết liền (xem dưới) |
+| `source.issuedDate` | sổ đăng ký | ngày ký số đọc trong PDF (nếu đọc được) không trước ngày sổ ghi và không trễ quá 14 ngày |
+| `attributes.loaiTB` | `loai_phan_loai` của sổ, không có thì tiêu đề | không rõ loại thì giữ lại |
+| riêng tư | — | qua cả bộ kiểm của kho này **và** `lib/privacy-filter.js` của bên nhận; bên nhận chặn (kể cả chặn nhầm tên hoá chất) thì giữ lại, **không lách** |
+
+**Gạch có cách hai bên (`␠-␠`, `␠–␠`, `␠—␠`) là dấu dành riêng của kho bên nhận.** Trong `data/precedents.json`,
+mô tả kiểu cũ có dạng "tên khai - mô tả sau giám định"; bộ thử `thu-sach-hai-phan` của hs-code-api
+(`scripts/do-hoi-thoai.mjs#napBoThu`) cắt ca thử đúng theo dấu đó. Mô tả của đường này là **một khối** lấy từ sổ,
+gạch trong đó chỉ là khoảng giá trị hay cặp thông số ("175°C - 180°C", "DC 9V - 2.77A"). Để nguyên thì bản ghi bị
+cắt nhầm thành ca thử hai phần (đo ở #3306: 3 ca bị cắt giữa thông số điện, bộ thử lệch 1.815 → 1.818). Tool viết
+liền gạch (`175°C-180°C`), không đổi chữ nào.
+
+Không tự suy `girRule` / `confusedWith`. Bản ghi kho không ghi năm mà trùng số + mã thì coi là đã có.
+Mọi thông báo không vào lô nằm trong báo cáo `BAO-CAO-customs-gov-goi-NNN.md` kèm lý do (mã lý do
+ở `LY_DO_GIU`, `tools/lib/lo-noi-dung-tb.mjs`). Sai ở đâu thì sửa tool + thêm ca vào
+`tools/test/test-lo-noi-dung-tb.mjs`, không sửa tay tệp lô.
 
 ## Điền tên hàng vào `ten` của thông báo mang tên giả (issue #1326)
 
