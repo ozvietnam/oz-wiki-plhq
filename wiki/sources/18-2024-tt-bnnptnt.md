@@ -59,3 +59,4 @@ Thông tư ban hành Danh mục thuốc thú y được phép lưu hành và Dan
 - [[summary/khung-kiem-tra-chuyen-nganh-2026]]
 - [[sources/01-2024-tt-bnnptnt|01/2024/TT-BNNPTNT]]
 - [[sources/79-2015-qh13|79/2015/QH13]]
+- [[sources/89-2026-tt-bnnmt|89/2026/TT-BNNMT]] *(bãi bỏ Điều 1 từ `15/02/2027`)*

@@ -112,3 +112,4 @@ tags:
 - [[sources/12-2020-tt-bnnptnt]]
 - [[sources/02-vbhn-bnnptnt-2021]]
 - [[sources/22-2026-tt-bnnmt]]
+- [[sources/89-2026-tt-bnnmt]] *(thay thế toàn bộ khung `13/2016/TT-BNNPTNT` từ `15/02/2027`)*

@@ -1,6 +1,6 @@
 # Ngữ cảnh hoạt động hiện tại — `oz-wiki-plhq`
 
-- **Cập nhật:** `23/12/2026` · **Nhánh gốc:** `main` · **Sổ đăng ký:** `3.660` văn bản (`849` `.dieu.jsonl`, `940` trang wiki, `12.918` mục `bit768`, `113` `.dream.json`, `245` `sua-doi-dieu`, `0` `THIEU_VAN_BAN`).
+- **Cập nhật:** `23/12/2026` · **Nhánh gốc:** `main` · **Sổ đăng ký:** `3.663` văn bản (`852` `.dieu.jsonl`, `943` trang wiki, `113` `.dream.json`, `246` `sua-doi-dieu`, `0` `THIEU_VAN_BAN`).
 - **Tài liệu chuẩn song hành:** [LO-TRINH-HIEN-HANH.md](LO-TRINH-HIEN-HANH.md) · [roadmap.md](roadmap.md) (5 tầng nguồn lực) · [SO-DO-HE-THONG.md](SO-DO-HE-THONG.md).
 
 ## Kết quả mới nhất đã thu hoạch
@@ -9,6 +9,7 @@
 
 - **Xử lý lô `15` thẻ `[miss]` (`#1274..#1288`, đã gộp `#1291`):** đối chiếu nguồn A nạp `9` văn bản quy phạm & hợp nhất (`107/2018/NĐ-CP`, `01/2025/NĐ-CP` `#1274`, `02/2026/NĐ-CP` `#1276`, `118/2025/NĐ-CP` `#1278` + `367/2025/NĐ-CP` + `309/2026/NĐ-CP`, `141/2026/NĐ-CP` + `441/2026/NĐ-CP` + `74/2026/VBHN-NĐ-BTC` `#1287`), trích đủ `424` mục `.dieu.jsonl`, `5` tệp `sua-doi-dieu`, `9` trang wiki nguồn, nhúng gia tăng `bit768` lên `12.875` mục (`+95` mới, `+11` cập nhật), vá xếp hạng `HET_HIEU_LUC_MOT_PHAN` (`33/2014`); đưa `11` mục ngoài phạm vi / sai ký hiệu (`01/2026`, `26/2022`, `129/2025`, `219/2025`, `72/2026/VBHN-TT-BTC`, `87/102/123..126/2025/UBTVQH15`) vào `data/radar-bo-qua.json`.
 
+- **Nạp trọn bộ `3` văn bản Issue `#1320` (radar `22/12`):** `76/2026/VBHN-NĐ-BTC` (OCR `42` tr., `118` điều, hợp nhất `46/2020` & `437/2026/NĐ-CP` ACTS), `89/2026/TT-BNNMT` (`92` điều, hiệu lực `15/02/2027` thay `13/2016`, `18/2018`, `12/2020` và bãi Điều 1 `18/2024`, Điều 27 `09/2025`, Điều 14 `22/2026` kèm `sua-doi-dieu`), `141/2026/VBHN-TT-BXD` (`403` tr. QCVN đường sắt hợp nhất `87/2026/TT-BXD`), kèm `3` trang wiki liên kết hai chiều.
 - **Thu hoạch `#438` (`soat-sua-doi-va-tac-dong-16g-1222`, `2.725/2.730 = 99,8%`, `6/6` bẫy, `0` PII/OCR):** rà `5` ứng viên cạnh `quan_he` thiếu còn lại -> bổ sung `thay_the` `154/2005/NĐ-CP`, `06/2003/NĐ-CP`, `40/2007/NĐ-CP` vào `08-2015-nd-cp.yaml` theo Điều 110 khoản 2 (`83/2026`, `13/2020`, `41/2026` là dẫn chiếu); đăng ký mở giờ `#463`, `#464` (`kiem-wiki-nguon-a` `381 + 381` trang) trên `.131`.
 - **Thu hoạch `#436` (`soat-tb-tchq-noi-dung-16g-1222-v3`, `988/988 = 100%`, `6/6` bẫy, `0` PII):** giữ chứng cứ `936/988` OCR cũ đối chứng `#232`.
 - **Khép `8/8` `soat-con-lai` (`#416..#423`, `10.087/10.128 = 99,6%`, `48/48` bẫy) & `#435` (`bit768` `+38` -> `12.780`, sau nâng `12.918`):** bác `33/33` cảnh báo giả `norm-graph`; thu hoạch xong `#398..#402`, `#289`, `#368..#373`.
