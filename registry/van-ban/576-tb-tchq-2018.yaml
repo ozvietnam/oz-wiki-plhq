@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: KIEM_TRA_XAC_DINH_LAI
 loai_phan_loai_can_cu: proxy_ket_qua_phan_loai_title
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (4810.31.39)
+ten: Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Giấy lót trong, đã tráng lớp ngoài, dạng cuộn không in - Giấy kraft đã tráng phủ hai mặt bằng hợp chất vô cơ, làm toàn bộ từ bột giấy đã tẩy trắng có hàm lượng bột giấy từ gỗ thu được từ quá trình hóa học trên 95% so với tổng lượng bột giấy…, mã số 4810.31.39)
 co_quan: TCHQ
 ngay_ban_hanh: '2018-01-29'
 hieu_luc_tu: '2018-01-29'
@@ -24,4 +24,5 @@ nguon:
     truy_cap: '2026-11-21'
   - url: https://files.customs.gov.vn/DA_NANG/Uploads/65e32243-11bf-4695-985d-c1563e8c13ba/556-599%20TB-TCHQ%20TB%20v%E1%BB%81%20k%E1%BA%BFt%20qu%E1%BA%A3%20x%C3%A1c%20%C4%91%E1%BB%8Bnh%20tr%C6%B0%E1%BB%9Bc%20m%C3%A3%20s%E1%BB%91.tif
     truy_cap: '2026-11-21'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-069.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

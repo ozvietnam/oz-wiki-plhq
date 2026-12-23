@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: KIEM_TRA_XAC_DINH_LAI
 loai_phan_loai_can_cu: proxy_ket_qua_phan_loai_title
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (2106.90.59)
+ten: 'Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Sinh Tố chanh - Lemon Smoothie, đóng gói: 2kg/chai, 6 chai/hộp, công bố số: 30716/2017/ATTP-XNCB - Chế phẩm thực phẩm không chứa cồn, thành phần chính có chứa: Đường, nước ép quả Chanh, nước,..., dạng lỏng sánh. Thường dùng để chế biến đồ…, mã số 2106.90.59)'
 co_quan: TCHQ
 ngay_ban_hanh: '2019-01-01'
 hieu_luc_tu: '2019-01-01'
@@ -21,4 +21,5 @@ xac_minh:
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/tchq-4326-2019
     truy_cap: '2026-02-25'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-015.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: XAC_DINH_TRUOC
 loai_phan_loai_can_cu: title_xac_dinh_truoc
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (3817.00.00)
+ten: Thông báo về sửa đổi, thay thế Thông báo kết quả xác định trước mã số (BARREL FREEZE; Dầu máy lạnh Alkyl Benzen, mã số 3817.00.00)
 co_quan: TCHQ
 ngay_ban_hanh: '2024-07-12'
 hieu_luc_tu: '2024-07-12'
@@ -24,4 +24,5 @@ nguon:
     truy_cap: '2026-11-15'
   - url: https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2024/7/16/3408.pdf
     truy_cap: '2026-11-15'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ tệp chi tiết data/customs/processed/tracuuhs-detail-2026-10-10.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co
