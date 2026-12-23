@@ -13,7 +13,7 @@ nguon:
     truy_cap: '2026-10-04'
   - url: https://thuvienphapluat.vn/van-ban/Xuat-nhap-khau/Quyet-dinh-1182-QD-BCT-2021-Danh-muc-hang-nhap-khau-thuc-hien-kiem-tra-chuyen-nganh-470522.aspx
     truy_cap: '2026-07-02'
-  - url: https://moit.gov.vn/upload/2005517/20210708/_VB_1618196562528_VB_1182%20QÐ.signed.pdf
+  - url: https://moit.gov.vn/upload/2005517/20210708/_VB_1618196562528_VB_1182%20Q%C3%90.signed.pdf
     truy_cap: '2026-10-04'
   - url: https://congbao.chinhphu.vn/van-ban/thong-tu-so-28-2026-tt-bct-469681.htm
     truy_cap: '2026-10-04'
@@ -27,14 +27,14 @@ trich_dan_trong_bieu_thue: 249
 danh_muc_hs:
   tep: danh-muc/1182-qd-bct-2021.csv
   phien_ban_ahtn: AHTN_2017
-  nguon: https://moit.gov.vn/van-ban-phap-luat/van-ban-dieu-hanh/quyet-dinh-ve-viec-ban-hanh-danh-muc-cac-mat-hang-nhap-khau-.html
+  nguon: https://moit.gov.vn/upload/2005517/20210708/_VB_1618196562528_VB_1182%20Q%C3%90.signed.pdf
   trich_boi: tho-bo-ba-01@ozvietnam
   ngay: '2026-12-22'
   da_doi_chieu: true
   ghi_chu: 'Đã đối chiếu 100 phần trăm từng dòng trên ảnh quét ký đóng dấu bậc A Bộ Công Thương (40 trang, raw/download/moit.gov.vn/1182-qd-bct.pdf, sha256: 0cc1df2e2ae690d404286698fe05a97be8f7852f3e51679544f8051066ce9855): chỉ trích Phụ lục 1 (chất lượng sản phẩm hàng hóa nhóm 2 theo TT 36/2019/TT-BCT, còn hiệu lực, trang PDF 5–13; trang 1–3 Quyết định, trang 4 & 14 trống). Đã xác nhận vị trí và BỎ KHÔNG TRÍCH Phụ lục 2 (ATTP, từ trang PDF 15–32 — hết hiệu lực từ 17-07-2026 theo khoản 2 Điều 4 TT 28/2026/TT-BCT) và Phụ lục 3 (hiệu suất năng lượng, từ trang PDF 33–40 — bị QĐ 1725/QĐ-BCT thay từ 01-07-2024 theo khoản 2 Điều 3). Tổng 148 dòng / 141 mã 8 số duy nhất (0 mã cha 4/6 số thừa); sửa 2 lỗi ký hiệu nhiệt độ/góc trên trang 7 (115oC -> 115°C tại 84031000, 25o đến 90o -> 25° đến 90° tại 84253100); bổ sung đầy đủ dieu_kien theo cột Tiêu chuẩn, quy chuẩn kỹ thuật kèm đủ 6 chú thích chân trang (1–6) và căn cứ TT 36/2019/TT-BCT (0 QCVN trong dan_chieu); điền chính xác cột trang (5–13) và chuẩn hóa CSV thuần LF. Giữ nguyên văn 22 mã Case B AHTN_2017 ngoài biểu thuế AHTN_2022 (22/22 đã có ánh xạ trong registry/phien-ban-bieu-thue-mapping.yaml): 36030010, 36030020, 36030090, 84798939, 84798940, 85013140, 85013222, 85013300, 85015300, 85043416, 85171200, 85318010, 85364190, 85444298, 94051091, 94051092, 94051099, 94054020, 94054040, 94054060, 94054099, 94056090.'
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'tình trạng hiện tại (soát 14-11-2026): (1) Điều 4 khoản 2 TT 28/2026/TT-BCT (PDF Công báo số 328 ngày 14-06-2026, lớp chữ) chấm dứt Khoản 1 Điều 2 và Phụ lục 2 từ 17-07-2026; (2) QĐ 1725/QĐ-BCT Điều 3 khoản 2 thay Phụ lục II từ 01-07-2024; (3) đã đọc toàn văn TT 33/2026/TT-BCT trên nguồn A (PDF Công báo số 406 ngày 17-07-2026, lớp chữ, URL congbaocdn ở nguon) — Điều 6 chỉ hết hiệu lực TT 41/2023/TT-BCT; toàn văn không nhắc số hiệu 1182/QĐ-BCT và không có điều khoản bãi/thay Phụ lục 1. Kết luận: Phụ lục 1 vẫn còn hiệu lực → giữ HET_HIEU_LUC_MOT_PHAN. Khung NĐ 37/2026/NĐ-CP bỏ khái niệm «nhóm 2» từ 01-07-2026 nhưng không có điều khoản bãi tường minh Phụ lục 1 QĐ 1182.'
+  pham_vi: 'tình trạng hiện tại (soát 14-11-2026, cập nhật đối chiếu 22-12-2026): Điều 3 khoản 2 QĐ 1182/QĐ-BCT thay thế QĐ 1325A/QĐ-BCT (ngày 20-05-2019, chưa mở mục riêng trong sổ). (1) Điều 4 khoản 2 TT 28/2026/TT-BCT (PDF Công báo số 328 ngày 14-06-2026, lớp chữ) chấm dứt Khoản 1 Điều 2 và Phụ lục 2 từ 17-07-2026; (2) QĐ 1725/QĐ-BCT Điều 3 khoản 2 thay Phụ lục III (tức Phụ lục 3 về hiệu suất năng lượng của QĐ 1182/QĐ-BCT) từ 01-07-2024; (3) đã đọc toàn văn TT 33/2026/TT-BCT trên nguồn A (PDF Công báo số 406 ngày 17-07-2026, lớp chữ, URL congbaocdn ở nguon) — Điều 6 chỉ hết hiệu lực TT 41/2023/TT-BCT; toàn văn không nhắc số hiệu 1182/QĐ-BCT và không có điều khoản bãi/thay Phụ lục 1. Kết luận: Phụ lục 1 vẫn còn hiệu lực → giữ HET_HIEU_LUC_MOT_PHAN. Lưu ý liên đới: khung NĐ 37/2026/NĐ-CP bỏ khái niệm «nhóm 2» từ 01-07-2026 và văn bản dẫn chiếu ở Phụ lục 1 là TT 36/2019/TT-BCT đã chuyển HET_HIEU_LUC từ 2026-07-01 theo Điều 18 khoản 2 điểm b TT 34/2026/TT-BCT (ngày 30-06-2026), nhưng chưa có điều khoản bãi tường minh Phụ lục 1 QĐ 1182.'
   hieu_luc_da_doi_chieu: true
   ngay: '2026-11-14'
   boi: tho-cursor-01@ozvietnam
@@ -51,7 +51,7 @@ xac_minh:
     - dieu: 4
       noi_dung: 'Điều 4. Chánh Văn phòng Bộ, Vụ trưởng các Vụ: Khoa học và Công nghệ, Tiết kiệm năng lượng và Phát triển bền vững, Cục trưởng các Cục: Kỹ thuật an toàn và Môi trường công nghiệp, Hóa chất, Thủ trưởng các đơn vị thuộc Bộ Công Thương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./.'
       trang_pdf: 3
-ghi_chu: 'HET_HIEU_LUC_MOT_PHAN: Phụ lục 2 (ATTP) hết từ 17-07-2026 theo TT 28/2026; Phụ lục II đã được QĐ 1725/QĐ-BCT thay từ 01-07-2024; Phụ lục 1 (chất lượng nhóm 2) còn hiệu lực — đã soát toàn văn TT 33/2026/TT-BCT (Công báo số 406) ngày 14-11-2026, không thấy điều khoản bãi PL1 (OZV-792). Biểu thuế dẫn 249 mã. Chưa trích CSV Phụ lục 1 (PDF moit 40 trang bảng xoay ngang) — việc OCR để thẻ con riêng. GHI CHÚ NGHIỆP VỤ: [PL2] ATTP · [PL1] chất lượng nhóm 2.'
+ghi_chu: 'HET_HIEU_LUC_MOT_PHAN: Điều 3 khoản 2 thay thế QĐ 1325A/QĐ-BCT (20-05-2019, chưa mở mục riêng trong sổ). Phụ lục 2 (ATTP) hết từ 17-07-2026 theo khoản 2 Điều 4 TT 28/2026/TT-BCT; Phụ lục III (tức Phụ lục 3 về hiệu suất năng lượng) đã được QĐ 1725/QĐ-BCT (Điều 3 khoản 2) thay từ 01-07-2024; Phụ lục 1 (chất lượng nhóm 2) còn hiệu lực — đã soát toàn văn TT 33/2026/TT-BCT (Công báo số 406) ngày 14-11-2026, không thấy điều khoản bãi PL1 (OZV-792), lưu ý TT 36/2019/TT-BCT được dẫn chiếu tại Phụ lục 1 đã chuyển HET_HIEU_LUC từ 2026-07-01 theo Điều 18 khoản 2 điểm b TT 34/2026/TT-BCT. Biểu thuế dẫn 249 mã. Đã trích và đối chiếu 148/148 dòng Phụ lục 1 (141 mã HS 8 số duy nhất, trang PDF 5–13) từ PDF ký số moit.gov.vn 40 trang vào danh-muc/1182-qd-bct-2021.csv (2026-12-22). GHI CHÚ NGHIỆP VỤ: [PL2] ATTP · [PL1] chất lượng nhóm 2.'
 toan_van:
   - raw/download/moit.gov.vn/1182-qd-bct.pdf
   - raw/ocr/1182-qd-bct-2021.ocr.txt
