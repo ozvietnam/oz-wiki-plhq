@@ -1,4 +1,4 @@
-# Quan hệ cũ – mới giữa các văn bản — 2026-12-22
+# Quan hệ cũ – mới giữa các văn bản — 2026-12-23
 
 Mũi tên đi từ văn bản MỚI tới văn bản bị tác động. Sinh tự động bằng `node tools/dung.mjs`.
 
@@ -231,6 +231,7 @@ flowchart LR
   n_103_2006_N__CP["103/2006/NĐ-CP<br/>hết hiệu lực"]
   n_66_2026_TT_BKHCN["66/2026/TT-BKHCN<br/>còn hiệu lực"]
   n_05_2017_N__CP["05/2017/NĐ-CP<br/>hết hiệu lực một phần"]
+  n_76_2026_VBHN_N__BTC["76/2026/VBHN-NĐ-BTC<br/>còn hiệu lực"]
   n_76_VBHN_VPQH["76-VBHN/VPQH<br/>còn hiệu lực"]
   n_105_2016_QH13["105/2016/QH13<br/>còn hiệu lực"]
   n_28_2018_QH14["28/2018/QH14<br/>hết hiệu lực"]
@@ -388,6 +389,8 @@ flowchart LR
   n_74_2023_N__CP -->|sửa đổi Khoản 2, khoản 5 và bổ sung khoản 5a Điều 39; Điều 40; Điều 41; điểm a khoản 2 Điều 99; bổ sung điểm a1 khoản 2 Điều 100; khoản 3 Điều 110; thay thế Mẫu số 42, 43, 44, 47, 48, 57, 58 (riêng khoản 7 Điều 1 hiệu lực từ 11-10-2024) từ 2023-11-27| n_58_2017_N__CP
   n_74_2023_N__CP -->|sửa đổi sửa đổi, bổ sung một số điều và thay thế Mẫu số 01, 03, 04, 05 Phụ lục từ 2023-11-27| n_29_2017_N__CP
   n_74_2023_N__CP -->|bãi bỏ Điều 3, khoản 6 và khoản 7 Điều 4 từ 2023-11-27| n_69_2022_N__CP
+  n_76_2026_VBHN_N__BTC -->|hợp nhất| n_46_2020_N__CP
+  n_76_2026_VBHN_N__BTC -->|hợp nhất| n_437_2026_N__CP
   n_76_VBHN_VPQH -->|hợp nhất| n_105_2016_QH13
   n_76_VBHN_VPQH -->|hợp nhất| n_28_2018_QH14
   n_76_VBHN_VPQH -->|hợp nhất| n_44_2024_QH15
@@ -547,6 +550,8 @@ flowchart LR
   n_30_2014_TT_BNNPTNT["30/2014/TT-BNNPTNT<br/>hết hiệu lực"]
   n_140_VBHN_TT_BCT["140/VBHN-TT-BCT<br/>còn hiệu lực"]
   n_68_2026_TT_BCT["68/2026/TT-BCT<br/>còn hiệu lực"]
+  n_141_2026_VBHN_TT_BXD["141/2026/VBHN-TT-BXD<br/>còn hiệu lực"]
+  n_87_2026_TT_BXD["87/2026/TT-BXD<br/>chưa có hiệu lực"]
   n_142_2026_VBHN_TT_BCT["142/2026/VBHN-TT-BCT<br/>còn hiệu lực"]
   n_36_2019_TT_BCT["36/2019/TT-BCT<br/>hết hiệu lực"]
   n_34_2026_TT_BCT["34/2026/TT-BCT<br/>còn hiệu lực"]
@@ -717,6 +722,7 @@ flowchart LR
   n_80_2026_VBHN_TT_BXD["80/2026/VBHN-TT-BXD<br/>còn hiệu lực"]
   n_82_2026_VBHN_TT_BCT["82/2026/VBHN-TT-BCT<br/>còn hiệu lực"]
   n_6266_Q__BCA["6266/QĐ-BCA<br/>chưa xác minh"]
+  n_89_2026_TT_BNNMT["89/2026/TT-BNNMT<br/>chưa có hiệu lực"]
   n_89_2026_TT_BXD["89/2026/TT-BXD<br/>chưa có hiệu lực"]
   n_90_2026_N__CP["90/2026/NĐ-CP<br/>còn hiệu lực"]
   n_95_2026_VBHN_TT_BCT["95/2026/VBHN-TT-BCT<br/>còn hiệu lực"]
@@ -848,6 +854,7 @@ flowchart LR
   n_139_2026_VBHN_TT_BCT -->|hợp nhất| n_74_2026_TT_BCT
   n_14_2024_TT_BNNPTNT -->|thay thế từ 2024-12-15| n_30_2014_TT_BNNPTNT
   n_140_VBHN_TT_BCT -->|hợp nhất| n_68_2026_TT_BCT
+  n_141_2026_VBHN_TT_BXD -->|hợp nhất| n_87_2026_TT_BXD
   n_142_2026_VBHN_TT_BCT -->|bãi bỏ từ 2026-07-01| n_36_2019_TT_BCT
   n_142_2026_VBHN_TT_BCT -->|bãi bỏ Điều 10 từ 2026-07-01| n_38_2025_TT_BCT
   n_142_2026_VBHN_TT_BCT -->|hợp nhất| n_34_2026_TT_BCT
@@ -1084,6 +1091,12 @@ flowchart LR
   n_84_2025_TT_BNNMT -->|sửa đổi điểm b khoản 4 Điều 27 từ 2026-01-01| n_16_2025_TT_BNNMT
   n_84_2025_TT_BNNMT -->|bãi bỏ Điều 3 từ 2026-01-01| n_22_2023_TT_BNNPTNT
   n_84_2025_TT_BNNMT -->|bãi bỏ Chương II, Điều 21–23 Mục 3 Chương III, Phụ lục I và Phụ lục II từ 2026-01-01| n_16_2025_TT_BNNMT
+  n_89_2026_TT_BNNMT -->|thay thế từ 2027-02-15| n_13_2016_TT_BNNPTNT
+  n_89_2026_TT_BNNMT -->|thay thế từ 2027-02-15| n_18_2018_TT_BNNPTNT
+  n_89_2026_TT_BNNMT -->|thay thế từ 2027-02-15| n_12_2020_TT_BNNPTNT
+  n_89_2026_TT_BNNMT -->|bãi bỏ Điều 1 (Danh mục thuốc thú y được phép lưu hành và cấm sử dụng tại Việt Nam) từ 2027-02-15| n_18_2024_TT_BNNPTNT
+  n_89_2026_TT_BNNMT -->|bãi bỏ Điều 27 (quy định phân quyền, phân cấp, phân định thẩm quyền về thuốc thú y) từ 2027-02-15| n_09_2025_TT_BNNMT
+  n_89_2026_TT_BNNMT -->|bãi bỏ Điều 14 (sửa đổi TT 13/2016/TT-BNNPTNT về quản lý thuốc thú y) từ 2027-02-15| n_22_2026_TT_BNNMT
   n_89_2026_TT_BXD -->|bãi bỏ toàn bộ từ 2027-07-01| n_04_2023_TT_BXD
   n_90_2024_N__CP -->|sửa đổi Bổ sung 14 chất vào Danh mục II và 01 chất vào Danh mục III tại Phụ lục ban hành kèm theo Nghị định 57/2022/NĐ-CP từ 2024-07-17| n_57_2022_N__CP
   n_90_2026_N__CP -->|thay thế từ 2026-05-15| n_117_2020_N__CP
