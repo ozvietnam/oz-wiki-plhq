@@ -15,21 +15,25 @@ nguon:
     truy_cap: '2026-10-04'
   - url: https://congbaocdn.chinhphu.vn/180507251028987904/2026/9/23/470460-1789953490_v1_1790125719_signed.pdf
     truy_cap: '2026-10-04'
+  - url: https://congbaocdn.chinhphu.vn/180507251028987904/2026/8/6/470172-1785984683_v1_1786011367_signed.pdf
+    truy_cap: '2026-12-24'
+  - url: https://congbaocdn.chinhphu.vn/180507251028987904/2026/10/16/470692-1792050768_v1_1792145033_signed.pdf
+    truy_cap: '2026-12-24'
 trich_dan_trong_bieu_thue: 1964
 danh_muc_hs:
   tep: danh-muc/08-2023-tt-bct.csv
   phien_ban_ahtn: AHTN_2022
-  nguon: https://congbaocdn.chinhphu.vn/180507251028987904/2026/9/23/470460-1789953490_v1_1790125719_signed.pdf
-  trich_boi: cursor-agent@ozvietnam
-  ngay: '2026-11-24'
+  nguon: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/3/39178/44425-1-2023663-66408-2023-tt-bct.pdf
+  trich_boi: 5060-agy@ozvietnam
+  ngay: '2026-12-24'
   da_doi_chieu: true
-  ghi_chu: 'Đã đối chiếu người thứ hai (2026-11-24) dòng-by-dòng với PDF Công báo số 663+664: chuẩn hóa 427 dòng lá trên 5 Phụ lục I–V (loại bỏ 38 dòng tiêu đề nhóm cha khi đã chi tiết mã con 6/8 số theo nguyên tắc áp dụng, bổ sung mã 4813.20.22 tại Phụ lục IV, tách rõ dieu_kien Mục I–II đã hết hiệu lực từ 05-09-2026 với Mục III thiết bị y tế 9018–9022 còn chuyển tiếp đến 31-12-2026 tại Phụ lục I và phạm vi tạm ngừng TNTX hàng đã qua sử dụng tại Phụ lục II). Đối chiếu lại canh_bao_ma (2026-11-26) với PDF Công báo số 663+664 (raw/download/congbaocdn.chinhphu.vn/08-2023-tt-bct.pdf): cả 3 mã đều in nguyên văn trong PDF gốc (Case B, giữ nguyên văn CSV) — 4019.99.99 (Phụ lục I, trang PDF 4 / Công báo tr.20, lỗi in của Bộ từ 4016.99.99), 8539.22.92 (Phụ lục I, trang PDF 13 / Công báo tr.29, mã AHTN 2017), 4015.19.00 (Phụ lục II, trang PDF 18 / Công báo tr.34, cột 4015|19|00, mã AHTN 2017).'
+  ghi_chu: 'Đã lọc lại theo hiệu lực từng phụ lục (2026-12-24, đối chiếu Công báo 663+664, 465, 521, 555 và 43/2023/TT-BCT): giữ 32 dòng (22 mã HS duy nhất, 0 mã ngoài biểu thuế) gồm 5 dòng Mục III Phụ lục I (nhóm 9018–9022 thiết bị y tế đã qua sử dụng cấm nhập khẩu chuyển tiếp đến hết 31-12-2026 theo khoản 3 Điều 21 TT 48/2026/TT-BCT, từ 01-01-2027 thực hiện theo Mục II.7 Phụ lục I NĐ 292/2026/NĐ-CP), 13 dòng Phụ lục III (thóc, gạo xuất khẩu nhóm 10.06 tiếp tục thực hiện theo khoản 4 Điều 17 TT 65/2026/TT-BCT) và 14 dòng Phụ lục V (máy móc, thiết bị chuyên ngành thuốc lá 84224000, 84232010, 84781010, 84789000 còn hiệu lực). Đã loại bỏ 209 dòng Mục I–II Phụ lục I (bãi bỏ từ 05-09-2026 bởi điểm c khoản 3 Điều 20 TT 48/2026/TT-BCT, chuyển sang 48/2026/TT-BCT), 149 dòng Phụ lục II (bãi bỏ từ 05-09-2026 bởi điểm c khoản 2 Điều 6 TT 41/2026/TT-BCT, chuyển sang 41/2026/TT-BCT) và 37 dòng Phụ lục IV (bãi bỏ từ 12-02-2024 bởi khoản 1 Điều 6 TT 43/2023/TT-BCT, chuyển sang Phụ lục 16 43/2023/TT-BCT).'
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'PDF Công báo số 663+664 ngày 14-04-2023 (lớp chữ): Điều 3 khoản 1 hiệu lực 16-05-2023; tình trạng hiện tại: Điều 20 khoản 3 điểm c TT 48/2026/TT-BCT (PDF Công báo số 521 ngày 23-09-2026) bãi bỏ khoản 1 Điều 1 và Phụ lục I từ 05-09-2026; Điều 21 khoản 3 cho danh mục thiết bị y tế đã qua sử dụng cấm nhập khẩu (Phụ lục I TT 12/2018 sửa bởi Phụ lục I TT 08/2023) tiếp tục thực hiện đến hết 31-12-2026'
+  pham_vi: 'Đối chiếu bản gốc bậc A theo từng Phụ lục I–V (PDF Công báo 663+664 ngày 14-04-2023, 43/2023/TT-BCT, Công báo 465 TT 41/2026/TT-BCT, Công báo 521 TT 48/2026/TT-BCT, Công báo 555 TT 65/2026/TT-BCT và 73/2026/VBHN-TT-BCT ngày 14-09-2026): (1) Khoản 1 Điều 1 và Phụ lục I bị bãi bỏ từ 05-09-2026 theo điểm c khoản 3 Điều 20 TT 48/2026/TT-BCT, riêng Mục III Phụ lục I (thiết bị y tế đã qua sử dụng nhóm 9018–9022) chuyển tiếp đến hết 31-12-2026 theo khoản 3 Điều 21 TT 48/2026/TT-BCT (từ 01-01-2027 áp dụng Mục II.7 Phụ lục I NĐ 292/2026/NĐ-CP); (2) Khoản 2 Điều 1 và Phụ lục II bị bãi bỏ từ 05-09-2026 theo điểm c khoản 2 Điều 6 TT 41/2026/TT-BCT; (3) Khoản 1 Điều 2 và Phụ lục III (thóc, gạo xuất khẩu nhóm 10.06) tiếp tục thực hiện theo khoản 4 Điều 17 TT 65/2026/TT-BCT; (4) Khoản 2 Điều 2 và Phụ lục IV bị bãi bỏ từ 12-02-2024 theo khoản 1 Điều 6 TT 43/2023/TT-BCT (thay bằng Phụ lục 16 TT 43/2023/TT-BCT); (5) Khoản 3 Điều 2 và Phụ lục V (máy móc, thiết bị chuyên ngành thuốc lá) tiếp tục còn hiệu lực. Do Phụ lục III và Phụ lục V vẫn còn hiệu lực sau 31-12-2026 nên giữ tinh_trang HET_HIEU_LUC_MOT_PHAN và gỡ het_hieu_luc_tu cấp văn bản.'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-11-21'
-  boi: tho-bo-ba-01@ozvietnam
+  ngay: '2026-12-24'
+  boi: 5060-agy@ozvietnam
   dieu_khoan:
     - dieu: 1
       khoan: 1
@@ -66,11 +70,10 @@ xac_minh:
       noi_dung: 'Trong quá trình thực hiện Thông tư này, nếu có phát sinh vướng mắc, thương nhân, các cơ quan, tổ chức, cá nhân có liên quan phản ánh bằng văn bản về Bộ Công Thương để được xử lý./.'
       trang_pdf: 2
       sha256_pdf: 9e2a89116293aaa62d3ca204de6214ffe79379539146c01743328f8e47187884
-ghi_chu: 'Nhập từ hs-code-api data/legal-docs.json (văn bản được dẫn trong cột chính sách của biểu thuế, 1964 mã HS). Tiêu đề đã đối chiếu (vbpl.vn). Tệp trên datafiles.chinhphu.vn mang tên 03-bct.signed.pdf nhưng gắn tại trang vanban.chinhphu.vn docid=207706 (trích yếu Thông tư 08/2023/TT-BCT). PDF ký số dạng ảnh, chưa OCR. Nhập từ hs-code-api data/legal-docs.json (1964 mã HS). File datafiles cũ tên 03-bct.signed.pdf là cùng văn bản 08/2023. HET_HIEU_LUC_MOT_PHAN + het_hieu_luc_tu 31-12-2026: khoản 1 Điều 1 và Phụ lục I bị bãi từ 05-09-2026 nhưng nội dung danh mục TB YT đã qua sử dụng còn chuyển tiếp đến hết 31-12-2026 (Điều 21 khoản 3 TT 48/2026); các khoản/phụ lục khác của TT 08/2023 (sửa PL II, sửa 41/2019…) chưa bị 48/2026 bãi hết. Tra 17-11-2026: không có TT-BCT mới thay riêng phần chuyển tiếp TB YT — sau 31-12-2026 quản lý theo pháp luật chuyên ngành y tế (theo Điều 21 khoản 3 TT 48/2026); thay thế khung chính đã ghi chiều đi trên 48-2026-tt-bct.yaml. Tra lại 19-11-2026: xác nhận — không có TT-BCT thay riêng phần chuyển tiếp, hết hạn đúng kỳ 31-12-2026. Tra lại 20-11-2026: xác nhận — chưa có TT-BCT thay phần chuyển tiếp TB YT đã qua sử dụng (tra vanban.chinhphu.vn 50 VB mới nhất 11–17/11/2026, Công báo số 584 ngày 20/11/2026 mục BCT, moit.gov.vn/van-ban-phap-luat tháng 11/2026; TT-BCT mới nhất là 70/2026/TT-BCT ngày 31/10/2026 về định mức kiểm toán năng lượng, không liên quan). Tra lại ngày 21/12/2026: xác nhận chưa có TT-BCT mới thay riêng phần chuyển tiếp thiết bị y tế đã qua sử dụng (tra https://vanban.chinhphu.vn/?pageid=27160&classid=1&orggroupid=4 đến 20/12/2026, https://congbao.chinhphu.vn/cac-van-ban-moi-ban-hanh.rss đến Công báo số 651 ngày 21/12/2026 và https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy đến 18/12/2026 — các TT-BCT mới nhất 81/2026/TT-BCT ngày 15/12/2026 về chứng chỉ quản lý năng lượng, 80/2026/TT-BCT và 78/2026/TT-BCT ngày 30/11/2026 đều không liên quan; hết hạn chuyển tiếp đúng kỳ 31-12-2026 theo khoản 3 Điều 21 TT 48/2026/TT-BCT).'
+ghi_chu: 'Hiệu lực theo từng Phụ lục I–V (đã hợp nhất tại 73/2026/VBHN-TT-BCT ngày 14-09-2026, gỡ het_hieu_luc_tu cấp văn bản ngày 24-12-2026 để Phụ lục III và Phụ lục V không rơi hiệu lực từ 01-01-2027): (1) Phụ lục I bị bãi bỏ từ 05-09-2026 bởi điểm c khoản 3 Điều 20 TT 48/2026/TT-BCT, riêng Mục III thiết bị y tế đã qua sử dụng (9018–9022) chuyển tiếp đến hết 31-12-2026 theo khoản 3 Điều 21 TT 48/2026/TT-BCT và từ 01-01-2027 áp dụng Mục II.7 Phụ lục I NĐ 292/2026/NĐ-CP; (2) Phụ lục II bị bãi bỏ từ 05-09-2026 bởi điểm c khoản 2 Điều 6 TT 41/2026/TT-BCT (thay bằng Phụ lục II TT 41/2026/TT-BCT); (3) Phụ lục III (thóc, gạo xuất khẩu 10.06) tiếp tục thực hiện theo khoản 4 Điều 17 TT 65/2026/TT-BCT (Công báo số 555 ngày 17-10-2026, tr.89); (4) Phụ lục IV (nguyên liệu thuốc lá, giấy cuốn điếu thuốc lá) bị bãi bỏ từ 12-02-2024 bởi khoản 1 Điều 6 TT 43/2023/TT-BCT (thay bằng Phụ lục 16 TT 43/2023/TT-BCT); (5) Phụ lục V (máy móc, thiết bị chuyên ngành thuốc lá) vẫn đang còn hiệu lực.'
 toan_van:
   - raw/download/congbaocdn.chinhphu.vn/08-2023-tt-bct.pdf
   - wiki/sources/08-2023-tt-bct.md
-het_hieu_luc_tu: '2026-12-31'
 quan_he:
   sua_doi:
     - so_hieu: 12/2018/TT-BCT
