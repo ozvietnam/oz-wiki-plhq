@@ -27,7 +27,7 @@ Tệp mã hoá UTF-8, có dòng tiêu đề, dùng dấu phẩy và ngoặc kép
 | `phu_luc` | | `Phụ lục I`, `Phụ lục II`…; phụ lục không đánh số thì ghi `Phụ lục` |
 | `loai_tac_dong` | có | `KIEM_TRA_ATTP`, `KIEM_TRA_CHAT_LUONG`, `KIEM_DICH_DONG_VAT`, `KIEM_DICH_THUC_VAT`, `GIAY_PHEP`, `CAM_NHAP_KHAU`, `CAM_XUAT_KHAU`, `CONG_BO_HOP_QUY`, `DANG_KY_LUU_HANH`, `PHONG_VE_THUONG_MAI`, `CAT_GIAM_KIEM_TRA` (danh mục hàng **được bỏ** kiểm tra — không phải nghĩa vụ), `KHAC` |
 | `muc_rui_ro` | | `CAO`, `TRUNG_BINH`, `THAP`, nếu phụ lục ghi (khung NĐ 37/2026) |
-| `dieu_kien` | | Giới hạn phạm vi in kèm dòng, ví dụ "trừ loại…", "chỉ áp dụng với…", ký hiệu "ex". Để trống nghĩa là **toàn bộ** mã |
+| `dieu_kien` | | Giới hạn phạm vi in kèm dòng, ví dụ "trừ loại…", "chỉ áp dụng với…", ký hiệu "ex". Để trống nghĩa là **toàn bộ** mã. **Số dấu ngoặc đơn `(` và `)` phải cân bằng và không được bị cụt câu** do ngắt dòng/ngắt trang PDF (`kiemDinhDang` / `laDieuKienBiCut` chặn PR nếu vi phạm) |
 | `dan_chieu` | | Số hiệu văn bản khác chứa mã HS khi dòng **không ghi mã** mà dẫn sang. Ví dụ: 27/2026/TT-BYT ghi "Mã HS: theo 15/2024/TT-BYT". **Không được ghi mã quy chuẩn `QCVN...` vào `dan_chieu`** (QCVN phải đặt ở `dieu_kien`; `dan_chieu` chỉ ghi số hiệu văn bản pháp luật để tránh sinh điểm mù giả `DAN_CHIEU_CHUA_CO_BANG`) |
 | `trang` | | Số trang (bắt đầu từ 1) trong bản PDF ghi ở `danh_muc_hs.nguon` |
 
@@ -38,6 +38,10 @@ nghĩa vụ ngược với văn bản.
 
 Mã 4 hoặc 6 số áp cho mọi dòng thuế 8 số bắt đầu bằng mã đó, trừ khi `dieu_kien` thu hẹp lại.
 **Không tự bung ra 8 số.** Ứng dụng tự khớp theo tiền tố, và phải hiện `dieu_kien` cho người khai.
+
+**Hai cổng chặn chất lượng & hiệu lực bổ sung (`tools/kiem-tra.mjs`):**
+- **Bỏ dòng thuộc phụ lục / biện pháp đã bị bãi bỏ (`kiemPhuLucDaBaiBo`):** khi văn bản mới đang có hiệu lực bãi bỏ hoặc thay thế một phụ lục hay biện pháp cụ thể (ví dụ khoản 3 Điều 6 TT `27/2026/TT-BNNMT` bãi bỏ `KIEM_TRA_CHAT_LUONG` tại Phụ lục II và III của `01/2024/TT-BNNPTNT` từ `01-07-2026`), phải xóa các dòng hết hiệu lực khỏi `danh-muc/<slug>.csv` và ghi lịch sử cùng điều khoản chuyển tiếp ở `registry/van-ban/<slug>.yaml`. Cổng `kiemPhuLucDaBaiBo` chuẩn hóa số phụ lục La Mã/Ả Rập, tôn trọng dòng chuyển tiếp trong hạn và chặn PR nếu bảng còn dòng hết hiệu lực.
+- **Cấm `dieu_kien` bị cụt câu hoặc lệch ngoặc đơn (`kiemDinhDang` / `laDieuKienBiCut`):** chặn mọi ô `dieu_kien` lệch số dấu ngoặc đơn `(` và `)` hoặc cụt đuôi thiếu vế sau do ngắt dòng/ngắt trang PDF (ví dụ `"Trừ các sản phẩm"`, `"Trừ sản phẩm của"`, `"Trừ sản phẩm đã xử lý sử"`, `"hay chất"`).
 
 ## Khai trong sổ
 

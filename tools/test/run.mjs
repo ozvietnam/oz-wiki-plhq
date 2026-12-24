@@ -10,7 +10,7 @@ import { timDiemMu } from '../diem-mu.mjs';
 import { dungJson, veQuanHe } from '../dung.mjs';
 import { lamSachHtml } from '../nap.mjs';
 import { rutGonNhuCau, rutGonBieuThue, rutGonHangThat, rutGonVanBanBieuThue } from '../nhu-cau.mjs';
-import { docCsv, napDanhMuc, kiemDinhDang, kiemDanhMucCas, COT_CAS, CAS_LOI_IN_NGUON_A, dungChiMuc, dungChiMucTheoMa, demLa, docBieuThue } from '../lib/danh-muc.mjs';
+import { docCsv, napDanhMuc, kiemDinhDang, RE_DIEU_KIEN_CUT, laDieuKienBiCut, kiemPhuLucDaBaiBo, kiemDanhMucCas, COT_CAS, CAS_LOI_IN_NGUON_A, dungChiMuc, dungChiMucTheoMa, demLa, docBieuThue } from '../lib/danh-muc.mjs';
 
 let pass = 0;
 let fail = 0;
@@ -659,6 +659,107 @@ t('điểm mù: WIKI_NHAC_CHUA_DANG_KY nhận diện so_hieu_khac, chỉ báo s�
   !dmAliasWiki.some((d) => d.ma === 'WIKI_NHAC_CHUA_DANG_KY' && d.muc_tieu === '35/2015/TT-BYT')
   && dmAliasWiki.some((d) => d.ma === 'WIKI_NHAC_CHUA_DANG_KY' && d.muc_tieu === '999/2099/TT-BTC'),
   JSON.stringify(dmAliasWiki.filter((d) => d.ma === 'WIKI_NHAC_CHUA_DANG_KY')));
+
+// 11. Cổng #1335 (cụt dieu_kien & lệch ngoặc đơn) và cổng #1336 (phụ lục / biện pháp đã bị bãi bỏ)
+const rDkCut = soGia({
+  'dk-cut.yaml': `so_hieu: 97/2026/TT-BNNMT\nloai: THONG_TU\nten: Fixture kiểm dieu_kien bị cụt và lệch ngoặc (#1335)\nco_quan: BNNMT\ntinh_trang: CON_HIEU_LUC\nnhanh: [kiem-tra-chuyen-nganh/bnnmt]\ndanh_muc_hs: {tep: danh-muc/dk-cut.csv}\n${XM}\n`,
+});
+mkdirSync(join(rDkCut, 'danh-muc'), { recursive: true });
+writeFileSync(join(rDkCut, 'danh-muc', 'dk-cut.csv'), HEAD
+  + '02109100,Thịt muối,1,Phụ lục I,KIEM_DICH_DONG_VAT,,Trừ sản phẩm của,,17\n'
+  + '04109010,Côn trùng ăn được,1,Phụ lục I,KIEM_DICH_DONG_VAT,,Trừ sản phẩm của,,23\n'
+  + '05069000,Xương và lõi sừng,1,Phụ lục I,KIEM_DICH_DONG_VAT,,Trừ sản phẩm của,,25\n'
+  + '16042099,Cá đã chế biến,5,Phụ lục I,KIEM_DICH_DONG_VAT,,Trừ các sản phẩm,,72\n'
+  + '1301,Nhựa cánh kiến,10,Phụ lục I,KIEM_TRA_ATTP,,Áp dụng đối với trừ các mặt hàng,,215\n'
+  + '2008,Quả đã chế biến,10,Phụ lục I,KIEM_TRA_ATTP,,Trừ các mặt hàng,,216\n'
+  + '2009,Nước quả ép,10,Phụ lục I,KIEM_TRA_ATTP,,Trừ các sản phẩm,,217\n'
+  + '35040000,Pepton và dẫn xuất,10,Phụ lục I,KIEM_TRA_ATTP,,Trừ các mặt hàng,,218\n'
+  + '05080020,Vỏ sò,1,Phụ lục II,KIEM_DICH_DONG_VAT,,(Áp dụng đối với sản phẩm,,363\n'
+  + '51021900,Lông động vật mịn,1,Phụ lục II,KIEM_DICH_DONG_VAT,,Trừ sản phẩm đã xử lý sử,,387\n'
+  + '20081110,Lạc đã chế biến,3,Phụ lục II,KIEM_DICH_THUC_VAT,,"Trừ loại đóng hộp kín khí, đã pha thêm đường hay chất",,540\n'
+  + '52021000,Phế liệu sợi bông,1,Phụ lục I,KIEM_DICH_THUC_VAT,,Trừ phế liệu chỉ,,120\n');
+const itemDkCut = napDanhMuc(napSo(rDkCut), rDkCut)[0];
+const loiDkCut = kiemDinhDang(itemDkCut);
+const dongCoLoiDk = new Set(loiDkCut.map((m) => Number(m.match(/:(\d+)/)?.[1])));
+t('cổng #1335: bắt đủ 8/8 mẫu gốc #1335 + 3 mẫu cụt Phụ lục II, không báo giả "Trừ phế liệu chỉ"',
+  RE_DIEU_KIEN_CUT instanceof RegExp
+  && [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].every((ln) => dongCoLoiDk.has(ln))
+  && loiDkCut.some((m) => /dk-cut\.csv:10 dieu_kien lệch dấu ngoặc đơn/.test(m))
+  && !dongCoLoiDk.has(13)
+  && !laDieuKienBiCut('Trừ phế liệu chỉ'),
+  JSON.stringify({ dongCoLoiDk: [...dongCoLoiDk], loiDkCut }));
+
+const soThat = napSo();
+const dsThat = napDanhMuc(soThat);
+const loiDinhDangThat = dsThat.flatMap((it) => kiemDinhDang(it));
+t('cổng #1335: toàn bộ bảng danh-muc/*.csv thật trên kho đạt 0 lỗi kiemDinhDang',
+  dsThat.length >= 60 && loiDinhDangThat.length === 0,
+  JSON.stringify({ soBang: dsThat.length, loi: loiDinhDangThat.slice(0, 5) }));
+
+// 11b. Cổng #1336: kiemPhuLucDaBaiBo
+const rPlBb = soGia({
+  '01-2024.yaml': `so_hieu: 01/2024/TT-BNNPTNT\nloai: THONG_TU\nten: Bảng giả lập 01/2024\nco_quan: BNNPTNT\nhieu_luc_tu: "2024-03-20"\ntinh_trang: HET_HIEU_LUC_MOT_PHAN\nnhanh: [kiem-tra-chuyen-nganh/bnnmt]\ndanh_muc_hs: {tep: danh-muc/01-mock.csv}\n${XM}\n`,
+  '27-2026.yaml': `so_hieu: 27/2026/TT-BNNMT\nloai: THONG_TU\nten: Bãi bỏ KTCL PL II và III 01/2024\nco_quan: BNNMT\nhieu_luc_tu: "2026-07-01"\ntinh_trang: CON_HIEU_LUC\nnhanh: [kiem-tra-chuyen-nganh/bnnmt]\nquan_he:\n  bai_bo:\n    - so_hieu: 01/2024/TT-BNNPTNT\n      pham_vi: bãi bỏ các quy định về kiểm tra chất lượng đối với sản phẩm, hàng hóa tại Phụ lục II và Phụ lục III\n      tu_ngay: "2026-07-01"\n      can_cu: Điều 6 khoản 3 TT 27/2026/TT-BNNMT\n${XM}\n`,
+  '22-2018.yaml': `so_hieu: 22/2018/TT-BTTTT\nloai: THONG_TU\nten: Bảng giả lập lệch La Mã vs Ả Rập\nco_quan: BTTTT\nhieu_luc_tu: "2019-02-12"\ntinh_trang: HET_HIEU_LUC_MOT_PHAN\nnhanh: [kiem-tra-chuyen-nganh/bkhcn]\ndanh_muc_hs: {tep: danh-muc/22-mock.csv}\n${XM}\n`,
+  '18-2023.yaml': `so_hieu: 18/2023/TT-BTTTT\nloai: THONG_TU\nten: Bãi bỏ Phụ lục 01\nco_quan: BTTTT\nhieu_luc_tu: "2023-11-30"\ntinh_trang: CON_HIEU_LUC\nnhanh: [kiem-tra-chuyen-nganh/bkhcn]\nquan_he:\n  bai_bo:\n    - so_hieu: 22/2018/TT-BTTTT\n      pham_vi: Khoản 1 Điều 1 và Phụ lục 01\n      tu_ngay: "2023-11-30"\n      can_cu: Khoản 4 Điều 2 TT 18/2023/TT-BTTTT\n${XM}\n`,
+  '08-2023.yaml': `so_hieu: 08/2023/TT-BCT\nloai: THONG_TU\nten: Bảng giả lập có hạn chuyển tiếp\nco_quan: BCT\nhieu_luc_tu: "2023-05-16"\ntinh_trang: HET_HIEU_LUC_MOT_PHAN\nnhanh: [quan-ly-ngoai-thuong/bct]\ndanh_muc_hs: {tep: danh-muc/08-mock.csv}\n${XM}\n`,
+  '48-2026.yaml': `so_hieu: 48/2026/TT-BCT\nloai: THONG_TU\nten: Bãi bỏ Phụ lục I có chuyển tiếp đến 31-12-2026\nco_quan: BCT\nhieu_luc_tu: "2026-09-05"\ntinh_trang: CON_HIEU_LUC\nnhanh: [quan-ly-ngoai-thuong/bct]\nquan_he:\n  bai_bo:\n    - so_hieu: 08/2023/TT-BCT\n      pham_vi: khoản 1 Điều 1 và Phụ lục I (Phụ lục I còn thực hiện chuyển tiếp đến 31-12-2026 — Điều 21 khoản 3)\n      tu_ngay: "2026-09-05"\n      can_cu: Điều 20 khoản 3 điểm c TT 48/2026/TT-BCT\n${XM}\n`,
+});
+mkdirSync(join(rPlBb, 'danh-muc'), { recursive: true });
+writeFileSync(join(rPlBb, 'danh-muc', '01-mock.csv'), HEAD
+  + '01012100,Ngựa sống,1,Phụ lục I,KIEM_DICH_DONG_VAT,,,,8\n'
+  + '02109100,Thịt muối,1,Phụ lục II,KIEM_DICH_DONG_VAT,,,,347\n'
+  + '02109100,Thịt muối,1,Phụ lục II,KIEM_TRA_ATTP,,Áp dụng đối với sản phẩm làm thực phẩm,,347\n'
+  + '07112090,Quả ô liu,3,Phụ lục II,KIEM_DICH_THUC_VAT,,,,474\n'
+  + '31010010,Phân bón,4,Phụ lục II,KIEM_TRA_CHAT_LUONG,,,,560\n'
+  + '38089110,Thuốc trừ sâu,1,Phụ lục III,KIEM_TRA_CHAT_LUONG,,,,610\n');
+writeFileSync(join(rPlBb, 'danh-muc', '22-mock.csv'), HEAD
+  + '84433211,Máy in,1,Phụ lục I,GIAY_PHEP,,,,5\n'
+  + '85176210,Thiết bị mạng,2,Phụ lục II,KHAC,,,,9\n');
+writeFileSync(join(rPlBb, 'danh-muc', '08-mock.csv'), HEAD
+  + '39181011,Tấm lát sàn cũ,1,Phụ lục I,CAM_NHAP_KHAU,,Chỉ cấm hàng tiêu dùng đã qua sử dụng,,10\n'
+  + '90181100,Thiết bị y tế cũ,3,Phụ lục I,CAM_NHAP_KHAU,,Mục III Phụ lục I tiếp tục áp dụng chuyển tiếp đến hết 31-12-2026,,12\n');
+
+const soPlBb = napSo(rPlBb);
+const dsPlBb = napDanhMuc(soPlBb, rPlBb);
+const vp2026 = kiemPhuLucDaBaiBo(soPlBb, dsPlBb, { today: '2026-12-24' });
+const vp2027 = kiemPhuLucDaBaiBo(soPlBb, dsPlBb, { today: '2027-01-01' });
+const vp01 = vp2026.filter((v) => v.tep === 'danh-muc/01-mock.csv');
+const vp22 = vp2026.filter((v) => v.tep === 'danh-muc/22-mock.csv');
+const vp08_26 = vp2026.filter((v) => v.tep === 'danh-muc/08-mock.csv');
+const vp08_27 = vp2027.filter((v) => v.tep === 'danh-muc/08-mock.csv');
+t('cổng #1336: kiemPhuLucDaBaiBo bắt ĐỎ KTCL ở PL II & PL III (giữ XANH PL I và KD/ATTP PL II)',
+  vp01.length === 2
+  && vp01.some((v) => v.phu_luc === 'II' && v.loai_tac_dong === 'KIEM_TRA_CHAT_LUONG' && v.so_dong === 1)
+  && vp01.some((v) => v.phu_luc === 'III' && v.loai_tac_dong === 'KIEM_TRA_CHAT_LUONG' && v.so_dong === 1),
+  JSON.stringify(vp01));
+t('cổng #1336: khớp chuẩn hóa Phụ lục 01 ↔ Phụ lục I (bắt ĐỎ lệch La Mã/Ả Rập)',
+  vp22.length === 1 && vp22[0].phu_luc === 'I' && vp22[0].so_dong === 1,
+  JSON.stringify(vp22));
+t('cổng #1336: tôn trọng dòng chuyển tiếp khi today <= 2026-12-31 và bắt ĐỎ cả dòng chuyển tiếp khi today >= 2027-01-01',
+  vp08_26.length === 1 && vp08_26[0].so_dong === 1
+  && vp08_27.length === 1 && vp08_27[0].so_dong === 2,
+  JSON.stringify({ vp08_26, vp08_27 }));
+
+const it01That = dsThat.find((x) => x.tep === 'danh-muc/01-2024-tt-bnnptnt.csv');
+const it27That = dsThat.find((x) => x.tep === 'danh-muc/27-2026-tt-bnnmt.csv');
+const it44That = dsThat.find((x) => x.tep === 'danh-muc/44-2026-tt-bnnmt.csv');
+const vp01That = kiemPhuLucDaBaiBo(soThat, [it01That], { today: '2026-12-24' });
+const pl1Count = it01That.dong.filter((o) => o.phu_luc === 'Phụ lục I').length;
+const pl2Count = it01That.dong.filter((o) => o.phu_luc === 'Phụ lục II').length;
+const pl3Count = it01That.dong.filter((o) => o.phu_luc === 'Phụ lục III').length;
+const ktcl01Count = it01That.dong.filter((o) => o.loai_tac_dong === 'KIEM_TRA_CHAT_LUONG').length;
+const ma1335Ok = ['02109100', '04109010', '05069000', '16042099', '1301', '2008', '2009', '35040000', '1211', '1302']
+  .every((prefix) => it01That.dong.some((o) => o.ma_hs.startsWith(prefix)));
+t('sổ thật #1336/#1335: 01/2024 có 0 vi phạm kiemPhuLucDaBaiBo, 0 KTCL, 6062 dòng (3697 PL I + 2365 PL II + 0 PL III), giữ đủ mã #1335, 27/2026=502, 44/2026=3',
+  vp01That.length === 0
+  && ktcl01Count === 0
+  && it01That.dong.length === 6062
+  && pl1Count === 3697 && pl2Count === 2365 && pl3Count === 0
+  && ma1335Ok
+  && it27That?.dong.length === 502
+  && it44That?.dong.length === 3,
+  JSON.stringify({ vp01That, ktcl01Count, tong01: it01That.dong.length, pl1Count, pl2Count, pl3Count, ma1335Ok, n27: it27That?.dong.length, n44: it44That?.dong.length }));
 
 function readFileSyncSafe(p) { try { return readFileSync(join(ROOT, p), 'utf8'); } catch { return null; } }
 function execSyncNode(cmd) { return execSync(cmd, { cwd: ROOT, encoding: 'utf8' }); }
