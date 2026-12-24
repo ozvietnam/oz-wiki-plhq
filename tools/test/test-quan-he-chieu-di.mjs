@@ -1,8 +1,9 @@
 // Test 3 cổng kiểm quan_he chiều đi & vai trò trong tools/kiem-tra.mjs + kiểm sổ thật 0 lỗi.
-import { mkdtempSync, mkdirSync, writeFileSync, cpSync, rmSync } from 'node:fs';
+import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, cpSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { napSo, khoa, dungDoThi, ROOT } from '../lib/registry.mjs';
+import { docCsv } from '../lib/danh-muc.mjs';
 import { kiemTra } from '../kiem-tra.mjs';
 
 let pass = 0;
@@ -118,6 +119,81 @@ try {
     && coChieuNguoc('1975/QĐ-BCT', 'bi_thay_the_boi', '915/QĐ-BCT')
     && coChieuNguoc('38/2015/TT-BTC', 'duoc_huong_dan_boi', '1966/QĐ-TCHQ')
     && coChieuNguoc('105/2016/QH13', 'duoc_hop_nhat_boi', '76-VBHN/VPQH'));
+
+  // 6. Sổ thật (#1336 Mục 2): 12/2018/TT-BTC không trỏ về 12/2018/TT-BCT
+  const ds12Btc = soThat.theoKhoa.get(khoa('12/2018/TT-BTC')) || [];
+  t('sổ thật (#1336): 12/2018/TT-BTC không trỏ về 12/2018/TT-BCT',
+    !ds12Btc.some((d) => khoa(d.so_hieu) === khoa('12/2018/TT-BCT')),
+    JSON.stringify(ds12Btc.map((d) => d.so_hieu)));
+
+  // 7. Quét toàn bộ sổ thật: 0 văn bản có so_hieu_khac nhảy sang cơ quan ban hành khác
+  const tachHauToCoQuan = (soHieu) => {
+    const raw = String(soHieu || '').trim().toUpperCase();
+    const parts = raw.split('/').map((p) => p.trim()).filter(Boolean);
+    if (parts.length < 2) return null;
+    let tail = parts[parts.length - 1];
+    if (/^\d{4}$/.test(tail) && parts.length >= 3) tail = parts[parts.length - 2];
+    tail = tail.replace(/-\d{4}$/, '');
+    if (!tail || /^\d+$/.test(tail)) return null;
+    const mLoai = tail.match(/^(?:VBHN-(?:TT|NĐ|ND|QĐ|QD)|VBHN|TTLT|TT|QĐ|QD|NĐ|ND|CT|NQ|TB|TBKQXĐTMS|SPS)-([A-ZĐ0-9-]+)$/);
+    if (mLoai) return mLoai[1];
+    if (/^(?:QCVN\b|SỬA ĐỔI\b.*\bQCVN\b)/i.test(raw)) return tail;
+    return null;
+  };
+  const CAP_CQ_HOP_LE = new Set([
+    'BNNPTNT|BNNMT', 'BTNMT|BNNMT', 'BTTTT|BKHCN', 'BGTVT|BXD',
+    'BLDTBXH|BNV', 'BLĐTBXH|BNV', 'BKHDT|BTC', 'BKHĐT|BTC', 'TCHQ|CHQ',
+    'BNN|BNNPTNT', 'BNNPTNN|BNNPTNT',
+  ]);
+  const laCapCoQuanHopLe = (a, b, doc, alias) => {
+    if (a === b) return true;
+    if (CAP_CQ_HOP_LE.has(`${a}|${b}`) || CAP_CQ_HOP_LE.has(`${b}|${a}`)) return true;
+    // VBHN Nghị định do Bộ ký hợp nhất có thể mang số gốc VBHN-NĐ-CP trên PDF trước đính chính
+    if (doc?.loai === 'VAN_BAN_HOP_NHAT' && /VBHN-N[ĐD]-/i.test(doc.so_hieu || '') && /VBHN-N[ĐD]-CP\b/i.test(alias || '')) return true;
+    // Bản ghi giữ bí danh đã gắn cờ chặn SO_HIEU_LECH để điều hướng truy vấn lệch số hiệu
+    if (doc?.xac_minh?.chan?.ma === 'SO_HIEU_LECH') return true;
+    return false;
+  };
+  const lechCoQuan = [];
+  for (const d of soThat.vanBan) {
+    if (!Array.isArray(d.so_hieu_khac) || d.so_hieu_khac.length === 0) continue;
+    const cqChinh = tachHauToCoQuan(d.so_hieu);
+    if (!cqChinh) continue;
+    for (const alias of d.so_hieu_khac) {
+      const cqAlias = tachHauToCoQuan(alias);
+      if (!cqAlias) continue;
+      if (!laCapCoQuanHopLe(cqChinh, cqAlias, d, alias)) {
+        lechCoQuan.push(`${d.so_hieu} (${cqChinh}) -> ${alias} (${cqAlias})`);
+      }
+    }
+  }
+  t('sổ thật (#1336): 0 văn bản có so_hieu_khac nhảy sang cơ quan ban hành khác',
+    lechCoQuan.length === 0
+    && !laCapCoQuanHopLe(tachHauToCoQuan('12/2018/TT-BCT'), tachHauToCoQuan('12/2018/TT-BTC'), { so_hieu: '12/2018/TT-BCT', loai: 'THONG_TU' }, '12/2018/TT-BTC'),
+    JSON.stringify(lechCoQuan));
+
+  // 8. Sổ thật (#1336 Mục 1.5): 39/2018/TT-BNNPTNT bậc A + bị 27/2026/TT-BNNMT bãi bỏ một phần từ 2026-07-01
+  const d39 = soThat.theoKhoa.get(khoa('39/2018/TT-BNNPTNT'))?.[0];
+  const biBaiBo39 = nguoc.get(khoa('39/2018/TT-BNNPTNT'))?.bi_bai_bo_boi || [];
+  t('sổ thật (#1336): 39/2018/TT-BNNPTNT tồn tại (NGUON_A, HET_HIEU_LUC_MOT_PHAN, danh_muc_khong_ma_hs) và bị 27/2026/TT-BNNMT bãi bỏ từ 2026-07-01',
+    Boolean(d39)
+    && d39.tinh_trang === 'HET_HIEU_LUC_MOT_PHAN'
+    && d39.xac_minh?.muc === 'NGUON_A'
+    && typeof d39.danh_muc_khong_ma_hs === 'string'
+    && d39.danh_muc_khong_ma_hs.trim().length > 0
+    && biBaiBo39.some((e) => khoa(e.tu) === khoa('27/2026/TT-BNNMT') && e.tu_ngay === '2026-07-01'),
+    JSON.stringify({ co: Boolean(d39), tinh_trang: d39?.tinh_trang, muc: d39?.xac_minh?.muc, biBaiBo39 }));
+
+  // 9. Sổ thật (#1336): danh-muc/22-2018-tt-btttt.csv bỏ sạch Phụ lục I, giữ đúng 15 dòng Phụ lục II
+  const rows22 = docCsv(readFileSync(join(ROOT, 'danh-muc', '22-2018-tt-btttt.csv'), 'utf8'));
+  const header22 = rows22[0] || [];
+  const idxPl22 = header22.indexOf('phu_luc');
+  const data22 = rows22.slice(1);
+  const coPl1 = data22.some((r) => /^Phụ lục (?:I|01)$/i.test(String(r[idxPl22] || '').trim()));
+  const soPl2 = data22.filter((r) => String(r[idxPl22] || '').trim() === 'Phụ lục II').length;
+  t('sổ thật (#1336): danh-muc/22-2018-tt-btttt.csv không còn Phụ lục I và còn đúng 15 dòng Phụ lục II',
+    idxPl22 >= 0 && !coPl1 && data22.length === 15 && soPl2 === 15,
+    JSON.stringify({ idxPl22, tong: data22.length, coPl1, soPl2 }));
 } finally {
   for (const d of tmpDirs) rmSync(d, { recursive: true, force: true });
 }

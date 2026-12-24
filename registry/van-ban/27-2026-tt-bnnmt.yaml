@@ -20,6 +20,10 @@ quan_he:
       pham_vi: bãi bỏ các quy định về kiểm tra chất lượng đối với sản phẩm, hàng hóa tại Phụ lục II và Phụ lục III
       tu_ngay: '2026-07-01'
       can_cu: Điều 6 khoản 3 TT 27/2026/TT-BNNMT
+    - so_hieu: 39/2018/TT-BNNPTNT
+      pham_vi: bãi bỏ các nội dung quy định liên quan đến kiểm tra chất lượng muối công nghiệp nhập khẩu tại Điều 1; khoản 1, điểm a khoản 3 Điều 2; khoản 1 Điều 5; Điều 6; khoản 1 Điều 8
+      tu_ngay: '2026-07-01'
+      can_cu: Điều 6 khoản 4 TT 27/2026/TT-BNNMT
 danh_muc_hs:
   tep: danh-muc/27-2026-tt-bnnmt.csv
   phien_ban_ahtn: AHTN_2022
@@ -59,9 +63,29 @@ xac_minh:
       noi_dung: Điều 6. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2026. 2. Thông tư số 16/2021/TT-BNNPTNT ngày 20 tháng 12 năm 2021 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý của Bộ Nông nghiệp và Phát triển nông thôn hết hiệu lực thi hành kể từ ngày Thông tư này có hiệu lực thi hành.
       trang_pdf: 3
       sha256_pdf: 6d3b3569e6782ab5052087be946a6ac47eba301fb002c5c7d3ccf0d9489d76e5
+    - dieu: 6
+      khoan: 3
+      noi_dung: '3. Bãi bỏ các quy định về kiểm tra chất lượng đối với sản phẩm, hàng hóa tại Phụ lục II và Phụ lục III ban hành kèm theo Thông tư số 01/2024/TT-BNNPTNT ngày 02 tháng 01 năm 2024 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn Ban hành bảng mã số HS đối với danh mục hàng hóa thuộc thẩm quyền quản lý nhà nước của Bộ Nông nghiệp và Phát triển nông thôn và danh mục hàng hóa xuất, nhập khẩu phải kiểm tra chuyên ngành trong lĩnh vực nông nghiệp và phát triển nông thôn.'
+      trang_pdf: 3
+      sha256_pdf: 6d3b3569e6782ab5052087be946a6ac47eba301fb002c5c7d3ccf0d9489d76e5
+    - dieu: 6
+      khoan: 4
+      noi_dung: '4. Bãi bỏ các nội dung quy định liên quan đến kiểm tra chất lượng muối công nghiệp nhập khẩu tại Điều 1; khoản 1, điểm a khoản 3 Điều 2; khoản 1 Điều 5; Điều 6; khoản 1 Điều 8 Thông tư số 39/2018/TT-BNNPTNT ngày 27/12/2018 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn hướng dẫn kiểm tra chất lượng, an toàn thực phẩm muối nhập khẩu thuộc trách nhiệm quản lý của Bộ Nông nghiệp và Phát triển nông thôn.'
+      trang_pdf: 3
+      sha256_pdf: 6d3b3569e6782ab5052087be946a6ac47eba301fb002c5c7d3ccf0d9489d76e5
     - dieu: 7
       noi_dung: Điều 7. Điều khoản chuyển tiếp 1. Giấy chứng nhận hợp quy, Thông báo tiếp nhận bản công bố hợp quy đã được cấp cho sản phẩm, hàng hóa thuộc phạm vi điều chỉnh Thông tư này đến trước ngày Thông tư này có hiệu lực thi hành vẫn còn giá trị sử dụng cho đến hết thời hạn ghi trong Giấy chứng nhận hợp quy, Thông báo tiếp nhận bản công bố hợp quy.
       trang_pdf: 3
+      sha256_pdf: 6d3b3569e6782ab5052087be946a6ac47eba301fb002c5c7d3ccf0d9489d76e5
+    - dieu: 7
+      khoan: 2
+      noi_dung: '2. Các hồ sơ đăng ký chứng nhận hợp quy đã được tiếp nhận trước ngày 01 tháng 7 năm 2026 nhưng chưa được giải quyết xong thì tiếp tục được thực hiện theo quy định của pháp luật tại thời điểm tiếp nhận hồ sơ.'
+      trang_pdf: 4
+      sha256_pdf: 6d3b3569e6782ab5052087be946a6ac47eba301fb002c5c7d3ccf0d9489d76e5
+    - dieu: 7
+      khoan: 3
+      noi_dung: '3. Các tổ chức đánh giá sự phù hợp đã được chỉ định thực hiện đánh giá sự phù hợp đối với sản phẩm, hàng hóa nhóm 2 thuộc trách nhiệm quản lý của Bộ Nông nghiệp và Môi trường và quyết định chỉ định còn hiệu lực thì được tiếp tục thực hiện đánh giá sự phù hợp đối với sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao theo quy định tại Thông tư này cho đến hết thời hạn hiệu lực của quyết định chỉ định.'
+      trang_pdf: 4
       sha256_pdf: 6d3b3569e6782ab5052087be946a6ac47eba301fb002c5c7d3ccf0d9489d76e5
     - dieu: 8
       noi_dung: 'Điều 8. Tổ chức thực hiện 1. Chánh Văn phòng Bộ, Cục trưởng các Cục: Chất lượng, Chế biến và Phát triển thị trường; Chăn nuôi và Thú y; Trồng trọt và Bảo vệ thực vật; Lâm nghiệp và Kiểm lâm; Kinh tế hợp tác và Phát triển nông thôn; Thủy sản và Kiểm ngư; Thủ trưởng các cơ quan, đơn vị thuộc Bộ Nông nghiệp và Môi trường và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này.'
