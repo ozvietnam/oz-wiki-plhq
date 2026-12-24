@@ -1716,13 +1716,10 @@ export function traDieuKhoan(
       const dieuKhoanSuaDoiLienQuan = lichSuTacDong.length > 0
         ? lichSuTacDong.slice(-3).map((e) => {
           const vbSrc = store.dkNguonAByKhoa instanceof Map ? store.dkNguonAByKhoa.get(khoa(e.van_ban_nguon)) : null;
-          const hitSrc = (e.id_dieu_nguon
-            ? (vbSrc?.dieu_khoan || []).find((x) => x.id === e.id_dieu_nguon)
-            : null)
-            || (vbSrc?.dieu_khoan || []).find(
-              (x) => String(x.dieu) === String(e.dieu_nguon)
-                && (e.khoan_nguon == null || String(x.khoan) === String(e.khoan_nguon) || x.khoan == null),
-            );
+          const hitSrc = (vbSrc?.dieu_khoan || []).find(
+            (x) => String(x.dieu) === String(e.dieu_nguon)
+              && (e.khoan_nguon == null || String(x.khoan) === String(e.khoan_nguon) || x.khoan == null),
+          );
           const noiDungNguon = e.noi_dung_dieu_nguon || e.trich_dan_thay_the || hitSrc?.noi_dung || '';
           if (!noiDungNguon && !hitSrc) return null;
           return {

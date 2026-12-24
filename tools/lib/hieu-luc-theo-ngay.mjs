@@ -223,15 +223,8 @@ export function laCanhCoTuNgayHopLe(raw) {
   return Boolean(c?.tu_ngay && RE_NGAY_ISO.test(String(c.tu_ngay)));
 }
 
-function chonDieuNguonTuDanhSach(dsDieu, dieuNguon, khoanNguon, idDieuNguon = null, slugNguon = null) {
+function chonDieuNguonTuDanhSach(dsDieu, dieuNguon, khoanNguon) {
   if (!Array.isArray(dsDieu) || dsDieu.length === 0) return null;
-  if (idDieuNguon) {
-    const byId = dsDieu.find(
-      (x) => x?.id === idDieuNguon
-        || (slugNguon && x?.dieu != null && idDieuKhoan(slugNguon, x.dieu, x.khoan, x.diem) === idDieuNguon),
-    );
-    if (byId) return byId;
-  }
   const exact = dsDieu.find(
     (x) => String(x?.dieu) === String(dieuNguon) && String(x?.khoan ?? '') === String(khoanNguon ?? ''),
   );
@@ -246,19 +239,17 @@ function chonDieuNguonTuDanhSach(dsDieu, dieuNguon, khoanNguon, idDieuNguon = nu
 }
 
 function giaiQuyetDieuNguon(e, timDieuNguon, store) {
-  const idDieuNguon = e?.id_dieu_nguon || null;
-  const slugNguon = e?.slug_nguon || (e?.van_ban_nguon ? slugTuSoHieu(e.van_ban_nguon) : null);
   if (typeof timDieuNguon === 'function') {
     const first = timDieuNguon(e.van_ban_nguon, e.dieu_nguon, e.khoan_nguon ?? null, e);
     if (Array.isArray(first)) {
-      return chonDieuNguonTuDanhSach(first, e.dieu_nguon, e.khoan_nguon, idDieuNguon, slugNguon);
+      return chonDieuNguonTuDanhSach(first, e.dieu_nguon, e.khoan_nguon);
     }
     if (first && typeof first === 'object') return first;
     // Khi .dieu.jsonl lưu nguyên Điều (khoan == null) mà cạnh ghi khoan_nguon != null → gọi lại ở cấp Điều
     if (e.khoan_nguon !== null && e.khoan_nguon !== undefined) {
       const fallbackDieu = timDieuNguon(e.van_ban_nguon, e.dieu_nguon, null, e);
       if (Array.isArray(fallbackDieu)) {
-        return chonDieuNguonTuDanhSach(fallbackDieu, e.dieu_nguon, e.khoan_nguon, idDieuNguon, slugNguon);
+        return chonDieuNguonTuDanhSach(fallbackDieu, e.dieu_nguon, e.khoan_nguon);
       }
       if (fallbackDieu && typeof fallbackDieu === 'object') return fallbackDieu;
     }
@@ -266,7 +257,7 @@ function giaiQuyetDieuNguon(e, timDieuNguon, store) {
     if (timDieuNguon.length <= 1) {
       const byEdge = timDieuNguon(e);
       if (Array.isArray(byEdge)) {
-        return chonDieuNguonTuDanhSach(byEdge, e.dieu_nguon, e.khoan_nguon, idDieuNguon, slugNguon);
+        return chonDieuNguonTuDanhSach(byEdge, e.dieu_nguon, e.khoan_nguon);
       }
       if (byEdge && typeof byEdge === 'object') return byEdge;
     }
@@ -275,7 +266,7 @@ function giaiQuyetDieuNguon(e, timDieuNguon, store) {
   if (store?.dkNguonAByKhoa instanceof Map && e.van_ban_nguon) {
     const vbSrc = store.dkNguonAByKhoa.get(khoa(e.van_ban_nguon));
     if (vbSrc?.dieu_khoan) {
-      return chonDieuNguonTuDanhSach(vbSrc.dieu_khoan, e.dieu_nguon, e.khoan_nguon, idDieuNguon, vbSrc.slug || slugNguon);
+      return chonDieuNguonTuDanhSach(vbSrc.dieu_khoan, e.dieu_nguon, e.khoan_nguon);
     }
   }
   return null;
