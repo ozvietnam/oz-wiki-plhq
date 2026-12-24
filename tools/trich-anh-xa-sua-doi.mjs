@@ -778,8 +778,14 @@ function khoaTrungTacDong(t) {
   return `${khoa(t.van_ban_dich) || ''}::${chuanHoaMaDieu(t.dieu_dich) || ''}::${t.khoan_dich ?? ''}::${t.phu_luc_dich ?? ''}::${t.loai || ''}::${t.dieu_nguon ?? ''}::${t.khoan_nguon ?? ''}`;
 }
 
-function timBanGhiDieuNguonJsonl(fullClauses, dieuNguon, khoanNguon) {
+function timBanGhiDieuNguonJsonl(fullClauses, dieuNguon, khoanNguon, slugNguon = null, idDieuNguon = null) {
   if (!Array.isArray(fullClauses) || fullClauses.length === 0) return null;
+  if (idDieuNguon && slugNguon) {
+    const byId = fullClauses.find(
+      (c) => idDieuKhoan(slugNguon, c.dieu, c.khoan, c.diem) === idDieuNguon,
+    );
+    if (byId) return byId;
+  }
   const exact = fullClauses.find(
     (c) => String(c.dieu) === String(dieuNguon) && String(c.khoan ?? '') === String(khoanNguon ?? ''),
   );
@@ -798,10 +804,10 @@ function lamGiauBanGhiTacDong(t, docNguon, fullClauses, so) {
   const maDieuDich = t.dieu_dich != null ? chuanHoaMaDieu(t.dieu_dich) : null;
   const idDieuDich = (slugDich && maDieuDich) ? idDieuKhoan(slugDich, maDieuDich) : null;
 
-  const recNguon = timBanGhiDieuNguonJsonl(fullClauses, t.dieu_nguon, t.khoan_nguon);
+  const recNguon = timBanGhiDieuNguonJsonl(fullClauses, t.dieu_nguon, t.khoan_nguon, docNguon._slug, t.id_dieu_nguon);
   const idDieuNguon = recNguon
     ? idDieuKhoan(docNguon._slug, recNguon.dieu, recNguon.khoan, recNguon.diem)
-    : idDieuKhoan(docNguon._slug, t.dieu_nguon, t.khoan_nguon);
+    : (t.id_dieu_nguon || idDieuKhoan(docNguon._slug, t.dieu_nguon, t.khoan_nguon));
   const vanDieuNguon = recNguon ? tinhVanTay(recNguon.noi_dung) : null;
 
   const quoteRes = (recNguon && (t.loai === 'SUA_DOI' || t.loai === 'BO_SUNG'))
