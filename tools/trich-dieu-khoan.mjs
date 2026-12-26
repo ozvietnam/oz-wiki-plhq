@@ -37,7 +37,7 @@ const RE_DAU_KY_KET_THUC = /^\s*(?:N[oơ]i nhận\s*:|TM\.\s*(?:CH[IÍ]NH PH[U�
 const RE_QUOC_HIEU_DINH_KEM = /^\s*CỘNG\s+(?:H[ÒO]A|HO[ÀA])\s+XÃ\s+HỘI\s+CHỦ\s+NGHĨA\s+VIỆT\s+NAM\s*$/u;
 // Tiêu đề quy trình / quy chế ban hành kèm theo Quyết định (chữ in hoa đứng riêng).
 const RE_QUY_TRINH_DINH_KEM_HEADER = /^\s*(?:QUY\s+TR[ÌI]NH|QUY\s+CH[ẾE])\s*$/u;
-const RE_DUNG_QUY_TRINH_DINH_KEM = /^\s*(?:PHỤ\s+LỤC(?:\s+[IVXLCD\d]+)?(?:\s*[:.–-].*)?|QCVN\b.*)$/iu;
+const RE_DUNG_QUY_TRINH_DINH_KEM = /^\s*(?:(?:PH[ỤU]\s+|['`\u2018\u2019]\s*)L[ỤU]C(?:\s+[IVXLCD\d]+)?(?:\s*[:.–-].*)?|DANH\s+MỤC\s+CÁC\s+BIỂU\s+MẪU(?:\s|$)|MẪU\s+SỐ\s+\d+(?:\s*[:.–-].*)?|QCVN\b.*)$/iu;
 const RE_THAM_CHIEU_NOI_TIEP = /(?:\b(?:tại|theo|của|trong|với|và|hoặc|các|như)\s*|\b(?:[Đđ]iều|khoản|điểm|mục|chương|phần)\s+\d+[a-zđ]?(?:\s*,\s*(?:(?:[Đđ]iều|khoản)\s+)?\d+[a-zđ]?)*)\s*$/iu;
 const RE_DONG_DAN_CHIEU_MUC_CHUONG = /(?:^\s*(?:Tiểu\s+mục|Mục)\s+(?:\d+|[IVXLCDM]+)\s+Chương\b|\b(?:Nghị\s+định|Thông\s+tư|Luật|Bộ\s+luật|Quyết\s+định|Pháp\s+lệnh|Nghị\s+quyết)\s+(?:số\s+\d|này\b|\d{1,4}\/\d{4})|\b(?:khoản|điểm|[đd]iều)\s+\d+|\bngày\s+\d{1,2}\s+tháng\s+\d{1,2}\s+năm\s+\d{4})/iu;
 const RE_MO_TRICH_DAN = /như sau\s*:\s*$/iu;
@@ -463,6 +463,7 @@ export function phanTichCacKhoiDieu(pages) {
       if (
         (blocks.length >= 1 && RE_CUOI_VAN_BAN.test(trimmed))
         || RE_DAU_KY_KET_THUC.test(trimmed)
+        || (inAttachedQuyTrinh && quoteDepth === 0 && RE_DUNG_QUY_TRINH_DINH_KEM.test(trimmed))
         || (blocks.length >= 2 && quoteDepth === 0 && RE_QUOC_HIEU_DINH_KEM.test(trimmed))
       ) {
         dongKhoi();

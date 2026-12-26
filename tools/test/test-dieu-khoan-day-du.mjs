@@ -2,7 +2,7 @@
 // Kiểm thử trích xuất điều khoản đầy đủ (100% Điều N), gộp tầng NGUON_A, kiểm khớp & tra cứu O(1).
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { mkdirSync, mkdtempSync, readFileSync, realpathSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, realpathSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -39,12 +39,14 @@ function writeMinimalRegistry(root, docs) {
 }
 
 let passed = 0;
+let failed = 0;
 async function test(name, fn) {
   try {
     await fn();
     passed += 1;
     console.log(`PASS: ${name}`);
   } catch (err) {
+    failed += 1;
     console.error(`FAIL: ${name}`);
     console.error(err);
     process.exitCode = 1;
@@ -678,7 +680,22 @@ try {
     assert.deepEqual(kq.loi, []);
   });
 
-  console.log(`\n${passed}/10 test điều khoản đầy đủ đạt.`);
+  // Kiểm tra 467/QĐ-CHQ trên kho thật dừng sạch trước "` lục I" (không nuốt Phụ lục I / Mẫu số 01)
+  const f467 = join(ROOT, 'data/dieu-khoan-day-du/467-qd-chq-2025.dieu.jsonl');
+  if (existsSync(f467)) {
+    await test('kho thật #1327: 467/QĐ-CHQ dừng sạch trước Phụ lục I ("` lục I")', async () => {
+      const rows467 = readFileSync(f467, 'utf8').trim().split('\n').map((l) => JSON.parse(l));
+      const d14 = rows467.find((r) => r.dieu === 14 && r.phan === 'quy-trinh');
+      assert.ok(Boolean(d14), 'Phải tách được Điều 14 quy trình 467/QĐ-CHQ');
+      assert.ok(
+        !/MẪU\s+SỐ\s+01|rcep\.sharepoint\.com|`\s*lục\s+I/iu.test(d14.noi_dung)
+          && !rows467.some((r) => /rcep\.sharepoint\.com|`\s*lục\s+I/iu.test(r.noi_dung)),
+        'Không được nuốt Phụ lục I / Mẫu số 01 vào cuối Điều 14 của 467/QĐ-CHQ',
+      );
+    });
+  }
+
+  console.log(`\n${passed}/${passed + failed} test điều khoản đầy đủ đạt.`);
 } finally {
   for (const d of tmpDirs) {
     rmSync(d, { recursive: true, force: true });

@@ -3,7 +3,7 @@ id: 01-2024-tt-bnnptnt
 title: "TT 01/2024/TT-BNNPTNT — Bảng mã số HS danh mục hàng hóa thuộc thẩm quyền quản lý và KTCN của Bộ NN&PTNT"
 type: source
 created: 2026-11-21
-updated: 2026-12-26
+updated: 2026-12-22
 authors:
   - BNNPTNT
 year: 2024
@@ -29,7 +29,7 @@ raw_paths:
 
 **Thông tư 01/2024/TT-BNNPTNT** do Thứ trưởng Bộ Nông nghiệp và Phát triển nông thôn Phùng Đức Tiến ký ban hành ngày **02/02/2024**, có hiệu lực thi hành từ ngày **20/03/2024**, ban hành bảng mã số HS đối với danh mục hàng hóa thuộc thẩm quyền quản lý nhà nước của Bộ Nông nghiệp và Phát triển nông thôn và danh mục hàng hóa xuất, nhập khẩu phải kiểm tra chuyên ngành trong lĩnh vực nông nghiệp và phát triển nông thôn.
 
-Văn bản gồm **4 điều và 4 Phụ lục** (Phụ lục I gồm 27 mục chuyên ngành; Phụ lục II về kiểm tra chuyên ngành trước thông quan; Phụ lục III về kiểm tra chuyên ngành sau thông quan; Phụ lục IV sửa đổi một số mục danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn), đã được đối chiếu trọn bộ 8 kỳ Công báo điện tử (từ Số `329+330` đến `343+344`, 701 trang PDF) tại `danh-muc/01-2024-tt-bnnptnt.csv` với **6.062 dòng đang còn hiệu lực** (**3.697 dòng Phụ lục I**, **2.365 dòng Phụ lục II** kiểm dịch/ATTP/quản lý chuyên ngành, **0 dòng Phụ lục III**; phủ **2.188 mã HS duy nhất**) sau khi tích hợp Điều 2 [[sources/18-2024-tt-bnnptnt|18/2024/TT-BNNPTNT]] và loại bỏ toàn bộ 465 dòng kiểm tra chất lượng (168 dòng Phụ lục II + 297 dòng Phụ lục III) đã hết hiệu lực từ `01/07/2026` theo khoản 3 Điều 6 [[sources/27-2026-tt-bnnmt|27/2026/TT-BNNMT]]. Hiện Thông tư ở tình trạng **`HET_HIEU_LUC_MOT_PHAN`**.
+Văn bản gồm **4 điều và 4 Phụ lục** (Phụ lục I gồm 27 mục chuyên ngành; Phụ lục II về kiểm tra chuyên ngành trước thông quan; Phụ lục III về kiểm tra chuyên ngành sau thông quan; Phụ lục IV sửa đổi một số mục danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn), đã được trích xuất **3.721 dòng dữ liệu** tại `danh-muc/01-2024-tt-bnnptnt.csv` và được dẫn chiếu tại **1.468 mã HS** trong biểu thuế xuất nhập khẩu. Hiện Thông tư ở tình trạng **`HET_HIEU_LUC_MOT_PHAN`**: mục 18 Phụ lục I đã được sửa đổi, bổ sung bởi [[sources/18-2024-tt-bnnptnt|18/2024/TT-BNNPTNT]] (từ `13/01/2025`), và các quy định về kiểm tra chất lượng đối với sản phẩm, hàng hóa tại Phụ lục II và Phụ lục III đã bị bãi bỏ bởi [[sources/27-2026-tt-bnnmt|27/2026/TT-BNNMT]] (từ `01/07/2026`, khoản 3 Điều 6).
 
 ## Tình trạng hiệu lực
 
@@ -89,37 +89,37 @@ Khoản 2 Điều 3 quy định thay thế, bãi bỏ các văn bản, quy đị
 
 ## Bảng tổng hợp 27 Mục của Phụ lục I và Phụ lục II, III, IV
 
-| Phụ lục / Mục | Lĩnh vực / Tên danh mục hàng hóa | Số dòng CSV còn hiệu lực (`danh-muc/01-2024-tt-bnnptnt.csv`) | Loại tác động chính trong sổ |
+| Phụ lục / Mục | Lĩnh vực / Tên danh mục hàng hóa | Số dòng CSV đã trích (`danh-muc/01-2024-tt-bnnptnt.csv`) | Loại tác động chính trong sổ |
 |---|---|---|---|
-| Phụ lục I — Mục 1 | Động vật, sản phẩm động vật trên cạn thuộc diện phải kiểm dịch | 296 | `KIEM_DICH_DONG_VAT` |
-| Phụ lục I — Mục 2 | Động vật khác trong chăn nuôi | 16 | `KHAC` |
-| Phụ lục I — Mục 3 | Giống vật nuôi cấm xuất khẩu | 15 | `CAM_XUAT_KHAU` |
-| Phụ lục I — Mục 4 | Giống vật nuôi cần bảo tồn | 38 | `KHAC` |
-| Phụ lục I — Mục 5 | Động vật, sản phẩm động vật thủy sản thuộc diện phải kiểm dịch | 365 | `KIEM_DICH_DONG_VAT` |
-| Phụ lục I — Mục 6 | Loài thủy sản được phép kinh doanh tại Việt Nam | 58 | `KHAC` |
-| Phụ lục I — Mục 7 | Các loài thủy sản xuất khẩu có điều kiện | 20 | `KHAC` |
-| Phụ lục I — Mục 8 | Các loài thủy sản cấm xuất khẩu | 21 | `CAM_XUAT_KHAU` |
-| Phụ lục I — Mục 9 | Vật thể thuộc diện kiểm dịch thực vật của Việt Nam | 619 | `KIEM_DICH_THUC_VAT` |
-| Phụ lục I — Mục 10 | Thực phẩm có nguồn gốc thực vật nhập khẩu | 544 | `KIEM_TRA_ATTP` |
-| Phụ lục I — Mục 11 | Giống cây trồng | 179 | `KHAC` |
-| Phụ lục I — Mục 12 | Nguồn gen cây trồng cấm xuất khẩu | 54 | `CAM_XUAT_KHAU` |
-| Phụ lục I — Mục 13 | Muối (kể cả muối ăn và muối bị làm biến tính) — nhóm `2501` | 6 | `KHAC` |
-| Phụ lục I — Mục 14 | Sản phẩm thức ăn chăn nuôi thương mại công bố trên Cổng TTĐT của Bộ | 250 | `KHAC` |
-| Phụ lục I — Mục 15 | Hóa chất, sản phẩm sinh học, vi sinh vật cấm sử dụng trong thức ăn chăn nuôi | 25 | `KHAC` |
-| Phụ lục I — Mục 16 | Hóa chất, chế phẩm sinh học, vi sinh vật, nguyên liệu thức ăn được phép sử dụng trong nuôi trồng thủy sản | 434 | `KHAC` |
-| Phụ lục I — Mục 17 | Hóa chất, chế phẩm sinh học, vi sinh vật cấm sử dụng trong thức ăn thủy sản, sản phẩm xử lý môi trường NTTS | 30 | `KHAC` |
-| Phụ lục I — Mục 18 | Thuốc thú y, nguyên liệu thuốc thú y được phép nhập khẩu lưu hành tại Việt Nam (đã cập nhật Điều 2 `18/2024/TT-BNNPTNT`) | 181 | `KHAC` |
-| Phụ lục I — Mục 19 | Phân bón (Chương 31 và các mã liên quan) | 26 | `KHAC` |
-| Phụ lục I — Mục 20 | Hàng hóa cấm xuất khẩu là gỗ tròn, gỗ xẻ các loại từ gỗ rừng tự nhiên trong nước | 122 | `CAM_XUAT_KHAU` |
-| Phụ lục I — Mục 21 | Gỗ và sản phẩm chế biến từ gỗ khi xuất khẩu phải có hồ sơ lâm sản hợp pháp | 213 | `KHAC` |
-| Phụ lục I — Mục 22 | Giống cây trồng lâm nghiệp | 61 | `KHAC` |
-| Phụ lục I — Mục 23 | Thuốc bảo vệ thực vật | 15 | `KHAC` |
+| Phụ lục I — Mục 1 | Động vật, sản phẩm động vật trên cạn thuộc diện phải kiểm dịch | 321 | `KIEM_DICH_DONG_VAT` |
+| Phụ lục I — Mục 2 | Động vật khác trong chăn nuôi | (gộp nhóm tham chiếu) | Quản lý chuyên ngành chăn nuôi |
+| Phụ lục I — Mục 3 | Giống vật nuôi cấm xuất khẩu | (danh mục theo tên giống) | `CAM_XUAT_KHAU` |
+| Phụ lục I — Mục 4 | Giống vật nuôi cần bảo tồn | (danh mục theo tên giống) | Quản lý giống vật nuôi |
+| Phụ lục I — Mục 5 | Động vật, sản phẩm động vật thủy sản thuộc diện phải kiểm dịch | 384 | `KIEM_DICH_DONG_VAT` |
+| Phụ lục I — Mục 6 | Loài thủy sản được phép kinh doanh tại Việt Nam | 80 | `KHAC` |
+| Phụ lục I — Mục 7 | Các loài thủy sản xuất khẩu có điều kiện | 39 | `KHAC` |
+| Phụ lục I — Mục 8 | Các loài thủy sản cấm xuất khẩu | 33 | `CAM_XUAT_KHAU` |
+| Phụ lục I — Mục 9 | Vật thể thuộc diện kiểm dịch thực vật của Việt Nam | 841 | `KIEM_DICH_THUC_VAT` |
+| Phụ lục I — Mục 10 | Thực phẩm có nguồn gốc thực vật nhập khẩu | 743 | `KIEM_TRA_ATTP` |
+| Phụ lục I — Mục 11 | Giống cây trồng | 176 | `KHAC` |
+| Phụ lục I — Mục 12 | Nguồn gen cây trồng cấm xuất khẩu | (danh mục theo loài/giống) | `CAM_XUAT_KHAU` |
+| Phụ lục I — Mục 13 | Muối (kể cả muối ăn và muối bị làm biến tính) — nhóm `2501` | 1 | `KHAC` |
+| Phụ lục I — Mục 14 | Sản phẩm thức ăn chăn nuôi thương mại công bố trên Cổng TTĐT của Bộ | (theo mã tiếp nhận công bố) | Quản lý thức ăn chăn nuôi |
+| Phụ lục I — Mục 15 | Hóa chất, sản phẩm sinh học, vi sinh vật cấm sử dụng trong thức ăn chăn nuôi | (theo tên chất/CAS) | Cấm sử dụng trong TACN |
+| Phụ lục I — Mục 16 | Hóa chất, chế phẩm sinh học, vi sinh vật, nguyên liệu thức ăn được phép sử dụng trong nuôi trồng thủy sản | (danh mục chất/nguyên liệu) | Quản lý nuôi trồng thủy sản |
+| Phụ lục I — Mục 17 | Hóa chất, chế phẩm sinh học, vi sinh vật cấm sử dụng trong thức ăn thủy sản, sản phẩm xử lý môi trường NTTS | (theo tên chất/CAS) | Cấm sử dụng trong NTTS |
+| Phụ lục I — Mục 18 | Thuốc thú y, nguyên liệu thuốc thú y được phép nhập khẩu lưu hành tại Việt Nam | (danh mục hoạt chất/thuốc) | Quản lý thuốc thú y |
+| Phụ lục I — Mục 19 | Phân bón (Chương 31 và các mã liên quan) | 35 | `KHAC` |
+| Phụ lục I — Mục 20 | Hàng hóa cấm xuất khẩu là gỗ tròn, gỗ xẻ các loại từ gỗ rừng tự nhiên trong nước | 166 | `CAM_XUAT_KHAU` |
+| Phụ lục I — Mục 21 | Gỗ và sản phẩm chế biến từ gỗ khi xuất khẩu phải có hồ sơ lâm sản hợp pháp | 281 | `KHAC` |
+| Phụ lục I — Mục 22 | Giống cây trồng lâm nghiệp | 67 | `KHAC` |
+| Phụ lục I — Mục 23 | Thuốc bảo vệ thực vật | 21 | `KHAC` |
 | Phụ lục I — Mục 24 | Thuốc bảo vệ thực vật cấm sử dụng tại Việt Nam | 30 | `KHAC` |
-| Phụ lục I — Mục 25 | Lĩnh vực khai thác thủy sản (tàu cá, ngư cụ) | 39 | `KHAC` |
-| Phụ lục I — Mục 26 | Sản phẩm xử lý chất thải chăn nuôi | 37 | `KHAC` |
-| Phụ lục I — Mục 27 | Máy, thiết bị nông nghiệp | 3 | `KHAC` |
-| Phụ lục II | Danh mục hàng hóa nhập khẩu phải kiểm tra chuyên ngành **trước thông quan** (chỉ giữ phần kiểm dịch động/thực vật, ATTP, thú y, muối; đã loại bỏ 168 dòng `KIEM_TRA_CHAT_LUONG` bị bãi bỏ bởi `27/2026/TT-BNNMT`) | 2.365 | `KIEM_DICH_THUC_VAT`, `KIEM_DICH_DONG_VAT`, `KIEM_TRA_ATTP` |
-| Phụ lục III | Danh mục hàng hóa nhập khẩu phải kiểm tra chuyên ngành **sau thông quan** (toàn bộ 297 dòng `KIEM_TRA_CHAT_LUONG` đã bãi bỏ từ `01/07/2026` theo khoản 3 Điều 6 `27/2026/TT-BNNMT`) | 0 | (bãi bỏ kiểm tra chất lượng) |
+| Phụ lục I — Mục 25 | Lĩnh vực khai thác thủy sản (tàu cá, ngư cụ) | 43 | `KHAC` |
+| Phụ lục I — Mục 26 | Sản phẩm xử lý chất thải chăn nuôi | (danh mục chế phẩm) | Quản lý chăn nuôi |
+| Phụ lục I — Mục 27 | Máy, thiết bị nông nghiệp | (đối chiếu cùng Phụ lục III/IV) | Quản lý cơ điện nông nghiệp |
+| Phụ lục II | Danh mục hàng hóa nhập khẩu phải kiểm tra chuyên ngành **trước thông quan** | 372 | `KIEM_TRA_CHAT_LUONG` |
+| Phụ lục III | Danh mục hàng hóa nhập khẩu phải kiểm tra chuyên ngành **sau thông quan** | 88 | `KIEM_TRA_CHAT_LUONG` |
 | Phụ lục IV | Sửa đổi phương thức & căn cứ kiểm tra mục 3.1 (TACN), mục 4 (thức ăn thủy sản), mục 8 (keo dán gỗ), mục 9 (máy nông nghiệp) | (bảng quy chuẩn QCVN) | Kiểm tra trước / sau thông quan |
 
 ## Quy trình tra cứu và khai báo hải quan theo TT 01/2024/TT-BNNPTNT
@@ -162,9 +162,9 @@ Khoản 2 Điều 3 quy định thay thế, bãi bỏ các văn bản, quy đị
 ## Open questions
 
 - Sau khi Bộ Nông nghiệp và Môi trường ban hành các thông tư kiểm tra chất lượng theo khung 3 mức độ rủi ro năm 2026 (`27/2026/TT-BNNMT`), khi nào sẽ có văn bản hợp nhất hoặc thông tư thay thế toàn bộ 27 mục của `01/2024/TT-BNNPTNT`?
-- 12 mã HS (19 dòng, giữ nguyên văn từ bản in PDF Công báo như `28100000`, `28391910`, `29033990`, `29121110`, `34021190`, `34021390`, `34021990`, `38021000` ở Mục 16 và `29313900` ở Mục 18) khác AHTN 2022 hiện chờ rà soát ánh xạ riêng tại `registry/phien-ban-bieu-thue-mapping.yaml`.
+- Bảng `danh-muc/01-2024-tt-bnnptnt.csv` (3.721 dòng dữ liệu) hiện đang gắn `da_doi_chieu: false`; cần lộ trình rà soát từng mục với các Mục không gắn mã HS trực tiếp (Mục 2, 3, 4, 12, 14–18, 26, 27).
 
 ## Notes
 
 - Đã đọc toàn văn từ bộ 8 tệp PDF Công báo số 329 + 330 đến số 343 + 344 ngày 21/02/2024 (`raw/download/congbaocdn.chinhphu.vn/01-2024-tt-bnnptnt.pdf` và `-p2.pdf` đến `-p8.pdf`, có lớp chữ điện tử ký số bởi Văn phòng Chính phủ ngày 18/03/2024).
-- Bảng mã HS đã đối chiếu trọn bộ tại `danh-muc/01-2024-tt-bnnptnt.csv` (`da_doi_chieu: true`: **6.062 dòng dữ liệu còn hiệu lực**, **2.188 mã HS duy nhất**; Phụ lục I `3.697` dòng đủ `27/27` mục, Phụ lục II `2.365` dòng kiểm dịch/ATTP/KHAC, Phụ lục III `0` dòng sau khi loại bỏ `465` dòng KTCL theo `27/2026/TT-BNNMT`).
+- Bảng mã HS đã trích xuất tại `danh-muc/01-2024-tt-bnnptnt.csv` (3.721 dòng dữ liệu: Phụ lục I 3.261 dòng, Phụ lục II 372 dòng, Phụ lục III 88 dòng; phủ 1.468 mã HS trong biểu thuế).

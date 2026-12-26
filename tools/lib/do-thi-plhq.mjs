@@ -211,7 +211,7 @@ export function dungDoThiPlhq(so, root = ROOT, today = homNay(), bundles = {}) {
     if (!idDieu || dinhMap.has(idDieu)) return;
     const m = String(idDieu).match(RE_ID_DIEU_PARSE);
     if (!m) return;
-    const [, slug, dieuStr, khoanStr, diemStr] = m;
+    const [, slug, dieuStr, khoanStr, diemStr, phanStr] = m;
     const doc = bySlug.get(slug);
     if (!doc) return;
     themDinh({
@@ -222,6 +222,7 @@ export function dungDoThiPlhq(so, root = ROOT, today = homNay(), bundles = {}) {
       dieu: /^\d+$/.test(dieuStr) ? Number(dieuStr) : dieuStr,
       khoan: khoanStr != null ? (/^\d+$/.test(khoanStr) ? Number(khoanStr) : khoanStr) : null,
       diem: diemStr ?? null,
+      ...(phanStr ? { phan: phanStr } : {}),
       trang_thai_dieu: 'NGUYEN_BAN',
       hieu_luc_tu: chuanNgay(doc.hieu_luc_tu),
       het_hieu_luc_tu: chuanNgay(doc.het_hieu_luc_tu),
@@ -1028,7 +1029,7 @@ function napBanDoNoiDungDieuNguonTuKho(so, root = ROOT) {
     if (!d?._slug || !Array.isArray(d.xac_minh?.dieu_khoan)) continue;
     for (const c of d.xac_minh.dieu_khoan) {
       if (Number.isInteger(c?.dieu) && typeof c?.noi_dung === 'string') {
-        ghiNeuDaiHon(idDieuKhoan(d._slug, c.dieu, c.khoan, c.diem), c.noi_dung);
+        ghiNeuDaiHon(idDieuKhoan(d._slug, c.dieu, c.khoan, c.diem, c.phan), c.noi_dung);
       }
     }
   }
@@ -1037,7 +1038,7 @@ function napBanDoNoiDungDieuNguonTuKho(so, root = ROOT) {
     for (const [slug, items] of fullBySlug.entries()) {
       for (const c of items) {
         if (Number.isInteger(c?.dieu) && typeof c?.noi_dung === 'string') {
-          ghiNeuDaiHon(idDieuKhoan(slug, c.dieu, c.khoan, c.diem), c.noi_dung);
+          ghiNeuDaiHon(idDieuKhoan(slug, c.dieu, c.khoan, c.diem, c.phan), c.noi_dung);
         }
       }
     }

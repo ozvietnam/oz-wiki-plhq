@@ -217,7 +217,7 @@ export function quetQuyTacHeSoChuTheVanBan(slug, dieuKhoanList = []) {
     const isRuleArticle = /(mức phạt tiền|hình thức xử phạt|nguyên tắc xử phạt|đối tượng bị xử phạt)/u.test(lower);
     if (!isRuleArticle) continue;
 
-    const unitEid = dk.id || idDieuKhoan(slug, dk.dieu, dk.khoan, dk.diem);
+    const unitEid = dk.id || idDieuKhoan(slug, dk.dieu, dk.khoan, dk.diem, dk.phan);
     const vanSha = dk.van || tinhVanTay(txt);
 
     const laGocToChuc = /(?:mức phạt tiền[^.;]{0,140}(?:là mức phạt tiền|áp dụng)\s*(?:đối với|cho)\s*(?:tổ|tô)\s*chức|(?:tổ|tô)\s*chức có cùng hành vi[^.;]{0,60}(?:gấp|bằng)|cá nhân[^.;]{0,90}(?:bằng\s*1\/2|giảm\s*đi\s*một\s*nửa))/u.test(lower)
@@ -841,7 +841,7 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
         }
 
         for (const dk of vb.dieu_khoan || []) {
-          const eid = dk.id || idDieuKhoan(slug, dk.dieu, dk.khoan, dk.diem);
+          const eid = dk.id || idDieuKhoan(slug, dk.dieu, dk.khoan, dk.diem, dk.phan);
           const verbatim = String(dk.noi_dung || '').normalize('NFC');
           const van = dk.van || tinhVanTay(verbatim);
           const trangDau = dk.trang_dau ?? dk.trang_pdf ?? null;
@@ -891,7 +891,7 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
                 : 'MUC_PHAT';
             insAnchor.run(normId, eid, vaiTroNeo);
 
-            const keySlugDieu = `${slug}::${dk.dieu}`;
+            const keySlugDieu = `${slug}::${dk.dieu}${dk.phan ? `::${dk.phan}` : ''}`;
             if (!normIdsBySlugAndDieu.has(keySlugDieu)) normIdsBySlugAndDieu.set(keySlugDieu, []);
             normIdsBySlugAndDieu.get(keySlugDieu).push({
               normId,
@@ -919,7 +919,8 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
           }
         }
         // Liên kết ngưỡng miễn cá nhân/tổ chức (Điều 6 Khoản 3) và cửa khai bổ sung (Điều 9) cho các điều chế tài cùng văn bản xử phạt
-        const [slug] = key.split('::');
+        const [slug, , phanPart] = key.split('::');
+        if (phanPart) continue;
         const d5List = normIdsBySlugAndDieu.get(`${slug}::5`) || [];
         const d6List = normIdsBySlugAndDieu.get(`${slug}::6`) || [];
         const d9List = normIdsBySlugAndDieu.get(`${slug}::9`) || [];
@@ -1176,10 +1177,11 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
     return rows.filter((r) => r.valid_from <= ngay && ngay < r.valid_to);
   }
 
-  function layNgoaiLeVaKhacPhucTheoDieuKhoan(slug, dieu, khoan = null, taiNgay = null) {
+  function layNgoaiLeVaKhacPhucTheoDieuKhoan(slug, dieu, khoan = null, taiNgay = null, phan = null) {
+    const pSuffix = phan ? `:p${phan}` : '';
     const candidates = khoan != null
-      ? [`norm:${slug}:d${dieu}:k${khoan}`, `norm:${slug}:d${dieu}`]
-      : [];
+      ? [`norm:${slug}:d${dieu}:k${khoan}${pSuffix}`, `norm:${slug}:d${dieu}${pSuffix}`]
+      : (phan ? [`norm:${slug}:d${dieu}${pSuffix}`] : []);
     const seen = new Map();
     for (const nid of candidates) {
       for (const r of layNgoaiLeVaKhacPhuc(nid, taiNgay)) {
@@ -1187,9 +1189,10 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
       }
     }
     if (seen.size === 0) {
-      const prefix = `norm:${slug}:d${dieu}%`;
+      const prefix = `norm:${slug}:d${dieu}%${pSuffix}`;
       const matchedIds = db.prepare('SELECT norm_id FROM legal_norms WHERE norm_id LIKE ? LIMIT 8').all(prefix);
       for (const row of matchedIds) {
+        if (!phan && row.norm_id.includes(':p')) continue;
         for (const r of layNgoaiLeVaKhacPhuc(row.norm_id, taiNgay)) {
           if (!seen.has(r.norm_id)) seen.set(r.norm_id, r);
         }

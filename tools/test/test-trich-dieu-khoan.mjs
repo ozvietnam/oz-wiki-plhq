@@ -671,6 +671,27 @@ test('phanTichCacKhoiDieu tách đủ cả Điều Quyết định và Điều Q
     ['qd:1', 'qd:2', 'qd:3', 'quy-trinh:1', 'quy-trinh:2', 'quy-trinh:3', 'quy-trinh:4'],
   );
   assert.ok(!blocks.some((b) => b.segments.some((s) => s.text.includes('Nội dung mẫu trong Phụ lục'))));
+
+  const ocrPhuLucDamaged = phanTichCacKhoiDieu([
+    [
+      'QUYẾT ĐỊNH:',
+      'Điều 1. Ban hành Quy trình kiểm tra xuất xứ hàng hóa.',
+      'Nơi nhận:',
+      'QUY TRÌNH',
+      'Điều 1. Phạm vi điều chỉnh của quy trình.',
+      'Điều 2. Trách nhiệm các đơn vị thực hiện đến hết quy trình.',
+      '` lục I',
+      'MẪU SỐ 01',
+      '1. Thông báo kết quả.',
+    ].join('\n'),
+  ]);
+  assert.deepEqual(
+    ocrPhuLucDamaged.map((b) => `${b.phan || 'qd'}:${b.dieu}`),
+    ['qd:1', 'quy-trinh:1', 'quy-trinh:2'],
+    'Phải dừng quy trình khi gặp OCR hỏng "` lục I" / MẪU SỐ 01',
+  );
+  const d2Ocr = ocrPhuLucDamaged[2].segments.map((s) => s.text).join('\n');
+  assert.ok(!d2Ocr.includes('lục I') && !d2Ocr.includes('MẪU SỐ 01'));
 });
 
 console.log(`\nHoàn tất: ${passed}/${total} bài kiểm thử tools/trich-dieu-khoan.mjs PASS.`);

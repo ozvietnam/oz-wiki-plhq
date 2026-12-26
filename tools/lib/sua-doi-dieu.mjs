@@ -403,7 +403,7 @@ function docBanDoDieuJsonlTheoSlug(root, slug, cache) {
     try {
       const rec = JSON.parse(s);
       if (rec && typeof rec === 'object' && !Array.isArray(rec) && Number.isInteger(rec.dieu) && typeof rec.noi_dung === 'string') {
-        const id = idDieuKhoan(slug, rec.dieu, rec.khoan, rec.diem);
+        const id = idDieuKhoan(slug, rec.dieu, rec.khoan, rec.diem, rec.phan);
         byId.set(id, rec);
       }
     } catch {

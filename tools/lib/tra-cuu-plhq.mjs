@@ -635,9 +635,9 @@ function dinhKemChiMucKho(store) {
     const k = khoa(vb.so_hieu);
     if (k) dkNguonAByKhoa.set(k, vb);
     for (const dk of vb.dieu_khoan || []) {
-      const fullId = dk.id || idDieuKhoan(vb.slug, dk.dieu, dk.khoan, dk.diem);
+      const fullId = dk.id || idDieuKhoan(vb.slug, dk.dieu, dk.khoan, dk.diem, dk.phan);
       if (dk.noi_dung) dieuNoiDungById.set(fullId, dk.noi_dung);
-      const capId = idDieuKhoan(vb.slug, dk.dieu);
+      const capId = idDieuKhoan(vb.slug, dk.dieu, null, null, dk.phan);
       if (!dieuNoiDungById.has(capId) && dk.noi_dung) dieuNoiDungById.set(capId, dk.noi_dung);
       let listCap = dieuByCapId.get(capId);
       if (!listCap) {
@@ -733,12 +733,13 @@ export function dongGoiBangChungQuyetDinhMcp({
     const noiDung = String(dk.noi_dung || '').normalize('NFC');
     const slug = dk.slug || laySlugVb(fallbackVb) || null;
     return {
-      unit_eid: slug && dk.dieu != null ? idDieuKhoan(slug, dk.dieu, dk.khoan, dk.diem) : null,
+      unit_eid: dk.id || (slug && dk.dieu != null ? idDieuKhoan(slug, dk.dieu, dk.khoan, dk.diem, dk.phan) : null),
       so_hieu: dk.so_hieu || fallbackVb?.so_hieu || null,
       tinh_trang: dk.tinh_trang || fallbackVb?.tinh_trang || null,
       dieu: dk.dieu ?? null,
       khoan: dk.khoan ?? null,
       diem: dk.diem ?? null,
+      ...(dk.phan ? { phan: dk.phan } : {}),
       trang_pdf: dk.trang_pdf ?? null,
       sha256_pdf: dk.sha256_pdf || null,
       van_tay_sha256: tinhVanTay(noiDung),
@@ -770,7 +771,7 @@ export function dongGoiBangChungQuyetDinhMcp({
     const candidatesN3 = [];
     for (const dk of queryList) {
       if (!dk.slug || dk.dieu == null) continue;
-      const related = normGraph.layNgoaiLeVaKhacPhucTheoDieuKhoan(dk.slug, dk.dieu, dk.khoan ?? null, taiNgay);
+      const related = normGraph.layNgoaiLeVaKhacPhucTheoDieuKhoan(dk.slug, dk.dieu, dk.khoan ?? null, taiNgay, dk.phan ?? null);
       for (const r of related) {
         if (ngan3Map.has(r.norm_id) || (r.unit_eid && ngan2UnitEids.has(r.unit_eid))) continue;
         ngan3Map.set(r.norm_id, true);
@@ -5674,7 +5675,7 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
       const seenNeoCap = new Set();
       const sortedNeos = [...(ent.diem_neo_dieu_khoan || [])]
         .filter((neo) => {
-          const cap = `${khoa(neo?.so_hieu)}::${String(neo?.id_dieu || '').replace(/:k:[^:]+(?::dm:[^:]+)?$/, '')}`;
+          const cap = `${khoa(neo?.so_hieu)}::${String(neo?.id_dieu || '').replace(/:k:[^:]+(?::dm:[^:]+)?(?=(?::p:[^:]+)?$)/, '')}`;
           if (!neo?.so_hieu || seenNeoCap.has(cap)) return false;
           seenNeoCap.add(cap);
           return true;
@@ -5713,10 +5714,10 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
             addRel(dNeo.so_hieu, entBonus + 12);
           }
           // Nếu có điều khoản nguồn A tại điểm neo thực thể mà chưa nằm trong topDieuKhoan -> chèn ứng viên neo!
-          const capId = String(neo.id_dieu || '').replace(/:k:[^:]+(?::dm:[^:]+)?$/, '');
+          const capId = String(neo.id_dieu || '').replace(/:k:[^:]+(?::dm:[^:]+)?(?=(?::p:[^:]+)?$)/, '');
           const capEntry = store.dieuByCapId instanceof Map ? store.dieuByCapId.get(capId)?.[0] : null;
           if (capEntry && ent.tang_khop !== 'BM25_HAI_KENH') {
-            const dKey = `${khoa(capEntry.vb.so_hieu)}::${chuanHoaDieu(capEntry.dk.dieu)}`;
+            const dKey = `${khoa(capEntry.vb.so_hieu)}::${chuanHoaDieu(capEntry.dk.dieu)}${capEntry.dk.phan ? `:${capEntry.dk.phan}` : ''}`;
             if (!daCoDkEnt.has(dKey)) {
               daCoDkEnt.add(dKey);
               const neoDkItem = {
@@ -5736,6 +5737,7 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
                 dieu: capEntry.dk.dieu,
                 khoan: capEntry.dk.khoan ?? null,
                 diem: capEntry.dk.diem ?? null,
+                ...(capEntry.dk.phan ? { phan: capEntry.dk.phan } : {}),
                 noi_dung: capEntry.dk.noi_dung,
                 trang_pdf: capEntry.dk.trang_pdf ?? null,
                 sha256_pdf: capEntry.dk.sha256_pdf ?? null,
@@ -5779,7 +5781,7 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
     for (let i = 0; i < Math.min(topDieuKhoan.length, 5); i += 1) {
       const dk = topDieuKhoan[i];
       if (dk.slug && dk.dieu != null) {
-        hatGiongA.push({ id: idDieuKhoan(dk.slug, dk.dieu), trong_so: Math.max(0.4, 1.1 - i * 0.15) });
+        hatGiongA.push({ id: idDieuKhoan(dk.slug, dk.dieu, null, null, dk.phan), trong_so: Math.max(0.4, 1.1 - i * 0.15) });
       }
     }
     const hatGiongB = [];
