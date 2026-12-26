@@ -694,4 +694,27 @@ test('phanTichCacKhoiDieu tách đủ cả Điều Quyết định và Điều Q
   assert.ok(!d2Ocr.includes('lục I') && !d2Ocr.includes('MẪU SỐ 01'));
 });
 
+test('phanTichCacKhoiDieu không dừng sớm khi gặp Nơi nhận / TM. CHÍNH PHỦ nằm trong ngoặc kép của mẫu sửa đổi', () => {
+  const blocks = phanTichCacKhoiDieu([
+    [
+      'Điều 1. Sửa đổi biểu mẫu đính kèm nghị định.',
+      'Bãi bỏ Mẫu số 01 và thay bằng:',
+      '“CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM',
+      'Nơi nhận:',
+      'TM. CHÍNH PHỦ',
+      '- Lưu VT.”',
+      'Điều 2. Hiệu lực thi hành Nghị định này có hiệu lực kể từ ngày ký ban hành áp dụng thống nhất.',
+      'Điều 3. Trách nhiệm thi hành các Bộ trưởng và cơ quan có liên quan chịu trách nhiệm thi hành.',
+      'Nơi nhận:',
+      '- Như Điều 3;',
+      'TM. CHÍNH PHỦ',
+    ].join('\n'),
+  ]);
+  assert.deepEqual(
+    blocks.map((b) => b.dieu),
+    [1, 2, 3],
+    'Phải trích đủ Điều 1, 2, 3 và không dừng ở Nơi nhận / TM. CHÍNH PHỦ trong dấu ngoặc kép',
+  );
+});
+
 console.log(`\nHoàn tất: ${passed}/${total} bài kiểm thử tools/trich-dieu-khoan.mjs PASS.`);

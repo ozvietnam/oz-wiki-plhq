@@ -461,10 +461,12 @@ export function phanTichCacKhoiDieu(pages) {
       }
 
       if (
-        (blocks.length >= 1 && RE_CUOI_VAN_BAN.test(trimmed))
-        || RE_DAU_KY_KET_THUC.test(trimmed)
-        || (inAttachedQuyTrinh && quoteDepth === 0 && RE_DUNG_QUY_TRINH_DINH_KEM.test(trimmed))
-        || (blocks.length >= 2 && quoteDepth === 0 && RE_QUOC_HIEU_DINH_KEM.test(trimmed))
+        quoteDepth === 0 && (
+          (blocks.length >= 1 && RE_CUOI_VAN_BAN.test(trimmed))
+          || RE_DAU_KY_KET_THUC.test(trimmed)
+          || (inAttachedQuyTrinh && RE_DUNG_QUY_TRINH_DINH_KEM.test(trimmed))
+          || (blocks.length >= 2 && RE_QUOC_HIEU_DINH_KEM.test(trimmed))
+        )
       ) {
         dongKhoi();
         const isQuyetDinhBanHanhQuyTrinh = !inAttachedQuyTrinh
