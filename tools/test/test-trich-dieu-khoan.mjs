@@ -694,4 +694,71 @@ test('phanTichCacKhoiDieu tách đủ cả Điều Quyết định và Điều Q
   assert.ok(!d2Ocr.includes('lục I') && !d2Ocr.includes('MẪU SỐ 01'));
 });
 
+test('phanTichCacKhoiDieu không dừng sớm khi gặp Nơi nhận / TM. CHÍNH PHỦ nằm trong ngoặc kép của mẫu sửa đổi', () => {
+  const blocks = phanTichCacKhoiDieu([
+    [
+      'Điều 1. Sửa đổi biểu mẫu đính kèm nghị định.',
+      'Bãi bỏ Mẫu số 01 và thay bằng:',
+      '“CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM',
+      'Nơi nhận:',
+      'TM. CHÍNH PHỦ',
+      '- Lưu VT.”',
+      'Điều 2. Hiệu lực thi hành Nghị định này có hiệu lực kể từ ngày ký ban hành áp dụng thống nhất.',
+      'Điều 3. Trách nhiệm thi hành các Bộ trưởng và cơ quan có liên quan chịu trách nhiệm thi hành.',
+      'Nơi nhận:',
+      '- Như Điều 3;',
+      'TM. CHÍNH PHỦ',
+    ].join('\n'),
+  ]);
+  assert.deepEqual(
+    blocks.map((b) => b.dieu),
+    [1, 2, 3],
+    'Phải trích đủ Điều 1, 2, 3 và không dừng ở Nơi nhận / TM. CHÍNH PHỦ trong dấu ngoặc kép',
+  );
+});
+
+test('phanTichCacKhoiDieu không nuốt Phụ lục / Nơi nhận khi OCR sót ngoặc mở “ ở đầu Điều cuối hoặc giữa bài', () => {
+  const blocks = phanTichCacKhoiDieu([
+    [
+      'Điều 1. Quy định chung với lỗi OCR “ sót ngoặc mở không có dấu đóng ở đoạn này.',
+      'Nội dung quy định thủ tục thực hiện đầy đủ trên hệ thống.',
+      'Điều 2. Hiệu lực thi hành kể từ ngày ký và các tổ chức liên quan chịu trách nhiệm.',
+      '“Điều 3. Trách nhiệm thi hành của Bộ trưởng và Thủ trưởng cơ quan ngang bộ.',
+      '` Nơi nhận:',
+      '- Thủ tướng Chính phủ;',
+      'KT. THỦ TƯỚNG',
+      'PHỤ LỤC SỐ 01',
+      'DANH MỤC HÀNG HÓA BÌNH ỔN GIÁ',
+    ].join('\n'),
+  ]);
+  assert.deepEqual(blocks.map((b) => b.dieu), [1, 2, 3]);
+  const d3 = blocks[2].segments.map((s) => s.text).join(' ');
+  assert.ok(!d3.includes('Thủ tướng') && !d3.includes('PHỤ LỤC'), `Điều 3 bị rò đuôi: ${d3}`);
+
+  const blocksAscii = phanTichCacKhoiDieu([
+    [
+      'Điều 1. Nội dung chính với lỗi OCR “ dư ngoặc mở trong thân điều luật.',
+      'Các bộ ngành phối hợp triển khai thực hiện.',
+      'Noi tp a TM. CHINH PHU',
+      '- Lưu VT;',
+      'Phu luc I',
+      'CHI TIEU DANG KY THONG TIN',
+    ].join('\n'),
+  ]);
+  assert.equal(blocksAscii.length, 1);
+  const d1 = blocksAscii[0].segments.map((s) => s.text).join(' ');
+  assert.ok(!d1.includes('CHINH PHU') && !d1.includes('Phu luc I'), `Rò TM/Phu luc: ${d1}`);
+
+  const blocksSubArt = phanTichCacKhoiDieu([
+    [
+      'Điều 1. Sửa đổi quy định chung về khiếu nại và thẩm quyền giải quyết hành chính.',
+      'Điều 2. Bổ sung Điều 3a vào sau Điều 3',
+      '“Điều 3a. Vụ việc phức tạp được quy định cụ thể trong nghị định này để áp dụng thống nhất.',
+      '1. Cơ quan chuyên môn có trách nhiệm phối hợp giải quyết.”',
+      'Điều 3. Hiệu lực thi hành kể từ ngày ký ban hành trên phạm vi cả nước.',
+    ].join('\n'),
+  ]);
+  assert.deepEqual(blocksSubArt.map((b) => b.dieu), [1, 2, 3], 'Không được bỏ sót Điều 2 khi “Điều 3a mở ngoặc đứng liền sau');
+});
+
 console.log(`\nHoàn tất: ${passed}/${total} bài kiểm thử tools/trich-dieu-khoan.mjs PASS.`);
