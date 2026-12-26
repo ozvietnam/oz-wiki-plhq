@@ -31,7 +31,7 @@ const RE_DIEU_LINE = /^\s*[ĐÐ]iều\s+(\d+)([a-zđ])?(?:\s*[.:–-](?:(\d{1,3}
 const RE_DIEU_OCR_SEQUENTIAL = /^\s*[_“"«'*\-.\s¡]*[ĐÐD][iìíỉĩị]?[eêéèẻẽẹếềểễệ]u\s+(\d+)([a-zđ])?(?:\s*[.:–-](?:(\d{1,3})(?=\s|$|\p{L}|\(|\[)|(?=\s|$|\p{L}))|\s*,\s+(?=\p{Lu}))/iu;
 const RE_DIEU_KHONG_CHAM_TUAN_TU = /^\s*[ĐÐdđ]iều\s+(\d+)([a-zđ])?\s+(?!(?:Thông\s+tư|Nghị\s+định|Luật|Quyết\s+định|Pháp\s+lệnh|Hiến\s+pháp|Bộ\s+luật|Nghị\s+quyết|Lệnh|này|trên|dưới|sau\s+đây)\b)\p{Lu}/u;
 const RE_MUC_LUC_DOTS = /(?:\.{3,}|…+|(?:\.\s+){3,})\s*\d+\s*$/;
-const RE_CUOI_VAN_BAN = /^\s*(?:[`*\-_|.]*\s*N[oơ]i nhận\s*:|(?:(?:[`*\-_|.]*\s*N[oơi]i(?:\s+\S+){1,3})\s+)?TM\.\s*(?:CH[IÍ]NH PH[UỦ]|ỦY BAN|QUỐC HỘI)(?![\p{L}\p{N}_])|KT\.\s*(?:THỦ TƯỚNG|BỘ TRƯỞNG|CHỦ TỊCH)(?![\p{L}\p{N}_])|TL\.\s*BỘ TRƯỞNG(?![\p{L}\p{N}_])|PH[ỤU]\s+L[ỤU]C(?:\s+(?:SỐ\s+)?[IVXLCD\d]+)?(?:\s*\((?:được|bị)\s+bãi\s+bỏ\))?\s*(?:[:.–-]\s*.*)?$)/iu;
+const RE_CUOI_VAN_BAN = /^\s*(?:[`*\-_|.]*\s*N[oơ]i nhận\s*:|(?:(?:[`*\-_|.]*\s*N[oơi]i(?:\s+\S+){1,3})\s+)?TM\.\s*(?:CH[IÍ]NH PH[UỦ]|ỦY BAN|QUỐC HỘI)(?![\p{L}\p{N}_])|KT\.\s*(?:THỦ TƯỚNG|BỘ TRƯỞNG|CHỦ TỊCH)(?![\p{L}\p{N}_])|TL\.\s*BỘ TRƯỞNG(?![\p{L}\p{N}_])|PH[ỤU]\s+L[ỤU]C(?:\s+(?:SỐ\s+)?[IVXLCD\d]+(?:\.\d+)*)?(?:\s*\((?:được|bị)\s+bãi\s+bỏ\))?\s*(?:(?:[:–-]|\.(?=\s|$))\s*.*)?$)/iu;
 const RE_DAU_KY_KET_THUC = /^\s*(?:[`*\-_|.]*\s*N[oơ]i nhận\s*:|(?:(?:[`*\-_|.]*\s*N[oơi]i(?:\s+\S+){1,3})\s+)?TM\.\s*(?:CH[IÍ]NH PH[UỦ]|ỦY BAN|QUỐC HỘI)(?![\p{L}\p{N}_])|KT\.\s*(?:THỦ TƯỚNG|BỘ TRƯỞNG|CHỦ TỊCH)(?![\p{L}\p{N}_])|TL\.\s*BỘ TRƯỞNG(?![\p{L}\p{N}_]))/iu;
 // Quốc hiệu mở đầu một quy chuẩn/văn bản đính kèm tách biệt sau khi phần Điều của Thông tư gốc đã trích đủ.
 const RE_QUOC_HIEU_DINH_KEM = /^\s*CỘNG\s+(?:H[ÒO]A|HO[ÀA])\s+XÃ\s+HỘI\s+CHỦ\s+NGHĨA\s+VIỆT\s+NAM\s*$/u;

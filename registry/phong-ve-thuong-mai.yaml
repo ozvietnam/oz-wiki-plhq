@@ -487,7 +487,7 @@ vu_viec:
   - ma_vu_viec: AC03.AD20
     loai_bien_phap: CHONG_LAN_TRANH
     ten_mat_hang: Một số sản phẩm thép cán nóng khổ rộng lớn hơn 1.880 mm và nhỏ hơn hoặc bằng 2.300 mm
-    trang_thai: DANG_DIEU_TRA
+    trang_thai: DANG_AP_DUNG
     xuat_xu_bi_ap:
       - CN
     ma_hs:
@@ -518,21 +518,24 @@ vu_viec:
       - '72269110'
       - '72269190'
     dai_thue_suat_phan_tram:
-      toi_thieu: null
-      toi_da: null
+      toi_thieu: 27.83
+      toi_da: 27.83
       ghi_chu: >-
-        Đang trong giai đoạn điều tra chống lẩn tránh biện pháp CBPG (liên quan biện pháp gốc AD20 tại QĐ 1959/QĐ-BCT có mức thuế
-        23,10%–27,83%), chưa có quyết định áp thuế chính thức tính đến ngày 26/11/2026.
-    hieu_luc_tu: '2025-10-27'
-    het_hieu_luc_tu: null
+        Trung Quốc: áp dụng mức thuế chống lẩn tránh biện pháp PVTM chính thức 27,83% đối với tất cả công ty sản xuất/xuất khẩu Trung Quốc
+        hoặc hàng không có C/O nước khác (trên cơ sở QĐ 1959/QĐ-BCT; không áp với tấm dày >= 10 mm, carbon > 0,30%, sản phẩm loại trừ tại
+        QĐ 1959/QĐ-BCT; miễn trừ mác BW450, BS700MCK2, AG700, LG700T theo Mục 3.3 Thông báo kèm QĐ 1917/QĐ-BCT).
+    hieu_luc_tu: '2026-08-12'
+    het_hieu_luc_tu: '2030-07-06'
     mien_tru_co_ban: true
     chuoi_quyet_dinh:
       - so_hieu: 3176/QĐ-BCT
         vai_tro: KHOI_XUONG
+      - so_hieu: 1917/QĐ-BCT
+        vai_tro: CHINH_THUC
     ghi_chu_phap_ly: >-
-      Khởi xướng điều tra chống lẩn tránh biện pháp PVTM từ ngày 27/10/2025 theo QĐ 3176/QĐ-BCT đối với 26 mã HS thép cán nóng khổ rộng >
-      1.880 mm đến <= 2.300 mm xuất xứ Trung Quốc; doanh nghiệp nhập khẩu cần theo dõi khả năng áp dụng biện pháp chống lẩn tránh khi có kết
-      luận cuối cùng của Bộ Công Thương.
+      Khởi xướng điều tra theo QĐ 3176/QĐ-BCT (27/10/2025), áp dụng biện pháp tạm thời 27,83% theo QĐ 612/QĐ-BCT (17/04/2026–11/08/2026) và
+      áp dụng chính thức 27,83% từ 12/08/2026 đến hết 05/07/2030 theo QĐ 1917/QĐ-BCT (nối theo thời hạn QĐ 1959/QĐ-BCT); người khai hải
+      quan cần nộp C/O hoặc tự chứng nhận xuất xứ hợp lệ (CPTPP, RCEP, EVFTA, UKVFTA, ATIGA, VIFTA) nếu nhập từ nước ngoài Trung Quốc.
   - ma_vu_viec: AD21
     loai_bien_phap: CHONG_BAN_PHA_GIA
     ten_mat_hang: Một số sản phẩm ván sợi gỗ (MDF / HDF)

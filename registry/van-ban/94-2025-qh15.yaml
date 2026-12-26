@@ -1,0 +1,73 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 94/2025/QH15
+loai: LUAT
+ten: Luật Năng lượng nguyên tử
+co_quan: QH
+ngay_ban_hanh: '2025-06-27'
+hieu_luc_tu: '2026-01-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - quan-ly-ngoai-thuong/giay-phep
+  - kiem-tra-chuyen-nganh/bkhcn
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=214602
+    truy_cap: '2026-12-27'
+  - url: https://congbao.chinhphu.vn/van-ban/luat-so-94-2025-qh15-45598.htm
+    truy_cap: '2026-12-27'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/6/45598/57779-1-2025975-97694-2025-qh15.pdf
+    truy_cap: '2026-12-27'
+toan_van: raw/download/congbaocdn.chinhphu.vn/94-2025-qh15.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu vanban.chinhphu.vn (docid=214602) và toàn văn PDF Công báo số 975+976 ngày 25-07-2025 có lớp chữ (53 trang, SHA-256 6572e2b8a623cb6ec7c29ffaf7031a9fa86c29afd4cbb4846e11958e183ab7c2, Chủ tịch Quốc hội Trần Thanh Mẫn ký thông qua ngày 27-06-2025): gồm 8 Chương, 73 Điều; Điều 72 quy định có hiệu lực thi hành từ ngày 01-01-2026 và làm hết hiệu lực Luật Năng lượng nguyên tử số 18/2008/QH12 đã sửa đổi bởi Luật 35/2018/QH14 (trừ quy định chuyển tiếp tại Điều 73; Luật 18/2008/QH12, Luật 21/2017/QH14, Luật 97/2015/QH13 và Luật 61/2024/QH15 chưa mở mục riêng trong sổ). Quy định cốt lõi XNK: kiểm soát nhập khẩu, xuất khẩu vật liệu phóng xạ và thiết bị hạt nhân phải có giấy phép trước thông quan (Điều 30), kiểm soát hàng hóa tiêu dùng đã chiếu xạ (Điều 31), kiểm xạ hàng hóa nhập khẩu có dấu hiệu chứa/nhiễm phóng xạ (Điều 32), thông báo/khai báo và cấp giấy phép tiến hành công việc bức xạ đối với thiết bị bức xạ, nguồn phóng xạ và thiết bị y tế X-quang (Điều 24, Điều 55–56). Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-27'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh Luật này quy định về phát triển, ứng dụng năng lượng nguyên tử; an toàn bức xạ, bảo vệ bức xạ, an toàn hạt nhân và an ninh hạt nhân; nhà máy điện hạt nhân, lò phản ứng hạt nhân nghiên cứu; ứng phó sự cố bức xạ, sự cố hạt nhân, bồi thường thiệt hại bức xạ, thiệt hại hạt nhân; thanh sát hạt nhân và quản lý nhà nước trong lĩnh vực năng lượng nguyên tử.
+      trang_pdf: 1
+      sha256_pdf: 6572e2b8a623cb6ec7c29ffaf7031a9fa86c29afd4cbb4846e11958e183ab7c2
+    - dieu: 2
+      noi_dung: Điều 2. Đối tượng áp dụng Luật này áp dụng đối với tổ chức, cá nhân trong nước, người Việt Nam định cư ở nước ngoài, tổ chức, cá nhân nước ngoài, tổ chức quốc tế tiến hành hoạt động trong lĩnh vực năng lượng nguyên tử tại Việt Nam.
+      trang_pdf: 1
+      sha256_pdf: 6572e2b8a623cb6ec7c29ffaf7031a9fa86c29afd4cbb4846e11958e183ab7c2
+    - dieu: 3
+      noi_dung: Điều 3. Áp dụng Luật Năng lượng nguyên tử 1. Trường hợp luật, nghị quyết của Quốc hội ban hành trước ngày Luật này có hiệu lực thi hành có quy định cụ thể về năng lượng nguyên tử mà không trái với nguyên tắc bảo đảm an toàn bức xạ, an toàn hạt nhân và an ninh hạt nhân quy định tại Điều 6 của Luật này thì áp dụng quy định của luật, nghị quyết đó.
+      trang_pdf: 1
+      sha256_pdf: 6572e2b8a623cb6ec7c29ffaf7031a9fa86c29afd4cbb4846e11958e183ab7c2
+    - dieu: 14
+      noi_dung: 'Điều 14. Công việc bức xạ Công việc bức xạ bao gồm: 1. Vận hành thử tổ máy điện hạt nhân, lò phản ứng hạt nhân nghiên cứu; vận hành nhà máy điện hạt nhân, lò phản ứng hạt nhân nghiên cứu; 2. Vận hành thiết bị chiếu xạ; 3. Sử dụng thiết bị bức xạ; sử dụng, lưu giữ nguồn phóng xạ; 4. Sản xuất, chế biến chất phóng xạ, làm giàu urani, chế tạo nhiên liệu hạt nhân; 5. Thăm dò, khai thác, chế biến khoáng sản có tính phóng xạ;'
+      trang_pdf: 12
+      sha256_pdf: 6572e2b8a623cb6ec7c29ffaf7031a9fa86c29afd4cbb4846e11958e183ab7c2
+    - dieu: 23
+      noi_dung: Điều 23. Quan trắc phóng xạ môi trường 1. Quan trắc phóng xạ môi trường là việc theo dõi liên tục, định kỳ, đột xuất, có hệ thống về diễn biến phóng xạ trong các thành phần môi trường tại khu vực quan trắc.
+      trang_pdf: 17
+      sha256_pdf: 6572e2b8a623cb6ec7c29ffaf7031a9fa86c29afd4cbb4846e11958e183ab7c2
+    - dieu: 33
+      noi_dung: 'Điều 33. Yêu cầu về an toàn và an ninh cơ sở hạt nhân 1. Cơ sở hạt nhân bao gồm: a) Nhà máy điện hạt nhân; b) Cơ sở vận hành lò phản ứng hạt nhân nghiên cứu; c) Cơ sở chuyển hóa, làm giàu urani, chế tạo, tái chế nhiên liệu hạt nhân; d) Cơ sở lưu giữ, xử lý, chôn cất nhiên liệu hạt nhân đã qua sử dụng.'
+      trang_pdf: 23
+      sha256_pdf: 6572e2b8a623cb6ec7c29ffaf7031a9fa86c29afd4cbb4846e11958e183ab7c2
+    - dieu: 43
+      noi_dung: 'Điều 43. Địa điểm xây dựng nhà máy điện hạt nhân 1. Chủ đầu tư có trách nhiệm khảo sát, đánh giá chi tiết địa điểm xây dựng nhà máy điện hạt nhân. Việc khảo sát, đánh giá phải xem xét đầy đủ các yếu tố sau đây:'
+      trang_pdf: 30
+      sha256_pdf: 6572e2b8a623cb6ec7c29ffaf7031a9fa86c29afd4cbb4846e11958e183ab7c2
+    - dieu: 53
+      noi_dung: Điều 53. Chủ trương đầu tư, địa điểm, thiết kế, quyết định dự án đầu tư và xây dựng lò phản ứng hạt nhân nghiên cứu 1. Việc quyết định chủ trương đầu tư xây dựng lò phản ứng hạt nhân nghiên cứu thực hiện theo quy định tại Điều 42 của Luật này. 2. Việc khảo sát, đánh giá, phê duyệt địa điểm xây dựng lò phản ứng hạt nhân nghiên cứu phải tuân thủ quy định tại các khoản 1, 2, 3 và 5 Điều 43 của Luật này.
+      trang_pdf: 39
+      sha256_pdf: 6572e2b8a623cb6ec7c29ffaf7031a9fa86c29afd4cbb4846e11958e183ab7c2
+    - dieu: 62
+      noi_dung: Điều 62. Yêu cầu chung 1. Hoạt động thanh sát hạt nhân trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam do Cơ quan Năng lượng nguyên tử quốc tế phối hợp với cơ quan đầu mối quốc gia về hoạt động thanh sát hạt nhân quy định tại khoản 2 Điều này thực hiện nhằm xác minh việc tuân thủ điều ước quốc tế về không phổ biến vũ khí hạt nhân và thanh sát hạt nhân mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
+      trang_pdf: 46
+      sha256_pdf: 6572e2b8a623cb6ec7c29ffaf7031a9fa86c29afd4cbb4846e11958e183ab7c2
+    - dieu: 73
+      noi_dung: Điều 73. Quy định chuyển tiếp 1. Cơ chế, chính sách đặc biệt để đầu tư, xây dựng dự án điện hạt nhân, dự án lò phản ứng hạt nhân nghiên cứu được ban hành trước ngày Luật này có hiệu lực thi hành được tiếp tục thực hiện cho đến khi có văn bản sửa đổi, bổ sung hoặc thay thế bằng văn bản quy phạm pháp luật khác hoặc bị bãi bỏ bằng văn bản của cơ quan, người có thẩm quyền.
+      trang_pdf: 52
+      sha256_pdf: 6572e2b8a623cb6ec7c29ffaf7031a9fa86c29afd4cbb4846e11958e183ab7c2
+ghi_chu: Bổ sung theo rà soát QT 27/12 (Luật Năng lượng nguyên tử năm 2025 thay thế Luật 18/2008/QH12 từ 01/01/2026; cơ sở pháp lý cho thiết bị bức xạ, nguồn phóng xạ và hàng hóa kiểm xạ/chiếu xạ, chi tiết hóa tại NĐ 332/2025/NĐ-CP).
+tu_khoa:
+  - nang-luong-nguyen-tu
+  - an-toan-buc-xa
+  - thiet-bi-x-quang
+  - kiem-xa-hang-hoa
+  - giay-phep-nhap-khau

@@ -761,4 +761,30 @@ test('phanTichCacKhoiDieu không nuốt Phụ lục / Nơi nhận khi OCR sót n
   assert.deepEqual(blocksSubArt.map((b) => b.dieu), [1, 2, 3], 'Không được bỏ sót Điều 2 khi “Điều 3a mở ngoặc đứng liền sau');
 });
 
+test('phanTichCacKhoiDieu không dừng nhầm khi "Phụ lục III.1 kèm theo..." xuống dòng giữa Điều', () => {
+  const blocks = phanTichCacKhoiDieu([
+    [
+      'Điều 15. Danh mục các chất được kiểm soát',
+      '1. Danh mục các chất được kiểm soát cấm sản xuất, nhập khẩu được quy định tại',
+      'Phụ lục III.1 kèm theo Thông tư này.',
+      '2. Danh mục chất làm suy giảm tầng ô-dôn được quy định tại',
+      'Phụ lục III.2 kèm theo Thông tư này.',
+      'Điều 16. Hướng dẫn sử dụng các chất được kiểm soát',
+      '1. Tổ chức tuân thủ biện pháp quản lý quy định tại Điều này.',
+      'Điều 17. Hiệu lực thi hành kể từ ngày 07 tháng 01 năm 2022.',
+      'Nơi nhận:',
+      '- Lưu VT.',
+      'PHỤ LỤC III.1',
+      'DANH MỤC CÁC CHẤT CẤM',
+    ].join('\n'),
+  ]);
+  assert.deepEqual(
+    blocks.map((b) => b.dieu),
+    [15, 16, 17],
+    'Phải đi hết tới Điều 17, chỉ dừng khi gặp Nơi nhận hoặc tiêu đề PHỤ LỤC III.1',
+  );
+  const d15 = blocks[0].segments.map((s) => s.text).join(' ');
+  assert.ok(d15.includes('Phụ lục III.2'), 'Điều 15 phải giữ đủ khoản 1 và khoản 2');
+});
+
 console.log(`\nHoàn tất: ${passed}/${total} bài kiểm thử tools/trich-dieu-khoan.mjs PASS.`);
