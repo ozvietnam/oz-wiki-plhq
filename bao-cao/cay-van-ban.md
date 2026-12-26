@@ -1,6 +1,6 @@
 # Cây văn bản pháp luật XNK — 2026-12-26
 
-3706 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3708 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -3434,7 +3434,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 
 ## Quản lý ngoại thương `quan-ly-ngoai-thuong`
 
-39 văn bản, 34 chưa hết hiệu lực.
+40 văn bản, 34 chưa hết hiệu lực.
 
 - 🔵 [444/2026/NĐ-CP](../registry/van-ban/444-2026-nd-cp.yaml) — Quy định xử phạt vi phạm hành chính trong hoạt động thương mại, sản xuất, buôn bán hàng giả, hàng cấm và bảo vệ quyền lợi người tiêu dùng
 - 🟢 [3261/QĐ-BCT](../registry/van-ban/3261-qd-bct-2026.yaml) — Quyết định Ban hành Đề án Thúc đẩy thương mại điện tử xuyên biên giới nhằm nâng cao năng lực xuất khẩu của doanh nghiệp Việt Nam đến năm 2030
@@ -3473,6 +3473,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [60/2014/NĐ-CP](../registry/van-ban/60-2014-nd-cp.yaml) — Quy định về hoạt động in
 - 🟢 [195/2013/NĐ-CP](../registry/van-ban/195-2013-nd-cp.yaml) — Quy định chi tiết một số điều và biện pháp thi hành Luật Xuất bản
 - 🟢 [29/2012/QH12](../registry/van-ban/29-2012-qh12.yaml) — Luật Xuất bản
+- ⚫ [33/2005/QH11](../registry/van-ban/33-2005-qh11.yaml) — Bộ luật Dân sự _(hết hiệu lực 2017-01-01)_
 - 🟢 [36/2005/QH11](../registry/van-ban/36-2005-qh11.yaml) — Luật Thương mại
 - 🟢 [Công ước Viên 1980 (CISG)](../registry/van-ban/cong-uoc-vien-1980-cisg.yaml) — Công ước của Liên hợp quốc về hợp đồng mua bán hàng hoá quốc tế
 
@@ -4157,7 +4158,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Danh mục thuộc Bộ Xây dựng (vật liệu xây dựng, phương tiện giao thông) `kiem-tra-chuyen-nganh/bxd`
 
-25 văn bản, 18 chưa hết hiệu lực.
+26 văn bản, 18 chưa hết hiệu lực.
 
 - 🟢 [141/2026/VBHN-TT-BXD](../registry/van-ban/141-2026-vbhn-tt-bxd.yaml) — Văn bản hợp nhất Thông tư ban hành các Quy chuẩn kỹ thuật quốc gia về đường sắt (QCVN 21:2025/BXD – QCVN 28:2025/BXD)
 - 🔵 [89/2026/TT-BXD](../registry/van-ban/89-2026-tt-bxd.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về sản phẩm, hàng hóa vật liệu xây dựng
@@ -4183,6 +4184,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - ⚫ [19/2019/TT-BXD](../registry/van-ban/19-2019-tt-bxd.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về sản phẩm, hàng hóa vật liệu xây dựng _(hết hiệu lực 2024-01-01)_
 - ⚫ [05/2019/TT-BXD](../registry/van-ban/05-2019-tt-bxd.yaml) — Sửa đổi, bổ sung Phụ lục của Thông tư số 05/2018/TT-BXD ngày 29 tháng 6 năm 2018 của Bộ Xây dựng về hướng dẫn xuất khẩu khoáng sản làm vật liệu xây dựng _(hết hiệu lực 2021-08-15)_
 - ⚫ [41/2018/TT-BGTVT](../registry/van-ban/41-2018-tt-bgtvt.yaml) — Quy định Danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý nhà nước của Bộ Giao thông vận tải _(hết hiệu lực 2022-08-15)_
+- ⚫ [03/2018/TT-BGTVT](../registry/van-ban/03-2018-tt-bgtvt.yaml) — Quy định về kiểm tra chất lượng an toàn kỹ thuật và bảo vệ môi trường đối với ô tô nhập khẩu thuộc đối tượng của Nghị định số 116/2017/NĐ-CP _(hết hiệu lực 2025-01-01)_
 - ⚫ [20/2014/TT-BTC](../registry/van-ban/20-2014-tt-btc.yaml) — Quy định việc nhập khẩu xe ô tô, xe mô tô theo chế độ tài sản di chuyển của công dân Việt Nam định cư ở nước ngoài đã được giải quyết đăng ký thường trú tại Việt Nam _(hết hiệu lực 2023-01-01)_
 
 ### Danh mục thuộc Bộ Nội vụ (an toàn lao động) `kiem-tra-chuyen-nganh/bnv`
