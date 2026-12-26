@@ -67,11 +67,12 @@ tags:
 ## Căn cứ ban hành & Liên kết văn bản
 
 - **Văn bản trong sổ `registry/van-ban/` có liên quan:**
+  - `[[sources/31-2018-qh14]]` — Luật Trồng trọt (văn bản căn cứ ban hành, `CON_HIEU_LUC`).
   - `[[sources/778-qd-bnn-tt-2020]]` — Quyết định đính chính ngày hiệu lực tại `Điều 14.1` từ `"10/12/2020"` thành **`10/02/2020`**.
   - `[[sources/12-2025-tt-bnnmt]]` — Thông tư sửa đổi tên cơ quan/thẩm quyền tại `Điều 29` (từ `01/07/2025`).
   - `[[sources/116-2026-vbhn-tt-bnnmt]]` — Văn bản hợp nhất hiện hành của `26/2019/TT-BNNPTNT`.
   - `15/2017/NĐ-CP` — Nghị định cơ cấu tổ chức BNNPTNT cũ được dẫn tại căn cứ ban hành.
-- **Văn bản viện dẫn chưa lập mục riêng trong `registry/van-ban/`:** [[sources/31-2018-qh14]] (Luật Trồng trọt), `17-2011-tt-bnnptnt` (`khoản 4, 8, 11, 16, 17 Điều 5` bị bãi bỏ phần người kiểm định, lấy mẫu), `46-2015-tt-bnnptnt`.
+- **Văn bản viện dẫn chưa lập mục riêng trong `registry/van-ban/`:** `17-2011-tt-bnnptnt` (`khoản 4, 8, 11, 16, 17 Điều 5` bị bãi bỏ phần người kiểm định, lấy mẫu), `46-2015-tt-bnnptnt`.
 
 ## Nguồn gốc & Kiểm chứng tệp gốc
 
