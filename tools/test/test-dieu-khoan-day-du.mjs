@@ -695,6 +695,41 @@ try {
     });
   }
 
+  // 11. subModOnly (b.dieu <= 3) không làm rơi preamble Điều N. Tiêu đề ở khoản 1
+  await test('trichKhoanSuaDoiTuKhoi (b.dieu <= 3 / allowWithoutRelation) giữ nguyên tiêu đề Điều N ở khoản 1', () => {
+    const tmp = makeTmp();
+    mkdirSync(join(tmp, 'raw'), { recursive: true });
+    const rawTxt = [
+      'Điều 1. Ban hành kèm theo Thông tư này Quy tắc xuất xứ hàng hóa.',
+      `Điều 2. Thủ tục cấp và kiểm tra C/O thực hiện theo quy định tại: (chú thích “Thông tư gốc sửa đổi ${'a '.repeat(850)})`,
+      '1. Phụ lục III ban hành kèm theo Thông tư này về trình tự cấp chứng nhận xuất xứ hàng hóa;',
+      '2. Nghị định số 31/2018/NĐ-CP và Thông tư số 05/2018/TT-BCT hướng dẫn về xuất xứ hàng hóa.',
+    ].join('\n');
+    writeFileSync(join(tmp, 'raw', 'giu-tieu-de.txt'), rawTxt, 'utf8');
+    writeMinimalRegistry(tmp, [
+      {
+        slug: 'giu-tieu-de',
+        data: {
+          so_hieu: '04/2026/VBHN-BCT',
+          loai: 'VAN_BAN_HOP_NHAT',
+          ten: 'Kiểm thử giữ tiêu đề Điều 2 khoản 1',
+          co_quan: 'BCT',
+          ngay_ban_hanh: '2026-01-01',
+          tinh_trang: 'CON_HIEU_LUC',
+          nguon: [{ url: 'https://vbpl.vn/giu-tieu-de', truy_cap: '2026-01-01' }],
+          toan_van: 'raw/giu-tieu-de.txt',
+          xac_minh: { muc: 'NGUON_A', hieu_luc_da_doi_chieu: true, ngay: '2026-01-01' },
+        },
+      },
+    ]);
+    const res = chayTrichDieuKhoanDayDu({ root: tmp, slugs: ['giu-tieu-de'], write: true, coPdftotext: false });
+    assert.equal(res.da_trich, 1);
+    const rows = readFileSync(join(tmp, 'data/dieu-khoan-day-du/giu-tieu-de.dieu.jsonl'), 'utf8')
+      .trim().split('\n').map((l) => JSON.parse(l));
+    const d2k1 = rows.find((r) => r.dieu === 2 && r.khoan === 1);
+    assert.ok(d2k1 && d2k1.noi_dung.startsWith('Điều 2. Thủ tục cấp và kiểm tra C/O'), `Mất tiêu đề Điều 2: ${d2k1?.noi_dung}`);
+  });
+
   console.log(`\n${passed}/${passed + failed} test điều khoản đầy đủ đạt.`);
 } finally {
   for (const d of tmpDirs) {

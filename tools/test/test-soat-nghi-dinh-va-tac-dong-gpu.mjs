@@ -560,8 +560,9 @@ try {
 
   check(
     '9. Chế độ dieu-kien-xnk lọc đúng CON_HIEU_LUC/HET_HIEU_LUC_MOT_PHAN, 0 chồng chế độ cũ, giữ nguyên hậu tố :p2 & --phan 1/2, 2/2, --chi-dem',
-    dkRealP1.length >= 900 && dkRealP1.length <= 1300
-      && dkRealP2.length >= 900 && dkRealP2.length <= 1300
+    dkRealP1.length >= 900
+      && dkRealP2.length >= 900
+      && Math.abs(dkRealP1.length - dkRealP2.length) <= 2
       && dkZeroOverlap
       && nvRealSet.has('td:vb:01-2026-tt-bnnmt:d:5:p2')
       && ttRealSet.has('td:vb:01-2026-tt-bnnmt:d:20:p3')
@@ -594,7 +595,7 @@ try {
     '10. Chế độ dieu-khoan-con-lai phủ nốt CON_HIEU_LUC/HET_HIEU_LUC_MOT_PHAN, 0 chồng 4 chế độ trước & chia 8 phần khớp 100%',
     clRealFull.length >= 9000
       && clZeroOverlap
-      && clShards.every((s) => s.bayOk && s.ids.length >= 1100 && s.ids.length <= 1400)
+      && clShards.every((s) => s.bayOk && s.ids.length >= 1100 && Math.abs(s.ids.length - clRealFull.length / 8) <= 2)
       && clShardIds.length === clRealFull.length
       && new Set(clShardIds).size === clRealFull.length
       && JSON.stringify(mockClIds) === JSON.stringify(['td:vb:05-2026-tt-btc:d:7', 'td:vb:05-2026-tt-btc:d:8:p2']),
