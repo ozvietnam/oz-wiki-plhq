@@ -1,0 +1,146 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 71/2025/QH15
+loai: LUAT
+ten: Luật Công nghiệp công nghệ số
+co_quan: QH
+ngay_ban_hanh: '2025-06-14'
+hieu_luc_tu: '2026-01-01'
+tinh_trang: HET_HIEU_LUC_MOT_PHAN
+nhanh:
+  - quan-ly-ngoai-thuong/hang-da-qua-su-dung
+  - hai-quan/kiem-tra-giam-sat
+  - kiem-tra-chuyen-nganh/khung-chat-luong
+quan_he:
+  sua_doi:
+    - so_hieu: 61/2020/QH14
+      pham_vi: 'Điều 36a (thay thế cụm từ "khu công nghệ thông tin tập trung" bằng cụm từ "khu công nghệ số tập trung")'
+      tu_ngay: '2026-01-01'
+      can_cu: Điểm d khoản 5 Điều 49 Luật 71/2025/QH15
+nguon:
+  - url: https://congbao.chinhphu.vn/van-ban/luat-so-71-2025-qh15-45555.htm
+    truy_cap: '2026-12-27'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/6/45555/57751-1-2025965-96671-2025-qh15.pdf
+    truy_cap: '2026-12-27'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=214609
+    truy_cap: '2026-12-27'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/71qh15.signed.pdf
+    truy_cap: '2026-12-27'
+toan_van:
+  - raw/download/congbaocdn.chinhphu.vn/71-2025-qh15.pdf
+  - wiki/sources/71-2025-qh15.md
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu trực tiếp toàn văn 31 trang PDF Công báo số 965 + 966 ngày 24-07-2025 có lớp chữ sạch (raw/download/congbaocdn.chinhphu.vn/71-2025-qh15.pdf, 538.673 byte, SHA-256 d65911c89cedad9cb0948824d742363776b9a39428969200951af089ea217468, trang 39–69 Công báo) và thẻ vanban.chinhphu.vn (docid=214609): Quốc hội khóa XV, Kỳ họp thứ 9 thông qua ngày 14-06-2025, Chủ tịch Quốc hội Trần Thanh Mẫn ký, gồm 06 Chương, 51 Điều. Khoản 1 Điều 50 hiệu lực chung từ 01-01-2026; khoản 2 Điều 50 quy định hiệu lực sớm từ 01-07-2025 đối với các Điều 11, 28 và 29. ĐỐI CHIẾU HIỆU LỰC ĐẾN 27-12-2026: đạt trạng thái HET_HIEU_LUC_MOT_PHAN kể từ ngày 01-03-2026 do Điều 33 và Điều 34 Luật Trí tuệ nhân tạo số 134/2025/QH15 (thông qua 10-12-2025, hiệu lực 01-03-2026; đã đối chiếu trực tiếp trang 19–20 bản gốc ký số https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat134.signed.pdf trên vanban.chinhphu.vn docid=216334) bãi bỏ khoản 9 Điều 3, khoản 7 Điều 4, khoản 6 Điều 12, điểm đ khoản 2 Điều 34 và toàn bộ Chương IV (Điều 41–45) về trí tuệ nhân tạo. Toàn bộ phần còn lại của Luật 71/2025/QH15 — bao gồm quy định nhập khẩu dây chuyền, máy móc, thiết bị, công cụ đã qua sử dụng cho R&D/đào tạo (khoản 4 Điều 21) và dự án chip bán dẫn (khoản 3–4 Điều 39), chế độ ưu tiên hải quan (khoản 5 Điều 28, khoản 3 Điều 40), thủ tục XNK tại chỗ giữa các DNCX bán dẫn/điện tử/phụ trợ (khoản 4 Điều 40) và tài sản số (Chương V) — vẫn đang còn hiệu lực thi hành.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-27'
+  boi: 5060-agy@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh 1. Luật này quy định về phát triển công nghiệp công nghệ số, công nghiệp bán dẫn, trí tuệ nhân tạo, tài sản số, quyền và trách nhiệm của cơ quan, tổ chức, cá nhân có liên quan. 2. Luật này không điều chỉnh hoạt động công nghiệp công nghệ số chỉ phục vụ mục đích quốc phòng, an ninh, hoạt động cơ yếu để bảo vệ thông tin bí mật nhà nước.'
+      trang_pdf: 1
+      sha256_pdf: d65911c89cedad9cb0948824d742363776b9a39428969200951af089ea217468
+    - dieu: 2
+      noi_dung: 'Điều 2. Đối tượng áp dụng Luật này áp dụng đối với cơ quan, tổ chức, cá nhân trong nước và ngoài nước tham gia hoặc có liên quan đến công nghiệp công nghệ số tại Việt Nam.'
+      trang_pdf: 1
+      sha256_pdf: d65911c89cedad9cb0948824d742363776b9a39428969200951af089ea217468
+    - dieu: 3
+      khoan: 1
+      noi_dung: '1. Công nghệ số là tập hợp các phương pháp khoa học, quy trình công nghệ, công cụ kỹ thuật để sản xuất, truyền đưa, thu thập, xử lý, lưu trữ, trao đổi thông tin, dữ liệu số và số hoá thế giới thực.'
+      trang_pdf: 1
+      sha256_pdf: d65911c89cedad9cb0948824d742363776b9a39428969200951af089ea217468
+    - dieu: 3
+      khoan: 2
+      noi_dung: '2. Công nghiệp công nghệ số là ngành kinh tế - kỹ thuật dựa trên sự kết hợp của khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số nhằm tạo ra các sản phẩm, dịch vụ công nghệ số; là bước phát triển tiếp theo của công nghiệp công nghệ thông tin.'
+      trang_pdf: 1
+      sha256_pdf: d65911c89cedad9cb0948824d742363776b9a39428969200951af089ea217468
+    - dieu: 3
+      khoan: 3
+      noi_dung: '3. Thiết bị công nghệ số là thiết bị được sử dụng để sản xuất, truyền đưa, thu thập, xử lý, lưu trữ, trao đổi thông tin, dữ liệu số, số hóa thế giới thực.'
+      trang_pdf: 1
+      sha256_pdf: d65911c89cedad9cb0948824d742363776b9a39428969200951af089ea217468
+    - dieu: 3
+      khoan: 7
+      noi_dung: '7. Công nghiệp bán dẫn là ngành công nghiệp thực hiện các hoạt động nghiên cứu và phát triển, thiết kế, sản xuất, đóng gói, kiểm thử sản phẩm bán dẫn và sản xuất thiết bị, máy móc, công cụ phục vụ cho các hoạt động này. Công nghiệp bán dẫn đóng vai trò thiết yếu, nền tảng đối với công nghiệp công nghệ số.'
+      trang_pdf: 2
+      sha256_pdf: d65911c89cedad9cb0948824d742363776b9a39428969200951af089ea217468
+    - dieu: 3
+      khoan: 8
+      noi_dung: '8. Sản phẩm bán dẫn bao gồm vật liệu bán dẫn, thiết bị hoặc linh kiện điện tử được chế tạo từ vật liệu bán dẫn; là một trong những đầu vào quan trọng để tạo ra sản phẩm công nghệ số.'
+      trang_pdf: 2
+      sha256_pdf: d65911c89cedad9cb0948824d742363776b9a39428969200951af089ea217468
+    - dieu: 5
+      khoan: 2
+      noi_dung: '2. Trách nhiệm quản lý nhà nước: a) Chính phủ thống nhất quản lý nhà nước về công nghiệp công nghệ số; b) Bộ Khoa học và Công nghệ chịu trách nhiệm trước Chính phủ thực hiện quản lý nhà nước về công nghiệp công nghệ số; c) Các Bộ, cơ quan ngang Bộ, Bộ trưởng Bộ Quốc phòng, Ủy ban nhân dân cấp tỉnh chủ trì, phối hợp với Bộ Khoa học và Công nghệ trong việc quản lý nhà nước về công nghiệp công nghệ số trong các ngành, lĩnh vực, địa bàn thuộc phạm vi nhiệm vụ, quyền hạn được phân công.'
+      trang_pdf: 4
+      sha256_pdf: d65911c89cedad9cb0948824d742363776b9a39428969200951af089ea217468
+    - dieu: 7
+      noi_dung: 'Điều 7. Quản lý chất lượng trong hoạt động công nghiệp công nghệ số 1. Bộ trưởng Bộ Khoa học và Công nghệ ban hành quy chuẩn kỹ thuật; yêu cầu kỹ thuật; quy định áp dụng tiêu chuẩn quốc tế, tiêu chuẩn khu vực, tiêu chuẩn nước ngoài, tiêu chuẩn quốc gia trong công nghiệp công nghệ số theo quy định của pháp luật về tiêu chuẩn, quy chuẩn kỹ thuật. 2. Bộ trưởng, Thủ trưởng cơ quan ngang Bộ xây dựng, ban hành quy chuẩn kỹ thuật, đề nghị công bố tiêu chuẩn quốc gia, hướng dẫn áp dụng tiêu chuẩn về công nghiệp công nghệ số đối với các sản phẩm, dịch vụ công nghệ số ứng dụng trong các ngành, lĩnh vực được phân công. 3. Bộ, cơ quan ngang Bộ thực hiện quản lý nhà nước về quản lý chất lượng sản phẩm, dịch vụ công nghệ số theo quy định của pháp luật về chất lượng sản phẩm, hàng hóa trong các ngành, lĩnh vực được phân công. 4. Nhà nước hỗ trợ doanh nghiệp công nghệ số tham gia xây dựng, áp dụng các tiêu chuẩn quốc tế trong Chương trình phát triển công nghiệp công nghệ số.'
+      trang_pdf: 4
+      trang_cuoi: 5
+      sha256_pdf: d65911c89cedad9cb0948824d742363776b9a39428969200951af089ea217468
+    - dieu: 13
+      noi_dung: 'Điều 13. Hoạt động công nghiệp công nghệ số 1. Hoạt động công nghiệp công nghệ số bao gồm sản xuất sản phẩm công nghệ số và cung cấp dịch vụ công nghệ số. 2. Sản xuất sản phẩm công nghệ số là việc thực hiện một hoặc một số công việc nghiên cứu và phát triển, thiết kế, lắp ráp, chế tạo, thử nghiệm, kiểm thử sản phẩm công nghệ số và các công việc khác để sản xuất ra các sản phẩm công nghệ số sau: a) Sản phẩm phần cứng là sản phẩm thiết bị công nghệ số, bộ phận của thiết bị công nghệ số, bao gồm: máy tính, thiết bị mạng, thiết bị ngoại vi; thiết bị viễn thông; thiết bị đa phương tiện; thiết bị truyền dẫn; thiết bị điện tử; thiết bị điện tử tích hợp công nghệ số; bộ phận và cụm linh kiện, linh kiện điện tử, chip bán dẫn và các sản phẩm phần cứng khác; b) Sản phẩm phần mềm là tập hợp các hướng dẫn, lệnh, dữ liệu số được thiết kế để điều khiển thiết bị công nghệ số thực hiện chức năng nhất định, bao gồm: phần mềm hệ thống; phần mềm ứng dụng; phần mềm tiện ích; phần mềm công cụ; phần mềm nền tảng số và các phần mềm khác; c) Sản phẩm nội dung số là thông tin được tạo ra, xử lý, lưu trữ và phân phối dưới dạng dữ liệu số, phục vụ mục đích giải trí, giáo dục, truyền thông, thương mại hoặc các nhu cầu xã hội khác. Sản phẩm nội dung số bao gồm: văn bản, dữ liệu số, hình ảnh, bản ghi âm, bản ghi hình hoặc các định dạng số khác. 3. Cung cấp dịch vụ công nghệ số là việc thực hiện một hoặc một số hoạt động: tư vấn, thiết kế, cài đặt, tích hợp, quản lý, vận hành, đào tạo, số hóa, xử lý dữ liệu, bảo hành, bảo trì, sửa chữa, tân trang, xuất bản, phân phối sản phẩm công nghệ số; cung cấp các sản phẩm công nghệ số dưới dạng dịch vụ và dịch vụ công nghệ số khác. 4. Chính phủ quy định chi tiết Điều này.'
+      trang_pdf: 7
+      sha256_pdf: d65911c89cedad9cb0948824d742363776b9a39428969200951af089ea217468
+    - dieu: 21
+      khoan: 4
+      noi_dung: '4. Tổ chức, doanh nghiệp được nhập khẩu dây chuyền công nghệ, thiết bị, máy móc, công cụ đã qua sử dụng phục vụ hoạt động đào tạo, nghiên cứu và phát triển sản phẩm, dịch vụ công nghệ số đáp ứng tiêu chí do Bộ trưởng Bộ Khoa học và Công nghệ quy định.'
+      trang_pdf: 13
+      sha256_pdf: d65911c89cedad9cb0948824d742363776b9a39428969200951af089ea217468
+    - dieu: 28
+      noi_dung: 'Điều 28. Hỗ trợ, ưu đãi đầu tư đối với sản xuất sản phẩm, cung cấp dịch vụ công nghệ số 1. Sản xuất sản phẩm, cung cấp dịch vụ công nghệ số là ngành, nghề ưu đãi đầu tư, được hưởng các ưu đãi, hỗ trợ theo quy định của pháp luật về đầu tư; thuế; đất đai và pháp luật khác có liên quan. 2. Sản xuất sản phẩm, cung cấp dịch vụ công nghệ số trọng điểm; sản xuất sản phẩm phần mềm; phát triển hệ thống trí tuệ nhân tạo; nghiên cứu và phát triển, thiết kế, sản xuất, đóng gói, kiểm thử sản phẩm chip bán dẫn; đầu tư xây dựng trung tâm dữ liệu trí tuệ nhân tạo là ngành, nghề đặc biệt ưu đãi đầu tư, được hưởng ưu đãi, hỗ trợ theo quy định của pháp luật về đầu tư; thuế; đất đai và pháp luật khác có liên quan. 3. Dự án sản xuất sản phẩm công nghệ số trọng điểm; dự án nghiên cứu và phát triển, thiết kế, sản xuất, đóng gói, kiểm thử sản phẩm chip bán dẫn; dự án xây dựng trung tâm dữ liệu trí tuệ nhân tạo có quy mô đầu tư lớn thuộc đối tượng dự án ưu đãi, hỗ trợ đầu tư đặc biệt theo quy định tại Luật Đầu tư thì được hưởng ưu đãi theo quy định của pháp luật về thuế thu nhập doanh nghiệp; đất đai và pháp luật khác có liên quan. 4. Dự án sản xuất sản phẩm công nghệ số trọng điểm; dự án nghiên cứu và phát triển, thiết kế, sản xuất, đóng gói, kiểm thử sản phẩm chip bán dẫn; dự án xây dựng trung tâm dữ liệu trí tuệ nhân tạo được nhà nước hỗ trợ trực tiếp chi phí đầu tư xây dựng nhà máy, hạ tầng kỹ thuật, trang thiết bị máy móc từ nguồn chi đầu tư phát triển từ ngân sách địa phương theo quy định của pháp luật về ngân sách nhà nước và các quy định pháp luật khác có liên quan. Hội đồng nhân dân cấp tỉnh quy định tiêu chí, điều kiện, trình tự, thủ tục, nội dung và mức hỗ trợ từ ngân sách địa phương cho các dự án quy định tại khoản này phù hợp với điều kiện của địa phương. 5. Doanh nghiệp thực hiện dự án sản xuất sản phẩm công nghệ số trọng điểm, dự án nghiên cứu và phát triển, thiết kế, sản xuất, đóng gói, kiểm thử sản phẩm chip bán dẫn, dự án xây dựng trung tâm dữ liệu trí tuệ nhân tạo được hưởng chế độ ưu tiên theo quy định của pháp luật về hải quan.'
+      trang_pdf: 17
+      sha256_pdf: d65911c89cedad9cb0948824d742363776b9a39428969200951af089ea217468
+    - dieu: 39
+      khoan: 3
+      noi_dung: '3. Dự án sản xuất, đóng gói, kiểm thử sản phẩm chip bán dẫn được nhập khẩu dây chuyền công nghệ, thiết bị, máy móc, công cụ đã qua sử dụng phục vụ trực tiếp hoạt động sản xuất đáp ứng các tiêu chí theo quy định của Bộ trưởng Bộ Khoa học và Công nghệ.'
+      trang_pdf: 24
+      sha256_pdf: d65911c89cedad9cb0948824d742363776b9a39428969200951af089ea217468
+    - dieu: 39
+      khoan: 4
+      noi_dung: '4. Bộ trưởng Bộ Khoa học và Công nghệ ban hành: a) Danh mục nguyên liệu, vật liệu bán dẫn, thiết bị, máy móc, công cụ cho công nghiệp bán dẫn được khuyến khích đầu tư phát triển quy định tại khoản 1 Điều này; b) Tiêu chí đối với dây chuyền công nghệ, thiết bị, máy móc, công cụ đã qua sử dụng được nhập khẩu phục vụ trực tiếp dự án sản xuất, đóng gói, kiểm thử sản phẩm chip bán dẫn quy định tại khoản 3 Điều này.'
+      trang_pdf: 24
+      sha256_pdf: d65911c89cedad9cb0948824d742363776b9a39428969200951af089ea217468
+    - dieu: 40
+      khoan: 3
+      noi_dung: '3. Doanh nghiệp thực hiện dự án theo quy định tại khoản 1 Điều này được hưởng chế độ ưu tiên quy định tại khoản 5 Điều 28 của Luật này.'
+      trang_pdf: 24
+      sha256_pdf: d65911c89cedad9cb0948824d742363776b9a39428969200951af089ea217468
+    - dieu: 40
+      khoan: 4
+      noi_dung: '4. Thủ tục xuất khẩu, nhập khẩu tại chỗ giữa các doanh nghiệp chế xuất thực hiện dự án sản xuất, đóng gói, kiểm thử sản phẩm chip bán dẫn, doanh nghiệp chế xuất thực hiện dự án sản xuất thiết bị điện tử, doanh nghiệp chế xuất thực hiện dự án sản xuất sản phẩm phụ trợ trực tiếp trong công nghiệp bán dẫn theo chỉ định giao và nhận hàng hóa của các thương nhân nước ngoài thực hiện quy định của pháp luật về hải quan. Khoản thu nhập phát sinh tại Việt Nam của thương nhân nước ngoài từ hoạt động xuất khẩu, nhập khẩu tại chỗ thực hiện theo quy định của pháp luật về thuế thu nhập doanh nghiệp và được bảo đảm không bị đánh trùng thuế.'
+      trang_pdf: 24
+      sha256_pdf: d65911c89cedad9cb0948824d742363776b9a39428969200951af089ea217468
+    - dieu: 46
+      noi_dung: 'Điều 46. Tài sản số Tài sản số là tài sản theo quy định của Bộ luật Dân sự, được thể hiện dưới dạng dữ liệu số, được tạo lập, phát hành, lưu trữ, chuyển giao và xác thực bởi công nghệ số trên môi trường điện tử.'
+      trang_pdf: 28
+      sha256_pdf: d65911c89cedad9cb0948824d742363776b9a39428969200951af089ea217468
+    - dieu: 49
+      khoan: 1
+      noi_dung: '1. Bãi bỏ các khoản 9, 10, 11 và 12 Điều 4; Mục 3 và Mục 4 Chương III của Luật Công nghệ thông tin số 67/2006/QH11 đã được sửa đổi, bổ sung theo Luật số 21/2017/QH14, Luật số 20/2023/QH15 và Luật số 24/2023/QH15.'
+      trang_pdf: 29
+      sha256_pdf: d65911c89cedad9cb0948824d742363776b9a39428969200951af089ea217468
+    - dieu: 49
+      khoan: 5
+      diem: d
+      noi_dung: 'd) Điều 36a của Luật Đầu tư số 61/2020/QH14 đã được sửa đổi, bổ sung theo Luật số 72/2020/QH14, Luật số 03/2022/QH15, Luật số 05/2022/QH15, Luật số 08/2022/QH15, Luật số 09/2022/QH15, Luật số 20/2023/QH15, Luật số 26/2023/QH15, Luật số 27/2023/QH15, Luật số 28/2023/QH15, Luật số 31/2024/QH15, Luật số 33/2024/QH15, Luật số 43/2024/QH15 và Luật số 57/2024/QH15;'
+      trang_pdf: 30
+      sha256_pdf: d65911c89cedad9cb0948824d742363776b9a39428969200951af089ea217468
+    - dieu: 50
+      noi_dung: 'Điều 50. Hiệu lực thi hành 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026, trừ trường hợp quy định tại khoản 2 Điều này. 2. Các điều 11, 28 và 29 của Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025. 3. Trường hợp có quy định khác nhau về cùng một vấn đề giữa Luật này với luật, nghị quyết khác của Quốc hội thì áp dụng quy định của Luật này. Trừ trường hợp văn bản quy phạm pháp luật khác có quy định cơ chế, chính sách ưu đãi hoặc thuận lợi hơn Luật này thì đối tượng được ưu đãi được áp dụng mức ưu đãi có lợi nhất.'
+      trang_pdf: 31
+      sha256_pdf: d65911c89cedad9cb0948824d742363776b9a39428969200951af089ea217468
+    - dieu: 51
+      noi_dung: 'Điều 51. Quy định chuyển tiếp 1. Khu công nghệ thông tin tập trung đã được quy hoạch, thành lập, công nhận, mở rộng, đang hoạt động theo quy định của pháp luật được tự động chuyển thành khu công nghệ số tập trung và thực hiện theo quy định tại Luật này. 2. Trong thời gian luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội chưa được sửa đổi, bổ sung trong thời hạn 02 năm từ ngày Luật này có hiệu lực thi hành, giao Chính phủ ban hành văn bản quy phạm pháp luật điều chỉnh để giải quyết khó khăn, vướng mắc cho phát triển công nghiệp công nghệ số được quy định tại luật, nghị quyết của Quốc hội, pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội để thống nhất áp dụng, định kỳ báo cáo Ủy ban Thường vụ Quốc hội; trường hợp liên quan đến luật, nghị quyết của Quốc hội thì báo cáo Quốc hội tại kỳ họp gần nhất.'
+      trang_pdf: 31
+      sha256_pdf: d65911c89cedad9cb0948824d742363776b9a39428969200951af089ea217468
+ghi_chu: 'Nạp từ PDF Công báo số 965 + 966 ngày 24-07-2025 (31 trang, lớp chữ sạch, 06 Chương, 51 Điều; thông qua 14-06-2025, hiệu lực chung 01-01-2026, riêng Điều 11, 28, 29 hiệu lực sớm từ 01-07-2025). Tình trạng HET_HIEU_LUC_MOT_PHAN từ 01-03-2026: Điều 33 Luật Trí tuệ nhân tạo số 134/2025/QH15 (hiệu lực 01-03-2026, chưa mở mục riêng trong sổ) đã bãi bỏ khoản 9 Điều 3, khoản 7 Điều 4, khoản 6 Điều 12, điểm đ khoản 2 Điều 34 và toàn bộ Chương IV (Điều 41–45) về trí tuệ nhân tạo. Toàn bộ phần còn lại — gồm cơ sở nhập khẩu dây chuyền/máy móc/thiết bị/công cụ đã qua sử dụng cho đào tạo, R&D (khoản 4 Điều 21) và dự án chip bán dẫn (khoản 3–4 Điều 39), chế độ ưu tiên hải quan (khoản 5 Điều 28, khoản 3 Điều 40), thủ tục XNK tại chỗ giữa các DNCX bán dẫn/điện tử/phụ trợ (khoản 4 Điều 40), quản lý chất lượng (Điều 7) và tài sản số (Chương V) — vẫn còn hiệu lực. Điều 49 còn sửa đổi/bãi bỏ 10 luật và nghị quyết khác (67/2006/QH11, 21/2008/QH12, 04/2007/QH12, 45/2019/QH14, 31/2024/QH15, 39/2024/QH15, 47/2024/QH15, 81/2023/QH15, 98/2023/QH15, 136/2024/QH15) chưa mở mục trong sổ nên chưa ghi vào quan_he.*.'
+tu_khoa:
+  - cong-nghiep-cong-nghe-so
+  - ban-dan
+  - chip-ban-dan
+  - hang-da-qua-su-dung
+  - che-do-uu-tien-hai-quan
+  - xuat-nhap-khau-tai-cho
+  - tai-san-so
+  - bkhcn
