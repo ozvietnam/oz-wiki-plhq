@@ -1,0 +1,111 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 90/2026/TT-BTC
+loai: THONG_TU
+ten: Quy định về đăng ký thuế
+co_quan: BTC
+ngay_ban_hanh: '2026-06-30'
+hieu_luc_tu: '2026-07-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - thue/luat-thue
+quan_he:
+  huong_dan:
+    - so_hieu: 108/2025/QH15
+      pham_vi: khoản 1 và khoản 3 Điều 10 (phạm vi đăng ký thuế, đăng ký thuế trực tiếp); khoản 1, 2, 3 và 4 Điều 11 (mã số thuế) Luật Quản lý thuế
+    - so_hieu: 252/2026/NĐ-CP
+      pham_vi: điểm b khoản 1 Điều 40 (thay đổi thông tin đăng ký thuế của nhà cung cấp nước ngoài) và điểm a khoản 1 Điều 45 (đăng ký thuế, cấp mã số thuế riêng nộp thay của chủ quản nền tảng TMĐT/kinh tế số trong nước)
+  thay_the:
+    - so_hieu: 86/2024/TT-BTC
+      pham_vi: toàn bộ Thông tư quy định về đăng ký thuế
+      tu_ngay: '2026-07-01'
+      can_cu: Khoản 1 Điều 36 Thông tư 90/2026/TT-BTC
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=218839&classid=1
+    truy_cap: '2026-12-27'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/90-btc.signed.pdf
+    truy_cap: '2026-12-27'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/90-2026-tt-btc.pdf
+  - wiki/sources/90-2026-tt-btc.md
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu trực tiếp thẻ vanban.chinhphu.vn (docid=218839, Thứ trưởng Bộ Tài chính Cao Anh Tuấn ký ngày 30-06-2026) và ảnh từng trang bản PDF ký số gốc bậc A (raw/download/datafiles.chinhphu.vn/90-2026-tt-btc.pdf, 196 trang, 4.464.179 byte, SHA-256 cf5949e7c8bc9129923f29f999686dcccbabd94dc31cbf5f490bd905a0e9194c, gồm 04 Chương, 38 Điều tại trang 1–74 và Phụ lục I–II tại trang 75–196) cùng trang wiki/sources/90-2026-tt-btc.md: có hiệu lực thi hành kể từ ngày 01-07-2026, thay thế toàn bộ Thông tư 86/2024/TT-BTC (khoản 1 Điều 36) và bãi bỏ nội dung tại Điều 10 Thông tư 40-2025-tt-btc ngày 13-06-2025 về phân định thẩm quyền chính quyền địa phương 02 cấp (khoản 3 Điều 36). Đã rà soát tình trạng hiệu lực đến ngày 27-12-2026: chưa có văn bản sửa đổi, bổ sung hay thay thế, đang còn hiệu lực toàn bộ.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-27'
+  boi: 5060-agy@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh Thông tư này quy định các nội dung sau: 1. Quy định chi tiết các điều, khoản được giao tại Luật Quản lý thuế số 108/2025/QH15 gồm: a) Khoản 1 Điều 10 về phạm vi đăng ký thuế và khoản 3 Điều 10 về các trường hợp thực hiện đăng ký thuế trực tiếp với cơ quan thuế; b) Khoản 1, 2, 3 và 4 Điều 11 về mã số thuế. 2. Quy định chi tiết các nội dung được giao tại Nghị định số 252/2026/NĐ-CP của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Quản lý thuế gồm: a) Điểm b khoản 1 Điều 40 Nghị định số 252/2026/NĐ-CP về thực hiện thay đổi thông tin đăng ký thuế của nhà cung cấp nước ngoài; b) Điểm a khoản 1 Điều 45 Nghị định số 252/2026/NĐ-CP về thực hiện đăng ký thuế và cấp mã số thuế riêng cho việc khai và nộp thay số thuế đã khấu trừ của chủ quản nền tảng thương mại điện tử ở trong nước, tổ chức tại Việt Nam có hoạt động kinh tế số khác.'
+    - dieu: 2
+      noi_dung: 'Điều 2. Đối tượng áp dụng Đối tượng áp dụng quy định tại Thông tư này bao gồm: người nộp thuế; cơ quan quản lý thuế; công chức quản lý thuế; cơ quan nhà nước, tổ chức, cá nhân khác có liên quan đến quản lý thuế về đăng ký thuế.'
+    - dieu: 4
+      khoan: 1
+      noi_dung: '1. Đối tượng đăng ký thuế bao gồm: a) Người nộp thuế thuộc đối tượng thực hiện đăng ký thuế theo cơ chế một cửa liên thông theo quy định tại khoản 2 Điều 10 Luật số 108/2025/QH15; b) Người nộp thuế thuộc đối tượng thực hiện đăng ký thuế trực tiếp với cơ quan thuế theo quy định tại khoản 3 Điều 10 Luật số 108/2025/QH15.'
+    - dieu: 4
+      khoan: 2
+      diem: đ
+      noi_dung: 'đ) Tổ chức nước ngoài có phát sinh doanh thu tại Việt Nam thông qua hoạt động kinh doanh trên nền tảng thương mại điện tử theo quy định tại khoản 1 Điều 40 Nghị định số 252/2026/NĐ-CP (sau đây gọi là nhà cung cấp nước ngoài). Nhà cung cấp nước ngoài không phải thực hiện thủ tục đăng ký thuế trong trường hợp toàn bộ doanh thu phát sinh tại Việt Nam đã được khấu trừ, nộp thay thuế;'
+    - dieu: 4
+      khoan: 2
+      diem: e
+      noi_dung: 'e) Cá nhân không cư trú có hoạt động kinh doanh trên nền tảng thương mại điện tử không có chức năng đặt hàng trực tuyến và chức năng thanh toán theo quy định tại Điều 42 Nghị định số 252/2026/NĐ-CP;'
+    - dieu: 4
+      khoan: 2
+      diem: g
+      noi_dung: 'g) Tổ chức nước ngoài không có tư cách pháp nhân tại Việt Nam (trừ nhà cung cấp nước ngoài quy định tại điểm đ khoản này), cá nhân nước ngoài hành nghề độc lập kinh doanh tại Việt Nam (trừ cá nhân không cư trú quy định tại điểm e khoản này) phù hợp với pháp luật Việt Nam có thu nhập phát sinh tại Việt Nam hoặc có phát sinh nghĩa vụ thuế tại Việt Nam (sau đây gọi là nhà thầu nước ngoài, nhà thầu phụ nước ngoài);'
+    - dieu: 4
+      khoan: 2
+      diem: h
+      noi_dung: 'h) Doanh nghiệp, tổ chức, cá nhân có trách nhiệm khấu trừ và nộp thay số thuế đã khấu trừ của người nộp thuế khác (sau đây gọi là tổ chức, cá nhân khấu trừ nộp thay) trong các trường hợp sau: h.1) Doanh nghiệp, tổ chức, cá nhân khấu trừ và nộp thay thuế cho nhà thầu nước ngoài, nhà thầu phụ nước ngoài; h.2) Tổ chức kinh doanh tại Việt Nam áp dụng phương pháp tính thuế giá trị gia tăng là phương pháp khấu trừ thuế thực hiện khấu trừ và nộp thay thuế cho nhà cung cấp nước ngoài; h.3) Chủ quản nền tảng thương mại điện tử, nền tảng số khác ở trong nước có chức năng đặt hàng trực tuyến và chức năng thanh toán theo quy định tại Điều 43 Nghị định số 252/2026/NĐ-CP khấu trừ và nộp thay thuế cho nhà cung cấp nước ngoài, hộ kinh doanh, cá nhân kinh doanh (bao gồm cá nhân cư trú và cá nhân không cư trú); h.4) Doanh nghiệp, tổ chức, cá nhân khấu trừ và nộp thay thuế cho cá nhân có hợp đồng hoặc văn bản hợp tác kinh doanh; Riêng tổ chức chi trả thu nhập khi khấu trừ, nộp thay thuế thu nhập cá nhân sử dụng mã số thuế đã cấp của tổ chức chi trả thu nhập để khai, nộp thuế thu nhập cá nhân khấu trừ, nộp thay;'
+    - dieu: 4
+      khoan: 2
+      diem: o
+      noi_dung: 'o) Tổ chức kê khai và nộp thuế thu nhập doanh nghiệp bổ sung theo quy định về thuế tối thiểu toàn cầu;'
+    - dieu: 5
+      khoan: 1
+      noi_dung: '1. Mã số thuế thực hiện theo quy định tại khoản 1, 2, 3 và 4 Điều 11 Luật số 108/2025/QH15. Trường hợp mã số thuế do cơ quan thuế cấp, cấu trúc mã số thuế như sau: N1N2N3N4N5N6N7N8N9N10 - N11N12N13 Trong đó: - Hai chữ số đầu N1N2 là số phân khoảng của mã số thuế; - Bảy chữ số N3N4N5N6N7N8N9 được quy định theo một cấu trúc xác định, tăng dần trong khoảng từ 0000001 đến 9999999; - Chữ số N10 là chữ số kiểm tra; - Ba chữ số N11N12N13 là các số thứ tự từ 001 đến 999; - Dấu gạch ngang (-) là ký tự để phân tách nhóm 10 chữ số đầu và nhóm 3 chữ số cuối.'
+    - dieu: 5
+      khoan: 3
+      noi_dung: '3. Việc cấp mã số thuế được quy định như sau: a) Tổ chức được cấp 01 mã số thuế duy nhất để sử dụng trong suốt quá trình hoạt động từ khi đăng ký thuế cho đến khi chấm dứt hiệu lực mã số thuế (trừ trường hợp được cấp mã số thuế nộp thay theo quy định tại điểm e khoản 2 Điều này); b) Cá nhân được cấp 01 mã số thuế duy nhất để sử dụng trong suốt cuộc đời của cá nhân đó (trừ trường hợp được cấp mã số thuế nộp thay theo quy định tại điểm e khoản 2 Điều này). Người phụ thuộc của cá nhân được cấp mã số thuế để giảm trừ gia cảnh cho người nộp thuế thu nhập cá nhân. Mã số thuế cấp cho người phụ thuộc đồng thời là mã số thuế của cá nhân khi người phụ thuộc phát sinh nghĩa vụ với ngân sách nhà nước; c) Mã số thuế đã cấp không được sử dụng lại để cấp cho người nộp thuế khác; d) Mã số thuế của doanh nghiệp, tổ chức kinh tế, tổ chức khác sau khi chuyển đổi loại hình, bán, tặng, cho, thừa kế được giữ nguyên.'
+    - dieu: 6
+      khoan: 1
+      noi_dung: '1. Hồ sơ đăng ký thuế và hình thức nộp a) Hồ sơ đăng ký thuế bao gồm: hồ sơ đăng ký thuế lần đầu; hồ sơ thông báo thay đổi thông tin đăng ký thuế; hồ sơ thông báo tạm ngừng hoạt động, kinh doanh hoặc tiếp tục hoạt động, kinh doanh trở lại trước thời hạn; hồ sơ chấm dứt hiệu lực mã số thuế; hồ sơ khôi phục mã số thuế; b) Các hình thức nộp hồ sơ b.1) Người nộp thuế quy định tại khoản 2 Điều 10 Luật số 108/2025/QH15 nộp hồ sơ qua cơ quan đăng ký kinh doanh theo quy định của pháp luật về đăng ký doanh nghiệp, hợp tác xã, hộ kinh doanh (sau đây gọi là pháp luật về đăng ký kinh doanh); b.2) Người nộp thuế quy định tại khoản 3 Điều 10 Luật số 108/2025/QH15 nộp hồ sơ đến cơ quan thuế bằng phương thức điện tử thông qua Cổng Dịch vụ công quốc gia, Ứng dụng định danh quốc gia hoặc Hệ thống thông tin quản lý thuế, trừ một số trường hợp đặc biệt quy định tại khoản 1 Điều 50 Nghị định số 252/2026/NĐ-CP. Trong đó, bản sao các văn bản, giấy tờ quy định trong hồ sơ đăng ký thuế tại Thông tư này là bản sao điện tử. Trường hợp người nộp thuế nộp hồ sơ đăng ký thuế bằng giấy thì người nộp thuế nộp hồ sơ trực tiếp tại bộ phận một cửa hoặc qua đường bưu chính công ích theo quy định của pháp luật về thực hiện thủ tục hành chính theo cơ chế một cửa, một cửa liên thông tại bộ phận một cửa và Cổng Dịch vụ công quốc gia.'
+    - dieu: 33
+      khoan: 2
+      noi_dung: '2. Cơ quan thuế thực hiện công khai thông tin đăng ký thuế của người nộp thuế theo quy định tại Điều 7 Luật số 108/2025/QH15 và Điều 4 Nghị định số 252/2026/NĐ-CP trên Hệ thống thông tin quản lý thuế đối với các trường hợp sau: a) Người nộp thuế ngừng hoạt động, chưa hoàn thành thủ tục chấm dứt hiệu lực mã số thuế (trạng thái 03); b) Người nộp thuế không hoạt động tại địa chỉ đã đăng ký (trạng thái 06); c) Người nộp thuế tạm ngừng hoạt động, kinh doanh (trạng thái 05).'
+    - dieu: 34
+      khoan: 1
+      noi_dung: '1. Cơ quan thuế thực hiện khai thác thông tin của người nộp thuế trong Cơ sở dữ liệu quốc gia về dân cư và các cơ sở dữ liệu chuyên ngành phù hợp với lộ trình triển khai kết nối, chia sẻ thông tin giữa Cơ sở dữ liệu quốc gia về dân cư, cơ sở dữ liệu chuyên ngành và cơ sở dữ liệu thuế để giải quyết thủ tục đăng ký thuế cho người nộp thuế theo quy định tại Thông tư này và phải lưu trữ, bảo quản thông tin, dữ liệu bảo đảm an toàn, bảo mật theo quy định của pháp luật. Trường hợp các thông tin đã có trong Cơ sở dữ liệu quốc gia về dân cư, cơ sở dữ liệu chuyên ngành và đã được kết nối, chia sẻ với cơ sở dữ liệu thuế thì không yêu cầu người nộp thuế khai báo lại hoặc cung cấp lại giấy tờ đã có với cơ quan thuế.'
+    - dieu: 34
+      khoan: 3
+      noi_dung: '3. Trường hợp Cơ sở dữ liệu quốc gia về dân cư đã kết nối, chia sẻ dữ liệu với cơ sở dữ liệu thuế và tự động đồng bộ khi cấp mới, thay đổi thông tin số định danh cá nhân thì cá nhân không phải đăng ký thuế theo quy định tại điểm b.2, b.3 khoản 1 Điều 21 Thông tư này.'
+    - dieu: 36
+      khoan: 1
+      noi_dung: '1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2026, thay thế Thông tư số 86/2024/TT-BTC ngày 23 tháng 12 năm 2024 của Bộ trưởng Bộ Tài chính quy định về đăng ký thuế.'
+    - dieu: 36
+      khoan: 2
+      noi_dung: '2. Việc áp dụng toàn bộ các hình thức giao dịch điện tử trong phạm vi đăng ký thuế được thực hiện theo lộ trình của cơ quan thuế quy định tại khoản 4 Điều 52 Luật số 108/2025/QH15.'
+    - dieu: 36
+      khoan: 4
+      noi_dung: '4. Trường hợp các văn bản quy phạm pháp luật viện dẫn tại Thông tư này được sửa đổi, bổ sung hoặc thay thế thì thực hiện theo văn bản mới được sửa đổi, bổ sung hoặc thay thế đó.'
+    - dieu: 37
+      khoan: 1
+      noi_dung: '1. Các hồ sơ đăng ký thuế, thông báo thay đổi thông tin đăng ký thuế, thông báo tạm ngừng hoạt động kinh doanh, chấm dứt hiệu lực mã số thuế, khôi phục mã số thuế đã nộp đến cơ quan thuế trước ngày Thông tư này có hiệu lực thi hành thì cơ quan thuế tiếp tục xử lý theo quy định của pháp luật về quản lý thuế tại thời điểm nộp hồ sơ.'
+    - dieu: 37
+      khoan: 2
+      noi_dung: '2. Người nộp thuế đã được cấp mã số thuế trước ngày Thông tư này có hiệu lực thi hành thì tiếp tục sử dụng mã số thuế đã được cấp, riêng trường hợp cá nhân, hộ gia đình, hộ kinh doanh, cá nhân kinh doanh quy định tại khoản 1 Điều 11 Luật số 108/2025/QH15 thì sử dụng số định danh cá nhân làm mã số thuế.'
+    - dieu: 37
+      khoan: 4
+      noi_dung: '4. Trường hợp cá nhân đã được cấp nhiều hơn 01 (một) mã số thuế, người nộp thuế phải cập nhật thông tin số định danh cá nhân cho các mã số thuế đã được cấp để cơ quan thuế tích hợp các mã số thuế vào số định danh cá nhân, hợp nhất dữ liệu thuế của người nộp thuế theo số định danh cá nhân. Khi mã số thuế đã được tích hợp vào số định danh cá nhân thì các hóa đơn, chứng từ, hồ sơ thuế, giấy tờ có giá trị pháp lý khác đã lập có sử dụng thông tin mã số thuế của cá nhân tiếp tục được sử dụng để thực hiện các thủ tục hành chính về thuế, chứng minh việc thực hiện nghĩa vụ thuế mà không phải điều chỉnh thông tin mã số thuế trên hóa đơn, chứng từ, hồ sơ thuế sang số định danh cá nhân.'
+    - dieu: 38
+      khoan: 1
+      noi_dung: '1. Cục Thuế chịu trách nhiệm tổ chức thực hiện hướng dẫn cơ quan thuế các cấp trong việc đăng ký thuế, cấp mã số thuế, cấp Giấy chứng nhận đăng ký thuế, cấp Thông báo mã số thuế và quản lý sử dụng mã số thuế; xây dựng cơ sở dữ liệu về hộ kinh doanh, cá nhân kinh doanh để phục vụ công tác quản lý thuế; đồng thời cung cấp đầy đủ thông tin cho người nộp thuế thực hiện nghĩa vụ thuế theo quy định của pháp luật thuế; ban hành quy định nội bộ về phân công cơ quan thuế quản lý đối với người nộp thuế để thực hiện đồng thời với việc giải quyết thủ tục đăng ký thuế.'
+ghi_chu: 'Thông tư hiện hành quy định về đăng ký thuế dưới khung Luật Quản lý thuế 108/2025/QH15 và Nghị định 252/2026/NĐ-CP (hiệu lực từ 01-07-2026, thay thế toàn bộ Thông tư 86/2024/TT-BTC theo khoản 1 Điều 36 và bãi bỏ Điều 10 Thông tư 40-2025-tt-btc ngày 13-06-2025 theo khoản 3 Điều 36 — 40-2025-tt-btc chưa mở mục riêng trong sổ). Điểm mới trọng tâm: bổ sung đăng ký thuế cho chủ quản nền tảng TMĐT/nền tảng số khấu trừ nộp thay, tổ chức kê khai thuế tối thiểu toàn cầu (điểm o khoản 2 Điều 4), ưu tiên nộp hồ sơ đăng ký thuế điện tử qua Cổng DVCQG/VNeID/HTTTQLT (Điều 6), đổi hệ thống biểu mẫu sang ký hiệu -ĐKT và đồng bộ bộ máy Cục Thuế / Thuế tỉnh, thành phố / Thuế cơ sở. Lưu ý không nhầm với Thông tư 90/2020/TT-BTC và Nghị định 90/2026/NĐ-CP.'
+tu_khoa:
+  - dang-ky-thue
+  - ma-so-thue
+  - so-dinh-danh-ca-nhan
+  - quan-ly-thue
+  - thuong-mai-dien-tu
+  - nha-cung-cap-nuoc-ngoai
+  - thue-toi-thieu-toan-cau

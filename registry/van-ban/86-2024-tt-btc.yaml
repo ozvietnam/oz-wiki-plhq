@@ -1,0 +1,90 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 86/2024/TT-BTC
+loai: THONG_TU
+ten: Quy định về đăng ký thuế
+co_quan: BTC
+ngay_ban_hanh: '2024-12-23'
+hieu_luc_tu: '2025-02-06'
+het_hieu_luc_tu: '2026-07-01'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - thue/luat-thue
+quan_he:
+  huong_dan:
+    - so_hieu: 38/2019/QH14
+      pham_vi: điểm b khoản 1, khoản 2 Điều 30 và khoản 1 Điều 41 Luật Quản lý thuế về đăng ký thuế
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=212208
+    truy_cap: '2026-12-27'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/86-btc.pdf
+    truy_cap: '2026-12-27'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/86-2024-tt-btc.pdf
+  - wiki/sources/86-2024-tt-btc.md
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu trực tiếp thẻ vanban.chinhphu.vn (docid=212208, Thứ trưởng Bộ Tài chính Cao Anh Tuấn ký ngày 23-12-2024) và ảnh từng trang bản PDF gốc bậc A (raw/download/datafiles.chinhphu.vn/86-2024-tt-btc.pdf, 162 trang, 3.890.607 byte, SHA-256 399bbc9ca27b6480caea89aa2fb9f357bec35063f1f4ed0dced8ee2d9223692d, gồm 04 Chương, 40 Điều tại trang 1–61 và Phụ lục I–II tại trang 63–162) cùng trang wiki/sources/86-2024-tt-btc.md: có hiệu lực từ ngày 06-02-2025 (khoản 1 Điều 38, thay thế Thông tư 105-2020-tt-btc), riêng lộ trình sử dụng số định danh cá nhân thay mã số thuế cho cá nhân, hộ gia đình, hộ kinh doanh áp dụng từ 01-07-2025 (khoản 2 Điều 38); đã hết hiệu lực toàn bộ kể từ ngày 01-07-2026 do bị Thông tư 90/2026/TT-BTC ngày 30-06-2026 thay thế theo khoản 1 Điều 36 Thông tư 90/2026/TT-BTC.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-27'
+  boi: 5060-agy@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh Thông tư này quy định về đối tượng đăng ký thuế trực tiếp với cơ quan thuế, cấu trúc mã số thuế theo quy định tại điểm b khoản 1, khoản 2 Điều 30 Luật Quản lý thuế; thủ tục về đăng ký thuế theo quy định tại khoản 1 Điều 41 Luật Quản lý thuế và biện pháp thực hiện chức năng quản lý thuế đối với đăng ký thuế.'
+    - dieu: 2
+      noi_dung: 'Điều 2. Đối tượng áp dụng Đối tượng áp dụng quy định tại Thông tư này bao gồm: Người nộp thuế; cơ quan quản lý thuế; công chức quản lý thuế; cơ quan nhà nước, tổ chức, cá nhân khác có liên quan đến quản lý thuế đối với đăng ký thuế.'
+    - dieu: 4
+      khoan: 1
+      noi_dung: '1. Đối tượng đăng ký thuế bao gồm: a) Người nộp thuế thuộc đối tượng thực hiện đăng ký thuế thông qua cơ chế một cửa liên thông theo quy định tại điểm a khoản 1 Điều 30 Luật Quản lý thuế. b) Người nộp thuế thuộc đối tượng thực hiện đăng ký thuế trực tiếp với cơ quan thuế theo quy định tại điểm b khoản 1 Điều 30 Luật Quản lý thuế.'
+    - dieu: 4
+      khoan: 2
+      diem: đ
+      noi_dung: 'đ) Tổ chức nước ngoài không có tư cách pháp nhân tại Việt Nam, cá nhân nước ngoài hành nghề độc lập kinh doanh tại Việt Nam phù hợp với pháp luật Việt Nam có thu nhập phát sinh tại Việt Nam hoặc có phát sinh nghĩa vụ thuế tại Việt Nam (sau đây gọi là Nhà thầu nước ngoài, nhà thầu phụ nước ngoài).'
+    - dieu: 4
+      khoan: 2
+      diem: e
+      noi_dung: 'e) Nhà cung cấp ở nước ngoài không có cơ sở thường trú tại Việt Nam, cá nhân nước ngoài không cư trú tại Việt Nam có hoạt động kinh doanh thương mại điện tử, kinh doanh dựa trên nền tảng số và các dịch vụ khác với tổ chức, cá nhân ở Việt Nam (sau đây gọi là Nhà cung cấp ở nước ngoài).'
+    - dieu: 4
+      khoan: 2
+      diem: g
+      noi_dung: 'g) Doanh nghiệp, tổ chức, cá nhân có trách nhiệm khấu trừ và nộp thuế thay cho người nộp thuế khác phải kê khai và xác định nghĩa vụ thuế riêng so với nghĩa vụ của người nộp thuế theo quy định của pháp luật về quản lý thuế (trừ cơ quan chi trả thu nhập khi khấu trừ, nộp thay thuế thu nhập cá nhân); Ngân hàng thương mại, tổ chức cung ứng dịch vụ trung gian thanh toán hoặc tổ chức, cá nhân được nhà cung cấp ở nước ngoài ủy quyền có trách nhiệm kê khai, khấu trừ và nộp thuế thay cho nhà cung cấp ở nước ngoài (sau đây gọi là Tổ chức, cá nhân khấu trừ nộp thay). Tổ chức chi trả thu nhập khi khấu trừ, nộp thay thuế thu nhập cá nhân sử dụng mã số thuế đã cấp để khai, nộp thuế thu nhập cá nhân khấu trừ, nộp thay.'
+    - dieu: 5
+      khoan: 1
+      noi_dung: '1. Mã số thuế bao gồm mã số thuế dành cho doanh nghiệp, tổ chức và mã số thuế dành cho hộ gia đình, hộ kinh doanh, cá nhân. Trong đó: a) Mã số thuế dành cho doanh nghiệp, tổ chức do cơ quan thuế cấp theo quy định tại khoản 2, khoản 3, khoản 4 Điều này. b) Mã số thuế dành cho hộ gia đình, hộ kinh doanh, cá nhân là mã số thuế do cơ quan thuế cấp đối với các trường hợp quy định tại điểm a, đ, e, h khoản 4 Điều này; là số định danh cá nhân do Bộ Công an cấp theo quy định của pháp luật về căn cước đối với trường hợp sử dụng số định danh cá nhân thay cho mã số thuế theo quy định tại khoản 5 Điều này.'
+    - dieu: 5
+      khoan: 3
+      noi_dung: '3. Mã số doanh nghiệp, mã số hợp tác xã, mã số tổ hợp tác, mã số đơn vị phụ thuộc của doanh nghiệp, mã số đơn vị phụ thuộc của hợp tác xã được cấp theo quy định của pháp luật về đăng ký doanh nghiệp, đăng ký hợp tác xã, đăng ký tổ hợp tác là mã số thuế.'
+    - dieu: 5
+      khoan: 5
+      noi_dung: '5. Số định danh cá nhân của công dân Việt Nam do Bộ Công an cấp theo quy định của pháp luật về căn cước là dãy số tự nhiên gồm 12 chữ số được sử dụng thay cho mã số thuế của người nộp thuế là cá nhân, người phụ thuộc quy định tại điểm k, l, n khoản 2 Điều 4 Thông tư này; đồng thời, số định danh cá nhân của người đại diện hộ gia đình, đại diện hộ kinh doanh, cá nhân kinh doanh cũng được sử dụng thay cho mã số thuế của hộ gia đình, hộ kinh doanh, cá nhân kinh doanh đó.'
+    - dieu: 6
+      khoan: 1
+      noi_dung: '1. Hồ sơ của người nộp thuế Hồ sơ đăng ký thuế gồm hồ sơ đăng ký thuế lần đầu; hồ sơ thay đổi thông tin đăng ký thuế; thông báo tạm ngừng hoạt động, kinh doanh hoặc tiếp tục hoạt động sau tạm ngừng hoạt động, kinh doanh trước thời hạn; hồ sơ chấm dứt hiệu lực mã số thuế; hồ sơ khôi phục mã số thuế được tiếp nhận theo quy định tại khoản 2, khoản 3 Điều 41 Luật Quản lý thuế.'
+    - dieu: 35
+      khoan: 1
+      noi_dung: '1. Cơ quan thuế thực hiện công khai thông tin đăng ký thuế của người nộp thuế trên Trang thông tin điện tử của Tổng cục Thuế đối với các trường hợp sau: a) Người nộp thuế ngừng hoạt động, đã hoàn thành thủ tục chấm dứt hiệu lực mã số thuế (trạng thái 01). b) Người nộp thuế ngừng hoạt động, chưa hoàn thành thủ tục chấm dứt hiệu lực mã số thuế (trạng thái 03). c) Người nộp thuế tạm ngừng hoạt động, kinh doanh (trạng thái 05). d) Người nộp thuế không hoạt động tại địa chỉ đã đăng ký (trạng thái 06). đ) Người nộp thuế khôi phục mã số thuế theo Thông báo mẫu số 19/TB-ĐKT ban hành kèm theo Thông tư này. e) Người nộp thuế có vi phạm pháp luật về đăng ký thuế.'
+    - dieu: 36
+      khoan: 1
+      noi_dung: '1. Cơ quan thuế thực hiện khai thác thông tin cá nhân trong Cơ sở dữ liệu quốc gia về dân cư phù hợp với lộ trình triển khai kết nối, chia sẻ thông tin giữa Cơ sở dữ liệu quốc gia về dân cư và Cơ sở dữ liệu thuế để giải quyết thủ tục đăng ký thuế cho người nộp thuế theo quy định tại Thông tư này và phải lưu trữ, bảo quản thông tin, dữ liệu bảo đảm an toàn, bảo mật theo quy định của pháp luật. Trường hợp các thông tin đã có trong Cơ sở dữ liệu quốc gia về dân cư và đã được kết nối, chia sẻ với cơ sở dữ liệu thuế thì không yêu cầu người nộp thuế khai báo lại với cơ quan thuế.'
+    - dieu: 38
+      khoan: 2
+      noi_dung: '2. Mã số thuế do cơ quan thuế cấp cho cá nhân, hộ gia đình, hộ kinh doanh được thực hiện đến hết ngày 30/6/2025. Kể từ ngày 01/7/2025, người nộp thuế, cơ quan quản lý thuế, cơ quan, tổ chức, cá nhân khác có liên quan đến việc sử dụng mã số thuế theo quy định tại Điều 35 Luật Quản lý thuế thực hiện sử dụng số định danh cá nhân thay cho mã số thuế.'
+    - dieu: 38
+      khoan: 3
+      noi_dung: '3. Trường hợp các văn bản đã dẫn chiếu tại Thông tư này được sửa đổi, bổ sung hoặc thay thế thì thực hiện theo văn bản mới được sửa đổi, bổ sung hoặc thay thế đó.'
+    - dieu: 39
+      khoan: 1
+      noi_dung: '1. Các hồ sơ đăng ký thuế, thay đổi thông tin đăng ký thuế, tạm ngừng hoạt động kinh doanh, chấm dứt hiệu lực mã số thuế, khôi phục mã số thuế đã nộp đến cơ quan thuế trước ngày Thông tư này có hiệu lực thi hành thì cơ quan thuế tiếp tục xử lý theo quy định của pháp luật về quản lý thuế tại thời điểm nộp hồ sơ.'
+    - dieu: 39
+      khoan: 4
+      noi_dung: '4. Trường hợp cá nhân đã được cấp nhiều hơn 01 (một) mã số thuế, người nộp thuế phải cập nhật thông tin số định danh cá nhân cho các mã số thuế đã được cấp để cơ quan thuế tích hợp các mã số thuế vào số định danh cá nhân, hợp nhất dữ liệu thuế của người nộp thuế theo số định danh cá nhân. Khi mã số thuế đã được tích hợp vào số định danh cá nhân thì các hóa đơn, chứng từ, hồ sơ thuế, giấy tờ có giá trị pháp lý khác đã lập có sử dụng thông tin mã số thuế của cá nhân tiếp tục được sử dụng để thực hiện các thủ tục hành chính về thuế, chứng minh việc thực hiện nghĩa vụ thuế mà không phải điều chỉnh thông tin mã số thuế trên hóa đơn, chứng từ, hồ sơ thuế sang số định danh cá nhân.'
+    - dieu: 40
+      khoan: 1
+      noi_dung: '1. Tổng cục Thuế chịu trách nhiệm tổ chức thực hiện hướng dẫn cơ quan thuế các cấp trong việc đăng ký thuế, cấp mã số thuế, cấp Giấy chứng nhận đăng ký thuế, cấp Thông báo mã số thuế và quản lý sử dụng mã số thuế; xây dựng cơ sở dữ liệu về hộ kinh doanh, cá nhân kinh doanh để phục vụ công tác quản lý thuế, đồng thời cung cấp đầy đủ thông tin cho người nộp thuế thực hiện nghĩa vụ thuế theo quy định của pháp luật thuế.'
+ghi_chu: 'Thông tư quy định về đăng ký thuế dưới khung Luật Quản lý thuế 38/2019/QH14 (thay thế Thông tư 105-2020-tt-btc — chưa mở mục riêng trong sổ — kể từ 06-02-2025; áp dụng số định danh cá nhân thay mã số thuế cho cá nhân, hộ gia đình, hộ kinh doanh từ 01-07-2025). Đã hết hiệu lực toàn bộ từ ngày 01-07-2026 do bị Thông tư 90/2026/TT-BTC ngày 30-06-2026 thay thế theo khoản 1 Điều 36. Lưu ý không nhầm với Thông tư 86/2026/TT-BTC (quản lý thuế đối với hàng hóa xuất khẩu, nhập khẩu).'
+tu_khoa:
+  - dang-ky-thue
+  - ma-so-thue
+  - so-dinh-danh-ca-nhan
+  - quan-ly-thue
+  - nha-thau-nuoc-ngoai
+  - nha-cung-cap-nuoc-ngoai
