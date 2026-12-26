@@ -24,7 +24,7 @@ const MAX_BUFFER = 64 * 1024 * 1024;
 const RE_CONG_BAO_HEADER_DAU = /^(?:[ \t]*\r?\n)*(?:[ \t]*\d{1,4}[ \t]*(?:\r?\n)+)?[ \t]*CÔNG BÁO\/Số[^\r\n]*(?:(?:\r?\n)+[ \t]*\d{1,4}[ \t]*(?=\r?\n|$))?/i;
 const RE_CONG_BAO_HEADER_LINE = /^(?:[ \t]*\d{1,4}[ \t]*(?:\r?\n)+)?[ \t]*CÔNG BÁO\/Số[^\r\n]*(?:(?:\r?\n)+[ \t]*\d{1,4}[ \t]*(?=\r?\n|$))?/gim;
 const RE_CHU_KY_SO_LINE = /^(?:Ký bởi|Cơ quan|Ngày ký)\s*:/i;
-const RE_PHAN_LINE = /^\s*PHẦN\s+(?:THỨ\s+[A-ZĐÀ-Ỹ]+|[IVXLCDM]+)(?:\s*$|\s+[^.;])/u;
+const RE_PHAN_LINE = /^\s*(?:PHẦN\s+(?:THỨ\s+[A-ZĐÀ-Ỹ]+|[IVXLCDM]+)(?:\s*$|\s+[^.;])|Phần\s+[IVXLCDM]+\s*$)/u;
 const RE_CHUONG_LINE = /^\s*Chương\s+([IVXLCDM]+|\d+)(?:\s*$|\s+[A-ZĐÀ-Ỹ]|\s*[:.–-])/u;
 const RE_MUC_LINE = /^\s*(?:Tiểu\s+mục|Mục)\s+(\d+|[IVXLCDM]+)(?:\s*$|\s*[:.–-]|\s+[A-ZĐÀ-Ỹ])/u;
 const RE_DIEU_LINE = /^\s*[ĐÐ]iều\s+(\d+)([a-zđ])?(?:\s*[.:–-](?:(\d{1,3})(?=\s|$|\p{L}|\(|\[)|(?=\s|$|\p{L}))|\s*$)/iu;
@@ -33,8 +33,12 @@ const RE_DIEU_KHONG_CHAM_TUAN_TU = /^\s*[ĐÐdđ]iều\s+(\d+)([a-zđ])?\s+(?!(?
 const RE_MUC_LUC_DOTS = /(?:\.{3,}|…+|(?:\.\s+){3,})\s*\d+\s*$/;
 const RE_CUOI_VAN_BAN = /^\s*(?:N[oơ]i nhận\s*:|TM\.\s*(?:CH[IÍ]NH PH[UỦ]|ỦY BAN|QUỐC HỘI)(?![\p{L}\p{N}_])|KT\.\s*(?:THỦ TƯỚNG|BỘ TRƯỞNG|CHỦ TỊCH)(?![\p{L}\p{N}_])|TL\.\s*BỘ TRƯỞNG(?![\p{L}\p{N}_])|PHỤ LỤC(?:\s+[IVXLCD\d]+)?\s*(?:[:.–-]\s*.*)?$)/iu;
 const RE_DAU_KY_KET_THUC = /^\s*(?:N[oơ]i nhận\s*:|TM\.\s*(?:CH[IÍ]NH PH[UỦ]|ỦY BAN|QUỐC HỘI)(?![\p{L}\p{N}_])|KT\.\s*(?:THỦ TƯỚNG|BỘ TRƯỞNG|CHỦ TỊCH)(?![\p{L}\p{N}_])|TL\.\s*BỘ TRƯỞNG(?![\p{L}\p{N}_]))/iu;
+const RE_PHU_LUC_KET_THUC = /^\s*PHỤ\s+LỤC(?:\s+[IVXLCD\d]+)?\s*(?:[:.–-]\s*.*)?$/iu;
 // Quốc hiệu mở đầu một quy chuẩn/văn bản đính kèm tách biệt sau khi phần Điều của Thông tư gốc đã trích đủ.
 const RE_QUOC_HIEU_DINH_KEM = /^\s*CỘNG\s+(?:H[ÒO]A|HO[ÀA])\s+XÃ\s+HỘI\s+CHỦ\s+NGHĨA\s+VIỆT\s+NAM\s*$/u;
+// Tiêu đề văn bản quy phạm / quy trình ban hành kèm theo Quyết định (117/QĐ-CHQ, 2169/QĐ-CHQ...).
+const RE_TIEU_DE_VB_DINH_KEM = /^\s*(?:QUY\s+TR[IÌÍỈĨỊ]NH|QUY\s+CH[EÊÉÈẺẼẸẾỀỂỄỆ]|QUY\s+[ĐÐD][IÌÍỈĨỊ]NH|[ĐÐD]I[EÊÉÈẺẼẸẾỀỂỄỆ]U\s+L[EÊÉÈẺẼẸẾỀỂỄỆ])(?:\s*$|\s+[A-ZĐÀ-Ỹ0-9\s,;/-]{3,120}$)/u;
+const RE_KEM_THEO_QUYET_DINH = /^\s*\(?\s*(?:Ban\s+h[aàáảãạ]nh\s+)?[Kk][eèéêếềểễệ]m\s+theo\s+Quy[eêếéèẻẽẹ]t\s+[đd][iịìíỉĩ]nh\b/iu;
 const RE_THAM_CHIEU_NOI_TIEP = /(?:\b(?:tại|theo|của|trong|với|và|hoặc|các|như)\s*|\b(?:[Đđ]iều|khoản|điểm|mục|chương|phần)\s+\d+[a-zđ]?(?:\s*,\s*(?:(?:[Đđ]iều|khoản)\s+)?\d+[a-zđ]?)*)\s*$/iu;
 const RE_DONG_DAN_CHIEU_MUC_CHUONG = /(?:^\s*(?:Tiểu\s+mục|Mục)\s+(?:\d+|[IVXLCDM]+)\s+Chương\b|\b(?:Nghị\s+định|Thông\s+tư|Luật|Bộ\s+luật|Quyết\s+định|Pháp\s+lệnh|Nghị\s+quyết)\s+(?:số\s+\d|này\b|\d{1,4}\/\d{4})|\b(?:khoản|điểm|[đd]iều)\s+\d+|\bngày\s+\d{1,2}\s+tháng\s+\d{1,2}\s+năm\s+\d{4})/iu;
 const RE_MO_TRICH_DAN = /như sau\s*:\s*$/iu;
@@ -238,17 +242,20 @@ export function docMotTep(fileInfo, { coPdftotext, docPdf, coUnzip, docDocx, coT
 import sys, zipfile
 try:
     with zipfile.ZipFile(sys.argv[1], 'r') as zf:
-        sys.stdout.write(zf.read('word/document.xml').decode('utf-8', errors='ignore'))
+        sys.stdout.buffer.write(zf.read('word/document.xml'))
 except Exception as e:
     sys.exit(1)
 `;
-      const r = spawnSync('python3', ['-I', '-c', py, fileInfo.abs], {
-        encoding: 'utf8',
-        maxBuffer: MAX_BUFFER,
-      });
-      if (!r.error && r.status === 0) {
-        xmlContent = r.stdout || '';
-        success = true;
+      for (const pyBin of ['python3', 'python']) {
+        const r = spawnSync(pyBin, ['-I', '-c', py, fileInfo.abs], {
+          encoding: 'utf8',
+          maxBuffer: MAX_BUFFER,
+        });
+        if (!r.error && r.status === 0) {
+          xmlContent = r.stdout || '';
+          success = true;
+          break;
+        }
       }
     }
     if (!success) {
@@ -367,6 +374,11 @@ export function phanTichCacKhoiDieu(pages) {
   const blocks = [];
   let cur = null;
   let daKetThucPhanQuyPham = false;
+  let waitingForAttachedDoc = false;
+  let attachedWaitStartPage = 0;
+  let sawAttachedTitle = false;
+  let linesSinceAttachedTitle = 0;
+  let inAttachedDoc = false;
   let maxDieuSeen = 0;
   let quoteDepth = 0;
   let currentPhan = null;
@@ -374,10 +386,12 @@ export function phanTichCacKhoiDieu(pages) {
   let currentMuc = null;
 
   const taoParentEid = () => {
-    if (currentMuc) return currentMuc;
-    if (currentChuong) return `chp:${currentChuong.toLowerCase()}`;
-    if (currentPhan) return `part:${currentPhan.toLowerCase()}`;
-    return null;
+    let sub = null;
+    if (currentMuc) sub = currentMuc;
+    else if (currentChuong) sub = `chp:${currentChuong.toLowerCase()}`;
+    else if (currentPhan) sub = `part:${currentPhan.toLowerCase()}`;
+    if (inAttachedDoc) return sub ? `qt:${sub}` : 'qt';
+    return sub;
   };
 
   const capNhatQuote = (text) => {
@@ -402,6 +416,7 @@ export function phanTichCacKhoiDieu(pages) {
           dieu: cur.dieu,
           trang_dau: cleanSegs[0].pageNum,
           trang_cuoi: cleanSegs[cleanSegs.length - 1].pageNum,
+          ...(cur.isAttached ? { isAttached: true } : {}),
           ...(cur.parent_ref ? { parent_ref: cur.parent_ref } : {}),
           segments: cleanSegs,
         });
@@ -433,12 +448,55 @@ export function phanTichCacKhoiDieu(pages) {
         continue;
       }
 
+      if (waitingForAttachedDoc) {
+        if (pageNum - attachedWaitStartPage > 3 || RE_PHU_LUC_KET_THUC.test(trimmed)) {
+          daKetThucPhanQuyPham = true;
+          break;
+        }
+        if (RE_TIEU_DE_VB_DINH_KEM.test(trimmed)) {
+          sawAttachedTitle = true;
+          linesSinceAttachedTitle = 0;
+          pushRecentLine(trimmed);
+          continue;
+        }
+        if (sawAttachedTitle) {
+          linesSinceAttachedTitle += 1;
+          if (RE_KEM_THEO_QUYET_DINH.test(trimmed)) {
+            waitingForAttachedDoc = false;
+            inAttachedDoc = true;
+            maxDieuSeen = 0;
+            quoteDepth = 0;
+            currentPhan = null;
+            currentChuong = null;
+            currentMuc = null;
+            recentNonEmptyLines.length = 0;
+            pushRecentLine(trimmed);
+            continue;
+          }
+          if (linesSinceAttachedTitle > 20) {
+            sawAttachedTitle = false;
+          }
+        }
+        pushRecentLine(trimmed);
+        continue;
+      }
+
+      const hitPhuLuc = blocks.length >= 1 && RE_PHU_LUC_KET_THUC.test(trimmed);
       if (
         (blocks.length >= 1 && RE_CUOI_VAN_BAN.test(trimmed))
         || RE_DAU_KY_KET_THUC.test(trimmed)
         || (blocks.length >= 2 && quoteDepth === 0 && RE_QUOC_HIEU_DINH_KEM.test(trimmed))
       ) {
         dongKhoi();
+        if (!inAttachedDoc && !hitPhuLuc && blocks.length >= 1 && blocks.length <= 6) {
+          waitingForAttachedDoc = true;
+          attachedWaitStartPage = pageNum;
+          sawAttachedTitle = false;
+          linesSinceAttachedTitle = 0;
+          recentNonEmptyLines.length = 0;
+          pushRecentLine(trimmed);
+          continue;
+        }
         daKetThucPhanQuyPham = true;
         break;
       }
@@ -462,7 +520,7 @@ export function phanTichCacKhoiDieu(pages) {
           currentChuong = mChuong[1];
           currentMuc = null;
           capNhatQuote(trimmed);
-          pushRecentLine(trimmed);
+          recentNonEmptyLines.length = 0;
           continue;
         }
         const mMuc = trimmed.match(RE_MUC_LINE);
@@ -470,7 +528,7 @@ export function phanTichCacKhoiDieu(pages) {
           dongKhoi();
           currentMuc = `sec:${mMuc[1].toLowerCase()}`;
           capNhatQuote(trimmed);
-          pushRecentLine(trimmed);
+          recentNonEmptyLines.length = 0;
           continue;
         }
         if (RE_PHAN_LINE.test(trimmed)) {
@@ -480,7 +538,7 @@ export function phanTichCacKhoiDieu(pages) {
           currentChuong = null;
           currentMuc = null;
           capNhatQuote(trimmed);
-          pushRecentLine(trimmed);
+          recentNonEmptyLines.length = 0;
           continue;
         }
       }
@@ -526,6 +584,7 @@ export function phanTichCacKhoiDieu(pages) {
           cur = {
             dieu: dieuNum,
             skip: Boolean(suffix),
+            isAttached: inAttachedDoc,
             parent_ref: taoParentEid(),
             segments: [{ pageNum, lines: [trimmed] }],
           };
@@ -552,14 +611,15 @@ export function phanTichCacKhoiDieu(pages) {
   }
   dongKhoi();
 
-  // Loại trùng lặp (nếu có) và bảo đảm mỗi khối >= 40 ký tự.
+  // Loại trùng lặp (nếu có, tách riêng phạm vi chính và văn bản đính kèm qt) và bảo đảm mỗi khối >= 40 ký tự.
   const seen = new Set();
   const out = [];
   for (const b of blocks) {
     const flat = b.segments.map((s) => s.text).join(' ').replace(/\s+/g, ' ').trim();
     if (flat.length < MIN_KHOI_KY_TU) continue;
-    if (seen.has(b.dieu)) continue;
-    seen.add(b.dieu);
+    const dedupKey = `${b.isAttached ? 'qt:' : ''}${b.dieu}`;
+    if (seen.has(dedupKey)) continue;
+    seen.add(dedupKey);
     out.push(b);
   }
   return out;
@@ -788,7 +848,7 @@ export function trichDieuKhoanChoVanBan(
       continue;
     }
     const blocks = phanTichCacKhoiDieu(readRes.pages);
-    const verified = blocks.map((b) => trichDoanTuKhoi(b, readRes)).filter(Boolean);
+    const verified = blocks.filter((b) => !b.isAttached).map((b) => trichDoanTuKhoi(b, readRes)).filter(Boolean);
     if (verified.length > 0) {
       chosenResult = { readRes, verified };
       break;

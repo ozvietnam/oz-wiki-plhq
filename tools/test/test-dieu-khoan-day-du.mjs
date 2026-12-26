@@ -662,7 +662,191 @@ try {
     assert.deepEqual(kq.loi, []);
   });
 
-  console.log(`\n${passed}/10 test điều khoản đầy đủ đạt.`);
+  // 11. Hồi quy #1327 (a): Điều trải qua nhiều trang Công báo không bị cắt cụt (trang_dau..trang_cuoi) + kiểm kho thật 85-2026-tt-btc
+  await test('Hồi quy #1327 (a): Điều trải qua nhiều trang Công báo trích đủ nguyên văn và 85-2026-tt-btc đầy đủ Điều 6, 11, 12', () => {
+    const tmp = makeTmp();
+    mkdirSync(join(tmp, 'raw'), { recursive: true });
+    const fakePdfRel = 'raw/85-cross-page.pdf';
+    writeFileSync(join(tmp, fakePdfRel), 'fake-85-cross-page-pdf', 'utf8');
+    const shaPdf = createHash('sha256').update('fake-85-cross-page-pdf').digest('hex');
+    const pad = 'quy định phân loại hàng hóa xuất khẩu nhập khẩu theo Danh mục Việt Nam và Công ước HS '.repeat(14);
+
+    const p1 = [
+      'CÔNG BÁO/Số 409/Ngày 18-07-2026 25',
+      'Điều 6. Phân loại, áp dụng mức thuế đối với một số trường hợp đặc biệt',
+      '1. Trường hợp thực hiện phân loại hàng hóa nhưng chưa xác định được mã số duy nhất thì sử dụng các tài liệu sau:',
+      'a) Chú giải chi tiết Danh mục HS;',
+      'b) Tuyển tập ý kiến phân loại của WCO;',
+      'c) Chú giải bổ sung Danh mục AHTN;',
+    ].join('\n');
+    const p2 = [
+      'CÔNG BÁO/Số 409/Ngày 18-07-2026 26',
+      'd) Cơ sở dữ liệu về Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam.',
+      `2. Trường hợp có sự khác biệt về mô tả hàng hóa thì áp dụng trực tiếp mô tả hàng hóa theo Danh mục HS, Danh mục AHTN ${pad}.`,
+    ].join('\n');
+    const p3 = [
+      'CÔNG BÁO/Số 409/Ngày 18-07-2026 27',
+      `3. Trường hợp vẫn chưa đủ cơ sở xác định tên gọi thì sử dụng tiêu chí, tiêu chuẩn, quy chuẩn chuyên ngành ${pad}.`,
+    ].join('\n');
+    const rawPdfText = `${p1}\f${p2}\f${p3}`;
+
+    writeMinimalRegistry(tmp, [
+      {
+        slug: '85-cross-test',
+        data: {
+          so_hieu: '85/2026/TT-TEST',
+          loai: 'THONG_TU',
+          ten: 'Thử nghiệm sang trang Công báo',
+          ngay_ban_hanh: '2026-06-30',
+          hieu_luc_tu: '2026-09-15',
+          tinh_trang: 'CON_HIEU_LUC',
+          nhanh: ['phan-loai-hs/quy-trinh-phan-loai'],
+          nguon: [{ url: 'https://vbpl.vn/85-test', truy_cap: '2026-12-26' }],
+          toan_van: fakePdfRel,
+          xac_minh: {
+            muc: 'NGUON_A',
+            hieu_luc_da_doi_chieu: true,
+            ngay: '2026-12-26',
+            dieu_khoan: [{ dieu: 6, khoan: 1, diem: 'a', noi_dung: 'Chú giải chi tiết Danh mục HS', trang_pdf: 1, sha256_pdf: shaPdf }],
+          },
+        },
+      },
+    ]);
+
+    const resTrich = chayTrichDieuKhoanDayDu({
+      root: tmp,
+      write: true,
+      slugs: ['85-cross-test'],
+      coPdftotext: true,
+      docPdf: () => rawPdfText,
+    });
+    assert.equal(resTrich.da_trich, 1);
+    const rows = readFileSync(join(tmp, 'data/dieu-khoan-day-du/85-cross-test.dieu.jsonl'), 'utf8')
+      .trim()
+      .split('\n')
+      .map((l) => JSON.parse(l));
+    const k1 = rows.find((r) => r.dieu === 6 && r.khoan === 1);
+    const k2 = rows.find((r) => r.dieu === 6 && r.khoan === 2);
+    const k3 = rows.find((r) => r.dieu === 6 && r.khoan === 3);
+    assert.ok(k1 && k1.trang_dau === 1 && k1.trang_cuoi === 2 && k1.noi_dung.includes('d) Cơ sở dữ liệu'));
+    assert.ok(k2 && k2.trang_dau === 2 && k2.noi_dung.includes('Danh mục HS, Danh mục AHTN'));
+    assert.ok(k3 && k3.trang_dau === 3 && k3.noi_dung.includes('quy chuẩn chuyên ngành'));
+
+    const kq = kiemTraDieuKhoan(napSo(tmp), { root: tmp, coPdftotext: true, docPdf: () => rawPdfText });
+    assert.deepEqual(kq.loi, []);
+
+    // Kiểm kho thật 85-2026-tt-btc.dieu.jsonl: đủ Điều 1..17 xuyên trang (đặc biệt Điều 6, 11, 12)
+    const real85 = readFileSync(join(REPO_ROOT, 'data/dieu-khoan-day-du/85-2026-tt-btc.dieu.jsonl'), 'utf8')
+      .trim()
+      .split('\n')
+      .map((l) => JSON.parse(l));
+    assert.ok(real85.every((r) => Number.isInteger(r.trang_dau) && Number.isInteger(r.trang_cuoi)));
+    const d6Text = real85.filter((r) => r.dieu === 6).map((r) => r.noi_dung).join(' ');
+    const d11Text = real85.filter((r) => r.dieu === 11).map((r) => r.noi_dung).join(' ');
+    const d12Text = real85.filter((r) => r.dieu === 12).map((r) => r.noi_dung).join(' ');
+    assert.ok(d6Text.includes('d) Cơ sở dữ liệu') && d6Text.includes('áp dụng trực tiếp mô tả hàng hóa theo Danh mục HS'));
+    assert.ok(d11Text.includes('120 ngày') && d11Text.includes('Hủy mẫu') && d11Text.includes('5. Trường hợp'));
+    assert.ok(d12Text.includes('2. Chi cục trưởng') && d12Text.includes('Điều 30 Nghị định số 08/2015/NĐ-CP'));
+  });
+
+  // 12. Hồi quy #1327 (b): Quyết định kèm Quy trình giữ đủ 3 Điều QĐ + toàn bộ Điều Quy trình với ID :qt không đụng nhau
+  await test('Hồi quy #1327 (b): Quyết định kèm Quy trình giữ đủ Điều QĐ + Quy trình, sinh ID :qt hợp lệ không trùng (và kho thật 117 & 2169)', () => {
+    const tmp = makeTmp();
+    mkdirSync(join(tmp, 'raw', 'ocr'), { recursive: true });
+    const ocrRel = 'raw/ocr/117-mau.ocr.txt';
+    const rawOcr = [
+      'QUYẾT ĐỊNH:',
+      'Điều 1. Ban hành kèm theo Quyết định này Quy trình xác định trước mã số và kiểm tra hàng hóa trong thông quan.',
+      'Điều 2. Hiệu lực thi hành từ ngày 01 tháng 02 năm 2026 và bãi bỏ quyết định cũ.',
+      'Điều 3. Thủ trưởng các đơn vị thuộc Cục Hải quan chịu trách nhiệm thi hành Quyết định này.',
+      'Nơi nhận:',
+      '- Như Điều 3;',
+      '\f',
+      'BỘ TÀI CHÍNH CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM',
+      'QUY TRÌNH',
+      'Quy trình xác định trước mã số',
+      '(Kèm theo Quyết định số 117/QĐ-CHQ ngày 20 tháng 01 năm 2026 của Cục trưởng Cục Hải quan)',
+      'Phần I',
+      'Điều 1. Phạm vi điều chỉnh của Quy trình quy định trình tự kiểm tra tên hàng, mô tả hàng hóa và mã số.',
+      'Chương 1',
+      'Điều 2. Nguyên tắc thực hiện phân loại hàng hóa theo bản chất hàng hóa (thành phần, cấu tạo, chất liệu, tính chất lý, hóa).',
+      'Điều 3. Tiếp nhận hồ sơ xác định trước mã số tại Văn phòng Cục Hải quan.',
+      'Điều 4. Tổ chức thực hiện thống nhất trên toàn ngành Hải quan kể từ ngày có hiệu lực.',
+      'Phụ lục I',
+      'Điều 1. Mẫu biểu đính kèm trong Phụ lục không được lọt vào tập Điều của Quy trình.',
+    ].join('\n');
+    writeFileSync(join(tmp, ocrRel), rawOcr, 'utf8');
+
+    writeMinimalRegistry(tmp, [
+      {
+        slug: '117-mau',
+        data: {
+          so_hieu: '117/QĐ-CHQ-MAU',
+          loai: 'QUYET_DINH',
+          ten: 'Quyết định mẫu kèm Quy trình',
+          co_quan: 'CHQ',
+          ngay_ban_hanh: '2026-01-20',
+          hieu_luc_tu: '2026-02-01',
+          tinh_trang: 'CON_HIEU_LUC',
+          nhanh: ['phan-loai-hs/quy-trinh-phan-loai'],
+          nguon: [{ url: 'https://vbpl.vn/117-mau', truy_cap: '2026-12-26' }],
+          toan_van: ocrRel,
+          xac_minh: {
+            muc: 'NGUON_B',
+            ngay: '2026-12-26',
+            dieu_khoan: [
+              { dieu: 1, noi_dung: 'Điều 1. Ban hành kèm theo Quyết định này Quy trình xác định trước mã số và kiểm tra hàng hóa trong thông quan.' },
+              { dieu: 2, noi_dung: 'Điều 2. Hiệu lực thi hành từ ngày 01 tháng 02 năm 2026 và bãi bỏ quyết định cũ.' },
+              { dieu: 3, noi_dung: 'Điều 3. Thủ trưởng các đơn vị thuộc Cục Hải quan chịu trách nhiệm thi hành Quyết định này.' },
+            ],
+          },
+        },
+      },
+    ]);
+
+    const res = chayTrichDieuKhoanDayDu({ root: tmp, slugs: ['117-mau'], write: true, coPdftotext: false });
+    assert.equal(res.da_trich, 1);
+    assert.equal(res.tong_dieu_khoan, 7);
+
+    const soTmp = napSo(tmp);
+    const kt = kiemTraDieuKhoan(soTmp, { root: tmp, coPdftotext: false });
+    assert.deepEqual(kt.loi, []);
+
+    const dkDist = dungDieuKhoan(soTmp, tmp, '2026-12-26');
+    const vb = dkDist.nguyen_van_nguon_a.find((x) => x.slug === '117-mau');
+    assert.ok(vb && vb.dieu_khoan.length === 7, `Mong đợi 7 điều (3 QĐ + 4 QT), nhận ${vb?.dieu_khoan?.length}`);
+    const ids = vb.dieu_khoan.map((c) => c.id);
+    assert.deepEqual(ids, [
+      'vb:117-mau:d:1',
+      'vb:117-mau:d:2',
+      'vb:117-mau:d:3',
+      'vb:117-mau:d:1:qt',
+      'vb:117-mau:d:2:qt',
+      'vb:117-mau:d:3:qt',
+      'vb:117-mau:d:4:qt',
+    ]);
+    assert.ok(ids.every((id) => id.startsWith('vb:117-mau:d:')));
+
+    // Kiểm kho thật 117-qd-chq-2026 và 2169-qd-chq-2025
+    const real117 = readFileSync(join(REPO_ROOT, 'data/dieu-khoan-day-du/117-qd-chq-2026.dieu.jsonl'), 'utf8')
+      .trim()
+      .split('\n')
+      .map((l) => JSON.parse(l));
+    const qt117Dieus = new Set(real117.filter((r) => /^vb:117-qd-chq-2026:qt(?::|$)/.test(r.parent_eid || '')).map((r) => r.dieu));
+    assert.equal(real117.filter((r) => !r.parent_eid).length, 3);
+    assert.equal(qt117Dieus.size, 20);
+    assert.ok(real117.some((r) => r.dieu === 17 && r.noi_dung.includes('bản chất hàng hóa (thành phần, cấu tạo, chất liệu')));
+
+    const real2169 = readFileSync(join(REPO_ROOT, 'data/dieu-khoan-day-du/2169-qd-chq-2025.dieu.jsonl'), 'utf8')
+      .trim()
+      .split('\n')
+      .map((l) => JSON.parse(l));
+    const qt2169Dieus = new Set(real2169.filter((r) => /^vb:2169-qd-chq-2025:qt(?::|$)/.test(r.parent_eid || '')).map((r) => r.dieu));
+    assert.equal(real2169.filter((r) => !r.parent_eid).length, 3);
+    assert.equal(qt2169Dieus.size, 40);
+  });
+
+  console.log(`\n${passed}/12 test điều khoản đầy đủ đạt.`);
 } finally {
   for (const d of tmpDirs) {
     rmSync(d, { recursive: true, force: true });

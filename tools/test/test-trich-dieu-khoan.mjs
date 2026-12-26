@@ -71,10 +71,13 @@ with zipfile.ZipFile(out_path, 'w') as zf:
     zf.writestr('[Content_Types].xml', '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"></Types>')
     zf.writestr('word/document.xml', xml)
 `;
-  const r = spawnSync('python3', ['-c', py, absDocxPath, xmlContent], { encoding: 'utf8' });
-  if (r.error || r.status !== 0) {
-    throw new Error(`Không tạo được docx giả lập: ${r.error?.message || r.stderr}`);
+  let lastErr = '';
+  for (const pyBin of ['python3', 'python']) {
+    const r = spawnSync(pyBin, ['-c', py, absDocxPath, xmlContent], { encoding: 'utf8' });
+    if (!r.error && r.status === 0) return;
+    lastErr = r.error?.message || r.stderr || '';
   }
+  throw new Error(`Không tạo được docx giả lập: ${lastErr}`);
 }
 
 let total = 0;
@@ -640,6 +643,42 @@ test('phanTichCacKhoiDieu không cắt cụt khi Mục/Chương dẫn chiếu g�
   assert.ok(d3Text.includes('2. Danh sách tổ chức được đăng tải công khai'), 'Không được cắt cụt khoản 2 Điều 3');
   const d4Text = blocks[3].segments.map((s) => s.text).join('\n');
   assert.ok(!d4Text.includes('QCVN 01-112'), 'Phải dừng trước quốc hiệu QCVN đính kèm sau phần Điều');
+});
+
+test('phanTichCacKhoiDieu tách đủ Quyết định và Quy trình ban hành kèm theo (parent_ref qt), dừng trước Phụ lục', () => {
+  const p1 = [
+    'QUYẾT ĐỊNH:',
+    'Điều 1. Ban hành kèm theo Quyết định này Quy trình phân loại hàng hóa xuất khẩu, nhập khẩu trong thông quan.',
+    'Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày 01 tháng 02 năm 2026 và thay thế quy định cũ.',
+    'Điều 3. Thủ trưởng các đơn vị thuộc Cục Hải quan chịu trách nhiệm thi hành Quyết định này.',
+    'Nơi nhận:',
+    '- Như Điều 3;',
+    'KT. CỤC TRƯỞNG',
+  ].join('\n');
+  const p2 = [
+    'BỘ TÀI CHÍNH CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM',
+    'QUY TRÌNH',
+    'Phân loại hàng hóa xuất khẩu, nhập khẩu',
+    '(Kèm theo Quyết định số 117/QĐ-CHQ ngày 20 tháng 01 năm 2026 của Cục trưởng Cục Hải quan)',
+    'Phần I',
+    'QUY ĐỊNH CHUNG',
+    'Điều 1. Phạm vi điều chỉnh của Quy trình quy định trình tự kiểm tra tên hàng, mô tả hàng hóa và mã số.',
+    'Chương 1',
+    'Điều 2. Nguyên tắc thực hiện phân loại hàng hóa phải bảo đảm công khai, minh bạch theo Danh mục Việt Nam.',
+    'Điều 3. Tiếp nhận và xử lý hồ sơ xác định trước mã số gửi về Ban Nghiệp vụ thuế hải quan.',
+    'Phụ lục I',
+    'Mẫu số 01: Quyết định hủy mẫu',
+    'Điều 1. Hủy mẫu hàng hóa phân tích phân loại quá thời hạn lưu giữ không được lọt vào Quy trình.',
+  ].join('\n');
+
+  const blocks = phanTichCacKhoiDieu([p1, p2]);
+  assert.equal(blocks.length, 6, `Phải có 3 Điều QĐ + 3 Điều Quy trình, nhận ${blocks.length}`);
+  const mainBlocks = blocks.filter((b) => !b.isAttached);
+  const qtBlocks = blocks.filter((b) => b.isAttached);
+  assert.deepEqual(mainBlocks.map((b) => b.dieu), [1, 2, 3]);
+  assert.deepEqual(qtBlocks.map((b) => b.dieu), [1, 2, 3]);
+  assert.deepEqual(qtBlocks.map((b) => b.parent_ref), ['qt:part:i', 'qt:chp:1', 'qt:chp:1']);
+  assert.ok(!blocks.some((b) => b.segments.some((s) => s.text.includes('Hủy mẫu hàng hóa'))), 'Phải dừng trước Phụ lục I');
 });
 
 console.log(`\nHoàn tất: ${passed}/${total} bài kiểm thử tools/trich-dieu-khoan.mjs PASS.`);

@@ -107,8 +107,17 @@ function gopDieuKhoanNhieuTep(existing, incoming) {
   return out;
 }
 
+const RE_PARENT_EID_QT = /^vb:[^:]+:qt(?::|$)/;
+
+export function laDieuKhoanQuyTrinh(c) {
+  return RE_PARENT_EID_QT.test(c?.parent_eid || '');
+}
+
 function sapXepDieuKhoanNguonA(items) {
   return [...items].sort((a, b) => {
+    const qa = laDieuKhoanQuyTrinh(a) ? 1 : 0;
+    const qb = laDieuKhoanQuyTrinh(b) ? 1 : 0;
+    if (qa !== qb) return qa - qb;
     const da = Number(a.dieu ?? 0);
     const db = Number(b.dieu ?? 0);
     if (da !== db) return da - db;
@@ -122,24 +131,27 @@ function sapXepDieuKhoanNguonA(items) {
 /**
  * Gộp `xac_minh.dieu_khoan` biên tập trong YAML với bản trích đầy đủ từ `data/dieu-khoan-day-du/*.dieu.jsonl`.
  * Bảo toàn 100% mục có phân `khoan`/`diem` trong YAML; nâng cấp mục mức Điều nếu bản đầy đủ dài hơn;
- * bổ sung mọi `Điều N` chưa có trong YAML.
+ * bổ sung mọi `Điều N` chưa có trong YAML và tách biệt khóa nhóm giữa văn bản chính và Quy trình đính kèm (`qt`).
  */
 export function gopDieuKhoanNguonA(yamlClauses = [], fullClauses = []) {
   const base = Array.isArray(yamlClauses) ? [...yamlClauses] : [];
   if (!Array.isArray(fullClauses) || fullClauses.length === 0) return base;
 
+  const phamViCua = (c) => (laDieuKhoanQuyTrinh(c) ? 'qt' : 'main');
   const dieuCoPhanCapYaml = new Set();
   const idxTheoKhoaDayDu = new Map();
   const idxMucDieuDon = new Map();
   base.forEach((yc, idx) => {
     const dNum = Number(yc?.dieu);
     if (!Number.isInteger(dNum) || dNum < 1) return;
-    const compKey = `${dNum}:${yc.khoan ?? ''}:${yc.diem ?? ''}`;
+    const scope = phamViCua(yc);
+    const scopeDieu = `${scope}:${dNum}`;
+    const compKey = `${scopeDieu}:${yc.khoan ?? ''}:${yc.diem ?? ''}`;
     idxTheoKhoaDayDu.set(compKey, idx);
     if (yc.khoan != null || yc.diem != null) {
-      dieuCoPhanCapYaml.add(dNum);
-    } else if (!idxMucDieuDon.has(dNum)) {
-      idxMucDieuDon.set(dNum, idx);
+      dieuCoPhanCapYaml.add(scopeDieu);
+    } else if (!idxMucDieuDon.has(scopeDieu)) {
+      idxMucDieuDon.set(scopeDieu, idx);
     }
   });
 
@@ -148,13 +160,13 @@ export function gopDieuKhoanNguonA(yamlClauses = [], fullClauses = []) {
   const sumLenKhoanByDieu = new Map();
   for (const fc of fullClauses) {
     if (fc?.khoan != null && Number.isInteger(Number(fc.dieu))) {
-      const dNum = Number(fc.dieu);
-      countKhoanByDieu.set(dNum, (countKhoanByDieu.get(dNum) || 0) + 1);
-      sumLenKhoanByDieu.set(dNum, (sumLenKhoanByDieu.get(dNum) || 0) + String(fc.noi_dung || '').length);
+      const scopeDieu = `${phamViCua(fc)}:${Number(fc.dieu)}`;
+      countKhoanByDieu.set(scopeDieu, (countKhoanByDieu.get(scopeDieu) || 0) + 1);
+      sumLenKhoanByDieu.set(scopeDieu, (sumLenKhoanByDieu.get(scopeDieu) || 0) + String(fc.noi_dung || '').length);
     }
   }
-  for (const [dNum, cnt] of countKhoanByDieu) {
-    if (cnt >= 2) dieuCoNhieuKhoanTrongFull.add(dNum);
+  for (const [scopeDieu, cnt] of countKhoanByDieu) {
+    if (cnt >= 2) dieuCoNhieuKhoanTrongFull.add(scopeDieu);
   }
 
   // Nếu YAML chỉ có 1 mục cấp Điều đơn (không có phân khoản) bị cắt cụt trong khi .dieu.jsonl đã bóc đủ Khoản 1..K dài hơn, thay thế mục Điều cụt đó để tránh giữ bản cắt 1.800 ký tự song song.
@@ -162,8 +174,9 @@ export function gopDieuKhoanNguonA(yamlClauses = [], fullClauses = []) {
     const dNum = Number(yc?.dieu);
     if (!Number.isInteger(dNum) || dNum < 1) return true;
     if (yc.khoan != null || yc.diem != null) return true;
-    if (!dieuCoPhanCapYaml.has(dNum) && dieuCoNhieuKhoanTrongFull.has(dNum)) {
-      const fullLen = sumLenKhoanByDieu.get(dNum) || 0;
+    const scopeDieu = `${phamViCua(yc)}:${dNum}`;
+    if (!dieuCoPhanCapYaml.has(scopeDieu) && dieuCoNhieuKhoanTrongFull.has(scopeDieu)) {
+      const fullLen = sumLenKhoanByDieu.get(scopeDieu) || 0;
       if (fullLen > String(yc.noi_dung || '').length) return false;
     }
     return true;
@@ -173,17 +186,19 @@ export function gopDieuKhoanNguonA(yamlClauses = [], fullClauses = []) {
   out.forEach((yc, idx) => {
     const dNum = Number(yc?.dieu);
     if (!Number.isInteger(dNum) || dNum < 1) return;
-    const compKey = `${dNum}:${yc.khoan ?? ''}:${yc.diem ?? ''}`;
+    const scopeDieu = `${phamViCua(yc)}:${dNum}`;
+    const compKey = `${scopeDieu}:${yc.khoan ?? ''}:${yc.diem ?? ''}`;
     idxTheoKhoaDayDu.set(compKey, idx);
-    if (yc.khoan == null && yc.diem == null && !idxMucDieuDon.has(dNum)) {
-      idxMucDieuDon.set(dNum, idx);
+    if (yc.khoan == null && yc.diem == null && !idxMucDieuDon.has(scopeDieu)) {
+      idxMucDieuDon.set(scopeDieu, idx);
     }
   });
   for (const fc of fullClauses) {
     const dNum = Number(fc?.dieu);
     if (!Number.isInteger(dNum) || dNum < 1) continue;
+    const scopeDieu = `${phamViCua(fc)}:${dNum}`;
     if (fc.khoan != null) {
-      const compKey = `${dNum}:${fc.khoan}:${fc.diem ?? ''}`;
+      const compKey = `${scopeDieu}:${fc.khoan}:${fc.diem ?? ''}`;
       if (idxTheoKhoaDayDu.has(compKey)) {
         const idx = idxTheoKhoaDayDu.get(compKey);
         if (String(fc.noi_dung || '').length > String(out[idx]?.noi_dung || '').length) {
@@ -196,15 +211,15 @@ export function gopDieuKhoanNguonA(yamlClauses = [], fullClauses = []) {
       continue;
     }
 
-    if (dieuCoPhanCapYaml.has(dNum) || dieuCoNhieuKhoanTrongFull.has(dNum)) continue;
-    if (idxMucDieuDon.has(dNum)) {
-      const idx = idxTheoKhoaDayDu.get(`${dNum}::`) ?? idxMucDieuDon.get(dNum);
+    if (dieuCoPhanCapYaml.has(scopeDieu) || dieuCoNhieuKhoanTrongFull.has(scopeDieu)) continue;
+    if (idxMucDieuDon.has(scopeDieu)) {
+      const idx = idxTheoKhoaDayDu.get(`${scopeDieu}::`) ?? idxMucDieuDon.get(scopeDieu);
       if (String(fc.noi_dung || '').length > String(out[idx]?.noi_dung || '').length) {
         out[idx] = fc;
       }
       continue;
     }
-    idxMucDieuDon.set(dNum, out.length);
+    idxMucDieuDon.set(scopeDieu, out.length);
     out.push(fc);
   }
   return sapXepDieuKhoanNguonA(out);
@@ -308,12 +323,14 @@ export function dungDieuKhoan(so, root = ROOT, today = homNay()) {
     const merged = gopDieuKhoanNguonA(yamlClauses, fullClauses);
     if (merged.length === 0) continue;
     const enriched = merged.map((c) => {
-      const kd = khoaDieuDich(d.so_hieu, c.dieu);
+      const isQt = laDieuKhoanQuyTrinh(c);
+      const kd = isQt ? null : khoaDieuDich(d.so_hieu, c.dieu);
       const lichSu = kd ? (suaDoi.theoDich.get(kd) || []) : [];
       if (lichSu.length > 0 && kd) dieuCoLichSu.add(kd);
       const lichSuHieuLuc = locTacDongHieuLucTaiNgay(lichSu, so, today);
+      const baseId = idDieuKhoan(d._slug, c.dieu, c.khoan, c.diem);
       return {
-        id: idDieuKhoan(d._slug, c.dieu, c.khoan, c.diem),
+        id: isQt ? `${baseId}:qt` : baseId,
         ...c,
         van: tinhVanTay(c.noi_dung || ''),
         trang_thai_dieu: tinhTrangThaiDieu(lichSuHieuLuc, { taiNgay: today }),

@@ -297,29 +297,34 @@ export function trichKhoiDayDu(block, docData, maxLen = MAC_DINH_MAX_LEN) {
     ? block.segments
     : block.segments.filter((s) => s.pageNum >= p0 && s.pageNum <= p0 + 1);
 
-  const candidatesText = [allSpanText];
+  const candidatesText = [{ rawSeg: allSpanText, endPage: pEnd }];
   if (inWindow.length > 0 && inWindow.length < block.segments.length) {
-    candidatesText.push(inWindow.map((s) => s.text).join('\n\n'));
+    candidatesText.push({
+      rawSeg: inWindow.map((s) => s.text).join('\n\n'),
+      endPage: inWindow[inWindow.length - 1].pageNum,
+    });
   }
-  candidatesText.push(firstSeg.text);
+  candidatesText.push({ rawSeg: firstSeg.text, endPage: p0 });
 
   const effMax = Math.max(maxLen || MAC_DINH_MAX_LEN, LOSSLESS_MAX_LEN);
-  for (const rawSeg of candidatesText) {
+  for (const { rawSeg, endPage } of candidatesText) {
     const excerpt = catDoanNguyenVan(rawSeg, MIN_DOAN_DAY_DU_KY_TU, effMax);
     if (!excerpt) continue;
     const norm = chuanHoaKhopNguyenVan(excerpt);
     if (!norm) continue;
-    if (kiemKhopCuaSoTrang(pages, checkPage, norm, checkEndPage)) {
+    const effCheckEnd = noPage ? null : endPage;
+    if (kiemKhopCuaSoTrang(pages, checkPage, norm, effCheckEnd)) {
       return {
         dieu: block.dieu,
         noi_dung: excerpt,
-        ...(noPage ? {} : { trang_pdf: p0, trang_dau: p0, trang_cuoi: pEnd }),
+        ...(noPage ? {} : { trang_pdf: p0, trang_dau: p0, trang_cuoi: endPage }),
         ...(block.parent_ref ? { parent_ref: block.parent_ref } : {}),
       };
     }
   }
 
-  return trichDoanTuKhoi(block, docData);
+  const fallback = trichDoanTuKhoi(block, docData);
+  return fallback && block.parent_ref ? { ...fallback, parent_ref: block.parent_ref } : fallback;
 }
 
 function dinhDangMucJsonl(item, readRes, slug) {
@@ -409,7 +414,7 @@ export function trichDieuKhoanDayDuChoVanBan(
         verified.push(...subItems);
         continue;
       }
-      if (laSuaDoiGop || b.dieu <= 3) {
+      if (laSuaDoiGop || (!b.isAttached && b.dieu <= 3)) {
         const subModOnly = trichKhoanSuaDoiTuKhoi(b, readRes, maxLen, {
           allowWithoutRelation: true,
           splitGeneralLongArticle: false,
@@ -443,8 +448,9 @@ export function trichDieuKhoanDayDuChoVanBan(
     return { ...base, status: 'LOI', chi_tiet: docFailures };
   }
 
+  const laQtRef = (it) => /^(?:qt(?::|$)|vb:[^:]+:qt(?::|$))/.test(it?.parent_ref || it?.parent_eid || '');
   const withSha = ganShaPdfNeuKhop(chosenResult.verified, chosenResult.readRes, pdfFiles, readOpts)
-    .sort((a, b) => a.dieu - b.dieu || (a.khoan ?? -1) - (b.khoan ?? -1))
+    .sort((a, b) => (laQtRef(a) ? 1 : 0) - (laQtRef(b) ? 1 : 0) || a.dieu - b.dieu || (a.khoan ?? -1) - (b.khoan ?? -1))
     .map((it) => dinhDangMucJsonl(it, chosenResult.readRes, doc._slug));
 
   if (write) {
