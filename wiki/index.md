@@ -514,6 +514,7 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/19-2019-tt-btc]]
 - [[sources/19-2023-qh15]]
 - [[sources/19-2024-tt-byt]]
+- [[sources/19-2026-nq-cp]]
 - [[sources/19-2026-qh16]]
 - [[sources/19-2026-tt-bct]]
 - [[sources/19-2026-vbhn-tt-byt]]
