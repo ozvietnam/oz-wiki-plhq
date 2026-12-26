@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import yaml from 'js-yaml';
 import { napSo, ROOT } from '../lib/registry.mjs';
 import { kiemTra, PHIEN_BAN_AHTN } from '../kiem-tra.mjs';
-import { dungChiMuc, dungChiMucTheoMa } from '../lib/danh-muc.mjs';
+import { dungChiMuc, dungChiMucTheoMa, docAnhXaAhtn, kiemAnhXaAhtn, docBieuThue } from '../lib/danh-muc.mjs';
 import { timDiemMu } from '../diem-mu.mjs';
 
 let pass = 0;
@@ -151,6 +151,49 @@ t(`kho thật: ${dmDocs.length}/${dmDocs.length} tệp danh_muc_hs khai báo phi
   && dmDocs.every((x) => typeof x.pb === 'string' && PHIEN_BAN_AHTN.has(x.pb))
   && thieuReal.length === 0,
   JSON.stringify({ tong: dmDocs.length, sai: dmDocs.filter((x) => !PHIEN_BAN_AHTN.has(x.pb)), thieuReal }));
+
+// 5. Hậu kiểm don_le + lỗi đánh máy 09/2024/TT-BYT, 44140000 (01/2024/TT-BNNPTNT), 84188610 (16/2026/TT-BNV)
+const axThat = docAnhXaAhtn(ROOT);
+const btThat = docBieuThue(ROOT);
+const axKeys = Object.keys(axThat?.mapping || {});
+const tongPhanLoai = Object.values(axThat?.phan_loai || {}).reduce((s, n) => s + Number(n || 0), 0);
+const kyVongDung = {
+  '28389000': '29389000',
+  '29339090': '29339990',
+  '29339900': '29339990',
+  '29352100': '29362100',
+  '29352300': '29362300',
+  '29352800': '29362800',
+  '29352900': '29362900',
+  '30343290': '30043290',
+  '30344951': '30044951',
+  '30344959': '30044959',
+  '30349089': '30049089',
+  '30942091': '30042091',
+  '30949055': '30049055',
+  '33042091': '30042091',
+  '33042099': '30042099',
+  '33043900': '30043900',
+  '33045099': '30045099',
+  '33049099': '30049099',
+  '35101090': '35051090',
+  '39042099': '30042099',
+  '44140000': '4414',
+};
+const maPhaiDeTrong = ['29230090', '29239990', '30022090', '40199999', '84188610'];
+t('kho thật: phien-ban-bieu-thue-mapping khớp so_ma/phan_loai, sửa đủ lỗi thuốc↔keo/mỹ phẩm/PVC/vitamin và để trống mã in sai bất định',
+  kiemAnhXaAhtn(axThat, btThat).length === 0
+  && axThat?.thong_tin?.so_ma === axKeys.length
+  && tongPhanLoai === axKeys.length
+  && Object.entries(kyVongDung).every(([cu, moi]) => axThat.mapping[cu]?.hs_moi === moi)
+  && maPhaiDeTrong.every((cu) => !Object.hasOwn(axThat.mapping, cu)),
+  JSON.stringify({
+    so_ma: axThat?.thong_tin?.so_ma,
+    actual: axKeys.length,
+    tongPhanLoai,
+    sai: Object.entries(kyVongDung).filter(([cu, moi]) => axThat.mapping[cu]?.hs_moi !== moi),
+    conSot: maPhaiDeTrong.filter((cu) => Object.hasOwn(axThat.mapping, cu)),
+  }));
 
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

@@ -1,29 +1,31 @@
 # Mapping mã HS từ văn bản pháp luật cũ → biểu thuế EN2022
-# Ngày tạo: 2026-10-15 · Cập nhật: 2026-12-26 (137 mã; hậu kiểm #1328: mở rộng 03034900 → 030349 và soát 8 mã 28232600, 39072090, 49051000/9100/9900, 49119139/9190, 84433249)
-# Tác giả: Hermes (Sếp Thắng) · Bổ sung Wave 16: ong-w16-ahtn-mapping · Hậu kiểm #1328: 5060-agy
-# Nguồn: 137 mã HS trong văn bản pháp luật VN không có trong biểu thuế EN2022 (114 gốc + 23 mã từ 08/2023, 41/2019, 1182/QĐ-BCT)
+# Ngày tạo: 2026-10-15 · Cập nhật: 2026-12-27 (132 mã; hậu kiểm don_le + 3304/3034/3094/2935 của 09/2024/TT-BYT, 4414/00/00 của 01/2024/TT-BNNPTNT, 84188610 của 16/2026/TT-BNV)
+# Tác giả: Hermes (Sếp Thắng) · Bổ sung Wave 16: ong-w16-ahtn-mapping · Hậu kiểm #1328: 5060-agy · Soát don_le: mac-agy
+# Nguồn: 132 mã HS trong văn bản pháp luật VN không có trong biểu thuế EN2022 (gỡ 5 mã in sai/mồ côi không suy ra chắc chắn: 29230090, 29239990, 30022090, 40199999, 84188610)
 # Mapping: 100% thủ công đối chiếu Thông tư 31/2022/TT-BTC + nhu-cau/bieu-thue.json (demLa > 0)
 
 thong_tin:
   ngay_tao: "2026-10-15"
-  ngay_cap_nhat: "2026-12-26"
-  so_ma: 137
+  ngay_cap_nhat: "2026-12-27"
+  so_ma: 132
   phien_ban_cu: "AHTN 2017 / Biểu thuế VN trước EN2022"
   phien_ban_moi: "EN2022 (TT 31/2022/TT-BTC)"
   nguon_xac_thuc: "Biểu thuế tax.json (hs-code-api) + TT 31/2022/TT-BTC + kiem-tra-ma-hs-2026.md"
-  canh_bao: "Mã cũ trong văn bản pháp luật VN có thể là mã AHTN 2017, lỗi đánh máy (3034/3094 thay vì 3004; 2823.26.00 thay vì 2835.26.00), hoặc phân nhóm đã bị tách/gộp trong EN2022"
+  canh_bao: "Mã cũ trong văn bản pháp luật VN có thể là mã AHTN 2017, lỗi đánh máy (3034/3094/3304/3904 thay 3004; 2935 thay 2936; 3510 thay 3505; 2823.26.00 thay 2835.26.00), hoặc phân nhóm đã bị tách/gộp trong EN2022. Các mã in sai xung đột hoặc không suy ra chắc chắn (29230090, 29239990, 30022090, 84188610) để trống, không ánh xạ mù."
 
 phan_loai:
-  tu_dong_6s: 44    # Tự động - cùng prefix 6 số, đổi 2 số cuối
+  tu_dong_6s: 41    # Tự động - cùng prefix 6 số, đổi 2 số cuối
   gom_6201: 14      # Phân nhóm 6201 (áo khoác nam) gộp
   gom_6202: 14      # Phân nhóm 6202 (áo khoác nữ) gộp
   gom_5703: 6       # Phân nhóm 5703 (thảm) gộp
   loi_danh_may_3034: 5  # "3034" thực ra là "3004" (thuốc, không phải cá)
   loi_danh_may_3094: 3  # "3094" thực ra là "3004"
-  don_le: 21        # Các mã đơn lẻ khác (gồm lỗi in 2823.26.00 → 2835.26.00 và INS 1521 3907.20.90 → 3907.29.90)
+  loi_danh_may_3304: 5  # "3304" thực ra là "3004" (thuốc 09/2024/TT-BYT, không phải mỹ phẩm)
+  loi_danh_may_2935: 4  # "2935" thực ra là "2936" (vitamin 09/2024/TT-BYT, không phải sulphonamide)
+  don_le: 9         # Các mã đơn lẻ đã xác thực (28232600, 28389000, 29339090, 29339900, 35101090, 39042099, 39072090, 58021100, 58021900)
   chuyen_1_1_8s: 10 # Chuyển 1-1 / gộp sang đúng một mã 8 số EN2022 (4905.20.00/90.00, 4911.91.99, 8443.32.40, 8478.90.00, 8479.89.69/70, 9405.19.92)
   tach_en2022_6s: 9 # Tách nhiều dòng 8 số trong cùng phân nhóm 6 số EN2022 (dùng prefix 6 số không thu hẹp, gồm 030349)
-  tach_en2022_4s: 11 # Tách nhiều phân nhóm 6 số trong cùng nhóm 4 số EN2022 (3603, 8517, 9405)
+  tach_en2022_4s: 12 # Tách nhiều phân nhóm 6 số trong cùng nhóm 4 số EN2022 (3603, 4414, 8517, 9405)
 
 mapping:
   "03034900":
@@ -40,84 +42,88 @@ mapping:
   "29224990":
     hs_moi: "29224900"
     loai: "tu_dong_6s"
-  "29230090":
-    hs_moi: "29224900"
-    loai: "don_le"
-  "29239990":
-    hs_moi: "29224900"
-    loai: "don_le"
   "29329990":
     hs_moi: "29329900"
     loai: "tu_dong_6s"
   "29339090":
-    hs_moi: "29331100"
+    hs_moi: "29339990"
     loai: "don_le"
+    ghi_chu: "09/2024/TT-BYT DM7 (Fluconazole — Các dạng): hợp chất dị vòng nitơ không dung hợp thuộc 2933.99.90 (- - - Loại khác), không phải 2933.11.00 (Phenazon)."
   "29339900":
-    hs_moi: "29339910"
-    loai: "tu_dong_6s"
+    hs_moi: "29339990"
+    loai: "don_le"
+    ghi_chu: "09/2024/TT-BYT DM7 (Sulbutiamine — Các dạng): thuộc 2933.99.90 (- - - Loại khác), không phải 2933.99.10 (Mebendazole và parbendazole)."
   "29352100":
-    hs_moi: "29351000"
-    loai: "don_le"
+    hs_moi: "29362100"
+    loai: "loi_danh_may_2935"
+    ghi_chu: "09/2024/TT-BYT DM7 (Retinyl acetat): in nhầm 2935 thay vì 2936.21.00 (Vitamin A và dẫn xuất)."
   "29352300":
-    hs_moi: "29351000"
-    loai: "don_le"
+    hs_moi: "29362300"
+    loai: "loi_danh_may_2935"
+    ghi_chu: "09/2024/TT-BYT DM7 (Riboflavin): in nhầm 2935 thay vì 2936.23.00 (Vitamin B2 và dẫn xuất)."
   "29352800":
-    hs_moi: "29351000"
-    loai: "don_le"
+    hs_moi: "29362800"
+    loai: "loi_danh_may_2935"
+    ghi_chu: "09/2024/TT-BYT DM7 (Vitamin E / tocoferol): in nhầm 2935 thay vì 2936.28.00."
   "29352900":
-    hs_moi: "29351000"
-    loai: "don_le"
+    hs_moi: "29362900"
+    loai: "loi_danh_may_2935"
+    ghi_chu: "09/2024/TT-BYT DM7 (Vitamin H, Vitamin K, Vitamin PP): in nhầm 2935 thay vì 2936.29.00."
   "30019099":
     hs_moi: "30019000"
     loai: "tu_dong_6s"
-  "30022090":
-    hs_moi: "30021210"
-    loai: "don_le"
   "30343290":
-    hs_moi: "30043210"
+    hs_moi: "30043290"
     loai: "loi_danh_may_3034"
+    ghi_chu: "09/2024/TT-BYT DM8 (Betamethasone): in nhầm 3034 thay 3004.32.90 (- - - Loại khác, không phải 3004.32.10 dexamethasone)."
   "30344951":
-    hs_moi: "30044919"
+    hs_moi: "30044951"
     loai: "loi_danh_may_3034"
   "30344959":
-    hs_moi: "30044919"
+    hs_moi: "30044959"
     loai: "loi_danh_may_3034"
   "30349089":
-    hs_moi: "30049099"
+    hs_moi: "30049089"
     loai: "loi_danh_may_3034"
   "30349099":
     hs_moi: "30049099"
     loai: "loi_danh_may_3034"
   "30942091":
-    hs_moi: "30042099"
+    hs_moi: "30042091"
     loai: "loi_danh_may_3094"
   "30942099":
     hs_moi: "30042099"
     loai: "loi_danh_may_3094"
   "30949055":
-    hs_moi: "30049099"
+    hs_moi: "30049055"
     loai: "loi_danh_may_3094"
   "32091000":
     hs_moi: "32091010"
     loai: "tu_dong_6s"
   "33042091":
-    hs_moi: "33042000"
-    loai: "tu_dong_6s"
+    hs_moi: "30042091"
+    loai: "loi_danh_may_3304"
+    ghi_chu: "09/2024/TT-BYT DM5.II (Amifloxacin — Dạng uống hoặc dạng mỡ): in nhầm 3304 thay 3004.20.91 (thuốc kháng sinh), không phải 3304.20 (trang điểm mắt)."
   "33042099":
-    hs_moi: "33042000"
-    loai: "tu_dong_6s"
+    hs_moi: "30042099"
+    loai: "loi_danh_may_3304"
+    ghi_chu: "09/2024/TT-BYT DM5.II (Amifloxacin / Nadifloxacin — Các dạng khác): in nhầm 3304 thay 3004.20.99 (thuốc kháng sinh), không phải 3304.20 (trang điểm mắt)."
   "33043900":
-    hs_moi: "33049990"
-    loai: "don_le"
+    hs_moi: "30043900"
+    loai: "loi_danh_may_3304"
+    ghi_chu: "09/2024/TT-BYT DM5.II (Nandrolone — Các dạng): in nhầm 3304 thay 3004.39.00 (hormon), không phải 3304.99.90 (mỹ phẩm)."
   "33045099":
-    hs_moi: "33049990"
-    loai: "don_le"
+    hs_moi: "30045099"
+    loai: "loi_danh_may_3304"
+    ghi_chu: "09/2024/TT-BYT DM8 (Calcifediol, Calcipotriol): in nhầm 3304 thay 3004.50.99 (thuốc chứa vitamin), không phải 3304.99.90 (mỹ phẩm)."
   "33049099":
-    hs_moi: "33049990"
-    loai: "don_le"
+    hs_moi: "30049099"
+    loai: "loi_danh_may_3304"
+    ghi_chu: "09/2024/TT-BYT DM5.II (Azathioprine, Nifuratel): in nhầm 3304 thay 3004.90.99 (thuốc khác), không phải 3304.99.90 (mỹ phẩm)."
   "35101090":
-    hs_moi: "35069900"
+    hs_moi: "35051090"
     loai: "don_le"
+    ghi_chu: "09/2024/TT-BYT DM7 STT 459 (Hydroxyethyl Starch): bản gốc in nhầm 3510.10.90 thay vì 3505.10.90 (tinh bột biến tính khác), không phải 3506.99.00 (keo dán)."
   "36030010":
     hs_moi: "3603"
     loai: "tach_en2022_4s"
@@ -131,8 +137,9 @@ mapping:
     loai: "tach_en2022_4s"
     ghi_chu: "AHTN 2017 (loại khác của nhóm 36.03; QĐ 1182 gồm dây nổ chịu nước và mồi nổ) → EN2022 tách sang 3603.20.00..3603.60.00; dùng tiền tố 4 số 3603 để phủ đủ."
   "39042099":
-    hs_moi: "39041099"
+    hs_moi: "30042099"
     loai: "don_le"
+    ghi_chu: "09/2024/TT-BYT DM5.II (Norvancomycin — Các dạng khác): in nhầm 3904.20.99 thay 3004.20.99 (thuốc kháng sinh; dòng DM5.I 3004.20.91 dạng uống/mỡ), không phải 3904.10.99 (PVC)."
   "39072090":
     hs_moi: "39072990"
     loai: "don_le"
@@ -141,9 +148,6 @@ mapping:
     hs_moi: "401519"
     loai: "tach_en2022_6s"
     ghi_chu: "AHTN 2017 (găng tay cao su lưu hóa loại khác, TT 08/2023 Phụ lục II) → EN2022 tách thành 4015.19.10 (cao su tự nhiên) và 4015.19.90 (cao su lưu hóa khác); dùng tiền tố 6 số 401519 (khớp Phụ lục I cùng TT 08/2023)."
-  "40199999":
-    hs_moi: "40169999"
-    loai: "don_le"
   "42032100":
     hs_moi: "42032110"
     loai: "tu_dong_6s"
@@ -151,8 +155,9 @@ mapping:
     hs_moi: "44129900"
     loai: "tu_dong_6s"
   "44140000":
-    hs_moi: "44141000"
-    loai: "don_le"
+    hs_moi: "4414"
+    loai: "tach_en2022_4s"
+    ghi_chu: "01/2024/TT-BNNPTNT Mục 21 (Khung tranh, ảnh, gương bằng gỗ): EN2022 tách 4414.00.00 thành 4414.10.00 (gỗ nhiệt đới) và 4414.90.00 (loại khác); dùng tiền tố 4 số 4414 để không bỏ sót gỗ không nhiệt đới."
   "48132000":
     hs_moi: "481320"
     loai: "tach_en2022_6s"
@@ -359,9 +364,7 @@ mapping:
   "72279000":
     hs_moi: "72279010"
     loai: "tu_dong_6s"
-  "84188610":
-    hs_moi: "84181099"
-    loai: "don_le"
+
   "84433249":
     hs_moi: "84433240"
     loai: "chuyen_1_1_8s"
