@@ -5636,7 +5636,7 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
     ...bm25HaiKenhGiu,
   ];
   if (thucTheUngVienManh.length > 0) {
-    const daCoDkEnt = new Set(topDieuKhoan.map((d) => `${khoa(d.so_hieu)}::${chuanHoaDieu(d.dieu)}`));
+    const daCoDkEnt = new Set(topDieuKhoan.map((d) => `${khoa(d.so_hieu)}::${chuanHoaDieu(d.dieu)}${d.phan ? `:${d.phan}` : ''}`));
     for (const ent of thucTheUngVienManh.slice(0, 7)) {
       const entScale = ent.tang_khop === 'KHOP_CHINH_XAC_NFC'
         ? 0.62
@@ -5802,7 +5802,7 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
 
     const maxPprScore = ketQuaHippoPpr.ket_qua_dinh[0]?.diem || 0;
     if (maxPprScore > 0) {
-      const daCoDkKey = new Set(topDieuKhoan.map((d) => `${khoa(d.so_hieu)}::${chuanHoaDieu(d.dieu)}`));
+      const daCoDkKey = new Set(topDieuKhoan.map((d) => `${khoa(d.so_hieu)}::${chuanHoaDieu(d.dieu)}${d.phan ? `:${d.phan}` : ''}`));
       for (const hit of ketQuaHippoPpr.ket_qua_dinh) {
         if (hit.bac_chung_cu_cao_nhat === 'BAC_3_BO_TRO') continue;
         if (hit.so_hieu) {
@@ -5830,7 +5830,7 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
           const firstEntry = capEntries?.[0];
           if (firstEntry) {
             const { vb, dk } = firstEntry;
-            const dKey = `${khoa(vb.so_hieu)}::${chuanHoaDieu(dk.dieu)}`;
+            const dKey = `${khoa(vb.so_hieu)}::${chuanHoaDieu(dk.dieu)}${dk.phan ? `:${dk.phan}` : ''}`;
             const vbDoc = chonBanGhi(store.byKhoa.get(khoa(vb.so_hieu)), khoa(vb.so_hieu));
             const ttVb = layTinhTrangMoc(vbDoc, vb.tinh_trang);
             if (
@@ -5858,6 +5858,7 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
                 dieu: dk.dieu,
                 khoan: dk.khoan ?? null,
                 diem: dk.diem ?? null,
+                ...(dk.phan ? { phan: dk.phan } : {}),
                 noi_dung: dk.noi_dung,
                 trang_pdf: dk.trang_pdf ?? null,
                 sha256_pdf: dk.sha256_pdf ?? null,

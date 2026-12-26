@@ -68,10 +68,10 @@ const byId = new Map();
 const byCapDieu = new Map();
 for (const vb of dk.nguyen_van_nguon_a || []) {
   for (const c of vb.dieu_khoan || []) {
-    const id = c.id || idDieuKhoan(vb.slug, c.dieu, c.khoan, c.diem);
+    const id = c.id || idDieuKhoan(vb.slug, c.dieu, c.khoan, c.diem, c.phan);
     const rec = { ...c, id };
     byId.set(id, rec);
-    const cap = idDieuKhoan(vb.slug, c.dieu);
+    const cap = idDieuKhoan(vb.slug, c.dieu, null, null, c.phan);
     if (!byCapDieu.has(cap)) byCapDieu.set(cap, []);
     byCapDieu.get(cap).push(rec);
   }
@@ -79,7 +79,7 @@ for (const vb of dk.nguyen_van_nguon_a || []) {
 const { fullBySlug } = docDieuKhoanDayDu(ROOT);
 for (const [slug, clauses] of fullBySlug.entries()) {
   for (const c of clauses || []) {
-    const id = idDieuKhoan(slug, c.dieu, c.khoan ?? null, c.diem ?? null);
+    const id = idDieuKhoan(slug, c.dieu, c.khoan ?? null, c.diem ?? null, c.phan ?? null);
     byId.set(id, { ...c, id, van: tinhVanTay(c.noi_dung || '') });
   }
 }
