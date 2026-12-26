@@ -5552,7 +5552,7 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
 
     if (isOosStat || isOosScope) {
       const coNeoNghiepVuXnkRoRang =
-        bestBm25Raw >= 48
+        (bestBm25Raw >= 48 && bestBigramCov >= 0.18 && !missedAccOov)
         || /\b(?:thue|to\s+khai|hai\s+quan|kiem\s+tra\s+chuyen\s+nganh|ktcn|kiem\s+dich|giay\s+phep|xuat\s+xu|c\/o|tri\s+gia|gia\s+cong|sxxk|dncx|kcx|ngoai\s+quan|sau\s+thong\s+quan|ktstq|chong\s+ban\s+pha\s+gia|tu\s+ve|chong\s+tro\s+cap|hoa\s+chat|tien\s+chat|nhan\s+phu|nhan\s+hang\s+hoa|han\s+ngach|xu\s+phat|vi\s+pham\s+hanh\s+chinh)\b/.test(qInfo.norm);
       const laChuDeThieuTrongKhoXnk = Boolean(
         isOosStat && !isOosScope && coNeoMienXnk && !laChuDeDanSuNoiDia && coNeoNghiepVuXnkRoRang,

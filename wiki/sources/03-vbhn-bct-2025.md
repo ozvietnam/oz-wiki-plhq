@@ -51,7 +51,7 @@ raw_paths:
 | **Nghị định `17-2022-nd-cp`** ngày 31/01/2022 | Hiệu lực từ **31/01/2022** | Sửa đổi, bổ sung lần 1 (điều chỉnh nhiều mức phạt, bãi bỏ/sửa một số điểm ở Mục 8) |
 | **[[sources/96-2023-nd-cp]]** ngày 30/12/2023 | Hiệu lực từ **01/01/2024** | Sửa đổi liên quan thiết bị y tế / thuật ngữ liên ngành |
 | **[[sources/24-2025-nd-cp]]** ngày 21/02/2025 | Hiệu lực từ **21/02/2025** (`CON_HIEU_LUC`) | Sửa đổi, bổ sung cập nhật nhất được tích hợp vào `03/VBHN-BCT` |
-| **`03/VBHN-BCT`** xác thực 23/04/2025 | **`CON_HIEU_LUC`** (bản hợp nhất tra cứu) | Văn bản hợp nhất hiện hành |
+| **`03/VBHN-BCT`** xác thực 23/04/2025 | **`CON_HIEU_LUC`** (hết hiệu lực từ **`01/02/2027`** theo Nghị định `444/2026/NĐ-CP`) | Văn bản hợp nhất hiện hành đến `31/01/2027` |
 
 ---
 
