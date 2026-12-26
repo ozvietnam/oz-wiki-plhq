@@ -1,0 +1,53 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 120/2025/QH15
+loai: LUAT
+ten: Luật Phòng, chống ma túy
+co_quan: QH
+ngay_ban_hanh: '2025-12-10'
+hieu_luc_tu: '2026-07-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bct
+  - kiem-tra-chuyen-nganh/bca
+  - quan-ly-ngoai-thuong/giay-phep
+quan_he:
+  thay_the:
+    - so_hieu: 73/2021/QH14
+      pham_vi: toàn bộ (gồm Luật số 73/2021/QH14 đã được sửa đổi, bổ sung một số điều theo Luật số 81/2025/QH15)
+      tu_ngay: '2026-07-01'
+      can_cu: Điều 55 khoản 2 Luật Phòng, chống ma túy số 120/2025/QH15
+nguon:
+  - url: https://congbao.chinhphu.vn/van-ban/luat-so-120-2025-qh15-468574.htm
+    truy_cap: '2026-12-26'
+  - url: https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/24/120signed-17692393424441446546873.pdf
+    truy_cap: '2026-12-26'
+toan_van:
+  - raw/download/congbaocdn.chinhphu.vn/120-2025-qh15.pdf
+  - wiki/sources/120-2025-qh15.md
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF Công báo số 36 ngày 21-01-2026 (raw/download/congbaocdn.chinhphu.vn/120-2025-qh15.pdf, 33 trang, trang 4–36 của số Công báo, ký số bởi Văn phòng Chính phủ ngày 24-01-2026 14:12:03 +07:00, SHA-256 8ab3a81f85f3ad1af339a8c204a148f5c18d10c7e28b76fb223710567573a4d7): Quốc hội khóa XV kỳ họp thứ 10 thông qua ngày 10-12-2025, Chủ tịch Quốc hội Trần Thanh Mẫn ký chứng thực; gồm 8 Chương, 56 Điều; Điều 55 khoản 1 quy định có hiệu lực thi hành từ ngày 01-07-2026 và khoản 2 bãi bỏ Luật Phòng, chống ma túy số 73/2021/QH14 (đã được sửa đổi, bổ sung một số điều theo Luật số 81/2025/QH15). Chương III (Điều 13–22) quy định kiểm soát các hoạt động hợp pháp liên quan đến ma túy, trong đó Điều 18 quy định cấp phép XNK, TNTX, quá cảnh chất ma túy, tiền chất và thuốc gây nghiện/hướng thần/tiền chất.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-26'
+  boi: agy@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Luật này quy định về phòng, chống ma túy; quản lý người sử dụng trái phép chất ma túy; cai nghiện ma túy; trách nhiệm của cá nhân, gia đình, cơ quan, tổ chức trong phòng, chống ma túy; quản lý nhà nước và hợp tác quốc tế về phòng, chống ma túy.'
+      trang_pdf: 1
+      sha256_pdf: 8ab3a81f85f3ad1af339a8c204a148f5c18d10c7e28b76fb223710567573a4d7
+    - dieu: 11
+      khoan: 1
+      noi_dung: '1. Cơ quan chuyên trách phòng, chống tội phạm về ma túy bao gồm: a) Cơ quan chuyên trách phòng, chống tội phạm về ma túy thuộc Công an nhân dân; b) Cơ quan chuyên trách phòng, chống tội phạm về ma túy thuộc Bộ đội Biên phòng, Cảnh sát biển Việt Nam và Hải quan Việt Nam.'
+      trang_pdf: 5
+      sha256_pdf: 8ab3a81f85f3ad1af339a8c204a148f5c18d10c7e28b76fb223710567573a4d7
+    - dieu: 18
+      khoan: 1
+      diem: a
+      noi_dung: '1. Các hoạt động sau đây phải được cơ quan có thẩm quyền cho phép: a) Nhập khẩu, xuất khẩu, tạm nhập, tái xuất, tạm xuất, tái nhập chất ma túy, tiền chất;'
+      trang_pdf: 7
+      sha256_pdf: 8ab3a81f85f3ad1af339a8c204a148f5c18d10c7e28b76fb223710567573a4d7
+    - dieu: 55
+      noi_dung: '1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026. 2. Luật Phòng, chống ma túy số 73/2021/QH14 đã được sửa đổi, bổ sung một số điều theo Luật số 81/2025/QH15 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành.'
+      trang_pdf: 33
+      sha256_pdf: 8ab3a81f85f3ad1af339a8c204a148f5c18d10c7e28b76fb223710567573a4d7
+tu_khoa: [ma-tuy, tien-chat]
