@@ -6,7 +6,7 @@ import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { napSo, khoa, slugTuSoHieu, bacNguon, chuanCanh, dungDoThi, homNay, ROOT,
   LOAI, TINH_TRANG, MUC_XAC_MINH, CHAN_HIEU_LUC, QUAN_HE } from './lib/registry.mjs';
-import { napDanhMuc, kiemDinhDang, kiemDanhMucCas, docCsv, docAnhXaAhtn, kiemAnhXaAhtn, docBieuThue } from './lib/danh-muc.mjs';
+import { napDanhMuc, kiemDinhDang, kiemPhuLucDaBaiBo, kiemDanhMucCas, docCsv, docAnhXaAhtn, kiemAnhXaAhtn, docBieuThue } from './lib/danh-muc.mjs';
 import { docChinhSachMoTa, kiemChinhSachMoTa } from './lib/chinh-sach-mo-ta.mjs';
 import { kiemTraSuaDoiDieu } from './lib/sua-doi-dieu.mjs';
 import { docXuatXuFta, kiemTraXuatXuFta } from './lib/xuat-xu-fta.mjs';
@@ -64,6 +64,7 @@ export function kiemTra(so, opts = {}) {
   const checkKtstqAeo = opts.kiemKtstqAeo ?? (opts.root !== undefined);
   const checkLoaiHinh = opts.kiemLoaiHinh ?? (opts.root !== undefined);
   const checkDream = opts.kiemDream ?? (opts.root !== undefined);
+  const checkPhuLucBaiBo = opts.kiemPhuLucBaiBo ?? false;
   const loi = [];
   const canhBao = [];
   const L = (file, msg) => loi.push({ file, msg });
@@ -253,7 +254,28 @@ export function kiemTra(so, opts = {}) {
       L(d._file, `danh_muc_hs.phien_ban_ahtn "${dm.phien_ban_ahtn}" không hợp lệ (AHTN_2017, AHTN_2022, AHTN_2028)`);
     }
   }
-  for (const it of napDanhMuc(so, root)) for (const msg of kiemDinhDang(it)) L(it.vanBan._file, msg);
+  const dsDanhMuc = napDanhMuc(so, root);
+  for (const it of dsDanhMuc) for (const msg of kiemDinhDang(it)) L(it.vanBan._file, msg);
+  if (checkPhuLucBaiBo) {
+    // Hai bảng đang có PR mở dọn phụ lục đã bãi bỏ (#1333 cho 08-2023 và PR A #1336 cho 22-2018);
+    // 01-2024-tt-bnnptnt.csv và toàn bộ các bảng còn lại không nằm trong map -> trần 0, chặn cứng L.
+    const CHO_GOP_PHU_LUC_BAI_BO = new Map([
+      ['danh-muc/08-2023-tt-bct.csv', 251],
+      ['danh-muc/22-2018-tt-btttt.csv', 18],
+    ]);
+    const viPhamPl = kiemPhuLucDaBaiBo(so, dsDanhMuc, { today });
+    const tongTheoTep = new Map();
+    for (const v of viPhamPl) {
+      tongTheoTep.set(v.tep, (tongTheoTep.get(v.tep) || 0) + v.so_dong);
+    }
+    for (const v of viPhamPl) {
+      if (!CHO_GOP_PHU_LUC_BAI_BO.has(v.tep) || tongTheoTep.get(v.tep) > CHO_GOP_PHU_LUC_BAI_BO.get(v.tep)) {
+        L(v.file, v.msg);
+      } else {
+        W(v.file, `${v.msg} (đang chờ gộp PR dọn bảng)`);
+      }
+    }
+  }
 
   // Mỗi tệp CSV trong danh-muc/: số cột mỗi dòng phải bằng header (chống lệch cột → điểm mù giả);
   // riêng *-cas.csv kiểm thêm lược đồ 11 cột cố định, định dạng + checksum mod-10 mã CAS và tổ hợp (phu_luc, muc, nhom).
@@ -407,7 +429,7 @@ export function kiemTra(so, opts = {}) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
-  const r = kiemTra(napSo(), { root: ROOT, kiemChinhSachMoTa: true, kiemAnhXaAhtn: true, kiemSuaDoiDieu: true, kiemFta: true, kiemPvtm: true, kiemThuTuc: true, kiemBienGioiShtt: true, kiemKtstqAeo: true, kiemLoaiHinh: true, kiemDream: true });
+  const r = kiemTra(napSo(), { root: ROOT, kiemChinhSachMoTa: true, kiemAnhXaAhtn: true, kiemSuaDoiDieu: true, kiemFta: true, kiemPvtm: true, kiemThuTuc: true, kiemBienGioiShtt: true, kiemKtstqAeo: true, kiemLoaiHinh: true, kiemDream: true, kiemPhuLucBaiBo: true });
   if (process.argv.includes('--json')) console.log(JSON.stringify(r, null, 2));
   else {
     for (const w of r.canhBao) console.log(`CẢNH BÁO ${w.file}: ${w.msg}`);

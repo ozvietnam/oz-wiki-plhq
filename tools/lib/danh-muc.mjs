@@ -3,7 +3,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import yaml from 'js-yaml';
-import { ROOT, khoa, LUOC_DO_PHIEN_BAN } from './registry.mjs';
+import { ROOT, khoa, LUOC_DO_PHIEN_BAN, dungDoThi, homNay } from './registry.mjs';
 import { LOP_DU_LIEU, tinhVanTay, nutBieuHs } from './van-tay.mjs';
 
 export const COT = ['ma_hs', 'mo_ta', 'nhom', 'phu_luc', 'loai_tac_dong', 'muc_rui_ro', 'dieu_kien', 'dan_chieu', 'trang'];
@@ -222,6 +222,26 @@ export function napDanhMuc(so, root = ROOT) {
   return out;
 }
 
+// Phát hiện ô dieu_kien bị cụt câu do ngắt dòng / ngắt trang PDF (#1335).
+// Không bắt danh từ "chỉ" (vd "Trừ phế liệu chỉ" ở 52021000).
+export const RE_DIEU_KIEN_CUT = new RegExp(
+  [
+    // Câu cộc lốc chỉ nêu tiền tố lọc mà thiếu đối tượng cụ thể (vd "Trừ các sản phẩm", "Trừ các mặt hàng", "(Áp dụng đối với sản phẩm")
+    '^\\(*\\s*(?:trừ|áp\\s+dụng|không\\s+áp\\s+dụng|chỉ\\s+áp\\s+dụng|bao\\s+gồm|đối\\s+với)(?:\\s+đối\\s+với)?(?:\\s+(?:các|những|một\\s+số))?(?:\\s+(?:sản\\s+phẩm|mặt\\s+hàng|hàng\\s+hóa|hàng\\s+hoá|loại|nhóm|trường\\s+hợp|phần|dạng))?[,;:.\\s]*$',
+    // Vế loại trừ lửng ở cuối câu (vd "Áp dụng đối với trừ các mặt hàng", "..., trừ các sản phẩm")
+    '(?:,\\s*|\\s+)trừ\\s+các\\s+(?:mặt\\s+hàng|sản\\s+phẩm|hàng\\s+hóa|hàng\\s+hoá|loại)[,;:.\\s]*$',
+    // Kết thúc lửng bằng giới từ / liên từ / trợ từ tiếng Việt hoặc cụm bị ngắt giữa từ/vế
+    '(?:^|[\\s,;:(–—-])(?:được|do|của|thuộc|theo|tại|hoặc|và|hay|với|cho|là|có|trong|trên|dưới|từ|đến|bằng|về|như|để|khi|nếu|trừ|gồm|đã|đang|sẽ|phải|không|chưa|bằng\\s+cách|xử\\s+lý\\s+sử|hay\\s+chất)[,;:.\\s]*$',
+  ].join('|'),
+  'iu',
+);
+
+export function laDieuKienBiCut(s) {
+  const t = String(s || '').trim();
+  if (!t) return false;
+  return RE_DIEU_KIEN_CUT.test(t);
+}
+
 /** Lỗi định dạng (chặn PR) của từng bảng. Không cần biểu thuế. */
 export function kiemDinhDang(item) {
   const loi = [...item.loi];
@@ -235,12 +255,138 @@ export function kiemDinhDang(item) {
       if (/^(?:-\s*)*Loại khác\.?$/i.test(o.mo_ta)) loi.push(`${at} mo_ta "${o.mo_ta}" thiếu ngữ cảnh nhóm cha (không để "Loại khác" cộc lốc)`);
       if ((o.mo_ta.match(/\(/g) || []).length !== (o.mo_ta.match(/\)/g) || []).length) loi.push(`${at} mo_ta lệch dấu ngoặc đơn "(" và ")"`);
     }
+    if (o.dieu_kien) {
+      if ((o.dieu_kien.match(/\(/g) || []).length !== (o.dieu_kien.match(/\)/g) || []).length) {
+        loi.push(`${at} dieu_kien lệch dấu ngoặc đơn "(" và ")"`);
+      }
+      if (laDieuKienBiCut(o.dieu_kien)) {
+        loi.push(`${at} dieu_kien "${o.dieu_kien}" bị cụt câu (thiếu vế sau do ngắt dòng/ngắt trang)`);
+      }
+    }
     if (o.dan_chieu && /^QCVN\b/i.test(o.dan_chieu)) loi.push(`${at} dan_chieu "${o.dan_chieu}" không được ghi QCVN (đặt QCVN vào dieu_kien; dan_chieu chỉ ghi số hiệu văn bản)`);
     if (!LOAI_TAC_DONG.includes(o.loai_tac_dong)) loi.push(`${at} loai_tac_dong "${o.loai_tac_dong}" không hợp lệ (${LOAI_TAC_DONG.join(', ')})`);
     if (o.muc_rui_ro && !MUC_RUI_RO.includes(o.muc_rui_ro)) loi.push(`${at} muc_rui_ro "${o.muc_rui_ro}" không hợp lệ (${MUC_RUI_RO.join(', ')})`);
     if (o.trang && !/^\d+$/.test(o.trang)) loi.push(`${at} trang phải là số`);
   }
   return loi;
+}
+
+const LA_MA_GIA_TRI = { I: 1, V: 5, X: 10 };
+const SO_SANG_LA_MA = [
+  [10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I'],
+];
+
+function soSangLaMa(n) {
+  let x = n;
+  let out = '';
+  for (const [v, sym] of SO_SANG_LA_MA) {
+    while (x >= v) { out += sym; x -= v; }
+  }
+  return out;
+}
+
+function laMaSangSo(s) {
+  const up = String(s || '').toUpperCase();
+  if (!/^(?:X{0,3}(?:IX|IV|V?I{1,3})|X{1,3})$/.test(up)) return null;
+  let total = 0;
+  for (let i = 0; i < up.length; i += 1) {
+    const cur = LA_MA_GIA_TRI[up[i]];
+    const next = LA_MA_GIA_TRI[up[i + 1]] || 0;
+    total += cur < next ? -cur : cur;
+  }
+  return total > 0 && total <= 39 && soSangLaMa(total) === up ? total : null;
+}
+
+function chuanKhoaPhuLuc(token) {
+  const t = String(token || '').trim().toUpperCase();
+  if (!t) return null;
+  if (/^\d+$/.test(t)) {
+    const n = Number.parseInt(t, 10);
+    return n > 0 && n <= 39 ? soSangLaMa(n) : String(n);
+  }
+  const n = laMaSangSo(t);
+  if (n !== null) return soSangLaMa(n);
+  return t;
+}
+
+const RE_PHU_LUC_SO = /phụ\s*lục\s*(?:số\s*)?(x{0,3}(?:ix|iv|v?i{1,3})|x{1,3}|\d+(?:\.\d+)?)(?![\p{L}\d.])/giu;
+const RE_BAI_BO_MUC_LE = /số\s*thứ\s*tự|\bstt\b|điểm\s+[a-zđ](?![\p{L}\d])|mục\s+(?:[ivx]+|\d+(?:\.\d+)?)\s+(?:tại\s+)?phụ\s*lục/iu;
+const RE_HAN_CHUYEN_TIEP = /chuyển\s+tiếp\s+đến(?:\s+hết)?(?:\s+ngày)?\s+(\d{1,2})[-/](\d{1,2})[-/](\d{4})/iu;
+const TU_DOC_KHONG_HIEU_LUC = new Set(['TAM_NGUNG_HIEU_LUC', 'CHUA_CO_HIEU_LUC', 'HET_HIEU_LUC']);
+
+function trichKhoaPhuLuc(text) {
+  const out = [];
+  const seen = new Set();
+  for (const m of String(text || '').matchAll(RE_PHU_LUC_SO)) {
+    const k = chuanKhoaPhuLuc(m[1]);
+    if (k && !seen.has(k)) {
+      seen.add(k);
+      out.push(k);
+    }
+  }
+  return out;
+}
+
+/**
+ * Cổng chung (#1336): phát hiện bảng danh mục còn giữ dòng thuộc phụ lục hoặc biện pháp đã bị văn bản mới
+ * (đang có hiệu lực) bãi bỏ / thay thế. Bỏ qua văn bản đã HET_HIEU_LUC toàn bộ, cạnh bãi bỏ mục/STT lẻ,
+ * văn bản tác động chưa có hiệu lực / tạm ngưng / hết hiệu lực, và dòng chuyển tiếp hợp lệ trong hạn.
+ */
+export function kiemPhuLucDaBaiBo(so, ds = napDanhMuc(so), { today = homNay() } = {}) {
+  const { nguoc } = dungDoThi(so);
+  const out = [];
+  for (const item of ds) {
+    if (item.vanBan?.tinh_trang === 'HET_HIEU_LUC') continue;
+    const ng = nguoc.get(khoa(item.vanBan?.so_hieu)) || {};
+    const edges = [...(ng.bi_bai_bo_boi || []), ...(ng.bi_thay_the_boi || [])];
+    for (const edge of edges) {
+      if (!edge.tu_ngay || String(edge.tu_ngay) > today) continue;
+      const tuDoc = so.theoKhoa.get(khoa(edge.tu))?.[0];
+      if (tuDoc && (TU_DOC_KHONG_HIEU_LUC.has(tuDoc.tinh_trang) || (tuDoc.hieu_luc_tu && String(tuDoc.hieu_luc_tu) > today))) {
+        continue;
+      }
+      const phamVi = String(edge.pham_vi || '');
+      if (!/phụ\s*lục/iu.test(phamVi)) continue;
+      if (RE_BAI_BO_MUC_LE.test(phamVi)) continue;
+      const plKeys = trichKhoaPhuLuc(phamVi);
+      if (!plKeys.length) continue;
+
+      let ngayChuyenTiep = null;
+      const mCt = phamVi.match(RE_HAN_CHUYEN_TIEP);
+      if (mCt) {
+        ngayChuyenTiep = `${mCt[3]}-${String(mCt[2]).padStart(2, '0')}-${String(mCt[1]).padStart(2, '0')}`;
+      }
+
+      let loaiScope = null;
+      if (/kiểm\s+tra\s+chất\s+lượng/iu.test(phamVi)) loaiScope = 'KIEM_TRA_CHAT_LUONG';
+      else if (/danh\s+mục\s+attp|an\s+toàn\s+thực\s+phẩm/iu.test(phamVi)) loaiScope = 'KIEM_TRA_ATTP';
+
+      for (const plKey of plKeys) {
+        const matched = item.dong.filter((o) => {
+          const rowPls = trichKhoaPhuLuc(o.phu_luc);
+          if (!rowPls.includes(plKey)) return false;
+          if (loaiScope && o.loai_tac_dong !== loaiScope) return false;
+          if (ngayChuyenTiep && today <= ngayChuyenTiep && /chuyển\s+tiếp/iu.test(o.dieu_kien || '')) return false;
+          return true;
+        });
+        if (!matched.length) continue;
+        const moTaLoai = loaiScope ? ` (${loaiScope})` : '';
+        out.push({
+          tep: item.tep,
+          file: item.vanBan._file,
+          so_hieu: item.vanBan.so_hieu,
+          phu_luc: plKey,
+          loai_tac_dong: loaiScope,
+          so_dong: matched.length,
+          tu: edge.tu,
+          tu_ngay: String(edge.tu_ngay),
+          can_cu: edge.can_cu || '',
+          msg: `${item.tep} còn ${matched.length} dòng thuộc Phụ lục ${plKey}${moTaLoai} đã bị ${edge.tu} bãi bỏ/thay thế từ ${edge.tu_ngay}${edge.can_cu ? ` (${edge.can_cu})` : ''}`,
+        });
+      }
+    }
+  }
+  return out;
 }
 
 /** Kiểm lược đồ 11 cột cho các bảng danh-muc/*-cas.csv (chặn lệch header, rách cột, sai CAS, trượt mục). */
