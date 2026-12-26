@@ -1,0 +1,32 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: QCVN 16:2023/BXD
+so_hieu_khac:
+  - QCVN 16/2023/BXD
+loai: TIEU_CHUAN
+ten: Quy chuẩn kỹ thuật quốc gia về sản phẩm, hàng hóa vật liệu xây dựng (ban hành kèm theo Thông tư số 04/2023/TT-BXD, hợp nhất tại 138/2026/VBHN-TT-BXD)
+co_quan: BXD
+ngay_ban_hanh: '2023-06-30'
+hieu_luc_tu: '2024-01-01'
+het_hieu_luc_tu: '2027-07-01'
+tinh_trang: HET_HIEU_LUC_MOT_PHAN
+nhanh:
+  - kiem-tra-chuyen-nganh/bxd
+danh_muc_thay_boi: 41/2026/TT-BXD
+nguon:
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/6/39819/45876-1-2023857-85804-2023-tt-bxd.pdf
+    truy_cap: '2026-12-26'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=208368
+    truy_cap: '2026-12-26'
+toan_van: raw/download/congbaocdn.chinhphu.vn/04-2023-tt-bxd.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn QCVN 16:2023/BXD trong PDF Công báo số 857+858 ngày 28-07-2023 (ban hành kèm TT 04/2023/TT-BXD ngày 30-06-2023, có hiệu lực từ 01-01-2024, SHA-256 5ea5429a6fd59de8c9b0d897b8f7ebe1ea78830ba51259aa3979074720983be5), Thông tư 41/2026/TT-BXD và Thông tư 89/2026/TT-BXD: từ 01-07-2026 bị 41/2026/TT-BXD bãi bỏ Mục 1.4.3 Phần 1, Phần 3–5 và thay thế danh mục mã HS Bảng 1 bằng Phụ lục II, III của TT 41/2026/TT-BXD (hợp nhất tại 138/2026/VBHN-TT-BXD), chỉ tiêu kỹ thuật Phần 2 tiếp tục áp dụng đến hết 30-06-2027 trước khi bị QCVN 16:2026/BXD (89/2026/TT-BXD) thay thế toàn bộ từ 01-07-2027.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-26'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: '1.1.1. Quy chuẩn này quy định về mức giới hạn của đặc tính kỹ thuật và yêu cầu quản lý các sản phẩm, hàng hóa vật liệu xây dựng nêu trong Bảng 1, Phần 2, thuộc nhóm 2 theo quy định tại Luật Chất lượng sản phẩm, hàng hóa (sau đây gọi là sản phẩm, hàng hóa vật liệu xây dựng) được sản xuất trong nước, nhập khẩu, kinh doanh, lưu thông trên thị trường và sử dụng vào các công trình xây dựng trên lãnh thổ Việt Nam.'
+      trang_pdf: 5
+      sha256_pdf: 5ea5429a6fd59de8c9b0d897b8f7ebe1ea78830ba51259aa3979074720983be5
+ghi_chu: 'Nạp từ thẻ nhu cầu khách tra [miss] (#1382). KHÔNG gộp 04/2023/TT-BXD hay 138/2026/VBHN-TT-BXD vào so_hieu_khac vì đã có tệp riêng.'

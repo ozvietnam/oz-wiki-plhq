@@ -1,0 +1,64 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 45/2026/TT-BXD
+loai: THONG_TU
+ten: Sửa đổi, bổ sung một số điều của các Thông tư trong lĩnh vực đăng kiểm phương tiện giao thông đường bộ
+co_quan: BXD
+ngay_ban_hanh: '2026-06-30'
+hieu_luc_tu: '2026-07-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bxd
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=218888
+    truy_cap: '2026-12-26'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/45-bxd.pdf
+    truy_cap: '2026-12-26'
+toan_van: raw/download/datafiles.chinhphu.vn/45-2026-tt-bxd.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF bậc A có lớp chữ (45-bxd.pdf, 271 trang, 5 Chương, 53 Điều + Phụ lục I–XXV, SHA-256 60d12007422bc1e3653197d557f23d244042144f0c0b3a4de704c0d5c1e58bed, Thứ trưởng Bộ Xây dựng Lê Anh Tuấn ký ngày 30-06-2026) và vanban.chinhphu.vn (docid=218888): Chương III (Điều 22–37) sửa đổi, bổ sung Thông tư 54/2024/TT-BGTVT về trình tự, thủ tục chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường xe cơ giới, xe máy chuyên dùng, phụ tùng xe cơ giới trong nhập khẩu (đã được hợp nhất tại 80/2026/VBHN-TT-BXD); các Chương I, II, IV sửa đổi TT 46/2024/TT-BGTVT, TT 53/2024/TT-BGTVT, TT 55/2024/TT-BGTVT (chưa có trong sổ); Điều 53 khoản 1 có hiệu lực thi hành từ ngày 01-07-2026. Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-26'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Sửa đổi, bổ sung điểm b khoản 3 Điều 4 “b) Sở Xây dựng đề nghị Cục Đăng kiểm Việt Nam tham gia kiểm tra xác nhận cơ sở đăng kiểm xe cơ giới theo yêu cầu kỹ thuật quy định tại Quy chuẩn kỹ
+      trang_pdf: 1
+      sha256_pdf: 60d12007422bc1e3653197d557f23d244042144f0c0b3a4de704c0d5c1e58bed
+    - dieu: 2
+      noi_dung: Điều 2. Sửa đổi, bổ sung điểm c khoản 1 Điều 5 “c) Kết quả đánh giá phù hợp với Quy chuẩn kỹ thuật quốc gia về cơ sở vật chất kỹ thuật và vị trí cơ sở đăng kiểm xe cơ giới, cơ sở kiểm định khí thải xe mô tô, xe gắn máy QCVN 103:2024/BGTVT của tổ chức đánh giá sự phù hợp (thành phần hồ sơ này được áp dụng khi có tổ chức đánh giá sự phù hợp, trừ trường hợp tổ chức đánh giá sự phù hợp chưa đáp ứng được nhu cầu đánh giá của cơ sở đăng kiểm);”.
+      trang_pdf: 2
+      sha256_pdf: 60d12007422bc1e3653197d557f23d244042144f0c0b3a4de704c0d5c1e58bed
+    - dieu: 3
+      noi_dung: Điều 3. Bổ sung khoản 5 Điều 9 “5. Kết quả đánh giá phù hợp với Quy chuẩn kỹ thuật quốc gia về cơ sở vật chất kỹ thuật và vị trí cơ sở đăng kiểm xe cơ giới, cơ sở kiểm định khí thải xe mô tô, xe gắn máy QCVN 103:2024/BGTVT của tổ chức đánh giá sự phù hợp (thành phần hồ sơ này được áp dụng khi có tổ chức đánh giá sự phù hợp, trừ trường hợp tổ chức đánh giá sự phù hợp chưa đáp ứng được nhu cầu đánh giá của cơ sở đăng kiểm).”.
+      trang_pdf: 2
+      sha256_pdf: 60d12007422bc1e3653197d557f23d244042144f0c0b3a4de704c0d5c1e58bed
+    - dieu: 10
+      noi_dung: Điều 10. Thay thế cụm từ “Kết quả đánh giá, chứng nhận cơ sở đăng kiểm xe cơ giới phù hợp với Quy chuẩn kỹ thuật quốc gia về cơ sở vật chất kỹ thuật và vị trí cơ sở đăng kiểm xe cơ giới, cơ sở kiểm định khí thải xe mô tô, xe gắn máy” bằng cụm từ “Kết quả đánh giá phù hợp với Quy chuẩn kỹ thuật quốc gia về cơ sở vật chất kỹ thuật và vị trí cơ sở đăng kiểm xe cơ giới, cơ sở kiểm định khí thải xe mô tô, xe gắn máy QCVN 103:2024/BGTVT” tại khoản 3
+      trang_pdf: 4
+      sha256_pdf: 60d12007422bc1e3653197d557f23d244042144f0c0b3a4de704c0d5c1e58bed
+    - dieu: 17
+      noi_dung: Điều 17. Sửa đổi, bổ sung Điều 7 “Điều 7. Phương tiện giao thông thông thường Phương tiện giao thông thông thường là phương tiện giao thông đường bộ mà người lái trực tiếp điều khiển phương tiện, bao gồm cả trường hợp được hỗ trợ bởi các hệ thống an toàn chủ động trên phương tiện hoặc được hỗ trợ bởi hệ thống tự động hóa một phần hoạt động điều khiển phương tiện (cấp độ tự động hóa của phương tiện được phân loại theo cấp độ 0, 1, 2, 3 quy định
+      trang_pdf: 5
+      sha256_pdf: 60d12007422bc1e3653197d557f23d244042144f0c0b3a4de704c0d5c1e58bed
+    - dieu: 24
+      noi_dung: 'Điều 24. Sửa đổi, bổ sung điểm m khoản 1 và điểm g khoản 2 Điều 5 1. Sửa đổi, bổ sung điểm m khoản 1 Điều 5 như sau: “m) Bản sao giấy Chứng nhận đăng ký lưu hành hoặc các giấy tờ có giá trị pháp lý tương đương còn hiệu lực không quá 12 tháng trước thời điểm xuất khẩu được cấp bởi cơ quan, tổ chức có thẩm quyền nước ngoài;” 2. Sửa đổi, bổ sung điểm g khoản 2 Điều 5 như sau: “g) Các tài liệu quy định tại các điểm d, đ, e của khoản 1 Điều này không'
+      trang_pdf: 9
+      sha256_pdf: 60d12007422bc1e3653197d557f23d244042144f0c0b3a4de704c0d5c1e58bed
+    - dieu: 31
+      noi_dung: 'Điều 31. Sửa đổi, bổ sung Điều 18 “Điều 18. Cách thức thực hiện việc triệu hồi 1. Đối với người nhập khẩu Trường hợp hàng hóa đã đưa ra thị trường có lỗi kỹ thuật phải triệu hồi, người nhập khẩu phải thực hiện các công việc sau đây: a) Trong thời gian không quá 05 ngày làm việc kể từ ngày nhận được thông báo triệu hồi từ nhà sản xuất hoặc từ Cục Đăng kiểm Việt Nam, người nhập khẩu phải thông báo bằng văn bản tới các đại lý bán hàng yêu cầu không'
+      trang_pdf: 11
+      sha256_pdf: 60d12007422bc1e3653197d557f23d244042144f0c0b3a4de704c0d5c1e58bed
+    - dieu: 38
+      noi_dung: Điều 38. Sửa đổi, bổ sung khoản 15, khoản 16, khoản 23 Điều 3 “15. Cơ quan có thẩm quyền cấp chứng nhận (sau đây gọi tắt là Cơ quan chứng nhận) là đơn vị sự nghiệp công lập trực thuộc Cục Đăng kiểm Việt Nam được giao thực hiện công tác kiểm tra, chứng nhận đối với xe cơ giới, xe máy chuyên dùng, phụ tùng xe cơ giới trong sản xuất, lắp ráp và nhập khẩu theo quy định tại Thông tư này.”. “16.
+      trang_pdf: 14
+      sha256_pdf: 60d12007422bc1e3653197d557f23d244042144f0c0b3a4de704c0d5c1e58bed
+    - dieu: 45
+      noi_dung: Điều 45. Sửa đổi, bổ sung điểm b khoản 2 Điều 19 “Sản phẩm triệu hồi theo yêu cầu Cục Đăng kiểm Việt Nam.”.
+      trang_pdf: 17
+      sha256_pdf: 60d12007422bc1e3653197d557f23d244042144f0c0b3a4de704c0d5c1e58bed
+    - dieu: 53
+      noi_dung: Điều 53. Điều khoản thi hành 1. Thông tư này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2026. 2. Trường hợp các văn bản quy phạm pháp luật, quy chuẩn kỹ thuật quốc gia viện dẫn tại Thông tư này được sửa đổi, bổ sung hoặc thay thế bằng văn bản quy phạm pháp luật, quy chuẩn kỹ thuật quốc gia khác thì thực hiện theo quy định tại văn bản sửa đổi, bổ sung hoặc thay thế đó./.
+      trang_pdf: 19
+      sha256_pdf: 60d12007422bc1e3653197d557f23d244042144f0c0b3a4de704c0d5c1e58bed
+ghi_chu: Nạp từ thẻ nhu cầu khách tra [miss] (#1380). Chú ý Chương III sửa đổi thủ tục KTCL xe cơ giới, xe máy chuyên dùng, phụ tùng NK (đã hợp nhất tại 80/2026/VBHN-TT-BXD).

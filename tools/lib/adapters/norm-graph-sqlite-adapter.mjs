@@ -819,11 +819,19 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
         const status = vb.tinh_trang || doc?.tinh_trang || 'CON_HIEU_LUC';
 
         const docRule = quetQuyTacHeSoChuTheVanBan(slug, vb.dieu_khoan || []);
-        const dieuLaThamQuyen = new Set();
+        const nhomTheoDieu = new Map();
         for (const itemDk of vb.dieu_khoan || []) {
-          const itemLower = String(itemDk?.noi_dung || '').normalize('NFC').toLowerCase();
-          if (RE_THAM_QUYEN_XU_PHAT.test(itemLower)) {
-            dieuLaThamQuyen.add(String(itemDk.dieu ?? ''));
+          const kDieu = String(itemDk?.dieu ?? '');
+          if (!nhomTheoDieu.has(kDieu)) nhomTheoDieu.set(kDieu, []);
+          nhomTheoDieu.get(kDieu).push(itemDk);
+        }
+        const dieuLaThamQuyen = new Set();
+        for (const [kDieu, items] of nhomTheoDieu.entries()) {
+          // Điều sửa đổi nhiều điều khác nhau (vd. 28/2017 Đ2, 102/2021 Đ4) không được lây nhãn thẩm quyền sang khoản khác
+          const laDieuSuaDoiNhieuDieu = items.some((x) => /^(?:điều\s+\d+[a-z]?\s*[.:][^\n]*?(?:sửa\s+đổi|bổ\s+sung|bãi\s+bỏ)|(?:\d+[.:]\s*)?(?:sửa\s+đổi|bổ\s+sung|thay\s+thế|bãi\s+bỏ)\s+(?:một\s+số|các|điều|khoản|điểm)\b)/iu.test(String(x?.noi_dung || '').normalize('NFC').trim()));
+          if (laDieuSuaDoiNhieuDieu) continue;
+          if (items.some((itemDk) => RE_THAM_QUYEN_XU_PHAT.test(String(itemDk?.noi_dung || '').normalize('NFC').toLowerCase()))) {
+            dieuLaThamQuyen.add(kDieu);
           }
         }
         if (docRule) {

@@ -1,0 +1,41 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 04/2025/NĐ-CP
+loai: NGHI_DINH
+ten: Sửa đổi, bổ sung một số điều của Nghị định số 98/2021/NĐ-CP ngày 08 tháng 11 năm 2021 của Chính phủ về quản lý thiết bị y tế đã được sửa đổi, bổ sung một số điều theo Nghị định số 07/2023/NĐ-CP ngày 03 tháng 3 năm 2023 của Chính phủ
+co_quan: CP
+ngay_ban_hanh: '2025-01-01'
+hieu_luc_tu: '2025-01-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/byt
+quan_he:
+  sua_doi:
+    - so_hieu: 98/2021/NĐ-CP
+      pham_vi: Sửa đổi, bổ sung khoản 2, khoản 3, khoản 4 Điều 76 về thời hạn sử dụng giấy phép nhập khẩu, số đăng ký lưu hành sinh phẩm IVD và nhập khẩu thiết bị y tế loại C, D đến hết ngày 30-06-2025
+      tu_ngay: '2025-01-01'
+      can_cu: Điều 1 và Điều 2 Nghị định 04/2025/NĐ-CP
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=212437
+    truy_cap: '2026-12-26'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/04-1nd.signed.pdf
+    truy_cap: '2026-12-26'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/04-2025-nd-cp.pdf
+  - raw/ocr/04-2025-nd-cp.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF scan ký số bậc A (04-1nd.signed.pdf, 3 trang, SHA-256 6ea7a5192179fe437237f6f6e5f1bb37626dd1173064b4f1a34ccb00ebbdc72b, OCR tại raw/ocr/04-2025-nd-cp.ocr.txt và đọc trực tiếp 3/3 ảnh PNG, Phó Thủ tướng Lê Thành Long ký ngày 01-01-2025) và vanban.chinhphu.vn (docid=212437): Điều 1 sửa đổi, bổ sung khoản 2, khoản 3, khoản 4 Điều 76 NĐ 98/2021/NĐ-CP (gia hạn sử dụng GPNK thiết bị y tế, số ĐKLH sinh phẩm IVD và nhập khẩu TBYT loại C, D không cần GPNK đến hết 30-06-2025); Điều 2 có hiệu lực thi hành kể từ ngày ký ban hành (01-01-2025). Chưa có văn bản thay thế hoặc bãi bỏ Nghị định này.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-26'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Sửa đôi, bỗ sung khoản 2, khoản 3, khoản 4 Điều 76 Nghị định số 98/2021/NĐ-CP ngày 08 tháng 11 năm 2021 của Chính phủ về quản lý thiết bị y tế đã được sửa đỗi, bố sung một số điều theo Nghị định số 07/2023/NĐ-CP ngày 03 tháng 3 năm 2023 của Chính phủ như sau: 1. Sửa đổi, bỗ sung khoản 2 Điều 76 Nghị định số 98/2021/NĐ-CP như sau:'
+      trang_pdf: 1
+    - dieu: 2
+      noi_dung: Điều 2. Điều khoản thi hành Nghị định này có hiệu lực thi hành kế từ ngày ký ban hành.
+      trang_pdf: 2
+    - dieu: 3
+      noi_dung: Điều 3. Trách nhiệm tô chức thực hiện 1. Bộ trưởng Bộ Y tế có trách nhiệm hướng dẫn, tổ chức và kiểm tra việc thi hành Nghị định này.
+      trang_pdf: 2
+ghi_chu: Nạp từ thẻ nhu cầu khách tra [miss] (#1325). Gia hạn chuyển tiếp nhập khẩu thiết bị y tế theo Điều 76 NĐ 98/2021/NĐ-CP đến hết 30-06-2025.

@@ -1,0 +1,85 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 208/2026/VBHN-LQ-VPQH
+so_hieu_khac:
+  - 208/2026/VBHN-VPQH
+loai: VAN_BAN_HOP_NHAT
+ten: Luật Dược (hợp nhất)
+co_quan: VPQH
+ngay_ban_hanh: '2026-12-23'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/byt
+quan_he:
+  hop_nhat:
+    - so_hieu: 105/2016/QH13
+      tu_ngay: '2017-01-01'
+      pham_vi: Luật Dược năm 2016 (luật gốc được hợp nhất)
+    - so_hieu: 28/2018/QH14
+      tu_ngay: '2019-01-01'
+      pham_vi: Sửa đổi một số điều liên quan đến quy hoạch
+    - so_hieu: 44/2024/QH15
+      tu_ngay: '2025-07-01'
+      pham_vi: Sửa đổi, bổ sung một số điều của Luật Dược
+    - so_hieu: 112/2025/QH15
+      tu_ngay: '2026-03-01'
+      pham_vi: Luật Quy hoạch năm 2025
+    - so_hieu: 114/2025/QH15
+      tu_ngay: '2026-07-01'
+      pham_vi: Luật Phòng bệnh năm 2025
+    - so_hieu: 143/2025/QH15
+      tu_ngay: '2026-03-01'
+      pham_vi: Luật Đầu tư năm 2025
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220823
+    truy_cap: '2026-12-26'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/208-vbhn-vpqh.signed.pdf
+    truy_cap: '2026-12-26'
+toan_van: raw/download/datafiles.chinhphu.vn/208-2026-vbhn-lq-vpqh.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF ký số bậc A (208-vbhn-vpqh.signed.pdf, 90 trang, lớp chữ, SHA-256 d59810b4ba38bb5773ddeccd79487f225e55f080bf6386ab3e15f5e19866ea23, Chủ nhiệm Văn phòng Quốc hội Lê Quang Mạnh ký xác thực ngày 23-12-2026) và vanban.chinhphu.vn (docid=220823): hợp nhất Luật Dược 105/2016/QH13 (HL 01-01-2017) với 6 luật sửa đổi gồm 28/2018/QH14, 44/2024/QH15, 112/2025/QH15, 114/2025/QH15, 143/2025/QH15 và Luật 54/2026/QH16 (HL 01-03-2027, chưa có trong sổ nên chỉ nêu tại phạm vi để tránh sinh điểm mù). Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-26'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng 1. Luật này quy định về chính sách của Nhà nước về dược và phát triển công nghiệp dược; hành nghề dược; kinh doanh dược; đăng ký, lưu hành, thu hồi thuốc và nguyên liệu làm thuốc; dược liệu và thuốc cổ truyền; đơn thuốc và sử dụng thuốc; thông tin thuốc, cảnh giác dược và quảng cáo thuốc; dược lâm sàng; quản lý thuốc trong cơ sở khám bệnh, chữa bệnh;
+      trang_pdf: 2
+      sha256_pdf: d59810b4ba38bb5773ddeccd79487f225e55f080bf6386ab3e15f5e19866ea23
+    - dieu: 2
+      noi_dung: 'Điều 2. Giải thích từ ngữ Trong Luật này, các từ ngữ dưới đây được hiểu như sau: 1. Dược là thuốc và nguyên liệu làm thuốc. Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật Dược số 105/2016/QH13 đã được sửa đổi, bổ sung một số điều theo Luật số 28/2018/QH14.”.'
+      trang_pdf: 2
+      sha256_pdf: d59810b4ba38bb5773ddeccd79487f225e55f080bf6386ab3e15f5e19866ea23
+    - dieu: 3
+      noi_dung: 'Điều 3. Dự trữ quốc gia về thuốc, nguyên liệu làm thuốc 1. Nhà nước thực hiện dự trữ quốc gia về thuốc và nguyên liệu làm thuốc để sử dụng trong trường hợp sau đây: a) Phòng, chống dịch bệnh và khắc phục hậu quả thiên tai, thảm họa; b) Bảo đảm quốc phòng, an ninh; c) Phòng, chẩn đoán và điều trị các bệnh hiếm gặp; d) Thuốc không sẵn có.'
+      trang_pdf: 8
+      sha256_pdf: d59810b4ba38bb5773ddeccd79487f225e55f080bf6386ab3e15f5e19866ea23
+    - dieu: 21
+      noi_dung: Điều 21. Điều kiện đối với người phụ trách công tác dược lâm sàng của cơ sở khám bệnh, chữa bệnh 1. Người phụ trách công tác dược lâm sàng của cơ sở khám bệnh, chữa bệnh phải có văn bằng chuyên môn quy định tại điểm a khoản 1 Điều 13 của Luật này và có 02 năm thực hành chuyên môn tại cơ sở dược phù hợp hoặc bệnh viện, viện có giường bệnh, trừ trường hợp quy định tại khoản 2 Điều này.
+      trang_pdf: 21
+      sha256_pdf: d59810b4ba38bb5773ddeccd79487f225e55f080bf6386ab3e15f5e19866ea23
+    - dieu: 36
+      noi_dung: 'Điều 36. Cấp, cấp lại, điều chỉnh Giấy chứng nhận đủ điều kiện kinh doanh dược 1. Cấp Giấy chứng nhận đủ điều kiện kinh doanh dược trong trường hợp sau đây: a) Cơ sở đề nghị cấp lần đầu; b) Cơ sở đã được cấp Giấy chứng nhận đủ điều kiện kinh doanh dược nhưng thay đổi loại hình cơ sở kinh doanh dược hoặc thay đổi phạm vi kinh doanh dược mà làm thay đổi điều kiện kinh doanh; thay đổi địa điểm kinh doanh dược;'
+      trang_pdf: 30
+      sha256_pdf: d59810b4ba38bb5773ddeccd79487f225e55f080bf6386ab3e15f5e19866ea23
+    - dieu: 52
+      noi_dung: 'Điều 52. Quyền và trách nhiệm của cơ sở kinh doanh dịch vụ thử thuốc trên lâm sàng 1. Cơ sở kinh doanh dịch vụ thử thuốc trên lâm sàng có các quyền sau đây: a) Quyền quy định tại điểm a và điểm b khoản 1 Điều 42 của Luật này; b) Tiến hành hoạt động thử thuốc trên lâm sàng theo quy định; c) Nhập khẩu, mua hóa chất, chất chuẩn, mẫu thuốc phục vụ cho hoạt động thử thuốc trên lâm sàng;'
+      trang_pdf: 44
+      sha256_pdf: d59810b4ba38bb5773ddeccd79487f225e55f080bf6386ab3e15f5e19866ea23
+    - dieu: 68
+      noi_dung: Điều 68. Chất lượng của dược liệu 1. Dược liệu phải đạt tiêu chuẩn chất lượng, có nguồn gốc, xuất xứ rõ ràng. Khi đưa vào sản xuất, chế biến, bào chế thuốc, mức tồn dư hóa chất bảo vệ thực vật, hóa chất bảo quản, giới hạn kim loại nặng, giới hạn vi sinh vật, giới hạn độc tính của dược liệu không được vượt mức quy định.
+      trang_pdf: 64
+      sha256_pdf: d59810b4ba38bb5773ddeccd79487f225e55f080bf6386ab3e15f5e19866ea23
+    - dieu: 84
+      noi_dung: Điều 84. Cung ứng, bảo quản, cấp phát và sử dụng thuốc 1.144 Người đứng đầu cơ sở khám bệnh, chữa bệnh có trách nhiệm bảo đảm cung ứng đủ thuốc có chất lượng phục vụ cho nhu cầu cấp cứu, khám bệnh, chữa bệnh tại cơ sở khám bệnh, chữa bệnh; tổ chức bán thuốc ban đêm tại cơ sở khám bệnh, chữa bệnh cấp cơ bản trở lên. 144
+      trang_pdf: 72
+      sha256_pdf: d59810b4ba38bb5773ddeccd79487f225e55f080bf6386ab3e15f5e19866ea23
+    - dieu: 99
+      noi_dung: 'Điều 99. Quyền và trách nhiệm của cơ sở nhận thử tương đương sinh học của thuốc 1. Cơ sở nhận thử tương đương sinh học của thuốc có các quyền sau đây: a) Tiến hành giai đoạn nghiên cứu lâm sàng và giai đoạn phân tích dịch sinh học trong thử tương đương sinh học của thuốc.'
+      trang_pdf: 79
+      sha256_pdf: d59810b4ba38bb5773ddeccd79487f225e55f080bf6386ab3e15f5e19866ea23
+    - dieu: 116
+      noi_dung: Điều 116. Hiệu lực thi hành 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2017. 2. Các quy định về áp dụng các nguyên tắc, tiêu chuẩn Thực hành tốt sản xuất thuốc tại cơ sở sản xuất nguyên liệu làm thuốc; Giấy chứng nhận đủ điều kiện kinh doanh dược đối với cơ sở sản xuất tá dược, vỏ nang, cơ sở sản xuất, chế biến dược liệu;
+      trang_pdf: 89
+      sha256_pdf: d59810b4ba38bb5773ddeccd79487f225e55f080bf6386ab3e15f5e19866ea23
+ghi_chu: Nạp từ Radar 23/12 (#1331). Văn bản hợp nhất mới nhất của Luật Dược 105/2016/QH13 (tích hợp đến Luật 54/2026/QH16 HL 01-03-2027).

@@ -1,0 +1,50 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 194/2026/TT-BCA
+loai: THONG_TU
+ten: Ban hành quy chuẩn kỹ thuật quốc gia về an toàn trong sản xuất, kinh doanh, bảo quản, vận chuyển, sử dụng và tiêu hủy pháo hoa, pháo hoa nổ; danh mục pháo hoa, pháo hoa nổ
+co_quan: BCA
+ngay_ban_hanh: '2026-12-22'
+hieu_luc_tu: '2027-06-22'
+tinh_trang: CHUA_CO_HIEU_LUC
+danh_muc_khong_ma_hs: 'Phụ lục I và Phụ lục II chỉ liệt kê danh mục tên pháo hoa (9 nhóm) và pháo hoa nổ (8 nhóm), không gắn mã số HS (giữ bảng mã 3604.10.00 tại 125/2021/TT-BCA đến hết 21-06-2027).'
+nhanh:
+  - kiem-tra-chuyen-nganh/bca
+  - quan-ly-ngoai-thuong/giay-phep
+quan_he:
+  thay_the:
+    - so_hieu: 125/2021/TT-BCA
+      tu_ngay: '2027-06-22'
+      can_cu: Điều 2 Thông tư 194/2026/TT-BCA
+  huong_dan:
+    - so_hieu: 137/2020/NĐ-CP
+      pham_vi: Quản lý, sử dụng pháo
+    - so_hieu: 292/2026/NĐ-CP
+      pham_vi: Quy định chi tiết Luật Quản lý ngoại thương
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220809
+    truy_cap: '2026-12-26'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/194-bca.signed.pdf
+    truy_cap: '2026-12-26'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/194-2026-tt-bca.pdf
+  - raw/ocr/194-2026-tt-bca.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF scan ký số bậc A (194-bca.signed.pdf, 51 trang, SHA-256 49ef76724cddaeec7ae767d8cc0605aa864e315b2a2d60a8bcabb8f6f768e23a, OCR đầy đủ 51 trang tại raw/ocr/194-2026-tt-bca.ocr.txt và đọc trực tiếp ảnh PNG trang 1–3, Bộ trưởng Bộ Công an Đại tướng Lương Tam Quang ký ngày 22-12-2026, ký số 23-12-2026) và vanban.chinhphu.vn (docid=220809): Điều 1 ban hành QCVN 04:2026/BCA và Phụ lục I (9 nhóm pháo hoa), Phụ lục II (8 nhóm pháo hoa nổ); Điều 2 quy định hiệu lực từ ngày 22-06-2027 (CHUA_CO_HIEU_LUC tính đến 26-12-2026) và thay thế Thông tư 125/2021/TT-BCA.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-26'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Ban hành kèm theo Thông tư này: 1. Quy chuẩn kỹ thuật quốc gia về an toàn trong sản xuất, kinh doanh, bảo quản, vận chuyển, sử dụng và tiêu hủy pháo hoa, pháo hoa nổ, mã số QCVN 04:2026/BCA. 2. Danh mục pháo hoa, pháo hoa nỗ quy định tại Phụ lục I, Phụ lục II.'
+      trang_pdf: 2
+    - dieu: 2
+      noi_dung: Điều 2. Hiệu lực thi hành Thông tư này có hiệu lực thi hành kể từ ngày 22 tháng 6 năm 2027 và thay thế Thông tư số 125/2021/TT-BCA ngày 30/12/2021 của Bộ trưởng Bộ Công an ban hành quy chuẩn kỹ thuật quốc gia về an toàn trong sản xuất, kinh doanh, bảo quản, sử dụng và tiêu hủy pháo hoa, pháo hoa nỗ; danh mục pháo hoa, pháo hoa nổ; danh mục chỉ tiết mã số HS pháo hoa, pháo hoa nỗ.
+      trang_pdf: 2
+    - dieu: 3
+      noi_dung: Điều 3. Quy định chuyến tiếp 1. Sản phẩm pháo hoa, pháo hoa nỗ được sản xuất, nhập khâu trước ngày QCVN 04:2026/BCA có hiệu lực thì tiếp tục được lưu thông và thực hiện theo QCVN 04:2021/BCA.
+      trang_pdf: 2
+    - dieu: 4
+      noi_dung: Điều 4. Trách nhiệm thi hành 1. Cục trưởng Cục Cảnh sát quản lý hành chính về trật tự xã hội có trách nhiệm hướng dẫn, kiểm tra, đôn đốc việc thực hiện Thông tư này. 2. Thủ trưởng các đơn vị thuộc cơ quan Bộ, Giám đốc Công an tỉnh, thành phó và các cơ quan, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này.
+      trang_pdf: 2
+ghi_chu: Nạp từ Radar 23/12 (#1331). Ban hành QCVN 04:2026/BCA thay QCVN 04:2021/BCA và TT 125/2021/TT-BCA kể từ 22-06-2027.

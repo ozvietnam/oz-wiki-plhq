@@ -1,0 +1,44 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 15/2020/TT-BTTTT
+loai: THONG_TU
+ten: Ban hành “Quy chuẩn kỹ thuật quốc gia về pin lithium cho thiết bị cầm tay”
+co_quan: BTTTT
+ngay_ban_hanh: '2020-07-09'
+hieu_luc_tu: '2021-07-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bkhcn
+nguon:
+  - url: https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2020-tt-btttt-31688.htm
+    truy_cap: '2026-12-26'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2020/7/31688/31856-1-2020721-72215-2020-tt-btttt.pdf
+    truy_cap: '2026-12-26'
+toan_van: raw/download/congbaocdn.chinhphu.vn/15-2020-tt-btttt.pdf
+danh_muc_hs:
+  tep: danh-muc/15-2020-tt-btttt.csv
+  phien_ban_ahtn: AHTN_2022
+  nguon: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2020/7/31688/31856-1-2020721-72215-2020-tt-btttt.pdf
+  trich_boi: antigravity@ozvietnam
+  ngay: '2026-12-26'
+  da_doi_chieu: true
+  ghi_chu: Trích nguyên văn 2 mã HS 8507.60.90 và 8507.60.10 tại Phụ lục B QCVN 101:2020/BTTTT (tr. 43 Công báo 721+722); pin gắn trong máy dùng mã HS thiết bị kèm; không áp dụng cho pin sạc dự phòng.
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF Công báo bậc A số 721 + 722 ngày 27-07-2020 (44 trang, lớp chữ, SHA-256 baef7309b1a47797fd8b9634215b4392d1110a2a58a64903a00a68699ce0810a, Bộ trưởng Bộ TT&TT Nguyễn Mạnh Hùng ký ngày 09-07-2020): Điều 1 ban hành QCVN 101:2020/BTTTT; Điều 2 khoản 1 hiệu lực thi hành từ 01-07-2021; khoản 2 bãi bỏ 07/2016/TT-BTTTT (chưa có trong sổ nên chỉ nêu tại phạm vi). Đang còn hiệu lực và tiếp tục được dẫn chiếu tại Mục II.6 Phụ lục II Thông tư 36/2026/TT-BKHCN.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-26'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về pin lithium cho thiết bị cầm tay (QCVN 101:2020/BTTTT).
+      trang_pdf: 1
+      sha256_pdf: baef7309b1a47797fd8b9634215b4392d1110a2a58a64903a00a68699ce0810a
+    - dieu: 2
+      noi_dung: Điều 2. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2021. 2. Thông tư số 07/2016/TT-BTTTT ngày 17 tháng 3 năm 2016 của Bộ trưởng Bộ Thông tin và Truyền thông ban hành “Quy chuẩn kỹ thuật quốc gia về pin lithium cho thiết bị cầm tay” hết hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2021.
+      trang_pdf: 2
+      sha256_pdf: baef7309b1a47797fd8b9634215b4392d1110a2a58a64903a00a68699ce0810a
+    - dieu: 3
+      noi_dung: Điều 3. Chánh Văn phòng, Vụ trưởng Vụ Khoa học và Công nghệ, Thủ trưởng các cơ quan, đơn vị thuộc Bộ Thông tin và Truyền thông, Giám đốc Sở Thông tin và Truyền thông các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./. BỘ TRƯỞNG Nguyễn Mạnh Hùng
+      trang_pdf: 2
+      sha256_pdf: baef7309b1a47797fd8b9634215b4392d1110a2a58a64903a00a68699ce0810a
+ghi_chu: Nạp kèm thẻ QCVN 101:2020/BTTTT (#1374). Tách riêng tệp quy chuẩn qcvn-101-2020-btttt.yaml.
