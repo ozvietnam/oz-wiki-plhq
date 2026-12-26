@@ -1,4 +1,4 @@
-# Quan hệ cũ – mới giữa các văn bản — 2026-12-23
+# Quan hệ cũ – mới giữa các văn bản — 2026-12-26
 
 Mũi tên đi từ văn bản MỚI tới văn bản bị tác động. Sinh tự động bằng `node tools/dung.mjs`.
 
@@ -647,6 +647,7 @@ flowchart LR
   n_146_2025_N__CP["146/2025/NĐ-CP<br/>hết hiệu lực một phần"]
   n_27_2026_TT_BNNMT["27/2026/TT-BNNMT<br/>còn hiệu lực"]
   n_16_2021_TT_BNNPTNT["16/2021/TT-BNNPTNT<br/>hết hiệu lực"]
+  n_39_2018_TT_BNNPTNT["39/2018/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_2711_Q__BKHCN["2711/QĐ-BKHCN<br/>hết hiệu lực một phần"]
   n_3810_Q__BKHCN["3810/QĐ-BKHCN<br/>hết hiệu lực"]
   n_28_2018_QH14["28/2018/QH14<br/>hết hiệu lực"]
@@ -977,6 +978,7 @@ flowchart LR
   n_27_2024_TT_BYT -->|sửa đổi sửa đổi, bổ sung một số điều; bãi bỏ STT 7 Danh mục phụ lục và Phụ lục VII từ 2025-01-30| n_20_2017_TT_BYT
   n_27_2026_TT_BNNMT -->|bãi bỏ hết hiệu lực toàn bộ danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn từ 2026-07-01| n_16_2021_TT_BNNPTNT
   n_27_2026_TT_BNNMT -->|bãi bỏ bãi bỏ các quy định về kiểm tra chất lượng đối với sản phẩm, hàng hóa tại Phụ lục II và Phụ lục III từ 2026-07-01| n_01_2024_TT_BNNPTNT
+  n_27_2026_TT_BNNMT -->|bãi bỏ bãi bỏ các nội dung quy định liên quan đến kiểm tra chất lượng muối công nghiệp nhập khẩu tại Điều 1; khoản 1, điểm a khoản 3 Điều 2; khoản 1 Điều 5; Điều 6; khoản 1 Điều 8 từ 2026-07-01| n_39_2018_TT_BNNPTNT
   n_2711_Q__BKHCN -->|thay thế từ 2022-12-30| n_3810_Q__BKHCN
   n_28_2018_QH14 -->|sửa đổi Sửa đổi Điều 10, khoản 2 Điều 106 và bãi bỏ Điều 9 Luật Dược (liên quan đến quy hoạch) từ 2019-01-01| n_105_2016_QH13
   n_28_2021_TT_BYT -->|bãi bỏ toàn bộ từ 2022-02-02| n_05_2018_TT_BYT
@@ -1138,6 +1140,8 @@ flowchart LR
   n_85_2003_TT_BTC["85/2003/TT-BTC<br/>hết hiệu lực"]
   n_73_2026_VBHN_TT_BCT["73/2026/VBHN-TT-BCT<br/>còn hiệu lực"]
   n_08_2023_TT_BCT["08/2023/TT-BCT<br/>hết hiệu lực một phần"]
+  n_43_2023_TT_BCT["43/2023/TT-BCT<br/>còn hiệu lực"]
+  n_41_2026_TT_BCT["41/2026/TT-BCT<br/>còn hiệu lực"]
   n_48_2026_TT_BCT["48/2026/TT-BCT<br/>còn hiệu lực"]
   n_74_2026_VBHN_TT_BCT["74/2026/VBHN-TT-BCT<br/>còn hiệu lực"]
   n_41_2019_TT_BCT["41/2019/TT-BCT<br/>hết hiệu lực một phần"]
@@ -1158,6 +1162,8 @@ flowchart LR
   n_4023_Q__TCHQ -->|thay thế toàn bộ từ 2013-12-09| n_1628_Q__TCHQ
   n_49_2010_TT_BTC -->|thay thế từ 2010-05-27| n_85_2003_TT_BTC
   n_73_2026_VBHN_TT_BCT -->|hợp nhất| n_08_2023_TT_BCT
+  n_73_2026_VBHN_TT_BCT -->|hợp nhất| n_43_2023_TT_BCT
+  n_73_2026_VBHN_TT_BCT -->|hợp nhất| n_41_2026_TT_BCT
   n_73_2026_VBHN_TT_BCT -->|hợp nhất| n_48_2026_TT_BCT
   n_74_2026_VBHN_TT_BCT -->|hợp nhất| n_41_2019_TT_BCT
   n_74_2026_VBHN_TT_BCT -->|hợp nhất| n_23_2021_TT_BCT
@@ -1299,6 +1305,8 @@ flowchart LR
   n_342_2026_N__CP["342/2026/NĐ-CP<br/>còn hiệu lực"]
   n_09_2018_N__CP["09/2018/NĐ-CP<br/>hết hiệu lực"]
   n_365_2026_N__CP["365/2026/NĐ-CP<br/>còn hiệu lực"]
+  n_41_2026_TT_BCT["41/2026/TT-BCT<br/>còn hiệu lực"]
+  n_18_2024_TT_BCT["18/2024/TT-BCT<br/>hết hiệu lực"]
   n_36_2016_TT_BCT["36/2016/TT-BCT<br/>còn hiệu lực"]
   n_36_2015_TT_BCT["36/2015/TT-BCT<br/>hết hiệu lực"]
   n_21_2017_TT_BCT["21/2017/TT-BCT<br/>còn hiệu lực"]
@@ -1385,6 +1393,9 @@ flowchart LR
   n_342_2026_N__CP -->|bãi bỏ Điều 36 từ 2026-10-18| n_146_2025_N__CP
   n_365_2026_N__CP -->|bãi bỏ toàn bộ từ 2026-10-01| n_107_2018_N__CP
   n_365_2026_N__CP -->|bãi bỏ toàn bộ từ 2026-10-01| n_01_2025_N__CP
+  n_41_2026_TT_BCT -->|bãi bỏ từ 2026-09-05| n_18_2024_TT_BCT
+  n_41_2026_TT_BCT -->|bãi bỏ Điều 4 từ 2026-09-05| n_12_2018_TT_BCT
+  n_41_2026_TT_BCT -->|bãi bỏ Khoản 2 Điều 1 và Phụ lục II từ 2026-09-05| n_08_2023_TT_BCT
   n_42_2019_TT_BCT -->|sửa đổi sửa đổi, bổ sung một số điều về chế độ báo cáo định kỳ dán nhãn năng lượng (Điều 4) từ 2020-02-05| n_36_2016_TT_BCT
   n_42_2019_TT_BCT -->|sửa đổi sửa đổi, bổ sung chế độ báo cáo định kỳ tại Thông tư 36/2015/TT-BCT (Điều 10) từ 2020-02-05| n_36_2015_TT_BCT
   n_42_2019_TT_BCT -->|sửa đổi sửa đổi, bổ sung chế độ báo cáo định kỳ tại Thông tư 21/2017/TT-BCT (Điều 11) từ 2020-02-05| n_21_2017_TT_BCT
@@ -1537,6 +1548,7 @@ flowchart LR
   n_43_2026_NQ_CP["43/2026/NQ-CP<br/>còn hiệu lực"]
   n_19_2026_QH16["19/2026/QH16<br/>còn hiệu lực"]
   n_441_2026_N__CP["441/2026/NĐ-CP<br/>còn hiệu lực"]
+  n_448_2026_N__CP["448/2026/NĐ-CP<br/>chưa có hiệu lực"]
   n_13_2008_QH12["13/2008/QH12<br/>hết hiệu lực"]
   n_71_2014_QH13["71/2014/QH13<br/>còn hiệu lực"]
   n_66_2025_QH15["66/2025/QH15<br/>còn hiệu lực"]
@@ -1644,6 +1656,8 @@ flowchart LR
   n_421_2026_N__CP -->|sửa đổi thay thế Phụ lục II (Danh mục sản phẩm xuất khẩu là tài nguyên, khoáng sản khai thác đã chế biến thành sản phẩm khác) đã sửa đổi, bổ sung bởi Nghị định 359/2025/NĐ-CP và Nghị định 144/2026/NĐ-CP; quy định chuyển tiếp tại Điều 3 đối với các nhóm hàng 76.01–76.06, 74.03–74.07, 74.11, 79.01–79.05, 80.01–80.03 thông quan trước ngày 26-11-2026 từ 2026-11-26| n_181_2025_N__CP
   n_43_2026_NQ_CP -->|sửa đổi Kéo dài thời hạn áp dụng Điều 1 (thuế bảo vệ môi trường) và Điều 2 (thuế giá trị gia tăng) đối với xăng, dầu và nhiên liệu bay đến hết ngày 31/12/2026 từ 2026-10-01| n_19_2026_QH16
   n_441_2026_N__CP -->|sửa đổi Sửa đổi điểm b, bổ sung điểm d khoản 1 Điều 9 (thanh toán không dùng tiền mặt tại địa bàn khó khăn) và sửa đổi, bổ sung Điều 18, 19, 20, 23 (ưu đãi thuế TNDN công nghệ cao/chiến lược) từ 2026-12-14| n_320_2025_N__CP
+  n_448_2026_N__CP -->|sửa đổi khoản 2 Điều 4 (STT 211 dẫn chiếu Phụ lục V Nghị định 181/2025/NĐ-CP); toàn bộ Điều 8 (nhóm 98.49 gia hạn đến 31/12/2032 và bổ sung khoản 10 xuất khẩu ô tô khai A43 từ 2027-02-01| n_26_2023_N__CP
+  n_448_2026_N__CP -->|bãi bỏ các khoản 3, khoản 4 và khoản 5 Điều 12 từ 2027-02-01| n_26_2023_N__CP
   n_48_2024_QH15 -->|thay thế từ 2025-07-01| n_13_2008_QH12
   n_48_2024_QH15 -->|bãi bỏ Các quy định sửa đổi, bổ sung Luật Thuế giá trị gia tăng tại Điều 3 Luật 71/2014/QH13 từ 2025-07-01| n_71_2014_QH13
   n_56_2024_QH15 -->|sửa đổi từ 2025-01-01| n_38_2019_QH14

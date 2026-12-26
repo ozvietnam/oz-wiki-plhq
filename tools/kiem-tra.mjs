@@ -257,23 +257,8 @@ export function kiemTra(so, opts = {}) {
   const dsDanhMuc = napDanhMuc(so, root);
   for (const it of dsDanhMuc) for (const msg of kiemDinhDang(it)) L(it.vanBan._file, msg);
   if (checkPhuLucBaiBo) {
-    // Hai bảng đang có PR mở dọn phụ lục đã bãi bỏ (#1333 cho 08-2023 và PR A #1336 cho 22-2018);
-    // 01-2024-tt-bnnptnt.csv và toàn bộ các bảng còn lại không nằm trong map -> trần 0, chặn cứng L.
-    const CHO_GOP_PHU_LUC_BAI_BO = new Map([
-      ['danh-muc/08-2023-tt-bct.csv', 251],
-      ['danh-muc/22-2018-tt-btttt.csv', 18],
-    ]);
-    const viPhamPl = kiemPhuLucDaBaiBo(so, dsDanhMuc, { today });
-    const tongTheoTep = new Map();
-    for (const v of viPhamPl) {
-      tongTheoTep.set(v.tep, (tongTheoTep.get(v.tep) || 0) + v.so_dong);
-    }
-    for (const v of viPhamPl) {
-      if (!CHO_GOP_PHU_LUC_BAI_BO.has(v.tep) || tongTheoTep.get(v.tep) > CHO_GOP_PHU_LUC_BAI_BO.get(v.tep)) {
-        L(v.file, v.msg);
-      } else {
-        W(v.file, `${v.msg} (đang chờ gộp PR dọn bảng)`);
-      }
+    for (const v of kiemPhuLucDaBaiBo(so, dsDanhMuc, { today })) {
+      L(v.file, v.msg);
     }
   }
 

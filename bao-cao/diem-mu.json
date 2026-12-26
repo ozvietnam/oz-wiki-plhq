@@ -1,6 +1,6 @@
 {
-  "ngay": "2026-12-23",
-  "tong": 3131,
+  "ngay": "2026-12-26",
+  "tong": 3145,
   "diem": [
     {
       "ma": "KHONG_TOAN_VAN",
@@ -90,15 +90,6 @@
       "muc_tieu": "08/2017/TT-BNNPTNT",
       "viec": "Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.",
       "luong": "do-tham",
-      "trongSo": 0
-    },
-    {
-      "ma": "SAP_HET_HIEU_LUC",
-      "muc": "Cao",
-      "tieuDe": "08/2023/TT-BCT hết hiệu lực ngày 2026-12-31",
-      "muc_tieu": "08/2023/TT-BCT",
-      "viec": "Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 08/2023/TT-BCT.",
-      "luong": "hieu-luc",
       "trongSo": 0
     },
     {
@@ -17211,6 +17202,15 @@
       "trongSo": 0
     },
     {
+      "ma": "SAP_CO_HIEU_LUC",
+      "muc": "Vừa",
+      "tieuDe": "448/2026/NĐ-CP có hiệu lực ngày 2027-02-01",
+      "muc_tieu": "448/2026/NĐ-CP",
+      "viec": "Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.",
+      "luong": "doc-hieu",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "448/TB-TCHQ/2019: TB-TCHQ chưa có nguồn chính thống",
@@ -26139,11 +26139,146 @@
       "trongSo": 0
     },
     {
+      "ma": "WIKI_NHAC_CHUA_DANG_KY",
+      "muc": "Vừa",
+      "tieuDe": "Wiki nhắc 65/2026/TT-BCT nhưng sổ chưa có",
+      "muc_tieu": "65/2026/TT-BCT",
+      "viec": "Thêm vào sổ (wiki/sources/08-2023-tt-bct.md).",
+      "luong": "lien-ket-cheo",
+      "trongSo": 0
+    },
+    {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
       "tieuDe": "01/2024/TT-BNNPTNT: mã 03034900 (AHTN cũ) → đã ánh xạ sang 03034910 (tu_dong_6s)",
       "muc_tieu": "01/2024/TT-BNNPTNT",
-      "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 441 (\"Cá, đông lạnh, trừ phi-lê cá (fillets) và các loại thịt cá k\"). Đã ánh xạ sang hs_moi: 03034910 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 492 (\"Cá, đông lạnh, trừ phi-lê cá (fillets) và các loại thịt cá k\"). Đã ánh xạ sang hs_moi: 03034910 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "luong": "danh-muc-hs",
+      "trongSo": 0
+    },
+    {
+      "ma": "HS_KHONG_TON_TAI",
+      "muc": "Vừa",
+      "tieuDe": "01/2024/TT-BNNPTNT: mã 34021190 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]",
+      "muc_tieu": "01/2024/TT-BNNPTNT",
+      "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 2595 (\"Alkyl benzene sulfonic acid\") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).",
+      "luong": "danh-muc-hs",
+      "trongSo": 0
+    },
+    {
+      "ma": "HS_KHONG_TON_TAI",
+      "muc": "Vừa",
+      "tieuDe": "01/2024/TT-BNNPTNT: mã 34021390 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]",
+      "muc_tieu": "01/2024/TT-BNNPTNT",
+      "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 2596 (\"Alkyl phenoxy\") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).",
+      "luong": "danh-muc-hs",
+      "trongSo": 0
+    },
+    {
+      "ma": "HS_KHONG_TON_TAI",
+      "muc": "Vừa",
+      "tieuDe": "01/2024/TT-BNNPTNT: mã 28100000 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]",
+      "muc_tieu": "01/2024/TT-BNNPTNT",
+      "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 2603 (\"Boric acid\") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).",
+      "luong": "danh-muc-hs",
+      "trongSo": 0
+    },
+    {
+      "ma": "HS_KHONG_TON_TAI",
+      "muc": "Vừa",
+      "tieuDe": "01/2024/TT-BNNPTNT: mã 29033990 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]",
+      "muc_tieu": "01/2024/TT-BNNPTNT",
+      "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 2604 (\"Bromochlorodimethylhydantoin (Bromochloro-5,5- dimethylhydan\") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).",
+      "luong": "danh-muc-hs",
+      "trongSo": 0
+    },
+    {
+      "ma": "HS_KHONG_TON_TAI",
+      "muc": "Vừa",
+      "tieuDe": "01/2024/TT-BNNPTNT: mã 29121110 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]",
+      "muc_tieu": "01/2024/TT-BNNPTNT",
+      "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 2630 (\"Formalin, Formaldehyde\") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).",
+      "luong": "danh-muc-hs",
+      "trongSo": 0
+    },
+    {
+      "ma": "HS_KHONG_TON_TAI",
+      "muc": "Vừa",
+      "tieuDe": "01/2024/TT-BNNPTNT: mã 34021390 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]",
+      "muc_tieu": "01/2024/TT-BNNPTNT",
+      "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 2640 (\"Nonyl Phenol Ethoxylates\") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).",
+      "luong": "danh-muc-hs",
+      "trongSo": 0
+    },
+    {
+      "ma": "HS_KHONG_TON_TAI",
+      "muc": "Vừa",
+      "tieuDe": "01/2024/TT-BNNPTNT: mã 34021390 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]",
+      "muc_tieu": "01/2024/TT-BNNPTNT",
+      "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 2641 (\"Nonyl Phenoxy Polyethoxy Etanol\") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).",
+      "luong": "danh-muc-hs",
+      "trongSo": 0
+    },
+    {
+      "ma": "HS_KHONG_TON_TAI",
+      "muc": "Vừa",
+      "tieuDe": "01/2024/TT-BNNPTNT: mã 34021390 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]",
+      "muc_tieu": "01/2024/TT-BNNPTNT",
+      "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 2648 (\"Polysorbate 20\") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).",
+      "luong": "danh-muc-hs",
+      "trongSo": 0
+    },
+    {
+      "ma": "HS_KHONG_TON_TAI",
+      "muc": "Vừa",
+      "tieuDe": "01/2024/TT-BNNPTNT: mã 34021990 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]",
+      "muc_tieu": "01/2024/TT-BNNPTNT",
+      "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 2673 (\"Sodium laureth sulfate\") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).",
+      "luong": "danh-muc-hs",
+      "trongSo": 0
+    },
+    {
+      "ma": "HS_KHONG_TON_TAI",
+      "muc": "Vừa",
+      "tieuDe": "01/2024/TT-BNNPTNT: mã 34021990 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]",
+      "muc_tieu": "01/2024/TT-BNNPTNT",
+      "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 2674 (\"Sodium Lauryl Ether Sulfate\") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).",
+      "luong": "danh-muc-hs",
+      "trongSo": 0
+    },
+    {
+      "ma": "HS_KHONG_TON_TAI",
+      "muc": "Vừa",
+      "tieuDe": "01/2024/TT-BNNPTNT: mã 34021990 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]",
+      "muc_tieu": "01/2024/TT-BNNPTNT",
+      "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 2675 (\"Sodium Lauryl sulfate\") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).",
+      "luong": "danh-muc-hs",
+      "trongSo": 0
+    },
+    {
+      "ma": "HS_KHONG_TON_TAI",
+      "muc": "Vừa",
+      "tieuDe": "01/2024/TT-BNNPTNT: mã 28391910 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]",
+      "muc_tieu": "01/2024/TT-BNNPTNT",
+      "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 2681 (\"Sodium Silicate\") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).",
+      "luong": "danh-muc-hs",
+      "trongSo": 0
+    },
+    {
+      "ma": "HS_KHONG_TON_TAI",
+      "muc": "Vừa",
+      "tieuDe": "01/2024/TT-BNNPTNT: mã 38021000 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]",
+      "muc_tieu": "01/2024/TT-BNNPTNT",
+      "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 2687 (\"Than hoạt tính\") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).",
+      "luong": "danh-muc-hs",
+      "trongSo": 0
+    },
+    {
+      "ma": "HS_KHONG_TON_TAI",
+      "muc": "Vừa",
+      "tieuDe": "01/2024/TT-BNNPTNT: mã 29313900 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]",
+      "muc_tieu": "01/2024/TT-BNNPTNT",
+      "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 3093 (\"Nguyên liệu làm thuốc thú y: Nguyên liệu khác: Butaphosphan\") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -26152,7 +26287,7 @@
       "muc": "Thấp",
       "tieuDe": "01/2024/TT-BNNPTNT: mã 44129990 (AHTN cũ) → đã ánh xạ sang 44129900 (tu_dong_6s)",
       "muc_tieu": "01/2024/TT-BNNPTNT",
-      "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 3035 (\"Gỗ dán, tấm gỗ dán veneer và các loại gỗ ghép tương tự: - Lo\"). Đã ánh xạ sang hs_moi: 44129900 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 3461 (\"Gỗ dán, tấm gỗ dán veneer và các loại gỗ ghép tương tự: Loại\"). Đã ánh xạ sang hs_moi: 44129900 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -26161,34 +26296,25 @@
       "muc": "Thấp",
       "tieuDe": "01/2024/TT-BNNPTNT: mã 44140000 (AHTN cũ) → đã ánh xạ sang 44141000 (don_le)",
       "muc_tieu": "01/2024/TT-BNNPTNT",
-      "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 3037 (\"Khung tranh, khung ảnh, khung gương bằng gỗ hoặc các sản phẩ\"). Đã ánh xạ sang hs_moi: 44141000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 3463 (\"Khung tranh, khung ảnh, khung gương bằng gỗ hoặc các sản phẩ\"). Đã ánh xạ sang hs_moi: 44141000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "08/2023/TT-BCT: mã 40199999 (AHTN cũ) → đã ánh xạ sang 40169999 (don_le)",
-      "muc_tieu": "08/2023/TT-BCT",
-      "viec": "danh-muc/08-2023-tt-bct.csv dòng 10 (\"Các sản phẩm khác bằng cao su lưu hóa trừ cao su cứng: - Loạ\"). Đã ánh xạ sang hs_moi: 40169999 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "tieuDe": "01/2024/TT-BNNPTNT: mã 03034900 (AHTN cũ) → đã ánh xạ sang 03034910 (tu_dong_6s)",
+      "muc_tieu": "01/2024/TT-BNNPTNT",
+      "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 4348 (\"Cá, đông lạnh, trừ phi-lê cá (fillets) và các loại thịt cá k\"). Đã ánh xạ sang hs_moi: 03034910 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "08/2023/TT-BCT: mã 85392292 (AHTN cũ) → đã ánh xạ sang 85392299 (tu_dong_6s)",
-      "muc_tieu": "08/2023/TT-BCT",
-      "viec": "danh-muc/08-2023-tt-bct.csv dòng 154 (\"Bóng đèn dây tóc hoặc bóng đèn phóng điện, kể cả đèn pha gắn\"). Đã ánh xạ sang hs_moi: 85392299 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
-      "luong": "danh-muc-hs",
-      "trongSo": 0
-    },
-    {
-      "ma": "HS_AHTN_CU_DA_ANH_XA",
-      "muc": "Thấp",
-      "tieuDe": "08/2023/TT-BCT: mã 40151900 (AHTN cũ) → đã ánh xạ sang 401519 (tach_en2022_6s)",
-      "muc_tieu": "08/2023/TT-BCT",
-      "viec": "danh-muc/08-2023-tt-bct.csv dòng 220 (\"Sản phẩm may mặc và đồ phụ trợ may mặc (kể cả găng tay, găng\"). Đã ánh xạ sang hs_moi: 401519 (loai: tach_en2022_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "tieuDe": "01/2024/TT-BNNPTNT: mã 03034900 (AHTN cũ) → đã ánh xạ sang 03034910 (tu_dong_6s)",
+      "muc_tieu": "01/2024/TT-BNNPTNT",
+      "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 4349 (\"Cá, đông lạnh, trừ phi-lê cá (fillets) và các loại thịt cá k\"). Đã ánh xạ sang hs_moi: 03034910 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -26899,7 +27025,7 @@
       "muc": "Thấp",
       "tieuDe": "22/2018/TT-BTTTT: mã 49051000 (AHTN cũ) → đã ánh xạ sang 49052000 (don_le)",
       "muc_tieu": "22/2018/TT-BTTTT",
-      "viec": "danh-muc/22-2018-tt-btttt.csv dòng 25 (\"Bản đồ và biểu đồ thủy văn hoặc các loại biểu đồ tương tự, k\"). Đã ánh xạ sang hs_moi: 49052000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/22-2018-tt-btttt.csv dòng 7 (\"Bản đồ và biểu đồ thủy văn hoặc các loại biểu đồ tương tự, k\"). Đã ánh xạ sang hs_moi: 49052000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -26908,7 +27034,7 @@
       "muc": "Thấp",
       "tieuDe": "22/2018/TT-BTTTT: mã 49059100 (AHTN cũ) → đã ánh xạ sang 49052000 (don_le)",
       "muc_tieu": "22/2018/TT-BTTTT",
-      "viec": "danh-muc/22-2018-tt-btttt.csv dòng 26 (\"Bản đồ và biểu đồ thủy văn hoặc các loại biểu đồ tương tự, k\"). Đã ánh xạ sang hs_moi: 49052000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/22-2018-tt-btttt.csv dòng 8 (\"Bản đồ và biểu đồ thủy văn hoặc các loại biểu đồ tương tự, k\"). Đã ánh xạ sang hs_moi: 49052000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -26917,7 +27043,7 @@
       "muc": "Thấp",
       "tieuDe": "22/2018/TT-BTTTT: mã 49059900 (AHTN cũ) → đã ánh xạ sang 49052000 (don_le)",
       "muc_tieu": "22/2018/TT-BTTTT",
-      "viec": "danh-muc/22-2018-tt-btttt.csv dòng 27 (\"Bản đồ và biểu đồ thủy văn hoặc các loại biểu đồ tương tự, k\"). Đã ánh xạ sang hs_moi: 49052000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/22-2018-tt-btttt.csv dòng 9 (\"Bản đồ và biểu đồ thủy văn hoặc các loại biểu đồ tương tự, k\"). Đã ánh xạ sang hs_moi: 49052000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -26926,7 +27052,7 @@
       "muc": "Thấp",
       "tieuDe": "22/2018/TT-BTTTT: mã 49119139 (AHTN cũ) → đã ánh xạ sang 49119199 (tu_dong_6s)",
       "muc_tieu": "22/2018/TT-BTTTT",
-      "viec": "danh-muc/22-2018-tt-btttt.csv dòng 31 (\"Các ấn phẩm in khác, kể cả tranh và ảnh in: Loại khác: Tranh\"). Đã ánh xạ sang hs_moi: 49119199 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/22-2018-tt-btttt.csv dòng 13 (\"Các ấn phẩm in khác, kể cả tranh và ảnh in: Loại khác: Tranh\"). Đã ánh xạ sang hs_moi: 49119199 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -26935,7 +27061,7 @@
       "muc": "Thấp",
       "tieuDe": "22/2018/TT-BTTTT: mã 49119190 (AHTN cũ) → đã ánh xạ sang 49119199 (tu_dong_6s)",
       "muc_tieu": "22/2018/TT-BTTTT",
-      "viec": "danh-muc/22-2018-tt-btttt.csv dòng 32 (\"Các ấn phẩm in khác, kể cả tranh và ảnh in: Loại khác (mã 49\"). Đã ánh xạ sang hs_moi: 49119199 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/22-2018-tt-btttt.csv dòng 14 (\"Các ấn phẩm in khác, kể cả tranh và ảnh in: Loại khác (mã 49\"). Đã ánh xạ sang hs_moi: 49119199 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },

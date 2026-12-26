@@ -541,5 +541,27 @@ check(
   }),
 );
 
+// (D17) Đồng bộ dk.phan ('quy-trinh') qua napTuKho không cần dk.id và truy vấn ngan_2 trả unit_eid có :p:quy-trinh
+const dkNoId117 = {
+  ...dk,
+  nguyen_van_nguon_a: (dk.nguyen_van_nguon_a || []).map((vb) => (vb.slug !== '117-qd-chq-2026'
+    ? vb
+    : { ...vb, dieu_khoan: (vb.dieu_khoan || []).map(({ id: _drop, ...rest }) => rest) })),
+};
+const ng17 = taoBoChiMucDoThiQuyPham();
+ng17.napTuKho({ so, dieuKhoanDist: dkNoId117 });
+const count117 = ng17.db.prepare("SELECT COUNT(*) AS c FROM legal_units WHERE doc_slug = '117-qd-chq-2026'").get()?.c || 0;
+ng17.close();
+const store17 = await taoKhoTraCuu({ root: ROOT, distDir: join(tmpdir(), `plhq-d17-${Date.now()}`) });
+const res117 = hoiPhapLuat(store17, 'Điều 1 Quy trình 117/QĐ-CHQ phạm vi điều chỉnh', {});
+const top117 = res117?.goi_bang_chung_quyet_dinh?.ngan_2_bang_chung_nguyen_van_nguon_a?.[0];
+check(
+  '(D17) 117-qd-chq-2026 giữ đủ 41 điều trong legal_units khi khuyết dk.id và hoiPhapLuat trả :p:quy-trinh',
+  count117 === 41
+    && top117?.unit_eid === 'vb:117-qd-chq-2026:d:1:p:quy-trinh'
+    && top117?.phan === 'quy-trinh',
+  JSON.stringify({ count117, top117 }),
+);
+
 console.log(`\nHoàn tất test-norm-graph-mcp-pack-v2: PASS=${pass}, FAIL=${fail}`);
 if (fail > 0) process.exit(1);
