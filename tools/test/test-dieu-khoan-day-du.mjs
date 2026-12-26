@@ -232,6 +232,22 @@ try {
       assert.equal(r.nguyen_van_nguon_a[0].tang_tin_cay, 'NGUYEN_VAN_NGUON_A');
       assert.ok(r.nguyen_van_nguon_a[0].sha256_pdf, `Thiếu sha256_pdf ở ${soHieu} Điều ${dieu}`);
     }
+
+    // Kiểm hồi quy #1327: TT 85/2026 đủ Điều 6, 11, 12 xuyên trang; 117/QĐ-CHQ & 2169/QĐ-CHQ tách đủ Quy trình đính kèm
+    const r85d6 = traDieuKhoan(store, { so_hieu: '85/2026/TT-BTC', dieu: 6, chi_nguyen_van: true }).nguyen_van_nguon_a;
+    assert.ok(r85d6.some((x) => x.noi_dung.includes('Cơ sở dữ liệu về Danh mục hàng hóa')));
+    assert.ok(r85d6.some((x) => x.khoan === 2 && x.noi_dung.includes('Điều ước quốc tế')));
+    const r85d11 = traDieuKhoan(store, { so_hieu: '85/2026/TT-BTC', dieu: 11, chi_nguyen_van: true }).nguyen_van_nguon_a;
+    assert.ok(r85d11.some((x) => x.khoan === 3 && x.noi_dung.includes('Hủy mẫu hàng hóa')));
+    const r85d12 = traDieuKhoan(store, { so_hieu: '85/2026/TT-BTC', dieu: 12, chi_nguyen_van: true }).nguyen_van_nguon_a;
+    assert.ok(r85d12.some((x) => x.khoan === 7 && x.noi_dung.includes('không đồng ý với Thông báo kết quả phân tích')));
+
+    const r117d1 = traDieuKhoan(store, { so_hieu: '117/QĐ-CHQ', dieu: 1, chi_nguyen_van: true }).nguyen_van_nguon_a;
+    assert.ok(r117d1.length >= 2 && r117d1.some((x) => !x.phan) && r117d1.some((x) => x.phan === 'quy-trinh'));
+    const r117d17 = traDieuKhoan(store, { so_hieu: '117/QĐ-CHQ', dieu: 17, chi_nguyen_van: true }).nguyen_van_nguon_a;
+    assert.ok(r117d17.some((x) => x.phan === 'quy-trinh' && x.noi_dung.includes('bản chất hàng hóa')));
+    const r2169d40 = traDieuKhoan(store, { so_hieu: '2169/QĐ-CHQ', dieu: 40, chi_nguyen_van: true }).nguyen_van_nguon_a;
+    assert.ok(r2169d40.some((x) => x.phan === 'quy-trinh' && x.noi_dung.includes('Ban Tổ chức cán bộ')));
   });
 
   // 5. Wave 25: Tách khoản cho văn bản sửa đổi gộp (Điều 1 gồm nhiều khoản) & gopDieuKhoanNguonA giữ đủ các khoản

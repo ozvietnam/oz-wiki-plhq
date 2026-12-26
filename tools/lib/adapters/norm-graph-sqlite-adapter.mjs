@@ -853,7 +853,7 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
             dk.diem != null ? 'pnt' : (dk.khoan != null ? 'para' : 'art'),
             dk.parent_eid || `vb:${slug}`,
             String(dk.khoan ?? dk.dieu ?? ''),
-            `Điều ${dk.dieu}${dk.khoan != null ? ` Khoản ${dk.khoan}` : ''}`,
+            `${dk.phan === 'quy-trinh' ? '[Quy trình] ' : ''}Điều ${dk.dieu}${dk.khoan != null ? ` Khoản ${dk.khoan}` : ''}`,
             trangDau,
             trangCuoi,
             0,
@@ -865,7 +865,7 @@ function taoInstanceTuDatabaseSync(DatabaseSync, { dbPath = ':memory:' } = {}) {
 
           const parsedNorm = rutHeQuaVaDieuKienTuKhoan(dk, { ...(doc || vb), _slug: slug }, vb.so_hieu, docRule, dieuLaThamQuyen);
           if (parsedNorm) {
-            const normId = `norm:${slug}:d${dk.dieu}${dk.khoan != null ? `:k${dk.khoan}` : ''}`;
+            const normId = `norm:${slug}:d${dk.dieu}${dk.khoan != null ? `:k${dk.khoan}` : ''}${dk.phan ? `:p${dk.phan}` : ''}`;
             insNorm.run(
               normId,
               slug,

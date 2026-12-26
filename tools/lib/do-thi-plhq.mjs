@@ -100,7 +100,7 @@ const MAP_LOAI_SUA_DOI_DIEU = Object.freeze({
 
 const RE_NGAY_ISO = /^\d{4}-\d{2}-\d{2}$/;
 const RE_SHA256 = /^[0-9a-f]{64}$/;
-const RE_ID_DIEU_PARSE = /^vb:([a-z0-9-]+):d:([0-9a-z]+)(?::k:([^:\s]+))?(?::dm:([^:\s]+))?$/;
+const RE_ID_DIEU_PARSE = /^vb:([a-z0-9-]+):d:([0-9a-z]+)(?::k:([^:\s]+))?(?::dm:([^:\s]+))?(?::p:([^:\s]+))?$/;
 const RE_CO_SO_HIEU_TRONG_DOAN = /\b\d{1,4}\/(?:\d{4}\/)?[A-ZĐa-z]{2,}[A-ZĐa-z0-9-]*\b/u;
 const RE_LOAI_VB_HOAC_TU_QUY_CHIEU_GIUA = /(?<![\p{L}\p{N}])(?:Luật|Bộ\s+luật|Pháp\s+lệnh|Nghị\s+quyết|Nghị\s+định|Thông\s+tư|Quyết\s+định|Công\s+văn|Hiến\s+pháp|Hiệp\s+định|này|trên|đó)(?![\p{L}\p{N}])/iu;
 

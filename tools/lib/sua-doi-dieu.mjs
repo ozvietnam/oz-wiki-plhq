@@ -9,7 +9,7 @@ export const TRANG_THAI_DIEU = ['NGUYEN_BAN', 'DA_SUA_DOI', 'DA_BAI_BO', 'DA_BO_
 
 const RE_NGAY = /^\d{4}-\d{2}-\d{2}$/;
 const RE_SHA256 = /^[0-9a-f]{64}$/;
-const RE_ID_DIEU = /^vb:([a-z0-9-]+):d:([0-9a-z]+)(?::k:([^:\s]+))?(?::dm:([^:\s]+))?$/;
+const RE_ID_DIEU = /^vb:([a-z0-9-]+):d:([0-9a-z]+)(?::k:([^:\s]+))?(?::dm:([^:\s]+))?(?::p:([^:\s]+))?$/;
 const RE_RANH_GIOI_DIEU_GOP_OCR = /\s(?:Điều|Điêu|Dieu)\s+\d+[a-z]?\.\s+(?:Sửa\s+đổi|Sửa\s+đôi|Sửa\s+đối|Bổ\s+sung|Bỗ\s+sung|Bô\s+sung|Bãi\s+bỏ|Bãi\s+bó|Thay\s+thế|Tạm\s+ngưng|Hiệu\s+lực|Điều\s+khoản\s+thi\s+hành|Tổ\s+chức\s+thực\s+hiện)/gu;
 
 /**

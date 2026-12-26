@@ -182,6 +182,7 @@ export function trichKhoanSuaDoiTuKhoi(
           cur = {
             dieu: block.dieu,
             khoan: kNum,
+            ...(block.phan ? { phan: block.phan } : {}),
             isSequentialFallback: false,
             parent_ref: block.parent_ref || null,
             segments: initSegments,
@@ -204,6 +205,7 @@ export function trichKhoanSuaDoiTuKhoi(
           cur = {
             dieu: block.dieu,
             khoan: kNum,
+            ...(block.phan ? { phan: block.phan } : {}),
             isSequentialFallback: true,
             parent_ref: block.parent_ref || null,
             segments: [{ pageNum, lines: [trimmed] }],
@@ -254,6 +256,7 @@ export function trichKhoanSuaDoiTuKhoi(
         matched = {
           dieu: sb.dieu,
           khoan: sb.khoan,
+          ...(sb.phan ? { phan: sb.phan } : {}),
           noi_dung: excerpt,
           ...(noPage ? {} : { trang_pdf: p0, trang_dau: p0, trang_cuoi: pEnd }),
           ...(sb.parent_ref ? { parent_ref: sb.parent_ref } : {}),
@@ -312,6 +315,7 @@ export function trichKhoiDayDu(block, docData, maxLen = MAC_DINH_MAX_LEN) {
     if (kiemKhopCuaSoTrang(pages, checkPage, norm, checkEndPage)) {
       return {
         dieu: block.dieu,
+        ...(block.phan ? { phan: block.phan } : {}),
         noi_dung: excerpt,
         ...(noPage ? {} : { trang_pdf: p0, trang_dau: p0, trang_cuoi: pEnd }),
         ...(block.parent_ref ? { parent_ref: block.parent_ref } : {}),
@@ -319,7 +323,8 @@ export function trichKhoiDayDu(block, docData, maxLen = MAC_DINH_MAX_LEN) {
     }
   }
 
-  return trichDoanTuKhoi(block, docData);
+  const fallback = trichDoanTuKhoi(block, docData);
+  return fallback && block.phan ? { ...fallback, phan: block.phan } : fallback;
 }
 
 function dinhDangMucJsonl(item, readRes, slug) {
@@ -329,6 +334,7 @@ function dinhDangMucJsonl(item, readRes, slug) {
   const out = {
     dieu: item.dieu,
     ...(item.khoan != null ? { khoan: item.khoan } : {}),
+    ...(item.phan != null ? { phan: item.phan } : {}),
     noi_dung: item.noi_dung,
   };
   if (isPdfSource || hasMatchedPdfSha) {
@@ -444,7 +450,7 @@ export function trichDieuKhoanDayDuChoVanBan(
   }
 
   const withSha = ganShaPdfNeuKhop(chosenResult.verified, chosenResult.readRes, pdfFiles, readOpts)
-    .sort((a, b) => a.dieu - b.dieu || (a.khoan ?? -1) - (b.khoan ?? -1))
+    .sort((a, b) => String(a.phan ?? '').localeCompare(String(b.phan ?? '')) || a.dieu - b.dieu || (a.khoan ?? -1) - (b.khoan ?? -1))
     .map((it) => dinhDangMucJsonl(it, chosenResult.readRes, doc._slug));
 
   if (write) {
