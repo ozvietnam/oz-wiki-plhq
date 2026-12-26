@@ -1,6 +1,6 @@
 {
-  "ngay": "2026-12-23",
-  "tong": 3131,
+  "ngay": "2026-12-26",
+  "tong": 3128,
   "diem": [
     {
       "ma": "KHONG_TOAN_VAN",
@@ -90,15 +90,6 @@
       "muc_tieu": "08/2017/TT-BNNPTNT",
       "viec": "Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.",
       "luong": "do-tham",
-      "trongSo": 0
-    },
-    {
-      "ma": "SAP_HET_HIEU_LUC",
-      "muc": "Cao",
-      "tieuDe": "08/2023/TT-BCT hết hiệu lực ngày 2026-12-31",
-      "muc_tieu": "08/2023/TT-BCT",
-      "viec": "Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 08/2023/TT-BCT.",
-      "luong": "hieu-luc",
       "trongSo": 0
     },
     {
@@ -26139,6 +26130,15 @@
       "trongSo": 0
     },
     {
+      "ma": "WIKI_NHAC_CHUA_DANG_KY",
+      "muc": "Vừa",
+      "tieuDe": "Wiki nhắc 65/2026/TT-BCT nhưng sổ chưa có",
+      "muc_tieu": "65/2026/TT-BCT",
+      "viec": "Thêm vào sổ (wiki/sources/08-2023-tt-bct.md).",
+      "luong": "lien-ket-cheo",
+      "trongSo": 0
+    },
+    {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
       "tieuDe": "01/2024/TT-BNNPTNT: mã 03034900 (AHTN cũ) → đã ánh xạ sang 03034910 (tu_dong_6s)",
@@ -26162,33 +26162,6 @@
       "tieuDe": "01/2024/TT-BNNPTNT: mã 44140000 (AHTN cũ) → đã ánh xạ sang 44141000 (don_le)",
       "muc_tieu": "01/2024/TT-BNNPTNT",
       "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 3037 (\"Khung tranh, khung ảnh, khung gương bằng gỗ hoặc các sản phẩ\"). Đã ánh xạ sang hs_moi: 44141000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
-      "luong": "danh-muc-hs",
-      "trongSo": 0
-    },
-    {
-      "ma": "HS_AHTN_CU_DA_ANH_XA",
-      "muc": "Thấp",
-      "tieuDe": "08/2023/TT-BCT: mã 40199999 (AHTN cũ) → đã ánh xạ sang 40169999 (don_le)",
-      "muc_tieu": "08/2023/TT-BCT",
-      "viec": "danh-muc/08-2023-tt-bct.csv dòng 10 (\"Các sản phẩm khác bằng cao su lưu hóa trừ cao su cứng: - Loạ\"). Đã ánh xạ sang hs_moi: 40169999 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
-      "luong": "danh-muc-hs",
-      "trongSo": 0
-    },
-    {
-      "ma": "HS_AHTN_CU_DA_ANH_XA",
-      "muc": "Thấp",
-      "tieuDe": "08/2023/TT-BCT: mã 85392292 (AHTN cũ) → đã ánh xạ sang 85392299 (tu_dong_6s)",
-      "muc_tieu": "08/2023/TT-BCT",
-      "viec": "danh-muc/08-2023-tt-bct.csv dòng 154 (\"Bóng đèn dây tóc hoặc bóng đèn phóng điện, kể cả đèn pha gắn\"). Đã ánh xạ sang hs_moi: 85392299 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
-      "luong": "danh-muc-hs",
-      "trongSo": 0
-    },
-    {
-      "ma": "HS_AHTN_CU_DA_ANH_XA",
-      "muc": "Thấp",
-      "tieuDe": "08/2023/TT-BCT: mã 40151900 (AHTN cũ) → đã ánh xạ sang 401519 (tach_en2022_6s)",
-      "muc_tieu": "08/2023/TT-BCT",
-      "viec": "danh-muc/08-2023-tt-bct.csv dòng 220 (\"Sản phẩm may mặc và đồ phụ trợ may mặc (kể cả găng tay, găng\"). Đã ánh xạ sang hs_moi: 401519 (loai: tach_en2022_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },

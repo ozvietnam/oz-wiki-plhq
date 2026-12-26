@@ -1,4 +1,4 @@
-# Quan hệ cũ – mới giữa các văn bản — 2026-12-23
+# Quan hệ cũ – mới giữa các văn bản — 2026-12-26
 
 Mũi tên đi từ văn bản MỚI tới văn bản bị tác động. Sinh tự động bằng `node tools/dung.mjs`.
 
@@ -1138,6 +1138,8 @@ flowchart LR
   n_85_2003_TT_BTC["85/2003/TT-BTC<br/>hết hiệu lực"]
   n_73_2026_VBHN_TT_BCT["73/2026/VBHN-TT-BCT<br/>còn hiệu lực"]
   n_08_2023_TT_BCT["08/2023/TT-BCT<br/>hết hiệu lực một phần"]
+  n_43_2023_TT_BCT["43/2023/TT-BCT<br/>còn hiệu lực"]
+  n_41_2026_TT_BCT["41/2026/TT-BCT<br/>còn hiệu lực"]
   n_48_2026_TT_BCT["48/2026/TT-BCT<br/>còn hiệu lực"]
   n_74_2026_VBHN_TT_BCT["74/2026/VBHN-TT-BCT<br/>còn hiệu lực"]
   n_41_2019_TT_BCT["41/2019/TT-BCT<br/>hết hiệu lực một phần"]
@@ -1158,6 +1160,8 @@ flowchart LR
   n_4023_Q__TCHQ -->|thay thế toàn bộ từ 2013-12-09| n_1628_Q__TCHQ
   n_49_2010_TT_BTC -->|thay thế từ 2010-05-27| n_85_2003_TT_BTC
   n_73_2026_VBHN_TT_BCT -->|hợp nhất| n_08_2023_TT_BCT
+  n_73_2026_VBHN_TT_BCT -->|hợp nhất| n_43_2023_TT_BCT
+  n_73_2026_VBHN_TT_BCT -->|hợp nhất| n_41_2026_TT_BCT
   n_73_2026_VBHN_TT_BCT -->|hợp nhất| n_48_2026_TT_BCT
   n_74_2026_VBHN_TT_BCT -->|hợp nhất| n_41_2019_TT_BCT
   n_74_2026_VBHN_TT_BCT -->|hợp nhất| n_23_2021_TT_BCT
@@ -1299,6 +1303,8 @@ flowchart LR
   n_342_2026_N__CP["342/2026/NĐ-CP<br/>còn hiệu lực"]
   n_09_2018_N__CP["09/2018/NĐ-CP<br/>hết hiệu lực"]
   n_365_2026_N__CP["365/2026/NĐ-CP<br/>còn hiệu lực"]
+  n_41_2026_TT_BCT["41/2026/TT-BCT<br/>còn hiệu lực"]
+  n_18_2024_TT_BCT["18/2024/TT-BCT<br/>hết hiệu lực"]
   n_36_2016_TT_BCT["36/2016/TT-BCT<br/>còn hiệu lực"]
   n_36_2015_TT_BCT["36/2015/TT-BCT<br/>hết hiệu lực"]
   n_21_2017_TT_BCT["21/2017/TT-BCT<br/>còn hiệu lực"]
@@ -1385,6 +1391,9 @@ flowchart LR
   n_342_2026_N__CP -->|bãi bỏ Điều 36 từ 2026-10-18| n_146_2025_N__CP
   n_365_2026_N__CP -->|bãi bỏ toàn bộ từ 2026-10-01| n_107_2018_N__CP
   n_365_2026_N__CP -->|bãi bỏ toàn bộ từ 2026-10-01| n_01_2025_N__CP
+  n_41_2026_TT_BCT -->|bãi bỏ từ 2026-09-05| n_18_2024_TT_BCT
+  n_41_2026_TT_BCT -->|bãi bỏ Điều 4 từ 2026-09-05| n_12_2018_TT_BCT
+  n_41_2026_TT_BCT -->|bãi bỏ Khoản 2 Điều 1 và Phụ lục II từ 2026-09-05| n_08_2023_TT_BCT
   n_42_2019_TT_BCT -->|sửa đổi sửa đổi, bổ sung một số điều về chế độ báo cáo định kỳ dán nhãn năng lượng (Điều 4) từ 2020-02-05| n_36_2016_TT_BCT
   n_42_2019_TT_BCT -->|sửa đổi sửa đổi, bổ sung chế độ báo cáo định kỳ tại Thông tư 36/2015/TT-BCT (Điều 10) từ 2020-02-05| n_36_2015_TT_BCT
   n_42_2019_TT_BCT -->|sửa đổi sửa đổi, bổ sung chế độ báo cáo định kỳ tại Thông tư 21/2017/TT-BCT (Điều 11) từ 2020-02-05| n_21_2017_TT_BCT
