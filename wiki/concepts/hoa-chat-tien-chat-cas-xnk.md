@@ -40,7 +40,7 @@ Quản lý xuất nhập khẩu hóa chất, tiền chất và hàng hóa nguy h
 
 ### 1. Hệ thống 5 văn bản trụ cột và các nghị định triển khai Luật Hóa chất `69/2025/QH15`
 
-Số liệu kiểm chứng trực tiếp từ `registry/van-ban/*.yaml` và `danh-muc/` tại ngày `22/11/2026`:
+Số liệu kiểm chứng trực tiếp từ `registry/van-ban/*.yaml` và `danh-muc/` tại ngày `26/12/2026`:
 
 | Văn bản | Tình trạng (`registry/van-ban/`) | Hiệu lực từ | Đối tượng & Phạm vi kiểm soát XNK | Dữ liệu máy trong kho (`danh-muc/` & `dist/`) |
 |---|---|---|---|---|
