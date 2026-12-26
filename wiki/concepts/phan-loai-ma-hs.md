@@ -3,7 +3,7 @@ id: phan-loai-ma-hs
 title: Phân loại mã số HS hàng xuất nhập khẩu
 type: concept
 created: 2026-10-04
-updated: 2026-11-21
+updated: 2026-12-26
 key_sources:
   - 85-2026-tt-btc
   - 117-qd-chq
@@ -27,7 +27,7 @@ tags:
 
 ## Definition
 
-Phân loại mã HS là việc gắn hàng hoá xuất nhập khẩu vào mã số trong Danh mục hàng hoá XNK Việt Nam để xác định thuế, chính sách và kiểm tra chuyên ngành (Điều 26 Luật Hải quan `54/2014/QH13`; Điều 16 Nghị định `08/2015/NĐ-CP`, sửa đổi bởi khoản 15 Điều 1 Nghị định `167/2025/NĐ-CP`). Quy trình thuộc nhánh `phan-loai-hs/quy-trinh-phan-loai`; danh mục mã số thuộc nhánh `phan-loai-hs/danh-muc`. Theo phân vai hệ thống, trang này chỉ trình bày **khung pháp lý và dẫn nguồn văn bản** — việc áp mã HS, 6 quy tắc GIR và chú giải HS/AHTN thuộc phạm vi của `hs-code-api`.
+Phân loại mã HS là việc gắn hàng hoá xuất nhập khẩu vào mã số trong Danh mục hàng hoá XNK Việt Nam để xác định thuế, chính sách và kiểm tra chuyên ngành (Điều 26 Luật Hải quan `54/2014/QH13`; Điều 16 và khoản 5 Điều 29 Nghị định `08/2015/NĐ-CP`, trong đó khoản 5 Điều 29 được sửa đổi, bổ sung tại khoản 15 Điều 1 Nghị định `167/2025/NĐ-CP`). Quy trình thuộc nhánh `phan-loai-hs/quy-trinh-phan-loai`; danh mục mã số thuộc nhánh `phan-loai-hs/danh-muc`. Theo phân vai hệ thống, trang này chỉ trình bày **khung pháp lý và dẫn nguồn văn bản** — việc áp mã HS, 6 quy tắc GIR và chú giải HS/AHTN thuộc phạm vi của `hs-code-api`.
 
 ## Trạng thái hiệu lực (cập nhật 21/11/2026)
 

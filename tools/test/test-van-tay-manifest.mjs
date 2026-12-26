@@ -42,10 +42,11 @@ try {
     HEX64.test(hObj1) && hObj1 === hObj2 && hObj1 !== hObjArrDiff);
 
   // 3. Đơn vị: idDieuKhoan, nutBieuHs, idCas
-  t('idDieuKhoan: tạo đủ 3 mức Điều / Khoản / Điểm và trim khoảng trắng',
+  t('idDieuKhoan: tạo đủ 3 mức Điều / Khoản / Điểm và phần Quy trình đính kèm, trim khoảng trắng',
     idDieuKhoan(' 85-2026-tt-btc ', ' 5 ') === 'vb:85-2026-tt-btc:d:5'
     && idDieuKhoan('85-2026-tt-btc', 5, '2') === 'vb:85-2026-tt-btc:d:5:k:2'
-    && idDieuKhoan('85-2026-tt-btc', 5, 2, 'a') === 'vb:85-2026-tt-btc:d:5:k:2:dm:a');
+    && idDieuKhoan('85-2026-tt-btc', 5, 2, 'a') === 'vb:85-2026-tt-btc:d:5:k:2:dm:a'
+    && idDieuKhoan('117-qd-chq-2026', 1, null, null, 'quy-trinh') === 'vb:117-qd-chq-2026:d:1:p:quy-trinh');
 
   t('nutBieuHs & idCas: định dạng chuẩn + xử lý rỗng',
     nutBieuHs(' 22030091 ') === 'bieu:22030091'

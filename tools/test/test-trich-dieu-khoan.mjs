@@ -642,4 +642,56 @@ test('phanTichCacKhoiDieu không cắt cụt khi Mục/Chương dẫn chiếu g�
   assert.ok(!d4Text.includes('QCVN 01-112'), 'Phải dừng trước quốc hiệu QCVN đính kèm sau phần Điều');
 });
 
+test('phanTichCacKhoiDieu tách đủ cả Điều Quyết định và Điều Quy trình đính kèm (#1327), dừng trước Phụ lục', () => {
+  const blocks = phanTichCacKhoiDieu([
+    [
+      'QUYẾT ĐỊNH:',
+      'Điều 1. Ban hành kèm theo Quyết định này Quy trình xác định trước mã số hàng hóa XNK.',
+      'Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày 01 tháng 02 năm 2026.',
+      'Điều 3. Thủ trưởng các đơn vị chịu trách nhiệm thi hành Quyết định này./.',
+      'Nơi nhận:',
+      '- Như Điều 3;',
+      'CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM',
+      'QUY TRÌNH',
+      '(Kèm theo Quyết định số 117/QĐ-CHQ ngày 20/01/2026)',
+      'Chương I',
+      'QUY ĐỊNH CHUNG',
+      'Điều 1. Phạm vi điều chỉnh quy định trình tự xác định trước mã số hàng hóa xuất nhập khẩu.',
+      'Điều 2. Nguyên tắc thực hiện áp dụng đúng danh mục hàng hóa và biểu thuế hiện hành.',
+      'Điều 3. Tiếp nhận hồ sơ đề nghị xác định trước mã số hàng hóa theo quy định pháp luật.',
+      'Điều 4. Trách nhiệm phối hợp xử lý vướng mắc theo bản chất hàng hóa tại đơn vị hải quan.',
+      'Phụ lục I',
+      'Mẫu số 01: Biểu mẫu kiểm tra nội bộ',
+      'Điều 1. Nội dung mẫu trong Phụ lục không được lọt vào danh sách điều khoản Quy trình.',
+    ].join('\n'),
+  ]);
+  assert.equal(blocks.length, 7);
+  assert.deepEqual(
+    blocks.map((b) => `${b.phan || 'qd'}:${b.dieu}`),
+    ['qd:1', 'qd:2', 'qd:3', 'quy-trinh:1', 'quy-trinh:2', 'quy-trinh:3', 'quy-trinh:4'],
+  );
+  assert.ok(!blocks.some((b) => b.segments.some((s) => s.text.includes('Nội dung mẫu trong Phụ lục'))));
+
+  const ocrPhuLucDamaged = phanTichCacKhoiDieu([
+    [
+      'QUYẾT ĐỊNH:',
+      'Điều 1. Ban hành Quy trình kiểm tra xuất xứ hàng hóa.',
+      'Nơi nhận:',
+      'QUY TRÌNH',
+      'Điều 1. Phạm vi điều chỉnh của quy trình.',
+      'Điều 2. Trách nhiệm các đơn vị thực hiện đến hết quy trình.',
+      '` lục I',
+      'MẪU SỐ 01',
+      '1. Thông báo kết quả.',
+    ].join('\n'),
+  ]);
+  assert.deepEqual(
+    ocrPhuLucDamaged.map((b) => `${b.phan || 'qd'}:${b.dieu}`),
+    ['qd:1', 'quy-trinh:1', 'quy-trinh:2'],
+    'Phải dừng quy trình khi gặp OCR hỏng "` lục I" / MẪU SỐ 01',
+  );
+  const d2Ocr = ocrPhuLucDamaged[2].segments.map((s) => s.text).join('\n');
+  assert.ok(!d2Ocr.includes('lục I') && !d2Ocr.includes('MẪU SỐ 01'));
+});
+
 console.log(`\nHoàn tất: ${passed}/${total} bài kiểm thử tools/trich-dieu-khoan.mjs PASS.`);
