@@ -134,7 +134,7 @@ try {
     && applied.da_ghi.length === tmpExpectedTongTuDong
     && applied.wiki_can_ra_soat.length > 0
     && applied.wiki_can_ra_soat.some((w) => w.file === 'wiki/summary/test-ra-soat.md')
-    && applied.can_soat_tay.some((x) => x.so_hieu === '08/2023/TT-BCT')
+    && !applied.can_soat_tay.some((x) => x.so_hieu === '08/2023/TT-BCT')
     && applied.can_soat_tay.some((x) => x.so_hieu === '12/2018/TT-BCT')
     && !applied.chuyen_trang_thai.some((x) => x.so_hieu === '417/2026/NĐ-CP' || x.so_hieu === '11/2026/QH16')
     && tt174.tinh_trang === 'HET_HIEU_LUC'

@@ -28,12 +28,20 @@ nguon:
     truy_cap: '2026-11-25'
   - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/43-bct.signed.pdf
     truy_cap: '2026-11-25'
+danh_muc_hs:
+  tep: danh-muc/43-2023-tt-bct.csv
+  phien_ban_ahtn: AHTN_2022
+  nguon: https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/01/43-bct.signed.pdf
+  trich_boi: 5060-agy@ozvietnam
+  ngay: '2026-12-24'
+  da_doi_chieu: true
+  ghi_chu: 'Trích đối chiếu trực tiếp bằng mắt trang 27–28 PDF ký số Chính phủ (43-bct.signed.pdf, SHA-256 7948f0db428d04b0980167870e5e73adcff878e11fac6e10122628e6381d632e): Phụ lục 16 — Danh mục chi tiết theo mã HS đối với nguyên liệu thuốc lá, giấy cuốn điếu thuốc lá (28 dòng lá 8 số AHTN 2022 / 28 mã duy nhất, 0 mã ngoài biểu thuế: 13 mã nhóm 24.01, 10 mã nhóm 24.03 và 5 mã nhóm 48.13 gồm 48132021, 48132029, 48132031, 48139011, 48139091), thay thế Phụ lục IV TT 08/2023/TT-BCT từ 12-02-2024 theo Điều 5 và khoản 1 Điều 6.'
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đối chiếu PDF ký số Chính phủ 28 trang đã OCR (SHA-256 7948f0db428d04b0980167870e5e73adcff878e11fac6e10122628e6381d632e): ban hành 28-12-2023, hiệu lực từ 12-02-2024 (khoản 1 Điều 8), sửa đổi TT 57/2018/TT-BCT về kinh doanh thuốc lá (hợp nhất tại 73/2026/VBHN-TT-BCT / 08/2023, dẫn trong TT 26/2026/TT-BCT).'
+  pham_vi: 'Đối chiếu PDF ký số Chính phủ 28 trang đã OCR (SHA-256 7948f0db428d04b0980167870e5e73adcff878e11fac6e10122628e6381d632e): ban hành 28-12-2023, hiệu lực từ 12-02-2024 (khoản 1 Điều 8), sửa đổi TT 57/2018/TT-BCT về kinh doanh thuốc lá, ban hành Phụ lục 16 (trang 27–28) và bãi bỏ Phụ lục IV TT 08/2023/TT-BCT từ 12-02-2024 (Điều 5, khoản 1 Điều 6; xác nhận tại 73/2026/VBHN-TT-BCT ngày 14-09-2026).'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-11-25'
-  boi: antigravity@ozvietnam
+  ngay: '2026-12-24'
+  boi: 5060-agy@ozvietnam
   dieu_khoan:
     - dieu: 1
       noi_dung: 'Điều 1. Sửa đổi khoản 1, khoản 9 Điều 13 của Thông tư số 57/2018/TT- BCT ngày 26 tháng 12 nam 2018 của Bộ trưởng Bộ Công Thương quy định chỉ tiết một số điều của các nghị định liên quan đến kinh doanh thuốc lá 1. Khoản 1 Điều 13 được sửa đổi như sau: |'
@@ -59,7 +67,7 @@ xac_minh:
     - dieu: 8
       noi_dung: Điều 8. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành từ ngay4ol thangdo?s năm.2024. 2. Trong quá trình thực hiện, đề nghị các cá nhân, tổ chức phản ánh kịp thời khó khăn, vướng mắc về Bộ Công Thương để Bộ Công Thương giải quyết và xem xét điều chỉnh Thông tư theo thẳm quyén./.
       trang_pdf: 5
-ghi_chu: Sửa đổi, bổ sung TT 57/2018/TT-BCT về kinh doanh thuốc lá (bao gồm nhập khẩu nguyên liệu thuốc lá).
+ghi_chu: 'Sửa đổi, bổ sung TT 57/2018/TT-BCT về kinh doanh thuốc lá; Điều 5 ban hành Phụ lục 16 (danh-muc/43-2023-tt-bct.csv — 28 mã HS 8 số nhóm 24.01, 24.03, 48.13) và khoản 1 Điều 6 bãi bỏ Phụ lục IV TT 08/2023/TT-BCT từ 12-02-2024.'
 toan_van:
   - raw/download/datafiles.chinhphu.vn/43-2023-tt-bct.pdf
   - raw/ocr/43-2023-tt-bct.ocr.txt

@@ -10,6 +10,8 @@ nhanh:
 quan_he:
   hop_nhat:
     - 08/2023/TT-BCT
+    - 43/2023/TT-BCT
+    - 41/2026/TT-BCT
     - 48/2026/TT-BCT
 nguon:
   - url: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-73-2026-vbhn-tt-bct-470480.htm
@@ -36,7 +38,7 @@ xac_minh:
     - dieu: 3
       noi_dung: 'Điều 3. Hiệu lực thi hanh‘ * Điều 7, Điều 8 Thông tư số 43/2023/TT- BCT, có hiệu lực kể từ ngày 12 tháng 02 năm 2024 quy định như sau: “Điều 7. Quy định chuyển tiếp L Trường hợp đã tiếp nhận hồ sơ đối với các thủ tục hành chính quy định tại Điều 2 của Thông tư này trước ngày Thông tư này có hiệu lực thì tiếp tục thực hiện theo quy định của pháp luật tại thời điểm tiếp nhận hồ sơ.'
       trang_pdf: 3
-ghi_chu: Trinh sát đêm 11/11, nạp toàn văn và đối chiếu hiệu lực ngày 12/11. LÕI tra cứu mã HS khai báo — cặp với 74/2026/VBHN-TT-BCT (TT bổ sung). Đã nối quan_he.hop_nhat với 08/2023/TT-BCT và 48/2026/TT-BCT đã có trong sổ; hai thông tư thành phần còn lại (43/2023/TT-BCT, 41/2026/TT-BCT) chưa ghi vào quan_he vì chưa có trong sổ.
+ghi_chu: 'Trinh sát đêm 11/11, nạp toàn văn và đối chiếu hiệu lực ngày 12/11. LÕI tra cứu mã HS khai báo — cặp với 74/2026/VBHN-TT-BCT (TT bổ sung). Đã nối đủ cả 4 văn bản thành phần trong quan_he.hop_nhat: 08/2023/TT-BCT, 43/2023/TT-BCT, 41/2026/TT-BCT và 48/2026/TT-BCT.'
 toan_van:
   - raw/download/datafiles.chinhphu.vn/73-2026-vbhn-tt-bct.pdf
   - raw/ocr/73-2026-vbhn-tt-bct.ocr.txt

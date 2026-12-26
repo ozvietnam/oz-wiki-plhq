@@ -5,8 +5,8 @@ ten: 'Quy định về danh mục phế liệu tạm ngừng kinh doanh tạm nh
 co_quan: BCT
 ngay_ban_hanh: '2024-10-08'
 hieu_luc_tu: '2025-01-01'
-het_hieu_luc_tu: '2030-01-01'
-tinh_trang: CON_HIEU_LUC
+het_hieu_luc_tu: '2026-09-05'
+tinh_trang: HET_HIEU_LUC
 nhanh:
   - quan-ly-ngoai-thuong/giay-phep
   - kiem-tra-chuyen-nganh/bct
@@ -19,6 +19,10 @@ nguon:
     truy_cap: '2026-11-24'
   - url: https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2024/11/4/Th%C3%B4ng%20t%C6%B0%2018.2024.pdf
     truy_cap: '2026-11-24'
+  - url: https://congbao.chinhphu.vn/van-ban/thong-tu-so-41-2026-tt-bct-470172/67400.htm
+    truy_cap: '2026-12-24'
+  - url: https://congbaocdn.chinhphu.vn/180507251028987904/2026/8/6/470172-1785984683_v1_1786011367_signed.pdf
+    truy_cap: '2026-12-24'
 danh_muc_hs:
   tep: danh-muc/18-2024-tt-bct.csv
   phien_ban_ahtn: AHTN_2022
@@ -26,13 +30,13 @@ danh_muc_hs:
   trich_boi: gd-bo-ba@ozvietnam
   ngay: '2026-11-24'
   da_doi_chieu: true
-  ghi_chu: 'Phụ lục Danh mục phế liệu tạm ngừng kinh doanh tạm nhập, tái xuất, chuyển khẩu (35 dòng mã HS thuộc 18 chương, trang 3–6 PDF).'
+  ghi_chu: 'Phụ lục Danh mục phế liệu tạm ngừng kinh doanh tạm nhập, tái xuất, chuyển khẩu (35 dòng mã HS thuộc 18 chương, trang 3–6 PDF). Đã hết hiệu lực từ 05-09-2026 do bị bãi bỏ toàn bộ bởi điểm a khoản 2 Điều 6 TT 41/2026/TT-BCT (xem danh-muc/41-2026-tt-bct.csv).'
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'đối chiếu PDF trên Cổng Hải quan (id=97342, 6 trang, Thứ trưởng Nguyễn Sinh Nhật Tân ký ngày 08-10-2024, SHA-256 4111149d79c3c0cf8fd28f347a599841529c22b339f63898e3d88db595c5d896): ban hành Danh mục phế liệu tạm ngừng kinh doanh tạm nhập, tái xuất, chuyển khẩu (Phụ lục gồm 18 chương thuộc Danh mục hàng hóa XNK VN theo TT 31/2022/TT-BTC; không áp dụng với chuyển khẩu vận chuyển thẳng không qua cửa khẩu VN); hiệu lực từ 01-01-2025 đến hết 31-12-2029 (Điều 5)'
+  pham_vi: 'Đối chiếu PDF trên Cổng Hải quan (id=97342, 6 trang, Thứ trưởng Nguyễn Sinh Nhật Tân ký ngày 08-10-2024, SHA-256 4111149d79c3c0cf8fd28f347a599841529c22b339f63898e3d88db595c5d896) và PDF Công báo số 465 ngày 08-08-2026 (TT 41/2026/TT-BCT, SHA-256 c0a0d994cf7a9fdfe7d3ca338746ccbb94340b368d11f74bb570318618477f18): điểm a khoản 2 Điều 6 TT 41/2026/TT-BCT bãi bỏ toàn bộ Thông tư 18/2024/TT-BCT kể từ ngày 05-09-2026 (thay bằng Phụ lục I TT 41/2026/TT-BCT có hiệu lực từ 05-09-2026 đến hết 31-12-2029).'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-12-03'
-  boi: gd-bo-ba@ozvietnam
+  ngay: '2026-12-24'
+  boi: 5060-agy@ozvietnam
   dieu_khoan:
     - dieu: 3
       noi_dung: 'Ban hành Danh mục phế liệu tạm ngừng kinh doanh tạm nhập, tái xuất, chuyển khẩu tại Phụ lục kèm theo; không áp dụng cho chuyển khẩu vận chuyển thẳng không qua cửa khẩu Việt Nam.'
@@ -40,7 +44,7 @@ xac_minh:
     - dieu: 5
       noi_dung: 'Thông tư có hiệu lực từ ngày 01-01-2025 đến hết ngày 31-12-2029.'
       sha256_pdf: 4111149d79c3c0cf8fd28f347a599841529c22b339f63898e3d88db595c5d896
-ghi_chu: 'Danh mục phế liệu tạm ngừng kinh doanh tạm nhập, tái xuất, chuyển khẩu (riêng các mã 3919, 3920, 3921, 3923.21, 3923.29 chỉ áp dụng đối với hàng hóa đã qua sử dụng): Điều 5 Thông tư ghi đến hết 31-12-2029, nhưng theo khoản 4 Điều 64 Nghị định 292/2026/NĐ-CP (hiệu lực từ 05-09-2026 thay thế NĐ 69/2018/NĐ-CP) thì các văn bản hướng dẫn NĐ 69/2018/NĐ-CP được tiếp tục thực hiện chuyển tiếp đến hết ngày 31-12-2026; sau 31-12-2026 cần đối chiếu văn bản mới của Bộ Công Thương theo khoản 3 Điều 13 Nghị định 292/2026/NĐ-CP.'
+ghi_chu: 'Đã hết hiệu lực từ 05-09-2026: điểm a khoản 2 Điều 6 Thông tư 41/2026/TT-BCT ngày 22-07-2026 (Công báo số 465 ngày 08-08-2026, hiệu lực từ 05-09-2026 đến hết 31-12-2029) bãi bỏ toàn bộ Thông tư 18/2024/TT-BCT và ban hành Danh mục phế liệu mới tại Phụ lục I kèm theo. Lô hàng đã làm thủ tục hải quan tạm nhập, chuyển khẩu trước ngày 05-09-2026 tiếp tục thực hiện chuyển tiếp theo Điều 5 TT 41/2026/TT-BCT.'
 toan_van:
   - raw/download/files.customs.gov.vn/18-2024-tt-bct.pdf
   - raw/ocr/18-2024-tt-bct.ocr.txt
