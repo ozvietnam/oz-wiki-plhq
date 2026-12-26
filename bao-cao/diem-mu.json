@@ -1,6 +1,6 @@
 {
   "ngay": "2026-12-26",
-  "tong": 3153,
+  "tong": 3154,
   "diem": [
     {
       "ma": "KHONG_TOAN_VAN",
@@ -10170,6 +10170,15 @@
       "muc_tieu": "258/TB-TCHQ/2019",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "SAP_HET_HIEU_LUC",
+      "muc": "Cao",
+      "tieuDe": "26/2025/TT-BKHCN hết hiệu lực ngày 2027-01-01",
+      "muc_tieu": "26/2025/TT-BKHCN",
+      "viec": "Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 26/2025/TT-BKHCN.",
+      "luong": "hieu-luc",
       "trongSo": 0
     },
     {
@@ -20606,7 +20615,7 @@
     {
       "ma": "THIEU_VBHN",
       "muc": "Vừa",
-      "tieuDe": "61/2020/QH14 đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất",
+      "tieuDe": "61/2020/QH14 đã bị sửa đổi 4 lần nhưng chưa có văn bản hợp nhất",
       "muc_tieu": "61/2020/QH14",
       "viec": "Tìm văn bản hợp nhất (VBHN) của 61/2020/QH14 trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 61/2020/QH14.",
       "luong": "nap-lam-sach",
@@ -23308,6 +23317,15 @@
       "muc": "Vừa",
       "tieuDe": "71/2026/TT-BCT có hiệu lực ngày 2027-01-08",
       "muc_tieu": "71/2026/TT-BCT",
+      "viec": "Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.",
+      "luong": "doc-hieu",
+      "trongSo": 0
+    },
+    {
+      "ma": "SAP_CO_HIEU_LUC",
+      "muc": "Vừa",
+      "tieuDe": "71/2026/TT-BKHCN có hiệu lực ngày 2027-01-01",
+      "muc_tieu": "71/2026/TT-BKHCN",
       "viec": "Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.",
       "luong": "doc-hieu",
       "trongSo": 0
@@ -26199,15 +26217,6 @@
       "muc_tieu": "QCVN 101:2020/BTTTT",
       "viec": "Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.",
       "luong": "do-tham",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 65/2026/TT-BCT nhưng sổ chưa có",
-      "muc_tieu": "65/2026/TT-BCT",
-      "viec": "Thêm vào sổ (wiki/sources/08-2023-tt-bct.md).",
-      "luong": "lien-ket-cheo",
       "trongSo": 0
     },
     {
