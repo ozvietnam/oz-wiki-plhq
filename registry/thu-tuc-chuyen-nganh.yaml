@@ -1672,36 +1672,42 @@ thu_tuc:
     cong_nsw:
       co_tren_nsw: true
       ma_tthc: null
-      ghi_chu: "Kiểm soát chặt chẽ giấy phép từng lần nhập khẩu, xuất khẩu và đối chiếu qua Cơ chế một cửa quốc gia theo Luật Phòng, chống ma túy 73/2021/QH14 và Nghị định 28/2026/NĐ-CP."
+      ghi_chu: "Kiểm soát chặt chẽ giấy phép từng lần nhập khẩu, xuất khẩu và đối chiếu qua Cơ chế một cửa quốc gia theo Luật Phòng, chống ma túy 120/2025/QH15, Nghị định 163/2026/NĐ-CP (hiệu lực 01/07/2026, thay thế 73/2021/QH14) và Nghị định 28/2026/NĐ-CP."
     hieu_luc_tu: '2026-01-19'
     het_hieu_luc_tu: null
     van_ban_chu_dao:
-      - so_hieu: 73/2021/QH14
+      - so_hieu: 120/2025/QH15
+        vai_tro: QUY_DINH_CHINH
+      - so_hieu: 163/2026/NĐ-CP
         vai_tro: QUY_DINH_CHINH
       - so_hieu: 28/2026/NĐ-CP
         vai_tro: DANH_MUC_HS
     ho_so_bat_buoc:
-      - id_dieu: vb:73-2021-qh14:d:17
-        so_hieu: 73/2021/QH14
-        dieu: '17'
-        tom_tat_thanh_phan: "Văn bản cho phép/giấy phép của cơ quan có thẩm quyền đối với hoạt động nhập khẩu, xuất khẩu, tạm nhập, tái xuất chất ma túy và tiền chất hợp pháp."
+      - id_dieu: vb:120-2025-qh15:d:18
+        so_hieu: 120/2025/QH15
+        dieu: '18'
+        tom_tat_thanh_phan: "Giấy phép nhập khẩu, xuất khẩu, tạm nhập, tái xuất, tạm xuất, tái nhập hoặc quá cảnh của cơ quan có thẩm quyền đối với chất ma túy, tiền chất và thuốc gây nghiện/hướng thần/tiền chất hợp pháp."
+      - id_dieu: vb:163-2026-nd-cp:d:32:k:1
+        so_hieu: 163/2026/NĐ-CP
+        dieu: '32'
+        tom_tat_thanh_phan: "Hồ sơ đề nghị cấp phép NK/XK chất ma túy, tiền chất gồm: Văn bản đề nghị Mẫu 05 Phụ lục II, bản sao chứng minh tư cách pháp nhân, thuyết minh mục đích kèm kế hoạch sử dụng, bản sao hợp đồng/đơn đặt hàng/hóa đơn thương mại, báo cáo sử dụng tồn trữ kỳ trước (kèm giấy phép nhập khẩu nước ngoài nếu xuất khẩu)."
       - id_dieu: vb:28-2026-nd-cp:d:2
         so_hieu: 28/2026/NĐ-CP
         dieu: '2'
-        tom_tat_thanh_phan: "Hồ sơ đề nghị nhập khẩu mẫu chất ma túy, tiền chất phục vụ mục đích quốc phòng, an ninh, giám định kỹ thuật hình sự, huấn luyện nghiệp vụ thuộc thẩm quyền quản lý của Bộ Công an."
+        tom_tat_thanh_phan: "Phân định thẩm quyền quản lý chất ma túy, tiền chất phục vụ nghiên cứu, kiểm nghiệm, giám định và mục đích quốc phòng, an ninh của Bộ Công an."
     thoi_han_giai_quyet:
-      so_ngay_lam_viec: null
-      don_vi: THEO_LOAI_HO_SO
-      mo_ta: "Theo quy định kiểm soát hoạt động hợp pháp liên quan đến ma túy của Chính phủ và Bộ Công an dẫn chiếu tại Điều 17, Điều 18 Luật Phòng, chống ma túy 73/2021/QH14."
-      id_dieu: vb:73-2021-qh14:d:17
-      so_hieu: 73/2021/QH14
-      dieu: '17'
+      so_ngay_lam_viec: 5
+      don_vi: NGAY_LAM_VIEC
+      mo_ta: "Tối đa 05 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ (12 ngày làm việc nếu phải thực hiện thông báo tiền xuất khẩu theo Điều 53 khoản 2 điểm b) theo Điều 32 khoản 2 điểm c, d Nghị định 163/2026/NĐ-CP."
+      id_dieu: vb:163-2026-nd-cp:d:32:k:2
+      so_hieu: 163/2026/NĐ-CP
+      dieu: '32'
     truong_hop_mien_giam:
       - loai_mien: PHAN_DINH_THAM_QUYEN_Y_TE_CONG_NGHIEP_THU_Y
-        dieu_kien: "Tiền chất dùng trong công nghiệp thực hiện giấy phép tại Bộ Công Thương; thuốc gây nghiện, hướng thần, tiền chất dùng làm thuốc cho người tại Bộ Y tế; dùng trong thú y tại Bộ Nông nghiệp và Môi trường theo Điều 2 Nghị định 28/2026/NĐ-CP."
-        id_dieu: vb:28-2026-nd-cp:d:2
-        so_hieu: 28/2026/NĐ-CP
-        dieu: '2'
+        dieu_kien: "Tiền chất dùng trong công nghiệp thực hiện giấy phép tại Bộ Công Thương; thuốc gây nghiện, hướng thần, tiền chất dùng làm thuốc cho người tại Bộ Y tế; dùng trong thú y, thức ăn chăn nuôi/thủy sản (từ 01/01/2027) tại Bộ Nông nghiệp và Môi trường theo Điều 27 Nghị định 163/2026/NĐ-CP và Điều 2 Nghị định 28/2026/NĐ-CP."
+        id_dieu: vb:163-2026-nd-cp:d:27:k:2
+        so_hieu: 163/2026/NĐ-CP
+        dieu: '27'
     danh_muc_ap_dung:
       - danh-muc/28-2026-nd-cp.csv
     so_hieu_danh_muc:
