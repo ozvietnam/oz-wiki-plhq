@@ -13,9 +13,14 @@ quan_he:
     - 31/2018/QH14
   sua_doi:
     - so_hieu: 84/2019/NĐ-CP
-      pham_vi: Sửa khoản 2 Điều 15, thay thế Mẫu số 07 và 08 Phụ lục I, bãi bỏ khoản 4 Điều 14 và điểm b khoản 3 Điều 16 về điều kiện sản xuất, buôn bán phân bón
+      pham_vi: Sửa khoản 2 Điều 15, thay thế Mẫu số 07 và 08 Phụ lục I về điều kiện sản xuất, buôn bán phân bón
       tu_ngay: '2022-12-31'
-      can_cu: Điều 1 và Điều 3 Nghị định 130/2022/NĐ-CP
+      can_cu: Điều 1 khoản 1, 4 và Điều 3 Nghị định 130/2022/NĐ-CP
+  bai_bo:
+    - so_hieu: 84/2019/NĐ-CP
+      pham_vi: khoản 4 Điều 14; điểm b khoản 3 Điều 16
+      tu_ngay: '2022-12-31'
+      can_cu: Điều 1 khoản 2, 3 và Điều 3 Nghị định 130/2022/NĐ-CP
 nguon:
   - url: https://vanban.chinhphu.vn/?pageid=27160&docid=207115
     truy_cap: '2026-12-27'
@@ -47,7 +52,7 @@ xac_minh:
     - dieu: 5
       noi_dung: Điều 5. Trách nhiệm thi hành Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phô trực thuộc trung ương, tô chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định nay.
       trang_pdf: 3
-ghi_chu: Đóng Issue
+ghi_chu: 'Đóng thẻ [miss] #1395: sửa đổi NĐ 84/2019/NĐ-CP (phân bón) và NĐ 94/2019/NĐ-CP (giống cây trồng, thay Mẫu 01.XK xuất khẩu giống cây trồng).'
 tu_khoa:
   - phan-bon
   - giong-cay-trong

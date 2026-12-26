@@ -16,6 +16,11 @@ quan_he:
       pham_vi: Sửa đổi, bổ sung 40 khoản tại Điều 1 và mẫu biểu Phụ lục tại Điều 2 (bổ sung hóa đơn thương mại điện tử xuất khẩu, nhà cung cấp nước ngoài, chứng từ khấu trừ thuế)
       tu_ngay: '2025-06-01'
       can_cu: Điều 1, Điều 2 và Điều 3 khoản 1 Nghị định 70/2025/NĐ-CP
+  bai_bo:
+    - so_hieu: 123/2020/NĐ-CP
+      pham_vi: khoản 10 Điều 3; điểm g khoản 4 Điều 9; khoản 2 Điều 33; Điều 37; khoản 2 Điều 50; Điều 51; khoản 3, khoản 4 Điều 52; khoản 5 Điều 53
+      tu_ngay: '2025-06-01'
+      can_cu: Điều 2 khoản 4 Nghị định 70/2025/NĐ-CP
 nguon:
   - url: https://vanban.chinhphu.vn/?pageid=27160&docid=213179
     truy_cap: '2026-12-27'
@@ -45,7 +50,7 @@ xac_minh:
       noi_dung: Điều 3. Hiệu lực và trách nhiệm thi hành 1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 6 năm 2025. 2. Bộ trưởng Bộ Tài chính hướng dẫn thi hành các khoản 3, khoản 6, khoản 7, khoản 11, khoản 18, khoản 37 và khoản 38 Điều 1 Nghị định này và các trường hợp khác theo yêu cầu quản lý.
       trang_pdf: 48
       sha256_pdf: f8df7fefe76f0a842c034c97065128c230c4eeba2ec573951c4fbc22e7ed0f52
-ghi_chu: Đóng Issue
+ghi_chu: 'Đóng thẻ [miss] #1366: sửa đổi, bổ sung NĐ 123/2020/NĐ-CP (hóa đơn thương mại điện tử xuất khẩu, chứng từ điện tử, Điều 57a trách nhiệm cơ quan hải quan); hết hiệu lực từ 01-07-2026 do NĐ 254/2026/NĐ-CP thay thế.'
 tu_khoa:
   - hoa-don-dien-tu
   - hoa-don-thuong-mai-dien-tu
