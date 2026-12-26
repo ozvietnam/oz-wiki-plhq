@@ -1020,6 +1020,34 @@ async function layLiveStore() {
     JSON.stringify({ dk2504: live2504.dieu_khoan_lien_quan, cas2804: live2804.can_kiem_cas, cas8517: live8517.can_kiem_cas }),
   );
 
+  // 11e. anh_xa_ahtn_cu (BO_TRO) hai chiều cho 03034900 -> 030349 (03034910 / 03034990) không trộn vào LUAT
+  const live03034900 = traChinhSachTheoMaHs(liveStore, '03034900', { limit: 10 });
+  const live03034910 = traChinhSachTheoMaHs(liveStore, '03034910', { limit: 10 });
+  const live03034990 = traChinhSachTheoMaHs(liveStore, '03034990', { limit: 10 });
+  t(
+    '(11e) traChinhSachTheoMaHs: anh_xa_ahtn_cu (BO_TRO) nối 03034900 -> 030349 trên cả 03034900 (chiều đi) và 03034910/03034990 (chiều ngược) tách bạch khỏi LUAT',
+    live03034900.canh_bao_ma.includes('03034900')
+      && live03034900.anh_xa_ahtn_cu?.lop_du_lieu === 'BO_TRO'
+      && live03034900.anh_xa_ahtn_cu?.chieu_di?.some((x) => x.ma_cu === '03034900' && x.hs_moi === '030349' && x.loai === 'tach_en2022_6s')
+      && [live03034910, live03034990].every((r) =>
+        r.ket_qua.length === 0
+        && r.anh_xa_ahtn_cu?.lop_du_lieu === 'BO_TRO'
+        && r.anh_xa_ahtn_cu?.chieu_nguoc?.some((x) =>
+          x.ma_cu === '03034900'
+          && x.hs_moi === '030349'
+          && x.pham_vi_khop === 'TIEN_TO_CHA'
+          && x.van_ban.some((v) => v.so_hieu === '01/2024/TT-BNNPTNT' && v.phien_ban_ahtn === 'AHTN_2022' && v.loai_tac_dong === 'KIEM_DICH_DONG_VAT'),
+        )
+        && r.nhom_theo_trang_thai.dang_ap_dung.length === 0
+        && r.canh_bao.some((cb) => cb.includes('03034900') && cb.includes('01/2024/TT-BNNPTNT') && cb.includes('BO_TRO')),
+      ),
+    JSON.stringify({
+      fw: live03034900.anh_xa_ahtn_cu,
+      r10: live03034910.anh_xa_ahtn_cu,
+      r90: live03034990.anh_xa_ahtn_cu,
+    }),
+  );
+
   // --- Test 12: Wave 36A OOS biên lao động nội địa ("trợ cấp thôi việc" != "chống trợ cấp") & suy thay thế từ ghi_chu khi thiếu quan_he_nguoc ---
   const oosLabor = hoiPhapLuat(
     liveStore,
