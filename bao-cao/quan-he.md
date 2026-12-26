@@ -1703,8 +1703,8 @@ flowchart LR
   n_18_2009_N__CP["18/2009/NĐ-CP<br/>hết hiệu lực"]
   n_169_2026_N__CP["169/2026/NĐ-CP<br/>còn hiệu lực"]
   n_128_2020_N__CP["128/2020/NĐ-CP<br/>hết hiệu lực"]
-  n_23_VBHN_BTC["23/VBHN-BTC<br/>hết hiệu lực"]
   n_102_2021_N__CP["102/2021/NĐ-CP<br/>còn hiệu lực"]
+  n_23_VBHN_BTC["23/VBHN-BTC<br/>hết hiệu lực"]
   n_26_2004_QH11["26/2004/QH11<br/>hết hiệu lực"]
   n_09_1998_QH10["09/1998/QH10<br/>hết hiệu lực"]
   n_282_2025_N__CP["282/2025/NĐ-CP<br/>còn hiệu lực"]
@@ -1741,7 +1741,8 @@ flowchart LR
   n_127_2013_N__CP -->|bãi bỏ toàn bộ từ 2013-12-15| n_97_2007_N__CP
   n_127_2013_N__CP -->|bãi bỏ toàn bộ từ 2013-12-15| n_18_2009_N__CP
   n_14_2021_N__CP -->|bãi bỏ điểm b khoản 7 Điều 20 từ 2021-04-20| n_90_2017_N__CP
-  n_169_2026_N__CP -->|thay thế toàn bộ| n_128_2020_N__CP
+  n_169_2026_N__CP -->|thay thế toàn bộ từ 2026-07-01| n_128_2020_N__CP
+  n_169_2026_N__CP -->|bãi bỏ Điều 2 (sửa đổi, bổ sung NĐ 128/2020/NĐ-CP trong lĩnh vực hải quan) từ 2026-07-01| n_102_2021_N__CP
   n_18_2009_N__CP -->|sửa đổi sửa đổi, bổ sung một số điều (Điều 1) từ 2009-05-01| n_97_2007_N__CP
   n_23_VBHN_BTC -->|hợp nhất| n_128_2020_N__CP
   n_23_VBHN_BTC -->|hợp nhất| n_102_2021_N__CP
