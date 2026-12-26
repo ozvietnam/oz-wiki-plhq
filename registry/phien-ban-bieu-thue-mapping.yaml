@@ -1,37 +1,39 @@
 # Mapping mã HS từ văn bản pháp luật cũ → biểu thuế EN2022
-# Ngày tạo: 2026-10-15 · Cập nhật: 2026-11-22 (114 → 137 mã, khép 70 → 0 điểm mù HS_KHONG_TON_TAI)
-# Tác giả: Hermes (Sếp Thắng) · Bổ sung Wave 16: ong-w16-ahtn-mapping
+# Ngày tạo: 2026-10-15 · Cập nhật: 2026-12-26 (137 mã; hậu kiểm #1328: mở rộng 03034900 → 030349 và soát 8 mã 28232600, 39072090, 49051000/9100/9900, 49119139/9190, 84433249)
+# Tác giả: Hermes (Sếp Thắng) · Bổ sung Wave 16: ong-w16-ahtn-mapping · Hậu kiểm #1328: 5060-agy
 # Nguồn: 137 mã HS trong văn bản pháp luật VN không có trong biểu thuế EN2022 (114 gốc + 23 mã từ 08/2023, 41/2019, 1182/QĐ-BCT)
 # Mapping: 100% thủ công đối chiếu Thông tư 31/2022/TT-BTC + nhu-cau/bieu-thue.json (demLa > 0)
 
 thong_tin:
   ngay_tao: "2026-10-15"
-  ngay_cap_nhat: "2026-11-22"
+  ngay_cap_nhat: "2026-12-26"
   so_ma: 137
   phien_ban_cu: "AHTN 2017 / Biểu thuế VN trước EN2022"
   phien_ban_moi: "EN2022 (TT 31/2022/TT-BTC)"
   nguon_xac_thuc: "Biểu thuế tax.json (hs-code-api) + TT 31/2022/TT-BTC + kiem-tra-ma-hs-2026.md"
-  canh_bao: "Mã cũ trong văn bản pháp luật VN có thể là mã AHTN 2017, lỗi đánh máy (3034/3094 thay vì 3004), hoặc phân nhóm đã bị tách/gộp trong EN2022"
+  canh_bao: "Mã cũ trong văn bản pháp luật VN có thể là mã AHTN 2017, lỗi đánh máy (3034/3094 thay vì 3004; 2823.26.00 thay vì 2835.26.00), hoặc phân nhóm đã bị tách/gộp trong EN2022"
 
 phan_loai:
-  tu_dong_6s: 48    # Tự động - cùng prefix 6 số, đổi 2 số cuối
+  tu_dong_6s: 44    # Tự động - cùng prefix 6 số, đổi 2 số cuối
   gom_6201: 14      # Phân nhóm 6201 (áo khoác nam) gộp
   gom_6202: 14      # Phân nhóm 6202 (áo khoác nữ) gộp
   gom_5703: 6       # Phân nhóm 5703 (thảm) gộp
   loi_danh_may_3034: 5  # "3034" thực ra là "3004" (thuốc, không phải cá)
   loi_danh_may_3094: 3  # "3094" thực ra là "3004"
-  don_le: 24        # Các mã đơn lẻ khác
-  chuyen_1_1_8s: 4  # Chuyển 1-1 sang đúng một mã 8 số EN2022 (8478.90.00, 8479.89.69/70, 9405.19.92)
-  tach_en2022_6s: 8 # Tách nhiều dòng 8 số trong cùng phân nhóm 6 số EN2022 (dùng prefix 6 số không thu hẹp)
+  don_le: 21        # Các mã đơn lẻ khác (gồm lỗi in 2823.26.00 → 2835.26.00 và INS 1521 3907.20.90 → 3907.29.90)
+  chuyen_1_1_8s: 10 # Chuyển 1-1 / gộp sang đúng một mã 8 số EN2022 (4905.20.00/90.00, 4911.91.99, 8443.32.40, 8478.90.00, 8479.89.69/70, 9405.19.92)
+  tach_en2022_6s: 9 # Tách nhiều dòng 8 số trong cùng phân nhóm 6 số EN2022 (dùng prefix 6 số không thu hẹp, gồm 030349)
   tach_en2022_4s: 11 # Tách nhiều phân nhóm 6 số trong cùng nhóm 4 số EN2022 (3603, 8517, 9405)
 
 mapping:
   "03034900":
-    hs_moi: "03034910"
-    loai: "tu_dong_6s"
+    hs_moi: "030349"
+    loai: "tach_en2022_6s"
+    ghi_chu: "AHTN 2017 (cá ngừ loại khác thuộc 0303.49; TT 01/2024/TT-BNNPTNT Phụ lục I Mục 5 CB 331+332 tr. 19 và Phụ lục II CB 337+338 tr. 90 TT 430 in nguyên văn 0303.49.00) → EN2022 (TT 31/2022/TT-BTC CB 523+524) tách thành 0303.49.10 (Cá ngừ bò Thunnus tonggol) và 0303.49.90 (Loại khác); dùng tiền tố 6 số 030349 để phủ đủ cả hai."
   "28232600":
-    hs_moi: "28230000"
+    hs_moi: "28352600"
     loai: "don_le"
+    ghi_chu: "Lỗi in trên Công báo số 629+630 ngày 12-04-2025 tr. 75 (PDF tr. 42) của TT 15/2024/TT-BYT tại STT 269 (INS 542: Bone phosphat / Bone phosphate): in nhầm nhóm 2835 thành 2823 (2823.26.00 không tồn tại; 2823.00.00 là Titan oxit đã có dòng riêng STT 43 INS 171). Đối chiếu TT 31/2022/TT-BTC (CB 527+528 tr. 93) và các muối calci phosphat cùng danh mục (INS 341/450): Bone phosphat thuộc đúng 2835.26.00 (Các phosphat khác của canxi)."
   "28389000":
     hs_moi: "29389000"
     loai: "don_le"
@@ -134,6 +136,7 @@ mapping:
   "39072090":
     hs_moi: "39072990"
     loai: "don_le"
+    ghi_chu: "Đối chiếu Công báo số 629+630 ngày 12-04-2025 tr. 87 (PDF tr. 54) của TT 15/2024/TT-BYT tại STT 378 (INS 1521: Polyethylen glycol / Polyethylene glycol, in mã AHTN 2017 là 3907.20.90) và TT 31/2022/TT-BTC (CB 531+532 tr. 92–93): EN2022 tách 3907.20 thành 3907.21.00 (Bis(polyoxyethylene) methylphosphonate) và 3907.29 (3907.29.10 PTMEG, 3907.29.90 Loại khác); Polyethylen glycol thuộc đúng 3907.29.90."
   "40151900":
     hs_moi: "401519"
     loai: "tach_en2022_6s"
@@ -163,20 +166,25 @@ mapping:
     loai: "tach_en2022_6s"
     ghi_chu: "AHTN 2017 (giấy cuốn thuốc lá loại khác thuộc 4813.90) → EN2022 tách thành 4813.90.91 (giấy bọc thuốc lá) và 4813.90.99 (loại khác); dùng 481390 để không bỏ sót 4813.90.91."
   "49051000":
-    hs_moi: "49052000"
-    loai: "don_le"
+    hs_moi: "49059000"
+    loai: "chuyen_1_1_8s"
+    ghi_chu: "AHTN 2017 (Quả địa cầu; TT 22/2018/TT-BTTTT Phụ lục II CB 107+108 tr. 9 & 09/VBHN-BTTTT CB 1233+1234 tr. 66) → EN2022 (TT 31/2022/TT-BTC CB 535+536 tr. 84–85) bỏ 4905.10.00 và gộp Quả địa cầu vào 4905.90.00 (- Loại khác, ĐVT kg/chiếc), không thuộc 4905.20.00 (- Dạng quyển)."
   "49059100":
     hs_moi: "49052000"
-    loai: "don_le"
+    loai: "chuyen_1_1_8s"
+    ghi_chu: "AHTN 2017 (Bản đồ/biểu đồ dạng quyển; TT 22/2018/TT-BTTTT Phụ lục II CB 107+108 tr. 10 & 09/VBHN-BTTTT CB 1233+1234 tr. 66) → EN2022 (TT 31/2022/TT-BTC CB 535+536 tr. 84) chuyển 1-1 sang 4905.20.00 (- Dạng quyển, ĐVT cuốn)."
   "49059900":
-    hs_moi: "49052000"
-    loai: "don_le"
+    hs_moi: "49059000"
+    loai: "chuyen_1_1_8s"
+    ghi_chu: "AHTN 2017 (Bản đồ/biểu đồ loại khác — dạng tờ rời, tờ gấp; TT 22/2018/TT-BTTTT Phụ lục II CB 107+108 tr. 10 & 09/VBHN-BTTTT CB 1233+1234 tr. 66) → EN2022 (TT 31/2022/TT-BTC CB 535+536 tr. 85) chuyển 1-1 sang 4905.90.00 (- Loại khác), không thuộc 4905.20.00 (- Dạng quyển)."
   "49119139":
     hs_moi: "49119199"
-    loai: "tu_dong_6s"
+    loai: "chuyen_1_1_8s"
+    ghi_chu: "AHTN 2017 (Tranh in và ảnh khác: Loại khác; TT 22/2018/TT-BTTTT Phụ lục II CB 107+108 tr. 10 & 09/VBHN-BTTTT CB 1233+1234 tr. 66) → EN2022 (TT 31/2022/TT-BTC CB 535+536 tr. 87) đổi số nhánh 4911.91.31/39 sang 4911.91.91/99; 4911.91.39 chuyển 1-1 sang 4911.91.99 (- - - Loại khác: - - - - Loại khác)."
   "49119190":
     hs_moi: "49119199"
-    loai: "tu_dong_6s"
+    loai: "chuyen_1_1_8s"
+    ghi_chu: "AHTN 2017 (Tranh, bản thiết kế và ảnh loại khác - - - Loại khác; TT 22/2018/TT-BTTTT Phụ lục II CB 107+108 tr. 10 & 09/VBHN-BTTTT CB 1233+1234 tr. 67, không bao gồm 4911.91.10 Bản thiết kế và 4911.91.21/91 Giải phẫu/thực vật học) → EN2022 (TT 31/2022/TT-BTC CB 535+536 tr. 87) chuyển sang 4911.91.99 (- - - Loại khác: - - - - Loại khác)."
   "51121100":
     hs_moi: "51121110"
     loai: "tu_dong_6s"
@@ -355,8 +363,9 @@ mapping:
     hs_moi: "84181099"
     loai: "don_le"
   "84433249":
-    hs_moi: "84433211"
-    loai: "tu_dong_6s"
+    hs_moi: "84433240"
+    loai: "chuyen_1_1_8s"
+    ghi_chu: "AHTN 2017 (Máy fax có khả năng kết nối máy xử lý dữ liệu tự động hoặc mạng — Loại khác; TT 11/2018/TT-BTTTT Phụ lục CB 1011+1012 PDF tr. 4) → EN2022 (TT 31/2022/TT-BTC CB 547+548 tr. 100) gộp 8443.32.41 và 8443.32.49 thành duy nhất 8443.32.40 (- - - Máy fax); sửa lỗi ánh xạ cũ trỏ nhầm 8443.32.11 (Máy in kim loại màu)."
   "84501200":
     hs_moi: "84501210"
     loai: "tu_dong_6s"
