@@ -761,6 +761,21 @@ t('sổ thật #1336/#1335: 01/2024 có 0 vi phạm kiemPhuLucDaBaiBo, 0 KTCL, 6
   && it44That?.dong.length === 3,
   JSON.stringify({ vp01That, ktcl01Count, tong01: it01That.dong.length, pl1Count, pl2Count, pl3Count, ma1335Ok, n27: it27That?.dong.length, n44: it44That?.dong.length }));
 
+const strayZeroTemp01 = it01That.dong.filter((o) => /(?:nhiệt\s+0\s+độ|độ\s*-?\s*0\s*18|lạnh\s+0\s+ở)/.test(o.dieu_kien || ''));
+const fixed18Temp01 = it01That.dong.filter((o) => /ở nhiệt độ -18°C$/.test(o.dieu_kien || ''));
+const spuriousPl2Kd = it01That.dong.filter((o) => o.phu_luc === 'Phụ lục II' && o.loai_tac_dong === 'KIEM_DICH_THUC_VAT' && ['09030000', '12113000', '12115000', '12116000', '12130000'].includes(o.ma_hs) && o.dieu_kien);
+const pl1_121120 = it01That.dong.filter((o) => o.phu_luc === 'Phụ lục I' && o.loai_tac_dong === 'KIEM_DICH_THUC_VAT' && ['12112010', '12112090'].includes(o.ma_hs));
+const pl2_2008_9 = it01That.dong.filter((o) => o.phu_luc === 'Phụ lục II' && o.loai_tac_dong === 'KIEM_TRA_ATTP' && (o.ma_hs === '20089930' || o.ma_hs === '20089990' || o.ma_hs.startsWith('2009')));
+const pl2_2309 = it01That.dong.filter((o) => o.phu_luc === 'Phụ lục II' && o.loai_tac_dong === 'KIEM_DICH_THUC_VAT' && ['23099011', '23099012', '23099013', '23099019'].includes(o.ma_hs));
+t('sổ thật 01/2024: chuẩn hóa 54 dòng -18°C, xóa 5 dòng Trừ thừa PL II và khớp đủ 33 dòng Trừ ở PL I/PL II theo Công báo',
+  strayZeroTemp01.length === 0
+  && fixed18Temp01.length === 54
+  && spuriousPl2Kd.length === 0
+  && pl1_121120.length === 2 && pl1_121120.every((o) => o.dieu_kien.includes('bao bì kín, có ghi nhãn'))
+  && pl2_2008_9.length === 27 && pl2_2008_9.every((o) => /^Trừ các sản phẩm .*Bộ Công Thương quản lý$/.test(o.dieu_kien || ''))
+  && pl2_2309.length === 4 && pl2_2309.every((o) => /^Trừ các chế phẩm được làm toàn bộ từ động vật/.test(o.dieu_kien || '')),
+  JSON.stringify({ strayZeroTemp01: strayZeroTemp01.length, fixed18Temp01: fixed18Temp01.length, spuriousPl2Kd, pl1_121120: pl1_121120.length, pl2_2008_9: pl2_2008_9.length, pl2_2309: pl2_2309.length }));
+
 function readFileSyncSafe(p) { try { return readFileSync(join(ROOT, p), 'utf8'); } catch { return null; } }
 function execSyncNode(cmd) { return execSync(cmd, { cwd: ROOT, encoding: 'utf8' }); }
 function existsSyncSafe(p) { try { return existsSync(join(ROOT, p)); } catch { return false; } }
