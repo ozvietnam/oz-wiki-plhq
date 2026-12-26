@@ -1850,6 +1850,9 @@ flowchart LR
   n_38_2018_TT_BTC["38/2018/TT-BTC<br/>hết hiệu lực"]
   n_62_2019_TT_BTC["62/2019/TT-BTC<br/>hết hiệu lực"]
   n_07_2021_TT_BTC["07/2021/TT-BTC<br/>hết hiệu lực"]
+  n_449_2026_N__CP["449/2026/NĐ-CP<br/>chưa có hiệu lực"]
+  n_31_2018_N__CP["31/2018/NĐ-CP<br/>còn hiệu lực"]
+  n_19_2026_NQ_CP["19/2026/NQ-CP<br/>hết hiệu lực một phần"]
   n_48_2015_TT_BCT["48/2015/TT-BCT<br/>còn hiệu lực"]
   n_48_2026_VBHN_BCT["48/2026/VBHN-BCT<br/>còn hiệu lực"]
   n_26_2018_TT_BCT["26/2018/TT-BCT<br/>hết hiệu lực"]
@@ -1902,6 +1905,8 @@ flowchart LR
   n_44_2025_TT_BCT -->|thay thế một phần (chấm dứt hiệu lực trừ trường hợp áp dụng chuyển tiếp theo khoản 3 Điều 36) từ 2025-08-22| n_31_2015_TT_BCT
   n_44_2025_TT_BCT -->|thay thế một phần (chấm dứt hiệu lực trừ trường hợp áp dụng chuyển tiếp theo khoản 3 Điều 36) từ 2025-08-22| n_07_2020_TT_BCT
   n_44_2025_TT_BCT -->|thay thế một phần (chấm dứt hiệu lực trừ trường hợp áp dụng chuyển tiếp theo khoản 3 Điều 36) từ 2025-08-22| n_02_2024_TT_BCT
+  n_449_2026_N__CP -->|thay thế toàn bộ Nghị định quy định chi tiết Luật Quản lý ngoại thương về xuất xứ hàng hóa từ 2027-07-01| n_31_2018_N__CP
+  n_449_2026_N__CP -->|bãi bỏ khoản 5, khoản 6 và khoản 7 điểm Đ Mục 1 Phụ lục III (về cắt giảm, phân cấp, đơn giản hóa thủ tục hành chính, điều kiện kinh doanh thuộc phạm vi quản lý của Bộ Công Thương) từ 2026-12-22| n_19_2026_NQ_CP
   n_48_2015_TT_BCT -->|sửa đổi sửa đổi Điều 3 về hiệu lực thi hành sang 20-12-2015 từ 2015-12-14| n_40_2015_TT_BCT
   n_48_2026_VBHN_BCT -->|hợp nhất| n_40_2025_TT_BCT
   n_48_2026_VBHN_BCT -->|hợp nhất| n_26_2026_TT_BCT
