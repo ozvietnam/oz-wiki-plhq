@@ -11,6 +11,12 @@ nhanh:
   - kiem-tra-chuyen-nganh/bxd
 quan_he:
   hop_nhat:
+    - so_hieu: 54/2024/TT-BGTVT
+      tu_ngay: '2026-09-16'
+      pham_vi: Thông tư gốc quy định trình tự, thủ tục chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường xe cơ giới, xe máy chuyên dùng, phụ tùng xe cơ giới trong nhập khẩu (HL 01-01-2025)
+    - so_hieu: 69/2025/TT-BXD
+      tu_ngay: '2026-09-16'
+      pham_vi: Thông tư quy định dán nhãn năng lượng phương tiện (bãi bỏ Điều 16, khoản 9 Điều 19 và Phụ lục XIX Thông tư 54/2024/TT-BGTVT từ 01-01-2026)
     - so_hieu: 71/2025/TT-BXD
       tu_ngay: '2026-09-16'
       pham_vi: Thông tư sửa đổi, bổ sung một số điều cắt giảm, đơn giản hóa TTHC lĩnh vực đăng kiểm thuộc Bộ Xây dựng (HL 31-12-2025)
@@ -23,7 +29,7 @@ nguon:
 toan_van: raw/download/datafiles.chinhphu.vn/80-2026-vbhn-tt-bxd.pdf
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (80-vbhn-bxd.signed.pdf, 111 trang, SHA-256 1556547f75a999879e201da3ec515f2c73c30fec4d2d9aef1e3e5341cb2c9331): xác thực ngày 16-09-2026 (ký số 17-09-2026); hợp nhất TT 54/2024/TT-BGTVT (chưa có trong sổ) với TT 69/2025/TT-BXD (chưa có trong sổ) và TT 71/2025/TT-BXD. Đang còn hiệu lực.'
+  pham_vi: 'Đã đối chiếu toàn văn PDF bậc A có lớp chữ trên datafiles.chinhphu.vn (80-vbhn-bxd.signed.pdf, 111 trang, SHA-256 1556547f75a999879e201da3ec515f2c73c30fec4d2d9aef1e3e5341cb2c9331): xác thực ngày 16-09-2026 (ký số 17-09-2026); hợp nhất TT 54/2024/TT-BGTVT với TT 69/2025/TT-BXD, TT 71/2025/TT-BXD và Chương III TT 45/2026/TT-BXD (đều đã mở mục riêng trong sổ). Đang còn hiệu lực.'
   hieu_luc_da_doi_chieu: true
   ngay: '2026-12-10'
   boi: antigravity@ozvietnam

@@ -1,0 +1,47 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 01/2025/TT-BKHCN
+loai: THONG_TU
+ten: Sửa đổi, bổ sung một số nội dung tại Phụ lục ban hành kèm theo Thông tư số 08/2021/TT-BTTTT ngày 14 tháng 10 năm 2021 của Bộ trưởng Bộ Thông tin và Truyền thông quy định Danh mục thiết bị vô tuyến điện được miễn giấy phép sử dụng tần số vô tuyến điện, điều kiện kỹ thuật và khai thác kèm theo
+co_quan: BKHCN
+ngay_ban_hanh: '2025-03-31'
+hieu_luc_tu: '2025-05-15'
+tinh_trang: CON_HIEU_LUC
+danh_muc_khong_ma_hs: Phụ lục I sửa đổi băng tần, công suất và tiêu chuẩn kỹ thuật tại Phụ lục 2, 10, 16 của Thông tư 08/2021/TT-BTTTT, không gắn mã HS.
+nhanh:
+  - kiem-tra-chuyen-nganh/bkhcn
+quan_he:
+  huong_dan:
+    - 42/2009/QH12
+    - 09/2022/QH15
+  sua_doi:
+    - so_hieu: 08/2021/TT-BTTTT
+      pham_vi: Phụ lục 2, Phụ lục 10 và Phụ lục 16
+      tu_ngay: '2025-05-15'
+      can_cu: Điều 1 và Điều 2 khoản 1 Thông tư 01/2025/TT-BKHCN
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=213351
+    truy_cap: '2026-12-27'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/4/01-bkhcn.pdf
+    truy_cap: '2026-12-27'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/01-2025-tt-bkhcn.pdf
+  - raw/ocr/01-2025-tt-bkhcn.ocr.txt
+  - wiki/sources/01-2025-tt-bkhcn.md
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=213351), ảnh scan bản gốc sao y (6 trang, SHA-256 2286ef01b8f50f45cea43952dc015a0841e21f864488dcb66c2a25b4d9a2fb5d, Bộ trưởng Nguyễn Mạnh Hùng ký ngày 31-03-2025) và OCR 6 trang (raw/ocr/01-2025-tt-bkhcn.ocr.txt): Điều 1 sửa đổi, bổ sung Phụ lục 2, 10 và 16 Thông tư 08/2021/TT-BTTTT; Điều 2 khoản 1 quy định có hiệu lực từ ngày 15-05-2025 (đã hợp nhất tại 01/VBHN-BKHCN ngày 04-06-2025). Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-27'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Sửa đổi, bổ sung một số nội dung tại các Phụ lục 2, 10 và 16 ban hành kèm theo Thông tư sô 08/2021/TT-BTTTT ngày 14 tháng 10 năm 2021 của Bộ trướng Bộ Thông tin và Truyền thông quy định Danh mục thiết bị vô tuyên điện được miễn giây phép sử dụng tân sô vô tuyên điện, điêu kiện kỹ thuật và khai thác kèm theo như Phụ lục I ban hành kèm theo Thông tư này.
+      trang_pdf: 1
+    - dieu: 2
+      noi_dung: Điều 2. Điều khoản thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày tháng f năm 2025. 2. Chánh Văn phòng, Cục trưởng Cục Tần số vô tuyến điện, Thủ trưởng các cơ quan, đơn vị thuộc Bộ Khoa học và Công nghệ và các tô chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này.
+      trang_pdf: 2
+ghi_chu: Văn bản sửa đổi trực tiếp Thông tư 08/2021/TT-BTTTT (cập nhật điều kiện băng tần Wi-Fi/6GHz/thiết bị cự ly ngắn).
+tu_khoa:
+  - tan-so-vo-tuyen
+  - mien-giay-phep-tan-so
+  - bkhcn

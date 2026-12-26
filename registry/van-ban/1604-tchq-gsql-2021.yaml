@@ -1,0 +1,38 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 1604/TCHQ-GSQL
+so_hieu_khac:
+  - 1604/TCHQ-GSQL/2021
+loai: CONG_VAN
+ten: Về việc Chứng từ chứng nhận xuất xứ hàng hóa trong EVFTA
+co_quan: TCHQ
+ngay_ban_hanh: '2021-04-08'
+hieu_luc_tu: '2021-04-08'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - xuat-xu-fta/quy-tac-xuat-xu
+  - xuat-xu-fta/hiep-dinh
+quan_he:
+  huong_dan:
+    - 38/2018/TT-BTC
+nguon:
+  - url: https://www.customs.gov.vn/index.jsp?pageId=3&id=60634&cid=1294
+    truy_cap: '2026-12-27'
+  - url: https://files.customs.gov.vn/van_ban_phap_luat/Lists/VanBanPhapLuat/Attachments/13834/CV16042021TCHQ.PDF
+    truy_cap: '2026-12-27'
+toan_van:
+  - raw/download/files.customs.gov.vn/1604-tchq-gsql-2021.pdf
+  - raw/ocr/1604-tchq-gsql-2021.ocr.txt
+  - wiki/sources/1604-tchq-gsql-2021.md
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu PDF bản gốc có chữ ký số Tổng cục Hải quan trên Cổng Hải quan (id=60634, 1 trang, SHA-256 83f51a33179a054d0dd6c6edaf990f7f2f6c457ab5500a48ac963bde049818cb, Phó Tổng cục trưởng Mai Xuân Thành ký ngày 08-04-2021) và OCR 1 trang (raw/ocr/1604-tchq-gsql-2021.ocr.txt): hướng dẫn chấp nhận nộp bổ sung chứng từ tự chứng nhận xuất xứ cấp thay thế/sửa chữa bản cấp lỗi theo khoản 4 Điều 7 Thông tư 38/2018/TT-BTC và cụm từ "Exporter Reference No..." khi khai mã số REX còn hiệu lực trong EVFTA. Chưa có văn bản riêng của Hải quan bãi bỏ; lưu ý Thông tư 38/2018/TT-BTC đã được thay thế bởi Thông tư 33/2023/TT-BTC từ 15-07-2023.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-27'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Đóng thẻ [miss] #1355: hướng dẫn xử lý chứng từ tự chứng nhận xuất xứ EVFTA cấp lỗi và cụm từ REX (văn bản cá biệt gửi DN; thông tư gốc 38/2018/TT-BTC sau này thay bởi 33/2023/TT-BTC).'
+tu_khoa:
+  - evfta
+  - rex
+  - xuat-xu
+  - cap-thay-the
+  - hai-quan
