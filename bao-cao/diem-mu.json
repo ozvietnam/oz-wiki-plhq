@@ -26366,9 +26366,9 @@
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "01/2024/TT-BNNPTNT: mã 44140000 (AHTN cũ) → đã ánh xạ sang 44141000 (don_le)",
+      "tieuDe": "01/2024/TT-BNNPTNT: mã 44140000 (AHTN cũ) → đã ánh xạ sang 4414 (tach_en2022_4s)",
       "muc_tieu": "01/2024/TT-BNNPTNT",
-      "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 3463 (\"Khung tranh, khung ảnh, khung gương bằng gỗ hoặc các sản phẩ\"). Đã ánh xạ sang hs_moi: 44141000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/01-2024-tt-bnnptnt.csv dòng 3463 (\"Khung tranh, khung ảnh, khung gương bằng gỗ hoặc các sản phẩ\"). Đã ánh xạ sang hs_moi: 4414 (loai: tach_en2022_4s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -26391,74 +26391,74 @@
       "trongSo": 0
     },
     {
-      "ma": "HS_AHTN_CU_DA_ANH_XA",
-      "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 29230090 (AHTN cũ) → đã ánh xạ sang 29224900 (don_le)",
+      "ma": "HS_KHONG_TON_TAI",
+      "muc": "Vừa",
+      "tieuDe": "09/2024/TT-BYT: mã 29230090 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 51 (\"Hydroxyurea — Các dạng\"). Đã ánh xạ sang hs_moi: 29224900 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 51 (\"Hydroxyurea — Các dạng\") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 33043900 (AHTN cũ) → đã ánh xạ sang 33049990 (don_le)",
+      "tieuDe": "09/2024/TT-BYT: mã 33043900 (AHTN cũ) → đã ánh xạ sang 30043900 (loi_danh_may_3304)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 401 (\"19 Nor-testosterone (tên gọi khác là Nandrolone) — Các dạng\"). Đã ánh xạ sang hs_moi: 33049990 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 401 (\"19 Nor-testosterone (tên gọi khác là Nandrolone) — Các dạng\"). Đã ánh xạ sang hs_moi: 30043900 (loai: loi_danh_may_3304) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 33042091 (AHTN cũ) → đã ánh xạ sang 33042000 (tu_dong_6s)",
+      "tieuDe": "09/2024/TT-BYT: mã 33042091 (AHTN cũ) → đã ánh xạ sang 30042091 (loi_danh_may_3304)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 402 (\"Amifloxacin — Dạng uống hoặc dạng mỡ\"). Đã ánh xạ sang hs_moi: 33042000 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 402 (\"Amifloxacin — Dạng uống hoặc dạng mỡ\"). Đã ánh xạ sang hs_moi: 30042091 (loai: loi_danh_may_3304) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 33042099 (AHTN cũ) → đã ánh xạ sang 33042000 (tu_dong_6s)",
+      "tieuDe": "09/2024/TT-BYT: mã 33042099 (AHTN cũ) → đã ánh xạ sang 30042099 (loi_danh_may_3304)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 403 (\"Amifloxacin — Các dạng khác\"). Đã ánh xạ sang hs_moi: 33042000 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 403 (\"Amifloxacin — Các dạng khác\"). Đã ánh xạ sang hs_moi: 30042099 (loai: loi_danh_may_3304) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 33049099 (AHTN cũ) → đã ánh xạ sang 33049990 (don_le)",
+      "tieuDe": "09/2024/TT-BYT: mã 33049099 (AHTN cũ) → đã ánh xạ sang 30049099 (loi_danh_may_3304)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 404 (\"Azathioprine — Các dạng\"). Đã ánh xạ sang hs_moi: 33049990 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 404 (\"Azathioprine — Các dạng\"). Đã ánh xạ sang hs_moi: 30049099 (loai: loi_danh_may_3304) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 33042099 (AHTN cũ) → đã ánh xạ sang 33042000 (tu_dong_6s)",
+      "tieuDe": "09/2024/TT-BYT: mã 33042099 (AHTN cũ) → đã ánh xạ sang 30042099 (loi_danh_may_3304)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 452 (\"Nadifloxacin — Các dạng khác\"). Đã ánh xạ sang hs_moi: 33042000 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 452 (\"Nadifloxacin — Các dạng khác\"). Đã ánh xạ sang hs_moi: 30042099 (loai: loi_danh_may_3304) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 33049099 (AHTN cũ) → đã ánh xạ sang 33049990 (don_le)",
+      "tieuDe": "09/2024/TT-BYT: mã 33049099 (AHTN cũ) → đã ánh xạ sang 30049099 (loi_danh_may_3304)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 453 (\"Nifuratel — Các dạng\"). Đã ánh xạ sang hs_moi: 33049990 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 453 (\"Nifuratel — Các dạng\"). Đã ánh xạ sang hs_moi: 30049099 (loai: loi_danh_may_3304) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 39042099 (AHTN cũ) → đã ánh xạ sang 39041099 (don_le)",
+      "tieuDe": "09/2024/TT-BYT: mã 39042099 (AHTN cũ) → đã ánh xạ sang 30042099 (don_le)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 466 (\"Norvancomycin — Các dạng khác\"). Đã ánh xạ sang hs_moi: 39041099 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 466 (\"Norvancomycin — Các dạng khác\"). Đã ánh xạ sang hs_moi: 30042099 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -26501,18 +26501,18 @@
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 29339090 (AHTN cũ) → đã ánh xạ sang 29331100 (don_le)",
+      "tieuDe": "09/2024/TT-BYT: mã 29339090 (AHTN cũ) → đã ánh xạ sang 29339990 (don_le)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 976 (\"Fluconazole — Các dạng\"). Đã ánh xạ sang hs_moi: 29331100 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 976 (\"Fluconazole — Các dạng\"). Đã ánh xạ sang hs_moi: 29339990 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 35101090 (AHTN cũ) → đã ánh xạ sang 35069900 (don_le)",
+      "tieuDe": "09/2024/TT-BYT: mã 35101090 (AHTN cũ) → đã ánh xạ sang 35051090 (don_le)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1044 (\"Hydroxyethyl Starch — Các dạng\"). Đã ánh xạ sang hs_moi: 35069900 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1044 (\"Hydroxyethyl Starch — Các dạng\"). Đã ánh xạ sang hs_moi: 35051090 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -26582,18 +26582,18 @@
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 29352100 (AHTN cũ) → đã ánh xạ sang 29351000 (don_le)",
+      "tieuDe": "09/2024/TT-BYT: mã 29352100 (AHTN cũ) → đã ánh xạ sang 29362100 (loi_danh_may_2935)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1387 (\"Retinyl acetat — Các dạng\"). Đã ánh xạ sang hs_moi: 29351000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1387 (\"Retinyl acetat — Các dạng\"). Đã ánh xạ sang hs_moi: 29362100 (loai: loi_danh_may_2935) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 29352300 (AHTN cũ) → đã ánh xạ sang 29351000 (don_le)",
+      "tieuDe": "09/2024/TT-BYT: mã 29352300 (AHTN cũ) → đã ánh xạ sang 29362300 (loi_danh_may_2935)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1389 (\"Riboflavin — Các dạng\"). Đã ánh xạ sang hs_moi: 29351000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1389 (\"Riboflavin — Các dạng\"). Đã ánh xạ sang hs_moi: 29362300 (loai: loi_danh_may_2935) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -26618,54 +26618,54 @@
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 29339900 (AHTN cũ) → đã ánh xạ sang 29339910 (tu_dong_6s)",
+      "tieuDe": "09/2024/TT-BYT: mã 29339900 (AHTN cũ) → đã ánh xạ sang 29339990 (don_le)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1448 (\"Sulbutiamine — Các dạng\"). Đã ánh xạ sang hs_moi: 29339910 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1448 (\"Sulbutiamine — Các dạng\"). Đã ánh xạ sang hs_moi: 29339990 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "luong": "danh-muc-hs",
+      "trongSo": 0
+    },
+    {
+      "ma": "HS_KHONG_TON_TAI",
+      "muc": "Vừa",
+      "tieuDe": "09/2024/TT-BYT: mã 29239990 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]",
+      "muc_tieu": "09/2024/TT-BYT",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1497 (\"Tofisopam — Các dạng\") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 29239990 (AHTN cũ) → đã ánh xạ sang 29224900 (don_le)",
+      "tieuDe": "09/2024/TT-BYT: mã 29352800 (AHTN cũ) → đã ánh xạ sang 29362800 (loi_danh_may_2935)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1497 (\"Tofisopam — Các dạng\"). Đã ánh xạ sang hs_moi: 29224900 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1544 (\"Vitamin E (tocoferol) — Các dạng\"). Đã ánh xạ sang hs_moi: 29362800 (loai: loi_danh_may_2935) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 29352800 (AHTN cũ) → đã ánh xạ sang 29351000 (don_le)",
+      "tieuDe": "09/2024/TT-BYT: mã 29352900 (AHTN cũ) → đã ánh xạ sang 29362900 (loi_danh_may_2935)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1544 (\"Vitamin E (tocoferol) — Các dạng\"). Đã ánh xạ sang hs_moi: 29351000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1545 (\"Vitamin H (Biotine) — Các dạng\"). Đã ánh xạ sang hs_moi: 29362900 (loai: loi_danh_may_2935) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 29352900 (AHTN cũ) → đã ánh xạ sang 29351000 (don_le)",
+      "tieuDe": "09/2024/TT-BYT: mã 29352900 (AHTN cũ) → đã ánh xạ sang 29362900 (loi_danh_may_2935)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1545 (\"Vitamin H (Biotine) — Các dạng\"). Đã ánh xạ sang hs_moi: 29351000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1546 (\"Vitamin K — Các dạng\"). Đã ánh xạ sang hs_moi: 29362900 (loai: loi_danh_may_2935) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 29352900 (AHTN cũ) → đã ánh xạ sang 29351000 (don_le)",
+      "tieuDe": "09/2024/TT-BYT: mã 29352900 (AHTN cũ) → đã ánh xạ sang 29362900 (loi_danh_may_2935)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1546 (\"Vitamin K — Các dạng\"). Đã ánh xạ sang hs_moi: 29351000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
-      "luong": "danh-muc-hs",
-      "trongSo": 0
-    },
-    {
-      "ma": "HS_AHTN_CU_DA_ANH_XA",
-      "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 29352900 (AHTN cũ) → đã ánh xạ sang 29351000 (don_le)",
-      "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1547 (\"Vitamin PP (Nicotinamid) — Các dạng\"). Đã ánh xạ sang hs_moi: 29351000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1547 (\"Vitamin PP (Nicotinamid) — Các dạng\"). Đã ánh xạ sang hs_moi: 29362900 (loai: loi_danh_may_2935) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -26679,11 +26679,11 @@
       "trongSo": 0
     },
     {
-      "ma": "HS_AHTN_CU_DA_ANH_XA",
-      "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 30022090 (AHTN cũ) → đã ánh xạ sang 30021210 (don_le)",
+      "ma": "HS_KHONG_TON_TAI",
+      "muc": "Vừa",
+      "tieuDe": "09/2024/TT-BYT: mã 30022090 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1654 (\"Aminosalicylate natri — Các dạng\"). Đã ánh xạ sang hs_moi: 30021210 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1654 (\"Aminosalicylate natri — Các dạng\") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -26699,18 +26699,18 @@
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 30344951 (AHTN cũ) → đã ánh xạ sang 30044919 (loi_danh_may_3034)",
+      "tieuDe": "09/2024/TT-BYT: mã 30344951 (AHTN cũ) → đã ánh xạ sang 30044951 (loi_danh_may_3034)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1726 (\"Berberin — Dạng uống\"). Đã ánh xạ sang hs_moi: 30044919 (loai: loi_danh_may_3034) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1726 (\"Berberin — Dạng uống\"). Đã ánh xạ sang hs_moi: 30044951 (loai: loi_danh_may_3034) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 30344959 (AHTN cũ) → đã ánh xạ sang 30044919 (loi_danh_may_3034)",
+      "tieuDe": "09/2024/TT-BYT: mã 30344959 (AHTN cũ) → đã ánh xạ sang 30044959 (loi_danh_may_3034)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1727 (\"Berberin — Dạng khác\"). Đã ánh xạ sang hs_moi: 30044919 (loai: loi_danh_may_3034) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1727 (\"Berberin — Dạng khác\"). Đã ánh xạ sang hs_moi: 30044959 (loai: loi_danh_may_3034) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -26726,45 +26726,45 @@
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 30343290 (AHTN cũ) → đã ánh xạ sang 30043210 (loi_danh_may_3034)",
+      "tieuDe": "09/2024/TT-BYT: mã 30343290 (AHTN cũ) → đã ánh xạ sang 30043290 (loi_danh_may_3034)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1729 (\"Betamethasone — Các dạng\"). Đã ánh xạ sang hs_moi: 30043210 (loai: loi_danh_may_3034) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1729 (\"Betamethasone — Các dạng\"). Đã ánh xạ sang hs_moi: 30043290 (loai: loi_danh_may_3034) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 33045099 (AHTN cũ) → đã ánh xạ sang 33049990 (don_le)",
+      "tieuDe": "09/2024/TT-BYT: mã 33045099 (AHTN cũ) → đã ánh xạ sang 30045099 (loi_danh_may_3304)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1804 (\"Calcifediol — Các dạng\"). Đã ánh xạ sang hs_moi: 33049990 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1804 (\"Calcifediol — Các dạng\"). Đã ánh xạ sang hs_moi: 30045099 (loai: loi_danh_may_3304) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 33045099 (AHTN cũ) → đã ánh xạ sang 33049990 (don_le)",
+      "tieuDe": "09/2024/TT-BYT: mã 33045099 (AHTN cũ) → đã ánh xạ sang 30045099 (loi_danh_may_3304)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1805 (\"Calcipotriol — Các dạng\"). Đã ánh xạ sang hs_moi: 33049990 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1805 (\"Calcipotriol — Các dạng\"). Đã ánh xạ sang hs_moi: 30045099 (loai: loi_danh_may_3304) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 30942091 (AHTN cũ) → đã ánh xạ sang 30042099 (loi_danh_may_3094)",
+      "tieuDe": "09/2024/TT-BYT: mã 30942091 (AHTN cũ) → đã ánh xạ sang 30042091 (loi_danh_may_3094)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1839 (\"Cefalotin — Dạng uống hoặc dạng mỡ\"). Đã ánh xạ sang hs_moi: 30042099 (loai: loi_danh_may_3094) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1839 (\"Cefalotin — Dạng uống hoặc dạng mỡ\"). Đã ánh xạ sang hs_moi: 30042091 (loai: loi_danh_may_3094) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 30942091 (AHTN cũ) → đã ánh xạ sang 30042099 (loi_danh_may_3094)",
+      "tieuDe": "09/2024/TT-BYT: mã 30942091 (AHTN cũ) → đã ánh xạ sang 30042091 (loi_danh_may_3094)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1877 (\"Ceftibuten — Dạng uống hoặc dạng mỡ\"). Đã ánh xạ sang hs_moi: 30042099 (loai: loi_danh_may_3094) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1877 (\"Ceftibuten — Dạng uống hoặc dạng mỡ\"). Đã ánh xạ sang hs_moi: 30042091 (loai: loi_danh_may_3094) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -26780,9 +26780,9 @@
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 30942091 (AHTN cũ) → đã ánh xạ sang 30042099 (loi_danh_may_3094)",
+      "tieuDe": "09/2024/TT-BYT: mã 30942091 (AHTN cũ) → đã ánh xạ sang 30042091 (loi_danh_may_3094)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1879 (\"Ceftriaxone — Dạng uống hoặc dạng mỡ\"). Đã ánh xạ sang hs_moi: 30042099 (loai: loi_danh_may_3094) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 1879 (\"Ceftriaxone — Dạng uống hoặc dạng mỡ\"). Đã ánh xạ sang hs_moi: 30042091 (loai: loi_danh_may_3094) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -26798,18 +26798,18 @@
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 30949055 (AHTN cũ) → đã ánh xạ sang 30049099 (loi_danh_may_3094)",
+      "tieuDe": "09/2024/TT-BYT: mã 30949055 (AHTN cũ) → đã ánh xạ sang 30049055 (loi_danh_may_3094)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 2004 (\"Dexchlorpeniramine — Dạng dầu xoa bóp\"). Đã ánh xạ sang hs_moi: 30049099 (loai: loi_danh_may_3094) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 2004 (\"Dexchlorpeniramine — Dạng dầu xoa bóp\"). Đã ánh xạ sang hs_moi: 30049055 (loai: loi_danh_may_3094) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
     {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
-      "tieuDe": "09/2024/TT-BYT: mã 30349089 (AHTN cũ) → đã ánh xạ sang 30049099 (loi_danh_may_3034)",
+      "tieuDe": "09/2024/TT-BYT: mã 30349089 (AHTN cũ) → đã ánh xạ sang 30049089 (loi_danh_may_3034)",
       "muc_tieu": "09/2024/TT-BYT",
-      "viec": "danh-muc/09-2024-tt-byt.csv dòng 2043 (\"Diltiazem — Các dạng\"). Đã ánh xạ sang hs_moi: 30049099 (loai: loi_danh_may_3034) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/09-2024-tt-byt.csv dòng 2043 (\"Diltiazem — Các dạng\"). Đã ánh xạ sang hs_moi: 30049089 (loai: loi_danh_may_3034) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
@@ -27084,11 +27084,11 @@
       "trongSo": 0
     },
     {
-      "ma": "HS_AHTN_CU_DA_ANH_XA",
-      "muc": "Thấp",
-      "tieuDe": "16/2026/TT-BNV: mã 84188610 (AHTN cũ) → đã ánh xạ sang 84181099 (don_le)",
+      "ma": "HS_KHONG_TON_TAI",
+      "muc": "Vừa",
+      "tieuDe": "16/2026/TT-BNV: mã 84188610 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]",
       "muc_tieu": "16/2026/TT-BNV",
-      "viec": "danh-muc/16-2026-tt-bnv.csv dòng 42 (\"Hệ thống lạnh sử dụng môi chất lạnh nhóm B1; B2L; B2; B3; A2\"). Đã ánh xạ sang hs_moi: 84181099 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
+      "viec": "danh-muc/16-2026-tt-bnv.csv dòng 42 (\"Hệ thống lạnh sử dụng môi chất lạnh nhóm B1; B2L; B2; B3; A2\") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).",
       "luong": "danh-muc-hs",
       "trongSo": 0
     },
