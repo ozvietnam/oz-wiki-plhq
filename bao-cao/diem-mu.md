@@ -1,31 +1,32 @@
 # Báo cáo điểm mù — 2026-12-26
 
-Tổng 3145 điểm: **16 cao**, 47 vừa, 3082 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3153 điểm: **19 cao**, 49 vừa, 3085 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
 | Nhóm | Mức | Số điểm | Luồng việc |
 |---|---|---|---|
-| Sắp hết hiệu lực (≤60 ngày) | Cao | 15 | `hieu-luc` |
+| Sắp hết hiệu lực (≤60 ngày) | Cao | 18 | `hieu-luc` |
 | Văn bản hướng dẫn mất gốc | Cao | 1 | `hieu-luc` |
-| Sắp có hiệu lực (≤60 ngày) | Vừa | 20 | `doc-hieu` |
+| Sắp có hiệu lực (≤60 ngày) | Vừa | 22 | `doc-hieu` |
 | Mã HS trong bảng không có trong biểu thuế | Vừa | 16 | `danh-muc-hs` |
 | THIEU_VBHN | Vừa | 8 | `nap-lam-sach` |
 | Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A | Vừa | 2 | `truy-vet-nguon` |
 | Wiki nhắc văn bản chưa đăng ký | Vừa | 1 | `lien-ket-cheo` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
 | TB-TCHQ cá biệt chưa đối chiếu nguồn A | Thấp | 1367 | `tb-tchq` |
-| Mã HS AHTN cũ đã ánh xạ sang biểu thuế EN2022 | Thấp | 199 | `danh-muc-hs` |
-| Văn bản của cơ quan đã sáp nhập | Thấp | 40 | `do-tham` |
+| Mã HS AHTN cũ đã ánh xạ sang biểu thuế EN2022 | Thấp | 200 | `danh-muc-hs` |
+| Văn bản của cơ quan đã sáp nhập | Thấp | 42 | `do-tham` |
 | Hiệu lực chưa đối chiếu nguồn A | Thấp | 38 | `hieu-luc` |
 | Chưa có nguồn chính thống | Thấp | 34 | `truy-vet-nguon` |
 | Biểu thuế Tổng cục còn coi là hiện hành nhưng sổ ghi hết/tạm ngưng — cần văn bản thay | Thấp | 20 | `hieu-luc` |
 | Chưa có toàn văn | Thấp | 14 | `nap-lam-sach` |
 | HS_API đã chặn săn — chờ nguồn A / số hiệu đúng (không săn lặp) | Thấp | 3 | `hieu-luc` |
 
-## Sắp hết hiệu lực (≤60 ngày) (15)
+## Sắp hết hiệu lực (≤60 ngày) (18)
 
 - [ ] **03/2024/TT-BYT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 03/2024/TT-BYT.
+- [ ] **03/VBHN-BCT hết hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 03/VBHN-BCT.
 - [ ] **08/2017/TT-BNNPTNT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 08/2017/TT-BNNPTNT.
 - [ ] **11/2018/TT-BTTTT hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 11/2018/TT-BTTTT.
 - [ ] **12/2018/TT-BCT hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 12/2018/TT-BCT.
@@ -35,23 +36,27 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **204/2025/QH15 hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 204/2025/QH15.
 - [ ] **22/2023/TT-BNNPTNT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 22/2023/TT-BNNPTNT.
 - [ ] **24/2018/TT-BNNPTNT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 24/2018/TT-BNNPTNT.
+- [ ] **24/2025/NĐ-CP hết hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 24/2025/NĐ-CP.
 - [ ] **26/2025/TT-BNNMT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 26/2025/TT-BNNMT.
 - [ ] **43/2026/NQ-CP hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 43/2026/NQ-CP.
 - [ ] **51/2019/NĐ-CP hết hiệu lực ngày 2027-01-05** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 51/2019/NĐ-CP.
 - [ ] **72/2026/NĐ-CP hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 72/2026/NĐ-CP.
 - [ ] **84/2025/TT-BNNMT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 84/2025/TT-BNNMT.
+- [ ] **98/2020/NĐ-CP hết hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 98/2020/NĐ-CP.
 
 ## Văn bản hướng dẫn mất gốc (1)
 
 - [ ] **05/2019/TT-BKHCN hướng dẫn văn bản đã hết hiệu lực (43/2017/NĐ-CP)** — Kiểm tra văn bản này còn được áp dụng không (thường hết hiệu lực theo văn bản gốc), hoặc đã có văn bản hướng dẫn mới.
 
-## Sắp có hiệu lực (≤60 ngày) (20)
+## Sắp có hiệu lực (≤60 ngày) (22)
 
 - [ ] **154/2026/TT-BTC có hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
+- [ ] **16/2026/TT-BNG có hiệu lực ngày 2027-02-06** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **372/2026/NĐ-CP có hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **415/2026/NĐ-CP có hiệu lực ngày 2027-01-05** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **419/2026/NĐ-CP có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **439/2026/NĐ-CP có hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
+- [ ] **444/2026/NĐ-CP có hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **448/2026/NĐ-CP có hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **45/2026/TT-BYT có hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **56/2026/TT-BYT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
@@ -195,7 +200,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **1049/TB-TCHQ/2019: TB-TCHQ tình trạng "CHUA_XAC_MINH" chưa đối chiếu nguồn A** — Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.
 - … và 1327 điểm khác (xem bao-cao/diem-mu.json)
 
-## Mã HS AHTN cũ đã ánh xạ sang biểu thuế EN2022 (199)
+## Mã HS AHTN cũ đã ánh xạ sang biểu thuế EN2022 (200)
 
 - [ ] **01/2024/TT-BNNPTNT: mã 03034900 (AHTN cũ) → đã ánh xạ sang 03034910 (tu_dong_6s)** — danh-muc/01-2024-tt-bnnptnt.csv dòng 492 ("Cá, đông lạnh, trừ phi-lê cá (fillets) và các loại thịt cá k"). Đã ánh xạ sang hs_moi: 03034910 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
 - [ ] **01/2024/TT-BNNPTNT: mã 44129990 (AHTN cũ) → đã ánh xạ sang 44129900 (tu_dong_6s)** — danh-muc/01-2024-tt-bnnptnt.csv dòng 3461 ("Gỗ dán, tấm gỗ dán veneer và các loại gỗ ghép tương tự: Loại"). Đã ánh xạ sang hs_moi: 44129900 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
@@ -237,9 +242,9 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **09/2024/TT-BYT: mã 30349099 (AHTN cũ) → đã ánh xạ sang 30049099 (loi_danh_may_3034)** — danh-muc/09-2024-tt-byt.csv dòng 1725 ("Benzyl benzoate — Các dạng"). Đã ánh xạ sang hs_moi: 30049099 (loai: loi_danh_may_3034) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
 - [ ] **09/2024/TT-BYT: mã 30344951 (AHTN cũ) → đã ánh xạ sang 30044919 (loi_danh_may_3034)** — danh-muc/09-2024-tt-byt.csv dòng 1726 ("Berberin — Dạng uống"). Đã ánh xạ sang hs_moi: 30044919 (loai: loi_danh_may_3034) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
 - [ ] **09/2024/TT-BYT: mã 30344959 (AHTN cũ) → đã ánh xạ sang 30044919 (loi_danh_may_3034)** — danh-muc/09-2024-tt-byt.csv dòng 1727 ("Berberin — Dạng khác"). Đã ánh xạ sang hs_moi: 30044919 (loai: loi_danh_may_3034) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- … và 159 điểm khác (xem bao-cao/diem-mu.json)
+- … và 160 điểm khác (xem bao-cao/diem-mu.json)
 
-## Văn bản của cơ quan đã sáp nhập (40)
+## Văn bản của cơ quan đã sáp nhập (42)
 
 - [ ] **03/2024/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
 - [ ] **04/2023/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
@@ -256,6 +261,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **1340/BTNMT-KSONMT (Bộ Tài nguyên và Môi trường) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
 - [ ] **1357/QĐ-TCHQ (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
 - [ ] **139/TXNK-CST (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
+- [ ] **15/2020/TT-BTTTT (Bộ Thông tin và Truyền thông) còn ghi hiệu lực — cơ quan đã sáp nhập vào BKHCN** — Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.
 - [ ] **15/2023/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
 - [ ] **1586/TXNK-TGHQ (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
 - [ ] **16/2022/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
@@ -280,7 +286,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **6156/TCHQ-GSQL (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
 - [ ] **778/QĐ-BNN-TT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
 - [ ] **787/TCHQ-TXNK (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
-- [ ] **969/HQHCM-TXNK (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
+- … và 2 điểm khác (xem bao-cao/diem-mu.json)
 
 ## Hiệu lực chưa đối chiếu nguồn A (38)
 
