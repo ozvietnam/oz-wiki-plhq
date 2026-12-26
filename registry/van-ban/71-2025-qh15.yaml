@@ -1,0 +1,70 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 71/2025/QH15
+loai: LUAT
+ten: Luật Công nghiệp công nghệ số
+co_quan: QH
+ngay_ban_hanh: '2025-06-14'
+hieu_luc_tu: '2026-01-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - quan-ly-ngoai-thuong/hang-da-qua-su-dung
+  - hai-quan/thu-tuc
+quan_he:
+  sua_doi:
+    - so_hieu: 61/2020/QH14
+      pham_vi: Thay thế cụm từ "khu công nghệ thông tin tập trung" bằng "khu công nghệ số tập trung" tại Điều 36a
+      tu_ngay: '2026-01-01'
+      can_cu: Điều 49 khoản 5 điểm d và Điều 50 khoản 1 Luật 71/2025/QH15
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=214609
+    truy_cap: '2026-12-27'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/71qh15.signed.pdf
+    truy_cap: '2026-12-27'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/71-2025-qh15.pdf
+  - raw/ocr/71-2025-qh15.ocr.txt
+  - wiki/sources/71-2025-qh15.md
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF ký số bậc A (raw/download/datafiles.chinhphu.vn/71-2025-qh15.pdf, 28 trang, SHA-256 b80b983f152d364e0e3299d20ef967cb646df5d75d02caff661d1dd88ae8df51; OCR raw/ocr/71-2025-qh15.ocr.txt): Quốc hội thông qua ngày 14-06-2025; gồm 6 Chương / 51 Điều; hiệu lực chung từ 01-01-2026, riêng các Điều 11, 28 và 29 có hiệu lực từ 01-07-2025 (Điều 50 khoản 1–2). Điều 49 sửa đổi, bãi bỏ một số điều của các luật liên quan (trong sổ hiện có 61/2020/QH14 — đã hết hiệu lực từ 01-03-2026 theo 143/2025/QH15).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-27'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh 1. Luật này quy định về phat trién công nghiệp công nghệ số, công nghiệp bán dẫn, trí tuệ nhân tạo, tài sản số, quyền và trách nhiệm của cơ quan, tổ chức, cá nhân có liên quan. 2. Luật này không điều chỉnh hoạt động công nghiệp công nghệ số chỉ phục vụ mục đích quốc phòng, an ninh, hoạt động cơ yếu dé bảo vệ thông tin bí mật nhà nước.
+      trang_pdf: 1
+    - dieu: 2
+      noi_dung: 'Điều 2. Đối tượng áp dung Luật này áp dụng đối với cơ quan, tổ chức, cá nhân trong: nước và ngoài nước tham gia hoặc có liên quan đến công nghiệp công nghệ số tại Việt Nam.'
+      trang_pdf: 1
+    - dieu: 3
+      noi_dung: Điều 3. Giải thích từ ngữ 1. Cong nghệ số ' là tập hợp các phương pháp khoa học, quy trình công nghệ, công cụ kỹ thuật đê sản xuất, truyền đưa, thu thập, xử lý, lưu trữ, trao đổi thông tin, dữ liệu số và số hoá thé giới thực.
+      trang_pdf: 1
+    - dieu: 10
+      noi_dung: Điều 10. Bảo dam an toàn, an ninh mạng trong hoạt động công nghiệp công nghệ số Cơ quan, tổ chức, cá nhân tham gia hoặc có liên quan đến hoạt động công nghiệp công nghệ số phải tuân thủ quy định của pháp luật về an toàn thông tin mạng, an ninh mạng, pháp luật vê dữ liệu, dữ liệu cá nhân và pháp luật khác có liên quan.
+      trang_pdf: 5
+    - dieu: 17
+      noi_dung: Điều 17. Phát triển cơ sở nghiên cứu và phát triển công nghệ số 1. Bộ, cơ quan ngang Bộ, chính quyền địa phương ưu tiên đầu tư thành lập và phát triển các cơ sở thực hiện hoạt động nghiên cứu và phát triển, đổi mới sáng tạo công nghệ số trong các ngành, lĩnh vực, địa bàn thuộc phạm vi, nhiệm vụ, quyền hạn được phân công phù hợp với mục tiêu phát triển kinh tế - xã hội, định hướng phát triển công nghiệp công nghệ số từng thời kỳ.
+      trang_pdf: 8
+    - dieu: 23
+      noi_dung: 'Điều 23. Công nhận khu chúc năng là khu công nghệ số tập trung 1. Khu chức năng đang có hoạt động công nghiệp công nghệ số được xem xét công nhận là khu công nghệ số tập trung khi đáp ứng các tiêu chí sau: a) Phù hợp với định hướng, mục tiêu của quy hoạch ngành quốc gia có liên quan đến khu công nghệ số tập trung và quy hoạch tỉnh; b) Đáp ứng các tiêu chí về chức năng, quy mô diện tích, quy hoạch xây đựng, nhân lực của khu công nghệ sô tập trung.'
+      trang_pdf: 13
+    - dieu: 30
+      noi_dung: 'Điều 30. Hoạt động phát triển thị trường cho doanh nghiệp công nghệ số 1. Hoạt động phát triển thị trường cho doanh nghiệp công nghệ số: a) Cung cấp thông tin thị trường, nhu cầu, xu hướng phát triển của công nghệ, tiêu chuẩn và các chuỗi cung ứng quốc tế về sản phẩm, dịch vụ công nghệ số;'
+      trang_pdf: 16
+    - dieu: 36
+      noi_dung: Điều 36. Nguyên tac phát triển công nghiệp bán dẫn 1. Phát triển công nghiệp bán dẫn với trọng tâm là phát triển sản phẩm chip bán dân có tính đột phá trong các ngành, lĩnh vực; liên két chặt chẽ với hệ sinh thái bán dân toàn câu, bao gồm các công đoạn nghiên cứu, thiết kê, sản xuat, đóng gói, kiêm thử.
+      trang_pdf: 20
+    - dieu: 43
+      noi_dung: 'Điều 43. Quản lý hệ thống trí tuệ nhân tạo 1. Hệ thống trí tuệ nhân tạo rủi ro cao là hệ thống trí tuệ nhân tạo trong một số trường hợp sử dụng có khả năng gay ra rủi ro, tổn hại nghiêm trọng tới sức khỏe con người, quyên con người, quyền công dân, quyền và lợi ích hợp pháp của tô chức, cá nhân, lợi ích công cộng và trật tự, an toàn xã hội, trừ một trong các trường hợp sau:'
+      trang_pdf: 24
+    - dieu: 50
+      noi_dung: Điều 50. Hiệu lực thi hành 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026, trừ trường hợp quy định tại khoản 2 Điều này. 2. Các điều 11, 28 và 29 của Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2025.
+      trang_pdf: 28
+ghi_chu: Đóng Issue
+tu_khoa:
+  - cong-nghiep-cong-nghe-so
+  - ban-dan
+  - hang-da-qua-su-dung
+  - dncx
+  - doanh-nghiep-uu-tien

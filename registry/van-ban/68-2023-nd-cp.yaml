@@ -1,0 +1,51 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 68/2023/NĐ-CP
+loai: NGHI_DINH
+ten: Sửa đổi, bổ sung một số điều của Nghị định số 115/2022/NĐ-CP ngày 30 tháng 12 năm 2022 của Chính phủ ban hành Biểu thuế xuất khẩu ưu đãi, Biểu thuế nhập khẩu ưu đãi đặc biệt của Việt Nam để thực hiện Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương giai đoạn 2022 - 2027
+co_quan: CP
+ngay_ban_hanh: '2023-09-07'
+hieu_luc_tu: '2023-09-07'
+het_hieu_luc_tu: '2027-12-31'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - thue/bieu-thue
+  - xuat-xu-fta/hiep-dinh/cptpp
+quan_he:
+  sua_doi:
+    - so_hieu: 115/2022/NĐ-CP
+      pham_vi: Bổ sung khoản 4a, 4b, 4c Điều 4; sửa điểm a khoản 5 Điều 4; bổ sung khoản 6a, 6b, 6c Điều 5; sửa điểm b khoản 7 Điều 5 để áp dụng lộ trình thuế suất CPTPP cho Malaysia, Chile và Brunei Darussalam
+      tu_ngay: '2023-09-07'
+      can_cu: Điều 1 và Điều 2 khoản 1 Nghị định 68/2023/NĐ-CP
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=208602
+    truy_cap: '2026-12-27'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/9/68-cp.signed.pdf
+    truy_cap: '2026-12-27'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/68-2023-nd-cp.pdf
+  - raw/ocr/68-2023-nd-cp.ocr.txt
+  - wiki/sources/68-2023-nd-cp.md
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF ký số bậc A (raw/download/datafiles.chinhphu.vn/68-2023-nd-cp.pdf, 5 trang, SHA-256 db2f8f015a8116a56ef3c6a16116735a7fa09e059a2a996461e678614dd91f26; OCR raw/ocr/68-2023-nd-cp.ocr.txt) và khoản 2 Điều 2 Nghị định 13/2025/NĐ-CP: Phó Thủ tướng Lê Minh Khái ký ban hành ngày 07-09-2023; có hiệu lực từ ngày ký (07-09-2023) đến hết ngày 31-12-2027; quy định xử lý tiền thuế nộp thừa hồi tố đối với tờ khai đăng ký từ 29-11-2022 (Malaysia), 21-02-2023 (Chile) và 12-07-2023 (Brunei).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-27'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Sửa đối, bd sung một số điều của Nghị định số 115/2022/NĐ-CP ngày 30 tháng 12 năm 2022 của Chính phủ ban hành Biểu thuế xuất khẩu ưu đãi, Biểu thuế nhập khẩu ưu đãi đặc biệt của Việt Nam dé thực hiện Hiệp định Đối tác Toàn diện và Tiến bộ xuyên Thái Bình Dương giai đoạn 2022 - 2027 1. Bồ sung khoản 4a, 4b và 4c vào sau khoản 4 Điều 4 như sau:'
+      trang_pdf: 1
+    - dieu: 2
+      noi_dung: Điều 2. Hiệu lực thi hành 1. Nghị định này có hiệu lực thi hành ké từ ngày ký ban hành. 2. Đối với các tờ khai hải quan của hàng hóa xuất khẩu từ Việt Nam vào Ma-lay-xi-a hoặc nhập khâu vào Việt Nam từ Ma-lay-xi-a đăng ký từ ngày 29 thang 11 năm 2022 đến trước ngày Nghị định mày có hiệu lực thi hành, nếu đáp ứng đủ các điều kiện để được hưởng thuế xuất khẩu ưu đãi, thuế nhập khẩu ưu đãi đặc biệt quy định tại Nghị định số 115/2022/NĐ- CP ngày 30
+      trang_pdf: 4
+    - dieu: 3
+      noi_dung: Điều 3. Trách nhiệm thi hành Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các tô chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định nay.
+      trang_pdf: 5
+ghi_chu: Đóng Issue
+tu_khoa:
+  - cptpp
+  - bieu-thue
+  - thue-xk-nk
+  - malaysia
+  - chile
+  - brunei

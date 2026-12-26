@@ -1,0 +1,54 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 70/2025/NĐ-CP
+loai: NGHI_DINH
+ten: Sửa đổi, bổ sung một số điều của Nghị định số 123/2020/NĐ-CP ngày 19 tháng 10 năm 2020 của Chính phủ quy định về hóa đơn, chứng từ
+co_quan: CP
+ngay_ban_hanh: '2025-03-20'
+hieu_luc_tu: '2025-06-01'
+het_hieu_luc_tu: '2026-07-01'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - thue/luat-thue
+  - hai-quan/thu-tuc
+quan_he:
+  sua_doi:
+    - so_hieu: 123/2020/NĐ-CP
+      pham_vi: Sửa đổi, bổ sung 40 khoản tại Điều 1 và mẫu biểu Phụ lục tại Điều 2 (bổ sung hóa đơn thương mại điện tử xuất khẩu, nhà cung cấp nước ngoài, chứng từ khấu trừ thuế)
+      tu_ngay: '2025-06-01'
+      can_cu: Điều 1, Điều 2 và Điều 3 khoản 1 Nghị định 70/2025/NĐ-CP
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=213179
+    truy_cap: '2026-12-27'
+  - url: https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-70-2025-nd-cp-44623.htm
+    truy_cap: '2026-12-27'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/3/44623/55799-1-2025613-61470-2025-nd-cp.pdf
+    truy_cap: '2026-12-27'
+toan_van:
+  - raw/download/congbaocdn.chinhphu.vn/70-2025-nd-cp.pdf
+  - wiki/sources/70-2025-nd-cp.md
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF lớp chữ Công báo số 613+614 ngày 02-04-2025 bậc A (raw/download/congbaocdn.chinhphu.vn/70-2025-nd-cp.pdf, 79 trang, SHA-256 f8df7fefe76f0a842c034c97065128c230c4eeba2ec573951c4fbc22e7ed0f52) và Điều 43 khoản 2 điểm c Nghị định 254/2026/NĐ-CP: Phó Thủ tướng Hồ Đức Phớc ký ban hành ngày 20-03-2025; có hiệu lực từ 01-06-2025 (Điều 3 khoản 1); đã hết hiệu lực toàn bộ từ ngày 01-07-2026 do bị Nghị định 254/2026/NĐ-CP thay thế.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-27'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Sửa đổi, bổ sung một số điều của Nghị định số 123/2020/NĐ-CP ngày 19 tháng 10 năm 2020 của Chính phủ quy định về hóa đơn, chứng từ 1. Bổ sung điểm e vào khoản 1 Điều 2 như sau:'
+      trang_pdf: 1
+      sha256_pdf: f8df7fefe76f0a842c034c97065128c230c4eeba2ec573951c4fbc22e7ed0f52
+    - dieu: 2
+      noi_dung: Điều 2. Sửa đổi, bổ sung một số mẫu tại Phụ lục ban hành kèm theo Nghị định số 123/2020/NĐ-CP, bãi bỏ một số quy định của Nghị định số 123/2020/NĐ-CP 1. Bổ sung Mẫu số 01/BK-ĐCTT, Mẫu số 01/TH-DT, Mẫu số 04/SS-CTĐT vào Phụ lục IA; bổ sung Mẫu số 01/TB-NSD vào Phụ lục IB ban hành kèm theo Nghị định này.
+      trang_pdf: 47
+      sha256_pdf: f8df7fefe76f0a842c034c97065128c230c4eeba2ec573951c4fbc22e7ed0f52
+    - dieu: 3
+      noi_dung: Điều 3. Hiệu lực và trách nhiệm thi hành 1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 6 năm 2025. 2. Bộ trưởng Bộ Tài chính hướng dẫn thi hành các khoản 3, khoản 6, khoản 7, khoản 11, khoản 18, khoản 37 và khoản 38 Điều 1 Nghị định này và các trường hợp khác theo yêu cầu quản lý.
+      trang_pdf: 48
+      sha256_pdf: f8df7fefe76f0a842c034c97065128c230c4eeba2ec573951c4fbc22e7ed0f52
+ghi_chu: Đóng Issue
+tu_khoa:
+  - hoa-don-dien-tu
+  - hoa-don-thuong-mai-dien-tu
+  - chung-tu-dien-tu
+  - xuat-khau
+  - het-hieu-luc
