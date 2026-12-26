@@ -1,6 +1,6 @@
 # Cây văn bản pháp luật XNK — 2026-12-26
 
-3700 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3706 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -3496,7 +3496,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 
 ### Giấy phép, hạn ngạch, hàng cấm, tạm ngừng `quan-ly-ngoai-thuong/giay-phep`
 
-89 văn bản, 69 chưa hết hiệu lực.
+93 văn bản, 73 chưa hết hiệu lực.
 
 - 🔵 [16/2026/TT-BNG](../registry/van-ban/16-2026-tt-bng.yaml) — Quy định thủ tục cấp Giấy phép nhập cảnh thi thể, hài cốt, tro cốt về Việt Nam
 - 🔵 [194/2026/TT-BCA](../registry/van-ban/194-2026-tt-bca.yaml) — Ban hành quy chuẩn kỹ thuật quốc gia về an toàn trong sản xuất, kinh doanh, bảo quản, vận chuyển, sử dụng và tiêu hủy pháo hoa, pháo hoa nổ; danh mục pháo hoa, pháo hoa nổ
@@ -3522,8 +3522,11 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [02/2026/TT-BCT](../registry/van-ban/02-2026-tt-bct.yaml) — Quy định một số biện pháp thi hành Luật Hóa chất và Nghị định số 25/2026/NĐ-CP của Chính phủ quy định chi tiết và biện pháp để tổ chức, hướng dẫn thi hành một số điều của Luật Hóa chất về phát triển ngành công nghiệp hóa chất và an toàn, an ninh hóa chất
 - 🟢 [02/2026/TT-BNNMT](../registry/van-ban/02-2026-tt-bnnmt.yaml) — Quy định về đăng kiểm viên tàu cá; bảo đảm an toàn kỹ thuật; đăng ký, xóa đăng ký tàu cá, tàu công vụ thủy sản, tàu phục vụ nuôi trồng thủy sản; treo cờ và đánh dấu tàu cá, tàu phục vụ nuôi trồng thủy sản; nhập khẩu tàu cá; phân loại cảng cá; công bố mở, đóng cảng cá
 - 🟢 [85/2025/TT-BNNMT](../registry/van-ban/85-2025-tt-bnnmt.yaml) — Quy định về quản lý loài nguy cấp, quý, hiếm, loài động vật rừng thông thường và thực thi Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp
+- 🟢 [332/2025/NĐ-CP](../registry/van-ban/332-2025-nd-cp.yaml) — Quy định chi tiết và biện pháp thi hành một số điều của Luật Năng lượng nguyên tử về bảo đảm an toàn bức xạ, an toàn, an ninh, thanh sát hạt nhân, thông báo, khai báo, cấp phép, thanh tra, kiểm tra về an toàn bức xạ và hạt nhân, ứng phó sự cố bức xạ, sự cố hạt nhân và bồi thường thiệt hại hạt nhân
 - 🟢 [120/2025/QH15](../registry/van-ban/120-2025-qh15.yaml) — Luật Phòng, chống ma túy
+- 🟢 [94/2025/QH15](../registry/van-ban/94-2025-qh15.yaml) — Luật Năng lượng nguyên tử
 - 🟡 [38/2025/TT-BCT](../registry/van-ban/38-2025-tt-bct.yaml) — Sửa đổi, bổ sung một số quy định về phân cấp thực hiện thủ tục hành chính trong các lĩnh vực thuộc phạm vi quản lý của Bộ Công Thương
+- 🟢 [08/2025/TT-BNNMT](../registry/van-ban/08-2025-tt-bnnmt.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 01/2022/TT-BTNMT ngày 07 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành Luật Bảo vệ môi trường về ứng phó với biến đổi khí hậu
 - 🟡 [146/2025/NĐ-CP](../registry/van-ban/146-2025-nd-cp.yaml) — Quy định về phân quyền, phân cấp trong lĩnh vực công nghiệp và thương mại
 - 🟢 [119/2025/NĐ-CP](../registry/van-ban/119-2025-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 06/2022/NĐ-CP ngày 07 tháng 01 năm 2022 của Chính phủ quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn
 - 🟢 [18/2025/TT-BCT](../registry/van-ban/18-2025-tt-bct.yaml) — Sửa đổi, bổ sung, bãi bỏ một số quy định tại các Thông tư quy định về kinh doanh xăng dầu
@@ -3551,6 +3554,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [QCVN 1:2023/BKHCN](../registry/van-ban/qcvn-1-2023-bkhcn.yaml) — Quy chuẩn kỹ thuật quốc gia về xăng, nhiên liệu điêzen và nhiên liệu sinh học (QCVN 01:2022/BKHCN và Sửa đổi 01:2026 QCVN 01:2022/BKHCN)
 - 🟢 [10/2022/TT-BTTTT](../registry/van-ban/10-2022-tt-btttt.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 13/2018/TT-BTTTT ngày 15/10/2018 của Bộ trưởng Bộ Thông tin và Truyền thông quy định Danh mục sản phẩm an toàn thông tin mạng nhập khẩu theo giấy phép và trình tự, thủ tục, hồ sơ cấp Giấy phép nhập khẩu sản phẩm an toàn thông tin mạng
 - ⚫ [22/2022/NĐ-CP](../registry/van-ban/22-2022-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 32/2012/NĐ-CP ngày 12 tháng 4 năm 2012 của Chính phủ về quản lý xuất khẩu, nhập khẩu văn hóa phẩm không nhằm mục đích kinh doanh _(hết hiệu lực 2023-01-01)_
+- 🟡 [01/2022/TT-BTNMT](../registry/van-ban/01-2022-tt-btnmt.yaml) — Quy định chi tiết thi hành Luật Bảo vệ môi trường về ứng phó với biến đổi khí hậu
 - 🟡 [06/2022/NĐ-CP](../registry/van-ban/06-2022-nd-cp.yaml) — Quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn
 - 🟢 [125/2021/TT-BCA](../registry/van-ban/125-2021-tt-bca.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn trong sản xuất, kinh doanh, bảo quản, sử dụng và tiêu hủy pháo hoa, pháo hoa nổ; Danh mục pháo hoa, pháo hoa nổ; Danh mục chi tiết mã số HS pháo hoa, pháo hoa nổ _(hết hiệu lực 2027-06-22)_
 - 🟢 [23/2021/TT-BCT](../registry/van-ban/23-2021-tt-bct.yaml) — Quy định về danh mục chủng loại, tiêu chuẩn chất lượng khoáng sản xuất khẩu do Bộ Công Thương quản lý
@@ -3971,7 +3975,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Danh mục thuộc Bộ Nông nghiệp và Môi trường `kiem-tra-chuyen-nganh/bnnmt`
 
-125 văn bản, 91 chưa hết hiệu lực.
+127 văn bản, 93 chưa hết hiệu lực.
 
 - 🟢 [213/2026/VBHN-LQ-VPQH](../registry/van-ban/213-2026-vbhn-lq-vpqh.yaml) — Luật Thủy sản (hợp nhất)
 - 🔵 [89/2026/TT-BNNMT](../registry/van-ban/89-2026-tt-bnnmt.yaml) — Quy định về quản lý thuốc thú y
@@ -4016,6 +4020,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🟢 [12/2025/TT-BNNMT](../registry/van-ban/12-2025-tt-bnnmt.yaml) — Quy định phân cấp, phân định thẩm quyền quản lý nhà nước trong lĩnh vực trồng trọt và bảo vệ thực vật
 - 🟡 [16/2025/TT-BNNMT](../registry/van-ban/16-2025-tt-bnnmt.yaml) — Quy định về phân quyền, phân cấp, phân định thẩm quyền quản lý nhà nước và một số nội dung trong lĩnh vực lâm nghiệp và kiểm lâm _(hết hiệu lực 2027-01-15)_
 - 🟢 [17/2025/TT-BNNMT](../registry/van-ban/17-2025-tt-bnnmt.yaml) — Quy định về phân cấp quản lý nhà nước trong lĩnh vực quản lý chất lượng nông lâm sản và thủy sản
+- 🟢 [08/2025/TT-BNNMT](../registry/van-ban/08-2025-tt-bnnmt.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 01/2022/TT-BTNMT ngày 07 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành Luật Bảo vệ môi trường về ứng phó với biến đổi khí hậu
 - 🟡 [131/2025/NĐ-CP](../registry/van-ban/131-2025-nd-cp.yaml) — Quy định phân định thẩm quyền của chính quyền địa phương 02 cấp trong lĩnh vực quản lý nhà nước của Bộ Nông nghiệp và Môi trường
 - 🟡 [136/2025/NĐ-CP](../registry/van-ban/136-2025-nd-cp.yaml) — Quy định phân quyền, phân cấp trong lĩnh vực nông nghiệp và môi trường
 - 🟢 [119/2025/NĐ-CP](../registry/van-ban/119-2025-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 06/2022/NĐ-CP ngày 07 tháng 01 năm 2022 của Chính phủ quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn
@@ -4042,6 +4047,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - ⚫ [45/2022/NĐ-CP](../registry/van-ban/45-2022-nd-cp.yaml) — Quy định về xử phạt vi phạm hành chính trong lĩnh vực bảo vệ môi trường _(hết hiệu lực 2026-11-14)_
 - 🟡 [01/2022/TT-BNNPTNT](../registry/van-ban/01-2022-tt-bnnptnt.yaml) — Sửa đổi, bổ sung một số Thông tư trong lĩnh vực thủy sản
 - 🟡 [02/2022/TT-BTNMT](../registry/van-ban/02-2022-tt-btnmt.yaml) — Quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường
+- 🟡 [01/2022/TT-BTNMT](../registry/van-ban/01-2022-tt-btnmt.yaml) — Quy định chi tiết thi hành Luật Bảo vệ môi trường về ứng phó với biến đổi khí hậu
 - 🟡 [06/2022/NĐ-CP](../registry/van-ban/06-2022-nd-cp.yaml) — Quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn
 - ⚫ [16/2021/TT-BNNPTNT](../registry/van-ban/16-2021-tt-bnnptnt.yaml) — Ban hành Danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý của Bộ Nông nghiệp và Phát triển nông thôn _(hết hiệu lực 2026-07-01)_
 - 🟡 [02/VBHN-BNNPTNT/2021](../registry/van-ban/02-vbhn-bnnptnt-2021.yaml) — Thông tư quy định về quản lý thuốc thú y
@@ -4101,7 +4107,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Danh mục thuộc Bộ Khoa học và Công nghệ `kiem-tra-chuyen-nganh/bkhcn`
 
-43 văn bản, 36 chưa hết hiệu lực.
+45 văn bản, 38 chưa hết hiệu lực.
 
 - 🔵 [415/2026/NĐ-CP](../registry/van-ban/415-2026-nd-cp.yaml) — Quy định xử phạt vi phạm hành chính trong lĩnh vực khoa học và công nghệ
 - 🔵 [71/2026/TT-BKHCN](../registry/van-ban/71-2026-tt-bkhcn.yaml) — Quy định việc nhập khẩu hàng hóa thuộc Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu và thực hiện hoạt động gia công hàng hóa thuộc Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu cho thương nhân nước ngoài để tiêu thụ ở nước ngoài
@@ -4118,8 +4124,10 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🟢 [56/2025/TT-BKHCN](../registry/van-ban/56-2025-tt-bkhcn.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn và tương thích điện từ đối với sản phẩm chiếu sáng bằng công nghệ LED
 - 🟢 [59/2025/TT-BKHCN](../registry/van-ban/59-2025-tt-bkhcn.yaml) — Quy định về bảo đảm an toàn bức xạ và ứng phó sự cố bức xạ và hạt nhân
 - 🟢 [QCVN 19:2025/BKHCN](../registry/van-ban/qcvn-19-2025-bkhcn.yaml) — Quy chuẩn kỹ thuật quốc gia về an toàn và tương thích điện từ đối với sản phẩm chiếu sáng bằng công nghệ LED (ban hành kèm theo Thông tư số 56/2025/TT-BKHCN)
+- 🟢 [332/2025/NĐ-CP](../registry/van-ban/332-2025-nd-cp.yaml) — Quy định chi tiết và biện pháp thi hành một số điều của Luật Năng lượng nguyên tử về bảo đảm an toàn bức xạ, an toàn, an ninh, thanh sát hạt nhân, thông báo, khai báo, cấp phép, thanh tra, kiểm tra về an toàn bức xạ và hạt nhân, ứng phó sự cố bức xạ, sự cố hạt nhân và bồi thường thiệt hại hạt nhân
 - ⚫ [29/2025/TT-BKHCN](../registry/van-ban/29-2025-tt-bkhcn.yaml) — Quy định Danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn lĩnh vực công nghệ thông tin và viễn thông thuộc trách nhiệm quản lý của Bộ Khoa học và Công nghệ _(hết hiệu lực 2026-07-01)_
 - 🟢 [26/2025/TT-BKHCN](../registry/van-ban/26-2025-tt-bkhcn.yaml) — Quy định việc nhập khẩu hàng hóa thuộc Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu và thực hiện hoạt động gia công hàng hóa thuộc Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu cho thương nhân nước ngoài để tiêu thụ ở nước ngoài _(hết hiệu lực 2027-01-01)_
+- 🟢 [94/2025/QH15](../registry/van-ban/94-2025-qh15.yaml) — Luật Năng lượng nguyên tử
 - ⚫ [10/2024/TT-BKHCN](../registry/van-ban/10-2024-tt-bkhcn.yaml) — Danh mục sản phẩm, hàng hoá thuộc trách nhiệm quản lý của Bộ KH&CN (cũ) _(hết hiệu lực 2026-07-01)_
 - 🟡 [367/QĐ-BKHCN](../registry/van-ban/367-qd-bkhcn-2024.yaml) — Về việc sửa đổi, bổ sung nhóm sản phẩm chiếu sáng bằng công nghệ LED tại mục 10 Phụ lục ban hành kèm theo Quyết định số 2711/QĐ-BKHCN ngày 30/12/2022 của Bộ trưởng Bộ Khoa học và Công nghệ về việc công bố sản phẩm, hàng hóa nhóm 2 thuộc trách nhiệm quản lý của Bộ Khoa học và Công nghệ
 - 🟡 [24/2023/QH15](../registry/van-ban/24-2023-qh15.yaml) — Luật Viễn thông
@@ -4247,7 +4255,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Chống bán phá giá, chống trợ cấp, tự vệ `phong-ve-thuong-mai/chong-ban-pha-gia`
 
-45 văn bản, 26 chưa hết hiệu lực.
+47 văn bản, 27 chưa hết hiệu lực.
 
 - 🟢 [3334/QĐ-BCT](../registry/van-ban/3334-qd-bct-2026.yaml) — Điều tra áp dụng biện pháp chống bán phá giá đối với một số sản phẩm polyethylene terephthalate (PET) có xuất xứ từ Cộng hòa nhân dân Trung Hoa
 - 🟢 [3316/QĐ-BCT](../registry/van-ban/3316-qd-bct-2026.yaml) — Không rà soát việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm nhôm có xuất xứ từ Cộng hòa nhân dân Trung Hoa
@@ -4255,10 +4263,12 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🟢 [2927/QĐ-BCT](../registry/van-ban/2927-qd-bct-2026.yaml) — Về kết quả rà soát lần thứ nhất việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm cáp thép dự ứng lực có xuất xứ từ Ma-lai-xi-a, Vương quốc Thái Lan và Cộng hòa nhân dân Trung Hoa _(hết hiệu lực 2030-01-29)_
 - 🟢 [2652/QĐ-BCT](../registry/van-ban/2652-qd-bct-2026.yaml) — Về kết quả rà soát cuối kỳ việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm sợi dài làm từ polyester có xuất xứ từ Cộng hòa Nhân dân Trung Hoa, Cộng hòa Ấn Độ, Cộng hòa In-đô-nê-xi-a và Ma-lai-xi-a
 - 🟢 [2174/QĐ-BCT](../registry/van-ban/2174-qd-bct-2025.yaml) — Áp dụng thuế chống bán phá giá chính thức đối với một số sản phẩm gạch gốm, sứ ốp lát có xuất xứ từ Cộng hòa Ấn Độ _(hết hiệu lực 2031-09-22)_
+- 🟢 [1917/QĐ-BCT](../registry/van-ban/1917-qd-bct.yaml) — Áp dụng biện pháp chống lẩn tránh biện pháp phòng vệ thương mại chính thức đối với một số sản phẩm thép cán nóng có xuất xứ từ Cộng hòa nhân dân Trung Hoa _(hết hiệu lực 2030-07-06)_
 - 🟢 [1400/QĐ-BCT](../registry/van-ban/1400-qd-bct-2025.yaml) — Áp dụng thuế chống bán phá giá chính thức đối với một số sản phẩm kính nổi không màu có xuất xứ từ Cộng hòa In-đô-nê-xi-a và Ma-lai-xi-a _(hết hiệu lực 2031-06-14)_
 - 🟢 [1309/QĐ-BCT](../registry/van-ban/1309-qd-bct-2026.yaml) — Kết quả rà soát cuối kỳ việc áp dụng biện pháp chống bán phá giá và chống trợ cấp đối với một số sản phẩm đường mía có xuất xứ từ Vương quốc Thái Lan
 - 🟢 [1310/QĐ-BCT](../registry/van-ban/1310-qd-bct-2026.yaml) — Gia hạn biện pháp chống lẩn tránh biện pháp phòng vệ thương mại đối với một số sản phẩm đường mía _(hết hiệu lực 2031-06-15)_
 - 🟢 [915/QĐ-BCT](../registry/van-ban/915-qd-bct-2025.yaml) — Kết quả rà soát cuối kỳ việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm thép hình chữ H có xuất xứ từ Ma-lai-xi-a
+- ⚫ [612/QĐ-BCT](../registry/van-ban/612-qd-bct.yaml) — Áp dụng biện pháp chống lẩn tránh biện pháp phòng vệ thương mại tạm thời đối với một số sản phẩm thép cán nóng có xuất xứ từ Cộng hòa nhân dân Trung Hoa _(hết hiệu lực 2026-08-12)_
 - ⚫ [228/QĐ-BCT](../registry/van-ban/228-qd-bct.yaml) — Áp dụng thuế chống bán phá giá tạm thời đối với một số sản phẩm kính nổi không màu có xuất xứ từ Cộng hòa In-đô-nê-xi-a và Ma-lai-xi-a _(hết hiệu lực 2026-06-14)_
 - 🟢 [121/QĐ-BCT](../registry/van-ban/121-qd-bct-2025.yaml) — Áp dụng thuế chống bán phá giá chính thức đối với một số sản phẩm ván sợi gỗ có xuất xứ từ Vương quốc Thái Lan và Cộng hòa nhân dân Trung Hoa _(hết hiệu lực 2031-01-19)_
 - 🟢 [3765/QĐ-BCT](../registry/van-ban/3765-qd-bct-2025.yaml) — Kết quả rà soát cuối kỳ việc áp dụng biện pháp chống bán phá giá đối với một số sản phẩm thép cán nguội (ép nguội) dạng cuộn hoặc tấm có xuất xứ từ nước Cộng hòa nhân dân Trung Hoa _(hết hiệu lực 2030-12-28)_

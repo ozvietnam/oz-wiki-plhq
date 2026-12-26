@@ -1223,6 +1223,8 @@ flowchart LR
   n_2105_Q__BCT["2105/QĐ-BCT<br/>hết hiệu lực"]
   n_1400_Q__BCT["1400/QĐ-BCT<br/>còn hiệu lực"]
   n_228_Q__BCT["228/QĐ-BCT<br/>hết hiệu lực"]
+  n_1917_Q__BCT["1917/QĐ-BCT<br/>còn hiệu lực"]
+  n_612_Q__BCT["612/QĐ-BCT<br/>hết hiệu lực"]
   n_2174_Q__BCT["2174/QĐ-BCT<br/>còn hiệu lực"]
   n_2333_Q__BCT["2333/QĐ-BCT<br/>hết hiệu lực"]
   n_2177_CHQ_NVTHQ["2177/CHQ-NVTHQ<br/>hết hiệu lực"]
@@ -1243,6 +1245,7 @@ flowchart LR
   n_1309_Q__BCT -->|bãi bỏ từ 2026-06-16| n_1989_Q__BCT
   n_1309_Q__BCT -->|bãi bỏ từ 2026-06-16| n_2105_Q__BCT
   n_1400_Q__BCT -->|thay thế từ 2026-06-14| n_228_Q__BCT
+  n_1917_Q__BCT -->|thay thế Chấm dứt biện pháp chống lẩn tránh PVTM tạm thời bằng biện pháp chính thức 27,83% vụ việc AC03.AD20 từ 2026-08-12| n_612_Q__BCT
   n_2105_Q__BCT -->|sửa đổi Sửa đổi, bổ sung một số nội dung của Quyết định 1989/QĐ-BCT ngày 03-08-2023 về kết quả rà soát lần thứ nhất việc áp dụng biện pháp CBPG và CTC đối với một số sản phẩm đường mía có xuất xứ từ Vương quốc Thái Lan từ 2025-07-21| n_1989_Q__BCT
   n_2174_Q__BCT -->|thay thế Kết thúc giai đoạn điều tra khởi xướng tại Quyết định 2333/QĐ-BCT và chuyển sang áp dụng thuế chống bán phá giá chính thức đối với vụ việc AD23 từ 2026-09-22| n_2333_Q__BCT
   n_2177_CHQ_NVTHQ -->|sửa đổi từ 2025-04-16| n_438_CHQ_NVTHQ
@@ -1285,6 +1288,8 @@ flowchart LR
   n_08_2023_TT_BCT["08/2023/TT-BCT<br/>hết hiệu lực một phần"]
   n_12_2018_TT_BCT["12/2018/TT-BCT<br/>hết hiệu lực một phần"]
   n_41_2019_TT_BCT["41/2019/TT-BCT<br/>hết hiệu lực một phần"]
+  n_08_2025_TT_BNNMT["08/2025/TT-BNNMT<br/>còn hiệu lực"]
+  n_01_2022_TT_BTNMT["01/2022/TT-BTNMT<br/>hết hiệu lực một phần"]
   n_10_2022_TT_BTTTT["10/2022/TT-BTTTT<br/>còn hiệu lực"]
   n_13_2018_TT_BTTTT["13/2018/TT-BTTTT<br/>hết hiệu lực một phần"]
   n_106_2017_N__CP["106/2017/NĐ-CP<br/>còn hiệu lực"]
@@ -1392,6 +1397,8 @@ flowchart LR
   n_07_2026_TT_BCT -->|sửa đổi Điều 6–10, bãi Điều 11, thay Phụ lục I–II từ 2026-04-10| n_37_2013_TT_BCT
   n_08_2023_TT_BCT -->|sửa đổi Phụ lục I, Phụ lục II (và các phụ lục khác theo Điều 1) từ 2023-05-16| n_12_2018_TT_BCT
   n_08_2023_TT_BCT -->|sửa đổi từ 2023-05-16| n_41_2019_TT_BCT
+  n_08_2025_TT_BNNMT -->|sửa đổi Điều 1, Điều 9, Điều 10, Điều 11, Điều 12, Điều 13, Điều 16, Điều 17, Điều 18; bỏ chữ "huyện" tại Phụ lục I.1 và thay đổi tên bộ quản lý tại Điều 5, 7, 21, Phụ lục I.2 và Phụ lục III.2 từ 2025-08-01| n_01_2022_TT_BTNMT
+  n_08_2025_TT_BNNMT -->|bãi bỏ Điều 14, khoản 1 và khoản 4 Điều 15, Phụ lục II, Phụ lục III.1 và Phụ lục III.4 từ 2025-08-01| n_01_2022_TT_BTNMT
   n_10_2022_TT_BTTTT -->|sửa đổi từ 2022-09-15| n_13_2018_TT_BTTTT
   n_106_2017_N__CP -->|sửa đổi từ 2017-11-01| n_67_2013_N__CP
   n_11_2018_TT_BTTTT -->|sửa đổi Điều 3 và Phụ lục số 01 từ 2018-11-30| n_31_2015_TT_BTTTT
