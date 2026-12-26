@@ -395,9 +395,20 @@ function moRongTieuMuc(clauses, targets, docNguon = null) {
     const nfc = rawFullNfc.slice(0, cutIdx).trim();
 
     const { rawLead } = layPhanMoDau(nfc);
+    const colonBulletMatch = nfc.match(/^[^:]{0,240}:\s*a\)\s/i);
+    const headerBeforeBulletList = colonBulletMatch
+      ? boMenhDePhu(suaOcrPhoBien(chuanLead(xoaTrongNgoacKep(colonBulletMatch[0])).toLowerCase()))
+      : null;
+    const isListWithMultiDocHeader = Boolean(
+      headerBeforeBulletList
+      && /\b(?:cac\s+van\s+ban|cac\s+quy\s+dinh|thong\s+tu|nghi\s+dinh)\s+sau\s+day\s+(?:het\s+hieu\s+luc|bai\s+bo)\b/.test(headerBeforeBulletList)
+      && !timMucTieuTrongVanBan(headerBeforeBulletList, targets, docNguon, { dieuNguon: rec.dieu, khoanNguon: rec.khoan ?? null }),
+    );
     const parentLeadClean = boMenhDePhu(suaOcrPhoBien(chuanLead(xoaTrongNgoacKep(rawLead)).toLowerCase()));
-    const parentTarget = timMucTieuTrongVanBan(parentLeadClean, targets, docNguon, { dieuNguon: rec.dieu, khoanNguon: rec.khoan ?? null });
-    const parentIsForeign = !parentTarget && coVanBanKhacKhongThuocTargets(parentLeadClean, docNguon, targets);
+    const parentTarget = isListWithMultiDocHeader
+      ? null
+      : timMucTieuTrongVanBan(parentLeadClean, targets, docNguon, { dieuNguon: rec.dieu, khoanNguon: rec.khoan ?? null });
+    const parentIsForeign = !parentTarget && !isListWithMultiDocHeader && coVanBanKhacKhongThuocTargets(parentLeadClean, docNguon, targets);
 
     if (!parentIsForeign) {
       const ascii = suaOcrPhoBien(chuanLead(nfc).toLowerCase());
@@ -428,7 +439,7 @@ function moRongTieuMuc(clauses, targets, docNguon = null) {
             effectiveSlice = effectiveSlice.slice(mWrap[0].length).trim();
           }
         }
-        expanded.push({ rec, rawSlice: effectiveSlice, subMode: false, inheritedTarget: parentTarget, subKhoan: null });
+        const caseCItems = [];
         // Case C: Điều hiệu lực thi hành có nhiều khoản 1. ... 2. Các quy định tại Điều ... / Thông tư này bãi bỏ ...
         if (rec.khoan == null && laMucThuTucCuoi(ascii.replace(/^dieu\s+\d+[a-z]?\.\s*/, '')) && /\s2\.\s+/.test(nfc)) {
           const effParts = nfc.split(/(?=(?<!(?:Điều|Điêu|Dieu)\s)\b\d{1,2}\.\s+(?:Các\s+quy\s+định|Thông\s+tư|Nghị\s+định|Quyết\s+định|Bãi\s+bỏ|Bãi|Thay|Sửa|Hết|Quy\s+định))/i);
@@ -436,7 +447,7 @@ function moRongTieuMuc(clauses, targets, docNguon = null) {
             const trimmedEp = ep.trim();
             const km = trimmedEp.match(/^(\d{1,2})\.\s+/);
             if (km && Number(km[1]) >= 2 && !/\b(?:bãi\s+bỏ|hết\s+hiệu\s+lực)\b[^:]{0,120}:\s*a\)/i.test(trimmedEp)) {
-              expanded.push({
+              caseCItems.push({
                 rec,
                 rawSlice: trimmedEp,
                 subMode: true,
@@ -446,6 +457,16 @@ function moRongTieuMuc(clauses, targets, docNguon = null) {
             }
           }
         }
+
+        // Case B preview trước khi đẩy `effectiveSlice`: nếu khoản là danh sách liệt kê `: a) ...; b) ...` nhiều văn bản
+        // (không có mục tiêu chung ở phần đầu), không đẩy cả khối gộp tránh rò `Điều X` từ điểm c)/d) sang văn bản ở điểm a).
+        const asciiWin = ascii.slice(0, 1600);
+        const isMultiBulletList = !parentTarget
+          && /\b(?:(?:cac\s+van\s+ban|cac\s+quy\s+dinh|thong\s+tu|nghi\s+dinh)\s+sau\s+day\s+het\s+hieu\s+luc|bai\s+bo)\b[^:]{0,140}:\s*a\)/i.test(asciiWin);
+        if (!isMultiBulletList) {
+          expanded.push({ rec, rawSlice: effectiveSlice, subMode: false, inheritedTarget: parentTarget, subKhoan: null });
+        }
+        expanded.push(...caseCItems);
       }
 
       // Case B: Chứa liệt kê điểm sửa đổi/bãi bỏ `a) ... b) ...` (chỉ mở rộng khi điều/khoản cha không thuộc văn bản ngoại lai)
@@ -672,6 +693,12 @@ export function trichTacDongVanBan(docNguon, clauses, rawTargets, yamlClauses = 
     }
     if (!clauseTarget) {
       if (parentCtx === '__SKIP_OTHER__') continue;
+      if (
+        subMode
+        && /\bdieu\s+\d+[a-z]?\s+(?:cua\s+)?(?:luat|bo\s+luat|phap\s+lenh|nghi\s+quyet|nghi\s+dinh|thong\s+tu(?:\s+lien\s+tich)?|quyet\s+dinh)\s+nay\b/.test(strippedUnquoted)
+      ) {
+        continue;
+      }
       const byCanCu = targets.filter((t) => t.allowedSources.size > 0 && targetChoPhepNguon(t, rec.dieu, effKhoanNguon));
       if (byCanCu.length === 1) {
         clauseTarget = byCanCu[0];
