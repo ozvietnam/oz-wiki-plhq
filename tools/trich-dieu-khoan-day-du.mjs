@@ -163,7 +163,7 @@ export function trichKhoanSuaDoiTuKhoi(
         if (okSeq) {
           if (cur) subBlocks.push(cur);
           const initSegments = [];
-          if (kNum === 1 && preamble.length > 0 && splitGeneralLongArticle) {
+          if (kNum === 1 && preamble.length > 0) {
             for (const pre of preamble) {
               const lastPre = initSegments[initSegments.length - 1];
               if (!lastPre || lastPre.pageNum !== pre.pageNum) {
