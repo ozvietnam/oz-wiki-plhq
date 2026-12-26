@@ -1,0 +1,84 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 71/2026/TT-BKHCN
+loai: THONG_TU
+ten: Quy định việc nhập khẩu hàng hóa thuộc Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu và thực hiện hoạt động gia công hàng hóa thuộc Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu cho thương nhân nước ngoài để tiêu thụ ở nước ngoài
+co_quan: BKHCN
+ngay_ban_hanh: '2026-11-15'
+hieu_luc_tu: '2027-01-01'
+tinh_trang: CHUA_CO_HIEU_LUC
+danh_muc_khong_ma_hs: Thông tư chỉ quy định hồ sơ, tiêu chí và mẫu biểu cấp phép nhập khẩu, gia công từ 01/01/2027; không ban hành phụ lục bảng mã HS riêng (bảng mã HS thực hiện theo Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu và Phụ lục I NĐ 292/2026/NĐ-CP)
+nhanh:
+  - quan-ly-ngoai-thuong/hang-da-qua-su-dung
+  - kiem-tra-chuyen-nganh/bkhcn
+quan_he:
+  huong_dan:
+    - so_hieu: 292/2026/NĐ-CP
+      pham_vi: Hướng dẫn khoản 3 Điều 5 và khoản 3 Điều 29 Nghị định 292/2026/NĐ-CP về cho phép nhập khẩu và gia công sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu
+      tu_ngay: '2027-01-01'
+    - 71/2025/QH15
+    - 05/2017/QH14
+  thay_the:
+    - so_hieu: 26/2025/TT-BKHCN
+      pham_vi: Toàn bộ Thông tư (trừ trường hợp chuyển tiếp tại Điều 7 Thông tư 71/2026/TT-BKHCN)
+      tu_ngay: '2027-01-01'
+      can_cu: Điều 8 khoản 1 và khoản 2 Thông tư 71/2026/TT-BKHCN
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220475&classid=1&orggroupid=4
+    truy_cap: '2026-12-27'
+  - url: https://congbao.chinhphu.vn/van-ban/thong-tu-so-71-2026-tt-bkhcn-472081/71846.htm
+    truy_cap: '2026-12-27'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/71-bkhcn.signed.pdf
+    truy_cap: '2026-12-27'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/71-2026-tt-bkhcn.pdf
+  - wiki/sources/71-2026-tt-bkhcn.md
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF ký số có lớp chữ bậc A (raw/download/datafiles.chinhphu.vn/71-2026-tt-bkhcn.pdf, 6 trang, SHA-256 2222c21352904f30639f0cbf1895fd0d1f8e5989f68bd04b64903ac2bcaee964) và Công báo số 646: Bộ trưởng Vũ Hải Quân ký ngày 15-11-2026; gồm 9 Điều và Mẫu báo cáo; Điều 8 khoản 1 quy định có hiệu lực thi hành kể từ ngày 01-01-2027 và thay thế Thông tư 26/2025/TT-BKHCN.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-27'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh 1. Quy định việc cho phép nhập khẩu hàng hóa thuộc Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu phục vụ mục đích đặc dụng, nghiên cứu khoa học theo quy định tại khoản 3 Điều 5 Nghị định số 292/2026/NĐ-CP.
+      trang_pdf: 1
+      sha256_pdf: 2222c21352904f30639f0cbf1895fd0d1f8e5989f68bd04b64903ac2bcaee964
+    - dieu: 2
+      noi_dung: Điều 2. Đối tượng áp dụng 1. Thương nhân thực hiện hoạt động nhập khẩu hàng hóa thuộc Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu. 2. Thương nhân thực hiện hoạt động gia công hàng hóa thuộc Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu cho thương nhân nước ngoài để tiêu thụ ở nước ngoài.
+      trang_pdf: 1
+      sha256_pdf: 2222c21352904f30639f0cbf1895fd0d1f8e5989f68bd04b64903ac2bcaee964
+    - dieu: 3
+      noi_dung: Điều 3. Giải thích từ ngữ 1. Hàng hóa thuộc Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu là sản phẩm công nghệ số đã được thương mại hóa và đưa vào sử dụng.
+      trang_pdf: 2
+      sha256_pdf: 2222c21352904f30639f0cbf1895fd0d1f8e5989f68bd04b64903ac2bcaee964
+    - dieu: 4
+      noi_dung: 'Điều 4. Các trường hợp cho phép nhập khẩu hàng hóa thuộc Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu 1. Phục vụ mục đích đặc dụng, bao gồm: a) Di chuyển phương tiện sản xuất trong cùng một tổ chức; b) Làm thiết bị điều khiển, vận hành, khai thác, kiểm tra hoạt động của một phần hoặc toàn bộ hệ thống, dây chuyền sản xuất; c) Phục vụ trực tiếp hoạt động sản xuất phần mềm hoặc cung cấp dịch vụ công nghệ số cho đối tác nước ngoài;'
+      trang_pdf: 2
+      sha256_pdf: 2222c21352904f30639f0cbf1895fd0d1f8e5989f68bd04b64903ac2bcaee964
+    - dieu: 5
+      noi_dung: Điều 5. Hồ sơ, trình tự và thủ tục cho phép nhập khẩu hàng hóa thuộc Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu 1. Hồ sơ, trình tự và thủ tục cho phép nhập khẩu hàng hóa thuộc Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu thực hiện theo quy định tại khoản 4 và khoản 5 Điều 5 Nghị định số 292/2026/NĐ-CP.
+      trang_pdf: 2
+      sha256_pdf: 2222c21352904f30639f0cbf1895fd0d1f8e5989f68bd04b64903ac2bcaee964
+    - dieu: 6
+      noi_dung: Điều 6. Hồ sơ, trình tự và thủ tục cấp Giấy phép gia công hàng hóa thuộc Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu cho thương nhân nước ngoài để tiêu thụ ở nước ngoài
+      trang_pdf: 3
+      sha256_pdf: 2222c21352904f30639f0cbf1895fd0d1f8e5989f68bd04b64903ac2bcaee964
+    - dieu: 7
+      noi_dung: Điều 7. Điều khoản chuyển tiếp 1. Thương nhân đã được cho phép nhập khẩu hàng hóa thuộc Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu, thực hiện hoạt động gia công hàng hóa thuộc Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu cho thương nhân nước ngoài để tiêu thụ ở nước ngoài trước ngày Thông tư này có hiệu lực được tiếp tục thực hiện theo nội dung, thời hạn hiệu lực của giấy phép.
+      trang_pdf: 4
+      sha256_pdf: 2222c21352904f30639f0cbf1895fd0d1f8e5989f68bd04b64903ac2bcaee964
+    - dieu: 8
+      noi_dung: Điều 8. Điều khoản thi hành 1. Thông tư này có hiệu lực kể từ ngày 01 tháng 01 năm 2027. 2. Thông tư số 26/2025/TT-BKHCN ngày 31 tháng 10 năm 2025 của Bộ trưởng Bộ Khoa học và Công nghệ quy định việc nhập khẩu hàng hóa thuộc Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu và thực hiện hoạt động gia công hàng hóa thuộc Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu cho thương nhân nước ngoài để tiêu thụ ở
+      trang_pdf: 4
+      sha256_pdf: 2222c21352904f30639f0cbf1895fd0d1f8e5989f68bd04b64903ac2bcaee964
+    - dieu: 9
+      noi_dung: Điều 9. Tổ chức thực hiện 1. Ủy ban nhân dân cấp tỉnh hoặc cơ quan chuyên môn được ủy quyền cấp phép theo quy định tại Thông tư này báo cáo định kỳ hằng quý về Bộ Khoa học và Công nghệ theo mẫu kèm theo Thông tư này để phối hợp trong công tác quản
+      trang_pdf: 4
+      sha256_pdf: 2222c21352904f30639f0cbf1895fd0d1f8e5989f68bd04b64903ac2bcaee964
+ghi_chu: 'Đóng thẻ [miss] #1368: quy định nhập khẩu đặc dụng và gia công sản phẩm công nghệ số đã qua sử dụng cấm NK theo Luật 71/2025/QH15 và NĐ 292/2026/NĐ-CP; có hiệu lực từ 01-01-2027, thay thế TT 26/2025/TT-BKHCN.'
+tu_khoa:
+  - hang-da-qua-su-dung
+  - cong-nghiep-cong-nghe-so
+  - bkhcn
+  - gia-cong
+  - chua-co-hieu-luc
