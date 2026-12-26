@@ -98,11 +98,13 @@ Văn bản gồm **04 điều** và **Thông báo kèm theo (7 mục)**, bao ph�
 - [[sources/05-2017-qh14]] (Luật Quản lý ngoại thương `05/2017/QH14`)
 - `86/2025/NĐ-CP` (Nghị định về các biện pháp phòng vệ thương mại)
 - [[sources/3176-qd-bct-2025]] (QĐ 3176/QĐ-BCT — khởi xướng điều tra chống lẩn tránh với thép cán nóng khổ rộng `> 1.880 mm` đến `≤ 2.300 mm` gắn với vụ `AD20`)
+- [[sources/612-qd-bct]] (QĐ 612/QĐ-BCT — áp dụng biện pháp chống lẩn tránh tạm thời `27,83%` vụ `AC03.AD20` từ `17/04/2026` đến `12/08/2026`, nay `HET_HIEU_LUC`)
+- [[sources/1917-qd-bct]] (QĐ 1917/QĐ-BCT — áp dụng biện pháp chống lẩn tránh chính thức `27,83%` vụ `AC03.AD20` từ `12/08/2026` đến hết `05/07/2030`, `CON_HIEU_LUC`)
 - [[sources/2310-qd-bct-2025]] (QĐ 2310/QĐ-BCT về thép mạ `AD19` — loại trừ sản phẩm đã chịu thuế theo QĐ 1959/QĐ-BCT)
 
 ## Open questions
 
-- Cần theo dõi tiến trình điều tra chống lẩn tránh `AC03.AD20` tại [[sources/3176-qd-bct-2025|QĐ 3176/QĐ-BCT]] đối với thép cán nóng khổ rộng từ trên `1.880 mm` đến `2.300 mm`.
+- Vụ việc chống lẩn tránh `AC03.AD20` đã có kết luận và biện pháp chính thức tại [[sources/1917-qd-bct]] (áp thuế `27,83%` đến hết `05/07/2030`, nối tiếp [[sources/3176-qd-bct-2025]] và [[sources/612-qd-bct]]); theo dõi tiếp khi đến kỳ rà soát.
 
 ## Notes
 

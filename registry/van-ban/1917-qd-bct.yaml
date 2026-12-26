@@ -1,0 +1,63 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 1917/QĐ-BCT
+so_hieu_khac:
+  - 1917/QĐ-BCT/2026
+loai: QUYET_DINH
+ten: Áp dụng biện pháp chống lẩn tránh biện pháp phòng vệ thương mại chính thức đối với một số sản phẩm thép cán nóng có xuất xứ từ Cộng hòa nhân dân Trung Hoa
+co_quan: BCT
+ngay_ban_hanh: '2026-07-28'
+hieu_luc_tu: '2026-08-12'
+het_hieu_luc_tu: '2030-07-06'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - phong-ve-thuong-mai/chong-ban-pha-gia
+quan_he:
+  huong_dan:
+    - 05/2017/QH14
+    - 86/2025/NĐ-CP
+  thay_the:
+    - so_hieu: 612/QĐ-BCT
+      tu_ngay: '2026-08-12'
+      pham_vi: Chấm dứt biện pháp chống lẩn tránh PVTM tạm thời bằng biện pháp chính thức 27,83% vụ việc AC03.AD20
+      can_cu: Điều 1 & Điều 3 QĐ 1917/QĐ-BCT và khoản 4 Điều 94 NĐ 86/2025/NĐ-CP
+nguon:
+  - url: https://pvtm.gov.vn/default.aspx?page=news-detail&do=detail&category_id=91b07cf1-3658-4f39-b688-73b9e8ff8a05&id=ec556014-bec8-491f-84e6-3ef90f2df5a3
+    truy_cap: '2026-12-27'
+  - url: https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD%201917%20ap%20dung%20chong%20lan%20tranh%20chinh%20thuc%20thep%20can%20nong_28_07_2026.pdf
+    truy_cap: '2026-12-27'
+toan_van:
+  - raw/download/pvtm.gov.vn/1917-qd-bct.pdf
+  - raw/ocr/1917-qd-bct.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn bản ảnh PDF ký số gốc trên Cổng Cục Phòng vệ thương mại (pvtm.gov.vn, 6 trang, SHA-256 385887d4c042ac077b1030838eecfe094a50e219120fa24e9fb1ab22acf7bc64, Thứ trưởng Bộ Công Thương Nguyễn Sinh Nhật Tân ký ngày 28-07-2026): Điều 3 quy định có hiệu lực sau 15 ngày kể từ ngày ban hành (từ 12-08-2026), áp dụng biện pháp chống lẩn tránh biện pháp PVTM chính thức vụ việc AC03.AD20 (nối tiếp QĐ khởi xướng 3176/QĐ-BCT và QĐ tạm thời 612/QĐ-BCT) đối với 26 mã HS thép cán nóng khổ rộng > 1.880 mm đến <= 2.300 mm, dày 1,2–25,4 mm, carbon <= 0,30% xuất xứ Trung Quốc với mức thuế 27,83% (Mục 3.1 Thông báo; không áp với tấm dày >= 10 mm, carbon > 0,30%, sản phẩm loại trừ tại QĐ 1959/QĐ-BCT hoặc hàng hóa có C/O ngoài Trung Quốc; miễn trừ mác BW450, BS700MCK2, AG700, LG700T); Mục 5 Thông báo quy định thời hạn áp dụng theo thời hạn QĐ 1959/QĐ-BCT (đến hết 05-07-2030). Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-27'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Áp dụng biện pháp chống lẩn tránh biện pháp phòng vệ thương mại chính thức đối với một số sản phẩm thép cán nóng có chiều rộng lớn hơn 1.880mm và nhỏ hơn hoặc bằng 2.300mm có xuất xứ từ Cộng hòa nhân dân Trung Hoa, được phân loại theo các mã HS 7208.25.00, 7208.26.00, 7208.27.19, 7208.27.99, 7208.36.00, 7208.37.00, 7208.38.00, 7208.39.20, 7208.39.40, 7208.39.90, 7208.52.00, 7208.53.00, 7208.54.90, 7208.90.90, 7211.14.15, 7211.14.16, 7211.14.19, 7211.19.13, 7211.19.19, 7211.90.12, 7211.90.19, 7225.30.90, 7225.40.90, 7225.99.90, 7226.91.10, 7226.91.90 (mã vụ việc: AC03.AD20) với nội dung chi tiết nêu tại Thông báo kèm theo Quyết định này.'
+      trang_pdf: 2
+    - dieu: 2
+      noi_dung: 'Điều 2. Trình tự thủ tục áp dụng biện pháp thực hiện theo pháp luật về quản lý ngoại thương.'
+      trang_pdf: 2
+    - dieu: 3
+      noi_dung: 'Điều 3. Quyết định này có hiệu lực sau 15 (mười lăm) ngày kể từ ngày ban hành.'
+      trang_pdf: 2
+    - dieu: 4
+      noi_dung: 'Điều 4. Chánh Văn phòng Bộ, Cục trưởng Cục Phòng vệ thương mại và Thủ trưởng các đơn vị, các bên liên quan chịu trách nhiệm thi hành Quyết định này./.'
+      trang_pdf: 2
+danh_muc_hs:
+  tep: danh-muc/1917-qd-bct.csv
+  phien_ban_ahtn: AHTN_2022
+  nguon: https://pvtm.gov.vn/data/00195410-a87c-4a80-989d-83a83a4e020d/userfiles/files/QD%201917%20ap%20dung%20chong%20lan%20tranh%20chinh%20thuc%20thep%20can%20nong_28_07_2026.pdf
+  trich_boi: antigravity@ozvietnam
+  ngay: '2026-12-27'
+  da_doi_chieu: true
+  ghi_chu: Đối chiếu trực tiếp 6 trang ảnh PDF ký số gốc pvtm.gov.vn (Điều 1 trang 2, Mục 1.b trang 3, Mục 3–5 trang 4–6) cho đủ 26 mã HS vụ AC03.AD20, mức thuế 27,83%.
+ghi_chu: Bổ sung theo rà soát QT 27/12. Mã vụ việc AC03.AD20 (biện pháp chống lẩn tránh PVTM chính thức 27,83% đối với 26 mã HS thép cán nóng khổ rộng > 1.880 mm đến <= 2.300 mm xuất xứ Trung Quốc, hiệu lực 12/08/2026 đến hết 05/07/2030 theo thời hạn QĐ 1959/QĐ-BCT).
+tu_khoa:
+  - phong-ve-thuong-mai
+  - chong-lan-tranh
+  - thep-can-nong
+  - ac03-ad20
