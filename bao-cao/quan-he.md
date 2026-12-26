@@ -525,6 +525,8 @@ flowchart LR
   n_12_2022_TT_BGTVT["12/2022/TT-BGTVT<br/>hết hiệu lực"]
   n_41_2018_TT_BGTVT["41/2018/TT-BGTVT<br/>hết hiệu lực"]
   n_120_2024_N__CP["120/2024/NĐ-CP<br/>còn hiệu lực"]
+  n_120_2025_QH15["120/2025/QH15<br/>còn hiệu lực"]
+  n_73_2021_QH14["73/2021/QH14<br/>hết hiệu lực"]
   n_123_2018_N__CP["123/2018/NĐ-CP<br/>hết hiệu lực một phần"]
   n_35_2016_N__CP["35/2016/NĐ-CP<br/>hết hiệu lực một phần"]
   n_66_2016_N__CP["66/2016/NĐ-CP<br/>hết hiệu lực một phần"]
@@ -714,7 +716,6 @@ flowchart LR
   n_69_2025_QH15["69/2025/QH15<br/>còn hiệu lực"]
   n_06_2007_QH12["06/2007/QH12<br/>hết hiệu lực"]
   n_70_2026_TT_BNNMT["70/2026/TT-BNNMT<br/>chưa có hiệu lực"]
-  n_73_2021_QH14["73/2021/QH14<br/>còn hiệu lực"]
   n_23_2000_QH10["23/2000/QH10<br/>hết hiệu lực"]
   n_187_2013_N__CP["187/2013/NĐ-CP<br/>hết hiệu lực"]
   n_78_2025_QH15["78/2025/QH15<br/>còn hiệu lực"]
@@ -829,6 +830,7 @@ flowchart LR
   n_12_2020_TT_BNNPTNT -->|sửa đổi| n_18_2018_TT_BNNPTNT
   n_12_2022_TT_BGTVT -->|thay thế toàn bộ từ 2022-08-15| n_41_2018_TT_BGTVT
   n_120_2024_N__CP -->|sửa đổi từ 2024-11-15| n_102_2020_N__CP
+  n_120_2025_QH15 -->|thay thế toàn bộ (gồm Luật số 73/2021/QH14 đã được sửa đổi, bổ sung một số điều theo Luật số 81/2025/QH15) từ 2026-07-01| n_73_2021_QH14
   n_123_2018_N__CP -->|sửa đổi| n_35_2016_N__CP
   n_123_2018_N__CP -->|sửa đổi| n_66_2016_N__CP
   n_123_2026_VBHN_TT_BNNMT -->|hợp nhất Bãi bỏ khoản 1 Điều 1 TT 55/2009/TT-BNNPTNT (hiệu lực từ 05-02-2024) từ 2026-12-07| n_15_2023_TT_BNNPTNT
@@ -1703,8 +1705,8 @@ flowchart LR
   n_18_2009_N__CP["18/2009/NĐ-CP<br/>hết hiệu lực"]
   n_169_2026_N__CP["169/2026/NĐ-CP<br/>còn hiệu lực"]
   n_128_2020_N__CP["128/2020/NĐ-CP<br/>hết hiệu lực"]
-  n_23_VBHN_BTC["23/VBHN-BTC<br/>hết hiệu lực"]
   n_102_2021_N__CP["102/2021/NĐ-CP<br/>còn hiệu lực"]
+  n_23_VBHN_BTC["23/VBHN-BTC<br/>hết hiệu lực"]
   n_26_2004_QH11["26/2004/QH11<br/>hết hiệu lực"]
   n_09_1998_QH10["09/1998/QH10<br/>hết hiệu lực"]
   n_282_2025_N__CP["282/2025/NĐ-CP<br/>còn hiệu lực"]
@@ -1741,7 +1743,8 @@ flowchart LR
   n_127_2013_N__CP -->|bãi bỏ toàn bộ từ 2013-12-15| n_97_2007_N__CP
   n_127_2013_N__CP -->|bãi bỏ toàn bộ từ 2013-12-15| n_18_2009_N__CP
   n_14_2021_N__CP -->|bãi bỏ điểm b khoản 7 Điều 20 từ 2021-04-20| n_90_2017_N__CP
-  n_169_2026_N__CP -->|thay thế toàn bộ| n_128_2020_N__CP
+  n_169_2026_N__CP -->|thay thế toàn bộ từ 2026-07-01| n_128_2020_N__CP
+  n_169_2026_N__CP -->|bãi bỏ Điều 2 (sửa đổi, bổ sung NĐ 128/2020/NĐ-CP trong lĩnh vực hải quan) từ 2026-07-01| n_102_2021_N__CP
   n_18_2009_N__CP -->|sửa đổi sửa đổi, bổ sung một số điều (Điều 1) từ 2009-05-01| n_97_2007_N__CP
   n_23_VBHN_BTC -->|hợp nhất| n_128_2020_N__CP
   n_23_VBHN_BTC -->|hợp nhất| n_102_2021_N__CP
