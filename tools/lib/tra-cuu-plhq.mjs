@@ -32,7 +32,7 @@ import { dungShttBienGioi } from './shtt-bien-gioi.mjs';
 import { dungKtstqAeo, traQuyDinhKtstqVaAeo } from './ktstq-aeo.mjs';
 import { taoChiMucThucThe3Tang, timThucThe3Tang } from './tim-kiem-3-tang.mjs';
 import { taoBoTruyHoiHippoPpr, chayHippoPprHaiHuong } from './hippo-ppr-plhq.mjs';
-import { idDieuKhoan, tinhVanTay } from './van-tay.mjs';
+import { LOP_DU_LIEU, idDieuKhoan, tinhVanTay } from './van-tay.mjs';
 import { phanTichCongDungMienAttp } from './thu-tuc-chuyen-nganh.mjs';
 import {
   chuanHoaChuTheTuanThu,
@@ -6255,6 +6255,77 @@ export function traHoaChatCas(store, query, { phu_luc, limit = 20 } = {}) {
   };
 }
 
+function tongHopAnhXaAhtnCu(store, maChuan, ngoaiBieuThue, maMap, taiNgay) {
+  const axObj = store.hsIndexTheoMa?.anh_xa_ahtn_cu;
+  const axMap = axObj?.mapping && typeof axObj.mapping === 'object' && !Array.isArray(axObj.mapping)
+    ? axObj.mapping
+    : null;
+  if (!axMap) return null;
+
+  const ngoaiSet = new Set(ngoaiBieuThue || []);
+  const chieuDi = [];
+  for (const maCu of ngoaiSet) {
+    if (!Object.hasOwn(axMap, maCu)) continue;
+    const info = axMap[maCu];
+    const hsMoi = info?.hs_moi != null ? String(info.hs_moi).trim() : '';
+    if (!/^\d{4,8}$/.test(hsMoi)) continue;
+    chieuDi.push({
+      ma_cu: maCu,
+      hs_moi: hsMoi,
+      loai: info?.loai || null,
+    });
+  }
+
+  const chieuNguoc = [];
+  for (const [maCu, info] of Object.entries(axMap).sort(([a], [b]) => a.localeCompare(b))) {
+    if (ngoaiSet.has(maCu)) continue;
+    const hsMoi = info?.hs_moi != null ? String(info.hs_moi).trim() : '';
+    if (!/^\d{4,8}$/.test(hsMoi)) continue;
+    const phamViKhop = hsMoi === maChuan
+      ? 'TRUNG_KHOP'
+      : (maChuan.startsWith(hsMoi) ? 'TIEN_TO_CHA' : (hsMoi.startsWith(maChuan) ? 'MA_CON' : null));
+    if (!phamViKhop) continue;
+
+    const seenEdge = new Set();
+    const vanBan = [];
+    for (const edge of maMap?.[maCu] || []) {
+      const doc = chonBanGhi(store.byKhoa?.get(khoa(edge.so_hieu)), khoa(edge.so_hieu));
+      const ttInfo = taiNgay ? tinhTinhTrangTaiNgay(doc || edge, taiNgay, store) : null;
+      const effTinhTrang = ttInfo ? ttInfo.tinh_trang_tai_ngay : (doc?.tinh_trang || edge.tinh_trang);
+      const kEdge = [edge.so_hieu, effTinhTrang, edge.loai_tac_dong, edge.phu_luc || '', edge.dieu_kien || ''].join('\u0001');
+      if (seenEdge.has(kEdge)) continue;
+      seenEdge.add(kEdge);
+      vanBan.push({
+        so_hieu: edge.so_hieu,
+        slug: edge.slug,
+        tinh_trang: effTinhTrang,
+        phien_ban_ahtn: edge.phien_ban_ahtn || null,
+        loai_tac_dong: edge.loai_tac_dong,
+        dieu_kien: edge.dieu_kien || null,
+        phu_luc: edge.phu_luc || null,
+      });
+    }
+
+    chieuNguoc.push({
+      ma_cu: maCu,
+      hs_moi: hsMoi,
+      loai: info?.loai || null,
+      pham_vi_khop: phamViKhop,
+      van_ban: vanBan,
+    });
+  }
+
+  if (chieuDi.length === 0 && chieuNguoc.length === 0) return null;
+  return {
+    lop_du_lieu: LOP_DU_LIEU.BO_TRO,
+    phien_ban_cu: axObj?.phien_ban_cu || null,
+    phien_ban_moi: axObj?.phien_ban_moi || null,
+    ghi_chu: 'Gợi ý tham khảo ánh xạ mã AHTN cũ ↔ biểu thuế EN2022 (BO_TRO) — KHÔNG trộn vào kết quả LUAT; luôn đối chiếu văn bản gốc trước khi áp dụng.',
+    chieu_di: chieuDi,
+    chieu_nguoc: chieuNguoc,
+  };
+}
+
 /**
  * Tra văn bản chính sách / KTCN / giấy phép theo mã HS ĐÃ BIẾT trên `hs-index-theo-ma.json`.
  * Không phân loại HS hay tính thuế suất (thuộc hs-code-api).
@@ -6585,6 +6656,20 @@ export function traChinhSachTheoMaHs(store, maHs, { limit = 25, tai_ngay, cong_d
 
   const tl8 = store.hsIndexTheoMa?.tien_le_tb_tchq?.theo_ma_8?.[maChuan] || null;
   const tl4 = maChuan.length >= 4 ? store.hsIndexTheoMa?.tien_le_tb_tchq?.theo_nhom_4?.[maChuan.slice(0, 4)] || null : null;
+  const anhXaAhtnCu = tongHopAnhXaAhtnCu(store, maChuan, ngoaiBieuThue, maMap, taiNgay);
+  if (anhXaAhtnCu?.chieu_di?.length > 0) {
+    const goiY = anhXaAhtnCu.chieu_di.map((x) => `${x.ma_cu} → ${x.hs_moi} (${x.loai || 'anh_xa'})`).join('; ');
+    canhBao.push(
+      `Tham khảo ánh xạ AHTN cũ sang EN2022 (BO_TRO): ${goiY} — chỉ để đối chiếu văn bản gốc, không tự áp mã.`,
+    );
+  }
+  for (const itemAx of anhXaAhtnCu?.chieu_nguoc || []) {
+    if (!itemAx.van_ban.length) continue;
+    const vbTomTat = [...new Set(itemAx.van_ban.map((v) => `${v.so_hieu} (${v.loai_tac_dong})`))].join(', ');
+    canhBao.push(
+      `Tham khảo ánh xạ AHTN cũ (BO_TRO — KHÔNG trộn vào LUAT): mã cũ ${itemAx.ma_cu} → ${itemAx.hs_moi} (${itemAx.loai || 'anh_xa'}) có quy định tại ${vbTomTat} — đối chiếu văn bản gốc trước khi áp dụng.`,
+    );
+  }
 
   const ct28Raw = store.hsIndexTheoMa?.chuyen_tiep_hs_2028
     || (store.root ? docAnhXaAhtn(store.root)?.chuyen_tiep_hs_2028 : null)
@@ -6653,6 +6738,7 @@ export function traChinhSachTheoMaHs(store, maHs, { limit = 25, tai_ngay, cong_d
     canh_bao_ma: ngoaiBieuThue,
     canh_bao_ngoai_bieu_thue: ngoaiBieuThue,
     canh_bao: canhBao,
+    ...(anhXaAhtnCu ? { anh_xa_ahtn_cu: anhXaAhtnCu } : {}),
     ...(mienTruTheoCongDung ? { mien_tru_theo_cong_dung: mienTruTheoCongDung } : {}),
     ...(canhBaoChuyenTiepHs2028 ? { canh_bao_chuyen_tiep_hs_2028: canhBaoChuyenTiepHs2028 } : {}),
     mat_do_tb_tchq_tham_khao: tl8 || tl4
