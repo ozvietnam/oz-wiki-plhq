@@ -38,13 +38,14 @@ export function tinhVanTay(input) {
   return createHash('sha256').update(payload, 'utf8').digest('hex');
 }
 
-/** ID chuẩn cho một điều/khoản/điểm trong văn bản: `vb:<slug>:d:<dieu>[:k:<khoan>][:dm:<diem>]`. */
-export function idDieuKhoan(slug, dieu, khoan = null, diem = null) {
+/** ID chuẩn cho một điều/khoản/điểm (hoặc phần văn bản đính kèm) trong văn bản: `vb:<slug>:d:<dieu>[:k:<khoan>][:dm:<diem>][:p:<phan>]`. */
+export function idDieuKhoan(slug, dieu, khoan = null, diem = null, phan = null) {
   const s = String(slug).trim();
   const d = String(dieu).trim();
   const k = khoan != null ? String(khoan).trim() : '';
   const dm = diem != null ? String(diem).trim() : '';
-  return `vb:${s}:d:${d}${k ? `:k:${k}` : ''}${dm ? `:dm:${dm}` : ''}`;
+  const p = phan != null ? String(phan).trim() : '';
+  return `vb:${s}:d:${d}${k ? `:k:${k}` : ''}${dm ? `:dm:${dm}` : ''}${p ? `:p:${p}` : ''}`;
 }
 
 /** Nút biểu thuế chuẩn từ mã HS: `bieu:<maHs>` hoặc `null`. */
