@@ -35,7 +35,7 @@ raw_paths:
 
 1. **Bãi bỏ quy định & phụ lục trùng lặp với NĐ 119/2025/NĐ-CP (Điều 2):**
    - Bãi bỏ Điều 14, khoản 1 & khoản 4 Điều 15, Phụ lục II, **Phụ lục III.1** (chất cấm) và **Phụ lục III.4** (sản phẩm/thiết bị cấm) của [[sources/01-2022-tt-btnmt|TT 01/2022/TT-BTNMT]] vì các danh mục cấm gắn mã HS đã được đưa lên **Danh mục số 01 Phụ lục VI** [[sources/06-2022-nd-cp|NĐ 06/2022/NĐ-CP]] (bổ sung bởi [[sources/119-2025-nd-cp|NĐ 119/2025/NĐ-CP]]).
-   - Đồng thời làm hết hiệu lực Điều 3 TT `07/2025/TT-BNNMT`, TT `38/2024/TT-BTNMT` và khoản 2 Điều 1 TT `19/2023/TT-BTNMT` kể từ `01/08/2025`.
+   - Đồng thời làm hết hiệu lực Điều 3 Thông tư `07-2025-tt-bnnmt`, Thông tư `38-2024-tt-btnmt` và khoản 2 Điều 1 Thông tư `19-2023-tt-btnmt` kể từ `01/08/2025`.
 2. **Sửa Điều 16 & Điều 18 TT 01/2022 (Điều 1 khoản 7, 9):**
    - Hướng dẫn tuân thủ hạn ngạch, giấy phép, lộ trình GWP cho thiết bị lạnh, điều hòa không khí, thiết bị PCCC nhập khẩu theo **Biểu số 01 Phụ lục VI** (`2029–2035–2040–2045`).
    - Chuyển đổi tên bộ quản lý sang **Bộ Nông nghiệp và Môi trường** tại các điều và Phụ lục III.2 (giữ nguyên Phụ lục III.2 & III.3 của [[sources/01-2022-tt-btnmt|TT 01/2022/TT-BTNMT]]).
