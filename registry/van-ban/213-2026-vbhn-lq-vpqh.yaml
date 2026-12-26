@@ -1,0 +1,76 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 213/2026/VBHN-LQ-VPQH
+so_hieu_khac:
+  - 213/2026/VBHN-VPQH
+loai: VAN_BAN_HOP_NHAT
+ten: Luật Thủy sản (hợp nhất)
+co_quan: VPQH
+ngay_ban_hanh: '2026-12-23'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bnnmt
+quan_he:
+  hop_nhat:
+    - so_hieu: 18/2017/QH14
+      tu_ngay: '2019-01-01'
+      pham_vi: Luật Thủy sản năm 2017 (luật gốc được hợp nhất)
+    - so_hieu: 43/2024/QH15
+      tu_ngay: '2024-08-01'
+      pham_vi: Sửa đổi hiệu lực một số điều Luật Đất đai liên quan
+    - so_hieu: 146/2025/QH15
+      tu_ngay: '2026-01-01'
+      pham_vi: Luật sửa đổi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220828
+    truy_cap: '2026-12-26'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/213-vbhn-vpqh.signed.pdf
+    truy_cap: '2026-12-26'
+toan_van: raw/download/datafiles.chinhphu.vn/213-2026-vbhn-lq-vpqh.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF ký số bậc A (213-vbhn-vpqh.signed.pdf, 70 trang, lớp chữ, SHA-256 3fa2a6fdf097c760e975dc1fee60733a965cbcfc9b72467945ff003d562c368f, Chủ nhiệm Văn phòng Quốc hội Lê Quang Mạnh ký xác thực ngày 23-12-2026) và vanban.chinhphu.vn (docid=220828): hợp nhất Luật Thủy sản 18/2017/QH14 (HL 01-01-2019) với Luật 31/2024/QH15 (chưa có trong sổ), Luật 43/2024/QH15 (HL 01-08-2024), Luật 146/2025/QH15 (HL 01-01-2026), Luật 21/2026/QH16 (HL 01-01-2027, chưa có trong sổ) và Luật 45/2026/QH16 (HL 01-07-2027, chưa có trong sổ). Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-26'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh Luật này quy định về hoạt động thủy sản; quyền và nghĩa vụ của tổ chức, cá nhân hoạt động thủy sản hoặc có liên quan đến hoạt động thủy sản; quản lý nhà nước về thủy sản.
+      trang_pdf: 3
+      sha256_pdf: 3fa2a6fdf097c760e975dc1fee60733a965cbcfc9b72467945ff003d562c368f
+    - dieu: 2
+      noi_dung: Điều 2. Đối tượng áp dụng Luật này áp dụng đối với tổ chức, cá nhân Việt Nam và tổ chức, cá nhân nước ngoài hoạt động thủy sản hoặc có liên quan đến hoạt động thủy sản trong nội địa, đảo, quần đảo và vùng biển Việt Nam; tổ chức, cá nhân Việt Nam khai thác thủy sản ngoài vùng biển Việt Nam.
+      trang_pdf: 3
+      sha256_pdf: 3fa2a6fdf097c760e975dc1fee60733a965cbcfc9b72467945ff003d562c368f
+    - dieu: 3
+      noi_dung: 'Điều 3. Giải thích từ ngữ Trong Luật này, các từ ngữ dưới đây được hiểu như sau: 1. Hoạt động thủy sản là hoạt động bảo vệ và phát triển nguồn lợi thủy sản; nuôi trồng thủy sản; khai thác thủy sản; chế biến, mua, bán, xuất khẩu, nhập khẩu thủy sản. 2. Nguồn lợi thủy sản là tài nguyên sinh vật trong vùng nước tự nhiên có giá trị kinh tế, khoa học, du lịch, giải trí.'
+      trang_pdf: 3
+      sha256_pdf: 3fa2a6fdf097c760e975dc1fee60733a965cbcfc9b72467945ff003d562c368f
+    - dieu: 17
+      noi_dung: Điều 17. Khu bảo vệ nguồn lợi thủy sản 1. Khu bảo vệ nguồn lợi thủy sản là nơi cư trú, tập trung sinh sản, nơi thủy sản còn non tập trung sinh sống thường xuyên hoặc theo mùa của ít nhất một loài thủy sản thuộc Danh mục loài thủy sản nguy cấp, quý, hiếm hoặc loài thủy sản bản địa hoặc loài thủy sản di cư xuyên biên giới.
+      trang_pdf: 16
+      sha256_pdf: 3fa2a6fdf097c760e975dc1fee60733a965cbcfc9b72467945ff003d562c368f
+    - dieu: 30
+      noi_dung: Điều 30. Nhãn, hồ sơ vận chuyển giống thủy sản 1. Giống thủy sản khi vận chuyển phải ghi nhãn theo quy định của pháp luật về ghi nhãn hàng hóa. Khoản này được sửa đổi, bổ sung theo quy định tại điểm b khoản 6 Điều 14 của Luật số 146/2025/QH15, có hiệu lực kể từ ngày 01 tháng 01 năm 2026. 44 Cụm từ “chi tiết khoản 2 Điều này và” được bãi bỏ theo quy định tại khoản 2 Điều 5 của Luật số 21/2026/QH16, có hiệu lực kể từ ngày 01 tháng 01 năm 2027.
+      trang_pdf: 23
+      sha256_pdf: 3fa2a6fdf097c760e975dc1fee60733a965cbcfc9b72467945ff003d562c368f
+    - dieu: 48
+      noi_dung: Điều 48. Quản lý vùng khai thác thủy sản 1. Chính phủ quy định vùng biển khai thác thủy sản bao gồm vùng ven bờ, vùng lộng và vùng khơi; hoạt động của tàu cá trên các vùng biển. 2. Bộ Nông nghiệp và Môi trường76 quản lý khai thác thủy sản tại vùng khơi. 3. Ủy ban nhân dân cấp tỉnh quản lý khai thác thủy sản tại vùng ven bờ, vùng lộng và khai thác thủy sản nội địa trên địa bàn.
+      trang_pdf: 33
+      sha256_pdf: 3fa2a6fdf097c760e975dc1fee60733a965cbcfc9b72467945ff003d562c368f
+    - dieu: 61
+      noi_dung: Điều 61. Xác nhận, chứng nhận nguồn gốc thủy sản từ khai thác 1. Cơ quan có thẩm quyền của Việt Nam xác nhận nguyên liệu, chứng nhận sản phẩm thủy sản có nguồn gốc từ khai thác tại vùng biển Việt Nam không vi phạm quy định khai thác bất hợp pháp cho tổ chức, cá nhân khi có yêu cầu.
+      trang_pdf: 44
+      sha256_pdf: 3fa2a6fdf097c760e975dc1fee60733a965cbcfc9b72467945ff003d562c368f
+    - dieu: 76
+      noi_dung: Điều 76. Quản lý tàu công vụ thủy sản 1. Tàu công vụ thủy sản phải được đăng ký, đăng kiểm theo quy định. 2. Tổ chức được giao quản lý tàu công vụ thủy sản được lựa chọn cơ sở đăng kiểm phù hợp. 3. Thuyền viên và người làm việc trên tàu công vụ thủy sản phải tuân thủ quy định của pháp luật về công chức, viên chức, hàng hải, lao động.
+      trang_pdf: 52
+      sha256_pdf: 3fa2a6fdf097c760e975dc1fee60733a965cbcfc9b72467945ff003d562c368f
+    - dieu: 90
+      noi_dung: Điều 90. Kiểm ngư viên 1. Kiểm ngư viên là công chức được bổ nhiệm vào ngạch Kiểm ngư viên. 2. Kiểm ngư viên được cấp thẻ kiểm ngư, trang phục, phù hiệu, cấp hiệu, biển hiệu kiểm ngư và trang thiết bị chuyên dụng.
+      trang_pdf: 60
+      sha256_pdf: 3fa2a6fdf097c760e975dc1fee60733a965cbcfc9b72467945ff003d562c368f
+    - dieu: 104
+      noi_dung: Điều 104. Hiệu lực thi hành 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2019. 2. Luật Thủy sản số 17/2003/QH11 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành.
+      trang_pdf: 69
+      sha256_pdf: 3fa2a6fdf097c760e975dc1fee60733a965cbcfc9b72467945ff003d562c368f
+ghi_chu: Nạp từ Radar 23/12 (#1331). Văn bản hợp nhất mới nhất của Luật Thủy sản 18/2017/QH14.

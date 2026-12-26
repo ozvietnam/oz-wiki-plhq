@@ -563,5 +563,19 @@ check(
   JSON.stringify({ count117, top117 }),
 );
 
+// (D18) Thu hoạch 16g #257: điều sửa đổi nhiều điều (28/2017 Đ2) không lây nhãn thẩm quyền sang khoản phạt tiền (28/2017 Đ2.42 vẫn bắt TT_01 & tui_tien)
+const ng18 = taoBoChiMucDoThiQuyPham();
+ng18.napTuKho({ so, dieuKhoanDist: dk });
+const n28D2K42 = ng18.db.prepare("SELECT impact_flags, tui_tien_json FROM legal_norms WHERE norm_id = 'norm:28-2017-nd-cp:d2:k42'").get();
+const tt28D2K42 = n28D2K42 ? JSON.parse(n28D2K42.tui_tien_json) : null;
+ng18.close();
+check(
+  '(D18) Điều sửa đổi nhiều điều (28/2017 Đ2) không làm rơi túi tiền khoản sửa mức phạt (Đ2.42 giữ TT_01 1tr–10tr)',
+  Boolean((n28D2K42?.impact_flags || 0) & IMPACT_FLAGS.TT_01_PHAT_TIEN_TO_CHUC)
+    && tt28D2K42?.min_raw === 1000000
+    && tt28D2K42?.max_raw === 10000000,
+  JSON.stringify({ n28D2K42, tt28D2K42 }),
+);
+
 console.log(`\nHoàn tất test-norm-graph-mcp-pack-v2: PASS=${pass}, FAIL=${fail}`);
 if (fail > 0) process.exit(1);

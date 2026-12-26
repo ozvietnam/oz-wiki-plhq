@@ -68,3 +68,4 @@ Thông tư quy định trình tự, thủ tục chứng nhận chất lượng a
 - [[concepts/ktcl-bxd-vlxd-2026]]
 - [[summary/khung-kiem-tra-chuyen-nganh-2026]]
 - [[sources/71-2025-tt-bxd|71/2025/TT-BXD]]
+- [[sources/45-2026-tt-bxd|45/2026/TT-BXD]]

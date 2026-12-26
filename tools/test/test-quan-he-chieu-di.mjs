@@ -135,7 +135,7 @@ try {
     if (/^\d{4}$/.test(tail) && parts.length >= 3) tail = parts[parts.length - 2];
     tail = tail.replace(/-\d{4}$/, '');
     if (!tail || /^\d+$/.test(tail)) return null;
-    const mLoai = tail.match(/^(?:VBHN-(?:TT|NĐ|ND|QĐ|QD)|VBHN|TTLT|TT|QĐ|QD|NĐ|ND|CT|NQ|TB|TBKQXĐTMS|SPS)-([A-ZĐ0-9-]+)$/);
+    const mLoai = tail.match(/^(?:VBHN-(?:TT|NĐ|ND|QĐ|QD|LQ|PL)|VBHN|TTLT|TT|QĐ|QD|NĐ|ND|CT|NQ|TB|TBKQXĐTMS|SPS)-([A-ZĐ0-9-]+)$/);
     if (mLoai) return mLoai[1];
     if (/^(?:QCVN\b|SỬA ĐỔI\b.*\bQCVN\b)/i.test(raw)) return tail;
     return null;
