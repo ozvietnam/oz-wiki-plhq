@@ -1,0 +1,49 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 103/2015/TT-BTC
+loai: THONG_TU
+ten: Ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam
+co_quan: BTC
+ngay_ban_hanh: '2015-07-01'
+hieu_luc_tu: '2015-08-15'
+het_hieu_luc_tu: '2018-01-01'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - phan-loai-hs/danh-muc
+  - phan-loai-hs/chu-giai
+quan_he:
+  huong_dan:
+    - 54/2014/QH13
+    - 08/2015/NĐ-CP
+  bai_bo:
+    - so_hieu: 156/2011/TT-BTC
+      pham_vi: Thông tư 156/2011/TT-BTC và các phụ lục kèm theo
+      tu_ngay: '2015-08-15'
+      can_cu: Điều 2 khoản 2 Thông tư 103/2015/TT-BTC
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=180873
+    truy_cap: '2026-12-27'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2015/08/103-btc.signed.pdf
+    truy_cap: '2026-12-27'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/103-2015-tt-btc.pdf
+  - raw/ocr/103-2015-tt-btc.ocr.txt
+  - wiki/sources/103-2015-tt-btc.md
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=180873), bản PDF gốc ký số phần lời (2 trang, SHA-256 7fff32e6a9008f212daa6fd51dda36089d3dfb7d375a4128401d7dac1c3ec640, Thứ trưởng Đỗ Hoàng Anh Tuấn ký ngày 01-07-2015), OCR 2 trang (raw/ocr/103-2015-tt-btc.ocr.txt) và Điều 4 khoản 2 Thông tư 65/2017/TT-BTC: Điều 2 khoản 1 quy định hiệu lực sau 45 ngày kể từ ngày ký (15-08-2015) và khoản 2 bãi bỏ Thông tư 156/2011/TT-BTC; đã hết hiệu lực toàn bộ từ ngày 01-01-2018 do bị Thông tư 65/2017/TT-BTC thay thế (HET_HIEU_LUC).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-27'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Ban hành kèm theo Thông tư này Danh mục hàng hoá xuất : khẩu, nhập khẩu Việt Nam gồm hai (2) phụ lục.'
+      trang_pdf: 1
+    - dieu: 2
+      noi_dung: 'Điều 2. Tổ chức thực hiện 1. Thông tư này có hiệu lực thi hành sau 45 ngày kể từ ngày ký ban 2. Bãi bỏ Thông tư số 156/2011/TT-BTC ngày 14 tháng 11 năm 2011 của Bộ Tài chính về việc ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu ] : Việt Nam và các phụ lục ban hành kèm theo Thông tư;'
+      trang_pdf: 2
+ghi_chu: 'Khép chuỗi Danh mục hàng hóa XNK Việt Nam lịch sử: 156/2011/TT-BTC → 103/2015/TT-BTC → 65/2017/TT-BTC → 31/2022/TT-BTC.'
+tu_khoa:
+  - danh-muc-hs
+  - ahtn-2012
+  - lich-su
+  - het-hieu-luc

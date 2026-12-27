@@ -1,0 +1,47 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 156/2011/TT-BTC
+loai: THONG_TU
+ten: Về việc ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam
+co_quan: BTC
+ngay_ban_hanh: '2011-11-14'
+hieu_luc_tu: '2012-01-01'
+het_hieu_luc_tu: '2015-08-15'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - phan-loai-hs/danh-muc
+  - phan-loai-hs/chu-giai
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=155137
+    truy_cap: '2026-12-27'
+  - url: https://congbao.chinhphu.vn/van-ban/thong-tu-so-156-2011-tt-btc-4093.htm
+    truy_cap: '2026-12-27'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2011/11/4093/8958-1-201215-16-1562011tt-btcpdf
+    truy_cap: '2026-12-27'
+toan_van:
+  - raw/download/congbaocdn.chinhphu.vn/156-2011-tt-btc.pdf
+  - wiki/sources/156-2011-tt-btc.md
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=155137), Công báo (id=4093), tệp PDF Công báo số 15+16 ngày 03-01-2012 có lớp chữ (99 trang kỳ 1, SHA-256 d02449d4b14cb251756eec4ea05a1c51f9cbecbb0ca4406c57680ef42573f8e8, Thứ trưởng Đỗ Hoàng Anh Tuấn ký ngày 14-11-2011) và Điều 2 khoản 2 Thông tư 103/2015/TT-BTC: có hiệu lực từ ngày 01-01-2012 (Điều 3 khoản 1), từng đính chính bởi QĐ 2914/QĐ-BTC ngày 14-11-2012; đã bị Thông tư 103/2015/TT-BTC bãi bỏ toàn bộ kể từ ngày 15-08-2015 (HET_HIEU_LUC).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-27'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam Ban hành kèm theo Thông tư này Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam, gồm ba (3) Phụ lục: 1. Phụ lục I: Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam; 2. Phụ lục II: Sáu (6) quy tắc tổng quát giải thích việc phân loại hàng hóa theo Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam dựa trên Hệ thống hài hòa mô tả và mã hóa hàng hóa (HS) của Tổ chức Hải quan thế giới;'
+      trang_pdf: 1
+      sha256_pdf: d02449d4b14cb251756eec4ea05a1c51f9cbecbb0ca4406c57680ef42573f8e8
+    - dieu: 2
+      noi_dung: 'Điều 2. Phạm vi áp dụng Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam là cơ sở để: 1. Xây dựng Biểu thuế đối với hàng hóa xuất khẩu, nhập khẩu; 2. Phân loại hàng hóa xuất khẩu, nhập khẩu và các hàng hóa khác có liên quan đến hoạt động xuất khẩu, nhập khẩu; 3. Thống kê nhà nước về hàng hóa xuất khẩu, nhập khẩu;'
+      trang_pdf: 2
+      sha256_pdf: d02449d4b14cb251756eec4ea05a1c51f9cbecbb0ca4406c57680ef42573f8e8
+    - dieu: 3
+      noi_dung: 'Điều 3. Tổ chức thực hiện 1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2012. 2. Bãi bỏ các quy định sau đây: a) Quyết định số 107/2007/QĐ-BTC ngày 25 tháng 12 năm 2007 của Bộ Tài chính về việc ban hành Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam;'
+      trang_pdf: 2
+      sha256_pdf: d02449d4b14cb251756eec4ea05a1c51f9cbecbb0ca4406c57680ef42573f8e8
+ghi_chu: 'Đóng thẻ [miss] #1354: Danh mục hàng hóa XNK Việt Nam lịch sử giai đoạn AHTN 2012 (2012–2015), hết hiệu lực từ 15-08-2015 do bị Thông tư 103/2015/TT-BTC bãi bỏ.'
+tu_khoa:
+  - danh-muc-hs
+  - ahtn-2012
+  - lich-su
+  - het-hieu-luc

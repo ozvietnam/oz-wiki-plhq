@@ -24,7 +24,7 @@ raw_paths:
 
 ## Summary
 
-Thông tư quy định trình tự, thủ tục chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường đối với xe cơ giới, xe máy chuyên dùng và phụ tùng xe cơ giới nhập khẩu. Cơ quan chứng nhận sẽ cấp Chứng chỉ chất lượng thông qua Cổng thông tin một cửa quốc gia hoặc bản giấy trong thời hạn không quá 04 ngày làm việc kể từ ngày kết thúc kiểm tra và hồ sơ được đánh giá đầy đủ, hợp lệ.
+Thông tư quy định trình tự, thủ tục chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường đối với xe cơ giới, xe máy chuyên dùng và phụ tùng xe cơ giới nhập khẩu (hợp nhất từ văn bản gốc [[sources/54-2024-tt-bgtvt]] cùng các lần sửa đổi, bãi bỏ bởi [[sources/69-2025-tt-bxd]], [[sources/71-2025-tt-bxd]] và [[sources/45-2026-tt-bxd]]). Cơ quan chứng nhận sẽ cấp Chứng chỉ chất lượng thông qua Cổng thông tin một cửa quốc gia hoặc bản giấy trong thời hạn không quá 04 ngày làm việc kể từ ngày kết thúc kiểm tra và hồ sơ được đánh giá đầy đủ, hợp lệ.
 
 - **Số hiệu & cơ quan ban hành:** `80/2026/VBHN-TT-BXD` (BXD) · **Ngày ban hành:** 16/09/2026
 - **Hiệu lực & tình trạng:** theo quy định thi hành của văn bản · trạng thái sổ: `CON_HIEU_LUC`
@@ -67,5 +67,7 @@ Thông tư quy định trình tự, thủ tục chứng nhận chất lượng a
 - [[concepts/kiem-tra-chat-luong-bxd]]
 - [[concepts/ktcl-bxd-vlxd-2026]]
 - [[summary/khung-kiem-tra-chuyen-nganh-2026]]
+- [[sources/54-2024-tt-bgtvt|54/2024/TT-BGTVT]]
+- [[sources/69-2025-tt-bxd|69/2025/TT-BXD]]
 - [[sources/71-2025-tt-bxd|71/2025/TT-BXD]]
 - [[sources/45-2026-tt-bxd|45/2026/TT-BXD]]

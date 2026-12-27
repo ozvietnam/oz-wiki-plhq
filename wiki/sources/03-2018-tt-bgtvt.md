@@ -32,7 +32,7 @@ raw_paths:
 
 **Thông tư số `03/2018/TT-BGTVT`** do Bộ Giao thông vận tải ban hành ngày **10/01/2018** *(Thứ trưởng Lê Đình Thọ ký thay Bộ trưởng; đăng Công báo số `403 + 404` ngày `25/02/2018`, tr. `2–49` Công báo, tương ứng tr. `1–48` PDF Công báo)*, có hiệu lực từ **01/03/2018** *(Điều 14)*, từng quy định chi tiết trình tự, hồ sơ và nội dung kiểm tra chất lượng an toàn kỹ thuật và bảo vệ môi trường đối với ô tô nhập khẩu thuộc đối tượng của [[sources/116-2017-nd-cp|Nghị định 116/2017/NĐ-CP]] (gồm **6 Chương, 16 Điều** và **8 Phụ lục** biểu mẫu).
 
-Thông tư này đã **HẾT HIỆU LỰC toàn bộ kể từ ngày `01/01/2025`** do bị Thông tư `54-2024-tt-bgtvt` bãi bỏ toàn bộ tại Điều 22 khoản 2 điểm c *(nay đã hợp nhất cùng [[sources/71-2025-tt-bxd]] và [[sources/45-2026-tt-bxd]] trong [[sources/80-2026-vbhn-tt-bxd|80/2026/VBHN-TT-BXD]])*. Chỉ tham chiếu Thông tư `03/2018/TT-BGTVT` đối với lô ô tô nhập khẩu phát sinh trong giai đoạn `01/03/2018`–`31/12/2024`.
+Thông tư này đã **HẾT HIỆU LỰC toàn bộ kể từ ngày `01/01/2025`** do bị Thông tư [[sources/54-2024-tt-bgtvt]] bãi bỏ toàn bộ tại Điều 22 khoản 2 điểm c *(nay đã hợp nhất cùng [[sources/71-2025-tt-bxd]] và [[sources/45-2026-tt-bxd]] trong [[sources/80-2026-vbhn-tt-bxd|80/2026/VBHN-TT-BXD]])*. Chỉ tham chiếu Thông tư `03/2018/TT-BGTVT` đối với lô ô tô nhập khẩu phát sinh trong giai đoạn `01/03/2018`–`31/12/2024`.
 
 ---
 
@@ -43,7 +43,7 @@ Thông tư này đã **HẾT HIỆU LỰC toàn bộ kể từ ngày `01/01/2025
 | **Ban hành** | `10/01/2018` (Công báo số `403 + 404` ngày `25/02/2018`, tr. `1–48` PDF Công báo / tr. `2–49` Công báo) |
 | **Hiệu lực** | `01/03/2018` (Điều 14; hướng dẫn kiểm tra chất lượng ô tô nhập khẩu theo [[sources/116-2017-nd-cp]]) |
 | **Sửa đổi (lịch sử)** | Từng được sửa đổi, bổ sung bởi `05-2020-tt-bgtvt` (hiệu lực `15/04/2020`) và `30-2024-tt-bgtvt` (hiệu lực `01/10/2024`) |
-| **Hết hiệu lực** | **`01/01/2025`** — bị bãi bỏ toàn bộ theo Điều 22 khoản 2 điểm c Thông tư `54-2024-tt-bgtvt` (hợp nhất tại [[sources/80-2026-vbhn-tt-bxd]]) |
+| **Hết hiệu lực** | **`01/01/2025`** — bị bãi bỏ toàn bộ theo Điều 22 khoản 2 điểm c Thông tư [[sources/54-2024-tt-bgtvt]] (hợp nhất tại [[sources/80-2026-vbhn-tt-bxd]]) |
 | **Áp dụng hiện hành** | Khung chứng nhận chất lượng ATKT & BVMT xe cơ giới, xe máy chuyên dùng, phụ tùng xe cơ giới nhập khẩu tại [[sources/80-2026-vbhn-tt-bxd]] (cùng [[sources/60-2023-nd-cp]] cho ô tô M1/linh kiện theo EVFTA, UKVFTA) |
 
 ---
@@ -84,12 +84,12 @@ Thông tư này đã **HẾT HIỆU LỰC toàn bộ kể từ ngày `01/01/2025
 - [[sources/116-2017-nd-cp]] — Nghị định khung điều kiện sản xuất, lắp ráp, nhập khẩu ô tô (văn bản được `03/2018/TT-BGTVT` hướng dẫn)
 - [[sources/17-2020-nd-cp]] — Nghị định sửa đổi, bổ sung một số điều của `116/2017/NĐ-CP`
 - [[sources/60-2023-nd-cp]] — Nghị định kiểm tra, chứng nhận chất lượng ô tô M1 và linh kiện nhập khẩu theo EVFTA, UKVFTA (`CON_HIEU_LUC`)
-- [[sources/80-2026-vbhn-tt-bxd]] — Văn bản hợp nhất Thông tư `54-2024-tt-bgtvt` và các thông tư sửa đổi về chứng nhận chất lượng xe cơ giới, xe máy chuyên dùng, phụ tùng xe cơ giới nhập khẩu (`CON_HIEU_LUC`)
+- [[sources/80-2026-vbhn-tt-bxd]] — Văn bản hợp nhất Thông tư [[sources/54-2024-tt-bgtvt]] và các thông tư sửa đổi về chứng nhận chất lượng xe cơ giới, xe máy chuyên dùng, phụ tùng xe cơ giới nhập khẩu (`CON_HIEU_LUC`)
 
 ---
 
 ## Notes
 
 - Toàn văn đối chiếu từ PDF lớp chữ Công báo số `403 + 404` ngày `25/02/2018` (`raw/download/congbaocdn.chinhphu.vn/03-2018-tt-bgtvt.pdf`, `48` trang PDF tương ứng tr. `2–49` Công báo, `618.524` byte, SHA-256 `12b2e605d6d6ce7db66bd1cf0acb07dfbcd0e9373b150269b2f1da7c3138ed24`).
-- Lưu ý đối chiếu văn bản bãi bỏ: tại Điều 22 khoản 2 điểm c Thông tư `54-2024-tt-bgtvt` (và bản hợp nhất [[sources/80-2026-vbhn-tt-bxd]]), ngày ban hành của `03/2018/TT-BGTVT` bị in nhầm là `15/01/2018`, trong khi bản gốc Công báo và ngay điểm d liền kề (`05-2020-tt-bgtvt`) đều ghi đúng là `10/01/2018`.
-- Các văn bản lịch sử/chưa mở mục riêng trong sổ đăng ký (`54-2024-tt-bgtvt`, `05-2020-tt-bgtvt`, `30-2024-tt-bgtvt`, `31-2011-tt-bgtvt`, `55-2014-tt-bgtvt`) được viết dạng slug gạch nối.
+- Lưu ý đối chiếu văn bản bãi bỏ: tại Điều 22 khoản 2 điểm c Thông tư [[sources/54-2024-tt-bgtvt]] (và bản hợp nhất [[sources/80-2026-vbhn-tt-bxd]]), ngày ban hành của `03/2018/TT-BGTVT` bị in nhầm là `15/01/2018`, trong khi bản gốc Công báo và ngay điểm d liền kề (`05-2020-tt-bgtvt`) đều ghi đúng là `10/01/2018`.
+- Các văn bản lịch sử chưa mở mục riêng trong sổ đăng ký (`05-2020-tt-bgtvt`, `30-2024-tt-bgtvt`, `31-2011-tt-bgtvt`, `55-2014-tt-bgtvt`) được viết dạng slug gạch nối; Thông tư bãi bỏ [[sources/54-2024-tt-bgtvt]] đã mở trang riêng.

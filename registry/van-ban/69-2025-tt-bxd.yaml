@@ -1,0 +1,85 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 69/2025/TT-BXD
+loai: THONG_TU
+ten: Quy định dán nhãn năng lượng đối với các phương tiện sử dụng năng lượng thuộc phạm vi quản lý của Bộ Xây dựng
+co_quan: BXD
+ngay_ban_hanh: '2025-12-31'
+hieu_luc_tu: '2026-01-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bxd
+  - kiem-tra-chuyen-nganh/nhan-hang-hoa
+quan_he:
+  bai_bo:
+    - so_hieu: 54/2024/TT-BGTVT
+      pham_vi: Điều 16, khoản 9 Điều 19 và Phụ lục XIX về dán nhãn năng lượng
+      tu_ngay: '2026-01-01'
+      can_cu: Điều 12 khoản 4 điểm b và c Thông tư 69/2025/TT-BXD
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=216637
+    truy_cap: '2026-12-27'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/69-bxd.pdf
+    truy_cap: '2026-12-27'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/69-2025-tt-bxd.pdf
+  - wiki/sources/69-2025-tt-bxd.md
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=216637) và toàn văn PDF có lớp chữ 69-bxd.pdf (5 trang 12 Điều phần quy phạm + Phụ lục I–V tệp rời trên Cổng Chính phủ, SHA-256 85699a7a2f04e69bc660376bdc835b24784cbb687da0bd1e5eafc91fde7ce708, Thứ trưởng Lê Anh Tuấn ký ngày 31-12-2025): áp dụng đối với doanh nghiệp nhập khẩu phương tiện sử dụng năng lượng thuộc quản lý Bộ Xây dựng (Điều 2); có hiệu lực từ ngày 01-01-2026 (Điều 12 khoản 1); khoản 4 bãi bỏ quy định dán nhãn năng lượng tại 54/2024/TT-BGTVT (Điều 16, 19.9, Phụ lục XIX), 43/2014/TTLT-BGTVT-BCT và 55/2024/TT-BGTVT. Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-27'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh 1. Thông tư này hướng dẫn quy định tại khoản 3 Điều 39 Luật Sử dụng năng lượng tiết kiệm và hiệu quả số 50/2010/QH12 được sửa đổi, bổ sung bởi khoản 17 Điều 1 Luật số 77/2025/QH15 sửa đổi, bổ sung một số điều của Luật sử dụng năng lượng tiết kiệm và hiệu quả về dán nhãn năng lượng đối với các phương tiện sử dụng năng lượng.
+      trang_pdf: 1
+      sha256_pdf: 85699a7a2f04e69bc660376bdc835b24784cbb687da0bd1e5eafc91fde7ce708
+    - dieu: 2
+      noi_dung: Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với cơ sở sản xuất, doanh nghiệp nhập khẩu, phân phối, kinh doanh phương tiện bao gồm cả trên nền tảng thương mại điện tử và phòng thử nghiệm mức tiêu thụ năng lượng phương tiện thuộc phạm vi quản lý của Bộ Xây dựng.
+      trang_pdf: 2
+      sha256_pdf: 85699a7a2f04e69bc660376bdc835b24784cbb687da0bd1e5eafc91fde7ce708
+    - dieu: 3
+      noi_dung: Điều 3. Quy định chung về dán nhãn năng lượng phương tiện Mức tiêu thụ năng lượng in trên nhãn năng lượng phương tiện phải phù hợp với mức tiêu thụ năng lượng trong Báo cáo thử nghiệm mức tiêu thụ năng lượng theo quy định của Bộ trưởng Bộ Xây dựng về trình tự, thủ tục chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường xe cơ giới, xe máy chuyên dùng, phụ tùng xe cơ giới trong sản xuất, lắp ráp và nhập khẩu.
+      trang_pdf: 2
+      sha256_pdf: 85699a7a2f04e69bc660376bdc835b24784cbb687da0bd1e5eafc91fde7ce708
+    - dieu: 4
+      noi_dung: Điều 4. Danh mục phương tiện phải dán nhãn năng lượng Danh mục phương tiện phải dán nhãn năng lượng được quy định tại Phụ lục I ban hành kèm theo Thông tư này.
+      trang_pdf: 2
+      sha256_pdf: 85699a7a2f04e69bc660376bdc835b24784cbb687da0bd1e5eafc91fde7ce708
+    - dieu: 5
+      noi_dung: Điều 5. Quy định về nội dung, quy cách nhãn năng lượng phương tiện Nội dung, quy cách nhãn năng lượng phương tiện theo mẫu quy định tại Phụ lục II ban hành kèm theo Thông tư này.
+      trang_pdf: 2
+      sha256_pdf: 85699a7a2f04e69bc660376bdc835b24784cbb687da0bd1e5eafc91fde7ce708
+    - dieu: 6
+      noi_dung: Điều 6. Quy định phòng thử nghiệm mức tiêu thụ năng lượng của phương tiện Phòng thử nghiệm mức tiêu thụ năng lượng của phương tiện là phòng thử nghiệm thuộc tổ chức kinh doanh dịch vụ thử nghiệm chất lượng sản phẩm, hàng hóa đáp ứng các quy định tại Điều 5 Nghị định 107/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ quy định về điều kiện kinh doanh dịch vụ đánh giá sự phù hợp được sửa đổi, bổ sung được sửa đổi, bổ sung bởi Nghị định số
+      trang_pdf: 2
+      sha256_pdf: 85699a7a2f04e69bc660376bdc835b24784cbb687da0bd1e5eafc91fde7ce708
+    - dieu: 7
+      noi_dung: Điều 7. Hướng dẫn, công bố dán nhãn năng lượng phương tiện 1.Tiếp nhận hồ sơ công bố dán nhãn năng lượng phương tiện Cơ sở sản xuất, doanh nghiệp nhập khẩu, phân phối, kinh doanh phương tiện gửi trực tiếp, qua hệ thống bưu điện hoặc trên môi trường điện tử hồ sơ công bố dán nhãn năng lượng theo quy định tại Nghị định của Chính phủ quy định chi
+      trang_pdf: 2
+      sha256_pdf: 85699a7a2f04e69bc660376bdc835b24784cbb687da0bd1e5eafc91fde7ce708
+    - dieu: 8
+      noi_dung: Điều 8. Công nhận nhãn năng lượng của phương tiện nhập khẩu 1. Việc công nhận nhãn năng lượng của nước ngoài đối với phương tiện nhập khẩu được thực hiện theo quy định của điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
+      trang_pdf: 3
+      sha256_pdf: 85699a7a2f04e69bc660376bdc835b24784cbb687da0bd1e5eafc91fde7ce708
+    - dieu: 9
+      noi_dung: Điều 9. Đình chỉ, thu hồi việc dán nhãn năng lượng 1. Cục Đăng kiểm Việt Nam đình chỉ việc dán nhãn năng lượng phương tiện theo quy định tại Nghị định của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Sử dụng năng lượng tiết kiệm và hiệu quả. Việc đình chỉ được thể hiện theo mẫu quy định tại Phụ lục V ban hành kèm theo Thông tư.
+      trang_pdf: 3
+      sha256_pdf: 85699a7a2f04e69bc660376bdc835b24784cbb687da0bd1e5eafc91fde7ce708
+    - dieu: 10
+      noi_dung: Điều 10. Trách nhiệm của cơ sở sản xuất, doanh nghiệp nhập khẩu, phân phối, kinh doanh phương tiện 1. Tuân thủ các quy định về dán nhãn năng lượng cho phương tiện theo quy định tại Thông tư này. 2. Thực hiện chế độ báo cáo theo quy định tại Nghị định của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Sử dụng năng lượng tiết kiệm và hiệu quả gửi đến Cục đăng kiểm Việt Nam.
+      trang_pdf: 4
+      sha256_pdf: 85699a7a2f04e69bc660376bdc835b24784cbb687da0bd1e5eafc91fde7ce708
+    - dieu: 11
+      noi_dung: Điều 11. Trách nhiệm của Cục Đăng kiểm Việt Nam 1. Tổ chức thực hiện việc tiếp nhận, đăng tải Giấy công bố dán nhãn năng lượng lên cổng thông tin điện tử của Cục Đăng kiểm Việt Nam. 2. Kiểm tra việc thực hiện thử nghiệm phương tiện để dán nhãn năng lượng tại các phòng thử nghiệm. 3. Đình chỉ, thu hồi việc dán nhãn năng lượng phương tiện theo quy định.
+      trang_pdf: 4
+      sha256_pdf: 85699a7a2f04e69bc660376bdc835b24784cbb687da0bd1e5eafc91fde7ce708
+    - dieu: 12
+      noi_dung: Điều 12. Điều khoản thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 01 năm 2026. 2. Kiểu loại phương tiện đã được cấp giấy chứng nhận mức tiêu thụ năng lượng hoặc giấy chứng nhận an toàn kỹ thuật và bảo vệ môi trường kết hợp mức tiêu thụ năng lượng trước ngày Thông tư này có hiệu lực được sử dụng các nhãn năng lượng đã in theo quy định trước đây đến hết ngày 31 tháng 12 năm 2027.
+      trang_pdf: 4
+      sha256_pdf: 85699a7a2f04e69bc660376bdc835b24784cbb687da0bd1e5eafc91fde7ce708
+ghi_chu: Khép nối đầy đủ chuỗi 54/2024/TT-BGTVT → 69/2025/TT-BXD → 71/2025/TT-BXD → 45/2026/TT-BXD trong 80/2026/VBHN-TT-BXD.
+tu_khoa:
+  - dan-nhan-nang-luong
+  - phuong-tien-nhap-khau
+  - bxd
