@@ -394,11 +394,12 @@ try {
     && Object.values(cmMaReal.anh_xa_ahtn_cu?.mapping || {}).every((v) => demLa(btReal, v.hs_moi) > 0),
     JSON.stringify({ tong_mapping: Object.keys(axReal?.mapping || {}).length, anh_xa: cmMaReal.anh_xa_ahtn_cu?.tong_duoc_anh_xa }));
 
-  t('kho thật (RAM): chinh-sach-mo-ta (14 quy tắc, 25 viết tắt, đủ can_cu_chi_tiet, 0 lỗi kiểm)',
+  t('kho thật (RAM): chinh-sach-mo-ta (≥15 quy tắc gồm quy tắc phế liệu, 25 viết tắt, đủ can_cu_chi_tiet, 0 lỗi kiểm)',
     kiemChinhSachMoTa(csDataReal, soReal).length === 0
     && csOutReal.luoc_do_phien_ban === LUOC_DO_PHIEN_BAN
-    && csOutReal.tong_quy_tac === 14
-    && csOutReal.quy_tac.length === 14
+    && csOutReal.tong_quy_tac >= 15
+    && csOutReal.quy_tac.length === csOutReal.tong_quy_tac
+    && csOutReal.quy_tac.some((r) => r.id === 'nhap-khau-phe-lieu-nguyen-lieu-san-xuat')
     && Object.keys(TU_DIEN_VIET_TAT_PLHQ).length === 25
     && Object.keys(csOutReal.tu_dien_viet_tat || {}).length === 25
     && csOutReal.canh_bao_tang_2.includes('VUA_SUY_RA')
@@ -454,7 +455,7 @@ try {
     && manifestOut?.tong_tep === 17
     && hsTheoMaOut?.anh_xa_ahtn_cu?.tong_duoc_anh_xa >= 100
     && hsTheoMaOut?.chuyen_tiep_hs_2028?.chuan_anh_xa === 'hs-2028-migration@1'
-    && csOutFile?.tong_quy_tac === 14
+    && csOutFile?.tong_quy_tac >= 15
     && Object.keys(csOutFile?.tu_dien_viet_tat || {}).length === 25
     && dkOutFile?.thong_ke?.so_dong_rac_da_loc >= 0,
     JSON.stringify({ allPresent, allSchemaOk, noBoundaryLeak, anhXa: hsTheoMaOut?.anh_xa_ahtn_cu?.tong_duoc_anh_xa, cs: csOutFile?.tong_quy_tac, rac: dkOutFile?.thong_ke?.so_dong_rac_da_loc }));
