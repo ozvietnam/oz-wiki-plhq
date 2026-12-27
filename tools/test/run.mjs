@@ -805,6 +805,44 @@ t('cổng #119/2025: bắt ĐỎ "Chỉ cấm/Chỉ áp dụng" đứng sau dấ
   && rows119CamThat.every((o) => /Cấm sản xuất/.test(o.dieu_kien || '') && !/(?<![\p{L}\p{N}])Chỉ\s+(?:cấm|áp\s+dụng)/iu.test(o.dieu_kien || '')),
   JSON.stringify({ loiChiCam, rows119DieuKien: rows119DieuKien.map((o) => o.dieu_kien), rows119CamThat: rows119CamThat.map((o) => o.dieu_kien) }));
 
+const it08That = dsThat.find((x) => x.tep === 'danh-muc/08-2023-tt-bct.csv');
+const rows08Gao = it08That ? it08That.dong.filter((o) => o.phu_luc === 'Phụ lục III') : [];
+const rows08ThuocLa = it08That ? it08That.dong.filter((o) => o.phu_luc === 'Phụ lục V') : [];
+const it47That = dsThat.find((x) => x.tep === 'danh-muc/47-2018-tt-nhnn.csv');
+const rows47Nhap = it47That ? it47That.dong.filter((o) => o.nhom === 'I.1') : [];
+const rows47Xuat = it47That ? it47That.dong.filter((o) => o.nhom === 'II.1') : [];
+const BLOCKING_TAC_DONG = new Set(['GIAY_PHEP', 'CAM_NHAP_KHAU', 'KIEM_TRA_CHAT_LUONG', 'KIEM_TRA_ATTP', 'KIEM_DICH_DONG_VAT', 'KIEM_DICH_THUC_VAT', 'CONG_BO_HOP_QUY', 'DANG_KY_LUU_HANH']);
+const dongChanChiXuat = dsThat.flatMap((tbl) => tbl.dong
+  .filter((o) => BLOCKING_TAC_DONG.has(o.loai_tac_dong) && /xuất\s*khẩu/i.test(o.dieu_kien || '') && !/nhập\s*khẩu|tạm\s*nhập|XNK|xuất,\s*nhập|xuất\s*nhập/i.test(o.dieu_kien || ''))
+  .map((o) => `${tbl.tep}:${o._dong} ${o.ma_hs} ${o.loai_tac_dong}`));
+t('cổng chiều XNK (#08/2023 PL III gạo + #47/2018 II.1 vàng XK): 13 mã gạo PL III và 2 mã vàng XK dùng KHAC, không còn dòng chặn nhập chỉ nói xuất khẩu trên toàn kho',
+  rows08Gao.length === 13
+  && rows08Gao.every((o) => o.ma_hs.startsWith('1006') && o.loai_tac_dong === 'KHAC' && /thóc,\s*gạo\s*xuất\s*khẩu/i.test(o.dieu_kien || ''))
+  && rows08ThuocLa.length === 14
+  && rows08ThuocLa.every((o) => o.loai_tac_dong === 'GIAY_PHEP')
+  && rows47Nhap.length === 2
+  && rows47Nhap.every((o) => o.loai_tac_dong === 'GIAY_PHEP')
+  && rows47Xuat.length === 2
+  && rows47Xuat.every((o) => o.loai_tac_dong === 'KHAC')
+  && dongChanChiXuat.length === 0,
+  JSON.stringify({ rows08Gao: rows08Gao.length, rows47Xuat: rows47Xuat.map((o) => o.loai_tac_dong), dongChanChiXuat }));
+
+const it292That = dsThat.find((x) => x.tep === 'danh-muc/292-2026-nd-cp.csv');
+const ma292YTe = ['9018', '9019', '9020', '9021', '9022'];
+const rows292YTe = it292That ? it292That.dong.filter((o) => ma292YTe.includes(o.ma_hs)) : [];
+t('cổng #292/2026 Mục II.7 Phụ lục I: đủ 5 nhóm 9018–9022 thiết bị y tế đã qua sử dụng, bắt đầu bằng "Chỉ cấm..." và nêu rõ đối chiếu từ danh mục cũ 08/2023/TT-BCT',
+  rows292YTe.length === 5
+  && ma292YTe.every((m) => rows292YTe.some((o) => o.ma_hs === m))
+  && rows292YTe.every((o) => o.nhom === 'Chương 90'
+    && o.phu_luc === 'Phụ lục I'
+    && o.loai_tac_dong === 'CAM_NHAP_KHAU'
+    && o.trang === '47'
+    && /^Chỉ cấm thiết bị y tế đã qua sử dụng\b/.test(o.dieu_kien || '')
+    && /Nghị định gốc không in mã HS/i.test(o.dieu_kien || '')
+    && /08\/2023\/TT-BCT/.test(o.dieu_kien || '')
+    && !/\.\.\.$/.test(o.mo_ta || '')),
+  JSON.stringify(rows292YTe.map((o) => ({ ma_hs: o.ma_hs, dieu_kien: o.dieu_kien, trang: o.trang }))));
+
 function readFileSyncSafe(p) { try { return readFileSync(join(ROOT, p), 'utf8'); } catch { return null; } }
 function execSyncNode(cmd) { return execSync(cmd, { cwd: ROOT, encoding: 'utf8' }); }
 function existsSyncSafe(p) { try { return existsSync(join(ROOT, p)); } catch { return false; } }
