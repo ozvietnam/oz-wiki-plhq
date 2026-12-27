@@ -247,9 +247,10 @@ export function coChiCamSaiViTri(loaiTacDong, dieuKien) {
   if (loaiTacDong !== 'CAM_NHAP_KHAU' && loaiTacDong !== 'CAM_XUAT_KHAU') return false;
   const t = String(dieuKien || '').trim();
   if (!t) return false;
-  for (const m of t.matchAll(/chỉ\s+(?:cấm|áp\s+dụng)/giu)) {
+  for (const m of t.matchAll(/(?<![\p{L}\p{N}])chỉ\s+(?:cấm|áp\s+dụng)/giu)) {
     const before = t.slice(0, m.index);
-    if (m.index !== 0 && !/[.;]\s*$/.test(before)) return true;
+    if (m.index === 0 || /[.;]\s*$/u.test(before) || /(?:^|[^\p{L}\p{N}])đình\s+$/iu.test(before)) continue;
+    return true;
   }
   return false;
 }
