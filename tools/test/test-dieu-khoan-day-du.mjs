@@ -733,15 +733,69 @@ try {
   // 12. Hồi quy 163/2025/NĐ-CP Điều 82 đầy đủ 17 khoản (gồm khoản 7 miễn khai báo hóa chất), không còn cụt ở khoản 5
   const f163 = join(ROOT, 'data/dieu-khoan-day-du/163-2025-nd-cp.dieu.jsonl');
   if (existsSync(f163)) {
-    await test('kho thật: 163/2025/NĐ-CP Điều 82 đủ cả 17 khoản (có khoản 7 miễn khai báo hóa chất)', () => {
+    await test('kho thật: 163/2025/NĐ-CP Điều 82 đủ cả 17 khoản (có khoản 7 miễn khai báo hóa chất) và Điều 5/62/83/89/95 giữ nguyên trọn điều', () => {
       const rows163 = readFileSync(f163, 'utf8').trim().split('\n').map((l) => JSON.parse(l));
       const d82 = rows163.filter((r) => r.dieu === 82);
       const khoans = d82.map((r) => r.khoan);
       assert.deepEqual(khoans, Array.from({ length: 17 }, (_, i) => i + 1));
       const k7 = d82.find((r) => r.khoan === 7);
       assert.ok(k7 && /không phải thực hiện thủ tục khai báo hóa chất/iu.test(k7.noi_dung), `Thiếu khoản 7 miễn khai báo hóa chất: ${k7?.noi_dung}`);
+      for (const d of [5, 62, 83, 89, 95]) {
+        const rs = rows163.filter((r) => r.dieu === d);
+        assert.equal(rs.length, 1, `Điều ${d} không được tách lủng khoản từ OCR`);
+        assert.equal(rs[0].khoan ?? null, null);
+        assert.ok(rs[0].noi_dung.startsWith(`Điều ${d}.`), `Mất tiêu đề Điều ${d}`);
+      }
     });
   }
+
+  // 13. Không rớt mở đầu/khoản 1 khi thiếu "1." ở đầu điều hoặc tách nhầm "8)" sau trích dẫn mở ngoặc chưa đóng
+  await test('chayTrichDieuKhoanDayDu giữ nguyên trọn điều khi thiếu khoản 1 hoặc có "8)" sau dấu ngoặc kép mở', () => {
+    const tmp = makeTmp();
+    mkdirSync(join(tmp, 'raw'), { recursive: true });
+    writeFileSync(join(tmp, 'raw', 'luon-du-khoan-1.txt'), [
+      'Điều 1. Phạm vi điều chỉnh',
+      '1. Quy định chung.',
+      '',
+      'Điều 2. Thẩm quyền cấp phép',
+      'Việc thẩm định thực hiện theo quy định sau đây:',
+      '2. Hồ sơ nộp qua Cổng dịch vụ công.',
+      '3. Thời hạn giải quyết 05 ngày làm việc.',
+      '',
+      'Điều 3. Thông quan hàng hóa',
+      '1. Thông quan xuất khẩu "mẫu đối chiếu thiếu dấu đóng',
+      '2. Kiểm tra điều kiện tại điểm a khoản 1:',
+      '8) Phiếu kiểm nghiệm lô hàng nhập khẩu.',
+    ].join('\n'), 'utf8');
+    writeMinimalRegistry(tmp, [
+      {
+        slug: 'luon-du-khoan-1',
+        data: {
+          so_hieu: '99/2026/NĐ-CP',
+          loai: 'NGHI_DINH',
+          ten: 'Kiểm thử giữ mở đầu và chống tách nhầm ngoặc đơn',
+          co_quan: 'CP',
+          ngay_ban_hanh: '2026-01-01',
+          tinh_trang: 'CON_HIEU_LUC',
+          nguon: [{ url: 'https://vbpl.vn/luon-du-khoan-1', truy_cap: '2026-01-01' }],
+          toan_van: 'raw/luon-du-khoan-1.txt',
+          xac_minh: { muc: 'NGUON_A', hieu_luc_da_doi_chieu: true, ngay: '2026-01-01' },
+        },
+      },
+    ]);
+    const res = chayTrichDieuKhoanDayDu({ root: tmp, slugs: ['luon-du-khoan-1'], write: true, coPdftotext: false });
+    assert.equal(res.da_trich, 1);
+    const rows = readFileSync(join(tmp, 'data/dieu-khoan-day-du/luon-du-khoan-1.dieu.jsonl'), 'utf8')
+      .trim().split('\n').map((l) => JSON.parse(l));
+    const d2 = rows.filter((r) => r.dieu === 2);
+    assert.equal(d2.length, 1);
+    assert.equal(d2[0].khoan ?? null, null);
+    assert.ok(d2[0].noi_dung.includes('Việc thẩm định thực hiện theo quy định sau đây:'), 'Không được làm rớt mở đầu trước khoản 2');
+    const d3 = rows.filter((r) => r.dieu === 3);
+    assert.equal(d3.length, 1);
+    assert.equal(d3[0].khoan ?? null, null);
+    assert.ok(d3[0].noi_dung.includes('8) Phiếu kiểm nghiệm lô hàng nhập khẩu.'), 'Không được mất nội dung sau "8)"');
+  });
 
   console.log(`\n${passed}/${passed + failed} test điều khoản đầy đủ đạt.`);
 } finally {
