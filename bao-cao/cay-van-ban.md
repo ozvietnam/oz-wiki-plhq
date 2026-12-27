@@ -1,6 +1,6 @@
 # Cây văn bản pháp luật XNK — 2026-12-27
 
-3727 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3730 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -3731,13 +3731,14 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Kiểm dịch động vật, thực vật, thuỷ sản, y tế `kiem-tra-chuyen-nganh/kiem-dich`
 
-61 văn bản, 47 chưa hết hiệu lực.
+64 văn bản, 50 chưa hết hiệu lực.
 
 - 🔵 [16/2026/TT-BNG](../registry/van-ban/16-2026-tt-bng.yaml) — Quy định thủ tục cấp Giấy phép nhập cảnh thi thể, hài cốt, tro cốt về Việt Nam
 - 🟢 [124/2026/VBHN-TT-BNNMT](../registry/van-ban/124-2026-vbhn-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật Quốc gia về Kiểm dịch và Bảo vệ thực vật
 - 🟢 [123/2026/VBHN-TT-BNNMT](../registry/van-ban/123-2026-vbhn-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về bảo vệ và kiểm dịch thực vật
 - 🟢 [114/2026/VBHN-TT-BNNMT](../registry/van-ban/114-2026-vbhn-tt-bnnmt.yaml) — Văn bản hợp nhất Quy chuẩn kỹ thuật quốc gia về Kiểm dịch và Bảo vệ thực vật
 - 🟢 [115/2026/VBHN-TT-BNNMT](../registry/van-ban/115-2026-vbhn-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật Quốc gia về Kiểm dịch và Bảo vệ thực vật
+- 🔵 [52/2026/TT-BNNMT](../registry/van-ban/52-2026-tt-bnnmt.yaml) — Quy định về kiểm dịch động vật, sản phẩm động vật
 - 🟢 [110/2026/VBHN-TT-BNNMT](../registry/van-ban/110-2026-vbhn-tt-bnnmt.yaml) — Ban hành quy định về quy trình phân tích nguy cơ dịch hại đối với vật thể thuộc diện kiểm dịch thực vật phải phân tích nguy cơ trước khi nhập khẩu vào Việt Nam
 - 🟢 [111/2026/VBHN-TT-BNNMT](../registry/van-ban/111-2026-vbhn-tt-bnnmt.yaml) — Hợp nhất Thông tư ban hành Quy chuẩn kỹ thuật quốc gia về yêu cầu đối với vật thể thuộc diện kiểm dịch thực vật nhập khẩu
 - 🟢 [108/2026/VBHN-TT-BNNMT](../registry/van-ban/108-2026-vbhn-tt-bnnmt.yaml) — Hợp nhất Thông tư quy định về kiểm dịch thực vật nội địa
@@ -3747,13 +3748,14 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🟢 [100/2026/VBHN-TT-BNNMT](../registry/van-ban/100-2026-vbhn-tt-bnnmt.yaml) — Hợp nhất Thông tư ban hành Danh mục đối tượng kiểm dịch thực vật của nước Cộng hòa xã hội chủ nghĩa Việt Nam
 - 🟢 [99/2026/VBHN-TT-BNNMT](../registry/van-ban/99-2026-vbhn-tt-bnnmt.yaml) — Hợp nhất Thông tư quy định hồ sơ nghiệp vụ kiểm dịch thực vật
 - 🟢 [3445/QĐ-BNNMT](../registry/van-ban/3445-qd-bnnmt-2026.yaml) — Về việc công bố thủ tục hành chính được sửa đổi, bổ sung lĩnh vực trồng trọt và bảo vệ thực vật thuộc phạm vi chức năng quản lý của Bộ Nông nghiệp và Môi trường
-- 🟢 [67/2026/VBHN-BNNMT](../registry/van-ban/67-2026-vbhn-bnnmt.yaml) — Quy định về kiểm dịch động vật, sản phẩm động vật trên cạn
+- 🟢 [67/2026/VBHN-BNNMT](../registry/van-ban/67-2026-vbhn-bnnmt.yaml) — Quy định về kiểm dịch động vật, sản phẩm động vật trên cạn _(hết hiệu lực 2027-01-01)_
 - 🟢 [165/2026/NĐ-CP](../registry/van-ban/165-2026-nd-cp.yaml) — Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Phòng bệnh
 - 🟡 [20/2026/TT-BNNMT](../registry/van-ban/20-2026-tt-bnnmt.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 24/2022/TT-BNNPTNT ngày 30 tháng 12 năm 2022 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về cơ sở, vùng an toàn dịch bệnh động vật
 - 🟢 [8881/CHQ-GSQL](../registry/van-ban/8881-chq-gsql-2026.yaml) — Về việc kiểm dịch, kiểm tra nhà nước về an toàn thực phẩm đối với các lô hàng là sản phẩm động vật, thủy sản nhập khẩu làm thực phẩm
 - 🟢 [07/2026/TT-BNNMT](../registry/van-ban/07-2026-tt-bnnmt.yaml) — Quy định chi tiết một số điều của Luật Bảo vệ và kiểm dịch thực vật, Luật Trồng trọt và sửa đổi, bổ sung một số điều của các thông tư trong lĩnh vực trồng trọt và bảo vệ thực vật
 - 🟢 [32/2026/NĐ-CP](../registry/van-ban/32-2026-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực chăn nuôi và thú y
-- 🟢 [01/2026/TT-BNNMT](../registry/van-ban/01-2026-tt-bnnmt.yaml) — Quy định về kiểm dịch động vật, sản phẩm động vật trên cạn
+- 🟢 [03/2026/TT-BNNMT](../registry/van-ban/03-2026-tt-bnnmt.yaml) — Quy định về kiểm dịch động vật, sản phẩm động vật thủy sản _(hết hiệu lực 2027-01-01)_
+- 🟢 [01/2026/TT-BNNMT](../registry/van-ban/01-2026-tt-bnnmt.yaml) — Quy định về kiểm dịch động vật, sản phẩm động vật trên cạn _(hết hiệu lực 2027-01-01)_
 - 🟢 [146/2025/QH15](../registry/van-ban/146-2025-qh15.yaml) — Luật sửa đổi, bổ sung một số điều của 15 luật trong lĩnh vực nông nghiệp và môi trường
 - 🟢 [114/2025/QH15](../registry/van-ban/114-2025-qh15.yaml) — Luật Phòng bệnh
 - 🟡 [09/2025/TT-BNNMT](../registry/van-ban/09-2025-tt-bnnmt.yaml) — Quy định phân quyền, phân cấp và phân định thẩm quyền trong lĩnh vực quản lý nhà nước về chăn nuôi và thú y
@@ -3785,6 +3787,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - ⚫ [90/2017/NĐ-CP](../registry/van-ban/90-2017-nd-cp.yaml) — Quy định xử phạt vi phạm hành chính trong lĩnh vực thú y _(hết hiệu lực 2026-08-01)_
 - ⚫ [39/2017/NĐ-CP](../registry/van-ban/39-2017-nd-cp.yaml) — Về quản lý thức ăn chăn nuôi, thủy sản _(hết hiệu lực 2020-03-05)_
 - ⚫ [25/2016/TT-BNNPTNT](../registry/van-ban/25-2016-tt-bnnptnt.yaml) — Quy định về kiểm dịch động vật, sản phẩm động vật trên cạn _(hết hiệu lực 2026-01-01)_
+- 🟢 [11/2016/TT-BNNPTNT](../registry/van-ban/11-2016-tt-bnnptnt.yaml) — Quy định trang phục, phù hiệu, cấp hiệu, biển hiệu, thẻ kiểm dịch động vật _(hết hiệu lực 2027-01-01)_
 - 🟡 [35/2016/NĐ-CP](../registry/van-ban/35-2016-nd-cp.yaml) — Quy định chi tiết một số điều của Luật thú y
 - 🟢 [79/2015/QH13](../registry/van-ban/79-2015-qh13.yaml) — Luật Thú y
 - 🟡 [05/2015/TT-BNNPTNT](../registry/van-ban/05-2015-tt-bnnptnt.yaml) — Quy định về trình tự, thủ tục cấp Giấy chứng nhận hành nghề xử lý vật thể thuộc diện kiểm dịch thực vật
@@ -3995,7 +3998,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Danh mục thuộc Bộ Nông nghiệp và Môi trường `kiem-tra-chuyen-nganh/bnnmt`
 
-128 văn bản, 94 chưa hết hiệu lực.
+131 văn bản, 97 chưa hết hiệu lực.
 
 - 🟢 [213/2026/VBHN-LQ-VPQH](../registry/van-ban/213-2026-vbhn-lq-vpqh.yaml) — Luật Thủy sản (hợp nhất)
 - 🔵 [89/2026/TT-BNNMT](../registry/van-ban/89-2026-tt-bnnmt.yaml) — Quy định về quản lý thuốc thú y
@@ -4010,6 +4013,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🔵 [70/2026/TT-BNNMT](../registry/van-ban/70-2026-tt-bnnmt.yaml) — Quy định việc cập nhật, khai thác và quản lý cơ sở dữ liệu chuyên ngành thủy sản
 - 🟢 [116/2026/VBHN-TT-BNNMT](../registry/van-ban/116-2026-vbhn-tt-bnnmt.yaml) — Quy định về lưu mẫu giống cây trồng; kiểm định ruộng giống, lấy mẫu vật liệu nhân giống cây trồng; kiểm tra nhà nước về chất lượng giống cây trồng nhập khẩu
 - 🔵 [419/2026/NĐ-CP](../registry/van-ban/419-2026-nd-cp.yaml) — Quy định xử phạt vi phạm hành chính trong lĩnh vực khoáng sản
+- 🔵 [52/2026/TT-BNNMT](../registry/van-ban/52-2026-tt-bnnmt.yaml) — Quy định về kiểm dịch động vật, sản phẩm động vật
 - 🟢 [412/2026/NĐ-CP](../registry/van-ban/412-2026-nd-cp.yaml) — Quy định về xử phạt vi phạm hành chính trong lĩnh vực bảo vệ môi trường
 - 🟢 [112/2026/VBHN-NĐ-BNNMT](../registry/van-ban/112-2026-vbhn-nd-bnnmt.yaml) — Văn bản hợp nhất Nghị định quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn
 - 🟢 [49/2026/TT-BNNMT](../registry/van-ban/49-2026-tt-bnnmt.yaml) — Quy định về kiểm soát giết mổ và kiểm tra vệ sinh thú y
@@ -4026,7 +4030,8 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🟢 [04/VBHN-BNNMT](../registry/van-ban/04-vbhn-bnnmt-2026.yaml) — Quy định về quản lý lâm sản; xử lý lâm sản, thủy sản là tài sản được xác lập quyền sở hữu toàn dân
 - 🟢 [41/2026/NĐ-CP](../registry/van-ban/41-2026-nd-cp.yaml) — Quy định chi tiết một số điều và biện pháp thi hành Luật Thủy sản
 - 🟢 [32/2026/NĐ-CP](../registry/van-ban/32-2026-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực chăn nuôi và thú y
-- 🟢 [01/2026/TT-BNNMT](../registry/van-ban/01-2026-tt-bnnmt.yaml) — Quy định về kiểm dịch động vật, sản phẩm động vật trên cạn
+- 🟢 [03/2026/TT-BNNMT](../registry/van-ban/03-2026-tt-bnnmt.yaml) — Quy định về kiểm dịch động vật, sản phẩm động vật thủy sản _(hết hiệu lực 2027-01-01)_
+- 🟢 [01/2026/TT-BNNMT](../registry/van-ban/01-2026-tt-bnnmt.yaml) — Quy định về kiểm dịch động vật, sản phẩm động vật trên cạn _(hết hiệu lực 2027-01-01)_
 - 🟢 [02/2026/TT-BNNMT](../registry/van-ban/02-2026-tt-bnnmt.yaml) — Quy định về đăng kiểm viên tàu cá; bảo đảm an toàn kỹ thuật; đăng ký, xóa đăng ký tàu cá, tàu công vụ thủy sản, tàu phục vụ nuôi trồng thủy sản; treo cờ và đánh dấu tàu cá, tàu phục vụ nuôi trồng thủy sản; nhập khẩu tàu cá; phân loại cảng cá; công bố mở, đóng cảng cá
 - 🟢 [84/2025/TT-BNNMT](../registry/van-ban/84-2025-tt-bnnmt.yaml) — Quy định chi tiết một số nội dung của Luật Lâm nghiệp và sửa đổi, bổ sung một số Thông tư trong lĩnh vực lâm nghiệp và kiểm lâm _(hết hiệu lực 2027-01-15)_
 - 🟢 [85/2025/TT-BNNMT](../registry/van-ban/85-2025-tt-bnnmt.yaml) — Quy định về quản lý loài nguy cấp, quý, hiếm, loài động vật rừng thông thường và thực thi Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp
@@ -4112,6 +4117,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - ⚫ [17/2016/TT-BNNPTNT](../registry/van-ban/17-2016-tt-bnnptnt.yaml) — Hướng dẫn quản lý các nhiệm vụ bảo vệ môi trường thuộc Bộ Nông nghiệp và Phát triển nông thôn _(hết hiệu lực 2026-05-19)_
 - 🟡 [13/2016/TT-BNNPTNT](../registry/van-ban/13-2016-tt-bnnptnt.yaml) — Quy định về quản lý thuốc thú y
 - ⚫ [10/2016/TT-BNNPTNT](../registry/van-ban/10-2016-tt-bnnptnt.yaml) — Ban hành Danh mục thuốc thú y được phép lưu hành, cấm sử dụng ở Việt Nam, công bố mã HS đối với thuốc thú y nhập khẩu được phép lưu hành tại Việt Nam _(hết hiệu lực 2025-01-13)_
+- 🟢 [11/2016/TT-BNNPTNT](../registry/van-ban/11-2016-tt-bnnptnt.yaml) — Quy định trang phục, phù hiệu, cấp hiệu, biển hiệu, thẻ kiểm dịch động vật _(hết hiệu lực 2027-01-01)_
 - 🟡 [35/2016/NĐ-CP](../registry/van-ban/35-2016-nd-cp.yaml) — Quy định chi tiết một số điều của Luật thú y
 - ⚫ [17/2015/TT-BTNMT](../registry/van-ban/17-2015-tt-btnmt.yaml) — Quy định việc xây dựng và thực hiện dự án theo Cơ chế tín chỉ chung trong khuôn khổ hợp tác Việt Nam và Nhật Bản _(hết hiệu lực 2026-07-01)_
 - ⚫ [50/2014/TT-BNNPTNT](../registry/van-ban/50-2014-tt-bnnptnt.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 66/2011/TT-BNNPTNT ngày 10 tháng 10 năm 2011 quy định chi tiết một số điều Nghị định số 08/2010/NĐ-CP về quản lý thức ăn chăn nuôi _(hết hiệu lực 2017-12-25)_

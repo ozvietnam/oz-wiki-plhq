@@ -438,6 +438,8 @@ flowchart LR
   n_03_2024_TT_BNNPTNT["03/2024/TT-BNNPTNT<br/>còn hiệu lực"]
   n_34_2018_TT_BNNPTNT["34/2018/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_33_2014_TT_BNNPTNT["33/2014/TT-BNNPTNT<br/>hết hiệu lực một phần"]
+  n_03_2026_TT_BNNMT["03/2026/TT-BNNMT<br/>còn hiệu lực"]
+  n_09_2025_TT_BNNMT["09/2025/TT-BNNMT<br/>hết hiệu lực một phần"]
   n_04_2023_TT_BXD["04/2023/TT-BXD<br/>hết hiệu lực một phần"]
   n_19_2019_TT_BXD["19/2019/TT-BXD<br/>hết hiệu lực"]
   n_04_2025_N__CP["04/2025/NĐ-CP<br/>còn hiệu lực"]
@@ -480,7 +482,6 @@ flowchart LR
   n_06_2018_TT_BYT["06/2018/TT-BYT<br/>hết hiệu lực"]
   n_48_2018_TT_BYT["48/2018/TT-BYT<br/>hết hiệu lực"]
   n_03_2021_TT_BYT["03/2021/TT-BYT<br/>hết hiệu lực"]
-  n_09_2025_TT_BNNMT["09/2025/TT-BNNMT<br/>hết hiệu lực một phần"]
   n_24_2022_TT_BNNPTNT["24/2022/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_09_2026_NQ_CP["09/2026/NQ-CP<br/>còn hiệu lực"]
   n_46_2026_N__CP["46/2026/NĐ-CP<br/>tạm ngưng"]
@@ -723,6 +724,8 @@ flowchart LR
   n_71_2025_TT_BXD["71/2025/TT-BXD<br/>hết hiệu lực một phần"]
   n_499_2019_Q__BCT["499/2019/QĐ-BCT<br/>còn hiệu lực"]
   n_326_2018_Q__BCT["326/2018/QĐ-BCT<br/>còn hiệu lực"]
+  n_52_2026_TT_BNNMT["52/2026/TT-BNNMT<br/>chưa có hiệu lực"]
+  n_11_2016_TT_BNNPTNT["11/2016/TT-BNNPTNT<br/>còn hiệu lực"]
   n_03_2018_TT_BGTVT["03/2018/TT-BGTVT<br/>hết hiệu lực"]
   n_56_2023_N__CP["56/2023/NĐ-CP<br/>còn hiệu lực"]
   n_96_2016_N__CP["96/2016/NĐ-CP<br/>hết hiệu lực một phần"]
@@ -777,6 +780,7 @@ flowchart LR
   n_02_VBHN_BNNPTNT -->|hợp nhất| n_32_2022_TT_BNNPTNT
   n_03_2024_TT_BNNPTNT -->|bãi bỏ một số quy định từ 2024-05-16| n_34_2018_TT_BNNPTNT
   n_03_2024_TT_BNNPTNT -->|bãi bỏ khoản 3 Điều 1, Điều 7b, Phụ lục Ib, Điều 18a và Điều 18b từ 2024-05-16| n_33_2014_TT_BNNPTNT
+  n_03_2026_TT_BNNMT -->|bãi bỏ Điều 23 từ 2026-01-13| n_09_2025_TT_BNNMT
   n_04_2023_TT_BXD -->|bãi bỏ QCVN 16:2019/BXD từ 2024-01-01| n_19_2019_TT_BXD
   n_04_2024_TT_BNNPTNT -->|sửa đổi Sửa đổi, bổ sung, thay thế, bãi bỏ một số điều, cụm từ, phụ lục, biểu mẫu về kiểm dịch động vật, sản phẩm động vật trên cạn (gồm bổ sung cột mã số HS 8 số tại các mẫu hồ sơ) từ 2024-05-16| n_25_2016_TT_BNNPTNT
   n_04_2025_N__CP -->|sửa đổi Sửa đổi, bổ sung khoản 2, khoản 3, khoản 4 Điều 76 về thời hạn sử dụng giấy phép nhập khẩu, số đăng ký lưu hành sinh phẩm IVD và nhập khẩu thiết bị y tế loại C, D đến hết ngày 30-06-2025 từ 2025-01-01| n_98_2021_N__CP
@@ -1105,6 +1109,10 @@ flowchart LR
   n_49_2026_TT_BXD -->|bãi bỏ từ 2026-07-01| n_62_2024_TT_BGTVT
   n_49_2026_TT_BXD -->|bãi bỏ Chương X, Phụ lục II và Phụ lục III từ 2026-07-01| n_71_2025_TT_BXD
   n_499_2019_Q__BCT -->|sửa đổi Cập nhật phạm vi danh mục mặt hàng và cơ quan kiểm tra chuyên ngành thuộc Bộ Công Thương từ 2019-08-01| n_326_2018_Q__BCT
+  n_52_2026_TT_BNNMT -->|thay thế từ 2027-01-01| n_11_2016_TT_BNNPTNT
+  n_52_2026_TT_BNNMT -->|thay thế từ 2027-01-01| n_01_2026_TT_BNNMT
+  n_52_2026_TT_BNNMT -->|thay thế từ 2027-01-01| n_03_2026_TT_BNNMT
+  n_52_2026_TT_BNNMT -->|bãi bỏ Điều 15 từ 2027-01-01| n_22_2026_TT_BNNMT
   n_54_2024_TT_BGTVT -->|bãi bỏ từ 2025-01-01| n_03_2018_TT_BGTVT
   n_56_2023_N__CP -->|sửa đổi Sửa đổi, bổ sung một số điều về điều kiện an ninh, trật tự đối với một số ngành, nghề đầu tư kinh doanh có điều kiện từ 2023-08-15| n_96_2016_N__CP
   n_56_2023_N__CP -->|sửa đổi Sửa đổi, bổ sung một số điều về quản lý, sử dụng pháo từ 2023-08-15| n_137_2020_N__CP
