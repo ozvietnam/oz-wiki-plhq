@@ -502,6 +502,7 @@ export async function xuLyMotTrangWiki(item, {
       record: {
         id: item.id,
         path: item.path,
+        dat: false,
         ly_do: 'LLM_KHONG_TRA_JSON_HOP_LE',
         chi_tiet: `len=${rawContent.length}/${rawReasoning.length}${snippet ? ` mau=${snippet}` : ''}`,
       },
@@ -521,6 +522,7 @@ export async function xuLyMotTrangWiki(item, {
       { choPhepLichSu: true, choPhepFallback: false },
     );
 
+  const batBayDung = item.la_bay ? danhGiaBay(item, ketLuan) : undefined;
   const record = {
     id: item.id,
     slug: item.slug,
@@ -529,8 +531,9 @@ export async function xuLyMotTrangWiki(item, {
     la_bay: Boolean(item.la_bay),
     so_hieu_chinh: item.sourceDocs.map((d) => d.so_hieu).slice(0, 5),
     ket_luan: ketLuan,
-    ...(item.la_bay ? { expected: item.expected, bat_bay_dung: danhGiaBay(item, ketLuan) } : {}),
+    ...(item.la_bay ? { expected: item.expected, bat_bay_dung: batBayDung } : {}),
     ...(!parsedValid ? { llm_json_loi: true } : {}),
+    dat: item.la_bay ? Boolean(batBayDung) : parsedValid,
     loi_tat_dinh: loiTatDinh,
     loi_phat_hien: rawFindings.slice(0, 6).map((f) => ({
       loai: String(f?.loai || 'MAU_THUAN_DIEU'),

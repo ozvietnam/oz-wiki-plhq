@@ -392,6 +392,25 @@ try {
     mock: true,
   });
   check('11. kiemTraRecallBit768 hỗ trợ endpoint & mock không phụ thuộc 9router.env', recallOut11.tong_cau === 3 && recallOut11.tong_muc === index.N);
+
+  // 12. ADR-0046: mọi dòng ghi vào ket-qua.jsonl đều có trường boolean dat: true (xong và skip)
+  const kq12 = join(tmp7, 'adr0046-kq.jsonl');
+  const out12 = join(tmp7, 'adr0046-out');
+  const mockItems12 = [
+    { id: 'vb:test:d:1', loai: 'dieu_khoan', so_hieu: '1/2026/NĐ-CP', sha256: 'a'.repeat(64), text: 'Điều 1 test A' },
+    { id: 'vb:test:d:2', loai: 'dieu_khoan', so_hieu: '1/2026/NĐ-CP', sha256: 'b'.repeat(64), text: 'Điều 2 test B' },
+  ];
+  await chayNhungBit768({ root: tmp7, outDir: out12, mock: true, itemsOverride: mockItems12, ketQuaPath: kq12, quiet: true });
+  const kq12Skip = join(tmp7, 'adr0046-skip.jsonl');
+  await chayNhungBit768({ root: tmp7, outDir: out12, mock: true, giaTang: true, itemsOverride: mockItems12, ketQuaPath: kq12Skip, quiet: true });
+  const rows12 = readFileSync(kq12, 'utf8').trim().split(/\r?\n/).map((l) => JSON.parse(l));
+  const rows12Skip = readFileSync(kq12Skip, 'utf8').trim().split(/\r?\n/).map((l) => JSON.parse(l));
+  check(
+    '12. ADR-0046: ket-qua.jsonl của nhung-bit768 ghi dat: true cho cả status xong lẫn skip',
+    rows12.length === 2 && rows12.every((r) => r.status === 'xong' && r.dat === true)
+      && rows12Skip.length === 2 && rows12Skip.every((r) => r.status === 'skip' && r.dat === true),
+    JSON.stringify({ rows12, rows12Skip }),
+  );
 } finally {
   rmSync(tmp7, { recursive: true, force: true });
 }

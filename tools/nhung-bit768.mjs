@@ -362,7 +362,7 @@ export async function chayNhungBit768({
           && items.every((it, idx) => prevMeta.items[idx]?.id === it.id && prevMeta.items[idx]?.sha256 === it.sha256);
         if (identical) {
           if (resolvedKetQua) {
-            for (const it of items) ghiDongKetQua(resolvedKetQua, { id: it.id, status: 'skip', sha256: it.sha256 }, doneIds);
+            for (const it of items) ghiDongKetQua(resolvedKetQua, { id: it.id, status: 'skip', dat: true, sha256: it.sha256 }, doneIds);
           }
           rmSync(partialPath, { force: true });
           return {
@@ -401,7 +401,7 @@ export async function chayNhungBit768({
     if (resolvedKetQua) {
       for (const itemIdx of batchIdxList) {
         const it = items[itemIdx];
-        ghiDongKetQua(resolvedKetQua, { id: it.id, status: 'xong', sha256: it.sha256 }, doneIds);
+        ghiDongKetQua(resolvedKetQua, { id: it.id, status: 'xong', dat: true, sha256: it.sha256 }, doneIds);
       }
     }
   };
@@ -421,7 +421,7 @@ export async function chayNhungBit768({
             todoTexts.push(it.text);
           }
         } else if (resolvedKetQua) {
-          ghiDongKetQua(resolvedKetQua, { id: it.id, status: 'skip', sha256: it.sha256 }, doneIds);
+          ghiDongKetQua(resolvedKetQua, { id: it.id, status: 'skip', dat: true, sha256: it.sha256 }, doneIds);
         }
       });
       apiCalledItems = todoTexts.length;

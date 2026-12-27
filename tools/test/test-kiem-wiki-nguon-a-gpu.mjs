@@ -550,6 +550,38 @@ try {
     && badPhanThrew === true,
     JSON.stringify({ full: srcRealFull.length, p1: srcRealP1.length, p2: srcRealP2.length, resumeLen: srcP1AfterResume.items.length, cliPhanOpts, badPhanThrew }),
   );
+
+  // 10. ADR-0046: xuLyMotTrangWiki ghi trường boolean dat (trang thật JSON hợp lệ -> true, json lỗi -> false, ca bẫy -> bat_bay_dung)
+  const item10 = srcP1.items.find((x) => !x.la_bay);
+  const bay10 = srcP1.items.find((x) => x.la_bay && x.expected === 'KHOP');
+  const mkRes = (content) => ({
+    ok: true,
+    status: 200,
+    text: async () => JSON.stringify({ choices: [{ message: { content } }] }),
+  });
+  const ok10 = await xuLyMotTrangWiki(item10, {
+    cfg: { baseUrl: 'http://127.0.0.1:9999', apiKey: 'k' },
+    model: 'qwen3.5:9b',
+    sleepImpl: async () => {},
+    fetchImpl: async () => mkRes('{"ket_luan":"KHOP","loi_phat_hien":[]}'),
+  });
+  const badTrap10 = await xuLyMotTrangWiki(bay10, {
+    cfg: { baseUrl: 'http://127.0.0.1:9999', apiKey: 'k' },
+    model: 'qwen3.5:9b',
+    sleepImpl: async () => {},
+    fetchImpl: async () => mkRes('{"ket_luan":"SAI_LECH","loi_phat_hien":[]}'),
+  });
+  const badJson10 = await xuLyMotTrangWiki(item10, {
+    cfg: { baseUrl: 'http://127.0.0.1:9999', apiKey: 'k' },
+    model: 'qwen3.5:9b',
+    sleepImpl: async () => {},
+    fetchImpl: async () => mkRes('INVALID_JSON'),
+  });
+  check(
+    '10. ADR-0046: xuLyMotTrangWiki ghi dat boolean đúng (trang hợp lệ->true, bẫy sai->false, json lỗi->false)',
+    ok10.record?.dat === true && badTrap10.record?.dat === false && badJson10.record?.dat === false,
+    JSON.stringify({ okDat: ok10.record?.dat, badTrapDat: badTrap10.record?.dat, badJsonDat: badJson10.record?.dat }),
+  );
 } finally {
   rmSync(tmp, { recursive: true, force: true });
 }

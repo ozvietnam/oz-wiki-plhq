@@ -637,6 +637,7 @@ async function xuLyMotMuc(item, { cfg, model, fetchImpl, sleepImpl, stopSignal }
           nhan_xet: typeof parsed.nhan_xet === 'string' ? parsed.nhan_xet.trim().slice(0, 500) : null,
         },
         status,
+        dat: item.la_bay ? status === 'xong' && Boolean(batBayDung) : status === 'xong',
         model: res.actualModel || model,
         luc: new Date().toISOString(),
       },
@@ -653,6 +654,7 @@ async function xuLyMotMuc(item, { cfg, model, fetchImpl, sleepImpl, stopSignal }
       so_hieu: item.so_hieu,
       la_bay: Boolean(item.la_bay),
       status: 'loi',
+      dat: false,
       ly_do: lastFailReason,
       quote_len: lastQuoteLen,
     },
@@ -764,7 +766,7 @@ export async function chaySoatNghiDinhVaTacDongGpu({
         }
       } catch (err) {
         if (stopSignal?.aborted || err?.message === 'DA_NHAN_LENH_DUNG') break;
-        const errRec = { id: item.id, loai_muc: item.loai_muc, la_bay: Boolean(item.la_bay), status: 'loi', ly_do: err?.message || String(err) };
+        const errRec = { id: item.id, loai_muc: item.loai_muc, la_bay: Boolean(item.la_bay), status: 'loi', dat: false, ly_do: err?.message || String(err) };
         ghiDongKetQua(resolvedKq, errRec, doneIds);
         thatBai.push(errRec);
         if (item.la_bay && !truotBaySom) {
