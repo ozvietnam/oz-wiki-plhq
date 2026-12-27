@@ -843,6 +843,35 @@ t('cổng #292/2026 Mục II.7 Phụ lục I: đủ 5 nhóm 9018–9022 thiết 
     && !/\.\.\.$/.test(o.mo_ta || '')),
   JSON.stringify(rows292YTe.map((o) => ({ ma_hs: o.ma_hs, dieu_kien: o.dieu_kien, trang: o.trang }))));
 
+const vb1182 = soThat.theoKhoa.get('1182/QD-BCT')?.[0];
+const dk1182D3K3 = vb1182?.xac_minh?.dieu_khoan?.find((x) => x.dieu === 3 && x.khoan === 3);
+t('hồ sơ 1182/QĐ-BCT: giữ HET_HIEU_LUC_MOT_PHAN, đủ Điều 3 khoản 3 và ghi rõ suy dẫn hết gốc PL1 từ 01-07-2026',
+  vb1182?.tinh_trang === 'HET_HIEU_LUC_MOT_PHAN'
+  && /văn bản tương ứng được ban hành/.test(dk1182D3K3?.noi_dung || '')
+  && /36\/2019\/TT-BCT/.test(vb1182?.ghi_chu || '')
+  && /34\/2026\/TT-BCT/.test(vb1182?.ghi_chu || '')
+  && /37\/2026\/NĐ-CP/.test(vb1182?.ghi_chu || '')
+  && /33\/2026\/TT-BCT/.test(vb1182?.ghi_chu || ''),
+  JSON.stringify({ dk1182D3K3, ghi_chu: vb1182?.ghi_chu }));
+
+const vb1725 = soThat.theoKhoa.get('1725/QD-BCT')?.[0];
+t('hồ sơ 1725/QĐ-BCT: thay thế đúng Phụ lục III của 1182/QĐ-BCT (không ghi nhầm Phụ lục II)',
+  vb1725?.quan_he?.thay_the?.some((r) => khoa(r.so_hieu) === '1182/QD-BCT' && r.pham_vi === 'Phụ lục III')
+  && /Phụ lục III QĐ 1182\/QĐ-BCT/.test(vb1725?.xac_minh?.pham_vi || '')
+  && !/Phụ lục II(?![IVX])/.test(vb1725?.xac_minh?.pham_vi || ''),
+  JSON.stringify({ thay_the: vb1725?.quan_he?.thay_the, pham_vi: vb1725?.xac_minh?.pham_vi }));
+
+const it365That = dsThat.find((x) => x.tep === 'danh-muc/365-2026-nd-cp.csv');
+const rows365Gao = it365That ? it365That.dong : [];
+t('hồ sơ 365/2026/NĐ-CP: đủ 13 mã 1006 thông báo kế hoạch NK Mẫu số 09 (KHAC, không phải điều kiện thông quan)',
+  rows365Gao.length === 13
+  && rows365Gao.every((o) => /^1006\d{4}$/.test(o.ma_hs)
+    && o.loai_tac_dong === 'KHAC'
+    && o.phu_luc === 'Điều 22 khoản 1'
+    && /Mẫu số 09/.test(o.dieu_kien || '')
+    && /không quy định đây là điều kiện thông quan/i.test(o.dieu_kien || '')),
+  JSON.stringify({ count: rows365Gao.length, sample: rows365Gao[0] }));
+
 function readFileSyncSafe(p) { try { return readFileSync(join(ROOT, p), 'utf8'); } catch { return null; } }
 function execSyncNode(cmd) { return execSync(cmd, { cwd: ROOT, encoding: 'utf8' }); }
 function existsSyncSafe(p) { try { return existsSync(join(ROOT, p)); } catch { return false; } }

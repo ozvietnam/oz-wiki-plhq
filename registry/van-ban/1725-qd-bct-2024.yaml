@@ -26,7 +26,7 @@ danh_muc_hs:
   ghi_chu: 'Phụ lục trang 3–10 (trang PDF 4–11). Đã đối chiếu trực tiếp toàn bộ 8 trang ảnh bảng Phụ lục từ PDF gốc moit.gov.vn (11 trang ảnh quét có chữ ký số Thứ trưởng Nguyễn Sinh Nhật Tân): trích đủ 72 dòng / 71 mã HS 8 số duy nhất thuộc 12 nhóm 4 số (8402, 8414, 8415, 8418, 8443, 8450, 8471, 8501, 8504, 8516, 8528, 8539), bỏ 5 dòng tiêu đề nhóm 6 số cũ (841451, 844331, 847130, 850421, 851610), bổ sung đủ 36 mã 8 số bị sót (gồm 20 mã từ tập 61 mã biểu thuế như 85166010, 85395210/90, 85393110/20/30, 85041000, 84181031/32/99/4010/5019, 84501110/1190/1999, 84714110/4190, 85042211/92/93 và các mã 84145110, 84713020, 85015219/29/39, 85015390, 84021120/1221/1229/1921/1929/2020, 85042119/92/93/99, 84433111..99), giữ 2 dòng 85287292 cho Máy thu hình (tr.5, TCVN 9536:2012) và Màn hình máy tính (tr.8, TCVN 9508:2012), gộp 2 TCVN (8248:2013 & 7897:2013) của 85041000 và điền đủ điều kiện TCVN, dải công suất/dung tích/kích thước và loại trừ theo từng nhóm.'
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'PDF moit.gov.vn (ảnh quét 11 trang, 4 Điều + 1 Phụ lục trang 3–10, Thứ trưởng Nguyễn Sinh Nhật Tân ký ngày 01-07-2024, ký số 02-07-2024): Điều 3 khoản 1 hiệu lực kể từ ngày ký (01-07-2024); khoản 2 thay thế Phụ lục II QĐ 1182/QĐ-BCT; trang moit trạng thái «Đã có hiệu lực»; sổ không có văn bản sau ghi thay/bãi 1725/QĐ-BCT (kiểm đến 04-12-2026)'
+  pham_vi: 'PDF moit.gov.vn (ảnh quét 11 trang, 4 Điều + 1 Phụ lục trang 3–10, Thứ trưởng Nguyễn Sinh Nhật Tân ký ngày 01-07-2024, ký số 02-07-2024): Điều 3 khoản 1 hiệu lực kể từ ngày ký (01-07-2024); khoản 2 thay thế Phụ lục III QĐ 1182/QĐ-BCT; trang moit trạng thái «Đã có hiệu lực»; sổ không có văn bản sau ghi thay/bãi 1725/QĐ-BCT (kiểm đến 04-12-2026)'
   hieu_luc_da_doi_chieu: true
   ngay: '2026-12-04'
   boi: antigravity@ozvietnam
@@ -37,6 +37,6 @@ toan_van:
 quan_he:
   thay_the:
     - so_hieu: 1182/QĐ-BCT
-      pham_vi: Phụ lục II
+      pham_vi: Phụ lục III
       tu_ngay: '2024-07-01'
       can_cu: Điều 3 khoản 2 QĐ 1725/QĐ-BCT

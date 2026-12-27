@@ -120,11 +120,20 @@ export function trichKhoanSuaDoiTuKhoi(
     const startsWithQuote = /^[“"«]/u.test(trimmed);
     const isDecimalNum = /^\d{1,3}\.\d/.test(trimmed);
     let mMod = null;
+    let mModIsLoose = false;
     if (!startsWithQuote && !isDecimalNum) {
-      mMod = trimmed.match(RE_KHOAN_DAU_MUC_SUA_DOI) || (allowWithoutRelation ? trimmed.match(RE_KHOAN_SUA_DOI) : null);
+      mMod = trimmed.match(RE_KHOAN_DAU_MUC_SUA_DOI);
+      if (!mMod && allowWithoutRelation && (prevKhoan === 0 || qdBefore === 0)) {
+        mMod = trimmed.match(RE_KHOAN_SUA_DOI);
+        if (mMod) mModIsLoose = true;
+      }
       if (!mMod && nextNonEmpty && /^\d{1,3}\s*[.)](?:\s|$)/.test(trimmed)) {
         const joinedTwoLines = `${trimmed} ${nextNonEmpty.trimmed}`;
-        mMod = joinedTwoLines.match(RE_KHOAN_DAU_MUC_SUA_DOI) || (allowWithoutRelation ? joinedTwoLines.match(RE_KHOAN_SUA_DOI) : null);
+        mMod = joinedTwoLines.match(RE_KHOAN_DAU_MUC_SUA_DOI);
+        if (!mMod && allowWithoutRelation && (prevKhoan === 0 || qdBefore === 0)) {
+          mMod = joinedTwoLines.match(RE_KHOAN_SUA_DOI);
+          if (mMod) mModIsLoose = true;
+        }
       }
     }
     const mGen = !mMod && splitGeneralLongArticle && qdBefore === 0 && !startsWithQuote && !isDecimalNum
@@ -156,10 +165,12 @@ export function trichKhoanSuaDoiTuKhoi(
           }
         }
 
-        const maxJump = mGen ? 4 : 8;
-        const okSeq = mGen
-          ? (prevKhoan === 0 ? kNum === 1 : (kNum > prevKhoan && kNum <= prevKhoan + maxJump))
-          : (kNum > prevKhoan && kNum <= prevKhoan + maxJump);
+        const isParenDelim = /^\s*\d{1,3}\s*\)/.test(trimmed);
+        const styleMismatchParen = mModIsLoose && isParenDelim && cur && cur.delim === '.';
+        const maxJump = mGen ? 4 : mModIsLoose ? 2 : 8;
+        const okSeq = !styleMismatchParen && (prevKhoan === 0
+          ? kNum === 1
+          : (kNum > prevKhoan && kNum <= prevKhoan + maxJump));
         if (okSeq) {
           if (cur) subBlocks.push(cur);
           const initSegments = [];
@@ -182,6 +193,7 @@ export function trichKhoanSuaDoiTuKhoi(
           cur = {
             dieu: block.dieu,
             khoan: kNum,
+            delim: isParenDelim ? ')' : '.',
             ...(block.phan ? { phan: block.phan } : {}),
             isSequentialFallback: false,
             parent_ref: block.parent_ref || null,
