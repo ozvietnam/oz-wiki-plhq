@@ -242,6 +242,19 @@ export function laDieuKienBiCut(s) {
   return RE_DIEU_KIEN_CUT.test(t);
 }
 
+/** Kiểm tra dòng CAM_NHAP_KHAU/CAM_XUAT_KHAU có "Chỉ cấm"/"Chỉ áp dụng" không đứng đầu câu hoặc ngay sau "." / ";". */
+export function coChiCamSaiViTri(loaiTacDong, dieuKien) {
+  if (loaiTacDong !== 'CAM_NHAP_KHAU' && loaiTacDong !== 'CAM_XUAT_KHAU') return false;
+  const t = String(dieuKien || '').trim();
+  if (!t) return false;
+  for (const m of t.matchAll(/(?<![\p{L}\p{N}])chỉ\s+(?:cấm|áp\s+dụng)/giu)) {
+    const before = t.slice(0, m.index);
+    if (m.index === 0 || /[.;]\s*$/u.test(before) || /(?:^|[^\p{L}\p{N}])đình\s+$/iu.test(before)) continue;
+    return true;
+  }
+  return false;
+}
+
 /** Lỗi định dạng (chặn PR) của từng bảng. Không cần biểu thuế. */
 export function kiemDinhDang(item) {
   const loi = [...item.loi];
@@ -261,6 +274,9 @@ export function kiemDinhDang(item) {
       }
       if (laDieuKienBiCut(o.dieu_kien)) {
         loi.push(`${at} dieu_kien "${o.dieu_kien}" bị cụt câu (thiếu vế sau do ngắt dòng/ngắt trang)`);
+      }
+      if (coChiCamSaiViTri(o.loai_tac_dong, o.dieu_kien)) {
+        loi.push(`${at} dieu_kien có "Chỉ cấm/Chỉ áp dụng" không đứng đầu câu hoặc ngay sau "." / ";" (sẽ bị hiểu nhầm cấm cả mã)`);
       }
     }
     if (o.dan_chieu && /^QCVN\b/i.test(o.dan_chieu)) loi.push(`${at} dan_chieu "${o.dan_chieu}" không được ghi QCVN (đặt QCVN vào dieu_kien; dan_chieu chỉ ghi số hiệu văn bản)`);

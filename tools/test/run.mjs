@@ -776,6 +776,32 @@ t('sổ thật 01/2024: chuẩn hóa 54 dòng -18°C, xóa 5 dòng Trừ thừa 
   && pl2_2309.length === 4 && pl2_2309.every((o) => /^Trừ các chế phẩm được làm toàn bộ từ động vật/.test(o.dieu_kien || '')),
   JSON.stringify({ strayZeroTemp01: strayZeroTemp01.length, fixed18Temp01: fixed18Temp01.length, spuriousPl2Kd, pl1_121120: pl1_121120.length, pl2_2008_9: pl2_2008_9.length, pl2_2309: pl2_2309.length }));
 
+const rChiCam = soGia({
+  'chi-cam.yaml': `so_hieu: 96/2026/NĐ-CP\nloai: NGHI_DINH\nten: Fixture kiểm Chỉ cấm/Chỉ áp dụng không đứng đầu câu\nco_quan: CP\ntinh_trang: CON_HIEU_LUC\nnhanh: [kiem-tra-chuyen-nganh/bnnmt]\ndanh_muc_hs: {tep: danh-muc/chi-cam.csv}\n${XM}\n`,
+});
+mkdirSync(join(rChiCam, 'danh-muc'), { recursive: true });
+writeFileSync(join(rChiCam, 'danh-muc', 'chi-cam.csv'), HEAD
+  + '84151020,Điều hòa,C.31,Danh mục 01,CAM_NHAP_KHAU,CAO,"Danh mục 01: Chỉ cấm khi chứa HCFC-22",,84\n'
+  + '36031000,Kíp nổ,Ch.36,Phụ lục I,CAM_NHAP_KHAU,,Hàng quân sự: chỉ áp dụng loại chuyên dùng,,47\n'
+  + '84151030,Điều hòa hợp lệ,C.31,Danh mục 01,CAM_NHAP_KHAU,CAO,"Chỉ cấm khi chứa HCFC-22 (Danh mục 01)",,84\n'
+  + '88021100,Trực thăng quân sự,Ch.88,Phụ lục I,CAM_NHAP_KHAU,,"cấm xuất khẩu, cấm nhập khẩu; chỉ áp dụng loại chiến đấu",,47\n'
+  + '38272000,Hỗn hợp Halon,B.29,Danh mục 01,CAM_NHAP_KHAU,CAO,"Tạm đình chỉ áp dụng miễn trừ thông thường",,83\n');
+const itemChiCamSai = napDanhMuc(napSo(rChiCam), rChiCam)[0];
+const loiChiCam = kiemDinhDang(itemChiCamSai);
+const it119That = dsThat.find((x) => x.tep === 'danh-muc/119-2025-nd-cp.csv');
+const ma119DieuKien = ['29037800', '29037300', '29034100', '29037100', '38273200', '84151020', '84151030', '84152010', '84241090'];
+const rows119DieuKien = it119That ? it119That.dong.filter((o) => ma119DieuKien.includes(o.ma_hs)) : [];
+const rows119CamThat = it119That ? it119That.dong.filter((o) => ['29031400', '29031920', '382711', '382720'].includes(o.ma_hs)) : [];
+t('cổng #119/2025: bắt ĐỎ "Chỉ cấm/Chỉ áp dụng" đứng sau dấu ":", không báo giả "đình chỉ áp dụng", và khóa 9 dòng mã dùng chung / điều hòa / chữa cháy',
+  loiChiCam.length === 2
+  && loiChiCam.some((m) => m.includes('chi-cam.csv:2'))
+  && loiChiCam.some((m) => m.includes('chi-cam.csv:3'))
+  && rows119DieuKien.length === 9
+  && rows119DieuKien.every((o) => /^Chỉ cấm\b/.test(o.dieu_kien || ''))
+  && rows119CamThat.length === 4
+  && rows119CamThat.every((o) => /Cấm sản xuất/.test(o.dieu_kien || '') && !/(?<![\p{L}\p{N}])Chỉ\s+(?:cấm|áp\s+dụng)/iu.test(o.dieu_kien || '')),
+  JSON.stringify({ loiChiCam, rows119DieuKien: rows119DieuKien.map((o) => o.dieu_kien), rows119CamThat: rows119CamThat.map((o) => o.dieu_kien) }));
+
 function readFileSyncSafe(p) { try { return readFileSync(join(ROOT, p), 'utf8'); } catch { return null; } }
 function execSyncNode(cmd) { return execSync(cmd, { cwd: ROOT, encoding: 'utf8' }); }
 function existsSyncSafe(p) { try { return existsSync(join(ROOT, p)); } catch { return false; } }
