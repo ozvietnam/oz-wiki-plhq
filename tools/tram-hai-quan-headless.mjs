@@ -31,6 +31,7 @@ import {
 import { giaiMaHtmlEntities } from './tai-pdf-tu-vo-html.mjs';
 
 export const NGUON_HAI_QUAN_VB_MOI = 'https://www.customs.gov.vn/index.jsp?pageId=8&cid=1294';
+export const NGUON_HAI_QUAN_API = 'https://www.customs.gov.vn/bridge?url=/customs/api/lay_van_ban';
 export const BASE_HAI_QUAN = 'https://www.customs.gov.vn/';
 export const FILES_HAI_QUAN = 'https://files.customs.gov.vn/';
 export const MIN_DELAY_GIUA_TRANG_MS = 1500;
@@ -448,18 +449,18 @@ export function trichMucTuDomHaiQuan(
     });
   }
 
-  // 2. Các khối thẻ / liên kết chi tiết ngoài bảng (`pageId=3&id=...`, `.pdf` trên `files.customs.gov.vn`)
+  // 2. Các khối thẻ / liên kết chi tiết ngoài bảng (`pageId=3&id=...`, `aid=...`, `.pdf` trên `files.customs.gov.vn`)
   for (const m of src.matchAll(/<a\b[^>]*href=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi)) {
     const resolved = giaiQuyetUrlHaiQuan(m[1], urlOpts);
     if (!resolved || /\.(?:css|js|png|jpe?g|gif|svg|ico|zip)(?:[?#].*)?$/i.test(resolved)) continue;
-    if (/pageId=8\b/i.test(resolved) && !/[?&]id=\d+/i.test(resolved)) continue;
+    if (/pageId=8\b/i.test(resolved) && !/[?&](?:id|aid)=\d+/i.test(resolved)) continue;
 
     const urlKey = chuanHoaUrl(resolved);
     if (seenUrl.has(urlKey)) continue;
 
     const text = lamSachChuoi(m[2]);
     const isPdf = /\.pdf(?:$|[?#])/i.test(resolved);
-    const laChiTiet = /(?:[?&]pageId=3\b|[?&]id=\d+|van-ban|thong-bao|\.html?(?:$|[?#]))/i.test(resolved) || isPdf;
+    const laChiTiet = /(?:[?&]pageId=3\b|[?&](?:id|aid)=\d+|van-ban|thong-bao|\.html?(?:$|[?#]))/i.test(resolved) || isPdf;
     const soHieu = soHieuTuSlug(resolved) || soHieuTuTieuDe(text) || null;
 
     if (!laChiTiet && !soHieu) continue;
@@ -731,7 +732,7 @@ async function thuThapVoiPlaywright(
           if (typeof page.waitForSelector === 'function') {
             await page
               .waitForSelector(
-                '#tbl-lich tbody tr, #tbl-lich1 tbody tr, table.dataTable tbody tr',
+                '#tbl-lich tbody tr, #tbl-lich1 tbody tr, table.dataTable tbody tr, ul.vanban-list-relate li a, .vanban-list li a',
                 { timeout: Math.min(timeoutMs, 25000) }
               )
               .catch(() => {});
@@ -787,7 +788,57 @@ async function thuThapVoiPlaywright(
 }
 
 /**
- * Chạy trạm thu thập văn bản Hải quan headless, kiểm thử được 100% offline qua `thuThapTrangFn` hoặc `playwrightLoader`.
+ * Gọi trực tiếp endpoint JSON công khai `bridge?url=/customs/api/lay_van_ban` của `customs.gov.vn`
+ * (cùng payload mà `vanban_category_layout/index.jsp` gọi khi mở danh sách, không cần Playwright).
+ */
+export async function layDanhSachApiHaiQuan({
+  apiUrl = NGUON_HAI_QUAN_API,
+  fetchFn = fetch,
+  rowsPerPage = 30,
+  chuyenTrang = 1,
+  timeoutMs = TIMEOUT_HEADLESS_MS,
+  baseUrl = BASE_HAI_QUAN,
+  filesBaseUrl = FILES_HAI_QUAN,
+} = {}) {
+  const payloadReq = {
+    CHUYEN_TRANG_INDEX: chuyenTrang,
+    CHUYEN_TRANG: chuyenTrang,
+    LANGUAGE: null,
+    ROWS_PER_PAGE: String(rowsPerPage),
+  };
+  const res = await fetchFn(apiUrl, {
+    method: 'POST',
+    headers: {
+      'User-Agent': USER_AGENT,
+      'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
+      Accept: 'application/json, text/plain, */*',
+      'Accept-Language': 'vi-VN,vi;q=0.9,en;q=0.8',
+    },
+    body: JSON.stringify(payloadReq),
+    signal: AbortSignal.timeout(Math.min(Number(timeoutMs) || TIMEOUT_HEADLESS_MS, 20000)),
+  });
+  const status = res?.status ?? 200;
+  const text = typeof res?.text === 'function' ? await res.text() : '';
+  const ktCaptcha = phatHienChanCaptcha({ html: text, title: '', url: apiUrl, status });
+  if (ktCaptcha.biChan) {
+    return { ok: false, biChanCaptcha: ktCaptcha, items: [], payload: text, status };
+  }
+  if (!res || !res.ok) {
+    return {
+      ok: false,
+      biChanCaptcha: null,
+      items: [],
+      loi: `HTTP ${status} ${res?.statusText || ''}`.trim(),
+      status,
+    };
+  }
+  const items = trichMucTuJsonHaiQuan(text, { baseUrl, filesBaseUrl });
+  return { ok: items.length > 0, biChanCaptcha: null, items, payload: text, status };
+}
+
+/**
+ * Chạy trạm thu thập văn bản Hải quan headless, ưu tiên API JSON công khai `lay_van_ban` trước khi cần Playwright;
+ * kiểm thử được 100% offline qua `thuThapTrangFn`, `fetchFn` hoặc `playwrightLoader`.
  */
 export async function chayTramHaiQuanHeadless({
   urls = [NGUON_HAI_QUAN_VB_MOI],
@@ -798,13 +849,21 @@ export async function chayTramHaiQuanHeadless({
   delayMs = MIN_DELAY_GIUA_TRANG_MS,
   timeoutMs = TIMEOUT_HEADLESS_MS,
   thuThapTrangFn = null,
-  playwrightLoader = () => import('playwright'),
+  playwrightLoader = undefined,
+  fetchFn = undefined,
+  uuTienApi = undefined,
   sleepFn = (ms) => new Promise((r) => setTimeout(r, ms)),
 } = {}) {
   const dsUrl = (Array.isArray(urls) && urls.length ? urls : [NGUON_HAI_QUAN_VB_MOI])
     .map((u) => String(u || '').trim())
     .filter(Boolean);
   const effectiveDelayMs = Math.max(MIN_DELAY_GIUA_TRANG_MS, Number(delayMs) || MIN_DELAY_GIUA_TRANG_MS);
+  const hasCustomPw = typeof playwrightLoader === 'function';
+  const effectivePlaywrightLoader = hasCustomPw ? playwrightLoader : () => import('playwright');
+  const shouldTryApi =
+    typeof thuThapTrangFn !== 'function' &&
+    (uuTienApi === true || (uuTienApi !== false && (typeof fetchFn === 'function' || !hasCustomPw)));
+  const effectiveFetchFn = typeof fetchFn === 'function' ? fetchFn : fetch;
 
   let daBao = null;
   if (daBaoJson) {
@@ -832,7 +891,40 @@ export async function chayTramHaiQuanHeadless({
   }
 
   let ketQuaTrang = [];
-  if (typeof thuThapTrangFn === 'function') {
+  let apiDaThuLoi = null;
+  if (shouldTryApi) {
+    try {
+      const apiRes = await layDanhSachApiHaiQuan({ fetchFn: effectiveFetchFn, timeoutMs });
+      if (apiRes.biChanCaptcha?.biChan) {
+        ketQuaTrang.push({
+          url: NGUON_HAI_QUAN_API,
+          finalUrl: NGUON_HAI_QUAN_API,
+          status: apiRes.status,
+          title: '',
+          html: apiRes.payload || '',
+          jsonPayloads: [],
+          biChanCaptcha: apiRes.biChanCaptcha,
+        });
+      } else if (apiRes.ok && apiRes.items.length > 0) {
+        ketQuaTrang.push({
+          url: NGUON_HAI_QUAN_API,
+          finalUrl: NGUON_HAI_QUAN_API,
+          status: apiRes.status,
+          title: '',
+          html: '',
+          jsonPayloads: [apiRes.payload],
+        });
+      } else if (apiRes.loi) {
+        apiDaThuLoi = apiRes.loi;
+      }
+    } catch (err) {
+      apiDaThuLoi = String(err?.message || err);
+    }
+  }
+
+  if (ketQuaTrang.length > 0) {
+    // Đã có kết quả trực tiếp từ API `lay_van_ban` hoặc dừng sớm do CAPTCHA, không cần mở Playwright.
+  } else if (typeof thuThapTrangFn === 'function') {
     let loiLienTiep = 0;
     for (let idx = 0; idx < dsUrl.length; idx += 1) {
       if (idx > 0) {
@@ -876,7 +968,7 @@ export async function chayTramHaiQuanHeadless({
   } else {
     let pwMod;
     try {
-      pwMod = await playwrightLoader();
+      pwMod = await effectivePlaywrightLoader();
       ketQuaTrang = await thuThapVoiPlaywright(dsUrl, {
         playwrightMod: pwMod,
         delayMs: effectiveDelayMs,
@@ -886,7 +978,8 @@ export async function chayTramHaiQuanHeadless({
     } catch (err) {
       if (laLoiThieuPlaywright(err)) {
         const msg =
-          'Chưa cài đặt gói `playwright` hoặc trình duyệt Chromium cục bộ (chạy `npm install --no-save playwright && npx playwright install chromium` khi cần quét trực tiếp).';
+          (apiDaThuLoi ? `API lay_van_ban lỗi (${apiDaThuLoi}); đồng thời m` : 'M') +
+          'áy hiện thiếu gói `playwright` hoặc trình duyệt Chromium cục bộ (chạy `npm install --no-save playwright && npx playwright install chromium` khi cần quét dự phòng qua trình duyệt).';
         return {
           thoi_gian: new Date().toISOString(),
           trang_thai: 'THIEU_PLAYWRIGHT',
