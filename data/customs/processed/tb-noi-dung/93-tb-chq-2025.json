@@ -1,0 +1,46 @@
+{
+  "so_hieu": "93/TB-CHQ/2025",
+  "nhom_hs": null,
+  "ten_hang": "Newton Eye Camera Module.",
+  "dac_tinh": "Vỏ nhựa, các linh kiện điện tử lắp ráp trên bản mạch nằm trong vỏ nhựa bao gồm: Camera FOV 120 độ, Công USB (type C), Đèn LED, Bộ vị xử lý MCU (BLE IC NRFS211 & WIFI IC RTL§735B), IC NFC, IC bộ nhớ, đi-ôt, điện trở, cuộn cảm, tụ điện. + Vỏ nhựa: Bảo vệ các linh kiện bên trong khỏi môi trường bên ngoài. + Đèn LED (LED Indicator): Đèn nhấp nháy màu xanh trong mủ chụp ảnh để thông báo vê chuyên động chụp. + Công USB type C: Nhận nguôn đầu vào 5V cho thiết bị hoạt động. + IC BLE NRF82I1: Kết nối với cổng Gateway giao tiếp 2 chiều qua phương thức BLE (Bluetooth năng lượng thấp), giao tiếp với IC WIFI thông lờ: giao diện UART. + IC WIFI RTLS735B (2.4G & 5G): Kết nối với WIFI AP (Access Point - điểm truy cập không dây) và truyền hình ảnh đã chụp đến máy chủ thông qua giao tiệp hai chiều. Giao tiếp hai chiều với BLE IC qua giao diện UART, điều khiển Module Camera bằng giao thức I2C/MIPI Mô đun camera dùng để chụp và gửi hình ảnh hàng hoá trên kệ hàng về máy chủ, để hỗ trợ phân tích, quản lý và tối ưu hoá quá trình vận hành của cửa hàng, như: theo dõi hàng hoá đặt chưa đúng vị trí đề có thê sắp xếp lại ví trí hàng hoá trên các kệ hàng, theo dõi định kỳ ưu tồn kho trong cửa hàng, theo dõi lượng hàng đã bán để bố sung vào kệ hàng... 3.",
+  "ma_ket_luan_8_so": "85258930",
+  "ly_do": "thuộc nhóm 85.25 “Thiết bị ,phát dùng cho phát thanh sóng vô tuyến hoặc truyên hình, có hoặc không găn với thiết bị thu hoặc ghi hoặc tái tạo âm thanh; Camera truyên hình, camera kỹ thuật số và camera ghỉ hình ảnh”, phân nhóm - Camera truyền hình, camera kỹ thuật số và camera ghỉ hình: ảnh”, phân nhóm 8525.89 “- - Loại khác”, mã số 8525.89.30 “- - - Webcam” tại Danh mục hàng hóa xuất khâu, nhập khẩu Việt Nam",
+  "don_vi_de_nghi": "Trưởng Ban Nghiệp vụ thuế hải quan",
+  "trang_thai": "ok",
+  "ly_do_khong_trich": null,
+  "canh_bao_ocr": true,
+  "nguon": {
+    "tep": "raw/download/files.customs.gov.vn/93-tb-chq-2025.pdf",
+    "sha256": "97b334f70f8ae77de5ea67da00547b31f7e40ac2b291b2d933cebd51a5e7767a",
+    "bytes": 3181877,
+    "trang": 4,
+    "cach_lay_chu": "ocr",
+    "ocr": {
+      "dpi": 300,
+      "psm": 4,
+      "lang": "vie"
+    },
+    "so_hieu_trong_pdf": null,
+    "so_hieu_khop": null,
+    "nam_trong_pdf": null,
+    "canh_bao_nam": false,
+    "loi_he_thong": null
+  },
+  "trich_xuat_luc": "2026-12-23T16:27:36.464Z",
+  "doi_chieu_so": {
+    "tep_so": "registry/van-ban/93-tb-chq-2025.yaml",
+    "so_hieu_so": "93/TB-CHQ/2025",
+    "ngay_ban_hanh_so": "2025-03-12",
+    "ma_trong_so": [
+      "85258930"
+    ],
+    "ma_khop_so": true,
+    "sha256_khop_so": true,
+    "so_hieu_thay_o_dau": false,
+    "ngay_ky_so": "2025-03-13",
+    "ma_8_so_sau_chu_ma_so": [
+      "85258930"
+    ],
+    "ty_le_tu_mo_ta_so": 0.952
+  }
+}

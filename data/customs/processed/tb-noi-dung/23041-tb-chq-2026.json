@@ -1,0 +1,46 @@
+{
+  "so_hieu": "23041/TB-CHQ/2026",
+  "nhom_hs": null,
+  "ten_hang": "Cáp tín hiệu, cách điện bằng PE, IPR x ISAWG",
+  "dac_tinh": "Bên ngoài là lớp vỏ (Jacket) băng nhựa. Bên trong được chia thành 02 vùng, gồm: Vùng 1: 01 bó dây (Drain wire) gôm 07 sợi chất liệu đồng mạ thiếc (Stranded Tinned Copper), đường kính mỗi sợi 0,32mm, không có vỏ bọc cách điện. Đường kính bó dây nhỏ hơn 19,5mm. Công dụng: là dây thoát nhiễu, hoạt động bằng cách chuyên nhiễu điện từ (nếu có) từ lớp lá nhôm xuống hệ thống thoát nhiễu, làm cho nhiễu điện từ không ảnh hưởng tới dây dẫn đồng bên trong và giúp các lỗi hoạt động ồn định về tín hiệu trong môi trường có tác động, bởi nhiễu điện từ. Vùng 2: Một vỏ (wrap) chất liệu băng lá nhôm, bên trong có chứa 02 cáp truyền tín hiệu có cấu tạo giống nhau. Mỗi cáp có cầu tạo gôm: vỏ ngoài cách điện bằng nhựa PE, bên trong là một lõi gôm 16 sợi đồng mạ thiếc dẫn điện được bện xoắn vào nhau (đường kính 0,25mmSợI, không có cách điện riêng cho từng sợi). Đường kính lõi dẫn tín hiệu điện nhỏ hơn 19,Sm Sử dụng truyền tín hiệu cho chuẩn kết nối RS-232, RS-485, Modbus/Baecnet, cho hệ thông âm thanh, báo cháy, camera, BMS.... - Hình ảnh sản phẩm: 3.",
+  "ma_ket_luan_8_so": "85444924",
+  "ly_do": "thuộc nhóm 85.44 “Dáy điện, cáp điện (kẻ cả cáp đồng trục) có cách điện (kể cả loại đã trắng men cách điện hoặc mạ lớp cách điện) và các vật dân ) có cách điện khác, đã hoặc chưa gắn với đâu nồi; cáp sợi quang, làm bằng các bó sợi đơn có vỏ bọc riêng biệt từng sợi, có hoặc không gắn với dây dân điện hoặc gắn với đâu nói. ”, phân nhóm “- Các vật dẫn điện khác”, dùng cho điện áp không quá 1.000 V”, phân nhóm 8544.49 “- - Loại khác”, phân nhóm ““- - - Loại không dùng cho viên thông, điện áp không quá 80 V”, phân nhóm “- - - - Loại khác ”, mã số 8544.49.24 “- - - - - Loại khác, cách điện bằng cao su, plastic hoặc giấy ” tại Danh mục hàng hóa xuất khẩu, nhập khâu Việt Nam",
+  "don_vi_de_nghi": null,
+  "trang_thai": "ok",
+  "ly_do_khong_trich": null,
+  "canh_bao_ocr": true,
+  "nguon": {
+    "tep": "raw/download/files.customs.gov.vn/23041-tb-chq-2026.pdf",
+    "sha256": "03ab037e09e021ce6a31f3b73505b110b8c8b3671fd94efcc4d2acccf7638e77",
+    "bytes": 2232866,
+    "trang": 3,
+    "cach_lay_chu": "ocr",
+    "ocr": {
+      "dpi": 300,
+      "psm": 4,
+      "lang": "vie"
+    },
+    "so_hieu_trong_pdf": null,
+    "so_hieu_khop": null,
+    "nam_trong_pdf": null,
+    "canh_bao_nam": false,
+    "loi_he_thong": null
+  },
+  "trich_xuat_luc": "2026-12-23T16:27:34.127Z",
+  "doi_chieu_so": {
+    "tep_so": "registry/van-ban/23041-tb-chq-2026.yaml",
+    "so_hieu_so": "23041/TB-CHQ/2026",
+    "ngay_ban_hanh_so": "2026-10-15",
+    "ma_trong_so": [
+      "85444924"
+    ],
+    "ma_khop_so": true,
+    "sha256_khop_so": true,
+    "so_hieu_thay_o_dau": false,
+    "ngay_ky_so": "2026-10-16",
+    "ma_8_so_sau_chu_ma_so": [
+      "85444924"
+    ],
+    "ty_le_tu_mo_ta_so": 0.942
+  }
+}

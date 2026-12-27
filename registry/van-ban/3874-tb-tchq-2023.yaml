@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: XAC_DINH_TRUOC
 loai_phan_loai_can_cu: title_xac_dinh_truoc
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (0304.62.00)
+ten: 'Thông báo về kết quả xác định trước mã số (Fish Pie Mix - Thành phần, cấu tạo, công thức hóa học: Cá tra fillet cắt đông lạnh, cá tra fillet cắt xông khói đông lạnh, cá hồi fillet cắt đông lạnh, tôm lột vỏ bỏ đầu đông lạnh - Hàm lượng tính trên trọng lượng: Cá tra fillet cắt đông…, mã số 0304.62.00)'
 co_quan: TCHQ
 ngay_ban_hanh: '2023-07-25'
 hieu_luc_tu: '2023-07-25'
@@ -24,4 +24,5 @@ nguon:
     truy_cap: '2026-11-16'
   - url: https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2023/7/26/3874.PDF
     truy_cap: '2026-11-16'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-001.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

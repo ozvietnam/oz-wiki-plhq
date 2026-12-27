@@ -1,0 +1,46 @@
+{
+  "so_hieu": "21133/TB-CHQ/2026",
+  "nhom_hs": null,
+  "ten_hang": "Module nguồn sử dụng trong hệ thông cung cấp nguồn cho máy chủ (Power Module) - \" \"",
+  "dac_tinh": "Bản mạch PCB vật liệu FR-4 cấu tạo 10 lớp, các linh kiện chính găn trên bản mạch bao gôm: + Miếng tản nhiệt (Heatsink): Giảm nhiệt độ của linh kiện khi sản phâm hoạt động. + Biến áp (Transformer): Truyền năng lượng và tham gia quá trình biến đôi ' điện áp trong mạch chuyền đôi nguôn DC-DC. + Terminal (Đầu nói): Điểm kết nối tín hiệu, điện áp của sản phẩm với hệ thông máy chủ. + Keo tản nhiệt (Thermal Grease): Lấp đầy các khe hở tăng khả năng truyền dẫn nhiệt giữa linh kiện trên bản mạch và tản nhiệt. ¡ + Keo epoxy: Cô định linh kiện tản nhiệt với bản mạch. .+ Vi mạch IC: Điều khiển, giám sát và bảo vệ quá trình chuyên đổi điện năng . của module. + MOSFET (Tranzitor hiệu ứng trường): Điều khiển các hoạt động đóng ngất mạch điện. + Tụ điện: Lọc nhiễu và ôn định điện áp trong mạch nguồn. + Cuộn cảm: Tích trữ năng lượng, lọc dòng điện đầu ra và phối hợp với tụ điện. để ôn định Module nguồn sử dụng trong hệ thống cung cấp nguôn cho máy chủ, có chức năng chuyên đổi điện áp một chiêu đầu vào 40- 60VDC thành điện áp một chiều đầu ra 3.85VDC để cấp nguồn điện cho các lĩnh kiện điện tử của máy chủ. -3.",
+  "ma_ket_luan_8_so": "85044019",
+  "ly_do": "thuộc nhóm 8§S.04 “Máy biến điện (máy biển áp và máy biến dòng), máy biền ' đổi điện tĩnh (ví dụ, bộ chỉnh lưu) và cuộn cảm ` ; phân nhóm 854.40 “- Máy biến đổi tĩnh điện ”, phân nhóm “- - Dùng cho các máy xử lý đữ liệu tự động và các khối chức năng của chúng, và thiết bị viên thông ”, mã sô 8504.40.19 “- - - Loại khác ` tại Danh mục hàng hóa xuât khâu, nhập khâu Việt Nam",
+  "don_vi_de_nghi": null,
+  "trang_thai": "ok",
+  "ly_do_khong_trich": null,
+  "canh_bao_ocr": true,
+  "nguon": {
+    "tep": "raw/download/files.customs.gov.vn/21133-tb-chq-2026.pdf",
+    "sha256": "42b9933afe3e88a11647e3e1e6d4ccd51a3c7ec339e698599beb4806f4169f47",
+    "bytes": 2561362,
+    "trang": 4,
+    "cach_lay_chu": "ocr",
+    "ocr": {
+      "dpi": 300,
+      "psm": 4,
+      "lang": "vie"
+    },
+    "so_hieu_trong_pdf": null,
+    "so_hieu_khop": null,
+    "nam_trong_pdf": 2014,
+    "canh_bao_nam": true,
+    "loi_he_thong": null
+  },
+  "trich_xuat_luc": "2026-12-23T16:27:32.456Z",
+  "doi_chieu_so": {
+    "tep_so": "registry/van-ban/21133-tb-chq-2026.yaml",
+    "so_hieu_so": "21133/TB-CHQ/2026",
+    "ngay_ban_hanh_so": "2026-08-28",
+    "ma_trong_so": [
+      "85044019"
+    ],
+    "ma_khop_so": true,
+    "sha256_khop_so": true,
+    "so_hieu_thay_o_dau": false,
+    "ngay_ky_so": "2026-08-28",
+    "ma_8_so_sau_chu_ma_so": [
+      "85044019"
+    ],
+    "ty_le_tu_mo_ta_so": 0.909
+  }
+}

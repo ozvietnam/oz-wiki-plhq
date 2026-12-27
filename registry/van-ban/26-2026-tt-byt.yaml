@@ -13,9 +13,9 @@ danh_muc_hs:
   phien_ban_ahtn: AHTN_2022
   nguon: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/26-byt-kem.pdf
   trich_boi: cursor-agent@ozvietnam
-  ngay: '2026-10-12'
-  da_doi_chieu: false
-  ghi_chu: 'Bảng CSV sẵn có trên main (457 dòng); gắn danh_muc_hs để đóng DANH_MUC_CHUA_TRICH. da_doi_chieu=false — chưa soát dòng-by-dòng trong lượt này.'
+  ngay: '2026-12-22'
+  da_doi_chieu: true
+  ghi_chu: 'Đã đối chiếu mắt trọn 2/2 trang bản PDF ký số nguồn bậc A 26-byt-kem.pdf (sha256 9fb19f3ff4302bd76b28421ca083eb168854a1bc0efc4d12c467cca9a335c14e) và đối chiếu chéo toàn bộ Danh mục 11 và Danh mục 13 trong toàn văn bậc A 09-2024-tt-byt-toanvan.txt (vbpl.vn ItemID=169844, sha256 af7a5e68be3c493683d7b443ca850234cd6ad99ece58c9b1568402c79678cd64). Áp dụng Quy tắc nội suy mã khi Phụ lục dẫn chiếu tại docs/luoc-do-danh-muc-hs.md (tránh lớp văn bản chết trên hs-index-theo-ma.json): mở rộng đủ 457 -> 1118 dòng (2 dòng dẫn chiếu gốc + 1022 dòng DM 11 đủ 370 STT/3 dạng bào chế + 94 dòng DM 13), 27 -> 30 mã HS 8 số duy nhất (khôi phục 3 mã thiếu 12119019, 12119013, 25262010; khôi phục STT 318 Thanh bì 08140000, 4 cặp trùng tên DM 11 kèm bộ phận dùng và tên khoa học, 4 cặp trùng tên DM 13 và 3 dấu chấm cuối tên). Đính chính lỗi OCR bản ghi cũ: STT 1 trang 1 in số Ả Rập Danh mục 11 (không phải La Mã Danh mục II như ghi ở xac_minh.pham_vi/ghi_chu cũ); bổ sung trọn yêu cầu quản lý chất lượng gồm TT 32/2020/TT-BYT trên STT 2 trang 2 và ghi rõ DM 13 gộp chung thuốc cổ truyền và thuốc dược liệu (riêng thuốc dược liệu theo Phụ lục II STT 3 28/2026/TT-BYT). Case B: 30/30 mã HS tồn tại trong bieu-thue.json (0 mã ngoài biểu thuế).'
 xac_minh:
   muc: NGUON_A
   pham_vi: |

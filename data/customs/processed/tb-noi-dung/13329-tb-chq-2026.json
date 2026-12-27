@@ -1,0 +1,46 @@
+{
+  "so_hieu": "13329/TB-CHQ/2026",
+  "nhom_hs": null,
+  "ten_hang": "Bộ cấp nguồn của đèn LED",
+  "dac_tinh": "- Thành \"phân, cấu tạo: Vỏ nhựa, dây điện, bản mạch, các linh kiện gắn trên bản mạch gồm: Vỏ nhựa : Bảo vệ mạch bên trong chồng bụi, âm và va đập; Dây điện: Cấp nguồn đầu vào cho sản phẩm và kết nối nguôn đầu ra với đèn LED; IC dao động : Tạo dao động điều khiển linh kiện Mosfet đóng mở tần số cao cho biến áp xung hoạt động: Biến áp xung : Hạ điện áp và cách ly sơ cấp/ thứ cấp; Mosfet : Hoạt động với chức năng đóng mở tần số cao; Đi-ốt chỉnh lưu câu: Chuyên đôi điện áp xoay chiều AC sang một chiều DC; Tụ hóa : Tích trữ điện áp và lọc nhiễu cho sản phẩm; Một sô linh kiện khác : Tụ dán, trở dán, Diode, transiotor, Jumper, dây điện. -",
+  "ma_ket_luan_8_so": "85044090",
+  "ly_do": "thuộc nhóm 8504 “Máy biến điện (máy biến áp và máy biến dòng), máy biến đồi điện tĩnh (ví dụ, bộ chỉnh lưu) và cuộn cảm. ”, phân nhóm 8504.40 “- Máy biến đổi tĩnh điện: ”, mã số 8504.40.90 “- - Loại khác ” tại Danh mục hàng hóa xuất khâu, nhập khẩu Việt Nam",
+  "don_vi_de_nghi": null,
+  "trang_thai": "ok",
+  "ly_do_khong_trich": null,
+  "canh_bao_ocr": true,
+  "nguon": {
+    "tep": "raw/download/files.customs.gov.vn/13329-tb-chq-2026.pdf",
+    "sha256": "07a959ad99b31cae3c9e297a1a9341af905f5d3e865a654664855f8d6689c9f9",
+    "bytes": 2813874,
+    "trang": 4,
+    "cach_lay_chu": "ocr",
+    "ocr": {
+      "dpi": 300,
+      "psm": 4,
+      "lang": "vie"
+    },
+    "so_hieu_trong_pdf": null,
+    "so_hieu_khop": null,
+    "nam_trong_pdf": 2025,
+    "canh_bao_nam": true,
+    "loi_he_thong": null
+  },
+  "trich_xuat_luc": "2026-12-23T16:27:30.039Z",
+  "doi_chieu_so": {
+    "tep_so": "registry/van-ban/13329-tb-chq-2026.yaml",
+    "so_hieu_so": "13329/TB-CHQ/2026",
+    "ngay_ban_hanh_so": "2026-03-04",
+    "ma_trong_so": [
+      "85044090"
+    ],
+    "ma_khop_so": true,
+    "sha256_khop_so": true,
+    "so_hieu_thay_o_dau": false,
+    "ngay_ky_so": "2026-03-05",
+    "ma_8_so_sau_chu_ma_so": [
+      "85044090"
+    ],
+    "ty_le_tu_mo_ta_so": 1
+  }
+}

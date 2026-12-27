@@ -2,7 +2,7 @@
 // Kiểm thử trích xuất điều khoản đầy đủ (100% Điều N), gộp tầng NGUON_A, kiểm khớp & tra cứu O(1).
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { mkdirSync, mkdtempSync, readFileSync, realpathSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, realpathSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -39,12 +39,14 @@ function writeMinimalRegistry(root, docs) {
 }
 
 let passed = 0;
+let failed = 0;
 async function test(name, fn) {
   try {
     await fn();
     passed += 1;
     console.log(`PASS: ${name}`);
   } catch (err) {
+    failed += 1;
     console.error(`FAIL: ${name}`);
     console.error(err);
     process.exitCode = 1;
@@ -232,6 +234,22 @@ try {
       assert.equal(r.nguyen_van_nguon_a[0].tang_tin_cay, 'NGUYEN_VAN_NGUON_A');
       assert.ok(r.nguyen_van_nguon_a[0].sha256_pdf, `Thiếu sha256_pdf ở ${soHieu} Điều ${dieu}`);
     }
+
+    // Kiểm hồi quy #1327: TT 85/2026 đủ Điều 6, 11, 12 xuyên trang; 117/QĐ-CHQ & 2169/QĐ-CHQ tách đủ Quy trình đính kèm
+    const r85d6 = traDieuKhoan(store, { so_hieu: '85/2026/TT-BTC', dieu: 6, chi_nguyen_van: true }).nguyen_van_nguon_a;
+    assert.ok(r85d6.some((x) => x.noi_dung.includes('Cơ sở dữ liệu về Danh mục hàng hóa')));
+    assert.ok(r85d6.some((x) => x.khoan === 2 && x.noi_dung.includes('Điều ước quốc tế')));
+    const r85d11 = traDieuKhoan(store, { so_hieu: '85/2026/TT-BTC', dieu: 11, chi_nguyen_van: true }).nguyen_van_nguon_a;
+    assert.ok(r85d11.some((x) => x.khoan === 3 && x.noi_dung.includes('Hủy mẫu hàng hóa')));
+    const r85d12 = traDieuKhoan(store, { so_hieu: '85/2026/TT-BTC', dieu: 12, chi_nguyen_van: true }).nguyen_van_nguon_a;
+    assert.ok(r85d12.some((x) => x.khoan === 7 && x.noi_dung.includes('không đồng ý với Thông báo kết quả phân tích')));
+
+    const r117d1 = traDieuKhoan(store, { so_hieu: '117/QĐ-CHQ', dieu: 1, chi_nguyen_van: true }).nguyen_van_nguon_a;
+    assert.ok(r117d1.length >= 2 && r117d1.some((x) => !x.phan) && r117d1.some((x) => x.phan === 'quy-trinh'));
+    const r117d17 = traDieuKhoan(store, { so_hieu: '117/QĐ-CHQ', dieu: 17, chi_nguyen_van: true }).nguyen_van_nguon_a;
+    assert.ok(r117d17.some((x) => x.phan === 'quy-trinh' && x.noi_dung.includes('bản chất hàng hóa')));
+    const r2169d40 = traDieuKhoan(store, { so_hieu: '2169/QĐ-CHQ', dieu: 40, chi_nguyen_van: true }).nguyen_van_nguon_a;
+    assert.ok(r2169d40.some((x) => x.phan === 'quy-trinh' && x.noi_dung.includes('Ban Tổ chức cán bộ')));
   });
 
   // 5. Wave 25: Tách khoản cho văn bản sửa đổi gộp (Điều 1 gồm nhiều khoản) & gopDieuKhoanNguonA giữ đủ các khoản
@@ -662,7 +680,124 @@ try {
     assert.deepEqual(kq.loi, []);
   });
 
-  console.log(`\n${passed}/10 test điều khoản đầy đủ đạt.`);
+  // Kiểm tra 467/QĐ-CHQ trên kho thật dừng sạch trước "` lục I" (không nuốt Phụ lục I / Mẫu số 01)
+  const f467 = join(ROOT, 'data/dieu-khoan-day-du/467-qd-chq-2025.dieu.jsonl');
+  if (existsSync(f467)) {
+    await test('kho thật #1327: 467/QĐ-CHQ dừng sạch trước Phụ lục I ("` lục I")', async () => {
+      const rows467 = readFileSync(f467, 'utf8').trim().split('\n').map((l) => JSON.parse(l));
+      const d14 = rows467.find((r) => r.dieu === 14 && r.phan === 'quy-trinh');
+      assert.ok(Boolean(d14), 'Phải tách được Điều 14 quy trình 467/QĐ-CHQ');
+      assert.ok(
+        !/MẪU\s+SỐ\s+01|rcep\.sharepoint\.com|`\s*lục\s+I/iu.test(d14.noi_dung)
+          && !rows467.some((r) => /rcep\.sharepoint\.com|`\s*lục\s+I/iu.test(r.noi_dung)),
+        'Không được nuốt Phụ lục I / Mẫu số 01 vào cuối Điều 14 của 467/QĐ-CHQ',
+      );
+    });
+  }
+
+  // 11. subModOnly (b.dieu <= 3) không làm rơi preamble Điều N. Tiêu đề ở khoản 1
+  await test('trichKhoanSuaDoiTuKhoi (b.dieu <= 3 / allowWithoutRelation) giữ nguyên tiêu đề Điều N ở khoản 1', () => {
+    const tmp = makeTmp();
+    mkdirSync(join(tmp, 'raw'), { recursive: true });
+    const rawTxt = [
+      'Điều 1. Ban hành kèm theo Thông tư này Quy tắc xuất xứ hàng hóa.',
+      `Điều 2. Thủ tục cấp và kiểm tra C/O thực hiện theo quy định tại: (chú thích “Thông tư gốc sửa đổi ${'a '.repeat(850)})`,
+      '1. Phụ lục III ban hành kèm theo Thông tư này về trình tự cấp chứng nhận xuất xứ hàng hóa;',
+      '2. Nghị định số 31/2018/NĐ-CP và Thông tư số 05/2018/TT-BCT hướng dẫn về xuất xứ hàng hóa.',
+    ].join('\n');
+    writeFileSync(join(tmp, 'raw', 'giu-tieu-de.txt'), rawTxt, 'utf8');
+    writeMinimalRegistry(tmp, [
+      {
+        slug: 'giu-tieu-de',
+        data: {
+          so_hieu: '04/2026/VBHN-BCT',
+          loai: 'VAN_BAN_HOP_NHAT',
+          ten: 'Kiểm thử giữ tiêu đề Điều 2 khoản 1',
+          co_quan: 'BCT',
+          ngay_ban_hanh: '2026-01-01',
+          tinh_trang: 'CON_HIEU_LUC',
+          nguon: [{ url: 'https://vbpl.vn/giu-tieu-de', truy_cap: '2026-01-01' }],
+          toan_van: 'raw/giu-tieu-de.txt',
+          xac_minh: { muc: 'NGUON_A', hieu_luc_da_doi_chieu: true, ngay: '2026-01-01' },
+        },
+      },
+    ]);
+    const res = chayTrichDieuKhoanDayDu({ root: tmp, slugs: ['giu-tieu-de'], write: true, coPdftotext: false });
+    assert.equal(res.da_trich, 1);
+    const rows = readFileSync(join(tmp, 'data/dieu-khoan-day-du/giu-tieu-de.dieu.jsonl'), 'utf8')
+      .trim().split('\n').map((l) => JSON.parse(l));
+    const d2k1 = rows.find((r) => r.dieu === 2 && r.khoan === 1);
+    assert.ok(d2k1 && d2k1.noi_dung.startsWith('Điều 2. Thủ tục cấp và kiểm tra C/O'), `Mất tiêu đề Điều 2: ${d2k1?.noi_dung}`);
+  });
+
+  // 12. Hồi quy 163/2025/NĐ-CP Điều 82 đầy đủ 17 khoản (gồm khoản 7 miễn khai báo hóa chất), không còn cụt ở khoản 5
+  const f163 = join(ROOT, 'data/dieu-khoan-day-du/163-2025-nd-cp.dieu.jsonl');
+  if (existsSync(f163)) {
+    await test('kho thật: 163/2025/NĐ-CP Điều 82 đủ cả 17 khoản (có khoản 7 miễn khai báo hóa chất) và Điều 5/62/83/89/95 giữ nguyên trọn điều', () => {
+      const rows163 = readFileSync(f163, 'utf8').trim().split('\n').map((l) => JSON.parse(l));
+      const d82 = rows163.filter((r) => r.dieu === 82);
+      const khoans = d82.map((r) => r.khoan);
+      assert.deepEqual(khoans, Array.from({ length: 17 }, (_, i) => i + 1));
+      const k7 = d82.find((r) => r.khoan === 7);
+      assert.ok(k7 && /không phải thực hiện thủ tục khai báo hóa chất/iu.test(k7.noi_dung), `Thiếu khoản 7 miễn khai báo hóa chất: ${k7?.noi_dung}`);
+      for (const d of [5, 62, 83, 89, 95]) {
+        const rs = rows163.filter((r) => r.dieu === d);
+        assert.equal(rs.length, 1, `Điều ${d} không được tách lủng khoản từ OCR`);
+        assert.equal(rs[0].khoan ?? null, null);
+        assert.ok(rs[0].noi_dung.startsWith(`Điều ${d}.`), `Mất tiêu đề Điều ${d}`);
+      }
+    });
+  }
+
+  // 13. Không rớt mở đầu/khoản 1 khi thiếu "1." ở đầu điều hoặc tách nhầm "8)" sau trích dẫn mở ngoặc chưa đóng
+  await test('chayTrichDieuKhoanDayDu giữ nguyên trọn điều khi thiếu khoản 1 hoặc có "8)" sau dấu ngoặc kép mở', () => {
+    const tmp = makeTmp();
+    mkdirSync(join(tmp, 'raw'), { recursive: true });
+    writeFileSync(join(tmp, 'raw', 'luon-du-khoan-1.txt'), [
+      'Điều 1. Phạm vi điều chỉnh',
+      '1. Quy định chung.',
+      '',
+      'Điều 2. Thẩm quyền cấp phép',
+      'Việc thẩm định thực hiện theo quy định sau đây:',
+      '2. Hồ sơ nộp qua Cổng dịch vụ công.',
+      '3. Thời hạn giải quyết 05 ngày làm việc.',
+      '',
+      'Điều 3. Thông quan hàng hóa',
+      '1. Thông quan xuất khẩu "mẫu đối chiếu thiếu dấu đóng',
+      '2. Kiểm tra điều kiện tại điểm a khoản 1:',
+      '8) Phiếu kiểm nghiệm lô hàng nhập khẩu.',
+    ].join('\n'), 'utf8');
+    writeMinimalRegistry(tmp, [
+      {
+        slug: 'luon-du-khoan-1',
+        data: {
+          so_hieu: '99/2026/NĐ-CP',
+          loai: 'NGHI_DINH',
+          ten: 'Kiểm thử giữ mở đầu và chống tách nhầm ngoặc đơn',
+          co_quan: 'CP',
+          ngay_ban_hanh: '2026-01-01',
+          tinh_trang: 'CON_HIEU_LUC',
+          nguon: [{ url: 'https://vbpl.vn/luon-du-khoan-1', truy_cap: '2026-01-01' }],
+          toan_van: 'raw/luon-du-khoan-1.txt',
+          xac_minh: { muc: 'NGUON_A', hieu_luc_da_doi_chieu: true, ngay: '2026-01-01' },
+        },
+      },
+    ]);
+    const res = chayTrichDieuKhoanDayDu({ root: tmp, slugs: ['luon-du-khoan-1'], write: true, coPdftotext: false });
+    assert.equal(res.da_trich, 1);
+    const rows = readFileSync(join(tmp, 'data/dieu-khoan-day-du/luon-du-khoan-1.dieu.jsonl'), 'utf8')
+      .trim().split('\n').map((l) => JSON.parse(l));
+    const d2 = rows.filter((r) => r.dieu === 2);
+    assert.equal(d2.length, 1);
+    assert.equal(d2[0].khoan ?? null, null);
+    assert.ok(d2[0].noi_dung.includes('Việc thẩm định thực hiện theo quy định sau đây:'), 'Không được làm rớt mở đầu trước khoản 2');
+    const d3 = rows.filter((r) => r.dieu === 3);
+    assert.equal(d3.length, 1);
+    assert.equal(d3[0].khoan ?? null, null);
+    assert.ok(d3[0].noi_dung.includes('8) Phiếu kiểm nghiệm lô hàng nhập khẩu.'), 'Không được mất nội dung sau "8)"');
+  });
+
+  console.log(`\n${passed}/${passed + failed} test điều khoản đầy đủ đạt.`);
 } finally {
   for (const d of tmpDirs) {
     rmSync(d, { recursive: true, force: true });

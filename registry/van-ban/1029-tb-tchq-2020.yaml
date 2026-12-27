@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: KIEM_TRA_XAC_DINH_LAI
 loai_phan_loai_can_cu: proxy_ket_qua_phan_loai_title
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (7219.24.00)
+ten: 'Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Thép không gỉ, cán nóng dạng tấm, mác thép 201#/No.1, quy cách: (2.94-2.98)*1240*2440mm*Sheet, dùng trong sản xuất - Thép không gỉ được cán phẳng, cán nóng, không ở dạng cuộn, chiều dày 2,9mm, chiều rộng theo khai báo trên 600mm, mã số 7219.24.00)'
 co_quan: TCHQ
 ngay_ban_hanh: '2020-01-01'
 hieu_luc_tu: '2020-01-01'
@@ -21,4 +21,5 @@ xac_minh:
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/tchq-1029-2020
     truy_cap: '2015-01-30'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-088.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

@@ -47,10 +47,14 @@ export function laTbTchqHoacThongBaoHq(doc) {
   return doc.loai === 'THONG_BAO' && /TB-(?:TCHQ|CHQ)/i.test(String(doc.so_hieu || ''));
 }
 
-function laUrlVbpl(url) {
+// Cả vbpl.vn và phapluat.gov.vn dùng chung tường lửa WAF (403 Ws-Action: bot) chặn fetch tự động.
+function laUrlChanTuTai(url) {
   try {
     const host = new URL(url).hostname.replace(/^www\./, '').toLowerCase();
-    return host === 'vbpl.vn' || host.endsWith('.vbpl.vn');
+    return host === 'vbpl.vn'
+      || host.endsWith('.vbpl.vn')
+      || host === 'phapluat.gov.vn'
+      || host.endsWith('.phapluat.gov.vn');
   } catch {
     return false;
   }
@@ -84,7 +88,7 @@ function xepHangUrlBacA(url) {
   return [isPdf, hostRank];
 }
 
-/** Chọn danh sách URL bậc A hợp lệ (loại `vbpl.vn`, ưu tiên `.pdf` và tên miền Chính phủ/Công báo). */
+/** Chọn danh sách URL bậc A hợp lệ (loại `vbpl.vn` / `phapluat.gov.vn`, ưu tiên `.pdf` và tên miền Chính phủ/Công báo). */
 export function chonUrlBacA(doc, nguonConfig = {}) {
   const rawList = Array.isArray(doc?.nguon) ? doc.nguon : [];
   const valid = [];
@@ -102,7 +106,7 @@ export function chonUrlBacA(doc, nguonConfig = {}) {
       return;
     }
     if (u.protocol !== 'http:' && u.protocol !== 'https:') return;
-    if (laUrlVbpl(url)) return;
+    if (laUrlChanTuTai(url)) return;
     if (bacNguon(url, nguonConfig) !== 'A') return;
     const [isPdf, hostRank] = xepHangUrlBacA(url);
     valid.push({ url, isPdf, hostRank, idx });
@@ -287,7 +291,7 @@ function uuTienTinhTrang(tinhTrang) {
 
 /**
  * Tìm ứng viên cho vòng lặp tự tải toàn văn & trích điều khoản:
- * - Nhóm 1 (`can_tai_toan_van`): có URL bậc A hợp lệ (loại `vbpl.vn`) và chưa có `toan_van` dùng được trên đĩa.
+ * - Nhóm 1 (`can_tai_toan_van`): có URL bậc A hợp lệ (loại `vbpl.vn`, `phapluat.gov.vn`) và chưa có `toan_van` dùng được trên đĩa.
  * - Nhóm 2 (`can_trich_dieu_khoan`): `NGUON_A`, có `.pdf`/`.txt`/`.ocr.txt`/`.docx` đọc được (không phải PDF scan cần OCR),
  *   và chưa có `data/dieu-khoan-day-du/<slug>.dieu.jsonl`.
  */

@@ -1,0 +1,23 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 18/2014/TT-NHNN
+loai: THONG_TU
+ten: Hướng dẫn hoạt động nhập khẩu hàng hóa thuộc diện quản lý chuyên ngành của Ngân hàng Nhà nước Việt Nam
+co_quan: NHNN
+ngay_ban_hanh: '2014-08-01'
+hieu_luc_tu: '2014-09-15'
+het_hieu_luc_tu: '2019-02-08'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bct
+nguon:
+  - url: https://chinhphu.vn/default.aspx?pageid=27160&docid=175492
+    truy_cap: '2026-12-21'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2014/08/tt-18.signed.pdf
+    truy_cap: '2026-12-21'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu chinhphu.vn (docid=175492), PDF ký số tt-18.signed.pdf và khoản 2 Điều 9 Thông tư 38/2018/TT-NHNN trong sổ: ban hành 01-08-2014, hiệu lực 15-09-2014; hết hiệu lực toàn bộ từ 08-02-2019 do bị thay thế bởi khoản 2 Điều 9 Thông tư 38/2018/TT-NHNN.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-21'
+  boi: hitachi-agy@ozvietnam
+ghi_chu: 'Bổ sung sổ theo yêu cầu #1243 (lô 4 — wiki/sources/38-2018-tt-nhnn.md nhắc). Hết hiệu lực toàn bộ từ 08-02-2019 (thay bởi TT 38/2018/TT-NHNN).'

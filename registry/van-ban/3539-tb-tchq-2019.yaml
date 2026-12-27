@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: KIEM_TRA_XAC_DINH_LAI
 loai_phan_loai_can_cu: proxy_ket_qua_phan_loai_title
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (7217.10.39)
+ten: Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Dây thép không hợp kim dự ứng lực (làm thép cốt bê tông dự ứng lực trong xây dựng) - Dây thép không hợp kim (hàm lượng C> 0,6% tính theo trọng lượng), chưa tráng, phủ mạ. Kết quả thử kéo, thử uốn và khối lượng của mẫu phù hợp với dây thép…, mã số 7217.10.39)
 co_quan: TCHQ
 ngay_ban_hanh: '2019-06-05'
 hieu_luc_tu: '2019-06-05'
@@ -24,4 +24,5 @@ nguon:
     truy_cap: '2026-11-15'
   - url: https://files.customs.gov.vn/BA_RIA_VUNG_TAU/uploads/document/1185/3539.pdf
     truy_cap: '2026-11-15'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-088.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

@@ -533,12 +533,38 @@ try {
     params: { name: 'plhq_chinh_sach_theo_hs', arguments: { ma_hs: '28389000' } },
   });
   t(
-    'tools/call plhq_chinh_sach_theo_hs ("28389000"): đính canh_bao_ma ngoài biểu thuế & can_kiem_cas=true',
+    'tools/call plhq_chinh_sach_theo_hs ("28389000"): đính canh_bao_ma ngoài biểu thuế, anh_xa_ahtn_cu (BO_TRO) & can_kiem_cas=true',
     !csCanhBao?.result?.isError
       && csCanhBao?.result?.structuredContent?.can_kiem_cas === true
       && csCanhBao?.result?.structuredContent?.canh_bao_ma?.includes('28389000')
-      && csCanhBao.result.content[0].text.includes('28389000'),
+      && csCanhBao?.result?.structuredContent?.anh_xa_ahtn_cu?.lop_du_lieu === 'BO_TRO'
+      && csCanhBao?.result?.structuredContent?.anh_xa_ahtn_cu?.chieu_di?.some((x) => x.ma_cu === '28389000' && x.hs_moi === '29389000')
+      && csCanhBao.result.content[0].text.includes('28389000')
+      && csCanhBao.result.content[0].text.includes('29389000'),
   );
+
+  for (const [idReq, maCaNgu] of [[2211, '03034910'], [2212, '03034990']]) {
+    const csCaNgu = await server.xuLyYeuCau({
+      jsonrpc: '2.0',
+      id: idReq,
+      method: 'tools/call',
+      params: { name: 'plhq_chinh_sach_theo_hs', arguments: { ma_hs: maCaNgu } },
+    });
+    const scCaNgu = csCaNgu?.result?.structuredContent;
+    t(
+      `tools/call plhq_chinh_sach_theo_hs ("${maCaNgu}"): đính anh_xa_ahtn_cu chiều ngược (03034900 -> 030349, 01/2024/TT-BNNPTNT) tách riêng ở BO_TRO`,
+      !csCaNgu?.result?.isError
+        && scCaNgu?.ket_qua?.length === 0
+        && scCaNgu?.anh_xa_ahtn_cu?.lop_du_lieu === 'BO_TRO'
+        && scCaNgu?.anh_xa_ahtn_cu?.chieu_nguoc?.some(
+          (x) => x.ma_cu === '03034900'
+            && x.hs_moi === '030349'
+            && x.van_ban?.some((v) => v.so_hieu === '01/2024/TT-BNNPTNT' && v.loai_tac_dong === 'KIEM_DICH_DONG_VAT'),
+        )
+        && csCaNgu.result.content[0].text.includes('03034900')
+        && csCaNgu.result.content[0].text.includes('01/2024/TT-BNNPTNT'),
+    );
+  }
 
   const csMyPham = await server.xuLyYeuCau({
     jsonrpc: '2.0',

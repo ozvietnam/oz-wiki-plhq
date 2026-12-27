@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: XAC_DINH_TRUOC
 loai_phan_loai_can_cu: title_xac_dinh_truoc
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (5601.30.90)
+ten: 'Thông báo về kết quả xác định trước mã số (Thành phần, cấu tạo, công thức hóa học: 40% polypropylen (PP) - 60% Polyethylen (PE) - Cơ chế hoạt động, cách thức sử dụng: Dạng sợi ngắn staple, được sử dụng trong sản xuất Airlaid có tác dụng liên kết giữa các bột giấy khác nhờ lớp vỏ PE…, mã số 5601.30.90)'
 co_quan: TCHQ
 ngay_ban_hanh: '2023-01-01'
 hieu_luc_tu: '2023-01-01'
@@ -21,4 +21,5 @@ xac_minh:
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/tchq-6305-2023
     truy_cap: '2015-01-30'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-074.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

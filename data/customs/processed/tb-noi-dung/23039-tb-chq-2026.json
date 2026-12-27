@@ -1,0 +1,46 @@
+{
+  "so_hieu": "23039/TB-CHQ/2026",
+  "nhom_hs": null,
+  "ten_hang": "Cáp tín hiệu có chống nhiễu, cách điện bằng PE, IPR x I.Smm2",
+  "dac_tinh": "Lớp thứ nhất (bên ngoài cùng) là lớp vỏ (jacket) bằng nhựa. Lớp thứ hai là một vỏ (wrap) chât liệu băng lá nhôm (Bên trong lớp thứ hai là 02 cáp truyền tín hiệu có cấu tạo giống nhau. Mỗi cáp có câu tạo gôm: VỎ ngoài cách điện bằng nhựa PE, bên trong là một lõi gồm 28 sợi đồng dẫn tín hiệu được bện xoăn vào nhau (đường kính 0,25mm/sợi, không có cách điện riêng cho từng sợi). Đường kính lõi dẫn tín hiệu điện nhỏ hơn 19,5mm). - Sử dụng truyền tín hiệu cho chuẩn kết nối RS-232, RS-48§5, Modbus/Bacnet, cho hệ thông âm thanh, báo cháy, camera, BMS.... - Hình ảnh sản phẩm: 3.",
+  "ma_ket_luan_8_so": "85444924",
+  "ly_do": "thuộc nhóm 85.44 “Dáy điện, cáp điện (kế cả cáp đông trục) có cách điện (kể cả loại đã tráng men cách điện hoặc mạ lớp cách điện) và các vật dân ?? có cách điện khác, đã hoặc chưa gắn với đâu nối; cáp sợi quang, làm bằng các bó sợi đơn có vỏ bọc riêng biệt từng sợi, có hoặc không găn với dây dân điện hoặc gắn với đâu nói. ”, phân nhóm “- Các vật dẫn điện khác”), dùng cho điện áp không quá 1.000 V”, phân nhóm 8544.49 “- - Loại khác”, phân nhóm “- - - Loại không dùng cho viên thông, điện áp không quá 80 V”, phân nhóm “- - - - Loại khác ”, mã số 8544.49.24 “- - - - - Loại khác, cách điện bằng cao su, plastic hoặc giấy ” tại Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam",
+  "don_vi_de_nghi": null,
+  "trang_thai": "ok",
+  "ly_do_khong_trich": null,
+  "canh_bao_ocr": true,
+  "nguon": {
+    "tep": "raw/download/files.customs.gov.vn/23039-tb-chq-2026.pdf",
+    "sha256": "e0bfc0281d3625be80d7c9841f6e3baefd2c7ea0a83a1b6cf67f65706fcf162e",
+    "bytes": 2152985,
+    "trang": 3,
+    "cach_lay_chu": "ocr",
+    "ocr": {
+      "dpi": 300,
+      "psm": 4,
+      "lang": "vie"
+    },
+    "so_hieu_trong_pdf": "389",
+    "so_hieu_khop": null,
+    "nam_trong_pdf": null,
+    "canh_bao_nam": false,
+    "loi_he_thong": null
+  },
+  "trich_xuat_luc": "2026-12-23T16:27:34.019Z",
+  "doi_chieu_so": {
+    "tep_so": "registry/van-ban/23039-tb-chq-2026.yaml",
+    "so_hieu_so": "23039/TB-CHQ/2026",
+    "ngay_ban_hanh_so": "2026-10-15",
+    "ma_trong_so": [
+      "85444924"
+    ],
+    "ma_khop_so": true,
+    "sha256_khop_so": true,
+    "so_hieu_thay_o_dau": false,
+    "ngay_ky_so": "2026-10-16",
+    "ma_8_so_sau_chu_ma_so": [
+      "85444924"
+    ],
+    "ty_le_tu_mo_ta_so": 0.981
+  }
+}

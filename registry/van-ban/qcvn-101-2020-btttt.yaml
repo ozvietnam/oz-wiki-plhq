@@ -1,0 +1,36 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: QCVN 101:2020/BTTTT
+so_hieu_khac:
+  - QCVN 101/2020/BTTTT
+  - 101:2020/BTTTT
+  - 101/2020/BTTTT
+loai: TIEU_CHUAN
+ten: Quy chuẩn kỹ thuật quốc gia về pin lithium cho thiết bị cầm tay (ban hành kèm theo Thông tư số 15/2020/TT-BTTTT)
+co_quan: BTTTT
+ngay_ban_hanh: '2020-07-09'
+hieu_luc_tu: '2021-07-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bkhcn
+nguon:
+  - url: https://congbao.chinhphu.vn/van-ban/thong-tu-so-15-2020-tt-btttt-31688.htm
+    truy_cap: '2026-12-26'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2020/7/31688/31856-1-2020721-72215-2020-tt-btttt.pdf
+    truy_cap: '2026-12-26'
+toan_van: raw/download/congbaocdn.chinhphu.vn/15-2020-tt-btttt.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn QCVN 101:2020/BTTTT tại trang 5–44 PDF Công báo bậc A số 721 + 722 ngày 27-07-2020 (SHA-256 baef7309b1a47797fd8b9634215b4392d1110a2a58a64903a00a68699ce0810a): ban hành kèm Thông tư 15/2020/TT-BTTTT ngày 09-07-2020, có hiệu lực từ 01-07-2021. Đang còn hiệu lực và tiếp tục được dẫn chiếu tại Thông tư 36/2026/TT-BKHCN (nhóm rủi ro trung bình đối với pin lithium rời 8507.60.10/.90 cho ĐTDĐ, laptop, máy tính bảng; không áp dụng cho pin sạc dự phòng).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-26'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: '1.1. Phạm vi điều chỉnh Quy chuẩn này bao gồm các yêu cầu kỹ thuật tối thiểu làm cơ sở kỹ thuật cho việc quản lý, đánh giá chất lượng pin lithium cho thiết bị cầm tay gồm pin lithium rời hoặc lắp trong điện thoại di động, máy tính bảng và máy tính xách tay. Quy chuẩn này áp dụng đối với sản phẩm, hàng hóa pin lithium có mã số HS quy định tại Phụ lục B. CHÚ THÍCH: Quy chuẩn không áp dụng đối với pin lithium rời là pin sạc dự phòng.'
+      trang_pdf: 8
+      sha256_pdf: baef7309b1a47797fd8b9634215b4392d1110a2a58a64903a00a68699ce0810a
+    - dieu: 3
+      noi_dung: '3.1. Pin lithium thuộc phạm vi điều chỉnh quy định tại điều 1.1 phải tuân thủ các quy định kỹ thuật trong Quy chuẩn này và phải thực hiện công bố hợp quy theo quy chuẩn.'
+      trang_pdf: 32
+      sha256_pdf: baef7309b1a47797fd8b9634215b4392d1110a2a58a64903a00a68699ce0810a
+ghi_chu: 'Nạp từ thẻ nhu cầu khách tra [miss] (#1374). Bổ sung biến thể không tiền tố QCVN (101:2020/BTTTT, 101/2020/BTTTT) vào so_hieu_khac theo nhu cầu khách tra thiếu tiền tố (#1347). KHÔNG gộp 15/2020/TT-BTTTT vào so_hieu_khac vì đã có tệp 15-2020-tt-btttt.yaml riêng.'

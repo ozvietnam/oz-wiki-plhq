@@ -31,9 +31,9 @@ danh_muc_hs:
   phien_ban_ahtn: AHTN_2022
   nguon: https://congbaocdn.chinhphu.vn/180507251028987904/2026/6/12/469681-1781245487_v1_1781258779_signed.pdf
   trich_boi: cursor-agent@ozvietnam
-  ngay: '2026-10-12'
-  da_doi_chieu: false
-  ghi_chu: 'Bảng CSV sẵn có trên main (378 dòng); gắn danh_muc_hs để đóng DANH_MUC_CHUA_TRICH. da_doi_chieu=false — chưa soát dòng-by-dòng trong lượt này.'
+  ngay: '2026-12-22'
+  da_doi_chieu: true
+  ghi_chu: 'Đã đối chiếu trọn bộ 28 trang PDF Công báo số 328 ngày 14-06-2026 (sha256 f1dcc9989aec7ecca774092be695cab1b176f25f65f30a8151081258a1afe21b, Phụ lục trang 4-28 gồm 5 nhóm ATTP) vào ngày 2026-12-22: tổng 384 dòng / 384 mã HS duy nhất (383 mã 8 số và 1 mã 4 số 1103 theo Nguyên tắc 1 trang 27, phủ 389 dòng thuế AHTN_2022, 0 mã ngoài biểu thuế, 0 Case B; tăng 6 dòng so với bản 378 dòng cũ do bổ sung đủ 6 mã cuối Nhóm 1 trang 9: 22089050, 22089060, 22089070, 22089080, 22089091, 22089099). Phân bổ 5 nhóm KIEM_TRA_ATTP: Nhóm 1 (đồ uống, rượu, bia, cồn thực phẩm, trang 4-9) có 88 dòng; Nhóm 2 (sữa chế biến, trang 9-12) có 50 dòng, gắn dieu_kien loại trừ sữa tươi nguyên liệu do Bộ Nông nghiệp và Môi trường quản lý theo tiêu đề Nhóm 2 trang 9; Nhóm 3 (dầu thực vật, trang 12-21) có 150 dòng, gắn dieu_kien tham khảo TCVN 6312:2020 và TCVN 7597:2018 cho 4 dòng mang chú thích (1) là 15092010, 15092090, 15093000, 15101000; Nhóm 4 (bột, tinh bột, trang 21-24) có 34 dòng; Nhóm 5 (bánh, mứt, kẹo, trang 24-27) có 62 dòng. Đã sửa 7 mo_ta lệch nguyên văn PDF (khôi phục (SEN) tại 22089040 trang 9; dùng đúng tiêu đề rút gọn của 19.01 trang 12 cho 19011020 và 19019031, trong đó PDF in nhảy bậc gạch đầu dòng - - - Chứa sữa sau 1901.90; khôi phục chú thích (1) tại 15092010 và 15092090 trang 13; sửa ba -ba-su thành ba-ba-su tại 15132912 trang 15; dùng đúng tiêu đề rút gọn của 15.21 trang 21 cho 15211000) và chuẩn hóa thuần LF từ 379 CRLF.'
 xac_minh:
   muc: NGUON_A
   pham_vi: 'PDF Công báo số 328 ngày 14-06-2026 (lớp chữ): Điều 4 khoản 1 hiệu lực 17-07-2026; khoản 2 hết hiệu lực Khoản 1 Điều 2 và Phụ lục 2 QĐ 1182/QĐ-BCT; tình trạng hiện tại: sổ không có văn bản sau ghi thay/bãi TT 28/2026 (kiểm đến 04-10-2026); toàn văn Công báo không nhắc TT 11/2022/TT-BCT'

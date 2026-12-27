@@ -57,8 +57,8 @@ function soSanhId(a, b) {
 
 function catCapDieuId(id) {
   const s = String(id || '').trim();
-  const m = s.match(/^(vb:[a-z0-9-]+:d:[0-9a-z]+)(?::k:[^:]+)?(?::dm:[^:]+)?$/i);
-  return m ? m[1] : null;
+  const m = s.match(/^(vb:[a-z0-9-]+:d:[0-9a-z]+)(?::k:[^:]+)?(?::dm:[^:]+)?(:p:[^:]+)?$/i);
+  return m ? `${m[1]}${m[2] || ''}` : null;
 }
 
 function rutIdVanBanCha(dinh) {

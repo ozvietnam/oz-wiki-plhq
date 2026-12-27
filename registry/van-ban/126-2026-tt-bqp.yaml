@@ -16,9 +16,9 @@ danh_muc_hs:
   phien_ban_ahtn: AHTN_2022
   nguon: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/9/126-bqp.signed.pdf
   trich_boi: cursor-agent@ozvietnam
-  ngay: '2026-10-12'
-  da_doi_chieu: false
-  ghi_chu: Bảng CSV sẵn có trên main (54 dòng); gắn danh_muc_hs để đóng DANH_MUC_CHUA_TRICH. da_doi_chieu=false — chưa soát dòng-by-dòng trong lượt này.
+  ngay: '2026-12-22'
+  da_doi_chieu: true
+  ghi_chu: 'Đã đối chiếu mắt trọn 7 trang PDF ký số nguồn bậc A datafiles.chinhphu.vn (ảnh quét 300 DPI, sha256 6480ab3cd113d1400e409b51b358ad24d37ea062827a6faee92a5be0a09f5d64; Điều 1-7 trang 1-4, Phụ lục trang 5-7) vào ngày 2026-12-22: tổng 54 dòng / 34 mã HS 8 số duy nhất (Trước 54 dòng / 34 mã duy nhất; Sau 54 dòng / 34 mã duy nhất; 0 Case A, 0 Case B ngoài biểu thuế AHTN_2022 11.871 mã). Cấu trúc 3 nhóm rủi ro cao (KIEM_TRA_CHAT_LUONG, CAO, 0 nhóm rủi ro trung bình): nhóm 1 bảo mật luồng IP dùng IPsec/TLS (14 dòng, trang 5, QCVN 12:2022/BQP và Sửa đổi 1:2026 QCVN 12:2022/BQP); nhóm 2 bảo mật dữ liệu lưu giữ (6 dòng, trang 5, QCVN 15:2023/BQP và Sửa đổi 1:2026 QCVN 15:2023/BQP); nhóm 3 mật mã dân sự lĩnh vực ngân hàng (34 dòng: 21 dòng trang 6 và 13 dòng tiếp nối trang 7, QCVN 4:2026/BQP, QCVN 5:2016/BQP, QCVN 6:2016/BQP; bao trùm toàn bộ 20 mã nhóm 1-2 và thêm 14 mã riêng lĩnh vực ngân hàng). Điểm đã sửa và bổ sung: hoàn chỉnh nguyên văn mo_ta và tên đầy đủ bản Sửa đổi 1:2026 QCVN; gỡ lỗi gán nhầm chức năng ký số tại dieu_kien nhóm 2 (6 dòng, bản gốc chỉ quy định mã hoá/giải mã dữ liệu lưu giữ); bổ sung phạm vi sử dụng trong lĩnh vực ngân hàng vào dieu_kien nhóm 3 (34 dòng); bổ sung đầy đủ yêu cầu tổ chức thử nghiệm được Bộ trưởng BQP chỉ định hoặc thừa nhận (Điều 3 khoản 3) và điều khoản chuyển tiếp 24 tháng kể từ ngày 02-09-2026 cho sản phẩm đã cấp phép lưu thông (Điều 5 khoản 2) trên cả 54 dòng; giữ trống dan_chieu (0 QCVN trong dan_chieu). Lưu ý Điều 4 khoản 2 (sản phẩm chịu nhiều QCVN đáp ứng đủ và không đánh giá trùng lặp cùng yêu cầu kỹ thuật).'
 xac_minh:
   muc: NGUON_A
   pham_vi: 'PDF ký số datafiles.chinhphu.vn (ảnh quét, 7 trang): Điều 6 hiệu lực từ 02-09-2026 (viết tay); Điều 5 khoản 2 chuyển tiếp 24 tháng cho sản phẩm đã được cấp phép lưu thông; chưa đăng Công báo (dò ID 469850–470720 ngày 05-10-2026)'

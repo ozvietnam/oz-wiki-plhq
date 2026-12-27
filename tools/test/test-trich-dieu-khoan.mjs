@@ -642,4 +642,149 @@ test('phanTichCacKhoiDieu không cắt cụt khi Mục/Chương dẫn chiếu g�
   assert.ok(!d4Text.includes('QCVN 01-112'), 'Phải dừng trước quốc hiệu QCVN đính kèm sau phần Điều');
 });
 
+test('phanTichCacKhoiDieu tách đủ cả Điều Quyết định và Điều Quy trình đính kèm (#1327), dừng trước Phụ lục', () => {
+  const blocks = phanTichCacKhoiDieu([
+    [
+      'QUYẾT ĐỊNH:',
+      'Điều 1. Ban hành kèm theo Quyết định này Quy trình xác định trước mã số hàng hóa XNK.',
+      'Điều 2. Quyết định này có hiệu lực thi hành kể từ ngày 01 tháng 02 năm 2026.',
+      'Điều 3. Thủ trưởng các đơn vị chịu trách nhiệm thi hành Quyết định này./.',
+      'Nơi nhận:',
+      '- Như Điều 3;',
+      'CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM',
+      'QUY TRÌNH',
+      '(Kèm theo Quyết định số 117/QĐ-CHQ ngày 20/01/2026)',
+      'Chương I',
+      'QUY ĐỊNH CHUNG',
+      'Điều 1. Phạm vi điều chỉnh quy định trình tự xác định trước mã số hàng hóa xuất nhập khẩu.',
+      'Điều 2. Nguyên tắc thực hiện áp dụng đúng danh mục hàng hóa và biểu thuế hiện hành.',
+      'Điều 3. Tiếp nhận hồ sơ đề nghị xác định trước mã số hàng hóa theo quy định pháp luật.',
+      'Điều 4. Trách nhiệm phối hợp xử lý vướng mắc theo bản chất hàng hóa tại đơn vị hải quan.',
+      'Phụ lục I',
+      'Mẫu số 01: Biểu mẫu kiểm tra nội bộ',
+      'Điều 1. Nội dung mẫu trong Phụ lục không được lọt vào danh sách điều khoản Quy trình.',
+    ].join('\n'),
+  ]);
+  assert.equal(blocks.length, 7);
+  assert.deepEqual(
+    blocks.map((b) => `${b.phan || 'qd'}:${b.dieu}`),
+    ['qd:1', 'qd:2', 'qd:3', 'quy-trinh:1', 'quy-trinh:2', 'quy-trinh:3', 'quy-trinh:4'],
+  );
+  assert.ok(!blocks.some((b) => b.segments.some((s) => s.text.includes('Nội dung mẫu trong Phụ lục'))));
+
+  const ocrPhuLucDamaged = phanTichCacKhoiDieu([
+    [
+      'QUYẾT ĐỊNH:',
+      'Điều 1. Ban hành Quy trình kiểm tra xuất xứ hàng hóa.',
+      'Nơi nhận:',
+      'QUY TRÌNH',
+      'Điều 1. Phạm vi điều chỉnh của quy trình.',
+      'Điều 2. Trách nhiệm các đơn vị thực hiện đến hết quy trình.',
+      '` lục I',
+      'MẪU SỐ 01',
+      '1. Thông báo kết quả.',
+    ].join('\n'),
+  ]);
+  assert.deepEqual(
+    ocrPhuLucDamaged.map((b) => `${b.phan || 'qd'}:${b.dieu}`),
+    ['qd:1', 'quy-trinh:1', 'quy-trinh:2'],
+    'Phải dừng quy trình khi gặp OCR hỏng "` lục I" / MẪU SỐ 01',
+  );
+  const d2Ocr = ocrPhuLucDamaged[2].segments.map((s) => s.text).join('\n');
+  assert.ok(!d2Ocr.includes('lục I') && !d2Ocr.includes('MẪU SỐ 01'));
+});
+
+test('phanTichCacKhoiDieu không dừng sớm khi gặp Nơi nhận / TM. CHÍNH PHỦ nằm trong ngoặc kép của mẫu sửa đổi', () => {
+  const blocks = phanTichCacKhoiDieu([
+    [
+      'Điều 1. Sửa đổi biểu mẫu đính kèm nghị định.',
+      'Bãi bỏ Mẫu số 01 và thay bằng:',
+      '“CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM',
+      'Nơi nhận:',
+      'TM. CHÍNH PHỦ',
+      '- Lưu VT.”',
+      'Điều 2. Hiệu lực thi hành Nghị định này có hiệu lực kể từ ngày ký ban hành áp dụng thống nhất.',
+      'Điều 3. Trách nhiệm thi hành các Bộ trưởng và cơ quan có liên quan chịu trách nhiệm thi hành.',
+      'Nơi nhận:',
+      '- Như Điều 3;',
+      'TM. CHÍNH PHỦ',
+    ].join('\n'),
+  ]);
+  assert.deepEqual(
+    blocks.map((b) => b.dieu),
+    [1, 2, 3],
+    'Phải trích đủ Điều 1, 2, 3 và không dừng ở Nơi nhận / TM. CHÍNH PHỦ trong dấu ngoặc kép',
+  );
+});
+
+test('phanTichCacKhoiDieu không nuốt Phụ lục / Nơi nhận khi OCR sót ngoặc mở “ ở đầu Điều cuối hoặc giữa bài', () => {
+  const blocks = phanTichCacKhoiDieu([
+    [
+      'Điều 1. Quy định chung với lỗi OCR “ sót ngoặc mở không có dấu đóng ở đoạn này.',
+      'Nội dung quy định thủ tục thực hiện đầy đủ trên hệ thống.',
+      'Điều 2. Hiệu lực thi hành kể từ ngày ký và các tổ chức liên quan chịu trách nhiệm.',
+      '“Điều 3. Trách nhiệm thi hành của Bộ trưởng và Thủ trưởng cơ quan ngang bộ.',
+      '` Nơi nhận:',
+      '- Thủ tướng Chính phủ;',
+      'KT. THỦ TƯỚNG',
+      'PHỤ LỤC SỐ 01',
+      'DANH MỤC HÀNG HÓA BÌNH ỔN GIÁ',
+    ].join('\n'),
+  ]);
+  assert.deepEqual(blocks.map((b) => b.dieu), [1, 2, 3]);
+  const d3 = blocks[2].segments.map((s) => s.text).join(' ');
+  assert.ok(!d3.includes('Thủ tướng') && !d3.includes('PHỤ LỤC'), `Điều 3 bị rò đuôi: ${d3}`);
+
+  const blocksAscii = phanTichCacKhoiDieu([
+    [
+      'Điều 1. Nội dung chính với lỗi OCR “ dư ngoặc mở trong thân điều luật.',
+      'Các bộ ngành phối hợp triển khai thực hiện.',
+      'Noi tp a TM. CHINH PHU',
+      '- Lưu VT;',
+      'Phu luc I',
+      'CHI TIEU DANG KY THONG TIN',
+    ].join('\n'),
+  ]);
+  assert.equal(blocksAscii.length, 1);
+  const d1 = blocksAscii[0].segments.map((s) => s.text).join(' ');
+  assert.ok(!d1.includes('CHINH PHU') && !d1.includes('Phu luc I'), `Rò TM/Phu luc: ${d1}`);
+
+  const blocksSubArt = phanTichCacKhoiDieu([
+    [
+      'Điều 1. Sửa đổi quy định chung về khiếu nại và thẩm quyền giải quyết hành chính.',
+      'Điều 2. Bổ sung Điều 3a vào sau Điều 3',
+      '“Điều 3a. Vụ việc phức tạp được quy định cụ thể trong nghị định này để áp dụng thống nhất.',
+      '1. Cơ quan chuyên môn có trách nhiệm phối hợp giải quyết.”',
+      'Điều 3. Hiệu lực thi hành kể từ ngày ký ban hành trên phạm vi cả nước.',
+    ].join('\n'),
+  ]);
+  assert.deepEqual(blocksSubArt.map((b) => b.dieu), [1, 2, 3], 'Không được bỏ sót Điều 2 khi “Điều 3a mở ngoặc đứng liền sau');
+});
+
+test('phanTichCacKhoiDieu không dừng nhầm khi "Phụ lục III.1 kèm theo..." xuống dòng giữa Điều', () => {
+  const blocks = phanTichCacKhoiDieu([
+    [
+      'Điều 15. Danh mục các chất được kiểm soát',
+      '1. Danh mục các chất được kiểm soát cấm sản xuất, nhập khẩu được quy định tại',
+      'Phụ lục III.1 kèm theo Thông tư này.',
+      '2. Danh mục chất làm suy giảm tầng ô-dôn được quy định tại',
+      'Phụ lục III.2 kèm theo Thông tư này.',
+      'Điều 16. Hướng dẫn sử dụng các chất được kiểm soát',
+      '1. Tổ chức tuân thủ biện pháp quản lý quy định tại Điều này.',
+      'Điều 17. Hiệu lực thi hành kể từ ngày 07 tháng 01 năm 2022.',
+      'Nơi nhận:',
+      '- Lưu VT.',
+      'PHỤ LỤC III.1',
+      'DANH MỤC CÁC CHẤT CẤM',
+    ].join('\n'),
+  ]);
+  assert.deepEqual(
+    blocks.map((b) => b.dieu),
+    [15, 16, 17],
+    'Phải đi hết tới Điều 17, chỉ dừng khi gặp Nơi nhận hoặc tiêu đề PHỤ LỤC III.1',
+  );
+  const d15 = blocks[0].segments.map((s) => s.text).join(' ');
+  assert.ok(d15.includes('Phụ lục III.2'), 'Điều 15 phải giữ đủ khoản 1 và khoản 2');
+});
+
 console.log(`\nHoàn tất: ${passed}/${total} bài kiểm thử tools/trich-dieu-khoan.mjs PASS.`);

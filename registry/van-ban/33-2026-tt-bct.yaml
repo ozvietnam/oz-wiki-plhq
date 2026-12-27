@@ -27,9 +27,9 @@ danh_muc_hs:
   phien_ban_ahtn: AHTN_2022
   nguon: https://congbaocdn.chinhphu.vn/180507251028987904/2026/7/17/469965-1784194321_v1_1784250703_signed.pdf
   trich_boi: cursor-agent@ozvietnam
-  ngay: '2026-10-12'
-  da_doi_chieu: false
-  ghi_chu: 'Bảng CSV sẵn có trên main (957 dòng); gắn danh_muc_hs để đóng DANH_MUC_CHUA_TRICH. Đối chiếu canh_bao_ma (2026-11-26) với PDF Công báo số 406 (raw/download/congbaocdn.chinhphu.vn/33-2026-tt-bct.pdf): tất cả 8 mã (9 dòng) đều in nguyên văn trong PDF gốc (Case B, giữ nguyên văn CSV): 3209.10.00 (mục 2.5, trang PDF 7, bên cạnh 3209.10.40/.90), 8504.34.16 (mục 5.3, trang PDF 57), 8501.31.40/8501.32.12/8501.32.92/8501.33.00/8501.53.00 (mục 5.4, trang PDF 58), 8535.29.00 (mục 5.5 trang PDF 58 & mục 5.6 trang PDF 59). da_doi_chieu=false — mới đối chiếu nhóm mã canh_bao_ma, chưa soát lại toàn bộ các dòng còn lại.'
+  ngay: '2026-12-22'
+  da_doi_chieu: true
+  ghi_chu: 'Đã đối chiếu trọn bộ 70 trang PDF Công báo số 406 ngày 17-07-2026 (sha256 ea4663c2248b79bb3249dd64e601f1d81924992a0620ddf443c7681207134a17, 67 mục con Phụ lục Mục A rủi ro trung bình; Mục B rủi ro cao để trống dấu gạch ngang ở trang 70) vào ngày 2026-12-22: 958 dòng (921 mã HS duy nhất, 0 lệch trang), bổ sung dòng thiếu 94042990 (mục 2.6, trang 48 — PDF Công báo in rớt số 9 đầu thành 404.29.90 giữa 9404.29.20 và 9404.30.00, khớp mã 94042990 trong biểu thuế AHTN 2022), giữ nguyên 8 mã Case B (9 dòng) in nguyên văn trong PDF (3209.10.00, 8504.34.16, 8501.31.40/32.12/32.92/33.00/53.00, 8535.29.00 x2); bổ sung đủ cột QCVN tương ứng (63 QCVN, gồm QCVN 02:2016/BCT và Sửa đổi 1:2019 tại mục 5.1) vào cột dieu_kien cho cả 958/958 dòng và lan truyền ô gộp cột 4 (Thuốc nổ đã điều chế, trừ bột nổ đẩy) cho đủ 17/17 mục 3.1..3.17 (tổng 248 dòng có điều kiện loại trừ). Cột yêu cầu QLCL quy định công bố hợp quy (CONG_BO_HOP_QUY) với Phương thức 1 và 5 (ô gộp 5 mục 2.1..2.5), Phương thức 8 (2 mục 5.3 và 5.15), Phương thức 5 và 7 (60 mục còn lại) theo TT 14/2026/TT-BKHCN.'
 xac_minh:
   muc: NGUON_A
   pham_vi: 'PDF Công báo số 406 ngày 17-07-2026 (lớp chữ): Điều 6 khoản 1 hiệu lực 01-07-2026; khoản 2 hết hiệu lực TT 41/2023/TT-BCT; sổ không có văn bản sau ghi thay/bãi TT 33/2026'

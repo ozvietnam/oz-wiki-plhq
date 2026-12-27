@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: KIEM_TRA_XAC_DINH_LAI
 loai_phan_loai_can_cu: proxy_ket_qua_phan_loai_title
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (7229.90.20)
+ten: Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Dây thép không hợp kim SWC dạng cuộn, không - Dây thép hợp kim trong đó Bo là nguyên tố duy nhất quyết định yếu tố thép hợp kim, mã số 7229.90.20)
 co_quan: TCHQ
 ngay_ban_hanh: '2019-01-05'
 hieu_luc_tu: '2019-01-05'
@@ -24,4 +24,5 @@ nguon:
     truy_cap: '2026-11-15'
   - url: https://files.customs.gov.vn/CustomsCMS/TP_HO_CHI_MINH/2020/Web/Data/DocumentAttachments/139-TB-TCHQ.pdf
     truy_cap: '2026-11-15'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-091.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

@@ -93,18 +93,29 @@ const badNoBay = kiemTraPhieuGpuViec({
   ...DANH_SACH_PHIEU_16G_DEM.find((p) => p.ten === 'soat-sua-doi-va-tac-dong-16g-v3'),
   lenh: 'node repo/tools/soat-nghi-dinh-va-tac-dong-gpu.mjs --khong-bay --vao "$PWD/vao.jsonl" --ket-qua "$OZ_GPU_KET_QUA" && node repo/tools/soat-nghi-dinh-va-tac-dong-gpu.mjs --tong-hop "$OZ_GPU_KET_QUA"',
 });
+const badNoDatKhi = kiemTraPhieuGpuViec({ ...phieuMau, datKhi: '' });
+const badFmtDatKhi = kiemTraPhieuGpuViec({ ...phieuMau, datKhi: 'dat>90' });
+const badRangeDatKhi = kiemTraPhieuGpuViec({ ...phieuMau, datKhi: 'dat>=101' });
+const payKiem = taoPayloadDangKyGpu(phieuMau);
+const cliKiemWiki = dungLenhCliGpuViec(phieuMau);
 check(
-  `3b. ${kt16g.length} phiếu bổ sung đạt 10/10 điều kiện chuẩn #68+, hỗ trợ --loai/--tai-san-vao, chặn --khong-bay & --bo-sung-16g exit 0`,
+  `3b. ${kt16g.length} phiếu bổ sung đạt 10/10 điều kiện chuẩn #68+, hỗ trợ --loai/--tai-san-vao/--dat-khi, chặn thiếu hoặc sai --dat-khi & --khong-bay`,
   DANH_SACH_PHIEU_16G_DEM.length === 6
     && kt16g.every((x) => x.hopLe)
     && cli16gOut.includes('[OK] soat-sua-doi-va-tac-dong-16g-v3')
     && cli16gOut.includes('[OK] soat-tb-tchq-noi-dung-16g-v3')
     && cli16gOut.includes('[OK] kiem-wiki-nguon-a-72g-bu-103')
     && cliKiem.includes('--loai "kiem"')
+    && cliKiem.includes('--dat-khi "dat>=95"')
+    && cliKiemWiki.includes('--dat-khi "dat>=90"')
+    && payKiem.datKhi === 'dat>=90'
     && cliTaiSan.includes('--loai "tai-san"')
     && cliTaiSan.includes('--tai-san-vao')
-    && !badLoai.hopLe && !badTaiSan.hopLe && !badNoBay.hopLe,
-  JSON.stringify({ err: kt16g.filter((x) => !x.hopLe), badLoai, badTaiSan, badNoBay }),
+    && !badLoai.hopLe && !badTaiSan.hopLe && !badNoBay.hopLe
+    && !badNoDatKhi.hopLe && badNoDatKhi.loi.some((x) => x.includes('--dat-khi'))
+    && !badFmtDatKhi.hopLe && badFmtDatKhi.loi.some((x) => x.includes('--dat-khi'))
+    && !badRangeDatKhi.hopLe && badRangeDatKhi.loi.some((x) => x.includes('--dat-khi')),
+  JSON.stringify({ err: kt16g.filter((x) => !x.hopLe), badLoai, badTaiSan, badNoBay, badNoDatKhi, badFmtDatKhi, badRangeDatKhi, payKiemDatKhi: payKiem.datKhi }),
 );
 
 const ktMoGio16g = DANH_SACH_PHIEU_16G_MO_GIO.map((p) => ({ ten: p.ten, ...kiemTraPhieuGpuViec(p), payload: taoPayloadDangKyGpu(p) }));

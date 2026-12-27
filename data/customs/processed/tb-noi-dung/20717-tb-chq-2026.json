@@ -1,0 +1,42 @@
+{
+  "so_hieu": "20717/TB-CHQ/2026",
+  "nhom_hs": null,
+  "ten_hang": null,
+  "dac_tinh": null,
+  "ma_ket_luan_8_so": null,
+  "ly_do": null,
+  "don_vi_de_nghi": null,
+  "trang_thai": "khong_trich_duoc",
+  "ly_do_khong_trich": "không tìm thấy mã kết luận 8 số; không tìm thấy chuỗi kết luận \"thuộc nhóm … mã số …\"; không tìm thấy tên hàng lẫn đặc tính hàng hóa",
+  "canh_bao_ocr": true,
+  "nguon": {
+    "tep": "raw/download/files.customs.gov.vn/20717-tb-chq-2026.pdf",
+    "sha256": "3004831588a7efc592d9e7c2214b9fbf460103cde180385f393c9e1822aa730e",
+    "bytes": 1402265,
+    "trang": 1,
+    "cach_lay_chu": "ocr",
+    "ocr": {
+      "dpi": 300,
+      "psm": 4,
+      "lang": "vie"
+    },
+    "so_hieu_trong_pdf": null,
+    "so_hieu_khop": null,
+    "nam_trong_pdf": null,
+    "canh_bao_nam": false,
+    "loi_he_thong": null
+  },
+  "trich_xuat_luc": "2026-12-23T16:27:32.092Z",
+  "doi_chieu_so": {
+    "tep_so": "registry/van-ban/20717-tb-chq-2026.yaml",
+    "so_hieu_so": "20717/TB-CHQ/2026",
+    "ngay_ban_hanh_so": "2026-08-20",
+    "ma_trong_so": [],
+    "ma_khop_so": null,
+    "sha256_khop_so": true,
+    "so_hieu_thay_o_dau": false,
+    "ngay_ky_so": "2026-08-21",
+    "ma_8_so_sau_chu_ma_so": [],
+    "ty_le_tu_mo_ta_so": null
+  }
+}

@@ -32,7 +32,7 @@ import { dungShttBienGioi } from './shtt-bien-gioi.mjs';
 import { dungKtstqAeo, traQuyDinhKtstqVaAeo } from './ktstq-aeo.mjs';
 import { taoChiMucThucThe3Tang, timThucThe3Tang } from './tim-kiem-3-tang.mjs';
 import { taoBoTruyHoiHippoPpr, chayHippoPprHaiHuong } from './hippo-ppr-plhq.mjs';
-import { idDieuKhoan, tinhVanTay } from './van-tay.mjs';
+import { LOP_DU_LIEU, idDieuKhoan, tinhVanTay } from './van-tay.mjs';
 import { phanTichCongDungMienAttp } from './thu-tuc-chuyen-nganh.mjs';
 import {
   chuanHoaChuTheTuanThu,
@@ -635,9 +635,9 @@ function dinhKemChiMucKho(store) {
     const k = khoa(vb.so_hieu);
     if (k) dkNguonAByKhoa.set(k, vb);
     for (const dk of vb.dieu_khoan || []) {
-      const fullId = dk.id || idDieuKhoan(vb.slug, dk.dieu, dk.khoan, dk.diem);
+      const fullId = dk.id || idDieuKhoan(vb.slug, dk.dieu, dk.khoan, dk.diem, dk.phan);
       if (dk.noi_dung) dieuNoiDungById.set(fullId, dk.noi_dung);
-      const capId = idDieuKhoan(vb.slug, dk.dieu);
+      const capId = idDieuKhoan(vb.slug, dk.dieu, null, null, dk.phan);
       if (!dieuNoiDungById.has(capId) && dk.noi_dung) dieuNoiDungById.set(capId, dk.noi_dung);
       let listCap = dieuByCapId.get(capId);
       if (!listCap) {
@@ -733,12 +733,13 @@ export function dongGoiBangChungQuyetDinhMcp({
     const noiDung = String(dk.noi_dung || '').normalize('NFC');
     const slug = dk.slug || laySlugVb(fallbackVb) || null;
     return {
-      unit_eid: slug && dk.dieu != null ? idDieuKhoan(slug, dk.dieu, dk.khoan, dk.diem) : null,
+      unit_eid: dk.id || (slug && dk.dieu != null ? idDieuKhoan(slug, dk.dieu, dk.khoan, dk.diem, dk.phan) : null),
       so_hieu: dk.so_hieu || fallbackVb?.so_hieu || null,
       tinh_trang: dk.tinh_trang || fallbackVb?.tinh_trang || null,
       dieu: dk.dieu ?? null,
       khoan: dk.khoan ?? null,
       diem: dk.diem ?? null,
+      ...(dk.phan ? { phan: dk.phan } : {}),
       trang_pdf: dk.trang_pdf ?? null,
       sha256_pdf: dk.sha256_pdf || null,
       van_tay_sha256: tinhVanTay(noiDung),
@@ -770,7 +771,7 @@ export function dongGoiBangChungQuyetDinhMcp({
     const candidatesN3 = [];
     for (const dk of queryList) {
       if (!dk.slug || dk.dieu == null) continue;
-      const related = normGraph.layNgoaiLeVaKhacPhucTheoDieuKhoan(dk.slug, dk.dieu, dk.khoan ?? null, taiNgay);
+      const related = normGraph.layNgoaiLeVaKhacPhucTheoDieuKhoan(dk.slug, dk.dieu, dk.khoan ?? null, taiNgay, dk.phan ?? null);
       for (const r of related) {
         if (ngan3Map.has(r.norm_id) || (r.unit_eid && ngan2UnitEids.has(r.unit_eid))) continue;
         ngan3Map.set(r.norm_id, true);
@@ -1754,6 +1755,7 @@ export function traDieuKhoan(
         dieu: dk.dieu,
         khoan: dk.khoan ?? null,
         diem: dk.diem ?? null,
+        ...(dk.phan ? { phan: dk.phan } : {}),
         noi_dung: dk.noi_dung,
         trang_pdf: dk.trang_pdf ?? null,
         sha256_pdf: dk.sha256_pdf ?? null,
@@ -2648,10 +2650,20 @@ function lamMoiVanBanLienQuan(refs, store, opts = {}) {
     const khopTrucTiep = pinnedSet.has(k) || Boolean(meta.khopTrucTiep);
     const chuaToanVan = doc ? kiemVanBanChuaCoToanVan(doc, store) : false;
 
+    const mocBaiBo = taiNgay || store?.phien_ban || homNay();
     const replacements = (includeReplacements && (tinhTrang === 'HET_HIEU_LUC' || tinhTrang === 'HET_HIEU_LUC_MOT_PHAN') && doc)
       ? (tinhTrang === 'HET_HIEU_LUC'
           ? thuThapThayThe(doc)
           : (ng.bi_bai_bo_boi || [])
+              .filter((e) => {
+                // Chỉ xem là văn bản thay thế khi bãi bỏ toàn bộ (không ghi pham_vi hẹp theo điều/khoản/phụ lục).
+                const pv = boDau(String(e?.pham_vi || '')).trim().toLowerCase();
+                if (pv && !/\btoan\s+(?:bo|van)\b/.test(pv)) return false;
+                if (e?.tu_ngay && /^\d{4}-\d{2}-\d{2}$/.test(String(e.tu_ngay)) && mocBaiBo < String(e.tu_ngay)) {
+                  return false;
+                }
+                return true;
+              })
               .map((e) => chonBanGhi(store.byKhoa.get(khoa(e?.tu)), khoa(e?.tu)))
               .filter((r) => r && layTrangThaiVb(r) === 'CON_HIEU_LUC'))
       : [];
@@ -4841,6 +4853,7 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
         dieu: dk.dieu,
         khoan: dk.khoan ?? null,
         diem: dk.diem ?? null,
+        ...(dk.phan ? { phan: dk.phan } : {}),
         noi_dung: dk.noi_dung,
         trang_pdf: dk.trang_pdf ?? null,
         sha256_pdf: dk.sha256_pdf ?? null,
@@ -5539,7 +5552,7 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
 
     if (isOosStat || isOosScope) {
       const coNeoNghiepVuXnkRoRang =
-        bestBm25Raw >= 48
+        (bestBm25Raw >= 48 && bestBigramCov >= 0.18 && !missedAccOov)
         || /\b(?:thue|to\s+khai|hai\s+quan|kiem\s+tra\s+chuyen\s+nganh|ktcn|kiem\s+dich|giay\s+phep|xuat\s+xu|c\/o|tri\s+gia|gia\s+cong|sxxk|dncx|kcx|ngoai\s+quan|sau\s+thong\s+quan|ktstq|chong\s+ban\s+pha\s+gia|tu\s+ve|chong\s+tro\s+cap|hoa\s+chat|tien\s+chat|nhan\s+phu|nhan\s+hang\s+hoa|han\s+ngach|xu\s+phat|vi\s+pham\s+hanh\s+chinh)\b/.test(qInfo.norm);
       const laChuDeThieuTrongKhoXnk = Boolean(
         isOosStat && !isOosScope && coNeoMienXnk && !laChuDeDanSuNoiDia && coNeoNghiepVuXnkRoRang,
@@ -5623,7 +5636,7 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
     ...bm25HaiKenhGiu,
   ];
   if (thucTheUngVienManh.length > 0) {
-    const daCoDkEnt = new Set(topDieuKhoan.map((d) => `${khoa(d.so_hieu)}::${chuanHoaDieu(d.dieu)}`));
+    const daCoDkEnt = new Set(topDieuKhoan.map((d) => `${khoa(d.so_hieu)}::${chuanHoaDieu(d.dieu)}${d.phan ? `:${d.phan}` : ''}`));
     for (const ent of thucTheUngVienManh.slice(0, 7)) {
       const entScale = ent.tang_khop === 'KHOP_CHINH_XAC_NFC'
         ? 0.62
@@ -5662,7 +5675,7 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
       const seenNeoCap = new Set();
       const sortedNeos = [...(ent.diem_neo_dieu_khoan || [])]
         .filter((neo) => {
-          const cap = `${khoa(neo?.so_hieu)}::${String(neo?.id_dieu || '').replace(/:k:[^:]+(?::dm:[^:]+)?$/, '')}`;
+          const cap = `${khoa(neo?.so_hieu)}::${String(neo?.id_dieu || '').replace(/:k:[^:]+(?::dm:[^:]+)?(?=(?::p:[^:]+)?$)/, '')}`;
           if (!neo?.so_hieu || seenNeoCap.has(cap)) return false;
           seenNeoCap.add(cap);
           return true;
@@ -5701,10 +5714,10 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
             addRel(dNeo.so_hieu, entBonus + 12);
           }
           // Nếu có điều khoản nguồn A tại điểm neo thực thể mà chưa nằm trong topDieuKhoan -> chèn ứng viên neo!
-          const capId = String(neo.id_dieu || '').replace(/:k:[^:]+(?::dm:[^:]+)?$/, '');
+          const capId = String(neo.id_dieu || '').replace(/:k:[^:]+(?::dm:[^:]+)?(?=(?::p:[^:]+)?$)/, '');
           const capEntry = store.dieuByCapId instanceof Map ? store.dieuByCapId.get(capId)?.[0] : null;
           if (capEntry && ent.tang_khop !== 'BM25_HAI_KENH') {
-            const dKey = `${khoa(capEntry.vb.so_hieu)}::${chuanHoaDieu(capEntry.dk.dieu)}`;
+            const dKey = `${khoa(capEntry.vb.so_hieu)}::${chuanHoaDieu(capEntry.dk.dieu)}${capEntry.dk.phan ? `:${capEntry.dk.phan}` : ''}`;
             if (!daCoDkEnt.has(dKey)) {
               daCoDkEnt.add(dKey);
               const neoDkItem = {
@@ -5724,6 +5737,7 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
                 dieu: capEntry.dk.dieu,
                 khoan: capEntry.dk.khoan ?? null,
                 diem: capEntry.dk.diem ?? null,
+                ...(capEntry.dk.phan ? { phan: capEntry.dk.phan } : {}),
                 noi_dung: capEntry.dk.noi_dung,
                 trang_pdf: capEntry.dk.trang_pdf ?? null,
                 sha256_pdf: capEntry.dk.sha256_pdf ?? null,
@@ -5767,7 +5781,7 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
     for (let i = 0; i < Math.min(topDieuKhoan.length, 5); i += 1) {
       const dk = topDieuKhoan[i];
       if (dk.slug && dk.dieu != null) {
-        hatGiongA.push({ id: idDieuKhoan(dk.slug, dk.dieu), trong_so: Math.max(0.4, 1.1 - i * 0.15) });
+        hatGiongA.push({ id: idDieuKhoan(dk.slug, dk.dieu, null, null, dk.phan), trong_so: Math.max(0.4, 1.1 - i * 0.15) });
       }
     }
     const hatGiongB = [];
@@ -5788,7 +5802,7 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
 
     const maxPprScore = ketQuaHippoPpr.ket_qua_dinh[0]?.diem || 0;
     if (maxPprScore > 0) {
-      const daCoDkKey = new Set(topDieuKhoan.map((d) => `${khoa(d.so_hieu)}::${chuanHoaDieu(d.dieu)}`));
+      const daCoDkKey = new Set(topDieuKhoan.map((d) => `${khoa(d.so_hieu)}::${chuanHoaDieu(d.dieu)}${d.phan ? `:${d.phan}` : ''}`));
       for (const hit of ketQuaHippoPpr.ket_qua_dinh) {
         if (hit.bac_chung_cu_cao_nhat === 'BAC_3_BO_TRO') continue;
         if (hit.so_hieu) {
@@ -5816,7 +5830,7 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
           const firstEntry = capEntries?.[0];
           if (firstEntry) {
             const { vb, dk } = firstEntry;
-            const dKey = `${khoa(vb.so_hieu)}::${chuanHoaDieu(dk.dieu)}`;
+            const dKey = `${khoa(vb.so_hieu)}::${chuanHoaDieu(dk.dieu)}${dk.phan ? `:${dk.phan}` : ''}`;
             const vbDoc = chonBanGhi(store.byKhoa.get(khoa(vb.so_hieu)), khoa(vb.so_hieu));
             const ttVb = layTinhTrangMoc(vbDoc, vb.tinh_trang);
             if (
@@ -5844,6 +5858,7 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
                 dieu: dk.dieu,
                 khoan: dk.khoan ?? null,
                 diem: dk.diem ?? null,
+                ...(dk.phan ? { phan: dk.phan } : {}),
                 noi_dung: dk.noi_dung,
                 trang_pdf: dk.trang_pdf ?? null,
                 sha256_pdf: dk.sha256_pdf ?? null,
@@ -6240,6 +6255,77 @@ export function traHoaChatCas(store, query, { phu_luc, limit = 20 } = {}) {
   };
 }
 
+function tongHopAnhXaAhtnCu(store, maChuan, ngoaiBieuThue, maMap, taiNgay) {
+  const axObj = store.hsIndexTheoMa?.anh_xa_ahtn_cu;
+  const axMap = axObj?.mapping && typeof axObj.mapping === 'object' && !Array.isArray(axObj.mapping)
+    ? axObj.mapping
+    : null;
+  if (!axMap) return null;
+
+  const ngoaiSet = new Set(ngoaiBieuThue || []);
+  const chieuDi = [];
+  for (const maCu of ngoaiSet) {
+    if (!Object.hasOwn(axMap, maCu)) continue;
+    const info = axMap[maCu];
+    const hsMoi = info?.hs_moi != null ? String(info.hs_moi).trim() : '';
+    if (!/^\d{4,8}$/.test(hsMoi)) continue;
+    chieuDi.push({
+      ma_cu: maCu,
+      hs_moi: hsMoi,
+      loai: info?.loai || null,
+    });
+  }
+
+  const chieuNguoc = [];
+  for (const [maCu, info] of Object.entries(axMap).sort(([a], [b]) => a.localeCompare(b))) {
+    if (ngoaiSet.has(maCu)) continue;
+    const hsMoi = info?.hs_moi != null ? String(info.hs_moi).trim() : '';
+    if (!/^\d{4,8}$/.test(hsMoi)) continue;
+    const phamViKhop = hsMoi === maChuan
+      ? 'TRUNG_KHOP'
+      : (maChuan.startsWith(hsMoi) ? 'TIEN_TO_CHA' : (hsMoi.startsWith(maChuan) ? 'MA_CON' : null));
+    if (!phamViKhop) continue;
+
+    const seenEdge = new Set();
+    const vanBan = [];
+    for (const edge of maMap?.[maCu] || []) {
+      const doc = chonBanGhi(store.byKhoa?.get(khoa(edge.so_hieu)), khoa(edge.so_hieu));
+      const ttInfo = taiNgay ? tinhTinhTrangTaiNgay(doc || edge, taiNgay, store) : null;
+      const effTinhTrang = ttInfo ? ttInfo.tinh_trang_tai_ngay : (doc?.tinh_trang || edge.tinh_trang);
+      const kEdge = [edge.so_hieu, effTinhTrang, edge.loai_tac_dong, edge.phu_luc || '', edge.dieu_kien || ''].join('\u0001');
+      if (seenEdge.has(kEdge)) continue;
+      seenEdge.add(kEdge);
+      vanBan.push({
+        so_hieu: edge.so_hieu,
+        slug: edge.slug,
+        tinh_trang: effTinhTrang,
+        phien_ban_ahtn: edge.phien_ban_ahtn || null,
+        loai_tac_dong: edge.loai_tac_dong,
+        dieu_kien: edge.dieu_kien || null,
+        phu_luc: edge.phu_luc || null,
+      });
+    }
+
+    chieuNguoc.push({
+      ma_cu: maCu,
+      hs_moi: hsMoi,
+      loai: info?.loai || null,
+      pham_vi_khop: phamViKhop,
+      van_ban: vanBan,
+    });
+  }
+
+  if (chieuDi.length === 0 && chieuNguoc.length === 0) return null;
+  return {
+    lop_du_lieu: LOP_DU_LIEU.BO_TRO,
+    phien_ban_cu: axObj?.phien_ban_cu || null,
+    phien_ban_moi: axObj?.phien_ban_moi || null,
+    ghi_chu: 'Gợi ý tham khảo ánh xạ mã AHTN cũ ↔ biểu thuế EN2022 (BO_TRO) — KHÔNG trộn vào kết quả LUAT; luôn đối chiếu văn bản gốc trước khi áp dụng.',
+    chieu_di: chieuDi,
+    chieu_nguoc: chieuNguoc,
+  };
+}
+
 /**
  * Tra văn bản chính sách / KTCN / giấy phép theo mã HS ĐÃ BIẾT trên `hs-index-theo-ma.json`.
  * Không phân loại HS hay tính thuế suất (thuộc hs-code-api).
@@ -6570,6 +6656,20 @@ export function traChinhSachTheoMaHs(store, maHs, { limit = 25, tai_ngay, cong_d
 
   const tl8 = store.hsIndexTheoMa?.tien_le_tb_tchq?.theo_ma_8?.[maChuan] || null;
   const tl4 = maChuan.length >= 4 ? store.hsIndexTheoMa?.tien_le_tb_tchq?.theo_nhom_4?.[maChuan.slice(0, 4)] || null : null;
+  const anhXaAhtnCu = tongHopAnhXaAhtnCu(store, maChuan, ngoaiBieuThue, maMap, taiNgay);
+  if (anhXaAhtnCu?.chieu_di?.length > 0) {
+    const goiY = anhXaAhtnCu.chieu_di.map((x) => `${x.ma_cu} → ${x.hs_moi} (${x.loai || 'anh_xa'})`).join('; ');
+    canhBao.push(
+      `Tham khảo ánh xạ AHTN cũ sang EN2022 (BO_TRO): ${goiY} — chỉ để đối chiếu văn bản gốc, không tự áp mã.`,
+    );
+  }
+  for (const itemAx of anhXaAhtnCu?.chieu_nguoc || []) {
+    if (!itemAx.van_ban.length) continue;
+    const vbTomTat = [...new Set(itemAx.van_ban.map((v) => `${v.so_hieu} (${v.loai_tac_dong})`))].join(', ');
+    canhBao.push(
+      `Tham khảo ánh xạ AHTN cũ (BO_TRO — KHÔNG trộn vào LUAT): mã cũ ${itemAx.ma_cu} → ${itemAx.hs_moi} (${itemAx.loai || 'anh_xa'}) có quy định tại ${vbTomTat} — đối chiếu văn bản gốc trước khi áp dụng.`,
+    );
+  }
 
   const ct28Raw = store.hsIndexTheoMa?.chuyen_tiep_hs_2028
     || (store.root ? docAnhXaAhtn(store.root)?.chuyen_tiep_hs_2028 : null)
@@ -6638,6 +6738,7 @@ export function traChinhSachTheoMaHs(store, maHs, { limit = 25, tai_ngay, cong_d
     canh_bao_ma: ngoaiBieuThue,
     canh_bao_ngoai_bieu_thue: ngoaiBieuThue,
     canh_bao: canhBao,
+    ...(anhXaAhtnCu ? { anh_xa_ahtn_cu: anhXaAhtnCu } : {}),
     ...(mienTruTheoCongDung ? { mien_tru_theo_cong_dung: mienTruTheoCongDung } : {}),
     ...(canhBaoChuyenTiepHs2028 ? { canh_bao_chuyen_tiep_hs_2028: canhBaoChuyenTiepHs2028 } : {}),
     mat_do_tb_tchq_tham_khao: tl8 || tl4

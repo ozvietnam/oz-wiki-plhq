@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: DINH_CHINH
 loai_phan_loai_can_cu: title_dinh_chinh
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (6810.19.10)
+ten: 'Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Tấm ốp tường, làm bằng nhựa đã - Tấm ốp (lát) bằng đá nhân tạo, thành phần gồm bột đá vôi và chất kết dính từ polyme, một mặt đã được sơn phủ tạo hoa văn, kích thước thực của mẫu: 145 x 245 x 2 (rộng x dài x dày)mm; kích thước của mẫu theo…, mã số 6810.19.10)'
 co_quan: TCHQ
 ngay_ban_hanh: '2019-06-13'
 hieu_luc_tu: '2019-06-13'
@@ -24,4 +24,5 @@ nguon:
     truy_cap: '2026-11-15'
   - url: https://files.customs.gov.vn/BA_RIA_VUNG_TAU/uploads/document/1228/3844.pdf
     truy_cap: '2026-11-15'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-079.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

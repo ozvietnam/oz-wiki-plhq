@@ -120,11 +120,20 @@ export function trichKhoanSuaDoiTuKhoi(
     const startsWithQuote = /^[“"«]/u.test(trimmed);
     const isDecimalNum = /^\d{1,3}\.\d/.test(trimmed);
     let mMod = null;
+    let mModIsLoose = false;
     if (!startsWithQuote && !isDecimalNum) {
-      mMod = trimmed.match(RE_KHOAN_DAU_MUC_SUA_DOI) || (allowWithoutRelation ? trimmed.match(RE_KHOAN_SUA_DOI) : null);
+      mMod = trimmed.match(RE_KHOAN_DAU_MUC_SUA_DOI);
+      if (!mMod && allowWithoutRelation && (prevKhoan === 0 || qdBefore === 0)) {
+        mMod = trimmed.match(RE_KHOAN_SUA_DOI);
+        if (mMod) mModIsLoose = true;
+      }
       if (!mMod && nextNonEmpty && /^\d{1,3}\s*[.)](?:\s|$)/.test(trimmed)) {
         const joinedTwoLines = `${trimmed} ${nextNonEmpty.trimmed}`;
-        mMod = joinedTwoLines.match(RE_KHOAN_DAU_MUC_SUA_DOI) || (allowWithoutRelation ? joinedTwoLines.match(RE_KHOAN_SUA_DOI) : null);
+        mMod = joinedTwoLines.match(RE_KHOAN_DAU_MUC_SUA_DOI);
+        if (!mMod && allowWithoutRelation && (prevKhoan === 0 || qdBefore === 0)) {
+          mMod = joinedTwoLines.match(RE_KHOAN_SUA_DOI);
+          if (mMod) mModIsLoose = true;
+        }
       }
     }
     const mGen = !mMod && splitGeneralLongArticle && qdBefore === 0 && !startsWithQuote && !isDecimalNum
@@ -156,14 +165,16 @@ export function trichKhoanSuaDoiTuKhoi(
           }
         }
 
-        const maxJump = mGen ? 4 : 8;
-        const okSeq = mGen
-          ? (prevKhoan === 0 ? kNum === 1 : (kNum > prevKhoan && kNum <= prevKhoan + maxJump))
-          : (kNum > prevKhoan && kNum <= prevKhoan + maxJump);
+        const isParenDelim = /^\s*\d{1,3}\s*\)/.test(trimmed);
+        const styleMismatchParen = mModIsLoose && isParenDelim && cur && cur.delim === '.';
+        const maxJump = mGen ? 4 : mModIsLoose ? 2 : 8;
+        const okSeq = !styleMismatchParen && (prevKhoan === 0
+          ? kNum === 1
+          : (kNum > prevKhoan && kNum <= prevKhoan + maxJump));
         if (okSeq) {
           if (cur) subBlocks.push(cur);
           const initSegments = [];
-          if (kNum === 1 && preamble.length > 0 && splitGeneralLongArticle) {
+          if (kNum === 1 && preamble.length > 0) {
             for (const pre of preamble) {
               const lastPre = initSegments[initSegments.length - 1];
               if (!lastPre || lastPre.pageNum !== pre.pageNum) {
@@ -182,6 +193,8 @@ export function trichKhoanSuaDoiTuKhoi(
           cur = {
             dieu: block.dieu,
             khoan: kNum,
+            delim: isParenDelim ? ')' : '.',
+            ...(block.phan ? { phan: block.phan } : {}),
             isSequentialFallback: false,
             parent_ref: block.parent_ref || null,
             segments: initSegments,
@@ -204,6 +217,7 @@ export function trichKhoanSuaDoiTuKhoi(
           cur = {
             dieu: block.dieu,
             khoan: kNum,
+            ...(block.phan ? { phan: block.phan } : {}),
             isSequentialFallback: true,
             parent_ref: block.parent_ref || null,
             segments: [{ pageNum, lines: [trimmed] }],
@@ -254,6 +268,7 @@ export function trichKhoanSuaDoiTuKhoi(
         matched = {
           dieu: sb.dieu,
           khoan: sb.khoan,
+          ...(sb.phan ? { phan: sb.phan } : {}),
           noi_dung: excerpt,
           ...(noPage ? {} : { trang_pdf: p0, trang_dau: p0, trang_cuoi: pEnd }),
           ...(sb.parent_ref ? { parent_ref: sb.parent_ref } : {}),
@@ -312,6 +327,7 @@ export function trichKhoiDayDu(block, docData, maxLen = MAC_DINH_MAX_LEN) {
     if (kiemKhopCuaSoTrang(pages, checkPage, norm, checkEndPage)) {
       return {
         dieu: block.dieu,
+        ...(block.phan ? { phan: block.phan } : {}),
         noi_dung: excerpt,
         ...(noPage ? {} : { trang_pdf: p0, trang_dau: p0, trang_cuoi: pEnd }),
         ...(block.parent_ref ? { parent_ref: block.parent_ref } : {}),
@@ -319,7 +335,8 @@ export function trichKhoiDayDu(block, docData, maxLen = MAC_DINH_MAX_LEN) {
     }
   }
 
-  return trichDoanTuKhoi(block, docData);
+  const fallback = trichDoanTuKhoi(block, docData);
+  return fallback && block.phan ? { ...fallback, phan: block.phan } : fallback;
 }
 
 function dinhDangMucJsonl(item, readRes, slug) {
@@ -329,6 +346,7 @@ function dinhDangMucJsonl(item, readRes, slug) {
   const out = {
     dieu: item.dieu,
     ...(item.khoan != null ? { khoan: item.khoan } : {}),
+    ...(item.phan != null ? { phan: item.phan } : {}),
     noi_dung: item.noi_dung,
   };
   if (isPdfSource || hasMatchedPdfSha) {
@@ -444,7 +462,7 @@ export function trichDieuKhoanDayDuChoVanBan(
   }
 
   const withSha = ganShaPdfNeuKhop(chosenResult.verified, chosenResult.readRes, pdfFiles, readOpts)
-    .sort((a, b) => a.dieu - b.dieu || (a.khoan ?? -1) - (b.khoan ?? -1))
+    .sort((a, b) => String(a.phan ?? '').localeCompare(String(b.phan ?? '')) || a.dieu - b.dieu || (a.khoan ?? -1) - (b.khoan ?? -1))
     .map((it) => dinhDangMucJsonl(it, chosenResult.readRes, doc._slug));
 
   if (write) {

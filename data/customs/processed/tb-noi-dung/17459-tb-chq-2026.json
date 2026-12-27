@@ -1,0 +1,46 @@
+{
+  "so_hieu": "17459/TB-CHQ/2026",
+  "nhom_hs": null,
+  "ten_hang": "Combiner",
+  "dac_tinh": "Camibinet gỀ gôm những thành phần sau: Phần khung: Tắm nhôm dùng để in thông tin sản phẩm và bao phủ bên ngoài; Phần thân: Bo mạch chủ (là bảng mạch in được lắp ráp các linh kiện thụ động như điện trở, cuộn cảm và tụ điện,.. theo bản vẽ kĩ thuật, có chức năng xử lý và liên kết các loại tín hiệu lại với nhau); Đầu nối RF — là các Cổng kết nói đồng trục (8/12 Đầu vào/I Đầu ra). - Thiết bị này nhận tín hiệu truyền hình mặt đất ở nhiều tân sô (kênh) khác nhau và kêt hợp (trộn) chúng thành 1 tín hiệu duy nhật, sau đó truyền đi thông qua một cáp đồng trục duy nhất mà không làm thay đổi trở kháng. Thiết bị được lắp đặt trong phòng điều khiển của căn hộ bằng cách sử dụng giá đỡ 19 inch. Việc truyền từng tần số (kênh) riêng lẻ đến người dùng sẽ làm tăng số lượng cáp trong đường truyền, vì vậy sản phâm kết hợp chúng thành một cáp duy nhất đề truyền đến người dùng. 3.",
+  "ma_ket_luan_8_so": "85437090",
+  "ly_do": "thuộc nhóm 8543 “Máy và thiết bị điện, Số chức năng riêng, chưa được chỉ tiết hoặc ghỉ ở nơi khác trong Chương này. ”, phân nhóm 8S543.70 - Máy và. thiết bị khác: ”, mã số 8543.70.90 “- - Loại khác” tại Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam",
+  "don_vi_de_nghi": null,
+  "trang_thai": "ok",
+  "ly_do_khong_trich": null,
+  "canh_bao_ocr": true,
+  "nguon": {
+    "tep": "raw/download/files.customs.gov.vn/17459-tb-chq-2026.pdf",
+    "sha256": "ad8077e748e49bc45f0d18e842128ffe7bd6a55d8d32352aa1a64699b22268d6",
+    "bytes": 2653265,
+    "trang": 4,
+    "cach_lay_chu": "ocr",
+    "ocr": {
+      "dpi": 300,
+      "psm": 4,
+      "lang": "vie"
+    },
+    "so_hieu_trong_pdf": null,
+    "so_hieu_khop": null,
+    "nam_trong_pdf": null,
+    "canh_bao_nam": false,
+    "loi_he_thong": null
+  },
+  "trich_xuat_luc": "2026-12-23T16:27:31.207Z",
+  "doi_chieu_so": {
+    "tep_so": "registry/van-ban/17459-tb-chq-2026.yaml",
+    "so_hieu_so": "17459/TB-CHQ/2026",
+    "ngay_ban_hanh_so": "2026-06-12",
+    "ma_trong_so": [
+      "85437090"
+    ],
+    "ma_khop_so": true,
+    "sha256_khop_so": true,
+    "so_hieu_thay_o_dau": false,
+    "ngay_ky_so": "2026-06-15",
+    "ma_8_so_sau_chu_ma_so": [
+      "85437090"
+    ],
+    "ty_le_tu_mo_ta_so": 1
+  }
+}

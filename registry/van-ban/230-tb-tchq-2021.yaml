@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: KIEM_TRA_XAC_DINH_LAI
 loai_phan_loai_can_cu: proxy_ket_qua_phan_loai_title
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (5206.32.00)
+ten: 'Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Sợi bông, tỷ trọng bông 50% (sợi se, làm từ xơ không chải kỹ), chỉ số mét sợi đơn 18.5, chưa đóng gói để bán lẻ, KT: 0.97 m x 0,58 m x 0,169m - Sợi xe được tạo thành từ 02 sợi đơn, gồm: một sợi đơn từ xơ bông không chải kỹ…, mã số 5206.32.00)'
 co_quan: TCHQ
 ngay_ban_hanh: '2021-01-01'
 hieu_luc_tu: '2021-01-01'
@@ -21,4 +21,5 @@ xac_minh:
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/tchq-230-2021
     truy_cap: '2015-01-30'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-14-goi-070.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: KIEM_TRA_XAC_DINH_LAI
 loai_phan_loai_can_cu: proxy_ket_qua_phan_loai_title
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (3824...)
+ten: 'Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Vật tư phục vụ sản xuất: Hỗn hợp muối kim loại dùng làm chất kích - Chế phẩm dựa trên hỗn hợp muối vô cơ, thành phần gồm: CaCO3; Na2SiF6, NaCl, Na2SO4... dạng bột, dùng làm chất kích chảy trong quá trình nấu nhôm, mã số 3824.99.99)'
 co_quan: TCHQ
 ngay_ban_hanh: '2019-06-28'
 hieu_luc_tu: '2019-06-28'
@@ -24,4 +24,5 @@ nguon:
     truy_cap: '2026-11-15'
   - url: https://files.customs.gov.vn/BA_RIA_VUNG_TAU/uploads/document/1293/4170.pdf
     truy_cap: '2026-11-15'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-060.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo. Tên cũ chỉ ghi nhóm 3824…; mã 8 số lấy theo nguồn tên hàng.'
 toan_van: chua_co

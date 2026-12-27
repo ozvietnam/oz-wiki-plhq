@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: KIEM_TRA_XAC_DINH_LAI
 loai_phan_loai_can_cu: proxy_ket_qua_phan_loai_title
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (3402.20.95)
+ten: 'Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Phụ gia dùng thuộc da, bột làm trơn da, hiệu: BRTHON, model: D103, (đã đóng gói 2,5Kg) có tác dụng tẩy và làm sạch bề mặt của da trong quá trình tẩy dầu mỡ của thuộc da. do TQ sản xuất - Chế phẩm chứa chất hoạt động bề mặt anionic, đã đóng…, mã số 3402.20.95)'
 co_quan: TCHQ
 ngay_ban_hanh: '2019-06-28'
 hieu_luc_tu: '2019-06-28'
@@ -24,4 +24,5 @@ nguon:
     truy_cap: '2026-11-15'
   - url: https://files.customs.gov.vn/BA_RIA_VUNG_TAU/uploads/document/1273/4213.pdf
     truy_cap: '2026-11-15'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-14-goi-046.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

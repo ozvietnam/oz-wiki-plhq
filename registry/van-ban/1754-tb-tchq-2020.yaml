@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: KIEM_TRA_XAC_DINH_LAI
 loai_phan_loai_can_cu: proxy_ket_qua_phan_loai_title
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (7209.26.10)
+ten: Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Thép tấm cán nguội S45C, không hợp kim, cán phẳng, tiêu chuẩn JIS G4051-2005, có hàm lượng carbon <0,6% tính theo trọng lượng, chưa phủ mạ hoặc tráng, dày 1,2MM x 1250MM x 2500MM - Thép không hợp kim cán phẳng, dạng tấm, cán nguội, chiều…, mã số 7209.26.10)
 co_quan: TCHQ
 ngay_ban_hanh: '2020-01-01'
 hieu_luc_tu: '2020-01-01'
@@ -21,4 +21,5 @@ xac_minh:
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/tchq-1754-2020
     truy_cap: '2015-01-30'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-14-goi-083.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

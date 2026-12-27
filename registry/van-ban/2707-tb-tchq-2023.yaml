@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: XAC_DINH_TRUOC
 loai_phan_loai_can_cu: title_xac_dinh_truoc
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (3810.10.00)
+ten: 'Thông báo về kết quả xác định trước mã số (MS TMC ACID - Thành phần, cấu tạo, công thức hóa học: Hoạt chất chính: + Nitric acid: <20% + Phosphoric acid: < 8% Phụ gia: Hydroxyethylidene diphosphonic acid; nước (dung môi) - Cơ chế hoạt động, cách thức sử dụng: MS TMC Acid để loại bỏ…, mã số 3810.10.00)'
 co_quan: TCHQ
 ngay_ban_hanh: '2023-01-01'
 hieu_luc_tu: '2023-01-01'
@@ -21,4 +21,5 @@ xac_minh:
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/tchq-2707-2023
     truy_cap: '2026-03-06'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-049.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

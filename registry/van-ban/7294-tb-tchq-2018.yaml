@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: DINH_CHINH
 loai_phan_loai_can_cu: title_dinh_chinh
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (0403...)
+ten: Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Sữa chua ít béo trái cây dâu- Yoplait Strawberry Yohurt 2x125G(12) (125g/hộp, 12 hộp/ctn), mã số 0403.10.91)
 co_quan: TCHQ
 ngay_ban_hanh: '2018-01-01'
 hieu_luc_tu: '2018-01-01'
@@ -21,4 +21,5 @@ xac_minh:
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/tchq-7294-2018
     truy_cap: ''
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-001.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo. Tên cũ chỉ ghi nhóm 0403…; mã 8 số lấy theo nguồn tên hàng.'
 toan_van: chua_co

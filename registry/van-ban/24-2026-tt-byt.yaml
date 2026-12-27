@@ -23,9 +23,9 @@ danh_muc_hs:
   phien_ban_ahtn: AHTN_2022
   nguon: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/24-byt.signed.pdf
   trich_boi: cursor-agent@ozvietnam
-  ngay: '2026-10-12'
-  da_doi_chieu: false
-  ghi_chu: 'Bảng CSV sẵn có trên main (1 dòng); gắn danh_muc_hs để đóng DANH_MUC_CHUA_TRICH. da_doi_chieu=false — chưa soát dòng-by-dòng trong lượt này.'
+  ngay: '2026-12-22'
+  da_doi_chieu: true
+  ghi_chu: 'Đã đối chiếu mắt trọn 3/3 trang PDF ký số nguồn bậc A (24-byt.signed.pdf, 823.700 bytes, sha256: 279f776ea2f988963a0750b31d9d4e9b00b6e4ed4718ea2fc740d79624d30452; Văn phòng Chính phủ ký số 03/07/2026, KT. Bộ trưởng - Thứ trưởng Đỗ Xuân Tuyên ký ban hành 30/06/2026). Văn bản gồm Điều 1-6 (Điều 1 tr.1; Điều 2-6 tr.2; cuối Điều 6 và Nơi nhận tr.3), xác nhận KHÔNG có phụ lục hay bảng mã HS riêng (0 mã HS trực tiếp). Giữ nguyên cấu trúc 1 dòng dẫn chiếu hợp lệ (ma_hs trống, nhom: Điều 2, phu_luc trống, loai_tac_dong: KHAC, muc_rui_ro trống, dan_chieu: 19/2024/TT-BYT — đã có bảng 114 dòng / 112 mã 8 số AHTN_2022 đã đối chiếu, trang: 2) và bổ sung đầy đủ dieu_kien theo Điều 2 khoản 1-2 (phân loại rủi ro A-D và biện pháp quản lý theo NĐ 98/2021/NĐ-CP), Điều 3 sửa đổi Điều 8 TT 05/2022/TT-BYT (lộ trình kiểm định 6 loại TBYT tại khoản 1-6 Điều 5: mua sắm sau 30/06/2027 phải kiểm định, mua sắm trước 01/07/2027 hoàn thành trước 01/01/2028), Điều 4 (hiệu lực 01/07/2026, bãi bỏ TT 59/2025/TT-BYT) và Điều 5 (điều khoản tham chiếu).'
 xac_minh:
   muc: NGUON_A
   pham_vi: |

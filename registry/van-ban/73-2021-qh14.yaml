@@ -5,7 +5,8 @@ ten: Luật Phòng, chống ma túy
 co_quan: QH
 ngay_ban_hanh: '2021-03-30'
 hieu_luc_tu: '2022-01-01'
-tinh_trang: CON_HIEU_LUC
+het_hieu_luc_tu: '2026-07-01'
+tinh_trang: HET_HIEU_LUC
 nhanh:
   - kiem-tra-chuyen-nganh/bct
 quan_he:
@@ -27,9 +28,9 @@ toan_van:
   - wiki/sources/73-2021-qh14.md
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đã đối chiếu toàn văn bản ký số trên vanban.chinhphu.vn (docid=204940, tệp đính kèm 73luat.pdf, raw/download/datafiles.chinhphu.vn/73-2021-qh14.pdf, 31 trang, SHA-256 da2beda0e8d055277926550d577595b18c8862bcff1d44cb2138fd864a81433a), wiki/sources/73-2021-qh14.md và Công báo nước CHXHCN Việt Nam số 567 + 568 ngày 30-4-2021 trang 4–34 (congbao.chinhphu.vn ID 33659, tệp 35651-1-2021567-56873-2021-qh14.pdf): số hiệu 73/2021/QH14, tên Luật Phòng, chống ma túy (8 Chương, 55 Điều), Quốc hội khóa XIV kỳ họp thứ 11 thông qua ngày 30/03/2021, Chủ tịch Quốc hội Nguyễn Thị Kim Ngân ký; có hiệu lực từ ngày 01/01/2022 và thay thế Luật Phòng, chống ma túy số 23/2000/QH10 (đã được sửa đổi, bổ sung theo Luật số 16/2008/QH12) theo Điều 54.'
+  pham_vi: 'Đã đối chiếu toàn văn bản ký số trên vanban.chinhphu.vn (docid=204940, tệp đính kèm 73luat.pdf, raw/download/datafiles.chinhphu.vn/73-2021-qh14.pdf, 31 trang, SHA-256 da2beda0e8d055277926550d577595b18c8862bcff1d44cb2138fd864a81433a), wiki/sources/73-2021-qh14.md và Công báo nước CHXHCN Việt Nam số 567 + 568 ngày 30-4-2021 trang 4–34 (congbao.chinhphu.vn ID 33659, tệp 35651-1-2021567-56873-2021-qh14.pdf): số hiệu 73/2021/QH14, tên Luật Phòng, chống ma túy (8 Chương, 55 Điều), Quốc hội khóa XIV kỳ họp thứ 11 thông qua ngày 30/03/2021, Chủ tịch Quốc hội Nguyễn Thị Kim Ngân ký; có hiệu lực từ ngày 01/01/2022 và thay thế Luật Phòng, chống ma túy số 23/2000/QH10 (đã được sửa đổi, bổ sung theo Luật số 16/2008/QH12) theo Điều 54. Đã hết hiệu lực toàn bộ từ ngày 01/07/2026 theo khoản 2 Điều 55 Luật Phòng, chống ma túy số 120/2025/QH15 (Công báo số 36 ngày 21-01-2026).'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-11-21'
+  ngay: '2026-12-26'
   boi: tho-bo-ba-01@ozvietnam
   dieu_khoan:
     - dieu: 1
@@ -115,5 +116,5 @@ xac_minh:
       noi_dung: 'đ) Giấy phép liên quan đến hoạt động hợp pháp liên quan đến ma túy đã được cấp tiếp tục được sử dụng đến hết thời hạn ghi trên giấy phép.'
       trang_pdf: 31
       sha256_pdf: da2beda0e8d055277926550d577595b18c8862bcff1d44cb2138fd864a81433a
-ghi_chu: Issue #208 ghi nhầm số hiệu "23/2021/QH15" — Luật PCTM 2021 đúng là 73/2021/QH14, đã nạp đúng số. Luật sửa đổi 120/2025/QH15 có hiệu lực 01-07-2026 — theo dõi để cập nhật quan hệ khi tới hạn.
+ghi_chu: Đã hết hiệu lực từ ngày 01-07-2026, bị thay thế bởi Luật Phòng, chống ma túy số 120/2025/QH15 (khoản 2 Điều 55). Issue #208 trước đây ghi nhầm số hiệu "23/2021/QH15".
 tu_khoa: [ma-tuy, tien-chat]

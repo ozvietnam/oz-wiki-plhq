@@ -30,9 +30,9 @@ danh_muc_hs:
   phien_ban_ahtn: AHTN_2022
   nguon: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/16-bnv.signed.pdf
   trich_boi: cursor-agent@ozvietnam
-  ngay: '2026-10-12'
-  da_doi_chieu: false
-  ghi_chu: 'Bảng CSV sẵn có trên main (56 dòng); gắn danh_muc_hs để đóng DANH_MUC_CHUA_TRICH. Đối chiếu canh_bao_ma (2026-11-26) với PDF ký số bậc A (raw/download/datafiles.chinhphu.vn/16-2026-tt-bnv.pdf): mã 8418.86.10 tại Mục II.3 (Hệ thống lạnh, trang PDF 9) được in nguyên văn trong PDF gốc (Case B, giữ nguyên văn CSV — lỗi đánh máy của Bộ trong bản gốc). da_doi_chieu=false — mới đối chiếu nhóm mã canh_bao_ma, chưa soát lại toàn bộ các dòng còn lại.'
+  ngay: '2026-12-22'
+  da_doi_chieu: true
+  ghi_chu: 'Đã đối chiếu trọn bộ 12 trang PDF ký số bậc A (datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/16-bnv.signed.pdf, sha256 b907d726b9a2a51eb3268c8c7f956af7fd3ed756068c6ab48007c72d8e392667, Phụ lục trang 6-12) vào ngày 2026-12-22: tổng 56 dòng / 52 mã HS duy nhất trên 12 chương (29 dòng Mục I gồm 8 nhóm I.1-I.8, KIEM_TRA_CHAT_LUONG/CAO, trang 6-8; 27 dòng Mục II gồm 10 nhóm II.1-II.10, CONG_BO_HOP_QUY/TRUNG_BINH, trang 8-11, phần đuôi cột yêu cầu quản lý của II.10 tràn sang trang 12; 0 mã thiếu, 0 mã thừa, 0 lệch trang; 4 mã xuất hiện đúng bản gốc ở 2 nhóm khác nhau là 84313110, 84313120, 8426, 84281039). Đã bổ sung đủ 21/21 QCVN (/BLĐTBXH) cùng điều kiện giới hạn đánh giá và ngưỡng kỹ thuật từ PDF gốc vào cột dieu_kien cho cả 56/56 dòng (trước đối chiếu 0/56 dòng có QCVN và chỉ 16/56 dòng có dieu_kien; giữ nguyên 16 dòng điều kiện loại trừ/tải trọng sẵn có, bổ sung giới hạn chỉ đánh giá chứng nhận mục 3.1 của QCVN 11:2012/BLĐTBXH tại I.8, ngưỡng áp suất trên 0,7 bar tại II.1-II.2 và nhóm môi chất lạnh kèm lượng nạp A2L từ 05kg trở lên tại II.3; bản PDF trang 7 in QCVN: 02/2019/BLĐTBXH được chuẩn hóa ký hiệu thành QCVN 02:2019/BLĐTBXH theo TT 42/2019/TT-BLĐTBXH) và chuẩn hóa 57 dòng CRLF về thuần LF. Case B (55/56 dòng và 51/52 mã HS duy nhất khớp biểu thuế AHTN_2022 11.871 mã): duy nhất mã 84188610 tại Mục II.3 trang 9 (Hệ thống lạnh) được PDF gốc in nguyên văn 8418.86.10, không tồn tại trong AHTN_2022 (lỗi đánh máy của Bộ trong bản gốc) — giữ nguyên 84188610, không tự sửa. Phủ định đích danh: chuỗi 6104 trong xac_minh.pham_vi là trích nhầm từ số hiệu tiêu chuẩn TCVN 6104-1,2,3,4:2015 tại Mục II.3 trang 9, không xuất hiện trong cột Mã HS của PDF gốc nên không đưa vào CSV.'
 xac_minh:
   muc: NGUON_A
   pham_vi: |

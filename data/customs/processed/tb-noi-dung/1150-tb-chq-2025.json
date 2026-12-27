@@ -1,0 +1,46 @@
+{
+  "so_hieu": "1150/TB-CHQ/2025",
+  "nhom_hs": null,
+  "ten_hang": "Source PCB Assembly",
+  "dac_tinh": "Bản mạch ¡n đã được lắp ráp hoàn chỉnh, gôm: Mạch in, chip điện tử, cuộn cảm, đi ôt, điện trở cô định, IC, RAM điện từ, tụ điện, transistor, 01 khe nối cáp, mạch định giờ được kết nối với nhau bằng vật dẫn trên mạch In. - Bản mạch in đã lắp ráp linh kiện hoàn chỉnh Source PCB Assembly dùng trong công đoạn lắp ráp, sản xuất mô-đun màn hình OLED có chức năng chính là biến đổi và truyền dẫn tín hiệu video nhận từ bản mạch chính (Set Main Board) đến Source Drive IC trên mô-đun màn hình OLED. 3.",
+  "ma_ket_luan_8_so": "85299053",
+  "ly_do": "thuộc nhóm 85.29 “Bộ phận chỉ dùng hoặc chủ yếu dùng với các thiết bị thuộc các nhóm từ 85. 24 đến 85.28 `, phân nhóm 8529.90 “- Loại khác ”, phân nhóm “- - Tấm mạch in khác, đã lắp ráp”, phân nhóm “- - - Dùng cho hàng hoá thuộc nhóm 85.28\", mã số 8529.90.53 “- - - - Dùng cho màn hình dẹt ` tại Danh mục hàng hóa xuất khâu, nhập khâu Việt Nam",
+  "don_vi_de_nghi": "Trưởng Ban Nghiệp vụ thuế hải quan",
+  "trang_thai": "ok",
+  "ly_do_khong_trich": null,
+  "canh_bao_ocr": true,
+  "nguon": {
+    "tep": "raw/download/files.customs.gov.vn/1150-tb-chq-2025.pdf",
+    "sha256": "2594c1e8da85755b1a290dadfa166429fbe9fc63ffae94674e8eefd817d110ef",
+    "bytes": 2582423,
+    "trang": 3,
+    "cach_lay_chu": "ocr",
+    "ocr": {
+      "dpi": 300,
+      "psm": 4,
+      "lang": "vie"
+    },
+    "so_hieu_trong_pdf": null,
+    "so_hieu_khop": null,
+    "nam_trong_pdf": null,
+    "canh_bao_nam": false,
+    "loi_he_thong": null
+  },
+  "trich_xuat_luc": "2026-12-23T16:27:29.530Z",
+  "doi_chieu_so": {
+    "tep_so": "registry/van-ban/1150-tb-chq-2025.yaml",
+    "so_hieu_so": "1150/TB-CHQ/2025",
+    "ngay_ban_hanh_so": "2025-04-04",
+    "ma_trong_so": [
+      "85299053"
+    ],
+    "ma_khop_so": true,
+    "sha256_khop_so": true,
+    "so_hieu_thay_o_dau": false,
+    "ngay_ky_so": "2025-04-08",
+    "ma_8_so_sau_chu_ma_so": [
+      "85299053"
+    ],
+    "ty_le_tu_mo_ta_so": 0.925
+  }
+}

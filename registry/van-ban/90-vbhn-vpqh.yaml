@@ -1,0 +1,47 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 90/VBHN-VPQH
+loai: VAN_BAN_HOP_NHAT
+ten: Văn bản hợp nhất Luật Xử lý vi phạm hành chính
+co_quan: VPQH
+ngay_ban_hanh: '2026-03-30'
+hieu_luc_tu: '2026-03-30'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - xu-phat
+  - hai-quan/kiem-tra-giam-sat
+quan_he:
+  hop_nhat:
+    - 15/2012/QH13
+    - 54/2014/QH13
+    - 18/2017/QH14
+    - 09/2022/QH15
+    - 56/2024/QH15
+    - 116/2025/QH15
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/90-vbhn-vpqh.pdf
+    truy_cap: '2026-12-22'
+toan_van: raw/download/datafiles.chinhphu.vn/90-vbhn-vpqh.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'đối chiếu toàn văn PDF Chính phủ (datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/90-vbhn-vpqh.pdf, 94 trang, Chủ nhiệm Văn phòng Quốc hội Lê Quang Mạnh ký xác thực ngày 30-03-2026): hợp nhất Luật Xử lý vi phạm hành chính số 15/2012/QH13 (hiệu lực 01-07-2013) cùng 09 luật sửa đổi, bổ sung (Luật Hải quan 54/2014/QH13, Luật Thủy sản 18/2017/QH14, Luật 67/2020/QH14, Luật 09/2022/QH15, Luật Thanh tra 11/2022/QH15, Luật 56/2024/QH15, Luật 88/2025/QH15 bãi bỏ Điều 42–49 và bổ sung Điều 37a, Luật 116/2025/QH15 và Luật 120/2025/QH15). Riêng 67/2020/QH14, 11/2022/QH15, 88/2025/QH15 và 120/2025/QH15 chưa có tệp riêng trong sổ nên không nối cạnh hop_nhat.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-22'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 6
+      noi_dung: 'Điều 6. Thời hiệu xử lý vi phạm hành chính 1. Thời hiệu xử phạt vi phạm hành chính được quy định như sau: a)9 Thời hiệu xử phạt vi phạm hành chính là 01 năm, trừ các trường hợp sau đây: Vi phạm hành chính về kế toán; hóa đơn; phí, lệ phí; kinh doanh bảo hiểm; quản lý giá; chứng khoán; sở hữu trí tuệ; xây dựng; thủy sản; lâm nghiệp; điều tra, quy hoạch, thăm dò, khai thác, sử dụng nguồn tài nguyên nước; hoạt động dầu khí và hoạt động khoáng sản khác; bảo vệ môi trường; năng lượng nguyên tử; quản lý, phát triển nhà và công sở; đất đai; đê điều; báo chí; xuất bản; sản xuất, xuất khẩu, nhập khẩu, kinh doanh hàng hóa; sản xuất, buôn bán hàng cấm, hàng giả; quản lý lao động ngoài nước; khiếu nại, tố cáo, kiến nghị, phản ánh thì thời hiệu xử phạt vi phạm hành chính là 02 năm.'
+      trang_pdf: 7
+      sha256_pdf: f60237d37fe965d4b15654747f53cfce60fb3c82cd76c597215882345bd6e20c
+    - dieu: 24
+      noi_dung: 'đ)34 Phạt tiền đến 100.000.000 đồng: đê điều; khám bệnh, chữa bệnh; mỹ phẩm; dược, trang thiết bị y tế; chăn nuôi; phân bón; quảng cáo; đặt cược và trò chơi có thưởng; quản lý lao động ngoài nước; giao thông hàng hải; hoạt động hàng không dân dụng; quản lý và bảo vệ công trình giao thông; công nghệ thông tin; viễn thông; tần số vô tuyến điện; an ninh mạng;35 dữ liệu; công nghiệp công nghệ số; xuất bản; in; thương mại; hải quan, thủ tục thuế; kinh doanh xổ số; kinh doanh bảo hiểm; thực hành tiết kiệm, chống lãng phí; quản lý vật liệu nổ; điện lực;'
+      trang_pdf: 19
+      sha256_pdf: f60237d37fe965d4b15654747f53cfce60fb3c82cd76c597215882345bd6e20c
+    - dieu: 61
+      noi_dung: '2. Đối với trường hợp giải trình bằng văn bản, cá nhân, tổ chức vi phạm hành chính phải gửi văn bản giải trình cho người có thẩm quyền xử phạt vi phạm hành chính trong thời hạn 05 ngày làm việc, kể từ ngày lập biên bản vi phạm hành chính. Trường hợp vụ việc có nhiều tình tiết phức tạp thì người có thẩm quyền xử phạt có thể gia hạn nhưng không quá 05 ngày làm việc theo đề nghị của cá nhân, tổ chức vi phạm. Việc gia hạn của người có thẩm quyền xử phạt phải bằng văn bản. Cá nhân, tổ chức vi phạm hành chính tự mình hoặc ủy quyền cho người đại diện hợp pháp của mình thực hiện việc giải trình bằng văn bản.'
+      trang_pdf: 34
+      sha256_pdf: f60237d37fe965d4b15654747f53cfce60fb3c82cd76c597215882345bd6e20c
+    - dieu: 52
+      noi_dung: 'Điều 52. Nguyên tắc xác định và phân định thẩm quyền xử phạt vi phạm hành chính và áp dụng biện pháp khắc phục hậu quả 1.61 Thẩm quyền xử phạt vi phạm hành chính của một chức danh là thẩm quyền áp dụng đối với một hành vi vi phạm hành chính; trong trường hợp phạt tiền, thẩm quyền xử phạt đối với tổ chức gấp 02 lần thẩm quyền xử phạt đối với cá nhân.'
+      trang_pdf: 27
+      sha256_pdf: f60237d37fe965d4b15654747f53cfce60fb3c82cd76c597215882345bd6e20c
+ghi_chu: Văn bản hợp nhất Luật Xử lý vi phạm hành chính (thay thế tra cứu rời các lần sửa 2014–2025; lưu ý Luật 88/2025/QH15 đã bãi bỏ Điều 42–49 và giao Chính phủ quy định chi tiết chức danh xử phạt của Hải quan theo Điều 37a).

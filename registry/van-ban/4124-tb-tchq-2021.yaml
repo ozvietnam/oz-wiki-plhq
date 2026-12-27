@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: XAC_DINH_TRUOC
 loai_phan_loai_can_cu: title_xac_dinh_truoc
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (1517.90.80)
+ten: 'Thông báo về kết quả xác định trước mã số (MEG-3 TM DHA rf - Thành phần, cấu tạo, công thức hóa học: 60% dầu cá, chất ổn định, gelatin - Hàm lượng tính trên trọng lượng: EPA: 27mg/g; DHA: 132mg/g; EPA+ DHA: 168-220mg/g. Tổng số Omega-3: 184 mg/g - Cơ chế hoạt động, cách thức sử…, mã số 1517.90.80)'
 co_quan: TCHQ
 ngay_ban_hanh: '2021-01-01'
 hieu_luc_tu: '2021-01-01'
@@ -21,4 +21,5 @@ xac_minh:
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/tchq-4124-2021
     truy_cap: '2026-03-02'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-004.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

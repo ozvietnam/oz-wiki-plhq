@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: KIEM_TRA_XAC_DINH_LAI
 loai_phan_loai_can_cu: proxy_ket_qua_phan_loai_title
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (4911.99.90)
+ten: Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Tấm nhãn - Sản phẩm dạng dải tự dính đã được in chữ “Butcher Grid Trail” màu trắng trên nền đen làm từ copolymer styrene butadiene, bề mặt in được bảo vệ bởi lớp nhựa trong làm từ polyester, kích thước (280x14 x0,2)mm; sau khi lưu hóa lớp…, mã số 4911.99.90)
 co_quan: TCHQ
 ngay_ban_hanh: '2020-01-01'
 hieu_luc_tu: '2020-01-01'
@@ -21,4 +21,5 @@ xac_minh:
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/tchq-821-2020
     truy_cap: '2015-01-30'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-069.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

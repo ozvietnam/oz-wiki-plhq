@@ -1,0 +1,81 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 54/2024/TT-BGTVT
+loai: THONG_TU
+ten: Quy định về trình tự, thủ tục chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường xe cơ giới, xe máy chuyên dùng, phụ tùng xe cơ giới trong nhập khẩu
+co_quan: BGTVT
+ngay_ban_hanh: '2024-11-15'
+hieu_luc_tu: '2025-01-01'
+tinh_trang: HET_HIEU_LUC_MOT_PHAN
+nhanh:
+  - kiem-tra-chuyen-nganh/bxd
+  - kiem-tra-chuyen-nganh/khung-chat-luong
+quan_he:
+  huong_dan:
+    - 36/2024/QH15
+    - 116/2017/NĐ-CP
+  bai_bo:
+    - so_hieu: 03/2018/TT-BGTVT
+      tu_ngay: '2025-01-01'
+      can_cu: Điều 22 khoản 2 điểm c Thông tư 54/2024/TT-BGTVT
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=212081
+    truy_cap: '2026-12-27'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/54-bgtvt.pdf
+    truy_cap: '2026-12-27'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/54-2024-tt-bgtvt.pdf
+  - wiki/sources/54-2024-tt-bgtvt.md
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=212081) và toàn văn PDF có lớp chữ 54-bgtvt.pdf (34 trang phần quy phạm 22 Điều, SHA-256 226f326bbfaec6a1e9a9783b30e1a8914d29ac5186693c22ef404edd7d78d7c3, Thứ trưởng Nguyễn Duy Lâm ký ngày 15-11-2024): có hiệu lực từ ngày 01-01-2025 (Điều 22 khoản 1); khoản 2 bãi bỏ 03/2018/TT-BGTVT (bản in Điều 22.2c ghi nhầm ngày 15-01-2018 nhưng điểm d ghi đúng 10-01-2018) cùng 05/2020/TT-BGTVT, 31/2011/TT-BGTVT, 55/2014/TT-BGTVT, 44/2012/TT-BGTVT, 19/2014/TT-BGTVT. Từ 01-01-2026, Thông tư 69/2025/TT-BXD (Điều 12 khoản 4 điểm b, c) bãi bỏ Điều 16, khoản 9 Điều 19 và Phụ lục XIX về dán nhãn năng lượng; đồng thời được sửa đổi bởi 71/2025/TT-BXD và Chương III Thông tư 45/2026/TT-BXD và hợp nhất tại 80/2026/VBHN-TT-BXD (HET_HIEU_LUC_MOT_PHAN).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-27'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh 1. Thông tư này quy định về trình tự, thủ tục chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường xe cơ giới, xe máy chuyên dùng, phụ tùng xe cơ giới trong nhập khẩu.
+      trang_pdf: 1
+      sha256_pdf: 226f326bbfaec6a1e9a9783b30e1a8914d29ac5186693c22ef404edd7d78d7c3
+    - dieu: 2
+      noi_dung: Điều 2. Đối tượng áp dụng Thông tư này áp dụng đối với tổ chức, cá nhân liên quan đến thủ tục chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường xe cơ giới, xe máy chuyên dùng, phụ tùng xe cơ giới nhập khẩu.
+      trang_pdf: 2
+      sha256_pdf: 226f326bbfaec6a1e9a9783b30e1a8914d29ac5186693c22ef404edd7d78d7c3
+    - dieu: 3
+      noi_dung: 'Điều 3. Giải thích từ ngữ Trong Thông tư này các từ ngữ dưới đây được hiểu như sau: 1. Xe cơ giới, xe máy chuyên dùng (sau đây gọi tắt là xe) bao gồm: a) Các loại xe được quy định tại Thông tư của Bộ trưởng Bộ Giao thông vận tải quy định về phân loại phương tiện giao thông đường bộ và dấu hiệu nhận biết xe cơ giới sử dụng năng lượng sạch, năng lượng xanh, thân thiện môi trường;'
+      trang_pdf: 2
+      sha256_pdf: 226f326bbfaec6a1e9a9783b30e1a8914d29ac5186693c22ef404edd7d78d7c3
+    - dieu: 6
+      noi_dung: '1. Kiểm tra, thử nghiệm xe mẫu Phương thức này áp dụng đối với lô xe cơ giới chưa qua sử dụng (trừ trường hợp quy định tại khoản 4 của Điều này và xe chở người bốn bánh có gắn động cơ hoạt động trên đường chuyên dùng, đường nội bộ) và thuộc một trong các trường hợp sau: a) Thuộc kiểu loại xe nhập khẩu lần đầu vào Việt Nam;'
+      trang_pdf: 14
+      sha256_pdf: 226f326bbfaec6a1e9a9783b30e1a8914d29ac5186693c22ef404edd7d78d7c3
+    - dieu: 9
+      noi_dung: Điều 9. Trình tự, thủ tục thực hiện 1. Nộp hồ sơ đăng ký kiểm tra Người nhập khẩu lập 01 bộ hồ sơ đăng ký kiểm tra theo quy định tại Điều 10 của Thông tư này và nộp trực tuyến thông qua Cổng thông tin một cửa quốc gia (nộp hồ sơ điện tử). Trường hợp bất khả kháng, người nhập khẩu nộp hồ sơ giấy cho cơ quan chứng nhận theo các địa chỉ công bố trên Trang thông tin điện tử của cơ quan chứng nhận.
+      trang_pdf: 20
+      sha256_pdf: 226f326bbfaec6a1e9a9783b30e1a8914d29ac5186693c22ef404edd7d78d7c3
+    - dieu: 11
+      noi_dung: 'Điều 11. Nội dung đánh giá đảm bảo chất lượng đối với nhà máy sản xuất của doanh nghiệp sản xuất phụ tùng nước ngoài 1. Nội dung đánh giá: Cơ quan chứng nhận thực hiện đánh giá đảm bảo chất lượng đối với doanh nghiệp sản xuất phụ tùng nước ngoài (đánh giá COP) theo thời gian do người nhập khẩu đề nghị, bao gồm các nội dung: a) Kiểm tra hồ sơ pháp lý của doanh nghiệp sản xuất phụ tùng nước ngoài được đánh giá lần đầu gồm các tài liệu liên quan'
+      trang_pdf: 23
+      sha256_pdf: 226f326bbfaec6a1e9a9783b30e1a8914d29ac5186693c22ef404edd7d78d7c3
+    - dieu: 14
+      noi_dung: 'Điều 14. Quy định về đình chỉ, thu hồi Chứng chỉ chất lượng 1. Cơ quan chứng nhận đình chỉ hiệu lực của giấy chứng nhận cấp cho kiểu loại phụ tùng nhập khẩu và thông báo tới người nhập khẩu, cơ quan hải quan cửa khẩu thông qua Cổng thông tin một cửa quốc gia hoặc bằng văn bản nếu thuộc một trong các trường hợp sau đây: a) Thông báo kết quả đánh giá COP hết hiệu lực nhưng người nhập khẩu không cung cấp được một trong các tài liệu sau: thông báo'
+      trang_pdf: 27
+      sha256_pdf: 226f326bbfaec6a1e9a9783b30e1a8914d29ac5186693c22ef404edd7d78d7c3
+    - dieu: 16
+      noi_dung: 'Điều 16. Kiểm tra, giám sát việc dán nhãn năng lượng xe cơ giới 1. Cơ quan chứng nhận tổ chức kiểm tra, giám sát việc thực hiện dán nhãn năng lượng như sau: a) Hàng năm, lập kế hoạch và thực hiện kiểm tra việc tuân thủ về công khai thông tin mức tiêu thụ năng lượng và thực hiện dán nhãn của người nhập khẩu, kinh doanh xe nhập khẩu;'
+      trang_pdf: 29
+      sha256_pdf: 226f326bbfaec6a1e9a9783b30e1a8914d29ac5186693c22ef404edd7d78d7c3
+    - dieu: 19
+      noi_dung: Điều 19. Trách nhiệm của người nhập khẩu 1. Chịu trách nhiệm về tính trung thực, chính xác, hợp lệ và hợp pháp của các hồ sơ tài liệu đã cung cấp cho cơ quan chứng nhận. 2. Chịu trách nhiệm về chất lượng an toàn kỹ thuật và bảo vệ môi trường đối với hàng hóa do mình nhập khẩu theo quy định của pháp luật. 3. Bảo đảm giữ nguyên trạng hàng hóa nhập khẩu theo quy định để cơ quan chứng nhận thực hiện việc kiểm tra.
+      trang_pdf: 31
+      sha256_pdf: 226f326bbfaec6a1e9a9783b30e1a8914d29ac5186693c22ef404edd7d78d7c3
+    - dieu: 22
+      noi_dung: 'Điều 22. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2025. 2. Bãi bỏ các Thông tư và một số điều tại các Thông tư đã ban hành kể từ khi Thông tư này có hiệu lực thi hành, cụ thể như sau: a) Thông tư số 31/2011/TT-BGTVT ngày 15 tháng 4 năm 2011 của Bộ trưởng Bộ Giao thông vận tải quy định về kiểm tra chất lượng an toàn kỹ thuật và bảo vệ môi trường xe cơ giới nhập khẩu;'
+      trang_pdf: 33
+      sha256_pdf: 226f326bbfaec6a1e9a9783b30e1a8914d29ac5186693c22ef404edd7d78d7c3
+ghi_chu: Thông tư gốc quy định KTCL xe cơ giới, xe máy chuyên dùng, phụ tùng xe cơ giới nhập khẩu từ 01-01-2025 (thay thế 03/2018/TT-BGTVT; đã hợp nhất tại 80/2026/VBHN-TT-BXD).
+tu_khoa:
+  - xe-co-gioi-nhap-khau
+  - xe-may-chuyen-dung
+  - phu-tung-o-to
+  - dang-kiem
+  - bxd

@@ -1,0 +1,70 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 90/2026/TT-BTC
+loai: THONG_TU
+ten: Quy định về đăng ký thuế
+co_quan: BTC
+ngay_ban_hanh: '2026-06-30'
+hieu_luc_tu: '2026-07-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - thue/luat-thue
+quan_he:
+  huong_dan:
+    - 108/2025/QH15
+    - 252/2026/NĐ-CP
+  thay_the:
+    - so_hieu: 86/2024/TT-BTC
+      tu_ngay: '2026-07-01'
+      can_cu: Điều 36 khoản 1 Thông tư 90/2026/TT-BTC
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=218839&classid=1
+    truy_cap: '2026-12-27'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/90-btc.signed.pdf
+    truy_cap: '2026-12-27'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/90-2026-tt-btc.pdf
+  - raw/ocr/90-2026-tt-btc.ocr.txt
+  - wiki/sources/90-2026-tt-btc.md
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF ký số bậc A (raw/download/datafiles.chinhphu.vn/90-2026-tt-btc.pdf, 196 trang, SHA-256 cf5949e7c8bc9129923f29f999686dcccbabd94dc31cbf5f490bd905a0e9194c; OCR raw/ocr/90-2026-tt-btc.ocr.txt): Thứ trưởng Cao Anh Tuấn ký ban hành ngày 30-06-2026; gồm 4 Chương / 38 Điều; có hiệu lực từ 01-07-2026 (Điều 36 khoản 1), thay thế Thông tư 86/2024/TT-BTC và bãi bỏ Điều 10 Thông tư 40/2025/TT-BTC (chưa mở mục riêng trong sổ).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-27'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh Thông tư này quy định các nội dung sau: 1. Quy định chỉ tiết các điều, khoản được giao tại Luật Quản lý thuế số 108/2025/QHI5 gôm: a) Khoản 1 Điều 10 về phạm vi đăng ký thuế và khoản 3 Điều 10 về các trường hợp thực hiện đăng ký thuế trực tiếp với cơ quan thuế; b) Khoản 1, 2, 3 và 4 Điều 11 về mã số thuế.'
+      trang_pdf: 1
+    - dieu: 2
+      noi_dung: 'Điều 2. Đối tượng áp dụng - Đối tượng áp dụng quy định tại Thông tư này bao gồm: người. nộp thuế; cơ quan quan lý thuế; công chức quản lý thuế; cơ quan nhà nước, tổ chức, cá nhân khác có liên quan đến quản lý thuế về đăng ký thuế.'
+      trang_pdf: 2
+    - dieu: 3
+      noi_dung: 'Điều 3. Giải thích từ ngữ Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau: An 1. “Đơn vị độc lập” là tổ chức có tư cách pháp nhân hoặc tô chức không có tư cách pháp nhân nhưng tự chịu trách nhiệm trước pháp luật về toàn bộ nghĩa vụ thuế và các khoản thu khác với ngân sách nhà nước theo quy định của pháp luật về quản lý thuế.'
+      trang_pdf: 2
+    - dieu: 8
+      noi_dung: 'Điều 8. Cấp Giấy chứng nhận đăng ký thuế và Thông báo mã số thuế Giấy chứng nhận đăng ký thuế và Thông báo mã số thuế được cấp cho tô chức đăng ký thuê trực tiếp với cơ quan thuê như sau: 1. Cơ quan thuế cấp “Giấy chứng nhận đăng ký thuế” mẫu số 10-MST ban hành kèm theo Thông tư này cho tô chức không thuộc trường hợp quy định tại khoản 2 Điều này.'
+      trang_pdf: 16
+    - dieu: 13
+      noi_dung: 'Điều 13. Các trường hợp và hồ sơ cham dứt hiệu lực mã số thuế 1. Người nộp thuế đăng ký thuế cùng với đăng ký kinh doanh theo cơ chế một cửa liên thông thì thực hiện châm dứt hiệu lực mã sô thuê khi thuộc một trong các trường hợp sau đây: a) Cham dứt hoạt động kinh doanh hoặc giải thé, phá san; b) Bị thu hồi giấy chứng nhận đăng ký kinh doanh; c) Bị chia, bị sáp nhập, bị hợp nhất;'
+      trang_pdf: 23
+    - dieu: 17
+      noi_dung: 'Điều 17. Các trường hợp khôi phục mã số thuế và hồ sơ đề nghị khôi phục mã số thuế 1. Người nộp thuế đăng ký thuế cùng với đăng ký kinh doanh theo cơ chế một cửa liên thông được khôi phục mã số thuế trong các trường hợp sau đây: a) Được khôi phục tình trạng pháp lý theo quy định của pháp luật về đăng ký kinh doanh thì đồng thời được khôi phục mã số thuế;'
+      trang_pdf: 38
+    - dieu: 22
+      noi_dung: Điều 22. Xử lý hồ sơ đăng ký thuế lần đầu và cấp giấy chứng nhận đăng ký thuế, thông báo mã số thuế 1. Đối với hồ sơ đăng ký thuế của người nộp thuế theo quy định tại điểm b khoản | Điều 21 Thông tư này a) Trường hợp hồ sơ đầy đủ và thông tin của cá nhân khớp đúng với thông tin trong Cơ sở dit liệu quốc gia về dân cư
+      trang_pdf: 53
+    - dieu: 26
+      noi_dung: 'Điều 26. Xử lý thông báo tạm ngừng hoạt động, kinh doanh hoặc tiếp tục hoạt động, kinh doanh trở lại trước thời hạn 1. Đối với thông báo tạm ngừng hoạt động, kinh doanh hoặc tiếp tục hoạt động, kinh doanh trở lại trước thời hạn của hộ gia đình, cá nhân kinh doanh theo quy định tại khoản | Điêu 25 Thông tư này:'
+      trang_pdf: 61
+    - dieu: 32
+      noi_dung: Điều 32. Xử lý hồ sơ khôi phục mã số thuế và trả kết quả 1. Xử lý hồ sơ khôi phục mã số thuế theo quy định tại khoản 2 Điều 31 Thông tư này
+      trang_pdf: 69
+    - dieu: 37
+      noi_dung: Điều 37. Quy định chuyển tiếp 1. Các hồ sơ đăng ký thuế, thông báo thay đổi thông tin đăng ky thuế, thông báo tạm ngừng hoạt động kinh doanh, chấm đứt hiệu lực mã số thuế, khôi phục mã số thuế đã nộp đến cơ quan thuế trước ngày Thông tư này có hiệu lực thi hành thì cơ quan thuế tiếp tục xử lý theo quy định của pháp luật về quản lý thuế tại thời điểm nộp hồ sơ.
+      trang_pdf: 72
+ghi_chu: 'Đóng thẻ [miss] #1372: quy định hiện hành về đăng ký thuế từ 01-07-2026 thay TT 86/2024/TT-BTC; liên thông cơ quan hải quan xác nhận hoàn thành nghĩa vụ thuế XNK trong 03 ngày làm việc theo Điều 140 TT 38/2015/TT-BTC (sửa bởi 121/2025/TT-BTC).'
+tu_khoa:
+  - dang-ky-thue
+  - ma-so-thue
+  - thuong-mai-dien-tu
+  - nha-cung-cap-nuoc-ngoai

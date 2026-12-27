@@ -11,6 +11,7 @@ import {
   tinhTrangThaiDieu,
   kiemTraSuaDoiDieu,
 } from '../lib/sua-doi-dieu.mjs';
+import { trichTacDongVanBan } from '../trich-anh-xa-sua-doi.mjs';
 import { dungDieuKhoan } from '../lib/dieu-khoan-dist.mjs';
 import { taoKhoTraCuu, traDieuKhoan } from '../lib/tra-cuu-plhq.mjs';
 
@@ -160,6 +161,61 @@ check(
   && rec18.some((e) => e.slug_dich === '22-2018-tt-btttt' && e.phu_luc_dich === 'Phụ lục 01' && e.loai === 'BAI_BO')
   && res16D21.nguyen_van_nguon_a[0]?.trang_thai_dieu === 'DA_BAI_BO',
   JSON.stringify({ rec41: rec41.length, rec84: rec84.length, rec18: rec18.length, d21State: res16D21.nguyen_van_nguon_a[0]?.trang_thai_dieu }),
+);
+
+// 8. Hồi quy 57/2024/QH15: chống khớp nhầm tiền tố tên Luật ("Luật Đầu tư" ≠ PPP), chống bắt nhầm tiêu đề "Điều N." thành dieu_dich khi có khoản, chuẩn hóa khoan_dich "bổ sung X vào sau Y" -> Y
+const mockDocNguon57 = { so_hieu: '57/2024/QH15', _slug: '57-2024-qh15', hieu_luc_tu: '2025-01-15', ten: 'Luật sửa đổi 4 Luật' };
+const mockTargets57 = [
+  { so_hieu: '61/2020/QH14', khoa: '61/2020/QH14', ten: 'Luật Đầu tư', loai_qh: 'sua_doi', tu_ngay: '2025-01-15', can_cu: 'Điều 2 Luật 57/2024/QH15' },
+  { so_hieu: '22/2023/QH15', khoa: '22/2023/QH15', ten: 'Luật Đấu thầu', loai_qh: 'sua_doi', tu_ngay: '2025-01-15', can_cu: 'Điều 4 Luật 57/2024/QH15' },
+];
+const mockClauses57 = [
+  { dieu: 2, khoan: 1, trang_pdf: 7, noi_dung: 'Điều 2. Sửa đổi, bổ sung một số điều của Luật Đầu tư 1. Bổ sung khoản 3a vào sau khoản 3 Điều 4 như sau: “3a. Quy định mới.”.' },
+  { dieu: 3, khoan: 1, trang_pdf: 12, noi_dung: 'Điều 3. Sửa đổi, bổ sung một số điều của Luật Đầu tư theo phương thức đối tác công tư 1. Bổ sung điểm e1 vào sau điểm e khoản 16 Điều 3 như sau: “e1) Hợp đồng BT”.' },
+  { dieu: 4, khoan: 1, trang_pdf: 26, noi_dung: 'Điều 4. Sửa đổi, bổ sung một số điều của Luật Đấu thầu 1. Sửa đổi, bổ sung một số điểm, khoản của Điều 3 như sau: “5. Quy định đấu thầu.”.' },
+  { dieu: 4, khoan: 11, trang_pdf: 30, noi_dung: '11. Bổ sung khoản 3 vào sau khoản 2 Điều 34 như sau: “3. Lựa chọn nhà đầu tư.”.' },
+];
+const mockExt57 = trichTacDongVanBan(mockDocNguon57, mockClauses57, mockTargets57, []);
+const real57 = napReal.theoNguon.get('57/2024/QH15')?.tac_dong || [];
+check(
+  'Hồi quy 57/2024/QH15: không bắt nhầm Luật PPP -> 61/2020, không bắt nhầm Điều 2/Điều 4 tiêu đề thành đích, chuẩn hóa khoan_dich chèn sau khoản',
+  mockExt57.length === 3
+  && mockExt57.some((e) => e.van_ban_dich === '61/2020/QH14' && Number(e.dieu_dich) === 4 && e.khoan_dich === '3')
+  && !mockExt57.some((e) => e.van_ban_dich === '61/2020/QH14' && Number(e.dieu_dich) === 2)
+  && !mockExt57.some((e) => Number(e.dieu_nguon) === 3)
+  && mockExt57.some((e) => e.van_ban_dich === '22/2023/QH15' && Number(e.dieu_dich) === 3 && e.khoan_dich === null)
+  && !mockExt57.some((e) => e.van_ban_dich === '22/2023/QH15' && Number(e.dieu_dich) === 4)
+  && mockExt57.some((e) => e.van_ban_dich === '22/2023/QH15' && Number(e.dieu_dich) === 34 && e.khoan_dich === '2')
+  && real57.length === 35
+  && !real57.some((e) => Number(e.dieu_nguon) === 3)
+  && !real57.some((e) => e.van_ban_dich === '61/2020/QH14' && Number(e.dieu_dich) === 2)
+  && !real57.some((e) => e.van_ban_dich === '22/2023/QH15' && Number(e.dieu_dich) === 4),
+  JSON.stringify({ mockLen: mockExt57.length, realLen: real57.length }),
+);
+
+// 9. Hồi quy: dungDieuKhoan(today) không gắn DA_BAI_BO/DA_SUA_DOI cho tác động tương lai (CHUA_CO_HIEU_LUC) hoặc TAM_NGUNG_HIEU_LUC, nhưng vẫn giữ đầy đủ lich_su_tac_dong
+const dkBefore89 = dungDieuKhoan(soReal, ROOT, '2026-12-23');
+const dkAfter89 = dungDieuKhoan(soReal, ROOT, '2027-03-01');
+const d18_Before = dkBefore89.nguyen_van_nguon_a
+  .find((v) => v.slug === '18-2024-tt-bnnptnt')?.dieu_khoan
+  ?.find((c) => Number(c.dieu) === 1);
+const d18_After = dkAfter89.nguyen_van_nguon_a
+  .find((v) => v.slug === '18-2024-tt-bnnptnt')?.dieu_khoan
+  ?.find((c) => Number(c.dieu) === 1);
+const d136_Before = dkBefore89.nguyen_van_nguon_a
+  .find((v) => v.slug === '136-2025-nd-cp')?.dieu_khoan
+  ?.find((c) => Number(c.dieu) === 29);
+check(
+  'Hồi quy dungDieuKhoan(today): 18/2024 Điều 1 giữ NGUYEN_BAN trước 2027-02-15 và DA_BAI_BO từ 2027-03-01; 136/2025 Điều 29 không bị 46/2026 (TAM_NGUNG) gắn DA_BAI_BO',
+  d18_Before?.trang_thai_dieu === 'NGUYEN_BAN'
+  && (d18_Before?.lich_su_tac_dong || []).some((e) => e.van_ban_nguon === '89/2026/TT-BNNMT')
+  && d18_After?.trang_thai_dieu === 'DA_BAI_BO'
+  && d136_Before?.trang_thai_dieu === 'NGUYEN_BAN',
+  JSON.stringify({
+    before18: d18_Before?.trang_thai_dieu,
+    after18: d18_After?.trang_thai_dieu,
+    d136_29: d136_Before?.trang_thai_dieu,
+  }),
 );
 
 assert.equal(fail, 0, `Có ${fail} kiểm thử thất bại`);

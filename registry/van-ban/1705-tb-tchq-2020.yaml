@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: DINH_CHINH
 loai_phan_loai_can_cu: title_dinh_chinh
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (2103.90.12)
+ten: 'Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Nguyên liệu sản xuất thực phẩm: Bột nước mắm - Fish sauce Powder S-110 - Nước mắm cô đặc (fish sauce), dạng bột thành phần chứa muối natri clorua ~64%, protein tính theo nitơ tổng ~30%, mã số 2103.90.12)'
 co_quan: TCHQ
 ngay_ban_hanh: '2020-03-18'
 hieu_luc_tu: '2020-03-18'
@@ -24,4 +24,5 @@ nguon:
     truy_cap: '2026-11-15'
   - url: https://files.customs.gov.vn/CustomsCMS/TP_HO_CHI_MINH/2020/Web/Data/DocumentAttachments/Vanban_1705.PDF
     truy_cap: '2026-11-15'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-011.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

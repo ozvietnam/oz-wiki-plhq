@@ -1,0 +1,59 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 57/2024/QH15
+loai: LUAT
+ten: Luật sửa đổi, bổ sung một số điều của Luật Quy hoạch, Luật Đầu tư, Luật Đầu tư theo phương thức đối tác công tư và Luật Đấu thầu
+co_quan: QH
+ngay_ban_hanh: '2024-11-29'
+hieu_luc_tu: '2025-01-15'
+tinh_trang: HET_HIEU_LUC_MOT_PHAN
+nhanh:
+  - quan-ly-ngoai-thuong
+  - kiem-tra-chuyen-nganh/byt
+quan_he:
+  sua_doi:
+    - so_hieu: 61/2020/QH14
+      tu_ngay: '2025-01-15'
+      pham_vi: Sửa đổi, bổ sung một số điều của Luật Đầu tư năm 2020 (Điều 2; phần này đã hết hiệu lực theo khoản 4 Điều 51 Luật Đầu tư số 143/2025/QH15 từ 01-03-2026 / 01-07-2026)
+      can_cu: Điều 2 Luật 57/2024/QH15
+    - so_hieu: 22/2023/QH15
+      tu_ngay: '2025-01-15'
+      pham_vi: Sửa đổi, bổ sung một số điều của Luật Đấu thầu (chỉ định thầu, mua thuốc/thiết bị y tế bán lẻ tại nhà thuốc cơ sở y tế công lập, ưu đãi, đấu thầu trước — Điều 4)
+      can_cu: Điều 4 Luật 57/2024/QH15
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=212485
+    truy_cap: '2026-12-22'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/01/luat57.pdf
+    truy_cap: '2026-12-22'
+toan_van: raw/download/datafiles.chinhphu.vn/57-2024-qh15.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn 38 trang PDF Công báo số 1525+1526 ngày 29-12-2024 có lớp chữ (SHA-256 0c7a9dbc97225281362e8e067986d6363035f53df434e839bdb4b1739d6a31cf) và vanban.chinhphu.vn (docid=212485): Chủ tịch Quốc hội Trần Thanh Mẫn ký thông qua ngày 29-11-2024; hiệu lực chung từ 15-01-2025 (Điều 5.2; riêng điểm b khoản 12 Điều 3 và điểm a khoản 19, khoản 20 Điều 1, khoản 2, điểm b-c-d khoản 11 Điều 2 hiệu lực từ 01-07-2025). Điều 2 sửa Luật Đầu tư 61/2020/QH14 đã hết hiệu lực theo khoản 4 Điều 51 Luật 143/2025/QH15; Điều 4 sửa Luật Đấu thầu 22/2023/QH15 (và Luật Quy hoạch 21/2017/QH14, Luật PPP 64/2020/QH14) vẫn còn hiệu lực → HET_HIEU_LUC_MOT_PHAN.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-22'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Sửa đổi, bổ sung một số điều của Luật Quy hoạch 1. Sửa đổi, bổ sung một số khoản của Điều 6 như sau: a) Sửa đổi, bổ sung khoản 1 như sau: “1. Quy hoạch không gian biển quốc gia, quy hoạch sử dụng đất quốc gia phải phù hợp với quy hoạch tổng thể quốc gia.'
+      trang_pdf: 1
+      sha256_pdf: 0c7a9dbc97225281362e8e067986d6363035f53df434e839bdb4b1739d6a31cf
+    - dieu: 2
+      noi_dung: 'Điều 2. Sửa đổi, bổ sung một số điều của Luật Đầu tư 1. Bổ sung khoản 3a vào sau khoản 3 Điều 4 như sau: “3a. Trường hợp có quy định khác nhau giữa Điều 36a của Luật Đầu tư và luật khác đã được ban hành trước ngày 15 tháng 01 năm 2025 thì thực hiện theo quy định tại Điều 36a của Luật Đầu tư.”.'
+      trang_pdf: 7
+      sha256_pdf: 0c7a9dbc97225281362e8e067986d6363035f53df434e839bdb4b1739d6a31cf
+    - dieu: 3
+      noi_dung: 'Điều 3. Sửa đổi, bổ sung một số điều của Luật Đầu tư theo phương thức đối tác công tư 1. Bổ sung điểm e1 vào sau điểm e khoản 16 Điều 3 như sau: “e1) Hợp đồng Xây dựng - Chuyển giao (Build - Transfer, sau đây gọi là hợp đồng BT);”;'
+      trang_pdf: 12
+      sha256_pdf: 0c7a9dbc97225281362e8e067986d6363035f53df434e839bdb4b1739d6a31cf
+    - dieu: 4
+      noi_dung: 'Điều 4. Sửa đổi, bổ sung một số điều của Luật Đấu thầu 1. Sửa đổi, bổ sung một số điểm, khoản của Điều 3 như sau: a) Sửa đổi, bổ sung khoản 5 như sau: “5. Việc lựa chọn nhà thầu thuộc dự án có sử dụng vốn hỗ trợ phát triển chính thức (ODA), vốn vay ưu đãi nước ngoài theo điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên (sau đây gọi là điều ước quốc tế), thỏa thuận vay nước ngoài thì áp dụng quy định của điều ước quốc tế, thỏa thuận vay đó.'
+      trang_pdf: 26
+      sha256_pdf: 0c7a9dbc97225281362e8e067986d6363035f53df434e839bdb4b1739d6a31cf
+    - dieu: 5
+      noi_dung: Điều 5. Điều khoản thi hành 1. Bãi bỏ Điều 39 và Điều 40 của Luật Thủ đô số 39/2024/QH15. 2. Luật này có hiệu lực thi hành từ ngày 15 tháng 01 năm 2025, trừ trường hợp quy định tại khoản 3 và khoản 4 Điều này.
+      trang_pdf: 34
+      sha256_pdf: 0c7a9dbc97225281362e8e067986d6363035f53df434e839bdb4b1739d6a31cf
+    - dieu: 6
+      noi_dung: 'Điều 6. Quy định chuyển tiếp 1. Quy định chuyển tiếp các quy định sửa đổi, bổ sung Luật Quy hoạch như sau:'
+      trang_pdf: 34
+      sha256_pdf: 0c7a9dbc97225281362e8e067986d6363035f53df434e839bdb4b1739d6a31cf
+ghi_chu: 'Luật 1 sửa 4 luật (Quy hoạch, Đầu tư, PPP, Đấu thầu). Sửa quy định mua thuốc/thiết bị y tế bán lẻ trong cơ sở y tế công lập, ưu đãi, đấu thầu trước tại Luật Đấu thầu 22/2023/QH15 và bổ sung quy định xuất khẩu di vật/cổ vật vào Luật Đầu tư 61/2020/QH14 (nay thay bởi Luật 143/2025/QH15). Hoàn tất 23/23 mục #1243 (đồng thời xử lý lỗi gõ nhầm 57/2024/QH14 tại wiki/sources/211-2025-nd-cp.md).'

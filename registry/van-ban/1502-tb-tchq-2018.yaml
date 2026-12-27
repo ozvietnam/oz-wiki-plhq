@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: KIEM_TRA_XAC_DINH_LAI
 loai_phan_loai_can_cu: proxy_ket_qua_phan_loai_title
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (7228.50.90)
+ten: Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Thép hợp kim, dạng thanh xoắn, chưa tráng phủ mạ - Thép hợp kim (hàm lượng Cr ≈ 0,35%, B ≈ 0,0009% tính theo trọng lượng), dạng thanh, mặt cắt ngang hình vuông, được xoắn tạo gân, gia công nguội, chưa phủ, mạ hoặc tráng, kích cỡ…, mã số 7228.50.90)
 co_quan: TCHQ
 ngay_ban_hanh: '2018-03-23'
 hieu_luc_tu: '2018-03-23'
@@ -24,4 +24,5 @@ nguon:
     truy_cap: '2026-11-15'
   - url: https://files.customs.gov.vn/BA_RIA_VUNG_TAU/uploads/document/965/1502.pdf
     truy_cap: '2026-11-15'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-090.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

@@ -1,0 +1,70 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 134/2025/QH15
+loai: LUAT
+ten: Luật Trí tuệ nhân tạo
+co_quan: QH
+ngay_ban_hanh: '2025-12-10'
+hieu_luc_tu: '2026-03-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bkhcn
+  - kiem-tra-chuyen-nganh/khung-chat-luong
+quan_he:
+  bai_bo:
+    - so_hieu: 71/2025/QH15
+      pham_vi: khoản 9 Điều 3, khoản 7 Điều 4, khoản 6 Điều 12, điểm đ khoản 2 Điều 34 và Chương IV Luật Công nghiệp công nghệ số số 71/2025/QH15
+      tu_ngay: '2026-03-01'
+      can_cu: Điều 33 và Điều 34 Luật 134/2025/QH15
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=216334
+    truy_cap: '2026-12-27'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/luat134.signed.pdf
+    truy_cap: '2026-12-27'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/134-2025-qh15.pdf
+  - raw/ocr/134-2025-qh15.ocr.txt
+  - wiki/sources/134-2025-qh15.md
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=216334), bản PDF ký số bậc A (20 trang, SHA-256 53be2f9993e5060cc0ce723fc506d6535c9358978dbbeff11324c8d6236cae69, Chủ tịch Quốc hội Trần Thanh Mẫn ký chứng thực, Quốc hội khóa XV thông qua ngày 10-12-2025) và OCR 20 trang (raw/ocr/134-2025-qh15.ocr.txt): gồm 8 Chương, 35 Điều. Điều 34 quy định có hiệu lực thi hành từ ngày 01-03-2026 (kèm điều khoản chuyển tiếp 12/18 tháng tại Điều 35); Điều 33 bãi bỏ các quy định về trí tuệ nhân tạo tại Luật 71/2025/QH15. Khung quản lý hệ thống AI theo mức độ rủi ro (Điều 9–14, đánh giá sự phù hợp rủi ro cao tại Điều 13 áp dụng với tổ chức/cá nhân nước ngoài cung cấp hệ thống AI tại Việt Nam). Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-27'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh 1. Luật này quy định về nghiên cứu, phát triển, cung cấp, triển khai và sử dụng hệ thống trí tuệ nhân tạo (sau đây gọi là hoạt động trí tuệ nhân tạo); quyên, nghĩa vụ của tổ chức, cá nhân có liên quan và quản lý nhà nước đối với hoạt động trí tuệ nhân tạo tại Việt Nam. 2. Hoạt động trí tuệ nhân tạo chỉ phục vụ cho mục đích quốc phòng, an ninh, cơ yếu không thuộc phạm vi điều chỉnh của Luật này.
+      trang_pdf: 1
+    - dieu: 2
+      noi_dung: Điều 2. Đối tượng áp dụng Luật này áp dụng đối với cơ quan, tổ chức, cá nhân Việt Nam và tổ chức, cá nhân nước ngoài tham gia vào hoạt động trí tuệ nhân tạo tại Việt Nam.
+      trang_pdf: 1
+    - dieu: 3
+      noi_dung: 'Điều 3. Giải thích từ ngữ “Trong Luật này, các từ ngữ dưới đây được hiểu như sau: 1. Trí tuệ nhân tạo là việc thực hiện bằng điện tử các năng lực trí tuệ của con người, bao gồm học tập, suy luận, nhận thức, phán đoán và hiểu ngôn ngữ tự nhiên.'
+      trang_pdf: 1
+    - dieu: 8
+      noi_dung: Điều 8. Cổng thông tin điện tử một cửa về trí tuệ nhân tạo và Cơ sở dữ liệu quốc gia về hệ thống trí tuệ nhân tạo
+      trang_pdf: 4
+    - dieu: 13
+      noi_dung: Điều 13. Đánh giá sự phù hợp đối với hệ thống trí tuệ nhân tạo có rủi ro cao 1. Hệ thống trí tuệ nhân tạo có rủi ro cao phải được đánh giá sự phù hợp theo quy định của Luật này trước khi đưa vào sử dụng hoặc khi có thay đổi đáng kê trong quá trình sử dụng. Trường hợp có tiêu chuân, quy chuẩn kỹ thuật về hệ thông trí tuệ nhân tạo thì còn phải thực hiện đánh giá sự phù hợp theo quy định của pháp luật về tiêu chuẩn, quy chuẩn kỹ thuật.
+      trang_pdf: 7
+    - dieu: 17
+      noi_dung: Điều 17. Cơ sở dữ liệu phục vụ trí tuệ nhân tạo 1. Cơ sở dữ liệu phục vụ trí tuệ nhân tạo là thành phần quan trọng của hạ tầng trí tuệ nhân tạo quốc gia, bao gồm Cơ sở đữ liệu quốc gia, cơ sở dữ liệu của Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân các cấp và cơ sở dữ liệu của tô chức, cá nhân, được tạo lập, quản lý và khai thác phục vụ huấn luyện, kiểm thử, đánh giá và phát triển ứng dụng trí tuệ nhân tạo theo quy định của
+      trang_pdf: 10
+    - dieu: 21
+      noi_dung: 'Điều 21. Cơ chế thử nghiệm có kiểm soát đối với trí tuệ nhân tạo 1. Cơ chế thử nghiệm có kiểm soát đối với trí tuệ nhân tạo thực hiện theo quy định của pháp luật về khoa học, công nghệ và đôi mới sáng tạo và quy định tại các khoản 2, 3 và 4 Điều này. „2. Kết quả thử nghiệm có kiểm soát là căn cứ để cơ quan nhà nước có thẩm quyên xem xét: a) Công nhận kết quả đánh giá sự phù hợp theo quy định của Luật này;'
+      trang_pdf: 13
+    - dieu: 25
+      noi_dung: Điều 25. Hỗ trợ doanh nghiệp trong lĩnh vực trí tuệ nhân tạo 1. Doanh nghiệp khởi nghiệp sáng tạo, doanh nghiệp nhỏ và vừa được hỗ trợ chỉ phí đánh giá sự phù hợp quy định tại Luật này; được cung cấp miễn phí hồ sơ mẫu, công cụ tự đánh giá, đào tạo và tư vẫn; được ưu tiên hỗ trợ từ Quỹ Phát triển trí tuệ nhân tạo quôc gia.
+      trang_pdf: 15
+    - dieu: 30
+      noi_dung: 'Điều 30. Nội dung và trách nhiệm quản lý nhà nước về trí tuệ nhân tạo 1. Nội dung quản lý nhà nước về trí tuệ nhân tạo bao gồm: ị a) Xây dựng, ban hành, tô chức thực hiện chiến lược, chính sách, chương trình, văn bản quy phạm pháp luật về trí tuệ nhân tạo; b) Ban hành, tổ chức thực hiện tiêu chuẩn, quy chuẩn kỹ thuật về trí tuệ nhân tạo; ©) Quản lý, điều phối, phát triển hạ tằng trí tuệ nhân tạo quốc gia;'
+      trang_pdf: 18
+    - dieu: 35
+      noi_dung: 'Điều 35. Điều khoản chuyển tiếp 1. Đối với các hệ thống trí tuệ nhân tạo đã được đưa vào hoạt động trước ngày Luật này có hiệu lực thi hành, nhà cung cập và bên triên khai có trách nhiệm thực hiện các nghĩa vụ tuân thủ theo quy định của Luật này trong thời hạn sau đây: a) 18 tháng kể từ ngày Luật này có hiệu lực thi hành đối với hệ thống trí tuệ nhân tạo trong lĩnh vực y tê, giáo dục và tài chính;'
+      trang_pdf: 19
+ghi_chu: 'Đóng thẻ [miss] #1350: Luật Trí tuệ nhân tạo 2025 (bãi bỏ Chương IV phần AI của Luật 71/2025/QH15 từ 01-03-2026; được quy định chi tiết bởi NĐ 142/2026/NĐ-CP).'
+tu_khoa:
+  - tri-tue-nhan-tao
+  - ai
+  - danh-gia-su-phu-hop
+  - rui-ro-cao
+  - bkhcn

@@ -1,0 +1,46 @@
+{
+  "so_hieu": "17478/TB-CHQ/2026",
+  "nhom_hs": null,
+  "ten_hang": "; Máy chủ tịch TS-D1000-CU",
+  "dac_tinh": "Máy chủ tịch TS-D1000-CU thành phần chính bao gồm: + Phím Priority và Phím Talk (sử dụng theo cơ chế nhấn nhả) ———— + Đâu nôi tai nghe kiêu mini 3.5mm kèm phím chỉnh âm lượng bên cạnh ở bên ' trái & phải. + Loa tích hợp: dùng đề nghe nội dung cuộc họp, công suất 0.4W + 02 cổng cắm RJ45: Dùng kết nối giữa các Máy chủ tịch, Máy đại biểu, Bộ . trung tâm, Bộ mở rộng + 01 công căm Micro XLR và có lẫy cải tránh trượt micro: Dùng để cắm cần Micro - Chức năng thu đổi, tái tạo và truyền âm thanh hoặc dạng dữ liệu tương tự: + Micro truyền tín hiệu âm thanh tương tự xuống TS-D1000-CU. Tín hiệu sẽ được TS- D1000-CU xử lý tiền khuếch đại và chuyên đổi từ tương tự sang dạng số (mã hóa tín hiệu âm thanh) và truyền về bộ trung tâm —> Bộ trung tâm xử lý ' và chuyên đôi tín hiệu âm thanh sô nhận được thành tín hiệu âm thanh tương tự. Sau đó truyền tín hiệu tương tự này ra đầu nối “Line out” cho hệ thống âm . ly ngoài. Đồng thời bộ trung tâm cũng truyền tín hiệu âm thanh số đến các đơn vị hội thảo trong hệ thống. + Truyền lệnh ngắt kích hoạt tới Bộ trung tâm khi người điều hành cuộc họp â ấn nút ưu tiên. Bộ trung tâm xác nhận có tín hiệu ưu tiên",
+  "ma_ket_luan_8_so": "85176249",
+  "ly_do": "thuộc nhóm 8§.17 “Bộ điện thoại, kế cả điện thoại thông mỉnh và điện thoại khác cho mạng di động tế bào hoặc mạng không dây khác; thiết bị khác đề truyền hoặc nhạn tiếng, hình ảnh hoặc dữ liệu khác, kể cả các thiết bị viễn thông nói mạng hữu tuyến hoặc không dây (như loại sử dụng trong mạng nội bộ hoặc mạng diện rộng), trừ loại thiết bị truyền hoặc thu của nhóm 84.43, 85.25, 85.27 hoặc 85.28”, phân nhóm “- Thiết bị khác để phát hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác, kẻ cả thiết bị thông tin hữu tuyến hoặc không dây (như loại sử dụng trong mạng nội bộ hoặc mạng diện rộng) ”, phân nhóm 8S17.62 ˆ- - Máy thu, đôi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu khác, kề cả thiết bị chuyền mạch và thiết bị định tuyển ”, phân nhóm “- - - Thiết bị dùng cho hệ thống hữu tuyến sóng mang hoặc hệ thống hữu tuyến kỹ thuật số ”, mã số 8517.62.49 “- - - - Loại khác ” tại Danh mục hàng hóa xuất khâu, nhận khâu Việt Nam",
+  "don_vi_de_nghi": null,
+  "trang_thai": "ok",
+  "ly_do_khong_trich": null,
+  "canh_bao_ocr": true,
+  "nguon": {
+    "tep": "raw/download/files.customs.gov.vn/17478-tb-chq-2026.pdf",
+    "sha256": "8aa39eb2782ab78d25c2f876bad4e55b112d80ae5cf09b9e609476e54e6083de",
+    "bytes": 2667155,
+    "trang": 4,
+    "cach_lay_chu": "ocr",
+    "ocr": {
+      "dpi": 300,
+      "psm": 4,
+      "lang": "vie"
+    },
+    "so_hieu_trong_pdf": null,
+    "so_hieu_khop": null,
+    "nam_trong_pdf": 2014,
+    "canh_bao_nam": true,
+    "loi_he_thong": null
+  },
+  "trich_xuat_luc": "2026-12-23T16:27:31.224Z",
+  "doi_chieu_so": {
+    "tep_so": "registry/van-ban/17478-tb-chq-2026.yaml",
+    "so_hieu_so": "17478/TB-CHQ/2026",
+    "ngay_ban_hanh_so": "2026-06-15",
+    "ma_trong_so": [
+      "85176249"
+    ],
+    "ma_khop_so": true,
+    "sha256_khop_so": true,
+    "so_hieu_thay_o_dau": false,
+    "ngay_ky_so": "2026-06-15",
+    "ma_8_so_sau_chu_ma_so": [
+      "85176249"
+    ],
+    "ty_le_tu_mo_ta_so": 1
+  }
+}

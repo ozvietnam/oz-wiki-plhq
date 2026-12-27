@@ -134,13 +134,16 @@ check(
   JSON.stringify({ s2024: dk104_2024.nguyen_van_nguon_a[0]?.trang_thai_dieu, s2026: dk104_2026.nguyen_van_nguon_a[0]?.trang_thai_dieu }),
 );
 
-// 4e. traDieuKhoan 08/2023/TT-BCT tại 2026-11-25 vs 2027-01-02 (het_hieu_luc_tu 2026-12-31)
-const hl08_2026 = traHieuLuc(store, '08/2023/TT-BCT', { tai_ngay: '2026-11-25' });
+// 4e. traHieuLuc 12/2018/TT-BCT (het_hieu_luc_tu 2026-12-31) và 08/2023/TT-BCT (giữ HET_HIEU_LUC_MOT_PHAN sau 2026-12-31)
+const hl12_2026 = traHieuLuc(store, '12/2018/TT-BCT', { tai_ngay: '2026-11-25' });
+const hl12_2027 = traHieuLuc(store, '12/2018/TT-BCT', { tai_ngay: '2027-01-02' });
 const hl08_2027 = traHieuLuc(store, '08/2023/TT-BCT', { tai_ngay: '2027-01-02' });
 check(
-  'traHieuLuc 08/2023/TT-BCT chuyển sang HET_HIEU_LUC từ 2027-01-02',
-  hl08_2026.tinh_trang_tai_ngay !== 'HET_HIEU_LUC' && hl08_2027.tinh_trang_tai_ngay === 'HET_HIEU_LUC',
-  JSON.stringify({ d2026: hl08_2026.tinh_trang_tai_ngay, d2027: hl08_2027.tinh_trang_tai_ngay }),
+  'traHieuLuc 12/2018/TT-BCT chuyển sang HET_HIEU_LUC từ 2027-01-02 và 08/2023/TT-BCT giữ HET_HIEU_LUC_MOT_PHAN',
+  hl12_2026.tinh_trang_tai_ngay !== 'HET_HIEU_LUC'
+  && hl12_2027.tinh_trang_tai_ngay === 'HET_HIEU_LUC'
+  && hl08_2027.tinh_trang_tai_ngay === 'HET_HIEU_LUC_MOT_PHAN',
+  JSON.stringify({ d12_2026: hl12_2026.tinh_trang_tai_ngay, d12_2027: hl12_2027.tinh_trang_tai_ngay, d08_2027: hl08_2027.tinh_trang_tai_ngay }),
 );
 
 // 4f. hoiPhapLuat & traChinhSachTheoMaHs với tai_ngay

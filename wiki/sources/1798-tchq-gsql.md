@@ -3,7 +3,7 @@ id: 1798-tchq-gsql
 title: "1798/TCHQ-GSQL — V/v quản lý hoạt động xuất khẩu, nhập khẩu các chất HFC"
 type: source
 created: "2026-12-03"
-updated: "2026-12-04"
+updated: "2026-12-23"
 authors:
   - Tổng cục Hải quan
 year: 2023
@@ -50,7 +50,7 @@ tags:
 - **Lưu ý rà soát tình trạng văn bản & cơ quan quản lý liên quan:**
   - Ba văn bản được trích dẫn trực tiếp trong nội dung chính về HFC (`50-nq-cp`, `05-2020-tt-bct`, `06-2022-nd-cp`) **chưa lập tệp riêng trong `registry/van-ban/`**; văn bản tiếp nối thuộc chuỗi khí nhà kính đã có trong sổ là `[[sources/11-2026-tt-bnnmt]]` (dẫn chiếu khung `06-2022-nd-cp` được sửa đổi bởi `119-2025-nd-cp`).
   - Sau sắp xếp bộ máy hành chính năm 2025 (`[[concepts/co-quan-tiep-nhan-sau-sap-nhap]]`), thẩm quyền quản lý nhà nước về giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn từ Bộ Tài nguyên và Môi trường trước đây thuộc về **Bộ Nông nghiệp và Môi trường (`BNNMT`)**.
-  - Trường hợp cần đối chiếu chế tài xử phạt vi phạm hành chính trong lĩnh vực bảo vệ môi trường đi kèm: lưu ý Nghị định `45/2022/NĐ-CP` **đã hết hiệu lực** kể từ ngày `14/11/2026` và đã bị thay thế bởi Nghị định `412/2026/NĐ-CP`. *(Ghi chú đối chiếu bản gốc: bản scan `17` trang của `1798/TCHQ-GSQL` không dẫn `45/2022/NĐ-CP`; tại trang `5` PDF trong phụ lục `50-nq-cp` chỉ nhắc `45-2020-nd-cp` về thủ tục hành chính trên môi trường điện tử, cùng các văn bản vĩ mô khác ngoài phạm vi hải quan HFC).*
+  - Trường hợp cần đối chiếu chế tài xử phạt vi phạm hành chính trong lĩnh vực bảo vệ môi trường đi kèm: lưu ý Nghị định `45/2022/NĐ-CP` **đã hết hiệu lực** kể từ ngày `14/11/2026` và đã bị thay thế bởi Nghị định `412/2026/NĐ-CP`. *(Ghi chú đối chiếu bản gốc: bản scan `17` trang của `1798/TCHQ-GSQL` không dẫn `45/2022/NĐ-CP`; tại trang `5` PDF trong phụ lục `50-nq-cp` chỉ nhắc [[sources/45-2020-nd-cp|45/2020/NĐ-CP]] về thủ tục hành chính trên môi trường điện tử, cùng các văn bản vĩ mô khác ngoài phạm vi hải quan HFC).*
 
 ## Ranh giới với `hs-code-api`
 
@@ -67,4 +67,4 @@ tags:
 ## Nguồn & đối chiếu
 
 - Tình trạng pháp lý: `CON_HIEU_LUC`, mức xác minh: `NGUON_A` (đã đọc kiểm trực tiếp toàn bộ `17` trang ảnh PNG từ bản gốc PDF).
-- Tham chiếu liên quan: [[concepts/thu-tuc-hai-quan-xnk]], [[concepts/co-quan-tiep-nhan-sau-sap-nhap]], [[concepts/ktcl-bnnmt-2026]], [[sources/11-2026-tt-bnnmt]].
+- Tham chiếu liên quan: [[concepts/thu-tuc-hai-quan-xnk]], [[concepts/co-quan-tiep-nhan-sau-sap-nhap]], [[concepts/ktcl-bnnmt-2026]], [[sources/11-2026-tt-bnnmt]], [[sources/45-2020-nd-cp]].

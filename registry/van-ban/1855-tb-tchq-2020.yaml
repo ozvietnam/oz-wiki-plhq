@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: KIEM_TRA_XAC_DINH_LAI
 loai_phan_loai_can_cu: proxy_ket_qua_phan_loai_title
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (1901.90.39)
+ten: Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Thực phẩm bổ sung GOLD STANDARD 100% WHEY-FRENCH VANILLA CREME,dạng bột,2LB (907g),T/p hỗn hợp whey Protein 77% theo trọng lượng khô, cacao<5%,đã khử Maltodextrin, chất béo, hương bạc hà - Chế phẩm thực phẩm có chứa hỗn hợp protein từ sữa…, mã số 1901.90.39)
 co_quan: TCHQ
 ngay_ban_hanh: '2020-01-01'
 hieu_luc_tu: '2020-01-01'
@@ -21,4 +21,5 @@ xac_minh:
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/tchq-1855-2020
     truy_cap: '2026-02-28'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-006.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

@@ -1,0 +1,44 @@
+{
+  "so_hieu": "23454/TB-CHQ/2026",
+  "nhom_hs": null,
+  "ten_hang": "Coil ass'y",
+  "dac_tinh": "Nguyên liệu đầu vào dùng đề cấu tạo Khung từ bao gồm: AI coil (dây nhôm), Bobbin (lõi cuốn nhựa), Diode (linh kiện bán dẫn). + Bobbin (lõi cuốn nhựa): Lõi nhựa chịu nhiệt giúp có định cuộn dây, bảo vệ cầu trúc cuộn dây quần quanh lõi. + AI coil (dây nhôm): Dây bằng nhôm được dùng để quần thành nhiều vòng quanh lõi nhựa. Số vòng dây quấn và tiết điện dây quyết định cường độ từ trường của khung từ. + Diode (linh kiện bán dẫn): Linh kiện bán dẫn này chỉ cho phép dòng điện chạy qua Khung từ theo một chiều duy nhất nhằm bảo vệ mạch khỏi dòng điện ngược, và ôn áp cho thiết bị. .- Khung từ là một bộ phận không thẻ thiếu để cùng với lõi sắt tạo ra cuộn dây nam châm điện (khung từ trường hoàn chỉnh): + Cuộn dây tạo ra từ trường khi có dòng điện chạy qua. + Từ hóa lõi sắt, biến lõi sắt thành nam châm điện. + Sinh lực hút điện từ đề hút đĩa thanh. + Nhờ lực hút này làm màng âm thanh rung, kết hợp với tiếp điểm đóng/ngắt liên tục để tạo ra âm thanh của còi. 3.",
+  "ma_ket_luan_8_so": null,
+  "ly_do": "thuộc nhóm 85.05 “Nam chám điện; nam chám vĩnh cứu và các mặt hàng được dùng làm nam chám vĩnh cứu sau khi từ hóa; bàn cặp, giá kẹp và các dụng cụ để giữ tương tự, hoạt động bằng nam châm điện hoặc nam châm vĩnh cửu; các khớp nôi, ly hợp và phanh hoạt động bằng điện từ; đầu nâng hoạt động bằng điện từ”, phân nhóm 8505.90 “- Loại khác, kế cả các bộ phận”, mã số 8505.90.90 “- - Loại khác ” tại Danh mục hàng hóa xuất khâu, nhập khâu Việt Nam",
+  "don_vi_de_nghi": null,
+  "trang_thai": "khong_trich_duoc",
+  "ly_do_khong_trich": "không tìm thấy mã kết luận 8 số",
+  "canh_bao_ocr": true,
+  "nguon": {
+    "tep": "raw/download/files.customs.gov.vn/23454-tb-chq-2026.pdf",
+    "sha256": "1b95ed4d8bc16afcc33a106e730a6e40a15df639c5d877016964b8ca229b1228",
+    "bytes": 2523252,
+    "trang": 4,
+    "cach_lay_chu": "ocr",
+    "ocr": {
+      "dpi": 300,
+      "psm": 4,
+      "lang": "vie"
+    },
+    "so_hieu_trong_pdf": null,
+    "so_hieu_khop": null,
+    "nam_trong_pdf": 2014,
+    "canh_bao_nam": true,
+    "loi_he_thong": null
+  },
+  "trich_xuat_luc": "2026-12-23T16:27:34.548Z",
+  "doi_chieu_so": {
+    "tep_so": "registry/van-ban/23454-tb-chq-2026.yaml",
+    "so_hieu_so": "23454/TB-CHQ/2026",
+    "ngay_ban_hanh_so": "2026-10-23",
+    "ma_trong_so": [
+      "85059090"
+    ],
+    "ma_khop_so": false,
+    "sha256_khop_so": true,
+    "so_hieu_thay_o_dau": false,
+    "ngay_ky_so": "2026-10-26",
+    "ma_8_so_sau_chu_ma_so": [],
+    "ty_le_tu_mo_ta_so": 1
+  }
+}

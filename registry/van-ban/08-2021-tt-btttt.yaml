@@ -1,0 +1,68 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 08/2021/TT-BTTTT
+loai: THONG_TU
+ten: Quy định Danh mục thiết bị vô tuyến điện được miễn giấy phép sử dụng tần số vô tuyến điện, điều kiện kỹ thuật và khai thác kèm theo
+co_quan: BTTTT
+ngay_ban_hanh: '2021-10-14'
+hieu_luc_tu: '2021-11-28'
+tinh_trang: CON_HIEU_LUC
+danh_muc_khong_ma_hs: Phụ lục 1–20 quy định Danh mục thiết bị vô tuyến điện được miễn giấy phép sử dụng tần số (Phụ lục 1) và điều kiện kỹ thuật, khai thác kèm theo (Phụ lục 2–20) theo băng tần, công suất bức xạ và tiêu chuẩn/QCVN tương ứng, không lập cột mã HS.
+nhanh:
+  - kiem-tra-chuyen-nganh/bkhcn
+quan_he:
+  huong_dan:
+    - 42/2009/QH12
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=204286
+    truy_cap: '2026-12-27'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2021/10/34578/37213-1-2021863-86408-2021-tt-btttt.pdf
+    truy_cap: '2026-12-27'
+toan_van:
+  - raw/download/congbaocdn.chinhphu.vn/08-2021-tt-btttt.pdf
+  - wiki/sources/08-2021-tt-btttt.md
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=204286) và toàn văn PDF Công báo số 863+864 ngày 23-10-2021 có lớp chữ (67 trang, SHA-256 db8f9bb250926f4297637a6d8bd8c29f208baa48a0324b2e1e1bb761d0e12579, Bộ trưởng Nguyễn Mạnh Hùng ký ngày 14-10-2021): có hiệu lực từ ngày 28-11-2021 (Điều 8 khoản 1) và thay thế 46/2016/TT-BTTTT, 18/2018/TT-BTTTT (chưa mở mục riêng trong sổ). Điều 1 áp dụng đối với tổ chức, cá nhân sản xuất, nhập khẩu, kinh doanh thiết bị vô tuyến điện miễn giấy phép tần số tại Việt Nam; được sửa đổi, bổ sung Phụ lục 2, 10, 16 bởi Thông tư 01/2025/TT-BKHCN (hợp nhất tại 01/VBHN-BKHCN ngày 04-06-2025). Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-27'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng 1. Thông tư này quy định Danh mục thiết bị vô tuyến điện được miễn giấy phép sử dụng tần số vô tuyến điện, điều kiện kỹ thuật và khai thác kèm theo. 2. Thông tư này áp dụng đối với các tổ chức, cá nhân quản lý, sử dụng, sản xuất, nhập khẩu, kinh doanh thiết bị vô tuyến điện quy định tại khoản 1 Điều này tại Việt Nam.
+      trang_pdf: 1
+      sha256_pdf: db8f9bb250926f4297637a6d8bd8c29f208baa48a0324b2e1e1bb761d0e12579
+    - dieu: 2
+      noi_dung: 'Điều 2. Giải thích từ ngữ Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau: 1. Thiết bị vô tuyến điện cự ly ngắn (Short Range Device) là thiết bị vô tuyến điện phát hoặc thu - phát tín hiệu, ít khả năng gây nhiễu có hại cho các thiết bị vô tuyến điện khác khi đáp ứng các điều kiện kỹ thuật, khai thác nhất định.'
+      trang_pdf: 2
+      sha256_pdf: db8f9bb250926f4297637a6d8bd8c29f208baa48a0324b2e1e1bb761d0e12579
+    - dieu: 3
+      noi_dung: Điều 3. Danh mục thiết bị vô tuyến điện được miễn giấy phép sử dụng tần số vô tuyến điện, điều kiện kỹ thuật và khai thác kèm theo 1. Danh mục thiết bị vô tuyến điện được miễn giấy phép sử dụng tần số vô tuyến điện (sau đây gọi là Danh mục) quy định tại Phụ lục 1 ban hành kèm theo Thông tư này.
+      trang_pdf: 7
+      sha256_pdf: db8f9bb250926f4297637a6d8bd8c29f208baa48a0324b2e1e1bb761d0e12579
+    - dieu: 4
+      noi_dung: 'Điều 4. Điều kiện miễn giấy phép sử dụng tần số vô tuyến điện Thiết bị vô tuyến điện được miễn giấy phép sử dụng tần số vô tuyến điện khi có đủ các điều kiện sau: a) Thuộc Danh mục quy định tại Phụ lục 1 ban hành kèm theo Thông tư này; b) Đáp ứng quy định chung về điều kiện sử dụng quy định tại Điều 6 Thông tư này; c) Đáp ứng các điều kiện kỹ thuật và khai thác tương ứng quy định tại Phụ lục 2 đến Phụ lục 20 ban hành kèm theo Thông tư này.'
+      trang_pdf: 7
+      sha256_pdf: db8f9bb250926f4297637a6d8bd8c29f208baa48a0324b2e1e1bb761d0e12579
+    - dieu: 5
+      noi_dung: Điều 5. Quy định quản lý, sử dụng đối với thiết bị thuộc Danh mục nhưng không đáp ứng điều kiện kỹ thuật và khai thác kèm theo Thiết bị vô tuyến điện thuộc Danh mục quy định tại Phụ lục 1 ban hành kèm theo Thông tư này nhưng không đáp ứng điều kiện kỹ thuật, khai thác tương ứng quy định tại Phụ lục 2 đến Phụ lục 20 ban hành kèm theo Thông tư này thì không được sử dụng tại Việt Nam, trừ các trường hợp sau được sử dụng khi có giấy phép sử dụng tần
+      trang_pdf: 7
+      sha256_pdf: db8f9bb250926f4297637a6d8bd8c29f208baa48a0324b2e1e1bb761d0e12579
+    - dieu: 6
+      noi_dung: Điều 6. Quy định chung về điều kiện sử dụng 1. Thiết bị vô tuyến điện được miễn giấy phép sử dụng tần số vô tuyến điện dùng cho mục đích cấp cứu, an toàn, tìm kiếm, cứu nạn được bảo vệ khỏi nhiễu có hại theo quy định của pháp luật khi sử dụng ở các kênh tần số, băng tần quy định tại Phụ lục 20 ban hành kèm theo Thông tư này.
+      trang_pdf: 8
+      sha256_pdf: db8f9bb250926f4297637a6d8bd8c29f208baa48a0324b2e1e1bb761d0e12579
+    - dieu: 7
+      noi_dung: Điều 7. Điều khoản chuyển tiếp Các thiết bị vô tuyến điện đang sử dụng đáp ứng các quy định của Thông tư số 46/2016/TT-BTTTT ngày 26 tháng 12 năm 2016 của Bộ trưởng Bộ Thông tin và Truyền thông quy định danh mục thiết bị vô tuyến điện được miễn giấy phép sử dụng tần số vô tuyến điện, điều kiện kỹ thuật và khai thác kèm theo, được sửa đổi, bổ sung một số Điều theo Thông tư số 18/2018/TT-BTTTT ngày 20 tháng 12 năm 2018 của Bộ trưởng Bộ Thông tin
+      trang_pdf: 9
+      sha256_pdf: db8f9bb250926f4297637a6d8bd8c29f208baa48a0324b2e1e1bb761d0e12579
+    - dieu: 8
+      noi_dung: 'Điều 8. Điều khoản thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 28 tháng 11 năm 2021 và thay thế các Thông tư sau đây: a) Thông tư số 46/2016/TT-BTTTT ngày 26 tháng 12 năm 2016 của Bộ trưởng Bộ Thông tin và Truyền thông quy định danh mục thiết bị vô tuyến điện được miễn giấy phép sử dụng tần số vô tuyến điện, điều kiện kỹ thuật và khai thác kèm theo.'
+      trang_pdf: 9
+      sha256_pdf: db8f9bb250926f4297637a6d8bd8c29f208baa48a0324b2e1e1bb761d0e12579
+ghi_chu: 'Đóng thẻ [miss] #1346: điều kiện miễn giấy phép sử dụng tần số vô tuyến điện cho thiết bị vô tuyến sản xuất, nhập khẩu (lưu ý: phân biệt với 11/2018/TT-BTTTT về thiết bị CNTT cũ cấm NK).'
+tu_khoa:
+  - tan-so-vo-tuyen
+  - mien-giay-phep-tan-so
+  - thiet-bi-vo-tuyen
+  - bkhcn
+  - btttt

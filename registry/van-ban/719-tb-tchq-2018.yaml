@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: KIEM_TRA_XAC_DINH_LAI
 loai_phan_loai_can_cu: proxy_ket_qua_phan_loai_title
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (5911.90.90)
+ten: 'Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Túi lọc dùng cho máy ép lọc quặng bằng vật liệu không dệt - Túi lọc dùng cho mục đích kĩ thuật được làm từ 03 lớp vải bằng vật liệu polyester ép dính kết với nhau: 01 lớp vải dệt thoi ở giữa, 02 lớp vải không dệt bên ngoài, trọng lượng 588…, mã số 5911.90.90)'
 co_quan: TCHQ
 ngay_ban_hanh: '2018-02-06'
 hieu_luc_tu: '2018-02-06'
@@ -24,4 +24,5 @@ nguon:
     truy_cap: '2026-11-21'
   - url: https://files.customs.gov.vn/DA_NANG/Uploads/65e32243-11bf-4695-985d-c1563e8c13ba/687-751%20%20TB-TCHQ.tif
     truy_cap: '2026-11-21'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-077.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

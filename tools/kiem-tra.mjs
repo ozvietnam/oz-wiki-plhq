@@ -6,7 +6,7 @@ import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { napSo, khoa, slugTuSoHieu, bacNguon, chuanCanh, dungDoThi, homNay, ROOT,
   LOAI, TINH_TRANG, MUC_XAC_MINH, CHAN_HIEU_LUC, QUAN_HE } from './lib/registry.mjs';
-import { napDanhMuc, kiemDinhDang, kiemDanhMucCas, docCsv, docAnhXaAhtn, kiemAnhXaAhtn, docBieuThue } from './lib/danh-muc.mjs';
+import { napDanhMuc, kiemDinhDang, kiemPhuLucDaBaiBo, kiemDanhMucCas, docCsv, docAnhXaAhtn, kiemAnhXaAhtn, docBieuThue } from './lib/danh-muc.mjs';
 import { docChinhSachMoTa, kiemChinhSachMoTa } from './lib/chinh-sach-mo-ta.mjs';
 import { kiemTraSuaDoiDieu } from './lib/sua-doi-dieu.mjs';
 import { docXuatXuFta, kiemTraXuatXuFta } from './lib/xuat-xu-fta.mjs';
@@ -19,6 +19,30 @@ import { kiemTraLoaiHinhHaiQuan } from './lib/thuc-the-plhq.mjs';
 import { kiemTraKhoDreamDeXuat } from './lib/ngu-mo-plhq.mjs';
 
 const NGAY = /^\d{4}-\d{2}-\d{2}$/;
+const RE_KIRIN = /[\u0400-\u04FF]/u;
+
+function timKyTuKirin(val, pathStr, out = []) {
+  if (typeof val === 'string') {
+    const m = RE_KIRIN.exec(val);
+    if (m) {
+      const ch = m[0];
+      const code = `U+${ch.codePointAt(0).toString(16).toUpperCase().padStart(4, '0')}`;
+      out.push({ path: pathStr, ch, code });
+    }
+    return out;
+  }
+  if (Array.isArray(val)) {
+    for (let i = 0; i < val.length; i++) timKyTuKirin(val[i], `${pathStr}[${i}]`, out);
+    return out;
+  }
+  if (val && typeof val === 'object') {
+    for (const [k, v] of Object.entries(val)) {
+      if (k.startsWith('_')) continue;
+      timKyTuKirin(v, pathStr ? `${pathStr}.${k}` : k, out);
+    }
+  }
+  return out;
+}
 const TRUONG = new Set(['so_hieu', 'loai', 'ten', 'co_quan', 'ngay_ban_hanh', 'hieu_luc_tu', 'het_hieu_luc_tu',
   'tinh_trang', 'nhanh', 'quan_he', 'nguon', 'toan_van', 'trich_dan_trong_bieu_thue', 'xac_minh', 'ghi_chu', 'tu_khoa', 'so_hieu_khac', 'danh_muc_hs',
   'phu_luc_cua', 'danh_muc_thay_boi', 'danh_muc_khong_ma_hs',
@@ -40,6 +64,7 @@ export function kiemTra(so, opts = {}) {
   const checkKtstqAeo = opts.kiemKtstqAeo ?? (opts.root !== undefined);
   const checkLoaiHinh = opts.kiemLoaiHinh ?? (opts.root !== undefined);
   const checkDream = opts.kiemDream ?? (opts.root !== undefined);
+  const checkPhuLucBaiBo = opts.kiemPhuLucBaiBo ?? false;
   const loi = [];
   const canhBao = [];
   const L = (file, msg) => loi.push({ file, msg });
@@ -64,6 +89,9 @@ export function kiemTra(so, opts = {}) {
   for (const d of so.vanBan) {
     const f = d._file;
     if (!d || typeof d !== 'object') { L(f, 'không phải object'); continue; }
+    for (const kr of timKyTuKirin(d, '')) {
+      L(f, `trường "${kr.path}" chứa ký tự chữ Kirin "${kr.ch}" (${kr.code}) — phải dùng chữ Latin`);
+    }
     for (const k of Object.keys(d)) if (!k.startsWith('_') && !TRUONG.has(k)) W(f, `trường lạ "${k}"`);
     if (!d.so_hieu) L(f, 'thiếu so_hieu');
     if (d.so_hieu_khac != null && !Array.isArray(d.so_hieu_khac)) L(f, 'so_hieu_khac phải là danh sách');
@@ -226,7 +254,13 @@ export function kiemTra(so, opts = {}) {
       L(d._file, `danh_muc_hs.phien_ban_ahtn "${dm.phien_ban_ahtn}" không hợp lệ (AHTN_2017, AHTN_2022, AHTN_2028)`);
     }
   }
-  for (const it of napDanhMuc(so, root)) for (const msg of kiemDinhDang(it)) L(it.vanBan._file, msg);
+  const dsDanhMuc = napDanhMuc(so, root);
+  for (const it of dsDanhMuc) for (const msg of kiemDinhDang(it)) L(it.vanBan._file, msg);
+  if (checkPhuLucBaiBo) {
+    for (const v of kiemPhuLucDaBaiBo(so, dsDanhMuc, { today })) {
+      L(v.file, v.msg);
+    }
+  }
 
   // Mỗi tệp CSV trong danh-muc/: số cột mỗi dòng phải bằng header (chống lệch cột → điểm mù giả);
   // riêng *-cas.csv kiểm thêm lược đồ 11 cột cố định, định dạng + checksum mod-10 mã CAS và tổ hợp (phu_luc, muc, nhom).
@@ -380,7 +414,7 @@ export function kiemTra(so, opts = {}) {
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
-  const r = kiemTra(napSo(), { root: ROOT, kiemChinhSachMoTa: true, kiemAnhXaAhtn: true, kiemSuaDoiDieu: true, kiemFta: true, kiemPvtm: true, kiemThuTuc: true, kiemBienGioiShtt: true, kiemKtstqAeo: true, kiemLoaiHinh: true, kiemDream: true });
+  const r = kiemTra(napSo(), { root: ROOT, kiemChinhSachMoTa: true, kiemAnhXaAhtn: true, kiemSuaDoiDieu: true, kiemFta: true, kiemPvtm: true, kiemThuTuc: true, kiemBienGioiShtt: true, kiemKtstqAeo: true, kiemLoaiHinh: true, kiemDream: true, kiemPhuLucBaiBo: true });
   if (process.argv.includes('--json')) console.log(JSON.stringify(r, null, 2));
   else {
     for (const w of r.canhBao) console.log(`CẢNH BÁO ${w.file}: ${w.msg}`);

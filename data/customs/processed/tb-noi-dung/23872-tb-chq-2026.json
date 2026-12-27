@@ -1,0 +1,46 @@
+{
+  "so_hieu": "23872/TB-CHQ/2026",
+  "nhom_hs": null,
+  "ten_hang": "Digital Communication Module (DCM - Module giao tiếp kỹ thuật só)",
+  "dac_tinh": "Digital Communication Module (DCM - Module giao tiếp kỹ thuật số) có cấu tạo gồm: + Bản mạch in lắp ráp (PCBA - Printed Circuit Board Assembly), mã D§042 . Rev B. + Module xử lý và truyền thông tích hợp: Digi ConnectCore 6UL (model CC- WMX-JN7A-NE)-chip xử lý NXP ¡MX6UL ARM Cortex-A7 (@ 528 MHz, . tích hợp WIFi §02.11a/b/g/n/ac và Bluetooth 5, bộ nhớ NAND 1 GB, DDR3 I GB. + Khe cắm thẻ nhớ Micro-SD (lưu trữ đệm dữ liệu điều trị trong trường hợp mắt kết nối mạng). + Công Ethernet (RJ45) phục vụ cấu hình ban đầu qua kết nối có dây. + Connector Hirose 50 chân để kết nối cơ-điện với bảng mạch Isolation Connectivity của máy PrisMax (D8051). Đây là phương tiện kết nói vật lý duy nhất với thiết bị chủ. + Ảng-ten WIFI ngoài (ANT-DBI-RAF-RPS, Linx Technologies/TE Connectivity), gắn trên mặt sau thân máy PrisMax. + Các linh kiện thụ động: điện trở, tụ điện, cuộn. cảm, diode, bộ chuyên đổi ng + Module DCM được thiết kế chuyên biệt và chỉ tương thích duy nhất với dòng . máy lọc máu liên tục PrisMax của hãng Baxter/Vantive. Module không có bất kỳ công dụng độc lập nào và không thê hoạt động khi tách rời khỏi thiết bị y tế . chủ. + Chức năng WIFi của DCM chỉ là phương tiện kỹ thuật dùng cho mục đích giao tiếp, để chuyên tiếp dữ liệu điều trị lâm sàng từ máy lọc máu đến hệ thống lưu trữ hồ sơ bệnh án EMR. Sản phẩm này không phải thiết bị viễn thông thương mại hay thiết bị mạng đa năng. + DCM được phát triển và phê duyệt trong khuôn khổ quy trình phát triển thiết bị y tế của hãng Baxter/Vantive, tuân thủ IEC 62304 (phần mềm thiết bị y tế) . và IEC 60601-1 (thiết bị y tế điện). l+",
+  "ma_ket_luan_8_so": "85176259",
+  "ly_do": "thuộc nhóm 85.17 “Bộ điện thoại, kề cả điện thoại thông mình và điện thoại khác cho mạng di động tế bào hoặc mạng không dây khác; thiết bị khác để truyền hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác, kề cả các thiết bị viễn thông nói mạng hữu tuyến hoặc không dây (như loại sử dụng trong mạng nội bộ hoặc mạng điện rộng), trừ loại thiết bị truyền hoặc thu của nhóm 84. #8, 85.25, 85.27 hoặc 85.28”, phân nhóm “ - Thiết bị khác để phát hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác, kề cả thiết bị thông tin hữu tuyến hoặc không dây (như loại sử dụng trong mạng nội bộ hoặc mạng diện rộng)”, phân nhóm §517.62 “- - Máy thu, đôi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu khác, kề cả thiết bị chuyên mạch và thiết bị định tuyến ”, phần nhóm “- - - Thiết bị truyền dẫn khác kết hợp với thiết bị thu”, mã số 8517.62.59 \"- - - - Loại khác ” tại Danh mục hàng hóa xuất khâu, nhập khâu Việt Nam",
+  "don_vi_de_nghi": null,
+  "trang_thai": "ok",
+  "ly_do_khong_trich": null,
+  "canh_bao_ocr": true,
+  "nguon": {
+    "tep": "raw/download/files.customs.gov.vn/23872-tb-chq-2026.pdf",
+    "sha256": "4bb708833a71be208e9acb31708b86599466e784b67ad034ac24b3543815021b",
+    "bytes": 3131291,
+    "trang": 5,
+    "cach_lay_chu": "ocr",
+    "ocr": {
+      "dpi": 300,
+      "psm": 4,
+      "lang": "vie"
+    },
+    "so_hieu_trong_pdf": null,
+    "so_hieu_khop": null,
+    "nam_trong_pdf": 2014,
+    "canh_bao_nam": true,
+    "loi_he_thong": null
+  },
+  "trich_xuat_luc": "2026-12-23T16:27:34.728Z",
+  "doi_chieu_so": {
+    "tep_so": "registry/van-ban/23872-tb-chq-2026.yaml",
+    "so_hieu_so": "23872/TB-CHQ/2026",
+    "ngay_ban_hanh_so": "2026-11-04",
+    "ma_trong_so": [
+      "85176259"
+    ],
+    "ma_khop_so": true,
+    "sha256_khop_so": true,
+    "so_hieu_thay_o_dau": false,
+    "ngay_ky_so": "2026-11-05",
+    "ma_8_so_sau_chu_ma_so": [
+      "85176259"
+    ],
+    "ty_le_tu_mo_ta_so": 1
+  }
+}

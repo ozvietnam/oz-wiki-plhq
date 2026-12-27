@@ -1,0 +1,40 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 5575/TCHQ-GSQL
+so_hieu_khac:
+  - 5575/TCHQ-GSQL/2020
+loai: CONG_VAN
+ten: Về việc chứng từ chứng nhận xuất xứ hàng hóa trong Hiệp định EVFTA
+co_quan: TCHQ
+ngay_ban_hanh: '2020-08-21'
+hieu_luc_tu: '2020-08-21'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - xuat-xu-fta/quy-tac-xuat-xu
+  - xuat-xu-fta/hiep-dinh
+quan_he:
+  huong_dan:
+    - 11/2020/TT-BCT
+    - 38/2018/TT-BTC
+    - 62/2019/TT-BTC
+nguon:
+  - url: https://www.customs.gov.vn/index.jsp?pageId=3&id=57693&cid=1294
+    truy_cap: '2026-12-27'
+  - url: https://files.customs.gov.vn/CustomsCMS/TP_HO_CHI_MINH/2020/Web/Data/DocumentAttachments/Vanban_5575.pdf
+    truy_cap: '2026-12-27'
+toan_van:
+  - raw/download/files.customs.gov.vn/5575-tchq-gsql-2020.pdf
+  - raw/ocr/5575-tchq-gsql-2020.ocr.txt
+  - wiki/sources/5575-tchq-gsql-2020.md
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu PDF bản gốc trên Cổng Hải quan (id=57693, 2 trang, SHA-256 6c17e64b50c7b182038f2eb8dd7739b6a7b6fa6007d32d88ddc4e331303b757e, Phó Tổng cục trưởng Mai Xuân Thành ký ngày 21-08-2020) và OCR 2 trang (raw/ocr/5575-tchq-gsql-2020.ocr.txt): hướng dẫn triển khai cơ chế tự chứng nhận xuất xứ hệ thống REX của EU và ngưỡng <= 6.000 EUR trong Hiệp định EVFTA (theo điểm c khoản 1 Điều 19 Thông tư 11/2020/TT-BCT và thông báo Ares(2020) 1982973 của EC), thời điểm nộp C/O theo Điều 7 TT 38/2018/TT-BTC sửa tại TT 62/2019/TT-BTC. Chưa có văn bản riêng của Hải quan bãi bỏ trực tiếp; lưu ý 38/2018 + 62/2019 đã thay bởi TT 33/2023/TT-BTC (từ 15-07-2023) và 11/2020/TT-BCT đã thay bởi TT 14/2026/TT-BCT (từ 10-05-2026).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-27'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Đóng thẻ [miss] #1363: văn bản gốc của Hải quan hướng dẫn áp dụng mã REX và ngưỡng 6.000 EUR cho hàng EU nhập khẩu theo EVFTA (thông tư gốc nay kế thừa bởi 33/2023/TT-BTC và 14/2026/TT-BCT).'
+tu_khoa:
+  - evfta
+  - rex
+  - 6000-eur
+  - tu-chung-nhan-xuat-xu
+  - hai-quan

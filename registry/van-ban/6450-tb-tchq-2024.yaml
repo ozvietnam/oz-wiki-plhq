@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: XAC_DINH_TRUOC
 loai_phan_loai_can_cu: title_xac_dinh_truoc
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (1901.10.20)
+ten: 'Thông báo về kết quả xác định trước mã số (APTAMIL PROFUTURA CESARBIOTIK 2 - Thành phần, cấu tạo, công thức hóa học, hàm lượng tính trên trọng lượng: Sữa tách béo (sữa bò), Lactose (sữa bò), Sữa nguyên kem (sữa bò), Hỗn hợp dầu thực vật…, mã số 1901.10.20)'
 co_quan: TCHQ
 ngay_ban_hanh: '2024-01-01'
 hieu_luc_tu: '2024-01-01'
@@ -21,4 +21,5 @@ xac_minh:
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/tchq-6450-2024
     truy_cap: '2026-03-10'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-007.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

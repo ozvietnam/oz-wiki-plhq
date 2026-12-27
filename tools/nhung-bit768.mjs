@@ -74,10 +74,10 @@ function xayBanDoDieuNguonALocal(dieuKhoanDist, root) {
   const byCapDieu = new Map();
   for (const vb of dieuKhoanDist?.nguyen_van_nguon_a || []) {
     for (const dk of vb.dieu_khoan || []) {
-      const id = dk.id || idDieuKhoan(vb.slug, dk.dieu, dk.khoan, dk.diem);
+      const id = dk.id || idDieuKhoan(vb.slug, dk.dieu, dk.khoan, dk.diem, dk.phan);
       const rec = { ...dk, id, so_hieu: vb.so_hieu, slug: vb.slug, tinh_trang_vb: vb.tinh_trang };
       byId.set(id, rec);
-      const capDieu = idDieuKhoan(vb.slug, dk.dieu);
+      const capDieu = idDieuKhoan(vb.slug, dk.dieu, null, null, dk.phan);
       let arr = byCapDieu.get(capDieu);
       if (!arr) { arr = []; byCapDieu.set(capDieu, arr); }
       arr.push(rec);
@@ -87,8 +87,8 @@ function xayBanDoDieuNguonALocal(dieuKhoanDist, root) {
     const { fullBySlug } = docDieuKhoanDayDu(root);
     for (const [slug, clauses] of fullBySlug.entries()) {
       for (const c of clauses || []) {
-        const id = idDieuKhoan(slug, c.dieu, c.khoan ?? null, c.diem ?? null);
-        const existing = byId.get(id) || byCapDieu.get(idDieuKhoan(slug, c.dieu))?.[0];
+        const id = idDieuKhoan(slug, c.dieu, c.khoan ?? null, c.diem ?? null, c.phan ?? null);
+        const existing = byId.get(id) || byCapDieu.get(idDieuKhoan(slug, c.dieu, null, null, c.phan ?? null))?.[0];
         byId.set(id, {
           ...c,
           id,
@@ -278,6 +278,10 @@ function docPartialVecs(partialPath) {
   return map;
 }
 
+export function chuanHoaTenMoHinhMeta(model) {
+  return String(model || '').trim().replace(/^gpu-5060\//, '');
+}
+
 export async function chayNhungBit768({
   root = ROOT,
   outDir = join(ROOT, 'data', 'embed-bit768'),
@@ -337,8 +341,8 @@ export async function chayNhungBit768({
     try {
       const prevMeta = JSON.parse(readFileSync(metaPath, 'utf8'));
       const prevBin = readFileSync(binPath);
-      const prevModelBase = String(prevMeta?.model || '').replace(/^gpu-5060\//, '');
-      const curModelBase = String(model || '').replace(/^gpu-5060\//, '');
+      const prevModelBase = chuanHoaTenMoHinhMeta(prevMeta?.model);
+      const curModelBase = chuanHoaTenMoHinhMeta(model);
       if (
         prevMeta?.schema === BIT768_SCHEMA_VERSION
         && prevModelBase === curModelBase
@@ -358,7 +362,7 @@ export async function chayNhungBit768({
           && items.every((it, idx) => prevMeta.items[idx]?.id === it.id && prevMeta.items[idx]?.sha256 === it.sha256);
         if (identical) {
           if (resolvedKetQua) {
-            for (const it of items) ghiDongKetQua(resolvedKetQua, { id: it.id, status: 'skip', sha256: it.sha256 }, doneIds);
+            for (const it of items) ghiDongKetQua(resolvedKetQua, { id: it.id, status: 'skip', dat: true, sha256: it.sha256 }, doneIds);
           }
           rmSync(partialPath, { force: true });
           return {
@@ -397,7 +401,7 @@ export async function chayNhungBit768({
     if (resolvedKetQua) {
       for (const itemIdx of batchIdxList) {
         const it = items[itemIdx];
-        ghiDongKetQua(resolvedKetQua, { id: it.id, status: 'xong', sha256: it.sha256 }, doneIds);
+        ghiDongKetQua(resolvedKetQua, { id: it.id, status: 'xong', dat: true, sha256: it.sha256 }, doneIds);
       }
     }
   };
@@ -417,7 +421,7 @@ export async function chayNhungBit768({
             todoTexts.push(it.text);
           }
         } else if (resolvedKetQua) {
-          ghiDongKetQua(resolvedKetQua, { id: it.id, status: 'skip', sha256: it.sha256 }, doneIds);
+          ghiDongKetQua(resolvedKetQua, { id: it.id, status: 'skip', dat: true, sha256: it.sha256 }, doneIds);
         }
       });
       apiCalledItems = todoTexts.length;
@@ -518,7 +522,7 @@ export async function chayNhungBit768({
   const countWiki = items.filter((x) => x.loai === 'wiki_chunk').length;
   const metaOut = {
     schema: BIT768_SCHEMA_VERSION,
-    model,
+    model: chuanHoaTenMoHinhMeta(model),
     so_bit: SO_BIT,
     so_byte_moi_doan: SO_BYTE_MOI_DOAN,
     tong_muc: items.length,

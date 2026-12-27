@@ -44,7 +44,7 @@ Quy trình quản lý và kiểm tra chất lượng (KTCL) sản phẩm, hàng 
    - Cơ quan thực hiện kiểm tra NK (Điều 8 TT `36/2026/TT-BKHCN`): **Ủy ban Tiêu chuẩn Đo lường Chất lượng Quốc gia** đối với xăng, điêzen, nhiên liệu sinh học, LPG; **cơ quan chuyên môn về KH&CN thuộc UBND cấp tỉnh (Sở KH&CN)** đối với các hàng hóa rủi ro cao còn lại.
    - Thời hạn xử lý theo Điều 83 khoản 1 điểm b NĐ `37/2026/NĐ-CP`: `01` ngày làm việc (thông báo đáp ứng nếu đã có giấy chứng nhận), `07` ngày làm việc (bổ sung hồ sơ thiếu), tối đa `05` ngày làm việc (khắc phục sai nhãn).
 3. **Nếu thuộc Phụ lục II (Rủi ro trung bình — Mục I & II):** Không kiểm tra chất lượng tại khâu nhập khẩu; thực hiện **công bố hợp quy trước khi lưu thông trên thị trường** (Điều 82 khoản 1 NĐ `37/2026/NĐ-CP`; riêng ĐTDĐ/thiết bị đầu cuối Mục II.5 bắt buộc có chứng nhận hợp quy trước khi công bố).
-4. **Nếu thuộc Mục III (An toàn bức xạ và hạt nhân ở cả 2 Phụ lục):** Thực hiện giấy phép/quản lý chuyên ngành theo **pháp luật về năng lượng nguyên tử** (Điều 5 khoản 5 TT `36/2026/TT-BKHCN`).
+4. **Nếu thuộc Mục III (An toàn bức xạ và hạt nhân ở cả 2 Phụ lục):** Thực hiện giấy phép/quản lý chuyên ngành theo **pháp luật về năng lượng nguyên tử** (Điều 5 khoản 5 TT `36/2026/TT-BKHCN`), cụ thể theo [[sources/94-2025-qh15|Luật Năng lượng nguyên tử 94/2025/QH15]] và [[sources/332-2025-nd-cp|Nghị định 332/2025/NĐ-CP]] (hiệu lực `01/01/2026`: giấy phép XNK trước thông quan đối với vật liệu phóng xạ/thiết bị hạt nhân tại Điều 30; khai báo trong `10` ngày làm việc và giấy phép tiến hành công việc bức xạ đối với thiết bị bức xạ/X-quang tại Điều 49, 58 NĐ `332/2025/NĐ-CP`).
 
 ## Key sources
 
@@ -52,6 +52,8 @@ Quy trình quản lý và kiểm tra chất lượng (KTCL) sản phẩm, hàng 
 - [[sources/36-2026-tt-bkhcn-pl1]] — PL I (rủi ro cao: `155` dòng / `116` mã HS)
 - [[sources/36-2026-tt-bkhcn-pl2]] — PL II (rủi ro trung bình: `239` dòng / `159` mã HS)
 - [[sources/37-2026-nd-cp]] — khung 3 mức rủi ro và trình tự kiểm tra chất lượng hàng NK
+- [[sources/94-2025-qh15]] — Luật Năng lượng nguyên tử 2025 (khung Mục III an toàn bức xạ & hạt nhân từ `01/01/2026`)
+- [[sources/332-2025-nd-cp]] — NĐ `332/2025/NĐ-CP` quy định chi tiết cấp phép XNK & khai báo thiết bị bức xạ/X-quang
 
 ## Related concepts
 

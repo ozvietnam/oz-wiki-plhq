@@ -1,0 +1,46 @@
+{
+  "so_hieu": "16181/TB-CHQ/2026",
+  "nhom_hs": null,
+  "ten_hang": "Thiết bị chuyển mạch C9200L-24T-4G-E",
+  "dac_tinh": "Cisco Catalyst C9200L-24T-4G-E là một thiết bị chuyên mạch trong dòng sản phâm Catalyst 9200 Series, được thiết kế để kết nối các thiết bị trong một mạng cục bộ (LAN), hỗ trợ chuyển mạch Layer 2 (Chuyển mạch Ethernet) và Layer 3 (Định tuyến nội bộ). Thiết bị này được sử dụn chủ yêu trong các mạng ##DN##, máy in, máy chủ...) với nhau, đồng thời quản lý lưu lượng đữ liệu và đảm bảo an toàn cho mạng. Các thành phần của thiết bị bao gôm: Khung chassis 1 U: Thiết bị có thiết kế khung chassis dạng 1 U, giúp tiết kiệm không gian khi lắp đặt trong các tủ rack 19inch. Đây là dạng khung tiêu chuẩn cho các thiết bị chuyển mạch. Bộ xử lý (CPU): Bộ vi xử lý trung tâm giúp xử lý các tác vụ điều khiển và xử lý mạng như định tuyến tĩnh, cấu hình VLAN, kiêm soát và bảo mật. Bộ xử lý có tốc độ và hiệu suất cao để đảm bảo r Thiết bị chuyển mạch C9200L-24T-4G-E được thiết kế để phục vụ các môi trường mạng ##DN##, các văn phòng chỉ nhánh hoặc các cơ sở hạ tầng mạng yêu cầu chuyên mạch ê ôn định và bảo mật: Kết nối các thiết bị trong mạng một cách hiệu quả, kết nối có dây, qua cáp Ethernet trong hệ thống mạng LAN của ##DN##, nhà máy. Chuyên tiêp dữ liệu: Khi thiết bị mạng (máy tính, máy chủ, camera, thiết bị IoT...) gửi một gói dữ liệu, thiết bị chuyên mạch sẽ nhận và chuyền tiếp gói dữ liệu đó đến đúng thiết bị đích trong mạng, giúp các thiết bị trong mạng giao tiếp với nhau. Chia mạng thành các nhóm (VLAN) để dễ quản lý và bảo mật. Tăng tốc độ và mở rộng kết nói với các công quang SFP. C",
+  "ma_ket_luan_8_so": "85176249",
+  "ly_do": "thuộc nhóm 8§Š17 “Bộ điện thoại, kế cả điện thoại thông mình và điện thoại khác cho mạng di động tế bào hoặc mạng không dây khác; thiết bị khác để truyền hoặc nhận tiêng, hình ảnh hoặc đữ liệu khác, kể cả các thiết bị viễn thông nối mạng hữu tuyến hoặc không dây (như loại sử dụng trong mạng nội bộ hoặc mạng diện rộng), trừ loại thiết bị truyền hoặc thu của nhóm 84.43, 85.25, 85.27 hoặc 85.28.”, phân nhóm '- Thiết bị khác đề phát hoặc nhận tiếng, hình ảnh hoặc dữ liệu khác, kế cả thiết bị thông tin hữu tuyến hoặc không dây (như loại sử dụng trong mạng nội bộ hoặc mạng điện rộng) ”, phân nhóm 8517.62 “- - Máy thu, đổi và truyền hoặc tái tạo âm thanh, hình ảnh hoặc dạng dữ liệu khác, kể cả thiết bị chuyến mạch và thiết bị định tuyến ”, phân nhóm “- - - Thiết bị dùng cho hệ thống hữu tuyến sóng mang hoặc hệ thông hữu tuyến kỹ thuật số”, mã số 8517.62.49 “- - - - Loại khác ” tại Danh mục hàng hóa xuất khâu, nhập khâu Việt Nam",
+  "don_vi_de_nghi": null,
+  "trang_thai": "ok",
+  "ly_do_khong_trich": null,
+  "canh_bao_ocr": true,
+  "nguon": {
+    "tep": "raw/download/files.customs.gov.vn/16181-tb-chq-2026.pdf",
+    "sha256": "a3522a6db18569248cf64eb0fb1c1e4cf7ec846b43d758df24df74dfe1ea5ff2",
+    "bytes": 4080707,
+    "trang": 6,
+    "cach_lay_chu": "ocr",
+    "ocr": {
+      "dpi": 300,
+      "psm": 4,
+      "lang": "vie"
+    },
+    "so_hieu_trong_pdf": null,
+    "so_hieu_khop": null,
+    "nam_trong_pdf": null,
+    "canh_bao_nam": false,
+    "loi_he_thong": null
+  },
+  "trich_xuat_luc": "2026-12-23T16:27:30.757Z",
+  "doi_chieu_so": {
+    "tep_so": "registry/van-ban/16181-tb-chq-2026.yaml",
+    "so_hieu_so": "16181/TB-CHQ/2026",
+    "ngay_ban_hanh_so": "2026-05-13",
+    "ma_trong_so": [
+      "85176249"
+    ],
+    "ma_khop_so": true,
+    "sha256_khop_so": true,
+    "so_hieu_thay_o_dau": false,
+    "ngay_ky_so": "2026-05-13",
+    "ma_8_so_sau_chu_ma_so": [
+      "85176249"
+    ],
+    "ty_le_tu_mo_ta_so": 1
+  }
+}

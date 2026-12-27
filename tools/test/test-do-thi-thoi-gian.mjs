@@ -35,7 +35,7 @@ import { dungThuTucChuyenNganh } from '../lib/thu-tuc-chuyen-nganh.mjs';
 import { idDieuKhoan, LOP_DU_LIEU, tinhVanTay } from '../lib/van-tay.mjs';
 import { dungWikiDist } from '../lib/wiki-dist.mjs';
 import { dungXuatXuFta } from '../lib/xuat-xu-fta.mjs';
-import { chayTrichAnhXaSuaDoi, tachPhuLucDich, trichTuQuanHeRegistry } from '../trich-anh-xa-sua-doi.mjs';
+import { chayTrichAnhXaSuaDoi, tachPhuLucDich, trichTacDongVanBan, trichTuQuanHeRegistry } from '../trich-anh-xa-sua-doi.mjs';
 
 let pass = 0;
 let fail = 0;
@@ -850,6 +850,29 @@ check(
   && !ktTampered.hopLe
   && ktTampered.loi.some((m) => m.includes('không khớp với trich_dan')),
   JSON.stringify({ nb46: nb46NoDate.tong_canh, loiTampered: ktTampered.loi }),
+);
+
+// 38 [Hồi quy 163/2026]: Khoản liệt kê nhiều văn bản hết hiệu lực (: a) ... c) ... Điều 2, 20 184/2025; d) Điều 48 Nghị định này)
+// không gán nhầm Điều của văn bản khác hoặc "Nghị định này" lên văn bản ở điểm a) (105/2021/NĐ-CP)
+const vb163 = vbRichByKhoa.get(khoa('163/2026/NĐ-CP'));
+const cl163_d150_k3 = (fullBySlug.get('163-2026-nd-cp') || []).filter((c) => Number(c.dieu) === 150 && Number(c.khoan) === 3);
+const td163Check = (vb163 && cl163_d150_k3.length > 0)
+  ? trichTacDongVanBan(vb163, cl163_d150_k3, [
+    {
+      so_hieu: '105/2021/NĐ-CP',
+      khoa: khoa('105/2021/NĐ-CP'),
+      ten: vbRichByKhoa.get(khoa('105/2021/NĐ-CP'))?.ten || '',
+      loai_qh: 'bai_bo',
+      tu_ngay: '2026-07-01',
+      pham_vi: null,
+      can_cu: 'Điểm a khoản 3 Điều 150 Nghị định 163/2026/NĐ-CP',
+    },
+  ])
+  : [];
+check(
+  '[Hồi quy 163/2026] Không gán nhầm Điều 2/20 (184/2025) hoặc Điều 48 (Nghị định này) lên 105/2021/NĐ-CP ở danh sách bãi bỏ đa văn bản',
+  Boolean(vb163) && cl163_d150_k3.length === 1 && td163Check.length === 0,
+  JSON.stringify(td163Check),
 );
 
 assert.equal(fail, 0, `Có ${fail} ca kiểm thử thất bại`);

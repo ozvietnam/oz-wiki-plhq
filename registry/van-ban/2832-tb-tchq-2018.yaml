@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: KIEM_TRA_XAC_DINH_LAI
 loai_phan_loai_can_cu: proxy_ket_qua_phan_loai_title
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (7216.50.19)
+ten: 'Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Thép mỏ không - Thép không hợp kim hàm lượng carbon dưới 0,6% tính theo trọng lượng, cán nóng, dạng hình, chiều cao dưới 80mm. Kích cỡ mặt cắt ngang (rộng x dày x cao): (80 x 6 x 20)mm, mã số 7216.50.19)'
 co_quan: TCHQ
 ngay_ban_hanh: '2018-01-01'
 hieu_luc_tu: '2018-01-01'
@@ -21,4 +21,5 @@ xac_minh:
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/tchq-2832-2018
     truy_cap: '2015-01-30'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-087.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

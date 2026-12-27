@@ -541,5 +541,41 @@ check(
   }),
 );
 
+// (D17) Đồng bộ dk.phan ('quy-trinh') qua napTuKho không cần dk.id và truy vấn ngan_2 trả unit_eid có :p:quy-trinh
+const dkNoId117 = {
+  ...dk,
+  nguyen_van_nguon_a: (dk.nguyen_van_nguon_a || []).map((vb) => (vb.slug !== '117-qd-chq-2026'
+    ? vb
+    : { ...vb, dieu_khoan: (vb.dieu_khoan || []).map(({ id: _drop, ...rest }) => rest) })),
+};
+const ng17 = taoBoChiMucDoThiQuyPham();
+ng17.napTuKho({ so, dieuKhoanDist: dkNoId117 });
+const count117 = ng17.db.prepare("SELECT COUNT(*) AS c FROM legal_units WHERE doc_slug = '117-qd-chq-2026'").get()?.c || 0;
+ng17.close();
+const store17 = await taoKhoTraCuu({ root: ROOT, distDir: join(tmpdir(), `plhq-d17-${Date.now()}`) });
+const res117 = hoiPhapLuat(store17, 'Điều 1 Quy trình 117/QĐ-CHQ phạm vi điều chỉnh', {});
+const top117 = res117?.goi_bang_chung_quyet_dinh?.ngan_2_bang_chung_nguyen_van_nguon_a?.[0];
+check(
+  '(D17) 117-qd-chq-2026 giữ đủ 41 điều trong legal_units khi khuyết dk.id và hoiPhapLuat trả :p:quy-trinh',
+  count117 === 41
+    && top117?.unit_eid === 'vb:117-qd-chq-2026:d:1:p:quy-trinh'
+    && top117?.phan === 'quy-trinh',
+  JSON.stringify({ count117, top117 }),
+);
+
+// (D18) Thu hoạch 16g #257: điều sửa đổi nhiều điều (28/2017 Đ2) không lây nhãn thẩm quyền sang khoản phạt tiền (28/2017 Đ2.42 vẫn bắt TT_01 & tui_tien)
+const ng18 = taoBoChiMucDoThiQuyPham();
+ng18.napTuKho({ so, dieuKhoanDist: dk });
+const n28D2K42 = ng18.db.prepare("SELECT impact_flags, tui_tien_json FROM legal_norms WHERE norm_id = 'norm:28-2017-nd-cp:d2:k42'").get();
+const tt28D2K42 = n28D2K42 ? JSON.parse(n28D2K42.tui_tien_json) : null;
+ng18.close();
+check(
+  '(D18) Điều sửa đổi nhiều điều (28/2017 Đ2) không làm rơi túi tiền khoản sửa mức phạt (Đ2.42 giữ TT_01 1tr–10tr)',
+  Boolean((n28D2K42?.impact_flags || 0) & IMPACT_FLAGS.TT_01_PHAT_TIEN_TO_CHUC)
+    && tt28D2K42?.min_raw === 1000000
+    && tt28D2K42?.max_raw === 10000000,
+  JSON.stringify({ n28D2K42, tt28D2K42 }),
+);
+
 console.log(`\nHoàn tất test-norm-graph-mcp-pack-v2: PASS=${pass}, FAIL=${fail}`);
 if (fail > 0) process.exit(1);

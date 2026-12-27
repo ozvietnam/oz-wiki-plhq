@@ -36,10 +36,10 @@ function xayBanDoDieuNguonA(dieuKhoanDist, root = null) {
   const byCapDieu = new Map();
   for (const vb of dieuKhoanDist?.nguyen_van_nguon_a || []) {
     for (const dk of vb.dieu_khoan || []) {
-      const id = dk.id || idDieuKhoan(vb.slug, dk.dieu, dk.khoan, dk.diem);
+      const id = dk.id || idDieuKhoan(vb.slug, dk.dieu, dk.khoan, dk.diem, dk.phan);
       const rec = { ...dk, id, so_hieu: vb.so_hieu, slug: vb.slug, tinh_trang_vb: vb.tinh_trang };
       byId.set(id, rec);
-      const capDieu = idDieuKhoan(vb.slug, dk.dieu);
+      const capDieu = idDieuKhoan(vb.slug, dk.dieu, null, null, dk.phan);
       let arr = byCapDieu.get(capDieu);
       if (!arr) {
         arr = [];
@@ -52,8 +52,8 @@ function xayBanDoDieuNguonA(dieuKhoanDist, root = null) {
     const { fullBySlug } = docDieuKhoanDayDu(root);
     for (const [slug, clauses] of fullBySlug.entries()) {
       for (const c of clauses || []) {
-        const id = idDieuKhoan(slug, c.dieu, c.khoan ?? null, c.diem ?? null);
-        const existing = byId.get(id) || byCapDieu.get(idDieuKhoan(slug, c.dieu))?.[0];
+        const id = idDieuKhoan(slug, c.dieu, c.khoan ?? null, c.diem ?? null, c.phan ?? null);
+        const existing = byId.get(id) || byCapDieu.get(idDieuKhoan(slug, c.dieu, null, null, c.phan ?? null))?.[0];
         byId.set(id, {
           ...c,
           id,

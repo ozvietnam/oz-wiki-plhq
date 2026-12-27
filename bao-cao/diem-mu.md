@@ -1,32 +1,32 @@
-# Báo cáo điểm mù — 2026-12-22
+# Báo cáo điểm mù — 2026-12-27
 
-Tổng 3134 điểm: **17 cao**, 45 vừa, 3072 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3159 điểm: **22 cao**, 53 vừa, 3084 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
 | Nhóm | Mức | Số điểm | Luồng việc |
 |---|---|---|---|
-| Sắp hết hiệu lực (≤60 ngày) | Cao | 16 | `hieu-luc` |
-| Văn bản hướng dẫn mất gốc | Cao | 1 | `hieu-luc` |
-| Wiki nhắc văn bản chưa đăng ký | Vừa | 19 | `lien-ket-cheo` |
-| Sắp có hiệu lực (≤60 ngày) | Vừa | 18 | `doc-hieu` |
-| THIEU_VBHN | Vừa | 6 | `nap-lam-sach` |
+| Sắp hết hiệu lực (≤60 ngày) | Cao | 19 | `hieu-luc` |
+| Văn bản hướng dẫn mất gốc | Cao | 3 | `hieu-luc` |
+| Sắp có hiệu lực (≤60 ngày) | Vừa | 23 | `doc-hieu` |
+| Mã HS trong bảng không có trong biểu thuế | Vừa | 20 | `danh-muc-hs` |
+| THIEU_VBHN | Vừa | 8 | `nap-lam-sach` |
 | Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A | Vừa | 2 | `truy-vet-nguon` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
 | TB-TCHQ cá biệt chưa đối chiếu nguồn A | Thấp | 1367 | `tb-tchq` |
-| Mã HS AHTN cũ đã ánh xạ sang biểu thuế EN2022 | Thấp | 201 | `danh-muc-hs` |
-| Văn bản của cơ quan đã sáp nhập | Thấp | 39 | `do-tham` |
+| Mã HS AHTN cũ đã ánh xạ sang biểu thuế EN2022 | Thấp | 196 | `danh-muc-hs` |
+| Văn bản của cơ quan đã sáp nhập | Thấp | 45 | `do-tham` |
 | Hiệu lực chưa đối chiếu nguồn A | Thấp | 38 | `hieu-luc` |
 | Chưa có nguồn chính thống | Thấp | 34 | `truy-vet-nguon` |
 | Biểu thuế Tổng cục còn coi là hiện hành nhưng sổ ghi hết/tạm ngưng — cần văn bản thay | Thấp | 20 | `hieu-luc` |
-| Chưa có toàn văn | Thấp | 3 | `nap-lam-sach` |
+| Chưa có toàn văn | Thấp | 14 | `nap-lam-sach` |
 | HS_API đã chặn săn — chờ nguồn A / số hiệu đúng (không săn lặp) | Thấp | 3 | `hieu-luc` |
 
-## Sắp hết hiệu lực (≤60 ngày) (16)
+## Sắp hết hiệu lực (≤60 ngày) (19)
 
 - [ ] **03/2024/TT-BYT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 03/2024/TT-BYT.
+- [ ] **03/VBHN-BCT hết hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 03/VBHN-BCT.
 - [ ] **08/2017/TT-BNNPTNT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 08/2017/TT-BNNPTNT.
-- [ ] **08/2023/TT-BCT hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 08/2023/TT-BCT.
 - [ ] **11/2018/TT-BTTTT hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 11/2018/TT-BTTTT.
 - [ ] **12/2018/TT-BCT hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 12/2018/TT-BCT.
 - [ ] **16/2025/TT-BNNMT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 16/2025/TT-BNNMT.
@@ -35,45 +35,31 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **204/2025/QH15 hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 204/2025/QH15.
 - [ ] **22/2023/TT-BNNPTNT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 22/2023/TT-BNNPTNT.
 - [ ] **24/2018/TT-BNNPTNT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 24/2018/TT-BNNPTNT.
+- [ ] **24/2025/NĐ-CP hết hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 24/2025/NĐ-CP.
+- [ ] **26/2025/TT-BKHCN hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 26/2025/TT-BKHCN.
 - [ ] **26/2025/TT-BNNMT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 26/2025/TT-BNNMT.
 - [ ] **43/2026/NQ-CP hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 43/2026/NQ-CP.
 - [ ] **51/2019/NĐ-CP hết hiệu lực ngày 2027-01-05** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 51/2019/NĐ-CP.
 - [ ] **72/2026/NĐ-CP hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 72/2026/NĐ-CP.
 - [ ] **84/2025/TT-BNNMT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 84/2025/TT-BNNMT.
+- [ ] **98/2020/NĐ-CP hết hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 98/2020/NĐ-CP.
 
-## Văn bản hướng dẫn mất gốc (1)
+## Văn bản hướng dẫn mất gốc (3)
 
 - [ ] **05/2019/TT-BKHCN hướng dẫn văn bản đã hết hiệu lực (43/2017/NĐ-CP)** — Kiểm tra văn bản này còn được áp dụng không (thường hết hiệu lực theo văn bản gốc), hoặc đã có văn bản hướng dẫn mới.
+- [ ] **1604/TCHQ-GSQL hướng dẫn văn bản đã hết hiệu lực (38/2018/TT-BTC)** — Kiểm tra văn bản này còn được áp dụng không (thường hết hiệu lực theo văn bản gốc), hoặc đã có văn bản hướng dẫn mới.
+- [ ] **5575/TCHQ-GSQL hướng dẫn văn bản đã hết hiệu lực (11/2020/TT-BCT, 38/2018/TT-BTC, 62/2019/TT-BTC)** — Kiểm tra văn bản này còn được áp dụng không (thường hết hiệu lực theo văn bản gốc), hoặc đã có văn bản hướng dẫn mới.
 
-## Wiki nhắc văn bản chưa đăng ký (19)
-
-- [ ] **Wiki nhắc 38/2018/TT-BNNPTNT nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/cat-giam-thu-tuc-hanh-chinh-bnnmt.md, wiki/sources/22-2026-tt-bnnmt.md).
-- [ ] **Wiki nhắc 09/2025/TT-BNNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/cat-giam-thu-tuc-hanh-chinh-bnnmt.md, wiki/sources/22-2026-tt-bnnmt.md).
-- [ ] **Wiki nhắc 20/2026/TT-BNNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/cat-giam-thu-tuc-hanh-chinh-bnnmt.md, wiki/sources/22-2026-tt-bnnmt.md).
-- [ ] **Wiki nhắc 02/2022/TT-BTNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/concepts/cat-giam-thu-tuc-hanh-chinh-bnnmt.md, wiki/sources/22-2026-tt-bnnmt.md).
-- [ ] **Wiki nhắc 63/2025/QH15 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/211-2025-nd-cp.md).
-- [ ] **Wiki nhắc 86/2015/QH13 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/211-2025-nd-cp.md).
-- [ ] **Wiki nhắc 57/2024/QH14 nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/211-2025-nd-cp.md).
-- [ ] **Wiki nhắc 01/2021/TT-BNNPTNT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
-- [ ] **Wiki nhắc 17/2016/TT-BNNPTNT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
-- [ ] **Wiki nhắc 10/2024/TT-BNNPTNT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
-- [ ] **Wiki nhắc 43/2025/TT-BNNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
-- [ ] **Wiki nhắc 20/2016/TT-BTNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
-- [ ] **Wiki nhắc 23/2023/TT-BTNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
-- [ ] **Wiki nhắc 66/2025/TT-BNNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
-- [ ] **Wiki nhắc 24/2022/TT-BNNPTNT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
-- [ ] **Wiki nhắc 09/2026/TT-BNNMT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/22-2026-tt-bnnmt.md).
-- [ ] **Wiki nhắc 11/2012/TT-BTTTT nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/31-2015-tt-btttt.md).
-- [ ] **Wiki nhắc 18/2014/TT-NHNN nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/38-2018-tt-nhnn.md).
-- [ ] **Wiki nhắc 15/2017/TT-NHNN nhưng sổ chưa có** — Thêm vào sổ (wiki/sources/38-2018-tt-nhnn.md).
-
-## Sắp có hiệu lực (≤60 ngày) (18)
+## Sắp có hiệu lực (≤60 ngày) (23)
 
 - [ ] **154/2026/TT-BTC có hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
+- [ ] **16/2026/TT-BNG có hiệu lực ngày 2027-02-06** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **372/2026/NĐ-CP có hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **415/2026/NĐ-CP có hiệu lực ngày 2027-01-05** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **419/2026/NĐ-CP có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **439/2026/NĐ-CP có hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
+- [ ] **444/2026/NĐ-CP có hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
+- [ ] **448/2026/NĐ-CP có hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **45/2026/TT-BYT có hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **56/2026/TT-BYT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **59/2026/TT-BYT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
@@ -85,17 +71,44 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **68/2026/TT-BNNMT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **70/2026/TT-BNNMT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **71/2026/TT-BCT có hiệu lực ngày 2027-01-08** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
+- [ ] **71/2026/TT-BKHCN có hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **87/2026/TT-BXD có hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **88/2026/TT-BXD có hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
+- [ ] **89/2026/TT-BNNMT có hiệu lực ngày 2027-02-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 
-## THIEU_VBHN (6)
+## Mã HS trong bảng không có trong biểu thuế (20)
+
+- [ ] **01/2024/TT-BNNPTNT: mã 34021190 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]** — danh-muc/01-2024-tt-bnnptnt.csv dòng 2595 ("Alkyl benzene sulfonic acid") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
+- [ ] **01/2024/TT-BNNPTNT: mã 34021390 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]** — danh-muc/01-2024-tt-bnnptnt.csv dòng 2596 ("Alkyl phenoxy") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
+- [ ] **01/2024/TT-BNNPTNT: mã 28100000 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]** — danh-muc/01-2024-tt-bnnptnt.csv dòng 2603 ("Boric acid") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
+- [ ] **01/2024/TT-BNNPTNT: mã 29033990 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]** — danh-muc/01-2024-tt-bnnptnt.csv dòng 2604 ("Bromochlorodimethylhydantoin (Bromochloro-5,5- dimethylhydan") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
+- [ ] **01/2024/TT-BNNPTNT: mã 29121110 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]** — danh-muc/01-2024-tt-bnnptnt.csv dòng 2630 ("Formalin, Formaldehyde") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
+- [ ] **01/2024/TT-BNNPTNT: mã 34021390 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]** — danh-muc/01-2024-tt-bnnptnt.csv dòng 2640 ("Nonyl Phenol Ethoxylates") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
+- [ ] **01/2024/TT-BNNPTNT: mã 34021390 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]** — danh-muc/01-2024-tt-bnnptnt.csv dòng 2641 ("Nonyl Phenoxy Polyethoxy Etanol") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
+- [ ] **01/2024/TT-BNNPTNT: mã 34021390 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]** — danh-muc/01-2024-tt-bnnptnt.csv dòng 2648 ("Polysorbate 20") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
+- [ ] **01/2024/TT-BNNPTNT: mã 34021990 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]** — danh-muc/01-2024-tt-bnnptnt.csv dòng 2673 ("Sodium laureth sulfate") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
+- [ ] **01/2024/TT-BNNPTNT: mã 34021990 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]** — danh-muc/01-2024-tt-bnnptnt.csv dòng 2674 ("Sodium Lauryl Ether Sulfate") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
+- [ ] **01/2024/TT-BNNPTNT: mã 34021990 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]** — danh-muc/01-2024-tt-bnnptnt.csv dòng 2675 ("Sodium Lauryl sulfate") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
+- [ ] **01/2024/TT-BNNPTNT: mã 28391910 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]** — danh-muc/01-2024-tt-bnnptnt.csv dòng 2681 ("Sodium Silicate") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
+- [ ] **01/2024/TT-BNNPTNT: mã 38021000 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]** — danh-muc/01-2024-tt-bnnptnt.csv dòng 2687 ("Than hoạt tính") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
+- [ ] **01/2024/TT-BNNPTNT: mã 29313900 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]** — danh-muc/01-2024-tt-bnnptnt.csv dòng 3093 ("Nguyên liệu làm thuốc thú y: Nguyên liệu khác: Butaphosphan") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
+- [ ] **09/2024/TT-BYT: mã 29230090 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]** — danh-muc/09-2024-tt-byt.csv dòng 51 ("Hydroxyurea — Các dạng") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
+- [ ] **09/2024/TT-BYT: mã 29322100 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]** — danh-muc/09-2024-tt-byt.csv dòng 1320 ("Phenytoin — Các dạng") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
+- [ ] **09/2024/TT-BYT: mã 29239990 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]** — danh-muc/09-2024-tt-byt.csv dòng 1497 ("Tofisopam — Các dạng") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
+- [ ] **09/2024/TT-BYT: mã 30022090 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]** — danh-muc/09-2024-tt-byt.csv dòng 1654 ("Aminosalicylate natri — Các dạng") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
+- [ ] **16/2026/TT-BNV: mã 84188610 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]** — danh-muc/16-2026-tt-bnv.csv dòng 42 ("Hệ thống lạnh sử dụng môi chất lạnh nhóm B1; B2L; B2; B3; A2") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
+- [ ] **17/2023/TT-BNNPTNT: mã 03109200 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-17]** — danh-muc/17-2023-tt-bnnptnt.csv dòng 409 ("Cá sống: Cá sống khác: Cá chình (Anguilla ssp.) — Loài: Angu") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-17). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
+
+## THIEU_VBHN (8)
 
 - [ ] **12/2018/TT-BCT đã bị sửa đổi 4 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 12/2018/TT-BCT trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 12/2018/TT-BCT.
-- [ ] **15/2012/QH13 đã bị sửa đổi 4 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 15/2012/QH13 trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 15/2012/QH13.
+- [ ] **13/2016/TT-BNNPTNT đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 13/2016/TT-BNNPTNT trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 13/2016/TT-BNNPTNT.
 - [ ] **191/2015/TT-BTC đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 191/2015/TT-BTC trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 191/2015/TT-BTC.
 - [ ] **209/2013/NĐ-CP đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 209/2013/NĐ-CP trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 209/2013/NĐ-CP.
+- [ ] **24/2022/TT-BNNPTNT đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 24/2022/TT-BNNPTNT trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 24/2022/TT-BNNPTNT.
 - [ ] **37/2013/TT-BCT đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 37/2013/TT-BCT trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 37/2013/TT-BCT.
 - [ ] **57/2018/TT-BCT đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 57/2018/TT-BCT trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 57/2018/TT-BCT.
+- [ ] **61/2020/QH14 đã bị sửa đổi 4 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 61/2020/QH14 trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 61/2020/QH14.
 
 ## Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A (2)
 
@@ -190,51 +203,51 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **1049/TB-TCHQ/2019: TB-TCHQ tình trạng "CHUA_XAC_MINH" chưa đối chiếu nguồn A** — Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.
 - … và 1327 điểm khác (xem bao-cao/diem-mu.json)
 
-## Mã HS AHTN cũ đã ánh xạ sang biểu thuế EN2022 (201)
+## Mã HS AHTN cũ đã ánh xạ sang biểu thuế EN2022 (196)
 
-- [ ] **01/2024/TT-BNNPTNT: mã 03034900 (AHTN cũ) → đã ánh xạ sang 03034910 (tu_dong_6s)** — danh-muc/01-2024-tt-bnnptnt.csv dòng 441 ("Cá, đông lạnh, trừ phi-lê cá (fillets) và các loại thịt cá k"). Đã ánh xạ sang hs_moi: 03034910 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **01/2024/TT-BNNPTNT: mã 44129990 (AHTN cũ) → đã ánh xạ sang 44129900 (tu_dong_6s)** — danh-muc/01-2024-tt-bnnptnt.csv dòng 3035 ("Gỗ dán, tấm gỗ dán veneer và các loại gỗ ghép tương tự: - Lo"). Đã ánh xạ sang hs_moi: 44129900 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **01/2024/TT-BNNPTNT: mã 44140000 (AHTN cũ) → đã ánh xạ sang 44141000 (don_le)** — danh-muc/01-2024-tt-bnnptnt.csv dòng 3037 ("Khung tranh, khung ảnh, khung gương bằng gỗ hoặc các sản phẩ"). Đã ánh xạ sang hs_moi: 44141000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **08/2023/TT-BCT: mã 40199999 (AHTN cũ) → đã ánh xạ sang 40169999 (don_le)** — danh-muc/08-2023-tt-bct.csv dòng 10 ("Các sản phẩm khác bằng cao su lưu hóa trừ cao su cứng: - Loạ"). Đã ánh xạ sang hs_moi: 40169999 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **08/2023/TT-BCT: mã 85392292 (AHTN cũ) → đã ánh xạ sang 85392299 (tu_dong_6s)** — danh-muc/08-2023-tt-bct.csv dòng 154 ("Bóng đèn dây tóc hoặc bóng đèn phóng điện, kể cả đèn pha gắn"). Đã ánh xạ sang hs_moi: 85392299 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **08/2023/TT-BCT: mã 40151900 (AHTN cũ) → đã ánh xạ sang 401519 (tach_en2022_6s)** — danh-muc/08-2023-tt-bct.csv dòng 220 ("Sản phẩm may mặc và đồ phụ trợ may mặc (kể cả găng tay, găng"). Đã ánh xạ sang hs_moi: 401519 (loai: tach_en2022_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 29230090 (AHTN cũ) → đã ánh xạ sang 29224900 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 51 ("Hydroxyurea"). Đã ánh xạ sang hs_moi: 29224900 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 33043900 (AHTN cũ) → đã ánh xạ sang 33049990 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 401 ("19 Nor-testosterone (tên gọi khác là Nandrolone)"). Đã ánh xạ sang hs_moi: 33049990 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 33042091 (AHTN cũ) → đã ánh xạ sang 33042000 (tu_dong_6s)** — danh-muc/09-2024-tt-byt.csv dòng 402 ("Amifloxacin (Dạng uống hoặc dạng mỡ)"). Đã ánh xạ sang hs_moi: 33042000 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 33042099 (AHTN cũ) → đã ánh xạ sang 33042000 (tu_dong_6s)** — danh-muc/09-2024-tt-byt.csv dòng 403 ("Amifloxacin (Các dạng khác)"). Đã ánh xạ sang hs_moi: 33042000 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 33049099 (AHTN cũ) → đã ánh xạ sang 33049990 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 404 ("Azathioprine"). Đã ánh xạ sang hs_moi: 33049990 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 33049099 (AHTN cũ) → đã ánh xạ sang 33049990 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 437 ("Nifuratel"). Đã ánh xạ sang hs_moi: 33049990 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 39042099 (AHTN cũ) → đã ánh xạ sang 39041099 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 446 ("Norvancomycin (Các dạng khác)"). Đã ánh xạ sang hs_moi: 39041099 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 29339090 (AHTN cũ) → đã ánh xạ sang 29331100 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 810 ("Fluconazole"). Đã ánh xạ sang hs_moi: 29331100 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 35101090 (AHTN cũ) → đã ánh xạ sang 35069900 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 877 ("Hydroxyethyl Starch"). Đã ánh xạ sang hs_moi: 35069900 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 29329990 (AHTN cũ) → đã ánh xạ sang 29329900 (tu_dong_6s)** — danh-muc/09-2024-tt-byt.csv dòng 904 ("Isosorbide"). Đã ánh xạ sang hs_moi: 29329900 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 29329990 (AHTN cũ) → đã ánh xạ sang 29329900 (tu_dong_6s)** — danh-muc/09-2024-tt-byt.csv dòng 905 ("Isosorbide 5 Mononitrate"). Đã ánh xạ sang hs_moi: 29329900 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 29329990 (AHTN cũ) → đã ánh xạ sang 29329900 (tu_dong_6s)** — danh-muc/09-2024-tt-byt.csv dòng 906 ("Isosorbide Dinitrate"). Đã ánh xạ sang hs_moi: 29329900 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 29224990 (AHTN cũ) → đã ánh xạ sang 29224900 (tu_dong_6s)** — danh-muc/09-2024-tt-byt.csv dòng 939 ("L-ornithin L-aspartat"). Đã ánh xạ sang hs_moi: 29224900 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 29224990 (AHTN cũ) → đã ánh xạ sang 29224900 (tu_dong_6s)** — danh-muc/09-2024-tt-byt.csv dòng 943 ("L-Phenylalanine"). Đã ánh xạ sang hs_moi: 29224900 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 29224990 (AHTN cũ) → đã ánh xạ sang 29224900 (tu_dong_6s)** — danh-muc/09-2024-tt-byt.csv dòng 950 ("Mefenamic Acid"). Đã ánh xạ sang hs_moi: 29224900 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 29352100 (AHTN cũ) → đã ánh xạ sang 29351000 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 997 ("Retinyl acetat"). Đã ánh xạ sang hs_moi: 29351000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 29352300 (AHTN cũ) → đã ánh xạ sang 29351000 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 999 ("Riboflavin"). Đã ánh xạ sang hs_moi: 29351000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 28389000 (AHTN cũ) → đã ánh xạ sang 29389000 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 1030 ("Sennosides"). Đã ánh xạ sang hs_moi: 29389000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 29329990 (AHTN cũ) → đã ánh xạ sang 29329900 (tu_dong_6s)** — danh-muc/09-2024-tt-byt.csv dòng 1035 ("Silymarin"). Đã ánh xạ sang hs_moi: 29329900 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 29339900 (AHTN cũ) → đã ánh xạ sang 29339910 (tu_dong_6s)** — danh-muc/09-2024-tt-byt.csv dòng 1057 ("Sulbutiamine"). Đã ánh xạ sang hs_moi: 29339910 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 29239990 (AHTN cũ) → đã ánh xạ sang 29224900 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 1106 ("Tofisopam"). Đã ánh xạ sang hs_moi: 29224900 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 29352800 (AHTN cũ) → đã ánh xạ sang 29351000 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 1151 ("Vitamin E (tocoferol)"). Đã ánh xạ sang hs_moi: 29351000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 29352900 (AHTN cũ) → đã ánh xạ sang 29351000 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 1152 ("Vitamin H (Biotine)"). Đã ánh xạ sang hs_moi: 29351000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 29352900 (AHTN cũ) → đã ánh xạ sang 29351000 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 1153 ("Vitamin K"). Đã ánh xạ sang hs_moi: 29351000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 29352900 (AHTN cũ) → đã ánh xạ sang 29351000 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 1154 ("Vitamin PP (Nicotinamid)"). Đã ánh xạ sang hs_moi: 29351000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 30349099 (AHTN cũ) → đã ánh xạ sang 30049099 (loi_danh_may_3034)** — danh-muc/09-2024-tt-byt.csv dòng 1224 ("Alcal polyvinyl"). Đã ánh xạ sang hs_moi: 30049099 (loai: loi_danh_may_3034) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 30022090 (AHTN cũ) → đã ánh xạ sang 30021210 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 1256 ("Aminosalicylate natri"). Đã ánh xạ sang hs_moi: 30021210 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 30349099 (AHTN cũ) → đã ánh xạ sang 30049099 (loi_danh_may_3034)** — danh-muc/09-2024-tt-byt.csv dòng 1316 ("Benzyl benzoate"). Đã ánh xạ sang hs_moi: 30049099 (loai: loi_danh_may_3034) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 30344951 (AHTN cũ) → đã ánh xạ sang 30044919 (loi_danh_may_3034)** — danh-muc/09-2024-tt-byt.csv dòng 1317 ("Berberin (Dạng uống)"). Đã ánh xạ sang hs_moi: 30044919 (loai: loi_danh_may_3034) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 30344959 (AHTN cũ) → đã ánh xạ sang 30044919 (loi_danh_may_3034)** — danh-muc/09-2024-tt-byt.csv dòng 1318 ("Berberin (Dạng khác)"). Đã ánh xạ sang hs_moi: 30044919 (loai: loi_danh_may_3034) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 30349099 (AHTN cũ) → đã ánh xạ sang 30049099 (loi_danh_may_3034)** — danh-muc/09-2024-tt-byt.csv dòng 1319 ("Betahistine"). Đã ánh xạ sang hs_moi: 30049099 (loai: loi_danh_may_3034) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 30343290 (AHTN cũ) → đã ánh xạ sang 30043210 (loi_danh_may_3034)** — danh-muc/09-2024-tt-byt.csv dòng 1320 ("Betamethasone"). Đã ánh xạ sang hs_moi: 30043210 (loai: loi_danh_may_3034) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 33045099 (AHTN cũ) → đã ánh xạ sang 33049990 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 1389 ("Calcifediol"). Đã ánh xạ sang hs_moi: 33049990 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- [ ] **09/2024/TT-BYT: mã 33045099 (AHTN cũ) → đã ánh xạ sang 33049990 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 1390 ("Calcipotriol"). Đã ánh xạ sang hs_moi: 33049990 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
-- … và 161 điểm khác (xem bao-cao/diem-mu.json)
+- [ ] **01/2024/TT-BNNPTNT: mã 03034900 (AHTN cũ) → đã ánh xạ sang 030349 (tach_en2022_6s)** — danh-muc/01-2024-tt-bnnptnt.csv dòng 492 ("Cá, đông lạnh, trừ phi-lê cá (fillets) và các loại thịt cá k"). Đã ánh xạ sang hs_moi: 030349 (loai: tach_en2022_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **01/2024/TT-BNNPTNT: mã 44129990 (AHTN cũ) → đã ánh xạ sang 44129900 (tu_dong_6s)** — danh-muc/01-2024-tt-bnnptnt.csv dòng 3461 ("Gỗ dán, tấm gỗ dán veneer và các loại gỗ ghép tương tự: Loại"). Đã ánh xạ sang hs_moi: 44129900 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **01/2024/TT-BNNPTNT: mã 44140000 (AHTN cũ) → đã ánh xạ sang 4414 (tach_en2022_4s)** — danh-muc/01-2024-tt-bnnptnt.csv dòng 3463 ("Khung tranh, khung ảnh, khung gương bằng gỗ hoặc các sản phẩ"). Đã ánh xạ sang hs_moi: 4414 (loai: tach_en2022_4s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **01/2024/TT-BNNPTNT: mã 03034900 (AHTN cũ) → đã ánh xạ sang 030349 (tach_en2022_6s)** — danh-muc/01-2024-tt-bnnptnt.csv dòng 4348 ("Cá, đông lạnh, trừ phi-lê cá (fillets) và các loại thịt cá k"). Đã ánh xạ sang hs_moi: 030349 (loai: tach_en2022_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **01/2024/TT-BNNPTNT: mã 03034900 (AHTN cũ) → đã ánh xạ sang 030349 (tach_en2022_6s)** — danh-muc/01-2024-tt-bnnptnt.csv dòng 4349 ("Cá, đông lạnh, trừ phi-lê cá (fillets) và các loại thịt cá k"). Đã ánh xạ sang hs_moi: 030349 (loai: tach_en2022_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 33043900 (AHTN cũ) → đã ánh xạ sang 30043900 (loi_danh_may_3304)** — danh-muc/09-2024-tt-byt.csv dòng 401 ("19 Nor-testosterone (tên gọi khác là Nandrolone) — Các dạng"). Đã ánh xạ sang hs_moi: 30043900 (loai: loi_danh_may_3304) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 33042091 (AHTN cũ) → đã ánh xạ sang 30042091 (loi_danh_may_3304)** — danh-muc/09-2024-tt-byt.csv dòng 402 ("Amifloxacin — Dạng uống hoặc dạng mỡ"). Đã ánh xạ sang hs_moi: 30042091 (loai: loi_danh_may_3304) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 33042099 (AHTN cũ) → đã ánh xạ sang 30042099 (loi_danh_may_3304)** — danh-muc/09-2024-tt-byt.csv dòng 403 ("Amifloxacin — Các dạng khác"). Đã ánh xạ sang hs_moi: 30042099 (loai: loi_danh_may_3304) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 33049099 (AHTN cũ) → đã ánh xạ sang 30049099 (loi_danh_may_3304)** — danh-muc/09-2024-tt-byt.csv dòng 404 ("Azathioprine — Các dạng"). Đã ánh xạ sang hs_moi: 30049099 (loai: loi_danh_may_3304) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 33042099 (AHTN cũ) → đã ánh xạ sang 30042099 (loi_danh_may_3304)** — danh-muc/09-2024-tt-byt.csv dòng 452 ("Nadifloxacin — Các dạng khác"). Đã ánh xạ sang hs_moi: 30042099 (loai: loi_danh_may_3304) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 33049099 (AHTN cũ) → đã ánh xạ sang 30049099 (loi_danh_may_3304)** — danh-muc/09-2024-tt-byt.csv dòng 453 ("Nifuratel — Các dạng"). Đã ánh xạ sang hs_moi: 30049099 (loai: loi_danh_may_3304) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 39042099 (AHTN cũ) → đã ánh xạ sang 30042099 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 466 ("Norvancomycin — Các dạng khác"). Đã ánh xạ sang hs_moi: 30042099 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 29329990 (AHTN cũ) → đã ánh xạ sang 29329900 (tu_dong_6s)** — danh-muc/09-2024-tt-byt.csv dòng 664 ("Artemether — Các dạng"). Đã ánh xạ sang hs_moi: 29329900 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 29329990 (AHTN cũ) → đã ánh xạ sang 29329900 (tu_dong_6s)** — danh-muc/09-2024-tt-byt.csv dòng 665 ("Artemisinin — Các dạng"). Đã ánh xạ sang hs_moi: 29329900 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 29329990 (AHTN cũ) → đã ánh xạ sang 29329900 (tu_dong_6s)** — danh-muc/09-2024-tt-byt.csv dòng 666 ("Artesunat — Các dạng"). Đã ánh xạ sang hs_moi: 29329900 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 29329990 (AHTN cũ) → đã ánh xạ sang 29329900 (tu_dong_6s)** — danh-muc/09-2024-tt-byt.csv dòng 695 ("Benzbromarone — Các dạng"). Đã ánh xạ sang hs_moi: 29329900 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 29339090 (AHTN cũ) → đã ánh xạ sang 29339990 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 976 ("Fluconazole — Các dạng"). Đã ánh xạ sang hs_moi: 29339990 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 35101090 (AHTN cũ) → đã ánh xạ sang 35051090 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 1044 ("Hydroxyethyl Starch — Các dạng"). Đã ánh xạ sang hs_moi: 35051090 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 29329990 (AHTN cũ) → đã ánh xạ sang 29329900 (tu_dong_6s)** — danh-muc/09-2024-tt-byt.csv dòng 1073 ("Isosorbide — Các dạng"). Đã ánh xạ sang hs_moi: 29329900 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 29329990 (AHTN cũ) → đã ánh xạ sang 29329900 (tu_dong_6s)** — danh-muc/09-2024-tt-byt.csv dòng 1074 ("Isosorbide 5 Mononitrate — Các dạng"). Đã ánh xạ sang hs_moi: 29329900 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 29329990 (AHTN cũ) → đã ánh xạ sang 29329900 (tu_dong_6s)** — danh-muc/09-2024-tt-byt.csv dòng 1075 ("Isosorbide Dinitrate — Các dạng"). Đã ánh xạ sang hs_moi: 29329900 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 29224990 (AHTN cũ) → đã ánh xạ sang 29224900 (tu_dong_6s)** — danh-muc/09-2024-tt-byt.csv dòng 1145 ("L-ornithin L-aspartat — Các dạng"). Đã ánh xạ sang hs_moi: 29224900 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 29224990 (AHTN cũ) → đã ánh xạ sang 29224900 (tu_dong_6s)** — danh-muc/09-2024-tt-byt.csv dòng 1151 ("L-Phenylalanine — Các dạng"). Đã ánh xạ sang hs_moi: 29224900 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 29224990 (AHTN cũ) → đã ánh xạ sang 29224900 (tu_dong_6s)** — danh-muc/09-2024-tt-byt.csv dòng 1175 ("Mefenamic Acid — Các dạng"). Đã ánh xạ sang hs_moi: 29224900 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 29352100 (AHTN cũ) → đã ánh xạ sang 29362100 (loi_danh_may_2935)** — danh-muc/09-2024-tt-byt.csv dòng 1387 ("Retinyl acetat — Các dạng"). Đã ánh xạ sang hs_moi: 29362100 (loai: loi_danh_may_2935) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 29352300 (AHTN cũ) → đã ánh xạ sang 29362300 (loi_danh_may_2935)** — danh-muc/09-2024-tt-byt.csv dòng 1389 ("Riboflavin — Các dạng"). Đã ánh xạ sang hs_moi: 29362300 (loai: loi_danh_may_2935) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 28389000 (AHTN cũ) → đã ánh xạ sang 29389000 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 1421 ("Sennosides — Các dạng"). Đã ánh xạ sang hs_moi: 29389000 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 29329990 (AHTN cũ) → đã ánh xạ sang 29329900 (tu_dong_6s)** — danh-muc/09-2024-tt-byt.csv dòng 1426 ("Silymarin — Các dạng"). Đã ánh xạ sang hs_moi: 29329900 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 29339900 (AHTN cũ) → đã ánh xạ sang 29339990 (don_le)** — danh-muc/09-2024-tt-byt.csv dòng 1448 ("Sulbutiamine — Các dạng"). Đã ánh xạ sang hs_moi: 29339990 (loai: don_le) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 29352800 (AHTN cũ) → đã ánh xạ sang 29362800 (loi_danh_may_2935)** — danh-muc/09-2024-tt-byt.csv dòng 1544 ("Vitamin E (tocoferol) — Các dạng"). Đã ánh xạ sang hs_moi: 29362800 (loai: loi_danh_may_2935) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 29352900 (AHTN cũ) → đã ánh xạ sang 29362900 (loi_danh_may_2935)** — danh-muc/09-2024-tt-byt.csv dòng 1545 ("Vitamin H (Biotine) — Các dạng"). Đã ánh xạ sang hs_moi: 29362900 (loai: loi_danh_may_2935) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 29352900 (AHTN cũ) → đã ánh xạ sang 29362900 (loi_danh_may_2935)** — danh-muc/09-2024-tt-byt.csv dòng 1546 ("Vitamin K — Các dạng"). Đã ánh xạ sang hs_moi: 29362900 (loai: loi_danh_may_2935) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 29352900 (AHTN cũ) → đã ánh xạ sang 29362900 (loi_danh_may_2935)** — danh-muc/09-2024-tt-byt.csv dòng 1547 ("Vitamin PP (Nicotinamid) — Các dạng"). Đã ánh xạ sang hs_moi: 29362900 (loai: loi_danh_may_2935) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 30349099 (AHTN cũ) → đã ánh xạ sang 30049099 (loi_danh_may_3034)** — danh-muc/09-2024-tt-byt.csv dòng 1621 ("Alcal polyvinyl — Các dạng"). Đã ánh xạ sang hs_moi: 30049099 (loai: loi_danh_may_3034) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 30349099 (AHTN cũ) → đã ánh xạ sang 30049099 (loi_danh_may_3034)** — danh-muc/09-2024-tt-byt.csv dòng 1725 ("Benzyl benzoate — Các dạng"). Đã ánh xạ sang hs_moi: 30049099 (loai: loi_danh_may_3034) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 30344951 (AHTN cũ) → đã ánh xạ sang 30044951 (loi_danh_may_3034)** — danh-muc/09-2024-tt-byt.csv dòng 1726 ("Berberin — Dạng uống"). Đã ánh xạ sang hs_moi: 30044951 (loai: loi_danh_may_3034) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 30344959 (AHTN cũ) → đã ánh xạ sang 30044959 (loi_danh_may_3034)** — danh-muc/09-2024-tt-byt.csv dòng 1727 ("Berberin — Dạng khác"). Đã ánh xạ sang hs_moi: 30044959 (loai: loi_danh_may_3034) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 30349099 (AHTN cũ) → đã ánh xạ sang 30049099 (loi_danh_may_3034)** — danh-muc/09-2024-tt-byt.csv dòng 1728 ("Betahistine — Các dạng"). Đã ánh xạ sang hs_moi: 30049099 (loai: loi_danh_may_3034) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 30343290 (AHTN cũ) → đã ánh xạ sang 30043290 (loi_danh_may_3034)** — danh-muc/09-2024-tt-byt.csv dòng 1729 ("Betamethasone — Các dạng"). Đã ánh xạ sang hs_moi: 30043290 (loai: loi_danh_may_3034) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- [ ] **09/2024/TT-BYT: mã 33045099 (AHTN cũ) → đã ánh xạ sang 30045099 (loi_danh_may_3304)** — danh-muc/09-2024-tt-byt.csv dòng 1804 ("Calcifediol — Các dạng"). Đã ánh xạ sang hs_moi: 30045099 (loai: loi_danh_may_3304) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.
+- … và 156 điểm khác (xem bao-cao/diem-mu.json)
 
-## Văn bản của cơ quan đã sáp nhập (39)
+## Văn bản của cơ quan đã sáp nhập (45)
 
 - [ ] **03/2024/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
 - [ ] **04/2023/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
@@ -242,6 +255,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **07/2018/TT-BGTVT (Bộ Giao thông vận tải) còn ghi hiệu lực — cơ quan đã sáp nhập vào BXD** — Kiểm tra BXD đã ban hành văn bản thay thế chưa.
 - [ ] **07/VBHN-BTTTT (Bộ Thông tin và Truyền thông) còn ghi hiệu lực — cơ quan đã sáp nhập vào BKHCN** — Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.
 - [ ] **08/2017/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
+- [ ] **08/2021/TT-BTTTT (Bộ Thông tin và Truyền thông) còn ghi hiệu lực — cơ quan đã sáp nhập vào BKHCN** — Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.
 - [ ] **08/VBHN-BTTTT (Bộ Thông tin và Truyền thông) còn ghi hiệu lực — cơ quan đã sáp nhập vào BKHCN** — Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.
 - [ ] **09/VBHN-BTTTT (Bộ Thông tin và Truyền thông) còn ghi hiệu lực — cơ quan đã sáp nhập vào BKHCN** — Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.
 - [ ] **10/2022/TT-BTTTT (Bộ Thông tin và Truyền thông) còn ghi hiệu lực — cơ quan đã sáp nhập vào BKHCN** — Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.
@@ -251,9 +265,11 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **1340/BTNMT-KSONMT (Bộ Tài nguyên và Môi trường) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
 - [ ] **1357/QĐ-TCHQ (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
 - [ ] **139/TXNK-CST (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
+- [ ] **15/2020/TT-BTTTT (Bộ Thông tin và Truyền thông) còn ghi hiệu lực — cơ quan đã sáp nhập vào BKHCN** — Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.
 - [ ] **15/2023/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
 - [ ] **1586/TXNK-TGHQ (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
 - [ ] **16/2022/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
+- [ ] **1604/TCHQ-GSQL (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
 - [ ] **1647/QĐ-TCHQ (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
 - [ ] **17/2023/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
 - [ ] **1798/TCHQ-GSQL (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
@@ -262,6 +278,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **185/GSQL-GQ4 (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
 - [ ] **2079/QĐ-TCHQ (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
 - [ ] **2135/TXNK-TGHQ (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
+- [ ] **23/2023/TT-BTNMT (Bộ Tài nguyên và Môi trường) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
 - [ ] **24/2018/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
 - [ ] **2538/QĐ-TCHQ (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
 - [ ] **30/2016/TT-BGTVT (Bộ Giao thông vận tải) còn ghi hiệu lực — cơ quan đã sáp nhập vào BXD** — Kiểm tra BXD đã ban hành văn bản thay thế chưa.
@@ -271,10 +288,8 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **438/TCHQ-TXNK (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
 - [ ] **51/VBHN-BGTVT (Bộ Giao thông vận tải) còn ghi hiệu lực — cơ quan đã sáp nhập vào BXD** — Kiểm tra BXD đã ban hành văn bản thay thế chưa.
 - [ ] **544/TCHQ-TXNK (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
-- [ ] **6156/TCHQ-GSQL (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
-- [ ] **778/QĐ-BNN-TT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT** — Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.
-- [ ] **787/TCHQ-TXNK (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
-- [ ] **969/HQHCM-TXNK (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
+- [ ] **5575/TCHQ-GSQL (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ** — Kiểm tra CHQ đã ban hành văn bản thay thế chưa.
+- … và 5 điểm khác (xem bao-cao/diem-mu.json)
 
 ## Hiệu lực chưa đối chiếu nguồn A (38)
 
@@ -377,10 +392,21 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **Biểu thuế bieu-thue@2026.04.05 còn dẫn 2491/QĐ-BCT nhưng sổ ghi HET_HIEU_LUC** — văn bản hiện hành của biểu/danh mục — Áp thuế chống bán phá giá đối với Một số sản phẩm ván sợi gỗ (TH, CN). Sổ ghi bị thay bởi 121/QĐ-BCT (đã đối chiếu nguồn A) — phần sổ đã xong; lệch còn lại nằm ở bản chụp biểu của Tổng cục, cầu nối hs-code-api báo khi sổ đổi.
 - [ ] **Biểu thuế bieu-thue@2026.04.05 còn dẫn 41/2022/TT-BCT nhưng sổ ghi HET_HIEU_LUC** — văn bản hiện hành của biểu/danh mục — Quy tắc mặt hàng cụ thể EVFTA. Sổ ghi bị bãi bỏ bởi 14/2026/TT-BCT (đã đối chiếu nguồn A) — phần sổ đã xong; lệch còn lại nằm ở bản chụp biểu của Tổng cục, cầu nối hs-code-api báo khi sổ đổi.
 
-## Chưa có toàn văn (3)
+## Chưa có toàn văn (14)
 
+- [ ] **02/2022/TT-BTNMT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "02/2022/TT-BTNMT" --ghi
+- [ ] **09/2025/TT-BNNMT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "09/2025/TT-BNNMT" --ghi
+- [ ] **09/2026/TT-BNNMT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "09/2026/TT-BNNMT" --ghi
+- [ ] **118/2018/NĐ-CP: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "118/2018/NĐ-CP" --ghi
 - [ ] **1199/BTC-CST: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "1199/BTC-CST" --ghi
 - [ ] **16/2022/TT-BNNPTNT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "16/2022/TT-BNNPTNT" --ghi
+- [ ] **20/2016/TT-BTNMT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "20/2016/TT-BTNMT" --ghi
+- [ ] **20/2026/TT-BNNMT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "20/2026/TT-BNNMT" --ghi
+- [ ] **23/2023/TT-BTNMT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "23/2023/TT-BTNMT" --ghi
+- [ ] **24/2022/TT-BNNPTNT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "24/2022/TT-BNNPTNT" --ghi
+- [ ] **38/2018/TT-BNNPTNT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "38/2018/TT-BNNPTNT" --ghi
+- [ ] **52/2015/TT-BTC: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "52/2015/TT-BTC" --ghi
+- [ ] **66/2025/TT-BNNMT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "66/2025/TT-BNNMT" --ghi
 - [ ] **716/TCT-CS: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "716/TCT-CS" --ghi
 
 ## HS_API đã chặn săn — chờ nguồn A / số hiệu đúng (không săn lặp) (3)

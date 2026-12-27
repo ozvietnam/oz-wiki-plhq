@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: KIEM_TRA_XAC_DINH_LAI
 loai_phan_loai_can_cu: proxy_ket_qua_phan_loai_title
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (1806.32.00)
+ten: Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (SOCOLA JEJU Hàn Quốc vị trà xanh (JEJU GREENTEA CHOCOLATE) - Socola dạng thanh, kích thước dài x rộng x dày ≈ 3,5 x 3,5 x 0,7 cm. Mẫu gồm 3 lớp, lớp socola trắng ở giữa 2 lớp socola đen. Trong đó, socola đen chiếm khối lượng nhiều hơn, đóng…, mã số 1806.32.00)
 co_quan: TCHQ
 ngay_ban_hanh: '2018-01-01'
 hieu_luc_tu: '2018-01-01'
@@ -21,4 +21,5 @@ xac_minh:
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/tchq-7393-2018
     truy_cap: '2026-02-18'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-005.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

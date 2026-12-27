@@ -1,0 +1,44 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 01/2025/NĐ-CP
+loai: NGHI_DINH
+ten: Sửa đổi, bổ sung một số điều của Nghị định số 107/2018/NĐ-CP ngày 15 tháng 8 năm 2018 của Chính phủ về kinh doanh xuất khẩu gạo
+co_quan: CP
+ngay_ban_hanh: '2025-01-01'
+hieu_luc_tu: '2025-03-01'
+het_hieu_luc_tu: '2026-10-01'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - quan-ly-ngoai-thuong
+quan_he:
+  sua_doi:
+    - so_hieu: 107/2018/NĐ-CP
+      tu_ngay: '2025-03-01'
+      can_cu: Điều 1, 2 và khoản 1 Điều 3 Nghị định 01/2025/NĐ-CP
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=212260
+    truy_cap: '2026-12-22'
+  - url: https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-01-2025-nd-cp-43794.htm
+    truy_cap: '2026-12-22'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/1/43794/54154-1-2025131-13201-2025-nd-cp.pdf
+    truy_cap: '2026-12-22'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn 3 trang PDF Công báo số 131+132 ngày 20-01-2025 có lớp chữ (SHA-256 70418f6dcf16805b91bac3bfdee2e1b9c6d20a9c7eef18e0fde334312ac1aaf7) và vanban.chinhphu.vn (docid=212260): Phó Thủ tướng Bùi Thanh Sơn ký ngày 01-01-2025; gồm 3 Điều sửa đổi, bổ sung NĐ 107/2018/NĐ-CP về kinh doanh xuất khẩu gạo (ủy thác xuất khẩu gạo, thu hồi GCN, Tổng cục Hải quan gửi số liệu gạo mã HS 1006 trừ thóc 100610 định kỳ ngày 15 hàng tháng); khoản 1 Điều 3 có hiệu lực từ 01-03-2025. Đã bị bãi bỏ toàn bộ từ ngày 01-10-2026 bởi khoản 2 Điều 27 Nghị định 365/2026/NĐ-CP.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-22'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Sửa đổi, bổ sung một số điều của Nghị định số 107/2018/NĐ-CP 1. Bổ sung khoản 3 Điều 3 như sau: “3.'
+      trang_pdf: 1
+      sha256_pdf: 70418f6dcf16805b91bac3bfdee2e1b9c6d20a9c7eef18e0fde334312ac1aaf7
+    - dieu: 2
+      noi_dung: Điều 2. Bãi bỏ một số quy định tại Nghị định số 107/2018/NĐ-CP Bãi bỏ khoản 6 Điều 24. Bỏ cụm từ “và Ngân hàng Nhà nước Việt Nam” tại khoản 1 Điều 27.
+      trang_pdf: 3
+      sha256_pdf: 70418f6dcf16805b91bac3bfdee2e1b9c6d20a9c7eef18e0fde334312ac1aaf7
+    - dieu: 3
+      noi_dung: Điều 3. Tổ chức thực hiện 1. Nghị định này có hiệu lực thi hành từ ngày 01 tháng 3 năm 2025. 2. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương, Chủ tịch Hiệp hội Lương thực Việt Nam và cơ quan, tổ chức, doanh nghiệp, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.
+      trang_pdf: 3
+      sha256_pdf: 70418f6dcf16805b91bac3bfdee2e1b9c6d20a9c7eef18e0fde334312ac1aaf7
+ghi_chu: 'Hết hiệu lực toàn bộ từ 01-10-2026 do bị NĐ 365/2026/NĐ-CP bãi bỏ (khoản 2 Điều 27). Quy định trước đây về ủy thác XK gạo và đối soát số liệu hải quan HS 1006. Giải quyết thẻ [miss] #1274.'
+toan_van: raw/download/congbaocdn.chinhphu.vn/01-2025-nd-cp.pdf

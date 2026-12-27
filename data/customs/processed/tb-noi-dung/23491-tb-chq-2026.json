@@ -1,0 +1,46 @@
+{
+  "so_hieu": "23491/TB-CHQ/2026",
+  "nhom_hs": null,
+  "ten_hang": "Mô đun đi-ốt phát quang (tên tiếng anh: Led module)",
+  "dac_tinh": "(1) PCB: LIF0096787B0P - tắm mạch in nền nhôm (MCPCB) (1 cái) - Nền mạch dẫn điện, tản nhiệt; (2) LEDI: GW QSLMS2.HM-H§HV-XX51-1U1V-65-TK-R1§ (White LED) (392 cái) - Nguồn phát sáng: (3) LED2: GWPUSRAI.HW-SJSL-M3 (White LED 3737) (40 cái) - Nguồn phát sáng; (4) LED3: GH PUSRAI1.25-SMSP-I-1 (Red LED) (80 cái) - Nguồn phát sáng; (5) Điện trở: CR1206-J/-000ELE, 0 Ohm (4 cái) - Nói mạch (jumper); (6) Điện trở: CRM1206-FX-R050ELF, 50 mA, sai số 1% (2 cái) - Cảm biến dòng, cân bằng dòng giữa các nhánh LED; (7) Điện trở: CRL1206-FW-R1S0ELF, 150 mÔ, sai số 1% (2 cái) - Cảm biến dòng, cân băng dòng giữa các nhánh LED; (8) Cầu chì: CIF1.25, Fuse 1.25A/63V SMD (8 cái) - Bảo vệ quá dòng từng nhánh mạch (String); (9) Cầu chì: 0154010.DR, đế cầu chì Omni-Blok kèm cầu chì (1 cái) - Bảo vệ quá dòng tông; (10) Connector (CNT): 9296002402906, Poke Connector (Ì cái) - Đầu nói cấp nguôn DC; (1 Dùng làm nguồn. sáng diode phát quang LED, đã tích hợp sẵn các phần tử điện bảo vệ và cân bằng dòng. Sử dụng đẻ kết hợp lắp với vỏ đèn LED chiếu sáng công nghiệp, thương mại. 3.",
+  "ma_ket_luan_8_so": "85414100",
+  "ly_do": "thuộc nhóm 8S.41 ' 'Thiết bị bán dân (í dụ, đi-ốt, bóng bán dân (Iranzi1o), bộ chuyển đổi dựa trên chất bán dẫn); thiết bị bán dẫn cảm quang, kể cả tế bào quang điện đã hoặc chưa lắp ráp thành các mảng mô-đun hoặc thành bảng; đi- ót phát quang (LED), đã hoặc chưa lắp ráp với đi-ốt phát quang (LED) khác; tỉnh thể áp điện đã lắp ráp”, phân nhóm “- Thiết bị bán dẫn cảm quang, kể cả tế bào quang điện đã hoặc chưa lắp ráp thành các máng mô-đun hoặc thành bảng; đi-ốt phát quang (LED)”, mã số 8541.41.00 “- - Đi-ốt phát quang (LED) ” tại Danh mục hàng hóa xuất khâu, nhập khẩu Việt Nam",
+  "don_vi_de_nghi": null,
+  "trang_thai": "ok",
+  "ly_do_khong_trich": null,
+  "canh_bao_ocr": true,
+  "nguon": {
+    "tep": "raw/download/files.customs.gov.vn/23491-tb-chq-2026.pdf",
+    "sha256": "61a1b7c3adedaf987282e5d008d835d62c8a35c79e334a246da2d7770b2a95d1",
+    "bytes": 2397537,
+    "trang": 3,
+    "cach_lay_chu": "ocr",
+    "ocr": {
+      "dpi": 300,
+      "psm": 4,
+      "lang": "vie"
+    },
+    "so_hieu_trong_pdf": null,
+    "so_hieu_khop": null,
+    "nam_trong_pdf": 2014,
+    "canh_bao_nam": true,
+    "loi_he_thong": null
+  },
+  "trich_xuat_luc": "2026-12-23T16:27:34.601Z",
+  "doi_chieu_so": {
+    "tep_so": "registry/van-ban/23491-tb-chq-2026.yaml",
+    "so_hieu_so": "23491/TB-CHQ/2026",
+    "ngay_ban_hanh_so": "2026-10-26",
+    "ma_trong_so": [
+      "85414100"
+    ],
+    "ma_khop_so": true,
+    "sha256_khop_so": true,
+    "so_hieu_thay_o_dau": false,
+    "ngay_ky_so": "2026-10-26",
+    "ma_8_so_sau_chu_ma_so": [
+      "85414100"
+    ],
+    "ty_le_tu_mo_ta_so": 1
+  }
+}

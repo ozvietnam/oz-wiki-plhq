@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: XAC_DINH_TRUOC
 loai_phan_loai_can_cu: title_xac_dinh_truoc
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (7305.31.90)
+ten: 'Thông báo về kết quả xác định trước mã số (Ống bằng thép không hợp kim - Thành phần, cấu tạo, công thức hóa học: Các đoạn ống bằng thép không hợp kim được lốc từ thép tấm và hàn theo chiều dọc, sau đó hàn ghép lại với nhau tạo thành các đường ống có đường kính mặt cắt ngoài 4500mm…, mã số 7305.31.90)'
 co_quan: TCHQ
 ngay_ban_hanh: '2023-01-01'
 hieu_luc_tu: '2023-01-01'
@@ -21,4 +21,5 @@ xac_minh:
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/tchq-6466-2023
     truy_cap: '2023-12-11'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-091.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

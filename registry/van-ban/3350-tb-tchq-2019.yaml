@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: KIEM_TRA_XAC_DINH_LAI
 loai_phan_loai_can_cu: proxy_ket_qua_phan_loai_title
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (7227.90.00)
+ten: Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Thanh thép hợp kim mangan-silic, có mặt cắt ngang hình tròn đường kính - Thép hợp kim, trong đó Mn là nguyên tố duy nhất quyết định yếu tố thép hợp kim (hàm lượng Mn≈1.91% tính theo trọng lượng), dạng thanh, có mặt cắt ngang hình tròn…, mã số 7227.90.00)
 co_quan: TCHQ
 ngay_ban_hanh: '2019-01-01'
 hieu_luc_tu: '2019-01-01'
@@ -21,4 +21,5 @@ xac_minh:
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/tchq-3350-2019
     truy_cap: '2015-01-30'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-090.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

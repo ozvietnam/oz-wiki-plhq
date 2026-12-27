@@ -4,6 +4,12 @@
 //
 //   node tools/dong-goi-lo-tb-tchq.mjs [--vao <file.json>] [--ra <file.json>] [--bao-cao <file.md>]
 //
+// Đường thứ hai — thông báo đã vào sổ đăng ký, có PDF gốc customs.gov.vn nhưng tracuuhs chưa mở:
+//   node tools/dong-goi-lo-tb-tchq.mjs --vao-noi-dung data/customs/processed/tb-noi-dung \
+//     --danh-sach <tệp của tools/doi-chieu-so-voi-kho-tien-le.mjs> --hs-code-api <thư mục repo hs-code-api> \
+//     --ra data/customs/lo/customs-gov-<ngày>-goi-NNN.json --bao-cao data/customs/lo/BAO-CAO-customs-gov-goi-NNN.md
+//   (đọc tb-noi-dung/<slug>.json + registry/van-ban/<slug>.yaml; luật ở tools/lib/lo-noi-dung-tb.mjs)
+//
 // Mặc định: vao=data/customs/processed/tracuuhs-detail-2026-10-10.json
 //           ra=data/customs/lo/tracuuhs-2026-10-10-lot-01.json ; bao-cao=data/customs/lo/BAO-CAO-lot-01.md
 //
@@ -19,6 +25,18 @@ import { dirname } from 'node:path';
 
 const args = process.argv.slice(2);
 const arg = (ten, mac) => { const i = args.indexOf(ten); return i >= 0 ? args[i + 1] : mac; };
+
+if (args.includes('--vao-noi-dung')) {
+  const { docArg } = await import('./lib/tb-tchq.mjs');
+  const { chayDongGoiNoiDung } = await import('./lib/dong-goi-noi-dung-tb.mjs');
+  try {
+    const kq = chayDongGoiNoiDung(docArg(args).gia);
+    process.exit(kq.lo.records.length ? 0 : 1);
+  } catch (e) {
+    console.error(`Lỗi: ${e.message}`);
+    process.exit(2);
+  }
+}
 const VÀO = arg('--vao', 'data/customs/processed/tracuuhs-detail-2026-10-10.json');
 const RA = arg('--ra', 'data/customs/lo/tracuuhs-2026-10-10-lot-01.json');
 const BÁO_CÁO = arg('--bao-cao', 'data/customs/lo/BAO-CAO-lot-01.md');

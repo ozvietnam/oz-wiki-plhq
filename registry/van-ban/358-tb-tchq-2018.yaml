@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: KIEM_TRA_XAC_DINH_LAI
 loai_phan_loai_can_cu: proxy_ket_qua_phan_loai_title
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (6001.22.00)
+ten: Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Tấm vải cao su không xốp size 1.25m x 3.3m, mới - Sản phẩm dệt gồm lớp vải dệt kim sợi dọc đã tạo vòng lông chiếm 37.5% trọng lượng; lớp vải dệt kim sợi ngang từ nylon chiếm 10.4% trọng lượng; ép ở giữa lạ lớp cao su xốp chiếm 52.1% trọng…, mã số 6001.22.00)
 co_quan: TCHQ
 ngay_ban_hanh: '2018-01-22'
 hieu_luc_tu: '2018-01-22'
@@ -24,4 +24,5 @@ nguon:
     truy_cap: '2026-11-15'
   - url: https://files.customs.gov.vn/CustomsCMS/TP_HO_CHI_MINH/2020/Web/Data/DocumentAttachments/358-TB-TCHQ.pdf
     truy_cap: '2026-11-15'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-13-goi-077.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

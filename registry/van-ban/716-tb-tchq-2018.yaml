@@ -4,7 +4,7 @@ loai: THONG_BAO
 loai_phan_loai: KIEM_TRA_XAC_DINH_LAI
 loai_phan_loai_can_cu: proxy_ket_qua_phan_loai_title
 loai_phan_loai_ngay: '2026-10-14'
-ten: Phân loại mã HS theo tracuuhs.com (3402.90.93)
+ten: Thông báo về kết quả phân loại đối với hàng hóa xuất khẩu, nhập khẩu (Chất tẩy dùng cho sản phẩm may mặc Carox RTM - Mẫu yêu cầu phân tích là chế phẩm tẩy rửa làm sạch có thành phần chính là hỗn hợp muối disodium phosphate, trisodium phosphate và phụ gia, dạng bột, mã số 3402.90.93)
 co_quan: TCHQ
 ngay_ban_hanh: '2018-02-06'
 hieu_luc_tu: '2018-02-06'
@@ -24,4 +24,5 @@ nguon:
     truy_cap: '2026-11-21'
   - url: https://files.customs.gov.vn/DA_NANG/Uploads/65e32243-11bf-4695-985d-c1563e8c13ba/687-751%20%20TB-TCHQ.tif
     truy_cap: '2026-11-21'
+ghi_chu: 'Tên hàng trong ten do máy ghép và rút gọn từ lô data/customs/lo/tracuuhs-2026-10-14-goi-044.json (tools/dien-ten-hang-tb.mjs, #1326), không phải trích yếu nguyên văn; phần đầu theo tiêu đề trong toàn văn thông báo.'
 toan_van: chua_co

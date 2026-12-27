@@ -1,7 +1,7 @@
 // Dựng chỉ mục điều khoản (nguyên văn nguồn A + tóm tắt nháp doc-hieu) và chỉ mục hóa chất theo mã CAS.
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROOT, bacNguon, homNay, LUOC_DO_PHIEN_BAN } from './registry.mjs';
+import { ROOT, bacNguon, homNay, khoa, LUOC_DO_PHIEN_BAN } from './registry.mjs';
 import { docCsv, kiemDanhMucCas, COT_CAS } from './danh-muc.mjs';
 import { khoaDieuDich, napSuaDoiDieu, tinhTrangThaiDieu } from './sua-doi-dieu.mjs';
 import { LOP_DU_LIEU, tinhVanTay, idDieuKhoan, nutBieuHs, idCas } from './van-tay.mjs';
@@ -109,6 +109,9 @@ function gopDieuKhoanNhieuTep(existing, incoming) {
 
 function sapXepDieuKhoanNguonA(items) {
   return [...items].sort((a, b) => {
+    const pa = String(a.phan ?? '');
+    const pb = String(b.phan ?? '');
+    if (pa !== pb) return pa.localeCompare(pb);
     const da = Number(a.dieu ?? 0);
     const db = Number(b.dieu ?? 0);
     if (da !== db) return da - db;
@@ -122,24 +125,26 @@ function sapXepDieuKhoanNguonA(items) {
 /**
  * Gộp `xac_minh.dieu_khoan` biên tập trong YAML với bản trích đầy đủ từ `data/dieu-khoan-day-du/*.dieu.jsonl`.
  * Bảo toàn 100% mục có phân `khoan`/`diem` trong YAML; nâng cấp mục mức Điều nếu bản đầy đủ dài hơn;
- * bổ sung mọi `Điều N` chưa có trong YAML.
+ * bổ sung mọi `Điều N` chưa có trong YAML (tách biệt phần `phan` như Quy trình đính kèm).
  */
 export function gopDieuKhoanNguonA(yamlClauses = [], fullClauses = []) {
   const base = Array.isArray(yamlClauses) ? [...yamlClauses] : [];
   if (!Array.isArray(fullClauses) || fullClauses.length === 0) return base;
 
+  const dieuPhanKey = (dNum, phan) => `${dNum}@${phan ?? ''}`;
   const dieuCoPhanCapYaml = new Set();
   const idxTheoKhoaDayDu = new Map();
   const idxMucDieuDon = new Map();
   base.forEach((yc, idx) => {
     const dNum = Number(yc?.dieu);
     if (!Number.isInteger(dNum) || dNum < 1) return;
-    const compKey = `${dNum}:${yc.khoan ?? ''}:${yc.diem ?? ''}`;
+    const dpKey = dieuPhanKey(dNum, yc.phan);
+    const compKey = `${dpKey}:${yc.khoan ?? ''}:${yc.diem ?? ''}`;
     idxTheoKhoaDayDu.set(compKey, idx);
     if (yc.khoan != null || yc.diem != null) {
-      dieuCoPhanCapYaml.add(dNum);
-    } else if (!idxMucDieuDon.has(dNum)) {
-      idxMucDieuDon.set(dNum, idx);
+      dieuCoPhanCapYaml.add(dpKey);
+    } else if (!idxMucDieuDon.has(dpKey)) {
+      idxMucDieuDon.set(dpKey, idx);
     }
   });
 
@@ -148,13 +153,13 @@ export function gopDieuKhoanNguonA(yamlClauses = [], fullClauses = []) {
   const sumLenKhoanByDieu = new Map();
   for (const fc of fullClauses) {
     if (fc?.khoan != null && Number.isInteger(Number(fc.dieu))) {
-      const dNum = Number(fc.dieu);
-      countKhoanByDieu.set(dNum, (countKhoanByDieu.get(dNum) || 0) + 1);
-      sumLenKhoanByDieu.set(dNum, (sumLenKhoanByDieu.get(dNum) || 0) + String(fc.noi_dung || '').length);
+      const dpKey = dieuPhanKey(Number(fc.dieu), fc.phan);
+      countKhoanByDieu.set(dpKey, (countKhoanByDieu.get(dpKey) || 0) + 1);
+      sumLenKhoanByDieu.set(dpKey, (sumLenKhoanByDieu.get(dpKey) || 0) + String(fc.noi_dung || '').length);
     }
   }
-  for (const [dNum, cnt] of countKhoanByDieu) {
-    if (cnt >= 2) dieuCoNhieuKhoanTrongFull.add(dNum);
+  for (const [dpKey, cnt] of countKhoanByDieu) {
+    if (cnt >= 2) dieuCoNhieuKhoanTrongFull.add(dpKey);
   }
 
   // Nếu YAML chỉ có 1 mục cấp Điều đơn (không có phân khoản) bị cắt cụt trong khi .dieu.jsonl đã bóc đủ Khoản 1..K dài hơn, thay thế mục Điều cụt đó để tránh giữ bản cắt 1.800 ký tự song song.
@@ -162,8 +167,9 @@ export function gopDieuKhoanNguonA(yamlClauses = [], fullClauses = []) {
     const dNum = Number(yc?.dieu);
     if (!Number.isInteger(dNum) || dNum < 1) return true;
     if (yc.khoan != null || yc.diem != null) return true;
-    if (!dieuCoPhanCapYaml.has(dNum) && dieuCoNhieuKhoanTrongFull.has(dNum)) {
-      const fullLen = sumLenKhoanByDieu.get(dNum) || 0;
+    const dpKey = dieuPhanKey(dNum, yc.phan);
+    if (!dieuCoPhanCapYaml.has(dpKey) && dieuCoNhieuKhoanTrongFull.has(dpKey)) {
+      const fullLen = sumLenKhoanByDieu.get(dpKey) || 0;
       if (fullLen > String(yc.noi_dung || '').length) return false;
     }
     return true;
@@ -173,17 +179,19 @@ export function gopDieuKhoanNguonA(yamlClauses = [], fullClauses = []) {
   out.forEach((yc, idx) => {
     const dNum = Number(yc?.dieu);
     if (!Number.isInteger(dNum) || dNum < 1) return;
-    const compKey = `${dNum}:${yc.khoan ?? ''}:${yc.diem ?? ''}`;
+    const dpKey = dieuPhanKey(dNum, yc.phan);
+    const compKey = `${dpKey}:${yc.khoan ?? ''}:${yc.diem ?? ''}`;
     idxTheoKhoaDayDu.set(compKey, idx);
-    if (yc.khoan == null && yc.diem == null && !idxMucDieuDon.has(dNum)) {
-      idxMucDieuDon.set(dNum, idx);
+    if (yc.khoan == null && yc.diem == null && !idxMucDieuDon.has(dpKey)) {
+      idxMucDieuDon.set(dpKey, idx);
     }
   });
   for (const fc of fullClauses) {
     const dNum = Number(fc?.dieu);
     if (!Number.isInteger(dNum) || dNum < 1) continue;
+    const dpKey = dieuPhanKey(dNum, fc.phan);
     if (fc.khoan != null) {
-      const compKey = `${dNum}:${fc.khoan}:${fc.diem ?? ''}`;
+      const compKey = `${dpKey}:${fc.khoan}:${fc.diem ?? ''}`;
       if (idxTheoKhoaDayDu.has(compKey)) {
         const idx = idxTheoKhoaDayDu.get(compKey);
         if (String(fc.noi_dung || '').length > String(out[idx]?.noi_dung || '').length) {
@@ -196,15 +204,15 @@ export function gopDieuKhoanNguonA(yamlClauses = [], fullClauses = []) {
       continue;
     }
 
-    if (dieuCoPhanCapYaml.has(dNum) || dieuCoNhieuKhoanTrongFull.has(dNum)) continue;
-    if (idxMucDieuDon.has(dNum)) {
-      const idx = idxTheoKhoaDayDu.get(`${dNum}::`) ?? idxMucDieuDon.get(dNum);
+    if (dieuCoPhanCapYaml.has(dpKey) || dieuCoNhieuKhoanTrongFull.has(dpKey)) continue;
+    if (idxMucDieuDon.has(dpKey)) {
+      const idx = idxTheoKhoaDayDu.get(`${dpKey}::`) ?? idxMucDieuDon.get(dpKey);
       if (String(fc.noi_dung || '').length > String(out[idx]?.noi_dung || '').length) {
         out[idx] = fc;
       }
       continue;
     }
-    idxMucDieuDon.set(dNum, out.length);
+    idxMucDieuDon.set(dpKey, out.length);
     out.push(fc);
   }
   return sapXepDieuKhoanNguonA(out);
@@ -246,6 +254,7 @@ export function docDieuKhoanDayDu(root = ROOT) {
         };
         if (rec.khoan != null) entry.khoan = rec.khoan;
         if (rec.diem != null) entry.diem = rec.diem;
+        if (rec.phan != null) entry.phan = rec.phan;
         if (rec.trang_pdf != null) entry.trang_pdf = rec.trang_pdf;
         if (rec.trang_dau != null) entry.trang_dau = rec.trang_dau;
         if (rec.trang_cuoi != null) entry.trang_cuoi = rec.trang_cuoi;
@@ -259,6 +268,36 @@ export function docDieuKhoanDayDu(root = ROOT) {
     if (items.length > 0) fullBySlug.set(slug, items);
   }
   return { fullBySlug, soTep, soDongLoi };
+}
+
+/**
+ * Lọc các tác động sửa đổi/bãi bỏ đã thực sự phát sinh hiệu lực tại ngày `today`
+ * (loại trừ tác động tương lai `tu_ngay > today` hoặc từ văn bản nguồn đang `CHUA_CO_HIEU_LUC` / `TAM_NGUNG_HIEU_LUC`).
+ */
+function locTacDongHieuLucTaiNgay(lichSu, so, today) {
+  if (!Array.isArray(lichSu) || lichSu.length === 0) return [];
+  return lichSu.filter((e) => {
+    if (!e || typeof e !== 'object') return false;
+    const vbNguon = e.van_ban_nguon && so?.theoKhoa instanceof Map
+      ? (so.theoKhoa.get(khoa(e.van_ban_nguon))?.[0] || null)
+      : null;
+    if (vbNguon?.tinh_trang === 'TAM_NGUNG_HIEU_LUC') {
+      const tamNgungBoi = vbNguon.quan_he_nguoc?.bi_tam_ngung_boi;
+      const dates = Array.isArray(tamNgungBoi) ? tamNgungBoi.map((x) => x?.tu_ngay).filter(Boolean) : [];
+      if (dates.length === 0 || !today || dates.some((ngay) => String(ngay) <= today)) {
+        return false;
+      }
+    }
+    const tuNgay = e.tu_ngay || vbNguon?.hieu_luc_tu || null;
+    if (today) {
+      if (tuNgay && String(tuNgay) > today) return false;
+      if (!tuNgay && vbNguon?.ngay_ban_hanh && String(vbNguon.ngay_ban_hanh) > today) return false;
+      if (!tuNgay && !vbNguon?.hieu_luc_tu && vbNguon?.tinh_trang === 'CHUA_CO_HIEU_LUC') return false;
+    } else if (vbNguon?.tinh_trang === 'CHUA_CO_HIEU_LUC') {
+      return false;
+    }
+    return true;
+  });
 }
 
 export function dungDieuKhoan(so, root = ROOT, today = homNay()) {
@@ -281,11 +320,12 @@ export function dungDieuKhoan(so, root = ROOT, today = homNay()) {
       const kd = khoaDieuDich(d.so_hieu, c.dieu);
       const lichSu = kd ? (suaDoi.theoDich.get(kd) || []) : [];
       if (lichSu.length > 0 && kd) dieuCoLichSu.add(kd);
+      const lichSuHieuLuc = locTacDongHieuLucTaiNgay(lichSu, so, today);
       return {
-        id: idDieuKhoan(d._slug, c.dieu, c.khoan, c.diem),
+        id: idDieuKhoan(d._slug, c.dieu, c.khoan, c.diem, c.phan),
         ...c,
         van: tinhVanTay(c.noi_dung || ''),
-        trang_thai_dieu: tinhTrangThaiDieu(lichSu),
+        trang_thai_dieu: tinhTrangThaiDieu(lichSuHieuLuc, { taiNgay: today }),
         lich_su_tac_dong: lichSu,
       };
     });
