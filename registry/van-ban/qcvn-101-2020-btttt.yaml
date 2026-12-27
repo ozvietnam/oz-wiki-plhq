@@ -2,6 +2,8 @@
 so_hieu: QCVN 101:2020/BTTTT
 so_hieu_khac:
   - QCVN 101/2020/BTTTT
+  - 101:2020/BTTTT
+  - 101/2020/BTTTT
 loai: TIEU_CHUAN
 ten: Quy chuẩn kỹ thuật quốc gia về pin lithium cho thiết bị cầm tay (ban hành kèm theo Thông tư số 15/2020/TT-BTTTT)
 co_quan: BTTTT
@@ -31,4 +33,4 @@ xac_minh:
       noi_dung: '3.1. Pin lithium thuộc phạm vi điều chỉnh quy định tại điều 1.1 phải tuân thủ các quy định kỹ thuật trong Quy chuẩn này và phải thực hiện công bố hợp quy theo quy chuẩn.'
       trang_pdf: 32
       sha256_pdf: baef7309b1a47797fd8b9634215b4392d1110a2a58a64903a00a68699ce0810a
-ghi_chu: 'Nạp từ thẻ nhu cầu khách tra [miss] (#1374). KHÔNG gộp 15/2020/TT-BTTTT vào so_hieu_khac vì đã có tệp 15-2020-tt-btttt.yaml riêng.'
+ghi_chu: 'Nạp từ thẻ nhu cầu khách tra [miss] (#1374). Bổ sung biến thể không tiền tố QCVN (101:2020/BTTTT, 101/2020/BTTTT) vào so_hieu_khac theo nhu cầu khách tra thiếu tiền tố (#1347). KHÔNG gộp 15/2020/TT-BTTTT vào so_hieu_khac vì đã có tệp 15-2020-tt-btttt.yaml riêng.'
