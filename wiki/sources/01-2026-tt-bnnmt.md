@@ -29,7 +29,7 @@ urls:
 | Mốc | Sự kiện |
 |---|---|
 | 01/01/2026 | BNNMT ban hành + có hiệu lực |
-| Đang hiệu lực | |
+| 01/01/2027 | Hết hiệu lực, thay thế bởi [[sources/52-2026-tt-bnnmt]] (Điều 36 khoản 2 điểm b) |
 
 ## Cấu trúc (4 chương, 37 điều, 14 phụ lục)
 

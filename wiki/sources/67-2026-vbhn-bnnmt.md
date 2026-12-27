@@ -38,7 +38,7 @@ raw_paths:
 - **Số hiệu**: `67/2026/VBHN-BNNMT`
 - **Loại văn bản**: Văn bản hợp nhất (`VAN_BAN_HOP_NHAT`)
 - **Cơ quan xác thực**: Bộ Nông nghiệp và Môi trường
-- **Ngày xác thực**: 12/06/2026 (`CON_HIEU_LUC` phục vụ tra cứu hợp nhất)
+- **Ngày xác thực**: 12/06/2026 (`CON_HIEU_LUC` phục vụ tra cứu hợp nhất; các văn bản được hợp nhất hết hiệu lực từ `01/01/2027` theo điểm b và điểm d khoản 2 Điều 36 [[sources/52-2026-tt-bnnmt]])
 - **Văn bản được hợp nhất**:
   1. [[sources/01-2026-tt-bnnmt]] ngày 01/01/2026 (hiệu lực từ 01/01/2026).
   2. [[sources/22-2026-tt-bnnmt]] ngày 19/05/2026 (hiệu lực từ 19/05/2026 — sửa đổi, phân cấp và đơn giản hóa TTHC thú y).
