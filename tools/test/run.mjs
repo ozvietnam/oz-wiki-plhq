@@ -789,16 +789,19 @@ writeFileSync(join(rChiCam, 'danh-muc', 'chi-cam.csv'), HEAD
 const itemChiCamSai = napDanhMuc(napSo(rChiCam), rChiCam)[0];
 const loiChiCam = kiemDinhDang(itemChiCamSai);
 const it119That = dsThat.find((x) => x.tep === 'danh-muc/119-2025-nd-cp.csv');
-const ma119DieuKien = ['29037800', '29037300', '29034100', '29037100', '38273200', '84151020', '84151030', '84152010', '84241090'];
+const ma119DieuKien = ['29037700', '29037800', '29037300', '29034100', '29037100', '38273200', '84151020', '84151030', '84152010', '84241090'];
 const rows119DieuKien = it119That ? it119That.dong.filter((o) => ma119DieuKien.includes(o.ma_hs)) : [];
-const rows119CamThat = it119That ? it119That.dong.filter((o) => ['29031400', '29031920', '382711', '382720'].includes(o.ma_hs)) : [];
-t('cổng #119/2025: bắt ĐỎ "Chỉ cấm/Chỉ áp dụng" đứng sau dấu ":", không báo giả "đình chỉ áp dụng", và khóa 9 dòng mã dùng chung / điều hòa / chữa cháy',
+const rows119Cfc290377 = rows119DieuKien.filter((o) => o.ma_hs === '29037700');
+const rows119CamThat = it119That ? it119That.dong.filter((o) => ['29031400', '29031920', '29037600', '382711', '382720'].includes(o.ma_hs)) : [];
+t('cổng #119/2025: bắt ĐỎ "Chỉ cấm/Chỉ áp dụng" đứng sau dấu ":", không báo giả "đình chỉ áp dụng", và khóa 24 dòng điều kiện (gồm 15 CFC 29037700) + 7 dòng cấm 1-1',
   loiChiCam.length === 2
   && loiChiCam.some((m) => m.includes('chi-cam.csv:2'))
   && loiChiCam.some((m) => m.includes('chi-cam.csv:3'))
-  && rows119DieuKien.length === 9
+  && rows119DieuKien.length === 24
+  && rows119Cfc290377.length === 15
+  && rows119Cfc290377.every((o) => /^Chỉ cấm sản xuất, nhập khẩu và tiêu thụ đối với chất CFC-/.test(o.dieu_kien || ''))
   && rows119DieuKien.every((o) => /^Chỉ cấm\b/.test(o.dieu_kien || ''))
-  && rows119CamThat.length === 4
+  && rows119CamThat.length === 7
   && rows119CamThat.every((o) => /Cấm sản xuất/.test(o.dieu_kien || '') && !/(?<![\p{L}\p{N}])Chỉ\s+(?:cấm|áp\s+dụng)/iu.test(o.dieu_kien || '')),
   JSON.stringify({ loiChiCam, rows119DieuKien: rows119DieuKien.map((o) => o.dieu_kien), rows119CamThat: rows119CamThat.map((o) => o.dieu_kien) }));
 
