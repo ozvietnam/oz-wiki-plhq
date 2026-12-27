@@ -688,6 +688,7 @@ flowchart LR
   n_36_2015_TT_BCT["36/2015/TT-BCT<br/>hết hiệu lực"]
   n_33_2026_TT_BCT["33/2026/TT-BCT<br/>còn hiệu lực"]
   n_41_2023_TT_BCT["41/2023/TT-BCT<br/>hết hiệu lực"]
+  n_342_2025_N__CP["342/2025/NĐ-CP<br/>còn hiệu lực"]
   n_35_2025_N__CP["35/2025/NĐ-CP<br/>còn hiệu lực"]
   n_105_2022_N__CP["105/2022/NĐ-CP<br/>hết hiệu lực"]
   n_36_2026_TT_BKHCN["36/2026/TT-BKHCN<br/>còn hiệu lực"]
@@ -1049,6 +1050,7 @@ flowchart LR
   n_34_2025_TT_BYT -->|sửa đổi từ 2025-08-18| n_06_2011_TT_BYT
   n_34_2026_TT_BCT -->|bãi bỏ từ 2026-07-01| n_36_2019_TT_BCT
   n_34_2026_TT_BCT -->|bãi bỏ Điều 10 từ 2026-07-01| n_38_2025_TT_BCT
+  n_342_2025_N__CP -->|sửa đổi Sửa đổi, bổ sung Điều 62 về quảng cáo thiết bị y tế (dẫn chiếu thực hiện theo quy định pháp luật về quảng cáo) từ 2026-02-15| n_98_2021_N__CP
   n_35_2025_N__CP -->|thay thế từ 2025-03-01| n_105_2022_N__CP
   n_36_2026_TT_BKHCN -->|thay thế từ 2026-07-01| n_29_2025_TT_BKHCN
   n_36_2026_TT_BKHCN -->|thay thế từ 2026-07-01| n_30_2011_TT_BTTTT
