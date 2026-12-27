@@ -597,6 +597,46 @@ try {
     && md.includes('SPA rỗng'),
     JSON.stringify({ tram: kqBestEffort.tram_thanh_cong, loi: kqBestEffort.loi_tram, cb: kqBestEffort.canh_bao_tram }));
 
+  // 8b. chayRadar Trạm 5 tự chuyển sang API POST lay_van_ban khi trang chủ trả vỏ SPA rỗng + lọc nhiễu biên lai/cơ cấu HQ
+  const kqCustomsFallback = await chayRadar({
+    root: ROOT,
+    boQua: null,
+    fetchFn: async (url, opts) => {
+      if (url.includes('bridge?url=/customs/api/lay_van_ban') && opts?.method === 'POST') {
+        return {
+          ok: true,
+          status: 200,
+          text: async () => JSON.stringify([
+            {
+              MA: '107336',
+              SO_HIEU: '25810/TB-CHQ',
+              NOI_DUNG_TOM_TAT: 'Thông báo kết quả xác định trước mã số',
+              NGAY_BAN_HANH: '24/12/2026',
+              DUONG_DAN_FILE_DINH_KEM: '/CustomsCMS/TONG_CUC/2026/12/24/VB_25810.pdf',
+            },
+            {
+              MA: '107350',
+              SO_HIEU: '2666/NVTHQ-DTTH',
+              NOI_DUNG_TOM_TAT: 'Thông báo phát hành biên lai thu thuế, phí hải quan điện tử của Công ty cổ phần Y',
+              NGAY_BAN_HANH: '22/12/2026',
+            },
+          ]),
+        };
+      }
+      if (url.includes('customs.gov.vn')) {
+        return { ok: true, status: 200, text: async () => sampleCustomsSpa };
+      }
+      return { ok: false, status: 403, statusText: 'Forbidden', text: async () => '' };
+    },
+  });
+  t('chayRadar #1231: tự chuyển sang lay_van_ban khi trang chính customs trả vỏ SPA, đọc khóa chữ HOA và chặn nhiễu biên lai',
+    kqCustomsFallback.tram_thanh_cong.includes('customs')
+    && kqCustomsFallback.canh_bao_tram.length === 0
+    && kqCustomsFallback.moi.map((x) => x.soHieu).join(',') === '25810/TB-CHQ'
+    && kqCustomsFallback.moi[0].pdfUrl === 'https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2026/12/24/VB_25810.pdf'
+    && kqCustomsFallback.ngoai_pham_vi.length === 1,
+    JSON.stringify({ tram: kqCustomsFallback.tram_thanh_cong, moi: kqCustomsFallback.moi, cb: kqCustomsFallback.canh_bao_tram }));
+
   // 9. E2E CLI trong tmpdir() với --offline-rss, --da-bao-json, --bo-qua-json, --markdown, --json, --root
   const workDir = makeTmp('oz-radar-e2e-');
   const tmpRepo = join(workDir, 'repo');

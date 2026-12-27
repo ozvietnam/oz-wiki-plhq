@@ -664,6 +664,62 @@ export async function chayTestTramHaiQuanHeadless() {
         && kqClean.ngoai_pham_vi.length === 5,
       JSON.stringify({ calledRouteAbort, cleanSoHieu, ngoai: kqClean.ngoai_pham_vi.map((x) => x.soHieu) }),
     );
+
+    // 11. #1231 API-first: lay_van_ban chạy trực tiếp bằng fetchFn KHÔNG cần Playwright + lọc nhiễu biên lai/cơ cấu đội HQ khu vực + nhận diện DOM ul.vanban-list-relate
+    let pwCalledOnApiOk = false;
+    const apiNoisePayload = JSON.stringify([
+      {
+        MA: '107336',
+        SO_HIEU: '25810/TB-CHQ',
+        NOI_DUNG_TOM_TAT: 'Thông báo kết quả xác định trước mã số',
+        NGAY_BAN_HANH: '24/12/2026',
+        DUONG_DAN_FILE_DINH_KEM: '/CustomsCMS/TONG_CUC/2026/12/24/VB_25810.pdf',
+      },
+      {
+        MA: '107350',
+        SO_HIEU: '2666/NVTHQ-DTTH',
+        NOI_DUNG_TOM_TAT: 'Thông báo phát hành biên lai thu thuế, phí hải quan điện tử của Công ty cổ phần X',
+        NGAY_BAN_HANH: '22/12/2026',
+      },
+      {
+        MA: '107351',
+        SO_HIEU: '2054/QĐ-CHQ',
+        NOI_DUNG_TOM_TAT: 'Quy định Văn phòng, Phòng, Đội và Hải quan cửa khẩu/ngoài cửa khẩu thuộc Hải quan khu vực',
+        NGAY_BAN_HANH: '22/12/2026',
+      },
+      {
+        MA: '107361',
+        SO_HIEU: '2060/QĐ-CHQ',
+        NOI_DUNG_TOM_TAT: 'Quy định chức năng, nhiệm vụ, quyền hạn của Hải quan cửa khẩu/ngoài cửa khẩu thuộc Hải quan khu vực',
+        NGAY_BAN_HANH: '22/12/2026',
+      },
+    ]);
+    const kqApiFirst = await chayTramHaiQuanHeadless({
+      root: tmpRepo,
+      fetchFn: async (url, opts) => {
+        if (url.includes('lay_van_ban') && opts?.method === 'POST') {
+          return { ok: true, status: 200, text: async () => apiNoisePayload };
+        }
+        return { ok: false, status: 404, text: async () => '' };
+      },
+      playwrightLoader: async () => {
+        pwCalledOnApiOk = true;
+        throw new Error('Không được phép gọi Playwright khi API lay_van_ban đã thành công');
+      },
+    });
+    const domListItems = trichMucTuDomHaiQuan(
+      '<ul class="vanban-list-relate"><li><a class="doc-title" href="/index.jsp?pageId=3&aid=107336">25810/TB-CHQ: Thông báo kết quả xác định trước mã số (24/12/2026)</a></li></ul>'
+    );
+    t(
+      '#1231 API-first: ưu tiên POST lay_van_ban không cần Playwright, chặn nhiễu biên lai/cơ cấu Hải quan khu vực và đọc DOM ul.vanban-list-relate',
+      pwCalledOnApiOk === false
+        && kqApiFirst.trang_thai === 'OK'
+        && kqApiFirst.moi.map((x) => x.soHieu).join(',') === '25810/TB-CHQ'
+        && kqApiFirst.ngoai_pham_vi.length === 3
+        && domListItems.length === 1
+        && domListItems[0].soHieu === '25810/TB-CHQ',
+      JSON.stringify({ pwCalledOnApiOk, kqApiFirst: kqApiFirst.moi, ngoai: kqApiFirst.ngoai_pham_vi, domListItems }),
+    );
   } finally {
     for (const d of tmpDirs) {
       rmSync(d, { recursive: true, force: true });

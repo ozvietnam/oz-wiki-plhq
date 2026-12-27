@@ -119,7 +119,7 @@ export async function chayRadarTramNha({
   boQuaJson = undefined,
   delayMs = MIN_DELAY_GIUA_TRANG_MS,
   thuThapTrangFn = null,
-  playwrightLoader = () => import('playwright'),
+  playwrightLoader = undefined,
   fetchFn = fetch,
   browserCandidates = DUONG_DAN_TRINH_DUYET_MAC_DINH,
 } = {}) {
@@ -150,6 +150,7 @@ export async function chayRadarTramNha({
     delayMs,
     thuThapTrangFn,
     playwrightLoader,
+    fetchFn,
   });
 
   const kqPvtm = await quetPvtmCucBo({ root, daBao, boQuaData, fetchFn });

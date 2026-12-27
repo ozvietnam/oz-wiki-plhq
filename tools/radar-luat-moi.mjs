@@ -22,6 +22,7 @@ export const NGUON_MOIT_VBPL_PHAP_QUY = 'https://moit.gov.vn/van-ban-phap-luat/v
 export const NGUON_MOIT_VBPL = 'https://moit.gov.vn/van-ban-phap-luat';
 export const NGUON_PVTM = 'https://pvtm.gov.vn/?page=news&do=browse&category_id=91b07cf1-3658-4f39-b688-73b9e8ff8a05';
 export const NGUON_HAI_QUAN = 'https://www.customs.gov.vn/';
+export const NGUON_HAI_QUAN_API = 'https://www.customs.gov.vn/bridge?url=/customs/api/lay_van_ban';
 export const TIMEOUT_MS = 15000;
 export const USER_AGENT =
   'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 oz-wiki-plhq-radar/2.0';
@@ -107,6 +108,14 @@ export const TU_LOAI = [
   'dự toán thu ngân sách',
   'mời báo giá',
   'giới thiệu chức danh',
+  'thông báo phát hành biên lai',
+  'biên lai thu thuế, phí hải quan điện tử',
+  'thông báo phát hành ấn chỉ',
+  'chức năng, nhiệm vụ và quyền hạn của văn phòng, phòng thuộc hải quan',
+  'chức năng, nhiệm vụ và quyền hạn của đội ',
+  'chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của hải quan khu vực',
+  'quy định văn phòng, phòng, đội và hải quan cửa khẩu/ngoài cửa khẩu thuộc hải quan khu vực',
+  'chức năng, nhiệm vụ, quyền hạn của hải quan cửa khẩu',
 ];
 
 // Nhóm loại trừ cứng (nhân sự, lương, thời giờ lao động, danh hiệu vinh dự nhà nước, đấu thầu, ngân sách, bản tin thủ tục/sự kiện PVTM):
@@ -160,6 +169,13 @@ export const TU_LOAI_TUYET_DOI = new Set([
   'dự toán thu ngân sách',
   'mời báo giá',
   'giới thiệu chức danh',
+  'thông báo phát hành biên lai',
+  'thông báo phát hành ấn chỉ',
+  'chức năng, nhiệm vụ và quyền hạn của văn phòng, phòng thuộc hải quan',
+  'chức năng, nhiệm vụ và quyền hạn của đội ',
+  'chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của hải quan khu vực',
+  'quy định văn phòng, phòng, đội và hải quan cửa khẩu/ngoài cửa khẩu thuộc hải quan khu vực',
+  'chức năng, nhiệm vụ, quyền hạn của hải quan cửa khẩu',
 ]);
 
 // Từ khoá XNK / hải quan / thuế XNK tường minh: ưu tiên giữ lại trước các từ loại trừ lĩnh vực nội địa mềm
@@ -204,6 +220,8 @@ export const TU_KHOA = [
   'trị giá hải quan',
   'mã số hàng hóa',
   'mã số hàng hoá',
+  'xác định trước mã số',
+  'kết quả phân loại',
   'phân loại hàng',
   'kiểm tra chuyên ngành',
   'kiểm dịch',
@@ -953,9 +971,11 @@ export function docTrangHaiQuan(payload, baseUrl = NGUON_HAI_QUAN) {
   if (jsonArr) {
     for (const it of jsonArr) {
       if (!it || typeof it !== 'object') continue;
-      const rawSo = it.so_hieu ?? it.soHieu ?? it.so_van_ban ?? it.soVanBan ?? it.code ?? '';
+      const rawSo =
+        it.so_hieu ?? it.soHieu ?? it.SO_HIEU ?? it.so_van_ban ?? it.soVanBan ?? it.SO_VAN_BAN ?? it.code ?? '';
       const rawMoTa =
         it.noi_dung_tom_tat ??
+        it.NOI_DUNG_TOM_TAT ??
         it.trich_yeu ??
         it.mo_ta ??
         it.moTa ??
@@ -963,16 +983,44 @@ export function docTrangHaiQuan(payload, baseUrl = NGUON_HAI_QUAN) {
         it.title ??
         it.summary ??
         '';
-      const rawNgay = it.ngay_ban_hanh ?? it.ngayBanHanh ?? it.ngay ?? it.issued_date ?? '';
-      const rawUrl = it.url_chi_tiet ?? it.url ?? it.link ?? '';
-      const rawPdf = it.pdf_url_primary ?? it.pdf_url ?? it.pdfUrl ?? it.file_url ?? '';
+      const rawNgay =
+        it.ngay_ban_hanh ?? it.NGAY_BAN_HANH ?? it.ngayBanHanh ?? it.ngay ?? it.issued_date ?? '';
+      const rawUrl = it.url_chi_tiet ?? it.URL_CHI_TIET ?? it.url ?? it.link ?? '';
+      const rawPdf =
+        it.pdf_url_primary ??
+        it.pdf_url ??
+        it.pdfUrl ??
+        it.DUONG_DAN_FILE_DINH_KEM ??
+        it.duong_dan_file_dinh_kem ??
+        it.file_url ??
+        '';
 
-      const pdfUrl = rawPdf ? giaiQuyetUrl(String(rawPdf), baseUrl) : '';
-      const url = giaiQuyetUrl(String(rawUrl || rawPdf || ''), baseUrl);
-      const moTa = lamSachVanBan(rawMoTa);
+      const docChuoi = (v) => {
+        const s = String(v ?? '').trim();
+        return !s || /^(?:null|undefined)$/i.test(s) ? '' : s;
+      };
+      const pdfRawFirst = docChuoi(rawPdf)
+        .split(',')
+        .map((x) => x.trim())
+        .find((x) => /\.pdf(?:$|[?#])/i.test(x)) || '';
+      const filesHost = 'https://files.customs.gov.vn/';
+      const resolveHq = (u) => {
+        const clean = docChuoi(u);
+        if (!clean) return '';
+        if (/^\/?(?:CustomsCMS|van_ban_phap_luat)\//i.test(clean)) {
+          return `${filesHost}${clean.replace(/^\/+/, '')}`;
+        }
+        return giaiQuyetUrl(clean, baseUrl);
+      };
+      const pdfUrl = pdfRawFirst ? resolveHq(pdfRawFirst) : '';
+      const rawId = docChuoi(it.id ?? it.MA ?? it.van_ban_id);
+      const fallbackUrl = rawId && /^\d+$/.test(rawId) ? `${baseUrl.replace(/\/+$/, '')}/index.jsp?pageId=3&id=${rawId}&cid=1294` : '';
+      const url = resolveHq(docChuoi(rawUrl) || fallbackUrl || pdfRawFirst);
+      const moTa = lamSachVanBan(docChuoi(rawMoTa));
+      const cleanSo = docChuoi(rawSo);
       const soHieu =
-        soHieuTuTieuDe(String(rawSo)) ||
-        chuanHoaSoHieu(String(rawSo)) ||
+        soHieuTuTieuDe(cleanSo) ||
+        chuanHoaSoHieu(cleanSo) ||
         soHieuTuSlug(url) ||
         soHieuTuTieuDe(moTa) ||
         null;
@@ -985,7 +1033,7 @@ export function docTrangHaiQuan(payload, baseUrl = NGUON_HAI_QUAN) {
       out.push({
         soHieu,
         moTa: moTa || soHieu,
-        ngay: lamSachVanBan(rawNgay),
+        ngay: lamSachVanBan(docChuoi(rawNgay)),
         url,
         ...(pdfUrl ? { pdfUrl } : {}),
         tram: 'customs',
@@ -1403,10 +1451,31 @@ export async function chayRadar({
       });
     }
 
-    // Trạm 5: Cổng Hải quan Việt Nam (customs.gov.vn)
+    // Trạm 5: Cổng Hải quan Việt Nam (customs.gov.vn) — thử trang chính, nếu trả vỏ SPA rỗng thì gọi API JSON `lay_van_ban`
     try {
       const payload = await taiVanBanHttp(NGUON_HAI_QUAN, fetchFn);
-      const itemsHq = docTrangHaiQuan(payload, NGUON_HAI_QUAN);
+      let itemsHq = docTrangHaiQuan(payload, NGUON_HAI_QUAN);
+      if (itemsHq.length === 0 && laVoSpaHaiQuan(payload)) {
+        try {
+          const apiRes = await fetchFn(NGUON_HAI_QUAN_API, {
+            method: 'POST',
+            headers: {
+              'User-Agent': USER_AGENT,
+              'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
+              Accept: 'application/json, text/plain, */*',
+              'Accept-Language': 'vi-VN,vi;q=0.9,en;q=0.8',
+            },
+            body: JSON.stringify({ CHUYEN_TRANG_INDEX: 1, CHUYEN_TRANG: 1, LANGUAGE: null, ROWS_PER_PAGE: '30' }),
+            signal: AbortSignal.timeout(TIMEOUT_MS),
+          });
+          if (apiRes && apiRes.ok) {
+            const apiText = await apiRes.text();
+            itemsHq = docTrangHaiQuan(apiText, NGUON_HAI_QUAN);
+          }
+        } catch {
+          /* giữ cảnh báo SPA rỗng nếu API dự phòng cũng không gọi được */
+        }
+      }
       if (itemsHq.length === 0 && laVoSpaHaiQuan(payload)) {
         const msgSpa =
           'Cổng Hải quan trả vỏ SPA rỗng (<div id="main"></div>), không có mục văn bản SSR (0 mục)';
