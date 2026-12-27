@@ -263,11 +263,11 @@ thu_tuc:
       - so_hieu: 28/2026/TT-BYT
         vai_tro: DANH_MUC_HS
     ho_so_bat_buoc:
-      - id_dieu: vb:163-2025-nd-cp:d:51
+      - id_dieu: vb:163-2025-nd-cp:d:51:k:2
         so_hieu: 163/2025/NĐ-CP
         dieu: '51'
         tom_tat_thanh_phan: "Hồ sơ đề nghị cấp phép nhập khẩu thuốc chưa có giấy đăng ký lưu hành tại Việt Nam (Đơn hàng nhập khẩu, Giấy chứng nhận sản phẩm dược phẩm CPP, tiêu chuẩn chất lượng và tài liệu lâm sàng/nhãn theo quy định)."
-      - id_dieu: vb:163-2025-nd-cp:d:83
+      - id_dieu: vb:163-2025-nd-cp:d:83:k:1
         so_hieu: 163/2025/NĐ-CP
         dieu: '83'
         tom_tat_thanh_phan: "Giấy tờ chuyên ngành nộp khi thông quan nhập khẩu thuốc, nguyên liệu làm thuốc (Giấy chứng nhận đủ điều kiện kinh doanh dược, Giấy đăng ký lưu hành hoặc Giấy phép nhập khẩu, Phiếu kiểm nghiệm lô hàng COA đạt yêu cầu hạn dùng còn lại tại Điều 75, Điều 77)."
@@ -279,13 +279,13 @@ thu_tuc:
       so_ngay_lam_viec: null
       don_vi: NGAY
       mo_ta: "Trong thời hạn 15 ngày kể từ ngày ghi trên Phiếu tiếp nhận hồ sơ hợp lệ đối với cấp phép nhập khẩu nguyên liệu làm thuốc chưa có giấy đăng ký lưu hành (Điều 73 Nghị định 163/2025/NĐ-CP); trường hợp thuốc cần hội đồng tư vấn thực hiện theo Điều 62."
-      id_dieu: vb:163-2025-nd-cp:d:73
+      id_dieu: vb:163-2025-nd-cp:d:73:k:1
       so_hieu: 163/2025/NĐ-CP
       dieu: '73'
     truong_hop_mien_giam:
       - loai_mien: PHI_THUONG_MAI_HANH_LY_DUOI_200_USD
         dieu_kien: "Thuốc nhập khẩu không vì mục đích thương mại được miễn giấy phép nhập khẩu khi không phải thuốc gây nghiện/hướng thần/tiền chất và có trị giá hải quan không quá 200 USD/lần (tối đa 03 lần/năm), hoặc thuốc theo đơn trong hành lý không quá 07–10 ngày sử dụng."
-        id_dieu: vb:163-2025-nd-cp:d:60
+        id_dieu: vb:163-2025-nd-cp:d:60:k:2
         so_hieu: 163/2025/NĐ-CP
         dieu: '60'
         muc_dich_ap_dung: [VIEN_TRO_NHAN_DAO_Y_TE_CA_NHAN, HANH_LY_CA_NHAN, QUA_BIEU_QUA_TANG_TAI_SAN_DI_CHUYEN, BUU_CHINH_TMDT]

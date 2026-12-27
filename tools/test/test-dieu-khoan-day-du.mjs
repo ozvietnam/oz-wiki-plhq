@@ -730,6 +730,19 @@ try {
     assert.ok(d2k1 && d2k1.noi_dung.startsWith('Điều 2. Thủ tục cấp và kiểm tra C/O'), `Mất tiêu đề Điều 2: ${d2k1?.noi_dung}`);
   });
 
+  // 12. Hồi quy 163/2025/NĐ-CP Điều 82 đầy đủ 17 khoản (gồm khoản 7 miễn khai báo hóa chất), không còn cụt ở khoản 5
+  const f163 = join(ROOT, 'data/dieu-khoan-day-du/163-2025-nd-cp.dieu.jsonl');
+  if (existsSync(f163)) {
+    await test('kho thật: 163/2025/NĐ-CP Điều 82 đủ cả 17 khoản (có khoản 7 miễn khai báo hóa chất)', () => {
+      const rows163 = readFileSync(f163, 'utf8').trim().split('\n').map((l) => JSON.parse(l));
+      const d82 = rows163.filter((r) => r.dieu === 82);
+      const khoans = d82.map((r) => r.khoan);
+      assert.deepEqual(khoans, Array.from({ length: 17 }, (_, i) => i + 1));
+      const k7 = d82.find((r) => r.khoan === 7);
+      assert.ok(k7 && /không phải thực hiện thủ tục khai báo hóa chất/iu.test(k7.noi_dung), `Thiếu khoản 7 miễn khai báo hóa chất: ${k7?.noi_dung}`);
+    });
+  }
+
   console.log(`\n${passed}/${passed + failed} test điều khoản đầy đủ đạt.`);
 } finally {
   for (const d of tmpDirs) {
