@@ -601,6 +601,54 @@ try {
       && JSON.stringify(mockClIds) === JSON.stringify(['td:vb:05-2026-tt-btc:d:7', 'td:vb:05-2026-tt-btc:d:8:p2']),
     JSON.stringify({ clLen: clRealFull.length, clZeroOverlap, clShardLens: clShards.map((s) => s.ids.length), mockClIds }),
   );
+
+  // 11. ADR-0046: mọi dòng ket-qua.jsonl có trường boolean dat (xong -> true, loi -> false, bay -> bat_bay_dung)
+  const kq11 = join(tmp, 'adr0046-soat.jsonl');
+  const noiDung11 = 'Phạt tiền từ 5.000.000 đồng đến 8.000.000 đồng đối với tổ chức chậm nộp tờ khai quá thời hạn.';
+  await chaySoatNghiDinhVaTacDongGpu({
+    root: tmp,
+    url: 'http://127.0.0.1:9999',
+    ketQuaPath: kq11,
+    failFastBay: false,
+    itemsOverride: [
+      { id: 'real:ok', loai_muc: 'tac_dong', la_bay: false, so_hieu: '1/2026/NĐ-CP', slug: '1-2026-nd-cp', noi_dung: noiDung11 },
+      { id: 'real:err', loai_muc: 'tac_dong', la_bay: false, so_hieu: '1/2026/NĐ-CP', slug: '1-2026-nd-cp', noi_dung: noiDung11 },
+      { id: 'trap:fail', loai_muc: 'tac_dong', la_bay: true, so_hieu: '1/2026/NĐ-CP', slug: '1-2026-nd-cp', noi_dung: noiDung11, kiemTra: () => false },
+    ],
+    sleepImpl: async () => {},
+    fetchImpl: async (_u, opt) => {
+      const body = String(opt?.body || '');
+      const payload = body.includes('real:err')
+        ? { choices: [{ message: { content: 'NOT_JSON' } }] }
+        : {
+          choices: [{
+            message: {
+              content: JSON.stringify({
+                trich_nguyen_van: noiDung11,
+                loai_tac_dong: 'TAC_DONG',
+                chu_the_ap_dung: 'DOANH_NGHIEP',
+                co_tui_tien: true,
+                co_danh_du: false,
+                ty_le_phan_tram: [],
+                khung_tien_vnd: [5000000, 8000000],
+                co_sai_lech_so: false,
+                vi_pham_hs_api: false,
+                nhan_xet: 'ok',
+              }),
+            },
+          }],
+        };
+      return { ok: true, status: 200, text: async () => JSON.stringify(payload) };
+    },
+  });
+  const rows11 = new Map(readFileSync(kq11, 'utf8').trim().split(/\r?\n/).map((l) => { const o = JSON.parse(l); return [o.id, o]; }));
+  check(
+    '11. ADR-0046: soat-nghi-dinh ghi dat boolean chính xác (xong->true, loi->false, bẫy trượt->false)',
+    rows11.get('real:ok')?.dat === true
+      && rows11.get('real:err')?.dat === false
+      && rows11.get('trap:fail')?.dat === false,
+    JSON.stringify({ ok: rows11.get('real:ok')?.dat, err: rows11.get('real:err')?.dat, trap: rows11.get('trap:fail')?.dat }),
+  );
 } finally {
   rmSync(tmp, { recursive: true, force: true });
 }
