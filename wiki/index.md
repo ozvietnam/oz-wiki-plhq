@@ -875,6 +875,7 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/51-2018-tt-bct]]
 - [[sources/51-2019-nd-cp]]
 - [[sources/51-2025-tt-byt]]
+- [[sources/51-2026-nq-cp]]
 - [[sources/51-vbhn-bct-2026]]
 - [[sources/51-vbhn-bgtvt-2023]]
 - [[sources/5133-bct-hc-2025]]
