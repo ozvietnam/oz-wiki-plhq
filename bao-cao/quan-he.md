@@ -943,7 +943,7 @@ flowchart LR
   n_17_2023_TT_BNNPTNT -->|bãi bỏ từ 2024-01-30| n_924_Q__BNN_TCLN
   n_17_2025_TT_BNNMT -->|sửa đổi Sửa đổi, bổ sung khoản 1 Điều 1, khoản 1 Điều 2 và khoản 1 Điều 5 Thông tư số 48/2013/TT-BNNPTNT được sửa đổi, bổ sung tại Thông tư số 17/2024/TT-BNNPTNT (phạm vi hồ sơ, thủ tục, thẩm quyền cấp chứng nhận ATTP, kiểm dịch hoặc giấy chứng nhận liên quan đối với lô hàng thực phẩm thủy sản, thực phẩm phối chế, hỗn hợp nhiều thành phần; thẩm quyền Cục Chất lượng, Chế biến và Phát triển thị trường cùng các Chi cục khu vực Trung Bộ, Nam Bộ lập, đăng ký, bổ sung Danh sách xuất khẩu) từ 2025-07-01| n_48_2013_TT_BNNPTNT
   n_17_2025_TT_BNNMT -->|bãi bỏ Bãi bỏ Chương II, Mẫu Giấy chứng nhận cơ sở đủ điều kiện an toàn thực phẩm tại Phụ lục VI, và các cụm từ "cấp Giấy chứng nhận ATTP", "phí, lệ phí thẩm định cấp Giấy chứng nhận ATTP", "cấp, thu hồi Giấy chứng nhận ATTP" tại Điều 4, Điều 9, điểm a khoản 1 Điều 37, điểm a, c, đ khoản 1 và điểm a khoản 2 Điều 41 Thông tư số 48/2013/TT-BNNPTNT được sửa đổi, bổ sung tại Thông tư số 17/2024/TT-BNNPTNT từ 2025-07-01| n_48_2013_TT_BNNPTNT
-  n_1725_Q__BCT -->|thay thế Phụ lục II từ 2024-07-01| n_1182_Q__BCT
+  n_1725_Q__BCT -->|thay thế Phụ lục III từ 2024-07-01| n_1182_Q__BCT
   n_18_2017_QH14 -->|sửa đổi điểm đ khoản 1 Điều 24 (mức phạt tiền tối đa trong lĩnh vực quản lý nhà nước về thủy sản đối với cá nhân là 1.000.000.000 đồng) từ 2019-01-01| n_15_2012_QH13
   n_18_2017_TT_BCT -->|bãi bỏ điểm c khoản 2 Điều 1; khoản 2 Điều 2; Điều 4 đến Điều 20; khoản 2 Điều 21 và Điều 22 từ 2017-11-08| n_58_2015_TTLT_BCT_BKHCN
   n_18_2018_TT_BNNPTNT -->|sửa đổi| n_13_2016_TT_BNNPTNT
