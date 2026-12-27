@@ -2,7 +2,7 @@
   "so_hieu": "5922/TB-TCHQ/2024",
   "nhom_hs": "8423",
   "ten_hang": "Máy phân tích thành phần cơ thể Tanita DC-430MA.",
-  "dac_tinh": "Tanita DC-430MA là một bộ sản phẩm bao gồm: Hộp điều khiển (gồm: Máy in nhiệt tích hợp, màn hình LED, phím điều khiển, khe cắm SD, giắc cắm USB, giắc cắm bộ đổi nguồn AC); Bàn cân; Cột (gắn bàn cân và hộp điều khiển). -",
+  "dac_tinh": "Tanita DC-430MA là một bộ sản phẩm bao gồm: Hộp điều khiển (gồm: Máy in nhiệt tích hợp, màn hình LED, phím điều khiển, khe cắm SD, giắc cắm USB, giắc cắm bộ đổi nguồn AC); Bàn cân; Cột (gắn bàn cân và hộp điều khiển). Cân điện tử (cân trọng lượng cơ thể) và đo các dải chỉ số sức khỏe tự động so sánh với một số chỉ số chính để thấy được tình trạng sức khỏe của mình. Máy được ứng dụng dùng trong phòng gym, viện dinh dưỡng, phòng tập Pilates,... (không dùng cho mục đích y tế). Các chỉ số cơ thể được phân tích bao gồm: + Phần trăm mỡ cơ thể/khối lượng mỡ: Khối lượng mỡ là trọng lượng mỡ trong cơ thể. Phần trăm (%) mỡ là tỷ lệ mỡ so với tổng trọng lượng. + Khối lượng cơ: Khối lượng cơ là trọng lượng cơ bắp trong cơ thể + Tổng lượng nước cơ thể: Chỉ số thể hiện phần trăm tổng lượng chất lỏng trong cơ thể so với khối lượng toàn bộ cơ thể. + Chỉ số BMI: Là tỷ lệ chuẩn hóa giữa trọng lượng so với chiều cao, được",
   "ma_ket_luan_8_so": "84231010",
   "ly_do": "mã số 8423.10.10 “- - Hoạt động bằng điện” tại Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam",
   "don_vi_de_nghi": "Cục trưởng Cục Thuế Xuất nhập khẩu",
@@ -10,16 +10,16 @@
   "ly_do_khong_trich": null,
   "canh_bao_ocr": true,
   "nguon": {
-    "tep": "/tmp/tb-pdf-a4/5922-tb-tchq-2024.pdf",
+    "tep": "/opt/oz-wiki-data/tb-pdf/5922-tb-tchq-2024.pdf",
     "sha256": "ed0b374c07f095109f6fffab626f8db86f76a65f266f89da8d84d5abe6160ee2",
     "bytes": 2268632,
     "trang": 4,
-    "cach_lay_chu": "ocr",
+    "cach_lay_chu": "google_vision",
     "so_hieu_trong_pdf": null,
     "so_hieu_khop": null,
     "nam_trong_pdf": null,
     "canh_bao_nam": false,
     "loi_he_thong": null
   },
-  "trich_xuat_luc": "2026-12-20T03:32:33.413Z"
+  "trich_xuat_luc": "2026-12-22T06:37:08.120Z"
 }

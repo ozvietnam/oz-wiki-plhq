@@ -2,9 +2,9 @@
   "so_hieu": "2519/TB-TCHQ/2024",
   "nhom_hs": "8534",
   "ten_hang": "SUB PCB (HDI)",
-  "dac_tinh": "Theo hồ:sơ đề nghị xác định trước mã số, thông tin mặt hàng như sau: -",
+  "dac_tinh": "Một mạch in được cấu tạo từ nhiều vật liệu dẫn điện và cách điện được sắp xếp xen kẽ nhau. Nhờ vậy nó sẽ tạo 2 thành bảng mạch nhỏ. Các lớp để tạo nên một bản mạch PCB gồm: Vật liệu nhựa epoxy kính, cooper, solder mask, silk screen, polymide được chia thành 4, 6 và 8 lớp theo số tín hiệu, được đặc trưng bởi mật độ cao, trọng lượng nhẹ, mỏng. eras Mặt hàng SUB PCB (HDI), model SM-A146B USB PBA REV0.4H là mạch in có cấu tạo gồm 04 lớp đồng lá mỏng, đã vẽ (in) mạch trên cả hai mặt trước và sau, mạch in này chưa được gắn bất kì linh kiện chủ động hay linh kiện bị động nào. Mặt hàng SUB PCB (HDI) là một dạng mạch in cứng (Hard Printed Circuit Board HPCB). - - Sử dụng để kết nối các linh kiện điện tử với nhau nhờ các đường dẫn điện được in trên một tấm vật liệu cách điện. 3.",
   "ma_ket_luan_8_so": "85340030",
-  "ly_do": "mã sô 8534.00.30 “- Nhiều lớp” tại Danh mục hàng hóa xuất khâu, . nhập khâu khẩu Việt Nam",
+  "ly_do": "thuộc nhóm 85.34 “Mạch in”, mã số 8534.00.30 “- Nhiều lớp” tại Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam",
   "don_vi_de_nghi": "Cục trưởng Cục Thuế Xuất nhập khẩu",
   "trang_thai": "ok",
   "ly_do_khong_trich": null,
@@ -14,12 +14,12 @@
     "sha256": "f56de8a57a4ce78fa09270129fe2287abd6492c082cced7fe06785273eda42b9",
     "bytes": 1044020,
     "trang": 2,
-    "cach_lay_chu": "ocr",
+    "cach_lay_chu": "google_vision",
     "so_hieu_trong_pdf": "2519",
     "so_hieu_khop": true,
     "nam_trong_pdf": 2014,
     "canh_bao_nam": true,
     "loi_he_thong": null
   },
-  "trich_xuat_luc": "2026-10-28T08:17:43.502Z"
+  "trich_xuat_luc": "2026-12-22T06:36:54.945Z"
 }

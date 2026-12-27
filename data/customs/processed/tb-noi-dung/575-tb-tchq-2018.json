@@ -2,10 +2,10 @@
   "so_hieu": "575/TB-TCHQ/2018",
   "nhom_hs": "7202",
   "ten_hang": "TOXIBAN® MAX",
-  "dac_tinh": "Bentonite (montmorillonite), Kieselgur (đất điatomic, tỉnh chế), Acid Silicic (kết tủa và sấy khô), Lecithin, Men khô, chiết xuất cúc vạn thọ Tagefes erecta +., Canxi cacbonat. 3.",
+  "dac_tinh": "Bentonite (montmorillonite), Kieselgur (đất diatomic, tinh chế), Acid Silicic (kết tủa và sấy khô), Lecithin, Men khô, chiết xuất cúc vạn thọ Tagetes erecta L., Canxi cacbonat. 3.",
   "ma_ket_luan_8_so": "23099020",
-  "ly_do": "thuộc nhóm 23.09 “Chế phẩm dùng trong chăn nuôi động vật”, phân nhóm 2309.90 “- Loại khác: . mã sô 2309.90.20 “- - Chất tổng hợp, chất bổ sung hoặc phụ gia thức ăn” tại Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam",
-  "don_vi_de_nghi": "Cục trưởng Cục Thuế Xuất nhập khẩu",
+  "ly_do": "thuộc nhóm 23.09 “Chế phẩm dùng trong chăn nuôi động vật”, phân nhóm 2309.90 “- Loại khác:”, mã số 2309.90.20 “- - Chất tổng hợp, chất bổ sung hoặc phụ gia thức ăn” tại Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam",
+  "don_vi_de_nghi": null,
   "trang_thai": "ok",
   "ly_do_khong_trich": null,
   "canh_bao_ocr": true,
@@ -14,12 +14,12 @@
     "sha256": "ac340e1854015e6f86d757ef2a1a84ed2bf59522319272e7fed12fb6efd9e902",
     "bytes": 87842,
     "trang": 2,
-    "cach_lay_chu": "ocr",
-    "so_hieu_trong_pdf": "55",
-    "so_hieu_khop": null,
+    "cach_lay_chu": "google_vision",
+    "so_hieu_trong_pdf": "575",
+    "so_hieu_khop": true,
     "nam_trong_pdf": 2014,
     "canh_bao_nam": true,
     "loi_he_thong": null
   },
-  "trich_xuat_luc": "2026-10-28T09:05:24.176Z"
+  "trich_xuat_luc": "2026-12-22T06:37:07.737Z"
 }

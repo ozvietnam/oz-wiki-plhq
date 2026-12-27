@@ -1,25 +1,25 @@
 {
   "so_hieu": "5079/TB-TCHQ/2022",
   "nhom_hs": "2707",
-  "ten_hang": "Xăng nhiệt phân - Pyrolysis Gasoline Tên hóa chất: Dâu mỏ chưng cât Tên gọi đồng nghĩa: Xăng nhiệt phân - Treated Pyrolysis Gasoline",
-  "dac_tinh": "Thành phần Nông độ (% khối lượng) Benzen 24-39% C9+ 17-31% Toluen 10-21% Hyrocarbon không thơm §-38% Có- C8 không thơm 6-18% Xylen 2-11% C5 không thơm 0.4-6% Styren 0-0.6% - Nguyên liệu trong các ứng dụng công nghiệp hóa chât. 3.",
-  "ma_ket_luan_8_so": null,
-  "ly_do": null,
+  "ten_hang": "Xăng nhiệt phân - Pyrolysis Gasoline Tên hóa chất: Dầu mỏ chưng cất Tên gọi đồng nghĩa: Xăng nhiệt phân - Treated Pyrolysis Gasoline",
+  "dac_tinh": "Thành phần Benzen C9+ Toluen Hyrocarbon không thơm C6- C8 không thơm Xylen C5 không thơm Styren Nồng độ (% khối lượng) 24-39% 17-31% 10-21% 8-38% 6-18% 2-11% 0.4-6% 0-0.6% - Nguyên liệu trong các ứng dụng công nghiệp hóa chất. 3.",
+  "ma_ket_luan_8_so": "27079990",
+  "ly_do": "thuộc nhóm 27.07 “Dầu và các sản phẩm khác từ chưng cất hắc ín than đá ở nhiệt độ cao; các sản phẩm tương tự có khối lượng cấu tử thơm lớn hơn cấu tử không thơm.”, phân nhóm “- Loại khác:”, phân nhóm 2707.99 “- - Loại khác:”, mã số 2707.99.90 - Loại khác” tại Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam",
   "don_vi_de_nghi": "Cục trưởng Cục Thuế xuất nhập khẩu",
-  "trang_thai": "khong_trich_duoc",
-  "ly_do_khong_trich": "không tìm thấy mã kết luận 8 số; không tìm thấy chuỗi kết luận \"thuộc nhóm … mã số …\"",
+  "trang_thai": "ok",
+  "ly_do_khong_trich": null,
   "canh_bao_ocr": true,
   "nguon": {
     "tep": "/opt/oz-wiki-data/tb-pdf/5079-tb-tchq-2022.pdf",
     "sha256": "79abfe48cc2f62db2c1c0f3a5597661d77bbb8944730a2f372ff0021d2f26f19",
     "bytes": 2152654,
     "trang": 4,
-    "cach_lay_chu": "ocr",
-    "so_hieu_trong_pdf": null,
-    "so_hieu_khop": null,
-    "nam_trong_pdf": null,
-    "canh_bao_nam": false,
+    "cach_lay_chu": "google_vision",
+    "so_hieu_trong_pdf": "5079",
+    "so_hieu_khop": true,
+    "nam_trong_pdf": 2014,
+    "canh_bao_nam": true,
     "loi_he_thong": null
   },
-  "trich_xuat_luc": "2026-10-28T07:30:38.139Z"
+  "trich_xuat_luc": "2026-12-22T06:37:06.015Z"
 }

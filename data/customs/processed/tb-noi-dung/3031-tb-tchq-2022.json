@@ -2,9 +2,9 @@
   "so_hieu": "3031/TB-TCHQ/2022",
   "nhom_hs": "2922",
   "ten_hang": "L-ALANINE",
-  "dac_tinh": "L-d-AMINOPROPIONIC ACID 2 : ` - nguyên liệu trong sản xuất dược phẩm và thực phẩm. 3.",
+  "dac_tinh": "L-a-AMINOPROPIONIC ACID 2 nguyên liệu trong sản xuất dược phẩm và thực phẩm. 3.",
   "ma_ket_luan_8_so": "29224900",
-  "ly_do": "thuộc nhóm 29.22 “Hợp chất amino chức oxy, phân nhóm “- Axi - amino, trừ loại chứa 2 chức oxy trở lên, và este của chúng; muối của chúng:\", mã số 2922.49.00 “- - Loại khác ” tại Danh mục hàng hóa xuất khẩu, nhập khâu Việt Nam",
+  "ly_do": "thuộc nhóm 29.22 “Hợp chất amino chức oxy”, phân nhóm “- Axit - amino, trừ loại chứa 2 chức oxy trở lên, và este của chúng; muối của chúng”, mã số 2922.49.00 “- - Loại khác” tại Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam",
   "don_vi_de_nghi": "Cục trưởng Cục Thuế xuất nhập khẩu",
   "trang_thai": "ok",
   "ly_do_khong_trich": null,
@@ -14,12 +14,12 @@
     "sha256": "9245062df86cadc1260b86729a159d002b71dd80bd9f4a285ff04ede33c290c9",
     "bytes": 1385850,
     "trang": 2,
-    "cach_lay_chu": "ocr",
-    "so_hieu_trong_pdf": null,
-    "so_hieu_khop": null,
+    "cach_lay_chu": "google_vision",
+    "so_hieu_trong_pdf": "3031",
+    "so_hieu_khop": true,
     "nam_trong_pdf": null,
     "canh_bao_nam": false,
     "loi_he_thong": null
   },
-  "trich_xuat_luc": "2026-10-28T07:09:38.659Z"
+  "trich_xuat_luc": "2026-12-22T06:36:56.711Z"
 }

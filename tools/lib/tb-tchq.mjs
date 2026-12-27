@@ -209,7 +209,8 @@ export function giaiMaSoHieuTrongVanBan(text) {
   const out = new Set();
   // Lấy phần giữa "Số:" và "TB-TCHQ" rồi bóc SỐ trong đó — chấp nhận rác OCR
   // trong số ("50'26" thay vì "5076").
-  for (const m of t.matchAll(/Số\s*:?\s*([^\n]{0,40}?)\s*\/?\s*TB[-–]?(TCHQ|CHQ)\b/gi)) {
+  // OCR (Tesseract lẫn Google Vision) hay đọc "Số:" thành "Só:"/"Sô:" → nhận biến thể o khi có dấu hai chấm.
+  for (const m of t.matchAll(/(?:Số\s*:?|S[oóòỏõọôồổỗộ]\s*:)\s*([^\n]{0,40}?)\s*\/?\s*TB[-–]?(TCHQ|CHQ)\b/gi)) {
     const p = m[1];
     const nums = [...p.matchAll(/\d+/g)].map((x) => Number(x[0]));
     if (nums.length === 2 && nums[1] > nums[0] && nums[1] - nums[0] <= 300 && /-/.test(p)) {
