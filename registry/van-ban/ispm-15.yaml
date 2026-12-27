@@ -1,0 +1,45 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: ISPM 15
+so_hieu_khac:
+  - ISPM-15
+  - ISPM No. 15
+  - ISPM15
+loai: TIEU_CHUAN
+ten: 'Tiêu chuẩn quốc tế về các biện pháp kiểm dịch thực vật số 15 — Quy định về vật liệu đóng gói bằng gỗ trong thương mại quốc tế (ISPM 15: Regulation of wood packaging material in international trade)'
+co_quan: LHQ
+ngay_ban_hanh: '2002-03-15'
+hieu_luc_tu: '2002-03-15'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - dieu-uoc-quoc-te
+  - kiem-tra-chuyen-nganh/kiem-dich
+  - kiem-tra-chuyen-nganh/bnnmt
+nguon:
+  - url: https://assets.ippc.int/static/media/files/publication/en/2019/02/ISPM_15_2018_En_WoodPackaging_Post-CPM13_Rev_Annex1and2_Fixed_2019-02-01.pdf
+    truy_cap: '2026-12-27'
+  - url: https://www.ippc.int/en/publications/640/
+    truy_cap: '2026-12-27'
+  - url: https://www.ippc.int/en/core-activities/standards-setting/ispms/
+    truy_cap: '2026-12-27'
+  - url: https://assets.ippc.int/static/media/files/publication/en/2026/06/ISPM_List_En_2026-03-25.pdf
+    truy_cap: '2026-12-27'
+  - url: https://www.fao.org/3/mb160e/mb160e.pdf
+    truy_cap: '2026-12-27'
+toan_van:
+  - raw/download/assets.ippc.int/ispm-15.pdf
+  - wiki/sources/ispm-15.md
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn bản PDF gốc bậc A 24 trang của Ban Thư ký Công ước Bảo vệ Thực vật Quốc tế (IPPC / FAO) trên assets.ippc.int (ISPM_15_2018_En_WoodPackaging_Post-CPM13_Rev_Annex1and2_Fixed_2019-02-01.pdf, 1.074.618 byte, SHA-256 fbd4f223195b28cd61adde9e4914886ab5776548d7372d819c6d7aaf746823ed, có lớp chữ đầy đủ), trang ấn phẩm chính thức IPPC Publications #640 (ippc.int/en/publications/640/, cập nhật 13-07-2021, mã ấn phẩm FAO mb160e) và Danh mục ISPM chính thức ngày 25-03-2026 (ISPM_List_En_2026-03-25.pdf): ISPM 15 được thông qua lần đầu tháng 03-2002 (ICPM-4, 11–15/03/2002), sửa đổi Phụ lục 1 tháng 04-2006 (CPM-1), sửa đổi toàn diện lần 1 tháng 03–04/2009 (CPM-4), sửa đổi Phụ lục 1 & Phụ lục 2 tháng 04-2013 (CPM-8) và tháng 04-2018 (CPM-13, xuất bản năm 2019, hiệu đính Hình 4 ngày 01-02-2019). Xác nhận bản sửa đổi 2018 (xuất bản 2019) vẫn là phiên bản hiện hành đang còn hiệu lực tại ngày 27-12-2026 (chưa có phiên bản thay thế mới trong ISPM_List_En_2026-03-25.pdf). Quy định phạm vi vật liệu đóng gói bằng gỗ thô (pallet, kiện, thùng, vật chèn lót dunnage, tang cáp), 6 nhóm miễn trừ (gỗ mỏng <= 6 mm, gỗ chế biến công nghiệp bằng keo/nhiệt/áp suất như ván ép/ván dăm/OSB/veneer...), yêu cầu bóc vỏ, 4 biện pháp xử lý được công nhận (HT 56°C/30 phút, DH 60°C/1 phút, MB >= 10°C/24 giờ, SF >= 20°C/48 giờ hoặc >= 30°C/24 giờ) và cấu trúc dấu mộc IPPC (XX-000 YY).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-27'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Nạp từ thẻ nhu cầu khách tra [miss] (#1426). Tại Việt Nam, ISPM 15 được nội luật hóa thành QCVN 01-2:2009/BNNPTNT (ban hành kèm Thông tư 55/2009/TT-BNNPTNT ngày 28-08-2009, hiệu lực từ 28-02-2010 — hiện đã hợp nhất tại 123/2026/VBHN-TT-BNNMT ngày 07-12-2026 sau khi 15/2023/TT-BNNPTNT bãi bỏ QCVN 01-1:2009 và 12/2025/TT-BNNMT cập nhật tên Bộ NN&MT / Cục Trồng trọt và Bảo vệ thực vật) và được dẫn chiếu bắt buộc đối với bao bì gỗ nhập khẩu tại Mục 2.4 QCVN 01-192:2020/BNNPTNT (15/2020/TT-BNNPTNT, hợp nhất tại 111/2026/VBHN-TT-BNNMT). Lưu ý thực tế: QCVN 01-2:2009/BNNPTNT hài hòa theo bản ISPM 15 (2002/2006) mới ghi nhận 2 biện pháp HT và MB, còn ISPM 15 (2018) đã mở rộng thêm DH và SF.'
+tu_khoa:
+  - ispm-15
+  - vat-lieu-dong-goi-bang-go
+  - pallet-go
+  - dau-ippc
+  - xu-ly-nhiet-ht
+  - xong-hoi-methyl-bromide
+  - kiem-dich-thuc-vat
