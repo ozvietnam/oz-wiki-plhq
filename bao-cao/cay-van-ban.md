@@ -1,6 +1,6 @@
 # Cây văn bản pháp luật XNK — 2026-12-27
 
-3725 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3727 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -436,7 +436,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 
 ### Luật thuế XK, NK; Luật Quản lý thuế `thue/luat-thue`
 
-49 văn bản, 25 chưa hết hiệu lực.
+50 văn bản, 26 chưa hết hiệu lực.
 
 - 🟢 [74/2026/VBHN-NĐ-BTC](../registry/van-ban/74-2026-vbhn-nd-btc.yaml) — Văn bản hợp nhất Nghị định quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp
 - 🟢 [441/2026/NĐ-CP](../registry/van-ban/441-2026-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 320/2025/NĐ-CP quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp được sửa đổi, bổ sung bởi Nghị định số 141/2026/NĐ-CP
@@ -449,6 +449,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [141/2026/NĐ-CP](../registry/van-ban/141-2026-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 68/2026/NĐ-CP quy định về chính sách thuế đối với hộ kinh doanh, cá nhân kinh doanh và Nghị định số 320/2025/NĐ-CP quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp
 - 🟢 [39/2026/TT-BTC](../registry/van-ban/39-2026-tt-btc.yaml) — Quy định mức thu, chế độ thu, nộp phí, lệ phí áp dụng tại cảng, bến thủy nội địa
 - 🟢 [20/2026/TT-BTC](../registry/van-ban/20-2026-tt-btc.yaml) — Quy định chi tiết một số điều của Luật Thuế thu nhập doanh nghiệp và Nghị định số 320/2025/NĐ-CP ngày 15 tháng 12 năm 2025 của Chính phủ quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp
+- 🟢 [68/2026/NĐ-CP](../registry/van-ban/68-2026-nd-cp.yaml) — Quy định về chính sách thuế và quản lý thuế đối với hộ kinh doanh, cá nhân kinh doanh
 - 🟢 [02/2026/NĐ-CP](../registry/van-ban/02-2026-nd-cp.yaml) — Quy định xử phạt vi phạm hành chính trong lĩnh vực phí và lệ phí
 - 🟢 [320/2025/NĐ-CP](../registry/van-ban/320-2025-nd-cp.yaml) — Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp
 - 🟢 [182/2025/NĐ-CP](../registry/van-ban/182-2025-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 134/2016/NĐ-CP ngày 01 tháng 9 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Thuế xuất khẩu, thuế nhập khẩu đã được sửa đổi, bổ sung theo Nghị định số 18/2021/NĐ-CP ngày 11 tháng 3 năm 2021 của Chính phủ
@@ -662,7 +663,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 
 ### Thuế GTGT, TTĐB, BVMT ở khâu nhập khẩu (gồm giảm GTGT) `thue/thue-noi-dia-khau-nk`
 
-76 văn bản, 60 chưa hết hiệu lực.
+77 văn bản, 61 chưa hết hiệu lực.
 
 - 🟢 [74/2026/VBHN-NĐ-BTC](../registry/van-ban/74-2026-vbhn-nd-btc.yaml) — Văn bản hợp nhất Nghị định quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp
 - 🟢 [441/2026/NĐ-CP](../registry/van-ban/441-2026-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 320/2025/NĐ-CP quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp được sửa đổi, bổ sung bởi Nghị định số 141/2026/NĐ-CP
@@ -677,6 +678,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [19/2026/QH16](../registry/van-ban/19-2026-qh16.yaml) — Về thuế bảo vệ môi trường, thuế giá trị gia tăng, thuế tiêu thụ đặc biệt đối với xăng, dầu và nhiên liệu bay
 - ⚫ [14487/CHQ-NVTHQ](../registry/van-ban/14487-chq-nvthq-2026.yaml) — Về việc áp dụng mức thuế bảo vệ môi trường, thuế giá trị gia tăng, thuế tiêu thụ đặc biệt đối với xăng, dầu và nhiên liệu bay theo Quyết định số 482/QĐ-TTg _(hết hiệu lực 2026-04-16)_
 - ⚫ [482/QĐ-TTg](../registry/van-ban/482-qd-ttg-2026.yaml) — Về việc áp dụng mức thuế bảo vệ môi trường, thuế giá trị gia tăng, thuế tiêu thụ đặc biệt đối với xăng, dầu và nhiên liệu bay trong trường hợp cần thiết vì lợi ích quốc gia _(hết hiệu lực 2026-04-16)_
+- 🟢 [68/2026/NĐ-CP](../registry/van-ban/68-2026-nd-cp.yaml) — Quy định về chính sách thuế và quản lý thuế đối với hộ kinh doanh, cá nhân kinh doanh
 - 🟢 [320/2025/NĐ-CP](../registry/van-ban/320-2025-nd-cp.yaml) — Quy định chi tiết một số điều và biện pháp để tổ chức, hướng dẫn thi hành Luật Thuế thu nhập doanh nghiệp
 - 🟢 [149/2025/QH15](../registry/van-ban/149-2025-qh15.yaml) — Luật sửa đổi, bổ sung một số điều của Luật Thuế giá trị gia tăng
 - 🟢 [2371/QĐ-BTC](../registry/van-ban/2371-qd-btc-2025.yaml) — Về việc công bố thủ tục hành chính được sửa đổi, bổ sung trong lĩnh vực hải quan thuộc phạm vi chức năng quản lý của Bộ Tài chính
@@ -4403,13 +4405,14 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 _Cần để biết cơ quan nào đang quản lý sau sáp nhập 2025–2026._
 
-69 văn bản, 50 chưa hết hiệu lực.
+70 văn bản, 51 chưa hết hiệu lực.
 
 - 🟢 [120/2026/VBHN-NĐ-NHNN](../registry/van-ban/120-2026-vbhn-nd-nhnn.yaml) — Quy định chi tiết một số điều của Luật Phòng, chống rửa tiền
 - 🟢 [427/2026/NĐ-CP](../registry/van-ban/427-2026-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 19/2023/NĐ-CP ngày 28 tháng 4 năm 2023 của Chính phủ quy định chi tiết một số điều của Luật Phòng, chống rửa tiền
 - 🟢 [21582/TB-CHQ/2026](../registry/van-ban/21582-tb-chq-2026.yaml) — Thông báo về việc triển khai thực hiện Nghị định số 286/2026/NĐ-CP ngày 17/7/2026 của Chính phủ
 - 🟢 [351/2026/NĐ-CP](../registry/van-ban/351-2026-nd-cp.yaml) — Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Công Thương
 - 🟢 [354/2026/NĐ-CP](../registry/van-ban/354-2026-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 33/2025/NĐ-CP ngày 25 tháng 02 năm 2025 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Xây dựng
+- 🟢 [328/2026/NĐ-CP](../registry/van-ban/328-2026-nd-cp.yaml) — Quy định phòng, chống tin giả, tin sai sự thật
 - 🟢 [313/2026/NĐ-CP](../registry/van-ban/313-2026-nd-cp.yaml) — Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Y tế
 - 🟢 [276/2026/NĐ-CP](../registry/van-ban/276-2026-nd-cp.yaml) — Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Nội vụ
 - 🟢 [50/VBHN-BXD](../registry/van-ban/50-vbhn-bxd-2026.yaml) — Nghị định về thoát nước và xử lý nước thải
