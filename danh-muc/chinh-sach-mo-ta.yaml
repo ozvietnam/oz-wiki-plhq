@@ -444,3 +444,37 @@ quy_tac:
       (được phép nhập khẩu có điều kiện nếu không nằm trong danh mục cấm). Kiểm tra các trường hợp ngoại lệ đặc biệt
       nhập khẩu để nghiên cứu khoa học, bảo hành/sửa chữa hoặc tái nhập theo quy định của Luật Quản lý ngoại thương và NĐ 292/2026/NĐ-CP.
     ranh_gioi_hs_api: 'Chỉ gợi ý chính sách quản lý chuyên ngành theo mô tả; không áp mã HS.'
+  - id: nhap-khau-phe-lieu-nguyen-lieu-san-xuat
+    ten: Phế liệu nhập khẩu làm nguyên liệu sản xuất (điều kiện danh mục, ký quỹ và phế liệu ngoài Danh mục)
+    nhom_hang: >-
+      Phế liệu nhựa (3915), phế liệu giấy (4707), phế liệu thủy tinh (7001), phế liệu sắt thép gang (7204)
+      và phế liệu kim loại màu (7404, 7503, 7602, 7902, 8002, 8111.00.10) nhập khẩu làm nguyên liệu sản xuất
+    tu_khoa_nhan_dien:
+      - phế liệu nhập khẩu
+      - ký quỹ bảo vệ môi trường phế liệu
+      - phế liệu ngoài danh mục
+      - chứng thư giám định phế liệu
+      - bảo lãnh ngân hàng phế liệu
+    loai_tac_dong: KHAC
+    do_tin: VUA_SUY_RA
+    can_cu_so_hieu:
+      - 72/2020/QH14
+      - 46/2026/QH16
+      - 08/2022/NĐ-CP
+      - 13/2023/QĐ-TTg
+      - 43/2024/TT-BTNMT
+      - 44/2024/TT-BTNMT
+      - 48/2026/NĐ-CP
+    nghia_vu_tom_tat: >-
+      Theo Điều 71 Luật BVMT 72/2020/QH14, phế liệu nhập khẩu BẮT BUỘC thuộc Danh mục 24 mã HS tại QĐ 13/2023/QĐ-TTg
+      và đáp ứng QCVN môi trường (QCVN 31, 65, 66:2024 theo TT 43/2024/TT-BTNMT; QCVN 32, 33:2024 theo TT 44/2024/TT-BTNMT).
+      Mọi mã phế liệu NGOÀI Danh mục QĐ 13/2023/QĐ-TTg (như 3915.20.10, 3915.30.10, 3915.90.40, 3915.90.50 hoặc 4707.90.00 khi
+      hết chuyển tiếp Điều 3 k1) KHÔNG ĐƯỢC PHÉP NHẬP KHẨU làm nguyên liệu sản xuất. Với 24 mã hợp lệ, thực hiện ký quỹ BVMT
+      trước khi dỡ hàng xuống cảng (Điều 46 NĐ 08/2022/NĐ-CP: sắt thép 10%/15%/20%; nhựa & giấy 15%/18%/20%; khác 10%),
+      nộp văn bản xác nhận ký quỹ & chứng thư giám định (Điều 45 k8), tối đa 80% công suất và dừng NK phế liệu nhựa từ 31/12/2033
+      (NĐ 48/2026/NĐ-CP). Từ 01/03/2027 (khi Luật 46/2026/QH16 có hiệu lực, hiện CHUA_CO_HIEU_LUC), doanh nghiệp được chọn ký quỹ hoặc bảo lãnh ngân hàng.
+    luu_y_loai_tru: >-
+      Không áp dụng cơ chế phế liệu cho xỉ hạt nhỏ luyện sắt thép 2618.00.00 (Điều 4 k2 QĐ 13/2023/QĐ-TTg chuyển sang pháp luật VLXD),
+      thỏi đúc phế liệu nấu lại 7204.50.00 hay mangan khác 8111.00.90 (không phải phế liệu rời). Phế liệu phát sinh từ DNCX / khu phi thuế quan
+      bán vào nội địa loại trừ một số yêu cầu theo Điều 45 khoản 4 NĐ 08/2022/NĐ-CP và Mục 1.1.2 QCVN.
+    ranh_gioi_hs_api: 'Chỉ gợi ý chính sách quản lý chuyên ngành theo mô tả; không áp mã HS.'

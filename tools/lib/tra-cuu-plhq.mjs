@@ -2450,6 +2450,10 @@ export function phanLoaiChuDeDanSuNoiDia(qInfo) {
         || !laNguCanhBienPhongXnk
       );
 
+  const laXayDungNhaOOos = !laNguCanhBienPhongXnk && (hasD
+    ? boundary('(?:giấy\\s+phép\\s+)?xây\\s+dựng\\s+nhà\\s+ở(?:\\s+riêng\\s+lẻ)?|nhà\\s+ở\\s+riêng\\s+lẻ').test(src)
+    : boundary('(?:giay\\s+phep\\s+)?xay\\s+dung\\s+nha\\s+o(?:\\s+rieng\\s+le)?|nha\\s+o\\s+rieng\\s+le').test(src));
+
   const laThuanDanSuCore = (hasD
     ? boundary(
         'ly\\s+hôn|chia\\s+tài\\s+sản|thừa\\s+kế|di\\s+chúc|sổ\\s+đỏ|quyền\\s+sử\\s+dụng\\s+đất'
@@ -2471,7 +2475,8 @@ export function phanLoaiChuDeDanSuNoiDia(qInfo) {
         + '|cho\\s+vay\\s+lai\\s+nang|giao\\s+dich\\s+dan\\s+su|bo\\s+luat\\s+dan\\s+su|khoi\\s+to\\s+hinh\\s+su|dang\\s+ky\\s+ket\\s+hon|tinh\\s+trang\\s+hon\\s+nhan',
       ).test(src))
     || laChungCuOos
-    || laVuotDenDoOos;
+    || laVuotDenDoOos
+    || laXayDungNhaOOos;
 
   const laThiThucDuLichOos = !laNguCanhBienPhongXnk && (hasD
     ? boundary('thị\\s+thực\\s+du\\s+lịch|xin\\s+thị\\s+thực|cấp\\s+thị\\s+thực|visa\\s+du\\s+lịch|e-?visa').test(src)

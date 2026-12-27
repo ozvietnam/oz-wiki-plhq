@@ -1,0 +1,60 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 05/2025/NĐ-CP
+loai: NGHI_DINH
+ten: Sửa đổi, bổ sung một số điều của Nghị định số 08/2022/NĐ-CP ngày 10 tháng 01 năm 2022 của Chính phủ quy định chi tiết một số điều của Luật Bảo vệ môi trường
+co_quan: CP
+ngay_ban_hanh: '2025-01-06'
+hieu_luc_tu: '2025-01-06'
+tinh_trang: HET_HIEU_LUC_MOT_PHAN
+nhanh:
+  - kiem-tra-chuyen-nganh/bnnmt
+quan_he:
+  sua_doi:
+    - so_hieu: 08/2022/NĐ-CP
+      pham_vi: sửa đổi, bổ sung nhiều điều và phụ lục (bao gồm khoản 18 Điều 1 sửa khoản 4 và bổ sung khoản 11 Điều 45 về nhập khẩu phế liệu <= 80% công suất thiết kế)
+      tu_ngay: '2025-01-06'
+      can_cu: Điều 1 NĐ 05/2025/NĐ-CP
+nguon:
+  - url: https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-05-2025-nd-cp-43838.htm
+    truy_cap: '2026-12-27'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=212284
+    truy_cap: '2026-12-27'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/1/43838/54238-1-2025155-15605-2025-nd-cp.pdf
+    truy_cap: '2026-12-27'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/1/43838/54241-1-2025157-15805-2025-nd-cp.pdf
+    truy_cap: '2026-12-27'
+toan_van:
+  - raw/download/congbaocdn.chinhphu.vn/05-2025-nd-cp-p1.pdf
+  - raw/download/congbaocdn.chinhphu.vn/05-2025-nd-cp-p2.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu 2 phần PDF Công báo số 155–158 ngày 24-01-2025 (185 trang, lớp chữ, Phó Thủ tướng Trần Hồng Hà ký ngày 06-01-2025) và thẻ docid=212284: gồm 06 Điều và Phụ lục sửa đổi NĐ 08/2022/NĐ-CP, có hiệu lực từ ngày ký 06-01-2025. Khoản 18 Điều 1 giới hạn khối lượng phế liệu nhập khẩu tối đa không quá 80% nhu cầu công suất thiết kế (khoản 4 Điều 45) và bổ sung tiêu chí điều chỉnh Danh mục phế liệu (khoản 11 Điều 45). Bị NĐ 48/2026/NĐ-CP (29-01-2026) sửa đổi, bãi bỏ một số quy định chuyển tiếp (khoản 4 Điều 5 tại Điều 37) và được hợp nhất tại 49/VBHN-BNNMT -> HET_HIEU_LUC_MOT_PHAN.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-27'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Sửa đổi, bổ sung một số điều của Nghị định số 08/2022/NĐ-CP ngày 10 tháng 01 năm 2022 của Chính phủ quy định chi tiết một số điều của Luật Bảo vệ môi trường như sau: 1. Sửa đổi, bổ sung Điều 3 như sau:'
+      trang_pdf: 1
+      sha256_pdf: d40c6e8336a81b0022d6166c32164565bcb4b46e774648926989848e2c8d07a7
+    - dieu: 2
+      noi_dung: 'Điều 2. Thay thế, bãi bỏ một số quy định của Nghị định số 08/2022/NĐ-CP ngày 10 tháng 01 năm 2022 của Chính phủ quy định chi tiết một số điều của Luật Bảo vệ môi trường như sau: 1. Thay thế một số phụ lục sau đây: a) Phụ lục XXII; b) Phụ lục XXIII.'
+      trang_pdf: 70
+      sha256_pdf: d40c6e8336a81b0022d6166c32164565bcb4b46e774648926989848e2c8d07a7
+    - dieu: 3
+      noi_dung: 'Điều 3. Sửa đổi, bổ sung, bãi bỏ một số điều của các nghị định có liên quan 1. Sửa đổi, bổ sung, bãi bỏ một số điều của Nghị định số 134/2016/NĐ-CP ngày 01 tháng 9 năm 2016 của Chính phủ quy định chi tiết một số điều và biện pháp thi hành Luật Thuế xuất khẩu, thuế nhập khẩu như sau:'
+      trang_pdf: 70
+      sha256_pdf: d40c6e8336a81b0022d6166c32164565bcb4b46e774648926989848e2c8d07a7
+    - dieu: 4
+      noi_dung: Điều 4. Điều khoản thi hành Nghị định này có hiệu lực thi hành kể từ ngày ký ban hành.
+      trang_pdf: 71
+      sha256_pdf: d40c6e8336a81b0022d6166c32164565bcb4b46e774648926989848e2c8d07a7
+    - dieu: 5
+      noi_dung: Điều 5. Quy định chuyển tiếp 1. Hồ sơ đầy đủ, hợp lệ đã được cơ quan nhà nước có thẩm quyền tiếp nhận để giải quyết theo thủ tục hành chính về môi trường trước ngày Nghị định này có hiệu lực (trừ các điều, khoản chuyển tiếp quy định tại Điều 168 Nghị định số 08/2022/NĐ-CP) thì tiếp tục được giải quyết theo quy định tại thời điểm tiếp nhận, trừ trường hợp tổ chức, cá nhân đề nghị thực hiện theo quy định của Nghị định này.
+      trang_pdf: 71
+      sha256_pdf: d40c6e8336a81b0022d6166c32164565bcb4b46e774648926989848e2c8d07a7
+    - dieu: 6
+      noi_dung: Điều 6. Trách nhiệm thi hành 1. Các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân cấp tỉnh có trách nhiệm hướng dẫn thi hành các điều, khoản được giao trong Nghị định này và rà soát các văn bản đã ban hành để sửa đổi, bổ sung hoặc thay thế cho phù hợp với quy định của Nghị định này.
+      trang_pdf: 73
+      sha256_pdf: d40c6e8336a81b0022d6166c32164565bcb4b46e774648926989848e2c8d07a7
+ghi_chu: Bản sửa đổi lần 1 của NĐ 08/2022/NĐ-CP; quy định ngưỡng 80% công suất thiết kế trong Giấy phép môi trường cho phế liệu nhập khẩu.

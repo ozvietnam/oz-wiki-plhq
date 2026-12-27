@@ -1945,6 +1945,7 @@ async function layLiveStore() {
       ['cap_so_do_kho', hoiPhapLuat(root, 'cap so do mat bang kho ngoai quan hai quan', { limit: 5 }), true],
       ['lam_so_do_ham_hang', hoiPhapLuat(root, 'huong dan lam so do ham hang tau bien hai quan', { limit: 5 }), true],
       ['nk_thang_may_chung_cu', hoiPhapLuat(root, 'Nhập khẩu thang máy cho dự án chung cư áp dụng thủ tục hải quan và miễn thuế thế nào?', { limit: 5 }), true],
+      ['nk_vlxd_nha_o_rieng_le', hoiPhapLuat(root, 'Nhập khẩu vật liệu xây dựng phục vụ nhà ở riêng lẻ thực hiện thủ tục hải quan thế nào?', { limit: 5 }), true],
     ].map(([id, r, extraOk]) => ({
       id,
       trust: r.do_tin_cay_tra_loi,
@@ -1956,6 +1957,8 @@ async function layLiveStore() {
       'thủ tục sang tên sổ đỏ đất ở',
       'phí quản lý chung cư',
       'mua bán căn hộ chung cư',
+      'giấy phép xây dựng nhà ở riêng lẻ nộp hồ sơ ở đâu',
+      'giay phep xay dung nha o rieng le can ban ve gi',
       'lam so do dat o',
       'mua ban can ho chung cu',
       'phi quan ly chung cu',
