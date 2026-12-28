@@ -15,21 +15,25 @@ nguon:
     truy_cap: '2026-11-21'
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'đối chiếu toàn văn PDF ký số bậc A trên Cổng Hải quan (files.customs.gov.vn/CustomsCMS/TONG_CUC/2026/4/17/NGH!%20QUYET.pdf, id=103261) và Nghị quyết 43/2026/NQ-CP: Nghị quyết 19/2026/QH16 ngày 12-04-2026 của Quốc hội, hiệu lực từ 16-04-2026; Điều 1 thuế BVMT đối với xăng (trừ etanol), dầu diezel, dầu hỏa, dầu mazut và nhiên liệu bay là 0 đồng/lít; Điều 2 thuộc đối tượng không phải kê khai, tính nộp thuế GTGT nhưng được khấu trừ thuế GTGT đầu vào; Điều 3 thuế suất thuế TTĐB đối với xăng các loại là 0%; Điều 1 và Điều 2 được Nghị quyết 43/2026/NQ-CP kéo dài thời hạn áp dụng đến hết 31-12-2026'
+  pham_vi: 'đối chiếu toàn văn PDF ký số bậc A trên Cổng Hải quan (files.customs.gov.vn/CustomsCMS/TONG_CUC/2026/4/17/NGH!%20QUYET.pdf, id=103261, 2 trang ảnh, SHA-256 b60054eb578dcac71875870fb28635a8d73e277b82265093fe3bbc394ebd54a0), bản OCR (raw/ocr/19-2026-qh16.ocr.txt, SHA-256 979ac3973aa275cc96fcdd8b0a734f1a458d874574dadb39869b025d47d2a673) và chuỗi NQ 34/2026/NQ-CP, NQ 43/2026/NQ-CP, NQ 45/2026/NQ-CP: Nghị quyết 19/2026/QH16 ngày 12-04-2026 của Quốc hội, hiệu lực từ 16-04-2026; Điều 1 thuế BVMT đối với xăng (trừ etanol), dầu diezel, dầu hỏa, dầu mazut và nhiên liệu bay là 0 đồng/lít; Điều 2 thuộc đối tượng không phải kê khai, tính nộp thuế GTGT nhưng được khấu trừ thuế GTGT đầu vào; Điều 3 thuế suất thuế TTĐB đối với xăng các loại là 0%; Điều 1 và Điều 2 được NQ 34/2026/NQ-CP kéo dài qua Q3/2026 (01-07 đến 30-09-2026) và NQ 43/2026/NQ-CP kéo dài tiếp đến hết 31-12-2026; Điều 3 (đã được điều chỉnh bởi khoản 2 Điều 3 NQ 43/2026/NQ-CP) hết hiệu lực từ 01-11-2026 theo khoản 2 Điều 2 NQ 45/2026/NQ-CP (thay bằng quy định TTĐB xăng 0% đến hết 31-03-2027 tại NQ 45/2026/NQ-CP).'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-11-21'
-  boi: tho-bo-ba-01@ozvietnam
+  ngay: '2026-12-28'
+  boi: agy@ozvietnam
   dieu_khoan:
     - dieu: 1
       noi_dung: 'Về thuế bảo vệ môi trường: Mức thuế bảo vệ môi trường đối với xăng (trừ etanol), dầu diezel, dầu hỏa, dầu mazut và nhiên liệu bay là 0 đồng/lít.'
+      sha256_pdf: 979ac3973aa275cc96fcdd8b0a734f1a458d874574dadb39869b025d47d2a673
     - dieu: 2
       noi_dung: 'Về thuế giá trị gia tăng: Xăng, dầu diezel, dầu hỏa, dầu mazut và nhiên liệu bay thuộc đối tượng không phải kê khai, tính nộp thuế giá trị gia tăng nhưng được khấu trừ thuế giá trị gia tăng đầu vào.'
+      sha256_pdf: 979ac3973aa275cc96fcdd8b0a734f1a458d874574dadb39869b025d47d2a673
     - dieu: 3
       noi_dung: 'Về thuế tiêu thụ đặc biệt: Thuế suất thuế tiêu thụ đặc biệt đối với xăng các loại là 0%.'
+      sha256_pdf: 979ac3973aa275cc96fcdd8b0a734f1a458d874574dadb39869b025d47d2a673
     - dieu: 4
       noi_dung: 'Điều 4. Điều khoản thi hành 1. Nghị quyết này có hiệu lực thi hành từ ngày 16 tháng 4 năm 2026 đến hết ngày 30 tháng 6 năm 2026, trừ trường hợp quy định tại khoản 2 Điều này.'
       trang_pdf: 1
-ghi_chu: 'Điều 1 (thuế BVMT 0 đồng/lít) và Điều 2 (không kê khai, tính nộp thuế GTGT — mã VK240 trên VNACCS/VCIS theo CV 15289/CHQ-NVTHQ) được Nghị quyết 43/2026/NQ-CP kéo dài thời hạn áp dụng đến hết ngày 31-12-2026; Điều 3 (thuế TTĐB xăng 0%) được Nghị quyết 45/2026/NQ-CP kéo dài đến hết ngày 31-03-2027.'
+      sha256_pdf: 979ac3973aa275cc96fcdd8b0a734f1a458d874574dadb39869b025d47d2a673
+ghi_chu: 'Điều 1 (thuế BVMT 0 đồng/lít) và Điều 2 (không kê khai, tính nộp thuế GTGT — mã VK240 trên VNACCS/VCIS theo CV 15289/CHQ-NVTHQ và CV 22446/CHQ-NVTHQ) được NQ 34/2026/NQ-CP kéo dài từ 01-07 đến 30-09-2026 và NQ 43/2026/NQ-CP kéo dài tiếp từ 01-10 đến hết ngày 31-12-2026; Điều 3 (đã điều chỉnh bởi khoản 2 Điều 3 NQ 43/2026/NQ-CP) hết hiệu lực từ 01-11-2026 theo khoản 2 Điều 2 NQ 45/2026/NQ-CP (thuế TTĐB xăng các loại 0% đến hết ngày 31-03-2027).'
 toan_van:
   - raw/download/files.customs.gov.vn/19-2026-qh16.pdf
   - raw/ocr/19-2026-qh16.ocr.txt
