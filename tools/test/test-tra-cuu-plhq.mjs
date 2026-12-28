@@ -1945,6 +1945,9 @@ async function layLiveStore() {
       ['cap_so_do_kho', hoiPhapLuat(root, 'cap so do mat bang kho ngoai quan hai quan', { limit: 5 }), true],
       ['lam_so_do_ham_hang', hoiPhapLuat(root, 'huong dan lam so do ham hang tau bien hai quan', { limit: 5 }), true],
       ['nk_thang_may_chung_cu', hoiPhapLuat(root, 'Nhập khẩu thang máy cho dự án chung cư áp dụng thủ tục hải quan và miễn thuế thế nào?', { limit: 5 }), true],
+      ['nk_vlxd_nha_o_rieng_le', hoiPhapLuat(root, 'Nhập khẩu vật liệu xây dựng phục vụ nhà ở riêng lẻ thực hiện thủ tục hải quan thế nào?', { limit: 5 }), true],
+      ['ktcl_qcvn_nha_o_rieng_le', hoiPhapLuat(root, 'kiểm tra chất lượng hợp quy QCVN cửa chống cháy lắp cho nhà ở riêng lẻ', { limit: 5 }), true],
+      ['co_thong_quan_thang_may_nha_o', hoiPhapLuat(root, 'cấp C/O và thông quan thang máy gia đình dùng cho nhà ở riêng lẻ', { limit: 5 }), true],
     ].map(([id, r, extraOk]) => ({
       id,
       trust: r.do_tin_cay_tra_loi,
@@ -1952,10 +1955,22 @@ async function layLiveStore() {
       extraOk,
     }));
 
+    const nonOosNhaO = [
+      ['ktcl_gach_op_lat_nha_o_khong_dau', hoiPhapLuat(root, 'kiem tra chat luong gach op lat vlxd dung cho nha o rieng le', { limit: 5 })],
+      ['thue_nk_thang_may_nha_o_khong_dau', hoiPhapLuat(root, 'thue nhap khau thang may gia dinh lap cho nha o rieng le', { limit: 5 })],
+    ].map(([id, r]) => ({
+      id,
+      trust: r.do_tin_cay_tra_loi,
+      oos: Boolean(r.ngoai_pham_vi),
+      n: r.van_ban_lien_quan.length,
+    }));
+
     const oosRound2 = [
       'thủ tục sang tên sổ đỏ đất ở',
       'phí quản lý chung cư',
       'mua bán căn hộ chung cư',
+      'giấy phép xây dựng nhà ở riêng lẻ nộp hồ sơ ở đâu',
+      'giay phep xay dung nha o rieng le can ban ve gi',
       'lam so do dat o',
       'mua ban can ho chung cu',
       'phi quan ly chung cu',
@@ -1978,12 +1993,13 @@ async function layLiveStore() {
     const redosMs = performance.now() - tRedos0;
 
     t(
-      '(14i) Không dấu làm/cấp sơ đồ kho/hầm hàng & NK thang máy dự án chung cư đạt CAO; 10 ca OOS đạt 10/10; ReDoS 40.000x "giao thong" < 50ms',
+      '(14i) Không dấu làm/cấp sơ đồ kho/hầm hàng & NK/KTCL VLXD/thang máy nhà ở riêng lẻ không bị OOS chặn oan; 10 ca OOS đạt 10/10; ReDoS 40.000x "giao thong" < 50ms',
       xnkRound2.every((x) => !x.oos && x.trust === 'CAO' && x.extraOk)
+        && nonOosNhaO.every((x) => !x.oos && x.trust !== 'KHONG_TIM_THAY' && x.n > 0)
         && oosRound2.every((x) => x.oos && x.trust === 'KHONG_TIM_THAY')
         && redosOut.laChuDeThuanDanSuNoiDia === true
         && redosMs < 50,
-      JSON.stringify({ xnkRound2, oosFails: oosRound2.filter((x) => !x.oos), redosMs: Number(redosMs.toFixed(2)) }),
+      JSON.stringify({ xnkRound2, nonOosNhaO, oosFails: oosRound2.filter((x) => !x.oos), redosMs: Number(redosMs.toFixed(2)) }),
     );
   }
 }

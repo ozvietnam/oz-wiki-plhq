@@ -1,0 +1,68 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 153/2026/VBHN-LQ-VPQH
+loai: VAN_BAN_HOP_NHAT
+ten: Văn bản hợp nhất Luật Thú y
+co_quan: VPQH
+ngay_ban_hanh: '2026-09-25'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/kiem-dich
+quan_he:
+  hop_nhat:
+    - 79/2015/QH13
+    - 146/2025/QH15
+    - 21/2026/QH16
+nguon:
+  - url: https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-153-2026-vbhn-lq-vpqh-470650.htm
+    truy_cap: '2026-12-27'
+  - url: https://congbaocdn.chinhphu.vn/180507251028987904/2026/10/6/470650-1791254966_v1_1791270596_signed.pdf
+    truy_cap: '2026-12-27'
+toan_van: raw/download/congbaocdn.chinhphu.vn/153-2026-vbhn-lq-vpqh.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu toàn văn PDF lớp chữ nguồn bậc A trên congbaocdn.chinhphu.vn (Công báo số 538-VBHN ngày 06-10-2026, 76 trang, SHA-256 9d532dec07e58a8b693e520a2a3ecf695c18cb800719505942950266ff2f3946, Chủ nhiệm VPQH Lê Quang Mạnh ký xác thực ngày 25-09-2026): hợp nhất Luật Thú y 79/2015/QH13 với Luật Quy hoạch 21/2017/QH14, Luật 146/2025/QH15 (01-01-2026) và Luật 21/2026/QH16 (01-01-2027). Ghi nhận Điều 46 mới (đăng ký kiểm dịch động vật, sản phẩm động vật nhập khẩu chuyển về Bộ NN&MT / Chủ tịch UBND cấp tỉnh từ 01-01-2027) và Điều 45 đã bãi bỏ từ 01-01-2026.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-27'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh Luật này quy định về phòng bệnh, chữa bệnh, chống dịch bệnh động vật; kiểm dịch động vật, sản phẩm động vật; kiểm soát giết mổ động vật, sơ chế, chế biến động vật, sản phẩm động vật; kiểm tra vệ sinh thú y; quản lý thuốc thú y; hành nghề thú y.
+      trang_pdf: 2
+      sha256_pdf: 9d532dec07e58a8b693e520a2a3ecf695c18cb800719505942950266ff2f3946
+    - dieu: 2
+      noi_dung: Điều 2. Đối tượng áp dụng Luật này áp dụng đối với tổ chức, cá nhân trong nước và tổ chức, cá nhân nước ngoài có liên quan đến hoạt động thú y tại Việt Nam.
+      trang_pdf: 2
+      sha256_pdf: 9d532dec07e58a8b693e520a2a3ecf695c18cb800719505942950266ff2f3946
+    - dieu: 3
+      noi_dung: 'Điều 3. Giải thích từ ngữ Trong Luật này, các từ ngữ dưới đây được hiểu như sau: 1. Động vật bao gồm:'
+      trang_pdf: 2
+      sha256_pdf: 9d532dec07e58a8b693e520a2a3ecf695c18cb800719505942950266ff2f3946
+    - dieu: 19
+      noi_dung: Điều 19. Khai báo, chẩn đoán, điều tra dịch bệnh động vật 1. Chủ vật nuôi, chủ cơ sở chăn nuôi, nuôi trồng thủy sản, cá nhân hành nghề thú y khi phát hiện động vật mắc bệnh, chết, có dấu hiệu mắc bệnh truyền nhiễm phải báo ngay cho thú y xã29, Ủy ban nhân dân cấp xã hoặc cơ quan quản lý chuyên ngành thú y nơi gần nhất.
+      trang_pdf: 18
+      sha256_pdf: 9d532dec07e58a8b693e520a2a3ecf695c18cb800719505942950266ff2f3946
+    - dieu: 35
+      noi_dung: 'Điều 35. Tổ chức chống dịch bệnh động vật thủy sản trong vùng có dịch 1. Khi công bố dịch, người có thẩm quyền công bố dịch bệnh động vật thủy sản chỉ đạo các cơ quan, ban, ngành, tổ chức, cá nhân có liên quan thực hiện các biện pháp sau đây: 67'
+      trang_pdf: 32
+      sha256_pdf: 9d532dec07e58a8b693e520a2a3ecf695c18cb800719505942950266ff2f3946
+    - dieu: 52
+      noi_dung: Điều 52. Vận chuyển mẫu bệnh phẩm 1. Tổ chức, cá nhân có nhu cầu đưa vào Việt Nam, gửi ra nước ngoài mẫu bệnh phẩm phải đăng ký và gửi hồ sơ tới Cơ quan quản lý chuyên ngành thú y trung ương110 để được phép vận chuyển. 2. Mẫu bệnh phẩm gửi tới cơ sở xét nghiệm phải được bao gói, bảo quản, vận chuyển theo quy định, bảo đảm yêu cầu vệ sinh thú y, không làm phát tán mầm bệnh, không gây ô nhiễm môi trường. 110
+      trang_pdf: 44
+      sha256_pdf: 9d532dec07e58a8b693e520a2a3ecf695c18cb800719505942950266ff2f3946
+    - dieu: 67
+      noi_dung: Điều 67. Nội dung kiểm soát sơ chế, chế biến động vật, sản phẩm động vật 1. Kiểm tra việc thực hiện yêu cầu vệ sinh thú y đối với cơ sở sơ chế, chế biến động vật, sản phẩm động vật theo quy định tại khoản 3 và khoản 4 Điều 69 của Luật này. 2. Kiểm tra việc thực hiện các quy định đối với người trực tiếp tham gia sơ chế, chế biến động vật, sản phẩm động vật.
+      trang_pdf: 52
+      sha256_pdf: 9d532dec07e58a8b693e520a2a3ecf695c18cb800719505942950266ff2f3946
+    - dieu: 82
+      noi_dung: 'Điều 82. Cấp lại Giấy chứng nhận lưu hành thuốc thú y138 1. Giấy chứng nhận lưu hành thuốc thú y được cấp lại trong trường hợp sau đây: 136'
+      trang_pdf: 59
+      sha256_pdf: 9d532dec07e58a8b693e520a2a3ecf695c18cb800719505942950266ff2f3946
+    - dieu: 98
+      noi_dung: Điều 98. Cấp, cấp lại, gia hạn, thu hồi Giấy chứng nhận đủ điều kiện nhập khẩu thuốc thú y155 1. Chủ tịch Ủy ban nhân dân cấp tỉnh cấp, cấp lại, gia hạn, thu hồi Giấy chứng nhận đủ điều kiện nhập khẩu thuốc thú y.
+      trang_pdf: 67
+      sha256_pdf: 9d532dec07e58a8b693e520a2a3ecf695c18cb800719505942950266ff2f3946
+    - dieu: 115
+      noi_dung: Điều 115. Hiệu lực thi hành 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 7 năm 2016. 2. Pháp lệnh Thú y số 18/2004/PL-UBTVQH11 hết hiệu lực kể từ ngày Luật này có hiệu lực thi hành. 3. Các loại giấy phép, giấy chứng nhận, chứng chỉ trong lĩnh vực thú y đã được cấp trước ngày Luật này có hiệu lực mà chưa hết thời hạn thì vẫn có giá trị sử dụng cho đến khi hết thời hạn.
+      trang_pdf: 76
+      sha256_pdf: 9d532dec07e58a8b693e520a2a3ecf695c18cb800719505942950266ff2f3946
+ghi_chu: Văn bản hợp nhất Luật Thú y tính đến Luật 21/2026/QH16 (phần sửa bởi 21/2026/QH16 hiệu lực từ 01-01-2027). Luật 21/2017/QH14 chưa lập mục riêng trong sổ.

@@ -1,0 +1,62 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 43/2024/TT-BTNMT
+loai: THONG_TU
+ten: Ban hành quy chuẩn kỹ thuật quốc gia về phế liệu nhập khẩu từ nước ngoài làm nguyên liệu sản xuất (QCVN 31, 65, 66:2024/BTNMT)
+co_quan: BTNMT
+ngay_ban_hanh: '2024-12-30'
+hieu_luc_tu: '2025-06-30'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bnnmt
+quan_he:
+  huong_dan:
+    - 72/2020/QH14
+    - 08/2022/NĐ-CP
+    - 13/2023/QĐ-TTg
+  bai_bo:
+    - so_hieu: 09/2018/TT-BTNMT
+      pham_vi: Điểm a khoản 2 Điều 2 làm hết hiệu lực Thông tư 09/2018/TT-BTNMT (trừ quy định chuyển tiếp tại khoản 4 Điều 2)
+      tu_ngay: '2025-06-30'
+      can_cu: Điểm a khoản 2 Điều 2 Thông tư 43/2024/TT-BTNMT
+    - so_hieu: 01/2019/TT-BTNMT
+      pham_vi: Điểm b khoản 2 Điều 2 làm hết hiệu lực Thông tư 01/2019/TT-BTNMT
+      tu_ngay: '2025-06-30'
+      can_cu: Điểm b khoản 2 Điều 2 Thông tư 43/2024/TT-BTNMT
+    - so_hieu: 08/2018/TT-BTNMT
+      pham_vi: Khoản 3 Điều 2 làm hết hiệu lực QCVN 31:2018/BTNMT ban hành kèm theo Thông tư 08/2018/TT-BTNMT (trừ quy định chuyển tiếp tại khoản 4 Điều 2)
+      tu_ngay: '2025-06-30'
+      can_cu: Khoản 3 Điều 2 Thông tư 43/2024/TT-BTNMT
+danh_muc_hs:
+  tep: danh-muc/43-2024-tt-btnmt.csv
+  phien_ban_ahtn: AHTN_2022
+  nguon: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/12/43932/54406-1-2025203-20443-2024-tt-btnmt.pdf
+  trich_boi: antigravity@ozvietnam
+  ngay: '2026-12-27'
+  da_doi_chieu: true
+  ghi_chu: 'Đối chiếu nguyên văn Công báo số 203+204 ngày 30-01-2025 (trang PDF 15, 24, 45): gồm 13 dòng / 13 mã HS 8 số duy nhất thuộc QCVN 31:2024/BTNMT (6 mã sắt/thép/gang 7204), QCVN 65:2024/BTNMT (1 mã thủy tinh 70010000 tại Mục 1.1.1) và QCVN 66:2024/BTNMT (6 mã kim loại màu 7404, 7503, 7602, 7902, 8002, 81110010). Khớp 13/13 với nhóm tương ứng của QĐ 13/2023/QĐ-TTg.'
+nguon:
+  - url: https://congbao.chinhphu.vn/van-ban/thong-tu-so-43-2024-tt-btnmt-43932.htm
+    truy_cap: '2026-12-27'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/12/43932/54406-1-2025203-20443-2024-tt-btnmt.pdf
+    truy_cap: '2026-12-27'
+toan_van: raw/download/congbaocdn.chinhphu.vn/43-2024-tt-btnmt.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đối chiếu toàn văn PDF Công báo số 203+204 ngày 30-01-2025 (50 trang, lớp chữ, SHA-256 d7544f9dfb7e101293e32507d6c13dd5beb8ad72340b372ef6971420efedadba, Thứ trưởng Lê Công Thành ký ngày 30-12-2024): ban hành 03 QCVN phế liệu nhập khẩu (QCVN 31:2024/BTNMT sắt-thép-gang, QCVN 65:2024/BTNMT thủy tinh, QCVN 66:2024/BTNMT kim loại màu). Điều 2 khoản 1 quy định hiệu lực sau 06 tháng kể từ ngày ký (30-06-2025), bãi bỏ 09/2018/TT-BTNMT, 01/2019/TT-BTNMT và QCVN 31:2018/BTNMT của 08/2018/TT-BTNMT; đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-27'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Ban hành kèm theo Thông tư này ba (03) quy chuẩn kỹ thuật quốc gia về phế liệu nhập khẩu từ nước ngoài làm nguyên liệu sản xuất, bao gồm: 1. QCVN 31:2024/BTNMT - Quy chuẩn kỹ thuật quốc gia về phế liệu sắt, thép, gang nhập khẩu từ nước ngoài làm nguyên liệu sản xuất; 2. QCVN 65:2024/BTNMT - Quy chuẩn kỹ thuật quốc gia về phế liệu thủy tinh nhập khẩu từ nước ngoài làm nguyên liệu sản xuất;'
+      trang_pdf: 2
+      sha256_pdf: d7544f9dfb7e101293e32507d6c13dd5beb8ad72340b372ef6971420efedadba
+    - dieu: 2
+      noi_dung: Điều 2. Điều khoản thi hành 1. Thông tư này có hiệu lực thi hành sau 06 tháng kể từ ngày ký ban hành.
+      trang_pdf: 2
+      sha256_pdf: d7544f9dfb7e101293e32507d6c13dd5beb8ad72340b372ef6971420efedadba
+    - dieu: 3
+      noi_dung: Điều 3. Tổ chức thực hiện 1. Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Thông tư này. 2. Trường hợp các văn bản quy phạm pháp luật làm căn cứ được viện dẫn trong Thông tư này được sửa đổi, bổ sung hoặc thay thế thì áp dụng theo văn bản quy phạm pháp luật được sửa đổi, bổ sung hoặc văn bản thay thế./.
+      trang_pdf: 3
+      sha256_pdf: d7544f9dfb7e101293e32507d6c13dd5beb8ad72340b372ef6971420efedadba
+ghi_chu: Quy chuẩn phế liệu sắt thép gang (QCVN 31), thủy tinh (QCVN 65) và kim loại màu (QCVN 66); đồng hành với TT 44/2024/TT-BTNMT và QĐ 13/2023/QĐ-TTg; đã thay thế và làm hết hiệu lực 09/2018/TT-BTNMT, 01/2019/TT-BTNMT và QCVN 31:2018/BTNMT của 08/2018/TT-BTNMT.
