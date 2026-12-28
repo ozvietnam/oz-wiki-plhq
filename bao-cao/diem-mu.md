@@ -1,16 +1,15 @@
 # Báo cáo điểm mù — 2026-12-28
 
-Tổng 3160 điểm: **26 cao**, 57 vừa, 3077 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3150 điểm: **27 cao**, 47 vừa, 3076 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
 | Nhóm | Mức | Số điểm | Luồng việc |
 |---|---|---|---|
-| Sắp hết hiệu lực (≤60 ngày) | Cao | 23 | `hieu-luc` |
+| Sắp hết hiệu lực (≤60 ngày) | Cao | 24 | `hieu-luc` |
 | Văn bản hướng dẫn mất gốc | Cao | 3 | `hieu-luc` |
 | Sắp có hiệu lực (≤60 ngày) | Vừa | 25 | `doc-hieu` |
 | Mã HS trong bảng không có trong biểu thuế | Vừa | 20 | `danh-muc-hs` |
-| THIEU_VBHN | Vừa | 10 | `nap-lam-sach` |
 | Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A | Vừa | 2 | `truy-vet-nguon` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
 | TB-TCHQ cá biệt chưa đối chiếu nguồn A | Thấp | 1367 | `tb-tchq` |
@@ -19,10 +18,10 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 | Hiệu lực chưa đối chiếu nguồn A | Thấp | 38 | `hieu-luc` |
 | Chưa có nguồn chính thống | Thấp | 34 | `truy-vet-nguon` |
 | Biểu thuế Tổng cục còn coi là hiện hành nhưng sổ ghi hết/tạm ngưng — cần văn bản thay | Thấp | 20 | `hieu-luc` |
-| Chưa có toàn văn | Thấp | 4 | `nap-lam-sach` |
+| Chưa có toàn văn | Thấp | 3 | `nap-lam-sach` |
 | HS_API đã chặn săn — chờ nguồn A / số hiệu đúng (không săn lặp) | Thấp | 3 | `hieu-luc` |
 
-## Sắp hết hiệu lực (≤60 ngày) (23)
+## Sắp hết hiệu lực (≤60 ngày) (24)
 
 - [ ] **01/2026/TT-BNNMT hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 01/2026/TT-BNNMT.
 - [ ] **03/2024/TT-BYT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 03/2024/TT-BYT.
@@ -44,6 +43,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **43/2026/NQ-CP hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 43/2026/NQ-CP.
 - [ ] **51/2019/NĐ-CP hết hiệu lực ngày 2027-01-05** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 51/2019/NĐ-CP.
 - [ ] **67/2026/VBHN-BNNMT hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 67/2026/VBHN-BNNMT.
+- [ ] **70/2026/VBHN-TT-BCT hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 70/2026/VBHN-TT-BCT.
 - [ ] **72/2026/NĐ-CP hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 72/2026/NĐ-CP.
 - [ ] **84/2025/TT-BNNMT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 84/2025/TT-BNNMT.
 - [ ] **98/2020/NĐ-CP hết hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 98/2020/NĐ-CP.
@@ -104,19 +104,6 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **09/2024/TT-BYT: mã 30022090 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-26]** — danh-muc/09-2024-tt-byt.csv dòng 1654 ("Aminosalicylate natri — Các dạng") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-26). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
 - [ ] **16/2026/TT-BNV: mã 84188610 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-26]** — danh-muc/16-2026-tt-bnv.csv dòng 42 ("Hệ thống lạnh sử dụng môi chất lạnh nhóm B1; B2L; B2; B3; A2") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-26). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
 - [ ] **17/2023/TT-BNNPTNT: mã 03109200 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-26]** — danh-muc/17-2023-tt-bnnptnt.csv dòng 409 ("Cá sống: Cá sống khác: Cá chình (Anguilla ssp.) — Loài: Angu") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-26). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
-
-## THIEU_VBHN (10)
-
-- [ ] **12/2018/TT-BCT đã bị sửa đổi 4 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 12/2018/TT-BCT trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 12/2018/TT-BCT.
-- [ ] **13/2016/TT-BNNPTNT đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 13/2016/TT-BNNPTNT trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 13/2016/TT-BNNPTNT.
-- [ ] **134/2016/NĐ-CP đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 134/2016/NĐ-CP trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 134/2016/NĐ-CP.
-- [ ] **191/2015/TT-BTC đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 191/2015/TT-BTC trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 191/2015/TT-BTC.
-- [ ] **209/2013/NĐ-CP đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 209/2013/NĐ-CP trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 209/2013/NĐ-CP.
-- [ ] **24/2022/TT-BNNPTNT đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 24/2022/TT-BNNPTNT trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 24/2022/TT-BNNPTNT.
-- [ ] **26/2016/TT-BNNPTNT đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 26/2016/TT-BNNPTNT trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 26/2016/TT-BNNPTNT.
-- [ ] **37/2013/TT-BCT đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 37/2013/TT-BCT trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 37/2013/TT-BCT.
-- [ ] **57/2018/TT-BCT đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 57/2018/TT-BCT trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 57/2018/TT-BCT.
-- [ ] **61/2020/QH14 đã bị sửa đổi 4 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 61/2020/QH14 trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 61/2020/QH14.
 
 ## Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A (2)
 
@@ -400,10 +387,9 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **Biểu thuế bieu-thue@2026.04.05 còn dẫn 2491/QĐ-BCT nhưng sổ ghi HET_HIEU_LUC** — văn bản hiện hành của biểu/danh mục — Áp thuế chống bán phá giá đối với Một số sản phẩm ván sợi gỗ (TH, CN). Sổ ghi bị thay bởi 121/QĐ-BCT (đã đối chiếu nguồn A) — phần sổ đã xong; lệch còn lại nằm ở bản chụp biểu của Tổng cục, cầu nối hs-code-api báo khi sổ đổi.
 - [ ] **Biểu thuế bieu-thue@2026.04.05 còn dẫn 41/2022/TT-BCT nhưng sổ ghi HET_HIEU_LUC** — văn bản hiện hành của biểu/danh mục — Quy tắc mặt hàng cụ thể EVFTA. Sổ ghi bị bãi bỏ bởi 14/2026/TT-BCT (đã đối chiếu nguồn A) — phần sổ đã xong; lệch còn lại nằm ở bản chụp biểu của Tổng cục, cầu nối hs-code-api báo khi sổ đổi.
 
-## Chưa có toàn văn (4)
+## Chưa có toàn văn (3)
 
 - [ ] **1199/BTC-CST: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "1199/BTC-CST" --ghi
-- [ ] **16/2022/TT-BNNPTNT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "16/2022/TT-BNNPTNT" --ghi
 - [ ] **24/2022/TT-BNNPTNT: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "24/2022/TT-BNNPTNT" --ghi
 - [ ] **716/TCT-CS: chưa có toàn văn trong raw/** — node tools/nap.mjs <url PDF/HTML nguồn A> --so-hieu "716/TCT-CS" --ghi
 
