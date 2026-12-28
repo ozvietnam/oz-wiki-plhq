@@ -5,6 +5,7 @@ ten: Quy định phân quyền, phân cấp và phân định thẩm quyền tro
 co_quan: BNNMT
 ngay_ban_hanh: '2025-06-19'
 hieu_luc_tu: '2025-07-01'
+het_hieu_luc_tu: '2027-03-01'
 tinh_trang: HET_HIEU_LUC_MOT_PHAN
 nhanh:
   - kiem-tra-chuyen-nganh/kiem-dich
@@ -13,12 +14,32 @@ quan_he:
   sua_doi:
     - so_hieu: 13/2016/TT-BNNPTNT
       tu_ngay: '2025-07-01'
-      pham_vi: Thay thế cụm từ chỉ cơ quan chuyên ngành tại Thông tư 13/2016/TT-BNNPTNT về quản lý thuốc thú y
-      can_cu: Khoản 1 Điều 29 Thông tư 09/2025/TT-BNNMT
+      pham_vi: Sửa đổi Điều 42, 43, bãi bỏ Điều 38 và thay thế cụm từ chỉ cơ quan chuyên ngành tại Thông tư 13/2016/TT-BNNPTNT về quản lý thuốc thú y
+      can_cu: Điều 27 và khoản 1 Điều 29 Thông tư 09/2025/TT-BNNMT
     - so_hieu: 24/2022/TT-BNNPTNT
       tu_ngay: '2025-07-01'
-      pham_vi: Thay thế cụm từ "Cơ quan Thú y" bằng "Cơ quan cấp giấy" tại Thông tư 24/2022/TT-BNNPTNT
-      can_cu: Khoản 2 Điều 29 Thông tư 09/2025/TT-BNNMT
+      pham_vi: Bổ sung khoản 3 Điều 2, sửa đổi nhiều điều khoản (Điều 3, 7, 9, 15, 17, 19, 26, 28, 30, 32, 35, 36, biểu mẫu) và thay thế cụm từ "Cơ quan Thú y" bằng "Cơ quan cấp giấy" tại Thông tư 24/2022/TT-BNNPTNT (sau bị bãi bỏ một phần bởi Điều 2 TT 20/2026/TT-BNNMT)
+      can_cu: Điều 26 và khoản 2 Điều 29 Thông tư 09/2025/TT-BNNMT
+    - so_hieu: 25/2016/TT-BNNPTNT
+      tu_ngay: '2025-07-01'
+      pham_vi: Sửa đổi, bổ sung khoản 4 Điều 20, điểm b khoản 1–2 Điều 21, Phụ lục VIIa, VIII, IX và thay thế tên gọi cơ quan chuyên ngành tại Thông tư 25/2016/TT-BNNPTNT (hết hiệu lực cùng TT 25/2016 từ 01-01-2026)
+      can_cu: Điều 22 và khoản 1 Điều 29 Thông tư 09/2025/TT-BNNMT
+    - so_hieu: 26/2016/TT-BNNPTNT
+      tu_ngay: '2025-07-01'
+      pham_vi: Sửa đổi, bổ sung khoản 1 Điều 5 và thay thế tên gọi cơ quan chuyên ngành tại Thông tư 26/2016/TT-BNNPTNT (Điều 23 bị bãi bỏ từ 13-01-2026 theo khoản 3 Điều 24 TT 03/2026/TT-BNNMT)
+      can_cu: Điều 23 và khoản 1 Điều 29 Thông tư 09/2025/TT-BNNMT
+    - so_hieu: 18/2018/TT-BNNPTNT
+      tu_ngay: '2025-07-01'
+      pham_vi: Thay thế tên gọi cơ quan chuyên ngành tại Thông tư 18/2018/TT-BNNPTNT
+      can_cu: Khoản 1 Điều 29 Thông tư 09/2025/TT-BNNMT
+    - so_hieu: 12/2020/TT-BNNPTNT
+      tu_ngay: '2025-07-01'
+      pham_vi: Thay thế tên gọi cơ quan chuyên ngành tại Thông tư 12/2020/TT-BNNPTNT
+      can_cu: Khoản 1 Điều 29 Thông tư 09/2025/TT-BNNMT
+    - so_hieu: 18/2024/TT-BNNPTNT
+      tu_ngay: '2025-07-01'
+      pham_vi: Thay thế tên gọi cơ quan chuyên ngành tại Thông tư 18/2024/TT-BNNPTNT
+      can_cu: Khoản 1 Điều 29 Thông tư 09/2025/TT-BNNMT
 nguon:
   - url: https://chinhphu.vn/?pageid=27160&docid=214085
     truy_cap: '2026-12-21'
@@ -26,8 +47,9 @@ nguon:
     truy_cap: '2026-12-21'
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đối chiếu chinhphu.vn (docid=214085) và khoản 1 Điều 16 Thông tư 22/2026/TT-BNNMT trong sổ: ban hành 19-06-2025, hiệu lực 01-07-2025; đã bị bãi bỏ các khoản 4, 5, điểm b khoản 6, khoản 7, 9, 10 Điều 26 từ 19-05-2026 theo khoản 1 Điều 16 Thông tư 22/2026/TT-BNNMT.'
+  pham_vi: 'Đối chiếu chinhphu.vn (docid=214085), toàn văn PDF 09-bnnmt.pdf (71 mục điều khoản đã trích) và khoản 1 Điều 16 Thông tư 22/2026/TT-BNNMT, khoản 3 Điều 24 Thông tư 03/2026/TT-BNNMT, Điều 2 Thông tư 20/2026/TT-BNNMT: ban hành 19-06-2025, hiệu lực 01-07-2025 đến 01-03-2027 (khoản 2 Điều 30); đã bị bãi bỏ Điều 23 (từ 13-01-2026 theo TT 03/2026), khoản 2, 3, điểm b–c khoản 13 Điều 26 (từ 03-04-2026 theo TT 20/2026) và khoản 4, 5, điểm b khoản 6, khoản 7, 9, 10 Điều 26 (từ 19-05-2026 theo TT 22/2026).'
   hieu_luc_da_doi_chieu: true
   ngay: '2026-12-21'
   boi: hitachi-agy@ozvietnam
 ghi_chu: 'Bổ sung sổ theo yêu cầu #1243 (lô 3 — wiki/sources/22-2026-tt-bnnmt.md & concepts/cat-giam-thu-tuc-hanh-chinh-bnnmt.md nhắc).'
+toan_van: raw/download/datafiles.chinhphu.vn/09-2025-tt-bnnmt.pdf
