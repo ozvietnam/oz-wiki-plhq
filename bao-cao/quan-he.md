@@ -20,6 +20,8 @@ flowchart LR
   n_24_2023_QH15["24/2023/QH15<br/>hết hiệu lực một phần"]
   n_95_2015_QH13["95/2015/QH13<br/>còn hiệu lực"]
   n_29_2012_QH12["29/2012/QH12<br/>còn hiệu lực"]
+  n_12_2025_TT_BNNMT["12/2025/TT-BNNMT<br/>còn hiệu lực"]
+  n_21_2015_TT_BNNPTNT["21/2015/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_120_2026_VBHN_N__NHNN["120/2026/VBHN-NĐ-NHNN<br/>còn hiệu lực"]
   n_427_2026_N__CP["427/2026/NĐ-CP<br/>còn hiệu lực"]
   n_124_2020_N__CP["124/2020/NĐ-CP<br/>còn hiệu lực"]
@@ -66,6 +68,7 @@ flowchart LR
   n_112_2025_QH15 -->|bãi bỏ Điều 8 từ 2026-03-01| n_24_2023_QH15
   n_112_2025_QH15 -->|bãi bỏ bãi bỏ cụm từ về quy hoạch phát triển cơ sở xuất bản tại điểm a khoản 1 Điều 6, khoản 1 Điều 7 và điểm d khoản 1 Điều 32 Luật Xuất bản số 19/2012/QH13 (số hiệu trong sổ: 29/2012/QH12) từ 2026-03-01| n_29_2012_QH12
   n_112_2025_QH15 -->|bãi bỏ khoản 2 Điều 82a từ 2026-03-01| n_95_2015_QH13
+  n_12_2025_TT_BNNMT -->|sửa đổi Điều 26 thay từ "huyện" bằng từ "xã" tại Điều 19 và bãi bỏ điểm b khoản 2, khoản 4, khoản 9 Điều 80 (khoản 2, 3 Điều 26 về Điều 61, 62 sau đó bị Thông tư 07/2026/TT-BNNMT bãi bỏ từ 23-01-2026) từ 2025-07-01| n_21_2015_TT_BNNPTNT
   n_120_2026_VBHN_N__NHNN -->|hợp nhất| n_427_2026_N__CP
   n_124_2020_N__CP -->|thay thế từ 2020-12-10| n_81_2013_N__CP
   n_15_2026_TT_BCT -->|sửa đổi sửa đổi, bổ sung khoản 2 và khoản 6 Điều 1; bổ sung khoản 3a Điều 4; sửa đổi, bổ sung Điều 8; khoản 2 Điều 23; bổ sung khoản 6 Điều 27; khoản 1a Điều 33; khoản 1 Điều 35; thay thế một số biểu mẫu Phần II Phụ lục I từ 2026-04-10| n_38_2025_TT_BCT
@@ -213,6 +216,8 @@ flowchart LR
   n_41_2005_Q__BGTVT["41/2005/QĐ-BGTVT<br/>hết hiệu lực"]
   n_309_2026_N__CP["309/2026/NĐ-CP<br/>còn hiệu lực"]
   n_31_2026_Q__TTg["31/2026/QĐ-TTg<br/>còn hiệu lực"]
+  n_313_2025_N__CP["313/2025/NĐ-CP<br/>còn hiệu lực"]
+  n_80_2020_N__CP["80/2020/NĐ-CP<br/>hết hiệu lực"]
   n_336_2026_N__CP["336/2026/NĐ-CP<br/>còn hiệu lực"]
   n_85_2019_N__CP["85/2019/NĐ-CP<br/>hết hiệu lực"]
   n_35_2018_QH14["35/2018/QH14<br/>còn hiệu lực"]
@@ -355,6 +360,7 @@ flowchart LR
   n_30_2016_TT_BGTVT -->|thay thế| n_41_2005_Q__BGTVT
   n_309_2026_N__CP -->|sửa đổi từ 2026-08-05| n_118_2025_N__CP
   n_31_2026_Q__TTg -->|thay thế từ 2026-08-14| n_23_2019_Q__TTg
+  n_313_2025_N__CP -->|thay thế Thay thế toàn bộ Nghị định 80/2020/NĐ-CP kể từ 08-12-2025 (khoản viện trợ đã duyệt tiếp tục dùng chế độ tài chính/báo cáo của 80/2020 đến hết 31-12-2025) từ 2025-12-08| n_80_2020_N__CP
   n_336_2026_N__CP -->|thay thế từ 2026-10-15| n_85_2019_N__CP
   n_34_2025_N__CP -->|sửa đổi 45 khoản Điều 1 sửa đổi, bổ sung các Điều 1, 3, 6, 8, 10, 12–14, 16, 20, 22–24, 39–41, 44–45, 48–54, 62, 64, 67–69, 73, 75–76, 84–85, 99–100, 107, 110, 113–114; bổ sung Chương IVa (Điều 105a–105m) và thay thế, bổ sung các biểu mẫu Phụ lục I–IV (riêng 9 mẫu 42, 43, 46–51, 57 hiệu lực từ 10-04-2027) từ 2025-04-10| n_58_2017_N__CP
   n_34_2025_N__CP -->|bãi bỏ Khoản 3, khoản 6, khoản 13 Điều 3 và khoản 4 Điều 39 từ 2025-04-10| n_58_2017_N__CP
@@ -440,6 +446,7 @@ flowchart LR
   n_25_2016_TT_BNNPTNT["25/2016/TT-BNNPTNT<br/>hết hiệu lực"]
   n_04_2024_TT_BNNPTNT["04/2024/TT-BNNPTNT<br/>hết hiệu lực"]
   n_02_2026_TT_BNNMT["02/2026/TT-BNNMT<br/>còn hiệu lực"]
+  n_05_2025_TT_BNNMT["05/2025/TT-BNNMT<br/>hết hiệu lực một phần"]
   n_02_VBHN_BNNPTNT_2021["02/VBHN-BNNPTNT/2021<br/>hết hiệu lực một phần"]
   n_13_2016_TT_BNNPTNT["13/2016/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_18_2018_TT_BNNPTNT["18/2018/TT-BNNPTNT<br/>hết hiệu lực một phần"]
@@ -462,6 +469,7 @@ flowchart LR
   n_04_2026_TT_BKHCN["04/2026/TT-BKHCN<br/>còn hiệu lực"]
   n_22_2013_TT_BKHCN["22/2013/TT-BKHCN<br/>còn hiệu lực"]
   n_23_2013_TT_BKHCN["23/2013/TT-BKHCN<br/>hết hiệu lực một phần"]
+  n_09_2019_TT_BKHCN["09/2019/TT-BKHCN<br/>còn hiệu lực"]
   n_04_VBHN_BNNMT["04/VBHN-BNNMT<br/>còn hiệu lực"]
   n_26_2025_TT_BNNMT["26/2025/TT-BNNMT<br/>còn hiệu lực"]
   n_84_2025_TT_BNNMT["84/2025/TT-BNNMT<br/>còn hiệu lực"]
@@ -483,6 +491,7 @@ flowchart LR
   n_05_2015_TT_BNNPTNT["05/2015/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_19_VBHN_BNNPTNT["19/VBHN-BNNPTNT<br/>hết hiệu lực"]
   n_12_2025_TT_BNNMT["12/2025/TT-BNNMT<br/>còn hiệu lực"]
+  n_21_2015_TT_BNNPTNT["21/2015/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_11_2022_TT_BNNPTNT["11/2022/TT-BNNPTNT<br/>hết hiệu lực"]
   n_07_VBHN_BTTTT["07/VBHN-BTTTT<br/>còn hiệu lực"]
   n_03_2015_TT_BTTTT["03/2015/TT-BTTTT<br/>hết hiệu lực một phần"]
@@ -575,6 +584,7 @@ flowchart LR
   n_26_2018_TT_BL_TBXH["26/2018/TT-BLĐTBXH<br/>hết hiệu lực"]
   n_130_2022_N__CP["130/2022/NĐ-CP<br/>còn hiệu lực"]
   n_84_2019_N__CP["84/2019/NĐ-CP<br/>còn hiệu lực"]
+  n_94_2019_N__CP["94/2019/NĐ-CP<br/>còn hiệu lực"]
   n_134_2025_QH15["134/2025/QH15<br/>còn hiệu lực"]
   n_71_2025_QH15["71/2025/QH15<br/>hết hiệu lực một phần"]
   n_138_2026_VBHN_TT_BCT["138/2026/VBHN-TT-BCT<br/>còn hiệu lực"]
@@ -693,6 +703,8 @@ flowchart LR
   n_24_2026_TT_BYT["24/2026/TT-BYT<br/>còn hiệu lực"]
   n_05_2022_TT_BYT["05/2022/TT-BYT<br/>còn hiệu lực"]
   n_59_2025_TT_BYT["59/2025/TT-BYT<br/>hết hiệu lực"]
+  n_25_2024_TT_BNNPTNT["25/2024/TT-BNNPTNT<br/>hết hiệu lực"]
+  n_09_2023_TT_BNNPTNT["09/2023/TT-BNNPTNT<br/>hết hiệu lực"]
   n_26_2026_N__CP["26/2026/NĐ-CP<br/>còn hiệu lực"]
   n_82_2022_N__CP["82/2022/NĐ-CP<br/>hết hiệu lực"]
   n_33_2024_N__CP["33/2024/NĐ-CP<br/>hết hiệu lực một phần"]
@@ -707,6 +719,8 @@ flowchart LR
   n_57_2022_N__CP["57/2022/NĐ-CP<br/>hết hiệu lực"]
   n_90_2024_N__CP["90/2024/NĐ-CP<br/>hết hiệu lực"]
   n_28_2026_TT_BCT["28/2026/TT-BCT<br/>còn hiệu lực"]
+  n_28_2026_TT_BNNMT["28/2026/TT-BNNMT<br/>còn hiệu lực"]
+  n_75_2025_TT_BNNMT["75/2025/TT-BNNMT<br/>còn hiệu lực"]
   n_18_2019_TT_BYT["18/2019/TT-BYT<br/>hết hiệu lực một phần"]
   n_29_2025_TT_BKHCN["29/2025/TT-BKHCN<br/>hết hiệu lực"]
   n_02_2024_TT_BTTTT["02/2024/TT-BTTTT<br/>hết hiệu lực"]
@@ -808,6 +822,7 @@ flowchart LR
   n_01_2026_TT_BNNMT -->|thay thế từ 2026-01-01| n_25_2016_TT_BNNPTNT
   n_01_2026_TT_BNNMT -->|thay thế từ 2026-01-01| n_04_2024_TT_BNNPTNT
   n_02_2026_TT_BNNMT -->|sửa đổi| n_01_2022_TT_BNNPTNT
+  n_02_2026_TT_BNNMT -->|bãi bỏ Bãi bỏ Điều 2 Thông tư 05/2025/TT-BNNMT (phần sửa đổi Thông tư 23/2018/TT-BNNPTNT về đăng kiểm, đăng ký và đánh dấu tàu cá) từ 2026-01-01| n_05_2025_TT_BNNMT
   n_02_VBHN_BNNPTNT_2021 -->|hợp nhất| n_13_2016_TT_BNNPTNT
   n_02_VBHN_BNNPTNT_2021 -->|hợp nhất| n_18_2018_TT_BNNPTNT
   n_02_VBHN_BNNPTNT_2021 -->|hợp nhất| n_12_2020_TT_BNNPTNT
@@ -824,6 +839,7 @@ flowchart LR
   n_04_2025_N__CP -->|sửa đổi Sửa đổi, bổ sung khoản 2, khoản 3, khoản 4 Điều 76 về thời hạn sử dụng giấy phép nhập khẩu, số đăng ký lưu hành sinh phẩm IVD và nhập khẩu thiết bị y tế loại C, D đến hết ngày 30-06-2025 từ 2025-01-01| n_98_2021_N__CP
   n_04_2026_TT_BKHCN -->|sửa đổi sửa đổi, bổ sung khoản 1 và khoản 3 Điều 4 về quản lý đo lường trong kinh doanh vàng từ 2026-04-15| n_22_2013_TT_BKHCN
   n_04_2026_TT_BKHCN -->|sửa đổi sửa đổi, bổ sung khoản 1 Điều 4 (danh mục phương tiện đo nhóm 2 và chu kỳ kiểm định) từ 2026-04-15| n_23_2013_TT_BKHCN
+  n_04_2026_TT_BKHCN -->|sửa đổi sửa đổi, bổ sung mục 4.4.3 Quy chuẩn kỹ thuật quốc gia QCVN 03:2019/BKHCN về an toàn đồ chơi trẻ em từ 2026-04-15| n_09_2019_TT_BKHCN
   n_04_VBHN_BNNMT -->|hợp nhất| n_26_2025_TT_BNNMT
   n_04_VBHN_BNNMT -->|hợp nhất| n_84_2025_TT_BNNMT
   n_05_2025_N__CP -->|sửa đổi Điều 1 và Điều 2 sửa đổi, bổ sung, thay thế nhiều điều và phụ lục (bao gồm khoản 18 Điều 1 sửa khoản 4 và bổ sung khoản 11 Điều 45 về nhập khẩu phế liệu <= 80% công suất thiết kế; Điều 2 khoản 1–2 thay thế Phụ lục XXII, XXIII và thay thế cụm từ tại Điều 109, 110, 163, 164) từ 2025-01-06| n_08_2022_N__CP
@@ -848,6 +864,7 @@ flowchart LR
   n_07_2026_TT_BNNMT -->|sửa đổi Điều 22 sửa đổi, bổ sung một số điều của Thông tư 05/2015/TT-BNNPTNT đã được sửa đổi, bổ sung bởi Thông tư 15/2021/TT-BNNPTNT từ 2026-01-23| n_15_2021_TT_BNNPTNT
   n_07_2026_TT_BNNMT -->|sửa đổi Điều 22 sửa đổi, bổ sung quy định đã hợp nhất từ Thông tư 33/2014/TT-BNNPTNT và Thông tư 15/2021/TT-BNNPTNT từ 2026-01-23| n_19_VBHN_BNNPTNT
   n_07_2026_TT_BNNMT -->|sửa đổi Điều 21 sửa đổi, bổ sung, bãi bỏ một số điều và mẫu biểu về phân cấp quản lý trồng trọt và bảo vệ thực vật từ 2026-01-23| n_12_2025_TT_BNNMT
+  n_07_2026_TT_BNNMT -->|sửa đổi Điều 20 sửa đổi điểm b khoản 2 Điều 10, rút ngắn thời hạn lấy mẫu kiểm tra chất lượng thuốc BVTV nhập khẩu tại điểm a khoản 3 Điều 44 xuống 01 ngày làm việc, bãi bỏ Điều 15, 21, 30, 31, 35, 36, 61, 62 cùng 13 Phụ lục và sửa đổi một số thời hạn xử lý hồ sơ từ 2026-01-23| n_21_2015_TT_BNNPTNT
   n_07_2026_TT_BNNMT -->|bãi bỏ từ 2026-01-23| n_11_2022_TT_BNNPTNT
   n_07_2026_TT_BNNMT -->|bãi bỏ điểm a, b, d khoản 2 Điều 1; các Điều 4 đến 14, 16 đến 23, 25, khoản 2 và 3 Điều 26; một số mẫu Phụ lục I và câu tại khoản 3 Điều 3 từ 2026-01-23| n_12_2025_TT_BNNMT
   n_07_VBHN_BTTTT -->|hợp nhất| n_03_2015_TT_BTTTT
@@ -938,6 +955,7 @@ flowchart LR
   n_13_2024_TT_BL_TBXH -->|sửa đổi sửa đổi, bổ sung khoản 2, khoản 3 Điều 5 và thay thế Mẫu số 01, Mẫu số 02 Phụ lục III từ 2025-02-01| n_26_2018_TT_BL_TBXH
   n_13_2024_TT_BL_TBXH -->|bãi bỏ khoản 5 Điều 5, Điều 6, khoản 1 Điều 13 và Phụ lục I từ 2025-02-01| n_26_2018_TT_BL_TBXH
   n_130_2022_N__CP -->|sửa đổi Sửa khoản 2 Điều 15, thay thế Mẫu số 07 và 08 Phụ lục I về điều kiện sản xuất, buôn bán phân bón từ 2022-12-31| n_84_2019_N__CP
+  n_130_2022_N__CP -->|sửa đổi Điều 2 sửa đổi điểm a khoản 3 Điều 7, bãi bỏ điểm c khoản 1 Điều 11 và điểm c khoản 1 Điều 12, thay thế Mẫu số 01.XK Phụ lục VIII về đề nghị cấp phép xuất khẩu giống cây trồng từ 2022-12-31| n_94_2019_N__CP
   n_130_2022_N__CP -->|bãi bỏ khoản 4 Điều 14; điểm b khoản 3 Điều 16 từ 2022-12-31| n_84_2019_N__CP
   n_134_2025_QH15 -->|bãi bỏ khoản 9 Điều 3, khoản 7 Điều 4, khoản 6 Điều 12, điểm đ khoản 2 Điều 34 và Chương IV Luật Công nghiệp công nghệ số số 71/2025/QH15 từ 2026-03-01| n_71_2025_QH15
   n_138_2026_VBHN_TT_BCT -->|hợp nhất| n_09_2026_TT_BCT
@@ -1083,6 +1101,7 @@ flowchart LR
   n_24_2023_QH15 -->|sửa đổi Thay cụm từ “giấy phép thiết lập mạng viễn thông” bằng cụm từ “giấy phép cung cấp dịch vụ viễn thông có hạ tầng mạng” tại điểm b khoản 1 Điều 18a, điểm b khoản 3 Điều 20 và điểm a khoản 2 Điều 24 Luật Tần số vô tuyến điện từ 2024-07-01| n_42_2009_QH12
   n_24_2026_TT_BYT -->|sửa đổi Điều 8 (lộ trình kiểm định) từ 2026-07-01| n_05_2022_TT_BYT
   n_24_2026_TT_BYT -->|bãi bỏ từ 2026-07-01| n_59_2025_TT_BYT
+  n_25_2024_TT_BNNPTNT -->|thay thế từ 2025-01-30| n_09_2023_TT_BNNPTNT
   n_26_2018_TT_BNNPTNT -->|bãi bỏ Nội dung quản lý về thức ăn thủy sản tại Thông tư số 20/2017/TT-BNNPTNT ngày 10 tháng 11 năm 2017 hướng dẫn thực hiện Nghị định số 39/2017/NĐ-CP ngày 04 tháng 4 năm 2017 của Chính phủ về quản lý thức ăn chăn nuôi, thủy sản từ 2019-01-01| n_20_2017_TT_BNNPTNT
   n_26_2025_TT_BNNMT -->|thay thế từ 2025-07-01| n_26_2022_TT_BNNPTNT
   n_26_2025_TT_BNNMT -->|bãi bỏ từ 2025-07-01| n_29_2019_TT_BNN
@@ -1103,6 +1122,7 @@ flowchart LR
   n_28_2026_N__CP -->|thay thế từ 2026-01-19| n_57_2022_N__CP
   n_28_2026_N__CP -->|thay thế từ 2026-01-19| n_90_2024_N__CP
   n_28_2026_TT_BCT -->|bãi bỏ Khoản 1 Điều 2 và Phụ lục 2 (danh mục ATTP) từ 2026-07-17| n_1182_Q__BCT
+  n_28_2026_TT_BNNMT -->|sửa đổi Sửa đổi, bổ sung khoản 1 Điều 1 và Phụ lục I (thay đổi thông tin đăng ký 20 hoạt chất/tên thương phẩm, đổi thông tin 02 hoạt chất, rút tự nguyện 05 hoạt chất; bổ sung 105 trừ sâu, 114 trừ bệnh, 34 trừ cỏ, 04 ĐHST, 01 trừ ốc, 02 trừ mối vào Phụ lục I) từ 2026-08-15| n_75_2025_TT_BNNMT
   n_29_2020_TT_BYT -->|sửa đổi Sửa đổi, bổ sung khoản 4 Điều 4 (miễn CFS cho nước thành viên CPTPP và ASEAN, hợp pháp hóa lãnh sự/tra cứu điện tử CFS đối với mỹ phẩm nhập khẩu), Phụ lục số 01-MP và Điều 33 (hồ sơ, thủ tục cấp CFS đối với mỹ phẩm sản xuất trong nước để xuất khẩu theo Điều 11 Nghị định 69/2018/NĐ-CP) từ 2021-02-15| n_06_2011_TT_BYT
   n_29_2020_TT_BYT -->|sửa đổi Sửa đổi, bổ sung Phụ lục VII (hướng dẫn một số điều Luật Dược và Nghị định 54/2017/NĐ-CP) từ 2021-02-15| n_20_2017_TT_BYT
   n_29_2020_TT_BYT -->|sửa đổi Sửa đổi, bổ sung một số điều hướng dẫn Thực hành sản xuất tốt (GMP) trong sản xuất, kinh doanh thực phẩm bảo vệ sức khỏe từ 2021-02-15| n_18_2019_TT_BYT
@@ -1231,6 +1251,7 @@ flowchart LR
   n_73_2021_QH14 -->|thay thế từ 2022-01-01| n_23_2000_QH10
   n_74_2026_TT_BCT -->|sửa đổi căn cứ ban hành, Điều 2 (lùi hiệu lực sang 01-12-2026), Điều 3 (điều khoản chuyển tiếp 12 tháng đối với sản phẩm sữa dạng lỏng sản xuất, kinh doanh, nhập khẩu) và Mục IV.2 QCVN 28:2026/BCT (Sửa đổi 01:2026 QCVN 28:2026/BCT tại Phụ lục I) từ 2026-12-01| n_09_2026_TT_BCT
   n_74_2026_TT_BCT -->|sửa đổi căn cứ ban hành, Điều 3 (điều khoản chuyển tiếp 12 tháng đối với dầu thực vật tinh chế sản xuất, kinh doanh, nhập khẩu) và Mục IV.2, IV.3 QCVN 29:2026/BCT (Sửa đổi 01:2026 QCVN 29:2026/BCT tại Phụ lục II) từ 2026-12-01| n_10_2026_TT_BCT
+  n_75_2025_TT_BNNMT -->|thay thế Thay thế toàn bộ Thông tư 25/2024/TT-BNNPTNT (và 03/2025/TT-BNNMT sửa đổi) kể từ 10-02-2026 từ 2026-02-10| n_25_2024_TT_BNNPTNT
   n_77_2016_N__CP -->|sửa đổi bổ sung khoản 11 Điều 9, Điều 11a, 11b, 11c, 11d, 28a và sửa đổi, bổ sung khoản 2 và khoản 3 Điều 11 về hoạt động mua bán hàng hóa quốc tế từ 2016-07-01| n_187_2013_N__CP
   n_77_2016_N__CP -->|sửa đổi bổ sung Điều 12a quy định điều kiện kinh doanh phân bón từ 2016-07-01| n_108_2008_N__CP
   n_778_Q__BNN_TT -->|sửa đổi| n_26_2019_TT_BNNPTNT
