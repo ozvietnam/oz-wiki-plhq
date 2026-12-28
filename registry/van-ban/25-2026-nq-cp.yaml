@@ -5,6 +5,7 @@ ten: Về việc kéo dài thời hạn áp dụng của Nghị định số 72/
 co_quan: CP
 ngay_ban_hanh: '2026-04-30'
 hieu_luc_tu: '2026-05-01'
+het_hieu_luc_tu: '2027-01-01'
 tinh_trang: CON_HIEU_LUC
 nhanh:
   - thue/bieu-thue
@@ -25,10 +26,10 @@ nguon:
     truy_cap: '2026-11-24'
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'đối chiếu toàn văn PDF ký số bậc A của Chính phủ đính kèm trên Cổng Hải quan (files.customs.gov.vn/CustomsCMS/TONG_CUC/2026/5/4/25_2026_NQ-CP_30042026_1-signed.pdf, id=103502, SHA-256 1d6f94f091f6f8bcbc56c5a256123101f5fb57dfc822bdb7557df2629524dbab) và Điều 1 Nghị quyết 43/2026/NQ-CP ngày 30-09-2026: Nghị quyết số 25/2026/NQ-CP ngày 30-04-2026 của Chính phủ (Phó Thủ tướng Nguyễn Văn Thắng ký), hiệu lực từ 01-05-2026; Điều 1 kéo dài thời hạn áp dụng Nghị định 72/2026/NĐ-CP đến hết 30-06-2026; Điều 2 quy định mức thuế suất thuế nhập khẩu ưu đãi 0% đối với 3 mã nguyên liệu sản xuất xăng, dầu 2710.19.20, 2710.19.89 và 2711.19.00; được Điều 1 Nghị quyết 43/2026/NQ-CP kéo dài thời hạn áp dụng đến hết ngày 31-12-2026; đang còn hiệu lực'
+  pham_vi: 'đối chiếu toàn văn PDF ký số bậc A của Chính phủ đính kèm trên Cổng Hải quan (files.customs.gov.vn/CustomsCMS/TONG_CUC/2026/5/4/25_2026_NQ-CP_30042026_1-signed.pdf, id=103502, SHA-256 1d6f94f091f6f8bcbc56c5a256123101f5fb57dfc822bdb7557df2629524dbab; lưu ý bản trên Cổng Hải quan khác bản quét trên VBCP nhưng đều là nguồn bậc A), Nghị quyết 34/2026/NQ-CP (kéo dài Q3/2026 đến 30-09-2026) và Điều 1 Nghị quyết 43/2026/NQ-CP (kéo dài Q4/2026 đến hết 31-12-2026): Nghị quyết số 25/2026/NQ-CP ngày 30-04-2026 của Chính phủ (Phó Thủ tướng Nguyễn Văn Thắng ký), hiệu lực từ 01-05-2026; Điều 1 kéo dài thời hạn áp dụng Nghị định 72/2026/NĐ-CP đến hết 30-06-2026; Điều 2 quy định mức thuế suất thuế nhập khẩu ưu đãi 0% đối với 3 mã nguyên liệu sản xuất xăng, dầu 2710.19.20, 2710.19.89 và 2711.19.00; hết hiệu lực từ 01-01-2027 nếu chưa có nghị quyết gia hạn mới.'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-11-24'
-  boi: gd-bo-ba@ozvietnam
+  ngay: '2026-12-28'
+  boi: agy@ozvietnam
   dieu_khoan:
     - dieu: 1
       noi_dung: Điều 1. Kéo dài thời hạn áp dụng của Nghị định số 72/2026/NĐ-CP ngày 09 tháng 3 năm 2026 của Chính phủ sửa đổi mức thuế suất thuế nhập khẩu ưu đãi đối với một số mặt hàng xăng, dầu, nguyên liệu sản xuất xăng, dầu tại Biểu thuế nhập khẩu ưu đãi ban hành kèm theo Nghị định số 26/2023/NĐ-CP ngày 31 tháng 5 năm 2023 của Chính phủ về Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu
@@ -42,5 +43,5 @@ xac_minh:
       noi_dung: Điều 3. Điều khoản thi hành 1. Nghị quyết này có hiệu lực thi hành kể từ ngày 01 tháng 5 năm 2026 đến hết ngày 30 tháng 6 năm 2026.
       trang_pdf: 2
       sha256_pdf: 1d6f94f091f6f8bcbc56c5a256123101f5fb57dfc822bdb7557df2629524dbab
-ghi_chu: Hiệu lực ban đầu từ 01/05/2026 đến hết 30/06/2026; đã được Điều 1 Nghị quyết số 43/2026/NQ-CP ngày 30/09/2026 của Chính phủ kéo dài thời hạn áp dụng (cùng Nghị định 72/2026/NĐ-CP) đến hết ngày 31/12/2026.
+ghi_chu: 'Hiệu lực ban đầu từ 01/05/2026 đến hết 30/06/2026; được Điều 1 NQ 34/2026/NQ-CP kéo dài qua quý III/2026 (đến 30/09/2026) và Điều 1 NQ 43/2026/NQ-CP kéo dài tiếp qua quý IV/2026 đến hết 31/12/2026 (hết hiệu lực từ 01/01/2027 nếu chưa có nghị quyết gia hạn mới). Kiểm tra trực #1338 ngày 28/12/2026: chưa có NQ-CP mới sau 31/12/2026.'
 toan_van: raw/download/files.customs.gov.vn/25-2026-nq-cp.pdf
