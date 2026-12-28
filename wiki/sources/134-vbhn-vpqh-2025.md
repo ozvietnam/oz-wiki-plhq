@@ -32,7 +32,7 @@ raw_paths:
 
 ## Nguồn gốc & Kiểm chứng tệp gốc
 
-- **PDF Công báo ghép 2 phần:** `raw/download/congbaocdn.chinhphu.vn/134-vbhn-vpqh-2025.pdf` (`110` trang, SHA-256 `6de40713053277a00b26155d694643f91b4c6f5978d43c32b98a883044f59df1`).
+- **PDF Công báo ghép 2 phần:** `raw/download/congbaocdn.chinhphu.vn/134-vbhn-vpqh-2025.pdf` (`110` trang, SHA-256 `6de407130532828d914c11060ba60823c34cbc01d03168eacebd7b554d369561`).
 - **Tệp điều khoản bóc tách:** `data/dieu-khoan-day-du/134-vbhn-vpqh-2025.dieu.jsonl` (`213` mục, `Điều 1`–`Điều 77`).
 
 ## Related concepts & sources

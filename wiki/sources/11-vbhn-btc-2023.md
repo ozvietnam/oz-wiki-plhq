@@ -35,7 +35,7 @@ raw_paths:
 
 ## Nguồn gốc & Kiểm chứng tệp gốc
 
-- **PDF Công báo ghép 3 phần:** `raw/download/congbaocdn.chinhphu.vn/11-vbhn-btc-2023.pdf` (`245` trang, SHA-256 `180ad5f598a77146123338e9a4332a173156a626bd65c4707c0793ee91f92a38`).
+- **PDF Công báo ghép 3 phần:** `raw/download/congbaocdn.chinhphu.vn/11-vbhn-btc-2023.pdf` (`245` trang, SHA-256 `180ad5f598a709f622362ec9631ae51232f2e66ae1ef4564d9aaef387e16cd3d`).
 - **Tệp điều khoản bóc tách:** `data/dieu-khoan-day-du/11-vbhn-btc-2023.dieu.jsonl` (`102` mục, `Điều 1`–`Điều 40`).
 
 ## Related concepts & sources

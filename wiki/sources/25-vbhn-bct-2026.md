@@ -34,7 +34,7 @@ raw_paths:
 
 ## Nguồn gốc & Kiểm chứng tệp gốc
 
-- **PDF Công báo:** `raw/download/congbaocdn.chinhphu.vn/25-vbhn-bct-2026.pdf` (`12` trang, SHA-256 `588993bb38d97c438b9ef20a591c6304e23920b9f6e1c67c196be0b913f78b64`).
+- **PDF Công báo:** `raw/download/congbaocdn.chinhphu.vn/25-vbhn-bct-2026.pdf` (`12` trang, SHA-256 `588993bb38d92fa3951f4863c616814423cc300e8a8b557d42841434ae605782`).
 - **Tệp điều khoản bóc tách:** `data/dieu-khoan-day-du/25-vbhn-bct-2026.dieu.jsonl` (`13` mục, `Điều 1`–`Điều 12`).
 
 ## Related concepts & sources

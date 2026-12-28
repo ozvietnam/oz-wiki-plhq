@@ -33,7 +33,7 @@ raw_paths:
 
 ## Nguồn gốc & Kiểm chứng tệp gốc
 
-- **PDF Công báo:** `raw/download/congbaocdn.chinhphu.vn/01-vbhn-btc-2020.pdf` (`88` trang, SHA-256 `d2b519a3e73db428971574c45163fe7d2bb8a15688c2cf488cd78bd0c21dd174`).
+- **PDF Công báo:** `raw/download/congbaocdn.chinhphu.vn/01-vbhn-btc-2020.pdf` (`88` trang, SHA-256 `d2b519a3e73d8d49390d1538f954e65204873b3c7a7a90f8120732e486942302`).
 - **Tệp điều khoản bóc tách:** `data/dieu-khoan-day-du/01-vbhn-btc-2020.dieu.jsonl` (`51` mục, `Điều 1`–`Điều 27`).
 
 ## Related concepts & sources

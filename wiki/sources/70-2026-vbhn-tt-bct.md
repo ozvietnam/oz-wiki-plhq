@@ -36,7 +36,7 @@ raw_paths:
 
 ## Nguồn gốc & Kiểm chứng tệp gốc
 
-- **PDF Công báo:** `raw/download/congbaocdn.chinhphu.vn/70-2026-vbhn-tt-bct.pdf` (`46` trang, SHA-256 `c2b3f4afaf503c4e2444579928228be5068c741b87bd7653cc3ef95ff0e657c9`).
+- **PDF Công báo:** `raw/download/congbaocdn.chinhphu.vn/70-2026-vbhn-tt-bct.pdf` (`46` trang, SHA-256 `c2b3f4afaf5021ce6341bd2f9cac98da4c505c65d1f1d0f68c19f8688f810ab2`).
 - **Tệp điều khoản bóc tách:** `data/dieu-khoan-day-du/70-2026-vbhn-tt-bct.dieu.jsonl` (`18` mục, `Điều 1`–`Điều 17`).
 
 ## Related concepts & sources

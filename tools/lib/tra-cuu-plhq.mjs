@@ -4434,14 +4434,19 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
     const pageBonus = pageScoreMap.get(chunk.slug) ? Math.min(28, Math.round(pageScoreMap.get(chunk.slug) * 0.28)) : 0;
     score += pageBonus;
 
-    // (D3.b) Cổng cứng chặn chunk nguồn HET_HIEU_LUC khỏi ket_qua + cầu nối kế nhiệm (gamma = 0.85)
+    // (D3.b) Cổng cứng chặn chunk nguồn HET_HIEU_LUC khỏi ket_qua + cầu nối kế nhiệm (gamma = 0.85 khi đạt độ phủ truy vấn đủ đặc hiệu; không thổi điểm từ VBHN hết hiệu lực)
     if (ownHetUnpinned) {
       ghiNhanPhaHeHetHieuLuc(ownDoc);
-      for (const succDoc of timKeNhiemDangSong(ownDoc)) {
-        const sk = khoa(succDoc.so_hieu);
-        const bridged = Math.round(score * 0.85);
-        if (bridged > (successorBridgeScores.get(sk) || 0)) {
-          successorBridgeScores.set(sk, bridged);
+      const specBridgeOk = ownDoc.loai !== 'VAN_BAN_HOP_NHAT'
+        && (bm25Stat?.idfCov || 0) >= 0.48
+        && (baseCham >= 90 || (bm25Stat?.bigramIdfCov || 0) >= 0.20);
+      if (specBridgeOk) {
+        for (const succDoc of timKeNhiemDangSong(ownDoc)) {
+          const sk = khoa(succDoc.so_hieu);
+          const bridged = Math.round(score * 0.85);
+          if (bridged > (successorBridgeScores.get(sk) || 0)) {
+            successorBridgeScores.set(sk, bridged);
+          }
         }
       }
       continue;
@@ -4514,15 +4519,6 @@ export function hoiPhapLuat(store, cauHoi, { nhanh, limit = 8, tai_ngay, chu_the
       const ownK = ownDoc?.so_hieu ? khoa(ownDoc.so_hieu) : null;
       if (ownK && successorBridgeScores.has(ownK)) {
         c.diem_phu_hop += Math.round(successorBridgeScores.get(ownK) * 0.35);
-      } else if (!ownK && Array.isArray(c.van_ban_lien_quan)) {
-        let bestSuccBoost = 0;
-        for (const r of c.van_ban_lien_quan) {
-          const rk = khoa(r?.so_hieu);
-          if (rk && successorBridgeScores.has(rk)) {
-            bestSuccBoost = Math.max(bestSuccBoost, Math.round(successorBridgeScores.get(rk) * 0.20));
-          }
-        }
-        c.diem_phu_hop += bestSuccBoost;
       }
     }
   }

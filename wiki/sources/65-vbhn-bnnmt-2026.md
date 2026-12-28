@@ -33,7 +33,7 @@ raw_paths:
 
 ## Nguồn gốc & Kiểm chứng tệp gốc
 
-- **PDF nguồn A:** `raw/download/datafiles.chinhphu.vn/65-vbhn-bnnmt-2026.pdf` (`97` trang, SHA-256 `a18ca44ec63385b8e30f92c8162fb0e916bd077a436270e5e44939850b99e193`).
+- **PDF nguồn A:** `raw/download/datafiles.chinhphu.vn/65-vbhn-bnnmt-2026.pdf` (`97` trang, SHA-256 `a18ca44ec633c0131d9a5a56080969ee08862ff178ac048c118ab499eb63b6c7`).
 - **Tệp điều khoản bóc tách:** `data/dieu-khoan-day-du/65-vbhn-bnnmt-2026.dieu.jsonl` (`95` mục, `Điều 1`–`Điều 39`).
 
 ## Related concepts & sources

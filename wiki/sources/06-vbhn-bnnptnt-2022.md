@@ -32,7 +32,7 @@ raw_paths:
 
 ## Nguồn gốc & Kiểm chứng tệp gốc
 
-- **PDF Công báo:** `raw/download/congbaocdn.chinhphu.vn/06-vbhn-bnnptnt-2022.pdf` (`103` trang, SHA-256 `ca00936853425ea6cf228fb851a89275148421b4fb03f039c73bb20e3fb66b0a`).
+- **PDF Công báo:** `raw/download/congbaocdn.chinhphu.vn/06-vbhn-bnnptnt-2022.pdf` (`103` trang, SHA-256 `ca0093685342c7ed841f22094f00c8cdbc9bc987c114b76453ed78d57c7623cf`).
 - **Tệp điều khoản bóc tách:** `data/dieu-khoan-day-du/06-vbhn-bnnptnt-2022.dieu.jsonl` (`52` mục, `Điều 1`–`Điều 24`).
 
 ## Related concepts & sources

@@ -44,6 +44,7 @@ raw_paths:
 ## Nguồn gốc & Kiểm chứng tệp gốc
 
 - **PDF nguồn A:** `raw/download/datafiles.chinhphu.vn/16-2022-tt-bnnptnt.pdf` (`9` trang scan ký số, SHA-256 `41b065878af16d730b96dd91dc8e8927da71e853f30cd60169a8729db003f2d8`) · **OCR `250` DPI:** `raw/ocr/16-2022-tt-bnnptnt.ocr.txt` · **Điều khoản:** `data/dieu-khoan-day-du/16-2022-tt-bnnptnt.dieu.jsonl` (`4` mục, `Điều 1`–`Điều 4`).
+- **Lưu ý OCR trang `1`:** Chữ viết tay ngày hiệu lực tại `Điều 2` trên bản scan gốc (`"25 tháng 4 năm 2023"`) bị Tesseract đọc nhiễu thành `"4,5. tháng 4 .nim 2028"`; mốc hiệu lực chính xác là **`25/04/2023`** theo `docid=206767` và `[[sources/125-2026-vbhn-tt-bnnmt]]`.
 
 ## Related concepts & sources
 
