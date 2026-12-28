@@ -442,6 +442,9 @@ flowchart LR
   n_34_2018_TT_BNNPTNT["34/2018/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_33_2014_TT_BNNPTNT["33/2014/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_03_2026_TT_BNNMT["03/2026/TT-BNNMT<br/>còn hiệu lực"]
+  n_26_2016_TT_BNNPTNT["26/2016/TT-BNNPTNT<br/>hết hiệu lực"]
+  n_36_2018_TT_BNNPTNT["36/2018/TT-BNNPTNT<br/>hết hiệu lực"]
+  n_06_2022_TT_BNNPTNT["06/2022/TT-BNNPTNT<br/>hết hiệu lực"]
   n_09_2025_TT_BNNMT["09/2025/TT-BNNMT<br/>hết hiệu lực một phần"]
   n_04_2023_TT_BXD["04/2023/TT-BXD<br/>hết hiệu lực một phần"]
   n_19_2019_TT_BXD["19/2019/TT-BXD<br/>hết hiệu lực"]
@@ -513,6 +516,8 @@ flowchart LR
   n_45_2026_TT_BCT["45/2026/TT-BCT<br/>còn hiệu lực"]
   n_109_2026_VBHN_TT_BNNMT["109/2026/VBHN-TT-BNNMT<br/>còn hiệu lực"]
   n_14_2024_TT_BNNPTNT["14/2024/TT-BNNPTNT<br/>hết hiệu lực một phần"]
+  n_11_2016_TT_BNNPTNT["11/2016/TT-BNNPTNT<br/>còn hiệu lực"]
+  n_48_2006_Q__BNN["48/2006/QĐ-BNN<br/>hết hiệu lực"]
   n_11_2017_TT_BCT["11/2017/TT-BCT<br/>hết hiệu lực"]
   n_05_2014_TT_BCT["05/2014/TT-BCT<br/>hết hiệu lực"]
   n_27_2016_TT_BCT["27/2016/TT-BCT<br/>hết hiệu lực một phần"]
@@ -742,7 +747,6 @@ flowchart LR
   n_499_2019_Q__BCT["499/2019/QĐ-BCT<br/>còn hiệu lực"]
   n_326_2018_Q__BCT["326/2018/QĐ-BCT<br/>còn hiệu lực"]
   n_52_2026_TT_BNNMT["52/2026/TT-BNNMT<br/>chưa có hiệu lực"]
-  n_11_2016_TT_BNNPTNT["11/2016/TT-BNNPTNT<br/>còn hiệu lực"]
   n_03_2018_TT_BGTVT["03/2018/TT-BGTVT<br/>hết hiệu lực"]
   n_56_2023_N__CP["56/2023/NĐ-CP<br/>còn hiệu lực"]
   n_96_2016_N__CP["96/2016/NĐ-CP<br/>hết hiệu lực một phần"]
@@ -799,6 +803,9 @@ flowchart LR
   n_02_VBHN_BNNPTNT -->|hợp nhất| n_32_2022_TT_BNNPTNT
   n_03_2024_TT_BNNPTNT -->|bãi bỏ một số quy định từ 2024-05-16| n_34_2018_TT_BNNPTNT
   n_03_2024_TT_BNNPTNT -->|bãi bỏ khoản 3 Điều 1, Điều 7b, Phụ lục Ib, Điều 18a và Điều 18b từ 2024-05-16| n_33_2014_TT_BNNPTNT
+  n_03_2026_TT_BNNMT -->|thay thế từ 2026-01-13| n_26_2016_TT_BNNPTNT
+  n_03_2026_TT_BNNMT -->|thay thế từ 2026-01-13| n_36_2018_TT_BNNPTNT
+  n_03_2026_TT_BNNMT -->|thay thế từ 2026-01-13| n_06_2022_TT_BNNPTNT
   n_03_2026_TT_BNNMT -->|bãi bỏ Điều 23 từ 2026-01-13| n_09_2025_TT_BNNMT
   n_04_2023_TT_BXD -->|bãi bỏ QCVN 16:2019/BXD từ 2024-01-01| n_19_2019_TT_BXD
   n_04_2024_TT_BNNPTNT -->|sửa đổi Sửa đổi, bổ sung, thay thế, bãi bỏ một số điều, cụm từ, phụ lục, biểu mẫu về kiểm dịch động vật, sản phẩm động vật trên cạn (gồm bổ sung cột mã số HS 8 số tại các mẫu hồ sơ) từ 2024-05-16| n_25_2016_TT_BNNPTNT
@@ -817,6 +824,7 @@ flowchart LR
   n_06_2018_TT_BNNPTNT -->|bãi bỏ bãi bỏ toàn bộ Quy trình VietGAP cho cà phê từ 2018-08-06| n_2999_Q__BNN_TT
   n_06_2019_N__CP -->|thay thế từ 2019-03-10| n_32_2006_N__CP
   n_06_2019_N__CP -->|bãi bỏ các quy định về quản lý gỗ, thực vật rừng từ 2019-03-10| n_27_2018_TT_BNNPTNT
+  n_06_2022_TT_BNNPTNT -->|sửa đổi Sửa đổi, bổ sung các Điều 4, 19, 20, 21 và Phụ lục I, IV, V, VII; bãi bỏ Điều 14, 18 và một số khoản/điểm tại các Điều 4, 13, 15, 17, 22 của Thông tư 26/2016/TT-BNNPTNT từ 2022-09-11| n_26_2016_TT_BNNPTNT
   n_06_VBHN_BNNPTNT -->|hợp nhất| n_33_2014_TT_BNNPTNT
   n_06_VBHN_BNNPTNT -->|hợp nhất| n_34_2018_TT_BNNPTNT
   n_06_VBHN_BNNPTNT -->|hợp nhất| n_15_2021_TT_BNNPTNT
@@ -861,6 +869,7 @@ flowchart LR
   n_108_2017_N__CP -->|bãi bỏ Chương IV (quy định về điều kiện đầu tư kinh doanh phân bón) từ 2017-09-20| n_77_2016_N__CP
   n_108_2026_VBHN_TT_BCT -->|hợp nhất| n_45_2026_TT_BCT
   n_109_2026_VBHN_TT_BNNMT -->|hợp nhất| n_14_2024_TT_BNNPTNT
+  n_11_2016_TT_BNNPTNT -->|thay thế từ 2016-07-18| n_48_2006_Q__BNN
   n_11_2017_TT_BCT -->|bãi bỏ từ 2017-09-11| n_05_2014_TT_BCT
   n_11_2017_TT_BCT -->|bãi bỏ Điều 2 từ 2017-09-11| n_27_2016_TT_BCT
   n_11_2024_TT_BTTTT -->|sửa đổi Điểm d khoản 1 Điều 6 ("Năm xuất bản lần đầu;"); khoản 2 Điều 11 (cách thức thu hồi và văn bản nộp lại mã số ISBN kèm bảng thông tin) từ 2024-11-07| n_05_2016_TT_BTTTT
@@ -1102,6 +1111,7 @@ flowchart LR
   n_34_2026_TT_BCT -->|bãi bỏ Điều 10 từ 2026-07-01| n_38_2025_TT_BCT
   n_342_2025_N__CP -->|sửa đổi Sửa đổi, bổ sung Điều 62 về quảng cáo thiết bị y tế (dẫn chiếu thực hiện theo quy định pháp luật về quảng cáo) từ 2026-02-15| n_98_2021_N__CP
   n_35_2025_N__CP -->|thay thế từ 2025-03-01| n_105_2022_N__CP
+  n_36_2018_TT_BNNPTNT -->|sửa đổi Sửa đổi, bổ sung các Điều 2, 4, 11, 13, 13a, 14, 15, 17, 22 và Phụ lục I, IV, V của Thông tư 26/2016/TT-BNNPTNT từ 2019-02-10| n_26_2016_TT_BNNPTNT
   n_36_2026_TT_BKHCN -->|thay thế từ 2026-07-01| n_29_2025_TT_BKHCN
   n_36_2026_TT_BKHCN -->|thay thế từ 2026-07-01| n_30_2011_TT_BTTTT
   n_36_2026_TT_BKHCN -->|thay thế từ 2026-07-01| n_15_2018_TT_BTTTT

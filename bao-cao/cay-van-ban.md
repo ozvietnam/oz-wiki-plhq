@@ -1,6 +1,6 @@
 # Cây văn bản pháp luật XNK — 2026-12-28
 
-3746 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3750 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -3733,7 +3733,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Kiểm dịch động vật, thực vật, thuỷ sản, y tế `kiem-tra-chuyen-nganh/kiem-dich`
 
-67 văn bản, 53 chưa hết hiệu lực.
+71 văn bản, 53 chưa hết hiệu lực.
 
 - 🔵 [16/2026/TT-BNG](../registry/van-ban/16-2026-tt-bng.yaml) — Quy định thủ tục cấp Giấy phép nhập cảnh thi thể, hài cốt, tro cốt về Việt Nam
 - 🟢 [124/2026/VBHN-TT-BNNMT](../registry/van-ban/124-2026-vbhn-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật Quốc gia về Kiểm dịch và Bảo vệ thực vật
@@ -3775,6 +3775,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - ⚫ [06/VBHN-BNNPTNT](../registry/van-ban/06-vbhn-bnnptnt.yaml) — Hợp nhất Thông tư quy định về trình tự, thủ tục kiểm dịch thực vật nhập khẩu, xuất khẩu, quá cảnh và sau nhập khẩu vật thể thuộc diện kiểm dịch thực vật _(hết hiệu lực 2024-05-27)_
 - 🟡 [24/2022/TT-BNNPTNT](../registry/van-ban/24-2022-tt-bnnptnt.yaml) — Quy định về cơ sở, vùng an toàn dịch bệnh động vật
 - ⚫ [11/2022/TT-BNNPTNT](../registry/van-ban/11-2022-tt-bnnptnt.yaml) — Sửa đổi, bổ sung một số quy định về thủ tục hành chính trong lĩnh vực bảo vệ và kiểm dịch thực vật _(hết hiệu lực 2026-01-23)_
+- ⚫ [06/2022/TT-BNNPTNT](../registry/van-ban/06-2022-tt-bnnptnt.yaml) — Sửa đổi, bổ sung một số điều của các Thông tư quy định về kiểm dịch động vật, sản phẩm động vật thủy sản _(hết hiệu lực 2026-01-13)_
 - 🟢 [46/2022/NĐ-CP](../registry/van-ban/46-2022-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 13/2020/NĐ-CP ngày 21 tháng 01 năm 2020 của Chính phủ hướng dẫn chi tiết Luật Chăn nuôi
 - ⚫ [02/VBHN-BNNPTNT/2022](../registry/van-ban/02-vbhn-bnnptnt-2022.yaml) — Nghị định quy định xử phạt vi phạm hành chính trong lĩnh vực thú y _(hết hiệu lực 2026-08-01)_
 - ⚫ [07/2022/NĐ-CP](../registry/van-ban/07-2022-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của các Nghị định về xử phạt vi phạm hành chính trong lĩnh vực lâm nghiệp; bảo vệ và kiểm dịch thực vật; thú y; chăn nuôi _(hết hiệu lực 2026-08-05)_
@@ -3784,6 +3785,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🟡 [15/2020/TT-BNNPTNT](../registry/van-ban/15-2020-tt-bnnptnt.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về yêu cầu đối với vật thể thuộc diện kiểm dịch thực vật nhập khẩu
 - 🟡 [13/2020/NĐ-CP](../registry/van-ban/13-2020-nd-cp.yaml) — Hướng dẫn chi tiết Luật Chăn nuôi
 - ⚫ [04/2020/NĐ-CP](../registry/van-ban/04-2020-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 31/2016/NĐ-CP ngày 06 tháng 5 năm 2016 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực giống cây trồng, bảo vệ và kiểm dịch thực vật; Nghị định số 90/2017/NĐ-CP ngày 31 tháng 7 năm 2017 của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực thú y _(hết hiệu lực 2026-08-05)_
+- ⚫ [36/2018/TT-BNNPTNT](../registry/van-ban/36-2018-tt-bnnptnt.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 26/2016/TT-BNNPTNT ngày 30/6/2016 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về kiểm dịch động vật, sản phẩm động vật thủy sản _(hết hiệu lực 2026-01-13)_
 - 🟡 [32/2018/QH14](../registry/van-ban/32-2018-qh14.yaml) — Luật Chăn nuôi
 - 🟡 [34/2018/TT-BNNPTNT](../registry/van-ban/34-2018-tt-bnnptnt.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 33/2014/TT-BNNPTNT ngày 30 tháng 10 năm 2014 và Thông tư số 20/2017/TT-BNNPTNT ngày 10 tháng 11 năm 2017 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn
 - 🟢 [89/2018/NĐ-CP](../registry/van-ban/89-2018-nd-cp.yaml) — Quy định chi tiết thi hành một số điều của Luật Phòng, chống bệnh truyền nhiễm về kiểm dịch y tế biên giới
@@ -3791,6 +3793,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - ⚫ [90/2017/NĐ-CP](../registry/van-ban/90-2017-nd-cp.yaml) — Quy định xử phạt vi phạm hành chính trong lĩnh vực thú y _(hết hiệu lực 2026-08-01)_
 - ⚫ [39/2017/NĐ-CP](../registry/van-ban/39-2017-nd-cp.yaml) — Về quản lý thức ăn chăn nuôi, thủy sản _(hết hiệu lực 2020-03-05)_
 - ⚫ [25/2016/TT-BNNPTNT](../registry/van-ban/25-2016-tt-bnnptnt.yaml) — Quy định về kiểm dịch động vật, sản phẩm động vật trên cạn _(hết hiệu lực 2026-01-01)_
+- ⚫ [26/2016/TT-BNNPTNT](../registry/van-ban/26-2016-tt-bnnptnt.yaml) — Quy định về kiểm dịch động vật, sản phẩm động vật thủy sản _(hết hiệu lực 2026-01-13)_
 - 🟢 [11/2016/TT-BNNPTNT](../registry/van-ban/11-2016-tt-bnnptnt.yaml) — Quy định trang phục, phù hiệu, cấp hiệu, biển hiệu, thẻ kiểm dịch động vật _(hết hiệu lực 2027-01-01)_
 - 🟡 [35/2016/NĐ-CP](../registry/van-ban/35-2016-nd-cp.yaml) — Quy định chi tiết một số điều của Luật thú y
 - 🟢 [79/2015/QH13](../registry/van-ban/79-2015-qh13.yaml) — Luật Thú y
@@ -3801,6 +3804,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🟡 [41/2013/QH13](../registry/van-ban/41-2013-qh13.yaml) — Luật Bảo vệ và kiểm dịch thực vật
 - 🟡 [71/2010/TT-BNNPTNT](../registry/van-ban/71-2010-tt-bnnptnt.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về Kiểm dịch và Bảo vệ thực vật
 - ⚫ [08/2010/NĐ-CP](../registry/van-ban/08-2010-nd-cp.yaml) — Về quản lý thức ăn chăn nuôi _(hết hiệu lực 2017-05-20)_
+- ⚫ [48/2006/QĐ-BNN](../registry/van-ban/48-2006-qd-bnn.yaml) — Ban hành Quy định về trang phục, phù hiệu, cấp hiệu, biển hiệu, thẻ kiểm dịch động vật _(hết hiệu lực 2016-07-18)_
 - 🟢 [ISPM 15](../registry/van-ban/ispm-15.yaml) — Tiêu chuẩn quốc tế về các biện pháp kiểm dịch thực vật số 15 — Quy định về vật liệu đóng gói bằng gỗ trong thương mại quốc tế (ISPM 15: Regulation of wood packaging material in international trade)
 
 ### Danh mục thuộc Bộ Công Thương `kiem-tra-chuyen-nganh/bct`
@@ -4003,7 +4007,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Danh mục thuộc Bộ Nông nghiệp và Môi trường `kiem-tra-chuyen-nganh/bnnmt`
 
-145 văn bản, 108 chưa hết hiệu lực.
+149 văn bản, 108 chưa hết hiệu lực.
 
 - 🟢 [213/2026/VBHN-LQ-VPQH](../registry/van-ban/213-2026-vbhn-lq-vpqh.yaml) — Luật Thủy sản (hợp nhất)
 - 🔵 [89/2026/TT-BNNMT](../registry/van-ban/89-2026-tt-bnnmt.yaml) — Quy định về quản lý thuốc thú y
@@ -4083,6 +4087,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - ⚫ [26/2022/TT-BNNPTNT](../registry/van-ban/26-2022-tt-bnnptnt.yaml) — Quy định về quản lý, truy xuất nguồn gốc lâm sản _(hết hiệu lực 2025-07-01)_
 - ⚫ [32/2022/TT-BNNPTNT](../registry/van-ban/32-2022-tt-bnnptnt.yaml) — Sửa đổi, bổ sung một số Thông tư quy định thẩm định, chứng nhận cơ sở sản xuất, kinh doanh thực phẩm nông, lâm, thủy sản đủ điều kiện bảo đảm an toàn thực phẩm thuộc phạm vi quản lý của Bộ Nông nghiệp và Phát triển nông thôn _(hết hiệu lực 2025-01-15)_
 - 🟢 [16/2022/TT-BNNPTNT](../registry/van-ban/16-2022-tt-bnnptnt.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về keo dán gỗ
+- ⚫ [06/2022/TT-BNNPTNT](../registry/van-ban/06-2022-tt-bnnptnt.yaml) — Sửa đổi, bổ sung một số điều của các Thông tư quy định về kiểm dịch động vật, sản phẩm động vật thủy sản _(hết hiệu lực 2026-01-13)_
 - 🟢 [46/2022/NĐ-CP](../registry/van-ban/46-2022-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 13/2020/NĐ-CP ngày 21 tháng 01 năm 2020 của Chính phủ hướng dẫn chi tiết Luật Chăn nuôi
 - ⚫ [45/2022/NĐ-CP](../registry/van-ban/45-2022-nd-cp.yaml) — Quy định về xử phạt vi phạm hành chính trong lĩnh vực bảo vệ môi trường _(hết hiệu lực 2026-11-14)_
 - 🟡 [01/2022/TT-BNNPTNT](../registry/van-ban/01-2022-tt-bnnptnt.yaml) — Sửa đổi, bổ sung một số Thông tư trong lĩnh vực thủy sản
@@ -4107,6 +4112,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🟢 [06/2019/NĐ-CP](../registry/van-ban/06-2019-nd-cp.yaml) — Về quản lý thực vật rừng, động vật rừng nguy cấp, quý, hiếm và thực thi Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp
 - 🟡 [39/2018/TT-BNNPTNT](../registry/van-ban/39-2018-tt-bnnptnt.yaml) — Hướng dẫn kiểm tra chất lượng, an toàn thực phẩm muối nhập khẩu thuộc trách nhiệm quản lý của Bộ Nông nghiệp và Phát triển nông thôn
 - ⚫ [26/2018/TT-BLĐTBXH](../registry/van-ban/26-2018-tt-bldtbxh.yaml) — Quy định về quản lý chất lượng sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý nhà nước của Bộ Lao động - Thương binh và Xã hội _(hết hiệu lực 2026-07-28)_
+- ⚫ [36/2018/TT-BNNPTNT](../registry/van-ban/36-2018-tt-bnnptnt.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 26/2016/TT-BNNPTNT ngày 30/6/2016 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về kiểm dịch động vật, sản phẩm động vật thủy sản _(hết hiệu lực 2026-01-13)_
 - 🟡 [38/2018/TT-BNNPTNT](../registry/van-ban/38-2018-tt-bnnptnt.yaml) — Quy định việc thẩm định, chứng nhận cơ sở sản xuất, kinh doanh thực phẩm nông, lâm, thủy sản đủ điều kiện an toàn thực phẩm thuộc phạm vi quản lý của Bộ Nông nghiệp và Phát triển nông thôn
 - 🟢 [31/2018/QH14](../registry/van-ban/31-2018-qh14.yaml) — Luật Trồng trọt
 - 🟡 [32/2018/QH14](../registry/van-ban/32-2018-qh14.yaml) — Luật Chăn nuôi
@@ -4132,6 +4138,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🟢 [38/2016/QĐ-TTg](../registry/van-ban/38-2016-qd-ttg.yaml) — Về việc ban hành một số chính sách bảo vệ, phát triển rừng và đầu tư hỗ trợ kết cấu hạ tầng, giao nhiệm vụ công ích đối với các công ty nông, lâm nghiệp
 - 🟡 [20/2016/TT-BTNMT](../registry/van-ban/20-2016-tt-btnmt.yaml) — Quy định về xây dựng, khai thác và sử dụng cơ sở dữ liệu tài nguyên, môi trường biển và hải đảo
 - 🟡 [66/2016/NĐ-CP](../registry/van-ban/66-2016-nd-cp.yaml) — Quy định điều kiện đầu tư kinh doanh về bảo vệ và kiểm dịch thực vật; giống cây trồng; nuôi động vật rừng thông thường; chăn nuôi; thủy sản; thực phẩm
+- ⚫ [26/2016/TT-BNNPTNT](../registry/van-ban/26-2016-tt-bnnptnt.yaml) — Quy định về kiểm dịch động vật, sản phẩm động vật thủy sản _(hết hiệu lực 2026-01-13)_
 - ⚫ [17/2016/TT-BNNPTNT](../registry/van-ban/17-2016-tt-bnnptnt.yaml) — Hướng dẫn quản lý các nhiệm vụ bảo vệ môi trường thuộc Bộ Nông nghiệp và Phát triển nông thôn _(hết hiệu lực 2026-05-19)_
 - 🟡 [13/2016/TT-BNNPTNT](../registry/van-ban/13-2016-tt-bnnptnt.yaml) — Quy định về quản lý thuốc thú y
 - ⚫ [10/2016/TT-BNNPTNT](../registry/van-ban/10-2016-tt-bnnptnt.yaml) — Ban hành Danh mục thuốc thú y được phép lưu hành, cấm sử dụng ở Việt Nam, công bố mã HS đối với thuốc thú y nhập khẩu được phép lưu hành tại Việt Nam _(hết hiệu lực 2025-01-13)_
@@ -4148,6 +4155,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - ⚫ [08/2010/NĐ-CP](../registry/van-ban/08-2010-nd-cp.yaml) — Về quản lý thức ăn chăn nuôi _(hết hiệu lực 2017-05-20)_
 - ⚫ [1121/QĐ-BNN-KHCN](../registry/van-ban/1121-qd-bnn-khcn-2008.yaml) — Ban hành Quy trình thực hành sản xuất nông nghiệp tốt cho chè búp tươi an toàn tại Việt Nam (VietGAP) _(hết hiệu lực 2018-08-06)_
 - ⚫ [379/QĐ-BNN-KHCN](../registry/van-ban/379-qd-bnn-khcn-2008.yaml) — Quy trình thực hành sản xuất nông nghiệp tốt cho rau, quả tươi an toàn tại Việt Nam (VietGAP) _(hết hiệu lực 2018-08-06)_
+- ⚫ [48/2006/QĐ-BNN](../registry/van-ban/48-2006-qd-bnn.yaml) — Ban hành Quy định về trang phục, phù hiệu, cấp hiệu, biển hiệu, thẻ kiểm dịch động vật _(hết hiệu lực 2016-07-18)_
 - ⚫ [32/2006/NĐ-CP](../registry/van-ban/32-2006-nd-cp.yaml) — Về quản lý thực vật rừng, động vật rừng nguy cấp, quý, hiếm _(hết hiệu lực 2019-03-26)_
 - 🟢 [ISPM 15](../registry/van-ban/ispm-15.yaml) — Tiêu chuẩn quốc tế về các biện pháp kiểm dịch thực vật số 15 — Quy định về vật liệu đóng gói bằng gỗ trong thương mại quốc tế (ISPM 15: Regulation of wood packaging material in international trade)
 

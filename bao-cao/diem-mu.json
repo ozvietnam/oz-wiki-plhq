@@ -1,6 +1,6 @@
 {
   "ngay": "2026-12-28",
-  "tong": 3174,
+  "tong": 3169,
   "diem": [
     {
       "ma": "SAP_HET_HIEU_LUC",
@@ -26355,42 +26355,6 @@
       "trongSo": 0
     },
     {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 26/2016/TT-BNNPTNT nhưng sổ chưa có",
-      "muc_tieu": "26/2016/TT-BNNPTNT",
-      "viec": "Thêm vào sổ (wiki/sources/03-2026-tt-bnnmt.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 36/2018/TT-BNNPTNT nhưng sổ chưa có",
-      "muc_tieu": "36/2018/TT-BNNPTNT",
-      "viec": "Thêm vào sổ (wiki/sources/03-2026-tt-bnnmt.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 06/2022/TT-BNNPTNT nhưng sổ chưa có",
-      "muc_tieu": "06/2022/TT-BNNPTNT",
-      "viec": "Thêm vào sổ (wiki/sources/03-2026-tt-bnnmt.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
-      "ma": "WIKI_NHAC_CHUA_DANG_KY",
-      "muc": "Vừa",
-      "tieuDe": "Wiki nhắc 48/2006/QĐ-BNN nhưng sổ chưa có",
-      "muc_tieu": "48/2006/QĐ-BNN",
-      "viec": "Thêm vào sổ (wiki/sources/11-2016-tt-bnnptnt.md).",
-      "luong": "lien-ket-cheo",
-      "trongSo": 0
-    },
-    {
       "ma": "HS_AHTN_CU_DA_ANH_XA",
       "muc": "Thấp",
       "tieuDe": "01/2024/TT-BNNPTNT: mã 03034900 (AHTN cũ) → đã ánh xạ sang 030349 (tach_en2022_6s)",
@@ -28333,15 +28297,6 @@
       "viec": "danh-muc/765-qd-bct-2019.csv dòng 1090 (\"Băng (miếng) và nút bông vệ sinh, khăn và tã lót cho trẻ và \"). Đã ánh xạ sang hs_moi: 96190099 (loai: tu_dong_6s) trong registry/phien-ban-bieu-thue-mapping.yaml; đối chiếu bản gốc khi cập nhật danh-muc/.",
       "luong": "danh-muc-hs",
       "trongSo": 0
-    },
-    {
-      "ma": "HANG_THAT_CHUA_DOI_CHIEU_KTCN",
-      "muc": "Thấp",
-      "tieuDe": "Hàng thật mã 83113091 chưa đối chiếu danh mục KTCN 2026",
-      "muc_tieu": "83113091",
-      "viec": "Món hàng thật (OZ, gặp gần nhất 2026-12-21) mang mã 83113091 nhưng chưa bảng danh mục KTCN 2026 nào trong danh-muc/ phủ mã này. Chưa bảng KTCN 2026 nào có dòng nhóm 8311 — nhiều khả năng không thuộc diện; xác nhận theo phạm vi các danh mục. Kết luận: thuộc diện → bổ sung dòng vào bảng (docs/luoc-do-danh-muc-hs.md); không thuộc diện → ghi 1 dòng vào doi-chieu/hang-that.csv (ma_hs,ket_luan,can_cu,ngay,ghi_chu) để việc tự đóng.",
-      "luong": "danh-muc-hs",
-      "trongSo": 1000
     },
     {
       "ma": "HS_API_CHO_MO_CHAN",
