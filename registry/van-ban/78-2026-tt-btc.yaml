@@ -8,6 +8,11 @@ hieu_luc_tu: '2026-07-01'
 tinh_trang: CON_HIEU_LUC
 nhanh:
   - hai-quan/thu-tuc
+quan_he:
+  sua_doi:
+    - so_hieu: 203/2014/TT-BTC
+      tu_ngay: '2026-07-01'
+      can_cu: Điều 1–7 Thông tư 78/2026/TT-BTC
 nguon:
   - url: https://www.customs.gov.vn/index.jsp?pageId=3&id=105114&cid=1294
     truy_cap: '2026-11-15'

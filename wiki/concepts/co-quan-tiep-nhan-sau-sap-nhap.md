@@ -22,9 +22,9 @@ Bảng ánh xạ 5 nhóm cơ quan sau sáp nhập theo `registry/co-quan.yaml` v
 |---|---|---|---|---|---|
 | `BNNPTNT` / `BTNMT` | Bộ Nông nghiệp và Phát triển nông thôn / Bộ Tài nguyên và Môi trường | `DA_SAP_NHAP` | `BNNMT` | Bộ Nông nghiệp và Môi trường (`https://mae.gov.vn`) | `35/2025/NĐ-CP` (hiệu lực `2025-03-01`, thay thế `105/2022/NĐ-CP` đã hết hiệu lực); danh mục KTCN `27/2026/TT-BNNMT`; phân cấp ATTP `22/2026/TT-BNNMT`; kiểm dịch động vật `01/2026/TT-BNNMT`; hồ sơ kiểm dịch thực vật `99/2026/VBHN-TT-BNNMT` |
 | `BTTTT` | Bộ Thông tin và Truyền thông | `DA_SAP_NHAP` | `BKHCN` | Bộ Khoa học và Công nghệ (`https://most.gov.vn`) | `28/2023/NĐ-CP` (nghị định chức năng BKHCN cũ đã hết hiệu lực `HET_HIEU_LUC` từ `2025-03-01` khi hợp nhất Bộ KH&CN và Bộ TT&TT); danh mục KTCN `36/2026/TT-BKHCN` thay `29/2025/TT-BKHCN`, `30/2011/TT-BTTTT`, `15/2018/TT-BTTTT`, `10/2020/TT-BTTTT` |
-| `BGTVT` | Bộ Giao thông vận tải | `DA_SAP_NHAP` | `BXD` | Bộ Xây dựng (`https://moc.gov.vn`) | `33/2025/NĐ-CP` (hiệu lực `2025-03-01`) và `354/2026/NĐ-CP` (hiệu lực `2026-09-15`); danh mục KTCN GTVT `49/2026/TT-BXD` bãi bỏ `12/2022/TT-BGTVT`, `62/2024/TT-BGTVT` |
+| `BGTVT` | Bộ Giao thông vận tải | `DA_SAP_NHAP` | `BXD` | Bộ Xây dựng (`https://moc.gov.vn`) | `33/2025/NĐ-CP` (hiệu lực `2025-03-01`) và `354/2026/NĐ-CP` (hiệu lực `2026-09-15`); danh mục KTCN GTVT `49/2026/TT-BXD` bãi bỏ `12/2022/TT-BGTVT`, `62/2024/TT-BGTVT`; giá cảng biển [[sources/12-2024-tt-bgtvt]] và cân VGM [[sources/14-2016-tt-bgtvt]] chuyển thẩm quyền quản lý sang Bộ Xây dựng |
 | `BLDTBXH` (`BLĐTBXH`) | Bộ Lao động - Thương binh và Xã hội | `DA_SAP_NHAP` | `BNV` | Bộ Nội vụ (`https://moha.gov.vn`) | `276/2026/NĐ-CP` (hiệu lực `2026-07-08`) giao Bộ Nội vụ quản lý an toàn, vệ sinh lao động sau khi Bộ LĐ-TB&XH giải thể; danh mục KTCN `16/2026/TT-BNV` thay `01/2021/TT-BLĐTBXH`, `26/2018/TT-BLĐTBXH`, `13/2024/TT-BLĐTBXH` |
-| `TCHQ` | Tổng cục Hải quan | `DA_SAP_XEP` | `CHQ` | Cục Hải quan (thuộc Bộ Tài chính, `https://customs.gov.vn`) | Văn bản phân loại và quy trình năm 2025–2026 mang ký hiệu `CHQ` (`117/QĐ-CHQ`, `2169/QĐ-CHQ`, `2123/QĐ-CHQ`, `1813/2026/QĐ-CHQ`). **Mốc chuyển đổi và nghị định/văn bản căn cứ của việc chuyển `TCHQ` → `CHQ`: CHƯA XÁC MINH văn bản gốc theo `registry/co-quan.yaml`** |
+| `TCHQ` | Tổng cục Hải quan | `DA_SAP_XEP` | `CHQ` | Cục Hải quan (thuộc Bộ Tài chính, `https://customs.gov.vn`) | [[sources/3456-qd-btc-2026]] (`26/11/2026`, `NGUON_A`) quy định cơ cấu **3 cấp** của Cục Hải quan (`12` đơn vị TW, `20` Hải quan khu vực tại Phụ lục, tối đa `165` Hải quan cửa khẩu/ngoài cửa khẩu hoạt động trước `01/01/2027`) và Điều 5 khoản 1 giao Cục Hải quan kế thừa nhiệm vụ Tổng cục Hải quan; các quy trình chuyên ngành mang ký hiệu `CHQ` (`117/QĐ-CHQ`, `2169/QĐ-CHQ`, `2123/QĐ-CHQ`) |
 
 **Lưu ý khi tra cứu và nộp hồ sơ:**
 
@@ -35,7 +35,7 @@ Bảng ánh xạ 5 nhóm cơ quan sau sáp nhập theo `registry/co-quan.yaml` v
 
 - `registry/co-quan.yaml` — danh mục chuẩn hóa ký hiệu cơ quan, trạng thái `HOAT_DONG` / `DA_SAP_NHAP` / `DA_SAP_XEP` và quan hệ `sap_nhap_vao`.
 - `registry/van-ban/35-2025-nd-cp.yaml` (`35/2025/NĐ-CP`, `NGUON_A`), `registry/van-ban/33-2025-nd-cp.yaml` (`33/2025/NĐ-CP`, `NGUON_A`), `registry/van-ban/354-2026-nd-cp.yaml` (`354/2026/NĐ-CP`, `NGUON_A`), `registry/van-ban/276-2026-nd-cp.yaml` (`276/2026/NĐ-CP`, `NGUON_A`), `registry/van-ban/28-2023-nd-cp.yaml` (`28/2023/NĐ-CP`, đã hết hiệu lực `HET_HIEU_LUC`, `NGUON_A`).
-- `registry/van-ban/27-2026-tt-bnnmt.yaml`, `registry/van-ban/36-2026-tt-bkhcn.yaml`, `registry/van-ban/49-2026-tt-bxd.yaml`, `registry/van-ban/16-2026-tt-bnv.yaml`, `registry/van-ban/117-qd-chq-2026.yaml`, `registry/van-ban/2123-qd-chq-2025.yaml`, `registry/van-ban/2169-qd-chq-2025.yaml`.
+- `registry/van-ban/27-2026-tt-bnnmt.yaml`, `registry/van-ban/36-2026-tt-bkhcn.yaml`, `registry/van-ban/49-2026-tt-bxd.yaml`, `registry/van-ban/16-2026-tt-bnv.yaml`, `registry/van-ban/117-qd-chq-2026.yaml`, `registry/van-ban/2123-qd-chq-2025.yaml`, `registry/van-ban/2169-qd-chq-2025.yaml`, [[sources/3456-qd-btc-2026]], [[sources/78-2026-tt-btc]], [[sources/12-2024-tt-bgtvt]], [[sources/14-2016-tt-bgtvt]].
 
 ## Related concepts
 

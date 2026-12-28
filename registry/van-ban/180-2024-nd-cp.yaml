@@ -9,6 +9,9 @@ het_hieu_luc_tu: '2025-06-30'
 tinh_trang: HET_HIEU_LUC
 nhanh:
   - thue/thue-noi-dia-khau-nk
+quan_he:
+  huong_dan:
+    - 174/2024/QH15
 nguon:
   - url: https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-180-2024-nd-cp-43749.htm
     truy_cap: '2026-12-05'
@@ -51,7 +54,7 @@ xac_minh:
       noi_dung: '3. Trong quá trình thực hiện nếu phát sinh vướng mắc giao Bộ Tài chính hướng dẫn, giải quyết. 4. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh, thành phố trực thuộc Trung ương và các doanh nghiệp, tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này./.'
       trang_pdf: 4
       sha256_pdf: 8f6346b8ef96d9748e9f319a02ba04990271362aac721b7340130b1e7638edcc
-ghi_chu: 'Đáp ứng nhu cầu tra cứu thực tế (#911). Đã hết hiệu lực từ 30-06-2025 (hết thời hạn áp dụng cuối ngày 30-06-2025 theo khoản 1 Điều 2); dùng đối chiếu lịch sử tờ khai nhập khẩu giai đoạn 01-01-2025 đến 30-06-2025 (tiếp nối Nghị định 72/2024/NĐ-CP và được tiếp nối bởi Nghị định 174/2025/NĐ-CP). Căn cứ gốc Nghị quyết 174/2024/QH15 chưa mở mục riêng trong registry/van-ban/ nên chưa gắn vào quan_he.'
+ghi_chu: 'Đáp ứng nhu cầu tra cứu thực tế (#911). Đã hết hiệu lực từ 30-06-2025 (hết thời hạn áp dụng cuối ngày 30-06-2025 theo khoản 1 Điều 2); dùng đối chiếu lịch sử tờ khai nhập khẩu giai đoạn 01-01-2025 đến 30-06-2025 (hướng dẫn Mục 8 Nghị quyết 174/2024/QH15, tiếp nối Nghị định 72/2024/NĐ-CP và được tiếp nối bởi Nghị định 174/2025/NĐ-CP).'
 tu_khoa:
   - thue-gtgt
   - vat-8

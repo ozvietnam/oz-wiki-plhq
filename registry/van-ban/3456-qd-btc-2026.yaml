@@ -1,0 +1,46 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 3456/QĐ-BTC
+loai: QUYET_DINH
+ten: Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Cục Hải quan
+co_quan: BTC
+ngay_ban_hanh: "2026-11-26"
+hieu_luc_tu: "2026-11-26"
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - bo-may
+nguon:
+  - url: https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2026/11/26/3456%20Quy%20%C4%91%E1%BB%8Bnh%20ch%E1%BB%A9c%20n%C4%83ng,%20nhi%E1%BB%87m%20v%E1%BB%A5,%20quy%E1%BB%81n%20h%E1%BA%A1n%20v%C3%A0%20c%C6%A1%20c%E1%BA%A5u%20t%E1%BB%95%20ch%E1%BB%A9c%20c%E1%BB%A7a%20C%E1%BB%A5c%20H%E1%BA%A3i%20quan%20%2026.11.2026.pdf
+    truy_cap: "2026-12-28"
+toan_van:
+  - raw/download/files.customs.gov.vn/3456-qd-btc.pdf
+  - raw/ocr/3456-qd-btc-2026.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: "Đã đọc toàn văn PDF scan gốc bậc A trên Cổng Hải quan (files.customs.gov.vn, 7 trang, SHA-256 4e6676c366e01025ed16fac94217eb82db421809c14c0fa972c2766a5ee40c16) và bản OCR + kiểm trực quan trang 6: Bộ trưởng Bộ Tài chính Ngô Văn Tuấn ký ban hành ngày 26-11-2026; Điều 6 khoản 1 quy định có hiệu lực kể từ ngày ký (26-11-2026), thay thế hết hiệu lực Quyết định 382/QĐ-BTC (26-02-2025), Điều 9 Quyết định 1892/QĐ-BTC (30-05-2025) và Quyết định 2019/QĐ-BTC (11-06-2025); cơ cấu 12 đơn vị thuộc Cục Hải quan ở Trung ương, 20 Hải quan khu vực (bao gồm Hải quan khu vực XV tại Cảng HKQT Long Thành) và tối đa 165 Hải quan cửa khẩu/ngoài cửa khẩu đi vào hoạt động trước 01-01-2027."
+  hieu_luc_da_doi_chieu: true
+  ngay: "2026-12-28"
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Vi trí và chức năng 1. Cục Hải quan là đơn vị thuộc Bộ Tài chính, thực hiện chức năng tham mưu, giúp Bộ trưởng Bộ Tài chính quản lý nhà nước về hải quan và tổ chức thực thi pháp luật về hải quan trong phạm vi cả nước. 2. Cục Hải quan có tư cách pháp nhân, con dấu có hình Quốc huy, tài khoản riêng tại Kho bạc Nhà nước và trụ sở tại thành phố Hà Nội.
+      sha256_pdf: 84777420adb1ff263ee53ab735faf7323b43b44e31a3a6183797fe9b57f0cb55
+    - dieu: 3
+      khoan: 2
+      noi_dung: "2. Cục Hải quan có 20 Hải quan khu vực. Tên gọi, trụ sở và địa bàn quản lý của Hải quan khu vực quy định tại Phụ lục đính kèm. Các Hải quan khu vực được tổ chức bình quân không quá 08 đơn vị (gồm: Văn phòng, Phòng, Đội nghiệp vụ) trên một Hải quan khu vực."
+      sha256_pdf: 84777420adb1ff263ee53ab735faf7323b43b44e31a3a6183797fe9b57f0cb55
+    - dieu: 3
+      khoan: 3
+      noi_dung: 3. Hải quan cửa khẩu/ngoài cửa khẩu thuộc Hải quan khu vực. Số lượng Hải quan cửa khẩu/ngoài cửa khẩu không quá 165 đơn vị. Hải quan cửa khẩu/ngoài cửa khẩu không tổ chức các đơn vị bên trong, làm việc theo chế độ chuyên viên. Các Hải quan khu vực, các Đội thuộc Hải quan khu vực và Hải quan cửa khau/ngoai cửa khẩu thuộc Hải quan khu vực có tư cách pháp nhân, con dấu, được mở tài khoản tại Kho bạc Nhà nước theo quy định của pháp luật.
+      sha256_pdf: 84777420adb1ff263ee53ab735faf7323b43b44e31a3a6183797fe9b57f0cb55
+    - dieu: 5
+      noi_dung: Điều 5. Điều khoản chuyển tiếp 1. Cục Hải quan có trách nhiệm kế thừa nhiệm vụ, quyền hạn, nghĩa vụ, trách nhiệm của Tổng cục Hải quan đang được quy định tại các văn bản quy phạm pháp pháp luật, các hướng dẫn, quy trình, quy chế của Bộ trưởng Bộ Tài chính cho đến khi cấp có thâm quyền sửa đổi, bổ sung hoặc thay thế các các văn bản này. 6 2. Cục trưởng Cục Hải quan chịu trách nhiệm tổ chức, sắp xếp dé Chi cuc Giám sát quản lý về hải quan, Chi cục Thuế xuất nhập khẩu và các Hải quan khu vực di vào hoạt động trước ngày 01 tháng 01 năm 2027.
+      sha256_pdf: 84777420adb1ff263ee53ab735faf7323b43b44e31a3a6183797fe9b57f0cb55
+    - dieu: 6
+      noi_dung: "Điều 6. Hiệu lực và trách nhiệm thi hành 1. Quyết định này có hiệu lực thi hành kể từ ngày ký. 2. Các quy định sau hết hiệu lực thi hành kể từ ngày Quyết định này có hiệu lực thi hành: a) Quyết định số 382/QĐ-BTC ngày 26 tháng 02 năm 2025 của Bộ Tài chính quy định chức năng, nhiệm vụ, quyền han và cơ cau tô chức của Cục Hải quan; b) Điều 9 Quyết định số 1892/QD-BTC ngày 30 tháng 5 năm 2025 của Bộ Tài chính sửa đổi, bể sung các Quyết định quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của đơn vi thuộc Bộ Tài chính; c) Quyết định số 2019/QĐ-BTC ngày 11 tháng 6 năm 2025 của Bộ Tài chính sửa đối, bố sung một số điều của Quyết định số 382/QD-BTC ngày 26 tháng 02 năm 2025 của Bộ Tài chính quy định chức năng, nhiệm vụ, quyền hạn và cơ cầu tô chức của Cục Hải quan. 3. Cục trưởng Cục Hải quan, Chánh Văn phòng Bộ Tài chính, Vụ trưởng Vụ Tổ chức cán bộ, Thủ trưởng các cơ quan, đơn vị và cá nhân có liên quan chịu trách nhiệm thi hành Quyết định nay ly“"
+      sha256_pdf: 84777420adb1ff263ee53ab735faf7323b43b44e31a3a6183797fe9b57f0cb55
+ghi_chu: Đáp ứng nhu cầu tra cứu thực tế (#1449). Quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức mới của Cục Hải quan (20 Hải quan khu vực I–XX theo Phụ lục, gồm Hải quan khu vực XV Long Thành); các Quyết định 382/QĐ-BTC, 1892/QĐ-BTC (Điều 9) và 2019/QĐ-BTC hết hiệu lực kể từ 26-11-2026 (chưa mở mục riêng trong registry/van-ban/).
+tu_khoa:
+  - cuc-hai-quan
+  - hai-quan-khu-vuc
+  - co-cau-to-chuc
+  - bo-may

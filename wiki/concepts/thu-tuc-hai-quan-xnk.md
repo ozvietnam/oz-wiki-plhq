@@ -45,6 +45,11 @@ Thủ tục hải quan là chuỗi nghĩa vụ khai, nộp hồ sơ, chịu ki�
 - [[sources/117-qd-chq]] — QĐ `117/QĐ-CHQ` (`20/01/2026`, hiệu lực từ `01/02/2026`, `CON_HIEU_LUC`, `NGUON_B` `THIEU_PDF_A` chờ URL `customs.gov.vn`): quy trình hiện hành của Cục Hải quan về xác định trước mã số; kiểm tra tên hàng, mô tả hàng hóa, mã số, mức thuế, đơn vị tính trong thông quan; thống nhất phân loại toàn ngành (bãi bỏ `1921/QĐ-TCHQ`)
 - [[sources/1921-qd-tchq]] — QĐ `1921/QĐ-TCHQ` (`28/06/2018`): quy trình phân loại + áp dụng mức thuế trước đây của Tổng cục Hải quan — **đã hết hiệu lực từ `01/02/2026`**, bị bãi bỏ bởi Điều 2 khoản 2 Quyết định `117/QĐ-CHQ` (đã đối chiếu `NGUON_A`)
 - [[sources/755-tchq-gsql-2020]] — CV `755/TCHQ-GSQL` (2020): yêu cầu chấn chỉnh khai ô mô tả hàng hóa, ghi kết quả kiểm tra thực tế.
+- [[sources/3456-qd-btc-2026]] — QĐ `3456/QĐ-BTC` (`26/11/2026`): cơ cấu Cục Hải quan 3 cấp (`12` đơn vị TW, `20` Hải quan khu vực, tối đa `165` Hải quan cửa khẩu/ngoài cửa khẩu trước `01/01/2027`).
+- [[sources/203-2014-tt-btc]] & [[sources/78-2026-tt-btc]] — Xử lý hàng hóa tồn đọng thuộc địa bàn hoạt động hải quan (hàng từ bỏ, quá `90` ngày, ngoài vận đơn).
+- [[sources/127-2026-tt-btc]] — Chỉ tiêu, mẫu chứng từ phương tiện vận tải XNC, quá cảnh qua 5 loại cửa khẩu (hiệu lực `15/10/2026`, thay thế [[sources/50-2018-tt-btc]] đã hết hiệu lực từ `15/10/2026`).
+- [[sources/163-2017-nd-cp]] — Kinh doanh dịch vụ logistics (gồm đại lý làm thủ tục hải quan) & giới hạn trách nhiệm bồi thường.
+- [[sources/12-2024-tt-bgtvt]] & [[sources/14-2016-tt-bgtvt]] — Giá dịch vụ cảng biển hàng XNK và quy định cân xác nhận khối lượng toàn bộ container (`VGM`) tuyến quốc tế.
 
 Các văn bản khung khác trong bảng trên (`54/2014/QH13`, `08/2015/NĐ-CP`, `167/2025/NĐ-CP`, `38/2015/TT-BTC`, `39/2018/TT-BTC`, `121/2025/TT-BTC`, `336/2026/NĐ-CP`) đều có hồ sơ `NGUON_A` trong `registry/van-ban/`.
 
