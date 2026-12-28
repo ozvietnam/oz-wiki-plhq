@@ -50,12 +50,15 @@ tags:
 
 - **Quản lý theo Danh mục (Điều 48, 49 Luật `41/2013/QH13`):** Hàng năm Bộ trưởng ban hành Danh mục thuốc BVTV được phép sử dụng và Danh mục thuốc BVTV cấm sử dụng tại Việt Nam; không đăng ký vào Danh mục được phép sử dụng đối với thuốc thuộc Danh mục cấm, thuốc có nguy cơ cao hoặc thuốc chứa hoạt chất methyl bromide (Điều 49 khoản 1).
 - **Xử lý vi phạm chất lượng / danh mục (Điều 74 Luật `41/2013/QH13`):** Thuốc cấm sử dụng, thuốc không có trong Danh mục được phép sử dụng (trừ điểm a, c, d khoản 2 Điều 67) hoặc thuốc không đạt quy chuẩn kỹ thuật quốc gia mà không thể tái chế hoặc tái xuất buộc phải tiêu hủy theo quy định về chất thải nguy hại.
-- **Điểm mù dữ liệu cần lưu ý:** Sổ đăng ký `registry/van-ban/` hiện **chưa nạp thông tư ban hành Danh mục thuốc BVTV được phép sử dụng / cấm sử dụng cụ thể theo từng hoạt chất**; cần tra trực tiếp văn bản danh mục hoạt chất hiện hành trên cổng Bộ Nông nghiệp và Môi trường hoặc Công báo khi đối chiếu từng hoạt chất cụ thể.
+- **Danh mục hoạt chất thuốc BVTV & chuyển tiếp quản lý:** Danh mục thuốc BVTV được phép / cấm sử dụng hiện hành thực hiện theo [[sources/75-2025-tt-bnnmt|75/2025/TT-BNNMT]] (có hiệu lực `10/02/2026`, bổ sung `benfuracarb` vào danh mục cấm và thu hẹp `carbosulfan`; được sửa đổi, bổ sung một số hoạt chất bởi [[sources/28-2026-tt-bnnmt|28/2026/TT-BNNMT]] từ `15/08/2026`), cùng quy định quản lý gốc tại [[sources/21-2015-tt-bnnptnt|21/2015/TT-BNNPTNT]] (`HET_HIEU_LUC_MOT_PHAN`).
 
 ## Key sources
 
 - [[sources/27-2026-tt-bnnmt-pl2]] — Phụ lục II `27/2026/TT-BNNMT` (21 dòng mã HS Ch.38.08 rủi ro cao, `QCVN 01-188:2018/BNNPTNT`)
 - [[sources/27-2026-tt-bnnmt]] — Thông tư `27/2026/TT-BNNMT` (`CON_HIEU_LUC` từ `01/07/2026`, `NGUON_A`; sửa đổi bởi `44/2026/TT-BNNMT` từ `09/10/2026`)
+- [[sources/21-2015-tt-bnnptnt]] — Thông tư `21/2015/TT-BNNPTNT` (`HET_HIEU_LUC_MOT_PHAN`, `NGUON_A`) — quy định về quản lý thuốc bảo vệ thực vật (sửa đổi bởi [[sources/12-2025-tt-bnnmt]] và [[sources/07-2026-tt-bnnmt]])
+- [[sources/75-2025-tt-bnnmt]] — Thông tư `75/2025/TT-BNNMT` (`CON_HIEU_LUC` từ `10/02/2026`, `NGUON_A`) — Danh mục thuốc BVTV được phép và cấm sử dụng tại Việt Nam (thay [[sources/25-2024-tt-bnnptnt]] đã hết hiệu lực và nối chuỗi [[sources/09-2023-tt-bnnptnt]] đã hết hiệu lực)
+- [[sources/28-2026-tt-bnnmt]] — Thông tư `28/2026/TT-BNNMT` (`CON_HIEU_LUC` từ `15/08/2026`, `NGUON_A`) — sửa đổi, bổ sung một số điều của [[sources/75-2025-tt-bnnmt]]
 - `37/2026/NĐ-CP` (`CON_HIEU_LUC` từ `23/01/2026`, `NGUON_A`) — Điều 82 khoản 2, Điều 83 khung kiểm tra chất lượng hàng rủi ro cao
 - `41/2013/QH13` (`HET_HIEU_LUC_MOT_PHAN`, `NGUON_A`, sửa đổi bởi `35/2018/QH14` và `146/2025/QH15` `CON_HIEU_LUC` từ `01/01/2026`) — Luật Bảo vệ và kiểm dịch thực vật (Điều 48, 49, 67, 74)
 - `07/2026/TT-BNNMT` (`CON_HIEU_LUC` từ `23/01/2026`, `NGUON_A`) & `22/2026/TT-BNNMT` (`CON_HIEU_LUC` từ `19/05/2026`, `NGUON_A`) — quy định chi tiết thi hành Luật BV&KDTV và phân cấp, đơn giản hóa TTHC lĩnh vực trồng trọt và BVTV

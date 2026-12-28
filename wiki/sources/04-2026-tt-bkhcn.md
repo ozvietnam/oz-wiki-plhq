@@ -32,7 +32,7 @@ raw_paths:
 
 ## Summary
 
-**Thông tư số 04/2026/TT-BKHCN** ngày **27/02/2026** của Bộ trưởng Bộ Khoa học và Công nghệ (hiệu lực từ **15/04/2026**) là thông tư tổng hợp sửa đổi, bổ sung và bãi bỏ một số quy định về **đo lường phương tiện nhóm 2** và **chỉ định tổ chức thử nghiệm theo quy chuẩn kỹ thuật quốc gia (QCVN)**. Điểm nổi bật đối với hàng hóa xuất nhập khẩu và lưu thông là việc cập nhật **69 loại phương tiện đo nhóm 2** phải kiểm soát về đo lường (bổ sung **thiết bị đo điện năng sạc xe điện**) tại Điều 4, đồng thời điều chỉnh yêu cầu đối với cân/phương tiện đo trong kinh doanh vàng (`22-2013-tt-bkhcn`), quy định thử nghiệm đèn LED (`QCVN 19:2019/BKHCN`) và đồ chơi trẻ em (`QCVN 03:2019/BKHCN`).
+**Thông tư số 04/2026/TT-BKHCN** ngày **27/02/2026** của Bộ trưởng Bộ Khoa học và Công nghệ (hiệu lực từ **15/04/2026**) là thông tư tổng hợp sửa đổi, bổ sung và bãi bỏ một số quy định về **đo lường phương tiện nhóm 2** và **chỉ định tổ chức thử nghiệm theo quy chuẩn kỹ thuật quốc gia (QCVN)**. Điểm nổi bật đối với hàng hóa xuất nhập khẩu và lưu thông là việc cập nhật **69 loại phương tiện đo nhóm 2** phải kiểm soát về đo lường (bổ sung **thiết bị đo điện năng sạc xe điện**) tại Điều 4, đồng thời điều chỉnh yêu cầu đối với cân/phương tiện đo trong kinh doanh vàng (`22-2013-tt-bkhcn`), quy định thử nghiệm đèn LED (`QCVN 19:2019/BKHCN`) và đồ chơi trẻ em ([[sources/09-2019-tt-bkhcn|QCVN 3:2019/BKHCN]]).
 
 ---
 
@@ -54,7 +54,7 @@ Văn bản dài 11 trang PDF, bố cục gồm **6 Điều**:
 |---|---|---|
 | **Điều 1** | Thông tư về đo lường trong kinh doanh vàng và chất lượng vàng trang sức, mỹ nghệ (`22-2013-tt-bkhcn`, đã sửa bởi `08-2019-tt-bkhcn` và `09-2019-tt-bkhcn`) | Cập nhật **Bảng 1** và **Bảng 2** về cấp chính xác, phạm vi cân vàng và giới hạn sai số cho phép, công thức tính sai số tương ứng. |
 | **Điều 2** | `QCVN 19:2019/BKHCN` (sản phẩm chiếu sáng bằng công nghệ LED) | Điều chỉnh quy định chỉ định tổ chức thử nghiệm phục vụ đánh giá hợp quy; có hiệu lực chuyển tiếp đến hết **01/06/2026**. |
-| **Điều 3** | `QCVN 03:2019/BKHCN` (an toàn đồ chơi trẻ em) | Cập nhật quy định công nhận/chỉ định tổ chức thử nghiệm đồ chơi trẻ em theo khung pháp luật chất lượng sản phẩm hàng hóa mới. |
+| **Điều 3** | [[sources/09-2019-tt-bkhcn|QCVN 3:2019/BKHCN]] (an toàn đồ chơi trẻ em) | Cập nhật quy định công nhận/chỉ định tổ chức thử nghiệm đồ chơi trẻ em theo khung pháp luật chất lượng sản phẩm hàng hóa mới. |
 | **Điều 4** | Danh mục phương tiện đo, biện pháp kiểm soát về đo lường và chu kỳ kiểm định (`23-2013-tt-bkhcn`, sửa bởi `07-2019-tt-bkhcn`, `03-2024-tt-bkhcn`) | Thay thế bảng danh mục gồm **69 phương tiện đo nhóm 2** phải phê duyệt mẫu, kiểm định ban đầu/định kỳ/sau sửa chữa và chu kỳ kiểm định, bổ sung mục số **69** (thiết bị đo điện năng phục vụ sạc xe điện). |
 | **Điều 5** | Điểm 5.3 Điều 5 `QCVN 25:2025/BKHCN` (`01-2025-tt-bkhcn`) | Bãi bỏ điểm 5.3 Điều 5 của `QCVN 25:2025/BKHCN`. |
 | **Điều 6** | Điều khoản thi hành | Hiệu lực chung từ **15/04/2026**; riêng Điều 2 hết hiệu lực sau **01/06/2026**; quy định điều khoản chuyển tiếp và trách nhiệm thực thi. |
@@ -94,6 +94,7 @@ Văn bản dài 11 trang PDF, bố cục gồm **6 Điều**:
 - [[sources/78-2025-qh15]] — Luật sửa đổi Luật Chất lượng sản phẩm, hàng hóa năm 2025.
 - [[sources/22-2026-nd-cp]] — Nghị định quy định chi tiết Luật Tiêu chuẩn và Quy chuẩn kỹ thuật.
 - [[sources/37-2026-nd-cp]] — Nghị định quy định chi tiết Luật Chất lượng sản phẩm, hàng hóa.
+- [[sources/09-2019-tt-bkhcn]] — Thông tư ban hành QCVN 3:2019/BKHCN về an toàn đồ chơi trẻ em được sửa đổi tại Điều 3.
 
 ---
 
