@@ -492,6 +492,7 @@ flowchart LR
   n_48_2018_TT_BYT["48/2018/TT-BYT<br/>hết hiệu lực"]
   n_03_2021_TT_BYT["03/2021/TT-BYT<br/>hết hiệu lực"]
   n_24_2022_TT_BNNPTNT["24/2022/TT-BNNPTNT<br/>hết hiệu lực một phần"]
+  n_18_2024_TT_BNNPTNT["18/2024/TT-BNNPTNT<br/>còn hiệu lực"]
   n_09_2026_NQ_CP["09/2026/NQ-CP<br/>còn hiệu lực"]
   n_46_2026_N__CP["46/2026/NĐ-CP<br/>tạm ngưng"]
   n_66_13_2026_NQ_CP["66.13/2026/NQ-CP<br/>tạm ngưng"]
@@ -630,7 +631,6 @@ flowchart LR
   n_18_2017_QH14["18/2017/QH14<br/>còn hiệu lực"]
   n_18_2017_TT_BCT["18/2017/TT-BCT<br/>còn hiệu lực"]
   n_58_2015_TTLT_BCT_BKHCN["58/2015/TTLT-BCT-BKHCN<br/>hết hiệu lực"]
-  n_18_2024_TT_BNNPTNT["18/2024/TT-BNNPTNT<br/>còn hiệu lực"]
   n_10_2016_TT_BNNPTNT["10/2016/TT-BNNPTNT<br/>hết hiệu lực"]
   n_01_2024_TT_BNNPTNT["01/2024/TT-BNNPTNT<br/>hết hiệu lực một phần"]
   n_18_2026_TT_BYT["18/2026/TT-BYT<br/>còn hiệu lực"]
@@ -850,8 +850,14 @@ flowchart LR
   n_09_2024_TT_BYT -->|bãi bỏ từ 2024-07-26| n_06_2018_TT_BYT
   n_09_2024_TT_BYT -->|bãi bỏ từ 2024-07-26| n_48_2018_TT_BYT
   n_09_2024_TT_BYT -->|bãi bỏ từ 2024-07-26| n_03_2021_TT_BYT
-  n_09_2025_TT_BNNMT -->|sửa đổi Thay thế cụm từ chỉ cơ quan chuyên ngành tại Thông tư 13/2016/TT-BNNPTNT về quản lý thuốc thú y từ 2025-07-01| n_13_2016_TT_BNNPTNT
-  n_09_2025_TT_BNNMT -->|sửa đổi Thay thế cụm từ "Cơ quan Thú y" bằng "Cơ quan cấp giấy" tại Thông tư 24/2022/TT-BNNPTNT từ 2025-07-01| n_24_2022_TT_BNNPTNT
+  n_09_2025_TT_BNNMT -->|sửa đổi Sửa đổi Điều 42, 43 và thay thế cụm từ chỉ cơ quan chuyên ngành tại Thông tư 13/2016/TT-BNNPTNT về quản lý thuốc thú y từ 2025-07-01| n_13_2016_TT_BNNPTNT
+  n_09_2025_TT_BNNMT -->|sửa đổi Bổ sung khoản 3 Điều 2, sửa đổi nhiều điều khoản (Điều 3, 7, 9, 15, 17, 19, 26, 28, 30, 32, 35, 36, biểu mẫu) và thay thế cụm từ "Cơ quan Thú y" bằng "Cơ quan cấp giấy" tại Thông tư 24/2022/TT-BNNPTNT (sau bị bãi bỏ một phần bởi Điều 2 TT 20/2026/TT-BNNMT) từ 2025-07-01| n_24_2022_TT_BNNPTNT
+  n_09_2025_TT_BNNMT -->|sửa đổi Sửa đổi, bổ sung khoản 4 Điều 20, điểm b khoản 1–2 Điều 21, Phụ lục VIIa, VIII, IX và thay thế tên gọi cơ quan chuyên ngành tại Thông tư 25/2016/TT-BNNPTNT (hết hiệu lực cùng TT 25/2016 từ 01-01-2026) từ 2025-07-01| n_25_2016_TT_BNNPTNT
+  n_09_2025_TT_BNNMT -->|sửa đổi Sửa đổi, bổ sung khoản 1 Điều 5 và thay thế tên gọi cơ quan chuyên ngành tại Thông tư 26/2016/TT-BNNPTNT (Điều 23 bị bãi bỏ từ 13-01-2026 theo khoản 3 Điều 24 TT 03/2026/TT-BNNMT) từ 2025-07-01| n_26_2016_TT_BNNPTNT
+  n_09_2025_TT_BNNMT -->|sửa đổi Thay thế tên gọi cơ quan chuyên ngành tại Thông tư 18/2018/TT-BNNPTNT từ 2025-07-01| n_18_2018_TT_BNNPTNT
+  n_09_2025_TT_BNNMT -->|sửa đổi Thay thế tên gọi cơ quan chuyên ngành tại Thông tư 12/2020/TT-BNNPTNT từ 2025-07-01| n_12_2020_TT_BNNPTNT
+  n_09_2025_TT_BNNMT -->|sửa đổi Thay thế tên gọi cơ quan chuyên ngành tại Thông tư 18/2024/TT-BNNPTNT từ 2025-07-01| n_18_2024_TT_BNNPTNT
+  n_09_2025_TT_BNNMT -->|bãi bỏ Bãi bỏ Điều 38 Thông tư 13/2016/TT-BNNPTNT về quản lý thuốc thú y từ 2025-07-01| n_13_2016_TT_BNNPTNT
   n_09_2026_NQ_CP -->|tạm ngưng Tạm ngưng hiệu lực áp dụng đến hết ngày 15-04-2026 từ 2026-02-04| n_46_2026_N__CP
   n_09_2026_NQ_CP -->|tạm ngưng Tạm ngưng hiệu lực áp dụng đến hết ngày 15-04-2026 từ 2026-02-04| n_66_13_2026_NQ_CP
   n_09_2026_TT_BNNMT -->|sửa đổi Sửa đổi, bổ sung một số điều của Thông tư 02/2022/TT-BTNMT quy định chi tiết thi hành Luật Bảo vệ môi trường từ 2026-01-29| n_02_2022_TT_BTNMT
@@ -1010,6 +1016,7 @@ flowchart LR
   n_194_2026_TT_BCA -->|thay thế từ 2027-06-22| n_125_2021_TT_BCA
   n_20_2017_TT_BNNPTNT -->|thay thế từ 2017-12-25| n_50_2014_TT_BNNPTNT
   n_20_2026_TT_BNNMT -->|sửa đổi Sửa đổi, bổ sung một số điều của Thông tư 24/2022/TT-BNNPTNT về cơ sở, vùng an toàn dịch bệnh động vật từ 2026-04-03| n_24_2022_TT_BNNPTNT
+  n_20_2026_TT_BNNMT -->|bãi bỏ Khoản 2, khoản 3, điểm b và điểm c khoản 13 Điều 26 Thông tư 09/2025/TT-BNNMT từ 2026-04-03| n_09_2025_TT_BNNMT
   n_20_2026_VBHN_TT_BYT -->|hợp nhất| n_28_2025_TT_BYT
   n_20_2026_VBHN_TT_BYT -->|hợp nhất| n_45_2026_TT_BYT
   n_208_2026_VBHN_LQ_VPQH -->|hợp nhất Luật Dược năm 2016 (luật gốc được hợp nhất) từ 2017-01-01| n_105_2016_QH13
