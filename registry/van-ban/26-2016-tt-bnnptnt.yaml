@@ -1,0 +1,42 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 26/2016/TT-BNNPTNT
+loai: THONG_TU
+ten: Quy định về kiểm dịch động vật, sản phẩm động vật thủy sản
+co_quan: BNNPTNT
+ngay_ban_hanh: '2016-06-30'
+hieu_luc_tu: '2016-08-15'
+het_hieu_luc_tu: '2026-01-13'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/kiem-dich
+  - kiem-tra-chuyen-nganh/bnnmt
+quan_he:
+  huong_dan:
+    - so_hieu: 79/2015/QH13
+      pham_vi: khoản 3 Điều 53 Luật Thú y
+      tu_ngay: '2016-08-15'
+    - so_hieu: 55/2010/QH12
+      pham_vi: Luật An toàn thực phẩm (căn cứ ban hành)
+      tu_ngay: '2016-08-15'
+nguon:
+  - url: https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=186175
+    truy_cap: '2026-12-28'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2016/6/20347/14844-1-262016tt-bnnptnt14915pdf
+    truy_cap: '2026-12-28'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2016/09/26-bnnptnt.signed.pdf
+    truy_cap: '2026-12-28'
+toan_van:
+  - raw/download/congbaocdn.chinhphu.vn/26-2016-tt-bnnptnt.pdf
+  - wiki/sources/26-2016-tt-bnnptnt.md
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF có lớp chữ Công báo Số 789+790 ngày 30-07-2016 nguồn bậc A trên congbaocdn.chinhphu.vn (71 trang, SHA-256 bc16dfbfcfb676468b512ca164fe34101fb7817fd49d219fd1bab7a0b4faa12b) và vanban.chinhphu.vn (docid=186175): KT. Bộ trưởng Thứ trưởng Bộ NNPTNT Vũ Văn Tám ký ngày 30-06-2016; Điều 24 khoản 1 có hiệu lực từ ngày 15-08-2016, thay thế 06/2010/TT-BNNPTNT, 43/2010/TT-BNNPTNT, 32/2012/TT-BNNPTNT và bãi bỏ một phần 47/2010, 51/2010, 53/2010/TT-BNNPTNT (các văn bản cũ giai đoạn 2010–2012 chưa nạp trong sổ nên không khai quan_he). Từng được sửa đổi bởi 02/2018/TT-BNNPTNT (sau bị bãi bởi 36/2018), 36/2018/TT-BNNPTNT, 06/2022/TT-BNNPTNT và Điều 23 09/2025/TT-BNNMT; đã hết hiệu lực toàn bộ từ ngày 13-01-2026 do bị thay thế bởi điểm a khoản 2 Điều 24 Thông tư 03/2026/TT-BNNMT.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-28'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Thông tư tiền thân quy định kiểm dịch động vật, sản phẩm động vật thủy sản giai đoạn 15/08/2016–12/01/2026 (sửa đổi bởi 36/2018/TT-BNNPTNT và 06/2022/TT-BNNPTNT); đã bị thay thế toàn bộ từ 13/01/2026 bởi Thông tư 03/2026/TT-BNNMT (sau đó 03/2026 bị thay bởi 52/2026/TT-BNNMT từ 01/01/2027).'
+tu_khoa:
+  - kiem-dich-thuy-san
+  - dong-vat-thuy-san
+  - bnnptnt
+  - het-hieu-luc
