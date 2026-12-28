@@ -1,0 +1,64 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 174/2024/QH15
+loai: NGHI_QUYET
+ten: Nghị quyết Kỳ họp thứ 8, Quốc hội khóa XV
+co_quan: QH
+ngay_ban_hanh: "2024-11-30"
+hieu_luc_tu: "2024-11-30"
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - thue/thue-noi-dia-khau-nk/thue-gtgt
+  - thue/mien-giam-hoan
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/174-qh15.signed.pdf
+    truy_cap: "2026-12-28"
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/174-2024-qh15.pdf
+  - raw/ocr/174-2024-qh15.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: "Đã đọc toàn văn PDF scan ký số VPCP bậc A (datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/174-qh15.signed.pdf, 10 trang, SHA-256 e6ec2e6f7d80113cc6081452464ae914a957ec2ce459c090e2e0c4003c6fa0b8) và bản OCR 10 trang: Chủ tịch Quốc hội Trần Thanh Mẫn ký chứng thực Nghị quyết thông qua ngày 30-11-2024; Mục 8 quyết nghị tiếp tục giảm 2% thuế suất GTGT (theo điểm a mục 1.1 khoản 1 Điều 3 Nghị quyết 43/2022/QH15) từ 01-01-2025 đến hết 30-06-2025 và chấm dứt ngay hiệu lực quy định miễn thuế GTGT trong Quyết định 78/2010/QĐ-TTg đối với hàng nhập khẩu gửi qua chuyển phát nhanh (Chính phủ đã ban hành Nghị định 180/2024/NĐ-CP và Thủ tướng ban hành Quyết định 01/2025/QĐ-TTg thi hành)."
+  hieu_luc_da_doi_chieu: true
+  ngay: "2026-12-28"
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 8
+      noi_dung: |-
+        8. Tiếp tục giảm 2% thuế suất thuế giá trị gia tăng đối với các nhóm hà g
+        hóa, dich vụ quy định tại điểm a mục 1.1 khoản 1 Điều 3 của Nghị quyết số
+        43/2022/QH15 của Quốc hội về chính sách tài khóa, tiền tệ hỗ trợ Chương trình
+        phục hồi và phát triển kinh tế - xã hội trong thời gian từ ngày 01 tháng 01 năm 2025
+        đến hết ngày 30 tháng 6 năm 2025. Giao Chính phủ tổ chức thực hiện, chịu trách
+        nhiệm bảo đảm nhiệm vụ thu và khả năng cân đối ngân sách nhà nước. năm 2025 đã
+        được Quốc hội quyết định; chấm dứt ngay hiệu lực của quy định miễn thuế giá trị
+        gia tang trong Quyét dinh số 78/2010/QD-TTg của Thủ tướng Chính phủ, làm cơ SỞ
+        cho cơ quan quản lý thuế có căn cứ pháp lý và chế tài quản lý thu đối với các sản
+        thương mại điện tử nước ngoài bán hàng hóa vào Việt Nam. |
+      trang_pdf: 4
+      sha256_pdf: c451296ad2d4da58edc3c3274df9c234ac05da3407b098432611f959ef4c9b8c
+    - dieu: 16
+      noi_dung: |-
+        16. Ủy ban Thường vụ Quốc hội, Chính phủ, Thủ tướng Chính phủ, Ủy ban
+        Trung ương Mặt trận Tô quốc Việt Nam, Tòa án nhân dân tôi cao, Viện kiêm sát
+        nhân dân tôi cao, Hội đông Dân tộc, các Uy ban của Quốc hội, Kiem toán nha nước,
+        các Bộ, ngành, co quan trung ương, chính quyên địa phương các cap, theo chức
+        năng, nhiệm vụ được giao, tô chức thực hiện có hiệu quả Nghị quyét này; tang
+        cường tuyên truyén, phô biên, giáo dục pháp luật đê sớm triên khai thực hiện các
+        luật, nghị quyét đã được Quoc hội thông qua.
+
+        Ủy ban Thường vụ Quốc hội, Hội đồng Dân tộc, các Ủy ban của Quốc hội,
+        Đoàn đại biêu Quốc hội và đại biêu Quéc hội giám sát việc thực hiện Nghị quyết nay.
+
+        Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam và các tổ chức thành viên
+        của Mặt trận giám sát và động viên các tang lớp Nhân dân thực hiện Nghị quyết này.
+
+        Nghị quyết này được Quéc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam
+        khóa XV, Kỳ họp thứ 8 thông qua ngày 30 thang 11 năm 2024.
+      trang_pdf: 7
+      sha256_pdf: c451296ad2d4da58edc3c3274df9c234ac05da3407b098432611f959ef4c9b8c
+ghi_chu: Đáp ứng nhu cầu tra cứu thực tế (#1442). Mục 8 là căn cứ pháp lý của Nghị định 180/2024/NĐ-CP (giảm 2% GTGT giai đoạn 01-01-2025 đến 30-06-2025) và Quyết định 01/2025/QĐ-TTg (bãi bỏ miễn thuế GTGT hàng chuyển phát nhanh trị giá nhỏ theo Quyết định 78/2010/QĐ-TTg); giai đoạn giảm 2% GTGT tiếp theo từ 01-07-2025 đến 31-12-2026 thực hiện theo Nghị quyết 204/2025/QH15.
+tu_khoa:
+  - thue-gtgt
+  - giam-thue-2-phan-tram
+  - chuyen-phat-nhanh
+  - qd-78-2010

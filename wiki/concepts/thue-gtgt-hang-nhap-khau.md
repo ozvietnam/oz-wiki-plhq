@@ -42,6 +42,7 @@ Chính sách giảm thuế GTGT xuống `8%` được áp dụng thống nhất 
 - [[sources/204-2025-qh15]] — Nghị quyết `204/2025/QH15` ngày 17/06/2025 của Quốc hội về giảm thuế giá trị gia tăng (có hiệu lực đến hết `31/12/2026`).
 - [[sources/174-2025-nd-cp]] — Nghị định `174/2025/NĐ-CP` ngày 30/06/2025 của Chính phủ quy định chính sách giảm thuế GTGT theo Nghị quyết `204/2025/QH15` (có hiệu lực đến hết `31/12/2026`, kèm Phụ lục I, II danh mục mã HS hàng hóa loại trừ).
 - [[sources/181-2025-nd-cp]] — Nghị định `181/2025/NĐ-CP` quy định chi tiết thi hành một số điều của Luật Thuế giá trị gia tăng năm 2024 (khoản 2 Điều 15 về thời điểm xác định thuế GTGT hàng nhập khẩu).
+- [[sources/174-2024-qh15]] & [[sources/01-2025-qd-ttg]] — Mục 8 Nghị quyết `174/2024/QH15` (căn cứ giảm 2% GTGT giai đoạn `01/01–30/06/2025` theo [[sources/180-2024-nd-cp]] đã hết hiệu lực cuối ngày `30/06/2025` và chấm dứt miễn thuế GTGT chuyển phát nhanh tại [[sources/78-2010-qd-ttg]] đã bị bãi bỏ từ `18/02/2025`).
 
 ## Related concepts
 

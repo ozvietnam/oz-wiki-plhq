@@ -50,6 +50,7 @@ Do lộ trình ban hành thông tư mới của từng Bộ khác nhau, tại m�
 - [[sources/12-2018-tt-bct]] & [[sources/08-2023-tt-bct]] — Hai thông tư của Bộ Công Thương đang ở trạng thái `HET_HIEU_LUC_MOT_PHAN` (`het_hieu_luc_tu: 2026-12-31` cho phần chuyển tiếp Danh mục thiết bị y tế đã qua sử dụng cấm nhập khẩu).
 - [[sources/11-2018-tt-btttt]] & [[sources/63-2026-tt-bkhcn]] — Cặp thông tư chuyển giao Danh mục sản phẩm CNTT / công nghệ số đã qua sử dụng cấm nhập khẩu tại mốc `31/12/2026` → `01/01/2027`.
 - `registry/van-ban/18-2019-qd-ttg.yaml` (`18/2019/QĐ-TTg`) — Quyết định của Thủ tướng Chính phủ quy định việc nhập khẩu máy móc, thiết bị, dây chuyền công nghệ đã qua sử dụng.
+- [[sources/66-2024-nd-cp]] — Hàng hóa tân trang theo cam kết EVFTA & UKVFTA (được phép nhập khẩu có Mã số tân trang và Giấy chứng nhận đủ điều kiện, không gộp với hàng đã qua sử dụng cấm nhập khẩu).
 
 ## Related concepts
 

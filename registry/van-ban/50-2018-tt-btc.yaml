@@ -1,0 +1,46 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 50/2018/TT-BTC
+loai: THONG_TU
+ten: Ban hành các chỉ tiêu thông tin, mẫu chứng từ khai báo khi làm thủ tục xuất cảnh, nhập cảnh, quá cảnh đối với phương tiện qua cửa khẩu đường không, đường biển, đường sắt, đường bộ và cửa khẩu đường sông quy định tại Nghị định số 59/2018/NĐ-CP ngày 20 tháng 4 năm 2018 của Chính phủ
+co_quan: BTC
+ngay_ban_hanh: "2018-05-23"
+hieu_luc_tu: "2018-06-05"
+het_hieu_luc_tu: "2026-10-15"
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - hai-quan/thu-tuc
+  - hai-quan/mot-cua
+quan_he:
+  huong_dan:
+    - 54/2014/QH13
+    - 08/2015/NĐ-CP
+    - 59/2018/NĐ-CP
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2018/06/50-btc.signed.pdf
+    truy_cap: "2026-12-28"
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/50-2018-tt-btc.pdf
+  - raw/ocr/50-2018-tt-btc.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: "Đã đọc toàn văn PDF ký số VPCP bậc A (datafiles.chinhphu.vn/cpp/files/vbpq/2018/06/50-btc.signed.pdf, 78 trang, SHA-256 8717fc5490e3d077e470e701a4803b012073144b2425db9950fff46929e225ef) kèm bản OCR 78 trang và đối chiếu Điều 4 khoản 2 Thông tư 127/2026/TT-BTC: ban hành ngày 23-05-2018, có hiệu lực từ 05-06-2018 (bãi bỏ Thông tư 42/2015/TT-BTC); đã hết hiệu lực toàn bộ từ ngày 15-10-2026 do Thông tư 127/2026/TT-BTC thay thế."
+  hieu_luc_da_doi_chieu: true
+  ngay: "2026-12-28"
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Pham vi điều chỉnh Thông tư này quy định các chỉ tiêu thông tin, mẫu chứng từ khai báo khi làm thủ tục xuất cảnh, nhập cảnh đối với phương tiện xuất cảnh, nhập cảnh, quá cảnh qua cửa khẩu cảng biển, cửa khẩu đường hàng không, cửa khẩu biên giới đường bộ, cửa khâu biên giới đường sông và cửa khẩu đường sat.
+      sha256_pdf: c350f407c2429438d37a732dc07855a2482c65e7c355be3892374ce47c3f4e56
+    - dieu: 3
+      khoan: 1
+      noi_dung: "Điều 3. Chỉ tiêu thông tin, mẫu chứng từ 1. Chỉ tiêu thông tin hướng dẫn thực hiện khai báo đối với phương tiện xuất cảnh, nhập cảnh, quá cảnh qua cửa khẩu đường biển thông qua Công thông tin một cửa quốc gia (Phụ lục I). Bao gồm: a) Bản khai chung; b) Bản khai hàng hóa xuất t khẩu, nhập khẩu bằng đường biển; c) Van don chi; d) Van đơn thứ cấp; đ) Danh sách thuyền viên; e) Danh sách hành khách; __ 8) Bản khai hành lý thuyền viên, nhân viên làm việc trên tàu biển; 3 h) Bản khai hàng hóa nguy hiểm; 1) Bản khai dự trữ của tàu; k) Mẫu số 1: Phiếu chuyển hỗ sơ tàu chuyển cảng:"
+      sha256_pdf: c350f407c2429438d37a732dc07855a2482c65e7c355be3892374ce47c3f4e56
+    - dieu: 4
+      noi_dung: Điều 4. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kế từ ngày 05 tháng 6 năm 2018 2. Bãi bỏ Thông tư số 42/2015/TT-BTC ngày 27/3/2015 của Bộ trưởng Bộ Tài chính quy định về thủ tục hải quan đối với phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh. 3. Trường hợp phát sinh vướng mắc, đề nghị các tổ chức, cá nhân có liên quan kịp thời phản ánh về Bộ Tài chính (Tổng cục Hải quan) dé được xem xét, hướng dẫn giải quyét/. jy |
+      sha256_pdf: c350f407c2429438d37a732dc07855a2482c65e7c355be3892374ce47c3f4e56
+ghi_chu: Đáp ứng nhu cầu tra cứu thực tế (#1450). Đã hết hiệu lực từ 15-10-2026 theo khoản 2 Điều 4 Thông tư 127/2026/TT-BTC; chỉ dùng đối chiếu hồ sơ lịch sử phương tiện XNC/quá cảnh giai đoạn 05-06-2018 đến 14-10-2026. Thông tư 42/2015/TT-BTC bị bãi bỏ chưa mở mục riêng trong registry/van-ban/.
+tu_khoa:
+  - phuong-tien-van-tai
+  - mot-cua-quoc-gia
+  - xuat-nhap-canh
+  - het-hieu-luc

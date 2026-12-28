@@ -65,6 +65,8 @@ tags: [fta, xuat-xu, hiep-dinh, thuong-mai, mfn, acfta, evfta, cptpp, rcep, ukvf
 - [[sources/05-2018-tt-bct]] — Quy tắc xuất xứ không ưu đãi, `C/O` mẫu B, `CNM` và mẫu kê khai (`CON_HIEU_LUC`, sửa đổi bởi `31/2018/TT-BCT`)
 - [[sources/33-2023-tt-btc]] (sổ `registry/van-ban/33-2023-tt-btc.yaml`) — Thông tư BTC quy định xác định xuất xứ hàng hóa XK, NK (thay thế `38/2018/TT-BTC`)
 - [[sources/40-2025-tt-bct]] — Thông tư BCT về cấp C/O và văn bản chấp thuận tự chứng nhận xuất xứ sau phân cấp từ `01/07/2025`
+- [[sources/49-2025-tt-bct]] — Quy tắc xuất xứ AKFTA (`C/O mẫu AK`, hiệu lực `01/05/2026`), thay thế toàn bộ [[sources/20-2014-tt-bct]] và [[sources/13-2019-tt-bct]] (đều đã hết hiệu lực từ `01/05/2026`)
+- [[sources/66-2024-nd-cp]] — Quản lý nhập khẩu hàng hóa tân trang đáp ứng quy tắc xuất xứ theo EVFTA và UKVFTA
 - [[sources/143-2026-nd-cp]] — Biểu thuế ưu đãi đặc biệt CEPA Việt Nam – UAE giai đoạn 2026–2027 (ví dụ văn bản FTA mới)
 
 ## Related concepts
