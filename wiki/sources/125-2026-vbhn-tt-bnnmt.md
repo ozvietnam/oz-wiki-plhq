@@ -59,6 +59,7 @@ raw_paths:
 
 ## Liên kết nội bộ
 
+- [[sources/16-2022-tt-bnnptnt]]
 - [[sources/63-2026-tt-bnnmt]]
 - [[sources/27-2026-tt-bnnmt]]
 - [[concepts/ktcl-bnnmt-2026]]

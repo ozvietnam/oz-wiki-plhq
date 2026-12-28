@@ -1,0 +1,36 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 11/VBHN-BTC
+so_hieu_khac:
+  - 11/2023/VBHN-NĐ-BTC
+loai: VAN_BAN_HOP_NHAT
+ten: Hợp nhất Nghị định quy định chi tiết một số điều và biện pháp thi hành Luật Thuế xuất khẩu, thuế nhập khẩu
+co_quan: BTC
+ngay_ban_hanh: '2023-06-16'
+tinh_trang: HET_HIEU_LUC_MOT_PHAN
+nhanh:
+  - thue/luat-thue
+  - thue/mien-giam-hoan
+quan_he:
+  hop_nhat:
+    - so_hieu: 134/2016/NĐ-CP
+    - so_hieu: 18/2021/NĐ-CP
+nguon:
+  - url: https://congbao.chinhphu.vn/noi-dung-van-ban-so-11-vbhn-btc-39613
+    truy_cap: '2026-12-28'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/6/39613/45454-1-2023787-78811-vbhn-btc.pdf
+    truy_cap: '2026-12-28'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/6/39613/45457-1-2023789-79011-vbhn-btc.pdf
+    truy_cap: '2026-12-28'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/6/39613/45460-1-2023791-79211-vbhn-btc.pdf
+    truy_cap: '2026-12-28'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=208085
+    truy_cap: '2026-12-28'
+toan_van:
+  - raw/download/congbaocdn.chinhphu.vn/11-vbhn-btc-2023.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu trọn bộ 3 phần PDF lớp chữ Công báo số 787+788, 789+790 và 791+792 ngày 29-06-2023 ghép đủ 245 trang (SHA-256 180ad5f598a77146123338e9a4332a173156a626bd65c4707c0793ee91f92a38, ký xác thực ngày 16-06-2023) và vanban.chinhphu.vn (docid=208085): hợp nhất NĐ 134/2016/NĐ-CP với NĐ 18/2021/NĐ-CP và NĐ 104/2022/NĐ-CP (104/2022 chưa mở mục riêng trong sổ nên không khai quan_he). Hiện giữ HET_HIEU_LUC_MOT_PHAN vì NĐ 134/2016/NĐ-CP tiếp tục được NĐ 182/2025/NĐ-CP sửa đổi, bổ sung từ 01-07-2025.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-28'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Bản hợp nhất mới nhất của NĐ 134/2016/NĐ-CP có trên Công báo (tính đến 104/2022/NĐ-CP); phần hiệu lực hiện hành sau 01-07-2025 cần đọc đối chiếu cùng NĐ 182/2025/NĐ-CP.'

@@ -52,4 +52,5 @@ Văn bản từng được sửa đổi, bổ sung bởi [[sources/36-2018-tt-bn
 - [[sources/79-2015-qh13]]
 - [[sources/36-2018-tt-bnnptnt]]
 - [[sources/06-2022-tt-bnnptnt]]
+- [[sources/06-vbhn-bnnptnt-2022]]
 - [[sources/03-2026-tt-bnnmt]]

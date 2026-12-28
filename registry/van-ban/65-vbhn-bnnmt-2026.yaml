@@ -1,0 +1,32 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 65/VBHN-BNNMT
+so_hieu_khac:
+  - 65/2026/VBHN-TT-BNNMT
+loai: VAN_BAN_HOP_NHAT
+ten: Hợp nhất Thông tư quy định về cơ sở, vùng an toàn dịch bệnh động vật
+co_quan: BNNMT
+ngay_ban_hanh: '2026-06-09'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/kiem-dich
+  - kiem-tra-chuyen-nganh/bnnmt
+quan_he:
+  hop_nhat:
+    - so_hieu: 24/2022/TT-BNNPTNT
+    - so_hieu: 09/2025/TT-BNNMT
+    - so_hieu: 20/2026/TT-BNNMT
+    - so_hieu: 22/2026/TT-BNNMT
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=218401
+    truy_cap: '2026-12-28'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/6/65-vbhn-bnnmt.pdf
+    truy_cap: '2026-12-28'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/65-vbhn-bnnmt-2026.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF lớp chữ nguồn bậc A trên vanban.chinhphu.vn (docid=218401, 97 trang, SHA-256 a18ca44ec63385b8e30f92c8162fb0e916bd077a436270e5e44939850b99e193, Thứ trưởng BNN&MT Nguyễn Quốc Trị ký xác thực ngày 09-06-2026): hợp nhất Thông tư 24/2022/TT-BNNPTNT với 09/2025/TT-BNNMT, 20/2026/TT-BNNMT và 22/2026/TT-BNNMT; bản hợp nhất đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-28'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Hợp nhất toàn diện Thông tư 24/2022/TT-BNNPTNT (bao gồm các sửa đổi năm 2025–2026); không thay thế văn bản gốc, phản ánh văn bản hợp nhất hiện hành về cơ sở, vùng an toàn dịch bệnh động vật.'

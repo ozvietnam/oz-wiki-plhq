@@ -1,10 +1,11 @@
 # Ngữ cảnh hoạt động hiện tại — `oz-wiki-plhq`
 
-- **Cập nhật:** `28/12/2026` · **Nhánh gốc:** `main` · **Sổ đăng ký:** `3.750` văn bản (`15.360` mục `bit(768)`: `7.368` điều khoản + `7.992` wiki chunk, `42.821` điều khoản nguồn A, `0` `THIEU_VAN_BAN`, `0` `WIKI_NHAC_CHUA_DANG_KY`, `0` `HANG_THAT_CHUA_DOI_CHIEU_KTCN`, `0` `DANH_MUC_CHUA_TRICH`, `0` lỗi Lumina).
+- **Cập nhật:** `28/12/2026` · **Nhánh gốc:** `main` · **Sổ đăng ký:** `3.760` văn bản (`15.543` mục `bit(768)`: `7.505` điều khoản + `8.038` wiki chunk, `43.635` điều khoản nguồn A, `0` `THIEU_VBHN`, `3` `KHONG_TOAN_VAN`, `0` `THIEU_VAN_BAN`, `0` `WIKI_NHAC_CHUA_DANG_KY`, `0` `HANG_THAT_CHUA_DOI_CHIEU_KTCN`, `0` `DANH_MUC_CHUA_TRICH`, `0` lỗi Lumina).
 - **Tài liệu chuẩn song hành:** [LO-TRINH-HIEN-HANH.md](LO-TRINH-HIEN-HANH.md) · [roadmap.md](roadmap.md) (5 tầng nguồn lực) · [SO-DO-HE-THONG.md](SO-DO-HE-THONG.md).
 
 ## Kết quả mới nhất đã thu hoạch
 
+- **Đóng dứt điểm `THIEU_VBHN (10/10)`, nạp OCR `16/2022/TT-BNNPTNT` & nâng cấp Công báo 664 `46/2026/QH16`:** Bổ sung đủ `10` văn bản hợp nhất nguồn bậc A (`70/2026/VBHN-TT-BCT`, `35/VBHN-BNNMT`, `65/VBHN-BNNMT`, `25/VBHN-BCT`, `35/VBHN-BCT`, `11/VBHN-BTC`, `01/VBHN-BTC`, `31/VBHN-BTC`, `06/VBHN-BNNPTNT/2022`, `134/VBHN-VPQH` — ghép `qpdf` tròn kỳ với `11/VBHN-BTC` 245 tr. và `134/VBHN-VPQH` 110 tr.) + chuẩn hóa tên `02/VBHN-BNNPTNT/2021`, nạp PDF/OCR nguồn A `16/2022/TT-BNNPTNT` (`KHONG_TOAN_VAN: 4 → 3`), nâng cấp `46/2026/QH16` bằng PDF lớp chữ Công báo 664 (`28/12/2026`, `51` tr.) + `66` tác động `data/sua-doi-dieu/46-2026-qh16.json`, trích `814` mục `.dieu.jsonl`, lập `11` trang `wiki/sources/*.md` + cập nhật liên kết hai chiều (`0` lỗi Lumina) và nhúng tăng dần `bit768`.
 - **Đóng toàn bộ `ung_vien_tai_toan_van` (`10` VB) & trích nguyên văn `.dieu.jsonl` (`21` tệp):** Tải và trích toàn bộ điều khoản nguồn A cho `09/2026/TT-BNNMT`, `23/2023/TT-BTNMT`, `66/2025/TT-BNNMT`, `02/2022/TT-BTNMT`, `09/2025/TT-BNNMT`, `20/2026/TT-BNNMT`, `38/2018/TT-BNNPTNT`, `118/2018/NĐ-CP`, `52/2015/TT-BTC`, `19/VBHN-BNNPTNT` (bản Công báo có lớp chữ), OCR `20/2016/TT-BTNMT` (`36` điều), cùng `03/2026`, `328/2026`, `342/2025`, `51/2026`, `68/2026`, `QCVN 101:2020`, `QCVN 16:2023`, `33/2005/QH11`, `52/2026/TT-BNNMT` và `209/2025/NĐ-CP` (sửa lỗi lọc số trang Công báo xếp chồng trong `trich-dieu-khoan.mjs` + nén gọn `do-thi-plhq.json` dưới 25 MB); cập nhật `het_hieu_luc_tu` & `quan_he` ở `09/2025` / `20/2026`, trích `data/sua-doi-dieu/` và nhúng tăng dần `bit768` (`KHONG_TOAN_VAN` giảm `14 → 4`).
 
 - **Đóng dứt điểm `WIKI_NHAC_CHUA_DANG_KY (4/4)` & `HANG_THAT_CHUA_DOI_CHIEU_KTCN (1/1)`:** Nạp nguồn bậc A `26/2016/TT-BNNPTNT` (`71` trang Công báo, `54` điều), `36/2018/TT-BNNPTNT` (`18` điều), `06/2022/TT-BNNPTNT` (`14` điều), đăng ký `48/2006/QĐ-BNN` (`HET_HIEU_LUC` đối chiếu Điều 21.2 `11/2016/TT-BNNPTNT`), nối `thay_the` ở `03/2026/TT-BNNMT` và `11/2016/TT-BNNPTNT`, trích `data/sua-doi-dieu/` (`17` + `21` tác động), bổ sung mã `83113091` (`KHONG_THUOC_DIEN`) vào `doi-chieu/hang-that.csv` và nhúng tăng dần `bit768`.
@@ -16,5 +17,5 @@
 
 ## Việc đang mở & hướng nối tiếp
 
-1. **Rà soát & vá điểm mù còn lại:** đã xong `ung_vien_tai_toan_van (0)` (`KHONG_TOAN_VAN` còn `4`); nối tiếp `THIEU_VBHN (10)`, theo dõi `23` văn bản sắp hết hiệu lực (`<= 60` ngày), `#1338` (thuế xăng dầu sau `31/12`), `THIEU_PDF_A` (`117/QĐ-CHQ`, `2123/QĐ-CHQ`), `#1244` (đã giao); chuẩn hóa phiếu GPU qua `node tools/tao-phieu-gpu-viec.mjs`.
+1. **Rà soát & vá điểm mù còn lại:** đã xong `ung_vien_tai_toan_van (0)` và `THIEU_VBHN (0)` (`KHONG_TOAN_VAN` còn `3`); theo dõi `24` văn bản sắp hết hiệu lực (`<= 60` ngày), `#1338` (thuế xăng dầu sau `31/12`), `THIEU_PDF_A` (`117/QĐ-CHQ`, `2123/QĐ-CHQ`), `#1244` (đã giao); chuẩn hóa phiếu GPU qua `node tools/tao-phieu-gpu-viec.mjs`.
 2. **Đèn Đỏ chờ anh Thắng:** `#1164` (`C1` viết lại lịch sử git) và `#9` (thiết kế lại cây XNK `can-nguoi-nghe`).

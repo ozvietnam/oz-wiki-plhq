@@ -51,6 +51,7 @@ urls:
 
 - [[concepts/ktcl-bnnmt-2026]]
 - [[summary/khung-kiem-tra-chuyen-nganh-2026]]
+- [[sources/16-2022-tt-bnnptnt]] (Quy chuẩn kỹ thuật quốc gia về keo dán gỗ được Điều 21 khoản 3 cập nhật tên gọi cơ quan)
 - [[sources/125-2026-vbhn-tt-bnnmt]] (Văn bản hợp nhất Quy chuẩn kỹ thuật quốc gia về keo dán gỗ cập nhật theo Điều 21 khoản 3)
 - [[sources/146-2025-qh15]] (Luật sửa đổi 15 luật nông nghiệp và môi trường là căn cứ ban hành)
 - [[sources/16-2023-qh15]] (Luật sửa đổi, bổ sung một số điều của Luật Lâm nghiệp)

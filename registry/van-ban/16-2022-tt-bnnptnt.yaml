@@ -11,10 +11,17 @@ nhanh:
 nguon:
   - url: https://phapluat.gov.vn/legal-documents/156509
     truy_cap: '2026-12-21'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=206767
+    truy_cap: '2026-12-28'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2022/10/16-bnn.signed.pdf
+    truy_cap: '2026-12-28'
 xac_minh:
   muc: NGUON_A
-  pham_vi: Đã đối chiếu thẻ văn bản trên cổng nguồn bậc A (https://phapluat.gov.vn/legal-documents/156509) và đối chiếu quan hệ hiệu lực từ các văn bản sửa đổi/thay thế đã nạp toàn văn trong sổ.
+  pham_vi: 'Đã đối chiếu thẻ phapluat.gov.vn (156509), vanban.chinhphu.vn (docid=206767) và toàn văn PDF ký số 16-bnn.signed.pdf (9 trang, OCR 250 DPI raw/ocr/16-2022-tt-bnnptnt.ocr.txt): ban hành 25-10-2022, hiệu lực 25-04-2023 kèm QCVN 03-01:2022/BNNPTNT về keo dán gỗ, thay thế TT 40/2018/TT-BNNPTNT (chưa nạp trong sổ). Còn hiệu lực (sửa đổi một phần bởi 22/2023/TT-BNNPTNT và 63/2026/TT-BNNMT từ 15-01-2027, hợp nhất tại 125/2026/VBHN-TT-BNNMT).'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-12-21'
-  boi: claude-code@ozvietnam
+  ngay: '2026-12-28'
+  boi: antigravity@ozvietnam
 ghi_chu: Đã hợp nhất với 22/2023/TT-BNNPTNT và 63/2026/TT-BNNMT tại 125/2026/VBHN-TT-BNNMT.
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/16-2022-tt-bnnptnt.pdf
+  - raw/ocr/16-2022-tt-bnnptnt.ocr.txt
