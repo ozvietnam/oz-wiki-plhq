@@ -2450,7 +2450,11 @@ export function phanLoaiChuDeDanSuNoiDia(qInfo) {
         || !laNguCanhBienPhongXnk
       );
 
-  const laXayDungNhaOOos = !laNguCanhBienPhongXnk && (hasD
+  const laTinHieuKtcnThueXnk = hasD
+    ? boundary('hợp\\s+quy|qcvn|tcvn|kiểm\\s+tra\\s+chất\\s+lượng|kiểm\\s+tra\\s+chuyên\\s+ngành|ktcl|ktcn|kiểm\\s+dịch|vật\\s+liệu\\s+xây\\s+dựng|vlxd|c\\/o|thông\\s+quan|thuế\\s+(?:nhập\\s+khẩu|xuất\\s+khẩu|bảo\\s+vệ\\s+môi\\s+trường|bvmt|tiêu\\s+thụ\\s+đặc\\s+biệt|ttđb|gtgt\\s+khâu\\s+nhập\\s+khẩu)|nhãn\\s+phụ|chống\\s+bán\\s+phá\\s+giá|trị\\s+giá\\s+hải\\s+quan|xuất\\s+xứ|tờ\\s+khai|mã\\s+hs').test(src)
+    : boundary('hop\\s+quy|qcvn|tcvn|kiem\\s+tra\\s+chat\\s+luong|kiem\\s+tra\\s+chuyen\\s+nganh|ktcl|ktcn|kiem\\s+dich|vat\\s+lieu\\s+xay\\s+dung|vlxd|c\\/o|thong\\s+quan|thue\\s+(?:nhap\\s+khau|xuat\\s+khau|bao\\s+ve\\s+moi\\s+truong|bvmt|tieu\\s+thu\\s+dac\\s+biet|ttdb|gtgt\\s+khau\\s+nhap\\s+khau)|nhan\\s+phu|chong\\s+ban\\s+pha\\s+gia|tri\\s+gia\\s+hai\\s+quan|xuat\\s+xu|to\\s+khai|ma\\s+hs').test(src);
+
+  const laXayDungNhaOOos = !laNguCanhBienPhongXnk && !laTinHieuKtcnThueXnk && (hasD
     ? boundary('(?:giấy\\s+phép\\s+)?xây\\s+dựng\\s+nhà\\s+ở(?:\\s+riêng\\s+lẻ)?|nhà\\s+ở\\s+riêng\\s+lẻ').test(src)
     : boundary('(?:giay\\s+phep\\s+)?xay\\s+dung\\s+nha\\s+o(?:\\s+rieng\\s+le)?|nha\\s+o\\s+rieng\\s+le').test(src));
 
@@ -2475,17 +2479,17 @@ export function phanLoaiChuDeDanSuNoiDia(qInfo) {
         + '|cho\\s+vay\\s+lai\\s+nang|giao\\s+dich\\s+dan\\s+su|bo\\s+luat\\s+dan\\s+su|khoi\\s+to\\s+hinh\\s+su|dang\\s+ky\\s+ket\\s+hon|tinh\\s+trang\\s+hon\\s+nhan',
       ).test(src))
     || laChungCuOos
-    || laVuotDenDoOos
-    || laXayDungNhaOOos;
+    || laVuotDenDoOos;
 
   const laThiThucDuLichOos = !laNguCanhBienPhongXnk && (hasD
     ? boundary('thị\\s+thực\\s+du\\s+lịch|xin\\s+thị\\s+thực|cấp\\s+thị\\s+thực|visa\\s+du\\s+lịch|e-?visa').test(src)
     : boundary('thi\\s+thuc\\s+du\\s+lich|xin\\s+thi\\s+thuc|cap\\s+thi\\s+thuc|visa\\s+du\\s+lich|e-?visa').test(src));
 
   const laChuDeThuanDanSuNoiDia = laThuanDanSuCore || laThiThucDuLichOos;
-  const laDanSuMoRong = hasD
+  const laDanSuMoRong = (hasD
     ? boundary('thành\\s+lập\\s+công\\s+ty|hợp\\s+đồng\\s+lao\\s+động|người\\s+lao\\s+động|bộ\\s+luật\\s+lao\\s+động|tranh\\s+chấp\\s+lao\\s+động').test(src)
-    : boundary('thanh\\s+lap\\s+cong\\s+ty|hop\\s+dong\\s+lao\\s+dong|nguoi\\s+lao\\s+dong|bo\\s+luat\\s+lao\\s+dong|tranh\\s+chap\\s+lao\\s+dong').test(src);
+    : boundary('thanh\\s+lap\\s+cong\\s+ty|hop\\s+dong\\s+lao\\s+dong|nguoi\\s+lao\\s+dong|bo\\s+luat\\s+lao\\s+dong|tranh\\s+chap\\s+lao\\s+dong').test(src))
+    || laXayDungNhaOOos;
 
   return {
     laChuDeThuanDanSuNoiDia,

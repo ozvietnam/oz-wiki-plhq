@@ -13,6 +13,19 @@ quan_he:
     - 72/2020/QH14
     - 08/2022/NĐ-CP
     - 13/2023/QĐ-TTg
+  bai_bo:
+    - so_hieu: 09/2018/TT-BTNMT
+      pham_vi: Điểm a khoản 2 Điều 2 làm hết hiệu lực Thông tư 09/2018/TT-BTNMT (trừ quy định chuyển tiếp tại khoản 4 Điều 2)
+      tu_ngay: '2025-06-30'
+      can_cu: Điểm a khoản 2 Điều 2 Thông tư 43/2024/TT-BTNMT
+    - so_hieu: 01/2019/TT-BTNMT
+      pham_vi: Điểm b khoản 2 Điều 2 làm hết hiệu lực Thông tư 01/2019/TT-BTNMT
+      tu_ngay: '2025-06-30'
+      can_cu: Điểm b khoản 2 Điều 2 Thông tư 43/2024/TT-BTNMT
+    - so_hieu: 08/2018/TT-BTNMT
+      pham_vi: Khoản 3 Điều 2 làm hết hiệu lực QCVN 31:2018/BTNMT ban hành kèm theo Thông tư 08/2018/TT-BTNMT (trừ quy định chuyển tiếp tại khoản 4 Điều 2)
+      tu_ngay: '2025-06-30'
+      can_cu: Khoản 3 Điều 2 Thông tư 43/2024/TT-BTNMT
 danh_muc_hs:
   tep: danh-muc/43-2024-tt-btnmt.csv
   phien_ban_ahtn: AHTN_2022
@@ -46,4 +59,4 @@ xac_minh:
       noi_dung: Điều 3. Tổ chức thực hiện 1. Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân liên quan chịu trách nhiệm thi hành Thông tư này. 2. Trường hợp các văn bản quy phạm pháp luật làm căn cứ được viện dẫn trong Thông tư này được sửa đổi, bổ sung hoặc thay thế thì áp dụng theo văn bản quy phạm pháp luật được sửa đổi, bổ sung hoặc văn bản thay thế./.
       trang_pdf: 3
       sha256_pdf: d7544f9dfb7e101293e32507d6c13dd5beb8ad72340b372ef6971420efedadba
-ghi_chu: Quy chuẩn phế liệu sắt thép gang (QCVN 31), thủy tinh (QCVN 65) và kim loại màu (QCVN 66); đồng hành với TT 44/2024/TT-BTNMT và QĐ 13/2023/QĐ-TTg. 09/2018/TT-BTNMT và 01/2019/TT-BTNMT chưa mở mục riêng trong sổ.
+ghi_chu: Quy chuẩn phế liệu sắt thép gang (QCVN 31), thủy tinh (QCVN 65) và kim loại màu (QCVN 66); đồng hành với TT 44/2024/TT-BTNMT và QĐ 13/2023/QĐ-TTg; đã thay thế và làm hết hiệu lực 09/2018/TT-BTNMT, 01/2019/TT-BTNMT và QCVN 31:2018/BTNMT của 08/2018/TT-BTNMT.

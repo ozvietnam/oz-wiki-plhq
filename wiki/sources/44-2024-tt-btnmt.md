@@ -29,7 +29,7 @@ tags:
 
 ## Tóm tắt
 
-**Thông tư số `44/2024/TT-BTNMT`** ban hành ngày **30/12/2024**, có hiệu lực từ ngày **30/06/2025** (sau 06 tháng kể từ ngày ký theo Điều 2 khoản 1), ban hành **02 QCVN** về phế liệu nhựa (`QCVN 32:2024/BTNMT`) và phế liệu giấy (`QCVN 33:2024/BTNMT`), đồng thời bãi bỏ `08/2018/TT-BTNMT` và `01/2019/TT-BTNMT`.
+**Thông tư số `44/2024/TT-BTNMT`** ban hành ngày **30/12/2024**, có hiệu lực từ ngày **30/06/2025** (sau 06 tháng kể từ ngày ký theo Điều 2 khoản 1), ban hành **02 QCVN** về phế liệu nhựa (`QCVN 32:2024/BTNMT`) và phế liệu giấy (`QCVN 33:2024/BTNMT`), đồng thời làm hết hiệu lực [[sources/08-2018-tt-btnmt]] (`08/2018/TT-BTNMT`) và [[sources/01-2019-tt-btnmt]] (`01/2019/TT-BTNMT`, trừ điều khoản chuyển tiếp tại khoản 3 Điều 2).
 
 ## Danh mục 11 mã HS (`danh-muc/44-2024-tt-btnmt.csv`)
 
@@ -44,3 +44,5 @@ tags:
 - [[sources/08-2022-nd-cp]] (`08/2022/NĐ-CP`)
 - [[sources/13-2023-qd-ttg]] (`13/2023/QĐ-TTg`)
 - [[sources/43-2024-tt-btnmt]] (`43/2024/TT-BTNMT`)
+- [[sources/08-2018-tt-btnmt]] (`08/2018/TT-BTNMT` — đã hết hiệu lực từ `30/06/2025`)
+- [[sources/01-2019-tt-btnmt]] (`01/2019/TT-BTNMT` — đã hết hiệu lực từ `30/06/2025`)

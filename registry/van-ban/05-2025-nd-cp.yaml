@@ -11,9 +11,22 @@ nhanh:
 quan_he:
   sua_doi:
     - so_hieu: 08/2022/NĐ-CP
-      pham_vi: sửa đổi, bổ sung nhiều điều và phụ lục (bao gồm khoản 18 Điều 1 sửa khoản 4 và bổ sung khoản 11 Điều 45 về nhập khẩu phế liệu <= 80% công suất thiết kế)
+      pham_vi: Điều 1 và Điều 2 sửa đổi, bổ sung, thay thế nhiều điều và phụ lục (bao gồm khoản 18 Điều 1 sửa khoản 4 và bổ sung khoản 11 Điều 45 về nhập khẩu phế liệu <= 80% công suất thiết kế; Điều 2 khoản 1–2 thay thế Phụ lục XXII, XXIII và thay thế cụm từ tại Điều 109, 110, 163, 164)
       tu_ngay: '2025-01-06'
-      can_cu: Điều 1 NĐ 05/2025/NĐ-CP
+      can_cu: Điều 1 và Điều 2 NĐ 05/2025/NĐ-CP
+    - so_hieu: 134/2016/NĐ-CP
+      pham_vi: Điều 3 khoản 1 điểm a sửa đổi, bổ sung khoản 3 Điều 25 về tiêu chí máy móc, thiết bị chuyên dùng bảo vệ môi trường và sản phẩm tái chế xuất khẩu
+      tu_ngay: '2025-01-06'
+      can_cu: Điểm a khoản 1 Điều 3 NĐ 05/2025/NĐ-CP
+  bai_bo:
+    - so_hieu: 08/2022/NĐ-CP
+      pham_vi: Điều 2 khoản 3 bãi bỏ điểm b khoản 4 Điều 65, khoản 7 Điều 79, điểm c khoản 1 Điều 83, khoản 2 Điều 162, khoản 1 và các điểm a, d, đ khoản 2 Điều 167, Phụ lục XII
+      tu_ngay: '2025-01-06'
+      can_cu: Khoản 3 Điều 2 NĐ 05/2025/NĐ-CP
+    - so_hieu: 134/2016/NĐ-CP
+      pham_vi: Điều 3 khoản 1 điểm b bãi bỏ khoản 6 Điều 40
+      tu_ngay: '2025-01-06'
+      can_cu: Điểm b khoản 1 Điều 3 NĐ 05/2025/NĐ-CP
 nguon:
   - url: https://congbao.chinhphu.vn/van-ban/nghi-dinh-so-05-2025-nd-cp-43838.htm
     truy_cap: '2026-12-27'

@@ -13,6 +13,15 @@ quan_he:
     - 72/2020/QH14
     - 08/2022/NĐ-CP
     - 13/2023/QĐ-TTg
+  bai_bo:
+    - so_hieu: 08/2018/TT-BTNMT
+      pham_vi: Điểm a khoản 2 Điều 2 làm hết hiệu lực Thông tư 08/2018/TT-BTNMT (trừ quy định chuyển tiếp tại khoản 3 Điều 2)
+      tu_ngay: '2025-06-30'
+      can_cu: Điểm a khoản 2 Điều 2 Thông tư 44/2024/TT-BTNMT
+    - so_hieu: 01/2019/TT-BTNMT
+      pham_vi: Điểm b khoản 2 Điều 2 làm hết hiệu lực Thông tư 01/2019/TT-BTNMT
+      tu_ngay: '2025-06-30'
+      can_cu: Điểm b khoản 2 Điều 2 Thông tư 44/2024/TT-BTNMT
 danh_muc_hs:
   tep: danh-muc/44-2024-tt-btnmt.csv
   phien_ban_ahtn: AHTN_2022

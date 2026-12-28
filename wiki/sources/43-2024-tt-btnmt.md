@@ -29,7 +29,7 @@ tags:
 
 ## Tóm tắt
 
-**Thông tư số `43/2024/TT-BTNMT`** ban hành ngày **30/12/2024**, có hiệu lực từ ngày **30/06/2025** (sau 06 tháng kể từ ngày ký theo Điều 2 khoản 1), ban hành **03 quy chuẩn kỹ thuật quốc gia (QCVN)** về phế liệu nhập khẩu từ nước ngoài làm nguyên liệu sản xuất (`QCVN 31:2024/BTNMT`, `QCVN 65:2024/BTNMT`, `QCVN 66:2024/BTNMT`) và thay thế các quy chuẩn năm 2018 tại `09/2018/TT-BTNMT` và `QCVN 31:2018/BTNMT`.
+**Thông tư số `43/2024/TT-BTNMT`** ban hành ngày **30/12/2024**, có hiệu lực từ ngày **30/06/2025** (sau 06 tháng kể từ ngày ký theo Điều 2 khoản 1), ban hành **03 quy chuẩn kỹ thuật quốc gia (QCVN)** về phế liệu nhập khẩu từ nước ngoài làm nguyên liệu sản xuất (`QCVN 31:2024/BTNMT`, `QCVN 65:2024/BTNMT`, `QCVN 66:2024/BTNMT`), đồng thời làm hết hiệu lực [[sources/09-2018-tt-btnmt]] (`09/2018/TT-BTNMT`), [[sources/01-2019-tt-btnmt]] (`01/2019/TT-BTNMT`) và `QCVN 31:2018/BTNMT` của [[sources/08-2018-tt-btnmt]] (`08/2018/TT-BTNMT`, trừ điều khoản chuyển tiếp tại khoản 4 Điều 2).
 
 ## Danh mục 13 mã HS (`danh-muc/43-2024-tt-btnmt.csv`)
 
@@ -46,3 +46,6 @@ tags:
 - [[sources/13-2023-qd-ttg]] (`13/2023/QĐ-TTg` — Danh mục 24 mã HS phế liệu được phép nhập khẩu)
 - [[sources/44-2024-tt-btnmt]] (`44/2024/TT-BTNMT` — QCVN 32, 33:2024/BTNMT về phế liệu nhựa và giấy)
 - [[sources/49-vbhn-bnnmt-2026]] (`49/VBHN-BNNMT`)
+- [[sources/08-2018-tt-btnmt]] (`08/2018/TT-BTNMT` — tiền thân `QCVN 31:2018/BTNMT`, đã hết hiệu lực)
+- [[sources/09-2018-tt-btnmt]] (`09/2018/TT-BTNMT` — đã hết hiệu lực từ `30/06/2025`)
+- [[sources/01-2019-tt-btnmt]] (`01/2019/TT-BTNMT` — đã hết hiệu lực từ `30/06/2025`)
