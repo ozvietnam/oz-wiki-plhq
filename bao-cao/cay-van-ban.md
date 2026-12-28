@@ -1,6 +1,6 @@
-# Cây văn bản pháp luật XNK — 2026-12-27
+# Cây văn bản pháp luật XNK — 2026-12-28
 
-3731 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3732 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -3732,7 +3732,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Kiểm dịch động vật, thực vật, thuỷ sản, y tế `kiem-tra-chuyen-nganh/kiem-dich`
 
-64 văn bản, 50 chưa hết hiệu lực.
+65 văn bản, 51 chưa hết hiệu lực.
 
 - 🔵 [16/2026/TT-BNG](../registry/van-ban/16-2026-tt-bng.yaml) — Quy định thủ tục cấp Giấy phép nhập cảnh thi thể, hài cốt, tro cốt về Việt Nam
 - 🟢 [124/2026/VBHN-TT-BNNMT](../registry/van-ban/124-2026-vbhn-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật Quốc gia về Kiểm dịch và Bảo vệ thực vật
@@ -3798,6 +3798,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🟡 [41/2013/QH13](../registry/van-ban/41-2013-qh13.yaml) — Luật Bảo vệ và kiểm dịch thực vật
 - 🟡 [71/2010/TT-BNNPTNT](../registry/van-ban/71-2010-tt-bnnptnt.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về Kiểm dịch và Bảo vệ thực vật
 - ⚫ [08/2010/NĐ-CP](../registry/van-ban/08-2010-nd-cp.yaml) — Về quản lý thức ăn chăn nuôi _(hết hiệu lực 2017-05-20)_
+- 🟢 [ISPM 15](../registry/van-ban/ispm-15.yaml) — Tiêu chuẩn quốc tế về các biện pháp kiểm dịch thực vật số 15 — Quy định về vật liệu đóng gói bằng gỗ trong thương mại quốc tế (ISPM 15: Regulation of wood packaging material in international trade)
 
 ### Danh mục thuộc Bộ Công Thương `kiem-tra-chuyen-nganh/bct`
 
@@ -3999,7 +4000,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Danh mục thuộc Bộ Nông nghiệp và Môi trường `kiem-tra-chuyen-nganh/bnnmt`
 
-131 văn bản, 97 chưa hết hiệu lực.
+132 văn bản, 98 chưa hết hiệu lực.
 
 - 🟢 [213/2026/VBHN-LQ-VPQH](../registry/van-ban/213-2026-vbhn-lq-vpqh.yaml) — Luật Thủy sản (hợp nhất)
 - 🔵 [89/2026/TT-BNNMT](../registry/van-ban/89-2026-tt-bnnmt.yaml) — Quy định về quản lý thuốc thú y
@@ -4132,6 +4133,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - ⚫ [1121/QĐ-BNN-KHCN](../registry/van-ban/1121-qd-bnn-khcn-2008.yaml) — Ban hành Quy trình thực hành sản xuất nông nghiệp tốt cho chè búp tươi an toàn tại Việt Nam (VietGAP) _(hết hiệu lực 2018-08-06)_
 - ⚫ [379/QĐ-BNN-KHCN](../registry/van-ban/379-qd-bnn-khcn-2008.yaml) — Quy trình thực hành sản xuất nông nghiệp tốt cho rau, quả tươi an toàn tại Việt Nam (VietGAP) _(hết hiệu lực 2018-08-06)_
 - ⚫ [32/2006/NĐ-CP](../registry/van-ban/32-2006-nd-cp.yaml) — Về quản lý thực vật rừng, động vật rừng nguy cấp, quý, hiếm _(hết hiệu lực 2019-03-26)_
+- 🟢 [ISPM 15](../registry/van-ban/ispm-15.yaml) — Tiêu chuẩn quốc tế về các biện pháp kiểm dịch thực vật số 15 — Quy định về vật liệu đóng gói bằng gỗ trong thương mại quốc tế (ISPM 15: Regulation of wood packaging material in international trade)
 
 ### Danh mục thuộc Bộ Khoa học và Công nghệ `kiem-tra-chuyen-nganh/bkhcn`
 
@@ -4403,9 +4405,10 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ## Điều ước quốc tế, chuẩn quốc tế (WCO, Công ước HS, Kyoto sửa đổi) `dieu-uoc-quoc-te`
 
-3 văn bản, 3 chưa hết hiệu lực.
+4 văn bản, 4 chưa hết hiệu lực.
 
 - 🟢 [60/2023/NĐ-CP](../registry/van-ban/60-2023-nd-cp.yaml) — Quy định về việc kiểm tra, chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường ô tô nhập khẩu và linh kiện nhập khẩu theo các Điều ước quốc tế mà Việt Nam là thành viên
+- 🟢 [ISPM 15](../registry/van-ban/ispm-15.yaml) — Tiêu chuẩn quốc tế về các biện pháp kiểm dịch thực vật số 15 — Quy định về vật liệu đóng gói bằng gỗ trong thương mại quốc tế (ISPM 15: Regulation of wood packaging material in international trade)
 - 🟢 [49/QĐ-CTN](../registry/van-ban/49-qd-ctn-1998.yaml) — Về việc Việt Nam tham gia Công ước quốc tế về Hệ thống hài hòa mô tả và mã hóa hàng hóa
 - 🟢 [Công ước HS](../registry/van-ban/cong-uoc-hs.yaml) — Công ước quốc tế về Hệ thống hài hòa mô tả và mã hóa hàng hoá (International Convention on the Harmonized Commodity Description and Coding System)
 
