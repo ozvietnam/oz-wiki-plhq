@@ -1,6 +1,6 @@
 {
   "ngay": "2026-12-28",
-  "tong": 3150,
+  "tong": 3151,
   "diem": [
     {
       "ma": "SAP_HET_HIEU_LUC",
@@ -9882,6 +9882,15 @@
       "muc_tieu": "249/TB-TCHQ/2021",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "SAP_HET_HIEU_LUC",
+      "muc": "Cao",
+      "tieuDe": "25/2026/NQ-CP hết hiệu lực ngày 2027-01-01",
+      "muc_tieu": "25/2026/NQ-CP",
+      "viec": "Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 25/2026/NQ-CP.",
+      "luong": "hieu-luc",
       "trongSo": 0
     },
     {

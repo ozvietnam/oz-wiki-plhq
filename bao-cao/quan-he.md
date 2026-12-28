@@ -1756,6 +1756,8 @@ flowchart LR
   n_32_2025_TT_BTC["32/2025/TT-BTC<br/>hết hiệu lực"]
   n_78_2021_TT_BTC["78/2021/TT-BTC<br/>hết hiệu lực"]
   n_32_VBHN_BTC["32/VBHN-BTC<br/>còn hiệu lực"]
+  n_34_2026_NQ_CP["34/2026/NQ-CP<br/>hết hiệu lực"]
+  n_19_2026_QH16["19/2026/QH16<br/>còn hiệu lực"]
   n_346_2025_N__CP["346/2025/NĐ-CP<br/>còn hiệu lực"]
   n_53_2020_N__CP["53/2020/NĐ-CP<br/>hết hiệu lực"]
   n_3830_Q__BKHCN["3830/QĐ-BKHCN<br/>còn hiệu lực"]
@@ -1766,12 +1768,12 @@ flowchart LR
   n_421_2026_N__CP["421/2026/NĐ-CP<br/>còn hiệu lực"]
   n_181_2025_N__CP["181/2025/NĐ-CP<br/>còn hiệu lực"]
   n_43_2026_NQ_CP["43/2026/NQ-CP<br/>còn hiệu lực"]
-  n_19_2026_QH16["19/2026/QH16<br/>còn hiệu lực"]
   n_441_2026_N__CP["441/2026/NĐ-CP<br/>còn hiệu lực"]
   n_448_2026_N__CP["448/2026/NĐ-CP<br/>chưa có hiệu lực"]
+  n_45_2026_NQ_CP["45/2026/NQ-CP<br/>còn hiệu lực"]
+  n_66_2025_QH15["66/2025/QH15<br/>còn hiệu lực"]
   n_13_2008_QH12["13/2008/QH12<br/>hết hiệu lực"]
   n_71_2014_QH13["71/2014/QH13<br/>còn hiệu lực"]
-  n_66_2025_QH15["66/2025/QH15<br/>còn hiệu lực"]
   n_27_2008_QH12["27/2008/QH12<br/>hết hiệu lực"]
   n_03_2022_QH15["03/2022/QH15<br/>hết hiệu lực một phần"]
   n_68_2023_N__CP["68/2023/NĐ-CP<br/>còn hiệu lực"]
@@ -1880,6 +1882,9 @@ flowchart LR
   n_32_VBHN_BTC -->|hợp nhất| n_106_2018_TT_BTC
   n_320_2025_N__CP -->|thay thế toàn bộ từ 2025-12-15| n_218_2013_N__CP
   n_320_2025_N__CP -->|thay thế toàn bộ phần quy định về thuế TNDN từ 2025-12-15| n_12_2015_N__CP
+  n_34_2026_NQ_CP -->|sửa đổi Kéo dài thời hạn áp dụng Nghị quyết số 25/2026/NQ-CP từ ngày 01/07/2026 đến hết ngày 30/09/2026 từ 2026-07-01| n_25_2026_NQ_CP
+  n_34_2026_NQ_CP -->|sửa đổi Kéo dài thời hạn áp dụng Nghị định số 72/2026/NĐ-CP từ ngày 01/07/2026 đến hết ngày 30/09/2026 từ 2026-07-01| n_72_2026_N__CP
+  n_34_2026_NQ_CP -->|sửa đổi Kéo dài thời hạn áp dụng Điều 1 (thuế bảo vệ môi trường) và Điều 2 (thuế giá trị gia tăng) của Nghị quyết 19/2026/QH16 đến hết ngày 30/09/2026 từ 2026-07-01| n_19_2026_QH16
   n_346_2025_N__CP -->|thay thế toàn bộ từ 2026-01-01| n_53_2020_N__CP
   n_3830_Q__BKHCN -->|sửa đổi Hủy bỏ sản phẩm có mã HS 9405.11.99 tại Quyết định số 367/QĐ-BKHCN ngày 12-03-2024 từ 2025-11-21| n_367_Q__BKHCN
   n_3830_Q__BKHCN -->|sửa đổi Bãi bỏ mã HS 9405.11.99 tại mục 10.4 (bóng đèn có đi-ốt phát sáng LED thông dụng cố định) trong Phụ lục Danh mục sản phẩm, hàng hóa nhóm 2 từ 2025-11-21| n_2711_Q__BKHCN
@@ -1889,6 +1894,9 @@ flowchart LR
   n_441_2026_N__CP -->|sửa đổi Sửa đổi điểm b, bổ sung điểm d khoản 1 Điều 9 (thanh toán không dùng tiền mặt tại địa bàn khó khăn) và sửa đổi, bổ sung Điều 18, 19, 20, 23 (ưu đãi thuế TNDN công nghệ cao/chiến lược) từ 2026-12-14| n_320_2025_N__CP
   n_448_2026_N__CP -->|sửa đổi khoản 2 Điều 4 (STT 211 dẫn chiếu Phụ lục V Nghị định 181/2025/NĐ-CP); toàn bộ Điều 8 (nhóm 98.49 gia hạn đến 31/12/2032 và bổ sung khoản 10 xuất khẩu ô tô khai A43 từ 2027-02-01| n_26_2023_N__CP
   n_448_2026_N__CP -->|bãi bỏ các khoản 3, khoản 4 và khoản 5 Điều 12 từ 2027-02-01| n_26_2023_N__CP
+  n_45_2026_NQ_CP -->|sửa đổi Áp dụng thuế suất thuế tiêu thụ đặc biệt 0% đối với xăng các loại từ ngày 01/11/2026 đến hết ngày 31/03/2027 trong thời gian Nghị quyết 45/2026/NQ-CP có hiệu lực từ 2026-11-01| n_66_2025_QH15
+  n_45_2026_NQ_CP -->|bãi bỏ Điều 3 (thuế suất thuế TTĐB đối với xăng các loại đã được điều chỉnh bởi khoản 2 Điều 3 Nghị quyết 43/2026/NQ-CP) từ 2026-11-01| n_19_2026_QH16
+  n_45_2026_NQ_CP -->|bãi bỏ Khoản 2 Điều 3 (quy định dẫn chiếu thuế TTĐB đối với xăng thực hiện theo Luật 66/2025/QH15) từ 2026-11-01| n_43_2026_NQ_CP
   n_48_2024_QH15 -->|thay thế từ 2025-07-01| n_13_2008_QH12
   n_48_2024_QH15 -->|bãi bỏ Các quy định sửa đổi, bổ sung Luật Thuế giá trị gia tăng tại Điều 3 Luật 71/2014/QH13 từ 2025-07-01| n_71_2014_QH13
   n_56_2024_QH15 -->|sửa đổi từ 2025-01-01| n_38_2019_QH14
