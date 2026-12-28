@@ -1,6 +1,6 @@
 {
   "ngay": "2026-12-28",
-  "tong": 3151,
+  "tong": 3153,
   "diem": [
     {
       "ma": "SAP_HET_HIEU_LUC",
@@ -2604,6 +2604,15 @@
       "trongSo": 0
     },
     {
+      "ma": "CO_QUAN_DA_SAP_NHAP",
+      "muc": "Thấp",
+      "tieuDe": "12/2024/TT-BGTVT (Bộ Giao thông vận tải) còn ghi hiệu lực — cơ quan đã sáp nhập vào BXD",
+      "muc_tieu": "12/2024/TT-BGTVT",
+      "viec": "Kiểm tra BXD đã ban hành văn bản thay thế chưa.",
+      "luong": "do-tham",
+      "trongSo": 0
+    },
+    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "12/TB-TCHQ/2021: TB-TCHQ chưa có nguồn chính thống",
@@ -3797,6 +3806,15 @@
       "tieuDe": "139/TXNK-CST (Tổng cục Hải quan) còn ghi hiệu lực — cơ quan đã sáp nhập vào CHQ",
       "muc_tieu": "139/TXNK-CST",
       "viec": "Kiểm tra CHQ đã ban hành văn bản thay thế chưa.",
+      "luong": "do-tham",
+      "trongSo": 0
+    },
+    {
+      "ma": "CO_QUAN_DA_SAP_NHAP",
+      "muc": "Thấp",
+      "tieuDe": "14/2016/TT-BGTVT (Bộ Giao thông vận tải) còn ghi hiệu lực — cơ quan đã sáp nhập vào BXD",
+      "muc_tieu": "14/2016/TT-BGTVT",
+      "viec": "Kiểm tra BXD đã ban hành văn bản thay thế chưa.",
       "luong": "do-tham",
       "trongSo": 0
     },

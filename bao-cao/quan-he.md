@@ -161,6 +161,8 @@ flowchart LR
   n_19_2002_Q__TCHQ["19/2002/QĐ-TCHQ<br/>hết hiệu lực"]
   n_126_2021_N__CP["126/2021/NĐ-CP<br/>còn hiệu lực"]
   n_99_2013_N__CP["99/2013/NĐ-CP<br/>còn hiệu lực"]
+  n_127_2026_TT_BTC["127/2026/TT-BTC<br/>còn hiệu lực"]
+  n_50_2018_TT_BTC["50/2018/TT-BTC<br/>hết hiệu lực"]
   n_128_2026_N__CP["128/2026/NĐ-CP<br/>còn hiệu lực"]
   n_85_2024_N__CP["85/2024/NĐ-CP<br/>hết hiệu lực một phần"]
   n_131_2013_N__CP["131/2013/NĐ-CP<br/>còn hiệu lực"]
@@ -238,6 +240,8 @@ flowchart LR
   n_105_2016_QH13["105/2016/QH13<br/>còn hiệu lực"]
   n_28_2018_QH14["28/2018/QH14<br/>hết hiệu lực"]
   n_44_2024_QH15["44/2024/QH15<br/>còn hiệu lực"]
+  n_78_2026_TT_BTC["78/2026/TT-BTC<br/>còn hiệu lực"]
+  n_203_2014_TT_BTC["203/2014/TT-BTC<br/>còn hiệu lực"]
   n_464_Q__BTC["464/QĐ-BTC<br/>hết hiệu lực"]
   n_465_Q__BTC["465/QĐ-BTC<br/>hết hiệu lực"]
   n_83_2026_TT_BTC["83/2026/TT-BTC<br/>còn hiệu lực"]
@@ -296,6 +300,7 @@ flowchart LR
   n_121_2025_TT_BTC -->|bãi bỏ mẫu số 01/ĐKDMTB/2015, mẫu số 02/PTDTL-DMTB/2015, mẫu số 03/DMTBDKNK-NC/2015, mẫu số 04/PTDTL-TBNC/2015 Phụ lục từ 2026-02-01| n_14_2015_TT_BTC
   n_121_2025_TT_BTC -->|bãi bỏ Điều 1 từ 2026-02-01| n_19_2002_Q__TCHQ
   n_126_2021_N__CP -->|sửa đổi từ 2022-01-01| n_99_2013_N__CP
+  n_127_2026_TT_BTC -->|thay thế từ 2026-10-15| n_50_2018_TT_BTC
   n_128_2026_N__CP -->|sửa đổi Sửa đổi, bổ sung Điều 9, 10, 11, 16, 22, 25; thay thế tên bộ sau sáp nhập tại Điều 7 và Phụ lục V (trong đó Bộ Giao thông vận tải thành Bộ Xây dựng đối với dịch vụ cảng biển) và UBND cấp xã tại khoản 2 Điều 6; thay thế Mẫu số 02 Phụ lục I và Mẫu số 02 Phụ lục III; bãi bỏ khoản 3 Điều 22 và cụm từ tại khoản 2 Điều 22 (riêng khoản 1 Điều 3 hiệu lực từ 01/07/2026) từ 2026-04-06| n_85_2024_N__CP
   n_13_2020_TT_BTC -->|sửa đổi từ 2020-04-20| n_13_2015_TT_BTC
   n_131_2013_N__CP -->|thay thế từ 2013-12-15| n_47_2009_N__CP
@@ -399,6 +404,7 @@ flowchart LR
   n_76_VBHN_VPQH -->|hợp nhất| n_105_2016_QH13
   n_76_VBHN_VPQH -->|hợp nhất| n_28_2018_QH14
   n_76_VBHN_VPQH -->|hợp nhất| n_44_2024_QH15
+  n_78_2026_TT_BTC -->|sửa đổi từ 2026-07-01| n_203_2014_TT_BTC
   n_81_2019_TT_BTC -->|bãi bỏ Điều 8, 9, 11, 12, 13 và 15 Mục I Chương II từ 2021-01-01| n_38_2015_TT_BTC
   n_81_2019_TT_BTC -->|bãi bỏ Quyết định ban hành quy định quản lý rủi ro trong hoạt động nghiệp vụ hải quan từ 2021-01-01| n_464_Q__BTC
   n_81_2019_TT_BTC -->|bãi bỏ Bộ tiêu chí quản lý rủi ro trong hoạt động nghiệp vụ hải quan từ 2021-01-01| n_465_Q__BTC
@@ -1717,6 +1723,8 @@ flowchart LR
   n_149_2017_N__CP["149/2017/NĐ-CP<br/>hết hiệu lực"]
   n_126_2022_N__CP["126/2022/NĐ-CP<br/>còn hiệu lực"]
   n_156_2017_N__CP["156/2017/NĐ-CP<br/>hết hiệu lực"]
+  n_13_2019_TT_BCT["13/2019/TT-BCT<br/>hết hiệu lực"]
+  n_20_2014_TT_BCT["20/2014/TT-BCT<br/>hết hiệu lực"]
   n_13_2025_N__CP["13/2025/NĐ-CP<br/>còn hiệu lực"]
   n_1317_Q__BTC["1317/QĐ-BTC<br/>hết hiệu lực"]
   n_58_2012_TT_BTC["58/2012/TT-BTC<br/>hết hiệu lực"]
@@ -1837,6 +1845,7 @@ flowchart LR
   n_125_2017_N__CP -->|bãi bỏ khoản 2 Điều 4 và các Phụ lục ban hành kèm theo Nghị định 122/2016/NĐ-CP từ 2018-01-01| n_122_2016_N__CP
   n_125_2022_N__CP -->|thay thế toàn bộ từ 2022-12-30| n_149_2017_N__CP
   n_126_2022_N__CP -->|thay thế toàn bộ từ 2022-12-30| n_156_2017_N__CP
+  n_13_2019_TT_BCT -->|sửa đổi| n_20_2014_TT_BCT
   n_13_2025_N__CP -->|sửa đổi từ 2025-01-21| n_115_2022_N__CP
   n_1317_Q__BTC -->|sửa đổi đính chính một số nội dung kỹ thuật tại Thông tư 58/2012/TT-BTC từ 2012-06-01| n_58_2012_TT_BTC
   n_141_2026_N__CP -->|sửa đổi Bổ sung khoản 15 Điều 4 về miễn thuế TNDN cho doanh nghiệp có tổng doanh thu năm từ 01 tỷ đồng trở xuống từ 2026-01-01| n_320_2025_N__CP
@@ -2051,6 +2060,8 @@ flowchart LR
   n_14_2026_TT_BCT["14/2026/TT-BCT<br/>còn hiệu lực"]
   n_11_2020_TT_BCT["11/2020/TT-BCT<br/>hết hiệu lực"]
   n_41_2022_TT_BCT["41/2022/TT-BCT<br/>hết hiệu lực"]
+  n_26_2018_TT_BCT["26/2018/TT-BCT<br/>hết hiệu lực"]
+  n_20_2014_TT_BCT["20/2014/TT-BCT<br/>hết hiệu lực"]
   n_26_2026_TT_BCT["26/2026/TT-BCT<br/>còn hiệu lực"]
   n_23_2024_TT_BCT["23/2024/TT-BCT<br/>hết hiệu lực một phần"]
   n_38_2025_TT_BCT["38/2025/TT-BCT<br/>hết hiệu lực một phần"]
@@ -2074,7 +2085,6 @@ flowchart LR
   n_19_2026_NQ_CP["19/2026/NQ-CP<br/>hết hiệu lực một phần"]
   n_48_2015_TT_BCT["48/2015/TT-BCT<br/>còn hiệu lực"]
   n_48_2026_VBHN_BCT["48/2026/VBHN-BCT<br/>còn hiệu lực"]
-  n_26_2018_TT_BCT["26/2018/TT-BCT<br/>hết hiệu lực"]
   n_13_2019_TT_BCT["13/2019/TT-BCT<br/>hết hiệu lực"]
   n_02_2024_TT_BCT -->|sửa đổi sửa đổi Điều 2 và thay thế Phụ lục II (PSR theo HS 2022) từ 2024-03-01| n_31_2015_TT_BCT
   n_02_2024_TT_BCT -->|bãi bỏ toàn bộ từ 2024-03-01| n_42_2018_TT_BCT
@@ -2098,6 +2108,7 @@ flowchart LR
   n_136_Q__TCHQ -->|sửa đổi từ 2016-01-25| n_4286_Q__TCHQ
   n_14_2026_TT_BCT -->|bãi bỏ toàn bộ từ 2026-05-10| n_11_2020_TT_BCT
   n_14_2026_TT_BCT -->|bãi bỏ toàn bộ từ 2026-05-10| n_41_2022_TT_BCT
+  n_26_2018_TT_BCT -->|sửa đổi| n_20_2014_TT_BCT
   n_26_2026_TT_BCT -->|sửa đổi từ 2026-05-29| n_23_2024_TT_BCT
   n_26_2026_TT_BCT -->|sửa đổi từ 2026-05-29| n_38_2025_TT_BCT
   n_26_2026_TT_BCT -->|sửa đổi từ 2026-05-29| n_57_2018_TT_BCT
@@ -2129,6 +2140,7 @@ flowchart LR
   n_48_2015_TT_BCT -->|sửa đổi sửa đổi Điều 3 về hiệu lực thi hành sang 20-12-2015 từ 2015-12-14| n_40_2015_TT_BCT
   n_48_2026_VBHN_BCT -->|hợp nhất| n_40_2025_TT_BCT
   n_48_2026_VBHN_BCT -->|hợp nhất| n_26_2026_TT_BCT
+  n_49_2025_TT_BCT -->|thay thế từ 2026-05-01| n_20_2014_TT_BCT
   n_49_2025_TT_BCT -->|thay thế từ 2026-05-01| n_26_2018_TT_BCT
   n_49_2025_TT_BCT -->|thay thế từ 2026-05-01| n_13_2019_TT_BCT
   n_62_2019_TT_BTC -->|sửa đổi từ 2019-10-21| n_38_2018_TT_BTC
