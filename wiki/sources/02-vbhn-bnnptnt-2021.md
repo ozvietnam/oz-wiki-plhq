@@ -87,4 +87,5 @@ tags:
 - [[sources/18-2018-tt-bnnptnt]]
 - [[sources/12-2020-tt-bnnptnt]]
 - [[sources/22-2026-tt-bnnmt]]
+- [[sources/35-vbhn-bnnmt-2026]] *(VBHN thay thế/cập nhật mới hơn ngày `23/03/2026`)*
 - [[sources/02-vbhn-bnnptnt-2023]]

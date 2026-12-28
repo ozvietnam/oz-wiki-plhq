@@ -15,16 +15,22 @@ quan_he:
       tu_ngay: '2027-03-01'
       can_cu: Điều 1 và Điều 3 khoản 1 Luật 46/2026/QH16
 nguon:
+  - url: https://congbao.chinhphu.vn/van-ban/luat-so-46-2026-qh16-472140.htm
+    truy_cap: '2026-12-28'
+  - url: https://congbaocdn.chinhphu.vn/180507251028987904/2026/12/28/472140-1798018904_v1_1798420013_signed.pdf
+    truy_cap: '2026-12-28'
   - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220659&classid=1&typegroupid=3
     truy_cap: '2026-12-27'
   - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/luat46.qh16sdbsmsdcualuatbvmt.signed.pdf
     truy_cap: '2026-12-27'
-toan_van: raw/download/datafiles.chinhphu.vn/46-2026-qh16.pdf
+toan_van:
+  - raw/download/congbaocdn.chinhphu.vn/46-2026-qh16.pdf
+  - raw/download/datafiles.chinhphu.vn/46-2026-qh16.pdf
 xac_minh:
   muc: NGUON_A
   pham_vi: >-
-    Đối chiếu trực tiếp bằng mắt PDF ký số nguồn bậc A trên datafiles.chinhphu.vn (51 trang bản scan ký số, SHA-256 a39b48897c1492a9bc65544c8910aae7425b146b808d8a86be47d05ab9e3b585, Chủ tịch Quốc hội Trần Thanh Mẫn ký ngày 21-11-2026) và thẻ docid=220659: gồm 04 Điều. Điều 3 khoản 1 quy định hiệu lực từ 01-03-2027 (trừ khoản 2 Điều 31 và khoản 1 Điều 43 hiệu lực từ 01-01-2028); đang CHUA_CO_HIEU_LUC trước 01-03-2027. Trọng tâm XNK tại khoản 34–35 Điều 1 (tr. 28–29): tàu biển phá dỡ (Điều 70 k2) và nhập khẩu phế liệu từ nước ngoài được phép lựa chọn ký quỹ bảo vệ môi trường hoặc có bảo lãnh ngân hàng trước khi dỡ hàng xuống cảng/nhập vào VN (điểm c khoản 2 Điều 71). Hợp nhất cùng 72/2020/QH14 trong 181/2026/VBHN-LQ-VPQH.
+    Đối chiếu trực tiếp PDF lớp chữ Unicode Công báo số 664 ngày 28-12-2026 (tr. 28–78, 51 trang, SHA-256 59fffca4da09c3a5dcddd2ca2b54b4a9c863e3ba2345c95c0c77be8c6bb8351a) và bản scan ký số trên datafiles.chinhphu.vn (docid=220659, Chủ tịch Quốc hội Trần Thanh Mẫn ký ngày 21-11-2026): gồm 04 Điều. Điều 3 khoản 1 quy định hiệu lực từ 01-03-2027 (trừ khoản 2 Điều 31 và khoản 1 Điều 43 hiệu lực từ 01-01-2028); đang CHUA_CO_HIEU_LUC trước 01-03-2027. Trọng tâm XNK tại khoản 34–35 Điều 1: tàu biển phá dỡ (Điều 70 k2) và nhập khẩu phế liệu từ nước ngoài được phép lựa chọn ký quỹ bảo vệ môi trường hoặc có bảo lãnh ngân hàng trước khi dỡ hàng xuống cảng/nhập vào VN (điểm c khoản 2 Điều 71). Hợp nhất cùng 72/2020/QH14 trong 181/2026/VBHN-LQ-VPQH.
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-12-27'
+  ngay: '2026-12-28'
   boi: antigravity@ozvietnam
-ghi_chu: PDF ký số là bản scan nên không gắn dieu_khoan nguyên văn; nguyên văn các điều hợp nhất xem tại 181/2026/VBHN-LQ-VPQH (lớp chữ). Điều 2 cũng sửa khoản 2 Điều 66 Luật Tài nguyên nước 28/2023/QH15 và Phụ lục Phí lệ phí 97/2015/QH13 (chưa mở mục riêng trong sổ).
+ghi_chu: Đã bổ sung PDF lớp chữ Công báo số 664 ngày 28-12-2026 và trích nguyên văn 04 Điều vào data/dieu-khoan-day-du/46-2026-qh16.dieu.jsonl. Điều 2 cũng sửa khoản 2 Điều 66 Luật Tài nguyên nước 28/2023/QH15 và Phụ lục Phí lệ phí 97/2015/QH13 (chưa mở mục riêng trong sổ).

@@ -553,7 +553,29 @@ export function phanTichCacKhoiDieu(pages) {
       }
 
       const currentActiveDieu = Math.max(maxDieuSeen, cur && !cur.skip ? cur.dieu : 0);
-      const mChuan = line.match(RE_DIEU_LINE);
+      let mChuan = line.match(RE_DIEU_LINE);
+      if (
+        mChuan
+        && currentActiveDieu >= 1
+        && Number(mChuan[1]) > currentActiveDieu + 3
+        && !mChuan[2]
+        && !mChuan[3]
+        && quoteDepth === 0
+        && !isWrappedRef
+        && !isTocLine
+        && !RE_MO_TRICH_DAN.test(prevNonEmptyLine)
+        && /^\s*[ĐÐ]iều\s+\d+\s*\./iu.test(line)
+      ) {
+        const expectedStr = String(currentActiveDieu + 1);
+        const rawDigits = String(mChuan[1]);
+        if (rawDigits.length > expectedStr.length && rawDigits.startsWith(expectedStr)) {
+          const fnStr = rawDigits.slice(expectedStr.length);
+          const fnNum = Number(fnStr);
+          if (fnStr.length <= 3 && fnNum >= 1 && fnNum <= 300) {
+            mChuan = [mChuan[0], expectedStr, '', fnStr];
+          }
+        }
+      }
       const mOcr = !mChuan && !RE_MO_TRICH_DAN.test(prevNonEmptyLine) ? line.match(RE_DIEU_OCR_SEQUENTIAL) : null;
       const mNoDot = !mChuan && !mOcr && quoteDepth === 0 && !isWrappedRef && !RE_MO_TRICH_DAN.test(prevNonEmptyLine)
         ? line.match(RE_DIEU_KHONG_CHAM_TUAN_TU)

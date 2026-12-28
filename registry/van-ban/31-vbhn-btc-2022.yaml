@@ -1,0 +1,33 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 31/VBHN-BTC
+so_hieu_khac:
+  - 31/2022/VBHN-NĐ-BTC
+loai: VAN_BAN_HOP_NHAT
+ten: Hợp nhất Nghị định quy định chi tiết và hướng dẫn thi hành một số điều Luật Thuế giá trị gia tăng
+co_quan: BTC
+ngay_ban_hanh: '2022-12-26'
+het_hieu_luc_tu: '2025-07-01'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - thue/luat-thue
+  - thue/thue-noi-dia-khau-nk
+quan_he:
+  hop_nhat:
+    - so_hieu: 209/2013/NĐ-CP
+    - so_hieu: 12/2015/NĐ-CP
+    - so_hieu: 100/2016/NĐ-CP
+    - so_hieu: 146/2017/NĐ-CP
+nguon:
+  - url: https://congbao.chinhphu.vn/noi-dung-van-ban-so-31-vbhn-btc-38423
+    truy_cap: '2026-12-28'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2022/12/38423/42765-1-202307-0831-vbhn-btc.pdf
+    truy_cap: '2026-12-28'
+toan_van:
+  - raw/download/congbaocdn.chinhphu.vn/31-vbhn-btc-2022.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF lớp chữ Công báo số 07+08 ngày 07-01-2023 (37 trang, SHA-256 5e9e4f9997189b84d7eaa928de2cddfde459375fb6836d33436b50153356161c, Thứ trưởng BTC Cao Anh Tuấn ký xác thực ngày 26-12-2022): hợp nhất NĐ 209/2013/NĐ-CP với NĐ 12/2015/NĐ-CP, NĐ 100/2016/NĐ-CP, NĐ 146/2017/NĐ-CP cùng 3 Nghị định chưa mở mục riêng trong sổ (NĐ 91/2014/NĐ-CP, NĐ 10/2017/NĐ-CP, NĐ 49/2022/NĐ-CP nên không khai quan_he). Đã hết hiệu lực từ 01-07-2025 cùng NĐ 209/2013/NĐ-CP khi NĐ 181/2025/NĐ-CP (điểm a khoản 2 Điều 38) có hiệu lực thay thế.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-28'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Văn bản hợp nhất tiền thân của NĐ 209/2013/NĐ-CP (hết hiệu lực từ 01-07-2025 theo NĐ 181/2025/NĐ-CP).'

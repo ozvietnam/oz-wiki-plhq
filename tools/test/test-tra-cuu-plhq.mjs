@@ -2144,5 +2144,17 @@ async function layLiveStore() {
   }
 }
 
+// --- Test 16: Chặn VBHN hết hiệu lực thổi điểm cầu nối kế nhiệm cho nghị định khung hoặc trang tóm tắt ---
+{
+  const liveSt = await taoKhoTraCuu();
+  const resVat8 = hoiPhapLuat(liveSt, 'Thuế GTGT 8% bao giờ hết hạn?', { limit: 5 });
+  const top5Vat = (resVat8.van_ban_lien_quan || []).slice(0, 5).map((v) => v.so_hieu);
+  t(
+    '(16) Hồi quy 31/VBHN-BTC hết hiệu lực không thổi điểm 181/2025/NĐ-CP & trang tóm tắt đẩy 174/2025/NĐ-CP khỏi Top 5 GTGT 8%',
+    top5Vat.includes('174/2025/NĐ-CP') && resVat8.ket_qua?.[0]?.slug !== 'van-ban-sap-het-hieu-luc-2026-2027',
+    JSON.stringify({ top5Vat, topWiki: (resVat8.ket_qua || []).slice(0, 3).map((c) => [c.slug, c.diem_phu_hop]) }),
+  );
+}
+
 console.log(`\nKết quả test-tra-cuu-plhq: ${pass} passed, ${fail} failed`);
 process.exit(fail > 0 ? 1 : 0);

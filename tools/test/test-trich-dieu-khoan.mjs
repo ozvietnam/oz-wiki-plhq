@@ -791,4 +791,27 @@ test('phanTichCacKhoiDieu không dừng nhầm khi "Phụ lục III.1 kèm theo.
   assert.ok(d15.includes('Phụ lục III.2'), 'Điều 15 phải giữ đủ khoản 1 và khoản 2');
 });
 
+test('phanTichCacKhoiDieu tách số mũ chú thích VBHN dính vào tiêu đề Điều (Điều 919. và Điều 10.20)', () => {
+  const blocks = phanTichCacKhoiDieu([
+    [
+      'Điều 8. Đăng ký lưu hành thuốc thú y đối với trường hợp thẩm định hồ sơ lần đầu tại Cục.',
+      'Điều 919. Cấp lại giấy chứng nhận lưu hành thuốc thú y',
+      '1. Cơ sở nộp hồ sơ đề nghị cấp lại giấy chứng nhận lưu hành theo quy định hiện hành.',
+      '2. Trong thời hạn 05 ngày làm việc kể từ ngày nhận đủ hồ sơ hợp lệ, cơ quan chuyên môn cấp lại.',
+      'Điều 10.20 Gia hạn giấy chứng nhận lưu hành thuốc thú y',
+      '1. Trước khi giấy chứng nhận lưu hành hết hạn 03 tháng, cơ sở phải nộp hồ sơ đề nghị gia hạn.',
+      'Điều 11. Các trường hợp thuốc thú y miễn khảo nghiệm theo quy định của Luật Thú y.',
+    ].join('\n'),
+  ]);
+  assert.deepEqual(
+    blocks.map((b) => b.dieu),
+    [8, 9, 10, 11],
+    'Phải tách được Điều 919. -> Điều 9 và không làm rơi Điều 10.20 kế tiếp',
+  );
+  const d9 = blocks[1].segments.map((s) => s.text).join(' ');
+  const d10 = blocks[2].segments.map((s) => s.text).join(' ');
+  assert.ok(d9.includes('Cấp lại giấy chứng nhận lưu hành thuốc thú y') && !d9.includes('Gia hạn giấy chứng nhận'));
+  assert.ok(d10.includes('Gia hạn giấy chứng nhận lưu hành thuốc thú y'));
+});
+
 console.log(`\nHoàn tất: ${passed}/${total} bài kiểm thử tools/trich-dieu-khoan.mjs PASS.`);
