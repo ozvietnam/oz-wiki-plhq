@@ -3,7 +3,7 @@ id: 03-2026-tt-bnnmt
 title: "03/2026/TT-BNNMT — Quy định về kiểm dịch động vật, sản phẩm động vật thủy sản"
 type: source
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2026-12-28
 authors:
   - BNNMT
 year: 2026
@@ -28,7 +28,7 @@ raw_paths:
 
 ## Summary
 
-**Thông tư số `03/2026/TT-BNNMT`** do Bộ Nông nghiệp và Môi trường ban hành ngày **13/01/2026** *(Thứ trưởng Phùng Đức Tiến ký)*, có hiệu lực thi hành kể từ ngày **13/01/2026** *(Điều 24 khoản 1)*, quy định về **kiểm dịch động vật, sản phẩm động vật thủy sản** (3 Chương, 24 Điều, 07 Phụ lục), thay thế TT `26/2016/TT-BNNPTNT`, `36/2018/TT-BNNPTNT`, `06/2022/TT-BNNPTNT` và bãi bỏ Điều 23 của Thông tư `09/2025/TT-BNNMT`.
+**Thông tư số `03/2026/TT-BNNMT`** do Bộ Nông nghiệp và Môi trường ban hành ngày **13/01/2026** *(Thứ trưởng Phùng Đức Tiến ký)*, có hiệu lực thi hành kể từ ngày **13/01/2026** *(Điều 24 khoản 1)*, quy định về **kiểm dịch động vật, sản phẩm động vật thủy sản** (3 Chương, 24 Điều, 07 Phụ lục), thay thế [[sources/26-2016-tt-bnnptnt]], [[sources/36-2018-tt-bnnptnt]], [[sources/06-2022-tt-bnnptnt]] và bãi bỏ Điều 23 của Thông tư `09/2025/TT-BNNMT`.
 
 Thông tư này sẽ **hết hiệu lực từ ngày 01/01/2027**, được thay thế bởi điểm c khoản 2 Điều 36 của [[sources/52-2026-tt-bnnmt]] *(mẫu Giấy chứng nhận kiểm dịch vận chuyển ngoài tỉnh, thẻ tai và dây niêm phong đã phát hành theo `03/2026/TT-BNNMT` được tiếp tục sử dụng đến hết `31/12/2027` theo khoản 3 Điều 35 `52/2026/TT-BNNMT`)*.
 
@@ -53,4 +53,7 @@ Thông tư này sẽ **hết hiệu lực từ ngày 01/01/2027**, được thay
 
 - [[sources/79-2015-qh13]]
 - [[sources/146-2025-qh15]]
+- [[sources/26-2016-tt-bnnptnt]]
+- [[sources/36-2018-tt-bnnptnt]]
+- [[sources/06-2022-tt-bnnptnt]]
 - [[sources/52-2026-tt-bnnmt]]
