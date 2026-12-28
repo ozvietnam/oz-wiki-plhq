@@ -43,7 +43,7 @@ raw_paths:
 
 | Mốc | Sự kiện | Tình trạng |
 |---|---|---|
-| **08/06/2015** | Bộ trưởng Cao Đức Phát ký ban hành (15 Chương, 85 Điều, thay thế các thông tư quản lý BVTV năm 2009–2013) | Đã ban hành |
+| **08/06/2015** | Bộ trưởng Cao Đức Phát ký ban hành (15 Chương, 84 Điều, thay thế các thông tư quản lý BVTV năm 2009–2013) | Đã ban hành |
 | **01/08/2015** | Có hiệu lực thi hành (Điều 84) | Có hiệu lực |
 | **01/07/2025** | Điều 26 [[sources/12-2025-tt-bnnmt]] thay `"huyện"` thành `"xã"` tại Điều 19 và bãi bỏ một số quy định phân công tại Điều 80 | Đã sửa đổi một phần |
 | **23/01/2026** | Điều 20 [[sources/07-2026-tt-bnnmt]] bãi bỏ hàng loạt điều TTHC (`Điều 15, 21, 30, 31, 35, 36, 61, 62...` và 13 Phụ lục), sửa Điều 10.2.b và **sửa điểm a khoản 3 Điều 44** (giảm `02` ngày xuống **`01` ngày làm việc**) | **`HET_HIEU_LUC_MOT_PHAN`** |
