@@ -159,6 +159,31 @@ function laTokenTenMienHoacMaLoLa(tok, chiMuc) {
   return RE_TEN_MIEN_URL.test(tok) || RE_MA_LO_NOI_GACH.test(tok);
 }
 
+function sapXepIdxsUuTienKhopChinh(chiMuc, idxs, khoaChuan, { ascii = false } = {}) {
+  if (!idxs || idxs.length <= 1) return idxs;
+  const chuan = (v) => (ascii ? chuanKhoaKhongDau(chuanKhoaNfc(v)) : chuanKhoaNfc(v));
+  const xepHang = (idx) => {
+    const ent = chiMuc.entities[idx];
+    if (!ent) return 3;
+    const shortId = String(ent.id || '').includes(':') ? String(ent.id).split(':').slice(1).join(':') : '';
+    if (
+      (ent.ma && chuan(ent.ma) === khoaChuan)
+      || (ent.id && chuan(ent.id) === khoaChuan)
+      || (shortId && chuan(shortId) === khoaChuan)
+    ) {
+      return 0;
+    }
+    if (
+      (ent.ten && chuan(ent.ten) === khoaChuan)
+      || (ent.tu_khoa_dong_nghia || []).some((kw) => chuan(kw) === khoaChuan)
+    ) {
+      return 1;
+    }
+    return 2;
+  };
+  return [...idxs].sort((a, b) => xepHang(a) - xepHang(b) || a - b);
+}
+
 /**
  * Truy vấn thực thể pháp lý qua 3 tầng:
  *   1. `KHOP_CHINH_XAC_NFC`
@@ -206,8 +231,10 @@ export function timThucThe3Tang(chiMuc, cauTruyVan, opts = {}) {
   // ==========================================================================
   // 1. Kiểm tra khớp trọn câu truy vấn ở Tầng 1 (NFC) & Tầng 2 (Không dấu đa ứng viên)
   // ==========================================================================
-  const wholeNfcIdxs = locTheoNhom(chiMuc.nfcMap.get(qNfc));
-  const wholeAsciiIdxs = !coDau ? locTheoNhom(chiMuc.asciiMap.get(qAscii)) : [];
+  const wholeNfcIdxs = sapXepIdxsUuTienKhopChinh(chiMuc, locTheoNhom(chiMuc.nfcMap.get(qNfc)), qNfc);
+  const wholeAsciiIdxs = !coDau
+    ? sapXepIdxsUuTienKhopChinh(chiMuc, locTheoNhom(chiMuc.asciiMap.get(qAscii)), qAscii, { ascii: true })
+    : [];
 
   // Nếu truy vấn không dấu có nhiều ứng viên không dấu hơn khớp chữ trần (vd "kho hang" vs "khổ hàng"),
   // chuyển sang Tầng 2 để trả ĐẦY ĐỦ MỌI ứng viên, tuyệt đối không bỏ sót thực thể có dấu!
@@ -274,7 +301,7 @@ export function timThucThe3Tang(chiMuc, cauTruyVan, opts = {}) {
         const aIdxs = !coDau ? locTheoNhom(chiMuc.asciiMap.get(phraseAscii)) : [];
         if (!coDau && aIdxs.length > nIdxs.length) continue;
 
-        for (const idx of nIdxs) {
+        for (const idx of sapXepIdxsUuTienKhopChinh(chiMuc, nIdxs, phraseNfc)) {
           if (!seenIdx.has(idx)) {
             seenIdx.add(idx);
             tang1List.push(dongGoiUngVien(idx, TANG_TIM_KIEM.KHOP_CHINH_XAC_NFC, 0.95, phraseNfc));
@@ -302,7 +329,7 @@ export function timThucThe3Tang(chiMuc, cauTruyVan, opts = {}) {
           }
           if (aIdxs.length === 0) continue;
           // Trả ĐẦY ĐỦ MỌI ứng viên của khóa không dấu khớp được
-          for (const idx of aIdxs) {
+          for (const idx of sapXepIdxsUuTienKhopChinh(chiMuc, aIdxs, phraseAscii, { ascii: true })) {
             if (!seenIdx.has(idx)) {
               seenIdx.add(idx);
               tang2List.push(dongGoiUngVien(idx, TANG_TIM_KIEM.KHOP_KHONG_DAU_DA_UNG_VIEN, 0.85, phraseAscii));
