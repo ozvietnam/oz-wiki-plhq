@@ -1,0 +1,47 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 25/2024/TT-BNNPTNT
+loai: THONG_TU
+ten: Ban hành Danh mục thuốc bảo vệ thực vật được phép sử dụng tại Việt Nam và Danh mục thuốc bảo vệ thực vật cấm sử dụng tại Việt Nam
+co_quan: BNNPTNT
+ngay_ban_hanh: '2024-12-16'
+hieu_luc_tu: '2025-01-30'
+het_hieu_luc_tu: '2026-02-10'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bnnmt
+quan_he:
+  huong_dan:
+    - 41/2013/QH13
+  thay_the:
+    - so_hieu: 09/2023/TT-BNNPTNT
+      tu_ngay: '2025-01-30'
+      can_cu: Khoản 2 Điều 2 Thông tư 25/2024/TT-BNNPTNT
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/25-bnn.pdf
+    truy_cap: '2026-12-28'
+toan_van: raw/download/datafiles.chinhphu.vn/25-2024-tt-bnnptnt.pdf
+danh_muc_khong_ma_hs: Phụ lục I và Phụ lục II ban hành kèm theo chỉ liệt kê hoạt chất và tên thương phẩm thuốc BVTV, không gắn mã HS trong bản gốc bậc A; khoản 3 Điều 1 quy định bảng mã số HS thực hiện theo Mục 23, Mục 24 Phụ lục I Thông tư 01/2024/TT-BNNPTNT.
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu toàn văn PDF nguồn bậc A trên datafiles.chinhphu.vn (25-bnn.pdf phần lời 3 trang lớp chữ, SHA-256 2a12d4767743e2a3b1cd81f345a1a77f0e185efff65f843836c6823378c40965, và kiểm Phụ lục I 25-bnn-kem1.pdf 0 mã HS): Thứ trưởng Hoàng Trung ký ngày 16-12-2024, hiệu lực từ 30-01-2025 (Điều 2.1), thay thế 09/2023/TT-BNNPTNT (Điều 2.2). Đã hết hiệu lực toàn bộ kể từ 10-02-2026 do bị thay thế bởi khoản 2 Điều 3 Thông tư 75/2025/TT-BNNMT.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-28'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Ban hành kèm theo Thông tư này 1. Danh mục thuốc bảo vệ thực vật được phép sử dụng tại Việt Nam, Phụ lục I ban hành kèm theo Thông tư này, gồm: a) Thuốc sử dụng trong nông nghiệp: - Thuốc trừ sâu: 753 hoạt chất với 1834 tên thương phẩm. - Thuốc trừ bệnh: 725 hoạt chất với 1676 tên thương phẩm. - Thuốc trừ cỏ: 273 hoạt chất với 853 tên thương phẩm. - Thuốc trừ chuột: 08 hoạt chất với 49 tên thương phẩm.'
+      trang_pdf: 1
+      sha256_pdf: 2a12d4767743e2a3b1cd81f345a1a77f0e185efff65f843836c6823378c40965
+    - dieu: 2
+      noi_dung: Điều 2. Hiệu lực thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 30 tháng 01 năm 2025. 2. Thông tư số 09/2023/TT-BNNPTNT ngày 24/10/2023 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn về việc ban hành Danh mục thuốc bảo vệ thực vật được phép sử dụng tại Việt Nam, Danh mục thuốc bảo vệ thực vật cấm sử dụng tại Việt Nam hết hiệu lực kể từ ngày Thông tư này có hiệu lực thi hành.
+      trang_pdf: 2
+      sha256_pdf: 2a12d4767743e2a3b1cd81f345a1a77f0e185efff65f843836c6823378c40965
+    - dieu: 3
+      noi_dung: Điều 3. Trách nhiệm thi hành 1. Cục trưởng Cục Bảo vệ thực vật, Thủ trưởng các đơn vị thuộc Bộ, Giám đốc Sở Nông nghiệp và Phát triển nông thôn các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này.
+      trang_pdf: 2
+      sha256_pdf: 2a12d4767743e2a3b1cd81f345a1a77f0e185efff65f843836c6823378c40965
+ghi_chu: 'Đóng thẻ [miss] #1447 (văn bản lịch sử đã hết hiệu lực từ 10-02-2026 theo 75/2025/TT-BNNMT; bản hiện hành là 75/2025/TT-BNNMT sửa bởi 28/2026/TT-BNNMT).'
+tu_khoa:
+  - thuoc-bvtv
+  - danh-muc-bvtv
+  - het-hieu-luc

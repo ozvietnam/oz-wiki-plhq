@@ -61,7 +61,7 @@ Thông tư số `07/2026/TT-BNNMT` ngày 23/01/2026 của Bộ trưởng Bộ N�
 | **Chương II — Bảo vệ & Kiểm dịch thực vật** | Điều 3 | **Giấy phép nhập khẩu thuốc bảo vệ thực vật** (05 nhóm trường hợp, thẩm quyền **Chủ tịch UBND cấp tỉnh**, giải quyết **05 ngày làm việc**, hiệu lực không quá **12 tháng** hoặc trong năm đối với `methyl bromide`) |
 | **Chương III — Mục 1: Giống cây trồng** | Điều 4 – Điều 11 | Bảo tồn & Danh mục nguồn gen giống cây trồng cấm XK (Điều 4 + PL I); công nhận lưu hành/lưu hành đặc cách/tự công bố (Điều 5–8); ghi nhãn theo mã lô/nguồn (Điều 9 + PL III); **GP xuất khẩu & GP nhập khẩu giống cây trồng chưa lưu hành** (Điều 10–11, UBND tỉnh **10 ngày làm việc**) |
 | **Chương III — Mục 2: Phân bón** | Điều 12 – Điều 18 | Phân loại phân bón (hóa học/vô cơ, hữu cơ, sinh học); công nhận phân bón lưu hành (**05 năm**), cấp lại/gia hạn/hủy; **Giấy phép nhập khẩu phân bón** (Điều 17 — UBND tỉnh **07 ngày làm việc**); tập huấn lấy mẫu phân bón (Điều 18) |
-| **Chương IV — Sửa đổi, bổ sung các Thông tư** | Điều 19 – Điều 22 | Điều 19 sửa `43-2018-tt-bnnptnt` (**GP kiểm dịch thực vật nhập khẩu vật thể phải `PRA`** tại Cục Trồng trọt và BVTV trong **10 ngày làm việc**, hiệu lực `<= 12 tháng`); Điều 20 sửa `21-2015-tt-bnnptnt`; Điều 21 sửa `12-2025-tt-bnnmt`; Điều 22 sửa `05/2015/TT-BNNPTNT` (đã hợp nhất với `15/2021/TT-BNNPTNT` và `19/VBHN-BNNPTNT`) |
+| **Chương IV — Sửa đổi, bổ sung các Thông tư** | Điều 19 – Điều 22 | Điều 19 sửa `43-2018-tt-bnnptnt` (**GP kiểm dịch thực vật nhập khẩu vật thể phải `PRA`** tại Cục Trồng trọt và BVTV trong **10 ngày làm việc**, hiệu lực `<= 12 tháng`); Điều 20 sửa [[sources/21-2015-tt-bnnptnt|21/2015/TT-BNNPTNT]]; Điều 21 sửa [[sources/12-2025-tt-bnnmt|12/2025/TT-BNNMT]]; Điều 22 sửa `05/2015/TT-BNNPTNT` (đã hợp nhất với `15/2021/TT-BNNPTNT` và `19/VBHN-BNNPTNT`) |
 | **Chương V — Điều khoản thi hành** | Điều 23 – Điều 24 | Hiệu lực thi hành từ `23/01/2026`, bãi bỏ `11/2022/TT-BNNPTNT`, chuyển tiếp hồ sơ đang giải quyết và trách nhiệm thi hành |
 
 ---
@@ -94,7 +94,8 @@ Thông tư số `07/2026/TT-BNNMT` ngày 23/01/2026 của Bộ trưởng Bộ N�
 
 - **Hướng dẫn thi hành:** [[sources/41-2013-qh13]], Luật Trồng trọt [[sources/31-2018-qh14]], [[sources/146-2025-qh15]].
 - **Bãi bỏ từ `23/01/2026`:** `11/2022/TT-BNNPTNT` (Điều 23 khoản 2).
-- **Sửa đổi, bổ sung từ `23/01/2026`:** `43-2018-tt-bnnptnt` (Điều 19), `21-2015-tt-bnnptnt` (Điều 20), `12-2025-tt-bnnmt` (Điều 21), `05/2015/TT-BNNPTNT` đã sửa bởi `15/2021/TT-BNNPTNT` và hợp nhất tại `19/VBHN-BNNPTNT` (Điều 22).
+- **Sửa đổi, bổ sung từ `23/01/2026`:** `43-2018-tt-bnnptnt` (Điều 19), [[sources/21-2015-tt-bnnptnt|21/2015/TT-BNNPTNT]] (Điều 20), [[sources/12-2025-tt-bnnmt|12/2025/TT-BNNMT]] (Điều 21), `05/2015/TT-BNNPTNT` đã sửa bởi `15/2021/TT-BNNPTNT` và hợp nhất tại `19/VBHN-BNNPTNT` (Điều 22).
+- **Cùng hệ thống quy định chi tiết giống cây trồng & nguồn gen:** [[sources/94-2019-nd-cp|94/2019/NĐ-CP]] (Danh mục nguồn gen giống cây trồng cấm xuất khẩu & quy định chi tiết Luật Trồng trọt).
 
 ---
 

@@ -42,7 +42,7 @@ related_concepts:
 2. **Khí dầu mỏ hóa lỏng (LPG)** (`QCVN 8:2019/BKHCN`):
    - `2711.12.00` (Propan), `2711.13.00` (Butan), `2711.19.00` (LPG loại khác)
    - *(Lưu ý: Khí thiên nhiên thương phẩm CNG/LNG `2711.11.00`, `2711.21.10`, `2711.21.90` nằm ở **Phụ lục II** Mục I.3)*
-3. **Đồ chơi trẻ em** (`QCVN 3:2019/BKHCN` — Mục 3.1–3.14):
+3. **Đồ chơi trẻ em** ([[sources/09-2019-tt-bkhcn|QCVN 3:2019/BKHCN]] — Mục 3.1–3.14):
    - `9503.00.10`–`9503.00.99` (14 mã HS: xe đạp ba bánh/xe đẩy, búp bê và phụ kiện, xe điện đồ chơi, mô hình thu nhỏ, đồ chơi xây dựng trừ nhựa, hình con vật, puzzles, xếp khối/cắt rời, dây nhảy, hòn bi, đồ chơi cao su và đồ chơi khác)
 4. **Thiết bị điện và điện tử (an toàn điện — chỉ 1 pha, điện áp danh định ≤ 250V, trừ loại chỉ dùng pin sạc/DC)** (`QCVN 4:2009/BKHCN` & SĐ 1:2016 — Mục 4.1–4.6):
    - `8516.10.19` (bình đun nước nóng nhanh, bình đun nước nóng có dự trữ), `8516.31.00` (máy sấy tóc gia dụng), `8516.60.10` (nồi cơm điện), `8516.79.10` (ấm đun nước), `8516.10.11` (bình thủy điện), `8414.51.10/.91/.99` (quạt bàn, quạt hộp gia dụng), `8516.60.90` (dụng cụ nhiệt điện gia dụng ≤ 250V — vỉ nướng, chảo điện...)

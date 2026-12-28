@@ -28,4 +28,5 @@ raw_paths:
 ## Nguồn & đối chiếu
 
 - Đã xác minh mức `NGUON_A` qua PDF ký số Chính phủ.
+- Điều 26 của Thông tư sửa đổi, bổ sung một số điều của [[sources/21-2015-tt-bnnptnt|21/2015/TT-BNNPTNT]] về quản lý thuốc bảo vệ thực vật (sau đó được sửa đổi tiếp bởi [[sources/07-2026-tt-bnnmt|07/2026/TT-BNNMT]]).
 - Tham chiếu liên quan: [[concepts/doc-tinh-trang-hieu-luc]].

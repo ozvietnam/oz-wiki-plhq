@@ -1,0 +1,69 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 21/2015/TT-BNNPTNT
+loai: THONG_TU
+ten: Về Quản lý thuốc bảo vệ thực vật
+co_quan: BNNPTNT
+ngay_ban_hanh: '2015-06-08'
+hieu_luc_tu: '2015-08-01'
+tinh_trang: HET_HIEU_LUC_MOT_PHAN
+nhanh:
+  - kiem-tra-chuyen-nganh/bnnmt
+  - quan-ly-ngoai-thuong/giay-phep
+  - kiem-tra-chuyen-nganh/nhan-hang-hoa
+quan_he:
+  huong_dan:
+    - 41/2013/QH13
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=180383
+    truy_cap: '2026-12-28'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2015/06/21-tt-bnnptnt.signed.pdf
+    truy_cap: '2026-12-28'
+  - url: https://congbao.chinhphu.vn/van-ban/thong-tu-so-21-2015-tt-bnnptnt-13580.htm
+    truy_cap: '2026-12-28'
+toan_van:
+  - raw/download/datafiles.chinhphu.vn/21-2015-tt-bnnptnt.pdf
+  - raw/ocr/21-2015-tt-bnnptnt.ocr.txt
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=180383), congbao.chinhphu.vn (13580) và toàn văn PDF ký số bậc A (21-tt-bnnptnt.signed.pdf, 149 trang, SHA-256 9dfedd4bbe4ee065bc810ee0d6e32586d785806273632e15276edfd9901c1227; OCR raw/ocr/21-2015-tt-bnnptnt.ocr.txt): Bộ trưởng Cao Đức Phát ký ngày 08-06-2015; gồm 15 Chương, 85 Điều (hiệu lực từ 01-08-2015 theo Điều 84; thay thế TT 03/2013, 14/2013, 77/2009/TT-BNNPTNT... chưa nạp trong sổ). Trọng tâm XNK tại Chương V (Điều 39–41: điều kiện và Giấy phép NK/XK thuốc BVTV), Chương VI (Điều 42–48: kiểm tra nhà nước chất lượng thuốc BVTV nhập khẩu — chỉ thông quan khi có Thông báo kết quả KTNN đáp ứng yêu cầu), Chương VII (công bố hợp quy), Chương X (nhãn và Phiếu an toàn hóa chất MSDS tiếng Việt cho thuốc BVTV NK). Đã bị sửa đổi/bãi bỏ một phần bởi Điều 26 TT 12/2025/TT-BNNMT (01-07-2025) và Điều 20 TT 07/2026/TT-BNNMT (23-01-2026: bãi bỏ nhiều điều TTHC như Điều 15, 21, 30, 31, 35, 36, 61, 62 cùng 13 Phụ lục; rút ngắn thời hạn lấy mẫu kiểm tra chất lượng thuốc BVTV NK tại điểm a khoản 3 Điều 44 từ 02 ngày xuống 01 ngày làm việc); các chương lõi về XNK, KTCL và ghi nhãn vẫn còn hiệu lực nên ghi HET_HIEU_LUC_MOT_PHAN.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-28'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Phạm vi điều chỉnh Thông tư này quy định về quản lý thuốc bảo vệ thực vật bao gồm: đăng ký; khảo nghiệm; sản xuất, buôn bán; xuất khẩu, nhập khẩu; kiểm tra chất lượng; chứng nhận hợp quy và công bố hợp quy; bảo quản, vận chuyển; sử dụng; ghi nhãn; bao gói; quảng cáo; thu hồi, tiêu hủy thuốc bảo vệ thực vật ở Việt Nam.'
+      trang_pdf: 2
+    - dieu: 2
+      noi_dung: Điều 2. Đối tượng áp dụng Thông tư này áp dụng cho tổ chức, cá nhân trong nước và nước ngoài có hoạt động liên quan đến thuốc bảo vệ thực vật tại Việt Nam.
+      trang_pdf: 2
+    - dieu: 3
+      noi_dung: 'Điều 3. Giải thích từ ngữ Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau: 1. Khảo nghiệm hiệu lực sinh học là xác định hiệu lực phòng, trừ sinh vật gây hại hoặc điều hòa sinh trưởng đối với cây trồng (bao gồm cả sự an toàn đối với cây trồng).'
+      trang_pdf: 2
+    - dieu: 15
+      noi_dung: 'Điều 15. Hồ sơ, trình tự, thủ tục cấp lại Giấy chứng nhận đăng ký thuốc bảo vệ thực vật đối với trường hợp mắt, sai sót, hư hồng 1. Nộp hồ sơ Thực hiện theo quy định tại điểm a, b, khoản 1 Điều 10 của Thông tư này. Số lượng hồ sơ: 01 bản giấy. 2. Hồ sơ a) Đơn dé nghị cấp lại Giấy chứng nhận đăng ký thuốc bảo vệ thực vật theo mẫu quy định tại Phụ lục II ban hành kèm theo Thông tư này;'
+      trang_pdf: 10
+    - dieu: 26
+      noi_dung: Điều 26. Chi tiết điều kiện về nhà xưởng 1. Địa điểm a) Nhà xưởng được bố trí trong khu công nghiệp phải tuân thủ các quy định của khu công nghiệp; 16
+      trang_pdf: 16
+    - dieu: 37
+      noi_dung: 'Điều 37. Nội dung, chương trình bồi dưỡng chuyên môn, tập huấn an toàn hóa chat về thuộc bảo vệ thực vật 1. Nội dung bồi dưỡng, tập huấn bao gồm: a) Quy định quản lý thuốc bảo vệ thực vật, điều kiện sản xuất, buôn bán thuốc bảo vệ thực vật, quyền và nghĩa vụ của tổ chức cá nhân sản xuất, buôn bán thuốc bảo vệ thực vật;'
+      trang_pdf: 24
+    - dieu: 49
+      noi_dung: Điều 49. Yêu cầu công bố hợp quy Thuốc bảo vệ thực vật là hàng hóa thuộc Danh mục sản phẩm, hàng hóa nhóm 2 ban hành kèm theo Thông tư số 50/2010/ TT-BNNPTNT ngày 30 tháng § năm 2010 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn về sửa đổi, bd sung đanh mục sản phẩm, hàng hóa nhóm 2 ban hành kèm theo Thông tư số 50/2009/TT-BNNPTNT ngày 18/8/2009 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn, bắt buộc phải được công bố hợp quy trước
+      trang_pdf: 31
+    - dieu: 60
+      noi_dung: 'Điều 60. Nội dung quảng cáo thuốc bảo vệ thực vật 1. Quảng cáo thuốc bảo vệ thực vật bắt buộc phải có các nội dung sau trừ trường hợp quy định tại khoản 2 Điêu này: a) Tên thương phẩm, tên hoạt chất thuốc bảo vệ thực vật; b) Tính năng tác dụng và những điều lưu ý khi sử dụng, bảo quản thuốc bảo vệ thực vật; c) Tên, địa chỉ của tổ chức, cá nhân đăng ký, phân phối; d) Hướng dẫn sử dung;'
+      trang_pdf: 38
+    - dieu: 71
+      noi_dung: Điều 71. Cách ghỉ những nội dung bắt buộc trên nhãn thuốc bảo vệ thực vật 1. Tên thương phẩm „ Tên thương phẩm không được làm hiểu sai lệch về bản chất và công dụng của thuốc; không được vi phạm thuần phong mỹ tục truyền thống của Việt Nam; không trùng cách đọc hoặc cách việt với tên của lãnh tụ, anh hùng dân tộc, danh nhân, địa danh của Việt Nam hoặc nước ngoài, các loại thực phẩm, đô uông, dược phẩm.
+      trang_pdf: 43
+    - dieu: 83
+      noi_dung: Diéu 83. Quy dinh chuyén tiép 1. Thuốc bảo vệ thực vat đã có trong Danh mục nhưng không đáp ứng quy định tại điểm b khoản 5 Điều 5 Thông tư này được phép lưu hành tôi đa sau 05 năm kế từ ngày Thông tư này có hiệu lực.
+      trang_pdf: 52
+ghi_chu: 'Đóng thẻ [miss] #1445: văn bản nền tảng quy định thủ tục cấp Giấy phép NK, kiểm tra nhà nước về chất lượng (Điều 42–48), công bố hợp quy và ghi nhãn/MSDS thuốc BVTV tại Việt Nam.'
+tu_khoa:
+  - thuoc-bvtv
+  - giay-phep-nhap-khau
+  - kiem-tra-chat-luong
+  - nhan-hang-hoa
+  - msds

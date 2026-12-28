@@ -74,4 +74,5 @@ Thông tư này quy định chi tiết một số nội dung của Luật Thủy
 - [[concepts/kiem-tra-chuyen-nganh]]
 - [[concepts/thu-tuc-hai-quan-xnk]]
 - [[sources/01-2022-tt-bnnptnt|01/2022/TT-BNNPTNT]]
+- [[sources/05-2025-tt-bnnmt|05/2025/TT-BNNMT]] — Bãi bỏ Điều 2 từ `01/01/2026` theo điểm c khoản 3 Điều 40
 - [[sources/18-2017-qh14|18/2017/QH14]]
