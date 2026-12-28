@@ -1,6 +1,6 @@
 # Cây văn bản pháp luật XNK — 2026-12-28
 
-3732 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
+3746 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
 Sinh tự động từ `registry/` bằng `node tools/dung.mjs`. Đừng sửa tay file này — sửa `registry/` rồi chạy lại.
 
@@ -3510,7 +3510,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 
 ### Giấy phép, hạn ngạch, hàng cấm, tạm ngừng `quan-ly-ngoai-thuong/giay-phep`
 
-95 văn bản, 75 chưa hết hiệu lực.
+96 văn bản, 76 chưa hết hiệu lực.
 
 - 🔵 [16/2026/TT-BNG](../registry/van-ban/16-2026-tt-bng.yaml) — Quy định thủ tục cấp Giấy phép nhập cảnh thi thể, hài cốt, tro cốt về Việt Nam
 - 🔵 [194/2026/TT-BCA](../registry/van-ban/194-2026-tt-bca.yaml) — Ban hành quy chuẩn kỹ thuật quốc gia về an toàn trong sản xuất, kinh doanh, bảo quản, vận chuyển, sử dụng và tiêu hủy pháo hoa, pháo hoa nổ; danh mục pháo hoa, pháo hoa nổ
@@ -3570,6 +3570,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [QCVN 1:2023/BKHCN](../registry/van-ban/qcvn-1-2023-bkhcn.yaml) — Quy chuẩn kỹ thuật quốc gia về xăng, nhiên liệu điêzen và nhiên liệu sinh học (QCVN 01:2022/BKHCN và Sửa đổi 01:2026 QCVN 01:2022/BKHCN)
 - 🟢 [10/2022/TT-BTTTT](../registry/van-ban/10-2022-tt-btttt.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 13/2018/TT-BTTTT ngày 15/10/2018 của Bộ trưởng Bộ Thông tin và Truyền thông quy định Danh mục sản phẩm an toàn thông tin mạng nhập khẩu theo giấy phép và trình tự, thủ tục, hồ sơ cấp Giấy phép nhập khẩu sản phẩm an toàn thông tin mạng
 - ⚫ [22/2022/NĐ-CP](../registry/van-ban/22-2022-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 32/2012/NĐ-CP ngày 12 tháng 4 năm 2012 của Chính phủ về quản lý xuất khẩu, nhập khẩu văn hóa phẩm không nhằm mục đích kinh doanh _(hết hiệu lực 2023-01-01)_
+- 🟡 [08/2022/NĐ-CP](../registry/van-ban/08-2022-nd-cp.yaml) — Quy định chi tiết một số điều của Luật Bảo vệ môi trường
 - 🟡 [01/2022/TT-BTNMT](../registry/van-ban/01-2022-tt-btnmt.yaml) — Quy định chi tiết thi hành Luật Bảo vệ môi trường về ứng phó với biến đổi khí hậu
 - 🟡 [06/2022/NĐ-CP](../registry/van-ban/06-2022-nd-cp.yaml) — Quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn
 - 🟢 [125/2021/TT-BCA](../registry/van-ban/125-2021-tt-bca.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về an toàn trong sản xuất, kinh doanh, bảo quản, sử dụng và tiêu hủy pháo hoa, pháo hoa nổ; Danh mục pháo hoa, pháo hoa nổ; Danh mục chi tiết mã số HS pháo hoa, pháo hoa nổ _(hết hiệu lực 2027-06-22)_
@@ -3732,7 +3733,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Kiểm dịch động vật, thực vật, thuỷ sản, y tế `kiem-tra-chuyen-nganh/kiem-dich`
 
-65 văn bản, 51 chưa hết hiệu lực.
+67 văn bản, 53 chưa hết hiệu lực.
 
 - 🔵 [16/2026/TT-BNG](../registry/van-ban/16-2026-tt-bng.yaml) — Quy định thủ tục cấp Giấy phép nhập cảnh thi thể, hài cốt, tro cốt về Việt Nam
 - 🟢 [124/2026/VBHN-TT-BNNMT](../registry/van-ban/124-2026-vbhn-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật Quốc gia về Kiểm dịch và Bảo vệ thực vật
@@ -3748,7 +3749,9 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🟢 [910/2026/SPS-BNNMT](../registry/van-ban/910-2026-sps-bnnmt.yaml) — Văn phòng SPS Việt Nam thông tin quy định mới của Trung Quốc đối với doanh nghiệp xuất khẩu, nhập khẩu thực phẩm
 - 🟢 [100/2026/VBHN-TT-BNNMT](../registry/van-ban/100-2026-vbhn-tt-bnnmt.yaml) — Hợp nhất Thông tư ban hành Danh mục đối tượng kiểm dịch thực vật của nước Cộng hòa xã hội chủ nghĩa Việt Nam
 - 🟢 [99/2026/VBHN-TT-BNNMT](../registry/van-ban/99-2026-vbhn-tt-bnnmt.yaml) — Hợp nhất Thông tư quy định hồ sơ nghiệp vụ kiểm dịch thực vật
+- 🟢 [153/2026/VBHN-LQ-VPQH](../registry/van-ban/153-2026-vbhn-lq-vpqh.yaml) — Văn bản hợp nhất Luật Thú y
 - 🟢 [3445/QĐ-BNNMT](../registry/van-ban/3445-qd-bnnmt-2026.yaml) — Về việc công bố thủ tục hành chính được sửa đổi, bổ sung lĩnh vực trồng trọt và bảo vệ thực vật thuộc phạm vi chức năng quản lý của Bộ Nông nghiệp và Môi trường
+- 🔵 [21/2026/QH16](../registry/van-ban/21-2026-qh16.yaml) — Luật sửa đổi, bổ sung một số điều của 10 luật liên quan đến thủ tục hành chính, điều kiện kinh doanh trong lĩnh vực nông nghiệp và môi trường
 - 🟢 [67/2026/VBHN-BNNMT](../registry/van-ban/67-2026-vbhn-bnnmt.yaml) — Quy định về kiểm dịch động vật, sản phẩm động vật trên cạn _(hết hiệu lực 2027-01-01)_
 - 🟢 [165/2026/NĐ-CP](../registry/van-ban/165-2026-nd-cp.yaml) — Quy định chi tiết và hướng dẫn thi hành một số điều của Luật Phòng bệnh
 - 🟡 [20/2026/TT-BNNMT](../registry/van-ban/20-2026-tt-bnnmt.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 24/2022/TT-BNNPTNT ngày 30 tháng 12 năm 2022 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về cơ sở, vùng an toàn dịch bệnh động vật
@@ -4000,11 +4003,12 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 
 ### Danh mục thuộc Bộ Nông nghiệp và Môi trường `kiem-tra-chuyen-nganh/bnnmt`
 
-132 văn bản, 98 chưa hết hiệu lực.
+145 văn bản, 108 chưa hết hiệu lực.
 
 - 🟢 [213/2026/VBHN-LQ-VPQH](../registry/van-ban/213-2026-vbhn-lq-vpqh.yaml) — Luật Thủy sản (hợp nhất)
 - 🔵 [89/2026/TT-BNNMT](../registry/van-ban/89-2026-tt-bnnmt.yaml) — Quy định về quản lý thuốc thú y
 - 🟢 [125/2026/VBHN-TT-BNNMT](../registry/van-ban/125-2026-vbhn-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về keo dán gỗ
+- 🟢 [181/2026/VBHN-LQ-VPQH](../registry/van-ban/181-2026-vbhn-lq-vpqh.yaml) — Văn bản hợp nhất Luật Bảo vệ môi trường
 - 🟢 [124/2026/VBHN-TT-BNNMT](../registry/van-ban/124-2026-vbhn-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật Quốc gia về Kiểm dịch và Bảo vệ thực vật
 - 🟢 [123/2026/VBHN-TT-BNNMT](../registry/van-ban/123-2026-vbhn-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về bảo vệ và kiểm dịch thực vật
 - 🔵 [74/2026/TT-BNNMT](../registry/van-ban/74-2026-tt-bnnmt.yaml) — Ban hành Quy chuẩn kỹ thuật quốc gia về giám sát một số thông số chất lượng không khí bằng công nghệ viễn thám
@@ -4015,6 +4019,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🔵 [70/2026/TT-BNNMT](../registry/van-ban/70-2026-tt-bnnmt.yaml) — Quy định việc cập nhật, khai thác và quản lý cơ sở dữ liệu chuyên ngành thủy sản
 - 🟢 [116/2026/VBHN-TT-BNNMT](../registry/van-ban/116-2026-vbhn-tt-bnnmt.yaml) — Quy định về lưu mẫu giống cây trồng; kiểm định ruộng giống, lấy mẫu vật liệu nhân giống cây trồng; kiểm tra nhà nước về chất lượng giống cây trồng nhập khẩu
 - 🔵 [419/2026/NĐ-CP](../registry/van-ban/419-2026-nd-cp.yaml) — Quy định xử phạt vi phạm hành chính trong lĩnh vực khoáng sản
+- 🔵 [46/2026/QH16](../registry/van-ban/46-2026-qh16.yaml) — Luật sửa đổi, bổ sung một số điều của Luật Bảo vệ môi trường
 - 🔵 [52/2026/TT-BNNMT](../registry/van-ban/52-2026-tt-bnnmt.yaml) — Quy định về kiểm dịch động vật, sản phẩm động vật
 - 🟢 [412/2026/NĐ-CP](../registry/van-ban/412-2026-nd-cp.yaml) — Quy định về xử phạt vi phạm hành chính trong lĩnh vực bảo vệ môi trường
 - 🟢 [112/2026/VBHN-NĐ-BNNMT](../registry/van-ban/112-2026-vbhn-nd-bnnmt.yaml) — Văn bản hợp nhất Nghị định quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn
@@ -4022,13 +4027,17 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🟢 [396/2026/NĐ-CP](../registry/van-ban/396-2026-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 06/2022/NĐ-CP ngày 07 tháng 01 năm 2022 của Chính phủ quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn, được sửa đổi, bổ sung bởi Nghị định số 119/2025/NĐ-CP, Nghị định số 83/2026/NĐ-CP và Nghị định số 112/2026/NĐ-CP
 - 🟢 [44/2026/TT-BNNMT](../registry/van-ban/44-2026-tt-bnnmt.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 27/2026/TT-BNNMT ngày 30 tháng 6 năm 2026 của Bộ trưởng Bộ Nông nghiệp và Môi trường ban hành Danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao thuộc trách nhiệm quản lý của Bộ Nông nghiệp và Môi trường
 - 🟢 [91/2026/VBHN-TT-BNNMT](../registry/van-ban/91-2026-vbhn-tt-bnnmt.yaml) — Hợp nhất Thông tư ban hành Danh mục loài cây trồng biến đổi gen được phép khảo nghiệm đánh giá rủi ro đối với đa dạng sinh học và môi trường cho mục đích làm giống cây trồng ở Việt Nam
+- 🔵 [21/2026/QH16](../registry/van-ban/21-2026-qh16.yaml) — Luật sửa đổi, bổ sung một số điều của 10 luật liên quan đến thủ tục hành chính, điều kiện kinh doanh trong lĩnh vực nông nghiệp và môi trường
 - 🟢 [27/2026/TT-BNNMT](../registry/van-ban/27-2026-tt-bnnmt.yaml) — Ban hành Danh mục sản phẩm, hàng hóa có mức độ rủi ro trung bình, mức độ rủi ro cao thuộc trách nhiệm quản lý của Bộ Nông nghiệp và Môi trường
 - 🟢 [22/2026/TT-BNNMT](../registry/van-ban/22-2026-tt-bnnmt.yaml) — Sửa đổi, bổ sung một số Thông tư liên quan phân cấp, cắt giảm, đơn giản hóa thủ tục hành chính thuộc phạm vi quản lý nhà nước của Bộ Nông nghiệp và Môi trường
+- 🟢 [49/VBHN-BNNMT](../registry/van-ban/49-vbhn-bnnmt-2026.yaml) — Văn bản hợp nhất Nghị định quy định chi tiết một số điều của Luật Bảo vệ môi trường
 - 🟡 [20/2026/TT-BNNMT](../registry/van-ban/20-2026-tt-bnnmt.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 24/2022/TT-BNNPTNT ngày 30 tháng 12 năm 2022 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn quy định về cơ sở, vùng an toàn dịch bệnh động vật
+- 🟢 [110/2026/NĐ-CP](../registry/van-ban/110-2026-nd-cp.yaml) — Quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường về trách nhiệm tái chế sản phẩm, bao bì và trách nhiệm xử lý chất thải của nhà sản xuất, nhập khẩu
 - 🟢 [112/2026/NĐ-CP](../registry/van-ban/112-2026-nd-cp.yaml) — Về trao đổi quốc tế kết quả giảm nhẹ phát thải khí nhà kính và tín chỉ các-bon
 - 🟢 [83/2026/NĐ-CP](../registry/van-ban/83-2026-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 06/2022/NĐ-CP ngày 07 tháng 01 năm 2022 của Chính phủ quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn, được sửa đổi, bổ sung bởi Nghị định số 119/2025/NĐ-CP ngày 09 tháng 6 năm 2025 của Chính phủ
 - 🟢 [11/2026/TT-BNNMT](../registry/van-ban/11-2026-tt-bnnmt.yaml) — Quy định quản lý, vận hành Hệ thống đăng ký quốc gia về hạn ngạch phát thải khí nhà kính và tín chỉ các-bon
 - 🟢 [09/2026/TT-BNNMT](../registry/van-ban/09-2026-tt-bnnmt.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 02/2022/TT-BTNMT ngày 10 tháng 01 năm 2022 của Bộ trưởng Bộ Tài nguyên và Môi trường quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Thông tư số 07/2025/TT-BTNMT ngày 28 tháng 02 năm 2025 và Thông tư số 07/2025/TT-BNNMT ngày 16 tháng 6 năm 2025
+- 🟢 [48/2026/NĐ-CP](../registry/van-ban/48-2026-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 08/2022/NĐ-CP ngày 10 tháng 01 năm 2022 của Chính phủ quy định chi tiết một số điều của Luật Bảo vệ môi trường được sửa đổi, bổ sung bởi Nghị định số 05/2025/NĐ-CP
 - 🟢 [04/VBHN-BNNMT](../registry/van-ban/04-vbhn-bnnmt-2026.yaml) — Quy định về quản lý lâm sản; xử lý lâm sản, thủy sản là tài sản được xác lập quyền sở hữu toàn dân
 - 🟢 [41/2026/NĐ-CP](../registry/van-ban/41-2026-nd-cp.yaml) — Quy định chi tiết một số điều và biện pháp thi hành Luật Thủy sản
 - 🟢 [32/2026/NĐ-CP](../registry/van-ban/32-2026-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của các Nghị định trong lĩnh vực chăn nuôi và thú y
@@ -4053,6 +4062,9 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🟡 [136/2025/NĐ-CP](../registry/van-ban/136-2025-nd-cp.yaml) — Quy định phân quyền, phân cấp trong lĩnh vực nông nghiệp và môi trường
 - 🟢 [119/2025/NĐ-CP](../registry/van-ban/119-2025-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 06/2022/NĐ-CP ngày 07 tháng 01 năm 2022 của Chính phủ quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn
 - 🟢 [1340/BTNMT-KSONMT](../registry/van-ban/1340-btnmt-ksonmt-2025.yaml) — Về việc quy định về bảo vệ môi trường đối với hoạt động nhập khẩu máy kéo để sửa chữa
+- 🟡 [05/2025/NĐ-CP](../registry/van-ban/05-2025-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 08/2022/NĐ-CP ngày 10 tháng 01 năm 2022 của Chính phủ quy định chi tiết một số điều của Luật Bảo vệ môi trường
+- 🟢 [43/2024/TT-BTNMT](../registry/van-ban/43-2024-tt-btnmt.yaml) — Ban hành quy chuẩn kỹ thuật quốc gia về phế liệu nhập khẩu từ nước ngoài làm nguyên liệu sản xuất (QCVN 31, 65, 66:2024/BTNMT)
+- 🟢 [44/2024/TT-BTNMT](../registry/van-ban/44-2024-tt-btnmt.yaml) — Ban hành quy chuẩn kỹ thuật quốc gia về phế liệu nhập khẩu từ nước ngoài làm nguyên liệu sản xuất (QCVN 32, 33:2024/BTNMT)
 - ⚫ [13/2024/TT-BLĐTBXH](../registry/van-ban/13-2024-tt-bldtbxh.yaml) — Sửa đổi, bổ sung một số điều của Thông tư số 26/2018/TT-BLĐTBXH ngày 25 tháng 12 năm 2018 của Bộ trưởng Bộ Lao động - Thương binh và Xã hội quy định về quản lý chất lượng sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý nhà nước của Bộ Lao động - Thương binh và Xã hội _(hết hiệu lực 2026-07-28)_
 - 🟢 [18/2024/TT-BNNPTNT](../registry/van-ban/18-2024-tt-bnnptnt.yaml) — Danh mục thuốc thú y được phép lưu hành tại Việt Nam, Danh mục thuốc thú y cấm sử dụng tại Việt Nam và sửa đổi, bổ sung một số điều của Thông tư số 01/2024/TT-BNNPTNT ngày 02 tháng 02 năm 2024 của Bộ trưởng Bộ Nông nghiệp và Phát triển nông thôn ban hành bảng mã số HS đối với Danh mục hàng hóa thuộc thẩm quyền quản lý nhà nước của Bộ Nông nghiệp và Phát triển nông thôn và Danh mục hàng hóa xuất, nhập khẩu phải kiểm tra chuyên ngành trong lĩnh vực nông nghiệp và phát triển nông thôn
 - 🟢 [120/2024/NĐ-CP](../registry/van-ban/120-2024-nd-cp.yaml) — Sửa đổi, bổ sung một số điều của Nghị định số 102/2020/NĐ-CP ngày 01 tháng 9 năm 2020 của Chính phủ quy định Hệ thống bảo đảm gỗ hợp pháp Việt Nam
@@ -4075,6 +4087,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - ⚫ [45/2022/NĐ-CP](../registry/van-ban/45-2022-nd-cp.yaml) — Quy định về xử phạt vi phạm hành chính trong lĩnh vực bảo vệ môi trường _(hết hiệu lực 2026-11-14)_
 - 🟡 [01/2022/TT-BNNPTNT](../registry/van-ban/01-2022-tt-bnnptnt.yaml) — Sửa đổi, bổ sung một số Thông tư trong lĩnh vực thủy sản
 - 🟡 [02/2022/TT-BTNMT](../registry/van-ban/02-2022-tt-btnmt.yaml) — Quy định chi tiết thi hành một số điều của Luật Bảo vệ môi trường
+- 🟡 [08/2022/NĐ-CP](../registry/van-ban/08-2022-nd-cp.yaml) — Quy định chi tiết một số điều của Luật Bảo vệ môi trường
 - 🟡 [01/2022/TT-BTNMT](../registry/van-ban/01-2022-tt-btnmt.yaml) — Quy định chi tiết thi hành Luật Bảo vệ môi trường về ứng phó với biến đổi khí hậu
 - 🟡 [06/2022/NĐ-CP](../registry/van-ban/06-2022-nd-cp.yaml) — Quy định giảm nhẹ phát thải khí nhà kính và bảo vệ tầng ô-dôn
 - ⚫ [16/2021/TT-BNNPTNT](../registry/van-ban/16-2021-tt-bnnptnt.yaml) — Ban hành Danh mục sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý của Bộ Nông nghiệp và Phát triển nông thôn _(hết hiệu lực 2026-07-01)_
@@ -4090,6 +4103,7 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - ⚫ [29/2019/TT-BNN](../registry/van-ban/29-2019-tt-bnn.yaml) — Quy định xử lý động vật rừng là tang vật, vật chứng; động vật rừng do tổ chức, cá nhân tự nguyện giao nộp Nhà nước _(hết hiệu lực 2025-07-01)_
 - 🟡 [26/2019/TT-BNNPTNT](../registry/van-ban/26-2019-tt-bnnptnt.yaml) — Quy định về lưu mẫu giống cây trồng; kiểm định ruộng giống, lấy mẫu vật liệu nhân giống cây trồng; kiểm tra nhà nước về chất lượng giống cây trồng nhập khẩu
 - 🟢 [84/2019/NĐ-CP](../registry/van-ban/84-2019-nd-cp.yaml) — Quy định về quản lý phân bón
+- ⚫ [01/2019/TT-BTNMT](../registry/van-ban/01-2019-tt-btnmt.yaml) — Quy định ngưng hiệu lực thi hành một số quy định của Thông tư số 08/2018/TT-BTNMT ngày 14 tháng 9 năm 2018 và Thông tư số 09/2018/TT-BTNMT ngày 14 tháng 9 năm 2018 của Bộ trưởng Bộ Tài nguyên và Môi trường ban hành quy chuẩn kỹ thuật quốc gia về môi trường _(hết hiệu lực 2025-06-30)_
 - 🟢 [06/2019/NĐ-CP](../registry/van-ban/06-2019-nd-cp.yaml) — Về quản lý thực vật rừng, động vật rừng nguy cấp, quý, hiếm và thực thi Công ước về buôn bán quốc tế các loài động vật, thực vật hoang dã nguy cấp
 - 🟡 [39/2018/TT-BNNPTNT](../registry/van-ban/39-2018-tt-bnnptnt.yaml) — Hướng dẫn kiểm tra chất lượng, an toàn thực phẩm muối nhập khẩu thuộc trách nhiệm quản lý của Bộ Nông nghiệp và Phát triển nông thôn
 - ⚫ [26/2018/TT-BLĐTBXH](../registry/van-ban/26-2018-tt-bldtbxh.yaml) — Quy định về quản lý chất lượng sản phẩm, hàng hóa có khả năng gây mất an toàn thuộc trách nhiệm quản lý nhà nước của Bộ Lao động - Thương binh và Xã hội _(hết hiệu lực 2026-07-28)_
@@ -4102,6 +4116,8 @@ _Từ 01/7/2026 theo khung 3 mức rủi ro (NĐ 37/2026/NĐ-CP); mỗi bộ có
 - 🟢 [24/2018/TT-BNNPTNT](../registry/van-ban/24-2018-tt-bnnptnt.yaml) — Quy định việc cập nhật, khai thác và quản lý cơ sở dữ liệu quốc gia về thủy sản _(hết hiệu lực 2027-01-15)_
 - ⚫ [26/2018/TT-BNNPTNT](../registry/van-ban/26-2018-tt-bnnptnt.yaml) — Quy định về quản lý giống thủy sản, thức ăn thủy sản, sản phẩm xử lý môi trường nuôi trồng thủy sản _(hết hiệu lực 2026-03-09)_
 - 🟡 [123/2018/NĐ-CP](../registry/van-ban/123-2018-nd-cp.yaml) — Sửa đổi, bổ sung một số Nghị định quy định về điều kiện đầu tư, kinh doanh trong lĩnh vực nông nghiệp
+- ⚫ [08/2018/TT-BTNMT](../registry/van-ban/08-2018-tt-btnmt.yaml) — Ban hành quy chuẩn kỹ thuật quốc gia về môi trường (QCVN 31, 32, 33:2018/BTNMT đối với phế liệu sắt, thép, nhựa, giấy nhập khẩu) _(hết hiệu lực 2025-06-30)_
+- ⚫ [09/2018/TT-BTNMT](../registry/van-ban/09-2018-tt-btnmt.yaml) — Ban hành quy chuẩn kỹ thuật quốc gia về môi trường (QCVN 65, 66, 67:2018/BTNMT đối với phế liệu thủy tinh, kim loại màu, xỉ hạt lò cao nhập khẩu) _(hết hiệu lực 2025-06-30)_
 - 🟢 [06/2018/TT-BNNPTNT](../registry/van-ban/06-2018-tt-bnnptnt.yaml) — Sửa đổi Thông tư số 48/2012/TT-BNNPTNT ngày 26/9/2012 của Bộ Nông nghiệp và Phát triển nông thôn quy định về chứng nhận sản phẩm thủy sản, trồng trọt, chăn nuôi được sản xuất, sơ chế phù hợp với Quy trình thực hành sản xuất nông nghiệp tốt
 - 🟡 [04/2018/TT-BNNPTNT](../registry/van-ban/04-2018-tt-bnnptnt.yaml) — Quy định tiêu chí, trình tự, thủ tục công nhận tiến bộ kỹ thuật trong nông nghiệp
 - 🟢 [18/2017/QH14](../registry/van-ban/18-2017-qh14.yaml) — Luật Thủy sản
