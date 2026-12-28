@@ -13,6 +13,8 @@ nguon:
     truy_cap: '2026-12-21'
   - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2015/05/52-btc.signed.pdf
     truy_cap: '2026-12-21'
+  - url: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2015/4/11194/6937-1-2015547-548-522015tt-btcpdf
+    truy_cap: '2026-12-28'
 xac_minh:
   muc: NGUON_A
   pham_vi: 'Đối chiếu cổng Chính phủ (chinhphu.vn docid=179827), Cổng Pháp luật Quốc gia (phapluat.gov.vn/legal-documents/66580) và PDF ký số 52-btc.signed.pdf: ban hành 17-04-2015, hiệu lực 02-06-2015; đối chiếu nguồn A đang còn hiệu lực.'
@@ -20,3 +22,4 @@ xac_minh:
   ngay: '2026-12-21'
   boi: hitachi-agy@ozvietnam
 ghi_chu: 'Bổ sung sổ theo yêu cầu #1243 (lô 1).'
+toan_van: raw/download/congbaocdn.chinhphu.vn/52-2015-tt-btc.pdf

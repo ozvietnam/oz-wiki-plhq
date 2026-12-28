@@ -21,8 +21,8 @@ const MIN_KHOI_KY_TU = 40;
 const NGUONG_KY_TU_LOP_CHU = 50;
 const MAX_BUFFER = 64 * 1024 * 1024;
 
-const RE_CONG_BAO_HEADER_DAU = /^(?:[ \t]*\r?\n)*(?:[ \t]*\d{1,4}[ \t]*(?:\r?\n)+)?[ \t]*CÔNG BÁO\/Số[^\r\n]*(?:(?:\r?\n)+[ \t]*\d{1,4}[ \t]*(?=\r?\n|$))?/i;
-const RE_CONG_BAO_HEADER_LINE = /^(?:[ \t]*\d{1,4}[ \t]*(?:\r?\n)+)?[ \t]*CÔNG BÁO\/Số[^\r\n]*(?:(?:\r?\n)+[ \t]*\d{1,4}[ \t]*(?=\r?\n|$))?/gim;
+const RE_CONG_BAO_HEADER_DAU = /^(?:[ \t]*\r?\n)*(?:[ \t]*\d{1,4}[ \t]*(?:\r?\n)+){0,2}[ \t]*CÔNG BÁO\/Số[^\r\n]*(?:(?:\r?\n)+[ \t]*\d{1,4}[ \t]*(?=\r?\n|$)){0,2}/i;
+const RE_CONG_BAO_HEADER_LINE = /^(?:[ \t]*\d{1,4}[ \t]*(?:\r?\n)+){0,2}[ \t]*CÔNG BÁO\/Số[^\r\n]*(?:(?:\r?\n)+[ \t]*\d{1,4}[ \t]*(?=\r?\n|$)){0,2}/gim;
 const RE_CHU_KY_SO_LINE = /^(?:Ký bởi|Cơ quan|Ngày ký)\s*:/i;
 const RE_PHAN_LINE = /^\s*PHẦN\s+(?:THỨ\s+[A-ZĐÀ-Ỹ]+|[IVXLCDM]+)(?:\s*$|\s+[^.;])/u;
 const RE_CHUONG_LINE = /^\s*Chương\s+([IVXLCDM]+|\d+)(?:\s*$|\s+[A-ZĐÀ-Ỹ]|\s*[:.–-])/u;

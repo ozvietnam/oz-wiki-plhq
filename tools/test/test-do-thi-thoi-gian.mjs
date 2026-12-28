@@ -466,7 +466,7 @@ check(
 const tStartBuild = performance.now();
 const doThi = dungDoThiPlhq(so, ROOT, today);
 const buildMs = performance.now() - tStartBuild;
-const jsonSerialized = JSON.stringify(doThi, null, 1);
+const jsonSerialized = JSON.stringify(doThi) + '\n';
 const jsonSizeMb = Buffer.byteLength(jsonSerialized, 'utf8') / (1024 * 1024);
 
 // 18

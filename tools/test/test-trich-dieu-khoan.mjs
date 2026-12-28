@@ -128,6 +128,10 @@ test('tachTrang và boHeaderCongBao loại tiêu đề Công báo chuẩn xác',
   const crlfPage = '\r\n\r\n  32 \r\n\r\nCÔNG BÁO/Số 839 + 840/Ngày 21-7-2023\r\n\r\ntrong triển khai dự án.';
   assert.equal(boHeaderCongBao(crlfPage).trim(), 'trong triển khai dự án.');
 
+  // Số trang xếp 2 dòng liên tiếp (VD: 209/2025/NĐ-CP Công báo tr.9: "CÔNG BÁO/...\n\n9\n9") phải được xóa sạch cả 2 dòng
+  const stackedPage = 'CÔNG BÁO/Số 1043 + 1044/Ngày 06-8-2025\n\n9\n9\n\nphải trở về ngay nơi thường trú.';
+  assert.equal(boHeaderCongBao(stackedPage).trim(), 'phải trở về ngay nơi thường trú.');
+
   // Số đứng riêng không liền kề trước/sau CÔNG BÁO/Số phải được bảo toàn nguyên vẹn
   const standaloneNum = 'Khoản đóng góp năm\n2023\nvào ngân sách nhà nước.';
   assert.equal(boHeaderCongBao(standaloneNum), standaloneNum);

@@ -10,7 +10,7 @@ import { pathToFileURL } from 'node:url';
 import { napSo, ROOT } from './lib/registry.mjs';
 
 const RE_SHA256 = /^[0-9a-f]{64}$/i;
-const RE_CONG_BAO_HEADER = /^(?:[ \t]*\d{1,4}[ \t]*(?:\r?\n)+)?[ \t]*CÔNG BÁO\/Số[^\r\n]*(?:(?:\r?\n)+[ \t]*\d{1,4}[ \t]*(?=\r?\n|$))?/gim;
+const RE_CONG_BAO_HEADER = /^(?:[ \t]*\d{1,4}[ \t]*(?:\r?\n)+){0,2}[ \t]*CÔNG BÁO\/Số[^\r\n]*(?:(?:\r?\n)+[ \t]*\d{1,4}[ \t]*(?=\r?\n|$)){0,2}/gim;
 // Giữ tương thích lùi cho các tệp Công báo đã trích trên main trước khi gộp xóa số trang đứng trước CÔNG BÁO/Số.
 const RE_CONG_BAO_HEADER_CHI_DONG = /^\s*CÔNG BÁO\/Số[^\r\n]*(?:\r?\n+\s*\d{1,4}\s*(?=\r?\n|$))?/gim;
 const RE_CHU_KY_SO_KIEM_TRA = /^(?:Ký bởi|Cơ quan|Ngày ký)\s*:[^\r\n]*/gim;

@@ -232,7 +232,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   writeFileSync(join(outRoot, 'dist', 'thuc-the.json'), JSON.stringify(thucThe, null, 1) + '\n');
   console.log(`dist/thuc-the.json (${thucThe.thong_ke.tong_thuc_the} thực thể, ${thucThe.thong_ke.tong_diem_neo_dieu_khoan} điểm neo byte, chuẩn ${thucThe.chuan_thuc_the})`);
   const doThi = dungDoThiPlhq(so, inRoot, today, { dieuKhoan, thuTuc, xuatXuFta, pvtm, wikiIndex, cmMa });
-  writeFileSync(join(outRoot, 'dist', 'do-thi-plhq.json'), JSON.stringify(doThi, null, 1) + '\n');
+  writeFileSync(join(outRoot, 'dist', 'do-thi-plhq.json'), JSON.stringify(doThi) + '\n');
   console.log(`dist/do-thi-plhq.json (${doThi.thong_ke.tong_dinh} đỉnh, ${doThi.thong_ke.tong_canh} cạnh, chuẩn ${doThi.chuan_do_thi})`);
   const bangThayDoi = dungBangThayDoi({
     prevSnapshot,

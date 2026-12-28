@@ -659,7 +659,15 @@ check(
   && qCauEur1Cham.tang_khop === TANG_TIM_KIEM.KHOP_CHINH_XAC_NFC
   && qCauEur1Cham.ung_vien.some((u) => u.id === 'ct:eur-1')
   && qCauQcvnHaiCham.tang_khop === TANG_TIM_KIEM.KHOP_CHINH_XAC_NFC
-  && qCauQcvnHaiCham.ung_vien.some((u) => u.id === 'qc:qcvn-16-2023-bxd'),
+  && qCauQcvnHaiCham.ung_vien[0]?.id === 'qc:qcvn-16-2023-bxd',
+);
+
+const qQcvn01 = timThucThe3Tang(chiMuc3Tang, 'QCVN 1:2023/BKHCN');
+check(
+  '(36) Ưu tiên thực thể khớp đúng ma/id (QCVN 16:2023/BXD, QCVN 1:2023/BKHCN) lên trước thực thể chỉ dẫn chiếu van_ban_can_cu',
+  qQcvn.ung_vien[0]?.id === 'qc:qcvn-16-2023-bxd'
+  && (!byId.has('qc:qcvn-1-2023-bkhcn') || qQcvn01.ung_vien[0]?.id === 'qc:qcvn-1-2023-bkhcn'),
+  JSON.stringify({ qcvn16Top: qQcvn.ung_vien[0]?.id, qcvn01Top: qQcvn01.ung_vien[0]?.id }),
 );
 
 assert.equal(fail, 0, `Có ${fail} ca kiểm thử thất bại`);
