@@ -31,11 +31,34 @@ function check(name, cond, detail = '') {
 }
 
 // 1. Bộ 6 ca bẫy + thu thập đúng từng chế độ trên kho thật (`0` PII, không trộn TB-TCHQ vào quy phạm)
+//    Đồng thời kiểm tất định nhánh `sd:vb:...:p2` trên kho giả lập để không gãy test khi kho thật đóng Mũi A2.
 const bay6 = taoBoBaySoat16g();
 const tacDongRes = thuThapUngVienSoat16g(ROOT, { cheDo: 'tac-dong', baoGomBay: true, limit: 15 });
 const quyPhamFull = thuThapUngVienSoat16g(ROOT, { cheDo: 'quy-pham', baoGomBay: true, limit: 0 });
 const quyPhamUniqueIds = new Set(quyPhamFull.items.map((x) => x.id));
 const tbRes = thuThapUngVienSoat16g(ROOT, { cheDo: 'tb-noi-dung', baoGomBay: false, limit: 0 });
+const tmpSd = mkdtempSync(join(tmpdir(), 'test-sd-p2-'));
+let mockSdIds = [];
+try {
+  mkdirSync(join(tmpSd, 'registry', 'van-ban'), { recursive: true });
+  mkdirSync(join(tmpSd, 'data', 'dieu-khoan-day-du'), { recursive: true });
+  writeFileSync(join(tmpSd, 'registry', 'co-quan.yaml'), '- ma: BTC\n  ten: Bộ Tài chính\n', 'utf8');
+  writeFileSync(join(tmpSd, 'registry', 'nguon-uy-tin.yaml'), 'A:\n  - ten_mien: congbao.chinhphu.vn\n', 'utf8');
+  writeFileSync(join(tmpSd, 'registry', 'cay-xnk.yaml'), '- id: hai-quan\n  ten: Hải quan\n', 'utf8');
+  writeFileSync(
+    join(tmpSd, 'registry', 'van-ban', '01-2026-tt-btc.yaml'),
+    'so_hieu: "01/2026/TT-BTC"\nloai: THONG_TU\nten: "Mock 01/2026"\nco_quan: BTC\nngay_ban_hanh: "2026-01-01"\nhieu_luc_tu: "2026-02-01"\ntinh_trang: CON_HIEU_LUC\nnhanh:\n  - hai-quan\nnguon:\n  - url: https://congbao.chinhphu.vn/01-2026.pdf\nxac_minh:\n  muc: NGUON_A\n  dieu_khoan:\n    - dieu: 1\n      noi_dung: "Điều 1. Quy định gốc về kiểm tra chuyên ngành."\n',
+    'utf8',
+  );
+  writeFileSync(
+    join(tmpSd, 'registry', 'van-ban', '06-2026-tt-btc.yaml'),
+    'so_hieu: "06/2026/TT-BTC"\nloai: THONG_TU\nten: "Mock 06/2026"\nco_quan: BTC\nngay_ban_hanh: "2026-03-01"\nhieu_luc_tu: "2026-04-01"\ntinh_trang: CON_HIEU_LUC\nnhanh:\n  - hai-quan\nquan_he:\n  sua_doi:\n    - "01/2026/TT-BTC"\nnguon:\n  - url: https://congbao.chinhphu.vn/06-2026.pdf\nxac_minh:\n  muc: NGUON_A\n  dieu_khoan:\n    - dieu: 1\n      noi_dung: "Điều 1. Sửa đổi, bổ sung khoản 1 Điều 1 của Thông tư 01/2026/TT-BTC."\n    - dieu: 1\n      noi_dung: "Điều 1 (tiếp). Bãi bỏ và thay thế phụ lục kèm theo Thông tư 01/2026/TT-BTC."\n',
+    'utf8',
+  );
+  mockSdIds = thuThapUngVienSoat16g(tmpSd, { cheDo: 'sua-doi', baoGomBay: false }).items.map((x) => x.id);
+} finally {
+  rmSync(tmpSd, { recursive: true, force: true });
+}
 check(
   '1. Bộ 6 ca bẫy đủ loại & thu thập chuẩn theo chế độ trên kho thật (100% id duy nhất)',
   bay6.length === 6
@@ -45,11 +68,11 @@ check(
     && quyPhamFull.items.length > 2380
     && quyPhamUniqueIds.size === quyPhamFull.items.length
     && quyPhamUniqueIds.has('td:vb:186-2026-nd-cp:d:8:p2')
-    && quyPhamUniqueIds.has('sd:vb:41-2026-tt-bxd:d:18:k:2:p2')
+    && JSON.stringify(mockSdIds) === JSON.stringify(['sd:vb:06-2026-tt-btc:d:1', 'sd:vb:06-2026-tt-btc:d:1:p2'])
     && tbRes.items.length >= 900
     && new Set(tbRes.items.map((x) => x.id)).size === tbRes.items.length
     && tbRes.items.every((x) => x.loai_muc === 'tb_noi_dung'),
-  JSON.stringify({ bayLen: bay6.length, tacDongLen: tacDongRes.items.length, qpLen: quyPhamFull.items.length, qpUniq: quyPhamUniqueIds.size, tbLen: tbRes.items.length }),
+  JSON.stringify({ bayLen: bay6.length, tacDongLen: tacDongRes.items.length, qpLen: quyPhamFull.items.length, qpUniq: quyPhamUniqueIds.size, mockSdIds, tbLen: tbRes.items.length }),
 );
 
 // 2. Tham số CLI chuẩn `#68+` (gồm alias `--chi-kiem-bay`)
