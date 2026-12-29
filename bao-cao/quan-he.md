@@ -1,4 +1,4 @@
-# Quan hệ cũ – mới giữa các văn bản — 2026-12-28
+# Quan hệ cũ – mới giữa các văn bản — 2026-12-29
 
 Mũi tên đi từ văn bản MỚI tới văn bản bị tác động. Sinh tự động bằng `node tools/dung.mjs`.
 
@@ -750,8 +750,12 @@ flowchart LR
   n_154_2018_N__CP["154/2018/NĐ-CP<br/>hết hiệu lực một phần"]
   n_13_2022_N__CP["13/2022/NĐ-CP<br/>hết hiệu lực"]
   n_21_2017_TT_BCT["21/2017/TT-BCT<br/>còn hiệu lực"]
+  n_38_2026_VBHN_TT_BKHCN["38/2026/VBHN-TT-BKHCN<br/>còn hiệu lực"]
+  n_QCVN_1_2023_BKHCN["QCVN 1:2023/BKHCN<br/>còn hiệu lực"]
   n_08_2010_N__CP["08/2010/NĐ-CP<br/>hết hiệu lực"]
+  n_39_2026_VBHN_TT_BKHCN["39/2026/VBHN-TT-BKHCN<br/>còn hiệu lực"]
   n_396_2026_N__CP["396/2026/NĐ-CP<br/>còn hiệu lực"]
+  n_40_2026_VBHN_TT_BKHCN["40/2026/VBHN-TT-BKHCN<br/>còn hiệu lực"]
   n_41_2026_N__CP["41/2026/NĐ-CP<br/>còn hiệu lực"]
   n_10_2024_TT_BXD["10/2024/TT-BXD<br/>hết hiệu lực"]
   n_43_2024_TT_BTNMT["43/2024/TT-BTNMT<br/>còn hiệu lực"]
@@ -784,6 +788,8 @@ flowchart LR
   n_08_2017_TT_BNNPTNT["08/2017/TT-BNNPTNT<br/>còn hiệu lực"]
   n_65_2026_TT_BNNMT["65/2026/TT-BNNMT<br/>chưa có hiệu lực"]
   n_65_VBHN_BNNMT["65/VBHN-BNNMT<br/>còn hiệu lực"]
+  n_66_2026_TT_BYT["66/2026/TT-BYT<br/>chưa có hiệu lực"]
+  n_32_2025_TT_BYT["32/2025/TT-BYT<br/>còn hiệu lực"]
   n_67_2026_VBHN_BNNMT["67/2026/VBHN-BNNMT<br/>còn hiệu lực"]
   n_68_2026_TT_BNNMT["68/2026/TT-BNNMT<br/>chưa có hiệu lực"]
   n_69_2025_QH15["69/2025/QH15<br/>còn hiệu lực"]
@@ -794,6 +800,7 @@ flowchart LR
   n_187_2013_N__CP["187/2013/NĐ-CP<br/>hết hiệu lực"]
   n_78_2025_QH15["78/2025/QH15<br/>còn hiệu lực"]
   n_05_2007_QH12["05/2007/QH12<br/>còn hiệu lực"]
+  n_79_2026_TT_BKHCN["79/2026/TT-BKHCN<br/>chưa có hiệu lực"]
   n_79_2026_VBHN_N__BXD["79/2026/VBHN-NĐ-BXD<br/>còn hiệu lực"]
   n_161_2024_N__CP["161/2024/NĐ-CP<br/>hết hiệu lực một phần"]
   n_105_2025_N__CP["105/2025/NĐ-CP<br/>hết hiệu lực một phần"]
@@ -1173,10 +1180,14 @@ flowchart LR
   n_37_2026_N__CP -->|bãi bỏ từ 2026-01-23| n_43_2017_N__CP
   n_37_2026_N__CP -->|bãi bỏ từ 2026-01-23| n_111_2021_N__CP
   n_37_2026_TT_BCT -->|sửa đổi Ban hành Sửa đổi 01:2026 QCVN 01:2017/BCT về mức giới hạn Formaldehyt và Amin thơm trong sản phẩm dệt may từ 2026-07-01| n_21_2017_TT_BCT
+  n_38_2026_VBHN_TT_BKHCN -->|hợp nhất Hợp nhất Thông tư 16/2022/TT-BKHCN (ban hành QCVN 01:2022/BKHCN) và Sửa đổi 01:2026 (Thông tư 19/2026/TT-BKHCN)| n_QCVN_1_2023_BKHCN
   n_39_2017_N__CP -->|thay thế từ 2017-05-20| n_08_2010_N__CP
   n_39_2017_N__CP -->|bãi bỏ Điều 12, Điều 13 và Điều 14 từ 2017-05-20| n_66_2016_N__CP
+  n_39_2026_VBHN_TT_BKHCN -->|hợp nhất| n_04_2026_TT_BKHCN
   n_396_2026_N__CP -->|sửa đổi khoản 2 Điều 18, các khoản 6, 7, 8, 9 và bổ sung khoản 10 Điều 20, thay thế Mẫu số 01, 04A, 04G, 05, 06, 07A Phụ lục V từ 2026-12-12| n_06_2022_N__CP
   n_396_2026_N__CP -->|bãi bỏ khoản 3 Điều 20a; Mẫu số 11, Mẫu số 12 Phụ lục V từ 2026-12-12| n_06_2022_N__CP
+  n_40_2026_VBHN_TT_BKHCN -->|hợp nhất| n_09_2019_TT_BKHCN
+  n_40_2026_VBHN_TT_BKHCN -->|hợp nhất| n_04_2026_TT_BKHCN
   n_41_2016_TT_BTTTT -->|sửa đổi từ 2017-03-01| n_16_2015_TT_BTTTT
   n_41_2026_N__CP -->|bãi bỏ Chương IV, Phụ lục III từ 2026-01-25| n_136_2025_N__CP
   n_41_2026_N__CP -->|bãi bỏ Mục 3, Phụ lục II từ 2026-01-25| n_131_2025_N__CP
@@ -1239,6 +1250,8 @@ flowchart LR
   n_65_VBHN_BNNMT -->|hợp nhất| n_09_2025_TT_BNNMT
   n_65_VBHN_BNNMT -->|hợp nhất| n_20_2026_TT_BNNMT
   n_65_VBHN_BNNMT -->|hợp nhất| n_22_2026_TT_BNNMT
+  n_66_2026_TT_BYT -->|sửa đổi Sửa đổi, bổ sung Điều 4, 7, 8, 10, 11, khoản 3 Điều 12, Điều 14, 15, 16, 17, 18, 21, 25 và các Phụ lục I–IV (áp dụng dược điển cho thuốc cổ truyền, vị thuốc cổ truyền, dược liệu nhập khẩu; công bố tiêu chuẩn cơ sở; kiểm nghiệm 100% lô nhập khẩu từ cơ sở nước ngoài vi phạm) từ 2027-03-01| n_32_2025_TT_BYT
+  n_66_2026_TT_BYT -->|bãi bỏ khoản 3 Điều 5 Thông tư 32/2025/TT-BYT (quy định cập nhật tiêu chuẩn cơ sở khi có tiêu chuẩn quốc gia/dược điển mới) từ 2027-03-01| n_32_2025_TT_BYT
   n_67_2026_VBHN_BNNMT -->|hợp nhất Thông tư gốc quy định về kiểm dịch động vật, sản phẩm động vật trên cạn (ban hành và có hiệu lực từ ngày 01-01-2026; khoản 2 Điều 30 thay thế Thông tư 25/2016/TT-BNNPTNT và các Thông tư sửa đổi 35/2018/TT-BNNPTNT, 09/2022/TT-BNNPTNT, 04/2024/TT-BNNPTNT, 28/2025/TT-BNNMT) từ 2026-06-12| n_01_2026_TT_BNNMT
   n_67_2026_VBHN_BNNMT -->|hợp nhất Thông tư sửa đổi, bổ sung một số Thông tư liên quan phân cấp, cắt giảm, đơn giản hóa thủ tục hành chính thuộc phạm vi quản lý nhà nước của Bộ Nông nghiệp và Môi trường (ban hành và có hiệu lực từ ngày 19-05-2026; Điều 15 sửa đổi, bổ sung một số điều của Thông tư 01/2026/TT-BNNMT) từ 2026-06-12| n_22_2026_TT_BNNMT
   n_68_2026_TT_BNNMT -->|bãi bỏ khoản 1 Điều 4, Phụ lục IXA và một số cụm từ về thủy sản tại căn cứ ban hành, tên Thông tư, Điều 1, khoản 2/3/5 Điều 2, điểm a khoản 1 Điều 6, khoản 1 Điều 16, điểm b khoản 4 Điều 17, Phụ lục I, II, III, VII từ 2027-01-15| n_48_2012_TT_BNNPTNT
@@ -1256,6 +1269,8 @@ flowchart LR
   n_77_2016_N__CP -->|sửa đổi bổ sung Điều 12a quy định điều kiện kinh doanh phân bón từ 2016-07-01| n_108_2008_N__CP
   n_778_Q__BNN_TT -->|sửa đổi| n_26_2019_TT_BNNPTNT
   n_78_2025_QH15 -->|sửa đổi| n_05_2007_QH12
+  n_79_2026_TT_BKHCN -->|thay thế Toàn bộ Thông tư 22/2013/TT-BKHCN hết hiệu lực từ 01-06-2027 từ 2027-06-01| n_22_2013_TT_BKHCN
+  n_79_2026_TT_BKHCN -->|bãi bỏ Điều 1 Thông tư 04/2026/TT-BKHCN (sửa đổi Thông tư 22/2013/TT-BKHCN về đo lường trong kinh doanh vàng) hết hiệu lực từ 01-06-2027 từ 2027-06-01| n_04_2026_TT_BKHCN
   n_79_2026_VBHN_N__BXD -->|hợp nhất Nghị định gốc về danh mục hàng hóa nguy hiểm và vận chuyển hàng hóa nguy hiểm trên đường bộ (HL 01-01-2025) từ 2026-09-15| n_161_2024_N__CP
   n_79_2026_VBHN_N__BXD -->|hợp nhất Nghị định quy định chi tiết Luật PCCC và CNCH sửa đổi một số quy định vận chuyển hàng hóa nguy hiểm (HL 01-07-2025) từ 2026-09-15| n_105_2025_N__CP
   n_80_2026_VBHN_TT_BXD -->|hợp nhất Thông tư gốc quy định trình tự, thủ tục chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường xe cơ giới, xe máy chuyên dùng, phụ tùng xe cơ giới trong nhập khẩu (HL 01-01-2025) từ 2026-09-16| n_54_2024_TT_BGTVT
@@ -1523,6 +1538,7 @@ flowchart LR
   n_444_2026_N__CP["444/2026/NĐ-CP<br/>chưa có hiệu lực"]
   n_45_2023_TT_BCT["45/2023/TT-BCT<br/>còn hiệu lực"]
   n_23_2021_TT_BCT["23/2021/TT-BCT<br/>còn hiệu lực"]
+  n_457_2026_N__CP["457/2026/NĐ-CP<br/>chưa có hiệu lực"]
   n_48_2026_TT_BCT["48/2026/TT-BCT<br/>còn hiệu lực"]
   n_51_VBHN_BCT["51/VBHN-BCT<br/>còn hiệu lực"]
   n_22_2023_QH15["22/2023/QH15<br/>còn hiệu lực"]
@@ -1646,6 +1662,7 @@ flowchart LR
   n_444_2026_N__CP -->|thay thế toàn bộ từ 2027-02-01| n_98_2020_N__CP
   n_444_2026_N__CP -->|thay thế toàn bộ từ 2027-02-01| n_24_2025_N__CP
   n_45_2023_TT_BCT -->|sửa đổi từ 2024-02-15| n_23_2021_TT_BCT
+  n_457_2026_N__CP -->|bãi bỏ Điều 24 và Mục 3, 4, 5 Phụ lục VII (phân quyền, phân cấp thủ tục về vật liệu nổ công nghiệp và tiền chất thuốc nổ) từ 2027-03-01| n_146_2025_N__CP
   n_48_2026_TT_BCT -->|bãi bỏ từ 2026-09-05| n_12_2018_TT_BCT
   n_48_2026_TT_BCT -->|bãi bỏ khoản 1 Điều 1 và Phụ lục I (Phụ lục I còn thực hiện chuyển tiếp đến 31-12-2026 — Điều 21 khoản 3) từ 2026-09-05| n_08_2023_TT_BCT
   n_48_2026_TT_BCT -->|bãi bỏ Điều 3 và Phụ lục III từ 2026-09-05| n_41_2019_TT_BCT
