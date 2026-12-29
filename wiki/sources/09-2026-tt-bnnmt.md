@@ -34,7 +34,7 @@ raw_paths:
 | Mốc | Sự kiện |
 |---|---|
 | `29/01/2026` | Ban hành và có hiệu lực ngay (`Điều 28 khoản 1`); bãi bỏ thông tư ngày `16/06/2025` *(hết hiệu lực)* |
-| Hiện hành | Đang còn hiệu lực (`sua_doi` `02/2022/TT-BTNMT`, xem ánh xạ 68 mục trong `data/sua-doi-dieu/09-2026-tt-bnnmt.json`) |
+| Hiện hành | Đang còn hiệu lực (`sua_doi` `02/2022/TT-BTNMT`, xem ánh xạ `46` mục trong `data/sua-doi-dieu/09-2026-tt-bnnmt.json`) |
 
 ## Điểm nổi bật liên quan XNK & bộ máy (`Điều 1–28`)
 
