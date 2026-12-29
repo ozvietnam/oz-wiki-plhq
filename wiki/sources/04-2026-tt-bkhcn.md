@@ -94,7 +94,9 @@ Văn bản dài 11 trang PDF, bố cục gồm **6 Điều**:
 - [[sources/78-2025-qh15]] — Luật sửa đổi Luật Chất lượng sản phẩm, hàng hóa năm 2025.
 - [[sources/22-2026-nd-cp]] — Nghị định quy định chi tiết Luật Tiêu chuẩn và Quy chuẩn kỹ thuật.
 - [[sources/37-2026-nd-cp]] — Nghị định quy định chi tiết Luật Chất lượng sản phẩm, hàng hóa.
-- [[sources/09-2019-tt-bkhcn]] — Thông tư ban hành QCVN 3:2019/BKHCN về an toàn đồ chơi trẻ em được sửa đổi tại Điều 3.
+- [[sources/09-2019-tt-bkhcn]] — Thông tư ban hành QCVN 3:2019/BKHCN về an toàn đồ chơi trẻ em được sửa đổi tại Điều 3 (đã hợp nhất tại [[sources/40-2026-vbhn-tt-bkhcn]]).
+- [[sources/39-2026-vbhn-tt-bkhcn]] — Văn bản hợp nhất `QCVN 25:2025/BKHCN` (bao gồm Điều 5 bãi bỏ điểm `5.3`).
+- [[sources/79-2026-tt-bkhcn]] — Bãi bỏ Điều 1 `04/2026/TT-BKHCN` kể từ `01/06/2027` cùng với `22/2013/TT-BKHCN`.
 
 ---
 

@@ -124,7 +124,7 @@ Quy chuẩn hiện **đang còn hiệu lực (`CON_HIEU_LUC`)** và đã đượ
 
 ## Open questions
 
-- Toàn văn bản **Sửa đổi 01:2026 QCVN 01:2022/BKHCN** kèm `19-2026-tt-bkhcn` đã đối chiếu tóm tắt qua `xac_minh.pham_vi` trong sổ đăng ký (công bố trên `vanban.chinhphu.vn`), nhưng tệp PDF riêng (`19-bkhcn.pdf`) chưa được lưu kèm vào `raw/download/` để trích xuất nguyên văn chi tiết toàn bộ các bảng sửa đổi năm 2026.
+- Toàn văn hợp nhất hiện hành của `QCVN 01:2022/BKHCN` kèm `19/2026/TT-BKHCN` (Sửa đổi `01:2026`) đã được nạp trọn vẹn tại [[sources/38-2026-vbhn-tt-bkhcn|Văn bản hợp nhất 38/2026/VBHN-TT-BKHCN]] (`24/12/2026`, `24` trang PDF lớp chữ) cùng [[sources/37-2026-vbhn-tt-bkhcn|37/2026/VBHN-TT-BKHCN]] về đo lường, chất lượng xăng dầu nhập khẩu.
 
 ## Notes
 

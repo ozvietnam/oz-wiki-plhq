@@ -1,0 +1,90 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 66/2026/TT-BYT
+loai: THONG_TU
+ten: Sửa đổi, bổ sung một số điều của Thông tư số 32/2025/TT-BYT ngày 01 tháng 7 năm 2025 của Bộ trưởng Bộ Y tế quy định quản lý về chất lượng thuốc cổ truyền, vị thuốc cổ truyền, dược liệu
+co_quan: BYT
+ngay_ban_hanh: '2026-12-25'
+hieu_luc_tu: '2027-03-01'
+tinh_trang: CHUA_CO_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/byt
+quan_he:
+  huong_dan:
+    - 105/2016/QH13
+    - 44/2024/QH15
+    - 163/2025/NĐ-CP
+    - 05/2007/QH12
+    - 78/2025/QH15
+    - 37/2026/NĐ-CP
+    - 313/2026/NĐ-CP
+  sua_doi:
+    - so_hieu: 32/2025/TT-BYT
+      pham_vi: Sửa đổi, bổ sung Điều 4, 7, 8, 10, 11, khoản 3 Điều 12, Điều 14, 15, 16, 17, 18, 21, 25 và các Phụ lục I–IV (áp dụng dược điển cho thuốc cổ truyền, vị thuốc cổ truyền, dược liệu nhập khẩu; công bố tiêu chuẩn cơ sở; kiểm nghiệm 100% lô nhập khẩu từ cơ sở nước ngoài vi phạm)
+      tu_ngay: '2027-03-01'
+      can_cu: Điều 1–14 và Điều 15 khoản 1 Thông tư 66/2026/TT-BYT
+  bai_bo:
+    - so_hieu: 32/2025/TT-BYT
+      pham_vi: khoản 3 Điều 5 Thông tư 32/2025/TT-BYT (quy định cập nhật tiêu chuẩn cơ sở khi có tiêu chuẩn quốc gia/dược điển mới)
+      tu_ngay: '2027-03-01'
+      can_cu: Điều 15 khoản 2 Thông tư 66/2026/TT-BYT
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220886
+    truy_cap: '2026-12-29'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/66-byt.signed.pdf
+    truy_cap: '2026-12-29'
+toan_van: raw/download/datafiles.chinhphu.vn/66-2026-tt-byt.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=220886) và toàn văn PDF lớp chữ ký số bậc A (66-byt.signed.pdf, 23 trang, 69421 ký tự; kèm 4 tệp phụ lục mẫu biểu không mã HS 2.2–2.5): Thứ trưởng Thường trực Vũ Mạnh Hà ký ngày 25-12-2026; gồm 17 Điều; có hiệu lực thi hành từ ngày 01-03-2027 (khoản 1 Điều 15), nên trạng thái hiện tại là CHUA_CO_HIEU_LUC. Sửa đổi, bổ sung nhiều điều cốt lõi của TT 32/2025/TT-BYT: bổ sung căn cứ Luật 54/2026/QH16 và NĐ 37/2026/NĐ-CP; quy định chi tiết áp dụng Dược điển Việt Nam, 05 Dược điển tham chiếu (Anh, Châu Âu, Hoa Kỳ, Nhật Bản, Trung Quốc) và Dược điển nước xuất khẩu đối với thuốc cổ truyền, vị thuốc cổ truyền, dược liệu nhập khẩu (Điều 1); cơ chế công bố tiêu chuẩn áp dụng theo Đ25 NĐ 22/2026/NĐ-CP và TT 13/2026/TT-BKHCN; kiểm nghiệm 100% lô nhập khẩu từ cơ sở nước ngoài vi phạm (Điều 4–5); giữ yêu cầu Giấy C/O từng lô cho dược liệu nhập khẩu tại khoản 3 Điều 12 (Điều 6).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-29'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Sửa đổi, bổ sung Điều 4 “Điều 4. Áp dụng dược điển 1. Cơ sở kinh doanh dược, cơ sở khám bệnh, chữa bệnh được áp dụng dược điển Việt Nam hoặc một trong các dược điển tham chiếu quy định tại khoản 2 Điều này hoặc dược điển nước xuất khẩu quy định tại khoản 3 Điều này. 2. Áp dụng Dược điển Anh, Châu Âu, Hoa Kỳ, Nhật Bản và Trung Quốc để tham chiếu trong quản lý chất lượng thuốc cổ truyền, vị thuốc cổ truyền, dược liệu.
+      trang_pdf: 1
+      sha256_pdf: 8c6ccc1f73ad1253e8df4f6209b4b2357d2f3283b739515cfd09b3429a6d65b2
+    - dieu: 2
+      noi_dung: Điều 2. Sửa đổi, bổ sung Điều 7 “Điều 7. Đối tượng công bố tiêu chuẩn chất lượng vị thuốc cổ truyền, dược liệu 1. Vị thuốc cổ truyền, dược liệu phải công bố tiêu chuẩn chất lượng trước khi lưu hành tại Việt Nam, trừ trường hợp đã được cấp Giấy đăng ký lưu hành tại Việt Nam. 2. Cơ sở công bố tiêu chuẩn chất lượng vị thuốc cổ truyền, dược liệu là cơ sở kinh doanh vị thuốc cổ truyền, dược liệu tại Việt Nam.
+      trang_pdf: 3
+      sha256_pdf: 8c6ccc1f73ad1253e8df4f6209b4b2357d2f3283b739515cfd09b3429a6d65b2
+    - dieu: 3
+      noi_dung: Điều 3. Sửa đổi, bổ sung Điều 8 “Điều 8. Trình tự công bố tiêu chuẩn chất lượng vị thuốc cổ truyền, dược liệu 1. Vị thuốc cổ truyền, dược liệu có chuyên luận chất lượng trong dược điển Việt Nam hoặc dược điển tham chiếu hoặc dược điển nước xuất khẩu mà cơ sở kinh doanh dược công bố áp dụng tiêu chuẩn chất lượng theo một trong các dược điển đó thì thực hiện công bố tiêu chuẩn áp dụng theo quy định tại Điều 25 Nghị định số 22/2026/NĐ-CP của Chính
+      trang_pdf: 3
+      sha256_pdf: 8c6ccc1f73ad1253e8df4f6209b4b2357d2f3283b739515cfd09b3429a6d65b2
+    - dieu: 6
+      noi_dung: 'Điều 6. Sửa đổi, bổ sung khoản 3 Điều 12 “3. Tài liệu chứng minh nguồn gốc, xuất xứ của dược liệu: a) Đối với dược liệu nhập khẩu là giấy chứng nhận nguồn gốc, xuất xứ của từng lô dược liệu (Giấy C/O) do cơ quan nhà nước có thẩm quyền của nước xuất khẩu cấp;'
+      trang_pdf: 5
+      sha256_pdf: 8c6ccc1f73ad1253e8df4f6209b4b2357d2f3283b739515cfd09b3429a6d65b2
+    - dieu: 7
+      noi_dung: 'Điều 7. Sửa đổi, bổ sung một số khoản của Điều 14 1. Sửa đổi, bổ sung điểm b khoản 1 như sau: “b) Hình thức thu hồi vị thuốc cổ truyền, dược liệu theo quy định tại khoản 1 Điều 99 Nghị định số 163/2025/NĐ-CP.” 2. Sửa đổi, bổ sung điểm b khoản 2 như sau: “b) Phạm vi thu hồi vị thuốc cổ truyền, dược liệu quy định tại khoản 2 Điều 99 và thời gian yêu cầu thu hồi vị thuốc cổ truyền, dược liệu quy định tại điểm c khoản 2 Điều 100 Nghị định số'
+      trang_pdf: 5
+      sha256_pdf: 8c6ccc1f73ad1253e8df4f6209b4b2357d2f3283b739515cfd09b3429a6d65b2
+    - dieu: 9
+      noi_dung: 'Điều 9. Sửa đổi, bổ sung Điều 16 “Điều 16. Quy trình thu hồi thuốc cổ truyền theo hình thức tự nguyện 1. Trường hợp thu hồi theo hình thức tự nguyện: a) Cơ sở kinh doanh tự phát hiện, kết luận thuốc cổ truyền vi phạm hoặc có dấu hiệu vi phạm không bảo đảm chất lượng, an toàn, hiệu quả điều trị của thuốc; b) Cơ sở kinh doanh thu hồi thuốc cổ truyền vì lý do thương mại;'
+      trang_pdf: 9
+      sha256_pdf: 8c6ccc1f73ad1253e8df4f6209b4b2357d2f3283b739515cfd09b3429a6d65b2
+    - dieu: 10
+      noi_dung: 'Điều 10. Sửa đổi, bổ sung Điều 17 “Điều 17. Xử lý thuốc cổ truyền không đạt tiêu chuẩn chất lượng do cơ sở kiểm nghiệm nhà nước thông báo 1. Trường hợp mẫu thuốc cổ truyền vi phạm do cơ sở kiểm nghiệm lấy tại cơ sở bán lẻ hoặc cơ sở khám bệnh, chữa bệnh cấp ban đầu (sau đây gọi chung là cơ sở bán lẻ): a) Trong thời hạn 24 giờ, kể từ thời điểm nhận được Phiếu kiểm nghiệm hoặc Phiếu phân tích do cơ sở kiểm nghiệm gửi tới, cơ quan chuyên môn về y'
+      trang_pdf: 10
+      sha256_pdf: 8c6ccc1f73ad1253e8df4f6209b4b2357d2f3283b739515cfd09b3429a6d65b2
+    - dieu: 12
+      noi_dung: 'Điều 12. Sửa đổi, bổ sung Điều 21 “Điều 21. Quy định về kiểm tra, khảo sát chất lượng thuốc cổ truyền, vị thuốc cổ truyền, dược liệu của cơ quan kiểm tra chất lượng nhà nước và quy định về bảo đảm chất lượng thuốc cổ truyền, vị thuốc cổ truyền, dược liệu trong sản xuất, nhập khẩu, xuất khẩu, lưu thông trên thị trường và sử dụng 1. Cơ quan kiểm tra chất lượng thuốc cổ truyền, vị thuốc cổ truyền, dược liệu: a) Cơ quan kiểm tra chất lượng thuốc cổ'
+      trang_pdf: 17
+      sha256_pdf: 8c6ccc1f73ad1253e8df4f6209b4b2357d2f3283b739515cfd09b3429a6d65b2
+    - dieu: 13
+      noi_dung: 'Điều 13. Sửa đổi, bổ sung một số khoản của Điều 25 1. Sửa đổi, bổ sung điểm d khoản 1 như sau: “d) Chủ trì hoặc phối hợp thực hiện chức năng kiểm tra nhà nước, kiểm tra và xử lý vi phạm pháp luật về chất lượng thuốc cổ truyền, vị thuốc cổ truyền, dược liệu theo thẩm quyền;” 2. Sửa đổi, bổ sung khoản 2 như sau: “2.'
+      trang_pdf: 19
+      sha256_pdf: 8c6ccc1f73ad1253e8df4f6209b4b2357d2f3283b739515cfd09b3429a6d65b2
+    - dieu: 16
+      noi_dung: Điều 16. Điều khoản chuyển tiếp 1. Hồ sơ công bố tiêu chuẩn chất lượng vị thuốc cổ truyền, dược liệu đã nộp trước ngày Thông tư này có hiệu lực thì tiếp tục thực hiện theo Thông tư số 32/2025/TT-BYT. 2. Vị thuốc cổ truyền, dược liệu đã được công bố tiêu chuẩn chất lượng trước ngày Thông tư này có hiệu lực được tiếp tục sản xuất và lưu hành theo số công bố đã được cấp.
+      trang_pdf: 22
+      sha256_pdf: 8c6ccc1f73ad1253e8df4f6209b4b2357d2f3283b739515cfd09b3429a6d65b2
+ghi_chu: 'Nạp từ Radar #1458 (28/12). Hiệu lực từ 01/03/2027 (CHUA_CO_HIEU_LUC); từ 01/03/2027 sửa đổi 32/2025/TT-BYT và bãi bỏ khoản 3 Điều 5 TT 32/2025/TT-BYT; chuyển tiếp 02 năm cập nhật tiêu chuẩn dược điển theo Điều 16.'
+tu_khoa:
+  - duoc-lieu
+  - thuoc-co-truyen
+  - duoc-dien
+  - kiem-tra-chat-luong
+  - byt
+  - radar-1458

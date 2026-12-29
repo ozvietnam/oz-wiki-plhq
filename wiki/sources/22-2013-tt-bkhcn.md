@@ -47,3 +47,4 @@ raw_paths:
 ## Văn bản liên quan
 
 - [[sources/04-2026-tt-bkhcn]] — Thông tư `04/2026/TT-BKHCN` (hiệu lực `15/04/2026`), Điều 1 sửa đổi khoản 1 và khoản 3 Điều 4 Thông tư `22/2013/TT-BKHCN`.
+- [[sources/79-2026-tt-bkhcn]] — Thông tư `79/2026/TT-BKHCN` (`CHUA_CO_HIEU_LUC` đến trước `01/06/2027`): sẽ **thay thế toàn bộ `22/2013/TT-BKHCN`** và mở rộng sang vàng miếng, vàng nguyên liệu nhập khẩu kể từ `01/06/2027`.
