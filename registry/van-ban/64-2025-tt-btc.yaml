@@ -1,0 +1,34 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 64/2025/TT-BTC
+loai: THONG_TU
+ten: Quy định mức thu, miễn một số khoản phí, lệ phí nhằm hỗ trợ cho doanh nghiệp, người dân
+co_quan: BTC
+ngay_ban_hanh: '2025-06-30'
+hieu_luc_tu: '2025-07-01'
+het_hieu_luc_tu: '2027-01-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - thue/luat-thue
+  - hai-quan/thu-tuc
+  - kiem-tra-chuyen-nganh/kiem-dich
+  - kiem-tra-chuyen-nganh/an-toan-thuc-pham
+nguon:
+  - url: https://chinhphu.vn/?pageid=27160&docid=214418
+    truy_cap: '2026-12-30'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/64-btc.pdf
+    truy_cap: '2026-12-30'
+toan_van: raw/download/datafiles.chinhphu.vn/64-2025-tt-btc.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu trang chinhphu.vn (docid=214418) và toàn văn 15 trang ảnh PDF ký số nguồn bậc A (datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/64-btc.pdf, Bộ Tài chính ký 30/06/2025 21:34:55, Thứ trưởng Cao Anh Tuấn ký, SHA-256 ecccfec966608db13a45b6a2efd371f7067ce1076eb3f87360606bb4fb1e22f0): 4 Điều + Biểu 46 nhóm phí, lệ phí giảm bằng 50% mức thu gốc (gồm dịch vụ công trực tuyến); Điều 4 khoản 1 hiệu lực từ 01/07/2025 đến hết 31/12/2026; Điều 1 khoản 2 quy định từ ngày 01/01/2027 quay lại thực hiện theo các Thông tư gốc và văn bản sửa đổi, bổ sung hoặc thay thế (nếu có). Các mục sát XNK gồm STT 4 (phí hải quan và lệ phí ra vào cảng hàng không chuyến bay nước ngoài — TT 194/2016), STT 21 (lệ phí cấp GCN kiểm dịch động vật/SPĐV/thủy sản NK, TNTX, quá cảnh, chuyển cửa khẩu & lâm sàng gia cầm — TT 101/2020), STT 25 (phí ATTP — TT 67/2021), STT 30 (lệ phí GCN kiểm định ATKT&BVMT xe cơ giới/xe máy chuyên dùng — TT 36/2022 sửa TT 199/2016), STT 37 (lệ phí hàng hóa, phương tiện quá cảnh — TT 14/2021), STT 38 (phí C/O — TT 36/2023).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-30'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Đáp ứng nhu cầu tra cứu thực tế (#1472). Văn bản có thời hạn đến hết ngày 31/12/2026 (het_hieu_luc_tu: 2027-01-01): từ 01/01/2027 cả 46 nhóm phí, lệ phí quay về 100% mức thu gốc nếu chưa có thông tư gia hạn mới. Chưa trích raw/ocr do bản PDF gốc dạng ảnh scan (đã đọc kiểm trực tiếp toàn bộ 15 trang ảnh PDF nguồn A).'
+tu_khoa:
+  - giam-phi-le-phi
+  - 50-phan-tram
+  - vach-da-31-12-2026
+  - phi-co
+  - phi-thu-y
+  - qua-canh
