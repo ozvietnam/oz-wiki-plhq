@@ -50,7 +50,7 @@ raw_paths:
 ## Nội dung trọng tâm cho Nhập khẩu & Lưu thông vàng
 
 1. **Ngưỡng hàm lượng vàng miếng, vàng nguyên liệu nhập khẩu (Điều 7):**
-   - **Vàng miếng nhập khẩu, vàng nguyên liệu nhập khẩu** phải có hàm lượng vàng **từ `99,5 %` trở lên** (khoản 1 Điều 7), phân hạng theo độ tinh khiết/hàm lượng thực tế và tuân thủ giới hạn sai số thử nghiệm theo Bảng 4 Phụ lục I (`±0,1 %` với `>= 99,9 %`; `±0,2 %` với `80,0–99,9 %`; `±0,5 %` dưới `80,0 %`).
+   - **Vàng miếng nhập khẩu, vàng nguyên liệu nhập khẩu** phải có hàm lượng vàng **từ `99,5 %` trở lên** (khoản 1 Điều 7), phân hạng theo độ tinh khiết/hàm lượng thực tế và tuân thủ giới hạn sai số thử nghiệm theo Bảng 4 Phụ lục I (`±0,1 %` với `>= 99,9 %`; `±0,2 %` với `80,0–99,9 %`; `±0,3 %` dưới `80,0 %`).
 2. **Yêu cầu nhãn hàng hóa & hồ sơ lô vàng nguyên liệu nhập khẩu (Điều 8–10 & Phụ lục II):**
    - Trước khi đưa ra lưu thông, tổ chức/cá nhân **nhập khẩu** tự công bố tiêu chuẩn áp dụng trên hàng hóa, bao bì, nhãn hoặc tài liệu kèm theo (Điều 8).
    - **Vàng nguyên liệu nhập khẩu (Điều 10 khoản 3):** Nhãn vật lý hoặc nhãn điện tử (theo [[sources/37-2026-nd-cp]]) thể hiện theo **từng lô hàng có cùng tờ khai hải quan, nhà sản xuất, tên gọi, xuất xứ và hàm lượng vàng** (`Tên hàng hóa`, tổ chức chịu trách nhiệm, `xuất xứ hàng hóa`, `hàm lượng vàng/độ tinh khiết`, `khối lượng vàng`, cảnh báo nếu có), gắn nhận diện liên kết hồ sơ tờ khai hải quan để truy xuất nguồn gốc.
