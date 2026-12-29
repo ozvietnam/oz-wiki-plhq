@@ -84,6 +84,8 @@ related_concepts:
 - [[sources/36-2026-tt-bkhcn]] — văn bản chính
 - [[sources/36-2026-tt-bkhcn-pl1]] — Phụ lục I (rủi ro cao: `155` dòng / `116` mã HS duy nhất)
 - [[sources/37-2026-nd-cp]] — Nghị định 37/2026/NĐ-CP
+- [[sources/39-2026-vbhn-tt-bkhcn]] — Hợp nhất `QCVN 25:2025/BKHCN` (thiết bị điện gia dụng Mục I.10 áp dụng bắt buộc từ `01/04/2027`)
+- [[sources/38-2026-vbhn-tt-bkhcn]] — Hợp nhất `QCVN 01:2022/BKHCN` (etanol nhiên liệu Mục I.1)
 
 ## Notes
 

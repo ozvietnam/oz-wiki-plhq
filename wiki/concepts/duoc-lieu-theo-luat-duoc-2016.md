@@ -66,6 +66,7 @@ Khi nhập khẩu một sản phẩm có nguồn gốc thực vật/động vậ
 - **Điều 2 khoản 9 Luật 105/2016/QH13** (sửa bởi 44/2024): Vị thuốc cổ truyền
 - **Dược điển Việt Nam V** (2024): Tiêu chuẩn chất lượng dược liệu
 - **TT 19/2024/TT-BYT** (sửa bởi 31/2025/TT-BYT): Danh mục TTBYT XNK
+- [[sources/32-2025-tt-byt]] & [[sources/66-2026-tt-byt]] (`CHUA_CO_HIEU_LUC` đến trước `01/03/2027`): Quản lý chất lượng, Dược điển và `Giấy C/O` từng lô dược liệu nhập khẩu
 
 ## Related concepts
 

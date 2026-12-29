@@ -1,0 +1,77 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 37/2026/VBHN-TT-BKHCN
+so_hieu_khac:
+  - 37/VBHN-BKHCN
+  - 15/2015/TT-BKHCN
+loai: VAN_BAN_HOP_NHAT
+ten: Hợp nhất Thông tư Quy định về đo lường, chất lượng trong kinh doanh xăng dầu
+co_quan: BKHCN
+ngay_ban_hanh: '2026-12-24'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bkhcn
+quan_he:
+  huong_dan:
+    - 83/2014/NĐ-CP
+    - 95/2021/NĐ-CP
+    - 80/2023/NĐ-CP
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220889
+    truy_cap: '2026-12-29'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/37-vbhn-bkhcn.signed.pdf
+    truy_cap: '2026-12-29'
+toan_van: raw/download/datafiles.chinhphu.vn/37-2026-vbhn-tt-bkhcn.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=220889) và toàn văn PDF lớp chữ ký số bậc A (37-vbhn-bkhcn.signed.pdf, 33 trang, 97623 ký tự): Bộ trưởng Bộ KH&CN Vũ Hải Quân ký xác thực hợp nhất ngày 24-12-2026, hợp nhất Thông tư 15/2015/TT-BKHCN ngày 25-08-2015 (hiệu lực từ 01-04-2016) với các Thông tư sửa đổi 08/2018/TT-BKHCN (01-07-2018), 07/2024/TT-BKHCN (22-11-2024), 06/2025/TT-BKHCN (01-08-2025) và 22/2026/TT-BKHCN (20-05-2026). Quy định đo lường, niêm phong xitec/hầm hàng/van xuất nhập, lấy mẫu lưu mẫu và nghĩa vụ kiểm tra nhà nước về chất lượng đối với thương nhân nhập khẩu xăng dầu (Điều 5, Điều 10, Điều 11 và Điều 12). Đang còn hiệu lực.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-29'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: Điều 1. Phạm vi điều chỉnh Thông tư này quy định về đo lường, chất lượng trong kinh doanh xăng dầu và trình tự, thủ tục đăng ký cơ sở pha chế xăng dầu tại Việt Nam.
+      trang_pdf: 3
+      sha256_pdf: 38d92b752d236ce0e821b2c3d5f6af1c2406ea6765d8f1f1b3409684d4ad9aa9
+    - dieu: 2
+      noi_dung: 'Điều 2. Đối tượng áp dụng 1. Thông tư này áp dụng đối với các đối tượng sau đây: a) Thương nhân kinh doanh xăng dầu; b) Cơ quan quản lý nhà nước về đo lường, chất lượng và cơ quan nhà nước, tổ chức, cá nhân khác có liên quan.'
+      trang_pdf: 3
+      sha256_pdf: 38d92b752d236ce0e821b2c3d5f6af1c2406ea6765d8f1f1b3409684d4ad9aa9
+    - dieu: 3
+      noi_dung: 'Điều 3. Giải thích từ ngữ Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau: 1. Phép đo là tập hợp những thao tác để xác định lượng xăng dầu cần đo. 2. Phương tiện đo là phương tiện kỹ thuật để thực hiện phép đo.'
+      trang_pdf: 3
+      sha256_pdf: 38d92b752d236ce0e821b2c3d5f6af1c2406ea6765d8f1f1b3409684d4ad9aa9
+    - dieu: 8
+      noi_dung: Điều 8. Lấy mẫu, lưu mẫu và thử nghiệm xăng dầu phục vụ thanh tra, kiểm tra chất lượng 1. Việc lấy mẫu xăng dầu được thực hiện theo văn bản kỹ thuật hướng dẫn thực hiện lấy mẫu xăng dầu hiện hành do Ủy ban Tiêu chuẩn Đo lường Chất lượng Quốc gia6 ban hành. 2. Việc thử nghiệm xăng dầu phải thực hiện tại tổ chức thử nghiệm được chỉ định.
+      trang_pdf: 8
+      sha256_pdf: 38d92b752d236ce0e821b2c3d5f6af1c2406ea6765d8f1f1b3409684d4ad9aa9
+    - dieu: 11
+      noi_dung: 'Điều 11. Đối với xăng dầu thuộc phạm vi điều chỉnh của quy chuẩn kỹ thuật quốc gia Đối với xăng dầu nhập khẩu thuộc phạm vi điều chỉnh của quy chuẩn kỹ thuật quốc gia, thương nhân nhập khẩu phải thực hiện các quy định sau đây: 1. Thực hiện các biện pháp quản lý chất lượng theo quy định tại quy chuẩn kỹ thuật quốc gia. 2. Thực hiện việc kiểm tra nhà nước về chất lượng xăng dầu nhập khẩu trước khi làm thủ tục thông quan.'
+      trang_pdf: 10
+      sha256_pdf: 38d92b752d236ce0e821b2c3d5f6af1c2406ea6765d8f1f1b3409684d4ad9aa9
+    - dieu: 15
+      noi_dung: 'Điều 15. Đối với xăng dầu không thuộc phạm vi điều chỉnh của quy chuẩn kỹ thuật quốc gia Xăng dầu được sản xuất, pha chế trong nước không thuộc phạm vi điều chỉnh của quy chuẩn kỹ thuật quốc gia, thương nhân sản xuất, pha chế xăng dầu phải thực hiện các quy định sau đây: 1. Thực hiện kiểm tra thử nghiệm chất lượng đối với từng lô xăng dầu thành phẩm theo tiêu chuẩn đã công bố và chỉ đưa vào lưu thông các lô xăng dầu có chất lượng phù hợp với'
+      trang_pdf: 13
+      sha256_pdf: 38d92b752d236ce0e821b2c3d5f6af1c2406ea6765d8f1f1b3409684d4ad9aa9
+    - dieu: 18
+      noi_dung: 'Điều 18. Quản lý chất lượng xăng dầu tại thương nhân phân phối Thương nhân phân phối xăng dầu phải thực hiện các quy định sau đây: 1. Xây dựng, áp dụng và duy trì hệ thống quản lý chất lượng theo tiêu chuẩn quốc gia TCVN ISO 9001:2008 hoặc hệ thống quản lý chất lượng chuyên ngành dầu khí theo tiêu chuẩn ISO/TS 29001:2010. 2. Lấy mẫu, niêm phong và lưu mẫu theo quy định tại Điều 7 Mục 1 Chương III của Thông tư này.'
+      trang_pdf: 16
+      sha256_pdf: 38d92b752d236ce0e821b2c3d5f6af1c2406ea6765d8f1f1b3409684d4ad9aa9
+    - dieu: 22
+      noi_dung: 'Điều 22. Quản lý chất lượng xăng dầu trong kinh doanh dịch vụ vận chuyển Thương nhân kinh doanh dịch vụ vận chuyển xăng dầu phải thực hiện các quy định sau đây: 1. Xây dựng, áp dụng và duy trì hệ thống quản lý chất lượng theo tiêu chuẩn quốc gia TCVN ISO 9001:2008 hoặc hệ thống quản lý chất lượng chuyên ngành dầu khí theo tiêu chuẩn ISO/TS 29001:2010.'
+      trang_pdf: 20
+      sha256_pdf: 38d92b752d236ce0e821b2c3d5f6af1c2406ea6765d8f1f1b3409684d4ad9aa9
+    - dieu: 25
+      noi_dung: Điều 25. Trách nhiệm của tổ chức kiểm định phương tiện đo20 1. Khi thực hiện kiểm định, nếu phát hiện cột đo xăng dầu không đáp ứng đầy đủ các yêu cầu quy định tại các điểm a, b, c và d khoản 1 Điều 6 của Thông tư này hoặc phát hiện hành vi có dấu hiệu vi phạm pháp luật về đo lường, chất lượng thì phải dừng việc kiểm định, thông báo ngay và phối hợp với Sở Khoa học và Công nghệ hoặc Chi cục Tiêu chuẩn Đo lường Chất lượng địa phương để xử lý theo
+      trang_pdf: 22
+      sha256_pdf: 38d92b752d236ce0e821b2c3d5f6af1c2406ea6765d8f1f1b3409684d4ad9aa9
+    - dieu: 30
+      noi_dung: Điều 30. Hiệu lực thi hành 1. Thông tư này có hiệu lực từ ngày 01 tháng 4 năm 2016. 2. Thông tư số 11/2010/TT-BKHCN ngày 30 tháng 7 năm 2010 của Bộ trưởng Bộ Khoa học và Công nghệ quy định về quản lý đo lường, chất lượng trong kinh doanh xăng dầu quy định tại Nghị định số 84/2009/NĐ-CP ngày 15 tháng 10 năm 2009 của Chính phủ về kinh doanh xăng dầu hết hiệu lực thi hành kể từ ngày Thông tư này có hiệu lực.
+      trang_pdf: 25
+      sha256_pdf: 38d92b752d236ce0e821b2c3d5f6af1c2406ea6765d8f1f1b3409684d4ad9aa9
+ghi_chu: 'Nạp từ Radar #1458 (28/12). Toàn văn hợp nhất hiện hành của TT 15/2015/TT-BKHCN về đo lường, chất lượng trong kinh doanh và nhập khẩu xăng dầu (các thông tư đơn lẻ 15/2015, 08/2018, 07/2024, 06/2025, 22/2026 chưa lập mục riêng; gắn so_hieu_khac 15/2015/TT-BKHCN để tra cứu thông suốt).'
+tu_khoa:
+  - van-ban-hop-nhat
+  - do-luong-chat-luong-xang-dau
+  - xang-dau-nhap-khau
+  - bkhcn
+  - radar-1458

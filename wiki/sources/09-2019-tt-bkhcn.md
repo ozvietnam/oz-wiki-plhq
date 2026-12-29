@@ -65,6 +65,7 @@ raw_paths:
 
 - [[concepts/ktcl-bkhcn-2026]] — Khung kiểm tra chất lượng BKHCN theo mức rủi ro cao/trung bình
 - [[sources/04-2026-tt-bkhcn]] — Sửa đổi mục `4.4.3` `QCVN 3:2019/BKHCN` từ `15/04/2026`
+- [[sources/40-2026-vbhn-tt-bkhcn]] — Văn bản hợp nhất chính thức ngày `24/12/2026` (hợp nhất `09/2019` + `07-2024` + Điều 3 `04/2026`)
 - [[sources/36-2026-tt-bkhcn]] — Xếp nhóm đồ chơi trẻ em `9503` (QCVN 3:2019/BKHCN) vào Phụ lục I rủi ro cao
 - [[sources/37-2026-nd-cp]] — Thủ tục đăng ký kiểm tra chất lượng hàng nhập khẩu rủi ro cao
 - [[sources/2711-qd-bkhcn]] — Quyết định công bố sản phẩm hàng hóa nhóm 2 trước đó có dẫn chiếu nhóm `9503`

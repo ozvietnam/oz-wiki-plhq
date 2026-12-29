@@ -1126,4 +1126,11 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/75-2025-tt-bnnmt]]
 - [[sources/80-2020-nd-cp]]
 - [[sources/94-2019-nd-cp]]
+- [[sources/37-2026-vbhn-tt-bkhcn]]
+- [[sources/38-2026-vbhn-tt-bkhcn]]
+- [[sources/39-2026-vbhn-tt-bkhcn]]
+- [[sources/40-2026-vbhn-tt-bkhcn]]
+- [[sources/457-2026-nd-cp]]
+- [[sources/66-2026-tt-byt]]
+- [[sources/79-2026-tt-bkhcn]]
 <!-- /lumina:index -->
