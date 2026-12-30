@@ -1,7 +1,7 @@
-# Sổ đăng ký văn bản — tự động từ tracuuhs.com
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
 so_hieu: 30872/TB-CHQ/2025
 loai: THONG_BAO
-ten: Phân loại mã HS theo tracuuhs.com (3005.10.10)
+ten: Thông báo về kết quả xác định trước mã số (Miếng dán loại bỏ mụn cóc Wart Remover Plaster (mã hiệu Saliver-20) thấm tẩm salicylic acid 40%, mã số 3005.10.10)
 co_quan: CHQ
 ngay_ban_hanh: '2025-10-22'
 hieu_luc_tu: '2025-10-22'
@@ -10,10 +10,10 @@ nhanh:
   - phan-loai-hs
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đã đối chiếu nguồn bậc A từ Cổng Thông tin điện tử Hải quan (customs.gov.vn, dòng stt=1147 trong data/customs/processed/all-1990-2026.csv): ký hiệu trên cổng 30872/CHQ-NVTHQ (sổ đăng ký 30872/TB-CHQ/2025), cơ quan ban hành Cục Hải quan (CHQ), ban hành ngày 22/10/2025 (2025-10-22), tệp đính kèm gốc trên files.customs.gov.vn; đang còn hiệu lực.'
+  pham_vi: 'đối chiếu ảnh toàn văn PDF bậc A tải từ Cổng Hải quan (https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2025/10/24/12.VB_30872.pdf, SHA-256 b13a0e115db12c737dbc17737a0dd2585714331642a75dbba08571c8104f7901, 4 trang): Thông báo số 30872/TB-CHQ ngày 2025-10-22 về kết quả xác định trước mã số đối với mặt hàng Miếng dán loại bỏ mụn cóc Wart Remover Plaster (mã hiệu Saliver-20; chứa sterculia urens gum, propylene glycol, PEG-6, quanternium 15, salicylic acid 40%, hộp 20 miếng dán, có một mặt dính, đã thấm tẩm salicylic acid; thiết bị y tế dùng loại bỏ mụn cóc, mụn cơm và vết chai thông thường ở lòng bàn chân), phân loại vào mã số 3005.10.10; lưu ý: PDF gốc ghi ký hiệu 30872/TB-CHQ (khớp so_hieu), ngày ký số 2025-10-23 sau ngày ban hành 2025-10-22.'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-11-15'
-  boi: paperclip-agent@ozvietnam
+  ngay: '2026-12-30'
+  boi: 5060-agy@ozvietnam
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/chq-30872-2025
     truy_cap: '2025-03-02'
@@ -21,4 +21,8 @@ nguon:
     truy_cap: '2026-11-15'
   - url: https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2025/10/24/12.VB_30872.pdf
     truy_cap: '2026-11-15'
-toan_van: chua_co
+toan_van: raw/download/files.customs.gov.vn/30872-tb-chq-2025.pdf
+loai_phan_loai: XAC_DINH_TRUOC
+loai_phan_loai_can_cu: title_xac_dinh_truoc
+loai_phan_loai_ngay: '2026-12-30'
+ghi_chu: Xác định trước mã số mặt hàng Miếng dán loại bỏ mụn cóc Wart Remover Plaster (mã hiệu Saliver-20; chứa sterculia urens gum, propylene glycol, PEG-6, quanternium 15, salicylic acid 40%, hộp 20 miếng dán, có một mặt dính, đã thấm tẩm salicylic acid; thiết bị y tế dùng loại bỏ mụn cóc, mụn cơm và vết chai thông thường ở lòng bàn chân) thuộc mã số 3005.10.10.

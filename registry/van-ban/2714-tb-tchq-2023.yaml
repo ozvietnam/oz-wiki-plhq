@@ -1,10 +1,10 @@
-# Sổ đăng ký văn bản — nạp từ data/customs/processed/all-1990-2026.csv (OZV-1248)
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
 so_hieu: 2714/TB-TCHQ/2023
 loai: THONG_BAO
 loai_phan_loai: CHUA_XAC_DINH
 loai_phan_loai_can_cu: khong_khop_tin_hieu
-loai_phan_loai_ngay: '2026-11-16'
-ten: 'V/v Hướng dẫn mã HS (Công ty TNHH Thương mại Candy Cake)'
+loai_phan_loai_ngay: '2026-12-30'
+ten: Công văn 2714/TCHQ-TXNK hướng dẫn về việc xác định trước mã số mặt hàng mô hình đồ chơi thu nhỏ chứa sản phẩm kẹo
 co_quan: TCHQ
 ngay_ban_hanh: '2023-06-01'
 hieu_luc_tu: '2023-06-01'
@@ -15,13 +15,14 @@ so_hieu_khac:
   - 2714/TCHQ-TXNK
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đã đối chiếu nguồn bậc A từ Cổng Thông tin điện tử Hải quan (customs.gov.vn, dòng stt=3520 trong data/customs/processed/all-1990-2026.csv): số hiệu 2714/TCHQ-TXNK, ban hành ngày 01/06/2023 (2023-06-01), tệp đính kèm gốc trên files.customs.gov.vn; đang còn hiệu lực.'
+  pham_vi: 'đối chiếu ảnh toàn văn PDF bậc A tải từ Cổng Hải quan (https://files.customs.gov.vn/CustomsCMS/DONG_NAI/2023/6/6/2714_TCHQ_TXNK_01_06_2023.PDF, SHA-256 28bbcd26c1db68f24dd3c87e239d7b4e1f64ce312e8b129574b90d881331b68b): Công văn số 2714/TCHQ-TXNK ngày 2023-06-01 (1 trang, dấu mực đỏ): không phải TB-TCHQ và không chứa mã số HS 8 số.'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-11-16'
-  boi: paperclip-agent@ozvietnam
+  ngay: '2026-12-30'
+  boi: 5060-agy@ozvietnam
 nguon:
   - url: https://www.customs.gov.vn/index.jsp?pageId=3&id=85474&cid=1294
     truy_cap: '2026-11-16'
   - url: https://files.customs.gov.vn/CustomsCMS/DONG_NAI/2023/6/6/2714_TCHQ_TXNK_01_06_2023.PDF
     truy_cap: '2026-11-16'
-toan_van: chua_co
+toan_van: raw/download/files.customs.gov.vn/2714-tb-tchq-2023.pdf
+ghi_chu: PDF gốc trên Cổng Hải quan là công văn hướng dẫn số 2714/TCHQ-TXNK ngày 01/06/2023 (không phải thông báo TB-TCHQ; chưa đủ cơ sở xác định mã số HS chính xác, hướng dẫn đề nghị xác định trước mã số).

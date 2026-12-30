@@ -1,10 +1,10 @@
-# Sổ đăng ký văn bản — nạp từ data/customs/processed/all-1990-2026.csv (OZV-1248)
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
 so_hieu: 149/TB-TCHQ/2023
 loai: THONG_BAO
 loai_phan_loai: DINH_CHINH
 loai_phan_loai_can_cu: title_dinh_chinh
-loai_phan_loai_ngay: '2026-11-16'
-ten: 'Đính chính Thông báo kết quả xác định trước mã số'
+loai_phan_loai_ngay: '2026-12-30'
+ten: Đính chính Thông báo kết quả xác định trước mã số (đính chính tên thương mại tại Điểm 3 Thông báo số 4902/TB-TCHQ ngày 18/11/2022)
 co_quan: TCHQ
 ngay_ban_hanh: '2023-01-11'
 hieu_luc_tu: '2023-01-11'
@@ -13,13 +13,14 @@ nhanh:
   - phan-loai-hs
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đã đối chiếu nguồn bậc A từ Cổng Thông tin điện tử Hải quan (customs.gov.vn, dòng stt=3962 trong data/customs/processed/all-1990-2026.csv): số hiệu 149/TB-TCHQ, ban hành ngày 11/01/2023 (2023-01-11), tệp đính kèm gốc trên files.customs.gov.vn; đang còn hiệu lực.'
+  pham_vi: 'đối chiếu ảnh toàn văn PDF bậc A tải từ Cổng Hải quan (https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2023/1/11/Vanban_149.PDF, SHA-256 71262fa7182d6fc07da23f88ab9d4fd0dbca54e75be364122db597f4550e9d0f): Thông báo đính chính số 149/TB-TCHQ ngày 2023-01-11 (ký số 2023-01-11, 1 trang): không chứa mã số HS 8 số.'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-11-16'
-  boi: paperclip-agent@ozvietnam
+  ngay: '2026-12-30'
+  boi: 5060-agy@ozvietnam
 nguon:
   - url: https://www.customs.gov.vn/index.jsp?pageId=3&id=82982&cid=1294
     truy_cap: '2026-11-16'
   - url: https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2023/1/11/Vanban_149.PDF
     truy_cap: '2026-11-16'
-toan_van: chua_co
+toan_van: raw/download/files.customs.gov.vn/149-tb-tchq-2023.pdf
+ghi_chu: Văn bản đính chính tên thương mại tại Điểm 3 Thông báo số 4902/TB-TCHQ ngày 18/11/2022 từ "LOCTITE BONDACE 120 201<G" (in nguyên văn) thành "Kit, Patient Starter EN CN JP." — không có mã kết luận HS 8 số mới.

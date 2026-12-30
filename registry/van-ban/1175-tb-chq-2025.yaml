@@ -1,7 +1,7 @@
-# Sổ đăng ký văn bản — tự động từ tracuuhs.com
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
 so_hieu: 1175/TB-CHQ/2025
 loai: THONG_BAO
-ten: Phân loại mã HS theo tracuuhs.com (2106.90.72)
+ten: Thông báo về kết quả xác định trước mã số (Thực phẩm bảo vệ sức khỏe Dr. Caci dạng viên nang cứng bổ sung canxi, magie, vitamin D3 và K2 MK-7, mã số 2106.90.72)
 co_quan: CHQ
 ngay_ban_hanh: '2025-04-04'
 hieu_luc_tu: '2025-04-04'
@@ -10,10 +10,10 @@ nhanh:
   - phan-loai-hs
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đã đối chiếu nguồn bậc A từ Cổng Thông tin điện tử Hải quan (customs.gov.vn, dòng stt=1619 trong data/customs/processed/all-1990-2026.csv): số hiệu 1175/TB-CHQ, cơ quan ban hành Cục Hải quan (CHQ), ban hành ngày 04/04/2025 (2025-04-04), tệp đính kèm gốc trên files.customs.gov.vn; đang còn hiệu lực.'
+  pham_vi: 'đối chiếu ảnh toàn văn PDF bậc A tải từ Cổng Hải quan (https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2025/4/9/VB_1175.pdf, SHA-256 fbf578428fab700c5b97289ce31aa6c961ee8c701066a796b831b65521ac911c, 3 trang): Thông báo số 1175/TB-CHQ ngày 2025-04-04 về kết quả xác định trước mã số đối với mặt hàng Thực phẩm bảo vệ sức khỏe Dr. Caci (thành phần cho 2 viên nang cứng: Canxi bisglycinate 1000,00 mg tương đương canxi 190,00 mg, magie oxide 88,00 mg tương đương magie 53,06 mg, vitamin K2 MK-7 menaquinone-7 40,00 mcg, vitamin D3 cholecalciferol 400 IU; phụ liệu vỏ nang gelatin, magie stearate E470b; lọ PEHD 30/60/90 viên nang, khối lượng trung bình 664 mg ± 10%; dùng bổ sung canxi, magie, vitamin D3 và vitamin K2 MK-7), phân loại vào mã số 2106.90.72; lưu ý: Mục 3 PDF gốc ghi thêm tiền tố "Phụ gia thực phẩm:" không có ở mục 1.'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-11-15'
-  boi: paperclip-agent@ozvietnam
+  ngay: '2026-12-30'
+  boi: 5060-agy@ozvietnam
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/chq-1175-2025
     truy_cap: '2025-03-01'
@@ -21,4 +21,8 @@ nguon:
     truy_cap: '2026-11-15'
   - url: https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2025/4/9/VB_1175.pdf
     truy_cap: '2026-11-15'
-toan_van: chua_co
+toan_van: raw/download/files.customs.gov.vn/1175-tb-chq-2025.pdf
+loai_phan_loai: XAC_DINH_TRUOC
+loai_phan_loai_can_cu: title_xac_dinh_truoc
+loai_phan_loai_ngay: '2026-12-30'
+ghi_chu: 'Xác định trước mã số mặt hàng Thực phẩm bảo vệ sức khỏe Dr. Caci (thành phần cho 2 viên nang cứng: Canxi bisglycinate 1000,00 mg tương đương canxi 190,00 mg, magie oxide 88,00 mg tương đương magie 53,06 mg, vitamin K2 MK-7 menaquinone-7 40,00 mcg, vitamin D3 cholecalciferol 400 IU; phụ liệu vỏ nang gelatin, magie stearate E470b; lọ PEHD 30/60/90 viên nang, khối lượng trung bình 664 mg ± 10%; dùng bổ sung canxi, magie, vitamin D3 và vitamin K2 MK-7) thuộc mã số 2106.90.72.'

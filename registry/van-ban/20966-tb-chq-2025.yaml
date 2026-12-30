@@ -1,7 +1,7 @@
-# Sổ đăng ký văn bản — tự động từ tracuuhs.com
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
 so_hieu: 20966/TB-CHQ/2025
 loai: THONG_BAO
-ten: Phân loại mã HS theo tracuuhs.com (1902.11.00)
+ten: Thông báo về kết quả xác định trước mã số (Mỳ Ý ăn liền hương vị xốt kem phô mai Wow Pasta Instant Spaghetti Carbonara, mã số 1902.11.00)
 co_quan: CHQ
 ngay_ban_hanh: '2025-08-27'
 hieu_luc_tu: '2025-08-27'
@@ -10,10 +10,10 @@ nhanh:
   - phan-loai-hs
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đã đối chiếu nguồn bậc A từ Cổng Thông tin điện tử Hải quan (customs.gov.vn, dòng stt=1265 trong data/customs/processed/all-1990-2026.csv): số hiệu 20966/TB-CHQ, cơ quan ban hành Cục Hải quan (CHQ), ban hành ngày 27/08/2025 (2025-08-27), tệp đính kèm gốc trên files.customs.gov.vn; đang còn hiệu lực.'
+  pham_vi: 'đối chiếu ảnh toàn văn PDF bậc A tải từ Cổng Hải quan (https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2025/8/28/VB_20966.pdf, SHA-256 f4bd68ef463e6d7350ea93d627cd65bf32a508e562c3f0105fc4bce68d320dad, 3 trang): Thông báo số 20966/TB-CHQ ngày 2025-08-27 về kết quả xác định trước mã số đối với mặt hàng Mỳ Ý ăn liền Wow pasta hương vị xốt kem phô mai (Wow Pasta Instant Spaghetti Carbonara; mỗi gói 80g gồm mì Ý, gói xốt gia vị, gói bột gia vị, gói topping, gói bột ớt; chứa 35% bột semolina, 30% bột lúa mì và các thành phần phụ gia bổ sung; luộc mì 3 phút trong 400 ml nước sôi rồi trộn xốt và gia vị), phân loại vào mã số 1902.11.00; lưu ý: Bản scan có dấu mực tròn đỏ; mô tả trong PDF không nêu định lượng trứng dù áp mã 1902.11.00.'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-11-15'
-  boi: paperclip-agent@ozvietnam
+  ngay: '2026-12-30'
+  boi: 5060-agy@ozvietnam
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/chq-20966-2025
     truy_cap: '2025-03-02'
@@ -21,4 +21,8 @@ nguon:
     truy_cap: '2026-11-15'
   - url: https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2025/8/28/VB_20966.pdf
     truy_cap: '2026-11-15'
-toan_van: chua_co
+toan_van: raw/download/files.customs.gov.vn/20966-tb-chq-2025.pdf
+loai_phan_loai: XAC_DINH_TRUOC
+loai_phan_loai_can_cu: title_xac_dinh_truoc
+loai_phan_loai_ngay: '2026-12-30'
+ghi_chu: Xác định trước mã số mặt hàng Mỳ Ý ăn liền Wow pasta hương vị xốt kem phô mai (Wow Pasta Instant Spaghetti Carbonara; mỗi gói 80g gồm mì Ý, gói xốt gia vị, gói bột gia vị, gói topping, gói bột ớt; chứa 35% bột semolina, 30% bột lúa mì và các thành phần phụ gia bổ sung; luộc mì 3 phút trong 400 ml nước sôi rồi trộn xốt và gia vị) thuộc mã số 1902.11.00.

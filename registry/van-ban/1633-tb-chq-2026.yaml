@@ -1,7 +1,7 @@
-# Sổ đăng ký văn bản — tự động từ tracuuhs.com
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
 so_hieu: 1633/TB-CHQ/2026
 loai: THONG_BAO
-ten: Phân loại mã HS theo tracuuhs.com (2710.12.99)
+ten: Thông báo về kết quả xác định trước mã số (Xăng nhiệt phân thô loại 1 (CAS 68606-10-0), phân đoạn hydrocarbon thơm đã tách butan, mã số 2710.12.99)
 co_quan: CHQ
 ngay_ban_hanh: '2026-01-12'
 hieu_luc_tu: '2026-01-12'
@@ -10,10 +10,10 @@ nhanh:
   - phan-loai-hs
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đã đối chiếu nguồn bậc A từ Cổng Thông tin điện tử Hải quan (customs.gov.vn, dòng stt=1027 trong data/customs/processed/all-1990-2026.csv): số hiệu 1633/TB-CHQ, cơ quan ban hành Cục Hải quan (CHQ), ban hành ngày 12/01/2026 (2026-01-12), tệp đính kèm gốc trên files.customs.gov.vn; đang còn hiệu lực.'
+  pham_vi: 'đối chiếu ảnh toàn văn PDF bậc A tải từ Cổng Hải quan (https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2026/1/20/VB_1633.pdf, SHA-256 c1c0c0502a239a41c31df7a621a5395b83364859beeaed52f1013b042a904c97, 5 trang): Thông báo số 1633/TB-CHQ ngày 2026-01-12 về kết quả xác định trước mã số đối với mặt hàng Xăng nhiệt phân thô (loại 1), phân đoạn thơm đã tách butan, phân đoạn hydrocarbon thơm cô đặc, đáy tháp tách butan (mã CAS 68606-10-0; thành phần Benzene <30%, Toluene <15%, Pentane/Pentadiene <20%, Dicyclopentadiene <20%, Xylene <5%, Styrene <5%, tổng hydrocarbon thơm <50%; chất lỏng màu hổ phách mùi olefinic, điểm nóng chảy -62°C, điểm chớp cháy -11°C, tỷ trọng 0.825-0.88; dùng làm nguyên liệu hóa dầu hoặc công nghiệp khác), phân loại vào mã số 2710.12.99; lưu ý: Thông số kỹ thuật ghi điểm sôi IBP 30°C/FBP 210°C khác bảng COA ASTM D 86-18 (IBP 35.6°C/FBP 188.5°C).'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-11-15'
-  boi: paperclip-agent@ozvietnam
+  ngay: '2026-12-30'
+  boi: 5060-agy@ozvietnam
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/chq-1633-2026
     truy_cap: '2025-03-03'
@@ -21,4 +21,8 @@ nguon:
     truy_cap: '2026-11-15'
   - url: https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2026/1/20/VB_1633.pdf
     truy_cap: '2026-11-15'
-toan_van: chua_co
+toan_van: raw/download/files.customs.gov.vn/1633-tb-chq-2026.pdf
+loai_phan_loai: XAC_DINH_TRUOC
+loai_phan_loai_can_cu: title_xac_dinh_truoc
+loai_phan_loai_ngay: '2026-12-30'
+ghi_chu: Xác định trước mã số mặt hàng Xăng nhiệt phân thô (loại 1), phân đoạn thơm đã tách butan, phân đoạn hydrocarbon thơm cô đặc, đáy tháp tách butan (mã CAS 68606-10-0; thành phần Benzene <30%, Toluene <15%, Pentane/Pentadiene <20%, Dicyclopentadiene <20%, Xylene <5%, Styrene <5%, tổng hydrocarbon thơm <50%; chất lỏng màu hổ phách mùi olefinic, điểm nóng chảy -62°C, điểm chớp cháy -11°C, tỷ trọng 0.825-0.88; dùng làm nguyên liệu hóa dầu hoặc công nghiệp khác) thuộc mã số 2710.12.99.
