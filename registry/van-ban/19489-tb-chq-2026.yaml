@@ -6,7 +6,7 @@ loai: THONG_BAO
 loai_phan_loai: XAC_DINH_TRUOC
 loai_phan_loai_can_cu: title_xac_dinh_truoc
 loai_phan_loai_ngay: '2026-11-22'
-ten: 'Thông báo về kết quả xác định trước mã số (Vỏ hộp bộ điều khiển điện tử trong hệ thống phanh ABS của xe máy Housing, ECU, ký mã hiệu 009V79187-00000, mã số 8536.90.94)'
+ten: Thông báo về kết quả xác định trước mã số (Vỏ hộp bộ điều khiển điện tử trong hệ thống phanh ABS của xe máy Housing, ECU, ký mã hiệu 009V79187-00000, mã số 8536.90.94)
 co_quan: CHQ
 ngay_ban_hanh: '2026-07-27'
 hieu_luc_tu: '2026-07-27'
@@ -24,5 +24,5 @@ xac_minh:
   hieu_luc_da_doi_chieu: true
   ngay: '2026-11-22'
   boi: tho-bo-ba-01@ozvietnam
-ghi_chu: 'Xác định trước mã số mặt hàng Vỏ hộp bộ điều khiển điện tử trong hệ thống phanh ABS của xe máy (Housing, ECU, ký mã hiệu 009V79187-00000, cấu tạo từ nhựa PBT và các cực nối tín hiệu bằng đồng, kích thước 83,6x52x33,9 mm, khối lượng 0,04215 kg/chiếc, dòng điện tối đa 10A) thuộc nhóm 85.36, phân nhóm 8536.90, mã số 8536.90.94. Tệp PDF VB_19489.pdf trên cổng gồm 2 trang đầu; trang kết luận của mã hiệu 009V79187-00000 nằm ở trang 2 của tệp VB_19488.pdf (19488/TB-CHQ/2026) ban hành cùng ngày.'
+ghi_chu: 'Xác định trước mã số mặt hàng Vỏ hộp bộ điều khiển điện tử trong hệ thống phanh ABS của xe máy (Housing, ECU, ký mã hiệu 009V79187-00000, cấu tạo từ nhựa PBT và các cực nối tín hiệu bằng đồng, kích thước 83,6x52x33,9 mm, khối lượng 0,04215 kg/chiếc, dòng điện tối đa 10A) thuộc nhóm 85.36, phân nhóm 8536.90, mã số 8536.90.94. Tệp PDF VB_19489.pdf trên cổng gồm 2 trang đầu; trang kết luận của mã hiệu 009V79187-00000 nằm ở trang 2 của tệp VB_19488.pdf (19488/TB-CHQ/2026) ban hành cùng ngày. [Kiểm PDF 30/12/2026]: tệp PDF trên files.customs.gov.vn chỉ có 2 trang, cụt giữa Mục 3 sau dòng 10A (mất phần kết luận mã HS và chữ ký); giữ ngoài goi-003 (#3314) chờ bản PDF đầy đủ.'
 toan_van: raw/download/files.customs.gov.vn/19489-tb-chq-2026.pdf

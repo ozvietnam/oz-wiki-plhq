@@ -4,9 +4,9 @@ so_hieu_khac:
   - 20717/TB-CHQ
 loai: THONG_BAO
 loai_phan_loai: DINH_CHINH
-loai_phan_loai_can_cu: title_dinh_chinh
-loai_phan_loai_ngay: '2026-11-22'
-ten: 'Thông báo đính chính Thông báo kết quả xác định trước mã số (đính chính Mục 2 và Mục 3 Thông báo số 19997/TB-CHQ ngày 07-08-2026 về thành phần Ethyl acetate hàm lượng 50%-80%)'
+loai_phan_loai_can_cu: pdf_dinh_chinh_verified
+loai_phan_loai_ngay: '2026-12-30'
+ten: Thông báo đính chính Thông báo kết quả xác định trước mã số (đính chính Mục 2 và Mục 3 Thông báo số 19997/TB-CHQ ngày 07-08-2026 về thành phần Ethyl acetate hàm lượng 50%-80%)
 co_quan: CHQ
 ngay_ban_hanh: '2026-08-20'
 hieu_luc_tu: '2026-08-20'
@@ -24,5 +24,5 @@ xac_minh:
   hieu_luc_da_doi_chieu: true
   ngay: '2026-11-22'
   boi: tho-bo-ba-01@ozvietnam
-ghi_chu: 'Đính chính Mục 2 và Mục 3 Thông báo kết quả xác định trước mã số số 19997/TB-CHQ ngày 07-08-2026 đối với hàm lượng thành phần Ethyl acetate từ "50%-8%" thành "50%-80%".'
+ghi_chu: Văn bản đính chính hàm lượng Ethyl acetate tại Mục 2 và Mục 3 TB 19997/TB-CHQ (07/08/2026) từ 50%-8% thành 50%-80%; không nêu mã HS. Không nạp vào goi-003 (#3314).
 toan_van: raw/download/files.customs.gov.vn/20717-tb-chq-2026.pdf
