@@ -576,6 +576,7 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/191-2015-tt-btc]]
 - [[sources/1914-qd-bct]]
 - [[sources/1917-qd-bct]]
+- [[sources/192-2026-tt-btc]]
 - [[sources/1921-qd-tchq]]
 - [[sources/193-2025-nd-cp]]
 - [[sources/194-2026-tt-bca]]

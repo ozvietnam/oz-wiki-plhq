@@ -50,6 +50,7 @@ Thủ tục hải quan là chuỗi nghĩa vụ khai, nộp hồ sơ, chịu ki�
 - [[sources/127-2026-tt-btc]] — Chỉ tiêu, mẫu chứng từ phương tiện vận tải XNC, quá cảnh qua 5 loại cửa khẩu (hiệu lực `15/10/2026`, thay thế [[sources/50-2018-tt-btc]] đã hết hiệu lực từ `15/10/2026`).
 - [[sources/163-2017-nd-cp]] — Kinh doanh dịch vụ logistics (gồm đại lý làm thủ tục hải quan) & giới hạn trách nhiệm bồi thường.
 - [[sources/12-2024-tt-bgtvt]] & [[sources/14-2016-tt-bgtvt]] — Giá dịch vụ cảng biển hàng XNK và quy định cân xác nhận khối lượng toàn bộ container (`VGM`) tuyến quốc tế.
+- [[sources/192-2026-tt-btc]] — Thủ tục thu, nộp, bảo lãnh tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt điện tử qua Cổng thanh toán điện tử hải quan (`CHUA_CO_HIEU_LUC`, hiệu lực `07/02/2027`, thay thế `184/2015/TT-BTC` và `51/2025/TT-BTC`).
 
 Các văn bản khung khác trong bảng trên (`54/2014/QH13`, `08/2015/NĐ-CP`, `167/2025/NĐ-CP`, `38/2015/TT-BTC`, `39/2018/TT-BTC`, `121/2025/TT-BTC`, `336/2026/NĐ-CP`) đều có hồ sơ `NGUON_A` trong `registry/van-ban/`.
 

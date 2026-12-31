@@ -1,0 +1,38 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 192/2026/TT-BTC
+loai: THONG_TU
+ten: Quy định thủ tục thu, nộp, bảo lãnh tiền thuế, khoản thu khác, tiền chậm nộp, tiền phạt đối với hàng hóa xuất khẩu, nhập khẩu, quá cảnh và phương tiện vận tải xuất cảnh, nhập cảnh, quá cảnh
+co_quan: BTC
+ngay_ban_hanh: '2026-12-25'
+hieu_luc_tu: '2027-02-07'
+tinh_trang: CHUA_CO_HIEU_LUC
+nhanh:
+  - hai-quan/thu-tuc
+  - thue/luat-thue
+quan_he:
+  thay_the:
+    - 184/2015/TT-BTC
+    - 51/2025/TT-BTC
+  huong_dan:
+    - 108/2025/QH15
+    - 252/2026/NĐ-CP
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220954
+    truy_cap: '2026-12-31'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/192-btc.signed.pdf
+    truy_cap: '2026-12-31'
+toan_van: raw/download/datafiles.chinhphu.vn/192-2026-tt-btc.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=220954) và trực tiếp ảnh scan ký số bậc A (192-btc.signed.pdf, 40 trang, SHA-256 08bdb5d8f379b973bd26e99bcaefd012dbb31fdfb74c8e85770ab636db0216ef; Bộ Tài chính ký số 29-12-2026 16:04:34, VPCP ký số 30-12-2026 10:05:22): KT. Bộ trưởng, Thứ trưởng Nguyễn Đức Chi ký ngày 25-12-2026; gồm 3 Chương, 22 Điều (tr. 1–31) và Phụ lục 06 mẫu biểu (tr. 32–40). Hiệu lực thi hành từ ngày 07-02-2027 (khoản 1 Điều 22) nên hiện ở trạng thái CHUA_CO_HIEU_LUC; thay thế Thông tư 184/2015/TT-BTC (17-11-2015) và Thông tư 51/2025/TT-BTC (24-06-2025) kể từ 07-02-2027 (khoản 2 Điều 22). Chưa chạy OCR 300 DPI riêng (dieu_khoan chưa gắn nguyên văn tự động).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-31'
+  boi: 5060-agy@ozvietnam
+ghi_chu: 'Nạp từ Radar #1487 (2026-12-30). Hướng dẫn chi tiết Điều 14 (k.2,4,9) & Điều 37 (k.3) Luật Quản lý thuế 108/2025/QH15; Điều 54 (k.7), Điều 55 (k.7), Điều 61 (k.1) Nghị định 252/2026/NĐ-CP; dẫn chiếu NĐ 254/2026/NĐ-CP, NĐ 347/2025/NĐ-CP, NĐ 376/2026/NĐ-CP, Luật NSNN 59/2026/QH16, Luật Các TCTD 32/2024/QH15 (sửa đổi đến 23/2026/QH16) và TT 38/2015/TT-BTC. Lưu ý: 184/2015/TT-BTC và 51/2025/TT-BTC chưa có hồ sơ riêng trong sổ đăng ký.'
+tu_khoa:
+  - thu-nop-thue-dien-tu
+  - bao-lanh-thue
+  - cong-thanh-toan-dien-tu-hai-quan
+  - tra-soat-doi-chieu
+  - chua-co-hieu-luc
+  - radar-1487
