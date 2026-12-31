@@ -1,6 +1,6 @@
-# Báo cáo điểm mù — 2026-12-29
+# Báo cáo điểm mù — 2026-12-31
 
-Tổng 3153 điểm: **28 cao**, 47 vừa, 3078 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
+Tổng 3164 điểm: **28 cao**, 58 vừa, 3078 thấp. Sinh bởi `node tools/diem-mu.mjs` (không dùng AI).
 
 Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điểm mù trong mô tả.
 
@@ -8,8 +8,9 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 |---|---|---|---|
 | Sắp hết hiệu lực (≤60 ngày) | Cao | 25 | `hieu-luc` |
 | Văn bản hướng dẫn mất gốc | Cao | 3 | `hieu-luc` |
-| Sắp có hiệu lực (≤60 ngày) | Vừa | 25 | `doc-hieu` |
+| Sắp có hiệu lực (≤60 ngày) | Vừa | 34 | `doc-hieu` |
 | Mã HS trong bảng không có trong biểu thuế | Vừa | 20 | `danh-muc-hs` |
+| THIEU_VBHN | Vừa | 2 | `nap-lam-sach` |
 | Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A | Vừa | 2 | `truy-vet-nguon` |
 | TB-TCHQ cá biệt chưa có nguồn chính thống | Thấp | 1367 | `tb-tchq` |
 | TB-TCHQ cá biệt chưa đối chiếu nguồn A | Thấp | 1367 | `tb-tchq` |
@@ -28,24 +29,24 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **03/2026/TT-BNNMT hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 03/2026/TT-BNNMT.
 - [ ] **03/VBHN-BCT hết hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 03/VBHN-BCT.
 - [ ] **08/2017/TT-BNNPTNT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 08/2017/TT-BNNPTNT.
+- [ ] **09/2025/TT-BNNMT hết hiệu lực ngày 2027-03-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 09/2025/TT-BNNMT.
 - [ ] **11/2016/TT-BNNPTNT hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 11/2016/TT-BNNPTNT.
-- [ ] **11/2018/TT-BTTTT hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 11/2018/TT-BTTTT.
-- [ ] **12/2018/TT-BCT hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 12/2018/TT-BCT.
+- [ ] **11/2018/TT-BTTTT hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 11/2018/TT-BTTTT.
+- [ ] **133/2025/NĐ-CP hết hiệu lực ngày 2027-03-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 133/2025/NĐ-CP.
+- [ ] **138/2025/NĐ-CP hết hiệu lực ngày 2027-03-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 138/2025/NĐ-CP.
 - [ ] **16/2025/TT-BNNMT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 16/2025/TT-BNNMT.
-- [ ] **173/2018/TT-BQP hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 173/2018/TT-BQP.
-- [ ] **174/2025/NĐ-CP hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 174/2025/NĐ-CP.
-- [ ] **204/2025/QH15 hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 204/2025/QH15.
+- [ ] **173/2018/TT-BQP hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 173/2018/TT-BQP.
+- [ ] **174/2025/NĐ-CP hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 174/2025/NĐ-CP.
+- [ ] **19/2026/NQ-CP hết hiệu lực ngày 2027-03-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 19/2026/NQ-CP.
+- [ ] **204/2025/QH15 hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 204/2025/QH15.
 - [ ] **22/2023/TT-BNNPTNT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 22/2023/TT-BNNPTNT.
 - [ ] **24/2018/TT-BNNPTNT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 24/2018/TT-BNNPTNT.
 - [ ] **24/2025/NĐ-CP hết hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 24/2025/NĐ-CP.
-- [ ] **25/2026/NQ-CP hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 25/2026/NQ-CP.
 - [ ] **26/2025/TT-BKHCN hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 26/2025/TT-BKHCN.
 - [ ] **26/2025/TT-BNNMT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 26/2025/TT-BNNMT.
-- [ ] **43/2026/NQ-CP hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 43/2026/NQ-CP.
+- [ ] **43/2026/NQ-CP hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 43/2026/NQ-CP.
 - [ ] **51/2019/NĐ-CP hết hiệu lực ngày 2027-01-05** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 51/2019/NĐ-CP.
 - [ ] **67/2026/VBHN-BNNMT hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 67/2026/VBHN-BNNMT.
-- [ ] **70/2026/VBHN-TT-BCT hết hiệu lực ngày 2026-12-31** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 70/2026/VBHN-TT-BCT.
-- [ ] **72/2026/NĐ-CP hết hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 72/2026/NĐ-CP.
 - [ ] **84/2025/TT-BNNMT hết hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 84/2025/TT-BNNMT.
 - [ ] **98/2020/NĐ-CP hết hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 98/2020/NĐ-CP.
 
@@ -55,19 +56,27 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **1604/TCHQ-GSQL hướng dẫn văn bản đã hết hiệu lực (38/2018/TT-BTC)** — Kiểm tra văn bản này còn được áp dụng không (thường hết hiệu lực theo văn bản gốc), hoặc đã có văn bản hướng dẫn mới.
 - [ ] **5575/TCHQ-GSQL hướng dẫn văn bản đã hết hiệu lực (11/2020/TT-BCT, 38/2018/TT-BTC, 62/2019/TT-BTC)** — Kiểm tra văn bản này còn được áp dụng không (thường hết hiệu lực theo văn bản gốc), hoặc đã có văn bản hướng dẫn mới.
 
-## Sắp có hiệu lực (≤60 ngày) (25)
+## Sắp có hiệu lực (≤60 ngày) (34)
 
+- [ ] **11/2026/QH16 có hiệu lực ngày 2027-03-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **154/2026/TT-BTC có hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **16/2026/TT-BNG có hiệu lực ngày 2027-02-06** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
+- [ ] **176/2026/TT-BTC có hiệu lực ngày 2027-03-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
+- [ ] **180/2026/TT-BTC có hiệu lực ngày 2027-03-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **21/2026/QH16 có hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **372/2026/NĐ-CP có hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **415/2026/NĐ-CP có hiệu lực ngày 2027-01-05** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
+- [ ] **417/2026/NĐ-CP có hiệu lực ngày 2027-03-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **419/2026/NĐ-CP có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
+- [ ] **437/2026/NĐ-CP có hiệu lực ngày 2027-03-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **439/2026/NĐ-CP có hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **444/2026/NĐ-CP có hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **448/2026/NĐ-CP có hiệu lực ngày 2027-02-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **45/2026/TT-BYT có hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
+- [ ] **457/2026/NĐ-CP có hiệu lực ngày 2027-03-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
+- [ ] **46/2026/QH16 có hiệu lực ngày 2027-03-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **52/2026/TT-BNNMT có hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
+- [ ] **54/2026/NQ-CP có hiệu lực ngày 2027-01-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **56/2026/TT-BYT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **59/2026/TT-BYT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **60/2026/TT-BYT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
@@ -75,6 +84,7 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **63/2026/TT-BNNMT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **64/2026/TT-BNNMT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **65/2026/TT-BNNMT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
+- [ ] **66/2026/TT-BYT có hiệu lực ngày 2027-03-01** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **68/2026/TT-BNNMT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **70/2026/TT-BNNMT có hiệu lực ngày 2027-01-15** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
 - [ ] **71/2026/TT-BCT có hiệu lực ngày 2027-01-08** — Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.
@@ -105,6 +115,11 @@ Nhận một dòng: mở issue theo mẫu "Điểm mù" hoặc PR ghi mã điể
 - [ ] **09/2024/TT-BYT: mã 30022090 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-26]** — danh-muc/09-2024-tt-byt.csv dòng 1654 ("Aminosalicylate natri — Các dạng") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-26). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
 - [ ] **16/2026/TT-BNV: mã 84188610 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-26]** — danh-muc/16-2026-tt-bnv.csv dòng 42 ("Hệ thống lạnh sử dụng môi chất lạnh nhóm B1; B2L; B2; B3; A2") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-26). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
 - [ ] **17/2023/TT-BNNPTNT: mã 03109200 không có trong biểu thuế [AHTN_2022 vs biểu thuế 2026-12-26]** — danh-muc/17-2023-tt-bnnptnt.csv dòng 409 ("Cá sống: Cá sống khác: Cá chình (Anguilla ssp.) — Loài: Angu") (danh mục theo AHTN_2022, biểu thuế đối chiếu 2026-12-26). Kiểm lại bản gốc: lỗi trích, mã của biểu thuế cũ, hay biểu thuế đối chiếu chưa cập nhật (chuyển tiếp AHTN/HS 2028).
+
+## THIEU_VBHN (2)
+
+- [ ] **19/2026/QH16 đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 19/2026/QH16 trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 19/2026/QH16.
+- [ ] **72/2026/NĐ-CP đã bị sửa đổi 3 lần nhưng chưa có văn bản hợp nhất** — Tìm văn bản hợp nhất (VBHN) của 72/2026/NĐ-CP trên vanban.chinhphu.vn; nếu có, thêm vào sổ kèm quan_he.hop_nhat trỏ về 72/2026/NĐ-CP.
 
 ## Câu hỏi nghiệp vụ (eval/cau-hoi-nghiep-vu.yaml) chưa đạt DAT_NGUON_A (2)
 

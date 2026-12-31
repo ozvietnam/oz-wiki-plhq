@@ -1,4 +1,4 @@
-# Quan hệ cũ – mới giữa các văn bản — 2026-12-29
+# Quan hệ cũ – mới giữa các văn bản — 2026-12-31
 
 Mũi tên đi từ văn bản MỚI tới văn bản bị tác động. Sinh tự động bằng `node tools/dung.mjs`.
 
@@ -1820,6 +1820,7 @@ flowchart LR
   n_66_2025_QH15["66/2025/QH15<br/>còn hiệu lực"]
   n_13_2008_QH12["13/2008/QH12<br/>hết hiệu lực"]
   n_71_2014_QH13["71/2014/QH13<br/>còn hiệu lực"]
+  n_54_2026_NQ_CP["54/2026/NQ-CP<br/>chưa có hiệu lực"]
   n_27_2008_QH12["27/2008/QH12<br/>hết hiệu lực"]
   n_03_2022_QH15["03/2022/QH15<br/>hết hiệu lực một phần"]
   n_68_2023_N__CP["68/2023/NĐ-CP<br/>còn hiệu lực"]
@@ -1908,7 +1909,7 @@ flowchart LR
   n_25_2018_TT_BTC -->|sửa đổi khoản 23 Điều 4, khoản 4 Điều 18 từ 2018-05-01| n_219_2013_TT_BTC
   n_25_2018_TT_BTC -->|sửa đổi sửa đổi, bổ sung tiết e điểm 2.2, tiết b điểm 2.6, điểm 2.11 và điểm 2.30 khoản 2 Điều 6 (đã được sửa đổi, bổ sung tại Điều 4 Thông tư 96/2015/TT-BTC) từ 2018-05-01| n_78_2014_TT_BTC
   n_25_2018_TT_BTC -->|sửa đổi sửa đổi, bổ sung điểm b khoản 4 Điều 2 về thu nhập từ chuyển nhượng chứng khoán từ 2018-05-01| n_111_2013_TT_BTC
-  n_25_2026_NQ_CP -->|sửa đổi Kéo dài thời hạn áp dụng Nghị định số 72/2026/NĐ-CP từ ngày 01/05/2026 đến hết ngày 30/06/2026 (sau đó được Điều 1 Nghị quyết 43/2026/NQ-CP tiếp tục kéo dài đến hết ngày 31/12/2026) từ 2026-05-01| n_72_2026_N__CP
+  n_25_2026_NQ_CP -->|sửa đổi Kéo dài thời hạn áp dụng Nghị định số 72/2026/NĐ-CP từ ngày 01/05/2026 đến hết ngày 30/06/2026 (được tiếp tục kéo dài theo Điều 1 NQ 34/2026/NQ-CP đến 30/09/2026, Điều 1 NQ 43/2026/NQ-CP đến 31/12/2026 và Điều 1 NQ 54/2026/NQ-CP đến hết ngày 31/03/2027) từ 2026-05-01| n_72_2026_N__CP
   n_25_2026_NQ_CP -->|sửa đổi Quy định mức thuế suất thuế nhập khẩu ưu đãi 0% đối với 3 mã hàng nguyên liệu sản xuất xăng, dầu: 2710.19.20 (Dầu thô đã tách phần nhẹ), 2710.19.89 (Dầu trung khác và các chế phẩm) và 2711.19.00 (Loại khác) từ 2026-05-01| n_26_2023_N__CP
   n_254_2026_N__CP -->|thay thế từ 2026-07-01| n_123_2020_N__CP
   n_254_2026_N__CP -->|thay thế từ 2026-07-01| n_70_2025_N__CP
@@ -1946,6 +1947,9 @@ flowchart LR
   n_45_2026_NQ_CP -->|bãi bỏ Khoản 2 Điều 3 (quy định dẫn chiếu thuế TTĐB đối với xăng thực hiện theo Luật 66/2025/QH15) từ 2026-11-01| n_43_2026_NQ_CP
   n_48_2024_QH15 -->|thay thế từ 2025-07-01| n_13_2008_QH12
   n_48_2024_QH15 -->|bãi bỏ Các quy định sửa đổi, bổ sung Luật Thuế giá trị gia tăng tại Điều 3 Luật 71/2014/QH13 từ 2025-07-01| n_71_2014_QH13
+  n_54_2026_NQ_CP -->|sửa đổi Kéo dài thời hạn áp dụng Nghị định số 72/2026/NĐ-CP đến hết ngày 31/03/2027 từ 2027-01-01| n_72_2026_N__CP
+  n_54_2026_NQ_CP -->|sửa đổi Kéo dài thời hạn áp dụng Nghị quyết số 25/2026/NQ-CP đến hết ngày 31/03/2027 từ 2027-01-01| n_25_2026_NQ_CP
+  n_54_2026_NQ_CP -->|sửa đổi Kéo dài thời hạn áp dụng Điều 1 (thuế bảo vệ môi trường đối với xăng, dầu, nhiên liệu bay) Nghị quyết số 19/2026/QH16 đến hết ngày 31/03/2027; không kéo dài Điều 2 (thuế GTGT thực hiện theo Luật 48/2024/QH15 sửa đổi từ 01/01/2027) từ 2027-01-01| n_19_2026_QH16
   n_56_2024_QH15 -->|sửa đổi từ 2025-01-01| n_38_2019_QH14
   n_57_2020_N__CP -->|sửa đổi một số điều từ 2020-07-10| n_125_2017_N__CP
   n_60_2015_TT_BTC -->|sửa đổi Khoản 2 Điều 5 từ 2015-05-01| n_152_2011_TT_BTC
