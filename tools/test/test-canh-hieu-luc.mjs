@@ -60,7 +60,7 @@ try {
     kqNov26.sap_het_hieu_luc_som.every((x) => x.con_lai_ngay > 30 && x.con_lai_ngay <= 60)
     && kqNov26.sap_co_hieu_luc_som.every((x) => x.con_lai_ngay > 30 && x.con_lai_ngay <= 60)
     && (!hetSomNov26.includes('174/2025/NĐ-CP')
-      || kqNov26.sap_het_hieu_luc_som.find((x) => x.so_hieu === '174/2025/NĐ-CP')?.con_lai_ngay === 35)
+      || kqNov26.sap_het_hieu_luc_som.find((x) => x.so_hieu === '174/2025/NĐ-CP')?.con_lai_ngay === 36)
     && (!coSomNov26.includes('154/2026/TT-BTC')
       || kqNov26.sap_co_hieu_luc_som.find((x) => x.so_hieu === '154/2026/TT-BTC')?.con_lai_ngay === 36),
     JSON.stringify({ hetSomNov26, coSomNov26 }));

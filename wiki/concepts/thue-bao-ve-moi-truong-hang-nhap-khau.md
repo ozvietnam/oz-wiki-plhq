@@ -32,7 +32,7 @@ tags: [thue, thue-bvmt, tui-ni-long, mang-nhua-da-lop, bao-bi-dong-goi-san]
 | Hàng hóa chịu thuế | Văn bản căn cứ hiện hành | Mức thuế áp dụng năm 2026 | Ghi chú đối chiếu năm 2025–2026 |
 |---|---|---|---|
 | **Túi ni lông thuộc diện chịu thuế** | Mục IV khoản 1 Điều 1 Nghị quyết `579/2018/UBTVQH14` & Điều 1 Thông tư `106/2018/TT-BTC` (sửa khoản 2 Điều 5 `152/2011/TT-BTC`) | **`50.000 đồng/kg`** | **Vẫn áp dụng trong năm 2026.** Nghị quyết `109/2025/UBTVQH15` (`01/01/2026–31/12/2026`) **chỉ giảm mức thuế BVMT nhóm xăng, dầu, mỡ nhờn**, không điều chỉnh túi ni lông |
-| **Xăng, dầu, mỡ nhờn** (đối chiếu phân biệt) | Nghị quyết `109/2025/UBTVQH15`; riêng 5 nhiên liệu giảm `0 đ/lít` giai đoạn `16/04/2026–31/12/2026` theo `19/2026/QH16` & `43/2026/NQ-CP` | `0 đ/lít` (5 nhiên liệu) / `1.000 đ` (dầu nhờn, mỡ nhờn) | Không thay thế quy định đối với túi ni lông của `579/2018/UBTVQH14` |
+| **Xăng, dầu, mỡ nhờn** (đối chiếu phân biệt) | Nghị quyết `109/2025/UBTVQH15` (năm 2026; từ `01/01/2027` chuyển khoản 2 Điều 1 về `579/2018/UBTVQH14`); riêng 5 nhiên liệu giảm `0 đ/lít` giai đoạn `16/04/2026–31/12/2026` theo `19/2026/QH16` & `43/2026/NQ-CP` (hết hiệu lực từ `01/01/2027`) và được `54/2026/NQ-CP` kéo dài đến hết `31/03/2027` | `0 đ/lít` (5 nhiên liệu đến hết `31/03/2027`) / dầu nhờn, mỡ nhờn `1.000 đ` năm 2026 | Không thay thế quy định đối với túi ni lông của `579/2018/UBTVQH14` |
 | **Khung thuế trong Luật và dự thảo nâng khung** | Khoản 1 Điều 8 Luật `57/2010/QH12` | Khung luật hiện hành: `30.000 – 50.000 đồng/kg` | Bộ Tài chính từng đề xuất dự thảo nâng khung thuế túi ni lông lên `40.000 – 200.000 đồng/kg`, **nhưng đến 2026 chưa ban hành Luật mới sửa đổi `57/2010/QH12` hoặc thay thế `152/2011/TT-BTC`, `159/2012/TT-BTC`** |
 
 > **Trích dẫn nguyên văn — Khoản 1 Điều 1 Mục IV Nghị quyết `579/2018/UBTVQH14`:**
@@ -99,7 +99,7 @@ Ngoài ngoại lệ bao bì đóng gói sẵn hàng hóa, **Điều 4 Luật `57
 - [[sources/152-2011-tt-btc]] — Thông tư `152/2011/TT-BTC` hướng dẫn thi hành Nghị định `67/2011/NĐ-CP`.
 - [[sources/159-2012-tt-btc]] — Thông tư `159/2012/TT-BTC` sửa đổi, bổ sung Thông tư `152/2011/TT-BTC` (túi đa lớp tại điểm 1.4 khoản 1 Điều 5, hồ sơ bao bì đóng gói sẵn và Mẫu `03/TBVMT`).
 - [[sources/106-2018-tt-btc]] — Thông tư `106/2018/TT-BTC` sửa đổi khoản 2 Điều 5 Thông tư `152/2011/TT-BTC` dẫn chiếu Biểu mức thuế `579/2018/UBTVQH14` (thay thế `60/2015/TT-BTC`).
-- [[sources/109-2025-ubtvqh15]] — Nghị quyết `109/2025/UBTVQH15` về mức thuế BVMT đối với xăng, dầu, mỡ nhờn năm 2026 (đối chiếu để xác nhận không giảm thuế túi ni lông).
+- [[sources/109-2025-ubtvqh15]] — Nghị quyết `109/2025/UBTVQH15` về mức thuế BVMT đối với xăng, dầu, mỡ nhờn năm 2026 (đối chiếu để xác nhận không giảm thuế túi ni lông), kèm [[sources/54-2026-nq-cp]] kéo dài riêng 5 nhiên liệu `0 đ/lít` đến hết `31/03/2027`.
 
 ## Related concepts
 

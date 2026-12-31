@@ -35,12 +35,13 @@ Chính sách giảm thuế GTGT xuống `8%` được áp dụng thống nhất 
 | Cảnh báo chuyển giao `31/12/2026` → `01/01/2027` | Cả `204/2025/QH15` và `174/2025/NĐ-CP` đang ở nhóm điểm mù mức Cao `SAP_HET_HIEU_LUC` (`het_hieu_luc_tu: 2026-12-31`); đến `24/11/2026` chưa có văn bản gia hạn sang năm 2027 trong sổ |
 | Khung thuế XNK (tách biệt) | Luật `107/2016/QH13`, Nghị định `134/2016/NĐ-CP` (sửa đổi bởi `18/2021/NĐ-CP`), Biểu thuế XNK `26/2023/NĐ-CP` — nhánh `thue/luat-thue` và `thue/bieu-thue` |
 
-**Không gộp:** Thuế xuất khẩu, thuế nhập khẩu (theo Luật `107/2016/QH13`) khác với thuế GTGT khâu nhập khẩu. Tra biểu thuế nhập khẩu ưu đãi không thay thế việc đối chiếu Phụ lục I, Phụ lục II của `174/2025/NĐ-CP` (và riêng nhóm xăng, dầu trong quý IV/2026 cần đối chiếu thêm cơ chế tại `43/2026/NQ-CP` và `19/2026/QH16`).
+**Không gộp:** Thuế xuất khẩu, thuế nhập khẩu (theo Luật `107/2016/QH13`) khác với thuế GTGT khâu nhập khẩu. Tra biểu thuế nhập khẩu ưu đãi không thay thế việc đối chiếu Phụ lục I, Phụ lục II của `174/2025/NĐ-CP` (riêng nhóm xăng, dầu trong quý IV/2026 áp dụng không kê khai, tính nộp theo `43/2026/NQ-CP` — có hiệu lực đến hết `31/12/2026`, hết hiệu lực từ `01/01/2027` — và `19/2026/QH16`; từ `01/01/2027` khoản 2 Điều 3 `54/2026/NQ-CP` đưa xăng, dầu diezel, dầu hỏa, dầu mazut và nhiên liệu bay về thực hiện theo Luật `48/2024/QH15` sửa đổi).
 
 ## Key sources
 
-- [[sources/204-2025-qh15]] — Nghị quyết `204/2025/QH15` ngày 17/06/2025 của Quốc hội về giảm thuế giá trị gia tăng (có hiệu lực đến hết `31/12/2026`).
-- [[sources/174-2025-nd-cp]] — Nghị định `174/2025/NĐ-CP` ngày 30/06/2025 của Chính phủ quy định chính sách giảm thuế GTGT theo Nghị quyết `204/2025/QH15` (có hiệu lực đến hết `31/12/2026`, kèm Phụ lục I, II danh mục mã HS hàng hóa loại trừ).
+- [[sources/54-2026-nq-cp]] — Nghị quyết `54/2026/NQ-CP` ngày `31/12/2026` (hiệu lực từ `01/01/2027`): không kéo dài Điều 2 `19/2026/QH16`, đưa thuế GTGT xăng, dầu diezel, dầu hỏa, dầu mazut và nhiên liệu bay thực hiện theo Luật `48/2024/QH15` sửa đổi từ `01/01/2027`.
+- [[sources/204-2025-qh15]] — Nghị quyết `204/2025/QH15` ngày 17/06/2025 của Quốc hội về giảm thuế giá trị gia tăng (có hiệu lực đến hết `31/12/2026`, hết hiệu lực từ `01/01/2027`).
+- [[sources/174-2025-nd-cp]] — Nghị định `174/2025/NĐ-CP` ngày 30/06/2025 của Chính phủ quy định chính sách giảm thuế GTGT theo Nghị quyết `204/2025/QH15` (có hiệu lực đến hết `31/12/2026`, hết hiệu lực từ `01/01/2027`, kèm Phụ lục I, II danh mục mã HS hàng hóa loại trừ).
 - [[sources/181-2025-nd-cp]] — Nghị định `181/2025/NĐ-CP` quy định chi tiết thi hành một số điều của Luật Thuế giá trị gia tăng năm 2024 (khoản 2 Điều 15 về thời điểm xác định thuế GTGT hàng nhập khẩu).
 - [[sources/174-2024-qh15]] & [[sources/01-2025-qd-ttg]] — Mục 8 Nghị quyết `174/2024/QH15` (căn cứ giảm 2% GTGT giai đoạn `01/01–30/06/2025` theo [[sources/180-2024-nd-cp]] đã hết hiệu lực cuối ngày `30/06/2025` và chấm dứt miễn thuế GTGT chuyển phát nhanh tại [[sources/78-2010-qd-ttg]] đã bị bãi bỏ từ `18/02/2025`).
 

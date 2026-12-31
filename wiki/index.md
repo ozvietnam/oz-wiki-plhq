@@ -946,6 +946,7 @@ Catalog nguồn wiki: xem thư mục [`sources/`](sources/).
 - [[sources/54-2014-qh13]]
 - [[sources/54-2017-nd-cp]]
 - [[sources/54-2024-tt-bgtvt]]
+- [[sources/54-2026-nq-cp]]
 - [[sources/54-2026-vbhn-tt-btc]]
 - [[sources/54-vbhn-vpqh]]
 - [[sources/544-tchq-txnk-2018]]

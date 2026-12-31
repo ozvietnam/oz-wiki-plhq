@@ -5,7 +5,7 @@ ten: Sửa đổi mức thuế suất thuế nhập khẩu ưu đãi đối vớ
 co_quan: CP
 ngay_ban_hanh: '2026-03-09'
 hieu_luc_tu: '2026-03-09'
-het_hieu_luc_tu: '2027-01-01'
+het_hieu_luc_tu: '2027-04-01'
 tinh_trang: CON_HIEU_LUC
 nhanh:
   - thue/bieu-thue
@@ -22,10 +22,10 @@ nguon:
     truy_cap: '2026-10-04'
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đối chiếu Công báo số 157 ngày 24-03-2026 (congbao.chinhphu.vn id=469066), toàn văn PDF ký số (raw/download/congbaocdn.chinhphu.vn/72-2026-nd-cp.pdf, 6 trang, Phó Thủ tướng Hồ Đức Phớc ký, SHA-256 f24c3d3df4eeb56842898de5e14138c56a82e15640240fdc074951f6764f668e), wiki/sources/72-2026-nd-cp.md và Nghị quyết 43/2026/NQ-CP ngày 30-09-2026 (vanban.chinhphu.vn docid=219739) đã có trong sổ: ban hành và có hiệu lực từ 09-03-2026 (khoản 1 Điều 2 hiệu lực ban đầu đến 30-04-2026, khoản 2 Điều 2 cho phép Chính phủ ban hành Nghị quyết kéo dài); đã được kéo dài thời hạn áp dụng đến hết 31-12-2026 theo Nghị quyết 43/2026/NQ-CP'
+  pham_vi: 'Đối chiếu Công báo số 157 ngày 24-03-2026 (congbao.chinhphu.vn id=469066), toàn văn PDF ký số (raw/download/congbaocdn.chinhphu.vn/72-2026-nd-cp.pdf, 6 trang, Phó Thủ tướng Hồ Đức Phớc ký, SHA-256 f24c3d3df4eeb56842898de5e14138c56a82e15640240fdc074951f6764f668e), wiki/sources/72-2026-nd-cp.md, Nghị quyết 43/2026/NQ-CP (kéo dài đến hết 31-12-2026) và Nghị quyết 54/2026/NQ-CP ngày 31-12-2026 (datafiles.chinhphu.vn): ban hành và có hiệu lực từ 09-03-2026 (khoản 1 Điều 2 hiệu lực ban đầu đến 30-04-2026, khoản 2 Điều 2 cho phép Chính phủ ban hành Nghị quyết kéo dài); đã được Điều 1 NQ 54/2026/NQ-CP kéo dài thời hạn áp dụng tiếp đến hết ngày 31-03-2027 (het_hieu_luc_tu: 2027-04-01)'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-11-21'
-  boi: tho-bo-ba-01@ozvietnam
+  ngay: '2026-12-31'
+  boi: agy@ozvietnam
   dieu_khoan:
     - dieu: 1
       noi_dung: 'Sửa đổi mức thuế suất thuế nhập khẩu ưu đãi đối với một số mặt hàng xăng, dầu, nguyên liệu sản xuất xăng, dầu quy định tại Phụ lục II - Biểu thuế nhập khẩu ưu đãi theo Danh mục mặt hàng chịu thuế ban hành kèm theo Nghị định số 26/2023/NĐ-CP ngày 31 tháng 5 năm 2023 của Chính phủ về Biểu thuế xuất khẩu, Biểu thuế nhập khẩu ưu đãi, Danh mục hàng hóa và mức thuế tuyệt đối, thuế hỗn hợp, thuế nhập khẩu ngoài hạn ngạch thuế quan thành các mức thuế suất thuế nhập khẩu ưu đãi mới quy định tại Phụ lục ban hành kèm theo Nghị định này.'
@@ -46,7 +46,7 @@ xac_minh:
       noi_dung: '3. Các Bộ trưởng, Thủ trưởng cơ quan ngang bộ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Nghị định này.'
       trang_pdf: 2
       sha256_pdf: f24c3d3df4eeb56842898de5e14138c56a82e15640240fdc074951f6764f668e
-ghi_chu: 'Chuỗi gia hạn: ban đầu đến 30/04/2026 -> NQ 25/2026/NQ-CP (01/05–30/06/2026) -> NQ 34/2026/NQ-CP (01/07–30/09/2026) -> NQ 43/2026/NQ-CP (01/10–31/12/2026). Bản lưu toàn văn PDF Công báo số 157 (f24c3d3df4eeb56842898de5e14138c56a82e15640240fdc074951f6764f668e) là nguồn bậc A (khác tệp ký số trên VBCP). Kiểm tra trực #1338 ngày 28/12/2026: chưa có NĐ hay NQ-CP mới gia hạn sau 31/12/2026 (20523/BTC-CST & 20931/BTC-CST mới là công văn lấy ý kiến/dự thảo) — hết hạn sẽ quay về Biểu thuế MFN 26/2023/NĐ-CP.'
+ghi_chu: 'Chuỗi gia hạn: ban đầu đến 30/04/2026 -> NQ 25/2026/NQ-CP (01/05–30/06/2026) -> NQ 34/2026/NQ-CP (01/07–30/09/2026) -> NQ 43/2026/NQ-CP (01/10–31/12/2026) -> NQ 54/2026/NQ-CP (01/01–31/03/2027, Điều 1 kéo dài đến hết ngày 31/03/2027). Bản lưu toàn văn PDF Công báo số 157 (f24c3d3df4eeb56842898de5e14138c56a82e15640240fdc074951f6764f668e) là nguồn bậc A (khác tệp ký số trên VBCP). Hết hạn sau 31/03/2027 nếu không kéo dài thêm sẽ quay về Biểu thuế MFN 26/2023/NĐ-CP (#1338).'
 toan_van:
   - raw/download/congbaocdn.chinhphu.vn/72-2026-nd-cp.pdf
   - wiki/sources/72-2026-nd-cp.md
