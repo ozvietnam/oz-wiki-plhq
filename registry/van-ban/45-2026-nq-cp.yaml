@@ -43,7 +43,7 @@ xac_minh:
     Thương đề xuất Bộ Tài chính trình Chính phủ rút ngắn/kéo dài khi cần thiết. Hiện đang còn hiệu lực đến hết
     31-03-2027.
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-12-28'
+  ngay: '2026-12-31'
   boi: agy@ozvietnam
   dieu_khoan:
     - dieu: 1
@@ -63,8 +63,10 @@ xac_minh:
       sha256_pdf: 8d1c8d9404b9ca455d03ffc9575ca4dd69be4ce37285504ad33ebf11579774c3
 ghi_chu: >-
   Nghị quyết quy định thuế TTĐB 0% riêng đối với xăng các loại từ 01/11/2026 đến hết 31/03/2027 (het_hieu_luc_tu:
-  2027-04-01). KHÔNG kéo dài thuế nhập khẩu ưu đãi (72/2026/NĐ-CP, 25/2026/NQ-CP) hay thuế BVMT 0 đồng / miễn kê khai
-  GTGT (Điều 1–2 NQ 19/2026/QH16, NQ 43/2026/NQ-CP) qua mốc 31/12/2026.
+  2027-04-01), được khoản 3 Điều 3 Nghị quyết 54/2026/NQ-CP (hiệu lực từ 01/01/2027) khẳng định tiếp tục áp dụng đến hết
+  31/03/2027 và từ 01/04/2027 quay về Luật 66/2025/QH15. Phần kéo dài thuế NK ưu đãi (72/2026/NĐ-CP, 25/2026/NQ-CP) và
+  thuế BVMT 0 đồng (Điều 1 NQ 19/2026/QH16) đến hết 31/03/2027 do Điều 1–2 NQ 54/2026/NQ-CP quy định; miễn kê khai GTGT
+  (Điều 2 NQ 19/2026/QH16, mã VK240) chấm dứt sau 31/12/2026.
 tu_khoa:
   - xang-dau
   - thue-ttdb

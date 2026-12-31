@@ -13,8 +13,8 @@ xac_minh:
   muc: NGUON_A
   pham_vi: 'thẻ vanban.chinhphu.vn (docid=215926) và toàn văn PDF gốc (raw/download/datafiles.chinhphu.vn/109-2025-ubtvqh15.pdf): Nghị quyết 109/2025/UBTVQH15 thông qua ngày 17-10-2025, có hiệu lực thi hành từ 01-01-2026 đến hết 31-12-2026 theo Điều 1 và khoản 1 Điều 2 (thay thế NQ 60/2024/UBTVQH15 theo khoản 2 Điều 2); đối chiếu đang còn hiệu lực về mức thuế bảo vệ môi trường đối với xăng, dầu, mỡ nhờn năm 2026'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-11-14'
-  boi: tho-bo-ba-01@ozvietnam
+  ngay: '2026-12-31'
+  boi: agy@ozvietnam
   dieu_khoan:
     - dieu: 1
       noi_dung: 'Điều 1. Mức thuế bảo vệ môi trường đối với xăng, dầu, mỡ nhờn 1. Mức thuế bảo vệ môi trường đối với xăng, dầu, mỡ nhờn từ ngày 01 tháng 01 năm 2026 đên hết ngày 31 tháng 12 năm 2026 được quy định như sau: B K Số TT Hàng hóa vinh hight héa) 1 Xăng, trừ etanol lít 2.000 2 __ | Nhiên liệu bay lít 1.500 3 | Dau diesel lit 1.000 4 |Dầuhỏa lit 600 5 | Dau mazut lit 1.000 6 |Dầunhờn lit 1.000 7 |Mỡnhờn kg 1.000'
@@ -22,7 +22,7 @@ xac_minh:
     - dieu: 2
       noi_dung: Điều 2. Điều khoản thi hành 1. Nghị quyết này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2026.
       trang_pdf: 1
-ghi_chu: Crawl từ vanban.chinhphu.vn + datafiles.chinhphu.vn
+ghi_chu: 'Mức thuế BVMT ưu đãi tại khoản 1 Điều 1 áp dụng đến hết 31-12-2026; theo khoản 2 Điều 1, từ ngày 01-01-2027 trở đi thực hiện theo Mục I khoản 1 Điều 1 Nghị quyết 579/2018/UBTVQH14. Lưu ý đối với 5 nhiên liệu quy định tại Điều 1 NQ 19/2026/QH16 (xăng trừ etanol, nhiên liệu bay, dầu diesel, dầu hỏa, dầu mazut), Điều 2 NQ 54/2026/NQ-CP (hiệu lực từ 01-01-2027) tiếp tục kéo dài mức 0 đồng/lít đến hết 31-03-2027; dầu nhờn và mỡ nhờn không nằm trong phạm vi kéo dài của NQ 54/2026/NQ-CP.'
 nguon:
   - url: https://vanban.chinhphu.vn/default.aspx?docid=215926&pageid=27160
     truy_cap: '2026-10-10'

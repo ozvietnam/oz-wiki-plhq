@@ -42,12 +42,15 @@ xac_minh:
     01-10-2026 đến hết ngày 31-12-2026 để khai báo thuế GTGT đối với hàng hóa thuộc đối tượng không phải kê khai, tính
     nộp thuế GTGT; đang còn hiệu lực
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-11-24'
-  boi: gd-bo-ba@ozvietnam
+  ngay: '2026-12-31'
+  boi: agy@ozvietnam
 ghi_chu: >-
   Hướng dẫn khai báo trên VNACCS/VCIS theo Nghị quyết 43/2026/NQ-CP: mục 2 quy định tiếp tục sử dụng mã VK240 tại chỉ
   tiêu "Mã áp dụng thuế suất/mức thuế và thu khác" từ ngày 01/10/2026 đến hết ngày 31/12/2026 cho mặt hàng xăng, dầu,
-  nguyên liệu sản xuất xăng, dầu và nhiên liệu bay thuộc đối tượng không phải kê khai, tính nộp thuế GTGT.
+  nguyên liệu sản xuất xăng, dầu và nhiên liệu bay thuộc đối tượng không phải kê khai, tính nộp thuế GTGT. Sau mốc
+  31/12/2026, Nghị quyết 54/2026/NQ-CP (hiệu lực từ 01/01/2027) CHỈ kéo dài Điều 1 NQ 19/2026/QH16 (thuế BVMT) cùng
+  25/2026/NQ-CP, 72/2026/NĐ-CP đến hết 31/03/2027, KHÔNG kéo dài Điều 2 NQ 19/2026/QH16 — từ 01/01/2027 thuế GTGT thực
+  hiện theo Luật 48/2024/QH15 sửa đổi.
 toan_van:
   - raw/download/files.customs.gov.vn/22446-chq-nvthq-2026.pdf
   - raw/ocr/22446-chq-nvthq-2026.ocr.txt
