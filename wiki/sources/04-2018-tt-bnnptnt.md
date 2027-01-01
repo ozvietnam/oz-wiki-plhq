@@ -3,7 +3,7 @@ id: 04-2018-tt-bnnptnt
 title: "04/2018/TT-BNNPTNT — Quy định tiêu chí, trình tự, thủ tục công nhận tiến bộ kỹ thuật trong nông nghiệp"
 type: source
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2027-01-01
 authors:
   - Bộ Nông nghiệp và Phát triển nông thôn
 year: 2018
@@ -40,7 +40,7 @@ Từ ngày **01/09/2026**, Điều 8 Thông tư [[sources/22-2026-tt-bnnmt]] đ�
 | Mốc thời gian | Sự kiện pháp lý | Tình trạng |
 |---|---|---|
 | **03/05/2018** | Ban hành `04/2018/TT-BNNPTNT` | Đã ban hành |
-| **01/07/2018** | Có hiệu lực thi hành; thay thế `13-2015-tt-bnnptnt` (Điều 11) | Hiệu lực gốc |
+| **01/07/2018** | Có hiệu lực thi hành; thay thế `13-2015-tt-bnnptnt` (Điều 12 khoản 2) | Hiệu lực gốc |
 | **01/09/2026** | **Điều 8** Thông tư [[sources/22-2026-tt-bnnmt]] sửa đổi, bổ sung liên quan phân cấp, cắt giảm thủ tục hành chính | **`HET_HIEU_LUC_MOT_PHAN`** |
 
 ---
@@ -51,9 +51,9 @@ Văn bản dài 21 trang PDF Công báo (Số 701 + 702), bố cục gồm **3 C
 
 | Phần | Điều | Nội dung trọng tâm |
 |---|---|---|
-| **Chương I — Quy định chung** | Điều 1 – Điều 3 | Phạm vi điều chỉnh (công nhận tiến bộ kỹ thuật gồm giống mới ngoài diện luật định riêng, quy trình công nghệ, thiết bị, sản phẩm kỹ thuật mới; **loại trừ** đối tượng đăng ký/khảo nghiệm chuyên ngành theo Điều 1 khoản 2); giải thích từ ngữ; quyền và nghĩa vụ của tổ chức, cá nhân đề nghị công nhận. |
-| **Chương II — Tiêu chí, trình tự, thủ tục công nhận tiến bộ kỹ thuật** | Điều 4 – Điều 10 | Tiêu chí công nhận (tính mới, tính hiệu quả kinh tế – kỹ thuật – xã hội – môi trường, khả năng áp dụng và nhân rộng); hồ sơ đề nghị; thẩm quyền tiếp nhận/thẩm định của Tổng cục/Cục chuyên ngành; thành lập Hội đồng khoa học và công nghệ đánh giá; ban hành Quyết định công nhận; công bố, quản lý và hủy bỏ công nhận tiến bộ kỹ thuật. |
-| **Chương III — Điều khoản thi hành** | Điều 11 – Điều 12 | Hiệu lực từ **01/07/2018**, thay thế `13-2015-tt-bnnptnt`, chuyển tiếp hồ sơ và trách nhiệm thi hành. |
+| **Chương I — Quy định chung** | Điều 1 – Điều 3 | Phạm vi điều chỉnh (công nhận tiến bộ kỹ thuật gồm giống mới ngoài diện luật định riêng, quy trình công nghệ, thiết bị, sản phẩm kỹ thuật mới; **loại trừ** đối tượng đăng ký/khảo nghiệm chuyên ngành theo Điều 1 khoản 2); đối tượng áp dụng; cơ quan thực hiện là các Tổng cục, Cục chuyên ngành thuộc Bộ NN&PTNT. |
+| **Chương II — Tiêu chí, trình tự, thủ tục công nhận tiến bộ kỹ thuật** | Điều 4 – Điều 10 | Tiêu chí công nhận (tính mới, tính hiệu quả kinh tế – kỹ thuật – xã hội – môi trường, khả năng áp dụng và nhân rộng); hồ sơ đề nghị; thẩm quyền tiếp nhận/thẩm định của Tổng cục/Cục chuyên ngành; thành lập Hội đồng khoa học và công nghệ đánh giá; ban hành Quyết định công nhận; công bố và trách nhiệm Sở NN&PTNT. |
+| **Chương III — Điều khoản thi hành** | Điều 11 – Điều 12 | Quyền và nghĩa vụ của tổ chức, cá nhân có tiến bộ kỹ thuật được công nhận (Điều 11); hiệu lực từ **01/07/2018**, thay thế `13-2015-tt-bnnptnt` và chuyển tiếp (Điều 12). |
 | **Phụ lục (Mẫu số 01 – Mẫu số 10)** | — | Mẫu đơn đề nghị, báo cáo kết quả thực hiện tiến bộ kỹ thuật, phiếu nhận xét phản biện, biên bản họp Hội đồng và Quyết định công nhận. |
 
 ---

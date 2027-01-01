@@ -3,7 +3,7 @@ id: kiem-tra-chat-luong-bxd
 title: "Kiểm tra chất lượng sản phẩm hàng hóa BXD"
 type: concept
 created: 2026-10-09
-updated: 2026-10-09
+updated: 2027-01-01
 key_sources:
   - 49-2026-tt-bxd
   - 49-pl1-2026-tt-bxd
@@ -49,5 +49,5 @@ Khi hàng hóa có mã HS nằm trong PL I hoặc PL II của TT 49/2026/TT-BXD 
 ## Notes
 
 - TT 49/2026/TT-BXD thay thế 12/2022/TT-BGTVT + 62/2024/TT-BGTVT (bãi toàn bộ) + 71/2025/TT-BXD (bãi 1 phần)
-- Có hiệu lực 01/7/2026 (khoản 2-3 Điều 5 từ 01/7/2029)
+- Có hiệu lực 01/7/2026 (riêng khoản 1, khoản 2 và khoản 3 Điều 5 từ 01/7/2029 theo khoản 2 Điều 6)
 - Cơ quan quản lý: Vụ Khoa học Công nghệ & Môi trường (BXD)

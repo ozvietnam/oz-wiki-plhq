@@ -3,7 +3,7 @@ id: kiem-tra-chuyen-nganh
 title: "Kiểm tra chuyên ngành (KTCL) — khung 3 mức rủi ro từ 01/7/2026"
 type: concept
 created: 2026-10-12
-updated: 2026-10-12
+updated: 2027-01-01
 key_sources:
   - 37-2026-nd-cp
   - 19-2024-tt-byt
@@ -27,7 +27,7 @@ tags: [ktcl, kiem-tra-chuyen-nganh, nhom-hang, rui-ro, an-toan-thuc-pham, attp, 
 
 **Kiểm tra chuyên ngành (KTCL)** là thủ tục nhà nước kiểm tra chất lượng, an toàn thực phẩm, kiểm dịch động thực vật, kiểm dịch y tế... đối với hàng hóa XNK, do các bộ quản lý ngành thực hiện (không phải hải quan).
 
-Từ **01/7/2026**, khung 3 mức rủi ro theo **NĐ 37/2026/NĐ-CP** thay thế cho cơ chế "tất cả đều phải KTCL" trước đó:
+**NĐ 37/2026/NĐ-CP** (hiệu lực từ **23/01/2026** theo khoản 1 Điều 97; áp dụng chuyển tiếp danh mục nhóm 1/2 cũ đến hết **30/06/2026** và chính thức bãi bỏ `132/2008/NĐ-CP`, `74/2018/NĐ-CP` để vận hành khung 3 mức rủi ro từ **01/07/2026** theo khoản 2–3 Điều 97) thay thế cho cơ chế "tất cả đều phải KTCL" trước đó:
 - **Mức 1 (thấp)**: miễn kiểm tra
 - **Mức 2 (vừa)**: kiểm tra giảm (giám sát)
 - **Mức 3 (cao)**: kiểm tra chặt (lấy mẫu, thử nghiệm)
@@ -90,7 +90,7 @@ Mỗi bộ có danh mục hàng riêng kèm mã HS (gọi là "danh mục KTCL" 
 - [[sources/27-2026-tt-byt]] — DM thực phẩm, dụng cụ BYT
 - [[sources/28-2026-tt-byt]] — DM thuốc, vắc xin, sinh phẩm BYT
 - [[sources/1725-qd-bct]] — DM hiệu suất năng lượng BCT
-- **125/2021/TT-BCA** — DM pháo hoa, vật liệu nổ BCA (chưa có wiki source)
+- [[sources/125-2021-tt-bca]] — DM pháo hoa, vật liệu nổ BCA *(đang hiệu lực đến hết `21/06/2027`, sẽ được thay thế bởi [[sources/194-2026-tt-bca]] từ `22/06/2027`)*
 
 ## Related concepts
 
@@ -100,7 +100,7 @@ Mỗi bộ có danh mục hàng riêng kèm mã HS (gọi là "danh mục KTCL" 
 - [[concepts/ktcl-bnv-2026]] — Thiết bị giám sát BNV
 - [[concepts/ktcl-bca-2026]] — Pháo hoa BCA
 - [[concepts/ktcl-bxd-vlxd-2026]] — Vật liệu xây dựng BXD
-- **KTCL BCT 2026** (TT 1725/QĐ + 765/QĐ — DM hiệu suất năng lượng, cắt giảm KTCL) — concept KTCL BCT 2026 chưa có wiki
+- [[concepts/ktcl-bct-2026]] — KTCL BCT 2026 (`33/2026/TT-BCT` & `28/2026/TT-BCT`)
 - [[concepts/muc-do-rui-ro-hang-hoa]] — Mức rủi ro theo NĐ 37/2026
 
 ## Notes
