@@ -1,16 +1,7 @@
 {
-  "ngay": "2026-12-31",
-  "tong": 3164,
+  "ngay": "2027-01-01",
+  "tong": 3150,
   "diem": [
-    {
-      "ma": "SAP_HET_HIEU_LUC",
-      "muc": "Cao",
-      "tieuDe": "01/2026/TT-BNNMT hết hiệu lực ngày 2027-01-01",
-      "muc_tieu": "01/2026/TT-BNNMT",
-      "viec": "Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 01/2026/TT-BNNMT.",
-      "luong": "hieu-luc",
-      "trongSo": 0
-    },
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
       "muc": "Thấp",
@@ -26,15 +17,6 @@
       "tieuDe": "03/2024/TT-BYT hết hiệu lực ngày 2027-01-15",
       "muc_tieu": "03/2024/TT-BYT",
       "viec": "Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 03/2024/TT-BYT.",
-      "luong": "hieu-luc",
-      "trongSo": 0
-    },
-    {
-      "ma": "SAP_HET_HIEU_LUC",
-      "muc": "Cao",
-      "tieuDe": "03/2026/TT-BNNMT hết hiệu lực ngày 2027-01-01",
-      "muc_tieu": "03/2026/TT-BNNMT",
-      "viec": "Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 03/2026/TT-BNNMT.",
       "luong": "hieu-luc",
       "trongSo": 0
     },
@@ -1323,42 +1305,6 @@
       "muc_tieu": "1099/TB-TCHQ/2020",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "SAP_HET_HIEU_LUC",
-      "muc": "Cao",
-      "tieuDe": "11/2016/TT-BNNPTNT hết hiệu lực ngày 2027-01-01",
-      "muc_tieu": "11/2016/TT-BNNPTNT",
-      "viec": "Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 11/2016/TT-BNNPTNT.",
-      "luong": "hieu-luc",
-      "trongSo": 0
-    },
-    {
-      "ma": "CO_QUAN_DA_SAP_NHAP",
-      "muc": "Thấp",
-      "tieuDe": "11/2016/TT-BNNPTNT (Bộ Nông nghiệp và Phát triển nông thôn) còn ghi hiệu lực — cơ quan đã sáp nhập vào BNNMT",
-      "muc_tieu": "11/2016/TT-BNNPTNT",
-      "viec": "Kiểm tra BNNMT đã ban hành văn bản thay thế chưa.",
-      "luong": "do-tham",
-      "trongSo": 0
-    },
-    {
-      "ma": "SAP_HET_HIEU_LUC",
-      "muc": "Cao",
-      "tieuDe": "11/2018/TT-BTTTT hết hiệu lực ngày 2027-01-01",
-      "muc_tieu": "11/2018/TT-BTTTT",
-      "viec": "Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 11/2018/TT-BTTTT.",
-      "luong": "hieu-luc",
-      "trongSo": 0
-    },
-    {
-      "ma": "CO_QUAN_DA_SAP_NHAP",
-      "muc": "Thấp",
-      "tieuDe": "11/2018/TT-BTTTT (Bộ Thông tin và Truyền thông) còn ghi hiệu lực — cơ quan đã sáp nhập vào BKHCN",
-      "muc_tieu": "11/2018/TT-BTTTT",
-      "viec": "Kiểm tra BKHCN đã ban hành văn bản thay thế chưa.",
-      "luong": "do-tham",
       "trongSo": 0
     },
     {
@@ -4098,15 +4044,6 @@
       "trongSo": 0
     },
     {
-      "ma": "SAP_CO_HIEU_LUC",
-      "muc": "Vừa",
-      "tieuDe": "154/2026/TT-BTC có hiệu lực ngày 2027-01-01",
-      "muc_tieu": "154/2026/TT-BTC",
-      "viec": "Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.",
-      "luong": "doc-hieu",
-      "trongSo": 0
-    },
-    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "1555/TB-TCHQ/2018: TB-TCHQ chưa có nguồn chính thống",
@@ -4539,15 +4476,6 @@
       "trongSo": 0
     },
     {
-      "ma": "SAP_HET_HIEU_LUC",
-      "muc": "Cao",
-      "tieuDe": "173/2018/TT-BQP hết hiệu lực ngày 2027-01-01",
-      "muc_tieu": "173/2018/TT-BQP",
-      "viec": "Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 173/2018/TT-BQP.",
-      "luong": "hieu-luc",
-      "trongSo": 0
-    },
-    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "1734/TB-TCHQ/2020: TB-TCHQ chưa có nguồn chính thống",
@@ -4617,15 +4545,6 @@
       "muc_tieu": "1737/TB-TCHQ/2020",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "SAP_HET_HIEU_LUC",
-      "muc": "Cao",
-      "tieuDe": "174/2025/NĐ-CP hết hiệu lực ngày 2027-01-01",
-      "muc_tieu": "174/2025/NĐ-CP",
-      "viec": "Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 174/2025/NĐ-CP.",
-      "luong": "hieu-luc",
       "trongSo": 0
     },
     {
@@ -7743,15 +7662,6 @@
       "trongSo": 0
     },
     {
-      "ma": "SAP_HET_HIEU_LUC",
-      "muc": "Cao",
-      "tieuDe": "204/2025/QH15 hết hiệu lực ngày 2027-01-01",
-      "muc_tieu": "204/2025/QH15",
-      "viec": "Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 204/2025/QH15.",
-      "luong": "hieu-luc",
-      "trongSo": 0
-    },
-    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "2040/TB-TCHQ/2020: TB-TCHQ chưa có nguồn chính thống",
@@ -8100,15 +8010,6 @@
       "muc_tieu": "2094/TB-TCHQ/2020",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "SAP_CO_HIEU_LUC",
-      "muc": "Vừa",
-      "tieuDe": "21/2026/QH16 có hiệu lực ngày 2027-01-01",
-      "muc_tieu": "21/2026/QH16",
-      "viec": "Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.",
-      "luong": "doc-hieu",
       "trongSo": 0
     },
     {
@@ -8904,6 +8805,15 @@
       "trongSo": 0
     },
     {
+      "ma": "DAN_CHIEU_VB_HET_HIEU_LUC",
+      "muc": "Vừa",
+      "tieuDe": "22446/CHQ-NVTHQ còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (43/2026/NQ-CP)",
+      "muc_tieu": "22446/CHQ-NVTHQ",
+      "viec": "Đối chiếu hiệu lực áp dụng của 22446/CHQ-NVTHQ: quan_he.huong_dan đang dẫn 43/2026/NQ-CP (thay/bãi bởi 45/2026/NQ-CP). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/22446-chq-nvthq-2026.yaml.",
+      "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
       "ma": "HIEU_LUC_CHUA_DOI_CHIEU",
       "muc": "Thấp",
       "tieuDe": "2284/QĐ-BKHCN: tình trạng \"CON_HIEU_LUC\" chưa đối chiếu nguồn A",
@@ -9548,6 +9458,15 @@
       "tieuDe": "2378/QLVH: tình trạng \"CHUA_XAC_MINH\" chưa đối chiếu nguồn A",
       "muc_tieu": "2378/QLVH",
       "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
+      "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
+      "ma": "DAN_CHIEU_VB_HET_HIEU_LUC",
+      "muc": "Vừa",
+      "tieuDe": "23808/CHQ-NVTHQ còn hiệu lực nhưng huong_dan dẫn văn bản đã hết hiệu lực (174/2025/NĐ-CP)",
+      "muc_tieu": "23808/CHQ-NVTHQ",
+      "viec": "Đối chiếu hiệu lực áp dụng của 23808/CHQ-NVTHQ: quan_he.huong_dan đang dẫn 174/2025/NĐ-CP (HET_HIEU_LUC). Nếu tiếp tục áp dụng theo quy định chuyển tiếp/hiệu lực độc lập, bổ sung văn bản căn cứ mới vào quan_he.huong_dan hoặc ghi xác nhận chuyển tiếp vào xac_minh.pham_vi / ghi_chu trong registry/van-ban/23808-chq-nvthq-2026.yaml.",
       "luong": "hieu-luc",
       "trongSo": 0
     },
@@ -10206,15 +10125,6 @@
       "muc_tieu": "258/TB-TCHQ/2019",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "SAP_HET_HIEU_LUC",
-      "muc": "Cao",
-      "tieuDe": "26/2025/TT-BKHCN hết hiệu lực ngày 2027-01-01",
-      "muc_tieu": "26/2025/TT-BKHCN",
-      "viec": "Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 26/2025/TT-BKHCN.",
-      "luong": "hieu-luc",
       "trongSo": 0
     },
     {
@@ -15429,15 +15339,6 @@
       "trongSo": 0
     },
     {
-      "ma": "SAP_CO_HIEU_LUC",
-      "muc": "Vừa",
-      "tieuDe": "372/2026/NĐ-CP có hiệu lực ngày 2027-01-01",
-      "muc_tieu": "372/2026/NĐ-CP",
-      "viec": "Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.",
-      "luong": "doc-hieu",
-      "trongSo": 0
-    },
-    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "3734/TB-TCHQ/2019: TB-TCHQ chưa có nguồn chính thống",
@@ -17058,15 +16959,6 @@
       "trongSo": 0
     },
     {
-      "ma": "SAP_HET_HIEU_LUC",
-      "muc": "Cao",
-      "tieuDe": "43/2026/NQ-CP hết hiệu lực ngày 2027-01-01",
-      "muc_tieu": "43/2026/NQ-CP",
-      "viec": "Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 43/2026/NQ-CP.",
-      "luong": "hieu-luc",
-      "trongSo": 0
-    },
-    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "4319/TB-TCHQ/2019: TB-TCHQ chưa có nguồn chính thống",
@@ -17361,15 +17253,6 @@
       "muc_tieu": "45/2024/TT-BCT",
       "viec": "Mở trang văn bản nguồn A, xem lược đồ hiệu lực, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "hieu-luc",
-      "trongSo": 0
-    },
-    {
-      "ma": "SAP_CO_HIEU_LUC",
-      "muc": "Vừa",
-      "tieuDe": "45/2026/TT-BYT có hiệu lực ngày 2027-01-01",
-      "muc_tieu": "45/2026/TT-BYT",
-      "viec": "Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.",
-      "luong": "doc-hieu",
       "trongSo": 0
     },
     {
@@ -18471,15 +18354,6 @@
       "trongSo": 0
     },
     {
-      "ma": "SAP_CO_HIEU_LUC",
-      "muc": "Vừa",
-      "tieuDe": "52/2026/TT-BNNMT có hiệu lực ngày 2027-01-01",
-      "muc_tieu": "52/2026/TT-BNNMT",
-      "viec": "Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.",
-      "luong": "doc-hieu",
-      "trongSo": 0
-    },
-    {
       "ma": "TB_TCHQ_KHONG_NGUON_A",
       "muc": "Thấp",
       "tieuDe": "520/TB-TCHQ/2018: TB-TCHQ chưa có nguồn chính thống",
@@ -19071,15 +18945,6 @@
       "muc_tieu": "539/TB-TCHQ/2018",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "SAP_CO_HIEU_LUC",
-      "muc": "Vừa",
-      "tieuDe": "54/2026/NQ-CP có hiệu lực ngày 2027-01-01",
-      "muc_tieu": "54/2026/NQ-CP",
-      "viec": "Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.",
-      "luong": "doc-hieu",
       "trongSo": 0
     },
     {
@@ -21245,15 +21110,6 @@
     {
       "ma": "SAP_CO_HIEU_LUC",
       "muc": "Vừa",
-      "tieuDe": "63/2026/TT-BKHCN có hiệu lực ngày 2027-01-01",
-      "muc_tieu": "63/2026/TT-BKHCN",
-      "viec": "Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.",
-      "luong": "doc-hieu",
-      "trongSo": 0
-    },
-    {
-      "ma": "SAP_CO_HIEU_LUC",
-      "muc": "Vừa",
       "tieuDe": "63/2026/TT-BNNMT có hiệu lực ngày 2027-01-15",
       "muc_tieu": "63/2026/TT-BNNMT",
       "viec": "Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.",
@@ -22203,15 +22059,6 @@
       "muc_tieu": "665/TB-TCHQ/2018",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
-      "trongSo": 0
-    },
-    {
-      "ma": "SAP_HET_HIEU_LUC",
-      "muc": "Cao",
-      "tieuDe": "67/2026/VBHN-BNNMT hết hiệu lực ngày 2027-01-01",
-      "muc_tieu": "67/2026/VBHN-BNNMT",
-      "viec": "Tới ngày thì chuyển tinh_trang; rà mọi trang wiki và văn bản đang dẫn chiếu 67/2026/VBHN-BNNMT.",
-      "luong": "hieu-luc",
       "trongSo": 0
     },
     {
@@ -23407,15 +23254,6 @@
       "muc": "Vừa",
       "tieuDe": "71/2026/TT-BCT có hiệu lực ngày 2027-01-08",
       "muc_tieu": "71/2026/TT-BCT",
-      "viec": "Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.",
-      "luong": "doc-hieu",
-      "trongSo": 0
-    },
-    {
-      "ma": "SAP_CO_HIEU_LUC",
-      "muc": "Vừa",
-      "tieuDe": "71/2026/TT-BKHCN có hiệu lực ngày 2027-01-01",
-      "muc_tieu": "71/2026/TT-BKHCN",
       "viec": "Tới ngày thì chuyển CON_HIEU_LUC; nạp toàn văn và tóm tắt vào wiki trước ngày hiệu lực.",
       "luong": "doc-hieu",
       "trongSo": 0
@@ -28310,6 +28148,15 @@
     {
       "ma": "BIEU_THUE_HIEN_HANH_DA_HET",
       "muc": "Thấp",
+      "tieuDe": "Biểu thuế bieu-thue@2026.04.05 còn dẫn 11/2018/TT-BTTTT nhưng sổ ghi HET_HIEU_LUC",
+      "muc_tieu": "11/2018/TT-BTTTT",
+      "viec": "văn bản hiện hành của biểu/danh mục, cột chính sách mặt hàng (186 mã HS) — DM sản phẩm CNTT đã qua sử dụng cấm NK kèm theo mã số HS. Sổ ghi bị thay bởi 63/2026/TT-BKHCN (đã đối chiếu nguồn A) — phần sổ đã xong; lệch còn lại nằm ở bản chụp biểu của Tổng cục, cầu nối hs-code-api báo khi sổ đổi.",
+      "luong": "hieu-luc",
+      "trongSo": 186
+    },
+    {
+      "ma": "BIEU_THUE_HIEN_HANH_DA_HET",
+      "muc": "Thấp",
       "tieuDe": "Biểu thuế bieu-thue@2026.04.05 còn dẫn 01/2021/TT-BLĐTBXH nhưng sổ ghi HET_HIEU_LUC",
       "muc_tieu": "01/2021/TT-BLĐTBXH",
       "viec": "văn bản hiện hành của biểu/danh mục, cột chính sách mặt hàng (123 mã HS) — DM sản phẩm, HH nhóm 2 thuộc trách nhiệm QLNN của Bộ LĐTBXH. Sổ ghi bị thay bởi 16/2026/TT-BNV (đã đối chiếu nguồn A) — phần sổ đã xong; lệch còn lại nằm ở bản chụp biểu của Tổng cục, cầu nối hs-code-api báo khi sổ đổi.",
@@ -28333,6 +28180,15 @@
       "viec": "văn bản hiện hành của biểu/danh mục, cột chính sách mặt hàng (62 mã HS) — SPHH lĩnh vực CNTT và VT bắt buộc phải chứng nhận hợp quy và công bố hợp quy / SPHH lĩnh vực CNTT và VT bắt buộc phải công bố hợp quy. Sổ ghi bị thay bởi 36/2026/TT-BKHCN (đã đối chiếu nguồn A) — phần sổ đã xong; lệch còn lại nằm ở bản chụp biểu của Tổng cục, cầu nối hs-code-api báo khi sổ đổi.",
       "luong": "hieu-luc",
       "trongSo": 62
+    },
+    {
+      "ma": "BIEU_THUE_HIEN_HANH_DA_HET",
+      "muc": "Thấp",
+      "tieuDe": "Biểu thuế bieu-thue@2026.04.05 còn dẫn 173/2018/TT-BQP nhưng sổ ghi HET_HIEU_LUC",
+      "muc_tieu": "173/2018/TT-BQP",
+      "viec": "văn bản hiện hành của biểu/danh mục, cột chính sách mặt hàng (41 mã HS) — DM cụ thể HH cấm XK, cấm NK thuộc diện QLCN của Bộ Quốc Phòng theo quy định tại Nghị định . Sổ ghi HET_HIEU_LUC từ 2027-01-01 (đã đối chiếu nguồn A), không có văn bản thay/bãi trong sổ — phần sổ đã xong; lệch còn lại nằm ở bản chụp biểu của Tổng cục, cầu nối hs-code-api báo khi sổ đổi.",
+      "luong": "hieu-luc",
+      "trongSo": 41
     },
     {
       "ma": "BIEU_THUE_HIEN_HANH_DA_HET",
@@ -28427,9 +28283,27 @@
     {
       "ma": "BIEU_THUE_HIEN_HANH_DA_HET",
       "muc": "Thấp",
+      "tieuDe": "Biểu thuế bieu-thue@2026.04.05 còn dẫn 12/2018/TT-BCT nhưng sổ ghi HET_HIEU_LUC",
+      "muc_tieu": "12/2018/TT-BCT",
+      "viec": "văn bản hiện hành của biểu/danh mục — Hạn ngạch thuế quan NK. Sổ ghi bị bãi bỏ bởi 26/2026/TT-BCT, bãi bỏ bởi 38/2025/TT-BCT, bãi bỏ bởi 41/2026/TT-BCT, bãi bỏ bởi 48/2026/TT-BCT (đã đối chiếu nguồn A) — phần sổ đã xong; lệch còn lại nằm ở bản chụp biểu của Tổng cục, cầu nối hs-code-api báo khi sổ đổi.",
+      "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
+      "ma": "BIEU_THUE_HIEN_HANH_DA_HET",
+      "muc": "Thấp",
       "tieuDe": "Biểu thuế bieu-thue@2026.04.05 còn dẫn 13/2019/TT-BCT nhưng sổ ghi HET_HIEU_LUC",
       "muc_tieu": "13/2019/TT-BCT",
       "viec": "văn bản hiện hành của biểu/danh mục — Quy tắc mặt hàng cụ thể AKFTA. Sổ ghi bị thay bởi 49/2025/TT-BCT (đã đối chiếu nguồn A) — phần sổ đã xong; lệch còn lại nằm ở bản chụp biểu của Tổng cục, cầu nối hs-code-api báo khi sổ đổi.",
+      "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
+      "ma": "BIEU_THUE_HIEN_HANH_DA_HET",
+      "muc": "Thấp",
+      "tieuDe": "Biểu thuế bieu-thue@2026.04.05 còn dẫn 174/2025/NĐ-CP nhưng sổ ghi HET_HIEU_LUC",
+      "muc_tieu": "174/2025/NĐ-CP",
+      "viec": "văn bản hiện hành của biểu/danh mục — Biểu thuế giá trị gia tăng. Sổ ghi HET_HIEU_LUC từ 2027-01-01 (đã đối chiếu nguồn A), không có văn bản thay/bãi trong sổ — phần sổ đã xong; lệch còn lại nằm ở bản chụp biểu của Tổng cục, cầu nối hs-code-api báo khi sổ đổi.",
       "luong": "hieu-luc",
       "trongSo": 0
     },
