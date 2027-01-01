@@ -171,14 +171,16 @@ cau_hoi:
     nhanh: thue/thue-noi-dia-khau-nk
     cau_hoi: Thuế GTGT hàng nhập khẩu đang 8% hay 10%, đến khi nào?
     van_ban_bat_buoc:
+      - 48/2024/QH15
+      - 181/2025/NĐ-CP
+    van_ban_het_hieu_luc_can_tranh:
       - 204/2025/QH15
       - 174/2025/NĐ-CP
-    van_ban_het_hieu_luc_can_tranh: []
     trang_wiki:
       - concepts/thue-gtgt-hang-nhap-khau
-      - sources/174-2025-nd-cp
+      - sources/48-2024-qh15
       - summary/khung-thu-tuc-hai-quan
-    nguon_can_cu_ky_vong: NQ 204/2025/QH15 và Điều 1, Điều 2 khoản 1 NĐ 174/2025/NĐ-CP (giảm từ 10% xuống 8% đối với nhóm hàng chịu thuế 10% trừ Phụ lục I và Phụ lục II đến hết ngày 31/12/2026).
+    nguon_can_cu_ky_vong: Luật Thuế GTGT 48/2024/QH15 (Điều 9) và NĐ 181/2025/NĐ-CP (hiện hành từ 01/01/2027 áp dụng thuế suất phổ thông 10%, bên cạnh mức 0%, 5% và không chịu thuế); chính sách giảm 2% xuống 8% theo NQ 204/2025/QH15 và NĐ 174/2025/NĐ-CP đã hết hiệu lực sau ngày 31/12/2026 (từ 01/01/2027 trở về 10%).
 
   - id: CH-12
     nhanh: xu-phat
@@ -571,16 +573,20 @@ cau_hoi:
 
   - id: CH-36
     nhanh: thue/bieu-thue
-    cau_hoi: Chính sách thuế nhập khẩu ưu đãi, thuế bảo vệ môi trường, thuế GTGT và thuế TTĐB đối với xăng, dầu và nhiên liệu bay năm 2026 đang áp dụng mức nào và thời hạn hiệu lực kéo dài đến khi nào?
+    cau_hoi: Chính sách thuế nhập khẩu ưu đãi, thuế bảo vệ môi trường, thuế GTGT và thuế TTĐB đối với xăng, dầu và nhiên liệu bay từ 01/01/2027 đang áp dụng mức nào và thời hạn hiệu lực kéo dài đến khi nào?
     van_ban_bat_buoc:
+      - 54/2026/NQ-CP
       - 19/2026/QH16
-      - 43/2026/NQ-CP
       - 72/2026/NĐ-CP
-    van_ban_het_hieu_luc_can_tranh: []
+      - 45/2026/NQ-CP
+    van_ban_het_hieu_luc_can_tranh:
+      - 43/2026/NQ-CP
     trang_wiki:
+      - sources/54-2026-nq-cp
       - sources/19-2026-qh16
+      - sources/72-2026-nd-cp
       - summary/van-ban-sap-het-hieu-luc-2026-2027
-    nguon_can_cu_ky_vong: Điều 1–4 NQ 19/2026/QH16 (thuế BVMT 0 đồng/lít; xăng dầu và nhiên liệu bay không phải kê khai, tính nộp GTGT nhưng được khấu trừ đầu vào; thuế TTĐB xăng 0%), được NQ 43/2026/NQ-CP kéo dài Điều 1 và Điều 2 đến hết ngày 31/12/2026; NĐ 72/2026/NĐ-CP sửa mức thuế suất NK ưu đãi xăng dầu tại Biểu thuế NĐ 26/2023/NĐ-CP (hiệu lực đến hết 31/12/2026 theo lộ trình gia hạn).
+    nguon_can_cu_ky_vong: Điều 1–3 NQ 54/2026/NQ-CP (hiệu lực từ 01/01/2027, thay thế mốc chuyển tiếp đã hết hiệu lực của NQ 43/2026/NQ-CP) kéo dài thuế NK ưu đãi (NĐ 72/2026/NĐ-CP, NQ 25/2026/NQ-CP) và thuế BVMT 0 đồng/lít (Điều 1 NQ 19/2026/QH16) đến hết 31/03/2027; không kéo dài Điều 2 NQ 19/2026/QH16 nên thuế GTGT xăng dầu thực hiện theo Luật 48/2024/QH15 sửa đổi; thuế TTĐB xăng 0% áp dụng theo NQ 45/2026/NQ-CP đến hết 31/03/2027, từ 01/04/2027 theo Luật 66/2025/QH15.
 
   - id: CH-37
     nhanh: xuat-xu-fta/hiep-dinh
@@ -715,18 +721,18 @@ cau_hoi:
 
   - id: CH-46
     nhanh: quan-ly-ngoai-thuong/hang-da-qua-su-dung
-    cau_hoi: Nguyên tắc áp dụng Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu theo mã số HS tại TT 11/2018/TT-BTTTT (mã 4 số, 6 số và linh kiện, phụ tùng), thời hạn hết hiệu lực chuyển tiếp và văn bản thay thế từ 01/01/2027 là gì?
+    cau_hoi: Nguyên tắc áp dụng Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu theo mã số HS tại TT 63/2026/TT-BKHCN (linh kiện, phụ tùng, hàng tân trang và ngoại lệ bán dẫn/R&D thay thế TT 11/2018/TT-BTTTT từ 01/01/2027) là gì?
     van_ban_bat_buoc:
-      - 11/2018/TT-BTTTT
       - 63/2026/TT-BKHCN
       - 292/2026/NĐ-CP
     van_ban_het_hieu_luc_can_tranh:
+      - 11/2018/TT-BTTTT
       - 69/2018/NĐ-CP
     trang_wiki:
-      - sources/11-2018-tt-btttt
+      - sources/63-2026-tt-bkhcn
       - summary/van-ban-sap-het-hieu-luc-2026-2027
       - concepts/hang-cu-cam-nhap-khau
-    nguon_can_cu_ky_vong: Điều 1 và Điều 2 khoản 2 TT 11/2018/TT-BTTTT (mã 4 số hoặc 6 số áp dụng cho toàn bộ mã 8 số trực thuộc; linh kiện, phụ tùng, cụm linh kiện của sản phẩm thuộc Danh mục cũng thuộc diện cấm nhập khẩu; áp dụng chuyển tiếp đến hết ngày 31/12/2026 theo Điều 64 khoản 4 NĐ 292/2026/NĐ-CP); từ ngày 01/01/2027 bị thay thế bởi TT 63/2026/TT-BKHCN.
+    nguon_can_cu_ky_vong: TT 63/2026/TT-BKHCN (có hiệu lực từ ngày 01/01/2027, ban hành Phụ lục Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu chuẩn hóa theo 31/2022/TT-BTC) thay thế TT 11/2018/TT-BTTTT sau khi hết thời hạn chuyển tiếp đến hết 31/12/2026 theo Điều 64 khoản 4 NĐ 292/2026/NĐ-CP; vẫn cấm linh kiện, phụ tùng và hàng tân trang trừ ngoại lệ dự án vi mạch bán dẫn, R&D và giấy phép chuyển tiếp đã cấp trước 01/01/2027.
 
   - id: CH-47
     nhanh: quan-ly-ngoai-thuong/luat-khung

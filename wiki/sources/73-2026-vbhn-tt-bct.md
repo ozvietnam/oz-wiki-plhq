@@ -3,7 +3,7 @@ id: 73-2026-vbhn-tt-bct
 title: "Văn bản hợp nhất 73/2026/VBHN-TT-BCT - Hợp nhất Thông tư 08/2023/TT-BCT sửa đổi Danh mục chi tiết mã HS"
 type: source
 created: 2026-11-22
-updated: 2026-12-22
+updated: 2027-01-01
 authors:
   - "Bộ Công Thương"
 year: 2026
@@ -56,7 +56,7 @@ Toàn văn hợp nhất gồm **3 Điều** và hệ thống **Phụ lục I–V
 ## Nội dung
 
 - **Danh mục đã bãi bỏ trong chuỗi hợp nhất**:
-  - `Phụ lục I` và `Phụ lục II` của `08/2023/TT-BCT` lần lượt bị bãi bỏ bởi `điểm c khoản 3 Điều 20` [[sources/48-2026-tt-bct]] và `điểm c khoản 2 Điều 6` của `41-2026-TT-BCT` (từ 05/09/2026). Riêng **Danh mục thiết bị y tế đã qua sử dụng cấm nhập khẩu** tại Phụ lục I Thông tư `12/2018/TT-BCT` (được sửa bởi Phụ lục I `08/2023/TT-BCT`) được quy định chuyển tiếp thực hiện **đến hết ngày 31/12/2026** (`khoản 3 Điều 21` [[sources/48-2026-tt-bct]]).
+  - `Phụ lục I` và `Phụ lục II` của `08/2023/TT-BCT` lần lượt bị bãi bỏ bởi `điểm c khoản 3 Điều 20` [[sources/48-2026-tt-bct]] và `điểm c khoản 2 Điều 6` của `41-2026-TT-BCT` (từ 05/09/2026). Riêng **Danh mục thiết bị y tế đã qua sử dụng cấm nhập khẩu** tại Phụ lục I Thông tư `12/2018/TT-BCT` (được sửa bởi Phụ lục I `08/2023/TT-BCT`) được quy định chuyển tiếp thực hiện **đến hết ngày 31/12/2026** (`khoản 3 Điều 21` [[sources/48-2026-tt-bct]]) và từ `01/01/2027` áp dụng Mục II.7 Phụ lục I [[sources/292-2026-nd-cp]].
   - `Phụ lục IV` (nguyên liệu thuốc lá, giấy cuốn điếu) bị bãi bỏ từ 12/02/2024 theo `khoản 1 Điều 6` Thông tư `43-2023-TT-BCT`.
 - **Danh mục mã HS còn giữ nguyên hiệu lực trong VBHN**:
   - **Phụ lục III — Thóc, gạo xuất khẩu (`Nhóm HS 10.06`)**: Chi tiết từ `1006.10.10` (thóc gieo trồng) đến `1006.40.90` (tấm loại khác).

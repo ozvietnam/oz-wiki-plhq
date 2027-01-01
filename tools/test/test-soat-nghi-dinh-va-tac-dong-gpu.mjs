@@ -587,8 +587,10 @@ try {
       && dkRealP2.length >= 900
       && Math.abs(dkRealP1.length - dkRealP2.length) <= 2
       && dkZeroOverlap
-      && nvRealSet.has('td:vb:01-2026-tt-bnnmt:d:5:p2')
-      && ttRealSet.has('td:vb:01-2026-tt-bnnmt:d:20:p3')
+      && nvRealFull.some((id) => /:p[23]$/.test(id))
+      && !nvRealFull.some((id) => id.startsWith('td:vb:01-2026-tt-bnnmt:'))
+      && !ttRealIds.some((id) => id.startsWith('td:vb:01-2026-tt-bnnmt:'))
+      && !dkRealFull.some((id) => id.startsWith('td:vb:01-2026-tt-bnnmt:'))
       && [dkXnkP1, dkXnkP2].every((arr) => arr.slice(0, 6).every((x) => x.la_bay))
       && dkRealShards.length === dkRealFull.length
       && new Set(dkRealShards).size === dkRealFull.length

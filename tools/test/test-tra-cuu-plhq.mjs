@@ -4,7 +4,7 @@ import { dirname, join, resolve } from 'node:path';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
-import { VIET_TAT_PLHQ, gomNhomSuaDoiMotMot, hoiPhapLuat, laYeuCauMienGiamHoanThueXnk, phanLoaiChuDeDanSuNoiDia, taoKhoTraCuu, traChinhSachTheoMaHs } from '../lib/tra-cuu-plhq.mjs';
+import { VIET_TAT_PLHQ, boSungVbHetHanTieuDiem, gomNhomSuaDoiMotMot, hoiPhapLuat, laYeuCauMienGiamHoanThueXnk, phanLoaiChuDeDanSuNoiDia, taoKhoTraCuu, traChinhSachTheoMaHs } from '../lib/tra-cuu-plhq.mjs';
 import { khoa } from '../lib/registry.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -2153,6 +2153,77 @@ async function layLiveStore() {
     '(16) Hồi quy 31/VBHN-BTC hết hiệu lực không thổi điểm 181/2025/NĐ-CP & trang tóm tắt đẩy 174/2025/NĐ-CP khỏi Top 5 GTGT 8%',
     top5Vat.includes('174/2025/NĐ-CP') && resVat8.ket_qua?.[0]?.slug !== 'van-ban-sap-het-hieu-luc-2026-2027',
     JSON.stringify({ top5Vat, topWiki: (resVat8.ket_qua || []).slice(0, 3).map((c) => [c.slug, c.diem_phu_hop]) }),
+  );
+
+  const resVatNoExp = hoiPhapLuat(liveSt, 'Chính sách giảm thuế GTGT 8% áp dụng cho những mặt hàng nào?', { limit: 5 });
+  const top5NoExp = (resVatNoExp.van_ban_lien_quan || []).slice(0, 5).map((v) => v.so_hieu);
+  const resCnttExp = hoiPhapLuat(liveSt, 'Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu bao giờ hết hạn?', { limit: 5 });
+  const top5Cntt = (resCnttExp.van_ban_lien_quan || []).slice(0, 5).map((v) => v.so_hieu);
+  const resVatPinned = hoiPhapLuat(liveSt, 'Nghị định 174/2025/NĐ-CP bao giờ hết hạn?', { limit: 5 });
+  const resVatHist = hoiPhapLuat(liveSt, 'Thuế GTGT 8% bao giờ hết hạn?', { limit: 5, tai_ngay: '2026-12-31' });
+  const vb174Hist = (resVatHist.van_ban_lien_quan || []).slice(0, 5).find((v) => v.so_hieu === '174/2025/NĐ-CP');
+  const idx174Exp = top5Vat.indexOf('174/2025/NĐ-CP');
+  t(
+    '(16b) boSungVbHetHanTieuDiem trên kho thật: giữ #1 hiện hành, loại 11/2018 (đã bị thay thế) khỏi Top 5 CNTT, giữ ghim đích danh 174/2025, không kích hoạt khi thiếu ý định hỏi hạn & giữ tai_ngay',
+    resVat8.van_ban_lien_quan?.[0]?.tinh_trang !== 'HET_HIEU_LUC'
+      && idx174Exp >= 2 && idx174Exp < 5
+      && top5Cntt[0] === '63/2026/TT-BKHCN'
+      && !top5Cntt.includes('11/2018/TT-BTTTT')
+      && resVatPinned.van_ban_lien_quan?.[0]?.so_hieu === '174/2025/NĐ-CP'
+      && resVatPinned.van_ban_lien_quan?.[0]?.khop_so_hieu_truc_tiep === true
+      && !top5NoExp.includes('174/2025/NĐ-CP')
+      && vb174Hist?.tinh_trang_tai_ngay === 'CON_HIEU_LUC',
+    JSON.stringify({
+      idx174Exp,
+      top5Vat,
+      top5Cntt,
+      pinnedTop1: resVatPinned.van_ban_lien_quan?.[0]?.so_hieu,
+      top5NoExp,
+      vb174HistTt: vb174Hist?.tinh_trang_tai_ngay || null,
+    }),
+  );
+
+  // (16c) Kiểm cô lập mọi nhánh biên của boSungVbHetHanTieuDiem
+  const mockList = [
+    { so_hieu: '10/2026/QH16', loai: 'LUAT', tinh_trang: 'CON_HIEU_LUC', _rel: 300 },
+    { so_hieu: '11/2026/NĐ-CP', loai: 'NGHI_DINH', tinh_trang: 'CON_HIEU_LUC', _rel: 260 },
+    { so_hieu: '12/2026/TT-BTC', loai: 'THONG_TU', tinh_trang: 'CON_HIEU_LUC', _rel: 220 },
+    { so_hieu: '13/2026/TT-BTC', loai: 'THONG_TU', tinh_trang: 'CON_HIEU_LUC', _rel: 180 },
+    { so_hieu: '14/2025/NĐ-CP', loai: 'NGHI_DINH', tinh_trang: 'HET_HIEU_LUC', bi_thay_the_boi: ['11/2026/NĐ-CP'], _rel: 290 },
+    { so_hieu: '15/2025/NĐ-CP', loai: 'NGHI_DINH', tinh_trang: 'HET_HIEU_LUC', bi_bai_bo_boi: ['12/2026/TT-BTC'], _rel: 280 },
+    { so_hieu: '16/2025/CV-BTC', loai: 'CONG_VAN', tinh_trang: 'HET_HIEU_LUC', _rel: 270 },
+    { so_hieu: '17/2025/NĐ-CP', loai: 'NGHI_DINH', tinh_trang: 'HET_HIEU_LUC', _rel: 210 },
+    { so_hieu: '18/2025/NĐ-CP', loai: 'NGHI_DINH', tinh_trang: 'HET_HIEU_LUC', _rel: 90 },
+  ];
+  const mockAspect = {
+    qInfo: { norm: 'thue gtgt 8% bao gio het han' },
+    maxBm25Query: 100,
+    docBm25Best: new Map([
+      [khoa('14/2025/NĐ-CP'), { score: 90, idfCov: 0.7 }],
+      [khoa('15/2025/NĐ-CP'), { score: 85, idfCov: 0.7 }],
+      [khoa('16/2025/CV-BTC'), { score: 80, idfCov: 0.7 }],
+      [khoa('17/2025/NĐ-CP'), { score: 55, idfCov: 0.5 }],
+      [khoa('18/2025/NĐ-CP'), { score: 15, idfCov: 0.1 }],
+    ]),
+  };
+  const unitPromoted = boSungVbHetHanTieuDiem(mockList, { taiNgay: null, pinnedSet: new Set(), aspectContext: mockAspect });
+  const unitPinned = boSungVbHetHanTieuDiem(mockList, { taiNgay: null, pinnedSet: new Set([khoa('10/2026/QH16')]), aspectContext: mockAspect });
+  const unitHist = boSungVbHetHanTieuDiem(mockList, { taiNgay: '2026-12-31', pinnedSet: new Set(), aspectContext: mockAspect });
+  const unitNoExp = boSungVbHetHanTieuDiem(mockList, {
+    taiNgay: null,
+    pinnedSet: new Set(),
+    aspectContext: { ...mockAspect, qInfo: { norm: 'thue gtgt hang nhap khau' } },
+  });
+  t(
+    '(16c) Kiểm cô lập boSungVbHetHanTieuDiem: chỉ chèn 17/2025 ở #3, bỏ qua 14/2025 (bi_thay_the_boi), 15/2025 (bi_bai_bo_boi), 16/2025 (CONG_VAN), 18/2025 (_rel thấp), và giữ nguyên khi pinned/taiNgay/không hỏi hạn',
+    unitPromoted[0].so_hieu === '10/2026/QH16'
+      && unitPromoted[1].so_hieu === '11/2026/NĐ-CP'
+      && unitPromoted[2].so_hieu === '17/2025/NĐ-CP'
+      && !unitPromoted.slice(0, 5).some((x) => ['14/2025/NĐ-CP', '15/2025/NĐ-CP', '16/2025/CV-BTC', '18/2025/NĐ-CP'].includes(x.so_hieu))
+      && unitPinned.map((x) => x.so_hieu).join(',') === mockList.map((x) => x.so_hieu).join(',')
+      && unitHist.map((x) => x.so_hieu).join(',') === mockList.map((x) => x.so_hieu).join(',')
+      && unitNoExp.map((x) => x.so_hieu).join(',') === mockList.map((x) => x.so_hieu).join(','),
+    JSON.stringify({ promotedTop5: unitPromoted.slice(0, 5).map((x) => x.so_hieu) }),
   );
 }
 

@@ -3,7 +3,7 @@ id: 52-2026-tt-bnnmt
 title: "52/2026/TT-BNNMT — Quy định về kiểm dịch động vật, sản phẩm động vật"
 type: source
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 authors:
   - BNNMT
 year: 2026
@@ -39,7 +39,7 @@ Từ ngày **01/01/2027**, Thông tư này thay thế và bãi bỏ 04 quy đị
 | Mốc | Sự kiện |
 | :--- | :--- |
 | 16/11/2026 | Bộ trưởng BNNMT ban hành Thông tư |
-| 01/01/2027 | Có hiệu lực (`CHUA_CO_HIEU_LUC` tới trước `01/01/2027`), thay thế 11/2016, 01/2026, 03/2026 và bãi bỏ Điều 15 của 22/2026 |
+| 01/01/2027 | **Chính thức có hiệu lực (`CON_HIEU_LUC`)**, thay thế `11/2016/TT-BNNPTNT`, `01/2026/TT-BNNMT`, `03/2026/TT-BNNMT` và bãi bỏ Điều 15 của `22/2026/TT-BNNMT` |
 | 31/12/2027 | Hết hạn chuyển tiếp sử dụng mẫu GCN vận chuyển ngoài tỉnh, thẻ tai, dây niêm phong theo 01/2026 và 03/2026 (Điều 35 khoản 3) |
 
 ## Nội dung trọng tâm

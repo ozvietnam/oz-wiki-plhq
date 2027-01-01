@@ -3,7 +3,7 @@ id: 01-2026-tt-bnnmt
 title: "TT 01/2026/TT-BNNMT — Kiểm dịch động vật, sản phẩm động vật trên cạn"
 type: source
 created: 2026-10-10
-updated: 2026-10-10
+updated: 2027-01-01
 authors:
   - BNNMT
 year: 2026
@@ -29,7 +29,7 @@ urls:
 | Mốc | Sự kiện |
 |---|---|
 | 01/01/2026 | BNNMT ban hành + có hiệu lực |
-| 01/01/2027 | Hết hiệu lực, thay thế bởi [[sources/52-2026-tt-bnnmt]] (Điều 36 khoản 2 điểm b) |
+| 01/01/2027 | **Đã hết hiệu lực (`HET_HIEU_LUC`)**, bị thay thế bởi [[sources/52-2026-tt-bnnmt]] (Điều 36 khoản 2 điểm b) |
 
 ## Cấu trúc (4 chương, 37 điều, 14 phụ lục)
 
