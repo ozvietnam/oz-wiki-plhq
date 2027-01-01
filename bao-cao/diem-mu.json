@@ -1,6 +1,6 @@
 {
   "ngay": "2027-01-01",
-  "tong": 3150,
+  "tong": 3152,
   "diem": [
     {
       "ma": "CO_QUAN_DA_SAP_NHAP",
@@ -2943,6 +2943,15 @@
       "muc_tieu": "1223/TB-TCHQ/2019",
       "viec": "Đối chiếu thông báo trên customs.gov.vn hoặc hồ sơ nguồn, đặt xac_minh.hieu_luc_da_doi_chieu: true + ngay + boi.",
       "luong": "tb-tchq",
+      "trongSo": 0
+    },
+    {
+      "ma": "HUONG_DAN_MO_COI",
+      "muc": "Cao",
+      "tieuDe": "12232/CHQ-NVTHQ hướng dẫn văn bản đã hết hiệu lực (56/2026/NĐ-CP)",
+      "muc_tieu": "12232/CHQ-NVTHQ",
+      "viec": "Kiểm tra văn bản này còn được áp dụng không (thường hết hiệu lực theo văn bản gốc), hoặc đã có văn bản hướng dẫn mới.",
+      "luong": "hieu-luc",
       "trongSo": 0
     },
     {
@@ -28331,6 +28340,15 @@
       "tieuDe": "Biểu thuế bieu-thue@2026.04.05 còn dẫn 41/2022/TT-BCT nhưng sổ ghi HET_HIEU_LUC",
       "muc_tieu": "41/2022/TT-BCT",
       "viec": "văn bản hiện hành của biểu/danh mục — Quy tắc mặt hàng cụ thể EVFTA. Sổ ghi bị bãi bỏ bởi 14/2026/TT-BCT (đã đối chiếu nguồn A) — phần sổ đã xong; lệch còn lại nằm ở bản chụp biểu của Tổng cục, cầu nối hs-code-api báo khi sổ đổi.",
+      "luong": "hieu-luc",
+      "trongSo": 0
+    },
+    {
+      "ma": "BIEU_THUE_HIEN_HANH_DA_HET",
+      "muc": "Thấp",
+      "tieuDe": "Biểu thuế bieu-thue@2026.04.05 còn dẫn 56/2026/NĐ-CP nhưng sổ ghi HET_HIEU_LUC",
+      "muc_tieu": "56/2026/NĐ-CP",
+      "viec": "văn bản hiện hành của biểu/danh mục — Biểu thuế nhập khẩu ưu đãi đặc biệt Việt Nam - Camphuchia. Sổ ghi HET_HIEU_LUC từ 2027-01-01 (đã đối chiếu nguồn A), không có văn bản thay/bãi trong sổ — phần sổ đã xong; lệch còn lại nằm ở bản chụp biểu của Tổng cục, cầu nối hs-code-api báo khi sổ đổi.",
       "luong": "hieu-luc",
       "trongSo": 0
     },
