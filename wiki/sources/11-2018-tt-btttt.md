@@ -3,7 +3,7 @@ id: 11-2018-tt-btttt
 title: "TT 11/2018/TT-BTTTT — Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu kèm mã số HS"
 type: source
 created: 2026-11-21
-updated: 2026-11-24
+updated: 2027-01-01
 authors:
   - BTTTT
 year: 2018
@@ -17,7 +17,7 @@ tags:
   - hang-cu-cam-nhap-khau
   - ma-hs
   - quan-ly-ngoai-thuong
-  - con-hieu-luc
+  - het-hieu-luc
 urls:
   - https://congbao.chinhphu.vn/van-ban/thong-tu-so-11-2018-tt-btttt-27500.htm
   - https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2018/10/27500/24162-1-20181011-101211-2018-tt-btttt.pdf
@@ -27,20 +27,20 @@ raw_paths:
 
 ## Summary
 
-**Thông tư 11/2018/TT-BTTTT** do Quyền Bộ trưởng Bộ Thông tin và Truyền thông Nguyễn Mạnh Hùng ký ban hành ngày **15/10/2018**, có hiệu lực thi hành từ ngày **30/11/2018**, công bố chi tiết Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu kèm theo mã số HS và nguyên tắc, quy định áp dụng Danh mục này.
+**Thông tư 11/2018/TT-BTTTT** (đã hết hiệu lực từ `01/01/2027`, bị thay thế bởi [[sources/63-2026-tt-bkhcn]]) do Quyền Bộ trưởng Bộ Thông tin và Truyền thông Nguyễn Mạnh Hùng ký ban hành ngày **15/10/2018**, có hiệu lực thi hành từ ngày **30/11/2018** đến hết `31/12/2026`, công bố chi tiết Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu kèm theo mã số HS và nguyên tắc, quy định áp dụng Danh mục này.
 
-Văn bản gồm **4 điều và 01 Phụ lục** (38 dòng lá thuộc Chương 84 và Chương 85 tại `danh-muc/11-2018-tt-btttt.csv`, `da_doi_chieu: true`, tương ứng **186 mã HS** trong biểu thuế xuất nhập khẩu). Theo khoản 4 Điều 64 **Nghị định 292/2026/NĐ-CP**, Thông tư tiếp tục được thực hiện trong giai đoạn chuyển tiếp đến hết ngày **31/12/2026** và sẽ bị thay thế kể từ ngày **01/01/2027** bởi **Thông tư 63/2026/TT-BKHCN**.
+Văn bản gồm **4 điều và 01 Phụ lục** (38 dòng lá thuộc Chương 84 và Chương 85 tại `danh-muc/11-2018-tt-btttt.csv`, `da_doi_chieu: true`, tương ứng **186 mã HS** trong biểu thuế xuất nhập khẩu). Theo khoản 4 Điều 64 **Nghị định 292/2026/NĐ-CP**, Thông tư trước đây được thực hiện chuyển tiếp đến hết ngày **31/12/2026** và **đã hết hiệu lực từ ngày `01/01/2027`**, bị thay thế toàn bộ bởi **Thông tư [[sources/63-2026-tt-bkhcn|63/2026/TT-BKHCN]]**.
 
 ## Tình trạng hiệu lực
 
 | Mốc | Sự kiện |
 |---|---|
-| 15/10/2018 | Bộ Thông tin và Truyền thông ban hành Thông tư 11/2018/TT-BTTTT |
+| 15/10/2018 | Bộ Thông tin và Truyền thông ban hành Thông tư 11/2018/TT-BTTTT (đã hết hiệu lực từ `01/01/2027`, bị thay thế bởi [[sources/63-2026-tt-bkhcn]]) |
 | 30/10/2018 | Đăng Công báo Số 1011 + 1012 (trang 46–52) |
 | 30/11/2018 | **Có hiệu lực thi hành** (theo khoản 1 Điều 3); thay thế Điều 3 và Phụ lục số 01 của Thông tư 31/2015/TT-BTTTT |
 | 05/09/2026 | Nghị định 292/2026/NĐ-CP có hiệu lực (thay thế văn bản lịch sử đã hết hiệu lực là Nghị định 69/2018/NĐ-CP); khoản 4 Điều 64 cho phép các văn bản hướng dẫn tiếp tục thực hiện đến hết 31/12/2026 |
 | 27/10/2026 | Bộ Khoa học và Công nghệ ban hành Thông tư 63/2026/TT-BKHCN để thay thế từ ngày 01/01/2027 |
-| 01/01/2027 | **Sẽ hết hiệu lực** và bị thay thế toàn bộ bởi Thông tư 63/2026/TT-BKHCN (theo khoản 2 Điều 3 TT 63/2026/TT-BKHCN) |
+| 01/01/2027 | **Đã hết hiệu lực (`HET_HIEU_LUC`)**, bị thay thế toàn bộ bởi Thông tư [[sources/63-2026-tt-bkhcn|63/2026/TT-BKHCN]] (theo khoản 2 Điều 3 TT 63/2026/TT-BKHCN) |
 
 ## Cấu trúc (4 điều và 01 Phụ lục)
 
@@ -111,7 +111,7 @@ Thủ trưởng các cơ quan, đơn vị thuộc Bộ TTTT và các cơ quan, t
 
 ## Bảng quyết định nhanh khi tra cứu nhập khẩu sản phẩm CNTT đã qua sử dụng
 
-| Tình huống hàng hóa nhập khẩu | Kết luận theo TT 11/2018/TT-BTTTT (đến hết 31/12/2026) | Căn cứ điều khoản |
+| Tình huống hàng hóa nhập khẩu | Kết luận lịch sử theo TT 11/2018/TT-BTTTT (đã hết hiệu lực từ `01/01/2027`, thay thế bởi [[sources/63-2026-tt-bkhcn]]) | Căn cứ điều khoản |
 |---|---|---|
 | Hàng hóa **mới 100%** mang các mã HS trong Phụ lục | **Không thuộc phạm vi cấm** của Thông tư này | Điều 1 |
 | Sản phẩm CNTT đã qua sử dụng thuộc 11 nhóm 4 số (`8470`, `8471`, `8517`, `8518`, `8525`, `8526`, `8527`, `8528`, `8534`, `8540`, `8542`) hoặc 27 mã 8 số của nhóm `8443`, `8544` | **Cấm nhập khẩu** (trừ ngoại lệ tại điểm c khoản 2 Điều 2) | Điểm a khoản 2 Điều 2 & Phụ lục |
@@ -141,7 +141,7 @@ Thủ trưởng các cơ quan, đơn vị thuộc Bộ TTTT và các cơ quan, t
 
 - [[sources/31-2015-tt-btttt]] (Thông tư bị thay thế Điều 3 và Phụ lục số 01 kể từ ngày 30/11/2018)
 - [[sources/63-2026-tt-bkhcn]] (Thông tư của Bộ Khoa học và Công nghệ công bố Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu — thay thế TT 11/2018/TT-BTTTT kể từ ngày 01/01/2027)
-- [[sources/292-2026-nd-cp]] (Nghị định quy định chi tiết Luật Quản lý ngoại thương — khoản 4 Điều 64 cho phép TT 11/2018/TT-BTTTT tiếp tục thực hiện đến hết 31/12/2026)
+- [[sources/292-2026-nd-cp]] (Nghị định quy định chi tiết Luật Quản lý ngoại thương — khoản 4 Điều 64 trước đây cho phép TT 11/2018/TT-BTTTT tiếp tục thực hiện đến hết 31/12/2026, đã hết hiệu lực từ `01/01/2027`)
 - 31-2022-tt-btc (Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam hiện hành, thay thế văn bản lịch sử đã hết hiệu lực 65/2017/TT-BTC)
 
 ## Open questions

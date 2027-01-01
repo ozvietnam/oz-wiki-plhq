@@ -3,7 +3,7 @@ id: 26-2025-tt-bkhcn
 title: "TT 26/2025/TT-BKHCN — Nhập khẩu và gia công sản phẩm CNTT đã qua sử dụng cấm NK (hết hiệu lực từ 01/01/2027)"
 type: source
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 authors:
   - BKHCN
 year: 2025
@@ -17,8 +17,7 @@ tags:
   - hang-da-qua-su-dung
   - cntt-cu
   - giay-phep-nhap-khau
-  - con-hieu-luc
-  - sap-het-hieu-luc
+  - het-hieu-luc
 urls:
   - https://vanban.chinhphu.vn/?classid=1&docid=215948&orggroupid=4&pageid=27160&typegroupid=6
   - https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/11/26-bkhcn.pdf
@@ -32,15 +31,15 @@ raw_paths:
 
 **Thông tư `26/2025/TT-BKHCN`** do Bộ trưởng Bộ Khoa học và Công nghệ ban hành ngày **31/10/2025**, **có hiệu lực thi hành từ ngày `31/10/2025`** (khoản 1 Điều 7), quy định việc nhập khẩu và thực hiện hoạt động gia công hàng hóa thuộc Danh mục sản phẩm công nghệ thông tin đã qua sử dụng cấm nhập khẩu cho thương nhân nước ngoài để tiêu thụ ở nước ngoài.
 
-Thông tư hiện **vẫn đang còn hiệu lực (`CON_HIEU_LUC`) đến hết ngày `31/12/2026`**; kể từ ngày **`01/01/2027`**, văn bản sẽ **hết hiệu lực thi hành và bị thay thế bởi [[sources/71-2026-tt-bkhcn|Thông tư 71/2026/TT-BKHCN]]** (khoản 2 Điều 8 Thông tư `71/2026/TT-BKHCN`, trừ giấy phép còn hạn theo quy định chuyển tiếp tại Điều 7).
+Thông tư hiện **đã hết hiệu lực từ ngày `01/01/2027` (`HET_HIEU_LUC`)** (trước đó có hiệu lực đến hết `31/12/2026`) và bị thay thế toàn bộ bởi [[sources/71-2026-tt-bkhcn|Thông tư 71/2026/TT-BKHCN]] (khoản 2 Điều 8 Thông tư `71/2026/TT-BKHCN`, trừ giấy phép còn hạn theo quy định chuyển tiếp tại Điều 7).
 
 ## Tình trạng hiệu lực
 
 | Mốc | Sự kiện |
 |---|---|
 | 31/10/2025 | Ban hành và có hiệu lực thi hành (khoản 1 Điều 7), triển khai phân quyền theo [[sources/146-2025-nd-cp]] |
-| Đến hết `31/12/2026` | **Đang áp dụng (`CON_HIEU_LUC`)** đối với nhập khẩu đặc dụng/nghiên cứu và gia công xuất khẩu sản phẩm CNTT cũ |
-| **01/01/2027** | **Hết hiệu lực (`het_hieu_luc_tu: 2027-01-01`)**, bị thay thế bởi [[sources/71-2026-tt-bkhcn]] |
+| `31/10/2025 – 31/12/2026` | Áp dụng đối với nhập khẩu đặc dụng/nghiên cứu và gia công xuất khẩu sản phẩm CNTT cũ |
+| **01/01/2027** | **Đã hết hiệu lực (`HET_HIEU_LUC`, `het_hieu_luc_tu: 2027-01-01`)**, bị thay thế bởi [[sources/71-2026-tt-bkhcn]] |
 
 ## Nội dung trọng tâm (Điều 3 – Điều 5)
 

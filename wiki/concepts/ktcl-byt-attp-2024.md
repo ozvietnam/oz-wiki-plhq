@@ -80,14 +80,14 @@ Quy trình kiểm tra nhà nước về **an toàn thực phẩm (ATTP)** nhập
 - Bao bì nhựa, kim loại tiếp xúc TP - phải test di cư (migration)
 - Thời gian kiểm tra: 7-15 ngày làm việc
 
-## Playbook nhập hàng BYT (chuẩn hoá 13/10/2026) — chồng 2026 lên khung 2024
+## Playbook nhập hàng BYT (chuẩn hoá 13/10/2026, cập nhật 01/01/2027) — chồng 2026 lên khung 2024
 
 | # | Mục | Chi tiết | Căn cứ |
 |---|---|---|---|
-| 1 | Danh mục 2026 | **27/2026/TT-BYT** — thực phẩm, dụng cụ chứa đựng, vật liệu bao gói tiếp xúc ATTP (Cục An toàn thực phẩm; bảng CSV **chưa có mã HS** — tra theo tên nhóm + QCVN) · **24/2026/TT-BYT** — thiết bị y tế, xác định mức rủi ro + biện pháp quản lý (sửa 05/2022/TT-BYT, Điều 2) · **26/2026/TT-BYT** — dược liệu, thuốc cổ truyền (rủi ro trung bình) · **28/2026/TT-BYT** — thuốc hoá dược, dược liệu, vắc-xin, sinh phẩm (Cục Quản lý Dược) | Sổ 4 TT (đều CON_HIEU_LUC, đã đối chiếu nguồn A) |
+| 1 | Danh mục 2026 | **27/2026/TT-BYT** — thực phẩm, dụng cụ chứa đựng, vật liệu bao gói tiếp xúc ATTP (Cục An toàn thực phẩm; nhóm 5–6 có `7` mã HS trực tiếp trong `danh-muc/27-2026-tt-byt.csv`, nhóm 1–4 dẫn chiếu `15/2024/TT-BYT`) · **24/2026/TT-BYT** — thiết bị y tế, xác định mức rủi ro + biện pháp quản lý (dẫn chiếu `19/2024/TT-BYT`, sửa `05/2022/TT-BYT` Điều 2) · **26/2026/TT-BYT** — dược liệu, thuốc cổ truyền (`danh-muc/26-2026-tt-byt.csv` suy ra `1.117` dòng từ `09/2024/TT-BYT`) · **28/2026/TT-BYT** — thuốc hoá dược, dược liệu, vắc-xin, sinh phẩm (dẫn chiếu `09/2024/TT-BYT`, Cục Quản lý Dược) | Sổ 4 TT (đều `CON_HIEU_LUC`, đã đối chiếu nguồn A) |
 | 2 | Khung ATTP | Kiểm tra ATTP khi nhập vẫn theo **NĐ 15/2018/NĐ-CP** (nghị định thay thế đang bị tạm ngưng) | [[concepts/kiem-tra-nha-nuoc-an-toan-thuc-pham]] |
 | 3 | Chất lượng (phi ATTP) | Rủi ro trung bình → công bố hợp quy; cao → đăng ký kiểm tra | Điều 82 khoản 1, khoản 2 NĐ 37/2026/NĐ-CP (nguồn A) |
 | 4 | Thời hạn (khung) | 01/07/05 ngày làm việc | Điều 83 khoản 1 điểm b NĐ 37/2026/NĐ-CP |
-| 5 | Hạn chế dữ liệu | 3 bảng CSV BYT (24/26/27/28) chưa mang mã HS — tra cứu theo mã HS tạm thời **không** trả diện BYT; cần đối chiếu theo tên nhóm hàng | `danh-muc/*.csv` + điểm mù |
+| 5 | Phạm vi dẫn chiếu CSV | `24/2026` và `28/2026` chưa in mã HS riêng (dẫn chiếu `19/2024/TT-BYT` và `09/2024/TT-BYT`); `27/2026` có `7` mã HS nhóm 5–6 và dẫn chiếu `15/2024/TT-BYT` cho nhóm 1–4; `26/2026` mang mã suy ra từ `09/2024/TT-BYT` | `danh-muc/24,26,27,28-2026-tt-byt.csv` |
 
 Nghĩa vụ theo mức rủi ro (nguồn A): [[concepts/muc-do-rui-ro-hang-hoa]].

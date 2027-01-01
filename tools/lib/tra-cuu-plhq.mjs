@@ -3518,13 +3518,78 @@ function lamMoiVanBanLienQuan(refs, store, opts = {}) {
         for (let i = 0; i < candPool.length; i += 1) {
           if (!usedIdx.has(i)) rerankedTier2.push(candPool[i]);
         }
-        const reordered = [...aboveTier2, ...rerankedTier2, ...candTail, ...belowTier2];
+        const reordered = boSungVbHetHanTieuDiem(
+          [...aboveTier2, ...rerankedTier2, ...candTail, ...belowTier2],
+          { taiNgay, pinnedSet, aspectContext },
+        );
         return reordered.map(({ _priority, _rel, _bonusApplied, _ngay, ...rest }) => rest);
       }
     }
   }
 
-  return out.map(({ _priority, _rel, _bonusApplied, _ngay, ...rest }) => rest);
+  return boSungVbHetHanTieuDiem(out, { taiNgay, pinnedSet, aspectContext })
+    .map(({ _priority, _rel, _bonusApplied, _ngay, ...rest }) => rest);
+}
+
+/**
+ * Khi câu hỏi hỏi rõ về thời hạn hết hiệu lực / tình trạng còn kéo dài của một chính sách
+ * không có văn bản thay thế (`HET_HIEU_LUC` và `!bi_thay_the_boi && !bi_bai_bo_boi`),
+ * giữ văn bản hiện hành đứng đầu (expiredTop1 = 0) nhưng đưa tối đa 2 văn bản tiêu điểm
+ * vào vị trí #3–#4 để trả lời chính xác mốc hết hiệu lực.
+ */
+function boSungVbHetHanTieuDiem(list, { taiNgay, pinnedSet, aspectContext }) {
+  if (taiNgay || (pinnedSet && pinnedSet.size > 0) || !Array.isArray(list) || list.length < 3) {
+    return list;
+  }
+  const qNorm = aspectContext?.qInfo?.norm || '';
+  const laHoiHanHetHieuLuc = /\b(?:bao\s+gio\s+het\s+han|khi\s+nao\s+het\s+(?:han|hieu\s+luc)|het\s+(?:han|hieu\s+luc)\s+(?:chua|khi\s+nao|bao\s+gio|tu\s+ngay|ngay\s+nao)|keo\s+dai\s+den|ap\s+dung\s+den\s+(?:khi\s+nao|bao\s+gio|ngay\s+nao)|con\s+(?:duoc\s+)?(?:giam|ap\s+dung|huong)\b[\s\S]{0,60}\bkhong)\b/.test(qNorm);
+  if (!laHoiHanHetHieuLuc) return list;
+
+  let activeHeadCount = 0;
+  while (
+    activeHeadCount < list.length
+    && (list[activeHeadCount]?.tinh_trang === 'CON_HIEU_LUC' || list[activeHeadCount]?.tinh_trang === 'HET_HIEU_LUC_MOT_PHAN')
+  ) {
+    activeHeadCount += 1;
+  }
+  if (activeHeadCount === 0) return list;
+
+  const insertPos = Math.min(2, activeHeadCount);
+  if (insertPos >= 4) return list;
+
+  const maxActiveRel = Math.max(
+    1,
+    ...list
+      .slice(0, 6)
+      .filter((x) => x.tinh_trang === 'CON_HIEU_LUC' || x.tinh_trang === 'HET_HIEU_LUC_MOT_PHAN')
+      .map((x) => x._rel || 0),
+  );
+  const docBm25Best = aspectContext?.docBm25Best;
+  const maxBm25Query = aspectContext?.maxBm25Query || 0;
+
+  const candIdxs = [];
+  for (let i = Math.max(4, insertPos + 1); i < list.length; i += 1) {
+    const e = list[i];
+    if (!e || e.tinh_trang !== 'HET_HIEU_LUC') continue;
+    if ((e.bi_thay_the_boi?.length || 0) > 0 || (e.bi_bai_bo_boi?.length || 0) > 0) continue;
+    if (e.loai === 'CONG_VAN' || e.loai === 'THONG_BAO' || e.loai === 'VAN_BAN_HOP_NHAT') continue;
+    const ek = khoa(e.so_hieu);
+    const bm = docBm25Best?.get(ek);
+    const bmNorm = (bm && maxBm25Query > 0) ? bm.score / maxBm25Query : 0;
+    const strongRel = (e._rel || 0) >= Math.max(80, Math.round(maxActiveRel * 0.45));
+    const strongLex = bmNorm >= 0.35 || (bm?.idfCov || 0) >= 0.25 || (e._rel || 0) >= Math.round(maxActiveRel * 0.65);
+    if (strongRel && strongLex) {
+      candIdxs.push(i);
+      if (candIdxs.length >= 2) break;
+    }
+  }
+  if (candIdxs.length === 0) return list;
+
+  const pickSet = new Set(candIdxs);
+  const picked = candIdxs.map((idx) => list[idx]);
+  const rest = list.filter((_, idx) => !pickSet.has(idx));
+  rest.splice(insertPos, 0, ...picked);
+  return rest;
 }
 
 function khopNhanh(nhanhFilter, refs, tags, store) {

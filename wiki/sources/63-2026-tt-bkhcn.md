@@ -3,7 +3,7 @@ id: 63-2026-tt-bkhcn
 title: "TT 63/2026/TT-BKHCN — Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu kèm mã HS (hiệu lực 01/01/2027)"
 type: source
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2027-01-01
 authors:
   - BKHCN
 year: 2026
@@ -18,7 +18,7 @@ tags:
   - ma-hs
   - quan-ly-ngoai-thuong
   - thay-the
-  - chua-co-hieu-luc
+  - con-hieu-luc
 urls:
   - https://congbao.chinhphu.vn/van-ban/thong-tu-so-63-2026-tt-bkhcn-470884.htm
   - https://congbaocdn.chinhphu.vn/180507251028987904/2026/11/6/470884-1793848262_v1_1793932439_signed.pdf
@@ -30,7 +30,7 @@ raw_paths:
 
 **Thông tư 63/2026/TT-BKHCN** do Bộ trưởng Bộ Khoa học và Công nghệ Vũ Hải Quân ký ban hành ngày **27/10/2026** (đăng Công báo số 572 ngày `06/11/2026`, trang 73–80), có hiệu lực thi hành từ ngày **01/01/2027** (khoản 1 Điều 3), công bố chi tiết **Danh mục sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu kèm theo mã số hàng hóa (mã HS)** theo quy định tại **khoản 2 Điều 5 Nghị định `292/2026/NĐ-CP`** ([[sources/292-2026-nd-cp]]).
 
-Kể từ ngày `01/01/2027`, Thông tư này **thay thế toàn bộ Thông tư `11/2018/TT-BTTTT`** ([[sources/11-2018-tt-btttt]], trừ trường hợp chuyển tiếp giấy phép nhập khẩu đã cấp trước `01/01/2027` tại khoản 3 Điều 3). Danh mục tại Phụ lục được chuẩn hóa theo biểu thuế hiện hành **`31/2022/TT-BTC`** (lược bỏ mã cũ `8443.32.49`, còn **37 dòng lá** đã trích tại `danh-muc/63-2026-tt-bkhcn.csv`) và bổ sung **ngoại lệ mới tại điểm e khoản 2 Điều 2** cho phép nhập khẩu dây chuyền công nghệ, máy móc, thiết bị, công cụ đã qua sử dụng phục vụ trực tiếp dự án sản xuất, đóng gói, kiểm thử **vi mạch bán dẫn** hoặc đào tạo, R&D sản phẩm, dịch vụ công nghệ số. Tại thời điểm `22/11/2026`, văn bản ở trạng thái **`CHUA_CO_HIEU_LUC`** (`SAP_CO_HIEU_LUC` từ `01/01/2027`).
+Kể từ ngày `01/01/2027`, Thông tư này **thay thế toàn bộ Thông tư `11/2018/TT-BTTTT`** ([[sources/11-2018-tt-btttt]], trừ trường hợp chuyển tiếp giấy phép nhập khẩu đã cấp trước `01/01/2027` tại khoản 3 Điều 3). Danh mục tại Phụ lục được chuẩn hóa theo biểu thuế hiện hành **`31/2022/TT-BTC`** (lược bỏ mã cũ `8443.32.49`, còn **37 dòng lá** đã trích tại `danh-muc/63-2026-tt-bkhcn.csv`) và bổ sung **ngoại lệ mới tại điểm e khoản 2 Điều 2** cho phép nhập khẩu dây chuyền công nghệ, máy móc, thiết bị, công cụ đã qua sử dụng phục vụ trực tiếp dự án sản xuất, đóng gói, kiểm thử **vi mạch bán dẫn** hoặc đào tạo, R&D sản phẩm, dịch vụ công nghệ số. Kể từ ngày `01/01/2027`, văn bản **chính thức có hiệu lực thi hành (`CON_HIEU_LUC`)**.
 
 ## Metadata
 
@@ -41,7 +41,7 @@ Kể từ ngày `01/01/2027`, Thông tư này **thay thế toàn bộ Thông tư
 | **Cơ quan ban hành** | Bộ Khoa học và Công nghệ (`BKHCN` — kế thừa `BTTTT` sau hợp nhất; Bộ trưởng Vũ Hải Quân ký ngày `27/10/2026`) |
 | **Ngày ban hành** | `2026-10-27` (`27/10/2026`) |
 | **Hiệu lực từ** | `2027-01-01` (`01/01/2027`, khoản 1 Điều 3) |
-| **Tình trạng tại thời điểm 22/11/2026** | `CHUA_CO_HIEU_LUC` (`SAP_CO_HIEU_LUC` từ `01/01/2027`) |
+| **Tình trạng hiện hành (`01/01/2027`)** | `CON_HIEU_LUC` (đã có hiệu lực từ `01/01/2027`) |
 | **Quan hệ hiệu lực** | `thay_the` (thay thế) → `11/2018/TT-BTTTT` (`tu_ngay: 2027-01-01`, căn cứ khoản 2 Điều 3) |
 | **Bảng mã HS cục bộ** | `danh-muc/63-2026-tt-bkhcn.csv` (`37` dòng lá, `da_doi_chieu: true`) |
 | **Mức xác minh** | `NGUON_A` (`hieu_luc_da_doi_chieu: true`) — Công báo số 572 ngày `06/11/2026` (`raw/download/congbaocdn.chinhphu.vn/63-2026-tt-bkhcn.pdf`, 08 trang) |

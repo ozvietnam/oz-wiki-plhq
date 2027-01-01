@@ -3,7 +3,7 @@ id: cat-giam-thu-tuc-hanh-chinh-bnnmt
 title: Phân cấp và cắt giảm TTHC lĩnh vực Nông nghiệp & Môi trường (TT 22/2026/TT-BNNMT)
 type: concept
 created: 2026-10-09
-updated: 2026-12-19
+updated: 2027-01-01
 key_sources:
   - 22-2026-tt-bnnmt
 related_concepts:
@@ -35,7 +35,7 @@ Chủ trương **phân cấp thẩm quyền và cắt giảm, đơn giản hóa 
 
 - **Kiểm dịch thực vật (`Điều 2`, hiệu lực `01/09/2026`):** Bãi bỏ khoản 2 Điều 1, Điều 7a, Phụ lục Ia và Phụ lục IIa ban hành kèm theo [[sources/33-2014-tt-bnnptnt]] (đã được sửa đổi, bổ sung bởi TT `34/2018/TT-BNNPTNT`).
 - **Chất lượng nông lâm thủy sản & ATTP (`Điều 4–5`):** Sửa đổi Thông tư `17/2025/TT-BNNMT` (hồ sơ cấp GCN cơ sở đủ điều kiện ATTP và cấp CFS); bãi bỏ khoản 1 Điều 19 TT `38/2018/TT-BNNPTNT` và khoản 2 Điều 11 TT `17/2025/TT-BNNMT`.
-- **Thú y & môi trường (`Điều 14–17`):** Sửa đổi TT `13/2016/TT-BNNPTNT` (thuốc thú y), TT `01/2026/TT-BNNMT` (kiểm dịch động vật trên cạn); bãi bỏ một số điểm, khoản tại Điều 26 TT `09/2025/TT-BNNMT` và khoản 1 Điều 1 TT `20/2026/TT-BNNMT`; thay Mẫu số 04 Phụ lục II TT `02/2022/TT-BTNMT`.
+- **Thú y & môi trường (`Điều 14–17`):** Sửa đổi TT `13/2016/TT-BNNPTNT` (thuốc thú y), TT `01/2026/TT-BNNMT` (kiểm dịch động vật trên cạn — **đã hết hiệu lực từ `01/01/2027`**, thay thế bởi [[sources/52-2026-tt-bnnmt]]); bãi bỏ một số điểm, khoản tại Điều 26 TT `09/2025/TT-BNNMT` và khoản 1 Điều 1 TT `20/2026/TT-BNNMT`; thay Mẫu số 04 Phụ lục II TT `02/2022/TT-BTNMT`.
 
 ## Mốc hiệu lực chuyển tiếp (`Điều 18` & `Điều 19`)
 

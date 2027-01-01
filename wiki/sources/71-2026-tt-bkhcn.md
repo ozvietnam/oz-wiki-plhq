@@ -3,7 +3,7 @@ id: 71-2026-tt-bkhcn
 title: "TT 71/2026/TT-BKHCN — Nhập khẩu và gia công sản phẩm công nghệ số đã qua sử dụng cấm NK (hiệu lực 01/01/2027)"
 type: source
 created: 2026-12-27
-updated: 2026-12-27
+updated: 2027-01-01
 authors:
   - BKHCN
 year: 2026
@@ -17,7 +17,7 @@ tags:
   - hang-da-qua-su-dung
   - cong-nghiep-cong-nghe-so
   - giay-phep-nhap-khau
-  - chua-co-hieu-luc
+  - con-hieu-luc
   - quantrong
 urls:
   - https://vanban.chinhphu.vn/?pageid=27160&docid=220475&classid=1&orggroupid=4
@@ -29,7 +29,7 @@ raw_paths:
 
 ## Summary
 
-**Thông tư `71/2026/TT-BKHCN`** do Bộ trưởng Bộ Khoa học và Công nghệ Vũ Hải Quân ký ban hành ngày **15/11/2026**, **bắt đầu có hiệu lực thi hành kể từ ngày `01/01/2027`** (trước ngày `01/01/2027` chưa phát sinh hiệu lực áp dụng; khoản 1 Điều 8), thay thế [[sources/26-2025-tt-bkhcn|Thông tư 26/2025/TT-BKHCN]].
+**Thông tư `71/2026/TT-BKHCN`** do Bộ trưởng Bộ Khoa học và Công nghệ Vũ Hải Quân ký ban hành ngày **15/11/2026**, **chính thức có hiệu lực thi hành kể từ ngày `01/01/2027`** (`CON_HIEU_LUC`, khoản 1 Điều 8), thay thế [[sources/26-2025-tt-bkhcn|Thông tư 26/2025/TT-BKHCN]].
 
 Ban hành căn cứ theo [[sources/71-2025-qh15|Luật Công nghiệp công nghệ số 71/2025/QH15]] và [[sources/292-2026-nd-cp|Nghị định 292/2026/NĐ-CP]] (khoản 3 Điều 5, khoản 3 Điều 29), Thông tư cập nhật khái niệm từ *"sản phẩm công nghệ thông tin"* sang **"sản phẩm công nghệ số đã qua sử dụng cấm nhập khẩu"**, quy định chi tiết tài liệu hồ sơ nhập khẩu đặc dụng/nghiên cứu khoa học (Điều 4–5) và cấp Giấy phép gia công xuất khẩu cho thương nhân nước ngoài (Điều 6, gắn thời hạn hiệu lực với NĐ `146/2025/NĐ-CP` theo khoản 3 Điều 8).
 

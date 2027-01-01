@@ -900,15 +900,18 @@ try {
   // 11. Kiểm tra dữ liệu V2 từ dist/ thật (outCli dựng ở bước 4 với --today 2026-11-22)
   const cliHsPolicy = JSON.parse(readFileSync(join(outCli, 'data', 'hs-policy.json'), 'utf8'));
   const cliSapHet = JSON.parse(readFileSync(join(outCli, 'data', 'sap-het-hieu-luc.json'), 'utf8'));
+  const realDistReg = JSON.parse(readFileSync(join(ROOT, 'dist', 'registry.json'), 'utf8'));
+  const expectedCliSapHet = tinhSapHetHieuLuc(realDistReg, { today: '2026-11-22' });
   const sampleHsEntry = cliHsPolicy.ma['3808']?.[0] || cliHsPolicy.ma[Object.keys(cliHsPolicy.ma)[0]]?.[0];
-  t('CLI tools/dung-web.mjs trên dist/ thật xuất data/hs-policy.json (5.600+ nhóm) & data/sap-het-hieu-luc.json (≥8 VB ≤60 ngày)',
+  t('CLI tools/dung-web.mjs trên dist/ thật xuất data/hs-policy.json (5.600+ nhóm) & data/sap-het-hieu-luc.json khớp sổ hiện hành',
     cliHsPolicy.tong_nhom_ma >= 5000
     && sampleHsEntry?.ten === undefined
     && sampleHsEntry?.tien_le_tb_tchq === undefined
     && cliSapHet.trong_so_ngay === 60
-    && cliSapHet.tong >= 8 && cliSapHet.tong === cliSapHet.danh_sach.length
-    && cliSapHet.danh_sach.every((d) => d.so_ngay_con_lai >= 0 && d.so_ngay_con_lai <= 60)
-    && cliSapHet.danh_sach.some((d) => d.so_hieu === '174/2025/NĐ-CP')
+    && cliSapHet.tong === expectedCliSapHet.tong && cliSapHet.tong === cliSapHet.danh_sach.length
+    && cliSapHet.danh_sach.length >= 1
+    && cliSapHet.danh_sach.every((d) => d.so_ngay_con_lai >= 0 && d.so_ngay_con_lai <= 60 && d.tinh_trang !== 'HET_HIEU_LUC')
+    && cliSapHet.danh_sach.map((d) => d.so_hieu).join(',') === expectedCliSapHet.danh_sach.map((d) => d.so_hieu).join(',')
     && !existsSync(join(outCli, 'data', 'hs-index.json'))
     && !existsSync(join(outCli, 'data', 'hs-index-theo-ma.json'))
     && !existsSync(join(outCli, 'data', 'chu-giai-hs.json'))
