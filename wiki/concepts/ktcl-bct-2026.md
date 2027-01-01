@@ -4,7 +4,7 @@ title: "KTCL Bộ Công Thương 2026 — danh mục rủi ro theo NĐ 37/2026 v
 type: concept
 confidence: high
 created: 2026-10-12
-updated: 2026-10-13
+updated: 2027-01-01
 tags: [ktcl, bct, rui-ro, kiem-tra-chuyen-nganh, 2026, nghi-dinh-37-2026]
 key_sources:
   - 33-2026-tt-bct
@@ -22,7 +22,7 @@ Từ 01/7/2026, Bộ Công Thương quản lý chất lượng hàng nhập kh�
 
 | # | Mục | Chi tiết | Căn cứ |
 |---|---|---|---|
-| 1 | Tra diện kiểm tra | `danh-muc/33-2026-tt-bct.csv` (957 dòng có mã HS — chất lượng) · `danh-muc/28-2026-tt-bct.csv` (378 dòng — ATTP) | Sổ `33/2026/TT-BCT`, `28/2026/TT-BCT` |
+| 1 | Tra diện kiểm tra | `danh-muc/33-2026-tt-bct.csv` (957 dòng có mã HS — chất lượng) · `danh-muc/28-2026-tt-bct.csv` (384 dòng — ATTP) | Sổ `33/2026/TT-BCT`, `28/2026/TT-BCT` |
 | 2 | Rủi ro trung bình | Không kiểm tra khi nhập, phải **công bố hợp quy** phù hợp QCVN tương ứng | Điều 82 khoản 1 NĐ 37/2026/NĐ-CP (đối chiếu nguồn A 13/10/2026) |
 | 3 | Rủi ro cao | **Đăng ký kiểm tra chất lượng** khi nhập; hồ sơ theo Mẫu 1 Phụ lục VII NĐ 37 | Điều 82 khoản 2; Điều 83 NĐ 37/2026/NĐ-CP |
 | 4 | Thời hạn (khung) | Thông báo đáp ứng 01 ngày làm việc; bổ sung hồ sơ 07 ngày; khắc phục nhãn 05 ngày | Điều 83 khoản 1 điểm b NĐ 37/2026/NĐ-CP |

@@ -154,6 +154,7 @@ Do cổng kiểm tự động `tools/kiem-tra.mjs` chặn việc đặt `tinh_tr
 | `43-2026-nq-cp.yaml` | Đã hết hiệu lực (`HET_HIEU_LUC`, `het_hieu_luc_tu: '2027-01-01'`) | Hết thời hạn kéo dài quý IV/2026 theo khoản 1 Điều 3 `43/2026/NQ-CP` (hết hiệu lực từ `01/01/2027`); được `54/2026/NQ-CP` nối tiếp từ `01/01/2027` |
 | `72-2026-nd-cp.yaml`, `25-2026-nq-cp.yaml` | Giữ `CON_HIEU_LUC` (`het_hieu_luc_tu: '2027-04-01'`) | Đã được Điều 1 `54/2026/NQ-CP` kéo dài đến hết `31/03/2027`; hết hạn mới quay về `26/2023/NĐ-CP` |
 | `54-2026-nq-cp.yaml`, `63-2026-tt-bkhcn.yaml`, `154-2026-tt-btc.yaml`, `372-2026-nd-cp.yaml`, `52-2026-tt-bnnmt.yaml`, `71-2026-tt-bkhcn.yaml`, `45-2026-tt-byt.yaml`, `21-2026-qh16.yaml` | Đã cắt sang `CON_HIEU_LUC` từ `2027-01-01` | Kích hoạt đúng hiệu lực từ `01/01/2027` |
+| `03-2026-tt-bct.yaml`, `56-2026-nd-cp.yaml` | Đã hết hiệu lực (`HET_HIEU_LUC`, `het_hieu_luc_tu: '2027-01-01'`) | Kết thúc giai đoạn áp dụng năm `2026` (`31/12/2026`) đối với hạn ngạch muối/trứng gia cầm `03/2026/TT-BCT` và Biểu thuế song phương VN – Campuchia `56/2026/NĐ-CP` |
 
 ## Sources covered
 

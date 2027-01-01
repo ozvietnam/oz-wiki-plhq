@@ -3,7 +3,7 @@ id: 23-2026-vbhn-tt-bkhcn
 title: 23/2026/VBHN-TT-BKHCN — Quy định về đo lường đối với phương tiện đo nhóm 2 (hợp nhất)
 type: source
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2027-01-01
 authors:
   - Bộ Khoa học và Công nghệ
 year: 2026
@@ -60,7 +60,7 @@ Qua đối chiếu toàn văn bản PDF ký số (`raw/download/datafiles.chinhp
 |---|---|---|
 | **Chương I. Quy định chung** | Điều 1 – Điều 3 | Phạm vi điều chỉnh, đối tượng áp dụng và nguyên tắc quản lý đo lường đối với phương tiện đo nhóm 2 |
 | **Chương II. Danh mục phương tiện đo nhóm 2 và biện pháp kiểm soát** | Điều 4 – Điều 5 | **Điều 4** quy định Danh mục **69 loại phương tiện đo nhóm 2**, biện pháp kiểm soát (phê duyệt mẫu, kiểm định ban đầu, kiểm định định kỳ, kiểm định sau sửa chữa) và chu kỳ kiểm định (từ **6 tháng đến 72 tháng**); Điều 5 về thẩm quyền và ngoại lệ |
-| **Chương III. Phê duyệt mẫu phương tiện đo** | Điều 6 – Điều 16 | Đối tượng phải/được miễn phê duyệt mẫu (Điều 6); thử nghiệm mẫu (Điều 7–9); trình tự, hồ sơ đăng ký phê duyệt mẫu (Điều 10–12); **Điều 13** quy định hiệu lực Quyết định phê duyệt mẫu là **10 năm**; gia hạn/điều chỉnh/thu hồi (Điều 14); Điều 15 và Điều 16 đã bị bãi bỏ |
+| **Chương III. Phê duyệt mẫu phương tiện đo** | Điều 6 – Điều 16 | Đối tượng phải/miễn phê duyệt mẫu (Điều 6); hồ sơ đăng ký phê duyệt mẫu (Điều 7); xử lý hồ sơ (Điều 8); thử nghiệm mẫu (Điều 9); miễn, giảm thử nghiệm mẫu (Điều 10); đánh giá mẫu và hồ sơ kết quả (Điều 11–12); **Điều 13** quy định hiệu lực Quyết định phê duyệt mẫu là **10 năm**; gia hạn/điều chỉnh/thu hồi (Điều 14); Điều 15 và Điều 16 đã bị bãi bỏ |
 | **Chương IV. Kiểm định phương tiện đo** | Điều 17 – Điều 22 | Kiểm định ban đầu, kiểm định định kỳ, kiểm định sau sửa chữa; chứng chỉ kiểm định (tem, dấu, giấy chứng nhận); **Điều 21** quy định kiểm định đối chứng đối với **công tơ điện và đồng hồ nước lạnh**; xử lý phương tiện đo không đạt |
 | **Chương V. Trách nhiệm của cơ quan, tổ chức, cá nhân** | Điều 23 – Điều 29 | Trách nhiệm của Ủy ban Tiêu chuẩn Đo lường Chất lượng Quốc gia / cơ quan quản lý đo lường, tổ chức kiểm định, cơ sở sản xuất/nhập khẩu/sử dụng phương tiện đo |
 | **Chương VI. Điều khoản thi hành** | Điều 30 – Điều 32 | Điều khoản chuyển tiếp, hiệu lực thi hành của Thông tư gốc và các thông tư sửa đổi thành phần |
