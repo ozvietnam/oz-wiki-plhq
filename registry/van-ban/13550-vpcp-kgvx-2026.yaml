@@ -1,0 +1,22 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 13550/VPCP-KGVX
+loai: CONG_VAN
+ten: V/v triển khai thực hiện Chỉ thị số 44/CT-TTg về bảo đảm an toàn thực phẩm và quản lý chất độc hại
+co_quan: VPCP
+ngay_ban_hanh: '2026-12-31'
+tinh_trang: CHUA_XAC_MINH
+nhanh:
+  - kiem-tra-chuyen-nganh/an-toan-thuc-pham
+nguon:
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/13550_vpcp-kgvx_31122026_1-signed.signed.pdf
+    bac: A
+    truy_cap: '2026-12-31'
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=221026
+    bac: A
+    truy_cap: '2026-12-31'
+xac_minh:
+  muc: CHUA_XAC_MINH
+  hieu_luc_da_doi_chieu: false
+  ngay: '2026-12-31'
+  boi: radar-auto-stub
+ghi_chu: 'Stub tự động từ trạm: vanban_chinhphu — chờ tu-tai-toan-van tải PDF bậc A và đối chiếu hiệu lực.'
