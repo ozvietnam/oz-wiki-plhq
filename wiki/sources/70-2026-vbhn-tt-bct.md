@@ -3,7 +3,7 @@ id: 70-2026-vbhn-tt-bct
 title: "70/2026/VBHN-TT-BCT — Hợp nhất Thông tư quy định chi tiết Luật Quản lý ngoại thương và Nghị định 69/2018/NĐ-CP"
 type: source
 created: "2026-12-28"
-updated: "2026-12-28"
+updated: "2027-01-01"
 authors:
   - BCT
 year: 2026
@@ -17,7 +17,7 @@ tags:
   - hang-da-qua-su-dung
   - tam-nhap-tai-xuat
   - han-ngach-thue-quan
-  - het-hieu-luc-mot-phan
+  - het-hieu-luc
 urls:
   - https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-70-2026-vbhn-tt-bct-470250.htm
   - https://congbaocdn.chinhphu.vn/180507251028987904/2026/8/11/470250-1786433920_v1_1786434286_signed.pdf

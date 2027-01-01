@@ -3537,7 +3537,7 @@ function lamMoiVanBanLienQuan(refs, store, opts = {}) {
  * giữ văn bản hiện hành đứng đầu (expiredTop1 = 0) nhưng đưa tối đa 2 văn bản tiêu điểm
  * vào vị trí #3–#4 để trả lời chính xác mốc hết hiệu lực.
  */
-function boSungVbHetHanTieuDiem(list, { taiNgay, pinnedSet, aspectContext }) {
+export function boSungVbHetHanTieuDiem(list, { taiNgay, pinnedSet, aspectContext }) {
   if (taiNgay || (pinnedSet && pinnedSet.size > 0) || !Array.isArray(list) || list.length < 3) {
     return list;
   }
