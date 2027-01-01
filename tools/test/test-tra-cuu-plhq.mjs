@@ -2154,6 +2154,21 @@ async function layLiveStore() {
     top5Vat.includes('174/2025/NĐ-CP') && resVat8.ket_qua?.[0]?.slug !== 'van-ban-sap-het-hieu-luc-2026-2027',
     JSON.stringify({ top5Vat, topWiki: (resVat8.ket_qua || []).slice(0, 3).map((c) => [c.slug, c.diem_phu_hop]) }),
   );
+
+  const resVatNoExp = hoiPhapLuat(liveSt, 'Chính sách giảm thuế GTGT 8% áp dụng cho những mặt hàng nào?', { limit: 5 });
+  const top5NoExp = (resVatNoExp.van_ban_lien_quan || []).slice(0, 5).map((v) => v.so_hieu);
+  const resVatHist = hoiPhapLuat(liveSt, 'Thuế GTGT 8% bao giờ hết hạn?', { limit: 5, tai_ngay: '2026-12-31' });
+  const vb174Hist = (resVatHist.van_ban_lien_quan || []).slice(0, 5).find((v) => v.so_hieu === '174/2025/NĐ-CP');
+  const idx174Exp = top5Vat.indexOf('174/2025/NĐ-CP');
+  t(
+    '(16b) boSungVbHetHanTieuDiem giữ #1 hiện hành, không đẩy HET_HIEU_LUC có văn bản thay thế, không kích hoạt khi thiếu ý định hỏi hạn & giữ tai_ngay',
+    resVat8.van_ban_lien_quan?.[0]?.tinh_trang !== 'HET_HIEU_LUC'
+      && idx174Exp >= 2 && idx174Exp < 5
+      && !top5Vat.includes('43/2026/NQ-CP')
+      && !top5NoExp.includes('174/2025/NĐ-CP')
+      && vb174Hist?.tinh_trang_tai_ngay === 'CON_HIEU_LUC',
+    JSON.stringify({ idx174Exp, top5Vat, top5NoExp, vb174HistTt: vb174Hist?.tinh_trang_tai_ngay || null }),
+  );
 }
 
 console.log(`\nKết quả test-tra-cuu-plhq: ${pass} passed, ${fail} failed`);

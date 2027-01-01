@@ -3,7 +3,7 @@ id: 67-2026-vbhn-bnnmt
 title: "Văn bản hợp nhất 67/2026/VBHN-BNNMT - Quy định về kiểm dịch động vật, sản phẩm động vật trên cạn"
 type: source
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2027-01-01
 authors:
   - "Bộ Nông nghiệp và Môi trường"
 year: 2026
@@ -38,7 +38,7 @@ raw_paths:
 - **Số hiệu**: `67/2026/VBHN-BNNMT`
 - **Loại văn bản**: Văn bản hợp nhất (`VAN_BAN_HOP_NHAT`)
 - **Cơ quan xác thực**: Bộ Nông nghiệp và Môi trường
-- **Ngày xác thực**: 12/06/2026 (`CON_HIEU_LUC` phục vụ tra cứu hợp nhất; các văn bản được hợp nhất hết hiệu lực từ `01/01/2027` theo điểm b và điểm d khoản 2 Điều 36 [[sources/52-2026-tt-bnnmt]])
+- **Ngày xác thực**: 12/06/2026 (`HET_HIEU_LUC` từ `01/01/2027` theo sổ đăng ký `registry/van-ban/67-2026-vbhn-bnnmt.yaml`; trước đây dùng tra cứu hợp nhất đến hết `31/12/2026` vì các văn bản được hợp nhất [[sources/01-2026-tt-bnnmt]] và [[sources/22-2026-tt-bnnmt]] đều đã hết hiệu lực từ `01/01/2027` theo điểm b và điểm d khoản 2 Điều 36 [[sources/52-2026-tt-bnnmt]])
 - **Văn bản được hợp nhất**:
   1. [[sources/01-2026-tt-bnnmt]] ngày 01/01/2026 (hiệu lực từ 01/01/2026).
   2. [[sources/22-2026-tt-bnnmt]] ngày 19/05/2026 (hiệu lực từ 19/05/2026 — sửa đổi, phân cấp và đơn giản hóa TTHC thú y).
