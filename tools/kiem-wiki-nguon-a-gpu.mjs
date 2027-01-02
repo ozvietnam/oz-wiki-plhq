@@ -636,6 +636,7 @@ export async function chayKiemWikiNguonAGpu({
   if (locTheoVao && (!resolvedXuatVao || !existsSync(resolvedXuatVao))) {
     throw new Error(`Thiếu tệp --vao hợp lệ khi bật --loc-theo-vao: ${xuatVaoPath || '(trống)'}`);
   }
+  if (phan) phanTichPhanDoanSoat16g(phan);
 
   const vaoDaTonTai = Boolean(resolvedXuatVao && existsSync(resolvedXuatVao));
   // Khóa theo `--vao` sẵn có khi chạy phân mảnh (`--phan`), tránh lệch ranh giới lát cắt nếu kho cập nhật sau lúc xuất `--vao` (#1497).

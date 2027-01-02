@@ -619,9 +619,21 @@ try {
       xuatVaoPath: vao1497,
       dryRun: true,
     });
-    // Thêm 2 trang mới đứng trước 10-2026-tt-bxd và 89-2026-tt-bxd (nếu cắt lại --phan 2/2 sẽ làm rơi 10-2026-tt-bxd khỏi nửa sau)
-    addSrc('01-2026-tt-bxd', '01/2026/TT-BXD');
+    // Thêm 2 trang mới đứng sau 89-2026-tt-bxd ([10, 89, 90, 99] -> nếu cắt lại --phan 2/2 sẽ chỉ còn [90, 99], làm rơi 89-2026-tt-bxd sang 1/2)
+    addSrc('90-2026-tt-bxd', '90/2026/TT-BXD');
     addSrc('99-2026-tt-bxd', '99/2026/TT-BXD');
+    let invalidPhanWithVaoThrew = false;
+    try {
+      await chayKiemWikiNguonAGpu({
+        root: tmp1497,
+        loai: 'sources',
+        phan: '3/2',
+        xuatVaoPath: vao1497,
+        dryRun: true,
+      });
+    } catch {
+      invalidPhanWithVaoThrew = true;
+    }
     const kqNoFlag = join(tmp1497, 'kq-no-flag.jsonl');
     const kqWithFlag = join(tmp1497, 'kq-with-flag.jsonl');
     const mockFn1497 = async (_u, init) => {
@@ -656,10 +668,11 @@ try {
     const sumNoFlag = tongHopKetQuaKiemWiki(kqNoFlag, { vaoPath: vao1497 });
     const sumWithFlag = tongHopKetQuaKiemWiki(kqWithFlag, { vaoPath: vao1497 });
     check(
-      '11. Hồi quy #1497: --phan + --vao sẵn có giữ nguyên đủ ID trong vao.jsonl dù kho thêm trang mới',
+      '11. Hồi quy #1497: --phan + --vao sẵn có giữ nguyên đủ ID trong vao.jsonl dù kho thêm trang mới & vẫn chặn --phan sai cú pháp',
       rNoFlag.thong_ke.ung_vien === 7 && sumNoFlag.thieu_so_voi_vao === 0 && sumNoFlag.bay.dat === true
-      && rWithFlag.thong_ke.ung_vien === 7 && sumWithFlag.thieu_so_voi_vao === 0 && sumWithFlag.bay.dat === true,
-      JSON.stringify({ rNoFlag: rNoFlag.thong_ke, sumNoFlag: sumNoFlag.thieu_so_voi_vao, rWithFlag: rWithFlag.thong_ke, sumWithFlag: sumWithFlag.thieu_so_voi_vao }),
+      && rWithFlag.thong_ke.ung_vien === 7 && sumWithFlag.thieu_so_voi_vao === 0 && sumWithFlag.bay.dat === true
+      && invalidPhanWithVaoThrew === true,
+      JSON.stringify({ rNoFlag: rNoFlag.thong_ke, sumNoFlag: sumNoFlag.thieu_so_voi_vao, rWithFlag: rWithFlag.thong_ke, sumWithFlag: sumWithFlag.thieu_so_voi_vao, invalidPhanWithVaoThrew }),
     );
   } finally {
     rmSync(tmp1497, { recursive: true, force: true });
