@@ -1,0 +1,29 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 30/2015/TT-BYT
+loai: THONG_TU
+ten: Quy định việc nhập khẩu trang thiết bị y tế
+co_quan: BYT
+ngay_ban_hanh: '2015-10-12'
+hieu_luc_tu: '2015-11-30'
+het_hieu_luc_tu: '2024-01-01'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/byt
+  - quan-ly-ngoai-thuong/giay-phep
+nguon:
+  - url: https://phapluat.gov.vn/legal-documents/99486
+    truy_cap: '2026-12-30'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/11/20-byt.pdf
+    truy_cap: '2026-12-30'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu hồ sơ nguồn bậc A trên Cổng Pháp luật Quốc gia (phapluat.gov.vn/legal-documents/99486: ban hành 12/10/2015, hiệu lực 30/11/2015), bản ghi 14-2018-tt-byt.yaml trong kho (khoản 2 Điều 4 Thông tư 14/2018/TT-BYT làm hết hiệu lực Phụ lục I), và trực tiếp Điều 1 khoản 5 + Điều 3 PDF nguồn bậc A Thông tư 20/2023/TT-BYT (datafiles.chinhphu.vn/cpp/files/vbpq/2023/11/20-byt.pdf, SHA-256 7d08dea0fc0b877d4aeecaf3e0545f86145daf760cc03882d97c7ea192bffd96): bãi bỏ toàn bộ từ ngày 01/01/2024.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-30'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Đáp ứng nhu cầu tra cứu thực tế (#1470). Đã hết hiệu lực toàn bộ từ 01/01/2024 theo khoản 5 Điều 1 Thông tư 20/2023/TT-BYT (Phụ lục I danh mục mã hàng đã hết hiệu lực trước đó theo khoản 2 Điều 4 Thông tư 14/2018/TT-BYT). Chưa tải được tệp toàn văn gốc riêng của 30/2015/TT-BYT.'
+tu_khoa:
+  - trang-thiet-bi-y-te
+  - nhap-khau-tbyt
+  - het-hieu-luc
+  - bai-bo-boi-20-2023

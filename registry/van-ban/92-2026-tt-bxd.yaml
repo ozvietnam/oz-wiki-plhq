@@ -1,0 +1,60 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 92/2026/TT-BXD
+loai: THONG_TU
+ten: Ban hành Quy chuẩn kỹ thuật quốc gia về sai số cho phép và làm tròn số đối với kích thước, khối lượng của xe cơ giới, xe máy chuyên dùng
+co_quan: BXD
+ngay_ban_hanh: '2026-12-25'
+hieu_luc_tu: '2027-07-01'
+tinh_trang: CHUA_CO_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bxd
+  - kiem-tra-chuyen-nganh/khung-chat-luong
+quan_he:
+  huong_dan:
+    - so_hieu: 36/2024/QH15
+      pham_vi: Luật Trật tự, an toàn giao thông đường bộ (sửa đổi bởi Luật 118/2025/QH15)
+      tu_ngay: '2027-07-01'
+    - so_hieu: 68/2006/QH11
+      pham_vi: Luật Tiêu chuẩn và quy chuẩn kỹ thuật (sửa đổi bởi Luật 70/2025/QH15)
+      tu_ngay: '2027-07-01'
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220924
+    truy_cap: '2026-12-30'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/92-bxd.signed.pdf
+    truy_cap: '2026-12-30'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/92-bxd-kem.pdf
+    truy_cap: '2026-12-30'
+toan_van: raw/download/datafiles.chinhphu.vn/92-2026-tt-bxd.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu trang vanban.chinhphu.vn (docid=220924) và toàn văn 2 trang PDF có lớp chữ ký số nguồn bậc A (datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/92-bxd.signed.pdf, Văn phòng Chính phủ ký 29/12/2026 14:29:49, Thứ trưởng BXD Lê Anh Tuấn ký, SHA-256 36bd97ccf0609eac87c541ca6859fd7b6f043d0529710621cb7279118ee1f727): 3 Điều ban hành QCVN 35:2026/BXD (tệp kèm 92-bxd-kem.pdf); Điều 2 khoản 1 hiệu lực từ 01/07/2027 (CHUA_CO_HIEU_LUC); khoản 2 bãi bỏ Thông tư 56/2011/TT-BGTVT; Điều 3 khoản 3 chuyển tiếp báo cáo thử nghiệm xe cơ giới nhập khẩu theo Thông tư 54/2024/TT-BGTVT.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-30'
+  boi: antigravity@ozvietnam
+  dieu_khoan:
+    - dieu: 1
+      noi_dung: 'Điều 1. Ban hành kèm theo Thông tư này Quy chuẩn kỹ thuật quốc gia về sai số cho phép và làm tròn số đối với kích thước, khối lượng của xe cơ giới, xe máy chuyên dùng. Số hiệu: QCVN 35:2026/BXD'
+      trang_pdf: 1
+      sha256_pdf: 36bd97ccf0609eac87c541ca6859fd7b6f043d0529710621cb7279118ee1f727
+    - dieu: 2
+      khoan: 1
+      noi_dung: '1. Thông tư này có hiệu lực kể từ ngày 01 tháng 7 năm 2027.'
+      trang_pdf: 1
+      sha256_pdf: 36bd97ccf0609eac87c541ca6859fd7b6f043d0529710621cb7279118ee1f727
+    - dieu: 2
+      khoan: 2
+      noi_dung: '2. Bãi bỏ Thông tư số 56/2011/TT-BGTVT ngày 17 tháng 11 năm 2011 của Bộ trưởng Bộ Giao thông vận tải về việc ban hành 06 quy chuẩn kỹ thuật quốc gia về phương tiện cơ giới đường bộ.'
+      trang_pdf: 1
+      sha256_pdf: 36bd97ccf0609eac87c541ca6859fd7b6f043d0529710621cb7279118ee1f727
+    - dieu: 3
+      khoan: 3
+      noi_dung: '3. Báo cáo thử nghiệm xe cơ giới nhập khẩu thuộc một trong các trường hợp sau đây được sử dụng để thực hiện thủ tục chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường cho đến khi phải thực hiện thử nghiệm lại theo quy định tại Thông tư số 54/2024/TT-BGTVT ngày 15 tháng 11 năm 2024 của Bộ trưởng Bộ Giao thông vận tải quy định về trình tự, thủ tục chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường xe cơ giới, xe máy chuyên dùng, phụ tùng xe cơ giới trong nhập khẩu: a) Báo cáo thử nghiệm đã được sử dụng để cấp Giấy chứng nhận chất lượng an toàn kỹ thuật và bảo vệ môi trường trước ngày Thông tư này có hiệu lực; b) Báo cáo thử nghiệm được sử dụng để cấp Giấy chứng nhận theo quy định tại khoản 1 Điều này.'
+      trang_pdf: 2
+      sha256_pdf: 36bd97ccf0609eac87c541ca6859fd7b6f043d0529710621cb7279118ee1f727
+ghi_chu: 'Đáp ứng nhu cầu tra cứu thực tế (#1473). Ban hành kèm QCVN 35:2026/BXD (https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/92-bxd-kem.pdf), chưa có hiệu lực tới 01/07/2027. Lưu ý: Thông tư 56/2011/TT-BGTVT bị bãi bỏ tại Điều 2.2 chưa có mục riêng trong registry/van-ban/.'
+tu_khoa:
+  - qcvn-35-2026-bxd
+  - xe-co-gioi
+  - xe-may-chuyen-dung
+  - dang-kiem-nhap-khau
+  - bxd

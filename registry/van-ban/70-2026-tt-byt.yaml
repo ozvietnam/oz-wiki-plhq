@@ -1,0 +1,27 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 70/2026/TT-BYT
+loai: THONG_TU
+ten: Sửa đổi, bổ sung một số điều của Thông tư số 39/2025/TT-BYT ngày 20 tháng 9 năm 2025 của Bộ trưởng Bộ Y tế quy định việc phân cấp thực hiện một số nhiệm vụ và giải quyết một số thủ tục hành chính trong lĩnh vực dược thuộc thẩm quyền của Bộ Y tế
+co_quan: BYT
+ngay_ban_hanh: '2026-12-30'
+hieu_luc_tu: '2027-02-15'
+tinh_trang: CHUA_CO_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/byt
+quan_he:
+  huong_dan:
+    - 163/2025/NĐ-CP
+    - 163/2026/NĐ-CP
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220984
+    truy_cap: '2027-01-02'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/70-byt.signed.pdf
+    truy_cap: '2027-01-02'
+toan_van: raw/download/datafiles.chinhphu.vn/70-2026-tt-byt.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu trang vanban.chinhphu.vn (docid=220984) và toàn văn PDF lớp chữ ký số bậc A (70-byt.signed.pdf, 5 trang, ban hành 30/12/2026, SHA-256 79e8b42351fc56a86841a5123e4a506e73e8f54f3a91e6fe119c431970445954): sửa đổi phân cấp TTHC lĩnh vực dược (gồm XNK thuốc/nguyên liệu làm thuốc, tiền chất, cấp phép NK chất chuẩn gây nghiện/hướng thần/tiền chất mã TTHC 1.116477 theo NĐ 163/2026/NĐ-CP); Điều 3 khoản 1 hiệu lực từ 15/02/2027.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2027-01-02'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Nạp từ Radar #1492 (thay thế PR stub #1476). Sửa đổi Thông tư 39/2025/TT-BYT (39/2025/TT-BYT chưa nạp sổ riêng).'

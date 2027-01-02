@@ -1,0 +1,28 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 88/2026/TT-BCT
+so_hieu_khac:
+  - QCVN 03:2026/BCT
+loai: THONG_TU
+ten: Ban hành Quy chuẩn kỹ thuật quốc gia về trang thiết bị, phụ trợ và phương tiện sử dụng trong pha chế, tồn trữ và vận chuyển etanol nhiên liệu, xăng E10 tại kho xăng dầu
+co_quan: BCT
+ngay_ban_hanh: '2026-12-30'
+hieu_luc_tu: '2027-07-01'
+tinh_trang: CHUA_CO_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bct
+quan_he:
+  huong_dan:
+    - 22/2026/NĐ-CP
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220985
+    truy_cap: '2027-01-02'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/88-bct.signed.pdf
+    truy_cap: '2027-01-02'
+toan_van: raw/download/datafiles.chinhphu.vn/88-2026-tt-bct.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu trang vanban.chinhphu.vn (docid=220985) và PDF lớp chữ ký số bậc A (88-bct.signed.pdf, 17 trang, KT. Bộ trưởng/Thứ trưởng Nguyễn Việt Sơn ký 30/12/2026, SHA-256 ff1729ea80000ee285bbc677987da32e74f5fb028be0eff58ee4a6d5f65a3fd0): Điều 1 ban hành QCVN 03:2026/BCT; Điều 2 khoản 1 hiệu lực từ 01/07/2027, khoản 2 thay thế Thông tư 51/2014/TT-BCT (QCVN 03:2014/BCT); Điều 3 cho phép chuyển tiếp 18 tháng đối với trang thiết bị hiện hữu.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2027-01-02'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Nạp từ Radar #1492 (thay thế PR stub #1476). Thay thế Thông tư 51/2014/TT-BCT (chưa nạp sổ riêng).'

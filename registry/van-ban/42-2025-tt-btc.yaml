@@ -1,0 +1,33 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 42/2025/TT-BTC
+loai: THONG_TU
+ten: Bãi bỏ một số Thông tư của Bộ trưởng Bộ Tài chính
+co_quan: BTC
+ngay_ban_hanh: '2025-06-17'
+hieu_luc_tu: '2025-08-02'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - thue/luat-thue
+  - kiem-tra-chuyen-nganh/kiem-dich
+quan_he:
+  bai_bo:
+    - so_hieu: 283/2016/TT-BTC
+      tu_ngay: '2025-08-02'
+      can_cu: Điều 1 khoản 8 Thông tư 42/2025/TT-BTC
+nguon:
+  - url: https://congbao.chinhphu.vn/van-ban/thong-tu-so-42-2025-tt-btc-45280.htm
+    truy_cap: '2026-12-30'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/42-btc.pdf
+    truy_cap: '2026-12-30'
+toan_van: raw/download/datafiles.chinhphu.vn/42-2025-tt-btc.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu trang Công báo Chính phủ (congbao.chinhphu.vn/van-ban/thong-tu-so-42-2025-tt-btc-45280.htm, Công báo số 855+856) và toàn văn 3 trang ảnh PDF ký số nguồn bậc A (datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/42-btc.pdf, Bộ Tài chính ký 20/06/2025 15:11:40, Thứ trưởng Lê Tấn Cận ký, SHA-256 8cfee9dd80ef97438963ab754849b424cde6aa503106fa1b862f3803a7d0c80f): bãi bỏ toàn bộ 16 Thông tư (trong đó khoản 8 bãi bỏ 283/2016/TT-BTC), hiệu lực từ ngày 02/08/2025.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-30'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Nạp kèm làm căn cứ nguồn A bãi bỏ Thông tư 283/2016/TT-BTC (#1468). Bãi bỏ toàn bộ 16 Thông tư của Bộ trưởng Bộ Tài chính trong lĩnh vực quản lý giá. Bản PDF gốc dạng ảnh scan (đã đọc kiểm trực tiếp toàn bộ 3 trang ảnh PDF nguồn A, chờ bổ sung raw/ocr).'
+tu_khoa:
+  - bai-bo
+  - khung-gia-thu-y
+  - 283-2016-tt-btc

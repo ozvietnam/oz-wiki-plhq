@@ -1,0 +1,28 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 4816/TCHQ-TXNK
+so_hieu_khac:
+  - 4816/TCHQ-TXNK/2020
+loai: CONG_VAN
+ten: Về việc phần mềm nhập khẩu qua mạng internet
+co_quan: TCHQ
+ngay_ban_hanh: '2020-07-20'
+hieu_luc_tu: '2020-07-20'
+tinh_trang: CHUA_XAC_MINH
+nhanh:
+  - hai-quan/tri-gia
+  - hai-quan/thu-tuc
+quan_he:
+  huong_dan:
+    - 54/2014/QH13
+    - 39/2015/TT-BTC
+    - 60/2019/TT-BTC
+nguon:
+  - url: https://thuvienphapluat.vn/cong-van/Xuat-nhap-khau/Cong-van-4816-TCHQ-TXNK-2020-phan-mem-nhap-khau-qua-mang-internet-447763.aspx
+    truy_cap: '2027-01-02'
+xac_minh:
+  muc: NGUON_B
+  pham_vi: 'Ghi nhận từ nguồn bậc B (thuvienphapluat.vn); chưa tìm thấy bản PDF ký số công bố trên Cổng Hải quan customs.gov.vn nên giữ tinh_trang CHUA_XAC_MINH và hieu_luc_da_doi_chieu: false theo quy tắc thư viện. Nội dung chính được phản ánh: mã kích hoạt phần mềm ứng dụng tải về qua Internet không làm thủ tục hải quan; phần mềm điều khiển/vận hành nâng cấp hoặc thay thế không cộng lại vào trị giá máy móc thiết bị đã tính lần đầu theo Điều 6 TT 39/2015/TT-BTC (sửa bởi TT 60/2019/TT-BTC).'
+  hieu_luc_da_doi_chieu: false
+  ngay: '2027-01-02'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Đáp ứng [miss] #1491. Cần đối chiếu bổ sung bản PDF gốc nếu Cổng Hải quan công bố lại.'

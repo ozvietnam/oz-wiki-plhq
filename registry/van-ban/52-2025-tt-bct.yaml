@@ -1,0 +1,23 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 52/2025/TT-BCT
+loai: THONG_TU
+ten: Quy định danh mục phương tiện, thiết bị phải dán nhãn năng lượng thuộc phạm vi quản lý và lộ trình thực hiện của Bộ Công Thương
+co_quan: BCT
+ngay_ban_hanh: '2025-11-14'
+hieu_luc_tu: '2026-01-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bct
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=215951
+    truy_cap: '2027-01-02'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/11/52-bct.signed.pdf
+    truy_cap: '2027-01-02'
+toan_van: raw/download/datafiles.chinhphu.vn/52-2025-tt-bct.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu trang vanban.chinhphu.vn (docid=215951) và đọc trực tiếp toàn bộ 3 trang ảnh PDF ký số bậc A (52-bct.signed.pdf, Thứ trưởng Nguyễn Hoàng Long ký 14/11/2025, SHA-256 ee486f65eaa077ad3a4cc2efe139d590069af1bdd7bb301c4edcc34a82bc7a5f): quy định 3 nhóm phương tiện/thiết bị dán nhãn năng lượng (gia dụng, văn phòng & thương mại, công nghiệp) và miễn trừ TNTX/quá cảnh/chuyển khẩu/ngoại giao/sửa chữa thay thế; Điều 3 quy định dán nhãn bắt buộc TỪ 01/01/2027 đối với bếp từ, bếp hồng ngoại, lò vi sóng, đèn điện LED chiếu sáng đường và phố, máy tính để bàn; Điều 5 khoản 1 hiệu lực từ 01/01/2026.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2027-01-02'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Đáp ứng [miss] #1485. Mốc quan trọng: từ 01/01/2027 chuyển từ dán nhãn năng lượng tự nguyện sang bắt buộc đối với bếp từ, bếp hồng ngoại, lò vi sóng, đèn LED chiếu sáng đường/phố và máy tính để bàn.'

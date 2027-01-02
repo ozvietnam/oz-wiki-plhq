@@ -1,0 +1,31 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 52/2026/NQ-CP
+loai: NGHI_QUYET
+ten: Về việc kéo dài thời hạn hiệu lực Giấy phép kinh doanh xuất khẩu, nhập khẩu xăng dầu và Giấy xác nhận đủ điều kiện làm thương nhân đầu mối kinh doanh xăng dầu trong thời gian chuyển tiếp
+co_quan: CP
+ngay_ban_hanh: '2026-12-27'
+hieu_luc_tu: '2026-12-27'
+het_hieu_luc_tu: '2028-12-27'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - quan-ly-ngoai-thuong/giay-phep
+  - kiem-tra-chuyen-nganh/bct
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220933
+    truy_cap: '2026-12-30'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/52_2026_nq-cp_27122026-signed.signed.pdf
+    truy_cap: '2026-12-30'
+toan_van: raw/download/datafiles.chinhphu.vn/52-2026-nq-cp.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu thẻ vanban.chinhphu.vn (docid=220933) và trực tiếp đủ 5/5 trang ảnh scan ký số bậc A (52_2026_nq-cp_27122026-signed.signed.pdf, SHA-256 ba7b35ed91605c9457663bf284ce652e4fd8f55c0061df535039666abb9c7ca1): Phó Thủ tướng Phạm Gia Túc ký thay mặt Chính phủ ngày 27-12-2026, hiệu lực từ ngày 27-12-2026; thời gian áp dụng cơ chế kéo dài không quá 02 năm đến hết ngày 26-12-2028 (khoản 1 Điều 5), nên gắn het_hieu_luc_tu: 2028-12-27. Chưa chạy OCR 300 DPI riêng (dieu_khoan chưa gắn nguyên văn tự động).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-30'
+  boi: 5060-agy@ozvietnam
+ghi_chu: 'Nạp từ Radar #1474 (2026-12-29). Kéo dài thời hạn Giấy phép kinh doanh xuất khẩu, nhập khẩu xăng dầu và Giấy xác nhận đủ điều kiện làm thương nhân đầu mối (mô hình công ty mẹ sở hữu trên 50 phần trăm vốn công ty con) tối đa đến hết 26/12/2028 chờ Nghị định thay thế 83/2014/NĐ-CP; Bộ Công Thương giải quyết trong 03 ngày làm việc, không thu phí/lệ phí. LƯU Ý: KHÔNG phải Nghị quyết gia hạn thuế NK/BVMT/GTGT xăng dầu (#1338).'
+tu_khoa:
+  - xang-dau
+  - giay-phep-xnk
+  - thuong-nhan-dau-moi
+  - chuyen-tiep
+  - radar-1474
