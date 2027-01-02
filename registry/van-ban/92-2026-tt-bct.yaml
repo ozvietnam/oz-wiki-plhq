@@ -1,0 +1,29 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 92/2026/TT-BCT
+so_hieu_khac:
+  - 92/2026/TT/BCT
+  - QCVN 01:2026/BCT
+loai: THONG_TU
+ten: Ban hành Quy chuẩn kỹ thuật quốc gia về cửa hàng xăng dầu
+co_quan: BCT
+ngay_ban_hanh: '2026-12-30'
+hieu_luc_tu: '2027-07-01'
+tinh_trang: CHUA_CO_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/bct
+quan_he:
+  huong_dan:
+    - 22/2026/NĐ-CP
+nguon:
+  - url: https://moit.gov.vn/van-ban-phap-luat/van-ban-phap-quy/thong-tu-ban-hanh-quy-chuan-ky-thuat-quoc-gia-ve-cua-hang-xang-dau.html
+    truy_cap: '2027-01-02'
+  - url: https://moit.gov.vn/upload/2005517/20261231/92_2026_TT_BCT_ngay_30_12_2026_adeff.pdf
+    truy_cap: '2027-01-02'
+toan_van: raw/download/moit.gov.vn/92-2026-tt-bct.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu trang moit.gov.vn và PDF bản scan ký số bậc A (92_2026_TT_BCT_ngay_30_12_2026_adeff.pdf, 34 trang, ban hành 30/12/2026, SHA-256 f74344e48d48a8821bfa2f3db8517db58650bc83737aed51131d9a6438fb9531): Điều 1 ban hành QCVN 01:2026/BCT về cửa hàng xăng dầu; Điều 2 khoản 1 hiệu lực từ 01/07/2027, khoản 2 thay thế Thông tư 15/2020/TT-BCT.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2027-01-02'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Nạp từ Radar #1492. Thay thế Thông tư 15/2020/TT-BCT (chưa nạp sổ riêng). Bản PDF gốc dạng ảnh scan cần OCR nếu trích đầy đủ phụ lục.'

@@ -1,0 +1,28 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 09/2026/QH16
+loai: LUAT
+ten: Luật sửa đổi, bổ sung một số điều của Luật Thuế thu nhập cá nhân, Luật Thuế giá trị gia tăng, Luật Thuế thu nhập doanh nghiệp và Luật Thuế tiêu thụ đặc biệt
+co_quan: QH
+ngay_ban_hanh: '2026-04-24'
+hieu_luc_tu: '2026-04-24'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - thue/luat-thue
+  - thue/thue-noi-dia-khau-nk
+quan_he:
+  sua_doi:
+    - 48/2024/QH15
+    - 66/2025/QH15
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=218095
+    truy_cap: '2027-01-02'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/5/09-qh.signed.pdf
+    truy_cap: '2027-01-02'
+toan_van: raw/download/datafiles.chinhphu.vn/09-2026-qh16.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu trang vanban.chinhphu.vn (docid=218095) và toàn bộ 2 trang ảnh PDF ký số bậc A (09-qh.signed.pdf, Chủ tịch Quốc hội Trần Thanh Mẫn ký thông qua ngày 24/04/2026, SHA-256 d9207c14c9af462454dd7ce9ef5b23c8a22dfea8d3462438be9ffd3897a1f94e): sửa ngưỡng doanh thu miễn thuế TNCN (Đ1), GTGT (Đ2), TNDN (Đ3 — hiệu lực hồi tố từ 01/01/2026) và điều chỉnh biểu thuế TTĐB đối với ô tô điện dưới 24 chỗ chạy pin (Đ4: <=9 chỗ 3%/11%, 10–<16 chỗ 2%/7%, 16–<24 chỗ 1%/4%, pick-up cabin kép/tải VAN 2%/7% từ 01/01/2026 và 01/01/2031); Điều 5 khoản 1 hiệu lực từ ngày thông qua 24/04/2026.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2027-01-02'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Đáp ứng [miss] #1480. Ngoài 48/2024/QH15 và 66/2025/QH15 đã có trong sổ, Luật còn sửa đổi Luật Thuế TNCN 109/2025/QH15 và Luật Thuế TNDN 67/2025/QH15 (chưa nạp sổ riêng). Lưu ý phân biệt với Nghị quyết cơ cấu tổ chức Chính phủ trùng ký hiệu 09/2026/QH16.'

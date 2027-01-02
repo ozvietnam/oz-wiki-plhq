@@ -1,0 +1,29 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 285/2016/TT-BTC
+loai: THONG_TU
+ten: Quy định mức thu, chế độ thu, nộp, quản lý phí, lệ phí trong công tác thú y
+co_quan: BTC
+ngay_ban_hanh: '2016-11-14'
+hieu_luc_tu: '2017-01-01'
+het_hieu_luc_tu: '2021-01-11'
+tinh_trang: HET_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/kiem-dich
+  - kiem-tra-chuyen-nganh/bnnmt
+nguon:
+  - url: https://vanban.chinhphu.vn/default.aspx?pageid=27160&docid=188218
+    truy_cap: '2026-12-30'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2017/02/285-btc.signed.pdf
+    truy_cap: '2026-12-30'
+toan_van: raw/download/datafiles.chinhphu.vn/285-2016-tt-btc.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu trang vanban.chinhphu.vn (docid=188218) và ảnh PDF ký số nguồn bậc A (datafiles.chinhphu.vn/cpp/files/vbpq/2017/02/285-btc.signed.pdf, VGP ký 11/01/2017 10:21:44, Thứ trưởng Vũ Thị Mai ký, SHA-256 18b4221fe31a849e1b1b0cff9b6656b71e98b8d38bd242604ff9a0c3b10123fb; lưu ý bản scan đảo thứ tự trang đánh số 3 và 4): Điều 7 khoản 1 hiệu lực từ 01/01/2017; bị thay thế toàn bộ kể từ 11/01/2021 theo Điều 7 khoản 2 Thông tư 101/2020/TT-BTC (đã đối chiếu trực tiếp PDF nguồn A 101-btc.signed.pdf).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-30'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Đáp ứng nhu cầu tra cứu thực tế (#1469). Đã hết hiệu lực toàn bộ từ 11/01/2021 (thay thế bởi Thông tư 101/2020/TT-BTC); trước đó từng được sửa đổi, bổ sung bởi Thông tư 44/2018/TT-BTC. Bản PDF gốc dạng ảnh scan (đã đọc kiểm trực tiếp trang điều khoản thi hành trên PDF nguồn A, chờ bổ sung raw/ocr).'
+tu_khoa:
+  - phi-thu-y
+  - het-hieu-luc
+  - thay-the-boi-101-2020

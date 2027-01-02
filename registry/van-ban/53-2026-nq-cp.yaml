@@ -1,0 +1,25 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 53/2026/NQ-CP
+loai: NGHI_QUYET
+ten: Về giải pháp tháo gỡ khó khăn trong cấp phép nhập khẩu nguyên liệu làm thuốc để sản xuất bán thành phẩm thuốc xuất khẩu theo quy định tại điểm b khoản 3 Điều 60 Luật Dược
+co_quan: CP
+ngay_ban_hanh: '2026-12-30'
+hieu_luc_tu: '2026-12-30'
+het_hieu_luc_tu: '2027-07-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/byt
+  - quan-ly-ngoai-thuong
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220971
+    truy_cap: '2027-01-02'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/53_2026_nq-cp_30122026_2-signed.signed.pdf
+    truy_cap: '2027-01-02'
+toan_van: raw/download/datafiles.chinhphu.vn/53-2026-nq-cp.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu trang vanban.chinhphu.vn (docid=220971) và toàn văn PDF lớp chữ ký số bậc A (53_2026_nq-cp_30122026_2-signed.signed.pdf, 3 trang, KT. Thủ tướng/Phó Thủ tướng Phạm Thị Thanh Trà ký 30/12/2026, SHA-256 de702b3cec408a72250779194671d49bf4a395bef0217481d2f193fcfd5cc4d1): cho phép Bộ Y tế cấp phép nhập khẩu nguyên liệu làm thuốc chưa có giấy đăng ký lưu hành tại Việt Nam (trừ nguyên liệu phải kiểm soát đặc biệt) để sản xuất bán thành phẩm thuốc xuất khẩu; hiệu lực từ 30/12/2026, áp dụng đến khi nghị định sửa NĐ 163/2025 có hiệu lực nhưng không muộn hơn 01/07/2027 (Điều 3 khoản 1).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2027-01-02'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Nạp từ Radar #1492 (thay thế PR stub #1476). Có mốc rà soát hết hạn tối đa 01/07/2027.'

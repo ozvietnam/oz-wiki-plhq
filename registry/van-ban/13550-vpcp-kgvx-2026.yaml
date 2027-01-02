@@ -1,0 +1,26 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 13550/VPCP-KGVX
+loai: CONG_VAN
+ten: V/v triển khai thực hiện Chỉ thị số 44/CT-TTg về bảo đảm an toàn thực phẩm và quản lý chất độc hại
+co_quan: VPCP
+ngay_ban_hanh: '2026-12-31'
+hieu_luc_tu: '2026-12-31'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/an-toan-thuc-pham
+quan_he:
+  huong_dan:
+    - 44/CT-TTg
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=221026
+    truy_cap: '2027-01-02'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/13550_vpcp-kgvx_31122026_1-signed.signed.pdf
+    truy_cap: '2027-01-02'
+toan_van: raw/download/datafiles.chinhphu.vn/13550-vpcp-kgvx-2026.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu trang vanban.chinhphu.vn (docid=221026) và PDF lớp chữ ký số bậc A (13550_vpcp-kgvx_31122026_1-signed.signed.pdf, 1 trang, Phó Chủ nhiệm VPCP Đỗ Ngọc Huỳnh ký 31/12/2026, SHA-256 55e486a3f2da3030067c4debf9e4cc5d843f757a73fbd03127efec0b14dd994a): thông báo ý kiến chỉ đạo của Phó Thủ tướng Phạm Thị Thanh Trà giao Bộ Y tế chủ trì thông tin, truyền thông sâu rộng việc thực hiện Chỉ thị 44/CT-TTg về bảo đảm ATTP và quản lý chất độc hại.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2027-01-02'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Nạp từ Radar #1492 (thay thế PR stub #1476).'

@@ -1,0 +1,32 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 20/2023/TT-BYT
+loai: THONG_TU
+ten: Bãi bỏ một số văn bản quy phạm pháp luật do Bộ trưởng Bộ Y tế ban hành
+co_quan: BYT
+ngay_ban_hanh: '2023-11-14'
+hieu_luc_tu: '2024-01-01'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/byt
+quan_he:
+  bai_bo:
+    - so_hieu: 30/2015/TT-BYT
+      tu_ngay: '2024-01-01'
+      can_cu: Điều 1 khoản 5 Thông tư 20/2023/TT-BYT
+nguon:
+  - url: https://chinhphu.vn/?pageid=27160&docid=208998
+    truy_cap: '2026-12-30'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2023/11/20-byt.pdf
+    truy_cap: '2026-12-30'
+toan_van: raw/download/datafiles.chinhphu.vn/20-2023-tt-byt.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu trang chinhphu.vn (docid=208998) và toàn văn 3 trang ảnh PDF sao y ký số nguồn bậc A (datafiles.chinhphu.vn/cpp/files/vbpq/2023/11/20-byt.pdf, Bộ Y tế ký 14/11/2023 14:14:59, Thứ trưởng Nguyễn Thị Liên Hương ký, SHA-256 7d08dea0fc0b877d4aeecaf3e0545f86145daf760cc03882d97c7ea192bffd96): bãi bỏ toàn bộ 05 văn bản (khoản 5 Điều 1 bãi bỏ Thông tư 30/2015/TT-BYT) và một phần 05 văn bản (gồm nội dung liên quan nhập khẩu sinh phẩm chẩn đoán in vitro tại Thông tư 47/2010/TT-BYT); Điều 3 hiệu lực từ ngày 01/01/2024.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-30'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Nạp kèm làm căn cứ nguồn A bãi bỏ Thông tư 30/2015/TT-BYT (#1470). Bản PDF gốc dạng ảnh scan (đã đọc kiểm trực tiếp toàn bộ 3 trang ảnh PDF nguồn A, chờ bổ sung raw/ocr).'
+tu_khoa:
+  - bai-bo
+  - trang-thiet-bi-y-te
+  - 30-2015-tt-byt

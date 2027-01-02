@@ -1,0 +1,23 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 44/CT-TTg
+loai: CHI_THI
+ten: Về các nhiệm vụ, giải pháp trọng tâm, cấp bách trong công tác bảo đảm an toàn thực phẩm và quản lý các chất độc hại
+co_quan: TTG
+ngay_ban_hanh: '2026-12-30'
+hieu_luc_tu: '2026-12-30'
+tinh_trang: CON_HIEU_LUC
+nhanh:
+  - kiem-tra-chuyen-nganh/an-toan-thuc-pham
+nguon:
+  - url: https://vanban.chinhphu.vn/?pageid=27160&docid=220972
+    truy_cap: '2027-01-02'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/12/44_ct-ttg_30122026-signed.signed.pdf
+    truy_cap: '2027-01-02'
+toan_van: raw/download/datafiles.chinhphu.vn/44-ct-ttg-2026.pdf
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu trang vanban.chinhphu.vn (docid=220972) và PDF bản scan ký số bậc A (44_ct-ttg_30122026-signed.signed.pdf, 9 trang, KT. Thủ tướng/Phó Thủ tướng Phạm Thị Thanh Trà ký 30/12/2026, SHA-256 75068d44483bab751f003a68e142fb0a0b0e64554e9dbef8e3c3af80a9155486): chỉ đạo trọng tâm cấp bách về bảo đảm ATTP, quản lý hóa chất/chất độc hại (gồm yêu cầu DN nhập khẩu xác minh nguồn cung, truy xuất nguồn gốc, thu hồi sản phẩm nguy hại; báo cáo Bộ Y tế trước 30/11 và Thủ tướng trước 15/12 hằng năm).'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2027-01-02'
+  boi: antigravity@ozvietnam
+ghi_chu: 'Nạp từ Radar #1492 (thay thế PR stub #1476). Bản PDF gốc dạng ảnh scan cần OCR đầy đủ nếu trích điều khoản.'

@@ -1,0 +1,37 @@
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
+so_hieu: 44/2018/TT-BTC
+loai: THONG_TU
+ten: Sửa đổi, bổ sung một số điều của Thông tư số 285/2016/TT-BTC ngày 14 tháng 11 năm 2016 quy định mức thu, chế độ thu, nộp, quản lý phí, lệ phí trong công tác thú y; Thông tư số 286/2016/TT-BTC ngày 14 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thẩm định quản lý chất lượng, an toàn thực phẩm trong lĩnh vực nông nghiệp
+co_quan: BTC
+ngay_ban_hanh: '2018-05-07'
+hieu_luc_tu: '2018-06-22'
+tinh_trang: HET_HIEU_LUC_MOT_PHAN
+nhanh:
+  - kiem-tra-chuyen-nganh/kiem-dich
+  - kiem-tra-chuyen-nganh/an-toan-thuc-pham
+  - kiem-tra-chuyen-nganh/bnnmt
+quan_he:
+  sua_doi:
+    - so_hieu: 285/2016/TT-BTC
+      pham_vi: Điều 1, Điều 2, Điều 3 (đã bị bãi bỏ từ 11/01/2021 bởi TT 101/2020/TT-BTC)
+      tu_ngay: '2018-06-22'
+nguon:
+  - url: https://phapluat.gov.vn/legal-documents/129101
+    truy_cap: '2026-12-30'
+  - url: https://datafiles.chinhphu.vn/cpp/files/vbpq/2020/12/101-btc.signed.pdf
+    truy_cap: '2026-12-30'
+xac_minh:
+  muc: NGUON_A
+  pham_vi: 'Đã đối chiếu hồ sơ nguồn bậc A trên Cổng Pháp luật Quốc gia (phapluat.gov.vn/legal-documents/129101: hết hiệu lực một phần) và Điều 7 khoản 2 PDF ký số nguồn bậc A Thông tư 101/2020/TT-BTC (datafiles.chinhphu.vn/cpp/files/vbpq/2020/12/101-btc.signed.pdf, SHA-256 418e17d3c9988b09f468cd30bf2dce7bbab89775254ca1c46f0e6e2fdc452d6a): bãi bỏ các Điều 1, Điều 2, Điều 3 Thông tư 44/2018/TT-BTC từ ngày 11/01/2021; chưa tải được tệp toàn văn gốc riêng của 44/2018/TT-BTC.'
+  hieu_luc_da_doi_chieu: true
+  ngay: '2026-12-30'
+  boi: antigravity@ozvietnam
+  chan:
+    ma: THIEU_PDF_A
+    ngay: '2026-12-30'
+    viec_tiep: 'Chờ tải tệp PDF toàn văn gốc của 44/2018/TT-BTC (endpoint related-file trên phapluat.gov.vn trả HTTP 401); phần Điều 1-3 đã được đối chiếu bãi bỏ trực tiếp tại PDF gốc 101/2020/TT-BTC.'
+ghi_chu: 'Đáp ứng nhu cầu tra cứu thực tế (#1471). Hết hiệu lực một phần từ 11/01/2021 (Điều 1, 2, 3 bị bãi bỏ bởi Thông tư 101/2020/TT-BTC). Các điều còn lại (Điều 4, 5 sửa Thông tư 286/2016/TT-BTC) chưa trích nguyên văn PDF gốc.'
+tu_khoa:
+  - phi-thu-y
+  - phi-attp
+  - het-hieu-luc-mot-phan
