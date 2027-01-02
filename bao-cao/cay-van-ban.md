@@ -869,7 +869,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [21221/TB-CHQ/2026](../registry/van-ban/21221-tb-chq-2026.yaml) — Thông báo về kết quả xác định trước mã số (Tấm phim bảo vệ và chống chói QD FILM / GFB2.0(AG) cho tấm nền hiển thị OLED dạng băng dính, ký hiệu LJ01-13580C, mã số 3919.90.92)
 - 🟢 [21222/TB-CHQ/2026](../registry/van-ban/21222-tb-chq-2026.yaml) — Thông báo về kết quả xác định trước mã số (Thiếc hàn dạng hạt Lead Free Ball hợp kim SAC 305 chứa 2,9–3,1% bạc, mã số 7106.91.00)
 - 🟢 [20996/TB-CHQ/2026](../registry/van-ban/20996-tb-chq-2026.yaml) — Thông báo về kết quả xác định trước mã số (Bộ thực hành AI nâng cao dùng cho cấp THCS AI Advanced Kit for Secondary School, Model WB1012, mã số 9503.00.99)
-- 🟢 [20860/TB-CHQ/2026](../registry/van-ban/20860-tb-chq-2026.yaml) — Thông báo về kết quả xác định trước mã số (Tấm phim hiển thị giấy điện tử EPD dùng trong sản xuất màn hình giấy điện tử, ký mã hiệu 0711-13070002, mã số 3920.59.00)
+- 🟢 [20860/TB-CHQ/2026](../registry/van-ban/20860-tb-chq-2026.yaml) — Thông báo về kết quả xác định trước mã số (Tấm phim hiển thị giấy điện tử EPD dùng trong sản xuất màn hình giấy điện tử, ký mã hiệu 0711-13070002, mã số 3920.59.90)
 - 🟢 [20862/TB-CHQ/2026](../registry/van-ban/20862-tb-chq-2026.yaml) — Thông báo về kết quả xác định trước mã số (Đồng lá mỏng bằng đồng tinh luyện chắn nhiễu điện từ dạng cuộn, ký hiệu HSF-USB3-2.0, mã số 7410.21.00)
 - 🟢 [20863/TB-CHQ/2026](../registry/van-ban/20863-tb-chq-2026.yaml) — Thông báo về kết quả xác định trước mã số (Đồng lá mỏng bằng đồng tinh luyện chắn nhiễu điện từ dạng cuộn, ký hiệu HSF-USB3-3.0, mã số 7410.21.00)
 - 🟢 [20879/TB-CHQ/2026](../registry/van-ban/20879-tb-chq-2026.yaml) — Thông báo về kết quả xác định trước mã số (Thuốc viên nang mềm Sinupan Forte 200mg chứa Cineol 200mg điều trị triệu chứng cảm lạnh, viêm phế quản, viêm xoang, mã số 3004.90.59)
@@ -1278,7 +1278,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [4475/TB-TCHQ/2024](../registry/van-ban/4475-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
 - 🟢 [4215/TB-TCHQ/2024](../registry/van-ban/4215-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Marial hộp - Thành phần, cấu tạo, công thức hóa học, hàm lượng tính trên trọng lượng: Magie Alginate; phức hợp E-Gastryal® gồm Hyaluronic Acid, Hydrolized Keratin (Keratin thủy phân), Tara Gum, Xanthan Gum; Nước tinh khiết. Tá dược…, mã số 3004.90.99)
 - 🟢 [4164/TB-TCHQ/2024](../registry/van-ban/4164-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
-- 🟢 [4131/TB-TCHQ/2024](../registry/van-ban/4131-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
+- 🟢 [4131/TB-TCHQ/2024](../registry/van-ban/4131-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Thuốc DuoPlavin 75mg/100mg, mã số 3004.90.89)
 - 🟢 [4079/TB-TCHQ/2024](../registry/van-ban/4079-tb-tchq-2024.yaml) — Công văn 4079/TCHQ-TXNK trả lời về phân loại hàng hóa bình đá gel giữ nhiệt (chưa đủ cơ sở xác định mã HS)
 - 🟢 [4090/TB-TCHQ/2024](../registry/van-ban/4090-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
 - 🟢 [4097/TB-TCHQ/2024](../registry/van-ban/4097-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (ALATROL SYRUP - Thành phần, cấu tạo, công thức hóa học, hàm lượng tính trên trọng lượng: Mỗi 5ml sirô uống có chứa: + Hoạt chất: Cetirizin hydrochlorid BP: 5 mg + Tá dược: Glycerol, sorbitol liquid, natri saccharin, acid citric khan, natri…, mã số 3004.90.99)
@@ -1310,12 +1310,12 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [3664/TB-TCHQ/2024](../registry/van-ban/3664-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Stipsipeg baby - Thành phần, cấu tạo, công thức hóa học: + Macrogol 3350. + Tá dược: sillicon dioxide, hương liệu, natri saccharin - Cơ chế hoạt động, cách thức sử dụng: + Stipsipeg baby đặc biệt thích hợp trong trường hợp táo bón cấp tính…, mã số 3004.90.99)
 - 🟢 [3594/TB-TCHQ/2024](../registry/van-ban/3594-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (1000HNX hardener; Chất làm cứng, mã số 3911.90.00)
 - 🟢 [3609/TB-TCHQ/2024](../registry/van-ban/3609-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
-- 🟢 [3610/TB-TCHQ/2024](../registry/van-ban/3610-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
-- 🟢 [3611/TB-TCHQ/2024](../registry/van-ban/3611-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
-- 🟢 [3612/TB-TCHQ/2024](../registry/van-ban/3612-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
-- 🟢 [3613/TB-TCHQ/2024](../registry/van-ban/3613-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
+- 🟢 [3610/TB-TCHQ/2024](../registry/van-ban/3610-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Bright Flame-Resistant PET—Hạt nhựa PET chống cháy, mã số 3907.69.10)
+- 🟢 [3611/TB-TCHQ/2024](../registry/van-ban/3611-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Hạt nhựa Polyamide-6, dạng nguyên sinh, mã số 3908.10.10)
+- 🟢 [3612/TB-TCHQ/2024](../registry/van-ban/3612-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Hạt nhựa Polyamide-6,6 dạng nguyên sinh, mã số 3908.10.90)
+- 🟢 [3613/TB-TCHQ/2024](../registry/van-ban/3613-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Phế liệu khay nhựa PP (polypropylene) thu được sau quá trình sản xuất, mã số 3915.90.20)
 - 🟢 [3614/TB-TCHQ/2024](../registry/van-ban/3614-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Phế liệu khay nhựa PET (poly(etylene terephthalate)) thu được sau quá trình sản xuất, mã số 3915.90.10)
-- 🟢 [3615/TB-TCHQ/2024](../registry/van-ban/3615-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
+- 🟢 [3615/TB-TCHQ/2024](../registry/van-ban/3615-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Phế liệu khay nhựa PS (polystyrene) thu được sau quá trình sản xuất, mã số 3915.20.90)
 - 🟢 [3408/TB-TCHQ/2024](../registry/van-ban/3408-tb-tchq-2024.yaml) — Thông báo về sửa đổi, thay thế Thông báo kết quả xác định trước mã số (BARREL FREEZE; Dầu máy lạnh Alkyl Benzen, mã số 3817.00.00)
 - 🟢 [3409/TB-TCHQ/2024](../registry/van-ban/3409-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Bảo vệ điện thoại di động khỏi hư hỏng do va chạm bên ngoài hoặc bị nhiễm bẩn bằng cách gắn và sử dụng trực tiếp mà không cần tháo vỏ sau điện thoại. Ngoài ra, module IC được gắn trên vỏ có tác dụng liên kết với điện thoại giúp mở/tắt màn…, mã số 4202.32.00)
 - 🟢 [3387/TB-TCHQ/2024](../registry/van-ban/3387-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
@@ -1332,11 +1332,11 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [3245/TB-TCHQ/2024](../registry/van-ban/3245-tb-tchq-2024.yaml) — Sửa đổi, thay thế Thông báo kết quả xác định trước mã số
 - 🟢 [3246/TB-TCHQ/2024](../registry/van-ban/3246-tb-tchq-2024.yaml) — Sửa đổi, thay thế Thông báo kết quả xác định trước mã số
 - 🟢 [2817/TB-TCHQ/2024](../registry/van-ban/2817-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Almond Blanched Wholes and - Thành phần, cấu tạo, công thức hóa học: 100% hạnh nhân bể đã qua chế biến - Cơ chế hoạt động, cách thức sử dụng: Sản phẩm hạnh nhân bể đã qua chế biến được dùng làm nguyên liệu để sản xuất hoặc chế biến theo…, mã số 2008.19.99)
-- 🟢 [2818/TB-TCHQ/2024](../registry/van-ban/2818-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
-- 🟢 [2819/TB-TCHQ/2024](../registry/van-ban/2819-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
-- 🟢 [2820/TB-TCHQ/2024](../registry/van-ban/2820-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
-- 🟢 [2821/TB-TCHQ/2024](../registry/van-ban/2821-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
-- 🟢 [2822/TB-TCHQ/2024](../registry/van-ban/2822-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
+- 🟢 [2818/TB-TCHQ/2024](../registry/van-ban/2818-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Almond Blanched Wholes–Hạnh nhân nguyên hạt không vỏ lụa đã qua chế biến, mã số 2008.19.99)
+- 🟢 [2819/TB-TCHQ/2024](../registry/van-ban/2819-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Almond Blanched Diced–Hạt hạnh nhân không vỏ lụa đã qua chế biến cắt hạt lựu, mã số 2008.19.99)
+- 🟢 [2820/TB-TCHQ/2024](../registry/van-ban/2820-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Almond Blanched Slivered–Hạt hạnh nhân không vỏ lụa đã qua chế biến cắt sợi, mã số 2008.19.99)
+- 🟢 [2821/TB-TCHQ/2024](../registry/van-ban/2821-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Almond Blanched Flakes–Hạt hạnh nhân không vỏ lụa đã qua chế biến cắt lát loại vụn, mã số 2008.19.99)
+- 🟢 [2822/TB-TCHQ/2024](../registry/van-ban/2822-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Almond Blanched Sliced–Hạt hạnh nhân không vỏ lụa đã qua chế biến cắt lát, mã số 2008.19.99)
 - 🟢 [2765/TB-TCHQ/2024](../registry/van-ban/2765-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
 - 🟢 [2695/TB-TCHQ/2024](../registry/van-ban/2695-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Chai thủy tinh - Thành phần, cấu tạo, công thức hóa học, hàm lượng tính trên trọng lượng: Thủy tinh thông thường 100% - Cơ chế hoạt động, cách thức sử dụng: Chai thủy tinh dung tích 600ml, hình bầu dục dùng để đóng gói và vận chuyển hàng…, mã số 7010.90.99)
 - 🟢 [2710/TB-TCHQ/2024](../registry/van-ban/2710-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Natapure DHA - Thành phần, cấu tạo, công thức hóa học: Thành phần cho 1 viên nang mềm: Dầu Omega-3: 500 mg trong đó: + DHA (Docosahexaenoic acid) 225 mg + EPA (Eicosapentaenoic acid) 90 mg Phụ liệu: Gelatin, Glycerin, Vitamin E…, mã số 2106.90.72)
@@ -1374,7 +1374,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [1395/TB-TCHQ/2024](../registry/van-ban/1395-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Green Energy - Thành phần, cấu tạo, công thức hóa học: Trà xanh Matcha, Inulin, L-Carnitine L-Tartrate, Guarana, Kali Citrat, Natri Clorua, Chiết xuất quả lựu, Ascorbic Acid, Chiết xuất hạt nho, Choline Bitartrate, L-Theanine, Niacinamide…, mã số 2101.20.90)
 - 🟢 [1327/TB-TCHQ/2024](../registry/van-ban/1327-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Thực phẩm bảo vệ sức khoẻ - Thành phần, cấu tạo, công thức hóa học: Trong 1 viên nang mềm chứa: + Vitamin E (từ dl-alpha tocopheryl acetate) : 400IU + Phụ liệu: Gelatin, glycerin, nước tinh khiết - Cơ chế hoạt động, cách thức sử dụng: + Đối…, mã số 2936.28.00)
 - 🟢 [1309/TB-TCHQ/2024](../registry/van-ban/1309-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
-- 🟢 [1138/TB-TCHQ/2024](../registry/van-ban/1138-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
+- 🟢 [1138/TB-TCHQ/2024](../registry/van-ban/1138-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Kháng bù ngang (Shunt Reactor), 550kV-60MVAr, loại ngâm trong dầu (oil immersed), mã số 8504.50.95)
 - 🟢 [1112/TB-TCHQ/2024](../registry/van-ban/1112-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
 - 🟢 [1113/TB-TCHQ/2024](../registry/van-ban/1113-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (ASSY CASE-Q5 PEN POUCH_TB - Thành phần, cấu tạo, công thức hóa học: Vỏ đựng bút cảm ứng được cấu tạo từ một khung nhựa được bọc ngoài bằng da bò, loại da tự nhiên (gắn kết băng keo), sau đó được phủ sơn lên bề mặt khung nhựa và da - Cơ chế…, mã số 4202.31.00)
 - 🟢 [1114/TB-TCHQ/2024](../registry/van-ban/1114-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
@@ -1586,7 +1586,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [1504/TB-TCHQ/2023](../registry/van-ban/1504-tb-tchq-2023.yaml) — Thông báo về kết quả xác định trước mã số (Hạt thủy tinh, kích thước từ 0.045mm đến 0.3 mm, mã số 3207.40.00)
 - 🟢 [1505/TB-TCHQ/2023](../registry/van-ban/1505-tb-tchq-2023.yaml) — Thông báo về kết quả xác định trước mã số (Textur-melt NW841 - Thành phần, cấu tạo, công thức hóa học: Tricalcium Phosphate (30-75%), Dipotassium Phosphate (20-50%), Natri Bicarbonate (10-30%) - Cơ chế hoạt động, cách thức sử dụng: tạo độ nở, xốp, độ mịn, điều chỉnh độ pH trong thực…, mã số 2102.30.00)
 - 🟢 [1506/TB-TCHQ/2023](../registry/van-ban/1506-tb-tchq-2023.yaml) — Về kết quả xác định trước mã số
-- 🟢 [1507/TB-TCHQ/2023](../registry/van-ban/1507-tb-tchq-2023.yaml) — Về kết quả xác định trước mã số
+- 🟢 [1507/TB-TCHQ/2023](../registry/van-ban/1507-tb-tchq-2023.yaml) — Thông báo về kết quả xác định trước mã số (Rubber Processing Oil 150N—Dầu hóa dẻo cao su có khối lượng cấu tử thơm lớn hơn cấu tử không thơm, có thành phần chưng cất dưới 65% thể tích được chưng cất ở 250°C, mã số 2707.99.90)
 - 🟢 [1311/TB-TCHQ/2023](../registry/van-ban/1311-tb-tchq-2023.yaml) — Thông báo về kết quả xác định trước mã số (Sipernat 820A - Thành phần, cấu tạo, công thức hoá học: Silicic Acid, Aluminium Sodium Salt (CAS 1344-00-9). Công thức hóa học: AlNaO6Si2 - Cơ chế hoạt động, cách thức sử dụng: Được dùng như chất chống đóng cứng, chất hỗ trợ dòng chảy, chất…, mã số 2842.10.00)
 - 🟢 [1322/TB-TCHQ/2023](../registry/van-ban/1322-tb-tchq-2023.yaml) — Thông báo về kết quả xác định trước mã số (PET CHIP COPOLYMER BOTTLE GRADE - Thành phần, cấu tạo, công thức hóa học: Polyethylene Terephthalate 100% - Cơ chế hoạt động, cách thức sử dụng: Hạt nhựa nguyên sinh dùng làm nguyên liệu sản xuất sản phẩm chai nhựa bằng phương pháp ép và…, mã số 3907.61.00)
 - 🟢 [1293/TB-TCHQ/2023](../registry/van-ban/1293-tb-tchq-2023.yaml) — Thông báo về kết quả xác định trước mã số (Mặt nạ xông hơi mắt MegRhythm.; Mặt nạ xông hơi mắt thư giãn, mã số 3824.99.99)
