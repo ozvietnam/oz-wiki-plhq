@@ -1,7 +1,7 @@
-# Sổ đăng ký văn bản — tự động từ tracuuhs.com
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
 so_hieu: 24068/TB-CHQ/2025
 loai: THONG_BAO
-ten: Phân loại mã HS theo tracuuhs.com (3004.90.99)
+ten: Thông báo về kết quả xác định trước mã số (Thuốc nhỏ mắt POSOD (Posod Eye Drops) lọ 10ml chứa Kali iodide và Natri iodide, mã số 3004.90.99)
 co_quan: CHQ
 ngay_ban_hanh: '2025-09-12'
 hieu_luc_tu: '2025-09-12'
@@ -10,10 +10,10 @@ nhanh:
   - phan-loai-hs
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đã đối chiếu nguồn bậc A từ Cổng Thông tin điện tử Hải quan (customs.gov.vn, dòng stt=1237 trong data/customs/processed/all-1990-2026.csv): số hiệu 24068/TB-CHQ, cơ quan ban hành Cục Hải quan (CHQ), ban hành ngày 12/09/2025 (2025-09-12), tệp đính kèm gốc trên files.customs.gov.vn; đang còn hiệu lực.'
+  pham_vi: 'đối chiếu ảnh toàn văn PDF bậc A tải từ Cổng Hải quan (https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2025/9/15/30.VBDI_24068.pdf, SHA-256 dea4a4e232843c29d35dd69efbb21da0ffb99f3a3a30511842346e8fb5a766a5, 3 trang): Thông báo số 24068/TB-CHQ ngày 2025-09-12 về kết quả xác định trước mã số đối với mặt hàng Thuốc POSOD (Posod Eye Drops), dung dịch nhỏ mắt điều trị bệnh lý đục thủy tinh thể, đục hoặc xuất huyết pha lê thể (mỗi ml chứa Kali iodide 3mg, Natri iodide 3mg; mỗi lọ 10ml chứa Kali iodide 30mg, Natri iodide 30mg và tá dược), phân loại vào mã số 3004.90.99; lưu ý: Bản scan không có dấu ký số điện tử ghi ngày.'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-11-15'
-  boi: paperclip-agent@ozvietnam
+  ngay: '2026-12-30'
+  boi: 5060-agy@ozvietnam
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/chq-24068-2025
     truy_cap: '2025-03-02'
@@ -21,4 +21,8 @@ nguon:
     truy_cap: '2026-11-15'
   - url: https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2025/9/15/30.VBDI_24068.pdf
     truy_cap: '2026-11-15'
-toan_van: chua_co
+toan_van: raw/download/files.customs.gov.vn/24068-tb-chq-2025.pdf
+loai_phan_loai: XAC_DINH_TRUOC
+loai_phan_loai_can_cu: title_xac_dinh_truoc
+loai_phan_loai_ngay: '2026-12-30'
+ghi_chu: Xác định trước mã số mặt hàng Thuốc POSOD (Posod Eye Drops), dung dịch nhỏ mắt điều trị bệnh lý đục thủy tinh thể, đục hoặc xuất huyết pha lê thể (mỗi ml chứa Kali iodide 3mg, Natri iodide 3mg; mỗi lọ 10ml chứa Kali iodide 30mg, Natri iodide 30mg và tá dược) thuộc mã số 3004.90.99.

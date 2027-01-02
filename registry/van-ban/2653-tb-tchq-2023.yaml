@@ -1,10 +1,10 @@
-# Sổ đăng ký văn bản — nạp từ data/customs/processed/all-1990-2026.csv (OZV-1248)
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
 so_hieu: 2653/TB-TCHQ/2023
 loai: THONG_BAO
 loai_phan_loai: XAC_DINH_TRUOC
 loai_phan_loai_can_cu: title_xac_dinh_truoc
-loai_phan_loai_ngay: '2026-11-16'
-ten: 'Kết quả xác định trước mã số'
+loai_phan_loai_ngay: '2026-12-30'
+ten: Thông báo về kết quả xác định trước mã số (Thiết bị đeo đầu thông minh hỗ trợ giấc ngủ (mã hiệu Frenz) có micro và loa truyền âm qua xương, mã số 8518.30.10)
 co_quan: TCHQ
 ngay_ban_hanh: '2023-05-31'
 hieu_luc_tu: '2023-05-31'
@@ -15,13 +15,14 @@ so_hieu_khac:
   - 2653/TCHQ-TXNK
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đã đối chiếu nguồn bậc A từ Cổng Thông tin điện tử Hải quan (customs.gov.vn, dòng stt=3524 trong data/customs/processed/all-1990-2026.csv): số hiệu 2653/TB-TCHQ, ban hành ngày 31/05/2023 (2023-05-31), tệp đính kèm gốc trên files.customs.gov.vn; đang còn hiệu lực.'
+  pham_vi: 'đối chiếu ảnh toàn văn PDF bậc A tải từ Cổng Hải quan (https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2023/6/15/2653.PDF, SHA-256 a64f34d3f20665f0fd50970c514c522556e0464786cf4a20b4726c8b45b5b2f7, 5 trang): Thông báo số 2653/TB-TCHQ ngày 2023-05-31 về kết quả xác định trước mã số đối với mặt hàng Thiết bị đeo đầu thông minh hỗ trợ giấc ngủ (mã hiệu Frenz; vỏ silicon và TPE, tích hợp 04 điện cực mạ vàng 24Kara, 02 điện cực vật liệu pha trộn giữa nano và sợi bạc, cảm biến EEG/PPG/EMG/EOG, 02 microphone, 02 loa truyền âm qua xương, Bluetooth v5.2, pin 180mAh*2, sạc USB Type C, kích thước 166*158*22mm; đo tín hiệu sinh học và phát âm thanh hỗ trợ giấc ngủ/tập trung qua ứng dụng điện thoại), phân loại vào mã số 8518.30.10; lưu ý: Bổ sung mã số 8518.30.10 từ PDF gốc (trước đây sổ thiếu mã HS8 và ghi nhầm so_hieu_khac 2653/TCHQ-TXNK).'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-11-16'
-  boi: paperclip-agent@ozvietnam
+  ngay: '2026-12-30'
+  boi: 5060-agy@ozvietnam
 nguon:
   - url: https://www.customs.gov.vn/index.jsp?pageId=3&id=85625&cid=1294
     truy_cap: '2026-11-16'
   - url: https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2023/6/15/2653.PDF
     truy_cap: '2026-11-16'
-toan_van: chua_co
+toan_van: raw/download/files.customs.gov.vn/2653-tb-tchq-2023.pdf
+ghi_chu: Xác định trước mã số mặt hàng Thiết bị đeo đầu thông minh hỗ trợ giấc ngủ (mã hiệu Frenz; vỏ silicon và TPE, tích hợp 04 điện cực mạ vàng 24Kara, 02 điện cực vật liệu pha trộn giữa nano và sợi bạc, cảm biến EEG/PPG/EMG/EOG, 02 microphone, 02 loa truyền âm qua xương, Bluetooth v5.2, pin 180mAh*2, sạc USB Type C, kích thước 166*158*22mm; đo tín hiệu sinh học và phát âm thanh hỗ trợ giấc ngủ/tập trung qua ứng dụng điện thoại) thuộc mã số 8518.30.10.

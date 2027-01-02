@@ -1,7 +1,7 @@
-# Sổ đăng ký văn bản — tự động từ tracuuhs.com
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
 so_hieu: 4449/TB-CHQ/2025
 loai: THONG_BAO
-ten: Phân loại mã HS theo tracuuhs.com (2710.19.89)
+ten: Thông báo về kết quả xác định trước mã số (Dầu cracking từ nhựa đã qua sử dụng Plastic Cracking Oil dùng sản xuất diesel và naphtha, mã số 2710.19.89)
 co_quan: CHQ
 ngay_ban_hanh: '2025-05-09'
 hieu_luc_tu: '2025-05-09'
@@ -10,10 +10,10 @@ nhanh:
   - phan-loai-hs
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đã đối chiếu nguồn bậc A từ Cổng Thông tin điện tử Hải quan (customs.gov.vn, dòng stt=1551 trong data/customs/processed/all-1990-2026.csv): số hiệu 4449/TB-CHQ, cơ quan ban hành Cục Hải quan (CHQ), ban hành ngày 09/05/2025 (2025-05-09), tệp đính kèm gốc trên files.customs.gov.vn; đang còn hiệu lực.'
+  pham_vi: 'đối chiếu ảnh toàn văn PDF bậc A tải từ Cổng Hải quan (https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2025/5/13/VB_4449.pdf, SHA-256 53a40f01fc2aa71c3d91345b053fdaa3201f536eccb4b5a38c5bbe2270b05a67, 4 trang): Thông báo số 4449/TB-CHQ ngày 2025-05-09 về kết quả xác định trước mã số đối với mặt hàng Plastic Cracking Oil, trên 70% hydrocacbon có nguồn gốc từ nhựa đã qua sử dụng được cracking ở nhiệt độ cao (mục 3: Hydrocarbon chưa no 70-80%, Hydrocarbon no 10-15%, Hydrocarbon thơm 1-10%, Hexamethylcyclotrisiloxane 1-10%; nước và cặn 0,8%, điểm chảy 9°C, tổng lưu huỳnh 0,0083%, chưng cất ASTM D86: 60°C giọt đầu tiên, 210°C 64% thể tích, 225°C 90% thể tích; nguyên liệu sản xuất dầu diesel và naphtha), phân loại vào mã số 2710.19.89; lưu ý: Mục 2 và mục 3 PDF gốc ghi khác nhau về thành phần hydrocarbon; ngày ký số 2025-05-12 sau ngày ban hành 2025-05-09.'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-11-15'
-  boi: paperclip-agent@ozvietnam
+  ngay: '2026-12-30'
+  boi: 5060-agy@ozvietnam
 nguon:
   - url: https://www.tracuuhs.com/tin-tuc/chq-4449-2025
     truy_cap: '2025-03-01'
@@ -21,4 +21,8 @@ nguon:
     truy_cap: '2026-11-15'
   - url: https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2025/5/13/VB_4449.pdf
     truy_cap: '2026-11-15'
-toan_van: chua_co
+toan_van: raw/download/files.customs.gov.vn/4449-tb-chq-2025.pdf
+loai_phan_loai: XAC_DINH_TRUOC
+loai_phan_loai_can_cu: title_xac_dinh_truoc
+loai_phan_loai_ngay: '2026-12-30'
+ghi_chu: 'Xác định trước mã số mặt hàng Plastic Cracking Oil, trên 70% hydrocacbon có nguồn gốc từ nhựa đã qua sử dụng được cracking ở nhiệt độ cao (mục 3: Hydrocarbon chưa no 70-80%, Hydrocarbon no 10-15%, Hydrocarbon thơm 1-10%, Hexamethylcyclotrisiloxane 1-10%; nước và cặn 0,8%, điểm chảy 9°C, tổng lưu huỳnh 0,0083%, chưng cất ASTM D86: 60°C giọt đầu tiên, 210°C 64% thể tích, 225°C 90% thể tích; nguyên liệu sản xuất dầu diesel và naphtha) thuộc mã số 2710.19.89.'
