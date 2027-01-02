@@ -1,4 +1,4 @@
-# Cây văn bản pháp luật XNK — 2027-01-01
+# Cây văn bản pháp luật XNK — 2027-01-02
 
 3790 văn bản. 🟢 còn hiệu lực · ⚫ hết hiệu lực · 🟡 hết hiệu lực một phần · ⏸️ tạm ngưng · 🔵 chưa có hiệu lực · ❔ chưa xác minh
 
@@ -985,7 +985,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [6562/TB-CHQ/2026](../registry/van-ban/6562-tb-chq-2026.yaml) — Thông báo về kết quả xác định trước mã số (Keo nóng chảy PUR Hot Melt, ký mã hiệu LG-PUR-2579C, mã số 3506.91.90)
 - 🟢 [5644/TB-CHQ/2026](../registry/van-ban/5644-tb-chq-2026.yaml) — Phân loại mã HS theo tracuuhs.com (2309.90.20)
 - 🟢 [1489/TB-CHQ/2026](../registry/van-ban/1489-tb-chq-2026.yaml) — Phân loại mã HS theo tracuuhs.com (0406.30.00)
-- 🟢 [1633/TB-CHQ/2026](../registry/van-ban/1633-tb-chq-2026.yaml) — Phân loại mã HS theo tracuuhs.com (2710.12.99)
+- 🟢 [1633/TB-CHQ/2026](../registry/van-ban/1633-tb-chq-2026.yaml) — Thông báo về kết quả xác định trước mã số (Xăng nhiệt phân thô loại 1 (CAS 68606-10-0), phân đoạn hydrocarbon thơm đã tách butan, mã số 2710.12.99)
 - 🟢 [898/TB-CHQ/2026](../registry/van-ban/898-tb-chq-2026.yaml) — Thông báo về kết quả xác định trước mã số (Thiết bị đo chỉ số carotenoid dưới da bằng bức xạ quang học Prysm iO, ký hiệu PD1R, mã số 9027.50.00)
 - 🟢 [12578/TB-CHQ/2026](../registry/van-ban/12578-tb-chq-2026.yaml) — Thông báo xác định trước mã số Công ty TNHH Công nghệ Lens Việt Nam (ốp lưng iPad 12, nhóm 4202.92.90)
 - 🟢 [577/TB-CHQ/2026](../registry/van-ban/577-tb-chq-2026.yaml) — Phân loại mã HS theo tracuuhs.com (3506.10.00)
@@ -1020,13 +1020,13 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [35253/TB-CHQ/2025](../registry/van-ban/35253-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (3304.99.90)
 - 🟢 [35254/TB-CHQ/2025](../registry/van-ban/35254-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Cáp mạng Lan UTP Cat6 4X2X24 AWG hiệu Benka, mã số 8544.49.24)
 - 🟢 [33593/TB-CHQ/2025](../registry/van-ban/33593-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Module màn hình giấy điện tử E-paper 4.2 inch, ký mã hiệu Model DVHG0420SYS683F5SHP-H0, mã số 8524.99.00)
-- 🟢 [32816/TB-CHQ/2025](../registry/van-ban/32816-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (3901.40.00)
-- 🟢 [32817/TB-CHQ/2025](../registry/van-ban/32817-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (3901.40.00)
+- 🟢 [32816/TB-CHQ/2025](../registry/van-ban/32816-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Hạt nhựa nguyên sinh copolymer ethylene alpha-olefin TAFMER DF605, mã số 3901.40.00)
+- 🟢 [32817/TB-CHQ/2025](../registry/van-ban/32817-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Hạt nhựa nguyên sinh copolymer ethylene alpha-olefin TAFMER DF810, mã số 3901.40.00)
 - 🟢 [32168/TB-CHQ/2025](../registry/van-ban/32168-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Bộ nguồn chuyển mạch dùng cho màn hình tivi, ký mã hiệu Model L75S6_FWD / Product S5T75R261B1/WVD, mã số 8504.40.90)
 - 🟢 [30917/TB-CHQ/2025](../registry/van-ban/30917-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Nắp rửa điện tử/nắp đậy và bệ ngồi điện tử của bồn cầu bằng nhựa, ký mã hiệu TCF33320GAA#NW1, mã số 8516.79.90)
 - 🟢 [30659/TB-CHQ/2025](../registry/van-ban/30659-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (7312.10.99)
 - 🟢 [30820/TB-CHQ/2025](../registry/van-ban/30820-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (3808.94.90)
-- 🟢 [30872/TB-CHQ/2025](../registry/van-ban/30872-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (3005.10.10)
+- 🟢 [30872/TB-CHQ/2025](../registry/van-ban/30872-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Miếng dán loại bỏ mụn cóc Wart Remover Plaster (mã hiệu Saliver-20) thấm tẩm salicylic acid 40%, mã số 3005.10.10)
 - 🟢 [29001/TB-CHQ/2025](../registry/van-ban/29001-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (3302.10.30)
 - 🟢 [29002/TB-CHQ/2025](../registry/van-ban/29002-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (3302.10.30)
 - 🟢 [29057/TB-CHQ/2025](../registry/van-ban/29057-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Bộ sản phẩm loa âm thanh vòm 11.1.4 kênh gồm loa thanh, loa trầm và 2 loa phụ đóng gói bán lẻ, ký mã hiệu HW-Q990F/XL, mã số 8518.22.10)
@@ -1034,7 +1034,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [28739/TB-CHQ/2025](../registry/van-ban/28739-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (3302.10.30)
 - 🟢 [28740/TB-CHQ/2025](../registry/van-ban/28740-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (3302.10.30)
 - 🟢 [26548/TB-CHQ/2025](../registry/van-ban/26548-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Thiếc dạng bán cầu TBC20 đường kính 20mm, mã số 8001.10.00)
-- 🟢 [26287/TB-CHQ/2025](../registry/van-ban/26287-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (2202.99.50)
+- 🟢 [26287/TB-CHQ/2025](../registry/van-ban/26287-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Thực phẩm bảo vệ sức khỏe Alvityl Appétit dạng siro lọ thủy tinh 100ml dùng ngay, mã số 2202.99.50)
 - 🟢 [25954/TB-CHQ/2025](../registry/van-ban/25954-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Hộp đựng đồ bên hông xe máy bằng nhựa ABS dung tích 15 lít, ký mã hiệu Motocycle Side box TD25, mã số 4202.12.99)
 - 🟢 [25148/TB-CHQ/2025](../registry/van-ban/25148-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (2106.90.72)
 - 🟢 [25150/TB-CHQ/2025](../registry/van-ban/25150-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (7312.10.99)
@@ -1050,8 +1050,8 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [24188/TB-CHQ/2025](../registry/van-ban/24188-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Thiết bị tường lửa thế hệ mới để phát hiện và ngăn chặn các cuộc tấn công mạng bảo vệ hệ thống mạng nội bộ, ký mã hiệu Axgate 13000S, mã số 8517.62.49)
 - 🟢 [23956/TB-CHQ/2025](../registry/van-ban/23956-tb-chq-2025.yaml) — Thông báo về sửa đổi, thay thế Thông báo kết quả xác định trước mã số (Xe chở hàng 4 bánh hiệu Club Car CARRYALL 500 ELEC, động cơ điện DC 48V, mã số 8704.60.29 — thay 4967/TB-TCHQ)
 - 🟢 [24028/TB-CHQ/2025](../registry/van-ban/24028-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Gối đỡ công nghiệp dùng ổ bi bằng gang đúc đã gắn ổ bi dùng cho máy móc thiết bị công nghiệp, ký mã hiệu SRBF UCP-205, mã số 8483.20.90)
-- 🟢 [24068/TB-CHQ/2025](../registry/van-ban/24068-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (3004.90.99)
-- 🟢 [24069/TB-CHQ/2025](../registry/van-ban/24069-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (3004.90.99)
+- 🟢 [24068/TB-CHQ/2025](../registry/van-ban/24068-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Thuốc nhỏ mắt POSOD (Posod Eye Drops) lọ 10ml chứa Kali iodide và Natri iodide, mã số 3004.90.99)
+- 🟢 [24069/TB-CHQ/2025](../registry/van-ban/24069-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Thuốc nhỏ mắt EYECOOL EYE DROPS lọ 15ml chống mỏi và xung huyết mắt, mã số 3004.90.99)
 - 🟢 [23591/TB-CHQ/2025](../registry/van-ban/23591-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Thiết bị liên lạc trong nhà có màn hình 3.5 inch TFT color LCD dùng cho hệ thống liên lạc nội bộ hữu tuyến, ký mã hiệu Aiphone GT-2C, mã số 8517.62.59)
 - 🟢 [23592/TB-CHQ/2025](../registry/van-ban/23592-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Thiết bị liên lạc trong nhà có màn hình cảm ứng 7 inch TFT LCD dùng cho hệ thống liên lạc nội bộ hữu tuyến, ký mã hiệu Aiphone IXG-2C7, mã số 8517.62.59)
 - 🟢 [22499/TB-CHQ/2025](../registry/van-ban/22499-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Xe vận chuyển phục vụ giải khát nội bộ trong sân gôn loại chạy điện, không đăng ký lưu hành, không tham gia giao thông, ký mã hiệu VENDING CART - Product model: LRGD/2, hiệu LEROAD, mã số 8704.60.29)
@@ -1060,9 +1060,9 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [21071/TB-CHQ/2025](../registry/van-ban/21071-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (1902.11.00)
 - 🟢 [21162/TB-CHQ/2025](../registry/van-ban/21162-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (3824.99.99)
 - 🟢 [20947/TB-CHQ/2025](../registry/van-ban/20947-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (3824.99.99)
-- 🟢 [20966/TB-CHQ/2025](../registry/van-ban/20966-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (1902.11.00)
+- 🟢 [20966/TB-CHQ/2025](../registry/van-ban/20966-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Mỳ Ý ăn liền hương vị xốt kem phô mai Wow Pasta Instant Spaghetti Carbonara, mã số 1902.11.00)
 - 🟢 [20552/TB-CHQ/2025](../registry/van-ban/20552-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (3302.10.30)
-- 🟢 [20553/TB-CHQ/2025](../registry/van-ban/20553-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (3302.10.30)
+- 🟢 [20553/TB-CHQ/2025](../registry/van-ban/20553-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Hương vani dạng bột sấy phun VANILLA FLAVOR RR-389-718-7 dùng trong thực phẩm, mã số 3302.10.30)
 - 🟢 [20554/TB-CHQ/2025](../registry/van-ban/20554-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Đèn báo hiệu tín hiệu hành lang không dây dùng trong hệ thống báo gọi y tá, có tích hợp phát âm thanh, ký mã hiệu SOLT SL6-10RGB, mã số 8531.80.90)
 - 🟢 [20556/TB-CHQ/2025](../registry/van-ban/20556-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (2202.99.50)
 - 🟢 [20603/TB-CHQ/2025](../registry/van-ban/20603-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Module tấm tinh thể lỏng của màn hình LCD 14 inch, dạng ô mở Open Cell chưa có đèn nền dùng lắp ráp màn hình máy tính xách tay, ký mã hiệu 12NE007QS24001, mã số 8524.91.00)
@@ -1110,23 +1110,23 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [5016/TB-CHQ/2025](../registry/van-ban/5016-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (3302.10.90)
 - 🟢 [5017/TB-CHQ/2025](../registry/van-ban/5017-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (3302.10.90)
 - 🟢 [5018/TB-CHQ/2025](../registry/van-ban/5018-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (3302.10.30)
-- 🟢 [4449/TB-CHQ/2025](../registry/van-ban/4449-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (2710.19.89)
+- 🟢 [4449/TB-CHQ/2025](../registry/van-ban/4449-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Dầu cracking từ nhựa đã qua sử dụng Plastic Cracking Oil dùng sản xuất diesel và naphtha, mã số 2710.19.89)
 - 🟢 [3939/TB-CHQ/2025](../registry/van-ban/3939-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Thiết bị tạo chế độ rung Linear Vibrator, động cơ điện xoay chiều tuyến tính công suất không quá 37,5W lắp trên thiết bị đeo tay thông minh, mã hiệu GH31-00798A, mã số 8501.10.99)
 - 🟢 [3526/TB-CHQ/2025](../registry/van-ban/3526-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Bộ điều khiển phân tán OptiFlexTM Advanced Equipment Controller dùng giám sát và điều khiển hệ thống cơ điện tòa nhà, mã hiệu OFS561T-E2, mã số 8537.10.92)
 - 🟢 [3528/TB-CHQ/2025](../registry/van-ban/3528-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Bộ điều khiển phân tán OptiFlexTM Advanced Equipment Controller dùng giám sát và điều khiển hệ thống cơ điện tòa nhà, mã hiệu OF022-E2, mã số 8537.10.92)
 - 🟢 [3264/TB-CHQ/2025](../registry/van-ban/3264-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Bộ dụng cụ dẫn hướng và đẩy dây hàn Drive Roll Kit dùng cho máy hàn hồ quang điện một chiều Miller DeltaWeld 602, mã hiệu P/N 079607, mã số 8515.90.90)
-- 🟢 [3265/TB-CHQ/2025](../registry/van-ban/3265-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (7312.10.99)
+- 🟢 [3265/TB-CHQ/2025](../registry/van-ban/3265-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Dây bện tao thép không gỉ phủ nylon CS1 Lace (NC722) đường kính 0,8mm sản xuất dây giày, mã số 7312.10.99)
 - 🟢 [3327/TB-CHQ/2025](../registry/van-ban/3327-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Thiết bị thông báo thanh toán chuyển khoản thành công bằng âm thanh không tích hợp màn hình hiển thị, mã hiệu Tingee 3S, mã số 8518.21.10)
 - 🟢 [3328/TB-CHQ/2025](../registry/van-ban/3328-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Thiết bị thông báo thanh toán chuyển khoản thành công bằng âm thanh tích hợp màn hình LCD hiển thị số tiền, mã hiệu Tingee 6LS, mã số 8518.21.10)
 - 🟢 [2625/TB-CHQ/2025](../registry/van-ban/2625-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Kính thư giãn PSiO tạo cảm giác dễ chịu cho mắt kết hợp nghe nhạc thư giãn, mã hiệu PsiO 3.0, mã số 8519.81.99)
-- 🟢 [2666/TB-CHQ/2025](../registry/van-ban/2666-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (3902.10.40)
-- 🟢 [2684/TB-CHQ/2025](../registry/van-ban/2684-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (3902.30.90)
+- 🟢 [2666/TB-CHQ/2025](../registry/van-ban/2666-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Hạt nhựa Polypropylene Homopolymer tái sinh P108XX dạng nguyên sinh, mã số 3902.10.40)
+- 🟢 [2684/TB-CHQ/2025](../registry/van-ban/2684-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Hạt nhựa tái sinh polypropylene copolyme màu tự nhiên P103XX dạng nguyên sinh, mã số 3902.30.90)
 - 🟢 [2381/TB-CHQ/2025](../registry/van-ban/2381-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (5607.49.00)
-- 🟢 [2382/TB-CHQ/2025](../registry/van-ban/2382-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (2103.90.19)
+- 🟢 [2382/TB-CHQ/2025](../registry/van-ban/2382-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Nguyên liệu thực phẩm chiết xuất cua dạng lỏng Crab Extract F-11926 L-415282, mã số 2103.90.19)
 - 🟢 [2573/TB-CHQ/2025](../registry/van-ban/2573-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (0406.30.00)
 - 🟢 [1391/CHQ-NVTHQ](../registry/van-ban/1391-chq-nvthq-2025.yaml) — Về việc phân loại hàng hóa và hướng dẫn hồ sơ xác định trước mã số đối với thiết bị thang máy nhập khẩu
 - 🟢 [1392/CHQ-NVTHQ](../registry/van-ban/1392-chq-nvthq-2025.yaml) — Về việc phân loại mặt hàng xy lanh điện (Electric Actuator tích hợp động cơ điện không thể tháo rời và cơ cấu trục vít, hộp số thuộc nhóm 85.01)
-- 🟢 [1413/TB-CHQ/2025](../registry/van-ban/1413-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (3505.10.10)
+- 🟢 [1413/TB-CHQ/2025](../registry/van-ban/1413-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (NATURA WT 150, tinh bột sắn biến tính vật lý (tinh bột rang) dùng trong thực phẩm, mã số 3505.10.10)
 - 🟢 [1259/TB-CHQ/2025](../registry/van-ban/1259-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Polymer acrylic nguyên sinh dạng phân tán trong nước GJ-901 ACRYLIC POLYMER hàm lượng rắn 55%, mã số 3906.90.20)
 - 🟢 [1141/TB-CHQ/2025](../registry/van-ban/1141-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Khung máy chủ phiến Dell PowerEdge MX7000 Modular Chassis, Regulatory Model E44S, mã số 8473.30.90)
 - 🟢 [1150/TB-CHQ/2025](../registry/van-ban/1150-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Bản mạch in đã lắp ráp Source PCB Assembly của mô-đun màn hình OLED 15.6 inch trên ô tô, mã hiệu 6871L-8301A, mã số 8529.90.53)
@@ -1134,7 +1134,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [1152/TB-CHQ/2025](../registry/van-ban/1152-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Bộ ổ cắm điện dưới 1000V, dòng điện dưới 16A, ký mã hiệu T414, 250VAC - 10A, 2500W, mã số 8536.69.92)
 - 🟢 [1153/CHQ-NVTHQ](../registry/van-ban/1153-chq-nvthq-2025.yaml) — Về việc nguyên tắc phân loại hàng hóa đối với mặt hàng Bộ cửa nhôm nhập khẩu theo khoản 1 Điều 26 Luật Hải quan
 - 🟢 [1174/TB-CHQ/2025](../registry/van-ban/1174-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Sáp thực vật Carnauba wax làm bóng bánh kẹo tráng đường, ký mã hiệu Shellglaze CTP, mã số 1521.10.00)
-- 🟢 [1175/TB-CHQ/2025](../registry/van-ban/1175-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (2106.90.72)
+- 🟢 [1175/TB-CHQ/2025](../registry/van-ban/1175-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Thực phẩm bảo vệ sức khỏe Dr. Caci dạng viên nang cứng bổ sung canxi, magie, vitamin D3 và K2 MK-7, mã số 2106.90.72)
 - 🟢 [1184/TB-CHQ/2025](../registry/van-ban/1184-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (2936.90.00)
 - 🟢 [974/TB-CHQ/2025](../registry/van-ban/974-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Bộ phụ kiện điều khiển và vận hành kính hiển vi quang học kỹ thuật số VHX-7000/7000N, ký mã hiệu VHX-A70E, mã số 8537.10.19)
 - 🟢 [975/TB-CHQ/2025](../registry/van-ban/975-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (3824.99.99)
@@ -1146,7 +1146,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [352/TB-CHQ/2025](../registry/van-ban/352-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (3926.90.99)
 - 🟢 [353/TB-CHQ/2025](../registry/van-ban/353-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Thiết bị đeo tay thông minh Huawei Watch D2 phiên bản dây cao su, ký mã hiệu LCA-B10, mã số 8517.62.59)
 - 🟢 [354/TB-CHQ/2025](../registry/van-ban/354-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Dây cáp dùng để sạc và truyền dữ liệu Data link cable USB 2.0 TYPE C TO TYPE C, ký mã hiệu GH39-02143A, điện áp đầu vào DC 5.0V, mã số 8544.42.99)
-- 🟢 [355/TB-CHQ/2025](../registry/van-ban/355-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (2707.99.90)
+- 🟢 [355/TB-CHQ/2025](../registry/van-ban/355-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Dầu hóa dẻo cao su RPO140 có hàm lượng cấu tử thơm lớn hơn cấu tử không thơm, mã số 2707.99.90)
 - 🟢 [356/TB-CHQ/2025](../registry/van-ban/356-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (2707.99.90)
 - 🟢 [357/TB-CHQ/2025](../registry/van-ban/357-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (2707.99.90)
 - 🟢 [358/TB-CHQ/2025](../registry/van-ban/358-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Thẻ cảm biến nhiệt độ và độ ẩm truyền dữ liệu qua tần số 2.4GHz, ký mã hiệu ELF26F6BXH/LID, mã số 9025.80.00)
@@ -1159,7 +1159,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [119/TB-CHQ/2025](../registry/van-ban/119-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Thực phẩm bảo vệ sức khỏe DRLIFE ULTRA BRAIN dạng viên nang mềm chứa dầu cá Omega 3 EPA 180mg, DHA 120mg hỗ trợ sức khỏe tim mạch, não bộ và thị lực, lọ 60 viên, mã số 2106.90.72)
 - 🟢 [120/TB-CHQ/2025](../registry/van-ban/120-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (2106.90.72)
 - 🟢 [121/TB-CHQ/2025](../registry/van-ban/121-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (2106.90.72)
-- 🟢 [122/TB-CHQ/2025](../registry/van-ban/122-tb-chq-2025.yaml) — Phân loại mã HS theo tracuuhs.com (2106.90.59)
+- 🟢 [122/TB-CHQ/2025](../registry/van-ban/122-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Zymologist Phyto fermented powder (Rich fiber), chiết xuất 101 loại trái cây và rau củ lên men dạng bột, mã số 2106.90.59)
 - 🟢 [123/TB-CHQ/2025](../registry/van-ban/123-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Họng ga xe máy Throttle body kèm cảm biến vị trí bướm ga TPS và van không tải, không kèm ECU, ký mã hiệu 1A008379, mã số 8481.80.99)
 - 🟢 [124/TB-CHQ/2025](../registry/van-ban/124-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Họng ga xe máy Throttle body kèm cảm biến vị trí bướm ga và van không tải, không kèm ECU, ký mã hiệu 1D000063R, mã số 8481.80.99)
 - 🟢 [125/TB-CHQ/2025](../registry/van-ban/125-tb-chq-2025.yaml) — Thông báo về kết quả xác định trước mã số (Họng ga xe máy Throttle body kèm cảm biến vị trí bướm ga và van không tải, không kèm ECU, ký mã hiệu 58282R, mã số 8481.80.99)
@@ -1279,7 +1279,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [4215/TB-TCHQ/2024](../registry/van-ban/4215-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Marial hộp - Thành phần, cấu tạo, công thức hóa học, hàm lượng tính trên trọng lượng: Magie Alginate; phức hợp E-Gastryal® gồm Hyaluronic Acid, Hydrolized Keratin (Keratin thủy phân), Tara Gum, Xanthan Gum; Nước tinh khiết. Tá dược…, mã số 3004.90.99)
 - 🟢 [4164/TB-TCHQ/2024](../registry/van-ban/4164-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
 - 🟢 [4131/TB-TCHQ/2024](../registry/van-ban/4131-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
-- 🟢 [4079/TB-TCHQ/2024](../registry/van-ban/4079-tb-tchq-2024.yaml) — V/v Phân loại hàng hóa (Công ty TNHH thực phẩm ngon cổ điển)
+- 🟢 [4079/TB-TCHQ/2024](../registry/van-ban/4079-tb-tchq-2024.yaml) — Công văn 4079/TCHQ-TXNK trả lời về phân loại hàng hóa bình đá gel giữ nhiệt (chưa đủ cơ sở xác định mã HS)
 - 🟢 [4090/TB-TCHQ/2024](../registry/van-ban/4090-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
 - 🟢 [4097/TB-TCHQ/2024](../registry/van-ban/4097-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (ALATROL SYRUP - Thành phần, cấu tạo, công thức hóa học, hàm lượng tính trên trọng lượng: Mỗi 5ml sirô uống có chứa: + Hoạt chất: Cetirizin hydrochlorid BP: 5 mg + Tá dược: Glycerol, sorbitol liquid, natri saccharin, acid citric khan, natri…, mã số 3004.90.99)
 - 🟢 [4098/TB-TCHQ/2024](../registry/van-ban/4098-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (SEDNO SYRUP - Thành phần, cấu tạo, công thức hóa học, hàm lượng tính trên trọng lượng: Mỗi 5ml siro có chứa: + Hoạt chất: Desloratadin BP: 2,5 mg + Tá dược: Glycerol, sorbitol lỏng, propylene glycol, methyl hdroxybenzoat, propyl…, mã số 3004.90.99)
@@ -1304,7 +1304,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [3930/TB-TCHQ/2024](../registry/van-ban/3930-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
 - 🟢 [3903/TB-TCHQ/2024](../registry/van-ban/3903-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Thực phẩm bảo vệ sức khỏe - Thành phần, cấu tạo, công thức hóa học: Dầu hoa anh thảo, Vitamin C, Millet Extract (chiết xuất cây kê), Niacin, Vitamin E, Pantothenic acid, Vitamin B6, Vitamin B2, Beta-Carotene, Vitamin B1, Biotin, Folic acid…, mã số 2106.90.72)
 - 🟢 [3904/TB-TCHQ/2024](../registry/van-ban/3904-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Tân dược Seretide Accuhaler 50/500mcg - Thành phần, cấu tạo, công thức hóa học: chứa Salmeterol (dưới dạng Salmeterol xinafoate) 50 mcg; Fluticason propionat 500mcg - Cơ chế hoạt động, cách thức sử dụng: chỉ dụng để hít qua miệng - Hàm…, mã số 3004.32.90)
-- 🟢 [3825/TB-TCHQ/2024](../registry/van-ban/3825-tb-tchq-2024.yaml) — V/v Phân loại hàng hóa và áp dụng chính sách thuế VAT (Công ty cổ phần Anh Khuê Watch)
+- 🟢 [3825/TB-TCHQ/2024](../registry/van-ban/3825-tb-tchq-2024.yaml) — Công văn 3825/TCHQ-TXNK hướng dẫn phân loại đồng hồ xem giờ, đồng hồ thông minh và thuế GTGT theo Nghị định 72/2024/NĐ-CP
 - 🟢 [3828/TB-TCHQ/2024](../registry/van-ban/3828-tb-tchq-2024.yaml) — Bổ sung Tuyển tập ý kiến phân loại của WCO tại phiên họp lần thứ 73
 - 🟢 [3811/TB-TCHQ/2024](../registry/van-ban/3811-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Condensed Milk Flavour QL91680 - Thành phần, cấu tạo, công thức hóa học, hàm lượng tính trên trọng lượng: Thành phần Hàm lượng Maltodextrin (khoai mì, khoai tây) 46 - 51% Lactose 33 - 38% Chất tạo hương vị giống tự nhiên…, mã số 2106.90.98)
 - 🟢 [3664/TB-TCHQ/2024](../registry/van-ban/3664-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (Stipsipeg baby - Thành phần, cấu tạo, công thức hóa học: + Macrogol 3350. + Tá dược: sillicon dioxide, hương liệu, natri saccharin - Cơ chế hoạt động, cách thức sử dụng: + Stipsipeg baby đặc biệt thích hợp trong trường hợp táo bón cấp tính…, mã số 3004.90.99)
@@ -1393,7 +1393,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [330/TB-TCHQ/2024](../registry/van-ban/330-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
 - 🟢 [313/TB-TCHQ/2024](../registry/van-ban/313-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (KLENZIT-C - Thành phần, cấu tạo, công thức hóa học: + Thành phần hoạt chất: Mỗi gam chứa Adapalen 1mg; Clindamycin (dưới dạng Clindamycin phosphat) 10 mg + Thành phần tá dược: Dinatri edetat, Carbomer 940, Propylen glycol, Methyl…, mã số 3004.20.99)
 - 🟢 [271/TB-TCHQ/2024](../registry/van-ban/271-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (LOCTITE AQUACE 555 20KG, mã số 3909.50.00)
-- 🟢 [233/TB-TCHQ/2024](../registry/van-ban/233-tb-tchq-2024.yaml) — Đính chính Thông báo kết quả xác định trước mã số
+- 🟢 [233/TB-TCHQ/2024](../registry/van-ban/233-tb-tchq-2024.yaml) — Đính chính Thông báo kết quả xác định trước mã số (đính chính mô tả mạch in tại mục 1 và mục 3 Thông báo số 5075/TB-TCHQ ngày 02/10/2023)
 - 🟢 [210/TB-TCHQ/2024](../registry/van-ban/210-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (POMOLI MICROENEMAS 3G (dụng cụ siêu nhỏ POMOLI 3G) - Dung dịch thụt trực tràng - theo thiết kế: Điều trị ngắn hạn, mã số 3824.99.99)
 - 🟢 [211/TB-TCHQ/2024](../registry/van-ban/211-tb-tchq-2024.yaml) — Thông báo về kết quả xác định trước mã số (POMOLI MICROENEMAS 9G (dụng cụ siêu nhỏ POMOLI 9G) - Dung dịch thụt trực tràng - theo thiết kế: Điều trị ngắn hạn chứng, mã số 3824.99.99)
 - 🟢 [213/TB-TCHQ/2024](../registry/van-ban/213-tb-tchq-2024.yaml) — Kết quả xác định trước mã số
@@ -1545,8 +1545,8 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [2790/TB-TCHQ/2023](../registry/van-ban/2790-tb-tchq-2023.yaml) — Thông báo về kết quả xác định trước mã số (Mineral Heavy Oil 500 - Thành phần, cấu tạo, công thức hóa học: Các hydrocacbon paraffinic và hydrocacbon aromatic - Cơ chế hoạt động, cách thức sử dụng: Sử dụng làm nguyên liệu sản xuất dầu cách điện - Hàm lượng tính trên trọng lượng: trên…, mã số 2710.19.90)
 - 🟢 [2791/TB-TCHQ/2023](../registry/van-ban/2791-tb-tchq-2023.yaml) — Thông báo về kết quả xác định trước mã số (LOCTITE AQUACE ARF-50 20KG - Thành phần, cấu tạo, công thức hóa học, hàm lượng tính trên trọng lượng: Thành phần nguy hại, Số CAS. Định lượng Hexane, 1,6-diisocyanato-, homopolymer, methoxypoly(ethylene glycol)-blocked 160994-68-3 60- 100%…, mã số 3911.90.00)
 - 🟢 [2765/TB-TCHQ/2023](../registry/van-ban/2765-tb-tchq-2023.yaml) — Thông báo về kết quả xác định trước mã số (Bình tích áp - Thành phần, cấu tạo, công thức hóa học: Chất liệu vỏ bình: bằng thép; Bình kín gồm 2 khoang chính ngăn cách nhau bởi 1 màng cao su. Có một khoang chứa nước và một khoang chứa khí. Khoang chứa khí có 1 van bơm hơi ở đáy bình…, mã số 7310.10.99)
-- 🟢 [2714/TB-TCHQ/2023](../registry/van-ban/2714-tb-tchq-2023.yaml) — V/v Hướng dẫn mã HS (Công ty TNHH Thương mại Candy Cake)
-- 🟢 [2653/TB-TCHQ/2023](../registry/van-ban/2653-tb-tchq-2023.yaml) — Kết quả xác định trước mã số
+- 🟢 [2714/TB-TCHQ/2023](../registry/van-ban/2714-tb-tchq-2023.yaml) — Công văn 2714/TCHQ-TXNK hướng dẫn về việc xác định trước mã số mặt hàng mô hình đồ chơi thu nhỏ chứa sản phẩm kẹo
+- 🟢 [2653/TB-TCHQ/2023](../registry/van-ban/2653-tb-tchq-2023.yaml) — Thông báo về kết quả xác định trước mã số (Thiết bị đeo đầu thông minh hỗ trợ giấc ngủ (mã hiệu Frenz) có micro và loa truyền âm qua xương, mã số 8518.30.10)
 - 🟢 [2654/TB-TCHQ/2023](../registry/van-ban/2654-tb-tchq-2023.yaml) — Thông báo về kết quả xác định trước mã số (SUPRO 548 IP DBB Isolated Soy - Thành phần, cấu tạo, công thức hóa học: Protein cô lập từ đậu nành, ở dạng bột dùng làm nguyên liệu thực phẩm - Cơ chế hoạt động, cách thức sử dụng: SUPRO® 548 IP DBB là protein đậu nành cô lập dùng cho các…, mã số 3504.00.00)
 - 🟢 [2614/TB-TCHQ/2023](../registry/van-ban/2614-tb-tchq-2023.yaml) — Thông báo về kết quả xác định trước mã số (Thông báo 2614/TB-TCHQ 2023 kết quả xác định trước mã số đối với Sub4salt F3000 | HSTC, mã số 3824.99.70)
 - 🟢 [2580/TB-TCHQ/2023](../registry/van-ban/2580-tb-tchq-2023.yaml) — Kết quả xác định trước mã số
@@ -1619,7 +1619,7 @@ _Quy trình nội bộ, sổ tay nghiệp vụ, công văn hướng dẫn chung 
 - 🟢 [190/TB-TCHQ/2023](../registry/van-ban/190-tb-tchq-2023.yaml) — Thông báo về kết quả xác định trước mã số (C4 Raffinate-1 - Thành phần, cấu tạo, công thức hóa học, hàm lượng tính trên trọng lượng: Tên hóa học CAS No. Hàm lượng (wt%) i-Butene 1-Butene 2-Butene i-Butane n-Butane C1-C3 Hydrocarbon C5+ Hydrocarbon C4 Hydrocarbon Butadienes, Butyne…, mã số 2711.14.90)
 - 🟢 [214/TB-TCHQ/2023](../registry/van-ban/214-tb-tchq-2023.yaml) — Kết quả xác định trước mã số
 - 🟢 [215/TB-TCHQ/2023](../registry/van-ban/215-tb-tchq-2023.yaml) — Kết quả xác định trước mã số
-- 🟢 [149/TB-TCHQ/2023](../registry/van-ban/149-tb-tchq-2023.yaml) — Đính chính Thông báo kết quả xác định trước mã số
+- 🟢 [149/TB-TCHQ/2023](../registry/van-ban/149-tb-tchq-2023.yaml) — Đính chính Thông báo kết quả xác định trước mã số (đính chính tên thương mại tại Điểm 3 Thông báo số 4902/TB-TCHQ ngày 18/11/2022)
 - 🟢 [118/TB-TCHQ/2023](../registry/van-ban/118-tb-tchq-2023.yaml) — Thông báo về kết quả xác định trước mã số (Thực phẩm bổ sung - bột thức uống - Thành phần, cấu tạo, công thức hóa học: Đường, kem không sữa, sữa bột (12,8%), bột ca cao (8,5%), chiết xuất lúa mạch (2,8%), canxi cacbonat (chất khoáng), muối (i-ốt), maltodextin, hương liệu tổng hợp…, mã số 1901.90.20)
 - 🟢 [101/TB-TCHQ/2023](../registry/van-ban/101-tb-tchq-2023.yaml) — Kết quả xác định trước mã số
 - 🟢 [102/TB-TCHQ/2023](../registry/van-ban/102-tb-tchq-2023.yaml) — Kết quả xác định trước mã số
