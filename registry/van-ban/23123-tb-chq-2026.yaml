@@ -6,9 +6,9 @@ so_hieu_khac:
   - 23123/CHQ-NVTHQ/2026
 loai: THONG_BAO
 loai_phan_loai: DINH_CHINH
-loai_phan_loai_can_cu: title_dinh_chinh
-loai_phan_loai_ngay: '2026-11-24'
-ten: 'Thông báo đính chính Thông báo kết quả xác định trước mã số (đính chính thông tin tên tổ chức tại Thông báo số 22584/TB-CHQ ngày 06/10/2026 về mặt hàng Hóa chất COS-540 dạng lỏng, mã số 3208.20.90)'
+loai_phan_loai_can_cu: pdf_dinh_chinh_verified
+loai_phan_loai_ngay: '2026-12-30'
+ten: Thông báo đính chính Thông báo kết quả xác định trước mã số (đính chính thông tin tên tổ chức tại Thông báo số 22584/TB-CHQ ngày 06/10/2026 về mặt hàng Hóa chất COS-540 dạng lỏng, mã số 3208.20.90)
 co_quan: CHQ
 ngay_ban_hanh: '2026-10-19'
 hieu_luc_tu: '2026-10-19'
@@ -26,5 +26,5 @@ xac_minh:
   hieu_luc_da_doi_chieu: true
   ngay: '2026-11-24'
   boi: gd-bo-ba@ozvietnam
-ghi_chu: 'Đính chính thông tin tên tổ chức đề nghị xác định trước mã số tại Thông báo kết quả xác định trước mã số số 22584/TB-CHQ ngày 06-10-2026 (mặt hàng Hóa chất COS-540 dạng lỏng, mã số 3208.20.90); các nội dung khác tại Thông báo số 22584/TB-CHQ không có thay đổi.'
+ghi_chu: Văn bản đính chính tên doanh nghiệp trên TB 22584/TB-CHQ (06/10/2026); không nêu hàng hóa hay mã HS. Không nạp vào goi-003 (#3314).
 toan_van: raw/download/files.customs.gov.vn/23123-tb-chq-2026.pdf

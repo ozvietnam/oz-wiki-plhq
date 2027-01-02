@@ -2,24 +2,40 @@
   "so_hieu": "3611/TB-TCHQ/2024",
   "nhom_hs": "3908",
   "ten_hang": "Hạt nhựa Polyamide-6, dạng nguyên sinh",
-  "dac_tinh": "Hạt nhựa Polyamide-6, dạng nguyên sinh Dùng làm nguyên liệu sản xuất các loại sợi khác nhau tùy theo mục đích sử dụng. - Hàm lượng tính trên trọng lượng: Nylon 6 (CAS- No.: 25038-54-4) 100% -",
+  "dac_tinh": "Hạt nhựa Polyamide-6 dạng nguyên sinh (mã hiệu GF3400; Nylon 6 CAS 25038-54-4 100%; dạng hạt rắn màu trắng trong 2.5x2.5x2.5mm, không mùi, tỷ trọng 1,14 g/cm³, độ nhớt 3.4±0.02; dùng làm nguyên liệu sản xuất sợi)",
   "ma_ket_luan_8_so": "39081010",
-  "ly_do": "thuộc nhóm 39.08 “Các polyamide dạng nguyên sinh”, phân nhóm 3908.10 Polyamide-6, -11, -12, -6,6, -6,9, -6,10 hoặc -6,12”, mã số 3908.10.10 “- - Polyamide-6” tại Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam",
-  "don_vi_de_nghi": "Cục trưởng Cục Thuế xuất nhập khẩu",
+  "ly_do": "thuộc nhóm 39.08 “Các polyamide dạng nguyên sinh”, phân nhóm 3908.10 “- Polyamide-6, -11, -12, -6,6, -6,9, -6,10 hoặc -6,12:”, mã số 3908.10.10 “- - Polyamide-6” tại Danh mục hàng hóa xuất khẩu, nhập khẩu Việt Nam",
+  "don_vi_de_nghi": null,
   "trang_thai": "ok",
   "ly_do_khong_trich": null,
   "canh_bao_ocr": true,
   "nguon": {
-    "tep": "/opt/oz-wiki-data/tb-pdf/3611-tb-tchq-2024.pdf",
+    "tep": "raw/download/files.customs.gov.vn/3611-tb-tchq-2024.pdf",
     "sha256": "954c4f577ceae03b0fec0747c81b8fe8078bbf4c8ce3ad4fa6b50956b9f5988d",
     "bytes": 1073313,
     "trang": 2,
-    "cach_lay_chu": "google_vision",
-    "so_hieu_trong_pdf": "3611",
+    "cach_lay_chu": "doc_anh_pdf_bang_mo_hinh",
+    "so_hieu_trong_pdf": "3611/TB-TCHQ",
     "so_hieu_khop": true,
-    "nam_trong_pdf": 2014,
-    "canh_bao_nam": true,
+    "nam_trong_pdf": 2024,
+    "canh_bao_nam": false,
     "loi_he_thong": null
   },
-  "trich_xuat_luc": "2026-12-22T06:36:59.296Z"
+  "trich_xuat_luc": "2026-12-30T01:30:00.000Z",
+  "doi_chieu_so": {
+    "tep_so": "registry/van-ban/3611-tb-tchq-2024.yaml",
+    "so_hieu_so": "3611/TB-TCHQ/2024",
+    "ngay_ban_hanh_so": "2024-07-25",
+    "ma_trong_so": [
+      "39081010"
+    ],
+    "ma_khop_so": true,
+    "sha256_khop_so": true,
+    "so_hieu_thay_o_dau": true,
+    "ngay_ky_so": null,
+    "ma_8_so_sau_chu_ma_so": [
+      "39081010"
+    ],
+    "ty_le_tu_mo_ta_so": 1
+  }
 }

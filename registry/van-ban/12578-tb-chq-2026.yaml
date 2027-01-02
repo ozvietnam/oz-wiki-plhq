@@ -1,4 +1,4 @@
-# Sổ đăng ký văn bản — tự động từ tracuuhs.com
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
 so_hieu: 12578/TB-CHQ/2026
 so_hieu_khac:
   - 578/TB-CHQ
@@ -25,3 +25,4 @@ nguon:
   - url: https://www.tracuuhs.com/tin-tuc/chq-578-2026
     truy_cap: '2025-12-17'
 toan_van: raw/download/files.customs.gov.vn/12578-tb-chq-2026.pdf
+ghi_chu: 'Đối chiếu ảnh PDF gốc ngày 30/12/2026 (SHA-256 a57bf236b1516174cb90a95dcee4837ae0764ec042c7a54cc0b6ca3f0d87c33a): tiêu đề trong PDF thực tế là 578/TB-CHQ ngày 07/01/2026 (ký số 08/01/2026, mã 4202.92.90), đã có trong kho tiền lệ hs-code-api dưới số 578/TB-CHQ/2026. Không nạp vào goi-003 (#3314).'

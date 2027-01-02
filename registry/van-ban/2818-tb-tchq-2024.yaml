@@ -1,10 +1,10 @@
-# Sổ đăng ký văn bản — nạp từ data/customs/processed/all-1990-2026.csv (OZV-1250)
+# Sổ đăng ký văn bản — sửa qua PR. Lược đồ: docs/luoc-do-so-dang-ky.md
 so_hieu: 2818/TB-TCHQ/2024
 loai: THONG_BAO
 loai_phan_loai: XAC_DINH_TRUOC
 loai_phan_loai_can_cu: title_xac_dinh_truoc
 loai_phan_loai_ngay: '2026-11-16'
-ten: Kết quả xác định trước mã số
+ten: Thông báo về kết quả xác định trước mã số (Almond Blanched Wholes–Hạnh nhân nguyên hạt không vỏ lụa đã qua chế biến, mã số 2008.19.99)
 co_quan: TCHQ
 ngay_ban_hanh: '2024-06-18'
 hieu_luc_tu: '2024-06-18'
@@ -13,13 +13,14 @@ nhanh:
   - phan-loai-hs
 xac_minh:
   muc: NGUON_A
-  pham_vi: 'Đã đối chiếu nguồn bậc A từ Cổng Thông tin điện tử Hải quan (customs.gov.vn, dòng stt=2353 trong data/customs/processed/all-1990-2026.csv): số hiệu 2818/TB-TCHQ, ban hành ngày 18/06/2024 (2024-06-18), tệp đính kèm gốc trên files.customs.gov.vn; đang còn hiệu lực.'
+  pham_vi: 'đối chiếu trực tiếp ảnh trang PDF gốc trên Cổng Hải quan (files.customs.gov.vn/CustomsCMS/TONG_CUC/2024/7/11/2818.pdf, SHA-256 7844cc8dab0704d159f8fc6280d1c09c84996974900e4b9e214ca76ae18bce23): Thông báo số 2818/TB-TCHQ ngày 2024-06-18, mã số 2008.19.99; không chứa thông tin định danh cá nhân/doanh nghiệp'
   hieu_luc_da_doi_chieu: true
-  ngay: '2026-11-16'
-  boi: paperclip-agent@ozvietnam
+  ngay: '2026-12-30'
+  boi: 5060-agy@ozvietnam
 nguon:
   - url: https://www.customs.gov.vn/index.jsp?pageId=3&id=95679&cid=1294
     truy_cap: '2026-11-16'
   - url: https://files.customs.gov.vn/CustomsCMS/TONG_CUC/2024/7/11/2818.pdf
     truy_cap: '2026-11-16'
-toan_van: chua_co
+toan_van: raw/download/files.customs.gov.vn/2818-tb-tchq-2024.pdf
+ghi_chu: Xác định trước mã số mặt hàng Hạnh nhân nguyên hạt không vỏ lụa đã qua chế biến Almond Blanched Wholes (100% hạnh nhân; đã luộc chín bóc vỏ lụa ở >88°C tối thiểu 2 phút và sấy chín khô 80-110°C trong 30-45 phút, đóng gói hút chân không 10kg/12.5kg/25lbs; dùng làm nguyên liệu thực phẩm ăn liền/topping) thuộc nhóm 20.08, mã số 2008.19.99.
