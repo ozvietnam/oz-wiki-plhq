@@ -136,6 +136,7 @@ check(
     && ktMoGio16g.every((x) => x.hopLe && x.payload.khungGio === '' && x.payload.moHinh === 'qwen3.5:9b' && x.payload.loai === 'kiem')
     && ktConLai16g.every((x) => x.hopLe && x.payload.khungGio === '' && x.payload.moHinh === 'qwen3.5:9b' && x.payload.loai === 'kiem')
     && DANH_SACH_PHIEU_16G_CON_LAI.reduce((s, p) => s + p.uocPhut, 0) === 600
+    && ktMoGio16g.filter((p) => p.ten.startsWith('kiem-wiki-nguon-a-')).every((p) => p.payload.lenh.includes('--loc-theo-vao'))
     && cliConLaiOut.includes('[OK] soat-con-lai-nguon-a-p1-16g')
     && cliConLaiOut.includes('[OK] soat-con-lai-nguon-a-p8-16g')
     && cliTatCaOut.includes('[OK] soat-con-lai-nguon-a-p1-16g')

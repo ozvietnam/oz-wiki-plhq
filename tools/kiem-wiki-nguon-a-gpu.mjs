@@ -7,7 +7,7 @@
 //   node tools/kiem-wiki-nguon-a-gpu.mjs [--url <url>] [--model qwen3.5:9b] [--loai|--pham-vi all|sources|concepts]
 //                                         [--phan i/n] [--limit 0] [--slug <slug>] [--concurrency 1]
 //                                         [--bao-gom-bay | --khong-bay | --chi-bay]
-//                                         [--ket-qua <file.jsonl>] [--xuat-vao <file.jsonl>] [--resume]
+//                                         [--ket-qua <file.jsonl>] [--xuat-vao <file.jsonl>] [--loc-theo-vao] [--resume]
 //                                         [--tong-hop <file.jsonl>] [--dry-run|--chi-dem] [--json] [--root <dir>]
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -637,8 +637,12 @@ export async function chayKiemWikiNguonAGpu({
     throw new Error(`Thiếu tệp --vao hợp lệ khi bật --loc-theo-vao: ${xuatVaoPath || '(trống)'}`);
   }
 
+  const vaoDaTonTai = Boolean(resolvedXuatVao && existsSync(resolvedXuatVao));
+  // Khóa theo `--vao` sẵn có khi chạy phân mảnh (`--phan`), tránh lệch ranh giới lát cắt nếu kho cập nhật sau lúc xuất `--vao` (#1497).
+  const khoaTheoVao = locTheoVao || Boolean(vaoDaTonTai && phan);
+
   const so = napSo(root);
-  if (resolvedXuatVao && !existsSync(resolvedXuatVao)) {
+  if (resolvedXuatVao && !vaoDaTonTai) {
     const allInit = thuThapUngVienKiemWiki(so, root, { loai, baoGomBay, chiBay, slug, limit, phan, today });
     xuatDanhSachVaoJsonl(
       resolvedXuatVao,
@@ -651,12 +655,12 @@ export async function chayKiemWikiNguonAGpu({
     baoGomBay,
     chiBay,
     slug,
-    limit: locTheoVao ? 0 : limit,
-    phan,
+    limit: khoaTheoVao ? 0 : limit,
+    phan: khoaTheoVao ? null : phan,
     doneIds,
     today,
   });
-  if (locTheoVao) {
+  if (khoaTheoVao) {
     const allowedIds = docKetQuaDaXong(resolvedXuatVao);
     items = items.filter((x) => allowedIds.has(x.id));
     if (limit > 0) items = items.slice(0, limit);
@@ -812,7 +816,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
   const opts = docThamSoCliKiemWiki(process.argv.slice(2));
   if (opts.help) {
     console.log(
-      'Cách dùng: node tools/kiem-wiki-nguon-a-gpu.mjs [--url <url>] [--model qwen3.5:9b] [--loai|--pham-vi all|sources|concepts] [--phan i/n] [--limit 0] [--slug <slug>] [--chi-bay|--khong-bay] [--khong-nghi] [--resume] [--ket-qua <file.jsonl>] [--vao <file.jsonl>] [--tong-hop <file.jsonl>] [--dry-run|--chi-dem] [--json] [--root <dir>]',
+      'Cách dùng: node tools/kiem-wiki-nguon-a-gpu.mjs [--url <url>] [--model qwen3.5:9b] [--loai|--pham-vi all|sources|concepts] [--phan i/n] [--limit 0] [--slug <slug>] [--chi-bay|--khong-bay] [--khong-nghi] [--resume] [--ket-qua <file.jsonl>] [--vao <file.jsonl>] [--loc-theo-vao] [--tong-hop <file.jsonl>] [--dry-run|--chi-dem] [--json] [--root <dir>]',
     );
     process.exit(0);
   }

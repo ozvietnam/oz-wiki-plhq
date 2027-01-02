@@ -582,6 +582,88 @@ try {
     ok10.record?.dat === true && badTrap10.record?.dat === false && badJson10.record?.dat === false,
     JSON.stringify({ okDat: ok10.record?.dat, badTrapDat: badTrap10.record?.dat, badJsonDat: badJson10.record?.dat }),
   );
+
+  // 11. Hồi quy #1497: --phan + --vao không trượt ID khi kho thêm trang mới giữa lúc xuất vao.jsonl và lúc chạy
+  const tmp1497 = mkdtempSync(join(tmpdir(), 'kiem-wiki-1497-'));
+  try {
+    mkdirSync(join(tmp1497, 'registry', 'van-ban'), { recursive: true });
+    mkdirSync(join(tmp1497, 'data', 'dieu-khoan-day-du'), { recursive: true });
+    mkdirSync(join(tmp1497, 'wiki', 'sources'), { recursive: true });
+    writeFileSync(join(tmp1497, 'registry', 'co-quan.yaml'), '- ma: BXD\n  ten: Bộ Xây dựng\n', 'utf8');
+    writeFileSync(join(tmp1497, 'registry', 'nguon-uy-tin.yaml'), 'A:\n  - ten_mien: datafiles.chinhphu.vn\n', 'utf8');
+    writeFileSync(join(tmp1497, 'registry', 'cay-xnk.yaml'), '- id: ktcn\n  ten: KTCN\n', 'utf8');
+    const addSrc = (slug, soHieu) => {
+      writeFileSync(
+        join(tmp1497, 'registry', 'van-ban', `${slug}.yaml`),
+        `so_hieu: "${soHieu}"\nloai: THONG_TU\nten: "Quy định ${soHieu}"\nco_quan: BXD\nngay_ban_hanh: "2026-12-14"\nhieu_luc_tu: "2027-07-01"\ntinh_trang: CON_HIEU_LUC\nnhanh:\n  - ktcn\nnguon:\n  - url: https://datafiles.chinhphu.vn/${slug}.pdf\nxac_minh:\n  muc: NGUON_A\n`,
+        'utf8',
+      );
+      writeFileSync(
+        join(tmp1497, 'data', 'dieu-khoan-day-du', `${slug}.dieu.jsonl`),
+        `${JSON.stringify({ dieu: 1, noi_dung: `Điều 1. Quy định áp dụng chuẩn cho ${soHieu} và hồ sơ kỹ thuật kèm theo.` })}\n`,
+        'utf8',
+      );
+      writeFileSync(
+        join(tmp1497, 'wiki', 'sources', `${slug}.md`),
+        `---\nid: ${slug}\ntitle: "${soHieu}"\n---\n\n## Tóm tắt\nÁp dụng ${soHieu}.`,
+        'utf8',
+      );
+    };
+    addSrc('10-2026-tt-bxd', '10/2026/TT-BXD');
+    addSrc('89-2026-tt-bxd', '89/2026/TT-BXD');
+    const vao1497 = join(tmp1497, 'vao.jsonl');
+    await chayKiemWikiNguonAGpu({
+      root: tmp1497,
+      loai: 'sources',
+      phan: '2/2',
+      xuatVaoPath: vao1497,
+      dryRun: true,
+    });
+    // Thêm 2 trang mới đứng trước 10-2026-tt-bxd và 89-2026-tt-bxd (nếu cắt lại --phan 2/2 sẽ làm rơi 10-2026-tt-bxd khỏi nửa sau)
+    addSrc('01-2026-tt-bxd', '01/2026/TT-BXD');
+    addSrc('99-2026-tt-bxd', '99/2026/TT-BXD');
+    const kqNoFlag = join(tmp1497, 'kq-no-flag.jsonl');
+    const kqWithFlag = join(tmp1497, 'kq-with-flag.jsonl');
+    const mockFn1497 = async (_u, init) => {
+      const msg = String(JSON.parse(init.body).messages.find((m) => m.role === 'user')?.content || '');
+      const isKhop = msg.includes('Thông tin chính xác từ nguồn A') || msg.includes('Áp dụng 10/2026/TT-BXD') || msg.includes('Áp dụng 89/2026/TT-BXD');
+      return new Response(JSON.stringify({
+        model: 'qwen3.5:9b',
+        message: { content: JSON.stringify({ ket_luan: isKhop ? 'KHOP' : 'SAI_LECH', loi_phat_hien: isKhop ? [] : [{ loai: 'SAI_SO_LIEU', mo_ta: 'Lệch.' }] }) },
+      }), { status: 200 });
+    };
+    const rNoFlag = await chayKiemWikiNguonAGpu({
+      root: tmp1497,
+      loai: 'sources',
+      phan: '2/2',
+      xuatVaoPath: vao1497,
+      ketQuaPath: kqNoFlag,
+      url: 'http://127.0.0.1:11437',
+      fetchImpl: mockFn1497,
+      sleepImpl: async () => {},
+    });
+    const rWithFlag = await chayKiemWikiNguonAGpu({
+      root: tmp1497,
+      loai: 'sources',
+      phan: '2/2',
+      locTheoVao: true,
+      xuatVaoPath: vao1497,
+      ketQuaPath: kqWithFlag,
+      url: 'http://127.0.0.1:11437',
+      fetchImpl: mockFn1497,
+      sleepImpl: async () => {},
+    });
+    const sumNoFlag = tongHopKetQuaKiemWiki(kqNoFlag, { vaoPath: vao1497 });
+    const sumWithFlag = tongHopKetQuaKiemWiki(kqWithFlag, { vaoPath: vao1497 });
+    check(
+      '11. Hồi quy #1497: --phan + --vao sẵn có giữ nguyên đủ ID trong vao.jsonl dù kho thêm trang mới',
+      rNoFlag.thong_ke.ung_vien === 7 && sumNoFlag.thieu_so_voi_vao === 0 && sumNoFlag.bay.dat === true
+      && rWithFlag.thong_ke.ung_vien === 7 && sumWithFlag.thieu_so_voi_vao === 0 && sumWithFlag.bay.dat === true,
+      JSON.stringify({ rNoFlag: rNoFlag.thong_ke, sumNoFlag: sumNoFlag.thieu_so_voi_vao, rWithFlag: rWithFlag.thong_ke, sumWithFlag: sumWithFlag.thieu_so_voi_vao }),
+    );
+  } finally {
+    rmSync(tmp1497, { recursive: true, force: true });
+  }
 } finally {
   rmSync(tmp, { recursive: true, force: true });
 }
